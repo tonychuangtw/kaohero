@@ -4,7 +4,11 @@ NEXT_ACTION: ① 待上架佇列剩 ≤7 組才備下一種考試，順序見 da
 VALIDATION: node test/test.js 全過；上架後 https://kaohero.com/mock/ 與新考試頁 200；seoaeo check.js
 BLOCKERS: 方格子帳號待核對（線內查證，非等 Tony，未證實完成）；Medium 帳號待核對（線內查證，非等 Tony，未證實完成）；Dcard 帳號待核對（線內查證，非等 Tony，未證實完成）；PTT 帳號待核對（線內查證，非等 Tony，未證實完成）
 PATHS: 消防工作目錄 ~/exam-pdfs/fire（地政士 ~/exam-pdfs/lan 未收）；OpenAI 引擎 tools/exp-openai.js＋exp-prompt-oa.md；社工師工作目錄 ~/exam-pdfs/sw；企劃頁 https://tony-plans.pages.dev/kaohero/seo 、https://tony-plans.pages.dev/kaohero/daily-update ；tools/daily-release.sh、release-queue.json、release-next.js、moex-watch.py；轉檔工作目錄 ~/exam-pdfs/rea（rea／acc 兩個 spec）；scout GSC：claude-shared/tools/scout-search-console.js view <網址>
-UPDATED: 2026-11-27 04:05（台北）
+UPDATED: 2026-11-29 09:00（台北）
+
+## 2026-11-29 考英雄 API 隧道恢復
+
+brain 的 DNS 查詢 Cloudflare 隧道節點失敗，cloudflared 退出後自動重試。08:52:18 四條連線全部恢復，09:00 從外部查詢 /api/kgh/whoami 收到預期的未登入回應 HTTP 401。此服務為常駐隧道，無批次可補跑。回收單 1129-0848-5z。
 
 ## 2026-11-27 四類國考備稿完成
 
