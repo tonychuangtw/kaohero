@@ -1,10 +1,15 @@
-STATUS: in-progress
+STATUS: blocked
 OBJECTIVE: Tony 11/05 #SCGO：A 模擬考靜態頁（已上線）、B 經營外部連結（四平台已決定，帳號狀態由本線待核對）、C 每日小更新（補收國考，每天上架一小批）
 NEXT_ACTION: ① 待上架佇列剩 ≤7 組才備下一種考試，順序見 daily-update 頁（地政士不收）。每日依既有排程上架。② B：依 docs/external-first-post-drafts.md 末段接續。Tony 11/14 定位為免費資源分享；Facebook＋方格子兩週試行、可選 Threads 是討論稿，未定案，不自動發布或新增排程。遠端瀏覽器工具已找到，runner／brain 無 kaohero／kaoguhero 命名的會話記錄；待本線可用會話對照或新登入證據再驗證四平台，不每日重掃、不重催帳號。發布前提供平台、位置與定稿給 Tony 確認。
 VALIDATION: node test/test.js 全過；上架後 https://kaohero.com/mock/ 與新考試頁 200；seoaeo check.js
-BLOCKERS: 方格子帳號待核對（線內查證，非等 Tony，未證實完成）；Medium 帳號待核對（線內查證，非等 Tony，未證實完成）；Dcard 帳號待核對（線內查證，非等 Tony，未證實完成）；PTT 帳號待核對（線內查證，非等 Tony，未證實完成）
+BLOCKERS: ① 待上架區 12/01 還有 41 組（每天放 1 組，約 01/04 才剩 7 組）；剩 7 組時 daily-release.sh 會用 tg-wake-line.sh --say 派工叫本線起來備下一種考試。② B 四平台帳號待核對：等新登入會話證據或 Tony 對 Facebook／方格子試行方案的回覆，本線不每日重掃、不重催
 PATHS: 消防工作目錄 ~/exam-pdfs/fire（地政士 ~/exam-pdfs/lan 未收）；OpenAI 引擎 tools/exp-openai.js＋exp-prompt-oa.md；社工師工作目錄 ~/exam-pdfs/sw；企劃頁 https://tony-plans.pages.dev/kaohero/seo 、https://tony-plans.pages.dev/kaohero/daily-update ；tools/daily-release.sh、release-queue.json、release-next.js、moex-watch.py；轉檔工作目錄 ~/exam-pdfs/rea（rea／acc 兩個 spec）；scout GSC：claude-shared/tools/scout-search-console.js view <網址>
-UPDATED: 2026-11-29 09:00（台北）
+UPDATED: 2026-12-01（台北）
+
+## 2026-12-01 例行接續：改 blocked，靠低水位派工喚醒
+
+- 待上架 41 組、備稿 0 組，exp-worker 11/26 收工（失敗 0）；12/01 07:00 正常上架 103 年社工師。離 ≤7 組門檻還約 34 天，B 也在等外部證據，每天喚醒只是空轉。
+- daily-release.sh 加低水位：放完剩 7 組就 tg-wake-line.sh --say 派工本線；STATUS 改 blocked。驗證：bash -n 通過，未實跑（避免多放一組）。
 
 ## 2026-11-29 考英雄 API 隧道恢復
 

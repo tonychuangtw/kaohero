@@ -65,6 +65,13 @@ else
     REM=$(node -pe "JSON.parse(require('fs').readFileSync('tools/release-queue.json','utf8')).queue.length")
     log "上架 $NAME：$N 卷 $NQ 題；待上架還有 $REM 組"
     say "🆕 每日小更新：上架「$NAME」$N 卷、$NQ 題（含詳解）。待上架區還有 $REM 組。https://kaohero.com/exam/"
+    # 剩 7 組＝該備下一種考試（PROGRESS.md 平時是 blocked，不每天喚醒；到線才派工叫線起來）
+    if [ "$REM" -eq 7 ] && [ $DRY = 0 ]; then
+      log "待上架剩 7 組，派工喚醒本線備下一種考試"
+      bash "$HOME/TelegramClaude/claude-shared/machines/claudebot500/tg-sessions/tg-wake-line.sh" kaohero \
+        --say "系統派工（daily-release）：待上架區剩 7 組。請把 PROGRESS.md 改回 in-progress，照 daily-update 頁順序備下一種考試（地政士不收）。" >> "$LOG" 2>&1 \
+        || log "喚醒失敗"
+    fi
   fi
 fi
 
