@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "出口手機到美國的臺灣科技廠商",
     "進口美國巧克力的臺灣貿易公司"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 新臺幣升值代表1美元可換到的新臺幣變少，出口商以美元計價的貨款換回新臺幣後收入縮水；若要維持新臺幣收入就得提高美元售價，削弱國際競爭力，因此出口商最不利。\n❌ (A) 升值後同樣的新臺幣可換到更多美元，赴美旅遊的花費變便宜，反而有利。\n❌ (B) 升值時買美元較便宜，準備買進美元的投資人可用較少新臺幣換得同額美元，購入成本降低，並非不利。\n❌ (D) 進口商以美元支付貨款，新臺幣升值使進口成本下降，屬於受益者。\n📚 出處：經濟學／匯率（本國貨幣升值對進出口的影響）"
   },
   {
    "n": 2,
@@ -39,7 +40,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "（200 元，225 元）",
     "（225 元，250 元）"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 將通貨發行額100元視為強力貨幣（社會大眾持有的通貨C＋銀行準備R）。C＝D/3，R＝0.2D，故 D/3＋0.2D＝100 → (8/15)D＝100 → D＝187.5元，落在175元到200元之間。\n❌ (A) 150～175元低於計算結果187.5元。\n❌ (C) 200～225元高於計算結果；若忽略準備金只算 C＋0.2D 以外的漏損，才會高估。\n❌ (D) 225～250元偏高；若把100元全當大眾持有通貨而得 D＝300，或只用1/0.2的簡單乘數，都是錯誤算法。\n📚 出處：經濟學／貨幣與銀行（存款貨幣創造、強力貨幣與通貨存款比）"
   },
   {
    "n": 3,
@@ -52,7 +54,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "匯率",
     "稅率"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 痛苦指數（misery index）＝失業率＋消費者物價上漲率（通貨膨脹率），用來衡量民眾同時面對失業與物價上漲的經濟痛苦程度。\n❌ (A) 利率是借貸資金的價格，不在痛苦指數的計算公式內。\n❌ (C) 匯率是兩國貨幣的兌換比率，與痛苦指數無關。\n❌ (D) 稅率屬財政政策工具，不是痛苦指數的組成項目。\n📚 出處：經濟學／總體經濟指標（失業與通貨膨脹、痛苦指數）"
   },
   {
    "n": 4,
@@ -65,7 +68,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "石油價格大漲，讓有意買車代步的民眾縮手",
     "中秋節的文旦價格翻漲，民眾只好少吃一點"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 文旦本身價格上漲，使民眾購買量減少，屬「價格變動引起需求量變動」，是沿著同一條需求線上點的移動。\n❌ (A) 碳酸飲料（替代品）漲價使手搖茶需求增加，屬其他因素變動，造成需求線整條右移。\n❌ (B) 預期未來價格上漲而提前購買，是預期因素改變，使需求線右移。\n❌ (C) 石油是汽車的互補品，油價上漲使汽車需求減少，需求線左移。\n📚 出處：經濟學／需求理論（需求量變動與需求變動之區別）"
   },
   {
    "n": 5,
@@ -78,7 +82,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "甲國具有生產香米的比較利益",
     "乙國沒有生產芒果的絕對利益"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 生產可能線斜率（縱軸香米／橫軸芒果）代表多生產1單位芒果須放棄的香米量。甲國線較陡，表示甲國生產芒果的機會成本較高、生產香米的機會成本較低，故甲國具有生產香米的比較利益。\n❌ (A) 甲國生產芒果的機會成本較高，比較利益在香米；芒果的比較利益屬乙國。\n❌ (B) 絕對利益須比較兩國的生產能力（如生產可能線截距），題目只給斜率與貿易前的實際產量，無法判定乙國有香米的絕對利益。\n❌ (D) 同理，題目資訊不足以判斷絕對利益，不能斷言乙國沒有生產芒果的絕對利益。\n📚 出處：經濟學／國際貿易（比較利益與絕對利益、生產可能線斜率與機會成本）"
   },
   {
    "n": 6,
@@ -91,7 +96,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "「客我」的作用類似佛洛伊德理論中的「本我」",
     "「客我」主要是讓原始衝動追求個人慾望滿足"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 米德認為「主我」（I）是自我中主動、自發、富創造性的部分，受其支配時個人較依自身意念行動，較不易受社會規範約束。\n❌ (A) 讓行為趨向符合社會期望的是「客我」（Me），即內化他人與社會期待的部分。\n❌ (C) 「客我」代表內化的社會規範，較接近佛洛伊德的「超我」，而非追求本能滿足的「本我」。\n❌ (D) 追求原始衝動與慾望滿足是佛洛伊德「本我」的特徵，「客我」反而具有約束作用。\n📚 出處：社會學／社會化與自我發展（米德的主我與客我理論）"
   },
   {
    "n": 7,
@@ -104,7 +110,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "社區意識的凝聚與社區營造成功的關連",
     "民間志願團體對政府財政工作的協助與推展"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 里長帶領居民自發組成志工隊，綠化空地、復育環境並發展低碳旅遊與體驗活動，體現居民具備共同的社區意識，進而推動社區營造成功。\n❌ (A) 題幹重點在社區居民自主參與營造，並未描述社會整體價值觀的變遷。\n❌ (B) 題幹未提及經費來源或分配，無從推論經費分配的公平性。\n❌ (D) 志工隊從事的是社區環境與產業營造，並非協助政府財政工作。\n📚 出處：公民與社會／社區與社區營造（社區意識、社區總體營造）"
   },
   {
    "n": 8,
@@ -117,7 +124,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "資源集中於少數權力菁英致使貧富差距懸殊",
     "民生物資被政府及少數企業長期壟斷價格"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 題幹指出最富有的162人占據國家55%財富且多來自同一政治家族，抗議根源在於資源集中於少數權力菁英，造成貧富差距懸殊。\n❌ (A) 題幹重點是財富分配不均，並未論及封閉社會中先賦地位對政治資源取得的影響。\n❌ (B) 題幹未提到選舉權未普及或政治參與受限的問題。\n❌ (D) 天然氣漲價只是導火線，學者指出的根本原因是財富集中，而非物資價格遭壟斷。\n📚 出處：公民與社會／社會階層化與社會不平等（權力菁英、貧富差距）"
   },
   {
    "n": 9,
@@ -130,7 +138,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "性騷擾防治法",
     "社會秩序維護法"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 學生對同學講黃色笑話、取性意味綽號，屬校園性騷擾；依性別平等教育法，學校應交由性別平等教育委員會啟動調查處理。\n❌ (A) 兒童及少年福利與權益保障法著重兒少福利與保護，校園性騷擾事件的調查程序規定在性別平等教育法。\n❌ (C) 性騷擾防治法第1條明定，校園性騷擾事件適用性別平等教育法，不依本法處理。\n❌ (D) 社會秩序維護法處理妨害公共秩序的違序行為，不是學校啟動調查的依據。\n📚 出處：性別平等教育法（校園性騷擾事件之調查處理）；性騷擾防治法第1條"
   },
   {
    "n": 10,
@@ -143,7 +152,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "水平流動",
     "向下流動"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 父母希望子女透過教育脫離原生家庭的貧困，即子女的社會地位比上一代提升，屬於不同世代之間的「代間流動」（且是向上流動）。\n❌ (B) 代內流動指同一個人一生中社會地位的變動，題幹比較的是父母與子女兩代。\n❌ (C) 水平流動指社會地位相近的職業或位置間移動，題幹期望的是地位提升。\n❌ (D) 向下流動是社會地位降低，與脫離貧困的期望相反。\n📚 出處：社會學／社會階層化（社會流動：代間流動與代內流動）"
   },
   {
    "n": 11,
@@ -156,7 +166,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "蛋糕生產成本下降",
     "預期未來雞蛋價格上漲"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 預期雞蛋價格上漲，蛋糕未來可能隨之漲價，消費者提前購買，屬「預期」這項非價格因素改變，使蛋糕需求曲線右移。\n❌ (A) 蛋糕本身價格下跌只會使需求量增加，是沿著需求線移動，不是需求線移動。\n❌ (B) 生產廠商增加影響的是供給，使供給線右移。\n❌ (C) 生產成本下降也是供給面因素，使供給線右移，不影響需求線。\n📚 出處：經濟學／需求理論（影響需求的因素：預期心理）"
   },
   {
    "n": 12,
@@ -169,7 +180,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "黨主席因貪污罪定讞，遭黨員大會罷免並另選黨主席",
     "黨員以公務員為主，並以爭取公務員福利為核心理念"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 政黨法第22條規定，政黨不得在大學、機關（構）、團體、法人、部隊或法院內設置黨團組織，於大學設立青年黨部即違反此規定。\n❌ (B) 政黨法未禁止17歲高中生入黨，黨員資格由政黨章程自行規定，邀請同學入黨並不違法。\n❌ (C) 依黨內民主程序由黨員大會罷免並改選黨主席，屬政黨自治事項，並不違法。\n❌ (D) 政黨可自行決定其政治理念與黨員組成，以爭取公務員福利為理念並未違法。\n📚 出處：政黨法第22條（政黨不得於大學等設置黨團組織）"
   },
   {
    "n": 13,
@@ -182,7 +194,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "其屬於憲法所保障的受益權與平等權",
     "其通過門檻與公民投票法的規範一致"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 依憲法增修條文第12條，修憲案經立法院提出並公告半年後，須經中華民國自由地區選舉人投票複決，有效同意票過選舉人總額半數才通過生效。\n❌ (A) 修憲案只能由立法委員四分之一提議、四分之三出席及出席委員四分之三決議提出，沒有公民連署發動的程序。\n❌ (C) 選舉、罷免、創制、複決及公投權屬於參政權，不是受益權或平等權。\n❌ (D) 修憲複決門檻為有效同意票過選舉人總額半數，遠高於公民投票法「同意票多於不同意票且達投票權人總額四分之一」的門檻。\n📚 出處：中華民國憲法增修條文第12條（修憲程序）；公民投票法第29條"
   },
   {
    "n": 14,
@@ -195,7 +208,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "新自由主義",
     "社會民主主義"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 社會民主主義主張在民主與市場經濟下，以高稅收進行所得重分配，由政府提供完善的社會福利，丹麥模式正是北歐福利國家的典型。\n❌ (A) 保守主義重視傳統秩序與穩定，不以高稅收擴大政府福利為核心。\n❌ (B) 法西斯主義強調國家至上、極權統治與民族主義，與民主福利國家不同。\n❌ (C) 新自由主義主張減稅、縮小政府、自由市場與民營化，與高稅收高福利相反。\n📚 出處：公民與社會／政治意識型態（社會民主主義與福利國家）"
   },
   {
    "n": 15,
@@ -208,7 +222,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "華沙公約組織",
     "北大西洋公約組織"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 北大西洋公約組織（NATO）是區域性政府間的集體防衛組織，烏克蘭並非成員國，故NATO秘書長表示只提供援助與武器而不直接出兵。\n❌ (A) 聯合國是全球性國際組織，不是區域性防衛組織。\n❌ (B) 歐洲聯盟是區域經濟與政治整合組織，主要功能不是防衛合作，且其領導人不稱秘書長。\n❌ (C) 華沙公約組織是冷戰時期蘇聯主導的軍事同盟，已於1991年解散。\n📚 出處：公民與社會／國際關係（國際組織：北大西洋公約組織）"
   },
   {
    "n": 16,
@@ -221,7 +236,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "中央政府組織不包含立法機構",
     "國家元首的產生不經選舉程序"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 中國雖另有八個民主黨派，但憲法明定由中國共產黨領導，其他黨派只能參政議政、無法輪替執政，實質上只有共產黨具執政資格，因而被認定為一黨專政。\n❌ (A) 中國的人大代表選舉中，非共產黨員也可參選，並非只有黨員能參選。\n❌ (C) 中國中央設有全國人民代表大會作為立法機關。\n❌ (D) 國家主席由全國人大選舉產生，且元首如何產生並不是判斷一黨專政的主要原因。\n📚 出處：公民與社會／政黨與政黨制度（一黨專政、政黨體系類型）"
   },
   {
    "n": 17,
@@ -234,7 +250,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "參選縣（市）議員、鄉鎮市民代表，因採複數選區制，較有當選的機會",
     "參選直轄市山地原住民區之區長選舉，因為選舉人少，當選可能性較大"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 縣（市）議員、鄉鎮市民代表採複數選區單記不可讓渡投票制，一個選區選出多席，小黨候選人只需拿到相對較少的票數就可能當選。\n❌ (A) 縣（市）長選舉採單一選區相對多數制，不是比例代表制。\n❌ (B) 九合一選舉是地方選舉，不包含立法委員選舉，也就沒有不分區立委名單。\n❌ (D) 山地原住民區長為單一席次選舉，須得票最多才當選，選舉人少不代表小黨當選機會較大。\n📚 出處：公職人員選舉罷免法（地方公職人員選舉制度：單一選區與複數選區）"
   },
   {
    "n": 18,
@@ -247,7 +264,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "支持者為一群具有共同理念的人，以實現民主自由為目標",
     "積極參與社會運動可以促進國家認同，中國政府樂觀其成"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 社會運動是一群具有共同理念的人，透過集體行動追求特定目標或改變；反修例運動參與者以爭取民主自由為目標，符合此特色。\n❌ (A) 堵塞道路幹道已妨害他人通行與公共秩序，不能一概認定為合法的表意自由。\n❌ (B) 公民不服從的特徵之一正是願意承擔違法的法律責任，並非毋須負責。\n❌ (D) 該運動以反對港府與中國政府的政策為訴求，中國政府明確反對，並非樂觀其成。\n📚 出處：公民與社會／公民參與（社會運動的意義與特色、公民不服從）"
   },
   {
    "n": 19,
@@ -260,7 +278,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "主權對外有獨立性，能與他國建立平等外交關係",
     "政府的更替代表國家滅亡，亦影響該國之國際地位"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 主權對內具最高性、對外具獨立性，國家得自主與他國以平等地位建立外交關係。\n❌ (A) 我國國籍法第2條採「屬人主義為主、屬地主義為輔」，以父或母為我國國民為主要取得原因。\n❌ (B) 領土包含領陸、領海、領空；專屬經濟海域只享有特定經濟權利，不屬於領土。\n❌ (D) 政府更替不影響國家的存續與國際法人格，國家仍然延續。\n📚 出處：公民與社會／國家的構成要素（人民、領土、政府、主權）；國籍法第2條"
   },
   {
    "n": 20,
@@ -273,7 +292,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "縣市議員為比例代表制",
     "原住民立法委員為複數選區單記不可讓渡投票制"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 平地原住民與山地原住民立委各3席，皆以全國為選區、選民只投一票，屬複數選區單記不可讓渡投票制。\n❌ (A) 區域立委採單一選區「相對多數」制，得票最多者當選，不需過半。\n❌ (B) 直轄市議員採複數選區單記不可讓渡投票制，不是單一選區兩票制（兩票制是立委選舉）。\n❌ (C) 縣市議員同樣採複數選區單記不可讓渡投票制，並非比例代表制。\n📚 出處：憲法增修條文第4條；公職人員選舉罷免法（立法委員與地方議員之選舉制度）"
   },
   {
    "n": 21,
@@ -286,7 +306,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "立法委員選舉區之變更，應由中央選舉委員會秉於公正而自為決定",
     "中央選舉委員會委員，為求客觀公正決策，不得具備任何政黨黨籍"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 依中央選舉委員會組織法與中央行政機關組織基準法第3條、第21條，中選會為依法獨立行使職權、不受其他機關指揮監督的獨立機關。\n❌ (B) 中選會委員由行政院院長提名，經立法院同意後任命，不是由各政黨依立院席次比例分配。\n❌ (C) 立委選舉區變更由中選會研擬，須送立法院同意後發布，非中選會自為決定。\n❌ (D) 委員可以有黨籍，只是同一黨籍者不得超過委員總數三分之一。\n📚 出處：中央選舉委員會組織法第1條、第3條；中央行政機關組織基準法第21條（獨立機關）"
   },
   {
    "n": 22,
@@ -299,7 +320,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "陳水扁總統：曾提出「四不一沒有」、「一邊一國論」等對中政策",
     "馬英九總統：提出「新三不政策」 ，即「不接觸、不談判、不妥協」"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 陳水扁總統於2000年就職演說提出「四不一沒有」，2002年又提出兩岸「一邊一國論」。\n❌ (A) 「一法三公報」是美國對臺政策（臺灣關係法與美中三公報），不是蔣中正總統發布的。\n❌ (B) 「告臺灣同胞書」是中共全國人大常委會於1979年發表，非李登輝提出；李登輝提出的是「特殊國與國關係」。\n❌ (D) 「不接觸、不談判、不妥協」是蔣經國的「三不政策」；馬英九主張的是「不統、不獨、不武」。\n📚 出處：公民與社會／兩岸關係（我國歷任總統之大陸政策）"
   },
   {
    "n": 23,
@@ -312,7 +334,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "立法委員",
     "法務部部長"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 憲法增修條文第12條規定，修憲案由立法院立法委員四分之一提議、四分之三出席及出席委員四分之三決議提出，公告半年後交公民複決，提案權在立法委員。\n❌ (A) 總統沒有修憲提案權。\n❌ (B) 大法官負責解釋憲法與憲法審判，不能提出修憲案。\n❌ (D) 法務部部長是行政機關首長，沒有修憲提案權。\n📚 出處：中華民國憲法增修條文第12條（修憲程序）"
   },
   {
    "n": 24,
@@ -325,7 +348,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "同學因冒用校長名義巡堂遭學校記大過",
     "公務人員就影響權益的不當公權力措施，經申訴、再申訴後，向法院請求救濟"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 依民法第6條，人之權利能力始於出生、終於死亡；胎兒依第7條僅以「將來非死產」為限保護其利益，流產的胎兒非死產以外之情形，不具權利能力，自無訴訟主體地位。\n❌ (A) 司法院釋字第755號解釋肯認受刑人對監獄處分或管理措施逾越執行目的、侵害基本權時，得向法院請求救濟。\n❌ (C) 釋字第784號解釋指出，學生受學校公權力措施侵害權利時，得依法提起行政爭訟，記大過亦可救濟。\n❌ (D) 釋字第785號解釋肯認公務人員就影響權益之措施經申訴、再申訴後，可向行政法院請求救濟。\n📚 出處：民法第6條、第7條；司法院釋字第755、784、785號解釋（有權利即有救濟）"
   },
   {
    "n": 25,
@@ -338,7 +362,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "參政自由",
     "人身自由"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 司法院釋字第567號解釋指出，思想自由保障人民內在精神活動，是人類文明之根源與言論自由之基礎，亦為憲法所欲保障最基本之人性尊嚴，國家不得以任何理由或方式侵犯，非常時期亦同。\n❌ (B) 居住自由雖受憲法第10條保障，但可依憲法第23條以法律限制，非釋字第567號所指。\n❌ (C) 參政權保障人民參與政治，非該號解釋所稱人類文明之根源。\n❌ (D) 人身自由受憲法第8條保障，仍可依法定程序限制，不是本題所指。\n📚 出處：司法院釋字第567號解釋（思想自由）"
   },
   {
    "n": 26,
@@ -351,7 +376,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "各級法院皆擁有違憲審查權，較有助於建立法官的憲法意識",
     "終審法院原為審級制度的一環，不生第四審的疑慮"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 由專門違憲審查機關（如憲法法院）統一審查、可統一法律見解，是「集中型」違憲審查的優點，不是分散型的優點。\n❌ (B) 分散型由各法院在個案中直接審查，人民可即時獲得救濟，屬其優點。\n❌ (C) 各級法院都有違憲審查權，法官在審判中須時時考量憲法，有助建立憲法意識，屬其優點。\n❌ (D) 分散型的違憲審查由終審法院在原審級制度內處理，不會形成另一審級的「第四審」疑慮，屬其優點。\n📚 出處：憲法／違憲審查制度（集中型與分散型違憲審查之比較）"
   },
   {
    "n": 27,
@@ -364,7 +390,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "司法院司法行政廳",
     "法務部行政執行署"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 行政執行法第4條規定，公法上金錢給付義務逾期不履行者，移送法務部行政執行署所屬各分署執行。\n❌ (A) 地方法院民事執行處負責執行民事確定判決等私法上的債權，不處理公法上金錢給付義務。\n❌ (B) 地方檢察署負責犯罪偵查、起訴及刑事執行，不是行政執行機關。\n❌ (C) 司法院司法行政廳掌理司法行政事務，不負責財產強制執行。\n📚 出處：行政執行法第4條（公法上金錢給付義務之執行機關）"
   },
   {
    "n": 28,
@@ -377,7 +404,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "公務人員保障暨培訓委員會",
     "懲戒法院"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 依公務員懲戒法第2條、第9條及懲戒法院組織法，免除職務等懲戒處分由懲戒法院審理裁判。\n❌ (A) 監察院負責彈劾並移送懲戒法院，但本身不作成懲戒處分。\n❌ (B) 最高行政法院審理行政訴訟上訴案件，不審理公務員懲戒。\n❌ (C) 公務人員保障暨培訓委員會處理公務人員的復審與申訴，不作成懲戒處分。\n📚 出處：公務員懲戒法第2條、第9條；懲戒法院組織法第1條"
   },
   {
    "n": 29,
@@ -390,7 +418,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "附有負擔但明顯違反比例原則之授益行政處分",
     "受託行使公權力之個人於委託範圍內所作成之行政處分"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 行政程序法第109條規定，不服依第108條經聽證作成之行政處分者，其行政救濟程序免除訴願及其先行程序，可直接提起行政訴訟。\n❌ (B) 大量作成同種類處分屬行政程序法第97條等得不記明理由的情形，並無免除訴願的規定。\n❌ (C) 違反比例原則的附款或處分可依一般程序提起訴願救濟，法無免除訴願之規定。\n❌ (D) 受託行使公權力者所為處分，依訴願法第10條仍應向原委託機關提起訴願，不能免除。\n📚 出處：行政程序法第108條、第109條（聽證程序作成之行政處分）"
   },
   {
    "n": 30,
@@ -403,7 +432,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "不利確定終局裁判之既判力存續期間均得聲請裁判憲法審查",
     "人民須依法定程序用盡審級救濟"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 憲法訴訟法第59條規定，人民須依法定程序用盡審級救濟，對所受不利確定終局裁判，認其所適用法規範或裁判本身違憲，始得聲請裁判憲法審查。\n❌ (A) 懲戒法院亦屬法院，其確定判決同樣可為裁判憲法審查之對象。\n❌ (B) 只要求用盡通常審級救濟，不以聲請再審或非常上訴未果為要件。\n❌ (C) 憲法訴訟法第59條第2項規定，應於確定終局裁判送達後6個月不變期間內聲請，並非既判力存續期間均得聲請。\n📚 出處：憲法訴訟法第59條（裁判憲法審查之要件）"
   },
   {
    "n": 31,
@@ -416,7 +446,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "第 138 條之毀損公文書罪",
     "第 309 條之公然侮辱罪"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 刑法第314條規定，第309條（公然侮辱）、第310條、第312條及第313條之罪須告訴乃論。\n❌ (A) 第169條誣告罪侵害國家司法權，屬非告訴乃論之罪。\n❌ (B) 第210條偽造私文書罪侵害公共信用，屬非告訴乃論之罪。\n❌ (C) 第138條毀損公務員職務上掌管之文書罪侵害國家公務，屬非告訴乃論之罪。\n📚 出處：刑法第309條、第314條（妨害名譽罪之告訴乃論）"
   },
   {
    "n": 32,
@@ -429,7 +460,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "自由權，因為人民寫出心中想法的自由受限",
     "文化權，因為寫出心聲表現庶民文化卻遭禁"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 新兵只是在試卷上寫出自己的想法即遭判刑，限制了人民表達意見與思想的自由，屬憲法第11條言論自由等「自由權」的侵害。\n❌ (A) 參政權指選舉、罷免、創制、複決及應考試服公職等參與政治的權利，在試卷上表達意見不屬參政權。\n❌ (B) 社會權是請求國家提供生存照顧等積極給付的權利，與因表達言論受罰無關。\n❌ (D) 寫下政治字眼屬言論表達，並非文化權所保障的文化參與及發展。\n📚 出處：中華民國憲法第11條（言論自由）；憲法／基本權利分類（自由權）"
   },
   {
    "n": 33,
@@ -442,7 +474,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "提升區域立委當選人的民意正當性",
     "解決區域選舉「票票不等值」問題"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 每縣市至少1席立委的規定，使人口稀少的縣市（如連江、金門、澎湖）仍能在國會擁有代表，保障地方的代表性。\n❌ (B) 此規定與北漂年輕人返鄉投票的意願無直接關係。\n❌ (C) 人口少的縣市當選人得票數可能很低，並未提升其民意正當性。\n❌ (D) 每縣市保障1席反而使各選區人口差距擴大，加劇「票票不等值」，而非解決。\n📚 出處：中華民國憲法增修條文第4條（立法委員選舉之席次分配）"
   },
   {
    "n": 34,
@@ -455,7 +488,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "憲法法庭行言詞辯論必須對外公開",
     "大法官違憲審查屬預防性的規範審查"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 憲法訴訟法明定憲法法庭行言詞辯論應公開，以增進程序透明與人民信賴。\n❌ (A) 憲法法庭除法規範憲法審查外，還審理裁判憲法審查、機關爭議、總統副總統彈劾、政黨違憲解散及地方自治保障等案件。\n❌ (B) 憲法訴訟法改採「司法化」審理，以判決方式並得行言詞辯論，不再只以會議方式進行。\n❌ (D) 我國違憲審查屬法規範公布施行後的「事後」審查，並非預防性審查。\n📚 出處：憲法訴訟法（憲法法庭之審理程序、言詞辯論公開）"
   },
   {
    "n": 35,
@@ -468,7 +502,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "第二讀會",
     "程序委員會"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 依立法院議事規則及程序委員會組織規程，議案應先送程序委員會編列議程，提報院會朗讀標題（即一讀）後，交付有關委員會審查。\n❌ (A) 第一讀會是在院會由主席朗讀標題的程序，題幹指的是在此之前負責編列議程的組織。\n❌ (B) 黨團協商是委員會審查後就爭議條文進行協商的機制，不負責編列議程。\n❌ (C) 第二讀會是對委員會審查後議案進行廣泛討論與逐條討論，發生在委員會審查之後。\n📚 出處：立法院議事規則第8條；立法院程序委員會組織規程（議案編列議程）"
   },
   {
    "n": 36,
@@ -481,7 +516,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "observed",
     "released"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 「release」指發行（唱片、電影等），「has released three albums」表示已發行三張專輯，與後面獲獎文意相符。\n❌ (A) 「appeal」意為上訴、吸引、呼籲，不能接專輯作受詞。\n❌ (B) 「suspend」意為暫停、懸掛，「暫停三張專輯」不合文意。\n❌ (C) 「observe」意為觀察、遵守，與歌手發片無關。\n📚 出處：英文字彙／動詞語意（release 發行）"
   },
   {
    "n": 37,
@@ -494,7 +530,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "puzzles",
     "trials"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 「chores」指例行的雜務、家務，在農場每天擠兩次牛奶正是例行工作之一。\n❌ (B) 「problems」意為問題、困難，擠奶是日常工作而非問題。\n❌ (C) 「puzzles」意為謎題、難解之事，與例行工作不符。\n❌ (D) 「trials」意為審判、試驗、考驗，不符合每日固定工作的語意。\n📚 出處：英文字彙／名詞語意（chore 例行雜務）"
   },
   {
    "n": 38,
@@ -507,7 +544,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "tempting",
     "insensitive"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 「terrific」意為極好的，「have a terrific time」表示玩得很愉快，符合與家人共享感恩節大餐的情境。\n❌ (A) 「indecisive」意為猶豫不決的，用來形容人而非時光。\n❌ (C) 「tempting」意為誘人的，不能用來形容「度過的時光」。\n❌ (D) 「insensitive」意為麻木不仁的、不體貼的，用來形容人，與句意不符。\n📚 出處：英文字彙／形容詞語意（have a terrific time）"
   },
   {
    "n": 39,
@@ -520,7 +558,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "combustible",
     "compatible"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 「be compatible with」意為與…相容，新軟體與電腦不相容，因此導致會計系統當機，因果合理。\n❌ (A) 「comprehensible」意為可理解的，「軟體不能被電腦理解」不是慣用說法。\n❌ (B) 「comparable」意為可比較的、相當的，與系統故障無因果關係。\n❌ (C) 「combustible」意為易燃的，與軟體無關。\n📚 出處：英文字彙／形容詞語意（compatible with 相容的）"
   },
   {
    "n": 40,
@@ -533,7 +572,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "reparation",
     "renovation請依下文回答第 41 題至第 45 題Scientists believe they have found help for older people suffering from poor eyesight. The solution is shining a"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 「a letter of recommendation」意為推薦信，學生請教授代為撰寫推薦信，符合情境。\n❌ (A) 「reprobation」意為譴責，請教授寫譴責信不合理。\n❌ (C) 「reparation」意為賠償、補償，與向教授請求的文件不符。\n❌ (D) 「renovation」意為整修、翻新，與信件無關。\n📚 出處：英文字彙／名詞語意（letter of recommendation 推薦信）"
   },
   {
    "n": 41,
@@ -622,7 +662,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "To explain why humor is important and what one can do to be humorous."
    ],
    "psg": "Humor is always good for us. When life is a piece of cake, humor shines like diamonds on the calm ocean. But on the other hand, when the going gets tough, humor turns into a life jacket that keeps us from sinking. People like fun and amusement. Our sense of humor tells others that we are easy to be with and open to all kinds of interaction. In school, a happy and interactive class is open to new ideas and humorous ice-breakers always warm up students. In the workplace, it is humor that keeps the atmosphere light during stressful situations. Also, people who have shared laughter together share a special bond about their relationship. When we are children, we have no difficulty bringing laughter into our lives. We laugh at everything and we play for mere pleasure. As we grow and mature, we slowly cheat ourselves out of the child within us. As a result, our desire for humor and laughter is constant and we try whatever we can to get the lost pleasures of childhood back. It is possible for each one of us to be humorous, but we must have a burning desire to be so. You must want to make others happy as well, just like a humorist. A good humorist learns to interact with his audience. He produces laughter and excitement in the audience. Then he leans back, making as if to let the audience take over. Next he would pretend that it is not he that makes them laugh but they laugh of their own accord. Pretty amazing, isn’t it? Still, what matters most is your intention to be humorous.",
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 全文先說明幽默在生活、學校、職場與人際關係的重要性，再說明如何成為幽默的人（要有強烈意願、學習與觀眾互動），故目的是解釋幽默為何重要及如何變得幽默。\n❌ (A) 職場減壓只是文中舉的一個例子，不是全文主旨。\n❌ (B) 文章沒有談到幽默在人類歷史中的發展。\n❌ (C) 文中只提到小時候容易歡笑，並未建議從幾個月大就培養幽默感。\n📚 出處：英文閱讀測驗／主旨題（文章目的）"
   },
   {
    "n": 47,
@@ -636,7 +677,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "He often wears a life jacket so as to produce laughter and excitement in the audience."
    ],
    "psg": "Humor is always good for us. When life is a piece of cake, humor shines like diamonds on the calm ocean. But on the other hand, when the going gets tough, humor turns into a life jacket that keeps us from sinking. People like fun and amusement. Our sense of humor tells others that we are easy to be with and open to all kinds of interaction. In school, a happy and interactive class is open to new ideas and humorous ice-breakers always warm up students. In the workplace, it is humor that keeps the atmosphere light during stressful situations. Also, people who have shared laughter together share a special bond about their relationship. When we are children, we have no difficulty bringing laughter into our lives. We laugh at everything and we play for mere pleasure. As we grow and mature, we slowly cheat ourselves out of the child within us. As a result, our desire for humor and laughter is constant and we try whatever we can to get the lost pleasures of childhood back. It is possible for each one of us to be humorous, but we must have a burning desire to be so. You must want to make others happy as well, just like a humorist. A good humorist learns to interact with his audience. He produces laughter and excitement in the audience. Then he leans back, making as if to let the audience take over. Next he would pretend that it is not he that makes them laugh but they laugh of their own accord. Pretty amazing, isn’t it? Still, what matters most is your intention to be humorous.",
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 文末提到幽默家會假裝不是他讓觀眾發笑，而是觀眾「of their own accord」（自發地）笑出來，即讓觀眾覺得是自己忍不住笑，而非別人促使。\n❌ (A) 文中未提到幽默家要幫觀眾回想為何不如以往快樂。\n❌ (C) 文中沒有說幽默家會選擇到幽默互動的公司工作。\n❌ (D) 「life jacket」（救生衣）是比喻幽默在困境中的作用，並非幽默家真的穿救生衣。\n📚 出處：英文閱讀測驗／細節題（of one's own accord 自發地）"
   },
   {
    "n": 48,
@@ -650,7 +692,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "Something nice happens."
    ],
    "psg": "Humor is always good for us. When life is a piece of cake, humor shines like diamonds on the calm ocean. But on the other hand, when the going gets tough, humor turns into a life jacket that keeps us from sinking. People like fun and amusement. Our sense of humor tells others that we are easy to be with and open to all kinds of interaction. In school, a happy and interactive class is open to new ideas and humorous ice-breakers always warm up students. In the workplace, it is humor that keeps the atmosphere light during stressful situations. Also, people who have shared laughter together share a special bond about their relationship. When we are children, we have no difficulty bringing laughter into our lives. We laugh at everything and we play for mere pleasure. As we grow and mature, we slowly cheat ourselves out of the child within us. As a result, our desire for humor and laughter is constant and we try whatever we can to get the lost pleasures of childhood back. It is possible for each one of us to be humorous, but we must have a burning desire to be so. You must want to make others happy as well, just like a humorist. A good humorist learns to interact with his audience. He produces laughter and excitement in the audience. Then he leans back, making as if to let the audience take over. Next he would pretend that it is not he that makes them laugh but they laugh of their own accord. Pretty amazing, isn’t it? Still, what matters most is your intention to be humorous.",
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 「the going gets tough」意為情況變得艱難，與前句「life is a piece of cake」（生活很輕鬆）形成對比，且後文說幽默成為不讓我們沉沒的救生衣。\n❌ (A) 「Health is wealth」意為健康就是財富，與上下文無關。\n❌ (B) 「Nothing goes wrong」意為一切順利，與「tough」意思相反。\n❌ (D) 「Something nice happens」意為好事發生，同樣與困境之意相反。\n📚 出處：英文閱讀測驗／詞義推測題（when the going gets tough 情況艱難時）"
   },
   {
    "n": 49,
@@ -664,7 +707,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "Where the most interactive class in the world can be found."
    ],
    "psg": "Humor is always good for us. When life is a piece of cake, humor shines like diamonds on the calm ocean. But on the other hand, when the going gets tough, humor turns into a life jacket that keeps us from sinking. People like fun and amusement. Our sense of humor tells others that we are easy to be with and open to all kinds of interaction. In school, a happy and interactive class is open to new ideas and humorous ice-breakers always warm up students. In the workplace, it is humor that keeps the atmosphere light during stressful situations. Also, people who have shared laughter together share a special bond about their relationship. When we are children, we have no difficulty bringing laughter into our lives. We laugh at everything and we play for mere pleasure. As we grow and mature, we slowly cheat ourselves out of the child within us. As a result, our desire for humor and laughter is constant and we try whatever we can to get the lost pleasures of childhood back. It is possible for each one of us to be humorous, but we must have a burning desire to be so. You must want to make others happy as well, just like a humorist. A good humorist learns to interact with his audience. He produces laughter and excitement in the audience. Then he leans back, making as if to let the audience take over. Next he would pretend that it is not he that makes them laugh but they laugh of their own accord. Pretty amazing, isn’t it? Still, what matters most is your intention to be humorous.",
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 文中只說快樂互動的班級對新想法開放，從未提到世界上最具互動性的班級在哪裡，故未被討論。\n❌ (A) 文中提到幽默感讓人覺得我們容易相處、樂於互動，有討論。\n❌ (B) 文中提到職場中是幽默讓緊張時的氣氛保持輕鬆，有討論。\n❌ (C) 最後一段描述幽默家與觀眾互動、退後讓觀眾接手等技巧，有討論。\n📚 出處：英文閱讀測驗／細節題（NOT 題型）"
   },
   {
    "n": 50,
@@ -678,7 +722,8 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "Upset."
    ],
    "psg": "Humor is always good for us. When life is a piece of cake, humor shines like diamonds on the calm ocean. But on the other hand, when the going gets tough, humor turns into a life jacket that keeps us from sinking. People like fun and amusement. Our sense of humor tells others that we are easy to be with and open to all kinds of interaction. In school, a happy and interactive class is open to new ideas and humorous ice-breakers always warm up students. In the workplace, it is humor that keeps the atmosphere light during stressful situations. Also, people who have shared laughter together share a special bond about their relationship. When we are children, we have no difficulty bringing laughter into our lives. We laugh at everything and we play for mere pleasure. As we grow and mature, we slowly cheat ourselves out of the child within us. As a result, our desire for humor and laughter is constant and we try whatever we can to get the lost pleasures of childhood back. It is possible for each one of us to be humorous, but we must have a burning desire to be so. You must want to make others happy as well, just like a humorist. A good humorist learns to interact with his audience. He produces laughter and excitement in the audience. Then he leans back, making as if to let the audience take over. Next he would pretend that it is not he that makes them laugh but they laugh of their own accord. Pretty amazing, isn’t it? Still, what matters most is your intention to be humorous.",
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 作者肯定幽默的好處，並強調每個人都可能變得幽默、最重要的是有幽默的意願，語氣是鼓勵讀者。\n❌ (A) 「Cruel」意為殘酷的，文中沒有任何冷酷的語氣。\n❌ (C) 「Doubtful」意為懷疑的，作者對幽默的價值十分肯定。\n❌ (D) 「Upset」意為沮喪的，全文語氣正面積極。\n📚 出處：英文閱讀測驗／語氣態度題（tone）"
   }
  ]
 };
