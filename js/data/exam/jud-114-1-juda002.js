@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "行政院若認為修憲機關提出之憲法修正案窒礙難行，得移請修憲機關覆議",
     "修憲機關提出之憲法修正案，須經人民投票複決，始能通過施行"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 依憲法增修條文第12條，憲法修正案由立法院提出，公告半年後，須經中華民國自由地區選舉人投票複決，有效同意票超過選舉人總額半數，才算通過。\n❌ (A) 修憲程序中沒有送監察院人權委員會審查的規定。\n❌ (B) 憲法修正案不必先送憲法法庭審查，由人民複決決定是否通過。\n❌ (C) 覆議是行政院對立法院議決的法律案、預算案、條約案的制衡機制（增修條文第3條），不適用於憲法修正案。\n📚 出處：憲法增修條文第12條（修憲程序）"
   },
   {
    "n": 2,
@@ -39,7 +40,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "一律受補習教育，免繳納學費",
     "一律受補習教育，須繳納學費"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 憲法第160條第2項規定：已逾學齡未受基本教育之國民，一律受補習教育，免納學費。\n❌ (A) 憲法規定「一律」受補習教育，不是由個人自行決定。\n❌ (B) 不是自行決定，也不須繳納學費。\n❌ (D) 雖然是一律受補習教育，但憲法明定免納學費。\n📚 出處：憲法第160條（基本教育與補習教育）"
   },
   {
    "n": 3,
@@ -52,7 +54,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "針對偵查中辯護人在場筆記權等之救濟案，禁止或限制辯護人於訊問時在場、筆記或陳述意見之處分，未賦予被告、犯罪嫌疑人或其辯護人享有向法院聲明不服、請求救濟之機會，違反憲法第 16 條保障訴訟權之意旨",
     "未明文規範被害人（及其法定代理人）於少年保護事件處理程序中得到庭陳述意見，於此範圍內，不符憲法正當法律程序原則之要求，有違憲法保障被害人程序參與權之意旨"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 錯誤。釋字第436號要求軍事審判的終審判決應能向普通法院救濟，軍事審判法隨後修正，讓宣告有期徒刑的案件得以判決違背法令為由向高等法院上訴。大法官沒有宣告此限制違憲，審級救濟範圍屬立法形成空間，所以「與訴訟權意旨有違」的敘述不正確。\n❌ (B) 正確。憲法法庭認為不准公立大學就不續聘教師再申訴決定提起行政訴訟，剝奪了訴訟救濟，牴觸訴訟權。\n❌ (C) 正確。憲法法庭認為偵查中禁止或限制辯護人在場、筆記、陳述意見的處分，若沒有向法院聲明不服的管道，違反訴訟權。\n❌ (D) 正確。釋字第805號宣告少年事件處理法未明定被害人得到庭陳述意見，違反正當法律程序及被害人程序參與權。\n📚 出處：憲法第16條（訴訟權）；司法院釋字第436號、第805號"
   },
   {
    "n": 4,
@@ -65,7 +68,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "隱私權",
     "閱覽卷宗權"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 閱覽卷宗權是訴訟程序中被告或辯護人檢閱卷證的權利，與偵查階段的秘密通訊監察沒有直接關係，所以不受通訊監察直接影響。\n❌ (A) 監聽可能錄到被告自我入罪的陳述，等於繞過訊問程序取得供述，直接影響不自證己罪的緘默權。\n❌ (B) 若監聽被告與律師之間的通訊，會破壞信賴關係，直接影響辯護權。\n❌ (C) 釋字第631號指出，通訊監察直接干預憲法第12條秘密通訊自由及隱私權。\n📚 出處：司法院釋字第631號（通訊監察與秘密通訊自由）；通訊保障及監察法"
   },
   {
    "n": 5,
@@ -78,7 +82,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "以漢族之姓氏習慣否定原住民之身分認定，與原住民之身分認同權有違",
     "由憲法第 22 條及憲法增修條文整體觀察，原住民集體身分認同權亦受憲法保障"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 錯誤。釋字第803號及111年憲判字第4號都指出，原住民族文化權同時具有個人權與集體權的性質，不是只有個人權利。\n❌ (A) 正確。釋字第803號認為狩獵是原住民族利用自然資源的重要傳統，屬文化權保障範圍。\n❌ (C) 正確。111年憲判字第4號認為以從漢姓等姓氏規定否定原住民身分，侵害原住民身分認同權。\n❌ (D) 正確。憲法法庭從憲法第22條及增修條文第10條整體觀察，肯認原住民族集體身分認同權受憲法保障。\n📚 出處：司法院釋字第803號；憲法法庭111年憲判字第4號（原住民身分認同權）；憲法增修條文第10條第11項、第12項"
   },
   {
    "n": 6,
@@ -91,7 +96,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "毒品危害防制條例規定，意圖供製造毒品之用而栽種大麻者，處 5 年以上有期徒刑，未違憲法比例原則，未侵害人身自由",
     "刑法規定之於刑之執行前強制工作處分，就受處分人之人身自由所為限制，違反憲法第 23 條比例原則"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 錯誤。釋字第790號認為栽種大麻一律處5年以上有期徒刑，對情節輕微者沒有減輕刑度的規定，罪刑不相當，違反比例原則，侵害人身自由。\n❌ (A) 正確。釋字第384號等解釋指出，剝奪人身自由應遵循正當法律程序。\n❌ (B) 正確。釋字第775號認為累犯一律加重最低本刑，在不符罪刑相當的個案中過苛，牴觸比例原則。\n❌ (D) 正確。釋字第812號宣告刑前強制工作違反比例原則。\n📚 出處：憲法第8條；司法院釋字第384號、第775號、第790號、第812號"
   },
   {
    "n": 7,
@@ -104,7 +110,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "立法院對於預算案，得於項目中移動增減金額",
     "立法院審議預算案，須受屆期不連續原則之拘束"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 憲法第70條規定，立法院對於行政院所提預算案，不得為增加支出之提議。\n❌ (A) 立法院只能刪減，不能增加支出或修改預算項目。\n❌ (C) 釋字第391號認為，立法院不得在預算項目間移動增減金額，否則等於代替行政院編列預算。\n❌ (D) 立法院職權行使法第13條規定，預算案不受屆期不連續原則拘束。\n📚 出處：憲法第70條；司法院釋字第391號；立法院職權行使法第13條"
   },
   {
    "n": 8,
@@ -117,7 +124,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "涉及各部會共同關係之事項",
     "依法應提出於立法院之國家重要事項"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 院與院間的爭執，是憲法第44條規定由總統召集有關各院院長會商解決，屬總統權限，不在憲法第58條應提行政院會議議決的範圍。\n❌ (A) 憲法第58條規定，應行提出於立法院的法律案、預算案等，須提行政院會議議決。\n❌ (C) 涉及各部會共同關係之事項，依憲法第58條須提行政院會議議決。\n❌ (D) 應提出於立法院的其他重要事項，也屬憲法第58條規定的議決事項。\n📚 出處：憲法第44條、第58條（行政院會議）"
   },
   {
    "n": 9,
@@ -130,7 +138,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "機關權限爭議案件",
     "總統、副總統彈劾案件"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 憲法訴訟法第75條規定，總統、副總統彈劾案件的判決，應本於言詞辯論為之。\n❌ (A) 人民聲請法規範及裁判憲法審查屬一般案件，依憲法訴訟法第25條，判決原則上得不經言詞辯論。\n❌ (B) 法院聲請法規範憲法審查同樣不必然要經言詞辯論。\n❌ (C) 機關權限爭議案件沒有應本於言詞辯論的特別規定。\n📚 出處：憲法訴訟法第25條、第75條（總統副總統彈劾案件）"
   },
   {
    "n": 10,
@@ -143,7 +152,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "依憲法規定，各種選舉應以普通、平等、直接及無記名投票之方法行之",
     "政黨門檻可能使政黨所得選票與獲得分配席次之百分比有差距，而有選票不等值現象，惟大法官解釋仍肯認其合憲性"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 錯誤。修憲條文雖與本文同位階，但釋字第499號、第721號指出，修憲仍受修憲界限拘束（如民主共和國原則、權力分立），並不是只要依修憲程序就當然合憲。\n❌ (B) 正確。釋字第721號認為比例代表制及5%政黨門檻尚未牴觸平等原則。\n❌ (C) 正確。憲法第129條規定選舉以普通、平等、直接及無記名投票之方法行之。\n❌ (D) 正確。釋字第721號承認政黨門檻造成選票不等值，但仍認合憲。\n📚 出處：司法院釋字第499號、第721號；憲法第129條；憲法增修條文第4條"
   },
   {
    "n": 11,
@@ -156,7 +166,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "文化資產保存法將私人建築物指定為古蹟，已逾越所有權人社會責任所應忍受之範圍，國家應給予相當補償",
     "大眾捷運法規定，大眾捷運系統毗鄰地區辦理開發所需之土地，雖非屬捷運交通事業所必需之土地，亦得徵收"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 釋字第813號認為，將私人建築物指定為古蹟，限制所有權人使用收益，已超過社會責任應忍受的範圍，形成特別犧牲，國家應給予相當補償。\n❌ (A) 釋字第400號認為，既成道路成立公用地役關係，國家應依法徵收並給予補償。\n❌ (B) 釋字第516號認為，未於法定期限內發給補償費，原徵收處分失其效力。\n❌ (D) 釋字第743號意旨，徵收必須以公益必要為限，非屬捷運交通事業所必需的土地不得任意徵收用於附屬開發。\n📚 出處：司法院釋字第400號、第516號、第743號、第813號（徵收與特別犧牲補償）"
   },
   {
    "n": 12,
@@ -169,7 +180,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "稅捐僅係為了支應國家普通施政支出而課徵，特別公課則係以特別施政用途為目的而課徵",
     "行政機關縱依立法授權，仍不得就特定範圍納稅義務人給予減輕或免除租稅之優惠措施，始不牴觸憲法平等原則"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 這是大法官一貫見解：主管機關在職權範圍內解釋租稅法律，只要秉持憲法原則與立法意旨，依一般法律解釋方法，就不違反租稅法律主義。\n❌ (A) 稽徵程序的細節性、技術性事項，立法者可以授權以命令規定，只要授權明確。\n❌ (C) 稅捐不只支應一般財政需求，也可兼具政策目的；特別公課是對特定群體課徵、專款專用的公法負擔。\n❌ (D) 行政機關依法律授權，可以對特定納稅義務人給予減免優惠，只要分類合理，不違反平等原則。\n📚 出處：憲法第19條（租稅法律主義）；司法院釋字第420號、第426號（特別公課）"
   },
   {
    "n": 13,
@@ -182,7 +194,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "行政院院長之人事同意權",
     "議決國家重要事項之權"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 增修條文第3條規定行政院院長由總統任命，已取消立法院對行政院院長的同意權。\n❌ (A) 憲法第63條規定立法院有議決法律案之權。\n❌ (B) 憲法第63條規定立法院有議決預算案之權。\n❌ (D) 憲法第63條規定立法院有議決國家其他重要事項之權。\n📚 出處：憲法第63條；憲法增修條文第3條第1項"
   },
   {
    "n": 14,
@@ -195,7 +208,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "須有具體個案始得為審查",
     "人民之聲請審查設有期限限制"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 錯誤。我國有抽象法規審查，例如國家機關或立法委員三分之一以上可聲請法規範憲法審查（憲法訴訟法第47條、第49條），不需要具體個案。\n❌ (A) 正確。違憲審查集中由憲法法庭行使，屬集中制。\n❌ (B) 正確。如上所述，機關及立委聲請屬抽象法規審查。\n❌ (D) 正確。憲法訴訟法第59條規定，人民須在確定終局裁判送達後6個月內聲請。\n📚 出處：憲法訴訟法第47條、第49條、第59條（法規範憲法審查）"
   },
   {
    "n": 15,
@@ -208,7 +222,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "將鄉（鎮、市）改為非地方自治團體",
     "將省諮議會議員之人數縮減為 10 人"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 憲法增修條文第9條第1項規定縣設縣政府，置縣長一人，由縣民選舉之。由內政部指派縣長違憲。\n❌ (A) 增修條文第9條明定縣設縣議會，縣議員由縣民選舉，合憲。\n❌ (C) 憲法沒有保障鄉（鎮、市）的自治地位，立法改為非自治團體屬立法形成空間。\n❌ (D) 增修條文第9條規定省諮議會議員由行政院院長提請總統任命，人數由法律規定，縮減人數合憲。\n📚 出處：憲法增修條文第9條（地方制度）"
   },
   {
    "n": 16,
@@ -221,7 +236,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "乙遭遇普通傷害後失能，並符合勞工保險條例規定之失能給付請領資格，其保險給付請求權，自得請領之日起，因 2 年間不行使而消滅",
     "乙依據勞動基準法向甲公司請領退休金之權利，自退休之次月起，因 2 年間不行使而消滅"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 工資屬一年或不及一年的定期給付債權，依民法第126條，請求權因5年間不行使而消滅。\n❌ (B) 勞動基準法第61條規定，職災補償的受領權，自得受領之日起因2年間不行使而消滅。\n❌ (C) 勞工保險條例第30條規定保險給付請求權時效為5年，不是2年。\n❌ (D) 勞動基準法第58條規定，退休金請求權自退休之次月起因5年間不行使而消滅。\n📚 出處：民法第126條；勞動基準法第58條、第61條；勞工保險條例第30條"
   },
   {
    "n": 17,
@@ -234,7 +250,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "同性性傾向者為社會上孤立而隔絕之少數，並因受刻板印象之影響，久為政治上之弱勢",
     "以性傾向為基礎之差別待遇，應採最嚴格審查標準"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 錯誤。釋字第748號認為以性傾向為分類標準的差別待遇，應採「較為嚴格」的審查標準，不是最嚴格審查。\n❌ (A) 正確。釋字第748號認為憲法第7條所列事項是例示，性傾向仍屬平等權保障範圍。\n❌ (B) 正確。只允許一男一女結婚，使同性伴侶無法結婚，屬以性傾向為分類的差別待遇。\n❌ (C) 正確。這是釋字第748號對同性性傾向者處境的描述。\n📚 出處：司法院釋字第748號（同性婚姻與平等權審查標準）；憲法第7條"
   },
   {
    "n": 18,
@@ -247,7 +264,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "最高法院院長",
     "總統府秘書長"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 憲法第44條規定，總統對於院與院間之爭執，除本憲法有規定者外，得召集有關各院院長會商解決之。\n❌ (B) 國民大會已凍結，憲法也沒有讓國民大會議長調解院際爭執。\n❌ (C) 最高法院院長是審判機關首長，沒有此權限。\n❌ (D) 總統府秘書長只是幕僚長，沒有此權限。\n📚 出處：憲法第44條（院際爭執調解權）"
   },
   {
    "n": 19,
@@ -260,7 +278,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "本罪之規範範圍並不包含「對於非主管或監督之事務」之圖利",
     "公務員圖利他人而未獲得利益者，成立公務員圖利罪之未遂犯"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 錯誤。民國90年修正刑法第131條時刪除了未遂犯規定，圖利他人而未獲得利益者不處罰。\n❌ (A) 正確。本罪以「因而獲得利益」為構成要件，屬結果犯。\n❌ (B) 正確。行為主體限於公務員，屬純正身分犯。\n❌ (C) 正確。現行刑法第131條只處罰「對於主管或監督之事務」圖利；非主管監督事務的圖利規定在貪污治罪條例第6條。\n📚 出處：刑法第131條（公務員圖利罪）；貪污治罪條例第6條"
   },
   {
    "n": 20,
@@ -273,7 +292,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "甲持棍棒欲毆打乙手臂，乙閃開沒有受傷，甲構成傷害未遂罪",
     "未遂的處罰，須著手於犯罪行為之實行而不遂"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 錯誤。刑法第277條普通傷害罪沒有處罰未遂，依刑法第25條第2項，未遂犯以有特別規定者為限，所以甲不構成傷害未遂罪。\n❌ (A) 正確。刑法第25條第2項規定未遂犯之刑「得」按既遂犯之刑減輕，也可以不減輕。\n❌ (B) 正確。甲已著手殺人而未得逞，刑法第271條第2項處罰殺人未遂。\n❌ (D) 正確。刑法第25條第1項規定，已著手於犯罪行為之實行而不遂者為未遂犯。\n📚 出處：刑法第25條（未遂犯）、第271條、第277條"
   },
   {
    "n": 21,
@@ -286,7 +306,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "我國刑法尚無明文規定，仍屬學說主張",
     "實務見解承認原因自由行為之可罰性"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 錯誤。刑法第19條第3項已明文規定：因故意或過失自行招致精神障礙者，不適用不罰或減輕的規定，就是原因自由行為的規定。\n❌ (A) 正確。行為人在飲酒、用藥等原因行為時具有責任能力。\n❌ (B) 正確。結果行為時處於無責任能力狀態，與行為罪責同時原則有緊張關係，所以才需要原因自由行為理論說明可罰性。\n❌ (D) 正確。實務向來承認原因自由行為可罰，94年修法更予明文化。\n📚 出處：刑法第19條第3項（原因自由行為）"
   },
   {
    "n": 22,
@@ -299,7 +320,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "踐行公司簡易合併時，從屬公司之提出異議的股東可以行使股份收買請求權",
     "一旦公司經合併而消滅後，其權利義務亦隨之消滅"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 錯誤。公司法第75條規定，因合併而消滅之公司，其權利義務應由合併後存續或另立之公司承受，並不是隨之消滅。\n❌ (A) 正確。公司法第316條之1第1項規定，股份有限公司相互合併，存續或新設公司以股份有限公司為限。\n❌ (B) 正確。同條項規定，股份有限公司與有限公司合併，存續或新設公司也以股份有限公司為限。\n❌ (C) 正確。公司法第316條之2規定簡易合併時，從屬公司的異議股東可請求公司按公平價格收買股份。\n📚 出處：公司法第75條、第316條之1、第316條之2（公司合併）"
   },
   {
    "n": 23,
@@ -312,7 +334,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "夫妻甲、乙二人責打其子丙",
     "甲、乙間訂立的 B 腳踏車贈與契約"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 拋棄所有權直接使物權消滅，屬處分行為（物權行為）。\n❌ (B) 買賣契約只讓雙方負擔交付與付款的義務，屬負擔行為（債權行為）。\n❌ (C) 責打子女是親權（懲戒權）的事實行為，不是法律行為上的處分行為。\n❌ (D) 贈與契約只使贈與人負擔移轉財產的義務，屬負擔行為（債權行為）。\n📚 出處：民法總則－法律行為之分類（負擔行為與處分行為）；民法第764條"
   },
   {
    "n": 24,
@@ -325,7 +348,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "甲、乙間成立不定期的租賃契約",
     "該租賃契約不生效力"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 民法第422條規定，不動產租賃契約期限逾一年者，應以字據訂立，未以字據訂立者，視為不定期限之租賃。本題口頭約定2年，所以成立不定期租賃。\n❌ (A) 未立字據的效果是「視為不定期租賃」，契約仍有效。\n❌ (B) 租賃契約讓出租人負擔交付租賃物、承租人負擔支付租金的義務，屬債權契約。\n❌ (D) 租賃是諾成契約，雙方意思表示一致即生效力。\n📚 出處：民法第421條、第422條（不動產租賃之方式）"
   },
   {
    "n": 25,
@@ -338,7 +362,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "習慣法來自民間風俗，自無違反民法中公共秩序善良風俗之問題",
     "基於私法自治原理，習慣法不會與憲法上平等原則相牴觸或衝突"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 民法第1條規定：「民事，法律所未規定者，依習慣」，習慣法只有補充效力，不能違反已制定的法律。\n❌ (A) 習慣法除了長久反覆慣行，還要有一般人的法的確信，單純的社會習慣不等於習慣法。\n❌ (C) 民法第2條規定，民事所適用之習慣，以不背於公共秩序或善良風俗者為限。\n❌ (D) 習慣仍可能與平等原則衝突，例如只讓男性子孫繼承的習慣，就曾被認為違反性別平等。\n📚 出處：民法第1條、第2條（法源與習慣法）"
   },
   {
    "n": 26,
@@ -351,7 +376,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "代表傳統社會習慣已完全被近代西方法取代而消失",
     "顯示法律繼受後，臺灣社會仍無法接受使用抵押權"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 「二胎」沿用傳統胎借的名稱，內容卻是日治時期引進的近代抵押權，顯示臺灣在繼受西方法律時，傳統習慣與外來制度交融，正是法律繼受過程的一環。\n❌ (B) 使用傳統名稱不代表社會落後或用錯法律用語，只是習慣稱呼。\n❌ (C) 「二胎」這個名稱仍在使用，傳統習慣並沒有完全消失。\n❌ (D) 二胎借款就是在使用抵押權，表示社會已接受抵押權制度。\n📚 出處：法學緒論－法律繼受與臺灣法律史（日治時期西方法律之引進）"
   },
   {
    "n": 27,
@@ -364,7 +390,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "行政命令之廢止，由總統為之",
     "須行政命令有明顯重大瑕疵者，始生廢止事由"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 中央法規標準法第7條及立法院職權行使法第60條、第62條規定，命令發布後應即送立法院；立法院審查認有違法等情事，經院會議決後通知原機關更正或廢止。\n❌ (A) 依釋字第137號、第216號，法官依法獨立審判，可不適用違法的行政命令，有審查權。\n❌ (C) 中央法規標準法第22條規定，命令之廢止由原發布機關為之。\n❌ (D) 中央法規標準法第21條規定的廢止事由包括機關裁併、情勢變更、法律廢止等，不以有明顯重大瑕疵為限。\n📚 出處：中央法規標準法第7條、第21條、第22條；立法院職權行使法第60條至第62條"
   },
   {
    "n": 28,
@@ -377,7 +404,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "目的解釋",
     "文義解釋"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 歷史解釋是依立法當時的草案、立法理由、會議紀錄等立法資料，探求立法者原意。\n❌ (A) 體系解釋是依條文在整部法律或法秩序中的位置及前後關聯來解釋。\n❌ (C) 目的解釋是從法規所要達成的目的去解釋，不限於立法當時文件。\n❌ (D) 文義解釋是依條文字面意義解釋。\n📚 出處：法學緒論－法律解釋方法（歷史解釋）"
   },
   {
    "n": 29,
@@ -390,7 +418,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "未公開發表之著作原件，除作為買賣之標的或經本人允諾者外，不得作為強制執行之標的",
     "著作財產權專屬於著作人本身，不得任意讓與他人"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 著作權法第20條規定，未公開發表之著作原件及其著作財產權，除作為買賣之標的或經本人允諾者外，不得作為強制執行之標的。\n❌ (A) 著作權法第18條規定，著作人死亡後，其著作人格權視同生存或存續，任何人不得侵害。\n❌ (B) 著作財產權可以讓與，讓與後人格權與財產權就分屬不同人。\n❌ (D) 著作權法第36條規定，著作財產權得全部或部分讓與他人；專屬著作人且不得讓與的是著作人格權（第21條）。\n📚 出處：著作權法第18條、第20條、第21條、第36條"
   },
   {
    "n": 30,
@@ -403,7 +432,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "乙僅得向甲主張損害賠償",
     "乙僅得向 A 主張損害賠償"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 甲因過失侵權須負民法第184條責任；甲是A公司受僱人，在執行職務（送貨）時侵害他人權利，依民法第188條，A公司與甲連帶負損害賠償責任。\n❌ (A) 連帶責任下，乙可以向任一人或兩人同時請求，不限一人。\n❌ (C) 僱用人A公司也要負責，乙不是只能向甲請求。\n❌ (D) 甲本人也要負侵權責任，乙不是只能向A公司請求。\n📚 出處：民法第184條、第188條（僱用人連帶責任）"
   },
   {
    "n": 31,
@@ -416,7 +446,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "dullness",
     "tedium"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 「kaleidoscope」原意是萬花筒，引申為「繽紛多樣的組合」。題意是她的展覽是各種富想像力雕塑與畫作的繽紛組合，吸引了觀眾。\n❌ (B) 「monotony」是單調、千篇一律，和 imaginative、吸引觀眾的語意矛盾。\n❌ (C) 「dullness」是乏味，語意相反。\n❌ (D) 「tedium」是冗長乏味，語意相反。\n📚 出處：英文字彙－名詞語意辨析（kaleidoscope 繽紛多樣）"
   },
   {
    "n": 32,
@@ -429,7 +460,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "meager",
     "insufficient"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 「ample」是充足的、大量的。慷慨的主人為賓客準備了充足的食物和飲料，前後語意一致。\n❌ (B) 「scarce」是稀少的，與 generous 矛盾。\n❌ (C) 「meager」是微薄的、不足的，語意相反。\n❌ (D) 「insufficient」是不足的，語意相反。\n📚 出處：英文字彙－形容詞語意辨析（ample 充足的）"
   },
   {
    "n": 33,
@@ -442,7 +474,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "console",
     "condone"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 「reimburse」是償還、報銷（費用）。交了收據後，公司同意幫我報銷出差旅費，「reimburse 人 for 費用」是固定用法。\n❌ (A) 「subtract」是減去，用於數字運算，不合語意。\n❌ (C) 「console」是安慰，與報銷費用無關。\n❌ (D) 「condone」是寬恕、容忍（不當行為），不合語意。\n📚 出處：英文字彙－動詞語意辨析（reimburse 報銷）"
   },
   {
    "n": 34,
@@ -455,7 +488,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "tame",
     "flexible"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 「tame」是馴服的、溫馴的。即使有適當訓練與照顧，有些野生動物仍無法成為溫馴又親人的同伴，與 affectionate 搭配合理。\n❌ (A) 「fierce」是兇猛的，「無法變兇猛」與前文訓練照顧的語意不合。\n❌ (B) 「seductive」是誘人的，不適合形容動物同伴。\n❌ (D) 「flexible」是有彈性的，與馴化無關。\n📚 出處：英文字彙－形容詞語意辨析（tame 溫馴的）"
   },
   {
    "n": 35,
@@ -468,7 +502,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "restraint",
     "haste"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 「in haste」是匆忙地。匆忙工作常導致本可透過更謹慎方式避免的錯誤，與後半句 careful approach 形成對比。\n❌ (A) 「moderation」是適度、節制，不會導致錯誤。\n❌ (B) 「prudence」是謹慎，正是避免錯誤的方式，語意相反。\n❌ (C) 「restraint」是克制，同樣不會導致錯誤。\n📚 出處：英文字彙－名詞語意辨析（in haste 匆忙）"
   },
   {
    "n": 36,
@@ -481,7 +516,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "condense",
     "coordinate"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 「coordinate」是協調。團隊成員各自貢獻專長，協調彼此努力以有效達成共同目標，語意最通順。\n❌ (A) 「diminish」是減少，與有效達成目標矛盾。\n❌ (B) 「divide」是分開，與 worked together 合作的語意不合。\n❌ (C) 「condense」是濃縮、壓縮，不用於形容協同努力。\n📚 出處：英文字彙－動詞語意辨析（coordinate 協調）"
   },
   {
    "n": 37,
@@ -494,7 +530,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "passionate",
     "obstinate"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 「obstinate」是固執的。「as obstinate as a mule」（像騾子一樣固執）是慣用比喻，且後文說他從不聽別人意見。\n❌ (A) 「approximate」是近似的，不合語意。\n❌ (B) 「intimate」是親密的，與不聽意見無關。\n❌ (C) 「passionate」是熱情的，與不聽意見無關。\n📚 出處：英文字彙－慣用比喻（as stubborn/obstinate as a mule）"
   },
   {
    "n": 38,
@@ -507,7 +544,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "pathetically",
     "fluently"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 「gleefully」是興高采烈地。姪女很喜歡這份生日禮物，所以開心地炫耀，語意相符。\n❌ (B) 「miserably」是悲慘地，與喜歡禮物的情境矛盾。\n❌ (C) 「pathetically」是可憐地，語意不合。\n❌ (D) 「fluently」是流利地，用於說話或語言，不能修飾 showed off 禮物。\n📚 出處：英文字彙－副詞語意辨析（gleefully 興高采烈地）"
   },
   {
    "n": 39,
@@ -520,7 +558,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "barged",
     "banned"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 「be baffled by」是被…難倒、困惑。沒有學生能解開謎題，表示大家都被難倒了。\n❌ (B) 「bail」是保釋或舀水，被動語意不合。\n❌ (C) 「barge」是闖入、亂撞，不合語意。\n❌ (D) 「ban」是禁止，學生被謎題禁止不合邏輯。\n📚 出處：英文字彙－形近字辨析（baffle 使困惑）"
   },
   {
    "n": 40,
@@ -533,7 +572,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "prevented",
     "preempted請依下文回答第 41 題至第 45 題：The world renowned Songkran, much celebrated on April 13th each year, is the Thai New Year’s national day. In order"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 「prompt 人 to V」是促使某人做某事。迫近的雷雨促使我們趕快收拾東西、找室內避雨，語意與句型都相符。\n❌ (A) 「promote」是促進、升遷，不接「人 to 做某事」表示促使。\n❌ (C) 「prevent」是阻止，句型應為 prevent 人 from V-ing，且語意相反。\n❌ (D) 「preempt」是先發制人、搶先取得，不合語意。\n📚 出處：英文字彙－形近字辨析（prompt sb. to do sth. 促使）"
   },
   {
    "n": 41,
@@ -622,7 +662,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "Measures for Keeping Bees from Becoming Endangered."
    ],
    "psg": "Pollinators, such as bees, butterflies, and birds, contribute roughly $500 billion a year to global food production. Being the primary pollinators of most wild plants and many crops, bees are particularly crucial to both ecosystem stability and agricultural productivity. However, bee populations have been on the decline worldwide over the years, which has captured the attention of scientists, governments, media, and the general public. Several anthropogenic drivers have been associated with declining bee populations, such as disturbances of their natural habitats as result of agricultural intensifications and urbanization, climate change, pesticides, and management practices. Bees’ habitat loss and fragmentation are considered a major driver of their declines. Besides, climate changes in temperature and rainfall can cause significant alterations in natural habitats, thus reducing their suitability for wild bee populations. Pesticides have received much attention for their potential effects on bees. In a recent study, the research group reviews important agrochemicals with demonstrated deleterious effects on eusocial bees. Using artificial intelligence tools, the researchers explore how pesticide exposure contributes to declines in populations of honey bees, bumble bees, and stingless bees. Still, many knowledge gaps remain. Future studies should continue to increase their focus and sophistication when tackling questions concerning the declining bee populations associated with the pesticide contamination. However, little research attention has been given to potential effects of management techniques on bee declines. Not until recently, a group of researchers has addressed the importance of improving beekeeping techniques and conservation strategies to avoid reduction of genetic diversity in both managed and wild honey bees. They conclude that artificial and natural selection are needed to maintain genetic diversity in honey bees to combat, for example, the bee susceptibility to pathogens. However, more research needs to be conducted on potential effects of management techniques on bee declines. It is important to emphasize that scientific efforts alone are not enough. Additional strategies should be encouraged, including improvements of environmental education programs, changes in public awareness about wild bees through appropriate media coverage, and improvements in dialogue between scientists, industry, stakeholders, and legislators. Only comprehensive approaches, discussed by different societal actors, will result in efficient and long-term strategies to reduce the decline of wild bee populations.",
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 全文從蜜蜂數量減少談起，接著依序說明棲地流失、氣候變遷、農藥、管理技術等人為原因，主軸是蜜蜂減少的原因，最適合作為標題。\n❌ (A) 棲地只是原因之一，且全文討論的是蜜蜂，不是所有授粉者的棲地。\n❌ (C) 授粉者對糧食生產的貢獻只在第一段開頭提到，是引言。\n❌ (D) 保護措施只在最後一段提及，不是全文重點。\n📚 出處：英文閱讀測驗－主旨題（標題判斷）"
   },
   {
    "n": 47,
@@ -636,7 +677,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "Researchers are trying to prove damaging effects of pesticides on bee populations."
    ],
    "psg": "Pollinators, such as bees, butterflies, and birds, contribute roughly $500 billion a year to global food production. Being the primary pollinators of most wild plants and many crops, bees are particularly crucial to both ecosystem stability and agricultural productivity. However, bee populations have been on the decline worldwide over the years, which has captured the attention of scientists, governments, media, and the general public. Several anthropogenic drivers have been associated with declining bee populations, such as disturbances of their natural habitats as result of agricultural intensifications and urbanization, climate change, pesticides, and management practices. Bees’ habitat loss and fragmentation are considered a major driver of their declines. Besides, climate changes in temperature and rainfall can cause significant alterations in natural habitats, thus reducing their suitability for wild bee populations. Pesticides have received much attention for their potential effects on bees. In a recent study, the research group reviews important agrochemicals with demonstrated deleterious effects on eusocial bees. Using artificial intelligence tools, the researchers explore how pesticide exposure contributes to declines in populations of honey bees, bumble bees, and stingless bees. Still, many knowledge gaps remain. Future studies should continue to increase their focus and sophistication when tackling questions concerning the declining bee populations associated with the pesticide contamination. However, little research attention has been given to potential effects of management techniques on bee declines. Not until recently, a group of researchers has addressed the importance of improving beekeeping techniques and conservation strategies to avoid reduction of genetic diversity in both managed and wild honey bees. They conclude that artificial and natural selection are needed to maintain genetic diversity in honey bees to combat, for example, the bee susceptibility to pathogens. However, more research needs to be conducted on potential effects of management techniques on bee declines. It is important to emphasize that scientific efforts alone are not enough. Additional strategies should be encouraged, including improvements of environmental education programs, changes in public awareness about wild bees through appropriate media coverage, and improvements in dialogue between scientists, industry, stakeholders, and legislators. Only comprehensive approaches, discussed by different societal actors, will result in efficient and long-term strategies to reduce the decline of wild bee populations.",
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 第三段說明農藥受到關注，研究者檢視有害農藥並以 AI 工具探究農藥暴露如何造成蜂群減少，重點是研究者正在找出並證明農藥對蜜蜂的危害。\n❌ (A) 「最近一項研究」只是段落中的一個例子，是細節而非主旨。\n❌ (B) 使用 AI 工具是研究方法的細節，不是段落主旨。\n❌ (C) 段末提到仍需更多研究，只是補充說明，不是整段重點。\n📚 出處：英文閱讀測驗－段落主旨題"
   },
   {
    "n": 48,
@@ -650,7 +692,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "Changes in public awareness about wild bees can help reduce their declines."
    ],
    "psg": "Pollinators, such as bees, butterflies, and birds, contribute roughly $500 billion a year to global food production. Being the primary pollinators of most wild plants and many crops, bees are particularly crucial to both ecosystem stability and agricultural productivity. However, bee populations have been on the decline worldwide over the years, which has captured the attention of scientists, governments, media, and the general public. Several anthropogenic drivers have been associated with declining bee populations, such as disturbances of their natural habitats as result of agricultural intensifications and urbanization, climate change, pesticides, and management practices. Bees’ habitat loss and fragmentation are considered a major driver of their declines. Besides, climate changes in temperature and rainfall can cause significant alterations in natural habitats, thus reducing their suitability for wild bee populations. Pesticides have received much attention for their potential effects on bees. In a recent study, the research group reviews important agrochemicals with demonstrated deleterious effects on eusocial bees. Using artificial intelligence tools, the researchers explore how pesticide exposure contributes to declines in populations of honey bees, bumble bees, and stingless bees. Still, many knowledge gaps remain. Future studies should continue to increase their focus and sophistication when tackling questions concerning the declining bee populations associated with the pesticide contamination. However, little research attention has been given to potential effects of management techniques on bee declines. Not until recently, a group of researchers has addressed the importance of improving beekeeping techniques and conservation strategies to avoid reduction of genetic diversity in both managed and wild honey bees. They conclude that artificial and natural selection are needed to maintain genetic diversity in honey bees to combat, for example, the bee susceptibility to pathogens. However, more research needs to be conducted on potential effects of management techniques on bee declines. It is important to emphasize that scientific efforts alone are not enough. Additional strategies should be encouraged, including improvements of environmental education programs, changes in public awareness about wild bees through appropriate media coverage, and improvements in dialogue between scientists, industry, stakeholders, and legislators. Only comprehensive approaches, discussed by different societal actors, will result in efficient and long-term strategies to reduce the decline of wild bee populations.",
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 第四段明說「little research attention has been given to potential effects of management techniques」，管理技術的影響很少被研究，所以「已被充分研究」不符文意。\n❌ (A) 第二段說棲地流失與破碎化被認為是主要原因，正確。\n❌ (C) 第三段說農藥暴露造成蜂群減少，正確。\n❌ (D) 最後一段說改變大眾對野生蜂的認識是應鼓勵的策略，有助減緩減少，正確。\n📚 出處：英文閱讀測驗－細節判斷題（NOT true）"
   },
   {
    "n": 49,
@@ -664,7 +707,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "Dissatisfactions"
    ],
    "psg": "Pollinators, such as bees, butterflies, and birds, contribute roughly $500 billion a year to global food production. Being the primary pollinators of most wild plants and many crops, bees are particularly crucial to both ecosystem stability and agricultural productivity. However, bee populations have been on the decline worldwide over the years, which has captured the attention of scientists, governments, media, and the general public. Several anthropogenic drivers have been associated with declining bee populations, such as disturbances of their natural habitats as result of agricultural intensifications and urbanization, climate change, pesticides, and management practices. Bees’ habitat loss and fragmentation are considered a major driver of their declines. Besides, climate changes in temperature and rainfall can cause significant alterations in natural habitats, thus reducing their suitability for wild bee populations. Pesticides have received much attention for their potential effects on bees. In a recent study, the research group reviews important agrochemicals with demonstrated deleterious effects on eusocial bees. Using artificial intelligence tools, the researchers explore how pesticide exposure contributes to declines in populations of honey bees, bumble bees, and stingless bees. Still, many knowledge gaps remain. Future studies should continue to increase their focus and sophistication when tackling questions concerning the declining bee populations associated with the pesticide contamination. However, little research attention has been given to potential effects of management techniques on bee declines. Not until recently, a group of researchers has addressed the importance of improving beekeeping techniques and conservation strategies to avoid reduction of genetic diversity in both managed and wild honey bees. They conclude that artificial and natural selection are needed to maintain genetic diversity in honey bees to combat, for example, the bee susceptibility to pathogens. However, more research needs to be conducted on potential effects of management techniques on bee declines. It is important to emphasize that scientific efforts alone are not enough. Additional strategies should be encouraged, including improvements of environmental education programs, changes in public awareness about wild bees through appropriate media coverage, and improvements in dialogue between scientists, industry, stakeholders, and legislators. Only comprehensive approaches, discussed by different societal actors, will result in efficient and long-term strategies to reduce the decline of wild bee populations.",
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 「disturbances of their natural habitats」指農業集約化與都市化對蜜蜂自然棲地的干擾、破壞，「disruptions」（破壞、擾亂）意思最接近。\n❌ (A) 「disclosures」是揭露，不合語意。\n❌ (B) 「disengagements」是脫離、解除，不合語意。\n❌ (D) 「dissatisfactions」是不滿，不合語意。\n📚 出處：英文閱讀測驗－字義題（同義字替換）"
   },
   {
    "n": 50,
@@ -678,7 +722,8 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "Group scientific efforts are key to keeping wild bees from becoming endangered."
    ],
    "psg": "Pollinators, such as bees, butterflies, and birds, contribute roughly $500 billion a year to global food production. Being the primary pollinators of most wild plants and many crops, bees are particularly crucial to both ecosystem stability and agricultural productivity. However, bee populations have been on the decline worldwide over the years, which has captured the attention of scientists, governments, media, and the general public. Several anthropogenic drivers have been associated with declining bee populations, such as disturbances of their natural habitats as result of agricultural intensifications and urbanization, climate change, pesticides, and management practices. Bees’ habitat loss and fragmentation are considered a major driver of their declines. Besides, climate changes in temperature and rainfall can cause significant alterations in natural habitats, thus reducing their suitability for wild bee populations. Pesticides have received much attention for their potential effects on bees. In a recent study, the research group reviews important agrochemicals with demonstrated deleterious effects on eusocial bees. Using artificial intelligence tools, the researchers explore how pesticide exposure contributes to declines in populations of honey bees, bumble bees, and stingless bees. Still, many knowledge gaps remain. Future studies should continue to increase their focus and sophistication when tackling questions concerning the declining bee populations associated with the pesticide contamination. However, little research attention has been given to potential effects of management techniques on bee declines. Not until recently, a group of researchers has addressed the importance of improving beekeeping techniques and conservation strategies to avoid reduction of genetic diversity in both managed and wild honey bees. They conclude that artificial and natural selection are needed to maintain genetic diversity in honey bees to combat, for example, the bee susceptibility to pathogens. However, more research needs to be conducted on potential effects of management techniques on bee declines. It is important to emphasize that scientific efforts alone are not enough. Additional strategies should be encouraged, including improvements of environmental education programs, changes in public awareness about wild bees through appropriate media coverage, and improvements in dialogue between scientists, industry, stakeholders, and legislators. Only comprehensive approaches, discussed by different societal actors, will result in efficient and long-term strategies to reduce the decline of wild bee populations.",
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 第一段指出授粉者每年對全球糧食生產貢獻約5000億美元，蜜蜂又是多數作物的主要授粉者，可推論蜂群減少會損害全球糧食生產。\n❌ (B) 文中只說氣候變遷會改變棲地，沒有說控制氣候變遷就能解決棲地流失（棲地流失還有農業與都市化等原因）。\n❌ (C) 文中說人工與自然選擇都需要，沒有說人工選擇取代自然選擇。\n❌ (D) 最後一段明說光靠科學努力不夠，需要社會各方的綜合方案。\n📚 出處：英文閱讀測驗－推論題"
   }
  ]
 };
