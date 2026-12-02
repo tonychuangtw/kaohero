@@ -877,6 +877,32 @@
     "jud-110-1-judc005"
    ],
    "holdAssets": true
+  },
+  {
+   "name": "109 年司法特考（司法／調查局／海巡）",
+   "pids": [
+    "jud-109-1-juda001",
+    "jud-109-1-juda002",
+    "jud-109-1-juda003",
+    "jud-109-1-juda004",
+    "jud-109-1-juda005",
+    "jud-109-1-judb001",
+    "jud-109-1-judb002",
+    "jud-109-1-judb003",
+    "jud-109-1-judb004",
+    "jud-109-1-judb006",
+    "jud-109-1-judb007",
+    "jud-109-1-judb008",
+    "jud-109-1-judb009",
+    "jud-109-1-judb010",
+    "jud-109-1-judb011",
+    "jud-109-1-judb012",
+    "jud-109-1-judc002",
+    "jud-109-1-judc003",
+    "jud-109-1-judc004",
+    "jud-109-1-judc005"
+   ],
+   "holdAssets": true
   }
  ],
  "done": [
@@ -1017,32 +1043,6 @@
   }
  ],
  "preparing": [
-  {
-   "name": "109 年司法特考（司法／調查局／海巡）",
-   "pids": [
-    "jud-109-1-juda001",
-    "jud-109-1-juda002",
-    "jud-109-1-juda003",
-    "jud-109-1-juda004",
-    "jud-109-1-juda005",
-    "jud-109-1-judb001",
-    "jud-109-1-judb002",
-    "jud-109-1-judb003",
-    "jud-109-1-judb004",
-    "jud-109-1-judb006",
-    "jud-109-1-judb007",
-    "jud-109-1-judb008",
-    "jud-109-1-judb009",
-    "jud-109-1-judb010",
-    "jud-109-1-judb011",
-    "jud-109-1-judb012",
-    "jud-109-1-judc002",
-    "jud-109-1-judc003",
-    "jud-109-1-judc004",
-    "jud-109-1-judc005"
-   ],
-   "holdAssets": true
-  },
   {
    "name": "108 年司法特考（司法／調查局／海巡）",
    "pids": [
