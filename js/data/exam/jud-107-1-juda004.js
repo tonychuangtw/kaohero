@@ -1,0 +1,679 @@
+/* 107 年　三等　綜合法政知識與英文（50 題）
+   試題與標準答案為考選部考畢試題查詢平臺公開資料；解析為本站自撰。 */
+window.APP_EXAM_PAPERS = window.APP_EXAM_PAPERS || {};
+window.APP_EXAM_PAPERS['jud-107-1-juda004'] = {
+ "id": "jud-107-1-juda004",
+ "cat": "civil",
+ "exam": "jud",
+ "stage": 1,
+ "roc": 107,
+ "nth": 1,
+ "code": "107130",
+ "subj": "juda004",
+ "title": "107 年　三等　綜合法政知識與英文",
+ "subjName": "綜合法政知識與英文",
+ "src": "考選部考畢試題查詢平臺公開之試題與標準答案",
+ "mins": 60,
+ "qs": [
+  {
+   "n": 1,
+   "pt": 1,
+   "type": "single",
+   "q": "依憲法本文之規定，下列何者專屬由「中央立法並執行」？",
+   "o": [
+    "郵政電政",
+    "公用徵收",
+    "合作事業",
+    "警察制度"
+   ],
+   "a": 0
+  },
+  {
+   "n": 2,
+   "pt": 1,
+   "type": "single",
+   "q": "依司法院大法官解釋，以新聞及電視方式表達意見，屬於憲法所保障之何種權利？",
+   "o": [
+    "言論自由",
+    "出版自由",
+    "著作自由",
+    "通訊自由"
+   ],
+   "a": 0
+  },
+  {
+   "n": 3,
+   "pt": 1,
+   "type": "single",
+   "q": "依據司法院釋字第 603 號解釋，大法官認為「請領國民身分證，應捺指紋並錄存」之規定應屬違憲，係因該條規定侵害何種基本權？",
+   "o": [
+    "資訊隱私權",
+    "人身自由權",
+    "秘密通訊自由",
+    "財產權"
+   ],
+   "a": 0
+  },
+  {
+   "n": 4,
+   "pt": 1,
+   "type": "single",
+   "q": "甲為慶祝其成年，租用臺鐵專用車廂與親朋好友聚會同樂，是否須經主管機關許可？",
+   "o": [
+    "屬室內遊行，須先經許可",
+    "屬室外集會，須先經許可",
+    "屬室內集會，毋須先經許可",
+    "屬室外遊行，毋須先經許可"
+   ],
+   "a": 2
+  },
+  {
+   "n": 5,
+   "pt": 1,
+   "type": "single",
+   "q": "人民有依法律納稅之義務，下列敘述何者錯誤？",
+   "o": [
+    "國家對國民徵稅之行為，係對國民財產權之干預",
+    "稅法之解釋應本於租稅法律主義之精神，依各該法律之立法目的，衡酌經濟上之意義及實質課稅之公平原則為之",
+    "課稅原因事實之有無及有關證據之證明力如何，亦屬於租稅法律主義之範圍",
+    "稅捐係人民之負擔，基於負擔平等原則，稅捐之徵收合乎稅捐公平原則"
+   ],
+   "a": 2
+  },
+  {
+   "n": 6,
+   "pt": 1,
+   "type": "single",
+   "q": "依憲法規定及相關司法院大法官解釋，有關國家賠償之敘述，下列何者錯誤？",
+   "o": [
+    "立法機關有制定有關國家賠償法律之義務",
+    "立法機關得針對人民請求國家賠償之要件為合理之裁量，但應符合憲法上之比例原則",
+    "憲法第 24 條規定無法直接作為人民向國家請求賠償之法律基礎",
+    "立法者針對有審判或追訴職務之公務員，因執行職務侵害人民自由或權利之國家賠償要件為特別規定，已逾越立法裁量之範圍"
+   ],
+   "a": 3
+  },
+  {
+   "n": 7,
+   "pt": 1,
+   "type": "single",
+   "q": "下列何者得對總統、副總統提出彈劾案？",
+   "o": [
+    "行政院",
+    "立法院",
+    "監察院",
+    "司法院"
+   ],
+   "a": 1
+  },
+  {
+   "n": 8,
+   "pt": 1,
+   "type": "single",
+   "q": "有關行政一體原則之敘述，下列何者錯誤？",
+   "o": [
+    "行政必須有整體之考量，無論如何分工，最終仍須歸屬最高行政首長統籌指揮監督",
+    "行政一體原則在憲法上之依據如憲法第 53 條：「行政院為國家最高行政機關」之規定",
+    "獨立機關是將原行政院所掌理特定領域之行政事務從層級式行政體制獨立而出，因此無行政一體原則之適用",
+    "行政一體原則之目的在於促進行政機關間之合作，提升效能，並使具有一體性之國家有效運作"
+   ],
+   "a": 2
+  },
+  {
+   "n": 9,
+   "pt": 1,
+   "type": "single",
+   "q": "下列何者行政院不得刪減，但得加註意見，編入中央政府總預算案，送立法院審議？",
+   "o": [
+    "總統府所提出之年度國安概算",
+    "司法院所提出之年度司法概算",
+    "監察院所提出之年度監察概算",
+    "考試院所提出之年度考試概算"
+   ],
+   "a": 1
+  },
+  {
+   "n": 10,
+   "pt": 1,
+   "type": "single",
+   "q": "依憲法及增修條文之規定，下列有關監察委員之敘述，何者錯誤？",
+   "o": [
+    "享有言論免責權",
+    "對違法失職之公務人員得提出彈劾案",
+    "依據法律獨立行使職權",
+    "禁止執行律師業務"
+   ],
+   "a": 0
+  },
+  {
+   "n": 11,
+   "pt": 1,
+   "type": "single",
+   "q": "有關行政命令之敘述，下列何者正確？",
+   "o": [
+    "中央法規標準法規定之行政命令與行政程序法規定之種類均相同",
+    "中央法規標準法規定之行政命令包括職權命令",
+    "中央法規標準法規定之行政命令包括職務命令",
+    "行政程序法規定之行政命令包括職權命令"
+   ],
+   "a": 1
+  },
+  {
+   "n": 12,
+   "pt": 1,
+   "type": "single",
+   "q": "關於地方行政機關與地方立法機關之組織，下列敘述何者正確？",
+   "o": [
+    "直轄市政府與直轄市議會之組織，由行政院擬訂準則",
+    "縣（市）政府與縣（市）議會之組織，由內政部擬訂準則，報行政院核定",
+    "鄉（鎮、市）公所與鄉（鎮、市）民代表會之組織，由縣（市）擬訂準則，報內政部核定",
+    "直轄市山地原住民區公所與區民代表會之組織，由直轄市政府擬訂準則，報內政部核定"
+   ],
+   "a": 1
+  },
+  {
+   "n": 13,
+   "pt": 1,
+   "type": "single",
+   "q": "主管機關為整頓市容，不論房屋是否危及公共安全，凡有礙都市觀瞻者一律依都市更新條例要求民眾拆屋重建，此舉違反下列何種原則？",
+   "o": [
+    "誠實信用原則",
+    "依法行政原則",
+    "信賴保護原則",
+    "比例原則"
+   ],
+   "a": 3
+  },
+  {
+   "n": 14,
+   "pt": 1,
+   "type": "single",
+   "q": "關於職權命令之敘述，下列何者錯誤？",
+   "o": [
+    "行政程序法於命令之類型設有明文規定",
+    "內政部曾透過職權命令管制玩具槍且事後被宣告違憲",
+    "若職權命令欠缺法律授權卻涉及人民權利之限制，即違反法律保留",
+    "職權命令之性質雖頗受爭議但實務上仍不乏運用之實例"
+   ],
+   "a": 0
+  },
+  {
+   "n": 15,
+   "pt": 1,
+   "type": "single",
+   "q": "甲以其所有土地設定地上權於乙，乙將取得之地上權設定權利抵押權於丙。丙欲拋棄權利抵押權時，應對誰為拋棄之意思表示？",
+   "o": [
+    "甲",
+    "乙",
+    "甲、乙",
+    "只須拋棄對物之占有"
+   ],
+   "a": 1
+  },
+  {
+   "n": 16,
+   "pt": 1,
+   "type": "single",
+   "q": "A 被 B 駕車撞傷。住院期間，由親友無償看護。關於 B 的賠償責任，下列敘述何者正確？",
+   "o": [
+    "因親友是無償看護，所以 A 並無損害，因此 B 也無須賠償",
+    "A 雖然無損害，但 B 應向親友賠償一般看護費用",
+    "B 必須賠償一般看護費用給 A",
+    "A 必須將損害賠償請求權讓與親友"
+   ],
+   "a": 2
+  },
+  {
+   "n": 17,
+   "pt": 1,
+   "type": "single",
+   "q": "下列何者非屬刑法學理上所稱之授權公務員？",
+   "o": [
+    "辦理公證業務之司法院所屬民間公證人",
+    "辦理律師懲戒之律師懲戒委員會的律師",
+    "辦理法官評鑑之法官評鑑委員會的律師",
+    "辦理法律諮詢之縣市政府義務扶助律師"
+   ],
+   "a": 3
+  },
+  {
+   "n": 18,
+   "pt": 1,
+   "type": "single",
+   "q": "關於有限公司之資訊，下列何者非屬於任何人得向主管機關申請查閱或抄錄之事項？",
+   "o": [
+    "股東之姓名或名稱、住所或居所",
+    "各股東之出資額",
+    "非現金出資所抵繳之股款",
+    "經理人姓名"
+   ],
+   "a": 2
+  },
+  {
+   "n": 19,
+   "pt": 1,
+   "type": "single",
+   "q": "依全民健康保險法之規定，關於被保險人之敘述，下列何者錯誤？",
+   "o": [
+    "公、民營事業、機構之受僱者為第一類被保險人",
+    "無一定雇主或自營作業而參加職業工會者為第一類被保險人",
+    "具有被保險人資格者，並不得以眷屬身分投保",
+    "雇主或自營業主為第一類被保險人"
+   ],
+   "a": 1
+  },
+  {
+   "n": 20,
+   "pt": 1,
+   "type": "single",
+   "q": "依性別工作平等法第 27 條之規定，受僱者或求職者因性騷擾受有損害者，下列何者正確？",
+   "o": [
+    "由雇主及行為人連帶負損害賠償責任",
+    "由雇主單獨負賠償責任",
+    "由行為人單獨負賠償責任",
+    "先向行為人求償，無法獲得賠償時，再向雇主求償"
+   ],
+   "a": 0
+  },
+  {
+   "n": 21,
+   "pt": 1,
+   "type": "single",
+   "q": "依臺灣地區與大陸地區人民關係條例，除經有關機關認有特殊考量必要外，若臺灣地區人民在大陸地區設有戶籍或領用大陸地區護照，下列何者錯誤？",
+   "o": [
+    "喪失臺灣地區人民身分",
+    "喪失臺灣地區人民身分所負之責任及義務",
+    "喪失擔任軍職、公職權利",
+    "喪失臺灣地區人民在臺灣地區選舉、罷免、創制、複決權利"
+   ],
+   "a": 1
+  },
+  {
+   "n": 22,
+   "pt": 1,
+   "type": "single",
+   "q": "對於大陸地區人民經許可進入臺灣地區者，非在臺灣地區設有戶籍滿十年，不得擔任公務人員，依相關司法院大法官解釋，下列何者正確？",
+   "o": [
+    "兩岸目前仍處於分治與對立之狀態，政治、經濟與社會等體制未有重大之本質差異",
+    "原設籍大陸地區人民設籍臺灣地區未滿十年者，對自由民主憲政體制認識與其他臺灣地區人民容有差異",
+    "原設籍大陸地區人民融入臺灣社會毋需經過任何適應期間",
+    "原設籍大陸地區人民於擔任公務人員時普遍獲得人民對其所行使公權力之信賴，毋需有長時間之培養"
+   ],
+   "a": 1
+  },
+  {
+   "n": 23,
+   "pt": 1,
+   "type": "single",
+   "q": "依臺灣地區與大陸地區人民關係條例規定，有關臺灣地區人民之敘述，下列何者錯誤？",
+   "o": [
+    "在臺灣地區出生，其父母均為臺灣地區人民，或一方為臺灣地區人民，一方為大陸地區人民者",
+    "在臺灣地區出生，其父母均為大陸地區人民者",
+    "在大陸地區出生，其父母均為臺灣地區人民，未在大陸地區設有戶籍或領用大陸地區護照者",
+    "在大陸地區出生，其父母一方為臺灣地區人民，一方為大陸地區人民，未在大陸地區設有戶籍或領用大陸地區護照，並於出生後一年內在臺灣地區設有戶籍者"
+   ],
+   "a": 1
+  },
+  {
+   "n": 24,
+   "pt": 1,
+   "type": "single",
+   "q": "進入臺灣地區之大陸地區人民受強制出境處分，內政部移民署依一定條件得暫予收容，下列何種條件錯誤？",
+   "o": [
+    "有相關旅行證件",
+    "有事實足認有行方不明、逃逸或不願自行出境之虞",
+    "於境外遭通緝",
+    "非予收容顯難強制出境"
+   ],
+   "a": 0
+  },
+  {
+   "n": 25,
+   "pt": 1,
+   "type": "single",
+   "q": "針對中國大陸於民國 107 年 2 月 28 日發布「關於促進兩岸經濟文化交流合作的若干措施」（對臺 31 項措施），行政院提出八大強臺策略，下列何者錯誤？",
+   "o": [
+    "提升學研人才獎勵、強化新創發展動能",
+    "強化員工獎酬工具、優化醫事人員工作環境",
+    "加強保護公務秘密、強化產業創新升級",
+    "擴大股市動能及國際能見度、加強發展影視產業"
+   ],
+   "a": 2
+  },
+  {
+   "n": 26,
+   "pt": 1,
+   "type": "single",
+   "q": "依臺灣地區與大陸地區人民關係條例，下列何種情形大陸地區人民得申請在臺灣地區定居？",
+   "o": [
+    "臺灣地區人民之直系血親及配偶，年齡在七十歲以上、十二歲以下者",
+    "民國 34 年前，因兵役關係滯留大陸地區之臺籍軍人及其配偶",
+    "民國 76 年 11 月 1 日後，因船舶故障、海難或其他不可抗力之事由滯留大陸地區，且在臺灣地區原有戶籍之漁民或船員",
+    "民國 38 年政府遷臺前，因作戰或執行特種任務被俘之前國軍官兵及其配偶"
+   ],
+   "a": 0
+  },
+  {
+   "n": 27,
+   "pt": 1,
+   "type": "single",
+   "q": "民國 107 年 7 月 2 日起正式施行之「大陸委員會組織法」，下列敘述何者正確？",
+   "o": [
+    "置副主任委員二至三人",
+    "廢除常務副主任委員",
+    "增加特任副主任委員",
+    "廢除特任副主任委員"
+   ],
+   "a": 3
+  },
+  {
+   "n": 28,
+   "pt": 1,
+   "type": "single",
+   "q": "有關我國憲法與兩岸關係相關法規敘述，下列何者正確？",
+   "o": [
+    "民國 81 年廢止動員戡亂臨時條款",
+    "憲法本文規定，自由地區與大陸地區間人民權利義務關係及其他事務之處理，得以行政命令為特別之規定",
+    "臺灣地區與大陸地區人民關係條例中，大陸地區是指臺灣地區以外之中華民國領土",
+    "臺灣地區與大陸地區人民關係條例中，臺灣地區是指臺灣、澎湖、金門、馬祖及釣魚台"
+   ],
+   "a": 2
+  },
+  {
+   "n": 29,
+   "pt": 1,
+   "type": "single",
+   "q": "民國 107 年中國大陸修改憲法，有關國家主席與副主席之任期，下列敘述何者正確？",
+   "o": [
+    "中華人民共和國主席、副主席每屆任期與全國人民代表大會每屆任期相同",
+    "中華人民共和國主席、副主席每屆任期與全國人民代表大會每屆任期相同，連續任職不得超過兩屆",
+    "中華人民共和國主席、副主席每屆任期與全國人民代表大會每屆任期相同，連續任職不得超過三屆",
+    "中華人民共和國主席、副主席每屆任期與全國人民代表大會每屆任期相同，必要時得增加一屆"
+   ],
+   "a": 0
+  },
+  {
+   "n": 30,
+   "pt": 1,
+   "type": "single",
+   "q": "中國大陸最高的行政機關是那一個機關？",
+   "o": [
+    "國家主席",
+    "全國人民代表大會常務委員會",
+    "國務院",
+    "中共中央政治局常務委員會"
+   ],
+   "a": 2
+  },
+  {
+   "n": 31,
+   "pt": 1,
+   "type": "single",
+   "q": "To reach an _____ result from the medication, you have to follow the doctor’s instruction without fail.",
+   "o": [
+    "optimal",
+    "exclusive",
+    "elevated",
+    "alternative"
+   ],
+   "a": 0
+  },
+  {
+   "n": 32,
+   "pt": 1,
+   "type": "single",
+   "q": "Your apartment looks shabby. A _____ is what it needs if you want to sell it for a better price.",
+   "o": [
+    "renovation",
+    "malfunction",
+    "construction",
+    "detection"
+   ],
+   "a": 0
+  },
+  {
+   "n": 33,
+   "pt": 1,
+   "type": "single",
+   "q": "That friends have meals together without talking to each other but playing with their own cell phone is a _____often seen in modern society.",
+   "o": [
+    "description",
+    "cosmopolitan",
+    "phenomenon",
+    "confrontation"
+   ],
+   "a": 2
+  },
+  {
+   "n": 34,
+   "pt": 1,
+   "type": "single",
+   "q": "Large cities are usually overcrowded and dirty; _____, they tend to have high crime rates.",
+   "o": [
+    "instead",
+    "nevertheless",
+    "in addition",
+    "for example"
+   ],
+   "a": 2
+  },
+  {
+   "n": 35,
+   "pt": 1,
+   "type": "single",
+   "q": "He is a(n) _____ popular and successful singer who has won four Grammy awards.",
+   "o": [
+    "ignorantly",
+    "meticulously",
+    "prosperously",
+    "overwhelmingly"
+   ],
+   "a": 3
+  },
+  {
+   "n": 36,
+   "pt": 1,
+   "type": "single",
+   "q": "Because the topic of business is so broad, it’s helpful to _____ in on one aspect: management.",
+   "o": [
+    "fix",
+    "zero",
+    "focus",
+    "zip"
+   ],
+   "a": 1
+  },
+  {
+   "n": 37,
+   "pt": 1,
+   "type": "single",
+   "q": "Many farmers tend to be more _____ in their crop range and include exotic fruit and vegetables.",
+   "o": [
+    "rigid",
+    "diverse",
+    "suspicious",
+    "conservative"
+   ],
+   "a": 1
+  },
+  {
+   "n": 38,
+   "pt": 1,
+   "type": "single",
+   "q": "In some African countries, scarring is considered a rite of _____, symbolizing a child turning into an adult.",
+   "o": [
+    "anniversary",
+    "passage",
+    "compassion",
+    "regression"
+   ],
+   "a": 1
+  },
+  {
+   "n": 39,
+   "pt": 1,
+   "type": "single",
+   "q": "Rio de Janeiro, the capital city of Brazil, is a_____ city full of life and energy.",
+   "o": [
+    "capable",
+    "desolate",
+    "barren",
+    "vibrant"
+   ],
+   "a": 3
+  },
+  {
+   "n": 40,
+   "pt": 1,
+   "type": "single",
+   "q": "David got Type A influenza last week. After resting and taking medicine for a week, he should be back_____ inno time.",
+   "o": [
+    "on hand",
+    "on his feet",
+    "under the weather",
+    "with conscience請依下文回答第 41 至 45 題：As birds awaken the early risers at dawn on the farm, one person is already up; in fact, he hasn’t even been to bed."
+   ],
+   "a": 1
+  },
+  {
+   "n": 41,
+   "pt": 1,
+   "type": "single",
+   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "o": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "a": 2,
+   "needfig": true,
+   "fig": "img/q/107130_401_0416_41.webp"
+  },
+  {
+   "n": 42,
+   "pt": 1,
+   "type": "single",
+   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "o": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "a": 1,
+   "needfig": true,
+   "fig": "img/q/107130_401_0416_42.webp"
+  },
+  {
+   "n": 43,
+   "pt": 1,
+   "type": "single",
+   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "o": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "a": 0,
+   "needfig": true,
+   "fig": "img/q/107130_401_0416_43.webp"
+  },
+  {
+   "n": 44,
+   "pt": 1,
+   "type": "single",
+   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "o": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "a": 2,
+   "needfig": true,
+   "fig": "img/q/107130_401_0416_44.webp"
+  },
+  {
+   "n": 45,
+   "pt": 1,
+   "type": "single",
+   "q": "A. funeral ＿＿＿ B. wedding ＿＿＿ C. baptism ＿＿＿ D. opening請依下文回答第 46 至 50 題：One of the fastest growing industries around the globe is the creative and cultural industries. The industries",
+   "o": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "needfig": true,
+   "fig": "img/q/107130_401_0416_45.webp",
+   "a": 0
+  },
+  {
+   "n": 46,
+   "pt": 1,
+   "type": "single",
+   "q": "What is the rhetorical mode employed in this passage?",
+   "o": [
+    "Exposition",
+    "Narration",
+    "Persuasion",
+    "Classification"
+   ],
+   "a": 0
+  },
+  {
+   "n": 47,
+   "pt": 1,
+   "type": "single",
+   "q": "Which following definition of the creative and cultural industries corresponds closely to the UK’s version?",
+   "o": [
+    "They involve an imitation of knowledge and skills in order to open up possibilities for trades and businesses.",
+    "They require originality, skill and talent that can create jobs and generate revenues with the activation ofintellectual property.",
+    "They entail creativity and culture that inspire individual talent and skills to develop social welfare.",
+    "They use intellectual property to protect personal knowledge and skills in order to gain profits in the market."
+   ],
+   "a": 1
+  },
+  {
+   "n": 48,
+   "pt": 1,
+   "type": "single",
+   "q": "Which sector listed below is part of the creative and cultural industries?",
+   "o": [
+    "Transportation",
+    "Manufacturing",
+    "Web Services",
+    "Video Games"
+   ],
+   "a": 3
+  },
+  {
+   "n": 49,
+   "pt": 1,
+   "type": "single",
+   "q": "What is the secret lying behind the successful story of PiLi International?",
+   "o": [
+    "Its outstanding performance of the traditional puppet shows.",
+    "Its innovative adaptation of the puppets as main characters in a film.",
+    "Its notable merchandising of the puppets into popular culture figures.",
+    "Its productive integration of the old and the new into the puppet shows."
+   ],
+   "a": 3
+  },
+  {
+   "n": 50,
+   "pt": 1,
+   "type": "single",
+   "q": "In which aspect does PiLi International set a good example for other industries to look up to?",
+   "o": [
+    "Its successful implementation of promotion strategies.",
+    "Its cutting-edge conversion of the traditional puppet shows.",
+    "Its profitable marketing of the traditional puppet shows.",
+    "Its wise utilization of contemporary cultural asset."
+   ],
+   "a": 2
+  }
+ ]
+};
