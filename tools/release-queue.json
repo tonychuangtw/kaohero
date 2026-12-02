@@ -917,6 +917,24 @@
     "jud-108-1-judc005"
    ],
    "holdAssets": true
+  },
+  {
+   "name": "107 年司法特考（司法／調查局／海巡）",
+   "pids": [
+    "jud-107-1-juda001",
+    "jud-107-1-juda002",
+    "jud-107-1-juda003",
+    "jud-107-1-juda004",
+    "jud-107-1-judb001",
+    "jud-107-1-judb002",
+    "jud-107-1-judb003",
+    "jud-107-1-judb004",
+    "jud-107-1-judc002",
+    "jud-107-1-judc003",
+    "jud-107-1-judc004",
+    "jud-107-1-judc005"
+   ],
+   "holdAssets": true
   }
  ],
  "done": [
@@ -1062,24 +1080,6 @@
   }
  ],
  "preparing": [
-  {
-   "name": "107 年司法特考（司法／調查局／海巡）",
-   "pids": [
-    "jud-107-1-juda001",
-    "jud-107-1-juda002",
-    "jud-107-1-juda003",
-    "jud-107-1-juda004",
-    "jud-107-1-judb001",
-    "jud-107-1-judb002",
-    "jud-107-1-judb003",
-    "jud-107-1-judb004",
-    "jud-107-1-judc002",
-    "jud-107-1-judc003",
-    "jud-107-1-judc004",
-    "jud-107-1-judc005"
-   ],
-   "holdAssets": true
-  },
   {
    "name": "106 年司法特考（司法／調查局／海巡）",
    "pids": [
