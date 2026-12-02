@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "定期選舉",
     "權力分立原則"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 定期選舉讓國家權力取得民主正當性，也讓人民能定期問責，屬於民主國原則，不是法治國原則的內涵。\n❌ (A) 依法行政（法律優位、法律保留）是法治國原則的核心內涵。\n❌ (B) 法治國的目的在保障人民基本權，基本權保障屬於法治國原則（實質法治國）。\n❌ (D) 權力分立可以避免權力集中、保障人民自由，屬於法治國原則的組織面內涵。\n📚 出處：憲法基本原則——法治國原則與民主國原則之區分（釋字第499號）"
   },
   {
    "n": 2,
@@ -39,7 +40,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "國家應規劃土地利用，開發農業資源，促成農業之工業化",
     "土地價值非因施以勞力資本而增加者，應由國家徵收土地增值稅，歸人民共享之"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 憲法第143條第2項規定，附著於土地之礦及經濟上可供公眾利用之天然力屬於國家所有，「不因人民取得土地所有權而受影響」。人民取得土地所有權，並不會連帶取得礦產所有權。\n❌ (A) 符合憲法第143條第1項：私有土地應照價納稅，政府並得照價收買。\n❌ (C) 符合憲法第146條：國家應運用科學技術，規劃土地利用，開發農業資源，促成農業之工業化。\n❌ (D) 符合憲法第143條第3項：土地價值非因施以勞力資本而增加者，應由國家徵收土地增值稅，歸人民共享之。\n📚 出處：憲法第143條、第146條（基本國策——國民經濟：土地政策）"
   },
   {
    "n": 3,
@@ -52,7 +54,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "往來國內各地",
     "本國人及外國人入境"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 外國人沒有入境我國的憲法權利，國家可以依主權裁量是否准許；本國人入境也必須具有戶籍等要件（釋字第558號：在臺灣地區有戶籍的國民入境不須許可，無戶籍者仍可依法限制）。因此「入境」所受限制最大。\n❌ (A) 設定住居所是居住遷徙自由的核心，原則上自由，只能依第23條例外限制。\n❌ (B) 出境原則上自由（釋字第443號、第454號），限制須有法律依據。\n❌ (C) 在國內各地往來遷徙屬於最基本的遷徙自由，所受限制最小。\n📚 出處：憲法第10條（居住遷徙自由）；司法院釋字第558號、第454號、第443號"
   },
   {
    "n": 4,
@@ -65,7 +68,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "針對言論內容所做的管制規定，應與針對言論的時間與地點所做的管制規定，採相同的審查標準",
     "憲法對於言論自由之應有保障，僅針對積極權利行使之表意自由，不包括消極的不為表意之自由"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 釋字第617號指出，性言論的表現與性資訊的流通，無論是否出於營利目的，都受憲法對言論及出版自由的保障；國家只能在符合比例原則的範圍內加以限制。\n❌ (A) 焚燒旗幟屬於「象徵性言論」，以行為表達意見，仍受言論自由保障。\n❌ (C) 內容管制應採較嚴格的審查標準，非針對內容的時間、地點、方式管制則採較寬鬆的標準，兩者不同（釋字第445號）。\n❌ (D) 釋字第577號、第656號明白表示，言論自由包括積極表意自由與消極不表意自由。\n📚 出處：憲法第11條（言論自由）；司法院釋字第617號、第577號、第445號"
   },
   {
    "n": 5,
@@ -78,7 +82,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "生存權",
     "適足居住權"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 低收入戶生活扶助的目的是讓經濟弱勢者維持最低限度的生活，屬於國家保障人民生存的社會給付，對應憲法第15條的生存權及第155條的社會救助。\n❌ (A) 工作權保障的是選擇與從事職業的自由，和領取生活扶助無直接關係。\n❌ (B) 人身自由（憲法第8條）保障人民身體不受非法逮捕拘禁，與社會救助無關。\n❌ (D) 適足居住權偏重住宅保障，不是生活扶助主要涉及的權利。\n📚 出處：憲法第15條（生存權）、第155條（社會救助）；社會救助法"
   },
   {
    "n": 6,
@@ -91,7 +96,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "法律明確性原則",
     "平等原則"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 釋字第485號認為，國軍老舊眷村改建條例給予原眷戶的優惠，不考慮受益人的經濟狀況與實際需要，給付明顯過度，超出達成目的所必要的限度，違反憲法第7條的平等原則。\n❌ (A) 該條例本身就是法律，問題不在欠缺法律依據。\n❌ (B) 本號解釋並非以信賴保護原則作為違憲理由。\n❌ (C) 本號解釋並非指摘規定內容不明確。\n📚 出處：司法院釋字第485號（社會給付與平等原則）；憲法第7條"
   },
   {
    "n": 7,
@@ -104,7 +110,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "稅捐稽徵之程序，應以法律定之，除有明確之法律授權，不得以命令為不同規定",
     "給予人民減免稅捐之優惠，非增加人民負擔，得由稅捐機關逕以命令定之"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 租稅法律主義也適用於減免稅捐：減稅、免稅的優惠同樣涉及租稅公平，必須有法律或法律明確授權的依據，稅捐機關不得自行以命令創設或擴張（釋字第210號、第415號）。\n❌ (A) 符合憲法第19條及釋字第217號：租稅構成要件應以法律定之。\n❌ (B) 納稅主體、稅目、稅基、稅率等都屬於法律應規定的事項。\n❌ (C) 釋字第640號指出，稽徵程序涉及人民權利義務，除非有明確授權，不得以命令作不同規定。\n📚 出處：憲法第19條（租稅法律主義）；司法院釋字第217號、第210號、第640號"
   },
   {
    "n": 8,
@@ -117,7 +124,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "對汽車肇事駕駛人強制實施血液酒精濃度測試，構成身體權及資訊隱私權之重大限制",
     "以子女是否從原住民身分之父或母姓氏，為取得原住民身分之要件，侵害憲法第 22 條保障之原住民身分認同權"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 釋字第802號認為，入出國及移民法禁止跨國（境）婚姻媒合要求或期約報酬，雖然限制了工作權及契約自由，但是為了維護婚姻的本質與防止物化女性，手段合乎比例原則，屬於合憲，並沒有違憲。\n❌ (B) 釋字第791號指出，刑法通姦罪限制了憲法第22條保障的性自主權。\n❌ (C) 111年憲判字第1號認定，對肇事駕駛人強制採血測酒精濃度，是對身體權及資訊隱私權的重大限制。\n❌ (D) 111年憲判字第4號認定，以從原住民父或母之姓作為取得原住民身分的要件，侵害原住民身分認同權。\n📚 出處：憲法第22條（概括基本權）；司法院釋字第802號、第791號；憲法法庭111年憲判字第1號、第4號"
   },
   {
    "n": 9,
@@ -130,7 +138,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "為保護少年人格權，國家負有特別保護義務",
     "寵物因他人侵害致死，亦屬對飼主人格權之侵害"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 寵物在民法上仍屬於「物」，寵物被他人害死，飼主受侵害的是財產權（所有權），並不構成飼主人格權的侵害。\n❌ (A) 釋字第399號肯認姓名權屬於人格權的一種。\n❌ (B) 釋字第509號、656號指出，名譽權的保障是在維護個人人格的完整。\n❌ (C) 釋字第664號、第805號指出，國家對少年人格權負有特別的保護義務。\n📚 出處：憲法第22條（人格權）；司法院釋字第399號、第509號、第664號；民法第184條"
   },
   {
    "n": 10,
@@ -143,7 +152,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "得對總統身體進行鑑定",
     "總統無於他人刑事案件為證人之義務"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 釋字第627號指出，刑事豁免權只是暫時不能對總統進行刑事訴追；發現總統有犯罪嫌疑時，仍得為必要的證據保全，只是不得限制總統的人身自由或妨礙其執行職務。\n❌ (B) 因他人刑事案件，仍然可以對總統進行證據調查與證據保全，只是不得妨礙總統職權的正常行使。\n❌ (C) 釋字第627號明白表示，不得對總統的身體進行搜索或鑑定。\n❌ (D) 總統在他人刑事案件中仍負有作證義務，只是可以在其指定的場所訊問。\n📚 出處：司法院釋字第627號（總統刑事豁免權）；憲法第52條"
   },
   {
    "n": 11,
@@ -156,7 +166,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "總統任命考試院考試委員",
     "總統發布審計長免職之命令"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 憲法第37條規定總統依法公布法律、發布命令，須經行政院院長副署。增修條文排除副署的範圍不包括公布法律，所以仍須副署。\n❌ (B) 增修條文第2條第2項明定，解散立法院的命令無須行政院院長副署。\n❌ (C) 考試委員是經立法院同意任命的人員，任免命令無須副署（增修第2條第2項）。\n❌ (D) 審計長同樣是經立法院同意任命的人員，任免命令無須副署。\n📚 出處：憲法第37條；憲法增修條文第2條第2項（副署制度）"
   },
   {
    "n": 12,
@@ -169,7 +180,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "不信任案不得於為其他特定事項召開之立法院臨時會提出",
     "憲法第 69 條僅規範立法院臨時會召開之程序，並未限制臨時會得審議之事項"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 釋字第735號指出，憲法第69條並未限制臨時會可以審議的事項，所以即使是為了其他特定事項召開的臨時會，也可以提出不信任案。\n❌ (A) 憲法第69條第1款：總統咨請，立法院得開臨時會。\n❌ (B) 憲法第69條第2款：立法委員4分之1以上請求，得開臨時會。\n❌ (D) 這正是釋字第735號的見解：第69條只規範召開程序，不限制審議事項。\n📚 出處：憲法第69條（立法院臨時會）；司法院釋字第735號"
   },
   {
    "n": 13,
@@ -182,7 +194,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "檢察官",
     "懲戒法院法官"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 憲法第80條所稱的「法官」指從事審判的人。檢察官雖然在司法程序中扮演重要角色，但檢察體系實行檢察一體、受上級指揮監督，不屬於第80條審判獨立適用的對象（釋字第13號、第392號）。\n❌ (A) 行政法院法官從事行政訴訟審判，適用審判獨立。\n❌ (B) 大法官行使憲法審判權，屬於第80條所稱法官（釋字第601號）。\n❌ (D) 懲戒法院法官從事懲戒審判，適用審判獨立。\n📚 出處：憲法第80條（審判獨立）；司法院釋字第13號、第392號、第601號"
   },
   {
    "n": 14,
@@ -195,7 +208,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "已明文規定於憲法訴訟法第 55 條",
     "法院於審理案件時，得認定命令為違憲而逕行拒絕適用"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 釋字第371、572、590號只允許法院就應適用的「法律」聲請解釋；判例並不包括在內。而且判例制度在108年已經廢除，憲法訴訟法第55條同樣只限於法律位階的法規範。\n❌ (A) 憲法訴訟法施行前，法官聲請釋憲的依據確實是這三號解釋。\n❌ (C) 憲法訴訟法第55條已經明定法院在審理案件時，可以就應適用的法律聲請判決。\n❌ (D) 法官可以依自己的法律見解，不適用違憲違法的命令（釋字第137號、第216號）。\n📚 出處：憲法訴訟法第55條（法院聲請法規範憲法審查）；司法院釋字第371號、第572號、第590號、第216號"
   },
   {
    "n": 15,
@@ -208,7 +222,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "憲法除明定專屬中央立法之事項外，並同時明定有專屬地方，且中央不得干預之立法或執行事項",
     "監督地方自治之中央主管機關依地方制度法規定，就牴觸中央法律之自治法規，得函告無效或不予核定"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 憲法第107條至第110條列舉了中央專屬事項以及中央、省、縣的立法執行事項，但並沒有規定「專屬地方且中央不得干預」的事項。全國一致的事務，中央仍然可以立法規範（憲法法庭111年憲判字第6號）。\n❌ (A) 憲法第107條至第110條及增修條文第9條，確實分別規定了中央、省、縣的權限。\n❌ (B) 憲法第118條規定直轄市的自治以法律定之，憲法沒有直接列舉直轄市的自治事項。\n❌ (D) 地方制度法第30條規定，牴觸中央法律的自治法規無效，由主管機關函告無效或不予核定。\n📚 出處：憲法第107條至第111條、第118條（中央與地方權限）；地方制度法第30條"
   },
   {
    "n": 16,
@@ -221,7 +236,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "司法解釋",
     "學理解釋"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 由行政機關（主管機關農業部）在執行法律時，對法律用語所作的解釋或公告定義，屬於行政解釋。\n❌ (A) 立法解釋是由立法機關在法律中自行解釋用語（例如定義條款）。\n❌ (C) 司法解釋是由法院或憲法法庭在裁判、解釋中作成。\n❌ (D) 學理解釋是學者依法理所作的解釋，沒有拘束力。\n📚 出處：法學緒論——法律解釋的種類（有權解釋：立法、行政、司法解釋；學理解釋）"
   },
   {
    "n": 17,
@@ -234,7 +250,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "自營作業者",
     "實際從事勞動之雇主"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 派遣勞工與派遣事業單位之間成立勞動契約，受雇主指揮監督提供勞務並領取工資，屬於勞動基準法的勞工（勞基法第2條第1款、第7款至第9款）。\n❌ (A) 受委任工作者（例如公司經理人）與公司間是委任關係，不是勞動契約，不適用勞基法。\n❌ (C) 自營作業者自己承擔經營風險，沒有雇主，不屬於勞工。\n❌ (D) 雇主就算實際從事勞動，仍然是雇主身分，不是受僱的勞工。\n📚 出處：勞動基準法第2條（勞工、雇主、派遣勞工之定義）"
   },
   {
    "n": 18,
@@ -247,7 +264,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "對於通姦及相姦之追訴、審判過程，對個人之隱私權干預程度重大",
     "國家權力介入婚姻，可能會對於婚姻關係產生負面影響"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 釋字第791號審查時認為，通姦罪對於維護婚姻忠誠「尚有助於目的之達成」，並非完全沒有嚇阻效果；違憲的原因在於手段過度侵害、損益失衡。所以「無法產生嚇阻效力」不符合解釋意旨。\n❌ (B) 解釋指出通姦雖然違反婚姻忠誠義務，但對公益損害不明顯，國家不一定要用刑罰處理。\n❌ (C) 解釋指出追訴審判過程對個人隱私的干預極為重大。\n❌ (D) 解釋指出刑罰介入反而可能對婚姻關係產生負面影響。\n📚 出處：司法院釋字第791號（通姦罪違憲）；比例原則"
   },
   {
    "n": 19,
@@ -260,7 +278,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "解除職務",
     "調任非主管職務"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 地方制度法第78條第1項第1款規定，直轄市長等地方行政首長涉犯內亂、外患、貪污治罪條例之罪，「經判決確定」者，由行政院解除職務。\n❌ (A) 「停止職權」適用於第一審判處有期徒刑以上等尚未確定的情況。\n❌ (B) 「休職」是公務員懲戒處分的一種，不是地方制度法對確定判決的處置方式。\n❌ (D) 地方制度法沒有「調任非主管職務」的規定，民選首長也不能被調任。\n📚 出處：地方制度法第78條（地方首長停職）、第79條（解除職務）"
   },
   {
    "n": 20,
@@ -273,7 +292,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "法規範之涵義於個案中不得由適當組成、立場公正之機構決定",
     "只要法規範意義非難以理解，為受規範者可預見，可經由司法審查加以確認，即不違反法律明確性原則"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 釋字第432號、第521號等建立的判準是：法律規定的意義非難以理解，受規範者可以預見，並可經由司法審查加以確認，就不違反法律明確性原則。\n❌ (A) 立法者可以視規範對象的情形，使用不確定法律概念或概括條款，並不當然違反明確性原則。\n❌ (B) 行政程序法第95條規定，行政處分除法規另有要式規定外，可以用書面、言詞或其他方式作成。\n❌ (C) 釋字第432號指出，法規涵義可以在個案中由適當組成、立場公正的機構（例如懲戒機關）認定。\n📚 出處：司法院釋字第432號、第521號（法律明確性原則）；行政程序法第95條"
   },
   {
    "n": 21,
@@ -286,7 +306,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "考試委員",
     "國家通訊傳播委員會主任委員"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 國家通訊傳播委員會（NCC）是依照國家通訊傳播委員會組織法設立的獨立機關，獨立行使職權的依據是法律（釋字第613號），憲法及增修條文並沒有明文規定。\n❌ (A) 憲法增修條文第7條第5項明定監察委員須超出黨派，依據法律獨立行使職權。\n❌ (B) 憲法第80條明定法官須超出黨派，依據法律獨立審判。\n❌ (C) 憲法第88條明定考試委員須超出黨派，依據法律獨立行使職權。\n📚 出處：憲法第80條、第88條；憲法增修條文第7條第5項；司法院釋字第613號（獨立機關）"
   },
   {
    "n": 22,
@@ -299,7 +320,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "刑法第 47 條第 1 項之規定累犯不分情節，一律加重最低本刑，不符憲法罪刑相當原則",
     "累犯加重本刑之規定，與憲法意旨有違，自司法院釋字第 775 號解釋公布之日起失其效力"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 釋字第775號並未宣告累犯加重規定全部失效：刑法第47條第1項只是「於個案不分情節一律加重最低本刑」的部分不符罪刑相當原則，要求相關機關在2年內修法，修法前由法院視情節裁量是否加重。自公布日起失效的只有刑法第48條前段。\n❌ (A) 解釋認定第48條前段（裁判確定後發覺累犯而更定其刑）違反一事不再理原則。\n❌ (B) 解釋認為累犯加重本刑是針對行為人的再犯惡性，不涉及一行為不二罰。\n❌ (C) 解釋認定不分情節一律加重最低本刑，不符罪刑相當原則。\n📚 出處：司法院釋字第775號（累犯）；刑法第47條、第48條"
   },
   {
    "n": 23,
@@ -312,7 +334,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "無期徒刑不得假釋",
     "有期徒刑執行未滿六個月者，不得假釋"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 刑法第77條第2項第1款規定，有期徒刑執行未滿6個月者，不適用假釋。\n❌ (A) 刑法第33條規定主刑共有五種：死刑、無期徒刑、有期徒刑、拘役、罰金，選項漏掉拘役。\n❌ (B) 刑法第36條第2項規定，褫奪公權是褫奪為公務員及為公職候選人的資格，不包括選舉人資格。\n❌ (C) 刑法第77條第1項規定，無期徒刑執行逾25年、有悛悔實據者，可以假釋。\n📚 出處：刑法第33條（主刑）、第36條（褫奪公權）、第77條（假釋）"
   },
   {
    "n": 24,
@@ -325,7 +348,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "若丙擅自重製Ａ作品集的其中一篇個別作品，僅侵害該個別作品之著作權，未侵害甲的權利",
     "若丁擅自重製整本Ａ作品集，僅侵害各該個別作品之著作權，未侵害甲的權利"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 擅自重製整本A作品集，不僅侵害各篇個別作品的著作權，也重製了甲在選擇與編排上具創作性的編輯著作，同樣侵害甲的著作權。\n❌ (A) 著作權法第7條：就資料的選擇及編排具有創作性者為編輯著作，以獨立的著作保護。\n❌ (B) 第7條第2項規定，編輯著作的保護不影響所收編著作的著作權，所以出版時需要同時取得甲及各著作權人的同意。\n❌ (C) 只重製其中一篇作品，沒有利用到甲在選擇編排上的創作，只侵害該篇作品的著作權。\n📚 出處：著作權法第7條（編輯著作）"
   },
   {
    "n": 25,
@@ -338,7 +362,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "財產權",
     "身分法益"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 慰撫金是非財產上損害的賠償，依民法第18條第2項，只有在法律有特別規定時才能請求。財產權受侵害屬於財產上損害，只能請求財產上的損害賠償，不能請求慰撫金。\n❌ (A) 民法第195條第1項明列自由權受不法侵害可以請求慰撫金。\n❌ (B) 民法第195條第1項規定其他人格法益受侵害而情節重大者，可以請求慰撫金。\n❌ (D) 民法第195條第3項規定，不法侵害基於父母、子女或配偶關係的身分法益而情節重大者，準用之。\n📚 出處：民法第18條、第195條（非財產上損害賠償）"
   },
   {
    "n": 26,
@@ -351,7 +376,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "甲與乙育有一子 A，甲乙離婚後，由甲行使親權，乙僅有會面交往權；乙每月均有給付 A 子扶養費；甲再婚後，未經乙同意，將 A 出養給新配偶丙",
     "甲婚前育有一子 A，甲、乙結婚後，乙收養 A，乙與 A 相差 15 歲"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 7歲以上未成年人被收養，依民法第1076條之2第2項應得法定代理人同意；違反時，依第1079條之5第1項，被收養者的法定代理人可以請求法院撤銷收養。\n❌ (B) 乙之子A是甲的表兄弟，與甲同輩，收養為子女屬輩分不相當，違反第1073條之1，依第1079條之4無效。\n❌ (C) 依第1076條之1，子女被收養應得父母雙方同意；乙有盡扶養義務，不符但書例外，違反時依第1079條之4無效。\n❌ (D) 依第1073條，夫妻一方收養他方子女時，收養者應長於被收養者16歲以上；相差15歲違反規定，依第1079條之4無效。\n📚 出處：民法親屬編——收養之要件與效力（第1073條至第1079條之5）"
   },
   {
    "n": 27,
@@ -364,7 +390,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "動產占有之始為善意並無過失者，取得時效期間為 5 年",
     "地上權亦得準用取得時效之規定"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 取得時效有中斷的規定。依民法第771條，占有人自行中止占有、變為不以所有之意思占有，或其占有被侵奪等情形，取得時效中斷。\n❌ (A) 民法第770條：未登記之不動產，占有之始為善意並無過失者，取得時效期間為10年。\n❌ (C) 民法第768條之1：動產占有之始為善意並無過失者，取得時效期間為5年。\n❌ (D) 民法第772條規定，所有權以外的財產權（例如地上權）準用取得時效的規定。\n📚 出處：民法第768條至第772條（取得時效）"
   },
   {
    "n": 28,
@@ -377,7 +404,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "人之行為能力，始於出生，終於心智喪失時",
     "人之行為能力，以非死產者為限，視為有行為能力，並由其自然血親之生父，代其行使法律行為"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 這是刑法第1條前段規定的罪刑法定原則：行為之處罰，以行為時之法律有明文規定者為限。\n❌ (B) 刑法第2條第2項規定，沒收與非拘束人身自由的保安處分，適用裁判時的法律；選項說沒收適用行為時法律並不正確。\n❌ (C) 民法第6條規定的是「權利能力」始於出生、終於死亡；行為能力依年齡及有無受監護宣告而定。\n❌ (D) 民法第7條是胎兒以將來非死產者為限，視為既已出生，涉及的是權利能力，而且也沒有由生父代為行使的規定。\n📚 出處：刑法第1條、第2條（罪刑法定與從舊從輕）；民法第6條、第7條、第12條、第13條"
   },
   {
    "n": 29,
@@ -390,7 +418,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "童養媳婚姻",
     "神聖婚姻（一夫一妻、一生一世之婚姻型態）"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 清治時期臺灣依漢人習慣法，有招贅、納妾、童養媳等多種婚姻型態，並沒有強調一夫一妻、一生一世的「神聖婚姻」型態；一夫一妻制是日治後期及民法施行後才逐步確立。\n❌ (A) 招贅婚（招夫、招婿）是清代臺灣常見的婚姻型態。\n❌ (B) 清代允許男子納妾，妾婚姻是當時存在的婚姻型態。\n❌ (C) 童養媳（媳婦仔）在清代臺灣民間相當普遍。\n📚 出處：臺灣法律史——清治時期的家族與婚姻習慣"
   },
   {
    "n": 30,
@@ -403,7 +432,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "自治條例所規定之罰則僅限罰鍰，不得處以勒令停工或停止營業等不利益處分",
     "自治條例經地方行政機關公布後，應報中央各該主管機關轉立法院備查"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 地方制度法第25條、第26條：自治條例經地方立法機關通過，由各該地方行政機關公布，並應分別冠以各該地方自治團體的名稱（例如臺北市、新北市○○自治條例）。\n❌ (B) 地方制度法第26條第3項：罰鍰最高以新臺幣10萬元為限，並得規定連續處罰，不是不得連續處罰。\n❌ (C) 同條第3項也允許勒令停工、停止營業、吊扣執照等其他種類的行政罰。\n❌ (D) 依第26條第4項，自治條例視情形報行政院、中央各該主管機關或上級政府核定或備查，不是轉立法院備查。\n📚 出處：地方制度法第25條、第26條（自治條例）"
   },
   {
    "n": 31,
@@ -416,7 +446,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "expatriate",
     "extensive"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 「expiry date」意思是「有效期限、到期日」，句意是：用牛奶前要先看有效期限，確定還新鮮。\n❌ (A) 「expert」是「專家」，「expert date」不通。\n❌ (C) 「expatriate」是「旅居國外的人」，不能修飾 date。\n❌ (D) 「extensive」是「廣泛的」，和牛奶是否新鮮無關。\n📚 出處：英文字彙——複合名詞 expiry date（有效期限）"
   },
   {
    "n": 32,
@@ -429,7 +460,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "irradiating",
     "intimidating"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 「irrigate」意思是「灌溉」，「irrigate farmland」即灌溉農田。句意：歐洲人到達時，美國西南部的印第安人已經灌溉農田好幾世紀了。\n❌ (B) 「inveigle」是「哄騙、誘騙」，受詞應該是人，不能用在農田。\n❌ (C) 「irradiate」是「照射（輻射）」，不符合農業語境。\n❌ (D) 「intimidate」是「恐嚇」，受詞應該是人。\n📚 出處：英文字彙——農業相關動詞 irrigate"
   },
   {
    "n": 33,
@@ -442,7 +474,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "obtained",
     "extinct"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 「extinct」意思是「絕種的、滅絕的」，呼應前句「ceased to exist（不再存在）」。\n❌ (A) 「prevalent」是「普遍的、盛行的」，和不再存在的意思相反。\n❌ (B) 「insured」是「投保的」，與動物滅絕無關。\n❌ (C) 「obtained」是「獲得的」，語意不通。\n📚 出處：英文字彙——形容詞 extinct（滅絕的）"
   },
   {
    "n": 34,
@@ -455,7 +488,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "vigorously",
     "bashfully"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 「offhand」作副詞時意思是「不假思索地、一時之間（憑記憶）」。句意：我一時說不出蛋糕的材料，回家查食譜後再打電話給你。\n❌ (B) 「onward」是「向前地」，語意不通。\n❌ (C) 「vigorously」是「有力地、精力充沛地」，不符合語境。\n❌ (D) 「bashfully」是「害羞地」，和說不出材料的原因無關。\n📚 出處：英文字彙——副詞 offhand（不假思索地、立即）"
   },
   {
    "n": 35,
@@ -468,7 +502,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "survey",
     "glimpse"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 「catch a glimpse of」是固定片語，意思是「瞥見」。句意：媽媽關上廚房門之前，小女孩瞥見了生日蛋糕。\n❌ (A) 「gaze」是「凝視」，與 catch 搭配不慣用，也和短暫一瞥的意思不合。\n❌ (B) 「stare」是「瞪視、盯著看」，時間較長，不符合語境。\n❌ (C) 「survey」是「全面查看、調查」，不符合語境。\n📚 出處：英文片語——catch a glimpse of（瞥見）"
   },
   {
    "n": 36,
@@ -481,7 +516,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "ruffled",
     "puzzled"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 「puzzle」意思是「使困惑」。句意：天空中奇怪的現象讓從沒見過這種事的科學家們感到困惑。\n❌ (A) 「drizzle」是「下毛毛雨」，不能接人當受詞。\n❌ (B) 「muffle」是「使（聲音）變弱、裹住」，語意不通。\n❌ (C) 「ruffle」是「弄亂（頭髮、羽毛）」，引申為「惹惱」，但和「從沒見過」的語境不合。\n📚 出處：英文字彙——動詞 puzzle（使困惑）"
   },
   {
    "n": 37,
@@ -494,7 +530,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "industrious",
     "obligatory"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 「obligatory」意思是「強制的、義務性的」，呼應句首「By regulation（依照規定）」：操作機器時必須穿著防護衣。\n❌ (A) 「diligent」是「勤勉的」，用來形容人，不能形容規定事項。\n❌ (B) 「overwhelming」是「壓倒性的」，語意不通。\n❌ (C) 「industrious」是「勤勞的」，同樣用來形容人。\n📚 出處：英文字彙——形容詞 obligatory（強制的）"
   },
   {
    "n": 38,
@@ -507,7 +544,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "boom",
     "bloom"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 「loom」意思是「織布機」。句意：展示的東方地毯是依照傳統技法，在織布機上手工編織而成。\n❌ (A) 「doom」是「厄運、毀滅」。\n❌ (C) 「boom」是「繁榮、隆隆聲」。\n❌ (D) 「bloom」是「花、開花」。三者都是拼字相近的干擾選項，與編織無關。\n📚 出處：英文字彙——名詞 loom（織布機）"
   },
   {
    "n": 39,
@@ -520,7 +558,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "influentially",
     "occasionally"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 「accidentally」意思是「意外地、偶然地」，呼應後面「neither of them ever expected（兩人都沒料到）」。\n❌ (B) 「effectively」是「有效地」，語意不通。\n❌ (C) 「influentially」是「有影響力地」，語意不通。\n❌ (D) 「occasionally」是「偶爾」，指頻率，不能形容墜入愛河這種一次性的事件。\n📚 出處：英文字彙——副詞 accidentally（意外地）"
   },
   {
    "n": 40,
@@ -533,7 +572,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "dismantle",
     "dismay"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 「dismay」意思是「驚慌、沮喪」，和「uncertainty（不確定感）」並列，描述員工得知公司突然破產時的心情。\n❌ (A) 「discrepancy」是「差異、不一致」，不是情緒。\n❌ (B) 「distinction」是「區別、卓越」，語意不通。\n❌ (C) 「dismantle」是動詞「拆除」，不能放在 with 後面當名詞。\n📚 出處：英文字彙——名詞 dismay（驚愕、沮喪）"
   },
   {
    "n": 41,
@@ -546,7 +586,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "twisted her arm",
     "went down in flames"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 「go the extra mile／go an extra mile」意思是「格外努力、付出超出要求的心力」。前句說 Lucy 勤奮完成工作，「In fact」後面補充她還幫忙同事的部分。\n❌ (B) 「draw the line」是「劃清界線、拒絕」，和幫忙的意思相反。\n❌ (C) 「twist one's arm」是「強迫某人」，語意不通。\n❌ (D) 「go down in flames」是「慘敗」，語意不通。\n📚 出處：英文慣用語——go the extra mile（加倍努力）"
   },
   {
    "n": 42,
@@ -559,7 +600,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "intellectual",
     "intimidating"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 「intimidating」意思是「令人膽怯的、有威嚇感的」。句意：面對一排表情嚴肅的主管面試，即使是最有自信的應徵者也會覺得有壓力。\n❌ (A) 「intimate」是「親密的」，和 stern-faced（表情嚴肅）的語境相反。\n❌ (B) 「intelligent」是「聰明的」，語意不通。\n❌ (C) 「intellectual」是「智力的、知識的」，語意不通。\n📚 出處：英文字彙——形容詞 intimidating（令人膽怯的）"
   },
   {
    "n": 43,
@@ -572,7 +614,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "defiance",
     "definition"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 「in defiance of」是固定片語，意思是「違抗、無視」。句意：青少年有時表現叛逆，只是為了違抗父母的期望。\n❌ (A) 「finance」是「財務」，語意不通。\n❌ (B) 「in defense of」是「為……辯護」，和叛逆的語意相反。\n❌ (D) 「definition」是「定義」，語意不通。\n📚 出處：英文片語——in defiance of（違抗）"
   },
   {
    "n": 44,
@@ -585,7 +628,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "surplus",
     "supplement"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 「shortage」意思是「短缺」。句意：由於材料短缺，新大樓的工程必須延後，因果關係合理。\n❌ (B) 「storage」是「儲存」，不能說明延誤原因。\n❌ (C) 「surplus」是「過剩」，材料過剩不會造成工程延誤。\n❌ (D) 「supplement」是「補充」，語意不通。\n📚 出處：英文字彙——名詞 shortage（短缺）"
   },
   {
    "n": 45,
@@ -598,7 +642,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "timid",
     "static請依下文回答第 46 題至第 50 題"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 「candid」意思是「坦率的」，和 honest 並列，形容兩人願意坦誠討論婚姻危機，正好對比前面的「avoiding conversation（迴避對話）」。\n❌ (B) 「finite」是「有限的」，不能形容談話的態度。\n❌ (C) 「timid」是「膽小的」，和 willing to have an honest talk 的語意矛盾。\n❌ (D) 「static」是「靜止的」，語意不通。\n📚 出處：英文字彙——形容詞 candid（坦率的）"
   },
   {
    "n": 46,
@@ -612,7 +657,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "The Globalization of Pizza"
    ],
    "psg": "The Saharan regions of Morocco are home to the Berbers, an ethnic group native to North Africa. Madfouna—a stuffed flatbread prepared by using a handful of staple ingredients—is traditionally baked in a fire pit in the sand or a mud oven, and has long served as a wholesome meal for many Berber families. Once baked, the bread so closely resembles a pizza that it is locally nicknamed \"the Berber pizza.\" Using an ancient Saharan bread recipe incorporating flour, yeast, salt, olive oil, and water, the dough is kneaded and then rolled into a round shape before being stretched over fillings—including beef, eggs, nuts, onions, and garlic, and herbs and spices such as cumin, paprika, turmeric, ginger, and parsley—and pinched closed. Every family has their own version of madfouna. Some use more basic ingredients such as eggs, tomatoes, and sunflower or poppy seeds, while others add almonds, cashews, olives, lamb, chicken, minced beef, or slices of cooked steak. The options are virtually endless. Whichever ingredients make up the filling, one thing is agreed upon across the region: the authentic methods of cooking madfouna in desert sands or using a mud oven undoubtedly lead to the most delicious version, complete with an unrivalled smoky taste that a modern, conventional oven cannot replicate. Today, madfouna can mostly be found in small Berber pizza takeaway joints in Rissani, a sleepy Saharan town famed for the dish. In Rissani, a slightly faster pace of life than in the desert leads to a greater demand for fast food. Tucked within the narrow streets of the market and conveniently placed near the taxi stands lie small takeaway joints with \"pizza\" symbols to mark where you can order a takeaway madfouna, the primary dish on the menu. It’s not uncommon for these places to get so busy that people queue for more than an hour as the chefs rotate the orders in the large fire ovens. Each madfouna is so particular to each individual’s tastes that locals often bring their own fillings—sourced from trusted butchers or prepared at home by family members—which they ask the chefs to bake into their orders.",
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 全文都在介紹 madfouna：它的由來、做法、餡料、傳統烘烤方式，以及在 Rissani 的販售情形，並提到它被稱為「the Berber pizza」，這個標題最能涵蓋全文。\n❌ (B) 文章沒有提到撒哈拉文化失傳。\n❌ (C) 範圍太大，文章只談一種食物，而不是北非飲食史。\n❌ (D) 文章沒有談披薩的全球化，madfouna 只是外形像披薩。\n📚 出處：英文閱讀測驗——主旨題（最佳標題）"
   },
   {
    "n": 47,
@@ -626,7 +672,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "In Rissani, communal ovens are provided for customers to bake their madfouna with their own fillings."
    ],
    "psg": "The Saharan regions of Morocco are home to the Berbers, an ethnic group native to North Africa. Madfouna—a stuffed flatbread prepared by using a handful of staple ingredients—is traditionally baked in a fire pit in the sand or a mud oven, and has long served as a wholesome meal for many Berber families. Once baked, the bread so closely resembles a pizza that it is locally nicknamed \"the Berber pizza.\" Using an ancient Saharan bread recipe incorporating flour, yeast, salt, olive oil, and water, the dough is kneaded and then rolled into a round shape before being stretched over fillings—including beef, eggs, nuts, onions, and garlic, and herbs and spices such as cumin, paprika, turmeric, ginger, and parsley—and pinched closed. Every family has their own version of madfouna. Some use more basic ingredients such as eggs, tomatoes, and sunflower or poppy seeds, while others add almonds, cashews, olives, lamb, chicken, minced beef, or slices of cooked steak. The options are virtually endless. Whichever ingredients make up the filling, one thing is agreed upon across the region: the authentic methods of cooking madfouna in desert sands or using a mud oven undoubtedly lead to the most delicious version, complete with an unrivalled smoky taste that a modern, conventional oven cannot replicate. Today, madfouna can mostly be found in small Berber pizza takeaway joints in Rissani, a sleepy Saharan town famed for the dish. In Rissani, a slightly faster pace of life than in the desert leads to a greater demand for fast food. Tucked within the narrow streets of the market and conveniently placed near the taxi stands lie small takeaway joints with \"pizza\" symbols to mark where you can order a takeaway madfouna, the primary dish on the menu. It’s not uncommon for these places to get so busy that people queue for more than an hour as the chefs rotate the orders in the large fire ovens. Each madfouna is so particular to each individual’s tastes that locals often bring their own fillings—sourced from trusted butchers or prepared at home by family members—which they ask the chefs to bake into their orders.",
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 文中說在沙中或泥窯烘烤的傳統做法，做出的 madfouna 最美味，帶有「現代傳統烤箱無法複製」的煙燻味，和選項相符。\n❌ (A) 文中說的是古老的撒哈拉麵包食譜，只是外觀像披薩，並沒有說是仿照義大利披薩改良。\n❌ (B) 文中沒有提到近年用比較健康的食材取代傳統餡料。\n❌ (D) 文中說在地人自帶餡料請廚師烤，並不是提供公用烤爐讓顧客自己烤。\n📚 出處：英文閱讀測驗——細節題"
   },
   {
    "n": 48,
@@ -640,7 +687,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "Many Berbers have left their homes and are now selling madfouna in Rissani."
    ],
    "psg": "The Saharan regions of Morocco are home to the Berbers, an ethnic group native to North Africa. Madfouna—a stuffed flatbread prepared by using a handful of staple ingredients—is traditionally baked in a fire pit in the sand or a mud oven, and has long served as a wholesome meal for many Berber families. Once baked, the bread so closely resembles a pizza that it is locally nicknamed \"the Berber pizza.\" Using an ancient Saharan bread recipe incorporating flour, yeast, salt, olive oil, and water, the dough is kneaded and then rolled into a round shape before being stretched over fillings—including beef, eggs, nuts, onions, and garlic, and herbs and spices such as cumin, paprika, turmeric, ginger, and parsley—and pinched closed. Every family has their own version of madfouna. Some use more basic ingredients such as eggs, tomatoes, and sunflower or poppy seeds, while others add almonds, cashews, olives, lamb, chicken, minced beef, or slices of cooked steak. The options are virtually endless. Whichever ingredients make up the filling, one thing is agreed upon across the region: the authentic methods of cooking madfouna in desert sands or using a mud oven undoubtedly lead to the most delicious version, complete with an unrivalled smoky taste that a modern, conventional oven cannot replicate. Today, madfouna can mostly be found in small Berber pizza takeaway joints in Rissani, a sleepy Saharan town famed for the dish. In Rissani, a slightly faster pace of life than in the desert leads to a greater demand for fast food. Tucked within the narrow streets of the market and conveniently placed near the taxi stands lie small takeaway joints with \"pizza\" symbols to mark where you can order a takeaway madfouna, the primary dish on the menu. It’s not uncommon for these places to get so busy that people queue for more than an hour as the chefs rotate the orders in the large fire ovens. Each madfouna is so particular to each individual’s tastes that locals often bring their own fillings—sourced from trusted butchers or prepared at home by family members—which they ask the chefs to bake into their orders.",
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 文中只說 Rissani 有小型外帶店販售 madfouna，完全沒有提到許多柏柏人離開家園到 Rissani 賣 madfouna，所以這個敘述不符合文章內容。\n❌ (A) 第一句提到摩洛哥的撒哈拉地區是柏柏人的家鄉，符合文意。\n❌ (B) 文中提到傳統上在沙中火坑或泥窯中烘烤，符合文意。\n❌ (C) 文中提到的食材包括麵粉、肉類、橄欖油、堅果、香草與香料，符合文意。\n📚 出處：英文閱讀測驗——細節題（NOT true）"
   },
   {
    "n": 49,
@@ -654,7 +702,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "Food delivery services."
    ],
    "psg": "The Saharan regions of Morocco are home to the Berbers, an ethnic group native to North Africa. Madfouna—a stuffed flatbread prepared by using a handful of staple ingredients—is traditionally baked in a fire pit in the sand or a mud oven, and has long served as a wholesome meal for many Berber families. Once baked, the bread so closely resembles a pizza that it is locally nicknamed \"the Berber pizza.\" Using an ancient Saharan bread recipe incorporating flour, yeast, salt, olive oil, and water, the dough is kneaded and then rolled into a round shape before being stretched over fillings—including beef, eggs, nuts, onions, and garlic, and herbs and spices such as cumin, paprika, turmeric, ginger, and parsley—and pinched closed. Every family has their own version of madfouna. Some use more basic ingredients such as eggs, tomatoes, and sunflower or poppy seeds, while others add almonds, cashews, olives, lamb, chicken, minced beef, or slices of cooked steak. The options are virtually endless. Whichever ingredients make up the filling, one thing is agreed upon across the region: the authentic methods of cooking madfouna in desert sands or using a mud oven undoubtedly lead to the most delicious version, complete with an unrivalled smoky taste that a modern, conventional oven cannot replicate. Today, madfouna can mostly be found in small Berber pizza takeaway joints in Rissani, a sleepy Saharan town famed for the dish. In Rissani, a slightly faster pace of life than in the desert leads to a greater demand for fast food. Tucked within the narrow streets of the market and conveniently placed near the taxi stands lie small takeaway joints with \"pizza\" symbols to mark where you can order a takeaway madfouna, the primary dish on the menu. It’s not uncommon for these places to get so busy that people queue for more than an hour as the chefs rotate the orders in the large fire ovens. Each madfouna is so particular to each individual’s tastes that locals often bring their own fillings—sourced from trusted butchers or prepared at home by family members—which they ask the chefs to bake into their orders.",
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 「joint」在口語中可以指「小餐館、小店」。文中「takeaway joints」指販賣 madfouna 的小型外帶店，也就是販售平價食物的地方。\n❌ (B) 「joint」也可以指「大塊帶骨肉」，但放在「pizza takeaway joints」的語境中不通。\n❌ (C) 文中的 joints 是地點，不是烹飪方法。\n❌ (D) 文中說顧客會排隊超過一小時，表示是到店外帶，不是外送服務。\n📚 出處：英文閱讀測驗——字義推測題（joint：小餐館）"
   },
   {
    "n": 50,
@@ -668,7 +717,8 @@ window.APP_EXAM_PAPERS['jud-113-1-juda002'] = {
     "A hotel guide."
    ],
    "psg": "The Saharan regions of Morocco are home to the Berbers, an ethnic group native to North Africa. Madfouna—a stuffed flatbread prepared by using a handful of staple ingredients—is traditionally baked in a fire pit in the sand or a mud oven, and has long served as a wholesome meal for many Berber families. Once baked, the bread so closely resembles a pizza that it is locally nicknamed \"the Berber pizza.\" Using an ancient Saharan bread recipe incorporating flour, yeast, salt, olive oil, and water, the dough is kneaded and then rolled into a round shape before being stretched over fillings—including beef, eggs, nuts, onions, and garlic, and herbs and spices such as cumin, paprika, turmeric, ginger, and parsley—and pinched closed. Every family has their own version of madfouna. Some use more basic ingredients such as eggs, tomatoes, and sunflower or poppy seeds, while others add almonds, cashews, olives, lamb, chicken, minced beef, or slices of cooked steak. The options are virtually endless. Whichever ingredients make up the filling, one thing is agreed upon across the region: the authentic methods of cooking madfouna in desert sands or using a mud oven undoubtedly lead to the most delicious version, complete with an unrivalled smoky taste that a modern, conventional oven cannot replicate. Today, madfouna can mostly be found in small Berber pizza takeaway joints in Rissani, a sleepy Saharan town famed for the dish. In Rissani, a slightly faster pace of life than in the desert leads to a greater demand for fast food. Tucked within the narrow streets of the market and conveniently placed near the taxi stands lie small takeaway joints with \"pizza\" symbols to mark where you can order a takeaway madfouna, the primary dish on the menu. It’s not uncommon for these places to get so busy that people queue for more than an hour as the chefs rotate the orders in the large fire ovens. Each madfouna is so particular to each individual’s tastes that locals often bring their own fillings—sourced from trusted butchers or prepared at home by family members—which they ask the chefs to bake into their orders.",
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 文章介紹地方特色美食，並告訴讀者在 Rissani 哪裡可以買到（市場窄巷、計程車招呼站附近、標有披薩圖示的外帶店），帶有指引遊客的性質，最可能出現在旅遊指南。\n❌ (B) 地理課本著重地形、氣候等，不會詳細介紹店家位置與排隊情形。\n❌ (C) 考古研究談的是古代遺跡與文物，不是現今的外帶店。\n❌ (D) 飯店指南介紹住宿，文章內容與飯店無關。\n📚 出處：英文閱讀測驗——推論題（文章出處）"
   }
  ]
 };
