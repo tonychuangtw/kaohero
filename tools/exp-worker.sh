@@ -46,8 +46,8 @@
 # 紀錄：~/.claude/exp-worker.log（每卷一行：pid、題數、跳過、tokens、費用、秒數、結果）
 # 回報：每做完一個年份、或距上次回報滿 15 分鐘，用 tg-send.sh kaohero 發一則（shared.md §17 批次回報規則）
 set -u
-# Tony 2026-11-10：本線撰寫固定 Codex，禁止舊設定默默換回其他引擎。
-[ "${EXP_ENGINE:-codex}" = codex ] || { echo "本線已固定 Codex，請使用 exp-engine.sh codex" >&2; exit 2; }
+# Tony 2026-11-10：本線撰寫固定 Codex；2026-12-02 TG 1545「讓claude寫」再開放 claude（訂閱）。其他引擎仍擋。
+case "${EXP_ENGINE:-codex}" in codex|claude) ;; *) echo "本線只用 Codex 或 Claude（訂閱），請用 exp-engine.sh codex|claude" >&2; exit 2 ;; esac
 ROOT="$HOME/TelegramClaude/kaoguhero"
 CLAUDE="${EXP_CLAUDE_BIN:-$HOME/TelegramClaude/claude-shared/tools/claude-credit.sh}"   # 帶 CLAUDE_CREDIT=off＝只走訂閱、帳本照記；內部仍走 ~/bin/claude shim，不搶 kaohero 線的 bot
 export CLAUDE_CREDIT_TAG=kaohero-exp-worker
@@ -279,7 +279,7 @@ PY
   # commit 就靜默失敗（2026-11-05 不動產經紀人／記帳士 97 卷全部沒 commit，靠 04:00 存檔才收進 git）
   addp=(); for x in js/data/exam/"$pid".js js/data/exams.js exam/"$pid" sitemap.xml tools/exp-skips.json PROGRESS.md; do [ -e "$x" ] && addp+=("$x"); done
   git add "${addp[@]}" 2>/dev/null
-  git commit -q -m "[kaohero/codex] 詳解：${title} ${n_written} 題$( [ "$n_skip" -gt 0 ] && printf '（跳過 %s 題：%s）' "$n_skip" "$skipreasons")
+  git commit -q -m "[kaohero/${ENGINE}] 詳解：${title} ${n_written} 題$( [ "$n_skip" -gt 0 ] && printf '（跳過 %s 題：%s）' "$n_skip" "$skipreasons")
 
 worker: $usage ${secs}s engine=$ENGINE_NAME" 2>/dev/null
   for i in 1 2 3; do git push -q 2>/dev/null && break; git pull --rebase -q 2>/dev/null; sleep 5; done
@@ -288,7 +288,7 @@ worker: $usage ${secs}s engine=$ENGINE_NAME" 2>/dev/null
     flock -x 8 || exit 1
     names=$(node tools/release-next.js --promote-ready) || exit 1
     if [ -n "$names" ]; then
-      git commit -q --only -m "[kaohero/codex] 詳解完成，排入 $names" -- tools/release-queue.json && git push -q || exit 1
+      git commit -q --only -m "[kaohero/${ENGINE}] 詳解完成，排入 $names" -- tools/release-queue.json && git push -q || exit 1
       report "已寫完並排入每日上架：$names"
     fi
   ) 8>"$HOME/.cache/kaohero-release.lock"; then

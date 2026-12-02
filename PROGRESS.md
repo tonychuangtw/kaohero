@@ -1,13 +1,15 @@
 STATUS: in-progress
 OBJECTIVE: Tony 11/05 #SCGO：A 模擬考靜態頁（已上線）、B 經營外部連結（四平台已決定，帳號狀態由本線待核對）、C 每日小更新（補收國考，每天上架一小批）
-NEXT_ACTION: 司法特考（司法／調查／海巡，102～115，code 見 ~/exam-pdfs/jud/codes.json）：kh-jud-sweep 跑完 S/Q/M（會 --say 喚醒）→ gen_civil 加 jud spec（require 司法／調查／海巡）→ 裁圖 → index-spec 分類＋civil-index-merge → 抄進站 → release-queue preparing → Codex 寫詳解。移民不收（imm 已有別場）。B 照舊等證據
-VALIDATION: node test/test.js 全過；上架後 https://kaohero.com/mock/ 與新考試頁 200；seoaeo check.js
+NEXT_ACTION: 司法特考 223 卷 8,530 題已在 release-queue preparing（14 組，holdAssets）；exp-worker 12/02 起改 claude（訂閱）寫，每年寫完自動移入 queue。完工通知後抽查幾卷詳解（法條條號）。B 照舊等證據
+VALIDATION: node test/test.js 全過（KH_NOHOLD=1 也要過）；tail ~/.claude/exp-worker.log 有在寫卷；上架後新考試頁 200
 BLOCKERS: 無（下載中；B 四平台帳號待核對）
 PATHS: 消防工作目錄 ~/exam-pdfs/fire（地政士 ~/exam-pdfs/lan 未收）；OpenAI 引擎 tools/exp-openai.js＋exp-prompt-oa.md；社工師工作目錄 ~/exam-pdfs/sw；企劃頁 https://tony-plans.pages.dev/kaohero/seo 、https://tony-plans.pages.dev/kaohero/daily-update ；tools/daily-release.sh、release-queue.json、release-next.js、moex-watch.py；轉檔工作目錄 ~/exam-pdfs/rea（rea／acc 兩個 spec）；scout GSC：claude-shared/tools/scout-search-console.js view <網址>
-UPDATED: 2026-12-02 23:55（台北）
+UPDATED: 2026-12-03 00:15（台北）
 
 ## 2026-12-02 Tony「備下一種考試」→ 司法特考
 
+- 轉檔：S/Q/M 下載 1,540 份→選擇題 239 份；gen_civil jud 成卷 223、8,530 題，跳過 16（複選 13、題數不符 3）；裁圖 592 張（1 張失敗：113 民法概要 #21 選項手補）。gen_civil 新增 cutopen（截斷括號）、tfix（類科名統一）兩個 spec 選項，只 jud 開。KH_NOHOLD 測 76,333 項、一般 65,406 項通過。commit 72ac26d8b。
+- Tony TG 1545「讓claude寫」：exp-engine.sh／exp-worker.sh 放行 claude（訂閱），CLAUDE.md 頂端記錄；kh-exp-switch-claude 等 codex 寫完手上那卷再切。
 - 開工：~/exam-pdfs/jud，rows 只留司法／調查／海巡（原檔在 rows-all/），1,540 份卷；systemd unit kh-jud-sweep 下載 S→Q→M，完成後 --say 喚醒本線。
 
 ## 2026-12-01 例行接續：改 blocked，靠低水位派工喚醒

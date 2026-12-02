@@ -20,8 +20,8 @@ curmodel() { grep -oP '(?<=^Environment=EXP_AGY_MODEL=).*' "$UNIT" 2>/dev/null |
 
 case "$cmd" in
   status) echo "引擎：$(cur)（agy 模型 $(curmodel)）；worker $(systemctl --user is-active exp-worker)"; exit 0 ;;
-  codex) ;;
-  agy|claude|deepseek|openai) echo "Tony 11/10 指定本線固定 Codex；未另獲授權不可切回 $cmd" >&2; exit 2 ;;
+  codex|claude) ;;   # claude：2026-12-02 TG 1545 Tony「讓claude寫」，只走訂閱
+  agy|deepseek|openai) echo "Tony 11/10 指定本線用 Codex（12/02 起也可 claude）；未另獲授權不可切到 $cmd" >&2; exit 2 ;;
   *) echo "用法：exp-engine.sh agy|claude|deepseek|openai|status [模型]" >&2; exit 2 ;;
 esac
 
