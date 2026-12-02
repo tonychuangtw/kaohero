@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "生產要素價格下降",
     "家庭可支配所得改變"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 生產要素（原料、工資等）價格下降，生產成本降低，生產者在每一價格下願意提供更多數量，供給曲線右移，供給增加。\n❌ (A) 預期未來價格上漲，生產者會囤貨惜售、留待日後出售，目前供給反而減少。\n❌ (B) 環保政策趨嚴使廠商須增加污染防治支出，生產成本上升，供給減少。\n❌ (D) 家庭可支配所得是影響「需求」的因素，不直接改變生產者的供給。\n📚 出處：經濟學基本概念—供給的變動（影響供給的非價格因素：生產成本、預期、政策）"
   },
   {
    "n": 2,
@@ -39,7 +40,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "消費者剩餘會減少且生產者剩餘不變",
     "消費者剩餘不變且生產者剩餘會減少"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 供給完全無彈性時，供給量固定不變，課稅後買方願付的價格不變，市場價格扣除稅額全由賣方吸收，租稅負擔完全落在生產者，故消費者剩餘不變、生產者剩餘減少。\n❌ (A) 課稅會產生租稅負擔，不可能使雙方剩餘都增加。\n❌ (B) 需求有彈性而供給完全無彈性，買方不負擔稅負，消費者剩餘不會減少。\n❌ (C) 與租稅歸宿相反：彈性越小的一方負擔越多，此處負擔全在供給方，而非消費者。\n📚 出處：經濟學—租稅歸宿與彈性（供給完全無彈性時稅負全由生產者負擔）"
   },
   {
    "n": 3,
@@ -52,7 +54,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "甲選擇工作二與乙選擇工作三的機會成本相同",
     "乙選擇工作二與丙選擇工作一的機會成本相同"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 機會成本是放棄的選項中價值最高者。乙選工作二（28000），放棄工作一30000、工作三25000，機會成本30000；丙選工作一（28000），放棄工作二25000、工作三30000，機會成本30000，兩者相同。\n❌ (A) 甲選工作一放棄30000與28000，機會成本30000；乙選工作一放棄28000與25000，機會成本28000，不同。\n❌ (B) 乙選工作三機會成本為30000；丙選工作三放棄28000與25000，機會成本28000，不同。\n❌ (C) 甲選工作二放棄25000與28000，機會成本28000；乙選工作三機會成本30000，不同。\n📚 出處：經濟學基本概念—機會成本（放棄的選項中價值最高者）"
   },
   {
    "n": 4,
@@ -65,7 +68,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "利息",
     "利潤"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 生產四要素為勞動、土地、資本、企業家精神，其報酬分別為工資、地租、利息、利潤；企業經營者（企業家精神）追求的是利潤最大化。\n❌ (A) 工資是勞動的報酬，對企業而言是成本。\n❌ (B) 地租是土地的報酬，對企業而言是成本。\n❌ (C) 利息是資本的報酬，對企業而言是成本。\n📚 出處：經濟學—生產要素與要素報酬（企業家精神與利潤）"
   },
   {
    "n": 5,
@@ -78,7 +82,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "豬肉價格大跌，攤商連豬內臟都不想賣了",
     "預期颱風天將使菜價大漲，消費者一窩蜂搶購蔬菜"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 頁岩油技術的開發是生產技術進步，使石油生產成本下降、產量增加，供給曲線右移。\n❌ (A) 投資客預期房價上漲而惜售，房屋供給減少，供給曲線左移。\n❌ (C) 豬肉價格大跌使攤商不願販售豬內臟，屬供給減少（或沿供給線變動），並非右移。\n❌ (D) 消費者預期菜價上漲而搶購，屬需求增加，需求曲線右移，不是供給變動。\n📚 出處：經濟學—供給的變動（技術進步使供給曲線右移）"
   },
   {
    "n": 6,
@@ -91,7 +96,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "願意了解及尊重與我們一起生活的不同族群，例如新住民媽媽、移工",
     "藉由街頭塗鴉行為觀察次文化，認識叛逆或宣揚自我存在的意識"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 只透過特定的國際新聞網擴展國際觀，知識仍受限於單一資訊來源，以為自己了解很多，實則落入同溫層，正是文中所說的困境。\n❌ (B) 「穿進對方的鞋子」是換位思考、打破刻板印象，屬於突破同溫層的作法。\n❌ (C) 了解並尊重新住民、移工等不同族群，是接觸多元觀點、擴大視野的作法。\n❌ (D) 觀察街頭塗鴉以認識次文化，是主動理解不同群體，並非受限於單一資訊來源。\n📚 出處：公民與社會—媒體識讀（資訊來源侷限與同溫層效應）"
   },
   {
    "n": 7,
@@ -104,7 +110,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "代間流動的水平流動",
     "代內流動的水平流動"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 彼得原理描述的是個人在同一組織的職涯中不斷被升遷，屬於同一人一生中地位的改變（代內流動），且是往高階職位移動（向上流動）。\n❌ (B) 代間流動是比較子女與父母的社會地位，彼得原理談的是個人自身的升遷。\n❌ (C) 既非跨世代比較，升遷也不是同層級的水平移動。\n❌ (D) 升遷到高階職位是垂直的向上流動，不是同層級間轉換的水平流動。\n📚 出處：公民與社會—社會階層化（社會流動：代內／代間、垂直／水平流動）"
   },
   {
    "n": 8,
@@ -117,7 +124,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "推動臉部平權日為由上而下的公民行動",
     "於公共政策網路平台的提案屬於公民不服從的展現"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 公共政策網路參與平台讓民眾可在線上提案、附議，增加了民眾參與公共事務及政治參與的管道。\n❌ (A) 陽光基金會是非營利組織，屬第三部門；第二部門是營利的企業（市場）。\n❌ (C) 由民間團體發起、向政府提出訴求，是由下而上的公民行動。\n❌ (D) 公民不服從是公開違反不正義法律並接受處罰；在官方平台依程序提案是合法參與，並非公民不服從。\n📚 出處：公民與社會—公民社會與公民參與（三部門、公民不服從、政治參與管道）"
   },
   {
    "n": 9,
@@ -130,7 +138,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "能實現人民選舉與罷免的權利",
     "能增進人民直接民權的行使"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 公民投票是人民直接對法律、政策行使創制、複決權的直接民權；降低投票年齡與門檻，使人民更容易行使直接民權。\n❌ (A) 公民投票法是法律，其修正由立法院三讀通過、總統公布即可，不須經公民投票複決。\n❌ (B) 降低年齡及提案、成案、通過門檻，是降低而非增加政治參與的困難度。\n❌ (C) 選舉與罷免由公職人員選舉罷免法規範；公投實現的是創制與複決權。\n📚 出處：公民投票法第1條、第2條（創制、複決之直接民權）"
   },
   {
    "n": 10,
@@ -143,7 +152,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "擔任老人居家看護賺取零用錢",
     "下班後經營網路拍賣增加收入"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 家務勞動是在家中為家人從事、無酬的照顧與家事工作，放無薪假期間在家照顧小孩即屬之。\n❌ (A) 在家做代工可取得報酬，屬有酬的生產性工作，不是家務勞動。\n❌ (C) 擔任居家看護賺取報酬，是有酬的照顧服務工作。\n❌ (D) 經營網路拍賣增加收入是營利行為，不屬家務勞動。\n📚 出處：公民與社會—家庭與性別（家務勞動的意義：無酬照顧與家事工作）"
   },
   {
    "n": 11,
@@ -156,7 +166,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "新二代在社群網絡建立「新二代留聲機」專欄串聯發聲要找回生命自主權",
     "醫生們自拍影片宣達空污嚴重影響健康，呼籲政府必須重視，搶救下一代"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 學校家長會是有組織的民間團體，以召開記者會方式向政府提出改善停課標準的訴求，屬公民團體透過倡議推動公共利益。\n❌ (B) 網友只是分散的個人意見，並非有組織的公民團體倡議。\n❌ (C) 新二代在社群串聯發聲，著重於自身族群的經驗與自我認同，較非公民團體的組織性政策倡議。\n❌ (D) 醫生各自自拍影片宣導，屬個人層次的發聲，並非以公民團體名義的倡議行動。\n📚 出處：公民與社會—公民社會（公民團體與倡議）"
   },
   {
    "n": 12,
@@ -169,7 +180,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "市長為落實公民參與，以公投強化預算編列正當性",
     "某市規劃以公投決定空污防制自治條例的立法原則"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 公民投票法第2條規定，地方性公民投票適用事項包括地方自治條例立法原則之創制，以公投決定空污防制自治條例的立法原則屬之。\n❌ (A) 依第2條第4項，預算、租稅、薪俸及人事事項不得作為公民投票之提案，囤房稅屬租稅事項。\n❌ (B) 縣長去留屬人事事項，不得公投；解職應依公職人員選舉罷免法進行罷免。\n❌ (C) 預算事項依第2條第4項不得作為公投提案。\n📚 出處：公民投票法第2條（公民投票適用事項與排除事項）"
   },
   {
    "n": 13,
@@ -182,7 +194,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "除同意票須大於不同意票外，同意票數須達選舉人總數 1/4",
     "同意罷免的票數須大於反對票數，且高於當初當選的票數"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 公職人員選舉罷免法第90條規定，罷免案投票結果，有效同意票數多於不同意票數，且同意票數達原選舉區選舉人總數四分之一以上，即為通過。\n❌ (A) 僅同意票多於不同意票還不夠，另須同意票達選舉人總數四分之一。\n❌ (B) 現行規定已無投票率須達二分之一的門檻（2016年修法刪除）。\n❌ (D) 法律未要求同意票須高於該公職人員當初的當選票數。\n📚 出處：公職人員選舉罷免法第90條（罷免案通過門檻）"
   },
   {
    "n": 14,
@@ -195,7 +208,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "區長由直轄市市長直接派出，任期四年",
     "區民代表任期為四年，連選得連任一次"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 地方制度法第83條之2規定，直轄市山地原住民區為地方自治團體，設區民代表會及區公所，分別為其立法機關及行政機關，故行政機關為區公所。\n❌ (B) 立法機關是區民代表會，不是區議會。\n❌ (C) 山地原住民區區長由區民依法選舉產生，並非由市長派任。\n❌ (D) 區民代表準用鄉（鎮、市）民代表規定，任期四年，連選得連任，沒有連任一次的限制。\n📚 出處：地方制度法第83條之2、第83條之3（直轄市山地原住民區）"
   },
   {
    "n": 15,
@@ -208,7 +222,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "針對妨害其訴求之法令或事件，請求司法機關裁判",
     "匯集民意提名候選人參選，贏得執政以實現其利益"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 提名候選人參選、贏得執政以實現理念，是政黨的特徵；綠色和平是利益團體（非政府組織），不以取得政權為目的。\n❌ (A) 透過媒體影響輿論是利益團體常見的運作方式。\n❌ (B) 遊說政府機關、表達政策立場是利益團體典型的活動。\n❌ (C) 透過司法訴訟爭取權益（訴訟策略）也是利益團體的運作模式。\n📚 出處：公民與社會—政治參與（利益團體與政黨的區別）"
   },
   {
    "n": 16,
@@ -221,7 +236,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "美國認為中華人民共和國是代表中國的唯一合法政府",
     "美國為避免中國片面改變現狀，可出售防禦性武器給臺灣"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 錯誤。中國的「一個中國原則」主張世界上只有一個中國、中華人民共和國是代表中國的唯一合法政府，並不承認兩岸對一中內涵可以「各自表述」。\n❌ (B) 此為中國「一個中國原則」的主張內容，敘述正確。\n❌ (C) 美國依1979年建交公報承認中華人民共和國政府為中國唯一合法政府，敘述正確。\n❌ (D) 臺灣關係法規定美國將提供臺灣防禦性武器，以維持臺海和平穩定，敘述正確。\n📚 出處：公民與社會—國際關係與兩岸關係（一個中國原則與美國一個中國政策、臺灣關係法）"
   },
   {
    "n": 17,
@@ -234,7 +250,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "外國人歸化我國須取得內政部之許可",
     "選舉罷免訴訟依法由普通法院進行審理"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 監察委員由民選總統提名、經民選立法院同意後任命，其權力來源可回溯至人民意志，是民主正當性的具體要求。\n❌ (A) 以國家考試任用公務員，是依專業能力選才的功績原則，非出於人民同意。\n❌ (C) 歸化須經內政部許可是國籍行政管理事項，與民主正當性無關。\n❌ (D) 選舉罷免訴訟由普通法院審理，是審判管轄的劃分，與民主正當性無直接關係。\n📚 出處：公民與社會—民主政治（民主正當性與國民主權原則）"
   },
   {
    "n": 18,
@@ -247,7 +264,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "共和國是相對於君主國之概念，因此共和國並不必然是民主政體國家",
     "多數民主國家為落實國民主權，於憲法明文保障人民的創制與複決權利"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 共和國是相對於君主國、國家元首非世襲的概念；共和國也可能是獨裁或極權國家，不必然是民主政體。\n❌ (A) 總統制下總統由人民選出、向人民負責，不向國會負責；向國會負責是內閣制的特色。\n❌ (B) 內閣制國家可能設有虛位總統，例如德國、以色列。\n❌ (D) 多數民主國家採代議民主，並未於憲法普遍明文保障創制、複決權。\n📚 出處：公民與社會—政府體制（共和國與君主國、總統制與內閣制）"
   },
   {
    "n": 19,
@@ -260,7 +278,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "中華臺北",
     "臺澎金馬個別關稅領域"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 我國依WTO協定第12條以獨立關稅領域身分申請入會，於2002年以「臺灣、澎湖、金門及馬祖個別關稅領域」名義正式加入。\n❌ (A) 我國並非以「中華民國」國號加入WTO。\n❌ (B) 「臺灣地區」不是我國加入WTO的正式名稱。\n❌ (C) 「中華臺北」是我國參與奧運、APEC等的名稱，不是WTO的入會名義。\n📚 出處：公民與社會—國際組織與我國參與（世界貿易組織WTO）"
   },
   {
    "n": 20,
@@ -273,7 +292,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "消除對婦女一切形式歧視公約",
     "聯合國禁止酷刑公約"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 人權兩公約是指「公民與政治權利國際公約」及「經濟社會文化權利國際公約」，我國於民國98年制定施行法使其具國內法效力。\n❌ (A) 兒童權利公約另以「兒童權利公約施行法」（103年）國內法化。\n❌ (C) 消除對婦女一切形式歧視公約另以CEDAW施行法（100年）國內法化。\n❌ (D) 禁止酷刑公約不屬於人權兩公約。\n📚 出處：公民與政治權利國際公約及經濟社會文化權利國際公約施行法第1條、第2條"
   },
   {
    "n": 21,
@@ -286,7 +306,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "立法院對行政院的施政不滿意時，可向行政院院長提出不信任案",
     "行政院認為立法院通過的法律案窒礙難行時，可經總統核可，移請立法院覆議"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 日本採內閣制，眾議院可對內閣提出不信任案；我國憲法增修條文第3條亦規定立法院得對行政院院長提出不信任案，兩者相似。\n❌ (A) 日本元首為天皇，無民選總統，也無總統與首相共享行政權的設計。\n❌ (B) 由國會多數黨黨魁出任首相是日本內閣制的慣例，我國行政院院長由總統直接任命，無此慣例。\n❌ (D) 覆議制度是總統制色彩的設計，日本內閣制並無覆議制度。\n📚 出處：中華民國憲法增修條文第3條（不信任案、覆議）；公民與社會—內閣制政府體制"
   },
   {
    "n": 22,
@@ -299,7 +320,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "透過修憲將「中華民國主權及於自由地區與中國大陸」列入憲法增修條文中",
     "前總統李登輝先生提出的特殊國與國關係，就是指「九二共識，一中各表」"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 1991年終止動員戡亂時期並廢止臨時條款，不再視中共為叛亂團體，等於承認兩岸分治的現實，為後續兩岸關係法制化的前提。\n❌ (A) 第一屆中央民代全面退職是依釋字第261號解釋，於1991年底完成，並非因1987年解嚴所致。\n❌ (C) 增修條文以「自由地區」與「大陸地區」區分，並未明文規定主權及於中國大陸。\n❌ (D) 特殊國與國關係（1999年「兩國論」）與「九二共識，一中各表」是不同的論述。\n📚 出處：公民與社會—我國民主化歷程（解嚴、終止動員戡亂、憲政改革）"
   },
   {
    "n": 23,
@@ -312,7 +334,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "總統公布法律及命令，原則上須經行政院院長之副署",
     "立法委員可透過連署方式對行政院院長提出不信任案"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 依憲法增修條文第4條第7項，立法院可對總統、副總統提出彈劾案並聲請憲法法庭審理；彈劾元首是針對違法失職的司法性追究，不是內閣制中國會與行政互動的特色。\n❌ (A) 行政首長須至國會接受質詢，是行政向立法負責的內閣制特色。\n❌ (C) 元首公布法令須經行政首長副署，是內閣制「虛位元首、責任由內閣承擔」的特色。\n❌ (D) 國會可對行政首長提出不信任案，是內閣制倒閣機制的特色。\n📚 出處：中華民國憲法增修條文第3條、第4條；憲法第37條（副署制度）"
   },
   {
    "n": 24,
@@ -325,7 +348,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "民眾不服員警未依規定攔查便逕行舉發交通違規，遂向上級機關提出訴願",
     "某校長不服遭法務部以違反利益迴避規定處以罰鍰，遂向行政院提出訴願"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 法務部依法對校長裁處罰鍰屬行政處分，依訴願法第4條，不服中央各部之處分，向主管院（行政院）提起訴願，作法正確。\n❌ (A) 拆除違建已執行完畢且無回復原狀可能，撤銷已無實益，應依行政訴訟法第6條提起確認處分違法之訴訟。\n❌ (B) 學生不服學校處置，應先依學校規定提出申訴，不能逕向上級機關訴願。\n❌ (C) 交通違規裁決不服，依道路交通管理處罰條例第87條向地方法院行政訴訟庭起訴，不經訴願；且舉發本身尚非處分。\n📚 出處：訴願法第1條、第4條；行政訴訟法第6條；道路交通管理處罰條例第87條"
   },
   {
    "n": 25,
@@ -338,7 +362,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "法官可裁定停止該案訴訟程序，以法院名義聲請司法院憲法法庭裁判以求解決",
     "該案當事人可逕向司法院大法官提出釋憲聲請以解決此問題"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 憲法訴訟法第55條規定，各法院就審理案件應適用之法律，依合理確信認為牴觸憲法且影響裁判結果者，得裁定停止訴訟程序，聲請憲法法庭為宣告違憲之判決。\n❌ (A) 本案為審判中的案件，並非針對行政處分的訴願程序，信賴保護原則也不能用來處理法律違憲問題。\n❌ (B) 法官無權自行宣告法律違憲而拒絕適用，須聲請憲法法庭判決。\n❌ (D) 人民須依法定程序用盡審級救濟並取得確定終局裁判後，才能聲請憲法法庭裁判，不能逕行聲請。\n📚 出處：憲法訴訟法第55條、第59條（法院聲請法規範憲法審查、人民聲請裁判憲法審查）"
   },
   {
    "n": 26,
@@ -351,7 +376,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "新聞記者之採訪行為不僅受憲法第 11 條之保障，同樣涉及憲法第 15 條所稱工作權之保障",
     "個人於公共場域之行動即無隱私權之保護可得主張，因此新聞記者於公共場域監看或跟追採訪對象，亦無違法可能"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 司法院釋字第689號解釋指出，新聞採訪行為受憲法第11條新聞自由保障；以採訪為職業者，其採訪行為也涉及第15條工作權。\n❌ (A) 釋字第689號指出新聞自由的主體不限於經許可的新聞媒體工作者，一般人為提供具新聞價值資訊亦可主張。\n❌ (B) 新聞自由保障範圍包括為取得資訊而進行的採訪、查證等行為。\n❌ (D) 個人在公共場域仍享有合理隱私期待，記者跟追若無正當理由且侵擾他人，仍可能受罰。\n📚 出處：司法院釋字第689號解釋（新聞採訪自由與跟追行為）；憲法第11條、第15條"
   },
   {
    "n": 27,
@@ -364,7 +390,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "強制規定",
     "任意規定"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 訓示規定是法律僅宣示應為或不應為，但違反時未定法律效果、不生法律上制裁的規定，民法第1084條第1項「子女應孝敬父母」即屬典型。\n❌ (A) 取締規定是違反時會受制裁（如罰鍰），但不影響法律行為效力的規定。\n❌ (C) 強制規定是違反時原則上使法律行為無效的規定（民法第71條）。\n❌ (D) 任意規定是當事人可以合意排除適用的規定。\n📚 出處：法學緒論—法律規範的分類（強行規定、任意規定、訓示規定）"
   },
   {
    "n": 28,
@@ -377,7 +404,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "合憲解釋",
     "目的解釋"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 反面解釋是從法條明文規定的內容推論其相反情形應得相反效果；由「除…所必要者外，不得以法律限制」推出「若為…所必要者，則得以法律限制」，正是反面解釋。\n❌ (A) 歷史解釋是依立法沿革、立法資料探求立法者原意。\n❌ (C) 合憲解釋是在多種解釋可能中，選擇與憲法相符的解釋。\n❌ (D) 目的解釋是依法律規範的目的來闡明條文意義。\n📚 出處：法學緒論—法律解釋方法（論理解釋：反面解釋）"
   },
   {
    "n": 29,
@@ -390,7 +418,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "都市更新影響人民財產權甚鉅，因此都市更新之辦理應遵循正當法律程序，確保利害關係人知悉及適時陳述意見之機會",
     "行政機關依法作成土地徵收處分，既屬合法且為公益目的所必要，則縱使遲延發給補償金，亦不影響徵收處分之效力，人民僅能提起訴訟請求補償"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 司法院釋字第709號解釋指出，都市更新涉及人民財產權及居住自由，應踐行正當行政程序，確保利害關係人知悉相關資訊並有適時陳述意見的機會。\n❌ (A) 非法人團體在一定範圍內亦得為財產權主體，受憲法第15條保障（如釋字第486號）。\n❌ (B) 財產權雖有社會義務，但超過一般應忍受範圍形成特別犧牲時，國家應予合理補償（釋字第440號）。\n❌ (D) 釋字第516號指出，補償費未於法定期限內發給，徵收處分即失其效力，並非不影響效力。\n📚 出處：司法院釋字第709號、第516號、第440號解釋；憲法第15條（財產權保障）"
   },
   {
    "n": 30,
@@ -403,7 +432,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "現役軍人縱於非戰時犯罪，除依陸海空軍刑法論處外，考量軍事安全與軍人的訴訟權益，該案件仍應歸屬軍事法院審理",
     "教師認其權利或法律上利益因學校具體措施遭受侵害時，倘若其教師身分未有變動，則考量法院負擔而僅能依學校內部程序提起申訴，不得提起訴訟"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 司法院釋字第784號解釋：各級學校學生認其權利因學校之教育或管理等公權力措施而遭受侵害時，即使非屬退學或類此之處分，亦得按相關措施性質提起行政爭訟。\n❌ (B) 釋字第653號解釋認為羈押法不許受羈押被告向法院提起訴訟求救濟，違反憲法第16條訴訟權保障。\n❌ (C) 釋字第436號解釋認為現役軍人應許其向普通法院請求救濟；現行軍事審判法並規定非戰時犯罪由普通法院審理。\n❌ (D) 釋字第736號解釋：教師因學校具體措施認權利受侵害時，即使身分未變動，亦得依法提起訴訟。\n📚 出處：司法院釋字第784號、第653號、第436號、第736號解釋（特別權力關係之突破）"
   },
   {
    "n": 31,
@@ -416,7 +446,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "龍老先生著作的「姓名表示權」可由子女繼承",
     "著作財產權的保障期間至龍先生逝世後 50 年"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 錯誤。姓名表示權屬著作人格權，依著作權法第21條專屬於著作人本身，不得讓與或繼承。\n❌ (A) 配偶甲、婚生子乙、養女丙均為法定繼承人；戊為非婚生子女，經生父認領或撫育（視為認領）後亦為直系血親卑親屬，敘述正確。\n❌ (B) 民法第1187條規定遺囑人於不違反特留分規定之範圍內得自由處分遺產，敘述正確。\n❌ (D) 著作權法第30條規定著作財產權存續於著作人生存期間及其死亡後50年，敘述正確。\n📚 出處：著作權法第21條、第30條；民法第1138條、第1187條"
   },
   {
    "n": 32,
@@ -429,7 +460,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "社會權",
     "文化權"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 歲時祭儀是原住民族傳統文化的核心，給予放假以參與祭儀，是保障原住民族維護、實踐其傳統文化的文化權。\n❌ (A) 自由權是排除國家干預的防禦權，放假屬國家積極安排，非主要保障目的。\n❌ (B) 放假與財產的取得或使用無關。\n❌ (C) 社會權著重國家提供生存照顧、教育、工作等給付；本題重點在傳統祭儀文化的維護。\n📚 出處：原住民族基本法第10條、紀念日及節日實施辦法第5條；憲法增修條文第10條（原住民族文化保障）"
   },
   {
    "n": 33,
@@ -442,7 +474,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "法律保留原則",
     "誠實信用原則"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 解釋文指出不問犯行是否對乘客安全具實質風險，一律吊扣、廢止執業登記「已逾越必要程度」，即手段超過達成目的所必要，違反比例原則（必要性原則）。\n❌ (B) 信賴保護原則處理法令變更時人民既有信賴利益的保護，本題未涉及。\n❌ (C) 法律保留原則要求限制人民權利須有法律依據，本題規定本身即為法律，爭點不在此。\n❌ (D) 誠實信用原則要求行使權利、履行義務應依誠信方法，與本解釋無關。\n📚 出處：司法院釋字第749號解釋；憲法第23條（比例原則）"
   },
   {
    "n": 34,
@@ -455,7 +488,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "建商與代銷業者共同侵害消費者權益，違反公平交易法結合行為之規定",
     "公平交易法屬「成文法」與「經濟行政法」"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 公平交易法是經立法程序制定的成文法，內容在規範市場競爭秩序、由公平會執行管制與處罰，屬經濟行政法。\n❌ (A) 不服公平會的罰鍰處分，應依訴願法向上級機關（行政院）提起訴願，不是向高等法院。\n❌ (B) 消費者的契約審閱權來自消費者保護法第11條之1定型化契約的審閱期間，預售屋買賣並非訪問買賣。\n❌ (C) 結合是指事業合併、取得他事業股份等（公平交易法第10條）；本案違反第25條「足以影響交易秩序之欺罔或顯失公平行為」。\n📚 出處：公平交易法第10條、第25條；消費者保護法第11條之1；訴願法第4條"
   },
   {
    "n": 35,
@@ -468,7 +502,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "在私人拳擊場上，拳擊手在賽後毆打對手，造成對方臉部瘀青出血",
     "醫師依家屬意見和腦死病人生前簽訂放棄急救同意書，為其拔除呼吸器"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 拳擊比賽中依規則出拳可屬業務上正當行為，但賽後毆打對手已超出比賽規則，不屬刑法第22條的阻卻違法事由，可能構成傷害罪。\n❌ (A) 警察為追捕嫌犯而超速，屬刑法第21條依法令之行為，可阻卻違法。\n❌ (B) 敲破車窗救出受困昏迷小孩，屬刑法第24條緊急避難，可阻卻違法。\n❌ (D) 依安寧緩和醫療條例之規定撤除維生醫療，屬刑法第21條依法令之行為。\n📚 出處：刑法第21條（依法令行為）、第22條（業務上正當行為）、第24條（緊急避難）"
   },
   {
    "n": 36,
@@ -481,7 +516,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "delay",
     "treat"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 「quit」意為辭去（工作）。題意：John說隔天要辭掉百萬年薪的工作，讓大家很驚訝，語意合理。\n❌ (B) 「pay」意為支付，「支付他的工作」語意不通。\n❌ (C) 「delay」意為延遲，「延遲工作」無法解釋眾人的驚訝，也不符搭配習慣。\n❌ (D) 「treat」意為對待、請客，「對待工作」語意不通。\n📚 出處：英文字彙—動詞語意辨析（quit one's job 辭職）"
   },
   {
    "n": 37,
@@ -494,7 +530,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "barely",
     "namely"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 「closely」意為仔細地；「observe closely」（仔細觀察）是常見搭配，觀察仔細才能明白我的意思。\n❌ (A) 「nearly」意為幾乎，修飾動作「觀察」語意不通。\n❌ (C) 「barely」意為幾乎不、勉強，與後句「你就會明白」矛盾。\n❌ (D) 「namely」意為也就是說，用來引出具體說明，不能修飾動詞。\n📚 出處：英文字彙—副詞語意辨析（observe closely 仔細觀察）"
   },
   {
    "n": 38,
@@ -507,7 +544,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "complete",
     "standard"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 「modern」意為現代的；「in modern times」指現代，現代人吃太多油脂，所以需要多運動，語意合理。\n❌ (A) 「lonely」意為孤單的，「孤單的時代」與吃太多油脂無關。\n❌ (C) 「complete」意為完整的，「完整的時間」語意不通。\n❌ (D) 「standard」意為標準的，「標準時間」與本句文意無關。\n📚 出處：英文字彙—形容詞語意辨析（in modern times 現代）"
   },
   {
    "n": 39,
@@ -520,7 +558,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "pirates",
     "pieces"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 「pirate」原意為海盜，「software pirates」指盜版業者。正版藍光片和CD很貴，所以夜市有很多賣盜版光碟的人，語意合理。\n❌ (A) 「pigeons」意為鴿子，與販賣光碟無關。\n❌ (B) 「pillows」意為枕頭，語意不通。\n❌ (D) 「pieces」意為片、塊，無法當作販售光碟的人。\n📚 出處：英文字彙—名詞語意辨析（software pirate 盜版業者）"
   },
   {
    "n": 40,
@@ -533,7 +572,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "exhibit",
     "interview請依下文回答第 41 題至第 45 題Hurling is an ancient outdoor team game and one of the national sports of Ireland. The game ＿＿＿ 41 ＿＿＿ played"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 「investigate」意為調查；「investigate a case」（調查案件）是常見搭配，偵探被派去協助調查連續殺人案。\n❌ (B) 「estimate」意為估計，不能搭配「案件」。\n❌ (C) 「exhibit」意為展示、展出，語意不通。\n❌ (D) 「interview」意為面談、採訪，對象是人，不用於「案件」。\n📚 出處：英文字彙—動詞語意辨析（investigate a case 調查案件）"
   },
   {
    "n": 41,
@@ -548,7 +588,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
    ],
    "a": 3,
    "needfig": true,
-   "fig": "img/q/112130_301_0207_41.webp"
+   "fig": "img/q/112130_301_0207_41.webp",
+   "exp": "✅ (D) 「has been played for 3,000 years」用現在完成式被動語態，表示從過去持續到現在、已經進行了三千年；「for + 一段時間」是現在完成式的典型標誌。\n❌ (A) 「was to be」表示過去預定要做，與「已持續三千年」不符。\n❌ (B) 「is being played」是現在進行式，不能搭配「for 3,000 years」表示持續至今的期間。\n❌ (C) 「will have been」是未來完成式，指到未來某時已完成，文中沒有未來時間點。\n📚 出處：英文文法—時態（現在完成式被動語態與 for + 期間）"
   },
   {
    "n": 42,
@@ -563,7 +604,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
    ],
    "a": 2,
    "needfig": true,
-   "fig": "img/q/112130_301_0207_42.webp"
+   "fig": "img/q/112130_301_0207_42.webp",
+   "exp": "✅ (C) 「instead」意為代替、改為；雙方原本準備開戰，卻決定改以曲棍球比賽取代，語意合理，且可放句尾當副詞。\n❌ (A) 「likewise」意為同樣地，與「以比賽代替戰鬥」的轉折語意不合。\n❌ (B) 「though」放句尾意為不過、然而，此處沒有讓步語意。\n❌ (D) 「since」是連接詞或介系詞，後面須接子句或時間，不能單獨放在句尾。\n📚 出處：英文文法—副詞與連接詞（instead 表代替）"
   },
   {
    "n": 43,
@@ -578,7 +620,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
    ],
    "a": 0,
    "needfig": true,
-   "fig": "img/q/112130_301_0207_43.webp"
+   "fig": "img/q/112130_301_0207_43.webp",
+   "exp": "✅ (A) 主詞 hurling 是「被認為」是世界上速度最快的草地運動，用過去分詞「Considered」構成被動分詞構句（Being considered 省略 being）。\n❌ (B) 「Considering」是主動，意為「hurling 認為…」，語意不通。\n❌ (C) 「To consider」表目的「為了考慮」，與文意不合。\n❌ (D) 「By considering」意為藉由考慮，主詞 hurling 不能主動考慮。\n📚 出處：英文文法—分詞構句（過去分詞表被動，be considered to be）"
   },
   {
    "n": 44,
@@ -593,7 +636,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
    ],
    "a": 3,
    "needfig": true,
-   "fig": "img/q/112130_301_0207_44.webp"
+   "fig": "img/q/112130_301_0207_44.webp",
+   "exp": "✅ (D) 前句說持球最多只能走四步，所以「After four steps」（走完四步之後）球員就必須把球放在球棍上彈一下，語意連貫。\n❌ (A) 「Besides」意為除了…之外還有，語意不通。\n❌ (B) 「Through」意為穿過、透過，不能表示走完幾步之後。\n❌ (C) 「Without」意為沒有，「沒有四步」語意不通。\n📚 出處：英文文法—介系詞語意辨析（after 表時間先後）"
   },
   {
    "n": 45,
@@ -608,7 +652,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
    ],
    "a": 2,
    "needfig": true,
-   "fig": "img/q/112130_301_0207_45.webp"
+   "fig": "img/q/112130_301_0207_45.webp",
+   "exp": "✅ (C) 「require」意為需要；「skills that require swiftness, bravery…」指這些技巧需要敏捷、勇氣、力量與手眼協調，語意合理。\n❌ (A) 「decide」意為決定，「技巧決定敏捷」語意不通。\n❌ (B) 「motivate」意為激勵，「技巧激勵勇氣」不符文意。\n❌ (D) 「expand」意為擴大，「技巧擴大敏捷」語意不通。\n📚 出處：英文字彙—動詞語意辨析（require 需要）"
   },
   {
    "n": 46,
@@ -622,7 +667,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "People neglect the nutrition the food contains."
    ],
    "psg": "It’s the pride movement you probably haven’t heard of yet: a push for the acceptance and even the love of ugly fruit and vegetables. Fruit and vegetables come in every shape and size, of course, just like people do. But while we celebrate differences in people, we reject differences in our produce. We don’t like the half-launched lemon, the puny pear, or the bent banana. We may sense that Mother Nature is a gnarly lady, but we’ve never actually seen much of what she creates. It’s been hidden from us by federal standards and the aesthetic guidelines of major food sellers. A culture of food porn doesn’t help. We all seem to be eating with our eyes, not our mouths. But this is starting to change. Raley’s Supermarket in California became the first major American chain to sell gloriously grotesque produce. “You’ve got to think about what you’re not seeing in the grocery store, and that’s what we’re doing with Imperfect”, Ben Simon, the company’s co-founder said. He’s 25, not so ugly himself, and a canny businessperson. His passion is fueled by a recognition of the fact that Americans waste too much—food especially, and fruits and vegetables most of all. More than half the fruits and vegetables grown in this country never get eaten, according to an influential 2012 study by the National Resources Defense Council. Many are purchased but later tossed. But another large portion – about 20% – never even ends up in stores. And for a very superficial reason: they look bad. They don’t have bugs or disease or any other health- related problem. They are simply ugly by the obsessive standards of modern America. Simon realized that this is a multi-faceted disaster for the environment. It’s a major loss of water, at least 25 gallons for every pound of uneaten fresh food. It’s a major contributor to landfills, where rotting food leeches methane—a greenhouse gas. Food waste contributes so much to global emissions that if it were a country it would rank third, behind only China and the U.S. Our obsession with pretty fruit and perfect vegetables is also a mockery of the millions of people who would like any kind of fruit and veggies but can’t afford them. Simon’s company addresses this problem too. Farmers used to leave ugly fruits and vegetables in the field to rot, knowing they would never sell. Those that partner with Imperfect, however, get about 70 percent of the normal market value. Simon then passes the difference to customers.",
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 下一句「We all seem to be eating with our eyes, not our mouths.」說明我們用眼睛吃飯，可知「food porn」指過度重視食物的外觀。\n❌ (A) 文中的 porn 是比喻對食物外表的著迷，並非比較食物與性。\n❌ (C) 文章沒有提到人們在食物上花太多錢。\n❌ (D) 文章沒有談到忽略營養的問題。\n📚 出處：英文閱讀測驗—字義推測（由上下文推論詞意）"
   },
   {
    "n": 47,
@@ -636,7 +682,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "Making good use of ugly food brings multiple benefits."
    ],
    "psg": "It’s the pride movement you probably haven’t heard of yet: a push for the acceptance and even the love of ugly fruit and vegetables. Fruit and vegetables come in every shape and size, of course, just like people do. But while we celebrate differences in people, we reject differences in our produce. We don’t like the half-launched lemon, the puny pear, or the bent banana. We may sense that Mother Nature is a gnarly lady, but we’ve never actually seen much of what she creates. It’s been hidden from us by federal standards and the aesthetic guidelines of major food sellers. A culture of food porn doesn’t help. We all seem to be eating with our eyes, not our mouths. But this is starting to change. Raley’s Supermarket in California became the first major American chain to sell gloriously grotesque produce. “You’ve got to think about what you’re not seeing in the grocery store, and that’s what we’re doing with Imperfect”, Ben Simon, the company’s co-founder said. He’s 25, not so ugly himself, and a canny businessperson. His passion is fueled by a recognition of the fact that Americans waste too much—food especially, and fruits and vegetables most of all. More than half the fruits and vegetables grown in this country never get eaten, according to an influential 2012 study by the National Resources Defense Council. Many are purchased but later tossed. But another large portion – about 20% – never even ends up in stores. And for a very superficial reason: they look bad. They don’t have bugs or disease or any other health- related problem. They are simply ugly by the obsessive standards of modern America. Simon realized that this is a multi-faceted disaster for the environment. It’s a major loss of water, at least 25 gallons for every pound of uneaten fresh food. It’s a major contributor to landfills, where rotting food leeches methane—a greenhouse gas. Food waste contributes so much to global emissions that if it were a country it would rank third, behind only China and the U.S. Our obsession with pretty fruit and perfect vegetables is also a mockery of the millions of people who would like any kind of fruit and veggies but can’t afford them. Simon’s company addresses this problem too. Farmers used to leave ugly fruits and vegetables in the field to rot, knowing they would never sell. Those that partner with Imperfect, however, get about 70 percent of the normal market value. Simon then passes the difference to customers.",
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 全文說明善用醜蔬果可減少浪費、節省水資源、降低溫室氣體排放，並讓更多人買得起蔬果，帶來多重好處。\n❌ (A) 文中提到農民可得約七成市價，但只是其中一個細節，不是主旨。\n❌ (B) 文章重點在醜蔬果的接受與利用，不是食物分配觀點。\n❌ (C) 文章沒有主張所有人都只吃醜食物、不吃好看的食物，過度推論。\n📚 出處：英文閱讀測驗—主旨題（掌握全文中心思想）"
   },
   {
    "n": 48,
@@ -650,7 +697,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "Ugly fruits and vegetables are tossed because of bugs."
    ],
    "psg": "It’s the pride movement you probably haven’t heard of yet: a push for the acceptance and even the love of ugly fruit and vegetables. Fruit and vegetables come in every shape and size, of course, just like people do. But while we celebrate differences in people, we reject differences in our produce. We don’t like the half-launched lemon, the puny pear, or the bent banana. We may sense that Mother Nature is a gnarly lady, but we’ve never actually seen much of what she creates. It’s been hidden from us by federal standards and the aesthetic guidelines of major food sellers. A culture of food porn doesn’t help. We all seem to be eating with our eyes, not our mouths. But this is starting to change. Raley’s Supermarket in California became the first major American chain to sell gloriously grotesque produce. “You’ve got to think about what you’re not seeing in the grocery store, and that’s what we’re doing with Imperfect”, Ben Simon, the company’s co-founder said. He’s 25, not so ugly himself, and a canny businessperson. His passion is fueled by a recognition of the fact that Americans waste too much—food especially, and fruits and vegetables most of all. More than half the fruits and vegetables grown in this country never get eaten, according to an influential 2012 study by the National Resources Defense Council. Many are purchased but later tossed. But another large portion – about 20% – never even ends up in stores. And for a very superficial reason: they look bad. They don’t have bugs or disease or any other health- related problem. They are simply ugly by the obsessive standards of modern America. Simon realized that this is a multi-faceted disaster for the environment. It’s a major loss of water, at least 25 gallons for every pound of uneaten fresh food. It’s a major contributor to landfills, where rotting food leeches methane—a greenhouse gas. Food waste contributes so much to global emissions that if it were a country it would rank third, behind only China and the U.S. Our obsession with pretty fruit and perfect vegetables is also a mockery of the millions of people who would like any kind of fruit and veggies but can’t afford them. Simon’s company addresses this problem too. Farmers used to leave ugly fruits and vegetables in the field to rot, knowing they would never sell. Those that partner with Imperfect, however, get about 70 percent of the normal market value. Simon then passes the difference to customers.",
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 文中指出每磅未被食用的生鮮食物至少浪費25加侖的水，因此吃醜蔬果、減少浪費，某種程度上能節省水資源。\n❌ (A) 文中沒有提到醜食物會免費捐給貧窮國家，而是以較低價格賣給消費者。\n❌ (B) 丟棄的食物在掩埋場腐爛會釋放甲烷，反而加劇全球暖化。\n❌ (D) 文中明言醜蔬果沒有蟲害或疾病，只是外觀不好看才被丟棄。\n📚 出處：英文閱讀測驗—細節題（文意比對）"
   },
   {
    "n": 49,
@@ -664,7 +712,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "Simon tells the customers the difference between normal and ugly food."
    ],
    "psg": "It’s the pride movement you probably haven’t heard of yet: a push for the acceptance and even the love of ugly fruit and vegetables. Fruit and vegetables come in every shape and size, of course, just like people do. But while we celebrate differences in people, we reject differences in our produce. We don’t like the half-launched lemon, the puny pear, or the bent banana. We may sense that Mother Nature is a gnarly lady, but we’ve never actually seen much of what she creates. It’s been hidden from us by federal standards and the aesthetic guidelines of major food sellers. A culture of food porn doesn’t help. We all seem to be eating with our eyes, not our mouths. But this is starting to change. Raley’s Supermarket in California became the first major American chain to sell gloriously grotesque produce. “You’ve got to think about what you’re not seeing in the grocery store, and that’s what we’re doing with Imperfect”, Ben Simon, the company’s co-founder said. He’s 25, not so ugly himself, and a canny businessperson. His passion is fueled by a recognition of the fact that Americans waste too much—food especially, and fruits and vegetables most of all. More than half the fruits and vegetables grown in this country never get eaten, according to an influential 2012 study by the National Resources Defense Council. Many are purchased but later tossed. But another large portion – about 20% – never even ends up in stores. And for a very superficial reason: they look bad. They don’t have bugs or disease or any other health- related problem. They are simply ugly by the obsessive standards of modern America. Simon realized that this is a multi-faceted disaster for the environment. It’s a major loss of water, at least 25 gallons for every pound of uneaten fresh food. It’s a major contributor to landfills, where rotting food leeches methane—a greenhouse gas. Food waste contributes so much to global emissions that if it were a country it would rank third, behind only China and the U.S. Our obsession with pretty fruit and perfect vegetables is also a mockery of the millions of people who would like any kind of fruit and veggies but can’t afford them. Simon’s company addresses this problem too. Farmers used to leave ugly fruits and vegetables in the field to rot, knowing they would never sell. Those that partner with Imperfect, however, get about 70 percent of the normal market value. Simon then passes the difference to customers.",
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 農民賣給Imperfect只拿到正常市價約七成，Simon把這個價差「轉給顧客」，也就是低價收購、也以較低價格賣給消費者。\n❌ (B) 「pass the difference」不是招募別人一起賣醜食物。\n❌ (C) 「pass」意為轉交、讓利，不是向消費者隱瞞差異。\n❌ (D) 「difference」指價差，不是告訴顧客一般與醜食物的差別。\n📚 出處：英文閱讀測驗—片語推論（pass the difference 讓利給顧客）"
   },
   {
    "n": 50,
@@ -678,7 +727,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "The culture of food porn creates a disaster for the environment."
    ],
    "psg": "It’s the pride movement you probably haven’t heard of yet: a push for the acceptance and even the love of ugly fruit and vegetables. Fruit and vegetables come in every shape and size, of course, just like people do. But while we celebrate differences in people, we reject differences in our produce. We don’t like the half-launched lemon, the puny pear, or the bent banana. We may sense that Mother Nature is a gnarly lady, but we’ve never actually seen much of what she creates. It’s been hidden from us by federal standards and the aesthetic guidelines of major food sellers. A culture of food porn doesn’t help. We all seem to be eating with our eyes, not our mouths. But this is starting to change. Raley’s Supermarket in California became the first major American chain to sell gloriously grotesque produce. “You’ve got to think about what you’re not seeing in the grocery store, and that’s what we’re doing with Imperfect”, Ben Simon, the company’s co-founder said. He’s 25, not so ugly himself, and a canny businessperson. His passion is fueled by a recognition of the fact that Americans waste too much—food especially, and fruits and vegetables most of all. More than half the fruits and vegetables grown in this country never get eaten, according to an influential 2012 study by the National Resources Defense Council. Many are purchased but later tossed. But another large portion – about 20% – never even ends up in stores. And for a very superficial reason: they look bad. They don’t have bugs or disease or any other health- related problem. They are simply ugly by the obsessive standards of modern America. Simon realized that this is a multi-faceted disaster for the environment. It’s a major loss of water, at least 25 gallons for every pound of uneaten fresh food. It’s a major contributor to landfills, where rotting food leeches methane—a greenhouse gas. Food waste contributes so much to global emissions that if it were a country it would rank third, behind only China and the U.S. Our obsession with pretty fruit and perfect vegetables is also a mockery of the millions of people who would like any kind of fruit and veggies but can’t afford them. Simon’s company addresses this problem too. Farmers used to leave ugly fruits and vegetables in the field to rot, knowing they would never sell. Those that partner with Imperfect, however, get about 70 percent of the normal market value. Simon then passes the difference to customers.",
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 不正確。文中說「Many are purchased but later tossed」是指一般蔬果；醜蔬果則是「never even ends up in stores」，根本沒進到商店，不是買了才丟。\n❌ (B) 文中說食物浪費若是國家，排放量將排名第三，敘述正確。\n❌ (C) 文中提到「Our obsession with pretty fruit and perfect vegetables」，敘述正確。\n❌ (D) 只重外觀的文化導致醜蔬果被丟棄，造成浪費水資源、甲烷排放等環境災難，敘述正確。\n📚 出處：英文閱讀測驗—細節題（NOT true 判斷）"
   }
  ]
 };
