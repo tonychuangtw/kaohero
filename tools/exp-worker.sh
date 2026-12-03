@@ -43,12 +43,19 @@
 #   touch ~/.claude/exp-worker.stop        做完手上這卷就停（unit 也可直接 systemctl --user stop）
 #   ~/.claude/channels/telegram-kaohero/paused-until  session-limit 留的記號，時間未到就等
 #   ~/.claude/session-limit.state          mode=pause|hit 時等 5 分鐘再看
+# 多條同時寫（2026-12-03 Tony TG 1616／1618「切到 codex 開多線跑」）：
+#   EXP_PAR=N（unit 的 Environment，或 tools/exp-engine.sh <引擎> --par N）→ 這支當母程式，開 N 條子 worker（EXP_INST=1..N）。
+#   每條子 worker 自己挑卷、自己叫模型；挑卷用 ~/.cache/exp-claims/<pid>/ 認領（mkdir 原子操作，認領者死了別人可接手），
+#   不會兩條寫同一卷。寫入題庫之後那段（exp-skips、set-exp --write、build-index、test、build-pages、PROGRESS、commit、push、
+#   排入上架）共用同一個 index，一律拿 ~/.cache/kaohero-exp-commit.lock 排隊做，不然 test 會讀到別條寫一半的檔、commit 互相收走。
+#   TG 回報：子 worker 只有第 1 條每 15 分報一次總剩餘，年份段落不報（多條交錯年份會亂）；全部收工由母程式報一次總數。
+#   停：touch ~/.claude/exp-worker.stop（每條做完手上那卷就停）或 systemctl --user stop exp-worker（整組一起殺）。
 # 紀錄：~/.claude/exp-worker.log（每卷一行：pid、題數、跳過、tokens、費用、秒數、結果）
 # 回報：每做完一個年份、或距上次回報滿 15 分鐘，用 tg-send.sh kaohero 發一則（shared.md §17 批次回報規則）
 set -u
 # Tony 2026-11-10：本線撰寫固定 Codex；2026-12-02 TG 1545「讓claude寫」再開放 claude（訂閱）。其他引擎仍擋。
 case "${EXP_ENGINE:-codex}" in codex|claude) ;; *) echo "本線只用 Codex 或 Claude（訂閱），請用 exp-engine.sh codex|claude" >&2; exit 2 ;; esac
-ROOT="$HOME/TelegramClaude/kaoguhero"
+ROOT="${EXP_ROOT:-$HOME/TelegramClaude/kaoguhero}"   # EXP_ROOT／EXP_TGSEND／EXP_STATE 只給測試用（複製的 repo、不送 TG）
 CLAUDE="${EXP_CLAUDE_BIN:-$HOME/TelegramClaude/claude-shared/tools/claude-credit.sh}"   # 帶 CLAUDE_CREDIT=off＝只走訂閱、帳本照記；內部仍走 ~/bin/claude shim，不搶 kaohero 線的 bot
 export CLAUDE_CREDIT_TAG=kaohero-exp-worker
 MODEL="${EXP_MODEL:-claude-opus-5-5}"
@@ -66,31 +73,61 @@ while [ $# -gt 0 ]; do case "$1" in
   --pid) ONE_PID="$2"; ONCE=1; shift 2 ;; --redo) export EXP_REDO="$2"; shift 2 ;; --dry) DRY=1; ONCE=1; shift ;;
   *) echo "用法見檔頭" >&2; exit 2 ;; esac; done
 [ -n "${EXP_REDO:-}" ] && { [ "$DRY" = 1 ] && [ -n "$ONE_PID" ] || { echo "--redo 只能配 --pid 與 --dry" >&2; exit 2; }; }
+PAR="${EXP_PAR:-1}"; INST="${EXP_INST:-}"
+case "$PAR" in ''|*[!0-9]*) PAR=1 ;; esac
 LOG="$HOME/.claude/exp-worker.log"
 FAILED="$HOME/.claude/exp-worker.failed"
 DRYDIR="$HOME/.cache/exp-dry"
 if [ "$DRY" = 1 ]; then mkdir -p "$DRYDIR"; rm -f "$DRYDIR"/*; LOG="$DRYDIR/worker.log"; FAILED="$DRYDIR/failed"; fi
 STOP="$HOME/.claude/exp-worker.stop"
-LOCK="$HOME/.claude/exp-worker.lock"
-TGSEND="$HOME/TelegramClaude/claude-shared/machines/claudebot500/tg-sessions/tg-send.sh"
+LOCK="$HOME/.claude/exp-worker${INST:+.$INST}.lock"
+CLAIMS="$HOME/.cache/exp-claims"; MYCLAIM=""
+CLOCK="$HOME/.cache/kaohero-exp-commit.lock"
+SUMDIR="$HOME/.cache/exp-par"
+if [ -n "${EXP_STATE:-}" ]; then   # 測試：狀態檔全放這個目錄，不碰正式 worker 的
+  mkdir -p "$EXP_STATE"; LOG="$EXP_STATE/worker.log"; FAILED="$EXP_STATE/failed"; STOP="$EXP_STATE/stop"
+  LOCK="$EXP_STATE/lock${INST:+.$INST}"; CLAIMS="$EXP_STATE/claims"; CLOCK="$EXP_STATE/commit.lock"; SUMDIR="$EXP_STATE/par"
+fi
+TGSEND="${EXP_TGSEND:-$HOME/TelegramClaude/claude-shared/machines/claudebot500/tg-sessions/tg-send.sh}"
 PAUSED="$HOME/.claude/channels/telegram-kaohero/paused-until"
 LSTATE="$HOME/.claude/session-limit.state"
 T="${XDG_RUNTIME_DIR:-/tmp}/exp-worker.$$"; mkdir -p "$T"
-cleanup() { rm -rf "$T"; rm -f "$LOCK"; [[ "${ENGINE:-codex}" = agy || "${ENGINE:-codex}" = codex ]] && ssh "${SSHOPT[@]}" "$AGY_HOST" "rm -rf $AGY_T" >/dev/null 2>&1; return 0; }
+cleanup() { rm -rf "$T"; rm -f "$LOCK"; [ -n "$MYCLAIM" ] && rm -rf "$MYCLAIM"; [[ "${ENGINE:-codex}" = agy || "${ENGINE:-codex}" = codex ]] && ssh "${SSHOPT[@]}" "$AGY_HOST" "rm -rf $AGY_T" >/dev/null 2>&1; return 0; }
 trap cleanup EXIT
 export PATH="$HOME/bin:$HOME/.npm-global/bin:/usr/local/bin:/usr/bin:/bin"
 export DISABLE_AUTOUPDATER=1
 unset TELEGRAM_STATE_DIR
 
 now() { TZ=Asia/Taipei date '+%m/%d %H:%M'; }
-log() { printf '%s %s\n' "$(now)" "$1" >> "$LOG"; }
+log() { printf '%s %s\n' "$(now)" "${INST:+[$INST] }$1" >> "$LOG"; }
 report() { if [ "$DRY" = 1 ]; then printf '[dry 不送 TG] %s\n' "$1" >&2; else printf '%s\n' "$1" | "$TGSEND" kaohero >/dev/null 2>&1 || true; fi; }
 
 # 一次只准一個 worker：兩個一起跑會同時改題庫、push 互撞
 if [ -f "$LOCK" ] && kill -0 "$(cat "$LOCK" 2>/dev/null)" 2>/dev/null; then echo "已有 worker 在跑（pid $(cat "$LOCK")）"; exit 1; fi
 echo $$ > "$LOCK"
-rm -f "$STOP"
+[ -z "$INST" ] && rm -f "$STOP"
 cd "$ROOT" || exit 1
+
+# 母程式：開 N 條子 worker、等全部收工、報一次總數（子 worker 帶 EXP_INST，不會再進這段）
+if [ -z "$INST" ] && [ "$PAR" -gt 1 ] && [ -z "$ONE_PID" ] && [ "$DRY" = 0 ] && [ "$ONCE" = 0 ]; then
+  mkdir -p "$SUMDIR" "$CLAIMS"; rm -f "$SUMDIR"/*.sum
+  for d in "$CLAIMS"/*/; do [ -d "$d" ] || continue; o=$(cat "$d/owner" 2>/dev/null); kill -0 "${o:-0}" 2>/dev/null || rm -rf "$d"; done
+  kids=()
+  for i in $(seq 1 "$PAR"); do
+    EXP_INST=$i bash "$0" --match "$MATCH" ${LIMIT:+--limit "$LIMIT"} & kids+=($!)
+    sleep 20      # 錯開啟動，免得第一輪同時 ssh、同時搶鎖
+  done
+  trap 'kill "${kids[@]}" 2>/dev/null; cleanup' TERM INT
+  log "開 $PAR 條同時寫（引擎 $ENGINE，範圍 $MATCH）"
+  wait
+  read -r tp tq ts tf < <(cat "$SUMDIR"/*.sum 2>/dev/null | awk '{a+=$1;b+=$2;c+=$3;d+=$4}END{print a+0,b+0,c+0,d+0}')
+  left=$(node tools/exp-next.js --match "$MATCH" 2>&1 >/dev/null | tail -1)
+  log "全部收工（$PAR 條）：${tp} 卷、${tq} 題、跳 ${ts}、失敗 ${tf}"
+  report "📝 $(now) 詳解批次收工（$PAR 條同時寫，引擎 $ENGINE）
+本輪累計：${tp} 卷、${tq} 題已寫、${ts} 題跳過、${tf} 卷失敗
+${left}（範圍 ${MATCH}）"
+  exit 0
+fi
 
 wait_quota() {   # 額度守門：session-limit 暫停中或 paused-until 未到就等，不要在撞頂時空轉燒重試
   [ "$ENGINE" = claude ] || return 0            # 這兩個記號是本機 Claude 訂閱的額度，agy／deepseek／openai 不受影響
@@ -155,6 +192,7 @@ run_model() {   # $1=prompt 檔（本機）  $2=out.json 落點（本機）；pa
 done_papers=0; done_q=0; done_skip=0; fails=0; consec_fail=0; prev_pid=""
 last_report=$(date +%s); last_year=""; year_papers=0; year_q=0; year_skip=0
 report_progress() {   # $1 = 標題
+  [ -n "$INST" ] && { [ "$INST" = 1 ] && [[ "$1" == 進度* ]] || { last_report=$(date +%s); return 0; }; }
   local left; left=$(node tools/exp-next.js --match "$MATCH" 2>&1 >/dev/null | tail -1)
   report "📝 $(now) $1
 本輪累計：${done_papers} 卷、${done_q} 題已寫、${done_skip} 題跳過、${fails} 卷失敗
@@ -170,7 +208,19 @@ while :; do
     [ "${n1:-0}" -gt 0 ] 2>/dev/null || { log "$ONE_PID 沒有待寫題"; break; }
     line="$ONE_PID $n1 $(node -e "global.window={};require('./js/data/exam/$ONE_PID.js');console.log(window.APP_EXAM_PAPERS['$ONE_PID'].title)")"
   else
-    line=$(node tools/exp-next.js --match "$MATCH" --limit 1 2>/dev/null | head -1)
+    if [ -n "$INST" ]; then
+      [ -n "$MYCLAIM" ] && rm -rf "$MYCLAIM"; MYCLAIM=""; line=""
+      while read -r cand; do
+        [ -n "$cand" ] || continue; c="$CLAIMS/${cand%% *}"
+        if ! mkdir "$c" 2>/dev/null; then
+          o=$(cat "$c/owner" 2>/dev/null); kill -0 "${o:-0}" 2>/dev/null && continue
+          rm -rf "$c"; mkdir "$c" 2>/dev/null || continue      # 認領者死了：接手
+        fi
+        echo $$ > "$c/owner"; MYCLAIM="$c"; line="$cand"; break
+      done < <(node tools/exp-next.js --match "$MATCH" --limit $((PAR*3+10)) 2>/dev/null)
+    else
+      line=$(node tools/exp-next.js --match "$MATCH" --limit 1 2>/dev/null | head -1)
+    fi
   fi
   [ -n "$line" ] || { log "範圍 $MATCH 已無待寫卷"; report_progress "詳解批次完成（範圍 ${MATCH} 已無待寫卷）"; break; }
   pid=${line%% *}; rest=${line#* }; n_todo=${rest%% *}; title=${rest#* }
@@ -244,6 +294,7 @@ PY
     echo "dry: $pid 引擎=$ENGINE_NAME 寫 $n_written 跳 $n_skip $usage ${secs}s → $DRYDIR"
     break
   fi
+  exec 9>"$CLOCK"; flock -x 9          # 以下改共用的檔與 git，多條同時寫時排隊（單條時拿鎖也無妨）
   n_skip=$(node tools/exp-skip-add.js "$pid" "$T/skip.json" 2>/dev/null || echo 0)
   if [ "$n_written" -gt 0 ]; then
     node tools/set-exp.js "$T/patch.json" --write > /dev/null 2>&1
@@ -251,6 +302,7 @@ PY
     if ! node test/test.js > "$T/test.txt" 2>&1; then
       log "$pid 失敗：test.js 不過，還原 $(tail -2 "$T/test.txt" | tr '\n' ' ')"
       git checkout -- js/data/exam/"$pid".js js/data/exams.js 2>/dev/null
+      flock -u 9
       fails=$((fails+1)); consec_fail=$((consec_fail+1)); printf '%s\n' "$pid" >> "$FAILED"
       [ "$consec_fail" -ge 3 ] && { report "⚠️ $(now) 詳解 worker 連續 3 卷 test 不過（最後 $pid），先停"; break; }
       [ "$ONCE" = 1 ] && break; continue
@@ -295,6 +347,7 @@ worker: $usage ${secs}s engine=$ENGINE_NAME" 2>/dev/null
     report "詳解已存檔，年度入列失敗，請核對 release-queue.json"
     exit 1
   fi
+  flock -u 9
   log "$pid 寫 $n_written／待 $n_todo 跳 $n_skip $usage ${secs}s"
   done_papers=$((done_papers+1)); done_q=$((done_q+n_written)); done_skip=$((done_skip+n_skip)); consec_fail=0
   year_papers=$((year_papers+1)); year_q=$((year_q+n_written)); year_skip=$((year_skip+n_skip))
@@ -303,3 +356,4 @@ worker: $usage ${secs}s engine=$ENGINE_NAME" 2>/dev/null
   [ "$LIMIT" -gt 0 ] && [ "$done_papers" -ge "$LIMIT" ] && break
 done
 log "收工：${done_papers} 卷、${done_q} 題、跳 ${done_skip}、失敗 ${fails}"
+[ -n "$INST" ] && { mkdir -p "$SUMDIR"; echo "$done_papers $done_q $done_skip $fails" > "$SUMDIR/$INST.sum"; }

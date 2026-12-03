@@ -67,6 +67,13 @@ Tony 2026-09-06 15:40「依序開始全部寫解析」、「除非有什麼解�
 - 題幹或選項在轉檔時毀損、缺公式的題
 - 官方答案與教科書明顯衝突的題（寧可不寫，不要寫出誤導內容）
 
+## exp-worker 多條同時寫（2026-12-03 Tony TG 1618）
+
+- `bash tools/exp-engine.sh codex --par 5`（claude 同理）：unit 帶 `EXP_PAR=5`，exp-worker.sh 當母程式開 5 條子 worker，不帶 `--par` 沿用目前條數，`--par 1` 回一條
+- 不會兩條寫同一卷：子 worker 用 `~/.cache/exp-claims/<pid>/` 認領（mkdir 原子；認領者死了可接手）。寫入題庫之後的整段（exp-skips、set-exp、build-index、test、build-pages、PROGRESS、commit、push、排入上架）拿 `~/.cache/kaohero-exp-commit.lock` 排隊
+- log 每行前面 `[N]` 是第幾條；TG 只有第 1 條每 15 分報總剩餘，全部收工由母程式報一次總數
+- 測試不要動正式 repo：`EXP_ROOT=<複製的 repo> EXP_STATE=<狀態目錄> EXP_TGSEND=<假送訊> EXP_ENGINE=claude EXP_CLAUDE_BIN=<假模型>`。複製的 repo 要自己設 `git config user.name/email`（brain 沒有全域 git 身分，否則 commit 靜默失敗、檔案停在已暫存）
+
 ## exp-worker 停下來時怎麼判（踩過的坑，2026-09-17）
 
 worker 從不「掛掉」，`systemctl --user is-active exp-worker` 永遠是 active —— 它撞到錯就睡 30 分再重試，
