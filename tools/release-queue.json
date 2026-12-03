@@ -1167,5 +1167,244 @@
    "day": "2026-12-03"
   }
  ],
- "preparing": []
+ "preparing": [
+  {
+   "name": "115 年醫事放射師",
+   "pids": [
+    "rad-115-1-rad1",
+    "rad-115-1-rad2",
+    "rad-115-1-rad3",
+    "rad-115-1-rad4",
+    "rad-115-1-rad5",
+    "rad-115-1-rad6",
+    "rad-115-2-rad1",
+    "rad-115-2-rad2",
+    "rad-115-2-rad3",
+    "rad-115-2-rad4",
+    "rad-115-2-rad5",
+    "rad-115-2-rad6"
+   ]
+  },
+  {
+   "name": "114 年醫事放射師",
+   "pids": [
+    "rad-114-1-rad1",
+    "rad-114-1-rad2",
+    "rad-114-1-rad3",
+    "rad-114-1-rad4",
+    "rad-114-1-rad5",
+    "rad-114-1-rad6",
+    "rad-114-2-rad1",
+    "rad-114-2-rad2",
+    "rad-114-2-rad3",
+    "rad-114-2-rad4",
+    "rad-114-2-rad5",
+    "rad-114-2-rad6"
+   ]
+  },
+  {
+   "name": "113 年醫事放射師",
+   "pids": [
+    "rad-113-1-rad1",
+    "rad-113-1-rad2",
+    "rad-113-1-rad3",
+    "rad-113-1-rad4",
+    "rad-113-1-rad5",
+    "rad-113-1-rad6",
+    "rad-113-2-rad1",
+    "rad-113-2-rad2",
+    "rad-113-2-rad3",
+    "rad-113-2-rad4",
+    "rad-113-2-rad5",
+    "rad-113-2-rad6"
+   ]
+  },
+  {
+   "name": "112 年醫事放射師",
+   "pids": [
+    "rad-112-1-rad1",
+    "rad-112-1-rad2",
+    "rad-112-1-rad3",
+    "rad-112-1-rad4",
+    "rad-112-1-rad5",
+    "rad-112-1-rad6",
+    "rad-112-2-rad1",
+    "rad-112-2-rad2",
+    "rad-112-2-rad3",
+    "rad-112-2-rad4",
+    "rad-112-2-rad5",
+    "rad-112-2-rad6"
+   ]
+  },
+  {
+   "name": "111 年醫事放射師",
+   "pids": [
+    "rad-111-1-rad1",
+    "rad-111-1-rad2",
+    "rad-111-1-rad3",
+    "rad-111-1-rad4",
+    "rad-111-1-rad5",
+    "rad-111-1-rad6",
+    "rad-111-2-rad1",
+    "rad-111-2-rad2",
+    "rad-111-2-rad3",
+    "rad-111-2-rad4",
+    "rad-111-2-rad5",
+    "rad-111-2-rad6"
+   ]
+  },
+  {
+   "name": "110 年醫事放射師",
+   "pids": [
+    "rad-110-1-rad1",
+    "rad-110-1-rad2",
+    "rad-110-1-rad3",
+    "rad-110-1-rad4",
+    "rad-110-1-rad5",
+    "rad-110-1-rad6",
+    "rad-110-2-rad1",
+    "rad-110-2-rad2",
+    "rad-110-2-rad3",
+    "rad-110-2-rad4",
+    "rad-110-2-rad5",
+    "rad-110-2-rad6"
+   ]
+  },
+  {
+   "name": "109 年醫事放射師",
+   "pids": [
+    "rad-109-1-rad1",
+    "rad-109-1-rad2",
+    "rad-109-1-rad3",
+    "rad-109-1-rad4",
+    "rad-109-1-rad5",
+    "rad-109-1-rad6",
+    "rad-109-2-rad1",
+    "rad-109-2-rad2",
+    "rad-109-2-rad3",
+    "rad-109-2-rad4",
+    "rad-109-2-rad5",
+    "rad-109-2-rad6"
+   ]
+  },
+  {
+   "name": "108 年醫事放射師",
+   "pids": [
+    "rad-108-1-rad1",
+    "rad-108-1-rad2",
+    "rad-108-1-rad3",
+    "rad-108-1-rad4",
+    "rad-108-1-rad5",
+    "rad-108-1-rad6",
+    "rad-108-2-rad1",
+    "rad-108-2-rad2",
+    "rad-108-2-rad3",
+    "rad-108-2-rad4",
+    "rad-108-2-rad5",
+    "rad-108-2-rad6"
+   ]
+  },
+  {
+   "name": "107 年醫事放射師",
+   "pids": [
+    "rad-107-1-rad1",
+    "rad-107-1-rad2",
+    "rad-107-1-rad3",
+    "rad-107-1-rad4",
+    "rad-107-1-rad5",
+    "rad-107-1-rad6",
+    "rad-107-2-rad1",
+    "rad-107-2-rad2",
+    "rad-107-2-rad3",
+    "rad-107-2-rad4",
+    "rad-107-2-rad5",
+    "rad-107-2-rad6"
+   ]
+  },
+  {
+   "name": "106 年醫事放射師",
+   "pids": [
+    "rad-106-1-rad1",
+    "rad-106-1-rad2",
+    "rad-106-1-rad3",
+    "rad-106-1-rad4",
+    "rad-106-1-rad5",
+    "rad-106-1-rad6",
+    "rad-106-2-rad1",
+    "rad-106-2-rad2",
+    "rad-106-2-rad3",
+    "rad-106-2-rad4",
+    "rad-106-2-rad5",
+    "rad-106-2-rad6"
+   ]
+  },
+  {
+   "name": "105 年醫事放射師",
+   "pids": [
+    "rad-105-1-rad1",
+    "rad-105-1-rad2",
+    "rad-105-1-rad3",
+    "rad-105-1-rad4",
+    "rad-105-1-rad5",
+    "rad-105-1-rad6",
+    "rad-105-2-rad1",
+    "rad-105-2-rad2",
+    "rad-105-2-rad3",
+    "rad-105-2-rad4",
+    "rad-105-2-rad5",
+    "rad-105-2-rad6"
+   ]
+  },
+  {
+   "name": "104 年醫事放射師",
+   "pids": [
+    "rad-104-1-rad1",
+    "rad-104-1-rad2",
+    "rad-104-1-rad3",
+    "rad-104-1-rad4",
+    "rad-104-1-rad5",
+    "rad-104-1-rad6",
+    "rad-104-2-rad1",
+    "rad-104-2-rad2",
+    "rad-104-2-rad3",
+    "rad-104-2-rad4",
+    "rad-104-2-rad5",
+    "rad-104-2-rad6"
+   ]
+  },
+  {
+   "name": "103 年醫事放射師",
+   "pids": [
+    "rad-103-1-rad1",
+    "rad-103-1-rad2",
+    "rad-103-1-rad3",
+    "rad-103-1-rad4",
+    "rad-103-1-rad5",
+    "rad-103-1-rad6",
+    "rad-103-2-rad1",
+    "rad-103-2-rad2",
+    "rad-103-2-rad3",
+    "rad-103-2-rad4",
+    "rad-103-2-rad5",
+    "rad-103-2-rad6"
+   ]
+  },
+  {
+   "name": "102 年醫事放射師",
+   "pids": [
+    "rad-102-1-rad1",
+    "rad-102-1-rad2",
+    "rad-102-1-rad3",
+    "rad-102-1-rad4",
+    "rad-102-1-rad5",
+    "rad-102-1-rad6",
+    "rad-102-2-rad1",
+    "rad-102-2-rad2",
+    "rad-102-2-rad3",
+    "rad-102-2-rad4",
+    "rad-102-2-rad5",
+    "rad-102-2-rad6"
+   ]
+  }
+ ]
 }

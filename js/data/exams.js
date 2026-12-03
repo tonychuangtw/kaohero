@@ -7435,6 +7435,36 @@ window.APP_SUBJECTS = {
   "name": "航海學大意與輪機學大意",
   "note": "",
   "stage": 3
+ },
+ "rad1": {
+  "name": "基礎醫學",
+  "note": "",
+  "stage": 1
+ },
+ "rad2": {
+  "name": "醫學物理學與輻射安全",
+  "note": "",
+  "stage": 1
+ },
+ "rad3": {
+  "name": "放射線器材學",
+  "note": "",
+  "stage": 1
+ },
+ "rad4": {
+  "name": "放射線診斷原理與技術學",
+  "note": "",
+  "stage": 1
+ },
+ "rad5": {
+  "name": "放射線治療原理與技術學",
+  "note": "",
+  "stage": 1
+ },
+ "rad6": {
+  "name": "核子醫學診療原理與技術學",
+  "note": "",
+  "stage": 1
  }
 };
 window.APP_EXAMS = [
