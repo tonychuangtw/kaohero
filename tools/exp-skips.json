@@ -35688,6 +35688,33 @@
    "at": "2026-09-17"
   }
  ],
+ "vet-108-1-vet2": [
+  {
+   "n": 23,
+   "reason": "A、C 均成立。Verapamil 直接阻斷 L 型鈣通道；amiodarone 也能阻斷鈣通道並減慢房室結傳導。題幹未限定「主要抗心律不整機轉」。[FDA amiodarone 仿單](https://www.accessdata.fda",
+   "at": "2026-12-03"
+  },
+  {
+   "n": 33,
+   "reason": "C 若指「臨床上不用作止吐藥」則合理，但題幹問的是「不具止吐作用」。Morphine 在犬可引起嘔吐，也有實驗證實的中樞止吐作用，無法將 C 判為絕對正確。[犬的鴉片類致吐與止吐研究](https://pubmed.ncbi.nlm.nih",
+   "at": "2026-12-03"
+  },
+  {
+   "n": 50,
+   "reason": "Idoxuridine 是核苷類似物，磷酸化後會摻入 DNA，干擾病毒複製。官方答案 A 將直接作用寫成阻斷轉譯；B 的「終止 DNA 合成」也未準確描述此藥，無法可靠作答。[美國國家癌症研究所 idoxuridine 藥物條目](http",
+   "at": "2026-12-03"
+  },
+  {
+   "n": 57,
+   "reason": "A、C 均有依據。Tilmicosin 具有典型心臟毒性，clarithromycin 在臨床使用時也可能延長 QT 間期並引發心室性心律不整。題幹未限定動物種類或心臟毒性的型態。[Clarithromycin 仿單的心律不整警示](htt",
+   "at": "2026-12-03"
+  },
+  {
+   "n": 64,
+   "reason": "Rimantadine 的典型抗病毒作用是干擾 A 型流感病毒 M2 質子通道，抑制早期脫殼。官方答案 A 寫的是病毒顆粒組裝，屬另一階段，四個選項均未列出脫殼。[Rimantadine 仿單的作用機轉](https://dailymed.",
+   "at": "2026-12-03"
+  }
+ ],
  "vet-108-1-vet3": [
   {
    "n": 1,
