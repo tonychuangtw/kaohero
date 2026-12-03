@@ -1193,6 +1193,23 @@
     "rad-106-2-rad5",
     "rad-106-2-rad6"
    ]
+  },
+  {
+   "name": "105 年醫事放射師",
+   "pids": [
+    "rad-105-1-rad1",
+    "rad-105-1-rad2",
+    "rad-105-1-rad3",
+    "rad-105-1-rad4",
+    "rad-105-1-rad5",
+    "rad-105-1-rad6",
+    "rad-105-2-rad1",
+    "rad-105-2-rad2",
+    "rad-105-2-rad3",
+    "rad-105-2-rad4",
+    "rad-105-2-rad5",
+    "rad-105-2-rad6"
+   ]
   }
  ],
  "done": [
@@ -1338,23 +1355,6 @@
   }
  ],
  "preparing": [
-  {
-   "name": "105 年醫事放射師",
-   "pids": [
-    "rad-105-1-rad1",
-    "rad-105-1-rad2",
-    "rad-105-1-rad3",
-    "rad-105-1-rad4",
-    "rad-105-1-rad5",
-    "rad-105-1-rad6",
-    "rad-105-2-rad1",
-    "rad-105-2-rad2",
-    "rad-105-2-rad3",
-    "rad-105-2-rad4",
-    "rad-105-2-rad5",
-    "rad-105-2-rad6"
-   ]
-  },
   {
    "name": "104 年醫事放射師",
    "pids": [
