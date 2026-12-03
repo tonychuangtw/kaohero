@@ -35688,6 +35688,43 @@
    "at": "2026-09-17"
   }
  ],
+ "vet-107-2-vet2": [
+  {
+   "n": 4,
+   "reason": "B、D 均符合「不會形成不溶性的複合物」。Lincomycin 與 spectinomycin 可製成複方，而 dimercaprol 仿單將其與無機汞形成的螯合物列為水溶性。[FDA 仿單〈作用機制〉](https://www.acces",
+   "at": "2026-12-03"
+  },
+  {
+   "n": 16,
+   "reason": "B 是重要但較少見的不良反應。犬使用 phenobarbital 常見鎮靜、共濟失調、多飲及多尿；常見的肝酵素升高也不能直接判為肝毒性。四項均不符合「最主要且常見」。[ACVIM 犬癲癇治療共識](https://pmc.ncbi.nlm.",
+   "at": "2026-12-03"
+  },
+  {
+   "n": 33,
+   "reason": "B 符合 H₁ 抗組織胺的條件，典型用途是防治暈動症。A、D 才是以擬交感作用減輕黏膜充血的藥物。沒有選項同時符合題幹的受體與藥物分類。[Dimenhydrinate 仿單](https://dailymed.nlm.nih.gov/dai",
+   "at": "2026-12-03"
+  },
+  {
+   "n": 43,
+   "reason": "C 可控制甲狀腺機能亢進貓的心搏過速，但單用 atenolol 的降壓效果有限。ACVIM 共識列 amlodipine 為此情境的第一線降壓藥，選項未提供。[ACVIM 犬貓高血壓共識](https://pmc.ncbi.nlm.nih.",
+   "at": "2026-12-03"
+  },
+  {
+   "n": 45,
+   "reason": "Methionine 的確含有 C 所列的硫，但硫在動物營養學中屬巨量礦物質。題幹指定「微量元素」，四項中沒有同時符合元素分類與胺基酸組成的答案。[《Veterinary Toxicology》〈Sulfur〉](https://digit",
+   "at": "2026-12-03"
+  },
+  {
+   "n": 71,
+   "reason": "A 明確錯誤，imidocarb 可肌肉或皮下注射。D 也過於絕對，犬用仿單記載懷孕動物的安全性及有效性尚未確立，未列為一律禁用，故無法支持唯一錯項。[Imizol 犬用仿單](https://dailymed.nlm.nih.gov/da",
+   "at": "2026-12-03"
+  },
+  {
+   "n": 72,
+   "reason": "B 是精確的抗黴菌藥分類，但 amphotericin B 本身也具巨環內酯結構。題目未限定 A 指抗細菌的巨環內酯類，也未問最具體分類，因此依化學結構解讀時 A、B 均成立。",
+   "at": "2026-12-03"
+  }
+ ],
  "vet-107-2-vet3": [
   {
    "n": 9,
