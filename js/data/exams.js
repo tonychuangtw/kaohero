@@ -7465,6 +7465,196 @@ window.APP_SUBJECTS = {
   "name": "核子醫學診療原理與技術學",
   "note": "",
   "stage": 1
+ },
+ "rt1": {
+  "name": "心肺基礎醫學",
+  "note": "",
+  "stage": 1
+ },
+ "rt2": {
+  "name": "基礎呼吸治療學",
+  "note": "",
+  "stage": 1
+ },
+ "rt3": {
+  "name": "呼吸治療儀器設備學",
+  "note": "",
+  "stage": 1
+ },
+ "rt4": {
+  "name": "呼吸器原理及應用",
+  "note": "",
+  "stage": 1
+ },
+ "rt5": {
+  "name": "重症呼吸治療學",
+  "note": "",
+  "stage": 1
+ },
+ "rt6": {
+  "name": "呼吸疾病學",
+  "note": "",
+  "stage": 1
+ },
+ "vet1": {
+  "name": "獸醫病理學",
+  "note": "",
+  "stage": 1
+ },
+ "vet2": {
+  "name": "獸醫藥理學",
+  "note": "",
+  "stage": 1
+ },
+ "vet3": {
+  "name": "獸醫實驗診斷學",
+  "note": "",
+  "stage": 1
+ },
+ "vet4": {
+  "name": "獸醫普通疾病學",
+  "note": "",
+  "stage": 1
+ },
+ "vet5": {
+  "name": "獸醫傳染病學",
+  "note": "",
+  "stage": 1
+ },
+ "vet6": {
+  "name": "獸醫公共衛生學",
+  "note": "",
+  "stage": 1
+ },
+ "mid1": {
+  "name": "基礎醫學",
+  "note": "",
+  "stage": 1
+ },
+ "mid2": {
+  "name": "基本護理學與護理行政",
+  "note": "",
+  "stage": 1
+ },
+ "mid3": {
+  "name": "各科護理學",
+  "note": "",
+  "stage": 1
+ },
+ "mid4": {
+  "name": "助產學（一）",
+  "note": "",
+  "stage": 1
+ },
+ "mid5": {
+  "name": "助產學（二）",
+  "note": "",
+  "stage": 1
+ },
+ "opt1": {
+  "name": "眼球解剖生理學與倫理法規",
+  "note": "",
+  "stage": 1
+ },
+ "opt2": {
+  "name": "視覺光學",
+  "note": "",
+  "stage": 1
+ },
+ "opt3": {
+  "name": "視光學",
+  "note": "",
+  "stage": 1
+ },
+ "opt4": {
+  "name": "隱形眼鏡學與配鏡學",
+  "note": "",
+  "stage": 1
+ },
+ "opt5": {
+  "name": "低視力學",
+  "note": "",
+  "stage": 1
+ },
+ "slp1": {
+  "name": "基礎言語科學",
+  "note": "",
+  "stage": 1
+ },
+ "slp2": {
+  "name": "神經性溝通障礙學",
+  "note": "",
+  "stage": 1
+ },
+ "slp3": {
+  "name": "兒童語言障礙學",
+  "note": "",
+  "stage": 1
+ },
+ "slp4": {
+  "name": "嗓音與吞嚥障礙學",
+  "note": "",
+  "stage": 1
+ },
+ "slp5": {
+  "name": "構音與語暢障礙學",
+  "note": "",
+  "stage": 1
+ },
+ "slp6": {
+  "name": "溝通障礙總論",
+  "note": "",
+  "stage": 1
+ },
+ "aud1": {
+  "name": "基礎聽力科學",
+  "note": "",
+  "stage": 1
+ },
+ "aud2": {
+  "name": "行為聽力學",
+  "note": "",
+  "stage": 1
+ },
+ "aud3": {
+  "name": "電生理聽力學",
+  "note": "",
+  "stage": 1
+ },
+ "aud4": {
+  "name": "聽覺輔具原理與實務學",
+  "note": "",
+  "stage": 1
+ },
+ "aud5": {
+  "name": "聽覺與平衡系統之創健與復健學",
+  "note": "",
+  "stage": 1
+ },
+ "aud6": {
+  "name": "聽語溝通障礙學",
+  "note": "",
+  "stage": 1
+ },
+ "dtt1": {
+  "name": "牙體技術學（一）",
+  "note": "",
+  "stage": 1
+ },
+ "dtt2": {
+  "name": "牙體技術學（二）",
+  "note": "",
+  "stage": 1
+ },
+ "dtt3": {
+  "name": "牙體技術學（三）",
+  "note": "",
+  "stage": 1
+ },
+ "dtt4": {
+  "name": "牙體技術學（四）",
+  "note": "",
+  "stage": 1
  }
 };
 window.APP_EXAMS = [
