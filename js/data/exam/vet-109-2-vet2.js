@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "受體拮抗（receptor antagonism）",
     "化學拮抗（chemical antagonism）"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) Xylazine 活化 α₂ 腎上腺素受體而產生鎮靜，tolazoline 阻斷該受體，可逆轉鎮靜作用。\n❌ (A) 相加作用是兩藥合用的效果等於各自效果之和。\n❌ (B) 相乘作用會使合用效果超過相加時的預期。\n❌ (D) 化學拮抗需由兩種物質直接結合或反應，使活性降低。\n📚 出處：藥效學的受體拮抗與 α₂ 致效劑"
   },
   {
    "n": 2,
@@ -39,7 +40,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "quinine",
     "digoxin"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Digoxin 是毛地黃來源的強心配醣體，結構由類固醇苷元與糖組成。\n❌ (A) Morphine 是罌粟來源的鴉片生物鹼。\n❌ (B) Atropine 是茄科植物來源的莨菪烷生物鹼。\n❌ (C) Quinine 是金雞納樹皮來源的喹啉生物鹼。\n📚 出處：生藥學的生物鹼與強心配醣體分類"
   },
   {
    "n": 3,
@@ -52,7 +54,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "pancuronium",
     "physostigmine"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Physostigmine 是三級胺，可穿越血腦障壁，抑制腦內乙醯膽鹼酯酶。\n❌ (A) Bethanechol 是帶永久正電的季銨化合物，主要刺激周邊蕈毒鹼受體。\n❌ (B) Pyridostigmine 帶季銨基，抑制膽鹼酯酶的作用主要在周邊。\n❌ (C) Pancuronium 帶季銨基，主要阻斷骨骼肌神經肌肉接合處。\n📚 出處：膽鹼性藥物的胺基結構與血腦障壁通透性"
   },
   {
    "n": 4,
@@ -65,7 +68,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "carbachol",
     "doxycycline"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Doxycycline 的脂溶性較高，可穿越血腦障壁，在腦脊髓液中達到一定濃度。\n❌ (A) Succinylcholine 有兩個季銨基，難以被動穿過血腦障壁。\n❌ (B) Edrophonium 是季銨化合物，作用主要侷限於周邊。\n❌ (C) Carbachol 帶永久正電，難以穿過腦微血管內皮細胞膜。\n📚 出處：血腦障壁與[《MSD 獸醫手冊》四環黴素類的組織分布](https://www.msdvetmanual.com/pharmacology/antibacterial-agents/tetracyclines-use-in-animals)"
   },
   {
    "n": 5,
@@ -78,7 +82,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "標準安全界限最常被用於估算藥品在標的器官的穿透百分率",
     "當標準安全界限計算公式的分子愈大，表示愈安全"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 標準安全界限＝（LD₁－ED₉₉）／ED₉₉ × 100%。分母相同時，分子愈大，出現少數死亡與達到廣泛療效之間的劑量差愈大。\n❌ (A) 公式採用使 1% 個體死亡的 LD₁。\n❌ (B) 傳統治療指數用 LD₅₀／ED₅₀，較難反映敏感個體的風險。\n❌ (C) 此指標衡量劑量安全範圍，無法估算器官穿透率。\n📚 出處：量反應劑量曲線的治療指數與標準安全界限"
   },
   {
    "n": 6,
@@ -104,7 +109,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "diazepam→N-desmethyldiazepam",
     "procaine→p-aminobenzoic acid"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Procaine 水解產生的對胺基苯甲酸（PABA）不再具有原藥的局部麻醉作用。\n❌ (A) Oxyphenbutazone 仍有抗發炎作用。\n❌ (B) Salicylic acid 仍有解熱、止痛及抗發炎活性。\n❌ (C) N-desmethyldiazepam 仍能作用於苯二氮平結合位，延續中樞抑制效果。\n📚 出處：藥物生物轉化的活性代謝物與酯類局部麻醉劑水解"
   },
   {
    "n": 8,
@@ -130,7 +136,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "pethidine",
     "phenylbutazone"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Phenylbutazone 的肝萃取率低，清除主要受游離藥物比例與肝酵素代謝能力影響，對肝血流變化較不敏感。\n❌ (A) 犬對 diazepam 的肝萃取率較高，此處須留意物種差異。\n❌ (B) Lidocaine 的肝萃取率高，肝血流下降會降低清除率。\n❌ (C) Pethidine 也屬高肝萃取率藥物，清除受血流影響較大。\n📚 出處：肝萃取率、血流限制型清除與代謝能力限制型清除"
   },
   {
    "n": 10,
@@ -143,7 +150,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "isosuprine",
     "aspirin"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Aspirin 是弱酸，在酸性胃液中，其羧基較常以未解離的 COOH 形式存在，故四者中非離子態比例最高。\n❌ (A) Albuterol 的胺基在胃酸中容易接受質子而帶正電。\n❌ (B) Terbutaline 是弱鹼，酸性環境有利於形成離子態。\n❌ (C) Isoxsuprine 的胺基在胃液中也多呈質子化狀態。\n📚 出處：弱酸與弱鹼的 pH 分配及 Henderson–Hasselbalch 關係式"
   },
   {
    "n": 11,
@@ -156,7 +164,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "透過促進性擴散（facilitated diffusion）的方式將藥物自血液中送入中樞神經系統中",
     "透過吞噬（phagocytosis）的方式將藥物自血液中送入中樞神經系統中"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) P-醣蛋白位於腦微血管內皮朝血液側的細胞膜，利用 ATP 將受質泵回血液，限制藥物在腦內累積。\n❌ (B) 吞噬需由細胞膜包覆顆粒，與轉運蛋白的排出機制不同。\n❌ (C) 促進性擴散順濃度梯度進行，且選項所述運輸方向相反。\n❌ (D) P-醣蛋白以分子轉運排出藥物，無須形成吞噬囊泡。\n📚 出處：血腦障壁的 ABCB1／P-醣蛋白主動外排"
   },
   {
    "n": 12,
@@ -169,7 +178,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "胺基醣苷類經口投藥後吸收良好",
     "為群體治療最常使用的投藥方式"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 此項錯誤。胺基醣苷類極性高且帶電，難以穿過完整腸黏膜，口服後大多留在腸腔。\n❌ (A) 不同動物的胃腸酸鹼值、構造及通過時間有別，會影響吸收。\n❌ (B) 藥物可滯留於瘤胃，延後抵達主要吸收部位小腸的時間。\n❌ (D) 將藥物混入飲水或飼料，可同時給多隻動物用藥，適合群體治療。\n📚 出處：獸醫藥動學的口服吸收與反芻動物消化道特性"
   },
   {
    "n": 13,
@@ -182,7 +192,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "藥物之分布速率",
     "肝臟之代謝速率"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 達穩定濃度時，單位時間輸入與排出的藥量相等。在線性藥動學下，輸注速率＝清除率 × 穩定血漿濃度。\n❌ (A) 半衰期是時間，可估計多久接近穩定濃度。\n❌ (C) 分布會改變血液與組織間的藥量分配，藥物仍在體內。\n❌ (D) 肝代謝只是排除途徑之一，還可能有腎排泄等途徑。\n📚 出處：固定速率靜脈輸注的穩定狀態與質量平衡"
   },
   {
    "n": 14,
@@ -195,7 +206,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "呼吸抑制",
     "抑制造血機能"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) Etorphine 是強效 μ 類鴉片受體致效劑，可抑制腦幹呼吸驅動，誤注後最迫切的致命風險是呼吸停止。\n❌ (A) 某些物種可能出現興奮，但致命的急性反應以呼吸抑制最重要。\n❌ (B) 尿中結晶並非這兩種藥物的特徵性急性毒性。\n❌ (D) 造血抑制通常經一段時間才顯現，無法解釋誤注後的急性危象。\n📚 出處：強效類鴉片止痛劑的急性呼吸毒性"
   },
   {
    "n": 15,
@@ -208,7 +220,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "腸道絞痛",
     "呼吸抑制"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) Doxapram 是呼吸興奮劑，高劑量可引起廣泛中樞興奮，從肌肉顫抖進展為全身性痙攣發作。\n❌ (B) 過度刺激可增加肌肉活動，與肌肉鬆弛的方向相反。\n❌ (C) 腸道絞痛並非其高劑量下的代表性毒性。\n❌ (D) 藥物會刺激呼吸，其典型過量反應是神經興奮。\n📚 出處：呼吸興奮劑 doxapram 的劑量相關中樞毒性"
   },
   {
    "n": 16,
@@ -221,7 +234,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "yohimbine",
     "adrenaline"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) Flumazenil 會競爭 GABA_A 受體上的苯二氮平結合位，可特異性逆轉此類藥物的鎮靜作用。\n❌ (B) Doxapram 刺激呼吸，不能競爭苯二氮平結合位。\n❌ (C) Yohimbine 阻斷 α₂ 腎上腺素受體。\n❌ (D) Adrenaline 活化 α、β 腎上腺素受體。\n📚 出處：GABA_A 受體與苯二氮平類的特異性拮抗劑"
   },
   {
    "n": 17,
@@ -234,7 +248,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "止痛作用",
     "安神鎮靜"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) Fentanyl 活化 μ 類鴉片受體，抑制痛覺訊息傳遞，主要用於強效止痛，如手術期疼痛控制。\n❌ (A) 它不阻斷神經肌肉傳導，無法取代骨骼肌鬆弛劑。\n❌ (B) 它沒有祛痰作用，祛痰止咳也非主要用途。\n❌ (D) 用藥後可伴隨鎮靜，但臨床選用它的主要目的是止痛。\n📚 出處：μ 類鴉片受體致效劑與手術期止痛"
   },
   {
    "n": 18,
@@ -247,7 +262,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "propranolol",
     "prazosin"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) Propranolol 同時阻斷 β₁、β₂ 受體，會削弱 β₂ 受體介導的支氣管舒張，使呼吸道阻力可能上升。\n❌ (A) Phenoxybenzamine 主要阻斷 α 受體，保留 β₂ 舒張作用。\n❌ (B) Terbutaline 活化 β₂ 受體，可舒張支氣管、降低阻力。\n❌ (D) Prazosin 選擇性阻斷 α₁ 受體，主要使血管舒張。\n📚 出處：腎上腺素性藥物對支氣管平滑肌的作用"
   },
   {
    "n": 19,
@@ -260,7 +276,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "單胺氧化酶（monoamine oxidase; MAO）",
     "兒茶酚-O-甲基轉移酶（catechol-O-methyltransferase; COMT）"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 正腎上腺素被突觸前末梢回收後，可重新裝入囊泡；留在細胞質中的部分可由粒線體外膜的 MAO 氧化脫胺。\n❌ (A) AChE 在膽鹼性突觸水解乙醯膽鹼。\n❌ (B) 偽膽鹼酯酶主要水解膽鹼酯等酯類受質。\n❌ (D) COMT 可代謝兒茶酚胺，但主要參與神經元外的代謝。\n📚 出處：交感神經末梢的兒茶酚胺回收與代謝"
   },
   {
    "n": 20,
@@ -273,7 +290,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "reserpine",
     "guanethidine"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) Cocaine 阻斷正腎上腺素轉運蛋白（NET），減少回收，使正腎上腺素在突觸間隙停留較久。\n❌ (A) Bretylium 的主要作用是抑制交感神經末梢釋放正腎上腺素。\n❌ (C) Reserpine 抑制囊泡單胺轉運蛋白，使末梢的單胺儲量耗竭。\n❌ (D) Guanethidine 經 NET 進入末梢，隨後抑制正腎上腺素釋放。\n📚 出處：腎上腺素性神經傳遞的回收、囊泡儲存與釋放"
   },
   {
    "n": 21,
@@ -286,7 +304,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "排尿",
     "支氣管腺體分泌增加"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 骨骼肌的神經肌肉接合處使用菸鹼性 Nm 受體，因此骨骼肌鬆弛不能列為 carbachol 的蕈毒鹼性作用。\n❌ (A) 活化心臟 M₂ 受體會減慢竇房結放電，引起心搏徐緩。\n❌ (C) 活化膀胱 M₃ 受體使逼尿肌收縮，有助排尿。\n❌ (D) 活化支氣管腺體的 M₃ 受體會增加分泌。\n📚 出處：蕈毒鹼性與菸鹼性受體的分布及器官反應"
   },
   {
    "n": 22,
@@ -299,7 +318,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "propranolol、benazepril",
     "atenolol、sodium nitroprusside"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 犬常優先使用抑制腎素－血管張力素系統的藥物，如 ACE 抑制劑，尤其合併蛋白尿時。貓常優先選用 amlodipine 舒張小動脈。\n❌ (A) 犬可用 amlodipine，但 hydralazine 並非貓慢性高血壓的常規首選。\n❌ (C) Propranolol 主要降低心率，benazepril 單用於貓的降壓效果常有限。\n❌ (D) Atenolol 多用於控制心率，nitroprusside 用於需密切監測的急症。\n📚 出處：[ACVIM 犬貓全身性高血壓共識指引：降壓藥物選擇](https://onlinelibrary.wiley.com/doi/10.1111/jvim.15331)"
   },
   {
    "n": 23,
@@ -312,7 +332,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "phenytoin",
     "nifedipine"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 四者中，phenytoin 可抑制毛地黃中毒引起的心室異位放電，傳統上用於這類心室性心律不整。\n❌ (A) Quinidine 可使 digoxin 的血中濃度上升，加重中毒。\n❌ (B) Amiodarone 雖可治療心律不整，也可能提高 digoxin 濃度。\n❌ (D) Nifedipine 主要舒張血管，不能有效抑制心室異位放電。\n📚 出處：[獸醫毒理學的毛地黃中毒與心室性心律不整](https://www.ivis.org/library/veterinary-toxicology/diagnosis-and-management-of-toxicoses)"
   },
   {
    "n": 24,
@@ -325,7 +346,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "pimobendan",
     "amrinone"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) Atenolol 阻斷心肌 β₁ 受體，削弱交感神經對心臟的刺激，使心收縮力下降。\n❌ (B) Dobutamine 主要活化 β₁ 受體，可增強心肌收縮。\n❌ (C) Pimobendan 增加肌絲對鈣的敏感性，也抑制磷酸二酯酶 III，具強心作用。\n❌ (D) Amrinone 抑制磷酸二酯酶 III，使心肌細胞內 cAMP 增加而增強收縮。\n📚 出處：心血管藥理學的正性與負性肌力作用"
   },
   {
    "n": 25,
@@ -338,7 +360,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "氣管擴張",
     "心肌收縮增強"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 運動時交感神經使心跳加快；propranolol 阻斷心臟 β₁ 受體，使相同運動強度下的心率低於未用藥時。\n❌ (A) 它會削弱運動時的心輸出量增幅，血壓上升並非主要藥效。\n❌ (C) 阻斷 β₂ 受體會減弱支氣管舒張。\n❌ (D) 阻斷 β₁ 受體會削弱交感神經增強收縮力的作用。\n📚 出處：非選擇性 β 阻斷劑對運動時心肺反應的影響"
   },
   {
    "n": 26,
@@ -351,7 +374,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "心臟收縮力",
     "心跳速率"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 利尿劑促使鈉、水排出，減少靜脈回流與心室充盈壓，降低前負荷，因此能緩解肺水腫等鬱血症狀。\n❌ (B) 後負荷是心室射血時須克服的阻力，通常以動脈擴張劑降低。\n❌ (C) 增強收縮力是正性肌力藥的作用。\n❌ (D) 利尿劑主要調整體液量，並非藉由直接改變心率治療心衰竭。\n📚 出處：心臟衰竭的前負荷、充盈壓與利尿治療"
   },
   {
    "n": 27,
@@ -364,7 +388,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "sodium chloride",
     "sodium citrate"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 碳酸氫鈉直接提供 HCO₃⁻，可立即參與緩衝過多的氫離子，屬直接鹼化劑。\n❌ (A) 醋酸根須先經代謝才產生相當於碳酸氫根的鹼化效果。\n❌ (C) 氯化鈉提供鈉離子與氯離子，無法直接補充碳酸氫根。\n❌ (D) 檸檬酸根須先經代謝才能發揮全身性鹼化作用。\n📚 出處：酸鹼平衡治療的直接鹼化劑與可代謝有機陰離子"
   },
   {
    "n": 28,
@@ -390,7 +415,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "減少藥物吸附於腎小管",
     "減少藥物於腎小管的再吸收"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 酸性尿液使弱鹼接受 H⁺ 成為帶電的 BH⁺，較難穿過腎小管上皮回到血液。這種離子捕捉會增加尿中排除。\n❌ (A) 減少主動分泌會使送入尿液的藥量減少。\n❌ (B) 尿液酸化主要改變小管腔內的離子態比例，無須增加腎絲球過濾。\n❌ (C) 決定此效應的是藥物穿膜能力，與吸附在小管表面無關。\n📚 出處：尿液 pH、離子捕捉與腎小管被動再吸收"
   },
   {
    "n": 30,
@@ -403,7 +429,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "抑制proton pump",
     "抑制sodium pump"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) Omeprazole 在胃壁細胞的酸性分泌小管內活化，抑制 H⁺／K⁺-ATPase，阻斷胃酸分泌的最後一步。\n❌ (A) 阻斷組織胺 H₂ 受體是 famotidine 等藥物的機轉。\n❌ (B) 血清素受體參與腸胃蠕動與嘔吐反射，並非 omeprazole 的標靶。\n❌ (D) 胃壁細胞用來分泌氫離子的幫浦交換氫與鉀，並非鈉幫浦。\n📚 出處：質子幫浦抑制劑與胃壁細胞泌酸機轉"
   },
   {
    "n": 31,
@@ -416,7 +443,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "omeprazole",
     "sucralfate"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Sucralfate 在酸性環境下黏附潰瘍表面，形成保護層，減少胃酸與胃蛋白酶接觸傷口，不直接抑制泌酸。\n❌ (A) Famotidine 阻斷壁細胞 H₂ 受體，會降低胃酸分泌。\n❌ (B) Misoprostol 可增加黏液與碳酸氫根，也會抑制泌酸。\n❌ (C) Omeprazole 抑制質子幫浦，直接減少胃酸分泌。\n📚 出處：消化性潰瘍藥理學的黏膜保護劑與泌酸抑制劑"
   },
   {
    "n": 32,
@@ -429,7 +457,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "延長作用時間",
     "減少副作用"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 氫氧化鋁容易引起便祕，氫氧化鎂容易引起腹瀉。配合使用可減輕單用其中一種時的排便副作用。\n❌ (A) 兩者在胃腔中中和酸，無須先由黏膜吸收。\n❌ (B) 兩者均可中和胃酸，但合併的主要目的在改善耐受性。\n❌ (C) 兩種鹽的起效速度可有差異，延長藥效並非此配方的主要理由。\n📚 出處：含鋁與含鎂制酸劑的腸胃道副作用"
   },
   {
    "n": 33,
@@ -455,7 +484,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "butorphanol",
     "dextromethorphan"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 在犬，butorphanol 抑制咳嗽反射的效價高，達到相近鎮咳效果所需劑量較低。\n❌ (A) Morphine 雖有強效止痛作用，在犬的鎮咳效價仍低於 butorphanol。\n❌ (B) Codeine 是中樞性鎮咳劑，在犬達到相近效果所需劑量較高。\n❌ (D) Dextromethorphan 也作用於咳嗽中樞，但在犬的鎮咳效果較不可靠。\n📚 出處：[《Merck 獸醫手冊》動物鎮咳藥](https://www.merckvetmanual.com/pharmacology/systemic-pharmacotherapeutics-of-the-respiratory-system/antitussive-drugs-in-animals)"
   },
   {
    "n": 35,
@@ -507,7 +537,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "carprofen",
     "naproxen"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) Phenylbutazone 常用於馬的慢性骨骼肌肉疼痛，包括關節炎與蹄葉炎。持續使用時須監測消化道及腎臟毒性。\n❌ (B) Aspirin 在馬體內作用較短，較少用於持續控制這類疼痛。\n❌ (C) Carprofen 的長期骨關節炎止痛用途以犬較典型。\n❌ (D) Naproxen 也可治療馬關節炎，但其馬用療程通常有天數限制。\n📚 出處：馬慢性骨骼肌肉疼痛的非類固醇抗發炎藥選擇"
   },
   {
    "n": 39,
@@ -520,7 +551,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "metoclopramide",
     "cyproheptadine"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Cyproheptadine 可阻斷中樞 5-HT₂ 血清素受體，減弱飽足訊號，因此可用來促進貓的食慾。\n❌ (A) Ergonovine 是麥角生物鹼，主要作用為促進子宮收縮。\n❌ (B) Cisapride 主要活化 5-HT₄ 受體以促進腸胃蠕動。\n❌ (C) Metoclopramide 主要用於止吐與促進上消化道蠕動，並非此類食慾促進劑。\n📚 出處：貓的食慾促進劑與中樞血清素受體"
   },
   {
    "n": 40,
@@ -533,7 +565,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "犬",
     "貓"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 貓對 aspirin 水解後形成的水楊酸清除最慢。其水楊酸與甘胺酸的結合能力有限，使活性代謝物停留較久。\n❌ (A) 人可將水楊酸與甘胺酸結合，通常清除較快。\n❌ (B) 馬的水楊酸消除速度比貓快。\n❌ (C) 犬的水楊酸消除半衰期也短於貓。\n📚 出處：水楊酸清除的物種差異與甘胺酸結合"
   },
   {
    "n": 41,
@@ -546,7 +579,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "Cimetidine不具有antiandrogenic的作用",
     "Cetirizine常會誘導馬匹氣喘的發生"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 反覆使用部分 H₁ 抗組織胺可對特定藥效產生耐受，例如 diphenhydramine 起初引起的嗜睡，連續用藥後可能減輕。\n❌ (A) 口服吸收良好仍可能引起嘔吐、腹瀉等副作用。\n❌ (C) Cimetidine 具有抗雄性激素作用，可干擾雄性激素受體。\n❌ (D) 誘發馬氣喘並非 cetirizine 的常見不良反應。\n📚 出處：[第一代 H₁ 抗組織胺鎮靜作用的耐受性研究](https://pubmed.ncbi.nlm.nih.gov/12352276/)"
   },
   {
    "n": 42,
@@ -572,7 +606,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "fludrocortisone",
     "isoflupredone"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) Mitotane 可選擇性破壞部分腎上腺皮質，減少皮質醇合成，能用於控制犬的庫興氏症候群。\n❌ (B) Prednisone 是糖皮質素，長期過量使用本身可引起醫源性庫興氏症候群。\n❌ (C) Fludrocortisone 主要用於補充礦物皮質素，適用於腎上腺皮質功能低下。\n❌ (D) Isoflupredone 是糖皮質素，會增加糖皮質素效應。\n📚 出處：犬腎上腺皮質功能亢進與腎上腺皮質溶解劑"
   },
   {
    "n": 44,
@@ -585,7 +620,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "馬",
     "人"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 貓對 acetaminophen 的葡萄醣醛酸結合能力差，易發生氧化傷害，造成變性血紅素血症、海因茲小體及溶血。\n❌ (A) 犬在獸醫評估下可使用，過量仍可引起肝損傷。\n❌ (C) 馬有使用此藥止痛的臨床經驗，與貓的物種風險不同。\n❌ (D) 人可在適當劑量下使用此藥解熱止痛，過量仍有肝毒性。\n📚 出處：Acetaminophen 中毒的物種差異與紅血球氧化傷害"
   },
   {
    "n": 45,
@@ -598,7 +634,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "C",
     "E"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 維生素 A 提供合成視紫質所需的視黃醛，也維持上皮正常分化。缺乏時暗處視力下降，角膜上皮可出現角化。\n❌ (B) B 群缺乏的表現依種類而異，常涉及能量代謝、神經或造血功能。\n❌ (C) 維生素 C 缺乏主要妨礙膠原形成，可引起出血或傷口癒合不良。\n❌ (D) 維生素 E 缺乏主要削弱抗氧化保護，可造成肌肉或神經病變。\n📚 出處：維生素 A 的視覺循環與上皮分化功能"
   },
   {
    "n": 46,
@@ -611,7 +648,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "ergocalciferol",
     "ergosterol"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 維生素 D₃ 先在肝臟進行 25 位羥化，形成 25-羥基膽鈣化醇，是血中主要的循環形式。\n❌ (B) 1,25-二羥基膽鈣化醇主要由腎臟再進行 1α 位羥化而成。\n❌ (C) Ergocalciferol 是維生素 D₂，並非肝臟羥化 D₃ 的產物。\n❌ (D) Ergosterol 是麥角固醇，可經紫外線照射轉為維生素 D₂。\n📚 出處：維生素 D 的肝臟 25 位羥化與腎臟活化"
   },
   {
    "n": 47,
@@ -624,7 +662,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "E",
     "K"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 維生素 K 是凝血因子 II、VII、IX、X 進行 γ-羧化所需的輔因子。缺乏時這些因子功能下降，凝血時間延長。\n❌ (A) 維生素 A 主要維持視覺與上皮健康。\n❌ (B) 部分 B 群維生素參與造血，但不負責上述凝血因子的羧化。\n❌ (C) 維生素 E 主要保護細胞膜免受氧化傷害。\n📚 出處：維生素 K 依賴性凝血因子的活化"
   },
   {
    "n": 48,
@@ -637,7 +676,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "鎂",
     "銅"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 青草痙攣即低血鎂性搐搦。乳牛採食生長快速的嫩草時，鎂攝取或吸收可能不足，引起神經肌肉過度興奮與抽搐。\n❌ (A) 缺鐵主要妨礙血紅素合成，造成貧血。\n❌ (B) 缺錳主要影響骨骼發育與繁殖功能。\n❌ (D) 缺銅可造成貧血、被毛褪色等，並非青草痙攣的典型病因。\n📚 出處：反芻動物的低血鎂性搐搦（青草痙攣）"
   },
   {
    "n": 49,
@@ -650,7 +690,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "adenylyl cyclase",
     "glucuronyl transferase"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Zidovudine 可經葡萄醣醛酸結合後排出。貓對部分受質的葡萄醣醛酸轉移酶活性較低，可使藥物清除較慢、半衰期較長。\n❌ (A) 蛋白激酶 A 參與 cAMP 訊號傳遞。\n❌ (B) 胸苷激酶參與 zidovudine 的磷酸化活化，與結合排除分屬不同步驟。\n❌ (C) 腺苷酸環化酶催化 cAMP 生成，不能催化藥物的葡萄醣醛酸結合。\n📚 出處：Zidovudine 的磷酸化活化與貓的結合代謝"
   },
   {
    "n": 50,
@@ -663,7 +704,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "oseltamivir",
     "famciclovir"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) Ribavirin 有吸入用氣霧劑型，曾用於流感的氣霧治療研究。此題辨認的是給藥途徑，現行流感治療較常用其他藥物。\n❌ (B) Zidovudine 是反轉錄酶抑制劑，主要用於反轉錄病毒感染。\n❌ (C) Oseltamivir 對 A、B 型流感有效，常用給藥途徑為口服。\n❌ (D) Famciclovir 是口服抗疱疹病毒藥物。\n📚 出處：[Ribavirin 氣霧劑用於 B 型流感的臨床研究](https://pubmed.ncbi.nlm.nih.gov/6341642/)"
   },
   {
    "n": 51,
@@ -676,7 +718,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "tetrahydrofolic acid",
     "5-aminosalicylic acid"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 抗菌磺胺劑保有對胺基苯磺醯胺骨架，可視為對胺基苯磺酸的醯胺衍生物。\n❌ (A) 對胺基苯甲酸（PABA）是磺胺劑模擬並競爭的受質，其官能基是羧酸。\n❌ (C) 四氫葉酸是細菌葉酸途徑的下游產物。\n❌ (D) 5-胺基水楊酸屬水楊酸衍生物，缺少磺醯胺骨架。\n📚 出處：抗菌磺胺劑的基本結構與 PABA 類似性"
   },
   {
    "n": 52,
@@ -689,7 +732,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "sulfathiazole-sulfaquinoxaline",
     "sulfamethoxazole-trimethoprim"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Sulfamethoxazole 與 trimethoprim 分別抑制二氫蝶酸合成酶與二氫葉酸還原酶，連續阻斷葉酸代謝，對許多敏感菌可達殺菌效果。\n❌ (A) 兩者都是磺胺劑，競爭同一個酵素的受質位置。\n❌ (B) Sulfasalazine 與 sulfaguanidine 無法形成上述兩步驟阻斷。\n❌ (C) 兩者同屬磺胺劑，合用仍以抑制相同步驟為主。\n📚 出處：增效磺胺劑對細菌葉酸途徑的連續阻斷"
   },
   {
    "n": 53,
@@ -715,7 +759,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "ceftiofur",
     "cephalothin"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) Ceftiofur 是第三代頭孢菌素，對多種革蘭氏陰性菌的涵蓋範圍比題列第一代藥物廣。\n❌ (A) Cefadroxil 是第一代頭孢菌素，對革蘭氏陰性菌的範圍較窄。\n❌ (B) Cephapirin 屬第一代，抗菌範圍偏向敏感的革蘭氏陽性菌。\n❌ (D) Cephalothin 也是第一代，僅涵蓋部分革蘭氏陰性菌。\n📚 出處：頭孢菌素的世代分類與抗菌譜"
   },
   {
    "n": 55,
@@ -728,7 +773,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "cisplatin",
     "ampicillin"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Ampicillin 是 β-內醯胺類抗菌劑，耳毒性並非其典型不良反應，四者中風險較低。\n❌ (A) Gentamicin 可傷害內耳感覺毛細胞，尤其須注意前庭毒性。\n❌ (B) Streptomycin 屬胺基醣苷類，可傷害前庭系統而影響平衡。\n❌ (C) Cisplatin 除了會造成腎毒性，也可損傷耳蝸而導致聽力下降。\n📚 出處：胺基醣苷類與鉑類藥物的耳毒性"
   },
   {
    "n": 56,
@@ -754,7 +800,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "metronidazole",
     "polymyxin B"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Polymyxin B 可與革蘭氏陰性菌外膜的脂多醣結合，破壞膜的完整性，使細胞內容物外漏，作用類似界面活性劑。\n❌ (A) Bacitracin 妨礙細胞壁前驅物的脂質載體再利用。\n❌ (B) Doxycycline 結合 30S 核糖體次單元，抑制蛋白質合成。\n❌ (C) Metronidazole 經還原活化後產生可損傷 DNA 的物質。\n📚 出處：抗菌劑的細胞膜、細胞壁、核糖體與 DNA 標靶"
   },
   {
    "n": 58,
@@ -767,7 +814,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "猴",
     "馬"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 馬靜脈注射 doxycycline 可發生心搏過速、心律不整、循環衰竭甚至死亡，緩慢輸注也曾發生，因此應避免此途徑。\n❌ (A) 犬並非因上述特殊心血管毒性而應排除靜脈給藥的代表物種。\n❌ (B) 貓較具代表性的風險是乾吞口服藥錠後發生食道損傷。\n❌ (C) 題述即使緩慢輸注仍可能致命的風險，獸醫藥理文獻特別指出的是馬。\n📚 出處：[《MSD 獸醫手冊》動物使用四環黴素類的不良反應](https://www.msdvetmanual.com/pharmacology/antibacterial-agents/tetracyclines-use-in-animals)"
   },
   {
    "n": 59,
@@ -780,7 +828,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "oxytetracycline",
     "tetracycline"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) Minocycline 脂溶性高，較易穿過血腦障壁，四者中進入中樞神經系統的能力最佳。\n❌ (B) Chlortetracycline 脂溶性較低，中樞穿透能力有限。\n❌ (C) Oxytetracycline 的組織分布較受脂質屏障限制。\n❌ (D) Tetracycline 雖可分布至多種組織，但腦脊髓液穿透性低於 minocycline。\n📚 出處：[《MSD 獸醫手冊》四環黴素類的脂溶性與組織分布](https://www.msdvetmanual.com/pharmacology/antibacterial-agents/tetracyclines-use-in-animals)"
   },
   {
    "n": 60,
@@ -806,7 +855,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "cytarabine－骨髓抑制",
     "cisplatin－腎臟毒性"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 配對錯誤。Bleomycin 的代表性劑量累積毒性是肺炎與肺纖維化；犬化療中典型的累積性心肌毒性見於 doxorubicin。\n❌ (B) Vincristine 干擾微管與軸突運輸，可造成周邊神經病變。\n❌ (C) Cytarabine 抑制 DNA 合成，也會抑制快速增殖的骨髓細胞。\n❌ (D) Cisplatin 可傷害腎小管，腎毒性是犬用藥的重要限制。\n📚 出處：獸醫腫瘤化學治療的器官特異性毒性"
   },
   {
    "n": 62,
@@ -819,7 +869,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "增加修復藥物標靶的能力",
     "減少藥物與其受體結合"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 腫瘤細胞增加 P-醣蛋白等外排幫浦，可同時將這三種藥物泵出細胞，使胞內藥物濃度不足，造成多重抗藥性。\n❌ (B) 增加代謝酵素可影響特定藥物，此組藥物的典型共通機轉是外排增加。\n❌ (C) 三藥作用標靶不同，修復單一標靶無法解釋共同抗藥。\n❌ (D) 改變單一結合位也不足以解釋對多種不同標靶藥物的抗性。\n📚 出處：腫瘤藥理學的 ABCB1／P-醣蛋白與多重抗藥性"
   },
   {
    "n": 63,
@@ -832,7 +883,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "melphalan",
     "procarbazine"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 5-Fluorouracil 原藥口服後的首渡代謝與生體可用率變異大，全身化療通常採靜脈給藥。可口服的 capecitabine 是其前驅藥。\n❌ (B) Cyclophosphamide 有口服劑型，吸收後由肝臟活化。\n❌ (C) Melphalan 可口服，是獸醫多發性骨髓瘤治療用藥之一。\n❌ (D) Procarbazine 可口服，用於部分合併化療方案。\n📚 出處：抗腫瘤藥物的口服生體可用率與氟嘧啶前驅藥"
   },
   {
    "n": 64,
@@ -845,7 +897,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "嘌呤拮抗劑",
     "雌激素拮抗劑"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) Methotrexate 是葉酸類似物，可抑制二氫葉酸還原酶，使四氫葉酸不足，進而妨礙核苷酸及 DNA 合成。\n❌ (B) 嘧啶拮抗劑的代表藥包括 5-fluorouracil 與 cytarabine。\n❌ (C) 嘌呤拮抗劑的代表藥包括 mercaptopurine。\n❌ (D) 雌激素受體拮抗作用屬內分泌治療，與葉酸代謝無關。\n📚 出處：抗代謝型抗腫瘤藥物的葉酸、嘧啶與嘌呤拮抗劑"
   },
   {
    "n": 65,
@@ -858,7 +911,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "enrofloxacin",
     "tulathromycin"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Tulathromycin 是長效巨環內酯類，在肺組織分布廣且消除慢，豬肺中半衰期約 142 小時，可用於牛、豬特定呼吸道感染的單次注射療程。\n❌ (A) Florfenicol 也用於呼吸道感染，但不具題述代表性的肺內半衰期。\n❌ (B) Amikacin 是主要分布於細胞外液的胺基醣苷類。\n❌ (C) Enrofloxacin 的肺部穿透良好，但肺內滯留時間與題述不符。\n📚 出處：[Tulathromycin 在豬肺組織中的藥動學研究](https://pubmed.ncbi.nlm.nih.gov/15305848/)"
   },
   {
    "n": 66,
@@ -871,7 +925,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "chlortetracycline",
     "enrofloxacin"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) Chlortetracycline 可由鏈黴菌天然產生，是經微生物發酵取得的四環黴素類抗生素。\n❌ (A) Clarithromycin 是以 erythromycin 為基礎修飾而成的半合成藥物。\n❌ (B) Florfenicol 是人工合成的氟化醯胺醇類抗菌劑。\n❌ (D) Enrofloxacin 屬人工合成的氟喹諾酮類。\n📚 出處：天然、半合成與全合成抗菌劑的來源分類"
   },
   {
    "n": 67,
@@ -884,7 +939,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "methenamine",
     "sulfonamides"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Sulfonamides 模擬對胺基苯甲酸（PABA），競爭性抑制二氫蝶酸合成酶，阻斷細菌自行合成葉酸。\n❌ (A) 抗黴菌咪唑類主要抑制麥角固醇合成，硝基咪唑類則經活化後損傷 DNA。\n❌ (B) Nitrofurans 經細菌還原後形成活性中間物，損傷多種細胞成分。\n❌ (C) Methenamine 在酸性尿液中釋放甲醛而發揮抗菌作用。\n📚 出處：磺胺類抗菌劑與細菌葉酸生合成"
   },
   {
    "n": 68,
@@ -897,7 +953,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "clindamycin",
     "penicillin"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 鸚鵡熱由鸚鵡披衣菌引起。Doxycycline 可進入宿主細胞並抑制菌體蛋白質合成，是鳥類披衣菌症的首選藥物。\n❌ (A) Cephalexin 是第一代頭孢菌素，對鳥類披衣菌症療效不可靠。\n❌ (C) Clindamycin 多用於敏感的革蘭氏陽性菌、厭氧菌及部分原蟲感染。\n❌ (D) Penicillin 主要抑制細胞壁合成，無法可靠清除鸚鵡披衣菌感染。\n📚 出處：鳥類披衣菌症的病原特性與四環黴素類治療"
   },
   {
    "n": 69,
@@ -910,7 +967,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "與膽鹼酶的結合為可逆的",
     "中毒症狀與有機磷中毒類似"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 此項錯誤。氨基甲酸酯類殺蟲劑使乙醯膽鹼酯酶發生氨基甲醯化，造成乙醯膽鹼累積，其標靶並非 GABA 氯離子通道。\n❌ (B) Atropine 可阻斷蕈毒鹼性症狀，如過量分泌及支氣管收縮。\n❌ (C) 受抑制的酵素可自行脫去氨基甲醯基，逐漸恢復活性。\n❌ (D) 有機磷也抑制膽鹼酯酶，兩者均可引起膽鹼性中毒症狀。\n📚 出處：氨基甲酸酯類殺蟲劑的可逆性膽鹼酯酶抑制"
   },
   {
    "n": 70,
@@ -923,7 +981,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "nitenpyram",
     "metaflumizone"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 貓對 permethrin 特別敏感。含高濃度 permethrin 的犬用除蚤製劑可使貓出現肌肉顫抖、共濟失調或痙攣。\n❌ (A) Fipronil 有貓用體外寄生蟲製劑。\n❌ (C) Nitenpyram 有供貓口服的快速殺成蚤製劑。\n❌ (D) Metaflumizone 曾有貓用除蚤製劑，不能與含 permethrin 的犬用製劑混為一談。\n📚 出處：貓對除蟲菊精類藥物的敏感性與 permethrin 中毒"
   },
   {
    "n": 71,
@@ -936,7 +995,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "犬包蟲症",
     "弓蟲症"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Clindamycin 對弓蟲的快速增殖型蟲體有活性，可用於犬貓臨床弓蟲症。\n❌ (A) 牛尾蝨屬體外昆蟲寄生蟲，須使用對蝨有效的藥物。\n❌ (B) 貓肝吸蟲是吸蟲，clindamycin 無相應驅蟲作用。\n❌ (C) 犬包蟲是棘球絛蟲，驅除腸道成蟲通常使用 praziquantel。\n📚 出處：弓蟲症的抗原蟲治療與寄生蟲用藥分類"
   },
   {
    "n": 72,
@@ -949,7 +1009,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "rifampin",
     "praziquantel"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 短小包膜絛蟲屬絛蟲。Praziquantel 可干擾蟲體鈣離子平衡，引起肌肉收縮與體表損傷，具有驅絛蟲作用。\n❌ (A) Clindamycin 可治療部分細菌與原蟲感染，不能驅除絛蟲。\n❌ (B) Cisapride 是腸胃蠕動促進劑，沒有殺蟲作用。\n❌ (C) Rifampin 抑制細菌 RNA 聚合酶，屬抗菌劑。\n📚 出處：齧齒類包膜絛蟲感染與 praziquantel 的驅絛蟲作用"
   },
   {
    "n": 73,
@@ -962,7 +1023,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "pyrantel",
     "guanethidine"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) Dichlorvos 屬有機磷類。Pralidoxime 可在酵素老化前，使受到磷酸化抑制的乙醯膽鹼酯酶恢復活性。\n❌ (A) Amitraz 中毒主要涉及 α₂ 腎上腺素受體作用。\n❌ (C) Pyrantel 刺激線蟲的菸鹼性受體，造成去極化性麻痺。\n❌ (D) Guanethidine 抑制交感神經末梢釋放正腎上腺素。\n📚 出處：有機磷中毒的膽鹼酯酶再活化與酵素老化"
   },
   {
    "n": 74,
@@ -975,7 +1037,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "可用於治療hypoadrenocorticism",
     "不可用於懷孕的動物"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Ketoconazole 有胚胎毒性與致畸風險，懷孕動物應避免使用。\n❌ (A) 它主要抑制真菌麥角固醇合成，厭氧細菌感染並非常用適應症。\n❌ (B) 口服吸收仰賴酸性胃液；制酸劑提高胃內 pH，會降低吸收。\n❌ (C) 它抑制腎上腺類固醇合成，可能加重腎上腺皮質功能低下。\n📚 出處：Ketoconazole 的口服吸收、內分泌作用與妊娠風險"
   },
   {
    "n": 75,
@@ -988,7 +1051,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "ketoconazole",
     "amphotericin B"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) Ketoconazole 除了抑制真菌固醇合成，也可抑制哺乳類製造類固醇所需的細胞色素 P450 酵素，降低皮質醇及性腺類固醇產量。\n❌ (A) Flucytosine 在真菌內轉為氟嘧啶代謝物，干擾核酸合成。\n❌ (B) Griseofulvin 干擾真菌微管與有絲分裂。\n❌ (D) Amphotericin B 與真菌細胞膜的麥角固醇結合，破壞膜功能。\n📚 出處：抗黴菌藥物的細胞標靶與 ketoconazole 的內分泌作用"
   },
   {
    "n": 76,
@@ -1001,7 +1065,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "mebendazole",
     "ivermectin"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) Clorsulon 主要用於驅除肝吸蟲。犬鞭蟲屬線蟲，超出 clorsulon 的有效範圍。\n❌ (B) Febantel 在體內形成具活性的苯並咪唑類代謝物，可驅犬鞭蟲。\n❌ (C) Mebendazole 干擾線蟲微管形成，對鞭蟲有活性。\n❌ (D) Ivermectin 在犬試驗中有驅鞭蟲效果，但不能據此推定一般心絲蟲預防劑量也有效。\n📚 出處：[犬腸道蠕蟲對 ivermectin 的驅蟲效果研究](https://pubmed.ncbi.nlm.nih.gov/6897345/)"
   },
   {
    "n": 77,
@@ -1014,7 +1079,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "亞硝酸鹽",
     "一氧化碳"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 亞硝酸鹽使血紅素中的二價鐵氧化為三價鐵，形成變性血紅素。血液呈巧克力褐色，是較有鑑別力的線索。\n❌ (A) 氰化物使組織無法有效利用氧，靜脈血反而可呈鮮紅色。\n❌ (B) 硫化氫主要抑制細胞呼吸，巧克力褐色血液並非其典型表現。\n❌ (D) 一氧化碳形成碳氧血紅素，血液可呈櫻桃紅色。\n📚 出處：亞硝酸鹽中毒的變性血紅素血症與血色鑑別"
   },
   {
    "n": 78,
@@ -1027,7 +1093,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "反芻獸較不易見尿素中毒病例",
     "可用冷水－醋酸療法治療"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 此項錯誤。反芻獸的瘤胃微生物含尿素酶，可迅速將過量尿素轉成氨，因此反芻獸反而特別容易中毒。\n❌ (A) 尿素經尿素酶水解會產生氨，氨被大量吸收後可造成高血氨。\n❌ (B) 瘤胃偏鹼有利於尿素酶作用，也提高易被吸收的游離氨比例。\n❌ (D) 冷水可減慢尿素酶作用，醋酸可使游離氨轉為較不易吸收的銨離子。\n📚 出處：[《Merck 獸醫手冊》動物的非蛋白氮中毒](https://www.merckvetmanual.com/toxicology/nonprotein-nitrogen-toxicosis/nonprotein-nitrogen-toxicosis-in-animals)"
   },
   {
    "n": 79,
@@ -1040,7 +1107,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "惡性體溫上升",
     "心跳過快"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Epinephrine 活化心臟 β₁ 受體，使竇房結放電加快，可能引起心跳過快或心律不整。\n❌ (A) β₂ 受體刺激雖可引起顫抖，但局部肌肉震顫較不具代表性。\n❌ (B) 交感神經受體刺激不具有鎮靜止痛作用。\n❌ (C) 惡性高熱典型上與易感個體接觸特定麻醉藥物有關。\n📚 出處：Epinephrine 的腎上腺素受體作用與心血管不良反應"
   },
   {
    "n": 80,
@@ -1053,7 +1121,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet2'] = {
     "glycolic acid",
     "oxalic acid"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) Ethylene glycol 的代謝產物草酸可與鈣形成草酸鈣結晶，沉積於腎小管並造成上皮損傷，是後期急性腎衰竭的重要機轉。\n❌ (A) 馬尿酸不會形成題述典型的腎小管草酸鈣結晶。\n❌ (B) 蟻酸主要與甲醇中毒的毒性有關。\n❌ (C) 乙醇酸是 ethylene glycol 中毒造成高陰離子間隙代謝性酸中毒的重要原因。\n📚 出處：乙二醇中毒的有機酸代謝與草酸鈣結晶性腎病"
   }
  ]
 };
