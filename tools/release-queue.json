@@ -1008,6 +1008,21 @@
     "jud-103-1-judc005"
    ],
    "holdAssets": true
+  },
+  {
+   "name": "102 年司法特考（司法／調查局／海巡）",
+   "pids": [
+    "jud-102-1-juda001",
+    "jud-102-1-juda002",
+    "jud-102-1-judb001",
+    "jud-102-1-judb002",
+    "jud-102-1-judc001",
+    "jud-102-1-judc002",
+    "jud-102-1-judc003",
+    "jud-102-1-judc004",
+    "jud-102-1-judc005"
+   ],
+   "holdAssets": true
   }
  ],
  "done": [
@@ -1152,21 +1167,5 @@
    "day": "2026-12-03"
   }
  ],
- "preparing": [
-  {
-   "name": "102 年司法特考（司法／調查局／海巡）",
-   "pids": [
-    "jud-102-1-juda001",
-    "jud-102-1-juda002",
-    "jud-102-1-judb001",
-    "jud-102-1-judb002",
-    "jud-102-1-judc001",
-    "jud-102-1-judc002",
-    "jud-102-1-judc003",
-    "jud-102-1-judc004",
-    "jud-102-1-judc005"
-   ],
-   "holdAssets": true
-  }
- ]
+ "preparing": []
 }
