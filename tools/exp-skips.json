@@ -35688,6 +35688,28 @@
    "at": "2026-09-17"
   }
  ],
+ "vet-115-2-vet2": [
+  {
+   "n": 10,
+   "reason": "B 的 GABA 機轉錯誤，但 D 也無法當作確定正確的敘述。受體功能研究測得 buspirone 在 D2 受體具拮抗作用，未測得致效活性；其公認的部分致效標的是 5-HT1A。[D2 受體功能研究](https://pmc.ncbi.n",
+   "at": "2026-12-03"
+  },
+  {
+   "n": 29,
+   "reason": "C 是典型的強心兼血管擴張藥，但 B 也可能成立。犬的研究顯示 dobutamine 可同時增強心臟收縮力、降低全身血管阻力，題幹未限定作用機轉。[犬的 dobutamine 血流動力學研究](https://pubmed.ncbi.nlm",
+   "at": "2026-12-03"
+  },
+  {
+   "n": 37,
+   "reason": "Cyproheptadine、diazepam 與 oxazepam 的促食慾用途均主要記載於貓。可查資料不足以支持犬對 B 的反應特別差，也不足以可靠排除 A、D。[《Merck Veterinary Manual》促進食慾藥物表](ht",
+   "at": "2026-12-03"
+  },
+  {
+   "n": 59,
+   "reason": "題目要求選錯誤敘述，但 D 所述的可逆性結合 50S 核糖體、抑制蛋白質合成，符合 florfenicol 的已知機轉，與所給答案衝突。[Florfenicol 的核糖體結合機轉](https://pmc.ncbi.nlm.nih.gov/",
+   "at": "2026-12-03"
+  }
+ ],
  "vet-115-2-vet3": [
   {
    "n": 2,
