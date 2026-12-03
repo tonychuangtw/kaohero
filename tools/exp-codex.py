@@ -48,7 +48,7 @@ def main():
         env = os.environ.copy()
         for key in ('OPENAI_API_KEY','CODEX_API_KEY','TELEGRAM_STATE_DIR'): env.pop(key,None)
         with (dest/'events.jsonl').open('w') as out:
-            run = subprocess.run(cmd+['-'],input=prompt,text=True,stdout=out,env=env,timeout=2400)
+            run = subprocess.run(cmd+['-'],input=prompt,text=True,stdout=out,env=env,timeout=3600)  # 2400 太緊：獸醫 80 題卷成功的就要 2,341～2,381 秒（12/03 第 1 條 vet-114-2-vet5 連 3 次逾時收工）
         if run.returncode: raise RuntimeError(f'codex failed rc={run.returncode}')
         data = json.loads((w/'result.json').read_text()); validate(data,pid,expected)
         for key in ('patch','skip'): (dest/(key+'.json')).write_text(json.dumps(data[key],ensure_ascii=False))
