@@ -380,7 +380,8 @@ window.APP_EXAM_PAPERS['rad-110-1-rad4'] = {
     "外頸動脈（external carotid artery）",
     "中腦膜動脈（middle meningeal artery）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110020_309_44_28.webp"
   },
   {
    "n": 29,
@@ -432,7 +433,8 @@ window.APP_EXAM_PAPERS['rad-110-1-rad4'] = {
     "空間解析度評估",
     "切面厚度準確性評估"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110020_309_44_32.webp"
   },
   {
    "n": 33,
@@ -510,7 +512,8 @@ window.APP_EXAM_PAPERS['rad-110-1-rad4'] = {
     "3",
     "4"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110020_309_44_38.webp"
   },
   {
    "n": 39,
@@ -576,7 +579,8 @@ window.APP_EXAM_PAPERS['rad-110-1-rad4'] = {
     "胃液外漏"
    ],
    "void": true,
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110020_309_44_43.webp"
   },
   {
    "n": 44,
@@ -719,7 +723,8 @@ window.APP_EXAM_PAPERS['rad-110-1-rad4'] = {
     "ADC（apparent diffusion coefficient）map",
     "FLAIR（fluid attenuated inversion recovery)"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110020_309_44_54.webp"
   },
   {
    "n": 55,
@@ -784,7 +789,8 @@ window.APP_EXAM_PAPERS['rad-110-1-rad4'] = {
     "phase-encoded motion",
     "chemical shift"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110020_309_44_59.webp"
   },
   {
    "n": 60,
@@ -823,7 +829,8 @@ window.APP_EXAM_PAPERS['rad-110-1-rad4'] = {
     "hydronephrosis",
     "angiomyolipoma"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110020_309_44_62.webp"
   },
   {
    "n": 63,
@@ -862,7 +869,8 @@ window.APP_EXAM_PAPERS['rad-110-1-rad4'] = {
     "肝靜脈的鏡像假影",
     "門靜脈"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110020_309_44_65.webp"
   },
   {
    "n": 66,
@@ -875,7 +883,8 @@ window.APP_EXAM_PAPERS['rad-110-1-rad4'] = {
     "flash artifact",
     "jet phenomenon"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/110020_309_44_66.webp"
   },
   {
    "n": 67,
@@ -888,7 +897,8 @@ window.APP_EXAM_PAPERS['rad-110-1-rad4'] = {
     "spermatocele（精子囊腫）",
     "seminoma（精原細胞瘤）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/110020_309_44_67.webp"
   },
   {
    "n": 68,
@@ -927,7 +937,8 @@ window.APP_EXAM_PAPERS['rad-110-1-rad4'] = {
     "腦脊髓液",
     "神經根"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110020_309_44_70.webp"
   },
   {
    "n": 71,
@@ -953,7 +964,8 @@ window.APP_EXAM_PAPERS['rad-110-1-rad4'] = {
     "肝動脈",
     "肝內膽管"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110020_309_44_72.webp"
   },
   {
    "n": 73,

@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad4'] = {
     "XCCL（exaggerated craniocaudal）projection",
     "ID（implant displaced）projection"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104090_309_44_1.webp"
   },
   {
    "n": 2,
@@ -432,7 +433,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad4'] = {
     "第三腦室（third ventricle）",
     "薛氏裂（Sylvian fissure）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104090_309_44_32.webp"
   },
   {
    "n": 33,
@@ -497,7 +499,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad4'] = {
     "腹主動脈",
     "總膽管"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104090_309_44_37.webp"
   },
   {
    "n": 38,
@@ -510,7 +513,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad4'] = {
     "Multiplanar reconstruction",
     "Minimum intensity projection"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104090_309_44_38.webp"
   },
   {
    "n": 39,
@@ -563,7 +567,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad4'] = {
     "Tractography（diffusion tensor imaging）",
     "BOLD（blood-oxygen-level dependent）imaging"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104090_309_44_42.webp"
   },
   {
    "n": 43,
@@ -602,7 +607,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad4'] = {
     "調整相位編碼方向（phase encoding direction）",
     "增加切面厚度（slice thickness）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104090_309_44_45.webp"
   },
   {
    "n": 46,
@@ -745,7 +751,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad4'] = {
     "串擾假影（cross-talk artifact）",
     "流動相關增強作用（flow related enhancement）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104090_309_44_56.webp"
   },
   {
    "n": 57,
@@ -862,7 +869,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad4'] = {
     "下腸繫膜動脈（inferior mesenteric artery）",
     "左腎動脈（left renal artery）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104090_309_44_65.webp"
   },
   {
    "n": 66,
@@ -875,7 +883,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad4'] = {
     "hepatoma",
     "hemangioma"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104090_309_44_66.webp"
   },
   {
    "n": 67,
@@ -888,7 +897,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad4'] = {
     "下腸繫膜動脈（inferior mesenteric artery）",
     "左胃動脈（left gastric artery）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104090_309_44_67.webp"
   },
   {
    "n": 68,
@@ -1005,7 +1015,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad4'] = {
     "17～25秒",
     "注射前取像"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104090_309_44_76.webp"
   },
   {
    "n": 77,
@@ -1031,7 +1042,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad4'] = {
     "膀胱壁囊腫",
     "導尿管之氣囊"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104090_309_44_78.webp"
   },
   {
    "n": 79,
@@ -1057,7 +1069,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad4'] = {
     "折射假影（refraction shadow）",
     "鬼影假影（ghost artifact）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104090_309_44_80.webp"
   }
  ]
 };

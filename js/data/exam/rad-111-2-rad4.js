@@ -195,7 +195,8 @@ window.APP_EXAM_PAPERS['rad-111-2-rad4'] = {
     "3",
     "4"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111100_309_44_14.webp"
   },
   {
    "n": 15,
@@ -403,7 +404,8 @@ window.APP_EXAM_PAPERS['rad-111-2-rad4'] = {
     "superior mesenteric artery",
     "portal vein"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111100_309_44_30.webp"
   },
   {
    "n": 31,
@@ -416,7 +418,8 @@ window.APP_EXAM_PAPERS['rad-111-2-rad4'] = {
     "pancreatic cyst",
     "renal stone"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111100_309_44_31.webp"
   },
   {
    "n": 32,
@@ -442,7 +445,8 @@ window.APP_EXAM_PAPERS['rad-111-2-rad4'] = {
     "脂肪",
     "氣體"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111100_309_44_33.webp"
   },
   {
    "n": 34,
@@ -455,7 +459,8 @@ window.APP_EXAM_PAPERS['rad-111-2-rad4'] = {
     "腹主動脈（abdominal aorta）",
     "肝動脈（hepatic artery）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111100_309_44_34.webp"
   },
   {
    "n": 35,
@@ -468,7 +473,8 @@ window.APP_EXAM_PAPERS['rad-111-2-rad4'] = {
     "multiplanar reconstruction（MPR）",
     "curved multiplanar reconstruction（cMPR）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111100_309_44_35.webp"
   },
   {
    "n": 36,
@@ -611,7 +617,8 @@ window.APP_EXAM_PAPERS['rad-111-2-rad4'] = {
     "是因為flow void",
     "可能是逆向的flow"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/111100_309_44_46.webp"
   },
   {
    "n": 47,
@@ -624,7 +631,8 @@ window.APP_EXAM_PAPERS['rad-111-2-rad4'] = {
     "choline",
     "water"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111100_309_44_47.webp"
   },
   {
    "n": 48,
@@ -780,7 +788,8 @@ window.APP_EXAM_PAPERS['rad-111-2-rad4'] = {
     "反褶假影（aliasing artifact）",
     "腦脊髓液流動假影（CSF flow artifact）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/111100_309_44_59.webp"
   },
   {
    "n": 60,
@@ -819,7 +828,8 @@ window.APP_EXAM_PAPERS['rad-111-2-rad4'] = {
     "肝臟局部結節性增生（focal nodular hyperplasia）",
     "肝血腫（liver hematoma）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111100_309_44_62.webp"
   },
   {
    "n": 63,
@@ -845,7 +855,8 @@ window.APP_EXAM_PAPERS['rad-111-2-rad4'] = {
     "睪丸鞘膜積液（hydrocele）",
     "精索靜脈曲張（varicocele）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/111100_309_44_64.webp"
   },
   {
    "n": 65,
@@ -936,7 +947,8 @@ window.APP_EXAM_PAPERS['rad-111-2-rad4'] = {
     "tissue Doppler",
     "B-color"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111100_309_44_71.webp"
   },
   {
    "n": 72,
@@ -962,7 +974,8 @@ window.APP_EXAM_PAPERS['rad-111-2-rad4'] = {
     "子宮動脈",
     "子宮內避孕器"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111100_309_44_73.webp"
   },
   {
    "n": 74,

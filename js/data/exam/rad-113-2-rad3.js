@@ -91,7 +91,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad3'] = {
     "核磁共振",
     "數位X光機"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/113090_309_33_6.webp"
   },
   {
    "n": 7,
@@ -117,7 +118,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad3'] = {
     "12",
     "4096"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/113090_309_33_8.webp"
   },
   {
    "n": 9,
@@ -312,7 +314,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad3'] = {
     "C.",
     "D."
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/113090_309_33_23.webp"
   },
   {
    "n": 24,
@@ -416,7 +419,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad3'] = {
     "血流在狹窄遠方處形成渦流或亂流",
     "血流在正常的轉彎血管內"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/113090_309_33_31.webp"
   },
   {
    "n": 32,
@@ -911,7 +915,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad3'] = {
     "Ⅳ"
    ],
    "void": true,
-   "a": 0
+   "a": 0,
+   "fig": "img/q/113090_309_33_69.webp"
   },
   {
    "n": 70,

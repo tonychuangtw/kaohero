@@ -156,7 +156,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
     "99mTc-MAG3",
     "99mTc-HMPAO"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/112100_309_66_11.webp"
   },
   {
    "n": 12,
@@ -325,7 +326,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
     "high long axis slices",
     "horizontal long axis slices"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/112100_309_66_24.webp"
   },
   {
    "n": 25,
@@ -429,7 +431,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
     "a為 posterior view；b為 anterior view",
     "a、b都是 anterior views"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112100_309_66_32.webp"
   },
   {
    "n": 33,
@@ -1043,7 +1046,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
     "靈敏度（sensitivity）",
     "能量解析度（energy resolution）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112100_309_66_79.webp"
   },
   {
    "n": 80,

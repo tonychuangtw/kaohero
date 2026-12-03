@@ -65,7 +65,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad2'] = {
     "8.8%",
     "91.2%"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108030_309_22_4.webp"
   },
   {
    "n": 5,
@@ -390,7 +391,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad2'] = {
     "C",
     "A、B、C三者⼀樣好"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108030_309_22_29.webp"
   },
   {
    "n": 30,

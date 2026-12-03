@@ -221,7 +221,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad4'] = {
     "肝動脈",
     "十二指腸靜脈"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/115090_309_0603_15.webp"
   },
   {
    "n": 16,
@@ -345,7 +346,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad4'] = {
     "神經性膀胱",
     "游離腎"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115090_309_0603_24.webp"
   },
   {
    "n": 25,
@@ -358,7 +360,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad4'] = {
     "hypervascular tumor",
     "arteriovenous malformation"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/115090_309_0603_25.webp"
   },
   {
    "n": 26,
@@ -536,7 +539,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad4'] = {
     "shaded surface display（SSD）",
     "multiplanar reformation（MPR）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/115090_309_0603_38.webp"
   },
   {
    "n": 39,
@@ -563,7 +567,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad4'] = {
     "內頸動靜脈畸形（internal carotid artery arteriovenous malformation）",
     "顳葉動脈動靜脈畸形（temporal cerebral artery arteriovenous malformation）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/115090_309_0603_40.webp"
   },
   {
    "n": 41,
@@ -632,7 +637,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad4'] = {
     "phase-contrast MR venography of cerebral vein",
     "cardiac MRI"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/115090_309_0603_45.webp"
   },
   {
    "n": 46,
@@ -645,7 +651,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad4'] = {
     "大腸癌",
     "腸套疊"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/115090_309_0603_46.webp"
   },
   {
    "n": 47,
@@ -839,7 +846,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad4'] = {
     "截斷假影（truncation artifact）",
     "反摺假影（flow aliasing artifact）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/115090_309_0603_60.webp"
   },
   {
    "n": 61,
@@ -866,7 +874,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad4'] = {
     "adrenal pheochromocytoma",
     "lymph node metastasis"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115090_309_0603_62.webp"
   },
   {
    "n": 63,
@@ -907,7 +916,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad4'] = {
     "肝囊腫",
     "多重反射假影"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115090_309_0603_65.webp"
   },
   {
    "n": 66,
@@ -934,7 +944,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad4'] = {
     "門靜脈",
     "總膽管"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115090_309_0603_67.webp"
   },
   {
    "n": 68,
@@ -947,7 +958,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad4'] = {
     "腎囊腫",
     "腎膿瘍"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115090_309_0603_68.webp"
   },
   {
    "n": 69,
@@ -960,7 +972,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad4'] = {
     "胃癌",
     "腎上腺腫瘤"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115090_309_0603_69.webp"
   },
   {
    "n": 70,
@@ -973,7 +986,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad4'] = {
     "前列腺",
     "睪丸"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/115090_309_0603_70.webp"
   },
   {
    "n": 71,
@@ -986,20 +1000,22 @@ window.APP_EXAM_PAPERS['rad-115-2-rad4'] = {
     "子宮內膜腔積水",
     "子宮肌瘤"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/115090_309_0603_71.webp"
   },
   {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "下圖為腹部超音波影像，圖中",
+   "q": "下圖為腹部超音波影像，圖中 A、B、C 的解剖構造分別為何？",
    "o": [
-    "B、C 的解剖構造分別為何？A.總肝管、肝動脈、門靜脈",
+    "總肝管、肝動脈、門靜脈",
     "總肝管、門靜脈、下腔靜脈",
     "肝動脈、肝靜脈、下腔靜脈",
     "門靜脈、肝動脈、腹主動脈"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115090_309_0603_72.webp"
   },
   {
    "n": 73,

@@ -416,7 +416,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad4'] = {
     "virtual colonscopy",
     "volume rendering"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105100_309_44_31.webp"
   },
   {
    "n": 32,
@@ -429,7 +430,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad4'] = {
     "胰臟",
     "肝臟"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105100_309_44_32.webp"
   },
   {
    "n": 33,
@@ -494,7 +496,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad4'] = {
     "第四腦室",
     "第五腦室"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105100_309_44_37.webp"
   },
   {
    "n": 38,
@@ -507,7 +510,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad4'] = {
     "percutaneous gallbladder drainage",
     "percutaneous transhepatic biliary drainage"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105100_309_44_38.webp"
   },
   {
    "n": 39,
@@ -546,7 +550,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad4'] = {
     "truncation artifacts",
     "partial-volume artifacts"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105100_309_44_41.webp"
   },
   {
    "n": 42,
@@ -585,7 +590,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad4'] = {
     "若A為T2衰減曲線，則B為T2*衰減曲線",
     "若A為T2*衰減曲線，則B為T2衰減曲線"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105100_309_44_44.webp"
   },
   {
    "n": 45,
@@ -598,7 +604,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad4'] = {
     "椎間盤突出（herniation of intervertebral disc）",
     "脊椎腫瘤（spinal tumor）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105100_309_44_45.webp"
   },
   {
    "n": 46,
@@ -637,7 +644,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad4'] = {
     "延腦（medulla oblongata）",
     "大腦腳（cerebral peduncle）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105100_309_44_48.webp"
   },
   {
    "n": 49,
@@ -650,7 +658,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad4'] = {
     "橋腦",
     "鼻咽"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105100_309_44_49.webp"
   },
   {
    "n": 50,
@@ -806,7 +815,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad4'] = {
     "distal acoustic enhancement",
     "acoustic shadow"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105100_309_44_61.webp"
   },
   {
    "n": 62,
@@ -832,7 +842,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad4'] = {
     "肝囊腫",
     "肝內膽管擴張"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105100_309_44_63.webp"
   },
   {
    "n": 64,
@@ -845,7 +856,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad4'] = {
     "上腸繫膜動脈",
     "門靜脈"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105100_309_44_64.webp"
   },
   {
    "n": 65,
@@ -858,7 +870,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad4'] = {
     "acoustic enhancement",
     "mirror effect"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105100_309_44_65.webp"
   },
   {
    "n": 66,
@@ -871,7 +884,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad4'] = {
     "膿瘍",
     "血管瘤"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105100_309_44_66.webp"
   },
   {
    "n": 67,
@@ -884,7 +898,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad4'] = {
     "reverberation",
     "ghost imaging"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105100_309_44_67.webp"
   },
   {
    "n": 68,

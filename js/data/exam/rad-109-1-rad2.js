@@ -39,7 +39,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad2'] = {
     "同質異構物線（isomer）",
     "同重素線（isobar）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109020_309_22_2.webp"
   },
   {
    "n": 3,
@@ -234,7 +235,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad2'] = {
     "圖中最右的影像為枕型扭曲（pincushion distortion）",
     "平板影像顯示器（FPD）與影像增強器（image-intensifier）的偵檢量子效率（DQE）相同"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109020_309_22_17.webp"
   },
   {
    "n": 18,
@@ -260,7 +262,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad2'] = {
     "乙，丙",
     "丙，甲"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109020_309_22_19.webp"
   },
   {
    "n": 20,

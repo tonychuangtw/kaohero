@@ -261,7 +261,8 @@ window.APP_EXAM_PAPERS['rad-113-1-rad4'] = {
     "左側遠端輸卵管阻塞",
     "兩側輸卵管都有阻塞"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/113020_309_44_19.webp"
   },
   {
    "n": 20,
@@ -274,7 +275,8 @@ window.APP_EXAM_PAPERS['rad-113-1-rad4'] = {
     "LPO 擺位、肝彎曲",
     "LPO 擺位、脾彎曲"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/113020_309_44_20.webp"
   },
   {
    "n": 21,
@@ -365,7 +367,8 @@ window.APP_EXAM_PAPERS['rad-113-1-rad4'] = {
     "硬腦膜下血腫",
     "惡性膠質瘤"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/113020_309_44_27.webp"
   },
   {
    "n": 28,
@@ -378,7 +381,8 @@ window.APP_EXAM_PAPERS['rad-113-1-rad4'] = {
     "multiplanar reformat coronal image",
     "volume rendering sagittal image"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/113020_309_44_28.webp"
   },
   {
    "n": 29,
@@ -391,7 +395,8 @@ window.APP_EXAM_PAPERS['rad-113-1-rad4'] = {
     "soft tissue",
     "calcification"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/113020_309_44_29.webp"
   },
   {
    "n": 30,
@@ -404,7 +409,8 @@ window.APP_EXAM_PAPERS['rad-113-1-rad4'] = {
     "maximal intensity projection of sagittal nephrogenic phase image",
     "maximal intensity projection of sagittal excretory phase image"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/113020_309_44_30.webp"
   },
   {
    "n": 31,
@@ -417,7 +423,8 @@ window.APP_EXAM_PAPERS['rad-113-1-rad4'] = {
     "呈現 superior mesenteric artery",
     "呈現 inferior mesenteric artery"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/113020_309_44_31.webp"
   },
   {
    "n": 32,
@@ -458,7 +465,8 @@ window.APP_EXAM_PAPERS['rad-113-1-rad4'] = {
     "第五腦室（fifth ventricle）",
     "側腦室（lateral ventricles）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/113020_309_44_34.webp"
   },
   {
    "n": 35,
@@ -590,7 +598,8 @@ window.APP_EXAM_PAPERS['rad-113-1-rad4'] = {
     "sagittal T1 weighted MR",
     "sagittal T2 weighted MR"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/113020_309_44_44.webp"
   },
   {
    "n": 45,
@@ -720,7 +729,8 @@ window.APP_EXAM_PAPERS['rad-113-1-rad4'] = {
     "shading artifact",
     "aliasing artifact"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/113020_309_44_54.webp"
   },
   {
    "n": 55,
@@ -904,7 +914,8 @@ window.APP_EXAM_PAPERS['rad-113-1-rad4'] = {
     "hernia",
     "hematoma"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/113020_309_44_68.webp"
   },
   {
    "n": 69,
@@ -943,7 +954,8 @@ window.APP_EXAM_PAPERS['rad-113-1-rad4'] = {
     "下腔靜脈（inferior vena cava）",
     "主動脈（aorta）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/113020_309_44_71.webp"
   },
   {
    "n": 72,

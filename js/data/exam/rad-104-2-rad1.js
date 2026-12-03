@@ -923,7 +923,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad1'] = {
     "結核病（tuberculosis）",
     "大葉性肺炎（lobar pneumonia）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104090_309_11_70.webp"
   },
   {
    "n": 71,

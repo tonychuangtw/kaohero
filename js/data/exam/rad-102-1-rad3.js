@@ -624,7 +624,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad3'] = {
     "丙",
     "甲及乙"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102020_308_33_47.webp"
   },
   {
    "n": 48,
@@ -767,7 +768,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad3'] = {
     "the digitally reconstructed radiograph",
     "the C-arm method"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102020_308_33_58.webp"
   },
   {
    "n": 59,
@@ -780,7 +782,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad3'] = {
     "Pd＝S．（SSD＋d－SDD）/SDD",
     "Pd＝S．SSD/SDD"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102020_308_33_59.webp"
   },
   {
    "n": 60,
@@ -832,7 +835,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad3'] = {
     "避免不同照野設定時的半影區大小變化太大",
     "防止葉片末端走過射束中軸太遠（over travel）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/102020_308_33_63.webp"
   },
   {
    "n": 64,

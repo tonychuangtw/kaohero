@@ -273,7 +273,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad6'] = {
     "額顳葉失智症（Frontotemporal dementia）",
     "路易氏體失智症（Lewy body dementia）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107100_309_66_20.webp"
   },
   {
    "n": 21,
@@ -585,7 +586,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad6'] = {
     "膀胱輸 管逆 （vesicoureteral reflux）",
     "胃食道逆流攝影（gastroesophageal reflux）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107100_309_66_44.webp"
   },
   {
    "n": 45,
@@ -858,7 +860,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad6'] = {
     "母核，分離子核衰變（isolated daughter decay），子核增建（buildup）",
     "子核增建（buildup），分離子核衰變（isolated daughter decay），母核"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107100_309_66_65.webp"
   },
   {
    "n": 66,

@@ -455,7 +455,8 @@ window.APP_EXAM_PAPERS['rad-114-1-rad3'] = {
     "乳房攝影",
     "血管攝影"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/114020_309_0602_34.webp"
   },
   {
    "n": 35,
@@ -637,7 +638,8 @@ window.APP_EXAM_PAPERS['rad-114-1-rad3'] = {
     "甲：連續輻射（continuous radiation），乙：脈衝輻射（pulsed radiation），丙：脈衝掃描射束（pulsed scanning beam）",
     "甲： 60Co，乙：脈衝輻射（pulsed radiation），丙：連續輻射（continuous radiation）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/114020_309_0602_48.webp"
   },
   {
    "n": 49,
@@ -650,7 +652,8 @@ window.APP_EXAM_PAPERS['rad-114-1-rad3'] = {
     "甲：electron band，乙：valence band，丙：conduction band，丁：scatter photon",
     "甲：valence band，乙：electron band，丙：electron trap，丁：TL photon"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/114020_309_0602_49.webp"
   },
   {
    "n": 50,
@@ -689,7 +692,8 @@ window.APP_EXAM_PAPERS['rad-114-1-rad3'] = {
     "range modulation wheel，將質子射束側向擴大之用",
     "range modulation wheel，用於產生SOBP"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/114020_309_0602_52.webp"
   },
   {
    "n": 53,
@@ -949,7 +953,8 @@ window.APP_EXAM_PAPERS['rad-114-1-rad3'] = {
     "（t,w）",
     "（s,t）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/114020_309_0602_72.webp"
   },
   {
    "n": 73,

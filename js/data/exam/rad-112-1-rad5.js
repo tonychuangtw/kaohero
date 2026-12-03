@@ -429,7 +429,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad5'] = {
     "beam diverging",
     "beam scattering"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112020_309_55_32.webp"
   },
   {
    "n": 33,

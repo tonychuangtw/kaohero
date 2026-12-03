@@ -52,7 +52,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad5'] = {
     "區段A是指quasithreshold dose",
     "上圖n值無法由logen=A/D0獲得，因為D0無法由此圖進行估計"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/105100_309_55_3.webp"
   },
   {
    "n": 4,
@@ -312,7 +313,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad5'] = {
     "IMRT（intensity modulated radiation therapy）",
     "IGRT（image guided radiation therapy）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105100_309_55_23.webp"
   },
   {
    "n": 24,
@@ -663,7 +665,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad5'] = {
     "F(r, θ)為非均向性因子，描述光子非均向性的吸收與散射",
     "g(r)為徑向劑量函數，描述光子的吸收與散射隨距離射源軸心遠近而改變的狀況"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105100_309_55_50.webp"
   },
   {
    "n": 51,
@@ -741,7 +744,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad5'] = {
     "2cc危及器官劑量的平均值",
     "2cc危及器官劑量的中位數"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105100_309_55_56.webp"
   },
   {
    "n": 57,

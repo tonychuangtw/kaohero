@@ -91,7 +91,8 @@ window.APP_EXAM_PAPERS['rad-111-2-rad3'] = {
     "multi-planar reformation（MPR）",
     "volume rendering（VR）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/111100_309_33_6.webp"
   },
   {
    "n": 7,
@@ -104,7 +105,8 @@ window.APP_EXAM_PAPERS['rad-111-2-rad3'] = {
     "低對比偵測度",
     "線性度"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111100_309_33_7.webp"
   },
   {
    "n": 8,
@@ -143,7 +145,8 @@ window.APP_EXAM_PAPERS['rad-111-2-rad3'] = {
     "胸部超音波（chest ultrasound）",
     "胸部正子造影（chest PET）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111100_309_33_10.webp"
   },
   {
    "n": 11,
@@ -940,7 +943,8 @@ window.APP_EXAM_PAPERS['rad-111-2-rad3'] = {
     "截止頻率由 0.5 改成 0.3",
     "掃描能窗縮小"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111100_309_33_71.webp"
   },
   {
    "n": 72,

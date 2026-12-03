@@ -403,7 +403,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad5'] = {
     "③",
     "④"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107100_309_55_30.webp"
   },
   {
    "n": 31,
@@ -651,7 +652,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad5'] = {
     "強度調控放射治療（IMRT）",
     "加馬刀（gamma knife）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107100_309_55_49.webp"
   },
   {
    "n": 50,
@@ -937,7 +939,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad5'] = {
     "IMRT的劑量準確性評估",
     "CT Simulator的線性度評估"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107100_309_55_71.webp"
   },
   {
    "n": 72,

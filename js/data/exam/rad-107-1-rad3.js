@@ -637,7 +637,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad3'] = {
     "Ⅲ：磁控管",
     "Ⅳ：加速管"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107020_309_33_48.webp"
   },
   {
    "n": 49,
@@ -676,7 +677,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad3'] = {
     "generic head supports",
     "Timos head and neck supports"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107020_309_33_51.webp"
   },
   {
    "n": 52,
@@ -858,7 +860,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad3'] = {
     "Vac-Lok system",
     "thermoplastic material"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/107020_309_33_65.webp"
   },
   {
    "n": 66,
@@ -871,7 +874,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad3'] = {
     "低通濾波器（low-pass filter）",
     "高通濾波器（high-pass filter）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/107020_309_33_66.webp"
   },
   {
    "n": 67,
@@ -884,7 +888,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad3'] = {
     "游離區",
     "飽和區"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107020_309_33_67.webp"
   },
   {
    "n": 68,

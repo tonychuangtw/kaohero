@@ -351,7 +351,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad6'] = {
     "使用鎮靜劑可能造成此類現象較容易發生",
     "為減少此現象，可在注射前給患者保持溫暖 30～60 分鐘"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/114090_309_0605_26.webp"
   },
   {
    "n": 27,
@@ -598,7 +599,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad6'] = {
     "肝臟與脾臟膿瘍",
     "克隆氏症（Crohn's disease）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/114090_309_0605_45.webp"
   },
   {
    "n": 46,
@@ -650,7 +652,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad6'] = {
     "filling phase",
     "delay phase"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/114090_309_0605_49.webp"
   },
   {
    "n": 50,
@@ -676,7 +679,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad6'] = {
     "腹膜炎（peritonitis）",
     "腸胃基質瘤（gastrointestinal stromal tumor）14 14"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/114090_309_0605_51.webp"
   },
   {
    "n": 52,
@@ -910,7 +914,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad6'] = {
     "空間解析度優於針孔準直儀",
     "靈敏度優於針孔準直儀"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/114090_309_0605_69.webp"
   },
   {
    "n": 70,
@@ -1040,7 +1045,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad6'] = {
     "電子捕獲及β+",
     "β 及γ+"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/114090_309_0605_79.webp"
   },
   {
    "n": 80,

@@ -637,7 +637,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
     "Y軸是511 keV的μ，X軸是80 keV的CT HU",
     "X軸是511 keV的μ，Y軸是80 keV的CT HU"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103020_308_66_48.webp"
   },
   {
    "n": 49,

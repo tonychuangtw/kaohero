@@ -185,7 +185,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad3'] = {
     "C側",
     "D側"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105100_309_33_13.webp"
   },
   {
    "n": 14,
@@ -250,7 +251,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad3'] = {
     "寬容度C較A大",
     "軟片加馬（gamma）值A較C大"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105100_309_33_18.webp"
   },
   {
    "n": 19,
@@ -487,7 +489,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad3'] = {
     "相位陣列線圈（phased array coil）",
     "正交線圈（quadrature coil）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105100_309_33_36.webp"
   },
   {
    "n": 37,
@@ -630,7 +633,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad3'] = {
     "甲和丙分別為電子在鉛的輻射能量損失與碰撞能量損失",
     "甲和丁分別為電子在水中的碰撞能量損失與輻射能量損失"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/105100_309_33_47.webp"
   },
   {
    "n": 48,
@@ -893,7 +897,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad3'] = {
     "游離氣體分子後產生的離子對其電子會被陰極所吸引，被游離的原子會被陽極所吸引",
     "通常測量到的電流大小與使用的電壓大小及輻射劑量成反比"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105100_309_33_67.webp"
   },
   {
    "n": 68,
@@ -971,7 +976,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad3'] = {
     "coincidence peak",
     "lead X-ray peak"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105100_309_33_73.webp"
   },
   {
    "n": 74,

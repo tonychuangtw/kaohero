@@ -559,7 +559,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad6'] = {
     "131I-MIBG 比 18F-FDG 可以看到的患處沒有差別",
     "131I-MIBG 造影箭頭所指為心臟攝取"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110100_309_66_42.webp"
   },
   {
    "n": 43,
@@ -572,7 +573,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad6'] = {
     "無法偵測到 bone scan 的骨轉移患處，肝、脾、腎臟及胃腸道是正常的生理性 177Lu J591 生物分布狀況",
     "無法偵測到 bone scan 的骨轉移患處，肝、脾、腎臟及胃腸道是攝護腺癌轉移患處"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110100_309_66_43.webp"
   },
   {
    "n": 44,
@@ -611,7 +613,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad6'] = {
     "多結節性甲狀腺腫（multinodular goiter）",
     "乳突狀細胞甲狀腺癌（papillary thyroid cancer）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110100_309_66_46.webp"
   },
   {
    "n": 47,
@@ -988,7 +991,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad6'] = {
     "電子捕獲及β-",
     "成對發生及β+"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110100_309_66_75.webp"
   },
   {
    "n": 76,
@@ -1001,7 +1005,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad6'] = {
     "t1/2",
     "1.44×t1/2"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110100_309_66_76.webp"
   },
   {
    "n": 77,
@@ -1027,7 +1032,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad6'] = {
     "False negative rate",
     "True negative rate"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110100_309_66_78.webp"
   },
   {
    "n": 79,

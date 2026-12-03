@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad2'] = {
     "64.5",
     "67"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109100_309_22_1.webp"
   },
   {
    "n": 2,
@@ -91,7 +92,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad2'] = {
     "入射光子隨穿透深度增加而平均能量降低",
     "產生制動輻射（bremsstrahlung）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109100_309_22_6.webp"
   },
   {
    "n": 7,
@@ -429,7 +431,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad2'] = {
     "speed error",
     "backscatter"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109100_309_22_32.webp"
   },
   {
    "n": 33,
@@ -1040,7 +1043,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad2'] = {
     "3",
     "4"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109100_309_22_79.webp"
   },
   {
    "n": 80,

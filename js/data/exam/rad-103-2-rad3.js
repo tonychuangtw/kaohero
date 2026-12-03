@@ -299,7 +299,8 @@ window.APP_EXAM_PAPERS['rad-103-2-rad3'] = {
     "投射的角度（view）與路徑（ray）",
     "窗階（window level）與窗寬（window width）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103090_308_33_22.webp"
   },
   {
    "n": 23,
@@ -807,7 +808,8 @@ window.APP_EXAM_PAPERS['rad-103-2-rad3'] = {
     "overhead arm positioner",
     "belly board"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103090_308_33_61.webp"
   },
   {
    "n": 62,
@@ -859,7 +861,8 @@ window.APP_EXAM_PAPERS['rad-103-2-rad3'] = {
     "維持不變",
     "條件不足無法判斷"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/103090_308_33_65.webp"
   },
   {
    "n": 66,
@@ -937,7 +940,8 @@ window.APP_EXAM_PAPERS['rad-103-2-rad3'] = {
     "它的密度比空氣低，且偵測效率較充氣式偵檢器高",
     "它的密度比空氣高，且偵測效率較充氣式偵檢器低"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/103090_308_33_71.webp"
   },
   {
    "n": 72,
@@ -963,7 +967,8 @@ window.APP_EXAM_PAPERS['rad-103-2-rad3'] = {
     "①倍增電極（dynode)、②陽極（anode）、③光陰極（photocathode）",
     "①光陰極（photocathode)、②倍增電極（dynode）、③陽極（anode）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/103090_308_33_73.webp"
   },
   {
    "n": 74,

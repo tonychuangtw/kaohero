@@ -495,7 +495,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad5'] = {
     "由圖可知，該兩條曲線都幾近平行，所以腫瘤控制與放射線劑量的大小無關",
     "治療比無法從本圖得知，因為本圖尚未調查病人治療後的日常生活資訊"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/102020_308_55_37.webp"
   },
   {
    "n": 38,
@@ -677,7 +678,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad5'] = {
     "C",
     "D"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/102020_308_55_51.webp"
   },
   {
    "n": 52,
@@ -703,7 +705,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad5'] = {
     "③④",
     "①③"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102020_308_55_53.webp"
   },
   {
    "n": 54,
@@ -807,7 +810,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad5'] = {
     "a：遠隔治療靶體積；b：遠隔治療治療體積；c：腔內近接治療靶體積；d：腔內近接治療治療體積",
     "a：遠隔治療治療體積；b：腔內近接治療治療體積；c：腔內近接治療靶體積；d：遠隔治療靶體積"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/102020_308_55_61.webp"
   },
   {
    "n": 62,
@@ -859,7 +863,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad5'] = {
     "可吸收其所釋放之α粒子，避免光子汙染",
     "可吸收其所釋放之高能量 X-ray，避免光子汙染"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102020_308_55_65.webp"
   },
   {
    "n": 66,
@@ -885,7 +890,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad5'] = {
     "226 Ra",
     "192 Ir"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/102020_308_55_67.webp"
   },
   {
    "n": 68,
@@ -1041,7 +1047,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad5'] = {
     "volumetric modulated arc therapy（VMAT）",
     "cone beam computed tomography（CBCT）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102020_308_55_79.webp"
   },
   {
    "n": 80,

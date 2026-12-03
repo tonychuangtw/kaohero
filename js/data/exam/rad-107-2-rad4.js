@@ -172,7 +172,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad4'] = {
     "Caldwell method",
     "Ｗaters view"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107100_309_44_12.webp"
   },
   {
    "n": 13,
@@ -432,7 +433,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad4'] = {
     "腫瘤（tumor）",
     "骨折（fracture）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107100_309_44_32.webp"
   },
   {
    "n": 33,
@@ -471,7 +473,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad4'] = {
     "pneumothorax",
     "pneumonia"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107100_309_44_35.webp"
   },
   {
    "n": 36,
@@ -484,7 +487,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad4'] = {
     "腹主動脈（abdominal aorta）",
     "總膽管（common bile duct）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107100_309_44_36.webp"
   },
   {
    "n": 37,
@@ -497,7 +501,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad4'] = {
     "Entero-ureteral fistula",
     "Ectopic kidney"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107100_309_44_37.webp"
   },
   {
    "n": 38,
@@ -575,7 +580,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad4'] = {
     "A為T2，B為T2*",
     "A為T1，B為T2*"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107100_309_44_43.webp"
   },
   {
    "n": 44,
@@ -588,7 +594,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad4'] = {
     "移動（motion）",
     "串擾（cross-talk）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107100_309_44_44.webp"
   },
   {
    "n": 45,
@@ -601,7 +608,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad4'] = {
     "表面線圈選用不恰當（improper selection of surface coils）",
     "身體或衣服上金屬異物（metallic foreign body）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107100_309_44_45.webp"
   },
   {
    "n": 46,
@@ -653,7 +661,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad4'] = {
     "病人眨眼睛",
     "病人吞嚥口水"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107100_309_44_49.webp"
   },
   {
    "n": 50,
@@ -822,7 +831,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad4'] = {
     "C",
     "D"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107100_309_44_62.webp"
   },
   {
    "n": 63,
@@ -835,7 +845,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad4'] = {
     "睪丸腫瘤",
     "副睪膿瘍"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107100_309_44_63.webp"
   },
   {
    "n": 64,
@@ -848,7 +859,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad4'] = {
     "彩色都卜勒之side lobe假影",
     "彩色都卜勒之clutter假影"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107100_309_44_64.webp"
   },
   {
    "n": 65,
@@ -913,7 +925,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad4'] = {
     "上腸繫膜靜脈（superior mesenteric vein）",
     "脾動脈（splenic artery）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107100_309_44_69.webp"
   },
   {
    "n": 70,
@@ -952,7 +965,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad4'] = {
     "儲精囊",
     "直腸"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107100_309_44_72.webp"
   },
   {
    "n": 73,
@@ -1004,7 +1018,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad4'] = {
     "螢幕解析度",
     "解析度均勻性"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107100_309_44_76.webp"
   },
   {
    "n": 77,
@@ -1043,7 +1058,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad4'] = {
     "a. 左心室 b. 右心室 c. 左心房 d. 右心房",
     "a. 左心室 b. 右心室 c. 右心房 d. 左心房"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/107100_309_44_79.webp"
   },
   {
    "n": 80,
@@ -1056,7 +1072,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad4'] = {
     "三尖瓣（ tricuspid valve）",
     "肺動脈瓣（ pulmonary valve）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107100_309_44_80.webp"
   }
  ]
 };

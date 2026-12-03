@@ -143,7 +143,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad5'] = {
     "RBEL＜RBEH",
     "RBEL＞RBEH"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/107020_309_55_10.webp"
   },
   {
    "n": 11,
@@ -234,7 +235,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad5'] = {
     "R50指50%劑量之深度",
     "Rp後的劑量最主要來自與組織作用產生的制動輻射"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/107020_309_55_17.webp"
   },
   {
    "n": 18,
@@ -338,7 +340,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad5'] = {
     "10 MeV的電子",
     "20 MeV的電子"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107020_309_55_25.webp"
   },
   {
    "n": 26,
@@ -351,7 +354,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad5'] = {
     "B圖電子之射程較遠",
     "B圖電子之X光污染較高"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107020_309_55_26.webp"
   },
   {
    "n": 27,

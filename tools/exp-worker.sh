@@ -232,8 +232,8 @@ while :; do
   fi
   last_year="$year"
   rm -f "$T"/patch.json "$T"/skip.json "$T"/out.json; : > "$T/err.txt"
-  # agy 是在 runner 上讀題庫的圖檔，clone 要先跟上（題庫本體沒圖就不影響，純保險）
-  [ "$ENGINE" = agy ] && ssh "${SSHOPT[@]}" "$AGY_HOST" "git -C $AGY_ROOT pull -q --rebase" >/dev/null 2>&1
+  # agy／codex 是在 runner 上讀題庫的圖檔，clone 要先跟上（題庫本體沒圖就不影響，純保險）
+  [[ "$ENGINE" = agy || "$ENGINE" = codex ]] && ssh "${SSHOPT[@]}" "$AGY_HOST" "git -C $AGY_ROOT pull -q --rebase" >/dev/null 2>&1
   EXP_FIG_ROOT="$P_ROOT" node tools/exp-dump.js "$pid" > "$T/q.txt" 2>/dev/null
   sed -e "s|__ROOT__|$P_ROOT|g" -e "s|__PID__|$pid|g" -e "s|__T__|$P_T|g" tools/exp-prompt.md | sed -e "/__QUESTIONS__/{r $T/q.txt" -e 'd}' > "$T/prompt.md"
   # 回合上限：沒圖 1（一則回覆寫兩個檔）、有圖 2（先一次 Read 全部圖）；同一卷連續第二次不設限

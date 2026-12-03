@@ -39,7 +39,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad5'] = {
     "分次敏感度（fractionation sensitivity）越高",
     "分次敏感度（fractionation sensitivity）越低"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104020_308_55_2.webp"
   },
   {
    "n": 3,
@@ -65,7 +66,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad5'] = {
     "曲線B，C，D，E都是同一時期，因為四條曲線近似平行",
     "曲線E有最小的D0值"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104020_308_55_4.webp"
   },
   {
    "n": 5,
@@ -351,7 +353,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad5'] = {
     "水、鉛、水、鉛",
     "水、鉛、鉛、水"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104020_308_55_26.webp"
   },
   {
    "n": 27,
@@ -364,7 +367,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad5'] = {
     "depth of 50% dose, R50",
     "practical range, Rp"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104020_308_55_27.webp"
   },
   {
    "n": 28,

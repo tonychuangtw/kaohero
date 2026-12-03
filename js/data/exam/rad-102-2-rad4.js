@@ -419,7 +419,8 @@ window.APP_EXAM_PAPERS['rad-102-2-rad4'] = {
     "motion artifacts",
     "beam-hardening artifacts"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/102100_308_44_31.webp"
   },
   {
    "n": 32,
@@ -471,7 +472,8 @@ window.APP_EXAM_PAPERS['rad-102-2-rad4'] = {
     "subclavian artery",
     "esophagus"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/102100_308_44_35.webp"
   },
   {
    "n": 36,
@@ -627,7 +629,8 @@ window.APP_EXAM_PAPERS['rad-102-2-rad4'] = {
     "週期性運動（periodic motion）",
     "串擾（cross-talk）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102100_308_44_47.webp"
   },
   {
    "n": 48,
@@ -666,7 +669,8 @@ window.APP_EXAM_PAPERS['rad-102-2-rad4'] = {
     "兩者一樣大",
     "兩者均無訊號"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102100_308_44_50.webp"
   },
   {
    "n": 51,
@@ -705,7 +709,8 @@ window.APP_EXAM_PAPERS['rad-102-2-rad4'] = {
     "椎間盤突出（herniation of intervertebral disc）",
     "脊椎腫瘤（spinal tumor）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102100_308_44_53.webp"
   },
   {
    "n": 54,
@@ -809,7 +814,8 @@ window.APP_EXAM_PAPERS['rad-102-2-rad4'] = {
     "反褶效應假影（aliasing artifact）",
     "回音增強現象（acoustic enhancement）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102100_308_44_61.webp"
   },
   {
    "n": 62,
@@ -1030,7 +1036,8 @@ window.APP_EXAM_PAPERS['rad-102-2-rad4'] = {
     "中耳膽脂瘤（cholesteatoma）",
     "淋巴結轉移（metastatic lymphadenopathy）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/102100_308_44_78.webp"
   },
   {
    "n": 79,
@@ -1043,7 +1050,8 @@ window.APP_EXAM_PAPERS['rad-102-2-rad4'] = {
     "diffusion-weighted imaging（DWI）",
     "gradient echo（GRE）sequence"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102100_308_44_79.webp"
   },
   {
    "n": 80,

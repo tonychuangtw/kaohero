@@ -229,7 +229,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad3'] = {
     "half-value layer",
     "effective focal spot size"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106100_309_33_16.webp"
   },
   {
    "n": 17,
@@ -242,7 +243,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad3'] = {
     "3.6 mm",
     "7.2 mm"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106100_309_33_17.webp"
   },
   {
    "n": 18,
@@ -268,7 +270,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad3'] = {
     "電腦斷層值（CT number）準確度",
     "劑量評估（CT dose）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106100_309_33_19.webp"
   },
   {
    "n": 20,
@@ -684,7 +687,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad3'] = {
     "Vac-Lok system",
     "thermoplastic"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106100_309_33_51.webp"
   },
   {
    "n": 52,
@@ -879,7 +883,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad3'] = {
     "增加入射 γ射線的能量",
     "將可見光轉換成電子訊號"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/106100_309_33_66.webp"
   },
   {
    "n": 67,
@@ -918,7 +923,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad3'] = {
     "使用鉛隔會阻擋入射的光子數，因此敏感度較差",
     "使用鉛隔時，資料收取時間較無鉛隔來的短"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/106100_309_33_69.webp"
   },
   {
    "n": 70,

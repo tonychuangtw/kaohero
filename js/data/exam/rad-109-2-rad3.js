@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad3'] = {
     "散熱",
     "旋轉角度"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109100_309_33_1.webp"
   },
   {
    "n": 2,
@@ -390,7 +391,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad3'] = {
     "C",
     "D"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109100_309_33_29.webp"
   },
   {
    "n": 30,
@@ -767,7 +769,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad3'] = {
     "HDR插種治療",
     "永久性插種治療"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109100_309_33_58.webp"
   },
   {
    "n": 59,
@@ -780,7 +783,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad3'] = {
     "SRS",
     "SBRT"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109100_309_33_59.webp"
   },
   {
    "n": 60,
@@ -949,7 +953,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad3'] = {
     "c, a, b",
     "c, b, a"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109100_309_33_72.webp"
   },
   {
    "n": 73,
@@ -1001,7 +1006,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad3'] = {
     "散射偶合事件（scatter coincidence event）",
     "隨機偶合事件（random coincidence event）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109100_309_33_76.webp"
   },
   {
    "n": 77,
@@ -1040,7 +1046,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad3'] = {
     "9.7",
     "11.2"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109100_309_33_79.webp"
   },
   {
    "n": 80,

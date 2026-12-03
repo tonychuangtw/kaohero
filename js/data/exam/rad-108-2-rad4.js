@@ -403,7 +403,8 @@ window.APP_EXAM_PAPERS['rad-108-2-rad4'] = {
     "硬膜外腔出血",
     "硬膜下腔出血"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108100_309_44_30.webp"
   },
   {
    "n": 31,
@@ -575,7 +576,8 @@ window.APP_EXAM_PAPERS['rad-108-2-rad4'] = {
     "angular tube current modulation",
     "angular longitudinal tube current modulation"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108100_309_44_43.webp"
   },
   {
    "n": 44,
@@ -731,7 +733,8 @@ window.APP_EXAM_PAPERS['rad-108-2-rad4'] = {
     "後膕韌帶（popliteus tendon）",
     "後關節包膜（posterior capsule）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108100_309_44_55.webp"
   },
   {
    "n": 56,
@@ -822,7 +825,8 @@ window.APP_EXAM_PAPERS['rad-108-2-rad4'] = {
     "兩者皆為門靜脈",
     "門靜脈、肝靜脈"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108100_309_44_62.webp"
   },
   {
    "n": 63,
@@ -848,7 +852,8 @@ window.APP_EXAM_PAPERS['rad-108-2-rad4'] = {
     "hepatic vein",
     "superior mesenteric artery"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108100_309_44_64.webp"
   },
   {
    "n": 65,
@@ -874,7 +879,8 @@ window.APP_EXAM_PAPERS['rad-108-2-rad4'] = {
     "dromedary hump",
     "renal infarct"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108100_309_44_66.webp"
   },
   {
    "n": 67,
@@ -900,7 +906,8 @@ window.APP_EXAM_PAPERS['rad-108-2-rad4'] = {
     "左側睪丸扭轉",
     "右側睪丸扭轉"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108100_309_44_68.webp"
   },
   {
    "n": 69,
@@ -939,7 +946,8 @@ window.APP_EXAM_PAPERS['rad-108-2-rad4'] = {
     "惡性乳癌",
     "良性脂肪瘤"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108100_309_44_71.webp"
   },
   {
    "n": 72,
@@ -965,7 +973,8 @@ window.APP_EXAM_PAPERS['rad-108-2-rad4'] = {
     "音波陰影（acoustic shadowing）",
     "多重回音假影（reverberation artifact）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108100_309_44_73.webp"
   },
   {
    "n": 74,
@@ -978,7 +987,8 @@ window.APP_EXAM_PAPERS['rad-108-2-rad4'] = {
     "檢查床與機架對位（position accuracy）",
     "電腦斷層值（CT number）準確性及線性度"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108100_309_44_74.webp"
   },
   {
    "n": 75,
@@ -991,7 +1001,8 @@ window.APP_EXAM_PAPERS['rad-108-2-rad4'] = {
     "CT值之線性度（linearity）",
     "均勻度（uniformity）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108100_309_44_75.webp"
   },
   {
    "n": 76,

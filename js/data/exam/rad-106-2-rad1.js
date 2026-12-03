@@ -221,7 +221,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad1'] = {
     "肌皮神經（musculocutaneous nerve）",
     "尺神經（ulnar nerve）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106100_309_11_16.webp"
   },
   {
    "n": 17,
@@ -910,7 +911,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad1'] = {
     "大葉性肺炎",
     "肺氣腫"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106100_309_11_69.webp"
   },
   {
    "n": 70,

@@ -299,7 +299,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad4'] = {
     "diverticula",
     "ulcerative colitis"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112020_309_44_22.webp"
   },
   {
    "n": 23,
@@ -403,7 +404,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad4'] = {
     "頸椎第六節骨折",
     "頸椎第六節腫瘤"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/112020_309_44_30.webp"
   },
   {
    "n": 31,
@@ -416,7 +418,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad4'] = {
     "maxillary sinus tumor",
     "maxillary sinusitis"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112020_309_44_31.webp"
   },
   {
    "n": 32,
@@ -468,7 +471,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad4'] = {
     "氣體",
     "牙齒"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112020_309_44_35.webp"
   },
   {
    "n": 36,
@@ -481,7 +485,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad4'] = {
     "食道破裂（esophageal perforation）",
     "吸入異物（foreign body aspiration）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112020_309_44_36.webp"
   },
   {
    "n": 37,
@@ -494,7 +499,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad4'] = {
     "降主動脈（descending aorta）",
     "右心室（right ventricle）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112020_309_44_37.webp"
   },
   {
    "n": 38,
@@ -507,7 +513,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad4'] = {
     "surface rendering（SR）",
     "minimum intensity projection（MinIP）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112020_309_44_38.webp"
   },
   {
    "n": 39,
@@ -650,7 +657,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad4'] = {
     "proton density weighted image",
     "short tau inversion recovery（STIR）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112020_309_44_49.webp"
   },
   {
    "n": 50,
@@ -663,7 +671,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad4'] = {
     "magnetic susceptibility artifact",
     "zipper artifact"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112020_309_44_50.webp"
   },
   {
    "n": 51,
@@ -793,7 +802,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad4'] = {
     "後下小腦動脈（posterior inferior cerebellar artery）",
     "前大腦動脈（anterior cerebral artery）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112020_309_44_60.webp"
   },
   {
    "n": 61,
@@ -819,7 +829,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad4'] = {
     "正常現象",
     "腎盂腎炎（pyelonephritis）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112020_309_44_62.webp"
   },
   {
    "n": 63,
@@ -832,7 +843,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad4'] = {
     "脾囊腫（splenic cyst）",
     "轉移癌（metastatic cancer）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112020_309_44_63.webp"
   },
   {
    "n": 64,
@@ -884,7 +896,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad4'] = {
     "橫結腸空氣",
     "呼吸運動"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112020_309_44_67.webp"
   },
   {
    "n": 68,
@@ -910,7 +923,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad4'] = {
     "膽囊癌（gallbladder carcinoma）",
     "膽囊腺肌增生症（adenomyomatosis）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/112020_309_44_69.webp"
   },
   {
    "n": 70,

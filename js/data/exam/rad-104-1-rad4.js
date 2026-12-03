@@ -429,7 +429,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad4'] = {
     "第三腦室（third ventricle）",
     "薛氏裂（Sylvian fissure）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104020_308_44_32.webp"
   },
   {
    "n": 33,
@@ -481,7 +482,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad4'] = {
     "下腔靜脈（inferior vena cava）",
     "上腸繫膜靜脈（superior mesenteric artery）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104020_308_44_36.webp"
   },
   {
    "n": 37,
@@ -494,7 +496,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad4'] = {
     "腎臟",
     "肝臟"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104020_308_44_37.webp"
   },
   {
    "n": 38,
@@ -585,7 +588,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad4'] = {
     "bone",
     "lung"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104020_308_44_44.webp"
   },
   {
    "n": 45,
@@ -754,7 +758,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad4'] = {
     "FLAIR image",
     "proton density image"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104020_308_44_57.webp"
   },
   {
    "n": 58,
@@ -858,7 +863,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad4'] = {
     "淋巴結",
     "脂肪瘤"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104020_308_44_65.webp"
   },
   {
    "n": 66,
@@ -871,7 +877,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad4'] = {
     "頷下腺",
     "副甲狀腺"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104020_308_44_66.webp"
   },
   {
    "n": 67,
@@ -923,7 +930,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad4'] = {
     "肝靜脈",
     "肝內膽管"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104020_308_44_70.webp"
   },
   {
    "n": 71,
@@ -936,7 +944,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad4'] = {
     "肝腫瘤",
     "脂肪肝"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104020_308_44_71.webp"
   },
   {
    "n": 72,
@@ -975,7 +984,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad4'] = {
     "肝內膽道",
     "膽囊"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104020_308_44_74.webp"
   },
   {
    "n": 75,
@@ -1014,7 +1024,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad4'] = {
     "對比解析度（contrast resolution）",
     "空間解析度（spatial resolution）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104020_308_44_77.webp"
   },
   {
    "n": 78,
@@ -1027,7 +1038,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad4'] = {
     "深灰",
     "全黑"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104020_308_44_78.webp"
   },
   {
    "n": 79,

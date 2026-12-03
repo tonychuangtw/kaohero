@@ -445,7 +445,8 @@ window.APP_EXAM_PAPERS['rad-110-1-rad3'] = {
     "切面位置正確性（slice position accuracy）",
     "切面厚度正確性（slice thickness accuracy）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110020_309_33_33.webp"
   },
   {
    "n": 34,
@@ -718,7 +719,8 @@ window.APP_EXAM_PAPERS['rad-110-1-rad3'] = {
     "MV CBCT",
     "HDR brachytherapy"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110020_309_33_54.webp"
   },
   {
    "n": 55,
@@ -744,7 +746,8 @@ window.APP_EXAM_PAPERS['rad-110-1-rad3'] = {
     "90Sr",
     "32P"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/110020_309_33_56.webp"
   },
   {
    "n": 57,
@@ -848,7 +851,8 @@ window.APP_EXAM_PAPERS['rad-110-1-rad3'] = {
     "旋轉中心點偏移",
     "移動假影"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110020_309_33_64.webp"
   },
   {
    "n": 65,
@@ -991,7 +995,8 @@ window.APP_EXAM_PAPERS['rad-110-1-rad3'] = {
     "C側",
     "D側"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/110020_309_33_75.webp"
   },
   {
    "n": 76,

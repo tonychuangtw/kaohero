@@ -588,7 +588,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad6'] = {
     "肝腫大 （hepatomegaly）",
     "脾臟破裂 （spleen rupture）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105020_309_66_44.webp"
   },
   {
    "n": 45,

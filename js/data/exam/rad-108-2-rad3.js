@@ -780,7 +780,8 @@ window.APP_EXAM_PAPERS['rad-108-2-rad3'] = {
     "bite block",
     "stereotactic cranial fixation"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108100_309_33_59.webp"
   },
   {
    "n": 60,
@@ -871,7 +872,8 @@ window.APP_EXAM_PAPERS['rad-108-2-rad3'] = {
     "能窗設定錯誤",
     "均勻度不佳"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108100_309_33_66.webp"
   },
   {
    "n": 67,

@@ -286,7 +286,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad6'] = {
     "123I-IMP SPECT",
     "123I-MIBG SPECT"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109020_309_66_21.webp"
   },
   {
    "n": 22,
@@ -299,7 +300,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad6'] = {
     "移動假影（motion artifact）",
     "散射假影（scatter artifact）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109020_309_66_22.webp"
   },
   {
    "n": 23,

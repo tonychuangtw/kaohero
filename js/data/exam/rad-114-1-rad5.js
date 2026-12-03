@@ -351,7 +351,8 @@ window.APP_EXAM_PAPERS['rad-114-1-rad5'] = {
     "TAR(d,rd) = Dd (rd) / Dfs (rd)",
     "TMR(d,rd) = Dd (rd) / Dmax (rd)"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/114020_309_0604_26.webp"
   },
   {
    "n": 27,

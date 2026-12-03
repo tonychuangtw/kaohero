@@ -433,7 +433,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad4'] = {
     "病人應患有主動脈剝離",
     "機器造成的影像假影"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109020_309_44_32.webp"
   },
   {
    "n": 33,
@@ -459,7 +460,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad4'] = {
     "影像顯示器",
     "切片厚度準確性"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109020_309_44_34.webp"
   },
   {
    "n": 35,
@@ -498,7 +500,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad4'] = {
     "下腔靜脈（inferior vena cava)",
     "上腸繫膜靜脈（superior mesenteric vein）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109020_309_44_37.webp"
   },
   {
    "n": 38,
@@ -543,7 +546,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad4'] = {
    "a": 1,
    "alt": [
     3
-   ]
+   ],
+   "fig": "img/q/109020_309_44_40.webp"
   },
   {
    "n": 41,
@@ -686,7 +690,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad4'] = {
     "蛛網膜下腔出血",
     "高血壓性腦出血"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109020_309_44_51.webp"
   },
   {
    "n": 52,
@@ -764,7 +769,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad4'] = {
     "胸大肌（pectoralis major）",
     "胸小肌（pectoralis minor）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109020_309_44_57.webp"
   },
   {
    "n": 58,
@@ -816,7 +822,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad4'] = {
     "肝靜脈",
     "下腔靜脈"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109020_309_44_61.webp"
   },
   {
    "n": 62,
@@ -855,7 +862,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad4'] = {
     "氣管",
     "甲狀腺"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109020_309_44_64.webp"
   },
   {
    "n": 65,
@@ -868,7 +876,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad4'] = {
     "高血管性腫瘤",
     "陰囊水腫"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109020_309_44_65.webp"
   },
   {
    "n": 66,
@@ -881,7 +890,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad4'] = {
     "空氣",
     "脂肪肝"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109020_309_44_66.webp"
   },
   {
    "n": 67,
@@ -894,7 +904,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad4'] = {
     "膀胱結石",
     "攝護腺結石"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109020_309_44_67.webp"
   },
   {
    "n": 68,
@@ -907,7 +918,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad4'] = {
     "陰囊積水",
     "睪丸扭轉"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109020_309_44_68.webp"
   },
   {
    "n": 69,
@@ -946,7 +958,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad4'] = {
     "尾葉",
     "側葉"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109020_309_44_71.webp"
   },
   {
    "n": 72,

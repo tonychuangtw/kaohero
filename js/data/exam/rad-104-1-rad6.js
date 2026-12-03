@@ -715,7 +715,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad6'] = {
     "T3↓，T4↓，TSH↓",
     "T3↓，T4↓，TSH↑"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104020_308_66_54.webp"
   },
   {
    "n": 55,

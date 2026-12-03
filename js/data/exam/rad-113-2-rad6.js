@@ -156,7 +156,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
     "DTTA",
     "EDPA"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/113090_309_66_11.webp"
   },
   {
    "n": 12,
@@ -520,7 +521,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
     "3",
     "4"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/113090_309_66_39.webp"
   },
   {
    "n": 40,
@@ -559,7 +561,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
     "雙側膀胱輸尿管逆流",
     "沒有膀胱輸尿管逆流"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/113090_309_66_42.webp"
   },
   {
    "n": 43,
@@ -572,7 +575,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
     "甲狀腺錐葉",
     "氣管"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/113090_309_66_43.webp"
   },
   {
    "n": 44,
@@ -585,7 +589,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
     "患處68Ga-DOTATOC PET/CT呈現放射活性增加，而18F-FDG PET/CT未呈現放射活性增加，可以使用peptidereceptor radionuclide therapy",
     "患處68Ga-DOTATOC PET/CT及18F-FDG PET/CT均未呈現放射活性增加，可以使用peptide receptorradionuclide therapy"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/113090_309_66_44.webp"
   },
   {
    "n": 45,
@@ -598,7 +603,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
     "甲狀腺結節",
     "副甲狀腺腺瘤"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/113090_309_66_45.webp"
   },
   {
    "n": 46,

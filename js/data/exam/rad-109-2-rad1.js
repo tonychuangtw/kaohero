@@ -468,7 +468,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad1'] = {
     "腎小球系膜細胞（mesangial cells）",
     "直管（vasa recta）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109100_309_11_35.webp"
   },
   {
    "n": 36,

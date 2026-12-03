@@ -169,7 +169,8 @@ window.APP_EXAM_PAPERS['rad-110-1-rad2'] = {
     "會降低，因離子對主要由管腔內空氣而非由管壁產生",
     "會增加，因已達到電子平衡"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110020_309_22_12.webp"
   },
   {
    "n": 13,
@@ -338,7 +339,8 @@ window.APP_EXAM_PAPERS['rad-110-1-rad2'] = {
     "9.3",
     "5.3"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110020_309_22_25.webp"
   },
   {
    "n": 26,
@@ -468,7 +470,8 @@ window.APP_EXAM_PAPERS['rad-110-1-rad2'] = {
     "mirror image",
     "shadowing"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110020_309_22_35.webp"
   },
   {
    "n": 36,

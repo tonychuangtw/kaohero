@@ -104,7 +104,8 @@ window.APP_EXAM_PAPERS['rad-102-2-rad5'] = {
     "早期組織與晚期組織",
     "間質組織"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/102100_308_55_7.webp"
   },
   {
    "n": 8,
@@ -547,7 +548,8 @@ window.APP_EXAM_PAPERS['rad-102-2-rad5'] = {
     "TAR=Df.s.×Dd",
     "TAR=1/(Df.s.×Dd)"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/102100_308_55_41.webp"
   },
   {
    "n": 42,
@@ -573,7 +575,8 @@ window.APP_EXAM_PAPERS['rad-102-2-rad5'] = {
     "就上圖看來，三種治療方式皆能達成相同之腫瘤控制",
     "就上圖看來，可以辨別治療方式的優劣"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102100_308_55_43.webp"
   },
   {
    "n": 44,
@@ -625,7 +628,8 @@ window.APP_EXAM_PAPERS['rad-102-2-rad5'] = {
     "質子",
     "電子"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/102100_308_55_47.webp"
   },
   {
    "n": 48,
@@ -703,7 +707,8 @@ window.APP_EXAM_PAPERS['rad-102-2-rad5'] = {
     "a=3；b=2；c=2",
     "a=2；b=3；c=3"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/102100_308_55_53.webp"
   },
   {
    "n": 54,
@@ -1016,7 +1021,8 @@ window.APP_EXAM_PAPERS['rad-102-2-rad5'] = {
     "target，放出高能X光",
     "scattering foil，整平光子射束"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102100_308_55_77.webp"
   },
   {
    "n": 78,
@@ -1042,7 +1048,8 @@ window.APP_EXAM_PAPERS['rad-102-2-rad5'] = {
     "isodose curve",
     "PDD"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102100_308_55_79.webp"
   },
   {
    "n": 80,

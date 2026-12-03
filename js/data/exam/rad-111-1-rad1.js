@@ -429,7 +429,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad1'] = {
     "腎竇（renal sinus）",
     "腎盂（pelvis）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111020_309_11_32.webp"
   },
   {
    "n": 33,

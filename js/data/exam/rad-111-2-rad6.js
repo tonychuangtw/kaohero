@@ -313,7 +313,8 @@ window.APP_EXAM_PAPERS['rad-111-2-rad6'] = {
     "急性心肌梗塞",
     "急性肺缺梗塞"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/111100_309_66_23.webp"
   },
   {
    "n": 24,
@@ -586,7 +587,8 @@ window.APP_EXAM_PAPERS['rad-111-2-rad6'] = {
     "正常腎臟影像",
     "左側雙套集尿系統（duplicated right collecting system），下端實質部逆流（lower pole reflux）及上端實質部阻塞（upper pole obstruction）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111100_309_66_44.webp"
   },
   {
    "n": 45,
@@ -963,7 +965,8 @@ window.APP_EXAM_PAPERS['rad-111-2-rad6'] = {
     "non-attenuation correction",
     "maximum-intensity projection"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111100_309_66_73.webp"
   },
   {
    "n": 74,

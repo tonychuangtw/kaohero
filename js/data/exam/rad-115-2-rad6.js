@@ -662,7 +662,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad6'] = {
     "急性腎小管壞死（acute tubular necrosis）",
     "克隆氏病（Crohn's disease）99m"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/115090_309_0605_47.webp"
   },
   {
    "n": 48,
@@ -984,7 +985,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad6'] = {
     "21％",
     "28％"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/115090_309_0605_70.webp"
   },
   {
    "n": 71,
@@ -997,7 +999,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad6'] = {
     "縮短準直儀與病人的間距可提升靈敏度",
     "縮短準直儀與病人的間距可提升空間解析度"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/115090_309_0605_71.webp"
   },
   {
    "n": 72,

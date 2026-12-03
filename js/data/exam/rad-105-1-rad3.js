@@ -260,7 +260,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad3'] = {
     "電腦斷層值（CT number）準確度",
     "劑量評估（CT dose）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105020_309_33_19.webp"
   },
   {
    "n": 20,
@@ -702,7 +703,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad3'] = {
     "poly-etheline",
     "poly-erethine"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105020_309_33_53.webp"
   },
   {
    "n": 54,
@@ -741,7 +743,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad3'] = {
     "維持不變",
     "條件不足無法判斷"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105020_309_33_56.webp"
   },
   {
    "n": 57,
@@ -806,7 +809,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad3'] = {
     "③",
     "④"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105020_309_33_61.webp"
   },
   {
    "n": 62,
@@ -910,7 +914,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad3'] = {
     "68Ga",
     "82Rb"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105020_309_33_69.webp"
   },
   {
    "n": 70,
@@ -949,7 +954,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad3'] = {
     "偵測頭位移",
     "旋轉中心偏移"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105020_309_33_72.webp"
   },
   {
    "n": 73,

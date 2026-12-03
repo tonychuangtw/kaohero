@@ -676,7 +676,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad5'] = {
     "皮膚表淺治療",
     "膀胱近接治療"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110100_309_55_51.webp"
   },
   {
    "n": 52,
@@ -872,7 +873,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad5'] = {
     "stereotactic radiosurgery",
     "two-field tangential"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110100_309_55_66.webp"
   },
   {
    "n": 67,

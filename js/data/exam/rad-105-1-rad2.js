@@ -520,7 +520,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad2'] = {
     "increase number of excitations",
     "increase RF amplitude"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105020_309_22_39.webp"
   },
   {
    "n": 40,
@@ -988,7 +989,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad2'] = {
     "3",
     "4"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105020_309_22_75.webp"
   },
   {
    "n": 76,
@@ -1014,7 +1016,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad2'] = {
     "三種，5.6、4.4、1.2 MeV",
     "二種，4.4、1.2 MeV"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105020_309_22_77.webp"
   },
   {
    "n": 78,
@@ -1040,7 +1043,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad2'] = {
     "滲漏輻射、散射輻射、原始輻射",
     "原始輻射、散射輻射、滲漏輻射"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/105020_309_22_79.webp"
   },
   {
    "n": 80,
@@ -1053,7 +1057,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad2'] = {
     "前結構屏蔽牆、側結構屏蔽牆",
     "主結構屏蔽牆、側結構屏蔽牆"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105020_309_22_80.webp"
   }
  ]
 };

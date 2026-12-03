@@ -364,7 +364,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad4'] = {
     "descending aorta",
     "superior vena cava"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102020_308_44_27.webp"
   },
   {
    "n": 28,
@@ -390,7 +391,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad4'] = {
     "硬腦膜下積水（subdural effusion，SDE）",
     "挫傷性腦內出血（contusion intracerebral hemorrhage，ICH）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/102020_308_44_29.webp"
   },
   {
    "n": 30,
@@ -481,7 +483,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad4'] = {
     "30 ms， 50 mT/m，向下",
     "15 ms， 50 mT/m，向下"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/102020_308_44_36.webp"
   },
   {
    "n": 37,
@@ -494,7 +497,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad4'] = {
     "餘弦波",
     "在+ω0 及-ω0 各有一個突波"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/102020_308_44_37.webp"
   },
   {
    "n": 38,
@@ -572,7 +576,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad4'] = {
     "正中神經",
     "脂肪墊"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102020_308_44_43.webp"
   },
   {
    "n": 44,
@@ -741,7 +746,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad4'] = {
     "主動脈破裂（aortic rupture）",
     "音影假影（acoustic shadow artifact）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/102020_308_44_56.webp"
   },
   {
    "n": 57,
@@ -754,7 +760,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad4'] = {
     "mirror image artifact",
     "side lobe artifact"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102020_308_44_57.webp"
   },
   {
    "n": 58,
@@ -832,7 +839,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad4'] = {
     "腸道",
     "脂肪"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102020_308_44_63.webp"
   },
   {
    "n": 64,
@@ -845,7 +853,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad4'] = {
     "SMA",
     "hepatic vein"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102020_308_44_64.webp"
   },
   {
    "n": 65,
@@ -858,7 +867,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad4'] = {
     "偽動脈瘤",
     "尿液流動造成"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102020_308_44_65.webp"
   },
   {
    "n": 66,
@@ -871,7 +881,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad4'] = {
     "副甲狀腺腫大",
     "正常甲狀腺肥大"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102020_308_44_66.webp"
   },
   {
    "n": 67,
@@ -884,7 +895,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad4'] = {
     "肝腫瘤",
     "膽瘜肉"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/102020_308_44_67.webp"
   },
   {
    "n": 68,
@@ -910,7 +922,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad4'] = {
     "鈣化性結構後方的音波衰減或音影（acoustic shadows）",
     "臨界角假影（critical angle artifact）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102020_308_44_69.webp"
   },
   {
    "n": 70,
@@ -1040,7 +1053,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad4'] = {
     "腎盂擴張",
     "正常之腎動脈"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102020_308_44_79.webp"
   },
   {
    "n": 80,
@@ -1053,7 +1067,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad4'] = {
     "腎盂（pelvis）",
     "腎盞（calyx）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102020_308_44_80.webp"
   }
  ]
 };

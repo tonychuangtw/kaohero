@@ -353,7 +353,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
     "右冠狀動脈（RCA）",
     "肺動脈（PA）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111020_309_66_26.webp"
   },
   {
    "n": 27,
@@ -550,7 +551,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
     "平行多孔式準直儀（parallel multihole collimator）",
     "聚合式準直儀（converging collimator）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111020_309_66_41.webp"
   },
   {
    "n": 42,
@@ -563,7 +565,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
     "Planar scan 及 SPECT-CT 均無法清楚看到殘餘甲狀腺組織及受侵犯淋巴結",
     "Planar scan 即可清楚定位殘餘甲狀腺組織及受侵犯淋巴結，不需做 SPECT-CT"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111020_309_66_42.webp"
   },
   {
    "n": 43,
@@ -576,7 +579,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
     "利用每兩秒一張的腎臟動態造影之前幾張影像（the first few 2-sec flow frames）可用來預估腎臟皮質功能",
     "利用每兩秒一張的腎臟動態造影之前幾張影像（the first few 2-sec flow frames）可用來預估腎臟排泄功能"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111020_309_66_43.webp"
   },
   {
    "n": 44,
@@ -760,7 +764,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
     "外部射源自動覓跡（tracing）",
     "外部射源手動覓跡（tracing）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/111020_309_66_57.webp"
   },
   {
    "n": 58,
@@ -968,7 +973,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
     "hip prosthesis",
     "tumor recurrence"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/111020_309_66_73.webp"
   },
   {
    "n": 74,

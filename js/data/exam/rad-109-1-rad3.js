@@ -260,7 +260,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad3'] = {
     "透視X光機",
     "一般X光機"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109020_309_33_19.webp"
   },
   {
    "n": 20,
@@ -312,7 +313,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad3'] = {
     "A為感應器（sensor）、B為放大器（amplifier）、C為電容（capacitor）、D為比較器（comparator）",
     "A為放大器（amplifier）、B為感應器（sensor）、C為電容（capacitor）、D為比較器（comparator）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109020_309_33_23.webp"
   },
   {
    "n": 24,
@@ -494,7 +496,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad3'] = {
     "切面位置正確性（slice position accuracy）",
     "切面厚度正確性 （slice thickness accuracy）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109020_309_33_37.webp"
   },
   {
    "n": 38,
@@ -977,7 +980,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad3'] = {
     "放射線的散射效應",
     "晶體破裂"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109020_309_33_74.webp"
   },
   {
    "n": 75,

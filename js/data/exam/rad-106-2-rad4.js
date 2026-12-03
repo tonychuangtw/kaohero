@@ -390,7 +390,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad4'] = {
     "硬腦膜下積水（subdural effusion，SDE）",
     "挫傷性腦內出血（contusion intracerebral hemorrhage）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106100_309_44_29.webp"
   },
   {
    "n": 30,
@@ -455,7 +456,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad4'] = {
     "bone window",
     "pleural window"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106100_309_44_34.webp"
   },
   {
    "n": 35,
@@ -468,7 +470,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad4'] = {
     "胰臟炎",
     "胃癌"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106100_309_44_35.webp"
   },
   {
    "n": 36,
@@ -598,7 +601,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad4'] = {
     "C-spine sagittal view FSE-T2 weighted",
     "L-spine sagittal view FSE-T1 weighted"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106100_309_44_45.webp"
   },
   {
    "n": 46,
@@ -611,7 +615,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad4'] = {
     "後腦動脈",
     "內頸動脈"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106100_309_44_46.webp"
   },
   {
    "n": 47,
@@ -663,7 +668,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad4'] = {
     "aliasing假影",
     "膽結石"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106100_309_44_50.webp"
   },
   {
    "n": 51,
@@ -767,7 +773,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad4'] = {
     "comet tail artifact",
     "section-thickness artifact"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106100_309_44_58.webp"
   },
   {
    "n": 59,
@@ -793,7 +800,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad4'] = {
     "動靜脈瘻管",
     "靜脈阻塞"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106100_309_44_60.webp"
   },
   {
    "n": 61,
@@ -806,7 +814,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad4'] = {
     "正常之腎葉間靜脈（interlobar vein）",
     "正常之腎節動脈（segmental artery）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106100_309_44_61.webp"
   },
   {
    "n": 62,
@@ -845,7 +854,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad4'] = {
     "cul-de-sac",
     "膀胱"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106100_309_44_64.webp"
   },
   {
    "n": 65,
@@ -858,7 +868,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad4'] = {
     "周邊低回音徵象（peripheral halo sign）",
     "雙層壁徵象（double wall sign）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106100_309_44_65.webp"
   },
   {
    "n": 66,
@@ -897,7 +908,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad4'] = {
     "局部結節性增生",
     "脂肪肝"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106100_309_44_68.webp"
   },
   {
    "n": 69,
@@ -910,7 +922,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad4'] = {
     "右葉",
     "左葉外側節"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106100_309_44_69.webp"
   },
   {
    "n": 70,
@@ -1014,7 +1027,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad4'] = {
     "右肝動脈（right hepatic artery）",
     "胃十二指腸動脈（gastroduedenal artery）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/106100_309_44_77.webp"
   },
   {
    "n": 78,
@@ -1027,7 +1041,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad4'] = {
     "經頸靜脈肝門脈系統靜脈引流術（TIPS）",
     "血管支架置放（vascular stenting）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106100_309_44_78.webp"
   },
   {
    "n": 79,

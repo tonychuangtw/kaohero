@@ -248,7 +248,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad3'] = {
     "maximum intensity projection（MIP）",
     "minimum intensity projection（MinIP）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/115090_309_0602_18.webp"
   },
   {
    "n": 19,
@@ -443,7 +444,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad3'] = {
     "亮度均勻度",
     "低對比度評估"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115090_309_0602_33.webp"
   },
   {
    "n": 34,
@@ -469,7 +471,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad3'] = {
     "甲：偵檢器、乙：高壓產生器、丙：X 光球管",
     "甲：偵檢器、乙：X 光球管、丙：高壓產生器"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/115090_309_0602_35.webp"
   },
   {
    "n": 36,
@@ -796,7 +799,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad3'] = {
     "CyberKnife",
     "Gamma Knife"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/115090_309_0602_60.webp"
   },
   {
    "n": 61,
@@ -926,7 +930,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad3'] = {
     "IMRT 肝癌治療",
     "加馬刀腦癌治療"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115090_309_0602_70.webp"
   },
   {
    "n": 71,
@@ -982,7 +987,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad3'] = {
     "水",
     "骨頭99m"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/115090_309_0602_74.webp"
   },
   {
    "n": 75,

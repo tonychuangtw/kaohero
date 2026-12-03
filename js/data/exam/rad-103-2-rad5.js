@@ -650,7 +650,8 @@ window.APP_EXAM_PAPERS['rad-103-2-rad5'] = {
     "depth of 50% dose, R50",
     "practical range, Rp"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103090_308_55_49.webp"
   },
   {
    "n": 50,
@@ -950,7 +951,8 @@ window.APP_EXAM_PAPERS['rad-103-2-rad5'] = {
     "3",
     "4"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/103090_308_55_72.webp"
   },
   {
    "n": 73,
@@ -1015,7 +1017,8 @@ window.APP_EXAM_PAPERS['rad-103-2-rad5'] = {
     "B點之穿透率較低，為interleaf transmission, tongue and groove effect可發生於此處",
     "B點之穿透率較低，為midleaf transmission, tongue and groove effect可發生於此處"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103090_308_55_77.webp"
   },
   {
    "n": 78,

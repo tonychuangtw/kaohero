@@ -169,7 +169,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad3'] = {
     "去除聚焦杯（focusing cup），使得防護管套（protective housing）內有更多體積容納冷卻用絕緣油",
     "由於採用雙軸承（bearing）設計，可以將陽極加大，藉以增加熱容（heat capacity）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/103020_308_33_12.webp"
   },
   {
    "n": 13,
@@ -247,7 +248,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad3'] = {
     "A為脂肪組織；B為腺體組織；C為鈣化物",
     "A為鈣化物；B為脂肪組織；C為腺體組織"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103020_308_33_18.webp"
   },
   {
    "n": 19,
@@ -795,7 +797,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad3'] = {
     "the digitally reconstructed radiograph",
     "the C-arm method"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103020_308_33_60.webp"
   },
   {
    "n": 61,
@@ -915,7 +918,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad3'] = {
     "(a)(b)(c)(d)",
     "(a)(c)(b)(d)"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103020_308_33_69.webp"
   },
   {
    "n": 70,
@@ -1019,7 +1023,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad3'] = {
     "spatial resolution",
     "center of rotation"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103020_308_33_77.webp"
   },
   {
    "n": 78,
@@ -1032,7 +1037,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad3'] = {
     "short axis view",
     "transverse axis view"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103020_308_33_78.webp"
   },
   {
    "n": 79,

@@ -91,7 +91,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad5'] = {
     "人類HeLa細胞，因為 M 期輻射抗性低",
     "中國倉鼠細胞，因為 G1 期短"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/112100_309_55_6.webp"
   },
   {
    "n": 7,
@@ -393,7 +394,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad5'] = {
     "PA total body irradiation",
     "stereotactic radiotherapy"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112100_309_55_29.webp"
   },
   {
    "n": 30,
@@ -445,7 +447,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad5'] = {
     "③",
     "④"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112100_309_55_33.webp"
   },
   {
    "n": 34,
@@ -575,7 +578,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad5'] = {
     "子宮頸口向上 2 公分，病人中線左右各 2 公分",
     "子宮頸口向下 2 公分，病人中線左右各 5 公分"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/112100_309_55_43.webp"
   },
   {
    "n": 44,
@@ -692,7 +696,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad5'] = {
     "tandem and cylinder",
     "tandem and custom vaginal mold"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112100_309_55_52.webp"
   },
   {
    "n": 53,
@@ -874,7 +879,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad5'] = {
     "①③④",
     "①②④"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112100_309_55_66.webp"
   },
   {
    "n": 67,

@@ -511,7 +511,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad4'] = {
     "左輸尿管（left ureter）",
     "左腎上腺（left adrenal gland）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/113090_309_44_38.webp"
   },
   {
    "n": 39,
@@ -550,7 +551,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad4'] = {
     "靜脈相（venous phase）",
     "延遲相（delayed phase）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/113090_309_44_41.webp"
   },
   {
    "n": 42,
@@ -602,7 +604,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad4'] = {
     "lipoma",
     "abscess"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/113090_309_44_45.webp"
   },
   {
    "n": 46,
@@ -810,7 +813,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad4'] = {
     "局部脂肪浸潤",
     "膽道結石"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/113090_309_44_61.webp"
   },
   {
    "n": 62,
@@ -823,7 +827,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad4'] = {
     "胰島素瘤（insulinoma）",
     "胰臟癌（pancreatic cancer）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/113090_309_44_62.webp"
   },
   {
    "n": 63,
@@ -1005,7 +1010,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad4'] = {
     "在較高空間頻率處，A與B具有相同的空間解析度與對比解析度",
     "在較低空間頻率處，A與B具有相同的空間解析度與對比解析度"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/113090_309_44_76.webp"
   },
   {
    "n": 77,
@@ -1018,7 +1024,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad4'] = {
     "8",
     "32"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/113090_309_44_77.webp"
   },
   {
    "n": 78,

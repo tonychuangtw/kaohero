@@ -325,7 +325,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad3'] = {
     "使用濾器（filter）",
     "使用加壓板（compression paddle）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107100_309_33_24.webp"
   },
   {
    "n": 25,
@@ -676,7 +677,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad3'] = {
     "generic head supports",
     "Timos head and neck supports"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107100_309_33_51.webp"
   },
   {
    "n": 52,

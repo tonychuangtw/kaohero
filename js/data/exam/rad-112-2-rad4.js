@@ -404,7 +404,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad4'] = {
     "碘",
     "脂肪"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112100_309_44_30.webp"
   },
   {
    "n": 31,
@@ -417,7 +418,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad4'] = {
     "延遲相（delayed phase）",
     "對比劑注射前（pre-contrast phase）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112100_309_44_31.webp"
   },
   {
    "n": 32,
@@ -521,7 +523,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad4'] = {
     "部分體積效應",
     "偵檢器故障"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/112100_309_44_39.webp"
   },
   {
    "n": 40,
@@ -612,7 +615,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad4'] = {
     "T1WI with fat suppression",
     "contrast-enhanced T1WI with fat suppression"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112100_309_44_46.webp"
   },
   {
    "n": 47,
@@ -625,7 +629,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad4'] = {
     "進入檢查室，把頭部線圈換成其他線圈即可改善",
     "進入檢查室，尋找是否有假牙或金屬異物在病患頭部範圍"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/112100_309_44_47.webp"
   },
   {
    "n": 48,
@@ -820,7 +825,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad4'] = {
     "多囊腎（polycystic kidney）",
     "多囊性發育不良腎（multicystic dysplastic kidney）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112100_309_44_62.webp"
   },
   {
    "n": 63,
@@ -833,7 +839,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad4'] = {
     "脾組織的異位再生（splenosis）",
     "副脾（accessory spleen）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112100_309_44_63.webp"
   },
   {
    "n": 64,
@@ -846,7 +853,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad4'] = {
     "主動脈瓣（AV）",
     "左心房（LA）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112100_309_44_64.webp"
   },
   {
    "n": 65,
@@ -885,7 +893,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad4'] = {
     "hepatic artery",
     "splenic artery"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/112100_309_44_67.webp"
   },
   {
    "n": 68,
@@ -1002,7 +1011,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad4'] = {
     "focal spot size",
     "collimator test"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112100_309_44_76.webp"
   },
   {
    "n": 77,
@@ -1015,7 +1025,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad4'] = {
     "a3",
     "a4"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112100_309_44_77.webp"
   },
   {
    "n": 78,

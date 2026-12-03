@@ -702,7 +702,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad6'] = {
     "TSH",
     "Thyroglobulin"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105100_309_66_53.webp"
   },
   {
    "n": 54,

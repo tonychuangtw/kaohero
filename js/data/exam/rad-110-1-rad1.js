@@ -52,7 +52,8 @@ window.APP_EXAM_PAPERS['rad-110-1-rad1'] = {
     "透明層（stratum lucidum）",
     "棘層（stratum spinosum）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/110020_309_11_3.webp"
   },
   {
    "n": 4,
@@ -117,7 +118,8 @@ window.APP_EXAM_PAPERS['rad-110-1-rad1'] = {
     "距骨（talus）",
     "蹠骨（metatarsal）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110020_309_11_8.webp"
   },
   {
    "n": 9,

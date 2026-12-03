@@ -247,7 +247,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad2'] = {
     "均勻度（uniformity）",
     "對比度（contrast）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103020_308_22_18.webp"
   },
   {
    "n": 19,
@@ -286,7 +287,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad2'] = {
     "A: median target dose, B: modal target dose, C: average target dose",
     "A: average target dose, B: median target dose, C: modal target dose"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/103020_308_22_21.webp"
   },
   {
    "n": 22,
@@ -338,7 +340,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad2'] = {
     "Etr＝0.7 MeV，Eab＝0.5 MeV",
     "Etr＝0.3 MeV，Eab＝0.2 MeV"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103020_308_22_25.webp"
   },
   {
    "n": 26,
@@ -443,7 +446,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad2'] = {
     "b與c",
     "b與d"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103020_308_22_33.webp"
   },
   {
    "n": 34,
@@ -521,7 +525,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad2'] = {
     "取影切面是axial",
     "假影是由flow related enhancement所造成的"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/103020_308_22_39.webp"
   },
   {
    "n": 40,
@@ -547,7 +552,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad2'] = {
     "圖3",
     "圖4"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103020_308_22_41.webp"
   },
   {
    "n": 42,
@@ -716,7 +722,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad2'] = {
     "比例區（proportional region）",
     "蓋革區（Geiger-Muller region）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/103020_308_22_54.webp"
   },
   {
    "n": 55,
@@ -1041,7 +1048,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad2'] = {
     "3",
     "4"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103020_308_22_79.webp"
   },
   {
    "n": 80,

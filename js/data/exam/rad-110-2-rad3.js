@@ -282,7 +282,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad3'] = {
     "高空間頻率下，F 有較高的空間解析度",
     "低空間頻率下，F 有較高的空間解析度"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/110100_309_33_20.webp"
   },
   {
    "n": 21,
@@ -739,7 +740,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad3'] = {
     "腎臟",
     "髖關節"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110100_309_33_55.webp"
   },
   {
    "n": 56,
@@ -858,7 +860,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad3'] = {
     "蓋格米勒區",
     "複合區"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110100_309_33_64.webp"
   },
   {
    "n": 65,
@@ -884,7 +887,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad3'] = {
     "將 PMT 接收的訊號增強並進行傳輸",
     "將 PMT 與後端元件進行阻抗匹配"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110100_309_33_66.webp"
   },
   {
    "n": 67,
@@ -962,7 +966,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad3'] = {
     "contrast agents",
     "detector breakdown"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110100_309_33_72.webp"
   },
   {
    "n": 73,
@@ -1027,7 +1032,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad3'] = {
     "因為低頻區可使邊緣 sharp，因此甲的邊緣比乙的邊緣尖銳（sharp）",
     "因為低頻區可使邊緣 sharp，因此甲的邊緣比乙的邊緣模糊（blur）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110100_309_33_77.webp"
   },
   {
    "n": 78,
@@ -1053,7 +1059,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad3'] = {
     "CR 系統會有較高之輻射曝露",
     "CR 系統之影像空間解析度較軟片佳"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110100_309_33_79.webp"
   },
   {
    "n": 80,
@@ -1066,7 +1073,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad3'] = {
     "1:100",
     "1:2000"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110100_309_33_80.webp"
   }
  ]
 };

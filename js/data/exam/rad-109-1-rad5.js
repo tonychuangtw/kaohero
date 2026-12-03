@@ -65,7 +65,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad5'] = {
     "10",
     "5"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109020_309_55_4.webp"
   },
   {
    "n": 5,
@@ -221,7 +222,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad5'] = {
     "369",
     "387"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109020_309_55_16.webp"
   },
   {
    "n": 17,
@@ -260,7 +262,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad5'] = {
     "①②④",
     "②③④"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109020_309_55_19.webp"
   },
   {
    "n": 20,
@@ -364,7 +367,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad5'] = {
     "3D conformal radiation therapy",
     "Tomotherapy"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109020_309_55_27.webp"
   },
   {
    "n": 28,
@@ -936,7 +940,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad5'] = {
     "interleaf and intraleaf transmission",
     "transmission penumbra"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109020_309_55_71.webp"
   },
   {
    "n": 72,

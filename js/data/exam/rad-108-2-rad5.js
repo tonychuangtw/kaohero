@@ -195,7 +195,8 @@ window.APP_EXAM_PAPERS['rad-108-2-rad5'] = {
     "3",
     "4"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108100_309_55_14.webp"
   },
   {
    "n": 15,
@@ -729,7 +730,8 @@ window.APP_EXAM_PAPERS['rad-108-2-rad5'] = {
     "A＜B",
     "A點與B點劑量差異無法評估"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108100_309_55_55.webp"
   },
   {
    "n": 56,
@@ -898,7 +900,8 @@ window.APP_EXAM_PAPERS['rad-108-2-rad5'] = {
     "可用以評估tongue and groove效應",
     "可用來評估葉片間的漏射百分比"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108100_309_55_68.webp"
   },
   {
    "n": 69,
@@ -950,7 +953,8 @@ window.APP_EXAM_PAPERS['rad-108-2-rad5'] = {
     "治療床垂直升降之線性",
     "旋轉臂角度指示器"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108100_309_55_72.webp"
   },
   {
    "n": 73,

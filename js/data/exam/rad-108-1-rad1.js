@@ -325,7 +325,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
     "淋巴結（lymph node）",
     "胸腺（thymus gland）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108030_309_11_24.webp"
   },
   {
    "n": 25,
@@ -403,7 +404,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
     "（丙）區域的⾎液經由⾎管竇（liver sinusoid）流向（甲）",
     "（丙）區域的膽汁經由膽⼩管（bile canaliculi）流向（甲）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108030_309_11_30.webp"
   },
   {
    "n": 31,

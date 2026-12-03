@@ -351,7 +351,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad3'] = {
     "三維功率都卜勒",
     "三維彩色都卜勒"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/111020_309_33_26.webp"
   },
   {
    "n": 27,
@@ -879,7 +880,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad3'] = {
     "185mCi",
     "185MBq"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111020_309_33_66.webp"
   },
   {
    "n": 67,
@@ -972,7 +974,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad3'] = {
     "detector breakdown",
     "contrast agents effect"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111020_309_33_73.webp"
   },
   {
    "n": 74,
@@ -1063,7 +1066,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad3'] = {
     "對於高頻雜訊的去除，使用 Butterworth 較 Hann 效果佳",
     "Parzen filter 去除的訊號最少"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111020_309_33_80.webp"
   }
  ]
 };

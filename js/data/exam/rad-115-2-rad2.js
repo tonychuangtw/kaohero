@@ -390,7 +390,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad2'] = {
     "β decay",
     "n decay"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/115090_309_0601_29.webp"
   },
   {
    "n": 30,

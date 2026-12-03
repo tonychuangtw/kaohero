@@ -78,7 +78,8 @@ window.APP_EXAM_PAPERS['rad-113-1-rad3'] = {
     "隨著老化，會導致coast time增加",
     "可透過偏轉線圈（deflection coil）快速將電子撞擊在不同陽極靶位置"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/113020_309_33_5.webp"
   },
   {
    "n": 6,
@@ -91,7 +92,8 @@ window.APP_EXAM_PAPERS['rad-113-1-rad3'] = {
     "高空間解析度檢測",
     "低空間解析度檢測"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/113020_309_33_6.webp"
   },
   {
    "n": 7,
@@ -104,7 +106,8 @@ window.APP_EXAM_PAPERS['rad-113-1-rad3'] = {
     "1700，-600",
     "200，20"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/113020_309_33_7.webp"
   },
   {
    "n": 8,
@@ -663,7 +666,8 @@ window.APP_EXAM_PAPERS['rad-113-1-rad3'] = {
     "LINAC",
     "tomotherapy"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/113020_309_33_50.webp"
   },
   {
    "n": 51,
@@ -858,7 +862,8 @@ window.APP_EXAM_PAPERS['rad-113-1-rad3'] = {
     "klystron",
     "bending magnet"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/113020_309_33_65.webp"
   },
   {
    "n": 66,
@@ -975,7 +980,8 @@ window.APP_EXAM_PAPERS['rad-113-1-rad3'] = {
     "3的位置是短棒",
     "3的位置是長棒"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/113020_309_33_74.webp"
   },
   {
    "n": 75,

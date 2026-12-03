@@ -247,7 +247,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad6'] = {
     "多發腦梗塞失智症（Multi-infarct dementia）",
     "巴⾦森⽒病失智症（Parkinson’s dementia）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108030_309_66_18.webp"
   },
   {
    "n": 19,
@@ -442,7 +443,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad6'] = {
     "天氣較冷棕⾊脂肪代謝上升",
     "糖尿病患者在正⼦造影前兩⼩時內施打了胰島素"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108030_309_66_33.webp"
   },
   {
    "n": 34,

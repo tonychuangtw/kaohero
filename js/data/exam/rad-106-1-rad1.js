@@ -351,7 +351,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad1'] = {
     "心小靜脈",
     "冠狀竇"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/106020_309_11_26.webp"
   },
   {
    "n": 27,
@@ -468,7 +469,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad1'] = {
     "肺泡",
     "肺泡囊"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106020_309_11_35.webp"
   },
   {
    "n": 36,
@@ -624,7 +626,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad1'] = {
     "心室去極化（ventricular depolarization）",
     "心室再極化（ventricular repolarization）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106020_309_11_47.webp"
   },
   {
    "n": 48,

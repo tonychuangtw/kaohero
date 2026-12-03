@@ -130,7 +130,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad4'] = {
     "變壓器",
     "整流器"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110100_309_44_9.webp"
   },
   {
    "n": 10,
@@ -429,7 +430,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad4'] = {
     "brain tumor",
     "arteriovenous malformation（AVM）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/110100_309_44_32.webp"
   },
   {
    "n": 33,
@@ -442,7 +444,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad4'] = {
     "enhanced abdomen CT",
     "enhanced pelvis CT"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110100_309_44_33.webp"
   },
   {
    "n": 34,
@@ -481,7 +484,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad4'] = {
     "氣縱膈（pneumomediastinum）",
     "心外脂肪過多症（epicardial lipomatosis）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110100_309_44_36.webp"
   },
   {
    "n": 37,
@@ -494,7 +498,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad4'] = {
     "腸套疊（intussusception）",
     "闌尾炎（appendicitis peritonitis）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110100_309_44_37.webp"
   },
   {
    "n": 38,
@@ -689,7 +694,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad4'] = {
     "此不均勻的影像是一種射頻脈衝（RF）造成的假影",
     "此不均勻的影像是一種化學位移（chemical shift）造成的假影"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110100_309_44_52.webp"
   },
   {
    "n": 53,
@@ -858,7 +864,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad4'] = {
     "門靜脈",
     "總膽管"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110100_309_44_65.webp"
   },
   {
    "n": 66,
@@ -936,7 +943,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad4'] = {
     "renal hamartoma",
     "metastasis to kidney"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110100_309_44_71.webp"
   },
   {
    "n": 72,
@@ -949,7 +957,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad4'] = {
     "stomach",
     "duodenum"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110100_309_44_72.webp"
   },
   {
    "n": 73,
@@ -962,7 +971,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad4'] = {
     "攝護腺",
     "直腸"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110100_309_44_73.webp"
   },
   {
    "n": 74,
@@ -1014,7 +1024,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad4'] = {
     "C.",
     "D."
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110100_309_44_77.webp"
   },
   {
    "n": 78,

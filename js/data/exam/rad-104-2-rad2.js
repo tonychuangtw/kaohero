@@ -52,7 +52,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad2'] = {
     "發生KLL奧杰電子（Auger electrons）的比例",
     "發生K層電子捕獲（electron capture）的比例"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104090_309_22_3.webp"
   },
   {
    "n": 4,
@@ -234,7 +235,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad2'] = {
     "僅①③",
     "僅②③"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104090_309_22_17.webp"
   },
   {
    "n": 18,
@@ -521,7 +523,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad2'] = {
     "θ3",
     "θD"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104090_309_22_39.webp"
   },
   {
    "n": 40,
@@ -534,7 +537,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad2'] = {
     "θ3",
     "θD"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104090_309_22_40.webp"
   },
   {
    "n": 41,

@@ -624,7 +624,8 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
     "膽道結石（cholelithiasis）",
     "新生兒膽道閉鎖症（biliary atresia）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/102100_308_66_47.webp"
   },
   {
    "n": 48,

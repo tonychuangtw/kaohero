@@ -234,7 +234,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad3'] = {
     "C側",
     "D側"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106020_309_33_17.webp"
   },
   {
    "n": 18,
@@ -793,7 +794,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad3'] = {
     "Pd-103 seed（model 200）",
     "I-125 seed（model 6702）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106020_309_33_60.webp"
   },
   {
    "n": 61,
@@ -897,7 +899,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad3'] = {
     "62Cu",
     "82Rb"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/106020_309_33_68.webp"
   },
   {
    "n": 69,
@@ -1053,7 +1056,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad3'] = {
     "pocket dosimeter",
     "NaI（Tl）scintillation detector"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106020_309_33_80.webp"
   }
  ]
 };

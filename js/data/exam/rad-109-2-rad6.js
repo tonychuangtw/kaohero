@@ -273,7 +273,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
     "丙－基底核（basal ganglia）",
     "丁－枕葉（occipital lobe）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109100_309_66_20.webp"
   },
   {
    "n": 21,
@@ -403,7 +404,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
     "骨骼轉移",
     "退化性脊椎病變"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109100_309_66_30.webp"
   },
   {
    "n": 31,
@@ -520,7 +522,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
     "橋本氏甲狀腺炎（Hashimoto thyroiditis）",
     "甲狀腺機能低下（hypothyroidism）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109100_309_66_39.webp"
   },
   {
    "n": 40,
@@ -845,7 +848,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
     "真空小瓶可吸出生理食鹽水以移除99mTcO -",
     "氧化鋁管柱內含有陰離子鉬酸鹽"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109100_309_66_64.webp"
   },
   {
    "n": 65,
@@ -1040,7 +1044,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
     "影像結果看來可能使用99mTc-pertechnetate為示蹤劑",
     "該檢查可見對稱性唾液腺之吸收"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109100_309_66_79.webp"
   },
   {
    "n": 80,

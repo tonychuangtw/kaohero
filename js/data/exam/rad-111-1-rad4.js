@@ -247,7 +247,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad4'] = {
     "AP projection",
     "PA projection"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111020_309_44_18.webp"
   },
   {
    "n": 19,
@@ -351,7 +352,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad4'] = {
     "superior mesenteric artery",
     "gastroduodenal artery"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/111020_309_44_26.webp"
   },
   {
    "n": 27,
@@ -416,7 +418,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad4'] = {
     "病人可能以subarachnoid hemorrhage（SAH）表現",
     "箭頭所指處為前交通枝動脈瘤（Acom aneurysm）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/111020_309_44_31.webp"
   },
   {
    "n": 32,
@@ -468,7 +471,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad4'] = {
     "surface rendering（SR）",
     "partial volume averaging（PVA）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111020_309_44_35.webp"
   },
   {
    "n": 36,
@@ -507,7 +511,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad4'] = {
     "主動脈",
     "下腔靜脈"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111020_309_44_38.webp"
   },
   {
    "n": 39,
@@ -533,7 +538,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad4'] = {
     "hepatocellular carcinoma",
     "liver hemangioma"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/111020_309_44_40.webp"
   },
   {
    "n": 41,
@@ -637,7 +643,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad4'] = {
     "出血",
     "truncation artifact"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111020_309_44_48.webp"
   },
   {
    "n": 49,
@@ -650,7 +657,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad4'] = {
     "occluded vessel",
     "microbleed"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111020_309_44_49.webp"
   },
   {
    "n": 50,
@@ -819,7 +827,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad4'] = {
     "肝硬化",
     "瓷罐膽囊（porcelain gallbladder）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111020_309_44_62.webp"
   },
   {
    "n": 63,
@@ -832,7 +841,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad4'] = {
     "膀胱癌（bladder cancer）",
     "膀胱瘜肉（polyp）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111020_309_44_63.webp"
   },
   {
    "n": 64,
@@ -871,7 +881,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad4'] = {
     "renal cyst",
     "renal stone"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/111020_309_44_66.webp"
   },
   {
    "n": 67,
@@ -936,7 +947,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad4'] = {
     "血腫（hematoma）",
     "膀胱結石（bladder stone）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111020_309_44_71.webp"
   },
   {
    "n": 72,
@@ -949,7 +961,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad4'] = {
     "臨界角假影（critical angle artifacts）",
     "音波迴盪假影（reverberation artifacts）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111020_309_44_72.webp"
   },
   {
    "n": 73,
@@ -988,7 +1001,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad4'] = {
     "切面準確度",
     "線性度"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111020_309_44_75.webp"
   },
   {
    "n": 76,
@@ -1053,7 +1067,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad4'] = {
     "由0%至100%的每個相鄰灰階可分別辨認",
     "高對比線對清楚可分辨"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111020_309_44_80.webp"
   }
  ]
 };

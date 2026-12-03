@@ -130,7 +130,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad3'] = {
     "A為Se；B為screen film；C為CsI(Tl)",
     "A為Se；B為CsI(Tl)；C為screen film"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104090_309_33_9.webp"
   },
   {
    "n": 10,
@@ -260,7 +261,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad3'] = {
     "電腦斷層值（CT number）準確度",
     "劑量評估（CT dose）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104090_309_33_19.webp"
   },
   {
    "n": 20,
@@ -572,7 +574,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad3'] = {
     "同病人的A-P（anterior- posterior）方向",
     "不固定，會隨所用的脈衝序列而改變"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104090_309_33_43.webp"
   },
   {
    "n": 44,
@@ -728,7 +731,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad3'] = {
     "interstitial applicator",
     "intraluminal applicator"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104090_309_33_55.webp"
   },
   {
    "n": 56,
@@ -886,7 +890,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad3'] = {
     "GSO",
     "BaF2"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104090_309_33_67.webp"
   },
   {
    "n": 68,
@@ -990,7 +995,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad3'] = {
     "760 , 1000",
     "-880 , 880"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104090_309_33_75.webp"
   },
   {
    "n": 76,
@@ -1042,7 +1048,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad3'] = {
     "survey meter",
     "dose calibrator"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104090_309_33_79.webp"
   },
   {
    "n": 80,
@@ -1055,7 +1062,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad3'] = {
     "高通濾波器（high-pass filter）",
     "拉普拉斯濾波器（Laplacian filter）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104090_309_33_80.webp"
   }
  ]
 };

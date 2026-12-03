@@ -468,7 +468,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad4'] = {
     "maximum intensity projection",
     "curve planar reconstruction"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107020_309_44_35.webp"
   },
   {
    "n": 36,
@@ -494,7 +495,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad4'] = {
     "duodenal bulb",
     "esophagus"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107020_309_44_37.webp"
   },
   {
    "n": 38,
@@ -585,7 +587,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad4'] = {
     "A為TR，B為TI",
     "A為TE1，B為TE2"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107020_309_44_44.webp"
   },
   {
    "n": 45,
@@ -624,7 +627,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad4'] = {
     "motion artifact，in phase",
     "truncation artifact，out phase"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107020_309_44_47.webp"
   },
   {
    "n": 48,
@@ -650,7 +654,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad4'] = {
     "magnetic susceptability",
     "motion"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107020_309_44_49.webp"
   },
   {
    "n": 50,
@@ -832,7 +837,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad4'] = {
     "Segment 3",
     "Segment 4"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/107020_309_44_63.webp"
   },
   {
    "n": 64,
@@ -845,7 +851,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad4'] = {
     "aliasing effect",
     "twinkling effect"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107020_309_44_64.webp"
   },
   {
    "n": 65,
@@ -858,7 +865,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad4'] = {
     "胰臟",
     "膽囊"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/107020_309_44_65.webp"
   },
   {
    "n": 66,
@@ -910,7 +918,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad4'] = {
     "mirror image artifact",
     "reverberation"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107020_309_44_69.webp"
   },
   {
    "n": 70,
@@ -949,7 +958,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad4'] = {
     "右側睪丸扭轉",
     "兩側睪丸扭轉"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107020_309_44_72.webp"
   },
   {
    "n": 73,
@@ -1040,7 +1050,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad4'] = {
     "升主動脈 （ascending aorta）",
     "上腔靜脈（superior vena cava）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107020_309_44_79.webp"
   },
   {
    "n": 80,
@@ -1053,7 +1064,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad4'] = {
     "主動脈硬化性潰瘍（penetrating artherosclerotic ulcer）",
     "上腔靜脈症候群（superior vena cava syndrome）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107020_309_44_80.webp"
   }
  ]
 };

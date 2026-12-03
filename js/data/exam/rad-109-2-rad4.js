@@ -247,7 +247,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad4'] = {
     "胃幽門潰瘍",
     "腸炎"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109100_309_44_18.webp"
   },
   {
    "n": 19,
@@ -325,7 +326,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad4'] = {
     "血塊",
     "明膠海綿"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109100_309_44_24.webp"
   },
   {
    "n": 25,
@@ -468,7 +470,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad4'] = {
     "偵檢器故障引起的假影",
     "環狀假影"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109100_309_44_35.webp"
   },
   {
    "n": 36,
@@ -689,7 +692,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad4'] = {
     "susceptibility weighted imaging",
     "gradient echo sequence"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109100_309_44_52.webp"
   },
   {
    "n": 53,
@@ -754,7 +758,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad4'] = {
     "流速相關（flow-related）",
     "影像處理（image processing）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109100_309_44_57.webp"
   },
   {
    "n": 58,
@@ -819,7 +824,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad4'] = {
     "肝臟",
     "胰臟"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109100_309_44_62.webp"
   },
   {
    "n": 63,
@@ -858,7 +864,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad4'] = {
     "椎動脈",
     "外頸靜脈"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109100_309_44_65.webp"
   },
   {
    "n": 66,
@@ -871,7 +878,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad4'] = {
     "renal stone",
     "fetal lobulation"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109100_309_44_66.webp"
   },
   {
    "n": 67,
@@ -884,7 +892,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad4'] = {
     "血塊",
     "導管"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109100_309_44_67.webp"
   },
   {
    "n": 68,
@@ -897,7 +906,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad4'] = {
     "偽動脈瘤",
     "尿液流動造成"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109100_309_44_68.webp"
   },
   {
    "n": 69,
@@ -936,7 +946,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad4'] = {
     "肝內膽道擴張",
     "肝內動脈擴張"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109100_309_44_71.webp"
   },
   {
    "n": 72,
@@ -975,7 +986,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad4'] = {
     "uniformity",
     "slice pitch"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109100_309_44_74.webp"
   },
   {
    "n": 75,

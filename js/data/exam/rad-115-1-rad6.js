@@ -286,7 +286,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad6'] = {
     "壓力測試後，肺部攝取量增加和短暫左心室擴大，較大區域或多血管分布區域的可逆性灌流缺損對於冠心症診斷的專一性更高",
     "在心臟以外區域若有 Tl-TlCl 蓄積，如圖箭頭所示，有可能是乳房腫瘤"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/115020_309_0605_21.webp"
   },
   {
    "n": 22,
@@ -445,7 +446,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad6'] = {
     "腎性骨營養不良症（renal osteodystrophy）",
     "纖維異常增生（fibrous dysplasia）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115020_309_0605_33.webp"
   },
   {
    "n": 34,
@@ -471,7 +473,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad6'] = {
     "纖維異常增生（fibrous dysplasia）",
     "肥厚性骨關節病變（hypertrophic osteoarthropathy）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/115020_309_0605_35.webp"
   },
   {
    "n": 36,
@@ -653,7 +656,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad6'] = {
     "左腎功能低下及可能患有阻塞性尿路疾病（obstructive uropathy），右腎功能正常及可能患有阻塞性尿路疾病",
     "左腎功能低下及可能患有阻塞性尿路疾病（obstructive uropathy），右腎功能低下及沒有阻塞性尿路疾病"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115020_309_0605_49.webp"
   },
   {
    "n": 50,
@@ -939,7 +943,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad6'] = {
     "空間解析度優於收歛式準直儀",
     "具放大影像的能力"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115020_309_0605_71.webp"
   },
   {
    "n": 72,

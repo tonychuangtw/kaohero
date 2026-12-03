@@ -188,7 +188,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad3'] = {
     "讓轉速達到 1 秒／圈",
     "調降病患心跳速率"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/112100_309_33_13.webp"
   },
   {
    "n": 14,
@@ -318,7 +319,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad3'] = {
     "20",
     "30"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112100_309_33_23.webp"
   },
   {
    "n": 24,
@@ -461,7 +463,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad3'] = {
     "superparamagnetism",
     "ferromagnetism"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/112100_309_33_34.webp"
   },
   {
    "n": 35,
@@ -656,7 +659,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad3'] = {
     "Advanced Markus chamber",
     "disk chamber"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112100_309_33_49.webp"
   },
   {
    "n": 50,
@@ -946,7 +950,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad3'] = {
     "sagittal view",
     "horizontal long axis"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/112100_309_33_71.webp"
   },
   {
    "n": 72,

@@ -260,7 +260,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad3'] = {
     "透視X光機",
     "牙科X光機"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104020_308_33_19.webp"
   },
   {
    "n": 20,
@@ -640,7 +641,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad3'] = {
     "丙",
     "甲及乙"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104020_308_33_48.webp"
   },
   {
    "n": 49,
@@ -692,7 +694,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad3'] = {
     "generic head supports",
     "Timos head and neck supports"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104020_308_33_52.webp"
   },
   {
    "n": 53,
@@ -796,7 +799,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad3'] = {
     "Sr-90",
     "P-32"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104020_308_33_60.webp"
   },
   {
    "n": 61,
@@ -887,7 +891,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad3'] = {
     "蓋革計數器",
     "NaI（Tl）閃爍計數器"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104020_308_33_67.webp"
   },
   {
    "n": 68,
@@ -952,7 +957,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad3'] = {
     "system A對低頻訊號反應較佳",
     "資料不足無法比較"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104020_308_33_72.webp"
   },
   {
    "n": 73,
@@ -991,7 +997,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad3'] = {
     "產生散射光子，解析度變好",
     "產生散射光子，解析度變差"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104020_308_33_75.webp"
   },
   {
    "n": 76,
@@ -1043,7 +1050,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad3'] = {
     "空間解析度",
     "旋轉中心偏移測試"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104020_308_33_79.webp"
   },
   {
    "n": 80,

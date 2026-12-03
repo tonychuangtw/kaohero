@@ -338,7 +338,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad4'] = {
     "海綿竇（cavernous sinus）",
     "⽮狀竇（sagittal sinus）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108030_309_44_25.webp"
   },
   {
    "n": 26,
@@ -481,7 +482,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad4'] = {
     "右肺動脈（right pulmonary artery）",
     "氣管（trachea）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108030_309_44_36.webp"
   },
   {
    "n": 37,
@@ -520,7 +522,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad4'] = {
     "脂肪肝",
     "轉移癌"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108030_309_44_39.webp"
   },
   {
    "n": 40,
@@ -559,7 +562,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad4'] = {
     "window：2000，level：600",
     "window：1700，level：-600"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108030_309_44_42.webp"
   },
   {
    "n": 43,
@@ -715,7 +719,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad4'] = {
     "fluid attenuated inversion recovery",
     "constructive interference in steady state"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108030_309_44_54.webp"
   },
   {
    "n": 55,
@@ -780,7 +785,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad4'] = {
     "呼吸（respiratory）",
     "感磁性（susceptibility）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108030_309_44_59.webp"
   },
   {
    "n": 60,
@@ -819,7 +825,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad4'] = {
     "腹主動脈",
     "上腔靜脈"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108030_309_44_62.webp"
   },
   {
    "n": 63,
@@ -858,7 +865,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad4'] = {
     "三相",
     "四相"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108030_309_44_65.webp"
   },
   {
    "n": 66,
@@ -884,7 +892,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad4'] = {
     "Morison隱窩（Morison's pouch）",
     "Douglas隱窩（Douglas pouch）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108030_309_44_67.webp"
   },
   {
    "n": 68,
@@ -910,7 +919,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad4'] = {
     "囊腫",
     "副睪炎"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108030_309_44_69.webp"
   },
   {
    "n": 70,
@@ -936,7 +946,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad4'] = {
     "回⾳增強",
     "⿁假影"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108030_309_44_71.webp"
   },
   {
    "n": 72,
@@ -949,7 +960,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad4'] = {
     "腎盂⽔腫",
     "腎內出⾎"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108030_309_44_72.webp"
   },
   {
    "n": 73,
@@ -988,7 +1000,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad4'] = {
     "CT值準確性",
     "均勻度"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108030_309_44_75.webp"
   },
   {
    "n": 76,
@@ -1014,7 +1027,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad4'] = {
     "4.0, 3.5, 3.5",
     "4.0, 3.0, 3.0"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108030_309_44_77.webp"
   },
   {
    "n": 78,
@@ -1040,7 +1054,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad4'] = {
     "拉普拉斯運算（Laplacian operation）",
     "平滑運算（smoothing operation）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108030_309_44_79.webp"
   },
   {
    "n": 80,

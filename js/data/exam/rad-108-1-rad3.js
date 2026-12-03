@@ -247,7 +247,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad3'] = {
     "電腦斷層值準確度",
     "劑量評估"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108030_309_33_18.webp"
   },
   {
    "n": 19,
@@ -741,7 +742,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad3'] = {
     "chest board",
     "thermoplastic molds"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108030_309_33_56.webp"
   },
   {
    "n": 57,
@@ -884,7 +886,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad3'] = {
     "coincidence peak",
     "double escape annihilation peak"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108030_309_33_67.webp"
   },
   {
    "n": 68,

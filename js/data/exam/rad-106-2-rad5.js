@@ -210,7 +210,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad5'] = {
     "圖中甲為R",
     "在深度d的平均能量為："
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/106100_309_55_15.webp"
   },
   {
    "n": 16,
@@ -262,7 +263,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad5'] = {
     "Sc,p",
     "Ss,d"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106100_309_55_19.webp"
   },
   {
    "n": 20,
@@ -301,7 +303,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad5'] = {
     "中子射線",
     "重離子射線"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106100_309_55_22.webp"
   },
   {
    "n": 23,
@@ -639,7 +642,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad5'] = {
     "Tomotherapy",
     "non-coplanar arcs"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/106100_309_55_48.webp"
   },
   {
    "n": 49,
@@ -717,7 +721,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad5'] = {
     "IMRT治療技術",
     "electron arc therapy治療技術"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106100_309_55_54.webp"
   },
   {
    "n": 55,

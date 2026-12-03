@@ -91,7 +91,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad4'] = {
     "主動脈（aorta）",
     "食道（esoghagus）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106020_309_44_6.webp"
   },
   {
    "n": 7,
@@ -468,7 +469,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad4'] = {
     "蜘蛛網膜下血腫",
     "頭皮下血腫"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/106020_309_44_35.webp"
   },
   {
    "n": 36,
@@ -481,7 +483,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad4'] = {
     "focal nodular hyperplasia",
     "liver hemangioma"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106020_309_44_36.webp"
   },
   {
    "n": 37,
@@ -494,7 +497,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad4'] = {
     "photon starvation",
     "aliasing artifact"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106020_309_44_37.webp"
   },
   {
    "n": 38,
@@ -546,7 +550,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad4'] = {
     "硬腦膜下積水（subdural effusion，SDE）",
     "挫傷性腦內出血（contusion intracerebral hemorrhage，ICH）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/106020_309_44_41.webp"
   },
   {
    "n": 42,
@@ -598,7 +603,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad4'] = {
     "A應為M0(1-e-TR/T1)",
     "B應為M0(1-e-TE/T2)"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106020_309_44_45.webp"
   },
   {
    "n": 46,
@@ -611,7 +617,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad4'] = {
     "水",
     "鈣化"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106020_309_44_46.webp"
   },
   {
    "n": 47,
@@ -819,7 +826,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad4'] = {
     "肝內血管瘤",
     "肝膿瘍"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106020_309_44_62.webp"
   },
   {
    "n": 63,
@@ -832,7 +840,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad4'] = {
     "總膽管",
     "下腔靜脈"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106020_309_44_63.webp"
   },
   {
    "n": 64,
@@ -845,7 +854,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad4'] = {
     "餘音假影（ring-down artifacts）",
     "體內異物（foreign body）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106020_309_44_64.webp"
   },
   {
    "n": 65,
@@ -910,7 +920,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad4'] = {
     "superior mesenteric vein",
     "splenic vein"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/106020_309_44_69.webp"
   },
   {
    "n": 70,
@@ -936,7 +947,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad4'] = {
     "水囊（cyst）",
     "過渡細胞癌（transitional cell carcinoma）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106020_309_44_71.webp"
   },
   {
    "n": 72,
@@ -1040,7 +1052,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad4'] = {
     "梗塞性中風（brain infarction）",
     "腦瘤出血（tumor bleeding）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106020_309_44_79.webp"
   },
   {
    "n": 80,

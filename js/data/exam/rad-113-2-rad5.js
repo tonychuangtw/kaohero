@@ -52,7 +52,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad5'] = {
     "單次照射下，存活率越高RBE越大",
     "中子輻射的RBE大於X光是因為其能更有效的造成DNA雙股斷裂"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/113090_309_55_3.webp"
   },
   {
    "n": 4,
@@ -364,7 +365,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad5'] = {
     "TMR(d,rd) = PDD(d,r,f) / 100 × [ p(rd0) / Sp(rd)]",
     "TMR(d,r ) = PDD(d,r,f) / 100 × [(f + dd2 Smax)/(f + d) ] × [ p(rd0) / Sp(rd)]"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/113090_309_55_27.webp"
   },
   {
    "n": 28,
@@ -390,7 +392,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad5'] = {
     "DQ = D(15×4) × (5%)",
     "DQ / DP ≅ 3%"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/113090_309_55_29.webp"
   },
   {
    "n": 30,
@@ -783,7 +786,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad5'] = {
     "眾值靶劑量（modal target dose）是指在治療靶體積－劑量頻率分布曲線圖中對應到曲線中間高度之位置",
     "最大靶劑量（maximum target dose）是指治療靶體積內的最高劑量範圍至少要有2 cm2"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/113090_309_55_59.webp"
   },
   {
    "n": 60,

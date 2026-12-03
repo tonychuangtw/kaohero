@@ -313,7 +313,8 @@ window.APP_EXAM_PAPERS['rad-102-2-rad2'] = {
     "energy resolution",
     "spatial resolution"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/102100_308_22_23.webp"
   },
   {
    "n": 24,
@@ -564,7 +565,8 @@ window.APP_EXAM_PAPERS['rad-102-2-rad2'] = {
     "α decay",
     "neutron decay"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102100_308_22_42.webp"
   },
   {
    "n": 43,
@@ -759,7 +761,8 @@ window.APP_EXAM_PAPERS['rad-102-2-rad2'] = {
     "蓋革區（Geiger-Muller region）",
     "連續放電區（continuous discharge region）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/102100_308_22_57.webp"
   },
   {
    "n": 58,

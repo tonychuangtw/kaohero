@@ -195,7 +195,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad4'] = {
     "腹腔動脈阻塞",
     "上腸繫膜動脈阻塞"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/115020_309_0603_14.webp"
   },
   {
    "n": 15,
@@ -364,7 +365,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad4'] = {
     "voiding cystourethrography（VCUG）、left",
     "voiding cystourethrography（VCUG）、right"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/115020_309_0603_27.webp"
   },
   {
    "n": 28,
@@ -468,7 +470,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad4'] = {
     "optic nerve",
     "lateral rectus muscle"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/115020_309_0603_35.webp"
   },
   {
    "n": 36,
@@ -481,7 +484,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad4'] = {
     "WW:500、WL:40",
     "WW:1500、WL:-600"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/115020_309_0603_36.webp"
   },
   {
    "n": 37,
@@ -507,7 +511,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad4'] = {
     "乳糜胸（chylothorax）",
     "連枷胸（flail chest）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/115020_309_0603_38.webp"
   },
   {
    "n": 39,
@@ -533,7 +538,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad4'] = {
     "cross- talk artifact",
     "magic angle artifact"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/115020_309_0603_40.webp"
   },
   {
    "n": 41,
@@ -559,7 +565,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad4'] = {
     "皮下氣腫（subcutaneous emphysema）",
     "後腹腔積氣（pneumoretroperitoneum）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/115020_309_0603_42.webp"
   },
   {
    "n": 43,
@@ -598,7 +605,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad4'] = {
     "蛛網膜下腔出血",
     "腦室出血"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/115020_309_0603_45.webp"
   },
   {
    "n": 46,
@@ -770,7 +778,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad4'] = {
     "大腦中動脈栓塞（occlusion of the middle cerebral artery）",
     "基底動脈栓塞（occlusion of the basilar artery）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/115020_309_0603_58.webp"
   },
   {
    "n": 59,
@@ -783,7 +792,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad4'] = {
     "脊髓內出血（spinal intramedullary hemorrhage）",
     "化膿性膿腫（pyogenic abscess）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/115020_309_0603_59.webp"
   },
   {
    "n": 60,
@@ -796,7 +806,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad4'] = {
     "spin echo sequence",
     "gradient echo sequence"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/115020_309_0603_60.webp"
   },
   {
    "n": 61,
@@ -822,7 +833,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad4'] = {
     "使用 interleaved acquisition",
     "去除病人頭部的金屬物質"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/115020_309_0603_62.webp"
   },
   {
    "n": 63,
@@ -835,7 +847,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad4'] = {
     "膽囊腫瘤",
     "正常腎臟"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115020_309_0603_63.webp"
   },
   {
    "n": 64,
@@ -887,7 +900,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad4'] = {
     "總膽管腫瘤",
     "門靜脈高壓"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/115020_309_0603_67.webp"
   },
   {
    "n": 68,
@@ -913,7 +927,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad4'] = {
     "shadowing",
     "grating lobe artifact"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/115020_309_0603_69.webp"
   },
   {
    "n": 70,
@@ -926,7 +941,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad4'] = {
     "對比劑超音波造影（contrast-enhanced ultrasound）",
     "M-mode 超音波"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115020_309_0603_70.webp"
   },
   {
    "n": 71,
@@ -939,7 +955,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad4'] = {
     "inferior vena cava（IVC）",
     "superior mesenteric artery（SMA）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115020_309_0603_71.webp"
   },
   {
    "n": 72,
@@ -1056,7 +1073,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad4'] = {
     "1→Series、2→Image、3→Study、4→Patient",
     "1→Patient、2→Series、3→Study、4→Image"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115020_309_0603_80.webp"
   }
  ]
 };

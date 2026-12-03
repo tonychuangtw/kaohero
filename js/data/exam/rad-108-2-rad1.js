@@ -130,7 +130,8 @@ window.APP_EXAM_PAPERS['rad-108-2-rad1'] = {
     "上頜竇（maxillary sinus）",
     "蝶竇（sphenoidal sinus）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108100_309_11_9.webp"
   },
   {
    "n": 10,
@@ -211,7 +212,8 @@ window.APP_EXAM_PAPERS['rad-108-2-rad1'] = {
     "蒼白球（globus pallidus）",
     "丘腦（thalamus）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108100_309_11_15.webp"
   },
   {
    "n": 16,

@@ -195,7 +195,8 @@ window.APP_EXAM_PAPERS['rad-113-1-rad6'] = {
     "18F-flutemetamol",
     "18F-florbetapir"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/113020_309_66_14.webp"
   },
   {
    "n": 15,
@@ -537,7 +538,8 @@ window.APP_EXAM_PAPERS['rad-113-1-rad6'] = {
     "左側腎臟血流量異常，排尿受阻",
     "左側腎臟血流量異常，排尿通暢"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/113020_309_66_40.webp"
   },
   {
    "n": 41,
@@ -563,7 +565,8 @@ window.APP_EXAM_PAPERS['rad-113-1-rad6'] = {
     "甲狀腺發育不全",
     "甲狀腺功能低下"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/113020_309_66_42.webp"
   },
   {
    "n": 43,
@@ -576,7 +579,8 @@ window.APP_EXAM_PAPERS['rad-113-1-rad6'] = {
     "多發性甲狀腺結節",
     "甲狀腺惡性腫瘤"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/113020_309_66_43.webp"
   },
   {
    "n": 44,
@@ -589,7 +593,8 @@ window.APP_EXAM_PAPERS['rad-113-1-rad6'] = {
     "90Y 發射的 proton particles 能量，可使用 gamma camera 作 post-therapeutic bremsstrahlung imaging",
     "90Y 發射的 beta particles 能量，可使用 gamma camera 作 post-therapeutic bremsstrahlung imaging"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/113020_309_66_44.webp"
   },
   {
    "n": 45,
@@ -942,7 +947,8 @@ window.APP_EXAM_PAPERS['rad-113-1-rad6'] = {
     "truncation artifacts",
     "motion artifacts"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/113020_309_66_71.webp"
   },
   {
    "n": 72,
@@ -1020,7 +1026,8 @@ window.APP_EXAM_PAPERS['rad-113-1-rad6'] = {
     "β+及γ",
     "電子捕獲及α"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/113020_309_66_77.webp"
   },
   {
    "n": 78,

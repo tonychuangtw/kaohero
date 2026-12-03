@@ -338,7 +338,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad4'] = {
     "mutiplanar reconstruction",
     "maximum intensity projection"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/103020_308_44_25.webp"
   },
   {
    "n": 26,
@@ -351,7 +352,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad4'] = {
     "shaded surface display",
     "minimum intensity projection"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103020_308_44_26.webp"
   },
   {
    "n": 27,
@@ -455,7 +457,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad4'] = {
     "右側肺動脈",
     "左側肺動脈"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103020_308_44_34.webp"
   },
   {
    "n": 35,
@@ -572,7 +575,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad4'] = {
     "反褶假影（aliasing artifact）",
     "移動假影（motion artifact）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/103020_308_44_43.webp"
   },
   {
    "n": 44,
@@ -585,7 +589,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad4'] = {
     "調整相位編碼方向（phase encoding direction）",
     "增加切面厚度（slice thickness）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103020_308_44_44.webp"
   },
   {
    "n": 45,
@@ -598,7 +603,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad4'] = {
     "肩胛肌（scapularis）肌腱斷裂",
     "小圓肌（teres minor）肌腱斷裂"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103020_308_44_45.webp"
   },
   {
    "n": 46,
@@ -611,7 +617,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad4'] = {
     "左側L5-S1",
     "右側L5-S1"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/103020_308_44_46.webp"
   },
   {
    "n": 47,
@@ -624,7 +631,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad4'] = {
     "聽神經（acoustic nerve）",
     "迷走神經（vagal nerve）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103020_308_44_47.webp"
   },
   {
    "n": 48,
@@ -637,7 +645,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad4'] = {
     "T2WI + fat suppression",
     "FLAIR + fat suppression"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/103020_308_44_48.webp"
   },
   {
    "n": 49,
@@ -793,7 +802,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad4'] = {
     "portal vein",
     "inferior vena cava"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103020_308_44_60.webp"
   },
   {
    "n": 61,
@@ -806,7 +816,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad4'] = {
     "膀胱結石",
     "攝護腺結石"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103020_308_44_61.webp"
   },
   {
    "n": 62,
@@ -819,7 +830,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad4'] = {
     "flash artifact",
     "jet phenomenon"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/103020_308_44_62.webp"
   },
   {
    "n": 63,
@@ -858,7 +870,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad4'] = {
     "心室",
     "心房"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103020_308_44_65.webp"
   },
   {
    "n": 66,
@@ -871,7 +884,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad4'] = {
     "子宮內膜",
     "子宮內避孕器"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103020_308_44_66.webp"
   },
   {
    "n": 67,
@@ -884,7 +898,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad4'] = {
     "僅①③",
     "僅②③"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/103020_308_44_67.webp"
   },
   {
    "n": 68,
@@ -949,7 +964,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad4'] = {
     "90 ％",
     "50％"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103020_308_44_72.webp"
   },
   {
    "n": 73,
@@ -1014,7 +1030,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad4'] = {
     "FLAIR（fluid-attenuation inversion recovery）",
     "DWI（diffusion weighted image）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/103020_308_44_77.webp"
   },
   {
    "n": 78,
@@ -1040,7 +1057,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad4'] = {
     "頸動脈（carotid artery）",
     "神經（nerve）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103020_308_44_79.webp"
   },
   {
    "n": 80,

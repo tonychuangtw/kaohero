@@ -340,7 +340,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad6'] = {
     "橫膈引起的衰減假影（diaphragmatic attenuation）",
     "移動引起的假影（motion artifact）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/107020_309_66_25.webp"
   },
   {
    "n": 26,
@@ -483,7 +484,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad6'] = {
     "前哨淋巴造影",
     "心肌灌注造影"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107020_309_66_36.webp"
   },
   {
    "n": 37,
@@ -561,7 +563,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad6'] = {
     "選錯準直儀",
     "受到膀胱結石的影響"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107020_309_66_42.webp"
   },
   {
    "n": 43,
@@ -707,7 +710,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad6'] = {
     "本病患可能在升結腸部位急性出血",
     "在50'及60'影像，兩側腸靜脈間之放射活性聚集最有可能是在直腸"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/107020_309_66_53.webp"
   },
   {
    "n": 54,
@@ -837,7 +841,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad6'] = {
     "System B 的起始點 為 99mTc-MDP和99mTc-TcO2",
     "System B 的溶劑前鋒 為 99mTc-MDP"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107020_309_66_63.webp"
   },
   {
    "n": 64,

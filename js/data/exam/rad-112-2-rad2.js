@@ -234,7 +234,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad2'] = {
     "CT值線性度（CT number linearity）",
     "CT值準確性（CT number accuracy）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112100_309_22_17.webp"
   },
   {
    "n": 18,
@@ -666,7 +667,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad2'] = {
     "中子劑量計對X光的能量依存性",
     "放射光發光玻璃劑量計對X光的能量依存性"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112100_309_22_50.webp"
   },
   {
    "n": 51,

@@ -588,7 +588,8 @@ window.APP_EXAM_PAPERS['rad-108-2-rad6'] = {
     "輸尿管結石",
     "腎臟皮質肥厚"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108100_309_66_44.webp"
   },
   {
    "n": 45,
@@ -744,7 +745,8 @@ window.APP_EXAM_PAPERS['rad-108-2-rad6'] = {
     "肝臟",
     "心臟"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108100_309_66_56.webp"
   },
   {
    "n": 57,
@@ -1043,7 +1045,8 @@ window.APP_EXAM_PAPERS['rad-108-2-rad6'] = {
     "II＞IV＞III＞I",
     "I＞III＞IV＞II"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108100_309_66_79.webp"
   },
   {
    "n": 80,

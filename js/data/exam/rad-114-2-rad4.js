@@ -260,7 +260,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad4'] = {
     "等候30 分鐘後，再繼續攝影",
     "立即請醫師決定下一張所需延後攝影時間"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/114090_309_0603_19.webp"
   },
   {
    "n": 20,
@@ -429,7 +430,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad4'] = {
     "移動假影（motion artifact）",
     "金屬假影（metal artifact）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/114090_309_0603_32.webp"
   },
   {
    "n": 33,
@@ -442,7 +444,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad4'] = {
     "食道破裂（esophageal perforation）",
     "正常插管後現象（normal postintubation phenomenon）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/114090_309_0603_33.webp"
   },
   {
    "n": 34,
@@ -767,7 +770,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad4'] = {
     "turbulent flow artifact",
     "truncation artifact"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/114090_309_0603_58.webp"
   },
   {
    "n": 59,
@@ -806,7 +810,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad4'] = {
     "圓韌帶（ligamentum teres）",
     "鎌狀韌帶（falciform ligament）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/114090_309_0603_61.webp"
   },
   {
    "n": 62,
@@ -819,7 +824,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad4'] = {
     "4（IV）",
     "3（III）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/114090_309_0603_62.webp"
   },
   {
    "n": 63,
@@ -832,7 +838,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad4'] = {
     "急性氣腫性膽囊炎（acute emphysematous cholecystitis）",
     "膽結石性腸阻塞（gallstone ileus）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/114090_309_0603_63.webp"
   },
   {
    "n": 64,
@@ -871,7 +878,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad4'] = {
     "下腔靜脈、門靜脈、右肝靜脈",
     "下腔靜脈、門靜脈、左肝靜脈"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/114090_309_0603_66.webp"
   },
   {
    "n": 67,
@@ -897,7 +905,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad4'] = {
     "腎盂（pelvis）",
     "腎皮質（cortex）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/114090_309_0603_68.webp"
   },
   {
    "n": 69,
@@ -910,7 +919,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad4'] = {
     "右肝靜脈（right hepatic vein）",
     "右腎動脈（right renal artery）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/114090_309_0603_69.webp"
   },
   {
    "n": 70,
@@ -923,7 +933,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad4'] = {
     "下腔靜脈（inferior vena cava）",
     "門靜脈（portal vein）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/114090_309_0603_70.webp"
   },
   {
    "n": 71,
@@ -936,7 +947,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad4'] = {
     "splenic vein",
     "renal cyst"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/114090_309_0603_71.webp"
   },
   {
    "n": 72,
@@ -988,7 +1000,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad4'] = {
     "均勻度",
     "切面準確度"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/114090_309_0603_75.webp"
   },
   {
    "n": 76,

@@ -364,7 +364,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad5'] = {
     "左圖Sp ＞右圖Sp",
     "左圖Sc ＞右圖Sc"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/111020_309_55_27.webp"
   },
   {
    "n": 28,
@@ -884,7 +885,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad5'] = {
     "MRI localizer",
     "patient-positioning mount"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111020_309_55_67.webp"
   },
   {
    "n": 68,

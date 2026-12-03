@@ -585,7 +585,8 @@ window.APP_EXAM_PAPERS['rad-103-2-rad4'] = {
     "支氣管",
     "肺泡"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103090_308_44_44.webp"
   },
   {
    "n": 45,
@@ -663,7 +664,8 @@ window.APP_EXAM_PAPERS['rad-103-2-rad4'] = {
     "表面線圈選用不恰當（improper selection of surface coils）",
     "身體或衣服上金屬異物（metallic foreign body）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/103090_308_44_50.webp"
   },
   {
    "n": 51,
@@ -689,7 +691,8 @@ window.APP_EXAM_PAPERS['rad-103-2-rad4'] = {
     "DWI高訊號",
     "T2WI高訊號"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103090_308_44_52.webp"
   },
   {
    "n": 53,
@@ -845,7 +848,8 @@ window.APP_EXAM_PAPERS['rad-103-2-rad4'] = {
     "脾臟腫大，合併脾靜脈鼓脹（splenic vein engorgement）",
     "胰臟發炎，合併胰管擴張（pancreatic duct dilatation）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/103090_308_44_64.webp"
   },
   {
    "n": 65,
@@ -858,7 +862,8 @@ window.APP_EXAM_PAPERS['rad-103-2-rad4'] = {
     "囊腫",
     "良性纖維腺瘤"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/103090_308_44_65.webp"
   },
   {
    "n": 66,
@@ -871,7 +876,8 @@ window.APP_EXAM_PAPERS['rad-103-2-rad4'] = {
     "normal cardiac function",
     "IVC thrombus"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103090_308_44_66.webp"
   },
   {
    "n": 67,
@@ -884,7 +890,8 @@ window.APP_EXAM_PAPERS['rad-103-2-rad4'] = {
     "總膽管",
     "下腔靜脈"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103090_308_44_67.webp"
   },
   {
    "n": 68,
@@ -910,7 +917,8 @@ window.APP_EXAM_PAPERS['rad-103-2-rad4'] = {
     "回音增強（acoustic enhancement）",
     "腎動脈"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/103090_308_44_69.webp"
   },
   {
    "n": 70,
@@ -949,7 +957,8 @@ window.APP_EXAM_PAPERS['rad-103-2-rad4'] = {
     "每月",
     "每年"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/103090_308_44_72.webp"
   },
   {
    "n": 73,
@@ -1014,7 +1023,8 @@ window.APP_EXAM_PAPERS['rad-103-2-rad4'] = {
     "左椎動脈",
     "右椎動脈"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103090_308_44_77.webp"
   },
   {
    "n": 78,
@@ -1027,7 +1037,8 @@ window.APP_EXAM_PAPERS['rad-103-2-rad4'] = {
     "前大腦動脈",
     "基底動脈"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103090_308_44_78.webp"
   },
   {
    "n": 79,
@@ -1040,7 +1051,8 @@ window.APP_EXAM_PAPERS['rad-103-2-rad4'] = {
     "腦瘤（brain tumor）",
     "腦膜炎（meningitis）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103090_308_44_79.webp"
   },
   {
    "n": 80,

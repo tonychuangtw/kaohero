@@ -91,7 +91,8 @@ window.APP_EXAM_PAPERS['rad-108-2-rad2'] = {
     "θ= 90°; φ= 90°",
     "θ= 0°; φ= 180°"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108100_309_22_6.webp"
   },
   {
    "n": 7,
@@ -520,7 +521,8 @@ window.APP_EXAM_PAPERS['rad-108-2-rad2'] = {
     "shadowing",
     "aliasing"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108100_309_22_39.webp"
   },
   {
    "n": 40,

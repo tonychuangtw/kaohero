@@ -507,7 +507,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
     "胃部",
     "肝臟"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106100_309_66_38.webp"
   },
   {
    "n": 39,
@@ -534,7 +535,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
     "自主性高功能甲狀腺結節（autonomous hyperfunctioning adenoma）",
     "亞急性甲狀腺炎（subacute thyroiditis）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106100_309_66_40.webp"
   },
   {
    "n": 41,
@@ -586,7 +588,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
     "腎上腺",
     "腎臟"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106100_309_66_44.webp"
   },
   {
    "n": 45,
@@ -599,7 +602,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
     "左邊腎錐體",
     "右邊腎錐體"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106100_309_66_45.webp"
   },
   {
    "n": 46,
@@ -859,7 +863,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
     "電子捕獲",
     "發射加馬射線"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106100_309_66_65.webp"
   },
   {
    "n": 66,

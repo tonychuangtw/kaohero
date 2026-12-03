@@ -340,7 +340,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad3'] = {
     "對比雜訊比",
     "影像深度"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115020_309_0602_25.webp"
   },
   {
    "n": 26,
@@ -353,7 +354,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad3'] = {
     "範圍模糊（range ambiguity）假影",
     "閃爍（flash）假影"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115020_309_0602_26.webp"
   },
   {
    "n": 27,
@@ -561,7 +563,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad3'] = {
     "衰減修正異常",
     "影像重建套用錯誤濾波器"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115020_309_0602_42.webp"
   },
   {
    "n": 43,
@@ -613,7 +616,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad3'] = {
     "勻場線圈",
     "射頻線圈"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/115020_309_0602_46.webp"
   },
   {
    "n": 47,

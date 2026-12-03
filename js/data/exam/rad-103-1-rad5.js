@@ -104,7 +104,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad5'] = {
     "雙中節（dicentric）",
     "環（ring）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/103020_308_55_7.webp"
   },
   {
    "n": 8,
@@ -403,7 +404,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad5'] = {
     "3D CRT",
     "SRS"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103020_308_55_30.webp"
   },
   {
    "n": 31,
@@ -572,7 +574,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad5'] = {
     "3.02 cm",
     "5.34 cm"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/103020_308_55_43.webp"
   },
   {
    "n": 44,
@@ -598,7 +601,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad5'] = {
     "B降低了高劑量照射的體積",
     "此圖明顯地表示治療計畫的優劣"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103020_308_55_45.webp"
   },
   {
    "n": 46,
@@ -624,7 +628,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad5'] = {
     "質子污染",
     "中子污染"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/103020_308_55_47.webp"
   },
   {
    "n": 48,
@@ -832,7 +837,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad5'] = {
     "C",
     "D"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103020_308_55_63.webp"
   },
   {
    "n": 64,

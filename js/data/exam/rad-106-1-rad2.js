@@ -325,7 +325,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad2'] = {
     "frame mode",
     "dynamic frame mode"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/106020_309_22_24.webp"
   },
   {
    "n": 25,
@@ -403,7 +404,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad2'] = {
     "harmonics",
     "attenuation"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106020_309_22_30.webp"
   },
   {
    "n": 31,

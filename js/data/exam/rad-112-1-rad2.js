@@ -78,7 +78,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad2'] = {
     "若兩元素符號①的表示數值不同，②的表示數值相同時，稱為同位素",
     "③的符號代表是價數"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112020_309_22_5.webp"
   },
   {
    "n": 6,
@@ -234,7 +235,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad2'] = {
     "空間距離準確性（spatial distance accuracy）",
     "低對比解析度（low-contrast resolution）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/112020_309_22_17.webp"
   },
   {
    "n": 18,
@@ -728,7 +730,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad2'] = {
     "14.6",
     "3.0"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112020_309_22_55.webp"
   },
   {
    "n": 56,
@@ -923,7 +926,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad2'] = {
     "曲線 A 與 B 皆是",
     "兩曲線皆與劑量率無關"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112020_309_22_70.webp"
   },
   {
    "n": 71,

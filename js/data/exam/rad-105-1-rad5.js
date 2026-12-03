@@ -325,7 +325,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad5'] = {
     "brachytherapy",
     "stereotactic radiosurgery"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105020_309_55_24.webp"
   },
   {
    "n": 25,
@@ -546,7 +547,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad5'] = {
     "6",
     "7"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/105020_309_55_41.webp"
   },
   {
    "n": 42,
@@ -637,7 +639,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad5'] = {
     "d",
     "e"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/105020_309_55_48.webp"
   },
   {
    "n": 49,
@@ -715,7 +718,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad5'] = {
     "90 Gy之HR-CTV絕對體積",
     "90 Gy之HR-CTV相對體積"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105020_309_55_54.webp"
   },
   {
    "n": 55,
@@ -741,7 +745,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad5'] = {
     "4個照野",
     "3個照野"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/105020_309_55_56.webp"
   },
   {
    "n": 57,
@@ -962,7 +967,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad5'] = {
     "Ionization chamber",
     "Amorphous silicon photodiodes"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105020_309_55_73.webp"
   },
   {
    "n": 74,

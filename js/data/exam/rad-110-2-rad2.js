@@ -117,7 +117,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad2'] = {
     "水並非由單一元素組成，不具吸收邊緣",
     "因水的mass attenuation coefficient與入射光子能量無關"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110100_309_22_8.webp"
   },
   {
    "n": 9,

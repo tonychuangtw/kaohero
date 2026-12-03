@@ -130,7 +130,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad4'] = {
     "結腸",
     "氣胸"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105020_309_44_9.webp"
   },
   {
    "n": 10,
@@ -429,7 +430,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad4'] = {
     "胰（pancreas）",
     "膽囊（gall bladder）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/105020_309_44_32.webp"
   },
   {
    "n": 33,
@@ -468,7 +470,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad4'] = {
     "maximum intensity projection",
     "multiplanar reconstruction"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105020_309_44_35.webp"
   },
   {
    "n": 36,
@@ -481,7 +484,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad4'] = {
     "馬蹄腎",
     "腎細胞癌"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105020_309_44_36.webp"
   },
   {
    "n": 37,
@@ -494,7 +498,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad4'] = {
     "脾臟",
     "腎上腺"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/105020_309_44_37.webp"
   },
   {
    "n": 38,
@@ -585,7 +590,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad4'] = {
     "T2WI with Gd-DTPA",
     "T2WI with Gd-DTPA and fat-suppression"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105020_309_44_44.webp"
   },
   {
    "n": 45,
@@ -819,7 +825,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad4'] = {
     "portal vein",
     "esophagus"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105020_309_44_62.webp"
   },
   {
    "n": 63,
@@ -832,7 +839,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad4'] = {
     "峽部",
     "淋巴結"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105020_309_44_63.webp"
   },
   {
    "n": 64,
@@ -845,7 +853,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad4'] = {
     "肥厚之腎柱 （hypertrophic column of Bertini）",
     "腎水腫（hydronephrosis）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105020_309_44_64.webp"
   },
   {
    "n": 65,
@@ -923,7 +932,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad4'] = {
     "腎產氣性膿瘍",
     "腎水腫"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105020_309_44_70.webp"
   },
   {
    "n": 71,
@@ -1027,7 +1037,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad4'] = {
     "蛛網膜下腔",
     "腦室"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105020_309_44_78.webp"
   },
   {
    "n": 79,
@@ -1053,7 +1064,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad4'] = {
     "動態增強顯影CT（dynamic contrast-enhanced CT）",
     "電腦斷層血管造影（CT angiography）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105020_309_44_80.webp"
   }
  ]
 };

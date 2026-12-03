@@ -299,7 +299,8 @@ window.APP_EXAM_PAPERS['rad-114-1-rad4'] = {
     "腸扭轉",
     "腸炎"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/114020_309_0603_22.webp"
   },
   {
    "n": 23,
@@ -455,7 +456,8 @@ window.APP_EXAM_PAPERS['rad-114-1-rad4'] = {
     "此圖為未施打顯影劑之電腦斷層影像",
     "此圖為施打顯影劑後之電腦斷層影像，顯影劑已進入腎動脈"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/114020_309_0603_34.webp"
   },
   {
    "n": 35,
@@ -822,7 +824,8 @@ window.APP_EXAM_PAPERS['rad-114-1-rad4'] = {
     "多囊腎（polycystic kidney）",
     "多囊性發育不良腎（multicystic dysplastic kidney）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/114020_309_0603_62.webp"
   },
   {
    "n": 63,
@@ -835,7 +838,8 @@ window.APP_EXAM_PAPERS['rad-114-1-rad4'] = {
     "單純性腎囊腫（simple renal cyst）",
     "腎細胞癌（renal cell carcinoma）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/114020_309_0603_63.webp"
   },
   {
    "n": 64,
@@ -848,7 +852,8 @@ window.APP_EXAM_PAPERS['rad-114-1-rad4'] = {
     "right hepatic vein（RHV）",
     "main portal vein（MPV）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/114020_309_0603_64.webp"
   },
   {
    "n": 65,
@@ -939,7 +944,8 @@ window.APP_EXAM_PAPERS['rad-114-1-rad4'] = {
     "Morison's pouch",
     "Douglas pouch"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/114020_309_0603_71.webp"
   },
   {
    "n": 72,

@@ -39,7 +39,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad1'] = {
     "彈性纖維（elastic fibers）",
     "皮下脂肪（subcutaneous adipose tissue）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109020_309_11_2.webp"
   },
   {
    "n": 3,
@@ -429,7 +430,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad1'] = {
     "標示（乙）處為下腔靜脈的壓迹",
     "標示（丙）處位於標示（甲）的後方"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109020_309_11_32.webp"
   },
   {
    "n": 33,

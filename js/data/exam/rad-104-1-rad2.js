@@ -432,7 +432,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad2'] = {
     "mirror",
     "grating lobe"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104020_308_22_32.webp"
   },
   {
    "n": 33,
@@ -549,7 +550,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad2'] = {
     "400 keV",
     "600 keV"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104020_308_22_41.webp"
   },
   {
    "n": 42,

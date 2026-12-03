@@ -55,7 +55,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad2'] = {
     "5.7",
     "6.8"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107020_309_22_3.webp"
   },
   {
    "n": 4,
@@ -133,7 +134,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad2'] = {
     "高能量電子的運動速度接近光速",
     "此能量區間的電子會產生布拉格峰（Bragg peak）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107020_309_22_9.webp"
   },
   {
    "n": 10,
@@ -263,7 +265,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad2'] = {
     "此假體可以用於高解析度的測試",
     "年度品保測試中，判讀結果必須可看見纖維4分，鈣化點群3分及腫塊物2分"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107020_309_22_19.webp"
   },
   {
    "n": 20,
@@ -393,7 +396,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad2'] = {
     "1.29%",
     "0.78%"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107020_309_22_29.webp"
   },
   {
    "n": 30,
@@ -406,7 +410,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad2'] = {
     "M mode",
     "frame mode"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107020_309_22_30.webp"
   },
   {
    "n": 31,
@@ -770,7 +775,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad2'] = {
     "A、B",
     "B、C、D"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107020_309_22_58.webp"
   },
   {
    "n": 59,

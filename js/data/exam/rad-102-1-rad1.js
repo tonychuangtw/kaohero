@@ -377,7 +377,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad1'] = {
     "奇靜脈（azygos vein）",
     "半奇靜脈（hemiazygos vein）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102020_308_11_28.webp"
   },
   {
    "n": 29,
@@ -442,7 +443,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad1'] = {
     "幽門管（pyloric canal）",
     "賁門（cardia）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102020_308_11_33.webp"
   },
   {
    "n": 34,

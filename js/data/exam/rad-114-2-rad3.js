@@ -143,7 +143,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad3'] = {
     "longitudinal tube current modulation",
     "angular-longitudinal tube current modulation"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/114090_309_0602_10.webp"
   },
   {
    "n": 11,
@@ -156,7 +157,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad3'] = {
     "shaded surface display（SSD）",
     "volume rendering（VR）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/114090_309_0602_11.webp"
   },
   {
    "n": 12,
@@ -234,7 +236,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad3'] = {
     "目標物 c 在影像接收器上有最大成像",
     "目標物 a、b 與 c 在影像接收器上有相同成像"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/114090_309_0602_17.webp"
   },
   {
    "n": 18,
@@ -668,7 +671,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad3'] = {
     "甲：residual range（Rres），乙：distal R90；丙：practical range（Rp）",
     "乙：residual range（Rres），丙：distal R90，丁：practical range（Rp）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/114090_309_0602_50.webp"
   },
   {
    "n": 51,
@@ -733,7 +737,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad3'] = {
     "內子宮頸口（internal cervical os）",
     "子宮體（uterus corpus）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/114090_309_0602_55.webp"
   },
   {
    "n": 56,
@@ -954,7 +959,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad3'] = {
     "uniformity artifact",
     "truncated artifact"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/114090_309_0602_72.webp"
   },
   {
    "n": 73,
@@ -1006,7 +1012,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad3'] = {
     "high resolution parallel hole collimator",
     "general purpose parallel hole collimator"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/114090_309_0602_76.webp"
   },
   {
    "n": 77,

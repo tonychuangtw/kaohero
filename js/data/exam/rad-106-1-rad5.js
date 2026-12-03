@@ -65,7 +65,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad5'] = {
     "圖A的變異稱為染色體-型式的變異（chromosome-type aberrations）",
     "圖A與圖B的現象都會造成染色體變異，但細胞繼續進行分裂時，還是能獲得足夠的遺傳訊息，所以兩種現象的細胞都能存活"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106020_309_55_4.webp"
   },
   {
    "n": 5,
@@ -195,7 +196,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad5'] = {
     "甲為X-ray，乙為α-particle，丙為15 MeV neutron",
     "甲為X-ray，乙為15 MeV neutron，丙為α-particle"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/106020_309_55_14.webp"
   },
   {
    "n": 15,
@@ -377,7 +379,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad5'] = {
     "質子",
     "電子"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106020_309_55_28.webp"
   },
   {
    "n": 29,
@@ -780,7 +783,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad5'] = {
     "相同安全",
     "無法評估"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106020_309_55_59.webp"
   },
   {
    "n": 60,
@@ -910,7 +914,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad5'] = {
     "作為三點定位標記用",
     "提供non-coplanner治療技術的座標，以預防機頭與病患相碰撞"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106020_309_55_69.webp"
   },
   {
    "n": 70,

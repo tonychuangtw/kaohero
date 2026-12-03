@@ -299,7 +299,8 @@ window.APP_EXAM_PAPERS['rad-102-2-rad3'] = {
     "銠（Rh, rhodium）",
     "鉬（Mo, molybdenum）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/102100_308_33_22.webp"
   },
   {
    "n": 23,
@@ -845,7 +846,8 @@ window.APP_EXAM_PAPERS['rad-102-2-rad3'] = {
     "口腔癌追加（boost）治療",
     "舌癌追加（boost）治療"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102100_308_33_64.webp"
   },
   {
    "n": 65,
@@ -1001,7 +1003,8 @@ window.APP_EXAM_PAPERS['rad-102-2-rad3'] = {
     "移除濾波器（filter）的使用",
     "減少反投影的角度（angle）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102100_308_33_76.webp"
   },
   {
    "n": 77,

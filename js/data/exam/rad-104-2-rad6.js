@@ -403,7 +403,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
     "胰臟癌",
     "胃癌"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104090_309_66_30.webp"
   },
   {
    "n": 31,
@@ -533,7 +534,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
     "99m Tc-DTPA膀胱攝影",
     "99m Tc-DMSA腎臟攝影"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104090_309_66_40.webp"
   },
   {
    "n": 41,
@@ -546,7 +548,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
     "利尿劑腎臟攝影（diuretic renography）",
     "梅克爾氏憩室（Meckel’s diverticulum）掃描"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104090_309_66_41.webp"
   },
   {
    "n": 42,
@@ -676,7 +679,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
     "本檢查結果顯示受檢者患有急性心肌梗塞",
     "本檢查結果顯示受檢者患有膀胱輸尿管回流"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104090_309_66_51.webp"
   },
   {
    "n": 52,
@@ -879,12 +883,13 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "type": "single",
    "q": "下圖為同一病人的冠狀面PET影像，圖A為未做修正之影像，圖B為修正後的影像，試問圖A經過下列何者修正而獲得圖B？",
    "o": [
-    "B.A.標準化校正（normalization calibration）",
+    "標準化校正（normalization calibration）",
     "衰減修正（attenuation correction）",
     "無感時間修正（dead time correction）",
     "均勻度修正（uniformity correction）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104090_309_66_67.webp"
   },
   {
    "n": 68,

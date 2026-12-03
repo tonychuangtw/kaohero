@@ -39,7 +39,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad2'] = {
     "4.60",
     "4.78"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105100_309_22_2.webp"
   },
   {
    "n": 3,
@@ -273,7 +274,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad2'] = {
     "①③",
     "①④"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105100_309_22_20.webp"
   },
   {
    "n": 21,
@@ -455,7 +457,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad2'] = {
     "向量陣列（vector array）",
     "相位陣列（phased array）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105100_309_22_34.webp"
   },
   {
    "n": 35,
@@ -572,7 +575,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad2'] = {
     "90%",
     "100%"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105100_309_22_43.webp"
   },
   {
    "n": 44,
@@ -585,7 +589,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad2'] = {
     "對於1 MeV的光子而言，各不同材料的質量衰減係數差異很大",
     "對於能量在1 MeV以下的光子，各材料的質量衰減係數有隨著光子能量增加而遞減的趨勢"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105100_309_22_44.webp"
   },
   {
    "n": 45,

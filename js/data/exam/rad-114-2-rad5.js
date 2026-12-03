@@ -273,7 +273,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad5'] = {
     "較高光子能量射束有較強的穿透力",
     "較高光子能量射束有較多的電子汙染"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/114090_309_0604_20.webp"
   },
   {
    "n": 21,
@@ -390,7 +391,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad5'] = {
     "胰臟腫瘤放射治療",
     "子宮頸腫瘤放射治療"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/114090_309_0604_29.webp"
   },
   {
    "n": 30,
@@ -680,7 +682,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad5'] = {
     "無使用口咬器",
     "此頭架有應用魔鬼氈（Velcro：維可牢）綁帶固定"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/114090_309_0604_51.webp"
   },
   {
    "n": 52,
@@ -693,7 +696,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad5'] = {
     "丙雙實線",
     "丁雙虛線"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/114090_309_0604_52.webp"
   },
   {
    "n": 53,
@@ -788,7 +792,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad5'] = {
     "1.5",
     "2"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/114090_309_0604_59.webp"
   },
   {
    "n": 60,
@@ -879,7 +884,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad5'] = {
     "Stereotactic body frame",
     "MRI localizer"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/114090_309_0604_66.webp"
   },
   {
    "n": 67,
@@ -905,7 +911,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad5'] = {
     "3",
     "4"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/114090_309_0604_68.webp"
   },
   {
    "n": 69,

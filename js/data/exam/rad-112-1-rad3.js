@@ -143,7 +143,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad3'] = {
     "丙",
     "甲乙丙都可以"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/112020_309_33_10.webp"
   },
   {
    "n": 11,
@@ -156,7 +157,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad3'] = {
     "longitudinal tube current modulation",
     "angular-longitudinal tube current modulation"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/112020_309_33_11.webp"
   },
   {
    "n": 12,
@@ -715,7 +717,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad3'] = {
     "真實射源（true sources）",
     "卵形體（ovoids）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112020_309_33_54.webp"
   },
   {
    "n": 55,
@@ -845,7 +848,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad3'] = {
     "28",
     "72"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/112020_309_33_64.webp"
   },
   {
    "n": 65,
@@ -884,7 +888,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad3'] = {
     "a：②；b：③；c：①",
     "a：③；b：②；c：①"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112020_309_33_67.webp"
   },
   {
    "n": 68,
@@ -897,7 +902,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad3'] = {
     "8.6 mm",
     "9.4 mm"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/112020_309_33_68.webp"
   },
   {
    "n": 69,
@@ -975,7 +981,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad3'] = {
     "45",
     "60"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/112020_309_33_74.webp"
   },
   {
    "n": 75,

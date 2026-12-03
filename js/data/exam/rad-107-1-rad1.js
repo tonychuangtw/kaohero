@@ -455,7 +455,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad1'] = {
     "丁是卵子受精最常發生的地方",
     "處發生的常見癌症是子宮頸癌（cervical cancer）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107020_309_11_34.webp"
   },
   {
    "n": 35,
