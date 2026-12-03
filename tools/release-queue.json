@@ -1518,6 +1518,51 @@
     "vet-111-2-vet5",
     "vet-111-2-vet6"
    ]
+  },
+  {
+   "name": "110 年獸醫師",
+   "pids": [
+    "vet-110-2-vet1",
+    "vet-110-2-vet2",
+    "vet-110-2-vet3",
+    "vet-110-2-vet4",
+    "vet-110-2-vet5",
+    "vet-110-2-vet6"
+   ]
+  },
+  {
+   "name": "109 年獸醫師",
+   "pids": [
+    "vet-109-1-vet1",
+    "vet-109-1-vet2",
+    "vet-109-1-vet3",
+    "vet-109-1-vet4",
+    "vet-109-1-vet5",
+    "vet-109-1-vet6",
+    "vet-109-2-vet1",
+    "vet-109-2-vet2",
+    "vet-109-2-vet3",
+    "vet-109-2-vet4",
+    "vet-109-2-vet5",
+    "vet-109-2-vet6"
+   ]
+  },
+  {
+   "name": "108 年獸醫師",
+   "pids": [
+    "vet-108-1-vet1",
+    "vet-108-1-vet2",
+    "vet-108-1-vet3",
+    "vet-108-1-vet4",
+    "vet-108-1-vet5",
+    "vet-108-1-vet6",
+    "vet-108-2-vet1",
+    "vet-108-2-vet2",
+    "vet-108-2-vet3",
+    "vet-108-2-vet4",
+    "vet-108-2-vet5",
+    "vet-108-2-vet6"
+   ]
   }
  ],
  "done": [
@@ -1663,51 +1708,6 @@
   }
  ],
  "preparing": [
-  {
-   "name": "110 年獸醫師",
-   "pids": [
-    "vet-110-2-vet1",
-    "vet-110-2-vet2",
-    "vet-110-2-vet3",
-    "vet-110-2-vet4",
-    "vet-110-2-vet5",
-    "vet-110-2-vet6"
-   ]
-  },
-  {
-   "name": "109 年獸醫師",
-   "pids": [
-    "vet-109-1-vet1",
-    "vet-109-1-vet2",
-    "vet-109-1-vet3",
-    "vet-109-1-vet4",
-    "vet-109-1-vet5",
-    "vet-109-1-vet6",
-    "vet-109-2-vet1",
-    "vet-109-2-vet2",
-    "vet-109-2-vet3",
-    "vet-109-2-vet4",
-    "vet-109-2-vet5",
-    "vet-109-2-vet6"
-   ]
-  },
-  {
-   "name": "108 年獸醫師",
-   "pids": [
-    "vet-108-1-vet1",
-    "vet-108-1-vet2",
-    "vet-108-1-vet3",
-    "vet-108-1-vet4",
-    "vet-108-1-vet5",
-    "vet-108-1-vet6",
-    "vet-108-2-vet1",
-    "vet-108-2-vet2",
-    "vet-108-2-vet3",
-    "vet-108-2-vet4",
-    "vet-108-2-vet5",
-    "vet-108-2-vet6"
-   ]
-  },
   {
    "name": "107 年獸醫師",
    "pids": [
