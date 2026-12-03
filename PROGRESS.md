@@ -1,10 +1,15 @@
 STATUS: in-progress
 OBJECTIVE: Tony 11/05 #SCGO：A 模擬考靜態頁（已上線）、B 經營外部連結（四平台已決定，帳號狀態由本線待核對）、C 每日小更新（補收國考，每天上架一小批）
-NEXT_ACTION: ① 等 exp-worker（codex）寫完 102 年司法特考最後 7 卷（12/03 10:12 估 40 分）② 寫完後改 exp-worker 可多線同時（Tony TG 1618「等寫完再來改可以多線同時」）：N 條各寫分到的卷、存檔／build-index／test／commit／push 由單一鎖序列化 ③ 抽查司法特考法條條號
+NEXT_ACTION: 抽查司法特考詳解法條條號（12/02～03 claude／codex 寫，223 卷）；之後有新卷要寫用 exp-engine.sh codex --par 5（unit 已設 5 條）
 VALIDATION: node test/test.js 全過（KH_NOHOLD=1 也要過）；tail ~/.claude/exp-worker.log 有在寫卷；上架後新考試頁 200
 BLOCKERS: 無（① 在跑；B 四平台帳號待核對）
 PATHS: 消防工作目錄 ~/exam-pdfs/fire（地政士 ~/exam-pdfs/lan 未收）；OpenAI 引擎 tools/exp-openai.js＋exp-prompt-oa.md；社工師工作目錄 ~/exam-pdfs/sw；企劃頁 https://tony-plans.pages.dev/kaohero/seo 、https://tony-plans.pages.dev/kaohero/daily-update ；tools/daily-release.sh、release-queue.json、release-next.js、moex-watch.py；轉檔工作目錄 ~/exam-pdfs/rea（rea／acc 兩個 spec）；scout GSC：claude-shared/tools/scout-search-console.js view <網址>
-UPDATED: 2026-12-03 10:13（台北）
+UPDATED: 2026-12-03 10:40（台北）
+
+## 2026-12-03 10:40 exp-worker 多條同時寫（Tony TG 1618）
+
+- 司法特考 10:29 全部寫完（codex 段 12 卷 419 題、跳 48、失敗 0），待上架 53 組、備稿 0。
+- exp-worker.sh 加 EXP_PAR：認領 ~/.cache/exp-claims、commit 鎖 ~/.cache/kaohero-exp-commit.lock；exp-engine.sh --par N。複製 repo＋假模型 3 條 6 卷測過、單條模式照舊。unit 已設 codex 5 條（目前無待寫卷，啟動即收工）。commit b017ae7b4。
 
 ## 2026-12-03 09:31 Tony TG 1604「先存好改切codex做」
 
