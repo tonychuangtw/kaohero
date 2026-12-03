@@ -1,10 +1,16 @@
-STATUS: blocked
-OBJECTIVE: Tony 11/05 #SCGO：A 模擬考靜態頁（已上線）、B 經營外部連結（四平台已決定，帳號狀態由本線待核對）、C 每日小更新（補收國考，每天上架一小批）
-NEXT_ACTION: 無本線待做；待上架 53 組由 daily-release 每天放一組，剩 ≤7 組低水位會派工本線備下一種考試（之後寫詳解用 codex 5 條）
+STATUS: in-progress
+OBJECTIVE: Tony 12/03 TG 1629「再往下接著寫還沒開發的. 切CODEX後5線同時跑. 我要燒CODEX的額度. 明早有reset」：補收醫事類 8 種（醫事放射師、呼吸治療師、獸醫師、助產師、驗光師、語言治療師、聽力師、牙體技術師）810 卷，codex 5 條寫詳解；另 A／B／C 舊案照舊（B 四平台帳號待核對）
+NEXT_ACTION: exp-worker（codex、EXP_PAR=5）在寫 med5 的卷，rad 先、再 rt／vet／mid／opt／slp／aud／dtt；只在完工通知或 log 停滯 >90 分時看一次 tail ~/.claude/exp-worker.log；codex 撞週限就停著等 reset，不自動換 Claude
 VALIDATION: node test/test.js 全過（KH_NOHOLD=1 也要過）；tail ~/.claude/exp-worker.log 有在寫卷；上架後新考試頁 200
-BLOCKERS: B 四平台帳號待核對（等外部證據）；其餘等低水位派工
-PATHS: 消防工作目錄 ~/exam-pdfs/fire（地政士 ~/exam-pdfs/lan 未收）；OpenAI 引擎 tools/exp-openai.js＋exp-prompt-oa.md；社工師工作目錄 ~/exam-pdfs/sw；企劃頁 https://tony-plans.pages.dev/kaohero/seo 、https://tony-plans.pages.dev/kaohero/daily-update ；tools/daily-release.sh、release-queue.json、release-next.js、moex-watch.py；轉檔工作目錄 ~/exam-pdfs/rea（rea／acc 兩個 spec）；scout GSC：claude-shared/tools/scout-search-console.js view <網址>
-UPDATED: 2026-12-03 10:40（台北）
+BLOCKERS: 無（B 四平台帳號待核對，等外部證據）
+PATHS: med5 工作目錄 ~/exam-pdfs/med5（inv-full.json 原始、inv.json 已剔除「相當高考」類科與 106111／106060；fixes.json 手修題幹；tools/figfix.py 補圖）；gen_bank.py 新 spec rad／rt／vet／mid／opt／slp／aud／dtt；消防 ~/exam-pdfs/fire；社工師 ~/exam-pdfs/sw；企劃頁 https://tony-plans.pages.dev/kaohero/daily-update ；tools/daily-release.sh、release-queue.json、release-next.js、moex-watch.py
+UPDATED: 2026-12-03 11:45（台北）
+
+## 2026-12-03 11:45 補收醫事類 8 種（Tony TG 1629）
+
+- 掃 102～115 年：46＋3（105 年考試標題沒「專技」，手補 105020／105090／105100）次考試。轉檔：rad 168、rt 132、vet 132、mid 90、opt 65、slp 84、aud 83（106 行為聽力學題數不符跳過）、dtt 56 卷，共 810 卷 56,910 題；不收：牙體技術師術科 2 科、「相當高考」特考類科、106111 花東補辦、106060 驗光師特考。一年只一次的考試標題拿掉「第二次」。
+- 補圖：題幹提到圖表卻沒 fig 的題，從原 PDF 整題裁圖 1,891 題（figfix.py）；手修題幹被拆進選項的 14 題（fixes.json）。release-queue preparing 加 108 組（每考試每年一組）。commit f962d0b84、e725b16af、9285d5438。
+- 踩坑：codex 引擎在 runner 讀圖，runner clone 沒 pull 就「ValueError: image unavailable」整卷失敗 → exp-worker.sh 每卷前 codex 也 pull（原本只 agy）。
 
 ## 2026-12-03 10:40 exp-worker 多條同時寫（Tony TG 1618）
 

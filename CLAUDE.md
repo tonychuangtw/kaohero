@@ -98,6 +98,10 @@ log 有「寫 14／待 14」，但那次 commit 撞到申論批次的 index.lock
 待上架區的卷沒有 `exam/<pid>/` 靜態頁，舊版 `git add` 帶了不存在的路徑就整個失敗、什麼都沒暫存。11/06 已改成只 add 存在的路徑；
 再看到這個症狀先 `git status` 把那些卷補 commit（當時是 brain 04:00 存檔順手收走的）。
 
+**症狀 E：log「失敗：模型沒寫 patch/skip … ValueError: image unavailable: /home/tonychuangtw/…/img/q/xxx.webp」**（2026-12-03 新收醫事放射師）：
+codex／agy 在 runner 讀圖，新卷的圖剛 push、runner 的 clone 還沒 pull。exp-worker.sh 每卷前已改成 codex 也先 pull；再看到就 `ssh tonychuangtw@192.168.1.173 'cd ~/TelegramClaude/kaoguhero && git pull'`，把 `~/.claude/exp-worker.failed` 裡那卷刪掉再啟動。
+新收考試要**先補圖再開 worker**：gen_bank 只裁「選項空白」的題，題幹寫「下圖」的題不會裁（醫事類一種考試常有上百題），不補圖 codex 會整批跳過。做法見 `~/exam-pdfs/med5/tools/figfix.py`。
+
 **每卷啟動瘦身（2026-11-06 主線查帳）**：claude 引擎帶 `--setting-sources "" --exclude-dynamic-system-prompt-sections --max-turns 1`（有圖 2），
 不載 shared.md／本檔／MEMORY.md（每卷省約 43k token 快取寫入），寫完兩個檔就停。40 題卷 US$0.77–0.95 → US$0.41，格式與品質不變；細節與實測在 `tools/exp-worker.sh` 檔頭。
 ⚠ 所以**寫詳解要守的規則一律寫進 `tools/exp-prompt.md`**，寫在這份 CLAUDE.md 模型看不到。rc=1／`error_max_turns` 是正常的，看 patch.json 有沒有寫。
