@@ -1023,6 +1023,23 @@
     "jud-102-1-judc005"
    ],
    "holdAssets": true
+  },
+  {
+   "name": "115 年醫事放射師",
+   "pids": [
+    "rad-115-1-rad1",
+    "rad-115-1-rad2",
+    "rad-115-1-rad3",
+    "rad-115-1-rad4",
+    "rad-115-1-rad5",
+    "rad-115-1-rad6",
+    "rad-115-2-rad1",
+    "rad-115-2-rad2",
+    "rad-115-2-rad3",
+    "rad-115-2-rad4",
+    "rad-115-2-rad5",
+    "rad-115-2-rad6"
+   ]
   }
  ],
  "done": [
@@ -1168,23 +1185,6 @@
   }
  ],
  "preparing": [
-  {
-   "name": "115 年醫事放射師",
-   "pids": [
-    "rad-115-1-rad1",
-    "rad-115-1-rad2",
-    "rad-115-1-rad3",
-    "rad-115-1-rad4",
-    "rad-115-1-rad5",
-    "rad-115-1-rad6",
-    "rad-115-2-rad1",
-    "rad-115-2-rad2",
-    "rad-115-2-rad3",
-    "rad-115-2-rad4",
-    "rad-115-2-rad5",
-    "rad-115-2-rad6"
-   ]
-  },
   {
    "name": "114 年醫事放射師",
    "pids": [
