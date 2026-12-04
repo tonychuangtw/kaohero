@@ -35735,6 +35735,68 @@
    "at": "2026-12-04"
   }
  ],
+ "vet-106-1-vet2": [
+  {
+   "n": 2,
+   "reason": "分布容積×同一時點的血漿濃度＝當時體內藥量。要把它換算成投藥劑量，還需知道生體可利用率及採樣前是否已有消除；題幹缺少這些條件。",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 8,
+   "reason": "A符合鈣通道α₂δ次單元的線索，但gabapentin是GABA的結構類似物，不是GABA受體致效劑。沒有選項同時符合兩項條件。[Gabapentin仿單〈作用機轉〉](https://dailymed.nlm.nih.gov/dailym",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 23,
+   "reason": "A的atenolol與B的sotalol都能阻斷心臟β受體、降低交感神經刺激，也都用於治療心律不整。Sotalol另有阻斷鉀通道的作用，仍符合題意。",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 27,
+   "reason": "A的diphenhydramine可預防犬的動暈性嘔吐，但H1受體拮抗劑對貓的動暈症無可靠效果。題幹將犬、貓合併，不能支持A為兩者共同的最佳選擇。[《Merck Veterinary Manual》〈Motion Sickness in A",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 41,
+   "reason": "D所稱高血鉀有誤，醛固酮會促進排鉀。B把氯離子與鉀、氫一併列為增加排除也有誤，氯通常隨鈉重吸收。至少B、D兩項可選。",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 44,
+   "reason": "天然somatostatin的作用廣泛，會同時抑制多種激素，符合C。它也是口服易受分解、生體可利用率極低的胜肽，A同樣構成臨床使用限制。",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 52,
+   "reason": "D的單環β-內醯胺類可單獨治療敏感革蘭氏陰性菌感染。B的sulbactam也有單獨治療鮑氏不動桿菌感染的臨床紀錄，題幹未限定菌種。[Sulbactam單藥治療研究](https://pubmed.ncbi.nlm.nih.gov/10052",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 57,
+   "reason": "A確實有誤，永久著色的高風險期是牙齒發育期。但D將minocycline也排除於潛在腎毒性之外，與獸醫手冊對腎功能不全動物僅列doxycycline為例外的說明不符，無法判為唯一錯項。[《Merck Veterinary Manual》〈T",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 63,
+   "reason": "B的idoxuridine與D的ganciclovir都可局部治療疱疹性角膜炎；ganciclovir眼用凝膠已有此適應症。[美國眼科醫學會疱疹性角膜炎治療指引](https://www.aao.org/education/clinical",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 67,
+   "reason": "A的fluconazole與C的flucytosine均可有抑真菌作用，且都有口服及靜脈劑型。題幹未限定地區或其他能區分兩者的條件。[歐洲藥品管理局flucytosine劑型清單](https://www.ema.europa.eu/en/",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 69,
+   "reason": "C的clindamycin可治療貓弓蟲症，但A的toltrazuril也可減少患貓排出卵囊。題幹把治療與抑制排囊並列，無法據此排除A。[《Merck Veterinary Manual》〈Toxoplasmosis in Animals〉]",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 77,
+   "reason": "C的methoxychlor與A的cypermethrin都會分布至脂肪，且methoxychlor也可快速代謝。題幹未限定物種、暴露及採樣時間，無法可靠判定何者殘留最多或最久。[Methoxychlor毒物動力學](https://www",
+   "at": "2026-12-04"
+  }
+ ],
  "vet-106-1-vet4": [
   {
    "n": 13,
