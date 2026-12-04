@@ -1,10 +1,14 @@
-STATUS: in-progress
+STATUS: blocked
 OBJECTIVE: Tony 12/03 TG 1629「再往下接著寫還沒開發的. 切CODEX後5線同時跑. 我要燒CODEX的額度. 明早有reset」：補收醫事類 8 種（醫事放射師、呼吸治療師、獸醫師、助產師、驗光師、語言治療師、聽力師、牙體技術師）810 卷，codex 5 條寫詳解；另 A／B／C 舊案照舊（B 四平台帳號待核對）
 NEXT_ACTION: exp-worker（codex、EXP_PAR=5）在寫 med5 的卷，rad 先、再 rt／vet／mid／opt／slp／aud／dtt；只在完工通知或 log 停滯 >90 分時看一次 tail ~/.claude/exp-worker.log；codex 撞週限就停著等 reset，不自動換 Claude
 VALIDATION: node test/test.js 全過（KH_NOHOLD=1 也要過）；tail ~/.claude/exp-worker.log 有在寫卷；上架後新考試頁 200
-BLOCKERS: 無（12/04 12:46 Tony 重置 codex，5 條重啟；剩 442 卷）
+BLOCKERS: 等 exp-worker（codex 5 條，背景自跑）寫完 med5 剩約 378 卷；收工由母程式回報 TG，寫完的組由 daily-release 每天上架，本線不用喚醒
 PATHS: med5 工作目錄 ~/exam-pdfs/med5（inv-full.json 原始、inv.json 已剔除「相當高考」類科與 106111／106060；fixes.json 手修題幹；tools/figfix.py 補圖）；gen_bank.py 新 spec rad／rt／vet／mid／opt／slp／aud／dtt；消防 ~/exam-pdfs/fire；社工師 ~/exam-pdfs/sw；企劃頁 https://tony-plans.pages.dev/kaohero/daily-update ；tools/daily-release.sh、release-queue.json、release-next.js、moex-watch.py
-UPDATED: 2026-12-04 12:47（台北）
+UPDATED: 2026-12-04 14:50（台北）
+
+## 2026-12-04 14:50 喚醒檢查
+
+- exp-worker active、5 條正常寫卷（14:48 最後一卷 mid-115-2-mid3），剩約 378 卷；exp-worker.failed 24 筆都已被後續重試寫完（缺的是有理由跳過）。改 blocked 等完工，不輪詢。
 
 ## 2026-12-04 04:15 codex 週限停下、第 1 條問題
 
