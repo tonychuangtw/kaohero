@@ -35688,6 +35688,38 @@
    "at": "2026-09-17"
   }
  ],
+ "vet-105-2-vet2": [
+  {
+   "n": 13,
+   "reason": "犬的研究顯示，嗎啡催吐涉及類鴉片及組織胺途徑，無法可靠判定主要由 D₂ 受體活化所致。由 D₂ 受體催吐的典型藥物是 apomorphine，與題幹的 morphine 不同。[犬嗎啡催吐機轉研究](https://pubmed.ncbi.",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 25,
+   "reason": "D 的 chlorothiazide 可升高血糖，但 A 的 acetazolamide 也有升高血糖的紀錄。題目只問何者會加重病況，未限定最典型的藥物，無法排除 A。[Acetazolamide 仿單之血糖注意事項](https://da",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 28,
+   "reason": "A 對應早期「含鉻耐糖因子」假說，但釀酒酵母分離研究可將耐糖活性與含鉻部分分開，無法把鉻寫成已確立的活性成分。[釀酒酵母耐糖因子與鉻的分離研究](https://pubmed.ncbi.nlm.nih.gov/6358409/)",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 29,
+   "reason": "C 的 cyproheptadine 符合，但 B 的 hydroxyzine 同樣阻斷 H₁ 受體，且實驗顯示可抑制血清素 5-HT₃A 受體。題幹未限定血清素受體亞型或臨床用途，答案不唯一。[Hydroxyzine 的血清素受體功能研究",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 54,
+   "reason": "題目要求選錯誤敘述，但 D 在化學分類上也成立。Amphotericin B 是多烯大環內酯抗黴菌抗生素，不能僅因其臨床歸類為抗黴菌藥，就否定它具有大環內酯結構。[PubChem〈Amphotericin B〉](https://pubch",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 57,
+   "reason": "C 的 sulfasalazine 可用於部分結腸炎，主要療效來自結腸內釋出的 5-胺基水楊酸抑制發炎。題幹指定治療細菌感染，卻未提供病原或藥敏資料，無法據此選出最適抗菌藥。[Merck Veterinary Manual〈Colitis ",
+   "at": "2026-12-04"
+  }
+ ],
  "vet-105-2-vet3": [
   {
    "n": 1,
