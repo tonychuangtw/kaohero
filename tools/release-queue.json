@@ -1587,6 +1587,23 @@
     "vet-106-2-vet5",
     "vet-106-2-vet6"
    ]
+  },
+  {
+   "name": "105 年獸醫師",
+   "pids": [
+    "vet-105-1-vet1",
+    "vet-105-1-vet2",
+    "vet-105-1-vet3",
+    "vet-105-1-vet4",
+    "vet-105-1-vet5",
+    "vet-105-1-vet6",
+    "vet-105-2-vet1",
+    "vet-105-2-vet2",
+    "vet-105-2-vet3",
+    "vet-105-2-vet4",
+    "vet-105-2-vet5",
+    "vet-105-2-vet6"
+   ]
   }
  ],
  "done": [
@@ -1737,23 +1754,6 @@
   }
  ],
  "preparing": [
-  {
-   "name": "105 年獸醫師",
-   "pids": [
-    "vet-105-1-vet1",
-    "vet-105-1-vet2",
-    "vet-105-1-vet3",
-    "vet-105-1-vet4",
-    "vet-105-1-vet5",
-    "vet-105-1-vet6",
-    "vet-105-2-vet1",
-    "vet-105-2-vet2",
-    "vet-105-2-vet3",
-    "vet-105-2-vet4",
-    "vet-105-2-vet5",
-    "vet-105-2-vet6"
-   ]
-  },
   {
    "name": "104 年獸醫師",
    "pids": [
