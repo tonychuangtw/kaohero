@@ -1905,6 +1905,21 @@
     "opt-108-2-opt4",
     "opt-108-2-opt5"
    ]
+  },
+  {
+   "name": "107 年驗光師",
+   "pids": [
+    "opt-107-1-opt1",
+    "opt-107-1-opt2",
+    "opt-107-1-opt3",
+    "opt-107-1-opt4",
+    "opt-107-1-opt5",
+    "opt-107-2-opt1",
+    "opt-107-2-opt2",
+    "opt-107-2-opt3",
+    "opt-107-2-opt4",
+    "opt-107-2-opt5"
+   ]
   }
  ],
  "done": [
@@ -2055,21 +2070,6 @@
   }
  ],
  "preparing": [
-  {
-   "name": "107 年驗光師",
-   "pids": [
-    "opt-107-1-opt1",
-    "opt-107-1-opt2",
-    "opt-107-1-opt3",
-    "opt-107-1-opt4",
-    "opt-107-1-opt5",
-    "opt-107-2-opt1",
-    "opt-107-2-opt2",
-    "opt-107-2-opt3",
-    "opt-107-2-opt4",
-    "opt-107-2-opt5"
-   ]
-  },
   {
    "name": "106 年驗光師",
    "pids": [
