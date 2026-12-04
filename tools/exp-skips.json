@@ -35688,6 +35688,63 @@
    "at": "2026-09-17"
   }
  ],
+ "vet-106-2-vet2": [
+  {
+   "n": 6,
+   "reason": "A 的有效濃度指標轉檔缺字，試卷只顯示 EC，原題為 EC₅₀。[考選部原卷第 6 題](https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=314&code=106100&q=",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 7,
+   "reason": "零階排除須有代謝途徑飽和等條件。僅憑物種及代謝較慢，無法判定主要遵循零階；貓也能將水楊酸與葡萄醣醛酸結合。[貓水楊酸代謝資料](https://pmc.ncbi.nlm.nih.gov/articles/PMC3811070/)",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 13,
+   "reason": "C 的化學式轉檔毀損。原題為 CO₂，所提供的 CO 是另一種氣體，會改變選項的實質意義。[考選部原卷第 13 題](https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=314&",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 26,
+   "reason": "A 的 cyproheptadine 可拮抗血清素受體，B 的 hydroxyzine 也有抑制血清素受體的實驗證據。題幹未限定受體亞型或主要臨床用途，故無法排除 B。[Hydroxyzine 對 5-HT₃A 受體的研究](https:/",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 39,
+   "reason": "A 將 ketoprofen 列為選擇性 COX 抑制劑有誤，但 B 所稱阻斷白三烯 B₄ 合成也欠缺一致的活體證據，不能將 B 解釋為普遍成立。[獸醫藥理學會 ketoprofen 專論](https://cdn.ymaws.com/ww",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 41,
+   "reason": "題幹要區分兩種受體亞型，但轉檔將原題的 AT₁ 變成 AT，遺失指定考點的下標。[考選部原卷第 41 題](https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=314&code=",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 42,
+   "reason": "題幹遺失 H₂ 的下標。若只寫「H-抗組織胺」，A 可適用於 H₁ 抗組織胺，C 也正確，無法唯一作答。[考選部原卷第 42 題](https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 58,
+   "reason": "血液與黏液均可降低碘伏活性。獸醫消毒比較表將碘伏在有機物中的效果列為差，題目也未限定配方及污染量，無法可靠支持 C 較強。[獸醫診斷檢體安全指引，消毒劑比較表](https://selectagents.gov/resources/docs",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 70,
+   "reason": "A、C 兩個藥名在轉檔中毀損。考選部原卷分別為 lasalocid 與 robenidine，所提供的選項寫成 lasaloid 與 robendine。[考選部原卷第 70 題](https://wwwq.moex.gov.tw/exam",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 73,
+   "reason": "題幹將作用方向寫反。Levamisole、pyrantel 與 morantel 會引起持續去極化，並非阻止去極化。按原文判斷，無法唯一選出 A。",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 78,
+   "reason": "鳥類對 α-naphthylthiourea 的敏感性缺乏足以和題列三類哺乳動物排序的比較資料，無法可靠證明禽類最不敏感。[加拿大野生動物署毒理資料](https://publications.gc.ca/collections/colle",
+   "at": "2026-12-04"
+  }
+ ],
  "vet-106-2-vet3": [
   {
    "n": 2,
