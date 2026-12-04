@@ -1800,6 +1800,21 @@
     "mid-103-2-mid4",
     "mid-103-2-mid5"
    ]
+  },
+  {
+   "name": "102 年助產師",
+   "pids": [
+    "mid-102-1-mid1",
+    "mid-102-1-mid2",
+    "mid-102-1-mid3",
+    "mid-102-1-mid4",
+    "mid-102-1-mid5",
+    "mid-102-2-mid1",
+    "mid-102-2-mid2",
+    "mid-102-2-mid3",
+    "mid-102-2-mid4",
+    "mid-102-2-mid5"
+   ]
   }
  ],
  "done": [
@@ -1950,21 +1965,6 @@
   }
  ],
  "preparing": [
-  {
-   "name": "102 年助產師",
-   "pids": [
-    "mid-102-1-mid1",
-    "mid-102-1-mid2",
-    "mid-102-1-mid3",
-    "mid-102-1-mid4",
-    "mid-102-1-mid5",
-    "mid-102-2-mid1",
-    "mid-102-2-mid2",
-    "mid-102-2-mid3",
-    "mid-102-2-mid4",
-    "mid-102-2-mid5"
-   ]
-  },
   {
    "name": "115 年驗光師",
    "pids": [
