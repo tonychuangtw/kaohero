@@ -129,7 +129,16 @@ ${left}（範圍 ${MATCH}）"
   exit 0
 fi
 
+codex_hold() { [ "$ENGINE" = codex ] && ! "${EXP_CODEX_HOLD_OK:-$HOME/TelegramClaude/claude-shared/tools/codex-hold-ok.sh}" >/dev/null 2>&1; }   # codex 週額度 98% 存檔暫停中？
 wait_quota() {   # 額度守門：session-limit 暫停中或 paused-until 未到就等，不要在撞頂時空轉燒重試
+  # codex：主線 codex-limit-alert.sh 到 98% 會寫暫停檔並把 runner 上跑到一半的 codex 停掉（2026-12-04 TG 4701：
+  # 線都存檔停了，這支 5 條平行沒看暫停檔，7 分鐘把最後 2% 燒完）。暫停中就等，重置或 Tony 解除後自己接著寫。
+  local held=0
+  while codex_hold; do
+    [ "$held" = 0 ] && { log "wait codex 週額度暫停（$("${EXP_CODEX_HOLD_OK:-$HOME/TelegramClaude/claude-shared/tools/codex-hold-ok.sh}" 2>/dev/null)）"; held=1; }
+    [ -f "$STOP" ] && return 0
+    sleep 300
+  done
   [ "$ENGINE" = claude ] || return 0            # 這兩個記號是本機 Claude 訂閱的額度，agy／deepseek／openai 不受影響
   while :; do
     local until_ts; until_ts=$(cat "$PAUSED" 2>/dev/null || echo 0)
@@ -264,6 +273,12 @@ PY
     [ "$DRY" = 1 ] && break
     consec_fail=$((consec_fail+1)); [ "$consec_fail" -ge 6 ] && { report "⚠️ $(now) 詳解 worker 連續 6 次撞額度／連線問題，先停。查 ~/.claude/exp-worker.log"; break; }
     sleep 1800; continue
+  fi
+  # codex 週額度暫停：跑到一半被主線停掉的那卷不算失敗，回頭等（wait_quota），解除後重寫
+  if [ ! -s "$T/patch.json" ] && [ ! -s "$T/skip.json" ] && codex_hold; then
+    log "$pid 被 codex 週額度暫停中斷（rc=$rc ${secs}s），不算失敗，等解除後重寫"
+    [ "$DRY" = 1 ] && break
+    [ "$ONCE" = 1 ] && break; continue
   fi
   if [ ! -s "$T/patch.json" ] && [ ! -s "$T/skip.json" ]; then
     log "$pid 失敗：模型沒寫 patch/skip（rc=$rc $usage ${secs}s）$(tail -c 200 "$T/err.txt" | tr '\n' ' ')"
