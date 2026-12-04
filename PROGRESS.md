@@ -1,10 +1,14 @@
-STATUS: in-progress
+STATUS: paused
 OBJECTIVE: 依 Tony 12/04 19:28 指示，語言治療師詳解寫完後暫停。
-NEXT_ACTION: exp-worker 僅續寫 ^slp-，待寫歸零後停；後續類科等 Tony 指示。
+NEXT_ACTION: 詳解批次已暫停，等 Tony 指示再續寫其他類科。
 VALIDATION: node tools/exp-next.js --match "^slp-" 回報剩 0 卷，核對 brain 的 exp-worker 已收工。
-BLOCKERS: 19:28 核對 102 年 6 卷共 479 題待寫。
+BLOCKERS: 無。
 PATHS: med5 工作目錄 ~/exam-pdfs/med5（inv-full.json 原始、inv.json 已剔除「相當高考」類科與 106111／106060；fixes.json 手修題幹；tools/figfix.py 補圖）；gen_bank.py 新 spec rad／rt／vet／mid／opt／slp／aud／dtt；消防 ~/exam-pdfs/fire；社工師 ~/exam-pdfs/sw；企劃頁 https://tony-plans.pages.dev/kaohero/daily-update ；tools/daily-release.sh、release-queue.json、release-next.js、moex-watch.py
-UPDATED: 2026-12-04 19:29（台北）
+UPDATED: 2026-12-04 19:46（台北）
+
+## 2026-12-04 語言治療師完成，暫停詳解
+
+102～115 年 84 卷均無待寫題，14 組已排入待上架。最後 6 卷寫入 430 題、49 題附理由跳過。19:45 brain 的 exp-worker 成功退出，範圍保留 ^slp-（kaohero-slp.conf）。
 
 ## 2026-12-04 14:50 喚醒檢查
 
