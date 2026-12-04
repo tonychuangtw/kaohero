@@ -35688,6 +35688,38 @@
    "at": "2026-09-17"
   }
  ],
+ "vet-105-1-vet2": [
+  {
+   "n": 31,
+   "reason": "B、D 均可成立。維生素 B₁₂ 缺乏可造成造血異常及神經病變，維生素 E 缺乏也可造成溶血性貧血及神經缺損。題幹未指明貧血型態或物種。[《Merck Manual》「維生素 E 缺乏」](https://www.merckmanuals.",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 32,
+   "reason": "B 可預防犬動暈引起的嘔吐，但「預先給藥效果較佳」不足以支持題幹的「必須預先投藥才有藥效」，且題幹未限定動暈情境。[《Merck Veterinary Manual》「動物的動暈症」](https://www.merckvetmanual.",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 42,
+   "reason": "題幹未限定為抗發炎機制。D 雖不屬於典型抗發炎途徑，但實驗證實 dexamethasone 可增加腎小管細胞的 Na⁺/K⁺-ATPase 活性，無法概括排除這項藥理作用。[腎小管細胞原始研究](https://pubmed.ncbi.nl",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 56,
+   "reason": "A、B 均有眼科製劑紀錄。除 sulfacetamide 外，sulfisoxazole diolamine 也曾製成 Gantrisin 眼藥膏，題幹未限定為現售品項。[美國聯邦公報的眼藥膏紀錄](https://www.govinfo.",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 58,
+   "reason": "可確認 benzalkonium chloride 在軟水中對魚的毒性較強，但查得的升溫資料描述消毒活性，未直接比較高溫與低溫軟水中的魚體毒性，無法可靠區分 B、C。[《The Veterinary Formulary》「魚類用藥：Benz",
+   "at": "2026-12-04"
+  },
+  {
+   "n": 78,
+   "reason": "D 按字面可成立：atropine 確能阻斷蕈毒鹼型膽鹼反應，但對菸鹼型反應無效。A、B 將固定間隔補藥或達到阿托品化後續藥寫成必須，也與按臨床反應調整的原則衝突。[《Merck Veterinary Manual》「動物有機磷中毒」](h",
+   "at": "2026-12-04"
+  }
+ ],
  "vet-105-1-vet4": [
   {
    "n": 27,
