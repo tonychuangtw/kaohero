@@ -1755,6 +1755,21 @@
     "mid-106-2-mid4",
     "mid-106-2-mid5"
    ]
+  },
+  {
+   "name": "105 年助產師",
+   "pids": [
+    "mid-105-1-mid1",
+    "mid-105-1-mid2",
+    "mid-105-1-mid3",
+    "mid-105-1-mid4",
+    "mid-105-1-mid5",
+    "mid-105-2-mid1",
+    "mid-105-2-mid2",
+    "mid-105-2-mid3",
+    "mid-105-2-mid4",
+    "mid-105-2-mid5"
+   ]
   }
  ],
  "done": [
@@ -1905,21 +1920,6 @@
   }
  ],
  "preparing": [
-  {
-   "name": "105 年助產師",
-   "pids": [
-    "mid-105-1-mid1",
-    "mid-105-1-mid2",
-    "mid-105-1-mid3",
-    "mid-105-1-mid4",
-    "mid-105-1-mid5",
-    "mid-105-2-mid1",
-    "mid-105-2-mid2",
-    "mid-105-2-mid3",
-    "mid-105-2-mid4",
-    "mid-105-2-mid5"
-   ]
-  },
   {
    "name": "104 年助產師",
    "pids": [
