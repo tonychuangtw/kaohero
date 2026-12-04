@@ -151,7 +151,7 @@ run_model() {   # $1=prompt 檔（本機）  $2=out.json 落點（本機）；pa
   if [ "$ENGINE" = codex ]; then
     ssh "${SSHOPT[@]}" "$AGY_HOST" "mkdir -p $AGY_T" || return 1
     scp -q "${SSHOPT[@]}" "$pf" "$AGY_HOST:$AGY_T/prompt.md" || return 1
-    timeout 2500 ssh "${SSHOPT[@]}" "$AGY_HOST" "export PATH=\$HOME/.npm-global/bin:\$HOME/bin:\$PATH; python3 $AGY_ROOT/tools/exp-codex.py $AGY_T/prompt.md $AGY_T" > "$of" 2>> "$T/err.txt"
+    timeout 3700 ssh "${SSHOPT[@]}" "$AGY_HOST" "export PATH=\$HOME/.npm-global/bin:\$HOME/bin:\$PATH; python3 $AGY_ROOT/tools/exp-codex.py $AGY_T/prompt.md $AGY_T" > "$of" 2>> "$T/err.txt"
     rc=$?
     [ "$rc" = 0 ] || return "$rc"
     scp -q "${SSHOPT[@]}" "$AGY_HOST:$AGY_T/patch.json" "$AGY_HOST:$AGY_T/skip.json" "$T/" || return 1
