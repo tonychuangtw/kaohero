@@ -307,7 +307,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad3'] = {
     "通量增益＝輸出可見光的光子數／輸入X光的光子數²"
    ],
    "a": 1,
-   "fig": "img/q/106020_309_33_21.webp"
+   "fig": "img/q/106020_309_33_21.webp",
+   "exp": "✅ (B) 本題以入射 X 光光子為基準。輸出可見光光子數除以輸入 X 光光子數，即可算出每個入射光子平均產生多少個可見光光子。\n❌ (A) 分子與分母顛倒，算出的是通量增益的倒數。\n❌ (C) 兩者相乘無法表示每個入射光子的平均輸出量。\n❌ (D) 若輸入與輸出都加倍，增益應維持相同。將分母平方會使算出的增益減半。\n📚 出處：《Principles and Applications of Radiological Physics》第 35 章〈The fluoroscopic image〉[第 35.3 節「The image intensifier」](https://radiologykey.com/the-fluoroscopic-image/)"
   },
   {
    "n": 22,
