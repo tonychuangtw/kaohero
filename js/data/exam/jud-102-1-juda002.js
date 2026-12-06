@@ -611,7 +611,8 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
     "Even before we can truly forgive others, it will be hard for us to forget the hateful things they did to us."
    ],
    "a": 1,
-   "fig": "img/q/102120_301_0105_43.webp"
+   "fig": "img/q/102120_301_0105_43.webp",
+   "exp": "✅ (B) 原句說，若缺乏寬容的天性，記性差對寬恕與忘懷也幫不上多少忙。「unless」意為「除非」，保留了寬容這項關鍵條件。\n❌ (A) 只說光靠記性差還不夠，沒有說明還需要寬容的天性，語意較籠統。\n❌ (C) 「work hand in hand」表示兩者相輔相成，原句只談缺乏寬容時，記性差的幫助有限。\n❌ (D) 「before」把重點轉為寬恕與忘懷的先後，原句沒有比較兩者的時間順序。\n📚 出處：英文句意改寫／「without」與「unless」表達否定條件"
   },
   {
    "n": 44,
