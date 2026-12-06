@@ -195,7 +195,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad2'] = {
    ],
    "a": 3,
    "fig": "img/q/107100_309_22_13.webp",
-   "needfig": true
+   "needfig": true,
+   "exp": "✅ (D) 電子通量相同時，劑量比等於依電子能譜平均的質量碰撞阻止本領比。由假體換算到水，水在分子：D_water＝D_med × (S̄/ρ)_water／(S̄/ρ)_med。\n❌ (A) 質量能量吸收係數用於將光子能量通量換算為碰撞克馬，本題給的是電子通量。\n❌ (B) L̄/ρ 是限制質量碰撞阻止本領，排除轉移給高於截止能量之次級電子的能量。本題採用非限制值。\n❌ (C) 質量衰減係數描述光子因交互作用而移出原射束的程度，無法據此求得電子沿途沉積的能量。\n📚 出處：[IAEA《Radiation Oncology Physics》第 2 章〈Dosimetric Principles, Quantities and Units〉](https://www-pub.iaea.org/mtcd/publications/pdf/pub1196_web.pdf#page=95)"
   },
   {
    "n": 14,
