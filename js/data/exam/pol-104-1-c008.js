@@ -693,33 +693,31 @@ window.APP_EXAM_PAPERS['pol-104-1-c008'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "elegant",
+    "interesting",
+    "effective",
+    "impressive"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104070_601_0208_49.webp",
-   "exp": "✅ (C) effective 意為「有效的」。前文說明將個人檔案設為私密可保護資訊僅限好友瀏覽，「Although this is effective, it is not perfect（雖然有效，但並不完美）」，完全符合句意轉折。\n❌ (A) elegant 意為「優雅的、高雅的」，不能用以描述網路隱私設定之防護成效。\n❌ (B) interesting 意為「有趣的」，與文章討論防止網路掠奪者之防護成效無關。\n❌ (D) impressive 意為「令人印象深刻的」，非指隱私保護措施之實質防護功能。\n📚 出處：克漏字測驗與英文核心字彙（形容詞 effective 之用法）。"
+   "exp": "✅ (C) effective 意為「有效的」。前文說明將個人檔案設為私密可保護資訊僅限好友瀏覽，「Although this is effective, it is not perfect（雖然有效，但並不完美）」，完全符合句意轉折。\n❌ (A) elegant 意為「優雅的、高雅的」，不能用以描述網路隱私設定之防護成效。\n❌ (B) interesting 意為「有趣的」，與文章討論防止網路掠奪者之防護成效無關。\n❌ (D) impressive 意為「令人印象深刻的」，非指隱私保護措施之實質防護功能。\n📚 出處：克漏字測驗與英文核心字彙（形容詞 effective 之用法）。",
+   "psg": "Of all the websites, one that has attracted attention recently is myspace.com. Most of this attention has come from the media and tells every reason why the website should be shut down. The threat of Internet predators is indeed a tough reality, but shutting down the site is not the answer. If myspace.com were shut down, another site would quickly take its place. Therefore, the right way is to teach teens how to use the site safely and educate them about who may be predators and how to avoid them. The key to 47 safe on the Internet is to make sure that your profile is secure. The simplest way is to change the privacy setting on your profile to “private”, which protects your information 48 only the people on your friend list can view it. Although this is 49 , it is not perfect. Predators can find ways to view your profile if they really want to, 50 through hacking in or figuring out their way onto your friend list. Thus, you should never post too much personal information. Some people actually post their home and school addresses, date of birth, and so on, often letting predators know exactly where they should go and when."
   },
   {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 50 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "if",
+    "whether",
+    "however",
+    "whatever"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104070_601_0208_50.webp",
-   "exp": "✅ (B) whether 與後方之 or 形成相關連接詞「whether A or B」，表示「無論是……或是……」，指「無論是透過駭入或是設法混入好友名單」，文法與語意皆完全相符。\n❌ (A) if 意為「如果、是否」，引導名詞子句時通常不與介系詞片語及 or 搭配表示「無論是……或是……」之選擇列舉。\n❌ (C) however 意為「然而」，為轉折副詞，無法在此引導兩個對等介系詞片語之選擇結構。\n❌ (D) whatever 意為「無論什麼」，為關係代名詞或形容詞，後方須接名詞或子句，無法直接接介系詞片語 through...。\n📚 出處：克漏字測驗與英文文法（相關連接詞 whether... or... 之用法）。"
+   "exp": "✅ (B) whether 與後方之 or 形成相關連接詞「whether A or B」，表示「無論是……或是……」，指「無論是透過駭入或是設法混入好友名單」，文法與語意皆完全相符。\n❌ (A) if 意為「如果、是否」，引導名詞子句時通常不與介系詞片語及 or 搭配表示「無論是……或是……」之選擇列舉。\n❌ (C) however 意為「然而」，為轉折副詞，無法在此引導兩個對等介系詞片語之選擇結構。\n❌ (D) whatever 意為「無論什麼」，為關係代名詞或形容詞，後方須接名詞或子句，無法直接接介系詞片語 through...。\n📚 出處：克漏字測驗與英文文法（相關連接詞 whether... or... 之用法）。",
+   "psg": "Of all the websites, one that has attracted attention recently is myspace.com. Most of this attention has come from the media and tells every reason why the website should be shut down. The threat of Internet predators is indeed a tough reality, but shutting down the site is not the answer. If myspace.com were shut down, another site would quickly take its place. Therefore, the right way is to teach teens how to use the site safely and educate them about who may be predators and how to avoid them. The key to 47 safe on the Internet is to make sure that your profile is secure. The simplest way is to change the privacy setting on your profile to “private”, which protects your information 48 only the people on your friend list can view it. Although this is 49 , it is not perfect. Predators can find ways to view your profile if they really want to, 50 through hacking in or figuring out their way onto your friend list. Thus, you should never post too much personal information. Some people actually post their home and school addresses, date of birth, and so on, often letting predators know exactly where they should go and when."
   }
  ]
 };

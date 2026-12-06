@@ -624,31 +624,29 @@ window.APP_EXAM_PAPERS['gao-110-1-p002'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "ban",
+    "spin",
+    "curse",
+    "fund"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/110090_401_0106_44.webp"
+   "psg": "France’s environment minister, Barbara Pompili, said in a recent news conference that bears, tigers, elephants and other wild animals will no longer be allowed in traveling circuses in the coming years. 41 , the minister said that starting immediately, France’s three marine parks will no longer be able to bring in or breed dolphins and killer whales. “It is time to open a new era in our relationship with these wild animals,” Ms. Pompili said, arguing that animal 42 is a priority. She said the measures will also bring an end to mink farming, in 43 animals are raised for their fur. The 44 does not apply to wild animals in other permanent shows and in zoos. The French government will 45 an aid package of more than 8 million euros to help animal shows transition to a new business model. In France, many cities already do not allow circuses with wild animal shows to pitch their tents."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "rescue",
+    "interfere",
+    "dismiss",
+    "provide"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/110090_401_0106_45.webp"
+   "psg": "France’s environment minister, Barbara Pompili, said in a recent news conference that bears, tigers, elephants and other wild animals will no longer be allowed in traveling circuses in the coming years. 41 , the minister said that starting immediately, France’s three marine parks will no longer be able to bring in or breed dolphins and killer whales. “It is time to open a new era in our relationship with these wild animals,” Ms. Pompili said, arguing that animal 42 is a priority. She said the measures will also bring an end to mink farming, in 43 animals are raised for their fur. The 44 does not apply to wild animals in other permanent shows and in zoos. The French government will 45 an aid package of more than 8 million euros to help animal shows transition to a new business model. In France, many cities already do not allow circuses with wild animal shows to pitch their tents."
   },
   {
    "n": 46,

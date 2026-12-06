@@ -654,81 +654,76 @@ window.APP_EXAM_PAPERS['pol-109-1-c015'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "in abundance",
+    "on time",
+    "on board",
+    "in control"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/109070_604_0211_46.webp",
-   "exp": "✅ (C) on board 為固定介系詞片語，意為「在船／機／車上」，修飾乘客（passengers on board），指在易北河 5 號船上的八名乘客於碰撞中受傷。\n❌ (A) in abundance 意為「大量、充足」，副詞片語無法修飾受傷乘客搭乘該船之位置狀態。\n❌ (B) on time 意為「準時、按時」，與描述乘載於船隻之語意不符。\n❌ (D) in control 意為「在掌控之中、掌權」，不能用作修飾搭船乘客之介系詞片語。\n📚 出處：克漏字測驗；海事英文常見介系詞搭配。"
+   "exp": "✅ (C) on board 為固定介系詞片語，意為「在船／機／車上」，修飾乘客（passengers on board），指在易北河 5 號船上的八名乘客於碰撞中受傷。\n❌ (A) in abundance 意為「大量、充足」，副詞片語無法修飾受傷乘客搭乘該船之位置狀態。\n❌ (B) on time 意為「準時、按時」，與描述乘載於船隻之語意不符。\n❌ (D) in control 意為「在掌控之中、掌權」，不能用作修飾搭船乘客之介系詞片語。\n📚 出處：克漏字測驗；海事英文常見介系詞搭配。",
+   "psg": "A historic sailing ship has crashed just days after taking to the water following an extensive renovation project. The 121-foot Elbe No. 5 collided with the 466-foot Astrosprinter on the Elbe river near Hamburg, Germany. Eight passengers 46 the Elbe No. 5 were injured in the collision. They were rescued from the boat and taken to different local hospitals. Emergency services secured the ship because of fears of oil leaks and a rescue company will investigate the possibility of recovering the wreck. The cause of the crash is not yet known, but an investigation continues. The Hamburg Maritime Foundation, 47 owns the ship, released a statement on the accident. \"We are deeply saddened by the collision. Our thoughts are with the passengers and the members of the ship's crew who were hurt,\" 48 the statement. The Elbe No. 5 was built in 1883, making it the city's oldest fully wooden ship and it recently underwent significant renovation work. After decades as a pilot boat 49 larger ships into Hamburg's port, the Elbe No. 5 was used as a houseboat by an American journalist. In 2002, it was brought home to be used as a pleasure boat for tourists by the Hamburg Maritime Foundation. The renovation project was announced in September 2018. Just over a week later, the collision wrecked the historic vessel. Wolfgang Bentz, who was involved in the restoration, said that he had watched over the wreck after the accident and couldn't sleep all night. 50 , Bentz believes the Elbe No. 5 could sail again. \"It's made of wood and had some damage before,\" he said. \"Let's see what further damage is added in the rescue effort.\""
   },
   {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "that",
+    "which",
+    "where",
+    "what"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/109070_604_0211_47.webp",
-   "exp": "✅ (B) which 為關係代名詞，在此引導非限定關係子句（前有逗號），先行詞為專有名詞機構「漢堡海洋基金會」，which 在子句中擔任動詞 owns 之主詞。\n❌ (A) that 在英文文法中不得用於逗號後方的非限定關係子句。\n❌ (C) where 為關係副詞，後方須接結構完整之副詞子句，不可直接接動詞作主詞。\n❌ (D) what 本身即包含先行詞（相當於 the thing which），在此已有明確先行詞 Foundation，不可使用。\n📚 出處：克漏字測驗；英文非限定關係子句文法。"
+   "exp": "✅ (B) which 為關係代名詞，在此引導非限定關係子句（前有逗號），先行詞為專有名詞機構「漢堡海洋基金會」，which 在子句中擔任動詞 owns 之主詞。\n❌ (A) that 在英文文法中不得用於逗號後方的非限定關係子句。\n❌ (C) where 為關係副詞，後方須接結構完整之副詞子句，不可直接接動詞作主詞。\n❌ (D) what 本身即包含先行詞（相當於 the thing which），在此已有明確先行詞 Foundation，不可使用。\n📚 出處：克漏字測驗；英文非限定關係子句文法。",
+   "psg": "A historic sailing ship has crashed just days after taking to the water following an extensive renovation project. The 121-foot Elbe No. 5 collided with the 466-foot Astrosprinter on the Elbe river near Hamburg, Germany. Eight passengers 46 the Elbe No. 5 were injured in the collision. They were rescued from the boat and taken to different local hospitals. Emergency services secured the ship because of fears of oil leaks and a rescue company will investigate the possibility of recovering the wreck. The cause of the crash is not yet known, but an investigation continues. The Hamburg Maritime Foundation, 47 owns the ship, released a statement on the accident. \"We are deeply saddened by the collision. Our thoughts are with the passengers and the members of the ship's crew who were hurt,\" 48 the statement. The Elbe No. 5 was built in 1883, making it the city's oldest fully wooden ship and it recently underwent significant renovation work. After decades as a pilot boat 49 larger ships into Hamburg's port, the Elbe No. 5 was used as a houseboat by an American journalist. In 2002, it was brought home to be used as a pleasure boat for tourists by the Hamburg Maritime Foundation. The renovation project was announced in September 2018. Just over a week later, the collision wrecked the historic vessel. Wolfgang Bentz, who was involved in the restoration, said that he had watched over the wreck after the accident and couldn't sleep all night. 50 , Bentz believes the Elbe No. 5 could sail again. \"It's made of wood and had some damage before,\" he said. \"Let's see what further damage is added in the rescue effort.\""
   },
   {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 48 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "performed",
+    "had",
+    "talked",
+    "read"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/109070_604_0211_48.webp",
-   "exp": "✅ (D) read 在此作為不及物動詞，意為「（信件、告示、聲明等）寫道、內容為」，在新聞報導引述文字後常採倒裝形式「..., read the statement」。\n❌ (A) performed 意為「表演、執行」，無法用於引述文字內容後之引導動詞。\n❌ (B) had 意為「擁有、具有」，文法上不能置於引言後表示「聲明寫道」。\n❌ (C) talked 意為「說話、談論」，為不及物動詞且通常指人類言語交談，不能直接接引語聲明。\n📚 出處：克漏字測驗；新聞英文動詞 read 引述用法。"
+   "exp": "✅ (D) read 在此作為不及物動詞，意為「（信件、告示、聲明等）寫道、內容為」，在新聞報導引述文字後常採倒裝形式「..., read the statement」。\n❌ (A) performed 意為「表演、執行」，無法用於引述文字內容後之引導動詞。\n❌ (B) had 意為「擁有、具有」，文法上不能置於引言後表示「聲明寫道」。\n❌ (C) talked 意為「說話、談論」，為不及物動詞且通常指人類言語交談，不能直接接引語聲明。\n📚 出處：克漏字測驗；新聞英文動詞 read 引述用法。",
+   "psg": "A historic sailing ship has crashed just days after taking to the water following an extensive renovation project. The 121-foot Elbe No. 5 collided with the 466-foot Astrosprinter on the Elbe river near Hamburg, Germany. Eight passengers 46 the Elbe No. 5 were injured in the collision. They were rescued from the boat and taken to different local hospitals. Emergency services secured the ship because of fears of oil leaks and a rescue company will investigate the possibility of recovering the wreck. The cause of the crash is not yet known, but an investigation continues. The Hamburg Maritime Foundation, 47 owns the ship, released a statement on the accident. \"We are deeply saddened by the collision. Our thoughts are with the passengers and the members of the ship's crew who were hurt,\" 48 the statement. The Elbe No. 5 was built in 1883, making it the city's oldest fully wooden ship and it recently underwent significant renovation work. After decades as a pilot boat 49 larger ships into Hamburg's port, the Elbe No. 5 was used as a houseboat by an American journalist. In 2002, it was brought home to be used as a pleasure boat for tourists by the Hamburg Maritime Foundation. The renovation project was announced in September 2018. Just over a week later, the collision wrecked the historic vessel. Wolfgang Bentz, who was involved in the restoration, said that he had watched over the wreck after the accident and couldn't sleep all night. 50 , Bentz believes the Elbe No. 5 could sail again. \"It's made of wood and had some damage before,\" he said. \"Let's see what further damage is added in the rescue effort.\""
   },
   {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "was used to guide",
+    "used to guiding",
+    "was used guiding",
+    "used to guide"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/109070_604_0211_49.webp",
-   "exp": "✅ (D) used to guide 為過去分詞片語作後位修飾，相當於 which was used to guide，修飾名詞 a pilot boat（引導較大船隻入港之領港船）。\n❌ (A) was used to guide 含有限定動詞 was，在介系詞片語中缺乏關係代名詞而直接出現限定動詞，構成文法錯誤。\n❌ (B) used to guiding 表「習慣於引導」，船隻非有感知之生命體，語意不合。\n❌ (C) was used guiding 結構多出動詞 was 且動詞型態錯誤。\n📚 出處：克漏字測驗；分詞後位修飾與片語用法。"
+   "exp": "✅ (D) used to guide 為過去分詞片語作後位修飾，相當於 which was used to guide，修飾名詞 a pilot boat（引導較大船隻入港之領港船）。\n❌ (A) was used to guide 含有限定動詞 was，在介系詞片語中缺乏關係代名詞而直接出現限定動詞，構成文法錯誤。\n❌ (B) used to guiding 表「習慣於引導」，船隻非有感知之生命體，語意不合。\n❌ (C) was used guiding 結構多出動詞 was 且動詞型態錯誤。\n📚 出處：克漏字測驗；分詞後位修飾與片語用法。",
+   "psg": "A historic sailing ship has crashed just days after taking to the water following an extensive renovation project. The 121-foot Elbe No. 5 collided with the 466-foot Astrosprinter on the Elbe river near Hamburg, Germany. Eight passengers 46 the Elbe No. 5 were injured in the collision. They were rescued from the boat and taken to different local hospitals. Emergency services secured the ship because of fears of oil leaks and a rescue company will investigate the possibility of recovering the wreck. The cause of the crash is not yet known, but an investigation continues. The Hamburg Maritime Foundation, 47 owns the ship, released a statement on the accident. \"We are deeply saddened by the collision. Our thoughts are with the passengers and the members of the ship's crew who were hurt,\" 48 the statement. The Elbe No. 5 was built in 1883, making it the city's oldest fully wooden ship and it recently underwent significant renovation work. After decades as a pilot boat 49 larger ships into Hamburg's port, the Elbe No. 5 was used as a houseboat by an American journalist. In 2002, it was brought home to be used as a pleasure boat for tourists by the Hamburg Maritime Foundation. The renovation project was announced in September 2018. Just over a week later, the collision wrecked the historic vessel. Wolfgang Bentz, who was involved in the restoration, said that he had watched over the wreck after the accident and couldn't sleep all night. 50 , Bentz believes the Elbe No. 5 could sail again. \"It's made of wood and had some damage before,\" he said. \"Let's see what further damage is added in the rescue effort.\""
   },
   {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 50 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "In other words",
+    "However",
+    "Therefore",
+    "In no time"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/109070_604_0211_50.webp",
-   "exp": "✅ (B) However 意為「然而」，前句敘述參與修復者目睹船骸整夜憂慮失眠，後句轉折表達他深信該船仍有機會再次航行，前後文意具強烈轉折對比。\n❌ (A) In other words 意為「換句話說」，表同義改述，無法表達悲觀失眠與樂觀相信之轉折。\n❌ (C) Therefore 意為「因此」，表因果推論，與文意之轉折不符。\n❌ (D) In no time 意為「立刻、馬上」，屬於時間副詞片語，不能充當轉折連接副詞。\n📚 出處：克漏字測驗；篇章結構與轉折副詞。"
+   "exp": "✅ (B) However 意為「然而」，前句敘述參與修復者目睹船骸整夜憂慮失眠，後句轉折表達他深信該船仍有機會再次航行，前後文意具強烈轉折對比。\n❌ (A) In other words 意為「換句話說」，表同義改述，無法表達悲觀失眠與樂觀相信之轉折。\n❌ (C) Therefore 意為「因此」，表因果推論，與文意之轉折不符。\n❌ (D) In no time 意為「立刻、馬上」，屬於時間副詞片語，不能充當轉折連接副詞。\n📚 出處：克漏字測驗；篇章結構與轉折副詞。",
+   "psg": "A historic sailing ship has crashed just days after taking to the water following an extensive renovation project. The 121-foot Elbe No. 5 collided with the 466-foot Astrosprinter on the Elbe river near Hamburg, Germany. Eight passengers 46 the Elbe No. 5 were injured in the collision. They were rescued from the boat and taken to different local hospitals. Emergency services secured the ship because of fears of oil leaks and a rescue company will investigate the possibility of recovering the wreck. The cause of the crash is not yet known, but an investigation continues. The Hamburg Maritime Foundation, 47 owns the ship, released a statement on the accident. \"We are deeply saddened by the collision. Our thoughts are with the passengers and the members of the ship's crew who were hurt,\" 48 the statement. The Elbe No. 5 was built in 1883, making it the city's oldest fully wooden ship and it recently underwent significant renovation work. After decades as a pilot boat 49 larger ships into Hamburg's port, the Elbe No. 5 was used as a houseboat by an American journalist. In 2002, it was brought home to be used as a pleasure boat for tourists by the Hamburg Maritime Foundation. The renovation project was announced in September 2018. Just over a week later, the collision wrecked the historic vessel. Wolfgang Bentz, who was involved in the restoration, said that he had watched over the wreck after the accident and couldn't sleep all night. 50 , Bentz believes the Elbe No. 5 could sail again. \"It's made of wood and had some damage before,\" he said. \"Let's see what further damage is added in the rescue effort.\""
   }
  ]
 };

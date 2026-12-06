@@ -481,15 +481,13 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "He pioneered value investing beyond the US shores long before global investing became commonplace.He also taught me and others how to become investors by pursuing long-term goals and undervaluedsecurities.The most important lesson he taught me was to open my eyes to world opportunities.Most important of all, his greatest lesson was humility.30140-3034030740-30940",
+   "q": "依短文選出第 33 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "He pioneered value investing beyond the US shores long before global investing became commonplace.",
+    "He also taught me and others how to become investors by pursuing long-term goals and undervalued securities.",
+    "The most important lesson he taught me was to open my eyes to world opportunities.",
+    "Most important of all, his greatest lesson was humility."
    ],
-   "needfig": true,
-   "fig": "img/q/103120_201_0203_33.webp",
    "a": 0,
    "psg": "Sir John Templeton, a financial legend, was a great teacher and investor with a gentle and loving disposition. 33 His success lay in patiently waiting for prices to reach points of maximum pessimism. Initially, he led me into global emerging markets by asking me to manage the first Templeton fund. 34 Moreover, he taught us to open our mind to the world to find the best investment opportunities. More important, he showed us that to be successful in any endeavor, particularly investing, we need to keep an open mind and be willing to learn. His investment career spanned five decades. 35 Though he was famous as a financial-industry legend and visionary, we knew him as a man of strong principles and wisdom. He was also a loving father to his children and friend to all who worked with him. 36 Not only did he practice it himself, he also showed us that only through humility can we achieve great understanding.",
    "exp": "✅ (A) 先介紹坦伯頓早年便將價值投資拓展到美國以外，再用下句「His success」說明他如何耐心等候買點，由成就寫到成功原因。\n❌ (B) 「also taught」表示再補充一項教導，但首句才剛介紹他的身分與性格。\n❌ (C) 此句強調作者學會放眼世界，下句談的卻是坦伯頓如何掌握買點。\n❌ (D) 此處尚未列舉教誨，用「Most important of all」點出謙遜為時過早。\n📚 出處：英文篇章結構｜人物介紹與概述後的具體說明"
@@ -498,15 +496,13 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "He also taught me and others how to become investors by pursuing long-term goals and undervaluedsecurities.The most important lesson he taught me was to open my eyes to world opportunities.Most important of all, his greatest lesson was humility.In addition, his lifelong devotion was philanthropy.",
+   "q": "依短文選出第 34 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "He also taught me and others how to become investors by pursuing long-term goals and undervalued securities.",
+    "The most important lesson he taught me was to open my eyes to world opportunities.",
+    "Most important of all, his greatest lesson was humility.",
+    "In addition, his lifelong devotion was philanthropy."
    ],
-   "needfig": true,
-   "fig": "img/q/103120_201_0203_34.webp",
    "a": 0,
    "psg": "Sir John Templeton, a financial legend, was a great teacher and investor with a gentle and loving disposition. 33 His success lay in patiently waiting for prices to reach points of maximum pessimism. Initially, he led me into global emerging markets by asking me to manage the first Templeton fund. 34 Moreover, he taught us to open our mind to the world to find the best investment opportunities. More important, he showed us that to be successful in any endeavor, particularly investing, we need to keep an open mind and be willing to learn. His investment career spanned five decades. 35 Though he was famous as a financial-industry legend and visionary, we knew him as a man of strong principles and wisdom. He was also a loving father to his children and friend to all who worked with him. 36 Not only did he practice it himself, he also showed us that only through humility can we achieve great understanding.",
    "exp": "✅ (A) 前句說他先讓作者管理基金，本句用「also」補上他教人著眼長期目標、尋找價格被低估的證券，後句再以「Moreover」追加一項教導。\n❌ (B) 「放眼世界尋找機會」與下一句意思重複，使「Moreover」無法帶出新內容。\n❌ (C) 若已說謙遜是最重要的教誨，後文再用「More important」提升語氣便不順。\n❌ (D) 此處前後都談如何學習投資，插入慈善志業會打斷文意。\n📚 出處：英文篇章結構｜遞加連接詞與平行敘述"
@@ -515,15 +511,13 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "He also taught me and others how to become investors by pursuing long-term goals and undervaluedsecurities.Yet, his lifelong devotion was to spiritual concerns and philanthropy.Most important of all, his greatest lesson was humility.In addition, his lifelong devotion was philanthropy.",
+   "q": "依短文選出第 35 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "He also taught me and others how to become investors by pursuing long-term goals and undervalued securities.",
+    "Yet, his lifelong devotion was to spiritual concerns and philanthropy.",
+    "Most important of all, his greatest lesson was humility.",
+    "In addition, his lifelong devotion was philanthropy."
    ],
-   "needfig": true,
-   "fig": "img/q/103120_201_0203_35.webp",
    "a": 1,
    "psg": "Sir John Templeton, a financial legend, was a great teacher and investor with a gentle and loving disposition. 33 His success lay in patiently waiting for prices to reach points of maximum pessimism. Initially, he led me into global emerging markets by asking me to manage the first Templeton fund. 34 Moreover, he taught us to open our mind to the world to find the best investment opportunities. More important, he showed us that to be successful in any endeavor, particularly investing, we need to keep an open mind and be willing to learn. His investment career spanned five decades. 35 Though he was famous as a financial-industry legend and visionary, we knew him as a man of strong principles and wisdom. He was also a loving father to his children and friend to all who worked with him. 36 Not only did he practice it himself, he also showed us that only through humility can we achieve great understanding.",
    "exp": "✅ (B) 「Yet」承接長達五十年的投資生涯，轉而指出他畢生心繫精神生活與慈善，也引出下句「Though」所帶出的對照：世人看見金融傳奇，親友看見他的品格。\n❌ (A) 回頭補述投資教學，無法帶出下文對品格的描寫。\n❌ (C) 下句將從原則與智慧談起，此時點出謙遜，下文未立即承接。\n❌ (D) 「In addition」只表示增補，未能點出金融成就與內心志向之間的轉折。\n📚 出處：英文篇章結構｜轉折連接詞與讓步子句"
@@ -532,15 +526,13 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "The most important lesson he taught me was to open my eyes to world opportunities.Yet, his lifelong devotion was to spiritual concerns and philanthropy.Most important of all, his greatest lesson was humility.In addition, his lifelong devotion was philanthropy.",
+   "q": "依短文選出第 36 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "The most important lesson he taught me was to open my eyes to world opportunities.",
+    "Yet, his lifelong devotion was to spiritual concerns and philanthropy.",
+    "Most important of all, his greatest lesson was humility.",
+    "In addition, his lifelong devotion was philanthropy."
    ],
-   "needfig": true,
-   "fig": "img/q/103120_201_0203_36.webp",
    "a": 2,
    "psg": "Sir John Templeton, a financial legend, was a great teacher and investor with a gentle and loving disposition. 33 His success lay in patiently waiting for prices to reach points of maximum pessimism. Initially, he led me into global emerging markets by asking me to manage the first Templeton fund. 34 Moreover, he taught us to open our mind to the world to find the best investment opportunities. More important, he showed us that to be successful in any endeavor, particularly investing, we need to keep an open mind and be willing to learn. His investment career spanned five decades. 35 Though he was famous as a financial-industry legend and visionary, we knew him as a man of strong principles and wisdom. He was also a loving father to his children and friend to all who worked with him. 36 Not only did he practice it himself, he also showed us that only through humility can we achieve great understanding.",
    "exp": "✅ (C) 「humility」（謙遜）正是下句「he practice it」中「it」所指的品德。句末再次出現「humility」，說明他既親身實踐，也教人從謙遜中獲得理解。\n❌ (A) 放眼全球是前文的投資教誨，無法解釋末句為何重提謙遜。\n❌ (B) 精神生活與慈善是兩項志向，無法為下句的單數代名詞「it」提供明確指涉。\n❌ (D) 若「it」指慈善，下句後半便突然改談謙遜，兩個分句缺乏共同主題。\n📚 出處：英文篇章結構｜代名詞指涉與關鍵詞復現"
@@ -549,65 +541,61 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Look through the wine towards a source of light. Then tilt the glass slightly and look through it towards",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Check the color of wine first.",
+    "Close your eyes and concentrate: what do you smell?",
+    "Wine tasters use a rich vocabulary to describe wine.",
+    "Wine can be nervous, elegant, fleshy or round, and taste of vanilla, strawberry, and even cigars."
    ],
-   "needfig": true,
-   "fig": "img/q/103120_201_0203_37.webp",
    "a": 0,
-   "exp": "✅ (A) 空格後叫讀者先對光看酒，再傾斜酒杯對著淺色背景觀察。「先檢查酒色」能引出這兩個動作，也符合先看、再聞、最後品嘗的順序。\n❌ (B) 閉眼聞香與下一句要求對光觀察的動作不合。\n❌ (C) 談品酒用詞，無法引出如何觀察酒液。\n❌ (D) 列舉描述酒體與風味的詞語，與眼前的視覺步驟不合。\n📚 出處：英語篇章結構——操作順序與段落主題句"
+   "exp": "✅ (A) 空格後叫讀者先對光看酒，再傾斜酒杯對著淺色背景觀察。「先檢查酒色」能引出這兩個動作，也符合先看、再聞、最後品嘗的順序。\n❌ (B) 閉眼聞香與下一句要求對光觀察的動作不合。\n❌ (C) 談品酒用詞，無法引出如何觀察酒液。\n❌ (D) 列舉描述酒體與風味的詞語，與眼前的視覺步驟不合。\n📚 出處：英語篇章結構——操作順序與段落主題句",
+   "psg": "The art of wine tasting is a complex process, which takes years to fully appreciate. And there is some guidance to help you bluff your way through it. 37 Look through the wine towards a source of light. Then tilt the glass slightly and look through it towards a pale background. 38 Clarity is obvious; no good wines have particles floating around in them. But color is more complex. A deep color indicates a strong wine. The color can also reveal the types of grapes used as well as the wine’s age. In red wines a blue hue indicates youth, whereas an orange hue indicates age. Then swirl the wine around and smell it in one inhalation. The agitation will release the wine’s full bouquet. 39 There are eleven main groups of smells associated with wine, ranging from fruits to plants, herbs, and spices. 40 Swill it around in your mouth and then draw in some air to bring out the flavor. After doing this, swallow the wine. A fine wine should leave an aftertaste."
   },
   {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Check the color of wine first.What you are looking for here is clarity and color.Wine tasters use a rich vocabulary to describe wine.Close your eyes and concentrate: what do you smell?",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Check the color of wine first.",
+    "What you are looking for here is clarity and color.",
+    "Wine tasters use a rich vocabulary to describe wine.",
+    "Close your eyes and concentrate: what do you smell?"
    ],
-   "needfig": true,
-   "fig": "img/q/103120_201_0203_38.webp",
    "a": 1,
-   "exp": "✅ (B) 前句教讀者對著淺色背景看酒，後文先談有無懸浮物，再談顏色深淺。「觀察澄清度與顏色」正好預告這兩個項目。\n❌ (A) 只提先看顏色，無法引出緊接著的澄清度說明。\n❌ (C) 提到品酒師的詞彙，與後文兩項視覺特徵接不上。\n❌ (D) 閉眼辨香屬於下一段的嗅覺步驟。\n📚 出處：英語篇章結構——總述與分述的對應"
+   "exp": "✅ (B) 前句教讀者對著淺色背景看酒，後文先談有無懸浮物，再談顏色深淺。「觀察澄清度與顏色」正好預告這兩個項目。\n❌ (A) 只提先看顏色，無法引出緊接著的澄清度說明。\n❌ (C) 提到品酒師的詞彙，與後文兩項視覺特徵接不上。\n❌ (D) 閉眼辨香屬於下一段的嗅覺步驟。\n📚 出處：英語篇章結構——總述與分述的對應",
+   "psg": "The art of wine tasting is a complex process, which takes years to fully appreciate. And there is some guidance to help you bluff your way through it. 37 Look through the wine towards a source of light. Then tilt the glass slightly and look through it towards a pale background. 38 Clarity is obvious; no good wines have particles floating around in them. But color is more complex. A deep color indicates a strong wine. The color can also reveal the types of grapes used as well as the wine’s age. In red wines a blue hue indicates youth, whereas an orange hue indicates age. Then swirl the wine around and smell it in one inhalation. The agitation will release the wine’s full bouquet. 39 There are eleven main groups of smells associated with wine, ranging from fruits to plants, herbs, and spices. 40 Swill it around in your mouth and then draw in some air to bring out the flavor. After doing this, swallow the wine. A fine wine should leave an aftertaste."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "And finally take a sip.Wine tasters use a rich vocabulary to describe wine.Close your eyes and concentrate: what do you smell?Wine can be nervous, elegant, fleshy or round and taste of vanilla, strawberry and even cigars.",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "And finally take a sip.",
+    "Wine tasters use a rich vocabulary to describe wine.",
+    "Close your eyes and concentrate: what do you smell?",
+    "Wine can be nervous, elegant, fleshy or round and taste of vanilla, strawberry and even cigars."
    ],
-   "needfig": true,
-   "fig": "img/q/103120_201_0203_39.webp",
    "a": 2,
-   "exp": "✅ (C) 前句說搖杯會釋放酒香，後句列出水果、植物、香草等氣味。「閉眼專心聞，你聞到什麼？」正好引導讀者辨認香氣。\n❌ (A) 啜飲會提前進入口感步驟，打斷氣味的說明。\n❌ (B) 泛談品酒詞彙，沒有延續眼前聞香的操作。\n❌ (D) 同時列舉酒體與味道，偏離本段辨識氣味的焦點。\n📚 出處：英語篇章結構——問句銜接與嗅覺詞彙"
+   "exp": "✅ (C) 前句說搖杯會釋放酒香，後句列出水果、植物、香草等氣味。「閉眼專心聞，你聞到什麼？」正好引導讀者辨認香氣。\n❌ (A) 啜飲會提前進入口感步驟，打斷氣味的說明。\n❌ (B) 泛談品酒詞彙，沒有延續眼前聞香的操作。\n❌ (D) 同時列舉酒體與味道，偏離本段辨識氣味的焦點。\n📚 出處：英語篇章結構——問句銜接與嗅覺詞彙",
+   "psg": "The art of wine tasting is a complex process, which takes years to fully appreciate. And there is some guidance to help you bluff your way through it. 37 Look through the wine towards a source of light. Then tilt the glass slightly and look through it towards a pale background. 38 Clarity is obvious; no good wines have particles floating around in them. But color is more complex. A deep color indicates a strong wine. The color can also reveal the types of grapes used as well as the wine’s age. In red wines a blue hue indicates youth, whereas an orange hue indicates age. Then swirl the wine around and smell it in one inhalation. The agitation will release the wine’s full bouquet. 39 There are eleven main groups of smells associated with wine, ranging from fruits to plants, herbs, and spices. 40 Swill it around in your mouth and then draw in some air to bring out the flavor. After doing this, swallow the wine. A fine wine should leave an aftertaste."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Wine tasters use a rich vocabulary to describe wine.What you are looking for here is clarity and color.Check the color of wine first.And finally take a sip.",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Wine tasters use a rich vocabulary to describe wine.",
+    "What you are looking for here is clarity and color.",
+    "Check the color of wine first.",
+    "And finally take a sip."
    ],
-   "needfig": true,
-   "fig": "img/q/103120_201_0203_40.webp",
    "a": 3,
-   "exp": "✅ (D) 下句要求讓酒液在口中轉動，接著吸氣、吞下並感受餘味，因此空格要先交代「最後啜一口」，銜接聞香與入口品嘗。\n❌ (A) 介紹品酒詞彙，無法交代酒液如何進入口中。\n❌ (B) 觀察澄清度與顏色是前段已完成的視覺步驟。\n❌ (C) 再說先檢查酒色，會讓流程倒回開頭。\n📚 出處：英語篇章結構——順序標記「finally」與動作銜接"
+   "exp": "✅ (D) 下句要求讓酒液在口中轉動，接著吸氣、吞下並感受餘味，因此空格要先交代「最後啜一口」，銜接聞香與入口品嘗。\n❌ (A) 介紹品酒詞彙，無法交代酒液如何進入口中。\n❌ (B) 觀察澄清度與顏色是前段已完成的視覺步驟。\n❌ (C) 再說先檢查酒色，會讓流程倒回開頭。\n📚 出處：英語篇章結構——順序標記「finally」與動作銜接",
+   "psg": "The art of wine tasting is a complex process, which takes years to fully appreciate. And there is some guidance to help you bluff your way through it. 37 Look through the wine towards a source of light. Then tilt the glass slightly and look through it towards a pale background. 38 Clarity is obvious; no good wines have particles floating around in them. But color is more complex. A deep color indicates a strong wine. The color can also reveal the types of grapes used as well as the wine’s age. In red wines a blue hue indicates youth, whereas an orange hue indicates age. Then swirl the wine around and smell it in one inhalation. The agitation will release the wine’s full bouquet. 39 There are eleven main groups of smells associated with wine, ranging from fruits to plants, herbs, and spices. 40 Swill it around in your mouth and then draw in some air to bring out the flavor. After doing this, swallow the wine. A fine wine should leave an aftertaste."
   }
  ]
 };

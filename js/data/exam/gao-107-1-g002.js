@@ -658,16 +658,15 @@ window.APP_EXAM_PAPERS['gao-107-1-g002'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Lunatics",
+    "Guardians",
+    "Merchants",
+    "Perverts"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/107090_301_0210_46.webp"
+   "psg": "Internet cookies are small information files that websites put onto personal computers. The main function of cookies is to give Internet users quick 42 to webpages. For example, because of cookies, customers on e-commerce sites can keep items in their shopping carts while they look at 43 products and then check out with ease whenever they are ready. Cookies also allow a website to remember personal information such as a 44 name, home address, email address, and phone number, so that these items do not have to be 45 . For online sellers, cookies provide an important advantage. They allow the sellers to collect information about visitors to a website. 46 can then use the customer data for advertising and other marketing purposes. Although there are concerns about what sellers might do with private information, it is clear that cookies have their benefits."
   },
   {
    "n": 47,

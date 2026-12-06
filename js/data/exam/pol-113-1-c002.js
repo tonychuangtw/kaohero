@@ -437,7 +437,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c002'] = {
     "alienation",
     "alumnus"
    ],
-   "psg": "Candy and chocolate manufacturers in the UK may have to stop using cartoon characters on their products. An",
+   "psg": "Candy and chocolate manufacturers in the UK may have to stop using cartoon characters on their products. An 30 of health groups including Action on Sugar, Action on Salt and the Children’s Food Campaign said many food companies use characters from Peppa Pig and Disney on their packaging. The health groups said 51% of the food and drink products using cartoon characters were 31 to children’s health. The products 32 below the health requirements needed to advertise on TV during children’s shows. The health groups said the products were very high in fat, sugar and salt. The groups are asking the government to 33 the use of these characters to sell unhealthy products to children. They looked at the nutrition content of 526 products that were aimed at children. The products’wrapping had colorful cartoon characters to appeal 34 children. The Peppa Pig Candy Bites, which contained 99% sugar, were among the worst products.",
    "a": 0,
    "exp": "✅ (A) alliance 是「聯盟、結盟團體」，An alliance of health groups including Action on Sugar... 意為「由多個健康團體組成的聯盟」，符合後面 said 的複數團體主詞。\n❌ (B) allowance 是「津貼、限額」，不能由各團體「組成」。\n❌ (C) alienation 是「疏離、離間」，屬抽象心理狀態，不會發表聲明。\n❌ (D) alumnus 是「（男性）校友」單數形，與 of health groups 搭配不通。\n📚 出處：英文字彙；an alliance of + 組織。"
   },
@@ -445,65 +445,61 @@ window.APP_EXAM_PAPERS['pol-113-1-c002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 31 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "intensive",
+    "fragrant",
+    "primitive",
+    "detrimental"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/113060_401_0203_31.webp",
-   "exp": "✅ (D) detrimental 意為「有害的」，be detrimental to one's health 即「對健康有害」；文中說 51% 使用卡通人物的食品飲料高油、高糖、高鹽，對兒童健康有害。\n❌ (A) intensive 是「密集的、加強的」，如 intensive training，不與 to health 搭配。\n❌ (B) fragrant 是「芬芳的」，形容氣味，與健康危害無關。\n❌ (C) primitive 是「原始的」，形容社會或工具。\n📚 出處：英文字彙；be detrimental to + 健康／利益。"
+   "exp": "✅ (D) detrimental 意為「有害的」，be detrimental to one's health 即「對健康有害」；文中說 51% 使用卡通人物的食品飲料高油、高糖、高鹽，對兒童健康有害。\n❌ (A) intensive 是「密集的、加強的」，如 intensive training，不與 to health 搭配。\n❌ (B) fragrant 是「芬芳的」，形容氣味，與健康危害無關。\n❌ (C) primitive 是「原始的」，形容社會或工具。\n📚 出處：英文字彙；be detrimental to + 健康／利益。",
+   "psg": "Candy and chocolate manufacturers in the UK may have to stop using cartoon characters on their products. An 30 of health groups including Action on Sugar, Action on Salt and the Children’s Food Campaign said many food companies use characters from Peppa Pig and Disney on their packaging. The health groups said 51% of the food and drink products using cartoon characters were 31 to children’s health. The products 32 below the health requirements needed to advertise on TV during children’s shows. The health groups said the products were very high in fat, sugar and salt. The groups are asking the government to 33 the use of these characters to sell unhealthy products to children. They looked at the nutrition content of 526 products that were aimed at children. The products’wrapping had colorful cartoon characters to appeal 34 children. The Peppa Pig Candy Bites, which contained 99% sugar, were among the worst products."
   },
   {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 32 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "fell",
+    "fallen",
+    "falling",
+    "to fall"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/113060_401_0203_32.webp",
-   "exp": "✅ (A) 本句需要一個過去式的主要動詞，fall below 意為「低於（標準）」，fell 與全文其他敘述（said、were）時態一致；句意「這些產品未達到在兒童節目時段電視廣告所需的健康標準」。\n❌ (B) fallen 是過去分詞，前面必須有 have／has 才能成為完成式。\n❌ (C) falling 是現在分詞，必須配 be 動詞才能當述語動詞。\n❌ (D) to fall 是不定詞，不能單獨充當句子的主要動詞。\n📚 出處：英文文法；主要動詞的時態與型態（fall below）。"
+   "exp": "✅ (A) 本句需要一個過去式的主要動詞，fall below 意為「低於（標準）」，fell 與全文其他敘述（said、were）時態一致；句意「這些產品未達到在兒童節目時段電視廣告所需的健康標準」。\n❌ (B) fallen 是過去分詞，前面必須有 have／has 才能成為完成式。\n❌ (C) falling 是現在分詞，必須配 be 動詞才能當述語動詞。\n❌ (D) to fall 是不定詞，不能單獨充當句子的主要動詞。\n📚 出處：英文文法；主要動詞的時態與型態（fall below）。",
+   "psg": "Candy and chocolate manufacturers in the UK may have to stop using cartoon characters on their products. An 30 of health groups including Action on Sugar, Action on Salt and the Children’s Food Campaign said many food companies use characters from Peppa Pig and Disney on their packaging. The health groups said 51% of the food and drink products using cartoon characters were 31 to children’s health. The products 32 below the health requirements needed to advertise on TV during children’s shows. The health groups said the products were very high in fat, sugar and salt. The groups are asking the government to 33 the use of these characters to sell unhealthy products to children. They looked at the nutrition content of 526 products that were aimed at children. The products’wrapping had colorful cartoon characters to appeal 34 children. The Peppa Pig Candy Bites, which contained 99% sugar, were among the worst products."
   },
   {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 33 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "obey",
+    "ban",
+    "rent",
+    "doubt"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/113060_401_0203_33.webp",
-   "exp": "✅ (B) ban 意為「禁止」；文中健康團體要求政府「禁止」業者用卡通人物向兒童行銷不健康食品，語意最合。\n❌ (A) obey 是「遵守」，受詞應為法律或命令，政府不會「遵守這種使用行為」。\n❌ (C) rent 是「租用」，與管制行銷手法無關。\n❌ (D) doubt 是「懷疑」，懷疑並不能保護兒童，也不是要求政府採取的管制行動。\n📚 出處：英文字彙；ban + 名詞（禁止某行為）。"
+   "exp": "✅ (B) ban 意為「禁止」；文中健康團體要求政府「禁止」業者用卡通人物向兒童行銷不健康食品，語意最合。\n❌ (A) obey 是「遵守」，受詞應為法律或命令，政府不會「遵守這種使用行為」。\n❌ (C) rent 是「租用」，與管制行銷手法無關。\n❌ (D) doubt 是「懷疑」，懷疑並不能保護兒童，也不是要求政府採取的管制行動。\n📚 出處：英文字彙；ban + 名詞（禁止某行為）。",
+   "psg": "Candy and chocolate manufacturers in the UK may have to stop using cartoon characters on their products. An 30 of health groups including Action on Sugar, Action on Salt and the Children’s Food Campaign said many food companies use characters from Peppa Pig and Disney on their packaging. The health groups said 51% of the food and drink products using cartoon characters were 31 to children’s health. The products 32 below the health requirements needed to advertise on TV during children’s shows. The health groups said the products were very high in fat, sugar and salt. The groups are asking the government to 33 the use of these characters to sell unhealthy products to children. They looked at the nutrition content of 526 products that were aimed at children. The products’wrapping had colorful cartoon characters to appeal 34 children. The Peppa Pig Candy Bites, which contained 99% sugar, were among the worst products."
   },
   {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 34 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "off",
+    "with",
+    "by",
+    "to"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/113060_401_0203_34.webp",
-   "exp": "✅ (D) appeal to 意為「吸引…」，句意「產品包裝上有色彩鮮豔的卡通人物，用來吸引兒童」，to 為固定介系詞。\n❌ (A) off 不與 appeal 連用，appeal off 不成詞。\n❌ (B) appeal with 不是英文慣用搭配。\n❌ (C) appeal by 也不成立；表「向法院上訴」是 appeal to a court，仍用 to。\n📚 出處：英文片語 appeal to + 對象。"
+   "exp": "✅ (D) appeal to 意為「吸引…」，句意「產品包裝上有色彩鮮豔的卡通人物，用來吸引兒童」，to 為固定介系詞。\n❌ (A) off 不與 appeal 連用，appeal off 不成詞。\n❌ (B) appeal with 不是英文慣用搭配。\n❌ (C) appeal by 也不成立；表「向法院上訴」是 appeal to a court，仍用 to。\n📚 出處：英文片語 appeal to + 對象。",
+   "psg": "Candy and chocolate manufacturers in the UK may have to stop using cartoon characters on their products. An 30 of health groups including Action on Sugar, Action on Salt and the Children’s Food Campaign said many food companies use characters from Peppa Pig and Disney on their packaging. The health groups said 51% of the food and drink products using cartoon characters were 31 to children’s health. The products 32 below the health requirements needed to advertise on TV during children’s shows. The health groups said the products were very high in fat, sugar and salt. The groups are asking the government to 33 the use of these characters to sell unhealthy products to children. They looked at the nutrition content of 526 products that were aimed at children. The products’wrapping had colorful cartoon characters to appeal 34 children. The Peppa Pig Candy Bites, which contained 99% sugar, were among the worst products."
   },
   {
    "n": 35,
@@ -614,17 +610,16 @@ window.APP_EXAM_PAPERS['pol-113-1-c002'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "When did the story of the Loch Ness Monster first receive a lot of public attention?",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "In A.D. 565.",
+    "In the 1930s.",
+    "In the 1960s.",
+    "In the mid-1970s."
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/113060_401_0203_42.webp",
-   "exp": "✅ (B) 1933 年公路動工後目擊事件大增，1934 年倫敦外科醫師 Wilson 拍到疑似頭頸浮出水面的照片，文中說 Nessie hit the headlines（登上頭條）並自此爭論不休，故首度引起大量關注是在 1930 年代。\n❌ (A) 西元 565 年只是最早的一次目擊紀錄，之後多年僅以謠傳流布，並未造成廣泛關注。\n❌ (C) 1960 年代是尼斯湖調查局進行十年調查、並首度使用小型潛艇的時期，屬後續發展。\n❌ (D) 1970 年代中期公開的水下「鰭狀肢」照片是再度引發新一波興趣，並非首次。\n📚 出處：閱讀測驗；時間順序細節題。"
+   "exp": "✅ (B) 1933 年公路動工後目擊事件大增，1934 年倫敦外科醫師 Wilson 拍到疑似頭頸浮出水面的照片，文中說 Nessie hit the headlines（登上頭條）並自此爭論不休，故首度引起大量關注是在 1930 年代。\n❌ (A) 西元 565 年只是最早的一次目擊紀錄，之後多年僅以謠傳流布，並未造成廣泛關注。\n❌ (C) 1960 年代是尼斯湖調查局進行十年調查、並首度使用小型潛艇的時期，屬後續發展。\n❌ (D) 1970 年代中期公開的水下「鰭狀肢」照片是再度引發新一波興趣，並非首次。\n📚 出處：閱讀測驗；時間順序細節題。",
+   "psg": "The most famous mystery about Loch Ness surrounds the phenomenon of an enormous creature, known as the Loch Ness Monster, or Nessie. The first recorded sighting of the monster was in A.D. 565, when it was said to have eaten a local farmer. Over the years, rumors spread far and wide. In 1933, construction began on the A82—the road that runs along the north shore of the Loch. The work involved considerable drilling and blasting and people believed that the disruption forced the monster into the open. Around this time, there were numerous sightings and, in 1934, London surgeon R. K. Wilson took a photograph that appeared to show a slender head and neck rising above the water. Nessie hit the headlines and has remained the topic of fierce debate ever since. In the 1960s, the Loch Ness Investigation Bureau conducted a ten-year survey. By the end of the decade, mini- submarines were used for the first time to explore the Loch. New public interest was generated in the mid-1970s when underwater photographs of what appeared to be a “flipper” were made public. To this day, there is still no conclusive proof. Whatever the truth, it’s always worth a trip to Loch Ness to see for yourself."
   },
   {
    "n": 43,

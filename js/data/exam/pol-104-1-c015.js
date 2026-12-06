@@ -694,33 +694,31 @@ window.APP_EXAM_PAPERS['pol-104-1-c015'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "rack",
+    "collision",
+    "wreckage",
+    "deficiency"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104070_603_0212_49.webp",
-   "exp": "✅ (B) \"collision\" 意為「碰撞、相撞」，\"had a collision with another merchant vessel\" 指郵輪與另一艘商船相撞導致動力全失，符合海難情境。\n❌ (A) \"rack\" 意為「行李架、齒條；折磨」，非船舶相撞之海難用語。\n❌ (C) \"wreckage\" 意為「殘骸、廢墟」，為事故後殘存之殘骸，不能搭配 had a wreckage with 表示相撞事件。\n❌ (D) \"deficiency\" 意為「缺乏、缺陷」，無法與 with 搭配表達兩船在海中發生碰撞事故。\n📚 出處：海事英文航行事故術語（collision 船舶碰撞）。"
+   "exp": "✅ (B) \"collision\" 意為「碰撞、相撞」，\"had a collision with another merchant vessel\" 指郵輪與另一艘商船相撞導致動力全失，符合海難情境。\n❌ (A) \"rack\" 意為「行李架、齒條；折磨」，非船舶相撞之海難用語。\n❌ (C) \"wreckage\" 意為「殘骸、廢墟」，為事故後殘存之殘骸，不能搭配 had a wreckage with 表示相撞事件。\n❌ (D) \"deficiency\" 意為「缺乏、缺陷」，無法與 with 搭配表達兩船在海中發生碰撞事故。\n📚 出處：海事英文航行事故術語（collision 船舶碰撞）。",
+   "psg": "A cruise ship had a 49 with another merchant vessel and lost its engine power completely. It was soon 50 to the nearest harbor."
   },
   {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 50 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "aviated",
+    "delivered",
+    "escorted",
+    "towed"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/104070_603_0212_50.webp",
-   "exp": "✅ (D) \"towed\" 意為「被拖帶、被拖曳」，郵輪完全失去引擎動力後，由救難拖船拖帶（towed）至最近港口，符合海難救援標準作業。\n❌ (A) \"aviated\" 意為「飛行、航空」，郵輪為水面排水量船舶，無法飛行。\n❌ (B) \"delivered\" 意為「遞送、運交」，非船舶失去動力時之海難拖帶救援用語。\n❌ (C) \"escorted\" 意為「護送、護航」，郵輪已完全喪失主機動力無法自航，僅提供護送無法使船隻回港，必須實施拖帶。\n📚 出處：海難搜救與船藝英文（tow 拖帶、拖曳）。"
+   "exp": "✅ (D) \"towed\" 意為「被拖帶、被拖曳」，郵輪完全失去引擎動力後，由救難拖船拖帶（towed）至最近港口，符合海難救援標準作業。\n❌ (A) \"aviated\" 意為「飛行、航空」，郵輪為水面排水量船舶，無法飛行。\n❌ (B) \"delivered\" 意為「遞送、運交」，非船舶失去動力時之海難拖帶救援用語。\n❌ (C) \"escorted\" 意為「護送、護航」，郵輪已完全喪失主機動力無法自航，僅提供護送無法使船隻回港，必須實施拖帶。\n📚 出處：海難搜救與船藝英文（tow 拖帶、拖曳）。",
+   "psg": "A cruise ship had a 49 with another merchant vessel and lost its engine power completely. It was soon 50 to the nearest harbor."
   }
  ]
 };

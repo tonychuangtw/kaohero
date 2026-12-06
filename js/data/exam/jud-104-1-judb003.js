@@ -537,16 +537,14 @@ window.APP_EXAM_PAPERS['jud-104-1-judb003'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "decorated",
+    "masked",
+    "poisoned",
+    "rejected"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104120_241_0311_38.webp",
    "exp": "✅ (B) 「masked」是掩飾。句意是他的喜悅與幽默「掩蓋了」他與憂鬱症長期搏鬥的日常痛苦，與下句「他讓我們笑，內心卻很痛苦」相呼應。\n❌ (A) 「decorated」是裝飾，不能說喜悅裝飾了痛苦。\n❌ (C) 「poisoned」是毒害，喜悅與幽默不會毒害痛苦，語意不通。\n❌ (D) 「rejected」是拒絕，與後文他仍在痛苦中的敘述矛盾。\n📚 出處：英文克漏字—動詞「mask」（掩飾）",
    "psg": "Smart, successful, funny, and handsome, Robin Williams 37 to have it all. And yet, today he is dead. Apparently, by his own choice. But why? What went wrong? The joy, spontaneity, and humor of Robin Williams likely 38 the daily torment he endured in his on-again-off-again struggle with depression. He made us laugh out here, but he was in pain in there. Unfortunately, I know that pain. In his death, we have lost one of the most talented and creative spirits on the planet. Still, his death by suicide should be a wake-up call for us all. It is to remind us that many of us are walking a 39 line－smiling on the outside while slowly dying on the inside. I didn’t know Robin personally, so I am unable to speak with any certainty as to why he chose to end his life. But I have 40 that kind of torment and pain. For years, I, too, struggled with depression. And many days, I still do."
   },

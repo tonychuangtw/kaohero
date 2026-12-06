@@ -594,65 +594,61 @@ window.APP_EXAM_PAPERS['jud-115-1-juda002'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "attach",
+    "amount",
+    "refrain",
+    "resort"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/115120_101_0312_42.webp",
-   "exp": "✅ (D) 「resort to」意思是訴諸、求助於，後接名詞。句意：旅客不再需要「求助於」較傳統的方式，也就是透過當地旅行社協助。\n❌ (A) 「attach to」意思是附著、依附，不能表達採用某種手段。\n❌ (B) 「amount to」意思是等於、總計達，語意不通。\n❌ (C) 「retrain」意思是再訓練，不與to a means搭配。\n📚 出處：英文克漏字：動詞片語（resort to 求助於）"
+   "exp": "✅ (D) 「resort to」意思是訴諸、求助於，後接名詞。句意：旅客不再需要「求助於」較傳統的方式，也就是透過當地旅行社協助。\n❌ (A) 「attach to」意思是附著、依附，不能表達採用某種手段。\n❌ (B) 「amount to」意思是等於、總計達，語意不通。\n❌ (C) 「retrain」意思是再訓練，不與to a means搭配。\n📚 出處：英文克漏字：動詞片語（resort to 求助於）",
+   "psg": "In the modern era, traveling has become significantly more accessible, primarily due to technological advancements and expansive transport networks. Nowadays, travelers can arrange accommodations, reserve flights, and navigate foreign cities via digital platforms 41 . No longer are they required to 42 to a more conventional means of seeking help from local travel agencies and tour operators, which is more time consuming and costly. Nonetheless, the proliferation of budget airlines and mass tourism brought about by modern tourism has engendered surprising 43 , notably environmental degradation and cultural assimilation. 44 , it is obligatory for travelers to adopt responsible practices, such as minimizing waste and respecting local customs. 45 conscious efforts, tourists can uphold sustainable tourism and preserve the integrity of destinations for future generations."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "advantages",
+    "rewards",
+    "impacts",
+    "awards"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/115120_101_0312_43.webp",
-   "exp": "✅ (C) 「impacts」意思是影響、衝擊。後文以「notably environmental degradation and cultural assimilation」（環境惡化與文化同化）舉例，都是負面影響，所以填impacts。\n❌ (A) 「advantages」意思是好處，與後面的負面例子矛盾。\n❌ (B) 「rewards」意思是報酬，與環境惡化不符。\n❌ (D) 「awards」意思是獎項，語意不通。\n📚 出處：英文克漏字：名詞辨義與舉例呼應"
+   "exp": "✅ (C) 「impacts」意思是影響、衝擊。後文以「notably environmental degradation and cultural assimilation」（環境惡化與文化同化）舉例，都是負面影響，所以填impacts。\n❌ (A) 「advantages」意思是好處，與後面的負面例子矛盾。\n❌ (B) 「rewards」意思是報酬，與環境惡化不符。\n❌ (D) 「awards」意思是獎項，語意不通。\n📚 出處：英文克漏字：名詞辨義與舉例呼應",
+   "psg": "In the modern era, traveling has become significantly more accessible, primarily due to technological advancements and expansive transport networks. Nowadays, travelers can arrange accommodations, reserve flights, and navigate foreign cities via digital platforms 41 . No longer are they required to 42 to a more conventional means of seeking help from local travel agencies and tour operators, which is more time consuming and costly. Nonetheless, the proliferation of budget airlines and mass tourism brought about by modern tourism has engendered surprising 43 , notably environmental degradation and cultural assimilation. 44 , it is obligatory for travelers to adopt responsible practices, such as minimizing waste and respecting local customs. 45 conscious efforts, tourists can uphold sustainable tourism and preserve the integrity of destinations for future generations."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Consequently",
+    "Presumably",
+    "Subsequently",
+    "Deliberately"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/115120_101_0312_44.webp",
-   "exp": "✅ (A) 「Consequently」意思是因此。前句說觀光帶來環境與文化的負面衝擊，後句說旅客「因此」有義務採取負責任的做法，屬因果關係。\n❌ (B) 「Presumably」意思是大概、推測，無法表達因果。\n❌ (C) 「Subsequently」意思是隨後，表達時間先後，不是因果。\n❌ (D) 「Deliberately」意思是故意地，語意不通。\n📚 出處：英文克漏字：轉承詞（因果連接副詞）"
+   "exp": "✅ (A) 「Consequently」意思是因此。前句說觀光帶來環境與文化的負面衝擊，後句說旅客「因此」有義務採取負責任的做法，屬因果關係。\n❌ (B) 「Presumably」意思是大概、推測，無法表達因果。\n❌ (C) 「Subsequently」意思是隨後，表達時間先後，不是因果。\n❌ (D) 「Deliberately」意思是故意地，語意不通。\n📚 出處：英文克漏字：轉承詞（因果連接副詞）",
+   "psg": "In the modern era, traveling has become significantly more accessible, primarily due to technological advancements and expansive transport networks. Nowadays, travelers can arrange accommodations, reserve flights, and navigate foreign cities via digital platforms 41 . No longer are they required to 42 to a more conventional means of seeking help from local travel agencies and tour operators, which is more time consuming and costly. Nonetheless, the proliferation of budget airlines and mass tourism brought about by modern tourism has engendered surprising 43 , notably environmental degradation and cultural assimilation. 44 , it is obligatory for travelers to adopt responsible practices, such as minimizing waste and respecting local customs. 45 conscious efforts, tourists can uphold sustainable tourism and preserve the integrity of destinations for future generations."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Through",
+    "As",
+    "Upon",
+    "Since"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/115120_101_0312_45.webp",
-   "exp": "✅ (A) 「Through」意思是藉由、透過，後接名詞conscious efforts。句意：「藉由」有意識的努力，旅客可以維護永續觀光。\n❌ (B) 「As」當介系詞時意思是作為，「作為有意識的努力，旅客可以…」語意不通。\n❌ (C) 「Upon」意思是一…就、在…之上，無法表達手段。\n❌ (D) 「Since」作介系詞時表示自從，語意不合；作連接詞時後面須接子句。\n📚 出處：英文克漏字：介系詞（表示手段的 through）"
+   "exp": "✅ (A) 「Through」意思是藉由、透過，後接名詞conscious efforts。句意：「藉由」有意識的努力，旅客可以維護永續觀光。\n❌ (B) 「As」當介系詞時意思是作為，「作為有意識的努力，旅客可以…」語意不通。\n❌ (C) 「Upon」意思是一…就、在…之上，無法表達手段。\n❌ (D) 「Since」作介系詞時表示自從，語意不合；作連接詞時後面須接子句。\n📚 出處：英文克漏字：介系詞（表示手段的 through）",
+   "psg": "In the modern era, traveling has become significantly more accessible, primarily due to technological advancements and expansive transport networks. Nowadays, travelers can arrange accommodations, reserve flights, and navigate foreign cities via digital platforms 41 . No longer are they required to 42 to a more conventional means of seeking help from local travel agencies and tour operators, which is more time consuming and costly. Nonetheless, the proliferation of budget airlines and mass tourism brought about by modern tourism has engendered surprising 43 , notably environmental degradation and cultural assimilation. 44 , it is obligatory for travelers to adopt responsible practices, such as minimizing waste and respecting local customs. 45 conscious efforts, tourists can uphold sustainable tourism and preserve the integrity of destinations for future generations."
   },
   {
    "n": 46,

@@ -572,16 +572,15 @@ window.APP_EXAM_PAPERS['gao-107-1-p002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "looked after",
+    "passed over",
+    "broken down",
+    "carried out"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/107090_401_0211_40.webp"
+   "psg": "Among the well-preserved historical sites in Lukang, a coastal city located in the western Changhua county, the Longshan Temple is something a visitor cannot miss. 36 the busy Longshan Temple in Taipei, the one in Lukang is quieter and less touristy. Built in the end of Ming Dynasty, the temple was 37 a small one and later it was renovated several times to the current larger scale. It is mainly dedicated to Guanyin, Goddess of Mercy and Compassion, 38 there are over one hundred gods and goddesses in the rear and side halls. The beautifully-designed temple is worthy of detailed 39 . Check out the colorful figures on the roof, the wonderful spider web ceiling structure, the stone carvings on the dragon poles at the front gate, as well as the largest bronze bell in Taiwan. During the 921 Earthquake in 1999, the Longshan Temple in Lukang was severely damaged. Community members, local and national government institutions, and prominent enterprises came together to help rebuild this national heritage site. The restoration was 40 from 2001 to 2008. Nine years after the earthquake, with lots of efforts from specialists, the temple was restored from ruins and today remains an important religious center."
   },
   {
    "n": 41,

@@ -792,81 +792,76 @@ window.APP_EXAM_PAPERS['pol-104-1-b014'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 56 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Therefore",
+    "Besides",
+    "Indeed",
+    "However"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/104070_506_0209_56.webp",
-   "exp": "✅ (D) However 意為「然而」，表轉折。前句敘述傳統大型中心城市使用紅色消防車，後句敘述郊區與較小城市改用夜間能見度更高的萊姆黃，前後為轉折對比關係，故選 However。\n❌ (A) Therefore 意為「因此」，表因果關係，前後兩句並非前因後果之邏輯推論。\n❌ (B) Besides 意為「此外、而且」，表補充遞進，無法凸顯傳統紅與新式黃之對比選擇。\n❌ (C) Indeed 意為「確實、的確」，表確認強調，與後文出現不同做法之對比語氣不符。\n📚 出處：消防專業英文、克漏字轉折連接詞用法。"
+   "exp": "✅ (D) However 意為「然而」，表轉折。前句敘述傳統大型中心城市使用紅色消防車，後句敘述郊區與較小城市改用夜間能見度更高的萊姆黃，前後為轉折對比關係，故選 However。\n❌ (A) Therefore 意為「因此」，表因果關係，前後兩句並非前因後果之邏輯推論。\n❌ (B) Besides 意為「此外、而且」，表補充遞進，無法凸顯傳統紅與新式黃之對比選擇。\n❌ (C) Indeed 意為「確實、的確」，表確認強調，與後文出現不同做法之對比語氣不符。\n📚 出處：消防專業英文、克漏字轉折連接詞用法。",
+   "psg": "Most traditional older fire departments in larger U.S. central cities use Fire engine red for their fire engines. 56 , many suburbs and smaller cities now use the color lime or bright yellow for their fire engines because of its greater visibility at night. The 57 research into fire appliance visibility was conducted by the City of Coventry (UK) Fire Brigade and Lanchester College of Technology in 1965. This research 58 that under the range of artificial street lighting in common use at the time yellow more generally retained its great visibility under a variety of lighting color renderings. It was also more 59 in general road conditions in day time and during stormy weather. Research conducted by Dr. Stephen Solomon, a New York optometrist, promoted the use of “lime yellow” in the United States from the mid-1970s. Further research that 60 the use of yellow for emergency vehicles generally was published in 1978 in Australia. It found that the more brightly colored fire apparatus suffered a lower accident rate than the less brightly colored vehicles (red) used by the same fire department."
   },
   {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 57 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "subsequent",
+    "urgent",
+    "initial",
+    "remote"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104070_506_0209_57.webp",
-   "exp": "✅ (C) initial 意為「最初的、開創性的」。由後文可知，1965 年在英國考文垂進行的研究為探討消防車輛能見度之「最早／最初（initial）」研究，隨後才有 1970 年代及 1978 年之研究。\n❌ (A) subsequent 意為「隨後的、後續的」，1965 年之研究為時間上最早者，非後續研究。\n❌ (B) urgent 意為「緊急的」，不適合修飾一項學術或科學研究計畫之屬性。\n❌ (D) remote 意為「遙遠的、偏僻的」，放入句中修飾科研調查不符文意。\n📚 出處：消防專業英文、克漏字形容詞辨析。"
+   "exp": "✅ (C) initial 意為「最初的、開創性的」。由後文可知，1965 年在英國考文垂進行的研究為探討消防車輛能見度之「最早／最初（initial）」研究，隨後才有 1970 年代及 1978 年之研究。\n❌ (A) subsequent 意為「隨後的、後續的」，1965 年之研究為時間上最早者，非後續研究。\n❌ (B) urgent 意為「緊急的」，不適合修飾一項學術或科學研究計畫之屬性。\n❌ (D) remote 意為「遙遠的、偏僻的」，放入句中修飾科研調查不符文意。\n📚 出處：消防專業英文、克漏字形容詞辨析。",
+   "psg": "Most traditional older fire departments in larger U.S. central cities use Fire engine red for their fire engines. 56 , many suburbs and smaller cities now use the color lime or bright yellow for their fire engines because of its greater visibility at night. The 57 research into fire appliance visibility was conducted by the City of Coventry (UK) Fire Brigade and Lanchester College of Technology in 1965. This research 58 that under the range of artificial street lighting in common use at the time yellow more generally retained its great visibility under a variety of lighting color renderings. It was also more 59 in general road conditions in day time and during stormy weather. Research conducted by Dr. Stephen Solomon, a New York optometrist, promoted the use of “lime yellow” in the United States from the mid-1970s. Further research that 60 the use of yellow for emergency vehicles generally was published in 1978 in Australia. It found that the more brightly colored fire apparatus suffered a lower accident rate than the less brightly colored vehicles (red) used by the same fire department."
   },
   {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 58 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "concluded",
+    "refuted",
+    "regretted",
+    "conducted"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104070_506_0209_58.webp",
-   "exp": "✅ (A) concluded 意為「得出結論」。該項研究在分析人工路燈照明條件後，「得出結論（concluded that...）」認為黃色在多種光源下均能維持極佳的能見度。\n❌ (B) refuted 意為「駁斥、反駁」，若為反駁則後方不會接支持黃色高能見度之實證事實。\n❌ (C) regretted 意為「遺憾、懊悔」，與客觀科學研究之成果發表無涉。\n❌ (D) conducted 意為「執行、實施」，主詞若為研究本身，不能使用 conduct that 子句表研究結論。\n📚 出處：消防專業英文、克漏字動詞用法辨析。"
+   "exp": "✅ (A) concluded 意為「得出結論」。該項研究在分析人工路燈照明條件後，「得出結論（concluded that...）」認為黃色在多種光源下均能維持極佳的能見度。\n❌ (B) refuted 意為「駁斥、反駁」，若為反駁則後方不會接支持黃色高能見度之實證事實。\n❌ (C) regretted 意為「遺憾、懊悔」，與客觀科學研究之成果發表無涉。\n❌ (D) conducted 意為「執行、實施」，主詞若為研究本身，不能使用 conduct that 子句表研究結論。\n📚 出處：消防專業英文、克漏字動詞用法辨析。",
+   "psg": "Most traditional older fire departments in larger U.S. central cities use Fire engine red for their fire engines. 56 , many suburbs and smaller cities now use the color lime or bright yellow for their fire engines because of its greater visibility at night. The 57 research into fire appliance visibility was conducted by the City of Coventry (UK) Fire Brigade and Lanchester College of Technology in 1965. This research 58 that under the range of artificial street lighting in common use at the time yellow more generally retained its great visibility under a variety of lighting color renderings. It was also more 59 in general road conditions in day time and during stormy weather. Research conducted by Dr. Stephen Solomon, a New York optometrist, promoted the use of “lime yellow” in the United States from the mid-1970s. Further research that 60 the use of yellow for emergency vehicles generally was published in 1978 in Australia. It found that the more brightly colored fire apparatus suffered a lower accident rate than the less brightly colored vehicles (red) used by the same fire department."
   },
   {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 59 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "conspicuous",
+    "obscure",
+    "subtle",
+    "puzzling"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104070_506_0209_59.webp",
-   "exp": "✅ (A) conspicuous 意為「顯眼的、醒目的」。承接前述黃色在夜間照明的高能見度，該研究指出黃色在白天一般路況及暴風雨天候下同樣更加「顯眼（conspicuous）」。\n❌ (B) obscure 意為「模糊的、難辨認的」，與全篇強調之高能見度優點語意相反。\n❌ (C) subtle 意為「不易察覺的、細微的」，與車輛塗裝追求高度醒目之安全要求相反。\n❌ (D) puzzling 意為「令人困惑的」，與車輛外觀辨識度之描述完全無關。\n📚 出處：消防專業英文、克漏字形容詞詞彙辨析。"
+   "exp": "✅ (A) conspicuous 意為「顯眼的、醒目的」。承接前述黃色在夜間照明的高能見度，該研究指出黃色在白天一般路況及暴風雨天候下同樣更加「顯眼（conspicuous）」。\n❌ (B) obscure 意為「模糊的、難辨認的」，與全篇強調之高能見度優點語意相反。\n❌ (C) subtle 意為「不易察覺的、細微的」，與車輛塗裝追求高度醒目之安全要求相反。\n❌ (D) puzzling 意為「令人困惑的」，與車輛外觀辨識度之描述完全無關。\n📚 出處：消防專業英文、克漏字形容詞詞彙辨析。",
+   "psg": "Most traditional older fire departments in larger U.S. central cities use Fire engine red for their fire engines. 56 , many suburbs and smaller cities now use the color lime or bright yellow for their fire engines because of its greater visibility at night. The 57 research into fire appliance visibility was conducted by the City of Coventry (UK) Fire Brigade and Lanchester College of Technology in 1965. This research 58 that under the range of artificial street lighting in common use at the time yellow more generally retained its great visibility under a variety of lighting color renderings. It was also more 59 in general road conditions in day time and during stormy weather. Research conducted by Dr. Stephen Solomon, a New York optometrist, promoted the use of “lime yellow” in the United States from the mid-1970s. Further research that 60 the use of yellow for emergency vehicles generally was published in 1978 in Australia. It found that the more brightly colored fire apparatus suffered a lower accident rate than the less brightly colored vehicles (red) used by the same fire department."
   },
   {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 60 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "prolonged",
+    "endorsed",
+    "deferred",
+    "authorized"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104070_506_0209_60.webp",
-   "exp": "✅ (B) endorsed 意為「支持、背書、認可」。後文敘述該研究發現亮色系（黃色）消防車之事故率明顯低於傳統紅色車輛，故該研究「支持／背書（endorsed）」緊急車輛全面使用黃色。\n❌ (A) prolonged 意為「延長、拖延」，與對某項安全改革之實證支持態度無關。\n❌ (C) deferred 意為「延期、推遲」，與該研究發布並證明黃色能降低車禍事故率之正面結果相反。\n❌ (D) authorized 意為「授權、批准」，學術研究報告本身並非公權力機關，無法行使法定授權，僅能提供數據背書支持。\n📚 出處：消防專業英文、克漏字動詞詞彙辨析。"
+   "exp": "✅ (B) endorsed 意為「支持、背書、認可」。後文敘述該研究發現亮色系（黃色）消防車之事故率明顯低於傳統紅色車輛，故該研究「支持／背書（endorsed）」緊急車輛全面使用黃色。\n❌ (A) prolonged 意為「延長、拖延」，與對某項安全改革之實證支持態度無關。\n❌ (C) deferred 意為「延期、推遲」，與該研究發布並證明黃色能降低車禍事故率之正面結果相反。\n❌ (D) authorized 意為「授權、批准」，學術研究報告本身並非公權力機關，無法行使法定授權，僅能提供數據背書支持。\n📚 出處：消防專業英文、克漏字動詞詞彙辨析。",
+   "psg": "Most traditional older fire departments in larger U.S. central cities use Fire engine red for their fire engines. 56 , many suburbs and smaller cities now use the color lime or bright yellow for their fire engines because of its greater visibility at night. The 57 research into fire appliance visibility was conducted by the City of Coventry (UK) Fire Brigade and Lanchester College of Technology in 1965. This research 58 that under the range of artificial street lighting in common use at the time yellow more generally retained its great visibility under a variety of lighting color renderings. It was also more 59 in general road conditions in day time and during stormy weather. Research conducted by Dr. Stephen Solomon, a New York optometrist, promoted the use of “lime yellow” in the United States from the mid-1970s. Further research that 60 the use of yellow for emergency vehicles generally was published in 1978 in Australia. It found that the more brightly colored fire apparatus suffered a lower accident rate than the less brightly colored vehicles (red) used by the same fire department."
   }
  ]
 };

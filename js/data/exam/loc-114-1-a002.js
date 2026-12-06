@@ -584,81 +584,76 @@ window.APP_EXAM_PAPERS['loc-114-1-a002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "confusion",
+    "insight",
+    "ignorance",
+    "naivety"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/114190_301_0205_41.webp",
-   "exp": "✅ (B) provide (an) insight into 為固定搭配，指「讓人深入了解」原爆造成的破壞。\n❌ (A) confusion 指混亂，與 provide a moving ___ into 的正面語意不合。\n❌ (C) ignorance 指無知，語意相反。\n❌ (D) naivety 指天真，語意不合。\n📚 出處：搭配詞 provide insight into"
+   "exp": "✅ (B) provide (an) insight into 為固定搭配，指「讓人深入了解」原爆造成的破壞。\n❌ (A) confusion 指混亂，與 provide a moving ___ into 的正面語意不合。\n❌ (C) ignorance 指無知，語意相反。\n❌ (D) naivety 指天真，語意不合。\n📚 出處：搭配詞 provide insight into",
+   "psg": "2024 Peace Prize exhibition tells the powerful story of Nihon Hidankyo, the Japanese organization for survivors of the atomic bombs in 1945, and their work for a nuclear weapon-free world. The exhibition provides a moving 41 into the destruction caused by the bombs dropped over Hiroshima and Nagasaki in 1945. Through photographs and testimonies from the survivors, the audience 42 an understanding of the Peace Prize winner’s message: Nuclear weapons must never be used again! The renowned French Magnum photographer Antoine d’Agata 43 the survivors from Hiroshima and Nagasaki, who are called hibakusha in Japanese. He has captured the determined gazes of these elderly individuals, and the images stand in 44 contrast to archival photos of the destruction from 1945. For this year’s exhibition, the Nobel Peace Center has also collaborated 45 the world-famous Japanese architect Kengo Kuma, who has created a special installation with 1000 cedarwood objects from Hiroshima. Each object represents a hibakusha. The audience can pick up the figures, listen to their stories, and reflected on the ongoing struggle for a nuclear weapon-free world."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "wastes",
+    "surrenders",
+    "gains",
+    "misses"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/114190_301_0205_42.webp",
-   "exp": "✅ (C) 觀眾透過照片與證言「獲得」對得獎者訊息的理解，gain an understanding 為固定搭配。\n❌ (A) waste 指浪費，語意不合。\n❌ (B) surrender 指投降、放棄。\n❌ (D) miss 指錯過，與文意相反。\n📚 出處：搭配詞 gain an understanding"
+   "exp": "✅ (C) 觀眾透過照片與證言「獲得」對得獎者訊息的理解，gain an understanding 為固定搭配。\n❌ (A) waste 指浪費，語意不合。\n❌ (B) surrender 指投降、放棄。\n❌ (D) miss 指錯過，與文意相反。\n📚 出處：搭配詞 gain an understanding",
+   "psg": "2024 Peace Prize exhibition tells the powerful story of Nihon Hidankyo, the Japanese organization for survivors of the atomic bombs in 1945, and their work for a nuclear weapon-free world. The exhibition provides a moving 41 into the destruction caused by the bombs dropped over Hiroshima and Nagasaki in 1945. Through photographs and testimonies from the survivors, the audience 42 an understanding of the Peace Prize winner’s message: Nuclear weapons must never be used again! The renowned French Magnum photographer Antoine d’Agata 43 the survivors from Hiroshima and Nagasaki, who are called hibakusha in Japanese. He has captured the determined gazes of these elderly individuals, and the images stand in 44 contrast to archival photos of the destruction from 1945. For this year’s exhibition, the Nobel Peace Center has also collaborated 45 the world-famous Japanese architect Kengo Kuma, who has created a special installation with 1000 cedarwood objects from Hiroshima. Each object represents a hibakusha. The audience can pick up the figures, listen to their stories, and reflected on the ongoing struggle for a nuclear weapon-free world."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "portrays",
+    "has portrayed",
+    "portraying",
+    "to portray"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/114190_301_0205_43.webp",
-   "exp": "✅ (B) 該句以攝影師為主詞、需要一個主要動詞，且下一句用 has captured 呼應，故用現在完成式 has portrayed。\n❌ (A) portrays 雖為動詞，但與後文的現在完成式時態不一致。\n❌ (C) portraying 為分詞，句子將缺主要動詞。\n❌ (D) to portray 為不定詞，句子同樣缺主要動詞。\n📚 出處：現在完成式與主要動詞"
+   "exp": "✅ (B) 該句以攝影師為主詞、需要一個主要動詞，且下一句用 has captured 呼應，故用現在完成式 has portrayed。\n❌ (A) portrays 雖為動詞，但與後文的現在完成式時態不一致。\n❌ (C) portraying 為分詞，句子將缺主要動詞。\n❌ (D) to portray 為不定詞，句子同樣缺主要動詞。\n📚 出處：現在完成式與主要動詞",
+   "psg": "2024 Peace Prize exhibition tells the powerful story of Nihon Hidankyo, the Japanese organization for survivors of the atomic bombs in 1945, and their work for a nuclear weapon-free world. The exhibition provides a moving 41 into the destruction caused by the bombs dropped over Hiroshima and Nagasaki in 1945. Through photographs and testimonies from the survivors, the audience 42 an understanding of the Peace Prize winner’s message: Nuclear weapons must never be used again! The renowned French Magnum photographer Antoine d’Agata 43 the survivors from Hiroshima and Nagasaki, who are called hibakusha in Japanese. He has captured the determined gazes of these elderly individuals, and the images stand in 44 contrast to archival photos of the destruction from 1945. For this year’s exhibition, the Nobel Peace Center has also collaborated 45 the world-famous Japanese architect Kengo Kuma, who has created a special installation with 1000 cedarwood objects from Hiroshima. Each object represents a hibakusha. The audience can pick up the figures, listen to their stories, and reflected on the ongoing struggle for a nuclear weapon-free world."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "reasonable",
+    "positive",
+    "good",
+    "stark"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/114190_301_0205_44.webp",
-   "exp": "✅ (D) stand in stark contrast to 為固定用法，指與一九四五年的破壞影像形成「鮮明對比」。\n❌ (A) reasonable 不與 contrast 搭配。\n❌ (B) positive contrast 非英語慣用搭配。\n❌ (C) good contrast 語意含糊且非此處慣用語。\n📚 出處：搭配詞 stark contrast"
+   "exp": "✅ (D) stand in stark contrast to 為固定用法，指與一九四五年的破壞影像形成「鮮明對比」。\n❌ (A) reasonable 不與 contrast 搭配。\n❌ (B) positive contrast 非英語慣用搭配。\n❌ (C) good contrast 語意含糊且非此處慣用語。\n📚 出處：搭配詞 stark contrast",
+   "psg": "2024 Peace Prize exhibition tells the powerful story of Nihon Hidankyo, the Japanese organization for survivors of the atomic bombs in 1945, and their work for a nuclear weapon-free world. The exhibition provides a moving 41 into the destruction caused by the bombs dropped over Hiroshima and Nagasaki in 1945. Through photographs and testimonies from the survivors, the audience 42 an understanding of the Peace Prize winner’s message: Nuclear weapons must never be used again! The renowned French Magnum photographer Antoine d’Agata 43 the survivors from Hiroshima and Nagasaki, who are called hibakusha in Japanese. He has captured the determined gazes of these elderly individuals, and the images stand in 44 contrast to archival photos of the destruction from 1945. For this year’s exhibition, the Nobel Peace Center has also collaborated 45 the world-famous Japanese architect Kengo Kuma, who has created a special installation with 1000 cedarwood objects from Hiroshima. Each object represents a hibakusha. The audience can pick up the figures, listen to their stories, and reflected on the ongoing struggle for a nuclear weapon-free world."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "in",
+    "with",
+    "from",
+    "over"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/114190_301_0205_45.webp",
-   "exp": "✅ (B) collaborate with somebody 為固定搭配，指與建築師隈研吾合作。\n❌ (A) collaborate in 後接合作的「事項」而非對象。\n❌ (C) from 不與 collaborate 搭配。\n❌ (D) over 不與 collaborate 搭配表對象。\n📚 出處：動詞 collaborate 的介系詞搭配"
+   "exp": "✅ (B) collaborate with somebody 為固定搭配，指與建築師隈研吾合作。\n❌ (A) collaborate in 後接合作的「事項」而非對象。\n❌ (C) from 不與 collaborate 搭配。\n❌ (D) over 不與 collaborate 搭配表對象。\n📚 出處：動詞 collaborate 的介系詞搭配",
+   "psg": "2024 Peace Prize exhibition tells the powerful story of Nihon Hidankyo, the Japanese organization for survivors of the atomic bombs in 1945, and their work for a nuclear weapon-free world. The exhibition provides a moving 41 into the destruction caused by the bombs dropped over Hiroshima and Nagasaki in 1945. Through photographs and testimonies from the survivors, the audience 42 an understanding of the Peace Prize winner’s message: Nuclear weapons must never be used again! The renowned French Magnum photographer Antoine d’Agata 43 the survivors from Hiroshima and Nagasaki, who are called hibakusha in Japanese. He has captured the determined gazes of these elderly individuals, and the images stand in 44 contrast to archival photos of the destruction from 1945. For this year’s exhibition, the Nobel Peace Center has also collaborated 45 the world-famous Japanese architect Kengo Kuma, who has created a special installation with 1000 cedarwood objects from Hiroshima. Each object represents a hibakusha. The audience can pick up the figures, listen to their stories, and reflected on the ongoing struggle for a nuclear weapon-free world."
   },
   {
    "n": 46,

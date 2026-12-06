@@ -681,49 +681,46 @@ window.APP_EXAM_PAPERS['pol-106-1-c013'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 48 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "infuse",
+    "evacuate",
+    "appeal",
+    "operate"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/106070_602_0210_48.webp",
-   "exp": "✅ (B) evacuate 意為「疏散、撤離」，句意指鐵道係供列車於發生緊急狀況需要「疏散列車（evacuate a train）」時，乘客之避難逃生途徑。\n❌ (A) infuse 意為注入、灌注，與疏散乘客離開列車之語意不合。\n❌ (C) appeal 意為呼籲、吸引，無法與列車搭配作為逃生動作。\n❌ (D) operate 意為操作、運轉，避難逃生途徑係於緊急撤離時使用而非日常運轉列車。\n📚 出處：專業英文（軌道大眾運輸逃生與 NFPA 130 標準）。"
+   "exp": "✅ (B) evacuate 意為「疏散、撤離」，句意指鐵道係供列車於發生緊急狀況需要「疏散列車（evacuate a train）」時，乘客之避難逃生途徑。\n❌ (A) infuse 意為注入、灌注，與疏散乘客離開列車之語意不合。\n❌ (C) appeal 意為呼籲、吸引，無法與列車搭配作為逃生動作。\n❌ (D) operate 意為操作、運轉，避難逃生途徑係於緊急撤離時使用而非日常運轉列車。\n📚 出處：專業英文（軌道大眾運輸逃生與 NFPA 130 標準）。",
+   "psg": "The trainway typically serves as the means of egress for passengers in the event it becomes necessary to 48 a train. In an enclosed train/tunnel, the means of egress includes enclosed 49 and cross passageways that serve as points of safety. The maximum 50 between exits and cross passageways permitted by NFPA 130 is 762 m and 244 m, respectively."
   },
   {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "corners",
+    "exits",
+    "compartments",
+    "envelopes"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/106070_602_0210_49.webp",
-   "exp": "✅ (B) exits 意為「出口」，文中所指「enclosed exits（封閉式安全出口）」與聯絡橫坑（cross passageways）同為隧道內之安全避難設施，且與後文 exits 一詞呼應。\n❌ (A) corners 意為角落，非軌道隧道之避難逃生出口設施。\n❌ (C) compartments 意為車廂或隔間，逃生路徑係通往車廂外之出口而非封閉車廂。\n❌ (D) envelopes 意為信封或外殼，與人員避難逃生設施無關。\n📚 出處：專業英文（NFPA 130 軌道車輛及固定路權捷運系統安全標準）。"
+   "exp": "✅ (B) exits 意為「出口」，文中所指「enclosed exits（封閉式安全出口）」與聯絡橫坑（cross passageways）同為隧道內之安全避難設施，且與後文 exits 一詞呼應。\n❌ (A) corners 意為角落，非軌道隧道之避難逃生出口設施。\n❌ (C) compartments 意為車廂或隔間，逃生路徑係通往車廂外之出口而非封閉車廂。\n❌ (D) envelopes 意為信封或外殼，與人員避難逃生設施無關。\n📚 出處：專業英文（NFPA 130 軌道車輛及固定路權捷運系統安全標準）。",
+   "psg": "The trainway typically serves as the means of egress for passengers in the event it becomes necessary to 48 a train. In an enclosed train/tunnel, the means of egress includes enclosed 49 and cross passageways that serve as points of safety. The maximum 50 between exits and cross passageways permitted by NFPA 130 is 762 m and 244 m, respectively."
   },
   {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 50 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "height",
+    "pressure",
+    "temperature",
+    "distance"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/106070_602_0210_50.webp",
-   "exp": "✅ (D) distance 意為「距離」，句中 762 m 與 244 m 皆為長度／距離單位，指 NFPA 130 規定出口與橫向聯絡道間所允許的最大「間距／距離」。\n❌ (A) height 意為高度，文中數據單位 762 公尺與 244 公尺指水平逃生間距而非垂直高度。\n❌ (B) pressure 意為壓力，單位通常為 Pa 或 bar，與公尺（m）不合。\n❌ (C) temperature 意為溫度，單位通常為攝氏或華氏度，與公尺長度無涉。\n📚 出處：專業英文（NFPA 130 避難逃生出口距離規範）。"
+   "exp": "✅ (D) distance 意為「距離」，句中 762 m 與 244 m 皆為長度／距離單位，指 NFPA 130 規定出口與橫向聯絡道間所允許的最大「間距／距離」。\n❌ (A) height 意為高度，文中數據單位 762 公尺與 244 公尺指水平逃生間距而非垂直高度。\n❌ (B) pressure 意為壓力，單位通常為 Pa 或 bar，與公尺（m）不合。\n❌ (C) temperature 意為溫度，單位通常為攝氏或華氏度，與公尺長度無涉。\n📚 出處：專業英文（NFPA 130 避難逃生出口距離規範）。",
+   "psg": "The trainway typically serves as the means of egress for passengers in the event it becomes necessary to 48 a train. In an enclosed train/tunnel, the means of egress includes enclosed 49 and cross passageways that serve as points of safety. The maximum 50 between exits and cross passageways permitted by NFPA 130 is 762 m and 244 m, respectively."
   }
  ]
 };

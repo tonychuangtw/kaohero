@@ -1074,81 +1074,76 @@ window.APP_EXAM_PAPERS['tou-103-1-d006'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 76 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "la fête",
+    "l’incident",
+    "l’évènement",
+    "l’activité"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/103040_403_0408_76.webp",
-   "exp": "✅ (C) 空格後的形容詞是陽性單數「principal」，主詞必須是陽性名詞，四個選項中只有「l'évènement」是陽性。「l'évènement principal du cinéma en France」＝「法國電影界最重要的盛事」，正好帶出下文的坎城影展。\n❌ (A) 「la fête」是陰性，須寫成 la fête principale，性數不合。\n❌ (B) 「l'incident」雖為陽性，但意思是「突發事件、小事故」，用來形容影展語意錯誤。\n❌ (D) 「l'activité」是陰性，須用 principale，且語意僅是泛稱「活動」，份量不足。\n📚 出處：法語名詞陰陽性與形容詞一致（accord de l'adjectif）"
+   "exp": "✅ (C) 空格後的形容詞是陽性單數「principal」，主詞必須是陽性名詞，四個選項中只有「l'évènement」是陽性。「l'évènement principal du cinéma en France」＝「法國電影界最重要的盛事」，正好帶出下文的坎城影展。\n❌ (A) 「la fête」是陰性，須寫成 la fête principale，性數不合。\n❌ (B) 「l'incident」雖為陽性，但意思是「突發事件、小事故」，用來形容影展語意錯誤。\n❌ (D) 「l'activité」是陰性，須用 principale，且語意僅是泛稱「活動」，份量不足。\n📚 出處：法語名詞陰陽性與形容詞一致（accord de l'adjectif）",
+   "psg": "En mai chaque année, a lieu 76 principal du cinéma en France: le Festival de 77 . Il se déroule dans un cadre prestigieux, sur 78 , à quelques pas des flots bleus de 79 . C’est une occasion unique pour les amateurs d’apercevoir 80 de cinéma faire leur entrée sur le tapis rouge qui couvre les “24 marches de la gloire” du Palais des Festivals et des Congrès."
   },
   {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 77 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Avignon",
+    "Cannes",
+    "Marseille",
+    "Paris"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/103040_403_0408_77.webp",
-   "exp": "✅ (B) 每年五月在法國舉行的世界級影展是「le Festival de Cannes」（坎城影展）。下文提到的紅毯、「24 marches de la gloire」與 Palais des Festivals et des Congrès 都是坎城影展宮的標誌，可直接對應。\n❌ (A) Avignon（亞維儂）辦的是每年七月的戲劇節（Festival d'Avignon），不是影展。\n❌ (C) Marseille（馬賽）是法國第二大城與地中海港口，並無此國際影展。\n❌ (D) Paris（巴黎）雖是文化中心，但沒有五月舉行的同級影展。\n📚 出處：法國文化常識—坎城影展（Festival de Cannes）"
+   "exp": "✅ (B) 每年五月在法國舉行的世界級影展是「le Festival de Cannes」（坎城影展）。下文提到的紅毯、「24 marches de la gloire」與 Palais des Festivals et des Congrès 都是坎城影展宮的標誌，可直接對應。\n❌ (A) Avignon（亞維儂）辦的是每年七月的戲劇節（Festival d'Avignon），不是影展。\n❌ (C) Marseille（馬賽）是法國第二大城與地中海港口，並無此國際影展。\n❌ (D) Paris（巴黎）雖是文化中心，但沒有五月舉行的同級影展。\n📚 出處：法國文化常識—坎城影展（Festival de Cannes）",
+   "psg": "En mai chaque année, a lieu 76 principal du cinéma en France: le Festival de 77 . Il se déroule dans un cadre prestigieux, sur 78 , à quelques pas des flots bleus de 79 . C’est une occasion unique pour les amateurs d’apercevoir 80 de cinéma faire leur entrée sur le tapis rouge qui couvre les “24 marches de la gloire” du Palais des Festivals et des Congrès."
   },
   {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 78 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "la Croisière",
+    "la Croisade",
+    "la Croisette",
+    "le Croisement"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/103040_403_0408_78.webp",
-   "exp": "✅ (C) 坎城影展舉行地點在濱海大道「la Croisette」（Boulevard de la Croisette），影展宮就座落於此，因此說「sur la Croisette」（在克羅瓦塞特大道上）。\n❌ (A) 「la croisière」意為「郵輪旅遊、航程」，是活動不是地點，不能用 sur 接。\n❌ (B) 「la croisade」意為「十字軍東征」，語意完全不合。\n❌ (D) 「le croisement」意為「十字路口、交會處」，是普通名詞，不是坎城的地名。\n📚 出處：法國地理與詞義辨析—La Croisette（坎城濱海大道）"
+   "exp": "✅ (C) 坎城影展舉行地點在濱海大道「la Croisette」（Boulevard de la Croisette），影展宮就座落於此，因此說「sur la Croisette」（在克羅瓦塞特大道上）。\n❌ (A) 「la croisière」意為「郵輪旅遊、航程」，是活動不是地點，不能用 sur 接。\n❌ (B) 「la croisade」意為「十字軍東征」，語意完全不合。\n❌ (D) 「le croisement」意為「十字路口、交會處」，是普通名詞，不是坎城的地名。\n📚 出處：法國地理與詞義辨析—La Croisette（坎城濱海大道）",
+   "psg": "En mai chaque année, a lieu 76 principal du cinéma en France: le Festival de 77 . Il se déroule dans un cadre prestigieux, sur 78 , à quelques pas des flots bleus de 79 . C’est une occasion unique pour les amateurs d’apercevoir 80 de cinéma faire leur entrée sur le tapis rouge qui couvre les “24 marches de la gloire” du Palais des Festivals et des Congrès."
   },
   {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 79 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "la Méditerranée",
+    "l’Atlantique",
+    "le Pacifique",
+    "la mer Egée"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/103040_403_0408_79.webp",
-   "exp": "✅ (A) 坎城位於法國東南部蔚藍海岸（Côte d'Azur），面對的是地中海，故「à quelques pas des flots bleus de la Méditerranée」＝「離地中海的碧藍海水僅數步之遙」。\n❌ (B) 「l'Atlantique」大西洋在法國西岸（如 Biarritz、Bordeaux 一帶），與坎城位置不符。\n❌ (C) 「le Pacifique」太平洋遠在亞洲與美洲之間，法國本土不臨太平洋。\n❌ (D) 「la mer Égée」愛琴海位於希臘與土耳其之間，不在法國。\n📚 出處：法國地理—蔚藍海岸與地中海（la Méditerranée）"
+   "exp": "✅ (A) 坎城位於法國東南部蔚藍海岸（Côte d'Azur），面對的是地中海，故「à quelques pas des flots bleus de la Méditerranée」＝「離地中海的碧藍海水僅數步之遙」。\n❌ (B) 「l'Atlantique」大西洋在法國西岸（如 Biarritz、Bordeaux 一帶），與坎城位置不符。\n❌ (C) 「le Pacifique」太平洋遠在亞洲與美洲之間，法國本土不臨太平洋。\n❌ (D) 「la mer Égée」愛琴海位於希臘與土耳其之間，不在法國。\n📚 出處：法國地理—蔚藍海岸與地中海（la Méditerranée）",
+   "psg": "En mai chaque année, a lieu 76 principal du cinéma en France: le Festival de 77 . Il se déroule dans un cadre prestigieux, sur 78 , à quelques pas des flots bleus de 79 . C’est une occasion unique pour les amateurs d’apercevoir 80 de cinéma faire leur entrée sur le tapis rouge qui couvre les “24 marches de la gloire” du Palais des Festivals et des Congrès."
   },
   {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 80 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "les joueurs",
+    "les stars",
+    "les célèbres",
+    "les personnes"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/103040_403_0408_80.webp",
-   "exp": "✅ (B) 「les stars de cinéma」是法語慣用說法，指「電影明星」。整句「les amateurs d'apercevoir les stars de cinéma faire leur entrée sur le tapis rouge」＝「影迷有機會一睹影星踏上紅毯」，與紅毯情境完全相符。\n❌ (A) 「les joueurs」指球員或玩家，屬運動、遊戲範疇，不會走影展紅毯。\n❌ (C) 「célèbre」是形容詞，不能直接加冠詞當名詞用，要說「les célébrités」才通。\n❌ (D) 「les personnes」只是泛指「人們」，語意空泛，且法語稱電影圈人士是「les gens de cinéma」，不說 les personnes de cinéma。\n📚 出處：法語詞彙—les stars de cinéma 與形容詞名詞化辨析"
+   "exp": "✅ (B) 「les stars de cinéma」是法語慣用說法，指「電影明星」。整句「les amateurs d'apercevoir les stars de cinéma faire leur entrée sur le tapis rouge」＝「影迷有機會一睹影星踏上紅毯」，與紅毯情境完全相符。\n❌ (A) 「les joueurs」指球員或玩家，屬運動、遊戲範疇，不會走影展紅毯。\n❌ (C) 「célèbre」是形容詞，不能直接加冠詞當名詞用，要說「les célébrités」才通。\n❌ (D) 「les personnes」只是泛指「人們」，語意空泛，且法語稱電影圈人士是「les gens de cinéma」，不說 les personnes de cinéma。\n📚 出處：法語詞彙—les stars de cinéma 與形容詞名詞化辨析",
+   "psg": "En mai chaque année, a lieu 76 principal du cinéma en France: le Festival de 77 . Il se déroule dans un cadre prestigieux, sur 78 , à quelques pas des flots bleus de 79 . C’est une occasion unique pour les amateurs d’apercevoir 80 de cinéma faire leur entrée sur le tapis rouge qui couvre les “24 marches de la gloire” du Palais des Festivals et des Congrès."
   }
  ]
 };

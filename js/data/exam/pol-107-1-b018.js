@@ -794,81 +794,76 @@ window.APP_EXAM_PAPERS['pol-107-1-b018'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 56 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "undermine",
+    "encompass",
+    "manifest",
+    "irritate"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/107070_512_0210_56.webp",
-   "exp": "✅ (A) undermine 意為「削弱、破壞」，文中指「降低任何可能破壞或危害海事安全之潛在威脅」，最符合題意。\n❌ (B) encompass 意為「包含、圍繞」，與威脅對安全的負面破壞語境不符。\n❌ (C) manifest 意為「顯示、表明」，無法表達對海事安全之損害侵害。\n❌ (D) irritate 意為「激怒、使惱火」，通常以人為對象，不適用於安全制度。\n📚 出處：國際海事組織（IMO）海事安全報告；海事專業英文。"
+   "exp": "✅ (A) undermine 意為「削弱、破壞」，文中指「降低任何可能破壞或危害海事安全之潛在威脅」，最符合題意。\n❌ (B) encompass 意為「包含、圍繞」，與威脅對安全的負面破壞語境不符。\n❌ (C) manifest 意為「顯示、表明」，無法表達對海事安全之損害侵害。\n❌ (D) irritate 意為「激怒、使惱火」，通常以人為對象，不適用於安全制度。\n📚 出處：國際海事組織（IMO）海事安全報告；海事專業英文。",
+   "psg": "The International Maritime Organization (IMO) has within its mandate to make trade and travel by sea as safe and secure as possible. To reduce any threats with the potential to 56 maritime security, the Organization develops suitable regulations and guidance through the Maritime Safety Committee and with input from its Facilitation Committee and Legal Committee. The threat posed by piracy and 57 robbery against ships has been on the IMO’s agenda since the early 1980s. In the late 1990s and the early 2000s, the focus was on the South China Sea and the Straits of Malacca and Singapore. More recently, since 2005, the Organization has focused on piracy 58 the coast of Somalia, in the Gulf of Aden and the wider Indian Ocean. Currently, it is implementing a strategy for enhancing maritime security in West and Central Africa, 59 the region’s maritime security agreements. The Organization, with support and cooperation from the shipping industry, has developed and adopted several antipiracy 60 , which have contributed to the mitigation of the negative impact posed by piracy worldwide."
   },
   {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 57 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "armful",
+    "armless",
+    "arming",
+    "armed"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/107070_512_0210_57.webp",
-   "exp": "✅ (D) armed 意為「武裝的」，armed robbery against ships（對船舶之武裝劫搶）為國際海事組織與海事法規之標準法律用語。\n❌ (A) armful 意為「一抱之量」，為數量名詞，與搶劫無關。\n❌ (B) armless 意為「無手臂的、無武器的」，與暴力劫搶語意矛盾。\n❌ (C) arming 意為「武裝過程（動名詞）」，不適合作形容詞修飾犯罪行為。\n📚 出處：聯合國海洋法公約；IMO 海盜與武裝搶劫報告。"
+   "exp": "✅ (D) armed 意為「武裝的」，armed robbery against ships（對船舶之武裝劫搶）為國際海事組織與海事法規之標準法律用語。\n❌ (A) armful 意為「一抱之量」，為數量名詞，與搶劫無關。\n❌ (B) armless 意為「無手臂的、無武器的」，與暴力劫搶語意矛盾。\n❌ (C) arming 意為「武裝過程（動名詞）」，不適合作形容詞修飾犯罪行為。\n📚 出處：聯合國海洋法公約；IMO 海盜與武裝搶劫報告。",
+   "psg": "The International Maritime Organization (IMO) has within its mandate to make trade and travel by sea as safe and secure as possible. To reduce any threats with the potential to 56 maritime security, the Organization develops suitable regulations and guidance through the Maritime Safety Committee and with input from its Facilitation Committee and Legal Committee. The threat posed by piracy and 57 robbery against ships has been on the IMO’s agenda since the early 1980s. In the late 1990s and the early 2000s, the focus was on the South China Sea and the Straits of Malacca and Singapore. More recently, since 2005, the Organization has focused on piracy 58 the coast of Somalia, in the Gulf of Aden and the wider Indian Ocean. Currently, it is implementing a strategy for enhancing maritime security in West and Central Africa, 59 the region’s maritime security agreements. The Organization, with support and cooperation from the shipping industry, has developed and adopted several antipiracy 60 , which have contributed to the mitigation of the negative impact posed by piracy worldwide."
   },
   {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 58 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "off",
+    "upon",
+    "below",
+    "through"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/107070_512_0210_58.webp",
-   "exp": "✅ (A) off 在海事英語中與 the coast 搭配表示「在……外海／沿海」，piracy off the coast of Somalia 即指「索馬利亞外海之海盜行為」。\n❌ (B) upon 意為「在……之上」，不能用以指稱沿岸鄰近海域。\n❌ (C) below 意為「在……下方」，無法表達外海之地理相對位置。\n❌ (D) through 意為「穿越」，非表示鄰近海岸海域之適當介系詞。\n📚 出處：海事地理介系詞；IMO 反海盜作業指引。"
+   "exp": "✅ (A) off 在海事英語中與 the coast 搭配表示「在……外海／沿海」，piracy off the coast of Somalia 即指「索馬利亞外海之海盜行為」。\n❌ (B) upon 意為「在……之上」，不能用以指稱沿岸鄰近海域。\n❌ (C) below 意為「在……下方」，無法表達外海之地理相對位置。\n❌ (D) through 意為「穿越」，非表示鄰近海岸海域之適當介系詞。\n📚 出處：海事地理介系詞；IMO 反海盜作業指引。",
+   "psg": "The International Maritime Organization (IMO) has within its mandate to make trade and travel by sea as safe and secure as possible. To reduce any threats with the potential to 56 maritime security, the Organization develops suitable regulations and guidance through the Maritime Safety Committee and with input from its Facilitation Committee and Legal Committee. The threat posed by piracy and 57 robbery against ships has been on the IMO’s agenda since the early 1980s. In the late 1990s and the early 2000s, the focus was on the South China Sea and the Straits of Malacca and Singapore. More recently, since 2005, the Organization has focused on piracy 58 the coast of Somalia, in the Gulf of Aden and the wider Indian Ocean. Currently, it is implementing a strategy for enhancing maritime security in West and Central Africa, 59 the region’s maritime security agreements. The Organization, with support and cooperation from the shipping industry, has developed and adopted several antipiracy 60 , which have contributed to the mitigation of the negative impact posed by piracy worldwide."
   },
   {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 59 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "for fear of",
+    "in line with",
+    "at the cost of",
+    "on the way to"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/107070_512_0210_59.webp",
-   "exp": "✅ (B) in line with 意為「符合、與……一致」，指在推動西非與中非海事安全策略時，與該區域的海事安全協定保持一致。\n❌ (A) for fear of 意為「唯恐、以免」，後接負面顧慮，不符此處配合協定推動政策之語意。\n❌ (C) at the cost of 意為「以……為代價」，帶有重大犧牲意涵，不合政策合作之脈絡。\n❌ (D) on the way to 意為「在前往……途中」，非用於表述政策協調一致性。\n📚 出處：國際海事安全合作政策；海事英文片語。"
+   "exp": "✅ (B) in line with 意為「符合、與……一致」，指在推動西非與中非海事安全策略時，與該區域的海事安全協定保持一致。\n❌ (A) for fear of 意為「唯恐、以免」，後接負面顧慮，不符此處配合協定推動政策之語意。\n❌ (C) at the cost of 意為「以……為代價」，帶有重大犧牲意涵，不合政策合作之脈絡。\n❌ (D) on the way to 意為「在前往……途中」，非用於表述政策協調一致性。\n📚 出處：國際海事安全合作政策；海事英文片語。",
+   "psg": "The International Maritime Organization (IMO) has within its mandate to make trade and travel by sea as safe and secure as possible. To reduce any threats with the potential to 56 maritime security, the Organization develops suitable regulations and guidance through the Maritime Safety Committee and with input from its Facilitation Committee and Legal Committee. The threat posed by piracy and 57 robbery against ships has been on the IMO’s agenda since the early 1980s. In the late 1990s and the early 2000s, the focus was on the South China Sea and the Straits of Malacca and Singapore. More recently, since 2005, the Organization has focused on piracy 58 the coast of Somalia, in the Gulf of Aden and the wider Indian Ocean. Currently, it is implementing a strategy for enhancing maritime security in West and Central Africa, 59 the region’s maritime security agreements. The Organization, with support and cooperation from the shipping industry, has developed and adopted several antipiracy 60 , which have contributed to the mitigation of the negative impact posed by piracy worldwide."
   },
   {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 60 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "disputes",
+    "offenses",
+    "incidents",
+    "measures"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/107070_512_0210_60.webp",
-   "exp": "✅ (D) measures 意為「措施」，antipiracy measures 指「反海盜措施」，與動詞 developed and adopted（研擬並採行）搭配最適切。\n❌ (A) disputes 意為「爭端、糾紛」，國際組織研擬通過的非海盜爭端。\n❌ (B) offenses 意為「違法罪行」，非國際組織所主動制定之防制工具。\n❌ (C) incidents 意為「意外事故、事件」，無法作為組織研擬推行之對策。\n📚 出處：海事反海盜最佳管理指引（BMP）；海巡專業英語。"
+   "exp": "✅ (D) measures 意為「措施」，antipiracy measures 指「反海盜措施」，與動詞 developed and adopted（研擬並採行）搭配最適切。\n❌ (A) disputes 意為「爭端、糾紛」，國際組織研擬通過的非海盜爭端。\n❌ (B) offenses 意為「違法罪行」，非國際組織所主動制定之防制工具。\n❌ (C) incidents 意為「意外事故、事件」，無法作為組織研擬推行之對策。\n📚 出處：海事反海盜最佳管理指引（BMP）；海巡專業英語。",
+   "psg": "The International Maritime Organization (IMO) has within its mandate to make trade and travel by sea as safe and secure as possible. To reduce any threats with the potential to 56 maritime security, the Organization develops suitable regulations and guidance through the Maritime Safety Committee and with input from its Facilitation Committee and Legal Committee. The threat posed by piracy and 57 robbery against ships has been on the IMO’s agenda since the early 1980s. In the late 1990s and the early 2000s, the focus was on the South China Sea and the Straits of Malacca and Singapore. More recently, since 2005, the Organization has focused on piracy 58 the coast of Somalia, in the Gulf of Aden and the wider Indian Ocean. Currently, it is implementing a strategy for enhancing maritime security in West and Central Africa, 59 the region’s maritime security agreements. The Organization, with support and cooperation from the shipping industry, has developed and adopted several antipiracy 60 , which have contributed to the mitigation of the negative impact posed by piracy worldwide."
   }
  ]
 };

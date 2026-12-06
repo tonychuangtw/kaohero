@@ -584,81 +584,76 @@ window.APP_EXAM_PAPERS['pol-110-1-c013'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "realize",
+    "resume",
+    "respect",
+    "reassure"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/110070_602_0209_41.webp",
-   "exp": "✅ (A) come to realize 意為「逐漸體認到」。本文敘述八仙樂園彩色粉塵起火造成數百名遊客灼傷，台灣人因此體認到粉塵的危險，後文接著說明粉塵爆炸五大成因與國人缺乏專業知識，填 realize 才與全文脈絡一致。\n❌ (B) resume 意為恢復、重新開始，與體認危險無關。\n❌ (C) respect 意為尊敬、敬重，本文重點在民眾原先不知情、事後才「認識到」危險，而非表達敬意。\n❌ (D) reassure 意為使安心，與提醒危險的文意相反。\n📚 出處：克漏字慣用語 come to realize（開始體認到）。"
+   "exp": "✅ (A) come to realize 意為「逐漸體認到」。本文敘述八仙樂園彩色粉塵起火造成數百名遊客灼傷，台灣人因此體認到粉塵的危險，後文接著說明粉塵爆炸五大成因與國人缺乏專業知識，填 realize 才與全文脈絡一致。\n❌ (B) resume 意為恢復、重新開始，與體認危險無關。\n❌ (C) respect 意為尊敬、敬重，本文重點在民眾原先不知情、事後才「認識到」危險，而非表達敬意。\n❌ (D) reassure 意為使安心，與提醒危險的文意相反。\n📚 出處：克漏字慣用語 come to realize（開始體認到）。",
+   "psg": "The Formosa Fun Coast Water Park in New Taipei City burst into flames on the night of June 27, 2015 after colored powder was shot from the stage. Hundreds of tourists were burned and the Taiwanese therefore come to 41 the danger of dust. The five main causes of dust explosion are: large amounts of flammable dust disseminated in the air, source of 42 , poor ventilation, sufficient oxygen and careless use of powder. Health Business Weekly reports, many people believe the cause of this tragedy is lack of 43 knowledge and negligence of the danger of dust. Dust explosions are caused by flammable particles burning rapidly in a 44 space. If an indoor environment has sufficient oxygen where the dust is at a high 45 and meets a heat source, then there might be a chance of explosion."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "attention",
+    "ignition",
+    "initiation",
+    "animation"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/110070_602_0209_42.webp",
-   "exp": "✅ (B) source of ignition 是消防專有名詞「引火源、火源」。本文列出粉塵爆炸五大成因：空氣中懸浮大量可燃粉塵、引火源、通風不良、氧氣充足、粉末使用不慎，空格處正是五要件中的火源。\n❌ (A) attention 意為注意力，source of attention 與爆炸要件無關。\n❌ (C) initiation 意為開始、入會儀式，非火源之專業用語。\n❌ (D) animation 意為動畫、生氣蓬勃，語意完全不合。\n📚 出處：粉塵爆炸五要件；source of ignition（引火源）。"
+   "exp": "✅ (B) source of ignition 是消防專有名詞「引火源、火源」。本文列出粉塵爆炸五大成因：空氣中懸浮大量可燃粉塵、引火源、通風不良、氧氣充足、粉末使用不慎，空格處正是五要件中的火源。\n❌ (A) attention 意為注意力，source of attention 與爆炸要件無關。\n❌ (C) initiation 意為開始、入會儀式，非火源之專業用語。\n❌ (D) animation 意為動畫、生氣蓬勃，語意完全不合。\n📚 出處：粉塵爆炸五要件；source of ignition（引火源）。",
+   "psg": "The Formosa Fun Coast Water Park in New Taipei City burst into flames on the night of June 27, 2015 after colored powder was shot from the stage. Hundreds of tourists were burned and the Taiwanese therefore come to 41 the danger of dust. The five main causes of dust explosion are: large amounts of flammable dust disseminated in the air, source of 42 , poor ventilation, sufficient oxygen and careless use of powder. Health Business Weekly reports, many people believe the cause of this tragedy is lack of 43 knowledge and negligence of the danger of dust. Dust explosions are caused by flammable particles burning rapidly in a 44 space. If an indoor environment has sufficient oxygen where the dust is at a high 45 and meets a heat source, then there might be a chance of explosion."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "professional",
+    "occasional",
+    "affordable",
+    "remarkable"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/110070_602_0209_43.webp",
-   "exp": "✅ (A) lack of professional knowledge 意為「缺乏專業知識」。本文指出許多人認為這場悲劇的原因是缺乏專業知識並輕忽粉塵的危險，professional knowledge 與後面並列的 negligence（疏忽）語意相配。\n❌ (B) occasional 意為偶爾的，不用來修飾 knowledge。\n❌ (C) affordable 意為負擔得起的，用於價格或費用。\n❌ (D) remarkable 意為卓越的、引人注目的，與 lack of 搭配語意怪異。\n📚 出處：克漏字搭配 professional knowledge（專業知識）。"
+   "exp": "✅ (A) lack of professional knowledge 意為「缺乏專業知識」。本文指出許多人認為這場悲劇的原因是缺乏專業知識並輕忽粉塵的危險，professional knowledge 與後面並列的 negligence（疏忽）語意相配。\n❌ (B) occasional 意為偶爾的，不用來修飾 knowledge。\n❌ (C) affordable 意為負擔得起的，用於價格或費用。\n❌ (D) remarkable 意為卓越的、引人注目的，與 lack of 搭配語意怪異。\n📚 出處：克漏字搭配 professional knowledge（專業知識）。",
+   "psg": "The Formosa Fun Coast Water Park in New Taipei City burst into flames on the night of June 27, 2015 after colored powder was shot from the stage. Hundreds of tourists were burned and the Taiwanese therefore come to 41 the danger of dust. The five main causes of dust explosion are: large amounts of flammable dust disseminated in the air, source of 42 , poor ventilation, sufficient oxygen and careless use of powder. Health Business Weekly reports, many people believe the cause of this tragedy is lack of 43 knowledge and negligence of the danger of dust. Dust explosions are caused by flammable particles burning rapidly in a 44 space. If an indoor environment has sufficient oxygen where the dust is at a high 45 and meets a heat source, then there might be a chance of explosion."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "near",
+    "nearly",
+    "closed",
+    "close"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/110070_602_0209_44.webp",
-   "exp": "✅ (C) closed space 意為「密閉空間」。粉塵爆炸是可燃微粒在密閉空間中急速燃燒所致，唯有密閉才能使壓力急遽累積而形成爆炸；此處用過去分詞 closed 當形容詞修飾 space。\n❌ (A) near 意為附近的，near space 無法描述爆炸所需的環境條件。\n❌ (B) nearly 是副詞，不能直接修飾名詞 space，詞性錯誤。\n❌ (D) close 作形容詞時意為接近的、親近的（發音亦不同），並非「密閉的」。\n📚 出處：粉塵爆炸原理；closed space（密閉空間）。"
+   "exp": "✅ (C) closed space 意為「密閉空間」。粉塵爆炸是可燃微粒在密閉空間中急速燃燒所致，唯有密閉才能使壓力急遽累積而形成爆炸；此處用過去分詞 closed 當形容詞修飾 space。\n❌ (A) near 意為附近的，near space 無法描述爆炸所需的環境條件。\n❌ (B) nearly 是副詞，不能直接修飾名詞 space，詞性錯誤。\n❌ (D) close 作形容詞時意為接近的、親近的（發音亦不同），並非「密閉的」。\n📚 出處：粉塵爆炸原理；closed space（密閉空間）。",
+   "psg": "The Formosa Fun Coast Water Park in New Taipei City burst into flames on the night of June 27, 2015 after colored powder was shot from the stage. Hundreds of tourists were burned and the Taiwanese therefore come to 41 the danger of dust. The five main causes of dust explosion are: large amounts of flammable dust disseminated in the air, source of 42 , poor ventilation, sufficient oxygen and careless use of powder. Health Business Weekly reports, many people believe the cause of this tragedy is lack of 43 knowledge and negligence of the danger of dust. Dust explosions are caused by flammable particles burning rapidly in a 44 space. If an indoor environment has sufficient oxygen where the dust is at a high 45 and meets a heat source, then there might be a chance of explosion."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "admission",
+    "reception",
+    "recognition",
+    "concentration"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/110070_602_0209_45.webp",
-   "exp": "✅ (D) dust concentration 意為「粉塵濃度」。本文結語指出：若室內環境氧氣充足、粉塵濃度高又遇到熱源，就可能發生爆炸；粉塵須達爆炸下限以上的濃度才會引爆，故填 concentration。\n❌ (A) admission 意為入場、准許、承認，無法描述粉塵狀態。\n❌ (B) reception 意為接待、收訊，與濃度無關。\n❌ (C) recognition 意為認出、認可，屬認知用語，不能說粉塵處於高 recognition。\n📚 出處：粉塵爆炸下限（LEL）；concentration（濃度）。"
+   "exp": "✅ (D) dust concentration 意為「粉塵濃度」。本文結語指出：若室內環境氧氣充足、粉塵濃度高又遇到熱源，就可能發生爆炸；粉塵須達爆炸下限以上的濃度才會引爆，故填 concentration。\n❌ (A) admission 意為入場、准許、承認，無法描述粉塵狀態。\n❌ (B) reception 意為接待、收訊，與濃度無關。\n❌ (C) recognition 意為認出、認可，屬認知用語，不能說粉塵處於高 recognition。\n📚 出處：粉塵爆炸下限（LEL）；concentration（濃度）。",
+   "psg": "The Formosa Fun Coast Water Park in New Taipei City burst into flames on the night of June 27, 2015 after colored powder was shot from the stage. Hundreds of tourists were burned and the Taiwanese therefore come to 41 the danger of dust. The five main causes of dust explosion are: large amounts of flammable dust disseminated in the air, source of 42 , poor ventilation, sufficient oxygen and careless use of powder. Health Business Weekly reports, many people believe the cause of this tragedy is lack of 43 knowledge and negligence of the danger of dust. Dust explosions are caused by flammable particles burning rapidly in a 44 space. If an indoor environment has sufficient oxygen where the dust is at a high 45 and meets a heat source, then there might be a chance of explosion."
   },
   {
    "n": 46,

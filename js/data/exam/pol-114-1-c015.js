@@ -662,7 +662,8 @@ window.APP_EXAM_PAPERS['pol-114-1-c015'] = {
     "No valid paperwork to access Taiwan"
    ],
    "a": 3,
-   "exp": "✅ (D) 文中寫道 Upon his arrest, authorities found he lacked legal documentation for entry，即逮捕時查出他沒有合法入境所需的文件，與選項「無有效證件進入臺灣」相符。\n❌ (A) 文章未提及任何被竊的臺灣身分證件。\n❌ (B) 文章未提及武器或大型行李袋。\n❌ (C) 文章未提及毒品。\n📚 出處：閱讀測驗細節題（lacked legal documentation for entry）。"
+   "exp": "✅ (D) 文中寫道 Upon his arrest, authorities found he lacked legal documentation for entry，即逮捕時查出他沒有合法入境所需的文件，與選項「無有效證件進入臺灣」相符。\n❌ (A) 文章未提及任何被竊的臺灣身分證件。\n❌ (B) 文章未提及武器或大型行李袋。\n❌ (C) 文章未提及毒品。\n📚 出處：閱讀測驗細節題（lacked legal documentation for entry）。",
+   "psg": "There have been several notable incidents in Taiwan involving Coast Guard law enforcement actions, including arrests and prosecutions. For example, in June 2024, a 60-year-old Chinese man, surnamed Ruan, entered Taiwan aboard a speedboat via the Tamsui River, raising national security concerns. According to reports, Ruan was a former captain in China’s navy and managed to bypass several layers of maritime defense before being intercepted by Taiwan’s Coast Guard near Taipei Harbor. Upon his arrest, authorities found he lacked legal documentation for entry. He was subsequently detained and investigated by prosecutors for illegal entry under Taiwan’s immigration laws. In court, Ruan admitted to entering Taiwan without authorization and was sentenced to eight months in prison. The incident sparked a broader debate over Taiwan’s coastal security measures and prompted the Coast Guard Administration to review and tighten patrol operations in sensitive maritime areas."
   },
   {
    "n": 47,
@@ -676,7 +677,8 @@ window.APP_EXAM_PAPERS['pol-114-1-c015'] = {
     "Security guard"
    ],
    "a": 2,
-   "exp": "✅ (C) 文中明載 Ruan was a former captain in China's navy，他曾任中國海軍艦長，屬軍職人員，故選 military officer。\n❌ (A) 他是駕駛快艇（speedboat）闖入，文中未提他是貨輪駕駛。\n❌ (B) 文章未提及漁民身分。\n❌ (D) 文章未提及保全工作。\n📚 出處：閱讀測驗細節題（a former captain in China's navy）。"
+   "exp": "✅ (C) 文中明載 Ruan was a former captain in China's navy，他曾任中國海軍艦長，屬軍職人員，故選 military officer。\n❌ (A) 他是駕駛快艇（speedboat）闖入，文中未提他是貨輪駕駛。\n❌ (B) 文章未提及漁民身分。\n❌ (D) 文章未提及保全工作。\n📚 出處：閱讀測驗細節題（a former captain in China's navy）。",
+   "psg": "There have been several notable incidents in Taiwan involving Coast Guard law enforcement actions, including arrests and prosecutions. For example, in June 2024, a 60-year-old Chinese man, surnamed Ruan, entered Taiwan aboard a speedboat via the Tamsui River, raising national security concerns. According to reports, Ruan was a former captain in China’s navy and managed to bypass several layers of maritime defense before being intercepted by Taiwan’s Coast Guard near Taipei Harbor. Upon his arrest, authorities found he lacked legal documentation for entry. He was subsequently detained and investigated by prosecutors for illegal entry under Taiwan’s immigration laws. In court, Ruan admitted to entering Taiwan without authorization and was sentenced to eight months in prison. The incident sparked a broader debate over Taiwan’s coastal security measures and prompted the Coast Guard Administration to review and tighten patrol operations in sensitive maritime areas."
   },
   {
    "n": 48,
@@ -690,7 +692,8 @@ window.APP_EXAM_PAPERS['pol-114-1-c015'] = {
     "Surveying foreign ship movements near the coastal waters"
    ],
    "a": 1,
-   "exp": "✅ (B) 文中海巡的作為是在臺北港附近攔截（intercepted）闖入的快艇，其角色即阻止未經許可的入境、維護國家安全。\n❌ (A) 後續的羈押與偵查是由檢察官進行（detained and investigated by prosecutors），非海巡的反情報作業。\n❌ (C) 文中未提到海巡協助移民主管機關辦理業務，海巡是第一線攔截者。\n❌ (D) 本案是攔截單一闖入船艇，不是對外國船舶動態的例行偵巡。\n📚 出處：閱讀測驗推論題（intercepted by Taiwan's Coast Guard；national security concerns）。"
+   "exp": "✅ (B) 文中海巡的作為是在臺北港附近攔截（intercepted）闖入的快艇，其角色即阻止未經許可的入境、維護國家安全。\n❌ (A) 後續的羈押與偵查是由檢察官進行（detained and investigated by prosecutors），非海巡的反情報作業。\n❌ (C) 文中未提到海巡協助移民主管機關辦理業務，海巡是第一線攔截者。\n❌ (D) 本案是攔截單一闖入船艇，不是對外國船舶動態的例行偵巡。\n📚 出處：閱讀測驗推論題（intercepted by Taiwan's Coast Guard；national security concerns）。",
+   "psg": "There have been several notable incidents in Taiwan involving Coast Guard law enforcement actions, including arrests and prosecutions. For example, in June 2024, a 60-year-old Chinese man, surnamed Ruan, entered Taiwan aboard a speedboat via the Tamsui River, raising national security concerns. According to reports, Ruan was a former captain in China’s navy and managed to bypass several layers of maritime defense before being intercepted by Taiwan’s Coast Guard near Taipei Harbor. Upon his arrest, authorities found he lacked legal documentation for entry. He was subsequently detained and investigated by prosecutors for illegal entry under Taiwan’s immigration laws. In court, Ruan admitted to entering Taiwan without authorization and was sentenced to eight months in prison. The incident sparked a broader debate over Taiwan’s coastal security measures and prompted the Coast Guard Administration to review and tighten patrol operations in sensitive maritime areas."
   },
   {
    "n": 49,
@@ -704,7 +707,8 @@ window.APP_EXAM_PAPERS['pol-114-1-c015'] = {
     "It convicted him and imposed a prison term after a trial"
    ],
    "a": 3,
-   "exp": "✅ (D) 文中說他在法庭上承認未經授權入境，並被判處八個月有期徒刑（was sentenced to eight months in prison），即經審判定罪並科處徒刑。\n❌ (A) 文章記載的是判刑，而非以驅逐出境取代處罰。\n❌ (B) 文中沒有以認罪協商換取情報的情節。\n❌ (C) 國防議題是事件引發的討論，法律上仍是個人刑事追訴。\n📚 出處：閱讀測驗細節題（admitted ... and was sentenced to eight months in prison）。"
+   "exp": "✅ (D) 文中說他在法庭上承認未經授權入境，並被判處八個月有期徒刑（was sentenced to eight months in prison），即經審判定罪並科處徒刑。\n❌ (A) 文章記載的是判刑，而非以驅逐出境取代處罰。\n❌ (B) 文中沒有以認罪協商換取情報的情節。\n❌ (C) 國防議題是事件引發的討論，法律上仍是個人刑事追訴。\n📚 出處：閱讀測驗細節題（admitted ... and was sentenced to eight months in prison）。",
+   "psg": "There have been several notable incidents in Taiwan involving Coast Guard law enforcement actions, including arrests and prosecutions. For example, in June 2024, a 60-year-old Chinese man, surnamed Ruan, entered Taiwan aboard a speedboat via the Tamsui River, raising national security concerns. According to reports, Ruan was a former captain in China’s navy and managed to bypass several layers of maritime defense before being intercepted by Taiwan’s Coast Guard near Taipei Harbor. Upon his arrest, authorities found he lacked legal documentation for entry. He was subsequently detained and investigated by prosecutors for illegal entry under Taiwan’s immigration laws. In court, Ruan admitted to entering Taiwan without authorization and was sentenced to eight months in prison. The incident sparked a broader debate over Taiwan’s coastal security measures and prompted the Coast Guard Administration to review and tighten patrol operations in sensitive maritime areas."
   },
   {
    "n": 50,
@@ -718,7 +722,8 @@ window.APP_EXAM_PAPERS['pol-114-1-c015'] = {
     "We must consider shifting defensive responsibilities to smaller regional units"
    ],
    "a": 1,
-   "exp": "✅ (B) 文末指出該事件引發對臺灣海岸安全措施的廣泛討論，並促使海巡署檢討、加強敏感海域的巡邏，可推知既有的部分海岸安全措施被認為不足。\n❌ (A) 文章只提到加強巡邏，未主張長期派軍艦沿岸駐守。\n❌ (C) 文中未提及需要國際合作。\n❌ (D) 文中未提到要把防衛責任下放給地方小型單位。\n📚 出處：閱讀測驗推論題（prompted the CGA to review and tighten patrol operations）。"
+   "exp": "✅ (B) 文末指出該事件引發對臺灣海岸安全措施的廣泛討論，並促使海巡署檢討、加強敏感海域的巡邏，可推知既有的部分海岸安全措施被認為不足。\n❌ (A) 文章只提到加強巡邏，未主張長期派軍艦沿岸駐守。\n❌ (C) 文中未提及需要國際合作。\n❌ (D) 文中未提到要把防衛責任下放給地方小型單位。\n📚 出處：閱讀測驗推論題（prompted the CGA to review and tighten patrol operations）。",
+   "psg": "There have been several notable incidents in Taiwan involving Coast Guard law enforcement actions, including arrests and prosecutions. For example, in June 2024, a 60-year-old Chinese man, surnamed Ruan, entered Taiwan aboard a speedboat via the Tamsui River, raising national security concerns. According to reports, Ruan was a former captain in China’s navy and managed to bypass several layers of maritime defense before being intercepted by Taiwan’s Coast Guard near Taipei Harbor. Upon his arrest, authorities found he lacked legal documentation for entry. He was subsequently detained and investigated by prosecutors for illegal entry under Taiwan’s immigration laws. In court, Ruan admitted to entering Taiwan without authorization and was sentenced to eight months in prison. The incident sparked a broader debate over Taiwan’s coastal security measures and prompted the Coast Guard Administration to review and tighten patrol operations in sensitive maritime areas."
   }
  ]
 };

@@ -594,65 +594,61 @@ window.APP_EXAM_PAPERS['pol-109-1-b002'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "made",
+    "took",
+    "got",
+    "showed"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/109070_301_0202_42.webp",
-   "exp": "✅ (B) took 符合英文固定片語「take a dip」（浸泡、泡澡、游泳），文中使用過去式 took a dip in the Blue Lagoon 描述在冰島藍湖地熱溫泉中泡澡。\n❌ (A) made 與 a dip 並無此動詞搭配用法（make a dip 意非泡澡）。\n❌ (C) got 與 a dip 無表示泡澡或游泳之習慣搭配。\n❌ (D) showed 意為展示、顯現，與 a dip 無法形成泡澡之語意搭配。\n📚 出處：英文慣用語與動詞搭配詞（take a dip 泡澡、游泳）"
+   "exp": "✅ (B) took 符合英文固定片語「take a dip」（浸泡、泡澡、游泳），文中使用過去式 took a dip in the Blue Lagoon 描述在冰島藍湖地熱溫泉中泡澡。\n❌ (A) made 與 a dip 並無此動詞搭配用法（make a dip 意非泡澡）。\n❌ (C) got 與 a dip 無表示泡澡或游泳之習慣搭配。\n❌ (D) showed 意為展示、顯現，與 a dip 無法形成泡澡之語意搭配。\n📚 出處：英文慣用語與動詞搭配詞（take a dip 泡澡、游泳）",
+   "psg": "Several years back, I visited Iceland in the dead of winter. I was researching a book on global happiness, and the small Nordic nation intrigued me. What was this country, adrift in the freezing North Atlantic, doing 41 atop the world's happiness rankings? In pursuit of answers, I buttonholed anyone willing to talk, dined on rotten shark, drank excessively, and, of course, 42 a dip in the Blue Lagoon, the otherworldly geothermal waters that have become synonymous with Icelandic bliss. Shortly after I left, Iceland's largest banks 43 belly up and the nation's economy teetered on the verge of collapse, collateral damage from the global financial meltdown of 2008. The unemployment rate spiked eightfold. Trust in institutions, like the banks and parliament, plummeted. I assumed that the nation's happiness also nosedived. I was wrong. \"The economic crisis had a 44 effect on happiness,\" according to health scientist Dora Gudmundsdottir, author of an exhaustive study published in the Social Indicators Research Journal. Not only did the nation's overall happiness dip only slightly during the crisis, but 25% of Icelanders reported greater happiness. What was going on? I emailed Karl Blöndal, a newspaper editor I had met in Reykjavik. “A lot of individuals have been hit hard, pensioners lost their savings. But one thing about living in a small community is that everyone you know is 45 reach,” he explained. “Those who lose their jobs are not isolated, the risk of estrangement is not the same as it would be in bigger societies.”"
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "sustained",
+    "held",
+    "ended",
+    "went"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/109070_301_0202_43.webp",
-   "exp": "✅ (D) went 與後方 belly up 構成英文常見慣用片語「go belly up」（倒閉、破產），文中以過去式 went belly up 描述2008年金融海嘯時冰島各大銀行紛紛倒閉破產。\n❌ (A) sustained 意為維持、承受，不與 belly up 搭配成片語。\n❌ (B) held 意為握住、舉行，無法與 belly up 構成慣用語。\n❌ (C) ended 意為結束，與 belly up 無此動詞搭配用法。\n📚 出處：英文慣用片語（go belly up 倒閉、破產）"
+   "exp": "✅ (D) went 與後方 belly up 構成英文常見慣用片語「go belly up」（倒閉、破產），文中以過去式 went belly up 描述2008年金融海嘯時冰島各大銀行紛紛倒閉破產。\n❌ (A) sustained 意為維持、承受，不與 belly up 搭配成片語。\n❌ (B) held 意為握住、舉行，無法與 belly up 構成慣用語。\n❌ (C) ended 意為結束，與 belly up 無此動詞搭配用法。\n📚 出處：英文慣用片語（go belly up 倒閉、破產）",
+   "psg": "Several years back, I visited Iceland in the dead of winter. I was researching a book on global happiness, and the small Nordic nation intrigued me. What was this country, adrift in the freezing North Atlantic, doing 41 atop the world's happiness rankings? In pursuit of answers, I buttonholed anyone willing to talk, dined on rotten shark, drank excessively, and, of course, 42 a dip in the Blue Lagoon, the otherworldly geothermal waters that have become synonymous with Icelandic bliss. Shortly after I left, Iceland's largest banks 43 belly up and the nation's economy teetered on the verge of collapse, collateral damage from the global financial meltdown of 2008. The unemployment rate spiked eightfold. Trust in institutions, like the banks and parliament, plummeted. I assumed that the nation's happiness also nosedived. I was wrong. \"The economic crisis had a 44 effect on happiness,\" according to health scientist Dora Gudmundsdottir, author of an exhaustive study published in the Social Indicators Research Journal. Not only did the nation's overall happiness dip only slightly during the crisis, but 25% of Icelanders reported greater happiness. What was going on? I emailed Karl Blöndal, a newspaper editor I had met in Reykjavik. “A lot of individuals have been hit hard, pensioners lost their savings. But one thing about living in a small community is that everyone you know is 45 reach,” he explained. “Those who lose their jobs are not isolated, the risk of estrangement is not the same as it would be in bigger societies.”"
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "obverse",
+    "absolute",
+    "limited",
+    "significant"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/109070_301_0202_44.webp",
-   "exp": "✅ (C) limited 表「有限的、輕微的」，符合後文 Dora Gudmundsdottir 的研究結論：經濟危機對國民幸福感僅造成有限影響（幸福感僅微幅下滑，甚至25%的人幸福感提升）。\n❌ (A) obverse 意為「正面的、對應面」，填入此處修飾 effect 語意不通。\n❌ (B) absolute 意為「絕對的」，與後文幸福感僅有些許波動之事實不符。\n❌ (D) significant 意為「顯著的、重大的」，與後文「dip only slightly（僅微幅下滑）」之文意明顯相悖。\n📚 出處：克漏字篇章脈絡理解與形容詞辨析（limited effect 有限的影響）"
+   "exp": "✅ (C) limited 表「有限的、輕微的」，符合後文 Dora Gudmundsdottir 的研究結論：經濟危機對國民幸福感僅造成有限影響（幸福感僅微幅下滑，甚至25%的人幸福感提升）。\n❌ (A) obverse 意為「正面的、對應面」，填入此處修飾 effect 語意不通。\n❌ (B) absolute 意為「絕對的」，與後文幸福感僅有些許波動之事實不符。\n❌ (D) significant 意為「顯著的、重大的」，與後文「dip only slightly（僅微幅下滑）」之文意明顯相悖。\n📚 出處：克漏字篇章脈絡理解與形容詞辨析（limited effect 有限的影響）",
+   "psg": "Several years back, I visited Iceland in the dead of winter. I was researching a book on global happiness, and the small Nordic nation intrigued me. What was this country, adrift in the freezing North Atlantic, doing 41 atop the world's happiness rankings? In pursuit of answers, I buttonholed anyone willing to talk, dined on rotten shark, drank excessively, and, of course, 42 a dip in the Blue Lagoon, the otherworldly geothermal waters that have become synonymous with Icelandic bliss. Shortly after I left, Iceland's largest banks 43 belly up and the nation's economy teetered on the verge of collapse, collateral damage from the global financial meltdown of 2008. The unemployment rate spiked eightfold. Trust in institutions, like the banks and parliament, plummeted. I assumed that the nation's happiness also nosedived. I was wrong. \"The economic crisis had a 44 effect on happiness,\" according to health scientist Dora Gudmundsdottir, author of an exhaustive study published in the Social Indicators Research Journal. Not only did the nation's overall happiness dip only slightly during the crisis, but 25% of Icelanders reported greater happiness. What was going on? I emailed Karl Blöndal, a newspaper editor I had met in Reykjavik. “A lot of individuals have been hit hard, pensioners lost their savings. But one thing about living in a small community is that everyone you know is 45 reach,” he explained. “Those who lose their jobs are not isolated, the risk of estrangement is not the same as it would be in bigger societies.”"
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "within",
+    "far from",
+    "beyond",
+    "out of"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/109070_301_0202_45.webp",
-   "exp": "✅ (A) within 符合片語「within reach」（觸手可及、近在身邊），指生活在小社區中每位認識的人都在近處可隨時聯繫關照，失業者不會陷入孤立。\n❌ (B) far from 意為「遠離」，填入此處與小社區緊密聯繫之文意相反。\n❌ (C) beyond 構成 beyond reach（鞭長莫及、無法觸及），與後文互相支持不致孤立之語境矛盾。\n❌ (D) out of 構成 out of reach（遙不可及），與上下文說明小社會互相照應之情境相違背。\n📚 出處：英文介系詞片語（within reach 觸手可及、近在身邊）"
+   "exp": "✅ (A) within 符合片語「within reach」（觸手可及、近在身邊），指生活在小社區中每位認識的人都在近處可隨時聯繫關照，失業者不會陷入孤立。\n❌ (B) far from 意為「遠離」，填入此處與小社區緊密聯繫之文意相反。\n❌ (C) beyond 構成 beyond reach（鞭長莫及、無法觸及），與後文互相支持不致孤立之語境矛盾。\n❌ (D) out of 構成 out of reach（遙不可及），與上下文說明小社會互相照應之情境相違背。\n📚 出處：英文介系詞片語（within reach 觸手可及、近在身邊）",
+   "psg": "Several years back, I visited Iceland in the dead of winter. I was researching a book on global happiness, and the small Nordic nation intrigued me. What was this country, adrift in the freezing North Atlantic, doing 41 atop the world's happiness rankings? In pursuit of answers, I buttonholed anyone willing to talk, dined on rotten shark, drank excessively, and, of course, 42 a dip in the Blue Lagoon, the otherworldly geothermal waters that have become synonymous with Icelandic bliss. Shortly after I left, Iceland's largest banks 43 belly up and the nation's economy teetered on the verge of collapse, collateral damage from the global financial meltdown of 2008. The unemployment rate spiked eightfold. Trust in institutions, like the banks and parliament, plummeted. I assumed that the nation's happiness also nosedived. I was wrong. \"The economic crisis had a 44 effect on happiness,\" according to health scientist Dora Gudmundsdottir, author of an exhaustive study published in the Social Indicators Research Journal. Not only did the nation's overall happiness dip only slightly during the crisis, but 25% of Icelanders reported greater happiness. What was going on? I emailed Karl Blöndal, a newspaper editor I had met in Reykjavik. “A lot of individuals have been hit hard, pensioners lost their savings. But one thing about living in a small community is that everyone you know is 45 reach,” he explained. “Those who lose their jobs are not isolated, the risk of estrangement is not the same as it would be in bigger societies.”"
   },
   {
    "n": 46,

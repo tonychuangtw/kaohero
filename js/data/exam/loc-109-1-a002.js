@@ -637,49 +637,46 @@ window.APP_EXAM_PAPERS['loc-109-1-a002'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "portable",
+    "predestined",
+    "satiric",
+    "scale"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/109190_301_0207_45.webp",
-   "exp": "✅ (D) 前文說地圖必須扭曲現實才能在平面上呈現立體世界，後文又說公園等符號並非依同一比例繪製，故此處指地圖是「按比例縮製的」模型（scale model）。\n❌ (A) portable 指可攜帶的，與比例的討論無關。\n❌ (B) predestined 指命中註定的，語意不合。\n❌ (C) satiric 指諷刺的，語意不合。\n📚 出處：搭配詞 scale model"
+   "exp": "✅ (D) 前文說地圖必須扭曲現實才能在平面上呈現立體世界，後文又說公園等符號並非依同一比例繪製，故此處指地圖是「按比例縮製的」模型（scale model）。\n❌ (A) portable 指可攜帶的，與比例的討論無關。\n❌ (B) predestined 指命中註定的，語意不合。\n❌ (C) satiric 指諷刺的，語意不合。\n📚 出處：搭配詞 scale model",
+   "psg": "It’s essential to lie with maps. A map must distort reality in order to portray a complex, three-dimensional world on a flat sheet of paper. In other words, a map is a 45 model, but the symbols it uses for parks and other places are not drawn to the same scale. A map cannot show everything, or it will hide critical information in a fog of 46 . The map, therefore, must offer a selective view of reality. There’s no escape from the cartographic 47 : to present a useful and truthful picture, an accurate map must tell white lies."
   },
   {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "article",
+    "detail",
+    "ingredient",
+    "item"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/109190_301_0207_46.webp",
-   "exp": "✅ (B) 地圖若什麼都畫，關鍵資訊就會被淹沒在「細節」的迷霧裡，a fog of detail 為慣用表達。\n❌ (A) article 指文章或物品，語意不合。\n❌ (C) ingredient 指材料成分，語意不合。\n❌ (D) item 指項目，不與 a fog of 搭配。\n📚 出處：名詞語意與慣用搭配"
+   "exp": "✅ (B) 地圖若什麼都畫，關鍵資訊就會被淹沒在「細節」的迷霧裡，a fog of detail 為慣用表達。\n❌ (A) article 指文章或物品，語意不合。\n❌ (C) ingredient 指材料成分，語意不合。\n❌ (D) item 指項目，不與 a fog of 搭配。\n📚 出處：名詞語意與慣用搭配",
+   "psg": "It’s essential to lie with maps. A map must distort reality in order to portray a complex, three-dimensional world on a flat sheet of paper. In other words, a map is a 45 model, but the symbols it uses for parks and other places are not drawn to the same scale. A map cannot show everything, or it will hide critical information in a fog of 46 . The map, therefore, must offer a selective view of reality. There’s no escape from the cartographic 47 : to present a useful and truthful picture, an accurate map must tell white lies."
   },
   {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "crux",
+    "engima",
+    "mystery",
+    "paradox"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/109190_301_0207_47.webp",
-   "exp": "✅ (D) 「要呈現有用而真實的圖像，準確的地圖反而必須說善意的謊言」，前後自相矛盾卻又成立，正是 paradox（弔詭）。\n❌ (A) crux 指關鍵、癥結，未點出矛盾性。\n❌ (B) enigma 指難解的謎，側重無法理解。\n❌ (C) mystery 指神祕、謎團，同樣不指矛盾。\n📚 出處：名詞 paradox 的語意"
+   "exp": "✅ (D) 「要呈現有用而真實的圖像，準確的地圖反而必須說善意的謊言」，前後自相矛盾卻又成立，正是 paradox（弔詭）。\n❌ (A) crux 指關鍵、癥結，未點出矛盾性。\n❌ (B) enigma 指難解的謎，側重無法理解。\n❌ (C) mystery 指神祕、謎團，同樣不指矛盾。\n📚 出處：名詞 paradox 的語意",
+   "psg": "It’s essential to lie with maps. A map must distort reality in order to portray a complex, three-dimensional world on a flat sheet of paper. In other words, a map is a 45 model, but the symbols it uses for parks and other places are not drawn to the same scale. A map cannot show everything, or it will hide critical information in a fog of 46 . The map, therefore, must offer a selective view of reality. There’s no escape from the cartographic 47 : to present a useful and truthful picture, an accurate map must tell white lies."
   },
   {
    "n": 48,

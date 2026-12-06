@@ -389,65 +389,61 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia002'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 27 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "refrains",
+    "restraints",
+    "reward",
+    "revenge"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/111070_351_0211_27.webp",
-   "exp": "✅ (B) 「put restraints on」指對某事加以限制。政府意識到環境正遭破壞，因此開始限制導致環境惡化的活動。\n❌ (A) 「refrains」作名詞指副歌。表示克制時用動詞結構「refrain from」。\n❌ (C) 「reward」指獎賞，與政府抑制破壞活動的目的相反。\n❌ (D) 「revenge」指報復，無法表示對活動加以管制。\n📚 出處：英語動名搭配「put restraints on」"
+   "exp": "✅ (B) 「put restraints on」指對某事加以限制。政府意識到環境正遭破壞，因此開始限制導致環境惡化的活動。\n❌ (A) 「refrains」作名詞指副歌。表示克制時用動詞結構「refrain from」。\n❌ (C) 「reward」指獎賞，與政府抑制破壞活動的目的相反。\n❌ (D) 「revenge」指報復，無法表示對活動加以管制。\n📚 出處：英語動名搭配「put restraints on」",
+   "psg": "Environmental protection is the practice of protecting the natural environment by individuals, organizations and governments. Its objectives are to conserve natural resources and the existing natural environment and, 26 , to repair damage and reverse trends. Due to the pressures of overconsumption, population growth and technology, the biophysical environment is being degraded, sometimes permanently. This has been recognized, and governments have begun putting 27 on activities that cause environmental degradation. Since the 1960s, environmental movements have created more 28 of the various environmental problems. There is disagreement on the extent of the environmental impact of human activity and even scientific dishonesty occurs, so protection measures are occasionally debated. Discussion concerning environmental protection often focuses on the role of government, legislation, and law enforcement. 29 , in its broadest sense, environmental protection may be seen to be the responsibility of all the people and not simply that of government. Decisions that impact the environment will ideally 30 a broad range of stakeholders including industry, indigenous groups, environmental group and community representatives. Gradually, environmental decision-making processes are evolving to reflect this broad base of stakeholders and are becoming more collaborative in many countries."
   },
   {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 28 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "overdose",
+    "entertainment",
+    "inferiority",
+    "awareness"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/111070_351_0211_28.webp",
-   "exp": "✅ (D) 「awareness of」指對某事的認知。環保運動讓更多人意識到各種環境問題，因此可說「created more awareness of」。\n❌ (A) 「overdose」指過量攝取，通常用於藥物。\n❌ (B) 「entertainment」指娛樂，與民眾認識環境問題無關。\n❌ (C) 「inferiority」指劣勢或低劣，無法表達公眾認知提升。\n📚 出處：英語名詞搭配「awareness of」"
+   "exp": "✅ (D) 「awareness of」指對某事的認知。環保運動讓更多人意識到各種環境問題，因此可說「created more awareness of」。\n❌ (A) 「overdose」指過量攝取，通常用於藥物。\n❌ (B) 「entertainment」指娛樂，與民眾認識環境問題無關。\n❌ (C) 「inferiority」指劣勢或低劣，無法表達公眾認知提升。\n📚 出處：英語名詞搭配「awareness of」",
+   "psg": "Environmental protection is the practice of protecting the natural environment by individuals, organizations and governments. Its objectives are to conserve natural resources and the existing natural environment and, 26 , to repair damage and reverse trends. Due to the pressures of overconsumption, population growth and technology, the biophysical environment is being degraded, sometimes permanently. This has been recognized, and governments have begun putting 27 on activities that cause environmental degradation. Since the 1960s, environmental movements have created more 28 of the various environmental problems. There is disagreement on the extent of the environmental impact of human activity and even scientific dishonesty occurs, so protection measures are occasionally debated. Discussion concerning environmental protection often focuses on the role of government, legislation, and law enforcement. 29 , in its broadest sense, environmental protection may be seen to be the responsibility of all the people and not simply that of government. Decisions that impact the environment will ideally 30 a broad range of stakeholders including industry, indigenous groups, environmental group and community representatives. Gradually, environmental decision-making processes are evolving to reflect this broad base of stakeholders and are becoming more collaborative in many countries."
   },
   {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 29 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Moreover",
+    "However",
+    "Therefore",
+    "Likewise"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/111070_351_0211_29.webp",
-   "exp": "✅ (B) 「However」表示然而。前句說環保討論常聚焦政府，後句把責任擴及全民，轉折點在於誰應負責。\n❌ (A) 「Moreover」表示此外，用來追加同方向的論點。\n❌ (C) 「Therefore」表示因此，前句並非後句的原因。\n❌ (D) 「Likewise」表示同樣地，用來指出相似之處，此處則強調觀點不同。\n📚 出處：英語篇章連接副詞與轉折關係"
+   "exp": "✅ (B) 「However」表示然而。前句說環保討論常聚焦政府，後句把責任擴及全民，轉折點在於誰應負責。\n❌ (A) 「Moreover」表示此外，用來追加同方向的論點。\n❌ (C) 「Therefore」表示因此，前句並非後句的原因。\n❌ (D) 「Likewise」表示同樣地，用來指出相似之處，此處則強調觀點不同。\n📚 出處：英語篇章連接副詞與轉折關係",
+   "psg": "Environmental protection is the practice of protecting the natural environment by individuals, organizations and governments. Its objectives are to conserve natural resources and the existing natural environment and, 26 , to repair damage and reverse trends. Due to the pressures of overconsumption, population growth and technology, the biophysical environment is being degraded, sometimes permanently. This has been recognized, and governments have begun putting 27 on activities that cause environmental degradation. Since the 1960s, environmental movements have created more 28 of the various environmental problems. There is disagreement on the extent of the environmental impact of human activity and even scientific dishonesty occurs, so protection measures are occasionally debated. Discussion concerning environmental protection often focuses on the role of government, legislation, and law enforcement. 29 , in its broadest sense, environmental protection may be seen to be the responsibility of all the people and not simply that of government. Decisions that impact the environment will ideally 30 a broad range of stakeholders including industry, indigenous groups, environmental group and community representatives. Gradually, environmental decision-making processes are evolving to reflect this broad base of stakeholders and are becoming more collaborative in many countries."
   },
   {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 30 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "observe",
+    "preserve",
+    "involve",
+    "dissolve"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/111070_351_0211_30.webp",
-   "exp": "✅ (C) 「involve」在此指讓人參與。下文列出產業界、原住民族及社區代表，又提到決策逐漸走向合作，可知理想的決策過程應納入各方。\n❌ (A) 「observe」指觀察，無法表達各方共同參與決策。\n❌ (B) 「preserve」指保存或保護，未說明各方在決策中的角色。\n❌ (D) 「dissolve」指溶解或解散，與共同參與的文意相反。\n📚 出處：英語動詞「involve」與篇章線索「collaborative」"
+   "exp": "✅ (C) 「involve」在此指讓人參與。下文列出產業界、原住民族及社區代表，又提到決策逐漸走向合作，可知理想的決策過程應納入各方。\n❌ (A) 「observe」指觀察，無法表達各方共同參與決策。\n❌ (B) 「preserve」指保存或保護，未說明各方在決策中的角色。\n❌ (D) 「dissolve」指溶解或解散，與共同參與的文意相反。\n📚 出處：英語動詞「involve」與篇章線索「collaborative」",
+   "psg": "Environmental protection is the practice of protecting the natural environment by individuals, organizations and governments. Its objectives are to conserve natural resources and the existing natural environment and, 26 , to repair damage and reverse trends. Due to the pressures of overconsumption, population growth and technology, the biophysical environment is being degraded, sometimes permanently. This has been recognized, and governments have begun putting 27 on activities that cause environmental degradation. Since the 1960s, environmental movements have created more 28 of the various environmental problems. There is disagreement on the extent of the environmental impact of human activity and even scientific dishonesty occurs, so protection measures are occasionally debated. Discussion concerning environmental protection often focuses on the role of government, legislation, and law enforcement. 29 , in its broadest sense, environmental protection may be seen to be the responsibility of all the people and not simply that of government. Decisions that impact the environment will ideally 30 a broad range of stakeholders including industry, indigenous groups, environmental group and community representatives. Gradually, environmental decision-making processes are evolving to reflect this broad base of stakeholders and are becoming more collaborative in many countries."
   },
   {
    "n": 31,

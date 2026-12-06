@@ -582,81 +582,76 @@ window.APP_EXAM_PAPERS['pol-104-1-b002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "In contrast",
+    "In other words",
+    "In detail",
+    "In doubt"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104070_131_0202_41.webp",
-   "exp": "✅ (B) In other words 意為「換句話說」，前句指出二十幾歲年輕人處於「延長的青春期（extended adolescence）」，後句解釋「他們仍像青少年一樣」，為同義重申，故選 In other words。\n❌ (A) In contrast 意為「相反地」，前後兩句語意一致互為補充，並無對立相反關係。\n❌ (C) In detail 意為「詳細地」，通常用於展開細節說明，非用於定義性概念轉換。\n❌ (D) In doubt 意為「在懷疑中、不確定」，無法作為連接副詞銜接前後句意。\n📚 出處：英文轉折連接詞；克漏字語意連貫分析"
+   "exp": "✅ (B) In other words 意為「換句話說」，前句指出二十幾歲年輕人處於「延長的青春期（extended adolescence）」，後句解釋「他們仍像青少年一樣」，為同義重申，故選 In other words。\n❌ (A) In contrast 意為「相反地」，前後兩句語意一致互為補充，並無對立相反關係。\n❌ (C) In detail 意為「詳細地」，通常用於展開細節說明，非用於定義性概念轉換。\n❌ (D) In doubt 意為「在懷疑中、不確定」，無法作為連接副詞銜接前後句意。\n📚 出處：英文轉折連接詞；克漏字語意連貫分析",
+   "psg": "Journalists and researchers have been looking for new ways to describe the changes in the lives of the millennial generation. Some say today’s 20-somethings are living an “extended adolescence.” 41, they are still like teenagers. Others say they are having a “delayed adulthood.” The term “boomerang kids” is popular. That means young people leave their parents’ house 42 , like a boomerang thrown through the air, later return. Research psychologist Jeffrey Arnett says these terms can suggest that many Americans 43 20-somethings. He says, “There’s a tendency at least in the United States for people to look at this negatively and to deplore it and say what’s wrong with them that they won’t grow up?” He calls the 20s a “special decade of life.” He says Americans should consider the positive aspects. For example, 20-somethings usually have a series of school and work experiences. They may have several serious romantic relationships. Or they might try living in different cities or even different countries. “It’s the freest time of your life. It’s the one time of your life 44 you can get up and go basically anywhere you want and travel and experience new things, do a service project in some remote part of the world, or just experience the freedom of being 45 in your 20s.” He calls this a time of “emerging adulthood.” In other words, 20-somethings are more mature than adolescents but not quite full adults. He says because emerging adults try so many things, they will ultimately make better choices about work, love and home."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "as to",
+    "or",
+    "but",
+    "so that"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104070_131_0202_42.webp",
-   "exp": "✅ (C) but 為對等連接詞，連接 leave（離開）與 return（返回）兩個語意相反的動作，表示年輕人離開父母家「但」隨後又像回力鏢般返回，文意邏輯最為通順。\n❌ (A) as to 為介系詞片語，意為「至於、關於」，後接名詞，無法連接前後兩個對等動詞。\n❌ (B) or 意為「或者」，表二選一的替代關係，不符合年輕人離家後又搬回之先後歷程。\n❌ (D) so that 意為「以便、以致於」，前後兩個動作並非目的或因果關係。\n📚 出處：英文對等連接詞用法（but 表轉折）；克漏字句意邏輯分析"
+   "exp": "✅ (C) but 為對等連接詞，連接 leave（離開）與 return（返回）兩個語意相反的動作，表示年輕人離開父母家「但」隨後又像回力鏢般返回，文意邏輯最為通順。\n❌ (A) as to 為介系詞片語，意為「至於、關於」，後接名詞，無法連接前後兩個對等動詞。\n❌ (B) or 意為「或者」，表二選一的替代關係，不符合年輕人離家後又搬回之先後歷程。\n❌ (D) so that 意為「以便、以致於」，前後兩個動作並非目的或因果關係。\n📚 出處：英文對等連接詞用法（but 表轉折）；克漏字句意邏輯分析",
+   "psg": "Journalists and researchers have been looking for new ways to describe the changes in the lives of the millennial generation. Some say today’s 20-somethings are living an “extended adolescence.” 41, they are still like teenagers. Others say they are having a “delayed adulthood.” The term “boomerang kids” is popular. That means young people leave their parents’ house 42 , like a boomerang thrown through the air, later return. Research psychologist Jeffrey Arnett says these terms can suggest that many Americans 43 20-somethings. He says, “There’s a tendency at least in the United States for people to look at this negatively and to deplore it and say what’s wrong with them that they won’t grow up?” He calls the 20s a “special decade of life.” He says Americans should consider the positive aspects. For example, 20-somethings usually have a series of school and work experiences. They may have several serious romantic relationships. Or they might try living in different cities or even different countries. “It’s the freest time of your life. It’s the one time of your life 44 you can get up and go basically anywhere you want and travel and experience new things, do a service project in some remote part of the world, or just experience the freedom of being 45 in your 20s.” He calls this a time of “emerging adulthood.” In other words, 20-somethings are more mature than adolescents but not quite full adults. He says because emerging adults try so many things, they will ultimately make better choices about work, love and home."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "are consistent with",
+    "have modified with",
+    "have satisfied with",
+    "are frustrated with"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/104070_131_0202_43.webp",
-   "exp": "✅ (D) are frustrated with 意為「對……感到受挫、不滿」，後文提到社會傾向以負面態度看待並批評「這些人到底怎麼了，為何長不大」，清楚表明社會對年輕人的不滿與沮喪。\n❌ (A) are consistent with 意為「與……一致」，無法表現出對年輕人的負面批判態度。\n❌ (B) have modified with 句法錯誤且語意不通。\n❌ (C) satisfied 表「滿意的」，與後續「look at this negatively and to deplore it」之負面責難完全矛盾。\n📚 出處：英文情緒形容詞片語搭配（be frustrated with）；前後文脈絡推論"
+   "exp": "✅ (D) are frustrated with 意為「對……感到受挫、不滿」，後文提到社會傾向以負面態度看待並批評「這些人到底怎麼了，為何長不大」，清楚表明社會對年輕人的不滿與沮喪。\n❌ (A) are consistent with 意為「與……一致」，無法表現出對年輕人的負面批判態度。\n❌ (B) have modified with 句法錯誤且語意不通。\n❌ (C) satisfied 表「滿意的」，與後續「look at this negatively and to deplore it」之負面責難完全矛盾。\n📚 出處：英文情緒形容詞片語搭配（be frustrated with）；前後文脈絡推論",
+   "psg": "Journalists and researchers have been looking for new ways to describe the changes in the lives of the millennial generation. Some say today’s 20-somethings are living an “extended adolescence.” 41, they are still like teenagers. Others say they are having a “delayed adulthood.” The term “boomerang kids” is popular. That means young people leave their parents’ house 42 , like a boomerang thrown through the air, later return. Research psychologist Jeffrey Arnett says these terms can suggest that many Americans 43 20-somethings. He says, “There’s a tendency at least in the United States for people to look at this negatively and to deplore it and say what’s wrong with them that they won’t grow up?” He calls the 20s a “special decade of life.” He says Americans should consider the positive aspects. For example, 20-somethings usually have a series of school and work experiences. They may have several serious romantic relationships. Or they might try living in different cities or even different countries. “It’s the freest time of your life. It’s the one time of your life 44 you can get up and go basically anywhere you want and travel and experience new things, do a service project in some remote part of the world, or just experience the freedom of being 45 in your 20s.” He calls this a time of “emerging adulthood.” In other words, 20-somethings are more mature than adolescents but not quite full adults. He says because emerging adults try so many things, they will ultimately make better choices about work, love and home."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "when",
+    "which",
+    "what",
+    "how"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104070_131_0202_44.webp",
-   "exp": "✅ (A) when 為關係副詞，修飾表示時間的先行詞「the one time of your life」，後接結構完整的關係子句，表示「可以隨心所欲到處旅行體驗新事物的唯一時光」。\n❌ (B) which 為關係代名詞，後方須接缺少主詞或受詞的不完整子句，本句後方子句結構完整，不可單獨使用 which（須為 at which）。\n❌ (C) what 兼含先行詞（相當於 that which），前方不得再有先行詞 the one time。\n❌ (D) how 為表方式的關係副詞，不可用於修飾時間先行詞。\n📚 出處：英文文法（關係副詞 when 引導關係子句）；句型結構分析"
+   "exp": "✅ (A) when 為關係副詞，修飾表示時間的先行詞「the one time of your life」，後接結構完整的關係子句，表示「可以隨心所欲到處旅行體驗新事物的唯一時光」。\n❌ (B) which 為關係代名詞，後方須接缺少主詞或受詞的不完整子句，本句後方子句結構完整，不可單獨使用 which（須為 at which）。\n❌ (C) what 兼含先行詞（相當於 that which），前方不得再有先行詞 the one time。\n❌ (D) how 為表方式的關係副詞，不可用於修飾時間先行詞。\n📚 出處：英文文法（關係副詞 when 引導關係子句）；句型結構分析",
+   "psg": "Journalists and researchers have been looking for new ways to describe the changes in the lives of the millennial generation. Some say today’s 20-somethings are living an “extended adolescence.” 41, they are still like teenagers. Others say they are having a “delayed adulthood.” The term “boomerang kids” is popular. That means young people leave their parents’ house 42 , like a boomerang thrown through the air, later return. Research psychologist Jeffrey Arnett says these terms can suggest that many Americans 43 20-somethings. He says, “There’s a tendency at least in the United States for people to look at this negatively and to deplore it and say what’s wrong with them that they won’t grow up?” He calls the 20s a “special decade of life.” He says Americans should consider the positive aspects. For example, 20-somethings usually have a series of school and work experiences. They may have several serious romantic relationships. Or they might try living in different cities or even different countries. “It’s the freest time of your life. It’s the one time of your life 44 you can get up and go basically anywhere you want and travel and experience new things, do a service project in some remote part of the world, or just experience the freedom of being 45 in your 20s.” He calls this a time of “emerging adulthood.” In other words, 20-somethings are more mature than adolescents but not quite full adults. He says because emerging adults try so many things, they will ultimately make better choices about work, love and home."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "up hill",
+    "on your own",
+    "off and on",
+    "one at a time"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104070_131_0202_45.webp",
-   "exp": "✅ (B) on your own 意為「獨立自主、靠自己」，文中描述二十幾歲是人生最自由的階段，能體驗在二十幾歲時「獨立生活（being on your own）」的自由，符合文意。\n❌ (A) up hill 意為「費力地、向上坡」，無法與 experience the freedom of being 連用。\n❌ (C) off and on 意為「斷斷續續地」，不符合享受自由生活的脈絡。\n❌ (D) one at a time 意為「一次一個」，置於句中語意不通。\n📚 出處：英文慣用片語（on one's own）；克漏字文意理解"
+   "exp": "✅ (B) on your own 意為「獨立自主、靠自己」，文中描述二十幾歲是人生最自由的階段，能體驗在二十幾歲時「獨立生活（being on your own）」的自由，符合文意。\n❌ (A) up hill 意為「費力地、向上坡」，無法與 experience the freedom of being 連用。\n❌ (C) off and on 意為「斷斷續續地」，不符合享受自由生活的脈絡。\n❌ (D) one at a time 意為「一次一個」，置於句中語意不通。\n📚 出處：英文慣用片語（on one's own）；克漏字文意理解",
+   "psg": "Journalists and researchers have been looking for new ways to describe the changes in the lives of the millennial generation. Some say today’s 20-somethings are living an “extended adolescence.” 41, they are still like teenagers. Others say they are having a “delayed adulthood.” The term “boomerang kids” is popular. That means young people leave their parents’ house 42 , like a boomerang thrown through the air, later return. Research psychologist Jeffrey Arnett says these terms can suggest that many Americans 43 20-somethings. He says, “There’s a tendency at least in the United States for people to look at this negatively and to deplore it and say what’s wrong with them that they won’t grow up?” He calls the 20s a “special decade of life.” He says Americans should consider the positive aspects. For example, 20-somethings usually have a series of school and work experiences. They may have several serious romantic relationships. Or they might try living in different cities or even different countries. “It’s the freest time of your life. It’s the one time of your life 44 you can get up and go basically anywhere you want and travel and experience new things, do a service project in some remote part of the world, or just experience the freedom of being 45 in your 20s.” He calls this a time of “emerging adulthood.” In other words, 20-somethings are more mature than adolescents but not quite full adults. He says because emerging adults try so many things, they will ultimately make better choices about work, love and home."
   },
   {
    "n": 46,

@@ -866,161 +866,151 @@ window.APP_EXAM_PAPERS['tou-104-1-l007'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 61 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Es",
+    "Man",
+    "Einer",
+    "Sie"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104040_604_0404_61.webp",
-   "exp": "✅ (A) 「Es gibt + 受格」是德語表示「有…存在」的固定句型，主語一律是形式主語 es。本句「Es gibt sie noch: die Dinge, ...」意為「這樣的東西還是有的」，句中 sie 正是 es gibt 所帶的受格，指後面的 die Dinge。\n❌ (B) man 是泛指人稱主格，「Man gibt sie noch」變成「人們還把它們給出去」，語意不通。\n❌ (C) Einer 意為「某一個人／某一個（陽性）」，當主語後接 gibt sie 語意不通，也失去「存在」的意思。\n❌ (D) Sie 若作主語，句子變成「她／他們給它們」，與冒號後列舉事物的結構不符。\n📚 出處：固定句型 es gibt + Akkusativ（表存在）"
+   "exp": "✅ (A) 「Es gibt + 受格」是德語表示「有…存在」的固定句型，主語一律是形式主語 es。本句「Es gibt sie noch: die Dinge, ...」意為「這樣的東西還是有的」，句中 sie 正是 es gibt 所帶的受格，指後面的 die Dinge。\n❌ (B) man 是泛指人稱主格，「Man gibt sie noch」變成「人們還把它們給出去」，語意不通。\n❌ (C) Einer 意為「某一個人／某一個（陽性）」，當主語後接 gibt sie 語意不通，也失去「存在」的意思。\n❌ (D) Sie 若作主語，句子變成「她／他們給它們」，與冒號後列舉事物的結構不符。\n📚 出處：固定句型 es gibt + Akkusativ（表存在）",
+   "psg": "Ein Koffer fürs Leben 61 gibt sie noch: die Dinge, in die 62 einmal etwas mehr investiert und die 63 dann für immer bleiben. Es sind Produkte, 64 ihr Geld wirklich wert sind, weil man 65 ein Leben lang benutzt. Es sind Produkte 66 außerordentlicher Qualität, die meist einfach sind und die wir an 67 Kinder vererben können. So ist z.B. ein guter Koffer ein zuverlässiger Begleiter 68 allen Wegen. Zu empfehlen ist entweder ein moderner, solider Koffer 69 Leichtmetall wie Aluminium oder der Klassiker aus dickem Leder. Beklebt mit Souvenir-Aufklebern ist er nicht nur ein nützlicher Gegenstand, 70 auch eine wunderbare Erinnerung."
   },
   {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 62 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "uns",
+    "man",
+    "einem",
+    "es"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104040_604_0404_62.webp",
-   "exp": "✅ (B) 關係子句「die Dinge, in die ＿＿ einmal etwas mehr investiert」缺的是子句的主語。man 是泛指人稱代名詞的主格，表示「（人）在這些東西上多投資一點錢」，與後文第 65 題的 man 一致。\n❌ (A) uns 是 wir 的與格／受格形式，不能當主語。\n❌ (C) einem 是 man 的與格形式（如第 63 題），同樣不能當主語。\n❌ (D) es 雖是主格，但句中沒有任何它能指涉的中性名詞，語意落空。\n📚 出處：泛指人稱代名詞 man 的格變化（man／einen／einem）"
+   "exp": "✅ (B) 關係子句「die Dinge, in die ＿＿ einmal etwas mehr investiert」缺的是子句的主語。man 是泛指人稱代名詞的主格，表示「（人）在這些東西上多投資一點錢」，與後文第 65 題的 man 一致。\n❌ (A) uns 是 wir 的與格／受格形式，不能當主語。\n❌ (C) einem 是 man 的與格形式（如第 63 題），同樣不能當主語。\n❌ (D) es 雖是主格，但句中沒有任何它能指涉的中性名詞，語意落空。\n📚 出處：泛指人稱代名詞 man 的格變化（man／einen／einem）",
+   "psg": "Ein Koffer fürs Leben 61 gibt sie noch: die Dinge, in die 62 einmal etwas mehr investiert und die 63 dann für immer bleiben. Es sind Produkte, 64 ihr Geld wirklich wert sind, weil man 65 ein Leben lang benutzt. Es sind Produkte 66 außerordentlicher Qualität, die meist einfach sind und die wir an 67 Kinder vererben können. So ist z.B. ein guter Koffer ein zuverlässiger Begleiter 68 allen Wegen. Zu empfehlen ist entweder ein moderner, solider Koffer 69 Leichtmetall wie Aluminium oder der Klassiker aus dickem Leder. Beklebt mit Souvenir-Aufklebern ist er nicht nur ein nützlicher Gegenstand, 70 auch eine wunderbare Erinnerung."
   },
   {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 63 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "einem",
+    "man",
+    "unserem",
+    "ihrem"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104040_604_0404_63.webp",
-   "exp": "✅ (A) 子句「die ＿＿ dann für immer bleiben」的主語已經是關係代名詞 die（指 die Dinge），空格要填的是 bleiben 所支配的與格：「jemandem bleiben」意為「留在某人身邊」。einem 正是 man 的與格形式，與第 62 題的 man 前後呼應。\n❌ (B) man 是主格形式，本句主語已有，不能再放一個主格。\n❌ (C) unserem 是所有格限定詞的與格單數形，後面必須接名詞（unserem Kind），不能單獨使用。\n❌ (D) ihrem 同樣是所有格限定詞，需搭配名詞，單獨出現不合語法。\n📚 出處：man 的與格 einem；動詞 bleiben 支配與格（jemandem bleiben）"
+   "exp": "✅ (A) 子句「die ＿＿ dann für immer bleiben」的主語已經是關係代名詞 die（指 die Dinge），空格要填的是 bleiben 所支配的與格：「jemandem bleiben」意為「留在某人身邊」。einem 正是 man 的與格形式，與第 62 題的 man 前後呼應。\n❌ (B) man 是主格形式，本句主語已有，不能再放一個主格。\n❌ (C) unserem 是所有格限定詞的與格單數形，後面必須接名詞（unserem Kind），不能單獨使用。\n❌ (D) ihrem 同樣是所有格限定詞，需搭配名詞，單獨出現不合語法。\n📚 出處：man 的與格 einem；動詞 bleiben 支配與格（jemandem bleiben）",
+   "psg": "Ein Koffer fürs Leben 61 gibt sie noch: die Dinge, in die 62 einmal etwas mehr investiert und die 63 dann für immer bleiben. Es sind Produkte, 64 ihr Geld wirklich wert sind, weil man 65 ein Leben lang benutzt. Es sind Produkte 66 außerordentlicher Qualität, die meist einfach sind und die wir an 67 Kinder vererben können. So ist z.B. ein guter Koffer ein zuverlässiger Begleiter 68 allen Wegen. Zu empfehlen ist entweder ein moderner, solider Koffer 69 Leichtmetall wie Aluminium oder der Klassiker aus dickem Leder. Beklebt mit Souvenir-Aufklebern ist er nicht nur ein nützlicher Gegenstand, 70 auch eine wunderbare Erinnerung."
   },
   {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 64 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "wessen",
+    "was",
+    "die",
+    "das"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104040_604_0404_64.webp",
-   "exp": "✅ (C) 「Es sind Produkte, ＿＿ ihr Geld wirklich wert sind」是關係子句，先行詞 Produkte 為複數，且在子句中當主語，故用複數主格關係代名詞 die。片語「sein Geld wert sein」意為「值這個價錢」。\n❌ (A) wessen 是屬格「誰的」，此處不是所有關係，語意與格位都不合。\n❌ (B) was 當關係代名詞只用在先行詞為 alles、etwas、nichts、das 或指涉整個句子時，不能接一般名詞 Produkte。\n❌ (D) das 是單數中性關係代名詞，與複數先行詞 Produkte 不一致。\n📚 出處：關係代名詞 der／die／das 的性數格一致；片語 sein Geld wert sein"
+   "exp": "✅ (C) 「Es sind Produkte, ＿＿ ihr Geld wirklich wert sind」是關係子句，先行詞 Produkte 為複數，且在子句中當主語，故用複數主格關係代名詞 die。片語「sein Geld wert sein」意為「值這個價錢」。\n❌ (A) wessen 是屬格「誰的」，此處不是所有關係，語意與格位都不合。\n❌ (B) was 當關係代名詞只用在先行詞為 alles、etwas、nichts、das 或指涉整個句子時，不能接一般名詞 Produkte。\n❌ (D) das 是單數中性關係代名詞，與複數先行詞 Produkte 不一致。\n📚 出處：關係代名詞 der／die／das 的性數格一致；片語 sein Geld wert sein",
+   "psg": "Ein Koffer fürs Leben 61 gibt sie noch: die Dinge, in die 62 einmal etwas mehr investiert und die 63 dann für immer bleiben. Es sind Produkte, 64 ihr Geld wirklich wert sind, weil man 65 ein Leben lang benutzt. Es sind Produkte 66 außerordentlicher Qualität, die meist einfach sind und die wir an 67 Kinder vererben können. So ist z.B. ein guter Koffer ein zuverlässiger Begleiter 68 allen Wegen. Zu empfehlen ist entweder ein moderner, solider Koffer 69 Leichtmetall wie Aluminium oder der Klassiker aus dickem Leder. Beklebt mit Souvenir-Aufklebern ist er nicht nur ein nützlicher Gegenstand, 70 auch eine wunderbare Erinnerung."
   },
   {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 65 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "ihnen",
+    "sie",
+    "Sie",
+    "ihr"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104040_604_0404_65.webp",
-   "exp": "✅ (B) 子句「weil man ＿＿ ein Leben lang benutzt」中主語是 man，空格是 benutzen 的受詞。benutzen 支配第四格（受格），所指的是前面的複數 die Produkte，複數受格為 sie。\n❌ (A) ihnen 是複數第三格（與格），benutzen 不支配與格。\n❌ (C) Sie 大寫是敬稱「您」，此處在談產品而非對人說話，語意不通。\n❌ (D) ihr 是「你們」的主格，或所有格限定詞（需接名詞），兩種用法都不能當受詞。\n📚 出處：動詞 benutzen 支配第四格；人稱代名詞複數 sie／ihnen 的格位"
+   "exp": "✅ (B) 子句「weil man ＿＿ ein Leben lang benutzt」中主語是 man，空格是 benutzen 的受詞。benutzen 支配第四格（受格），所指的是前面的複數 die Produkte，複數受格為 sie。\n❌ (A) ihnen 是複數第三格（與格），benutzen 不支配與格。\n❌ (C) Sie 大寫是敬稱「您」，此處在談產品而非對人說話，語意不通。\n❌ (D) ihr 是「你們」的主格，或所有格限定詞（需接名詞），兩種用法都不能當受詞。\n📚 出處：動詞 benutzen 支配第四格；人稱代名詞複數 sie／ihnen 的格位",
+   "psg": "Ein Koffer fürs Leben 61 gibt sie noch: die Dinge, in die 62 einmal etwas mehr investiert und die 63 dann für immer bleiben. Es sind Produkte, 64 ihr Geld wirklich wert sind, weil man 65 ein Leben lang benutzt. Es sind Produkte 66 außerordentlicher Qualität, die meist einfach sind und die wir an 67 Kinder vererben können. So ist z.B. ein guter Koffer ein zuverlässiger Begleiter 68 allen Wegen. Zu empfehlen ist entweder ein moderner, solider Koffer 69 Leichtmetall wie Aluminium oder der Klassiker aus dickem Leder. Beklebt mit Souvenir-Aufklebern ist er nicht nur ein nützlicher Gegenstand, 70 auch eine wunderbare Erinnerung."
   },
   {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 66 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "mit",
+    "ohne",
+    "von",
+    "zu"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104040_604_0404_66.webp",
-   "exp": "✅ (C) 描述產品的品質等級時，德語慣用「von + 與格」的固定搭配：Produkte von außerordentlicher Qualität（品質非凡的產品）。Qualität 為陰性，與格形容詞字尾 -er，也與 außerordentlicher 相符。\n❌ (A) mit 雖可表「帶有」，但多用於具體的附加物或配件（ein Koffer mit Rollen），描述品質層級的慣用語是 von。\n❌ (B) ohne 意為「沒有」，語意正好相反，且支配受格（ohne außerordentliche Qualität），字尾也不合。\n❌ (D) zu 是與格介系詞，但無「具有某種品質」的用法，語意不通。\n📚 出處：固定搭配 von + Dativ 表屬性（etwas von hoher Qualität）"
+   "exp": "✅ (C) 描述產品的品質等級時，德語慣用「von + 與格」的固定搭配：Produkte von außerordentlicher Qualität（品質非凡的產品）。Qualität 為陰性，與格形容詞字尾 -er，也與 außerordentlicher 相符。\n❌ (A) mit 雖可表「帶有」，但多用於具體的附加物或配件（ein Koffer mit Rollen），描述品質層級的慣用語是 von。\n❌ (B) ohne 意為「沒有」，語意正好相反，且支配受格（ohne außerordentliche Qualität），字尾也不合。\n❌ (D) zu 是與格介系詞，但無「具有某種品質」的用法，語意不通。\n📚 出處：固定搭配 von + Dativ 表屬性（etwas von hoher Qualität）",
+   "psg": "Ein Koffer fürs Leben 61 gibt sie noch: die Dinge, in die 62 einmal etwas mehr investiert und die 63 dann für immer bleiben. Es sind Produkte, 64 ihr Geld wirklich wert sind, weil man 65 ein Leben lang benutzt. Es sind Produkte 66 außerordentlicher Qualität, die meist einfach sind und die wir an 67 Kinder vererben können. So ist z.B. ein guter Koffer ein zuverlässiger Begleiter 68 allen Wegen. Zu empfehlen ist entweder ein moderner, solider Koffer 69 Leichtmetall wie Aluminium oder der Klassiker aus dickem Leder. Beklebt mit Souvenir-Aufklebern ist er nicht nur ein nützlicher Gegenstand, 70 auch eine wunderbare Erinnerung."
   },
   {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 67 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "unsere",
+    "unserem",
+    "unseren",
+    "unserer"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104040_604_0404_67.webp",
-   "exp": "✅ (A) 「an jemanden etwas vererben」意為「把某物傳給某人」，an 在此表示傳遞的方向，屬雙向介系詞的受格用法。Kinder 是複數，複數受格的所有格限定詞為 unsere，故填 unsere Kinder。\n❌ (B) unserem 是單數（陽性／中性）與格形，與複數名詞 Kinder 不符。\n❌ (C) unseren 是複數與格或陽性單數受格形；此處是方向性的受格複數，應用 unsere。\n❌ (D) unserer 用於陰性單數的與格／屬格或複數屬格，格位不合。\n📚 出處：雙向介系詞 an 表方向用受格；所有格限定詞的複數受格 unsere"
+   "exp": "✅ (A) 「an jemanden etwas vererben」意為「把某物傳給某人」，an 在此表示傳遞的方向，屬雙向介系詞的受格用法。Kinder 是複數，複數受格的所有格限定詞為 unsere，故填 unsere Kinder。\n❌ (B) unserem 是單數（陽性／中性）與格形，與複數名詞 Kinder 不符。\n❌ (C) unseren 是複數與格或陽性單數受格形；此處是方向性的受格複數，應用 unsere。\n❌ (D) unserer 用於陰性單數的與格／屬格或複數屬格，格位不合。\n📚 出處：雙向介系詞 an 表方向用受格；所有格限定詞的複數受格 unsere",
+   "psg": "Ein Koffer fürs Leben 61 gibt sie noch: die Dinge, in die 62 einmal etwas mehr investiert und die 63 dann für immer bleiben. Es sind Produkte, 64 ihr Geld wirklich wert sind, weil man 65 ein Leben lang benutzt. Es sind Produkte 66 außerordentlicher Qualität, die meist einfach sind und die wir an 67 Kinder vererben können. So ist z.B. ein guter Koffer ein zuverlässiger Begleiter 68 allen Wegen. Zu empfehlen ist entweder ein moderner, solider Koffer 69 Leichtmetall wie Aluminium oder der Klassiker aus dickem Leder. Beklebt mit Souvenir-Aufklebern ist er nicht nur ein nützlicher Gegenstand, 70 auch eine wunderbare Erinnerung."
   },
   {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 68 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "auf",
+    "innerhalb",
+    "zum",
+    "mit"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104040_604_0404_68.webp",
-   "exp": "✅ (A) 「ein zuverlässiger Begleiter auf allen Wegen」是固定說法，意為「一路上（在所有旅途中）可靠的夥伴」。auf 在此表靜態位置，支配與格，複數與格 allen Wegen 字尾也相符。\n❌ (B) innerhalb 支配屬格（innerhalb aller Wege），字尾不合，而且「在所有路之內」語意不通。\n❌ (C) zum 是 zu dem 的縮合，只能接單數，與複數 allen Wegen 矛盾。\n❌ (D) mit allen Wegen 意為「和所有的路一起」，語意不通。\n📚 出處：片語 auf allen Wegen；雙向介系詞 auf 表靜態位置支配與格"
+   "exp": "✅ (A) 「ein zuverlässiger Begleiter auf allen Wegen」是固定說法，意為「一路上（在所有旅途中）可靠的夥伴」。auf 在此表靜態位置，支配與格，複數與格 allen Wegen 字尾也相符。\n❌ (B) innerhalb 支配屬格（innerhalb aller Wege），字尾不合，而且「在所有路之內」語意不通。\n❌ (C) zum 是 zu dem 的縮合，只能接單數，與複數 allen Wegen 矛盾。\n❌ (D) mit allen Wegen 意為「和所有的路一起」，語意不通。\n📚 出處：片語 auf allen Wegen；雙向介系詞 auf 表靜態位置支配與格",
+   "psg": "Ein Koffer fürs Leben 61 gibt sie noch: die Dinge, in die 62 einmal etwas mehr investiert und die 63 dann für immer bleiben. Es sind Produkte, 64 ihr Geld wirklich wert sind, weil man 65 ein Leben lang benutzt. Es sind Produkte 66 außerordentlicher Qualität, die meist einfach sind und die wir an 67 Kinder vererben können. So ist z.B. ein guter Koffer ein zuverlässiger Begleiter 68 allen Wegen. Zu empfehlen ist entweder ein moderner, solider Koffer 69 Leichtmetall wie Aluminium oder der Klassiker aus dickem Leder. Beklebt mit Souvenir-Aufklebern ist er nicht nur ein nützlicher Gegenstand, 70 auch eine wunderbare Erinnerung."
   },
   {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 69 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "mit",
+    "an",
+    "zum",
+    "durch"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104040_604_0404_69.webp",
-   "exp": "✅ (A) 本句在比較兩種行李箱：一種是現代堅固、＿＿ 鋁這類輕金屬的，另一種是厚皮革製的經典款。四個選項中只有 mit 能接材質表示「帶有／採用某材質」，mit Leichtmetall 語法（mit + 與格，中性 Leichtmetall 無字尾）與語意都成立；若要完全對應句尾的 aus dickem Leder，標準說法是 aus，但本題未列此選項。\n❌ (B) an 表「在…上、靠近」，不能用來說明材質。\n❌ (C) zum（zu dem）表方向或目的，與材質無關。\n❌ (D) durch 表「穿越、透過」，用於手段或路徑，接材質不通。\n📚 出處：介系詞 mit + Dativ 表「帶有」；材質表達 aus／mit 的用法"
+   "exp": "✅ (A) 本句在比較兩種行李箱：一種是現代堅固、＿＿ 鋁這類輕金屬的，另一種是厚皮革製的經典款。四個選項中只有 mit 能接材質表示「帶有／採用某材質」，mit Leichtmetall 語法（mit + 與格，中性 Leichtmetall 無字尾）與語意都成立；若要完全對應句尾的 aus dickem Leder，標準說法是 aus，但本題未列此選項。\n❌ (B) an 表「在…上、靠近」，不能用來說明材質。\n❌ (C) zum（zu dem）表方向或目的，與材質無關。\n❌ (D) durch 表「穿越、透過」，用於手段或路徑，接材質不通。\n📚 出處：介系詞 mit + Dativ 表「帶有」；材質表達 aus／mit 的用法",
+   "psg": "Ein Koffer fürs Leben 61 gibt sie noch: die Dinge, in die 62 einmal etwas mehr investiert und die 63 dann für immer bleiben. Es sind Produkte, 64 ihr Geld wirklich wert sind, weil man 65 ein Leben lang benutzt. Es sind Produkte 66 außerordentlicher Qualität, die meist einfach sind und die wir an 67 Kinder vererben können. So ist z.B. ein guter Koffer ein zuverlässiger Begleiter 68 allen Wegen. Zu empfehlen ist entweder ein moderner, solider Koffer 69 Leichtmetall wie Aluminium oder der Klassiker aus dickem Leder. Beklebt mit Souvenir-Aufklebern ist er nicht nur ein nützlicher Gegenstand, 70 auch eine wunderbare Erinnerung."
   },
   {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 70 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "aber",
+    "obwohl",
+    "sondern",
+    "entweder"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104040_604_0404_70.webp",
-   "exp": "✅ (C) 句中前半已出現 nicht nur（不僅是一件有用的物品），構成「nicht nur ..., sondern auch ...」這組固定相關連詞，意為「不僅…而且…」，因此空格填 sondern。\n❌ (A) aber 表單純轉折，不能與 nicht nur 組成相關連詞，搭配錯誤。\n❌ (B) obwohl 是從屬連詞「雖然」，其後動詞必須置於句尾，與空格後只有名詞片語「auch eine wunderbare Erinnerung」的結構不合。\n❌ (D) entweder 要與 oder 搭配（本段前面的 entweder ... oder 已示範），不能接在 nicht nur 之後。\n📚 出處：相關連詞 nicht nur ..., sondern auch ...（雙部連詞 zweiteilige Konnektoren）"
+   "exp": "✅ (C) 句中前半已出現 nicht nur（不僅是一件有用的物品），構成「nicht nur ..., sondern auch ...」這組固定相關連詞，意為「不僅…而且…」，因此空格填 sondern。\n❌ (A) aber 表單純轉折，不能與 nicht nur 組成相關連詞，搭配錯誤。\n❌ (B) obwohl 是從屬連詞「雖然」，其後動詞必須置於句尾，與空格後只有名詞片語「auch eine wunderbare Erinnerung」的結構不合。\n❌ (D) entweder 要與 oder 搭配（本段前面的 entweder ... oder 已示範），不能接在 nicht nur 之後。\n📚 出處：相關連詞 nicht nur ..., sondern auch ...（雙部連詞 zweiteilige Konnektoren）",
+   "psg": "Ein Koffer fürs Leben 61 gibt sie noch: die Dinge, in die 62 einmal etwas mehr investiert und die 63 dann für immer bleiben. Es sind Produkte, 64 ihr Geld wirklich wert sind, weil man 65 ein Leben lang benutzt. Es sind Produkte 66 außerordentlicher Qualität, die meist einfach sind und die wir an 67 Kinder vererben können. So ist z.B. ein guter Koffer ein zuverlässiger Begleiter 68 allen Wegen. Zu empfehlen ist entweder ein moderner, solider Koffer 69 Leichtmetall wie Aluminium oder der Klassiker aus dickem Leder. Beklebt mit Souvenir-Aufklebern ist er nicht nur ein nützlicher Gegenstand, 70 auch eine wunderbare Erinnerung."
   },
   {
    "n": 71,
@@ -1034,7 +1024,8 @@ window.APP_EXAM_PAPERS['tou-104-1-l007'] = {
     "Walter Ulbricht war der Staats- und Parteichef von der Bundesrepublik Deutschland."
    ],
    "a": 1,
-   "exp": "✅ (B) 柏林圍牆於 1961 年 8 月 13 日開始建造，為史實。\n❌ (A) 統一的德國是德意志聯邦共和國（Bundesrepublik Deutschland），而非德意志民主共和國（DDR）。\n❌ (C) 開放柏林圍牆的是東德政府於 1989 年宣布，非 Walter Ulbricht（他 1973 年已去世）。\n❌ (D) Walter Ulbricht 是東德（DDR）的國家與黨領袖，而非聯邦德國（Bundesrepublik）。\n📚 出處：德國歷史：柏林圍牆之建造（1961 年 8 月 13 日）"
+   "exp": "✅ (B) 柏林圍牆於 1961 年 8 月 13 日開始建造，為史實。\n❌ (A) 統一的德國是德意志聯邦共和國（Bundesrepublik Deutschland），而非德意志民主共和國（DDR）。\n❌ (C) 開放柏林圍牆的是東德政府於 1989 年宣布，非 Walter Ulbricht（他 1973 年已去世）。\n❌ (D) Walter Ulbricht 是東德（DDR）的國家與黨領袖，而非聯邦德國（Bundesrepublik）。\n📚 出處：德國歷史：柏林圍牆之建造（1961 年 8 月 13 日）",
+   "psg": "Flucht vor Diktatur und Unfreiheit „Niemand hat die Absicht, eine Mauer zu bauen!“ Diesen Satz sagte Walter Ulbricht, der Staats- und Parteichef der Deutschen Demokratischen Republik (DDR). Nur wenige Tage später, am 13. August 1961, begann der Bau der Berliner Mauer und des Grenzzauns zwischen der DDR und der Bundesrepublik Deutschland. Dadurch wurden 17 Millionen Ostdeutsche von einem Tag auf den anderen zu Gefangenen in ihrem eigenen Land. „Die Mauer“ trennte viele deutsche Familien fast drei Jahrzehnte lang voneinander, denn die meisten DDR-Bürger konnten ihre Verwandten im Westen nun nicht mehr besuchen. Natürlich wollten viele Menschen fliehen. Aber das war sehr gefährlich. Die DDR-Grenzsoldaten mussten auf jeden schießen, der ohne Erlaubnis über die deutsch-deutsche Grenze wollte. Trotzdem gelang in den ersten eineinhalb Jahren etwa 14.000 Menschen die Flucht. Mit 60.000 Selbstschussanlagen und vielen Tretminen wurde die innerdeutsche Grenze in den folgenden Jahren immer weiter „perfektioniert“. Dadurch wurde die Zahl der Flüchtlinge von Jahr zu Jahr kleiner. 1964 waren es noch über 3.000, 1985 nur noch 160 Personen. 28 Jahre gab es „die Mauer“, von 1961 bis zur „Wende“ im Jahr 1989. In dieser Zeit starben nach offiziellen Angaben 191 Menschen beim Versuch, vom Osten in den Westen zu fliehen. In Wirklichkeit waren es wohl mehr."
   },
   {
    "n": 72,
@@ -1048,7 +1039,8 @@ window.APP_EXAM_PAPERS['tou-104-1-l007'] = {
     "Die Regierung der DDR hat 17 Millionen Ostdeutsche ins Gefängnis gesteckt."
    ],
    "a": 1,
-   "exp": "✅ (B) 「Flucht vor Diktatur und Unfreiheit」意為「逃離獨裁與不自由」，人們因害怕獨裁與不自由而想逃亡，符合文意。\n❌ (A) 標題並非指人民能自由「口述思想」，diktieren 誤解。\n❌ (C) 自動射擊裝置越精密應越難逃脫，句子邏輯相反。\n❌ (D) 東德政府並未將 1700 萬東德人關進監獄，數字與史實不符。\n📚 出處：德國歷史：東德人民逃離獨裁之背景與柏林圍牆"
+   "exp": "✅ (B) 「Flucht vor Diktatur und Unfreiheit」意為「逃離獨裁與不自由」，人們因害怕獨裁與不自由而想逃亡，符合文意。\n❌ (A) 標題並非指人民能自由「口述思想」，diktieren 誤解。\n❌ (C) 自動射擊裝置越精密應越難逃脫，句子邏輯相反。\n❌ (D) 東德政府並未將 1700 萬東德人關進監獄，數字與史實不符。\n📚 出處：德國歷史：東德人民逃離獨裁之背景與柏林圍牆",
+   "psg": "Flucht vor Diktatur und Unfreiheit „Niemand hat die Absicht, eine Mauer zu bauen!“ Diesen Satz sagte Walter Ulbricht, der Staats- und Parteichef der Deutschen Demokratischen Republik (DDR). Nur wenige Tage später, am 13. August 1961, begann der Bau der Berliner Mauer und des Grenzzauns zwischen der DDR und der Bundesrepublik Deutschland. Dadurch wurden 17 Millionen Ostdeutsche von einem Tag auf den anderen zu Gefangenen in ihrem eigenen Land. „Die Mauer“ trennte viele deutsche Familien fast drei Jahrzehnte lang voneinander, denn die meisten DDR-Bürger konnten ihre Verwandten im Westen nun nicht mehr besuchen. Natürlich wollten viele Menschen fliehen. Aber das war sehr gefährlich. Die DDR-Grenzsoldaten mussten auf jeden schießen, der ohne Erlaubnis über die deutsch-deutsche Grenze wollte. Trotzdem gelang in den ersten eineinhalb Jahren etwa 14.000 Menschen die Flucht. Mit 60.000 Selbstschussanlagen und vielen Tretminen wurde die innerdeutsche Grenze in den folgenden Jahren immer weiter „perfektioniert“. Dadurch wurde die Zahl der Flüchtlinge von Jahr zu Jahr kleiner. 1964 waren es noch über 3.000, 1985 nur noch 160 Personen. 28 Jahre gab es „die Mauer“, von 1961 bis zur „Wende“ im Jahr 1989. In dieser Zeit starben nach offiziellen Angaben 191 Menschen beim Versuch, vom Osten in den Westen zu fliehen. In Wirklichkeit waren es wohl mehr."
   },
   {
    "n": 73,
@@ -1062,7 +1054,8 @@ window.APP_EXAM_PAPERS['tou-104-1-l007'] = {
     "25 Jahre."
    ],
    "a": 2,
-   "exp": "✅ (C) 柏林圍牆自 1961 年建造至 1989 年開放，共分隔東西德約 28 年。\n❌ (A) 四年明顯過短，不符史實。\n❌ (B) 54 年並非柏林圍牆存續期間。\n❌ (D) 25 年與實際 28 年不符。\n📚 出處：德國歷史：柏林圍牆存續期間（1961–1989，約 28 年）"
+   "exp": "✅ (C) 柏林圍牆自 1961 年建造至 1989 年開放，共分隔東西德約 28 年。\n❌ (A) 四年明顯過短，不符史實。\n❌ (B) 54 年並非柏林圍牆存續期間。\n❌ (D) 25 年與實際 28 年不符。\n📚 出處：德國歷史：柏林圍牆存續期間（1961–1989，約 28 年）",
+   "psg": "Flucht vor Diktatur und Unfreiheit „Niemand hat die Absicht, eine Mauer zu bauen!“ Diesen Satz sagte Walter Ulbricht, der Staats- und Parteichef der Deutschen Demokratischen Republik (DDR). Nur wenige Tage später, am 13. August 1961, begann der Bau der Berliner Mauer und des Grenzzauns zwischen der DDR und der Bundesrepublik Deutschland. Dadurch wurden 17 Millionen Ostdeutsche von einem Tag auf den anderen zu Gefangenen in ihrem eigenen Land. „Die Mauer“ trennte viele deutsche Familien fast drei Jahrzehnte lang voneinander, denn die meisten DDR-Bürger konnten ihre Verwandten im Westen nun nicht mehr besuchen. Natürlich wollten viele Menschen fliehen. Aber das war sehr gefährlich. Die DDR-Grenzsoldaten mussten auf jeden schießen, der ohne Erlaubnis über die deutsch-deutsche Grenze wollte. Trotzdem gelang in den ersten eineinhalb Jahren etwa 14.000 Menschen die Flucht. Mit 60.000 Selbstschussanlagen und vielen Tretminen wurde die innerdeutsche Grenze in den folgenden Jahren immer weiter „perfektioniert“. Dadurch wurde die Zahl der Flüchtlinge von Jahr zu Jahr kleiner. 1964 waren es noch über 3.000, 1985 nur noch 160 Personen. 28 Jahre gab es „die Mauer“, von 1961 bis zur „Wende“ im Jahr 1989. In dieser Zeit starben nach offiziellen Angaben 191 Menschen beim Versuch, vom Osten in den Westen zu fliehen. In Wirklichkeit waren es wohl mehr."
   },
   {
    "n": 74,
@@ -1076,7 +1069,8 @@ window.APP_EXAM_PAPERS['tou-104-1-l007'] = {
     "Etwa 14.000 Menschen."
    ],
    "a": 3,
-   "exp": "✅ (D) 據官方統計，柏林圍牆建造後最初約一年半內，約有 14,000 人逃離東德，約當選項 D。\n❌ (A) 3,000 人遠低於史實數字。\n❌ (B) 60,000 人為後續較長期間之累計，非一年半內。\n❌ (C) 160 人與史實明顯不符。\n📚 出處：德國歷史：東德建牆後初期逃亡人數之官方統計"
+   "exp": "✅ (D) 據官方統計，柏林圍牆建造後最初約一年半內，約有 14,000 人逃離東德，約當選項 D。\n❌ (A) 3,000 人遠低於史實數字。\n❌ (B) 60,000 人為後續較長期間之累計，非一年半內。\n❌ (C) 160 人與史實明顯不符。\n📚 出處：德國歷史：東德建牆後初期逃亡人數之官方統計",
+   "psg": "Flucht vor Diktatur und Unfreiheit „Niemand hat die Absicht, eine Mauer zu bauen!“ Diesen Satz sagte Walter Ulbricht, der Staats- und Parteichef der Deutschen Demokratischen Republik (DDR). Nur wenige Tage später, am 13. August 1961, begann der Bau der Berliner Mauer und des Grenzzauns zwischen der DDR und der Bundesrepublik Deutschland. Dadurch wurden 17 Millionen Ostdeutsche von einem Tag auf den anderen zu Gefangenen in ihrem eigenen Land. „Die Mauer“ trennte viele deutsche Familien fast drei Jahrzehnte lang voneinander, denn die meisten DDR-Bürger konnten ihre Verwandten im Westen nun nicht mehr besuchen. Natürlich wollten viele Menschen fliehen. Aber das war sehr gefährlich. Die DDR-Grenzsoldaten mussten auf jeden schießen, der ohne Erlaubnis über die deutsch-deutsche Grenze wollte. Trotzdem gelang in den ersten eineinhalb Jahren etwa 14.000 Menschen die Flucht. Mit 60.000 Selbstschussanlagen und vielen Tretminen wurde die innerdeutsche Grenze in den folgenden Jahren immer weiter „perfektioniert“. Dadurch wurde die Zahl der Flüchtlinge von Jahr zu Jahr kleiner. 1964 waren es noch über 3.000, 1985 nur noch 160 Personen. 28 Jahre gab es „die Mauer“, von 1961 bis zur „Wende“ im Jahr 1989. In dieser Zeit starben nach offiziellen Angaben 191 Menschen beim Versuch, vom Osten in den Westen zu fliehen. In Wirklichkeit waren es wohl mehr."
   },
   {
    "n": 75,
@@ -1090,7 +1084,8 @@ window.APP_EXAM_PAPERS['tou-104-1-l007'] = {
     "60.000 Menschen."
    ],
    "a": 0,
-   "exp": "✅ (A) 據官方資料，在柏林圍牆逃亡過程中喪生者約 191 人，為選項 A。\n❌ (B) 160 人與官方統計數字不符。\n❌ (C) 17 百萬為東德總人口，非死亡人數。\n❌ (D) 60,000 為逃亡人數相關數字，非死亡人數。\n📚 出處：德國歷史：柏林圍牆逃亡過程中喪生人數之官方統計（約 191 人）"
+   "exp": "✅ (A) 據官方資料，在柏林圍牆逃亡過程中喪生者約 191 人，為選項 A。\n❌ (B) 160 人與官方統計數字不符。\n❌ (C) 17 百萬為東德總人口，非死亡人數。\n❌ (D) 60,000 為逃亡人數相關數字，非死亡人數。\n📚 出處：德國歷史：柏林圍牆逃亡過程中喪生人數之官方統計（約 191 人）",
+   "psg": "Flucht vor Diktatur und Unfreiheit „Niemand hat die Absicht, eine Mauer zu bauen!“ Diesen Satz sagte Walter Ulbricht, der Staats- und Parteichef der Deutschen Demokratischen Republik (DDR). Nur wenige Tage später, am 13. August 1961, begann der Bau der Berliner Mauer und des Grenzzauns zwischen der DDR und der Bundesrepublik Deutschland. Dadurch wurden 17 Millionen Ostdeutsche von einem Tag auf den anderen zu Gefangenen in ihrem eigenen Land. „Die Mauer“ trennte viele deutsche Familien fast drei Jahrzehnte lang voneinander, denn die meisten DDR-Bürger konnten ihre Verwandten im Westen nun nicht mehr besuchen. Natürlich wollten viele Menschen fliehen. Aber das war sehr gefährlich. Die DDR-Grenzsoldaten mussten auf jeden schießen, der ohne Erlaubnis über die deutsch-deutsche Grenze wollte. Trotzdem gelang in den ersten eineinhalb Jahren etwa 14.000 Menschen die Flucht. Mit 60.000 Selbstschussanlagen und vielen Tretminen wurde die innerdeutsche Grenze in den folgenden Jahren immer weiter „perfektioniert“. Dadurch wurde die Zahl der Flüchtlinge von Jahr zu Jahr kleiner. 1964 waren es noch über 3.000, 1985 nur noch 160 Personen. 28 Jahre gab es „die Mauer“, von 1961 bis zur „Wende“ im Jahr 1989. In dieser Zeit starben nach offiziellen Angaben 191 Menschen beim Versuch, vom Osten in den Westen zu fliehen. In Wirklichkeit waren es wohl mehr."
   },
   {
    "n": 76,

@@ -612,16 +612,14 @@ window.APP_EXAM_PAPERS['chu-103-1-e006'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "to",
+    "on",
+    "out",
+    "from"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/103010_502_0104_43.webp",
    "exp": "✅ (D) keep＋受詞＋from＋Ving 表「使⋯⋯不致於做某事」；They keep the population from growing too large＝狼群使鹿群數量不致於過度膨脹。\n❌ (A) to 不能接在 keep＋受詞之後形成動名詞結構。\n❌ (B) keep on Ving 的主詞是持續動作者本身，會變成「鹿群持續長太多」，與狼的功能相反。\n❌ (C) keep out 意為「不讓進入」，其後不接 Ving 表示阻止某事發生。\n📚 出處：句型 keep ... from Ving（克漏字 43）",
    "psg": "Those who are in favor of bringing the wolves back to Yellowstone have their arguments. Biologists say that wolves 41 an important part in the ecosystem of this wilderness area. Through their 42 they remove the weak and diseased members of the elk and deer populations. They keep the population 43 growing too large. Naturalists believe the wolves are an essential part of the wilderness. And they are the only part of the ecosystem that is 44 from the Yellowstone area. Naturalists want to restore Yellowstone to the way it 45 before Columbus set foot in America in 1492. They want visitors to the park to have the experience of hearing wolves howl at night—an experience many describe as the best the wilderness has to offer."
   },

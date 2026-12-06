@@ -456,65 +456,61 @@ window.APP_EXAM_PAPERS['pol-108-1-c002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 32 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "but",
+    "so",
+    "or",
+    "for"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/108070_401_0204_32.webp",
-   "exp": "✅ (A) but 為對等連接詞，表示「但是、然而」；前句「許多人想搭乘快速捷運與乾淨公車」與後句「沒人想為此付費」形成對比轉折。\n❌ (B) so 表示「因此、所以」，代表因果關係，前後文並非因果推論。\n❌ (C) or 表示「或者、否則」，代表選擇或警告，不符上下文轉折語境。\n❌ (D) for 作連接詞時表「因為」，後接補充說明原因，此處兩句並非因果關係。\n📚 出處：基礎英文文法；對等連接詞轉折關係 but。"
+   "exp": "✅ (A) but 為對等連接詞，表示「但是、然而」；前句「許多人想搭乘快速捷運與乾淨公車」與後句「沒人想為此付費」形成對比轉折。\n❌ (B) so 表示「因此、所以」，代表因果關係，前後文並非因果推論。\n❌ (C) or 表示「或者、否則」，代表選擇或警告，不符上下文轉折語境。\n❌ (D) for 作連接詞時表「因為」，後接補充說明原因，此處兩句並非因果關係。\n📚 出處：基礎英文文法；對等連接詞轉折關係 but。",
+   "psg": "In many American cities public transportation is a political issue. So many people live in these cities that it is impossible for them all to drive cars. Besides, many of them cannot afford cars. Many people want to ride fast subways and clean buses, 32 nobody wants to pay for them. This is a problem for city politicians, who want to be elected and reelected. Some cities pay for part of the cost of public transportation from taxes. However, the costs 33 as the price of fuel increases, and the politicians do not want to increase taxes. The rest of the cost has to come from fares that the passengers pay. The fare system 34 from city to city. In some, such as New York, every passenger pays the same amount 35 he or she takes a short ride or a long one. In other cities, such as Washington, there is a system of zones. A passenger who only wants to go a short distance pays one amount. A passenger who goes through more zones pays more. In all systems, passengers complain that politicians let fares get too high. Other people complain that politicians let taxes get too high. Everybody blames the politicians."
   },
   {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 33 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "get up",
+    "give up",
+    "turn up",
+    "go up"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/108070_401_0204_33.webp",
-   "exp": "✅ (D) go up 意為「上升、上漲」；燃料價格上漲會導致大眾運輸營運成本「增加」（the costs go up），符合經濟常理與文意。\n❌ (A) get up 意為「起床、站起」，不能用來形容成本或物價上升。\n❌ (B) give up 意為「放棄」，主詞為 costs，不能搭配 give up 表放棄。\n❌ (C) turn up 意為「出現、調大（音量）」，不能表示價格或費用的上升。\n📚 出處：核心英文片語；動詞片語 go up（上漲）。"
+   "exp": "✅ (D) go up 意為「上升、上漲」；燃料價格上漲會導致大眾運輸營運成本「增加」（the costs go up），符合經濟常理與文意。\n❌ (A) get up 意為「起床、站起」，不能用來形容成本或物價上升。\n❌ (B) give up 意為「放棄」，主詞為 costs，不能搭配 give up 表放棄。\n❌ (C) turn up 意為「出現、調大（音量）」，不能表示價格或費用的上升。\n📚 出處：核心英文片語；動詞片語 go up（上漲）。",
+   "psg": "In many American cities public transportation is a political issue. So many people live in these cities that it is impossible for them all to drive cars. Besides, many of them cannot afford cars. Many people want to ride fast subways and clean buses, 32 nobody wants to pay for them. This is a problem for city politicians, who want to be elected and reelected. Some cities pay for part of the cost of public transportation from taxes. However, the costs 33 as the price of fuel increases, and the politicians do not want to increase taxes. The rest of the cost has to come from fares that the passengers pay. The fare system 34 from city to city. In some, such as New York, every passenger pays the same amount 35 he or she takes a short ride or a long one. In other cities, such as Washington, there is a system of zones. A passenger who only wants to go a short distance pays one amount. A passenger who goes through more zones pays more. In all systems, passengers complain that politicians let fares get too high. Other people complain that politicians let taxes get too high. Everybody blames the politicians."
   },
   {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 34 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "ranges",
+    "varies",
+    "travels",
+    "depends"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/108070_401_0204_34.webp",
-   "exp": "✅ (B) varies 意為「有所不同、改變」；vary from ... to ... 為固定搭配，表示「因……而異」，此處指各城市的票價制度各不相同。\n❌ (A) ranges 意為「在……範圍內變動」，通常搭配 range from A to B，不與 from city to city 搭配表各地不同。\n❌ (C) travels 意為「旅行、移動」，票價制度為抽象制度，不會跨城市旅行。\n❌ (D) depends 意為「依賴、取決於」，通常搭配 on/upon，不搭配 from ... to ...。\n📚 出處：核心英文字彙；動詞片語 vary from ... to ...。"
+   "exp": "✅ (B) varies 意為「有所不同、改變」；vary from ... to ... 為固定搭配，表示「因……而異」，此處指各城市的票價制度各不相同。\n❌ (A) ranges 意為「在……範圍內變動」，通常搭配 range from A to B，不與 from city to city 搭配表各地不同。\n❌ (C) travels 意為「旅行、移動」，票價制度為抽象制度，不會跨城市旅行。\n❌ (D) depends 意為「依賴、取決於」，通常搭配 on/upon，不搭配 from ... to ...。\n📚 出處：核心英文字彙；動詞片語 vary from ... to ...。",
+   "psg": "In many American cities public transportation is a political issue. So many people live in these cities that it is impossible for them all to drive cars. Besides, many of them cannot afford cars. Many people want to ride fast subways and clean buses, 32 nobody wants to pay for them. This is a problem for city politicians, who want to be elected and reelected. Some cities pay for part of the cost of public transportation from taxes. However, the costs 33 as the price of fuel increases, and the politicians do not want to increase taxes. The rest of the cost has to come from fares that the passengers pay. The fare system 34 from city to city. In some, such as New York, every passenger pays the same amount 35 he or she takes a short ride or a long one. In other cities, such as Washington, there is a system of zones. A passenger who only wants to go a short distance pays one amount. A passenger who goes through more zones pays more. In all systems, passengers complain that politicians let fares get too high. Other people complain that politicians let taxes get too high. Everybody blames the politicians."
   },
   {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 35 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "not only",
+    "no matter",
+    "whether",
+    "if"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/108070_401_0204_35.webp",
-   "exp": "✅ (C) whether ... or ... 為連接詞片語，引導讓步副詞子句，意為「無論是……還是……」；指紐約乘客不論路程長短都付相同票價。\n❌ (A) not only 通常與 but also 連用表「不僅……而且……」，無法與 or 搭配構成讓步子句。\n❌ (B) no matter 需接疑問詞（如 no matter whether、no matter who），單獨 no matter 不能作連接詞。\n❌ (D) if 表示「如果」或「是否」，引導副詞子句表假設條件，不能與 or 連用表示「不論是短程還是長程」。\n📚 出處：英文連接詞文法；whether ... or ... 引導讓步副詞子句。"
+   "exp": "✅ (C) whether ... or ... 為連接詞片語，引導讓步副詞子句，意為「無論是……還是……」；指紐約乘客不論路程長短都付相同票價。\n❌ (A) not only 通常與 but also 連用表「不僅……而且……」，無法與 or 搭配構成讓步子句。\n❌ (B) no matter 需接疑問詞（如 no matter whether、no matter who），單獨 no matter 不能作連接詞。\n❌ (D) if 表示「如果」或「是否」，引導副詞子句表假設條件，不能與 or 連用表示「不論是短程還是長程」。\n📚 出處：英文連接詞文法；whether ... or ... 引導讓步副詞子句。",
+   "psg": "In many American cities public transportation is a political issue. So many people live in these cities that it is impossible for them all to drive cars. Besides, many of them cannot afford cars. Many people want to ride fast subways and clean buses, 32 nobody wants to pay for them. This is a problem for city politicians, who want to be elected and reelected. Some cities pay for part of the cost of public transportation from taxes. However, the costs 33 as the price of fuel increases, and the politicians do not want to increase taxes. The rest of the cost has to come from fares that the passengers pay. The fare system 34 from city to city. In some, such as New York, every passenger pays the same amount 35 he or she takes a short ride or a long one. In other cities, such as Washington, there is a system of zones. A passenger who only wants to go a short distance pays one amount. A passenger who goes through more zones pays more. In all systems, passengers complain that politicians let fares get too high. Other people complain that politicians let taxes get too high. Everybody blames the politicians."
   },
   {
    "n": 36,

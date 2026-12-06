@@ -1009,7 +1009,8 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
     "On ne peut pas y acheter un timbre."
    ],
    "a": 0,
-   "exp": "✅ (A) 短文第二句明言「Tout le monde peut y aller à n'importe quelle heure」（任何人任何時間都可以去），與「想幾點去就幾點去」完全一致。\n❌ (B) 文章說任何時間都可去，並未限制只能晚上用餐。\n❌ (C) 文中寫 S'il fait beau on peut s'installer au soleil, en terrasse, c'est-à-dire dehors，明確表示可以坐戶外露天座。\n❌ (D) 文章提到 bistro 包含 bar-tabac，菸酒類商品買得到，郵票在法國 tabac 亦有售，敘述與文意不符。\n📚 出處：閱讀測驗 Café, bistros et brasseries 第一段"
+   "exp": "✅ (A) 短文第二句明言「Tout le monde peut y aller à n'importe quelle heure」（任何人任何時間都可以去），與「想幾點去就幾點去」完全一致。\n❌ (B) 文章說任何時間都可去，並未限制只能晚上用餐。\n❌ (C) 文中寫 S'il fait beau on peut s'installer au soleil, en terrasse, c'est-à-dire dehors，明確表示可以坐戶外露天座。\n❌ (D) 文章提到 bistro 包含 bar-tabac，菸酒類商品買得到，郵票在法國 tabac 亦有售，敘述與文意不符。\n📚 出處：閱讀測驗 Café, bistros et brasseries 第一段",
+   "psg": "Café, bistros et brasseries On parle beaucoup de bistros français car ce sont des lieux très agréables. Tout le monde peut y aller à n’importe quelle heure. [...] On a le droit d’y rester sans limite de temps, à condition d’avoir demandé au moins une consommation par personne. On peut y prendre un verre avec des amis mais on peut aussi y travailler. S’il fait beau on peut s’installer au soleil, en terrasse, c’est-à-dire dehors. “Bistro” qui peut s’écrire aussi “bistrot” est un mot très large qui désigne plusieurs types d’établissements différents : un café, un bar, un bar-tabac, un pub, une brasserie. [...] Autrefois on ne servait que de la bière dans les brasseries, mais maintenant dans une brasserie on peut boire du vin ou du coca-cola, manger vite et bien, à la carte, etc. Les grandes villes de France ont souvent des brasseries célèbres par leur décoration typique de la fin du XIXe siècle. Des dorures, des glaces, des bois vernis, des peintures murales … en font le luxe et le charme. Des écrivains connus qui avaient l’habitude de travailler dans des bistros ont rendu certains cafés célèbres comme par exemple les cafés de Saint-Germain-des-Prés dans les années 50, le lieu de rendez-vous des écrivains et artistes (J-P Sartre, S. de Beauvoir, A. Camus, J. Greco, B. Vian, S. Reggiani, etc.)"
   },
   {
    "n": 72,
@@ -1023,7 +1024,8 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
     "On doit partir dès que l’on finit la consommation."
    ],
    "a": 3,
-   "exp": "✅ (D) 本題問「何者與文意不符」。文章說「On a le droit d'y rester sans limite de temps」（可以無限時間待著），只要點過一份飲食即可，所以「吃完就得馬上離開」與原文相反，是錯誤敘述。\n❌ (A) 文中明寫 on peut aussi y travailler，可以在 bistro 工作，敘述正確。\n❌ (B) 文中 à condition d'avoir demandé au moins une consommation par personne，每人至少須點一份，敘述正確。\n❌ (C) 文章列出 bistro 涵蓋 bar-tabac，菸品可在此購得，敘述正確。\n📚 出處：閱讀測驗 Café, bistros et brasseries 第一段"
+   "exp": "✅ (D) 本題問「何者與文意不符」。文章說「On a le droit d'y rester sans limite de temps」（可以無限時間待著），只要點過一份飲食即可，所以「吃完就得馬上離開」與原文相反，是錯誤敘述。\n❌ (A) 文中明寫 on peut aussi y travailler，可以在 bistro 工作，敘述正確。\n❌ (B) 文中 à condition d'avoir demandé au moins une consommation par personne，每人至少須點一份，敘述正確。\n❌ (C) 文章列出 bistro 涵蓋 bar-tabac，菸品可在此購得，敘述正確。\n📚 出處：閱讀測驗 Café, bistros et brasseries 第一段",
+   "psg": "Café, bistros et brasseries On parle beaucoup de bistros français car ce sont des lieux très agréables. Tout le monde peut y aller à n’importe quelle heure. [...] On a le droit d’y rester sans limite de temps, à condition d’avoir demandé au moins une consommation par personne. On peut y prendre un verre avec des amis mais on peut aussi y travailler. S’il fait beau on peut s’installer au soleil, en terrasse, c’est-à-dire dehors. “Bistro” qui peut s’écrire aussi “bistrot” est un mot très large qui désigne plusieurs types d’établissements différents : un café, un bar, un bar-tabac, un pub, une brasserie. [...] Autrefois on ne servait que de la bière dans les brasseries, mais maintenant dans une brasserie on peut boire du vin ou du coca-cola, manger vite et bien, à la carte, etc. Les grandes villes de France ont souvent des brasseries célèbres par leur décoration typique de la fin du XIXe siècle. Des dorures, des glaces, des bois vernis, des peintures murales … en font le luxe et le charme. Des écrivains connus qui avaient l’habitude de travailler dans des bistros ont rendu certains cafés célèbres comme par exemple les cafés de Saint-Germain-des-Prés dans les années 50, le lieu de rendez-vous des écrivains et artistes (J-P Sartre, S. de Beauvoir, A. Camus, J. Greco, B. Vian, S. Reggiani, etc.)"
   },
   {
    "n": 73,
@@ -1037,7 +1039,8 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
     "On doit prendre un repas complet."
    ],
    "a": 0,
-   "exp": "✅ (A) 「à la carte」指按菜單單點，客人依喜好逐道挑選，等於量身搭配的個人化方式，與 formule personnalisée 相符；文中即說在 brasserie 可以 manger vite et bien, à la carte。\n❌ (B) 「plat du jour」是每日特餐，由餐廳決定，不是客人自選。\n❌ (C) 「apéritif」是餐前酒，屬單一飲品，與點餐方式無關。\n❌ (D) 「prendre un repas complet」是吃全套套餐（menu），正好與單點相反。\n📚 出處：法語餐飲用語（à la carte 與 menu 的差別）"
+   "exp": "✅ (A) 「à la carte」指按菜單單點，客人依喜好逐道挑選，等於量身搭配的個人化方式，與 formule personnalisée 相符；文中即說在 brasserie 可以 manger vite et bien, à la carte。\n❌ (B) 「plat du jour」是每日特餐，由餐廳決定，不是客人自選。\n❌ (C) 「apéritif」是餐前酒，屬單一飲品，與點餐方式無關。\n❌ (D) 「prendre un repas complet」是吃全套套餐（menu），正好與單點相反。\n📚 出處：法語餐飲用語（à la carte 與 menu 的差別）",
+   "psg": "Café, bistros et brasseries On parle beaucoup de bistros français car ce sont des lieux très agréables. Tout le monde peut y aller à n’importe quelle heure. [...] On a le droit d’y rester sans limite de temps, à condition d’avoir demandé au moins une consommation par personne. On peut y prendre un verre avec des amis mais on peut aussi y travailler. S’il fait beau on peut s’installer au soleil, en terrasse, c’est-à-dire dehors. “Bistro” qui peut s’écrire aussi “bistrot” est un mot très large qui désigne plusieurs types d’établissements différents : un café, un bar, un bar-tabac, un pub, une brasserie. [...] Autrefois on ne servait que de la bière dans les brasseries, mais maintenant dans une brasserie on peut boire du vin ou du coca-cola, manger vite et bien, à la carte, etc. Les grandes villes de France ont souvent des brasseries célèbres par leur décoration typique de la fin du XIXe siècle. Des dorures, des glaces, des bois vernis, des peintures murales … en font le luxe et le charme. Des écrivains connus qui avaient l’habitude de travailler dans des bistros ont rendu certains cafés célèbres comme par exemple les cafés de Saint-Germain-des-Prés dans les années 50, le lieu de rendez-vous des écrivains et artistes (J-P Sartre, S. de Beauvoir, A. Camus, J. Greco, B. Vian, S. Reggiani, etc.)"
   },
   {
    "n": 74,
@@ -1051,103 +1054,98 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
     "un objet corrosif."
    ],
    "a": 2,
-   "exp": "✅ (C) 文中以 des dorures, des glaces, des bois vernis, des peintures murales 形容十九世紀末 brasserie 的裝潢。dorure 指金箔、鍍金般的裝飾層，呈現黃金般的光澤，選項「仿金材質」最貼近。\n❌ (A) 「une sorte de poisson sculpté」是雕刻的魚，與裝飾金飾無關。\n❌ (B) 「une couche de cristal」水晶層對應的是文中的 glaces（鏡面），不是 dorure。\n❌ (D) 「un objet corrosif」是腐蝕性物品，與裝潢之美完全相反。\n📚 出處：閱讀測驗 Café, bistros et brasseries 第二段（décoration、dorures）"
+   "exp": "✅ (C) 文中以 des dorures, des glaces, des bois vernis, des peintures murales 形容十九世紀末 brasserie 的裝潢。dorure 指金箔、鍍金般的裝飾層，呈現黃金般的光澤，選項「仿金材質」最貼近。\n❌ (A) 「une sorte de poisson sculpté」是雕刻的魚，與裝飾金飾無關。\n❌ (B) 「une couche de cristal」水晶層對應的是文中的 glaces（鏡面），不是 dorure。\n❌ (D) 「un objet corrosif」是腐蝕性物品，與裝潢之美完全相反。\n📚 出處：閱讀測驗 Café, bistros et brasseries 第二段（décoration、dorures）",
+   "psg": "Café, bistros et brasseries On parle beaucoup de bistros français car ce sont des lieux très agréables. Tout le monde peut y aller à n’importe quelle heure. [...] On a le droit d’y rester sans limite de temps, à condition d’avoir demandé au moins une consommation par personne. On peut y prendre un verre avec des amis mais on peut aussi y travailler. S’il fait beau on peut s’installer au soleil, en terrasse, c’est-à-dire dehors. “Bistro” qui peut s’écrire aussi “bistrot” est un mot très large qui désigne plusieurs types d’établissements différents : un café, un bar, un bar-tabac, un pub, une brasserie. [...] Autrefois on ne servait que de la bière dans les brasseries, mais maintenant dans une brasserie on peut boire du vin ou du coca-cola, manger vite et bien, à la carte, etc. Les grandes villes de France ont souvent des brasseries célèbres par leur décoration typique de la fin du XIXe siècle. Des dorures, des glaces, des bois vernis, des peintures murales … en font le luxe et le charme. Des écrivains connus qui avaient l’habitude de travailler dans des bistros ont rendu certains cafés célèbres comme par exemple les cafés de Saint-Germain-des-Prés dans les années 50, le lieu de rendez-vous des écrivains et artistes (J-P Sartre, S. de Beauvoir, A. Camus, J. Greco, B. Vian, S. Reggiani, etc.)"
   },
   {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "Qui n’est pas écrivain ?",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "J. Greco.",
+    "J-P Sartre.",
+    "A. Camus.",
+    "S. de Beauvoir."
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/109040_203_0408_75.webp",
-   "exp": "✅ (A) 本題問「誰不是作家」。文末列出聖日耳曼德佩區咖啡館的常客時寫的是 écrivains et artistes（作家與藝術家），J. Greco（茱麗葉·葛雷柯）是著名香頌歌手，屬藝術家而非作家。\n❌ (B) J-P Sartre 沙特是存在主義哲學家兼作家。\n❌ (C) A. Camus 卡繆是諾貝爾文學獎作家。\n❌ (D) S. de Beauvoir 西蒙·波娃是《第二性》的作者，確為作家。\n📚 出處：閱讀測驗 Café, bistros et brasseries 末段人物"
+   "exp": "✅ (A) 本題問「誰不是作家」。文末列出聖日耳曼德佩區咖啡館的常客時寫的是 écrivains et artistes（作家與藝術家），J. Greco（茱麗葉·葛雷柯）是著名香頌歌手，屬藝術家而非作家。\n❌ (B) J-P Sartre 沙特是存在主義哲學家兼作家。\n❌ (C) A. Camus 卡繆是諾貝爾文學獎作家。\n❌ (D) S. de Beauvoir 西蒙·波娃是《第二性》的作者，確為作家。\n📚 出處：閱讀測驗 Café, bistros et brasseries 末段人物",
+   "psg": "Café, bistros et brasseries On parle beaucoup de bistros français car ce sont des lieux très agréables. Tout le monde peut y aller à n’importe quelle heure. [...] On a le droit d’y rester sans limite de temps, à condition d’avoir demandé au moins une consommation par personne. On peut y prendre un verre avec des amis mais on peut aussi y travailler. S’il fait beau on peut s’installer au soleil, en terrasse, c’est-à-dire dehors. “Bistro” qui peut s’écrire aussi “bistrot” est un mot très large qui désigne plusieurs types d’établissements différents : un café, un bar, un bar-tabac, un pub, une brasserie. [...] Autrefois on ne servait que de la bière dans les brasseries, mais maintenant dans une brasserie on peut boire du vin ou du coca-cola, manger vite et bien, à la carte, etc. Les grandes villes de France ont souvent des brasseries célèbres par leur décoration typique de la fin du XIXe siècle. Des dorures, des glaces, des bois vernis, des peintures murales … en font le luxe et le charme. Des écrivains connus qui avaient l’habitude de travailler dans des bistros ont rendu certains cafés célèbres comme par exemple les cafés de Saint-Germain-des-Prés dans les années 50, le lieu de rendez-vous des écrivains et artistes (J-P Sartre, S. de Beauvoir, A. Camus, J. Greco, B. Vian, S. Reggiani, etc.)"
   },
   {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 76 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "prestigieux",
+    "ordinaire",
+    "médiocre",
+    "insignifiant"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/109040_203_0408_76.webp",
-   "exp": "✅ (A) 本題選修飾 restaurant 的形容詞。保羅·包庫斯把家族小旅店改造成享譽全球的名店，並在 1965 年拿下最高評等，故應是「prestigieux」（享有盛譽的）。\n❌ (B) 「ordinaire」平凡無奇，與後文摘下三顆星矛盾。\n❌ (C) 「médiocre」是平庸低劣，語意與名廚成就相反。\n❌ (D) 「insignifiant」是微不足道的，同樣與世界知名的敘述衝突。\n📚 出處：克漏字 Portrait de grands chefs français（Paul Bocuse）"
+   "exp": "✅ (A) 本題選修飾 restaurant 的形容詞。保羅·包庫斯把家族小旅店改造成享譽全球的名店，並在 1965 年拿下最高評等，故應是「prestigieux」（享有盛譽的）。\n❌ (B) 「ordinaire」平凡無奇，與後文摘下三顆星矛盾。\n❌ (C) 「médiocre」是平庸低劣，語意與名廚成就相反。\n❌ (D) 「insignifiant」是微不足道的，同樣與世界知名的敘述衝突。\n📚 出處：克漏字 Portrait de grands chefs français（Paul Bocuse）",
+   "psg": "Portrait de grands chefs français Paul Bocuse Paul Bocuse est un chef français connu dans le monde entier. Dans les années 60, il transforme l’auberge de famille en un 76 restaurant : L’Auberge du Pont de Collonges. En 1965, il obtient 3 77 . Il n’a jamais perdu la classification depuis cette date. Paul Bocuse s’intéresse 78 à la cuisine traditionnelle qu’à la“nouvelle cuisine”. Joël Robuchon Joël Robuchon obtient d’abord le titre de “meilleur 79 de France”. Puis, en 1981, il ouvre son premier restaurant. En 1996, il reçoit le titre de “cuisinier du siècle”. Dans les années 1990, il s’intéresse au Japon et il exporte la gastronomie française dans ce pays. Il rapporte une idée du Japon : 80 . Les clients peuvent assister pendant le repas à la préparation des plats en cuisine."
   },
   {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 77 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "chapeaux",
+    "étoiles",
+    "cuillères",
+    "fourchettes"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/109040_203_0408_77.webp",
-   "exp": "✅ (B) 米其林評鑑以「étoiles」（星星）為單位，三星是最高榮譽；包庫斯 1965 年獲三星後從未被降等，填 étoiles 正確。\n❌ (A) 「chapeaux」（帽子）是 Gault et Millau 早期的評鑑符號，不是本文所指的 classification。\n❌ (C) 「cuillères」湯匙並非法國餐廳的評等單位。\n❌ (D) 「fourchettes」叉子雖曾用於米其林的舒適度標示，但代表評等等級、可獲三個的仍是星星。\n📚 出處：克漏字 Portrait de grands chefs français（米其林星級）"
+   "exp": "✅ (B) 米其林評鑑以「étoiles」（星星）為單位，三星是最高榮譽；包庫斯 1965 年獲三星後從未被降等，填 étoiles 正確。\n❌ (A) 「chapeaux」（帽子）是 Gault et Millau 早期的評鑑符號，不是本文所指的 classification。\n❌ (C) 「cuillères」湯匙並非法國餐廳的評等單位。\n❌ (D) 「fourchettes」叉子雖曾用於米其林的舒適度標示，但代表評等等級、可獲三個的仍是星星。\n📚 出處：克漏字 Portrait de grands chefs français（米其林星級）",
+   "psg": "Portrait de grands chefs français Paul Bocuse Paul Bocuse est un chef français connu dans le monde entier. Dans les années 60, il transforme l’auberge de famille en un 76 restaurant : L’Auberge du Pont de Collonges. En 1965, il obtient 3 77 . Il n’a jamais perdu la classification depuis cette date. Paul Bocuse s’intéresse 78 à la cuisine traditionnelle qu’à la“nouvelle cuisine”. Joël Robuchon Joël Robuchon obtient d’abord le titre de “meilleur 79 de France”. Puis, en 1981, il ouvre son premier restaurant. En 1996, il reçoit le titre de “cuisinier du siècle”. Dans les années 1990, il s’intéresse au Japon et il exporte la gastronomie française dans ce pays. Il rapporte une idée du Japon : 80 . Les clients peuvent assister pendant le repas à la préparation des plats en cuisine."
   },
   {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 78 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "dès",
+    "contrairement",
+    "autant",
+    "grâce"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/109040_203_0408_78.webp",
-   "exp": "✅ (C) 「autant … que …」表示同等程度，s'intéresse autant à la cuisine traditionnelle qu'à la nouvelle cuisine＝對傳統料理與新式料理同樣感興趣，句中已有 qu' 呼應，結構完整。\n❌ (A) 「dès」是自……起，無法與後面的 que 構成比較句。\n❌ (B) 「contrairement」須用 contrairement à，且語意變成對比而非並重。\n❌ (D) 「grâce」須用 grâce à 表示多虧、由於，也不能與 que 連用。\n📚 出處：法語同等比較句型（autant … que …）"
+   "exp": "✅ (C) 「autant … que …」表示同等程度，s'intéresse autant à la cuisine traditionnelle qu'à la nouvelle cuisine＝對傳統料理與新式料理同樣感興趣，句中已有 qu' 呼應，結構完整。\n❌ (A) 「dès」是自……起，無法與後面的 que 構成比較句。\n❌ (B) 「contrairement」須用 contrairement à，且語意變成對比而非並重。\n❌ (D) 「grâce」須用 grâce à 表示多虧、由於，也不能與 que 連用。\n📚 出處：法語同等比較句型（autant … que …）",
+   "psg": "Portrait de grands chefs français Paul Bocuse Paul Bocuse est un chef français connu dans le monde entier. Dans les années 60, il transforme l’auberge de famille en un 76 restaurant : L’Auberge du Pont de Collonges. En 1965, il obtient 3 77 . Il n’a jamais perdu la classification depuis cette date. Paul Bocuse s’intéresse 78 à la cuisine traditionnelle qu’à la“nouvelle cuisine”. Joël Robuchon Joël Robuchon obtient d’abord le titre de “meilleur 79 de France”. Puis, en 1981, il ouvre son premier restaurant. En 1996, il reçoit le titre de “cuisinier du siècle”. Dans les années 1990, il s’intéresse au Japon et il exporte la gastronomie française dans ce pays. Il rapporte une idée du Japon : 80 . Les clients peuvent assister pendant le repas à la préparation des plats en cuisine."
   },
   {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 79 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "œnologue",
+    "sommelier",
+    "ouvrier",
+    "commis"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/109040_203_0408_79.webp",
-   "exp": "✅ (C) 法國著名的職人榮銜是「Meilleur Ouvrier de France」（法國最佳工藝師，簡稱 MOF），侯布雄正是先取得此頭銜才開設餐廳。\n❌ (A) 「œnologue」是葡萄酒釀造學專家，屬酒類領域。\n❌ (B) 「sommelier」是侍酒師，負責推薦與侍酒，非廚藝競賽頭銜。\n❌ (D) 「commis」是廚房學徒、助手，是職級不是榮譽稱號。\n📚 出處：克漏字 Portrait de grands chefs français（Meilleur Ouvrier de France）"
+   "exp": "✅ (C) 法國著名的職人榮銜是「Meilleur Ouvrier de France」（法國最佳工藝師，簡稱 MOF），侯布雄正是先取得此頭銜才開設餐廳。\n❌ (A) 「œnologue」是葡萄酒釀造學專家，屬酒類領域。\n❌ (B) 「sommelier」是侍酒師，負責推薦與侍酒，非廚藝競賽頭銜。\n❌ (D) 「commis」是廚房學徒、助手，是職級不是榮譽稱號。\n📚 出處：克漏字 Portrait de grands chefs français（Meilleur Ouvrier de France）",
+   "psg": "Portrait de grands chefs français Paul Bocuse Paul Bocuse est un chef français connu dans le monde entier. Dans les années 60, il transforme l’auberge de famille en un 76 restaurant : L’Auberge du Pont de Collonges. En 1965, il obtient 3 77 . Il n’a jamais perdu la classification depuis cette date. Paul Bocuse s’intéresse 78 à la cuisine traditionnelle qu’à la“nouvelle cuisine”. Joël Robuchon Joël Robuchon obtient d’abord le titre de “meilleur 79 de France”. Puis, en 1981, il ouvre son premier restaurant. En 1996, il reçoit le titre de “cuisinier du siècle”. Dans les années 1990, il s’intéresse au Japon et il exporte la gastronomie française dans ce pays. Il rapporte une idée du Japon : 80 . Les clients peuvent assister pendant le repas à la préparation des plats en cuisine."
   },
   {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 80 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "l’usine",
+    "l’atelier",
+    "la garniture",
+    "le commi"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/109040_203_0408_80.webp",
-   "exp": "✅ (B) 空格後說客人用餐時可以看著廚師現場備餐，這正是侯布雄從日本吧檯料理帶回的概念，並以此命名開設「L'Atelier de Joël Robuchon」，atelier（工作坊）為正解。\n❌ (A) 「l'usine」是工廠，大量生產的概念與精緻現做相反。\n❌ (C) 「la garniture」是配菜，不是用餐形式。\n❌ (D) 「le commi」（commis）是廚房助手，指人員而非他帶回的概念。\n📚 出處：克漏字 Portrait de grands chefs français（L'Atelier de Joël Robuchon）"
+   "exp": "✅ (B) 空格後說客人用餐時可以看著廚師現場備餐，這正是侯布雄從日本吧檯料理帶回的概念，並以此命名開設「L'Atelier de Joël Robuchon」，atelier（工作坊）為正解。\n❌ (A) 「l'usine」是工廠，大量生產的概念與精緻現做相反。\n❌ (C) 「la garniture」是配菜，不是用餐形式。\n❌ (D) 「le commi」（commis）是廚房助手，指人員而非他帶回的概念。\n📚 出處：克漏字 Portrait de grands chefs français（L'Atelier de Joël Robuchon）",
+   "psg": "Portrait de grands chefs français Paul Bocuse Paul Bocuse est un chef français connu dans le monde entier. Dans les années 60, il transforme l’auberge de famille en un 76 restaurant : L’Auberge du Pont de Collonges. En 1965, il obtient 3 77 . Il n’a jamais perdu la classification depuis cette date. Paul Bocuse s’intéresse 78 à la cuisine traditionnelle qu’à la“nouvelle cuisine”. Joël Robuchon Joël Robuchon obtient d’abord le titre de “meilleur 79 de France”. Puis, en 1981, il ouvre son premier restaurant. En 1996, il reçoit le titre de “cuisinier du siècle”. Dans les années 1990, il s’intéresse au Japon et il exporte la gastronomie française dans ce pays. Il rapporte une idée du Japon : 80 . Les clients peuvent assister pendant le repas à la préparation des plats en cuisine."
   }
  ]
 };

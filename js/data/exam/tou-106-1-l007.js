@@ -1074,33 +1074,31 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 76 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "zu",
+    "auf",
+    "an",
+    "wegen"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/106040_604_0404_76.webp",
-   "exp": "✅ (C) 名詞 Schuld 固定搭配介詞 an + 第三格（Schuld an etwas sein，為某事的肇因）；本文說颶風「Xaver」是這場風暴潮的成因，故用 Schuld an der Sturmflut。\n❌ (A) zu 不是 Schuld 的支配介詞，德語無 Schuld zu etwas 的說法。\n❌ (B) auf 同樣不與 Schuld 搭配，auf 多見於 Antwort auf、Hoffnung auf。\n❌ (D) wegen 是介詞，支配第二格且表原因，與 war der Orkan 的判斷句結構重複衝突，語意不通。\n📚 出處：德語詞彙：名詞搭配 Schuld an + Dativ"
+   "exp": "✅ (C) 名詞 Schuld 固定搭配介詞 an + 第三格（Schuld an etwas sein，為某事的肇因）；本文說颶風「Xaver」是這場風暴潮的成因，故用 Schuld an der Sturmflut。\n❌ (A) zu 不是 Schuld 的支配介詞，德語無 Schuld zu etwas 的說法。\n❌ (B) auf 同樣不與 Schuld 搭配，auf 多見於 Antwort auf、Hoffnung auf。\n❌ (D) wegen 是介詞，支配第二格且表原因，與 war der Orkan 的判斷句結構重複衝突，語意不通。\n📚 出處：德語詞彙：名詞搭配 Schuld an + Dativ",
+   "psg": "Hamburg hat die schwerste Sturmflut seit Jahrzehnten erlebt. In der Nacht zum Nikolaustag musste der Hafen geräumt und gesperrt werden. Der Wasserstand lag mehr als sechs Meter über dem Normalstand. Zu größeren Schäden kam es nicht. Auch alle Deiche in Norddeutschland haben gehalten. Schuld (76) der Sturmflut war der Orkan \"Xaver\". Er raste von Skandinavien (77) Norddeutschland zu. \"Xaver\" erreichte Windgeschwindigkeiten bis zu 155 Kilometern in der Stunde. Zu spüren waren die Ausläufer des Orkans in ganz Norddeutschland. In Niedersachsen wurde ein Kleinbus voller Kinder von der Fahrbahn gedrückt. Der Bahnverkehr musste teilweise eingestellt werden, weil Bäume auf die Gleise zu stürzen drohten. In Berlin haben die Schulen \"sturmfrei\". Das bedeutet, dass Kinder zu Hause bleiben können, wenn ihr Schulweg gefährlich ist."
   },
   {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 77 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "auf",
+    "durch",
+    "zu",
+    "nach"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/106040_604_0404_77.webp",
-   "exp": "✅ (A) 句末已有 zu，需與介詞 auf 構成框架 auf ... zu（朝…而去）：Er raste von Skandinavien auf Norddeutschland zu，表颶風自斯堪地那維亞朝北德疾撲而來。\n❌ (B) durch 表穿越，且無法與句末的 zu 組成搭配。\n❌ (C) zu 若放在空格，句末的 zu 便重複，結構錯誤。\n❌ (D) nach 雖可表方向，但不與 zu 構成框架結構，句末的 zu 就沒有著落。\n📚 出處：德語語法：方向框架結構 auf + Akkusativ ... zu"
+   "exp": "✅ (A) 句末已有 zu，需與介詞 auf 構成框架 auf ... zu（朝…而去）：Er raste von Skandinavien auf Norddeutschland zu，表颶風自斯堪地那維亞朝北德疾撲而來。\n❌ (B) durch 表穿越，且無法與句末的 zu 組成搭配。\n❌ (C) zu 若放在空格，句末的 zu 便重複，結構錯誤。\n❌ (D) nach 雖可表方向，但不與 zu 構成框架結構，句末的 zu 就沒有著落。\n📚 出處：德語語法：方向框架結構 auf + Akkusativ ... zu",
+   "psg": "Hamburg hat die schwerste Sturmflut seit Jahrzehnten erlebt. In der Nacht zum Nikolaustag musste der Hafen geräumt und gesperrt werden. Der Wasserstand lag mehr als sechs Meter über dem Normalstand. Zu größeren Schäden kam es nicht. Auch alle Deiche in Norddeutschland haben gehalten. Schuld (76) der Sturmflut war der Orkan \"Xaver\". Er raste von Skandinavien (77) Norddeutschland zu. \"Xaver\" erreichte Windgeschwindigkeiten bis zu 155 Kilometern in der Stunde. Zu spüren waren die Ausläufer des Orkans in ganz Norddeutschland. In Niedersachsen wurde ein Kleinbus voller Kinder von der Fahrbahn gedrückt. Der Bahnverkehr musste teilweise eingestellt werden, weil Bäume auf die Gleise zu stürzen drohten. In Berlin haben die Schulen \"sturmfrei\". Das bedeutet, dass Kinder zu Hause bleiben können, wenn ihr Schulweg gefährlich ist."
   },
   {
    "n": 78,
@@ -1114,7 +1112,8 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
     "Die Bäume kippten beinah auf die Gleise um."
    ],
    "a": 3,
-   "exp": "✅ (D) 本文明寫 Der Bahnverkehr musste teilweise eingestellt werden, weil Bäume auf die Gleise zu stürzen drohten——停駛原因是樹木有倒向鐵軌之虞，即選項所述「樹幾乎要倒在軌道上」。\n❌ (A) 文中完全沒有提到列車相撞。\n❌ (B) 淹水指的是漢堡港水位高過常水位六公尺，且文中強調北德各堤防都撐住、未造成重大損害，並非鐵路淹水。\n❌ (C) 載滿孩童的小巴被吹離車道確實發生在下薩克森，但那是另一起災情，不是鐵路停駛的原因。\n📚 出處：閱讀理解：依原文因果句（weil ... zu stürzen drohten）作答"
+   "exp": "✅ (D) 本文明寫 Der Bahnverkehr musste teilweise eingestellt werden, weil Bäume auf die Gleise zu stürzen drohten——停駛原因是樹木有倒向鐵軌之虞，即選項所述「樹幾乎要倒在軌道上」。\n❌ (A) 文中完全沒有提到列車相撞。\n❌ (B) 淹水指的是漢堡港水位高過常水位六公尺，且文中強調北德各堤防都撐住、未造成重大損害，並非鐵路淹水。\n❌ (C) 載滿孩童的小巴被吹離車道確實發生在下薩克森，但那是另一起災情，不是鐵路停駛的原因。\n📚 出處：閱讀理解：依原文因果句（weil ... zu stürzen drohten）作答",
+   "psg": "Hamburg hat die schwerste Sturmflut seit Jahrzehnten erlebt. In der Nacht zum Nikolaustag musste der Hafen geräumt und gesperrt werden. Der Wasserstand lag mehr als sechs Meter über dem Normalstand. Zu größeren Schäden kam es nicht. Auch alle Deiche in Norddeutschland haben gehalten. Schuld (76) der Sturmflut war der Orkan \"Xaver\". Er raste von Skandinavien (77) Norddeutschland zu. \"Xaver\" erreichte Windgeschwindigkeiten bis zu 155 Kilometern in der Stunde. Zu spüren waren die Ausläufer des Orkans in ganz Norddeutschland. In Niedersachsen wurde ein Kleinbus voller Kinder von der Fahrbahn gedrückt. Der Bahnverkehr musste teilweise eingestellt werden, weil Bäume auf die Gleise zu stürzen drohten. In Berlin haben die Schulen \"sturmfrei\". Das bedeutet, dass Kinder zu Hause bleiben können, wenn ihr Schulweg gefährlich ist."
   },
   {
    "n": 79,
@@ -1128,7 +1127,8 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
     "Weil der Verkehr eingestellt worden ist."
    ],
    "a": 1,
-   "exp": "✅ (B) 本文解釋 sturmfrei 的含義：Kinder zu Hause bleiben können, wenn ihr Schulweg gefährlich ist——上學路途有危險時孩童可留在家中，故答案是「上學的路不安全」。\n❌ (A) 文中未提及教師無法通勤。\n❌ (C) 文中說沒有造成重大損害，並未提到校舍嚴重受損。\n❌ (D) 交通停駛是指下薩克森的鐵路，柏林停課的理由是通學路徑危險，不是交通中斷。\n📚 出處：閱讀理解：原文對 sturmfrei 的定義句"
+   "exp": "✅ (B) 本文解釋 sturmfrei 的含義：Kinder zu Hause bleiben können, wenn ihr Schulweg gefährlich ist——上學路途有危險時孩童可留在家中，故答案是「上學的路不安全」。\n❌ (A) 文中未提及教師無法通勤。\n❌ (C) 文中說沒有造成重大損害，並未提到校舍嚴重受損。\n❌ (D) 交通停駛是指下薩克森的鐵路，柏林停課的理由是通學路徑危險，不是交通中斷。\n📚 出處：閱讀理解：原文對 sturmfrei 的定義句",
+   "psg": "Hamburg hat die schwerste Sturmflut seit Jahrzehnten erlebt. In der Nacht zum Nikolaustag musste der Hafen geräumt und gesperrt werden. Der Wasserstand lag mehr als sechs Meter über dem Normalstand. Zu größeren Schäden kam es nicht. Auch alle Deiche in Norddeutschland haben gehalten. Schuld (76) der Sturmflut war der Orkan \"Xaver\". Er raste von Skandinavien (77) Norddeutschland zu. \"Xaver\" erreichte Windgeschwindigkeiten bis zu 155 Kilometern in der Stunde. Zu spüren waren die Ausläufer des Orkans in ganz Norddeutschland. In Niedersachsen wurde ein Kleinbus voller Kinder von der Fahrbahn gedrückt. Der Bahnverkehr musste teilweise eingestellt werden, weil Bäume auf die Gleise zu stürzen drohten. In Berlin haben die Schulen \"sturmfrei\". Das bedeutet, dass Kinder zu Hause bleiben können, wenn ihr Schulweg gefährlich ist."
   },
   {
    "n": 80,
@@ -1142,7 +1142,8 @@ window.APP_EXAM_PAPERS['tou-106-1-l007'] = {
     "Februar"
    ],
    "a": 1,
-   "exp": "✅ (B) 本文說風暴潮發生在 in der Nacht zum Nikolaustag（聖尼古拉日前夜）；聖尼古拉日是 12 月 6 日，故事件發生在十二月。\n❌ (A) 十一月無對應線索，聖尼古拉日不在十一月。\n❌ (C) 一月的節日是新年與主顯節（1 月 6 日），與 Nikolaustag 不同。\n❌ (D) 二月有狂歡節（Karneval），與本文提到的節日無關。\n📚 出處：德語國情：Nikolaustag（12 月 6 日）與閱讀理解"
+   "exp": "✅ (B) 本文說風暴潮發生在 in der Nacht zum Nikolaustag（聖尼古拉日前夜）；聖尼古拉日是 12 月 6 日，故事件發生在十二月。\n❌ (A) 十一月無對應線索，聖尼古拉日不在十一月。\n❌ (C) 一月的節日是新年與主顯節（1 月 6 日），與 Nikolaustag 不同。\n❌ (D) 二月有狂歡節（Karneval），與本文提到的節日無關。\n📚 出處：德語國情：Nikolaustag（12 月 6 日）與閱讀理解",
+   "psg": "Hamburg hat die schwerste Sturmflut seit Jahrzehnten erlebt. In der Nacht zum Nikolaustag musste der Hafen geräumt und gesperrt werden. Der Wasserstand lag mehr als sechs Meter über dem Normalstand. Zu größeren Schäden kam es nicht. Auch alle Deiche in Norddeutschland haben gehalten. Schuld (76) der Sturmflut war der Orkan \"Xaver\". Er raste von Skandinavien (77) Norddeutschland zu. \"Xaver\" erreichte Windgeschwindigkeiten bis zu 155 Kilometern in der Stunde. Zu spüren waren die Ausläufer des Orkans in ganz Norddeutschland. In Niedersachsen wurde ein Kleinbus voller Kinder von der Fahrbahn gedrückt. Der Bahnverkehr musste teilweise eingestellt werden, weil Bäume auf die Gleise zu stürzen drohten. In Berlin haben die Schulen \"sturmfrei\". Das bedeutet, dass Kinder zu Hause bleiben können, wenn ihr Schulweg gefährlich ist."
   }
  ]
 };

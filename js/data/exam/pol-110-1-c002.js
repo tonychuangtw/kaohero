@@ -514,81 +514,76 @@ window.APP_EXAM_PAPERS['pol-110-1-c002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 36 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "advocates",
+    "counterparts",
+    "intruders",
+    "vendors"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/110070_401_0204_36.webp",
-   "exp": "✅ (C) intruders 為名詞「入侵者、侵入者」，與前方的 hackers（駭客）並列，指危害智慧型手機安全的不法份子，符合文意。\n❌ (A) advocates 為「倡導者、支持者」，指支持某理念的人士，非網路攻擊者。\n❌ (B) counterparts 為「職位相當者、對等物」，指在不同組織中具相同地位的人，不合句意。\n❌ (D) vendors 為「攤販、供應商」，指販售商品的小販或廠商，不能與駭客並列為資安威脅。\n📚 出處：克漏字測驗；資訊安全與犯罪名詞 intruders（入侵者）。"
+   "exp": "✅ (C) intruders 為名詞「入侵者、侵入者」，與前方的 hackers（駭客）並列，指危害智慧型手機安全的不法份子，符合文意。\n❌ (A) advocates 為「倡導者、支持者」，指支持某理念的人士，非網路攻擊者。\n❌ (B) counterparts 為「職位相當者、對等物」，指在不同組織中具相同地位的人，不合句意。\n❌ (D) vendors 為「攤販、供應商」，指販售商品的小販或廠商，不能與駭客並列為資安威脅。\n📚 出處：克漏字測驗；資訊安全與犯罪名詞 intruders（入侵者）。",
+   "psg": "Smartphones are small devices constantly online sending and receiving signals, so they are always a target for criminals. To protect your smartphone from hackers and 36 , set a long passcode with both numbers and letters. Consider using fingerprint scanning or face ID, 37 gives an even more personalized security blanket. Avoid free public Wi-Fi. Use only your private cell connection and 38 Wi-Fi on your mobile phone whenever you are in a public place. Besides, avoid sharing a ton of revealing information about yourself on social networks. Avoid listing specific addresses, work locations, phone numbers, family names, and other details hackers can use to track you. 39 , don’t store personal information, documents, or files on your phone, and limit the number of geotagged photos in your Camera Roll. Eliminate 40 emails from financial and work-related accounts. Also, make a habit of keeping your phone relatively pristine by offloading images and documents to your computer."
   },
   {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "it",
+    "that",
+    "this",
+    "which"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/110070_401_0204_37.webp",
-   "exp": "✅ (D) which 為關係代名詞，在此引導非限定關係子句（逗號後面），代指前方使用指紋或臉部辨識機制並在子句中作主詞，文法結構完全正確。\n❌ (A) it 為人稱代名詞，兩句之間僅有逗號而無連接詞，會形成逗號連接兩個獨立子句（comma splice）的文法錯誤。\n❌ (B) that 為關係代名詞時不可用於逗號後之非限定關係子句，此為英文文法基本規則。\n❌ (C) this 為指示代名詞，同 it，缺少連接詞連接兩個完整子句，文法不成立。\n📚 出處：英文文法；關係代名詞 which 之非限定用法（補述用法）。"
+   "exp": "✅ (D) which 為關係代名詞，在此引導非限定關係子句（逗號後面），代指前方使用指紋或臉部辨識機制並在子句中作主詞，文法結構完全正確。\n❌ (A) it 為人稱代名詞，兩句之間僅有逗號而無連接詞，會形成逗號連接兩個獨立子句（comma splice）的文法錯誤。\n❌ (B) that 為關係代名詞時不可用於逗號後之非限定關係子句，此為英文文法基本規則。\n❌ (C) this 為指示代名詞，同 it，缺少連接詞連接兩個完整子句，文法不成立。\n📚 出處：英文文法；關係代名詞 which 之非限定用法（補述用法）。",
+   "psg": "Smartphones are small devices constantly online sending and receiving signals, so they are always a target for criminals. To protect your smartphone from hackers and 36 , set a long passcode with both numbers and letters. Consider using fingerprint scanning or face ID, 37 gives an even more personalized security blanket. Avoid free public Wi-Fi. Use only your private cell connection and 38 Wi-Fi on your mobile phone whenever you are in a public place. Besides, avoid sharing a ton of revealing information about yourself on social networks. Avoid listing specific addresses, work locations, phone numbers, family names, and other details hackers can use to track you. 39 , don’t store personal information, documents, or files on your phone, and limit the number of geotagged photos in your Camera Roll. Eliminate 40 emails from financial and work-related accounts. Also, make a habit of keeping your phone relatively pristine by offloading images and documents to your computer."
   },
   {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "switch on",
+    "switch off",
+    "turn up",
+    "turn down"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/110070_401_0204_38.webp",
-   "exp": "✅ (B) switch off 為片語動詞「關閉（電源或功能）」，前一句明確提醒「避免使用免費公共 Wi-Fi」，故在公共場所應使用個人行動網路並關閉 Wi-Fi，符合前後邏輯。\n❌ (A) switch on 為「開啟、打開」，與前文避免連接公共 Wi-Fi 的資安防護建議背道而馳。\n❌ (C) turn up 為「調大（音量、熱度）」或「突然出現」，無法用來關閉無線網路功能。\n❌ (D) turn down 為「調低（音量）」或「拒絕」，非關閉電子設備網路連線的正確用語。\n📚 出處：克漏字測驗；電子設備操作動詞片語 switch off。"
+   "exp": "✅ (B) switch off 為片語動詞「關閉（電源或功能）」，前一句明確提醒「避免使用免費公共 Wi-Fi」，故在公共場所應使用個人行動網路並關閉 Wi-Fi，符合前後邏輯。\n❌ (A) switch on 為「開啟、打開」，與前文避免連接公共 Wi-Fi 的資安防護建議背道而馳。\n❌ (C) turn up 為「調大（音量、熱度）」或「突然出現」，無法用來關閉無線網路功能。\n❌ (D) turn down 為「調低（音量）」或「拒絕」，非關閉電子設備網路連線的正確用語。\n📚 出處：克漏字測驗；電子設備操作動詞片語 switch off。",
+   "psg": "Smartphones are small devices constantly online sending and receiving signals, so they are always a target for criminals. To protect your smartphone from hackers and 36 , set a long passcode with both numbers and letters. Consider using fingerprint scanning or face ID, 37 gives an even more personalized security blanket. Avoid free public Wi-Fi. Use only your private cell connection and 38 Wi-Fi on your mobile phone whenever you are in a public place. Besides, avoid sharing a ton of revealing information about yourself on social networks. Avoid listing specific addresses, work locations, phone numbers, family names, and other details hackers can use to track you. 39 , don’t store personal information, documents, or files on your phone, and limit the number of geotagged photos in your Camera Roll. Eliminate 40 emails from financial and work-related accounts. Also, make a habit of keeping your phone relatively pristine by offloading images and documents to your computer."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Furthermore",
+    "However",
+    "For example",
+    "On the other hand"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/110070_401_0204_39.webp",
-   "exp": "✅ (A) Furthermore 為轉折副詞「此外、而且」，用於承接前文多項防範建議並進一步補充防護措施（勿在手機儲存個人檔案），語意屬於遞進補充。\n❌ (B) However 為「然而」，表語意反轉或對立，此處前後文均為資安防護建議，並無轉折對立。\n❌ (C) For example 為「例如」，後方並非前方「避免公開個資」的具體實例，而是另一項新的獨立防護建議。\n❌ (D) On the other hand 為「另一方面」，常用於對比兩種相反情況或觀點，不合並列遞進的語境。\n📚 出處：克漏字測驗；篇章結構連接副詞 Furthermore（此外）。"
+   "exp": "✅ (A) Furthermore 為轉折副詞「此外、而且」，用於承接前文多項防範建議並進一步補充防護措施（勿在手機儲存個人檔案），語意屬於遞進補充。\n❌ (B) However 為「然而」，表語意反轉或對立，此處前後文均為資安防護建議，並無轉折對立。\n❌ (C) For example 為「例如」，後方並非前方「避免公開個資」的具體實例，而是另一項新的獨立防護建議。\n❌ (D) On the other hand 為「另一方面」，常用於對比兩種相反情況或觀點，不合並列遞進的語境。\n📚 出處：克漏字測驗；篇章結構連接副詞 Furthermore（此外）。",
+   "psg": "Smartphones are small devices constantly online sending and receiving signals, so they are always a target for criminals. To protect your smartphone from hackers and 36 , set a long passcode with both numbers and letters. Consider using fingerprint scanning or face ID, 37 gives an even more personalized security blanket. Avoid free public Wi-Fi. Use only your private cell connection and 38 Wi-Fi on your mobile phone whenever you are in a public place. Besides, avoid sharing a ton of revealing information about yourself on social networks. Avoid listing specific addresses, work locations, phone numbers, family names, and other details hackers can use to track you. 39 , don’t store personal information, documents, or files on your phone, and limit the number of geotagged photos in your Camera Roll. Eliminate 40 emails from financial and work-related accounts. Also, make a habit of keeping your phone relatively pristine by offloading images and documents to your computer."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "ambigious",
+    "confidential",
+    "disciplinary",
+    "inherent"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/110070_401_0204_40.webp",
-   "exp": "✅ (B) confidential 為形容詞「機密的、保密的」，confidential emails 指涉及金融與工作帳戶的機密信件，為防手機遭入侵外洩而應定期清除，完全契合資安文意。\n❌ (A) ambiguous 為「模稜兩可的、含糊不清的」，並非金融與工作信件的主要特徵，語意不合。\n❌ (C) disciplinary 為「紀律的、懲戒的」，指懲處或規章相關，無法精確形容需要保護的機密郵件。\n❌ (D) inherent 為「固有的、內在的」，指本質所自帶的特徵，不能用來修飾機密信件。\n📚 出處：克漏字測驗；資訊安全與商務形容詞 confidential（機密的）。"
+   "exp": "✅ (B) confidential 為形容詞「機密的、保密的」，confidential emails 指涉及金融與工作帳戶的機密信件，為防手機遭入侵外洩而應定期清除，完全契合資安文意。\n❌ (A) ambiguous 為「模稜兩可的、含糊不清的」，並非金融與工作信件的主要特徵，語意不合。\n❌ (C) disciplinary 為「紀律的、懲戒的」，指懲處或規章相關，無法精確形容需要保護的機密郵件。\n❌ (D) inherent 為「固有的、內在的」，指本質所自帶的特徵，不能用來修飾機密信件。\n📚 出處：克漏字測驗；資訊安全與商務形容詞 confidential（機密的）。",
+   "psg": "Smartphones are small devices constantly online sending and receiving signals, so they are always a target for criminals. To protect your smartphone from hackers and 36 , set a long passcode with both numbers and letters. Consider using fingerprint scanning or face ID, 37 gives an even more personalized security blanket. Avoid free public Wi-Fi. Use only your private cell connection and 38 Wi-Fi on your mobile phone whenever you are in a public place. Besides, avoid sharing a ton of revealing information about yourself on social networks. Avoid listing specific addresses, work locations, phone numbers, family names, and other details hackers can use to track you. 39 , don’t store personal information, documents, or files on your phone, and limit the number of geotagged photos in your Camera Roll. Eliminate 40 emails from financial and work-related accounts. Also, make a habit of keeping your phone relatively pristine by offloading images and documents to your computer."
   },
   {
    "n": 41,

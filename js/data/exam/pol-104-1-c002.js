@@ -408,49 +408,46 @@ window.APP_EXAM_PAPERS['pol-104-1-c002'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 28 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "asking for",
+    "turning to",
+    "abiding by",
+    "restoring from"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104070_401_0204_28.webp",
-   "exp": "✅ (B) turning to 意為「求助於、轉向」，turn to something as... 指藉由尋求某事物作為途徑，句意指現代人再次求助於音樂來療癒與放鬆身心。\n❌ (A) asking for 意為「請求、要求」，通常指尋求具體援助或要求某物，接 music 不合療癒語境。\n❌ (C) abiding by 意為「遵守（規則、約定）」，受詞通常為法律或規定，不能接音樂。\n❌ (D) restoring from 意為「從…中恢復/復原」，其主詞通常為人或狀態，不可說 are restoring from music 來表利用音樂。\n📚 出處：動詞片語語意與介系詞搭配（turn to 求助於）。"
+   "exp": "✅ (B) turning to 意為「求助於、轉向」，turn to something as... 指藉由尋求某事物作為途徑，句意指現代人再次求助於音樂來療癒與放鬆身心。\n❌ (A) asking for 意為「請求、要求」，通常指尋求具體援助或要求某物，接 music 不合療癒語境。\n❌ (C) abiding by 意為「遵守（規則、約定）」，受詞通常為法律或規定，不能接音樂。\n❌ (D) restoring from 意為「從…中恢復/復原」，其主詞通常為人或狀態，不可說 are restoring from music 來表利用音樂。\n📚 出處：動詞片語語意與介系詞搭配（turn to 求助於）。",
+   "psg": "Since ancient times, sound and music has been used as a powerful tool for healing, a means of communication, and a way to lift the human spirit. Today, in our stressful and busy world, we are again 28 music as a means to heal and relax our lives. People in all walks of life, of all ages, are listening to music specifically designed to harmonize and heal. 29 , acupuncturists have begun using Chinese healing music such as that of the Shanghai Chinese Traditional Orchestra as a perfect accompaniment to their work. The musician, Deuter said, “You will experience the best healing results when you open up to listen not just with your physical ears, but when you start to feel the vibration of the music with your whole body and spirit.” So, we invite you to explore the healing power of music and sound. 30 you are in the healing professions and would like to make your work even more graceful and effective, or you just want music to dance to, to relax with or to take you to deeper states of consciousness on your own healing, there is much to choose from, lots to enjoy—one world, so much music."
   },
   {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 29 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "However",
+    "For example",
+    "As such",
+    "In turn"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104070_401_0204_29.webp",
-   "exp": "✅ (B) For example 意為「例如」，前句敘述各行各業都在聆聽療癒音樂，後句以「針灸師」使用中醫療癒音樂作為具體例證，屬舉例轉折。\n❌ (A) However 意為「然而」，表語意逆轉對立，但此處後句完全承接前句的觀點。\n❌ (C) As such 意為「就其本身而言、因此」，用於承接特定身分或概念，不合舉例句意。\n❌ (D) In turn 意為「進而、反過來」，表連鎖反應或順序輪替，非舉例關係。\n📚 出處：篇章轉折連接詞辨析（For example 表舉例）。"
+   "exp": "✅ (B) For example 意為「例如」，前句敘述各行各業都在聆聽療癒音樂，後句以「針灸師」使用中醫療癒音樂作為具體例證，屬舉例轉折。\n❌ (A) However 意為「然而」，表語意逆轉對立，但此處後句完全承接前句的觀點。\n❌ (C) As such 意為「就其本身而言、因此」，用於承接特定身分或概念，不合舉例句意。\n❌ (D) In turn 意為「進而、反過來」，表連鎖反應或順序輪替，非舉例關係。\n📚 出處：篇章轉折連接詞辨析（For example 表舉例）。",
+   "psg": "Since ancient times, sound and music has been used as a powerful tool for healing, a means of communication, and a way to lift the human spirit. Today, in our stressful and busy world, we are again 28 music as a means to heal and relax our lives. People in all walks of life, of all ages, are listening to music specifically designed to harmonize and heal. 29 , acupuncturists have begun using Chinese healing music such as that of the Shanghai Chinese Traditional Orchestra as a perfect accompaniment to their work. The musician, Deuter said, “You will experience the best healing results when you open up to listen not just with your physical ears, but when you start to feel the vibration of the music with your whole body and spirit.” So, we invite you to explore the healing power of music and sound. 30 you are in the healing professions and would like to make your work even more graceful and effective, or you just want music to dance to, to relax with or to take you to deeper states of consciousness on your own healing, there is much to choose from, lots to enjoy—one world, so much music."
   },
   {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 30 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "When",
+    "Maybe",
+    "Whether",
+    "Since"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104070_401_0204_30.webp",
-   "exp": "✅ (C) Whether 與後方的 or 形成固定對應結構「Whether... or...」，意為「無論是…還是…」，引導讓步副詞子句。\n❌ (A) When 意為「當…之時」，不能與句中或後方的 or 連用形成二選一的讓步對立結構。\n❌ (B) Maybe 意為「也許」，為副詞而非連接詞，無法引導含有完整主謂結構的從屬子句。\n❌ (D) Since 意為「既然、自從」，在此無法與 or 搭配構成二選一的讓步條件結構。\n📚 出處：連接詞相關對稱句構（Whether... or...）。"
+   "exp": "✅ (C) Whether 與後方的 or 形成固定對應結構「Whether... or...」，意為「無論是…還是…」，引導讓步副詞子句。\n❌ (A) When 意為「當…之時」，不能與句中或後方的 or 連用形成二選一的讓步對立結構。\n❌ (B) Maybe 意為「也許」，為副詞而非連接詞，無法引導含有完整主謂結構的從屬子句。\n❌ (D) Since 意為「既然、自從」，在此無法與 or 搭配構成二選一的讓步條件結構。\n📚 出處：連接詞相關對稱句構（Whether... or...）。",
+   "psg": "Since ancient times, sound and music has been used as a powerful tool for healing, a means of communication, and a way to lift the human spirit. Today, in our stressful and busy world, we are again 28 music as a means to heal and relax our lives. People in all walks of life, of all ages, are listening to music specifically designed to harmonize and heal. 29 , acupuncturists have begun using Chinese healing music such as that of the Shanghai Chinese Traditional Orchestra as a perfect accompaniment to their work. The musician, Deuter said, “You will experience the best healing results when you open up to listen not just with your physical ears, but when you start to feel the vibration of the music with your whole body and spirit.” So, we invite you to explore the healing power of music and sound. 30 you are in the healing professions and would like to make your work even more graceful and effective, or you just want music to dance to, to relax with or to take you to deeper states of consciousness on your own healing, there is much to choose from, lots to enjoy—one world, so much music."
   },
   {
    "n": 31,

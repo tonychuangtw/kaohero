@@ -514,81 +514,76 @@ window.APP_EXAM_PAPERS['pol-106-1-b002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 36 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Nevertheless",
+    "Hence",
+    "Additionally",
+    "Conversely"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/106070_131_0202_36.webp",
-   "exp": "✅ (B) Hence 表因果關係「因此」，前文指刻板印象使人在接觸前先下定論，故此處以 Hence 引出「因此刻板印象與偏見息息相關」最符合邏輯。\n❌ (A) Nevertheless 表轉折對比「然而」，與前後文之因果承接邏輯不符。\n❌ (C) Additionally 表並列遞進「此外」，未能展現前文原因推導出後文結果之因果關聯。\n❌ (D) Conversely 表相反對照「反之」，不合文意。\n📚 出處：英文轉折詞－Hence（因此、因而）之用法"
+   "exp": "✅ (B) Hence 表因果關係「因此」，前文指刻板印象使人在接觸前先下定論，故此處以 Hence 引出「因此刻板印象與偏見息息相關」最符合邏輯。\n❌ (A) Nevertheless 表轉折對比「然而」，與前後文之因果承接邏輯不符。\n❌ (C) Additionally 表並列遞進「此外」，未能展現前文原因推導出後文結果之因果關聯。\n❌ (D) Conversely 表相反對照「反之」，不合文意。\n📚 出處：英文轉折詞－Hence（因此、因而）之用法",
+   "psg": "Stereotypes are a kind of gossip about the world, a gossip that makes us pre-judge people before we ever lay eyes on them. 36 , it is not surprising that stereotypes have something to do with the dark world of prejudice. Explore most prejudices and you will find a cruel stereotype at the core of each one. Why is it that we stereotype the world in such irrational and harmful 37 ? In part, we begin to 38 people in our childhood years. Early in life, as every parent whose child has watched TV knows, we learn to spot the Good Guys 39 the Bad Guys. Some years ago, a social psychologist showed very clearly how powerful these stereotypes of childhood vision are. He secretly asked the most popular kids in an elementary school to make errors in the morning gym exercises. 40 , he asked the class if anyone had noticed any mistakes during gym period. Oh, yes, said the children. But it was the unpopular students in class—the “bad guys”—they remembered as being out of step."
   },
   {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "fashion",
+    "fraction",
+    "fund",
+    "fiction"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/106070_131_0202_37.webp",
-   "exp": "✅ (A) fashion 在此作為名詞指「方式、樣態」，片語「in ... fashion」意為「以……的方式」，符合文意「以如此不理性且有害的方式」。\n❌ (B) fraction 意為「部分、分數」，與 harmful fraction 語意不合。\n❌ (C) fund 意為「資金、基金」，與句意完全無關。\n❌ (D) fiction 意為「虛構故事、小說」，文法與語義皆不相符。\n📚 出處：英文片語與字彙－in ... fashion（以……方式）"
+   "exp": "✅ (A) fashion 在此作為名詞指「方式、樣態」，片語「in ... fashion」意為「以……的方式」，符合文意「以如此不理性且有害的方式」。\n❌ (B) fraction 意為「部分、分數」，與 harmful fraction 語意不合。\n❌ (C) fund 意為「資金、基金」，與句意完全無關。\n❌ (D) fiction 意為「虛構故事、小說」，文法與語義皆不相符。\n📚 出處：英文片語與字彙－in ... fashion（以……方式）",
+   "psg": "Stereotypes are a kind of gossip about the world, a gossip that makes us pre-judge people before we ever lay eyes on them. 36 , it is not surprising that stereotypes have something to do with the dark world of prejudice. Explore most prejudices and you will find a cruel stereotype at the core of each one. Why is it that we stereotype the world in such irrational and harmful 37 ? In part, we begin to 38 people in our childhood years. Early in life, as every parent whose child has watched TV knows, we learn to spot the Good Guys 39 the Bad Guys. Some years ago, a social psychologist showed very clearly how powerful these stereotypes of childhood vision are. He secretly asked the most popular kids in an elementary school to make errors in the morning gym exercises. 40 , he asked the class if anyone had noticed any mistakes during gym period. Oh, yes, said the children. But it was the unpopular students in class—the “bad guys”—they remembered as being out of step."
   },
   {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "transform",
+    "terminate",
+    "tolerate",
+    "typecast"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/106070_131_0202_38.webp",
-   "exp": "✅ (D) typecast 意為「將……定型、把……歸入特定刻板類型」，符合文意「在童年時期，我們便開始將人定型歸類」。\n❌ (A) transform 意為「轉變、改變形態」，不符文意。\n❌ (B) terminate 意為「終止、結束」，語意不通。\n❌ (C) tolerate 意為「寬容、忍受」，與刻板印象之建立主題不符。\n📚 出處：英文動詞字彙－typecast（定型、標籤化）"
+   "exp": "✅ (D) typecast 意為「將……定型、把……歸入特定刻板類型」，符合文意「在童年時期，我們便開始將人定型歸類」。\n❌ (A) transform 意為「轉變、改變形態」，不符文意。\n❌ (B) terminate 意為「終止、結束」，語意不通。\n❌ (C) tolerate 意為「寬容、忍受」，與刻板印象之建立主題不符。\n📚 出處：英文動詞字彙－typecast（定型、標籤化）",
+   "psg": "Stereotypes are a kind of gossip about the world, a gossip that makes us pre-judge people before we ever lay eyes on them. 36 , it is not surprising that stereotypes have something to do with the dark world of prejudice. Explore most prejudices and you will find a cruel stereotype at the core of each one. Why is it that we stereotype the world in such irrational and harmful 37 ? In part, we begin to 38 people in our childhood years. Early in life, as every parent whose child has watched TV knows, we learn to spot the Good Guys 39 the Bad Guys. Some years ago, a social psychologist showed very clearly how powerful these stereotypes of childhood vision are. He secretly asked the most popular kids in an elementary school to make errors in the morning gym exercises. 40 , he asked the class if anyone had noticed any mistakes during gym period. Oh, yes, said the children. But it was the unpopular students in class—the “bad guys”—they remembered as being out of step."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "before",
+    "from",
+    "to",
+    "with"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/106070_131_0202_39.webp",
-   "exp": "✅ (B) from 與動詞 spot 搭配為「spot A from B」，表示「區分/辨別 A 與 B」，此處指「區分好人與壞人」。\n❌ (A) before 意為「在……之前」，無法表達區分兩者之語法意義。\n❌ (C) to 意為「向、往」，不與 spot 搭配表示區分兩者。\n❌ (D) with 意為「與……一起」，無法表達自兩者中辨別區隔之涵義。\n📚 出處：英文慣用語法－spot/distinguish A from B（區分 A 與 B）"
+   "exp": "✅ (B) from 與動詞 spot 搭配為「spot A from B」，表示「區分/辨別 A 與 B」，此處指「區分好人與壞人」。\n❌ (A) before 意為「在……之前」，無法表達區分兩者之語法意義。\n❌ (C) to 意為「向、往」，不與 spot 搭配表示區分兩者。\n❌ (D) with 意為「與……一起」，無法表達自兩者中辨別區隔之涵義。\n📚 出處：英文慣用語法－spot/distinguish A from B（區分 A 與 B）",
+   "psg": "Stereotypes are a kind of gossip about the world, a gossip that makes us pre-judge people before we ever lay eyes on them. 36 , it is not surprising that stereotypes have something to do with the dark world of prejudice. Explore most prejudices and you will find a cruel stereotype at the core of each one. Why is it that we stereotype the world in such irrational and harmful 37 ? In part, we begin to 38 people in our childhood years. Early in life, as every parent whose child has watched TV knows, we learn to spot the Good Guys 39 the Bad Guys. Some years ago, a social psychologist showed very clearly how powerful these stereotypes of childhood vision are. He secretly asked the most popular kids in an elementary school to make errors in the morning gym exercises. 40 , he asked the class if anyone had noticed any mistakes during gym period. Oh, yes, said the children. But it was the unpopular students in class—the “bad guys”—they remembered as being out of step."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Afterward",
+    "Beforehand",
+    "Occasionally",
+    "Periodically"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/106070_131_0202_40.webp",
-   "exp": "✅ (A) Afterward 意為「事後、之後」，表示早操故意出錯的實驗結束之後，心理學家詢問班上同學，符合時間承接脈絡。\n❌ (B) Beforehand 意為「事先」，事情發生前無法詢問同學是否注意到錯誤。\n❌ (C) Occasionally 意為「偶爾」，不合特定實驗歷程之時間承接。\n❌ (D) Periodically 意為「定期地、週期性地」，不符文意。\n📚 出處：英文時間副詞－Afterward（事後、隨後）之用法"
+   "exp": "✅ (A) Afterward 意為「事後、之後」，表示早操故意出錯的實驗結束之後，心理學家詢問班上同學，符合時間承接脈絡。\n❌ (B) Beforehand 意為「事先」，事情發生前無法詢問同學是否注意到錯誤。\n❌ (C) Occasionally 意為「偶爾」，不合特定實驗歷程之時間承接。\n❌ (D) Periodically 意為「定期地、週期性地」，不符文意。\n📚 出處：英文時間副詞－Afterward（事後、隨後）之用法",
+   "psg": "Stereotypes are a kind of gossip about the world, a gossip that makes us pre-judge people before we ever lay eyes on them. 36 , it is not surprising that stereotypes have something to do with the dark world of prejudice. Explore most prejudices and you will find a cruel stereotype at the core of each one. Why is it that we stereotype the world in such irrational and harmful 37 ? In part, we begin to 38 people in our childhood years. Early in life, as every parent whose child has watched TV knows, we learn to spot the Good Guys 39 the Bad Guys. Some years ago, a social psychologist showed very clearly how powerful these stereotypes of childhood vision are. He secretly asked the most popular kids in an elementary school to make errors in the morning gym exercises. 40 , he asked the class if anyone had noticed any mistakes during gym period. Oh, yes, said the children. But it was the unpopular students in class—the “bad guys”—they remembered as being out of step."
   },
   {
    "n": 41,
