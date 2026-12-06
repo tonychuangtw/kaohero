@@ -378,7 +378,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad4'] = {
     "occipital artery"
    ],
    "a": 0,
-   "fig": "img/q/115090_309_0603_25.webp"
+   "fig": "img/q/115090_309_0603_25.webp",
+   "exp": "✅ (A) 正位血管攝影可見供血動脈沿大腦縱裂近中線處上行，通往左側額頂葉病灶，符合前大腦動脈皮質分支的走向。\n❌ (B) 中大腦動脈沿外側裂向外走行，皮質分支主要供應大腦半球外側面。\n❌ (C) 中腦膜動脈經棘孔入顱，沿顱骨內面分支，主要供應硬腦膜。\n❌ (D) 枕動脈是外頸動脈的分支，主要供應後枕部頭皮，與圖中近中線的腦皮質供血分支走向不符。\n📚 出處：腦血管攝影解剖・前大腦動脈皮質分支與供血範圍（[Neuroangio〈Anterior Cerebral Artery〉](https://neuroangio.org/anatomy-and-variants/anterior-cerebral-artery/)）。"
   },
   {
    "n": 27,
