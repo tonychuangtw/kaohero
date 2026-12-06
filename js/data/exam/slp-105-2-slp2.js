@@ -49,10 +49,10 @@ window.APP_EXAM_PAPERS['slp-105-2-slp2'] = {
    "type": "single",
    "q": "下列有關喉內肌之神經支配，何者正確？①環甲肌：喉上神經內支 ②甲狀舌骨肌：舌下神經③後環杓肌：喉返神經 ④甲杓肌：喉返神經 ⑤杓間肌：喉上神經外支 ⑥側環杓肌：喉返神經⑦胸甲狀肌：舌下神經",
    "o": [
-    "①①①",
-    "③③③",
-    "①③①",
-    "③③③"
+    "①②⑦",
+    "③④⑥",
+    "②④⑦",
+    "③⑤⑥"
    ],
    "a": 1
   },
@@ -90,10 +90,10 @@ window.APP_EXAM_PAPERS['slp-105-2-slp2'] = {
    "type": "single",
    "q": "承上題，王女士的臨床徵狀中，包含下列何項？①spasticity ②decreased muscle tone ③fasciculations④head tremor ⑤hyperactive reflex ⑥muscular atrophy",
    "o": [
-    "①③③",
-    "①③③",
-    "①③",
-    "①③"
+    "①④⑤",
+    "②③⑥",
+    "①⑤",
+    "②④"
    ],
    "a": 2
   },
@@ -103,10 +103,10 @@ window.APP_EXAM_PAPERS['slp-105-2-slp2'] = {
    "type": "single",
    "q": "承上題，王女士的言語特徵應該會包含下列何種特徵？①strained-strangled voice quality ②nasalemission ③breathiness ④slow and regular AMRs ⑤inappropriate silences ⑥rapid and slurredAMRs ⑦palilalia ⑧stridor",
    "o": [
-    "①③",
-    "①③②",
-    "①①③③②",
-    "③③①"
+    "①④",
+    "②③⑧",
+    "①②③④⑧",
+    "⑤⑥⑦"
    ],
    "a": 0
   },
@@ -186,10 +186,10 @@ window.APP_EXAM_PAPERS['slp-105-2-slp2'] = {
    "type": "single",
    "q": "運動言語計畫（motor speech programming）是言語產生過程中的一個重要過程，在神經系統中，並非由單一構造所負責，而是由許多結構共同執行。下列那些神經系統結構和此言語計畫有關？①腦島（insula） ②顱神經（cranial nerves） ③輔助運動皮質區（supplementary motor area）④布洛卡區（Broca’s area） ⑤弓狀束（arcuate fasciculus）",
    "o": [
-    "①①③",
-    "①③③",
-    "①③③",
-    "①③③"
+    "①②④",
+    "②③④",
+    "②③⑤",
+    "①③④"
    ],
    "a": 3
   },
@@ -213,10 +213,10 @@ window.APP_EXAM_PAPERS['slp-105-2-slp2'] = {
    "type": "single",
    "q": "在與運動言語相關的神經構造中，不同結構出現異常會出現不同的臨床表徵，在下列中的配對關係，何者正確？①hypoactive gag reflex：upper motor neurons ②positive snout reflex：upper motorneurons ③head tremor：basal ganglia ④facial grimacing：cerebellum ⑤dysmetria：cerebellum⑥facial myokymia：lower motor neurons ⑦hypotonia：basal ganglia",
    "o": [
-    "①③③③",
-    "①①③③",
-    "①③③①",
-    "①③③①"
+    "②③⑤⑥",
+    "①②③⑤",
+    "②③⑥⑦",
+    "②⑤⑥⑦"
    ],
    "a": 0
   },
@@ -296,10 +296,10 @@ window.APP_EXAM_PAPERS['slp-105-2-slp2'] = {
    "type": "single",
    "q": "運 動 失 調 型 吶 吃 主 要 的 言 語 異 常 出 現 在 下 列 那 些 言 語 次 系 統 ？ ① articulation ② phonation③prosody ④respiration ⑤resonance",
    "o": [
+    "①④",
+    "②⑤",
     "①③",
-    "①③",
-    "①③",
-    "③③"
+    "③⑤"
    ],
    "a": 2
   },
@@ -449,10 +449,10 @@ window.APP_EXAM_PAPERS['slp-105-2-slp2'] = {
    "type": "single",
    "q": "下列何者是上運動神經元受損的臨床表徵？① spasticity ②fasciculations ③pseudobulbar affect④positive pathological reflexes ⑤hypotonia ⑥diminished reflexes",
    "o": [
-    "①③③",
-    "①③③",
-    "①③③",
-    "①③③"
+    "①③④",
+    "②③⑥",
+    "①④⑥",
+    "②⑤⑥"
    ],
    "a": 0
   },
@@ -616,10 +616,10 @@ window.APP_EXAM_PAPERS['slp-105-2-slp2'] = {
    "type": "single",
    "q": "關於創傷性腦損傷（TBI）後的溝通缺損，屬於溝通認知障礙（cognitive-communication disorders），可能無法藉由傳統臨床測試失語症的評估工具檢測出，而需要使用高階語言測驗來評估，下列何者包含在高階語言測驗的概念中？①隱喻的理解 ②名詞圖片命名 ③句子重複 ④同義詞的產生⑤指令理解 ⑥理解幽默 ⑦後設語言技巧",
    "o": [
-    "①①③③",
-    "①③③①",
-    "①③③③",
-    "①③③①"
+    "①②③④",
+    "①④⑥⑦",
+    "②③④⑤",
+    "②⑤⑥⑦"
    ],
    "a": 1
   },
@@ -643,10 +643,10 @@ window.APP_EXAM_PAPERS['slp-105-2-slp2'] = {
    "type": "single",
    "q": "下列何者是右腦傷個案伴隨有半側忽略症狀時，在進行下列目標字詞閱讀時可能出現的反應表現？①目標：抽取式衛生紙；個案表現：「衛生紙」 ②目標：埋；個案表現：「理」 ③目標：埋；個案表現：「堆」 ④目標：今天天氣很好；個案表現：「今天天氣」 ⑤目標：找；個案表現：「我」 ⑥目標：形；個案表現：「杉」",
    "o": [
-    "①①③③",
-    "①③③③",
-    "①③③③",
-    "③③③③"
+    "①②⑤⑥",
+    "①③⑤⑥",
+    "②③④⑥",
+    "③④⑤⑥"
    ],
    "a": 0
   },

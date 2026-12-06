@@ -411,9 +411,9 @@ window.APP_EXAM_PAPERS['den-107-1-dent6'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "根據Dr.",
+   "q": "根據Dr. A. Gesell（1949）研究，下列何者是2歲小朋友應該有的特徵？",
    "o": [
-    "Gesell（1949）研究，下列何者是2歲小朋友應該有的特徵？A.很黏父母（very attached to parent）",
+    "很黏父母（very attached to parent）",
     "較少自我中心（less egocentric）",
     "參與小社交圈（participates in small social groups）",
     "樂於擁有（takes pride in possessions）"

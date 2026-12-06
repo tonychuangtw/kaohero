@@ -525,13 +525,12 @@ window.APP_EXAM_PAPERS['nut-105-2-nut1'] = {
    "type": "single",
    "q": "下列那些代謝過程會產生 NADH？①糖解作用 ②肝醣合成 ③五碳糖磷酸途徑 ④檸檬酸循環 ⑤脂肪酸氧化 ⑥脂肪酸合成 ⑦脂肪酸去飽和系統",
    "o": [
-    "①①①",
-    "①①①",
-    "①①②",
-    "①①④"
+    "①②③",
+    "①④⑤",
+    "②③⑥",
+    "④⑤⑦"
    ],
-   "a": 1,
-   "exp": "✅ (B) 會產生 NADH 的過程包括：①糖解作用（glyceraldehyde-3-phosphate dehydrogenase 步驟產生 NADH）、④檸檬酸循環（isocitrate dehydrogenase、α-ketoglutarate dehydrogenase、malate dehydrogenase 三步產生 NADH）、⑤脂肪酸氧化（β-oxidation 的 β-hydroxyacyl-CoA dehydrogenase 步驟產生 NADH）。故答案為①④⑤。\n❌ (A) 少了檸檬酸循環與脂肪酸氧化這兩個重要 NADH 來源；②肝醣合成與⑥脂肪酸合成皆為還原性合成途徑，消耗 NADPH 而非產生 NADH。\n❌ (C) 五碳糖磷酸途徑（pentose phosphate pathway）的氧化期產生的是 NADPH，用於還原性合成與抗氧化，並非 NADH，故不應選③。\n❌ (D) 同(C)之理由，③五碳糖磷酸途徑不產生 NADH；⑦脂肪酸去飽和系統由 desaturase 作用，電子傳遞涉及 NADH 或 NADPH 消耗，非 NADH 之產生來源。\n📚 出處：Lehninger《Principles of Biochemistry》糖解、TCA cycle 與脂肪酸氧化章節；NADH/NADPH 生成途徑。"
+   "a": 1
   },
   {
    "n": 38,

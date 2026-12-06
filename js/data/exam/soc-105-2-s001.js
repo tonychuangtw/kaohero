@@ -359,10 +359,10 @@ window.APP_EXAM_PAPERS['soc-105-2-s001'] = {
    "type": "single",
    "q": "每一門專業都有其核心的社會使命要去完成，有關 Morales & Sheafor（1998）提出的社會工作存在的三個使命（3C’s），下列何者正確？①照顧（caring） ②改變社會（changing the society） ③慈善（charity）④治療（curing）",
    "o": [
-    "①①①",
-    "①①①",
-    "①①①",
-    "①①①"
+    "①②③",
+    "①②④",
+    "①③④",
+    "②③④"
    ],
    "a": 1
   },

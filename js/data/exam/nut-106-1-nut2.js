@@ -133,10 +133,10 @@ window.APP_EXAM_PAPERS['nut-106-1-nut2'] = {
    "type": "single",
    "q": "以下是某食品的部分營養標示內容，其中容易增加心血管疾病風險的成分是那些？NUTRITION FACTSServing Size 1 Tbsp (14 g)Servings 1Amount Per ServingCalories 100 Calories from Fat 100% Daily Value*Total Fat 11 g 17% ①Saturated Fat 2.5 g 12% ②Trans Fat 2.5 g …… ③Cholesterol 30 mg 10% ④Protein 0 g 0% ⑤",
    "o": [
-    "①①①①",
-    "①①①①",
-    "①①①①",
-    "①①①①"
+    "①②④⑤",
+    "①②③④",
+    "②③④⑤",
+    "①③④⑤"
    ],
    "a": 1
   },
@@ -200,12 +200,12 @@ window.APP_EXAM_PAPERS['nut-106-1-nut2'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列那些生理現象是厭食症（anorexia nervosa）和暴食症（bulimia nervosa）共有的症狀？①缺鐵性貧血①免疫功能下降 ①胃潰瘍 ①無月經症 ①血鉀失衡",
+   "q": "下列那些生理現象是厭食症（anorexia nervosa）和暴食症（bulimia nervosa）共有的症狀？①缺鐵性貧血②免疫功能下降 ③胃潰瘍 ④無月經症 ⑤血鉀失衡",
    "o": [
-    "①①①",
-    "①①①",
-    "①①①",
-    "①①①"
+    "①②③",
+    "②③④",
+    "①②⑤",
+    "①④⑤"
    ],
    "a": 2
   },

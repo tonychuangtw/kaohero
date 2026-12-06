@@ -634,9 +634,9 @@ window.APP_EXAM_PAPERS['den-103-2-dent6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "根據Dr.",
+   "q": "根據Dr. A. Gesell研究，下列何者是5歲小朋友應該有的特徵？",
    "o": [
-    "Gesell研究，下列何者是5歲小朋友應該有的特徵？A.非常具有想像力（very active imagination）",
+    "非常具有想像力（very active imagination）",
     "喜歡聽故事（likes stories）",
     "表現出一些獨立自主的技能（shows many independent self-help skills）",
     "可與同伴一起玩耍（plays cooperatively with peers）"

@@ -243,10 +243,10 @@ window.APP_EXAM_PAPERS['slp-104-2-slp3'] = {
    "type": "single",
    "q": "2 歲前的學步兒使用的表達策略有那些？①快速連配（fast mapping） ②選擇性模仿（selectiveimitation） ③疑問詞句（interrogative utterance） ④語意促發（semantic bootstrapping） ⑤重複學習（repeated learning）",
    "o": [
-    "僅②②",
-    "①②②",
-    "僅②②",
-    "①②①"
+    "僅②③",
+    "①②③",
+    "僅②④",
+    "①④⑤"
    ],
    "a": 0
   },
@@ -815,10 +815,10 @@ window.APP_EXAM_PAPERS['slp-104-2-slp3'] = {
    "type": "single",
    "q": "課程本位的語言評量包括下列那些項目？①檔案評量（portfolio assessment） ②常模參照評量③現場觀察 ④旁觀評量 ⑤家長報告",
    "o": [
-    "①②②",
-    "②②①",
-    "①②②",
-    "①②①"
+    "①③④",
+    "②③⑤",
+    "①②④",
+    "①③⑤"
    ],
    "a": 0
   },

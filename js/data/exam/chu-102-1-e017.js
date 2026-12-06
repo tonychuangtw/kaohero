@@ -49,9 +49,9 @@ window.APP_EXAM_PAPERS['chu-102-1-e017'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "令 A 、 B 和 C 是三個獨立事件， Ac 、 B c 和 C c 代表補集。設 P",
+   "q": "令 A 、 B 和 C 是三個獨立事件， Ac 、 B c 和 C c 代表補集。設 P(A) = 2 / 5 ， P( B) = 1 / 4 ， P(C ) = 2 / 3 ，那麼 P ( A I B c I C c ) = ？",
    "o": [
-    "= 2 / 5 ， P( B) = 1 / 4 ， P(C ) = 2 / 3 ，那麼 P ( A I B c I C c ) = ？A.1/10",
+    "1/10",
     "1/15",
     "11/15",
     "17/30"

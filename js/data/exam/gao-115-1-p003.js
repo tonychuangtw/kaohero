@@ -565,9 +565,9 @@ window.APP_EXAM_PAPERS['gao-115-1-p003'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是薩巴提爾（P.",
+   "q": "下列何者不是薩巴提爾（P. A. Sabatier）倡導聯盟架構（Advocacy Coalition Framework）運用的核心概念？",
    "o": [
-    "Sabatier）倡導聯盟架構（Advocacy Coalition Framework）運用的核心概念？A.政策次級系統",
+    "政策次級系統",
     "政策掮客",
     "問題流",
     "指導工具"

@@ -49,10 +49,10 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "type": "single",
    "q": "下列腦神經何者和言語產生（speech production）較為相關？①facial nerve ②trigeminal nerve③vestibulocochlear nerve ④vagus nerve ⑤trochlear nerve ⑥abducens nerve ⑦hypoglossal nerve⑧olfactory nerve",
    "o": [
-    "①①⑥⑦",
-    "①①①⑦",
-    "①②①⑦",
-    "①①①①"
+    "①④⑥⑦",
+    "①②④⑦",
+    "②③④⑦",
+    "①②⑤⑧"
    ],
    "a": 1
   },
@@ -76,10 +76,10 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "type": "single",
    "q": "上運動神經元對於言語相關的腦神經支配，大多皆為雙側支配，但下列那些為例外？①trigeminalnerve ②facial nerve 上半臉之支配 ③glossopharyngeal nerve ④vagus nerve ⑤hypoglossal nerve⑥facial nerve 下半臉之支配",
    "o": [
-    "①①",
-    "①⑤",
-    "①②⑤",
-    "①①①"
+    "②⑤",
+    "⑤⑥",
+    "①③⑥",
+    "②④⑤"
    ],
    "a": 1
   },
@@ -271,10 +271,10 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "type": "single",
    "q": "可觀察到痙攣型吶吃（spastic dysarthria）患者出現下列那些臨床表徵？①hyperactive gag reflex②increased muscle tone ③fibrillations ④positive Babinski’s sign ⑤muscle atrophy",
    "o": [
-    "①①②",
-    "①①①",
-    "①②①",
-    "①①①"
+    "①②③",
+    "①②④",
+    "②③④",
+    "①④⑤"
    ],
    "a": 1
   },
@@ -284,10 +284,10 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "type": "single",
    "q": "何 種 類 型 的 吶 吃 患 者 可 能 會 出 現 echolalia？ ① ataxic dysarthria ② hypokinetic dysarthria③ hyperkinetic dysarthria ④ flaccid dysarthria",
    "o": [
-    "①①",
     "①②",
-    "②①",
-    "①①"
+    "②③",
+    "③④",
+    "①④"
    ],
    "a": 1
   },
@@ -339,10 +339,10 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "type": "single",
    "q": "除了言語障礙之外，白先生可能出現下列那些臨床特徵？①kinetic tremor ②resting tremor③dysmetria ④hypertonia ⑤dysdiadochokinesia",
    "o": [
-    "①①①",
-    "①②①",
-    "①②①",
-    "①①①"
+    "②④⑤",
+    "①③⑤",
+    "②③⑤",
+    "①④⑤"
    ],
    "a": 1
   },
@@ -352,10 +352,10 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "type": "single",
    "q": "下列何者為運動失調型吶吃（ataxic dysarthria）之言語特徵？①irregular articulatory breakdown②increased speaking rate ③excess and equal stress ④irregular AMRs ⑤slow rate ⑥hypernasality⑦repeated phonemes",
    "o": [
-    "①①⑤⑦",
-    "①②①①",
-    "①①①⑤",
-    "①①⑤⑦"
+    "②④⑥⑦",
+    "①③④⑤",
+    "①②④⑥",
+    "④⑤⑥⑦"
    ],
    "a": 1
   },
@@ -365,10 +365,10 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "type": "single",
    "q": "根據 Darley、Aronson 及 Brown（DAB）之研究，下列有關不同類型吶吃造成的神經肌肉缺失（neuromuscular deficits）之配對，何者正確？①弛緩型吶吃（flaccid dysarthria）：運動範圍（range of movement）減少②痙攣型吶吃（spastic dysarthria）：個別運動之方向不正確（inaccurate in individual movement direction）③運動失調型吶吃（ataxic dysarthria）：肌肉張力（muscle tone）減低④運動不足型吶吃（hypokinetic dysarthria）：進行重複性動作的速度變快（increased rate in repetitivemovements）⑤運動不足型吶吃（hypokinetic dysarthria）：運動範圍增加⑥痙攣型吶吃（spastic dysarthria）：肌肉張力（muscle tone）增加",
    "o": [
-    "①②①⑤",
-    "①①①⑤",
-    "①②①⑤",
-    "①①①⑤"
+    "①③④⑥",
+    "②④⑤⑥",
+    "①③⑤⑥",
+    "①②④⑥"
    ],
    "a": 0
   },
@@ -448,10 +448,10 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "type": "single",
    "q": "言語產生的運動機制，由上運動神經元（upper motor neurons）、下運動神經元（lower motor neurons）以及控制迴路（control circuits）所組成，下列的配對關係，何者正確？①腦神經：上運動神經元②脊神經：下運動神經元 ③皮質脊髓徑（corticospinal tracts）：上運動神經元 ④皮質延髓徑（corticobulbar tracts）：上運動神經元 ⑤前庭脊髓徑（vestibulospinal tracts）：下運動神經元",
    "o": [
-    "①①②",
-    "①②①",
-    "①①①",
-    "①②①"
+    "①②③",
+    "②③④",
+    "①②⑤",
+    "①③④"
    ],
    "a": 1
   },
@@ -475,10 +475,10 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "type": "single",
    "q": "下圖為大腦的威廉氏環（Circle of Willis），請問下列的配對關係中，何者正確？① ⑦②⑥③⑤④①前交通動脈（anterior communicating artery）②前大腦動脈（anterior cerebral artery）③後大腦動脈（posterior cerebral artery）④基底動脈（basilar artery）⑤椎動脈（vertebral artery）⑥後交通動脈（posterior communicating artery）⑦前交通動脈（anterior communicating artery）",
    "o": [
-    "②⑤⑦",
-    "①①⑤",
-    "①①⑤⑦",
-    "①①②⑤"
+    "③⑥⑦",
+    "①②⑥",
+    "④⑤⑥⑦",
+    "①②③⑥"
    ],
    "a": 0,
    "fig": "img/q/104100_109_0802_34.webp",
@@ -519,10 +519,10 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "type": "single",
    "q": "該名患者之言語特徵可能包含下列何者？①breathiness ②diplophonia ③mild hypernasality④vocal tremor ⑤short phrase ⑥slow rate",
    "o": [
-    "①②①⑤",
-    "①①②①",
-    "①①①①",
-    "①②①⑤"
+    "①③④⑥",
+    "①②③⑤",
+    "①②④⑤",
+    "①③⑤⑥"
    ],
    "a": 1
   },
@@ -532,10 +532,10 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
    "type": "single",
    "q": "下列那些治療策略可以使用於該名患者？①轉頭法（turning head during speech） ②用力併攏技巧（effortclosure techniques） ③軟起式發聲（breathy onset） ④誇張構音方式（overarticulation） ⑤ continuouspositive airway pressure（CPAP） ⑥放鬆運動（relaxation exercise）",
    "o": [
-    "①①①①",
-    "②①①⑤",
-    "①②①⑤",
-    "①②①①"
+    "①②④⑤",
+    "③④⑤⑥",
+    "①③④⑥",
+    "②③④⑤"
    ],
    "a": 0
   },

@@ -369,9 +369,9 @@ window.APP_EXAM_PAPERS['psy-114-1-psya003'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不屬於A.",
+   "q": "下列何者不屬於A. A. Lazarus多元模式治療的七大模組？",
    "o": [
-    "Lazarus多元模式治療的七大模組？A.行為",
+    "行為",
     "目標",
     "心像",
     "感覺"

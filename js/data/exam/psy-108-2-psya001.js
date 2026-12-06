@@ -305,9 +305,9 @@ window.APP_EXAM_PAPERS['psy-108-2-psya001'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "以下何項不屬於 D. Kahneman &",
+   "q": "以下何項不屬於 D. Kahneman & A. Tversky 於決策判斷的研究？",
    "o": [
-    "Tversky 於決策判斷的研究？A.定錨捷思法（anchoring heuristic）",
+    "定錨捷思法（anchoring heuristic）",
     "固著性捷思法（fixedness heuristic）",
     "代表性捷思法（representativeness heuristic）",
     "可得性捷思法（availability heuristic）"

@@ -564,9 +564,9 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt6'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "區分Neisseria meningitidis不同血清群（如",
+   "q": "區分Neisseria meningitidis不同血清群（如 A、B、C、Y和W135）之抗原物質為何？",
    "o": [
-    "B、C、Y和W135）之抗原物質為何？A.Capsular polysaccharides",
+    "Capsular polysaccharides",
     "Fimbriae（pili）",
     "Lipooligosaccharides",
     "Outer membrane proteins"

@@ -271,15 +271,14 @@ window.APP_EXAM_PAPERS['loc-104-1-b005'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "英國學者佩頓（Roberg",
+   "q": "英國學者佩頓（Roberg A. Paton）及麥克卡爾曼（James McCalman）提出「特洛皮克斯」測試法（TROPICSTest），以協助了解組織變革衝擊的規模，以及最適當的因應變革方法。下列何者錯誤？",
    "o": [
-    "Paton）及麥克卡爾曼（James McCalman）提出「特洛皮克斯」測試法（TROPICSTest），以協助了解組織變革衝擊的規模，以及最適當的因應變革方法。下列何者錯誤？A.T：time scale，指變革發生時間的長短",
+    "T：time scale，指變革發生時間的長短",
     "R：resources，指資源的來源",
     "O：organization，指組織的型態",
     "C：control，指控制權掌握在何人手中"
    ],
-   "a": 2,
-   "exp": "✅ (C) TROPICS 測試法中的 O 指 Objectives（目標），並非組織型態，故本項敘述錯誤。（本題選項在轉檔時與題幹黏連，A 項應為「T：time scale，指變革發生時間的長短」。）\n❌ (A) T 確指 time scale，即變革發生與完成的時間長短。\n❌ (B) R 指 resources，即變革所需資源的來源。\n❌ (D) C 指 control，即控制權掌握在誰手中。\n📚 出處：Paton & McCalman, Change Management（TROPICS Test）"
+   "a": 2
   },
   {
    "n": 20,

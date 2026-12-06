@@ -13737,7 +13737,7 @@ window.APP_EXAMS = [
   "subjName": "中醫基礎醫學（二）",
   "label": "106 年第一次　中醫基礎醫學（二）",
   "n": 80,
-  "exp": 75,
+  "exp": 74,
   "mins": 90
  },
  {
@@ -13751,7 +13751,7 @@ window.APP_EXAMS = [
   "subjName": "中醫臨床醫學（一）",
   "label": "106 年第一次　中醫臨床醫學（一）",
   "n": 80,
-  "exp": 79,
+  "exp": 77,
   "mins": 90
  },
  {
@@ -13779,7 +13779,7 @@ window.APP_EXAMS = [
   "subjName": "中醫臨床醫學（三）",
   "label": "106 年第一次　中醫臨床醫學（三）",
   "n": 80,
-  "exp": 77,
+  "exp": 75,
   "mins": 90
  },
  {
@@ -13793,7 +13793,7 @@ window.APP_EXAMS = [
   "subjName": "中醫臨床醫學（四）",
   "label": "106 年第一次　中醫臨床醫學（四）",
   "n": 80,
-  "exp": 70,
+  "exp": 64,
   "mins": 90
  },
  {
@@ -13961,7 +13961,7 @@ window.APP_EXAMS = [
   "subjName": "中醫臨床醫學（四）",
   "label": "105 年第一次　中醫臨床醫學（四）",
   "n": 80,
-  "exp": 68,
+  "exp": 66,
   "mins": 90
  },
  {
@@ -14003,7 +14003,7 @@ window.APP_EXAMS = [
   "subjName": "中醫臨床醫學（一）",
   "label": "105 年第二次　中醫臨床醫學（一）",
   "n": 80,
-  "exp": 77,
+  "exp": 70,
   "mins": 90
  },
  {
@@ -14017,7 +14017,7 @@ window.APP_EXAMS = [
   "subjName": "中醫臨床醫學（二）",
   "label": "105 年第二次　中醫臨床醫學（二）",
   "n": 80,
-  "exp": 78,
+  "exp": 73,
   "mins": 90
  },
  {
@@ -14031,7 +14031,7 @@ window.APP_EXAMS = [
   "subjName": "中醫臨床醫學（三）",
   "label": "105 年第二次　中醫臨床醫學（三）",
   "n": 80,
-  "exp": 76,
+  "exp": 75,
   "mins": 90
  },
  {
@@ -18119,7 +18119,7 @@ window.APP_EXAMS = [
   "subjName": "基本護理學與護理行政",
   "label": "109 年第二次　基本護理學與護理行政",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -18245,7 +18245,7 @@ window.APP_EXAMS = [
   "subjName": "基本護理學與護理行政",
   "label": "108 年第二次　基本護理學與護理行政",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -18595,7 +18595,7 @@ window.APP_EXAMS = [
   "subjName": "基本護理學與護理行政",
   "label": "106 年第二次（花東考區補辦）　基本護理學與護理行政",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -27135,7 +27135,7 @@ window.APP_EXAMS = [
   "subjName": "膳食療養學",
   "label": "107 年第一次　膳食療養學",
   "n": 40,
-  "exp": 40,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -27527,7 +27527,7 @@ window.APP_EXAMS = [
   "subjName": "生理學與生物化學",
   "label": "105 年第二次　生理學與生物化學",
   "n": 40,
-  "exp": 40,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -27541,7 +27541,7 @@ window.APP_EXAMS = [
   "subjName": "營養學",
   "label": "105 年第二次　營養學",
   "n": 40,
-  "exp": 37,
+  "exp": 35,
   "mins": 120
  },
  {
@@ -27583,7 +27583,7 @@ window.APP_EXAMS = [
   "subjName": "公共衛生營養學",
   "label": "105 年第二次　公共衛生營養學",
   "n": 40,
-  "exp": 38,
+  "exp": 36,
   "mins": 120
  },
  {
@@ -28801,7 +28801,7 @@ window.APP_EXAMS = [
   "subjName": "綜合法學（一）刑法組",
   "label": "103 年　綜合法學（一）刑法組",
   "n": 60,
-  "exp": 60,
+  "exp": 59,
   "mins": 180
  },
  {
@@ -36669,7 +36669,7 @@ window.APP_EXAMS = [
   "subjName": "政府會計（會計組）",
   "label": "103 年　高考三級　政府會計（會計組）",
   "n": 25,
-  "exp": 25,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -43193,7 +43193,7 @@ window.APP_EXAMS = [
   "subjName": "基本電學大意",
   "label": "108 年　五等　基本電學大意",
   "n": 40,
-  "exp": 40,
+  "exp": 39,
   "mins": 60
  },
  {
@@ -43767,7 +43767,7 @@ window.APP_EXAMS = [
   "subjName": "計算機概要（電子工程組）",
   "label": "107 年　四等　計算機概要（電子工程組）",
   "n": 40,
-  "exp": 40,
+  "exp": 39,
   "mins": 60
  },
  {
@@ -45405,7 +45405,7 @@ window.APP_EXAMS = [
   "subjName": "成本與管理會計概要",
   "label": "105 年　四等　成本與管理會計概要",
   "n": 20,
-  "exp": 18,
+  "exp": 17,
   "mins": 60
  },
  {
@@ -45867,7 +45867,7 @@ window.APP_EXAMS = [
   "subjName": "行政學",
   "label": "104 年　三等　行政學",
   "n": 25,
-  "exp": 25,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -46007,7 +46007,7 @@ window.APP_EXAMS = [
   "subjName": "成本與管理會計",
   "label": "104 年　三等　成本與管理會計",
   "n": 25,
-  "exp": 25,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -46119,7 +46119,7 @@ window.APP_EXAMS = [
   "subjName": "行政學概要",
   "label": "104 年　四等　行政學概要",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -47841,7 +47841,7 @@ window.APP_EXAMS = [
   "subjName": "經濟學概論與財政學概論",
   "label": "102 年　三等　經濟學概論與財政學概論",
   "n": 20,
-  "exp": 20,
+  "exp": 19,
   "mins": 60
  },
  {

@@ -77,9 +77,9 @@ window.APP_EXAM_PAPERS['loc-105-1-b014'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "設公共財為 G，社會上只有",
+   "q": "設公共財為 G，社會上只有 A、B 二人，P 表示價格，Q 表示數量，MC 表示邊際成本，下列對公共財之社會需求，何者正確？",
    "o": [
-    "B 二人，P 表示價格，Q 表示數量，MC 表示邊際成本，下列對公共財之社會需求，何者正確？A. PG A + PG B = MCG ； Q G A + Q G B = Q G",
+    "PG A + PG B = MCG ； Q G A + Q G B = Q G",
     "PG A + PG B = MCG ； Q G A = Q G B = Q G",
     "PG A = PG B = MCG ； Q G A + Q G B = Q G",
     "PG A = PG B = MCG ； Q G A = Q G B = Q G"

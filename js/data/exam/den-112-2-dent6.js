@@ -131,9 +131,9 @@ window.APP_EXAM_PAPERS['den-112-2-dent6'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列何者會影響ANB angle 的大小？① Nasion前後位置 ② Nasion垂直位置 ③",
+   "q": "下列何者會影響ANB angle 的大小？① Nasion前後位置 ② Nasion垂直位置 ③ A、B兩點的垂直距離",
    "o": [
-    "B兩點的垂直距離A.僅①②",
+    "僅①②",
     "僅①③",
     "僅②③",
     "①②③"

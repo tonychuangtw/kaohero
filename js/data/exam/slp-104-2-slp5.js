@@ -232,9 +232,9 @@ window.APP_EXAM_PAPERS['slp-104-2-slp5'] = {
    "q": "Ferguson 與 Farwell（1975）提出兩項因子來說明剛開始會講話的兒童在其音韻庫存上有很大的個別差異，這兩項因子為何？①顯著性因子（salience factor） ②性別因子（gender factor） ③社會地位因子（social status factor） ④迴避因子（avoidance factor）",
    "o": [
     "①④",
-    "① ①",
     "① ②",
-    "② ③"
+    "② ③",
+    "③ ④"
    ],
    "a": 0
   },
@@ -396,10 +396,10 @@ window.APP_EXAM_PAPERS['slp-104-2-slp5'] = {
    "type": "single",
    "q": "下列那種分析較無法用來鑑別個案之語音錯誤本質上是屬於構音異常或音韻異常？①語音庫存表（phonetic inventory） ②音素對比（phonemic contrasts） ③錯誤構音之一致性（consistency of errorsounds） ④可誘發性（stimulability）",
    "o": [
+    "①④",
+    "②③",
     "①③",
-    "①②",
-    "①②",
-    "①③"
+    "②④"
    ],
    "a": 0
   },
@@ -507,10 +507,10 @@ window.APP_EXAM_PAPERS['slp-104-2-slp5'] = {
    "type": "single",
    "q": "個案將「平安」說成「平阿」，其中包含下列那些語音錯誤？①扭曲 ②省略 ③添加 ④音節結構",
    "o": [
-    "① ②",
-    "① ② ③",
-    "① ③",
-    "① ③"
+    "② ③",
+    "① ③ ④",
+    "② ④",
+    "① ④"
    ],
    "a": 2
   },

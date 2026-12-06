@@ -145,9 +145,9 @@ window.APP_EXAM_PAPERS['chu-108-1-e012'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "福祿貝爾（F. W.",
+   "q": "福祿貝爾（F. W. A. Froebel）不但創辦了「幼稚園」（Kindergarten），而且為幼兒設計出下列何者作為教學器具，以助長幼兒經由經驗來體認神的統一規律？",
    "o": [
-    "Froebel）不但創辦了「幼稚園」（Kindergarten），而且為幼兒設計出下列何者作為教學器具，以助長幼兒經由經驗來體認神的統一規律？A.圖卡（charts）",
+    "圖卡（charts）",
     "恩物（gifts）",
     "代幣（token）",
     "繪本（picture book）"

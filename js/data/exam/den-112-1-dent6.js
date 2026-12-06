@@ -411,9 +411,9 @@ window.APP_EXAM_PAPERS['den-112-1-dent6'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "根據 Dr.",
+   "q": "根據 Dr. A. Gesell 研究，下列何者是兩歲時兒童所發展的特徵？",
    "o": [
-    "Gesell 研究，下列何者是兩歲時兒童所發展的特徵？A.獨自玩（plays alone）",
+    "獨自玩（plays alone）",
     "非常具有想像力（very active imagination）",
     "喜歡聽故事（likes stories）",
     "知道「謝謝」與「請」（knows “thank you” and “please”）"

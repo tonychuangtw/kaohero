@@ -215,9 +215,9 @@ window.APP_EXAM_PAPERS['tou-108-1-d015'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Letak Hotel A sangat strategis, berada tepat di tengah kota. Hotel ini juga mudah dijangkau dariberbagai arah. Transportasi umum juga banyak yang melintas di depan hotel tersebut, tidak herankalau banyak wisatawan dalam dan luar negeri menginap di Hotel",
+   "q": "Letak Hotel A sangat strategis, berada tepat di tengah kota. Hotel ini juga mudah dijangkau dariberbagai arah. Transportasi umum juga banyak yang melintas di depan hotel tersebut, tidak herankalau banyak wisatawan dalam dan luar negeri menginap di Hotel A. Mengapa banyak wisatawanyang menginap di Hotel A?",
    "o": [
-    "Mengapa banyak wisatawanyang menginap di Hotel A?A.Karena Hotel A berada di tengah hutan dengan pepohonan tinggi.",
+    "Karena Hotel A berada di tengah hutan dengan pepohonan tinggi.",
     "Karena Hotel A berada di pinggir sungai dan jarang dilewati transportasi umum.",
     "Karena Hotel A letaknya strategis sehingga diminati banyak wisatawan.",
     "Karena Hotel A merupakan hotel kecil dan sederhana yang lokasinya terpencil."
