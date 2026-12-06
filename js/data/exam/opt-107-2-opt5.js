@@ -445,7 +445,8 @@ window.APP_EXAM_PAPERS['opt-107-2-opt5'] = {
     "③④",
     "①④"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) ②後交通動脈瘤與③腦出血引起的顳葉鉤回疝脫，都可壓迫同側動眼神經。提上瞼肌失去支配使上眼瞼下垂，神經表層的副交感纖維受壓則使瞳孔無法正常收縮而放大。\n❌ (A) ②符合，但①微小血管缺血通常保留表層的縮瞳纖維，雖可見眼瞼下垂，瞳孔多維持正常。\n❌ (C) ③符合，但④一般偏頭痛少見眼瞼下垂合併同側瞳孔放大。\n❌ (D) ①通常保留瞳孔反應，④也少見這組徵象，兩者皆非典型原因。\n📚 出處：[《MSD診療手冊》專業版〈第三腦神經（動眼神經）疾病〉](https://www.msdmanuals.com/professional/neurologic-disorders/neuro-ophthalmologic-and-cranial-nerve-disorders/third-cranial-nerve-oculomotor-disorders)"
   },
   {
    "n": 32,
