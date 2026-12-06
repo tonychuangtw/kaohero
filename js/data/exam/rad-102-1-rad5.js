@@ -96,7 +96,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad5'] = {
     "不帶電粒子未發生作用的能量分率"
    ],
    "a": 2,
-   "fig": "img/q/102020_308_55_6.webp"
+   "fig": "img/q/102020_308_55_6.webp",
+   "exp": "✅ (C) g 表示二次帶電粒子減速時，初始動能中經制動輻射等過程轉為光子能量的平均分率。扣除這部分後，質能吸收係數為 μen/ρ＝(1−g)×(μtr/ρ)。\n❌ (A) g 是兩個能量的比值，沒有質量單位。\n❌ (B) 即使產生相同數目的二次電子，其動能與輻射損失仍可能不同，單靠電子數無法決定 g。\n❌ (D) 未作用的不帶電粒子仍保有入射能量；計算 g 時，考慮的是已轉移給帶電粒子的動能。\n📚 出處：[NIST《X-Ray Mass Attenuation Coefficients》第 3 節〈質能吸收係數〉，式（13）](https://physics.nist.gov/PhysRefData/XrayMassCoef/chap3.html)"
   },
   {
    "n": 7,
