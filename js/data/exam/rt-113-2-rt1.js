@@ -41,7 +41,8 @@ window.APP_EXAM_PAPERS['rt-113-2-rt1'] = {
     "①②③"
    ],
    "a": 2,
-   "fig": "img/q/113090_313_11_2.webp"
+   "fig": "img/q/113090_313_11_2.webp",
+   "exp": "✅ (C) ②口咽與③喉咽都是食物通道，黏膜主要由非角化複層鱗狀上皮覆蓋，可耐受吞嚥時的摩擦。\n❌ (A) ①鼻咽主要由假複層纖毛柱狀上皮覆蓋，此組合也漏選了③喉咽。\n❌ (B) ③喉咽符合，但①鼻咽應排除，②口咽應列入。\n❌ (D) 三段全選會多列①鼻咽，其纖毛有助於運送黏液。\n📚 出處：《Junqueira’s Basic Histology》〈The Respiratory System〉，咽部黏膜上皮。"
   },
   {
    "n": 3,
@@ -848,7 +849,8 @@ window.APP_EXAM_PAPERS['rt-113-2-rt1'] = {
     "PaCO₂ 上升"
    ],
    "a": 1,
-   "fig": "img/q/113090_313_11_60.webp"
+   "fig": "img/q/113090_313_11_60.webp",
+   "exp": "✅ (B) 「HCO₃⁻ 濃度下降」有誤。單純呼吸性酸中毒時，急性期因血液緩衝而略升，慢性期因腎臟代償而升得更多。\n❌ (A) 依二氧化碳滯留的時間及腎臟代償程度，可區分急性與慢性。\n❌ (C) 二氧化碳滯留使氫離子濃度增加，pH 通常低於 7.4，慢性代償時可接近正常值。\n❌ (D) 肺泡通氣不足使二氧化碳滯留，PaCO₂ 上升是原發變化。\n📚 出處：《Guyton and Hall Textbook of Medical Physiology》〈Acid-Base Regulation〉，呼吸性酸中毒與代償。"
   },
   {
    "n": 61,
@@ -862,7 +864,8 @@ window.APP_EXAM_PAPERS['rt-113-2-rt1'] = {
     "28"
    ],
    "a": 2,
-   "fig": "img/q/113090_313_11_61.webp"
+   "fig": "img/q/113090_313_11_61.webp",
+   "exp": "✅ (C) 將題示公式移項，得 [HCO₃⁻]＝0.03 × 40 × 10^(7.4−6.1)＝1.2 × 10^1.3 ≈ 24 mEq/L。\n❌ (A) 代入 16，pH＝6.1＋log₁₀(16/1.2) ≈ 7.22，低於題設值。\n❌ (B) 代入 20，算得 pH 約 7.32，仍低於 7.4。\n❌ (D) 代入 28，算得 pH 約 7.47，高於 7.4。\n📚 出處：《Guyton and Hall Textbook of Medical Physiology》〈Acid-Base Regulation〉，亨德森－哈塞爾巴爾赫方程式。"
   },
   {
    "n": 62,
@@ -876,7 +879,8 @@ window.APP_EXAM_PAPERS['rt-113-2-rt1'] = {
     "PaCO₂下降，[HCO₃⁻]下降"
    ],
    "a": 3,
-   "fig": "img/q/113090_313_11_62.webp"
+   "fig": "img/q/113090_313_11_62.webp",
+   "exp": "✅ (D) 肺泡過度通氣使二氧化碳排出增加，PaCO₂ 下降。急性期血液緩衝使 HCO₃⁻ 略降，持續過度通氣時，腎臟減少 HCO₃⁻ 再吸收，使其濃度進一步下降。\n❌ (A) PaCO₂ 與 HCO₃⁻ 同升符合呼吸性酸中毒及其代償方向。\n❌ (B) PaCO₂ 下降的方向正確，但 HCO₃⁻ 若上升，會使 pH 更高。\n❌ (C) PaCO₂ 上升與 HCO₃⁻ 下降都使血液偏酸，兩項變化方向均相反。\n📚 出處：《Guyton and Hall Textbook of Medical Physiology》〈Acid-Base Regulation〉，呼吸性鹼中毒與代償。"
   },
   {
    "n": 63,
