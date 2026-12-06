@@ -2343,6 +2343,23 @@
     "dtt-102-2-dtt3",
     "dtt-102-2-dtt4"
    ]
+  },
+  {
+   "name": "115 年心理師",
+   "pids": [
+    "psy-115-1-psya001",
+    "psy-115-1-psya002",
+    "psy-115-1-psya003",
+    "psy-115-1-psya004",
+    "psy-115-1-psya005",
+    "psy-115-1-psya006",
+    "psy-115-1-psyb001",
+    "psy-115-1-psyb002",
+    "psy-115-1-psyb003",
+    "psy-115-1-psyb004",
+    "psy-115-1-psyb005",
+    "psy-115-1-psyb006"
+   ]
   }
  ],
  "done": [
@@ -2503,23 +2520,6 @@
   }
  ],
  "preparing": [
-  {
-   "name": "115 年心理師",
-   "pids": [
-    "psy-115-1-psya001",
-    "psy-115-1-psya002",
-    "psy-115-1-psya003",
-    "psy-115-1-psya004",
-    "psy-115-1-psya005",
-    "psy-115-1-psya006",
-    "psy-115-1-psyb001",
-    "psy-115-1-psyb002",
-    "psy-115-1-psyb003",
-    "psy-115-1-psyb004",
-    "psy-115-1-psyb005",
-    "psy-115-1-psyb006"
-   ]
-  },
   {
    "name": "115 年公共衛生師",
    "pids": [
