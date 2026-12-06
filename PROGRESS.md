@@ -1,10 +1,10 @@
-STATUS: paused
-OBJECTIVE: 依 Tony 12/04 19:28 指示，語言治療師詳解寫完後暫停。
-NEXT_ACTION: 詳解批次已暫停，等 Tony 指示再續寫其他類科。
-VALIDATION: node tools/exp-next.js --match "^slp-" 回報剩 0 卷，核對 brain 的 exp-worker 已收工。
-BLOCKERS: 無。
+STATUS: in-progress
+OBJECTIVE: 依 Tony 12/06 22:17 TG 1791「繼續開發下去，開 3 線同時做，我沒說停之前不要停」，exp-worker codex 3 條續寫剩餘醫事類詳解（12/06 起剩 139 卷 8,362 題：aud、dtt 等）。
+NEXT_ACTION: worker 自己跑；喚醒時看 tail ~/.claude/exp-worker.log 最後一行時間與 exp-worker.failed，寫完後繼續找下一批可做的（Tony 沒說停）。
+VALIDATION: node tools/exp-next.js 剩 0 卷；log「全部收工」。
+BLOCKERS: 無（codex 週額度到 98% 會被 codex-limit-alert 暫停，屆時改 blocked 等重置）。
 PATHS: med5 工作目錄 ~/exam-pdfs/med5（inv-full.json 原始、inv.json 已剔除「相當高考」類科與 106111／106060；fixes.json 手修題幹；tools/figfix.py 補圖）；gen_bank.py 新 spec rad／rt／vet／mid／opt／slp／aud／dtt；消防 ~/exam-pdfs/fire；社工師 ~/exam-pdfs/sw；企劃頁 https://tony-plans.pages.dev/kaohero/daily-update ；tools/daily-release.sh、release-queue.json、release-next.js、moex-watch.py
-UPDATED: 2026-12-04 19:46（台北）
+UPDATED: 2026-12-06 22:20（台北）
 
 ## 2026-12-04 語言治療師完成，暫停詳解
 
