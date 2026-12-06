@@ -545,7 +545,8 @@ window.APP_EXAM_PAPERS['jud-105-1-judb002'] = {
     "where"
    ],
    "a": 1,
-   "psg": "The word most often used to describe the region of Cappadocia is “otherworldly”. 37 in central Anatolia about 290 kilometers southeast of the Turkish capital of Ankara, Cappadocia attracts tourists by offering an interesting side trip from the usual tour of the Mediterranean coast. In Cappadocia, you can find a rich diversity of sites from various periods, from the time of the Hitties (enemies to the ancient Egyptians) to 38 of the early Christians and to the 13th century Great Silk Road era. But most of what is unique here stems from 39 geological history. Volcanic 40 over the last 10 million years covered the area in ashes, which became compacted to form a soft, porous rock called tuff."
+   "psg": "The word most often used to describe the region of Cappadocia is “otherworldly”. 37 in central Anatolia about 290 kilometers southeast of the Turkish capital of Ankara, Cappadocia attracts tourists by offering an interesting side trip from the usual tour of the Mediterranean coast. In Cappadocia, you can find a rich diversity of sites from various periods, from the time of the Hitties (enemies to the ancient Egyptians) to 38 of the early Christians and to the 13th century Great Silk Road era. But most of what is unique here stems from 39 geological history. Volcanic 40 over the last 10 million years covered the area in ashes, which became compacted to form a soft, porous rock called tuff.",
+   "exp": "✅ (B) 「that」代替前面的「the time」，所以「that of the early Christians」就是「早期基督徒的時代」，與前面的「赫梯人的時代」相呼應。\n❌ (A) 「which」若作關係代名詞，後面須接關係子句，此處只有「of」片語。\n❌ (C) 「what」可表示「……的事物」，無法在此代替已提過的「the time」。\n❌ (D) 「where」表示地點，此處要填的是代表「時代」的代名詞。\n📚 出處：英文文法「指示代名詞 that 代替前述單數名詞」"
   },
   {
    "n": 39,
@@ -559,7 +560,8 @@ window.APP_EXAM_PAPERS['jud-105-1-judb002'] = {
     "his"
    ],
    "a": 1,
-   "psg": "The word most often used to describe the region of Cappadocia is “otherworldly”. 37 in central Anatolia about 290 kilometers southeast of the Turkish capital of Ankara, Cappadocia attracts tourists by offering an interesting side trip from the usual tour of the Mediterranean coast. In Cappadocia, you can find a rich diversity of sites from various periods, from the time of the Hitties (enemies to the ancient Egyptians) to 38 of the early Christians and to the 13th century Great Silk Road era. But most of what is unique here stems from 39 geological history. Volcanic 40 over the last 10 million years covered the area in ashes, which became compacted to form a soft, porous rock called tuff."
+   "psg": "The word most often used to describe the region of Cappadocia is “otherworldly”. 37 in central Anatolia about 290 kilometers southeast of the Turkish capital of Ankara, Cappadocia attracts tourists by offering an interesting side trip from the usual tour of the Mediterranean coast. In Cappadocia, you can find a rich diversity of sites from various periods, from the time of the Hitties (enemies to the ancient Egyptians) to 38 of the early Christians and to the 13th century Great Silk Road era. But most of what is unique here stems from 39 geological history. Volcanic 40 over the last 10 million years covered the area in ashes, which became compacted to form a soft, porous rock called tuff.",
+   "exp": "✅ (B) 「its」指卡帕多奇亞這個地區。「its geological history」意為「該地區的地質歷史」，說明當地獨特景觀的由來。\n❌ (A) 「her」通常指女性，本文沒有將該地區擬人化。\n❌ (C) 「their」可指前文提到的多個遺址，但這裡談的是整個地區的地質歷史。\n❌ (D) 「his」指男性，文中沒有符合語意的男性人物。\n📚 出處：英文文法「所有格限定詞與先行詞的指涉關係」"
   },
   {
    "n": 40,
