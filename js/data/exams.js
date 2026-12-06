@@ -40813,7 +40813,7 @@ window.APP_EXAMS = [
   "subjName": "工程數學",
   "label": "110 年　三等　工程數學",
   "n": 20,
-  "exp": 16,
+  "exp": 15,
   "mins": 60
  },
  {

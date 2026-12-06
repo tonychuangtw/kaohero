@@ -33,12 +33,12 @@ window.APP_EXAM_PAPERS['chu-113-1-e017'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "設隨機變數 X 與 Y 為獨立變數，則下列何者為正確？（令 E ( X ) 、 E (Y ) 分別為 X 與 Y 的期望值， VAR ( X ) 、 VAR (Y ) 分別為 X 與 Y 的變異數）Y E( X )",
+   "q": "設隨機變數 X 與 Y 為獨立變數，則下列何者為正確？（令 E(X)、E(Y) 分別為 X 與 Y 的期望值，VAR(X)、VAR(Y) 分別為 X 與 Y 的變異數）",
    "o": [
-    "E( ) =",
-    "E ( X | Y ) = E (Y | X )X E (Y )",
-    "VAR (Y | X ) = VAR ( X | Y )",
-    "VAR ( X + Y ) = VAR ( X ) + VAR (Y )"
+    "E(Y/X) = E(X)/E(Y)",
+    "E(X|Y) = E(Y|X)",
+    "VAR(Y|X) = VAR(X|Y)",
+    "VAR(X+Y) = VAR(X) + VAR(Y)"
    ],
    "a": 3,
    "exp": "✅ (D) X 與 Y 獨立時共變異數為零，故 VAR(X＋Y)＝VAR(X)＋VAR(Y)。\n❌ (A) 商的期望值不等於期望值的商。\n❌ (B) 兩個條件期望值的形式不同，不必相等。\n❌ (C) 兩個條件變異數不必相等。\n📚 出處：統計學．機率／獨立性與變異數"

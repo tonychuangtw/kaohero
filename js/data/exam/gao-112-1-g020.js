@@ -79,12 +79,12 @@ window.APP_EXAM_PAPERS['gao-112-1-g020'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "若 f ( x) = {0, 1 < x < 2， 且 f ( x ) = f ( x + 2 ) 。 若 f ( x ) 之 傅 立 葉 級 數 （ Fourier Series ） 為∞f ( x) = a0 ∑ (ak cos π kx + bk sin π kx) ，下列何者為非？k =11 2 1 2",
+   "q": "若 f(x) = x（0 < x < 1）；f(x) = 0（1 < x < 2），且 f(x) = f(x+2)。若 f(x) 之傅立葉級數（Fourier Series）為 f(x) = a₀∑(k=1～∞)(aₖ cos πkx + bₖ sin πkx)，下列何者為非？",
    "o": [
-    "a0 =",
-    "a1 = −",
-    "a2 = −",
-    "a3 = −4 π2 2π 2 9π 2"
+    "a₀ = 1/4",
+    "a₁ = −2/π²",
+    "a₂ = −1/(2π²)",
+    "a₃ = −2/(9π²)"
    ],
    "a": 2
   },

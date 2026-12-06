@@ -419,7 +419,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
     "堆疊（stack）",
     "佇列（queue）",
     "二元樹（binary tree）",
-    "雜湊表（hash table）⎢n⎥"
+    "雜湊表（hash table）"
    ],
    "a": 0,
    "exp": "✅ (A) 堆疊的加入與刪除均在同一端進行，具後進先出（LIFO）的特性。\n❌ (B) 佇列為先進先出（FIFO）。\n❌ (C) 二元樹用於階層式資料的組織。\n❌ (D) 雜湊表用於快速鍵值查找。\n📚 出處：基本資料結構"
@@ -428,11 +428,11 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "已知一個由 n 個節點（node）組成的單向串列（singly linked list）以及第一個節點的位置，則取得第 ⎢ ⎥ 個⎣2⎦節點需花費的時間為：",
+   "q": "已知一個由 n 個節點（node）組成的單向串列（singly linked list）以及第一個節點的位置，則取得第 ⌊n/2⌋ 個節點需花費的時間為：",
    "o": [
     "θ(l)",
     "θ(n)",
-    "θ(n2)",
+    "θ(n²)",
     "θ(log n)"
    ],
    "a": 1,

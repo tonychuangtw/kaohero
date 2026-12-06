@@ -64,13 +64,12 @@ def run(a):
     bank, join = [], []
     for n, stem, opts, psg, exp, needfig, fig in qs:
         o = [norm(x) for x in opts]
-        s = norm(stem)
+        s = '' if stem.startswith('依短文選出第') else norm(stem)
         join += [str(n) + s + ''.join('ABCDE'[i] + x for i, x in enumerate(o[:5])), s + ''.join(o), norm(psg)]
         if needfig:
             continue
         # 前後接上題號與選項字母，短選項才有片段可比
         seq = [('q', s)] + [('ABCDE'[i], x) for i, x in enumerate(o[:5])]
-        both = [''.join(x for _, x in seq), s + ''.join(k + x for k, x in seq[1:])]
         for k, x in seq:
             if len(x) < G:
                 continue

@@ -531,7 +531,7 @@ window.APP_EXAM_PAPERS['loc-106-1-c029'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "有 一 放 大 器 電 路 的 轉 移 函 數 （ Transfer function） F(s)=VO (s)/VI (s) 如 下 所 示， 其 中 s=jω=j2πf：10 sF (s) =，今製作相角∠F(s)的波德曲線圖（Bode plot），欲估計在頻率 f = 3 kHz 時的相s1+6π × 10² 角，下列何者正確？",
+   "q": "有一放大器電路的轉移函數（Transfer function）F(s) = VO(s)/VI(s) 如下所示，其中 s = jω = j2πf：F(s) = 10s/[1 + s/(6π×10²)]，今製作相角∠F(s)的波德曲線圖（Bode plot），欲估計在頻率 f = 3 kHz 時的相角，下列何者正確？",
    "o": [
     "大於 60°",
     "落於 30°至 60°之間",

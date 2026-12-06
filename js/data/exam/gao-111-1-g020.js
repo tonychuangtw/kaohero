@@ -175,12 +175,12 @@ window.APP_EXAM_PAPERS['gao-111-1-g020'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "複變級數 ∑ ＿＿＿ 之收斂半徑（radius of convergence）為何？ i = −1n=0 ＿＿＿ nn",
+   "q": "複變級數 ∑(n=0～∞) (z−i)ⁿ/nⁿ 之收斂半徑（radius of convergence）為何？（i = √−1）",
    "o": [
     "1",
     "∞",
     "0",
-    "γ("
+    "1/2"
    ],
    "a": 1,
    "exp": "✅ (B) 級數 Σ (z − i)ⁿ / nⁿ 的係數 aₙ = 1/nⁿ，limsup |aₙ|^(1/n) = lim 1/n = 0，收斂半徑 R = 1 ÷ 0 = ∞，即在整個複數平面收斂。\n❌ (A) 1 對應係數的 n 次方根趨近 1 的情形。\n❌ (C) 0 表示僅在中心點收斂，與本級數不符。\n❌ (D) 1/2 亦與係數的漸近行為不符。\n📚 出處：複變分析—Cauchy–Hadamard 收斂半徑公式。"

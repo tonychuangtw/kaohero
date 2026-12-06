@@ -106,7 +106,7 @@ window.APP_EXAM_PAPERS['loc-110-1-a008'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "若 B 表示利益，C 表示成本，r 表示折現率，i 表示期間。假設 PVB 等於 ∑ ，PVC 等於i = 0 (1 + r)i∞Ci∑ (1 + r) 。下列何者是淨現值（NPV）的計算式？i=0i",
+   "q": "若 B 表示利益，C 表示成本，r 表示折現率，i 表示期間。假設 PVB 等於 ∑(i=0～∞) Bᵢ/(1+r)ⁱ，PVC 等於 ∑(i=0～∞) Cᵢ/(1+r)ⁱ。下列何者是淨現值（NPV）的計算式？",
    "o": [
     "NPV = PVB-PVC",
     "NPV = PVB/PVC",

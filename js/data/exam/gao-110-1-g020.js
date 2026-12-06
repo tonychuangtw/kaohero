@@ -203,12 +203,12 @@ window.APP_EXAM_PAPERS['gao-110-1-g020'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "考慮如下所示之初始值問題（initial-value problem）：y′′ − x 2 y′ − 3xy = 0 ; y (0) = 1, y′(0) = −2如果我們將解（solution）寫成冪級數（power series）型式：∞y(x)= ∑ a n x nn=0那麼，下列選項何者正確？（可以試著套用函數的泰勒級數展開表示法（Taylor-series expansion）。）1 3 1",
+   "q": "考慮如下所示之初始值問題（initial-value problem）：y″ − x²y′ − 3xy = 0；y(0) = 1，y′(0) = −2。如果我們將解（solution）寫成冪級數（power series）型式：y(x) = ∑(n=0～∞) aₙxⁿ，那麼，下列選項何者正確？（可以試著套用函數的泰勒級數展開表示法（Taylor-series expansion）。）",
    "o": [
-    "a 0 =2",
-    "a1 =",
-    "a2 =",
-    "a3 =3 2 2"
+    "a₀ = 2",
+    "a₁ = 1/3",
+    "a₂ = 3/2",
+    "a₃ = 1/2"
    ],
    "a": 3,
    "exp": "✅ (D) 由初始條件 a₀ = y(0) = 1、a₁ = y′(0) = −2。原式得 y″(0) = 0，故 a₂ = 0。再微分得 y‴ = 2xy′ + x²y″ + 3y + 3xy′，代入 x = 0 得 y‴(0) = 3，故 a₃ = 3/3! = 1/2。\n❌ (A) a₀ 應等於 y(0) = 1。\n❌ (B) a₁ 應等於 y′(0) = −2。\n❌ (C) 由方程式在 x = 0 的值可知 y″(0) = 0，故 a₂ = 0。\n📚 出處：常微分方程－冪級數解法與泰勒係數 aₙ = y⁽ⁿ⁾(0)/n!。"
