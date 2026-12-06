@@ -306,7 +306,8 @@ window.APP_EXAM_PAPERS['den-102-1-dent6'] = {
     "Angle Class II division 2 malocclusion",
     "Angle Class III malocclusion"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/102020_302_66_21.webp"
   },
   {
    "n": 22,
@@ -334,7 +335,8 @@ window.APP_EXAM_PAPERS['den-102-1-dent6'] = {
     "第4條線，sella與pogonion之連線"
    ],
    "a": 1,
-   "exp": "✅ (B) Down 氏分析的顏面平面是鼻根點（N）與頦前點（Pogonion）的連線，用來評估顏面的凸凹程度。\n❌ (A) Pogonion 與前鼻棘的連線不是標準平面。\n❌ (C) N 與 A 點的連線用於評估上顎門齒的位置。\n❌ (D) 蝶鞍點與 Pogonion 的連線不是 Down 氏分析的平面。\n📚 出處：Down's cephalometric analysis"
+   "exp": "✅ (B) Down 氏分析的顏面平面是鼻根點（N）與頦前點（Pogonion）的連線，用來評估顏面的凸凹程度。\n❌ (A) Pogonion 與前鼻棘的連線不是標準平面。\n❌ (C) N 與 A 點的連線用於評估上顎門齒的位置。\n❌ (D) 蝶鞍點與 Pogonion 的連線不是 Down 氏分析的平面。\n📚 出處：Down's cephalometric analysis",
+   "fig": "img/q/102020_302_66_23.webp"
   },
   {
    "n": 24,

@@ -1148,7 +1148,8 @@ window.APP_EXAM_PAPERS['pha-103-2-ph1'] = {
     "S(+)"
    ],
    "a": 2,
-   "exp": "✅ (C) apomorphine 的活性型為左旋的 R(−) 構型。\n❌ (A) R(+) 的旋光方向不符。\n❌ (B) S(−) 的絕對構型不對。\n❌ (D) S(+) 兩者都不符。\n📚 出處：Foye's Principles of Medicinal Chemistry"
+   "exp": "✅ (C) apomorphine 的活性型為左旋的 R(−) 構型。\n❌ (A) R(+) 的旋光方向不符。\n❌ (B) S(−) 的絕對構型不對。\n❌ (D) S(+) 兩者都不符。\n📚 出處：Foye's Principles of Medicinal Chemistry",
+   "fig": "img/q/103090_312_11_79.webp"
   }
  ]
 };

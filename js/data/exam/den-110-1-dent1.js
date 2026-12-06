@@ -225,7 +225,8 @@ window.APP_EXAM_PAPERS['den-110-1-dent1'] = {
     "喉返神經"
    ],
    "a": 3,
-   "exp": "✅ (D) 喉返神經支配喉部所有內肌，唯一例外是環甲肌，故題目所指的（甲）為喉返神經。\n❌ (A) 上喉神經是主幹，再分為內、外兩支，本身不直接支配這些喉內肌。\n❌ (B) 內喉神經為純感覺支，供應聲帶以上的喉黏膜感覺，不支配任何肌肉。\n❌ (C) 外喉神經只支配環甲肌，正是題幹要排除的那一條肌肉。\n📚 出處：Moore, Clinically Oriented Anatomy（Larynx：recurrent laryngeal nerve 支配除 cricothyroid 外全部喉內肌）。"
+   "exp": "✅ (D) 喉返神經支配喉部所有內肌，唯一例外是環甲肌，故題目所指的（甲）為喉返神經。\n❌ (A) 上喉神經是主幹，再分為內、外兩支，本身不直接支配這些喉內肌。\n❌ (B) 內喉神經為純感覺支，供應聲帶以上的喉黏膜感覺，不支配任何肌肉。\n❌ (C) 外喉神經只支配環甲肌，正是題幹要排除的那一條肌肉。\n📚 出處：Moore, Clinically Oriented Anatomy（Larynx：recurrent laryngeal nerve 支配除 cricothyroid 外全部喉內肌）。",
+   "fig": "img/q/110020_303_11_15.webp"
   },
   {
    "n": 16,
@@ -337,7 +338,8 @@ window.APP_EXAM_PAPERS['den-110-1-dent1'] = {
     "較不常見於乳齒列"
    ],
    "a": 2,
-   "exp": "✅ (C) 正中贅齒依定義就長在「上顎兩顆正中門齒之間」——這是它名稱的由來；說它好發於下顎小臼齒間完全弄錯了位置，所以這句錯誤。\n❌ (A) 敘述正確：它把兩顆門齒撐開而造成中線縫隙。\n❌ (B) 敘述正確：它是最常見的多生牙。\n❌ (D) 敘述正確：它在恆齒列較常見，乳齒列較少。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Mesiodens）。"
+   "exp": "✅ (C) 正中贅齒依定義就長在「上顎兩顆正中門齒之間」——這是它名稱的由來；說它好發於下顎小臼齒間完全弄錯了位置，所以這句錯誤。\n❌ (A) 敘述正確：它把兩顆門齒撐開而造成中線縫隙。\n❌ (B) 敘述正確：它是最常見的多生牙。\n❌ (D) 敘述正確：它在恆齒列較常見，乳齒列較少。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Mesiodens）。",
+   "fig": "img/q/110020_303_11_23.webp"
   },
   {
    "n": 24,
@@ -364,7 +366,8 @@ window.APP_EXAM_PAPERS['den-110-1-dent1'] = {
     "37",
     "47"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110020_303_11_25.webp"
   },
   {
    "n": 26,

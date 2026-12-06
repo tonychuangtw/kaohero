@@ -448,7 +448,8 @@ window.APP_EXAM_PAPERS['den-115-2-dent4'] = {
     "顎骨炎性病變"
    ],
    "a": 0,
-   "exp": "✅ (A) 鼻唇囊腫源自鼻淚管上皮殘餘，長在鼻翼下方的唇溝「軟組織」內，典型表現是上唇前庭鼓起、鼻翼被撐高；它位在骨外，一般不會在 X 光上形成骨內透射病灶，更不會造成鄰牙牙根吸收，所以最不可能。\n❌ (B) 造釉細胞瘤是骨內生長的齒源性腫瘤，造成牙根吸收正是它的典型徵象。\n❌ (C) 骨肉瘤會破壞骨質、造成牙周韌帶腔增寬與牙根吸收，並伴隨疼痛腫脹。\n❌ (D) 顎骨的炎性病變（慢性骨髓炎、大型根尖病灶）同樣會有腫痛與透射線病灶。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Nasolabial cyst；Ameloblastoma；Osteosarcoma of the jaws）。"
+   "exp": "✅ (A) 鼻唇囊腫源自鼻淚管上皮殘餘，長在鼻翼下方的唇溝「軟組織」內，典型表現是上唇前庭鼓起、鼻翼被撐高；它位在骨外，一般不會在 X 光上形成骨內透射病灶，更不會造成鄰牙牙根吸收，所以最不可能。\n❌ (B) 造釉細胞瘤是骨內生長的齒源性腫瘤，造成牙根吸收正是它的典型徵象。\n❌ (C) 骨肉瘤會破壞骨質、造成牙周韌帶腔增寬與牙根吸收，並伴隨疼痛腫脹。\n❌ (D) 顎骨的炎性病變（慢性骨髓炎、大型根尖病灶）同樣會有腫痛與透射線病灶。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Nasolabial cyst；Ameloblastoma；Osteosarcoma of the jaws）。",
+   "fig": "img/q/115090_304_0304_31.webp"
   },
   {
    "n": 32,
@@ -952,7 +953,8 @@ window.APP_EXAM_PAPERS['den-115-2-dent4'] = {
     "1 是 internal oblique ridge，3 是 mental foramen",
     "2 是 lingual foramen，5 是 submandibular fossa"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/115090_304_0304_67.webp"
   },
   {
    "n": 68,
@@ -1040,7 +1042,8 @@ window.APP_EXAM_PAPERS['den-115-2-dent4'] = {
     "2",
     "3"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/115090_304_0304_73.webp"
   },
   {
    "n": 74,
@@ -1128,7 +1131,8 @@ window.APP_EXAM_PAPERS['den-115-2-dent4'] = {
     "繁盛性牙骨質骨發育不良（florid cemento-osseous dysplasia）"
    ],
    "a": 1,
-   "exp": "✅ (B) 顱骨的「穿鑿樣（punched-out）」缺損配上下顎骨邊緣銳利、像被挖走一瓢的「scooped-out」病灶，是蘭格罕氏細胞組織細胞增多症的經典影像；病灶破壞齒槽骨後牙齒失去支撐，出現典型的「浮牙（floating teeth）」。\n❌ (A) 纖維性發育不良的表現是界限不清、與正常骨漸進融合的毛玻璃狀病灶，不會有銳利的穿鑿邊緣。\n❌ (C) 動脈瘤性骨囊腫是快速膨脹的多房性透射病灶（肥皂泡狀），骨皮質被撐薄而非被挖掉。\n❌ (D) 繁盛性牙骨質骨發育不良在多個象限呈現混合性至不透射的塊狀病灶，與穿鑿樣缺損完全不同。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Langerhans cell histiocytosis）；White & Pharoah, Oral Radiology, 8th ed.。"
+   "exp": "✅ (B) 顱骨的「穿鑿樣（punched-out）」缺損配上下顎骨邊緣銳利、像被挖走一瓢的「scooped-out」病灶，是蘭格罕氏細胞組織細胞增多症的經典影像；病灶破壞齒槽骨後牙齒失去支撐，出現典型的「浮牙（floating teeth）」。\n❌ (A) 纖維性發育不良的表現是界限不清、與正常骨漸進融合的毛玻璃狀病灶，不會有銳利的穿鑿邊緣。\n❌ (C) 動脈瘤性骨囊腫是快速膨脹的多房性透射病灶（肥皂泡狀），骨皮質被撐薄而非被挖掉。\n❌ (D) 繁盛性牙骨質骨發育不良在多個象限呈現混合性至不透射的塊狀病灶，與穿鑿樣缺損完全不同。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Langerhans cell histiocytosis）；White & Pharoah, Oral Radiology, 8th ed.。",
+   "fig": "img/q/115090_304_0304_79.webp"
   },
   {
    "n": 80,

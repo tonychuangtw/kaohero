@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['rt-104-2-rt6'] = {
     "Atrial fibrillation",
     "Paroxysmal supraventricular tachycardia"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104090_313_66_1.webp"
   },
   {
    "n": 2,

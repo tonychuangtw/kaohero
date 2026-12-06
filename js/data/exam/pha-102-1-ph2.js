@@ -237,7 +237,8 @@ window.APP_EXAM_PAPERS['pha-102-1-ph2'] = {
     "17.0"
    ],
    "a": 3,
-   "exp": "✅ (D) 兩者電位差 56.0−(−16.8)＝72.8 mV，選擇係數＝10^(72.8/59.2)＝10^1.23≒17.0。\n❌ (A) 59.2 是能斯特斜率本身，不是係數。\n❌ (B) 3.3 低估。\n❌ (C) 72.8 是電位差（mV），未經換算。\n📚 出處：Analytical Chemistry—Ion-Selective Electrodes"
+   "exp": "✅ (D) 兩者電位差 56.0−(−16.8)＝72.8 mV，選擇係數＝10^(72.8/59.2)＝10^1.23≒17.0。\n❌ (A) 59.2 是能斯特斜率本身，不是係數。\n❌ (B) 3.3 低估。\n❌ (C) 72.8 是電位差（mV），未經換算。\n📚 出處：Analytical Chemistry—Ion-Selective Electrodes",
+   "fig": "img/q/102020_310_22_16.webp"
   },
   {
    "n": 17,
@@ -264,7 +265,8 @@ window.APP_EXAM_PAPERS['pha-102-1-ph2'] = {
     "c",
     "d"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102020_310_22_18.webp"
   },
   {
    "n": 19,
@@ -376,7 +378,8 @@ window.APP_EXAM_PAPERS['pha-102-1-ph2'] = {
     "此兩化合物之莫耳吸光度（ε）有明顯差異"
    ],
    "a": 3,
-   "exp": "✅ (D) 肉桂酸多了與苯環共軛的碳碳雙鍵，共軛系統延長使莫耳吸光係數明顯高於苯甲酸。\n❌ (A) 羧基屬發色團而非助色團。\n❌ (B) 兩者的吸光度差異顯著。\n❌ (C) 共軛延長使肉桂酸的最大吸收波長紅移，兩者並不相同。\n📚 出處：Spectroscopy—UV Absorption and Conjugation"
+   "exp": "✅ (D) 肉桂酸多了與苯環共軛的碳碳雙鍵，共軛系統延長使莫耳吸光係數明顯高於苯甲酸。\n❌ (A) 羧基屬發色團而非助色團。\n❌ (B) 兩者的吸光度差異顯著。\n❌ (C) 共軛延長使肉桂酸的最大吸收波長紅移，兩者並不相同。\n📚 出處：Spectroscopy—UV Absorption and Conjugation",
+   "fig": "img/q/102020_310_22_26.webp"
   },
   {
    "n": 27,

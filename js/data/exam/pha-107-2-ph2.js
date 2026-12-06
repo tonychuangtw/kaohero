@@ -143,7 +143,8 @@ window.APP_EXAM_PAPERS['pha-107-2-ph2'] = {
     "9"
    ],
    "a": 3,
-   "exp": "✅ (D) procaine 的發色團是對胺基苯甲酸酯；pH 9 時芳香胺不被質子化，氮的孤對電子可與苯環共振，吸光值最大。\n❌ (A) pH 1 時芳香胺完全質子化，共振中斷、吸光下降。\n❌ (B) pH 3 仍以質子化型為主。\n❌ (C) pH 5 尚未完全轉為游離胺型。\n📚 出處：Watson, Pharmaceutical Analysis—UV Spectrophotometry"
+   "exp": "✅ (D) procaine 的發色團是對胺基苯甲酸酯；pH 9 時芳香胺不被質子化，氮的孤對電子可與苯環共振，吸光值最大。\n❌ (A) pH 1 時芳香胺完全質子化，共振中斷、吸光下降。\n❌ (B) pH 3 仍以質子化型為主。\n❌ (C) pH 5 尚未完全轉為游離胺型。\n📚 出處：Watson, Pharmaceutical Analysis—UV Spectrophotometry",
+   "fig": "img/q/107100_305_22_9.webp"
   },
   {
    "n": 10,
@@ -171,7 +172,8 @@ window.APP_EXAM_PAPERS['pha-107-2-ph2'] = {
     "2.27 ppm"
    ],
    "a": 0,
-   "exp": "✅ (A) 醛基氫因羰基的強去屏蔽作用，化學位移落在 9～10 ppm，本題為 9.96 ppm。\n❌ (B) 7.81 ppm 屬芳香環氫。\n❌ (C) 7.29 ppm 同屬芳香環氫。\n❌ (D) 2.27 ppm 屬與芳香環相連的甲基。\n📚 出處：Silverstein, Spectrometric Identification of Organic Compounds"
+   "exp": "✅ (A) 醛基氫因羰基的強去屏蔽作用，化學位移落在 9～10 ppm，本題為 9.96 ppm。\n❌ (B) 7.81 ppm 屬芳香環氫。\n❌ (C) 7.29 ppm 同屬芳香環氫。\n❌ (D) 2.27 ppm 屬與芳香環相連的甲基。\n📚 出處：Silverstein, Spectrometric Identification of Organic Compounds",
+   "fig": "img/q/107100_305_22_11.webp"
   },
   {
    "n": 12,
@@ -408,7 +410,8 @@ window.APP_EXAM_PAPERS['pha-107-2-ph2'] = {
     "Hc＜Hd",
     "Ha＜Hd"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107100_305_22_28.webp"
   },
   {
    "n": 29,

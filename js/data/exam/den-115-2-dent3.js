@@ -631,7 +631,8 @@ window.APP_EXAM_PAPERS['den-115-2-dent3'] = {
     "overpack 是可以接受的，外溢的部分很堅固不容易脫落"
    ],
    "a": 1,
-   "exp": "✅ (B) 填壓時刻意超填到高於窩緣，可以確保靠近邊緣、含汞量較高的那層汞齊被推到外面，窩緣下方留下的是充分壓實的材料；多出來的部分在雕形階段一併削掉即可。\n❌ (A) 適度的超填是標準操作步驟，不會造成牙釉質斷裂，反而是填不足才會留下邊緣缺口。\n❌ (C) 咬合過高必須當場修掉，指望病人「咬一咬適應」會造成創傷性咬合與牙齒疼痛。\n❌ (D) 溢出窩緣的薄邊（flash）沒有齒質支撐，非常脆弱，留著遲早崩掉形成邊緣裂縫與再發性齲齒。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry, 7th ed.（Amalgam restorations：condensation and carving）。"
+   "exp": "✅ (B) 填壓時刻意超填到高於窩緣，可以確保靠近邊緣、含汞量較高的那層汞齊被推到外面，窩緣下方留下的是充分壓實的材料；多出來的部分在雕形階段一併削掉即可。\n❌ (A) 適度的超填是標準操作步驟，不會造成牙釉質斷裂，反而是填不足才會留下邊緣缺口。\n❌ (C) 咬合過高必須當場修掉，指望病人「咬一咬適應」會造成創傷性咬合與牙齒疼痛。\n❌ (D) 溢出窩緣的薄邊（flash）沒有齒質支撐，非常脆弱，留著遲早崩掉形成邊緣裂縫與再發性齲齒。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry, 7th ed.（Amalgam restorations：condensation and carving）。",
+   "fig": "img/q/115090_304_0303_44.webp"
   },
   {
    "n": 45,

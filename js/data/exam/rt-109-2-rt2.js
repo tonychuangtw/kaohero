@@ -358,7 +358,8 @@ window.APP_EXAM_PAPERS['rt-109-2-rt2'] = {
     "PaCO2 保持正常或降低，可由增加通氣量（ventilation）達到",
     "高 mismatch代表高的CO2排出"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109100_313_22_25.webp"
   },
   {
    "n": 26,

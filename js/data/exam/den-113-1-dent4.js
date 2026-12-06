@@ -469,7 +469,8 @@ window.APP_EXAM_PAPERS['den-113-1-dent4'] = {
     "患者必須每天使用針筒沖洗囊腫腔數次，持續數週待傷口完成初級癒合後，即完成治療"
    ],
    "a": 2,
-   "exp": "✅ (C) 造袋術是把囊腫開窗與口腔相通以達減壓縮小：內襯夠厚且條件允許時，可沿開口周圍將囊腫內襯直接縫合固定於口腔黏膜；內襯太薄不易縫合時，則以碘仿紗布填塞維持開口約兩週，待開口上皮化後改以沖洗維持通暢。\n❌ (A) 造袋術的適應症（病灶鄰近重要構造、病人身體狀況不佳、巨大囊腫恐致病理性骨折、等待阻生牙自行萌發）正是剜出術的風險所在，不是剜出術的優點。\n❌ (B) 操作複雜、可能傷及神經或鄰牙是剜出術的缺點；造袋術術式簡單、對重要構造傷害風險低，其缺點在於病灶組織未完整送檢與療程冗長。\n❌ (D) 每日沖洗須持續數月直到腔室縮小，且多數病例最後仍需二次剜出術完整清除病灶，並非傷口初級癒合即告完成。\n📚 出處：Hupp, Contemporary Oral and Maxillofacial Surgery, 7th ed.（Surgical management of oral pathologic lesions — marsupialization 與 enucleation 的比較）。"
+   "exp": "✅ (C) 造袋術是把囊腫開窗與口腔相通以達減壓縮小：內襯夠厚且條件允許時，可沿開口周圍將囊腫內襯直接縫合固定於口腔黏膜；內襯太薄不易縫合時，則以碘仿紗布填塞維持開口約兩週，待開口上皮化後改以沖洗維持通暢。\n❌ (A) 造袋術的適應症（病灶鄰近重要構造、病人身體狀況不佳、巨大囊腫恐致病理性骨折、等待阻生牙自行萌發）正是剜出術的風險所在，不是剜出術的優點。\n❌ (B) 操作複雜、可能傷及神經或鄰牙是剜出術的缺點；造袋術術式簡單、對重要構造傷害風險低，其缺點在於病灶組織未完整送檢與療程冗長。\n❌ (D) 每日沖洗須持續數月直到腔室縮小，且多數病例最後仍需二次剜出術完整清除病灶，並非傷口初級癒合即告完成。\n📚 出處：Hupp, Contemporary Oral and Maxillofacial Surgery, 7th ed.（Surgical management of oral pathologic lesions — marsupialization 與 enucleation 的比較）。",
+   "fig": "img/q/113020_304_44_32.webp"
   },
   {
    "n": 33,
@@ -625,7 +626,8 @@ window.APP_EXAM_PAPERS['den-113-1-dent4'] = {
     "較深的傷口，可能要照會口腔顎面外科醫師以移植方式治療"
    ],
    "a": 1,
-   "exp": "✅ (B) 這是最不合理的敘述。摩擦造成的擦傷必須以生理食鹽水配合外科刷徹底清洗，把嵌入真皮的柏油、砂石等異物完全刷除；若因怕擴大缺損而保留污物，異物會被再生上皮包覆而形成永久性的外傷性刺青（traumatic tattoo），事後只能靠磨皮或雷射處理。\n❌ (A) 皮膚與粗糙物體表面高速摩擦、表皮及部分真皮被削除，正是擦傷的形成機轉，敘述合理。\n❌ (C) 表淺傷口清創後以不沾黏敷料或抗生素藥膏覆蓋、維持濕潤環境以利上皮再生，是標準處置。\n❌ (D) 缺損深達全層而無法一期縫合者，照會口腔顎面外科以皮膚移植或皮瓣重建是合理的轉診時機。\n📚 出處：Hupp, Contemporary Oral and Maxillofacial Surgery, 7th ed.（Soft tissue injuries — abrasion 的清創與 traumatic tattoo 的預防）。"
+   "exp": "✅ (B) 這是最不合理的敘述。摩擦造成的擦傷必須以生理食鹽水配合外科刷徹底清洗，把嵌入真皮的柏油、砂石等異物完全刷除；若因怕擴大缺損而保留污物，異物會被再生上皮包覆而形成永久性的外傷性刺青（traumatic tattoo），事後只能靠磨皮或雷射處理。\n❌ (A) 皮膚與粗糙物體表面高速摩擦、表皮及部分真皮被削除，正是擦傷的形成機轉，敘述合理。\n❌ (C) 表淺傷口清創後以不沾黏敷料或抗生素藥膏覆蓋、維持濕潤環境以利上皮再生，是標準處置。\n❌ (D) 缺損深達全層而無法一期縫合者，照會口腔顎面外科以皮膚移植或皮瓣重建是合理的轉診時機。\n📚 出處：Hupp, Contemporary Oral and Maxillofacial Surgery, 7th ed.（Soft tissue injuries — abrasion 的清創與 traumatic tattoo 的預防）。",
+   "fig": "img/q/113020_304_44_43.webp"
   },
   {
    "n": 44,
@@ -849,7 +851,8 @@ window.APP_EXAM_PAPERS['den-113-1-dent4'] = {
     "垂直方向"
    ],
    "a": 2,
-   "exp": "✅ (C) 牙冠鄰接面互相重疊，代表中心射線未從鄰接面的縫隙平行穿過，而是由近心或遠心偏斜射入，屬水平角度（horizontal angulation）偏差；修正方式是把射線方向調整為與該區鄰接面平行。\n❌ (A) 射源距離過近改變的是放大率與半影，影像會變模糊放大，不會造成鄰接面重疊。\n❌ (B) 距離過遠時影像較銳利、放大率較小，同樣與鄰接面重疊無關。\n❌ (D) 垂直角度偏差造成的是影像拉長（角度不足）或縮短（角度過大），以及顴突等結構投影位置改變，不是牙冠重疊。\n📚 出處：White and Pharoah, Oral Radiology: Principles and Interpretation, 8th ed.（Intraoral projection errors — horizontal angulation error 與 overlap）。"
+   "exp": "✅ (C) 牙冠鄰接面互相重疊，代表中心射線未從鄰接面的縫隙平行穿過，而是由近心或遠心偏斜射入，屬水平角度（horizontal angulation）偏差；修正方式是把射線方向調整為與該區鄰接面平行。\n❌ (A) 射源距離過近改變的是放大率與半影，影像會變模糊放大，不會造成鄰接面重疊。\n❌ (B) 距離過遠時影像較銳利、放大率較小，同樣與鄰接面重疊無關。\n❌ (D) 垂直角度偏差造成的是影像拉長（角度不足）或縮短（角度過大），以及顴突等結構投影位置改變，不是牙冠重疊。\n📚 出處：White and Pharoah, Oral Radiology: Principles and Interpretation, 8th ed.（Intraoral projection errors — horizontal angulation error 與 overlap）。",
+   "fig": "img/q/113020_304_44_59.webp"
   },
   {
    "n": 60,
@@ -1050,7 +1053,8 @@ window.APP_EXAM_PAPERS['den-113-1-dent4'] = {
     "眼眶骨骨折",
     "顴骨骨折"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/113020_304_44_72.webp"
   },
   {
    "n": 74,
@@ -1079,7 +1083,8 @@ window.APP_EXAM_PAPERS['den-113-1-dent4'] = {
     "皮膚出現咖啡牛奶（café-au-lait）斑"
    ],
    "a": 0,
-   "exp": "✅ (A) 本症因蝕骨細胞功能缺陷、骨質無法正常吸收改建，全身骨骼異常緻密，X 光呈均質性高阻射且髓腔消失，故俗稱大理石骨病；顎骨血供差，拔牙後易併發骨髓炎與癒合不良。\n❌ (B) 血清鹼性磷酸酶極高是變形性骨炎（Paget 氏病）的特徵，反映骨代謝異常活躍。\n❌ (C) 多生牙是鎖骨顱骨發育不全（cleidocranial dysplasia）的典型表現，並伴鎖骨發育不良與恆牙萌發遲滯。\n❌ (D) 皮膚咖啡牛奶斑見於 McCune-Albright 症候群，常合併多發性纖維性骨發育異常與內分泌異常。\n📚 出處：Neville《Oral and Maxillofacial Pathology》骨質石化症（osteopetrosis）一節。"
+   "exp": "✅ (A) 本症因蝕骨細胞功能缺陷、骨質無法正常吸收改建，全身骨骼異常緻密，X 光呈均質性高阻射且髓腔消失，故俗稱大理石骨病；顎骨血供差，拔牙後易併發骨髓炎與癒合不良。\n❌ (B) 血清鹼性磷酸酶極高是變形性骨炎（Paget 氏病）的特徵，反映骨代謝異常活躍。\n❌ (C) 多生牙是鎖骨顱骨發育不全（cleidocranial dysplasia）的典型表現，並伴鎖骨發育不良與恆牙萌發遲滯。\n❌ (D) 皮膚咖啡牛奶斑見於 McCune-Albright 症候群，常合併多發性纖維性骨發育異常與內分泌異常。\n📚 出處：Neville《Oral and Maxillofacial Pathology》骨質石化症（osteopetrosis）一節。",
+   "fig": "img/q/113020_304_44_74.webp"
   },
   {
    "n": 76,
@@ -1108,7 +1113,8 @@ window.APP_EXAM_PAPERS['den-113-1-dent4'] = {
     "白血病（leukemia）"
    ],
    "a": 0,
-   "exp": "✅ (A) 顱骨板障層因骨髓代償性增生而向外撐出垂直的骨小樑，在側顱片上形成典型的「毛髮豎立」外觀——這是慢性溶血性貧血（尤其地中海型貧血、鐮刀型細胞貧血）最經典的影像表現。\n❌ (B) 週期性嗜中性球減少症的骨髓並無代償性大量增生，不會出現此變化。\n❌ (C) 血友病的問題在凝血因子缺乏，不影響骨髓造血空間。\n❌ (D) 白血病造成的是骨小樑稀疏與齒槽骨破壞，不是毛髮狀骨針。\n📚 出處：White & Pharoah, Oral Radiology, 8th ed.（Thalassemia：hair-on-end appearance）。"
+   "exp": "✅ (A) 顱骨板障層因骨髓代償性增生而向外撐出垂直的骨小樑，在側顱片上形成典型的「毛髮豎立」外觀——這是慢性溶血性貧血（尤其地中海型貧血、鐮刀型細胞貧血）最經典的影像表現。\n❌ (B) 週期性嗜中性球減少症的骨髓並無代償性大量增生，不會出現此變化。\n❌ (C) 血友病的問題在凝血因子缺乏，不影響骨髓造血空間。\n❌ (D) 白血病造成的是骨小樑稀疏與齒槽骨破壞，不是毛髮狀骨針。\n📚 出處：White & Pharoah, Oral Radiology, 8th ed.（Thalassemia：hair-on-end appearance）。",
+   "fig": "img/q/113020_304_44_77.webp"
   },
   {
    "n": 78,

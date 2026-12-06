@@ -615,7 +615,8 @@ window.APP_EXAM_PAPERS['pt-102-1-pt1'] = {
     "肌肉活動（muscle activity）的狀態"
    ],
    "a": 3,
-   "exp": "✅ (D) 表面肌電圖振幅反映運動單位募集與放電頻率的多寡，代表肌肉活動（活化）的程度，而非直接等於力量。\n❌ (A) 肌電振幅與肌力非線性關係，不能直接代表肌力大小。\n❌ (B) 振幅反映的是活動運動單位的數目與放電，非單純肌纖維數目。\n❌ (C) γ運動神經元調控肌梭敏感度，非肌電振幅主要來源。\n📚 出處：Basmajian《Muscles Alive》肌電圖原理；物理治療肌電圖學"
+   "exp": "✅ (D) 表面肌電圖振幅反映運動單位募集與放電頻率的多寡，代表肌肉活動（活化）的程度，而非直接等於力量。\n❌ (A) 肌電振幅與肌力非線性關係，不能直接代表肌力大小。\n❌ (B) 振幅反映的是活動運動單位的數目與放電，非單純肌纖維數目。\n❌ (C) γ運動神經元調控肌梭敏感度，非肌電振幅主要來源。\n📚 出處：Basmajian《Muscles Alive》肌電圖原理；物理治療肌電圖學",
+   "fig": "img/q/102020_309_11_43.webp"
   },
   {
    "n": 44,
@@ -727,7 +728,8 @@ window.APP_EXAM_PAPERS['pt-102-1-pt1'] = {
     "P= Wab"
    ],
    "a": 0,
-   "exp": "✅ (A) 依自由體圖力矩平衡，髕韌帶作用力P對膝中心的力矩須平衡體重W產生的力矩，故 P = W(a/b)。\n❌ (B) 力矩方向分析後不應為負值。\n❌ (C) 單位與力學平衡式不符。\n❌ (D) 力矩平衡式應為比值而非乘積。\n📚 出處：Neumann《Kinesiology of the Musculoskeletal System》膝關節生物力學；自由體圖力矩分析"
+   "exp": "✅ (A) 依自由體圖力矩平衡，髕韌帶作用力P對膝中心的力矩須平衡體重W產生的力矩，故 P = W(a/b)。\n❌ (B) 力矩方向分析後不應為負值。\n❌ (C) 單位與力學平衡式不符。\n❌ (D) 力矩平衡式應為比值而非乘積。\n📚 出處：Neumann《Kinesiology of the Musculoskeletal System》膝關節生物力學；自由體圖力矩分析",
+   "fig": "img/q/102020_309_11_51.webp"
   },
   {
    "n": 52,
@@ -1119,7 +1121,8 @@ window.APP_EXAM_PAPERS['pt-102-1-pt1'] = {
     "240"
    ],
    "a": 0,
-   "exp": "✅ (A) 以踝關節為支點，M×5＝W×2，W＝60 公斤，故 M＝60×2/5＝24 公斤。關節壓力 J＝M＋W＝24＋60＝84 公斤。\n❌ (B) 120 公斤未正確套用力矩平衡。\n❌ (C) 150 公斤非依此槓桿關係所得。\n❌ (D) 240 公斤為錯誤計算結果。\n📚 出處：Nordin & Frankel, Basic Biomechanics of the Musculoskeletal System，踝關節力矩平衡計算"
+   "exp": "✅ (A) 以踝關節為支點，M×5＝W×2，W＝60 公斤，故 M＝60×2/5＝24 公斤。關節壓力 J＝M＋W＝24＋60＝84 公斤。\n❌ (B) 120 公斤未正確套用力矩平衡。\n❌ (C) 150 公斤非依此槓桿關係所得。\n❌ (D) 240 公斤為錯誤計算結果。\n📚 出處：Nordin & Frankel, Basic Biomechanics of the Musculoskeletal System，踝關節力矩平衡計算",
+   "fig": "img/q/102020_309_11_79.webp"
   },
   {
    "n": 80,
@@ -1133,7 +1136,8 @@ window.APP_EXAM_PAPERS['pt-102-1-pt1'] = {
     "四"
    ],
    "a": 0,
-   "exp": "✅ (A) 支點（踝關節）位於施力（比目魚肌肌力）與抗力（體重）之間，屬第一級槓桿（first-class lever）。\n❌ (B) 第二級槓桿抗力位於支點與施力之間，如踮腳站立。\n❌ (C) 第三級槓桿施力位於支點與抗力之間，如二頭肌屈肘。\n❌ (D) 槓桿僅分三級，無第四級。\n📚 出處：Nordin & Frankel, Basic Biomechanics of the Musculoskeletal System，槓桿系統（lever systems）"
+   "exp": "✅ (A) 支點（踝關節）位於施力（比目魚肌肌力）與抗力（體重）之間，屬第一級槓桿（first-class lever）。\n❌ (B) 第二級槓桿抗力位於支點與施力之間，如踮腳站立。\n❌ (C) 第三級槓桿施力位於支點與抗力之間，如二頭肌屈肘。\n❌ (D) 槓桿僅分三級，無第四級。\n📚 出處：Nordin & Frankel, Basic Biomechanics of the Musculoskeletal System，槓桿系統（lever systems）",
+   "fig": "img/q/102020_309_11_79.webp"
   }
  ]
 };

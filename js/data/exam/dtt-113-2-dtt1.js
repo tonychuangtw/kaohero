@@ -167,7 +167,8 @@ window.APP_EXAM_PAPERS['dtt-113-2-dtt1'] = {
     "若以帕瑪氏命名系統（Palmer notation system）標記，它指的是",
     "若以通用號碼系統標記，它應該讀為「十七」"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/113100_107_0701_11.webp"
   },
   {
    "n": 12,

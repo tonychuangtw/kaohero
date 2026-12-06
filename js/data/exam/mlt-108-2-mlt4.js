@@ -195,7 +195,8 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt4'] = {
     "CD19+CD33+"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：流式細胞儀以 anti-CD19（B 細胞標記）與 anti-CD33（髓系標記）雙染分析，第 4 區通常為 CD19 陽性、CD33 陰性之族群（即 B 細胞），對應 CD19+CD33−。\n❌ (A) CD19−CD33− 為不表現任何標記者（如部分淋巴或裸細胞群）。\n❌ (B) CD19−CD33+ 為髓系細胞（如單核球），非第 4 區。\n❌ (D) CD19+CD33+ 為雙陽性異常表現，罕見且非典型第 4 區。\n📚 出處：臨床流式細胞儀免疫表型分析（dual-parameter flow cytometry quadrant analysis）。"
+   "exp": "✅ (C) 說明：流式細胞儀以 anti-CD19（B 細胞標記）與 anti-CD33（髓系標記）雙染分析，第 4 區通常為 CD19 陽性、CD33 陰性之族群（即 B 細胞），對應 CD19+CD33−。\n❌ (A) CD19−CD33− 為不表現任何標記者（如部分淋巴或裸細胞群）。\n❌ (B) CD19−CD33+ 為髓系細胞（如單核球），非第 4 區。\n❌ (D) CD19+CD33+ 為雙陽性異常表現，罕見且非典型第 4 區。\n📚 出處：臨床流式細胞儀免疫表型分析（dual-parameter flow cytometry quadrant analysis）。",
+   "fig": "img/q/108100_308_66_13.webp"
   },
   {
    "n": 14,

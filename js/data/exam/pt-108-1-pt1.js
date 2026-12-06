@@ -405,7 +405,8 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
     "知覺衝突（perception conflict）"
    ],
    "a": 0,
-   "exp": "✅ (A) 圖中兩側中央菱形顏色相同卻感覺深淺不同，是側邊抑制（lateral inhibition）造成的錯覺：相鄰受刺激神經元互相抑制，使對比邊緣被強化，此為視網膜水平細胞與感覺系統強化對比的重要機制。\n❌ (B) 快速適應指受器對持續刺激迅速降低反應，與明暗對比錯覺無關。\n❌ (C) 慢速適應指受器對持續刺激維持反應，同樣非本現象。\n❌ (D) 知覺衝突指不同感覺訊息矛盾，非本題對比強化現象。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》感覺系統之側邊抑制（lateral inhibition）機制"
+   "exp": "✅ (A) 圖中兩側中央菱形顏色相同卻感覺深淺不同，是側邊抑制（lateral inhibition）造成的錯覺：相鄰受刺激神經元互相抑制，使對比邊緣被強化，此為視網膜水平細胞與感覺系統強化對比的重要機制。\n❌ (B) 快速適應指受器對持續刺激迅速降低反應，與明暗對比錯覺無關。\n❌ (C) 慢速適應指受器對持續刺激維持反應，同樣非本現象。\n❌ (D) 知覺衝突指不同感覺訊息矛盾，非本題對比強化現象。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》感覺系統之側邊抑制（lateral inhibition）機制",
+   "fig": "img/q/108030_311_11_28.webp"
   },
   {
    "n": 29,
@@ -1021,7 +1022,8 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
     "④"
    ],
    "a": 3,
-   "exp": "✅ (D) 圖示站立末期時，脛股關節內外側接觸點連線（instant center 軌跡相關）對應圖中④，故選④。\n❌ (A) ①連線方向與站立末期膝關節接觸點不符。\n❌ (B) ②連線方向不符站立末期力學。\n❌ (C) ③連線方向不符膝關節屈曲伸展時的接觸點變化。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，膝關節力學與脛股關節接觸章節"
+   "exp": "✅ (D) 圖示站立末期時，脛股關節內外側接觸點連線（instant center 軌跡相關）對應圖中④，故選④。\n❌ (A) ①連線方向與站立末期膝關節接觸點不符。\n❌ (B) ②連線方向不符站立末期力學。\n❌ (C) ③連線方向不符膝關節屈曲伸展時的接觸點變化。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，膝關節力學與脛股關節接觸章節",
+   "fig": "img/q/108030_311_11_72.webp"
   },
   {
    "n": 73,
@@ -1049,7 +1051,8 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
     "在隨勢期，棘下肌需活化"
    ],
    "a": 2,
-   "exp": "✅ (C) 加速期時肱三頭肌為向心收縮以主動伸直肘關節，而非等長收縮，故此敘述錯誤。\n❌ (A) 準備期肌肉活動較加速期低，敘述正確。\n❌ (B) 加速期肩關節水平內收，作用肌含胸大肌與前鋸肌，敘述正確。\n❌ (D) 隨勢期棘下肌活化以減速肩外展與外轉，敘述正確。\n📚 出處：網球正手拍生物力學分析文獻（如 Kibler 等）；運動物理治療相關教材"
+   "exp": "✅ (C) 加速期時肱三頭肌為向心收縮以主動伸直肘關節，而非等長收縮，故此敘述錯誤。\n❌ (A) 準備期肌肉活動較加速期低，敘述正確。\n❌ (B) 加速期肩關節水平內收，作用肌含胸大肌與前鋸肌，敘述正確。\n❌ (D) 隨勢期棘下肌活化以減速肩外展與外轉，敘述正確。\n📚 出處：網球正手拍生物力學分析文獻（如 Kibler 等）；運動物理治療相關教材",
+   "fig": "img/q/108030_311_11_74.webp"
   },
   {
    "n": 75,
@@ -1119,7 +1122,8 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
     "塑性（plasticity）"
    ],
    "a": 1,
-   "exp": "✅ (B) 反覆載重與卸載所形成的鬆弛度曲線迴圈，因能量在組織內耗散而形成遲滯現象（hysteresis），故選遲滯。\n❌ (A) 潛變指固定負荷下隨時間變形增加，非迴圈。\n❌ (C) 應力鬆弛指固定應變下應力隨時間下降，非迴圈。\n❌ (D) 塑性指變形無法回復，非遲滯迴圈。\n📚 出處：Nordin & Frankel, Basic Biomechanics of the Musculoskeletal System，黏彈性行為章節"
+   "exp": "✅ (B) 反覆載重與卸載所形成的鬆弛度曲線迴圈，因能量在組織內耗散而形成遲滯現象（hysteresis），故選遲滯。\n❌ (A) 潛變指固定負荷下隨時間變形增加，非迴圈。\n❌ (C) 應力鬆弛指固定應變下應力隨時間下降，非迴圈。\n❌ (D) 塑性指變形無法回復，非遲滯迴圈。\n📚 出處：Nordin & Frankel, Basic Biomechanics of the Musculoskeletal System，黏彈性行為章節",
+   "fig": "img/q/108030_311_11_79.webp"
   },
   {
    "n": 80,
@@ -1133,7 +1137,8 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
     "黏稠性（viscosity）"
    ],
    "a": 2,
-   "exp": "✅ (C) 鬆弛度曲線呈現載重與卸載路徑不重合（遲滯迴圈），且隨時間與載重速率改變，具依時性、能量耗散等特徵，屬黏彈性（viscoelasticity）。\n❌ (A) 純彈性材料載重路徑與卸載路徑重合，無遲滯迴圈。\n❌ (B) 塑性指永久變形，非本題鬆弛度曲線表現。\n❌ (D) 黏稠性為黏彈性的一部分，非整體力學特性名稱。\n📚 出處：Nordin & Frankel, Basic Biomechanics of the Musculoskeletal System，韌帶黏彈性與遲滯現象"
+   "exp": "✅ (C) 鬆弛度曲線呈現載重與卸載路徑不重合（遲滯迴圈），且隨時間與載重速率改變，具依時性、能量耗散等特徵，屬黏彈性（viscoelasticity）。\n❌ (A) 純彈性材料載重路徑與卸載路徑重合，無遲滯迴圈。\n❌ (B) 塑性指永久變形，非本題鬆弛度曲線表現。\n❌ (D) 黏稠性為黏彈性的一部分，非整體力學特性名稱。\n📚 出處：Nordin & Frankel, Basic Biomechanics of the Musculoskeletal System，韌帶黏彈性與遲滯現象",
+   "fig": "img/q/108030_311_11_79.webp"
   }
  ]
 };

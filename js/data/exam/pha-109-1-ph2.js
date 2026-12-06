@@ -111,7 +111,8 @@ window.APP_EXAM_PAPERS['pha-109-1-ph2'] = {
     "C–H stretching"
    ],
    "a": 3,
-   "exp": "✅ (D) 2,750～3,100 cm⁻¹ 是 C–H 伸縮振動的特徵區間（飽和 C–H 約 2,850～2,960，不飽和 C–H 略高於 3,000）。\n❌ (A) O–H 彎曲振動出現在約 1,400 cm⁻¹ 附近。\n❌ (B) O–H 伸縮出現在 3,200～3,600 cm⁻¹（即題目的 A 帶）。\n❌ (C) C=O 伸縮出現在 1,650～1,750 cm⁻¹（即題目的 C、D 帶）。\n📚 出處：儀器分析，紅外光特性吸收表"
+   "exp": "✅ (D) 2,750～3,100 cm⁻¹ 是 C–H 伸縮振動的特徵區間（飽和 C–H 約 2,850～2,960，不飽和 C–H 略高於 3,000）。\n❌ (A) O–H 彎曲振動出現在約 1,400 cm⁻¹ 附近。\n❌ (B) O–H 伸縮出現在 3,200～3,600 cm⁻¹（即題目的 A 帶）。\n❌ (C) C=O 伸縮出現在 1,650～1,750 cm⁻¹（即題目的 C、D 帶）。\n📚 出處：儀器分析，紅外光特性吸收表",
+   "fig": "img/q/109020_305_22_7.webp"
   },
   {
    "n": 8,
@@ -447,7 +448,8 @@ window.APP_EXAM_PAPERS['pha-109-1-ph2'] = {
     "limonene"
    ],
    "a": 1,
-   "exp": "✅ (B) 在非極性管柱上 Kovats 保留指數主要隨沸點（分子量、極性）升高而增大；menthyl acetate 是 menthol 的乙酸酯，分子量與沸點都高於 menthol，故 I 值最大。\n❌ (A) β-pinene 屬單萜烴，沸點低於 menthol，I 值較小。\n❌ (C) menthone 為酮類，沸點略低於 menthol。\n❌ (D) limonene 屬單萜烴，沸點最低，I 值最小。\n📚 出處：儀器分析，Kovats 保留指數"
+   "exp": "✅ (B) 在非極性管柱上 Kovats 保留指數主要隨沸點（分子量、極性）升高而增大；menthyl acetate 是 menthol 的乙酸酯，分子量與沸點都高於 menthol，故 I 值最大。\n❌ (A) β-pinene 屬單萜烴，沸點低於 menthol，I 值較小。\n❌ (C) menthone 為酮類，沸點略低於 menthol。\n❌ (D) limonene 屬單萜烴，沸點最低，I 值最小。\n📚 出處：儀器分析，Kovats 保留指數",
+   "fig": "img/q/109020_305_22_31.webp"
   },
   {
    "n": 32,
@@ -615,7 +617,8 @@ window.APP_EXAM_PAPERS['pha-109-1-ph2'] = {
     "sinalbin"
    ],
    "a": 3,
-   "exp": "✅ (D) 白芥子所含的 sinalbin 經黑芥子酶（myrosinase）水解後生成 p-hydroxybenzyl isothiocyanate。\n❌ (A) glucovanillic alcohol 不屬硫代葡萄糖苷類。\n❌ (B) salicin 是水楊醇的葡萄糖苷，水解產物為水楊醇。\n❌ (C) sinigrin 水解後生成的是 allyl isothiocyanate（黑芥子）。\n📚 出處：生藥學，硫代葡萄糖苷（glucosinolates）"
+   "exp": "✅ (D) 白芥子所含的 sinalbin 經黑芥子酶（myrosinase）水解後生成 p-hydroxybenzyl isothiocyanate。\n❌ (A) glucovanillic alcohol 不屬硫代葡萄糖苷類。\n❌ (B) salicin 是水楊醇的葡萄糖苷，水解產物為水楊醇。\n❌ (C) sinigrin 水解後生成的是 allyl isothiocyanate（黑芥子）。\n📚 出處：生藥學，硫代葡萄糖苷（glucosinolates）",
+   "fig": "img/q/109020_305_22_43.webp"
   },
   {
    "n": 44,
@@ -769,7 +772,8 @@ window.APP_EXAM_PAPERS['pha-109-1-ph2'] = {
     "flavonoid glycoside"
    ],
    "a": 3,
-   "exp": "✅ (D) astragalin（紫雲英苷）是山柰酚-3-O-葡萄糖苷，屬黃酮醇的糖苷，即黃酮類配醣體。\n❌ (A) 蒽醌苷的苷元為蒽醌骨架，與此不符。\n❌ (B) 二萜苷的苷元為 C20 萜類。\n❌ (C) 類固醇苷的苷元為環戊烷多氫菲骨架。\n📚 出處：中藥化學，黃酮類成分"
+   "exp": "✅ (D) astragalin（紫雲英苷）是山柰酚-3-O-葡萄糖苷，屬黃酮醇的糖苷，即黃酮類配醣體。\n❌ (A) 蒽醌苷的苷元為蒽醌骨架，與此不符。\n❌ (B) 二萜苷的苷元為 C20 萜類。\n❌ (C) 類固醇苷的苷元為環戊烷多氫菲骨架。\n📚 出處：中藥化學，黃酮類成分",
+   "fig": "img/q/109020_305_22_54.webp"
   },
   {
    "n": 55,
@@ -854,7 +858,8 @@ window.APP_EXAM_PAPERS['pha-109-1-ph2'] = {
     "ephedrine",
     "lobeline"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109020_305_22_60.webp"
   },
   {
    "n": 61,
@@ -1134,7 +1139,8 @@ window.APP_EXAM_PAPERS['pha-109-1-ph2'] = {
     "tropane"
    ],
    "a": 1,
-   "exp": "✅ (B) hernandine 屬阿朴啡（aporphine）類生物鹼，其母核由異喹啉（isoquinoline）與另一芳香環稠合而成，是烏藥、蓮等植物常見的骨架。\n❌ (A) 喹啉類的代表是奎寧。\n❌ (C) 吲哚類為色胺酸衍生的生物鹼。\n❌ (D) 托品烷類為顛茄、古柯所含的骨架。\n📚 出處：中藥化學，異喹啉生物鹼"
+   "exp": "✅ (B) hernandine 屬阿朴啡（aporphine）類生物鹼，其母核由異喹啉（isoquinoline）與另一芳香環稠合而成，是烏藥、蓮等植物常見的骨架。\n❌ (A) 喹啉類的代表是奎寧。\n❌ (C) 吲哚類為色胺酸衍生的生物鹼。\n❌ (D) 托品烷類為顛茄、古柯所含的骨架。\n📚 出處：中藥化學，異喹啉生物鹼",
+   "fig": "img/q/109020_305_22_80.webp"
   }
  ]
 };

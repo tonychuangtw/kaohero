@@ -235,7 +235,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raib006'] = {
     "abc*de+/+",
     "a+/*bc+de"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111070_805_1505_16.webp"
   },
   {
    "n": 17,

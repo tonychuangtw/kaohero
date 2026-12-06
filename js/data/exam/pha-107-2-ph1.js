@@ -313,7 +313,8 @@ window.APP_EXAM_PAPERS['pha-107-2-ph1'] = {
     "Chlorthalidone"
    ],
    "a": 1,
-   "exp": "✅ (B) 圖中位置 7 為集尿管，該處水的再吸收必須靠抗利尿激素（ADH／vasopressin）活化 V2 受體、使 aquaporin-2 水通道插入管腔膜才能進行。ADH 拮抗劑（tolvaptan、conivaptan 等 vaptan 類）阻斷此路徑，直接抑制水的再吸收，產生排水而不排鈉的利尿（aquaresis）。\n❌ (A) Spironolactone 在集尿管拮抗 aldosterone 受體，抑制的是 Na⁺ 再吸收與 K⁺ 排泄，水只是被動跟著鈉走。\n❌ (C) Amiloride 阻斷集尿管管腔膜的上皮鈉通道（ENaC），作用對象同樣是 Na⁺ 而非水通道。\n❌ (D) Chlorthalidone 屬 thiazide 類，作用於遠曲小管的 Na⁺-Cl⁻ 共同轉運體，與集尿管的水再吸收無關。\n📚 出處：腎小管各節段轉運與利尿劑作用部位；vasopressin V2 受體拮抗劑之 aquaresis 機轉，Katzung《Basic & Clinical Pharmacology》利尿劑章。"
+   "exp": "✅ (B) 圖中位置 7 為集尿管，該處水的再吸收必須靠抗利尿激素（ADH／vasopressin）活化 V2 受體、使 aquaporin-2 水通道插入管腔膜才能進行。ADH 拮抗劑（tolvaptan、conivaptan 等 vaptan 類）阻斷此路徑，直接抑制水的再吸收，產生排水而不排鈉的利尿（aquaresis）。\n❌ (A) Spironolactone 在集尿管拮抗 aldosterone 受體，抑制的是 Na⁺ 再吸收與 K⁺ 排泄，水只是被動跟著鈉走。\n❌ (C) Amiloride 阻斷集尿管管腔膜的上皮鈉通道（ENaC），作用對象同樣是 Na⁺ 而非水通道。\n❌ (D) Chlorthalidone 屬 thiazide 類，作用於遠曲小管的 Na⁺-Cl⁻ 共同轉運體，與集尿管的水再吸收無關。\n📚 出處：腎小管各節段轉運與利尿劑作用部位；vasopressin V2 受體拮抗劑之 aquaresis 機轉，Katzung《Basic & Clinical Pharmacology》利尿劑章。",
+   "fig": "img/q/107100_305_11_21.webp"
   },
   {
    "n": 22,

@@ -871,7 +871,8 @@ window.APP_EXAM_PAPERS['pt-104-2-pt5'] = {
     "闊筋膜張肌（tensor fascia lata）"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：坐在附輪圓椅上以腳跟向後撐地使椅向前滑行，動作主要由髖關節伸展帶動，負責髖伸的肌群為膕旁肌與臀大肌，故此動作主要訓練膕旁肌。\n❌ (A) 股四頭肌：主司膝伸直，此動作腳跟向後撐地主要為髖伸，非股四頭肌主導。\n❌ (C) 髖屈肌：此動作是髖伸而非髖屈。\n❌ (D) 闊筋膜張肌：主司髖屈曲、外展與內轉，非本動作主要訓練肌。\n📚 出處：骨科物理治療學「閉鎖鏈肌力訓練」；Kisner《Therapeutic Exercise》hip extensors訓練。"
+   "exp": "✅ (B) 說明：坐在附輪圓椅上以腳跟向後撐地使椅向前滑行，動作主要由髖關節伸展帶動，負責髖伸的肌群為膕旁肌與臀大肌，故此動作主要訓練膕旁肌。\n❌ (A) 股四頭肌：主司膝伸直，此動作腳跟向後撐地主要為髖伸，非股四頭肌主導。\n❌ (C) 髖屈肌：此動作是髖伸而非髖屈。\n❌ (D) 闊筋膜張肌：主司髖屈曲、外展與內轉，非本動作主要訓練肌。\n📚 出處：骨科物理治療學「閉鎖鏈肌力訓練」；Kisner《Therapeutic Exercise》hip extensors訓練。",
+   "fig": "img/q/104090_311_55_61.webp"
   },
   {
    "n": 62,
@@ -941,7 +942,8 @@ window.APP_EXAM_PAPERS['pt-104-2-pt5'] = {
     "屈 長肌（flexor hallucis longus）及伸 長肌（extensor hallucis longus）"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：脛骨前外側疼痛（anterolateral shin splints）涉及前側與外側肌群，主要為脛前肌（tibialis anterior）與伸𧿹長肌（extensor hallucis longus）等前腔室肌肉的反覆收縮與牽拉。\n❌ (A) 含脛後肌：脛後肌位於後腔室，與後內側脛痛（posteromedial shin splints）相關，非前外側。\n❌ (B) 脛後肌與屈𧿹長肌：兩者皆屬後腔室肌肉，對應後內側疼痛。\n❌ (D) 含屈𧿹長肌：屈𧿹長肌為後腔室肌肉，與前外側脛痛的解剖位置不符。\n📚 出處：骨科物理治療學「脛骨疼痛症候群（shin splints）」；前外側對應前腔室肌群。"
+   "exp": "✅ (C) 說明：脛骨前外側疼痛（anterolateral shin splints）涉及前側與外側肌群，主要為脛前肌（tibialis anterior）與伸𧿹長肌（extensor hallucis longus）等前腔室肌肉的反覆收縮與牽拉。\n❌ (A) 含脛後肌：脛後肌位於後腔室，與後內側脛痛（posteromedial shin splints）相關，非前外側。\n❌ (B) 脛後肌與屈𧿹長肌：兩者皆屬後腔室肌肉，對應後內側疼痛。\n❌ (D) 含屈𧿹長肌：屈𧿹長肌為後腔室肌肉，與前外側脛痛的解剖位置不符。\n📚 出處：骨科物理治療學「脛骨疼痛症候群（shin splints）」；前外側對應前腔室肌群。",
+   "fig": "img/q/104090_311_55_66.webp"
   },
   {
    "n": 67,

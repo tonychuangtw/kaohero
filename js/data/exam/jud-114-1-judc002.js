@@ -222,7 +222,8 @@ window.APP_EXAM_PAPERS['jud-114-1-judc002'] = {
     "丙",
     "丁"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/114120_301_0205_15.webp"
   },
   {
    "n": 16,

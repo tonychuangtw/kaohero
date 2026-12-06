@@ -617,7 +617,8 @@ window.APP_EXAM_PAPERS['pha-114-1-ph1'] = {
     "N-maleimidomethylcyclohexane-1-carboxylate linker"
    ],
    "a": 3,
-   "exp": "✅ (D) ado-trastuzumab emtansine 使用的是 SMCC 連接子（N-馬來醯亞胺甲基環己烷-1-羧酸酯），屬「不可切割型」——藥物必須等整個抗體被溶酶體降解後才釋出帶離胺酸的活性代謝物，因此血中安定性高、旁觀者效應低。\n❌ (A) 纈胺酸-瓜胺酸連接子是可被組織蛋白酶切斷的類型，用於 brentuximab vedotin。\n❌ (B) 腙鍵屬酸敏感型連接子，見於 gemtuzumab ozogamicin。\n❌ (C) 雙硫鍵屬麩胱甘肽敏感型，用於部分第一代抗體偶聯藥物。\n📚 出處：抗體偶聯藥物的連接子分類，藥物化學。"
+   "exp": "✅ (D) ado-trastuzumab emtansine 使用的是 SMCC 連接子（N-馬來醯亞胺甲基環己烷-1-羧酸酯），屬「不可切割型」——藥物必須等整個抗體被溶酶體降解後才釋出帶離胺酸的活性代謝物，因此血中安定性高、旁觀者效應低。\n❌ (A) 纈胺酸-瓜胺酸連接子是可被組織蛋白酶切斷的類型，用於 brentuximab vedotin。\n❌ (B) 腙鍵屬酸敏感型連接子，見於 gemtuzumab ozogamicin。\n❌ (C) 雙硫鍵屬麩胱甘肽敏感型，用於部分第一代抗體偶聯藥物。\n📚 出處：抗體偶聯藥物的連接子分類，藥物化學。",
+   "fig": "img/q/114020_305_0401_43.webp"
   },
   {
    "n": 44,
@@ -729,7 +730,8 @@ window.APP_EXAM_PAPERS['pha-114-1-ph1'] = {
     "temazepam"
    ],
    "a": 0,
-   "exp": "✅ (A) clonazepam 的 3 位是氫而非羥基；它必須先經肝臟代謝才排除。3 位帶羥基的苯二氮平類（lorazepam、oxazepam、temazepam）可直接進行葡萄糖醛酸接合，因此不受肝功能與老化影響。\n❌ (B) lorazepam 的 3 位帶羥基。\n❌ (C) oxazepam 同樣帶 3 位羥基，且本身就是 diazepam 的活性代謝物。\n❌ (D) temazepam 也具 3 位羥基。\n📚 出處：苯二氮平類的 3 位羥基與代謝途徑，藥物化學。"
+   "exp": "✅ (A) clonazepam 的 3 位是氫而非羥基；它必須先經肝臟代謝才排除。3 位帶羥基的苯二氮平類（lorazepam、oxazepam、temazepam）可直接進行葡萄糖醛酸接合，因此不受肝功能與老化影響。\n❌ (B) lorazepam 的 3 位帶羥基。\n❌ (C) oxazepam 同樣帶 3 位羥基，且本身就是 diazepam 的活性代謝物。\n❌ (D) temazepam 也具 3 位羥基。\n📚 出處：苯二氮平類的 3 位羥基與代謝途徑，藥物化學。",
+   "fig": "img/q/114020_305_0401_51.webp"
   },
   {
    "n": 52,
@@ -757,7 +759,8 @@ window.APP_EXAM_PAPERS['pha-114-1-ph1'] = {
     "butyl"
    ],
    "a": 2,
-   "exp": "✅ (C) brivaracetam 是在 levetiracetam 的吡咯烷酮環 4 位引入「正丙基」所得；這個疏水側鏈使它對突觸囊泡蛋白 SV2A 的親和力提高十倍以上，且進入腦部的速度更快。\n❌ (A) 甲基取代的親和力提升有限，不是 brivaracetam 的結構。\n❌ (B) 乙基同樣不符。\n❌ (D) 丁基側鏈過長，並非上市藥物的結構。\n📚 出處：SV2A 配體的構效關係，藥物化學。"
+   "exp": "✅ (C) brivaracetam 是在 levetiracetam 的吡咯烷酮環 4 位引入「正丙基」所得；這個疏水側鏈使它對突觸囊泡蛋白 SV2A 的親和力提高十倍以上，且進入腦部的速度更快。\n❌ (A) 甲基取代的親和力提升有限，不是 brivaracetam 的結構。\n❌ (B) 乙基同樣不符。\n❌ (D) 丁基側鏈過長，並非上市藥物的結構。\n📚 出處：SV2A 配體的構效關係，藥物化學。",
+   "fig": "img/q/114020_305_0401_53.webp"
   },
   {
    "n": 54,
@@ -931,7 +934,8 @@ window.APP_EXAM_PAPERS['pha-114-1-ph1'] = {
     "semaglutide"
    ],
    "a": 3,
-   "exp": "✅ (D) semaglutide 除了把易被 DPP-4 切斷的第 8 位丙胺酸換成 α-胺基異丁酸外，還在第 26 位接上長鏈的十八烷二酸並以間隔基連接，使它與白蛋白緊密結合，半衰期延長到約一週，可每週注射一次。\n❌ (A) exenatide 來自蜥蜴唾液的 exendin-4，半衰期約 2.4 小時，需一日兩次。\n❌ (B) liraglutide 接的是較短的十六碳棕櫚酸，半衰期約 13 小時，每日一次。\n❌ (C) lixisenatide 是 exendin-4 的衍生物，半衰期約 3 小時。\n📚 出處：GLP-1 類似物的結構修飾與半衰期延長策略，藥物化學。"
+   "exp": "✅ (D) semaglutide 除了把易被 DPP-4 切斷的第 8 位丙胺酸換成 α-胺基異丁酸外，還在第 26 位接上長鏈的十八烷二酸並以間隔基連接，使它與白蛋白緊密結合，半衰期延長到約一週，可每週注射一次。\n❌ (A) exenatide 來自蜥蜴唾液的 exendin-4，半衰期約 2.4 小時，需一日兩次。\n❌ (B) liraglutide 接的是較短的十六碳棕櫚酸，半衰期約 13 小時，每日一次。\n❌ (C) lixisenatide 是 exendin-4 的衍生物，半衰期約 3 小時。\n📚 出處：GLP-1 類似物的結構修飾與半衰期延長策略，藥物化學。",
+   "fig": "img/q/114020_305_0401_65.webp"
   },
   {
    "n": 66,
@@ -945,7 +949,8 @@ window.APP_EXAM_PAPERS['pha-114-1-ph1'] = {
     "(pyridin-3-yl)methyl"
    ],
    "a": 2,
-   "exp": "✅ (C) zoledronic acid 的側鏈是（咪唑-1-基）甲基，這個含兩個氮的雜環大幅提高它對法尼基焦磷酸合成酶的抑制力，使它成為效價最高的雙磷酸鹽。\n❌ (A) 胺丙基是 pamidronate 的側鏈。\n❌ (B) N,N-二甲胺乙基是 olpadronate 一類的側鏈。\n❌ (D) （吡啶-3-基）甲基是 risedronate 的側鏈。\n📚 出處：含氮雙磷酸鹽的側鏈與效價關係，藥物化學。"
+   "exp": "✅ (C) zoledronic acid 的側鏈是（咪唑-1-基）甲基，這個含兩個氮的雜環大幅提高它對法尼基焦磷酸合成酶的抑制力，使它成為效價最高的雙磷酸鹽。\n❌ (A) 胺丙基是 pamidronate 的側鏈。\n❌ (B) N,N-二甲胺乙基是 olpadronate 一類的側鏈。\n❌ (D) （吡啶-3-基）甲基是 risedronate 的側鏈。\n📚 出處：含氮雙磷酸鹽的側鏈與效價關係，藥物化學。",
+   "fig": "img/q/114020_305_0401_66.webp"
   },
   {
    "n": 67,
@@ -1133,7 +1138,8 @@ window.APP_EXAM_PAPERS['pha-114-1-ph1'] = {
     "C-21 與 C-23 dihydroxyl"
    ],
    "a": 0,
-   "exp": "✅ (A) rifamycin 類的抗菌活性取決於 C-1 與 C-8 的兩個酚羥基（連同 C-21、C-23 羥基構成的空間排列）；這對二酚可與細菌 DNA 依賴性 RNA 聚合酶 β 次單元中的鋅離子螯合，把酵素鎖死而阻斷轉錄。\n❌ (B) C-4 位並非此類藥物的關鍵藥效基團。\n❌ (C) C-15 的醯胺是連接安莎鏈與萘核的部分，不直接參與金屬配位。\n❌ (D) C-21 與 C-23 的羥基雖對維持活性構型重要，但與鋅離子直接結合的是 C-1、C-8 二酚。\n📚 出處：Rifamycin 類的構效關係，藥物化學。"
+   "exp": "✅ (A) rifamycin 類的抗菌活性取決於 C-1 與 C-8 的兩個酚羥基（連同 C-21、C-23 羥基構成的空間排列）；這對二酚可與細菌 DNA 依賴性 RNA 聚合酶 β 次單元中的鋅離子螯合，把酵素鎖死而阻斷轉錄。\n❌ (B) C-4 位並非此類藥物的關鍵藥效基團。\n❌ (C) C-15 的醯胺是連接安莎鏈與萘核的部分，不直接參與金屬配位。\n❌ (D) C-21 與 C-23 的羥基雖對維持活性構型重要，但與鋅離子直接結合的是 C-1、C-8 二酚。\n📚 出處：Rifamycin 類的構效關係，藥物化學。",
+   "fig": "img/q/114020_305_0401_79.webp"
   },
   {
    "n": 80,

@@ -863,7 +863,8 @@ window.APP_EXAM_PAPERS['vet-102-2-vet1'] = {
     "海綿樣腦病（spongiform encephalopathy）",
     "肉芽腫性腦炎（granulomatous encephalitis）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102100_307_11_61.webp"
   },
   {
    "n": 62,

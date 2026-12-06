@@ -82,7 +82,8 @@ window.APP_EXAM_PAPERS['den-109-1-dent3'] = {
     "近心側根管（mesial canal）",
     "遠心側根管（distal canal）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109020_304_33_5.webp"
   },
   {
    "n": 6,
@@ -109,7 +110,8 @@ window.APP_EXAM_PAPERS['den-109-1-dent3'] = {
     "半脫位（subluxation）",
     "震盪（concussion）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109020_304_33_7.webp"
   },
   {
    "n": 8,
@@ -490,7 +492,8 @@ window.APP_EXAM_PAPERS['den-109-1-dent3'] = {
     "軸壁（axial wall）"
    ],
    "a": 3,
-   "exp": "✅ (D) 軸壁是位於鄰接盒型底部、與牙齒長軸平行的內壁，它完全位在齒質內部，不與外部牙齒表面相連。\n❌ (A) 頰側壁向外延伸到頰側的牙齒表面，與表面相連。\n❌ (B) 遠心壁（咬合部分的遠心界）同樣延伸到咬合面表面。\n❌ (C) 牙齦壁向外延伸到鄰接面的牙齦側表面。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry，窩洞術語章節"
+   "exp": "✅ (D) 軸壁是位於鄰接盒型底部、與牙齒長軸平行的內壁，它完全位在齒質內部，不與外部牙齒表面相連。\n❌ (A) 頰側壁向外延伸到頰側的牙齒表面，與表面相連。\n❌ (B) 遠心壁（咬合部分的遠心界）同樣延伸到咬合面表面。\n❌ (C) 牙齦壁向外延伸到鄰接面的牙齦側表面。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry，窩洞術語章節",
+   "fig": "img/q/109020_304_33_34.webp"
   },
   {
    "n": 35,
@@ -589,7 +592,8 @@ window.APP_EXAM_PAPERS['den-109-1-dent3'] = {
     "切端牙釉質邊緣可製備斜面（bevel），增強複合樹脂固位"
    ],
    "a": 1,
-   "exp": "✅ (B) 錯誤在此。三級（修復性）牙本質的小管排列不規則、礦化不均，混合層品質差，與複合樹脂的鍵結強度反而「低於」正常牙本質。\n❌ (A) 正確。深層齒頸部病灶接近髓腔時，術前應先做牙髓活性測試。\n❌ (C) 正確。橫向刷牙力量過大是齒頸部磨耗（abrasion）的常見成因。\n❌ (D) 正確。在切端的牙釉質邊緣做斜面可增加酸蝕面積與樹脂突長度，提升固位與封閉。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry，齒頸部病灶修復章節"
+   "exp": "✅ (B) 錯誤在此。三級（修復性）牙本質的小管排列不規則、礦化不均，混合層品質差，與複合樹脂的鍵結強度反而「低於」正常牙本質。\n❌ (A) 正確。深層齒頸部病灶接近髓腔時，術前應先做牙髓活性測試。\n❌ (C) 正確。橫向刷牙力量過大是齒頸部磨耗（abrasion）的常見成因。\n❌ (D) 正確。在切端的牙釉質邊緣做斜面可增加酸蝕面積與樹脂突長度，提升固位與封閉。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry，齒頸部病灶修復章節",
+   "fig": "img/q/109020_304_33_41.webp"
   },
   {
    "n": 42,
@@ -701,7 +705,8 @@ window.APP_EXAM_PAPERS['den-109-1-dent3'] = {
     "深度應小於 1 mm"
    ],
    "a": 3,
-   "exp": "✅ (D) 錯誤在此。牙髓壁上的溝（slot）深度應達約 1 mm，太淺無法提供有效的固位阻力；「小於 1 mm」的敘述不正確。\n❌ (A) 正確。加做牙髓壁溝可明顯提高鑄造體的固位性。\n❌ (B) 正確。169 號鎢鋼車針是製備此溝的常用器械。\n❌ (C) 正確。頰舌向的寬度約 2 mm。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry，鑄造嵌體窩洞製備章節"
+   "exp": "✅ (D) 錯誤在此。牙髓壁上的溝（slot）深度應達約 1 mm，太淺無法提供有效的固位阻力；「小於 1 mm」的敘述不正確。\n❌ (A) 正確。加做牙髓壁溝可明顯提高鑄造體的固位性。\n❌ (B) 正確。169 號鎢鋼車針是製備此溝的常用器械。\n❌ (C) 正確。頰舌向的寬度約 2 mm。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry，鑄造嵌體窩洞製備章節",
+   "fig": "img/q/109020_304_33_49.webp"
   },
   {
    "n": 50,

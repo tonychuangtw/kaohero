@@ -126,7 +126,8 @@ window.APP_EXAM_PAPERS['pt-102-2-pt1'] = {
     "小趾外展肌（Abductor digiti minimi）"
    ],
    "a": 1,
-   "exp": "✅ (B) 蚓狀肌（lumbricals）起於趾長屈肌肌腱，第1蚓狀肌起於內側肌腱，其餘起於其他肌腱分叉處。\n❌ (A) 蹠方肌（quadratus plantae）起於跟骨，不是趾長屈肌肌腱。\n❌ (C) 趾外展肌（abductor hallucis）起於跟骨內側，非趾長屈肌肌腱。\n❌ (D) 小趾外展肌起於跟骨與蹠骨底，非趾長屈肌肌腱。\n📚 出處：Gray's Anatomy for Students，足底肌群（lumbricals 起點）"
+   "exp": "✅ (B) 蚓狀肌（lumbricals）起於趾長屈肌肌腱，第1蚓狀肌起於內側肌腱，其餘起於其他肌腱分叉處。\n❌ (A) 蹠方肌（quadratus plantae）起於跟骨，不是趾長屈肌肌腱。\n❌ (C) 趾外展肌（abductor hallucis）起於跟骨內側，非趾長屈肌肌腱。\n❌ (D) 小趾外展肌起於跟骨與蹠骨底，非趾長屈肌肌腱。\n📚 出處：Gray's Anatomy for Students，足底肌群（lumbricals 起點）",
+   "fig": "img/q/102100_309_11_8.webp"
   },
   {
    "n": 9,
@@ -812,7 +813,8 @@ window.APP_EXAM_PAPERS['pt-102-2-pt1'] = {
     "屈趾長肌（flexor digitorum longus）"
    ],
    "a": 1,
-   "exp": "✅ (B) 膝屈曲 90 度時腓腸肌（跨膝）處於縮短狀態、產生踝蹠屈力量降低；比目魚肌不跨膝，仍能有效蹠屈，故貢獻最大。\n❌ (A) 腓腸肌跨膝，屈膝時長度縮短、力量下降，貢獻不若比目魚肌。\n❌ (C) 屈 長肌主屈大拇趾、輔助蹠屈，力量貢獻小。\n❌ (D) 屈趾長肌主屈趾，蹠屈貢獻亦小。\n📚 出處：Kendall 肌肉功能；踝蹠屈肌在膝屈曲下之力量分析（比目魚肌為主要蹠屈肌）"
+   "exp": "✅ (B) 膝屈曲 90 度時腓腸肌（跨膝）處於縮短狀態、產生踝蹠屈力量降低；比目魚肌不跨膝，仍能有效蹠屈，故貢獻最大。\n❌ (A) 腓腸肌跨膝，屈膝時長度縮短、力量下降，貢獻不若比目魚肌。\n❌ (C) 屈 長肌主屈大拇趾、輔助蹠屈，力量貢獻小。\n❌ (D) 屈趾長肌主屈趾，蹠屈貢獻亦小。\n📚 出處：Kendall 肌肉功能；踝蹠屈肌在膝屈曲下之力量分析（比目魚肌為主要蹠屈肌）",
+   "fig": "img/q/102100_309_11_57.webp"
   },
   {
    "n": 58,
@@ -854,7 +856,8 @@ window.APP_EXAM_PAPERS['pt-102-2-pt1'] = {
     "①②③"
    ],
    "a": 1,
-   "exp": "✅ (B) 大趾蹠趾關節背屈會繃緊足底筋膜（windlass mechanism），足部旋前（pronation）使內側縱弓塌陷、足底筋膜被拉長，故①③使張力增加。\n❌ (A) 小腿外轉屬小腿骨旋轉，不直接拉長足底筋膜，故②不成立。\n❌ (C) ②不直接作用於足底筋膜，故僅②③不正確。\n❌ (D) ②不直接使足底筋膜張力增加，故三項全選錯誤。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，足部 windlass mechanism 與足弓支撐"
+   "exp": "✅ (B) 大趾蹠趾關節背屈會繃緊足底筋膜（windlass mechanism），足部旋前（pronation）使內側縱弓塌陷、足底筋膜被拉長，故①③使張力增加。\n❌ (A) 小腿外轉屬小腿骨旋轉，不直接拉長足底筋膜，故②不成立。\n❌ (C) ②不直接作用於足底筋膜，故僅②③不正確。\n❌ (D) ②不直接使足底筋膜張力增加，故三項全選錯誤。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，足部 windlass mechanism 與足弓支撐",
+   "fig": "img/q/102100_309_11_60.webp"
   },
   {
    "n": 61,

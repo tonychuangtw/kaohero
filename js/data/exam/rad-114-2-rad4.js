@@ -1120,12 +1120,14 @@ window.APP_EXAM_PAPERS['rad-114-2-rad4'] = {
    "type": "single",
    "q": "下列何者最適合用於影像中「點」（isolated points）的偵測？",
    "o": [
-    "A.",
-    "B.",
-    "C.",
-    "D."
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/114090_309_0603_79.webp",
+   "needfig": true
   },
   {
    "n": 80,

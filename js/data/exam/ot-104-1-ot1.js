@@ -644,7 +644,8 @@ window.APP_EXAM_PAPERS['ot-104-1-ot1'] = {
     "無法判斷"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：200 mM NaCl約為400 mOsm，高於血漿300 mOsm，屬高張溶液，水由紅血球內滲出，短期內紅血球體積變小（皺縮）。\n❌ (A) 變大需處於低張溶液。\n❌ (C) 不變需為等張溶液（約150 mM NaCl）。\n❌ (D) 依滲透壓即可判斷，非無法判斷。\n📚 出處：Guyton《Textbook of Medical Physiology》滲透與體液平衡章節。"
+   "exp": "✅ (B) 說明：200 mM NaCl約為400 mOsm，高於血漿300 mOsm，屬高張溶液，水由紅血球內滲出，短期內紅血球體積變小（皺縮）。\n❌ (A) 變大需處於低張溶液。\n❌ (C) 不變需為等張溶液（約150 mM NaCl）。\n❌ (D) 依滲透壓即可判斷，非無法判斷。\n📚 出處：Guyton《Textbook of Medical Physiology》滲透與體液平衡章節。",
+   "fig": "img/q/104020_305_11_45.webp"
   },
   {
    "n": 46,

@@ -266,7 +266,8 @@ window.APP_EXAM_PAPERS['den-110-2-dent4'] = {
     "惡性小唾液腺腫瘤"
    ],
    "a": 3,
-   "exp": "✅ (D) 長期服用抗骨質疏鬆藥物、拔牙後兩個月傷口不癒合——這個病史組合最該想到的是藥物相關的顎骨壞死（以及續發的口鼻竇相通與惡性變化）；原發性的惡性小唾液腺腫瘤與這段病史毫無關聯，機率最低。\n❌ (A) 長期不癒合的潰瘍仍須排除鱗狀細胞癌。\n❌ (B) 顎骨壞死是這個病史下最直接的推論。\n❌ (C) 上顎拔牙後的骨壞死很容易造成口腔與鼻竇相通。\n📚 出處：AAOMS Position Paper on MRONJ。"
+   "exp": "✅ (D) 長期服用抗骨質疏鬆藥物、拔牙後兩個月傷口不癒合——這個病史組合最該想到的是藥物相關的顎骨壞死（以及續發的口鼻竇相通與惡性變化）；原發性的惡性小唾液腺腫瘤與這段病史毫無關聯，機率最低。\n❌ (A) 長期不癒合的潰瘍仍須排除鱗狀細胞癌。\n❌ (B) 顎骨壞死是這個病史下最直接的推論。\n❌ (C) 上顎拔牙後的骨壞死很容易造成口腔與鼻竇相通。\n📚 出處：AAOMS Position Paper on MRONJ。",
+   "fig": "img/q/110100_304_44_18.webp"
   },
   {
    "n": 19,
@@ -577,7 +578,8 @@ window.APP_EXAM_PAPERS['den-110-2-dent4'] = {
     "小唾液腺結石"
    ],
    "a": 1,
-   "exp": "✅ (B) 硬腭後方突然出現的深潰瘍、有明確的局部缺血誘因（麻醉注射）、又發生在糖尿病與吸菸這類血流不良的病人身上——這是壞死性涎腺變生的典型情境，它會在數週內自行癒合。\n❌ (A) 謝格連氏症候群造成的是乾燥與腺體腫大，不是單一潰瘍。\n❌ (C) 鱗狀細胞癌的潰瘍邊緣硬而外翻，且不會在數週內自癒；本例的病史與病理型態不符。\n❌ (D) 小唾液腺結石極為罕見，也不會造成這樣的大潰瘍。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Necrotizing sialometaplasia）。"
+   "exp": "✅ (B) 硬腭後方突然出現的深潰瘍、有明確的局部缺血誘因（麻醉注射）、又發生在糖尿病與吸菸這類血流不良的病人身上——這是壞死性涎腺變生的典型情境，它會在數週內自行癒合。\n❌ (A) 謝格連氏症候群造成的是乾燥與腺體腫大，不是單一潰瘍。\n❌ (C) 鱗狀細胞癌的潰瘍邊緣硬而外翻，且不會在數週內自癒；本例的病史與病理型態不符。\n❌ (D) 小唾液腺結石極為罕見，也不會造成這樣的大潰瘍。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Necrotizing sialometaplasia）。",
+   "fig": "img/q/110100_304_44_40.webp"
   },
   {
    "n": 41,
@@ -787,7 +789,8 @@ window.APP_EXAM_PAPERS['den-110-2-dent4'] = {
     "submental vertex view",
     "oblique view"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110100_304_44_55.webp"
   },
   {
    "n": 56,
@@ -800,7 +803,8 @@ window.APP_EXAM_PAPERS['den-110-2-dent4'] = {
     "compressive fracture",
     "comminuted fracture"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110100_304_44_55.webp"
   },
   {
    "n": 57,
@@ -957,7 +961,8 @@ window.APP_EXAM_PAPERS['den-110-2-dent4'] = {
     "浦茲-詹賀症候群（Peutz-Jeghers syndrome）"
    ],
    "a": 0,
-   "exp": "✅ (A) 中年人「缺牙」求診，片子上卻看到大量埋在骨內的多生齒與滯留的乳牙——這是鎖骨顱骨發育不全的招牌影像，病人往往一輩子都以為自己「牙齒長不出來」。\n❌ (B) 外胚層發育異常是先天「少牙或無牙」，骨內不會有一堆多生齒。\n❌ (C) 牙骨質骨發育不良是根尖區的鈣化病灶，不影響牙齒萌出。\n❌ (D) 浦茲-詹賀症候群的特徵是黏膜色素斑與腸道息肉。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Cleidocranial dysplasia）。"
+   "exp": "✅ (A) 中年人「缺牙」求診，片子上卻看到大量埋在骨內的多生齒與滯留的乳牙——這是鎖骨顱骨發育不全的招牌影像，病人往往一輩子都以為自己「牙齒長不出來」。\n❌ (B) 外胚層發育異常是先天「少牙或無牙」，骨內不會有一堆多生齒。\n❌ (C) 牙骨質骨發育不良是根尖區的鈣化病灶，不影響牙齒萌出。\n❌ (D) 浦茲-詹賀症候群的特徵是黏膜色素斑與腸道息肉。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Cleidocranial dysplasia）。",
+   "fig": "img/q/110100_304_44_67.webp"
   },
   {
    "n": 68,
@@ -1015,7 +1020,8 @@ window.APP_EXAM_PAPERS['den-110-2-dent4'] = {
     "此X光影像為sagittal tomogram of TMJ"
    ],
    "a": 2,
-   "exp": "✅ (C) 骨刺（osteophyte）加上關節腔內游離體，是顳顎關節退化性關節病（osteoarthritis／DJD）的典型組合；bifid condyle 指髁頭先天分裂為雙頭的發育異常，與退化無關，故此敘述錯誤。\n❌ (A) 髁頭因退化性重塑在前緣增生出的尖狀骨贅即為 osteophyte，是 DJD 判讀重點之一。\n❌ (B) 自關節面剝落、游離於關節腔內的鈣化小體，臨床俗稱 joint mouse（關節鼠），敘述正確。\n❌ (D) 顳顎關節的骨性變化常以矢狀斷層攝影評估，可完整呈現髁頭與關節結節的側面輪廓，與該影像相符。\n📚 出處：White & Pharoah, Oral Radiology: Principles and Interpretation（顳顎關節：degenerative joint disease；髁頭發育異常 bifid condyle）。"
+   "exp": "✅ (C) 骨刺（osteophyte）加上關節腔內游離體，是顳顎關節退化性關節病（osteoarthritis／DJD）的典型組合；bifid condyle 指髁頭先天分裂為雙頭的發育異常，與退化無關，故此敘述錯誤。\n❌ (A) 髁頭因退化性重塑在前緣增生出的尖狀骨贅即為 osteophyte，是 DJD 判讀重點之一。\n❌ (B) 自關節面剝落、游離於關節腔內的鈣化小體，臨床俗稱 joint mouse（關節鼠），敘述正確。\n❌ (D) 顳顎關節的骨性變化常以矢狀斷層攝影評估，可完整呈現髁頭與關節結節的側面輪廓，與該影像相符。\n📚 出處：White & Pharoah, Oral Radiology: Principles and Interpretation（顳顎關節：degenerative joint disease；髁頭發育異常 bifid condyle）。",
+   "fig": "img/q/110100_304_44_71.webp"
   },
   {
    "n": 72,

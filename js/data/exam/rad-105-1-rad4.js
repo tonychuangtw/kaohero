@@ -855,7 +855,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad4'] = {
     "距離測量失誤假影（range ambiguity）",
     "鏡像假影（mirror image artifact）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105020_309_44_60.webp"
   },
   {
    "n": 61,

@@ -125,7 +125,8 @@ window.APP_EXAM_PAPERS['den-110-2-dent2'] = {
     "纖維瘤病（fibromatosis）"
    ],
    "a": 1,
-   "exp": "✅ (B) 長期配戴不密合義齒的病人，腭部黏膜受慢性刺激後長出一片鵝卵石樣的紅色小顆粒——這就是炎性乳頭狀增生，常合併念珠菌感染。\n❌ (A) 壞死性涎腺變生是腭部突然出現的深潰瘍，外形完全不同。\n❌ (C) 纖維上皮息肉是單一的帶蒂腫塊。\n❌ (D) 纖維瘤病是侵襲性的梭形細胞增生，罕見於腭部黏膜。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Inflammatory papillary hyperplasia）。"
+   "exp": "✅ (B) 長期配戴不密合義齒的病人，腭部黏膜受慢性刺激後長出一片鵝卵石樣的紅色小顆粒——這就是炎性乳頭狀增生，常合併念珠菌感染。\n❌ (A) 壞死性涎腺變生是腭部突然出現的深潰瘍，外形完全不同。\n❌ (C) 纖維上皮息肉是單一的帶蒂腫塊。\n❌ (D) 纖維瘤病是侵襲性的梭形細胞增生，罕見於腭部黏膜。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Inflammatory papillary hyperplasia）。",
+   "fig": "img/q/110101_303_22_8.webp"
   },
   {
    "n": 9,
@@ -264,7 +265,8 @@ window.APP_EXAM_PAPERS['den-110-2-dent2'] = {
     "腺狀齒源性囊腫（glandular odontogenic cyst）",
     "牙齦囊腫（gingival cyst）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/110101_303_22_18.webp"
   },
   {
    "n": 19,
@@ -292,7 +294,8 @@ window.APP_EXAM_PAPERS['den-110-2-dent2'] = {
     "globulomaxillary cyst"
    ],
    "a": 3,
-   "exp": "✅ (D) 球上顎囊腫並非獨立的疾病實體，WHO 分類早已將其刪除，該區域的透射影實際上多為根尖囊腫或牙源性角化囊腫，因此最不可能被列為鑑別診斷。\n❌ (A) 根尖囊腫是顎骨最常見的透射性病變，只要對應牙齒牙髓壞死就必須列入鑑別。\n❌ (B) 側方牙周囊腫源自牙周韌帶內殘留上皮，位於牙根側面、界線清楚，是合理的鑑別項目。\n❌ (C) 牙源性角化囊腫可發生於顎骨任何部位並模仿各種囊腫影像，是必列的鑑別診斷。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Odontogenic Cysts and Tumors：globulomaxillary cyst 已不被視為獨立病變）。"
+   "exp": "✅ (D) 球上顎囊腫並非獨立的疾病實體，WHO 分類早已將其刪除，該區域的透射影實際上多為根尖囊腫或牙源性角化囊腫，因此最不可能被列為鑑別診斷。\n❌ (A) 根尖囊腫是顎骨最常見的透射性病變，只要對應牙齒牙髓壞死就必須列入鑑別。\n❌ (B) 側方牙周囊腫源自牙周韌帶內殘留上皮，位於牙根側面、界線清楚，是合理的鑑別項目。\n❌ (C) 牙源性角化囊腫可發生於顎骨任何部位並模仿各種囊腫影像，是必列的鑑別診斷。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Odontogenic Cysts and Tumors：globulomaxillary cyst 已不被視為獨立病變）。",
+   "fig": "img/q/110101_303_22_20.webp"
   },
   {
    "n": 21,
@@ -306,7 +309,8 @@ window.APP_EXAM_PAPERS['den-110-2-dent2'] = {
     "全身性紅斑性狼瘡（systemic lupus erythematosus）"
    ],
    "a": 2,
-   "exp": "✅ (C) 增生性疣狀白斑呈現的是粗糙、隆起的疣狀白斑塊，而不是雙側對稱的細白網紋——它的外觀與病灶分布都與本例不符，是最不可能的診斷。\n❌ (A) 移植體抗宿主疾病的口腔表現正是苔癬樣的白色網紋。\n❌ (B) 雙側頰黏膜的白色網紋就是扁平苔癬的教科書描述。\n❌ (D) 紅斑性狼瘡的口腔病灶也呈苔癬樣的放射狀白紋。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Lichenoid lesions）。"
+   "exp": "✅ (C) 增生性疣狀白斑呈現的是粗糙、隆起的疣狀白斑塊，而不是雙側對稱的細白網紋——它的外觀與病灶分布都與本例不符，是最不可能的診斷。\n❌ (A) 移植體抗宿主疾病的口腔表現正是苔癬樣的白色網紋。\n❌ (B) 雙側頰黏膜的白色網紋就是扁平苔癬的教科書描述。\n❌ (D) 紅斑性狼瘡的口腔病灶也呈苔癬樣的放射狀白紋。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Lichenoid lesions）。",
+   "fig": "img/q/110101_303_22_21.webp"
   },
   {
    "n": 22,
@@ -446,7 +450,8 @@ window.APP_EXAM_PAPERS['den-110-2-dent2'] = {
     "彈性係數（elastic modulus）"
    ],
    "a": 2,
-   "exp": "✅ (C) 應力應變曲線上「彈性段以下的三角形面積」代表材料在彈性範圍內能吸收並完全釋放的能量，也就是回彈力——矯正線需要的正是這項性質。\n❌ (A) 韌性是整條曲線（含塑性段）下的總面積。\n❌ (B) 剛性由曲線的斜率表示，不是面積。\n❌ (D) 彈性係數同樣是斜率而非面積。\n📚 出處：Anusavice, Phillips' Science of Dental Materials, 13th ed.（Resilience）。"
+   "exp": "✅ (C) 應力應變曲線上「彈性段以下的三角形面積」代表材料在彈性範圍內能吸收並完全釋放的能量，也就是回彈力——矯正線需要的正是這項性質。\n❌ (A) 韌性是整條曲線（含塑性段）下的總面積。\n❌ (B) 剛性由曲線的斜率表示，不是面積。\n❌ (D) 彈性係數同樣是斜率而非面積。\n📚 出處：Anusavice, Phillips' Science of Dental Materials, 13th ed.（Resilience）。",
+   "fig": "img/q/110101_303_22_31.webp"
   },
   {
    "n": 32,

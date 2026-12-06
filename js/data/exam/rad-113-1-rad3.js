@@ -531,7 +531,8 @@ window.APP_EXAM_PAPERS['rad-113-1-rad3'] = {
     "RF center frequency tuning",
     "signal uniformity"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/113020_309_33_37.webp"
   },
   {
    "n": 38,

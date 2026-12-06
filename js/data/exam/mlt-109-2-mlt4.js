@@ -573,7 +573,8 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt4'] = {
     "4和5"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Ouchterlony 雙向擴散中，來自相同來源的檢體所含抗原相同，會與中央抗血清在等距離處形成完全融合（identity）的沉澱線，由圖示知 1 與 2 呈完全融合線，最可能同源。\n❌ (B) 3 與 4 在圖中呈交叉或部分融合（non-identity/partial identity），抗原不完全相同。\n❌ (C) 5 與 6 呈交叉沉澱線，代表抗原不同，非同源。\n❌ (D) 4 與 5 沉澱線互不融合，抗原相異，非同源。\n📚 出處：臨床血清免疫學檢驗技術免疫擴散試驗章節（Ouchterlony double diffusion 之 identity/non-identity 判讀）；Janeway's Immunobiology 抗原抗體反應章節。"
+   "exp": "✅ (A) 說明：Ouchterlony 雙向擴散中，來自相同來源的檢體所含抗原相同，會與中央抗血清在等距離處形成完全融合（identity）的沉澱線，由圖示知 1 與 2 呈完全融合線，最可能同源。\n❌ (B) 3 與 4 在圖中呈交叉或部分融合（non-identity/partial identity），抗原不完全相同。\n❌ (C) 5 與 6 呈交叉沉澱線，代表抗原不同，非同源。\n❌ (D) 4 與 5 沉澱線互不融合，抗原相異，非同源。\n📚 出處：臨床血清免疫學檢驗技術免疫擴散試驗章節（Ouchterlony double diffusion 之 identity/non-identity 判讀）；Janeway's Immunobiology 抗原抗體反應章節。",
+   "fig": "img/q/109100_308_66_40.webp"
   },
   {
    "n": 41,

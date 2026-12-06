@@ -687,7 +687,8 @@ window.APP_EXAM_PAPERS['rad-104-1-rad4'] = {
     "反褶假影（aliasing artifact）",
     "串擾假影（cross-talk artifact）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104020_308_44_48.webp"
   },
   {
    "n": 49,

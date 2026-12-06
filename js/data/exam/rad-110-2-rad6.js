@@ -577,12 +577,14 @@ window.APP_EXAM_PAPERS['rad-110-2-rad6'] = {
    "type": "single",
    "q": "核醫藥物 Tc-DTPA 可用於測量腎絲球過濾率，DTPA 的分子結構為下列何者？",
    "o": [
-    "A.",
-    "B.",
-    "C.",
-    "D."
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/110100_309_66_41.webp",
+   "needfig": true
   },
   {
    "n": 42,

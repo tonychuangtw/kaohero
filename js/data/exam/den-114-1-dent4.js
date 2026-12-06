@@ -266,7 +266,8 @@ window.APP_EXAM_PAPERS['den-114-1-dent4'] = {
     "後牙向前傾斜分力"
    ],
    "a": 2,
-   "exp": "✅ (C) 牙冠「黏著」固定後三個月才出現的植體周圍炎，加上咬合正常，最典型的原因就是黏著劑被擠進齦下後沒有清乾淨——殘留的黏著劑成為生物膜的溫床，臨床上是黏著式植體贋復物最常見的併發症。\n❌ (A) 檢查已確認沒有咬合異常，可排除過度負荷。\n❌ (B) 邊緣不密合造成的多是慢性的漸進變化，不會在黏著後三個月急性表現出出血化膿。\n❌ (D) 後牙傾斜產生的分力同樣屬於咬合負荷的問題，本例已排除。\n📚 出處：Lindhe, Clinical Periodontology and Implant Dentistry, 7th ed.（Peri-implantitis：excess cement）。"
+   "exp": "✅ (C) 牙冠「黏著」固定後三個月才出現的植體周圍炎，加上咬合正常，最典型的原因就是黏著劑被擠進齦下後沒有清乾淨——殘留的黏著劑成為生物膜的溫床，臨床上是黏著式植體贋復物最常見的併發症。\n❌ (A) 檢查已確認沒有咬合異常，可排除過度負荷。\n❌ (B) 邊緣不密合造成的多是慢性的漸進變化，不會在黏著後三個月急性表現出出血化膿。\n❌ (D) 後牙傾斜產生的分力同樣屬於咬合負荷的問題，本例已排除。\n📚 出處：Lindhe, Clinical Periodontology and Implant Dentistry, 7th ed.（Peri-implantitis：excess cement）。",
+   "fig": "img/q/114020_304_0204_18.webp"
   },
   {
    "n": 19,
@@ -912,7 +913,8 @@ window.APP_EXAM_PAPERS['den-114-1-dent4'] = {
     "此一構造之厚度與牙齒承受之咬合力有關"
    ],
    "a": 0,
-   "exp": "✅ (A) 箭頭所指為圍繞牙根的緻密白線，其放射線影像學名稱是硬骨板（lamina dura）；篩狀板（cribriform plate）是它在組織學上的名稱，兩者分屬不同命名系統，故此敘述錯誤。\n❌ (B) 硬骨板在影像上是否清晰，取決於 X 光行進方向與該處皮質骨板厚度的相對關係。\n❌ (C) X 光束若未與牙根長軸保持適當角度，硬骨板影像會因投影重疊而變模糊。\n❌ (D) 硬骨板屬功能性齒槽骨，承受較大咬合力的牙齒其硬骨板會增厚。\n📚 出處：White & Pharoah, Oral Radiology, 8th ed.（Normal radiographic anatomy：lamina dura）。"
+   "exp": "✅ (A) 箭頭所指為圍繞牙根的緻密白線，其放射線影像學名稱是硬骨板（lamina dura）；篩狀板（cribriform plate）是它在組織學上的名稱，兩者分屬不同命名系統，故此敘述錯誤。\n❌ (B) 硬骨板在影像上是否清晰，取決於 X 光行進方向與該處皮質骨板厚度的相對關係。\n❌ (C) X 光束若未與牙根長軸保持適當角度，硬骨板影像會因投影重疊而變模糊。\n❌ (D) 硬骨板屬功能性齒槽骨，承受較大咬合力的牙齒其硬骨板會增厚。\n📚 出處：White & Pharoah, Oral Radiology, 8th ed.（Normal radiographic anatomy：lamina dura）。",
+   "fig": "img/q/114020_304_0204_64.webp"
   },
   {
    "n": 65,

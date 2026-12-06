@@ -113,7 +113,8 @@ window.APP_EXAM_PAPERS['ot-106-2-ot6'] = {
     "蚓狀肌（lumbricales）"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：圖示為檢測屈指淺肌（FDS）的標準方法，施測者固定個案欲測手指的近端指節（PIP）以外之手指，請個案彎曲該指之 PIP 關節，若能主動彎曲即表示 FDS 功能正常，用以與屈指深肌（FDP）區別。\n❌ (B) 屈指深肌（FDP）的檢測是固定 PIP 關節後請個案彎曲遠端指節（DIP）關節，與圖示固定方式不同。\n❌ (C) 掌長肌（PL）的檢測是請個案握拳並屈腕，觀察手腕掌側是否有肌腱隆起，非手指屈曲測試。\n❌ (D) 蚓狀肌（lumbricales）主要負責 MCP 屈曲合併 IP 伸直，檢測方式與圖示的 PIP 屈曲測試不同。\n📚 出處：職能治療技術學「手部肌腱評估」；屈指淺肌與屈指深肌之鑑別檢測法（Bunnell test / FDS-FDP differential test）。"
+   "exp": "✅ (A) 說明：圖示為檢測屈指淺肌（FDS）的標準方法，施測者固定個案欲測手指的近端指節（PIP）以外之手指，請個案彎曲該指之 PIP 關節，若能主動彎曲即表示 FDS 功能正常，用以與屈指深肌（FDP）區別。\n❌ (B) 屈指深肌（FDP）的檢測是固定 PIP 關節後請個案彎曲遠端指節（DIP）關節，與圖示固定方式不同。\n❌ (C) 掌長肌（PL）的檢測是請個案握拳並屈腕，觀察手腕掌側是否有肌腱隆起，非手指屈曲測試。\n❌ (D) 蚓狀肌（lumbricales）主要負責 MCP 屈曲合併 IP 伸直，檢測方式與圖示的 PIP 屈曲測試不同。\n📚 出處：職能治療技術學「手部肌腱評估」；屈指淺肌與屈指深肌之鑑別檢測法（Bunnell test / FDS-FDP differential test）。",
+   "fig": "img/q/106100_312_66_7.webp"
   },
   {
    "n": 8,
@@ -982,7 +983,8 @@ window.APP_EXAM_PAPERS['ot-106-2-ot6'] = {
     "Trigger finger"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Swan-neck deformity 表現為近端指間關節過度伸展、遠端指間關節屈曲，外觀如天鵝頸，符合圖示標記。\n❌ (A) Boutonniere deformity 是近端指間關節屈曲、遠端指間關節過度伸展，形態相反。\n❌ (C) Mallet finger 僅表現遠端指間關節伸展不能而呈下垂，不涉及近端指間關節過度伸展。\n❌ (D) Trigger finger 為手指屈曲時卡住、需彈開，屬屈肌腱腱鞘問題，非關節變形。\n📚 出處：手部變形評估「Swan-neck deformity」之關節形態特徵。"
+   "exp": "✅ (B) 說明：Swan-neck deformity 表現為近端指間關節過度伸展、遠端指間關節屈曲，外觀如天鵝頸，符合圖示標記。\n❌ (A) Boutonniere deformity 是近端指間關節屈曲、遠端指間關節過度伸展，形態相反。\n❌ (C) Mallet finger 僅表現遠端指間關節伸展不能而呈下垂，不涉及近端指間關節過度伸展。\n❌ (D) Trigger finger 為手指屈曲時卡住、需彈開，屬屈肌腱腱鞘問題，非關節變形。\n📚 出處：手部變形評估「Swan-neck deformity」之關節形態特徵。",
+   "fig": "img/q/106100_312_66_69.webp"
   },
   {
    "n": 70,

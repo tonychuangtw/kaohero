@@ -223,7 +223,8 @@ window.APP_EXAM_PAPERS['den-103-2-dent6'] = {
     "concrescence"
    ],
    "a": 1,
-   "exp": "✅ (B) 單一牙胚企圖分裂但未完全分開，形成兩個牙冠共用一個牙髓腔，牙齒總數不減，稱為雙生齒（gemination）。\n❌ (A) 融合齒是兩個牙胚合併，牙齒總數會少一顆。\n❌ (C) 多生齒指的是牙齒數目過多，與此形態無關。\n❌ (D) 牙骨質結合只在牙根的牙骨質相連，牙冠與牙髓腔各自獨立。\n📚 出處：Neville, Oral and Maxillofacial Pathology，牙齒發育異常章節"
+   "exp": "✅ (B) 單一牙胚企圖分裂但未完全分開，形成兩個牙冠共用一個牙髓腔，牙齒總數不減，稱為雙生齒（gemination）。\n❌ (A) 融合齒是兩個牙胚合併，牙齒總數會少一顆。\n❌ (C) 多生齒指的是牙齒數目過多，與此形態無關。\n❌ (D) 牙骨質結合只在牙根的牙骨質相連，牙冠與牙髓腔各自獨立。\n📚 出處：Neville, Oral and Maxillofacial Pathology，牙齒發育異常章節",
+   "fig": "img/q/103090_302_66_15.webp"
   },
   {
    "n": 16,
@@ -278,7 +279,8 @@ window.APP_EXAM_PAPERS['den-103-2-dent6'] = {
     "Angle Class I with anterior crossbite",
     "Angle Class II with anterior crossbite"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103090_302_66_19.webp"
   },
   {
    "n": 20,
@@ -529,7 +531,8 @@ window.APP_EXAM_PAPERS['den-103-2-dent6'] = {
     "齒中齒（dens invaginatus）",
     "黏合齒（gemination）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/103090_302_66_37.webp"
   },
   {
    "n": 38,

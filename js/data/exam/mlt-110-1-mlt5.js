@@ -1025,7 +1025,8 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt5'] = {
     "GGGGTTGGGT"
    ],
    "a": 2,
-   "exp": "✅ (C) 焦磷酸定序依序加入核苷酸，圖中訊號峰對應之序列為AGGGGTGGCTTTGGGGTTG，故選C。\n❌ (A) AGTGCTGTG與圖譜峰型不符。\n❌ (B) AGTCAGTCAGTCAGTCAG為重複序列，與圖譜不合。\n❌ (D) GGGGTTGGGT與圖譜不符。\n📚 出處：醫學分子檢驗學－焦磷酸定序（pyrosequencing）原理與圖譜判讀（本題需搭配題圖）"
+   "exp": "✅ (C) 焦磷酸定序依序加入核苷酸，圖中訊號峰對應之序列為AGGGGTGGCTTTGGGGTTG，故選C。\n❌ (A) AGTGCTGTG與圖譜峰型不符。\n❌ (B) AGTCAGTCAGTCAGTCAG為重複序列，與圖譜不合。\n❌ (D) GGGGTTGGGT與圖譜不符。\n📚 出處：醫學分子檢驗學－焦磷酸定序（pyrosequencing）原理與圖譜判讀（本題需搭配題圖）",
+   "fig": "img/q/110020_308_33_72.webp"
   },
   {
    "n": 73,

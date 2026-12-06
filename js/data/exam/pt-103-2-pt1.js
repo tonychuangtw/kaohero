@@ -69,7 +69,8 @@ window.APP_EXAM_PAPERS['pt-103-2-pt1'] = {
     "趾內收肌（Adductor hallucis）"
    ],
    "a": 1,
-   "exp": "✅ (B) 蹠內神經（medial plantar nerve）支配趾短屈肌、外展拇趾肌、屈拇趾短肌及第一蟲狀肌，趾短屈肌為其代表目標肌。\n❌ (A) 蹠方肌由蹠外神經（lateral plantar nerve）支配。\n❌ (C) 小趾短屈肌由蹠外神經支配。\n❌ (D) 趾內收肌由蹠外神經支配。\n📚 出處：Moore's Clinically Oriented Anatomy，足底神經支配（medial vs lateral plantar nerve）"
+   "exp": "✅ (B) 蹠內神經（medial plantar nerve）支配趾短屈肌、外展拇趾肌、屈拇趾短肌及第一蟲狀肌，趾短屈肌為其代表目標肌。\n❌ (A) 蹠方肌由蹠外神經（lateral plantar nerve）支配。\n❌ (C) 小趾短屈肌由蹠外神經支配。\n❌ (D) 趾內收肌由蹠外神經支配。\n📚 出處：Moore's Clinically Oriented Anatomy，足底神經支配（medial vs lateral plantar nerve）",
+   "fig": "img/q/103090_309_11_4.webp"
   },
   {
    "n": 5,
@@ -629,7 +630,8 @@ window.APP_EXAM_PAPERS['pt-103-2-pt1'] = {
     "主動離心收縮之張力"
    ],
    "a": 0,
-   "exp": "✅ (A) 因題目附圖無法讀取，僅能就等長收縮長度－張力圖的標準知識判斷：A與B之間位於張力下降的左側（縮短端），代表肌肉在過度縮短時無法產生最大主動張力，即主動不足（active insufficiency）。\n❌ (B) 被動不足指肌肉過度縮短時無法再縮短的現象，描述的是動作受限而非圖形下降段。\n❌ (C) 被動牽拉之張力為圖中隨長度增加而上升的被動曲線，不是A-B段的主動張力下降。\n❌ (D) 離心收縮產生張力大於等長收縮，不會呈現張力下降。\n📚 出處：Neumann《Kinesiology of the Musculoskeletal System》肌肉長度－張力關係（active insufficiency）"
+   "exp": "✅ (A) 因題目附圖無法讀取，僅能就等長收縮長度－張力圖的標準知識判斷：A與B之間位於張力下降的左側（縮短端），代表肌肉在過度縮短時無法產生最大主動張力，即主動不足（active insufficiency）。\n❌ (B) 被動不足指肌肉過度縮短時無法再縮短的現象，描述的是動作受限而非圖形下降段。\n❌ (C) 被動牽拉之張力為圖中隨長度增加而上升的被動曲線，不是A-B段的主動張力下降。\n❌ (D) 離心收縮產生張力大於等長收縮，不會呈現張力下降。\n📚 出處：Neumann《Kinesiology of the Musculoskeletal System》肌肉長度－張力關係（active insufficiency）",
+   "fig": "img/q/103090_309_11_44.webp"
   },
   {
    "n": 45,
@@ -771,7 +773,8 @@ window.APP_EXAM_PAPERS['pt-103-2-pt1'] = {
     "IV"
    ],
    "a": 0,
-   "exp": "✅ (A) 因題目附圖無法讀取，依照股骨近端小樑排列的標準知識，外展肌群（臀中肌、臀小肌）拉力最大處會形成張力性小樑束，對應圖中標示I之位置，故選A。\n❌ (B) II通常對應壓力性小樑束，承受體重壓力而非外展肌張力。\n❌ (C) III對應壓力性小樑，非外展肌拉力。\n❌ (D) IV對應張力性小樑之外側束，但主要與髂脛束張力有關。\n📚 出處：Neumann《Kinesiology of the Musculoskeletal System》髖關節股骨小樑系統（trabecular system）"
+   "exp": "✅ (A) 因題目附圖無法讀取，依照股骨近端小樑排列的標準知識，外展肌群（臀中肌、臀小肌）拉力最大處會形成張力性小樑束，對應圖中標示I之位置，故選A。\n❌ (B) II通常對應壓力性小樑束，承受體重壓力而非外展肌張力。\n❌ (C) III對應壓力性小樑，非外展肌拉力。\n❌ (D) IV對應張力性小樑之外側束，但主要與髂脛束張力有關。\n📚 出處：Neumann《Kinesiology of the Musculoskeletal System》髖關節股骨小樑系統（trabecular system）",
+   "fig": "img/q/103090_309_11_54.webp"
   },
   {
    "n": 55,
@@ -813,7 +816,8 @@ window.APP_EXAM_PAPERS['pt-103-2-pt1'] = {
     "外翻足（pes valgus），伸趾長肌（extensor digitorum longus）與伸 長肌（extensorhallucis longus）"
    ],
    "a": 3,
-   "exp": "✅ (D) 外翻足（pes valgus）主要因腓骨肌群麻痺或脛前肌過度作用所致，並非伸趾長肌與伸拇長肌麻痺，故配對錯誤。\n❌ (A) 脛前肌麻痺造成垂足，正確。\n❌ (B) 腓長肌與腓短肌麻痺造成內翻足，正確。\n❌ (C) 腓腸肌與比目魚肌麻痺造成仰趾足，正確。\n📚 出處：Kisner & Colby《Therapeutic Exercise》常見足部畸形與肌力不平衡"
+   "exp": "✅ (D) 外翻足（pes valgus）主要因腓骨肌群麻痺或脛前肌過度作用所致，並非伸趾長肌與伸拇長肌麻痺，故配對錯誤。\n❌ (A) 脛前肌麻痺造成垂足，正確。\n❌ (B) 腓長肌與腓短肌麻痺造成內翻足，正確。\n❌ (C) 腓腸肌與比目魚肌麻痺造成仰趾足，正確。\n📚 出處：Kisner & Colby《Therapeutic Exercise》常見足部畸形與肌力不平衡",
+   "fig": "img/q/103090_309_11_57.webp"
   },
   {
    "n": 58,

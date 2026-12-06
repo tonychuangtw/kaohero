@@ -1080,7 +1080,8 @@ window.APP_EXAM_PAPERS['pt-107-2-pt1'] = {
     "2"
    ],
    "void": true,
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107100_311_11_76.webp"
   },
   {
    "n": 77,

@@ -550,12 +550,14 @@ window.APP_EXAM_PAPERS['aud-115-2-aud5'] = {
    "type": "single",
    "q": "下列眼動測試結果，何者顯示該患者跳視（saccade）結果異常？",
    "o": [
-    "A.",
-    "B.",
-    "C.",
-    "D."
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/115100_106_0605_39.webp",
+   "needfig": true
   },
   {
    "n": 40,

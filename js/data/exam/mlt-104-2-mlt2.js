@@ -857,7 +857,8 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt2'] = {
     "重新採檢，送檢時全程冰浴，保持檢體持續混合"
    ],
    "a": 1,
-   "exp": "✅ (B) 血液抹片見血小板衛星現象（platelet satellitism），即血小板環繞於嗜中性球周圍，是 EDTA 依賴性假性血小板低下；應改用含 citrate 抗凝劑採血管重抽以獲得正確血小板數。\n❌ (A) EDTA 造成體外血小板凝集，血液抹片反而會低估血小板數，無法確認 30,000/µL 之真實數值。\n❌ (C) 抹片為血小板衛星現象，並非瘧原蟲感染，不需傳染病通報。\n❌ (D) 冰浴與持續混合並非 EDTA 假性血小板低下之處理方式，反而應改用 citrate 管重抽。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods，Platelet 檢驗章；EDTA-dependent pseudothrombocytopenia / platelet satellitism。"
+   "exp": "✅ (B) 血液抹片見血小板衛星現象（platelet satellitism），即血小板環繞於嗜中性球周圍，是 EDTA 依賴性假性血小板低下；應改用含 citrate 抗凝劑採血管重抽以獲得正確血小板數。\n❌ (A) EDTA 造成體外血小板凝集，血液抹片反而會低估血小板數，無法確認 30,000/µL 之真實數值。\n❌ (C) 抹片為血小板衛星現象，並非瘧原蟲感染，不需傳染病通報。\n❌ (D) 冰浴與持續混合並非 EDTA 假性血小板低下之處理方式，反而應改用 citrate 管重抽。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods，Platelet 檢驗章；EDTA-dependent pseudothrombocytopenia / platelet satellitism。",
+   "fig": "img/q/104090_308_22_60.webp"
   },
   {
    "n": 61,
@@ -1067,7 +1068,8 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt2'] = {
     "B35"
    ],
    "a": 3,
-   "exp": "✅ (D) 本題依家庭 HLA 分型表推算，①對應的 B 抗原應為 B35；移植選配以單倍型遺傳為原則，由家族成員分型可推得患者缺失之 B35。\n❌ (A) B7 不符表中單倍型組合推論。\n❌ (B) B8 不符推論。\n❌ (C) B13 不符推論。\n📚 出處：AABB Technical Manual HLA 遺傳與移植選配章節。"
+   "exp": "✅ (D) 本題依家庭 HLA 分型表推算，①對應的 B 抗原應為 B35；移植選配以單倍型遺傳為原則，由家族成員分型可推得患者缺失之 B35。\n❌ (A) B7 不符表中單倍型組合推論。\n❌ (B) B8 不符推論。\n❌ (C) B13 不符推論。\n📚 出處：AABB Technical Manual HLA 遺傳與移植選配章節。",
+   "fig": "img/q/104090_308_22_75.webp"
   },
   {
    "n": 76,
@@ -1123,7 +1125,8 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt2'] = {
     "reticulocytosis"
    ],
    "a": 1,
-   "exp": "✅ (B) 圖中紅血球呈錢幣串狀（rouleaux formation）排列，為血漿中球蛋白或纖維蛋白原增加使紅血球聚集的正常？異常型態。\n❌ (A) Pelger-Huët anomaly 為嗜中性球核分葉不良，非紅血球形態。\n❌ (C) Alder-Reilly anomaly 為白血球顆粒異常。\n❌ (D) reticulocytosis 為網狀紅血球增多，非紅血球排列型態。\n📚 出處：Hematology 教科書紅血球形態學章節 rouleaux formation。"
+   "exp": "✅ (B) 圖中紅血球呈錢幣串狀（rouleaux formation）排列，為血漿中球蛋白或纖維蛋白原增加使紅血球聚集的正常？異常型態。\n❌ (A) Pelger-Huët anomaly 為嗜中性球核分葉不良，非紅血球形態。\n❌ (C) Alder-Reilly anomaly 為白血球顆粒異常。\n❌ (D) reticulocytosis 為網狀紅血球增多，非紅血球排列型態。\n📚 出處：Hematology 教科書紅血球形態學章節 rouleaux formation。",
+   "fig": "img/q/104090_308_22_79.webp"
   },
   {
    "n": 80,
@@ -1137,7 +1140,8 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt2'] = {
     "diffuse large B cell lymphoma"
    ],
    "a": 0,
-   "exp": "✅ (A) 承上題之 rouleaux formation，最常出現於 multiple myeloma，因骨髓瘤蛋白（M 蛋白）增加使紅血球呈錢幣串狀排列。\n❌ (B) AML 不會典型引起 rouleaux。\n❌ (C) ALL 不會典型引起 rouleaux。\n❌ (D) DLBCL 以淋巴結侵犯為主，非 rouleaux 典型表現。\n📚 出處：Hematology 教科書 rouleaux formation 與 multiple myeloma 章節。"
+   "exp": "✅ (A) 承上題之 rouleaux formation，最常出現於 multiple myeloma，因骨髓瘤蛋白（M 蛋白）增加使紅血球呈錢幣串狀排列。\n❌ (B) AML 不會典型引起 rouleaux。\n❌ (C) ALL 不會典型引起 rouleaux。\n❌ (D) DLBCL 以淋巴結侵犯為主，非 rouleaux 典型表現。\n📚 出處：Hematology 教科書 rouleaux formation 與 multiple myeloma 章節。",
+   "fig": "img/q/104090_308_22_79.webp"
   }
  ]
 };

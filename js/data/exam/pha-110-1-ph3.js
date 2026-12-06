@@ -153,7 +153,8 @@ window.APP_EXAM_PAPERS['pha-110-1-ph3'] = {
     "methylparaben"
    ],
    "a": 3,
-   "exp": "✅ (D) methylparaben（與 propylparaben）是對羥苯甲酸酯類，為本處方中的抗微生物防腐劑，兩者常合併使用以擴大抗菌譜。\n❌ (A) 山梨醇溶液在此作為甜味與潤濕、助懸劑。\n❌ (B) 糖漿提供甜味與增稠。\n❌ (C) 甘油作為潤濕劑與保濕劑。\n📚 出處：Ansel's Pharmaceutical Dosage Forms，懸液劑處方設計"
+   "exp": "✅ (D) methylparaben（與 propylparaben）是對羥苯甲酸酯類，為本處方中的抗微生物防腐劑，兩者常合併使用以擴大抗菌譜。\n❌ (A) 山梨醇溶液在此作為甜味與潤濕、助懸劑。\n❌ (B) 糖漿提供甜味與增稠。\n❌ (C) 甘油作為潤濕劑與保濕劑。\n📚 出處：Ansel's Pharmaceutical Dosage Forms，懸液劑處方設計",
+   "fig": "img/q/110020_305_33_10.webp"
   },
   {
    "n": 11,

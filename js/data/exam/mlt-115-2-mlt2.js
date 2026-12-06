@@ -267,7 +267,8 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt2'] = {
     "siderotic granules"
    ],
    "a": 0,
-   "exp": "✅ (A) 圖中箭頭所指為紅血球內多個細小、分散的嗜鹼性藍色顆粒，為 basophilic stippling（嗜鹼性點彩），常見於鉛中毒、海洋性貧血及 RNA 代謝異常。\n❌ (B) Heinz bodies 為變性血色素，需 supravital stain（如 crystal violet）才能看到，Giemsa 下不可見。\n❌ (C) Howell-Jolly bodies 為單一、圓形、深紫色的核殘餘物，形態與散布顆粒不同。\n❌ (D) siderotic granules（Pappenheimer bodies）為鐵顆粒，需 Perls 染色確認，Giemsa 下與嗜鹼性點彩不易區分但分布偏周邊且較粗。\n📚 出處：周邊血液抹片 RBC 包涵體形態鑑別（basophilic stippling、Howell-Jolly、Heinz bodies）。"
+   "exp": "✅ (A) 圖中箭頭所指為紅血球內多個細小、分散的嗜鹼性藍色顆粒，為 basophilic stippling（嗜鹼性點彩），常見於鉛中毒、海洋性貧血及 RNA 代謝異常。\n❌ (B) Heinz bodies 為變性血色素，需 supravital stain（如 crystal violet）才能看到，Giemsa 下不可見。\n❌ (C) Howell-Jolly bodies 為單一、圓形、深紫色的核殘餘物，形態與散布顆粒不同。\n❌ (D) siderotic granules（Pappenheimer bodies）為鐵顆粒，需 Perls 染色確認，Giemsa 下與嗜鹼性點彩不易區分但分布偏周邊且較粗。\n📚 出處：周邊血液抹片 RBC 包涵體形態鑑別（basophilic stippling、Howell-Jolly、Heinz bodies）。",
+   "fig": "img/q/115090_308_0501_18.webp"
   },
   {
    "n": 19,
@@ -900,7 +901,8 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt2'] = {
     "DEL 表現型"
    ],
    "a": 1,
-   "exp": "✅ (B) 弱 D 與 DEL 都是 Rh 陽性的變異表現型，血清定型（以抗 D 抗體測紅血球）仍會呈陽性反應，只有真正缺乏 D 抗原者才可能為 Rh 陰性。題目問「最不可能」，故選 Rh 陽性。\n❌ (A) 若孕婦紅血球不帶 D 抗原即為 Rh 陰性，屬可能結果。\n❌ (C) 弱 D 只是 D 抗原表現量減少，仍屬 Rh 陽性，也可能出現。\n❌ (D) DEL 表現型帶有極微量 D 抗原，仍常被歸為 Rh 陽性，也可能出現。\n📚 出處：血庫學 Rh 血型系統（D 抗原變異型：weak D、partial D、DEL）"
+   "exp": "✅ (B) 弱 D 與 DEL 都是 Rh 陽性的變異表現型，血清定型（以抗 D 抗體測紅血球）仍會呈陽性反應，只有真正缺乏 D 抗原者才可能為 Rh 陰性。題目問「最不可能」，故選 Rh 陽性。\n❌ (A) 若孕婦紅血球不帶 D 抗原即為 Rh 陰性，屬可能結果。\n❌ (C) 弱 D 只是 D 抗原表現量減少，仍屬 Rh 陽性，也可能出現。\n❌ (D) DEL 表現型帶有極微量 D 抗原，仍常被歸為 Rh 陽性，也可能出現。\n📚 出處：血庫學 Rh 血型系統（D 抗原變異型：weak D、partial D、DEL）",
+   "fig": "img/q/115090_308_0501_63.webp"
   },
   {
    "n": 64,
@@ -1110,7 +1112,8 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt2'] = {
     "thrombotic thrombocytopenic purpura"
    ],
    "a": 2,
-   "exp": "✅ (C) 病人有貧血、MCV 偏大、尿色暗（血紅素尿）、DAT 顯示 IgG 陽性且補體弱陽性、抹片見許多 micro-spherocytes，為典型溫型自體免疫溶血性貧血（warm AIHA），故選 C。\n❌ (A) 冷凝集素疾病 DAT 以補體（C3d）陽性為主、IgG 多為陰性，抹片見紅血球凝集而非 micro-spherocytes。\n❌ (B) 溶血性尿毒症候群以血小板低下、腎衰竭、碎裂紅血球為主，DAT 陰性。\n❌ (D) TTP 以血小板低下、神經症狀、碎裂紅血球為主，DAT 陰性。\n📚 出處：臨床血液學溫型自體免疫溶血性貧血之診斷（DAT IgG 陽性、micro-spherocytes）"
+   "exp": "✅ (C) 病人有貧血、MCV 偏大、尿色暗（血紅素尿）、DAT 顯示 IgG 陽性且補體弱陽性、抹片見許多 micro-spherocytes，為典型溫型自體免疫溶血性貧血（warm AIHA），故選 C。\n❌ (A) 冷凝集素疾病 DAT 以補體（C3d）陽性為主、IgG 多為陰性，抹片見紅血球凝集而非 micro-spherocytes。\n❌ (B) 溶血性尿毒症候群以血小板低下、腎衰竭、碎裂紅血球為主，DAT 陰性。\n❌ (D) TTP 以血小板低下、神經症狀、碎裂紅血球為主，DAT 陰性。\n📚 出處：臨床血液學溫型自體免疫溶血性貧血之診斷（DAT IgG 陽性、micro-spherocytes）",
+   "fig": "img/q/115090_308_0501_78.webp"
   },
   {
    "n": 79,

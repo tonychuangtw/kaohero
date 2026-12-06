@@ -142,7 +142,8 @@ window.APP_EXAM_PAPERS['den-113-2-dent3'] = {
     "牙髓在當時外傷應已壞死，只是未發生感染，觀察即可"
    ],
    "a": 0,
-   "exp": "✅ (A) 這是外傷後牙髓管鈣化閉鎖（pulp canal obliteration）的典型表現：牙冠轉為黃褐色、電髓測試因鈣化阻隔而無反應、X 光可見根管腔變窄甚至消失。此類牙多數牙髓仍存活，日後發生根尖病灶的比率低，臨床無症狀時定期追蹤觀察即可。\n❌ (B) 窩洞測試須在無麻醉下磨開健康齒質，屬破壞性檢查，對無症狀、僅需追蹤的牙不應施行。\n❌ (C) 鈣化本身不是根管治療的適應症；預防性治療因根管難尋反而提高穿孔與失敗風險，應待出現症狀或根尖病灶再處理。\n❌ (D) 若牙髓在受傷當時即壞死，根管腔不會持續鈣化變窄，變色也多偏灰黑，與本例不符。\n📚 出處：IADT 牙外傷處置指引（Luxation injuries 的追蹤）；Cohen's Pathways of the Pulp, 12th ed.（Pulp canal obliteration）。"
+   "exp": "✅ (A) 這是外傷後牙髓管鈣化閉鎖（pulp canal obliteration）的典型表現：牙冠轉為黃褐色、電髓測試因鈣化阻隔而無反應、X 光可見根管腔變窄甚至消失。此類牙多數牙髓仍存活，日後發生根尖病灶的比率低，臨床無症狀時定期追蹤觀察即可。\n❌ (B) 窩洞測試須在無麻醉下磨開健康齒質，屬破壞性檢查，對無症狀、僅需追蹤的牙不應施行。\n❌ (C) 鈣化本身不是根管治療的適應症；預防性治療因根管難尋反而提高穿孔與失敗風險，應待出現症狀或根尖病灶再處理。\n❌ (D) 若牙髓在受傷當時即壞死，根管腔不會持續鈣化變窄，變色也多偏灰黑，與本例不符。\n📚 出處：IADT 牙外傷處置指引（Luxation injuries 的追蹤）；Cohen's Pathways of the Pulp, 12th ed.（Pulp canal obliteration）。",
+   "fig": "img/q/113090_304_33_9.webp"
   },
   {
    "n": 10,
@@ -450,7 +451,8 @@ window.APP_EXAM_PAPERS['den-113-2-dent3'] = {
     "特異性（specificity）是指A區域除以（A+B）區域"
    ],
    "a": 3,
-   "exp": "✅ (D) 特異性問的是「真正沒病的人當中，被正確判為陰性的比例」，公式是 D／(B＋D)；A／(A＋B) 算出來的是陽性預測值，不是特異性，所以這句錯誤。\n❌ (A) 敘述正確：B 是實際無病卻被測為陽性者，即偽陽性。\n❌ (B) 敘述正確：D 是實際無病且測為陰性者，即真陰性。\n❌ (C) 敘述正確：敏感性是有病者當中被測出陽性的比例，即 A／(A＋C)。\n📚 出處：Gordis, Epidemiology, 6th ed.（Sensitivity, specificity and predictive values）。"
+   "exp": "✅ (D) 特異性問的是「真正沒病的人當中，被正確判為陰性的比例」，公式是 D／(B＋D)；A／(A＋B) 算出來的是陽性預測值，不是特異性，所以這句錯誤。\n❌ (A) 敘述正確：B 是實際無病卻被測為陽性者，即偽陽性。\n❌ (B) 敘述正確：D 是實際無病且測為陰性者，即真陰性。\n❌ (C) 敘述正確：敏感性是有病者當中被測出陽性的比例，即 A／(A＋C)。\n📚 出處：Gordis, Epidemiology, 6th ed.（Sensitivity, specificity and predictive values）。",
+   "fig": "img/q/113090_304_33_31.webp"
   },
   {
    "n": 32,
@@ -519,7 +521,8 @@ window.APP_EXAM_PAPERS['den-113-2-dent3'] = {
     "③：Jaws",
     "④：Beak"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/113090_304_33_36.webp"
   },
   {
    "n": 37,

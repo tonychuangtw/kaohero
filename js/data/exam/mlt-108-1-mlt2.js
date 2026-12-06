@@ -419,7 +419,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
     "AB型分泌型"
    ],
    "a": 3,
-   "exp": "✅ (D) 唾液試驗由分泌型個體（Se 基因）分泌 H、A、B 物質於唾液。受檢者唾液呈現 A 及 B 物質，且紅血球為 AB 型，表示為 AB 型分泌型。\n❌ (A) 唾液試驗若為不分泌型則測不到血型物質，但本例有測到 A、B 物質，故非不分泌型。\n❌ (B) 若為不分泌型不會測到血型物質，選項與結果矛盾。\n❌ (C) 檢驗結果明確可判讀，無須重作。\n📚 出處：AABB Technical Manual ABO 與分泌型章節；secretor status 與唾液血型物質。"
+   "exp": "✅ (D) 唾液試驗由分泌型個體（Se 基因）分泌 H、A、B 物質於唾液。受檢者唾液呈現 A 及 B 物質，且紅血球為 AB 型，表示為 AB 型分泌型。\n❌ (A) 唾液試驗若為不分泌型則測不到血型物質，但本例有測到 A、B 物質，故非不分泌型。\n❌ (B) 若為不分泌型不會測到血型物質，選項與結果矛盾。\n❌ (C) 檢驗結果明確可判讀，無須重作。\n📚 出處：AABB Technical Manual ABO 與分泌型章節；secretor status 與唾液血型物質。",
+   "fig": "img/q/108030_308_22_29.webp"
   },
   {
    "n": 30,
@@ -433,7 +434,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
     "篩檢細胞1與2之反應價數不同，表⽰病⼈⼀定有兩種或以上之不規則抗體"
    ],
    "a": 2,
-   "exp": "✅ (C) 輸血前抗體篩檢若呈陽性且反應價數低、無溶血跡象，常為臨床意義不明確的異體抗體（如低效價、常溫反應性抗體）。選項 C 敘述與此類反應相符。\n❌ (A) 冷型自體抗體通常呈現 panagglutination，包含自體對照陽性，單由篩檢細胞無法直接認定。\n❌ (B) 溫型自體抗體多造成 DAT 陽性與溶血，題目未提供此證據。\n❌ (D) 兩篩檢細胞反應價數不同，只表示抗體對不同抗原表現細胞反應差異，不能斷定一定有兩種以上不規則抗體。\n📚 出處：AABB Technical Manual 抗體篩檢與鑑定章節；臨床意義不明確抗體之判讀。"
+   "exp": "✅ (C) 輸血前抗體篩檢若呈陽性且反應價數低、無溶血跡象，常為臨床意義不明確的異體抗體（如低效價、常溫反應性抗體）。選項 C 敘述與此類反應相符。\n❌ (A) 冷型自體抗體通常呈現 panagglutination，包含自體對照陽性，單由篩檢細胞無法直接認定。\n❌ (B) 溫型自體抗體多造成 DAT 陽性與溶血，題目未提供此證據。\n❌ (D) 兩篩檢細胞反應價數不同，只表示抗體對不同抗原表現細胞反應差異，不能斷定一定有兩種以上不規則抗體。\n📚 出處：AABB Technical Manual 抗體篩檢與鑑定章節；臨床意義不明確抗體之判讀。",
+   "fig": "img/q/108030_308_22_30.webp"
   },
   {
    "n": 31,
@@ -601,7 +603,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
     "Megaloblastic anemia (Liu’s stain)，Megaloblasts (Peroxidase stain)"
    ],
    "a": 1,
-   "exp": "✅ (B) 兩張圖分別呈現紅血球生成異常（dyserythropoiesis）與環鐵芽細胞（sideroblasts）。Dyserythropoiesis 在 Liu's stain 可見核碎裂、雙核、胞質與核發育不同步；iron stain 中環鐵芽細胞為骨髓造血異常（如 MDS）的特徵。\n❌ (A) 漿細胞增多（plasmacytosis）見於多發性骨髓瘤等，圖中並非以漿細胞為主，且第二圖非單純 sideroblasts 描述。\n❌ (C) 急性前髓性白血病（APL）以 promyelocyte 為主，peroxidase 呈強陽性，與第一圖所見不符。\n❌ (D) 巨紅芽性貧血用 Liu's stain 可見巨紅芽細胞，但 megaloblast 不會以 peroxidase stain 呈現。\n📚 出處：血液學骨髓形態學；Liu's stain 與 iron stain 判讀，MDS 之 ring sideroblasts。"
+   "exp": "✅ (B) 兩張圖分別呈現紅血球生成異常（dyserythropoiesis）與環鐵芽細胞（sideroblasts）。Dyserythropoiesis 在 Liu's stain 可見核碎裂、雙核、胞質與核發育不同步；iron stain 中環鐵芽細胞為骨髓造血異常（如 MDS）的特徵。\n❌ (A) 漿細胞增多（plasmacytosis）見於多發性骨髓瘤等，圖中並非以漿細胞為主，且第二圖非單純 sideroblasts 描述。\n❌ (C) 急性前髓性白血病（APL）以 promyelocyte 為主，peroxidase 呈強陽性，與第一圖所見不符。\n❌ (D) 巨紅芽性貧血用 Liu's stain 可見巨紅芽細胞，但 megaloblast 不會以 peroxidase stain 呈現。\n📚 出處：血液學骨髓形態學；Liu's stain 與 iron stain 判讀，MDS 之 ring sideroblasts。",
+   "fig": "img/q/108030_308_22_42.webp"
   },
   {
    "n": 43,
@@ -979,7 +982,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
     "④凝⾎檢查 aPTT"
    ],
    "a": 2,
-   "exp": "✅ (C) PFA-100 closure time在血小板減少症與A型血友病的比較最不恰當。PFA-100對vWD及血小板功能異常敏感，但對A型血友病（FVIII缺乏）通常正常或僅輕微延長，無法有效區分兩者；血小板減少症則可能延長。故此項作為鑑別依據最不合適。\n❌ (A) 臨床表現（黏膜出血 vs 深部關節肌肉出血）具鑑別價值。\n❌ (B) Bleeding time在血小板減少時延長，在A型血友病通常正常，可區分。\n❌ (D) aPTT在A型血友病延長，在血小板減少症正常，具鑑別價值。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods 止血檢驗章節；PFA-100的適應症與限制。"
+   "exp": "✅ (C) PFA-100 closure time在血小板減少症與A型血友病的比較最不恰當。PFA-100對vWD及血小板功能異常敏感，但對A型血友病（FVIII缺乏）通常正常或僅輕微延長，無法有效區分兩者；血小板減少症則可能延長。故此項作為鑑別依據最不合適。\n❌ (A) 臨床表現（黏膜出血 vs 深部關節肌肉出血）具鑑別價值。\n❌ (B) Bleeding time在血小板減少時延長，在A型血友病通常正常，可區分。\n❌ (D) aPTT在A型血友病延長，在血小板減少症正常，具鑑別價值。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods 止血檢驗章節；PFA-100的適應症與限制。",
+   "fig": "img/q/108030_308_22_69.webp"
   },
   {
    "n": 70,
@@ -1007,7 +1011,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
     "終產物為 prostacyclin；cAMP濃度下降"
    ],
    "a": 2,
-   "exp": "✅ (C) 血小板內arachidonic acid經cyclooxygenase及thromboxane synthase作用，終產物為thromboxane A2（TXA2）。TXA2經由其受體降低血小板內cAMP濃度，促進血小板活化與凝集。故正確。\n❌ (A) 終產物為TXA2正確，但cAMP應下降而非上升。\n❌ (B) Prostacyclin（PGI2）由內皮細胞製造，非血小板內反應，且其使cAMP上升。\n❌ (D) 終產物錯誤（應為TXA2），且PGI2使cAMP上升而非下降。\n📚 出處：Harper's Biochemistry 類花生酸代謝章節；血小板TXA2生成及cAMP調控。"
+   "exp": "✅ (C) 血小板內arachidonic acid經cyclooxygenase及thromboxane synthase作用，終產物為thromboxane A2（TXA2）。TXA2經由其受體降低血小板內cAMP濃度，促進血小板活化與凝集。故正確。\n❌ (A) 終產物為TXA2正確，但cAMP應下降而非上升。\n❌ (B) Prostacyclin（PGI2）由內皮細胞製造，非血小板內反應，且其使cAMP上升。\n❌ (D) 終產物錯誤（應為TXA2），且PGI2使cAMP上升而非下降。\n📚 出處：Harper's Biochemistry 類花生酸代謝章節；血小板TXA2生成及cAMP調控。",
+   "fig": "img/q/108030_308_22_71.webp"
   },
   {
    "n": 72,
@@ -1021,7 +1026,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
     "圖④"
    ],
    "a": 0,
-   "exp": "✅ (A) Bernard-Soulier syndrome為GpIb/IX/V複合體缺陷，血小板無法與VWF結合。以標準試劑檢測時，ristocetin誘導凝集明顯異常（不凝集），但ADP、collagen、epinephrine等凝集反應正常。圖①呈現典型ristocetin無反應而其他正常，為最常見結果。\n❌ (B) 圖②結果不符合BSS的典型表現。\n❌ (C) 圖③結果不符合BSS的典型表現。\n❌ (D) 圖④結果不符合BSS的典型表現。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods 血小板功能檢驗章節；Bernard-Soulier syndrome的ristocetin凝集異常。"
+   "exp": "✅ (A) Bernard-Soulier syndrome為GpIb/IX/V複合體缺陷，血小板無法與VWF結合。以標準試劑檢測時，ristocetin誘導凝集明顯異常（不凝集），但ADP、collagen、epinephrine等凝集反應正常。圖①呈現典型ristocetin無反應而其他正常，為最常見結果。\n❌ (B) 圖②結果不符合BSS的典型表現。\n❌ (C) 圖③結果不符合BSS的典型表現。\n❌ (D) 圖④結果不符合BSS的典型表現。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods 血小板功能檢驗章節；Bernard-Soulier syndrome的ristocetin凝集異常。",
+   "fig": "img/q/108030_308_22_72.webp"
   },
   {
    "n": 73,
@@ -1091,7 +1097,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
     "Acute promyelocytic leukemia"
    ],
    "a": 2,
-   "exp": "✅ (C) 血液抹片顯示白血球過高、成熟小淋巴球增多，符合慢性淋巴球白血病（CLL）的典型表現。CLL多見於老年人，周邊血以成熟小淋巴球為主，可有smudge cells。\n❌ (A) Burkitt lymphoma為高度惡性B細胞淋巴瘤，抹片可見大量blast及starry-sky表現。\n❌ (B) Hairy cell leukemia可見細胞質有毛狀突起，且常伴全血球低下。\n❌ (D) Acute promyelocytic leukemia以異常promyelocyte為主，常伴凝血異常。\n📚 出處：WHO Classification of Tumours of Haematopoietic and Lymphoid Tissues；CLL的周邊血液形態特徵。"
+   "exp": "✅ (C) 血液抹片顯示白血球過高、成熟小淋巴球增多，符合慢性淋巴球白血病（CLL）的典型表現。CLL多見於老年人，周邊血以成熟小淋巴球為主，可有smudge cells。\n❌ (A) Burkitt lymphoma為高度惡性B細胞淋巴瘤，抹片可見大量blast及starry-sky表現。\n❌ (B) Hairy cell leukemia可見細胞質有毛狀突起，且常伴全血球低下。\n❌ (D) Acute promyelocytic leukemia以異常promyelocyte為主，常伴凝血異常。\n📚 出處：WHO Classification of Tumours of Haematopoietic and Lymphoid Tissues；CLL的周邊血液形態特徵。",
+   "fig": "img/q/108030_308_22_77.webp"
   },
   {
    "n": 78,
@@ -1105,7 +1112,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
     "CD5(+)CD19(+)CD23(-)"
    ],
    "a": 0,
-   "exp": "✅ (A) CLL的典型免疫表型為CD5(+)CD19(+)CD23(+)，且CD20弱表現、cyclin D1陰性。此組合最能代表CLL腫瘤細胞。\n❌ (B) CD19陰性不符合B細胞腫瘤，CLL為B細胞起源應CD19陽性。\n❌ (C) CD5陰性不符合CLL，CLL特徵為CD5陽性。\n❌ (D) CD23陰性較符合mantle cell lymphoma（CD5+CD23-），非CLL。\n📚 出處：WHO Classification of Tumours of Haematopoietic and Lymphoid Tissues；CLL immunophenotype CD5+CD19+CD23+。"
+   "exp": "✅ (A) CLL的典型免疫表型為CD5(+)CD19(+)CD23(+)，且CD20弱表現、cyclin D1陰性。此組合最能代表CLL腫瘤細胞。\n❌ (B) CD19陰性不符合B細胞腫瘤，CLL為B細胞起源應CD19陽性。\n❌ (C) CD5陰性不符合CLL，CLL特徵為CD5陽性。\n❌ (D) CD23陰性較符合mantle cell lymphoma（CD5+CD23-），非CLL。\n📚 出處：WHO Classification of Tumours of Haematopoietic and Lymphoid Tissues；CLL immunophenotype CD5+CD19+CD23+。",
+   "fig": "img/q/108030_308_22_77.webp"
   },
   {
    "n": 79,
@@ -1119,7 +1127,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
     "Monocyte"
    ],
    "a": 1,
-   "exp": "✅ (B) 周邊血液抹片箭頭所指細胞具有明顯核仁及豐富顆粒，符合promyelocyte（前骨髓細胞）之形態。WBC高、貧血、血小板正常，配合抹片可見大量promyelocyte，提示慢性骨髓性白血病（CML）或類似骨髓增生性疾病。\n❌ (A) Blast通常核質比更高、染色質更細緻，與所見不完全相符。\n❌ (C) Basophil數量少，顆粒粗大深染，非主要細胞群。\n❌ (D) Monocyte核呈摺疊狀，胞質灰藍，與所見顆粒豐富的promyelocyte不同。\n📚 出處：Wintrobe's Clinical Hematology 骨髓增生性腫瘤章節；promyelocyte形態特徵。"
+   "exp": "✅ (B) 周邊血液抹片箭頭所指細胞具有明顯核仁及豐富顆粒，符合promyelocyte（前骨髓細胞）之形態。WBC高、貧血、血小板正常，配合抹片可見大量promyelocyte，提示慢性骨髓性白血病（CML）或類似骨髓增生性疾病。\n❌ (A) Blast通常核質比更高、染色質更細緻，與所見不完全相符。\n❌ (C) Basophil數量少，顆粒粗大深染，非主要細胞群。\n❌ (D) Monocyte核呈摺疊狀，胞質灰藍，與所見顆粒豐富的promyelocyte不同。\n📚 出處：Wintrobe's Clinical Hematology 骨髓增生性腫瘤章節；promyelocyte形態特徵。",
+   "fig": "img/q/108030_308_22_79.webp"
   },
   {
    "n": 80,
@@ -1133,7 +1142,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
     "t(15;17)PML-RARA"
    ],
    "a": 0,
-   "exp": "✅ (A) 承上題，WBC高、貧血、promyelocyte增多且LAP score偏低（12），符合慢性骨髓性白血病（CML）。CML的標誌為t(9;22)BCR-ABL1（Philadelphia chromosome）。LAP score低為CML特徵，可與反應性白血球增多區分。\n❌ (B) t(12;21)ETV6-RUNX1見於兒童B-ALL，與CML無關。\n❌ (C) t(8;21)RUNX1-RUNX1T1見於AML-M2，LAP score通常不低。\n❌ (D) t(15;17)PML-RARA見於急性前骨髓性白血病（APL），LAP score通常升高。\n📚 出處：WHO Classification of Tumours of Haematopoietic and Lymphoid Tissues；CML的t(9;22)BCR-ABL1與低LAP score。"
+   "exp": "✅ (A) 承上題，WBC高、貧血、promyelocyte增多且LAP score偏低（12），符合慢性骨髓性白血病（CML）。CML的標誌為t(9;22)BCR-ABL1（Philadelphia chromosome）。LAP score低為CML特徵，可與反應性白血球增多區分。\n❌ (B) t(12;21)ETV6-RUNX1見於兒童B-ALL，與CML無關。\n❌ (C) t(8;21)RUNX1-RUNX1T1見於AML-M2，LAP score通常不低。\n❌ (D) t(15;17)PML-RARA見於急性前骨髓性白血病（APL），LAP score通常升高。\n📚 出處：WHO Classification of Tumours of Haematopoietic and Lymphoid Tissues；CML的t(9;22)BCR-ABL1與低LAP score。",
+   "fig": "img/q/108030_308_22_79.webp"
   }
  ]
 };

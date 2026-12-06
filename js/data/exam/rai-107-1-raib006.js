@@ -27,7 +27,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raib006'] = {
     "「S=1 且 R=0」將導致 Q=0"
    ],
    "a": 2,
-   "exp": "✅ (C) 兩個 NOR 閘交叉回授，可保存 1 位元，從輸出 Q 讀出目前儲存的值。\n❌ (A) 輸出與先前儲存的狀態有關，因此屬於循序邏輯電路。\n❌ (B) S＝R＝0 會保持原值。兩個輸入同為 1 才是禁用組合。\n❌ (D) S＝1、R＝0 執行設定，使 Q＝1。\n📚 出處：數位邏輯／NOR 型 SR 閂鎖器的狀態表"
+   "exp": "✅ (C) 兩個 NOR 閘交叉回授，可保存 1 位元，從輸出 Q 讀出目前儲存的值。\n❌ (A) 輸出與先前儲存的狀態有關，因此屬於循序邏輯電路。\n❌ (B) S＝R＝0 會保持原值。兩個輸入同為 1 才是禁用組合。\n❌ (D) S＝1、R＝0 執行設定，使 Q＝1。\n📚 出處：數位邏輯／NOR 型 SR 閂鎖器的狀態表",
+   "fig": "img/q/107070_808_1310_1.webp"
   },
   {
    "n": 2,
@@ -177,11 +178,12 @@ window.APP_EXAM_PAPERS['rai-107-1-raib006'] = {
    "q": "根據以下的有向圖（directed graph），下列何者不符合其拓樸排序（topological sorting）的結果？",
    "o": [
     "ABCDE",
-    "ACBDEA",
+    "ACBDE",
     "ABCED",
-    "ACDBE ＿＿＿ B ＿＿＿ CD ＿＿＿ E"
+    "ACDBE"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/107070_808_1310_12.webp"
   },
   {
    "n": 13,
@@ -275,10 +277,10 @@ window.APP_EXAM_PAPERS['rai-107-1-raib006'] = {
    "type": "single",
    "q": "在下圖的 graph 中，那些節點的集合構成一 strong component？",
    "o": [
-    "c, d, e, f, ga",
+    "c, d, e, f, g",
     "b, c, h, i, j, k",
-    "a, b, c, h, i, j, k ＿＿＿ b",
-    "d, e, f, gcdf ＿＿＿ ehgi ＿＿＿ jk"
+    "a, b, c, h, i, j, k",
+    "d, e, f, g"
    ],
    "a": 0,
    "fig": "img/q/107070_808_1310_19.webp"
@@ -289,10 +291,10 @@ window.APP_EXAM_PAPERS['rai-107-1-raib006'] = {
    "type": "single",
    "q": "下圖顯示之資料結構為何？",
    "o": [
-    "Max-heap 5",
+    "Max-heap",
     "Min-heap",
     "不是 Min-heap 也不是 Max-heap",
-    "是 Min-heap 也是 Max-heap 10 2015 30 50"
+    "是 Min-heap 也是 Max-heap"
    ],
    "a": 1,
    "fig": "img/q/107070_808_1310_20.webp"
@@ -332,11 +334,12 @@ window.APP_EXAM_PAPERS['rai-107-1-raib006'] = {
    "q": "JK 正反器（flip-flop）的激勵表（excitation table）如下，其中 x 代表 don't care 。試問（a,b）之值為何？",
    "o": [
     "（1,x） ＿＿＿ JK 正反器激勵表",
-    "（x,1） ＿＿＿ 狀態 ＿＿＿ 輸入",
-    "（x,0） ＿＿＿ Q(t) ＿＿＿ Q(t+1) ＿＿＿ J ＿＿＿ K",
-    "（0,x） ＿＿＿ 0 ＿＿＿ 0 ＿＿＿ 0 ＿＿＿ a0 ＿＿＿ 1 ＿＿＿ b ＿＿＿ x1 ＿＿＿ 0 ＿＿＿ x ＿＿＿ 11 ＿＿＿ 1 ＿＿＿ x ＿＿＿ 0"
+    "（x,1）",
+    "（x,0）",
+    "（0,x）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107070_808_1310_23.webp"
   },
   {
    "n": 24,
@@ -415,7 +418,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raib006'] = {
    "q": "下圖所示邏輯電路中，僅考慮 4 個時序，1 代表高電位，0 代表低電位。當 A 點為 0011，且 B 點為 0101時，則 Y 點之時序為：",
    "o": [
     "0011",
-    "0101 Y",
+    "0101",
     "0110",
     "1001"
    ],

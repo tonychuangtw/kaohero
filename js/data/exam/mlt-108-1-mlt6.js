@@ -268,7 +268,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
     "Streptococcus pneumoniae"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：題目指出革蘭氏陽性球菌且 bile-esculin 與 6.5% NaCl 試驗結果如圖；唯此題圖檔未提供，無法確認試驗結果判讀，僅依官方答案 Streptococcus bovis 為 bile-esculin 陽性、6.5% NaCl 陰性之菌種。\n❌ (B) Streptococcus pyogenes 為 bile-esculin 陰性、6.5% NaCl 陰性，且對 bacitracin 敏感。\n❌ (C) Enterococcus faecalis 為 bile-esculin 陽性且 6.5% NaCl 陽性，與 S. bovis 之區別即在耐鹽性。\n❌ (D) Streptococcus pneumoniae 為 bile-esculin 陰性、6.5% NaCl 陰性，且對 optochin 敏感。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology「Bile-Esculin and 6.5% NaCl Tests」；鏈球菌屬鑑定表。"
+   "fig": "img/q/108030_308_44_18.webp"
   },
   {
    "n": 19,

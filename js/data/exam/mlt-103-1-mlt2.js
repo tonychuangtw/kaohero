@@ -883,7 +883,8 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt2'] = {
     "病人有溫型自體抗體，未排除仍有異體抗體"
    ],
    "a": 3,
-   "exp": "✅ (D) 抗體篩檢呈陽性且病人近三個月未輸血，反應可能來自溫型自體抗體，但仍須進一步以自體吸附或異體吸附排除合併異體抗體，才能確保輸血安全。\n❌ (A) 預溫法主要用於冷型自體抗體干擾，本例需先區分抗體性質，且溫型自體抗體不受預溫法排除。\n❌ (B) 冷型抗體常見於 Mycoplasma pneumoniae 感染或低溫凝集素症，但題目未顯示反應具冷效價特性，不能直接斷定。\n❌ (C) DTT 會破壞 IgM 及部分 IgG，但抗體篩檢常規不會以此作為首選處置，且不能據此判讀。\n📚 出處：AABB Technical Manual 自體抗體與異體抗體鑑定、吸附試驗章節。"
+   "exp": "✅ (D) 抗體篩檢呈陽性且病人近三個月未輸血，反應可能來自溫型自體抗體，但仍須進一步以自體吸附或異體吸附排除合併異體抗體，才能確保輸血安全。\n❌ (A) 預溫法主要用於冷型自體抗體干擾，本例需先區分抗體性質，且溫型自體抗體不受預溫法排除。\n❌ (B) 冷型抗體常見於 Mycoplasma pneumoniae 感染或低溫凝集素症，但題目未顯示反應具冷效價特性，不能直接斷定。\n❌ (C) DTT 會破壞 IgM 及部分 IgG，但抗體篩檢常規不會以此作為首選處置，且不能據此判讀。\n📚 出處：AABB Technical Manual 自體抗體與異體抗體鑑定、吸附試驗章節。",
+   "fig": "img/q/103020_311_22_62.webp"
   },
   {
    "n": 63,
@@ -1121,7 +1122,8 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt2'] = {
     "vacuolization neutrophil"
    ],
    "a": 0,
-   "exp": "✅ (A) 箭頭所指細胞核分葉超過五葉（右移），符合 hypersegmented neutrophil，常見於葉酸或維生素 B12 缺乏之巨母紅血球性貧血。\n❌ (B) hypogranular neutrophil 指顆粒減少，非分葉過多。\n❌ (C) May-Hegglin anomaly 特徵為嗜中性白血球內出現淺藍色包涵體（Döhle-like bodies）合併血小板減少。\n❌ (D) vacuolization neutrophil 指細胞質空泡化，多見於感染或中毒。\n📚 出處：血液抹片形態學；hypersegmented neutrophil 判讀。"
+   "exp": "✅ (A) 箭頭所指細胞核分葉超過五葉（右移），符合 hypersegmented neutrophil，常見於葉酸或維生素 B12 缺乏之巨母紅血球性貧血。\n❌ (B) hypogranular neutrophil 指顆粒減少，非分葉過多。\n❌ (C) May-Hegglin anomaly 特徵為嗜中性白血球內出現淺藍色包涵體（Döhle-like bodies）合併血小板減少。\n❌ (D) vacuolization neutrophil 指細胞質空泡化，多見於感染或中毒。\n📚 出處：血液抹片形態學；hypersegmented neutrophil 判讀。",
+   "fig": "img/q/103020_311_22_79.webp"
   },
   {
    "n": 80,
@@ -1135,7 +1137,8 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt2'] = {
     "acute lymphoblastic anaemia"
    ],
    "a": 1,
-   "exp": "✅ (B) 嗜中性白血球過度分葉（hypersegmentation）為巨母紅血球性貧血之典型特徵，因 DNA 合成障礙導致核成熟延遲。\n❌ (A) 缺鐵性貧血呈小球低色素性，無 hypersegmentation。\n❌ (C) 慢性骨髓性白血病以白血球增生及左移為主。\n❌ (D) 急性淋巴性白血病見淋巴母細胞增生，非嗜中性分葉過多。\n📚 出處：血液學巨母紅血球性貧血抹片特徵。"
+   "exp": "✅ (B) 嗜中性白血球過度分葉（hypersegmentation）為巨母紅血球性貧血之典型特徵，因 DNA 合成障礙導致核成熟延遲。\n❌ (A) 缺鐵性貧血呈小球低色素性，無 hypersegmentation。\n❌ (C) 慢性骨髓性白血病以白血球增生及左移為主。\n❌ (D) 急性淋巴性白血病見淋巴母細胞增生，非嗜中性分葉過多。\n📚 出處：血液學巨母紅血球性貧血抹片特徵。",
+   "fig": "img/q/103020_311_22_79.webp"
   }
  ]
 };

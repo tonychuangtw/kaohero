@@ -366,7 +366,8 @@ window.APP_EXAM_PAPERS['pha-105-2-ph1'] = {
     "Indapamide"
    ],
    "a": 0,
-   "exp": "✅ (A) furosemide 作用於亨利氏環上行支粗段，抑制 Na⁺/K⁺/2Cl⁻ 共同運輸體。\n❌ (B) spironolactone 作用於集尿管的醛固酮受體。\n❌ (C) acetazolamide 作用於近曲小管的碳酸酐酶。\n❌ (D) indapamide 作用於遠曲小管的 Na⁺/Cl⁻ 共同運輸體。\n📚 出處：Katzung, Diuretic Agents"
+   "exp": "✅ (A) furosemide 作用於亨利氏環上行支粗段，抑制 Na⁺/K⁺/2Cl⁻ 共同運輸體。\n❌ (B) spironolactone 作用於集尿管的醛固酮受體。\n❌ (C) acetazolamide 作用於近曲小管的碳酸酐酶。\n❌ (D) indapamide 作用於遠曲小管的 Na⁺/Cl⁻ 共同運輸體。\n📚 出處：Katzung, Diuretic Agents",
+   "fig": "img/q/105100_305_11_25.webp"
   },
   {
    "n": 26,

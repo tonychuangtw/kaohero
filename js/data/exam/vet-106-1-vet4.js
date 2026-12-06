@@ -676,7 +676,8 @@ window.APP_EXAM_PAPERS['vet-106-1-vet4'] = {
     "右分支阻礙（right bundle branch block，RBBB）",
     "心室性心搏過速（ventricular tachycardia，VT）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106020_314_44_48.webp"
   },
   {
    "n": 49,
@@ -786,7 +787,8 @@ window.APP_EXAM_PAPERS['vet-106-1-vet4'] = {
     "縱膈積氣",
     "氣管斷裂"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106020_314_44_56.webp"
   },
   {
    "n": 57,

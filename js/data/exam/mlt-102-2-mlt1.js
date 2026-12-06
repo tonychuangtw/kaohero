@@ -110,7 +110,8 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt1'] = {
     "完全性左側枝傳導阻斷",
     "完全性右側枝傳導阻斷"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/102100_311_11_7.webp"
   },
   {
    "n": 8,
@@ -123,7 +124,8 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt1'] = {
     "QRS波是一種融合波（fusion beat）",
     "傳導沒經過房室結"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/102100_311_11_8.webp"
   },
   {
    "n": 9,

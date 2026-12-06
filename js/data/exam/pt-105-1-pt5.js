@@ -195,7 +195,8 @@ window.APP_EXAM_PAPERS['pt-105-1-pt5'] = {
     "有轉子滑囊炎（trochanteric bursitis）之患者，於此測試時可能出現髖關節外側疼痛"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：題圖之測試為 Ober test（歐伯氏測試），用於評估髂脛束與闊筋膜張肌的緊縮，而非 Noble compression test；Noble test 是讓膝屈曲時在股骨外髁加壓以誘發髂脛束摩擦症候群疼痛，兩者不同。\n❌ (B) 陽性代表髂脛束或闊筋膜張肌過緊：為 Ober test 的判讀原則，敘述正確。\n❌ (C) 膝關節水平明顯高於髖關節代表陽性：Ober test 陽性即大腿無法降至水平以下，敘述正確。\n❌ (D) 轉子滑囊炎者可能出現外側疼痛：髂脛束緊縮可壓迫轉子滑囊，敘述正確。\n📚 出處：Magee, Orthopedic Physical Assessment「Ober test 與 Noble compression test 之鑑別」；骨科物理治療學「髖部特殊測試」。"
+   "exp": "✅ (A) 說明：題圖之測試為 Ober test（歐伯氏測試），用於評估髂脛束與闊筋膜張肌的緊縮，而非 Noble compression test；Noble test 是讓膝屈曲時在股骨外髁加壓以誘發髂脛束摩擦症候群疼痛，兩者不同。\n❌ (B) 陽性代表髂脛束或闊筋膜張肌過緊：為 Ober test 的判讀原則，敘述正確。\n❌ (C) 膝關節水平明顯高於髖關節代表陽性：Ober test 陽性即大腿無法降至水平以下，敘述正確。\n❌ (D) 轉子滑囊炎者可能出現外側疼痛：髂脛束緊縮可壓迫轉子滑囊，敘述正確。\n📚 出處：Magee, Orthopedic Physical Assessment「Ober test 與 Noble compression test 之鑑別」；骨科物理治療學「髖部特殊測試」。",
+   "fig": "img/q/105020_311_55_13.webp"
   },
   {
    "n": 14,

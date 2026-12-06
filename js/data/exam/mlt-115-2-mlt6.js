@@ -966,7 +966,8 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt6'] = {
     "Hortaea werneckii"
    ],
    "a": 0,
-   "exp": "✅ (A) Malassezia furfur引起變色糠疹（tinea versicolor），病灶為色素斑伴脫屑，Wood's lamp呈黃綠色螢光，KOH鏡檢可見4～8 μm的budding yeast與短分隔菌絲呈「義大利麵與肉丸」（spaghetti and meatballs）外觀。\n❌ (B) Piedraia hortae引起黑毛結節病（black piedra），為毛幹上的硬黑結節，非皮膚色斑。\n❌ (C) Trichosporon spp.引起白毛結節病（white piedra）及伺機性感染，無此鏡檢特徵。\n❌ (D) Hortaea werneckii引起黑色糠疹（tinea nigra），為手掌黑色斑，非Wood's lamp黃綠螢光。\n📚 出處：臨床微生物學Malassezia furfur與變色糠疹章節；醫學真菌學"
+   "exp": "✅ (A) Malassezia furfur引起變色糠疹（tinea versicolor），病灶為色素斑伴脫屑，Wood's lamp呈黃綠色螢光，KOH鏡檢可見4～8 μm的budding yeast與短分隔菌絲呈「義大利麵與肉丸」（spaghetti and meatballs）外觀。\n❌ (B) Piedraia hortae引起黑毛結節病（black piedra），為毛幹上的硬黑結節，非皮膚色斑。\n❌ (C) Trichosporon spp.引起白毛結節病（white piedra）及伺機性感染，無此鏡檢特徵。\n❌ (D) Hortaea werneckii引起黑色糠疹（tinea nigra），為手掌黑色斑，非Wood's lamp黃綠螢光。\n📚 出處：臨床微生物學Malassezia furfur與變色糠疹章節；醫學真菌學",
+   "fig": "img/q/115090_308_0503_68.webp"
   },
   {
    "n": 69,

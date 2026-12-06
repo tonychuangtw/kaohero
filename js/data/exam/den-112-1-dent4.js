@@ -574,7 +574,8 @@ window.APP_EXAM_PAPERS['den-112-1-dent4'] = {
     "若黏膜或皮膚表面完整，此患者發生感染的機會應該不大"
    ],
    "a": 2,
-   "exp": "✅ (C) 挫傷是鈍力造成皮下或黏膜下的出血，範圍大不代表力量一定傳到骨頭——軟組織可以吸收相當大的衝擊；把「必定伴隨骨折」寫成必然，在臨床推論上並不成立。\n❌ (A) 皮下瀰漫性的瘀青與腫脹正是挫傷的典型表現。\n❌ (B) 鈍器撞擊造成微血管破裂出血，是它的成因。\n❌ (D) 表面完整代表沒有細菌進入的門戶，感染風險確實較低。\n📚 出處：Hupp, Contemporary Oral and Maxillofacial Surgery, 7th ed.（Soft tissue injuries）。"
+   "exp": "✅ (C) 挫傷是鈍力造成皮下或黏膜下的出血，範圍大不代表力量一定傳到骨頭——軟組織可以吸收相當大的衝擊；把「必定伴隨骨折」寫成必然，在臨床推論上並不成立。\n❌ (A) 皮下瀰漫性的瘀青與腫脹正是挫傷的典型表現。\n❌ (B) 鈍器撞擊造成微血管破裂出血，是它的成因。\n❌ (D) 表面完整代表沒有細菌進入的門戶，感染風險確實較低。\n📚 出處：Hupp, Contemporary Oral and Maxillofacial Surgery, 7th ed.（Soft tissue injuries）。",
+   "fig": "img/q/112020_304_44_40.webp"
   },
   {
    "n": 41,
@@ -940,7 +941,8 @@ window.APP_EXAM_PAPERS['den-112-1-dent4'] = {
     "單純性骨囊腫（simple bone cyst）"
    ],
    "a": 3,
-   "exp": "✅ (D) 相關牙齒牙髓活性正常、切開後只見一個空腔、鏡下僅有稀疏的纖維組織與骨小樑而「完全沒有上皮襯裡」——這三點合起來就是單純性骨囊腫（外傷性骨囊腫）的診斷依據，它其實是假性囊腫。\n❌ (A) 動脈瘤性骨囊腫切開時會湧出大量血液，鏡下可見充血的血竇與多核巨細胞。\n❌ (B) 中心型巨細胞肉芽腫是實質性的病灶，鏡下滿是巨細胞與出血，不是空腔。\n❌ (C) 局部骨疏鬆性骨髓缺陷內含正常的造血或脂肪骨髓，也不是空腔。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Simple bone cyst）。"
+   "exp": "✅ (D) 相關牙齒牙髓活性正常、切開後只見一個空腔、鏡下僅有稀疏的纖維組織與骨小樑而「完全沒有上皮襯裡」——這三點合起來就是單純性骨囊腫（外傷性骨囊腫）的診斷依據，它其實是假性囊腫。\n❌ (A) 動脈瘤性骨囊腫切開時會湧出大量血液，鏡下可見充血的血竇與多核巨細胞。\n❌ (B) 中心型巨細胞肉芽腫是實質性的病灶，鏡下滿是巨細胞與出血，不是空腔。\n❌ (C) 局部骨疏鬆性骨髓缺陷內含正常的造血或脂肪骨髓，也不是空腔。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Simple bone cyst）。",
+   "fig": "img/q/112020_304_44_66.webp"
   },
   {
    "n": 67,
@@ -954,7 +956,8 @@ window.APP_EXAM_PAPERS['den-112-1-dent4'] = {
     "殘根與鼻竇炎（retained root and sinusitis）"
    ],
    "a": 3,
-   "exp": "✅ (D) 拔除上顎第一大臼齒後開始流黃鼻涕，時間點與位置都指向同一件事：斷根被推入或殘留於竇底、引起齒源性上顎竇炎——這是上顎後牙拔除最典型的併發症。\n❌ (A) 纖維性發育不良是無痛的骨性膨大，與拔牙和鼻涕無關。\n❌ (B) NK-T 細胞淋巴瘤以中線壞死與潰瘍為表現，病程凶猛且不會由拔牙誘發。\n❌ (C) 齒源性角化囊腫生長緩慢、多無症狀，不會在拔牙後三個月造成化膿性鼻涕。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Odontogenic sinusitis）。"
+   "exp": "✅ (D) 拔除上顎第一大臼齒後開始流黃鼻涕，時間點與位置都指向同一件事：斷根被推入或殘留於竇底、引起齒源性上顎竇炎——這是上顎後牙拔除最典型的併發症。\n❌ (A) 纖維性發育不良是無痛的骨性膨大，與拔牙和鼻涕無關。\n❌ (B) NK-T 細胞淋巴瘤以中線壞死與潰瘍為表現，病程凶猛且不會由拔牙誘發。\n❌ (C) 齒源性角化囊腫生長緩慢、多無症狀，不會在拔牙後三個月造成化膿性鼻涕。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Odontogenic sinusitis）。",
+   "fig": "img/q/112020_304_44_67.webp"
   },
   {
    "n": 68,
@@ -1025,7 +1028,8 @@ window.APP_EXAM_PAPERS['den-112-1-dent4'] = {
     "鈣化齒源囊腫（calcifying odontogenic cyst）"
    ],
    "a": 0,
-   "exp": "✅ (A) 舌側下顎骨凹陷（Stafne defect）是下顎舌側骨皮質的發育性凹窩，最典型位置就在下顎角至臼齒區、下顎管下方；影像為邊界清楚、周圍有阻射皮質緣的卵圓形透亮影，無症狀、不隨時間變化，只需追蹤不必手術。\n❌ (B) 單純性骨囊腫好發下顎體前磨牙—臼齒區，會沿牙根之間呈扇形（scalloping）向上延伸，不會固定位在下顎管下方。\n❌ (C) 含齒囊腫必定附著於未萌牙的牙釉質牙骨質交界並包覆牙冠，本病灶與牙齒無關。\n❌ (D) 鈣化齒源囊腫多呈混合性透亮—阻射影像，內含鈣化物或齒瘤樣結構，非單純透亮。\n📚 出處：Neville, Oral and Maxillofacial Pathology（Stafne defect / lingual mandibular bone depression）；White & Pharoah, Oral Radiology。"
+   "exp": "✅ (A) 舌側下顎骨凹陷（Stafne defect）是下顎舌側骨皮質的發育性凹窩，最典型位置就在下顎角至臼齒區、下顎管下方；影像為邊界清楚、周圍有阻射皮質緣的卵圓形透亮影，無症狀、不隨時間變化，只需追蹤不必手術。\n❌ (B) 單純性骨囊腫好發下顎體前磨牙—臼齒區，會沿牙根之間呈扇形（scalloping）向上延伸，不會固定位在下顎管下方。\n❌ (C) 含齒囊腫必定附著於未萌牙的牙釉質牙骨質交界並包覆牙冠，本病灶與牙齒無關。\n❌ (D) 鈣化齒源囊腫多呈混合性透亮—阻射影像，內含鈣化物或齒瘤樣結構，非單純透亮。\n📚 出處：Neville, Oral and Maxillofacial Pathology（Stafne defect / lingual mandibular bone depression）；White & Pharoah, Oral Radiology。",
+   "fig": "img/q/112020_304_44_72.webp"
   },
   {
    "n": 73,

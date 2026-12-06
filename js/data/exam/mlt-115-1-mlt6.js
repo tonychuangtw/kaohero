@@ -756,7 +756,8 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt6'] = {
     "8 μg/mL"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：微量稀釋法中，MIC 定義為能抑制細菌生長的最低抗生素濃度。1（1 μg/mL）與 2（2 μg/mL）有菌生長，3（4 μg/mL）與 4（8 μg/mL）無菌生長，故最低抑菌濃度為 4 μg/mL。\n❌ (A) 1 μg/mL 有細菌生長，代表該濃度無法抑制細菌，不可為 MIC。\n❌ (B) 2 μg/mL 同樣有細菌生長，仍低於 MIC。\n❌ (D) 8 μg/mL 雖無生長，但非「最低」抑制濃度，MIC 應取能抑制生長的最高稀釋倍數前一點（4 μg/mL）。\n📚 出處：臨床微生物學「最小抑菌濃度（MIC）判定與微量稀釋法」；CLSI M07 方法學章節。"
+   "exp": "✅ (C) 說明：微量稀釋法中，MIC 定義為能抑制細菌生長的最低抗生素濃度。1（1 μg/mL）與 2（2 μg/mL）有菌生長，3（4 μg/mL）與 4（8 μg/mL）無菌生長，故最低抑菌濃度為 4 μg/mL。\n❌ (A) 1 μg/mL 有細菌生長，代表該濃度無法抑制細菌，不可為 MIC。\n❌ (B) 2 μg/mL 同樣有細菌生長，仍低於 MIC。\n❌ (D) 8 μg/mL 雖無生長，但非「最低」抑制濃度，MIC 應取能抑制生長的最高稀釋倍數前一點（4 μg/mL）。\n📚 出處：臨床微生物學「最小抑菌濃度（MIC）判定與微量稀釋法」；CLSI M07 方法學章節。",
+   "fig": "img/q/115020_308_0503_53.webp"
   },
   {
    "n": 54,
@@ -954,7 +955,8 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt6'] = {
     "Microsporum canis"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：Microsporum canis 之大分生孢子呈紡錘形（fusiform），具厚壁及粗糙／鋸齒狀表面，為典型形態特徵。\n❌ (A) Trichophyton rubrum 大分生孢子少見，多呈筆直圓柱狀、壁薄光滑，非紡錘鋸齒狀。\n❌ (B) Trichophyton mentagrophytes 大分生孢子多為棍棒狀、壁薄光滑，形態不符。\n❌ (C) Epidermophyton floccosum 僅產生大分生孢子，呈棍棒狀、壁光滑且常 2–4 個成簇，非紡錘鋸齒狀。\n📚 出處：臨床微生物學「皮癬菌形態鑑定」；Larone, Medically Important Fungi, Dermatophytes 章節。"
+   "exp": "✅ (D) 說明：Microsporum canis 之大分生孢子呈紡錘形（fusiform），具厚壁及粗糙／鋸齒狀表面，為典型形態特徵。\n❌ (A) Trichophyton rubrum 大分生孢子少見，多呈筆直圓柱狀、壁薄光滑，非紡錘鋸齒狀。\n❌ (B) Trichophyton mentagrophytes 大分生孢子多為棍棒狀、壁薄光滑，形態不符。\n❌ (C) Epidermophyton floccosum 僅產生大分生孢子，呈棍棒狀、壁光滑且常 2–4 個成簇，非紡錘鋸齒狀。\n📚 出處：臨床微生物學「皮癬菌形態鑑定」；Larone, Medically Important Fungi, Dermatophytes 章節。",
+   "fig": "img/q/115020_308_0503_67.webp"
   },
   {
    "n": 68,

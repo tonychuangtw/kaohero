@@ -266,7 +266,8 @@ window.APP_EXAM_PAPERS['den-111-2-dent2'] = {
     "過碘酸-許夫試劑染色法（periodic acid-Schiff stain）"
    ],
    "a": 1,
-   "exp": "✅ (B) 剛果紅染色是確認「澱粉樣物質」的標準方法——染色後在偏光顯微鏡下呈現蘋果綠的雙折射；蜂巢狀病灶合併含澱粉樣沉積的切片，正需要這項染色來定案。\n❌ (A) 耐酸性染色用於找結核桿菌等抗酸菌。\n❌ (C) 黏液紅染色用於顯示上皮性黏液。\n❌ (D) 過碘酸-許夫染色用於顯示醣類與真菌壁。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Special stains）。"
+   "exp": "✅ (B) 剛果紅染色是確認「澱粉樣物質」的標準方法——染色後在偏光顯微鏡下呈現蘋果綠的雙折射；蜂巢狀病灶合併含澱粉樣沉積的切片，正需要這項染色來定案。\n❌ (A) 耐酸性染色用於找結核桿菌等抗酸菌。\n❌ (C) 黏液紅染色用於顯示上皮性黏液。\n❌ (D) 過碘酸-許夫染色用於顯示醣類與真菌壁。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Special stains）。",
+   "fig": "img/q/111100_303_22_18.webp"
   },
   {
    "n": 19,
@@ -280,7 +281,8 @@ window.APP_EXAM_PAPERS['den-111-2-dent2'] = {
     "骨內鱗狀細胞癌（intraosseous squamous cell carcinoma）"
    ],
    "a": 1,
-   "exp": "✅ (B) 鈣化上皮齒源性腫瘤（品德堡瘤）的招牌就是多角形上皮細胞之間出現澱粉樣物質，其中再發生同心圓的鈣化（利澤岡氏環），影像上呈蜂巢狀或驅動雪片狀——與剛果紅陽性的結果完全吻合。\n❌ (A) 顆粒細胞型造釉細胞瘤的細胞質充滿嗜酸性顆粒，不含澱粉樣物質。\n❌ (C) 顆粒細胞齒源性腫瘤同樣以顆粒細胞為主，剛果紅陰性。\n❌ (D) 骨內鱗狀細胞癌呈侵襲性的鱗狀上皮巢，沒有澱粉樣沉積。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Calcifying epithelial odontogenic tumor）。"
+   "exp": "✅ (B) 鈣化上皮齒源性腫瘤（品德堡瘤）的招牌就是多角形上皮細胞之間出現澱粉樣物質，其中再發生同心圓的鈣化（利澤岡氏環），影像上呈蜂巢狀或驅動雪片狀——與剛果紅陽性的結果完全吻合。\n❌ (A) 顆粒細胞型造釉細胞瘤的細胞質充滿嗜酸性顆粒，不含澱粉樣物質。\n❌ (C) 顆粒細胞齒源性腫瘤同樣以顆粒細胞為主，剛果紅陰性。\n❌ (D) 骨內鱗狀細胞癌呈侵襲性的鱗狀上皮巢，沒有澱粉樣沉積。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Calcifying epithelial odontogenic tumor）。",
+   "fig": "img/q/111100_303_22_18.webp"
   },
   {
    "n": 20,
@@ -308,7 +310,8 @@ window.APP_EXAM_PAPERS['den-111-2-dent2'] = {
     "尋常性天疱瘡（pemphigus vulgaris）"
    ],
    "a": 3,
-   "exp": "✅ (D) 棉棒輕壓正常黏膜就造成潰瘍，這就是尼氏徵象陽性——上皮細胞之間的連結被抗體破壞而彼此脫離，只有尋常性天疱瘡會有這樣脆弱的上皮。\n❌ (A) 良性黏膜類天疱瘡的裂隙在基底膜下，整層上皮完整剝離，臨床上以牙齦剝脫為主。\n❌ (B) 大泡性表皮鬆解是遺傳性疾病，從幼年就發病。\n❌ (C) 扁平苔癬表現為白色網紋或糜爛，不會一壓就破。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Pemphigus vulgaris）。"
+   "exp": "✅ (D) 棉棒輕壓正常黏膜就造成潰瘍，這就是尼氏徵象陽性——上皮細胞之間的連結被抗體破壞而彼此脫離，只有尋常性天疱瘡會有這樣脆弱的上皮。\n❌ (A) 良性黏膜類天疱瘡的裂隙在基底膜下，整層上皮完整剝離，臨床上以牙齦剝脫為主。\n❌ (B) 大泡性表皮鬆解是遺傳性疾病，從幼年就發病。\n❌ (C) 扁平苔癬表現為白色網紋或糜爛，不會一壓就破。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Pemphigus vulgaris）。",
+   "fig": "img/q/111100_303_22_21.webp"
   },
   {
    "n": 22,
@@ -322,7 +325,8 @@ window.APP_EXAM_PAPERS['den-111-2-dent2'] = {
     "免疫球蛋白 G（IgG）沉積在基底（basal）或基底旁（parabasal）細胞的細胞質內"
    ],
    "a": 2,
-   "exp": "✅ (C) 尋常性天疱瘡的自體抗體攻擊的是胞橋小體上的橋粒芯蛋白，也就是細胞與細胞之間的連結；直接免疫螢光因而呈現免疫球蛋白 G 沿細胞間隙的漁網狀分布。\n❌ (A) 纖維蛋白原沉積在基底膜是扁平苔癬的表現。\n❌ (B) 免疫球蛋白 G 沿基底膜呈線狀沉積是類天疱瘡的特徵。\n❌ (D) 細胞質內的沉積不是這類疾病的免疫螢光型態。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Direct immunofluorescence）。"
+   "exp": "✅ (C) 尋常性天疱瘡的自體抗體攻擊的是胞橋小體上的橋粒芯蛋白，也就是細胞與細胞之間的連結；直接免疫螢光因而呈現免疫球蛋白 G 沿細胞間隙的漁網狀分布。\n❌ (A) 纖維蛋白原沉積在基底膜是扁平苔癬的表現。\n❌ (B) 免疫球蛋白 G 沿基底膜呈線狀沉積是類天疱瘡的特徵。\n❌ (D) 細胞質內的沉積不是這類疾病的免疫螢光型態。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Direct immunofluorescence）。",
+   "fig": "img/q/111100_303_22_21.webp"
   },
   {
    "n": 23,

@@ -69,7 +69,8 @@ window.APP_EXAM_PAPERS['den-111-1-dent2'] = {
     "壞死潰瘍性牙齦炎（necrotizing ulcerative gingivitis）"
    ],
    "a": 2,
-   "exp": "✅ (C) 牙齦紅腫剝脫、輕觸即出血，加上免疫球蛋白 G 沿基底膜呈線狀沉積——這是類天疱瘡類疾病在牙齦上的表現，臨床診斷名稱就是脫屑性牙齦炎。\n❌ (A) 急性牙齦炎由牙菌斑引起，免疫螢光不會有特異性沉積。\n❌ (B) 慢性牙齦炎同樣沒有自體抗體沉積。\n❌ (D) 壞死潰瘍性牙齦炎的特徵是乳頭壞死與惡臭，不是免疫沉積。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Desquamative gingivitis）。"
+   "exp": "✅ (C) 牙齦紅腫剝脫、輕觸即出血，加上免疫球蛋白 G 沿基底膜呈線狀沉積——這是類天疱瘡類疾病在牙齦上的表現，臨床診斷名稱就是脫屑性牙齦炎。\n❌ (A) 急性牙齦炎由牙菌斑引起，免疫螢光不會有特異性沉積。\n❌ (B) 慢性牙齦炎同樣沒有自體抗體沉積。\n❌ (D) 壞死潰瘍性牙齦炎的特徵是乳頭壞死與惡臭，不是免疫沉積。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Desquamative gingivitis）。",
+   "fig": "img/q/111020_303_22_4.webp"
   },
   {
    "n": 5,
@@ -125,7 +126,8 @@ window.APP_EXAM_PAPERS['den-111-1-dent2'] = {
     "fibrous dysplasia"
    ],
    "a": 1,
-   "exp": "✅ (B) 高血鈣、低血磷加上鹼性磷酸酶升高，這組生化三聯徵直指副甲狀腺機能亢進；顎骨上的透過性病灶就是所謂的「棕色瘤」，是骨頭被過度吸收後留下的巨細胞病變。\n❌ (A) 佩吉特氏病的血鈣與血磷都正常，只有鹼性磷酸酶極高。\n❌ (C) 根尖牙骨質骨發育不良不影響任何血液生化值。\n❌ (D) 纖維性發育不良同樣不造成血鈣異常。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Hyperparathyroidism）。"
+   "exp": "✅ (B) 高血鈣、低血磷加上鹼性磷酸酶升高，這組生化三聯徵直指副甲狀腺機能亢進；顎骨上的透過性病灶就是所謂的「棕色瘤」，是骨頭被過度吸收後留下的巨細胞病變。\n❌ (A) 佩吉特氏病的血鈣與血磷都正常，只有鹼性磷酸酶極高。\n❌ (C) 根尖牙骨質骨發育不良不影響任何血液生化值。\n❌ (D) 纖維性發育不良同樣不造成血鈣異常。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Hyperparathyroidism）。",
+   "fig": "img/q/111020_303_22_8.webp"
   },
   {
    "n": 9,
@@ -195,7 +197,8 @@ window.APP_EXAM_PAPERS['den-111-1-dent2'] = {
     "繼續追蹤檢查"
    ],
    "a": 2,
-   "exp": "✅ (C) 輸血史加上持續發燒、腹瀉、全身性淋巴結腫大與可抹除的白色斑塊（念珠菌症）——這組合高度懷疑人類免疫缺乏病毒感染，最該做的是抽血檢驗以確認診斷。\n❌ (A) 白色斑塊既然可以抹去就是念珠菌，切片沒有必要。\n❌ (B) 淋巴結已知是全身性腫大，局部檢查提供不了新資訊。\n❌ (D) 症狀已相當明確且嚴重，繼續觀察等於延誤診斷與治療。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（HIV infection）。"
+   "exp": "✅ (C) 輸血史加上持續發燒、腹瀉、全身性淋巴結腫大與可抹除的白色斑塊（念珠菌症）——這組合高度懷疑人類免疫缺乏病毒感染，最該做的是抽血檢驗以確認診斷。\n❌ (A) 白色斑塊既然可以抹去就是念珠菌，切片沒有必要。\n❌ (B) 淋巴結已知是全身性腫大，局部檢查提供不了新資訊。\n❌ (D) 症狀已相當明確且嚴重，繼續觀察等於延誤診斷與治療。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（HIV infection）。",
+   "fig": "img/q/111020_303_22_13.webp"
   },
   {
    "n": 14,
@@ -223,7 +226,8 @@ window.APP_EXAM_PAPERS['den-111-1-dent2'] = {
     "克隆氏症（Crohn disease）"
    ],
    "a": 0,
-   "exp": "✅ (A) 魏格納肉芽腫症在口腔的招牌表現是「草莓樣牙齦炎」——牙齦呈紅紫色顆粒狀增生、極易出血，外觀像草莓表面；這往往是這個全身性血管炎最早被發現的線索。\n❌ (B) 漿細胞牙齦炎表現為瀰漫的紅腫，沒有顆粒狀增生。\n❌ (C) 扁平苔癬呈白色網紋或糜爛，不會突起。\n❌ (D) 克隆氏症的口腔表現是鵝卵石樣黏膜與線狀潰瘍。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Granulomatosis with polyangiitis）。"
+   "exp": "✅ (A) 魏格納肉芽腫症在口腔的招牌表現是「草莓樣牙齦炎」——牙齦呈紅紫色顆粒狀增生、極易出血，外觀像草莓表面；這往往是這個全身性血管炎最早被發現的線索。\n❌ (B) 漿細胞牙齦炎表現為瀰漫的紅腫，沒有顆粒狀增生。\n❌ (C) 扁平苔癬呈白色網紋或糜爛，不會突起。\n❌ (D) 克隆氏症的口腔表現是鵝卵石樣黏膜與線狀潰瘍。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Granulomatosis with polyangiitis）。",
+   "fig": "img/q/111020_303_22_15.webp"
   },
   {
    "n": 16,
@@ -335,7 +339,8 @@ window.APP_EXAM_PAPERS['den-111-1-dent2'] = {
     "②③"
    ],
    "a": 1,
-   "exp": "✅ (B) 素食兩年、舌痛、舌乳頭萎縮使舌面變光滑——這是維生素 B12 缺乏造成的②亨特氏舌炎，而長期缺乏 B12 的結果就是④惡性貧血（廣義的巨球性貧血）。\n❌ (A) ①正中菱形舌炎侷限在舌背中線後方，與飲食無關。\n❌ (C) 同樣誤收了①。\n❌ (D) ③再生不良性貧血是骨髓造血功能衰竭，與素食無關。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Vitamin B12 deficiency）。"
+   "exp": "✅ (B) 素食兩年、舌痛、舌乳頭萎縮使舌面變光滑——這是維生素 B12 缺乏造成的②亨特氏舌炎，而長期缺乏 B12 的結果就是④惡性貧血（廣義的巨球性貧血）。\n❌ (A) ①正中菱形舌炎侷限在舌背中線後方，與飲食無關。\n❌ (C) 同樣誤收了①。\n❌ (D) ③再生不良性貧血是骨髓造血功能衰竭，與素食無關。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Vitamin B12 deficiency）。",
+   "fig": "img/q/111020_303_22_23.webp"
   },
   {
    "n": 24,
@@ -349,7 +354,8 @@ window.APP_EXAM_PAPERS['den-111-1-dent2'] = {
     "輸全血"
    ],
    "a": 2,
-   "exp": "✅ (C) 惡性貧血的問題出在無法「吸收」維生素 B12，因此口服補充效果有限——必須用針劑繞過腸道吸收這一關，直接把 B12 送進血液。\n❌ (A) 這不是黴菌感染，抗黴菌藥無效。\n❌ (B) 缺的是 B12 而非鐵，補鐵沒有幫助。\n❌ (D) 輸血只是暫時提高血紅素，沒有解決根本的缺乏。\n📚 出處：Little & Falace, Dental Management of the Medically Compromised Patient, 9th ed.。"
+   "exp": "✅ (C) 惡性貧血的問題出在無法「吸收」維生素 B12，因此口服補充效果有限——必須用針劑繞過腸道吸收這一關，直接把 B12 送進血液。\n❌ (A) 這不是黴菌感染，抗黴菌藥無效。\n❌ (B) 缺的是 B12 而非鐵，補鐵沒有幫助。\n❌ (D) 輸血只是暫時提高血紅素，沒有解決根本的缺乏。\n📚 出處：Little & Falace, Dental Management of the Medically Compromised Patient, 9th ed.。",
+   "fig": "img/q/111020_303_22_23.webp"
   },
   {
    "n": 25,
@@ -601,7 +607,8 @@ window.APP_EXAM_PAPERS['den-111-1-dent2'] = {
     "A材料的韌性（toughness）及回彈力（resilience）均較大"
    ],
    "a": 3,
-   "exp": "✅ (D) 韌性是整條曲線下的面積——A 雖然強度高、模數大，但延伸率小，曲線又高又窄，總面積反而可能小於延性好的 B；把韌性與回彈力一併說成 A 較大並不成立，所以這句不正確。\n❌ (A) 曲線的最高點較高，抗張強度確實較大。\n❌ (B) 屈伏點的應力較高，屈伏強度較大。\n❌ (C) 彈性段的斜率較陡，彈性係數較大。\n📚 出處：Anusavice, Phillips' Science of Dental Materials, 13th ed.（Stress-strain curves）。"
+   "exp": "✅ (D) 韌性是整條曲線下的面積——A 雖然強度高、模數大，但延伸率小，曲線又高又窄，總面積反而可能小於延性好的 B；把韌性與回彈力一併說成 A 較大並不成立，所以這句不正確。\n❌ (A) 曲線的最高點較高，抗張強度確實較大。\n❌ (B) 屈伏點的應力較高，屈伏強度較大。\n❌ (C) 彈性段的斜率較陡，彈性係數較大。\n📚 出處：Anusavice, Phillips' Science of Dental Materials, 13th ed.（Stress-strain curves）。",
+   "fig": "img/q/111020_303_22_42.webp"
   },
   {
    "n": 43,

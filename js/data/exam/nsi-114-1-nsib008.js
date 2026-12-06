@@ -431,7 +431,8 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsib008'] = {
     "Model number ＿＿＿ Product name ＿＿＿ Product price ＿＿＿ unit1111 ＿＿＿ File cabinet ＿＿＿ 150 ＿＿＿ 101112 ＿＿＿ Chair ＿＿＿ 290 ＿＿＿ 151115 ＿＿＿ Sofa ＿＿＿ 490 ＿＿＿ 20"
    ],
    "a": 3,
-   "exp": "✅ (D) WHERE unit＜22 保留數量為 10、15、20 的三列，型號是 1111、1112、1115。SELECT * 會顯示這三列的全部四個欄位。\n❌ (A) 多列了數量為 25 的 Desk，不符合小於 22 的條件。\n❌ (B) 保留了數量 25、30 的資料列，還漏掉價格欄。\n❌ (C) 三筆型號選對了，但 SELECT * 也會傳回 Product price 欄。\n📚 出處：SQL SELECT 查詢的欄位選取與 WHERE 篩選"
+   "exp": "✅ (D) WHERE unit＜22 保留數量為 10、15、20 的三列，型號是 1111、1112、1115。SELECT * 會顯示這三列的全部四個欄位。\n❌ (A) 多列了數量為 25 的 Desk，不符合小於 22 的條件。\n❌ (B) 保留了數量 25、30 的資料列，還漏掉價格欄。\n❌ (C) 三筆型號選對了，但 SELECT * 也會傳回 Product price 欄。\n📚 出處：SQL SELECT 查詢的欄位選取與 WHERE 篩選",
+   "fig": "img/q/114060_953_1407_30.webp"
   },
   {
    "n": 31,

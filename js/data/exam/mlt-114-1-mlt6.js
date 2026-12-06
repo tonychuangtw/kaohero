@@ -925,7 +925,8 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt6'] = {
     "Paracoccidioides brasiliensis"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Coccidioides immitis 為雙形性真菌，25℃培養形成關節孢子（arthroconidia），並有典型桶狀節孢子；在人體內形成球形體（spherule）並含內孢子，符合圖示特徵。\n❌ (A) Blastomyces dermatitidis 於 25℃呈菌絲狀，不形成關節孢子；體內為厚壁酵母。\n❌ (C) Histoplasma capsulatum 25℃產生 tuberculate macroconidia 與 microconidia，體內為小型酵母寄生於巨噬細胞。\n❌ (D) Paracoccidioides brasiliensis 25℃為菌絲狀，體內呈多重出芽（pilot wheel）酵母。\n📚 出處：Murray, Manual of Clinical Microbiology「Coccidioides immitis」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Dimorphic Fungi 章節。"
+   "exp": "✅ (B) 說明：Coccidioides immitis 為雙形性真菌，25℃培養形成關節孢子（arthroconidia），並有典型桶狀節孢子；在人體內形成球形體（spherule）並含內孢子，符合圖示特徵。\n❌ (A) Blastomyces dermatitidis 於 25℃呈菌絲狀，不形成關節孢子；體內為厚壁酵母。\n❌ (C) Histoplasma capsulatum 25℃產生 tuberculate macroconidia 與 microconidia，體內為小型酵母寄生於巨噬細胞。\n❌ (D) Paracoccidioides brasiliensis 25℃為菌絲狀，體內呈多重出芽（pilot wheel）酵母。\n📚 出處：Murray, Manual of Clinical Microbiology「Coccidioides immitis」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Dimorphic Fungi 章節。",
+   "fig": "img/q/114020_308_0503_65.webp"
   },
   {
    "n": 66,

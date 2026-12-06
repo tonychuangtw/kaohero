@@ -1021,7 +1021,8 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt6'] = {
     "皮炎芽生黴菌（Blastomyces dermatitidis）"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：Blastomyces dermatitidis 為北美地方性全身性黴菌病（blastomycosis）病原，菌絲型可見由菌絲或孢子柄產生圓形至梨形的小分生孢子。\n❌ (A) Coccidioides immitis 菌絲型產生 arthroconidia，不為圓形／梨形孢子。\n❌ (B) Paracoccidioides brasiliensis 主要見於中南美洲，特徵為多重出芽的「舵輪狀」酵母。\n❌ (C) Histoplasma capsulatum 特徵孢子為 tuberculate macroconidia，亦不符合。\n📚 出處：臨床黴菌學「Blastomyces dermatitidis 菌絲型之梨形分生孢子與全身性黴菌病」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Dimorphic Fungi。"
+   "exp": "✅ (D) 說明：Blastomyces dermatitidis 為北美地方性全身性黴菌病（blastomycosis）病原，菌絲型可見由菌絲或孢子柄產生圓形至梨形的小分生孢子。\n❌ (A) Coccidioides immitis 菌絲型產生 arthroconidia，不為圓形／梨形孢子。\n❌ (B) Paracoccidioides brasiliensis 主要見於中南美洲，特徵為多重出芽的「舵輪狀」酵母。\n❌ (C) Histoplasma capsulatum 特徵孢子為 tuberculate macroconidia，亦不符合。\n📚 出處：臨床黴菌學「Blastomyces dermatitidis 菌絲型之梨形分生孢子與全身性黴菌病」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Dimorphic Fungi。",
+   "fig": "img/q/111100_308_44_72.webp"
   },
   {
    "n": 73,

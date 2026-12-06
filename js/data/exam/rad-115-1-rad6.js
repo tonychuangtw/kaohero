@@ -892,7 +892,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad6'] = {
     "丙",
     "丁"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/115020_309_0605_63.webp"
   },
   {
    "n": 64,

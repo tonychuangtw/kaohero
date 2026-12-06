@@ -369,12 +369,12 @@ window.APP_EXAM_PAPERS['ot-112-2-ot1'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "由前至後，光線通過眼球構造的順序為何？ 玻璃體（vitreous body） 水晶體（lens） 角膜（cornea）",
+   "q": "由前至後，光線通過眼球構造的順序為何？①玻璃體（vitreous body） ②水晶體（lens） ③角膜（cornea）",
    "o": [
-    "A.",
-    "B.",
-    "C.",
-    "D."
+    "①②③",
+    "①③②",
+    "③①②",
+    "③②①"
    ],
    "a": 3
   },

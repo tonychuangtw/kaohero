@@ -350,7 +350,8 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
     "ADH（antidiuretic hormone）antagonist"
    ],
    "void": true,
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105020_305_11_24.webp"
   },
   {
    "n": 25,
@@ -824,7 +825,8 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
     "易受esterase水解代謝"
    ],
    "a": 1,
-   "exp": "✅ (B) 本題選錯誤者。此化合物是小分子的酯類降血脂藥（clofibrate 型），不是高分子的離子交換樹脂。\n❌ (A) 其合成起始物為對氯酚。\n❌ (C) 它經 PPAR-α 途徑降低三酸甘油酯。\n❌ (D) 分子中的酯基易被酯酶水解成活性酸。\n📚 出處：Foye's Principles of Medicinal Chemistry"
+   "exp": "✅ (B) 本題選錯誤者。此化合物是小分子的酯類降血脂藥（clofibrate 型），不是高分子的離子交換樹脂。\n❌ (A) 其合成起始物為對氯酚。\n❌ (C) 它經 PPAR-α 途徑降低三酸甘油酯。\n❌ (D) 分子中的酯基易被酯酶水解成活性酸。\n📚 出處：Foye's Principles of Medicinal Chemistry",
+   "fig": "img/q/105020_305_11_57.webp"
   },
   {
    "n": 58,
@@ -1137,7 +1139,8 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
     "抗老年癡呆症",
     "抗帕金森氏症"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105020_305_11_79.webp"
   },
   {
    "n": 80,
@@ -1150,7 +1153,8 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
     "③",
     "④"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105020_305_11_79.webp"
   }
  ]
 };

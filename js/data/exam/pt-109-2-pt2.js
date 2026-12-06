@@ -914,7 +914,8 @@ window.APP_EXAM_PAPERS['pt-109-2-pt2'] = {
     "可能為急性心肌梗塞併發心室頻脈（ventricular tachycardia），給予非同步體外心臟電擊（un-synchronizedDC shock）200J",
     "可能為急性大腦出血壓迫腦幹併發心室頻脈（ventricular tachycardia），給予氣管插管併降腦壓劑治療"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109100_311_55_64.webp"
   },
   {
    "n": 65,

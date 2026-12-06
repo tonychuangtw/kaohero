@@ -763,7 +763,8 @@ window.APP_EXAM_PAPERS['vet-105-2-vet6'] = {
     "兔",
     "雞"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/105100_314_66_54.webp"
   },
   {
    "n": 55,

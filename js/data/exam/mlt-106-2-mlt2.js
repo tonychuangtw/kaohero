@@ -501,7 +501,8 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
     "large granular lymphocyte",
     "normoblast"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106100_308_22_35.webp"
   },
   {
    "n": 36,
@@ -514,7 +515,8 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
     "plasma cell",
     "normoblast"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106100_308_22_36.webp"
   },
   {
    "n": 37,
@@ -527,7 +529,8 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
     "large granular lymphocyte",
     "pseudo Pelger-Huët cell"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106100_308_22_37.webp"
   },
   {
    "n": 38,
@@ -877,7 +880,8 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
     "無法判斷須重作檢驗"
    ],
    "a": 3,
-   "exp": "✅ (D) 唾液試驗需同時檢測唾液中的 ABH 血型物質與血球本身的 ABO 血型，才能判定是分泌型或非分泌型；本題僅憑表中結果無法確認血球型別與唾液物質是否一致，兩者資料不完整或結果矛盾時應重作檢驗，故無法逕行判定。\n❌ (A) 判定為 A 型分泌型需唾液出現 A 物質且血球為 A 型，表中資料不足以支持此結論。\n❌ (B) 不分泌型（non-secretor）之判定需唾液完全測不到 H、A、B 物質，且血球有明確型別，本結果不足以確立。\n❌ (C) 判定 B 型分泌型需唾液含 B 物質並與血球型別相符，表中並無充分佐證。\n📚 出處：AABB Technical Manual 唾液分泌型血型物質測定（saliva inhibition test）章節；分泌型／非分泌型判定原則。"
+   "exp": "✅ (D) 唾液試驗需同時檢測唾液中的 ABH 血型物質與血球本身的 ABO 血型，才能判定是分泌型或非分泌型；本題僅憑表中結果無法確認血球型別與唾液物質是否一致，兩者資料不完整或結果矛盾時應重作檢驗，故無法逕行判定。\n❌ (A) 判定為 A 型分泌型需唾液出現 A 物質且血球為 A 型，表中資料不足以支持此結論。\n❌ (B) 不分泌型（non-secretor）之判定需唾液完全測不到 H、A、B 物質，且血球有明確型別，本結果不足以確立。\n❌ (C) 判定 B 型分泌型需唾液含 B 物質並與血球型別相符，表中並無充分佐證。\n📚 出處：AABB Technical Manual 唾液分泌型血型物質測定（saliva inhibition test）章節；分泌型／非分泌型判定原則。",
+   "fig": "img/q/106100_308_22_62.webp"
   },
   {
    "n": 63,
@@ -1087,7 +1091,8 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
     "hairy cell leukemia"
    ],
    "a": 1,
-   "exp": "✅ (B) 圖中箭頭所指細胞有明顯 vacuoles（胞質空泡），為 Burkitt lymphoma 之典型特徵。此淋巴瘤細胞胞質中常含脂質空泡，抹片染色下呈多個明顯空泡。\n❌ (A) Multiple myeloma 漿細胞特徵為核偏位、胞質嗜鹼，無明顯空泡。\n❌ (C) Follicular lymphoma 以小淋巴細胞與中心母細胞混合、無此空泡特徵為主。\n❌ (D) Hairy cell leukemia 特徵為胞質有毛狀突起，非明顯空泡。\n📚 出處：WHO 淋巴瘤分類；Burkitt lymphoma 細胞形態學特徵（胞質空泡）。"
+   "exp": "✅ (B) 圖中箭頭所指細胞有明顯 vacuoles（胞質空泡），為 Burkitt lymphoma 之典型特徵。此淋巴瘤細胞胞質中常含脂質空泡，抹片染色下呈多個明顯空泡。\n❌ (A) Multiple myeloma 漿細胞特徵為核偏位、胞質嗜鹼，無明顯空泡。\n❌ (C) Follicular lymphoma 以小淋巴細胞與中心母細胞混合、無此空泡特徵為主。\n❌ (D) Hairy cell leukemia 特徵為胞質有毛狀突起，非明顯空泡。\n📚 出處：WHO 淋巴瘤分類；Burkitt lymphoma 細胞形態學特徵（胞質空泡）。",
+   "fig": "img/q/106100_308_22_77.webp"
   },
   {
    "n": 78,
@@ -1101,7 +1106,8 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
     "t(12;21)(p13;q22)"
    ],
    "a": 0,
-   "exp": "✅ (A) Burkitt lymphoma 之典型染色體變化為 t(8;14)(q24;q32)，即 MYC 基因（8q24）與免疫球蛋白重鏈基因（14q32）易位，導致 MYC 過度表現。\n❌ (B) t(11;14)(q13;q32) 為 mantle cell lymphoma 之 CCND1/IgH 易位。\n❌ (C) t(14;18)(q32;q21) 為 follicular lymphoma 之 BCL2/IgH 易位。\n❌ (D) t(12;21)(p13;q22) 為兒童 B-ALL 常見之 TEL-AML1 易位。\n📚 出處：WHO 淋巴瘤分類；Burkitt lymphoma t(8;14) 易位。"
+   "exp": "✅ (A) Burkitt lymphoma 之典型染色體變化為 t(8;14)(q24;q32)，即 MYC 基因（8q24）與免疫球蛋白重鏈基因（14q32）易位，導致 MYC 過度表現。\n❌ (B) t(11;14)(q13;q32) 為 mantle cell lymphoma 之 CCND1/IgH 易位。\n❌ (C) t(14;18)(q32;q21) 為 follicular lymphoma 之 BCL2/IgH 易位。\n❌ (D) t(12;21)(p13;q22) 為兒童 B-ALL 常見之 TEL-AML1 易位。\n📚 出處：WHO 淋巴瘤分類；Burkitt lymphoma t(8;14) 易位。",
+   "fig": "img/q/106100_308_22_77.webp"
   },
   {
    "n": 79,

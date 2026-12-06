@@ -589,7 +589,8 @@ window.APP_EXAM_PAPERS['pha-106-2-ph1'] = {
     "oxazepam"
    ],
    "a": 3,
-   "exp": "✅ (D) diazepam 先經 N-去甲基化成 nordazepam，再經 3-位羥化即得 oxazepam，是仍具活性的最終代謝物。\n❌ (A) flurazepam 是另一個獨立的藥物。\n❌ (B) 3-hydroxydiazepam（temazepam）只經羥化，未去甲基。\n❌ (C) nimetazepam 是另一種 benzodiazepine，不是其代謝物。\n📚 出處：Foye's Principles of Medicinal Chemistry—Benzodiazepines"
+   "exp": "✅ (D) diazepam 先經 N-去甲基化成 nordazepam，再經 3-位羥化即得 oxazepam，是仍具活性的最終代謝物。\n❌ (A) flurazepam 是另一個獨立的藥物。\n❌ (B) 3-hydroxydiazepam（temazepam）只經羥化，未去甲基。\n❌ (C) nimetazepam 是另一種 benzodiazepine，不是其代謝物。\n📚 出處：Foye's Principles of Medicinal Chemistry—Benzodiazepines",
+   "fig": "img/q/106100_305_11_41.webp"
   },
   {
    "n": 42,
@@ -719,7 +720,8 @@ window.APP_EXAM_PAPERS['pha-106-2-ph1'] = {
     "R ＝NO ，R ＝NH1 2 2 2"
    ],
    "a": 0,
-   "exp": "✅ (A) metronidazole 為 2-甲基-5-硝基咪唑，即硝基與甲基分別在對應位置（R1＝NO₂、R2＝CH₃）。\n❌ (B) 以胺基取代硝基就失去被還原成自由基的抗菌活性。\n❌ (C) 兩個取代基位置顛倒。\n❌ (D) 含兩個氮取代基的組合不是 metronidazole。\n📚 出處：Foye's Principles of Medicinal Chemistry—Antiprotozoal Agents"
+   "exp": "✅ (A) metronidazole 為 2-甲基-5-硝基咪唑，即硝基與甲基分別在對應位置（R1＝NO₂、R2＝CH₃）。\n❌ (B) 以胺基取代硝基就失去被還原成自由基的抗菌活性。\n❌ (C) 兩個取代基位置顛倒。\n❌ (D) 含兩個氮取代基的組合不是 metronidazole。\n📚 出處：Foye's Principles of Medicinal Chemistry—Antiprotozoal Agents",
+   "fig": "img/q/106100_305_11_50.webp"
   },
   {
    "n": 51,

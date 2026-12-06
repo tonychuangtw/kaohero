@@ -653,7 +653,8 @@ window.APP_EXAM_PAPERS['vet-104-1-vet4'] = {
     "第3級房室阻礙（third-degree AV block）",
     "竇停止（sinus arrest）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104020_307_44_46.webp"
   },
   {
    "n": 47,
@@ -832,7 +833,8 @@ window.APP_EXAM_PAPERS['vet-104-1-vet4'] = {
     "直腸腫瘤",
     "前列腺腫瘤"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104020_307_44_59.webp"
   },
   {
    "n": 60,

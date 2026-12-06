@@ -591,7 +591,8 @@ window.APP_EXAM_PAPERS['pha-107-1-ph1'] = {
     "conjugation"
    ],
    "a": 2,
-   "exp": "✅ (C) 二氫吡啶環芳香化是脫去兩個氫（脫氫）的過程，本質上屬 CYP450 催化的氧化反應。\n❌ (A) 還原反應是加氫或得電子，方向相反。\n❌ (B) 水解需要水分子參與裂解鍵結。\n❌ (D) 接合反應屬第二相代謝。\n📚 出處：Foye's Principles of Medicinal Chemistry—Drug Metabolism"
+   "exp": "✅ (C) 二氫吡啶環芳香化是脫去兩個氫（脫氫）的過程，本質上屬 CYP450 催化的氧化反應。\n❌ (A) 還原反應是加氫或得電子，方向相反。\n❌ (B) 水解需要水分子參與裂解鍵結。\n❌ (D) 接合反應屬第二相代謝。\n📚 出處：Foye's Principles of Medicinal Chemistry—Drug Metabolism",
+   "fig": "img/q/107020_305_11_41.webp"
   },
   {
    "n": 42,
@@ -747,7 +748,8 @@ window.APP_EXAM_PAPERS['pha-107-1-ph1'] = {
     "Lys-Thr-Cys-Thr"
    ],
    "a": 1,
-   "exp": "✅ (B) octreotide 保留了 somatostatin 的 Phe-Trp-Lys-Thr 四肽核心，這正是與受體結合所必需的藥效基團。\n❌ (A) 雙硫鍵僅維持環狀構型，本身不是結合序列。\n❌ (C) 這段序列在 octreotide 中並未保留。\n❌ (D) 同樣不是共有的必要片段。\n📚 出處：Foye's Principles of Medicinal Chemistry—Peptide Hormones"
+   "exp": "✅ (B) octreotide 保留了 somatostatin 的 Phe-Trp-Lys-Thr 四肽核心，這正是與受體結合所必需的藥效基團。\n❌ (A) 雙硫鍵僅維持環狀構型，本身不是結合序列。\n❌ (C) 這段序列在 octreotide 中並未保留。\n❌ (D) 同樣不是共有的必要片段。\n📚 出處：Foye's Principles of Medicinal Chemistry—Peptide Hormones",
+   "fig": "img/q/107020_305_11_52.webp"
   },
   {
    "n": 53,
@@ -1075,7 +1077,8 @@ window.APP_EXAM_PAPERS['pha-107-1-ph1'] = {
     "aromatase之mechanism-based抑制劑"
    ],
    "a": 1,
-   "exp": "✅ (B) finasteride 是 5α-還原酶的機制依賴型（mechanism-based）抑制劑，與酵素形成穩定的雙氫化合物複合物而不可逆抑制。\n❌ (A) 它不是可逆抑制劑。\n❌ (C) 它不作用於芳香化酶。\n❌ (D) 芳香化酶的機制依賴型抑制劑是 exemestane。\n📚 出處：Foye's Principles of Medicinal Chemistry—Steroid Hormones"
+   "exp": "✅ (B) finasteride 是 5α-還原酶的機制依賴型（mechanism-based）抑制劑，與酵素形成穩定的雙氫化合物複合物而不可逆抑制。\n❌ (A) 它不是可逆抑制劑。\n❌ (C) 它不作用於芳香化酶。\n❌ (D) 芳香化酶的機制依賴型抑制劑是 exemestane。\n📚 出處：Foye's Principles of Medicinal Chemistry—Steroid Hormones",
+   "fig": "img/q/107020_305_11_75.webp"
   },
   {
    "n": 76,

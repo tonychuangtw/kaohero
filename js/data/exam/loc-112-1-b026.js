@@ -21,12 +21,14 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "type": "single",
    "q": "那一種線角繪製（line angle drawing）最能代表下列顯示的紐曼投影（Newman projection）？",
    "o": [
-    "A.",
-    "B.",
-    "C.",
-    "D."
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/112200_445_3407_1.webp",
+   "needfig": true
   },
   {
    "n": 2,
@@ -109,12 +111,14 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "type": "single",
    "q": "下列那一種化學結構是屬於芳香族（aromatic）系列？",
    "o": [
-    "A.",
-    "B.",
-    "C.",
-    "D."
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112200_445_3407_7.webp",
+   "needfig": true
   },
   {
    "n": 8,
@@ -163,14 +167,15 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列化學小分子結構已經使用於監測阿爾茨海默氏症（Alzheimer’s）患者澱粉樣斑塊（amyloidplaques）的發展（J. Med. Chem. 2011, 949）。那個序列按照氮（nitrogen）的 pKb 值，增加的順序是正確排列？NH3CO 3NS N",
+   "q": "下列化學小分子結構已經使用於監測阿爾茨海默氏症（Alzheimer’s）患者澱粉樣斑塊（amyloidplaques）的發展（J. Med. Chem. 2011, 949）。那個序列按照氮（nitrogen）的 pKb 值，增加的順序是正確排列？",
    "o": [
     "2<3<1",
     "3<2<1",
     "2<1<3",
     "1<3<2"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112200_445_3407_11.webp"
   },
   {
    "n": 12,
@@ -367,14 +372,15 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列結構中指定碳的形式電荷（formal charge）為何？OCCH2 H",
+   "q": "下列結構中指定碳的形式電荷（formal charge）為何？",
    "o": [
     "-1",
     "0",
     "+1",
     "+2"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112200_445_3407_25.webp"
   }
  ]
 };

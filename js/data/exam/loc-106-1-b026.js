@@ -152,7 +152,8 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
     "OOHCH3OH",
     "H"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/106190_435_2602_10.webp"
   },
   {
    "n": 11,

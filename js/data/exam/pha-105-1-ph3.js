@@ -760,7 +760,8 @@ window.APP_EXAM_PAPERS['pha-105-1-ph3'] = {
     "8"
    ],
    "a": 3,
-   "exp": "✅ (D) 谷濃度出現在下一次給藥之前，即給藥後第 8 小時。\n❌ (A) 第 2 小時多在吸收與峰值附近。\n❌ (B) 第 4 小時仍在下降過程中。\n❌ (C) 第 6 小時尚未到最低點。\n📚 出處：Shargel, Multiple-Dosage Regimens"
+   "exp": "✅ (D) 谷濃度出現在下一次給藥之前，即給藥後第 8 小時。\n❌ (A) 第 2 小時多在吸收與峰值附近。\n❌ (B) 第 4 小時仍在下降過程中。\n❌ (C) 第 6 小時尚未到最低點。\n📚 出處：Shargel, Multiple-Dosage Regimens",
+   "fig": "img/q/105020_305_33_53.webp"
   },
   {
    "n": 54,

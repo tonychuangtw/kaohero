@@ -960,7 +960,8 @@ window.APP_EXAM_PAPERS['rt-114-2-rt2'] = {
     "不能判斷",
     "正常"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/114090_313_0902_68.webp"
   },
   {
    "n": 69,
@@ -1070,7 +1071,8 @@ window.APP_EXAM_PAPERS['rt-114-2-rt2'] = {
     "心室顫動（ventricular fibrillation）",
     "心室早期收縮（premature ventricular contraction）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/114090_313_0902_76.webp"
   },
   {
    "n": 77,

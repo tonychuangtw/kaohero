@@ -237,7 +237,8 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt2'] = {
     "protein 4.1"
    ],
    "a": 2,
-   "exp": "✅ (C) Spectrin（α、β 次單元）為紅血球膜骨架主要蛋白，分子量約 240 kDa（α 鏈）／220 kDa（β 鏈），是選項中分子量最大者。\n❌ (A) Actin 分子量約 42 kDa，是骨架中最小者之一。\n❌ (B) Ankyrin 約 200 kDa，仍小於 spectrin。\n❌ (D) Protein 4.1 約 80 kDa，明顯小於 spectrin。\n📚 出處：紅血球膜骨架蛋白分子量比較；spectrin（240/220 kDa）vs actin（42 kDa）。"
+   "exp": "✅ (C) Spectrin（α、β 次單元）為紅血球膜骨架主要蛋白，分子量約 240 kDa（α 鏈）／220 kDa（β 鏈），是選項中分子量最大者。\n❌ (A) Actin 分子量約 42 kDa，是骨架中最小者之一。\n❌ (B) Ankyrin 約 200 kDa，仍小於 spectrin。\n❌ (D) Protein 4.1 約 80 kDa，明顯小於 spectrin。\n📚 出處：紅血球膜骨架蛋白分子量比較；spectrin（240/220 kDa）vs actin（42 kDa）。",
+   "fig": "img/q/102100_311_22_16.webp"
   },
   {
    "n": 17,
@@ -279,7 +280,8 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt2'] = {
     "AML M4"
    ],
    "a": 3,
-   "exp": "✅ (D) AML M4（acute myelomonocytic leukemia）同時具骨髓系與單核球系特徵，故 MPO 與 CAE 陽性（myeloid）加上 ANBE 陽性（monocytic），臨床常見牙齦增生、出血與白血病細胞過高，符合本題。\n❌ (A) AML M0 為未分化型，MPO 與 CAE 通常陰性。\n❌ (B) AML M1 為無成熟之粒系白血病，ANBE 陰性。\n❌ (C) AML M3（APL）以 PML-RARα 與異常前髓球為特徵，ANBE 陰性。\n📚 出處：AML 分型（FAB／WHO）染色特徵；M4 myelomonocytic 之 MPO／CAE／ANBE 表現。"
+   "exp": "✅ (D) AML M4（acute myelomonocytic leukemia）同時具骨髓系與單核球系特徵，故 MPO 與 CAE 陽性（myeloid）加上 ANBE 陽性（monocytic），臨床常見牙齦增生、出血與白血病細胞過高，符合本題。\n❌ (A) AML M0 為未分化型，MPO 與 CAE 通常陰性。\n❌ (B) AML M1 為無成熟之粒系白血病，ANBE 陰性。\n❌ (C) AML M3（APL）以 PML-RARα 與異常前髓球為特徵，ANBE 陰性。\n📚 出處：AML 分型（FAB／WHO）染色特徵；M4 myelomonocytic 之 MPO／CAE／ANBE 表現。",
+   "fig": "img/q/102100_311_22_19.webp"
   },
   {
    "n": 20,
@@ -335,7 +337,8 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt2'] = {
     "ALL L3"
    ],
    "a": 0,
-   "exp": "✅ (A) 45 歲女性、白血球高達 230,000/μL、basophil 明顯增加、合併貧血與脾腫大，為典型 chronic myeloid leukemia（CML）表現，basophilia 是 CML 相對具特異性的特徵，抹片可見完整分化之顆粒球系列增生。\n❌ (B) CLL 白血球多為成熟小淋巴球增生，不會有 basophil 明顯增加。\n❌ (C) AML M4（急性骨髓單核球白血病）以 blast 及單核球為主，非 basophilia。\n❌ (D) ALL L3 為 Burkitt 型淋巴母細胞，無 basophilia。\n📚 出處：CML 診斷特徵：白血球極高、basophilia、脾腫大、Ph 染色體 t(9;22)/BCR-ABL1。"
+   "exp": "✅ (A) 45 歲女性、白血球高達 230,000/μL、basophil 明顯增加、合併貧血與脾腫大，為典型 chronic myeloid leukemia（CML）表現，basophilia 是 CML 相對具特異性的特徵，抹片可見完整分化之顆粒球系列增生。\n❌ (B) CLL 白血球多為成熟小淋巴球增生，不會有 basophil 明顯增加。\n❌ (C) AML M4（急性骨髓單核球白血病）以 blast 及單核球為主，非 basophilia。\n❌ (D) ALL L3 為 Burkitt 型淋巴母細胞，無 basophilia。\n📚 出處：CML 診斷特徵：白血球極高、basophilia、脾腫大、Ph 染色體 t(9;22)/BCR-ABL1。",
+   "fig": "img/q/102100_311_22_23.webp"
   },
   {
    "n": 24,
@@ -559,7 +562,8 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt2'] = {
     "diffuse large cell lymphoma",
     "anaplastic large cell lymphoma"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/102100_311_22_39.webp"
   },
   {
    "n": 40,
@@ -1105,7 +1109,8 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt2'] = {
     "infectious mononucleosis"
    ],
    "a": 3,
-   "exp": "✅ (D) 17 歲女性、倦怠、頭痛、扁桃腺炎、淋巴腺腫、白血球升高達 25,000/μL、抹片有 15% atypical lymphocytes、heterophile antibody 陽性，為典型 infectious mononucleosis（傳染性單核球增多症）。\n❌ (A) Adult T cell leukemia 為 HTLV-1 引起，多見於成人，白血球高且抹片見花瓣狀（flower cell）T 細胞，heterophile antibody 陰性。\n❌ (B) AML 為骨髓性白血病，抹片見芽細胞，非 atypical lymphocytes，heterophile antibody 陰性。\n❌ (C) AIDS 為 HIV 感染，臨床表現與 heterophile antibody 陽性不符。\n📚 出處：Harrison's Principles of Internal Medicine，Infectious Mononucleosis 章節；heterophile antibody 陽性為特徵。"
+   "exp": "✅ (D) 17 歲女性、倦怠、頭痛、扁桃腺炎、淋巴腺腫、白血球升高達 25,000/μL、抹片有 15% atypical lymphocytes、heterophile antibody 陽性，為典型 infectious mononucleosis（傳染性單核球增多症）。\n❌ (A) Adult T cell leukemia 為 HTLV-1 引起，多見於成人，白血球高且抹片見花瓣狀（flower cell）T 細胞，heterophile antibody 陰性。\n❌ (B) AML 為骨髓性白血病，抹片見芽細胞，非 atypical lymphocytes，heterophile antibody 陰性。\n❌ (C) AIDS 為 HIV 感染，臨床表現與 heterophile antibody 陽性不符。\n📚 出處：Harrison's Principles of Internal Medicine，Infectious Mononucleosis 章節；heterophile antibody 陽性為特徵。",
+   "fig": "img/q/102100_311_22_78.webp"
   },
   {
    "n": 79,
@@ -1119,7 +1124,8 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt2'] = {
     "TB"
    ],
    "a": 2,
-   "exp": "✅ (C) 傳染性單核球增多症由 Epstein-Barr virus（EBV）感染引起，EBV 經唾液傳播，感染 B 細胞並引發強烈 T 細胞反應，臨床出現發燒、咽炎、淋巴腺腫及異嗜性抗體。\n❌ (A) HTLV-1 引起成人 T 細胞白血病/淋巴瘤，非傳染性單核球增多症。\n❌ (B) HIV 引起愛滋病，急性感染期症狀類似但 heterophile antibody 陰性，且病原不同。\n❌ (D) TB（結核分枝桿菌）引起結核病，非此疾病之病原。\n📚 出處：Harrison's Principles of Internal Medicine，Epstein-Barr Virus 感染章節。"
+   "exp": "✅ (C) 傳染性單核球增多症由 Epstein-Barr virus（EBV）感染引起，EBV 經唾液傳播，感染 B 細胞並引發強烈 T 細胞反應，臨床出現發燒、咽炎、淋巴腺腫及異嗜性抗體。\n❌ (A) HTLV-1 引起成人 T 細胞白血病/淋巴瘤，非傳染性單核球增多症。\n❌ (B) HIV 引起愛滋病，急性感染期症狀類似但 heterophile antibody 陰性，且病原不同。\n❌ (D) TB（結核分枝桿菌）引起結核病，非此疾病之病原。\n📚 出處：Harrison's Principles of Internal Medicine，Epstein-Barr Virus 感染章節。",
+   "fig": "img/q/102100_311_22_78.webp"
   },
   {
    "n": 80,
@@ -1133,7 +1139,8 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt2'] = {
     "NK cell"
    ],
    "a": 0,
-   "exp": "✅ (A) 傳染性單核球增多症抹片中 atypical lymphocytes 實際上是活化之 T 細胞（多為 CD8+ 細胞毒性 T 細胞），它們是對 EBV 感染之 B 細胞產生免疫反應的宿主細胞，而非被感染的 B 細胞。\n❌ (B) B 細胞為 EBV 感染之目標細胞，但 atypical lymphocytes 主流為反應性 T 細胞。\n❌ (C) Plasma cell 非 atypical lymphocyte 之主要細胞型態。\n❌ (D) NK cell 非此疾病 atypical lymphocytes 的主要成分。\n📚 出處：Harrison's Principles of Internal Medicine，Infectious Mononucleosis 章節；atypical lymphocytes 為活化 T 細胞。"
+   "exp": "✅ (A) 傳染性單核球增多症抹片中 atypical lymphocytes 實際上是活化之 T 細胞（多為 CD8+ 細胞毒性 T 細胞），它們是對 EBV 感染之 B 細胞產生免疫反應的宿主細胞，而非被感染的 B 細胞。\n❌ (B) B 細胞為 EBV 感染之目標細胞，但 atypical lymphocytes 主流為反應性 T 細胞。\n❌ (C) Plasma cell 非 atypical lymphocyte 之主要細胞型態。\n❌ (D) NK cell 非此疾病 atypical lymphocytes 的主要成分。\n📚 出處：Harrison's Principles of Internal Medicine，Infectious Mononucleosis 章節；atypical lymphocytes 為活化 T 細胞。",
+   "fig": "img/q/102100_311_22_78.webp"
   }
  ]
 };

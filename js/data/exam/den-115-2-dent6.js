@@ -363,7 +363,8 @@ window.APP_EXAM_PAPERS['den-115-2-dent6'] = {
     "建議直接做假牙以恢復美觀"
    ],
    "a": 3,
-   "exp": "✅ (D) 本題問「何者錯誤」。由選項可知此為上顎正中間隙（midline diastema）的年輕恆牙列病例，正確處置是矯正關閉間隙並去除病因；直接做假牙必須修磨健康齒質、且未解決繫帶或多生牙等成因，對 22 歲患者屬破壞性且治標不治本的處置，故為錯誤敘述。\n❌ (A) 高位附著、穿入齒間乳頭的上唇繫帶是正中間隙常見成因，臨床上可在矯正關閉間隙的同時或之後施行繫帶切除術（frenectomy），敘述正確。\n❌ (B) 正中多生牙（mesiodens）同樣會造成正中間隙，且可能仍埋伏於骨內，上顎咬合片（occlusal film）正是確認其有無與位置的標準影像檢查，敘述正確。\n❌ (C) 因繫帶或多生牙造成的正中間隙復發率高，矯正結束後建議使用固定式維持器（如舌側黏著維持絲）長期保持，敘述正確。\n📚 出處：齒顎矯正學—正中間隙（midline diastema）之病因與處置；口腔顎面外科—唇繫帶切除術與多生牙影像診斷。"
+   "exp": "✅ (D) 本題問「何者錯誤」。由選項可知此為上顎正中間隙（midline diastema）的年輕恆牙列病例，正確處置是矯正關閉間隙並去除病因；直接做假牙必須修磨健康齒質、且未解決繫帶或多生牙等成因，對 22 歲患者屬破壞性且治標不治本的處置，故為錯誤敘述。\n❌ (A) 高位附著、穿入齒間乳頭的上唇繫帶是正中間隙常見成因，臨床上可在矯正關閉間隙的同時或之後施行繫帶切除術（frenectomy），敘述正確。\n❌ (B) 正中多生牙（mesiodens）同樣會造成正中間隙，且可能仍埋伏於骨內，上顎咬合片（occlusal film）正是確認其有無與位置的標準影像檢查，敘述正確。\n❌ (C) 因繫帶或多生牙造成的正中間隙復發率高，矯正結束後建議使用固定式維持器（如舌側黏著維持絲）長期保持，敘述正確。\n📚 出處：齒顎矯正學—正中間隙（midline diastema）之病因與處置；口腔顎面外科—唇繫帶切除術與多生牙影像診斷。",
+   "fig": "img/q/115090_304_0306_25.webp"
   },
   {
    "n": 26,
@@ -590,7 +591,8 @@ window.APP_EXAM_PAPERS['den-115-2-dent6'] = {
     "第二乳臼齒施行牙髓切除術（pulpectomy）的目標之一是改善根岔處（furcation）病灶"
    ],
    "a": 1,
-   "exp": "✅ (B) 沒有膿腫不等於牙髓健康：第一乳臼齒若有深齲、鄰接面透射影像或叩診異常，仍必須做牙髓活性與根尖狀態的評估並考慮牙髓治療，用「沒有膿腫」直接排除是錯的。\n❌ (A) 敘述正確：5 歲孩童的乳臼齒是維持空間的關鍵，拔牙都不是第一選擇。\n❌ (C) 敘述正確：乳臼齒做完牙髓治療後齒質脆弱，以不鏽鋼牙冠覆蓋是標準且合理的贋復方式。\n❌ (D) 敘述正確：乳臼齒的根岔病灶多來自受感染的牙髓經副根管擴散，牙髓切除術的目的之一就是讓這個病灶癒合。\n📚 出處：McDonald and Avery's Dentistry for the Child and Adolescent, 11th ed.（Pulp therapy for the primary dentition）。"
+   "exp": "✅ (B) 沒有膿腫不等於牙髓健康：第一乳臼齒若有深齲、鄰接面透射影像或叩診異常，仍必須做牙髓活性與根尖狀態的評估並考慮牙髓治療，用「沒有膿腫」直接排除是錯的。\n❌ (A) 敘述正確：5 歲孩童的乳臼齒是維持空間的關鍵，拔牙都不是第一選擇。\n❌ (C) 敘述正確：乳臼齒做完牙髓治療後齒質脆弱，以不鏽鋼牙冠覆蓋是標準且合理的贋復方式。\n❌ (D) 敘述正確：乳臼齒的根岔病灶多來自受感染的牙髓經副根管擴散，牙髓切除術的目的之一就是讓這個病灶癒合。\n📚 出處：McDonald and Avery's Dentistry for the Child and Adolescent, 11th ed.（Pulp therapy for the primary dentition）。",
+   "fig": "img/q/115090_304_0306_41.webp"
   },
   {
    "n": 42,
@@ -604,7 +606,8 @@ window.APP_EXAM_PAPERS['den-115-2-dent6'] = {
     "兒童在經歷過長時間抗生素或類固醇療程後，容易發生此類感染"
    ],
    "a": 2,
-   "exp": "✅ (C) 這是念珠菌造成的黴菌感染，該用的是抗黴菌藥（nystatin 懸液、clotrimazole 口含錠或 fluconazole），acyclovir 是抗「病毒」藥，對念珠菌完全無效，所以這句錯誤。\n❌ (A) 敘述正確：假膜型念珠菌症的白色斑塊可被擦除，擦掉後露出發紅甚至出血的底面。\n❌ (B) 敘述正確：不論成人或兒童，免疫功能低下都是念珠菌伺機感染的條件。\n❌ (D) 敘述正確：長期使用抗生素或類固醇會破壞菌叢平衡與局部免疫，是兒童發生鵝口瘡的常見背景。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Candidiasis）；McDonald and Avery's Dentistry for the Child and Adolescent, 11th ed.。"
+   "exp": "✅ (C) 這是念珠菌造成的黴菌感染，該用的是抗黴菌藥（nystatin 懸液、clotrimazole 口含錠或 fluconazole），acyclovir 是抗「病毒」藥，對念珠菌完全無效，所以這句錯誤。\n❌ (A) 敘述正確：假膜型念珠菌症的白色斑塊可被擦除，擦掉後露出發紅甚至出血的底面。\n❌ (B) 敘述正確：不論成人或兒童，免疫功能低下都是念珠菌伺機感染的條件。\n❌ (D) 敘述正確：長期使用抗生素或類固醇會破壞菌叢平衡與局部免疫，是兒童發生鵝口瘡的常見背景。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Candidiasis）；McDonald and Avery's Dentistry for the Child and Adolescent, 11th ed.。",
+   "fig": "img/q/115090_304_0306_42.webp"
   },
   {
    "n": 43,
@@ -618,7 +621,8 @@ window.APP_EXAM_PAPERS['den-115-2-dent6'] = {
     "該男童若居住在飲用水含氟 0.03 ppm 以上之地區，不建議額外攝取氟錠"
    ],
    "a": 3,
-   "exp": "✅ (D) 0.03 ppm 遠低於 0.3 ppm 的門檻，屬於低氟地區；依氟補充劑的給予準則，這種情況反而「應該」依年齡評估是否給予氟錠，所以說不建議額外攝取是錯的。\n❌ (A) 敘述正確：小心去除齲齒後若未露髓，間接覆髓是保存活髓的首選。\n❌ (B) 敘述正確：年輕恆牙若在去齲過程中露髓，冠髓切除術是可行的活髓治療。\n❌ (C) 敘述正確：第一大臼齒剛萌發時的深窩溝正是齲齒好發處，及時封填可有效預防。\n📚 出處：ADA / AAPD Fluoride Supplement Schedule；McDonald and Avery's Dentistry for the Child and Adolescent, 11th ed.（Fluoride supplementation）。"
+   "exp": "✅ (D) 0.03 ppm 遠低於 0.3 ppm 的門檻，屬於低氟地區；依氟補充劑的給予準則，這種情況反而「應該」依年齡評估是否給予氟錠，所以說不建議額外攝取是錯的。\n❌ (A) 敘述正確：小心去除齲齒後若未露髓，間接覆髓是保存活髓的首選。\n❌ (B) 敘述正確：年輕恆牙若在去齲過程中露髓，冠髓切除術是可行的活髓治療。\n❌ (C) 敘述正確：第一大臼齒剛萌發時的深窩溝正是齲齒好發處，及時封填可有效預防。\n📚 出處：ADA / AAPD Fluoride Supplement Schedule；McDonald and Avery's Dentistry for the Child and Adolescent, 11th ed.（Fluoride supplementation）。",
+   "fig": "img/q/115090_304_0306_43.webp"
   },
   {
    "n": 44,
@@ -897,7 +901,8 @@ window.APP_EXAM_PAPERS['den-115-2-dent6'] = {
     "此幼兒園在研究末期的 ECC 盛行率為 D/A",
     "此幼兒園這三年的 ECC 發生率為 D/C"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/115090_304_0306_63.webp"
   },
   {
    "n": 64,

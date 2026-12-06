@@ -82,7 +82,8 @@ window.APP_EXAM_PAPERS['den-112-2-dent1'] = {
     "標示C：滑車",
     "標示D：外直肌"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112100_303_11_5.webp"
   },
   {
    "n": 6,

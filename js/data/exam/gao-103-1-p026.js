@@ -231,14 +231,15 @@ window.APP_EXAM_PAPERS['gao-103-1-p026'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "已知一有向圖（directed graph）如下，若自節點（vertex）a 出發進行廣度優先走訪（breadth-first traversal），則下列何者是可能的走訪順序？ab ＿＿＿ c ＿＿＿ d ＿＿＿ efg",
+   "q": "已知一有向圖（directed graph）如下，若自節點（vertex）a 出發進行廣度優先走訪（breadth-first traversal），則下列何者是可能的走訪順序？",
    "o": [
     "abfgcde",
     "aegcdbf",
     "abcdefg",
     "adfgbce"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103080_417_1404_16.webp"
   },
   {
    "n": 17,

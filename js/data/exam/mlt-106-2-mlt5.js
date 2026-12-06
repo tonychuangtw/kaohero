@@ -559,7 +559,8 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt5'] = {
     "ammonium biurate crystal"
    ],
    "a": 1,
-   "exp": "✅ (B) 依尿沉渣結晶形態，此圖為uric acid crystal（尿酸結晶），故選B。\n❌ (A) calcium oxalate crystal呈信封狀或啞鈴狀，與此圖不同。\n❌ (C) cholesterol crystal呈缺角方形薄片，少見於尿液。\n❌ (D) ammonium biurate crystal呈刺球狀（thorn apple），與此圖不同。\n📚 出處：臨床鏡檢學尿沉渣結晶形態（尿酸結晶）"
+   "exp": "✅ (B) 依尿沉渣結晶形態，此圖為uric acid crystal（尿酸結晶），故選B。\n❌ (A) calcium oxalate crystal呈信封狀或啞鈴狀，與此圖不同。\n❌ (C) cholesterol crystal呈缺角方形薄片，少見於尿液。\n❌ (D) ammonium biurate crystal呈刺球狀（thorn apple），與此圖不同。\n📚 出處：臨床鏡檢學尿沉渣結晶形態（尿酸結晶）",
+   "fig": "img/q/106100_308_33_39.webp"
   },
   {
    "n": 40,
@@ -573,7 +574,8 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt5'] = {
     "12.0"
    ],
    "a": 1,
-   "exp": "✅ (B) 尿酸結晶多出現於酸性尿，pH約6.0左右，故選B。\n❌ (A) pH 3.0過酸，非典型尿酸結晶尿。\n❌ (C) pH 9.0為鹼性尿，易出現磷酸鹽或ammonium biurate結晶。\n❌ (D) pH 12.0過鹼，非尿酸結晶形成環境。\n📚 出處：臨床鏡檢學尿液pH與結晶形成關係（尿酸結晶與酸性尿）"
+   "exp": "✅ (B) 尿酸結晶多出現於酸性尿，pH約6.0左右，故選B。\n❌ (A) pH 3.0過酸，非典型尿酸結晶尿。\n❌ (C) pH 9.0為鹼性尿，易出現磷酸鹽或ammonium biurate結晶。\n❌ (D) pH 12.0過鹼，非尿酸結晶形成環境。\n📚 出處：臨床鏡檢學尿液pH與結晶形成關係（尿酸結晶與酸性尿）",
+   "fig": "img/q/106100_308_33_39.webp"
   },
   {
    "n": 41,

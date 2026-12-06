@@ -730,7 +730,8 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt3'] = {
     "L-glutamate"
    ],
    "a": 1,
-   "exp": "✅ (B) AST 催化 aspartate 與 α-ketoglutarate 生成 oxaloacetate 與 glutamate，MD 再將 oxaloacetate 轉為 malate 並使 NADH 氧化成 NAD⁺；反應中 NADH 減少，故於 340 nm 測 NADH 吸光值下降速率。\n❌ (A) NAD⁺ 在 340 nm 吸光極低，且為生成物，非監測對象。\n❌ (C) L-malate 為產物，不具 340 nm 特異吸收。\n❌ (D) L-glutamate 亦為產物，於 340 nm 無吸收變化。\n📚 出處：臨床生化學酵素測定章節「AST 偶聯 MD 指示反應與 NADH 監測」"
+   "exp": "✅ (B) AST 催化 aspartate 與 α-ketoglutarate 生成 oxaloacetate 與 glutamate，MD 再將 oxaloacetate 轉為 malate 並使 NADH 氧化成 NAD⁺；反應中 NADH 減少，故於 340 nm 測 NADH 吸光值下降速率。\n❌ (A) NAD⁺ 在 340 nm 吸光極低，且為生成物，非監測對象。\n❌ (C) L-malate 為產物，不具 340 nm 特異吸收。\n❌ (D) L-glutamate 亦為產物，於 340 nm 無吸收變化。\n📚 出處：臨床生化學酵素測定章節「AST 偶聯 MD 指示反應與 NADH 監測」",
+   "fig": "img/q/113090_308_55_51.webp"
   },
   {
    "n": 52,

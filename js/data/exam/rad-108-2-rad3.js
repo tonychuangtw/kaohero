@@ -1065,12 +1065,14 @@ window.APP_EXAM_PAPERS['rad-108-2-rad3'] = {
    "type": "single",
    "q": "低通濾波器（low-pass filter）之矩陣內數值以下列何者為佳？",
    "o": [
-    "A.",
-    "B.",
-    "C.",
-    "D."
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108100_309_33_76.webp",
+   "needfig": true
   },
   {
    "n": 77,

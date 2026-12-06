@@ -995,7 +995,8 @@ window.APP_EXAM_PAPERS['pha-109-2-ph3'] = {
     "loading dose: drug A>drug B>drug C",
     "volume of distribution: drug A= drug B= drug C"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109100_305_33_70.webp"
   },
   {
    "n": 71,
@@ -1038,7 +1039,8 @@ window.APP_EXAM_PAPERS['pha-109-2-ph3'] = {
     "29，不相當"
    ],
    "a": 1,
-   "exp": "✅ (B) 病人身高 163 公分、體重 103 公斤屬明顯肥胖，計算肌酸酐清除率時應以理想體重代入 Cockcroft-Gault 式：(140−52)×約 60 kg／(72×2.5) ≒ 29 mL/min，與圖解法結果相當。\n❌ (A) 20 mL/min 低估了本病人的腎功能。\n❌ (C) 數值與結論皆不符。\n❌ (D) 兩法結果其實相當，「不相當」的判斷錯誤。\n📚 出處：Applied Biopharmaceutics & Pharmacokinetics，腎功能評估"
+   "exp": "✅ (B) 病人身高 163 公分、體重 103 公斤屬明顯肥胖，計算肌酸酐清除率時應以理想體重代入 Cockcroft-Gault 式：(140−52)×約 60 kg／(72×2.5) ≒ 29 mL/min，與圖解法結果相當。\n❌ (A) 20 mL/min 低估了本病人的腎功能。\n❌ (C) 數值與結論皆不符。\n❌ (D) 兩法結果其實相當，「不相當」的判斷錯誤。\n📚 出處：Applied Biopharmaceutics & Pharmacokinetics，腎功能評估",
+   "fig": "img/q/109100_305_33_73.webp"
   },
   {
    "n": 74,
@@ -1080,7 +1082,8 @@ window.APP_EXAM_PAPERS['pha-109-2-ph3'] = {
     "8.75"
    ],
    "a": 3,
-   "exp": "✅ (D) 由表可讀出單次靜脈注射 100 mg 後 C0 = 10 mg/L，且每經 4 小時濃度減半（t½ = 4 小時，恰等於給藥間隔 τ）。重複注射時第 n 次給藥前的最低濃度為前幾次殘留量相加：令 x = e^(−kτ) = 0.5，第 4 次給藥前 Cmin = 10 × (0.5 + 0.25 + 0.125) = 8.75 mg/L。\n❌ (A) 1.25 mg/L 只是最早那一次劑量經 12 小時（三個半衰期）後剩下的部分，未把後兩次劑量的殘留加進來。\n❌ (B) 2.5 mg/L 是單次劑量經 8 小時（兩個半衰期）後的殘留，同樣漏算蓄積。\n❌ (C) 5 mg/L 是第一次注射後 4 小時的谷底濃度，此時尚未發生任何蓄積。\n📚 出處：多劑量靜脈注射蓄積公式 Cmin = C0·e^(−kτ)(1−e^(−nkτ))/(1−e^(−kτ))，Shargel《Applied Biopharmaceutics and Pharmacokinetics》多劑量給藥章。"
+   "exp": "✅ (D) 由表可讀出單次靜脈注射 100 mg 後 C0 = 10 mg/L，且每經 4 小時濃度減半（t½ = 4 小時，恰等於給藥間隔 τ）。重複注射時第 n 次給藥前的最低濃度為前幾次殘留量相加：令 x = e^(−kτ) = 0.5，第 4 次給藥前 Cmin = 10 × (0.5 + 0.25 + 0.125) = 8.75 mg/L。\n❌ (A) 1.25 mg/L 只是最早那一次劑量經 12 小時（三個半衰期）後剩下的部分，未把後兩次劑量的殘留加進來。\n❌ (B) 2.5 mg/L 是單次劑量經 8 小時（兩個半衰期）後的殘留，同樣漏算蓄積。\n❌ (C) 5 mg/L 是第一次注射後 4 小時的谷底濃度，此時尚未發生任何蓄積。\n📚 出處：多劑量靜脈注射蓄積公式 Cmin = C0·e^(−kτ)(1−e^(−nkτ))/(1−e^(−kτ))，Shargel《Applied Biopharmaceutics and Pharmacokinetics》多劑量給藥章。",
+   "fig": "img/q/109100_305_33_76.webp"
   },
   {
    "n": 77,
@@ -1093,7 +1096,8 @@ window.APP_EXAM_PAPERS['pha-109-2-ph3'] = {
     "15",
     "20"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109100_305_33_77.webp"
   },
   {
    "n": 78,

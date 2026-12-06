@@ -334,7 +334,8 @@ window.APP_EXAM_PAPERS['tea-103-1-t2007'] = {
     "基底線",
     "X 光透視法"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/tea_103_10_4_23.webp"
   },
   {
    "n": 24,

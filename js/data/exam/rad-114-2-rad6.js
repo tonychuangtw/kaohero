@@ -542,7 +542,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad6'] = {
     "時期 3 曲線斜率可反映清除率（elimination rate）"
    ],
    "a": 3,
-   "exp": "✅ (D) 正常腎圖第三期為排泄期。峰值後計數下降的速度，可反映示蹤劑自腎臟及集尿系統排出的快慢。\n❌ (A) 第一期因血流快速到達而陡升，通常比第二期陡。\n❌ (B) 第一期主要反映腎灌流，單憑其斜率無法求得 GFR。\n❌ (C) 第二期主要反映腎實質攝取，機轉依製劑而為過濾或小管分泌。\n📚 出處：動態腎圖的灌流期、實質攝取期與排泄期"
+   "exp": "✅ (D) 正常腎圖第三期為排泄期。峰值後計數下降的速度，可反映示蹤劑自腎臟及集尿系統排出的快慢。\n❌ (A) 第一期因血流快速到達而陡升，通常比第二期陡。\n❌ (B) 第一期主要反映腎灌流，單憑其斜率無法求得 GFR。\n❌ (C) 第二期主要反映腎實質攝取，機轉依製劑而為過濾或小管分泌。\n📚 出處：動態腎圖的灌流期、實質攝取期與排泄期",
+   "fig": "img/q/114090_309_0605_38.webp"
   },
   {
    "n": 39,
@@ -568,7 +569,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad6'] = {
     "橋本甲亢（Hashitoxicosis）",
     "亞急性甲狀腺炎（subacute thyroiditis）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/114090_309_0605_40.webp"
   },
   {
    "n": 41,
@@ -579,9 +581,10 @@ window.APP_EXAM_PAPERS['rad-114-2-rad6'] = {
     "葛瑞夫茲症（Graves disease）",
     "正常心臟攝取",
     "毒性結節（toxic nodular goiter）",
-    "胸內甲狀腺結節（intra-thoracic goiter）99m"
+    "胸內甲狀腺結節（intra-thoracic goiter）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/114090_309_0605_41.webp"
   },
   {
    "n": 42,
@@ -720,7 +723,7 @@ window.APP_EXAM_PAPERS['rad-114-2-rad6'] = {
     "蜂窩組織炎（cellulitis）",
     "腫瘍（abscesses）",
     "腹膜炎（peritonitis）",
-    "腸胃基質瘤（gastrointestinal stromal tumor）14 14"
+    "腸胃基質瘤（gastrointestinal stromal tumor）"
    ],
    "a": 2,
    "fig": "img/q/114090_309_0605_51.webp",
@@ -1037,12 +1040,14 @@ window.APP_EXAM_PAPERS['rad-114-2-rad6'] = {
    "type": "single",
    "q": "下列何種蛻變方式會釋放出微中子？",
    "o": [
-    "A.",
-    "B.",
-    "C.",
-    "D."
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/114090_309_0605_74.webp",
+   "needfig": true
   },
   {
    "n": 75,

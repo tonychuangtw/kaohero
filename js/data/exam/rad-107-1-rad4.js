@@ -194,7 +194,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad4'] = {
     "③④",
     "①④"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/107020_309_44_13.webp"
   },
   {
    "n": 14,

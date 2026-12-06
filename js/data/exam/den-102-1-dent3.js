@@ -574,7 +574,8 @@ window.APP_EXAM_PAPERS['den-102-1-dent3'] = {
     "牙齦緣削修器（gingival margin trimmer）"
    ],
    "a": 0,
-   "exp": "✅ (A) 錯誤在此。四位數式的第一個數字 12 代表刀刃寬度為「1.2 mm」（以十分之一毫米為單位），不是 12.5 mm。\n❌ (B) 正確。第三個數字 7 代表刀刃長度 7 mm。\n❌ (C) 正確。第四個數字 14 是刀刃與柄的夾角（百分度）。\n❌ (D) 正確。有四個數字（含第二個角度數字 100）的正是牙齦緣削修器。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry，手用器械命名章節"
+   "exp": "✅ (A) 錯誤在此。四位數式的第一個數字 12 代表刀刃寬度為「1.2 mm」（以十分之一毫米為單位），不是 12.5 mm。\n❌ (B) 正確。第三個數字 7 代表刀刃長度 7 mm。\n❌ (C) 正確。第四個數字 14 是刀刃與柄的夾角（百分度）。\n❌ (D) 正確。有四個數字（含第二個角度數字 100）的正是牙齦緣削修器。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry，手用器械命名章節",
+   "fig": "img/q/102020_302_33_40.webp"
   },
   {
    "n": 41,
@@ -742,7 +743,8 @@ window.APP_EXAM_PAPERS['den-102-1-dent3'] = {
     "④"
    ],
    "a": 1,
-   "exp": "✅ (B) 弧形緣（chamfer）是全金屬冠外復形體最常建議的完成線：金屬厚度足夠、應力分布好且齒質犧牲最少。\n❌ (A) 刀緣式邊緣的金屬過薄且不易辨識邊緣位置。\n❌ (C) 肩台適合全瓷或瓷金屬冠的唇側，對金屬冠而言磨得太多。\n❌ (D) 加斜面的設計主要用於瓷金屬冠的金屬邊緣。\n📚 出處：Shillingburg, Fundamentals of Fixed Prosthodontics，完成線設計章節"
+   "exp": "✅ (B) 弧形緣（chamfer）是全金屬冠外復形體最常建議的完成線：金屬厚度足夠、應力分布好且齒質犧牲最少。\n❌ (A) 刀緣式邊緣的金屬過薄且不易辨識邊緣位置。\n❌ (C) 肩台適合全瓷或瓷金屬冠的唇側，對金屬冠而言磨得太多。\n❌ (D) 加斜面的設計主要用於瓷金屬冠的金屬邊緣。\n📚 出處：Shillingburg, Fundamentals of Fixed Prosthodontics，完成線設計章節",
+   "fig": "img/q/102020_302_33_52.webp"
   },
   {
    "n": 53,

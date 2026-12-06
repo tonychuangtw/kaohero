@@ -1030,7 +1030,8 @@ window.APP_EXAM_PAPERS['pha-109-1-ph3'] = {
     "KM/Vmax"
    ],
    "a": 1,
-   "exp": "✅ (B) 以 V 對 V/C 作圖（Eadie-Hofstee 型），關係式為 V＝Vmax −KM(V/C)，其 Y 軸截距即為 Vmax，斜率為 −KM。\n❌ (A) 1/Vmax 是 Lineweaver-Burk 圖（1/V 對 1/C）的 Y 截距。\n❌ (C) Vmax/KM 是 Eadie-Hofstee 圖的 X 軸截距。\n❌ (D) KM/Vmax 是 Hanes-Woolf 圖的斜率相關參數。\n📚 出處：Applied Biopharmaceutics & Pharmacokinetics，Michaelis-Menten 線性化作圖"
+   "exp": "✅ (B) 以 V 對 V/C 作圖（Eadie-Hofstee 型），關係式為 V＝Vmax −KM(V/C)，其 Y 軸截距即為 Vmax，斜率為 −KM。\n❌ (A) 1/Vmax 是 Lineweaver-Burk 圖（1/V 對 1/C）的 Y 截距。\n❌ (C) Vmax/KM 是 Eadie-Hofstee 圖的 X 軸截距。\n❌ (D) KM/Vmax 是 Hanes-Woolf 圖的斜率相關參數。\n📚 出處：Applied Biopharmaceutics & Pharmacokinetics，Michaelis-Menten 線性化作圖",
+   "fig": "img/q/109020_305_33_72.webp"
   },
   {
    "n": 73,
@@ -1057,7 +1058,8 @@ window.APP_EXAM_PAPERS['pha-109-1-ph3'] = {
     "丙",
     "丁"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109020_305_33_74.webp"
   },
   {
    "n": 75,
@@ -1085,7 +1087,8 @@ window.APP_EXAM_PAPERS['pha-109-1-ph3'] = {
     "50、0.22、15、1.90"
    ],
    "a": 2,
-   "exp": "✅ (C) 二室模式中 A 對應快速的分布相（α＝1.90）、B 對應緩慢的排除相（β＝0.22），且分布相截距 A 大於排除相截距 B，故為 A＝50、α＝1.90、B＝15、β＝0.22。\n❌ (A) 把較小的截距配給分布相，與圖形不符。\n❌ (B) 速率常數與截距的配對顛倒。\n❌ (D) 同樣把 α 與 β 配錯。\n📚 出處：Applied Biopharmaceutics & Pharmacokinetics，二室模式參數"
+   "exp": "✅ (C) 二室模式中 A 對應快速的分布相（α＝1.90）、B 對應緩慢的排除相（β＝0.22），且分布相截距 A 大於排除相截距 B，故為 A＝50、α＝1.90、B＝15、β＝0.22。\n❌ (A) 把較小的截距配給分布相，與圖形不符。\n❌ (B) 速率常數與截距的配對顛倒。\n❌ (D) 同樣把 α 與 β 配錯。\n📚 出處：Applied Biopharmaceutics & Pharmacokinetics，二室模式參數",
+   "fig": "img/q/109020_305_33_76.webp"
   },
   {
    "n": 77,
@@ -1099,7 +1102,8 @@ window.APP_EXAM_PAPERS['pha-109-1-ph3'] = {
     "0.05"
    ],
    "a": 1,
-   "exp": "✅ (B) AUC＝A／α ＋ B／β＝50／1.90 ＋ 15／0.22＝26.3＋68.2 ≒ 94.5 μg·h/mL（即 mg·h/L）。\n❌ (A) 189 是把兩項相加後再乘二的誤算。\n❌ (C) 0.10 與數量級不符。\n❌ (D) 0.05 同樣不符。\n📚 出處：Applied Biopharmaceutics & Pharmacokinetics，AUC 計算"
+   "exp": "✅ (B) AUC＝A／α ＋ B／β＝50／1.90 ＋ 15／0.22＝26.3＋68.2 ≒ 94.5 μg·h/mL（即 mg·h/L）。\n❌ (A) 189 是把兩項相加後再乘二的誤算。\n❌ (C) 0.10 與數量級不符。\n❌ (D) 0.05 同樣不符。\n📚 出處：Applied Biopharmaceutics & Pharmacokinetics，AUC 計算",
+   "fig": "img/q/109020_305_33_76.webp"
   },
   {
    "n": 78,

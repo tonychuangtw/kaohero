@@ -915,7 +915,8 @@ window.APP_EXAM_PAPERS['rt-107-1-rt6'] = {
     "病人明顯有持續性低血氧，懷疑慢性阻塞性肺病引發，須安排肺功能檢查；另亦須肺部高解析度電腦斷層檢查（HRCT），以釐清是否有肺間質病變",
     "屬於複雜性睡眠呼吸中止症（complex sleep apnea），CPAP與BiPAP效果不佳，宜安排ASV（adaptiveservo ventilation）調整測試"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107020_313_66_65.webp"
   },
   {
    "n": 66,

@@ -1034,7 +1034,8 @@ window.APP_EXAM_PAPERS['rt-112-2-rt2'] = {
     "Mobitz二型房室阻斷",
     "竇性緩脈"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/112100_313_22_73.webp"
   },
   {
    "n": 74,

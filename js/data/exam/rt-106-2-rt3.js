@@ -565,7 +565,8 @@ window.APP_EXAM_PAPERS['rt-106-2-rt3'] = {
     "再吸入吐出的氣體",
     "過度通氣（hyperventilation）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106100_313_33_40.webp"
   },
   {
    "n": 41,

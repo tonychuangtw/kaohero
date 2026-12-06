@@ -423,7 +423,8 @@ window.APP_EXAM_PAPERS['den-110-2-dent3'] = {
     "a-完整表面（intact surface layer）；b-透光區（translucent zone）；c-暗區（dark zone）；d-病灶體（body ofthe lesion）"
    ],
    "a": 0,
-   "exp": "✅ (A) 由外往內依序是：a 完整表面層（表面仍有再礦化的礦物覆蓋）、b 病灶體（脫礦最嚴重的核心）、c 暗區、d 透光區（最深處的病灶前緣）——這個「表面完整、底下已空」的結構正是早期齲齒可逆的原因。\n❌ (B) 把透光區與病灶體的位置對調。\n❌ (C) 把完整表面層放到最深處。\n❌ (D) 把病灶體排到最內側。\n📚 出處：Fejerskov & Kidd, Dental Caries, 3rd ed.（Zones of enamel caries）。"
+   "exp": "✅ (A) 由外往內依序是：a 完整表面層（表面仍有再礦化的礦物覆蓋）、b 病灶體（脫礦最嚴重的核心）、c 暗區、d 透光區（最深處的病灶前緣）——這個「表面完整、底下已空」的結構正是早期齲齒可逆的原因。\n❌ (B) 把透光區與病灶體的位置對調。\n❌ (C) 把完整表面層放到最深處。\n❌ (D) 把病灶體排到最內側。\n📚 出處：Fejerskov & Kidd, Dental Caries, 3rd ed.（Zones of enamel caries）。",
+   "fig": "img/q/110100_304_33_29.webp"
   },
   {
    "n": 30,
@@ -746,7 +747,8 @@ window.APP_EXAM_PAPERS['den-110-2-dent3'] = {
     "牙釉質發育不全（enamel hypoplasia）"
    ],
    "a": 0,
-   "exp": "✅ (A) 四環黴素會與正在形成的牙本質中的鈣結合，在整顆牙留下由灰褐到藍灰的「水平帶狀」變色，而且雙側對稱地出現在同一時期發育的牙齒上——這種內源性的深層染色是它的招牌。\n❌ (B) 氟斑齒呈白色斑點或條紋，嚴重時才出現褐色與凹陷。\n❌ (C) 口腔衛生不良造成的是可清除的外源性染色。\n❌ (D) 牙釉質發育不全的特徵是釉質的凹陷與缺損，不是均勻的變色帶。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Tetracycline staining）。"
+   "exp": "✅ (A) 四環黴素會與正在形成的牙本質中的鈣結合，在整顆牙留下由灰褐到藍灰的「水平帶狀」變色，而且雙側對稱地出現在同一時期發育的牙齒上——這種內源性的深層染色是它的招牌。\n❌ (B) 氟斑齒呈白色斑點或條紋，嚴重時才出現褐色與凹陷。\n❌ (C) 口腔衛生不良造成的是可清除的外源性染色。\n❌ (D) 牙釉質發育不全的特徵是釉質的凹陷與缺損，不是均勻的變色帶。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Tetracycline staining）。",
+   "fig": "img/q/110100_304_33_52.webp"
   },
   {
    "n": 53,

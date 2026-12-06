@@ -97,7 +97,8 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt2'] = {
     "與Cooley氏貧血相關"
    ],
    "a": 3,
-   "exp": "✅ (D) 圖示為 supravital 染色下紅血球內出現 Heinz body（變性血色素）與咬痕細胞（bite cells），屬不穩定血色素／G6PD 缺乏相關；Cooley 氏貧血（β-thalassemia major）不會出現 Heinz body，故敘述錯誤。\n❌ (A) Heinz body 由不穩定血色素沉澱形成，敘述正確。\n❌ (B) G6PD 缺乏時氧化壓力造成 Heinz body，敘述正確。\n❌ (C) Heinz body 即變性血色素沉澱，敘述正確。\n📚 出處：Rodak's Hematology 紅血球包涵體章節；Heinz body、bite cell 與 G6PD 缺乏。"
+   "exp": "✅ (D) 圖示為 supravital 染色下紅血球內出現 Heinz body（變性血色素）與咬痕細胞（bite cells），屬不穩定血色素／G6PD 缺乏相關；Cooley 氏貧血（β-thalassemia major）不會出現 Heinz body，故敘述錯誤。\n❌ (A) Heinz body 由不穩定血色素沉澱形成，敘述正確。\n❌ (B) G6PD 缺乏時氧化壓力造成 Heinz body，敘述正確。\n❌ (C) Heinz body 即變性血色素沉澱，敘述正確。\n📚 出處：Rodak's Hematology 紅血球包涵體章節；Heinz body、bite cell 與 G6PD 缺乏。",
+   "fig": "img/q/113090_308_22_6.webp"
   },
   {
    "n": 7,
@@ -237,7 +238,8 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt2'] = {
     "可以染上網狀紅血球核酸"
    ],
    "a": 0,
-   "exp": "✅ (A) 超活體染色（如 new methylene blue）屬氧化性染料，可使殘存 RNA 沉澱成藍色網狀結構，並非還原試劑，故敘述錯誤。\n❌ (B) 可用於觀察海洋性貧血的紅血球包涵體（如 Hb H body），輔助鑑別甲型海洋性貧血，敘述正確。\n❌ (C) 可染出 Heinz body（變性血色素沉澱），敘述正確。\n❌ (D) 可染出網狀紅血球內的 RNA 網狀結構，敘述正確。\n📚 出處：Rodak's Hematology 超活體染色章節；supravital stain 用於 reticulocyte、Heinz body、Hb H body。"
+   "exp": "✅ (A) 超活體染色（如 new methylene blue）屬氧化性染料，可使殘存 RNA 沉澱成藍色網狀結構，並非還原試劑，故敘述錯誤。\n❌ (B) 可用於觀察海洋性貧血的紅血球包涵體（如 Hb H body），輔助鑑別甲型海洋性貧血，敘述正確。\n❌ (C) 可染出 Heinz body（變性血色素沉澱），敘述正確。\n❌ (D) 可染出網狀紅血球內的 RNA 網狀結構，敘述正確。\n📚 出處：Rodak's Hematology 超活體染色章節；supravital stain 用於 reticulocyte、Heinz body、Hb H body。",
+   "fig": "img/q/113090_308_22_16.webp"
   },
   {
    "n": 17,
@@ -251,7 +253,8 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt2'] = {
     "Myeloproliferative neoplasm"
    ],
    "a": 2,
-   "exp": "✅ (C) 70 歲男性、病理性骨折、貧血合併腎衰竭，抹片常見紅血球緡錢狀排列（rouleaux），為 multiple myeloma 典型表現（漿細胞浸潤骨髓、M 蛋白、腎病變與高血鈣）。\n❌ (A) Thalassemia 為遺傳性小球性貧血，不會造成病理性骨折與腎衰竭。\n❌ (B) Chronic lymphocytic leukemia 多見淋巴球增多，較少造成骨病變與腎衰竭。\n❌ (D) Myeloproliferative neoplasm 表現為血球增多，非典型病理性骨折表現。\n📚 出處：Hoffbrand's Essential Haematology 漿細胞疾病章節；multiple myeloma 之骨病變、腎衰竭與 rouleaux。"
+   "exp": "✅ (C) 70 歲男性、病理性骨折、貧血合併腎衰竭，抹片常見紅血球緡錢狀排列（rouleaux），為 multiple myeloma 典型表現（漿細胞浸潤骨髓、M 蛋白、腎病變與高血鈣）。\n❌ (A) Thalassemia 為遺傳性小球性貧血，不會造成病理性骨折與腎衰竭。\n❌ (B) Chronic lymphocytic leukemia 多見淋巴球增多，較少造成骨病變與腎衰竭。\n❌ (D) Myeloproliferative neoplasm 表現為血球增多，非典型病理性骨折表現。\n📚 出處：Hoffbrand's Essential Haematology 漿細胞疾病章節；multiple myeloma 之骨病變、腎衰竭與 rouleaux。",
+   "fig": "img/q/113090_308_22_17.webp"
   },
   {
    "n": 18,
@@ -307,7 +310,8 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt2'] = {
     "Heinz body"
    ],
    "a": 2,
-   "exp": "✅ (C) Barr body 是女性體細胞中兩條 X 染色體之一高度濃縮、不活化所形成的性染色質，位於細胞核邊緣呈小突起，正常女性周邊血抹片的中性球可見此「鼓槌狀」突出物（drumstick）。\n❌ (A) Auer rod 是髓系芽細胞胞質內的桿狀嗜天青顆粒，見於 AML，非核突出物。\n❌ (B) Howell-Jolly body 是紅血球內殘留的核殘餘物（小球狀），位於細胞質內而非核突出。\n❌ (D) Heinz body 是紅血球內變性血紅素沉積，需特殊染色才可見，位於紅血球內。\n📚 出處：Wintrobe's Clinical Hematology，週邊血液抹片型態學；Barr body／drumstick 於女性中性球之辨識。"
+   "exp": "✅ (C) Barr body 是女性體細胞中兩條 X 染色體之一高度濃縮、不活化所形成的性染色質，位於細胞核邊緣呈小突起，正常女性周邊血抹片的中性球可見此「鼓槌狀」突出物（drumstick）。\n❌ (A) Auer rod 是髓系芽細胞胞質內的桿狀嗜天青顆粒，見於 AML，非核突出物。\n❌ (B) Howell-Jolly body 是紅血球內殘留的核殘餘物（小球狀），位於細胞質內而非核突出。\n❌ (D) Heinz body 是紅血球內變性血紅素沉積，需特殊染色才可見，位於紅血球內。\n📚 出處：Wintrobe's Clinical Hematology，週邊血液抹片型態學；Barr body／drumstick 於女性中性球之辨識。",
+   "fig": "img/q/113090_308_22_21.webp"
   },
   {
    "n": 22,
@@ -756,7 +760,8 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt2'] = {
     "①Weibel-Palade body；②Dense granule；③Open canalicular system"
    ],
    "a": 2,
-   "exp": "✅ (C) 血小板 α-granule（①）內含 von Willebrand factor、fibrinogen 等；dense granule（②）內含 serotonin、ADP、鈣離子；lysosome（③）內含 cathepsin 等水解酶，故為 ①α-granule、②Dense granule、③Lysosome。\n❌ (A) Open canalicular system 為血小板表面內陷之通道，並非含 cathepsin 的胞器。\n❌ (B) Dense granule 不含 VWF；Weibel-Palade body 為內皮細胞胞器，非血小板胞器。\n❌ (D) Weibel-Palade body 屬內皮細胞，open canalicular system 亦不含 cathepsin。\n📚 出處：Williams Hematology 血小板結構章節；α-granule、dense granule、lysosome 內容物。"
+   "exp": "✅ (C) 血小板 α-granule（①）內含 von Willebrand factor、fibrinogen 等；dense granule（②）內含 serotonin、ADP、鈣離子；lysosome（③）內含 cathepsin 等水解酶，故為 ①α-granule、②Dense granule、③Lysosome。\n❌ (A) Open canalicular system 為血小板表面內陷之通道，並非含 cathepsin 的胞器。\n❌ (B) Dense granule 不含 VWF；Weibel-Palade body 為內皮細胞胞器，非血小板胞器。\n❌ (D) Weibel-Palade body 屬內皮細胞，open canalicular system 亦不含 cathepsin。\n📚 出處：Williams Hematology 血小板結構章節；α-granule、dense granule、lysosome 內容物。",
+   "fig": "img/q/113090_308_22_53.webp"
   },
   {
    "n": 54,
@@ -885,7 +890,8 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt2'] = {
     "ADP主要是抑制Enzyme 2"
    ],
    "a": 0,
-   "exp": "✅ (A) 此圖為血管內皮細胞合成 prostacyclin（PGI2）的路徑：ADP 刺激内皮細胞膜上的受體，活化 phospholipase A2 釋出 arachidonic acid，經 cyclo-oxygenase（COX）與 prostacyclin synthase 生成 PGI2，故主要在内皮細胞進行。\n❌ (B) Enzyme 3 應為 prostacyclin synthase，cyclo-oxygenase 是前面的 Enzyme 2，aspirin 是乙醯化 COX 而非此酵素。\n❌ (C) prostacyclin 是強效血管擴張與血小板抑制劑，功能為抑制而非活化血小板。\n❌ (D) ADP 是活化血小板、促進凝集的致效劑，會刺激内皮細胞釋放 PGI2，而非抑制 Enzyme 2。\n📚 出處：Robbins Basic Pathology 血栓章節；arachidonic acid 代謝、prostacyclin（PGI2）與 COX 抑制機轉。"
+   "exp": "✅ (A) 此圖為血管內皮細胞合成 prostacyclin（PGI2）的路徑：ADP 刺激内皮細胞膜上的受體，活化 phospholipase A2 釋出 arachidonic acid，經 cyclo-oxygenase（COX）與 prostacyclin synthase 生成 PGI2，故主要在内皮細胞進行。\n❌ (B) Enzyme 3 應為 prostacyclin synthase，cyclo-oxygenase 是前面的 Enzyme 2，aspirin 是乙醯化 COX 而非此酵素。\n❌ (C) prostacyclin 是強效血管擴張與血小板抑制劑，功能為抑制而非活化血小板。\n❌ (D) ADP 是活化血小板、促進凝集的致效劑，會刺激内皮細胞釋放 PGI2，而非抑制 Enzyme 2。\n📚 出處：Robbins Basic Pathology 血栓章節；arachidonic acid 代謝、prostacyclin（PGI2）與 COX 抑制機轉。",
+   "fig": "img/q/113090_308_22_62.webp"
   },
   {
    "n": 63,
@@ -1011,7 +1017,8 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt2'] = {
     "Anti- Fya"
    ],
    "a": 3,
-   "exp": "✅ (D) 依抗體鑑定表格，反應陽性的紅血球帶有 Fya 抗原、而陰性者不帶，或經酵素/其他處理後呈典型模式，比對後最符合 anti-Fya 的特異性，故選 D。\n❌ (A) anti-V 對應 V 抗原，與表列反應型態不符。\n❌ (B) anti-C 為 Rh 系統，陽性紅血球應呈 C 抗原對應模式，與本表不符。\n❌ (C) anti-P1 常見於低溫抗體，反應型態與表中比對結果不合。\n📚 出處：血庫學抗體鑑定（antibody identification）；依 panel cells 抗原欄與反應結果判讀特異性。"
+   "exp": "✅ (D) 依抗體鑑定表格，反應陽性的紅血球帶有 Fya 抗原、而陰性者不帶，或經酵素/其他處理後呈典型模式，比對後最符合 anti-Fya 的特異性，故選 D。\n❌ (A) anti-V 對應 V 抗原，與表列反應型態不符。\n❌ (B) anti-C 為 Rh 系統，陽性紅血球應呈 C 抗原對應模式，與本表不符。\n❌ (C) anti-P1 常見於低溫抗體，反應型態與表中比對結果不合。\n📚 出處：血庫學抗體鑑定（antibody identification）；依 panel cells 抗原欄與反應結果判讀特異性。",
+   "fig": "img/q/113090_308_22_71.webp"
   },
   {
    "n": 72,

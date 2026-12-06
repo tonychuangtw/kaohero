@@ -631,7 +631,8 @@ window.APP_EXAM_PAPERS['den-105-1-dent5'] = {
     "任意式堵凹（arbitrary blockout）"
    ],
    "a": 0,
-   "exp": "✅ (A) 支柱牙上放置鑄造環周牙鉤處，牙鉤臂尖要進入倒凹、其餘臂身貼著牙面，因此堵凹必須依牙鉤的外形把倒凹填成與牙鉤下緣一致的斜面，屬成型式堵凹。\n❌ (B) 平行式堵凹是把倒凹填成與就位道平行的垂直面，用於導平面、鄰接面與小連接體通過之處。\n❌ (C) 緩壓是在組織面或骨突處預留空隙以免壓迫黏膜，不是處理支柱牙倒凹的手法。\n❌ (D) 任意式堵凹用於與支架無關、模型上不需精確外形的區域，牙鉤所在部位不能任意填。\n📚 出處：Carr & Brown, McCracken's Removable Partial Prosthodontics, 12th ed.（Surveying and blockout: shaped / parallel / arbitrary blockout and relief）。"
+   "exp": "✅ (A) 支柱牙上放置鑄造環周牙鉤處，牙鉤臂尖要進入倒凹、其餘臂身貼著牙面，因此堵凹必須依牙鉤的外形把倒凹填成與牙鉤下緣一致的斜面，屬成型式堵凹。\n❌ (B) 平行式堵凹是把倒凹填成與就位道平行的垂直面，用於導平面、鄰接面與小連接體通過之處。\n❌ (C) 緩壓是在組織面或骨突處預留空隙以免壓迫黏膜，不是處理支柱牙倒凹的手法。\n❌ (D) 任意式堵凹用於與支架無關、模型上不需精確外形的區域，牙鉤所在部位不能任意填。\n📚 出處：Carr & Brown, McCracken's Removable Partial Prosthodontics, 12th ed.（Surveying and blockout: shaped / parallel / arbitrary blockout and relief）。",
+   "fig": "img/q/105020_304_55_44.webp"
   },
   {
    "n": 45,
@@ -911,7 +912,8 @@ window.APP_EXAM_PAPERS['den-105-1-dent5'] = {
     "最終印模當天做面弓轉移，並以石蠟質蠟片（paraffin wax）折疊成兩層後，取患者的中心關係咬合（centric relation）"
    ],
    "a": 2,
-   "exp": "✅ (C) 上顎多顆後牙缺失使雙側缺乏穩定的咬合止點，必須另外倒第二個模型製作記錄基底，再約診取面弓與中心咬合記錄，才能正確置位。\n❌ (A) 沒有穩定止點時徒手卡位一定不準確。\n❌ (B) 最終印模當天蠟型尚未硬化穩定，且未預留製作記錄基底的模型。\n❌ (D) 兩層石蠟蠟片太軟，且此病例的問題在缺乏止點而非中心關係的取得方式。\n📚 出處：Shillingburg, Fundamentals of Fixed Prosthodontics，咬合記錄與置位章節"
+   "exp": "✅ (C) 上顎多顆後牙缺失使雙側缺乏穩定的咬合止點，必須另外倒第二個模型製作記錄基底，再約診取面弓與中心咬合記錄，才能正確置位。\n❌ (A) 沒有穩定止點時徒手卡位一定不準確。\n❌ (B) 最終印模當天蠟型尚未硬化穩定，且未預留製作記錄基底的模型。\n❌ (D) 兩層石蠟蠟片太軟，且此病例的問題在缺乏止點而非中心關係的取得方式。\n📚 出處：Shillingburg, Fundamentals of Fixed Prosthodontics，咬合記錄與置位章節",
+   "fig": "img/q/105020_304_55_64.webp"
   },
   {
    "n": 65,
@@ -1009,7 +1011,8 @@ window.APP_EXAM_PAPERS['den-105-1-dent5'] = {
     "下顎頰側咬頭的頰側斜面（buccal incline of mandibular buccal cusps）碰觸上顎頰側咬頭的頰側斜面（buccal incline of maxillary buccal cusps）"
    ],
    "a": 1,
-   "exp": "✅ (B) 非工作側的干擾發生在下顎頰側咬頭的「舌側斜面」與上顎腭側咬頭的「頰側斜面」之間，這是最需要優先排除的有害接觸。\n❌ (A) 上顎腭側咬頭的腭側斜面在非工作側不會與下顎接觸。\n❌ (C) 這組斜面是工作側的接觸。\n❌ (D) 兩個頰側斜面之間不會在非工作側相碰。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion"
+   "exp": "✅ (B) 非工作側的干擾發生在下顎頰側咬頭的「舌側斜面」與上顎腭側咬頭的「頰側斜面」之間，這是最需要優先排除的有害接觸。\n❌ (A) 上顎腭側咬頭的腭側斜面在非工作側不會與下顎接觸。\n❌ (C) 這組斜面是工作側的接觸。\n❌ (D) 兩個頰側斜面之間不會在非工作側相碰。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion",
+   "fig": "img/q/105020_304_55_71.webp"
   },
   {
    "n": 72,

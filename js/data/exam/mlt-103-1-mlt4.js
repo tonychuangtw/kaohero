@@ -119,13 +119,15 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt4'] = {
    "type": "single",
    "q": "下列何者是T細胞接受器分子構造的示意圖？",
    "o": [
-    "A.",
-    "B.",
-    "C.",
-    "D."
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：本題須依題目所附圖示判斷，T 細胞受體（TCR）由 α／β（或 γ／δ）兩條多肽鏈以雙硫鍵相連構成，選項 B 之圖示符合此異二聚體結構，故選 B。\n❌ (A) 圖示結構不符 TCR 之 αβ 異二聚體形式。\n❌ (C) 圖示結構不符 TCR 之 αβ 異二聚體形式。\n❌ (D) 圖示結構不符 TCR 之 αβ 異二聚體形式。\n📚 出處：Janeway's Immunobiology T 細胞受體結構章節；Abbas Cellular and Molecular Immunology 第 7 章。"
+   "exp": "✅ (B) 說明：本題須依題目所附圖示判斷，T 細胞受體（TCR）由 α／β（或 γ／δ）兩條多肽鏈以雙硫鍵相連構成，選項 B 之圖示符合此異二聚體結構，故選 B。\n❌ (A) 圖示結構不符 TCR 之 αβ 異二聚體形式。\n❌ (C) 圖示結構不符 TCR 之 αβ 異二聚體形式。\n❌ (D) 圖示結構不符 TCR 之 αβ 異二聚體形式。\n📚 出處：Janeway's Immunobiology T 細胞受體結構章節；Abbas Cellular and Molecular Immunology 第 7 章。",
+   "fig": "img/q/103020_311_66_8.webp",
+   "needfig": true
   },
   {
    "n": 9,
@@ -335,7 +337,8 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt4'] = {
     "①④"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：抗核抗體免疫螢光呈周邊型／均勻型（peripheral/homogeneous）主要對應抗dsDNA與抗核小體抗體，見於全身性紅斑狼瘡（①）；抗Scl-70、抗centromere等造成核仁型或斑點型則見於硬皮症（④），故選①④。\n❌ (A) 類風濕性關節炎（②）以抗CCP抗體及類風濕因子為主，ANA陽性率低且非診斷依據。\n❌ (B) Goodpasture's syndrome（③）為抗基底膜（anti-GBM）抗體，ANA陰性。\n❌ (C) ②③皆非ANA圖型所對應之疾病。\n📚 出處：Janeway's Immunobiology 自體免疫章節；臨床血清免疫學「抗核抗體螢光圖型與疾病關聯」。"
+   "exp": "✅ (D) 說明：抗核抗體免疫螢光呈周邊型／均勻型（peripheral/homogeneous）主要對應抗dsDNA與抗核小體抗體，見於全身性紅斑狼瘡（①）；抗Scl-70、抗centromere等造成核仁型或斑點型則見於硬皮症（④），故選①④。\n❌ (A) 類風濕性關節炎（②）以抗CCP抗體及類風濕因子為主，ANA陽性率低且非診斷依據。\n❌ (B) Goodpasture's syndrome（③）為抗基底膜（anti-GBM）抗體，ANA陰性。\n❌ (C) ②③皆非ANA圖型所對應之疾病。\n📚 出處：Janeway's Immunobiology 自體免疫章節；臨床血清免疫學「抗核抗體螢光圖型與疾病關聯」。",
+   "fig": "img/q/103020_311_66_23.webp"
   },
   {
    "n": 24,

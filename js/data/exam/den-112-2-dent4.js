@@ -265,7 +265,8 @@ window.APP_EXAM_PAPERS['den-112-2-dent4'] = {
     "續發性疱疹感染"
    ],
    "a": 3,
-   "exp": "✅ (D) 放療後的病人免疫功能低下，潛伏在三叉神經節內的單純疱疹病毒容易再活化——嘴角出現成簇的小水疱並破潰結痂，正是續發性（復發性）疱疹感染的典型表現。\n❌ (A) 蜂窩性組織炎是瀰漫性的紅腫熱痛，不會形成成簇水疱。\n❌ (B) 放射線黏膜炎在治療期間與結束後數週內出現，三個月後才發作的時間點不符。\n❌ (C) 黴菌感染表現為白色可刮除的斑塊或紅斑，不是水疱。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Recurrent herpes simplex infection）。"
+   "exp": "✅ (D) 放療後的病人免疫功能低下，潛伏在三叉神經節內的單純疱疹病毒容易再活化——嘴角出現成簇的小水疱並破潰結痂，正是續發性（復發性）疱疹感染的典型表現。\n❌ (A) 蜂窩性組織炎是瀰漫性的紅腫熱痛，不會形成成簇水疱。\n❌ (B) 放射線黏膜炎在治療期間與結束後數週內出現，三個月後才發作的時間點不符。\n❌ (C) 黴菌感染表現為白色可刮除的斑塊或紅斑，不是水疱。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Recurrent herpes simplex infection）。",
+   "fig": "img/q/112100_304_44_18.webp"
   },
   {
    "n": 19,
@@ -461,7 +462,8 @@ window.APP_EXAM_PAPERS['den-112-2-dent4'] = {
     "造袋術通常不需使用預防性的抗生素，除非患者的健康狀況不佳"
    ],
    "a": 3,
-   "exp": "✅ (D) 造袋術只是把囊腔開一個窗與口腔相通，屬於清潔傷口的小手術；除非病人本身免疫或全身狀況不佳，並不需要常規給予預防性抗生素。\n❌ (A) 巨大囊腫已使下顎骨壁變薄，病理性骨折與下齒槽神經受壓都是必須事先規劃的風險。\n❌ (B) 對這麼大的病灶直接剜除加局部骨切除，創傷過大且犧牲不必要的骨量，應先造袋減壓。\n❌ (C) 造袋術只能讓囊腫縮小，之後仍須剜除把囊壁完整取出，單用並非最佳結果。\n📚 出處：Hupp, Contemporary Oral and Maxillofacial Surgery, 7th ed.（Marsupialization of large cysts）。"
+   "exp": "✅ (D) 造袋術只是把囊腔開一個窗與口腔相通，屬於清潔傷口的小手術；除非病人本身免疫或全身狀況不佳，並不需要常規給予預防性抗生素。\n❌ (A) 巨大囊腫已使下顎骨壁變薄，病理性骨折與下齒槽神經受壓都是必須事先規劃的風險。\n❌ (B) 對這麼大的病灶直接剜除加局部骨切除，創傷過大且犧牲不必要的骨量，應先造袋減壓。\n❌ (C) 造袋術只能讓囊腫縮小，之後仍須剜除把囊壁完整取出，單用並非最佳結果。\n📚 出處：Hupp, Contemporary Oral and Maxillofacial Surgery, 7th ed.（Marsupialization of large cysts）。",
+   "fig": "img/q/112100_304_44_32.webp"
   },
   {
    "n": 33,
@@ -969,7 +971,8 @@ window.APP_EXAM_PAPERS['den-112-2-dent4'] = {
     "tonsilloliths"
    ],
    "a": 0,
-   "exp": "✅ (A) 長期痤瘡（青春痘）的發炎病灶癒合後，可在真皮層發生異位性骨化，形成皮膚骨瘤（osteoma cutis），好發於臉頰；影像上是多發、邊緣清楚的小圓形緻密影，位置淺在皮膚軟組織內，與本例的長期青春痘病史完全吻合。\n❌ (B) 靜脈石（phleboliths）是血管瘤或靜脈畸形內的血栓鈣化，典型呈中央較透亮的同心圓「牛眼」狀，病人應有血管病變病史。\n❌ (C) 唾液腺結石（sialoliths）出現在腮腺管或頷下腺及其導管走行的位置，臨床多有進食時腺體腫脹疼痛，不會散布在痘疤處的皮膚層。\n❌ (D) 扁桃體結石（tonsilloliths）位於口咽扁桃體窩，在全景片上重疊於下頜枝後方，既不在頰部皮膚，咬翼片的視野也照不到。\n📚 出處：White & Pharoah, Oral Radiology: Principles and Interpretation, 8th ed., 軟組織鈣化與骨化章（osteoma cutis／phlebolith／sialolith／tonsillolith 之鑑別）。"
+   "exp": "✅ (A) 長期痤瘡（青春痘）的發炎病灶癒合後，可在真皮層發生異位性骨化，形成皮膚骨瘤（osteoma cutis），好發於臉頰；影像上是多發、邊緣清楚的小圓形緻密影，位置淺在皮膚軟組織內，與本例的長期青春痘病史完全吻合。\n❌ (B) 靜脈石（phleboliths）是血管瘤或靜脈畸形內的血栓鈣化，典型呈中央較透亮的同心圓「牛眼」狀，病人應有血管病變病史。\n❌ (C) 唾液腺結石（sialoliths）出現在腮腺管或頷下腺及其導管走行的位置，臨床多有進食時腺體腫脹疼痛，不會散布在痘疤處的皮膚層。\n❌ (D) 扁桃體結石（tonsilloliths）位於口咽扁桃體窩，在全景片上重疊於下頜枝後方，既不在頰部皮膚，咬翼片的視野也照不到。\n📚 出處：White & Pharoah, Oral Radiology: Principles and Interpretation, 8th ed., 軟組織鈣化與骨化章（osteoma cutis／phlebolith／sialolith／tonsillolith 之鑑別）。",
+   "fig": "img/q/112100_304_44_68.webp"
   },
   {
    "n": 69,
@@ -983,7 +986,8 @@ window.APP_EXAM_PAPERS['den-112-2-dent4'] = {
     "ameloblastoma"
    ],
    "a": 1,
-   "exp": "✅ (B) 殘餘囊腫依定義是牙齒拔除後仍留在骨內的根尖周囊腫，必須位於已無牙的區域，通常體積不大、生長緩慢且無症狀，最不可能造成 45 歲男性右下臉明顯腫脹，是本題最不可能的診斷。\n❌ (A) 含齒囊腫好發於下顎第三大臼齒，包覆阻生齒牙冠並可持續膨大而造成臉部腫脹。\n❌ (C) 齒源性角化囊腫最常見於下顎後牙區與升枝，沿骨髓腔前後生長，發現時往往已相當大。\n❌ (D) 造釉細胞瘤好發下顎臼齒—升枝區，多房性膨脹生長是造成下臉部腫脹的典型原因。\n📚 出處：Neville, Oral and Maxillofacial Pathology（Radicular and residual cyst；Dentigerous cyst；Odontogenic keratocyst；Ameloblastoma）。"
+   "exp": "✅ (B) 殘餘囊腫依定義是牙齒拔除後仍留在骨內的根尖周囊腫，必須位於已無牙的區域，通常體積不大、生長緩慢且無症狀，最不可能造成 45 歲男性右下臉明顯腫脹，是本題最不可能的診斷。\n❌ (A) 含齒囊腫好發於下顎第三大臼齒，包覆阻生齒牙冠並可持續膨大而造成臉部腫脹。\n❌ (C) 齒源性角化囊腫最常見於下顎後牙區與升枝，沿骨髓腔前後生長，發現時往往已相當大。\n❌ (D) 造釉細胞瘤好發下顎臼齒—升枝區，多房性膨脹生長是造成下臉部腫脹的典型原因。\n📚 出處：Neville, Oral and Maxillofacial Pathology（Radicular and residual cyst；Dentigerous cyst；Odontogenic keratocyst；Ameloblastoma）。",
+   "fig": "img/q/112100_304_44_69.webp"
   },
   {
    "n": 70,
@@ -1054,7 +1058,8 @@ window.APP_EXAM_PAPERS['den-112-2-dent4'] = {
     "蝶竇（sphenoid sinus）",
     "顴骨弓（zygomatic arch）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112100_304_44_73.webp"
   },
   {
    "n": 75,

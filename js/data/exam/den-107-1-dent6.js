@@ -195,7 +195,8 @@ window.APP_EXAM_PAPERS['den-107-1-dent6'] = {
     "圖C是第二級異常咬合（Class II malocclusion），診斷根據為上顎第一大臼齒近心頰側咬頭咬在下顎第一大臼齒頰側溝的近心處",
     "圖D齒列有代償性生長，可歸類為第一級異常咬合（Class I malocclusion）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107020_304_66_13.webp"
   },
   {
    "n": 14,
@@ -267,7 +268,8 @@ window.APP_EXAM_PAPERS['den-107-1-dent6'] = {
     "齒列矯正配合正顎手術可以是本病例治療計畫的選項之一"
    ],
    "a": 2,
-   "exp": "✅ (C) 敘述錯誤。側位頭顱 X 光片（lateral cephalometric radiograph）呈現的是矢狀向與垂直向關係，左右結構會互相重疊，無法評估左右差異；懷疑臉部不對稱時應以正面（posteroanterior）頭顱 X 光片為主，必要時輔以電腦斷層。\n❌ (A) 敘述正確。成年男性臉部不對稱最常見的來源即下顎骨（髁突增生、下顎體長度不等）造成的骨性不對稱。\n❌ (B) 敘述正確。正面拍攝、可同時比較左右側骨性標誌的頭顱片即為 PA cephalometric radiograph。\n❌ (D) 敘述正確。骨性不對稱單靠矯正無法代償時，術前術後齒列矯正配合正顎手術是標準治療選項之一。\n📚 出處：Proffit, Contemporary Orthodontics，顏面不對稱之診斷與影像評估（PA cephalometric analysis）。"
+   "exp": "✅ (C) 敘述錯誤。側位頭顱 X 光片（lateral cephalometric radiograph）呈現的是矢狀向與垂直向關係，左右結構會互相重疊，無法評估左右差異；懷疑臉部不對稱時應以正面（posteroanterior）頭顱 X 光片為主，必要時輔以電腦斷層。\n❌ (A) 敘述正確。成年男性臉部不對稱最常見的來源即下顎骨（髁突增生、下顎體長度不等）造成的骨性不對稱。\n❌ (B) 敘述正確。正面拍攝、可同時比較左右側骨性標誌的頭顱片即為 PA cephalometric radiograph。\n❌ (D) 敘述正確。骨性不對稱單靠矯正無法代償時，術前術後齒列矯正配合正顎手術是標準治療選項之一。\n📚 出處：Proffit, Contemporary Orthodontics，顏面不對稱之診斷與影像評估（PA cephalometric analysis）。",
+   "fig": "img/q/107020_304_66_18.webp"
   },
   {
    "n": 19,
@@ -322,7 +324,8 @@ window.APP_EXAM_PAPERS['den-107-1-dent6'] = {
     "圖C",
     "圖D"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107020_304_66_22.webp"
   },
   {
    "n": 23,
@@ -335,7 +338,8 @@ window.APP_EXAM_PAPERS['den-107-1-dent6'] = {
     "c",
     "d"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107020_304_66_23.webp"
   },
   {
    "n": 24,

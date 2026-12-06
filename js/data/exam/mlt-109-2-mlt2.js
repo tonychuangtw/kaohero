@@ -393,7 +393,8 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
     "Dendritic cell"
    ],
    "a": 0,
-   "exp": "✅ (A) 依題意及標準圖示，箭頭所指細胞具有雙葉核與橘紅色粗大顆粒，符合嗜酸性白血球（eosinophil）之形態特徵。\n❌ (B) Large granular lymphocyte 胞質含細小嗜天青顆粒，核呈腎形，與粗大橘紅顆粒不同。\n❌ (C) Mast cell 核圓、胞質充滿深紫黑色顆粒，且顆粒常覆蓋細胞核。\n❌ (D) Dendritic cell 具樹突狀胞質突起，形態與嗜酸性白血球明顯不同。\n📚 出處：Clinical Hematology 血液細胞形態學章節；eosinophil 雙葉核與橘紅顆粒。"
+   "exp": "✅ (A) 依題意及標準圖示，箭頭所指細胞具有雙葉核與橘紅色粗大顆粒，符合嗜酸性白血球（eosinophil）之形態特徵。\n❌ (B) Large granular lymphocyte 胞質含細小嗜天青顆粒，核呈腎形，與粗大橘紅顆粒不同。\n❌ (C) Mast cell 核圓、胞質充滿深紫黑色顆粒，且顆粒常覆蓋細胞核。\n❌ (D) Dendritic cell 具樹突狀胞質突起，形態與嗜酸性白血球明顯不同。\n📚 出處：Clinical Hematology 血液細胞形態學章節；eosinophil 雙葉核與橘紅顆粒。",
+   "fig": "img/q/109100_308_22_27.webp"
   },
   {
    "n": 28,
@@ -407,7 +408,8 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
     "Megaloblastic anemia"
    ],
    "a": 3,
-   "exp": "✅ (D) 圖示為嗜中性白血球出現核分葉過多（hypersegmentation，≥5 葉），為巨紅血球性貧血（megaloblastic anemia）之典型形態特徵，源於 DNA 合成障礙。\n❌ (A) Neutrophil leukocytosis 僅白血球總數上升，粒細胞形態一般正常，無核分葉過多。\n❌ (B) α-thalassemia 主要表現小球性低色素性紅血球，不造成嗜中性白血球核過度分葉。\n❌ (C) May-Hegglin anomaly 特徵為血小板減少與白血球胞質內 Döhle 樣包涵體，非核分葉過多。\n📚 出處：Clinical Hematology 巨紅血球性貧血章節；neutrophil hypersegmentation。"
+   "exp": "✅ (D) 圖示為嗜中性白血球出現核分葉過多（hypersegmentation，≥5 葉），為巨紅血球性貧血（megaloblastic anemia）之典型形態特徵，源於 DNA 合成障礙。\n❌ (A) Neutrophil leukocytosis 僅白血球總數上升，粒細胞形態一般正常，無核分葉過多。\n❌ (B) α-thalassemia 主要表現小球性低色素性紅血球，不造成嗜中性白血球核過度分葉。\n❌ (C) May-Hegglin anomaly 特徵為血小板減少與白血球胞質內 Döhle 樣包涵體，非核分葉過多。\n📚 出處：Clinical Hematology 巨紅血球性貧血章節；neutrophil hypersegmentation。",
+   "fig": "img/q/109100_308_22_28.webp"
   },
   {
    "n": 29,
@@ -435,7 +437,8 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
     "Hemoglobin electrophoresis"
    ],
    "a": 0,
-   "exp": "✅ (A) 圖示器具為骨髓穿刺針（如 Jamshidi 針），主要用於骨髓抽吸與切片檢查（bone marrow aspiration and biopsy）。\n❌ (B) WBC count 使用血球計數儀或血片，不需骨髓穿刺針。\n❌ (C) Platelet aggregation test 使用血小板凝集儀與比濁法，非此針具。\n❌ (D) Hemoglobin electrophoresis 使用電泳設備與醋酸纖維膜，與此針具無關。\n📚 出處：Clinical Hematology 骨髓檢查技術章節；骨髓穿刺針之用途。"
+   "exp": "✅ (A) 圖示器具為骨髓穿刺針（如 Jamshidi 針），主要用於骨髓抽吸與切片檢查（bone marrow aspiration and biopsy）。\n❌ (B) WBC count 使用血球計數儀或血片，不需骨髓穿刺針。\n❌ (C) Platelet aggregation test 使用血小板凝集儀與比濁法，非此針具。\n❌ (D) Hemoglobin electrophoresis 使用電泳設備與醋酸纖維膜，與此針具無關。\n📚 出處：Clinical Hematology 骨髓檢查技術章節；骨髓穿刺針之用途。",
+   "fig": "img/q/109100_308_22_30.webp"
   },
   {
    "n": 31,
@@ -687,7 +690,8 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
     "病人合血可用預溫法合血，避免溫型抗體之干擾"
    ],
    "a": 2,
-   "exp": "✅ (C) 依題幹抗體篩檢表中出現自體抗體（冷型），冷型自體抗體常干擾 ABO 血型檢驗（如反定型凝集、mixed field），故 ABO 血型檢驗可能受到干擾，為正確敘述。\n❌ (A) 表中表現為冷型自體抗體，非溫型；敘述與資料不符。\n❌ (B) 出現自體抗體並不能排除異體抗體存在，仍需進一步抗體鑑定，敘述過度。\n❌ (D) 預溫法用於避免冷型（低溫反應）抗體干擾，並非避免溫型抗體，敘述用詞錯誤。\n📚 出處：AABB Technical Manual；冷型自體抗體對 ABO 檢驗的干擾與預溫法適用。"
+   "exp": "✅ (C) 依題幹抗體篩檢表中出現自體抗體（冷型），冷型自體抗體常干擾 ABO 血型檢驗（如反定型凝集、mixed field），故 ABO 血型檢驗可能受到干擾，為正確敘述。\n❌ (A) 表中表現為冷型自體抗體，非溫型；敘述與資料不符。\n❌ (B) 出現自體抗體並不能排除異體抗體存在，仍需進一步抗體鑑定，敘述過度。\n❌ (D) 預溫法用於避免冷型（低溫反應）抗體干擾，並非避免溫型抗體，敘述用詞錯誤。\n📚 出處：AABB Technical Manual；冷型自體抗體對 ABO 檢驗的干擾與預溫法適用。",
+   "fig": "img/q/109100_308_22_48.webp"
   },
   {
    "n": 49,
@@ -701,7 +705,8 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
     "anti-Jka"
    ],
    "a": 3,
-   "exp": "✅ (D) Anti-Jka 屬 Kell 系統（Kidd 系統）IgG 抗體，其反應會因酵素（ficin／papain）處理而加強，且常與延遲性溶血性輸血反應有關，最符合題幹描述。\n❌ (A) Anti-D 為 Rh 系統抗體，酵素處理會加強反應，但通常不會是鑑定後「單一抗體且因酵素加強」中最常考的答案；更重要的是 Kidd 抗體以酵素加強最為典型。\n❌ (B) Anti-M 屬 MNS 系統，酵素處理常破壞 M 抗原使其反應減弱或消失，與題幹「因酵素加強」不符。\n❌ (C) Anti-S 屬 MNS 系統，酵素處理常使其反應減弱，亦與酵素加強不符。\n📚 出處：AABB Technical Manual；酵素處理對各血型系統抗體的影響（Kidd 加強、MNS 減弱）。"
+   "exp": "✅ (D) Anti-Jka 屬 Kell 系統（Kidd 系統）IgG 抗體，其反應會因酵素（ficin／papain）處理而加強，且常與延遲性溶血性輸血反應有關，最符合題幹描述。\n❌ (A) Anti-D 為 Rh 系統抗體，酵素處理會加強反應，但通常不會是鑑定後「單一抗體且因酵素加強」中最常考的答案；更重要的是 Kidd 抗體以酵素加強最為典型。\n❌ (B) Anti-M 屬 MNS 系統，酵素處理常破壞 M 抗原使其反應減弱或消失，與題幹「因酵素加強」不符。\n❌ (C) Anti-S 屬 MNS 系統，酵素處理常使其反應減弱，亦與酵素加強不符。\n📚 出處：AABB Technical Manual；酵素處理對各血型系統抗體的影響（Kidd 加強、MNS 減弱）。",
+   "fig": "img/q/109100_308_22_49.webp"
   },
   {
    "n": 50,
@@ -1121,7 +1126,8 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
     "Pappenheimer body"
    ],
    "a": 2,
-   "exp": "✅ (C) 箭頭所指細胞內棒狀物為Auer rod，是myeloblast胞質內嗜天青顆粒融合成的棒狀構造，為急性骨髓性白血病特徵。\n❌ (A) Döhle body為中性球胞質內淡藍色小體，非棒狀。\n❌ (B) Barr body為女性體細胞核旁之性染色質小體，位在核內。\n❌ (D) Pappenheimer body為紅血球內含鐵小體，多位於周邊血紅血球。\n📚 出處：Wintrobe's Clinical Hematology，Acute Myeloid Leukemia 章節：Auer rod 形態。"
+   "exp": "✅ (C) 箭頭所指細胞內棒狀物為Auer rod，是myeloblast胞質內嗜天青顆粒融合成的棒狀構造，為急性骨髓性白血病特徵。\n❌ (A) Döhle body為中性球胞質內淡藍色小體，非棒狀。\n❌ (B) Barr body為女性體細胞核旁之性染色質小體，位在核內。\n❌ (D) Pappenheimer body為紅血球內含鐵小體，多位於周邊血紅血球。\n📚 出處：Wintrobe's Clinical Hematology，Acute Myeloid Leukemia 章節：Auer rod 形態。",
+   "fig": "img/q/109100_308_22_79.webp"
   },
   {
    "n": 80,
@@ -1135,7 +1141,8 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
     "Aplastic anemia"
    ],
    "a": 0,
-   "exp": "✅ (A) 出現Auer rod即為myeloblast，屬急性骨髓性白血病（AML），故最可能為AML。\n❌ (B) Multiple myeloma為漿細胞腫瘤，不出現Auer rod。\n❌ (C) Acute lymphoblastic leukemia之淋巴母細胞無Auer rod。\n❌ (D) Aplastic anemia為骨髓造血細胞減少，非芽球增生。\n📚 出處：WHO Classification of Tumours of Haematopoietic and Lymphoid Tissues：Auer rod 為 AML（myeloblast）特徵。"
+   "exp": "✅ (A) 出現Auer rod即為myeloblast，屬急性骨髓性白血病（AML），故最可能為AML。\n❌ (B) Multiple myeloma為漿細胞腫瘤，不出現Auer rod。\n❌ (C) Acute lymphoblastic leukemia之淋巴母細胞無Auer rod。\n❌ (D) Aplastic anemia為骨髓造血細胞減少，非芽球增生。\n📚 出處：WHO Classification of Tumours of Haematopoietic and Lymphoid Tissues：Auer rod 為 AML（myeloblast）特徵。",
+   "fig": "img/q/109100_308_22_79.webp"
   }
  ]
 };

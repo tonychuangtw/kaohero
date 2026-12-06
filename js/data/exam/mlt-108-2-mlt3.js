@@ -1063,7 +1063,8 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
     "36"
    ],
    "a": 2,
-   "exp": "✅ (C) 依 Henderson-Hasselbalch 公式：pH = 6.1 + log([HCO₃⁻]/(0.03×PCO₂))。7.1 = 6.1 + log([HCO₃⁻]/2.4)，log 值為 1.0，故 [HCO₃⁻]/2.4 = 10，[HCO₃⁻] ≈ 24 mEq/L。此為急性呼吸性酸中毒，腎臟尚未代償。\n❌ (A) 10 數值過低，與計算結果不符。\n❌ (B) 16 亦不符合公式推導。\n❌ (D) 36 偏高，與 pH 7.1 的酸中毒狀態不符。\n📚 出處：臨床生化學「Henderson-Hasselbalch 公式與血液氣體計算」"
+   "exp": "✅ (C) 依 Henderson-Hasselbalch 公式：pH = 6.1 + log([HCO₃⁻]/(0.03×PCO₂))。7.1 = 6.1 + log([HCO₃⁻]/2.4)，log 值為 1.0，故 [HCO₃⁻]/2.4 = 10，[HCO₃⁻] ≈ 24 mEq/L。此為急性呼吸性酸中毒，腎臟尚未代償。\n❌ (A) 10 數值過低，與計算結果不符。\n❌ (B) 16 亦不符合公式推導。\n❌ (D) 36 偏高，與 pH 7.1 的酸中毒狀態不符。\n📚 出處：臨床生化學「Henderson-Hasselbalch 公式與血液氣體計算」",
+   "fig": "img/q/108100_308_55_75.webp"
   },
   {
    "n": 76,

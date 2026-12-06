@@ -957,7 +957,8 @@ window.APP_EXAM_PAPERS['pha-104-2-ph1'] = {
     "③",
     "④"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104090_305_11_67.webp"
   },
   {
    "n": 68,

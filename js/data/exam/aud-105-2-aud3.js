@@ -89,14 +89,15 @@ window.APP_EXAM_PAPERS['aud-105-2-aud3'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "個案主訴下飛機後右耳有悶塞感，鼓室圖檢查結果如下。請問這是那一型的鼓室圖？1.51.20.90.60.30-400 -300 -200 -100 0 100 200",
+   "q": "個案主訴下飛機後右耳有悶塞感，鼓室圖檢查結果如下。請問這是那一型的鼓室圖？",
    "o": [
     "Type Ad",
     "Type As",
     "Type B",
     "Type C"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/105090_110_0903_6.webp"
   },
   {
    "n": 7,
@@ -123,7 +124,8 @@ window.APP_EXAM_PAPERS['aud-105-2-aud3'] = {
     "右耳對側聽反射、左耳同側聽反射",
     "右耳對側聽反射、左耳對側聽反射"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105090_110_0903_8.webp"
   },
   {
    "n": 9,
@@ -137,7 +139,8 @@ window.APP_EXAM_PAPERS['aud-105-2-aud3'] = {
     "4.5 mL"
    ],
    "a": 3,
-   "exp": "✅ (D) 上題已指出成人右耳鼓膜穿孔。探測音經穿孔進入中耳，測值會包含相通的含氣空間，四項中以 4.5 mL 最符合。\n❌ (A) 0.1 mL 異常偏小，應先考慮探頭阻塞或抵住耳道壁。\n❌ (B) 0.5 mL 偏小，沒有呈現穿孔常見的大容積。\n❌ (C) 1.0 mL 可見於鼓膜完整的成人耳，對穿孔的提示較弱。\n📚 出處：聲導抗檢查－成人鼓膜穿孔與等效耳道容積"
+   "exp": "✅ (D) 上題已指出成人右耳鼓膜穿孔。探測音經穿孔進入中耳，測值會包含相通的含氣空間，四項中以 4.5 mL 最符合。\n❌ (A) 0.1 mL 異常偏小，應先考慮探頭阻塞或抵住耳道壁。\n❌ (B) 0.5 mL 偏小，沒有呈現穿孔常見的大容積。\n❌ (C) 1.0 mL 可見於鼓膜完整的成人耳，對穿孔的提示較弱。\n📚 出處：聲導抗檢查－成人鼓膜穿孔與等效耳道容積",
+   "fig": "img/q/105090_110_0903_8.webp"
   },
   {
    "n": 10,
@@ -834,7 +837,8 @@ window.APP_EXAM_PAPERS['aud-105-2-aud3'] = {
     "突發性耳聾",
     "腦幹中風"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105090_110_0903_59.webp"
   },
   {
    "n": 60,
@@ -848,7 +852,8 @@ window.APP_EXAM_PAPERS['aud-105-2-aud3'] = {
     "噪音性聽損"
    ],
    "a": 0,
-   "exp": "✅ (A) 單側突發聽損合併耳鳴時，ABR 的主要目的之一是檢查聽神經傳導，尋找聽神經瘤等耳蝸後病變的線索。小腫瘤仍可能有正常 ABR。\n❌ (B) 美尼爾氏症主要依反覆眩暈、耳症狀及聽力紀錄判斷。\n❌ (C) ABR 可協助核對功能性聽損，但此病例優先要評估耳蝸後病變。\n❌ (D) 噪音性聽損主要依噪音暴露史與聽力圖判斷。\n📚 出處：突發性感音神經性聽損－耳蝸後病灶評估。[AAO-HNSF 突發性聽損指引](https://www.entnet.org/resource/aao-hnsf-updated-cpg-shl-press-release-fact-sheet/)"
+   "exp": "✅ (A) 單側突發聽損合併耳鳴時，ABR 的主要目的之一是檢查聽神經傳導，尋找聽神經瘤等耳蝸後病變的線索。小腫瘤仍可能有正常 ABR。\n❌ (B) 美尼爾氏症主要依反覆眩暈、耳症狀及聽力紀錄判斷。\n❌ (C) ABR 可協助核對功能性聽損，但此病例優先要評估耳蝸後病變。\n❌ (D) 噪音性聽損主要依噪音暴露史與聽力圖判斷。\n📚 出處：突發性感音神經性聽損－耳蝸後病灶評估。[AAO-HNSF 突發性聽損指引](https://www.entnet.org/resource/aao-hnsf-updated-cpg-shl-press-release-fact-sheet/)",
+   "fig": "img/q/105090_110_0903_59.webp"
   },
   {
    "n": 61,
@@ -862,7 +867,8 @@ window.APP_EXAM_PAPERS['aud-105-2-aud3'] = {
     "腦部磁振造影"
    ],
    "a": 3,
-   "exp": "✅ (D) ABR 異常提示可能有耳蝸後傳導障礙。涵蓋內聽道與小腦橋腦角的磁振造影可直接顯示腫瘤的位置與大小。\n❌ (A) 乳突腔 X 光以骨性輪廓為主，無法可靠檢出小型聽神經瘤。\n❌ (B) 一般腦部電腦斷層對內聽道小型軟組織病灶的敏感度較低。\n❌ (C) 正子攝影評估代謝活性，並非此情境的首選定位檢查。\n📚 出處：突發性聽損合併異常 ABR－內聽道及小腦橋腦角 MRI。[AAO-HNSF 突發性聽損指引](https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/sudden-hearing-loss-update/)"
+   "exp": "✅ (D) ABR 異常提示可能有耳蝸後傳導障礙。涵蓋內聽道與小腦橋腦角的磁振造影可直接顯示腫瘤的位置與大小。\n❌ (A) 乳突腔 X 光以骨性輪廓為主，無法可靠檢出小型聽神經瘤。\n❌ (B) 一般腦部電腦斷層對內聽道小型軟組織病灶的敏感度較低。\n❌ (C) 正子攝影評估代謝活性，並非此情境的首選定位檢查。\n📚 出處：突發性聽損合併異常 ABR－內聽道及小腦橋腦角 MRI。[AAO-HNSF 突發性聽損指引](https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/sudden-hearing-loss-update/)",
+   "fig": "img/q/105090_110_0903_59.webp"
   },
   {
    "n": 62,
@@ -961,7 +967,8 @@ window.APP_EXAM_PAPERS['aud-105-2-aud3'] = {
     "中潛時反應（MLR）"
    ],
    "a": 2,
-   "exp": "✅ (C) 四項中，ECochG 可藉 SP/AP 比值增大提供內淋巴水腫的線索。美尼爾氏症仍以病史及聽力紀錄診斷，現行指引不建議常規用 ECochG 確診。\n❌ (A) DPOAEs 評估外毛細胞，缺乏辨認內淋巴水腫的特異性。\n❌ (B) ASSR 主要估計各頻率聽閾，無法判定病因。\n❌ (D) MLR 評估聽覺中潛時神經反應，無法直接評估耳蝸水腫。\n📚 出處：美尼爾氏症－耳蝸電圖的輔助價值與限制。[AAO-HNS 耳蝸電圖立場聲明](https://www.entnet.org/resource/position-statement-electrocochleography/)"
+   "exp": "✅ (C) 四項中，ECochG 可藉 SP/AP 比值增大提供內淋巴水腫的線索。美尼爾氏症仍以病史及聽力紀錄診斷，現行指引不建議常規用 ECochG 確診。\n❌ (A) DPOAEs 評估外毛細胞，缺乏辨認內淋巴水腫的特異性。\n❌ (B) ASSR 主要估計各頻率聽閾，無法判定病因。\n❌ (D) MLR 評估聽覺中潛時神經反應，無法直接評估耳蝸水腫。\n📚 出處：美尼爾氏症－耳蝸電圖的輔助價值與限制。[AAO-HNS 耳蝸電圖立場聲明](https://www.entnet.org/resource/position-statement-electrocochleography/)",
+   "fig": "img/q/105090_110_0903_67.webp"
   },
   {
    "n": 69,

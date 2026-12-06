@@ -40,7 +40,8 @@ window.APP_EXAM_PAPERS['den-103-1-dent1'] = {
     "棘孔（foramen spinosum）",
     "枕骨聯合（occipital synchondrosis）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/103020_301_11_2.webp"
   },
   {
    "n": 3,
@@ -82,7 +83,8 @@ window.APP_EXAM_PAPERS['den-103-1-dent1'] = {
     "標示3處為骨吸收（bony resorption）",
     "標示4處為骨吸收（bony resorption）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/103020_301_11_5.webp"
   },
   {
    "n": 6,
@@ -95,7 +97,8 @@ window.APP_EXAM_PAPERS['den-103-1-dent1'] = {
     "標示C：蝶骨，翼突內板（medial plate of pterygoid process）",
     "標示D：內翼肌（medial pterygoid muscle）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103020_301_11_6.webp"
   },
   {
    "n": 7,
@@ -193,7 +196,8 @@ window.APP_EXAM_PAPERS['den-103-1-dent1'] = {
     "標示4為外翼肌（lateral pterygoid muscle）"
    ],
    "a": 3,
-   "exp": "✅ (D) 翼下顎空間的內側壁是內翼肌（medial pterygoid），外側壁為下顎枝內面。外翼肌位置更高，起自蝶骨大翼與翼外板、止於髁突頸與關節盤，屬顳下窩的上部構造，不是此空間的內壁或內容，故標示為外翼肌錯誤。\n❌ (A) 下齒槽神經出卵圓孔後經此空間走向下顎孔，正是下齒槽神經阻斷麻醉的目標，標示正確。\n❌ (B) 頰神經自外翼肌兩頭之間穿出後向前下經此區走向頰部，也可在此被麻醉到，標示正確。\n❌ (C) 舌神經在下齒槽神經的前內側平行下行，再轉向舌側進入口底，是翼下顎空間的正常內容，標示正確。\n📚 出處：Malamed, Handbook of Local Anesthesia（inferior alveolar nerve block：pterygomandibular space 的界限與內容）。"
+   "exp": "✅ (D) 翼下顎空間的內側壁是內翼肌（medial pterygoid），外側壁為下顎枝內面。外翼肌位置更高，起自蝶骨大翼與翼外板、止於髁突頸與關節盤，屬顳下窩的上部構造，不是此空間的內壁或內容，故標示為外翼肌錯誤。\n❌ (A) 下齒槽神經出卵圓孔後經此空間走向下顎孔，正是下齒槽神經阻斷麻醉的目標，標示正確。\n❌ (B) 頰神經自外翼肌兩頭之間穿出後向前下經此區走向頰部，也可在此被麻醉到，標示正確。\n❌ (C) 舌神經在下齒槽神經的前內側平行下行，再轉向舌側進入口底，是翼下顎空間的正常內容，標示正確。\n📚 出處：Malamed, Handbook of Local Anesthesia（inferior alveolar nerve block：pterygomandibular space 的界限與內容）。",
+   "fig": "img/q/103020_301_11_13.webp"
   },
   {
    "n": 14,
@@ -912,7 +916,8 @@ window.APP_EXAM_PAPERS['den-103-1-dent1'] = {
     "局部骨質吸收"
    ],
    "a": 3,
-   "exp": "✅ (D) 引齒索是連接齒囊與口腔黏膜固有層的纖維索，走在引齒管內。牙齒萌發時齒囊釋出 RANKL、CSF-1 等訊號，誘導破骨細胞在牙冠上方的骨質形成萌發通道，引齒管隨骨質被吸收而擴大，切片上索狀構造才顯得變寬。\n❌ (A) 退化性牙釉上皮只是覆蓋成熟釉質、日後與口腔上皮融合形成接合上皮的薄層，並不會增生去撐開骨性通道。\n❌ (B) 齒囊的角色是發出訊號調控骨吸收與骨生成，其本身局部增厚不是管徑變寬的直接原因。\n❌ (C) 牙周韌帶要到牙根形成、牙齒接近咬合平面時才逐步建立，且位於牙根側面而非牙冠上方的萌發路徑上。\n📚 出處：Nanci, Ten Cate's Oral Histology（Tooth eruption：gubernacular cord／canal 與萌發路徑的骨吸收）。"
+   "exp": "✅ (D) 引齒索是連接齒囊與口腔黏膜固有層的纖維索，走在引齒管內。牙齒萌發時齒囊釋出 RANKL、CSF-1 等訊號，誘導破骨細胞在牙冠上方的骨質形成萌發通道，引齒管隨骨質被吸收而擴大，切片上索狀構造才顯得變寬。\n❌ (A) 退化性牙釉上皮只是覆蓋成熟釉質、日後與口腔上皮融合形成接合上皮的薄層，並不會增生去撐開骨性通道。\n❌ (B) 齒囊的角色是發出訊號調控骨吸收與骨生成，其本身局部增厚不是管徑變寬的直接原因。\n❌ (C) 牙周韌帶要到牙根形成、牙齒接近咬合平面時才逐步建立，且位於牙根側面而非牙冠上方的萌發路徑上。\n📚 出處：Nanci, Ten Cate's Oral Histology（Tooth eruption：gubernacular cord／canal 與萌發路徑的骨吸收）。",
+   "fig": "img/q/103020_301_11_64.webp"
   },
   {
    "n": 65,

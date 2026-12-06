@@ -152,7 +152,8 @@ window.APP_EXAM_PAPERS['slp-111-2-slp2'] = {
     "深層失讀症（deep dyslexia）",
     "周邊失讀症（peripheral dyslexia）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111110_107_0602_10.webp"
   },
   {
    "n": 11,

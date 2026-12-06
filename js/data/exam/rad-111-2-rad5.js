@@ -1007,7 +1007,8 @@ window.APP_EXAM_PAPERS['rad-111-2-rad5'] = {
     "0.1，mAs/wk",
     "0.02，mAs/wk"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/111100_309_55_71.webp"
   },
   {
    "n": 72,

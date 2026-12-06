@@ -557,7 +557,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad6'] = {
     "201TlCl",
     "123I-IBZM"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106020_309_66_39.webp"
   },
   {
    "n": 40,
@@ -1001,7 +1002,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad6'] = {
     "IV為 Compton plateau",
     "V為 Compton backscatter"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106020_309_66_71.webp"
   },
   {
    "n": 72,

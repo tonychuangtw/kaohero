@@ -571,12 +571,14 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "type": "single",
    "q": "核醫造影藥物 99mTc-MAG3 可用來計算有效腎血漿流量（effective renal plasma flow, ERPF），其分子結構為何？",
    "o": [
-    "A.",
-    "B.",
-    "C.",
-    "D."
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/111020_309_66_40.webp",
+   "needfig": true
   },
   {
    "n": 41,

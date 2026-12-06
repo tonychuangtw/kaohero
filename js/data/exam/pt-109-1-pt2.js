@@ -1134,7 +1134,8 @@ window.APP_EXAM_PAPERS['pt-109-1-pt2'] = {
     "Religious belief，Christian/Catholic顯著高於Buddhist/Taosis",
     "全部變項對生活品質皆沒有顯著影響"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109020_311_22_79.webp"
   }
  ]
 };

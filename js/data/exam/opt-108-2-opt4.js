@@ -667,7 +667,8 @@ window.APP_EXAM_PAPERS['opt-108-2-opt4'] = {
     "3.04 mm",
     "4.02 mm"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108110_112_1104_47.webp"
   },
   {
    "n": 48,

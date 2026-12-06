@@ -209,7 +209,8 @@ window.APP_EXAM_PAPERS['slp-110-2-slp5'] = {
     "典型（typical）音韻歷程",
     "共構（coarticulation）音韻歷程"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110111_109_0805_13.webp"
   },
   {
    "n": 15,

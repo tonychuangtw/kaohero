@@ -83,7 +83,8 @@ window.APP_EXAM_PAPERS['den-110-1-dent3'] = {
     "不可逆性牙髓炎（irreversible pulpitis）合併症狀性根尖周圍炎（symptomatic apical periodontitis）"
    ],
    "a": 3,
-   "exp": "✅ (D) 冷刺激後疼痛持續四十秒代表牙髓已不可逆地發炎；敲診會痛則說明發炎已擴散到根尖的牙周韌帶——兩者合起來就是「不可逆牙髓炎合併症狀性根尖周圍炎」。\n❌ (A) 可逆性牙髓炎的疼痛在刺激移除後立刻消失。\n❌ (B) 有敲痛就屬於症狀性，不是無症狀。\n❌ (C) 持續四十秒的疼痛已超出可逆的範圍。\n📚 出處：AAE Consensus Conference Diagnostic Terminology。"
+   "exp": "✅ (D) 冷刺激後疼痛持續四十秒代表牙髓已不可逆地發炎；敲診會痛則說明發炎已擴散到根尖的牙周韌帶——兩者合起來就是「不可逆牙髓炎合併症狀性根尖周圍炎」。\n❌ (A) 可逆性牙髓炎的疼痛在刺激移除後立刻消失。\n❌ (B) 有敲痛就屬於症狀性，不是無症狀。\n❌ (C) 持續四十秒的疼痛已超出可逆的範圍。\n📚 出處：AAE Consensus Conference Diagnostic Terminology。",
+   "fig": "img/q/110020_304_33_5.webp"
   },
   {
    "n": 6,
@@ -295,7 +296,8 @@ window.APP_EXAM_PAPERS['den-110-1-dent3'] = {
     "三角形翻瓣（triangular flap）"
    ],
    "a": 1,
-   "exp": "✅ (B) 牙周狀況正常（囊袋正常、牙齦健康）又是前牙的美觀區——緣下方形翻瓣把切線留在牙齦緣以下數毫米，完全不動到牙齦緣與乳頭，術後不會出現牙齦退縮造成的黑三角。\n❌ (A) 曲線型的緣下翻瓣張力不均，癒合後容易留下明顯的疤痕。\n❌ (C) 方形翻瓣包含牙齦緣，會造成美觀區的牙齦退縮。\n❌ (D) 三角形翻瓣同樣掀起牙齦緣，且視野對根尖手術而言不足。\n📚 出處：Hargreaves, Cohen's Pathways of the Pulp, 12th ed.（Flap designs）。"
+   "exp": "✅ (B) 牙周狀況正常（囊袋正常、牙齦健康）又是前牙的美觀區——緣下方形翻瓣把切線留在牙齦緣以下數毫米，完全不動到牙齦緣與乳頭，術後不會出現牙齦退縮造成的黑三角。\n❌ (A) 曲線型的緣下翻瓣張力不均，癒合後容易留下明顯的疤痕。\n❌ (C) 方形翻瓣包含牙齦緣，會造成美觀區的牙齦退縮。\n❌ (D) 三角形翻瓣同樣掀起牙齦緣，且視野對根尖手術而言不足。\n📚 出處：Hargreaves, Cohen's Pathways of the Pulp, 12th ed.（Flap designs）。",
+   "fig": "img/q/110020_304_33_20.webp"
   },
   {
    "n": 21,
@@ -674,7 +676,8 @@ window.APP_EXAM_PAPERS['den-110-1-dent3'] = {
     "遠心"
    ],
    "a": 0,
-   "exp": "✅ (A) 此類局部覆蓋修復體的頰面未被包覆，最容易被推往舌側脫位；鄰接面兩側製備的平行溝槽提供抗力壁，正是用來阻擋冠蓋體往舌側位移。\n❌ (B) 頰側有保留的頰面牙體與終接線擋住，本來就不是脫位的方向。\n❌ (C) 近心位移受該側溝槽與鄰接接觸點限制，並非設置雙側溝槽的主要目的。\n❌ (D) 遠心位移同理由另一側溝槽限制；兩側溝槽合起來對抗的是舌側方向。\n📚 出處：Shillingburg, Fundamentals of Fixed Prosthodontics, 4th ed.（Partial Veneer Crowns：proximal grooves 的抗力形設計）。"
+   "exp": "✅ (A) 此類局部覆蓋修復體的頰面未被包覆，最容易被推往舌側脫位；鄰接面兩側製備的平行溝槽提供抗力壁，正是用來阻擋冠蓋體往舌側位移。\n❌ (B) 頰側有保留的頰面牙體與終接線擋住，本來就不是脫位的方向。\n❌ (C) 近心位移受該側溝槽與鄰接接觸點限制，並非設置雙側溝槽的主要目的。\n❌ (D) 遠心位移同理由另一側溝槽限制；兩側溝槽合起來對抗的是舌側方向。\n📚 出處：Shillingburg, Fundamentals of Fixed Prosthodontics, 4th ed.（Partial Veneer Crowns：proximal grooves 的抗力形設計）。",
+   "fig": "img/q/110020_304_33_47.webp"
   },
   {
    "n": 48,
@@ -744,7 +747,8 @@ window.APP_EXAM_PAPERS['den-110-1-dent3'] = {
     "增加唇側線角（labial line angle）的隆凸度"
    ],
    "a": 3,
-   "exp": "✅ (D) 年輕的牙齒特徵是線角分明、唇面平坦而反光帶清晰——把唇側線角修得更隆凸只會讓牙齒顯得圓鈍飽滿，那是磨耗與老化的外觀，所以這個做法與目標相反。\n❌ (A) 修磨釉質改變外形正是這項技巧的手段。\n❌ (B) 把過度磨平的門齒角修圓可恢復自然感。\n❌ (C) 打開切端溝隙讓牙齒之間的分界重現，是年輕齒列的特徵。\n📚 出處：Rosenstiel, Contemporary Fixed Prosthodontics, 5th ed.。"
+   "exp": "✅ (D) 年輕的牙齒特徵是線角分明、唇面平坦而反光帶清晰——把唇側線角修得更隆凸只會讓牙齒顯得圓鈍飽滿，那是磨耗與老化的外觀，所以這個做法與目標相反。\n❌ (A) 修磨釉質改變外形正是這項技巧的手段。\n❌ (B) 把過度磨平的門齒角修圓可恢復自然感。\n❌ (C) 打開切端溝隙讓牙齒之間的分界重現，是年輕齒列的特徵。\n📚 出處：Rosenstiel, Contemporary Fixed Prosthodontics, 5th ed.。",
+   "fig": "img/q/110020_304_33_52.webp"
   },
   {
    "n": 53,

@@ -223,7 +223,8 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt2'] = {
     "megaloblastic anemia 病人接受 Vit. B12 治療"
    ],
    "a": 0,
-   "exp": "✅ (A) 缺鐵性貧血接受口服鐵劑治療後，骨髓造血恢復，周邊血最早出現的變化是網狀紅血球上升，抹片上可見多染性（polychromasia）紅血球增多，即圖中較大、偏藍灰的紅血球，符合治療有效的反應。\n❌ (B) β-thalassemia trait 屬小球性貧血，葉酸治療不會改變其紅血球形態，也不會出現大量多染性紅血球。\n❌ (C) α-thalassemia 接受葉酸同樣不會產生網狀紅血球增生的治療反應。\n❌ (D) megaloblastic anemia 補充 B12 後雖也會有網狀紅血球反應，但其特徵性巨紅血球（macro-ovalocyte）與 hypersegmented neutrophil 才是判讀重點，非圖示所見。\n📚 出處：Williams Hematology 貧血治療後網狀紅血球反應章節；多染性紅血球（polychromasia）代表網狀紅血球增多。"
+   "exp": "✅ (A) 缺鐵性貧血接受口服鐵劑治療後，骨髓造血恢復，周邊血最早出現的變化是網狀紅血球上升，抹片上可見多染性（polychromasia）紅血球增多，即圖中較大、偏藍灰的紅血球，符合治療有效的反應。\n❌ (B) β-thalassemia trait 屬小球性貧血，葉酸治療不會改變其紅血球形態，也不會出現大量多染性紅血球。\n❌ (C) α-thalassemia 接受葉酸同樣不會產生網狀紅血球增生的治療反應。\n❌ (D) megaloblastic anemia 補充 B12 後雖也會有網狀紅血球反應，但其特徵性巨紅血球（macro-ovalocyte）與 hypersegmented neutrophil 才是判讀重點，非圖示所見。\n📚 出處：Williams Hematology 貧血治療後網狀紅血球反應章節；多染性紅血球（polychromasia）代表網狀紅血球增多。",
+   "fig": "img/q/115020_308_0501_15.webp"
   },
   {
    "n": 16,
@@ -237,7 +238,8 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt2'] = {
     "plasma cell"
    ],
    "a": 0,
-   "exp": "✅ (A) Giemsa 染色下，nucleated RBC（有核紅血球）特徵為細胞較正常紅血球大，具圓形紫紅色細胞核與粉紅色血紅素化細胞質，核質比偏高，符合箭頭所指細胞。\n❌ (B) small lymphocyte 細胞質極少、核呈圓形深紫且無血紅素化粉紅質，與有核紅血球的粉紅細胞質不同。\n❌ (C) monocyte 體積大、核呈腎形或摺疊狀、細胞質灰藍，形態明顯不同。\n❌ (D) plasma cell 核偏位、染色質呈車輪狀、細胞質有核旁亮區，非圖示特徵。\n📚 出處：Clinical Hematology Atlas 周邊血液抹片細胞辨識章節；nucleated RBC 形態特徵。"
+   "exp": "✅ (A) Giemsa 染色下，nucleated RBC（有核紅血球）特徵為細胞較正常紅血球大，具圓形紫紅色細胞核與粉紅色血紅素化細胞質，核質比偏高，符合箭頭所指細胞。\n❌ (B) small lymphocyte 細胞質極少、核呈圓形深紫且無血紅素化粉紅質，與有核紅血球的粉紅細胞質不同。\n❌ (C) monocyte 體積大、核呈腎形或摺疊狀、細胞質灰藍，形態明顯不同。\n❌ (D) plasma cell 核偏位、染色質呈車輪狀、細胞質有核旁亮區，非圖示特徵。\n📚 出處：Clinical Hematology Atlas 周邊血液抹片細胞辨識章節；nucleated RBC 形態特徵。",
+   "fig": "img/q/115020_308_0501_16.webp"
   },
   {
    "n": 17,
@@ -251,7 +253,8 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt2'] = {
     "anisocytosis"
    ],
    "a": 0,
-   "exp": "✅ (A) stomatocytosis 的特徵是紅血球中央淡染區呈狹長裂口狀（口形或魚嘴狀），而非圓形，圖中紅血球中央蒼白區呈線狀裂口，符合口形紅血球。\n❌ (B) poikilocytosis 泛指紅血球形狀不規則的多樣變化，是概括性描述，非特定單一形態特徵。\n❌ (C) elliptocytosis 紅血球呈橢圓或雪茄狀，兩端鈍圓、長軸明顯，與中央裂口不同。\n❌ (D) anisocytosis 指紅血球大小不一，描述的是體積差異而非形狀。\n📚 出處：Williams Hematology 紅血球膜病變章節；stomatocyte（口形紅血球）形態定義。"
+   "exp": "✅ (A) stomatocytosis 的特徵是紅血球中央淡染區呈狹長裂口狀（口形或魚嘴狀），而非圓形，圖中紅血球中央蒼白區呈線狀裂口，符合口形紅血球。\n❌ (B) poikilocytosis 泛指紅血球形狀不規則的多樣變化，是概括性描述，非特定單一形態特徵。\n❌ (C) elliptocytosis 紅血球呈橢圓或雪茄狀，兩端鈍圓、長軸明顯，與中央裂口不同。\n❌ (D) anisocytosis 指紅血球大小不一，描述的是體積差異而非形狀。\n📚 出處：Williams Hematology 紅血球膜病變章節；stomatocyte（口形紅血球）形態定義。",
+   "fig": "img/q/115020_308_0501_17.webp"
   },
   {
    "n": 18,
@@ -293,7 +296,8 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt2'] = {
     "schistocyte（fragmented RBC）"
    ],
    "a": 3,
-   "exp": "✅ (D) Liu's stain 抹片中，schistocyte（fragmented RBC）為紅血球受機械性破壞後形成的破碎片段，形態不規則、呈三角形、頭盔狀或小碎片，符合箭號所指。\n❌ (A) acanthocyte 表面有多個不規則棘狀突起，整體仍為圓形，非碎片狀。\n❌ (B) sickle cell 呈鐮刀或新月形，兩端尖細，形態具特異性。\n❌ (C) blister cell 為紅血球邊緣附著一小圓形血紅素囊泡，又稱 bite cell／helmet cell 前期，與單純破碎片段不同。\n📚 出處：Clinical Hematology Atlas 紅血球碎片（schistocyte）章節；微血管病變性溶血性貧血形態。"
+   "exp": "✅ (D) Liu's stain 抹片中，schistocyte（fragmented RBC）為紅血球受機械性破壞後形成的破碎片段，形態不規則、呈三角形、頭盔狀或小碎片，符合箭號所指。\n❌ (A) acanthocyte 表面有多個不規則棘狀突起，整體仍為圓形，非碎片狀。\n❌ (B) sickle cell 呈鐮刀或新月形，兩端尖細，形態具特異性。\n❌ (C) blister cell 為紅血球邊緣附著一小圓形血紅素囊泡，又稱 bite cell／helmet cell 前期，與單純破碎片段不同。\n📚 出處：Clinical Hematology Atlas 紅血球碎片（schistocyte）章節；微血管病變性溶血性貧血形態。",
+   "fig": "img/q/115020_308_0501_20.webp"
   },
   {
    "n": 21,
@@ -489,7 +493,8 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt2'] = {
     "band neutrophil"
    ],
    "a": 2,
-   "exp": "✅ (C) 圖中未分化完全之白血球若為晚幼粒細胞（metamyelocyte），其特徵為核呈腎形或豆狀、染色質較緻密、無核仁，胞質含特異性顆粒。\n❌ (A) promyelocyte 為較早期，核大、可見核仁，胞質含大量嗜天青顆粒。\n❌ (B) myelocyte 核呈圓形或橢圓形，核仁可能殘存，分化程度較 metamyelocyte 早。\n❌ (D) band neutrophil 核呈帶狀或 C 形，已接近成熟，無核仁。\n📚 出處：Rodak's Hematology 白血球成熟系列形態學；metamyelocyte 之鑑別特徵。"
+   "exp": "✅ (C) 圖中未分化完全之白血球若為晚幼粒細胞（metamyelocyte），其特徵為核呈腎形或豆狀、染色質較緻密、無核仁，胞質含特異性顆粒。\n❌ (A) promyelocyte 為較早期，核大、可見核仁，胞質含大量嗜天青顆粒。\n❌ (B) myelocyte 核呈圓形或橢圓形，核仁可能殘存，分化程度較 metamyelocyte 早。\n❌ (D) band neutrophil 核呈帶狀或 C 形，已接近成熟，無核仁。\n📚 出處：Rodak's Hematology 白血球成熟系列形態學；metamyelocyte 之鑑別特徵。",
+   "fig": "img/q/115020_308_0501_34.webp"
   },
   {
    "n": 35,
@@ -503,7 +508,8 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt2'] = {
     "chronic myeloid leukemia（CML）"
    ],
    "a": 2,
-   "exp": "✅ (C) CD33 為骨髓系標記、CD117（c-kit）為造血幹細胞／骨髓系母細胞標記，兩者陽性且臨床為白血病 blast 表現，最符合急性骨髓性白血病（AML）。\n❌ (A) ALL 的 blast 主要表現淋巴系標記如 CD19、CD10、CD3 等，CD33 通常陰性。\n❌ (B) CLL 為成熟 B 淋巴球疾病，blast 極少，且以 CD5、CD23、CD20 陽性為主。\n❌ (D) CML 為慢性期成熟顆粒球增生，blast 比例低，病程與急性 blast 表現不同。\n📚 出處：WHO 造血與淋巴腫瘤分類；流式細胞儀骨髓系標記 CD33、CD117 於 AML 之診斷應用。"
+   "exp": "✅ (C) CD33 為骨髓系標記、CD117（c-kit）為造血幹細胞／骨髓系母細胞標記，兩者陽性且臨床為白血病 blast 表現，最符合急性骨髓性白血病（AML）。\n❌ (A) ALL 的 blast 主要表現淋巴系標記如 CD19、CD10、CD3 等，CD33 通常陰性。\n❌ (B) CLL 為成熟 B 淋巴球疾病，blast 極少，且以 CD5、CD23、CD20 陽性為主。\n❌ (D) CML 為慢性期成熟顆粒球增生，blast 比例低，病程與急性 blast 表現不同。\n📚 出處：WHO 造血與淋巴腫瘤分類；流式細胞儀骨髓系標記 CD33、CD117 於 AML 之診斷應用。",
+   "fig": "img/q/115020_308_0501_35.webp"
   },
   {
    "n": 36,
@@ -867,7 +873,8 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt2'] = {
     "均在 A 區塊"
    ],
    "a": 1,
-   "exp": "✅ (B) PT 檢測外在路徑，涵蓋 factor VII、X、V、II、I；APTT 檢測內在與共同路徑，涵蓋 factor XII、XI、IX、VIII、X、V、II、I。第五凝血因子（V）同時參與 PT 與 APTT（共同路徑），故在 C 區塊；第八凝血因子（VIII）僅參與 APTT（內在路徑），故在 A 區塊。\n❌ (A) B 區塊為僅 PT 檢測之因子（如 factor VII），V 不在 B，VIII 亦不在 A 以外之區。\n❌ (C) Factor V 屬共同路徑（C 區），不在 B；factor VIII 不在 B。\n❌ (D) 兩者並非均在 A 區塊，factor V 屬共同路徑 C 區。\n📚 出處：PT 與 APTT 涵蓋凝血因子範圍；factor V 為共同路徑、factor VIII 屬內在路徑。"
+   "exp": "✅ (B) PT 檢測外在路徑，涵蓋 factor VII、X、V、II、I；APTT 檢測內在與共同路徑，涵蓋 factor XII、XI、IX、VIII、X、V、II、I。第五凝血因子（V）同時參與 PT 與 APTT（共同路徑），故在 C 區塊；第八凝血因子（VIII）僅參與 APTT（內在路徑），故在 A 區塊。\n❌ (A) B 區塊為僅 PT 檢測之因子（如 factor VII），V 不在 B，VIII 亦不在 A 以外之區。\n❌ (C) Factor V 屬共同路徑（C 區），不在 B；factor VIII 不在 B。\n❌ (D) 兩者並非均在 A 區塊，factor V 屬共同路徑 C 區。\n📚 出處：PT 與 APTT 涵蓋凝血因子範圍；factor V 為共同路徑、factor VIII 屬內在路徑。",
+   "fig": "img/q/115020_308_0501_61.webp"
   },
   {
    "n": 62,
@@ -909,7 +916,8 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt2'] = {
     "紅血球凝集抑制試驗（hemagglutination-inhibition test）"
    ],
    "a": 1,
-   "exp": "✅ (B) 抗體篩檢陽性只代表血中存在不規則抗體，欲確認抗體特異性須以抗體鑑定試驗（antibody identification），用一組已知抗原的選擇性紅血球（panel cells）做反應，比對反應模式判定抗體種類。\n❌ (A) anti-C3d 單株抗球蛋白試驗用於偵測補體致敏，只能判斷是否為補體相關，無法鑑定抗體特異性。\n❌ (C) 交叉試驗是確認供受血者血液相容性，不能鑑定抗體種類。\n❌ (D) 紅血球凝集抑制試驗用於偵測可溶性抗原或某些病毒抗體，非血庫抗體鑑定的常規方法。\n📚 出處：血庫學抗體篩檢與鑑定章節；antibody identification（panel cell 反應模式比對）。"
+   "exp": "✅ (B) 抗體篩檢陽性只代表血中存在不規則抗體，欲確認抗體特異性須以抗體鑑定試驗（antibody identification），用一組已知抗原的選擇性紅血球（panel cells）做反應，比對反應模式判定抗體種類。\n❌ (A) anti-C3d 單株抗球蛋白試驗用於偵測補體致敏，只能判斷是否為補體相關，無法鑑定抗體特異性。\n❌ (C) 交叉試驗是確認供受血者血液相容性，不能鑑定抗體種類。\n❌ (D) 紅血球凝集抑制試驗用於偵測可溶性抗原或某些病毒抗體，非血庫抗體鑑定的常規方法。\n📚 出處：血庫學抗體篩檢與鑑定章節；antibody identification（panel cell 反應模式比對）。",
+   "fig": "img/q/115020_308_0501_64.webp"
   },
   {
    "n": 65,

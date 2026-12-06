@@ -1126,7 +1126,8 @@ window.APP_EXAM_PAPERS['vet-104-1-vet3'] = {
     "3＜RPI"
    ],
    "a": 3,
-   "exp": "✅ (D) 以犬正常 PCV 45% 計，校正網狀球百分比＝23%×24÷45＝12.3%。PCV 接近 25% 時取成熟修正因子 2，RPI 約為 12.3÷2＝6.1，大於 3。\n❌ (A) RPI≤1 與本犬明顯的網狀球再生反應不符。\n❌ (B) 完成貧血程度與成熟時間兩項校正後，數值仍超過 2。\n❌ (C) 此區間上限為 3，約為本犬計算值的一半。\n📚 出處：[eClinpath〈Absolute retic count〉之網狀球形成指數與成熟修正表](https://eclinpath.com/hematology/tests/absolute-reticulocyte-count/)"
+   "exp": "✅ (D) 以犬正常 PCV 45% 計，校正網狀球百分比＝23%×24÷45＝12.3%。PCV 接近 25% 時取成熟修正因子 2，RPI 約為 12.3÷2＝6.1，大於 3。\n❌ (A) RPI≤1 與本犬明顯的網狀球再生反應不符。\n❌ (B) 完成貧血程度與成熟時間兩項校正後，數值仍超過 2。\n❌ (C) 此區間上限為 3，約為本犬計算值的一半。\n📚 出處：[eClinpath〈Absolute retic count〉之網狀球形成指數與成熟修正表](https://eclinpath.com/hematology/tests/absolute-reticulocyte-count/)",
+   "fig": "img/q/104020_307_33_79.webp"
   }
  ]
 };

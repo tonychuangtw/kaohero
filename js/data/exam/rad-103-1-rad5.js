@@ -448,7 +448,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad5'] = {
     "水下5 cm處",
     "假體下5 cm處"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103020_308_55_31.webp"
   },
   {
    "n": 32,

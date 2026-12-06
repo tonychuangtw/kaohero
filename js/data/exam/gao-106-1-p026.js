@@ -201,14 +201,15 @@ window.APP_EXAM_PAPERS['gao-106-1-p026'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列之無向圖（undirected graph）中，共有多少個不同的生成樹（spanning trees）？eac ＿＿＿ d ＿＿＿ fb ＿＿＿ g",
+   "q": "下列之無向圖（undirected graph）中，共有多少個不同的生成樹（spanning trees）？",
    "o": [
     "6",
     "8",
     "9",
     "12"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/106090_419_1319_14.webp"
   },
   {
    "n": 15,

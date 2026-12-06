@@ -749,7 +749,8 @@ window.APP_EXAM_PAPERS['pha-104-1-ph1'] = {
     "O環"
    ],
    "a": 0,
-   "exp": "✅ (A) 嗎啡的 A 環（帶酚性羥基的芳香環）是與鴉片受體結合的必要基團，去除後親和力幾乎完全喪失。\n❌ (B) B 環的移除影響相對較小。\n❌ (C) C 環可修飾（如去除後仍有活性的苯并嗎喃類）。\n❌ (D) 醚氧橋去除後（如嗎啡喃類）仍保有相當的活性。\n📚 出處：Foye's Principles of Medicinal Chemistry—Opioid SAR"
+   "exp": "✅ (A) 嗎啡的 A 環（帶酚性羥基的芳香環）是與鴉片受體結合的必要基團，去除後親和力幾乎完全喪失。\n❌ (B) B 環的移除影響相對較小。\n❌ (C) C 環可修飾（如去除後仍有活性的苯并嗎喃類）。\n❌ (D) 醚氧橋去除後（如嗎啡喃類）仍保有相當的活性。\n📚 出處：Foye's Principles of Medicinal Chemistry—Opioid SAR",
+   "fig": "img/q/104020_312_11_52.webp"
   },
   {
    "n": 53,

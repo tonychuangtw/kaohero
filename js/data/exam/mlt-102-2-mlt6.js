@@ -979,7 +979,8 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt6'] = {
     "皮炎芽生黴菌（Blastomyces dermatitidis）"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：粗球孢子菌（Coccidioides immitis）在人體內形成 30～60 μm 圓而厚壁的 spherule，內含許多 endospore，為其組織內特徵型態，可據以診斷。\n❌ (B) Paracoccidioides brasiliensis 組織內呈多重出芽的舵輪狀（pilot wheel）酵母，非球形體。\n❌ (C) Histoplasma capsulatum 組織內為小型（2～4 μm）莢膜狀酵母，位於巨噬細胞內。\n❌ (D) Blastomyces dermatitidis 為厚壁寬基出芽酵母（8～15 μm），非含內芽孢之球形體。\n📚 出處：臨床微生物學「全身性黴菌組織型態」；Larone, Medically Important Fungi, Coccidioides immitis 章節。"
+   "exp": "✅ (A) 說明：粗球孢子菌（Coccidioides immitis）在人體內形成 30～60 μm 圓而厚壁的 spherule，內含許多 endospore，為其組織內特徵型態，可據以診斷。\n❌ (B) Paracoccidioides brasiliensis 組織內呈多重出芽的舵輪狀（pilot wheel）酵母，非球形體。\n❌ (C) Histoplasma capsulatum 組織內為小型（2～4 μm）莢膜狀酵母，位於巨噬細胞內。\n❌ (D) Blastomyces dermatitidis 為厚壁寬基出芽酵母（8～15 μm），非含內芽孢之球形體。\n📚 出處：臨床微生物學「全身性黴菌組織型態」；Larone, Medically Important Fungi, Coccidioides immitis 章節。",
+   "fig": "img/q/102100_311_44_69.webp"
   },
   {
    "n": 70,

@@ -183,7 +183,8 @@ window.APP_EXAM_PAPERS['pt-112-2-pt5'] = {
     "此測試稱為Burns test"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：要求患者抬高較無力的下肢時，另一側下肢理應下壓以穩定骨盆，若完全無下壓反應（陰性），可能表示患者未依指示用力或裝病，故(C)最合理。\n❌ (A) 禮貌的患者現象並非此測試描述。\n❌ (B) 陰性反應指對側未下壓，並不代表有足夠力氣，重點在於是否為不合作表現。\n❌ (D) 此測試並非 Burns test，Burns test 為另一種功能性測試。\n📚 出處：Magee《Orthopedic Physical Assessment》下背痛功能性測試；裝病行為（malingering）評估。"
+   "exp": "✅ (C) 說明：要求患者抬高較無力的下肢時，另一側下肢理應下壓以穩定骨盆，若完全無下壓反應（陰性），可能表示患者未依指示用力或裝病，故(C)最合理。\n❌ (A) 禮貌的患者現象並非此測試描述。\n❌ (B) 陰性反應指對側未下壓，並不代表有足夠力氣，重點在於是否為不合作表現。\n❌ (D) 此測試並非 Burns test，Burns test 為另一種功能性測試。\n📚 出處：Magee《Orthopedic Physical Assessment》下背痛功能性測試；裝病行為（malingering）評估。",
+   "fig": "img/q/112100_311_22_12.webp"
   },
   {
    "n": 13,

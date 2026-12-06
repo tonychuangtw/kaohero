@@ -651,7 +651,8 @@ window.APP_EXAM_PAPERS['vet-104-2-vet4'] = {
     "右分支阻礙（right bundle branch block，RBBB）",
     "心室性心搏過速（ventricular tachycardia，VT）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104090_314_44_46.webp"
   },
   {
    "n": 47,

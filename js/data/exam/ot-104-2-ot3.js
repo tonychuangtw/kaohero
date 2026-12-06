@@ -41,7 +41,8 @@ window.APP_EXAM_PAPERS['ot-104-2-ot3'] = {
     "E曲線是代表肌肉長度改變時所受的主動張力"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：題圖之 length-tension 曲線中，C 曲線為肌肉被動拉長時被動張力之變化，故正確。\n❌ (A) B 座標軸代表肌肉長度變化或張力軸，依圖示應為張力（tension）而非長度。\n❌ (C) D 曲線代表被動與主動張力合成之總張力曲線，非僅合成之描述軸向。\n❌ (D) E 曲線代表主動張力（active tension），非題圖所示之被動張力曲線位置。\n📚 出處：肌肉生理學 length-tension relationship（亦稱 Blix 曲線）；職能治療生理障礙學肌肉生理章節（圖示無法完全呈現，依標準曲線判讀）"
+   "exp": "✅ (B) 說明：題圖之 length-tension 曲線中，C 曲線為肌肉被動拉長時被動張力之變化，故正確。\n❌ (A) B 座標軸代表肌肉長度變化或張力軸，依圖示應為張力（tension）而非長度。\n❌ (C) D 曲線代表被動與主動張力合成之總張力曲線，非僅合成之描述軸向。\n❌ (D) E 曲線代表主動張力（active tension），非題圖所示之被動張力曲線位置。\n📚 出處：肌肉生理學 length-tension relationship（亦稱 Blix 曲線）；職能治療生理障礙學肌肉生理章節（圖示無法完全呈現，依標準曲線判讀）",
+   "fig": "img/q/104090_312_33_2.webp"
   },
   {
    "n": 3,
@@ -223,7 +224,8 @@ window.APP_EXAM_PAPERS['ot-104-2-ot3'] = {
     "A：50 cm；B：106 cm"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：依 ADA 標準，馬桶旁扶手上方距馬桶座約 30 cm（選項中 A），長度約 106 cm 為常見規定之側面扶手長度延伸尺寸，故選 A。\n❌ (B) 尺寸組合不符 ADA 規定之扶手高度與長度。\n❌ (C) 10 cm／76 cm 過短，不符標準。\n❌ (D) 50 cm 扶手高度過高，不符 ADA。\n📚 出處：Americans with Disabilities Act Accessibility Guidelines（ADAAG）無障礙廁所扶手規定；職能治療輔具與無障礙環境章節"
+   "exp": "✅ (A) 說明：依 ADA 標準，馬桶旁扶手上方距馬桶座約 30 cm（選項中 A），長度約 106 cm 為常見規定之側面扶手長度延伸尺寸，故選 A。\n❌ (B) 尺寸組合不符 ADA 規定之扶手高度與長度。\n❌ (C) 10 cm／76 cm 過短，不符標準。\n❌ (D) 50 cm 扶手高度過高，不符 ADA。\n📚 出處：Americans with Disabilities Act Accessibility Guidelines（ADAAG）無障礙廁所扶手規定；職能治療輔具與無障礙環境章節",
+   "fig": "img/q/104090_312_33_15.webp"
   },
   {
    "n": 16,
@@ -251,7 +253,8 @@ window.APP_EXAM_PAPERS['ot-104-2-ot3'] = {
     "Orfit Soft-Fit"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：Orfit-Classic 具記憶性、彈性大、懸垂性明顯，可重複加熱塑形且操作容錯度高，適合新手練習。\n❌ (A) Orthoplast 無記憶性、彈性大但無懸垂性，塑形較不易微調。\n❌ (B) Aquaplast-T 有記憶性但懸垂性不顯著，初學操作難度較高。\n❌ (D) Orfit Soft-Fit 無記憶性、自黏性需刮除表面，操作較複雜。\n📚 出處：副木材料特性比較表，職能治療技術學副木製作章節"
+   "exp": "✅ (C) 說明：Orfit-Classic 具記憶性、彈性大、懸垂性明顯，可重複加熱塑形且操作容錯度高，適合新手練習。\n❌ (A) Orthoplast 無記憶性、彈性大但無懸垂性，塑形較不易微調。\n❌ (B) Aquaplast-T 有記憶性但懸垂性不顯著，初學操作難度較高。\n❌ (D) Orfit Soft-Fit 無記憶性、自黏性需刮除表面，操作較複雜。\n📚 出處：副木材料特性比較表，職能治療技術學副木製作章節",
+   "fig": "img/q/104090_312_33_17.webp"
   },
   {
    "n": 18,

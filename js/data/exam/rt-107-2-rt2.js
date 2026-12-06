@@ -404,7 +404,8 @@ window.APP_EXAM_PAPERS['rt-107-2-rt2'] = {
     "陣發性上心室頻脈（paroxysmal supraventricular tachycardia，PSVT）",
     "心室頻脈（ventricular tachycardia，VT）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107100_313_22_28.webp"
   },
   {
    "n": 29,

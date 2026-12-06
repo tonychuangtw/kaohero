@@ -279,7 +279,8 @@ window.APP_EXAM_PAPERS['pha-104-2-ph2'] = {
     "Activity"
    ],
    "a": 2,
-   "exp": "✅ (C) 極譜圖以施加電位為 X 軸、擴散電流為 Y 軸，擴散電流高度與濃度成正比。\n❌ (A) 電壓是 X 軸。\n❌ (B) 吸光度屬光譜法的縱軸。\n❌ (D) 活性不是極譜圖的量測值。\n📚 出處：藥物分析—極譜分析"
+   "exp": "✅ (C) 極譜圖以施加電位為 X 軸、擴散電流為 Y 軸，擴散電流高度與濃度成正比。\n❌ (A) 電壓是 X 軸。\n❌ (B) 吸光度屬光譜法的縱軸。\n❌ (D) 活性不是極譜圖的量測值。\n📚 出處：藥物分析—極譜分析",
+   "fig": "img/q/104090_305_22_19.webp"
   },
   {
    "n": 20,
@@ -419,7 +420,8 @@ window.APP_EXAM_PAPERS['pha-104-2-ph2'] = {
     "9.5"
    ],
    "a": 3,
-   "exp": "✅ (D) pH＝pKa＋log[(A−Au)/(Ai−A)]：8.5＝pKa＋log[(0.2−0.1)/(1.2−0.2)]＝pKa＋log0.1＝pKa−1，故 pKa＝9.5。\n❌ (A) 7.5 方向算反。\n❌ (B) 8.5 是測定用的緩衝液 pH，不是 pKa。\n❌ (C) 9.0 不符計算。\n📚 出處：藥物分析—紫外光譜法測 pKa"
+   "exp": "✅ (D) pH＝pKa＋log[(A−Au)/(Ai−A)]：8.5＝pKa＋log[(0.2−0.1)/(1.2−0.2)]＝pKa＋log0.1＝pKa−1，故 pKa＝9.5。\n❌ (A) 7.5 方向算反。\n❌ (B) 8.5 是測定用的緩衝液 pH，不是 pKa。\n❌ (C) 9.0 不符計算。\n📚 出處：藥物分析—紫外光譜法測 pKa",
+   "fig": "img/q/104090_305_22_29.webp"
   },
   {
    "n": 30,
@@ -857,7 +859,8 @@ window.APP_EXAM_PAPERS['pha-104-2-ph2'] = {
     "(+)-isomenthone為(+)-pulegone之前驅物"
    ],
    "a": 0,
-   "exp": "✅ (A) 薄荷單萜的生合成中，(+)-pulegone 可經 CYP 氧化環化生成 (+)-menthofuran。\n❌ (B) 關係相反：(−)-menthol 是由 (−)-menthone 還原而來，neomenthol 是旁支產物。\n❌ (C) (+)-isomenthol 來自 (+)-isomenthone 的還原。\n❌ (D) 關係相反：(+)-pulegone 才是 (+)-isomenthone 的前驅物。\n📚 出處：Trease and Evans' Pharmacognosy"
+   "exp": "✅ (A) 薄荷單萜的生合成中，(+)-pulegone 可經 CYP 氧化環化生成 (+)-menthofuran。\n❌ (B) 關係相反：(−)-menthol 是由 (−)-menthone 還原而來，neomenthol 是旁支產物。\n❌ (C) (+)-isomenthol 來自 (+)-isomenthone 的還原。\n❌ (D) 關係相反：(+)-pulegone 才是 (+)-isomenthone 的前驅物。\n📚 出處：Trease and Evans' Pharmacognosy",
+   "fig": "img/q/104090_305_22_60.webp"
   },
   {
    "n": 61,

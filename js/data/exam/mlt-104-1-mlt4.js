@@ -335,7 +335,8 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt4'] = {
     "全身性紅斑狼瘡"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：此題的 ANA 螢光形態為均質型（homogeneous）或周邊型（peripheral/rim），主要對應 anti-dsDNA 與 anti-histone 抗體，是全身性紅斑狼瘡（SLE）最具代表性的 ANA pattern，故選 SLE。\n❌ (A) 風濕性關節炎的 ANA 多為陰性或低效價，其特異性抗體為 anti-CCP、RF，與本圖形態不符。\n❌ (B) 硬皮症（全身性硬化症）ANA 典型為核仁型（nucleolar）或著絲點型（centromere），對應 anti-Scl-70、anti-centromere。\n❌ (C) Goodpasture's syndrome 為 anti-GBM 抗體攻擊腎絲球與肺泡基底膜，ANA 通常陰性，非 ANA 相關疾病。\n📚 出處：免疫學教科書 ANA 螢光形態章節（homogeneous/peripheral pattern 與 anti-dsDNA、SLE 之對應）；ACR 診斷準則。"
+   "exp": "✅ (D) 說明：此題的 ANA 螢光形態為均質型（homogeneous）或周邊型（peripheral/rim），主要對應 anti-dsDNA 與 anti-histone 抗體，是全身性紅斑狼瘡（SLE）最具代表性的 ANA pattern，故選 SLE。\n❌ (A) 風濕性關節炎的 ANA 多為陰性或低效價，其特異性抗體為 anti-CCP、RF，與本圖形態不符。\n❌ (B) 硬皮症（全身性硬化症）ANA 典型為核仁型（nucleolar）或著絲點型（centromere），對應 anti-Scl-70、anti-centromere。\n❌ (C) Goodpasture's syndrome 為 anti-GBM 抗體攻擊腎絲球與肺泡基底膜，ANA 通常陰性，非 ANA 相關疾病。\n📚 出處：免疫學教科書 ANA 螢光形態章節（homogeneous/peripheral pattern 與 anti-dsDNA、SLE 之對應）；ACR 診斷準則。",
+   "fig": "img/q/104020_311_66_23.webp"
   },
   {
    "n": 24,

@@ -1077,7 +1077,8 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt6'] = {
     "Trichophyton rubrum"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Histoplasma capsulatum 為雙形性真菌，yeast form 可在巨噬細胞或單核球內繁殖，mold form 產生厚壁、具粗糙結節狀突起之大分生孢子（tuberculate macroconidia），為典型鑑別特徵。\n❌ (B) Blastomyces dermatitidis 之大分生孢子形態不同，且酵母型以寬基出芽。\n❌ (C) Paracoccidioides brasiliensis 呈多重出芽（pilot wheel），非粗糙結節大分生孢子。\n❌ (D) Trichophyton rubrum 為皮癬菌，非雙形性真菌，不具此型態。\n📚 出處：臨床微生物學真菌學「Histoplasma capsulatum」；Mahon & Lehman, Textbook of Diagnostic Microbiology 雙形性真菌章節。"
+   "exp": "✅ (A) 說明：Histoplasma capsulatum 為雙形性真菌，yeast form 可在巨噬細胞或單核球內繁殖，mold form 產生厚壁、具粗糙結節狀突起之大分生孢子（tuberculate macroconidia），為典型鑑別特徵。\n❌ (B) Blastomyces dermatitidis 之大分生孢子形態不同，且酵母型以寬基出芽。\n❌ (C) Paracoccidioides brasiliensis 呈多重出芽（pilot wheel），非粗糙結節大分生孢子。\n❌ (D) Trichophyton rubrum 為皮癬菌，非雙形性真菌，不具此型態。\n📚 出處：臨床微生物學真菌學「Histoplasma capsulatum」；Mahon & Lehman, Textbook of Diagnostic Microbiology 雙形性真菌章節。",
+   "fig": "img/q/106100_308_44_76.webp"
   },
   {
    "n": 77,
@@ -1091,7 +1092,8 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt6'] = {
     "Alternaria species"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Microsporum gypseum 之大分生孢子厚壁、表面有突起（echinulate），菌落表面呈粉粒狀、黃褐至褐色，背面帶紅褐色，為其典型特徵。\n❌ (A) Trichophyton tonsurans 不產大分生孢子，菌落為絨毛狀或粉末狀。\n❌ (C) Epidermophyton floccosum 大分生孢子呈棍棒狀、壁薄且平滑。\n❌ (D) Alternaria species 為暗色黴菌，孢子呈磚牆狀（muriform），非皮癬菌。\n📚 出處：臨床微生物學皮癬菌鑑定章節；Mahon & Lehman, Textbook of Diagnostic Microbiology「Dermatophytes」。"
+   "exp": "✅ (B) 說明：Microsporum gypseum 之大分生孢子厚壁、表面有突起（echinulate），菌落表面呈粉粒狀、黃褐至褐色，背面帶紅褐色，為其典型特徵。\n❌ (A) Trichophyton tonsurans 不產大分生孢子，菌落為絨毛狀或粉末狀。\n❌ (C) Epidermophyton floccosum 大分生孢子呈棍棒狀、壁薄且平滑。\n❌ (D) Alternaria species 為暗色黴菌，孢子呈磚牆狀（muriform），非皮癬菌。\n📚 出處：臨床微生物學皮癬菌鑑定章節；Mahon & Lehman, Textbook of Diagnostic Microbiology「Dermatophytes」。",
+   "fig": "img/q/106100_308_44_77.webp"
   },
   {
    "n": 78,

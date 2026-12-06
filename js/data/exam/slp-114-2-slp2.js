@@ -39,7 +39,8 @@ window.APP_EXAM_PAPERS['slp-114-2-slp2'] = {
     "③",
     "④"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/114100_105_0502_2.webp"
   },
   {
    "n": 3,

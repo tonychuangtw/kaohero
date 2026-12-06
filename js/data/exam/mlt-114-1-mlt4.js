@@ -727,7 +727,8 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt4'] = {
     "呼吸道融合病毒"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：HEp-2 細胞接種呼吸道檢體後出現融合細胞（syncytia）形成，為呼吸道融合病毒（RSV）之典型細胞病變，故最可能為 RSV。\n❌ (A) 腸病毒在 HEp-2 上呈圓形細胞變圓、皺縮、脫落，無融合細胞。\n❌ (B) 腺病毒呈細胞變圓、聚集如葡萄串狀，無多核融合。\n❌ (C) 單純疱疹病毒呈細胞變圓、核內包涵體及細胞融合，與典型呼吸道檢體 CPE 型態不同。\n📚 出處：Murray Medical Microbiology 呼吸道病毒與病毒培養 CPE 型態章節；Diagnostic Virology 細胞病變特徵。"
+   "exp": "✅ (D) 說明：HEp-2 細胞接種呼吸道檢體後出現融合細胞（syncytia）形成，為呼吸道融合病毒（RSV）之典型細胞病變，故最可能為 RSV。\n❌ (A) 腸病毒在 HEp-2 上呈圓形細胞變圓、皺縮、脫落，無融合細胞。\n❌ (B) 腺病毒呈細胞變圓、聚集如葡萄串狀，無多核融合。\n❌ (C) 單純疱疹病毒呈細胞變圓、核內包涵體及細胞融合，與典型呼吸道檢體 CPE 型態不同。\n📚 出處：Murray Medical Microbiology 呼吸道病毒與病毒培養 CPE 型態章節；Diagnostic Virology 細胞病變特徵。",
+   "fig": "img/q/114020_308_0505_51.webp"
   },
   {
    "n": 52,

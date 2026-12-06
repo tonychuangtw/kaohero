@@ -588,7 +588,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad4'] = {
     "鞍上腦池（suprasellar cistern）",
     "視丘（thalamus）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112100_309_44_41.webp"
   },
   {
    "n": 42,

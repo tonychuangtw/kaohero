@@ -352,12 +352,14 @@ window.APP_EXAM_PAPERS['vet-109-1-vet3'] = {
    "type": "single",
    "q": "下列何圖最有可能為在血中逗留時間過久的嗜中性球？（皆為May-Grünwald-Giemsa stain）",
    "o": [
-    "A.",
-    "B.",
-    "C.",
-    "D."
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109020_314_33_25.webp",
+   "needfig": true
   },
   {
    "n": 26,

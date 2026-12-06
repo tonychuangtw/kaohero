@@ -69,7 +69,8 @@ window.APP_EXAM_PAPERS['den-111-1-dent3'] = {
     "牙髓壞死（pulp necrosis）合併慢性根尖膿腫（chronic apical abscess）"
    ],
    "a": 1,
-   "exp": "✅ (B) 冷測與電髓測試都沒有反應代表牙髓已壞死；病人完全沒有觸痛與敲痛，但影像上已可見根尖區的病灶——這正是「無症狀根尖周圍炎」的定義。\n❌ (A) 根尖組織既然在影像上已有變化，就不能算正常。\n❌ (C) 症狀性需要有敲痛或咬痛，本例沒有。\n❌ (D) 慢性根尖膿腫必須有竇管排膿，本例並未提及。\n📚 出處：AAE Consensus Conference Diagnostic Terminology。"
+   "exp": "✅ (B) 冷測與電髓測試都沒有反應代表牙髓已壞死；病人完全沒有觸痛與敲痛，但影像上已可見根尖區的病灶——這正是「無症狀根尖周圍炎」的定義。\n❌ (A) 根尖組織既然在影像上已有變化，就不能算正常。\n❌ (C) 症狀性需要有敲痛或咬痛，本例沒有。\n❌ (D) 慢性根尖膿腫必須有竇管排膿，本例並未提及。\n📚 出處：AAE Consensus Conference Diagnostic Terminology。",
+   "fig": "img/q/111020_304_33_4.webp"
   },
   {
    "n": 5,
@@ -601,7 +602,8 @@ window.APP_EXAM_PAPERS['den-111-1-dent3'] = {
     "enamel hatchet"
    ],
    "a": 3,
-   "exp": "✅ (D) 牙釉質斧的刃口與器械長軸平行，靠推的方式沿頰舌向或上下方向削平窩洞壁——它專門用來整平牙釉質壁並修出俐落的線角。\n❌ (A) 鋤形器是往自己方向拉，用於刮平軸壁。\n❌ (B) 牙科銼是用來修飾窩緣的細部。\n❌ (C) 角度成形器用於修出特定角度的線角。\n📚 出處：Roberson, Sturdevant's Art and Science of Operative Dentistry, 7th ed.（Hand instruments）。"
+   "exp": "✅ (D) 牙釉質斧的刃口與器械長軸平行，靠推的方式沿頰舌向或上下方向削平窩洞壁——它專門用來整平牙釉質壁並修出俐落的線角。\n❌ (A) 鋤形器是往自己方向拉，用於刮平軸壁。\n❌ (B) 牙科銼是用來修飾窩緣的細部。\n❌ (C) 角度成形器用於修出特定角度的線角。\n📚 出處：Roberson, Sturdevant's Art and Science of Operative Dentistry, 7th ed.（Hand instruments）。",
+   "fig": "img/q/111020_304_33_42.webp"
   },
   {
    "n": 43,
@@ -671,7 +673,8 @@ window.APP_EXAM_PAPERS['den-111-1-dent3'] = {
     "2：齒頸部色澤，3：主體色澤，4：不透明色澤，5：半透明色澤"
    ],
    "a": 1,
-   "exp": "✅ (B) 分層的順序由深到淺：最貼近變色齒質的那一層用不透明色把底色遮住，接著在齒頸區用齒頸色、牙冠中段用主體色，最外層再蓋上半透明色模擬天然的切端效果。\n❌ (A) 把不透明色放到第二層，變色仍會透出來。\n❌ (C) 遮色層放得太外層，牙齒會顯得死白。\n❌ (D) 同樣把遮色層放錯了位置。\n📚 出處：Roberson, Sturdevant's Art and Science of Operative Dentistry, 7th ed.（Direct composite veneers）。"
+   "exp": "✅ (B) 分層的順序由深到淺：最貼近變色齒質的那一層用不透明色把底色遮住，接著在齒頸區用齒頸色、牙冠中段用主體色，最外層再蓋上半透明色模擬天然的切端效果。\n❌ (A) 把不透明色放到第二層，變色仍會透出來。\n❌ (C) 遮色層放得太外層，牙齒會顯得死白。\n❌ (D) 同樣把遮色層放錯了位置。\n📚 出處：Roberson, Sturdevant's Art and Science of Operative Dentistry, 7th ed.（Direct composite veneers）。",
+   "fig": "img/q/111020_304_33_47.webp"
   },
   {
    "n": 48,

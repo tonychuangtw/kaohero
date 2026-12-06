@@ -40,7 +40,8 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt1'] = {
     "此為後壁心肌梗塞",
     "此為側壁心肌梗塞"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111100_308_11_2.webp"
   },
   {
    "n": 3,
@@ -53,7 +54,8 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt1'] = {
     "心室頻脈（ventricular tachycardia）",
     "心房撲動（atrial flutter）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/111100_308_11_3.webp"
   },
   {
    "n": 4,
@@ -166,7 +168,8 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt1'] = {
     "PR區間縮短",
     "有一度房室傳導阻斷"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/111100_308_11_11.webp"
   },
   {
    "n": 12,

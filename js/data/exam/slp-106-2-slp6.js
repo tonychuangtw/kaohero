@@ -265,7 +265,8 @@ window.APP_EXAM_PAPERS['slp-106-2-slp6'] = {
     "故事符號（Story Symbol）",
     "布列斯符號（Blissymbolics）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/106110_109_0806_18.webp"
   },
   {
    "n": 19,

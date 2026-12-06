@@ -139,7 +139,8 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt5'] = {
     "cellular cast & RBC"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：箭頭所指為蠟狀圓柱體（waxy cast）與酵母菌（yeast）。蠟狀圓柱體是圓柱體基質演變到最後的型態，折光性強、質地均勻、邊緣呈裂隙狀（cracked edge），常見於腎衰竭或嚴重腎小管壞死的慢性腎病；酵母菌則為圓形／卵圓形，可能出現出芽（budding）現象，需與紅血球區分，但紅血球較無折光性且無出芽。\n❌ (A) hyaline cast 為透明、折光性低、邊緣平滑的圓柱體，RBC 為雙凹圓盤狀、無出芽，與圖中高折光且帶裂隙的圓柱體及出芽圓形體不符。\n❌ (B) WBC 在尿沉渣中可見細胞核與顆粒，且不會有出芽型態；透明圓柱體也不具圖中高折光特性。\n❌ (D) cellular cast 是圓柱體基質內包埋細胞（如 RBC cast、WBC cast），肉眼可見細胞輪廓；圖中圓柱體為均勻蠟狀、無包埋細胞。\n📚 出處：Urinalysis and Body Fluids（Strasinger & Di Lorenzo）尿沉渣章節，圓柱體分類（hyaline、cellular、waxy cast）與酵母菌鑑別；臨床鏡檢學尿沉渣鏡檢。"
+   "exp": "✅ (C) 說明：箭頭所指為蠟狀圓柱體（waxy cast）與酵母菌（yeast）。蠟狀圓柱體是圓柱體基質演變到最後的型態，折光性強、質地均勻、邊緣呈裂隙狀（cracked edge），常見於腎衰竭或嚴重腎小管壞死的慢性腎病；酵母菌則為圓形／卵圓形，可能出現出芽（budding）現象，需與紅血球區分，但紅血球較無折光性且無出芽。\n❌ (A) hyaline cast 為透明、折光性低、邊緣平滑的圓柱體，RBC 為雙凹圓盤狀、無出芽，與圖中高折光且帶裂隙的圓柱體及出芽圓形體不符。\n❌ (B) WBC 在尿沉渣中可見細胞核與顆粒，且不會有出芽型態；透明圓柱體也不具圖中高折光特性。\n❌ (D) cellular cast 是圓柱體基質內包埋細胞（如 RBC cast、WBC cast），肉眼可見細胞輪廓；圖中圓柱體為均勻蠟狀、無包埋細胞。\n📚 出處：Urinalysis and Body Fluids（Strasinger & Di Lorenzo）尿沉渣章節，圓柱體分類（hyaline、cellular、waxy cast）與酵母菌鑑別；臨床鏡檢學尿沉渣鏡檢。",
+   "fig": "img/q/115090_308_0502_9.webp"
   },
   {
    "n": 10,
@@ -391,7 +392,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt5'] = {
     "雙頭"
    ],
    "a": 3,
-   "exp": "✅ (D) 圖中箭頭所指精子具有兩個頭部共用一條尾部，屬於雙頭（bicephalic）畸形，為精子形態異常的一種。\n❌ (A) 正常精子為單一橢圓形頭部、單一尾部，圖示明顯有兩個頭，不屬正常。\n❌ (B) 收縮頭（small/pin head）是頭部過小，仍為單頭，與圖示雙頭不符。\n❌ (C) 大頭針狀頭（tapered/pinhead）指頭部細長尖銳，仍為單頭。\n📚 出處：臨床鏡檢學精液分析章節；精子形態異常分類（雙頭、雙尾等）。※本題依題幹描述判定，原卷附圖未見。"
+   "fig": "img/q/115090_308_0502_27.webp"
   },
   {
    "n": 28,
@@ -601,7 +602,8 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt5'] = {
     "轉染（transfection）"
    ],
    "a": 1,
-   "exp": "✅ (B) 轉錄（transcription）說明：central dogma 為 DNA→RNA→蛋白質；圖示若為以 DNA 為模板合成 RNA 的過程即為轉錄。轉錄由 RNA 聚合酶催化，產物為 mRNA，之後才在核糖體進行轉譯。\n❌ (A) 複製是以 DNA 為模板合成 DNA，產物仍為 DNA，非圖示之 RNA 生成。\n❌ (C) 轉譯是以 mRNA 為模板在核糖體上合成蛋白質，屬中央法則的後段步驟。\n❌ (D) 轉染是將外源核酸送入細胞的實驗技術，並非基因表現的生理作用。\n📚 出處：分子生物學 central dogma（DNA→RNA→蛋白質）；轉錄定義（Lehninger 生化學）"
+   "exp": "✅ (B) 轉錄（transcription）說明：central dogma 為 DNA→RNA→蛋白質；圖示若為以 DNA 為模板合成 RNA 的過程即為轉錄。轉錄由 RNA 聚合酶催化，產物為 mRNA，之後才在核糖體進行轉譯。\n❌ (A) 複製是以 DNA 為模板合成 DNA，產物仍為 DNA，非圖示之 RNA 生成。\n❌ (C) 轉譯是以 mRNA 為模板在核糖體上合成蛋白質，屬中央法則的後段步驟。\n❌ (D) 轉染是將外源核酸送入細胞的實驗技術，並非基因表現的生理作用。\n📚 出處：分子生物學 central dogma（DNA→RNA→蛋白質）；轉錄定義（Lehninger 生化學）",
+   "fig": "img/q/115090_308_0502_42.webp"
   },
   {
    "n": 43,

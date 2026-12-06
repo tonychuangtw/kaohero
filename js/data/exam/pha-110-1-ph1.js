@@ -876,7 +876,8 @@ window.APP_EXAM_PAPERS['pha-110-1-ph1'] = {
     "azilsartan"
    ],
    "a": 1,
-   "exp": "✅ (B) valsartan 的側鏈為戊醯基（valeryl）取代的胺基酸衍生物，屬開鏈的非雜環結構。\n❌ (A) losartan 的核心為咪唑（imidazole）雜環。\n❌ (C) telmisartan 含苯并咪唑（benzimidazole）雜環。\n❌ (D) azilsartan 含 oxadiazole 雜環（取代 tetrazole）。\n📚 出處：Foye's Principles of Medicinal Chemistry，腎素-血管收縮素系統藥物章"
+   "exp": "✅ (B) valsartan 的側鏈為戊醯基（valeryl）取代的胺基酸衍生物，屬開鏈的非雜環結構。\n❌ (A) losartan 的核心為咪唑（imidazole）雜環。\n❌ (C) telmisartan 含苯并咪唑（benzimidazole）雜環。\n❌ (D) azilsartan 含 oxadiazole 雜環（取代 tetrazole）。\n📚 出處：Foye's Principles of Medicinal Chemistry，腎素-血管收縮素系統藥物章",
+   "fig": "img/q/110020_305_11_61.webp"
   },
   {
    "n": 62,
@@ -1060,7 +1061,8 @@ window.APP_EXAM_PAPERS['pha-110-1-ph1'] = {
     "aminopyrimidine"
    ],
    "a": 3,
-   "exp": "✅ (D) copanlisib 的胺基嘧啶（aminopyrimidine）部分與 PI3K 的 ATP 結合口袋形成類似 adenine 的氫鍵作用，是其鉸鏈（hinge）結合基團。\n❌ (A) morpholine 環雖與激酶結合口袋有交互作用，但屬另一側的作用點。\n❌ (B) quinazoline 骨架是 EGFR 抑制劑（如 gefitinib）的典型結構，非本藥與 adenine 部位結合的基團。\n❌ (C) 醯胺基團主要提供構形與溶解度貢獻，不是 adenine 結合部位。\n📚 出處：PI3K 抑制劑構效關係文獻；copanlisib 相關研究"
+   "exp": "✅ (D) copanlisib 的胺基嘧啶（aminopyrimidine）部分與 PI3K 的 ATP 結合口袋形成類似 adenine 的氫鍵作用，是其鉸鏈（hinge）結合基團。\n❌ (A) morpholine 環雖與激酶結合口袋有交互作用，但屬另一側的作用點。\n❌ (B) quinazoline 骨架是 EGFR 抑制劑（如 gefitinib）的典型結構，非本藥與 adenine 部位結合的基團。\n❌ (C) 醯胺基團主要提供構形與溶解度貢獻，不是 adenine 結合部位。\n📚 出處：PI3K 抑制劑構效關係文獻；copanlisib 相關研究",
+   "fig": "img/q/110020_305_11_74.webp"
   },
   {
    "n": 75,
@@ -1118,7 +1120,8 @@ window.APP_EXAM_PAPERS['pha-110-1-ph1'] = {
     "OCH3"
    ],
    "a": 3,
-   "exp": "✅ (D) moxifloxacin 的 C-8 位取代基為甲氧基（OCH₃），此設計可提高對革蘭氏陽性菌活性並降低抗藥性突變的產生。\n❌ (A) C-8 為氟原子者是 sparfloxacin、lomefloxacin 一類，且較易引起光毒性。\n❌ (B) C-8 為氫者對應的是 ciprofloxacin、levofloxacin 骨架以外的較早期結構。\n❌ (C) C-8 位並無胺基取代的 fluoroquinolone 上市藥品。\n📚 出處：Foye's Principles of Medicinal Chemistry，Quinolones 構效關係"
+   "exp": "✅ (D) moxifloxacin 的 C-8 位取代基為甲氧基（OCH₃），此設計可提高對革蘭氏陽性菌活性並降低抗藥性突變的產生。\n❌ (A) C-8 為氟原子者是 sparfloxacin、lomefloxacin 一類，且較易引起光毒性。\n❌ (B) C-8 為氫者對應的是 ciprofloxacin、levofloxacin 骨架以外的較早期結構。\n❌ (C) C-8 位並無胺基取代的 fluoroquinolone 上市藥品。\n📚 出處：Foye's Principles of Medicinal Chemistry，Quinolones 構效關係",
+   "fig": "img/q/110020_305_11_78.webp"
   },
   {
    "n": 79,

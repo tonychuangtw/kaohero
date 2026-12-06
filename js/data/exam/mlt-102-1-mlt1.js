@@ -19,14 +19,15 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt1'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "此心電圖為下列何種現象的結果？V1 V2 V3 V4 V5 V6",
+   "q": "此心電圖為下列何種現象的結果？",
    "o": [
     "順時鐘旋轉",
     "逆時鐘旋轉",
     "右心症",
     "無法判斷"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102030_109_0107_1.webp"
   },
   {
    "n": 2,
@@ -81,7 +82,8 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt1'] = {
     "經由 Kent 氏束（Kent bundle）傳導的早期興奮（pre-excitation）",
     "高血鉀症"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102030_109_0107_5.webp"
   },
   {
    "n": 6,
@@ -108,7 +110,8 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt1'] = {
     "Mobitz 第二型第二級房室間傳導阻斷",
     "第三級房室間傳導阻斷"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/102030_109_0107_7.webp"
   },
   {
    "n": 8,
@@ -163,7 +166,8 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt1'] = {
     "心房性撲動（atrial flutter）",
     "心房性纖維顫動（atrial fibrillation）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102030_109_0107_11.webp"
   },
   {
    "n": 12,

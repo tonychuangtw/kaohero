@@ -380,7 +380,8 @@ window.APP_EXAM_PAPERS['pt-102-2-pt5'] = {
    "a": 1,
    "alt": [
     3
-   ]
+   ],
+   "fig": "img/q/102100_309_55_26.webp"
   },
   {
    "n": 27,

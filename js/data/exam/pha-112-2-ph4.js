@@ -421,7 +421,8 @@ window.APP_EXAM_PAPERS['pha-112-2-ph4'] = {
     "C點",
     "D點"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112100_306_44_29.webp"
   },
   {
    "n": 30,

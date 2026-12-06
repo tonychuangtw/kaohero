@@ -1106,7 +1106,8 @@ window.APP_EXAM_PAPERS['rt-108-1-rt5'] = {
     "⾼⾎鈣（hypercalcemia）",
     "⾼⾎鎂（hypermagnesemia）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108030_313_55_79.webp"
   },
   {
    "n": 80,
@@ -1119,7 +1120,8 @@ window.APP_EXAM_PAPERS['rt-108-1-rt5'] = {
     "⼼室頻脈（ventricular tachycardia）",
     "⼼室顫動（ventricular fibrillation）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108030_313_55_80.webp"
   }
  ]
 };

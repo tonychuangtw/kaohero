@@ -27,7 +27,8 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt2'] = {
     "陣發性冷性血色素尿（paroxysmal cold hemoglobinuria, PCH）"
    ],
    "a": 2,
-   "exp": "✅ (C) 流式細胞儀若顯示 CD55、CD59 表現缺失（GPI-anchored protein 缺乏），即為 PNH 之典型特徵；病人有慢性、漸進性泛血球減少與貧血，且無紅血球自體抗體，符合 PNH 血管內溶血與骨髓衰竭的表現。\n❌ (A) G6PD 缺乏症為溶血性貧血，但多為急性發作（如接觸氧化性藥物或蠶豆後），不會呈慢性漸進性泛血球減少及 GPI 抗原缺失。\n❌ (B) 再生不良性貧血雖有泛血球減少，但流式細胞儀不會顯示 CD55/CD59 缺失；約部分 AA 病人可演變為 PNH，但本例圖示為 PNH 特徵。\n❌ (D) PCH 為冷抗體（Donath-Landsteiner）引起之陣發性冷血色素尿，屬血管內溶血，但不會有 GPI-anchored protein 缺失。\n📚 出處：PNH 診斷以 flow cytometry 檢測 CD55/CD59（GPI-anchored proteins）缺失；Williams Hematology, Paroxysmal Nocturnal Hemoglobinuria 章節。"
+   "exp": "✅ (C) 流式細胞儀若顯示 CD55、CD59 表現缺失（GPI-anchored protein 缺乏），即為 PNH 之典型特徵；病人有慢性、漸進性泛血球減少與貧血，且無紅血球自體抗體，符合 PNH 血管內溶血與骨髓衰竭的表現。\n❌ (A) G6PD 缺乏症為溶血性貧血，但多為急性發作（如接觸氧化性藥物或蠶豆後），不會呈慢性漸進性泛血球減少及 GPI 抗原缺失。\n❌ (B) 再生不良性貧血雖有泛血球減少，但流式細胞儀不會顯示 CD55/CD59 缺失；約部分 AA 病人可演變為 PNH，但本例圖示為 PNH 特徵。\n❌ (D) PCH 為冷抗體（Donath-Landsteiner）引起之陣發性冷血色素尿，屬血管內溶血，但不會有 GPI-anchored protein 缺失。\n📚 出處：PNH 診斷以 flow cytometry 檢測 CD55/CD59（GPI-anchored proteins）缺失；Williams Hematology, Paroxysmal Nocturnal Hemoglobinuria 章節。",
+   "fig": "img/q/113020_308_22_1.webp"
   },
   {
    "n": 2,
@@ -491,7 +492,8 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt2'] = {
     "Blast"
    ],
    "a": 0,
-   "exp": "✅ (A) 圖中箭號所指為單核球（monocyte）：細胞較大，核呈腎形或摺疊狀，胞質灰藍、含細微顆粒。\n❌ (B) Reactive lymphocyte 核較大、胞質嗜鹼性強，形態與單核球不同。\n❌ (C) Promyelocyte 核較大、有明顯核仁，胞質含粗大 azurophilic granules。\n❌ (D) Blast 核大、染色質細、核仁明顯，胞質少，與單核球形態不符。\n📚 出處：血液學圖譜及 Hoffbrand's Essential Haematology；monocyte 形態特徵。"
+   "exp": "✅ (A) 圖中箭號所指為單核球（monocyte）：細胞較大，核呈腎形或摺疊狀，胞質灰藍、含細微顆粒。\n❌ (B) Reactive lymphocyte 核較大、胞質嗜鹼性強，形態與單核球不同。\n❌ (C) Promyelocyte 核較大、有明顯核仁，胞質含粗大 azurophilic granules。\n❌ (D) Blast 核大、染色質細、核仁明顯，胞質少，與單核球形態不符。\n📚 出處：血液學圖譜及 Hoffbrand's Essential Haematology；monocyte 形態特徵。",
+   "fig": "img/q/113020_308_22_34.webp"
   },
   {
    "n": 35,
@@ -505,7 +507,8 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt2'] = {
     "是由於細胞骨架蛋白質 vimentin 含量異常增加所致"
    ],
    "a": 3,
-   "exp": "✅ (D) Smudge cell（basket cell）形成主因為細胞脆弱、製片時破碎，並非 vimentin 含量異常增加所致，故敘述錯誤。\n❌ (A) Smudge cell 常見於慢性淋巴性白血病（CLL），敘述正確。\n❌ (B) 即 smudge cell（塗片壓碎細胞），敘述正確。\n❌ (C) 又稱 basket cell（核呈籃狀殘影），敘述正確。\n📚 出處：Hoffbrand's Essential Haematology；CLL 周邊血 smudge cell 之成因。"
+   "exp": "✅ (D) Smudge cell（basket cell）形成主因為細胞脆弱、製片時破碎，並非 vimentin 含量異常增加所致，故敘述錯誤。\n❌ (A) Smudge cell 常見於慢性淋巴性白血病（CLL），敘述正確。\n❌ (B) 即 smudge cell（塗片壓碎細胞），敘述正確。\n❌ (C) 又稱 basket cell（核呈籃狀殘影），敘述正確。\n📚 出處：Hoffbrand's Essential Haematology；CLL 周邊血 smudge cell 之成因。",
+   "fig": "img/q/113020_308_22_35.webp"
   },
   {
    "n": 36,
@@ -575,7 +578,8 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt2'] = {
     "Acute lymphoblastic leukemia"
    ],
    "a": 1,
-   "exp": "✅ (B) 25 歲女性貧血、易瘀青，WBC 40.6×10⁹/L、Hb 6.2 g/dL、血小板僅 2×10⁹/L，合併嚴重凝血異常，最符合急性前骨髓性白血病（APL）。\n❌ (A) CML 常見極高 WBC 與脾腫大，血小板通常正常或偏高，非血小板極低。\n❌ (C) CLL 好發老年人，淋巴球增多，無血小板極低之急性表現。\n❌ (D) ALL 多見淋巴芽細胞，但本例出血與血小板極低更符合 APL。\n📚 出處：WHO 分類及 Harrison's；APL 之臨床表現（貧血、出血、血小板低）。"
+   "exp": "✅ (B) 25 歲女性貧血、易瘀青，WBC 40.6×10⁹/L、Hb 6.2 g/dL、血小板僅 2×10⁹/L，合併嚴重凝血異常，最符合急性前骨髓性白血病（APL）。\n❌ (A) CML 常見極高 WBC 與脾腫大，血小板通常正常或偏高，非血小板極低。\n❌ (C) CLL 好發老年人，淋巴球增多，無血小板極低之急性表現。\n❌ (D) ALL 多見淋巴芽細胞，但本例出血與血小板極低更符合 APL。\n📚 出處：WHO 分類及 Harrison's；APL 之臨床表現（貧血、出血、血小板低）。",
+   "fig": "img/q/113020_308_22_40.webp"
   },
   {
    "n": 41,
@@ -686,7 +690,8 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt2'] = {
     "Myeloma cell，染色體為非整倍體異常（aneuploid）",
     "Histiocyte，染色體常有 DNA copy number 之異常"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/113020_308_22_48.webp"
   },
   {
    "n": 49,

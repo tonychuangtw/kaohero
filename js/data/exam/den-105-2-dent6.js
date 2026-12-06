@@ -280,7 +280,8 @@ window.APP_EXAM_PAPERS['den-105-2-dent6'] = {
     "此病例可能診斷之一為上顎垂直過長（vertical maxillary excess）及前突",
     "頰側廊帶（buccal corridors）不會因上顎前後及上下移動而改變"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/105100_304_66_19.webp"
   },
   {
    "n": 20,
@@ -323,7 +324,8 @@ window.APP_EXAM_PAPERS['den-105-2-dent6'] = {
     "牙齒施力時，牙齒之旋轉中心與抗力中心一致"
    ],
    "a": 3,
-   "exp": "✅ (D) 只有牙齒做「純旋轉」時旋轉中心才會落在抗力中心；一般施力（單力或力偶組合）時兩者並不一致 —— 單純傾斜時旋轉中心在抗力中心附近但不重合，純水平位移（translation）時旋轉中心更是位於無限遠處。\n❌ (A) 抗力中心由牙根形態、牙根長度與齒槽骨支持高度決定，與施力大小無關，敘述正確。\n❌ (B) 力矩與力的比值（M/F）一改變，旋轉中心就跟著移動；移動過程中骨改建也改變支持狀況，旋轉中心隨時在變，敘述正確。\n❌ (C) 單根牙的抗力中心約在牙根自牙頸部往根尖的 1/3～1/2 處，多根牙則在根分叉稍下方的牙根範圍內，確實位於牙根處，敘述正確。\n📚 出處：Proffit《Contemporary Orthodontics》第 6 版，Ch.8 The Biologic Basis of Orthodontic Therapy（center of resistance 與 center of rotation）。"
+   "exp": "✅ (D) 只有牙齒做「純旋轉」時旋轉中心才會落在抗力中心；一般施力（單力或力偶組合）時兩者並不一致 —— 單純傾斜時旋轉中心在抗力中心附近但不重合，純水平位移（translation）時旋轉中心更是位於無限遠處。\n❌ (A) 抗力中心由牙根形態、牙根長度與齒槽骨支持高度決定，與施力大小無關，敘述正確。\n❌ (B) 力矩與力的比值（M/F）一改變，旋轉中心就跟著移動；移動過程中骨改建也改變支持狀況，旋轉中心隨時在變，敘述正確。\n❌ (C) 單根牙的抗力中心約在牙根自牙頸部往根尖的 1/3～1/2 處，多根牙則在根分叉稍下方的牙根範圍內，確實位於牙根處，敘述正確。\n📚 出處：Proffit《Contemporary Orthodontics》第 6 版，Ch.8 The Biologic Basis of Orthodontic Therapy（center of resistance 與 center of rotation）。",
+   "fig": "img/q/105100_304_66_22.webp"
   },
   {
    "n": 23,

@@ -1088,7 +1088,8 @@ window.APP_EXAM_PAPERS['pha-109-1-ph1'] = {
     "C=O"
    ],
    "a": 1,
-   "exp": "✅ (B) 甲狀腺素（T4、T3）的結構是兩個酪胺酸環以「醚鍵（—O—）」連接的二苯醚衍生物，故 X 為氧。\n❌ (A) 若為 NH 則成二苯胺結構，與甲狀腺素不符。\n❌ (C) 硫醚不是甲狀腺素的連結方式。\n❌ (D) 羰基連結會形成二苯酮，結構不符。\n📚 出處：Foye's Principles of Medicinal Chemistry，甲狀腺荷爾蒙結構"
+   "exp": "✅ (B) 甲狀腺素（T4、T3）的結構是兩個酪胺酸環以「醚鍵（—O—）」連接的二苯醚衍生物，故 X 為氧。\n❌ (A) 若為 NH 則成二苯胺結構，與甲狀腺素不符。\n❌ (C) 硫醚不是甲狀腺素的連結方式。\n❌ (D) 羰基連結會形成二苯酮，結構不符。\n📚 出處：Foye's Principles of Medicinal Chemistry，甲狀腺荷爾蒙結構",
+   "fig": "img/q/109020_305_11_76.webp"
   },
   {
    "n": 77,

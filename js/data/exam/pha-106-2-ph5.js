@@ -517,7 +517,8 @@ window.APP_EXAM_PAPERS['pha-106-2-ph5'] = {
     "①③⑥"
    ],
    "a": 0,
-   "exp": "✅ (A) ②③④。代謝性鹼中毒的表現為 pH＞7.45、HCO₃⁻ 上升，並經呼吸代償使 PaCO₂ 上升。\n❌ (B) 含 HCO₃⁻ 下降，與鹼中毒矛盾。\n❌ (C) pH 下降屬酸中毒。\n❌ (D) 同樣屬酸中毒的組合。\n📚 出處：Applied Therapeutics—Acid-Base Disorders"
+   "exp": "✅ (A) ②③④。代謝性鹼中毒的表現為 pH＞7.45、HCO₃⁻ 上升，並經呼吸代償使 PaCO₂ 上升。\n❌ (B) 含 HCO₃⁻ 下降，與鹼中毒矛盾。\n❌ (C) pH 下降屬酸中毒。\n❌ (D) 同樣屬酸中毒的組合。\n📚 出處：Applied Therapeutics—Acid-Base Disorders",
+   "fig": "img/q/106100_306_55_36.webp"
   },
   {
    "n": 37,

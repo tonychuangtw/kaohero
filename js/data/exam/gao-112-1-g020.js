@@ -130,7 +130,8 @@ window.APP_EXAM_PAPERS['gao-112-1-g020'] = {
     "sin tiˆ + j+ cos tkˆ3 3 3"
    ],
    "a": 1,
-   "exp": "✅ (B) r(t)=(e^t cos t, e^t sin t, e^t)，微分得 r'(t)=e^t(cos t−sin t, cos t+sin t, 1)，其長度 |r'(t)|=e^t√((cos t−sin t)²+(cos t+sin t)²+1)=e^t√3。單位切線向量 T=r'/|r'|=(1/√3)[(cos t−sin t)î+(cos t+sin t)ĵ+k̂]，即選項 B（選項中的 1/3 為 1/√3 的排版結果）。\n❌ (A) ĵ 分量寫成 (cos t−sin t)、k̂ 分量寫成 sin t，與 y'=e^t(sin t+cos t)、z'=e^t 不符。\n❌ (C) 直接取 (cos t, sin t, 1)，漏掉對 e^t 乘積微分所產生的項。\n❌ (D) 三個分量與 r'(t) 完全不對應，且 k̂ 分量誤放 cos t。\n📚 出處：工程數學／微積分 向量值函數之單位切線向量 T(t)=r'(t)/|r'(t)|"
+   "exp": "✅ (B) r(t)=(e^t cos t, e^t sin t, e^t)，微分得 r'(t)=e^t(cos t−sin t, cos t+sin t, 1)，其長度 |r'(t)|=e^t√((cos t−sin t)²+(cos t+sin t)²+1)=e^t√3。單位切線向量 T=r'/|r'|=(1/√3)[(cos t−sin t)î+(cos t+sin t)ĵ+k̂]，即選項 B（選項中的 1/3 為 1/√3 的排版結果）。\n❌ (A) ĵ 分量寫成 (cos t−sin t)、k̂ 分量寫成 sin t，與 y'=e^t(sin t+cos t)、z'=e^t 不符。\n❌ (C) 直接取 (cos t, sin t, 1)，漏掉對 e^t 乘積微分所產生的項。\n❌ (D) 三個分量與 r'(t) 完全不對應，且 k̂ 分量誤放 cos t。\n📚 出處：工程數學／微積分 向量值函數之單位切線向量 T(t)=r'(t)/|r'(t)|",
+   "fig": "img/q/112090_373_2801_8.webp"
   },
   {
    "n": 9,

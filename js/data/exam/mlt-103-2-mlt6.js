@@ -937,7 +937,8 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt6'] = {
     "皮炎芽生黴菌（Blastomyces dermatitidis）"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：皮炎芽生黴菌（Blastomyces dermatitidis）酵母菌型壁厚且大（8～12 µm），具單一且寬底（broad-base）出芽，為其顯微鏡下鑑別特徵。\n❌ (A) 粗球孢子菌在組織中形成含內孢子的 spherule，非寬底出芽。\n❌ (B) 巴西副球黴菌為多重出芽呈舵輪狀（pilot wheel）。\n❌ (C) 莢膜組織漿菌酵母菌型小（2～4 µm），為窄底出芽且位於巨噬細胞內。\n📚 出處：臨床黴菌學「Systemic dimorphic fungi 之酵母菌型形態」；Kwon-Chung, Medical Mycology。"
+   "exp": "✅ (D) 說明：皮炎芽生黴菌（Blastomyces dermatitidis）酵母菌型壁厚且大（8～12 µm），具單一且寬底（broad-base）出芽，為其顯微鏡下鑑別特徵。\n❌ (A) 粗球孢子菌在組織中形成含內孢子的 spherule，非寬底出芽。\n❌ (B) 巴西副球黴菌為多重出芽呈舵輪狀（pilot wheel）。\n❌ (C) 莢膜組織漿菌酵母菌型小（2～4 µm），為窄底出芽且位於巨噬細胞內。\n📚 出處：臨床黴菌學「Systemic dimorphic fungi 之酵母菌型形態」；Kwon-Chung, Medical Mycology。",
+   "fig": "img/q/103090_311_44_66.webp"
   },
   {
    "n": 67,

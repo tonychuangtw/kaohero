@@ -138,7 +138,8 @@ window.APP_EXAM_PAPERS['den-111-1-dent1'] = {
     "標示C：舌下神經伴行靜脈",
     "標示D：外頸靜脈"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/111020_303_11_9.webp"
   },
   {
    "n": 10,
@@ -350,7 +351,8 @@ window.APP_EXAM_PAPERS['den-111-1-dent1'] = {
     "S",
     "L"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111020_303_11_24.webp"
   },
   {
    "n": 25,
@@ -857,7 +859,8 @@ window.APP_EXAM_PAPERS['den-111-1-dent1'] = {
     "絲狀乳頭萎縮，上皮過度角化"
    ],
    "a": 2,
-   "exp": "✅ (C) 惡性貧血造成的是舌乳頭萎縮——絲狀乳頭消失使舌背變得光滑發亮（萎縮性舌炎），上皮本身則維持正常或稍微變薄，並沒有增生或過度角化。\n❌ (A) 乳頭是萎縮而非增生。\n❌ (B) 兩個部分都與實際變化相反。\n❌ (D) 過度角化是白斑類病變的表現，不是萎縮性舌炎。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Pernicious anemia）。"
+   "exp": "✅ (C) 惡性貧血造成的是舌乳頭萎縮——絲狀乳頭消失使舌背變得光滑發亮（萎縮性舌炎），上皮本身則維持正常或稍微變薄，並沒有增生或過度角化。\n❌ (A) 乳頭是萎縮而非增生。\n❌ (B) 兩個部分都與實際變化相反。\n❌ (D) 過度角化是白斑類病變的表現，不是萎縮性舌炎。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Pernicious anemia）。",
+   "fig": "img/q/111020_303_11_60.webp"
   },
   {
    "n": 61,

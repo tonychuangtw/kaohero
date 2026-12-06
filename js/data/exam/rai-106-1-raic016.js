@@ -36,10 +36,10 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
    "type": "single",
    "q": "如圖所示之電路，OP AMP 為理想。求 vo / vi：",
    "o": [
-    "-1/4 3R",
-    "-1/3 Ri －",
-    "-1vo",
-    "-3 ＋+ vi R- 2R"
+    "-1/4",
+    "-1/3",
+    "-1",
+    "-3"
    ],
    "a": 1,
    "fig": "img/q/106070_909_2003_2.webp",
@@ -107,10 +107,10 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
    "type": "single",
    "q": "如圖所示為雙極性電晶體 Q 接成共射極組態，若逆向飽和電流為 ICBO 且電流增益為 β，試問電晶體 Q的截止條件為何？",
    "o": [
-    "iB = 0，iC = 0，iE = -ICBO ICBO iC",
-    "iE = 0，iC = ICBO，iB = -ICBO iB",
-    "iB = 0，iC =βICBO，iE = -(1+β)ICBO Q",
-    "iB = -ICBO，iC = ICBO，iE = (1+β)ICBOiE"
+    "iB = 0，iC = 0，iE = -ICBO",
+    "iE = 0，iC = ICBO，iB = -ICBO",
+    "iB = 0，iC =βICBO，iE = -(1+β)ICBO",
+    "iB = -ICBO，iC = ICBO，iE = (1+β)ICBO"
    ],
    "a": 1,
    "fig": "img/q/106070_909_2003_7.webp",
@@ -180,9 +180,9 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
    "q": "如圖所示之電路，運算放大器為理想，求此電路之輸出電壓值為何？",
    "o": [
     "8V",
-    "10 V 4 kΩ",
-    "12 V1 kΩ",
-    "14 V 1V Vout1 kΩ Ao4V4 kΩ"
+    "10 V",
+    "12 V",
+    "14 V"
    ],
    "a": 2,
    "fig": "img/q/106070_909_2003_12.webp",
@@ -194,10 +194,10 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
    "type": "single",
    "q": "如圖之箝位電路（D 為理想二極體，RC 時間常數為無限大），輸入矩形週期波 vi(t)後，得到直流準位為 2 伏特之輸出信號，則偏壓電源 VR 應為多少？",
    "o": [
-    "-3 V － VC ＋",
-    "-2 V vi (t)",
-    "2V 5 ＋ C D ＋",
-    "3V ＋ Rt vi (t) vo (t)VR-5 －－－"
+    "-3 V",
+    "-2 V",
+    "2V",
+    "3V"
    ],
    "a": 0,
    "fig": "img/q/106070_909_2003_13.webp",
@@ -210,9 +210,9 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
    "q": "如圖所示之電路，假設輸入電壓 Vin 為-5 V，且所有的二極體皆為理想，輸出電壓 Vout 為何？",
    "o": [
     "0V",
-    "-5 V D1 2 kΩ",
-    "-3 VVin Vout",
-    "-2 VD2 5 kΩ D33 kΩ"
+    "-5 V",
+    "-3 V",
+    "-2 V"
    ],
    "a": 2,
    "fig": "img/q/106070_909_2003_14.webp",
@@ -224,10 +224,10 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
    "type": "single",
    "q": "如圖所示為一箝位電路，若 PD(max)為稽納二極體可承受的最大消耗功率值，則稽納二極體最大容許電流 IZ (max)為何？",
    "o": [
-    "10 mA R",
-    "25 mAI 2.5 kΩ",
-    "50 mA ＋VZ = 10 VVE",
-    "500 mA35 V PD (max) = 500 mW－"
+    "10 mA",
+    "25 mA",
+    "50 mA",
+    "500 mA"
    ],
    "a": 2,
    "fig": "img/q/106070_909_2003_15.webp",
@@ -254,9 +254,9 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
    "type": "single",
    "q": "圖中二極體 D1 之導通電壓為 0.7 V，導通電阻為 0 Ω，若輸入電壓 vs(t)= 3 sin 5t 伏特，Rs = 100 Ω，則 t = (3π/10) 時，i =？",
    "o": [
-    "37 mA Rs",
+    "37 mA",
     "23 mA",
-    "-23 mA vs i D1",
+    "-23 mA",
     "-37 mA"
    ],
    "a": 2,
@@ -285,10 +285,10 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
    "type": "single",
    "q": "如圖所示之電路，若二極體之壓降為 0.7 V 且 RC 時間常數很大，則其穩態輸出電壓之最低電壓值為何？",
    "o": [
-    "4.3 V C",
-    "5.7 V＋ ＋",
+    "4.3 V",
+    "5.7 V",
     "-14.3 V",
-    "-15.7 V vin = 10 sin ωt V R vout－ 5V －"
+    "-15.7 V"
    ],
    "a": 2,
    "fig": "img/q/106070_909_2003_19.webp",
@@ -301,9 +301,9 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
    "q": "圖示理想運算放大器電路中，二極體導通的電壓降為 0.7 V，電壓 vO 為若干？",
    "o": [
     "-3 V",
-    "-1.5 V 1 kΩ1 kΩ",
-    "0V +2 VD2",
-    "3V － D11 kΩ+1 V ＋vO"
+    "-1.5 V",
+    "0V",
+    "3V"
    ],
    "a": 0,
    "fig": "img/q/106070_909_2003_20.webp",
@@ -346,9 +346,9 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
    "q": "如圖所示之電路，其中電晶體之參數為 β=100，VT = 26 mV 且 VBE(on) = 0.7 V，求其小信號輸入電阻Ri 之值為何？ 10 V",
    "o": [
     "0.069 kΩ",
-    "1.369 kΩ3.6 kΩ",
-    "1.769 kΩ vo10 kΩ",
-    "2.169 kΩ Ri5 kΩvi2.2 kΩ1 kΩ"
+    "1.369 kΩ",
+    "1.769 kΩ",
+    "2.169 kΩ"
    ],
    "a": 2,
    "fig": "img/q/106070_909_2003_23.webp",
@@ -388,10 +388,10 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
    "type": "single",
    "q": "圖中電晶體 M1 操作在飽和區 （saturation region），輸出阻抗 ro=10 kΩ，轉導值 gm = 10 mA/V 。電流源 I 的內阻為 10 kΩ，且負載電阻 RL 亦為 10 kΩ 。則 |vo / vs | =？",
    "o": [
-    "100/103 5V",
+    "100/103",
     "1",
-    "9/10 M1",
-    "100/3 vs＋VB I RL vo－"
+    "9/10",
+    "100/3"
    ],
    "a": 0,
    "fig": "img/q/106070_909_2003_26.webp",
@@ -403,10 +403,10 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
    "type": "single",
    "q": "圖中電晶體操作在主動區（forward active region），β = 99 。直流偏壓為 VB ，交流輸入信號為 vs，輸出信號為 vo1 及 vo2 。下列敘述何者正確？",
    "o": [
-    "vo1 及 vo2 為同相 （in phase）輸出VCC",
+    "vo1 及 vo2 為同相 （in phase）輸出",
     "|vo1 / vo2 | = 100/99",
-    "|vo1 / vo2 | = 99/10010 kΩ",
-    "|vo1 / vo2 | = 1vo1Q1vs vo29.9 kΩVB"
+    "|vo1 / vo2 | = 99/100",
+    "|vo1 / vo2 | = 1"
    ],
    "a": 3,
    "fig": "img/q/106070_909_2003_27.webp",
@@ -418,10 +418,10 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
    "type": "single",
    "q": "如圖所示之電晶體放大器電路中增強型 MOSFET 的相關參數為 μnCox(W/L) =2 mA/V2 和臨界電壓Vth =1 V，測得輸出直流偏壓電壓 Vo = VDSQ = 6 V，該偏壓下電晶體的小信號互導 gm 約為多少？",
    "o": [
-    "0.4 mA/V12 V",
+    "0.4 mA/V",
     "2 mA/V",
-    "4 mA/V1.5 kΩ",
-    "10 mA/VRGVOVGG"
+    "4 mA/V",
+    "10 mA/V"
    ],
    "a": 2,
    "fig": "img/q/106070_909_2003_28.webp",
@@ -431,14 +431,15 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "固定偏壓電路中電晶體基-射極導通時所跨定壓降為 VBEQ = 0.7 V，求該電晶體的輸出直流電壓 VCEQ 約為多少？10 V",
+   "q": "固定偏壓電路中電晶體基-射極導通時所跨定壓降為 VBEQ = 0.7 V，求該電晶體的輸出直流電壓 VCEQ 約為多少？",
    "o": [
     "8V",
-    "6V 0.8 kΩ62 kΩ",
+    "6V",
     "5V",
-    "4Vβ = 50"
+    "4V"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/106070_909_2003_29.webp"
   },
   {
    "n": 30,
@@ -474,10 +475,10 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
    "type": "single",
    "q": "如圖之差動對電路，電晶體之 β = 100，ro→∞，RC = 4 kΩ，I = 2 mA，VCC = -VEE=10 V，取 VBE(on) = 0.7 V，VCE(sat) = 0.3 V，VT = 25 mV，此差動對的差動電壓增益 |Ad |約為多大？",
    "o": [
-    "0VCC",
-    "80 V/V RC RC",
-    "160 V/V vc1 vc2iC1 iC2vI",
-    "200 V/V＋ ＋vB1 vB2－ －IVEE"
+    "0",
+    "80 V/V",
+    "160 V/V",
+    "200 V/V"
    ],
    "a": 2,
    "fig": "img/q/106070_909_2003_32.webp",
@@ -504,9 +505,9 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
    "q": "如圖所示由兩個理想 OPA 構成的波形產生電路，測得 vO1 的頻率與振幅分別為 f1 與 Vm1，而 vO2 的頻率與振幅則分別為 f2 與 Vm2，如果只有 R2 的阻值變為原來的 2 倍，則下列敘述何者正確？",
    "o": [
     "vO1 的頻率仍為 f1",
-    "vO1 的振幅為 2 Vm1 － vO1 R C－ vO2",
-    "vO2 的頻率仍為 f2 ＋＋",
-    "vO2 的振幅為 2 Vm2 R1R2"
+    "vO1 的振幅為 2 Vm1",
+    "vO2 的頻率仍為 f2",
+    "vO2 的振幅為 2 Vm2"
    ],
    "a": 3,
    "fig": "img/q/106070_909_2003_34.webp",
@@ -518,12 +519,13 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
    "type": "single",
    "q": "CB-CE 串級放大電路中電晶體之 β1 = β2 = 100，各級放大電路中的射極直流偏壓電流均為 2.5 mA，且第 2 級放大電路的輸入電阻 Ri2 = 20 kΩ，決定該串級放大電路的總電壓增益大小約為多少？熱電壓VT = 25 mV。",
    "o": [
-    "80 VCC",
-    "200 R1 1 kΩ R3 2 kΩ C3 vO",
-    "240 C1C2 β2β1",
-    "360R2 R4 1 kΩRE1 CERi2vi 20 kΩ"
+    "80",
+    "200",
+    "240",
+    "360"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106070_909_2003_35.webp"
   },
   {
    "n": 36,
@@ -531,10 +533,10 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
    "type": "single",
    "q": "如圖變壓器交連電晶體放大器，若電晶體 Q 的電流增益為 β = 100，Is = 10 mA，熱電壓（thermalvoltage）VT = 25 mV，圈數比 n = 10；試求由負載端 RL 側看入的輸出阻抗 Ro 約為多少？",
    "o": [
-    "250 mΩ VCC",
+    "250 mΩ",
     "25 mΩ",
     "2.5 mΩ",
-    "0.25 mΩQ∞＋ n:1vs －＋ ＋Is ＋v1 v2 RL vo－ － －-VEE RI Ro"
+    "0.25 mΩ"
    ],
    "a": 1,
    "fig": "img/q/106070_909_2003_36.webp",
@@ -546,10 +548,10 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
    "type": "single",
    "q": "如圖直接耦合串級放大器電路中，已知電晶體 Q1 和 Q2 的電流增益分別為 β1 = 50 和 β2 = 100，若 Q1和 Q2 的 VBE 都是 0.7 V 且輸出阻抗 ro 不計，試求電晶體 Q1 的射極電流 IE1 約為多少？",
    "o": [
-    "50 μA +9 V",
+    "50 μA",
     "100 μA",
-    "5 mA 1 MΩ",
-    "10 mA ∞vi Q1IE11 MΩ VE1 Q2∞vo50 μA5 mA"
+    "5 mA",
+    "10 mA"
    ],
    "a": 1,
    "fig": "img/q/106070_909_2003_37.webp",
@@ -561,10 +563,10 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
    "type": "single",
    "q": "如圖所示為一施密特（Schmitt）觸發器。OP AMP 輸出的上下限為±12 V。若要使輸出由正轉負時，vin 應到達何值？",
    "o": [
-    "-2.4 V －vo",
+    "-2.4 V",
     "0V",
-    "1.2 V ＋",
-    "2.4 V 2 MΩvin10 MΩ"
+    "1.2 V",
+    "2.4 V"
    ],
    "a": 0,
    "fig": "img/q/106070_909_2003_38.webp",

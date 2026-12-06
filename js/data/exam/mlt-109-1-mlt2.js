@@ -125,7 +125,8 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt2'] = {
     "Pappenheimer bodies"
    ],
    "a": 1,
-   "exp": "✅ (B) Brilliant cresyl blue 為氧化性染料（supravital stain），可將變性血紅素氧化成不溶性沉澱，即 Heinz bodies，附著於紅血球膜內側，見於 G6PD 缺乏等氧化性損傷。\n❌ (A) Howell-Jolly body 是核殘留物，呈單一圓形嗜鹼性小體，非此染色主要呈現。\n❌ (C) Malaria 為瘧原蟲感染，寄生於紅血球內，形態與此不同。\n❌ (D) Pappenheimer bodies 為含鐵顆粒，需 iron stain 呈現。\n📚 出處：Wintrobe's Clinical Hematology 特殊染色章節；supravital stain 與 Heinz body 檢測。"
+   "exp": "✅ (B) Brilliant cresyl blue 為氧化性染料（supravital stain），可將變性血紅素氧化成不溶性沉澱，即 Heinz bodies，附著於紅血球膜內側，見於 G6PD 缺乏等氧化性損傷。\n❌ (A) Howell-Jolly body 是核殘留物，呈單一圓形嗜鹼性小體，非此染色主要呈現。\n❌ (C) Malaria 為瘧原蟲感染，寄生於紅血球內，形態與此不同。\n❌ (D) Pappenheimer bodies 為含鐵顆粒，需 iron stain 呈現。\n📚 出處：Wintrobe's Clinical Hematology 特殊染色章節；supravital stain 與 Heinz body 檢測。",
+   "fig": "img/q/109020_308_22_8.webp"
   },
   {
    "n": 9,
@@ -405,7 +406,8 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt2'] = {
     "Wiskott Aldrich syndrome"
    ],
    "a": 0,
-   "exp": "✅ (A) 題幹血小板流式結果顯示 GPIbα 抗體（第①管）有表現、但 GPIIb/IIIa 抗體（第②管）及活化態 GPIIb/IIIa 抗體（第③管）均缺失，符合 Glanzmann thrombasthenia（GPIIb/IIIa 缺乏，血小板無力症）。\n❌ (B) Bernard Soulier syndrome 應為 GPIbα 缺失而 GPIIb/IIIa 正常。\n❌ (C) May-Hegglin anomaly 為 MYH9 異常，血小板巨大且白血球有 Döhle 樣包涵體，非 GPIIb/IIIa 缺失。\n❌ (D) Wiskott Aldrich syndrome 為 WASP 基因突變，血小板變小且免疫功能低下，非此抗體缺失型態。\n📚 出處：血小板膜醣蛋白疾病；Glanzmann thrombasthenia（GPIIb/IIIa）與 Bernard Soulier（GPIb/IX/V）。\n（註：圖形內容依題幹抗體結合邏輯判讀，答案 A）"
+   "exp": "✅ (A) 題幹血小板流式結果顯示 GPIbα 抗體（第①管）有表現、但 GPIIb/IIIa 抗體（第②管）及活化態 GPIIb/IIIa 抗體（第③管）均缺失，符合 Glanzmann thrombasthenia（GPIIb/IIIa 缺乏，血小板無力症）。\n❌ (B) Bernard Soulier syndrome 應為 GPIbα 缺失而 GPIIb/IIIa 正常。\n❌ (C) May-Hegglin anomaly 為 MYH9 異常，血小板巨大且白血球有 Döhle 樣包涵體，非 GPIIb/IIIa 缺失。\n❌ (D) Wiskott Aldrich syndrome 為 WASP 基因突變，血小板變小且免疫功能低下，非此抗體缺失型態。\n📚 出處：血小板膜醣蛋白疾病；Glanzmann thrombasthenia（GPIIb/IIIa）與 Bernard Soulier（GPIb/IX/V）。\n（註：圖形內容依題幹抗體結合邏輯判讀，答案 A）",
+   "fig": "img/q/109020_308_22_28.webp"
   },
   {
    "n": 29,

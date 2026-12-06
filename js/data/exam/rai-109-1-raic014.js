@@ -260,7 +260,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic014'] = {
     "6k Ω",
     "12k Ω"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109070_907_2009_17.webp"
   },
   {
    "n": 18,

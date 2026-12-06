@@ -761,7 +761,8 @@ window.APP_EXAM_PAPERS['rt-112-2-rt1'] = {
     "此心電圖表示心律的起源在房室結（AV node）或是房室結之上",
     "吐氣時心跳變快，吸氣時心跳變慢；越年輕此類變化越明顯"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/112100_313_11_54.webp"
   },
   {
    "n": 55,
@@ -774,7 +775,8 @@ window.APP_EXAM_PAPERS['rt-112-2-rt1'] = {
     "心室頻脈（ventricular tachycardia）",
     "多發性心房頻脈（mutifocal atrial tachycardia）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112100_313_11_55.webp"
   },
   {
    "n": 56,

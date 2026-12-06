@@ -265,7 +265,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic013'] = {
     "mm"
    ],
    "a": 0,
-   "exp": "✅ (A) Rz 是粗糙度輪廓的高度參數，圖面標示 Rz 0.4 時，其高度值為 0.4 μm。\n❌ (B) 1 μm＝1000 nm，換算後應為 400 nm。\n❌ (C) 1 dm＝100000 μm，0.4 dm 遠大於題示高度。\n❌ (D) 1 mm＝1000 μm，題示高度換成毫米為 0.0004 mm。\n📚 出處：CNS 3-3〈工程製圖（表面織構符號）〉之輪廓高度參數；[製圖題庫第 32 題](https://www.hhvs.tn.edu.tw/resource/openfid.php?id=3559)"
+   "exp": "✅ (A) Rz 是粗糙度輪廓的高度參數，圖面標示 Rz 0.4 時，其高度值為 0.4 μm。\n❌ (B) 1 μm＝1000 nm，換算後應為 400 nm。\n❌ (C) 1 dm＝100000 μm，0.4 dm 遠大於題示高度。\n❌ (D) 1 mm＝1000 μm，題示高度換成毫米為 0.0004 mm。\n📚 出處：CNS 3-3〈工程製圖（表面織構符號）〉之輪廓高度參數；[製圖題庫第 32 題](https://www.hhvs.tn.edu.tw/resource/openfid.php?id=3559)",
+   "fig": "img/q/102080_905_2304_18.webp"
   },
   {
    "n": 19,
@@ -310,7 +311,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic013'] = {
     "凸緣接合",
     "插承接合"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/102080_905_2304_21.webp"
   },
   {
    "n": 22,

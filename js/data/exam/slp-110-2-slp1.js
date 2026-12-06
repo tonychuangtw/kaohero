@@ -696,7 +696,8 @@ window.APP_EXAM_PAPERS['slp-110-2-slp1'] = {
     "類別知覺（categorical perception）",
     "音素融合（syllable fusion）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110111_109_0801_49.webp"
   },
   {
    "n": 50,

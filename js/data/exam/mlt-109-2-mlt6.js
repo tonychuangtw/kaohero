@@ -1136,7 +1136,8 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt6'] = {
     "Streptococcus dysgalactiae subsp. equisimilis",
     "Streptococcus mitis"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109100_308_44_79.webp"
   }
  ]
 };

@@ -321,7 +321,8 @@ window.APP_EXAM_PAPERS['pt-113-1-pt6'] = {
     "僅①②③⑤"
    ],
    "a": 0,
-   "exp": "✅ (A) 胸腔X光片上可辨識之導線裝置：中心靜脈導管（CVP line）、氣管內管（endotracheal tube）、胸管（chest tube）、肺動脈導管（Swan-Ganz）及心電圖電極導線（ECG）皆為胸腔X光常見之導線，故五項全有。\n❌ (B) 僅②④⑤過於狹隘，漏列CVP line與chest tube，兩者均為X光可見之導線。\n❌ (C) 僅①③④漏列endotracheal tube與ECG導線，氣管內管於X光上呈明顯管狀陰影。\n❌ (D) 僅①②③⑤漏列Swan-Ganz導管，肺動脈導管亦為X光可見之導線裝置。\n📚 出處：心肺物理治療學；胸腔X光導線裝置判讀（CVP line、ETT、chest tube、Swan-Ganz、ECG）。"
+   "exp": "✅ (A) 胸腔X光片上可辨識之導線裝置：中心靜脈導管（CVP line）、氣管內管（endotracheal tube）、胸管（chest tube）、肺動脈導管（Swan-Ganz）及心電圖電極導線（ECG）皆為胸腔X光常見之導線，故五項全有。\n❌ (B) 僅②④⑤過於狹隘，漏列CVP line與chest tube，兩者均為X光可見之導線。\n❌ (C) 僅①③④漏列endotracheal tube與ECG導線，氣管內管於X光上呈明顯管狀陰影。\n❌ (D) 僅①②③⑤漏列Swan-Ganz導管，肺動脈導管亦為X光可見之導線裝置。\n📚 出處：心肺物理治療學；胸腔X光導線裝置判讀（CVP line、ETT、chest tube、Swan-Ganz、ECG）。",
+   "fig": "img/q/113020_311_33_22.webp"
   },
   {
    "n": 23,
@@ -811,7 +812,8 @@ window.APP_EXAM_PAPERS['pt-113-1-pt6'] = {
     "8歲半，粗大動作功能分類系統（Gross Motor Function Classification System）階級III"
    ],
    "a": 3,
-   "exp": "✅ (D) 直立站立架供有部分軀幹與下肢控制能力者使用，GMFCS 第III級兒童多能自行坐、可扶站，適合在腰高桌板與膝部支持下站立進行手部活動；8歲半已具足夠身高與配合度。\n❌ (A) 2歲半 GMFCS 第IV級軀幹控制與站立耐力不足，且年齡過小，較不適合。\n❌ (B) GMFCS 第V級缺乏頭部與軀幹抗重力控制，需高度支撐型站立架。\n❌ (C) 12歲半 GMFCS 第V級同樣缺乏自主控制，須使用完全支撐型站立架。\n📚 出處：腦性麻痹站立架選用；GMFCS 分級與姿勢控制能力對應。"
+   "exp": "✅ (D) 直立站立架供有部分軀幹與下肢控制能力者使用，GMFCS 第III級兒童多能自行坐、可扶站，適合在腰高桌板與膝部支持下站立進行手部活動；8歲半已具足夠身高與配合度。\n❌ (A) 2歲半 GMFCS 第IV級軀幹控制與站立耐力不足，且年齡過小，較不適合。\n❌ (B) GMFCS 第V級缺乏頭部與軀幹抗重力控制，需高度支撐型站立架。\n❌ (C) 12歲半 GMFCS 第V級同樣缺乏自主控制，須使用完全支撐型站立架。\n📚 出處：腦性麻痹站立架選用；GMFCS 分級與姿勢控制能力對應。",
+   "fig": "img/q/113020_311_33_57.webp"
   },
   {
    "n": 58,

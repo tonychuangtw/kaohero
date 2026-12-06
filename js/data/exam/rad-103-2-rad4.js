@@ -82,7 +82,8 @@ window.APP_EXAM_PAPERS['rad-103-2-rad4'] = {
     "Caldwell method",
     "Ｗaters view"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/103090_308_44_5.webp"
   },
   {
    "n": 6,
@@ -726,7 +727,8 @@ window.APP_EXAM_PAPERS['rad-103-2-rad4'] = {
     "結核菌感染（TB spine）"
    ],
    "a": 1,
-   "exp": "✅ (B) T6、T10 是兩個不相鄰的椎體。血行性轉移常造成多發、不連續的椎體骨髓病灶，取代脂肪骨髓後常呈 T1 低訊號，最符合題意。\n❌ (A) 外傷通常還有骨折線、椎體壓縮或相符的受傷病史。\n❌ (C) 典型化膿性脊椎感染常侵犯相鄰終板及其間的椎間盤。\n❌ (D) 脊椎結核也可跳躍侵犯，但常另見椎體破壞或椎旁膿瘍等線索。\n📚 出處：脊椎 MRI－多灶性骨髓轉移與脊椎感染的分布"
+   "exp": "✅ (B) T6、T10 是兩個不相鄰的椎體。血行性轉移常造成多發、不連續的椎體骨髓病灶，取代脂肪骨髓後常呈 T1 低訊號，最符合題意。\n❌ (A) 外傷通常還有骨折線、椎體壓縮或相符的受傷病史。\n❌ (C) 典型化膿性脊椎感染常侵犯相鄰終板及其間的椎間盤。\n❌ (D) 脊椎結核也可跳躍侵犯，但常另見椎體破壞或椎旁膿瘍等線索。\n📚 出處：脊椎 MRI－多灶性骨髓轉移與脊椎感染的分布",
+   "fig": "img/q/103090_308_44_51.webp"
   },
   {
    "n": 52,
@@ -796,7 +798,8 @@ window.APP_EXAM_PAPERS['rad-103-2-rad4'] = {
     "orbit coronal view，FSE-T1WI with fat saturation",
     "orbit axial view，FSE-T1WI with contrast enhancement"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103090_308_44_56.webp"
   },
   {
    "n": 57,
@@ -1141,7 +1144,8 @@ window.APP_EXAM_PAPERS['rad-103-2-rad4'] = {
     "不須再做其他檢查，即可做治療"
    ],
    "a": 1,
-   "exp": "✅ (B) CT 已顯示蜘蛛網膜下腔出血，接著做頭部 CTA 可快速尋找破裂動脈瘤，並依其位置、形態及出血分布規劃治療。\n❌ (A) DSA 能提供更細緻的血管影像，常在 CTA 未釐清病因且仍高度懷疑動脈瘤時使用。\n❌ (C) MRA 可在特定情況下替代，但急診銜接 CT 檢查時通常以 CTA 較快。\n❌ (D) 急救可同步進行，仍須定位出血源，以決定如何防止再出血。\n📚 出處：[NICE NG228〈Detecting an aneurysm〉第 1.1.18、1.1.21 項](https://www.nice.org.uk/guidance/ng228/chapter/recommendations)"
+   "exp": "✅ (B) CT 已顯示蜘蛛網膜下腔出血，接著做頭部 CTA 可快速尋找破裂動脈瘤，並依其位置、形態及出血分布規劃治療。\n❌ (A) DSA 能提供更細緻的血管影像，常在 CTA 未釐清病因且仍高度懷疑動脈瘤時使用。\n❌ (C) MRA 可在特定情況下替代，但急診銜接 CT 檢查時通常以 CTA 較快。\n❌ (D) 急救可同步進行，仍須定位出血源，以決定如何防止再出血。\n📚 出處：[NICE NG228〈Detecting an aneurysm〉第 1.1.18、1.1.21 項](https://www.nice.org.uk/guidance/ng228/chapter/recommendations)",
+   "fig": "img/q/103090_308_44_79.webp"
   }
  ]
 };

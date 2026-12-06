@@ -454,12 +454,14 @@ window.APP_EXAM_PAPERS['vet-108-2-vet3'] = {
    "type": "single",
    "q": "下列何項之白血球為monocyte？",
    "o": [
-    "A.",
-    "B.",
-    "C.",
-    "D."
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108100_314_33_32.webp",
+   "needfig": true
   },
   {
    "n": 33,

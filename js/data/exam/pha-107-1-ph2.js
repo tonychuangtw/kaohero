@@ -111,7 +111,8 @@ window.APP_EXAM_PAPERS['pha-107-1-ph2'] = {
     "此兩化合物莫耳吸光度（ε）有明顯差異"
    ],
    "a": 2,
-   "exp": "✅ (C) 本題選錯誤者。兩者的莫耳吸光係數差異大、分子量也不同，換算後的比吸光值 A(1%,1cm) 不會相近。\n❌ (A) 兩者都有苯環（與羰基）發色團。\n❌ (B) 主要躍遷皆為 π→π*。\n❌ (D) 肉桂酸的共軛系統較長，ε 明顯大於苯甲酸。\n📚 出處：Watson, Pharmaceutical Analysis—UV Spectrophotometry"
+   "exp": "✅ (C) 本題選錯誤者。兩者的莫耳吸光係數差異大、分子量也不同，換算後的比吸光值 A(1%,1cm) 不會相近。\n❌ (A) 兩者都有苯環（與羰基）發色團。\n❌ (B) 主要躍遷皆為 π→π*。\n❌ (D) 肉桂酸的共軛系統較長，ε 明顯大於苯甲酸。\n📚 出處：Watson, Pharmaceutical Analysis—UV Spectrophotometry",
+   "fig": "img/q/107020_305_22_7.webp"
   },
   {
    "n": 8,
@@ -125,7 +126,8 @@ window.APP_EXAM_PAPERS['pha-107-1-ph2'] = {
     "10.0"
    ],
    "a": 2,
-   "exp": "✅ (C) 吸光度 0.7 恰為離子化型（1.2）與非離子化型（0.2）的中點，代表兩型各半，此時 pH＝pKa＝9.5。\n❌ (A) pKa 8.5 時 pH 9.5 應已大量解離，吸光度接近 1.2。\n❌ (B) pKa 9.0 時吸光度會高於 0.7。\n❌ (D) pKa 10.0 時吸光度會低於 0.7。\n📚 出處：Watson, Pharmaceutical Analysis—pKa Determination"
+   "exp": "✅ (C) 吸光度 0.7 恰為離子化型（1.2）與非離子化型（0.2）的中點，代表兩型各半，此時 pH＝pKa＝9.5。\n❌ (A) pKa 8.5 時 pH 9.5 應已大量解離，吸光度接近 1.2。\n❌ (B) pKa 9.0 時吸光度會高於 0.7。\n❌ (D) pKa 10.0 時吸光度會低於 0.7。\n📚 出處：Watson, Pharmaceutical Analysis—pKa Determination",
+   "fig": "img/q/107020_305_22_8.webp"
   },
   {
    "n": 9,
@@ -784,7 +786,8 @@ window.APP_EXAM_PAPERS['pha-107-1-ph2'] = {
     "3－6－12－20"
    ],
    "a": 3,
-   "exp": "✅ (D) Rg1 的苷元為原人參三醇（protopanaxatriol），羥基位於 C-3、C-6、C-12 與 C-20。\n❌ (A) 位置組合不符該骨架。\n❌ (B) C-18 不是羥基位置。\n❌ (C) 這組數字與人參皂苷骨架不符。\n📚 出處：Trease and Evans' Pharmacognosy—Ginseng"
+   "exp": "✅ (D) Rg1 的苷元為原人參三醇（protopanaxatriol），羥基位於 C-3、C-6、C-12 與 C-20。\n❌ (A) 位置組合不符該骨架。\n❌ (B) C-18 不是羥基位置。\n❌ (C) 這組數字與人參皂苷骨架不符。\n📚 出處：Trease and Evans' Pharmacognosy—Ginseng",
+   "fig": "img/q/107020_305_22_55.webp"
   },
   {
    "n": 56,

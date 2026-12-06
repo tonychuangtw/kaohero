@@ -577,7 +577,8 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt5'] = {
     "uric acid",
     "inorganic salt"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103090_311_33_39.webp"
   },
   {
    "n": 41,
@@ -983,7 +984,8 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt5'] = {
     "Translocation"
    ],
    "a": 0,
-   "exp": "✅ (A) 在array CGH中，腫瘤DNA（紅）與正常DNA（綠）競爭雜交；若某區段紅綠訊號比值下降（偏綠），表示腫瘤在該區段a發生缺失（deletion），以致腫瘤DNA訊號不足。\n❌ (B) Duplication會出現紅大於綠的訊號比值上升，與圖示結果相反。\n❌ (C) 點突變不改變DNA片段拷貝數，array CGH無法偵測。\n❌ (D) 轉位後位置改變，典型表現為不同染色體間訊號變化，與本區段訊號下降不同。\n📚 出處：分子檢驗學「array comparative genomic hybridization」章節（紅綠訊號比值判讀拷貝數變化）"
+   "exp": "✅ (A) 在array CGH中，腫瘤DNA（紅）與正常DNA（綠）競爭雜交；若某區段紅綠訊號比值下降（偏綠），表示腫瘤在該區段a發生缺失（deletion），以致腫瘤DNA訊號不足。\n❌ (B) Duplication會出現紅大於綠的訊號比值上升，與圖示結果相反。\n❌ (C) 點突變不改變DNA片段拷貝數，array CGH無法偵測。\n❌ (D) 轉位後位置改變，典型表現為不同染色體間訊號變化，與本區段訊號下降不同。\n📚 出處：分子檢驗學「array comparative genomic hybridization」章節（紅綠訊號比值判讀拷貝數變化）",
+   "fig": "img/q/103090_311_33_69.webp"
   },
   {
    "n": 70,
@@ -1123,7 +1125,8 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt5'] = {
     "Loss of heterozygosity"
    ],
    "a": 2,
-   "exp": "✅ (C) 腫瘤DNA出現與正常DNA不同、額外或位移的微衛星片段，代表重複序列長度改變，即微衛星不穩定性（MSI）。\n❌ (A) Gene mutation指單一基因序列改變，不會呈現微衛星片段長度改變的圖譜。\n❌ (B) Chromosome duplication造成整段拷貝數增加，與微衛星長度改變不同。\n❌ (D) Loss of heterozygosity表現為某一對偶基因訊號消失，非出現新長度片段。\n📚 出處：分子檢驗學「微衛星不穩定性分析」章節（MSI 圖譜判讀）"
+   "exp": "✅ (C) 腫瘤DNA出現與正常DNA不同、額外或位移的微衛星片段，代表重複序列長度改變，即微衛星不穩定性（MSI）。\n❌ (A) Gene mutation指單一基因序列改變，不會呈現微衛星片段長度改變的圖譜。\n❌ (B) Chromosome duplication造成整段拷貝數增加，與微衛星長度改變不同。\n❌ (D) Loss of heterozygosity表現為某一對偶基因訊號消失，非出現新長度片段。\n📚 出處：分子檢驗學「微衛星不穩定性分析」章節（MSI 圖譜判讀）",
+   "fig": "img/q/103090_311_33_79.webp"
   },
   {
    "n": 80,
@@ -1137,7 +1140,8 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt5'] = {
     "RB"
    ],
    "a": 1,
-   "exp": "✅ (B) 微衛星不穩定性源於DNA誤配修復（MMR）系統缺陷，MSH2為主要MMR基因之一，其缺失造成MSI，見於Lynch症候群。\n❌ (A) APC為大腸直腸癌的抑癌基因，與MSI的MMR缺陷機轉無直接關聯。\n❌ (C) Bcl-2為抗凋亡基因，與濾泡性淋巴瘤相關，非MMR基因。\n❌ (D) RB為視網膜母細胞瘤抑癌基因，與微衛星不穩定性無關。\n📚 出處：分子檢驗學「DNA 誤配修復與 MSI」章節（MSH2/MLH1 缺失導致微衛星不穩定性）"
+   "exp": "✅ (B) 微衛星不穩定性源於DNA誤配修復（MMR）系統缺陷，MSH2為主要MMR基因之一，其缺失造成MSI，見於Lynch症候群。\n❌ (A) APC為大腸直腸癌的抑癌基因，與MSI的MMR缺陷機轉無直接關聯。\n❌ (C) Bcl-2為抗凋亡基因，與濾泡性淋巴瘤相關，非MMR基因。\n❌ (D) RB為視網膜母細胞瘤抑癌基因，與微衛星不穩定性無關。\n📚 出處：分子檢驗學「DNA 誤配修復與 MSI」章節（MSH2/MLH1 缺失導致微衛星不穩定性）",
+   "fig": "img/q/103090_311_33_79.webp"
   }
  ]
 };

@@ -811,15 +811,17 @@ window.APP_EXAM_PAPERS['rad-105-2-rad3'] = {
    "type": "single",
    "q": "照片中，那一機組為CT simulator？",
    "o": [
-    "A.",
-    "B.",
-    "C.",
-    "D."
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 1,
    "alt": [
     2
-   ]
+   ],
+   "fig": "img/q/105100_309_33_57.webp",
+   "needfig": true
   },
   {
    "n": 58,
@@ -860,7 +862,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad3'] = {
     "Pd-103（seed）",
     "I-125（Model 6702）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105100_309_33_60.webp"
   },
   {
    "n": 61,

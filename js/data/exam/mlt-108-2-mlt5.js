@@ -882,7 +882,8 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt5'] = {
     "0.5℃/ s為良好的升溫速率"
    ],
    "a": 2,
-   "exp": "✅ (C) SYBR Green I 在低濃度（約 0.5～2 μM）下即時監測螢光，濃度過高反而抑制 PCR，並非「高飽和濃度促進反應」。\n❌ (A) 熱啟動 DNA 聚合酶可減少非專一性黏合，提升專一性，敘述正確。\n❌ (B) 加入 dUTP 與 uracil N-glycosylase（UNG）可分解先前 PCR 產物，降低 carry-over 汙染，正確。\n❌ (D) 高解析度熔解曲線分析常用 0.05～0.5℃/s 升溫速率，0.5℃/s 屬良好範圍。\n📚 出處：分子檢驗學／即時 PCR 與高解析度熔解曲線（SYBR Green I 化學、HRM 升溫條件）"
+   "exp": "✅ (C) SYBR Green I 在低濃度（約 0.5～2 μM）下即時監測螢光，濃度過高反而抑制 PCR，並非「高飽和濃度促進反應」。\n❌ (A) 熱啟動 DNA 聚合酶可減少非專一性黏合，提升專一性，敘述正確。\n❌ (B) 加入 dUTP 與 uracil N-glycosylase（UNG）可分解先前 PCR 產物，降低 carry-over 汙染，正確。\n❌ (D) 高解析度熔解曲線分析常用 0.05～0.5℃/s 升溫速率，0.5℃/s 屬良好範圍。\n📚 出處：分子檢驗學／即時 PCR 與高解析度熔解曲線（SYBR Green I 化學、HRM 升溫條件）",
+   "fig": "img/q/108100_308_33_62.webp"
   },
   {
    "n": 63,

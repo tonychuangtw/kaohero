@@ -772,7 +772,8 @@ window.APP_EXAM_PAPERS['vet-110-2-vet4'] = {
     "先天性低甲狀腺功能症（congenital hypothyroidism）",
     "黏多醣症（mucopolysaccharidosis）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110100_314_44_54.webp"
   },
   {
    "n": 55,
@@ -1010,7 +1011,8 @@ window.APP_EXAM_PAPERS['vet-110-2-vet4'] = {
     "骨軟骨病（osteochondrosis）",
     "骨髓炎（osteomyelitis）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110100_314_44_71.webp"
   },
   {
    "n": 72,

@@ -293,7 +293,8 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
     "normoblast"
    ],
    "a": 3,
-   "exp": "✅ (D) EPO 主要由腎臟皮質間質細胞感受氧分壓調控。腎臟氧分壓過低（組織缺氧）會刺激 EPO 分泌增加，促進紅血球生成。\n❌ (A) 骨髓氧分壓過高與 EPO 分泌調控無直接關係，且氧分壓高應抑制而非促進。\n❌ (B) 骨髓並非 EPO 主要感應部位，且骨髓氧分壓低非主要調控點。\n❌ (C) 腎臟氧分壓過高會抑制 EPO 分泌，非增加。\n📚 出處：Rodak's Hematology 紅血球生成調控章節；腎臟氧分壓與 EPO 分泌。"
+   "exp": "✅ (D) EPO 主要由腎臟皮質間質細胞感受氧分壓調控。腎臟氧分壓過低（組織缺氧）會刺激 EPO 分泌增加，促進紅血球生成。\n❌ (A) 骨髓氧分壓過高與 EPO 分泌調控無直接關係，且氧分壓高應抑制而非促進。\n❌ (B) 骨髓並非 EPO 主要感應部位，且骨髓氧分壓低非主要調控點。\n❌ (C) 腎臟氧分壓過高會抑制 EPO 分泌，非增加。\n📚 出處：Rodak's Hematology 紅血球生成調控章節；腎臟氧分壓與 EPO 分泌。",
+   "fig": "img/q/105020_308_22_20.webp"
   },
   {
    "n": 21,
@@ -474,7 +475,8 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
     "plasma cell",
     "mast cell"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105020_308_22_33.webp"
   },
   {
    "n": 34,
@@ -867,7 +869,8 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
     "anti-M"
    ],
    "a": 3,
-   "exp": "✅ (D) 酵素（ficin/papain）處理會破壞 M、N、P1 等抗原，使 anti-M 反應變弱；抗體篩檢為單一不規則抗體、自體對照陰性，符合 anti-M 特性。\n❌ (A) anti-Jka 屬 Kidd 系統，酵素處理後反應通常增強而非變弱。\n❌ (B) anti-E 屬 Rh 系統，酵素處理後反應增強。\n❌ (C) anti-c 屬 Rh 系統，酵素處理不會使反應變弱，反而增強。\n📚 出處：AABB Technical Manual 抗體特性章節；MNS 系統抗原對酵素處理敏感。"
+   "exp": "✅ (D) 酵素（ficin/papain）處理會破壞 M、N、P1 等抗原，使 anti-M 反應變弱；抗體篩檢為單一不規則抗體、自體對照陰性，符合 anti-M 特性。\n❌ (A) anti-Jka 屬 Kidd 系統，酵素處理後反應通常增強而非變弱。\n❌ (B) anti-E 屬 Rh 系統，酵素處理後反應增強。\n❌ (C) anti-c 屬 Rh 系統，酵素處理不會使反應變弱，反而增強。\n📚 出處：AABB Technical Manual 抗體特性章節；MNS 系統抗原對酵素處理敏感。",
+   "fig": "img/q/105020_308_22_61.webp"
   },
   {
    "n": 62,
@@ -1035,7 +1038,8 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
     "僅anti-A符合品管規定"
    ],
    "a": 2,
-   "exp": "✅ (C) 此題需依品管規定效價標準判定，僅 anti-B 試劑效價低於規定標準，故不符合品管規定。\n❌ (A) 並非三種試劑均符合規定，因 anti-B 不合標準。\n❌ (B) anti-D 試劑符合規定，並非僅 anti-D 不符。\n❌ (D) 並非僅 anti-A 符合規定，anti-D 亦符合。\n📚 出處：血庫試劑品管規範；ABO 抗血清效價標準。"
+   "exp": "✅ (C) 此題需依品管規定效價標準判定，僅 anti-B 試劑效價低於規定標準，故不符合品管規定。\n❌ (A) 並非三種試劑均符合規定，因 anti-B 不合標準。\n❌ (B) anti-D 試劑符合規定，並非僅 anti-D 不符。\n❌ (D) 並非僅 anti-A 符合規定，anti-D 亦符合。\n📚 出處：血庫試劑品管規範；ABO 抗血清效價標準。",
+   "fig": "img/q/105020_308_22_73.webp"
   },
   {
    "n": 74,
@@ -1077,7 +1081,8 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
     "normoblast"
    ],
    "a": 0,
-   "exp": "✅ (A) 圖中箭頭所指細胞具偏心核、豐富嗜鹼性細胞質與核旁亮區，為典型 plasma cell（漿細胞）形態。\n❌ (B) myeloblast 核大、核仁明顯、細胞質少，形態不符。\n❌ (C) lymphoblast 細胞質少、無核旁亮區，不符。\n❌ (D) normoblast 有核、細胞質血色素化，形態不符。\n📚 出處：臨床血液學血液抹片型態學；漿細胞特徵。"
+   "exp": "✅ (A) 圖中箭頭所指細胞具偏心核、豐富嗜鹼性細胞質與核旁亮區，為典型 plasma cell（漿細胞）形態。\n❌ (B) myeloblast 核大、核仁明顯、細胞質少，形態不符。\n❌ (C) lymphoblast 細胞質少、無核旁亮區，不符。\n❌ (D) normoblast 有核、細胞質血色素化，形態不符。\n📚 出處：臨床血液學血液抹片型態學；漿細胞特徵。",
+   "fig": "img/q/105020_308_22_76.webp"
   },
   {
    "n": 77,
@@ -1091,7 +1096,8 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
     "multiple myeloma"
    ],
    "a": 3,
-   "exp": "✅ (D) 骨髓抹片見大量漿細胞，最符合 multiple myeloma（多發性骨髓瘤）。\n❌ (A) Burkitt lymphoma 見未成熟 B 細胞（starry-sky），非漿細胞。\n❌ (B) myelodysplastic syndrome 見血球發育不良，非漿細胞增生。\n❌ (C) myeloproliferative neoplasm 為骨髓增生性疾病，非漿細胞疾病。\n📚 出處：WHO 血液腫瘤分類；多發性骨髓瘤診斷。"
+   "exp": "✅ (D) 骨髓抹片見大量漿細胞，最符合 multiple myeloma（多發性骨髓瘤）。\n❌ (A) Burkitt lymphoma 見未成熟 B 細胞（starry-sky），非漿細胞。\n❌ (B) myelodysplastic syndrome 見血球發育不良，非漿細胞增生。\n❌ (C) myeloproliferative neoplasm 為骨髓增生性疾病，非漿細胞疾病。\n📚 出處：WHO 血液腫瘤分類；多發性骨髓瘤診斷。",
+   "fig": "img/q/105020_308_22_76.webp"
   },
   {
    "n": 78,
@@ -1105,7 +1111,8 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
     "CD34"
    ],
    "a": 0,
-   "exp": "✅ (A) 漿細胞表面常表現 CD138，為多發性骨髓瘤細胞之重要標記。\n❌ (B) CD14 為單核球／巨噬細胞標記。\n❌ (C) CD3 為 T 細胞標記。\n❌ (D) CD34 為造血幹細胞標記，漿細胞不表現。\n📚 出處：WHO 血液腫瘤分類；漿細胞標記 CD138。"
+   "exp": "✅ (A) 漿細胞表面常表現 CD138，為多發性骨髓瘤細胞之重要標記。\n❌ (B) CD14 為單核球／巨噬細胞標記。\n❌ (C) CD3 為 T 細胞標記。\n❌ (D) CD34 為造血幹細胞標記，漿細胞不表現。\n📚 出處：WHO 血液腫瘤分類；漿細胞標記 CD138。",
+   "fig": "img/q/105020_308_22_76.webp"
   },
   {
    "n": 79,
@@ -1119,7 +1126,8 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
     "myelodysplastic syndrome"
    ],
    "a": 1,
-   "exp": "✅ (B) 70 歲男性有骨痛、貧血、蛋白尿、高尿酸血症、蝕骨性病變，血液抹片見 rouleaux 現象，最符合 multiple myeloma。\n❌ (A) hairy cell leukemia 見毛狀細胞浸潤脾臟與全血球減少，不會有蝕骨病變。\n❌ (C) cutaneous T-cell lymphoma 侵犯皮膚，非骨骼病變。\n❌ (D) myelodysplastic syndrome 為血球發育不良，非蝕骨病變與蛋白尿。\n📚 出處：WHO 血液腫瘤分類；多發性骨髓瘤臨床表現。"
+   "exp": "✅ (B) 70 歲男性有骨痛、貧血、蛋白尿、高尿酸血症、蝕骨性病變，血液抹片見 rouleaux 現象，最符合 multiple myeloma。\n❌ (A) hairy cell leukemia 見毛狀細胞浸潤脾臟與全血球減少，不會有蝕骨病變。\n❌ (C) cutaneous T-cell lymphoma 侵犯皮膚，非骨骼病變。\n❌ (D) myelodysplastic syndrome 為血球發育不良，非蝕骨病變與蛋白尿。\n📚 出處：WHO 血液腫瘤分類；多發性骨髓瘤臨床表現。",
+   "fig": "img/q/105020_308_22_79.webp"
   },
   {
    "n": 80,
@@ -1133,7 +1141,8 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
     "periodic acid-Schiff stain"
    ],
    "a": 0,
-   "exp": "✅ (A) serum protein electrophoresis 可偵測 M protein（單株免疫球蛋白），為診斷多發性骨髓瘤最關鍵的檢查。\n❌ (B) serum total binding protein 與本病診斷無關。\n❌ (C) CD13、CD34 為骨髓性標記，非骨髓瘤診斷依據。\n❌ (D) periodic acid-Schiff stain 非骨髓瘤特異性染色。\n📚 出處：多發性骨髓瘤診斷指引；血清蛋白電泳與 M protein。"
+   "exp": "✅ (A) serum protein electrophoresis 可偵測 M protein（單株免疫球蛋白），為診斷多發性骨髓瘤最關鍵的檢查。\n❌ (B) serum total binding protein 與本病診斷無關。\n❌ (C) CD13、CD34 為骨髓性標記，非骨髓瘤診斷依據。\n❌ (D) periodic acid-Schiff stain 非骨髓瘤特異性染色。\n📚 出處：多發性骨髓瘤診斷指引；血清蛋白電泳與 M protein。",
+   "fig": "img/q/105020_308_22_79.webp"
   }
  ]
 };

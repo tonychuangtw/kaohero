@@ -761,7 +761,8 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt2'] = {
     "Aspirin effect"
    ],
    "a": 1,
-   "exp": "✅ (B) 典型的血小板凝集試驗中，von Willebrand disease 因缺乏 vWF（或功能異常），血小板無法經由 GPIb–vWF–collagen 正常黏附，因此對 ristocetin 引起的凝集反應減弱或缺失，但對 ADP、collagen、epinephrine 等致凝劑反應正常（會呈現 ristocetin 異常、其他正常之圖形）。\n❌ (A) Glanzmann thrombasthenia 為 GPIIb/IIIa（integrin αIIbβ3）缺乏，對 ADP、collagen、epinephrine 等所有致凝劑反應皆缺失，但 ristocetin 反應正常，圖形與本題不同。\n❌ (C) Storage pool disease 為血小板內緻密顆粒（dense granule）內容物缺乏，對 ADP、collagen 等反應減弱，但 ristocetin 反應通常正常，不符合 ristocetin 異常之表現。\n❌ (D) Aspirin effect 為 cyclooxygenase 受抑制、TXA2 生成減少，對 arachidonic acid 及 collagen、epinephrine 反應減弱，但 ristocetin 反應正常，故非最可能診斷。\n📚 出處：Rodak's Hematology 血小板功能試驗章節；ristocetin-induced platelet agglutination 用於鑑別 vWD 與 Glanzmann thrombasthenia 之原理。"
+   "exp": "✅ (B) 典型的血小板凝集試驗中，von Willebrand disease 因缺乏 vWF（或功能異常），血小板無法經由 GPIb–vWF–collagen 正常黏附，因此對 ristocetin 引起的凝集反應減弱或缺失，但對 ADP、collagen、epinephrine 等致凝劑反應正常（會呈現 ristocetin 異常、其他正常之圖形）。\n❌ (A) Glanzmann thrombasthenia 為 GPIIb/IIIa（integrin αIIbβ3）缺乏，對 ADP、collagen、epinephrine 等所有致凝劑反應皆缺失，但 ristocetin 反應正常，圖形與本題不同。\n❌ (C) Storage pool disease 為血小板內緻密顆粒（dense granule）內容物缺乏，對 ADP、collagen 等反應減弱，但 ristocetin 反應通常正常，不符合 ristocetin 異常之表現。\n❌ (D) Aspirin effect 為 cyclooxygenase 受抑制、TXA2 生成減少，對 arachidonic acid 及 collagen、epinephrine 反應減弱，但 ristocetin 反應正常，故非最可能診斷。\n📚 出處：Rodak's Hematology 血小板功能試驗章節；ristocetin-induced platelet agglutination 用於鑑別 vWD 與 Glanzmann thrombasthenia 之原理。",
+   "fig": "img/q/111100_308_22_53.webp"
   },
   {
    "n": 54,
@@ -887,7 +888,8 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt2'] = {
     "Platelet-type von Willebrand disease"
    ],
    "a": 0,
-   "exp": "✅ (A) 題圖血小板流式細胞儀顯示 CD41（integrin αIIb）與 CD61（β3）表現缺失或大幅降低，而 CD42（GPIb/IX）正常，符合 Glanzmann thrombasthenia（GPIIb/IIIa 缺乏）之典型表現。此症血小板無法與纖維蛋白原結合，故 aggregation 對所有誘導劑皆不良。\n❌ (B) Bernard-Soulier syndrome 為 GPIb/IX/V（CD42）缺乏、CD41/CD61 正常，與圖示相反。\n❌ (C) May-Hegglin anomaly 為 MYH9 基因異常，主要特徵是巨大血小板與白血球內 Döhle-like 包涵體，流式 CD41/CD61 不會缺失。\n❌ (D) Platelet-type von Willebrand disease 為 GPIb 功能增強（gain-of-function），CD41/CD61 表現正常。\n📚 出處：Williams Hematology 血小板疾病章節；Glanzmann thrombasthenia 為 GPIIb/IIIa（CD41/CD61）缺乏。"
+   "exp": "✅ (A) 題圖血小板流式細胞儀顯示 CD41（integrin αIIb）與 CD61（β3）表現缺失或大幅降低，而 CD42（GPIb/IX）正常，符合 Glanzmann thrombasthenia（GPIIb/IIIa 缺乏）之典型表現。此症血小板無法與纖維蛋白原結合，故 aggregation 對所有誘導劑皆不良。\n❌ (B) Bernard-Soulier syndrome 為 GPIb/IX/V（CD42）缺乏、CD41/CD61 正常，與圖示相反。\n❌ (C) May-Hegglin anomaly 為 MYH9 基因異常，主要特徵是巨大血小板與白血球內 Döhle-like 包涵體，流式 CD41/CD61 不會缺失。\n❌ (D) Platelet-type von Willebrand disease 為 GPIb 功能增強（gain-of-function），CD41/CD61 表現正常。\n📚 出處：Williams Hematology 血小板疾病章節；Glanzmann thrombasthenia 為 GPIIb/IIIa（CD41/CD61）缺乏。",
+   "fig": "img/q/111100_308_22_62.webp"
   },
   {
    "n": 63,
@@ -1139,7 +1141,8 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt2'] = {
     "CD19+/CD5+/CD10-/CD200+/Lambda+"
    ],
    "a": 3,
-   "exp": "✅ (D) 慢性淋巴性白血病（CLL）典型免疫分型為 CD19⁺（B 細胞）、CD5⁺（異常表現 T 細胞標記）、CD10⁻、CD200⁺，且為單型輕鏈表現（本圖示為 Lambda⁺），故 CD19⁺/CD5⁺/CD10⁻/CD200⁺/Lambda⁺ 為正確判讀。\n❌ (A) CD5⁻ 與 CD200⁺ 不符 CLL 典型（CLL 應為 CD5⁺ 且常 CD200⁺），Lambda⁻ 亦非單型表現。\n❌ (B) CD19⁻ 表示 non-B 細胞，與 CLL 為 B 細胞腫瘤不符；Kappa⁻ 亦無輕鏈表現。\n❌ (C) CD10⁺ 為生發中心／濾泡性淋巴瘤特徵，CLL 通常 CD10⁻；CD200⁻ 亦不符。\n📚 出處：WHO Classification of Haematolymphoid Tumours；CLL 免疫分型 CD19⁺CD5⁺CD10⁻CD200⁺。"
+   "exp": "✅ (D) 慢性淋巴性白血病（CLL）典型免疫分型為 CD19⁺（B 細胞）、CD5⁺（異常表現 T 細胞標記）、CD10⁻、CD200⁺，且為單型輕鏈表現（本圖示為 Lambda⁺），故 CD19⁺/CD5⁺/CD10⁻/CD200⁺/Lambda⁺ 為正確判讀。\n❌ (A) CD5⁻ 與 CD200⁺ 不符 CLL 典型（CLL 應為 CD5⁺ 且常 CD200⁺），Lambda⁻ 亦非單型表現。\n❌ (B) CD19⁻ 表示 non-B 細胞，與 CLL 為 B 細胞腫瘤不符；Kappa⁻ 亦無輕鏈表現。\n❌ (C) CD10⁺ 為生發中心／濾泡性淋巴瘤特徵，CLL 通常 CD10⁻；CD200⁻ 亦不符。\n📚 出處：WHO Classification of Haematolymphoid Tumours；CLL 免疫分型 CD19⁺CD5⁺CD10⁻CD200⁺。",
+   "fig": "img/q/111100_308_22_80.webp"
   }
  ]
 };

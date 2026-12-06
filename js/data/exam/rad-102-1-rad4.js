@@ -589,7 +589,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad4'] = {
     "A圖使用STIR技術",
     "B圖的TI約為2500毫秒"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/102020_308_44_41.webp"
   },
   {
    "n": 42,

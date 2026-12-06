@@ -251,7 +251,8 @@ window.APP_EXAM_PAPERS['den-108-2-dent6'] = {
     "第4條線，nasion與A point之連線"
    ],
    "a": 1,
-   "exp": "✅ (B) Steiner 的 S 線由軟組織頦前點連到「鼻尖至鼻下點之間輪廓的中點」；理想側貌時上下唇應剛好落在此線上。\n❌ (A) 連到上唇前緣的並非 S 線的定義。\n❌ (C) 由鼻根點連到軟組織頦前點是顏面平面，不是 S 線。\n❌ (D) 鼻根點到 A 點的連線屬骨骼分析的參考線。\n📚 出處：Steiner CC, Cephalometrics for you and me"
+   "exp": "✅ (B) Steiner 的 S 線由軟組織頦前點連到「鼻尖至鼻下點之間輪廓的中點」；理想側貌時上下唇應剛好落在此線上。\n❌ (A) 連到上唇前緣的並非 S 線的定義。\n❌ (C) 由鼻根點連到軟組織頦前點是顏面平面，不是 S 線。\n❌ (D) 鼻根點到 A 點的連線屬骨骼分析的參考線。\n📚 出處：Steiner CC, Cephalometrics for you and me",
+   "fig": "img/q/108100_304_66_17.webp"
   },
   {
    "n": 18,

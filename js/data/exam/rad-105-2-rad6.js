@@ -1116,7 +1116,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad6'] = {
     "影像呈現暖結節（warm nodule）",
     "影像呈現不一致結節（discordant nodule）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105100_309_66_79.webp"
   },
   {
    "n": 80,
@@ -1130,7 +1131,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad6'] = {
     "檢查前需確認受檢者無懷孕及哺乳"
    ],
    "a": 0,
-   "exp": "✅ (A) 乙型阻斷劑可緩解心悸等甲亢症狀，放射碘攝取與造影前通常無須例行停用，因此「需停止服用」有誤。\n❌ (B) ¹²³I-NaI與¹³¹I-NaI均可測量攝碘率，其中¹²³I較適合診斷造影。\n❌ (C) 近期含碘對比劑會增加穩定碘負荷，使攝取率偏低，檢查前須確認暴露時間。\n❌ (D) 檢查前須確認懷孕及哺乳狀態，以避免胎兒或乳兒接受不必要照射。\n📚 出處：[EANM/SNMMI甲狀腺放射碘攝取與造影指引，檢查前準備](https://snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2019/EANM%20SNMMI%20Radio%20Iodine%20Uptake%20%28RAIU%29%20and%20Scintigraphy.pdf)"
+   "exp": "✅ (A) 乙型阻斷劑可緩解心悸等甲亢症狀，放射碘攝取與造影前通常無須例行停用，因此「需停止服用」有誤。\n❌ (B) ¹²³I-NaI與¹³¹I-NaI均可測量攝碘率，其中¹²³I較適合診斷造影。\n❌ (C) 近期含碘對比劑會增加穩定碘負荷，使攝取率偏低，檢查前須確認暴露時間。\n❌ (D) 檢查前須確認懷孕及哺乳狀態，以避免胎兒或乳兒接受不必要照射。\n📚 出處：[EANM/SNMMI甲狀腺放射碘攝取與造影指引，檢查前準備](https://snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2019/EANM%20SNMMI%20Radio%20Iodine%20Uptake%20%28RAIU%29%20and%20Scintigraphy.pdf)",
+   "fig": "img/q/105100_309_66_79.webp"
   }
  ]
 };

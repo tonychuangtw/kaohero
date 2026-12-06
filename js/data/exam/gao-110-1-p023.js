@@ -27,7 +27,8 @@ window.APP_EXAM_PAPERS['gao-110-1-p023'] = {
     "12 ns"
    ],
    "a": 2,
-   "exp": "✅ (C) 最短時脈週期 = clock-to-output + 組合邏輯關鍵路徑延遲 + setup time；關鍵路徑經過一個 XOR 與一個 AND，故為 1 + (4 + 2) + 3 = 10 ns。\n❌ (A) 6 ns 只計了組合邏輯的延遲。\n❌ (B) 8 ns 漏計 setup 或 clock-to-output 其中一項。\n❌ (D) 12 ns 高估關鍵路徑的閘數。\n📚 出處：數位邏輯設計－同步循序電路的時序限制。"
+   "exp": "✅ (C) 最短時脈週期 = clock-to-output + 組合邏輯關鍵路徑延遲 + setup time；關鍵路徑經過一個 XOR 與一個 AND，故為 1 + (4 + 2) + 3 = 10 ns。\n❌ (A) 6 ns 只計了組合邏輯的延遲。\n❌ (B) 8 ns 漏計 setup 或 clock-to-output 其中一項。\n❌ (D) 12 ns 高估關鍵路徑的閘數。\n📚 出處：數位邏輯設計－同步循序電路的時序限制。",
+   "fig": "img/q/110090_449_1216_1.webp"
   },
   {
    "n": 2,

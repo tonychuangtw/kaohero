@@ -1060,7 +1060,8 @@ window.APP_EXAM_PAPERS['vet-107-2-vet5'] = {
     "Edwardsiella tarda",
     "Vibrio anguillarum"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107100_314_55_75.webp"
   },
   {
    "n": 76,

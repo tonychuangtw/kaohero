@@ -143,7 +143,8 @@ window.APP_EXAM_PAPERS['den-106-2-dent1'] = {
     "標示C：莖突下顎韌帶（stylomandibular ligament）",
     "標示D：下顎孔（mandibular foramen）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106100_303_11_9.webp"
   },
   {
    "n": 10,
@@ -283,7 +284,8 @@ window.APP_EXAM_PAPERS['den-106-2-dent1'] = {
     "標示C：下齒槽神經（inferior alveolar nerve）",
     "標示D：內翼肌（medial pterygoid muscle）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106100_303_11_19.webp"
   },
   {
    "n": 20,

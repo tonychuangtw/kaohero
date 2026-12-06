@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad5'] = {
     "相較曲線B，A表示細胞存活率更好",
     "相較曲線B，A表示細胞存活與氧氣濃度無關"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110100_309_55_1.webp"
   },
   {
    "n": 2,
@@ -444,7 +445,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad5'] = {
     "5.02",
     "5.98"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110100_309_55_31.webp"
   },
   {
    "n": 32,
@@ -527,7 +529,8 @@ window.APP_EXAM_PAPERS['rad-110-2-rad5'] = {
     "radial dose function",
     "anisotropy factor"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110100_309_55_37.webp"
   },
   {
    "n": 38,

@@ -321,7 +321,8 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsib008'] = {
     "a XOR b",
     "NOT(a XOR b)"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112070_952_1607_22.webp"
   },
   {
    "n": 23,
@@ -569,7 +570,8 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsib008'] = {
     "No ＿＿＿ Course-Name ＿＿＿ UnitCIS15 ＿＿＿ Intro to C ＿＿＿ 5CIS17 ＿＿＿ Intro to Java ＿＿＿ 5CIS51 ＿＿＿ Networking ＿＿＿ 5",
     "No ＿＿＿ UnitCIS15 ＿＿＿ 5"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112070_952_1607_40.webp"
   }
  ]
 };

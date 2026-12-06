@@ -413,12 +413,14 @@ window.APP_EXAM_PAPERS['pt-110-1-pt5'] = {
    "type": "single",
    "q": "下列那種牽張（stretch）方式適合用於後肩關節囊太緊的個案？",
    "o": [
-    "A.",
-    "B.",
-    "C.",
-    "D."
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110020_311_22_29.webp",
+   "needfig": true
   },
   {
    "n": 30,

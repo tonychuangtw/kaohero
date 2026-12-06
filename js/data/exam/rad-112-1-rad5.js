@@ -287,7 +287,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad5'] = {
     "②④",
     "②③"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/112020_309_55_20.webp"
   },
   {
    "n": 21,
@@ -650,7 +651,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad5'] = {
     "僅①③",
     "僅②③"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112020_309_55_46.webp"
   },
   {
    "n": 47,

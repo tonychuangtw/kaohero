@@ -209,7 +209,8 @@ window.APP_EXAM_PAPERS['den-113-1-dent1'] = {
     "提腭帆肌"
    ],
    "a": 0,
-   "exp": "✅ (A) 咽門前柱即腭舌弓，由腭舌肌（palatoglossus）在黏膜下形成的皺襞構成，收縮時上提舌根、下拉軟腭而縮小咽門，是吞嚥初期封閉口咽的重要結構；它雖名為舌肌，卻由迷走神經經咽神經叢支配，是唯一不受舌下神經支配的舌肌。\n❌ (B) 腭咽肌構成咽門後柱（腭咽弓），位於扁桃腺窩後緣，作用為上提咽部。\n❌ (C) 耳咽管咽肌形成側咽壁的耳咽管咽皺襞，自耳咽管軟骨下行併入腭咽肌，不構成咽門柱。\n❌ (D) 提腭帆肌位於軟腭內部，收縮時上提軟腭關閉鼻咽，體表不形成柱狀皺襞。\n📚 出處：Moore, Clinically Oriented Anatomy（Palate and fauces：palatoglossal arch、palatopharyngeal arch）。"
+   "exp": "✅ (A) 咽門前柱即腭舌弓，由腭舌肌（palatoglossus）在黏膜下形成的皺襞構成，收縮時上提舌根、下拉軟腭而縮小咽門，是吞嚥初期封閉口咽的重要結構；它雖名為舌肌，卻由迷走神經經咽神經叢支配，是唯一不受舌下神經支配的舌肌。\n❌ (B) 腭咽肌構成咽門後柱（腭咽弓），位於扁桃腺窩後緣，作用為上提咽部。\n❌ (C) 耳咽管咽肌形成側咽壁的耳咽管咽皺襞，自耳咽管軟骨下行併入腭咽肌，不構成咽門柱。\n❌ (D) 提腭帆肌位於軟腭內部，收縮時上提軟腭關閉鼻咽，體表不形成柱狀皺襞。\n📚 出處：Moore, Clinically Oriented Anatomy（Palate and fauces：palatoglossal arch、palatopharyngeal arch）。",
+   "fig": "img/q/113020_303_11_14.webp"
   },
   {
    "n": 15,
@@ -335,7 +336,8 @@ window.APP_EXAM_PAPERS['den-113-1-dent1'] = {
     "20 與",
     "28 與"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/113020_303_11_23.webp"
   },
   {
    "n": 24,
@@ -758,7 +760,8 @@ window.APP_EXAM_PAPERS['den-113-1-dent1'] = {
     "汗腺（sweat glands）"
    ],
    "a": 2,
-   "exp": "✅ (C) 上唇黏膜下出現成簇的淡黃色小顆粒，是異位的皮脂腺（Fordyce 顆粒）——它們本該長在有毛髮的皮膚上，卻出現在黏膜下，屬於正常變異，不需任何處置。\n❌ (A) 脂肪組織位置更深、呈瀰漫的黃色，不會形成表淺的點狀顆粒。\n❌ (B) 小唾液腺位於黏膜下層，表面看不出黃色顆粒。\n❌ (D) 汗腺只存在於皮膚，口腔黏膜中並不存在。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Fordyce granules）。"
+   "exp": "✅ (C) 上唇黏膜下出現成簇的淡黃色小顆粒，是異位的皮脂腺（Fordyce 顆粒）——它們本該長在有毛髮的皮膚上，卻出現在黏膜下，屬於正常變異，不需任何處置。\n❌ (A) 脂肪組織位置更深、呈瀰漫的黃色，不會形成表淺的點狀顆粒。\n❌ (B) 小唾液腺位於黏膜下層，表面看不出黃色顆粒。\n❌ (D) 汗腺只存在於皮膚，口腔黏膜中並不存在。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Fordyce granules）。",
+   "fig": "img/q/113020_303_11_53.webp"
   },
   {
    "n": 54,
@@ -984,7 +987,8 @@ window.APP_EXAM_PAPERS['den-113-1-dent1'] = {
     "O 與H+競爭在Hb相同結合位置"
    ],
    "a": 3,
-   "exp": "✅ (D) 氧氣結合在血基質的鐵原子上，而質子結合的是血紅素球蛋白上的特定胺基酸殘基（如組胺酸）——兩者作用在不同位置，H⁺ 是透過改變構形間接降低氧親和力，並非搶同一個結合位。\n❌ (A) 敘述正確：pH 下降使氧解離曲線右移，這正是波爾效應。\n❌ (B) 敘述正確：二氧化碳既生成質子、又能與球蛋白形成胺甲酸而降低氧親和力。\n❌ (C) 敘述正確：組織中較酸的環境使血紅素釋出更多氧。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch.5（The Bohr effect）。"
+   "exp": "✅ (D) 氧氣結合在血基質的鐵原子上，而質子結合的是血紅素球蛋白上的特定胺基酸殘基（如組胺酸）——兩者作用在不同位置，H⁺ 是透過改變構形間接降低氧親和力，並非搶同一個結合位。\n❌ (A) 敘述正確：pH 下降使氧解離曲線右移，這正是波爾效應。\n❌ (B) 敘述正確：二氧化碳既生成質子、又能與球蛋白形成胺甲酸而降低氧親和力。\n❌ (C) 敘述正確：組織中較酸的環境使血紅素釋出更多氧。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch.5（The Bohr effect）。",
+   "fig": "img/q/113020_303_11_69.webp"
   },
   {
    "n": 70,

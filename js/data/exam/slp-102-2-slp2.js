@@ -743,9 +743,9 @@ window.APP_EXAM_PAPERS['slp-102-2-slp2'] = {
    "q": "在下圖中，何區受損和傳導型失語症（conduction aphasia）有關？",
    "o": [
     "①",
-    "② ③",
+    "②",
     "③",
-    "④②④①"
+    "④"
    ],
    "a": 2,
    "fig": "img/q/102110_114_1002_53.webp",

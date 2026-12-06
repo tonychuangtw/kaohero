@@ -740,7 +740,8 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
     "克服內因性吐氣末正壓（intrinsic positive end-expiratory pressure）之作功",
     "驅動作功（triggering work）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105020_313_55_53.webp"
   },
   {
    "n": 54,

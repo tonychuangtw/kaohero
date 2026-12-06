@@ -955,7 +955,8 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt6'] = {
     "Rhizopus"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Aspergillus 之分生孢子梗末端膨大成頂囊（vesicle），頂囊上著生瓶狀細胞（phialides）及成串分生孢子，此為麴菌屬之典型形態特徵。\n❌ (B) Fusarium 產生鐮刀狀（sickle-shaped）大分生孢子，無頂囊構造。\n❌ (C) Mucor 菌絲寬大、無分隔，孢子囊呈球形而非膨大頂囊上有成串孢子。\n❌ (D) Rhizopus 具假根（rhizoid）與匍匐枝（stolon），孢子囊柄由假根處生出。\n📚 出處：臨床黴菌學「Aspergillus 形態：conidiophore、vesicle 與 phialides」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Hyaline Molds 章節。"
+   "exp": "✅ (A) 說明：Aspergillus 之分生孢子梗末端膨大成頂囊（vesicle），頂囊上著生瓶狀細胞（phialides）及成串分生孢子，此為麴菌屬之典型形態特徵。\n❌ (B) Fusarium 產生鐮刀狀（sickle-shaped）大分生孢子，無頂囊構造。\n❌ (C) Mucor 菌絲寬大、無分隔，孢子囊呈球形而非膨大頂囊上有成串孢子。\n❌ (D) Rhizopus 具假根（rhizoid）與匍匐枝（stolon），孢子囊柄由假根處生出。\n📚 出處：臨床黴菌學「Aspergillus 形態：conidiophore、vesicle 與 phialides」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Hyaline Molds 章節。",
+   "fig": "img/q/112100_308_44_67.webp"
   },
   {
    "n": 68,

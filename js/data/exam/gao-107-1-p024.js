@@ -143,7 +143,8 @@ window.APP_EXAM_PAPERS['gao-107-1-p024'] = {
     "C O",
     "OC O"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107090_448_1807_9.webp"
   },
   {
    "n": 10,

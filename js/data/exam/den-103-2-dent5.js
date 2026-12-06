@@ -265,7 +265,8 @@ window.APP_EXAM_PAPERS['den-103-2-dent5'] = {
     "記錄上下顎的咬合關係"
    ],
    "a": 0,
-   "exp": "✅ (A) 個人牙托在第一大臼齒區做出指靠，是為了讓醫師在邊緣塑形時能穩定地固定托盤，手指不會壓迫或牽扯舌頰而使邊緣變形。\n❌ (B) 指靠與密貼度無關。\n❌ (C) 剛性由托盤本身的厚度與材料決定。\n❌ (D) 咬合記錄是後續步驟。\n📚 出處：Zarb-Bolender, Prosthodontic Treatment for Edentulous Patients，個人牙托章節"
+   "exp": "✅ (A) 個人牙托在第一大臼齒區做出指靠，是為了讓醫師在邊緣塑形時能穩定地固定托盤，手指不會壓迫或牽扯舌頰而使邊緣變形。\n❌ (B) 指靠與密貼度無關。\n❌ (C) 剛性由托盤本身的厚度與材料決定。\n❌ (D) 咬合記錄是後續步驟。\n📚 出處：Zarb-Bolender, Prosthodontic Treatment for Edentulous Patients，個人牙托章節",
+   "fig": "img/q/103090_302_55_18.webp"
   },
   {
    "n": 19,

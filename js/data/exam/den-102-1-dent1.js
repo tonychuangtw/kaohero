@@ -283,7 +283,8 @@ window.APP_EXAM_PAPERS['den-102-1-dent1'] = {
     "標示C：下齒槽神經（inferior alveolar nerve）",
     "標示D：舌神經（lingual nerve）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/102020_301_11_19.webp"
   },
   {
    "n": 20,

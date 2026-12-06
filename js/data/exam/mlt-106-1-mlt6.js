@@ -909,7 +909,8 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt6'] = {
     "暗色絲孢菌病（phaeohyphomycosis）"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：chromoblastomycosis 組織中可見圓形、棕色、厚壁、分裂狀的 sclerotic bodies（Muriform cells），為診斷依據。\n❌ (A) eumycetoma 可見顆粒狀菌落（grains）與膿瘍竇道，非 sclerotic bodies。\n❌ (B) sporotrichosis 呈 oval 酵母型，沿淋巴管結節分布。\n❌ (D) phaeohyphomycosis 呈棕色菌絲或酵母樣細胞，無 sclerotic bodies。\n📚 出處：臨床微生物學「Subcutaneous mycoses 組織病理特徵」；chromoblastomycosis 之 muriform cell 描述。"
+   "exp": "✅ (C) 說明：chromoblastomycosis 組織中可見圓形、棕色、厚壁、分裂狀的 sclerotic bodies（Muriform cells），為診斷依據。\n❌ (A) eumycetoma 可見顆粒狀菌落（grains）與膿瘍竇道，非 sclerotic bodies。\n❌ (B) sporotrichosis 呈 oval 酵母型，沿淋巴管結節分布。\n❌ (D) phaeohyphomycosis 呈棕色菌絲或酵母樣細胞，無 sclerotic bodies。\n📚 出處：臨床微生物學「Subcutaneous mycoses 組織病理特徵」；chromoblastomycosis 之 muriform cell 描述。",
+   "fig": "img/q/106020_308_44_64.webp"
   },
   {
    "n": 65,
@@ -979,7 +980,8 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt6'] = {
     "Malassezia furfur"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：Trichophyton rubrum 大分生孢子少見、壁薄光滑，小分生孢子呈梨形或淚滴狀沿菌絲側生，符合所述特徵。\n❌ (A) Epidermophyton floccosum 僅產大分生孢子、無小分生孢子。\n❌ (B) Microsporum canis 大分生孢子多、紡錘形、厚壁且有棘，特徵相反。\n❌ (D) Malassezia furfur 為酵母樣，非典型皮癬菌型態。\n📚 出處：臨床微生物學「Dermatophytes 鏡檢型態」；Trichophyton rubrum 孢子特徵。"
+   "exp": "✅ (C) 說明：Trichophyton rubrum 大分生孢子少見、壁薄光滑，小分生孢子呈梨形或淚滴狀沿菌絲側生，符合所述特徵。\n❌ (A) Epidermophyton floccosum 僅產大分生孢子、無小分生孢子。\n❌ (B) Microsporum canis 大分生孢子多、紡錘形、厚壁且有棘，特徵相反。\n❌ (D) Malassezia furfur 為酵母樣，非典型皮癬菌型態。\n📚 出處：臨床微生物學「Dermatophytes 鏡檢型態」；Trichophyton rubrum 孢子特徵。",
+   "fig": "img/q/106020_308_44_69.webp"
   },
   {
    "n": 70,

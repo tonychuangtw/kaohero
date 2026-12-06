@@ -662,7 +662,8 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt2'] = {
     "Platelet-type vWD"
    ],
    "a": 1,
-   "exp": "✅ (B) 血小板凝集檢查呈現：加 collagen 及加 ADP 皆無凝集（或凝集不良），但加 ristocetin 凝集正常。此型態為典型 platelet storage pool disorder（致密顆粒缺乏），因血小板內 ADP 等顆粒內容物不足，無法對 collagen、ADP 引起正常凝集，但 ristocetin 誘發之 vWF-GPIb 反應路徑不受影響。\n❌ (A) Bernard Soulier syndrome 為 GPIb 缺乏，特徵是加 ristocetin 不凝集，與本圖不符。\n❌ (C) vWD 因缺乏 vWF，加 ristocetin 凝集會明顯降低，與本圖不符。\n❌ (D) Platelet-type vWD（GPIb 功能異常）同樣以 ristocetin 凝集異常為主要表現，與本圖不符。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods，血小板功能檢查章節；platelet storage pool defect 之凝集型態。"
+   "exp": "✅ (B) 血小板凝集檢查呈現：加 collagen 及加 ADP 皆無凝集（或凝集不良），但加 ristocetin 凝集正常。此型態為典型 platelet storage pool disorder（致密顆粒缺乏），因血小板內 ADP 等顆粒內容物不足，無法對 collagen、ADP 引起正常凝集，但 ristocetin 誘發之 vWF-GPIb 反應路徑不受影響。\n❌ (A) Bernard Soulier syndrome 為 GPIb 缺乏，特徵是加 ristocetin 不凝集，與本圖不符。\n❌ (C) vWD 因缺乏 vWF，加 ristocetin 凝集會明顯降低，與本圖不符。\n❌ (D) Platelet-type vWD（GPIb 功能異常）同樣以 ristocetin 凝集異常為主要表現，與本圖不符。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods，血小板功能檢查章節；platelet storage pool defect 之凝集型態。",
+   "fig": "img/q/105100_308_22_46.webp"
   },
   {
    "n": 47,
@@ -886,7 +887,8 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt2'] = {
     "病人溶血之原因與免疫反應無關"
    ],
    "a": 0,
-   "exp": "✅ (A) DAT 陽性代表病人紅血球表面已被抗體或補體包覆，故紅血球上可能附著補體，此敘述正確。\n❌ (B) 單憑 DAT 陽性無法判定為溫型自體溶血，溫型抗體多為 IgG、冷型多為補體，需進一步抗體特異性與臨床表現判斷，過度推論。\n❌ (C) Coombs control cells（check cells）只用來確認陰性試管之品管，陽性試管不需加入，故非兩管均須加。\n❌ (D) DAT 陽性屬免疫機轉，溶血原因與免疫反應有關，本敘述否定免疫機轉，明顯錯誤。\n📚 出處：AABB Technical Manual，DAT 原理與 Coombs check cells 品管章節。"
+   "exp": "✅ (A) DAT 陽性代表病人紅血球表面已被抗體或補體包覆，故紅血球上可能附著補體，此敘述正確。\n❌ (B) 單憑 DAT 陽性無法判定為溫型自體溶血，溫型抗體多為 IgG、冷型多為補體，需進一步抗體特異性與臨床表現判斷，過度推論。\n❌ (C) Coombs control cells（check cells）只用來確認陰性試管之品管，陽性試管不需加入，故非兩管均須加。\n❌ (D) DAT 陽性屬免疫機轉，溶血原因與免疫反應有關，本敘述否定免疫機轉，明顯錯誤。\n📚 出處：AABB Technical Manual，DAT 原理與 Coombs check cells 品管章節。",
+   "fig": "img/q/105100_308_22_62.webp"
   },
   {
    "n": 63,
@@ -1139,7 +1141,8 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt2'] = {
     "acute promyelocytic leukemia"
    ],
    "a": 0,
-   "exp": "✅ (A) Reed-Sternberg cell是Hodgkin lymphoma的診斷性細胞，故病人最可能為Hodgkin lymphoma。\n❌ (B) hairy cell leukemia出現hairy cells，且多見脾腫大、全血球減少，非頸部淋巴結腫大為主的表現。\n❌ (C) Sézary syndrome以皮膚紅皮症與Sézary cells為特徵。\n❌ (D) APL以faggot cells及出血傾向為特徵。\n📚 出處：WHO造血與淋巴組織腫瘤分類；Hodgkin lymphoma與Reed-Sternberg cell之診斷關聯。"
+   "exp": "✅ (A) Reed-Sternberg cell是Hodgkin lymphoma的診斷性細胞，故病人最可能為Hodgkin lymphoma。\n❌ (B) hairy cell leukemia出現hairy cells，且多見脾腫大、全血球減少，非頸部淋巴結腫大為主的表現。\n❌ (C) Sézary syndrome以皮膚紅皮症與Sézary cells為特徵。\n❌ (D) APL以faggot cells及出血傾向為特徵。\n📚 出處：WHO造血與淋巴組織腫瘤分類；Hodgkin lymphoma與Reed-Sternberg cell之診斷關聯。",
+   "fig": "img/q/105100_308_22_79.webp"
   }
  ]
 };

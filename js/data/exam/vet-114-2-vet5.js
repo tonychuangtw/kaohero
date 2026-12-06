@@ -1098,7 +1098,8 @@ window.APP_EXAM_PAPERS['vet-114-2-vet5'] = {
     "Eimeria caviae",
     "Balantidium caviae"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/114090_314_1005_77.webp"
   },
   {
    "n": 78,

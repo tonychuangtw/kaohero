@@ -377,7 +377,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad4'] = {
     "middle meningeal artery",
     "occipital artery"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/115090_309_0603_25.webp"
   },
   {
    "n": 27,

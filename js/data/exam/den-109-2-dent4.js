@@ -783,7 +783,8 @@ window.APP_EXAM_PAPERS['den-109-2-dent4'] = {
     "始基囊腫（primordial cyst）"
    ],
    "a": 2,
-   "exp": "✅ (C) 下顎後方的多房性透射病灶合併鄰牙牙根吸收與沿骨髓腔延伸生長，是齒源性角化囊腫的典型表現（雖然它多沿骨髓腔生長，較大者仍可造成牙根吸收與多房外觀）。\n❌ (A) 鈣化齒源囊腫多為單房且常含阻射的鈣化物或伴隨齒瘤。\n❌ (B) 含齒囊腫為包覆未萌牙冠的單房透射影，不呈多房。\n❌ (D) 始基囊腫發生在缺牙位置取代未形成的牙齒，典型為單房。\n📚 出處：Neville, Oral and Maxillofacial Pathology，齒源性囊腫章節"
+   "exp": "✅ (C) 下顎後方的多房性透射病灶合併鄰牙牙根吸收與沿骨髓腔延伸生長，是齒源性角化囊腫的典型表現（雖然它多沿骨髓腔生長，較大者仍可造成牙根吸收與多房外觀）。\n❌ (A) 鈣化齒源囊腫多為單房且常含阻射的鈣化物或伴隨齒瘤。\n❌ (B) 含齒囊腫為包覆未萌牙冠的單房透射影，不呈多房。\n❌ (D) 始基囊腫發生在缺牙位置取代未形成的牙齒，典型為單房。\n📚 出處：Neville, Oral and Maxillofacial Pathology，齒源性囊腫章節",
+   "fig": "img/q/109100_304_44_55.webp"
   },
   {
    "n": 56,
@@ -797,7 +798,8 @@ window.APP_EXAM_PAPERS['den-109-2-dent4'] = {
     "頭圍過小"
    ],
    "a": 0,
-   "exp": "✅ (A) 手掌與腳掌的點狀凹陷加上多發性齒源性角化囊腫，是痣樣基底細胞癌症候群的診斷組合，此症候群同時具有眼距過寬、額部隆突等顏面特徵。\n❌ (B) 此症候群好發的是皮膚「基底細胞癌」，不是鱗狀細胞上皮癌。\n❌ (C) 歐伯來氏症候群與此症候群無關。\n❌ (D) 此症候群的特徵是巨頭（頭圍變大）與額部隆突，不是頭圍過小。\n📚 出處：Neville, Oral and Maxillofacial Pathology，痣樣基底細胞癌症候群章節"
+   "exp": "✅ (A) 手掌與腳掌的點狀凹陷加上多發性齒源性角化囊腫，是痣樣基底細胞癌症候群的診斷組合，此症候群同時具有眼距過寬、額部隆突等顏面特徵。\n❌ (B) 此症候群好發的是皮膚「基底細胞癌」，不是鱗狀細胞上皮癌。\n❌ (C) 歐伯來氏症候群與此症候群無關。\n❌ (D) 此症候群的特徵是巨頭（頭圍變大）與額部隆突，不是頭圍過小。\n📚 出處：Neville, Oral and Maxillofacial Pathology，痣樣基底細胞癌症候群章節",
+   "fig": "img/q/109100_304_44_55.webp"
   },
   {
    "n": 57,
@@ -911,7 +913,8 @@ window.APP_EXAM_PAPERS['den-109-2-dent4'] = {
     "稱為internal oblique ridge"
    ],
    "a": 1,
-   "exp": "✅ (B) 錯誤。此嵴是下顎舌骨肌（mylohyoid muscle）的附著處；頦舌骨肌附著於下顎正中聯合內面的下頦棘（inferior genial tubercle），位置在前方而不在此嵴上。\n❌ (A) 該構造確實是下顎骨舌側面由後上斜向前下的骨性突起。\n❌ (C) 因下顎舌骨肌附著於此而稱 mylohyoid ridge（下顎舌骨肌線）。\n❌ (D) 同一構造在內側觀又稱 internal oblique ridge（內斜嵴），兩個名稱指的是同一處。\n📚 出處：Moore, Clinically Oriented Anatomy（Mandible：mylohyoid line；geniohyoid 起於 inferior mental spine）。"
+   "exp": "✅ (B) 錯誤。此嵴是下顎舌骨肌（mylohyoid muscle）的附著處；頦舌骨肌附著於下顎正中聯合內面的下頦棘（inferior genial tubercle），位置在前方而不在此嵴上。\n❌ (A) 該構造確實是下顎骨舌側面由後上斜向前下的骨性突起。\n❌ (C) 因下顎舌骨肌附著於此而稱 mylohyoid ridge（下顎舌骨肌線）。\n❌ (D) 同一構造在內側觀又稱 internal oblique ridge（內斜嵴），兩個名稱指的是同一處。\n📚 出處：Moore, Clinically Oriented Anatomy（Mandible：mylohyoid line；geniohyoid 起於 inferior mental spine）。",
+   "fig": "img/q/109100_304_44_64.webp"
   },
   {
    "n": 65,
@@ -940,7 +943,8 @@ window.APP_EXAM_PAPERS['den-109-2-dent4'] = {
     "痣樣基底細胞癌症候群（nevoid basal cell carcinoma syndrome）"
    ],
    "a": 3,
-   "exp": "✅ (D) 15 歲、下顎前方的齒源性角化囊腫，在年輕族群出現角化囊腫時必須高度懷疑痣樣基底細胞癌症候群，應進一步檢查皮膚、肋骨與腦鎌鈣化。\n❌ (A) 艾迪森氏病是腎上腺功能不足，口腔表現為黏膜色素沉著，不會有顎骨囊腫。\n❌ (B) 天使症為雙側下顎後方的多房性透射病灶合併頰部膨隆，病理是巨細胞病變而非角化囊腫。\n❌ (C) 麥克滾-阿爾布萊德氏症候群的顎骨病變是纖維發育不良（毛玻璃樣），不是囊腫。\n📚 出處：Neville, Oral and Maxillofacial Pathology，痣樣基底細胞癌症候群章節"
+   "exp": "✅ (D) 15 歲、下顎前方的齒源性角化囊腫，在年輕族群出現角化囊腫時必須高度懷疑痣樣基底細胞癌症候群，應進一步檢查皮膚、肋骨與腦鎌鈣化。\n❌ (A) 艾迪森氏病是腎上腺功能不足，口腔表現為黏膜色素沉著，不會有顎骨囊腫。\n❌ (B) 天使症為雙側下顎後方的多房性透射病灶合併頰部膨隆，病理是巨細胞病變而非角化囊腫。\n❌ (C) 麥克滾-阿爾布萊德氏症候群的顎骨病變是纖維發育不良（毛玻璃樣），不是囊腫。\n📚 出處：Neville, Oral and Maxillofacial Pathology，痣樣基底細胞癌症候群章節",
+   "fig": "img/q/109100_304_44_66.webp"
   },
   {
    "n": 67,
@@ -954,7 +958,8 @@ window.APP_EXAM_PAPERS['den-109-2-dent4'] = {
     "病因不明性骨硬化（idiopathic osteosclerosis）"
    ],
    "a": 1,
-   "exp": "✅ (B) 牙髓已無活性的牙齒根尖處出現界線不清的局部骨質增生阻射影，是慢性低度感染刺激造成的硬化性骨炎（condensing osteitis）。\n❌ (A) 造牙骨質細胞瘤是與牙根融合的圓形阻射腫塊、周圍有透射帶，且牙髓通常仍有活性。\n❌ (C) 牙骨質骨發育不良好發於中年黑人女性的下顎前牙區，且牙髓有活性。\n❌ (D) 病因不明性骨硬化與牙髓狀態無關，牙髓活性正常。\n📚 出處：White and Pharoah, Oral Radiology，根尖周圍病變章節"
+   "exp": "✅ (B) 牙髓已無活性的牙齒根尖處出現界線不清的局部骨質增生阻射影，是慢性低度感染刺激造成的硬化性骨炎（condensing osteitis）。\n❌ (A) 造牙骨質細胞瘤是與牙根融合的圓形阻射腫塊、周圍有透射帶，且牙髓通常仍有活性。\n❌ (C) 牙骨質骨發育不良好發於中年黑人女性的下顎前牙區，且牙髓有活性。\n❌ (D) 病因不明性骨硬化與牙髓狀態無關，牙髓活性正常。\n📚 出處：White and Pharoah, Oral Radiology，根尖周圍病變章節",
+   "fig": "img/q/109100_304_44_67.webp"
   },
   {
    "n": 68,
@@ -968,7 +973,8 @@ window.APP_EXAM_PAPERS['den-109-2-dent4'] = {
     "殘餘囊腫（residual cyst）"
    ],
    "a": 3,
-   "exp": "✅ (D) 一年前拔牙處持續疼痛且出現透射病灶，最可能是拔牙時遺留的根尖囊腫繼續存在，即殘餘囊腫。\n❌ (A) 含齒囊腫必須包覆一顆未萌牙的牙冠，該處牙齒已拔除。\n❌ (B) 萌牙囊腫發生在正在萌出的牙齒上方軟組織，與此情境不符。\n❌ (C) 側位牙周囊腫位於存留牙齒的側面牙根旁，需要有牙齒才成立。\n📚 出處：Neville, Oral and Maxillofacial Pathology，齒源性囊腫章節"
+   "exp": "✅ (D) 一年前拔牙處持續疼痛且出現透射病灶，最可能是拔牙時遺留的根尖囊腫繼續存在，即殘餘囊腫。\n❌ (A) 含齒囊腫必須包覆一顆未萌牙的牙冠，該處牙齒已拔除。\n❌ (B) 萌牙囊腫發生在正在萌出的牙齒上方軟組織，與此情境不符。\n❌ (C) 側位牙周囊腫位於存留牙齒的側面牙根旁，需要有牙齒才成立。\n📚 出處：Neville, Oral and Maxillofacial Pathology，齒源性囊腫章節",
+   "fig": "img/q/109100_304_44_68.webp"
   },
   {
    "n": 69,
@@ -1044,7 +1050,8 @@ window.APP_EXAM_PAPERS['den-109-2-dent4'] = {
     "柏哲德氏病（Paget' s disease）"
    ],
    "a": 1,
-   "exp": "✅ (B) 蘭格罕氏細胞組織細胞增多症在顎骨造成界線清楚的穿鑿狀骨破壞，齒槽骨自牙根周圍被侵蝕殆盡，牙齒看似漂浮在空中（floating teeth），是最典型的表現。\n❌ (A) 造牙骨質細胞瘤是與牙根融合的放射線不透性團塊，不會造成牙周骨大量喪失。\n❌ (C) 骨化纖維瘤為界線清楚的膨大性混合影像，會推移牙根而非溶蝕周圍骨。\n❌ (D) 柏哲德氏病造成顎骨增大、棉花團樣不透影與牙骨質增生，是密度增加而非骨喪失。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Hematologic Disorders：Langerhans cell histiocytosis，floating teeth）。"
+   "exp": "✅ (B) 蘭格罕氏細胞組織細胞增多症在顎骨造成界線清楚的穿鑿狀骨破壞，齒槽骨自牙根周圍被侵蝕殆盡，牙齒看似漂浮在空中（floating teeth），是最典型的表現。\n❌ (A) 造牙骨質細胞瘤是與牙根融合的放射線不透性團塊，不會造成牙周骨大量喪失。\n❌ (C) 骨化纖維瘤為界線清楚的膨大性混合影像，會推移牙根而非溶蝕周圍骨。\n❌ (D) 柏哲德氏病造成顎骨增大、棉花團樣不透影與牙骨質增生，是密度增加而非骨喪失。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Hematologic Disorders：Langerhans cell histiocytosis，floating teeth）。",
+   "fig": "img/q/109100_304_44_73.webp"
   },
   {
    "n": 74,
@@ -1058,7 +1065,8 @@ window.APP_EXAM_PAPERS['den-109-2-dent4'] = {
     "加勒氏骨髓炎（Garre's osteomyelitis）"
    ],
    "a": 3,
-   "exp": "✅ (D) 加勒氏骨髓炎屬慢性骨髓炎合併增殖性骨膜炎，低毒性感染持續刺激骨膜一層層形成新骨，產生典型的洋蔥皮樣影像，好發於兒童下顎後牙區。\n❌ (A) 牙骨質骨發育不良為根尖區的混合影像，不會產生骨膜反應。\n❌ (B) 柏哲德氏病表現為顎骨增大與棉花團樣（cotton wool）不透影，無層狀骨膜新骨。\n❌ (C) 平伯氏腫瘤（CEOT）為混合透射／不透射病灶，內含驅雪樣鈣化，同樣無洋蔥皮樣骨膜反應。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Bacterial Infections：chronic osteomyelitis with proliferative periostitis, Garre's）。"
+   "exp": "✅ (D) 加勒氏骨髓炎屬慢性骨髓炎合併增殖性骨膜炎，低毒性感染持續刺激骨膜一層層形成新骨，產生典型的洋蔥皮樣影像，好發於兒童下顎後牙區。\n❌ (A) 牙骨質骨發育不良為根尖區的混合影像，不會產生骨膜反應。\n❌ (B) 柏哲德氏病表現為顎骨增大與棉花團樣（cotton wool）不透影，無層狀骨膜新骨。\n❌ (C) 平伯氏腫瘤（CEOT）為混合透射／不透射病灶，內含驅雪樣鈣化，同樣無洋蔥皮樣骨膜反應。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Bacterial Infections：chronic osteomyelitis with proliferative periostitis, Garre's）。",
+   "fig": "img/q/109100_304_44_74.webp"
   },
   {
    "n": 75,

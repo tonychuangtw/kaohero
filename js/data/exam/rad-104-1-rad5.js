@@ -767,12 +767,14 @@ window.APP_EXAM_PAPERS['rad-104-1-rad5'] = {
    "type": "single",
    "q": "下列關於TG-51報告中的射質轉換因子（quality conversion factor）kQ的敘述，何者正確？",
    "o": [
-    "A.",
-    "B.",
-    "C.",
-    "D."
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104020_308_55_54.webp",
+   "needfig": true
   },
   {
    "n": 55,

@@ -77,10 +77,10 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "type": "single",
    "q": "右圖中，標的 A 是何構造？",
    "o": [
-    "甲狀軟骨（thyroid cartilage） A 氣管",
+    "甲狀軟骨（thyroid cartilage）",
     "會厭軟骨（epiglottis）",
     "會厭谿（valleculae）",
-    "梨狀窩（pyriform sinus）聲帶"
+    "梨狀窩（pyriform sinus）"
    ],
    "a": 3,
    "fig": "img/q/102110_114_1001_5.webp",
@@ -95,7 +95,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
     "後環杓肌（posterior cricoarytenoid muscle）",
     "斜杓肌（oblique arytenoid muscle）",
     "橫杓肌（transverse arytenoid muscle）",
-    "側環杓肌（lateral cricoarytenoid muscle）A"
+    "側環杓肌（lateral cricoarytenoid muscle）"
    ],
    "a": 0,
    "fig": "img/q/102110_114_1001_6.webp",
@@ -113,7 +113,8 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
     "舌咽神經（glossopharyngeal nerve）"
    ],
    "a": 0,
-   "exp": "✅ (A) 上題的後環杓肌由喉返神經支配。喉返神經供應環甲肌以外的喉內肌，包含負責打開聲門的後環杓肌。\n❌ (B) 喉上神經外支支配環甲肌，主要調節聲帶張力。\n❌ (C) 喉上神經內支主要傳遞聲門以上喉黏膜的感覺。\n❌ (D) 舌咽神經的鰓弓運動纖維支配莖突咽肌。\n📚 出處：腦神經解剖學「迷走神經的喉支」"
+   "exp": "✅ (A) 上題的後環杓肌由喉返神經支配。喉返神經供應環甲肌以外的喉內肌，包含負責打開聲門的後環杓肌。\n❌ (B) 喉上神經外支支配環甲肌，主要調節聲帶張力。\n❌ (C) 喉上神經內支主要傳遞聲門以上喉黏膜的感覺。\n❌ (D) 舌咽神經的鰓弓運動纖維支配莖突咽肌。\n📚 出處：腦神經解剖學「迷走神經的喉支」",
+   "fig": "img/q/102110_114_1001_6.webp"
   },
   {
    "n": 8,

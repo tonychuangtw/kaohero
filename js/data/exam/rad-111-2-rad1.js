@@ -166,7 +166,8 @@ window.APP_EXAM_PAPERS['rad-111-2-rad1'] = {
     "受到足底外側神經（lateral plantar nerve）所支配",
     "負責外展 趾（abducts great toe）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/111100_309_11_11.webp"
   },
   {
    "n": 12,

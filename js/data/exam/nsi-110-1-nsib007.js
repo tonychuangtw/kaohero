@@ -335,7 +335,8 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsib007'] = {
     "Y= A",
     "Y= B"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/110070_952_1605_23.webp"
   },
   {
    "n": 24,
@@ -516,7 +517,8 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsib007'] = {
     "Internet 與 Web Server 之間",
     "Web Server 與 Firewall 之間"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110070_952_1605_36.webp"
   },
   {
    "n": 37,

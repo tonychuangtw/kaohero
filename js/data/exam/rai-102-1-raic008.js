@@ -683,7 +683,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic008'] = {
     "7",
     "8"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102080_902_0410_48.webp"
   },
   {
    "n": 49,

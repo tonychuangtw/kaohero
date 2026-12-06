@@ -151,7 +151,8 @@ window.APP_EXAM_PAPERS['mid-102-1-mid5'] = {
     "夫婦倆MCV均小於",
     "夫婦倆MCV均大於"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102020_304_55_10.webp"
   },
   {
    "n": 11,

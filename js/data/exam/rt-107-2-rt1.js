@@ -334,7 +334,8 @@ window.APP_EXAM_PAPERS['rt-107-2-rt1'] = {
     "M線（M line）",
     "閏盤（intercalated disc）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/107100_313_11_23.webp"
   },
   {
    "n": 24,

@@ -591,7 +591,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raic016'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列為一被動式濾波器（Passive filter），已知 L=4.24 μH、C=1.6 μF、R=10 kΩ。試求此電路的共振頻率約為多少？L＋ ＋CVi R Vo－ －",
+   "q": "下列為一被動式濾波器（Passive filter），已知 L=4.24 μH、C=1.6 μF、R=10 kΩ。試求此電路的共振頻率約為多少？",
    "o": [
     "150 kHz",
     "100 kHz",
@@ -599,7 +599,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raic016'] = {
     "10 kHz"
    ],
    "void": true,
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107070_909_1803_40.webp"
   }
  ]
 };

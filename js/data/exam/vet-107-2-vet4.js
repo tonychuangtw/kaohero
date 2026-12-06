@@ -777,7 +777,8 @@ window.APP_EXAM_PAPERS['vet-107-2-vet4'] = {
     "變大突出的肺動脈幹（main pulmonary artery）",
     "變大突出的左心房（left atrium）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107100_314_44_55.webp"
   },
   {
    "n": 56,

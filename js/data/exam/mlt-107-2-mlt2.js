@@ -376,7 +376,8 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt2'] = {
     "Normoblast",
     "Lymphoblast"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107100_308_22_26.webp"
   },
   {
    "n": 27,
@@ -572,7 +573,8 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt2'] = {
     "anti-E與SI之反應變強"
    ],
    "void": true,
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107100_308_22_40.webp"
   },
   {
    "n": 41,

@@ -275,7 +275,8 @@ window.APP_EXAM_PAPERS['rt-103-1-rt2'] = {
     "Mobitz type II block",
     "Complete AV block"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/103020_306_22_19.webp"
   },
   {
    "n": 20,

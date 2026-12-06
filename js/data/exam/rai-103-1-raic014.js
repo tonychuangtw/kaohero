@@ -171,7 +171,8 @@ window.APP_EXAM_PAPERS['rai-103-1-raic014'] = {
     "10A"
    ],
    "void": true,
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103070_906_2310_11.webp"
   },
   {
    "n": 12,

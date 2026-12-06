@@ -105,12 +105,14 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt6'] = {
    "type": "single",
    "q": "下列何管為Bacteroides spp.在液體培養基生長情形？",
    "o": [
-    "A.",
-    "B.",
-    "C.",
-    "D."
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105100_308_44_7.webp",
+   "needfig": true
   },
   {
    "n": 8,
@@ -980,7 +982,8 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt6'] = {
     "Trichophyton mentagrophytes"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：Trichophyton mentagrophytes 大分生孢子少見、呈筆狀（pencil-shaped）、壁薄光滑，小分生孢子多為球形、呈稀疏葡萄串排列，菌絲可見彈簧狀捲曲，符合敘述。\n❌ (A) Epidermophyton floccosum 不產小分生孢子，大分生孢子呈棒狀、壁薄。\n❌ (B) Microsporum canis 大分生孢子多、紡錘形、壁厚有棘狀突起。\n❌ (C) Trichophyton rubrum 大分生孢子少、細長圓柱形，小分生孢子沿菌絲兩側排列。\n📚 出處：臨床微生物學「Trichophyton mentagrophytes 顯微形態」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Dermatophytes 章節。"
+   "exp": "✅ (D) 說明：Trichophyton mentagrophytes 大分生孢子少見、呈筆狀（pencil-shaped）、壁薄光滑，小分生孢子多為球形、呈稀疏葡萄串排列，菌絲可見彈簧狀捲曲，符合敘述。\n❌ (A) Epidermophyton floccosum 不產小分生孢子，大分生孢子呈棒狀、壁薄。\n❌ (B) Microsporum canis 大分生孢子多、紡錘形、壁厚有棘狀突起。\n❌ (C) Trichophyton rubrum 大分生孢子少、細長圓柱形，小分生孢子沿菌絲兩側排列。\n📚 出處：臨床微生物學「Trichophyton mentagrophytes 顯微形態」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Dermatophytes 章節。",
+   "fig": "img/q/105100_308_44_69.webp"
   },
   {
    "n": 70,

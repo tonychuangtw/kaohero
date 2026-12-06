@@ -545,7 +545,8 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt4'] = {
     "Anti-SS-B (La)／Sjögren’s syndrome"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：題圖所示抗核抗體螢光型態（依ANS＝A，指箭頭型態非周邊型），Anti-dsDNA／SLE對應的是周邊型（homogeneous/peripheral）螢光，與圖示型態最不吻合，故最不可能的配對為A。\n❌ (B) Anti-Scl-70／硬皮症呈核仁型或均勻型，可能對應圖示。\n❌ (C) Anti-Centromere／CREST呈著絲點型（離散斑點），可對應圖示。\n❌ (D) Anti-SS-B(La)／Sjögren呈細斑點型，可對應圖示。\n📚 出處：臨床血清免疫學 抗核抗體螢光型態與疾病對照；Turgeon Immunology & Serology ANA patterns章節。"
+   "exp": "✅ (A) 說明：題圖所示抗核抗體螢光型態（依ANS＝A，指箭頭型態非周邊型），Anti-dsDNA／SLE對應的是周邊型（homogeneous/peripheral）螢光，與圖示型態最不吻合，故最不可能的配對為A。\n❌ (B) Anti-Scl-70／硬皮症呈核仁型或均勻型，可能對應圖示。\n❌ (C) Anti-Centromere／CREST呈著絲點型（離散斑點），可對應圖示。\n❌ (D) Anti-SS-B(La)／Sjögren呈細斑點型，可對應圖示。\n📚 出處：臨床血清免疫學 抗核抗體螢光型態與疾病對照；Turgeon Immunology & Serology ANA patterns章節。",
+   "fig": "img/q/110020_308_66_38.webp"
   },
   {
    "n": 39,

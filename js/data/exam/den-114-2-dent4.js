@@ -998,7 +998,8 @@ window.APP_EXAM_PAPERS['den-114-2-dent4'] = {
     "medication-related osteonecrosis（MRONJ）"
    ],
    "a": 0,
-   "exp": "✅ (A) 骨質疏鬆是全身性骨量與骨密度下降，顎骨 X 光上只會見到骨小樑變稀疏、皮質骨變薄，不會形成局部溶骨併死骨與骨膜反應的病灶，故最不可能。\n❌ (B) 骨髓炎可見界線不清的溶骨區、死骨（sequestrum）與骨膜新生骨。\n❌ (C) 放射線骨壞死好發於接受過頭頸部放療者，影像同樣呈混合性溶骨與死骨。\n❌ (D) 藥物相關顎骨壞死（雙磷酸鹽、denosumab）影像與骨髓炎、ORN 高度重疊，須靠用藥史區分。\n📚 出處：White & Pharoah, Oral Radiology, 8th ed.（Inflammatory lesions of the jaws；Osteonecrosis of the jaw）。"
+   "exp": "✅ (A) 骨質疏鬆是全身性骨量與骨密度下降，顎骨 X 光上只會見到骨小樑變稀疏、皮質骨變薄，不會形成局部溶骨併死骨與骨膜反應的病灶，故最不可能。\n❌ (B) 骨髓炎可見界線不清的溶骨區、死骨（sequestrum）與骨膜新生骨。\n❌ (C) 放射線骨壞死好發於接受過頭頸部放療者，影像同樣呈混合性溶骨與死骨。\n❌ (D) 藥物相關顎骨壞死（雙磷酸鹽、denosumab）影像與骨髓炎、ORN 高度重疊，須靠用藥史區分。\n📚 出處：White & Pharoah, Oral Radiology, 8th ed.（Inflammatory lesions of the jaws；Osteonecrosis of the jaw）。",
+   "fig": "img/q/114090_304_0304_70.webp"
   },
   {
    "n": 71,
@@ -1012,7 +1013,8 @@ window.APP_EXAM_PAPERS['den-114-2-dent4'] = {
     "tonsilloliths"
    ],
    "a": 0,
-   "exp": "✅ (A) 頸動脈分叉正好位於第 3～4 頸椎高度，粥狀硬化斑的鈣化在環口片上就出現在下顎角後下方、頸椎前外側的軟組織內，呈垂直線狀或結節狀阻射影，是此位置最典型的鈣化物；判讀到時應轉介評估腦血管風險。\n❌ (B) 頸椎骨贅長在椎體邊緣，影像與椎體骨皮質相連、不會孤立在前外側軟組織中。\n❌ (C) 唾石多見於下頜下腺導管，位置在下顎角前方、沿下顎下緣走行的軟組織，高度遠低於 C3-C4。\n❌ (D) 扁桃體結石投影在下顎枝中段與舌骨之間的口咽側壁，常為成簇的小顆粒鈣化，位置較前上方。\n📚 出處：White & Pharoah, Oral Radiology: Principles and Interpretation（Soft tissue calcifications：carotid artery atheroma）。"
+   "exp": "✅ (A) 頸動脈分叉正好位於第 3～4 頸椎高度，粥狀硬化斑的鈣化在環口片上就出現在下顎角後下方、頸椎前外側的軟組織內，呈垂直線狀或結節狀阻射影，是此位置最典型的鈣化物；判讀到時應轉介評估腦血管風險。\n❌ (B) 頸椎骨贅長在椎體邊緣，影像與椎體骨皮質相連、不會孤立在前外側軟組織中。\n❌ (C) 唾石多見於下頜下腺導管，位置在下顎角前方、沿下顎下緣走行的軟組織，高度遠低於 C3-C4。\n❌ (D) 扁桃體結石投影在下顎枝中段與舌骨之間的口咽側壁，常為成簇的小顆粒鈣化，位置較前上方。\n📚 出處：White & Pharoah, Oral Radiology: Principles and Interpretation（Soft tissue calcifications：carotid artery atheroma）。",
+   "fig": "img/q/114090_304_0304_71.webp"
   },
   {
    "n": 72,
@@ -1054,7 +1056,8 @@ window.APP_EXAM_PAPERS['den-114-2-dent4'] = {
     "眼眶骨骨折",
     "顴骨骨折"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/114090_304_0304_73.webp"
   },
   {
    "n": 75,
@@ -1068,7 +1071,8 @@ window.APP_EXAM_PAPERS['den-114-2-dent4'] = {
     "戈林氏囊腫（Gorlin cyst）"
    ],
    "a": 2,
-   "exp": "✅ (C) 齒源性角化囊腫典型為界線清楚、內部均質的放射線透過性病灶，不含鈣化物，因此沒有「透過區內散布鈣化」的影像特徵。\n❌ (A) 腺瘤樣齒源性瘤常在透過區內見到細小雪花狀（snowflake）鈣化。\n❌ (B) 平伯氏腫瘤（CEOT）以「driven snow」樣鈣化並常包繞阻生齒為特徵。\n❌ (D) 戈林氏囊腫（鈣化性齒源性囊腫）約半數可見囊內鈣化灶或合併齒瘤。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Odontogenic cysts and tumors：radiographic features）。"
+   "exp": "✅ (C) 齒源性角化囊腫典型為界線清楚、內部均質的放射線透過性病灶，不含鈣化物，因此沒有「透過區內散布鈣化」的影像特徵。\n❌ (A) 腺瘤樣齒源性瘤常在透過區內見到細小雪花狀（snowflake）鈣化。\n❌ (B) 平伯氏腫瘤（CEOT）以「driven snow」樣鈣化並常包繞阻生齒為特徵。\n❌ (D) 戈林氏囊腫（鈣化性齒源性囊腫）約半數可見囊內鈣化灶或合併齒瘤。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Odontogenic cysts and tumors：radiographic features）。",
+   "fig": "img/q/114090_304_0304_75.webp"
   },
   {
    "n": 76,

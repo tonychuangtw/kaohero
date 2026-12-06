@@ -633,7 +633,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad5'] = {
     "2 支 ovoids，2 支 tandems"
    ],
    "a": 0,
-   "exp": "✅ (A) 圖中中央一支 tandem 經子宮頸置入子宮腔，兩支 ovoids 分居左右陰道穹窿，形成一中央、兩側方的配置。\n❌ (B) 左右成對的是陰道穹窿內的 ovoids，中央子宮管僅一支。\n❌ (C) 一支 ovoid 只涵蓋一側，缺少對側穹窿的裝療器。\n❌ (D) 兩側 ovoids 的數量正確，但此組裝療器只需一支中央 tandem。\n📚 出處：子宮頸腔內近接治療的 tandem-and-ovoids 裝療器"
+   "exp": "✅ (A) 圖中中央一支 tandem 經子宮頸置入子宮腔，兩支 ovoids 分居左右陰道穹窿，形成一中央、兩側方的配置。\n❌ (B) 左右成對的是陰道穹窿內的 ovoids，中央子宮管僅一支。\n❌ (C) 一支 ovoid 只涵蓋一側，缺少對側穹窿的裝療器。\n❌ (D) 兩側 ovoids 的數量正確，但此組裝療器只需一支中央 tandem。\n📚 出處：子宮頸腔內近接治療的 tandem-and-ovoids 裝療器",
+   "fig": "img/q/112100_309_55_43.webp"
   },
   {
    "n": 45,

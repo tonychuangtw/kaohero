@@ -1111,7 +1111,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
     "正子斷層影像所見之病灶表示高侵犯性",
     "該病患再接受碘-131治療效果預期會不佳"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103020_308_66_79.webp"
   },
   {
    "n": 80,
@@ -1124,7 +1125,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
     "18F-NaF",
     "11C-methionine"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103020_308_66_79.webp"
   }
  ]
 };

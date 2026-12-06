@@ -111,7 +111,8 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "自體免疫溶血性貧血"
    ],
    "a": 0,
-   "exp": "✅ (A) bite cell（咬痕細胞）為紅血球被巨噬細胞噬去含 Heinz body 的胞質片段後形成的缺損，見於氧化性溶血。蠶豆症（G6PD 缺乏）病人在氧化壓力下產生 Heinz body，脾臟巨噬細胞吞噬後即形成 bite cell。\n❌ (B) 缺鐵性貧血呈小球性低色性紅血球，無 Heinz body 及 bite cell。\n❌ (C) 海洋性貧血見 target cell、basophilic stippling，非 bite cell。\n❌ (D) 自體免疫溶血性貧血以 spherocyte 為主，亦可見 bite cell，但最典型者仍是 G6PD 缺乏等氧化性溶血。\n📚 出處：Rodak's Hematology 紅血球形態學章節；bite cell 與 Heinz body、G6PD 缺乏之關聯。"
+   "exp": "✅ (A) bite cell（咬痕細胞）為紅血球被巨噬細胞噬去含 Heinz body 的胞質片段後形成的缺損，見於氧化性溶血。蠶豆症（G6PD 缺乏）病人在氧化壓力下產生 Heinz body，脾臟巨噬細胞吞噬後即形成 bite cell。\n❌ (B) 缺鐵性貧血呈小球性低色性紅血球，無 Heinz body 及 bite cell。\n❌ (C) 海洋性貧血見 target cell、basophilic stippling，非 bite cell。\n❌ (D) 自體免疫溶血性貧血以 spherocyte 為主，亦可見 bite cell，但最典型者仍是 G6PD 缺乏等氧化性溶血。\n📚 出處：Rodak's Hematology 紅血球形態學章節；bite cell 與 Heinz body、G6PD 缺乏之關聯。",
+   "fig": "img/q/104020_311_22_7.webp"
   },
   {
    "n": 8,
@@ -292,7 +293,8 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "orthochromatic normoblast"
    ],
    "a": 3,
-   "exp": "✅ (D) 圖中箭頭所指細胞核小而緻密、胞質呈均勻嗜酸性紅色，無核仁，為正染色性紅血球母細胞（orthochromatic normoblast，又稱晚期紅血球母細胞），已無 RNA 蓄積於胞質。\n❌ (A) small lymphocyte 胞質略嗜鹼、核質比高，與此細胞之嗜酸性胞質不同。\n❌ (B) plasma cell 有偏心核、車輪狀染色質與嗜鹼性胞質，形態明顯不同。\n❌ (C) basophilic normoblast 胞質嗜鹼、核較大且染色質較鬆，非圖示之嗜酸性胞質。\n📚 出處：Rodak's Hematology 骨髓細胞形態學章節；紅血球系成熟各階段之辨識。"
+   "exp": "✅ (D) 圖中箭頭所指細胞核小而緻密、胞質呈均勻嗜酸性紅色，無核仁，為正染色性紅血球母細胞（orthochromatic normoblast，又稱晚期紅血球母細胞），已無 RNA 蓄積於胞質。\n❌ (A) small lymphocyte 胞質略嗜鹼、核質比高，與此細胞之嗜酸性胞質不同。\n❌ (B) plasma cell 有偏心核、車輪狀染色質與嗜鹼性胞質，形態明顯不同。\n❌ (C) basophilic normoblast 胞質嗜鹼、核較大且染色質較鬆，非圖示之嗜酸性胞質。\n📚 出處：Rodak's Hematology 骨髓細胞形態學章節；紅血球系成熟各階段之辨識。",
+   "fig": "img/q/104020_311_22_20.webp"
   },
   {
    "n": 21,
@@ -432,7 +434,8 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "lymphocyte"
    ],
    "a": 3,
-   "exp": "✅ (D) t(8;21)(q22;q22) 使 RUNX1（AML1）與 RUNX1T1（ETO）融合，產生 AML1-ETO 融合基因，見於 FAB M2。\n❌ (A) t(9;11)(p22;q23) 為 MLL-AF9，見於 AML M5。\n❌ (B) inv(16)(p13;q22) 形成 CBFB-MYH11，見於 AML M4Eo。\n❌ (C) t(15;17)(q22;q22) 形成 PML-RARA，見於 APL（M3）。\n📚 出處：WHO 分類 RUNX1-RUNX1T1 AML 定義；Hoffbrand, Essential Haematology 染色體轉位章節。"
+   "exp": "✅ (D) t(8;21)(q22;q22) 使 RUNX1（AML1）與 RUNX1T1（ETO）融合，產生 AML1-ETO 融合基因，見於 FAB M2。\n❌ (A) t(9;11)(p22;q23) 為 MLL-AF9，見於 AML M5。\n❌ (B) inv(16)(p13;q22) 形成 CBFB-MYH11，見於 AML M4Eo。\n❌ (C) t(15;17)(q22;q22) 形成 PML-RARA，見於 APL（M3）。\n📚 出處：WHO 分類 RUNX1-RUNX1T1 AML 定義；Hoffbrand, Essential Haematology 染色體轉位章節。",
+   "fig": "img/q/104020_311_22_30.webp"
   },
   {
    "n": 31,
@@ -488,7 +491,8 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "Chédiak-Higashi anomaly"
    ],
    "a": 0,
-   "exp": "✅ (A) pseudo Pelger-Huët anomaly 為嗜中性白血球核分葉不良（hyposegmentation），細胞核呈帶狀、啞鈴狀或僅兩葉而染色質聚集，類似 Pelger-Huët 但屬後天（感染、白血病、藥物等）所見，為此類形態最常見的原因。\n❌ (B) Alder-Reilly anomaly 的特徵是白血球細胞質出現粗大、深染的嗜天青顆粒，重點在顆粒而非核分葉變化。\n❌ (C) May-Hegglin anomaly 除核分葉不良外，尚需在白血球細胞質中看到淡藍色梭形包涵體（Döhle body-like），題圖未顯示包涵體。\n❌ (D) Chédiak-Higashi anomaly 的特徵是白血球內出現巨大嗜天青顆粒，與單純核分葉不良不同。\n📚 出處：Wintrobe's Clinical Hematology 白血球形態異常章節；Pelger-Huët 與 pseudo Pelger-Huët anomaly。"
+   "exp": "✅ (A) pseudo Pelger-Huët anomaly 為嗜中性白血球核分葉不良（hyposegmentation），細胞核呈帶狀、啞鈴狀或僅兩葉而染色質聚集，類似 Pelger-Huët 但屬後天（感染、白血病、藥物等）所見，為此類形態最常見的原因。\n❌ (B) Alder-Reilly anomaly 的特徵是白血球細胞質出現粗大、深染的嗜天青顆粒，重點在顆粒而非核分葉變化。\n❌ (C) May-Hegglin anomaly 除核分葉不良外，尚需在白血球細胞質中看到淡藍色梭形包涵體（Döhle body-like），題圖未顯示包涵體。\n❌ (D) Chédiak-Higashi anomaly 的特徵是白血球內出現巨大嗜天青顆粒，與單純核分葉不良不同。\n📚 出處：Wintrobe's Clinical Hematology 白血球形態異常章節；Pelger-Huët 與 pseudo Pelger-Huët anomaly。",
+   "fig": "img/q/104020_311_22_34.webp"
   },
   {
    "n": 35,
@@ -496,12 +500,14 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
    "type": "single",
    "q": "下列何種細胞最可能是Faggot cell？",
    "o": [
-    "A.",
-    "B.",
-    "C.",
-    "D."
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104020_311_22_35.webp",
+   "needfig": true
   },
   {
    "n": 36,
@@ -893,7 +899,8 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "anti-Dia"
    ],
    "a": 0,
-   "exp": "✅ (A) 抗體篩檢表格若顯示與所有篩檢細胞（含 I 陽性與 I 陰性細胞）皆呈陽性反應，代表抗體不具 I 抗原特異性；anti-P1 屬冷抗體，通常只與 P1 陽性細胞反應，故最不可能。\n❌ (B) anti-Jka 為 Kidd 系統抗體，可與帶 Jka 抗原的篩檢細胞反應，符合表中型態。\n❌ (C) anti-E 為 Rh 系統抗體，常見且可表現出表中反應模式。\n❌ (D) anti-Dia 為 Diego 系統抗體，台灣地區較常見，亦可呈現表中型態。\n📚 出處：血庫學抗體篩檢與鑑定章節；antibody identification panel 判讀原則。"
+   "exp": "✅ (A) 抗體篩檢表格若顯示與所有篩檢細胞（含 I 陽性與 I 陰性細胞）皆呈陽性反應，代表抗體不具 I 抗原特異性；anti-P1 屬冷抗體，通常只與 P1 陽性細胞反應，故最不可能。\n❌ (B) anti-Jka 為 Kidd 系統抗體，可與帶 Jka 抗原的篩檢細胞反應，符合表中型態。\n❌ (C) anti-E 為 Rh 系統抗體，常見且可表現出表中反應模式。\n❌ (D) anti-Dia 為 Diego 系統抗體，台灣地區較常見，亦可呈現表中型態。\n📚 出處：血庫學抗體篩檢與鑑定章節；antibody identification panel 判讀原則。",
+   "fig": "img/q/104020_311_22_63.webp"
   },
   {
    "n": 64,
@@ -977,7 +984,8 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "新生兒體內血清同時測得 anti-Lea之可能性極高"
    ],
    "a": 0,
-   "exp": "✅ (A) 新生兒黃疸加上母子檢驗若顯示母親為 O 型、嬰兒為 A 或 B 型，且抗體篩檢呈陰性或僅有 IgG anti-A/anti-B，最可能為 ABO 血型不相容之新生兒溶血。\n❌ (B) Lewis 抗體（anti-Lea、anti-Leb）屬 IgM，不會通過胎盤，故不會引起新生兒溶血。\n❌ (C) 換血治療最適當血品應為 O 型洗滌紅血球加 AB 型血漿（或與嬰兒同型），非 O 型全血（含 anti-A、anti-B）。\n❌ (D) 新生兒體內血清測得 anti-Lea 之可能性低，因 anti-Lea 為 IgM 且新生兒抗體多來自母體 IgG。\n📚 出處：血庫學新生兒溶血病章節；ABO HDFN 診斷與換血血品選擇。"
+   "exp": "✅ (A) 新生兒黃疸加上母子檢驗若顯示母親為 O 型、嬰兒為 A 或 B 型，且抗體篩檢呈陰性或僅有 IgG anti-A/anti-B，最可能為 ABO 血型不相容之新生兒溶血。\n❌ (B) Lewis 抗體（anti-Lea、anti-Leb）屬 IgM，不會通過胎盤，故不會引起新生兒溶血。\n❌ (C) 換血治療最適當血品應為 O 型洗滌紅血球加 AB 型血漿（或與嬰兒同型），非 O 型全血（含 anti-A、anti-B）。\n❌ (D) 新生兒體內血清測得 anti-Lea 之可能性低，因 anti-Lea 為 IgM 且新生兒抗體多來自母體 IgG。\n📚 出處：血庫學新生兒溶血病章節；ABO HDFN 診斷與換血血品選擇。",
+   "fig": "img/q/104020_311_22_69.webp"
   },
   {
    "n": 70,
@@ -1089,7 +1097,8 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "chronic myeloid leukemia"
    ],
    "a": 2,
-   "exp": "✅ (C) 病患周邊血液出現許多細胞膜有不規則突起（毛髮狀）的異常單核細胞，即 hairy cell，加上肝脾腫大、淋巴結腫大、全血球減少傾向，最可能為 hairy cell leukemia（毛狀細胞白血病）。\n❌ (A) Multiple myeloma 以漿細胞增生、骨痛、高血鈣、腎功能異常為主，抹片見漿細胞而非毛狀細胞。\n❌ (B) Hodgkin lymphoma 特徵為 Reed-Sternberg 細胞，非毛狀細胞。\n❌ (D) Chronic myeloid leukemia 周邊血液以各階段顆粒球增生為主，可見嗜鹼性球增加，非毛狀細胞。\n📚 出處：臨床血液學白血病章節；hairy cell leukemia 之臨床與抹片特徵。"
+   "exp": "✅ (C) 病患周邊血液出現許多細胞膜有不規則突起（毛髮狀）的異常單核細胞，即 hairy cell，加上肝脾腫大、淋巴結腫大、全血球減少傾向，最可能為 hairy cell leukemia（毛狀細胞白血病）。\n❌ (A) Multiple myeloma 以漿細胞增生、骨痛、高血鈣、腎功能異常為主，抹片見漿細胞而非毛狀細胞。\n❌ (B) Hodgkin lymphoma 特徵為 Reed-Sternberg 細胞，非毛狀細胞。\n❌ (D) Chronic myeloid leukemia 周邊血液以各階段顆粒球增生為主，可見嗜鹼性球增加，非毛狀細胞。\n📚 出處：臨床血液學白血病章節；hairy cell leukemia 之臨床與抹片特徵。",
+   "fig": "img/q/104020_311_22_77.webp"
   },
   {
    "n": 78,
@@ -1103,7 +1112,8 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "抗酒石酸鹽酸性磷酸酶染色（tartrate-resistant acid phosphatase stain）"
    ],
    "a": 3,
-   "exp": "✅ (D) Hairy cell leukemia 的診斷性細胞化學染色為抗酒石酸鹽酸性磷酸酶染色（TRAP stain）陽性，因毛狀細胞含抗酒石酸鹽之酸性磷酸酶同功酶。\n❌ (A) PAS 染色常用於急性淋巴性白血病、紅白血病等，非 hairy cell leukemia 之特異染色。\n❌ (B) LAP 染色用於鑑別慢性骨髓性白血病（下降）與類白血病反應（上升），與本題無關。\n❌ (C) Myeloperoxidase 染色用於鑑別急性骨髓性與淋巴性白血病，hairy cell leukemia 為陰性。\n📚 出處：臨床血液學細胞化學染色章節；hairy cell leukemia 之 TRAP 染色陽性。"
+   "exp": "✅ (D) Hairy cell leukemia 的診斷性細胞化學染色為抗酒石酸鹽酸性磷酸酶染色（TRAP stain）陽性，因毛狀細胞含抗酒石酸鹽之酸性磷酸酶同功酶。\n❌ (A) PAS 染色常用於急性淋巴性白血病、紅白血病等，非 hairy cell leukemia 之特異染色。\n❌ (B) LAP 染色用於鑑別慢性骨髓性白血病（下降）與類白血病反應（上升），與本題無關。\n❌ (C) Myeloperoxidase 染色用於鑑別急性骨髓性與淋巴性白血病，hairy cell leukemia 為陰性。\n📚 出處：臨床血液學細胞化學染色章節；hairy cell leukemia 之 TRAP 染色陽性。",
+   "fig": "img/q/104020_311_22_77.webp"
   },
   {
    "n": 79,
@@ -1117,7 +1127,8 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "acute myeloblastic leukemia without maturation"
    ],
    "a": 1,
-   "exp": "✅ (B) 急性白血病病患骨髓嚴重纖維化，加上周邊血液抹片見異常細胞（如圖所示），最可能為急性巨核細胞白血病（acute megakaryoblastic leukemia，AML-M7），其特徵為骨髓纖維化及巨核細胞增生。\n❌ (A) Acute promyelocytic leukemia（AML-M3）以異常前骨髓細胞及 Auer rod 為特徵，無明顯骨髓纖維化。\n❌ (C) Acute erythroblastic leukemia（AML-M6）以紅血球前驅細胞增生為主，非巨核細胞。\n❌ (D) Acute myeloblastic leukemia without maturation（AML-M1）以未成熟骨髓芽細胞為主，無骨髓纖維化特徵。\n📚 出處：臨床血液學白血病章節；acute megakaryoblastic leukemia 與骨髓纖維化之關聯。"
+   "exp": "✅ (B) 急性白血病病患骨髓嚴重纖維化，加上周邊血液抹片見異常細胞（如圖所示），最可能為急性巨核細胞白血病（acute megakaryoblastic leukemia，AML-M7），其特徵為骨髓纖維化及巨核細胞增生。\n❌ (A) Acute promyelocytic leukemia（AML-M3）以異常前骨髓細胞及 Auer rod 為特徵，無明顯骨髓纖維化。\n❌ (C) Acute erythroblastic leukemia（AML-M6）以紅血球前驅細胞增生為主，非巨核細胞。\n❌ (D) Acute myeloblastic leukemia without maturation（AML-M1）以未成熟骨髓芽細胞為主，無骨髓纖維化特徵。\n📚 出處：臨床血液學白血病章節；acute megakaryoblastic leukemia 與骨髓纖維化之關聯。",
+   "fig": "img/q/104020_311_22_79.webp"
   },
   {
    "n": 80,
@@ -1131,7 +1142,8 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "CD41、CD61"
    ],
    "a": 3,
-   "exp": "✅ (D) 急性巨核細胞白血病之診斷有助於特異性抗原 CD41、CD61（血小板醣蛋白 GPIIb/IIIa），因巨核細胞會表現這些血小板相關標記。\n❌ (A) CD19、CD10、CD79a、TdT 為 B 細胞淋巴性白血病標記，非巨核細胞標記。\n❌ (B) CD1、CD2、CD3、CD4、CD5 為 T 細胞標記，非巨核細胞標記。\n❌ (C) Glycophorin A 為紅血球系標記，用於紅白血病，非巨核細胞。\n📚 出處：臨床血液學白血病免疫分型章節；巨核細胞標記 CD41、CD61。"
+   "exp": "✅ (D) 急性巨核細胞白血病之診斷有助於特異性抗原 CD41、CD61（血小板醣蛋白 GPIIb/IIIa），因巨核細胞會表現這些血小板相關標記。\n❌ (A) CD19、CD10、CD79a、TdT 為 B 細胞淋巴性白血病標記，非巨核細胞標記。\n❌ (B) CD1、CD2、CD3、CD4、CD5 為 T 細胞標記，非巨核細胞標記。\n❌ (C) Glycophorin A 為紅血球系標記，用於紅白血病，非巨核細胞。\n📚 出處：臨床血液學白血病免疫分型章節；巨核細胞標記 CD41、CD61。",
+   "fig": "img/q/104020_311_22_79.webp"
   }
  ]
 };

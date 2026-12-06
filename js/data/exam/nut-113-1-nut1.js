@@ -700,7 +700,8 @@ window.APP_EXAM_PAPERS['nut-113-1-nut1'] = {
     "只有Km是濃度單位，如mol/L"
    ],
    "a": 3,
-   "exp": "✅ (D) 依米氏方程式，Km 為達到 1/2 Vmax 時的基質濃度，故單位為濃度（如 mol/L）；Vmax 為最大反應速率，單位為速率（mol/L·sec）。\n❌ (A) Km 為濃度、Vmax 為速率，兩者均有單位，並非無因次係數。\n❌ (B) Km 不是反應速率常數，且速率常數單位非 sec；Vmax 單位為濃度／時間，敘述錯誤。\n❌ (C) Km 是基質濃度而非基質含量（莫耳數），兩者概念不同。\n📚 出處：Lehninger《Principles of Biochemistry》酵素動力學章節；Harper's 生化學酵素動力單元。"
+   "exp": "✅ (D) 依米氏方程式，Km 為達到 1/2 Vmax 時的基質濃度，故單位為濃度（如 mol/L）；Vmax 為最大反應速率，單位為速率（mol/L·sec）。\n❌ (A) Km 為濃度、Vmax 為速率，兩者均有單位，並非無因次係數。\n❌ (B) Km 不是反應速率常數，且速率常數單位非 sec；Vmax 單位為濃度／時間，敘述錯誤。\n❌ (C) Km 是基質濃度而非基質含量（莫耳數），兩者概念不同。\n📚 出處：Lehninger《Principles of Biochemistry》酵素動力學章節；Harper's 生化學酵素動力單元。",
+   "fig": "img/q/113030_102_33_49.webp"
   },
   {
    "n": 50,

@@ -389,7 +389,8 @@ window.APP_EXAM_PAPERS['aud-110-2-aud3'] = {
     "(b)和(c)所誘發的 ASSR 神經起源一樣",
     "(a)和(b)和(c)的調幅深度（modulation depth）一樣"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110111_110_0903_27.webp"
   },
   {
    "n": 28,

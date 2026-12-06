@@ -21,9 +21,9 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "type": "single",
    "q": "下圖電路中理想運算放大器其開迴路差模電壓增益 Aod = 104，若輸出電壓 vO = -4 V，則輸入電壓 vI 約為多少 V？",
    "o": [
-    "-0.1 V －1 MΩ vO",
-    "-0.2 V vI +",
-    "-0.3 V1 kΩ",
+    "-0.1 V",
+    "-0.2 V",
+    "-0.3 V",
     "-0.4 V"
    ],
    "a": 3,
@@ -36,10 +36,10 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "type": "single",
    "q": "下圖為一理想運算放大器電路，求其輸出電壓 VO =？",
    "o": [
-    "1 V+12 V",
+    "1 V",
     "2 V",
-    "3 V－",
-    "4 V 2R 2R 2R 2R VO+R R R 2R2R"
+    "3 V",
+    "4 V"
    ],
    "a": 1,
    "fig": "img/q/104070_909_2104_2.webp",
@@ -51,10 +51,10 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "type": "single",
    "q": "下圖運算放大器電路圖中接於腳位 1 及腳位 5 間之可變電阻 VR 的主要功能為何？",
    "o": [
-    "降低輸入偏移電流 + VCC",
+    "降低輸入偏移電流",
     "調整偏移電壓",
-    "調整共模互斥比 2－ 7",
-    "調整電壓增益 μA741 63 5+ RL1 - VEEVR"
+    "調整共模互斥比",
+    "調整電壓增益"
    ],
    "a": 1,
    "fig": "img/q/104070_909_2104_3.webp",
@@ -67,9 +67,9 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "q": "圖示為理想運算放大器之電路，R1 =1 kΩ、R2 =25 kΩ、R =10 kΩ，則其輸入阻抗 Ri 為若干 Ω？",
    "o": [
     "1 k",
-    "10 k R2",
-    "25 k R1",
-    "∞ －vI+ vORRi"
+    "10 k",
+    "25 k",
+    "∞"
    ],
    "a": 3,
    "fig": "img/q/104070_909_2104_4.webp",
@@ -140,7 +140,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "o": [
     "0.5%",
     "不變",
-    "-0.5%R C L",
+    "-0.5%",
     "-1%"
    ],
    "a": 3,
@@ -195,10 +195,10 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "type": "single",
    "q": "圖示理想二極體電壓，變壓器次級圈交流電壓有效值為 10 Vrms，試問在穩定狀態時 vO 的電壓約為若干？",
    "o": [
-    "10 V C D2",
+    "10 V",
     "14 V",
-    "20 V +",
-    "28 V ac 10 Vrms D1 C vO－"
+    "20 V",
+    "28 V"
    ],
    "a": 3,
    "fig": "img/q/104070_909_2104_13.webp",
@@ -211,9 +211,9 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "q": "如圖所示二極體電路，假設二極體導通電壓 VD0 = 0.7 V，已知電壓 vS (t)= 12 sin(120πt)V、C =47μF、VDC = 3 V、R 為無窮大，在穩態時，電容 C 兩端的電壓約為多少？",
    "o": [
     "12 V",
-    "11.7 V vOvS C",
+    "11.7 V",
     "8.3 V",
-    "3.7 V DRVDC"
+    "3.7 V"
    ],
    "a": 2,
    "fig": "img/q/104070_909_2104_14.webp",
@@ -225,10 +225,10 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "type": "single",
    "q": "如圖電路中，D1 與 D2 均為理想二極體。當 VI = +5 V 時，Vo 的值為：",
    "o": [
-    "2 V +10 V",
+    "2 V",
     "5 V",
-    "7 V 1 mA",
-    "10 V VoD1 2 kΩD2VI"
+    "7 V",
+    "10 V"
    ],
    "a": 0,
    "fig": "img/q/104070_909_2104_15.webp",
@@ -240,13 +240,14 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "type": "single",
    "q": "下圖為理想二極體的截波電路，其輸入波形被截波後的輸出電壓為何？",
    "o": [
-    "3 VVi Vo",
-    "4 V 2 kΩ",
-    "5 V 3V",
-    "6 V2 kΩ"
+    "3 V",
+    "4 V",
+    "5 V",
+    "6 V"
    ],
    "void": true,
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104070_909_2104_16.webp"
   },
   {
    "n": 17,
@@ -268,10 +269,10 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "type": "single",
    "q": "如圖的共射（CE）放大器，設電晶體工作於主動模式（Active Mode），其小訊號參數 gm、re、rπ 及輸出電阻 ro 均為已知，各外加電容均極大。則此放大器之輸出電阻 Rout（不含 RL）為：",
    "o": [
-    "RC + ro +VCC",
+    "RC + ro",
     "ro",
-    "RC || ro RC CC2",
-    "RC + re Rsig CC1Vi VORLVsig + RoutRB－ ICE-VEE"
+    "RC || ro",
+    "RC + re"
    ],
    "a": 2,
    "fig": "img/q/104070_909_2104_18.webp",
@@ -284,9 +285,9 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "q": "圖示放大器電路若電流源 I 為 1 mA、RB = 100 kΩ，RC = RL = 2 kΩ，Re = 100 Ω，電晶體電流放大率 β = 100，則電壓增益約為若干？ +VCC",
    "o": [
     "-100",
-    "-10RC ∞ vo",
-    "-8 ∞",
-    "-4 R L+v RB－ i ReI ∞-VEE"
+    "-10",
+    "-8",
+    "-4"
    ],
    "a": 2,
    "fig": "img/q/104070_909_2104_19.webp",
@@ -298,10 +299,10 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "type": "single",
    "q": "圖中電晶體的 VT = 25 mV，β = 100，VBE = 0.7 V，其電流增益（io / ii）約為：",
    "o": [
-    "8.3 +10 V",
+    "8.3",
     "10.1",
-    "8310 kΩ",
-    "101(∞)10 kΩ (∞)(∞)iiVS+ 100 kΩio +－ 10 kΩ 10 kΩ VO－-10 V"
+    "83",
+    "101"
    ],
    "a": 0,
    "fig": "img/q/104070_909_2104_20.webp",
@@ -327,10 +328,10 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "type": "single",
    "q": "圖示電路中場效電晶體 FET 之 VT = -0.5 V、μpCox(W/L) = 2 mA/V ，欲此電晶體工作在飽和區（SaturationRegion），電壓 vG 應如何？",
    "o": [
-    "0.5 V ≤ vG ≤ 3.5 V +3 V",
+    "0.5 V ≤ vG ≤ 3.5 V",
     "1.5 V ≤ vG ≤ 3.5 V",
     "0.5 V ≤ vG ≤ 2.5 V",
-    "1.5 V ≤ vG ≤ 2.5 V vG+1 V"
+    "1.5 V ≤ vG ≤ 2.5 V"
    ],
    "a": 2,
    "fig": "img/q/104070_909_2104_22.webp",
@@ -356,10 +357,10 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "type": "single",
    "q": "分析下圖之電路，若 MOSFET 之轉導值 gm = 1 mA/V 且操作於飽和區，元件之輸出阻抗 ro =10 kΩ，Rb =10 kΩ，RD =10 kΩ，RS =1 kΩ，試求 Vo /Vi 約為多少？",
    "o": [
-    "-10/3VDD",
+    "-10/3",
     "-5",
-    "-20/3RD",
-    "-25/3Rb VoVbC1RsVi"
+    "-20/3",
+    "-25/3"
    ],
    "a": 0,
    "fig": "img/q/104070_909_2104_24.webp",
@@ -399,10 +400,10 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "type": "single",
    "q": "圖示電路中場效電晶體之臨限電壓 VT =1 V、μnCox(W/L) = 100 μA/V2，電壓 VD = 0.2 V，則電阻 RD 約為若干kΩ？",
    "o": [
-    "34 VDD=3 V",
+    "34",
     "54",
-    "74 RD",
-    "94VD=0.2 V"
+    "74",
+    "94"
    ],
    "a": 2,
    "fig": "img/q/104070_909_2104_27.webp",
@@ -414,10 +415,10 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "type": "single",
    "q": "如圖為一共汲（CD）放大器的簡圖（其偏壓電路未示）。若電晶體的轉導參數為 gm，輸出電阻為 ro→∞，則此放大器的輸入電阻 Ri 為何？",
    "o": [
-    "RS +VDD",
+    "RS",
     "1/ gm + RS",
-    "∞ vI",
-    "0vORiRs"
+    "∞",
+    "0"
    ],
    "a": 2,
    "fig": "img/q/104070_909_2104_28.webp",
@@ -442,10 +443,10 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "type": "single",
    "q": "如圖之電路，振盪發生時，R2 / R 為何？",
    "o": [
-    "19R2",
+    "19",
     "29",
     "39",
-    "49 C C C－+ VoR R R"
+    "49"
    ],
    "a": 1,
    "fig": "img/q/104070_909_2104_30.webp",
@@ -471,10 +472,10 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "type": "single",
    "q": "如圖所示之電路，假設電晶體操作在順向主動區，忽略爾利（Early）效應與所有其他電容，假使此電路之功率消耗為 2 mW 且低頻增益值為 2.45，VT = 26 mV，則其 -3 dB 頻寬為何？",
    "o": [
-    "1 GHz2.5 V",
+    "1 GHz",
     "2 GHz",
     "3 GHz",
-    "4 GHz R1VoVin2 pF"
+    "4 GHz"
    ],
    "a": 0,
    "fig": "img/q/104070_909_2104_32.webp",
@@ -487,9 +488,9 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "q": "如圖之電路，振盪發生時其振盪頻率為何？",
    "o": [
     "198 Hz",
-    "298 Hz0.1 μF",
-    "398 Hz 4 kΩ R1",
-    "498 Hz－4 kΩ VoR2+0.1 μF"
+    "298 Hz",
+    "398 Hz",
+    "498 Hz"
    ],
    "a": 2,
    "fig": "img/q/104070_909_2104_33.webp",
@@ -502,9 +503,9 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "q": "如圖所示之理想運算放大器電路，電源為 ± 15 V，則此電路之遲滯（Hysteresis）電壓範圍約為何？",
    "o": [
     "10 V",
-    "15 V2 kΩ",
-    "18 V +VCC",
-    "30 V 3 kΩ1V+ VoVi －-VCC"
+    "15 V",
+    "18 V",
+    "30 V"
    ],
    "a": 2,
    "fig": "img/q/104070_909_2104_34.webp",
@@ -516,10 +517,10 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "type": "single",
    "q": "下圖振盪器電路中，Vo 輸出是屬於下列那一種波形？",
    "o": [
-    "三角波C",
+    "三角波",
     "方波",
-    "正弦波 － R1－",
-    "脈波 + Vo+R2R3"
+    "正弦波",
+    "脈波"
    ],
    "a": 0,
    "fig": "img/q/104070_909_2104_35.webp",
@@ -532,11 +533,12 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "q": "下列為一被動式濾波器（Passive filter），試研判此電路是何種濾波器？",
    "o": [
     "低通濾波器",
-    "高通濾波器 +",
-    "帶通濾波器 R1 R2",
-    "全通濾波器 Vi － +VoR1 C－10 30 100"
+    "高通濾波器",
+    "帶通濾波器",
+    "全通濾波器"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104070_909_2104_36.webp"
   },
   {
    "n": 37,
@@ -546,8 +548,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "o": [
     "1 MHz",
     "500 kHz",
-    "250 kHz R L1",
-    "125 kHzCL2"
+    "250 kHz",
+    "125 kHz"
    ],
    "a": 2,
    "fig": "img/q/104070_909_2104_37.webp",
@@ -573,12 +575,13 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "type": "single",
    "q": "分析以下之電路，若 BJT 操作在順向主動區（forward active region）且轉導值 gm 為 10 mA/V，Ibias 為理想直流偏壓電流，電晶體之 β = 10。忽略元件之輸出阻抗 ro，試求 Vo /Ii 約為多少？",
    "o": [
-    "10 kΩ VCC",
+    "10 kΩ",
     "100 kΩ",
-    "120 kΩ Ii",
-    "1.2 MΩQ1Q2Vo10 kΩIbias"
+    "120 kΩ",
+    "1.2 MΩ"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104070_909_2104_39.webp"
   },
   {
    "n": 40,
@@ -587,11 +590,12 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "q": "分析以下之電路，若 MOSFET 皆操作在飽和區且轉導值 gm 為 1 mA/V，忽略元件之輸出阻抗 ro，試求其輸入端等效之偏移電壓（offset voltage）|Vos| =？",
    "o": [
     "1 mV",
-    "2 mV VDD",
+    "2 mV",
     "10 mV",
-    "20 mV9.9 kΩ 10.1 kΩVo+ M1 M2Vi－2 mA"
+    "20 mV"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104070_909_2104_40.webp"
   }
  ]
 };

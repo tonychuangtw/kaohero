@@ -210,7 +210,8 @@ window.APP_EXAM_PAPERS['den-104-2-dent4'] = {
     "Lateral pharyngeal space"
    ],
    "a": 2,
-   "exp": "✅ (C) 顳下間隙位於下顎枝內側、上顎結節後方的較上位區域，主要由上顎第三大臼齒感染或上齒槽後神經阻斷污染而來；由下顎後牙造成的頷下區腫脹若要上行至此，須先繞經翼下顎與翼顎區，路徑最遠，因此相對最不易被波及。\n❌ (A) 頷下間隙正是下顎臼齒根尖低於下頷舌骨肌附著時膿液直接穿出的部位，本例腫脹即在此區。\n❌ (B) 翼下顎間隙位於下顎枝內側與內翼肌之間，與頷下間隙直接相通，是常見的延伸途徑。\n❌ (D) 咽側間隙緊鄰翼下顎與頷下間隙，感染極易蔓延，且可再向下危及縱隔腔。\n📚 出處：Hupp, Ellis & Tucker, Contemporary Oral and Maxillofacial Surgery, 7th ed.（Odontogenic infections: fascial spaces of the head and neck）。"
+   "exp": "✅ (C) 顳下間隙位於下顎枝內側、上顎結節後方的較上位區域，主要由上顎第三大臼齒感染或上齒槽後神經阻斷污染而來；由下顎後牙造成的頷下區腫脹若要上行至此，須先繞經翼下顎與翼顎區，路徑最遠，因此相對最不易被波及。\n❌ (A) 頷下間隙正是下顎臼齒根尖低於下頷舌骨肌附著時膿液直接穿出的部位，本例腫脹即在此區。\n❌ (B) 翼下顎間隙位於下顎枝內側與內翼肌之間，與頷下間隙直接相通，是常見的延伸途徑。\n❌ (D) 咽側間隙緊鄰翼下顎與頷下間隙，感染極易蔓延，且可再向下危及縱隔腔。\n📚 出處：Hupp, Ellis & Tucker, Contemporary Oral and Maxillofacial Surgery, 7th ed.（Odontogenic infections: fascial spaces of the head and neck）。",
+   "fig": "img/q/104090_304_44_14.webp"
   },
   {
    "n": 15,
@@ -773,7 +774,8 @@ window.APP_EXAM_PAPERS['den-104-2-dent4'] = {
     "III",
     "IV"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104090_304_44_53.webp"
   },
   {
    "n": 55,
@@ -969,7 +971,8 @@ window.APP_EXAM_PAPERS['den-104-2-dent4'] = {
     "Osteogenesis imperfecta"
    ],
    "a": 1,
-   "exp": "✅ (B) 鎖骨顱骨發育不全（cleidocranial dysostosis／dysplasia）源於 RUNX2 基因缺陷，口腔典型表現就是上下顎多顆贅生牙、乳牙滯留與恆牙萌發遲滯或埋伏；全身可見鎖骨缺損（雙肩可於胸前靠攏）、顱縫閉合延遲與額頂隆起。\n❌ (A) Treacher Collins 症候群屬第一、二鰓弓發育異常，表現為顴骨發育不良、下顎後縮、眼瞼外下斜與外耳畸形，不以贅生牙為特徵。\n❌ (C) Crouzon 症候群為顱縫早閉合併上顎發育不足與眼球突出，牙齒問題是擁擠與錯咬，而非多生牙。\n❌ (D) 成骨不全症以骨脆易折、藍色鞏膜為主，牙齒表現是併發的牙本質發育不全。\n📚 出處：Neville et al., Oral and Maxillofacial Pathology, 4th ed.（Developmental defects: cleidocranial dysplasia）。"
+   "exp": "✅ (B) 鎖骨顱骨發育不全（cleidocranial dysostosis／dysplasia）源於 RUNX2 基因缺陷，口腔典型表現就是上下顎多顆贅生牙、乳牙滯留與恆牙萌發遲滯或埋伏；全身可見鎖骨缺損（雙肩可於胸前靠攏）、顱縫閉合延遲與額頂隆起。\n❌ (A) Treacher Collins 症候群屬第一、二鰓弓發育異常，表現為顴骨發育不良、下顎後縮、眼瞼外下斜與外耳畸形，不以贅生牙為特徵。\n❌ (C) Crouzon 症候群為顱縫早閉合併上顎發育不足與眼球突出，牙齒問題是擁擠與錯咬，而非多生牙。\n❌ (D) 成骨不全症以骨脆易折、藍色鞏膜為主，牙齒表現是併發的牙本質發育不全。\n📚 出處：Neville et al., Oral and Maxillofacial Pathology, 4th ed.（Developmental defects: cleidocranial dysplasia）。",
+   "fig": "img/q/104090_304_44_68.webp"
   },
   {
    "n": 69,
@@ -999,7 +1002,8 @@ window.APP_EXAM_PAPERS['den-104-2-dent4'] = {
     "Hyperparathyroidism"
    ],
    "a": 2,
-   "exp": "✅ (C) 顱骨多發性穿鑿狀病灶、顎骨不規則骨破壞，加上發燒、疲倦、骨痛、體重下降、下背痛與泡沫尿（本司瓊斯蛋白尿），是多發性骨髓瘤的典型組合。\n❌ (A) 骨髓炎會有局部紅腫化膿與腐骨，不會出現全身多處穿鑿狀病灶。\n❌ (B) 鱗狀細胞癌以局部潰瘍腫塊與單一區域的蟲蛀狀破壞為主。\n❌ (D) 副甲狀腺功能亢進呈毛玻璃狀骨質與齒槽骨板消失，不是穿鑿狀。\n📚 出處：White and Pharoah, Oral Radiology；Neville 口腔病理學"
+   "exp": "✅ (C) 顱骨多發性穿鑿狀病灶、顎骨不規則骨破壞，加上發燒、疲倦、骨痛、體重下降、下背痛與泡沫尿（本司瓊斯蛋白尿），是多發性骨髓瘤的典型組合。\n❌ (A) 骨髓炎會有局部紅腫化膿與腐骨，不會出現全身多處穿鑿狀病灶。\n❌ (B) 鱗狀細胞癌以局部潰瘍腫塊與單一區域的蟲蛀狀破壞為主。\n❌ (D) 副甲狀腺功能亢進呈毛玻璃狀骨質與齒槽骨板消失，不是穿鑿狀。\n📚 出處：White and Pharoah, Oral Radiology；Neville 口腔病理學",
+   "fig": "img/q/104090_304_44_70.webp"
   },
   {
    "n": 71,
@@ -1085,7 +1089,8 @@ window.APP_EXAM_PAPERS['den-104-2-dent4'] = {
     "纖維性發育不良（fibrous dysplasia）"
    ],
    "a": 3,
-   "exp": "✅ (D) 纖維性發育不良的病灶與周圍骨質逐漸移行、沒有明顯的透射邊界，也不會呈現與牙根融合的不透射團塊，因此最不可能。\n❌ (A) 可能。根尖牙骨質發育不良的成熟期正是牙髓有活性、根尖出現不透射團塊外圍透射帶。\n❌ (B) 可能。良性牙骨質母細胞瘤與牙根融合、牙髓仍有活性，且會造成牙根吸收。\n❌ (C) 可能。成骨細胞瘤同樣呈混合影像並可造成牙根吸收。\n📚 出處：White and Pharoah, Oral Radiology，混合性病灶鑑別診斷章節"
+   "exp": "✅ (D) 纖維性發育不良的病灶與周圍骨質逐漸移行、沒有明顯的透射邊界，也不會呈現與牙根融合的不透射團塊，因此最不可能。\n❌ (A) 可能。根尖牙骨質發育不良的成熟期正是牙髓有活性、根尖出現不透射團塊外圍透射帶。\n❌ (B) 可能。良性牙骨質母細胞瘤與牙根融合、牙髓仍有活性，且會造成牙根吸收。\n❌ (C) 可能。成骨細胞瘤同樣呈混合影像並可造成牙根吸收。\n📚 出處：White and Pharoah, Oral Radiology，混合性病灶鑑別診斷章節",
+   "fig": "img/q/104090_304_44_76.webp"
   },
   {
    "n": 77,

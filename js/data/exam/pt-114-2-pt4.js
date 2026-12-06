@@ -616,7 +616,8 @@ window.APP_EXAM_PAPERS['pt-114-2-pt4'] = {
     "痛風"
    ],
    "void": true,
-   "a": 0
+   "a": 0,
+   "fig": "img/q/114090_311_0701_43.webp"
   },
   {
    "n": 44,

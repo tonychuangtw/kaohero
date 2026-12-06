@@ -209,7 +209,8 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt2'] = {
     "ALL L2"
    ],
    "a": 1,
-   "exp": "✅ (B) AML M5（acute monocytic leukemia）之白血病細胞 myeloperoxidase（MPO）呈陰性或弱陽性，而 nonspecific esterase（NSE）呈強陽性且可被 NaF 抑制，與題述圖①（MPO）／圖②（NSE）結果相符。\n❌ (A) AML M3（APL）之異常前骨髓細胞 MPO 呈強陽性，與 MPO 陰性不符。\n❌ (C) ALL L1 之淋巴母細胞 MPO 陰性，但 NSE 通常亦陰性或弱陽性，不符 NSE 強陽性表現。\n❌ (D) ALL L2 同屬淋巴性，MPO 陰性、NSE 多呈陰性，不符。\n📚 出處：血液學細胞化學染色；AML M5（monocytic）MPO(−)、NSE(＋) 之典型型態。"
+   "exp": "✅ (B) AML M5（acute monocytic leukemia）之白血病細胞 myeloperoxidase（MPO）呈陰性或弱陽性，而 nonspecific esterase（NSE）呈強陽性且可被 NaF 抑制，與題述圖①（MPO）／圖②（NSE）結果相符。\n❌ (A) AML M3（APL）之異常前骨髓細胞 MPO 呈強陽性，與 MPO 陰性不符。\n❌ (C) ALL L1 之淋巴母細胞 MPO 陰性，但 NSE 通常亦陰性或弱陽性，不符 NSE 強陽性表現。\n❌ (D) ALL L2 同屬淋巴性，MPO 陰性、NSE 多呈陰性，不符。\n📚 出處：血液學細胞化學染色；AML M5（monocytic）MPO(−)、NSE(＋) 之典型型態。",
+   "fig": "img/q/110100_308_22_14.webp"
   },
   {
    "n": 15,
@@ -335,7 +336,8 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt2'] = {
     "Waldenström macroglobulinemia"
    ],
    "a": 3,
-   "exp": "✅ (D) 78 歲男性、IgM κ 單株蛋白高達 5130 mg/dL、骨髓見淋巴漿細胞浸潤、CD19(+)/CD20(+)/CD5(−)/CD10(−)，典型為 Waldenström macroglobulinemia（淋巴漿細胞淋巴瘤）。IgM 大量單株增生造成高黏滯症（頭痛、面潮紅）與脾腫大。\n❌ (A) Multiple myeloma 單株蛋白多為 IgG 或 IgA，且以漿細胞浸潤、骨破壞、腎病變為主，免疫表型 CD19(−)、CD56(+)。\n❌ (B) Hodgkin lymphoma 以 Reed-Sternberg 細胞為特徵，不產生大量單株 IgM。\n❌ (C) CLL 免疫表型典型為 CD5(+)、CD23(+)，且單株蛋白量通常不高。\n📚 出處：WHO 淋巴瘤分類；Waldenström macroglobulinemia＝LPL 伴 IgM monoclonal gammopathy。"
+   "exp": "✅ (D) 78 歲男性、IgM κ 單株蛋白高達 5130 mg/dL、骨髓見淋巴漿細胞浸潤、CD19(+)/CD20(+)/CD5(−)/CD10(−)，典型為 Waldenström macroglobulinemia（淋巴漿細胞淋巴瘤）。IgM 大量單株增生造成高黏滯症（頭痛、面潮紅）與脾腫大。\n❌ (A) Multiple myeloma 單株蛋白多為 IgG 或 IgA，且以漿細胞浸潤、骨破壞、腎病變為主，免疫表型 CD19(−)、CD56(+)。\n❌ (B) Hodgkin lymphoma 以 Reed-Sternberg 細胞為特徵，不產生大量單株 IgM。\n❌ (C) CLL 免疫表型典型為 CD5(+)、CD23(+)，且單株蛋白量通常不高。\n📚 出處：WHO 淋巴瘤分類；Waldenström macroglobulinemia＝LPL 伴 IgM monoclonal gammopathy。",
+   "fig": "img/q/110100_308_22_23.webp"
   },
   {
    "n": 24,
@@ -390,7 +392,8 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt2'] = {
     "Metamyelocyte",
     "Large granular lymphocyte"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110100_308_22_27.webp"
   },
   {
    "n": 28,

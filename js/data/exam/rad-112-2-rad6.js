@@ -806,12 +806,14 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
    "type": "single",
    "q": "正子掃描的訊號來源中，下列何者為隨機偶合事件（random coincidence events）？",
    "o": [
-    "A.",
-    "B.",
-    "C.",
-    "D."
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112100_309_66_57.webp",
+   "needfig": true
   },
   {
    "n": 58,

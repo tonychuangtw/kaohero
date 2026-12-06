@@ -275,7 +275,8 @@ window.APP_EXAM_PAPERS['vet-105-2-vet4'] = {
     "3",
     "4"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105100_314_44_19.webp"
   },
   {
    "n": 20,
@@ -650,7 +651,8 @@ window.APP_EXAM_PAPERS['vet-105-2-vet4'] = {
     "第3級房室阻礙（third-degree AV block）",
     "竇停止（sinus arrest）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105100_314_44_46.webp"
   },
   {
    "n": 47,

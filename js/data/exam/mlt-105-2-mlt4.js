@@ -63,12 +63,14 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt4'] = {
    "type": "single",
    "q": "下列何者是CD8分子構造的示意圖？",
    "o": [
-    "A.",
-    "B.",
-    "C.",
-    "D."
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105100_308_66_4.webp",
+   "needfig": true
   },
   {
    "n": 5,

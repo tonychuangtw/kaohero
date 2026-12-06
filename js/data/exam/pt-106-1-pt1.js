@@ -447,7 +447,8 @@ window.APP_EXAM_PAPERS['pt-106-1-pt1'] = {
     "C",
     "D"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106020_311_11_31.webp"
   },
   {
    "n": 32,

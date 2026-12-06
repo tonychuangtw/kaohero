@@ -349,7 +349,8 @@ window.APP_EXAM_PAPERS['den-107-1-dent3'] = {
     "根尖穿孔（apical perforation）",
     "切削穿孔（stripping perforation）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107020_304_33_23.webp"
   },
   {
    "n": 25,
@@ -363,7 +364,8 @@ window.APP_EXAM_PAPERS['den-107-1-dent3'] = {
     "下顎小臼齒較常發生"
    ],
    "a": 0,
-   "exp": "✅ (A) 錯誤在此。下顎小臼齒咬合面中央的異常凸出咬頭稱為「牙外突（dens evaginatus，梁氏小臼齒）」；卡拉貝利咬頭指的是上顎第一大臼齒近心腭側的附屬咬頭。\n❌ (B) 正確。它常對稱地出現在雙側同名牙。\n❌ (C) 正確。東方人種（蒙古人種）的發生率明顯較高。\n❌ (D) 正確。以下顎小臼齒最常發生。\n📚 出處：Neville, Oral and Maxillofacial Pathology，牙齒形態異常章節"
+   "exp": "✅ (A) 錯誤在此。下顎小臼齒咬合面中央的異常凸出咬頭稱為「牙外突（dens evaginatus，梁氏小臼齒）」；卡拉貝利咬頭指的是上顎第一大臼齒近心腭側的附屬咬頭。\n❌ (B) 正確。它常對稱地出現在雙側同名牙。\n❌ (C) 正確。東方人種（蒙古人種）的發生率明顯較高。\n❌ (D) 正確。以下顎小臼齒最常發生。\n📚 出處：Neville, Oral and Maxillofacial Pathology，牙齒形態異常章節",
+   "fig": "img/q/107020_304_33_25.webp"
   },
   {
    "n": 26,
@@ -377,7 +379,8 @@ window.APP_EXAM_PAPERS['den-107-1-dent3'] = {
     "②③④"
    ],
    "a": 1,
-   "exp": "✅ (B) ①凸出的咬頭內含牙髓角，磨耗或折斷後細菌直達牙髓而常造成牙髓壞死；②壞死發生在牙根尚未發育完成時，導致牙根發育不全；④凸出的咬頭也常造成早接觸與咬合干擾。\n❌ (A) ③不需要「立刻」根管治療；牙髓仍有活性時應先做預防性的分次調磨與封填。\n❌ (C) 同樣誤含③。\n❌ (D) 漏掉①這個最常見的併發症。\n📚 出處：McDonald and Avery's Dentistry for the Child and Adolescent，牙外突處置章節"
+   "exp": "✅ (B) ①凸出的咬頭內含牙髓角，磨耗或折斷後細菌直達牙髓而常造成牙髓壞死；②壞死發生在牙根尚未發育完成時，導致牙根發育不全；④凸出的咬頭也常造成早接觸與咬合干擾。\n❌ (A) ③不需要「立刻」根管治療；牙髓仍有活性時應先做預防性的分次調磨與封填。\n❌ (C) 同樣誤含③。\n❌ (D) 漏掉①這個最常見的併發症。\n📚 出處：McDonald and Avery's Dentistry for the Child and Adolescent，牙外突處置章節",
+   "fig": "img/q/107020_304_33_25.webp"
   },
   {
    "n": 27,
@@ -516,7 +519,8 @@ window.APP_EXAM_PAPERS['den-107-1-dent3'] = {
     "No. 271 carbide bur",
     "No. 169L carbide bur"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107020_304_33_36.webp"
   },
   {
    "n": 37,
@@ -869,7 +873,8 @@ window.APP_EXAM_PAPERS['den-107-1-dent3'] = {
     "僅①③"
    ],
    "a": 1,
-   "exp": "✅ (B) 三項敘述都正確。①二壁或三壁的角性（垂直）骨缺損剩餘骨壁多、血流與前驅細胞來源充足，是引導組織再生、骨移植或釉基質蛋白的良好適應症；②術前缺損愈深，術後臨床附連獲得與骨填補的絕對量愈大；③以影像上的缺損角度看，角度愈窄（約 ≤25°）再生量愈多，愈寬（約 ≥37°）愈少，故角 A 小於 25° 的 34 會比角 B 大於 37° 的 35 得到較多附連。\n❌ (A) 漏掉③，但缺損角度與再生結果的關係已有臨床研究支持。\n❌ (C) 漏掉①，二壁／三壁缺損正是再生手術最典型的適應症。\n❌ (D) 漏掉②，缺損深度與附連獲得量呈正相關並非例外。\n📚 出處：Tsitoura et al., Baseline radiographic defect angle as a prognostic indicator（J Clin Periodontol 2004）；Cortellini & Tonetti, Periodontal regeneration of intrabony defects（Periodontology 2000）。"
+   "exp": "✅ (B) 三項敘述都正確。①二壁或三壁的角性（垂直）骨缺損剩餘骨壁多、血流與前驅細胞來源充足，是引導組織再生、骨移植或釉基質蛋白的良好適應症；②術前缺損愈深，術後臨床附連獲得與骨填補的絕對量愈大；③以影像上的缺損角度看，角度愈窄（約 ≤25°）再生量愈多，愈寬（約 ≥37°）愈少，故角 A 小於 25° 的 34 會比角 B 大於 37° 的 35 得到較多附連。\n❌ (A) 漏掉③，但缺損角度與再生結果的關係已有臨床研究支持。\n❌ (C) 漏掉①，二壁／三壁缺損正是再生手術最典型的適應症。\n❌ (D) 漏掉②，缺損深度與附連獲得量呈正相關並非例外。\n📚 出處：Tsitoura et al., Baseline radiographic defect angle as a prognostic indicator（J Clin Periodontol 2004）；Cortellini & Tonetti, Periodontal regeneration of intrabony defects（Periodontology 2000）。",
+   "fig": "img/q/107020_304_33_61.webp"
   },
   {
    "n": 62,

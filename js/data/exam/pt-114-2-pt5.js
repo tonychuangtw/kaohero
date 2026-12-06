@@ -400,12 +400,14 @@ window.APP_EXAM_PAPERS['pt-114-2-pt5'] = {
    "type": "single",
    "q": "下列那一張圖不是在增加盂肱關節的下滑（inferior glide）？",
    "o": [
-    "A.",
-    "B.",
-    "C.",
-    "D."
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/114090_311_0702_28.webp",
+   "needfig": true
   },
   {
    "n": 29,

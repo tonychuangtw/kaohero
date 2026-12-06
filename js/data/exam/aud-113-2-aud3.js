@@ -658,7 +658,8 @@ window.APP_EXAM_PAPERS['aud-113-2-aud3'] = {
     "500 Hz tone burst ABR 不會有第 V 波反應",
     "雙耳聽反射在各頻率均無反應"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/113100_106_0603_46.webp"
   },
   {
    "n": 47,

@@ -153,7 +153,8 @@ window.APP_EXAM_PAPERS['ot-105-2-ot6'] = {
     "Pronated foot亦屬之",
     "足底韌帶過鬆會造成這種現象"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105100_312_66_10.webp"
   },
   {
    "n": 11,

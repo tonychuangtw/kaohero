@@ -321,7 +321,8 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
     "AML M6"
    ],
    "a": 1,
-   "exp": "✅ (B) 周邊血液芽細胞 40%（20～89%）、骨髓單核球與更成熟球占 40%，MPO 陽性、CAE 陽性、ANBE 陰性，符合 AML 伴 maturation（FAB M2）之特徵：myeloperoxidase 與 chloroacetate esterase 為顆粒性球系列標記。\n❌ (A) AML M0 為 minimally differentiated，MPO 常陰性或極少陽性，且無明顯成熟現象。\n❌ (C) AML M3（APL）以異常 promyelocytes 為主，常伴 DIC 與 t(15;17)，型態為多顆 Auer rods 之 faggot cell。\n❌ (D) AML M6 為 erythroleukemia，以紅血球系列異常增生為主，MPO 表現不符。\n📚 出處：FAB/WHO 急性骨髓性白血病分類；MPO、CAE、ANBE 之細胞化學染色特性。"
+   "exp": "✅ (B) 周邊血液芽細胞 40%（20～89%）、骨髓單核球與更成熟球占 40%，MPO 陽性、CAE 陽性、ANBE 陰性，符合 AML 伴 maturation（FAB M2）之特徵：myeloperoxidase 與 chloroacetate esterase 為顆粒性球系列標記。\n❌ (A) AML M0 為 minimally differentiated，MPO 常陰性或極少陽性，且無明顯成熟現象。\n❌ (C) AML M3（APL）以異常 promyelocytes 為主，常伴 DIC 與 t(15;17)，型態為多顆 Auer rods 之 faggot cell。\n❌ (D) AML M6 為 erythroleukemia，以紅血球系列異常增生為主，MPO 表現不符。\n📚 出處：FAB/WHO 急性骨髓性白血病分類；MPO、CAE、ANBE 之細胞化學染色特性。",
+   "fig": "img/q/107020_308_22_22.webp"
   },
   {
    "n": 23,
@@ -405,7 +406,8 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
     "mantle cell lymphoma"
    ],
    "a": 0,
-   "exp": "✅ (A) 流式細胞儀呈現 blast 族群且型態為 lymphoblast，最符合急性淋巴性白血病（ALL）；ALL 常見 TdT、CD10、CD19 等表現，與 CLL 之成熟小淋巴球不同。\n❌ (B) CLL 病人多為老年人，周邊血液為成熟小淋巴球，流式呈現 CD5、CD23 等成熟 B 細胞標記。\n❌ (C) MALT lymphoma 為結外邊緣區淋巴瘤，非以周邊血液 blast 表現。\n❌ (D) Mantle cell lymphoma 為成熟 B 細胞腫瘤，常 CD5、cyclin D1 陽性，型態非 blast。\n📚 出處：WHO 淋巴腫瘤分類；急性淋巴性白血病之流式免疫表型（TdT、CD19、CD10）。"
+   "exp": "✅ (A) 流式細胞儀呈現 blast 族群且型態為 lymphoblast，最符合急性淋巴性白血病（ALL）；ALL 常見 TdT、CD10、CD19 等表現，與 CLL 之成熟小淋巴球不同。\n❌ (B) CLL 病人多為老年人，周邊血液為成熟小淋巴球，流式呈現 CD5、CD23 等成熟 B 細胞標記。\n❌ (C) MALT lymphoma 為結外邊緣區淋巴瘤，非以周邊血液 blast 表現。\n❌ (D) Mantle cell lymphoma 為成熟 B 細胞腫瘤，常 CD5、cyclin D1 陽性，型態非 blast。\n📚 出處：WHO 淋巴腫瘤分類；急性淋巴性白血病之流式免疫表型（TdT、CD19、CD10）。",
+   "fig": "img/q/107020_308_22_28.webp"
   },
   {
    "n": 29,
@@ -545,7 +547,8 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
     "①basophil②eosinophil"
    ],
    "a": 0,
-   "exp": "✅ (A) 圖中①為嗜酸性球（eosinophil），特徵為雙葉核與橙紅色粗大顆粒；②為嗜鹼性球（basophil），特徵為深紫黑色粗大顆粒覆蓋細胞核。\n❌ (B) ②誤判為嗜中性球；嗜中性球顆粒細小且呈淡紫紅色，非深紫黑色。\n❌ (C) ①誤判為嗜中性球，②正確為嗜鹼性球。\n❌ (D) ①與②對調，型態特徵不符。\n📚 出處：周邊血液抹片血球型態辨識；eosinophil 與 basophil 之染色特徵。"
+   "exp": "✅ (A) 圖中①為嗜酸性球（eosinophil），特徵為雙葉核與橙紅色粗大顆粒；②為嗜鹼性球（basophil），特徵為深紫黑色粗大顆粒覆蓋細胞核。\n❌ (B) ②誤判為嗜中性球；嗜中性球顆粒細小且呈淡紫紅色，非深紫黑色。\n❌ (C) ①誤判為嗜中性球，②正確為嗜鹼性球。\n❌ (D) ①與②對調，型態特徵不符。\n📚 出處：周邊血液抹片血球型態辨識；eosinophil 與 basophil 之染色特徵。",
+   "fig": "img/q/107020_308_22_38.webp"
   },
   {
    "n": 39,
@@ -587,7 +590,8 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
     "essential thrombocythemia"
    ],
    "a": 3,
-   "exp": "✅ (D) 血小板高達650×10⁹/L、脾臟腫大、骨髓megakaryocytes增生且廣泛分葉，血液抹片呈現thrombocytosis with anisocytosis，符合essential thrombocythemia（原發性血小板增多症）的典型表現。\n❌ (A) hairy cell leukemia會全血球減少、脾腫大，抹片見毛細胞，非血小板增多。\n❌ (B) acute monoblastic leukemia表現為白血球異常增生、monoblast增多，血小板通常減少。\n❌ (C) acute erythroid leukemia以紅系前驅細胞增生為主，會貧血而非血小板顯著上升。\n📚 出處：WHO造血與淋巴腫瘤分類；essential thrombocythemia診斷標準（血小板≥450×10⁹/L、骨髓megakaryocyte增生分葉）。"
+   "exp": "✅ (D) 血小板高達650×10⁹/L、脾臟腫大、骨髓megakaryocytes增生且廣泛分葉，血液抹片呈現thrombocytosis with anisocytosis，符合essential thrombocythemia（原發性血小板增多症）的典型表現。\n❌ (A) hairy cell leukemia會全血球減少、脾腫大，抹片見毛細胞，非血小板增多。\n❌ (B) acute monoblastic leukemia表現為白血球異常增生、monoblast增多，血小板通常減少。\n❌ (C) acute erythroid leukemia以紅系前驅細胞增生為主，會貧血而非血小板顯著上升。\n📚 出處：WHO造血與淋巴腫瘤分類；essential thrombocythemia診斷標準（血小板≥450×10⁹/L、骨髓megakaryocyte增生分葉）。",
+   "fig": "img/q/107020_308_22_41.webp"
   },
   {
    "n": 42,

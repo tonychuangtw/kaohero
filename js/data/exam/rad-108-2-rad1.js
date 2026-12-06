@@ -40,7 +40,8 @@ window.APP_EXAM_PAPERS['rad-108-2-rad1'] = {
     "3",
     "4"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108100_309_11_2.webp"
   },
   {
    "n": 3,

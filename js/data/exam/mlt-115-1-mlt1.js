@@ -54,7 +54,8 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt1'] = {
     "竇性心律（sinus rhythm）",
     "一度房室傳導阻斷（first degree AV block）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115020_308_0107_3.webp"
   },
   {
    "n": 4,
@@ -96,7 +97,8 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt1'] = {
     "心跳規律，是竇性頻脈（sinus tachycardia）",
     "心跳規律，是上心室頻脈（supraventricular tachycardia）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/115020_308_0107_6.webp"
   },
   {
    "n": 7,
@@ -165,7 +167,8 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt1'] = {
     "aVF 有 ST 段上升",
     "aVL 有 ST 段下降"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115020_308_0107_11.webp"
   },
   {
    "n": 12,

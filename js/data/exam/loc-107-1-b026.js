@@ -188,7 +188,8 @@ window.APP_EXAM_PAPERS['loc-107-1-b026'] = {
     "ClO",
     "O"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107190_435_2902_12.webp"
   },
   {
    "n": 13,

@@ -307,7 +307,8 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt2'] = {
     "Natural killer cell"
    ],
    "a": 3,
-   "exp": "✅ (D) 流式細胞儀圖譜中標示 A 的族群位於 CD45 表現較低（或居中偏暗）、SSC 偏低的位置，且不與髓系、T、B 標記共同表現，符合 Natural killer cell（CD3−CD16/CD56＋）的典型位置。NK 細胞在 CD45/SSC 散點圖上常落在淋巴細胞區但 CD45 較暗、顆粒略多的區域。\n❌ (A) Mature T lymphocyte 位於 CD45 強陽性、SSC 低的淋巴細胞區，且表現 CD3，位置與 A 不同。\n❌ (B) Neutrophil 位於 CD45 中等、SSC 極高的區域，是散點圖最右上方的族群，明顯不符 A。\n❌ (C) Monocyte 位於 CD45 強、SSC 中高的單核球區，比 A 更亮且顆粒更多。\n📚 出處：Flow Cytometry in Hematology；CD45/SSC gating 與 NK cell（CD3−CD16/56＋）免疫表型。"
+   "exp": "✅ (D) 流式細胞儀圖譜中標示 A 的族群位於 CD45 表現較低（或居中偏暗）、SSC 偏低的位置，且不與髓系、T、B 標記共同表現，符合 Natural killer cell（CD3−CD16/CD56＋）的典型位置。NK 細胞在 CD45/SSC 散點圖上常落在淋巴細胞區但 CD45 較暗、顆粒略多的區域。\n❌ (A) Mature T lymphocyte 位於 CD45 強陽性、SSC 低的淋巴細胞區，且表現 CD3，位置與 A 不同。\n❌ (B) Neutrophil 位於 CD45 中等、SSC 極高的區域，是散點圖最右上方的族群，明顯不符 A。\n❌ (C) Monocyte 位於 CD45 強、SSC 中高的單核球區，比 A 更亮且顆粒更多。\n📚 出處：Flow Cytometry in Hematology；CD45/SSC gating 與 NK cell（CD3−CD16/56＋）免疫表型。",
+   "fig": "img/q/110020_308_22_21.webp"
   },
   {
    "n": 22,
@@ -447,7 +448,8 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt2'] = {
     "Myelodysplastic syndrome"
    ],
    "a": 0,
-   "exp": "✅ (A) 骨髓抹片中出現 dumbbell 型（雙葉）細胞核、胞質內 Auer rod（棒狀物）及充滿顆粒的細胞，為 acute promyelocytic leukemia（APL，AML M3）之典型異常前髓細胞特徵。\n❌ (B) ALL 為淋巴母細胞，無 Auer rods 及大量嗜天青顆粒。\n❌ (C) Burkitt lymphoma/leukemia 為成熟 B 細胞，胞質有空泡無 Auer rods。\n❌ (D) MDS 可見血球發育異常，但不會出現典型 APL 的 faggot cell 與多顆 Auer rods。\n📚 出處：WHO Classification；acute promyelocytic leukemia with PML-RARA，Auer rod 與異常前髓細胞形態。"
+   "exp": "✅ (A) 骨髓抹片中出現 dumbbell 型（雙葉）細胞核、胞質內 Auer rod（棒狀物）及充滿顆粒的細胞，為 acute promyelocytic leukemia（APL，AML M3）之典型異常前髓細胞特徵。\n❌ (B) ALL 為淋巴母細胞，無 Auer rods 及大量嗜天青顆粒。\n❌ (C) Burkitt lymphoma/leukemia 為成熟 B 細胞，胞質有空泡無 Auer rods。\n❌ (D) MDS 可見血球發育異常，但不會出現典型 APL 的 faggot cell 與多顆 Auer rods。\n📚 出處：WHO Classification；acute promyelocytic leukemia with PML-RARA，Auer rod 與異常前髓細胞形態。",
+   "fig": "img/q/110020_308_22_31.webp"
   },
   {
    "n": 32,

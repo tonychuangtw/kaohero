@@ -54,7 +54,8 @@ window.APP_EXAM_PAPERS['dtt-112-2-dtt2'] = {
     "③④",
     "①④"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/112110_107_0702_3.webp"
   },
   {
    "n": 4,

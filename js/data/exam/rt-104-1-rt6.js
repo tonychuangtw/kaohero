@@ -471,7 +471,8 @@ window.APP_EXAM_PAPERS['rt-104-1-rt6'] = {
     "肺順應性（lung compliance）增加",
     "擴散作用（diffusion）降低"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104020_306_66_33.webp"
   },
   {
    "n": 34,

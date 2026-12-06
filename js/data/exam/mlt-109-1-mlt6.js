@@ -77,12 +77,14 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt6'] = {
    "type": "single",
    "q": "下列革蘭氏染色結果，何者最有可能是炭疽菌？",
    "o": [
-    "A.",
-    "B.",
-    "C.",
-    "D."
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109020_308_44_5.webp",
+   "needfig": true
   },
   {
    "n": 6,
@@ -936,7 +938,8 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt6'] = {
     "皮炎芽生黴菌（Blastomyces dermatitidis）"
    ],
    "a": 2,
-   "exp": "✅ (C) 說明：Histoplasma capsulatum 為雙形性黴菌，在人體組織中呈 2～5 μm 的小型酵母菌，常被巨噬細胞／單核球吞噬後於細胞內增生，即所謂「莢膜組織漿菌」（實為細胞內酵母菌，非真正莢膜）。\n❌ (A) Coccidioides immitis 在組織中形成大型球體（spherule，直徑 20～60 μm）內含內孢子，非 2～5 μm 小酵母菌。\n❌ (B) Paracoccidioides brasiliensis 呈直徑 10～60 μm、具多重芽的「舵輪狀」酵母，體積明顯較大。\n❌ (D) Blastomyces dermatitidis 為 8～15 μm、具寬底單一芽的厚壁酵母，並不主要寄生於單核球內。\n📚 出處：臨床微生物學「Histoplasma capsulatum 組織形態與致病機轉」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Histoplasma capsulatum 章節。"
+   "exp": "✅ (C) 說明：Histoplasma capsulatum 為雙形性黴菌，在人體組織中呈 2～5 μm 的小型酵母菌，常被巨噬細胞／單核球吞噬後於細胞內增生，即所謂「莢膜組織漿菌」（實為細胞內酵母菌，非真正莢膜）。\n❌ (A) Coccidioides immitis 在組織中形成大型球體（spherule，直徑 20～60 μm）內含內孢子，非 2～5 μm 小酵母菌。\n❌ (B) Paracoccidioides brasiliensis 呈直徑 10～60 μm、具多重芽的「舵輪狀」酵母，體積明顯較大。\n❌ (D) Blastomyces dermatitidis 為 8～15 μm、具寬底單一芽的厚壁酵母，並不主要寄生於單核球內。\n📚 出處：臨床微生物學「Histoplasma capsulatum 組織形態與致病機轉」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Histoplasma capsulatum 章節。",
+   "fig": "img/q/109020_308_44_66.webp"
   },
   {
    "n": 67,
@@ -992,7 +995,8 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt6'] = {
     "Acremonium spp."
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Epidermophyton 之特徵為產生單個或多個棍棒狀（club-shaped）大分生孢子，且不產生小分生孢子，與題目所述相符。\n❌ (B) Microsporum 產生紡錘形（spindle-shaped）、厚壁且具棘的大分生孢子，同時大多可見小分生孢子。\n❌ (C) Trichophyton 以產生小分生孢子為主，大分生孢子少見且形狀多樣（如雪茄狀）。\n❌ (D) Acremonium 為非皮癬菌之環境黴菌，其分生孢子形態與皮癬菌不同，並非此題描述。\n📚 出處：臨床微生物學「皮癬菌屬之大分生孢子形態鑑別」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Dermatophytes 章節。"
+   "exp": "✅ (A) 說明：Epidermophyton 之特徵為產生單個或多個棍棒狀（club-shaped）大分生孢子，且不產生小分生孢子，與題目所述相符。\n❌ (B) Microsporum 產生紡錘形（spindle-shaped）、厚壁且具棘的大分生孢子，同時大多可見小分生孢子。\n❌ (C) Trichophyton 以產生小分生孢子為主，大分生孢子少見且形狀多樣（如雪茄狀）。\n❌ (D) Acremonium 為非皮癬菌之環境黴菌，其分生孢子形態與皮癬菌不同，並非此題描述。\n📚 出處：臨床微生物學「皮癬菌屬之大分生孢子形態鑑別」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Dermatophytes 章節。",
+   "fig": "img/q/109020_308_44_70.webp"
   },
   {
    "n": 71,

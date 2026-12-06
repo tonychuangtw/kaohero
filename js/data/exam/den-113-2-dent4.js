@@ -928,7 +928,8 @@ window.APP_EXAM_PAPERS['den-113-2-dent4'] = {
     "骨質疏鬆症（osteoporosis）"
    ],
    "a": 0,
-   "exp": "✅ (A) 顎下窩是下顎骨舌側、下顎舌骨線下方用以容納顎下腺的正常凹陷，該處皮質骨薄、骨小樑稀疏，在根尖片上呈現下顎臼齒根尖下方界線模糊的放射線透過區，屬正常解剖構造而非病灶。\n❌ (B) 創傷性骨囊腫邊界相對明確，且常在牙根之間形成扇形（scalloping）的透過病灶，與正常解剖凹陷的模糊表現不同。\n❌ (C) 單純性骨囊腫與創傷性骨囊腫是同一病灶的不同名稱，兩者不可能同時成為單一正解，本身即可排除。\n❌ (D) 骨質疏鬆是全身性骨量下降，影像上為骨小樑普遍變細稀疏，不會形成侷限的透過性區域。\n📚 出處：White and Pharoah, Oral Radiology: Principles and Interpretation, 8th ed.（Normal radiographic anatomy — submandibular gland fossa；Simple bone cyst）。"
+   "exp": "✅ (A) 顎下窩是下顎骨舌側、下顎舌骨線下方用以容納顎下腺的正常凹陷，該處皮質骨薄、骨小樑稀疏，在根尖片上呈現下顎臼齒根尖下方界線模糊的放射線透過區，屬正常解剖構造而非病灶。\n❌ (B) 創傷性骨囊腫邊界相對明確，且常在牙根之間形成扇形（scalloping）的透過病灶，與正常解剖凹陷的模糊表現不同。\n❌ (C) 單純性骨囊腫與創傷性骨囊腫是同一病灶的不同名稱，兩者不可能同時成為單一正解，本身即可排除。\n❌ (D) 骨質疏鬆是全身性骨量下降，影像上為骨小樑普遍變細稀疏，不會形成侷限的透過性區域。\n📚 出處：White and Pharoah, Oral Radiology: Principles and Interpretation, 8th ed.（Normal radiographic anatomy — submandibular gland fossa；Simple bone cyst）。",
+   "fig": "img/q/113090_304_44_65.webp"
   },
   {
    "n": 66,
@@ -941,7 +942,8 @@ window.APP_EXAM_PAPERS['den-113-2-dent4'] = {
     "上顎竇（maxillary sinus）",
     "乳突氣房（mastoid air cells/mastoid process）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/113090_304_44_66.webp"
   },
   {
    "n": 67,
@@ -955,7 +957,8 @@ window.APP_EXAM_PAPERS['den-113-2-dent4'] = {
     "齒外齒（dens evaginatus）"
    ],
    "a": 3,
-   "exp": "✅ (D) 下顎小臼齒在沒有齲齒、沒有外傷的情況下出現腫脹疼痛，最典型的原因就是齒外齒——咬合面中央窩多出一顆結節，咀嚼時磨損折斷後髓角外露，細菌長驅直入造成牙髓壞死與根尖病灶。\n❌ (A) 第一型牙本質發育不良的特徵是全口牙根極短、髓腔幾乎閉塞，不是單一顆牙的形態異常。\n❌ (B) 雙生齒是一個牙胚不完全分裂，表現為單顆過寬的牙冠，不會造成牙髓感染。\n❌ (C) 齒中齒（內陷齒）好發於上顎側門齒，是釉質向內摺入而非向外凸出。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Dens evaginatus）。"
+   "exp": "✅ (D) 下顎小臼齒在沒有齲齒、沒有外傷的情況下出現腫脹疼痛，最典型的原因就是齒外齒——咬合面中央窩多出一顆結節，咀嚼時磨損折斷後髓角外露，細菌長驅直入造成牙髓壞死與根尖病灶。\n❌ (A) 第一型牙本質發育不良的特徵是全口牙根極短、髓腔幾乎閉塞，不是單一顆牙的形態異常。\n❌ (B) 雙生齒是一個牙胚不完全分裂，表現為單顆過寬的牙冠，不會造成牙髓感染。\n❌ (C) 齒中齒（內陷齒）好發於上顎側門齒，是釉質向內摺入而非向外凸出。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Dens evaginatus）。",
+   "fig": "img/q/113090_304_44_67.webp"
   },
   {
    "n": 68,
@@ -984,7 +987,8 @@ window.APP_EXAM_PAPERS['den-113-2-dent4'] = {
     "內吸收（internal resorption）"
    ],
    "a": 0,
-   "exp": "✅ (A) 每天刷五次、每次牙線用十分鐘的過度清潔，是典型的外力機械性摩擦；這種由外來物體反覆磨損造成的齒頸部楔狀缺損就稱為磨耗，暴露的牙本質也解釋了冷熱敏感。\n❌ (B) 咬耗是牙齒與牙齒互相接觸造成的磨損，出現在咬合面與切端，不在齒頸部。\n❌ (C) 齒腐蝕是酸性物質化學溶解齒質，缺損呈碟狀、表面光滑，且與清潔習慣無關。\n❌ (D) 內吸收是髓腔內的破齒細胞由內往外侵蝕，影像上是髓腔膨大的透射區，不是外表的楔狀缺損。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Abrasion, attrition, erosion）。"
+   "exp": "✅ (A) 每天刷五次、每次牙線用十分鐘的過度清潔，是典型的外力機械性摩擦；這種由外來物體反覆磨損造成的齒頸部楔狀缺損就稱為磨耗，暴露的牙本質也解釋了冷熱敏感。\n❌ (B) 咬耗是牙齒與牙齒互相接觸造成的磨損，出現在咬合面與切端，不在齒頸部。\n❌ (C) 齒腐蝕是酸性物質化學溶解齒質，缺損呈碟狀、表面光滑，且與清潔習慣無關。\n❌ (D) 內吸收是髓腔內的破齒細胞由內往外侵蝕，影像上是髓腔膨大的透射區，不是外表的楔狀缺損。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Abrasion, attrition, erosion）。",
+   "fig": "img/q/113090_304_44_69.webp"
   },
   {
    "n": 70,
@@ -1028,7 +1032,8 @@ window.APP_EXAM_PAPERS['den-113-2-dent4'] = {
     "dense bone island"
    ],
    "a": 1,
-   "exp": "✅ (B) 牙髓「有活性」、完全沒有症狀，卻在下顎前牙根尖出現病灶，而且長期追蹤下由透射逐漸出現不透射的鈣化——這正是根尖牙骨質骨質發育不良的典型病程，只需追蹤不必治療。\n❌ (A) 硬化性骨炎是慢性刺激（多為牙髓病變）引起的骨反應，患牙通常牙髓已無活性。\n❌ (C) 纖維性發育不良的病灶邊界模糊、呈毛玻璃樣，且會造成顎骨膨大。\n❌ (D) 緻密骨島從頭到尾都是均勻的不透射影，不會經歷透射期。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Periapical cemento-osseous dysplasia）。"
+   "exp": "✅ (B) 牙髓「有活性」、完全沒有症狀，卻在下顎前牙根尖出現病灶，而且長期追蹤下由透射逐漸出現不透射的鈣化——這正是根尖牙骨質骨質發育不良的典型病程，只需追蹤不必治療。\n❌ (A) 硬化性骨炎是慢性刺激（多為牙髓病變）引起的骨反應，患牙通常牙髓已無活性。\n❌ (C) 纖維性發育不良的病灶邊界模糊、呈毛玻璃樣，且會造成顎骨膨大。\n❌ (D) 緻密骨島從頭到尾都是均勻的不透射影，不會經歷透射期。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Periapical cemento-osseous dysplasia）。",
+   "fig": "img/q/113090_304_44_72.webp"
   },
   {
    "n": 73,
@@ -1056,7 +1061,8 @@ window.APP_EXAM_PAPERS['den-113-2-dent4'] = {
     "thyroglossal duct cyst"
    ],
    "a": 3,
-   "exp": "✅ (D) 中年人、前頸「正中線」上、無痛且會隨吞嚥或伸舌上下移動的囊性腫塊，是甲狀舌管囊腫最典型的表現——它是甲狀腺下降途中殘留的上皮所形成。\n❌ (A) 鰓裂囊腫位於頸部「側方」的胸鎖乳突肌前緣，不在正中線。\n❌ (B) 淋巴上皮囊腫多見於口底或腮腺內，體積小。\n❌ (C) 甲狀腺腫是甲狀腺本體的瀰漫性腫大，而非邊界清楚的單一囊性腫塊。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Thyroglossal duct cyst）。"
+   "exp": "✅ (D) 中年人、前頸「正中線」上、無痛且會隨吞嚥或伸舌上下移動的囊性腫塊，是甲狀舌管囊腫最典型的表現——它是甲狀腺下降途中殘留的上皮所形成。\n❌ (A) 鰓裂囊腫位於頸部「側方」的胸鎖乳突肌前緣，不在正中線。\n❌ (B) 淋巴上皮囊腫多見於口底或腮腺內，體積小。\n❌ (C) 甲狀腺腫是甲狀腺本體的瀰漫性腫大，而非邊界清楚的單一囊性腫塊。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Thyroglossal duct cyst）。",
+   "fig": "img/q/113090_304_44_74.webp"
   },
   {
    "n": 75,

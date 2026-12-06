@@ -55,7 +55,8 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt1'] = {
     "竇性心律過緩（sinus bradycardia）"
    ],
    "a": 1,
-   "exp": "✅ (B) 本圖無P波，QRS波規則但速率偏慢（約40～60 bpm），且QRS波形態窄，符合交界性心律之心跳過緩（junctional bradycardia）。\n❌ (A) 心室顫動為完全雜亂無章、無可辨識QRS波的波形，本圖有清楚規則的QRS波，不符。\n❌ (C) 心房顫動的特徵是無P波且RR間隔絕對不規則，本圖節律規則，不符。\n❌ (D) 竇性心律過緩應可見正常P波且速率小於60 bpm，本圖找不到P波，故非竇性。\n📚 出處：臨床生理學與病理學－心電圖學，心律不整之判讀（junctional rhythm 特徵）"
+   "exp": "✅ (B) 本圖無P波，QRS波規則但速率偏慢（約40～60 bpm），且QRS波形態窄，符合交界性心律之心跳過緩（junctional bradycardia）。\n❌ (A) 心室顫動為完全雜亂無章、無可辨識QRS波的波形，本圖有清楚規則的QRS波，不符。\n❌ (C) 心房顫動的特徵是無P波且RR間隔絕對不規則，本圖節律規則，不符。\n❌ (D) 竇性心律過緩應可見正常P波且速率小於60 bpm，本圖找不到P波，故非竇性。\n📚 出處：臨床生理學與病理學－心電圖學，心律不整之判讀（junctional rhythm 特徵）",
+   "fig": "img/q/113090_308_11_3.webp"
   },
   {
    "n": 4,
@@ -152,7 +153,8 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt1'] = {
     "心跳速率約72 bpm",
     "心律不規律"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/113090_308_11_10.webp"
   },
   {
    "n": 11,

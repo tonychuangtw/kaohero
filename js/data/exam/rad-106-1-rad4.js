@@ -1144,7 +1144,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad4'] = {
     "不須再做其他檢查，即可做治療"
    ],
    "a": 3,
-   "exp": "✅ (D) 承上題，56歲、有高血壓史且CT已證實典型深部出血，可立即開始急性處置。是否追加影像依病況與病因線索決定。\n❌ (A) DSA用於進一步確認可疑血管病灶，本例開始治療前無須例行施作。\n❌ (B) CTA可尋找血管異常或評估血腫擴大風險，但無須等待結果才開始處置。\n❌ (C) MRA可協助釐清非典型出血病因，並非此例啟動治療的前提。\n📚 出處：[AHA/ASA自發性腦出血指引－急性影像診斷與出血病因評估](https://professional.heart.org/-/media/CPR2-Files/Private/2022-Guideline-for-the-Management-of-Patients-With-Spontaneous-Intracerebral-Hemorrhage-1.pdf#page=14)"
+   "exp": "✅ (D) 承上題，56歲、有高血壓史且CT已證實典型深部出血，可立即開始急性處置。是否追加影像依病況與病因線索決定。\n❌ (A) DSA用於進一步確認可疑血管病灶，本例開始治療前無須例行施作。\n❌ (B) CTA可尋找血管異常或評估血腫擴大風險，但無須等待結果才開始處置。\n❌ (C) MRA可協助釐清非典型出血病因，並非此例啟動治療的前提。\n📚 出處：[AHA/ASA自發性腦出血指引－急性影像診斷與出血病因評估](https://professional.heart.org/-/media/CPR2-Files/Private/2022-Guideline-for-the-Management-of-Patients-With-Spontaneous-Intracerebral-Hemorrhage-1.pdf#page=14)",
+   "fig": "img/q/106020_309_44_79.webp"
   }
  ]
 };

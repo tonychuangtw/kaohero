@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['loc-108-1-b023'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "假設關聯式資料庫中的某個表格 ENROLL 如下表所示，其第 1 列表示該表格所定義的三個屬性（attribute），而第 2-4 列為該表格中所記錄的三筆資料列（tuple）。針對該表格執行以下 SQL 查詢句：「select count(*) from ENROLL where ID = ‘B01’;」，則會輸出下列何值？ID COURSE GRADEB01 OS 65B01 PL 30B02 DB 90",
+   "q": "假設關聯式資料庫中的某個表格 ENROLL 如下表所示，其第 1 列表示該表格所定義的三個屬性（attribute），而第 2-4 列為該表格中所記錄的三筆資料列（tuple）。針對該表格執行以下 SQL 查詢句：「select count(*) from ENROLL where ID = ‘B01’;」，則會輸出下列何值？",
    "o": [
     "1",
     "2",
@@ -83,7 +83,8 @@ window.APP_EXAM_PAPERS['loc-108-1-b023'] = {
     "null"
    ],
    "a": 1,
-   "exp": "✅ (B) 表格中 ID 為 'B01' 的資料列有兩筆（OS 與 PL），count(*) 回傳 2。\n❌ (A) 1 僅計入一筆。\n❌ (C) 3 為全部資料列數。\n❌ (D) count 於無符合資料時回傳 0 而非 null。\n📚 出處：SQL；聚合函數 count。"
+   "exp": "✅ (B) 表格中 ID 為 'B01' 的資料列有兩筆（OS 與 PL），count(*) 回傳 2。\n❌ (A) 1 僅計入一筆。\n❌ (C) 3 為全部資料列數。\n❌ (D) count 於無符合資料時回傳 0 而非 null。\n📚 出處：SQL；聚合函數 count。",
+   "fig": "img/q/108190_434_2912_5.webp"
   },
   {
    "n": 6,

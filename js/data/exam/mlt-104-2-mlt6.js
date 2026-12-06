@@ -941,7 +941,8 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt6'] = {
     "皮炎芽生黴菌（Blastomyces dermatitidis）"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：粗球孢子菌（Coccidioides immitis）的絲狀菌型會產生厚壁、桶狀、交替排列的關節孢子（alternate arthroconidia），為其典型形態特徵。\n❌ (B) Paracoccidioides brasiliensis 為酵母型，呈多重出芽（steering wheel），非關節孢子。\n❌ (C) Histoplasma capsulatum 產生大型厚壁的 tuberculate macroconidia 與小型 microconidia，不是關節孢子。\n❌ (D) Blastomyces dermatitidis 為寬基出芽的酵母型，不產生交替關節孢子。\n📚 出處：臨床微生物學「Coccidioides immitis arthroconidia 形態」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Dimorphic Fungi 章節。"
+   "exp": "✅ (A) 說明：粗球孢子菌（Coccidioides immitis）的絲狀菌型會產生厚壁、桶狀、交替排列的關節孢子（alternate arthroconidia），為其典型形態特徵。\n❌ (B) Paracoccidioides brasiliensis 為酵母型，呈多重出芽（steering wheel），非關節孢子。\n❌ (C) Histoplasma capsulatum 產生大型厚壁的 tuberculate macroconidia 與小型 microconidia，不是關節孢子。\n❌ (D) Blastomyces dermatitidis 為寬基出芽的酵母型，不產生交替關節孢子。\n📚 出處：臨床微生物學「Coccidioides immitis arthroconidia 形態」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Dimorphic Fungi 章節。",
+   "fig": "img/q/104090_308_44_66.webp"
   },
   {
    "n": 67,

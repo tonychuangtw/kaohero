@@ -350,7 +350,8 @@ window.APP_EXAM_PAPERS['den-115-1-dent1'] = {
     "國際牙科聯盟命名法（FDI numbering system）46",
     "西格蒙氐命名法（Zsigmondy system）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/115020_303_0201_24.webp"
   },
   {
    "n": 25,

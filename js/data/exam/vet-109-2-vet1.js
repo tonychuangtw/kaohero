@@ -913,7 +913,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet1'] = {
     "hypoadrenocorticism",
     "hypothyroidism"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109100_314_11_64.webp"
   },
   {
    "n": 65,

@@ -280,7 +280,8 @@ window.APP_EXAM_PAPERS['den-115-2-dent2'] = {
     "根尖囊腫（radicular cyst）"
    ],
    "a": 2,
-   "exp": "✅ (C) 顎骨內多發性透亮病變、黏膜完整而無痛，切開後流出乳酪狀黏稠角質，這正是齒源性角化囊腫的典型表現——囊腔內充滿的是脫落的角化物。\n❌ (A) 造釉細胞瘤是實質性或多囊性腫瘤，穿刺抽到的是組織或血性液體，不會有乳酪狀角質。\n❌ (B) 含齒囊腫圍繞未萌發牙的牙冠、通常單發，內容物是清澈或稻草色的漿液。\n❌ (D) 根尖囊腫一定伴隨失活牙的根尖，內容為清澈液體，也不會多發於無齲齒的區域。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Odontogenic keratocyst）。"
+   "exp": "✅ (C) 顎骨內多發性透亮病變、黏膜完整而無痛，切開後流出乳酪狀黏稠角質，這正是齒源性角化囊腫的典型表現——囊腔內充滿的是脫落的角化物。\n❌ (A) 造釉細胞瘤是實質性或多囊性腫瘤，穿刺抽到的是組織或血性液體，不會有乳酪狀角質。\n❌ (B) 含齒囊腫圍繞未萌發牙的牙冠、通常單發，內容物是清澈或稻草色的漿液。\n❌ (D) 根尖囊腫一定伴隨失活牙的根尖，內容為清澈液體，也不會多發於無齲齒的區域。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Odontogenic keratocyst）。",
+   "fig": "img/q/115090_303_0302_19.webp"
   },
   {
    "n": 20,
@@ -336,7 +337,8 @@ window.APP_EXAM_PAPERS['den-115-2-dent2'] = {
     "白色海綿狀痣（white sponge nevus）"
    ],
    "a": 0,
-   "exp": "✅ (A) 年輕患者、沒有菸酒檳榔、雙側頰黏膜與唇同時出現擦不掉的粗糙白斑，加上切片顯示上皮內角化不良細胞被鄰近細胞包住形成「細胞內細胞（cell-within-a-cell）」的外觀，正是遺傳性良性上皮內角化不良的特徵，患者常合併眼結膜的膠樣斑塊。\n❌ (B) 白水腫是半透明的乳白薄膜，把黏膜拉開時會消失，不會是擦不掉的粗糙斑塊。\n❌ (C) 增殖性疣狀白斑好發於年長（尤其女性）患者，病灶多年逐步蔓延並具高度惡性轉化率，不符合此病例。\n❌ (D) 白色海綿狀痣雖然也是遺傳性雙側白斑，但鏡下是棘層肥厚合併明顯的細胞內水腫，沒有上皮內角化不良細胞。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Hereditary benign intraepithelial dyskeratosis、White sponge nevus）。"
+   "exp": "✅ (A) 年輕患者、沒有菸酒檳榔、雙側頰黏膜與唇同時出現擦不掉的粗糙白斑，加上切片顯示上皮內角化不良細胞被鄰近細胞包住形成「細胞內細胞（cell-within-a-cell）」的外觀，正是遺傳性良性上皮內角化不良的特徵，患者常合併眼結膜的膠樣斑塊。\n❌ (B) 白水腫是半透明的乳白薄膜，把黏膜拉開時會消失，不會是擦不掉的粗糙斑塊。\n❌ (C) 增殖性疣狀白斑好發於年長（尤其女性）患者，病灶多年逐步蔓延並具高度惡性轉化率，不符合此病例。\n❌ (D) 白色海綿狀痣雖然也是遺傳性雙側白斑，但鏡下是棘層肥厚合併明顯的細胞內水腫，沒有上皮內角化不良細胞。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Hereditary benign intraepithelial dyskeratosis、White sponge nevus）。",
+   "fig": "img/q/115090_303_0302_23.webp"
   },
   {
    "n": 24,

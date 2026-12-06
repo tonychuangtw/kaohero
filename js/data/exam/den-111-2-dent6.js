@@ -97,7 +97,8 @@ window.APP_EXAM_PAPERS['den-111-2-dent6'] = {
     "55拔除，等16萌出再放入矯正裝置，將16向遠心端移動（distal movement）"
    ],
    "a": 1,
-   "exp": "✅ (B) 第一大臼齒已萌出一部分、第二乳臼齒只有輕微吸收——這是可逆型的異位萌發，用黃銅線（或分牙彈簧）卡在兩牙之間把大臼齒往遠心推開即可，既簡單又保住了乳牙這個天然的空間維持器。\n❌ (A) 已經卡住並造成吸收，繼續觀察只會讓吸收加重。\n❌ (C) 往近心移動會讓卡住的情況更嚴重。\n❌ (D) 貿然拔除第二乳臼齒會喪失空間維持器，日後空間不足。\n📚 出處：Proffit, Contemporary Orthodontics, 6th ed.（Ectopic eruption of first molars）。"
+   "exp": "✅ (B) 第一大臼齒已萌出一部分、第二乳臼齒只有輕微吸收——這是可逆型的異位萌發，用黃銅線（或分牙彈簧）卡在兩牙之間把大臼齒往遠心推開即可，既簡單又保住了乳牙這個天然的空間維持器。\n❌ (A) 已經卡住並造成吸收，繼續觀察只會讓吸收加重。\n❌ (C) 往近心移動會讓卡住的情況更嚴重。\n❌ (D) 貿然拔除第二乳臼齒會喪失空間維持器，日後空間不足。\n📚 出處：Proffit, Contemporary Orthodontics, 6th ed.（Ectopic eruption of first molars）。",
+   "fig": "img/q/111100_304_66_6.webp"
   },
   {
    "n": 7,

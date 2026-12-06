@@ -404,7 +404,8 @@ window.APP_EXAM_PAPERS['ot-106-1-ot1'] = {
     "需要戴凸透鏡矯正",
     "此時睫狀肌（ciliary muscle）舒張，晶狀體變扁"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106020_312_11_28.webp"
   },
   {
    "n": 29,

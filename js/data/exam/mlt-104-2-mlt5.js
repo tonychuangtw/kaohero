@@ -561,7 +561,8 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt5'] = {
     "WBC"
    ],
    "a": 1,
-   "exp": "✅ (B) 偏光顯微鏡下呈現Maltese cross為橢圓脂肪體（oval fat body）之特徵，其內含膽固醇酯呈雙折射。\n❌ (A) 細胞圓柱體不具雙折射，不會呈Maltese cross。\n❌ (C) 蠟狀圓柱體為蠟樣物質，無雙折射現象。\n❌ (D) 白血球無雙折射，不會有此表現。\n📚 出處：臨床鏡檢學尿沉渣章節（脂肪尿與oval fat body之偏光特徵）"
+   "exp": "✅ (B) 偏光顯微鏡下呈現Maltese cross為橢圓脂肪體（oval fat body）之特徵，其內含膽固醇酯呈雙折射。\n❌ (A) 細胞圓柱體不具雙折射，不會呈Maltese cross。\n❌ (C) 蠟狀圓柱體為蠟樣物質，無雙折射現象。\n❌ (D) 白血球無雙折射，不會有此表現。\n📚 出處：臨床鏡檢學尿沉渣章節（脂肪尿與oval fat body之偏光特徵）",
+   "fig": "img/q/104090_308_33_39.webp"
   },
   {
    "n": 40,
@@ -575,7 +576,8 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt5'] = {
     "squamous epithelial cell"
    ],
    "a": 2,
-   "exp": "✅ (C) Oval fat body源自腎小管上皮細胞吸收脂質後變性，故其來源為腎小管上皮細胞。\n❌ (A) 白血球不含脂質，不會形成oval fat body。\n❌ (B) 過渡上皮細胞來自泌尿道，非oval fat body來源。\n❌ (D) 鱗狀上皮細胞來自外生殖道，非oval fat body來源。\n📚 出處：臨床鏡檢學尿沉渣章節（oval fat body之來源與脂肪性腎病變）"
+   "exp": "✅ (C) Oval fat body源自腎小管上皮細胞吸收脂質後變性，故其來源為腎小管上皮細胞。\n❌ (A) 白血球不含脂質，不會形成oval fat body。\n❌ (B) 過渡上皮細胞來自泌尿道，非oval fat body來源。\n❌ (D) 鱗狀上皮細胞來自外生殖道，非oval fat body來源。\n📚 出處：臨床鏡檢學尿沉渣章節（oval fat body之來源與脂肪性腎病變）",
+   "fig": "img/q/104090_308_33_39.webp"
   },
   {
    "n": 41,

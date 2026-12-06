@@ -81,7 +81,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad5'] = {
     "10",
     "12"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115090_309_0604_5.webp"
   },
   {
    "n": 6,
@@ -329,7 +330,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad5'] = {
     "百分深度劑量（PDD）",
     "回散射因子（BSF）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115090_309_0604_23.webp"
   },
   {
    "n": 24,

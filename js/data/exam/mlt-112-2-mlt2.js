@@ -406,7 +406,8 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
     "Myelodysplastic syndrome"
    ],
    "a": 2,
-   "exp": "✅ (C) 周邊血液抹片見富含針狀包涵體（Auer rods）的異常白血球，合併嚴重貧血、血小板低下及 DIC，為急性前骨髓性白血病（APL, AML-M3）之典型表現，常伴 t(15;17)。\n❌ (A) ALL 屬淋巴性，不會出現 Auer rods。\n❌ (B) Acute monocytic leukemia 可見 Auer rods 但臨床表現與 DIC 之典型組合不及 APL。\n❌ (D) MDS 為骨髓分化不良，非以 Auer rods 及 DIC 為主要表現。\n📚 出處：急性前骨髓性白血病（APL）之 Auer rods 與 DIC；WHO/FAB AML 分類。"
+   "exp": "✅ (C) 周邊血液抹片見富含針狀包涵體（Auer rods）的異常白血球，合併嚴重貧血、血小板低下及 DIC，為急性前骨髓性白血病（APL, AML-M3）之典型表現，常伴 t(15;17)。\n❌ (A) ALL 屬淋巴性，不會出現 Auer rods。\n❌ (B) Acute monocytic leukemia 可見 Auer rods 但臨床表現與 DIC 之典型組合不及 APL。\n❌ (D) MDS 為骨髓分化不良，非以 Auer rods 及 DIC 為主要表現。\n📚 出處：急性前骨髓性白血病（APL）之 Auer rods 與 DIC；WHO/FAB AML 分類。",
+   "fig": "img/q/112100_308_22_28.webp"
   },
   {
    "n": 29,
@@ -448,7 +449,8 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
     "Chronic lymphocytic leukemia"
    ],
    "a": 2,
-   "exp": "✅ (C) 病人 69% blast、骨髓 96% blast，MPO 陰性，流式細胞 CD34/CD19/CD10/CD22/CD79a 高度陽性（98%），cyt-MPO 陰性，符合 precursor-B ALL 之免疫表現型（B 系標記陽性、髓系標記陰性）。\n❌ (A) Acute myeloblastic leukemia 會有 MPO 或髓系標記（CD13/CD33）陽性，本例不符。\n❌ (B) Acute myelomonocytic leukemia 具單核球系特徵，本例無。\n❌ (D) CLL 為成熟 B 細胞疾病，多見於老年人，不會出現大量 blast。\n📚 出處：WHO B-lymphoblastic leukemia 免疫分型；B 系標記 CD19/CD22/CD79a 陽性、cyt-MPO 陰性。"
+   "exp": "✅ (C) 病人 69% blast、骨髓 96% blast，MPO 陰性，流式細胞 CD34/CD19/CD10/CD22/CD79a 高度陽性（98%），cyt-MPO 陰性，符合 precursor-B ALL 之免疫表現型（B 系標記陽性、髓系標記陰性）。\n❌ (A) Acute myeloblastic leukemia 會有 MPO 或髓系標記（CD13/CD33）陽性，本例不符。\n❌ (B) Acute myelomonocytic leukemia 具單核球系特徵，本例無。\n❌ (D) CLL 為成熟 B 細胞疾病，多見於老年人，不會出現大量 blast。\n📚 出處：WHO B-lymphoblastic leukemia 免疫分型；B 系標記 CD19/CD22/CD79a 陽性、cyt-MPO 陰性。",
+   "fig": "img/q/112100_308_22_31.webp"
   },
   {
    "n": 32,
@@ -589,7 +591,8 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
     "骨髓增生性疾病"
    ],
    "a": 0,
-   "exp": "✅ (A) 70 歲老人出現意識不清（高血鈣）、貧血、腎功能不良，即典型 CRAB 表現；骨髓抹片見大量瘤細胞，最可能為多發性骨髓瘤。\n❌ (B) 慢性淋巴球性血癌好發於老年人但多見淋巴球增多，不產生單株免疫球蛋白造成的高血鈣與腎衰竭。\n❌ (C) T 細胞淋巴癌以淋巴結腫大、皮膚或縱隔病灶為主，非此三聯表現。\n❌ (D) 骨髓增生性疾病如 CML、PV 等會有血球增多，非高血鈣與骨破壞為主的表現。\n📚 出處：WHO 造血與淋巴腫瘤分類；多發性骨髓瘤診斷標準（CRAB）與骨髓抹片特徵。"
+   "exp": "✅ (A) 70 歲老人出現意識不清（高血鈣）、貧血、腎功能不良，即典型 CRAB 表現；骨髓抹片見大量瘤細胞，最可能為多發性骨髓瘤。\n❌ (B) 慢性淋巴球性血癌好發於老年人但多見淋巴球增多，不產生單株免疫球蛋白造成的高血鈣與腎衰竭。\n❌ (C) T 細胞淋巴癌以淋巴結腫大、皮膚或縱隔病灶為主，非此三聯表現。\n❌ (D) 骨髓增生性疾病如 CML、PV 等會有血球增多，非高血鈣與骨破壞為主的表現。\n📚 出處：WHO 造血與淋巴腫瘤分類；多發性骨髓瘤診斷標準（CRAB）與骨髓抹片特徵。",
+   "fig": "img/q/112100_308_22_41.webp"
   },
   {
    "n": 42,
@@ -701,7 +704,8 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
     "Thrombomodulin，protein S"
    ],
    "a": 1,
-   "exp": "✅ (B) Protein C 活化需 thrombin 與內皮細胞表面 thrombomodulin 結合，thrombomodulin 作為輔因子改變 thrombin 受質特異性，使 thrombin 活化 protein C。故①為 thrombomodulin、②為 thrombin。\n❌ (A) Factor V 為 APC 的受質而非輔因子，且 thrombin 本身需 thrombomodulin 才能有效活化 PC。\n❌ (C) Factor VIII 為受質，factor Xa 不直接活化 protein C。\n❌ (D) Protein S 為 APC 的輔因子，作用於活化後階段，非活化反應的酵素。\n📚 出處：Williams Hematology 抗凝血系統；thrombomodulin-thrombin 活化 protein C 機轉。"
+   "exp": "✅ (B) Protein C 活化需 thrombin 與內皮細胞表面 thrombomodulin 結合，thrombomodulin 作為輔因子改變 thrombin 受質特異性，使 thrombin 活化 protein C。故①為 thrombomodulin、②為 thrombin。\n❌ (A) Factor V 為 APC 的受質而非輔因子，且 thrombin 本身需 thrombomodulin 才能有效活化 PC。\n❌ (C) Factor VIII 為受質，factor Xa 不直接活化 protein C。\n❌ (D) Protein S 為 APC 的輔因子，作用於活化後階段，非活化反應的酵素。\n📚 出處：Williams Hematology 抗凝血系統；thrombomodulin-thrombin 活化 protein C 機轉。",
+   "fig": "img/q/112100_308_22_49.webp"
   },
   {
    "n": 50,
@@ -925,7 +929,8 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
     "有多種IgG溫型抗體及IgM冷型抗體"
    ],
    "a": 3,
-   "exp": "✅ (D) IS 有反應、37°C 及 AHG 亦有反應，表示同時存在冷型（IgM，常為室溫反應）與溫型（IgG）抗體；Auto 陰性排除自體抗體，故為多種 IgG 溫型抗體加 IgM 冷型抗體。\n❌ (A) 只有 IgM 溫型抗體與結果不符，因 37°C、AHG 均呈陽性。\n❌ (B) 兩種 Cell 反應型態並非典型冷型抗體，且溫型抗體存於 IgG，不應稱 IgG 冷型。\n❌ (C) 只有 IgG 溫型抗體無法解釋 IS 明顯陽性（IS 主要偵測 IgM）。\n📚 出處：AABB Technical Manual 抗體篩檢與鑑定章節；IS／37°C／AHG 各相反應之意義。"
+   "exp": "✅ (D) IS 有反應、37°C 及 AHG 亦有反應，表示同時存在冷型（IgM，常為室溫反應）與溫型（IgG）抗體；Auto 陰性排除自體抗體，故為多種 IgG 溫型抗體加 IgM 冷型抗體。\n❌ (A) 只有 IgM 溫型抗體與結果不符，因 37°C、AHG 均呈陽性。\n❌ (B) 兩種 Cell 反應型態並非典型冷型抗體，且溫型抗體存於 IgG，不應稱 IgG 冷型。\n❌ (C) 只有 IgG 溫型抗體無法解釋 IS 明顯陽性（IS 主要偵測 IgM）。\n📚 出處：AABB Technical Manual 抗體篩檢與鑑定章節；IS／37°C／AHG 各相反應之意義。",
+   "fig": "img/q/112100_308_22_65.webp"
   },
   {
    "n": 66,

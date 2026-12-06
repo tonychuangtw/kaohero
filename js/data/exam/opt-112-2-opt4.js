@@ -681,12 +681,14 @@ window.APP_EXAM_PAPERS['opt-112-2-opt4'] = {
    "type": "single",
    "q": "下列何種雙光（bifocal）鏡片設計最能減低影像跳躍（image jump）的副作用？",
    "o": [
-    "A.",
-    "B.",
-    "C.",
-    "D."
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/112110_109_0904_48.webp",
+   "needfig": true
   },
   {
    "n": 49,

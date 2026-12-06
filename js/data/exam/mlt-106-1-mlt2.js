@@ -1081,7 +1081,8 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
     "May-Hegglin anomaly cell"
    ],
    "a": 0,
-   "exp": "✅ (A) faggot cell 為急性前骨髓性白血病（APL）細胞質內含多量 Auer rods 聚集，狀如捆柴（faggot），箭頭所指即此特徵。\n❌ (B) smudge cell 是抹片上被壓碎的淋巴球核，常見於 CLL，無棒狀內涵物。\n❌ (C) Chédiak-Higashi syndrome 細胞質內為巨大嗜天青顆粒，非棒狀物。\n❌ (D) May-Hegglin anomaly 為白血球內類 Döhle 小體，非 Auer rods 捆狀聚集。\n📚 出處：Williams Hematology，Acute Promyelocytic Leukemia；faggot cell 與 Auer rods。"
+   "exp": "✅ (A) faggot cell 為急性前骨髓性白血病（APL）細胞質內含多量 Auer rods 聚集，狀如捆柴（faggot），箭頭所指即此特徵。\n❌ (B) smudge cell 是抹片上被壓碎的淋巴球核，常見於 CLL，無棒狀內涵物。\n❌ (C) Chédiak-Higashi syndrome 細胞質內為巨大嗜天青顆粒，非棒狀物。\n❌ (D) May-Hegglin anomaly 為白血球內類 Döhle 小體，非 Auer rods 捆狀聚集。\n📚 出處：Williams Hematology，Acute Promyelocytic Leukemia；faggot cell 與 Auer rods。",
+   "fig": "img/q/106020_308_22_76.webp"
   },
   {
    "n": 77,
@@ -1095,7 +1096,8 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
     "acute lymphoblastic leukemia"
    ],
    "a": 1,
-   "exp": "✅ (B) faggot cell（多量 Auer rods 聚集）是急性前骨髓性白血病（APL，AML-M3）的典型特徵，常伴 t(15;17) 與 DIC。\n❌ (A) myelodysplastic syndrome 可見分化異常但非 faggot cell 典型表現。\n❌ (C) acute monoblastic leukemia 以單核球系細胞為主，無 faggot cell 特徵。\n❌ (D) acute lymphoblastic leukemia 為淋巴芽細胞，不會有 Auer rods。\n📚 出處：Williams Hematology／WHO 分類，Acute Promyelocytic Leukemia 形態特徵。"
+   "exp": "✅ (B) faggot cell（多量 Auer rods 聚集）是急性前骨髓性白血病（APL，AML-M3）的典型特徵，常伴 t(15;17) 與 DIC。\n❌ (A) myelodysplastic syndrome 可見分化異常但非 faggot cell 典型表現。\n❌ (C) acute monoblastic leukemia 以單核球系細胞為主，無 faggot cell 特徵。\n❌ (D) acute lymphoblastic leukemia 為淋巴芽細胞，不會有 Auer rods。\n📚 出處：Williams Hematology／WHO 分類，Acute Promyelocytic Leukemia 形態特徵。",
+   "fig": "img/q/106020_308_22_76.webp"
   },
   {
    "n": 78,
@@ -1109,7 +1111,8 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
     "②⑤"
    ],
    "a": 0,
-   "exp": "✅ (A) 病人 75 歲、WBC 高達 150,000/µL 且血小板偏低，血液抹片最可能為慢性淋巴性白血病（CLL）或淋巴增生疾病，可見淋巴球增多（lymphocytosis）與增加的笑裂細胞（smudge cells），並可見前淋巴球（prolymphocytes），故①②③正確。\n❌ (B) ①正確但④Reed-Sternberg cells 見於何杰金氏淋巴瘤，非本例 CLL 之抹片特徵，故組合有誤。\n❌ (C) ④Reed-Sternberg cells 與⑤Faggot cells（見於急性前骨髓性白血病）皆非本病表現，兩者皆錯。\n❌ (D) ②笑裂細胞可見，但⑤Faggot cells 屬 APL 特徵，不應選入。\n📚 出處：Williams Hematology 慢性淋巴性白血病章節；CLL 周邊血液抹片特徵（lymphocytosis、smudge cells、prolymphocytes）。"
+   "exp": "✅ (A) 病人 75 歲、WBC 高達 150,000/µL 且血小板偏低，血液抹片最可能為慢性淋巴性白血病（CLL）或淋巴增生疾病，可見淋巴球增多（lymphocytosis）與增加的笑裂細胞（smudge cells），並可見前淋巴球（prolymphocytes），故①②③正確。\n❌ (B) ①正確但④Reed-Sternberg cells 見於何杰金氏淋巴瘤，非本例 CLL 之抹片特徵，故組合有誤。\n❌ (C) ④Reed-Sternberg cells 與⑤Faggot cells（見於急性前骨髓性白血病）皆非本病表現，兩者皆錯。\n❌ (D) ②笑裂細胞可見，但⑤Faggot cells 屬 APL 特徵，不應選入。\n📚 出處：Williams Hematology 慢性淋巴性白血病章節；CLL 周邊血液抹片特徵（lymphocytosis、smudge cells、prolymphocytes）。",
+   "fig": "img/q/106020_308_22_78.webp"
   },
   {
    "n": 79,
@@ -1123,7 +1126,8 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
     "CD5(－)、CD19(－)、CD23(－)、FMC7(＋)、KAPPA(－)、LAMBDA(＋)"
    ],
    "a": 1,
-   "exp": "✅ (B) CLL 的 flow immunophenotyping 典型為 CD5(＋)、CD19(＋)、CD23(＋)、FMC7(－)，且呈單一輕鏈限制（本例 KAPPA＋、LAMBDA－），故選 B。\n❌ (A) CD5(－)、CD23(－)、FMC7(＋) 較符合邊緣區淋巴瘤或毛細胞白血病，非 CLL。\n❌ (C) 輕鏈雙陰性不符 B 細胞腫瘤表現，且 CD5 應為陽性。\n❌ (D) CD19(－) 表示非 B 細胞，與 CLL 不符。\n📚 出處：WHO 分類／流式細胞術，CLL 免疫表型：CD5＋、CD19＋、CD23＋、FMC7－。"
+   "exp": "✅ (B) CLL 的 flow immunophenotyping 典型為 CD5(＋)、CD19(＋)、CD23(＋)、FMC7(－)，且呈單一輕鏈限制（本例 KAPPA＋、LAMBDA－），故選 B。\n❌ (A) CD5(－)、CD23(－)、FMC7(＋) 較符合邊緣區淋巴瘤或毛細胞白血病，非 CLL。\n❌ (C) 輕鏈雙陰性不符 B 細胞腫瘤表現，且 CD5 應為陽性。\n❌ (D) CD19(－) 表示非 B 細胞，與 CLL 不符。\n📚 出處：WHO 分類／流式細胞術，CLL 免疫表型：CD5＋、CD19＋、CD23＋、FMC7－。",
+   "fig": "img/q/106020_308_22_79.webp"
   },
   {
    "n": 80,
@@ -1137,7 +1141,8 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
     "plasma cell leukemia"
    ],
    "a": 0,
-   "exp": "✅ (A) 綜合高齡、淋巴球顯著增多、smudge cells、prolymphocytes 及 CD5＋CD23＋FMC7－的 B 細胞單株增生的免疫表型，最符合慢性淋巴性白血病（CLL）。\n❌ (B) T-ALL 為 T 細胞標記且見於兒童／年輕人的急性白血病，不符。\n❌ (C) multiple myeloma 為漿細胞腫瘤，CD19 陰性、CD38／CD138 陽性，且以骨病變、M protein 為主。\n❌ (D) plasma cell leukemia 為周邊血漿細胞增多，免疫表型與病程均與本例不符。\n📚 出處：WHO 分類／Williams Hematology，Chronic Lymphocytic Leukemia 診斷與免疫表型。"
+   "exp": "✅ (A) 綜合高齡、淋巴球顯著增多、smudge cells、prolymphocytes 及 CD5＋CD23＋FMC7－的 B 細胞單株增生的免疫表型，最符合慢性淋巴性白血病（CLL）。\n❌ (B) T-ALL 為 T 細胞標記且見於兒童／年輕人的急性白血病，不符。\n❌ (C) multiple myeloma 為漿細胞腫瘤，CD19 陰性、CD38／CD138 陽性，且以骨病變、M protein 為主。\n❌ (D) plasma cell leukemia 為周邊血漿細胞增多，免疫表型與病程均與本例不符。\n📚 出處：WHO 分類／Williams Hematology，Chronic Lymphocytic Leukemia 診斷與免疫表型。",
+   "fig": "img/q/106020_308_22_79.webp"
   }
  ]
 };

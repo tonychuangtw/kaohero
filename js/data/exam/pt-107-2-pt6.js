@@ -251,7 +251,8 @@ window.APP_EXAM_PAPERS['pt-107-2-pt6'] = {
     "三聯律心室早期收縮（trigeminy VPC）",
     "心室早期收縮（VPC）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107100_311_66_17.webp"
   },
   {
    "n": 18,

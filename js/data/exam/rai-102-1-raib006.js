@@ -255,7 +255,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raib006'] = {
     "是二元樹（binary tree）且是歪斜樹（skewed tree）",
     "是完滿二元樹（full binary tree）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102080_810_1411_17.webp"
   },
   {
    "n": 18,
@@ -505,7 +506,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raib006'] = {
     "A（學號、姓名）、B（姓名、主修）",
     "A（學號、主修）、B（主修、學號）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102080_810_1411_35.webp"
   },
   {
    "n": 36,

@@ -862,7 +862,8 @@ window.APP_EXAM_PAPERS['pha-109-2-ph1'] = {
     "利尿",
     "制酸"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109100_305_11_60.webp"
   },
   {
    "n": 61,
@@ -1051,7 +1052,8 @@ window.APP_EXAM_PAPERS['pha-109-2-ph1'] = {
     "doripenem"
    ],
    "a": 0,
-   "exp": "✅ (A) imipenem 的 C-1 位缺少 β-甲基，容易被腎小管刷狀緣的 dehydropeptidase-1 水解，因此必須與抑制劑 cilastatin 併用。\n❌ (B) meropenem 具 1β-甲基，對 DHP-1 安定，可單獨使用。\n❌ (C) ertapenem 同樣具 1β-甲基，不需併用 cilastatin。\n❌ (D) doripenem 亦有 1β-甲基保護。\n📚 出處：Foye's Principles of Medicinal Chemistry，Carbapenems 構效關係"
+   "exp": "✅ (A) imipenem 的 C-1 位缺少 β-甲基，容易被腎小管刷狀緣的 dehydropeptidase-1 水解，因此必須與抑制劑 cilastatin 併用。\n❌ (B) meropenem 具 1β-甲基，對 DHP-1 安定，可單獨使用。\n❌ (C) ertapenem 同樣具 1β-甲基，不需併用 cilastatin。\n❌ (D) doripenem 亦有 1β-甲基保護。\n📚 出處：Foye's Principles of Medicinal Chemistry，Carbapenems 構效關係",
+   "fig": "img/q/109100_305_11_73.webp"
   },
   {
    "n": 74,

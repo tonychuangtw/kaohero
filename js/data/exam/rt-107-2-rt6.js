@@ -925,7 +925,8 @@ window.APP_EXAM_PAPERS['rt-107-2-rt6'] = {
     "混合性呼吸中止症",
     "呼吸低下（hypopnea）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107100_313_66_66.webp"
   },
   {
    "n": 67,

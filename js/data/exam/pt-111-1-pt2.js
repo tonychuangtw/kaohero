@@ -685,7 +685,8 @@ window.APP_EXAM_PAPERS['pt-111-1-pt2'] = {
     "Kiper, 2011；個案數最多",
     "Subramanian, 2013；變異數最大"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/111020_311_55_47.webp"
   },
   {
    "n": 49,

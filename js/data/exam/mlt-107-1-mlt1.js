@@ -82,7 +82,8 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt1'] = {
     "第三度房室間傳導阻斷",
     "2：1房室間傳導阻斷"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/107020_308_11_5.webp"
   },
   {
    "n": 6,
@@ -95,7 +96,8 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt1'] = {
     "心室性期外收縮（ventricular extrasystole）",
     "心室性頻脈（ventricular tachycardia）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107020_308_11_6.webp"
   },
   {
    "n": 7,
@@ -108,7 +110,8 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt1'] = {
     "左心室肥大（left ventricular hypertrophy）",
     "前壁心肌梗塞（anterior wall myocardial infarction）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107020_308_11_7.webp"
   },
   {
    "n": 8,
@@ -233,7 +236,8 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt1'] = {
     "70",
     "80"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107020_308_11_16.webp"
   },
   {
    "n": 17,
@@ -246,7 +250,8 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt1'] = {
     "心房撲動（atrial flutter）",
     "心室頻脈（ventricular tachycardia）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107020_308_11_17.webp"
   },
   {
    "n": 18,
@@ -324,10 +329,10 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt1'] = {
    "type": "single",
    "q": "在血液氣體分析中以Clark電極之電流計（amperometer）測得電流量，可獲得下列何種測定值？",
    "o": [
-    "A.",
-    "B.",
-    "C.pH",
-    "D.HCO3-"
+    "PO₂",
+    "PCO₂",
+    "pH",
+    "HCO₃⁻"
    ],
    "a": 0,
    "exp": "✅ (A) Clark 電極屬極譜式（polarographic）氧電極，以電流計測定氧氣在陰極還原所產生的電流，電流量與血中氧分壓（PaO2）成正比，故可得 A（氧分壓）。\n❌ (B) 選項 B 無法對應 Clark 電極之測定項目。\n❌ (C) pH 是以 pH 電極（玻璃電極）配合參考電極測定，非 Clark 電極。\n❌ (D) HCO3- 是由實測之 pH 與 PCO2 經 Henderson-Hasselbalch 公式計算而得，非直接以電流計測定。\n📚 出處：臨床生理學－血液氣體分析，Clark 氧電極與 Severinghaus 二氧化碳電極原理"

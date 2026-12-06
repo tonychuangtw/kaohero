@@ -853,7 +853,8 @@ window.APP_EXAM_PAPERS['pt-108-2-pt2'] = {
     "給與阿斯匹靈（aspirin）治療",
     "給與抗心律不整藥物（antiarrhythmic agents）治療"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108100_311_22_60.webp"
   },
   {
    "n": 61,
@@ -1103,7 +1104,8 @@ window.APP_EXAM_PAPERS['pt-108-2-pt2'] = {
     "年齡、組別、糖尿病",
     "年齡、糖尿病"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108100_311_22_78.webp"
   },
   {
    "n": 79,

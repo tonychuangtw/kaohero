@@ -83,7 +83,8 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt2'] = {
     "Pappenheimer body"
    ],
    "a": 2,
-   "exp": "✅ (C) Howell-Jolly body 為單一、圓形、深紫藍色、位於紅血球邊緣的核殘餘物，常見於脾切除或脾功能低下。圖示箭號所指符合此形態特徵。\n❌ (A) Heinz body 為變性血色素沉積，需以 supravital stain（如 crystal violet）才可見，Liu's stain 下通常呈不規則小突起或不明顯。\n❌ (B) Basophilic stippling 呈多發細小嗜鹼性顆粒散布於紅血球內，非單一圓形包涵體。\n❌ (D) Pappenheimer body 為含鐵顆粒，多位於紅血球周邊且常成堆，需鐵染色確認。\n📚 出處：Wintrobe's Clinical Hematology 血液抹片形態學章節；Howell-Jolly body 特徵。"
+   "exp": "✅ (C) Howell-Jolly body 為單一、圓形、深紫藍色、位於紅血球邊緣的核殘餘物，常見於脾切除或脾功能低下。圖示箭號所指符合此形態特徵。\n❌ (A) Heinz body 為變性血色素沉積，需以 supravital stain（如 crystal violet）才可見，Liu's stain 下通常呈不規則小突起或不明顯。\n❌ (B) Basophilic stippling 呈多發細小嗜鹼性顆粒散布於紅血球內，非單一圓形包涵體。\n❌ (D) Pappenheimer body 為含鐵顆粒，多位於紅血球周邊且常成堆，需鐵染色確認。\n📚 出處：Wintrobe's Clinical Hematology 血液抹片形態學章節；Howell-Jolly body 特徵。",
+   "fig": "img/q/112020_308_22_5.webp"
   },
   {
    "n": 6,
@@ -125,7 +126,8 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt2'] = {
     "紅血球平均大小（MCV）下降"
    ],
    "a": 2,
-   "exp": "✅ (C) 慢性腸道出血造成缺鐵性貧血，屬造血原料不足，骨髓無法有效代償生成紅血球，故網狀紅血球不會上升，與抹片的小球低色性結果最不相關。\n❌ (A) 缺鐵使血色素合成不足，MCHC 下降，與抹片低色性一致。\n❌ (B) 每個紅血球血色素量減少，MCH 下降。\n❌ (D) 缺鐵時紅血球變小，MCV 下降，抹片呈小球性。\n📚 出處：Wintrobe's Clinical Hematology 缺鐵性貧血章節；網狀紅血球反應與鐵質供應。"
+   "exp": "✅ (C) 慢性腸道出血造成缺鐵性貧血，屬造血原料不足，骨髓無法有效代償生成紅血球，故網狀紅血球不會上升，與抹片的小球低色性結果最不相關。\n❌ (A) 缺鐵使血色素合成不足，MCHC 下降，與抹片低色性一致。\n❌ (B) 每個紅血球血色素量減少，MCH 下降。\n❌ (D) 缺鐵時紅血球變小，MCV 下降，抹片呈小球性。\n📚 出處：Wintrobe's Clinical Hematology 缺鐵性貧血章節；網狀紅血球反應與鐵質供應。",
+   "fig": "img/q/112020_308_22_8.webp"
   },
   {
    "n": 9,
@@ -533,7 +535,8 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt2'] = {
     "Dysplastic rods"
    ],
    "a": 2,
-   "exp": "✅ (C) 箭號所指細胞質內針狀（短棒狀）小體為 Auer rods，由嗜天青顆粒融合而成的 MPO 陽性棒狀結構，出現於骨髓性芽細胞，支持 AML（尤其急性前髓細胞白血病）診斷。\n❌ (A) Eosinophilic rods 非標準髓系細胞結構名稱。\n❌ (B) Basophilic rods 亦非骨髓抹片所見的典型構造。\n❌ (D) Dysplastic rods 非既有病理名稱，為干擾選項。\n📚 出處：Sakamoto's Hematology 急性白血病型態章節；Auer rods 與 AML。"
+   "exp": "✅ (C) 箭號所指細胞質內針狀（短棒狀）小體為 Auer rods，由嗜天青顆粒融合而成的 MPO 陽性棒狀結構，出現於骨髓性芽細胞，支持 AML（尤其急性前髓細胞白血病）診斷。\n❌ (A) Eosinophilic rods 非標準髓系細胞結構名稱。\n❌ (B) Basophilic rods 亦非骨髓抹片所見的典型構造。\n❌ (D) Dysplastic rods 非既有病理名稱，為干擾選項。\n📚 出處：Sakamoto's Hematology 急性白血病型態章節；Auer rods 與 AML。",
+   "fig": "img/q/112020_308_22_37.webp"
   },
   {
    "n": 38,
@@ -547,7 +550,8 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt2'] = {
     "AML"
    ],
    "a": 1,
-   "exp": "✅ (B) 依 WHO 分類，MDS 伴芽細胞增多（MDS-EB）以骨髓芽細胞 5～9% 為 EB-1、10～19% 為 EB-2；本例骨髓芽細胞約 10%，故歸為 MDS-EB-2。\n❌ (A) MDS-EB-1 的骨髓芽細胞為 5～9%，本例超過此範圍。\n❌ (C) MDS-RS-MLD 指環狀鐵芽細胞增多之低芽細胞型，不適用於芽細胞 10% 者。\n❌ (D) AML 需骨髓芽細胞 ≥20%，本例未達此門檻。\n📚 出處：WHO 造血與淋巴腫瘤分類；MDS-EB 芽細胞比例 5～9%（EB-1）、10～19%（EB-2）。"
+   "exp": "✅ (B) 依 WHO 分類，MDS 伴芽細胞增多（MDS-EB）以骨髓芽細胞 5～9% 為 EB-1、10～19% 為 EB-2；本例骨髓芽細胞約 10%，故歸為 MDS-EB-2。\n❌ (A) MDS-EB-1 的骨髓芽細胞為 5～9%，本例超過此範圍。\n❌ (C) MDS-RS-MLD 指環狀鐵芽細胞增多之低芽細胞型，不適用於芽細胞 10% 者。\n❌ (D) AML 需骨髓芽細胞 ≥20%，本例未達此門檻。\n📚 出處：WHO 造血與淋巴腫瘤分類；MDS-EB 芽細胞比例 5～9%（EB-1）、10～19%（EB-2）。",
+   "fig": "img/q/112020_308_22_37.webp"
   },
   {
    "n": 39,
@@ -826,7 +830,8 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt2'] = {
     "Type 2B VWD",
     "Type 3 VWD"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112020_308_22_58.webp"
   },
   {
    "n": 59,

@@ -336,7 +336,8 @@ window.APP_EXAM_PAPERS['den-104-1-dent2'] = {
     "大腦鐮鈣化（calcification of falx cerebri）"
    ],
    "a": 2,
-   "exp": "✅ (C) 牛奶咖啡斑是神經纖維瘤病與 McCune-Albright 症候群的表現，不會出現在此病例（多發性齒源性角化囊腫指向戈林症候群）。\n❌ (A) 會看到。多發性齒源性角化囊腫是戈林症候群的核心表現。\n❌ (B) 會看到。多發性皮膚基底細胞癌。\n❌ (D) 會看到。大腦鐮鈣化是其診斷條件之一。\n📚 出處：Neville, Oral and Maxillofacial Pathology，戈林症候群章節"
+   "exp": "✅ (C) 牛奶咖啡斑是神經纖維瘤病與 McCune-Albright 症候群的表現，不會出現在此病例（多發性齒源性角化囊腫指向戈林症候群）。\n❌ (A) 會看到。多發性齒源性角化囊腫是戈林症候群的核心表現。\n❌ (B) 會看到。多發性皮膚基底細胞癌。\n❌ (D) 會看到。大腦鐮鈣化是其診斷條件之一。\n📚 出處：Neville, Oral and Maxillofacial Pathology，戈林症候群章節",
+   "fig": "img/q/104020_301_22_23.webp"
   },
   {
    "n": 24,
@@ -392,7 +393,8 @@ window.APP_EXAM_PAPERS['den-104-1-dent2'] = {
     "herpetic stomatitis"
    ],
    "a": 2,
-   "exp": "✅ (C) 反覆腹瀉合併口腔黏膜病變，切片呈非乾酪性肉芽腫，是克隆氏病的典型組合。\n❌ (A) 副甲狀腺功能亢進的口腔表現是棕色瘤與骨板消失，不是肉芽腫。\n❌ (B) 澱粉樣變性的切片以剛果紅染色的無定形沉積為特徵。\n❌ (D) 疱疹性口炎是病毒感染，鏡下為上皮內水疱而非肉芽腫。\n📚 出處：Neville, Oral and Maxillofacial Pathology，全身疾病的口腔表現章節"
+   "exp": "✅ (C) 反覆腹瀉合併口腔黏膜病變，切片呈非乾酪性肉芽腫，是克隆氏病的典型組合。\n❌ (A) 副甲狀腺功能亢進的口腔表現是棕色瘤與骨板消失，不是肉芽腫。\n❌ (B) 澱粉樣變性的切片以剛果紅染色的無定形沉積為特徵。\n❌ (D) 疱疹性口炎是病毒感染，鏡下為上皮內水疱而非肉芽腫。\n📚 出處：Neville, Oral and Maxillofacial Pathology，全身疾病的口腔表現章節",
+   "fig": "img/q/104020_301_22_27.webp"
   },
   {
    "n": 28,

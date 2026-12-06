@@ -588,7 +588,8 @@ window.APP_EXAM_PAPERS['pha-115-2-ph1'] = {
     "methyl prednisolone sodium succinate"
    ],
    "a": 3,
-   "exp": "✅ (D) methylprednisolone sodium succinate 是在 C21 位接上丁二酸半酯再成鈉鹽，帶負電而高度水溶，可配成澄清溶液供靜脈或肌肉注射，是急性氣喘、過敏性休克與脊髓損傷時的急救劑型。\n❌ (A) 未修飾的 methylprednisolone 游離醇水溶性極低，只能做成口服錠劑。\n❌ (B) methylprednisolone caproate 是長鏈脂肪酸酯，脂溶性高、極難溶於水，屬長效肌肉注射用的儲存型製劑。\n❌ (C) methylprednisolone acetate 是難溶性酯類，只能做成懸浮液供肌肉或關節腔注射，靜脈給藥會造成栓塞而列為禁忌。\n📚 出處：類固醇的酯化修飾與給藥途徑（水溶性琥珀酸鹽／磷酸鹽供注射，難溶性酯供緩釋），藥物化學製劑學通則。"
+   "exp": "✅ (D) methylprednisolone sodium succinate 是在 C21 位接上丁二酸半酯再成鈉鹽，帶負電而高度水溶，可配成澄清溶液供靜脈或肌肉注射，是急性氣喘、過敏性休克與脊髓損傷時的急救劑型。\n❌ (A) 未修飾的 methylprednisolone 游離醇水溶性極低，只能做成口服錠劑。\n❌ (B) methylprednisolone caproate 是長鏈脂肪酸酯，脂溶性高、極難溶於水，屬長效肌肉注射用的儲存型製劑。\n❌ (C) methylprednisolone acetate 是難溶性酯類，只能做成懸浮液供肌肉或關節腔注射，靜脈給藥會造成栓塞而列為禁忌。\n📚 出處：類固醇的酯化修飾與給藥途徑（水溶性琥珀酸鹽／磷酸鹽供注射，難溶性酯供緩釋），藥物化學製劑學通則。",
+   "fig": "img/q/115090_305_0401_41.webp"
   },
   {
    "n": 42,
@@ -758,7 +759,8 @@ window.APP_EXAM_PAPERS['pha-115-2-ph1'] = {
     "terazosin"
    ],
    "a": 1,
-   "exp": "✅ (B) doxazosin 在同屬 quinazoline 類的 α1 拮抗劑中親脂性最高、血漿蛋白結合率最高（約 98%），半衰期約 22 小時，可每日給藥一次，是高血壓合併良性前列腺肥大的常用選擇。\n❌ (A) alfuzosin 的半衰期僅約 5 小時，須做成緩釋劑型才能一日一次，且結構上屬於較親水者。\n❌ (C) prazosin 的半衰期只有 2 到 3 小時，必須一日給藥二至三次，第一劑效應（first-dose phenomenon）也最明顯。\n❌ (D) terazosin 是把 prazosin 的呋喃環還原成四氫呋喃環，親水性反而提高，半衰期約 12 小時，介於 prazosin 與 doxazosin 之間。\n📚 出處：Quinazoline 類 α1 拮抗劑的結構-藥動關係，藥物化學自主神經用藥章節。"
+   "exp": "✅ (B) doxazosin 在同屬 quinazoline 類的 α1 拮抗劑中親脂性最高、血漿蛋白結合率最高（約 98%），半衰期約 22 小時，可每日給藥一次，是高血壓合併良性前列腺肥大的常用選擇。\n❌ (A) alfuzosin 的半衰期僅約 5 小時，須做成緩釋劑型才能一日一次，且結構上屬於較親水者。\n❌ (C) prazosin 的半衰期只有 2 到 3 小時，必須一日給藥二至三次，第一劑效應（first-dose phenomenon）也最明顯。\n❌ (D) terazosin 是把 prazosin 的呋喃環還原成四氫呋喃環，親水性反而提高，半衰期約 12 小時，介於 prazosin 與 doxazosin 之間。\n📚 出處：Quinazoline 類 α1 拮抗劑的結構-藥動關係，藥物化學自主神經用藥章節。",
+   "fig": "img/q/115090_305_0401_53.webp"
   },
   {
    "n": 54,
@@ -872,7 +874,8 @@ window.APP_EXAM_PAPERS['pha-115-2-ph1'] = {
     "estazolam"
    ],
    "a": 2,
-   "exp": "✅ (C) quazepam 在苯二氮平類中脂溶性最高：它的 2 位是硫酮（C=S）而非一般的羰基，加上分子上有兩個氟、又帶三氟乙基，親脂性遠高於其他同類，因此分布容積大、作用起始快。\n❌ (A) flurazepam 只有一個氟原子且側鏈帶可質子化的二乙胺基，親脂性明顯低於 quazepam。\n❌ (B) triazolam 雖有三唑環與兩個氯，但整體親脂性仍不及硫酮加三氟乙基的 quazepam。\n❌ (D) estazolam 是三唑苯二氮平，僅一個氯取代，四者中親脂性最低。\n📚 出處：苯二氮平類的取代基與親脂性、作用起始時間的關係，藥物化學鎮靜安眠藥章節。"
+   "exp": "✅ (C) quazepam 在苯二氮平類中脂溶性最高：它的 2 位是硫酮（C=S）而非一般的羰基，加上分子上有兩個氟、又帶三氟乙基，親脂性遠高於其他同類，因此分布容積大、作用起始快。\n❌ (A) flurazepam 只有一個氟原子且側鏈帶可質子化的二乙胺基，親脂性明顯低於 quazepam。\n❌ (B) triazolam 雖有三唑環與兩個氯，但整體親脂性仍不及硫酮加三氟乙基的 quazepam。\n❌ (D) estazolam 是三唑苯二氮平，僅一個氯取代，四者中親脂性最低。\n📚 出處：苯二氮平類的取代基與親脂性、作用起始時間的關係，藥物化學鎮靜安眠藥章節。",
+   "fig": "img/q/115090_305_0401_61.webp"
   },
   {
    "n": 62,
@@ -1028,7 +1031,8 @@ window.APP_EXAM_PAPERS['pha-115-2-ph1'] = {
     "R1 及 R2 以甲基取代，活性大於乙基，當氧化代謝成 2 級或 1 級胺時，抗組織胺活性會降低"
    ],
    "a": 0,
-   "exp": "✅ (A) 這條敘述最不適當。第一代 H1 抗組織胺的兩個芳香環中，若把其中一個換成 2-吡啶基（如 tripelennamine、chlorpheniramine 系列），確實會增強抗組織胺活性，但抗膽鹼活性反而「下降」，不是兩者同時增加。\n❌ (B) 敘述適當。X 為含氧的乙醇胺類（如 diphenhydramine、dimenhydrinate）除抗組織胺外還有明顯的止吐與抗動暈作用。\n❌ (C) 敘述適當。X 為碳的烷胺類（如 chlorpheniramine、brompheniramine）鎮靜作用最輕微，是第一代中最常用於白天的品項。\n❌ (D) 敘述適當。末端胺以兩個甲基取代活性最佳，經氧化去甲基成二級或一級胺後抗組織胺活性明顯降低。\n📚 出處：第一代 H1 受體拮抗劑的通式與構效關係（乙醇胺／乙二胺／烷胺／哌嗪／吩噻嗪五大類），藥物化學自泌素用藥章節。"
+   "exp": "✅ (A) 這條敘述最不適當。第一代 H1 抗組織胺的兩個芳香環中，若把其中一個換成 2-吡啶基（如 tripelennamine、chlorpheniramine 系列），確實會增強抗組織胺活性，但抗膽鹼活性反而「下降」，不是兩者同時增加。\n❌ (B) 敘述適當。X 為含氧的乙醇胺類（如 diphenhydramine、dimenhydrinate）除抗組織胺外還有明顯的止吐與抗動暈作用。\n❌ (C) 敘述適當。X 為碳的烷胺類（如 chlorpheniramine、brompheniramine）鎮靜作用最輕微，是第一代中最常用於白天的品項。\n❌ (D) 敘述適當。末端胺以兩個甲基取代活性最佳，經氧化去甲基成二級或一級胺後抗組織胺活性明顯降低。\n📚 出處：第一代 H1 受體拮抗劑的通式與構效關係（乙醇胺／乙二胺／烷胺／哌嗪／吩噻嗪五大類），藥物化學自泌素用藥章節。",
+   "fig": "img/q/115090_305_0401_72.webp"
   },
   {
    "n": 73,
@@ -1042,7 +1046,8 @@ window.APP_EXAM_PAPERS['pha-115-2-ph1'] = {
     "pyridine"
    ],
    "a": 1,
-   "exp": "✅ (B) nilotinib 用甲基咪唑（methylimidazole）取代了 imatinib 的 N-甲基哌嗪。這個雜環既帶氮而提供水溶性，又能與 ABL 激酶結合口袋的疏水區產生交互作用，使它對 BCR-ABL 的親和力比 imatinib 高出十倍以上，並能對抗部分 imatinib 抗藥突變。\n❌ (A) 醯胺（amide）基團是連接兩半分子的橋，主要貢獻是與 Glu286、Asp381 形成氫鍵，並非親水兼疏水的雙重角色。\n❌ (C) 2-胺基嘧啶是與激酶鉸鏈區 Met318 形成氫鍵的部位，這部分 imatinib 與 nilotinib 相同，不是 nilotinib 提高親和力的關鍵。\n❌ (D) 吡啶環同樣是與鉸鏈區形成氫鍵的共有結構，並非兩者的差異所在。\n📚 出處：BCR-ABL 酪胺酸激酶抑制劑的構效關係與第二代藥物的結構改良，藥物化學抗癌藥章節。"
+   "exp": "✅ (B) nilotinib 用甲基咪唑（methylimidazole）取代了 imatinib 的 N-甲基哌嗪。這個雜環既帶氮而提供水溶性，又能與 ABL 激酶結合口袋的疏水區產生交互作用，使它對 BCR-ABL 的親和力比 imatinib 高出十倍以上，並能對抗部分 imatinib 抗藥突變。\n❌ (A) 醯胺（amide）基團是連接兩半分子的橋，主要貢獻是與 Glu286、Asp381 形成氫鍵，並非親水兼疏水的雙重角色。\n❌ (C) 2-胺基嘧啶是與激酶鉸鏈區 Met318 形成氫鍵的部位，這部分 imatinib 與 nilotinib 相同，不是 nilotinib 提高親和力的關鍵。\n❌ (D) 吡啶環同樣是與鉸鏈區形成氫鍵的共有結構，並非兩者的差異所在。\n📚 出處：BCR-ABL 酪胺酸激酶抑制劑的構效關係與第二代藥物的結構改良，藥物化學抗癌藥章節。",
+   "fig": "img/q/115090_305_0401_73.webp"
   },
   {
    "n": 74,

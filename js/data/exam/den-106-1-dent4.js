@@ -238,7 +238,8 @@ window.APP_EXAM_PAPERS['den-106-1-dent4'] = {
     "原發性病毒性感染"
    ],
    "a": 2,
-   "exp": "✅ (C) 化療後免疫低下者出現灼熱疼痛與可擦除的白色斑塊，且抗黴菌藥物治療後迅速緩解，是典型的白色念珠菌感染。\n❌ (A) 蜂窩性組織炎表現為瀰漫的紅腫熱痛，不會有白色斑塊。\n❌ (B) 化療引起的黏膜炎是廣泛的紅斑與潰瘍，不是白色斑塊。\n❌ (D) 原發性病毒感染會有發燒與成群的小水疱潰瘍。\n📚 出處：Burket's Oral Medicine，免疫低下病人的口腔感染章節"
+   "exp": "✅ (C) 化療後免疫低下者出現灼熱疼痛與可擦除的白色斑塊，且抗黴菌藥物治療後迅速緩解，是典型的白色念珠菌感染。\n❌ (A) 蜂窩性組織炎表現為瀰漫的紅腫熱痛，不會有白色斑塊。\n❌ (B) 化療引起的黏膜炎是廣泛的紅斑與潰瘍，不是白色斑塊。\n❌ (D) 原發性病毒感染會有發燒與成群的小水疱潰瘍。\n📚 出處：Burket's Oral Medicine，免疫低下病人的口腔感染章節",
+   "fig": "img/q/106020_304_44_16.webp"
   },
   {
    "n": 17,
@@ -280,7 +281,8 @@ window.APP_EXAM_PAPERS['den-106-1-dent4'] = {
     "顎下唾液腺炎合併舌下唾液腺炎"
    ],
    "a": 2,
-   "exp": "✅ (C) 下顎後牙感染後出現頦下與口底的雙側疼痛性硬腫、舌被抬高，是盧德威氏口峽炎（顎下、舌下與頦下三間隙同時受侵犯）的典型表現，屬危及呼吸道的急症。\n❌ (A) 急性骨髓炎的疼痛與腫脹集中在骨與其表面，不會抬高口底。\n❌ (B) 化膿性骨髓炎多為慢性且會形成廔管與死骨。\n❌ (D) 唾液腺炎的腫脹局限在腺體且與進食相關。\n📚 出處：Peterson's Contemporary Oral and Maxillofacial Surgery，深部間隙感染章節"
+   "exp": "✅ (C) 下顎後牙感染後出現頦下與口底的雙側疼痛性硬腫、舌被抬高，是盧德威氏口峽炎（顎下、舌下與頦下三間隙同時受侵犯）的典型表現，屬危及呼吸道的急症。\n❌ (A) 急性骨髓炎的疼痛與腫脹集中在骨與其表面，不會抬高口底。\n❌ (B) 化膿性骨髓炎多為慢性且會形成廔管與死骨。\n❌ (D) 唾液腺炎的腫脹局限在腺體且與進食相關。\n📚 出處：Peterson's Contemporary Oral and Maxillofacial Surgery，深部間隙感染章節",
+   "fig": "img/q/106020_304_44_19.webp"
   },
   {
    "n": 20,
@@ -604,7 +606,8 @@ window.APP_EXAM_PAPERS['den-106-1-dent4'] = {
     "左側顴骨及下顎骨左側 comminuted fractrure",
     "LeFort ΙΙ fracture"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106020_304_44_42.webp"
   },
   {
    "n": 43,
@@ -759,7 +762,8 @@ window.APP_EXAM_PAPERS['den-106-1-dent4'] = {
     "Ameloblastic odontoma"
    ],
    "a": 0,
-   "exp": "✅ (A) 20 餘歲男性、下顎骨的齒源性腫瘤，最常見且最需優先考慮的就是造釉細胞瘤（好發於下顎後牙區與下顎枝）。\n❌ (B) 平伯氏腫瘤（鈣化上皮性齒源性腫瘤）少見且多呈混合病灶。\n❌ (C) 牙骨質瘤是阻射病灶且與牙根相連。\n❌ (D) 造釉細胞齒瘤含大量牙齒硬組織，好發年齡更小。\n📚 出處：Neville, Oral and Maxillofacial Pathology，齒源性腫瘤章節"
+   "exp": "✅ (A) 20 餘歲男性、下顎骨的齒源性腫瘤，最常見且最需優先考慮的就是造釉細胞瘤（好發於下顎後牙區與下顎枝）。\n❌ (B) 平伯氏腫瘤（鈣化上皮性齒源性腫瘤）少見且多呈混合病灶。\n❌ (C) 牙骨質瘤是阻射病灶且與牙根相連。\n❌ (D) 造釉細胞齒瘤含大量牙齒硬組織，好發年齡更小。\n📚 出處：Neville, Oral and Maxillofacial Pathology，齒源性腫瘤章節",
+   "fig": "img/q/106020_304_44_53.webp"
   },
   {
    "n": 54,
@@ -858,7 +862,8 @@ window.APP_EXAM_PAPERS['den-106-1-dent4'] = {
     "發明者之英文姓氏縮寫"
    ],
    "a": 2,
-   "exp": "✅ (C) 數位攝影用的磷光感應片（PSP plate）正面印有小寫字母，作用等同傳統口內 X 光片上的凸點（dot）：標示哪一面朝向射源、影像左右方向該如何判讀，避免影像反置而把左右側弄錯。\n❌ (A) 製造廠商商標通常印在感應片背面或外包裝，不會用單一小寫字母代表。\n❌ (B) 產品序列號是一串數字或條碼，用於追蹤個別感應片，與單一字母的方向標記無關。\n❌ (D) 與發明者姓名無關；該標記存在的唯一目的是影像定位，不是署名。\n📚 出處：White & Pharoah《Oral Radiology: Principles and Interpretation》第 8 版，Digital Imaging（photostimulable phosphor plate）與 Intraoral Radiographic Examinations（film orientation dot）章節。"
+   "exp": "✅ (C) 數位攝影用的磷光感應片（PSP plate）正面印有小寫字母，作用等同傳統口內 X 光片上的凸點（dot）：標示哪一面朝向射源、影像左右方向該如何判讀，避免影像反置而把左右側弄錯。\n❌ (A) 製造廠商商標通常印在感應片背面或外包裝，不會用單一小寫字母代表。\n❌ (B) 產品序列號是一串數字或條碼，用於追蹤個別感應片，與單一字母的方向標記無關。\n❌ (D) 與發明者姓名無關；該標記存在的唯一目的是影像定位，不是署名。\n📚 出處：White & Pharoah《Oral Radiology: Principles and Interpretation》第 8 版，Digital Imaging（photostimulable phosphor plate）與 Intraoral Radiographic Examinations（film orientation dot）章節。",
+   "fig": "img/q/106020_304_44_60.webp"
   },
   {
    "n": 61,
@@ -915,7 +920,8 @@ window.APP_EXAM_PAPERS['den-106-1-dent4'] = {
     "The opening of the maxillary sinus",
     "The nutrient canal"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106020_304_44_64.webp"
   },
   {
    "n": 65,
@@ -1000,7 +1006,8 @@ window.APP_EXAM_PAPERS['den-106-1-dent4'] = {
     "一位55歲舌癌曾接受放射線治療的男性，左下顎齒槽骨裸露突出於口腔",
     "一位50歲女性疑似患有 florid cemento-osseous dysplasia，曾接受病理切片檢查確診"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106020_304_44_70.webp"
   },
   {
    "n": 71,
@@ -1113,7 +1120,8 @@ window.APP_EXAM_PAPERS['den-106-1-dent4'] = {
     "異物（foreign body）"
    ],
    "a": 0,
-   "exp": "✅ (A) 進食時腺體腫脹疼痛、飯後數小時緩解（餐時症候群），加上華頓氏管流量下降與口底的阻射團塊，是顎下腺涎石的典型組合。\n❌ (B) 靜脈結石多位於頰部軟組織且呈同心圓層狀，不影響唾液流量。\n❌ (C) 鈣化淋巴結位於顎下區的淋巴結鏈上，與進食無關。\n❌ (D) 異物不會造成與進食同步的週期性腫痛。\n📚 出處：White and Pharoah, Oral Radiology，唾液腺結石章節"
+   "exp": "✅ (A) 進食時腺體腫脹疼痛、飯後數小時緩解（餐時症候群），加上華頓氏管流量下降與口底的阻射團塊，是顎下腺涎石的典型組合。\n❌ (B) 靜脈結石多位於頰部軟組織且呈同心圓層狀，不影響唾液流量。\n❌ (C) 鈣化淋巴結位於顎下區的淋巴結鏈上，與進食無關。\n❌ (D) 異物不會造成與進食同步的週期性腫痛。\n📚 出處：White and Pharoah, Oral Radiology，唾液腺結石章節",
+   "fig": "img/q/106020_304_44_78.webp"
   },
   {
    "n": 79,

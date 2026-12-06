@@ -699,7 +699,8 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt4'] = {
     "偽陰性"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：直接免疫螢光法以FITC標記抗體偵測病毒抗原，實驗組出現特異螢光而對照組無，即判為陽性；因本題圖片無法呈現，考生應依「實驗組有螢光、對照組無」判讀為陽性，答案為A。\n❌ (B) 陰性指實驗組亦無特異螢光，與題意不符。\n❌ (C) 偽陽性需有對照組干擾或非特異螢光等品管異常情形。\n❌ (D) 偽陰性指抗原存在卻未呈色，與有螢光結果相反。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods 病毒學螢光檢驗章節；Murray Medical Microbiology 直接免疫螢光技術。"
+   "exp": "✅ (A) 說明：直接免疫螢光法以FITC標記抗體偵測病毒抗原，實驗組出現特異螢光而對照組無，即判為陽性；因本題圖片無法呈現，考生應依「實驗組有螢光、對照組無」判讀為陽性，答案為A。\n❌ (B) 陰性指實驗組亦無特異螢光，與題意不符。\n❌ (C) 偽陽性需有對照組干擾或非特異螢光等品管異常情形。\n❌ (D) 偽陰性指抗原存在卻未呈色，與有螢光結果相反。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods 病毒學螢光檢驗章節；Murray Medical Microbiology 直接免疫螢光技術。",
+   "fig": "img/q/111020_308_66_49.webp"
   },
   {
    "n": 50,

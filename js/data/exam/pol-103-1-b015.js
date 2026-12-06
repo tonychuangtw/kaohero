@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b015'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "某日你為同仁自火場中採集的殘跡證物進行分析鑑識，經過氣相層析質譜儀的分析，得到以下氣相層析質譜之總離子層析圖（total ion chromatogram），依據你專業判斷，殘跡證物應含有下列何種易燃性液體？C16 C17C18C15C19AbundanceC20pristane phytaneC14Time→ ＿＿＿ 4.00 ＿＿＿ 6.00 ＿＿＿ 8.00 10.00 12.00 ＿＿＿ 14.00 ＿＿＿ 16.00 ＿＿＿ 18.00 20.00 22.00Chromatographic ConditionsInstrument: HP5890 Gas Chromatograph ＿＿＿ Initial Temperature:50C, 2.5 minutesDetector: HP5970 Mass Selective Detector ＿＿＿ Rate: 15C/minColumn: 30 meter, Rtx-1 (polymethylsiloxane) ＿＿＿ Final Temperature: 300C, 5.83 minutes0.25mm ID, 0.25 micron film thickness ＿＿＿ Total Run Time: 25.00 minutesSample: 1.0 microliter of 1% solution in pentane ＿＿＿ Split 20:1",
+   "q": "某日你為同仁自火場中採集的殘跡證物進行分析鑑識，經過氣相層析質譜儀的分析，得到以下氣相層析質譜之總離子層析圖（total ion chromatogram），依據你專業判斷，殘跡證物應含有下列何種易燃性液體？",
    "o": [
     "去漬油",
     "95 無鉛汽油",
@@ -27,7 +27,8 @@ window.APP_EXAM_PAPERS['pol-103-1-b015'] = {
     "煤油"
    ],
    "a": 2,
-   "exp": "✅ (C) 圖譜中呈現 C14 至 C20 常態正烷烴之連續高碳數分布，且伴隨特徵之異構烷烴姥鮫烷（pristane）與植烷（phytane）峰值，為重質石油蒸餾物高級柴油（碳數 C9～C23）之典型鑑識圖譜特徵。\n❌ (A) 去漬油主要由輕質石油蒸餾物（碳數約 C5～C9 之脂肪烴）組成，滯留時間短且不含高碳數烷烴及姥鮫烷。\n❌ (B) 95 無鉛汽油主要成分為揮發性芳香烴（如甲苯、二甲苯等 BTEX 及多烷基苯類，碳數約 C4～C12），不具 C14 以上之長鏈烷烴特徵。\n❌ (D) 煤油餾分碳數主要分布在 C9～C16 之間，高於 C17 之烷烴訊號極微弱，且無明顯之高碳數植烷特徵。\n📚 出處：火災原因調查鑑識實務／ASTM E1618 火場殘跡促燃劑氣相層析質譜分析標準。"
+   "exp": "✅ (C) 圖譜中呈現 C14 至 C20 常態正烷烴之連續高碳數分布，且伴隨特徵之異構烷烴姥鮫烷（pristane）與植烷（phytane）峰值，為重質石油蒸餾物高級柴油（碳數 C9～C23）之典型鑑識圖譜特徵。\n❌ (A) 去漬油主要由輕質石油蒸餾物（碳數約 C5～C9 之脂肪烴）組成，滯留時間短且不含高碳數烷烴及姥鮫烷。\n❌ (B) 95 無鉛汽油主要成分為揮發性芳香烴（如甲苯、二甲苯等 BTEX 及多烷基苯類，碳數約 C4～C12），不具 C14 以上之長鏈烷烴特徵。\n❌ (D) 煤油餾分碳數主要分布在 C9～C16 之間，高於 C17 之烷烴訊號極微弱，且無明顯之高碳數植烷特徵。\n📚 出處：火災原因調查鑑識實務／ASTM E1618 火場殘跡促燃劑氣相層析質譜分析標準。",
+   "fig": "img/q/103070_506_1101_1.webp"
   },
   {
    "n": 2,

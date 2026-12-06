@@ -317,7 +317,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad5'] = {
     "③＝②＋①",
     "②＝①×③"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/114090_309_0604_22.webp"
   },
   {
    "n": 23,
@@ -512,7 +513,8 @@ window.APP_EXAM_PAPERS['rad-114-2-rad5'] = {
     "15；9"
    ],
    "a": 2,
-   "exp": "✅ (C) 水表面平均能量約為 2.33×R₅₀＝2.33×5.2 ≈ 12.1 MeV。以水中每公分約損失 2 MeV 估算，3 cm 處約剩 6 MeV。\n❌ (A) 表面若僅 6 MeV，對應 R₅₀ 約 2.6 cm，明顯較淺。\n❌ (B) 表面 9 MeV 對應 R₅₀ 約 3.9 cm，與題給值不符。\n❌ (D) 雖然兩個能量相差約 6 MeV，但表面 15 MeV 對應 R₅₀ 約 6.4 cm。\n📚 出處：[IAEA《Radiation Oncology Physics》〈Electron Beams: Physical and Clinical Aspects〉第 8.2.1 節](https://international.anl.gov/training/materials/IAEA%20Publications/P1196_Handbook%20RADIATION%20ONCOLOGY%20PHYSICS.pdf#page=319)"
+   "exp": "✅ (C) 水表面平均能量約為 2.33×R₅₀＝2.33×5.2 ≈ 12.1 MeV。以水中每公分約損失 2 MeV 估算，3 cm 處約剩 6 MeV。\n❌ (A) 表面若僅 6 MeV，對應 R₅₀ 約 2.6 cm，明顯較淺。\n❌ (B) 表面 9 MeV 對應 R₅₀ 約 3.9 cm，與題給值不符。\n❌ (D) 雖然兩個能量相差約 6 MeV，但表面 15 MeV 對應 R₅₀ 約 6.4 cm。\n📚 出處：[IAEA《Radiation Oncology Physics》〈Electron Beams: Physical and Clinical Aspects〉第 8.2.1 節](https://international.anl.gov/training/materials/IAEA%20Publications/P1196_Handbook%20RADIATION%20ONCOLOGY%20PHYSICS.pdf#page=319)",
+   "fig": "img/q/114090_309_0604_36.webp"
   },
   {
    "n": 37,

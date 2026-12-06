@@ -732,7 +732,8 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
     "①原發性血小板過多症，②再生不良性貧血，③正常對照組"
    ],
    "a": 0,
-   "exp": "✅ (A) TPO 由肝臟持續製造，與血小板數呈負相關：再生不良性貧血血小板極低→TPO 最高；原發性血小板過多症血小板多→TPO 較低（可能近正常或偏低）；正常對照組居中。圖示①②③排列即正常對照、再生不良性貧血、原發性血小板過多症。\n❌ (B) 將原發性血小板過多症與再生不良性貧血的 TPO 高低對調，與血小板數負相關原則相反。\n❌ (C) 將原發性血小板過多症置於最低並不合理，其 TPO 不會最低於正常組之下如此排列。\n❌ (D) 將原發性血小板過多症排於最高、正常組最低，完全背離 TPO 與血小板數負相關。\n📚 出處：Wintrobe's Clinical Hematology 血小板生成與 TPO 調控章節。"
+   "exp": "✅ (A) TPO 由肝臟持續製造，與血小板數呈負相關：再生不良性貧血血小板極低→TPO 最高；原發性血小板過多症血小板多→TPO 較低（可能近正常或偏低）；正常對照組居中。圖示①②③排列即正常對照、再生不良性貧血、原發性血小板過多症。\n❌ (B) 將原發性血小板過多症與再生不良性貧血的 TPO 高低對調，與血小板數負相關原則相反。\n❌ (C) 將原發性血小板過多症置於最低並不合理，其 TPO 不會最低於正常組之下如此排列。\n❌ (D) 將原發性血小板過多症排於最高、正常組最低，完全背離 TPO 與血小板數負相關。\n📚 出處：Wintrobe's Clinical Hematology 血小板生成與 TPO 調控章節。",
+   "fig": "img/q/114020_308_0501_51.webp"
   },
   {
    "n": 52,
@@ -746,7 +747,8 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
     "Glycoprotein Ib/IX/V 及 collagen"
    ],
    "a": 0,
-   "exp": "✅ (A) 初級止血第一步為血小板在 subendothelium 滾動，主要由 platelet glycoprotein Ib/IX/V 複合體與暴露的 von Willebrand factor 結合，所以配體是 VWF。\n❌ (B) GPIIb/IIIa 與 fibrinogen 是後續血小板凝集（aggregation）步驟的受器-配體配對。\n❌ (C) GPIIb/IIIa 與 collagen 組合錯誤，且 collagen 主要受器為 GPVI/GPla-IIa。\n❌ (D) GPIb/IX/V 的對應配體是 VWF，非直接 collagen（collagen 須先結合 VWF）。\n📚 出處：Wintrobe's Clinical Hematology 血小板黏附章節；GPIb/IX/V–VWF 交互作用。"
+   "exp": "✅ (A) 初級止血第一步為血小板在 subendothelium 滾動，主要由 platelet glycoprotein Ib/IX/V 複合體與暴露的 von Willebrand factor 結合，所以配體是 VWF。\n❌ (B) GPIIb/IIIa 與 fibrinogen 是後續血小板凝集（aggregation）步驟的受器-配體配對。\n❌ (C) GPIIb/IIIa 與 collagen 組合錯誤，且 collagen 主要受器為 GPVI/GPla-IIa。\n❌ (D) GPIb/IX/V 的對應配體是 VWF，非直接 collagen（collagen 須先結合 VWF）。\n📚 出處：Wintrobe's Clinical Hematology 血小板黏附章節；GPIb/IX/V–VWF 交互作用。",
+   "fig": "img/q/114020_308_0501_52.webp"
   },
   {
    "n": 53,
@@ -844,7 +846,8 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
     "Thrombin，FIX"
    ],
    "a": 0,
-   "exp": "✅ (A) Extrinsic tenase 複合體由 tissue factor（輔因子）與 factor VIIa（酵素）組成，負責活化 FX→FXa，故①Tissue factor、②FVII。\n❌ (B) FVII 為酵素而非輔因子，FVIII 屬 intrinsic tenase 輔因子，配對錯誤。\n❌ (C) FVIII/FIX 是 intrinsic tenase 的輔因子與酵素，不組 extrinsic tenase。\n❌ (D) Thrombin 非 extrinsic tenase 成員，FIX 屬 intrinsic tenase 酵素。\n📚 出處：Wintrobe's Clinical Hematology 凝血機轉章節；extrinsic tenase（TF–FVIIa）。"
+   "exp": "✅ (A) Extrinsic tenase 複合體由 tissue factor（輔因子）與 factor VIIa（酵素）組成，負責活化 FX→FXa，故①Tissue factor、②FVII。\n❌ (B) FVII 為酵素而非輔因子，FVIII 屬 intrinsic tenase 輔因子，配對錯誤。\n❌ (C) FVIII/FIX 是 intrinsic tenase 的輔因子與酵素，不組 extrinsic tenase。\n❌ (D) Thrombin 非 extrinsic tenase 成員，FIX 屬 intrinsic tenase 酵素。\n📚 出處：Wintrobe's Clinical Hematology 凝血機轉章節；extrinsic tenase（TF–FVIIa）。",
+   "fig": "img/q/114020_308_0501_59.webp"
   },
   {
    "n": 60,
@@ -858,7 +861,8 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
     "Type 3 VWD"
    ],
    "a": 0,
-   "exp": "✅ (A) Type 2B VWD 為 GPIb 對 VWF 親和力異常增高，血中大型 VWF multimer 相對減少，且低濃度 ristocetin 即可引起血小板凝集（對 ristocetin 高敏感），與圖示相符。\n❌ (B) Type 1 VWD 為 VWF 量減少但 multimer 分布正常，需正常 ristocetin 濃度才有反應。\n❌ (C) Type 2A VWD 為大型 multimer 明顯缺失、血小板對 ristocetin 反應減弱（需高濃度），與低濃度即凝集不同。\n❌ (D) Type 3 VWD 為 VWF 幾乎完全缺失，任何 ristocetin 濃度皆不凝集。\n📚 出處：Wintrobe's Clinical Hematology VWD 分類章節；VWF multimer 分析與 ristocetin 凝集試驗。"
+   "exp": "✅ (A) Type 2B VWD 為 GPIb 對 VWF 親和力異常增高，血中大型 VWF multimer 相對減少，且低濃度 ristocetin 即可引起血小板凝集（對 ristocetin 高敏感），與圖示相符。\n❌ (B) Type 1 VWD 為 VWF 量減少但 multimer 分布正常，需正常 ristocetin 濃度才有反應。\n❌ (C) Type 2A VWD 為大型 multimer 明顯缺失、血小板對 ristocetin 反應減弱（需高濃度），與低濃度即凝集不同。\n❌ (D) Type 3 VWD 為 VWF 幾乎完全缺失，任何 ristocetin 濃度皆不凝集。\n📚 出處：Wintrobe's Clinical Hematology VWD 分類章節；VWF multimer 分析與 ristocetin 凝集試驗。",
+   "fig": "img/q/114020_308_0501_60.webp"
   },
   {
    "n": 61,
@@ -998,7 +1002,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
     "Anti-Fyb"
    ],
    "a": 0,
-   "exp": "✅ (A) 依抗體鑑定 panel 結果（圖表未提供），官方答案為 Anti-Cw；Anti-Cw 對應 Cw 抗原陽性細胞呈陽性反應，符合鑑定結果。\n❌ (B) Anti-Ca 對應 Ca 抗原，其盛行率及反應型態與標準 panel 不符。\n❌ (C) Anti-Lu 屬 Lutheran 系統，反應型態與本題 panel 結果不符。\n❌ (D) Anti-Fyb 屬 Duffy 系統，其對應抗原分布與 panel 結果不符。\n📚 出處：AABB Technical Manual 抗體鑑定章節；Rh 系統 Cw 抗原與 anti-Cw。"
+   "fig": "img/q/114020_308_0501_70.webp"
   },
   {
    "n": 71,

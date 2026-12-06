@@ -1129,7 +1129,8 @@ window.APP_EXAM_PAPERS['vet-108-2-vet5'] = {
     "甘胺酸（glycine）",
     "精胺酸（arginine）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108100_314_55_79.webp"
   }
  ]
 };

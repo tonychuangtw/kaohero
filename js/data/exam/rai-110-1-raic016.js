@@ -47,14 +47,15 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "有一積體電路晶片的腳位布局圖（pin layout）如下所示，請問第 10 隻腳為下列何者？VCC ＿＿＿ IN4A IN4B OUT4 IN3A IN3B OUT3IN1A ＿＿＿ IN1B OUT1 IN2A ＿＿＿ IN2B OUT2 GND",
+   "q": "有一積體電路晶片的腳位布局圖（pin layout）如下所示，請問第 10 隻腳為下列何者？",
    "o": [
     "OUT1",
     "IN2B",
     "IN3A",
     "IN4B"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110070_909_2103_3.webp"
   },
   {
    "n": 4,
@@ -120,14 +121,15 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "圖為理想運算放大器電路，其電壓增益 Av＝vO/vI 為多少？40 kΩ 40 kΩ20 kΩ20 kΩvOvI",
+   "q": "圖為理想運算放大器電路，其電壓增益 Av＝vO/vI 為多少？",
    "o": [
     "8",
     "11",
     "15",
     "18"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110070_909_2103_8.webp"
   },
   {
    "n": 9,
@@ -563,7 +565,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
     "正弦波",
     "三角波",
     "脈波",
-    "方波10s"
+    "方波"
    ],
    "a": 3,
    "fig": "img/q/110070_909_2103_38.webp",

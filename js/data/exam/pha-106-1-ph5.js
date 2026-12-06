@@ -517,7 +517,8 @@ window.APP_EXAM_PAPERS['pha-106-1-ph5'] = {
     "呼吸性鹼中毒"
    ],
    "a": 2,
-   "exp": "✅ (C) pH 7.32（酸血症）合併 PaCO₂ 65 mmHg（升高），符合呼吸性酸中毒；HCO₃⁻ 20 mEq/L 略低反映尚未完全代償。\n❌ (A) 代謝性酸中毒時 PaCO₂ 應下降而非上升。\n❌ (B) 代謝性鹼中毒的 pH 應大於 7.45。\n❌ (D) 呼吸性鹼中毒的 PaCO₂ 應降低。\n📚 出處：Applied Therapeutics—Acid-Base Disorders"
+   "exp": "✅ (C) pH 7.32（酸血症）合併 PaCO₂ 65 mmHg（升高），符合呼吸性酸中毒；HCO₃⁻ 20 mEq/L 略低反映尚未完全代償。\n❌ (A) 代謝性酸中毒時 PaCO₂ 應下降而非上升。\n❌ (B) 代謝性鹼中毒的 pH 應大於 7.45。\n❌ (D) 呼吸性鹼中毒的 PaCO₂ 應降低。\n📚 出處：Applied Therapeutics—Acid-Base Disorders",
+   "fig": "img/q/106020_306_55_36.webp"
   },
   {
    "n": 37,

@@ -413,7 +413,8 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsib007'] = {
     "3",
     "4"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/112070_952_1604_29.webp"
   },
   {
    "n": 30,

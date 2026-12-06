@@ -1077,7 +1077,8 @@ window.APP_EXAM_PAPERS['pt-113-2-pt1'] = {
     "軀幹往支撐腳的對側旋轉"
    ],
    "a": 2,
-   "exp": "✅ (C) 由右側支撐腳向左切入時，支撐腳髖關節為外轉而非內轉，本選項錯誤。\n❌ (A) 距下關節旋前以吸收衝擊，敘述正確。\n❌ (B) 膝關節承受外翻應力，敘述正確。\n❌ (D) 軀幹往支撐腳對側旋轉以帶動切入，敘述正確。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，側向切入動作分析"
+   "exp": "✅ (C) 由右側支撐腳向左切入時，支撐腳髖關節為外轉而非內轉，本選項錯誤。\n❌ (A) 距下關節旋前以吸收衝擊，敘述正確。\n❌ (B) 膝關節承受外翻應力，敘述正確。\n❌ (D) 軀幹往支撐腳對側旋轉以帶動切入，敘述正確。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，側向切入動作分析",
+   "fig": "img/q/113090_311_44_76.webp"
   },
   {
    "n": 77,
@@ -1091,7 +1092,8 @@ window.APP_EXAM_PAPERS['pt-113-2-pt1'] = {
     "棘上肌（supraspinatus）離心收縮"
    ],
    "a": 0,
-   "exp": "✅ (A) 圖1至圖2為投擲前蓄力階段，肱二頭肌維持肘關節角度且幾乎無關節位移，屬等長收縮以穩定肘部。\n❌ (B) 此期肱二頭肌非被拉長，非離心收縮。\n❌ (C) 棘上肌非向心收縮主導。\n❌ (D) 棘上肌非離心收縮主導。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，投擲動作肌收縮形態"
+   "exp": "✅ (A) 圖1至圖2為投擲前蓄力階段，肱二頭肌維持肘關節角度且幾乎無關節位移，屬等長收縮以穩定肘部。\n❌ (B) 此期肱二頭肌非被拉長，非離心收縮。\n❌ (C) 棘上肌非向心收縮主導。\n❌ (D) 棘上肌非離心收縮主導。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，投擲動作肌收縮形態",
+   "fig": "img/q/113090_311_44_77.webp"
   },
   {
    "n": 78,

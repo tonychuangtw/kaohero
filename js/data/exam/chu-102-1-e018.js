@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['chu-102-1-e018'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "當我們把下圖轉換為關聯表綱要時，關聯表綱要至少共有幾個屬性？empLName ＿＿＿ empFNameempAddressempName ＿＿＿ empBirthdayempID ＿＿＿ EMPLOYEEempSalary ＿＿＿ empAgeempSex",
+   "q": "當我們把下圖轉換為關聯表綱要時，關聯表綱要至少共有幾個屬性？",
    "o": [
     "9",
     "7",
@@ -601,7 +601,8 @@ window.APP_EXAM_PAPERS['chu-102-1-e018'] = {
     "6"
    ],
    "a": 1,
-   "exp": "✅ (B) 轉換時複合屬性 empName 只保留其子屬性 empLName 與 empFName，導出屬性 empAge 可由 empBirthday 算出不必存放；因此留下 empID、empLName、empFName、empAddress、empBirthday、empSalary、empSex 共 7 個屬性。\n❌ (A) 9 是把複合屬性與導出屬性全部照列的結果。\n❌ (C) 8 只扣掉複合或導出其中一項。\n❌ (D) 6 又多扣了一個應保留的屬性。\n📚 出處：資料庫．ER 模型轉換關聯綱要（複合屬性與導出屬性的處理）"
+   "exp": "✅ (B) 轉換時複合屬性 empName 只保留其子屬性 empLName 與 empFName，導出屬性 empAge 可由 empBirthday 算出不必存放；因此留下 empID、empLName、empFName、empAddress、empBirthday、empSalary、empSex 共 7 個屬性。\n❌ (A) 9 是把複合屬性與導出屬性全部照列的結果。\n❌ (C) 8 只扣掉複合或導出其中一項。\n❌ (D) 6 又多扣了一個應保留的屬性。\n📚 出處：資料庫．ER 模型轉換關聯綱要（複合屬性與導出屬性的處理）",
+   "fig": "img/q/102010_507_0703_42.webp"
   },
   {
    "n": 43,

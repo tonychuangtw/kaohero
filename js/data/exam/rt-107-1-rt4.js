@@ -475,7 +475,8 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
     "15",
     "20"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107020_313_44_33.webp"
   },
   {
    "n": 34,
@@ -627,7 +628,8 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
     "降低上升時間（rise time）",
     "加大吐氣啟動敏感度（expiratory trigger sensitivity）%"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107020_313_44_44.webp"
   },
   {
    "n": 45,

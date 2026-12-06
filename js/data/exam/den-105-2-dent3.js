@@ -378,7 +378,8 @@ window.APP_EXAM_PAPERS['den-105-2-dent3'] = {
     "牙髓切除術（pulpectomy）"
    ],
    "a": 2,
-   "exp": "✅ (C) 九歲兒童的上顎正中門齒牙根尚未發育完成，面對不可逆性牙髓炎應先做冠髓切除，保留有活性的根髓讓牙根繼續發育。\n❌ (A) 間接覆髓只適用於可逆性牙髓炎且未穿髓者。\n❌ (B) 直接覆髓用於健康牙髓的小範圍機械性露髓。\n❌ (D) 牙髓切除術會移除全部牙髓，使未成熟的牙根停止發育、牙壁單薄易折。\n📚 出處：Cohen's Pathways of the Pulp，年輕恆牙的活髓治療章節"
+   "exp": "✅ (C) 九歲兒童的上顎正中門齒牙根尚未發育完成，面對不可逆性牙髓炎應先做冠髓切除，保留有活性的根髓讓牙根繼續發育。\n❌ (A) 間接覆髓只適用於可逆性牙髓炎且未穿髓者。\n❌ (B) 直接覆髓用於健康牙髓的小範圍機械性露髓。\n❌ (D) 牙髓切除術會移除全部牙髓，使未成熟的牙根停止發育、牙壁單薄易折。\n📚 出處：Cohen's Pathways of the Pulp，年輕恆牙的活髓治療章節",
+   "fig": "img/q/105100_304_33_25.webp"
   },
   {
    "n": 27,
@@ -462,7 +463,8 @@ window.APP_EXAM_PAPERS['den-105-2-dent3'] = {
     "4～5"
    ],
    "a": 0,
-   "exp": "✅ (A) C-factor＝結合面（bonded）面積 ÷ 未結合自由面（unbonded）面積。第四類窩洞是前牙鄰接面併切端缺損，復形體只剩唇、舌側少數結合面，而暴露在外的自由表面很大，比值最低，約 0.25～0.5；聚合收縮可由自由面的樹脂流動補償，是各類窩洞中應力最小、最有利的。\n❌ (B) 1～1.5 接近第三類或第五類窩洞的數值，結合面與自由面大致相當。\n❌ (C) 2～3 落在第二類（如 MOD）等結合面較多的窩洞範圍。\n❌ (D) 4～5 是第一類窩洞的典型值（五面結合、只有咬合面一個自由面），收縮應力最大，與第四類正好相反。\n📚 出處：Feilzer AJ, De Gee AJ, Davidson CL. Setting stress in composite resin in relation to configuration of the restoration. J Dent Res 1987;66(11):1636-9；Sturdevant《Art and Science of Operative Dentistry》聚合收縮與 C-factor 一節。"
+   "exp": "✅ (A) C-factor＝結合面（bonded）面積 ÷ 未結合自由面（unbonded）面積。第四類窩洞是前牙鄰接面併切端缺損，復形體只剩唇、舌側少數結合面，而暴露在外的自由表面很大，比值最低，約 0.25～0.5；聚合收縮可由自由面的樹脂流動補償，是各類窩洞中應力最小、最有利的。\n❌ (B) 1～1.5 接近第三類或第五類窩洞的數值，結合面與自由面大致相當。\n❌ (C) 2～3 落在第二類（如 MOD）等結合面較多的窩洞範圍。\n❌ (D) 4～5 是第一類窩洞的典型值（五面結合、只有咬合面一個自由面），收縮應力最大，與第四類正好相反。\n📚 出處：Feilzer AJ, De Gee AJ, Davidson CL. Setting stress in composite resin in relation to configuration of the restoration. J Dent Res 1987;66(11):1636-9；Sturdevant《Art and Science of Operative Dentistry》聚合收縮與 C-factor 一節。",
+   "fig": "img/q/105100_304_33_32.webp"
   },
   {
    "n": 33,
@@ -490,7 +492,8 @@ window.APP_EXAM_PAPERS['den-105-2-dent3'] = {
     "虛負反應（false negative）"
    ],
    "a": 3,
-   "exp": "✅ (D) 診斷測試的 2×2 機率表依慣例以「診斷測試結果」為列（上列陽性、下列陰性）、「黃金標準」為欄（左欄有病、右欄無病），四格依閱讀順序為 A、B、C、D。C 格位於第二列第一欄，代表測試判為陰性但黃金標準確認有病，即漏診，屬虛負反應（false negative）。\n❌ (A) 真實正反應是 A 格：測試陽性且黃金標準確認有病。\n❌ (B) 虛正反應是 B 格：測試陽性但黃金標準判定無病，屬誤診。\n❌ (C) 真實負反應是 D 格：測試陰性且黃金標準確認無病。\n📚 出處：Fletcher, Clinical Epidemiology: The Essentials（Diagnosis：sensitivity、specificity 與 2×2 contingency table）。"
+   "exp": "✅ (D) 診斷測試的 2×2 機率表依慣例以「診斷測試結果」為列（上列陽性、下列陰性）、「黃金標準」為欄（左欄有病、右欄無病），四格依閱讀順序為 A、B、C、D。C 格位於第二列第一欄，代表測試判為陰性但黃金標準確認有病，即漏診，屬虛負反應（false negative）。\n❌ (A) 真實正反應是 A 格：測試陽性且黃金標準確認有病。\n❌ (B) 虛正反應是 B 格：測試陽性但黃金標準判定無病，屬誤診。\n❌ (C) 真實負反應是 D 格：測試陰性且黃金標準確認無病。\n📚 出處：Fletcher, Clinical Epidemiology: The Essentials（Diagnosis：sensitivity、specificity 與 2×2 contingency table）。",
+   "fig": "img/q/105100_304_33_34.webp"
   },
   {
    "n": 35,
@@ -715,7 +718,8 @@ window.APP_EXAM_PAPERS['den-105-2-dent3'] = {
     "inverted cone diamond bur"
    ],
    "a": 2,
-   "exp": "✅ (C) 尖端呈橄欖球狀的鑽石鑽針側面弧度適合修出鄰接盒頰舌壁的二級外展，能一次形成平滑而外展的斜面。\n❌ (A) 長梨形鎢鋼鑽針用於窩洞主體的成形。\n❌ (B) 圓形鑽針用於去除齲齒。\n❌ (D) 倒錐形鑽針用於製作固位溝或底面。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry，鑄造嵌體修形章節"
+   "exp": "✅ (C) 尖端呈橄欖球狀的鑽石鑽針側面弧度適合修出鄰接盒頰舌壁的二級外展，能一次形成平滑而外展的斜面。\n❌ (A) 長梨形鎢鋼鑽針用於窩洞主體的成形。\n❌ (B) 圓形鑽針用於去除齲齒。\n❌ (D) 倒錐形鑽針用於製作固位溝或底面。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry，鑄造嵌體修形章節",
+   "fig": "img/q/105100_304_33_50.webp"
   },
   {
    "n": 51,
@@ -785,7 +789,8 @@ window.APP_EXAM_PAPERS['den-105-2-dent3'] = {
     "它是血管叢（blood vessels）"
    ],
    "a": 1,
-   "exp": "✅ (B) TRAP（抗酒石酸酸性磷酸酶）是破骨細胞的專一標記酵素，染色陽性的大型多核細胞貼附在骨表面的吸收凹窩（Howship's lacuna）內，即正在進行骨吸收的破骨細胞。\n❌ (A) 造骨細胞是沿骨面排成一列的立方形單核細胞，標記為鹼性磷酸酶與 osteocalcin，不表現 TRAP。\n❌ (C) 神經叢位於牙周韌帶結締組織中，無 TRAP 活性，不會被染出紫紅色多核細胞。\n❌ (D) 血管叢由內皮細胞圍成管腔、腔內常見紅血球，同樣不表現 TRAP。\n📚 出處：Nanci, Ten Cate's Oral Histology, 9th ed.（Bone: osteoclast 與 TRAP 組織化學標記）。"
+   "exp": "✅ (B) TRAP（抗酒石酸酸性磷酸酶）是破骨細胞的專一標記酵素，染色陽性的大型多核細胞貼附在骨表面的吸收凹窩（Howship's lacuna）內，即正在進行骨吸收的破骨細胞。\n❌ (A) 造骨細胞是沿骨面排成一列的立方形單核細胞，標記為鹼性磷酸酶與 osteocalcin，不表現 TRAP。\n❌ (C) 神經叢位於牙周韌帶結締組織中，無 TRAP 活性，不會被染出紫紅色多核細胞。\n❌ (D) 血管叢由內皮細胞圍成管腔、腔內常見紅血球，同樣不表現 TRAP。\n📚 出處：Nanci, Ten Cate's Oral Histology, 9th ed.（Bone: osteoclast 與 TRAP 組織化學標記）。",
+   "fig": "img/q/105100_304_33_55.webp"
   },
   {
    "n": 56,

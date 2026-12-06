@@ -541,7 +541,8 @@ window.APP_EXAM_PAPERS['aud-113-2-aud5'] = {
     "C",
     "D"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/113100_106_0605_38.webp"
   },
   {
    "n": 39,

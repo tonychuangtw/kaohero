@@ -766,12 +766,14 @@ window.APP_EXAM_PAPERS['rad-114-1-rad4'] = {
    "type": "single",
    "q": "下列那一張假體（phantom）影像可進行MRI的幾何正確性（geometry accuracy）分析？",
    "o": [
-    "A.",
-    "B.",
-    "C.",
-    "D."
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/114020_309_0603_54.webp",
+   "needfig": true
   },
   {
    "n": 55,

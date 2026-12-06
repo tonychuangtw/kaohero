@@ -574,7 +574,8 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt2'] = {
     "Reed-Sternberg cell"
    ],
    "a": 0,
-   "exp": "✅ (A) 病人為老年男性，全身淋巴結腫大、發燒、肝脾腫大、全血球減少，骨髓抹片見箭頭所示為 hemophagocytic lymphohistiocytosis（HLH）之吞噬血球（hemophagocytosis），符合 HLH 表現。\n❌ (B) dysplastic megakaryocyte 為骨髓造血不良之巨核細胞，與此臨床表現及圖示不符。\n❌ (C) dendritic cell with antigens 非此臨床情境之診斷。\n❌ (D) Reed-Sternberg cell 見於 Hodgkin lymphoma，病人多為局部淋巴結病變，不符全血球減少與 HLH 表現。\n📚 出處：Hemophagocytic lymphohistiocytosis 診斷；骨髓 hemophagocytosis 與臨床表現。"
+   "exp": "✅ (A) 病人為老年男性，全身淋巴結腫大、發燒、肝脾腫大、全血球減少，骨髓抹片見箭頭所示為 hemophagocytic lymphohistiocytosis（HLH）之吞噬血球（hemophagocytosis），符合 HLH 表現。\n❌ (B) dysplastic megakaryocyte 為骨髓造血不良之巨核細胞，與此臨床表現及圖示不符。\n❌ (C) dendritic cell with antigens 非此臨床情境之診斷。\n❌ (D) Reed-Sternberg cell 見於 Hodgkin lymphoma，病人多為局部淋巴結病變，不符全血球減少與 HLH 表現。\n📚 出處：Hemophagocytic lymphohistiocytosis 診斷；骨髓 hemophagocytosis 與臨床表現。",
+   "fig": "img/q/103090_311_22_40.webp"
   },
   {
    "n": 41,
@@ -672,7 +673,8 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt2'] = {
     "May Hegglin anomaly"
    ],
    "a": 1,
-   "exp": "✅ (B) 病人血小板 80,000/µL、出血時間延長、抹片見 giant platelet，凝集試驗呈 ADP 及 collagen 正常、ristocetin 反應低下，符合 Bernard-Soulier syndrome（GP Ib 缺乏）表現。\n❌ (A) vWD 同樣是 ristocetin 反應差，但通常血小板數目正常、不會有 giant platelet。\n❌ (C) Glanzmann thrombasthenia 的 ADP、collagen 凝集反應差，ristocetin 正常，與本題相反。\n❌ (D) May-Hegglin anomaly 以巨大血小板併白血球內 Döhle body 為特徵，凝集反應多正常。\n📚 出處：臨床血液學遺傳性血小板功能異常；Bernard-Soulier syndrome、GpIb/IX/V 缺損與 ristocetin 凝集試驗。"
+   "exp": "✅ (B) 病人血小板 80,000/µL、出血時間延長、抹片見 giant platelet，凝集試驗呈 ADP 及 collagen 正常、ristocetin 反應低下，符合 Bernard-Soulier syndrome（GP Ib 缺乏）表現。\n❌ (A) vWD 同樣是 ristocetin 反應差，但通常血小板數目正常、不會有 giant platelet。\n❌ (C) Glanzmann thrombasthenia 的 ADP、collagen 凝集反應差，ristocetin 正常，與本題相反。\n❌ (D) May-Hegglin anomaly 以巨大血小板併白血球內 Döhle body 為特徵，凝集反應多正常。\n📚 出處：臨床血液學遺傳性血小板功能異常；Bernard-Soulier syndrome、GpIb/IX/V 缺損與 ristocetin 凝集試驗。",
+   "fig": "img/q/103090_311_22_47.webp"
   },
   {
    "n": 48,

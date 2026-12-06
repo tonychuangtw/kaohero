@@ -310,7 +310,8 @@ window.APP_EXAM_PAPERS['den-114-1-dent2'] = {
     "戈林症候群（Gorlin syndrome）"
    ],
    "a": 3,
-   "exp": "✅ (D) 環口片上出現「多發性」顎骨透射破壞區、且每一處切片都是同樣的病變，最典型的就是戈林（痣樣基底細胞癌）症候群的多發性齒源性角化囊腫。\n❌ (A) 唐氏症的口腔表現是牙齒延遲萌發、相對巨舌與牙周病，不會有多發性顎骨破壞。\n❌ (B) 伊格爾症候群的問題在莖突過長，顎骨並無病灶。\n❌ (C) 庫欣氏症候群造成的是全身性骨密度下降，而不是多處界限清楚的破壞區。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Nevoid basal cell carcinoma syndrome）。"
+   "exp": "✅ (D) 環口片上出現「多發性」顎骨透射破壞區、且每一處切片都是同樣的病變，最典型的就是戈林（痣樣基底細胞癌）症候群的多發性齒源性角化囊腫。\n❌ (A) 唐氏症的口腔表現是牙齒延遲萌發、相對巨舌與牙周病，不會有多發性顎骨破壞。\n❌ (B) 伊格爾症候群的問題在莖突過長，顎骨並無病灶。\n❌ (C) 庫欣氏症候群造成的是全身性骨密度下降，而不是多處界限清楚的破壞區。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Nevoid basal cell carcinoma syndrome）。",
+   "fig": "img/q/114020_303_0202_21.webp"
   },
   {
    "n": 22,
@@ -352,7 +353,8 @@ window.APP_EXAM_PAPERS['den-114-1-dent2'] = {
     "黏膜類天疱瘡（mucous membrane pemphigoid）"
    ],
    "a": 0,
-   "exp": "✅ (A) 中年女性、雙側頰黏膜對稱出現、紗布擦不掉的白色病灶，這三個條件湊在一起最典型的就是口腔扁平苔癬（多呈 Wickham 網紋），並不是口腔癌。\n❌ (B) 上皮變異多為單側、單一部位的病灶，不會左右對稱同時出現。\n❌ (C) 假膜型念珠菌病的白斑可以被紗布擦掉，與本例不符。\n❌ (D) 黏膜類天疱瘡以剝脫性牙齦炎與水疱糜爛為主，不是擦不掉的白色斑塊。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Oral lichen planus）。"
+   "exp": "✅ (A) 中年女性、雙側頰黏膜對稱出現、紗布擦不掉的白色病灶，這三個條件湊在一起最典型的就是口腔扁平苔癬（多呈 Wickham 網紋），並不是口腔癌。\n❌ (B) 上皮變異多為單側、單一部位的病灶，不會左右對稱同時出現。\n❌ (C) 假膜型念珠菌病的白斑可以被紗布擦掉，與本例不符。\n❌ (D) 黏膜類天疱瘡以剝脫性牙齦炎與水疱糜爛為主，不是擦不掉的白色斑塊。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Oral lichen planus）。",
+   "fig": "img/q/114020_303_0202_24.webp"
   },
   {
    "n": 25,

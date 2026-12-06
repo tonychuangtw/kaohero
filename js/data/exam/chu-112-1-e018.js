@@ -656,7 +656,8 @@ window.APP_EXAM_PAPERS['chu-112-1-e018'] = {
     "(H, F, G)",
     "(H, E, G)"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112010_508_0601_46.webp"
   },
   {
    "n": 47,

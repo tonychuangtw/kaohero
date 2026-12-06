@@ -1126,7 +1126,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet6'] = {
     "OD＝1.15，因AUC（area under the curve）最大",
     "OD＝0.85，因最靠近左上角，其切線斜率趨近於1"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109100_314_66_79.webp"
   }
  ]
 };

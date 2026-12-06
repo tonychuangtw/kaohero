@@ -1047,7 +1047,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
     "signal-to-noise ratio（SNR）",
     "attenuation correction"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/113090_309_66_74.webp"
   },
   {
    "n": 75,

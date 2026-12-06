@@ -254,14 +254,15 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "關於下列之放大器，若電晶體操作於飽和區，且電流源為理想，下列敘述何者錯誤？VDDRG RDVoVi CIbias CS",
+   "q": "關於下列之放大器，若電晶體操作於飽和區，且電流源為理想，下列敘述何者錯誤？",
    "o": [
     "Ibias 增加，若電晶體維持操作於飽和區，則其電壓增益越大",
     "Cs=0 則其電壓增益為 0",
     "若 W/L 減少則電晶體可能從飽和區進入三極管區（triode region）",
     "若 RD 增加則電晶體可能從飽和區進入三極管區（triode region）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105070_909_2004_17.webp"
   },
   {
    "n": 18,
@@ -434,7 +435,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
     "該電路為高通放大器",
     "增加 Ib 有助於降低低頻-3 dB 頻率（ ωL ）",
     "Cc 增加有助於降低低頻-3 dB 頻率（ ωL ）",
-    "該電路為同相放大器V a"
+    "該電路為同相放大器"
    ],
    "a": 1,
    "fig": "img/q/105070_909_2004_29.webp",
@@ -444,7 +445,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之理想運算放大器電路， o (s) = ，求 ωn 為何？Vin 2 ωn 2s +s + ωnQ2 nFVin+5 kΩ 5 kΩ Vo－2 nF",
+   "q": "如圖所示之理想運算放大器電路， o (s) = ，求 ωn 為何？",
    "o": [
     "10 kHz",
     "50 kHz",
@@ -452,7 +453,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
     "200 kHz"
    ],
    "void": true,
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105070_909_2004_30.webp"
   },
   {
    "n": 31,
@@ -586,14 +588,15 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列為一被動式濾波器（Passive filter），試研判此電路是何種濾波器？L+ +CVi R Vo－ －",
+   "q": "下列為一被動式濾波器（Passive filter），試研判此電路是何種濾波器？",
    "o": [
     "低通濾波器",
     "高通濾波器",
     "帶通濾波器",
     "帶拒濾波器"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/105070_909_2004_40.webp"
   }
  ]
 };

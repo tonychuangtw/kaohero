@@ -222,7 +222,8 @@ window.APP_EXAM_PAPERS['den-115-1-dent3'] = {
     "取代性吸收（replacement resorption）",
     "炎性外吸收（external inflammatory resorption）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/115020_304_0203_15.webp"
   },
   {
    "n": 16,
@@ -571,7 +572,8 @@ window.APP_EXAM_PAPERS['den-115-1-dent3'] = {
     "③為 pulpal wall",
     "④為 gingival wall"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/115020_304_0203_40.webp"
   },
   {
    "n": 41,
@@ -599,7 +601,8 @@ window.APP_EXAM_PAPERS['den-115-1-dent3'] = {
     "塊填樹脂(bulkfill composite)"
    ],
    "a": 2,
-   "exp": "✅ (C) 前牙鄰接面窩洞失去舌側背景時，光線會穿透造成灰暗的透視感；用不透光樹脂在舌側先做一層遮色，就能擋住背景並重建自然的層次。\n❌ (A) 奈米混合型樹脂本身透明度高，無法解決透視。\n❌ (B) 微粒型樹脂的問題同樣是透明度。\n❌ (D) 塊填樹脂為了讓光透到底部反而更透明。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry, 7th ed.（Anterior composite：opaquers and layering）。"
+   "exp": "✅ (C) 前牙鄰接面窩洞失去舌側背景時，光線會穿透造成灰暗的透視感；用不透光樹脂在舌側先做一層遮色，就能擋住背景並重建自然的層次。\n❌ (A) 奈米混合型樹脂本身透明度高，無法解決透視。\n❌ (B) 微粒型樹脂的問題同樣是透明度。\n❌ (D) 塊填樹脂為了讓光透到底部反而更透明。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry, 7th ed.（Anterior composite：opaquers and layering）。",
+   "fig": "img/q/115020_304_0203_42.webp"
   },
   {
    "n": 43,

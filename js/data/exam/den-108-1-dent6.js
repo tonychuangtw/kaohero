@@ -251,7 +251,8 @@ window.APP_EXAM_PAPERS['den-108-1-dent6'] = {
     "第4條線，soft tissue pogonion與⿐下點之連線"
    ],
    "a": 2,
-   "exp": "✅ (C) Rickett's E line（審美線）是連接「鼻尖點」與「軟組織頦前點」的直線，用來評估上下唇相對於此線的前後位置。\n❌ (A) 連到下唇前緣不是任何標準審美線的定義。\n❌ (B) 連到上唇前緣同樣不是 E line。\n❌ (D) 連接鼻下點與頦前點的是 Steiner 的 S line 相關參考，不是 E line。\n📚 出處：Proffit, Contemporary Orthodontics，軟組織側面分析章節"
+   "exp": "✅ (C) Rickett's E line（審美線）是連接「鼻尖點」與「軟組織頦前點」的直線，用來評估上下唇相對於此線的前後位置。\n❌ (A) 連到下唇前緣不是任何標準審美線的定義。\n❌ (B) 連到上唇前緣同樣不是 E line。\n❌ (D) 連接鼻下點與頦前點的是 Steiner 的 S line 相關參考，不是 E line。\n📚 出處：Proffit, Contemporary Orthodontics，軟組織側面分析章節",
+   "fig": "img/q/108030_304_66_17.webp"
   },
   {
    "n": 18,
@@ -335,7 +336,8 @@ window.APP_EXAM_PAPERS['den-108-1-dent6'] = {
     "鎳鈦合⾦線較不銹鋼線呈現較接近⽔平之曲線"
    ],
    "a": 3,
-   "exp": "✅ (D) 鎳鈦合金線的硬度（stiffness）遠低於不銹鋼線，因此在力量─變形曲線上斜率小、曲線較接近水平，能在大範圍變形下維持輕而持續的力量。\n❌ (A) 力量─變形曲線的斜率是「硬度」，彈性模數要由應力─應變曲線求得。\n❌ (B) 彈性（springiness）是硬度的倒數，與斜率成「反比」。\n❌ (C) 斜率與硬度成「正比」，不是反比。\n📚 出處：Proffit, Contemporary Orthodontics，矯正線材的力學章節"
+   "exp": "✅ (D) 鎳鈦合金線的硬度（stiffness）遠低於不銹鋼線，因此在力量─變形曲線上斜率小、曲線較接近水平，能在大範圍變形下維持輕而持續的力量。\n❌ (A) 力量─變形曲線的斜率是「硬度」，彈性模數要由應力─應變曲線求得。\n❌ (B) 彈性（springiness）是硬度的倒數，與斜率成「反比」。\n❌ (C) 斜率與硬度成「正比」，不是反比。\n📚 出處：Proffit, Contemporary Orthodontics，矯正線材的力學章節",
+   "fig": "img/q/108030_304_66_23.webp"
   },
   {
    "n": 24,
@@ -377,7 +379,8 @@ window.APP_EXAM_PAPERS['den-108-1-dent6'] = {
     "上顎⾨齒之向前移動量很少⼤於2 mm"
    ],
    "a": 0,
-   "exp": "✅ (A) 錯誤在此。在移動範圍圖上，上顎門齒的「後移（內收）量大於前移量」，因為唇側骨板薄、往前推的空間有限。\n❌ (B) 正確。門齒可被拉出（extrusion）的量明顯大於可壓入（intrusion）的量。\n❌ (C) 正確。壓入量很少能超過 2 mm。\n❌ (D) 正確。單純的牙齒移動要讓上門齒前移超過 2 mm 相當困難。\n📚 出處：Proffit, Contemporary Orthodontics，移動範圍（envelope of discrepancy）章節"
+   "exp": "✅ (A) 錯誤在此。在移動範圍圖上，上顎門齒的「後移（內收）量大於前移量」，因為唇側骨板薄、往前推的空間有限。\n❌ (B) 正確。門齒可被拉出（extrusion）的量明顯大於可壓入（intrusion）的量。\n❌ (C) 正確。壓入量很少能超過 2 mm。\n❌ (D) 正確。單純的牙齒移動要讓上門齒前移超過 2 mm 相當困難。\n📚 出處：Proffit, Contemporary Orthodontics，移動範圍（envelope of discrepancy）章節",
+   "fig": "img/q/108030_304_66_26.webp"
   },
   {
    "n": 27,
@@ -866,7 +869,8 @@ window.APP_EXAM_PAPERS['den-108-1-dent6'] = {
     "Log-rank test"
    ],
    "a": 0,
-   "exp": "✅ (A) Kappa 係數專門用來衡量兩位評估者對同一批對象判讀結果的「一致性」，且已扣除純靠機率達成的一致，是信度分析的標準指標。\n❌ (B) McNemar 檢定比較的是配對資料的「差異（比例是否改變）」，不是一致性程度。\n❌ (C) 符號檢定用於配對樣本的中位數差異。\n❌ (D) Log-rank 檢定用於比較存活曲線。\n📚 出處：流行病學與生物統計學教科書，信度分析章節"
+   "exp": "✅ (A) Kappa 係數專門用來衡量兩位評估者對同一批對象判讀結果的「一致性」，且已扣除純靠機率達成的一致，是信度分析的標準指標。\n❌ (B) McNemar 檢定比較的是配對資料的「差異（比例是否改變）」，不是一致性程度。\n❌ (C) 符號檢定用於配對樣本的中位數差異。\n❌ (D) Log-rank 檢定用於比較存活曲線。\n📚 出處：流行病學與生物統計學教科書，信度分析章節",
+   "fig": "img/q/108030_304_66_61.webp"
   },
   {
    "n": 62,

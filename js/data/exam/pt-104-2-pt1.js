@@ -153,7 +153,8 @@ window.APP_EXAM_PAPERS['pt-104-2-pt1'] = {
     "陰部神經（Pudendal nerve）"
    ],
    "a": 1,
-   "exp": "✅ (B) 股神經（femoral nerve，L2–L4）支配大腿前側與內側皮膚感覺（前皮支、隱神經），受損造成該區感覺喪失。\n❌ (A) 坐骨神經支配大腿後側與小腿大部分感覺。\n❌ (C) 閉鎖神經支配大腿內側一小區（內側面中段）。\n❌ (D) 陰部神經支配會陰部。\n📚 出處：Moore's Clinically Oriented Anatomy，下肢神經皮節與周邊神經分布"
+   "exp": "✅ (B) 股神經（femoral nerve，L2–L4）支配大腿前側與內側皮膚感覺（前皮支、隱神經），受損造成該區感覺喪失。\n❌ (A) 坐骨神經支配大腿後側與小腿大部分感覺。\n❌ (C) 閉鎖神經支配大腿內側一小區（內側面中段）。\n❌ (D) 陰部神經支配會陰部。\n📚 出處：Moore's Clinically Oriented Anatomy，下肢神經皮節與周邊神經分布",
+   "fig": "img/q/104090_311_11_10.webp"
   },
   {
    "n": 11,
@@ -980,7 +981,8 @@ window.APP_EXAM_PAPERS['pt-104-2-pt1'] = {
     "不一定"
    ],
    "a": 1,
-   "exp": "✅ (B) 在步態週期 50-60%（站立末期，heel-off 至 toe-off），股四頭肌進行離心收縮以控制膝屈曲，肌肉功率為負值。\n❌ (A) 正值功率代表向心收縮，如擺盪初期。\n❌ (C) 功率為零代表等長收縮，不符此階段。\n❌ (D) 此階段肌肉收縮模式明確，非不一定。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，Knee 章節（muscle power）"
+   "exp": "✅ (B) 在步態週期 50-60%（站立末期，heel-off 至 toe-off），股四頭肌進行離心收縮以控制膝屈曲，肌肉功率為負值。\n❌ (A) 正值功率代表向心收縮，如擺盪初期。\n❌ (C) 功率為零代表等長收縮，不符此階段。\n❌ (D) 此階段肌肉收縮模式明確，非不一定。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，Knee 章節（muscle power）",
+   "fig": "img/q/104090_311_11_69.webp"
   },
   {
    "n": 70,
@@ -1050,7 +1052,8 @@ window.APP_EXAM_PAPERS['pt-104-2-pt1'] = {
     "左側髖外展肌需進行離心收縮"
    ],
    "a": 1,
-   "exp": "✅ (B) 踢球時左腳為支撐腳，左側髖外展肌需離心收縮以維持骨盆穩定，左側內收肌群並非放鬆，故敘述錯誤。\n❌ (A) 右腳踢球時右側髖內收肌群向心收縮使腿向內擺動。\n❌ (C) 踢球側（右側）骨盆向下傾斜，左側向上（Trendelenburg 方向）。\n❌ (D) 左側髖外展肌需離心收縮以維持骨盆水平。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，Hip 章節（踢球動作分析）"
+   "exp": "✅ (B) 踢球時左腳為支撐腳，左側髖外展肌需離心收縮以維持骨盆穩定，左側內收肌群並非放鬆，故敘述錯誤。\n❌ (A) 右腳踢球時右側髖內收肌群向心收縮使腿向內擺動。\n❌ (C) 踢球側（右側）骨盆向下傾斜，左側向上（Trendelenburg 方向）。\n❌ (D) 左側髖外展肌需離心收縮以維持骨盆水平。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，Hip 章節（踢球動作分析）",
+   "fig": "img/q/104090_311_11_74.webp"
   },
   {
    "n": 75,
@@ -1078,7 +1081,8 @@ window.APP_EXAM_PAPERS['pt-104-2-pt1'] = {
     "三者都一樣"
    ],
    "a": 2,
-   "exp": "✅ (C) 線性速度＝角速度×半徑。相同轉速下，半徑（c 的情況）最大者線速度最大。\n❌ (A) 半徑較小，線速度較小。\n❌ (B) 半徑居中，線速度居中。\n❌ (D) 半徑不同，線速度不會相同。\n📚 出處：Hall, Basic Biomechanics，角速度與線速度關係（v＝ωr）"
+   "exp": "✅ (C) 線性速度＝角速度×半徑。相同轉速下，半徑（c 的情況）最大者線速度最大。\n❌ (A) 半徑較小，線速度較小。\n❌ (B) 半徑居中，線速度居中。\n❌ (D) 半徑不同，線速度不會相同。\n📚 出處：Hall, Basic Biomechanics，角速度與線速度關係（v＝ωr）",
+   "fig": "img/q/104090_311_11_76.webp"
   },
   {
    "n": 77,

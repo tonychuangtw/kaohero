@@ -308,7 +308,8 @@ window.APP_EXAM_PAPERS['den-112-1-dent2'] = {
     "可能呈現陽性倪科史基氏徵象（positive Nikolsky's sign）"
    ],
    "a": 3,
-   "exp": "✅ (D) 中年婦女、口內出現水疱且水疱仍存在——最需要考慮的是天疱瘡；用手指側向推壓正常黏膜就能造成上皮剝離（陽性倪科史基氏徵象），是這類棘層鬆解疾病的典型表現。\n❌ (A) HIV 感染引起的是潰瘍與偽膜，不形成真正的水疱。\n❌ (B) 人類乳突病毒造成的是疣狀增生，不是水疱。\n❌ (C) 牛皮癬與口腔水疱性疾病沒有關聯。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Pemphigus vulgaris）。"
+   "exp": "✅ (D) 中年婦女、口內出現水疱且水疱仍存在——最需要考慮的是天疱瘡；用手指側向推壓正常黏膜就能造成上皮剝離（陽性倪科史基氏徵象），是這類棘層鬆解疾病的典型表現。\n❌ (A) HIV 感染引起的是潰瘍與偽膜，不形成真正的水疱。\n❌ (B) 人類乳突病毒造成的是疣狀增生，不是水疱。\n❌ (C) 牛皮癬與口腔水疱性疾病沒有關聯。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Pemphigus vulgaris）。",
+   "fig": "img/q/112020_303_22_21.webp"
   },
   {
    "n": 22,
@@ -685,7 +686,8 @@ window.APP_EXAM_PAPERS['den-112-1-dent2'] = {
     "③",
     "④"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/112020_303_22_48.webp"
   },
   {
    "n": 49,

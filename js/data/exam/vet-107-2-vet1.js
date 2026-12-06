@@ -96,7 +96,8 @@ window.APP_EXAM_PAPERS['vet-107-2-vet1'] = {
     "瀰漫性",
     "局部廣泛性"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107100_314_11_6.webp"
   },
   {
    "n": 7,

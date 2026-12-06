@@ -68,7 +68,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad2'] = {
     "2.72"
    ],
    "a": 2,
-   "exp": "✅ (C) ¹³N 與 ¹³C 的中性原子質量差約 0.00238 u，換算能量約 0.00238×931.5＝2.22 MeV，最接近 2.21 MeV。\n❌ (A) 0.68 MeV 低於此衰變的正子最大動能約 1.20 MeV，更小於總能階差。\n❌ (B) 1.70 MeV 約少算了一個電子的靜止能量 0.511 MeV。\n❌ (D) 2.72 MeV 約多算了一個電子的靜止能量。\n📚 出處：正子衰變的原子質量差與端點能量。[¹³N 核種資料](https://api.cnsc-ccsn.gc.ca/dms/digital-medias/radionuclide-information-booklet-2022-eng.pdf/object#page=14)"
+   "exp": "✅ (C) ¹³N 與 ¹³C 的中性原子質量差約 0.00238 u，換算能量約 0.00238×931.5＝2.22 MeV，最接近 2.21 MeV。\n❌ (A) 0.68 MeV 低於此衰變的正子最大動能約 1.20 MeV，更小於總能階差。\n❌ (B) 1.70 MeV 約少算了一個電子的靜止能量 0.511 MeV。\n❌ (D) 2.72 MeV 約多算了一個電子的靜止能量。\n📚 出處：正子衰變的原子質量差與端點能量。[¹³N 核種資料](https://api.cnsc-ccsn.gc.ca/dms/digital-medias/radionuclide-information-booklet-2022-eng.pdf/object#page=14)",
+   "fig": "img/q/106100_309_22_4.webp"
   },
   {
    "n": 5,

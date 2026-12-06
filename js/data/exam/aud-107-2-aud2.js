@@ -110,7 +110,8 @@ window.APP_EXAM_PAPERS['aud-107-2-aud2'] = {
     "90 dB HL",
     "100 dB HL"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107110_110_0902_6.webp"
   },
   {
    "n": 8,

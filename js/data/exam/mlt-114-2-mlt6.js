@@ -925,7 +925,8 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt6'] = {
     "Paracoccidioides brasiliensis"
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：Blastomyces dermatitidis 為系統性雙形性真菌，酵母態細胞直徑 8～15 μm、具厚壁且以寬基底出芽，痰與潰瘍滲出液可見，室溫黴菌態生長緩慢，與題述肺部浸潤、皮膚潰瘍及酵母大小相符。\n❌ (B) Coccidioides immitis 組織中形成 spherule 內含 endospore，非出芽酵母，且培養具高度傳染性。\n❌ (C) Histoplasma capsulatum 酵母態僅 2～4 μm，位於巨噬細胞內，體積明顯小於題述。\n❌ (D) Parablastomyces brasiliensis 酵母態呈多重出芽（steering wheel），直徑可達 10～60 μm，與題述單一出芽型態不符。\n📚 出處：臨床微生物學「系統性雙形性真菌形態鑑別」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Dimorphic Fungi 章節。"
+   "exp": "✅ (A) 說明：Blastomyces dermatitidis 為系統性雙形性真菌，酵母態細胞直徑 8～15 μm、具厚壁且以寬基底出芽，痰與潰瘍滲出液可見，室溫黴菌態生長緩慢，與題述肺部浸潤、皮膚潰瘍及酵母大小相符。\n❌ (B) Coccidioides immitis 組織中形成 spherule 內含 endospore，非出芽酵母，且培養具高度傳染性。\n❌ (C) Histoplasma capsulatum 酵母態僅 2～4 μm，位於巨噬細胞內，體積明顯小於題述。\n❌ (D) Parablastomyces brasiliensis 酵母態呈多重出芽（steering wheel），直徑可達 10～60 μm，與題述單一出芽型態不符。\n📚 出處：臨床微生物學「系統性雙形性真菌形態鑑別」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Dimorphic Fungi 章節。",
+   "fig": "img/q/114090_308_0503_65.webp"
   },
   {
    "n": 66,

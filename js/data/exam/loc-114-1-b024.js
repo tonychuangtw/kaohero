@@ -208,7 +208,8 @@ window.APP_EXAM_PAPERS['loc-114-1-b024'] = {
     "10 ns",
     "11 ns"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/114190_445_2109_14.webp"
   },
   {
    "n": 15,

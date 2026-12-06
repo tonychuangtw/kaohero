@@ -111,7 +111,8 @@ window.APP_EXAM_PAPERS['den-114-1-dent3'] = {
     "牙髓診斷：有症狀型不可逆性牙髓炎（symptomatic irreversible pulpitis）；牙根尖周圍診斷：無症狀型根尖周圍炎（asymptomatic apical periodontitis）"
    ],
    "a": 1,
-   "exp": "✅ (B) 齲齒已經探到牙髓腔代表牙髓不可能再自行恢復（不可逆性），但病人沒有自發痛、冷熱刺激的反應也未延長不適，所以屬「無症狀型」；而敲診、觸診皆正常且影像未見病灶，根尖組織則判為正常。\n❌ (A) 齲齒已穿通到牙髓，早已超過可逆性牙髓炎的範圍。\n❌ (C) 敲診與觸診正常、根尖無透射病灶，不能診斷為根尖周圍炎。\n❌ (D) 病人沒有自發痛也沒有咬痛，不符合「有症狀型」的定義。\n📚 出處：AAE Diagnostic Terminology；Cohen's Pathways of the Pulp, 12th ed.（Diagnosis）。"
+   "exp": "✅ (B) 齲齒已經探到牙髓腔代表牙髓不可能再自行恢復（不可逆性），但病人沒有自發痛、冷熱刺激的反應也未延長不適，所以屬「無症狀型」；而敲診、觸診皆正常且影像未見病灶，根尖組織則判為正常。\n❌ (A) 齲齒已穿通到牙髓，早已超過可逆性牙髓炎的範圍。\n❌ (C) 敲診與觸診正常、根尖無透射病灶，不能診斷為根尖周圍炎。\n❌ (D) 病人沒有自發痛也沒有咬痛，不符合「有症狀型」的定義。\n📚 出處：AAE Diagnostic Terminology；Cohen's Pathways of the Pulp, 12th ed.（Diagnosis）。",
+   "fig": "img/q/114020_304_0203_7.webp"
   },
   {
    "n": 8,
@@ -629,7 +630,8 @@ window.APP_EXAM_PAPERS['den-114-1-dent3'] = {
     "base"
    ],
    "a": 0,
-   "exp": "✅ (A) 去除深齲後髓壁會留下凹凸不平的凹陷，此時在凹陷周圍保留一圈平坦、與牙長軸垂直的齒質，就是所謂的周邊座（peripheral seat），它負責承接咬合力並提供汞齊的抗力形。\n❌ (B) 固位溝是在軸壁上刻出的溝槽，用途是防止填補物脫落而非承受咬合力。\n❌ (C) 咬合鈎靠是可撤式局部義齒的構造名稱，與此無關。\n❌ (D) 基底是墊在深窩洞底部的材料層，不是齒質構造。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry, 7th ed.（Amalgam preparation：pulpal floor and peripheral seat）。"
+   "exp": "✅ (A) 去除深齲後髓壁會留下凹凸不平的凹陷，此時在凹陷周圍保留一圈平坦、與牙長軸垂直的齒質，就是所謂的周邊座（peripheral seat），它負責承接咬合力並提供汞齊的抗力形。\n❌ (B) 固位溝是在軸壁上刻出的溝槽，用途是防止填補物脫落而非承受咬合力。\n❌ (C) 咬合鈎靠是可撤式局部義齒的構造名稱，與此無關。\n❌ (D) 基底是墊在深窩洞底部的材料層，不是齒質構造。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry, 7th ed.（Amalgam preparation：pulpal floor and peripheral seat）。",
+   "fig": "img/q/114020_304_0203_44.webp"
   },
   {
    "n": 45,

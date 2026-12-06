@@ -590,7 +590,8 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt2'] = {
     "Pelger-Huët anomaly"
    ],
    "a": 0,
-   "exp": "✅ (A) Chédiak-Higashi syndrome 的嗜中性球胞質內可見巨大、深染的嗜天青顆粒（giant granules），為此題圖片所示之典型形態。\n❌ (B) Neutrophil leucocytosis 只是嗜中性球數量增多，顆粒形態正常，可見中毒性顆粒但無巨大顆粒。\n❌ (C) May-Hegglin anomaly 的特徵是血小板巨大且減少，白血球內出現淡藍色 Döhle-like 包涵體，而非巨大嗜天青顆粒。\n❌ (D) Pelger-Huët anomaly 是核分葉不良（雙葉、pince-nez 核），顆粒本身無巨大化。\n📚 出處：Wintrobe's Clinical Hematology 白血球疾病章節；Chédiak-Higashi syndrome 巨大顆粒特徵。"
+   "exp": "✅ (A) Chédiak-Higashi syndrome 的嗜中性球胞質內可見巨大、深染的嗜天青顆粒（giant granules），為此題圖片所示之典型形態。\n❌ (B) Neutrophil leucocytosis 只是嗜中性球數量增多，顆粒形態正常，可見中毒性顆粒但無巨大顆粒。\n❌ (C) May-Hegglin anomaly 的特徵是血小板巨大且減少，白血球內出現淡藍色 Döhle-like 包涵體，而非巨大嗜天青顆粒。\n❌ (D) Pelger-Huët anomaly 是核分葉不良（雙葉、pince-nez 核），顆粒本身無巨大化。\n📚 出處：Wintrobe's Clinical Hematology 白血球疾病章節；Chédiak-Higashi syndrome 巨大顆粒特徵。",
+   "fig": "img/q/111020_308_22_41.webp"
   },
   {
    "n": 42,
@@ -604,7 +605,8 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt2'] = {
     "Chemotaxis"
    ],
    "a": 0,
-   "exp": "✅ (A) Chédiak-Higashi syndrome 患者嗜中性球的黏附（adhesion）與趨化、吞噬、殺菌功能缺損，其中黏附相關的細胞膜功能相對影響最小，故選黏附。\n❌ (B) 吞噬作用（phagocytosis）因微管組裝缺陷而受損。\n❌ (C) 殺菌功能因巨大溶酶體無法正常與吞噬體融合而明顯缺損。\n❌ (D) 趨化作用（chemotaxis）因微管及膜流動異常而受損害。\n📚 出處：Wintrobe's Clinical Hematology；Chédiak-Higashi syndrome 嗜中性球功能缺陷。"
+   "exp": "✅ (A) Chédiak-Higashi syndrome 患者嗜中性球的黏附（adhesion）與趨化、吞噬、殺菌功能缺損，其中黏附相關的細胞膜功能相對影響最小，故選黏附。\n❌ (B) 吞噬作用（phagocytosis）因微管組裝缺陷而受損。\n❌ (C) 殺菌功能因巨大溶酶體無法正常與吞噬體融合而明顯缺損。\n❌ (D) 趨化作用（chemotaxis）因微管及膜流動異常而受損害。\n📚 出處：Wintrobe's Clinical Hematology；Chédiak-Higashi syndrome 嗜中性球功能缺陷。",
+   "fig": "img/q/111020_308_22_41.webp"
   },
   {
    "n": 43,

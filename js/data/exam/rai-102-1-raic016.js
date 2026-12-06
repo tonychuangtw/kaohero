@@ -38,7 +38,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "n 通道金氧半場效電晶體（N-MOSFET）",
     "p 通道金氧半場效電晶體（P-MOSFET）",
     "n 通道接面場效電晶體（N-JFET）",
-    "p 通道接面場效電晶體（P-JFET） GD"
+    "p 通道接面場效電晶體（P-JFET）"
    ],
    "a": 1,
    "fig": "img/q/102080_908_2104_2.webp",
@@ -52,8 +52,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "o": [
     "參考電壓 VREF 為+6V",
     "當輸入電壓 Vi 為 5V，輸出電壓 Vo 約為-12V",
-    "當輸入電壓 Vi 為 7V，LED 燈為暗 10kΩ",
-    "此電路為比較器電路 VREF-Vo10kΩ Vi + 470Ω-12VLED"
+    "當輸入電壓 Vi 為 7V，LED 燈為暗",
+    "此電路為比較器電路"
    ],
    "a": 2,
    "fig": "img/q/102080_908_2104_3.webp",
@@ -107,10 +107,10 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "type": "single",
    "q": "圖示理想二極體電路中，試求輸入電壓 vI 的範圍，在此範圍內，輸出電壓 vO 的值將會隨輸入 vI 之變化而變化，其範圍為： D1 D2",
    "o": [
-    "1V ≤ v I ≤ 4 V+ 2 kΩ +",
-    "1.5 V ≤ v I ≤ 6 V 2 kΩvI vO",
-    "2 V ≤ vI ≤ 8 V 2 kΩ4V",
-    "4 V ≤ v I ≤ 10 V - -"
+    "1V ≤ v I ≤ 4 V",
+    "1.5 V ≤ v I ≤ 6 V",
+    "2 V ≤ vI ≤ 8 V",
+    "4 V ≤ v I ≤ 10 V"
    ],
    "a": 2,
    "fig": "img/q/102080_908_2104_7.webp",
@@ -123,9 +123,9 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "q": "如圖所示之電路，其共振頻率約為何？",
    "o": [
     "51.4 Hz",
-    "61.4 Hz50 Ω",
+    "61.4 Hz",
     "71.4 Hz",
-    "81.4 Hz 30 μF0.2 H"
+    "81.4 Hz"
    ],
    "a": 0,
    "fig": "img/q/102080_908_2104_8.webp",
@@ -137,10 +137,10 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "type": "single",
    "q": "圖示全波整流電路，若交流電 vS 之有效值電壓為 10 Vrms，二極體導通時的壓降 VD 為 0.7 V，則此電路中使用的二極體崩潰電壓應至少為：",
    "o": [
-    "6.3 V +",
+    "6.3 V",
     "9.3 V",
-    "13.3 V ac - vO +vS",
-    "17.3 V-"
+    "13.3 V",
+    "17.3 V"
    ],
    "a": 2,
    "fig": "img/q/102080_908_2104_9.webp"
@@ -152,11 +152,12 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "q": "若 P-N 接面二極體之導通電壓為 0.7 V，且導通電阻值為 0，若 Vi=A sinωt，下列敘述何者正確？",
    "o": [
     "若 A<0.7 V，則二極體兩端壓差為 0 1 kΩ",
-    "若 A=1 V，則電阻上之峰值電流 0.3 mA +",
-    "若 A=2 V，則電阻上之峰值電流為 0.65 mA R1",
+    "若 A=1 V，則電阻上之峰值電流 0.3 mA",
+    "若 A=2 V，則電阻上之峰值電流為 0.65 mA",
     "若 A>0.7 V，則電阻上之電流為直流電Vi D1 D2R-1 kΩ"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102080_908_2104_10.webp"
   },
   {
    "n": 11,
@@ -166,7 +167,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "o": [
     "限制電流 AC 電源 接至負載",
     "限制電壓",
-    "提供定電流源 R1",
+    "提供定電流源",
     "解調接至控制端D1 R2"
    ],
    "a": 1,
@@ -179,10 +180,10 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "type": "single",
    "q": "今有一電路如圖所示，其中 VP1=VP2=6 V、R1=10 kΩ、R2=5 kΩ，啟動二極體導通的端電壓須達 0.7 V以上，則電路中兩顆二極體導通的情形為何？",
    "o": [
-    "D1(ON), D2(ON) VP1",
-    "D1(ON), D2(OFF) R2",
+    "D1(ON), D2(ON)",
+    "D1(ON), D2(OFF)",
     "D1(OFF), D2(ON)",
-    "D1(OFF), D2(OFF)+D1 D2 Vout-GNDR1-VP2"
+    "D1(OFF), D2(OFF)"
    ],
    "a": 2,
    "fig": "img/q/102080_908_2104_12.webp",
@@ -209,9 +210,9 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "q": "如圖中具有負載電阻 R 的箝位電路中，電容值對於輸出波形的影響為何？",
    "o": [
     "不會有影響",
-    "影響直流準位的移動量 Vi Vo",
-    "影響輸出波形的頻率 C",
-    "電容值愈大，輸出波形愈接近輸入波形 R"
+    "影響直流準位的移動量",
+    "影響輸出波形的頻率",
+    "電容值愈大，輸出波形愈接近輸入波形"
    ],
    "a": 3,
    "fig": "img/q/102080_908_2104_14.webp"
@@ -223,9 +224,9 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "q": "如圖所示電路，齊納二極體的 VZ=5 V，電源 V=15 V，RL=1 kΩ，若齊納二極體容許的最大 IZ 電流 IZmax為 20 mA，則 R 的最小值 Rmin 應為多大？ V",
    "o": [
     "200 Ω",
-    "300 ΩR",
+    "300 Ω",
     "400 Ω",
-    "500 Ω+ IZRLVZ-"
+    "500 Ω"
    ],
    "a": 2,
    "fig": "img/q/102080_908_2104_15.webp",
@@ -238,9 +239,9 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "q": "如圖的共集（CC）放大器（其偏壓未示）。若電晶體的轉導參數為 gm，輸出電阻為 ro，則此放大器的電壓增益約為何？ +VCC",
    "o": [
     "gmRE",
-    "gmRE/(1+gmRE) vI",
+    "gmRE/(1+gmRE)",
     "-gmRE",
-    "-gmRE/(1+gmRE) voRE"
+    "-gmRE/(1+gmRE)"
    ],
    "a": 1,
    "fig": "img/q/102080_908_2104_16.webp",
@@ -253,9 +254,9 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "q": "分析如圖之電路，若 MOSFET 之轉導值 gm=1 mA/V 且操作於飽和區，元件之輸出阻抗 ro=10 kΩ，RD=10 kΩ，RG=10 kΩ，試求 Vo/Ii=？ VDD",
    "o": [
     "-90/11",
-    "-10 RD",
+    "-10",
     "-15/2",
-    "-25/3 RGVOC1Ii"
+    "-25/3"
    ],
    "a": 2,
    "fig": "img/q/102080_908_2104_17.webp",
@@ -267,10 +268,10 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "type": "single",
    "q": "如圖所示電路中電晶體的β=100 且爾利電壓（Early Voltage）為無窮大，請問電路的頻寬約為多少？",
    "o": [
-    "57 MHz+5 V",
+    "57 MHz",
     "60 MHz",
-    "65 MHzRC=5.6 kΩ",
-    "70 MHz VoViCL=0.5 pF"
+    "65 MHz",
+    "70 MHz"
    ],
    "a": 0,
    "fig": "img/q/102080_908_2104_18.webp",
@@ -282,10 +283,10 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "type": "single",
    "q": "如圖所示之放大器，若電晶體操作於飽和區，且其高頻 3dB 頻率 ωH 遠高於低頻 3dB 頻率 ωL，忽略元件本身之寄生電容，下列敘述何者錯誤？",
    "o": [
-    "降低 RS 可提高中頻增益 VDD",
+    "降低 RS 可提高中頻增益",
     "降低 CS 可增加 ωH - ωL",
-    "降低 CD 可增加 ωH - ωL RD CDRGVo",
-    "增加 RG 可增加 ωH - ωLcViRS CS"
+    "降低 CD 可增加 ωH - ωL",
+    "增加 RG 可增加 ωH - ωL"
    ],
    "a": 1,
    "fig": "img/q/102080_908_2104_19.webp",
@@ -311,10 +312,10 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "type": "single",
    "q": "如圖所示電路主要作用為：",
    "o": [
-    "電壓緩衝器（Voltage Buffer） ＿＿＿ VDD",
-    "電流放大器（Current Amplifier）Rsig",
-    "轉阻放大器（Transresistance Amplifier） ＿＿＿ vo",
-    "截波電路（Limiter Circuit） ＿＿＿ + v ＿＿＿ RG- sigRL-VSS"
+    "電壓緩衝器（Voltage Buffer）",
+    "電流放大器（Current Amplifier）",
+    "轉阻放大器（Transresistance Amplifier）",
+    "截波電路（Limiter Circuit）"
    ],
    "a": 0,
    "fig": "img/q/102080_908_2104_21.webp",
@@ -326,10 +327,10 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "type": "single",
    "q": "如圖所示電路中場效電晶體（FET）之 Vt = -1 V、μpCox(W/L)=2 mA/V2，若 FET 工作在飽和區，且電流 ID= 1 mA、VDD=5 V，則電壓 VG 應為若干伏特？",
    "o": [
-    "4.5 VVDD",
+    "4.5 V",
     "4V",
-    "3.5 V RG1",
-    "3VVGIDRG2RD"
+    "3.5 V",
+    "3V"
    ],
    "a": 3,
    "fig": "img/q/102080_908_2104_22.webp",
@@ -397,10 +398,10 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "type": "single",
    "q": "請問下圖高通濾波器電路之 3 分貝（或截止）頻率約為多少？",
    "o": [
-    "160 Hz R1",
-    "230 Hz7.07 kΩ",
-    "450 Hz C1 C2Vi +",
-    "700 Hz 0.1μF 0.1μF Vo-R214.14 kΩ"
+    "160 Hz",
+    "230 Hz",
+    "450 Hz",
+    "700 Hz"
    ],
    "a": 0,
    "fig": "img/q/102080_908_2104_27.webp",
@@ -412,10 +413,10 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "type": "single",
    "q": "如圖所示為一 BJT 差動對（Differential-Pair）電路。Q1= Q2，並設工作於主動模式（active-mode）。則呈現在兩基極端的差動輸入電阻（Differential Input Resistance）Rid 以熱電壓（Thermal Voltage）VT 表示為： ＿＿＿ VCC",
    "o": [
-    "VT/IRC ＿＿＿ RC",
+    "VT/I",
     "(β+1)VT/I",
-    "2(β+1)VT/I ＿＿＿ B1",
-    "4(β+1)VT/I ＿＿＿ Q1 ＿＿＿ Q2B2RidI-VEE"
+    "2(β+1)VT/I",
+    "4(β+1)VT/I"
    ],
    "a": 3,
    "fig": "img/q/102080_908_2104_28.webp",
@@ -441,10 +442,10 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "type": "single",
    "q": "如圖示電路，電晶體電流放大率 β =100，若 RC=5 kΩ，Re=200 Ω，I=1 mA，則差模輸入阻抗 Rid 約為多少？ VCC",
    "o": [
-    "400 ΩRC RC",
+    "400 Ω",
     "500 Ω",
-    "40 kΩQ1 Q2",
-    "50 kΩRe ReIRid-VEE"
+    "40 kΩ",
+    "50 kΩ"
    ],
    "a": 3,
    "fig": "img/q/102080_908_2104_30.webp",
@@ -470,7 +471,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "type": "single",
    "q": "如圖所示放大器，外接電容為 CC1、CC2 和 CS，MOSFET 的寄生電容為 Cgs 和 Cgd。有關此放大器電路的高頻響應，下列敘述何者正確？VDDRDVoRS CC1 CC2Q1RL+- VsigRG CSI",
    "o": [
-    "主要是受外接電容的影響 -VSS",
+    "主要是受外接電容的影響",
     "主要是受 MOSFET 寄生電容的影響",
     "受外接電容與 MOSFET 寄生電容的影響程度均相同",
     "主要受其他電容影響，但受外接電容與 MOSFET 寄生電容的影響程度不大"
@@ -485,10 +486,10 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "type": "single",
    "q": "由電阻 R1、R2 和運算放大器組成的非反相放大器（Non-Inverting Amplifier），如圖所示。其中 R1=1kΩ，R2=1MΩ。運算放大器的輸出飽和電壓為±10V，輸入偏移電壓（Input Offset Voltage, Vos）為 5mV。若輸入 VIN 為正弦訊號，則其最大輸入振幅大約為多少才不會造成輸出訊號失真？",
    "o": [
-    "15 mV R2",
+    "15 mV",
     "10 mV",
-    "5 mVR1",
-    "2 mV-VO+VIN"
+    "5 mV",
+    "2 mV"
    ],
    "a": 2,
    "fig": "img/q/102080_908_2104_33.webp",
@@ -500,10 +501,10 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "type": "single",
    "q": "如圖所示之電路，其運算放大器之飽和電壓為 ± 15 V，則此電路之遲滯（hysteresis）電壓範圍為何？",
    "o": [
-    "10 V 2kΩ",
+    "10 V",
     "12 V",
-    "15 V +VCC",
-    "18 V 3kΩ3V +VoVi --VCC"
+    "15 V",
+    "18 V"
    ],
    "a": 3,
    "fig": "img/q/102080_908_2104_34.webp",
@@ -516,9 +517,9 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "q": "分析如圖之電路，若 MOSFET 之轉導值 gm=1 mA/V 且操作於飽和區，臨界電壓 Vth=1 V，VGS=1.2 V，求 RD=？ 5V",
    "o": [
     "19 kΩ",
-    "25 kΩ RD",
+    "25 kΩ",
     "38 kΩ",
-    "45 kΩ RGVoC2RLC1Vi"
+    "45 kΩ"
    ],
    "a": 2,
    "fig": "img/q/102080_908_2104_35.webp",
@@ -530,10 +531,10 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "type": "single",
    "q": "如圖之電路，運算放大器之飽和電壓為 ± 15 V，若 Vo 之週期為 3 ms，則 R2/R1 為何？",
    "o": [
-    "1/10 0.2μF",
+    "1/10",
     "1/4",
     "1/3",
-    "1/2 - 15kΩ-+R1 + VoR2"
+    "1/2"
    ],
    "a": 1,
    "fig": "img/q/102080_908_2104_36.webp",
@@ -545,12 +546,13 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "type": "single",
    "q": "分析以下之電路，若 MOSFET 皆操作在飽和區且轉導值 gm 為 1 mA/V，元件之輸出阻抗 ro 皆為 10 kΩ，試求 Vo / Vi 約為多少？",
    "o": [
-    "10 VDD",
+    "10",
     "7.5",
     "25/6",
-    "25/11Vi 10 kΩM1VoM2 M3"
+    "25/11"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/102080_908_2104_37.webp"
   },
   {
    "n": 38,
@@ -558,10 +560,10 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "type": "single",
    "q": "如圖所示之電路，若 MOSFET 操作在飽和區（Saturation Region）且轉導值(gm)為 1 mA/V。若忽略元件之輸出阻抗(ro)，則輸出(Vo)對輸入(Vi)之共模增益（Common Mode Gain）Acm=？",
    "o": [
-    "0 VDD",
+    "0",
     "1/11",
     "1/10",
-    "∞ M3 M4VoVi+ M1 M2 Vi-10 kΩ"
+    "∞"
    ],
    "a": 0,
    "fig": "img/q/102080_908_2104_38.webp"
@@ -573,9 +575,9 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "q": "相較於單級共射極（CE）放大器，圖示 CC-CE 串接電路之主要優點在於提高：",
    "o": [
     "輸入阻抗、輸出阻抗",
-    "輸入阻抗、頻寬 VCC",
+    "輸入阻抗、頻寬",
     "輸出阻抗、電壓增益 vo/vi",
-    "輸出阻抗、頻寬 I2viQ1 voQ2I1"
+    "輸出阻抗、頻寬"
    ],
    "a": 1,
    "fig": "img/q/102080_908_2104_39.webp",

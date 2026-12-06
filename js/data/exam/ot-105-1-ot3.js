@@ -265,7 +265,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot3'] = {
     "大拇指掌指關節固定副木（thumb carpometacarpal immobilization splint）"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：因題幹所述紙型無法於文字中呈現，僅能依官方答案D判讀為大拇指掌指關節固定副木，其設計包覆第一掌骨並固定拇指CMP關節。\n❌ (A) 尺側腕固定副木主要固定手腕尺側，設計不同。\n❌ (B) 拇指穿洞腕副木設計有拇指穿出孔，用於腕部固定並允許拇指活動。\n❌ (C) 腹側腕固定副木固定手腕於腹側，不含拇指CMP固定。\n📚 出處：手部副木分類－thumb CMC immobilization splint；職能治療副木學"
+   "fig": "img/q/105020_312_33_18.webp"
   },
   {
    "n": 19,

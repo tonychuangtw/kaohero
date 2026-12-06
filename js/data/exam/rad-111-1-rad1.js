@@ -180,7 +180,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad1'] = {
     "蹠肌（plantaris）",
     "比目魚肌（soleus）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/111020_309_11_12.webp"
   },
   {
    "n": 13,

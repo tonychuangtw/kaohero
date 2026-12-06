@@ -391,7 +391,8 @@ window.APP_EXAM_PAPERS['vet-115-2-vet4'] = {
     "continuous horizontal mattress suture",
     "near-far-far-near suture"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/115090_314_1004_27.webp"
   },
   {
    "n": 28,

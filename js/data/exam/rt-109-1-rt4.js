@@ -333,7 +333,8 @@ window.APP_EXAM_PAPERS['rt-109-1-rt4'] = {
     "自動驅動（autotriggering）",
     "反向驅動（reverse triggering）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109020_313_44_23.webp"
   },
   {
    "n": 24,

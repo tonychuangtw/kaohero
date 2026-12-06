@@ -618,7 +618,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad6'] = {
     "給予利尿劑排除結構性阻塞（mechanical obstruction）",
     "結束造影"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107020_309_66_43.webp"
   },
   {
    "n": 44,

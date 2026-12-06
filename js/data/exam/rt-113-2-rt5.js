@@ -96,7 +96,8 @@ window.APP_EXAM_PAPERS['rt-113-2-rt5'] = {
     "體外膜性二氧化碳移除機（extracorporeal carbon dioxide removal, ECCO2R）"
    ],
    "a": 0,
-   "exp": "✅ (A) FiO₂ 已達 1.0，PaO₂ 仍僅 55 mmHg，又需高劑量升壓劑。VA-ECMO 將氧合血送回體動脈，可同時支持氣體交換與全身灌流。\n❌ (B) VV-ECMO 將血送回靜脈，全身灌流仍依賴病人的心輸出量。\n❌ (C) VA-ECMO 已能提供兩種支持，題中沒有同時裝設兩套迴路的依據。\n❌ (D) ECCO₂R 主要移除 CO₂，無法提供本例所需的循環支持及充分氧合。\n📚 出處：體外生命支持之 VA-ECMO、VV-ECMO 與 ECCO₂R 功能"
+   "exp": "✅ (A) FiO₂ 已達 1.0，PaO₂ 仍僅 55 mmHg，又需高劑量升壓劑。VA-ECMO 將氧合血送回體動脈，可同時支持氣體交換與全身灌流。\n❌ (B) VV-ECMO 將血送回靜脈，全身灌流仍依賴病人的心輸出量。\n❌ (C) VA-ECMO 已能提供兩種支持，題中沒有同時裝設兩套迴路的依據。\n❌ (D) ECCO₂R 主要移除 CO₂，無法提供本例所需的循環支持及充分氧合。\n📚 出處：體外生命支持之 VA-ECMO、VV-ECMO 與 ECCO₂R 功能",
+   "fig": "img/q/113090_313_55_6.webp"
   },
   {
    "n": 7,
@@ -360,7 +361,8 @@ window.APP_EXAM_PAPERS['rt-113-2-rt5'] = {
     "左側呼吸器相關性肺炎",
     "右側氣胸"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/113090_313_55_25.webp"
   },
   {
    "n": 26,

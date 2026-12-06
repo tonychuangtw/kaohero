@@ -926,7 +926,8 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
     "Microsporum"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：痰中可見透明、分節菌絲，分生孢子柄末端膨大成囊泡並長出瓶狀物（phialides），為 Aspergillus 典型的顯微形態；菌絲呈 45 度角分支亦符合麴菌特徵。\n❌ (A) Mucor 為寬大、不分節之菌絲，呈直角分支，且無囊泡與瓶狀構造。\n❌ (C) Penicillium 分生孢子柄呈掃帚狀分支，非頂端膨大囊泡。\n❌ (D) Microsporum 為皮癬菌，感染皮膚與毛髮，不造成肺部痰中大量菌絲。\n📚 出處：臨床微生物學「黴菌鏡檢形態」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Aspergillus 菌種鑑定章節。"
+   "exp": "✅ (B) 說明：痰中可見透明、分節菌絲，分生孢子柄末端膨大成囊泡並長出瓶狀物（phialides），為 Aspergillus 典型的顯微形態；菌絲呈 45 度角分支亦符合麴菌特徵。\n❌ (A) Mucor 為寬大、不分節之菌絲，呈直角分支，且無囊泡與瓶狀構造。\n❌ (C) Penicillium 分生孢子柄呈掃帚狀分支，非頂端膨大囊泡。\n❌ (D) Microsporum 為皮癬菌，感染皮膚與毛髮，不造成肺部痰中大量菌絲。\n📚 出處：臨床微生物學「黴菌鏡檢形態」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Aspergillus 菌種鑑定章節。",
+   "fig": "img/q/113090_308_44_65.webp"
   },
   {
    "n": 66,
@@ -968,7 +969,8 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
     "Trichophyton rubrum"
    ],
    "a": 3,
-   "exp": "✅ (D) 說明：Trichophyton rubrum 菌落表面白色、背面深紅色，鏡檢可見大量小分生孢子，為足部皮癬菌（tinea pedis）最常見病原。\n❌ (A) Microsporum audouinii 需特殊營養，菌落為棕黃色，不分節，主要感染頭髮。\n❌ (B) Microsporum canis 菌落呈黃橙色，鏡檢可見紡錘形大分生孢子。\n❌ (C) Epidermophyton floccosum 菌落為卡其色絨毛狀，僅產大分生孢子，無小分生孢子。\n📚 出處：臨床微生物學「皮癬菌鑑定」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Dermatophytes 章節。"
+   "exp": "✅ (D) 說明：Trichophyton rubrum 菌落表面白色、背面深紅色，鏡檢可見大量小分生孢子，為足部皮癬菌（tinea pedis）最常見病原。\n❌ (A) Microsporum audouinii 需特殊營養，菌落為棕黃色，不分節，主要感染頭髮。\n❌ (B) Microsporum canis 菌落呈黃橙色，鏡檢可見紡錘形大分生孢子。\n❌ (C) Epidermophyton floccosum 菌落為卡其色絨毛狀，僅產大分生孢子，無小分生孢子。\n📚 出處：臨床微生物學「皮癬菌鑑定」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Dermatophytes 章節。",
+   "fig": "img/q/113090_308_44_68.webp"
   },
   {
    "n": 69,

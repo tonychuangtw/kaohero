@@ -334,7 +334,8 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
     "三重峰（triplet）",
     "四重峰（quartet）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108030_305_22_23.webp"
   },
   {
    "n": 24,

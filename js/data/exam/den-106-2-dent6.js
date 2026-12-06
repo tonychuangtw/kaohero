@@ -180,7 +180,8 @@ window.APP_EXAM_PAPERS['den-106-2-dent6'] = {
     "Angle Class Ⅱ division 2",
     "Angle Class Ⅲ"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106100_304_66_12.webp"
   },
   {
    "n": 13,
@@ -236,7 +237,8 @@ window.APP_EXAM_PAPERS['den-106-2-dent6'] = {
     "fusion tooth"
    ],
    "a": 0,
-   "exp": "✅ (A) 出現在兩顆上顎中門齒（#11、#21）之間、使牙數超過正常的牙齒，就是正中多生牙（mesiodens），屬多生齒最常見的型態，好發於混合齒列期男童，常造成中門齒間隙、中門齒萌發遲滯或偏位。\n❌ (B) 牙齒異位（transposition）是兩顆恆牙互換位置（如犬齒與第一小臼齒），牙數仍正常，不會在中線多出一顆牙。\n❌ (C) 阻生齒埋在骨內未萌出，口內正面照片上看不到牙冠出現在齒列之間。\n❌ (D) 融合牙是兩個牙胚結合成一顆異常寬大的牙，結果是牙數減少而非增加。\n📚 出處：Neville, Oral and Maxillofacial Pathology（Supernumerary teeth：mesiodens）；McDonald, Dentistry for the Child and Adolescent。"
+   "exp": "✅ (A) 出現在兩顆上顎中門齒（#11、#21）之間、使牙數超過正常的牙齒，就是正中多生牙（mesiodens），屬多生齒最常見的型態，好發於混合齒列期男童，常造成中門齒間隙、中門齒萌發遲滯或偏位。\n❌ (B) 牙齒異位（transposition）是兩顆恆牙互換位置（如犬齒與第一小臼齒），牙數仍正常，不會在中線多出一顆牙。\n❌ (C) 阻生齒埋在骨內未萌出，口內正面照片上看不到牙冠出現在齒列之間。\n❌ (D) 融合牙是兩個牙胚結合成一顆異常寬大的牙，結果是牙數減少而非增加。\n📚 出處：Neville, Oral and Maxillofacial Pathology（Supernumerary teeth：mesiodens）；McDonald, Dentistry for the Child and Adolescent。",
+   "fig": "img/q/106100_304_66_16.webp"
   },
   {
    "n": 17,
@@ -250,7 +252,8 @@ window.APP_EXAM_PAPERS['den-106-2-dent6'] = {
     "第4條線，nasion與A point之連線"
    ],
    "a": 1,
-   "exp": "✅ (B) Rickett's 審美線（E-line）是連接「鼻尖點」與「軟組織頦前點」的直線，用來評估上下唇的前後位置。\n❌ (A) 連到上唇前緣不是 E-line 的定義。\n❌ (C) 鼻根點與 B 點的連線不是軟組織分析線。\n❌ (D) 鼻根點與 A 點的連線同樣不是 E-line。\n📚 出處：Proffit, Contemporary Orthodontics，軟組織側面分析章節"
+   "exp": "✅ (B) Rickett's 審美線（E-line）是連接「鼻尖點」與「軟組織頦前點」的直線，用來評估上下唇的前後位置。\n❌ (A) 連到上唇前緣不是 E-line 的定義。\n❌ (C) 鼻根點與 B 點的連線不是軟組織分析線。\n❌ (D) 鼻根點與 A 點的連線同樣不是 E-line。\n📚 出處：Proffit, Contemporary Orthodontics，軟組織側面分析章節",
+   "fig": "img/q/106100_304_66_17.webp"
   },
   {
    "n": 18,
@@ -320,7 +323,8 @@ window.APP_EXAM_PAPERS['den-106-2-dent6'] = {
     "2,500gm-mm"
    ],
    "a": 3,
-   "exp": "✅ (D) 力矩＝力量×力臂；施力點到抗力中心的距離為 10＋15＝25 mm，100 公克×25 mm＝2,500 gm-mm。\n❌ (A) 500 是以 5 mm 力臂計算的結果。\n❌ (B) 1,000 只算了 A 到 B 的 10 mm。\n❌ (C) 1,500 只算了 B 到 C 的 15 mm。\n📚 出處：Proffit, Contemporary Orthodontics，力矩與力偶章節"
+   "exp": "✅ (D) 力矩＝力量×力臂；施力點到抗力中心的距離為 10＋15＝25 mm，100 公克×25 mm＝2,500 gm-mm。\n❌ (A) 500 是以 5 mm 力臂計算的結果。\n❌ (B) 1,000 只算了 A 到 B 的 10 mm。\n❌ (C) 1,500 只算了 B 到 C 的 15 mm。\n📚 出處：Proffit, Contemporary Orthodontics，力矩與力偶章節",
+   "fig": "img/q/106100_304_66_22.webp"
   },
   {
    "n": 23,
@@ -389,7 +393,8 @@ window.APP_EXAM_PAPERS['den-106-2-dent6'] = {
     "皮爾氏症（Pierre Robin sequence）",
     "克魯氏症（Crouzon's syndrome）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106100_304_66_27.webp"
   },
   {
    "n": 28,
@@ -531,7 +536,8 @@ window.APP_EXAM_PAPERS['den-106-2-dent6'] = {
    "a": 0,
    "alt": [
     1
-   ]
+   ],
+   "fig": "img/q/106100_304_66_37.webp"
   },
   {
    "n": 38,
@@ -840,7 +846,8 @@ window.APP_EXAM_PAPERS['den-106-2-dent6'] = {
     "慢性念球菌病（chronic candidiasis）"
    ],
    "a": 2,
-   "exp": "✅ (C) 突發性的牙齦出血合併疼痛，是急性壞死潰瘍性牙齦炎的典型表現（乳頭壞死呈打洞狀、口臭、觸痛出血）。\n❌ (A) 急性念珠菌症以白色偽膜為主，不會突然大量出血。\n❌ (B) 廣泛性青春期前牙周炎以牙齒鬆動與骨破壞為主，病程緩慢。\n❌ (D) 慢性念珠菌症以紅斑或增生為表現。\n📚 出處：Newman and Carranza's Clinical Periodontology，壞死性牙周疾病章節"
+   "exp": "✅ (C) 突發性的牙齦出血合併疼痛，是急性壞死潰瘍性牙齦炎的典型表現（乳頭壞死呈打洞狀、口臭、觸痛出血）。\n❌ (A) 急性念珠菌症以白色偽膜為主，不會突然大量出血。\n❌ (B) 廣泛性青春期前牙周炎以牙齒鬆動與骨破壞為主，病程緩慢。\n❌ (D) 慢性念珠菌症以紅斑或增生為表現。\n📚 出處：Newman and Carranza's Clinical Periodontology，壞死性牙周疾病章節",
+   "fig": "img/q/106100_304_66_59.webp"
   },
   {
    "n": 60,
@@ -854,7 +861,8 @@ window.APP_EXAM_PAPERS['den-106-2-dent6'] = {
     "使用chlorhexidine漱口水"
    ],
    "a": 0,
-   "exp": "✅ (A) 錯誤在此。含氟漱口水的作用是預防齲齒，對急性壞死潰瘍性牙齦炎的細菌感染與壞死組織沒有治療作用。\n❌ (B) 正確。合併全身症狀時可給予青黴素等抗生素。\n❌ (C) 正確。稀釋的雙氧水可藉釋氧抑制厭氧菌並清潔壞死組織。\n❌ (D) 正確。氯己定漱口水可有效控制菌斑與細菌量。\n📚 出處：Newman and Carranza's Clinical Periodontology，壞死性牙周疾病的治療章節"
+   "exp": "✅ (A) 錯誤在此。含氟漱口水的作用是預防齲齒，對急性壞死潰瘍性牙齦炎的細菌感染與壞死組織沒有治療作用。\n❌ (B) 正確。合併全身症狀時可給予青黴素等抗生素。\n❌ (C) 正確。稀釋的雙氧水可藉釋氧抑制厭氧菌並清潔壞死組織。\n❌ (D) 正確。氯己定漱口水可有效控制菌斑與細菌量。\n📚 出處：Newman and Carranza's Clinical Periodontology，壞死性牙周疾病的治療章節",
+   "fig": "img/q/106100_304_66_59.webp"
   },
   {
    "n": 61,

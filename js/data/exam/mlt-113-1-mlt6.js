@@ -1023,7 +1023,8 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt6'] = {
     "Trichophyton interdigitale"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：題幹敘述環形紅斑並鏡檢見大分生孢子，M. canis 之特徵為梭形、壁厚、具棘狀突起的大分生孢子，常致體癬環形病灶，符合所述。\n❌ (A) T. rubrum 大分生孢子罕見或形態細長，非典型棘狀，且病灶脫屑較明顯。\n❌ (C) E. floccosum 不產大分生孢子，僅有棍棒狀大分生孢子（macroconidia 少見），不符。\n❌ (D) T. interdigitale 主要致足癬，少見產大分生孢子，形態亦不符。\n📚 出處：臨床微生物學「皮癬菌形態與感染」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Dermatophytes 章節。"
+   "exp": "✅ (B) 說明：題幹敘述環形紅斑並鏡檢見大分生孢子，M. canis 之特徵為梭形、壁厚、具棘狀突起的大分生孢子，常致體癬環形病灶，符合所述。\n❌ (A) T. rubrum 大分生孢子罕見或形態細長，非典型棘狀，且病灶脫屑較明顯。\n❌ (C) E. floccosum 不產大分生孢子，僅有棍棒狀大分生孢子（macroconidia 少見），不符。\n❌ (D) T. interdigitale 主要致足癬，少見產大分生孢子，形態亦不符。\n📚 出處：臨床微生物學「皮癬菌形態與感染」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Dermatophytes 章節。",
+   "fig": "img/q/113020_308_44_72.webp"
   },
   {
    "n": 73,

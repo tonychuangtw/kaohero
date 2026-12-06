@@ -105,12 +105,14 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt4'] = {
    "type": "single",
    "q": "下列何者是CD4分子構造的示意圖？",
    "o": [
-    "A.",
-    "B.",
-    "C.",
-    "D."
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102100_311_66_7.webp",
+   "needfig": true
   },
   {
    "n": 8,

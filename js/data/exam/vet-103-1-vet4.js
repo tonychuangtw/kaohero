@@ -679,13 +679,15 @@ window.APP_EXAM_PAPERS['vet-103-1-vet4'] = {
    "type": "single",
    "q": "下列那一種皮膚傷口的縫合法最能使牛隻腹壁肌肉對合良好？",
    "o": [
-    "A.",
-    "B.",
-    "C.",
-    "D."
+    "",
+    "",
+    "",
+    ""
    ],
    "void": true,
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103020_307_44_48.webp",
+   "needfig": true
   },
   {
    "n": 49,
