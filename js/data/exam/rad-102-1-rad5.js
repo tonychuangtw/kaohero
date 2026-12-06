@@ -697,7 +697,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad5'] = {
     "僅③"
    ],
    "a": 3,
-   "fig": "img/q/102020_308_55_49.webp"
+   "fig": "img/q/102020_308_55_49.webp",
+   "exp": "✅ (D) 僅③正確。傳統曼徹斯特子宮頸癌腔內治療以 A 點設定處方劑量。圖中由陰道施源器上緣向上 2 cm，再由子宮管中軸向外 2 cm，即為 A 點。\n❌ (A) ①②皆錯。膀胱點與直腸點另有定位方式，用來評估這兩個器官接受的劑量。\n❌ (B) B 點與 A 點同高，再向外 3 cm，距中線共 5 cm，用來估計骨盆側壁劑量。此選項也漏掉正確的③。\n❌ (C) ③正確，但①錯誤。膀胱參考點須依側位影像中的導尿管球囊定位。\n📚 出處：IAEA《Management of Cervical Cancer: Strategies for Limited-resource Centres》[第 8.5.3 節〈Dose prescription〉與圖 12](https://pub.iaea.org/MTCD/Publications/PDF/Pub1556_web.pdf#page=47)"
   },
   {
    "n": 50,
@@ -711,7 +712,8 @@ window.APP_EXAM_PAPERS['rad-102-1-rad5'] = {
     "(L/ρ)col,△: restricted mass collision stopping power"
    ],
    "a": 3,
-   "fig": "img/q/102020_308_55_50.webp"
+   "fig": "img/q/102020_308_55_50.webp",
+   "exp": "✅ (D) 積分下限 Δ 是電子能量截值。Spencer–Attix 空腔理論將動能高於 Δ 的次級電子另行計入電子通量，因此括號內應填限制質量碰撞阻止本領 (L/ρ)col,Δ，以免重複計算能量轉移。\n❌ (A) 總質量阻止本領包含碰撞與輻射兩種能量損失，不能全數算作局部吸收劑量。\n❌ (B) 輻射阻止本領描述電子以制動輻射光子帶走的能量，題式需要的是碰撞項。\n❌ (C) 非限制質量碰撞阻止本領計入所有碰撞能量轉移，包括由動能高於 Δ 的次級電子帶走的部分。\n📚 出處：IAEA《Radiation Oncology Physics: A Handbook for Teachers and Students》[第 2.8.2 節〈Spencer–Attix cavity theory〉](https://www-pub.iaea.org/mtcd/publications/pdf/pub1196_web.pdf#page=100)"
   },
   {
    "n": 51,
