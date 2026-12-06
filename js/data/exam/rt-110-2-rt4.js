@@ -464,7 +464,8 @@ window.APP_EXAM_PAPERS['rt-110-2-rt4'] = {
     "改為輔助控制型通氣模式"
    ],
    "a": 3,
-   "fig": "img/q/110100_313_44_32.webp"
+   "fig": "img/q/110100_313_44_32.webp",
+   "exp": "✅ (D) 強制通氣頻率調低後，自發呼吸由每分鐘 6 次增至 30 次，潮氣容積由 400～500 降至 275～325 mL。呼吸愈來愈快、愈來愈淺，顯示病人難以耐受脫離，應改用輔助控制通氣，讓每次觸發的呼吸都獲得支持。\n❌ (A) 調高設定潮氣容積只會增加強制通氣每次送入的氣量，無法直接改善其餘的自發呼吸。\n❌ (B) 題中沒有痰液滯留或氣道阻塞的證據，手動通氣清痰無法解決脫離時支持不足的問題。\n❌ (C) 神經肌肉阻斷劑會抑制呼吸肌收縮，使病人更依賴呼吸器。\n📚 出處：[ATS／ERS 呼吸肌測試聲明〈呼吸器脫離評估〉](https://www.thoracic.org/statements/resources/respiratory-disease-adults/respmuscle.pdf#page=55)"
   },
   {
    "n": 33,
@@ -790,7 +791,8 @@ window.APP_EXAM_PAPERS['rt-110-2-rt4'] = {
     "僅②④"
    ],
    "a": 2,
-   "fig": "img/q/110100_313_44_55.webp"
+   "fig": "img/q/110100_313_44_55.webp",
+   "exp": "✅ (C) ②符合高氯性代謝性酸中毒：pH 下降、血氯升高，代償性換氣增加使 PaCO₂ 下降。③符合失氯性代謝性鹼中毒：pH 上升、血氯降低，代償性換氣減少使 PaCO₂ 上升。\n❌ (A) ③正確，但①將 PaCO₂ 列為上升。代謝性酸中毒時，肺會增加二氧化碳排出。\n❌ (B) ①與④都把呼吸代償的方向寫反，兩者所列的 PaCO₂ 變化都會加重原有的酸鹼失衡。\n❌ (D) ②正確，但④將 PaCO₂ 列為下降。代謝性鹼中毒時，呼吸代償會保留二氧化碳。\n📚 出處：[《默沙東診療手冊》專業版〈酸鹼調節〉](https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-regulation)"
   },
   {
    "n": 56,
