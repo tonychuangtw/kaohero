@@ -359,7 +359,8 @@ window.APP_EXAM_PAPERS['rt-109-2-rt2'] = {
     "高 mismatch代表高的CO₂排出"
    ],
    "a": 3,
-   "fig": "img/q/109100_313_22_25.webp"
+   "fig": "img/q/109100_313_22_25.webp",
+   "exp": "✅ (D) 高 V̇/Q̇ 表示肺泡通氣相對於血流過多。血流帶來的 CO₂ 有限，部分通氣成為死腔通氣，不能據此推論 CO₂ 排出量高。\n❌ (A) 肺氣腫會破壞肺泡壁及其微血管，使部分肺泡仍有通氣、灌流卻減少，形成高 V̇/Q̇。\n❌ (B) 通氣與灌流失衡可造成低血氧，進而刺激呼吸。代償足夠時，PaCO₂ 常維持正常或降低。\n❌ (C) 在 CO₂ 生成量固定時，PaCO₂ 與有效肺泡通氣量成反比。增加有效通氣可抵銷死腔增加的影響。\n📚 出處：[《默克診療手冊》專業版〈通氣衰竭〉](https://www.merckmanuals.com/professional/critical-care-medicine/respiratory-failure-and-mechanical-ventilation/ventilatory-failure)，生理死腔與 CO₂ 排除。"
   },
   {
    "n": 26,
