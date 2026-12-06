@@ -733,7 +733,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad5'] = {
     "僅②③④",
     "僅①④"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) ①等劑量分布可看出處方劑量是否涵蓋靶區，並定位高、低劑量區。④劑量體積直方圖（DVH）可量化靶區或危及器官中，接受指定劑量以上的體積比例。\n❌ (A) ②射束視角用於檢查照野與靶區的幾何關係；③深度劑量分布描述射束劑量隨深度的變化。兩者皆無法直接呈現整體計畫的劑量分布。\n❌ (B) 漏選④，因而缺少比較各器官受照體積的依據。\n❌ (C) 漏選①。DVH可顯示受照體積，卻無法指出高、低劑量區的位置。\n📚 出處：IAEA《Radiation Oncology Physics: A Handbook for Teachers and Students》第7章第7.6節〈[Treatment Plan Evaluation](https://www.irsn.fr/sites/default/files/documents/professionnels_sante/documentation/clinical_treatment_planning_external_photon_beam_radiotherapy.pdf#page=82)〉"
   },
   {
    "n": 53,
