@@ -35,10 +35,11 @@ touch "$R2DONE"
 NEW=$(LC_ALL=C comm -23 <(ls img/q | LC_ALL=C sort) <(LC_ALL=C sort -u "$R2DONE" "$filters/images"))
 if [ -n "$NEW" ]; then
   n=0; fail=0
+  # 金鑰經檔案描述子給 curl，不放命令列參數（ps、systemctl status 會整串印出來）
   while read -r f; do
     [ -z "$f" ] && continue
     code=$(curl -s -o /dev/null -w '%{http_code}' -X PUT \
-      -H "Authorization: Bearer $CF_PAGES_TOKEN" -H "Content-Type: image/webp" \
+      -H @<(printf 'Authorization: Bearer %s' "$CF_PAGES_TOKEN") -H "Content-Type: image/webp" \
       --data-binary @"img/q/$f" \
       "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/r2/buckets/$BUCKET/objects/q/$f")
     if [ "$code" = 200 ]; then echo "$f" >> "$R2DONE"; n=$((n+1)); else fail=$((fail+1)); fi
