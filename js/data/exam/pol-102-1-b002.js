@@ -542,7 +542,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b002'] = {
     "alienation",
     "annihilation",
     "aspirations",
-    "assumptions請回答第 39 題至第 42 題：Evaluating job applicants on the basis of embedded life interests is a useful macro approach to matching"
+    "assumptions"
    ],
    "a": 2,
    "exp": "✅ (C) aspirations 意為「志向、抱負」，have aspirations to do sth 為常用搭配，指她從小就立志成為首位女總理。\n❌ (A) alienation 意為疏離、異化，無法與成為總理之正向職涯志願搭配。\n❌ (B) annihilation 意為消滅、徹底毀滅，語義完全錯誤。\n❌ (D) assumptions 意為假設、臆測，與長期抱負的語意不符。\n📚 出處：英文名詞字彙（aspirations 抱負、志願）"
@@ -551,65 +551,61 @@ window.APP_EXAM_PAPERS['pol-102-1-b002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "are afflicted with",
+    "are intrigued by",
+    "are fed up with",
+    "are ignorant of"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/102080_301_0202_39.webp",
-   "exp": "✅ (B) be intrigued by 意為「對…感到好奇著迷」，符合對科技有興趣者對事物運作原理充滿好奇探索熱忱之文意。\n❌ (A) are afflicted with 意為深受…之苦、患病，與後文好奇探索之正向敘述矛盾。\n❌ (C) are fed up with 意為對…感到極度厭煩受夠，語意與科技愛好者相反。\n❌ (D) are ignorant of 意為對…一無所知，與熱衷科技應用者之特質背道而馳。\n📚 出處：克漏字測驗－動詞片語（be intrigued by 對…著迷）"
+   "exp": "✅ (B) be intrigued by 意為「對…感到好奇著迷」，符合對科技有興趣者對事物運作原理充滿好奇探索熱忱之文意。\n❌ (A) are afflicted with 意為深受…之苦、患病，與後文好奇探索之正向敘述矛盾。\n❌ (C) are fed up with 意為對…感到極度厭煩受夠，語意與科技愛好者相反。\n❌ (D) are ignorant of 意為對…一無所知，與熱衷科技應用者之特質背道而馳。\n📚 出處：克漏字測驗－動詞片語（be intrigued by 對…著迷）",
+   "psg": "Evaluating job applicants on the basis of embedded life interests is a useful macro approach to matching job candidates with jobs they excel at. People with a life interest in the application of technology 39 how things work and are curious about finding better ways to use technology to solve business problems. People with 40 analysis background excel at running the numbers and see it as the best way to figure out business solutions. Theory and concept people enjoy thinking and talking about abstract ideas. People with a life interest in creative production are imaginative thinkers, comfortable and engaged during brainstorming sessions. Many of them have an interest in the arts and 41 creative industries such as entertainment. Individuals with a life interest in coaching and mentoring like to teach. Many like feeling useful to others; some genuinely take satisfaction from the success of those they counsel. Individuals with a life interest in enterprise control like to be in charge. They are happiest when they have authority over their little piece of universe in decision-making. They ask for as much responsibility as possible in any work situation. Because many people have more than one interest, these classifications of life interests may 42 in an individual. So do not try to pigeonhole individuals too narrowly."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "subjective",
+    "superlative",
+    "qualitative",
+    "quantitative"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/102080_301_0202_40.webp",
-   "exp": "✅ (D) quantitative analysis 意為「量化分析」，與後文 excel at running the numbers（擅長運算數據分析）相互呼應。\n❌ (A) subjective 意為主觀的，計算數據屬於客觀量化範疇，主觀分析不合語意。\n❌ (B) superlative 意為最高級的、極佳的，非形容數據分析專業領域之用語。\n❌ (C) qualitative 意為質化的、定性的，與依賴數字運算之量化分析相對立。\n📚 出處：克漏字測驗－專業字彙（quantitative analysis 量化分析）"
+   "exp": "✅ (D) quantitative analysis 意為「量化分析」，與後文 excel at running the numbers（擅長運算數據分析）相互呼應。\n❌ (A) subjective 意為主觀的，計算數據屬於客觀量化範疇，主觀分析不合語意。\n❌ (B) superlative 意為最高級的、極佳的，非形容數據分析專業領域之用語。\n❌ (C) qualitative 意為質化的、定性的，與依賴數字運算之量化分析相對立。\n📚 出處：克漏字測驗－專業字彙（quantitative analysis 量化分析）",
+   "psg": "Evaluating job applicants on the basis of embedded life interests is a useful macro approach to matching job candidates with jobs they excel at. People with a life interest in the application of technology 39 how things work and are curious about finding better ways to use technology to solve business problems. People with 40 analysis background excel at running the numbers and see it as the best way to figure out business solutions. Theory and concept people enjoy thinking and talking about abstract ideas. People with a life interest in creative production are imaginative thinkers, comfortable and engaged during brainstorming sessions. Many of them have an interest in the arts and 41 creative industries such as entertainment. Individuals with a life interest in coaching and mentoring like to teach. Many like feeling useful to others; some genuinely take satisfaction from the success of those they counsel. Individuals with a life interest in enterprise control like to be in charge. They are happiest when they have authority over their little piece of universe in decision-making. They ask for as much responsibility as possible in any work situation. Because many people have more than one interest, these classifications of life interests may 42 in an individual. So do not try to pigeonhole individuals too narrowly."
   },
   {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "gravitate toward",
+    "refrain from",
+    "discriminate against",
+    "conflict with"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/102080_301_0202_41.webp",
-   "exp": "✅ (A) gravitate toward 意為「被…吸引、自然傾向於…」，指對創意產出有興趣者自然會被娛樂等創意產業所吸引。\n❌ (B) refrain from 意為克制、忍住不做，與前文對藝術有興趣之正面導向相反。\n❌ (C) discriminate against 意為歧視、差別待遇，不符合句意。\n❌ (D) conflict with 意為與…牴觸衝突，與投入創意產業之文意矛盾。\n📚 出處：克漏字測驗－動詞片語（gravitate toward 傾向於、受…吸引）"
+   "exp": "✅ (A) gravitate toward 意為「被…吸引、自然傾向於…」，指對創意產出有興趣者自然會被娛樂等創意產業所吸引。\n❌ (B) refrain from 意為克制、忍住不做，與前文對藝術有興趣之正面導向相反。\n❌ (C) discriminate against 意為歧視、差別待遇，不符合句意。\n❌ (D) conflict with 意為與…牴觸衝突，與投入創意產業之文意矛盾。\n📚 出處：克漏字測驗－動詞片語（gravitate toward 傾向於、受…吸引）",
+   "psg": "Evaluating job applicants on the basis of embedded life interests is a useful macro approach to matching job candidates with jobs they excel at. People with a life interest in the application of technology 39 how things work and are curious about finding better ways to use technology to solve business problems. People with 40 analysis background excel at running the numbers and see it as the best way to figure out business solutions. Theory and concept people enjoy thinking and talking about abstract ideas. People with a life interest in creative production are imaginative thinkers, comfortable and engaged during brainstorming sessions. Many of them have an interest in the arts and 41 creative industries such as entertainment. Individuals with a life interest in coaching and mentoring like to teach. Many like feeling useful to others; some genuinely take satisfaction from the success of those they counsel. Individuals with a life interest in enterprise control like to be in charge. They are happiest when they have authority over their little piece of universe in decision-making. They ask for as much responsibility as possible in any work situation. Because many people have more than one interest, these classifications of life interests may 42 in an individual. So do not try to pigeonhole individuals too narrowly."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "disintegrate",
+    "overlap",
+    "submerge",
+    "vanish"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/102080_301_0202_42.webp",
-   "exp": "✅ (B) overlap 意為「重疊、並存交集」，符合前句「許多人擁有不只一種興趣」因此各類興趣特質可能在同一個人身上重疊出現。\n❌ (A) disintegrate 意為碎裂、瓦解，不合多種興趣分類交織於個人之文意。\n❌ (C) submerge 意為沉沒、淹沒，與興趣多元並存無關。\n❌ (D) vanish 意為消失、不見，與上下文強調勿過度狹隘分類之論點相悖。\n📚 出處：克漏字測驗－動詞字彙（overlap 重疊）"
+   "exp": "✅ (B) overlap 意為「重疊、並存交集」，符合前句「許多人擁有不只一種興趣」因此各類興趣特質可能在同一個人身上重疊出現。\n❌ (A) disintegrate 意為碎裂、瓦解，不合多種興趣分類交織於個人之文意。\n❌ (C) submerge 意為沉沒、淹沒，與興趣多元並存無關。\n❌ (D) vanish 意為消失、不見，與上下文強調勿過度狹隘分類之論點相悖。\n📚 出處：克漏字測驗－動詞字彙（overlap 重疊）",
+   "psg": "Evaluating job applicants on the basis of embedded life interests is a useful macro approach to matching job candidates with jobs they excel at. People with a life interest in the application of technology 39 how things work and are curious about finding better ways to use technology to solve business problems. People with 40 analysis background excel at running the numbers and see it as the best way to figure out business solutions. Theory and concept people enjoy thinking and talking about abstract ideas. People with a life interest in creative production are imaginative thinkers, comfortable and engaged during brainstorming sessions. Many of them have an interest in the arts and 41 creative industries such as entertainment. Individuals with a life interest in coaching and mentoring like to teach. Many like feeling useful to others; some genuinely take satisfaction from the success of those they counsel. Individuals with a life interest in enterprise control like to be in charge. They are happiest when they have authority over their little piece of universe in decision-making. They ask for as much responsibility as possible in any work situation. Because many people have more than one interest, these classifications of life interests may 42 in an individual. So do not try to pigeonhole individuals too narrowly."
   },
   {
    "n": 43,

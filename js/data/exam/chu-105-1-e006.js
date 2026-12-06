@@ -639,15 +639,13 @@ window.APP_EXAM_PAPERS['chu-105-1-e006'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "A. from ＿＿＿ B. to ＿＿＿ C. of ＿＿＿ D. withDid you know that 7 out of 10 students have cheated at least one in the past year? Did you know that 50",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "from",
+    "to",
+    "of",
+    "with"
    ],
-   "needfig": true,
-   "fig": "img/q/105010_502_0104_45.webp",
    "a": 0,
    "psg": "There are some old cities in Turkey. Some of the cities are over 2,000 years old. No one lives in these cities today, but people still 41 them. Why do tourists want to see them? Because the cities are under the ground! The cities had kitchens. They had meeting rooms. They had places to 42 cereal. They had tables. They even had air tunnels or chimneys. The air tunnels made it 43 to breathe more than one hundred feet under the ground. They kept fresh air flowing through the 44 . The cities had locking stones. The stones could only be opened or closed 45 inside. The locking stones were used to keep the people safe inside the cities.",
    "exp": "✅ (A) 鎖門石「只能從裡面開關」，「from inside」表示動作的來源方向（從內部），用以保護城內居民安全，故選 from。\n❌ (B) 「to inside」不是正確搭配，to 表示朝向目的地，不能表達「從內部操作」。\n❌ (C) 「of inside」不合文法，of 表所屬，不能表示動作來源方向。\n❌ (D) 「with inside」不合文法，with 表伴隨或工具，無法表達從內部開關。\n📚 出處：英語克漏字－介系詞用法（from + 方位表來源方向）"

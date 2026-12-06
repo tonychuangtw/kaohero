@@ -1006,7 +1006,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
     "kredit",
     "gadai barang"
    ],
-   "a": 1
+   "a": 1,
+   "psg": "Pasar Pasar merupakan tempat orang melakukan transaksi 71 . Di pasar, orang menjual bermacam-macam sayur mayur dan bahan makanan, sampai segala macam kebutuhan lainnya. Di sana, kita bisa berbelanja secara 72 .Nah, pasar seperti ini disebut dengan pasar 73 . Ada pasar tradisional, ada pula pasar modern. Pasar modern kita kenal sebagai supermarket atau 74 . Segala macam kebutuhan tersedia di sini, bahkan lebih lengkap daripada pasar tradisional. Dibandingkan dengan pasar tradisional, pasar modern suasananya lebih 75 . Keadaannya lebih bersih dan teratur, dan sangat sejuk karena memakai mesin pendingin atau AC."
   },
   {
    "n": 72,
@@ -1019,7 +1020,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
     "tawar menawar",
     "harga rata-rata"
    ],
-   "a": 2
+   "a": 2,
+   "psg": "Pasar Pasar merupakan tempat orang melakukan transaksi 71 . Di pasar, orang menjual bermacam-macam sayur mayur dan bahan makanan, sampai segala macam kebutuhan lainnya. Di sana, kita bisa berbelanja secara 72 .Nah, pasar seperti ini disebut dengan pasar 73 . Ada pasar tradisional, ada pula pasar modern. Pasar modern kita kenal sebagai supermarket atau 74 . Segala macam kebutuhan tersedia di sini, bahkan lebih lengkap daripada pasar tradisional. Dibandingkan dengan pasar tradisional, pasar modern suasananya lebih 75 . Keadaannya lebih bersih dan teratur, dan sangat sejuk karena memakai mesin pendingin atau AC."
   },
   {
    "n": 73,
@@ -1032,7 +1034,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
     "modern",
     "tradisional"
    ],
-   "a": 3
+   "a": 3,
+   "psg": "Pasar Pasar merupakan tempat orang melakukan transaksi 71 . Di pasar, orang menjual bermacam-macam sayur mayur dan bahan makanan, sampai segala macam kebutuhan lainnya. Di sana, kita bisa berbelanja secara 72 .Nah, pasar seperti ini disebut dengan pasar 73 . Ada pasar tradisional, ada pula pasar modern. Pasar modern kita kenal sebagai supermarket atau 74 . Segala macam kebutuhan tersedia di sini, bahkan lebih lengkap daripada pasar tradisional. Dibandingkan dengan pasar tradisional, pasar modern suasananya lebih 75 . Keadaannya lebih bersih dan teratur, dan sangat sejuk karena memakai mesin pendingin atau AC."
   },
   {
    "n": 74,
@@ -1045,7 +1048,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
     "nyaman",
     "tradisional"
    ],
-   "a": 0
+   "a": 0,
+   "psg": "Pasar Pasar merupakan tempat orang melakukan transaksi 71 . Di pasar, orang menjual bermacam-macam sayur mayur dan bahan makanan, sampai segala macam kebutuhan lainnya. Di sana, kita bisa berbelanja secara 72 .Nah, pasar seperti ini disebut dengan pasar 73 . Ada pasar tradisional, ada pula pasar modern. Pasar modern kita kenal sebagai supermarket atau 74 . Segala macam kebutuhan tersedia di sini, bahkan lebih lengkap daripada pasar tradisional. Dibandingkan dengan pasar tradisional, pasar modern suasananya lebih 75 . Keadaannya lebih bersih dan teratur, dan sangat sejuk karena memakai mesin pendingin atau AC."
   },
   {
    "n": 75,
@@ -1058,7 +1062,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
     "nyaman",
     "kotor"
    ],
-   "a": 2
+   "a": 2,
+   "psg": "Pasar Pasar merupakan tempat orang melakukan transaksi 71 . Di pasar, orang menjual bermacam-macam sayur mayur dan bahan makanan, sampai segala macam kebutuhan lainnya. Di sana, kita bisa berbelanja secara 72 .Nah, pasar seperti ini disebut dengan pasar 73 . Ada pasar tradisional, ada pula pasar modern. Pasar modern kita kenal sebagai supermarket atau 74 . Segala macam kebutuhan tersedia di sini, bahkan lebih lengkap daripada pasar tradisional. Dibandingkan dengan pasar tradisional, pasar modern suasananya lebih 75 . Keadaannya lebih bersih dan teratur, dan sangat sejuk karena memakai mesin pendingin atau AC."
   },
   {
    "n": 76,

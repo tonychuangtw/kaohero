@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['jud-113-1-judb002'] = {
     "requiring",
     "reflective",
     "refreshing",
-    "repetitive請依下文回答第 41 題至第 45 題When Eliza, a marketing manager, returned from holiday, she was asked for a meeting at her boss’s office. She was"
+    "repetitive"
    ],
    "a": 2,
    "exp": "✅ (C) 「refreshing towel」是讓人清爽的毛巾（如濕紙巾、熱毛巾），長途航班提供給乘客很合理。\n❌ (A) 「requiring」是需要的，不能形容毛巾。\n❌ (B) 「reflective」是反光的、沉思的，不合情境。\n❌ (D) 「repetitive」是重複的，與毛巾無關。\n📚 出處：英文字彙（形容詞 refreshing「提神的、使清爽的」）"
@@ -579,81 +579,76 @@ window.APP_EXAM_PAPERS['jud-113-1-judb002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "swiftly",
+    "remotely",
+    "comprehensively",
+    "distinguishingly"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/113120_201_0204_41.webp",
-   "exp": "✅ (B) 「work remotely」是遠距工作；前句說她被要求不要進辦公室，因此是遠端工作，與下段「在家」完成工作呼應。\n❌ (A) 「swiftly」是迅速地，與「不進辦公室」的語意無關。\n❌ (C) 「comprehensively」是全面地，與後文她只做零星工作矛盾。\n❌ (D) 「distinguishingly」是有區別地，語意不通。\n📚 出處：英文克漏字（副詞 remotely「遠距地」）"
+   "exp": "✅ (B) 「work remotely」是遠距工作；前句說她被要求不要進辦公室，因此是遠端工作，與下段「在家」完成工作呼應。\n❌ (A) 「swiftly」是迅速地，與「不進辦公室」的語意無關。\n❌ (C) 「comprehensively」是全面地，與後文她只做零星工作矛盾。\n❌ (D) 「distinguishingly」是有區別地，語意不通。\n📚 出處：英文克漏字（副詞 remotely「遠距地」）",
+   "psg": "When Eliza, a marketing manager, returned from holiday, she was asked for a meeting at her boss’s office. She was informed of a company restructure. Someone else would take over her tasks, and she was asked not to go to office, but to work 41 in a new role. In the weeks that followed, Eliza’s professional life became much quieter. Her main duties now were simply sending occasional email and completing the odd routine work from home. A month later, she quit. “It was 42 ,” she said. “I was made to feel worthless. I’d rather have been just fired on the spot than have to go through that.” The phenomenon of 43 employees slowly is dubbed “quiet firing.” To avoid a hard conversation, employers choose to 44 workers and make their lives difficult. But quiet firing often creates even greater harm. It fails to create an inclusive workplace culture. It can affect a firm’s 45 for workers departing may share their experience in an online review. Worse yet, it may have a negative impact on one’s well-being. Quiet firing may be the easiest option for bosses, but it’s not a good solution for firms or workers."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "coordinating",
+    "dedicating",
+    "humiliating",
+    "understanding"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/113120_201_0204_42.webp",
-   "exp": "✅ (C) 「humiliating」是令人感到屈辱的；後句說「我被弄得覺得自己毫無價值」，正說明這段經歷令人難堪。\n❌ (A) 「coordinating」是協調的，與心情描述無關。\n❌ (B) 「dedicating」是奉獻，語意不符。\n❌ (D) 「understanding」是體諒的，與她憤而離職、覺得毫無價值的情緒相反。\n📚 出處：英文克漏字（形容詞 humiliating「令人羞辱的」）"
+   "exp": "✅ (C) 「humiliating」是令人感到屈辱的；後句說「我被弄得覺得自己毫無價值」，正說明這段經歷令人難堪。\n❌ (A) 「coordinating」是協調的，與心情描述無關。\n❌ (B) 「dedicating」是奉獻，語意不符。\n❌ (D) 「understanding」是體諒的，與她憤而離職、覺得毫無價值的情緒相反。\n📚 出處：英文克漏字（形容詞 humiliating「令人羞辱的」）",
+   "psg": "When Eliza, a marketing manager, returned from holiday, she was asked for a meeting at her boss’s office. She was informed of a company restructure. Someone else would take over her tasks, and she was asked not to go to office, but to work 41 in a new role. In the weeks that followed, Eliza’s professional life became much quieter. Her main duties now were simply sending occasional email and completing the odd routine work from home. A month later, she quit. “It was 42 ,” she said. “I was made to feel worthless. I’d rather have been just fired on the spot than have to go through that.” The phenomenon of 43 employees slowly is dubbed “quiet firing.” To avoid a hard conversation, employers choose to 44 workers and make their lives difficult. But quiet firing often creates even greater harm. It fails to create an inclusive workplace culture. It can affect a firm’s 45 for workers departing may share their experience in an online review. Worse yet, it may have a negative impact on one’s well-being. Quiet firing may be the easiest option for bosses, but it’s not a good solution for firms or workers."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "poking",
+    "promoting",
+    "advancing",
+    "complimenting"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/113120_201_0204_43.webp",
-   "exp": "✅ (A) 「poke」原意是戳、刺，此處指以小動作逐漸刁難、逼走員工，符合「quiet firing（安靜解僱）」慢慢把人逼走的意思。\n❌ (B) 「promoting」是升遷，與被邊緣化的情境相反。\n❌ (C) 「advancing」是使進步、晉升，同樣與文意相反。\n❌ (D) 「complimenting」是稱讚，與讓員工覺得毫無價值不符。\n📚 出處：英文克漏字（文意判斷：quiet firing 的定義）"
+   "exp": "✅ (A) 「poke」原意是戳、刺，此處指以小動作逐漸刁難、逼走員工，符合「quiet firing（安靜解僱）」慢慢把人逼走的意思。\n❌ (B) 「promoting」是升遷，與被邊緣化的情境相反。\n❌ (C) 「advancing」是使進步、晉升，同樣與文意相反。\n❌ (D) 「complimenting」是稱讚，與讓員工覺得毫無價值不符。\n📚 出處：英文克漏字（文意判斷：quiet firing 的定義）",
+   "psg": "When Eliza, a marketing manager, returned from holiday, she was asked for a meeting at her boss’s office. She was informed of a company restructure. Someone else would take over her tasks, and she was asked not to go to office, but to work 41 in a new role. In the weeks that followed, Eliza’s professional life became much quieter. Her main duties now were simply sending occasional email and completing the odd routine work from home. A month later, she quit. “It was 42 ,” she said. “I was made to feel worthless. I’d rather have been just fired on the spot than have to go through that.” The phenomenon of 43 employees slowly is dubbed “quiet firing.” To avoid a hard conversation, employers choose to 44 workers and make their lives difficult. But quiet firing often creates even greater harm. It fails to create an inclusive workplace culture. It can affect a firm’s 45 for workers departing may share their experience in an online review. Worse yet, it may have a negative impact on one’s well-being. Quiet firing may be the easiest option for bosses, but it’s not a good solution for firms or workers."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "sympathize",
+    "empathize",
+    "marginalize",
+    "consolidate"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/113120_201_0204_44.webp",
-   "exp": "✅ (C) 「marginalize」是使邊緣化；雇主為避免當面談，選擇把員工邊緣化、讓他們日子難過。\n❌ (A) 「sympathize」是同情，與「make their lives difficult」矛盾。\n❌ (B) 「empathize」是同理，同樣與刁難的語意相反。\n❌ (D) 「consolidate」是鞏固、合併，不能用在對員工的冷處理。\n📚 出處：英文克漏字（動詞 marginalize「使邊緣化」）"
+   "exp": "✅ (C) 「marginalize」是使邊緣化；雇主為避免當面談，選擇把員工邊緣化、讓他們日子難過。\n❌ (A) 「sympathize」是同情，與「make their lives difficult」矛盾。\n❌ (B) 「empathize」是同理，同樣與刁難的語意相反。\n❌ (D) 「consolidate」是鞏固、合併，不能用在對員工的冷處理。\n📚 出處：英文克漏字（動詞 marginalize「使邊緣化」）",
+   "psg": "When Eliza, a marketing manager, returned from holiday, she was asked for a meeting at her boss’s office. She was informed of a company restructure. Someone else would take over her tasks, and she was asked not to go to office, but to work 41 in a new role. In the weeks that followed, Eliza’s professional life became much quieter. Her main duties now were simply sending occasional email and completing the odd routine work from home. A month later, she quit. “It was 42 ,” she said. “I was made to feel worthless. I’d rather have been just fired on the spot than have to go through that.” The phenomenon of 43 employees slowly is dubbed “quiet firing.” To avoid a hard conversation, employers choose to 44 workers and make their lives difficult. But quiet firing often creates even greater harm. It fails to create an inclusive workplace culture. It can affect a firm’s 45 for workers departing may share their experience in an online review. Worse yet, it may have a negative impact on one’s well-being. Quiet firing may be the easiest option for bosses, but it’s not a good solution for firms or workers."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "reputation",
+    "property",
+    "location",
+    "patience"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/113120_201_0204_45.webp",
-   "exp": "✅ (A) 「reputation」是聲譽；離職員工可能在網路評論分享經歷，因此影響公司聲譽。\n❌ (B) 「property」是財產，網路評論不會直接影響公司財產。\n❌ (C) 「location」是地點，與網路評論無關。\n❌ (D) 「patience」是耐心，公司「耐心」受影響語意不通。\n📚 出處：英文克漏字（名詞 reputation「聲譽」）"
+   "exp": "✅ (A) 「reputation」是聲譽；離職員工可能在網路評論分享經歷，因此影響公司聲譽。\n❌ (B) 「property」是財產，網路評論不會直接影響公司財產。\n❌ (C) 「location」是地點，與網路評論無關。\n❌ (D) 「patience」是耐心，公司「耐心」受影響語意不通。\n📚 出處：英文克漏字（名詞 reputation「聲譽」）",
+   "psg": "When Eliza, a marketing manager, returned from holiday, she was asked for a meeting at her boss’s office. She was informed of a company restructure. Someone else would take over her tasks, and she was asked not to go to office, but to work 41 in a new role. In the weeks that followed, Eliza’s professional life became much quieter. Her main duties now were simply sending occasional email and completing the odd routine work from home. A month later, she quit. “It was 42 ,” she said. “I was made to feel worthless. I’d rather have been just fired on the spot than have to go through that.” The phenomenon of 43 employees slowly is dubbed “quiet firing.” To avoid a hard conversation, employers choose to 44 workers and make their lives difficult. But quiet firing often creates even greater harm. It fails to create an inclusive workplace culture. It can affect a firm’s 45 for workers departing may share their experience in an online review. Worse yet, it may have a negative impact on one’s well-being. Quiet firing may be the easiest option for bosses, but it’s not a good solution for firms or workers."
   },
   {
    "n": 46,

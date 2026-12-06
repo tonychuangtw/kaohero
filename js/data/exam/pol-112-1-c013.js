@@ -579,17 +579,16 @@ window.APP_EXAM_PAPERS['pol-112-1-c013'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "accumulated",
+    "arrested",
+    "abolished",
+    "allocated"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/112070_602_0208_41.webp",
-   "exp": "✅ (C) abolish 意為「廢除（制度、法律）」，abolish capital punishment（廢除死刑）為固定用法。本句「死刑是否應予廢除？」正是下一句所說長久以來爭論不休的爭議性議題。\n❌ (A) accumulate 指「累積」，刑罰制度不會被「累積」，語意不通。\n❌ (B) arrest 指「逮捕」，受詞為人，不能以刑罰制度為受詞。\n❌ (D) allocate 指「分配（資源、經費、名額）」，與刑罰的存廢無關。\n📚 出處：字彙 abolish／abolition；死刑（capital punishment）存廢議題用語。"
+   "exp": "✅ (C) abolish 意為「廢除（制度、法律）」，abolish capital punishment（廢除死刑）為固定用法。本句「死刑是否應予廢除？」正是下一句所說長久以來爭論不休的爭議性議題。\n❌ (A) accumulate 指「累積」，刑罰制度不會被「累積」，語意不通。\n❌ (B) arrest 指「逮捕」，受詞為人，不能以刑罰制度為受詞。\n❌ (D) allocate 指「分配（資源、經費、名額）」，與刑罰的存廢無關。\n📚 出處：字彙 abolish／abolition；死刑（capital punishment）存廢議題用語。",
+   "psg": "Should capital punishment be 41 ? People have been arguing over this controversial issue for a very long time. The people who oppose it and the people who favor it hold their own ground firmly – never succumb to the opinions of the other side. Opponents of the death penalty believe that it doesn’t make any sense to take one life for another. They also doubt whether judges can always convict a 42 fairly. They believe that the court may 43 innocent people by mistake. On the other hand, 44 of capital punishment believe that it’s fair to take the life of a convicted murderer for the unforgivable crime he or she committed. In addition, they think that the fear of the death penalty is sure to 45 crimes. In other words, the cases of murder will be on the decrease due to the fear of the death sentence. As a result, there will be far fewer victims of murder in the foreseeable future."
   },
   {
    "n": 42,

@@ -520,81 +520,76 @@ window.APP_EXAM_PAPERS['pol-108-1-c002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 36 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "rely on",
+    "pick up",
+    "take over",
+    "point out"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/108070_401_0204_36.webp",
-   "exp": "✅ (A) rely on 意為「仰賴、依靠」；句意指電視廣播公司等媒體機構「仰賴」專業記者為其提供新聞報導。\n❌ (B) pick up 意為「撿起、接送、偶然學會」，不合媒體機構仰賴記者的語境。\n❌ (C) take over 意為「接管、接手」，與媒體公司委請記者採訪新聞的模式不符。\n❌ (D) point out 意為「指出」，後接名詞或 that 子句陳述事實，無法搭配人再接不定詞供稿。\n📚 出處：核心英文片語；動詞片語 rely on。"
+   "exp": "✅ (A) rely on 意為「仰賴、依靠」；句意指電視廣播公司等媒體機構「仰賴」專業記者為其提供新聞報導。\n❌ (B) pick up 意為「撿起、接送、偶然學會」，不合媒體機構仰賴記者的語境。\n❌ (C) take over 意為「接管、接手」，與媒體公司委請記者採訪新聞的模式不符。\n❌ (D) point out 意為「指出」，後接名詞或 that 子句陳述事實，無法搭配人再接不定詞供稿。\n📚 出處：核心英文片語；動詞片語 rely on。",
+   "psg": "Television is a major source of news for many people. Media outlets such as TV broadcasting companies 36 professional journalists to supply them with news stories. So, what makes a good journalist? First, a good journalist should get a lot of information about an event or situation. To do this, a journalist usually interviews 37 people. This way, s/he can tell the whole story, and not just one side, or opinion of it. Besides, a good journalist is 38 a breaking news story as quickly as possible. This means the journalist can report the story as soon as possible. In fact, professional journalists often 39 pride in being the first to report a story. A journalist’s job can be very interesting and exciting because s/he often gets to travel around the world. However, it is important to point out that a journalist’s job can also be very dangerous. Reporting a breaking news story often means being in place where there are wars, earthquakes, or tsunamis. 40 the situation around them is crucial for journalists in order to avoid getting hurt or killed. Being a good journalist requires a lot of hard work, an ability to evaluate information carefully, a willingness to take risks."
   },
   {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "a herd of",
+    "a scope of",
+    "a big bunch of",
+    "a wide range of"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/108070_401_0204_37.webp",
-   "exp": "✅ (D) a wide range of 意為「廣泛的、形形色色的」；後文強調不能只聽單方面說法，因此記者需要採訪「廣泛各界人士」。\n❌ (A) a herd of 意為「一群（牛、羊等獸群）」，專門用於動物，不能修飾人群。\n❌ (B) a scope of 意為「……的範圍」，非修飾人群的常見量詞片語。\n❌ (C) a big bunch of 意為「一大串、一大群」，修飾人時屬口語非正式用法，且強調群體而非立場多元。\n📚 出處：核心英文片語；量詞修飾片語 a wide range of。"
+   "exp": "✅ (D) a wide range of 意為「廣泛的、形形色色的」；後文強調不能只聽單方面說法，因此記者需要採訪「廣泛各界人士」。\n❌ (A) a herd of 意為「一群（牛、羊等獸群）」，專門用於動物，不能修飾人群。\n❌ (B) a scope of 意為「……的範圍」，非修飾人群的常見量詞片語。\n❌ (C) a big bunch of 意為「一大串、一大群」，修飾人時屬口語非正式用法，且強調群體而非立場多元。\n📚 出處：核心英文片語；量詞修飾片語 a wide range of。",
+   "psg": "Television is a major source of news for many people. Media outlets such as TV broadcasting companies 36 professional journalists to supply them with news stories. So, what makes a good journalist? First, a good journalist should get a lot of information about an event or situation. To do this, a journalist usually interviews 37 people. This way, s/he can tell the whole story, and not just one side, or opinion of it. Besides, a good journalist is 38 a breaking news story as quickly as possible. This means the journalist can report the story as soon as possible. In fact, professional journalists often 39 pride in being the first to report a story. A journalist’s job can be very interesting and exciting because s/he often gets to travel around the world. However, it is important to point out that a journalist’s job can also be very dangerous. Reporting a breaking news story often means being in place where there are wars, earthquakes, or tsunamis. 40 the situation around them is crucial for journalists in order to avoid getting hurt or killed. Being a good journalist requires a lot of hard work, an ability to evaluate information carefully, a willingness to take risks."
   },
   {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "behind the scene",
+    "on the scene of",
+    "for the scene of",
+    "under the scene"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/108070_401_0204_38.webp",
-   "exp": "✅ (B) on the scene of 意為「在……現場」；be on the scene of a breaking news story 表示記者第一時間「身處突發新聞現場」以利報導。\n❌ (A) behind the scene 意為「在幕後」，缺少介系詞 of，且記者採訪突發新聞應親赴現場而非在幕後。\n❌ (C) for the scene of 介系詞錯誤，身處現場習慣用介系詞 on。\n❌ (D) under the scene 介系詞錯誤，英文中無此慣用語。\n📚 出處：核心英文片語；新聞採訪情境片語 on the scene of。"
+   "exp": "✅ (B) on the scene of 意為「在……現場」；be on the scene of a breaking news story 表示記者第一時間「身處突發新聞現場」以利報導。\n❌ (A) behind the scene 意為「在幕後」，缺少介系詞 of，且記者採訪突發新聞應親赴現場而非在幕後。\n❌ (C) for the scene of 介系詞錯誤，身處現場習慣用介系詞 on。\n❌ (D) under the scene 介系詞錯誤，英文中無此慣用語。\n📚 出處：核心英文片語；新聞採訪情境片語 on the scene of。",
+   "psg": "Television is a major source of news for many people. Media outlets such as TV broadcasting companies 36 professional journalists to supply them with news stories. So, what makes a good journalist? First, a good journalist should get a lot of information about an event or situation. To do this, a journalist usually interviews 37 people. This way, s/he can tell the whole story, and not just one side, or opinion of it. Besides, a good journalist is 38 a breaking news story as quickly as possible. This means the journalist can report the story as soon as possible. In fact, professional journalists often 39 pride in being the first to report a story. A journalist’s job can be very interesting and exciting because s/he often gets to travel around the world. However, it is important to point out that a journalist’s job can also be very dangerous. Reporting a breaking news story often means being in place where there are wars, earthquakes, or tsunamis. 40 the situation around them is crucial for journalists in order to avoid getting hurt or killed. Being a good journalist requires a lot of hard work, an ability to evaluate information carefully, a willingness to take risks."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "take",
+    "takes",
+    "taken",
+    "taking"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/108070_401_0204_39.webp",
-   "exp": "✅ (A) take 為原形動詞；take pride in 為固定片語（以……為榮），主詞 journalists 為複數名詞，描述一般現況用現在式，故用原形 take。\n❌ (B) takes 為第三人稱單數動詞形態，主詞為複數名詞 journalists，主動詞單複數不合。\n❌ (C) taken 為過去分詞，本句缺少助動詞（have/be），不能單獨作主要動詞。\n❌ (D) taking 為現在分詞，缺少 be 動詞無法構成進行式，不能直接作主要動詞。\n📚 出處：基礎英文文法；主詞動詞一致性與片語 take pride in。"
+   "exp": "✅ (A) take 為原形動詞；take pride in 為固定片語（以……為榮），主詞 journalists 為複數名詞，描述一般現況用現在式，故用原形 take。\n❌ (B) takes 為第三人稱單數動詞形態，主詞為複數名詞 journalists，主動詞單複數不合。\n❌ (C) taken 為過去分詞，本句缺少助動詞（have/be），不能單獨作主要動詞。\n❌ (D) taking 為現在分詞，缺少 be 動詞無法構成進行式，不能直接作主要動詞。\n📚 出處：基礎英文文法；主詞動詞一致性與片語 take pride in。",
+   "psg": "Television is a major source of news for many people. Media outlets such as TV broadcasting companies 36 professional journalists to supply them with news stories. So, what makes a good journalist? First, a good journalist should get a lot of information about an event or situation. To do this, a journalist usually interviews 37 people. This way, s/he can tell the whole story, and not just one side, or opinion of it. Besides, a good journalist is 38 a breaking news story as quickly as possible. This means the journalist can report the story as soon as possible. In fact, professional journalists often 39 pride in being the first to report a story. A journalist’s job can be very interesting and exciting because s/he often gets to travel around the world. However, it is important to point out that a journalist’s job can also be very dangerous. Reporting a breaking news story often means being in place where there are wars, earthquakes, or tsunamis. 40 the situation around them is crucial for journalists in order to avoid getting hurt or killed. Being a good journalist requires a lot of hard work, an ability to evaluate information carefully, a willingness to take risks."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Beware",
+    "Beware of",
+    "Become aware",
+    "Being aware of"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/108070_401_0204_40.webp",
-   "exp": "✅ (D) Being aware of 為動名詞片語當主詞；be aware of 意為「察覺、注意」，動名詞短語作全句主詞，搭配單數主要動詞 is crucial，結構正確。\n❌ (A) Beware 為原形動詞，通常用於祈使句，且其為及物/不及物用法需搭配 of，不能作為本句主詞。\n❌ (B) Beware of 為祈使句動詞片語，不能直接接在 is crucial 前面充當主詞。\n❌ (C) Become aware 為原形動詞短語，且 aware 後缺少介系詞 of 接名詞，無法充當主詞。\n📚 出處：進階英文文法；動名詞片語（Gerund phrase）作主詞。"
+   "exp": "✅ (D) Being aware of 為動名詞片語當主詞；be aware of 意為「察覺、注意」，動名詞短語作全句主詞，搭配單數主要動詞 is crucial，結構正確。\n❌ (A) Beware 為原形動詞，通常用於祈使句，且其為及物/不及物用法需搭配 of，不能作為本句主詞。\n❌ (B) Beware of 為祈使句動詞片語，不能直接接在 is crucial 前面充當主詞。\n❌ (C) Become aware 為原形動詞短語，且 aware 後缺少介系詞 of 接名詞，無法充當主詞。\n📚 出處：進階英文文法；動名詞片語（Gerund phrase）作主詞。",
+   "psg": "Television is a major source of news for many people. Media outlets such as TV broadcasting companies 36 professional journalists to supply them with news stories. So, what makes a good journalist? First, a good journalist should get a lot of information about an event or situation. To do this, a journalist usually interviews 37 people. This way, s/he can tell the whole story, and not just one side, or opinion of it. Besides, a good journalist is 38 a breaking news story as quickly as possible. This means the journalist can report the story as soon as possible. In fact, professional journalists often 39 pride in being the first to report a story. A journalist’s job can be very interesting and exciting because s/he often gets to travel around the world. However, it is important to point out that a journalist’s job can also be very dangerous. Reporting a breaking news story often means being in place where there are wars, earthquakes, or tsunamis. 40 the situation around them is crucial for journalists in order to avoid getting hurt or killed. Being a good journalist requires a lot of hard work, an ability to evaluate information carefully, a willingness to take risks."
   },
   {
    "n": 41,

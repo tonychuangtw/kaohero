@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['rai-112-1-raib002'] = {
     "brutal",
     "radial",
     "frugal",
-    "mortal請依下文回答第 41 題至第 45 題Noah considered it a sign from God; Aristotle was obsessed with its geometry. ＿＿＿ 41 ＿＿＿ comes to your mind when"
+    "mortal"
    ],
    "a": 0,
    "exp": "✅ (A) 「brutal honesty」指直白到令人難受的坦誠。雇主當面說求職者年紀太大，語氣與此搭配相符。\n❌ (B) 「radial」是徑向的、放射狀的，描述方向或形狀。\n❌ (C) 「frugal」是節儉的，描述花錢或使用資源的態度。\n❌ (D) 「mortal」是終有一死的或致命的，無法形容直言不諱的說話方式。\n📚 出處：英語形容詞搭配「brutal honesty」"
@@ -578,76 +578,71 @@ window.APP_EXAM_PAPERS['rai-112-1-raib002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Where",
+    "What",
+    "Who",
+    "Which"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/112070_141_0202_41.webp"
+   "psg": "Noah considered it a sign from God; Aristotle was obsessed with its geometry. 41 comes to your mind when you see the symbol of a rainbow? In the past few years, the rainbow flag has been internationally known to be closely related to the pride of the LGBTQ+ community. However, the rainbow has come to 42 many different meanings that some may not know about. For example, in the 1980s, the rainbow was used as a symbol by the Greenpeace Organization, which aimed at protecting the Earth’s environment. Recently, the rainbow has been used by children and adults alike as a sign of encouragement and resilience for 43 providers like doctors and nurses. Having been around for a long time, the rainbow as a symbol is 44 for everyone. It is important that we all 45 not only respect but also empathy when using it or talking about it. That way, we can all relate to its meaning of hope no matter who we are or where we are."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "exclude",
+    "say",
+    "hold",
+    "write"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/112070_141_0202_42.webp"
+   "psg": "Noah considered it a sign from God; Aristotle was obsessed with its geometry. 41 comes to your mind when you see the symbol of a rainbow? In the past few years, the rainbow flag has been internationally known to be closely related to the pride of the LGBTQ+ community. However, the rainbow has come to 42 many different meanings that some may not know about. For example, in the 1980s, the rainbow was used as a symbol by the Greenpeace Organization, which aimed at protecting the Earth’s environment. Recently, the rainbow has been used by children and adults alike as a sign of encouragement and resilience for 43 providers like doctors and nurses. Having been around for a long time, the rainbow as a symbol is 44 for everyone. It is important that we all 45 not only respect but also empathy when using it or talking about it. That way, we can all relate to its meaning of hope no matter who we are or where we are."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "medicine",
+    "instruction",
+    "electricity",
+    "healthcare"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/112070_141_0202_43.webp"
+   "psg": "Noah considered it a sign from God; Aristotle was obsessed with its geometry. 41 comes to your mind when you see the symbol of a rainbow? In the past few years, the rainbow flag has been internationally known to be closely related to the pride of the LGBTQ+ community. However, the rainbow has come to 42 many different meanings that some may not know about. For example, in the 1980s, the rainbow was used as a symbol by the Greenpeace Organization, which aimed at protecting the Earth’s environment. Recently, the rainbow has been used by children and adults alike as a sign of encouragement and resilience for 43 providers like doctors and nurses. Having been around for a long time, the rainbow as a symbol is 44 for everyone. It is important that we all 45 not only respect but also empathy when using it or talking about it. That way, we can all relate to its meaning of hope no matter who we are or where we are."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "truly",
+    "rarely",
+    "hardly",
+    "healthily"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/112070_141_0202_44.webp"
+   "psg": "Noah considered it a sign from God; Aristotle was obsessed with its geometry. 41 comes to your mind when you see the symbol of a rainbow? In the past few years, the rainbow flag has been internationally known to be closely related to the pride of the LGBTQ+ community. However, the rainbow has come to 42 many different meanings that some may not know about. For example, in the 1980s, the rainbow was used as a symbol by the Greenpeace Organization, which aimed at protecting the Earth’s environment. Recently, the rainbow has been used by children and adults alike as a sign of encouragement and resilience for 43 providers like doctors and nurses. Having been around for a long time, the rainbow as a symbol is 44 for everyone. It is important that we all 45 not only respect but also empathy when using it or talking about it. That way, we can all relate to its meaning of hope no matter who we are or where we are."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "play",
+    "make",
+    "achieve",
+    "exercise"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/112070_141_0202_45.webp"
+   "psg": "Noah considered it a sign from God; Aristotle was obsessed with its geometry. 41 comes to your mind when you see the symbol of a rainbow? In the past few years, the rainbow flag has been internationally known to be closely related to the pride of the LGBTQ+ community. However, the rainbow has come to 42 many different meanings that some may not know about. For example, in the 1980s, the rainbow was used as a symbol by the Greenpeace Organization, which aimed at protecting the Earth’s environment. Recently, the rainbow has been used by children and adults alike as a sign of encouragement and resilience for 43 providers like doctors and nurses. Having been around for a long time, the rainbow as a symbol is 44 for everyone. It is important that we all 45 not only respect but also empathy when using it or talking about it. That way, we can all relate to its meaning of hope no matter who we are or where we are."
   },
   {
    "n": 46,

@@ -592,7 +592,8 @@ window.APP_EXAM_PAPERS['loc-103-1-c002'] = {
     "The article is about how the author learned a lesson from his younger brother."
    ],
    "a": 3,
-   "exp": "✅ (D) 全文以作者的弟弟不斷發問為主軸，最後作者從弟弟身上得到啟發，故主旨是作者從弟弟身上學到一課。\n❌ (A) 文中愛發問的是弟弟，不是哥哥。\n❌ (B) 發問的人不是作者本人。\n❌ (C) 啟發來自弟弟而非哥哥。\n📚 出處：103 年地方特考五等 公民與英文 第 41 題"
+   "exp": "✅ (D) 全文以作者的弟弟不斷發問為主軸，最後作者從弟弟身上得到啟發，故主旨是作者從弟弟身上學到一課。\n❌ (A) 文中愛發問的是弟弟，不是哥哥。\n❌ (B) 發問的人不是作者本人。\n❌ (C) 啟發來自弟弟而非哥哥。\n📚 出處：103 年地方特考五等 公民與英文 第 41 題",
+   "psg": "My little brother is so irritating. All day long he says, “ Eddie, I wonder why people can talk but animals can’t.” Or, “ I wonder why the ocean looks blue.” Of course, I don’t know the answers, but I don’t let him know that. I just make up reasonable explanations, and he accepts them as if I’m the smartest person in the world. Before I answer one of his questions, I usually tell him that he’s pretty stupid and asks too many questions. Well, yesterday we both got our report cards. I got B’s and C’s, and he got straight A’s. Under the “ Comments ” section on my report card, it said, “ Eddie would be getting better grades if he asked more questions.” Of course, on my brother’s report card, it said just the opposite. To make things worse, my brother squawked all day about how I was so stupid for not asking questions! I just sighed and told him he was right─I wouldn’t make fun of him anymore for asking so many questions. Yes, I learned a lesson from my little brother: Never be afraid to ask questions, and NEVER be afraid to wonder why."
   },
   {
    "n": 42,
@@ -606,7 +607,8 @@ window.APP_EXAM_PAPERS['loc-103-1-c002'] = {
     "impolite"
    ],
    "a": 0,
-   "exp": "✅ (A) irritating 意為「惱人的、令人心煩的」，與 annoying 同義。\n❌ (B) curious 意為好奇的。\n❌ (C) playful 意為愛玩鬧的。\n❌ (D) impolite 意為不禮貌的。\n📚 出處：103 年地方特考五等 公民與英文 第 42 題"
+   "exp": "✅ (A) irritating 意為「惱人的、令人心煩的」，與 annoying 同義。\n❌ (B) curious 意為好奇的。\n❌ (C) playful 意為愛玩鬧的。\n❌ (D) impolite 意為不禮貌的。\n📚 出處：103 年地方特考五等 公民與英文 第 42 題",
+   "psg": "My little brother is so irritating. All day long he says, “ Eddie, I wonder why people can talk but animals can’t.” Or, “ I wonder why the ocean looks blue.” Of course, I don’t know the answers, but I don’t let him know that. I just make up reasonable explanations, and he accepts them as if I’m the smartest person in the world. Before I answer one of his questions, I usually tell him that he’s pretty stupid and asks too many questions. Well, yesterday we both got our report cards. I got B’s and C’s, and he got straight A’s. Under the “ Comments ” section on my report card, it said, “ Eddie would be getting better grades if he asked more questions.” Of course, on my brother’s report card, it said just the opposite. To make things worse, my brother squawked all day about how I was so stupid for not asking questions! I just sighed and told him he was right─I wouldn’t make fun of him anymore for asking so many questions. Yes, I learned a lesson from my little brother: Never be afraid to ask questions, and NEVER be afraid to wonder why."
   },
   {
    "n": 43,
@@ -620,7 +622,8 @@ window.APP_EXAM_PAPERS['loc-103-1-c002'] = {
     "The author tried to answer his brother’s questions but often failed."
    ],
    "a": 2,
-   "exp": "✅ (C) 作者起初不耐煩，就隨口編造答案敷衍弟弟的問題。\n❌ (A) 作者並非完全不理會，而是給了（編造的）回答。\n❌ (B) 協助弟弟找出正確答案是後來的轉變，非一開始的反應。\n❌ (D) 文中並非努力作答而失敗，而是刻意編造。\n📚 出處：103 年地方特考五等 公民與英文 第 43 題"
+   "exp": "✅ (C) 作者起初不耐煩，就隨口編造答案敷衍弟弟的問題。\n❌ (A) 作者並非完全不理會，而是給了（編造的）回答。\n❌ (B) 協助弟弟找出正確答案是後來的轉變，非一開始的反應。\n❌ (D) 文中並非努力作答而失敗，而是刻意編造。\n📚 出處：103 年地方特考五等 公民與英文 第 43 題",
+   "psg": "My little brother is so irritating. All day long he says, “ Eddie, I wonder why people can talk but animals can’t.” Or, “ I wonder why the ocean looks blue.” Of course, I don’t know the answers, but I don’t let him know that. I just make up reasonable explanations, and he accepts them as if I’m the smartest person in the world. Before I answer one of his questions, I usually tell him that he’s pretty stupid and asks too many questions. Well, yesterday we both got our report cards. I got B’s and C’s, and he got straight A’s. Under the “ Comments ” section on my report card, it said, “ Eddie would be getting better grades if he asked more questions.” Of course, on my brother’s report card, it said just the opposite. To make things worse, my brother squawked all day about how I was so stupid for not asking questions! I just sighed and told him he was right─I wouldn’t make fun of him anymore for asking so many questions. Yes, I learned a lesson from my little brother: Never be afraid to ask questions, and NEVER be afraid to wonder why."
   },
   {
    "n": 44,
@@ -634,7 +637,8 @@ window.APP_EXAM_PAPERS['loc-103-1-c002'] = {
     "It shows a student’s performance at school."
    ],
    "a": 3,
-   "exp": "✅ (D) report card（成績單）記載學生在校的學習成績與表現。\n❌ (A) 成績單本身不具教學字母的功能。\n❌ (B) 它呈現的是整體學習表現，不限於字母學習的進度。\n❌ (C) 複習教材是課本或講義的功能。\n📚 出處：103 年地方特考五等 公民與英文 第 44 題"
+   "exp": "✅ (D) report card（成績單）記載學生在校的學習成績與表現。\n❌ (A) 成績單本身不具教學字母的功能。\n❌ (B) 它呈現的是整體學習表現，不限於字母學習的進度。\n❌ (C) 複習教材是課本或講義的功能。\n📚 出處：103 年地方特考五等 公民與英文 第 44 題",
+   "psg": "My little brother is so irritating. All day long he says, “ Eddie, I wonder why people can talk but animals can’t.” Or, “ I wonder why the ocean looks blue.” Of course, I don’t know the answers, but I don’t let him know that. I just make up reasonable explanations, and he accepts them as if I’m the smartest person in the world. Before I answer one of his questions, I usually tell him that he’s pretty stupid and asks too many questions. Well, yesterday we both got our report cards. I got B’s and C’s, and he got straight A’s. Under the “ Comments ” section on my report card, it said, “ Eddie would be getting better grades if he asked more questions.” Of course, on my brother’s report card, it said just the opposite. To make things worse, my brother squawked all day about how I was so stupid for not asking questions! I just sighed and told him he was right─I wouldn’t make fun of him anymore for asking so many questions. Yes, I learned a lesson from my little brother: Never be afraid to ask questions, and NEVER be afraid to wonder why."
   },
   {
    "n": 45,
@@ -648,7 +652,8 @@ window.APP_EXAM_PAPERS['loc-103-1-c002'] = {
     "One should never stop working hard at school."
    ],
    "a": 2,
-   "exp": "✅ (C) 作者從弟弟不停發問中體會到，人不應停止對生活中事物保持好奇心。\n❌ (A) 文中的啟示與是否嘲笑哥哥無關。\n❌ (B) 重點不在於不可嘲笑弟弟，而在於好奇心的可貴。\n❌ (D) 文章談的是好奇心，非在校用功與否。\n📚 出處：103 年地方特考五等 公民與英文 第 45 題"
+   "exp": "✅ (C) 作者從弟弟不停發問中體會到，人不應停止對生活中事物保持好奇心。\n❌ (A) 文中的啟示與是否嘲笑哥哥無關。\n❌ (B) 重點不在於不可嘲笑弟弟，而在於好奇心的可貴。\n❌ (D) 文章談的是好奇心，非在校用功與否。\n📚 出處：103 年地方特考五等 公民與英文 第 45 題",
+   "psg": "My little brother is so irritating. All day long he says, “ Eddie, I wonder why people can talk but animals can’t.” Or, “ I wonder why the ocean looks blue.” Of course, I don’t know the answers, but I don’t let him know that. I just make up reasonable explanations, and he accepts them as if I’m the smartest person in the world. Before I answer one of his questions, I usually tell him that he’s pretty stupid and asks too many questions. Well, yesterday we both got our report cards. I got B’s and C’s, and he got straight A’s. Under the “ Comments ” section on my report card, it said, “ Eddie would be getting better grades if he asked more questions.” Of course, on my brother’s report card, it said just the opposite. To make things worse, my brother squawked all day about how I was so stupid for not asking questions! I just sighed and told him he was right─I wouldn’t make fun of him anymore for asking so many questions. Yes, I learned a lesson from my little brother: Never be afraid to ask questions, and NEVER be afraid to wonder why."
   },
   {
    "n": 46,

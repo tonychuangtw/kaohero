@@ -598,7 +598,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c013'] = {
     "launched",
     "missed",
     "recovered",
-    "concealed請依下文回答第 43 題至第 46 題：Searching for people trapped under debris of a collapsed building should be done very carefully. As you clear the"
+    "concealed"
    ],
    "a": 0,
    "exp": "✅ (A) launched 意為「推出、啟動、發起」，launched a new grant program 意指啟動新的補助金計畫以推廣自動撒水設備，符合句意。\n❌ (B) missed 意為「錯過、未擊中」，與推動業務之文意相悖。\n❌ (C) recovered 意為「復原、尋回」，不合推出新計畫之意。\n❌ (D) concealed 意為「隱藏、隱瞞」，與公開倡議之目的相反。\n📚 出處：專案啟動常用動詞（launch a program 推展計畫）。"
@@ -607,129 +607,121 @@ window.APP_EXAM_PAPERS['pol-104-1-c013'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "formulating",
+    "destabilizing",
+    "reformatting",
+    "consolidating"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104070_602_0210_43.webp",
-   "exp": "✅ (B) destabilizing 意為「使不穩定、動搖」，在倒塌建築殘骸中清理瓦礫可能破壞平衡，進一步動搖殘存結構，符合前後文意。\n❌ (A) formulating 意為「制定、構想」，不能用於描述物理建築結構。\n❌ (C) reformatting 意為「重新格式化」，為資訊電腦用語。\n❌ (D) consolidating 意為「鞏固、強化」，與破壞平衡之語意相反。\n📚 出處：克漏字測驗—倒塌搜救英文（destabilize 使不穩定）。"
+   "exp": "✅ (B) destabilizing 意為「使不穩定、動搖」，在倒塌建築殘骸中清理瓦礫可能破壞平衡，進一步動搖殘存結構，符合前後文意。\n❌ (A) formulating 意為「制定、構想」，不能用於描述物理建築結構。\n❌ (C) reformatting 意為「重新格式化」，為資訊電腦用語。\n❌ (D) consolidating 意為「鞏固、強化」，與破壞平衡之語意相反。\n📚 出處：克漏字測驗—倒塌搜救英文（destabilize 使不穩定）。",
+   "psg": "Searching for people trapped under debris of a collapsed building should be done very carefully. As you clear the wreckage, you could be changing the balance of it, and further 43 the structure. Therefore, proper safety precautions should be taken at all times. Before starting to move large pieces of the wreckage, you should make 44 contact with the people trapped under it by calling out to them. You also need to make an effort to listen below the debris to catch any sign of 45 . Victims may respond to your call by uttering a word or tapping the debris. Even if there is no response, it 46 assumed that there is nobody below. The trapped person could be unconscious, or, might be too feeble to respond."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "implicit",
+    "verbal",
+    "touching",
+    "physical"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104070_602_0210_44.webp",
-   "exp": "✅ (B) verbal 意為「言語的、口頭的」，後文指明「by calling out to them」（藉由大聲呼叫受困者），故指建立口頭言語聯繫（verbal contact）。\n❌ (A) implicit 意為「暗示的、不明確的」，與大聲呼喊建立聯繫之文意不符。\n❌ (C) touching 意為「感動的、碰觸的」，非口頭通訊之標準用語。\n❌ (D) physical 意為「身體的、實體的」，大聲呼喊並非實體肢體接觸。\n📚 出處：克漏字測驗—搜救呼叫通訊（verbal contact 口頭/聲音接觸）。"
+   "exp": "✅ (B) verbal 意為「言語的、口頭的」，後文指明「by calling out to them」（藉由大聲呼叫受困者），故指建立口頭言語聯繫（verbal contact）。\n❌ (A) implicit 意為「暗示的、不明確的」，與大聲呼喊建立聯繫之文意不符。\n❌ (C) touching 意為「感動的、碰觸的」，非口頭通訊之標準用語。\n❌ (D) physical 意為「身體的、實體的」，大聲呼喊並非實體肢體接觸。\n📚 出處：克漏字測驗—搜救呼叫通訊（verbal contact 口頭/聲音接觸）。",
+   "psg": "Searching for people trapped under debris of a collapsed building should be done very carefully. As you clear the wreckage, you could be changing the balance of it, and further 43 the structure. Therefore, proper safety precautions should be taken at all times. Before starting to move large pieces of the wreckage, you should make 44 contact with the people trapped under it by calling out to them. You also need to make an effort to listen below the debris to catch any sign of 45 . Victims may respond to your call by uttering a word or tapping the debris. Even if there is no response, it 46 assumed that there is nobody below. The trapped person could be unconscious, or, might be too feeble to respond."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "awareness",
+    "movement",
+    "deception",
+    "exchange"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104070_602_0210_45.webp",
-   "exp": "✅ (B) sign of movement 意為「活動跡象、動靜」，搜救人員必須在瓦礫堆下聆聽任何生命敲擊或移動之跡象，符合情境。\n❌ (A) awareness 意為「察覺、意識」，無法單純透過傾聽殘骸下方來捕捉。\n❌ (C) deception 意為「欺騙、詭計」，與搜救生命跡象無關。\n❌ (D) exchange 意為「交換、交流」，不合文意。\n📚 出處：克漏字測驗—生命跡象搜尋（sign of movement 活動跡象）。"
+   "exp": "✅ (B) sign of movement 意為「活動跡象、動靜」，搜救人員必須在瓦礫堆下聆聽任何生命敲擊或移動之跡象，符合情境。\n❌ (A) awareness 意為「察覺、意識」，無法單純透過傾聽殘骸下方來捕捉。\n❌ (C) deception 意為「欺騙、詭計」，與搜救生命跡象無關。\n❌ (D) exchange 意為「交換、交流」，不合文意。\n📚 出處：克漏字測驗—生命跡象搜尋（sign of movement 活動跡象）。",
+   "psg": "Searching for people trapped under debris of a collapsed building should be done very carefully. As you clear the wreckage, you could be changing the balance of it, and further 43 the structure. Therefore, proper safety precautions should be taken at all times. Before starting to move large pieces of the wreckage, you should make 44 contact with the people trapped under it by calling out to them. You also need to make an effort to listen below the debris to catch any sign of 45 . Victims may respond to your call by uttering a word or tapping the debris. Even if there is no response, it 46 assumed that there is nobody below. The trapped person could be unconscious, or, might be too feeble to respond."
   },
   {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "should be",
+    "should have been",
+    "should not be",
+    "should not have"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104070_602_0210_46.webp",
-   "exp": "✅ (C) should not be 接過去分詞 assumed，形成「it should not be assumed that...」（不應認定/假定……），表示即便無回應亦不可輕率假定下方無人，合乎後文「受困者可能昏迷」之警示。\n❌ (A) should be 意為「應該被認定」，若無回應就認定無人，與後文受困者可能昏迷之警告完全矛盾。\n❌ (B) should have been 為假設語氣表「過去本應如何」，時態與情境不合。\n❌ (D) should not have 後接 assumed 缺少助動詞 be，無法構成正確之被動語態。\n📚 出處：克漏字測驗—情態助動詞被動語態（should not be assumed）。"
+   "exp": "✅ (C) should not be 接過去分詞 assumed，形成「it should not be assumed that...」（不應認定/假定……），表示即便無回應亦不可輕率假定下方無人，合乎後文「受困者可能昏迷」之警示。\n❌ (A) should be 意為「應該被認定」，若無回應就認定無人，與後文受困者可能昏迷之警告完全矛盾。\n❌ (B) should have been 為假設語氣表「過去本應如何」，時態與情境不合。\n❌ (D) should not have 後接 assumed 缺少助動詞 be，無法構成正確之被動語態。\n📚 出處：克漏字測驗—情態助動詞被動語態（should not be assumed）。",
+   "psg": "Searching for people trapped under debris of a collapsed building should be done very carefully. As you clear the wreckage, you could be changing the balance of it, and further 43 the structure. Therefore, proper safety precautions should be taken at all times. Before starting to move large pieces of the wreckage, you should make 44 contact with the people trapped under it by calling out to them. You also need to make an effort to listen below the debris to catch any sign of 45 . Victims may respond to your call by uttering a word or tapping the debris. Even if there is no response, it 46 assumed that there is nobody below. The trapped person could be unconscious, or, might be too feeble to respond."
   },
   {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "counts on",
+    "runs out",
+    "calls for",
+    "aims at"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/104070_602_0210_47.webp",
-   "exp": "✅ (D) aims at 意為「旨在、以……為目標」，後接動名詞 teaching，說明該防火教育計畫之核心目標在於教導訪客如何預防家庭火災，語意通順。\n❌ (A) counts on 意為「指望、依賴」，不合說明計畫目標之語境。\n❌ (B) runs out 意為「用完、耗盡」，語意完全不通。\n❌ (C) calls for 意為「呼籲、需要」，後接動名詞表示計畫宗旨之句型不適當。\n📚 出處：克漏字測驗—動詞片語辨析（aim at 旨在）。"
+   "exp": "✅ (D) aims at 意為「旨在、以……為目標」，後接動名詞 teaching，說明該防火教育計畫之核心目標在於教導訪客如何預防家庭火災，語意通順。\n❌ (A) counts on 意為「指望、依賴」，不合說明計畫目標之語境。\n❌ (B) runs out 意為「用完、耗盡」，語意完全不通。\n❌ (C) calls for 意為「呼籲、需要」，後接動名詞表示計畫宗旨之句型不適當。\n📚 出處：克漏字測驗—動詞片語辨析（aim at 旨在）。",
+   "psg": "The New York City Fire Museum operates a world-class fire safety education program in conjunction with the New York City Fire Department. The program 47 teaching visitors how to prevent fires within the home and how to protect themselves and escape should a fire occur. The program consists of two components – classroom training and a simulated fire event in a mock home environment. During the first portion, visitors are shown a video 48 fire safety and burn prevention. Immediately following the video, a New York City firefighter leads a discussion to reinforce safety information presented in the video. During the second half of the program, the firefighter leads the visitors through various rooms in a mock apartment. In each room (living room, kitchen, bathroom and bedroom), various fire and burn hazards are black-lit and the firefighter spends time explaining how each can cause a fire and 49 can be done to prevent it. When the group reaches the bedroom, the firefighter closes the door to continue his/her discussion. 50 , the firefighter’s assistant fills the rest of the apartment with theatrical smoke. A smoke alarm sounds and the firefighter teaches the visitors how to escape from the bedroom, and then helps them practice."
   },
   {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 48 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "regarding",
+    "regarded",
+    "being regarded",
+    "regarded as"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104070_602_0210_48.webp",
-   "exp": "✅ (A) regarding 作介系詞意為「關於、有關（about/concerning）」，a video regarding fire safety 即「關於消防安全的影片」，用法完全正確。\n❌ (B) regarded 為過去分詞，若修飾影片須接 as 或受詞補語，無法直接接名詞片語表「關於」。\n❌ (C) being regarded 為進行被動式分詞，無法直接接受詞表示影片主題。\n❌ (D) regarded as 意為「被視為」，與後文消防安全與防燙傷之主題內容不合。\n📚 出處：克漏字測驗—介系詞用法（regarding 關於）。"
+   "exp": "✅ (A) regarding 作介系詞意為「關於、有關（about/concerning）」，a video regarding fire safety 即「關於消防安全的影片」，用法完全正確。\n❌ (B) regarded 為過去分詞，若修飾影片須接 as 或受詞補語，無法直接接名詞片語表「關於」。\n❌ (C) being regarded 為進行被動式分詞，無法直接接受詞表示影片主題。\n❌ (D) regarded as 意為「被視為」，與後文消防安全與防燙傷之主題內容不合。\n📚 出處：克漏字測驗—介系詞用法（regarding 關於）。",
+   "psg": "The New York City Fire Museum operates a world-class fire safety education program in conjunction with the New York City Fire Department. The program 47 teaching visitors how to prevent fires within the home and how to protect themselves and escape should a fire occur. The program consists of two components – classroom training and a simulated fire event in a mock home environment. During the first portion, visitors are shown a video 48 fire safety and burn prevention. Immediately following the video, a New York City firefighter leads a discussion to reinforce safety information presented in the video. During the second half of the program, the firefighter leads the visitors through various rooms in a mock apartment. In each room (living room, kitchen, bathroom and bedroom), various fire and burn hazards are black-lit and the firefighter spends time explaining how each can cause a fire and 49 can be done to prevent it. When the group reaches the bedroom, the firefighter closes the door to continue his/her discussion. 50 , the firefighter’s assistant fills the rest of the apartment with theatrical smoke. A smoke alarm sounds and the firefighter teaches the visitors how to escape from the bedroom, and then helps them practice."
   },
   {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "how",
+    "what",
+    "which",
+    "when"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104070_602_0210_49.webp",
-   "exp": "✅ (B) what 在名詞子句中擔任主詞，「what can be done to prevent it」意為「可以做些什麼來加以預防」，文法結構完全正確。\n❌ (A) how 為疑問副詞，不能在子句中擔任被動動詞 can be done 之主詞。\n❌ (C) which 為疑問代名詞或關係代名詞，通常用於特定範圍之選擇，此處為開放性預防措施。\n❌ (D) when 為時間副詞，無法在子句中作主詞使用。\n📚 出處：克漏字測驗—名詞子句與疑問代名詞（what can be done 能做什麼）。"
+   "exp": "✅ (B) what 在名詞子句中擔任主詞，「what can be done to prevent it」意為「可以做些什麼來加以預防」，文法結構完全正確。\n❌ (A) how 為疑問副詞，不能在子句中擔任被動動詞 can be done 之主詞。\n❌ (C) which 為疑問代名詞或關係代名詞，通常用於特定範圍之選擇，此處為開放性預防措施。\n❌ (D) when 為時間副詞，無法在子句中作主詞使用。\n📚 出處：克漏字測驗—名詞子句與疑問代名詞（what can be done 能做什麼）。",
+   "psg": "The New York City Fire Museum operates a world-class fire safety education program in conjunction with the New York City Fire Department. The program 47 teaching visitors how to prevent fires within the home and how to protect themselves and escape should a fire occur. The program consists of two components – classroom training and a simulated fire event in a mock home environment. During the first portion, visitors are shown a video 48 fire safety and burn prevention. Immediately following the video, a New York City firefighter leads a discussion to reinforce safety information presented in the video. During the second half of the program, the firefighter leads the visitors through various rooms in a mock apartment. In each room (living room, kitchen, bathroom and bedroom), various fire and burn hazards are black-lit and the firefighter spends time explaining how each can cause a fire and 49 can be done to prevent it. When the group reaches the bedroom, the firefighter closes the door to continue his/her discussion. 50 , the firefighter’s assistant fills the rest of the apartment with theatrical smoke. A smoke alarm sounds and the firefighter teaches the visitors how to escape from the bedroom, and then helps them practice."
   },
   {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 50 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Practically",
+    "Roughly",
+    "Consequently",
+    "Simultaneously"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/104070_602_0210_50.webp",
-   "exp": "✅ (D) Simultaneously 意為「同時地」，指消防員在臥室解說的同一時間，助手在公寓其餘房間釋放煙霧進行演練，符合時間銜接。\n❌ (A) Practically 意為「實際上、幾乎」，無法表達兩者同時進行之時間關係。\n❌ (B) Roughly 意為「大致上、粗暴地」，不合文意。\n❌ (C) Consequently 意為「因此、結果」，兩件事為並行配合演練，並非因果關係。\n📚 出處：克漏字測驗—副詞辨析（simultaneously 同時地）。"
+   "exp": "✅ (D) Simultaneously 意為「同時地」，指消防員在臥室解說的同一時間，助手在公寓其餘房間釋放煙霧進行演練，符合時間銜接。\n❌ (A) Practically 意為「實際上、幾乎」，無法表達兩者同時進行之時間關係。\n❌ (B) Roughly 意為「大致上、粗暴地」，不合文意。\n❌ (C) Consequently 意為「因此、結果」，兩件事為並行配合演練，並非因果關係。\n📚 出處：克漏字測驗—副詞辨析（simultaneously 同時地）。",
+   "psg": "The New York City Fire Museum operates a world-class fire safety education program in conjunction with the New York City Fire Department. The program 47 teaching visitors how to prevent fires within the home and how to protect themselves and escape should a fire occur. The program consists of two components – classroom training and a simulated fire event in a mock home environment. During the first portion, visitors are shown a video 48 fire safety and burn prevention. Immediately following the video, a New York City firefighter leads a discussion to reinforce safety information presented in the video. During the second half of the program, the firefighter leads the visitors through various rooms in a mock apartment. In each room (living room, kitchen, bathroom and bedroom), various fire and burn hazards are black-lit and the firefighter spends time explaining how each can cause a fire and 49 can be done to prevent it. When the group reaches the bedroom, the firefighter closes the door to continue his/her discussion. 50 , the firefighter’s assistant fills the rest of the apartment with theatrical smoke. A smoke alarm sounds and the firefighter teaches the visitors how to escape from the bedroom, and then helps them practice."
   }
  ]
 };

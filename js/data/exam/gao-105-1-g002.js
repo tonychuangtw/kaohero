@@ -500,7 +500,7 @@ window.APP_EXAM_PAPERS['gao-105-1-g002'] = {
     "Under certain extreme conditions, the Fourth Amendment can be temporarily suspended.",
     "The Fourth Amendment is considered a ticking time bomb by the US Constitution.",
     "The police needs to get the authorities' approval to search any suspect's cell phone.",
-    "The founders of the USA also fought for their digital privacy.請依下文回答第 36 題至第 40 題"
+    "The founders of the USA also fought for their digital privacy."
    ],
    "a": 0,
    "exp": "✅ (A) 原句說「除了兒童綁架或定時炸彈這類情況外」，警方搜查手機須先取得令狀，可見在某些極端情況下該憲法增修條文的要求可暫時排除。\n❌ (B) ticking time bomb 是原句所舉的例外情境，不是對增修條文的比喻。\n❌ (C) 原句要求的是「warrant（法院令狀）」，不是泛指上級核准，且並非任何嫌犯手機都須如此。\n❌ (D) 原句未提及美國開國者為數位隱私而奮鬥。\n📚 出處：本題英文原句語意"
@@ -509,161 +509,151 @@ window.APP_EXAM_PAPERS['gao-105-1-g002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 36 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "forsakes",
+    "chooses",
+    "changes",
+    "reports"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105080_201_0215_36.webp",
-   "exp": "✅ (C) 全段主張衝突帶來新思維，故「沒有衝突的世界裡什麼都不會改變」。\n❌ (A) forsake 指拋棄，主詞 Nothing 搭配後語意不通。\n❌ (B) choose 需有選擇的對象。\n❌ (D) report 指報導，與語境不合。\n📚 出處：動詞語意與上下文推斷"
+   "exp": "✅ (C) 全段主張衝突帶來新思維，故「沒有衝突的世界裡什麼都不會改變」。\n❌ (A) forsake 指拋棄，主詞 Nothing 搭配後語意不通。\n❌ (B) choose 需有選擇的對象。\n❌ (D) report 指報導，與語境不合。\n📚 出處：動詞語意與上下文推斷",
+   "psg": "It would be quite naive to expect a life without conflict, naive and boring. After all, as we struggle to find solutions, conflict leads to new ways of thinking. Nothing ever 36 in a world without conflicts. We see this in our lives; we see this in science. In fact, in science crises are essential: without them there is no 37 . A life lived in harmony 38 a life without conflict. It must be a life where conflict leads to growth. Harmony is not the absence of conflict. It is the state in which conflict leads to positive change. Harmony is dynamic, not static. Innovation and growth challenge the status quo, shaking the very foundations where most base their values. Change only comes when we are ready to embrace it; change needs 39 . It is much easier to plant our feet in the traditional, the convenient, in what does not force us to reexamine our views. No one likes to be wrong. This is why great innovation comes with 40 , often bloody. The blood that is spilled is not always the one coursing through our veins: it is the blood of conviction, of prejudices, of deep-seated ideas that are abandoned by the inexorable force of reason."
   },
   {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "innovation",
+    "place",
+    "time",
+    "relationship"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/105080_201_0215_37.webp",
-   "exp": "✅ (A) 前句說科學危機是必要的，故「沒有危機就沒有創新」。\n❌ (B) place 指地方，語意不合。\n❌ (C) time 指時間，語意不合。\n❌ (D) relationship 指關係，語意不合。\n📚 出處：上下文語意推斷"
+   "exp": "✅ (A) 前句說科學危機是必要的，故「沒有危機就沒有創新」。\n❌ (B) place 指地方，語意不合。\n❌ (C) time 指時間，語意不合。\n❌ (D) relationship 指關係，語意不合。\n📚 出處：上下文語意推斷",
+   "psg": "It would be quite naive to expect a life without conflict, naive and boring. After all, as we struggle to find solutions, conflict leads to new ways of thinking. Nothing ever 36 in a world without conflicts. We see this in our lives; we see this in science. In fact, in science crises are essential: without them there is no 37 . A life lived in harmony 38 a life without conflict. It must be a life where conflict leads to growth. Harmony is not the absence of conflict. It is the state in which conflict leads to positive change. Harmony is dynamic, not static. Innovation and growth challenge the status quo, shaking the very foundations where most base their values. Change only comes when we are ready to embrace it; change needs 39 . It is much easier to plant our feet in the traditional, the convenient, in what does not force us to reexamine our views. No one likes to be wrong. This is why great innovation comes with 40 , often bloody. The blood that is spilled is not always the one coursing through our veins: it is the blood of conviction, of prejudices, of deep-seated ideas that are abandoned by the inexorable force of reason."
   },
   {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "can't be",
+    "isn't that",
+    "is what",
+    "must do"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/105080_201_0215_38.webp",
-   "exp": "✅ (A) 下一句指出和諧必是衝突促成成長的生活，故「和諧的生活不可能是沒有衝突的生活」。\n❌ (B) isn't that 句法不通。\n❌ (C) is what 會使語意變成肯定，與下文矛盾。\n❌ (D) must do 語意與句法均不合。\n📚 出處：語意邏輯與句型"
+   "exp": "✅ (A) 下一句指出和諧必是衝突促成成長的生活，故「和諧的生活不可能是沒有衝突的生活」。\n❌ (B) isn't that 句法不通。\n❌ (C) is what 會使語意變成肯定，與下文矛盾。\n❌ (D) must do 語意與句法均不合。\n📚 出處：語意邏輯與句型",
+   "psg": "It would be quite naive to expect a life without conflict, naive and boring. After all, as we struggle to find solutions, conflict leads to new ways of thinking. Nothing ever 36 in a world without conflicts. We see this in our lives; we see this in science. In fact, in science crises are essential: without them there is no 37 . A life lived in harmony 38 a life without conflict. It must be a life where conflict leads to growth. Harmony is not the absence of conflict. It is the state in which conflict leads to positive change. Harmony is dynamic, not static. Innovation and growth challenge the status quo, shaking the very foundations where most base their values. Change only comes when we are ready to embrace it; change needs 39 . It is much easier to plant our feet in the traditional, the convenient, in what does not force us to reexamine our views. No one likes to be wrong. This is why great innovation comes with 40 , often bloody. The blood that is spilled is not always the one coursing through our veins: it is the blood of conviction, of prejudices, of deep-seated ideas that are abandoned by the inexorable force of reason."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "rhetorical questions",
+    "open minds",
+    "no evaluation",
+    "weak links"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/105080_201_0215_39.webp",
-   "exp": "✅ (B) 後文說人們不願被迫重新檢視觀點，故「改變需要開放的心態」。\n❌ (A) rhetorical questions 指反詰問句，語意不合。\n❌ (C) no evaluation 與重新檢視觀點的語意相反。\n❌ (D) weak links 指薄弱環節，語意不合。\n📚 出處：上下文語意推斷"
+   "exp": "✅ (B) 後文說人們不願被迫重新檢視觀點，故「改變需要開放的心態」。\n❌ (A) rhetorical questions 指反詰問句，語意不合。\n❌ (C) no evaluation 與重新檢視觀點的語意相反。\n❌ (D) weak links 指薄弱環節，語意不合。\n📚 出處：上下文語意推斷",
+   "psg": "It would be quite naive to expect a life without conflict, naive and boring. After all, as we struggle to find solutions, conflict leads to new ways of thinking. Nothing ever 36 in a world without conflicts. We see this in our lives; we see this in science. In fact, in science crises are essential: without them there is no 37 . A life lived in harmony 38 a life without conflict. It must be a life where conflict leads to growth. Harmony is not the absence of conflict. It is the state in which conflict leads to positive change. Harmony is dynamic, not static. Innovation and growth challenge the status quo, shaking the very foundations where most base their values. Change only comes when we are ready to embrace it; change needs 39 . It is much easier to plant our feet in the traditional, the convenient, in what does not force us to reexamine our views. No one likes to be wrong. This is why great innovation comes with 40 , often bloody. The blood that is spilled is not always the one coursing through our veins: it is the blood of conviction, of prejudices, of deep-seated ideas that are abandoned by the inexorable force of reason."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "revolution",
+    "information",
+    "tradition",
+    "conjunction"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/105080_201_0215_40.webp",
-   "exp": "✅ (A) 空格後以 often bloody 補述，並接「流的是信念與偏見之血」，故指偉大的創新伴隨「革命」。\n❌ (B) information 與 bloody 的補述不合。\n❌ (C) tradition 與創新的語意相反。\n❌ (D) conjunction 指連接，語意不合。\n📚 出處：同位語補述與語意推斷"
+   "exp": "✅ (A) 空格後以 often bloody 補述，並接「流的是信念與偏見之血」，故指偉大的創新伴隨「革命」。\n❌ (B) information 與 bloody 的補述不合。\n❌ (C) tradition 與創新的語意相反。\n❌ (D) conjunction 指連接，語意不合。\n📚 出處：同位語補述與語意推斷",
+   "psg": "It would be quite naive to expect a life without conflict, naive and boring. After all, as we struggle to find solutions, conflict leads to new ways of thinking. Nothing ever 36 in a world without conflicts. We see this in our lives; we see this in science. In fact, in science crises are essential: without them there is no 37 . A life lived in harmony 38 a life without conflict. It must be a life where conflict leads to growth. Harmony is not the absence of conflict. It is the state in which conflict leads to positive change. Harmony is dynamic, not static. Innovation and growth challenge the status quo, shaking the very foundations where most base their values. Change only comes when we are ready to embrace it; change needs 39 . It is much easier to plant our feet in the traditional, the convenient, in what does not force us to reexamine our views. No one likes to be wrong. This is why great innovation comes with 40 , often bloody. The blood that is spilled is not always the one coursing through our veins: it is the blood of conviction, of prejudices, of deep-seated ideas that are abandoned by the inexorable force of reason."
   },
   {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "beget",
+    "begot",
+    "become",
+    "became"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105080_201_0215_41.webp",
-   "exp": "✅ (C) 主詞為複數且全段為現在式陳述通則，用 become obsolete 表「變得過時」。\n❌ (A) beget 指產生，且與 obsolete 不搭配。\n❌ (B) begot 為 beget 的過去式，時態與語意均不合。\n❌ (D) became 為過去式，與全段現在式不一致。\n📚 出處：連綴動詞 become 與時態一致"
+   "exp": "✅ (C) 主詞為複數且全段為現在式陳述通則，用 become obsolete 表「變得過時」。\n❌ (A) beget 指產生，且與 obsolete 不搭配。\n❌ (B) begot 為 beget 的過去式，時態與語意均不合。\n❌ (D) became 為過去式，與全段現在式不一致。\n📚 出處：連綴動詞 become 與時態一致",
+   "psg": "E-waste is being produced on a scale never seen before. Computers and other electronic devices 41 obsolete in just a few years, leaving consumers with few alternatives but to catch up by buying newer models. Tens of millions of tons of computers, TVs, VCRs, monitors, cell phones, and other gadgets 42 each year. Unfortunately, in most parts of the world, the bulk of all this e-waste 43 landfills, where it poisons the environment. This is because it contains a variety of toxic 44 such as lead, mercury, and arsenic that leak into the ground. In theory, recycling seems to be a good 45 . However, the problem is that a large percentage of e-waste dropped off for recycling in rich countries is sold to the developing world, where its toxin may threaten the health of people living there."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "is discarded",
+    "are discarded",
+    "is disputed",
+    "are disputed"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/105080_201_0215_42.webp",
-   "exp": "✅ (B) 主詞為複數的電子廢棄物，且為被丟棄者，須用複數被動 are discarded。\n❌ (A) is discarded 主詞動詞不一致。\n❌ (C) is disputed 語意不合且單複數錯誤。\n❌ (D) are disputed 語意不合。\n📚 出處：主詞動詞一致與被動語態"
+   "exp": "✅ (B) 主詞為複數的電子廢棄物，且為被丟棄者，須用複數被動 are discarded。\n❌ (A) is discarded 主詞動詞不一致。\n❌ (C) is disputed 語意不合且單複數錯誤。\n❌ (D) are disputed 語意不合。\n📚 出處：主詞動詞一致與被動語態",
+   "psg": "E-waste is being produced on a scale never seen before. Computers and other electronic devices 41 obsolete in just a few years, leaving consumers with few alternatives but to catch up by buying newer models. Tens of millions of tons of computers, TVs, VCRs, monitors, cell phones, and other gadgets 42 each year. Unfortunately, in most parts of the world, the bulk of all this e-waste 43 landfills, where it poisons the environment. This is because it contains a variety of toxic 44 such as lead, mercury, and arsenic that leak into the ground. In theory, recycling seems to be a good 45 . However, the problem is that a large percentage of e-waste dropped off for recycling in rich countries is sold to the developing world, where its toxin may threaten the health of people living there."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "end at",
+    "ends up",
+    "end up to",
+    "ends up in"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/105080_201_0215_43.webp",
-   "exp": "✅ (D) end up in＋地點，指這些電子廢棄物「最後進入」掩埋場。\n❌ (A) end at 語意為結束於某時點。\n❌ (B) ends up 後須有介系詞或補語才能接地點。\n❌ (C) end up to 非英語慣用搭配。\n📚 出處：片語 end up in"
+   "exp": "✅ (D) end up in＋地點，指這些電子廢棄物「最後進入」掩埋場。\n❌ (A) end at 語意為結束於某時點。\n❌ (B) ends up 後須有介系詞或補語才能接地點。\n❌ (C) end up to 非英語慣用搭配。\n📚 出處：片語 end up in",
+   "psg": "E-waste is being produced on a scale never seen before. Computers and other electronic devices 41 obsolete in just a few years, leaving consumers with few alternatives but to catch up by buying newer models. Tens of millions of tons of computers, TVs, VCRs, monitors, cell phones, and other gadgets 42 each year. Unfortunately, in most parts of the world, the bulk of all this e-waste 43 landfills, where it poisons the environment. This is because it contains a variety of toxic 44 such as lead, mercury, and arsenic that leak into the ground. In theory, recycling seems to be a good 45 . However, the problem is that a large percentage of e-waste dropped off for recycling in rich countries is sold to the developing world, where its toxin may threaten the health of people living there."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "subtitles",
+    "subsidies",
+    "substances",
+    "subordinates"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105080_201_0215_44.webp",
-   "exp": "✅ (C) 鉛、汞、砷皆為有毒「物質」，用 substances。\n❌ (A) subtitles 指字幕。\n❌ (B) subsidies 指補貼。\n❌ (D) subordinates 指部屬。\n📚 出處：名詞語意辨析"
+   "exp": "✅ (C) 鉛、汞、砷皆為有毒「物質」，用 substances。\n❌ (A) subtitles 指字幕。\n❌ (B) subsidies 指補貼。\n❌ (D) subordinates 指部屬。\n📚 出處：名詞語意辨析",
+   "psg": "E-waste is being produced on a scale never seen before. Computers and other electronic devices 41 obsolete in just a few years, leaving consumers with few alternatives but to catch up by buying newer models. Tens of millions of tons of computers, TVs, VCRs, monitors, cell phones, and other gadgets 42 each year. Unfortunately, in most parts of the world, the bulk of all this e-waste 43 landfills, where it poisons the environment. This is because it contains a variety of toxic 44 such as lead, mercury, and arsenic that leak into the ground. In theory, recycling seems to be a good 45 . However, the problem is that a large percentage of e-waste dropped off for recycling in rich countries is sold to the developing world, where its toxin may threaten the health of people living there."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "solution",
+    "pollution",
+    "salutation",
+    "population"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/105080_201_0215_45.webp",
-   "exp": "✅ (A) 「理論上回收似乎是個好解方」，後接 However 轉折指出問題，用 solution。\n❌ (B) pollution 指污染，與 good 矛盾。\n❌ (C) salutation 指招呼語。\n❌ (D) population 指人口。\n📚 出處：名詞語意與語境"
+   "exp": "✅ (A) 「理論上回收似乎是個好解方」，後接 However 轉折指出問題，用 solution。\n❌ (B) pollution 指污染，與 good 矛盾。\n❌ (C) salutation 指招呼語。\n❌ (D) population 指人口。\n📚 出處：名詞語意與語境",
+   "psg": "E-waste is being produced on a scale never seen before. Computers and other electronic devices 41 obsolete in just a few years, leaving consumers with few alternatives but to catch up by buying newer models. Tens of millions of tons of computers, TVs, VCRs, monitors, cell phones, and other gadgets 42 each year. Unfortunately, in most parts of the world, the bulk of all this e-waste 43 landfills, where it poisons the environment. This is because it contains a variety of toxic 44 such as lead, mercury, and arsenic that leak into the ground. In theory, recycling seems to be a good 45 . However, the problem is that a large percentage of e-waste dropped off for recycling in rich countries is sold to the developing world, where its toxin may threaten the health of people living there."
   },
   {
    "n": 46,

@@ -514,7 +514,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p002'] = {
     "throwing away",
     "dishing out",
     "breaking down",
-    "counting on請依下文回答第 37 題至第 40 題：Just as the roles and responsibilities of men and women are changing in society, so are the shopping habits of the two"
+    "counting on"
    ],
    "a": 1,
    "exp": "✅ (B) dish out advice 意為「大量給人建議」，Alice 熱心過頭，即使別人不想聽也照樣給意見。\n❌ (A) throw away 是丟棄。\n❌ (C) break down 是故障、崩潰。\n❌ (D) count on 是依賴。\n📚 出處：英文片語（dish out advice）"
@@ -523,145 +523,136 @@ window.APP_EXAM_PAPERS['gao-104-1-p002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "agreements",
+    "differences",
+    "interactions",
+    "relationships"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104080_401_0112_37.webp",
-   "exp": "✅ (B) 全文在談兩性購買行為的轉變，故指「性別差異」正在快速改變。\n❌ (A) agreements 指協議，語意不合。\n❌ (C) interactions 指互動，非本文主旨。\n❌ (D) relationships 指關係，與購買行為的對比不合。\n📚 出處：名詞語意與上下文推斷"
+   "exp": "✅ (B) 全文在談兩性購買行為的轉變，故指「性別差異」正在快速改變。\n❌ (A) agreements 指協議，語意不合。\n❌ (C) interactions 指互動，非本文主旨。\n❌ (D) relationships 指關係，與購買行為的對比不合。\n📚 出處：名詞語意與上下文推斷",
+   "psg": "Just as the roles and responsibilities of men and women are changing in society, so are the shopping habits of the two genders. The electronics industry (computers, cellphones, digital cameras, etc.) is one place where gender 37 in purchasing are rapidly changing. 38 , the electronics market consisted mostly of men. Today, however, women are some of the biggest consumers of cellphones and other electronic products. With more and more women working and in control of their own and their family’s money, women now want to have a say in the type of electronics that they have in their homes. Some experts report that women are actually buying more electronics than men. A recent study also reports another interesting development. It states that almost a third of the new and more 39 electronics are sold to women. So, not only are women becoming more interested in electronics purchases in general, but they are also increasingly willing to try the 40 products."
   },
   {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "At this moment",
+    "From time to time",
+    "In the past few days",
+    "Until very recently"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/104080_401_0112_38.webp",
-   "exp": "✅ (D) 空格後以 Today, however 作對比，故前句須指「直到最近為止」電子產品市場以男性為主。\n❌ (A) At this moment 指此刻，與 Today 重複衝突。\n❌ (B) From time to time 指偶爾，語意不合。\n❌ (C) In the past few days 時間跨度過短。\n📚 出處：時間副詞片語與語意對比"
+   "exp": "✅ (D) 空格後以 Today, however 作對比，故前句須指「直到最近為止」電子產品市場以男性為主。\n❌ (A) At this moment 指此刻，與 Today 重複衝突。\n❌ (B) From time to time 指偶爾，語意不合。\n❌ (C) In the past few days 時間跨度過短。\n📚 出處：時間副詞片語與語意對比",
+   "psg": "Just as the roles and responsibilities of men and women are changing in society, so are the shopping habits of the two genders. The electronics industry (computers, cellphones, digital cameras, etc.) is one place where gender 37 in purchasing are rapidly changing. 38 , the electronics market consisted mostly of men. Today, however, women are some of the biggest consumers of cellphones and other electronic products. With more and more women working and in control of their own and their family’s money, women now want to have a say in the type of electronics that they have in their homes. Some experts report that women are actually buying more electronics than men. A recent study also reports another interesting development. It states that almost a third of the new and more 39 electronics are sold to women. So, not only are women becoming more interested in electronics purchases in general, but they are also increasingly willing to try the 40 products."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "decorative",
+    "excessive",
+    "innovative",
+    "productive"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104080_401_0112_39.webp",
-   "exp": "✅ (C) 與 new 並列修飾電子產品，指「更創新的」產品。\n❌ (A) decorative 指裝飾性的，語意不合。\n❌ (B) excessive 指過度的，語意不合。\n❌ (D) productive 多用於形容人或過程的生產力。\n📚 出處：形容詞語意辨析"
+   "exp": "✅ (C) 與 new 並列修飾電子產品，指「更創新的」產品。\n❌ (A) decorative 指裝飾性的，語意不合。\n❌ (B) excessive 指過度的，語意不合。\n❌ (D) productive 多用於形容人或過程的生產力。\n📚 出處：形容詞語意辨析",
+   "psg": "Just as the roles and responsibilities of men and women are changing in society, so are the shopping habits of the two genders. The electronics industry (computers, cellphones, digital cameras, etc.) is one place where gender 37 in purchasing are rapidly changing. 38 , the electronics market consisted mostly of men. Today, however, women are some of the biggest consumers of cellphones and other electronic products. With more and more women working and in control of their own and their family’s money, women now want to have a say in the type of electronics that they have in their homes. Some experts report that women are actually buying more electronics than men. A recent study also reports another interesting development. It states that almost a third of the new and more 39 electronics are sold to women. So, not only are women becoming more interested in electronics purchases in general, but they are also increasingly willing to try the 40 products."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "broadest",
+    "latest",
+    "farthest",
+    "remotest"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104080_401_0112_40.webp",
-   "exp": "✅ (B) 呼應前文的「新產品」，指女性願意嘗試「最新的」產品。\n❌ (A) broadest 指最寬廣的，語意不合。\n❌ (C) farthest 指最遠的，語意不合。\n❌ (D) remotest 指最偏遠的，語意不合。\n📚 出處：形容詞最高級的語意選擇"
+   "exp": "✅ (B) 呼應前文的「新產品」，指女性願意嘗試「最新的」產品。\n❌ (A) broadest 指最寬廣的，語意不合。\n❌ (C) farthest 指最遠的，語意不合。\n❌ (D) remotest 指最偏遠的，語意不合。\n📚 出處：形容詞最高級的語意選擇",
+   "psg": "Just as the roles and responsibilities of men and women are changing in society, so are the shopping habits of the two genders. The electronics industry (computers, cellphones, digital cameras, etc.) is one place where gender 37 in purchasing are rapidly changing. 38 , the electronics market consisted mostly of men. Today, however, women are some of the biggest consumers of cellphones and other electronic products. With more and more women working and in control of their own and their family’s money, women now want to have a say in the type of electronics that they have in their homes. Some experts report that women are actually buying more electronics than men. A recent study also reports another interesting development. It states that almost a third of the new and more 39 electronics are sold to women. So, not only are women becoming more interested in electronics purchases in general, but they are also increasingly willing to try the 40 products."
   },
   {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "display",
+    "tendency",
+    "exposure",
+    "objection"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104080_401_0112_41.webp",
-   "exp": "✅ (C) exposure to sunlight 為固定搭配，指日照量少。\n❌ (A) display 指展示，不與 to sunlight 搭配。\n❌ (B) tendency 指傾向，語意不合。\n❌ (D) objection 指反對，語意不合。\n📚 出處：搭配詞 exposure to"
+   "exp": "✅ (C) exposure to sunlight 為固定搭配，指日照量少。\n❌ (A) display 指展示，不與 to sunlight 搭配。\n❌ (B) tendency 指傾向，語意不合。\n❌ (D) objection 指反對，語意不合。\n📚 出處：搭配詞 exposure to",
+   "psg": "Seasonal affective disorder is a depression experienced by people particularly during the winter. This kind of depression occurs more frequently on people who live in those parts of world where there is less or little 41 to sunlight. People who have this kind of depression will experience a change in their mood when the seasons change. This experience of mood change is most apparent when the winter 42 with less daylight. When contracting this disease, people will have such symptoms as sleeping too much, having little energy, and feeling depressed. But these symptoms can be resolved 43 people receive treatment. One such a treatment includes a light therapy which enables people to receive daylight or sunlight 44 modern technology. For instance, people can sit before a light box and get as much light as they need for curing their disease. Nowadays scientists have made great efforts to discover different ways of reducing the discomfort this depression may cause to people. Although this kind of disease may be hard to be avoided to some people, it can be 45 and even cured to allow patients to have a normal life."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "approaches",
+    "liberates",
+    "qualifies",
+    "bounces"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104080_401_0112_42.webp",
-   "exp": "✅ (A) 指冬天「來臨」且日照變少，approach 作不及物動詞表接近。\n❌ (B) liberate 指解放，語意不合。\n❌ (C) qualify 指具備資格，語意不合。\n❌ (D) bounce 指彈跳，語意不合。\n📚 出處：動詞 approach 的用法"
+   "exp": "✅ (A) 指冬天「來臨」且日照變少，approach 作不及物動詞表接近。\n❌ (B) liberate 指解放，語意不合。\n❌ (C) qualify 指具備資格，語意不合。\n❌ (D) bounce 指彈跳，語意不合。\n📚 出處：動詞 approach 的用法",
+   "psg": "Seasonal affective disorder is a depression experienced by people particularly during the winter. This kind of depression occurs more frequently on people who live in those parts of world where there is less or little 41 to sunlight. People who have this kind of depression will experience a change in their mood when the seasons change. This experience of mood change is most apparent when the winter 42 with less daylight. When contracting this disease, people will have such symptoms as sleeping too much, having little energy, and feeling depressed. But these symptoms can be resolved 43 people receive treatment. One such a treatment includes a light therapy which enables people to receive daylight or sunlight 44 modern technology. For instance, people can sit before a light box and get as much light as they need for curing their disease. Nowadays scientists have made great efforts to discover different ways of reducing the discomfort this depression may cause to people. Although this kind of disease may be hard to be avoided to some people, it can be 45 and even cured to allow patients to have a normal life."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "in order that",
+    "so that",
+    "as long as",
+    "as though"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104080_401_0112_43.webp",
-   "exp": "✅ (C) 「只要接受治療，症狀就能緩解」，as long as 表條件。\n❌ (A) in order that 表目的，須接表意願的助動詞。\n❌ (B) so that 表結果或目的，語意不合。\n❌ (D) as though 表「彷彿」，語意不合。\n📚 出處：條件連接詞 as long as"
+   "exp": "✅ (C) 「只要接受治療，症狀就能緩解」，as long as 表條件。\n❌ (A) in order that 表目的，須接表意願的助動詞。\n❌ (B) so that 表結果或目的，語意不合。\n❌ (D) as though 表「彷彿」，語意不合。\n📚 出處：條件連接詞 as long as",
+   "psg": "Seasonal affective disorder is a depression experienced by people particularly during the winter. This kind of depression occurs more frequently on people who live in those parts of world where there is less or little 41 to sunlight. People who have this kind of depression will experience a change in their mood when the seasons change. This experience of mood change is most apparent when the winter 42 with less daylight. When contracting this disease, people will have such symptoms as sleeping too much, having little energy, and feeling depressed. But these symptoms can be resolved 43 people receive treatment. One such a treatment includes a light therapy which enables people to receive daylight or sunlight 44 modern technology. For instance, people can sit before a light box and get as much light as they need for curing their disease. Nowadays scientists have made great efforts to discover different ways of reducing the discomfort this depression may cause to people. Although this kind of disease may be hard to be avoided to some people, it can be 45 and even cured to allow patients to have a normal life."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "with regard to",
+    "in comparison to",
+    "by means of",
+    "in spite of"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104080_401_0112_44.webp",
-   "exp": "✅ (C) by means of 表「藉由……的方法」，指藉現代科技取得日照。\n❌ (A) with regard to 表「關於」。\n❌ (B) in comparison to 表「與……相比」。\n❌ (D) in spite of 表「儘管」。\n📚 出處：介系詞片語 by means of"
+   "exp": "✅ (C) by means of 表「藉由……的方法」，指藉現代科技取得日照。\n❌ (A) with regard to 表「關於」。\n❌ (B) in comparison to 表「與……相比」。\n❌ (D) in spite of 表「儘管」。\n📚 出處：介系詞片語 by means of",
+   "psg": "Seasonal affective disorder is a depression experienced by people particularly during the winter. This kind of depression occurs more frequently on people who live in those parts of world where there is less or little 41 to sunlight. People who have this kind of depression will experience a change in their mood when the seasons change. This experience of mood change is most apparent when the winter 42 with less daylight. When contracting this disease, people will have such symptoms as sleeping too much, having little energy, and feeling depressed. But these symptoms can be resolved 43 people receive treatment. One such a treatment includes a light therapy which enables people to receive daylight or sunlight 44 modern technology. For instance, people can sit before a light box and get as much light as they need for curing their disease. Nowadays scientists have made great efforts to discover different ways of reducing the discomfort this depression may cause to people. Although this kind of disease may be hard to be avoided to some people, it can be 45 and even cured to allow patients to have a normal life."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "raged",
+    "eased",
+    "gazed",
+    "scared"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104080_401_0112_45.webp",
-   "exp": "✅ (B) 與 cured 並列，指症狀可被「緩解」，ease 作及物動詞的被動式。\n❌ (A) raged 指暴怒、肆虐，語意相反。\n❌ (C) gazed 指凝視，不能用於被動接此主詞。\n❌ (D) scared 指使害怕，語意不合。\n📚 出處：動詞 ease 的語意與被動語態"
+   "exp": "✅ (B) 與 cured 並列，指症狀可被「緩解」，ease 作及物動詞的被動式。\n❌ (A) raged 指暴怒、肆虐，語意相反。\n❌ (C) gazed 指凝視，不能用於被動接此主詞。\n❌ (D) scared 指使害怕，語意不合。\n📚 出處：動詞 ease 的語意與被動語態",
+   "psg": "Seasonal affective disorder is a depression experienced by people particularly during the winter. This kind of depression occurs more frequently on people who live in those parts of world where there is less or little 41 to sunlight. People who have this kind of depression will experience a change in their mood when the seasons change. This experience of mood change is most apparent when the winter 42 with less daylight. When contracting this disease, people will have such symptoms as sleeping too much, having little energy, and feeling depressed. But these symptoms can be resolved 43 people receive treatment. One such a treatment includes a light therapy which enables people to receive daylight or sunlight 44 modern technology. For instance, people can sit before a light box and get as much light as they need for curing their disease. Nowadays scientists have made great efforts to discover different ways of reducing the discomfort this depression may cause to people. Although this kind of disease may be hard to be avoided to some people, it can be 45 and even cured to allow patients to have a normal life."
   },
   {
    "n": 46,

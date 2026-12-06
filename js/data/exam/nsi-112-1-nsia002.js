@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsia002'] = {
     "Excessive",
     "Extreme",
     "Exceptional",
-    "Expressive35640-35740請依下文回答第 21 題至 25 題"
+    "Expressive35640-35740"
    ],
    "a": 0
   },
@@ -298,160 +298,150 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsia002'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 21 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "name",
+    "object",
+    "acronym",
+    "server"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/112070_351_0211_21.webp",
-   "exp": "✅ (C) 「acronym」指首字母縮寫。「GPT」取自「generative pre-trained transformer」的三個首字母，後面列出的全名就是線索。\n❌ (A) 「name」泛指名稱，無法說明這三個字母與全名的對應關係。\n❌ (B) 「object」指物件，與名稱的縮寫無關。\n❌ (D) 「server」指伺服器，並非縮寫的類別。\n📚 出處：英語構詞概念「首字母縮寫」"
+   "exp": "✅ (C) 「acronym」指首字母縮寫。「GPT」取自「generative pre-trained transformer」的三個首字母，後面列出的全名就是線索。\n❌ (A) 「name」泛指名稱，無法說明這三個字母與全名的對應關係。\n❌ (B) 「object」指物件，與名稱的縮寫無關。\n❌ (D) 「server」指伺服器，並非縮寫的類別。\n📚 出處：英語構詞概念「首字母縮寫」",
+   "psg": "ChatGPT is one consumer-facing deep learning model. GPT is a(n) 21 for “generative pre-trained transformer,” meaning that it is able to generate responses based on a large language model. Artificial intelligence, or AI, has been a 22 topic of late, but what is it? And how does it work? In this article (which was written by a real person and not AI, just to be clear), we will go over some of the key terms connected to AI and related computer processes. We are going to break down the technical 23 to describe how these processes and programs work in real terms. As you will see, while the concept of AI sounds very complex and even mystical, 24 actually follows some very simple, easy-to-follow principles. AI researchers have 25 and integrated a wide range of problem-solving techniques."
   },
   {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 22 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "hot",
+    "funny",
+    "odd",
+    "severe"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/112070_351_0211_22.webp",
-   "exp": "✅ (A) 「a hot topic」指熱門話題，搭配「of late」（最近），表示人工智慧近來廣受討論。\n❌ (B) 「funny」指好笑的或古怪的，文章沒有談人工智慧有何可笑之處。\n❌ (C) 「odd」指奇怪的，無法表達討論熱烈。\n❌ (D) 「severe」指嚴重的或嚴厲的，無法形容話題的熱門程度。\n📚 出處：英語慣用搭配「a hot topic」"
+   "exp": "✅ (A) 「a hot topic」指熱門話題，搭配「of late」（最近），表示人工智慧近來廣受討論。\n❌ (B) 「funny」指好笑的或古怪的，文章沒有談人工智慧有何可笑之處。\n❌ (C) 「odd」指奇怪的，無法表達討論熱烈。\n❌ (D) 「severe」指嚴重的或嚴厲的，無法形容話題的熱門程度。\n📚 出處：英語慣用搭配「a hot topic」",
+   "psg": "ChatGPT is one consumer-facing deep learning model. GPT is a(n) 21 for “generative pre-trained transformer,” meaning that it is able to generate responses based on a large language model. Artificial intelligence, or AI, has been a 22 topic of late, but what is it? And how does it work? In this article (which was written by a real person and not AI, just to be clear), we will go over some of the key terms connected to AI and related computer processes. We are going to break down the technical 23 to describe how these processes and programs work in real terms. As you will see, while the concept of AI sounds very complex and even mystical, 24 actually follows some very simple, easy-to-follow principles. AI researchers have 25 and integrated a wide range of problem-solving techniques."
   },
   {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 23 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "device",
+    "phrase",
+    "gadget",
+    "jargon"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/112070_351_0211_23.webp",
-   "exp": "✅ (D) 「technical jargon」指專業術語。前句提到要介紹關鍵詞，這裡的「break down」就是把難懂的術語拆開講清楚。\n❌ (A) 「device」指裝置，文章要解釋的是詞彙。\n❌ (B) 「phrase」指一個片語，涵義較窄，無法概括前句提到的多個專業用語。\n❌ (C) 「gadget」指小器具，文中沒有拆解實物的情節。\n📚 出處：英語詞彙搭配「technical jargon」與上下文照應"
+   "exp": "✅ (D) 「technical jargon」指專業術語。前句提到要介紹關鍵詞，這裡的「break down」就是把難懂的術語拆開講清楚。\n❌ (A) 「device」指裝置，文章要解釋的是詞彙。\n❌ (B) 「phrase」指一個片語，涵義較窄，無法概括前句提到的多個專業用語。\n❌ (C) 「gadget」指小器具，文中沒有拆解實物的情節。\n📚 出處：英語詞彙搭配「technical jargon」與上下文照應",
+   "psg": "ChatGPT is one consumer-facing deep learning model. GPT is a(n) 21 for “generative pre-trained transformer,” meaning that it is able to generate responses based on a large language model. Artificial intelligence, or AI, has been a 22 topic of late, but what is it? And how does it work? In this article (which was written by a real person and not AI, just to be clear), we will go over some of the key terms connected to AI and related computer processes. We are going to break down the technical 23 to describe how these processes and programs work in real terms. As you will see, while the concept of AI sounds very complex and even mystical, 24 actually follows some very simple, easy-to-follow principles. AI researchers have 25 and integrated a wide range of problem-solving techniques."
   },
   {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 24 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "it",
+    "we",
+    "you",
+    "AI"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/112070_351_0211_24.webp"
+   "psg": "ChatGPT is one consumer-facing deep learning model. GPT is a(n) 21 for “generative pre-trained transformer,” meaning that it is able to generate responses based on a large language model. Artificial intelligence, or AI, has been a 22 topic of late, but what is it? And how does it work? In this article (which was written by a real person and not AI, just to be clear), we will go over some of the key terms connected to AI and related computer processes. We are going to break down the technical 23 to describe how these processes and programs work in real terms. As you will see, while the concept of AI sounds very complex and even mystical, 24 actually follows some very simple, easy-to-follow principles. AI researchers have 25 and integrated a wide range of problem-solving techniques."
   },
   {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 25 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "adapted",
+    "adhered",
+    "avoided",
+    "afforded"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/112070_351_0211_25.webp",
-   "exp": "✅ (A) 「adapt techniques」指調整技術以符合需要。研究人員將多種解決問題的技術加以調整並整合，兩個動作都以「techniques」為受詞。\n❌ (B) 「adhere」表遵循時須用「adhere to」，不能直接接技術作受詞。\n❌ (C) 「avoid」指避開，與後面整合這些技術的語意不合。\n❌ (D) 「afford」常指負擔得起，文中沒有討論費用。\n📚 出處：英語動詞搭配「adapt techniques」與並列結構"
+   "exp": "✅ (A) 「adapt techniques」指調整技術以符合需要。研究人員將多種解決問題的技術加以調整並整合，兩個動作都以「techniques」為受詞。\n❌ (B) 「adhere」表遵循時須用「adhere to」，不能直接接技術作受詞。\n❌ (C) 「avoid」指避開，與後面整合這些技術的語意不合。\n❌ (D) 「afford」常指負擔得起，文中沒有討論費用。\n📚 出處：英語動詞搭配「adapt techniques」與並列結構",
+   "psg": "ChatGPT is one consumer-facing deep learning model. GPT is a(n) 21 for “generative pre-trained transformer,” meaning that it is able to generate responses based on a large language model. Artificial intelligence, or AI, has been a 22 topic of late, but what is it? And how does it work? In this article (which was written by a real person and not AI, just to be clear), we will go over some of the key terms connected to AI and related computer processes. We are going to break down the technical 23 to describe how these processes and programs work in real terms. As you will see, while the concept of AI sounds very complex and even mystical, 24 actually follows some very simple, easy-to-follow principles. AI researchers have 25 and integrated a wide range of problem-solving techniques."
   },
   {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 26 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Instead",
+    "Moreover",
+    "Once",
+    "Though"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/112070_351_0211_26.webp",
-   "exp": "✅ (A) 「Instead」指「改為、轉而」。前句勸家長不用太在意玩具有沒有教育性，後句提出另一個挑選重點，即玩具是否有趣。\n❌ (B) 「Moreover」指「此外」，用於追加理由，無法表達改換重點。\n❌ (C) 「Once」作連接詞指「一旦」，後面需要接子句。\n❌ (D) 「Though」作連接詞指「雖然」，用來引導讓步子句。\n📚 出處：英語篇章連接副詞「instead」"
+   "exp": "✅ (A) 「Instead」指「改為、轉而」。前句勸家長不用太在意玩具有沒有教育性，後句提出另一個挑選重點，即玩具是否有趣。\n❌ (B) 「Moreover」指「此外」，用於追加理由，無法表達改換重點。\n❌ (C) 「Once」作連接詞指「一旦」，後面需要接子句。\n❌ (D) 「Though」作連接詞指「雖然」，用來引導讓步子句。\n📚 出處：英語篇章連接副詞「instead」",
+   "psg": "Every year at Christmastime, the experts offer parents a great deal of advice about how to choose toys for children. First, don’t worry too much about finding educational toys. 26 , concentrate on finding toys that are fun. This doesn’t mean toys that you think are fun, but toys that will 27 the interest of your child at her/his 28 age level. The experts also warn that children soon become 29 toys that simply walk or talk or jump at the touch of a button. For this reason, you should put emphasis not on 30 the toy can do, but on whether there is a variety of things your child can do with the toy. And finally, fun is important in toys, but safety is vital."
   },
   {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 27 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "arouse",
+    "donate",
+    "invade",
+    "recite"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/112070_351_0211_27.webp",
-   "exp": "✅ (A) 「arouse the interest of…」指「引起某人的興趣」。作者建議家長從孩子的角度挑玩具，因此要能引起孩子的興趣。\n❌ (B) 「donate」指捐贈，通常以金錢或物資為受詞。\n❌ (C) 「invade」指入侵或侵犯，無法表達引發興趣。\n❌ (D) 「recite」指背誦或朗誦，受詞通常是詩文等內容。\n📚 出處：英語動詞與名詞搭配「arouse interest」"
+   "exp": "✅ (A) 「arouse the interest of…」指「引起某人的興趣」。作者建議家長從孩子的角度挑玩具，因此要能引起孩子的興趣。\n❌ (B) 「donate」指捐贈，通常以金錢或物資為受詞。\n❌ (C) 「invade」指入侵或侵犯，無法表達引發興趣。\n❌ (D) 「recite」指背誦或朗誦，受詞通常是詩文等內容。\n📚 出處：英語動詞與名詞搭配「arouse interest」",
+   "psg": "Every year at Christmastime, the experts offer parents a great deal of advice about how to choose toys for children. First, don’t worry too much about finding educational toys. 26 , concentrate on finding toys that are fun. This doesn’t mean toys that you think are fun, but toys that will 27 the interest of your child at her/his 28 age level. The experts also warn that children soon become 29 toys that simply walk or talk or jump at the touch of a button. For this reason, you should put emphasis not on 30 the toy can do, but on whether there is a variety of things your child can do with the toy. And finally, fun is important in toys, but safety is vital."
   },
   {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 28 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "fertile",
+    "infinite",
+    "present",
+    "redundant"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/112070_351_0211_28.webp",
-   "exp": "✅ (C) 「present」放在名詞前可指「目前的」。「at her/his present age level」指在孩子目前的年齡階段，點出選玩具時應考慮孩子當下的興趣。\n❌ (A) 「fertile」指肥沃的或有生育力的，不能表達目前的年齡。\n❌ (B) 「infinite」指無限的，與特定年齡階段不合。\n❌ (D) 「redundant」指多餘的，無法說明孩子處於哪個年齡階段。\n📚 出處：英語形容詞「present」的時間用法"
+   "exp": "✅ (C) 「present」放在名詞前可指「目前的」。「at her/his present age level」指在孩子目前的年齡階段，點出選玩具時應考慮孩子當下的興趣。\n❌ (A) 「fertile」指肥沃的或有生育力的，不能表達目前的年齡。\n❌ (B) 「infinite」指無限的，與特定年齡階段不合。\n❌ (D) 「redundant」指多餘的，無法說明孩子處於哪個年齡階段。\n📚 出處：英語形容詞「present」的時間用法",
+   "psg": "Every year at Christmastime, the experts offer parents a great deal of advice about how to choose toys for children. First, don’t worry too much about finding educational toys. 26 , concentrate on finding toys that are fun. This doesn’t mean toys that you think are fun, but toys that will 27 the interest of your child at her/his 28 age level. The experts also warn that children soon become 29 toys that simply walk or talk or jump at the touch of a button. For this reason, you should put emphasis not on 30 the toy can do, but on whether there is a variety of things your child can do with the toy. And finally, fun is important in toys, but safety is vital."
   },
   {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 29 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "amazed at",
+    "interested in",
+    "satisfied with",
+    "tired of"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/112070_351_0211_29.webp",
-   "exp": "✅ (D) 「become tired of」指「開始厭倦」。只要按鈕就會重複固定動作的玩具，孩子很快就玩膩了，因此下文建議選擇玩法多樣的玩具。\n❌ (A) 「amazed at」指對某事感到驚奇，無法解釋後文的選購建議。\n❌ (B) 「interested in」指對某事有興趣，與此處提醒家長的語意相反。\n❌ (C) 「satisfied with」指對某事感到滿意，無法呼應前面的警告。\n📚 出處：英語形容詞與介系詞搭配「be tired of」"
+   "exp": "✅ (D) 「become tired of」指「開始厭倦」。只要按鈕就會重複固定動作的玩具，孩子很快就玩膩了，因此下文建議選擇玩法多樣的玩具。\n❌ (A) 「amazed at」指對某事感到驚奇，無法解釋後文的選購建議。\n❌ (B) 「interested in」指對某事有興趣，與此處提醒家長的語意相反。\n❌ (C) 「satisfied with」指對某事感到滿意，無法呼應前面的警告。\n📚 出處：英語形容詞與介系詞搭配「be tired of」",
+   "psg": "Every year at Christmastime, the experts offer parents a great deal of advice about how to choose toys for children. First, don’t worry too much about finding educational toys. 26 , concentrate on finding toys that are fun. This doesn’t mean toys that you think are fun, but toys that will 27 the interest of your child at her/his 28 age level. The experts also warn that children soon become 29 toys that simply walk or talk or jump at the touch of a button. For this reason, you should put emphasis not on 30 the toy can do, but on whether there is a variety of things your child can do with the toy. And finally, fun is important in toys, but safety is vital."
   },
   {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 30 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "that",
+    "what",
+    "which",
+    "where"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/112070_351_0211_30.webp",
-   "exp": "✅ (B) 「what the toy can do」意為「玩具能做什麼」。整個子句作介系詞「on」的受詞，而「what」在子句內作「do」的受詞。\n❌ (A) 「that」引導名詞子句時不充當句內成分，無法補上「do」的受詞。\n❌ (C) 「which」用於詢問特定範圍中的哪一項，文中未限定選項。\n❌ (D) 「where」表示地點，但句中要問的是玩具能做的事。\n📚 出處：英語文法「what 引導的名詞子句」"
+   "exp": "✅ (B) 「what the toy can do」意為「玩具能做什麼」。整個子句作介系詞「on」的受詞，而「what」在子句內作「do」的受詞。\n❌ (A) 「that」引導名詞子句時不充當句內成分，無法補上「do」的受詞。\n❌ (C) 「which」用於詢問特定範圍中的哪一項，文中未限定選項。\n❌ (D) 「where」表示地點，但句中要問的是玩具能做的事。\n📚 出處：英語文法「what 引導的名詞子句」",
+   "psg": "Every year at Christmastime, the experts offer parents a great deal of advice about how to choose toys for children. First, don’t worry too much about finding educational toys. 26 , concentrate on finding toys that are fun. This doesn’t mean toys that you think are fun, but toys that will 27 the interest of your child at her/his 28 age level. The experts also warn that children soon become 29 toys that simply walk or talk or jump at the touch of a button. For this reason, you should put emphasis not on 30 the toy can do, but on whether there is a variety of things your child can do with the toy. And finally, fun is important in toys, but safety is vital."
   },
   {
    "n": 31,
@@ -465,7 +455,8 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsia002'] = {
     "The Building Construction Industry during the American Civil War35640-35740"
    ],
    "a": 1,
-   "exp": "✅ (B) 文章從工業擴張、金融中心轉移及海陸交通優勢，說明紐約如何成為商業中心，並交代這些條件如何促成高樓興建。\n❌ (A) 房地產投機只是文中的一項現象，文章重點也在紐約。\n❌ (C) 陸運只占部分篇幅，不能涵蓋金融與產業發展。\n❌ (D) 文章談到南北戰爭後的發展，範圍也超出建築業。\n📚 出處：英語閱讀理解「主旨與最佳標題」"
+   "exp": "✅ (B) 文章從工業擴張、金融中心轉移及海陸交通優勢，說明紐約如何成為商業中心，並交代這些條件如何促成高樓興建。\n❌ (A) 房地產投機只是文中的一項現象，文章重點也在紐約。\n❌ (C) 陸運只占部分篇幅，不能涵蓋金融與產業發展。\n❌ (D) 文章談到南北戰爭後的發展，範圍也超出建築業。\n📚 出處：英語閱讀理解「主旨與最佳標題」",
+   "psg": "The economic conditions that necessitate the construction of very high buildings on narrow lots first emerged as a decisive factor in New York City. Intensive land use, with the resulting speculative traffic in real estate, was itself a consequence of more powerful and pervasive forces. Industrial expansion was the primary factor, and in the period following the American Civil War much of that expansion continued to be concentrated in New England and the Middle Atlantic states. Financial institutions had long been located mainly in Boston, but the center was rapidly shifting to New York around the time of the War. A new pattern of close interdependence among industries demanded centralization of business administration. The leadership of New York City as an ocean port, along with its proximity to major arteries of land transportation, was a local factor that helped to make the city an irresistible magnet. Its power to attract, once established, has never waned; even today it is a primary administrative and banking center. The financial resources for the high building were there; the development of safe elevator transportation and the organization of construction facilities soon made them a reality."
   },
   {
    "n": 32,
@@ -479,7 +470,8 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsia002'] = {
     "Heavy traffic conditions made it necessary to widen streets."
    ],
    "a": 0,
-   "exp": "✅ (A) 首句把狹小基地上的高樓歸因於經濟條件，接著提到土地密集利用與地產投機。由此可推知，使用大面積基地的成本太高，促使建物向上發展。\n❌ (B) 文中未提到舊有土地使用法規限制基地寬度。\n❌ (C) 文中未提到供電接點的間距。\n❌ (D) 文中的交通優勢用來解釋企業聚集，沒有提到拓寬街道。\n📚 出處：英語閱讀理解「依上下文推論經濟因果」"
+   "exp": "✅ (A) 首句把狹小基地上的高樓歸因於經濟條件，接著提到土地密集利用與地產投機。由此可推知，使用大面積基地的成本太高，促使建物向上發展。\n❌ (B) 文中未提到舊有土地使用法規限制基地寬度。\n❌ (C) 文中未提到供電接點的間距。\n❌ (D) 文中的交通優勢用來解釋企業聚集，沒有提到拓寬街道。\n📚 出處：英語閱讀理解「依上下文推論經濟因果」",
+   "psg": "The economic conditions that necessitate the construction of very high buildings on narrow lots first emerged as a decisive factor in New York City. Intensive land use, with the resulting speculative traffic in real estate, was itself a consequence of more powerful and pervasive forces. Industrial expansion was the primary factor, and in the period following the American Civil War much of that expansion continued to be concentrated in New England and the Middle Atlantic states. Financial institutions had long been located mainly in Boston, but the center was rapidly shifting to New York around the time of the War. A new pattern of close interdependence among industries demanded centralization of business administration. The leadership of New York City as an ocean port, along with its proximity to major arteries of land transportation, was a local factor that helped to make the city an irresistible magnet. Its power to attract, once established, has never waned; even today it is a primary administrative and banking center. The financial resources for the high building were there; the development of safe elevator transportation and the organization of construction facilities soon made them a reality."
   },
   {
    "n": 33,
@@ -493,7 +485,8 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsia002'] = {
     "nearby mineral resources facilitated industrial development"
    ],
    "a": 1,
-   "exp": "✅ (B) 文中說紐約既是重要海港，又靠近陸運幹線。海陸運輸路線在當地交會，讓紐約對企業深具吸引力。\n❌ (A) 文中僅說工業擴張集中於美國東北部，未說多數製造業城市都在紐約附近。\n❌ (C) 文中將地產投機視為其他經濟力量造成的結果。\n❌ (D) 文中未提到附近有礦產資源。\n📚 出處：英語閱讀理解「細節定位與因果辨識」"
+   "exp": "✅ (B) 文中說紐約既是重要海港，又靠近陸運幹線。海陸運輸路線在當地交會，讓紐約對企業深具吸引力。\n❌ (A) 文中僅說工業擴張集中於美國東北部，未說多數製造業城市都在紐約附近。\n❌ (C) 文中將地產投機視為其他經濟力量造成的結果。\n❌ (D) 文中未提到附近有礦產資源。\n📚 出處：英語閱讀理解「細節定位與因果辨識」",
+   "psg": "The economic conditions that necessitate the construction of very high buildings on narrow lots first emerged as a decisive factor in New York City. Intensive land use, with the resulting speculative traffic in real estate, was itself a consequence of more powerful and pervasive forces. Industrial expansion was the primary factor, and in the period following the American Civil War much of that expansion continued to be concentrated in New England and the Middle Atlantic states. Financial institutions had long been located mainly in Boston, but the center was rapidly shifting to New York around the time of the War. A new pattern of close interdependence among industries demanded centralization of business administration. The leadership of New York City as an ocean port, along with its proximity to major arteries of land transportation, was a local factor that helped to make the city an irresistible magnet. Its power to attract, once established, has never waned; even today it is a primary administrative and banking center. The financial resources for the high building were there; the development of safe elevator transportation and the organization of construction facilities soon made them a reality."
   },
   {
    "n": 34,
@@ -507,7 +500,8 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsia002'] = {
     "the increased availability of land"
    ],
    "a": 3,
-   "exp": "✅ (D) 題目問何者沒有促成高樓快速興建。文章強調狹小基地必須密集利用，未將可用土地增加列為原因。\n❌ (A) 文中明指工業擴張是推動相關經濟發展的主要因素。\n❌ (B) 文末指出安全電梯技術的發展讓高樓得以實現。\n❌ (C) 文末說興建高樓所需的財力已具備，支持充足資金是促成條件。\n📚 出處：英語閱讀理解「否定型細節題與因果辨識」"
+   "exp": "✅ (D) 題目問何者沒有促成高樓快速興建。文章強調狹小基地必須密集利用，未將可用土地增加列為原因。\n❌ (A) 文中明指工業擴張是推動相關經濟發展的主要因素。\n❌ (B) 文末指出安全電梯技術的發展讓高樓得以實現。\n❌ (C) 文末說興建高樓所需的財力已具備，支持充足資金是促成條件。\n📚 出處：英語閱讀理解「否定型細節題與因果辨識」",
+   "psg": "The economic conditions that necessitate the construction of very high buildings on narrow lots first emerged as a decisive factor in New York City. Intensive land use, with the resulting speculative traffic in real estate, was itself a consequence of more powerful and pervasive forces. Industrial expansion was the primary factor, and in the period following the American Civil War much of that expansion continued to be concentrated in New England and the Middle Atlantic states. Financial institutions had long been located mainly in Boston, but the center was rapidly shifting to New York around the time of the War. A new pattern of close interdependence among industries demanded centralization of business administration. The leadership of New York City as an ocean port, along with its proximity to major arteries of land transportation, was a local factor that helped to make the city an irresistible magnet. Its power to attract, once established, has never waned; even today it is a primary administrative and banking center. The financial resources for the high building were there; the development of safe elevator transportation and the organization of construction facilities soon made them a reality."
   },
   {
    "n": 35,
@@ -518,10 +512,11 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsia002'] = {
     "the social and economic factors affecting architecture",
     "the influence of weather conditions on urban architecture",
     "the legal decisions about building standards in New York",
-    "the engineering principles necessary in the construction of elevators請依下文回答第 36 題至 40 題"
+    "the engineering principles necessary in the construction of elevators"
    ],
    "a": 0,
-   "exp": "✅ (A) 本段首句直接討論經濟條件如何促使紐約在狹小基地興建高樓。由一般原理轉入城市實例，可推測前段最可能介紹影響建築的社會與經濟因素。\n❌ (B) 本段開頭沒有承接氣候或天氣的線索。\n❌ (C) 文中以經濟條件解釋建築發展，未提建築標準的法律裁決。\n❌ (D) 電梯技術到段末才出現，難以解釋本段開頭的承接關係。\n📚 出處：英語閱讀理解「由段首推論前段主題」"
+   "exp": "✅ (A) 本段首句直接討論經濟條件如何促使紐約在狹小基地興建高樓。由一般原理轉入城市實例，可推測前段最可能介紹影響建築的社會與經濟因素。\n❌ (B) 本段開頭沒有承接氣候或天氣的線索。\n❌ (C) 文中以經濟條件解釋建築發展，未提建築標準的法律裁決。\n❌ (D) 電梯技術到段末才出現，難以解釋本段開頭的承接關係。\n📚 出處：英語閱讀理解「由段首推論前段主題」",
+   "psg": "The economic conditions that necessitate the construction of very high buildings on narrow lots first emerged as a decisive factor in New York City. Intensive land use, with the resulting speculative traffic in real estate, was itself a consequence of more powerful and pervasive forces. Industrial expansion was the primary factor, and in the period following the American Civil War much of that expansion continued to be concentrated in New England and the Middle Atlantic states. Financial institutions had long been located mainly in Boston, but the center was rapidly shifting to New York around the time of the War. A new pattern of close interdependence among industries demanded centralization of business administration. The leadership of New York City as an ocean port, along with its proximity to major arteries of land transportation, was a local factor that helped to make the city an irresistible magnet. Its power to attract, once established, has never waned; even today it is a primary administrative and banking center. The financial resources for the high building were there; the development of safe elevator transportation and the organization of construction facilities soon made them a reality."
   },
   {
    "n": 36,
@@ -534,7 +529,8 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsia002'] = {
     "The intelligence of whales",
     "Differences between whales"
    ],
-   "a": 3
+   "a": 3,
+   "psg": "All whales fall into two groups, those with teeth and those without. Both beluga and dolphins belong to the suborder of toothed whales known as Odontoceti, along with porpoises, narwhales, pilot whales, killer whales, and the largest toothed creature in the world, the sperm whale. Size differences among the Odontoceti are remarkable. A common porpoise will run only 4 or 5 feet in length and 300 pounds in weight; a sperm whale may be 10 times as long and 300 times as heavy. The beluga falls in between, weighing up to 2,000 pounds. And it does chirp. In fact, it makes a great variety of squeaking, whistling, and clicking sounds, which have earned it the name of sea canary. The toothless, or baleen, whales belong to the suborder of Mysticeti. This is a group of generally large whales, formerly abundant in all the oceans of the world. Though reduced by hunting, most species are still found along the coasts of the United States and Canada. All but two of the Mysticeti reach 40 feet or more at maturity, with the blue whale running up to 100 feet and tipping the scales at up to 130 tons. This whale is by far the largest creature that has ever lived on the Earth, 4 times the weight of the largest dinosaur, and 30 times that of an elephant."
   },
   {
    "n": 37,
@@ -547,7 +543,8 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsia002'] = {
     "an elephant",
     "a submarine"
    ],
-   "a": 0
+   "a": 0,
+   "psg": "All whales fall into two groups, those with teeth and those without. Both beluga and dolphins belong to the suborder of toothed whales known as Odontoceti, along with porpoises, narwhales, pilot whales, killer whales, and the largest toothed creature in the world, the sperm whale. Size differences among the Odontoceti are remarkable. A common porpoise will run only 4 or 5 feet in length and 300 pounds in weight; a sperm whale may be 10 times as long and 300 times as heavy. The beluga falls in between, weighing up to 2,000 pounds. And it does chirp. In fact, it makes a great variety of squeaking, whistling, and clicking sounds, which have earned it the name of sea canary. The toothless, or baleen, whales belong to the suborder of Mysticeti. This is a group of generally large whales, formerly abundant in all the oceans of the world. Though reduced by hunting, most species are still found along the coasts of the United States and Canada. All but two of the Mysticeti reach 40 feet or more at maturity, with the blue whale running up to 100 feet and tipping the scales at up to 130 tons. This whale is by far the largest creature that has ever lived on the Earth, 4 times the weight of the largest dinosaur, and 30 times that of an elephant."
   },
   {
    "n": 38,
@@ -560,7 +557,8 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsia002'] = {
     "color",
     "teeth"
    ],
-   "a": 3
+   "a": 3,
+   "psg": "All whales fall into two groups, those with teeth and those without. Both beluga and dolphins belong to the suborder of toothed whales known as Odontoceti, along with porpoises, narwhales, pilot whales, killer whales, and the largest toothed creature in the world, the sperm whale. Size differences among the Odontoceti are remarkable. A common porpoise will run only 4 or 5 feet in length and 300 pounds in weight; a sperm whale may be 10 times as long and 300 times as heavy. The beluga falls in between, weighing up to 2,000 pounds. And it does chirp. In fact, it makes a great variety of squeaking, whistling, and clicking sounds, which have earned it the name of sea canary. The toothless, or baleen, whales belong to the suborder of Mysticeti. This is a group of generally large whales, formerly abundant in all the oceans of the world. Though reduced by hunting, most species are still found along the coasts of the United States and Canada. All but two of the Mysticeti reach 40 feet or more at maturity, with the blue whale running up to 100 feet and tipping the scales at up to 130 tons. This whale is by far the largest creature that has ever lived on the Earth, 4 times the weight of the largest dinosaur, and 30 times that of an elephant."
   },
   {
    "n": 39,
@@ -573,7 +571,8 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsia002'] = {
     "insufficient supply of food",
     "increased pollution of the seas"
    ],
-   "a": 1
+   "a": 1,
+   "psg": "All whales fall into two groups, those with teeth and those without. Both beluga and dolphins belong to the suborder of toothed whales known as Odontoceti, along with porpoises, narwhales, pilot whales, killer whales, and the largest toothed creature in the world, the sperm whale. Size differences among the Odontoceti are remarkable. A common porpoise will run only 4 or 5 feet in length and 300 pounds in weight; a sperm whale may be 10 times as long and 300 times as heavy. The beluga falls in between, weighing up to 2,000 pounds. And it does chirp. In fact, it makes a great variety of squeaking, whistling, and clicking sounds, which have earned it the name of sea canary. The toothless, or baleen, whales belong to the suborder of Mysticeti. This is a group of generally large whales, formerly abundant in all the oceans of the world. Though reduced by hunting, most species are still found along the coasts of the United States and Canada. All but two of the Mysticeti reach 40 feet or more at maturity, with the blue whale running up to 100 feet and tipping the scales at up to 130 tons. This whale is by far the largest creature that has ever lived on the Earth, 4 times the weight of the largest dinosaur, and 30 times that of an elephant."
   },
   {
    "n": 40,
@@ -586,7 +585,8 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsia002'] = {
     "The blue whale is larger than the sperm whale.",
     "The killer whale is larger than the sperm whale."
    ],
-   "a": 2
+   "a": 2,
+   "psg": "All whales fall into two groups, those with teeth and those without. Both beluga and dolphins belong to the suborder of toothed whales known as Odontoceti, along with porpoises, narwhales, pilot whales, killer whales, and the largest toothed creature in the world, the sperm whale. Size differences among the Odontoceti are remarkable. A common porpoise will run only 4 or 5 feet in length and 300 pounds in weight; a sperm whale may be 10 times as long and 300 times as heavy. The beluga falls in between, weighing up to 2,000 pounds. And it does chirp. In fact, it makes a great variety of squeaking, whistling, and clicking sounds, which have earned it the name of sea canary. The toothless, or baleen, whales belong to the suborder of Mysticeti. This is a group of generally large whales, formerly abundant in all the oceans of the world. Though reduced by hunting, most species are still found along the coasts of the United States and Canada. All but two of the Mysticeti reach 40 feet or more at maturity, with the blue whale running up to 100 feet and tipping the scales at up to 130 tons. This whale is by far the largest creature that has ever lived on the Earth, 4 times the weight of the largest dinosaur, and 30 times that of an elephant."
   }
  ]
 };

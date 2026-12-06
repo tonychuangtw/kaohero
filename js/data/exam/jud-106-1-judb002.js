@@ -644,7 +644,7 @@ window.APP_EXAM_PAPERS['jud-106-1-judb002'] = {
     "France",
     "America",
     "India",
-    "China請依下文回答第 46 題至第 50 題："
+    "China"
    ],
    "psg": "Climate change will force some species of birds to migrate; water resources will increase or decrease; there will be more floods and droughts. Sea levels will rise in some coastal areas. There will be heat-waves and more air pollution, which in turn will cause infectious diseases to spread. There will, however, be some benefits, too. Moderate warming will favor some farmers. Some areas will have more water and more sunshine. There are ways of attempting to slow climate change, such as replanting and increasing the area of the world’s forests, because plants and trees reduce the effects of carbon dioxide, but on its own this is not enough to stop global warming. For this to happen, we must cut down on our production of carbon dioxide. One way to do this is to cut down on our use of fossil fuels like coal and oil, which is possible but must be done gradually: coal and oil can be replaced over a period of time by wind energy and solar power. Climate change is not entirely new; it happened two hundred years ago when the Industrial Revolution started. In recent years, the United States has been responsible for 25% of greenhouse gas emissions. In the future, India and China will produce more greenhouse gases than the United States and Europe.",
    "a": 1,
@@ -654,81 +654,76 @@ window.APP_EXAM_PAPERS['jud-106-1-judb002'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "coworkers",
+    "family",
+    "neighbors",
+    "students"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/106130_201_0416_46.webp",
-   "exp": "✅ (A) 文章是公司內部通知，Rothe 女士對「our company」有貢獻、即將退休，會想念她的是她的「coworkers」（同事）。\n❌ (B) 「family」是家人，與公司內部通知語境不合。\n❌ (C) 「neighbors」是鄰居，與公司語境不合。\n❌ (D) 「students」是學生，她是業務人員，不合語意。\n📚 出處：英文克漏字（上下文語意判斷）"
+   "exp": "✅ (A) 文章是公司內部通知，Rothe 女士對「our company」有貢獻、即將退休，會想念她的是她的「coworkers」（同事）。\n❌ (B) 「family」是家人，與公司內部通知語境不合。\n❌ (C) 「neighbors」是鄰居，與公司語境不合。\n❌ (D) 「students」是學生，她是業務人員，不合語意。\n📚 出處：英文克漏字（上下文語意判斷）",
+   "psg": "As you may know, Ms. Rothe will be retiring at the end of the year. She has made a great contribution to our company, and will be missed by all her 46 . She has been with the company for fifteen years, 47 up from Sales Assistant to Sales Manager during that time. We will also present her with a small gift. I have asked Mary to organize the 48 for the gift, and she will be coming round with a large brown envelope if you want to make a 49 . The 50 you give is entirely your choice. The leaving party will be after work on December 20th. I look forward to seeing everyone there."
   },
   {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "flying",
+    "covering",
+    "moving",
+    "rounding"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/106130_201_0416_47.webp",
-   "exp": "✅ (C) 「move up from A to B」是「從 A 晉升到 B」。她在公司十五年，從業務助理一路升到業務經理。\n❌ (A) 「fly up」是「飛上去」，不用來表示職位晉升。\n❌ (B) 「cover up」是「掩蓋」，不合語意。\n❌ (D) 「round up」是「聚攏；四捨五入進位」，不合語意。\n📚 出處：英文克漏字（片語 move up：晉升）"
+   "exp": "✅ (C) 「move up from A to B」是「從 A 晉升到 B」。她在公司十五年，從業務助理一路升到業務經理。\n❌ (A) 「fly up」是「飛上去」，不用來表示職位晉升。\n❌ (B) 「cover up」是「掩蓋」，不合語意。\n❌ (D) 「round up」是「聚攏；四捨五入進位」，不合語意。\n📚 出處：英文克漏字（片語 move up：晉升）",
+   "psg": "As you may know, Ms. Rothe will be retiring at the end of the year. She has made a great contribution to our company, and will be missed by all her 46 . She has been with the company for fifteen years, 47 up from Sales Assistant to Sales Manager during that time. We will also present her with a small gift. I have asked Mary to organize the 48 for the gift, and she will be coming round with a large brown envelope if you want to make a 49 . The 50 you give is entirely your choice. The leaving party will be after work on December 20th. I look forward to seeing everyone there."
   },
   {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 48 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "business",
+    "cooperation",
+    "distribution",
+    "collection"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/106130_201_0416_48.webp",
-   "exp": "✅ (D) 「collection」此處指「募款、集資」。Mary 負責為禮物籌募款項，會拿著大牛皮紙袋來收錢，語意吻合。\n❌ (A) 「business」是「生意」，不合語意。\n❌ (B) 「cooperation」是「合作」，與拿信封收錢無關。\n❌ (C) 「distribution」是「分發」，與收集款項方向相反。\n📚 出處：英文克漏字（collection：募款）"
+   "exp": "✅ (D) 「collection」此處指「募款、集資」。Mary 負責為禮物籌募款項，會拿著大牛皮紙袋來收錢，語意吻合。\n❌ (A) 「business」是「生意」，不合語意。\n❌ (B) 「cooperation」是「合作」，與拿信封收錢無關。\n❌ (C) 「distribution」是「分發」，與收集款項方向相反。\n📚 出處：英文克漏字（collection：募款）",
+   "psg": "As you may know, Ms. Rothe will be retiring at the end of the year. She has made a great contribution to our company, and will be missed by all her 46 . She has been with the company for fifteen years, 47 up from Sales Assistant to Sales Manager during that time. We will also present her with a small gift. I have asked Mary to organize the 48 for the gift, and she will be coming round with a large brown envelope if you want to make a 49 . The 50 you give is entirely your choice. The leaving party will be after work on December 20th. I look forward to seeing everyone there."
   },
   {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "mission",
+    "sacrifice",
+    "contribution",
+    "condition"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/106130_201_0416_49.webp",
-   "exp": "✅ (C) 「make a contribution」是「捐款、出一份錢」。如果你想出一份錢，Mary 會拿信封來收。\n❌ (A) 「make a mission」不是慣用搭配，語意不合。\n❌ (B) 「make a sacrifice」是「做出犧牲」，對同事送禮來說語意過重。\n❌ (D) 「make a condition」是「提出條件」，不合語意。\n📚 出處：英文克漏字（片語 make a contribution：捐獻）"
+   "exp": "✅ (C) 「make a contribution」是「捐款、出一份錢」。如果你想出一份錢，Mary 會拿信封來收。\n❌ (A) 「make a mission」不是慣用搭配，語意不合。\n❌ (B) 「make a sacrifice」是「做出犧牲」，對同事送禮來說語意過重。\n❌ (D) 「make a condition」是「提出條件」，不合語意。\n📚 出處：英文克漏字（片語 make a contribution：捐獻）",
+   "psg": "As you may know, Ms. Rothe will be retiring at the end of the year. She has made a great contribution to our company, and will be missed by all her 46 . She has been with the company for fifteen years, 47 up from Sales Assistant to Sales Manager during that time. We will also present her with a small gift. I have asked Mary to organize the 48 for the gift, and she will be coming round with a large brown envelope if you want to make a 49 . The 50 you give is entirely your choice. The leaving party will be after work on December 20th. I look forward to seeing everyone there."
   },
   {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 50 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "amount",
+    "effect",
+    "reason",
+    "period"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/106130_201_0416_50.webp",
-   "exp": "✅ (A) 「amount」是「金額、數量」。你要出多少錢完全由你決定，符合自由捐款的語意。\n❌ (B) 「effect」是「效果」，不合語意。\n❌ (C) 「reason」是「理由」，捐款理由已在前文說明，與「you give」不搭。\n❌ (D) 「period」是「期間」，不合語意。\n📚 出處：英文克漏字（amount：金額）"
+   "exp": "✅ (A) 「amount」是「金額、數量」。你要出多少錢完全由你決定，符合自由捐款的語意。\n❌ (B) 「effect」是「效果」，不合語意。\n❌ (C) 「reason」是「理由」，捐款理由已在前文說明，與「you give」不搭。\n❌ (D) 「period」是「期間」，不合語意。\n📚 出處：英文克漏字（amount：金額）",
+   "psg": "As you may know, Ms. Rothe will be retiring at the end of the year. She has made a great contribution to our company, and will be missed by all her 46 . She has been with the company for fifteen years, 47 up from Sales Assistant to Sales Manager during that time. We will also present her with a small gift. I have asked Mary to organize the 48 for the gift, and she will be coming round with a large brown envelope if you want to make a 49 . The 50 you give is entirely your choice. The leaving party will be after work on December 20th. I look forward to seeing everyone there."
   }
  ]
 };

@@ -581,7 +581,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raic006'] = {
     "pillows",
     "pans",
     "politics",
-    "plumbers請依下文回答第 42 題至第 46 題：Most of us became skilled at managing, or at least trying to manage, the lives of many people. We ＿＿＿ 42 the"
+    "plumbers"
    ],
    "a": 0,
    "exp": "✅ (A) 「pillows」是枕頭。在床上寫字時，把枕頭堆在背後再往後靠，與「settle back」的動作相符。\n❌ (B) 「pans」是平底鍋，與床上靠坐寫字的情境不合。\n❌ (C) 「politics」指政治，無法實際堆在背後。\n❌ (D) 「plumbers」是水管工，句中需要能堆疊、供人倚靠的物品。\n📚 出處：英語生活詞彙「pillows」與片語「pile up」"
@@ -590,145 +590,136 @@ window.APP_EXAM_PAPERS['rai-106-1-raic006'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "appointed",
+    "assumed",
+    "improved",
+    "described"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/106070_902_0206_42.webp",
-   "exp": "✅ (B) 「assumed the responsibilities of family members」意為「承擔了家人的責任」，呼應前文提到常替別人打理生活。\n❌ (A) 「appointed」指任命某人擔任職務，不能表達自己接下責任。\n❌ (C) 「improved」指改善，與代替家人負責的意思不合。\n❌ (D) 「described」指描述，沒有實際承擔的意思。\n📚 出處：英語動詞搭配「assume responsibility」"
+   "exp": "✅ (B) 「assumed the responsibilities of family members」意為「承擔了家人的責任」，呼應前文提到常替別人打理生活。\n❌ (A) 「appointed」指任命某人擔任職務，不能表達自己接下責任。\n❌ (C) 「improved」指改善，與代替家人負責的意思不合。\n❌ (D) 「described」指描述，沒有實際承擔的意思。\n📚 出處：英語動詞搭配「assume responsibility」",
+   "psg": "Most of us became skilled at managing, or at least trying to manage, the lives of many people. We 42 the responsibilities of family members far too often. We were trying, consciously or unconsciously, to meet very high 43 of ourselves too. So when we heard others talk about their struggle with taking full responsibility for their lives, we didn't take it seriously at first. Surely many of us were already doing that. We all have to learn what it means to take full responsibility for ourselves. Fortunately, there is no 44 for how quickly we need to learn the skills we need to do that. Going to meetings frequently, listening to the wisdom of other people, and praying for understanding will help us 45 what there is to learn. We, learn, soon enough, that being fully responsible means being responsible for every action we take, every word we speak. It means giving up our 46 to control and admitting it when we do try to control anyway! Taking responsibility for ourselves is a bigger challenge than we first thought. In time we see it keeps us busy－ too busy to mind the business of others."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "occasions",
+    "opportunities",
+    "encouragements",
+    "expectations"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/106070_902_0206_43.webp",
-   "exp": "✅ (D) 「meet expectations」意為達到期望。「of ourselves」指出這些高標準是我們對自己訂下的。\n❌ (A) 「occasions」指場合或時機，無法表達自我要求。\n❌ (B) 「opportunities」指機會，通常談把握機會，與達到期望的句意不同。\n❌ (C) 「encouragements」指鼓勵，鼓勵並非此處要達到的標準。\n📚 出處：英語動詞與名詞搭配「meet high expectations」"
+   "exp": "✅ (D) 「meet expectations」意為達到期望。「of ourselves」指出這些高標準是我們對自己訂下的。\n❌ (A) 「occasions」指場合或時機，無法表達自我要求。\n❌ (B) 「opportunities」指機會，通常談把握機會，與達到期望的句意不同。\n❌ (C) 「encouragements」指鼓勵，鼓勵並非此處要達到的標準。\n📚 出處：英語動詞與名詞搭配「meet high expectations」",
+   "psg": "Most of us became skilled at managing, or at least trying to manage, the lives of many people. We 42 the responsibilities of family members far too often. We were trying, consciously or unconsciously, to meet very high 43 of ourselves too. So when we heard others talk about their struggle with taking full responsibility for their lives, we didn't take it seriously at first. Surely many of us were already doing that. We all have to learn what it means to take full responsibility for ourselves. Fortunately, there is no 44 for how quickly we need to learn the skills we need to do that. Going to meetings frequently, listening to the wisdom of other people, and praying for understanding will help us 45 what there is to learn. We, learn, soon enough, that being fully responsible means being responsible for every action we take, every word we speak. It means giving up our 46 to control and admitting it when we do try to control anyway! Taking responsibility for ourselves is a bigger challenge than we first thought. In time we see it keeps us busy－ too busy to mind the business of others."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "broadcast",
+    "notebook",
+    "timetable",
+    "relationship"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/106070_902_0206_44.webp",
-   "exp": "✅ (C) 「timetable」是時間表。「how quickly」問多久要學會，因此全句表示學習為自己負責並沒有固定的進度表。\n❌ (A) 「broadcast」指廣播，與學習期限無關。\n❌ (B) 「notebook」指筆記本，不能表示規定好的學習進度。\n❌ (D) 「relationship」指關係，無法對應學習速度的線索。\n📚 出處：英語時間名詞「timetable」與上下文線索"
+   "exp": "✅ (C) 「timetable」是時間表。「how quickly」問多久要學會，因此全句表示學習為自己負責並沒有固定的進度表。\n❌ (A) 「broadcast」指廣播，與學習期限無關。\n❌ (B) 「notebook」指筆記本，不能表示規定好的學習進度。\n❌ (D) 「relationship」指關係，無法對應學習速度的線索。\n📚 出處：英語時間名詞「timetable」與上下文線索",
+   "psg": "Most of us became skilled at managing, or at least trying to manage, the lives of many people. We 42 the responsibilities of family members far too often. We were trying, consciously or unconsciously, to meet very high 43 of ourselves too. So when we heard others talk about their struggle with taking full responsibility for their lives, we didn't take it seriously at first. Surely many of us were already doing that. We all have to learn what it means to take full responsibility for ourselves. Fortunately, there is no 44 for how quickly we need to learn the skills we need to do that. Going to meetings frequently, listening to the wisdom of other people, and praying for understanding will help us 45 what there is to learn. We, learn, soon enough, that being fully responsible means being responsible for every action we take, every word we speak. It means giving up our 46 to control and admitting it when we do try to control anyway! Taking responsibility for ourselves is a bigger challenge than we first thought. In time we see it keeps us busy－ too busy to mind the business of others."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "absorb",
+    "abandon",
+    "abuse",
+    "annoy"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/106070_902_0206_45.webp",
-   "exp": "✅ (A) 「absorb」在學習情境中指吸收、理解。經常聚會、聆聽他人的智慧，有助於吸收該學的道理。\n❌ (B) 「abandon」指放棄，與積極學習的方向相反。\n❌ (C) 「abuse」指濫用或虐待，無法表達理解所學。\n❌ (D) 「annoy」指使人惱怒，與吸收知識的語境不合。\n📚 出處：英語動詞「absorb」的引申義、句型「help＋受詞＋原形動詞」"
+   "exp": "✅ (A) 「absorb」在學習情境中指吸收、理解。經常聚會、聆聽他人的智慧，有助於吸收該學的道理。\n❌ (B) 「abandon」指放棄，與積極學習的方向相反。\n❌ (C) 「abuse」指濫用或虐待，無法表達理解所學。\n❌ (D) 「annoy」指使人惱怒，與吸收知識的語境不合。\n📚 出處：英語動詞「absorb」的引申義、句型「help＋受詞＋原形動詞」",
+   "psg": "Most of us became skilled at managing, or at least trying to manage, the lives of many people. We 42 the responsibilities of family members far too often. We were trying, consciously or unconsciously, to meet very high 43 of ourselves too. So when we heard others talk about their struggle with taking full responsibility for their lives, we didn't take it seriously at first. Surely many of us were already doing that. We all have to learn what it means to take full responsibility for ourselves. Fortunately, there is no 44 for how quickly we need to learn the skills we need to do that. Going to meetings frequently, listening to the wisdom of other people, and praying for understanding will help us 45 what there is to learn. We, learn, soon enough, that being fully responsible means being responsible for every action we take, every word we speak. It means giving up our 46 to control and admitting it when we do try to control anyway! Taking responsibility for ourselves is a bigger challenge than we first thought. In time we see it keeps us busy－ too busy to mind the business of others."
   },
   {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "effects",
+    "items",
+    "offers",
+    "attempts"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/106070_902_0206_46.webp",
-   "exp": "✅ (D) 「attempts to control」指試圖控制他人的行為。後文「try to control」重述了同一意思，因此應填「attempts」。\n❌ (A) 「effects」指效果或影響，無法表達試圖做某事。\n❌ (B) 「items」指物品或項目，文中沒有列出控制用的物品。\n❌ (C) 「offers」指提議，文中談的是自己想掌控他人的舉動。\n📚 出處：英語名詞搭配「attempt to」與同義線索「try to」"
+   "exp": "✅ (D) 「attempts to control」指試圖控制他人的行為。後文「try to control」重述了同一意思，因此應填「attempts」。\n❌ (A) 「effects」指效果或影響，無法表達試圖做某事。\n❌ (B) 「items」指物品或項目，文中沒有列出控制用的物品。\n❌ (C) 「offers」指提議，文中談的是自己想掌控他人的舉動。\n📚 出處：英語名詞搭配「attempt to」與同義線索「try to」",
+   "psg": "Most of us became skilled at managing, or at least trying to manage, the lives of many people. We 42 the responsibilities of family members far too often. We were trying, consciously or unconsciously, to meet very high 43 of ourselves too. So when we heard others talk about their struggle with taking full responsibility for their lives, we didn't take it seriously at first. Surely many of us were already doing that. We all have to learn what it means to take full responsibility for ourselves. Fortunately, there is no 44 for how quickly we need to learn the skills we need to do that. Going to meetings frequently, listening to the wisdom of other people, and praying for understanding will help us 45 what there is to learn. We, learn, soon enough, that being fully responsible means being responsible for every action we take, every word we speak. It means giving up our 46 to control and admitting it when we do try to control anyway! Taking responsibility for ourselves is a bigger challenge than we first thought. In time we see it keeps us busy－ too busy to mind the business of others."
   },
   {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "prediction",
+    "performance",
+    "property",
+    "account"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/106070_902_0206_47.webp",
-   "exp": "✅ (D) 「his personal account of the experience」指他對這段親身經歷的敘述。文章用這份敘述補充插圖未呈現的兒子角色。\n❌ (A) 「prediction」指對未來的預測，文中是在回顧既有經歷。\n❌ (B) 「performance」指表現或演出，不能表示當事人的敘述。\n❌ (C) 「property」指財產或性質，與說明事情經過無關。\n📚 出處：英語多義詞「account」與搭配「an account of」"
+   "exp": "✅ (D) 「his personal account of the experience」指他對這段親身經歷的敘述。文章用這份敘述補充插圖未呈現的兒子角色。\n❌ (A) 「prediction」指對未來的預測，文中是在回顧既有經歷。\n❌ (B) 「performance」指表現或演出，不能表示當事人的敘述。\n❌ (C) 「property」指財產或性質，與說明事情經過無關。\n📚 出處：英語多義詞「account」與搭配「an account of」",
+   "psg": "Most illustrations of Benjamin Franklin's famous kite experiment show him conducting the test (and the electricity) by himself. But according to his personal 47 of the experience, his son William flew the kite. Legend has it that he put a wire at the top of the kite and a key at the base of the wet string. His 21-year-old son William flew the kite 48 Franklin watched. Reportedly, the string reacted to a lightning strike, and Franklin drew sparks by placing his knuckle on the key. Luckily for the father and son, the electrical charge was weak enough that they were not 49 . Philadelphians reacted to the news of Franklin's amazing test by flocking to his home. They hoped to catch a glimpse of his greatness. The colleges of Harvard, Yale, and William & Mary 50 him－a man with no formal education－special honorary degrees to mark the significance of his discoveries."
   },
   {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 48 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "therefore",
+    "because",
+    "while",
+    "then"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/106070_902_0206_48.webp",
-   "exp": "✅ (C) 「while」意為「當……時」。威廉放風箏的同時，富蘭克林在旁觀看，兩個動作同時進行。\n❌ (A) 「therefore」意為「因此」，兩個動作沒有推論關係。\n❌ (B) 「because」意為「因為」，文中未說父親觀看是兒子放風箏的原因。\n❌ (D) 「then」可表示「接著」，會把同時發生的動作理解成先後順序。\n📚 出處：英語時間連接詞「while」與同時動作"
+   "exp": "✅ (C) 「while」意為「當……時」。威廉放風箏的同時，富蘭克林在旁觀看，兩個動作同時進行。\n❌ (A) 「therefore」意為「因此」，兩個動作沒有推論關係。\n❌ (B) 「because」意為「因為」，文中未說父親觀看是兒子放風箏的原因。\n❌ (D) 「then」可表示「接著」，會把同時發生的動作理解成先後順序。\n📚 出處：英語時間連接詞「while」與同時動作",
+   "psg": "Most illustrations of Benjamin Franklin's famous kite experiment show him conducting the test (and the electricity) by himself. But according to his personal 47 of the experience, his son William flew the kite. Legend has it that he put a wire at the top of the kite and a key at the base of the wet string. His 21-year-old son William flew the kite 48 Franklin watched. Reportedly, the string reacted to a lightning strike, and Franklin drew sparks by placing his knuckle on the key. Luckily for the father and son, the electrical charge was weak enough that they were not 49 . Philadelphians reacted to the news of Franklin's amazing test by flocking to his home. They hoped to catch a glimpse of his greatness. The colleges of Harvard, Yale, and William & Mary 50 him－a man with no formal education－special honorary degrees to mark the significance of his discoveries."
   },
   {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "harmed",
+    "flying",
+    "crying",
+    "fooled"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/106070_902_0206_49.webp",
-   "exp": "✅ (A) 「were not harmed」意為「沒有受到傷害」。前文說父子很幸運，並以「weak enough」說明他們未受傷的原因。\n❌ (B) 「flying」指正在飛行，文中飛在空中的是風箏。\n❌ (C) 「crying」指正在哭泣，文中關注的是父子的安危。\n❌ (D) 「fooled」指受騙，文中沒有欺騙的情節。\n📚 出處：英語被動語態「be harmed」與結果句型「enough that」"
+   "exp": "✅ (A) 「were not harmed」意為「沒有受到傷害」。前文說父子很幸運，並以「weak enough」說明他們未受傷的原因。\n❌ (B) 「flying」指正在飛行，文中飛在空中的是風箏。\n❌ (C) 「crying」指正在哭泣，文中關注的是父子的安危。\n❌ (D) 「fooled」指受騙，文中沒有欺騙的情節。\n📚 出處：英語被動語態「be harmed」與結果句型「enough that」",
+   "psg": "Most illustrations of Benjamin Franklin's famous kite experiment show him conducting the test (and the electricity) by himself. But according to his personal 47 of the experience, his son William flew the kite. Legend has it that he put a wire at the top of the kite and a key at the base of the wet string. His 21-year-old son William flew the kite 48 Franklin watched. Reportedly, the string reacted to a lightning strike, and Franklin drew sparks by placing his knuckle on the key. Luckily for the father and son, the electrical charge was weak enough that they were not 49 . Philadelphians reacted to the news of Franklin's amazing test by flocking to his home. They hoped to catch a glimpse of his greatness. The colleges of Harvard, Yale, and William & Mary 50 him－a man with no formal education－special honorary degrees to mark the significance of his discoveries."
   },
   {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 50 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "charged",
+    "awarded",
+    "criticized",
+    "comforted"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/106070_902_0206_50.webp",
-   "exp": "✅ (B) 「awarded him special honorary degrees」指各大學頒授他榮譽學位。兩個破折號之間補充說明他的教育背景，不影響主要句型。\n❌ (A) 「charged」可指收費或指控，不能表達頒授學位。\n❌ (C) 「criticized」指批評，與表揚研究貢獻的語意相反。\n❌ (D) 「comforted」指安慰，無法接上學位來表示頒授。\n📚 出處：英語雙受詞句型「award someone something」"
+   "exp": "✅ (B) 「awarded him special honorary degrees」指各大學頒授他榮譽學位。兩個破折號之間補充說明他的教育背景，不影響主要句型。\n❌ (A) 「charged」可指收費或指控，不能表達頒授學位。\n❌ (C) 「criticized」指批評，與表揚研究貢獻的語意相反。\n❌ (D) 「comforted」指安慰，無法接上學位來表示頒授。\n📚 出處：英語雙受詞句型「award someone something」",
+   "psg": "Most illustrations of Benjamin Franklin's famous kite experiment show him conducting the test (and the electricity) by himself. But according to his personal 47 of the experience, his son William flew the kite. Legend has it that he put a wire at the top of the kite and a key at the base of the wet string. His 21-year-old son William flew the kite 48 Franklin watched. Reportedly, the string reacted to a lightning strike, and Franklin drew sparks by placing his knuckle on the key. Luckily for the father and son, the electrical charge was weak enough that they were not 49 . Philadelphians reacted to the news of Franklin's amazing test by flocking to his home. They hoped to catch a glimpse of his greatness. The colleges of Harvard, Yale, and William & Mary 50 him－a man with no formal education－special honorary degrees to mark the significance of his discoveries."
   }
  ]
 };

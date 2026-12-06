@@ -582,16 +582,14 @@ window.APP_EXAM_PAPERS['loc-109-1-c002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "A. an unlikely fact ＿＿＿ B. a rare instance ＿＿＿ C. common knowledge D. mixed feeling",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "an unlikely fact",
+    "a rare instance",
+    "common knowledge",
+    "mixed feeling"
    ],
    "psg": "If you spend most of your days sitting at school, work, at a computer or stretched out on a couch at home, you may be taking up to two years off your life. It is 41 that a sedentary lifestyle increases the risk of heart disease, Type 2 Diabetes, cancer and obesity, and can result in early death. Many people think they can make up for sitting around by walking, playing sports or going to the gym. 42 , this might not be so. A new study just published in the journal \"Annals of Internal Medicine\" suggests the effect on our longevity from sitting for long periods of time cannot be changed through exercise. Even 60 minutes of daily exercise may not be enough. The study is from Dr. David Alter and his colleagues at Toronto University. Dr. Alter and his team analyzed 47 studies that 43 different groups of people, who kept notes on how long they sat down each day and how much they exercised. They found that the most sedentary groups had a 24% increased chance of dying than the 44 sedentary ones. This remained the case even though those who sat a lot also did 60 minutes of daily exercise. Dr. Alter writes： \" 45 your sit-down time by 2-3 hours each day by standing up at your desk, taking frequent breaks to stretch and walk, or watching TV on your feet may be better than an expensive, crowded, smelly gym and be just what the doctor ordered.\"",
-   "needfig": true,
-   "fig": "img/q/109190_501_0209_41.webp",
    "a": 2,
    "exp": "✅ (C) 久坐提高心臟病、糖尿病等風險已是眾所周知的事實，用 common knowledge。\n❌ (A) an unlikely fact 與文中的肯定語氣相反。\n❌ (B) a rare instance 指罕見案例，語意不合。\n❌ (D) mixed feeling 指複雜的感受，不能用 It is…that 的句型陳述事實。\n📚 出處：名詞片語 common knowledge"
   },

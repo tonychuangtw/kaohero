@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
     "investigate",
     "estimate",
     "exhibit",
-    "interview請依下文回答第 41 題至第 45 題Hurling is an ancient outdoor team game and one of the national sports of Ireland. The game ＿＿＿ 41 ＿＿＿ played"
+    "interview"
    ],
    "a": 0,
    "exp": "✅ (A) 「investigate」意為調查；「investigate a case」（調查案件）是常見搭配，偵探被派去協助調查連續殺人案。\n❌ (B) 「estimate」意為估計，不能搭配「案件」。\n❌ (C) 「exhibit」意為展示、展出，語意不通。\n❌ (D) 「interview」意為面談、採訪，對象是人，不用於「案件」。\n📚 出處：英文字彙—動詞語意辨析（investigate a case 調查案件）"
@@ -579,81 +579,76 @@ window.APP_EXAM_PAPERS['jud-112-1-judc002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "was to be",
+    "is being",
+    "will have been",
+    "has been"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/112130_301_0207_41.webp",
-   "exp": "✅ (D) 「has been played for 3,000 years」用現在完成式被動語態，表示從過去持續到現在、已經進行了三千年；「for + 一段時間」是現在完成式的典型標誌。\n❌ (A) 「was to be」表示過去預定要做，與「已持續三千年」不符。\n❌ (B) 「is being played」是現在進行式，不能搭配「for 3,000 years」表示持續至今的期間。\n❌ (C) 「will have been」是未來完成式，指到未來某時已完成，文中沒有未來時間點。\n📚 出處：英文文法—時態（現在完成式被動語態與 for + 期間）"
+   "exp": "✅ (D) 「has been played for 3,000 years」用現在完成式被動語態，表示從過去持續到現在、已經進行了三千年；「for + 一段時間」是現在完成式的典型標誌。\n❌ (A) 「was to be」表示過去預定要做，與「已持續三千年」不符。\n❌ (B) 「is being played」是現在進行式，不能搭配「for 3,000 years」表示持續至今的期間。\n❌ (C) 「will have been」是未來完成式，指到未來某時已完成，文中沒有未來時間點。\n📚 出處：英文文法—時態（現在完成式被動語態與 for + 期間）",
+   "psg": "Hurling is an ancient outdoor team game and one of the national sports of Ireland. The game 41 played for 3,000 years. The first recorded reference to hurling dates back to the Battle of Moytura in County Mayo in 1272 BC between the native group Fir Bolg and the invading people Tuatha De Danann. As both sides were preparing for battle they decided to have a hurling contest 42 . The war-like game ended in defeat and death for the De Danann warriors. 43 to be the world’s fastest game on grass, hurling combines skills of baseball, football, and hockey. The game consists of two teams of fifteen players trying to use a wooden stick, called “hurley”, to hit a small ball, called “sliotar”, into the other team’s goal. The ball can be caught in the hand and carried for not more than four steps. 44 four steps the player has to bounce the ball on the hurley and can pick up the ball again, but the ball can only be handled twice while in one player’s possession. Without a doubt, hurling is one of the most skillful sports played today. A good player uses many skills that 45 swiftness, bravery, strength, and hand-eye coordination. The final of the All-Ireland Senior Hurling Championship has been listed in second place by CNN in its “10 sporting events you have to see live”, only after the Olympic Games."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "likewise",
+    "though",
+    "instead",
+    "since"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/112130_301_0207_42.webp",
-   "exp": "✅ (C) 「instead」意為代替、改為；雙方原本準備開戰，卻決定改以曲棍球比賽取代，語意合理，且可放句尾當副詞。\n❌ (A) 「likewise」意為同樣地，與「以比賽代替戰鬥」的轉折語意不合。\n❌ (B) 「though」放句尾意為不過、然而，此處沒有讓步語意。\n❌ (D) 「since」是連接詞或介系詞，後面須接子句或時間，不能單獨放在句尾。\n📚 出處：英文文法—副詞與連接詞（instead 表代替）"
+   "exp": "✅ (C) 「instead」意為代替、改為；雙方原本準備開戰，卻決定改以曲棍球比賽取代，語意合理，且可放句尾當副詞。\n❌ (A) 「likewise」意為同樣地，與「以比賽代替戰鬥」的轉折語意不合。\n❌ (B) 「though」放句尾意為不過、然而，此處沒有讓步語意。\n❌ (D) 「since」是連接詞或介系詞，後面須接子句或時間，不能單獨放在句尾。\n📚 出處：英文文法—副詞與連接詞（instead 表代替）",
+   "psg": "Hurling is an ancient outdoor team game and one of the national sports of Ireland. The game 41 played for 3,000 years. The first recorded reference to hurling dates back to the Battle of Moytura in County Mayo in 1272 BC between the native group Fir Bolg and the invading people Tuatha De Danann. As both sides were preparing for battle they decided to have a hurling contest 42 . The war-like game ended in defeat and death for the De Danann warriors. 43 to be the world’s fastest game on grass, hurling combines skills of baseball, football, and hockey. The game consists of two teams of fifteen players trying to use a wooden stick, called “hurley”, to hit a small ball, called “sliotar”, into the other team’s goal. The ball can be caught in the hand and carried for not more than four steps. 44 four steps the player has to bounce the ball on the hurley and can pick up the ball again, but the ball can only be handled twice while in one player’s possession. Without a doubt, hurling is one of the most skillful sports played today. A good player uses many skills that 45 swiftness, bravery, strength, and hand-eye coordination. The final of the All-Ireland Senior Hurling Championship has been listed in second place by CNN in its “10 sporting events you have to see live”, only after the Olympic Games."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Considered",
+    "Considering",
+    "To consider",
+    "By considering"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/112130_301_0207_43.webp",
-   "exp": "✅ (A) 主詞 hurling 是「被認為」是世界上速度最快的草地運動，用過去分詞「Considered」構成被動分詞構句（Being considered 省略 being）。\n❌ (B) 「Considering」是主動，意為「hurling 認為…」，語意不通。\n❌ (C) 「To consider」表目的「為了考慮」，與文意不合。\n❌ (D) 「By considering」意為藉由考慮，主詞 hurling 不能主動考慮。\n📚 出處：英文文法—分詞構句（過去分詞表被動，be considered to be）"
+   "exp": "✅ (A) 主詞 hurling 是「被認為」是世界上速度最快的草地運動，用過去分詞「Considered」構成被動分詞構句（Being considered 省略 being）。\n❌ (B) 「Considering」是主動，意為「hurling 認為…」，語意不通。\n❌ (C) 「To consider」表目的「為了考慮」，與文意不合。\n❌ (D) 「By considering」意為藉由考慮，主詞 hurling 不能主動考慮。\n📚 出處：英文文法—分詞構句（過去分詞表被動，be considered to be）",
+   "psg": "Hurling is an ancient outdoor team game and one of the national sports of Ireland. The game 41 played for 3,000 years. The first recorded reference to hurling dates back to the Battle of Moytura in County Mayo in 1272 BC between the native group Fir Bolg and the invading people Tuatha De Danann. As both sides were preparing for battle they decided to have a hurling contest 42 . The war-like game ended in defeat and death for the De Danann warriors. 43 to be the world’s fastest game on grass, hurling combines skills of baseball, football, and hockey. The game consists of two teams of fifteen players trying to use a wooden stick, called “hurley”, to hit a small ball, called “sliotar”, into the other team’s goal. The ball can be caught in the hand and carried for not more than four steps. 44 four steps the player has to bounce the ball on the hurley and can pick up the ball again, but the ball can only be handled twice while in one player’s possession. Without a doubt, hurling is one of the most skillful sports played today. A good player uses many skills that 45 swiftness, bravery, strength, and hand-eye coordination. The final of the All-Ireland Senior Hurling Championship has been listed in second place by CNN in its “10 sporting events you have to see live”, only after the Olympic Games."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Besides",
+    "Through",
+    "Without",
+    "After"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/112130_301_0207_44.webp",
-   "exp": "✅ (D) 前句說持球最多只能走四步，所以「After four steps」（走完四步之後）球員就必須把球放在球棍上彈一下，語意連貫。\n❌ (A) 「Besides」意為除了…之外還有，語意不通。\n❌ (B) 「Through」意為穿過、透過，不能表示走完幾步之後。\n❌ (C) 「Without」意為沒有，「沒有四步」語意不通。\n📚 出處：英文文法—介系詞語意辨析（after 表時間先後）"
+   "exp": "✅ (D) 前句說持球最多只能走四步，所以「After four steps」（走完四步之後）球員就必須把球放在球棍上彈一下，語意連貫。\n❌ (A) 「Besides」意為除了…之外還有，語意不通。\n❌ (B) 「Through」意為穿過、透過，不能表示走完幾步之後。\n❌ (C) 「Without」意為沒有，「沒有四步」語意不通。\n📚 出處：英文文法—介系詞語意辨析（after 表時間先後）",
+   "psg": "Hurling is an ancient outdoor team game and one of the national sports of Ireland. The game 41 played for 3,000 years. The first recorded reference to hurling dates back to the Battle of Moytura in County Mayo in 1272 BC between the native group Fir Bolg and the invading people Tuatha De Danann. As both sides were preparing for battle they decided to have a hurling contest 42 . The war-like game ended in defeat and death for the De Danann warriors. 43 to be the world’s fastest game on grass, hurling combines skills of baseball, football, and hockey. The game consists of two teams of fifteen players trying to use a wooden stick, called “hurley”, to hit a small ball, called “sliotar”, into the other team’s goal. The ball can be caught in the hand and carried for not more than four steps. 44 four steps the player has to bounce the ball on the hurley and can pick up the ball again, but the ball can only be handled twice while in one player’s possession. Without a doubt, hurling is one of the most skillful sports played today. A good player uses many skills that 45 swiftness, bravery, strength, and hand-eye coordination. The final of the All-Ireland Senior Hurling Championship has been listed in second place by CNN in its “10 sporting events you have to see live”, only after the Olympic Games."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "decide",
+    "motivate",
+    "require",
+    "expand"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/112130_301_0207_45.webp",
-   "exp": "✅ (C) 「require」意為需要；「skills that require swiftness, bravery…」指這些技巧需要敏捷、勇氣、力量與手眼協調，語意合理。\n❌ (A) 「decide」意為決定，「技巧決定敏捷」語意不通。\n❌ (B) 「motivate」意為激勵，「技巧激勵勇氣」不符文意。\n❌ (D) 「expand」意為擴大，「技巧擴大敏捷」語意不通。\n📚 出處：英文字彙—動詞語意辨析（require 需要）"
+   "exp": "✅ (C) 「require」意為需要；「skills that require swiftness, bravery…」指這些技巧需要敏捷、勇氣、力量與手眼協調，語意合理。\n❌ (A) 「decide」意為決定，「技巧決定敏捷」語意不通。\n❌ (B) 「motivate」意為激勵，「技巧激勵勇氣」不符文意。\n❌ (D) 「expand」意為擴大，「技巧擴大敏捷」語意不通。\n📚 出處：英文字彙—動詞語意辨析（require 需要）",
+   "psg": "Hurling is an ancient outdoor team game and one of the national sports of Ireland. The game 41 played for 3,000 years. The first recorded reference to hurling dates back to the Battle of Moytura in County Mayo in 1272 BC between the native group Fir Bolg and the invading people Tuatha De Danann. As both sides were preparing for battle they decided to have a hurling contest 42 . The war-like game ended in defeat and death for the De Danann warriors. 43 to be the world’s fastest game on grass, hurling combines skills of baseball, football, and hockey. The game consists of two teams of fifteen players trying to use a wooden stick, called “hurley”, to hit a small ball, called “sliotar”, into the other team’s goal. The ball can be caught in the hand and carried for not more than four steps. 44 four steps the player has to bounce the ball on the hurley and can pick up the ball again, but the ball can only be handled twice while in one player’s possession. Without a doubt, hurling is one of the most skillful sports played today. A good player uses many skills that 45 swiftness, bravery, strength, and hand-eye coordination. The final of the All-Ireland Senior Hurling Championship has been listed in second place by CNN in its “10 sporting events you have to see live”, only after the Olympic Games."
   },
   {
    "n": 46,

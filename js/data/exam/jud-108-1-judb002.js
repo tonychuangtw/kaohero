@@ -572,7 +572,7 @@ window.APP_EXAM_PAPERS['jud-108-1-judb002'] = {
     "steep",
     "stable",
     "strange",
-    "staring請依下文回答第 41 題至第 45 題：More than 320 million metric tons of plastic are produced every year — and a disturbing amount ends up in the"
+    "staring"
    ],
    "a": 1,
    "exp": "✅ (B) 「stable」是「穩定的」。句中「calm and ___ lives」與「die quietly」呼應，形容恆星成年期平靜穩定，語意最合。\n❌ (A) 「steep」是「陡峭的、急劇的」，與 calm 語意不搭。\n❌ (C) 「strange」是「奇怪的」，與平靜、安靜的語境不符。\n❌ (D) 「staring」是「凝視的」，不能形容一生的狀態。\n📚 出處：英文字彙（stable 穩定的）"
@@ -581,76 +581,71 @@ window.APP_EXAM_PAPERS['jud-108-1-judb002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "accumulating",
+    "commuting",
+    "astonishing",
+    "communicating"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/108130_201_0223_41.webp"
+   "psg": "More than 320 million metric tons of plastic are produced every year — and a disturbing amount ends up in the ocean, with much of it 41 in places like the Great Pacific Garbage Patch. The Great Pacific Garbage Patch is a massive area measuring more than 1.6 million square kilometers. Researchers from the Ocean Cleanup foundation conducted a survey of plastic in the area, using planes to 42 from the sky and boats to trawl the water. They found that the amount of plastic there seemed to be increasing exponentially and that there could be 16 times as much as previously thought. There’s far too much plastic in the world’s oceans, and the problem continues to 43 . Every little bit of plastic that gets tossed into the ocean or swept downstream out to sea either sinks or is picked up by currents. Much of it is eventually carried into one of five massive ocean regions, where plastic can be so 44 that areas have garnered names like the Great Pacific Garbage Patch. There may be more than 16 times as much plastic in the patch than previous studies have 45 , according to the researchers behind the study. An aerial view of the Great Pacific Garbage Patch might at first appear to be open water. But inside there is debris from all over the world — debris that traps or is eaten by marine animals, filling up their bodies to the point of being fatal and tainting our food supply."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "preserve",
+    "reserve",
+    "observe",
+    "conserve"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/108130_201_0223_42.webp"
+   "psg": "More than 320 million metric tons of plastic are produced every year — and a disturbing amount ends up in the ocean, with much of it 41 in places like the Great Pacific Garbage Patch. The Great Pacific Garbage Patch is a massive area measuring more than 1.6 million square kilometers. Researchers from the Ocean Cleanup foundation conducted a survey of plastic in the area, using planes to 42 from the sky and boats to trawl the water. They found that the amount of plastic there seemed to be increasing exponentially and that there could be 16 times as much as previously thought. There’s far too much plastic in the world’s oceans, and the problem continues to 43 . Every little bit of plastic that gets tossed into the ocean or swept downstream out to sea either sinks or is picked up by currents. Much of it is eventually carried into one of five massive ocean regions, where plastic can be so 44 that areas have garnered names like the Great Pacific Garbage Patch. There may be more than 16 times as much plastic in the patch than previous studies have 45 , according to the researchers behind the study. An aerial view of the Great Pacific Garbage Patch might at first appear to be open water. But inside there is debris from all over the world — debris that traps or is eaten by marine animals, filling up their bodies to the point of being fatal and tainting our food supply."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "put away",
+    "build up",
+    "go down",
+    "take off"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/108130_201_0223_43.webp"
+   "psg": "More than 320 million metric tons of plastic are produced every year — and a disturbing amount ends up in the ocean, with much of it 41 in places like the Great Pacific Garbage Patch. The Great Pacific Garbage Patch is a massive area measuring more than 1.6 million square kilometers. Researchers from the Ocean Cleanup foundation conducted a survey of plastic in the area, using planes to 42 from the sky and boats to trawl the water. They found that the amount of plastic there seemed to be increasing exponentially and that there could be 16 times as much as previously thought. There’s far too much plastic in the world’s oceans, and the problem continues to 43 . Every little bit of plastic that gets tossed into the ocean or swept downstream out to sea either sinks or is picked up by currents. Much of it is eventually carried into one of five massive ocean regions, where plastic can be so 44 that areas have garnered names like the Great Pacific Garbage Patch. There may be more than 16 times as much plastic in the patch than previous studies have 45 , according to the researchers behind the study. An aerial view of the Great Pacific Garbage Patch might at first appear to be open water. But inside there is debris from all over the world — debris that traps or is eaten by marine animals, filling up their bodies to the point of being fatal and tainting our food supply."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "continued",
+    "conducted",
+    "consumed",
+    "concentrated"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/108130_201_0223_44.webp"
+   "psg": "More than 320 million metric tons of plastic are produced every year — and a disturbing amount ends up in the ocean, with much of it 41 in places like the Great Pacific Garbage Patch. The Great Pacific Garbage Patch is a massive area measuring more than 1.6 million square kilometers. Researchers from the Ocean Cleanup foundation conducted a survey of plastic in the area, using planes to 42 from the sky and boats to trawl the water. They found that the amount of plastic there seemed to be increasing exponentially and that there could be 16 times as much as previously thought. There’s far too much plastic in the world’s oceans, and the problem continues to 43 . Every little bit of plastic that gets tossed into the ocean or swept downstream out to sea either sinks or is picked up by currents. Much of it is eventually carried into one of five massive ocean regions, where plastic can be so 44 that areas have garnered names like the Great Pacific Garbage Patch. There may be more than 16 times as much plastic in the patch than previous studies have 45 , according to the researchers behind the study. An aerial view of the Great Pacific Garbage Patch might at first appear to be open water. But inside there is debris from all over the world — debris that traps or is eaten by marine animals, filling up their bodies to the point of being fatal and tainting our food supply."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "affected",
+    "adopted",
+    "estimated",
+    "eliminated"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/108130_201_0223_45.webp"
+   "psg": "More than 320 million metric tons of plastic are produced every year — and a disturbing amount ends up in the ocean, with much of it 41 in places like the Great Pacific Garbage Patch. The Great Pacific Garbage Patch is a massive area measuring more than 1.6 million square kilometers. Researchers from the Ocean Cleanup foundation conducted a survey of plastic in the area, using planes to 42 from the sky and boats to trawl the water. They found that the amount of plastic there seemed to be increasing exponentially and that there could be 16 times as much as previously thought. There’s far too much plastic in the world’s oceans, and the problem continues to 43 . Every little bit of plastic that gets tossed into the ocean or swept downstream out to sea either sinks or is picked up by currents. Much of it is eventually carried into one of five massive ocean regions, where plastic can be so 44 that areas have garnered names like the Great Pacific Garbage Patch. There may be more than 16 times as much plastic in the patch than previous studies have 45 , according to the researchers behind the study. An aerial view of the Great Pacific Garbage Patch might at first appear to be open water. But inside there is debris from all over the world — debris that traps or is eaten by marine animals, filling up their bodies to the point of being fatal and tainting our food supply."
   },
   {
    "n": 46,

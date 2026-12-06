@@ -567,7 +567,7 @@ window.APP_EXAM_PAPERS['nsi-113-1-nsia003'] = {
     "eclipse",
     "fortify",
     "amplify",
-    "strengthen請依下文回答第 41 題至第 45 題Recent societal changes have caused a questioning of the relationship between higher education institutions and"
+    "strengthen"
    ],
    "a": 0,
    "exp": "✅ (A) 「eclipse」作動詞可指「搶去風頭、使相形失色」。顧問盤算讓社會動盪等議題蓋過疫情危機，轉移選民的注意力。\n❌ (B) 「fortify」意為「鞏固、增強」，無法表達議題搶走關注的意思。\n❌ (C) 「amplify」意為「放大」，會變成讓疫情危機更受矚目或更嚴重。\n❌ (D) 「strengthen」意為「加強」，表示受詞本身變強，與轉移議題焦點的語境不合。\n📚 出處：英語詞彙「動詞的比喻義與上下文判讀」"
@@ -576,76 +576,71 @@ window.APP_EXAM_PAPERS['nsi-113-1-nsia003'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "competing",
+    "confusing",
+    "complimented",
+    "contrived"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/113060_351_0505_41.webp"
+   "psg": "Recent societal changes have caused a questioning of the relationship between higher education institutions and their hosting state governments. While there have been an increasing number of 41 causes and agencies, such as prisons and health care, funding for higher education institutions has not increased. Some state governments have even challenged institutional 42 of right to funding by providing funding to the student rather than the institution. Most recently, some governments even assigned funding according to certain performance 43 deemed appropriate and necessary to the state. 44 , some institutions have openly challenged the state’s authority in assigning governing board members. Some have radically increased tuition and become 45 on fundraising. Others have eliminated programs or restricted enrollment of high-cost programs."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "complacence",
+    "claims",
+    "conceit",
+    "capabilities"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/113060_351_0505_42.webp"
+   "psg": "Recent societal changes have caused a questioning of the relationship between higher education institutions and their hosting state governments. While there have been an increasing number of 41 causes and agencies, such as prisons and health care, funding for higher education institutions has not increased. Some state governments have even challenged institutional 42 of right to funding by providing funding to the student rather than the institution. Most recently, some governments even assigned funding according to certain performance 43 deemed appropriate and necessary to the state. 44 , some institutions have openly challenged the state’s authority in assigning governing board members. Some have radically increased tuition and become 45 on fundraising. Others have eliminated programs or restricted enrollment of high-cost programs."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "magnitude",
+    "manners",
+    "measures",
+    "manifesto"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/113060_351_0505_43.webp"
+   "psg": "Recent societal changes have caused a questioning of the relationship between higher education institutions and their hosting state governments. While there have been an increasing number of 41 causes and agencies, such as prisons and health care, funding for higher education institutions has not increased. Some state governments have even challenged institutional 42 of right to funding by providing funding to the student rather than the institution. Most recently, some governments even assigned funding according to certain performance 43 deemed appropriate and necessary to the state. 44 , some institutions have openly challenged the state’s authority in assigning governing board members. Some have radically increased tuition and become 45 on fundraising. Others have eliminated programs or restricted enrollment of high-cost programs."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "In addition",
+    "In sum",
+    "In conclusion",
+    "In response"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/113060_351_0505_44.webp"
+   "psg": "Recent societal changes have caused a questioning of the relationship between higher education institutions and their hosting state governments. While there have been an increasing number of 41 causes and agencies, such as prisons and health care, funding for higher education institutions has not increased. Some state governments have even challenged institutional 42 of right to funding by providing funding to the student rather than the institution. Most recently, some governments even assigned funding according to certain performance 43 deemed appropriate and necessary to the state. 44 , some institutions have openly challenged the state’s authority in assigning governing board members. Some have radically increased tuition and become 45 on fundraising. Others have eliminated programs or restricted enrollment of high-cost programs."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "reliant",
+    "redundant",
+    "rebellious",
+    "ruthless"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/113060_351_0505_45.webp"
+   "psg": "Recent societal changes have caused a questioning of the relationship between higher education institutions and their hosting state governments. While there have been an increasing number of 41 causes and agencies, such as prisons and health care, funding for higher education institutions has not increased. Some state governments have even challenged institutional 42 of right to funding by providing funding to the student rather than the institution. Most recently, some governments even assigned funding according to certain performance 43 deemed appropriate and necessary to the state. 44 , some institutions have openly challenged the state’s authority in assigning governing board members. Some have radically increased tuition and become 45 on fundraising. Others have eliminated programs or restricted enrollment of high-cost programs."
   },
   {
    "n": 46,

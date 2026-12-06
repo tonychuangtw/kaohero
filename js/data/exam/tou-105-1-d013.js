@@ -990,7 +990,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d013'] = {
     "Sei al ristorante e parli col cameriere per annullare la prenotazione per domani a pranzo.",
     "Sei in ufficio e chiedi al tuo capo di spostare la riunione di lavoro a dopodomani.",
     "Sei al telefono e stai parlando con un amico col quale avevi appuntamento per pranzo.",
-    "Sei ad una festa e prendi appuntamento per pranzo con una persona che hai appena conosciuto.Praticamente ogni taiwanese con cui parlerete vi raccomanderà una visita ad Alishan, e questo anche se"
+    "Sei ad una festa e prendi appuntamento per pranzo con una persona che hai appena conosciuto."
    ],
    "a": 2,
    "exp": "✅ (C) 「per il nostro pranzo di domani... possiamo fare dopodomani?」是與約好午餐的朋友通話更改時間。\n❌ (A) 向餐廳服務生取消訂位，不會用「possiamo fare dopodomani」與對方商量。\n❌ (B) 請上司改會議，方向相反（文中是會議使你改午餐約）。\n❌ (D) 在派對上與剛認識的人約午餐，但文中語氣顯示是已有約定的人。\n📚 出處：義大利語情境會話：電話中更改約會時間（spostare un appuntamento）"
@@ -1007,7 +1007,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d013'] = {
     "consigliano di andarci solo se rimane un po’ di tempo."
    ],
    "a": 0,
-   "exp": "✅ (A) 文中說幾乎每個台灣人都會推薦阿里山，可見台灣人向外國人描述時語氣極度熱情誇張。\n❌ (B) 文中未說所有台灣人都去過阿里山。\n❌ (C) 文中未說只能搭火車到達。\n❌ (D) 文中未說只在有時間時才建議去。\n📚 出處：閱讀測驗：阿里山介紹文（Alishan）主旨理解"
+   "exp": "✅ (A) 文中說幾乎每個台灣人都會推薦阿里山，可見台灣人向外國人描述時語氣極度熱情誇張。\n❌ (B) 文中未說所有台灣人都去過阿里山。\n❌ (C) 文中未說只能搭火車到達。\n❌ (D) 文中未說只在有時間時才建議去。\n📚 出處：閱讀測驗：阿里山介紹文（Alishan）主旨理解",
+   "psg": "Praticamente ogni taiwanese con cui parlerete vi raccomanderà una visita ad Alishan, e questo anche se alcuni di essi non ci sono mai stati. Vi parleranno estasiati di un piccolo treno montano che da una zona climatica tropicale giunge nell’incontaminata foresta alpina che si staglia sulla vetta, dello spettacolo dei ciliegi in fiore e della possibilità di camminare tra alberi sacri per assistere a una splendida alba, che si fa largo tra “il mare di nubi”. In realtà, come spesso accade, non è proprio tutto oro quello che luccica. Bisogna infatti dire che, al di là dell’indubbio fascino del luogo, se cercate un’avventura tra la natura selvaggia, rimarrete senz’altro delusi. Molti dei sentieri si snodano in piano in un percorso scenico tra antichi alberi, templi, laghetti e giardini. Più che un parco nazionale come lo intendono gli occidentali, Alishan è infatti un riparo romantico, disseminato di attrazioni naturali, artificiali, storiche o spirituali. Si può visitare Alishan in ogni periodo dell’anno. Se in primavera i ciliegi sono in fiore, si dice spesso che nei mesi più freddi il sorgere del sole sia particolarmente suggestivo. In estate vi si trovano schiere di cittadini in fuga dal caldo. Il clima infatti tende ad essere fresco anche d’estate, sebbene siano frequenti i temporali pomeridiani o notturni. In inverno la montagna può coprirsi di un leggero manto di neve. Indipendentemente dal periodo dell’anno in cui deciderete di andarvi, fareste bene a portare una maglia, un ombrello o, meglio, un impermeabile."
   },
   {
    "n": 72,
@@ -1021,7 +1022,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d013'] = {
     "si vede dalla cima di alberi sacri."
    ],
    "a": 2,
-   "exp": "✅ (C) 依文章敘述，阿里山日出在冬季更為壯觀（è più spettacolare d’inverno）。\n❌ (A) 文中未說日出是在小火車上觀看。\n❌ (B) 文中說的是冬季而非夏季更壯觀。\n❌ (D) 文中未說從神木頂端看日出。\n📚 出處：閱讀測驗：阿里山日出季節（alba ad Alishan）"
+   "exp": "✅ (C) 依文章敘述，阿里山日出在冬季更為壯觀（è più spettacolare d’inverno）。\n❌ (A) 文中未說日出是在小火車上觀看。\n❌ (B) 文中說的是冬季而非夏季更壯觀。\n❌ (D) 文中未說從神木頂端看日出。\n📚 出處：閱讀測驗：阿里山日出季節（alba ad Alishan）",
+   "psg": "Praticamente ogni taiwanese con cui parlerete vi raccomanderà una visita ad Alishan, e questo anche se alcuni di essi non ci sono mai stati. Vi parleranno estasiati di un piccolo treno montano che da una zona climatica tropicale giunge nell’incontaminata foresta alpina che si staglia sulla vetta, dello spettacolo dei ciliegi in fiore e della possibilità di camminare tra alberi sacri per assistere a una splendida alba, che si fa largo tra “il mare di nubi”. In realtà, come spesso accade, non è proprio tutto oro quello che luccica. Bisogna infatti dire che, al di là dell’indubbio fascino del luogo, se cercate un’avventura tra la natura selvaggia, rimarrete senz’altro delusi. Molti dei sentieri si snodano in piano in un percorso scenico tra antichi alberi, templi, laghetti e giardini. Più che un parco nazionale come lo intendono gli occidentali, Alishan è infatti un riparo romantico, disseminato di attrazioni naturali, artificiali, storiche o spirituali. Si può visitare Alishan in ogni periodo dell’anno. Se in primavera i ciliegi sono in fiore, si dice spesso che nei mesi più freddi il sorgere del sole sia particolarmente suggestivo. In estate vi si trovano schiere di cittadini in fuga dal caldo. Il clima infatti tende ad essere fresco anche d’estate, sebbene siano frequenti i temporali pomeridiani o notturni. In inverno la montagna può coprirsi di un leggero manto di neve. Indipendentemente dal periodo dell’anno in cui deciderete di andarvi, fareste bene a portare una maglia, un ombrello o, meglio, un impermeabile."
   },
   {
    "n": 73,
@@ -1035,7 +1037,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d013'] = {
     "un parco nazionale simile a quelli occidentali."
    ],
    "a": 2,
-   "exp": "✅ (C) 文中描述阿里山頂為高山型（alpino）植被。\n❌ (A) 文中未提及終年積雪。\n❌ (B) 熱帶植被與高山環境不符。\n❌ (D) 文中未說有類似西方國家公園。\n📚 出處：閱讀測驗：阿里山植被類型（vegetazione alpina）"
+   "exp": "✅ (C) 文中描述阿里山頂為高山型（alpino）植被。\n❌ (A) 文中未提及終年積雪。\n❌ (B) 熱帶植被與高山環境不符。\n❌ (D) 文中未說有類似西方國家公園。\n📚 出處：閱讀測驗：阿里山植被類型（vegetazione alpina）",
+   "psg": "Praticamente ogni taiwanese con cui parlerete vi raccomanderà una visita ad Alishan, e questo anche se alcuni di essi non ci sono mai stati. Vi parleranno estasiati di un piccolo treno montano che da una zona climatica tropicale giunge nell’incontaminata foresta alpina che si staglia sulla vetta, dello spettacolo dei ciliegi in fiore e della possibilità di camminare tra alberi sacri per assistere a una splendida alba, che si fa largo tra “il mare di nubi”. In realtà, come spesso accade, non è proprio tutto oro quello che luccica. Bisogna infatti dire che, al di là dell’indubbio fascino del luogo, se cercate un’avventura tra la natura selvaggia, rimarrete senz’altro delusi. Molti dei sentieri si snodano in piano in un percorso scenico tra antichi alberi, templi, laghetti e giardini. Più che un parco nazionale come lo intendono gli occidentali, Alishan è infatti un riparo romantico, disseminato di attrazioni naturali, artificiali, storiche o spirituali. Si può visitare Alishan in ogni periodo dell’anno. Se in primavera i ciliegi sono in fiore, si dice spesso che nei mesi più freddi il sorgere del sole sia particolarmente suggestivo. In estate vi si trovano schiere di cittadini in fuga dal caldo. Il clima infatti tende ad essere fresco anche d’estate, sebbene siano frequenti i temporali pomeridiani o notturni. In inverno la montagna può coprirsi di un leggero manto di neve. Indipendentemente dal periodo dell’anno in cui deciderete di andarvi, fareste bene a portare una maglia, un ombrello o, meglio, un impermeabile."
   },
   {
    "n": 74,
@@ -1049,7 +1052,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d013'] = {
     "un’alta concentrazione di alberghi e guest house."
    ],
    "a": 2,
-   "exp": "✅ (C) 文中指出阿里山兼具寺廟與自然景觀（templi e scorci naturali）。\n❌ (A) 文中未強調原始荒野。\n❌ (B) 櫻花並非全年盛開。\n❌ (D) 文中未提旅館民宿高度集中。\n📚 出處：閱讀測驗：阿里山景觀特色（templi e paesaggi）"
+   "exp": "✅ (C) 文中指出阿里山兼具寺廟與自然景觀（templi e scorci naturali）。\n❌ (A) 文中未強調原始荒野。\n❌ (B) 櫻花並非全年盛開。\n❌ (D) 文中未提旅館民宿高度集中。\n📚 出處：閱讀測驗：阿里山景觀特色（templi e paesaggi）",
+   "psg": "Praticamente ogni taiwanese con cui parlerete vi raccomanderà una visita ad Alishan, e questo anche se alcuni di essi non ci sono mai stati. Vi parleranno estasiati di un piccolo treno montano che da una zona climatica tropicale giunge nell’incontaminata foresta alpina che si staglia sulla vetta, dello spettacolo dei ciliegi in fiore e della possibilità di camminare tra alberi sacri per assistere a una splendida alba, che si fa largo tra “il mare di nubi”. In realtà, come spesso accade, non è proprio tutto oro quello che luccica. Bisogna infatti dire che, al di là dell’indubbio fascino del luogo, se cercate un’avventura tra la natura selvaggia, rimarrete senz’altro delusi. Molti dei sentieri si snodano in piano in un percorso scenico tra antichi alberi, templi, laghetti e giardini. Più che un parco nazionale come lo intendono gli occidentali, Alishan è infatti un riparo romantico, disseminato di attrazioni naturali, artificiali, storiche o spirituali. Si può visitare Alishan in ogni periodo dell’anno. Se in primavera i ciliegi sono in fiore, si dice spesso che nei mesi più freddi il sorgere del sole sia particolarmente suggestivo. In estate vi si trovano schiere di cittadini in fuga dal caldo. Il clima infatti tende ad essere fresco anche d’estate, sebbene siano frequenti i temporali pomeridiani o notturni. In inverno la montagna può coprirsi di un leggero manto di neve. Indipendentemente dal periodo dell’anno in cui deciderete di andarvi, fareste bene a portare una maglia, un ombrello o, meglio, un impermeabile."
   },
   {
    "n": 75,
@@ -1063,7 +1067,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d013'] = {
     "si può andare ad Alishan in ogni stagione dell’anno.Mazu [Ma-tsu], letteralmente “Antenata madre”, ampiamente venerata nelle zone costiere sud-occidentali"
    ],
    "a": 3,
-   "exp": "✅ (D) 文中結論是阿里山四季皆宜造訪（in ogni stagione dell’anno）。\n❌ (A) 文中未說夏天人多不宜前往。\n❌ (B) 文中未說冬天下雪不宜去。\n❌ (C) 文中未特別推薦春天賞櫻。\n📚 出處：閱讀測驗：阿里山四季旅遊建議（visitare Alishan in ogni stagione）"
+   "exp": "✅ (D) 文中結論是阿里山四季皆宜造訪（in ogni stagione dell’anno）。\n❌ (A) 文中未說夏天人多不宜前往。\n❌ (B) 文中未說冬天下雪不宜去。\n❌ (C) 文中未特別推薦春天賞櫻。\n📚 出處：閱讀測驗：阿里山四季旅遊建議（visitare Alishan in ogni stagione）",
+   "psg": "Praticamente ogni taiwanese con cui parlerete vi raccomanderà una visita ad Alishan, e questo anche se alcuni di essi non ci sono mai stati. Vi parleranno estasiati di un piccolo treno montano che da una zona climatica tropicale giunge nell’incontaminata foresta alpina che si staglia sulla vetta, dello spettacolo dei ciliegi in fiore e della possibilità di camminare tra alberi sacri per assistere a una splendida alba, che si fa largo tra “il mare di nubi”. In realtà, come spesso accade, non è proprio tutto oro quello che luccica. Bisogna infatti dire che, al di là dell’indubbio fascino del luogo, se cercate un’avventura tra la natura selvaggia, rimarrete senz’altro delusi. Molti dei sentieri si snodano in piano in un percorso scenico tra antichi alberi, templi, laghetti e giardini. Più che un parco nazionale come lo intendono gli occidentali, Alishan è infatti un riparo romantico, disseminato di attrazioni naturali, artificiali, storiche o spirituali. Si può visitare Alishan in ogni periodo dell’anno. Se in primavera i ciliegi sono in fiore, si dice spesso che nei mesi più freddi il sorgere del sole sia particolarmente suggestivo. In estate vi si trovano schiere di cittadini in fuga dal caldo. Il clima infatti tende ad essere fresco anche d’estate, sebbene siano frequenti i temporali pomeridiani o notturni. In inverno la montagna può coprirsi di un leggero manto di neve. Indipendentemente dal periodo dell’anno in cui deciderete di andarvi, fareste bene a portare una maglia, un ombrello o, meglio, un impermeabile."
   },
   {
    "n": 76,

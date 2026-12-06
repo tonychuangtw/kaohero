@@ -430,7 +430,7 @@ window.APP_EXAM_PAPERS['jud-114-1-juda003'] = {
     "defective",
     "sloppy",
     "frugal",
-    "meticulous請依下文回答第 31 題至第 35 題：Most ethical issues faced by doctors arise at the end of a patient’s life. This particularly applies to"
+    "meticulous"
    ],
    "a": 3,
    "exp": "✅ (D) meticulous 指「一絲不苟的、極仔細的」。用心的郵務員總是仔細地讓紀錄保持整齊與最新，呼應 attentive。\n❌ (A) defective 是「有缺陷的」，與 attentive 矛盾。\n❌ (B) sloppy 是「草率的」，語意相反。\n❌ (C) frugal 是「節儉的」，與整理紀錄無關。\n📚 出處：英文字彙—形容詞辨析（meticulous 一絲不苟的）"
@@ -439,81 +439,76 @@ window.APP_EXAM_PAPERS['jud-114-1-juda003'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 31 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "onto",
+    "with",
+    "for",
+    "at"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/114120_401_0203_31.webp",
-   "exp": "✅ (B) with 表示「患有、帶有」。patients with chronic underlying lung diseases 即「患有慢性潛在肺病的病人」，為固定用法。\n❌ (A) onto 表示「移到…之上」，不表示患病。\n❌ (C) for 表示「為了、對於」，patients for diseases 語意不通。\n❌ (D) at 表示地點或時間點，不能接疾病。\n📚 出處：英文文法—介系詞用法（with 表示具有、患有）"
+   "exp": "✅ (B) with 表示「患有、帶有」。patients with chronic underlying lung diseases 即「患有慢性潛在肺病的病人」，為固定用法。\n❌ (A) onto 表示「移到…之上」，不表示患病。\n❌ (C) for 表示「為了、對於」，patients for diseases 語意不通。\n❌ (D) at 表示地點或時間點，不能接疾病。\n📚 出處：英文文法—介系詞用法（with 表示具有、患有）",
+   "psg": "Most ethical issues faced by doctors arise at the end of a patient’s life. This particularly applies to respiratory physicians, where difficult decisions about the appropriateness of treatment and the prolongation of life in patients 31 chronic underlying lung diseases may need to be made. In some situations artificial ventilation may prolong the dying process, but life has a natural end and the potential to prolong life in the intensive care unit can sometimes 32 dilemmas. The General Medical Council in the UK states that doctors have an obligation to respect human life, protect the health of their patients, and put their patients’ best interests first. This means 33 treatment where the benefits outweigh any risks, and avoiding treatments that carry no net gain to the patient. If a patient wishes to have a treatment that in the doctor’s view is not indicated, the doctor and medical team are under no ethical or legal 34 to provide it (though the patient’s right to a second opinion must be respected). When it is determined that the treatment is not in the best interests of the patient, there is no ethical distinction between withholding and withdrawing treatment. This principle may be used to 35 the decision not to initiate the treatment. In such cases, the focus should shift to providing comfort and supportive care."
   },
   {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 32 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "lack",
+    "neglect",
+    "evade",
+    "cause"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/114120_401_0203_32.webp",
-   "exp": "✅ (D) cause 指「造成、引起」。文中說人工呼吸器可能延長死亡過程，在加護病房延長生命的可能性有時會「引發」兩難困境，語意最合。\n❌ (A) lack 是「缺乏」，與前文延長生命帶來問題的語意相反。\n❌ (B) neglect 是「忽略」，「延長生命的可能性忽略兩難」不通。\n❌ (C) evade 是「迴避」，與上下文強調產生倫理難題相反。\n📚 出處：英文克漏字—上下文語意判斷（cause dilemmas 引發兩難）"
+   "exp": "✅ (D) cause 指「造成、引起」。文中說人工呼吸器可能延長死亡過程，在加護病房延長生命的可能性有時會「引發」兩難困境，語意最合。\n❌ (A) lack 是「缺乏」，與前文延長生命帶來問題的語意相反。\n❌ (B) neglect 是「忽略」，「延長生命的可能性忽略兩難」不通。\n❌ (C) evade 是「迴避」，與上下文強調產生倫理難題相反。\n📚 出處：英文克漏字—上下文語意判斷（cause dilemmas 引發兩難）",
+   "psg": "Most ethical issues faced by doctors arise at the end of a patient’s life. This particularly applies to respiratory physicians, where difficult decisions about the appropriateness of treatment and the prolongation of life in patients 31 chronic underlying lung diseases may need to be made. In some situations artificial ventilation may prolong the dying process, but life has a natural end and the potential to prolong life in the intensive care unit can sometimes 32 dilemmas. The General Medical Council in the UK states that doctors have an obligation to respect human life, protect the health of their patients, and put their patients’ best interests first. This means 33 treatment where the benefits outweigh any risks, and avoiding treatments that carry no net gain to the patient. If a patient wishes to have a treatment that in the doctor’s view is not indicated, the doctor and medical team are under no ethical or legal 34 to provide it (though the patient’s right to a second opinion must be respected). When it is determined that the treatment is not in the best interests of the patient, there is no ethical distinction between withholding and withdrawing treatment. This principle may be used to 35 the decision not to initiate the treatment. In such cases, the focus should shift to providing comfort and supportive care."
   },
   {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 33 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "offering",
+    "reducing",
+    "obstruting",
+    "refusing"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/114120_401_0203_33.webp",
-   "exp": "✅ (A) offering 指「提供」。以病人最佳利益為先，意即在效益大於風險時「提供」治療，並與後面 avoiding treatments（避免無益治療）形成對比。\n❌ (B) reducing 是「減少」，效益大於風險卻減少治療，與文意矛盾。\n❌ (C) obstruting（obstructing）是「阻礙」，與照顧病人利益相反。\n❌ (D) refusing 是「拒絕」，效益大於風險卻拒絕治療，違背以病人最佳利益為先的原則。\n📚 出處：英文克漏字—上下文語意判斷（offering treatment 與 avoiding treatments 對比）"
+   "exp": "✅ (A) offering 指「提供」。以病人最佳利益為先，意即在效益大於風險時「提供」治療，並與後面 avoiding treatments（避免無益治療）形成對比。\n❌ (B) reducing 是「減少」，效益大於風險卻減少治療，與文意矛盾。\n❌ (C) obstruting（obstructing）是「阻礙」，與照顧病人利益相反。\n❌ (D) refusing 是「拒絕」，效益大於風險卻拒絕治療，違背以病人最佳利益為先的原則。\n📚 出處：英文克漏字—上下文語意判斷（offering treatment 與 avoiding treatments 對比）",
+   "psg": "Most ethical issues faced by doctors arise at the end of a patient’s life. This particularly applies to respiratory physicians, where difficult decisions about the appropriateness of treatment and the prolongation of life in patients 31 chronic underlying lung diseases may need to be made. In some situations artificial ventilation may prolong the dying process, but life has a natural end and the potential to prolong life in the intensive care unit can sometimes 32 dilemmas. The General Medical Council in the UK states that doctors have an obligation to respect human life, protect the health of their patients, and put their patients’ best interests first. This means 33 treatment where the benefits outweigh any risks, and avoiding treatments that carry no net gain to the patient. If a patient wishes to have a treatment that in the doctor’s view is not indicated, the doctor and medical team are under no ethical or legal 34 to provide it (though the patient’s right to a second opinion must be respected). When it is determined that the treatment is not in the best interests of the patient, there is no ethical distinction between withholding and withdrawing treatment. This principle may be used to 35 the decision not to initiate the treatment. In such cases, the focus should shift to providing comfort and supportive care."
   },
   {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 34 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "trepidation",
+    "obligation",
+    "defamation",
+    "affirmation"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/114120_401_0203_34.webp",
-   "exp": "✅ (B) obligation 指「義務」。under no obligation to do 為固定用法，意為「沒有義務去做」：醫師對不適當的治療沒有倫理或法律上的提供義務。\n❌ (A) trepidation 是「恐懼、惶恐」，under no trepidation to 不成立。\n❌ (C) defamation 是「誹謗」，與提供治療無關。\n❌ (D) affirmation 是「肯定、斷言」，語意不通。\n📚 出處：英文片語—固定用法（be under no obligation to 無義務做）"
+   "exp": "✅ (B) obligation 指「義務」。under no obligation to do 為固定用法，意為「沒有義務去做」：醫師對不適當的治療沒有倫理或法律上的提供義務。\n❌ (A) trepidation 是「恐懼、惶恐」，under no trepidation to 不成立。\n❌ (C) defamation 是「誹謗」，與提供治療無關。\n❌ (D) affirmation 是「肯定、斷言」，語意不通。\n📚 出處：英文片語—固定用法（be under no obligation to 無義務做）",
+   "psg": "Most ethical issues faced by doctors arise at the end of a patient’s life. This particularly applies to respiratory physicians, where difficult decisions about the appropriateness of treatment and the prolongation of life in patients 31 chronic underlying lung diseases may need to be made. In some situations artificial ventilation may prolong the dying process, but life has a natural end and the potential to prolong life in the intensive care unit can sometimes 32 dilemmas. The General Medical Council in the UK states that doctors have an obligation to respect human life, protect the health of their patients, and put their patients’ best interests first. This means 33 treatment where the benefits outweigh any risks, and avoiding treatments that carry no net gain to the patient. If a patient wishes to have a treatment that in the doctor’s view is not indicated, the doctor and medical team are under no ethical or legal 34 to provide it (though the patient’s right to a second opinion must be respected). When it is determined that the treatment is not in the best interests of the patient, there is no ethical distinction between withholding and withdrawing treatment. This principle may be used to 35 the decision not to initiate the treatment. In such cases, the focus should shift to providing comfort and supportive care."
   },
   {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 35 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "oppose",
+    "condemn",
+    "justify",
+    "refute"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/114120_401_0203_35.webp",
-   "exp": "✅ (C) justify 指「為…提供正當理由」。既然撤除與不給予治療在倫理上沒有差別，此原則可用來「正當化」不開始治療的決定。\n❌ (A) oppose 是「反對」，與前文原則支持不治療的邏輯相反。\n❌ (B) condemn 是「譴責」，語意相反。\n❌ (D) refute 是「反駁」，與此原則的支持作用相反。\n📚 出處：英文克漏字—上下文語意判斷（justify 使正當化）"
+   "exp": "✅ (C) justify 指「為…提供正當理由」。既然撤除與不給予治療在倫理上沒有差別，此原則可用來「正當化」不開始治療的決定。\n❌ (A) oppose 是「反對」，與前文原則支持不治療的邏輯相反。\n❌ (B) condemn 是「譴責」，語意相反。\n❌ (D) refute 是「反駁」，與此原則的支持作用相反。\n📚 出處：英文克漏字—上下文語意判斷（justify 使正當化）",
+   "psg": "Most ethical issues faced by doctors arise at the end of a patient’s life. This particularly applies to respiratory physicians, where difficult decisions about the appropriateness of treatment and the prolongation of life in patients 31 chronic underlying lung diseases may need to be made. In some situations artificial ventilation may prolong the dying process, but life has a natural end and the potential to prolong life in the intensive care unit can sometimes 32 dilemmas. The General Medical Council in the UK states that doctors have an obligation to respect human life, protect the health of their patients, and put their patients’ best interests first. This means 33 treatment where the benefits outweigh any risks, and avoiding treatments that carry no net gain to the patient. If a patient wishes to have a treatment that in the doctor’s view is not indicated, the doctor and medical team are under no ethical or legal 34 to provide it (though the patient’s right to a second opinion must be respected). When it is determined that the treatment is not in the best interests of the patient, there is no ethical distinction between withholding and withdrawing treatment. This principle may be used to 35 the decision not to initiate the treatment. In such cases, the focus should shift to providing comfort and supportive care."
   },
   {
    "n": 36,

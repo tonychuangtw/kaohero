@@ -990,7 +990,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l007'] = {
     "er hatte schon 35 Häuser.",
     "als er 30 Jahre alt war, hatte er schon 5 Häuser.",
     "vor 30 Jahren hatte er 5 Häuser.",
-    "in 30 Jahren hat er 5 Häuser.ParkordnungÖffnungszeiten:"
+    "in 30 Jahren hat er 5 Häuser.Parkordnung"
    ],
    "a": 1,
    "exp": "✅ (B) Mit 30 表「在三十歲時」，即 als er 30 Jahre alt war；hatte er schon 5 Häuser 表當時已擁有五棟房子。\n❌ (A) 將 30 與 5 相加得 35，誤解數字關係。\n❌ (C) vor 30 Jahren（三十年前）為時間點誤解。\n❌ (D) in 30 Jahren（三十年後）為未來時間，與過去式 hatte 矛盾。\n📚 出處：德語語法：時間副詞 mit + 年齡（mit 30 = als er 30 war）"
@@ -1007,7 +1007,8 @@ window.APP_EXAM_PAPERS['tou-103-1-l007'] = {
     "Hunde darf man nicht im Park liegen lassen."
    ],
    "a": 2,
-   "exp": "✅ (C) 依公園告示（Parkordnung），狗不得在園內自由奔跑，須繫繩，故 herumlaufen lassen 為禁止事項。\n❌ (A) 通常允許牽繩帶狗入園，非完全禁止。\n❌ (B) 禁止餵食並非主要規定，題目所述告示強調繫繩。\n❌ (D) liegen lassen（把狗留在園內）非告示規定的重點。\n📚 出處：德語閱讀：公園告示 Parkordnung（Hunde an der Leine führen）"
+   "exp": "✅ (C) 依公園告示（Parkordnung），狗不得在園內自由奔跑，須繫繩，故 herumlaufen lassen 為禁止事項。\n❌ (A) 通常允許牽繩帶狗入園，非完全禁止。\n❌ (B) 禁止餵食並非主要規定，題目所述告示強調繫繩。\n❌ (D) liegen lassen（把狗留在園內）非告示規定的重點。\n📚 出處：德語閱讀：公園告示 Parkordnung（Hunde an der Leine führen）",
+   "psg": "Öffnungszeiten: Der Große Garten ist täglich von 8:00 Uhr bis zum Einbruch der Dunkelheit geöffnet. Das Betreten des Parks geschieht auf eigene Gefahr. Grundsätzlich ist der Park den Fußgängern vorbehalten. Fahrzeuge: Es ist verboten, die Wege des Parks mit Fahrrädern, Motorrädern oder Fahrzeugen anderer Art zu befahren. Reiter werden gebeten, sich auf die ausgewiesenen Reitwege zu beschränken. Spielen: Auf der großen Wiese am See sind Ball- und Laufspiele erlaubt. Dort kann man auch auf dem Rasen liegen oder im See baden. In allen anderen Teilen des Parks sind Spiel und Sport nicht gestattet. Tiere und Pflanzen: Spaziergänger werden gebeten, sich auf die Parkwege zu beschränken. Es ist verboten, Tiere zu jagen. Es ist verboten, Blumen oder Pflanzen zu beschädigen oder mitzunehmen. Das Mitbringen von Haustieren ist im Park nicht erwünscht. Hunde sind immer an der Leine zu führen. Die Tiere im Park (Eichhörnchen, Vögel, Enten und Schwäne) dürfen nicht gefüttert werden. Winterdienst: In den Wintermonaten werden die Parkwege nicht geräumt. Bei Schnee und Frost betreten die Besucher den Park und die Parkwege auf eigene Verantwortung. Schlittenfahren und Skilaufen ist im Park nicht gestattet. Es ist streng verboten, die Eisfläche des Sees zu betreten, auch wenn der See zugefroren ist."
   },
   {
    "n": 72,
@@ -1021,7 +1022,8 @@ window.APP_EXAM_PAPERS['tou-103-1-l007'] = {
     "Im Winter kann man im Park Schlitten fahren."
    ],
    "a": 1,
-   "exp": "✅ (B) 冬季路面結冰濕滑，告示提醒遊客在園內步道上小心行走，故 B 正確。\n❌ (A) 公園冬季通常仍開放，非全面關閉。\n❌ (C) 結冰湖面危險，禁止行走，非允許。\n❌ (D) 告示未提及可滑雪橇，屬無中生有。\n📚 出處：德語閱讀：公園告示 Parkordnung／Öffnungszeiten 冬季規定"
+   "exp": "✅ (B) 冬季路面結冰濕滑，告示提醒遊客在園內步道上小心行走，故 B 正確。\n❌ (A) 公園冬季通常仍開放，非全面關閉。\n❌ (C) 結冰湖面危險，禁止行走，非允許。\n❌ (D) 告示未提及可滑雪橇，屬無中生有。\n📚 出處：德語閱讀：公園告示 Parkordnung／Öffnungszeiten 冬季規定",
+   "psg": "Öffnungszeiten: Der Große Garten ist täglich von 8:00 Uhr bis zum Einbruch der Dunkelheit geöffnet. Das Betreten des Parks geschieht auf eigene Gefahr. Grundsätzlich ist der Park den Fußgängern vorbehalten. Fahrzeuge: Es ist verboten, die Wege des Parks mit Fahrrädern, Motorrädern oder Fahrzeugen anderer Art zu befahren. Reiter werden gebeten, sich auf die ausgewiesenen Reitwege zu beschränken. Spielen: Auf der großen Wiese am See sind Ball- und Laufspiele erlaubt. Dort kann man auch auf dem Rasen liegen oder im See baden. In allen anderen Teilen des Parks sind Spiel und Sport nicht gestattet. Tiere und Pflanzen: Spaziergänger werden gebeten, sich auf die Parkwege zu beschränken. Es ist verboten, Tiere zu jagen. Es ist verboten, Blumen oder Pflanzen zu beschädigen oder mitzunehmen. Das Mitbringen von Haustieren ist im Park nicht erwünscht. Hunde sind immer an der Leine zu führen. Die Tiere im Park (Eichhörnchen, Vögel, Enten und Schwäne) dürfen nicht gefüttert werden. Winterdienst: In den Wintermonaten werden die Parkwege nicht geräumt. Bei Schnee und Frost betreten die Besucher den Park und die Parkwege auf eigene Verantwortung. Schlittenfahren und Skilaufen ist im Park nicht gestattet. Es ist streng verboten, die Eisfläche des Sees zu betreten, auch wenn der See zugefroren ist."
   },
   {
    "n": 73,
@@ -1035,7 +1037,8 @@ window.APP_EXAM_PAPERS['tou-103-1-l007'] = {
     "Im Sommer kann man im Park Ball spielen."
    ],
    "a": 1,
-   "exp": "✅ (B) 此為錯誤敘述：公園水域依規定禁止帆船（segeln），故選 B。\n❌ (A) 夏季開放游泳通常為允許項目，敘述正確。\n❌ (C) 在園內跑步為正常活動，敘述正確。\n❌ (D) 在園內打球通常允許，敘述正確。\n📚 出處：德語閱讀：公園告示 Parkordnung（禁止 segeln）"
+   "exp": "✅ (B) 此為錯誤敘述：公園水域依規定禁止帆船（segeln），故選 B。\n❌ (A) 夏季開放游泳通常為允許項目，敘述正確。\n❌ (C) 在園內跑步為正常活動，敘述正確。\n❌ (D) 在園內打球通常允許，敘述正確。\n📚 出處：德語閱讀：公園告示 Parkordnung（禁止 segeln）",
+   "psg": "Öffnungszeiten: Der Große Garten ist täglich von 8:00 Uhr bis zum Einbruch der Dunkelheit geöffnet. Das Betreten des Parks geschieht auf eigene Gefahr. Grundsätzlich ist der Park den Fußgängern vorbehalten. Fahrzeuge: Es ist verboten, die Wege des Parks mit Fahrrädern, Motorrädern oder Fahrzeugen anderer Art zu befahren. Reiter werden gebeten, sich auf die ausgewiesenen Reitwege zu beschränken. Spielen: Auf der großen Wiese am See sind Ball- und Laufspiele erlaubt. Dort kann man auch auf dem Rasen liegen oder im See baden. In allen anderen Teilen des Parks sind Spiel und Sport nicht gestattet. Tiere und Pflanzen: Spaziergänger werden gebeten, sich auf die Parkwege zu beschränken. Es ist verboten, Tiere zu jagen. Es ist verboten, Blumen oder Pflanzen zu beschädigen oder mitzunehmen. Das Mitbringen von Haustieren ist im Park nicht erwünscht. Hunde sind immer an der Leine zu führen. Die Tiere im Park (Eichhörnchen, Vögel, Enten und Schwäne) dürfen nicht gefüttert werden. Winterdienst: In den Wintermonaten werden die Parkwege nicht geräumt. Bei Schnee und Frost betreten die Besucher den Park und die Parkwege auf eigene Verantwortung. Schlittenfahren und Skilaufen ist im Park nicht gestattet. Es ist streng verboten, die Eisfläche des Sees zu betreten, auch wenn der See zugefroren ist."
   },
   {
    "n": 74,
@@ -1049,7 +1052,8 @@ window.APP_EXAM_PAPERS['tou-103-1-l007'] = {
     "Im Park darf man Blumen pflücken."
    ],
    "a": 0,
-   "exp": "✅ (A) 公園禁止採摘植物、帶走花木，故「不得攜帶植物離開」正確。\n❌ (B) 餵食鳥類通常被禁止，敘述與規定相反。\n❌ (C) 獵捕松鼠屬違法行為，非允許。\n❌ (D) 採花被禁止，敘述與規定相反。\n📚 出處：德語閱讀：公園告示 Parkordnung（Pflanzen schützen, nicht pflücken）"
+   "exp": "✅ (A) 公園禁止採摘植物、帶走花木，故「不得攜帶植物離開」正確。\n❌ (B) 餵食鳥類通常被禁止，敘述與規定相反。\n❌ (C) 獵捕松鼠屬違法行為，非允許。\n❌ (D) 採花被禁止，敘述與規定相反。\n📚 出處：德語閱讀：公園告示 Parkordnung（Pflanzen schützen, nicht pflücken）",
+   "psg": "Öffnungszeiten: Der Große Garten ist täglich von 8:00 Uhr bis zum Einbruch der Dunkelheit geöffnet. Das Betreten des Parks geschieht auf eigene Gefahr. Grundsätzlich ist der Park den Fußgängern vorbehalten. Fahrzeuge: Es ist verboten, die Wege des Parks mit Fahrrädern, Motorrädern oder Fahrzeugen anderer Art zu befahren. Reiter werden gebeten, sich auf die ausgewiesenen Reitwege zu beschränken. Spielen: Auf der großen Wiese am See sind Ball- und Laufspiele erlaubt. Dort kann man auch auf dem Rasen liegen oder im See baden. In allen anderen Teilen des Parks sind Spiel und Sport nicht gestattet. Tiere und Pflanzen: Spaziergänger werden gebeten, sich auf die Parkwege zu beschränken. Es ist verboten, Tiere zu jagen. Es ist verboten, Blumen oder Pflanzen zu beschädigen oder mitzunehmen. Das Mitbringen von Haustieren ist im Park nicht erwünscht. Hunde sind immer an der Leine zu führen. Die Tiere im Park (Eichhörnchen, Vögel, Enten und Schwäne) dürfen nicht gefüttert werden. Winterdienst: In den Wintermonaten werden die Parkwege nicht geräumt. Bei Schnee und Frost betreten die Besucher den Park und die Parkwege auf eigene Verantwortung. Schlittenfahren und Skilaufen ist im Park nicht gestattet. Es ist streng verboten, die Eisfläche des Sees zu betreten, auch wenn der See zugefroren ist."
   },
   {
    "n": 75,
@@ -1063,7 +1067,8 @@ window.APP_EXAM_PAPERS['tou-103-1-l007'] = {
     "Im Sommer kann man mit dem Auto durch den Park fahren."
    ],
    "a": 0,
-   "exp": "✅ (A) 依告示，園內設有騎馬道允許騎馬（reiten），故 A 正確。\n❌ (B) 騎自行車通常禁止或限特定路線，非全面允許。\n❌ (C) 機車禁止進入公園。\n❌ (D) 汽車禁止駛入公園。\n📚 出處：德語閱讀：公園告示 Parkordnung（Reiten erlaubt, Fahrzeuge verboten）"
+   "exp": "✅ (A) 依告示，園內設有騎馬道允許騎馬（reiten），故 A 正確。\n❌ (B) 騎自行車通常禁止或限特定路線，非全面允許。\n❌ (C) 機車禁止進入公園。\n❌ (D) 汽車禁止駛入公園。\n📚 出處：德語閱讀：公園告示 Parkordnung（Reiten erlaubt, Fahrzeuge verboten）",
+   "psg": "Öffnungszeiten: Der Große Garten ist täglich von 8:00 Uhr bis zum Einbruch der Dunkelheit geöffnet. Das Betreten des Parks geschieht auf eigene Gefahr. Grundsätzlich ist der Park den Fußgängern vorbehalten. Fahrzeuge: Es ist verboten, die Wege des Parks mit Fahrrädern, Motorrädern oder Fahrzeugen anderer Art zu befahren. Reiter werden gebeten, sich auf die ausgewiesenen Reitwege zu beschränken. Spielen: Auf der großen Wiese am See sind Ball- und Laufspiele erlaubt. Dort kann man auch auf dem Rasen liegen oder im See baden. In allen anderen Teilen des Parks sind Spiel und Sport nicht gestattet. Tiere und Pflanzen: Spaziergänger werden gebeten, sich auf die Parkwege zu beschränken. Es ist verboten, Tiere zu jagen. Es ist verboten, Blumen oder Pflanzen zu beschädigen oder mitzunehmen. Das Mitbringen von Haustieren ist im Park nicht erwünscht. Hunde sind immer an der Leine zu führen. Die Tiere im Park (Eichhörnchen, Vögel, Enten und Schwäne) dürfen nicht gefüttert werden. Winterdienst: In den Wintermonaten werden die Parkwege nicht geräumt. Bei Schnee und Frost betreten die Besucher den Park und die Parkwege auf eigene Verantwortung. Schlittenfahren und Skilaufen ist im Park nicht gestattet. Es ist streng verboten, die Eisfläche des Sees zu betreten, auch wenn der See zugefroren ist."
   },
   {
    "n": 76,

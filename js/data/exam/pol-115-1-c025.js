@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c025'] = {
     "resolve",
     "contribute",
     "dedicate",
-    "surrender請依下文回答第 41 題至 45 題Chess has been played for more than 1500 years. ＿＿＿ 41 being fun and challenging, the ancient game of"
+    "surrender"
    ],
    "a": 3,
    "exp": "✅ (D) surrender to 意為「向…投降、屈服」。全句指士兵雖已盡力，仍被迫向敵方優勢火力投降。\n❌ (A) resolve 指解決或下定決心，resolve to 後接原形動詞，語意亦與被迫屈服相反。\n❌ (B) contribute to 指對…有貢獻，與 were forced to 的挫敗語境不合。\n❌ (C) dedicate 指奉獻，dedicate to 的受詞通常是人或志業，不用於向敵軍屈服。\n📚 出處：字彙—surrender to（投降、屈服）。"
@@ -579,81 +579,76 @@ window.APP_EXAM_PAPERS['pol-115-1-c025'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Despite",
+    "Besides",
+    "Instead of",
+    "Because of"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/115060_442_0204_41.webp",
-   "exp": "✅ (B) Besides 意為「除了…之外（還）」，後接動名詞 being fun and challenging，與主句的 also offers a wide range of benefits 呼應：西洋棋除了有趣又有挑戰性，還帶來許多好處。\n❌ (A) Despite 表讓步「儘管」，與句中 also（還、也）所表示的累加語意矛盾。\n❌ (C) Instead of 表「而不是」，會變成「不是有趣而有挑戰性」，與全文推崇西洋棋的立場相反。\n❌ (D) Because of 表原因，但「有趣」並非「提供好處」的原因，且與 also 不相搭配。\n📚 出處：片語—Besides + V-ing（除了…之外還）；與 also 的累加呼應。"
+   "exp": "✅ (B) Besides 意為「除了…之外（還）」，後接動名詞 being fun and challenging，與主句的 also offers a wide range of benefits 呼應：西洋棋除了有趣又有挑戰性，還帶來許多好處。\n❌ (A) Despite 表讓步「儘管」，與句中 also（還、也）所表示的累加語意矛盾。\n❌ (C) Instead of 表「而不是」，會變成「不是有趣而有挑戰性」，與全文推崇西洋棋的立場相反。\n❌ (D) Because of 表原因，但「有趣」並非「提供好處」的原因，且與 also 不相搭配。\n📚 出處：片語—Besides + V-ing（除了…之外還）；與 also 的累加呼應。",
+   "psg": "Chess has been played for more than 1500 years. 41 being fun and challenging, the ancient game of strategy also offers a wide range of benefits. To begin with, it is an excellent exercise for the brain. It keeps you 42 sharp and alert since playing chess requires a great deal of critical thinking and problem-solving skills. Also, it helps improve concentration. With so many pieces on a board and possibilities at each move, the game 43 full attention from players. The requirement helps you gain focus on multiple things at the same time. Patience is another quality that can be developed through playing chess. Chess is 44 a slow-paced game. You take time to consider your options before you move. So you can play your best move and prevent mistakes. Last, chess increases 45 . To come up with unique and original winning strategies, you need to use your imagination and think outside the box."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "physically",
+    "globally",
+    "mentally",
+    "locally"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/115060_442_0204_42.webp",
-   "exp": "✅ (C) 空格後說下西洋棋需要大量批判思考與解決問題的能力，故所保持敏銳警覺的是「心智上」，mentally sharp and alert（頭腦敏銳清醒）為固定搭配。\n❌ (A) physically 指身體上，與批判思考無關。\n❌ (B) globally 指全球性地，無法修飾 sharp。\n❌ (D) locally 指在當地，語意不合。\n📚 出處：副詞搭配—keep you mentally sharp（保持頭腦敏銳）。"
+   "exp": "✅ (C) 空格後說下西洋棋需要大量批判思考與解決問題的能力，故所保持敏銳警覺的是「心智上」，mentally sharp and alert（頭腦敏銳清醒）為固定搭配。\n❌ (A) physically 指身體上，與批判思考無關。\n❌ (B) globally 指全球性地，無法修飾 sharp。\n❌ (D) locally 指在當地，語意不合。\n📚 出處：副詞搭配—keep you mentally sharp（保持頭腦敏銳）。",
+   "psg": "Chess has been played for more than 1500 years. 41 being fun and challenging, the ancient game of strategy also offers a wide range of benefits. To begin with, it is an excellent exercise for the brain. It keeps you 42 sharp and alert since playing chess requires a great deal of critical thinking and problem-solving skills. Also, it helps improve concentration. With so many pieces on a board and possibilities at each move, the game 43 full attention from players. The requirement helps you gain focus on multiple things at the same time. Patience is another quality that can be developed through playing chess. Chess is 44 a slow-paced game. You take time to consider your options before you move. So you can play your best move and prevent mistakes. Last, chess increases 45 . To come up with unique and original winning strategies, you need to use your imagination and think outside the box."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "avoids",
+    "tracks",
+    "appoints",
+    "demands"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/115060_442_0204_43.webp",
-   "exp": "✅ (D) demand 意為「要求、需要」。棋盤上棋子眾多、每步變化萬千，因此這項遊戲「要求」棋手全神貫注；下一句以 The requirement（這項要求）回指，正是關鍵線索。\n❌ (A) avoids 避免，與下句的 requirement 矛盾。\n❌ (B) tracks 追蹤，語意不通。\n❌ (C) appoints 任命、指派，受詞應為人或職位。\n📚 出處：字彙—demand（要求）；由下句 The requirement 回指判斷。"
+   "exp": "✅ (D) demand 意為「要求、需要」。棋盤上棋子眾多、每步變化萬千，因此這項遊戲「要求」棋手全神貫注；下一句以 The requirement（這項要求）回指，正是關鍵線索。\n❌ (A) avoids 避免，與下句的 requirement 矛盾。\n❌ (B) tracks 追蹤，語意不通。\n❌ (C) appoints 任命、指派，受詞應為人或職位。\n📚 出處：字彙—demand（要求）；由下句 The requirement 回指判斷。",
+   "psg": "Chess has been played for more than 1500 years. 41 being fun and challenging, the ancient game of strategy also offers a wide range of benefits. To begin with, it is an excellent exercise for the brain. It keeps you 42 sharp and alert since playing chess requires a great deal of critical thinking and problem-solving skills. Also, it helps improve concentration. With so many pieces on a board and possibilities at each move, the game 43 full attention from players. The requirement helps you gain focus on multiple things at the same time. Patience is another quality that can be developed through playing chess. Chess is 44 a slow-paced game. You take time to consider your options before you move. So you can play your best move and prevent mistakes. Last, chess increases 45 . To come up with unique and original winning strategies, you need to use your imagination and think outside the box."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "in case",
+    "by its nature",
+    "in contrast",
+    "by no means"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/115060_442_0204_44.webp",
-   "exp": "✅ (B) by its nature 意為「就其本質而言」。西洋棋本質上就是節奏緩慢的遊戲，所以棋手有時間在落子前仔細考慮，與下文語意一致。\n❌ (A) in case 表「以防萬一」，須引導子句或搭配 of，語意不合。\n❌ (C) in contrast 表對比，但前後文並未進行比較。\n❌ (D) by no means 表「絕非」，會否定「節奏緩慢」，與下句「你有時間慢慢考慮」自相矛盾。\n📚 出處：片語—by its nature（本質上）。"
+   "exp": "✅ (B) by its nature 意為「就其本質而言」。西洋棋本質上就是節奏緩慢的遊戲，所以棋手有時間在落子前仔細考慮，與下文語意一致。\n❌ (A) in case 表「以防萬一」，須引導子句或搭配 of，語意不合。\n❌ (C) in contrast 表對比，但前後文並未進行比較。\n❌ (D) by no means 表「絕非」，會否定「節奏緩慢」，與下句「你有時間慢慢考慮」自相矛盾。\n📚 出處：片語—by its nature（本質上）。",
+   "psg": "Chess has been played for more than 1500 years. 41 being fun and challenging, the ancient game of strategy also offers a wide range of benefits. To begin with, it is an excellent exercise for the brain. It keeps you 42 sharp and alert since playing chess requires a great deal of critical thinking and problem-solving skills. Also, it helps improve concentration. With so many pieces on a board and possibilities at each move, the game 43 full attention from players. The requirement helps you gain focus on multiple things at the same time. Patience is another quality that can be developed through playing chess. Chess is 44 a slow-paced game. You take time to consider your options before you move. So you can play your best move and prevent mistakes. Last, chess increases 45 . To come up with unique and original winning strategies, you need to use your imagination and think outside the box."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "creativity",
+    "dependence",
+    "sympathy",
+    "empathy"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/115060_442_0204_45.webp",
-   "exp": "✅ (A) 空格後說要想出獨特而原創的致勝策略，必須運用想像力、跳脫框架思考，故西洋棋所提升的是 creativity（創造力）。\n❌ (B) dependence 依賴，與獨立思考的敘述相反。\n❌ (C) sympathy 同情，與策略發想無關。\n❌ (D) empathy 同理心，文中並未談到體會他人感受。\n📚 出處：字彙—creativity；由 unique、original、imagination、think outside the box 推斷。"
+   "exp": "✅ (A) 空格後說要想出獨特而原創的致勝策略，必須運用想像力、跳脫框架思考，故西洋棋所提升的是 creativity（創造力）。\n❌ (B) dependence 依賴，與獨立思考的敘述相反。\n❌ (C) sympathy 同情，與策略發想無關。\n❌ (D) empathy 同理心，文中並未談到體會他人感受。\n📚 出處：字彙—creativity；由 unique、original、imagination、think outside the box 推斷。",
+   "psg": "Chess has been played for more than 1500 years. 41 being fun and challenging, the ancient game of strategy also offers a wide range of benefits. To begin with, it is an excellent exercise for the brain. It keeps you 42 sharp and alert since playing chess requires a great deal of critical thinking and problem-solving skills. Also, it helps improve concentration. With so many pieces on a board and possibilities at each move, the game 43 full attention from players. The requirement helps you gain focus on multiple things at the same time. Patience is another quality that can be developed through playing chess. Chess is 44 a slow-paced game. You take time to consider your options before you move. So you can play your best move and prevent mistakes. Last, chess increases 45 . To come up with unique and original winning strategies, you need to use your imagination and think outside the box."
   },
   {
    "n": 46,
@@ -667,7 +662,8 @@ window.APP_EXAM_PAPERS['pol-115-1-c025'] = {
     "Technology is improving and people want fast and eco-friendly travel options."
    ],
    "a": 3,
-   "exp": "✅ (D) 第一段末句明言：這種新的移動方式愈來愈受歡迎，是因為科技日益進步，且人們想要快速又環保的交通方式，與本選項完全相符。\n❌ (A) 第二段指出這類飛行器不像一般飛機需要長跑道，與「必須有長跑道」相反。\n❌ (B) 文中強調能快速把人載到目的地（really quickly），並非速度極慢。\n❌ (C) 文中說它們不太製造污染、對環境較友善，並未說比汽車與公車加總污染更多。\n📚 出處：閱讀測驗—第一段細節理解。"
+   "exp": "✅ (D) 第一段末句明言：這種新的移動方式愈來愈受歡迎，是因為科技日益進步，且人們想要快速又環保的交通方式，與本選項完全相符。\n❌ (A) 第二段指出這類飛行器不像一般飛機需要長跑道，與「必須有長跑道」相反。\n❌ (B) 文中強調能快速把人載到目的地（really quickly），並非速度極慢。\n❌ (C) 文中說它們不太製造污染、對環境較友善，並未說比汽車與公車加總污染更多。\n📚 出處：閱讀測驗—第一段細節理解。",
+   "psg": "Urban air mobility is like a big change in how we move around crowded cities. Instead of just cars and buses, we are talking about flying taxis and other cool ways to get around in the air. This new way of traveling is becoming more popular because technology is getting better, and people want ways to travel that are fast and good for the environment. Basically, urban air mobility uses small electric planes that can take off and land vertically. Unlike regular planes that need long runways, these planes are small and quiet, which is great for cities. One big reason why people are excited about urban air mobility is because it can help ease traffic jams and reduce pollution in cities. These flying planes can skip all the traffic on the ground and take people where they need to go really quickly. Plus, they do not make much pollution, so they are better for the environment. Urban air mobility is not just about moving people around—it could also change how cities are built and planned. By adding flying transportation to cities, we can make it easier for people to get around, especially in places where there are not many options for getting around on the ground. Flying planes could be used for lots of things, like helping in emergencies, delivering packages, or moving things around the city. They are pretty versatile and can be useful in all sorts of situations. But there are some challenges to making urban air mobility a reality. We need rules and plans for how these planes can fly safely in cities, and we need to make sure there are places for them to take off and land. In the end, urban air mobility could change how we travel in cities, making it faster, cleaner, and easier to get around. Even though there is still work to do, it seems like flying taxis could be part of our everyday lives sooner than we think."
   },
   {
    "n": 47,
@@ -681,7 +677,8 @@ window.APP_EXAM_PAPERS['pol-115-1-c025'] = {
     "The development of urban air mobility contribute significantly to pollution in cities."
    ],
    "a": 1,
-   "exp": "✅ (B) 第三段開頭指出都市空中運輸不只是載人移動，還可能改變城市的興建與規劃方式（change how cities are built and planned），故可推論它有改變都市建設與規劃的潛力。\n❌ (A) 文中說這些飛行器可略過地面交通，並非主要仰賴傳統地面運輸。\n❌ (C) 文中明言使用的是可垂直起降的小型電動飛機，而非大型商用客機。\n❌ (D) 文中強調可減少城市污染，與本選項相反。\n📚 出處：閱讀測驗—第三段推論題。"
+   "exp": "✅ (B) 第三段開頭指出都市空中運輸不只是載人移動，還可能改變城市的興建與規劃方式（change how cities are built and planned），故可推論它有改變都市建設與規劃的潛力。\n❌ (A) 文中說這些飛行器可略過地面交通，並非主要仰賴傳統地面運輸。\n❌ (C) 文中明言使用的是可垂直起降的小型電動飛機，而非大型商用客機。\n❌ (D) 文中強調可減少城市污染，與本選項相反。\n📚 出處：閱讀測驗—第三段推論題。",
+   "psg": "Urban air mobility is like a big change in how we move around crowded cities. Instead of just cars and buses, we are talking about flying taxis and other cool ways to get around in the air. This new way of traveling is becoming more popular because technology is getting better, and people want ways to travel that are fast and good for the environment. Basically, urban air mobility uses small electric planes that can take off and land vertically. Unlike regular planes that need long runways, these planes are small and quiet, which is great for cities. One big reason why people are excited about urban air mobility is because it can help ease traffic jams and reduce pollution in cities. These flying planes can skip all the traffic on the ground and take people where they need to go really quickly. Plus, they do not make much pollution, so they are better for the environment. Urban air mobility is not just about moving people around—it could also change how cities are built and planned. By adding flying transportation to cities, we can make it easier for people to get around, especially in places where there are not many options for getting around on the ground. Flying planes could be used for lots of things, like helping in emergencies, delivering packages, or moving things around the city. They are pretty versatile and can be useful in all sorts of situations. But there are some challenges to making urban air mobility a reality. We need rules and plans for how these planes can fly safely in cities, and we need to make sure there are places for them to take off and land. In the end, urban air mobility could change how we travel in cities, making it faster, cleaner, and easier to get around. Even though there is still work to do, it seems like flying taxis could be part of our everyday lives sooner than we think."
   },
   {
    "n": 48,
@@ -695,7 +692,8 @@ window.APP_EXAM_PAPERS['pol-115-1-c025'] = {
     "Uncertain."
    ],
    "a": 1,
-   "exp": "✅ (B) versatile 意為「多功能的、用途廣泛的」。緊接的 and can be useful in all sorts of situations（在各種情況下都派得上用場）即為線索，與 flexible（靈活多變的）最接近。\n❌ (A) Difficult 困難的，與「各種情況都有用」無關。\n❌ (C) Likely 可能的，詞義與上下文不符。\n❌ (D) Uncertain 不確定的，反而帶負面語氣，與文中肯定的語調相反。\n📚 出處：閱讀測驗—字義推斷題；versatile ≈ flexible。"
+   "exp": "✅ (B) versatile 意為「多功能的、用途廣泛的」。緊接的 and can be useful in all sorts of situations（在各種情況下都派得上用場）即為線索，與 flexible（靈活多變的）最接近。\n❌ (A) Difficult 困難的，與「各種情況都有用」無關。\n❌ (C) Likely 可能的，詞義與上下文不符。\n❌ (D) Uncertain 不確定的，反而帶負面語氣，與文中肯定的語調相反。\n📚 出處：閱讀測驗—字義推斷題；versatile ≈ flexible。",
+   "psg": "Urban air mobility is like a big change in how we move around crowded cities. Instead of just cars and buses, we are talking about flying taxis and other cool ways to get around in the air. This new way of traveling is becoming more popular because technology is getting better, and people want ways to travel that are fast and good for the environment. Basically, urban air mobility uses small electric planes that can take off and land vertically. Unlike regular planes that need long runways, these planes are small and quiet, which is great for cities. One big reason why people are excited about urban air mobility is because it can help ease traffic jams and reduce pollution in cities. These flying planes can skip all the traffic on the ground and take people where they need to go really quickly. Plus, they do not make much pollution, so they are better for the environment. Urban air mobility is not just about moving people around—it could also change how cities are built and planned. By adding flying transportation to cities, we can make it easier for people to get around, especially in places where there are not many options for getting around on the ground. Flying planes could be used for lots of things, like helping in emergencies, delivering packages, or moving things around the city. They are pretty versatile and can be useful in all sorts of situations. But there are some challenges to making urban air mobility a reality. We need rules and plans for how these planes can fly safely in cities, and we need to make sure there are places for them to take off and land. In the end, urban air mobility could change how we travel in cities, making it faster, cleaner, and easier to get around. Even though there is still work to do, it seems like flying taxis could be part of our everyday lives sooner than we think."
   },
   {
    "n": 49,
@@ -709,7 +707,8 @@ window.APP_EXAM_PAPERS['pol-115-1-c025'] = {
     "Upbeat."
    ],
    "a": 3,
-   "exp": "✅ (D) 末段雖先提到仍有法規與起降場地等挑戰，但收尾說它能讓城市交通更快、更乾淨、更便利，且飛行計程車成為日常的時間可能比想像中更早，語調是樂觀正面的（upbeat）。\n❌ (A) Pessimistic 悲觀，與「sooner than we think」的期待語氣不符。\n❌ (B) Ironic 反諷，文中並無表裡不一的語氣。\n❌ (C) Humorous 幽默，全文為說明性文字，無詼諧成分。\n📚 出處：閱讀測驗—語氣（tone）判斷題；末段結語。"
+   "exp": "✅ (D) 末段雖先提到仍有法規與起降場地等挑戰，但收尾說它能讓城市交通更快、更乾淨、更便利，且飛行計程車成為日常的時間可能比想像中更早，語調是樂觀正面的（upbeat）。\n❌ (A) Pessimistic 悲觀，與「sooner than we think」的期待語氣不符。\n❌ (B) Ironic 反諷，文中並無表裡不一的語氣。\n❌ (C) Humorous 幽默，全文為說明性文字，無詼諧成分。\n📚 出處：閱讀測驗—語氣（tone）判斷題；末段結語。",
+   "psg": "Urban air mobility is like a big change in how we move around crowded cities. Instead of just cars and buses, we are talking about flying taxis and other cool ways to get around in the air. This new way of traveling is becoming more popular because technology is getting better, and people want ways to travel that are fast and good for the environment. Basically, urban air mobility uses small electric planes that can take off and land vertically. Unlike regular planes that need long runways, these planes are small and quiet, which is great for cities. One big reason why people are excited about urban air mobility is because it can help ease traffic jams and reduce pollution in cities. These flying planes can skip all the traffic on the ground and take people where they need to go really quickly. Plus, they do not make much pollution, so they are better for the environment. Urban air mobility is not just about moving people around—it could also change how cities are built and planned. By adding flying transportation to cities, we can make it easier for people to get around, especially in places where there are not many options for getting around on the ground. Flying planes could be used for lots of things, like helping in emergencies, delivering packages, or moving things around the city. They are pretty versatile and can be useful in all sorts of situations. But there are some challenges to making urban air mobility a reality. We need rules and plans for how these planes can fly safely in cities, and we need to make sure there are places for them to take off and land. In the end, urban air mobility could change how we travel in cities, making it faster, cleaner, and easier to get around. Even though there is still work to do, it seems like flying taxis could be part of our everyday lives sooner than we think."
   },
   {
    "n": 50,
@@ -723,7 +722,8 @@ window.APP_EXAM_PAPERS['pol-115-1-c025'] = {
     "To criticize the inefficiencies of urban transportation systems."
    ],
    "a": 1,
-   "exp": "✅ (B) 全文依序介紹都市空中運輸的定義、運作方式、紓解壅塞與減少污染的好處、對城市規劃的影響，最後談挑戰與前景，主旨在討論都市空中運輸的優點與發展潛力。\n❌ (A) 提到地面交通壅塞只是對照用的背景，非文章重心。\n❌ (C) 文中未呼籲讀者投資相關計畫，僅客觀說明。\n❌ (D) 文章並未以批評都市運輸系統效率不彰為主要目的。\n📚 出處：閱讀測驗—主旨題。"
+   "exp": "✅ (B) 全文依序介紹都市空中運輸的定義、運作方式、紓解壅塞與減少污染的好處、對城市規劃的影響，最後談挑戰與前景，主旨在討論都市空中運輸的優點與發展潛力。\n❌ (A) 提到地面交通壅塞只是對照用的背景，非文章重心。\n❌ (C) 文中未呼籲讀者投資相關計畫，僅客觀說明。\n❌ (D) 文章並未以批評都市運輸系統效率不彰為主要目的。\n📚 出處：閱讀測驗—主旨題。",
+   "psg": "Urban air mobility is like a big change in how we move around crowded cities. Instead of just cars and buses, we are talking about flying taxis and other cool ways to get around in the air. This new way of traveling is becoming more popular because technology is getting better, and people want ways to travel that are fast and good for the environment. Basically, urban air mobility uses small electric planes that can take off and land vertically. Unlike regular planes that need long runways, these planes are small and quiet, which is great for cities. One big reason why people are excited about urban air mobility is because it can help ease traffic jams and reduce pollution in cities. These flying planes can skip all the traffic on the ground and take people where they need to go really quickly. Plus, they do not make much pollution, so they are better for the environment. Urban air mobility is not just about moving people around—it could also change how cities are built and planned. By adding flying transportation to cities, we can make it easier for people to get around, especially in places where there are not many options for getting around on the ground. Flying planes could be used for lots of things, like helping in emergencies, delivering packages, or moving things around the city. They are pretty versatile and can be useful in all sorts of situations. But there are some challenges to making urban air mobility a reality. We need rules and plans for how these planes can fly safely in cities, and we need to make sure there are places for them to take off and land. In the end, urban air mobility could change how we travel in cities, making it faster, cleaner, and easier to get around. Even though there is still work to do, it seems like flying taxis could be part of our everyday lives sooner than we think."
   }
  ]
 };

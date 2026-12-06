@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['jud-112-1-juda003'] = {
     "compliance",
     "contentment",
     "resilience",
-    "complacency請依下文回答第 21 題至第 25 題What is statistical analysis? It is the science of collecting, exploring and presenting large amounts of"
+    "complacency"
    ],
    "a": 2,
    "exp": "✅ (C) resilience 是「韌性、恢復力」。Sarah 面對重重挑戰與挫折仍堅定不懈，展現的正是逆境中的韌性。\n❌ (A) compliance 是「順從、遵守」，與面對逆境堅持不懈無關。\n❌ (B) contentment 是「知足、滿足」，不是描述面對困境的反應。\n❌ (D) complacency 是「自滿、安於現狀」，與堅持奮鬥的意涵相反。\n📚 出處：英文字彙—名詞辨析（resilience 韌性、complacency 自滿）"
@@ -299,76 +299,71 @@ window.APP_EXAM_PAPERS['jud-112-1-juda003'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 21 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "underlie",
+    "underlying",
+    "underlied",
+    "underlined"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/112130_401_0204_21.webp"
+   "psg": "What is statistical analysis? It is the science of collecting, exploring and presenting large amounts of data to discover 21 patterns and trends. Statistics are applied every day-- in research, industry and government -- to become more scientific about decisions that need to be made. For example: (i) Manufacturers use statistics to 22 quality into beautiful fabrics, to bring lift to the airline industry and to help guitarists make beautiful music. (ii) Researchers keep children 23 by using statistics to analyze data from the production of viral vaccines, which ensures safety. (iii) Communication companies use statistics to optimize network resources, improve service and reduce customer churn by gaining greater insight into subscriber requirements. (iv) Government agencies around the world 24 on statistics for a clear understanding of their countries, their businesses and their people. Look around you. 25 the tube of toothpaste in your bathroom to the planes flying overhead, you see hundreds of products and processes every day that have been improved through the use of statistics."
   },
   {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 22 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "separate",
+    "weave",
+    "decompose",
+    "analyze"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/112130_401_0204_22.webp"
+   "psg": "What is statistical analysis? It is the science of collecting, exploring and presenting large amounts of data to discover 21 patterns and trends. Statistics are applied every day-- in research, industry and government -- to become more scientific about decisions that need to be made. For example: (i) Manufacturers use statistics to 22 quality into beautiful fabrics, to bring lift to the airline industry and to help guitarists make beautiful music. (ii) Researchers keep children 23 by using statistics to analyze data from the production of viral vaccines, which ensures safety. (iii) Communication companies use statistics to optimize network resources, improve service and reduce customer churn by gaining greater insight into subscriber requirements. (iv) Government agencies around the world 24 on statistics for a clear understanding of their countries, their businesses and their people. Look around you. 25 the tube of toothpaste in your bathroom to the planes flying overhead, you see hundreds of products and processes every day that have been improved through the use of statistics."
   },
   {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 23 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "health",
+    "healthy",
+    "from health",
+    "from being healthy"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/112130_401_0204_23.webp"
+   "psg": "What is statistical analysis? It is the science of collecting, exploring and presenting large amounts of data to discover 21 patterns and trends. Statistics are applied every day-- in research, industry and government -- to become more scientific about decisions that need to be made. For example: (i) Manufacturers use statistics to 22 quality into beautiful fabrics, to bring lift to the airline industry and to help guitarists make beautiful music. (ii) Researchers keep children 23 by using statistics to analyze data from the production of viral vaccines, which ensures safety. (iii) Communication companies use statistics to optimize network resources, improve service and reduce customer churn by gaining greater insight into subscriber requirements. (iv) Government agencies around the world 24 on statistics for a clear understanding of their countries, their businesses and their people. Look around you. 25 the tube of toothpaste in your bathroom to the planes flying overhead, you see hundreds of products and processes every day that have been improved through the use of statistics."
   },
   {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 24 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "hang",
+    "keep",
+    "rely",
+    "put"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/112130_401_0204_24.webp"
+   "psg": "What is statistical analysis? It is the science of collecting, exploring and presenting large amounts of data to discover 21 patterns and trends. Statistics are applied every day-- in research, industry and government -- to become more scientific about decisions that need to be made. For example: (i) Manufacturers use statistics to 22 quality into beautiful fabrics, to bring lift to the airline industry and to help guitarists make beautiful music. (ii) Researchers keep children 23 by using statistics to analyze data from the production of viral vaccines, which ensures safety. (iii) Communication companies use statistics to optimize network resources, improve service and reduce customer churn by gaining greater insight into subscriber requirements. (iv) Government agencies around the world 24 on statistics for a clear understanding of their countries, their businesses and their people. Look around you. 25 the tube of toothpaste in your bathroom to the planes flying overhead, you see hundreds of products and processes every day that have been improved through the use of statistics."
   },
   {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 25 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "By",
+    "From",
+    "Into",
+    "With"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/112130_401_0204_25.webp"
+   "psg": "What is statistical analysis? It is the science of collecting, exploring and presenting large amounts of data to discover 21 patterns and trends. Statistics are applied every day-- in research, industry and government -- to become more scientific about decisions that need to be made. For example: (i) Manufacturers use statistics to 22 quality into beautiful fabrics, to bring lift to the airline industry and to help guitarists make beautiful music. (ii) Researchers keep children 23 by using statistics to analyze data from the production of viral vaccines, which ensures safety. (iii) Communication companies use statistics to optimize network resources, improve service and reduce customer churn by gaining greater insight into subscriber requirements. (iv) Government agencies around the world 24 on statistics for a clear understanding of their countries, their businesses and their people. Look around you. 25 the tube of toothpaste in your bathroom to the planes flying overhead, you see hundreds of products and processes every day that have been improved through the use of statistics."
   },
   {
    "n": 26,

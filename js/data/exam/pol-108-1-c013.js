@@ -500,7 +500,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c013'] = {
     "ignited",
     "kindled",
     "distinguished",
-    "extinguished請依下文回答第 36 題至第 40 題A forest fire in southwestern China turned deadly over the weekend when winds changed unexpectedly, trapping"
+    "extinguished"
    ],
    "a": 3,
    "exp": "✅ (D) extinguished（撲滅、熄滅）。指大火被徹底撲滅之際，各界已承諾捐款數億歐元投入大教堂重建（指巴黎聖母院大火事件）。\n❌ (A) ignited（點燃、發火），指火災起火之初，與後文完成承諾募款之時態與語意不符。\n❌ (B) kindled（生火、燃點），指引燃火苗，不合救災撲滅之情境。\n❌ (C) distinguished（區分、辨識；傑出的），與滅火動詞 extinguish 拼寫相似但字義迥異。\n📚 出處：消防警察專業英文—火災搶救與撲滅（Fire Extinguishment）。"
@@ -509,81 +509,76 @@ window.APP_EXAM_PAPERS['pol-108-1-c013'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 36 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "escape",
+    "inhale",
+    "hike",
+    "panic"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/108070_602_0209_36.webp",
-   "exp": "✅ (A) escape（逃生、逃脫）。前文提到風向突變導致人員受困（trapping firefighters），因此是指未能成功逃生（could not escape）的 30 人遺體在週一被尋獲。\n❌ (B) inhale（吸入），如吸入濃煙，無法與未能逃脫之情境搭配。\n❌ (C) hike（徒步旅行、遠足），指休閒健行，不符合火場受困緊急逃生之語境。\n❌ (D) panic（恐慌），為情緒反應，在句意中未能逃生才符合導致罹難之因果邏輯。\n📚 出處：消防警察專業英文—克漏字填空（森林火災搶救）。"
+   "exp": "✅ (A) escape（逃生、逃脫）。前文提到風向突變導致人員受困（trapping firefighters），因此是指未能成功逃生（could not escape）的 30 人遺體在週一被尋獲。\n❌ (B) inhale（吸入），如吸入濃煙，無法與未能逃脫之情境搭配。\n❌ (C) hike（徒步旅行、遠足），指休閒健行，不符合火場受困緊急逃生之語境。\n❌ (D) panic（恐慌），為情緒反應，在句意中未能逃生才符合導致罹難之因果邏輯。\n📚 出處：消防警察專業英文—克漏字填空（森林火災搶救）。",
+   "psg": "A forest fire in southwestern China turned deadly over the weekend when winds changed unexpectedly, trapping firefighters and local officials. The bodies of 30 people who could not 36 were found on Monday, officials announced, even as the fire continued to burn out of control. 37 those who died were the chief of a regional forestry bureau in Sichuan Province, and his deputy, the state media reported. The officials had traveled to the scene of the fire, which broke out on Saturday in a remote location at 38 nearing 13,000 feet, and they had not been heard from 39 . “A huge 40 was formed in an instant,” the Ministry of Emergency Management said in a statement announcing the deaths. The death toll appeared to be the largest for firefighters in China since a devastating blaze at a chemical plant in Tianjin killed more than 100 in 2015."
   },
   {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Among",
+    "Beside",
+    "Since",
+    "Until"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/108070_602_0209_37.webp",
-   "exp": "✅ (A) Among（在…之中）。「Among those who died were...」為介系詞片語置於句首之倒裝句，意為「在死者之中包含了四川當地林業局局長與副局長」。\n❌ (B) Beside（在…旁邊），表示空間方位在側，不能表達「在群體成員之中」之意思。\n❌ (C) Since（自從、因為），引導時間起點或原因，置於此處無法構成倒裝結構。\n❌ (D) Until（直到…為止），表示時間終點，無法接名詞片語構成此句型。\n📚 出處：消防警察專業英文—克漏字填空（介系詞與倒裝句型）。"
+   "exp": "✅ (A) Among（在…之中）。「Among those who died were...」為介系詞片語置於句首之倒裝句，意為「在死者之中包含了四川當地林業局局長與副局長」。\n❌ (B) Beside（在…旁邊），表示空間方位在側，不能表達「在群體成員之中」之意思。\n❌ (C) Since（自從、因為），引導時間起點或原因，置於此處無法構成倒裝結構。\n❌ (D) Until（直到…為止），表示時間終點，無法接名詞片語構成此句型。\n📚 出處：消防警察專業英文—克漏字填空（介系詞與倒裝句型）。",
+   "psg": "A forest fire in southwestern China turned deadly over the weekend when winds changed unexpectedly, trapping firefighters and local officials. The bodies of 30 people who could not 36 were found on Monday, officials announced, even as the fire continued to burn out of control. 37 those who died were the chief of a regional forestry bureau in Sichuan Province, and his deputy, the state media reported. The officials had traveled to the scene of the fire, which broke out on Saturday in a remote location at 38 nearing 13,000 feet, and they had not been heard from 39 . “A huge 40 was formed in an instant,” the Ministry of Emergency Management said in a statement announcing the deaths. The death toll appeared to be the largest for firefighters in China since a devastating blaze at a chemical plant in Tianjin killed more than 100 in 2015."
   },
   {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "altitudes",
+    "attitudes",
+    "landslides",
+    "longitudes"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/108070_602_0209_38.webp",
-   "exp": "✅ (A) altitudes（海拔、高度）。後方接有數值「nearing 13,000 feet」（接近 13,000 英尺），指火災發生於偏遠高海拔山區，應選 altitudes。\n❌ (B) attitudes（態度），指人的看法態度，與高度英尺數值完全無關。\n❌ (C) landslides（山崩、土石流），為地質災害名稱，不能直接接英尺數值表示高度。\n❌ (D) longitudes（經度），指地球經度度數，非指山區垂直高度。\n📚 出處：消防警察專業英文—克漏字填空（火場地形環境字彙）。"
+   "exp": "✅ (A) altitudes（海拔、高度）。後方接有數值「nearing 13,000 feet」（接近 13,000 英尺），指火災發生於偏遠高海拔山區，應選 altitudes。\n❌ (B) attitudes（態度），指人的看法態度，與高度英尺數值完全無關。\n❌ (C) landslides（山崩、土石流），為地質災害名稱，不能直接接英尺數值表示高度。\n❌ (D) longitudes（經度），指地球經度度數，非指山區垂直高度。\n📚 出處：消防警察專業英文—克漏字填空（火場地形環境字彙）。",
+   "psg": "A forest fire in southwestern China turned deadly over the weekend when winds changed unexpectedly, trapping firefighters and local officials. The bodies of 30 people who could not 36 were found on Monday, officials announced, even as the fire continued to burn out of control. 37 those who died were the chief of a regional forestry bureau in Sichuan Province, and his deputy, the state media reported. The officials had traveled to the scene of the fire, which broke out on Saturday in a remote location at 38 nearing 13,000 feet, and they had not been heard from 39 . “A huge 40 was formed in an instant,” the Ministry of Emergency Management said in a statement announcing the deaths. The death toll appeared to be the largest for firefighters in China since a devastating blaze at a chemical plant in Tianjin killed more than 100 in 2015."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "about",
+    "past",
+    "since",
+    "within"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/108070_602_0209_39.webp",
-   "exp": "✅ (C) since（自從那時起、此後）。此處 since 作副詞使用置於句尾，搭配過去完成式「had not been heard from since」，表示自週六大火爆發後即失去聯繫。\n❌ (A) about（大約、關於），置於句尾語意不完整且無法搭配完成式表達時間起點。\n❌ (B) past（過去的），置於句末與動詞片語 heard from 無法構成正確文法。\n❌ (D) within（在…之內），為介系詞，不能單獨置於句末作時間副詞。\n📚 出處：消防警察專業英文—克漏字填空（副詞時態用法）。"
+   "exp": "✅ (C) since（自從那時起、此後）。此處 since 作副詞使用置於句尾，搭配過去完成式「had not been heard from since」，表示自週六大火爆發後即失去聯繫。\n❌ (A) about（大約、關於），置於句尾語意不完整且無法搭配完成式表達時間起點。\n❌ (B) past（過去的），置於句末與動詞片語 heard from 無法構成正確文法。\n❌ (D) within（在…之內），為介系詞，不能單獨置於句末作時間副詞。\n📚 出處：消防警察專業英文—克漏字填空（副詞時態用法）。",
+   "psg": "A forest fire in southwestern China turned deadly over the weekend when winds changed unexpectedly, trapping firefighters and local officials. The bodies of 30 people who could not 36 were found on Monday, officials announced, even as the fire continued to burn out of control. 37 those who died were the chief of a regional forestry bureau in Sichuan Province, and his deputy, the state media reported. The officials had traveled to the scene of the fire, which broke out on Saturday in a remote location at 38 nearing 13,000 feet, and they had not been heard from 39 . “A huge 40 was formed in an instant,” the Ministry of Emergency Management said in a statement announcing the deaths. The death toll appeared to be the largest for firefighters in China since a devastating blaze at a chemical plant in Tianjin killed more than 100 in 2015."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "fireball",
+    "firecracker",
+    "fireman",
+    "fireplace"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/108070_602_0209_40.webp",
-   "exp": "✅ (A) fireball（火球）。森林火災風向突變產生劇烈爆燃現象時，瞬間形成巨大火球（huge fireball）吞噬周遭受困之搜救人員。\n❌ (B) firecracker（鞭炮、爆竹），指小型節慶煙火玩具，不可能形容森林大火爆燃現象。\n❌ (C) fireman（消防員），人不可能「在瞬間被形成」（was formed in an instant）。\n❌ (D) fireplace（壁爐），指室內取暖爐灶，與野外山林大火情境不符。\n📚 出處：消防警察專業英文—克漏字填空（火災現象詞彙）。"
+   "exp": "✅ (A) fireball（火球）。森林火災風向突變產生劇烈爆燃現象時，瞬間形成巨大火球（huge fireball）吞噬周遭受困之搜救人員。\n❌ (B) firecracker（鞭炮、爆竹），指小型節慶煙火玩具，不可能形容森林大火爆燃現象。\n❌ (C) fireman（消防員），人不可能「在瞬間被形成」（was formed in an instant）。\n❌ (D) fireplace（壁爐），指室內取暖爐灶，與野外山林大火情境不符。\n📚 出處：消防警察專業英文—克漏字填空（火災現象詞彙）。",
+   "psg": "A forest fire in southwestern China turned deadly over the weekend when winds changed unexpectedly, trapping firefighters and local officials. The bodies of 30 people who could not 36 were found on Monday, officials announced, even as the fire continued to burn out of control. 37 those who died were the chief of a regional forestry bureau in Sichuan Province, and his deputy, the state media reported. The officials had traveled to the scene of the fire, which broke out on Saturday in a remote location at 38 nearing 13,000 feet, and they had not been heard from 39 . “A huge 40 was formed in an instant,” the Ministry of Emergency Management said in a statement announcing the deaths. The death toll appeared to be the largest for firefighters in China since a devastating blaze at a chemical plant in Tianjin killed more than 100 in 2015."
   },
   {
    "n": 41,

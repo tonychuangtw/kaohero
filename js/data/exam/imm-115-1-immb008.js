@@ -149,7 +149,7 @@ window.APP_EXAM_PAPERS['imm-115-1-immb008'] = {
     "regulating",
     "hijacking",
     "stalking",
-    "trafficking請依下文回答第 11 題至第 15 題Artificial intelligence and digital surveillance technologies are increasingly central to the global"
+    "trafficking"
    ],
    "a": 3,
    "exp": "✅ (D) 「drug trafficking」指非法販運毒品，符合題幹所述的跨國組織犯罪活動。\n❌ (A) 「regulating」指監管，藥品監管屬於管理活動。\n❌ (B) 「hijacking」指劫持交通工具等，無法表示毒品販運。\n❌ (C) 「stalking」指持續跟蹤、騷擾他人，通常以人為對象。\n📚 出處：英語犯罪詞彙與固定搭配「drug trafficking」"
@@ -158,80 +158,75 @@ window.APP_EXAM_PAPERS['imm-115-1-immb008'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 11 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "drag",
+    "reform",
+    "shape",
+    "broil"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/115060_706_0217_11.webp",
-   "exp": "✅ (C) 「shape」作動詞指塑造。「shape how…」表示這些系統影響各國與國際組織如何界定、監測及管控人口流動。\n❌ (A) 「drag」指拖拉，與影響治理方式的語意不合。\n❌ (B) 「reform」指改革，通常含有改正弊端之意，本文只說明科技的影響。\n❌ (D) 「broil」指以高溫炙烤，與移民治理無關。\n📚 出處：英語動詞「shape」的抽象義與「how」子句"
+   "exp": "✅ (C) 「shape」作動詞指塑造。「shape how…」表示這些系統影響各國與國際組織如何界定、監測及管控人口流動。\n❌ (A) 「drag」指拖拉，與影響治理方式的語意不合。\n❌ (B) 「reform」指改革，通常含有改正弊端之意，本文只說明科技的影響。\n❌ (D) 「broil」指以高溫炙烤，與移民治理無關。\n📚 出處：英語動詞「shape」的抽象義與「how」子句",
+   "psg": "Artificial intelligence and digital surveillance technologies are increasingly central to the global management of mixed migration. From biometric registration in refugee camps to algorithmic risk scoring at border crossings, these systems 11 how states and international organizations define, monitor, and control human mobility. In times of geopolitical turbulence, governments are turning to AI to make populations on the move more legible and 12 , relying on data-driven and technical solutions to 13 so-called migration crises. Yet this growing reliance on digital border governance raises urgent questions about transparency, reliability, and the human rights implications of these largely 14 , high-risk technologies. Moreover, such technologies are deeply embedded within power structures that perpetuate structural inequalities, systemic racism, and social 15 ."
   },
   {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 12 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "manageable",
+    "disputable",
+    "superficial",
+    "retainable"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/115060_706_0217_12.webp",
-   "exp": "✅ (A) 「manageable」指易於管理的，與「legible」並列，表示政府希望藉由人工智慧讓流動人口更容易辨識與管理。\n❌ (B) 「disputable」指可爭辯的，通常形容說法或主張。\n❌ (C) 「superficial」指表面的、膚淺的，與人口管理的目的無關。\n❌ (D) 「retainable」指可保留的，題文未說政府希望留住移民。\n📚 出處：英語使役句型「make＋受詞＋形容詞」與並列結構"
+   "exp": "✅ (A) 「manageable」指易於管理的，與「legible」並列，表示政府希望藉由人工智慧讓流動人口更容易辨識與管理。\n❌ (B) 「disputable」指可爭辯的，通常形容說法或主張。\n❌ (C) 「superficial」指表面的、膚淺的，與人口管理的目的無關。\n❌ (D) 「retainable」指可保留的，題文未說政府希望留住移民。\n📚 出處：英語使役句型「make＋受詞＋形容詞」與並列結構",
+   "psg": "Artificial intelligence and digital surveillance technologies are increasingly central to the global management of mixed migration. From biometric registration in refugee camps to algorithmic risk scoring at border crossings, these systems 11 how states and international organizations define, monitor, and control human mobility. In times of geopolitical turbulence, governments are turning to AI to make populations on the move more legible and 12 , relying on data-driven and technical solutions to 13 so-called migration crises. Yet this growing reliance on digital border governance raises urgent questions about transparency, reliability, and the human rights implications of these largely 14 , high-risk technologies. Moreover, such technologies are deeply embedded within power structures that perpetuate structural inequalities, systemic racism, and social 15 ."
   },
   {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 13 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "obtain",
+    "address",
+    "confront",
+    "decline"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/115060_706_0217_13.webp"
+   "psg": "Artificial intelligence and digital surveillance technologies are increasingly central to the global management of mixed migration. From biometric registration in refugee camps to algorithmic risk scoring at border crossings, these systems 11 how states and international organizations define, monitor, and control human mobility. In times of geopolitical turbulence, governments are turning to AI to make populations on the move more legible and 12 , relying on data-driven and technical solutions to 13 so-called migration crises. Yet this growing reliance on digital border governance raises urgent questions about transparency, reliability, and the human rights implications of these largely 14 , high-risk technologies. Moreover, such technologies are deeply embedded within power structures that perpetuate structural inequalities, systemic racism, and social 15 ."
   },
   {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 14 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "hampered",
+    "dissolved",
+    "neglected",
+    "unregulated"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/115060_706_0217_14.webp",
-   "exp": "✅ (D) 「largely unregulated」指大多缺乏監管。高風險科技缺乏監管，呼應前文對透明度、可靠性及人權影響的疑慮。\n❌ (A) 「hampered」指運作受到阻礙，文中未提阻礙科技運作的因素。\n❌ (B) 「dissolved」指已溶解或解散，與科技正廣泛使用的情境不合。\n❌ (C) 「neglected」指遭忽視，未能點出監管是否充分的問題。\n📚 出處：英語科技治理詞彙「unregulated」與上下文推論"
+   "exp": "✅ (D) 「largely unregulated」指大多缺乏監管。高風險科技缺乏監管，呼應前文對透明度、可靠性及人權影響的疑慮。\n❌ (A) 「hampered」指運作受到阻礙，文中未提阻礙科技運作的因素。\n❌ (B) 「dissolved」指已溶解或解散，與科技正廣泛使用的情境不合。\n❌ (C) 「neglected」指遭忽視，未能點出監管是否充分的問題。\n📚 出處：英語科技治理詞彙「unregulated」與上下文推論",
+   "psg": "Artificial intelligence and digital surveillance technologies are increasingly central to the global management of mixed migration. From biometric registration in refugee camps to algorithmic risk scoring at border crossings, these systems 11 how states and international organizations define, monitor, and control human mobility. In times of geopolitical turbulence, governments are turning to AI to make populations on the move more legible and 12 , relying on data-driven and technical solutions to 13 so-called migration crises. Yet this growing reliance on digital border governance raises urgent questions about transparency, reliability, and the human rights implications of these largely 14 , high-risk technologies. Moreover, such technologies are deeply embedded within power structures that perpetuate structural inequalities, systemic racism, and social 15 ."
   },
   {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 15 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "exclusion",
+    "assumption",
+    "delusion",
+    "cohesion"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/115060_706_0217_15.webp",
-   "exp": "✅ (A) 「social exclusion」指社會排除，即某些群體被排除在社會參與之外，可與結構性不平等及系統性種族歧視並列。\n❌ (B) 「assumption」指假設，無法表達群體遭排斥的處境。\n❌ (C) 「delusion」指錯覺或妄想，與此處列舉的社會不公無關。\n❌ (D) 「cohesion」指凝聚力，與文中列舉的負面現象方向相反。\n📚 出處：英語社會議題詞彙「social exclusion」與並列語意"
+   "exp": "✅ (A) 「social exclusion」指社會排除，即某些群體被排除在社會參與之外，可與結構性不平等及系統性種族歧視並列。\n❌ (B) 「assumption」指假設，無法表達群體遭排斥的處境。\n❌ (C) 「delusion」指錯覺或妄想，與此處列舉的社會不公無關。\n❌ (D) 「cohesion」指凝聚力，與文中列舉的負面現象方向相反。\n📚 出處：英語社會議題詞彙「social exclusion」與並列語意",
+   "psg": "Artificial intelligence and digital surveillance technologies are increasingly central to the global management of mixed migration. From biometric registration in refugee camps to algorithmic risk scoring at border crossings, these systems 11 how states and international organizations define, monitor, and control human mobility. In times of geopolitical turbulence, governments are turning to AI to make populations on the move more legible and 12 , relying on data-driven and technical solutions to 13 so-called migration crises. Yet this growing reliance on digital border governance raises urgent questions about transparency, reliability, and the human rights implications of these largely 14 , high-risk technologies. Moreover, such technologies are deeply embedded within power structures that perpetuate structural inequalities, systemic racism, and social 15 ."
   },
   {
    "n": 16,

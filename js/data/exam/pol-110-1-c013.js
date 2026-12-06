@@ -664,81 +664,76 @@ window.APP_EXAM_PAPERS['pol-110-1-c013'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "flammable",
+    "combustible",
+    "fire-resistant",
+    "sound-proof"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/110070_602_0209_46.webp",
-   "exp": "✅ (C) fire-resistant clothing 意為「防火（耐火）衣」。本文描述消防員進入燃燒中的建築物，身上穿的是防火衣、消防靴、手套與頭盔等個人防護裝備，故填 fire-resistant。\n❌ (A) flammable 意為易燃的，穿易燃衣物進火場語意荒謬。\n❌ (B) combustible 意為可燃的，與防護目的相反。\n❌ (D) sound-proof 意為隔音的，消防衣的功能是隔熱防火而非隔音。\n📚 出處：個人防護裝備（PPE）；fire-resistant（耐火的）。"
+   "exp": "✅ (C) fire-resistant clothing 意為「防火（耐火）衣」。本文描述消防員進入燃燒中的建築物，身上穿的是防火衣、消防靴、手套與頭盔等個人防護裝備，故填 fire-resistant。\n❌ (A) flammable 意為易燃的，穿易燃衣物進火場語意荒謬。\n❌ (B) combustible 意為可燃的，與防護目的相反。\n❌ (D) sound-proof 意為隔音的，消防衣的功能是隔熱防火而非隔音。\n📚 出處：個人防護裝備（PPE）；fire-resistant（耐火的）。",
+   "psg": "A firefighter enters a burning building. In addition to his 46 clothing, boots, gloves and helmet, he also has a head-up-display (HUD), which presents key data in his field of vision. Moreover, his clothing is fitted with various sensors that feed the artificial intelligence that follows the firefighter with the firefighter’s position, temperature data, toxic gases and other 47 warnings. The artificial intelligence 48 the data, simultaneously collecting information from different sensors in the building and from databases with technical drawings of the structure. Based on all the data, the artificial intelligence sends instructions to the firefighter via his HUD, enabling him to 49 safely through the building. Moreover, if there is a group of firefighters who, for example, need to fight the blaze or 50 trapped occupants, the artificial intelligence can suggest ways in which the firefighters can work together to successfully perform their task."
   },
   {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "labor",
+    "supply",
+    "rehearsal",
+    "hazard"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/110070_602_0209_47.webp",
-   "exp": "✅ (D) hazard warning 意為「危害警示」。本文說消防衣上的感測器把消防員位置、溫度資料、毒性氣體及其他危害警示回傳給人工智慧；toxic gases 本身就是危害的一種，用 other hazard warnings 概括最合語意。\n❌ (A) labor 意為勞動、人力，與感測警示無關。\n❌ (B) supply 意為供給、補給，supply warning 不符上下文。\n❌ (C) rehearsal 意為排演、預演，與火場即時警示無關。\n📚 出處：克漏字搭配 hazard warning（危害警示）。"
+   "exp": "✅ (D) hazard warning 意為「危害警示」。本文說消防衣上的感測器把消防員位置、溫度資料、毒性氣體及其他危害警示回傳給人工智慧；toxic gases 本身就是危害的一種，用 other hazard warnings 概括最合語意。\n❌ (A) labor 意為勞動、人力，與感測警示無關。\n❌ (B) supply 意為供給、補給，supply warning 不符上下文。\n❌ (C) rehearsal 意為排演、預演，與火場即時警示無關。\n📚 出處：克漏字搭配 hazard warning（危害警示）。",
+   "psg": "A firefighter enters a burning building. In addition to his 46 clothing, boots, gloves and helmet, he also has a head-up-display (HUD), which presents key data in his field of vision. Moreover, his clothing is fitted with various sensors that feed the artificial intelligence that follows the firefighter with the firefighter’s position, temperature data, toxic gases and other 47 warnings. The artificial intelligence 48 the data, simultaneously collecting information from different sensors in the building and from databases with technical drawings of the structure. Based on all the data, the artificial intelligence sends instructions to the firefighter via his HUD, enabling him to 49 safely through the building. Moreover, if there is a group of firefighters who, for example, need to fight the blaze or 50 trapped occupants, the artificial intelligence can suggest ways in which the firefighters can work together to successfully perform their task."
   },
   {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 48 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "assigns",
+    "analyzes",
+    "obliges",
+    "omits"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/110070_602_0209_48.webp",
-   "exp": "✅ (B) analyze 意為「分析」。本文說人工智慧分析這些資料，同時蒐集建築物內各感測器與技術圖說資料庫的資訊，才能在下一句依據所有資料向消防員發出指示；主詞為第三人稱單數，故用 analyzes。\n❌ (A) assigns 意為指派，受詞應為任務或人員，不與 the data 搭配。\n❌ (C) obliges 意為使負義務、迫使，受詞須為人。\n❌ (D) omits 意為省略，與後文「依據所有資料給予指示」互相矛盾。\n📚 出處：克漏字搭配 analyze data（分析資料）。"
+   "exp": "✅ (B) analyze 意為「分析」。本文說人工智慧分析這些資料，同時蒐集建築物內各感測器與技術圖說資料庫的資訊，才能在下一句依據所有資料向消防員發出指示；主詞為第三人稱單數，故用 analyzes。\n❌ (A) assigns 意為指派，受詞應為任務或人員，不與 the data 搭配。\n❌ (C) obliges 意為使負義務、迫使，受詞須為人。\n❌ (D) omits 意為省略，與後文「依據所有資料給予指示」互相矛盾。\n📚 出處：克漏字搭配 analyze data（分析資料）。",
+   "psg": "A firefighter enters a burning building. In addition to his 46 clothing, boots, gloves and helmet, he also has a head-up-display (HUD), which presents key data in his field of vision. Moreover, his clothing is fitted with various sensors that feed the artificial intelligence that follows the firefighter with the firefighter’s position, temperature data, toxic gases and other 47 warnings. The artificial intelligence 48 the data, simultaneously collecting information from different sensors in the building and from databases with technical drawings of the structure. Based on all the data, the artificial intelligence sends instructions to the firefighter via his HUD, enabling him to 49 safely through the building. Moreover, if there is a group of firefighters who, for example, need to fight the blaze or 50 trapped occupants, the artificial intelligence can suggest ways in which the firefighters can work together to successfully perform their task."
   },
   {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "occupy",
+    "output",
+    "navigate",
+    "nominate"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/110070_602_0209_49.webp",
-   "exp": "✅ (C) navigate 意為「導航、找路前進」。本文說人工智慧透過抬頭顯示器（HUD）向消防員發出指示，使他能在建築物中安全穿行；navigate safely through the building 是標準用法。\n❌ (A) occupy 意為佔據、佔用，與安全通行無關。\n❌ (B) output 意為輸出，屬資料處理用語，不能接 safely through。\n❌ (D) nominate 意為提名，語意完全不合。\n📚 出處：克漏字搭配 navigate through（穿行、導航）。"
+   "exp": "✅ (C) navigate 意為「導航、找路前進」。本文說人工智慧透過抬頭顯示器（HUD）向消防員發出指示，使他能在建築物中安全穿行；navigate safely through the building 是標準用法。\n❌ (A) occupy 意為佔據、佔用，與安全通行無關。\n❌ (B) output 意為輸出，屬資料處理用語，不能接 safely through。\n❌ (D) nominate 意為提名，語意完全不合。\n📚 出處：克漏字搭配 navigate through（穿行、導航）。",
+   "psg": "A firefighter enters a burning building. In addition to his 46 clothing, boots, gloves and helmet, he also has a head-up-display (HUD), which presents key data in his field of vision. Moreover, his clothing is fitted with various sensors that feed the artificial intelligence that follows the firefighter with the firefighter’s position, temperature data, toxic gases and other 47 warnings. The artificial intelligence 48 the data, simultaneously collecting information from different sensors in the building and from databases with technical drawings of the structure. Based on all the data, the artificial intelligence sends instructions to the firefighter via his HUD, enabling him to 49 safely through the building. Moreover, if there is a group of firefighters who, for example, need to fight the blaze or 50 trapped occupants, the artificial intelligence can suggest ways in which the firefighters can work together to successfully perform their task."
   },
   {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 50 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "request",
+    "recruit",
+    "locate",
+    "launch"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/110070_602_0209_50.webp",
-   "exp": "✅ (C) locate 意為「找出…的位置」。句意：若一群消防員需要滅火或找出受困人員，人工智慧可建議他們協同作業的方式；locate trapped occupants 與前面的 fight the blaze 並列成為兩項火場任務。\n❌ (A) request 意為請求，受詞應為協助或資源，不能請求受困者。\n❌ (B) recruit 意為招募，用於招人入伍或入職，語意荒謬。\n❌ (D) launch 意為發動、發射，不與受困人員搭配。\n📚 出處：搜救英文 locate trapped occupants（定位受困人員）。"
+   "exp": "✅ (C) locate 意為「找出…的位置」。句意：若一群消防員需要滅火或找出受困人員，人工智慧可建議他們協同作業的方式；locate trapped occupants 與前面的 fight the blaze 並列成為兩項火場任務。\n❌ (A) request 意為請求，受詞應為協助或資源，不能請求受困者。\n❌ (B) recruit 意為招募，用於招人入伍或入職，語意荒謬。\n❌ (D) launch 意為發動、發射，不與受困人員搭配。\n📚 出處：搜救英文 locate trapped occupants（定位受困人員）。",
+   "psg": "A firefighter enters a burning building. In addition to his 46 clothing, boots, gloves and helmet, he also has a head-up-display (HUD), which presents key data in his field of vision. Moreover, his clothing is fitted with various sensors that feed the artificial intelligence that follows the firefighter with the firefighter’s position, temperature data, toxic gases and other 47 warnings. The artificial intelligence 48 the data, simultaneously collecting information from different sensors in the building and from databases with technical drawings of the structure. Based on all the data, the artificial intelligence sends instructions to the firefighter via his HUD, enabling him to 49 safely through the building. Moreover, if there is a group of firefighters who, for example, need to fight the blaze or 50 trapped occupants, the artificial intelligence can suggest ways in which the firefighters can work together to successfully perform their task."
   }
  ]
 };

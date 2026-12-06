@@ -150,7 +150,7 @@ window.APP_EXAM_PAPERS['loc-114-1-a021'] = {
     "vague",
     "distant",
     "prominent",
-    "suspicious請依下文回答第 11 題至第 15 題：People adopt minimalism for various reasons. Some find their lives descending into chaos due to the"
+    "suspicious"
    ],
    "a": 2,
    "exp": "✅ (C) prominent 意為顯眼突出，呼應訪客一進門即可看見。\n❌ (A) vague 意為模糊的。\n❌ (B) distant 意為遙遠的，與一進門就看得到相矛盾。\n❌ (D) suspicious 意為可疑的。\n📚 出處：英文－字彙。"
@@ -159,80 +159,74 @@ window.APP_EXAM_PAPERS['loc-114-1-a021'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 11 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "along",
+    "beside",
+    "despite",
+    "opposite"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/114190_501_0105_11.webp",
-   "exp": "✅ (C) 空格前後為「累積大量財富」與「仍然不滿足」的讓步關係，須用介系詞 despite。\n❌ (A) along 表沿著。\n❌ (B) beside 表在旁邊。\n❌ (D) opposite 表在對面。\n📚 出處：英文－克漏字。"
+   "exp": "✅ (C) 空格前後為「累積大量財富」與「仍然不滿足」的讓步關係，須用介系詞 despite。\n❌ (A) along 表沿著。\n❌ (B) beside 表在旁邊。\n❌ (D) opposite 表在對面。\n📚 出處：英文－克漏字。",
+   "psg": "People adopt minimalism for various reasons. Some find their lives descending into chaos due to the overwhelming burden of their material possessions. Others, 11 accumulating vast wealth, remain dissatisfied, realizing that no number of possession acquisitions can fill the 12 within them. For many, downsizing happens gradually with each move, 13 their lives over time. In other cases, people let go of possessions to escape depression. Additionally, there are those whose perspectives on life dramatically shift after surviving a catastrophic natural disaster, leading them to 14 a simpler way of living. Adopting minimalism grants us the freedom to pursue what truly enriches our lives. By living with less, we gain more time for meaningful activities and greater mobility to explore the world. Minimalism also sharpens our 15 , helping us focus on our most pressing concerns. It is not about deprivation; rather, it’s about regaining control over our lives and focusing our energy on what truly matters."
   },
   {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 12 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "flap",
+    "volume",
+    "sole",
+    "void"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/114190_501_0105_12.webp",
-   "exp": "✅ (D) void 指內心的空虛，呼應再多物質也填不滿的語意。\n❌ (A) flap 指拍動或蓋片。\n❌ (B) volume 指音量或容積。\n❌ (C) sole 指腳底或唯一的。\n📚 出處：英文－克漏字。"
+   "exp": "✅ (D) void 指內心的空虛，呼應再多物質也填不滿的語意。\n❌ (A) flap 指拍動或蓋片。\n❌ (B) volume 指音量或容積。\n❌ (C) sole 指腳底或唯一的。\n📚 出處：英文－克漏字。",
+   "psg": "People adopt minimalism for various reasons. Some find their lives descending into chaos due to the overwhelming burden of their material possessions. Others, 11 accumulating vast wealth, remain dissatisfied, realizing that no number of possession acquisitions can fill the 12 within them. For many, downsizing happens gradually with each move, 13 their lives over time. In other cases, people let go of possessions to escape depression. Additionally, there are those whose perspectives on life dramatically shift after surviving a catastrophic natural disaster, leading them to 14 a simpler way of living. Adopting minimalism grants us the freedom to pursue what truly enriches our lives. By living with less, we gain more time for meaningful activities and greater mobility to explore the world. Minimalism also sharpens our 15 , helping us focus on our most pressing concerns. It is not about deprivation; rather, it’s about regaining control over our lives and focusing our energy on what truly matters."
   },
   {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 13 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "complicating",
+    "confusing",
+    "simplifying",
+    "seducing"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/114190_501_0105_13.webp",
-   "exp": "✅ (C) 每次搬家都逐步減少物品，效果是讓生活變得更簡單，故用 simplifying。\n❌ (A) complicating 意為使複雜化。\n❌ (B) confusing 意為使困惑。\n❌ (D) seducing 意為誘惑。\n📚 出處：英文－克漏字。"
+   "exp": "✅ (C) 每次搬家都逐步減少物品，效果是讓生活變得更簡單，故用 simplifying。\n❌ (A) complicating 意為使複雜化。\n❌ (B) confusing 意為使困惑。\n❌ (D) seducing 意為誘惑。\n📚 出處：英文－克漏字。",
+   "psg": "People adopt minimalism for various reasons. Some find their lives descending into chaos due to the overwhelming burden of their material possessions. Others, 11 accumulating vast wealth, remain dissatisfied, realizing that no number of possession acquisitions can fill the 12 within them. For many, downsizing happens gradually with each move, 13 their lives over time. In other cases, people let go of possessions to escape depression. Additionally, there are those whose perspectives on life dramatically shift after surviving a catastrophic natural disaster, leading them to 14 a simpler way of living. Adopting minimalism grants us the freedom to pursue what truly enriches our lives. By living with less, we gain more time for meaningful activities and greater mobility to explore the world. Minimalism also sharpens our 15 , helping us focus on our most pressing concerns. It is not about deprivation; rather, it’s about regaining control over our lives and focusing our energy on what truly matters."
   },
   {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 14 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "compile",
+    "embrace",
+    "invade",
+    "retreat"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/114190_501_0105_14.webp",
-   "exp": "✅ (B) embrace 意為欣然接受，符合劫後餘生轉而選擇簡樸生活的語意。\n❌ (A) compile 意為彙編。\n❌ (C) invade 意為侵略。\n❌ (D) retreat 意為撤退。\n📚 出處：英文－克漏字。"
+   "exp": "✅ (B) embrace 意為欣然接受，符合劫後餘生轉而選擇簡樸生活的語意。\n❌ (A) compile 意為彙編。\n❌ (C) invade 意為侵略。\n❌ (D) retreat 意為撤退。\n📚 出處：英文－克漏字。",
+   "psg": "People adopt minimalism for various reasons. Some find their lives descending into chaos due to the overwhelming burden of their material possessions. Others, 11 accumulating vast wealth, remain dissatisfied, realizing that no number of possession acquisitions can fill the 12 within them. For many, downsizing happens gradually with each move, 13 their lives over time. In other cases, people let go of possessions to escape depression. Additionally, there are those whose perspectives on life dramatically shift after surviving a catastrophic natural disaster, leading them to 14 a simpler way of living. Adopting minimalism grants us the freedom to pursue what truly enriches our lives. By living with less, we gain more time for meaningful activities and greater mobility to explore the world. Minimalism also sharpens our 15 , helping us focus on our most pressing concerns. It is not about deprivation; rather, it’s about regaining control over our lives and focusing our energy on what truly matters."
   },
   {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "A. fragile trust ＿＿＿ B. mental clarity ＿＿＿ C. ethical dilemma ＿＿＿ D. arrogant attitude51010 - 51110請依下文回答第 16 題至第 20 題：Romantic relationships should be built on mutual respect, emotional reciprocity, and authentic",
+   "q": "依短文選出第 15 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "fragile trust",
+    "mental clarity",
+    "ethical dilemma",
+    "arrogant attitude"
    ],
    "psg": "People adopt minimalism for various reasons. Some find their lives descending into chaos due to the overwhelming burden of their material possessions. Others, 11 accumulating vast wealth, remain dissatisfied, realizing that no number of possession acquisitions can fill the 12 within them. For many, downsizing happens gradually with each move, 13 their lives over time. In other cases, people let go of possessions to escape depression. Additionally, there are those whose perspectives on life dramatically shift after surviving a catastrophic natural disaster, leading them to 14 a simpler way of living. Adopting minimalism grants us the freedom to pursue what truly enriches our lives. By living with less, we gain more time for meaningful activities and greater mobility to explore the world. Minimalism also sharpens our 15 , helping us focus on our most pressing concerns. It is not about deprivation; rather, it’s about regaining control over our lives and focusing our energy on what truly matters.",
-   "needfig": true,
-   "fig": "img/q/114190_501_0105_15.webp",
    "a": 1,
    "exp": "✅ (B) 下一句說明有助於專注於最迫切的事，可知極簡主義磨利的是心智的清明。\n❌ (A) fragile trust 指脆弱的信任。\n❌ (C) ethical dilemma 指倫理兩難。\n❌ (D) arrogant attitude 指傲慢態度。\n📚 出處：英文－克漏字。"
   },

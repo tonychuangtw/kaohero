@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raib002'] = {
     "talkative",
     "ignorant",
     "far-fetched",
-    "dreamy請依下文回答第 41 題至第 45 題：That, more or less, is how the story would run, I think, if a woman in Shakespeare's day had had Shakespeare's"
+    "dreamy"
    ],
    "a": 1,
    "exp": "✅ (B) 「be ignorant of」指對某事不了解。她活在自己的世界裡，因此對社會上正在發生的事所知甚少。\n❌ (A) 「talkative」指健談，描述一個人是否愛說話。\n❌ (C) 「far-fetched」指說法牽強、難以相信，通常用來形容解釋或想法。\n❌ (D) 「dreamy」雖可形容人愛幻想，卻不能接「of」表達對某事不知情。\n📚 出處：英文形容詞與介系詞搭配「be ignorant of」"
@@ -578,80 +578,75 @@ window.APP_EXAM_PAPERS['rai-108-1-raib002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "had",
+    "have had",
+    "should have",
+    "should have had"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/108070_141_0203_41.webp"
+   "psg": "That, more or less, is how the story would run, I think, if a woman in Shakespeare's day had had Shakespeare's genius. But for my part, I agree with the deceased bishop, if such he was— it is unthinkable that any woman in Shakespeare's day 41 Shakespeare's genius. For genius like Shakespeare's is not born among 42 , uneducated, servile people. It was not born in England among the Saxons and the Britons. It is not born today among the working classes. How, then, could it have been born among women whose work began, 43 Professor Trevelyan, almost before they were out of the nursery, who were 44 to it by their parents and heed to it by all the power of law and custom? Yet genius of a sort must have existed among women 45 it must have existed among the working classes."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "laboring",
+    "learning",
+    "labored",
+    "learned"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/108070_141_0203_42.webp",
-   "exp": "✅ (A) 「laboring」修飾「people」，指從事勞動的人。下文的「the working classes」再次提到勞工階級，是選字線索。\n❌ (B) 「learning」表示正在學習，無法呼應下文所說的勞工階級。\n❌ (C) 「labored」作形容詞常指吃力或不自然，如呼吸費力，不能表示從事勞動的人。\n❌ (D) 「learned」作形容詞指博學的，與緊接的「uneducated」語意衝突。\n📚 出處：英文分詞作形容詞與上下文詞義呼應"
+   "exp": "✅ (A) 「laboring」修飾「people」，指從事勞動的人。下文的「the working classes」再次提到勞工階級，是選字線索。\n❌ (B) 「learning」表示正在學習，無法呼應下文所說的勞工階級。\n❌ (C) 「labored」作形容詞常指吃力或不自然，如呼吸費力，不能表示從事勞動的人。\n❌ (D) 「learned」作形容詞指博學的，與緊接的「uneducated」語意衝突。\n📚 出處：英文分詞作形容詞與上下文詞義呼應",
+   "psg": "That, more or less, is how the story would run, I think, if a woman in Shakespeare's day had had Shakespeare's genius. But for my part, I agree with the deceased bishop, if such he was— it is unthinkable that any woman in Shakespeare's day 41 Shakespeare's genius. For genius like Shakespeare's is not born among 42 , uneducated, servile people. It was not born in England among the Saxons and the Britons. It is not born today among the working classes. How, then, could it have been born among women whose work began, 43 Professor Trevelyan, almost before they were out of the nursery, who were 44 to it by their parents and heed to it by all the power of law and custom? Yet genius of a sort must have existed among women 45 it must have existed among the working classes."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "because of",
+    "according to",
+    "such as",
+    "owing to"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/108070_141_0203_43.webp",
-   "exp": "✅ (B) 「according to」意為「根據……的說法」。兩個逗號之間的插入語交代消息來源，表示女性很小就開始工作是這名教授的說法。\n❌ (A) 「because of」表示原因，會變成女性因這名教授才開始工作。\n❌ (C) 「such as」用來舉例，這裡沒有把教授列為同類事物的例子。\n❌ (D) 「owing to」意為「由於」，同樣會把教授誤當成原因。\n📚 出處：英文介系詞片語「according to」與插入語"
+   "exp": "✅ (B) 「according to」意為「根據……的說法」。兩個逗號之間的插入語交代消息來源，表示女性很小就開始工作是這名教授的說法。\n❌ (A) 「because of」表示原因，會變成女性因這名教授才開始工作。\n❌ (C) 「such as」用來舉例，這裡沒有把教授列為同類事物的例子。\n❌ (D) 「owing to」意為「由於」，同樣會把教授誤當成原因。\n📚 出處：英文介系詞片語「according to」與插入語",
+   "psg": "That, more or less, is how the story would run, I think, if a woman in Shakespeare's day had had Shakespeare's genius. But for my part, I agree with the deceased bishop, if such he was— it is unthinkable that any woman in Shakespeare's day 41 Shakespeare's genius. For genius like Shakespeare's is not born among 42 , uneducated, servile people. It was not born in England among the Saxons and the Britons. It is not born today among the working classes. How, then, could it have been born among women whose work began, 43 Professor Trevelyan, almost before they were out of the nursery, who were 44 to it by their parents and heed to it by all the power of law and custom? Yet genius of a sort must have existed among women 45 it must have existed among the working classes."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "forced",
+    "forcing",
+    "turned",
+    "turning"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/108070_141_0203_44.webp",
-   "exp": "✅ (A) 「were forced to it by their parents」表示她們受到父母強迫。「were」加過去分詞構成被動語態，「by」帶出施加壓力的人。\n❌ (B) 「were forcing」是主動進行式，會使女性成為施力者，且缺少受詞。\n❌ (C) 「turned」可與「were」構成被動，但轉向的意思無法表達上下文中的強迫。\n❌ (D) 「were turning to it」表示她們主動轉向它，與父母施加壓力的語境不合。\n📚 出處：英文被動語態「be＋過去分詞＋by」"
+   "exp": "✅ (A) 「were forced to it by their parents」表示她們受到父母強迫。「were」加過去分詞構成被動語態，「by」帶出施加壓力的人。\n❌ (B) 「were forcing」是主動進行式，會使女性成為施力者，且缺少受詞。\n❌ (C) 「turned」可與「were」構成被動，但轉向的意思無法表達上下文中的強迫。\n❌ (D) 「were turning to it」表示她們主動轉向它，與父母施加壓力的語境不合。\n📚 出處：英文被動語態「be＋過去分詞＋by」",
+   "psg": "That, more or less, is how the story would run, I think, if a woman in Shakespeare's day had had Shakespeare's genius. But for my part, I agree with the deceased bishop, if such he was— it is unthinkable that any woman in Shakespeare's day 41 Shakespeare's genius. For genius like Shakespeare's is not born among 42 , uneducated, servile people. It was not born in England among the Saxons and the Britons. It is not born today among the working classes. How, then, could it have been born among women whose work began, 43 Professor Trevelyan, almost before they were out of the nursery, who were 44 to it by their parents and heed to it by all the power of law and custom? Yet genius of a sort must have existed among women 45 it must have existed among the working classes."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "so",
+    "if",
+    "as",
+    "when"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/108070_141_0203_45.webp",
-   "exp": "✅ (C) 「as」在此意為「正如」。前後重複「must have existed」，表示某種天分必定存在於女性之中，正如它也必定存在於勞工階級之中。\n❌ (A) 「so」表示結果，兩個群體的情況並非因果關係。\n❌ (B) 「if」表示條件，作者在此對兩個群體都作出肯定的推論。\n❌ (D) 「when」表示時間，句子沒有比較天分存在的時點。\n📚 出處：英文連接詞「as」表示類比與平行句構"
+   "exp": "✅ (C) 「as」在此意為「正如」。前後重複「must have existed」，表示某種天分必定存在於女性之中，正如它也必定存在於勞工階級之中。\n❌ (A) 「so」表示結果，兩個群體的情況並非因果關係。\n❌ (B) 「if」表示條件，作者在此對兩個群體都作出肯定的推論。\n❌ (D) 「when」表示時間，句子沒有比較天分存在的時點。\n📚 出處：英文連接詞「as」表示類比與平行句構",
+   "psg": "That, more or less, is how the story would run, I think, if a woman in Shakespeare's day had had Shakespeare's genius. But for my part, I agree with the deceased bishop, if such he was— it is unthinkable that any woman in Shakespeare's day 41 Shakespeare's genius. For genius like Shakespeare's is not born among 42 , uneducated, servile people. It was not born in England among the Saxons and the Britons. It is not born today among the working classes. How, then, could it have been born among women whose work began, 43 Professor Trevelyan, almost before they were out of the nursery, who were 44 to it by their parents and heed to it by all the power of law and custom? Yet genius of a sort must have existed among women 45 it must have existed among the working classes."
   },
   {
    "n": 46,

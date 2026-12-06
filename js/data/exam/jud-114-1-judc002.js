@@ -639,7 +639,7 @@ window.APP_EXAM_PAPERS['jud-114-1-judc002'] = {
     "memory",
     "society",
     "speciality",
-    "tradition請依下文回答第 46 題至第 50 題："
+    "tradition"
    ],
    "a": 3,
    "exp": "✅ (D) 「tradition」意為「傳統」。句意：一般認為年終大掃除這項「傳統」的用意是除舊塵、迎新年好運，符合習俗語境。\n❌ (A) 「memory」意為「記憶」，語意不通。\n❌ (B) 「society」意為「社會」，「大掃除的社會」語意不通。\n❌ (C) 「speciality」意為「專長、特產」，語意不通。\n📚 出處：英文字彙－名詞語意辨析（tradition 傳統）"
@@ -648,76 +648,71 @@ window.APP_EXAM_PAPERS['jud-114-1-judc002'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "merchant",
+    "penchant",
+    "resentment",
+    "element"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/114120_301_0205_46.webp"
+   "psg": "In the West, a lifestyle of unnecessary spending has been deliberately cultivated and nurtured in the public by big business. Companies in all kinds of industries have a huge stake in the public’s 46 to be careless with their money. They will seek to encourage the public’s habit of casual or non-essential spending 47 they can. Researchers once conducted studies on what effect the nagging of children had on their parents’ likelihood of buying a toy for them. They found that about 40% of the purchases of their toys would not have occurred if the child didn’t nag its parents. Companies used these studies to market their products directly to children, 48 them to nag their parents to buy. This is only one example of how consumers can be 49 into wanting and buying. Big companies didn’t make their millions by earnestly promoting the virtues of their products; 50 , they made it by creating a culture of hundreds of millions of people that buy way more than they need and try to chase away dissatisfaction with money."
   },
   {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "however",
+    "whatever",
+    "whenever",
+    "whoever"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/114120_301_0205_47.webp"
+   "psg": "In the West, a lifestyle of unnecessary spending has been deliberately cultivated and nurtured in the public by big business. Companies in all kinds of industries have a huge stake in the public’s 46 to be careless with their money. They will seek to encourage the public’s habit of casual or non-essential spending 47 they can. Researchers once conducted studies on what effect the nagging of children had on their parents’ likelihood of buying a toy for them. They found that about 40% of the purchases of their toys would not have occurred if the child didn’t nag its parents. Companies used these studies to market their products directly to children, 48 them to nag their parents to buy. This is only one example of how consumers can be 49 into wanting and buying. Big companies didn’t make their millions by earnestly promoting the virtues of their products; 50 , they made it by creating a culture of hundreds of millions of people that buy way more than they need and try to chase away dissatisfaction with money."
   },
   {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 48 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "encourage",
+    "encouraged",
+    "encouraging",
+    "to be encouraged"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/114120_301_0205_48.webp"
+   "psg": "In the West, a lifestyle of unnecessary spending has been deliberately cultivated and nurtured in the public by big business. Companies in all kinds of industries have a huge stake in the public’s 46 to be careless with their money. They will seek to encourage the public’s habit of casual or non-essential spending 47 they can. Researchers once conducted studies on what effect the nagging of children had on their parents’ likelihood of buying a toy for them. They found that about 40% of the purchases of their toys would not have occurred if the child didn’t nag its parents. Companies used these studies to market their products directly to children, 48 them to nag their parents to buy. This is only one example of how consumers can be 49 into wanting and buying. Big companies didn’t make their millions by earnestly promoting the virtues of their products; 50 , they made it by creating a culture of hundreds of millions of people that buy way more than they need and try to chase away dissatisfaction with money."
   },
   {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "manipulated",
+    "undetected",
+    "experienced",
+    "downhearted"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/114120_301_0205_49.webp"
+   "psg": "In the West, a lifestyle of unnecessary spending has been deliberately cultivated and nurtured in the public by big business. Companies in all kinds of industries have a huge stake in the public’s 46 to be careless with their money. They will seek to encourage the public’s habit of casual or non-essential spending 47 they can. Researchers once conducted studies on what effect the nagging of children had on their parents’ likelihood of buying a toy for them. They found that about 40% of the purchases of their toys would not have occurred if the child didn’t nag its parents. Companies used these studies to market their products directly to children, 48 them to nag their parents to buy. This is only one example of how consumers can be 49 into wanting and buying. Big companies didn’t make their millions by earnestly promoting the virtues of their products; 50 , they made it by creating a culture of hundreds of millions of people that buy way more than they need and try to chase away dissatisfaction with money."
   },
   {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 50 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "accordingly",
+    "instead",
+    "likewise",
+    "therefore"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/114120_301_0205_50.webp"
+   "psg": "In the West, a lifestyle of unnecessary spending has been deliberately cultivated and nurtured in the public by big business. Companies in all kinds of industries have a huge stake in the public’s 46 to be careless with their money. They will seek to encourage the public’s habit of casual or non-essential spending 47 they can. Researchers once conducted studies on what effect the nagging of children had on their parents’ likelihood of buying a toy for them. They found that about 40% of the purchases of their toys would not have occurred if the child didn’t nag its parents. Companies used these studies to market their products directly to children, 48 them to nag their parents to buy. This is only one example of how consumers can be 49 into wanting and buying. Big companies didn’t make their millions by earnestly promoting the virtues of their products; 50 , they made it by creating a culture of hundreds of millions of people that buy way more than they need and try to chase away dissatisfaction with money."
   }
  ]
 };

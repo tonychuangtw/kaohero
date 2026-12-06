@@ -990,7 +990,7 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
     "cambio",
     "tranquilidad",
     "limpieza",
-    "atenciónEl Día de los MuertosLos preparativos para el Día de los Muertos empiezan a fi nes de octubre y en algunas regiones las celebracionesduran hasta mediados de noviembre. En los mercados se vende papel picado, flores de cempasúchil, calaveras yataúdes de azúcar decorados de colores vivos, juguetes de papel maché en forma de esqueletos y panes especiales:el pan de muertos. En las casas y en edifi cios públicos se construyen ofrendas que recuerdan a los amigos ofamiliars fallecidos.Las ofrendas se adornan con velas, papel picado, flores y pan de muertos. Es costumbre poner objetos queridos deldifunto: por ejemplo, una comida o bebida favorita, o un recuerdo de sus gustos: un collar, un libro, un instrumentomusical y si es posible, una foto. También es costumbre dejar un vaso de agua en el altar. ¿Sabe por qué? Porque losespíritus tienen sed después de su largo viaje al mundo de los vivos. Se forma una senda de pétalos de cempasúchilque guía al espíritu del muerto de la puerta hasta la ofrenda."
+    "atención"
    ],
    "a": 3,
    "exp": "✅ (D) 正確。句意為「在這家餐廳他們總是很周到地招待我們」，「tratar con atención」即「殷勤接待、用心服務」，最符合語意。\n❌ (A) 錯誤。「cambio」意為「改變、零錢」，與招待服務無關。\n❌ (B) 錯誤。「tranquilidad」意為「寧靜」，無法表達服務態度。\n❌ (C) 錯誤。「limpieza」意為「清潔」，雖與餐廳有關，但與 tratar（招待）不搭。\n📚 出處：西班牙語餐廳服務詞彙 tratar con atención"
@@ -1007,7 +1007,8 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
     "julio"
    ],
    "a": 2,
-   "exp": "✅ (C) 正確。文章開頭提到亡靈節的慶祝活動在部分地區持續到十一月中（mediados de noviembre），亡靈節（11 月 1、2 日）落在十一月，故選 noviembre。\n❌ (A) 錯誤。「mayo（五月）」與文章中十月、十一月的時程不符。\n❌ (B) 錯誤。「septiembre（九月）」並非亡靈節所在月份。\n❌ (D) 錯誤。「julio（七月）」與文中所述時間完全不符。\n📚 出處：閱讀測驗本文 El Día de los Muertos 時間敘述"
+   "exp": "✅ (C) 正確。文章開頭提到亡靈節的慶祝活動在部分地區持續到十一月中（mediados de noviembre），亡靈節（11 月 1、2 日）落在十一月，故選 noviembre。\n❌ (A) 錯誤。「mayo（五月）」與文章中十月、十一月的時程不符。\n❌ (B) 錯誤。「septiembre（九月）」並非亡靈節所在月份。\n❌ (D) 錯誤。「julio（七月）」與文中所述時間完全不符。\n📚 出處：閱讀測驗本文 El Día de los Muertos 時間敘述",
+   "psg": "El Día de los Muertos Los preparativos para el Día de los Muertos empiezan a fi nes de octubre y en algunas regiones las celebraciones duran hasta mediados de noviembre. En los mercados se vende papel picado, flores de cempasúchil, calaveras y ataúdes de azúcar decorados de colores vivos, juguetes de papel maché en forma de esqueletos y panes especiales: el pan de muertos. En las casas y en edifi cios públicos se construyen ofrendas que recuerdan a los amigos o familiars fallecidos. Las ofrendas se adornan con velas, papel picado, flores y pan de muertos. Es costumbre poner objetos queridos del difunto: por ejemplo, una comida o bebida favorita, o un recuerdo de sus gustos: un collar, un libro, un instrumento musical y si es posible, una foto. También es costumbre dejar un vaso de agua en el altar. ¿Sabe por qué? Porque los espíritus tienen sed después de su largo viaje al mundo de los vivos. Se forma una senda de pétalos de cempasúchil que guía al espíritu del muerto de la puerta hasta la ofrenda."
   },
   {
    "n": 72,
@@ -1021,7 +1022,8 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
     "un vaso de agua"
    ],
    "a": 3,
-   "exp": "✅ (D) 正確。文章明言「También es costumbre dejar un vaso de agua en el altar... los espíritus tienen sed」，即為解亡靈長途跋涉之渴而放一杯水。\n❌ (A) 錯誤。「el pan de muertos」是亡靈麵包，為供品之一，但非為解渴而放。\n❌ (B) 錯誤。「calaveras de azúcar」是糖骷髏裝飾，與解渴無關。\n❌ (C) 錯誤。「muchas flores」用於裝飾與鋪路，並非解渴之用。\n📚 出處：閱讀測驗本文 El Día de los Muertos 供品敘述"
+   "exp": "✅ (D) 正確。文章明言「También es costumbre dejar un vaso de agua en el altar... los espíritus tienen sed」，即為解亡靈長途跋涉之渴而放一杯水。\n❌ (A) 錯誤。「el pan de muertos」是亡靈麵包，為供品之一，但非為解渴而放。\n❌ (B) 錯誤。「calaveras de azúcar」是糖骷髏裝飾，與解渴無關。\n❌ (C) 錯誤。「muchas flores」用於裝飾與鋪路，並非解渴之用。\n📚 出處：閱讀測驗本文 El Día de los Muertos 供品敘述",
+   "psg": "El Día de los Muertos Los preparativos para el Día de los Muertos empiezan a fi nes de octubre y en algunas regiones las celebraciones duran hasta mediados de noviembre. En los mercados se vende papel picado, flores de cempasúchil, calaveras y ataúdes de azúcar decorados de colores vivos, juguetes de papel maché en forma de esqueletos y panes especiales: el pan de muertos. En las casas y en edifi cios públicos se construyen ofrendas que recuerdan a los amigos o familiars fallecidos. Las ofrendas se adornan con velas, papel picado, flores y pan de muertos. Es costumbre poner objetos queridos del difunto: por ejemplo, una comida o bebida favorita, o un recuerdo de sus gustos: un collar, un libro, un instrumento musical y si es posible, una foto. También es costumbre dejar un vaso de agua en el altar. ¿Sabe por qué? Porque los espíritus tienen sed después de su largo viaje al mundo de los vivos. Se forma una senda de pétalos de cempasúchil que guía al espíritu del muerto de la puerta hasta la ofrenda."
   },
   {
    "n": 73,
@@ -1035,7 +1037,8 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
     "en diciembre"
    ],
    "a": 1,
-   "exp": "✅ (B) 正確。文章首句指出「Los preparativos para el Día de los Muertos empiezan a fines de octubre」，即準備工作始於十月底。\n❌ (A) 錯誤。「a comienzos del año（年初）」與文中所述不符。\n❌ (C) 錯誤。「a mediados de noviembre」是部分地區慶祝活動的結束時間，非準備開始時間。\n❌ (D) 錯誤。「en diciembre（十二月）」文中未提及。\n📚 出處：閱讀測驗本文 El Día de los Muertos 首句"
+   "exp": "✅ (B) 正確。文章首句指出「Los preparativos para el Día de los Muertos empiezan a fines de octubre」，即準備工作始於十月底。\n❌ (A) 錯誤。「a comienzos del año（年初）」與文中所述不符。\n❌ (C) 錯誤。「a mediados de noviembre」是部分地區慶祝活動的結束時間，非準備開始時間。\n❌ (D) 錯誤。「en diciembre（十二月）」文中未提及。\n📚 出處：閱讀測驗本文 El Día de los Muertos 首句",
+   "psg": "El Día de los Muertos Los preparativos para el Día de los Muertos empiezan a fi nes de octubre y en algunas regiones las celebraciones duran hasta mediados de noviembre. En los mercados se vende papel picado, flores de cempasúchil, calaveras y ataúdes de azúcar decorados de colores vivos, juguetes de papel maché en forma de esqueletos y panes especiales: el pan de muertos. En las casas y en edifi cios públicos se construyen ofrendas que recuerdan a los amigos o familiars fallecidos. Las ofrendas se adornan con velas, papel picado, flores y pan de muertos. Es costumbre poner objetos queridos del difunto: por ejemplo, una comida o bebida favorita, o un recuerdo de sus gustos: un collar, un libro, un instrumento musical y si es posible, una foto. También es costumbre dejar un vaso de agua en el altar. ¿Sabe por qué? Porque los espíritus tienen sed después de su largo viaje al mundo de los vivos. Se forma una senda de pétalos de cempasúchil que guía al espíritu del muerto de la puerta hasta la ofrenda."
   },
   {
    "n": 74,
@@ -1049,7 +1052,8 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
     "para comer con el pan de muertos"
    ],
    "a": 1,
-   "exp": "✅ (B) 正確。文章最後提到「Se forma una senda de pétalos de cempasúchil que guía al espíritu del muerto de la puerta hasta la ofrenda」，萬壽菊花瓣用來鋪成引導亡靈的路徑。\n❌ (A) 錯誤。花朵雖也裝飾供桌，但題問 cempasúchil 的「功能」，文中特別強調的是引路。\n❌ (C) 錯誤。「para hacer el pan de muertos」並非事實，花不能用來做麵包。\n❌ (D) 錯誤。「para comer con el pan de muertos」與文章內容不符。\n📚 出處：閱讀測驗本文 El Día de los Muertos 花徑敘述"
+   "exp": "✅ (B) 正確。文章最後提到「Se forma una senda de pétalos de cempasúchil que guía al espíritu del muerto de la puerta hasta la ofrenda」，萬壽菊花瓣用來鋪成引導亡靈的路徑。\n❌ (A) 錯誤。花朵雖也裝飾供桌，但題問 cempasúchil 的「功能」，文中特別強調的是引路。\n❌ (C) 錯誤。「para hacer el pan de muertos」並非事實，花不能用來做麵包。\n❌ (D) 錯誤。「para comer con el pan de muertos」與文章內容不符。\n📚 出處：閱讀測驗本文 El Día de los Muertos 花徑敘述",
+   "psg": "El Día de los Muertos Los preparativos para el Día de los Muertos empiezan a fi nes de octubre y en algunas regiones las celebraciones duran hasta mediados de noviembre. En los mercados se vende papel picado, flores de cempasúchil, calaveras y ataúdes de azúcar decorados de colores vivos, juguetes de papel maché en forma de esqueletos y panes especiales: el pan de muertos. En las casas y en edifi cios públicos se construyen ofrendas que recuerdan a los amigos o familiars fallecidos. Las ofrendas se adornan con velas, papel picado, flores y pan de muertos. Es costumbre poner objetos queridos del difunto: por ejemplo, una comida o bebida favorita, o un recuerdo de sus gustos: un collar, un libro, un instrumento musical y si es posible, una foto. También es costumbre dejar un vaso de agua en el altar. ¿Sabe por qué? Porque los espíritus tienen sed después de su largo viaje al mundo de los vivos. Se forma una senda de pétalos de cempasúchil que guía al espíritu del muerto de la puerta hasta la ofrenda."
   },
   {
    "n": 75,
@@ -1060,10 +1064,11 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
     "los héroes nacionales",
     "los familiares difuntos",
     "los mártires",
-    "los presidentesLos albergues juveniles de la IYHF (International Young Hostel Federation) son una alternativa más queinteresante a la hora de viajar barato. En un principio, se crearon con el objetivo de proporcionar a losjóvenes, que normalmente tienen poco dinero, la posibilidad de viajar; por eso se llaman alberguesjuveniles. Hoy, sin embargo, su clientela es muy variada: treintañeros con coche, familias con niños,parejas, grupos de chavales...No existe límite de edad para dormir en ellos aunque, si no hay suficientesplazas, siempre tienen preferencia los jóvenes menores de 26 años. Lo único que se exige es estar enposesión del carné de alberguista. Conseguirlo cuesta entre cinco euros para los jóvenes de 14 a 29 años yveinticuatro euros para grupos familiares. Casi todos los albergues sirven comida y, en zonas rurales,ofrecen, además, la posibilidad de realizar actividades deportivas relacionadas con la naturaleza. Por logeneral, los albergues cierran hacia las 23:00h, y es necesario respetar el descanso nocturno hasta las7:00h. Además, los alberguistas deben seguir unas normas y colaborar para mantener una convivenciaagradable."
+    "los presidentes"
    ],
    "a": 1,
-   "exp": "✅ (B) 正確。文章指出「En las casas y en edificios públicos se construyen ofrendas que recuerdan a los amigos o familiares fallecidos」，即為追念已故親友。\n❌ (A) 錯誤。「los héroes nacionales（民族英雄）」文中未提。\n❌ (C) 錯誤。「los mártires（烈士）」文中未提。\n❌ (D) 錯誤。「los presidentes（總統）」文中未提。\n📚 出處：閱讀測驗本文 El Día de los Muertos 供桌敘述"
+   "exp": "✅ (B) 正確。文章指出「En las casas y en edificios públicos se construyen ofrendas que recuerdan a los amigos o familiares fallecidos」，即為追念已故親友。\n❌ (A) 錯誤。「los héroes nacionales（民族英雄）」文中未提。\n❌ (C) 錯誤。「los mártires（烈士）」文中未提。\n❌ (D) 錯誤。「los presidentes（總統）」文中未提。\n📚 出處：閱讀測驗本文 El Día de los Muertos 供桌敘述",
+   "psg": "El Día de los Muertos Los preparativos para el Día de los Muertos empiezan a fi nes de octubre y en algunas regiones las celebraciones duran hasta mediados de noviembre. En los mercados se vende papel picado, flores de cempasúchil, calaveras y ataúdes de azúcar decorados de colores vivos, juguetes de papel maché en forma de esqueletos y panes especiales: el pan de muertos. En las casas y en edifi cios públicos se construyen ofrendas que recuerdan a los amigos o familiars fallecidos. Las ofrendas se adornan con velas, papel picado, flores y pan de muertos. Es costumbre poner objetos queridos del difunto: por ejemplo, una comida o bebida favorita, o un recuerdo de sus gustos: un collar, un libro, un instrumento musical y si es posible, una foto. También es costumbre dejar un vaso de agua en el altar. ¿Sabe por qué? Porque los espíritus tienen sed después de su largo viaje al mundo de los vivos. Se forma una senda de pétalos de cempasúchil que guía al espíritu del muerto de la puerta hasta la ofrenda."
   },
   {
    "n": 76,
@@ -1077,7 +1082,8 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
     "que no tienen mucho dinero."
    ],
    "a": 3,
-   "exp": "✅ (D) 正確。文章說明青年旅舍最初是為「proporcionar a los jóvenes, que normalmente tienen poco dinero, la posibilidad de viajar」，即讓沒什麼錢的年輕人能旅行。\n❌ (A) 錯誤。「que piden ayuda」意為「求助的人」，文中未提。\n❌ (B) 錯誤。「que viajan con coche」是現今客群之一，非最初設立目的。\n❌ (C) 錯誤。文中是「沒錢但有旅行意願」，並非「沒興趣旅行」。\n📚 出處：閱讀測驗本文 IYHF 青年旅舍起源敘述"
+   "exp": "✅ (D) 正確。文章說明青年旅舍最初是為「proporcionar a los jóvenes, que normalmente tienen poco dinero, la posibilidad de viajar」，即讓沒什麼錢的年輕人能旅行。\n❌ (A) 錯誤。「que piden ayuda」意為「求助的人」，文中未提。\n❌ (B) 錯誤。「que viajan con coche」是現今客群之一，非最初設立目的。\n❌ (C) 錯誤。文中是「沒錢但有旅行意願」，並非「沒興趣旅行」。\n📚 出處：閱讀測驗本文 IYHF 青年旅舍起源敘述",
+   "psg": "Los albergues juveniles de la IYHF (International Young Hostel Federation) son una alternativa más que interesante a la hora de viajar barato. En un principio, se crearon con el objetivo de proporcionar a los jóvenes, que normalmente tienen poco dinero, la posibilidad de viajar; por eso se llaman albergues juveniles. Hoy, sin embargo, su clientela es muy variada: treintañeros con coche, familias con niños, parejas, grupos de chavales...No existe límite de edad para dormir en ellos aunque, si no hay suficientes plazas, siempre tienen preferencia los jóvenes menores de 26 años. Lo único que se exige es estar en posesión del carné de alberguista. Conseguirlo cuesta entre cinco euros para los jóvenes de 14 a 29 años y veinticuatro euros para grupos familiares. Casi todos los albergues sirven comida y, en zonas rurales, ofrecen, además, la posibilidad de realizar actividades deportivas relacionadas con la naturaleza. Por lo general, los albergues cierran hacia las 23:00h, y es necesario respetar el descanso nocturno hasta las 7:00h. Además, los alberguistas deben seguir unas normas y colaborar para mantener una convivencia agradable."
   },
   {
    "n": 77,
@@ -1091,7 +1097,8 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
     "ofrecen la posibilidad de realizar actividades deportivas relacionadas con la naturaleza."
    ],
    "a": 2,
-   "exp": "✅ (C) 正確。文章明言「Casi todos los albergues sirven comida」，即幾乎所有青年旅舍都供餐。\n❌ (A) 錯誤。文中未說 26 歲以下免費，只說訂房客滿時他們優先。\n❌ (B) 錯誤。文中未提統一價格，只提到申辦青年旅舍證的費用。\n❌ (D) 錯誤。提供與自然有關的體育活動僅限「zonas rurales（鄉村地區）」，非幾乎所有旅舍。\n📚 出處：閱讀測驗本文 IYHF 青年旅舍服務敘述"
+   "exp": "✅ (C) 正確。文章明言「Casi todos los albergues sirven comida」，即幾乎所有青年旅舍都供餐。\n❌ (A) 錯誤。文中未說 26 歲以下免費，只說訂房客滿時他們優先。\n❌ (B) 錯誤。文中未提統一價格，只提到申辦青年旅舍證的費用。\n❌ (D) 錯誤。提供與自然有關的體育活動僅限「zonas rurales（鄉村地區）」，非幾乎所有旅舍。\n📚 出處：閱讀測驗本文 IYHF 青年旅舍服務敘述",
+   "psg": "Los albergues juveniles de la IYHF (International Young Hostel Federation) son una alternativa más que interesante a la hora de viajar barato. En un principio, se crearon con el objetivo de proporcionar a los jóvenes, que normalmente tienen poco dinero, la posibilidad de viajar; por eso se llaman albergues juveniles. Hoy, sin embargo, su clientela es muy variada: treintañeros con coche, familias con niños, parejas, grupos de chavales...No existe límite de edad para dormir en ellos aunque, si no hay suficientes plazas, siempre tienen preferencia los jóvenes menores de 26 años. Lo único que se exige es estar en posesión del carné de alberguista. Conseguirlo cuesta entre cinco euros para los jóvenes de 14 a 29 años y veinticuatro euros para grupos familiares. Casi todos los albergues sirven comida y, en zonas rurales, ofrecen, además, la posibilidad de realizar actividades deportivas relacionadas con la naturaleza. Por lo general, los albergues cierran hacia las 23:00h, y es necesario respetar el descanso nocturno hasta las 7:00h. Además, los alberguistas deben seguir unas normas y colaborar para mantener una convivencia agradable."
   },
   {
    "n": 78,
@@ -1105,7 +1112,8 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
     "tener el coche."
    ],
    "a": 1,
-   "exp": "✅ (B) 正確。文章指出「Lo único que se exige es estar en posesión del carné de alberguista」，唯一要求是持有青年旅舍會員證。\n❌ (A) 錯誤。「menores de 26 años」只是客滿時的優先條件，非強制規定。\n❌ (C) 錯誤。「mayores de 14 años」文中未列為住宿條件（14 歲是辦證費用級距）。\n❌ (D) 錯誤。「tener el coche」並非住宿要求。\n📚 出處：閱讀測驗本文 IYHF 青年旅舍住宿規定"
+   "exp": "✅ (B) 正確。文章指出「Lo único que se exige es estar en posesión del carné de alberguista」，唯一要求是持有青年旅舍會員證。\n❌ (A) 錯誤。「menores de 26 años」只是客滿時的優先條件，非強制規定。\n❌ (C) 錯誤。「mayores de 14 años」文中未列為住宿條件（14 歲是辦證費用級距）。\n❌ (D) 錯誤。「tener el coche」並非住宿要求。\n📚 出處：閱讀測驗本文 IYHF 青年旅舍住宿規定",
+   "psg": "Los albergues juveniles de la IYHF (International Young Hostel Federation) son una alternativa más que interesante a la hora de viajar barato. En un principio, se crearon con el objetivo de proporcionar a los jóvenes, que normalmente tienen poco dinero, la posibilidad de viajar; por eso se llaman albergues juveniles. Hoy, sin embargo, su clientela es muy variada: treintañeros con coche, familias con niños, parejas, grupos de chavales...No existe límite de edad para dormir en ellos aunque, si no hay suficientes plazas, siempre tienen preferencia los jóvenes menores de 26 años. Lo único que se exige es estar en posesión del carné de alberguista. Conseguirlo cuesta entre cinco euros para los jóvenes de 14 a 29 años y veinticuatro euros para grupos familiares. Casi todos los albergues sirven comida y, en zonas rurales, ofrecen, además, la posibilidad de realizar actividades deportivas relacionadas con la naturaleza. Por lo general, los albergues cierran hacia las 23:00h, y es necesario respetar el descanso nocturno hasta las 7:00h. Además, los alberguistas deben seguir unas normas y colaborar para mantener una convivencia agradable."
   },
   {
    "n": 79,
@@ -1119,7 +1127,8 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
     "Siempre tienen preferencia los treintañeros con coche."
    ],
    "a": 1,
-   "exp": "✅ (B) 正確。文章說明「si no hay suficientes plazas, siempre tienen preferencia los jóvenes menores de 26 años」，即床位不足時 26 歲以下年輕人優先。\n❌ (A) 錯誤。「las parejas que poseen el carné」並非優先對象。\n❌ (C) 錯誤。「los padres con niños」文中未列為優先。\n❌ (D) 錯誤。「los treintañeros con coche」是客群之一，但不具優先權。\n📚 出處：閱讀測驗本文 IYHF 青年旅舍優先權敘述"
+   "exp": "✅ (B) 正確。文章說明「si no hay suficientes plazas, siempre tienen preferencia los jóvenes menores de 26 años」，即床位不足時 26 歲以下年輕人優先。\n❌ (A) 錯誤。「las parejas que poseen el carné」並非優先對象。\n❌ (C) 錯誤。「los padres con niños」文中未列為優先。\n❌ (D) 錯誤。「los treintañeros con coche」是客群之一，但不具優先權。\n📚 出處：閱讀測驗本文 IYHF 青年旅舍優先權敘述",
+   "psg": "Los albergues juveniles de la IYHF (International Young Hostel Federation) son una alternativa más que interesante a la hora de viajar barato. En un principio, se crearon con el objetivo de proporcionar a los jóvenes, que normalmente tienen poco dinero, la posibilidad de viajar; por eso se llaman albergues juveniles. Hoy, sin embargo, su clientela es muy variada: treintañeros con coche, familias con niños, parejas, grupos de chavales...No existe límite de edad para dormir en ellos aunque, si no hay suficientes plazas, siempre tienen preferencia los jóvenes menores de 26 años. Lo único que se exige es estar en posesión del carné de alberguista. Conseguirlo cuesta entre cinco euros para los jóvenes de 14 a 29 años y veinticuatro euros para grupos familiares. Casi todos los albergues sirven comida y, en zonas rurales, ofrecen, además, la posibilidad de realizar actividades deportivas relacionadas con la naturaleza. Por lo general, los albergues cierran hacia las 23:00h, y es necesario respetar el descanso nocturno hasta las 7:00h. Además, los alberguistas deben seguir unas normas y colaborar para mantener una convivencia agradable."
   },
   {
    "n": 80,
@@ -1133,7 +1142,8 @@ window.APP_EXAM_PAPERS['tou-103-1-l008'] = {
     "participar en las actividades locales."
    ],
    "a": 2,
-   "exp": "✅ (C) 正確。文章最後指出「los alberguistas deben seguir unas normas y colaborar para mantener una convivencia agradable」，即須遵守旅舍規範。\n❌ (A) 錯誤。「participar en alguna fiesta de media noche」文中未提，且 23:00 後須保持安靜。\n❌ (B) 錯誤。「comer fuera de habitación」文中未提此規定。\n❌ (D) 錯誤。「participar en las actividades locales」並非維持住宿和諧的要求。\n📚 出處：閱讀測驗本文 IYHF 青年旅舍住宿規範敘述"
+   "exp": "✅ (C) 正確。文章最後指出「los alberguistas deben seguir unas normas y colaborar para mantener una convivencia agradable」，即須遵守旅舍規範。\n❌ (A) 錯誤。「participar en alguna fiesta de media noche」文中未提，且 23:00 後須保持安靜。\n❌ (B) 錯誤。「comer fuera de habitación」文中未提此規定。\n❌ (D) 錯誤。「participar en las actividades locales」並非維持住宿和諧的要求。\n📚 出處：閱讀測驗本文 IYHF 青年旅舍住宿規範敘述",
+   "psg": "Los albergues juveniles de la IYHF (International Young Hostel Federation) son una alternativa más que interesante a la hora de viajar barato. En un principio, se crearon con el objetivo de proporcionar a los jóvenes, que normalmente tienen poco dinero, la posibilidad de viajar; por eso se llaman albergues juveniles. Hoy, sin embargo, su clientela es muy variada: treintañeros con coche, familias con niños, parejas, grupos de chavales...No existe límite de edad para dormir en ellos aunque, si no hay suficientes plazas, siempre tienen preferencia los jóvenes menores de 26 años. Lo único que se exige es estar en posesión del carné de alberguista. Conseguirlo cuesta entre cinco euros para los jóvenes de 14 a 29 años y veinticuatro euros para grupos familiares. Casi todos los albergues sirven comida y, en zonas rurales, ofrecen, además, la posibilidad de realizar actividades deportivas relacionadas con la naturaleza. Por lo general, los albergues cierran hacia las 23:00h, y es necesario respetar el descanso nocturno hasta las 7:00h. Además, los alberguistas deben seguir unas normas y colaborar para mantener una convivencia agradable."
   }
  ]
 };

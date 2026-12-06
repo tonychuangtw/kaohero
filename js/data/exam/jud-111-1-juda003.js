@@ -430,7 +430,7 @@ window.APP_EXAM_PAPERS['jud-111-1-juda003'] = {
     "comprised",
     "contested",
     "consumed",
-    "compiled請依下文回答第 31 題至第 35 題People are fleeing in search of food, freedom, and safety resulting from the economic and humanitarian"
+    "compiled"
    ],
    "a": 1,
    "exp": "✅ (B) contested 是「有爭議的、被質疑的」，contested election 指結果被落選者挑戰合法性的選舉，與後文相符。\n❌ (A) comprised 是「由……組成的」，不能修飾選舉。\n❌ (C) consumed 是「被消耗的」，與選舉無關。\n❌ (D) compiled 是「被彙編的」，用於資料、書籍，不修飾選舉。\n📚 出處：英文字彙—形容詞辨析（contested election 有爭議的選舉）"
@@ -439,81 +439,76 @@ window.APP_EXAM_PAPERS['jud-111-1-juda003'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 31 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "torture",
+    "bliss",
+    "fortune",
+    "parade"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/111130_401_0204_31.webp",
-   "exp": "✅ (A) torture 是「折磨、痛苦」，face the torture of not having enough food 指每位父母都面臨無法餵飽家人的煎熬，符合飢荒的語境。\n❌ (B) bliss 是「極樂、幸福」，與糧食不足的苦境相反。\n❌ (C) fortune 是「好運、財富」，與挨餓的處境矛盾。\n❌ (D) parade 是「遊行、炫耀」，face the parade of 語意不通。\n📚 出處：英文克漏字—名詞語意判斷（torture 折磨）"
+   "exp": "✅ (A) torture 是「折磨、痛苦」，face the torture of not having enough food 指每位父母都面臨無法餵飽家人的煎熬，符合飢荒的語境。\n❌ (B) bliss 是「極樂、幸福」，與糧食不足的苦境相反。\n❌ (C) fortune 是「好運、財富」，與挨餓的處境矛盾。\n❌ (D) parade 是「遊行、炫耀」，face the parade of 語意不通。\n📚 出處：英文克漏字—名詞語意判斷（torture 折磨）",
+   "psg": "People are fleeing in search of food, freedom, and safety resulting from the economic and humanitarian catastrophe caused by 20 years of US occupation. In my home country of Afghanistan, winter is harsh and children are hungry. Almost every parent faces the 31 of not having enough food to feed his/her family. Across the country, 5 million children are on the brink of famine. Many young people are in despair; suicide is 32 . After 20 years of US occupation, my country has been left in 33 . The US and its allies did nothing to develop Afghanistan. We were made into a dependency, relying on flows of humanitarian aid rather than building our own economic capacities. The evidence? Our current economic collapse and the followed humanitarian catastrophe. Biden may have withdrawn the US military, but he has refused responsibility for America’s 34 in our country. 35 , he has added great insults to profound injury by stealing our scarce financial resources. His actions will make the bread queues longer and the number of children dying of painful hunger greater. This crime against humanity should never be forgotten."
   },
   {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 32 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "on the surface",
+    "at the edge",
+    "on the rise",
+    "at the corner"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/111130_401_0204_32.webp",
-   "exp": "✅ (C) on the rise 是「正在增加」，前句說年輕人陷入絕望，因此自殺率上升，語意連貫。\n❌ (A) on the surface 是「表面上」，suicide is on the surface 語意不完整。\n❌ (B) at the edge 是「在邊緣」，須接 of（on the edge of），單用不能說明自殺情況。\n❌ (D) at the corner 是「在轉角處」，與自殺問題無關。\n📚 出處：英文克漏字—介系詞片語（on the rise 上升中）"
+   "exp": "✅ (C) on the rise 是「正在增加」，前句說年輕人陷入絕望，因此自殺率上升，語意連貫。\n❌ (A) on the surface 是「表面上」，suicide is on the surface 語意不完整。\n❌ (B) at the edge 是「在邊緣」，須接 of（on the edge of），單用不能說明自殺情況。\n❌ (D) at the corner 是「在轉角處」，與自殺問題無關。\n📚 出處：英文克漏字—介系詞片語（on the rise 上升中）",
+   "psg": "People are fleeing in search of food, freedom, and safety resulting from the economic and humanitarian catastrophe caused by 20 years of US occupation. In my home country of Afghanistan, winter is harsh and children are hungry. Almost every parent faces the 31 of not having enough food to feed his/her family. Across the country, 5 million children are on the brink of famine. Many young people are in despair; suicide is 32 . After 20 years of US occupation, my country has been left in 33 . The US and its allies did nothing to develop Afghanistan. We were made into a dependency, relying on flows of humanitarian aid rather than building our own economic capacities. The evidence? Our current economic collapse and the followed humanitarian catastrophe. Biden may have withdrawn the US military, but he has refused responsibility for America’s 34 in our country. 35 , he has added great insults to profound injury by stealing our scarce financial resources. His actions will make the bread queues longer and the number of children dying of painful hunger greater. This crime against humanity should never be forgotten."
   },
   {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 33 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "house",
+    "bricks",
+    "peace",
+    "ruins"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/111130_401_0204_33.webp",
-   "exp": "✅ (D) ruins 是「廢墟」，be left in ruins 為固定用法「淪為廢墟、被摧毀」，與後文經濟崩潰、未獲發展相符。\n❌ (A) house 是「房子」，be left in house 不是慣用語，語意不通。\n❌ (B) bricks 是「磚塊」，left in bricks 不是慣用說法。\n❌ (C) peace 是「和平」，與作者控訴的人道災難相反。\n📚 出處：英文克漏字—慣用語（be left in ruins 化為廢墟）"
+   "exp": "✅ (D) ruins 是「廢墟」，be left in ruins 為固定用法「淪為廢墟、被摧毀」，與後文經濟崩潰、未獲發展相符。\n❌ (A) house 是「房子」，be left in house 不是慣用語，語意不通。\n❌ (B) bricks 是「磚塊」，left in bricks 不是慣用說法。\n❌ (C) peace 是「和平」，與作者控訴的人道災難相反。\n📚 出處：英文克漏字—慣用語（be left in ruins 化為廢墟）",
+   "psg": "People are fleeing in search of food, freedom, and safety resulting from the economic and humanitarian catastrophe caused by 20 years of US occupation. In my home country of Afghanistan, winter is harsh and children are hungry. Almost every parent faces the 31 of not having enough food to feed his/her family. Across the country, 5 million children are on the brink of famine. Many young people are in despair; suicide is 32 . After 20 years of US occupation, my country has been left in 33 . The US and its allies did nothing to develop Afghanistan. We were made into a dependency, relying on flows of humanitarian aid rather than building our own economic capacities. The evidence? Our current economic collapse and the followed humanitarian catastrophe. Biden may have withdrawn the US military, but he has refused responsibility for America’s 34 in our country. 35 , he has added great insults to profound injury by stealing our scarce financial resources. His actions will make the bread queues longer and the number of children dying of painful hunger greater. This crime against humanity should never be forgotten."
   },
   {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 34 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "intersection",
+    "interpretation",
+    "interrogation",
+    "intervention"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/111130_401_0204_34.webp",
-   "exp": "✅ (D) intervention 是「干預、介入」，America's intervention 指美國對阿富汗二十年的軍事介入，拜登撤軍卻不為此負責。\n❌ (A) intersection 是「交叉口、交集」，與美軍占領無關。\n❌ (B) interpretation 是「詮釋、口譯」，對「美國的詮釋」負責語意不通。\n❌ (C) interrogation 是「審問」，範圍太窄，不能概括二十年的占領。\n📚 出處：英文克漏字—形近字辨析（intervention 干預）"
+   "exp": "✅ (D) intervention 是「干預、介入」，America's intervention 指美國對阿富汗二十年的軍事介入，拜登撤軍卻不為此負責。\n❌ (A) intersection 是「交叉口、交集」，與美軍占領無關。\n❌ (B) interpretation 是「詮釋、口譯」，對「美國的詮釋」負責語意不通。\n❌ (C) interrogation 是「審問」，範圍太窄，不能概括二十年的占領。\n📚 出處：英文克漏字—形近字辨析（intervention 干預）",
+   "psg": "People are fleeing in search of food, freedom, and safety resulting from the economic and humanitarian catastrophe caused by 20 years of US occupation. In my home country of Afghanistan, winter is harsh and children are hungry. Almost every parent faces the 31 of not having enough food to feed his/her family. Across the country, 5 million children are on the brink of famine. Many young people are in despair; suicide is 32 . After 20 years of US occupation, my country has been left in 33 . The US and its allies did nothing to develop Afghanistan. We were made into a dependency, relying on flows of humanitarian aid rather than building our own economic capacities. The evidence? Our current economic collapse and the followed humanitarian catastrophe. Biden may have withdrawn the US military, but he has refused responsibility for America’s 34 in our country. 35 , he has added great insults to profound injury by stealing our scarce financial resources. His actions will make the bread queues longer and the number of children dying of painful hunger greater. This crime against humanity should never be forgotten."
   },
   {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 35 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "In case",
+    "Instead",
+    "Normally",
+    "By mistake"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/111130_401_0204_35.webp",
-   "exp": "✅ (B) Instead 是「反而、取而代之」，拜登不但不負責，反而還凍結阿富汗資金、雪上加霜，前後形成「不做 A，反做 B」的轉折。\n❌ (A) In case 是「以防萬一」，為連接詞，後面要接子句，放在句首加逗號語法不合。\n❌ (C) Normally 是「通常」，作者控訴的是特定行為，不是常態。\n❌ (D) By mistake 是「錯誤地、無意間」，作者認為這是蓄意的罪行，與 crime against humanity 的指控不符。\n📚 出處：英文克漏字—轉折副詞（instead 反而）"
+   "exp": "✅ (B) Instead 是「反而、取而代之」，拜登不但不負責，反而還凍結阿富汗資金、雪上加霜，前後形成「不做 A，反做 B」的轉折。\n❌ (A) In case 是「以防萬一」，為連接詞，後面要接子句，放在句首加逗號語法不合。\n❌ (C) Normally 是「通常」，作者控訴的是特定行為，不是常態。\n❌ (D) By mistake 是「錯誤地、無意間」，作者認為這是蓄意的罪行，與 crime against humanity 的指控不符。\n📚 出處：英文克漏字—轉折副詞（instead 反而）",
+   "psg": "People are fleeing in search of food, freedom, and safety resulting from the economic and humanitarian catastrophe caused by 20 years of US occupation. In my home country of Afghanistan, winter is harsh and children are hungry. Almost every parent faces the 31 of not having enough food to feed his/her family. Across the country, 5 million children are on the brink of famine. Many young people are in despair; suicide is 32 . After 20 years of US occupation, my country has been left in 33 . The US and its allies did nothing to develop Afghanistan. We were made into a dependency, relying on flows of humanitarian aid rather than building our own economic capacities. The evidence? Our current economic collapse and the followed humanitarian catastrophe. Biden may have withdrawn the US military, but he has refused responsibility for America’s 34 in our country. 35 , he has added great insults to profound injury by stealing our scarce financial resources. His actions will make the bread queues longer and the number of children dying of painful hunger greater. This crime against humanity should never be forgotten."
   },
   {
    "n": 36,

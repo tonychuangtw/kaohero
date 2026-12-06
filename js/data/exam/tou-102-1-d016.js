@@ -990,7 +990,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
     "Sama-sama, beg ini tidak berat.",
     "Saya sihat, terima kasih.",
     "Dia kawan baik saya.",
-    "Kamu berada di sini sebenarnya.Pencemaran bermaksud sesuatu keadaan yang bersih telah dikotori atau rosak oleh sesuatu perbuatan."
+    "Kamu berada di sini sebenarnya."
    ],
    "a": 0,
    "exp": "✅ (A) 對方道謝時應回「不客氣」（Sama-sama），並可回應行李不重，語氣自然得體。\n❌ (B) 回答「我很健康，謝謝」與道謝語境不搭。\n❌ (C) 「他是我好朋友」並非回應道謝之適切答語。\n❌ (D) 「你其實人在這裡」語意突兀，不合對話情境。\n📚 出處：馬來語會話：答謝用語 Sama-sama"
@@ -1007,7 +1007,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
     "pencemaran air"
    ],
    "a": 0,
-   "exp": "✅ (A) pencemaran binatang 並非一般環境污染類型，污染通常指空氣、水、噪音、土壤等。\n❌ (B) pencemaran udara 空氣污染為常見環境污染類型。\n❌ (C) pencemaran bunyi 噪音污染為常見環境污染類型。\n❌ (D) pencemaran air 水污染為常見環境污染類型。\n📚 出處：環境科學：環境污染之分類"
+   "exp": "✅ (A) pencemaran binatang 並非一般環境污染類型，污染通常指空氣、水、噪音、土壤等。\n❌ (B) pencemaran udara 空氣污染為常見環境污染類型。\n❌ (C) pencemaran bunyi 噪音污染為常見環境污染類型。\n❌ (D) pencemaran air 水污染為常見環境污染類型。\n📚 出處：環境科學：環境污染之分類",
+   "psg": "Pencemaran bermaksud sesuatu keadaan yang bersih telah dikotori atau rosak oleh sesuatu perbuatan. Pencemaran terdiri daripada pelbagai jenis, antaranya ialah pencemaran air, pencemaran udara dan pencemaran bunyi. Kebanyakan disebabkan oleh aktiviti manusia itu sendiri yang semata-mata ingin mengejar keuntungan tanpa menyedari kesan sampingan terhadap alam sekitar. Pencemaran air berlaku akibat sikap sesetengah manusia yang membuang sampah sarap ke dalam sungai. Perbuatan ini akan menjejaskan bekalan air bersih kepada penggunanya. Sungai-sungai turut tercemar, banyak hidupan sungai dan laut mati serta pupus akibat perbuatan yang tidak bertanggungjawab ini. Pencemaran udara berlaku akibat pelepasan asap ke ruang udara oleh kenderaan, pembakaran terbuka dan asap dari kilang-kilang. Udara tercemar boleh menyebabkan penyakit berkaitan dengan system penafasan manusia. Pencemaran bunyi pula disebabkan oleh pembangunan yang pesat. Kerja-kerja di tapak pembinaan menghasilkan pelbagai bunyi bising. Bunyi-bunyi bising ini keluar daripada jentera dan mesin yang digunakan. Sebagai kesimpulan, masalah pencemaran alam ini harus dibendung dengan segera. Pihak-pihak yang menyebabkan berlakunya pencemaran alam sekitar patut dikenakan tindakan undang-undang yang tegas. Di samping itu, masyarakat perlu dididik agar mencintai dan memelihara alam sekitar. Alam sekitar yang tidak tercemar dapat mewujudkan suasana hidup yang lebih selesa dan selamat."
   },
   {
    "n": 72,
@@ -1021,7 +1022,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
     "Mengorbankan nyawa penduduk yang tinggal di tepi sungai."
    ],
    "a": 1,
-   "exp": "✅ (B) 河川水污染最主要影響為自來水水源品質，進而影響民生供水（menjejaskan kualiti bekalan air）。\n❌ (A) 海洋生物大量死亡屬海洋污染，非河川污染之最主要影響。\n❌ (C) 損害國家形象並非水污染的主要直接後果。\n❌ (D) 造成河邊居民喪命並非河川污染的典型主要影響。\n📚 出處：環境科學：水污染的影響"
+   "exp": "✅ (B) 河川水污染最主要影響為自來水水源品質，進而影響民生供水（menjejaskan kualiti bekalan air）。\n❌ (A) 海洋生物大量死亡屬海洋污染，非河川污染之最主要影響。\n❌ (C) 損害國家形象並非水污染的主要直接後果。\n❌ (D) 造成河邊居民喪命並非河川污染的典型主要影響。\n📚 出處：環境科學：水污染的影響",
+   "psg": "Pencemaran bermaksud sesuatu keadaan yang bersih telah dikotori atau rosak oleh sesuatu perbuatan. Pencemaran terdiri daripada pelbagai jenis, antaranya ialah pencemaran air, pencemaran udara dan pencemaran bunyi. Kebanyakan disebabkan oleh aktiviti manusia itu sendiri yang semata-mata ingin mengejar keuntungan tanpa menyedari kesan sampingan terhadap alam sekitar. Pencemaran air berlaku akibat sikap sesetengah manusia yang membuang sampah sarap ke dalam sungai. Perbuatan ini akan menjejaskan bekalan air bersih kepada penggunanya. Sungai-sungai turut tercemar, banyak hidupan sungai dan laut mati serta pupus akibat perbuatan yang tidak bertanggungjawab ini. Pencemaran udara berlaku akibat pelepasan asap ke ruang udara oleh kenderaan, pembakaran terbuka dan asap dari kilang-kilang. Udara tercemar boleh menyebabkan penyakit berkaitan dengan system penafasan manusia. Pencemaran bunyi pula disebabkan oleh pembangunan yang pesat. Kerja-kerja di tapak pembinaan menghasilkan pelbagai bunyi bising. Bunyi-bunyi bising ini keluar daripada jentera dan mesin yang digunakan. Sebagai kesimpulan, masalah pencemaran alam ini harus dibendung dengan segera. Pihak-pihak yang menyebabkan berlakunya pencemaran alam sekitar patut dikenakan tindakan undang-undang yang tegas. Di samping itu, masyarakat perlu dididik agar mencintai dan memelihara alam sekitar. Alam sekitar yang tidak tercemar dapat mewujudkan suasana hidup yang lebih selesa dan selamat."
   },
   {
    "n": 73,
@@ -1035,7 +1037,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
     "Pembakaran terbuka."
    ],
    "a": 2,
-   "exp": "✅ (C) 建築工地施工並非空氣污染的主要來源，題目問「bukan punca utama」，故選此項。\n❌ (A) 車輛排放廢氣為空氣污染主要來源之一。\n❌ (B) 工廠排放廢氣為空氣污染主要來源之一。\n❌ (D) 露天燃燒為空氣污染主要來源之一。\n📚 出處：環境科學：空氣污染來源"
+   "exp": "✅ (C) 建築工地施工並非空氣污染的主要來源，題目問「bukan punca utama」，故選此項。\n❌ (A) 車輛排放廢氣為空氣污染主要來源之一。\n❌ (B) 工廠排放廢氣為空氣污染主要來源之一。\n❌ (D) 露天燃燒為空氣污染主要來源之一。\n📚 出處：環境科學：空氣污染來源",
+   "psg": "Pencemaran bermaksud sesuatu keadaan yang bersih telah dikotori atau rosak oleh sesuatu perbuatan. Pencemaran terdiri daripada pelbagai jenis, antaranya ialah pencemaran air, pencemaran udara dan pencemaran bunyi. Kebanyakan disebabkan oleh aktiviti manusia itu sendiri yang semata-mata ingin mengejar keuntungan tanpa menyedari kesan sampingan terhadap alam sekitar. Pencemaran air berlaku akibat sikap sesetengah manusia yang membuang sampah sarap ke dalam sungai. Perbuatan ini akan menjejaskan bekalan air bersih kepada penggunanya. Sungai-sungai turut tercemar, banyak hidupan sungai dan laut mati serta pupus akibat perbuatan yang tidak bertanggungjawab ini. Pencemaran udara berlaku akibat pelepasan asap ke ruang udara oleh kenderaan, pembakaran terbuka dan asap dari kilang-kilang. Udara tercemar boleh menyebabkan penyakit berkaitan dengan system penafasan manusia. Pencemaran bunyi pula disebabkan oleh pembangunan yang pesat. Kerja-kerja di tapak pembinaan menghasilkan pelbagai bunyi bising. Bunyi-bunyi bising ini keluar daripada jentera dan mesin yang digunakan. Sebagai kesimpulan, masalah pencemaran alam ini harus dibendung dengan segera. Pihak-pihak yang menyebabkan berlakunya pencemaran alam sekitar patut dikenakan tindakan undang-undang yang tegas. Di samping itu, masyarakat perlu dididik agar mencintai dan memelihara alam sekitar. Alam sekitar yang tidak tercemar dapat mewujudkan suasana hidup yang lebih selesa dan selamat."
   },
   {
    "n": 74,
@@ -1049,7 +1052,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
     "Pencemaran alam sekitar boleh menjejaskan kesihatan dan kualiti hidup."
    ],
    "a": 2,
-   "exp": "✅ (C) 此句稱受污染的環境能帶來更舒適安全的生活，與事實相反，故為不正確之敘述。\n❌ (A) 河川污染導致水中生物死亡滅絕，敘述正確。\n❌ (B) 車輛增加使空氣污染惡化，敘述正確。\n❌ (D) 環境污染會影響健康與生活品質，敘述正確。\n📚 出處：環境科學：環境污染之影響"
+   "exp": "✅ (C) 此句稱受污染的環境能帶來更舒適安全的生活，與事實相反，故為不正確之敘述。\n❌ (A) 河川污染導致水中生物死亡滅絕，敘述正確。\n❌ (B) 車輛增加使空氣污染惡化，敘述正確。\n❌ (D) 環境污染會影響健康與生活品質，敘述正確。\n📚 出處：環境科學：環境污染之影響",
+   "psg": "Pencemaran bermaksud sesuatu keadaan yang bersih telah dikotori atau rosak oleh sesuatu perbuatan. Pencemaran terdiri daripada pelbagai jenis, antaranya ialah pencemaran air, pencemaran udara dan pencemaran bunyi. Kebanyakan disebabkan oleh aktiviti manusia itu sendiri yang semata-mata ingin mengejar keuntungan tanpa menyedari kesan sampingan terhadap alam sekitar. Pencemaran air berlaku akibat sikap sesetengah manusia yang membuang sampah sarap ke dalam sungai. Perbuatan ini akan menjejaskan bekalan air bersih kepada penggunanya. Sungai-sungai turut tercemar, banyak hidupan sungai dan laut mati serta pupus akibat perbuatan yang tidak bertanggungjawab ini. Pencemaran udara berlaku akibat pelepasan asap ke ruang udara oleh kenderaan, pembakaran terbuka dan asap dari kilang-kilang. Udara tercemar boleh menyebabkan penyakit berkaitan dengan system penafasan manusia. Pencemaran bunyi pula disebabkan oleh pembangunan yang pesat. Kerja-kerja di tapak pembinaan menghasilkan pelbagai bunyi bising. Bunyi-bunyi bising ini keluar daripada jentera dan mesin yang digunakan. Sebagai kesimpulan, masalah pencemaran alam ini harus dibendung dengan segera. Pihak-pihak yang menyebabkan berlakunya pencemaran alam sekitar patut dikenakan tindakan undang-undang yang tegas. Di samping itu, masyarakat perlu dididik agar mencintai dan memelihara alam sekitar. Alam sekitar yang tidak tercemar dapat mewujudkan suasana hidup yang lebih selesa dan selamat."
   },
   {
    "n": 75,
@@ -1060,10 +1064,11 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
     "ditamatkan",
     "diselesaikan",
     "diberes",
-    "diatasiMenurut istilah saintifik, obesiti berlaku apabila seseorang makan lebih banyak makanan yang berkaloridaripada bahan yang dibakar oleh tubuhnya.Sudah menjadi lumrah ibu bapa hanya memberikan yang terbaik untuk anak mereka. Ada ibu bapa yang"
+    "diatasi"
    ],
    "a": 3,
-   "exp": "✅ (D) dibendung 意為「被阻擋、被遏止」，引申為問題被控制、克服（diatasi）。\n❌ (A) ditamatkan 意為「被終止」，語意不完全相符。\n❌ (B) diselesaikan 意為「被解決」，層次略有不同。\n❌ (C) diberes 意為「被整理」，與遏止污染語意不符。\n📚 出處：馬來語詞彙：bendung（阻擋／遏止）之引申義"
+   "exp": "✅ (D) dibendung 意為「被阻擋、被遏止」，引申為問題被控制、克服（diatasi）。\n❌ (A) ditamatkan 意為「被終止」，語意不完全相符。\n❌ (B) diselesaikan 意為「被解決」，層次略有不同。\n❌ (C) diberes 意為「被整理」，與遏止污染語意不符。\n📚 出處：馬來語詞彙：bendung（阻擋／遏止）之引申義",
+   "psg": "Pencemaran bermaksud sesuatu keadaan yang bersih telah dikotori atau rosak oleh sesuatu perbuatan. Pencemaran terdiri daripada pelbagai jenis, antaranya ialah pencemaran air, pencemaran udara dan pencemaran bunyi. Kebanyakan disebabkan oleh aktiviti manusia itu sendiri yang semata-mata ingin mengejar keuntungan tanpa menyedari kesan sampingan terhadap alam sekitar. Pencemaran air berlaku akibat sikap sesetengah manusia yang membuang sampah sarap ke dalam sungai. Perbuatan ini akan menjejaskan bekalan air bersih kepada penggunanya. Sungai-sungai turut tercemar, banyak hidupan sungai dan laut mati serta pupus akibat perbuatan yang tidak bertanggungjawab ini. Pencemaran udara berlaku akibat pelepasan asap ke ruang udara oleh kenderaan, pembakaran terbuka dan asap dari kilang-kilang. Udara tercemar boleh menyebabkan penyakit berkaitan dengan system penafasan manusia. Pencemaran bunyi pula disebabkan oleh pembangunan yang pesat. Kerja-kerja di tapak pembinaan menghasilkan pelbagai bunyi bising. Bunyi-bunyi bising ini keluar daripada jentera dan mesin yang digunakan. Sebagai kesimpulan, masalah pencemaran alam ini harus dibendung dengan segera. Pihak-pihak yang menyebabkan berlakunya pencemaran alam sekitar patut dikenakan tindakan undang-undang yang tegas. Di samping itu, masyarakat perlu dididik agar mencintai dan memelihara alam sekitar. Alam sekitar yang tidak tercemar dapat mewujudkan suasana hidup yang lebih selesa dan selamat."
   },
   {
    "n": 76,
@@ -1077,7 +1082,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
     "Sering makan makanan berkalori agar tubuh dapat membakarnya."
    ],
    "a": 2,
-   "exp": "✅ (C) 依題幹，肥胖（obesiti）指攝取熱量多於身體所需與燃燒，即吃超過身體所需。\n❌ (A) 只說吃很多高熱量食物，未點出「超過所需」的核心。\n❌ (B) 身體來不及燃燒熱量為結果描述，非定義重點。\n❌ (D) 常吃高熱量食物以使身體燃燒，與肥胖定義相反。\n📚 出處：健康常識：肥胖（obesiti）之定義"
+   "exp": "✅ (C) 依題幹，肥胖（obesiti）指攝取熱量多於身體所需與燃燒，即吃超過身體所需。\n❌ (A) 只說吃很多高熱量食物，未點出「超過所需」的核心。\n❌ (B) 身體來不及燃燒熱量為結果描述，非定義重點。\n❌ (D) 常吃高熱量食物以使身體燃燒，與肥胖定義相反。\n📚 出處：健康常識：肥胖（obesiti）之定義",
+   "psg": "Menurut istilah saintifik, obesiti berlaku apabila seseorang makan lebih banyak makanan yang berkalori daripada bahan yang dibakar oleh tubuhnya. Sudah menjadi lumrah ibu bapa hanya memberikan yang terbaik untuk anak mereka. Ada ibu bapa yang terlalu memanjakan anak-anak sehingga gagal mengawal pemakanan mereka. Mereka gembira melihat anak mereka gemuk. Hal ini menandakan anak mereka mendapat cukup makanan. Anak yang mengalami obesiti akan berhadapan dengan masalah berat badan berlebihan sepanjang hayat mereka. Apabila gemuk, kanak-kanak ini akan terus mengamalkan pemakanan yang berlebihan kerana mereka memerlukan lebih banyak tenaga untuk bergerak. Kesannya akan mendatangkan penyakit yang kronik seperti sakit jantung, kencing manis, tekanan darah tinggi dan barah. Ibu bapa yang mempunyai anak yang terlalu gemuk perlu mendapatkan khimat nasihat daripada pakar pediatrik, pakar pemakanan atau pakar diet. Walau bagaimanapun, tiada jaminan nasihat pakar dapat menghasilkan keputusan yang positif. Jalan yang paling baik adalah dengan mengawal pemakanan anak-anak dan menjaga kesihatan mereka. Bak kata pepatah alah bias tegal biasa."
   },
   {
    "n": 77,
@@ -1091,7 +1097,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
     "Kerana anak-anak mereka terlalu lapar."
    ],
    "a": 2,
-   "exp": "✅ (C) 文中指出父母過度寵溺孩子（terlalu memanjakan anak-anak），以致無法控制其飲食。\n❌ (A) 證明孩子吃得夠並非父母失控之原因。\n❌ (B) 父母希望孩子胖並非文中所述原因。\n❌ (D) 孩子太餓並非父母無法控制飲食之根本原因。\n📚 出處：閱讀理解：父母溺愛與兒童飲食"
+   "exp": "✅ (C) 文中指出父母過度寵溺孩子（terlalu memanjakan anak-anak），以致無法控制其飲食。\n❌ (A) 證明孩子吃得夠並非父母失控之原因。\n❌ (B) 父母希望孩子胖並非文中所述原因。\n❌ (D) 孩子太餓並非父母無法控制飲食之根本原因。\n📚 出處：閱讀理解：父母溺愛與兒童飲食",
+   "psg": "Menurut istilah saintifik, obesiti berlaku apabila seseorang makan lebih banyak makanan yang berkalori daripada bahan yang dibakar oleh tubuhnya. Sudah menjadi lumrah ibu bapa hanya memberikan yang terbaik untuk anak mereka. Ada ibu bapa yang terlalu memanjakan anak-anak sehingga gagal mengawal pemakanan mereka. Mereka gembira melihat anak mereka gemuk. Hal ini menandakan anak mereka mendapat cukup makanan. Anak yang mengalami obesiti akan berhadapan dengan masalah berat badan berlebihan sepanjang hayat mereka. Apabila gemuk, kanak-kanak ini akan terus mengamalkan pemakanan yang berlebihan kerana mereka memerlukan lebih banyak tenaga untuk bergerak. Kesannya akan mendatangkan penyakit yang kronik seperti sakit jantung, kencing manis, tekanan darah tinggi dan barah. Ibu bapa yang mempunyai anak yang terlalu gemuk perlu mendapatkan khimat nasihat daripada pakar pediatrik, pakar pemakanan atau pakar diet. Walau bagaimanapun, tiada jaminan nasihat pakar dapat menghasilkan keputusan yang positif. Jalan yang paling baik adalah dengan mengawal pemakanan anak-anak dan menjaga kesihatan mereka. Bak kata pepatah alah bias tegal biasa."
   },
   {
    "n": 78,
@@ -1105,7 +1112,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
     "Menjaga makanan dan selalu bersenam."
    ],
    "a": 3,
-   "exp": "✅ (D) 避免慢性病須注意飲食並規律運動（menjaga makanan dan selalu bersenam）。\n❌ (A) 大吃後才運動並非正確保健方式。\n❌ (B) 每月看醫生並非預防慢性病之主要方法。\n❌ (C) 為獲取能量而活動並非預防疾病之道。\n📚 出處：健康常識：慢性病之預防"
+   "exp": "✅ (D) 避免慢性病須注意飲食並規律運動（menjaga makanan dan selalu bersenam）。\n❌ (A) 大吃後才運動並非正確保健方式。\n❌ (B) 每月看醫生並非預防慢性病之主要方法。\n❌ (C) 為獲取能量而活動並非預防疾病之道。\n📚 出處：健康常識：慢性病之預防",
+   "psg": "Menurut istilah saintifik, obesiti berlaku apabila seseorang makan lebih banyak makanan yang berkalori daripada bahan yang dibakar oleh tubuhnya. Sudah menjadi lumrah ibu bapa hanya memberikan yang terbaik untuk anak mereka. Ada ibu bapa yang terlalu memanjakan anak-anak sehingga gagal mengawal pemakanan mereka. Mereka gembira melihat anak mereka gemuk. Hal ini menandakan anak mereka mendapat cukup makanan. Anak yang mengalami obesiti akan berhadapan dengan masalah berat badan berlebihan sepanjang hayat mereka. Apabila gemuk, kanak-kanak ini akan terus mengamalkan pemakanan yang berlebihan kerana mereka memerlukan lebih banyak tenaga untuk bergerak. Kesannya akan mendatangkan penyakit yang kronik seperti sakit jantung, kencing manis, tekanan darah tinggi dan barah. Ibu bapa yang mempunyai anak yang terlalu gemuk perlu mendapatkan khimat nasihat daripada pakar pediatrik, pakar pemakanan atau pakar diet. Walau bagaimanapun, tiada jaminan nasihat pakar dapat menghasilkan keputusan yang positif. Jalan yang paling baik adalah dengan mengawal pemakanan anak-anak dan menjaga kesihatan mereka. Bak kata pepatah alah bias tegal biasa."
   },
   {
    "n": 79,
@@ -1119,7 +1127,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
     "Kanak-kanak yang gemuk memerlukan makanan yang berlebihan untuk mendapatkan tenaga."
    ],
    "a": 1,
-   "exp": "✅ (B) 稱專家對肥胖的建議「總是正確」過於絕對，文中並無此保證，故為不正確敘述。\n❌ (A) 肥胖確實有害，敘述正確。\n❌ (C) 心臟病、糖尿病、高血壓與肥胖有關，敘述正確。\n❌ (D) 胖小孩需過量食物以獲取能量，符合文意。\n📚 出處：閱讀理解：肥胖與慢性病關聯"
+   "exp": "✅ (B) 稱專家對肥胖的建議「總是正確」過於絕對，文中並無此保證，故為不正確敘述。\n❌ (A) 肥胖確實有害，敘述正確。\n❌ (C) 心臟病、糖尿病、高血壓與肥胖有關，敘述正確。\n❌ (D) 胖小孩需過量食物以獲取能量，符合文意。\n📚 出處：閱讀理解：肥胖與慢性病關聯",
+   "psg": "Menurut istilah saintifik, obesiti berlaku apabila seseorang makan lebih banyak makanan yang berkalori daripada bahan yang dibakar oleh tubuhnya. Sudah menjadi lumrah ibu bapa hanya memberikan yang terbaik untuk anak mereka. Ada ibu bapa yang terlalu memanjakan anak-anak sehingga gagal mengawal pemakanan mereka. Mereka gembira melihat anak mereka gemuk. Hal ini menandakan anak mereka mendapat cukup makanan. Anak yang mengalami obesiti akan berhadapan dengan masalah berat badan berlebihan sepanjang hayat mereka. Apabila gemuk, kanak-kanak ini akan terus mengamalkan pemakanan yang berlebihan kerana mereka memerlukan lebih banyak tenaga untuk bergerak. Kesannya akan mendatangkan penyakit yang kronik seperti sakit jantung, kencing manis, tekanan darah tinggi dan barah. Ibu bapa yang mempunyai anak yang terlalu gemuk perlu mendapatkan khimat nasihat daripada pakar pediatrik, pakar pemakanan atau pakar diet. Walau bagaimanapun, tiada jaminan nasihat pakar dapat menghasilkan keputusan yang positif. Jalan yang paling baik adalah dengan mengawal pemakanan anak-anak dan menjaga kesihatan mereka. Bak kata pepatah alah bias tegal biasa."
   },
   {
    "n": 80,
@@ -1133,7 +1142,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d016'] = {
     "menjadi kemestian"
    ],
    "a": 0,
-   "exp": "✅ (A) rangkai kata「menjadi lumrah」意為「成為習慣、司空見慣」，即 menjadi kebiasaan。\n❌ (B) sering berlaku 意為「經常發生」，未表達「成為慣例」之意。\n❌ (C) sesuatu yang wajar 意為「理所當然之事」，語意略有偏差。\n❌ (D) menjadi kemestian 意為「成為必然／必須」，與原意不同。\n📚 出處：馬來語片語：lumrah（習慣、常態）之詞義"
+   "exp": "✅ (A) rangkai kata「menjadi lumrah」意為「成為習慣、司空見慣」，即 menjadi kebiasaan。\n❌ (B) sering berlaku 意為「經常發生」，未表達「成為慣例」之意。\n❌ (C) sesuatu yang wajar 意為「理所當然之事」，語意略有偏差。\n❌ (D) menjadi kemestian 意為「成為必然／必須」，與原意不同。\n📚 出處：馬來語片語：lumrah（習慣、常態）之詞義",
+   "psg": "Menurut istilah saintifik, obesiti berlaku apabila seseorang makan lebih banyak makanan yang berkalori daripada bahan yang dibakar oleh tubuhnya. Sudah menjadi lumrah ibu bapa hanya memberikan yang terbaik untuk anak mereka. Ada ibu bapa yang terlalu memanjakan anak-anak sehingga gagal mengawal pemakanan mereka. Mereka gembira melihat anak mereka gemuk. Hal ini menandakan anak mereka mendapat cukup makanan. Anak yang mengalami obesiti akan berhadapan dengan masalah berat badan berlebihan sepanjang hayat mereka. Apabila gemuk, kanak-kanak ini akan terus mengamalkan pemakanan yang berlebihan kerana mereka memerlukan lebih banyak tenaga untuk bergerak. Kesannya akan mendatangkan penyakit yang kronik seperti sakit jantung, kencing manis, tekanan darah tinggi dan barah. Ibu bapa yang mempunyai anak yang terlalu gemuk perlu mendapatkan khimat nasihat daripada pakar pediatrik, pakar pemakanan atau pakar diet. Walau bagaimanapun, tiada jaminan nasihat pakar dapat menghasilkan keputusan yang positif. Jalan yang paling baik adalah dengan mengawal pemakanan anak-anak dan menjaga kesihatan mereka. Bak kata pepatah alah bias tegal biasa."
   }
  ]
 };

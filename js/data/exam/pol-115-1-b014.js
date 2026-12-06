@@ -710,7 +710,7 @@ window.APP_EXAM_PAPERS['pol-115-1-b014'] = {
     "Flashover is the transition phase in which all combustible materials in an enclosed area ignitenearly simultaneously due to rapid heat buildup.",
     "Backdraft occurs when accumulated hot gases in an oxygen-deprived space ignite explosivelyafter fresh air is introduced.",
     "Thermal layering is the stratification of heat and smoke into layers, with hotter gases accumulatingnear the ceiling.",
-    "Fire load is the total number of firefighters assigned to an emergency incident.請依下文回答第 51 題至第 55 題Emergency medical services are essential in saving lives during critical situations. When EMS"
+    "Fire load is the total number of firefighters assigned to an emergency incident."
    ],
    "a": 3,
    "exp": "✅ (D) 此項敘述錯誤：fire load（火載量）指某一空間內所有可燃物完全燃燒所能釋出的總熱量，用以評估火災規模與延時，與現場出動的消防人員人數毫無關係。\n❌ (A) 敘述正確，flashover（閃燃）是密閉空間內熱蓄積至一定程度，可燃物幾乎同時起火的轉捩階段。\n❌ (B) 敘述正確，backdraft（回燃）是缺氧空間內蓄積的高溫可燃氣體，於新鮮空氣進入後爆炸性燃燒。\n❌ (C) 敘述正確，thermal layering（熱分層）指熱氣與煙依溫度分層，高溫氣體聚集於天花板附近。\n📚 出處：火災行為專有名詞 flashover／backdraft／thermal layering／fire load。"
@@ -719,48 +719,44 @@ window.APP_EXAM_PAPERS['pol-115-1-b014'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 51 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "procrastination",
+    "assessment",
+    "hesitation",
+    "movement"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/115060_206_0206_51.webp",
-   "exp": "✅ (B) assessment 意為「評估」，initial assessment（初步評估）是救護人員到達現場後的首要步驟，目的在快速找出危及生命的狀況，與後句 to identify life-threatening conditions 完全對應。\n❌ (A) procrastination 意為拖延，在緊急現場拖延與救命目的相反。\n❌ (C) hesitation 意為猶豫，同樣無法用來「辨識危及生命的狀況」。\n❌ (D) movement 意為移動，無法承接 perform an initial 的評估語意。\n📚 出處：到院前救護 initial assessment（初評）；字彙 procrastination／hesitation。"
+   "exp": "✅ (B) assessment 意為「評估」，initial assessment（初步評估）是救護人員到達現場後的首要步驟，目的在快速找出危及生命的狀況，與後句 to identify life-threatening conditions 完全對應。\n❌ (A) procrastination 意為拖延，在緊急現場拖延與救命目的相反。\n❌ (C) hesitation 意為猶豫，同樣無法用來「辨識危及生命的狀況」。\n❌ (D) movement 意為移動，無法承接 perform an initial 的評估語意。\n📚 出處：到院前救護 initial assessment（初評）；字彙 procrastination／hesitation。",
+   "psg": "Emergency medical services are essential in saving lives during critical situations. When EMS personnel arrive at a scene, they must quickly perform an initial 51 to identify life-threatening conditions. Based on their findings, they apply appropriate treatment skills such as airway management, bleeding control, or CPR. Modern ambulances are equipped with advanced medical 52 , including oxygen systems and monitoring devices. These tools allow EMS teams to provide immediate care before reaching the hospital. However, using this equipment effectively requires proper training and experience. In addition, communication and teamwork are important during emergency response. Clear instructions and cooperation help reduce the risk of 53 and improve efficiency. During transport, continuous monitoring ensures that any changes in the patient’s condition are detected early. Without proper skills and equipment, emergency care may become less effective and more 54 . Therefore, regular training and preparation are necessary to maintain high standards of 55 care."
   },
   {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 52 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "apparatus",
+    "ornamentation",
+    "infrastructure",
+    "inventory"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/115060_206_0206_52.webp",
-   "exp": "✅ (A) apparatus 意為「器材、裝置」，medical apparatus 指醫療器材，與後方列舉的氧氣系統與監測儀器相符，且下文 using this equipment 也以 equipment 回指，證實空格填的是器材。\n❌ (B) ornamentation 意為裝飾，救護車上的氧氣與監測設備並非裝飾品。\n❌ (C) infrastructure 指道路、電力等大型基礎建設，不用於車上可攜設備。\n❌ (D) inventory 指庫存清單或存貨，強調數量盤點，無法被「使用（using this equipment）」。\n📚 出處：字彙辨析 apparatus／infrastructure／inventory；上下文回指 equipment。"
+   "exp": "✅ (A) apparatus 意為「器材、裝置」，medical apparatus 指醫療器材，與後方列舉的氧氣系統與監測儀器相符，且下文 using this equipment 也以 equipment 回指，證實空格填的是器材。\n❌ (B) ornamentation 意為裝飾，救護車上的氧氣與監測設備並非裝飾品。\n❌ (C) infrastructure 指道路、電力等大型基礎建設，不用於車上可攜設備。\n❌ (D) inventory 指庫存清單或存貨，強調數量盤點，無法被「使用（using this equipment）」。\n📚 出處：字彙辨析 apparatus／infrastructure／inventory；上下文回指 equipment。",
+   "psg": "Emergency medical services are essential in saving lives during critical situations. When EMS personnel arrive at a scene, they must quickly perform an initial 51 to identify life-threatening conditions. Based on their findings, they apply appropriate treatment skills such as airway management, bleeding control, or CPR. Modern ambulances are equipped with advanced medical 52 , including oxygen systems and monitoring devices. These tools allow EMS teams to provide immediate care before reaching the hospital. However, using this equipment effectively requires proper training and experience. In addition, communication and teamwork are important during emergency response. Clear instructions and cooperation help reduce the risk of 53 and improve efficiency. During transport, continuous monitoring ensures that any changes in the patient’s condition are detected early. Without proper skills and equipment, emergency care may become less effective and more 54 . Therefore, regular training and preparation are necessary to maintain high standards of 55 care."
   },
   {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "A. clarity ＿＿＿ B. complacency ＿＿＿ C. miscommunication D. negligence",
+   "q": "依短文選出第 53 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "clarity",
+    "complacency",
+    "miscommunication",
+    "negligence"
    ],
    "psg": "Emergency medical services are essential in saving lives during critical situations. When EMS personnel arrive at a scene, they must quickly perform an initial 51 to identify life-threatening conditions. Based on their findings, they apply appropriate treatment skills such as airway management, bleeding control, or CPR. Modern ambulances are equipped with advanced medical 52 , including oxygen systems and monitoring devices. These tools allow EMS teams to provide immediate care before reaching the hospital. However, using this equipment effectively requires proper training and experience. In addition, communication and teamwork are important during emergency response. Clear instructions and cooperation help reduce the risk of 53 and improve efficiency. During transport, continuous monitoring ensures that any changes in the patient’s condition are detected early. Without proper skills and equipment, emergency care may become less effective and more 54 . Therefore, regular training and preparation are necessary to maintain high standards of 55 care.",
-   "needfig": true,
-   "fig": "img/q/115060_206_0206_53.webp",
    "a": 2,
    "exp": "✅ (C) miscommunication 意為「溝通不良、傳達錯誤」。前句提到清楚的指令與合作，空格處說這些能降低「＿＿的風險」並提升效率，唯有溝通失誤才是清楚指令所要防範的對象。\n❌ (A) clarity 意為清晰明確，是好事，不會是要降低的「風險」。\n❌ (B) complacency 意為自滿懈怠，與清楚指令、團隊合作沒有直接因果關係。\n❌ (D) negligence 意為過失疏忽，語意偏向責任認定，不如溝通失誤與前句的 clear instructions 對應緊密。\n📚 出處：字彙辨析 miscommunication／complacency／negligence；上下文連貫。"
   },
@@ -768,33 +764,31 @@ window.APP_EXAM_PAPERS['pol-115-1-b014'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 54 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "precarious",
+    "methodical",
+    "sustainable",
+    "conventional"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/115060_206_0206_54.webp",
-   "exp": "✅ (A) precarious 意為「不穩固的、充滿風險的」。句意為若缺乏適當技能與器材，緊急救護會變得比較無效且更加危險，與前半 less effective 形成同方向的負面並列。\n❌ (B) methodical 意為有條理的，屬正面評價，與 less effective 方向相反。\n❌ (C) sustainable 意為可持續的，同為正面語意，不合並列邏輯。\n❌ (D) conventional 意為傳統的、常規的，中性描述，無法與 less effective 並列構成負面結果。\n📚 出處：字彙辨析 precarious／methodical／sustainable／conventional；and 連接同方向語意。"
+   "exp": "✅ (A) precarious 意為「不穩固的、充滿風險的」。句意為若缺乏適當技能與器材，緊急救護會變得比較無效且更加危險，與前半 less effective 形成同方向的負面並列。\n❌ (B) methodical 意為有條理的，屬正面評價，與 less effective 方向相反。\n❌ (C) sustainable 意為可持續的，同為正面語意，不合並列邏輯。\n❌ (D) conventional 意為傳統的、常規的，中性描述，無法與 less effective 並列構成負面結果。\n📚 出處：字彙辨析 precarious／methodical／sustainable／conventional；and 連接同方向語意。",
+   "psg": "Emergency medical services are essential in saving lives during critical situations. When EMS personnel arrive at a scene, they must quickly perform an initial 51 to identify life-threatening conditions. Based on their findings, they apply appropriate treatment skills such as airway management, bleeding control, or CPR. Modern ambulances are equipped with advanced medical 52 , including oxygen systems and monitoring devices. These tools allow EMS teams to provide immediate care before reaching the hospital. However, using this equipment effectively requires proper training and experience. In addition, communication and teamwork are important during emergency response. Clear instructions and cooperation help reduce the risk of 53 and improve efficiency. During transport, continuous monitoring ensures that any changes in the patient’s condition are detected early. Without proper skills and equipment, emergency care may become less effective and more 54 . Therefore, regular training and preparation are necessary to maintain high standards of 55 care."
   },
   {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 55 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "palliative",
+    "remedial",
+    "prehospital",
+    "therapeutic"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/115060_206_0206_55.webp",
-   "exp": "✅ (C) prehospital care 即「到院前救護」，整段文章談的正是救護人員在送達醫院前所提供的照護（before reaching the hospital），故維持高標準者即為到院前救護。\n❌ (A) palliative care 指安寧緩和照護，針對末期病人減輕痛苦，與緊急救護無關。\n❌ (B) remedial care 泛指補救性措施，並非救護專業用語，無法呼應全文主旨。\n❌ (D) therapeutic care 指治療性照護，範圍過於廣泛，未點出本文強調的「到院前」階段。\n📚 出處：緊急醫療救護 prehospital care；字彙 palliative／remedial／therapeutic。"
+   "exp": "✅ (C) prehospital care 即「到院前救護」，整段文章談的正是救護人員在送達醫院前所提供的照護（before reaching the hospital），故維持高標準者即為到院前救護。\n❌ (A) palliative care 指安寧緩和照護，針對末期病人減輕痛苦，與緊急救護無關。\n❌ (B) remedial care 泛指補救性措施，並非救護專業用語，無法呼應全文主旨。\n❌ (D) therapeutic care 指治療性照護，範圍過於廣泛，未點出本文強調的「到院前」階段。\n📚 出處：緊急醫療救護 prehospital care；字彙 palliative／remedial／therapeutic。",
+   "psg": "Emergency medical services are essential in saving lives during critical situations. When EMS personnel arrive at a scene, they must quickly perform an initial 51 to identify life-threatening conditions. Based on their findings, they apply appropriate treatment skills such as airway management, bleeding control, or CPR. Modern ambulances are equipped with advanced medical 52 , including oxygen systems and monitoring devices. These tools allow EMS teams to provide immediate care before reaching the hospital. However, using this equipment effectively requires proper training and experience. In addition, communication and teamwork are important during emergency response. Clear instructions and cooperation help reduce the risk of 53 and improve efficiency. During transport, continuous monitoring ensures that any changes in the patient’s condition are detected early. Without proper skills and equipment, emergency care may become less effective and more 54 . Therefore, regular training and preparation are necessary to maintain high standards of 55 care."
   },
   {
    "n": 56,

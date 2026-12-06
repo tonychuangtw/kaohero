@@ -574,7 +574,7 @@ window.APP_EXAM_PAPERS['jud-103-1-judc002'] = {
     "Yes, I don’t mind.",
     "No, not at all.",
     "Yes, please.",
-    "No, it’s too cold.請依下文回答第 41 題至第 45 題：Around the world, more and more women are working outside the home. In the United States, around70 percent of women with children under 18 41 another job besides that of mother and homemaker."
+    "No, it’s too cold."
    ],
    "a": 1,
    "exp": "✅ (B) 「Would you mind ~ing?」是問「你介意…嗎？」，同意幫忙要用否定回答：「No, not at all.」（一點也不介意），Mary才會道謝。\n❌ (A) 「Yes」表示介意，與後面「I don’t mind」矛盾。\n❌ (C) 「Yes, please.」用於回應提供協助的詢問，用在此處等於說介意。\n❌ (D) 「No」雖表示不介意，但接「太冷了」等於拒絕開窗，Mary不會說謝謝。\n📚 出處：英文會話－Would you mind 句型之回答"
@@ -583,77 +583,72 @@ window.APP_EXAM_PAPERS['jud-103-1-judc002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "has",
+    "they have",
+    "who have",
+    "have"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/103120_151_0222_41.webp",
-   "exp": "✅ (D) 句子主詞是「70 percent of women with children under 18」，percent of 後接複數名詞 women，動詞用複數「have」，且此處需要主要動詞。\n❌ (A) 「has」是單數動詞，與複數主詞不一致。\n❌ (B) 主詞已存在，再加「they」造成主詞重複，文法錯誤。\n❌ (C) 「who have」形成關係子句，使整句缺少主要動詞。\n📚 出處：英文文法－主詞與動詞一致（percent of＋名詞）"
+   "exp": "✅ (D) 句子主詞是「70 percent of women with children under 18」，percent of 後接複數名詞 women，動詞用複數「have」，且此處需要主要動詞。\n❌ (A) 「has」是單數動詞，與複數主詞不一致。\n❌ (B) 主詞已存在，再加「they」造成主詞重複，文法錯誤。\n❌ (C) 「who have」形成關係子句，使整句缺少主要動詞。\n📚 出處：英文文法－主詞與動詞一致（percent of＋名詞）",
+   "psg": "Around the world, more and more women are working outside the home. In the United States, around 70 percent of women with children under 18 41 another job besides that of mother and homemaker. Most 42 in traditional fields for women, such as clerical, sales, education, and service. However, a growing number choose a career 43 necessitates spending many hours away from home. These women are engineers, politicians, doctors, lawyers, and scientists, and a few have begun to occupy executive positions in business, government, and banking, 44 through the so-called glass ceiling. Nowadays, some women work full time, some part time, and some seek creative solutions 45 flex-time work schedules and job sharing. Many are single mothers raising children by themselves. But in most cases, one income in the household is simply not enough, so both parents must work to support the family."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "employ",
+    "are employed",
+    "are employing",
+    "will employ"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/103120_151_0222_42.webp"
+   "psg": "Around the world, more and more women are working outside the home. In the United States, around 70 percent of women with children under 18 41 another job besides that of mother and homemaker. Most 42 in traditional fields for women, such as clerical, sales, education, and service. However, a growing number choose a career 43 necessitates spending many hours away from home. These women are engineers, politicians, doctors, lawyers, and scientists, and a few have begun to occupy executive positions in business, government, and banking, 44 through the so-called glass ceiling. Nowadays, some women work full time, some part time, and some seek creative solutions 45 flex-time work schedules and job sharing. Many are single mothers raising children by themselves. But in most cases, one income in the household is simply not enough, so both parents must work to support the family."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "that",
+    "who",
+    "what",
+    "whose"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/103120_151_0222_43.webp"
+   "psg": "Around the world, more and more women are working outside the home. In the United States, around 70 percent of women with children under 18 41 another job besides that of mother and homemaker. Most 42 in traditional fields for women, such as clerical, sales, education, and service. However, a growing number choose a career 43 necessitates spending many hours away from home. These women are engineers, politicians, doctors, lawyers, and scientists, and a few have begun to occupy executive positions in business, government, and banking, 44 through the so-called glass ceiling. Nowadays, some women work full time, some part time, and some seek creative solutions 45 flex-time work schedules and job sharing. Many are single mothers raising children by themselves. But in most cases, one income in the household is simply not enough, so both parents must work to support the family."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "breaks",
+    "break",
+    "breaking",
+    "broken"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/103120_151_0222_44.webp"
+   "psg": "Around the world, more and more women are working outside the home. In the United States, around 70 percent of women with children under 18 41 another job besides that of mother and homemaker. Most 42 in traditional fields for women, such as clerical, sales, education, and service. However, a growing number choose a career 43 necessitates spending many hours away from home. These women are engineers, politicians, doctors, lawyers, and scientists, and a few have begun to occupy executive positions in business, government, and banking, 44 through the so-called glass ceiling. Nowadays, some women work full time, some part time, and some seek creative solutions 45 flex-time work schedules and job sharing. Many are single mothers raising children by themselves. But in most cases, one income in the household is simply not enough, so both parents must work to support the family."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "now that",
+    "so that",
+    "even though",
+    "such as"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/103120_151_0222_45.webp"
+   "psg": "Around the world, more and more women are working outside the home. In the United States, around 70 percent of women with children under 18 41 another job besides that of mother and homemaker. Most 42 in traditional fields for women, such as clerical, sales, education, and service. However, a growing number choose a career 43 necessitates spending many hours away from home. These women are engineers, politicians, doctors, lawyers, and scientists, and a few have begun to occupy executive positions in business, government, and banking, 44 through the so-called glass ceiling. Nowadays, some women work full time, some part time, and some seek creative solutions 45 flex-time work schedules and job sharing. Many are single mothers raising children by themselves. But in most cases, one income in the household is simply not enough, so both parents must work to support the family."
   },
   {
    "n": 46,

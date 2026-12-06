@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda003'] = {
     "maintenance",
     "management",
     "membership",
-    "modification請依下文回答第 21 題至第 25 題Maintaining a healthy lifestyle is important for both physical and mental well-being. Many people"
+    "modification"
    ],
    "a": 0,
    "exp": "✅ (A) maintenance 是「維修、保養」，scheduled maintenance 指定期維修。技術人員要更換磨損的纜繩，正是維修作業。\n❌ (B) management 是「管理」，「預定的管理」無法說明為什麼要更換纜繩。\n❌ (C) membership 是「會員資格」，與電梯停用無關。\n❌ (D) modification 是「修改、改裝」，但更換磨損零件屬於維修保養，不是改裝。\n📚 出處：英文字彙—名詞辨析（scheduled maintenance 定期維修）"
@@ -299,156 +299,146 @@ window.APP_EXAM_PAPERS['jud-115-1-juda003'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 21 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "changes",
+    "favors",
+    "fractions",
+    "amoants"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/115120_401_0203_21.webp"
+   "psg": "Maintaining a healthy lifestyle is important for both physical and mental well-being. Many people understand the benefits of exercise, but they often find it difficult to develop healthy habits. Experts suggest starting with small 21 that can be maintained over time. Regular physical activity can help people improve their health and reduce stress. In addition, good communication with family and friends can provide emotional 22 during difficult times. People who have strong social relationships are generally more likely to maintain positive attitudes toward life. Another important habit is time management. Individuals should learn to 23 their daily responsibilities effectively and avoid unnecessary pressure. By setting realistic goals, people can gradually build self-confidence and improve their quality of life. Although challenges are unavoidable, maintaining healthy routines can help individuals 24 with difficulties more successfully. As a result, they are better able to achieve a balanced and 25 lifestyle."
   },
   {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 22 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "conflict",
+    "support",
+    "distance",
+    "complaint"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/115120_401_0203_22.webp"
+   "psg": "Maintaining a healthy lifestyle is important for both physical and mental well-being. Many people understand the benefits of exercise, but they often find it difficult to develop healthy habits. Experts suggest starting with small 21 that can be maintained over time. Regular physical activity can help people improve their health and reduce stress. In addition, good communication with family and friends can provide emotional 22 during difficult times. People who have strong social relationships are generally more likely to maintain positive attitudes toward life. Another important habit is time management. Individuals should learn to 23 their daily responsibilities effectively and avoid unnecessary pressure. By setting realistic goals, people can gradually build self-confidence and improve their quality of life. Although challenges are unavoidable, maintaining healthy routines can help individuals 24 with difficulties more successfully. As a result, they are better able to achieve a balanced and 25 lifestyle."
   },
   {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 23 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "organize",
+    "assume",
+    "abandon",
+    "observe"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/115120_401_0203_23.webp"
+   "psg": "Maintaining a healthy lifestyle is important for both physical and mental well-being. Many people understand the benefits of exercise, but they often find it difficult to develop healthy habits. Experts suggest starting with small 21 that can be maintained over time. Regular physical activity can help people improve their health and reduce stress. In addition, good communication with family and friends can provide emotional 22 during difficult times. People who have strong social relationships are generally more likely to maintain positive attitudes toward life. Another important habit is time management. Individuals should learn to 23 their daily responsibilities effectively and avoid unnecessary pressure. By setting realistic goals, people can gradually build self-confidence and improve their quality of life. Although challenges are unavoidable, maintaining healthy routines can help individuals 24 with difficulties more successfully. As a result, they are better able to achieve a balanced and 25 lifestyle."
   },
   {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 24 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "recover",
+    "interact",
+    "cope",
+    "persuade"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/115120_401_0203_24.webp"
+   "psg": "Maintaining a healthy lifestyle is important for both physical and mental well-being. Many people understand the benefits of exercise, but they often find it difficult to develop healthy habits. Experts suggest starting with small 21 that can be maintained over time. Regular physical activity can help people improve their health and reduce stress. In addition, good communication with family and friends can provide emotional 22 during difficult times. People who have strong social relationships are generally more likely to maintain positive attitudes toward life. Another important habit is time management. Individuals should learn to 23 their daily responsibilities effectively and avoid unnecessary pressure. By setting realistic goals, people can gradually build self-confidence and improve their quality of life. Although challenges are unavoidable, maintaining healthy routines can help individuals 24 with difficulties more successfully. As a result, they are better able to achieve a balanced and 25 lifestyle."
   },
   {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 25 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "temporary",
+    "ordinary",
+    "anxious",
+    "fulfilling"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/115120_401_0203_25.webp"
+   "psg": "Maintaining a healthy lifestyle is important for both physical and mental well-being. Many people understand the benefits of exercise, but they often find it difficult to develop healthy habits. Experts suggest starting with small 21 that can be maintained over time. Regular physical activity can help people improve their health and reduce stress. In addition, good communication with family and friends can provide emotional 22 during difficult times. People who have strong social relationships are generally more likely to maintain positive attitudes toward life. Another important habit is time management. Individuals should learn to 23 their daily responsibilities effectively and avoid unnecessary pressure. By setting realistic goals, people can gradually build self-confidence and improve their quality of life. Although challenges are unavoidable, maintaining healthy routines can help individuals 24 with difficulties more successfully. As a result, they are better able to achieve a balanced and 25 lifestyle."
   },
   {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 26 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "advancement",
+    "degradation",
+    "innovation",
+    "production"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/115120_401_0203_26.webp",
-   "exp": "✅ (B) environmental degradation 是「環境惡化」。全文談青年的氣候焦慮，他們擔心的對象自然是環境惡化。\n❌ (A) advancement 是「進步」，進步不會讓人產生嚴重焦慮。\n❌ (C) innovation 是「創新」，屬正面詞，與 severe worry 不合。\n❌ (D) production 是「生產」，environmental production 不是慣用說法，語意不通。\n📚 出處：英文克漏字—上下文語意判斷（environmental degradation 環境惡化）"
+   "exp": "✅ (B) environmental degradation 是「環境惡化」。全文談青年的氣候焦慮，他們擔心的對象自然是環境惡化。\n❌ (A) advancement 是「進步」，進步不會讓人產生嚴重焦慮。\n❌ (C) innovation 是「創新」，屬正面詞，與 severe worry 不合。\n❌ (D) production 是「生產」，environmental production 不是慣用說法，語意不通。\n📚 出處：英文克漏字—上下文語意判斷（environmental degradation 環境惡化）",
+   "psg": "Climate anxiety among younger generations reflects a profound sociopolitical tension. Surveys conducted worldwide reveal that a vast majority of teenagers experience severe worry regarding environmental 26 , with over forty-five percent reporting that these distressing climate emotions actively disrupt their daily functioning. Interestingly, much of their emotional distress stems not from a lack of scientific awareness, but from a perceived lack of adult 27 . Many youths express intense frustration when witnessing political leaders and corporate authorities failing to address systemic problems, forcing the younger demographic to inherit the catastrophic 28 of decisions they did not make. This generational disparity often traps students in a loop of powerlessness, particularly when formal schools emphasize tokenistic individual efforts like recycling rather than addressing broader industrial emissions. 29 , when educational systems grant young people genuine decision-making power, this psychological paralysis dissolves. Implementing holistic frameworks like Youth Participatory Action Research provides authentic opportunities 30 community- engaged advocacy. This collective approach successfully transforms passive ecological fear into a powerful catalyst for systemic environmental stewardship."
   },
   {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 27 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "accountability",
+    "coordination",
+    "sustainability",
+    "transparency"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/115120_401_0203_27.webp",
-   "exp": "✅ (A) accountability 是「負責、問責」。下一句說青年不滿政治領袖與企業未能處理系統性問題，可見他們的痛苦來自大人缺乏擔當。\n❌ (B) coordination 是「協調」，下文批評的是不負責任，不是協調不足。\n❌ (C) sustainability 是「永續性」，不能描述大人的作為或態度。\n❌ (D) transparency 是「透明度」，下文沒有提到資訊不公開。\n📚 出處：英文克漏字—上下文語意判斷（accountability 問責）"
+   "exp": "✅ (A) accountability 是「負責、問責」。下一句說青年不滿政治領袖與企業未能處理系統性問題，可見他們的痛苦來自大人缺乏擔當。\n❌ (B) coordination 是「協調」，下文批評的是不負責任，不是協調不足。\n❌ (C) sustainability 是「永續性」，不能描述大人的作為或態度。\n❌ (D) transparency 是「透明度」，下文沒有提到資訊不公開。\n📚 出處：英文克漏字—上下文語意判斷（accountability 問責）",
+   "psg": "Climate anxiety among younger generations reflects a profound sociopolitical tension. Surveys conducted worldwide reveal that a vast majority of teenagers experience severe worry regarding environmental 26 , with over forty-five percent reporting that these distressing climate emotions actively disrupt their daily functioning. Interestingly, much of their emotional distress stems not from a lack of scientific awareness, but from a perceived lack of adult 27 . Many youths express intense frustration when witnessing political leaders and corporate authorities failing to address systemic problems, forcing the younger demographic to inherit the catastrophic 28 of decisions they did not make. This generational disparity often traps students in a loop of powerlessness, particularly when formal schools emphasize tokenistic individual efforts like recycling rather than addressing broader industrial emissions. 29 , when educational systems grant young people genuine decision-making power, this psychological paralysis dissolves. Implementing holistic frameworks like Youth Participatory Action Research provides authentic opportunities 30 community- engaged advocacy. This collective approach successfully transforms passive ecological fear into a powerful catalyst for systemic environmental stewardship."
   },
   {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 28 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "arrangements",
+    "consequences",
+    "expectations",
+    "requirements"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/115120_401_0203_28.webp",
-   "exp": "✅ (B) consequences 是「後果」。inherit the catastrophic consequences of decisions they did not make 指年輕世代要承受別人決策所造成的災難性後果。\n❌ (A) arrangements 是「安排」，「災難性的安排」與「繼承決策」搭配不自然。\n❌ (C) expectations 是「期望」，無法表達決策造成的結果。\n❌ (D) requirements 是「要求」，語意不合。\n📚 出處：英文克漏字—上下文語意判斷（consequences of decisions 決策後果）"
+   "exp": "✅ (B) consequences 是「後果」。inherit the catastrophic consequences of decisions they did not make 指年輕世代要承受別人決策所造成的災難性後果。\n❌ (A) arrangements 是「安排」，「災難性的安排」與「繼承決策」搭配不自然。\n❌ (C) expectations 是「期望」，無法表達決策造成的結果。\n❌ (D) requirements 是「要求」，語意不合。\n📚 出處：英文克漏字—上下文語意判斷（consequences of decisions 決策後果）",
+   "psg": "Climate anxiety among younger generations reflects a profound sociopolitical tension. Surveys conducted worldwide reveal that a vast majority of teenagers experience severe worry regarding environmental 26 , with over forty-five percent reporting that these distressing climate emotions actively disrupt their daily functioning. Interestingly, much of their emotional distress stems not from a lack of scientific awareness, but from a perceived lack of adult 27 . Many youths express intense frustration when witnessing political leaders and corporate authorities failing to address systemic problems, forcing the younger demographic to inherit the catastrophic 28 of decisions they did not make. This generational disparity often traps students in a loop of powerlessness, particularly when formal schools emphasize tokenistic individual efforts like recycling rather than addressing broader industrial emissions. 29 , when educational systems grant young people genuine decision-making power, this psychological paralysis dissolves. Implementing holistic frameworks like Youth Participatory Action Research provides authentic opportunities 30 community- engaged advocacy. This collective approach successfully transforms passive ecological fear into a powerful catalyst for systemic environmental stewardship."
   },
   {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 29 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Conversely",
+    "Likewise",
+    "Meanwhile",
+    "Additionally"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/115120_401_0203_29.webp",
-   "exp": "✅ (A) Conversely 是「相反地」。前文說學校只強調形式化的個人行動，讓學生陷入無力感；後文說給予真正的決策權，癱瘓感就會消散，前後語意相反，所以要用表示對比的轉折詞。\n❌ (B) Likewise 是「同樣地」，用來連接相似的概念，但前後內容是相反的。\n❌ (C) Meanwhile 是「同時」，表示時間並行，不表示對比。\n❌ (D) Additionally 是「此外」，表示補充，無法呈現前後的反差。\n📚 出處：英文克漏字—轉折詞（Conversely 相反地）"
+   "exp": "✅ (A) Conversely 是「相反地」。前文說學校只強調形式化的個人行動，讓學生陷入無力感；後文說給予真正的決策權，癱瘓感就會消散，前後語意相反，所以要用表示對比的轉折詞。\n❌ (B) Likewise 是「同樣地」，用來連接相似的概念，但前後內容是相反的。\n❌ (C) Meanwhile 是「同時」，表示時間並行，不表示對比。\n❌ (D) Additionally 是「此外」，表示補充，無法呈現前後的反差。\n📚 出處：英文克漏字—轉折詞（Conversely 相反地）",
+   "psg": "Climate anxiety among younger generations reflects a profound sociopolitical tension. Surveys conducted worldwide reveal that a vast majority of teenagers experience severe worry regarding environmental 26 , with over forty-five percent reporting that these distressing climate emotions actively disrupt their daily functioning. Interestingly, much of their emotional distress stems not from a lack of scientific awareness, but from a perceived lack of adult 27 . Many youths express intense frustration when witnessing political leaders and corporate authorities failing to address systemic problems, forcing the younger demographic to inherit the catastrophic 28 of decisions they did not make. This generational disparity often traps students in a loop of powerlessness, particularly when formal schools emphasize tokenistic individual efforts like recycling rather than addressing broader industrial emissions. 29 , when educational systems grant young people genuine decision-making power, this psychological paralysis dissolves. Implementing holistic frameworks like Youth Participatory Action Research provides authentic opportunities 30 community- engaged advocacy. This collective approach successfully transforms passive ecological fear into a powerful catalyst for systemic environmental stewardship."
   },
   {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 30 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "against",
+    "for",
+    "into",
+    "with"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/115120_401_0203_30.webp",
-   "exp": "✅ (B) opportunities for + 名詞是固定搭配，意思是「從事…的機會」。provides authentic opportunities for community-engaged advocacy 指提供參與社區倡議的真正機會。\n❌ (A) against 是「反對」，「反對社區倡議的機會」與全文鼓勵參與的論點相反。\n❌ (C) into 表示進入、轉變，opportunities into 不是正確搭配。\n❌ (D) with 是「伴隨」，opportunities with advocacy 語意不清，不是慣用說法。\n📚 出處：英文克漏字—介系詞搭配（opportunity for 的機會）"
+   "exp": "✅ (B) opportunities for + 名詞是固定搭配，意思是「從事…的機會」。provides authentic opportunities for community-engaged advocacy 指提供參與社區倡議的真正機會。\n❌ (A) against 是「反對」，「反對社區倡議的機會」與全文鼓勵參與的論點相反。\n❌ (C) into 表示進入、轉變，opportunities into 不是正確搭配。\n❌ (D) with 是「伴隨」，opportunities with advocacy 語意不清，不是慣用說法。\n📚 出處：英文克漏字—介系詞搭配（opportunity for 的機會）",
+   "psg": "Climate anxiety among younger generations reflects a profound sociopolitical tension. Surveys conducted worldwide reveal that a vast majority of teenagers experience severe worry regarding environmental 26 , with over forty-five percent reporting that these distressing climate emotions actively disrupt their daily functioning. Interestingly, much of their emotional distress stems not from a lack of scientific awareness, but from a perceived lack of adult 27 . Many youths express intense frustration when witnessing political leaders and corporate authorities failing to address systemic problems, forcing the younger demographic to inherit the catastrophic 28 of decisions they did not make. This generational disparity often traps students in a loop of powerlessness, particularly when formal schools emphasize tokenistic individual efforts like recycling rather than addressing broader industrial emissions. 29 , when educational systems grant young people genuine decision-making power, this psychological paralysis dissolves. Implementing holistic frameworks like Youth Participatory Action Research provides authentic opportunities 30 community- engaged advocacy. This collective approach successfully transforms passive ecological fear into a powerful catalyst for systemic environmental stewardship."
   },
   {
    "n": 31,

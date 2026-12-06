@@ -1070,7 +1070,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "needfig": true,
    "fig": "img/q/105040_412_0417_71.webp",
    "a": 0,
-   "exp": "✅ (A) 文章首句「Seperti kebanyakan orang Taiwan, saya juga suka berwisata ke daerah pegunungan yang banyak di Taiwan」意為「和多數台灣人一樣，我也喜歡到台灣眾多的山區旅遊」，可見台灣人多半愛到山區旅遊。\n❌ (B) 「不喜歡到山區旅遊」與 seperti kebanyakan orang Taiwan…suka 的敘述相反。\n❌ (C) 同樣是否定句，與原文肯定語意矛盾。\n❌ (D) 文中未提台灣人喜歡待在家裡。\n📚 出處：本文閱讀測驗—Berwisata ke Gunung Taiping 第 1 句"
+   "exp": "✅ (A) 文章首句「Seperti kebanyakan orang Taiwan, saya juga suka berwisata ke daerah pegunungan yang banyak di Taiwan」意為「和多數台灣人一樣，我也喜歡到台灣眾多的山區旅遊」，可見台灣人多半愛到山區旅遊。\n❌ (B) 「不喜歡到山區旅遊」與 seperti kebanyakan orang Taiwan…suka 的敘述相反。\n❌ (C) 同樣是否定句，與原文肯定語意矛盾。\n❌ (D) 文中未提台灣人喜歡待在家裡。\n📚 出處：本文閱讀測驗—Berwisata ke Gunung Taiping 第 1 句",
+   "psg": "Berwisata ke Gunung Taiping di awal bulan Januari Seperti kebanyakan orang Taiwan, saya juga suka berwisata ke daerah pegunungan yang banyak di Taiwan. Kadang-kadang saya ikut grup mendaki gunung, perjalanan yang kami daki sangat melelahkan sekali karena memakan waktu berhari-hari. Kami harus memasang tenda sendiri, memasak sendiri, dan sering kehujanan dan kedinginan. Bulan Januari yang lalu, saya berwisata ke daerah gunung Taiping yang terletak di daerah kabupaten Yilan. Sungguh indah sekali, hampir seharian saya berada dalam awan, bagaikan tinggal di negeri awan. Matahari hanya muncul sebentar saja di siang hari. Setelah itu kembali berselimut awan. Sungguh pengalaman yang menyenangkan sekali."
   },
   {
    "n": 72,
@@ -1086,7 +1087,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "needfig": true,
    "fig": "img/q/105040_412_0417_72.webp",
    "a": 3,
-   "exp": "✅ (D) 文中明寫「Bulan Januari yang lalu, saya berwisata ke daerah gunung Taiping」，即去年（上個）一月前往太平山，故選 Januari。\n❌ (A) Maret 是三月，文中未提。\n❌ (B) Desember 是十二月，文中未提。\n❌ (C) April 是四月，文中未提。\n📚 出處：本文閱讀測驗—Berwisata ke Gunung Taiping（Bulan Januari yang lalu）"
+   "exp": "✅ (D) 文中明寫「Bulan Januari yang lalu, saya berwisata ke daerah gunung Taiping」，即去年（上個）一月前往太平山，故選 Januari。\n❌ (A) Maret 是三月，文中未提。\n❌ (B) Desember 是十二月，文中未提。\n❌ (C) April 是四月，文中未提。\n📚 出處：本文閱讀測驗—Berwisata ke Gunung Taiping（Bulan Januari yang lalu）",
+   "psg": "Berwisata ke Gunung Taiping di awal bulan Januari Seperti kebanyakan orang Taiwan, saya juga suka berwisata ke daerah pegunungan yang banyak di Taiwan. Kadang-kadang saya ikut grup mendaki gunung, perjalanan yang kami daki sangat melelahkan sekali karena memakan waktu berhari-hari. Kami harus memasang tenda sendiri, memasak sendiri, dan sering kehujanan dan kedinginan. Bulan Januari yang lalu, saya berwisata ke daerah gunung Taiping yang terletak di daerah kabupaten Yilan. Sungguh indah sekali, hampir seharian saya berada dalam awan, bagaikan tinggal di negeri awan. Matahari hanya muncul sebentar saja di siang hari. Setelah itu kembali berselimut awan. Sungguh pengalaman yang menyenangkan sekali."
   },
   {
    "n": 73,
@@ -1102,7 +1104,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "needfig": true,
    "fig": "img/q/105040_412_0417_73.webp",
    "a": 1,
-   "exp": "✅ (B) 文章結尾寫「Sungguh pengalaman yang menyenangkan sekali」，表示作者對太平山之行的印象是非常愉快（menyenangkan sekali）。\n❌ (A) 「pahit sekali（非常苦澀）」與文中讚嘆 indah sekali 的語氣相反。\n❌ (C) 「membosankan（無聊）」文中並未出現此感受。\n❌ (D) 「tidak suka（不喜歡）」與全文正面描述矛盾；文中辛苦的是跟團爬山，不是太平山之行。\n📚 出處：本文閱讀測驗—Berwisata ke Gunung Taiping 末句"
+   "exp": "✅ (B) 文章結尾寫「Sungguh pengalaman yang menyenangkan sekali」，表示作者對太平山之行的印象是非常愉快（menyenangkan sekali）。\n❌ (A) 「pahit sekali（非常苦澀）」與文中讚嘆 indah sekali 的語氣相反。\n❌ (C) 「membosankan（無聊）」文中並未出現此感受。\n❌ (D) 「tidak suka（不喜歡）」與全文正面描述矛盾；文中辛苦的是跟團爬山，不是太平山之行。\n📚 出處：本文閱讀測驗—Berwisata ke Gunung Taiping 末句",
+   "psg": "Berwisata ke Gunung Taiping di awal bulan Januari Seperti kebanyakan orang Taiwan, saya juga suka berwisata ke daerah pegunungan yang banyak di Taiwan. Kadang-kadang saya ikut grup mendaki gunung, perjalanan yang kami daki sangat melelahkan sekali karena memakan waktu berhari-hari. Kami harus memasang tenda sendiri, memasak sendiri, dan sering kehujanan dan kedinginan. Bulan Januari yang lalu, saya berwisata ke daerah gunung Taiping yang terletak di daerah kabupaten Yilan. Sungguh indah sekali, hampir seharian saya berada dalam awan, bagaikan tinggal di negeri awan. Matahari hanya muncul sebentar saja di siang hari. Setelah itu kembali berselimut awan. Sungguh pengalaman yang menyenangkan sekali."
   },
   {
    "n": 74,
@@ -1118,7 +1121,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "needfig": true,
    "fig": "img/q/105040_412_0417_74.webp",
    "a": 2,
-   "exp": "✅ (C) 文中說「hampir seharian saya berada dalam awan, bagaikan tinggal di negeri awan」，幾乎整天置身雲霧中，彷彿住在雲的國度，故選「Saya seperti tinggal di negeri awan」。\n❌ (A) 「睡不著」文中未提。\n❌ (B) 「我不知道」不是文章敘述的感受。\n❌ (D) 搭帳篷、自己煮飯是作者描述「跟團爬山」時的辛苦經驗，不是太平山之行的比喻。\n📚 出處：本文閱讀測驗—Berwisata ke Gunung Taiping（bagaikan tinggal di negeri awan）"
+   "exp": "✅ (C) 文中說「hampir seharian saya berada dalam awan, bagaikan tinggal di negeri awan」，幾乎整天置身雲霧中，彷彿住在雲的國度，故選「Saya seperti tinggal di negeri awan」。\n❌ (A) 「睡不著」文中未提。\n❌ (B) 「我不知道」不是文章敘述的感受。\n❌ (D) 搭帳篷、自己煮飯是作者描述「跟團爬山」時的辛苦經驗，不是太平山之行的比喻。\n📚 出處：本文閱讀測驗—Berwisata ke Gunung Taiping（bagaikan tinggal di negeri awan）",
+   "psg": "Berwisata ke Gunung Taiping di awal bulan Januari Seperti kebanyakan orang Taiwan, saya juga suka berwisata ke daerah pegunungan yang banyak di Taiwan. Kadang-kadang saya ikut grup mendaki gunung, perjalanan yang kami daki sangat melelahkan sekali karena memakan waktu berhari-hari. Kami harus memasang tenda sendiri, memasak sendiri, dan sering kehujanan dan kedinginan. Bulan Januari yang lalu, saya berwisata ke daerah gunung Taiping yang terletak di daerah kabupaten Yilan. Sungguh indah sekali, hampir seharian saya berada dalam awan, bagaikan tinggal di negeri awan. Matahari hanya muncul sebentar saja di siang hari. Setelah itu kembali berselimut awan. Sungguh pengalaman yang menyenangkan sekali."
   },
   {
    "n": 75,
@@ -1132,7 +1136,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
     "Di Kabupaten Miaoli.Berwisata ke Kebun Binatang Taipei"
    ],
    "a": 1,
-   "exp": "✅ (B) 題目問「我所喜愛的那座像雲之國度的山在哪裡？」，答案為「Di kabupaten Yilan.」，即宜蘭縣，指太平山一帶雲霧繚繞的景致，故選 B。\n❌ (A) 「Di Indonesia.」指印尼，非台灣境內。\n❌ (C) 「Di Taichung.」指台中，與「雲之國度」所指的宜蘭山區不符。\n❌ (D) 「Di Kabupaten Miaoli.」指苗栗縣，亦非正確地點。\n📚 出處：台灣觀光地理（宜蘭太平山國家森林遊樂區）"
+   "exp": "✅ (B) 題目問「我所喜愛的那座像雲之國度的山在哪裡？」，答案為「Di kabupaten Yilan.」，即宜蘭縣，指太平山一帶雲霧繚繞的景致，故選 B。\n❌ (A) 「Di Indonesia.」指印尼，非台灣境內。\n❌ (C) 「Di Taichung.」指台中，與「雲之國度」所指的宜蘭山區不符。\n❌ (D) 「Di Kabupaten Miaoli.」指苗栗縣，亦非正確地點。\n📚 出處：台灣觀光地理（宜蘭太平山國家森林遊樂區）",
+   "psg": "Berwisata ke Gunung Taiping di awal bulan Januari Seperti kebanyakan orang Taiwan, saya juga suka berwisata ke daerah pegunungan yang banyak di Taiwan. Kadang-kadang saya ikut grup mendaki gunung, perjalanan yang kami daki sangat melelahkan sekali karena memakan waktu berhari-hari. Kami harus memasang tenda sendiri, memasak sendiri, dan sering kehujanan dan kedinginan. Bulan Januari yang lalu, saya berwisata ke daerah gunung Taiping yang terletak di daerah kabupaten Yilan. Sungguh indah sekali, hampir seharian saya berada dalam awan, bagaikan tinggal di negeri awan. Matahari hanya muncul sebentar saja di siang hari. Setelah itu kembali berselimut awan. Sungguh pengalaman yang menyenangkan sekali."
   },
   {
    "n": 76,

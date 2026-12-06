@@ -500,7 +500,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b002'] = {
     "The Japanese are not very good at adapting to foreign cultures; they are very traditional in their ways.",
     "The Japanese language is a distinctive blend of traditional and foreign vernacular.",
     "The Japanese are adroit at incorporating foreign cultures into their traditions and developing a distinctivelyhybrid way of life.",
-    "The Japanese include foreign cultures in their way of life but keeps them separate from their traditions.請依下文回答第 36 題至第 40 題：What causes autism is a mystery."
+    "The Japanese include foreign cultures in their way of life but keeps them separate from their traditions."
    ],
    "a": 2,
    "exp": "✅ (C) adroit at（擅長於）與 hybrid（混合的）準確對應原句中的喜好（penchant）以及將外來文化與傳統融合（blend with traditions）。\n❌ (A) 該選項稱日本人不擅長適應外國文化（not very good at adapting），與原文述及的愛好與特點完全相反。\n❌ (B) 該選項將範圍狹隘限定於「日語（Japanese language）」的方言融合，偏離原文整體文化生活之改寫。\n❌ (D) 該選項稱日本人將外國文化與傳統分開（keeps them separate），與原文所說的融合（blend them）直接矛盾。\n📚 出處：英文長句同義改寫（Paraphrase）與字彙 penchant / adroit / hybrid"
@@ -509,161 +509,151 @@ window.APP_EXAM_PAPERS['pol-105-1-b002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 36 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "theorem",
+    "theory",
+    "axiom",
+    "adage"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/105070_301_0202_36.webp",
-   "exp": "✅ (B) theory 意為「學說、理論」，符合文中科學家針對自閉症成因所提出之「細胞危險反應（CDR）」科學解釋假說。\n❌ (A) theorem 意為「定理」，專指數學或邏輯學中經過嚴格演繹證明成立之命題，不適用於生醫假說。\n❌ (C) axiom 意為「公理」，指普遍被接受且不證自明的原則，自閉症病因尚在探討中，非不證自明。\n❌ (D) adage 意為「諺語、俗話」，為民間流傳之古老格言，與醫學科學理論完全無關。\n📚 出處：克漏字核心字彙（theory vs. theorem/axiom）；Oxford English Dictionary"
+   "exp": "✅ (B) theory 意為「學說、理論」，符合文中科學家針對自閉症成因所提出之「細胞危險反應（CDR）」科學解釋假說。\n❌ (A) theorem 意為「定理」，專指數學或邏輯學中經過嚴格演繹證明成立之命題，不適用於生醫假說。\n❌ (C) axiom 意為「公理」，指普遍被接受且不證自明的原則，自閉症病因尚在探討中，非不證自明。\n❌ (D) adage 意為「諺語、俗話」，為民間流傳之古老格言，與醫學科學理論完全無關。\n📚 出處：克漏字核心字彙（theory vs. theorem/axiom）；Oxford English Dictionary",
+   "psg": "What causes autism is a mystery. One 36 is that a phenomenon called the cellular-danger response (CDR) lies at the root of it. The CDR makes cells put their ordinary activities 37 and instead switch on their defence systems, in reaction to high levels in the bloodstream of chemicals called purines. These are important and widespread 38 : ATP, a molecule that shuttles energy around cells, is a purine; so are half the “genetic letters” in DNA. Cells under viral attack tend to shed them. Too many of them in the blood can thus be a signal of viral infection. In that case 39 the CDR makes perfect sense. But studies have shown that people with autism (and also those with some other brain conditions, such as schizophrenia) often seem to have chronic CDR. The purine signal has somehow 40 in the “on” position. Yet why this happens is obscure."
   },
   {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "on hold",
+    "hold on",
+    "check on",
+    "on duty"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/105070_301_0202_37.webp",
-   "exp": "✅ (A) put something on hold 為常用片語，意為「將某事擱置、暫停」，符合細胞在危險反應下暫停日常運作之文意。\n❌ (B) hold on 意為「等一下、堅持」，為動詞片語，置於名詞 activities 之後無法形成合乎文法之受詞補語。\n❌ (C) check on 意為「檢查、查核」，無法與動詞 put 搭配形成符合文意之合適結構。\n❌ (D) on duty 意為「值勤、值班」，通常用於形容人員值班，無法用來描述細胞暫停日常活動。\n📚 出處：英文慣用片語 put on hold；Cambridge Dictionary"
+   "exp": "✅ (A) put something on hold 為常用片語，意為「將某事擱置、暫停」，符合細胞在危險反應下暫停日常運作之文意。\n❌ (B) hold on 意為「等一下、堅持」，為動詞片語，置於名詞 activities 之後無法形成合乎文法之受詞補語。\n❌ (C) check on 意為「檢查、查核」，無法與動詞 put 搭配形成符合文意之合適結構。\n❌ (D) on duty 意為「值勤、值班」，通常用於形容人員值班，無法用來描述細胞暫停日常活動。\n📚 出處：英文慣用片語 put on hold；Cambridge Dictionary",
+   "psg": "What causes autism is a mystery. One 36 is that a phenomenon called the cellular-danger response (CDR) lies at the root of it. The CDR makes cells put their ordinary activities 37 and instead switch on their defence systems, in reaction to high levels in the bloodstream of chemicals called purines. These are important and widespread 38 : ATP, a molecule that shuttles energy around cells, is a purine; so are half the “genetic letters” in DNA. Cells under viral attack tend to shed them. Too many of them in the blood can thus be a signal of viral infection. In that case 39 the CDR makes perfect sense. But studies have shown that people with autism (and also those with some other brain conditions, such as schizophrenia) often seem to have chronic CDR. The purine signal has somehow 40 in the “on” position. Yet why this happens is obscure."
   },
   {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "subsistence",
+    "supports",
+    "substances",
+    "existence"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105070_301_0202_38.webp",
-   "exp": "✅ (C) substances 意為「物質」，承接前文所提及的嘌呤化學物質（chemicals called purines），指廣泛存在於體內之生化物質。\n❌ (A) subsistence 意為「生存、維持生計」，為抽象名詞，無法用以指涉 ATP 等具體化學分子。\n❌ (B) supports 意為「支持物、支柱」，與後文冒號列舉之 ATP 及 DNA 基因序列分子之性質不符。\n❌ (D) existence 意為「存在」，為抽象狀態名詞，無法作為複數名詞代稱此類生化物質。\n📚 出處：英文核心字彙 substance；Collins English Dictionary"
+   "exp": "✅ (C) substances 意為「物質」，承接前文所提及的嘌呤化學物質（chemicals called purines），指廣泛存在於體內之生化物質。\n❌ (A) subsistence 意為「生存、維持生計」，為抽象名詞，無法用以指涉 ATP 等具體化學分子。\n❌ (B) supports 意為「支持物、支柱」，與後文冒號列舉之 ATP 及 DNA 基因序列分子之性質不符。\n❌ (D) existence 意為「存在」，為抽象狀態名詞，無法作為複數名詞代稱此類生化物質。\n📚 出處：英文核心字彙 substance；Collins English Dictionary",
+   "psg": "What causes autism is a mystery. One 36 is that a phenomenon called the cellular-danger response (CDR) lies at the root of it. The CDR makes cells put their ordinary activities 37 and instead switch on their defence systems, in reaction to high levels in the bloodstream of chemicals called purines. These are important and widespread 38 : ATP, a molecule that shuttles energy around cells, is a purine; so are half the “genetic letters” in DNA. Cells under viral attack tend to shed them. Too many of them in the blood can thus be a signal of viral infection. In that case 39 the CDR makes perfect sense. But studies have shown that people with autism (and also those with some other brain conditions, such as schizophrenia) often seem to have chronic CDR. The purine signal has somehow 40 in the “on” position. Yet why this happens is obscure."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "attacking",
+    "activating",
+    "arresting",
+    "avenging"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/105070_301_0202_39.webp",
-   "exp": "✅ (B) activating 意為「啟動、激活」，此處以動名詞片語 activating the CDR 作為名詞子句主詞，表示在病毒感染時啟動 CDR 防衛完全合理。\n❌ (A) attacking 意為「攻擊」，代入會變成「攻擊 CDR 防衛反應」，與前後文啟動自身防禦系統之邏輯相反。\n❌ (C) arresting 意為「阻止、逮捕」，意指中斷防禦反應，與病毒入侵需要啟動防衛機制之文意相悖。\n❌ (D) avenging 意為「報仇、復仇」，帶有人格化的復仇意味，不能用於描述細胞防衛機制的自動啟動。\n📚 出處：英文動名詞當主詞與核心字彙 activate；Longman Dictionary"
+   "exp": "✅ (B) activating 意為「啟動、激活」，此處以動名詞片語 activating the CDR 作為名詞子句主詞，表示在病毒感染時啟動 CDR 防衛完全合理。\n❌ (A) attacking 意為「攻擊」，代入會變成「攻擊 CDR 防衛反應」，與前後文啟動自身防禦系統之邏輯相反。\n❌ (C) arresting 意為「阻止、逮捕」，意指中斷防禦反應，與病毒入侵需要啟動防衛機制之文意相悖。\n❌ (D) avenging 意為「報仇、復仇」，帶有人格化的復仇意味，不能用於描述細胞防衛機制的自動啟動。\n📚 出處：英文動名詞當主詞與核心字彙 activate；Longman Dictionary",
+   "psg": "What causes autism is a mystery. One 36 is that a phenomenon called the cellular-danger response (CDR) lies at the root of it. The CDR makes cells put their ordinary activities 37 and instead switch on their defence systems, in reaction to high levels in the bloodstream of chemicals called purines. These are important and widespread 38 : ATP, a molecule that shuttles energy around cells, is a purine; so are half the “genetic letters” in DNA. Cells under viral attack tend to shed them. Too many of them in the blood can thus be a signal of viral infection. In that case 39 the CDR makes perfect sense. But studies have shown that people with autism (and also those with some other brain conditions, such as schizophrenia) often seem to have chronic CDR. The purine signal has somehow 40 in the “on” position. Yet why this happens is obscure."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "got stuck",
+    "got started",
+    "got assigned",
+    "got attacked"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/105070_301_0202_40.webp",
-   "exp": "✅ (A) got stuck 意為「卡住」，stuck in the \"on\" position 生動形容自閉症患者體內嘌呤訊號像開關卡在「開啟」位置般持續觸發。\n❌ (B) got started 意為「開始」，無法與 in the \"on\" position 搭配表達開關故障卡死之狀態。\n❌ (C) got assigned 意為「被指派、分配」，通常用於任務或人力的指派，不符合生化訊號機制之描述。\n❌ (D) got attacked 意為「遭受攻擊」，文章所描述者為開關未能正常復歸，而非訊號本身受到攻擊。\n📚 出處：英文慣用片語 get stuck in...；Macmillan Dictionary"
+   "exp": "✅ (A) got stuck 意為「卡住」，stuck in the \"on\" position 生動形容自閉症患者體內嘌呤訊號像開關卡在「開啟」位置般持續觸發。\n❌ (B) got started 意為「開始」，無法與 in the \"on\" position 搭配表達開關故障卡死之狀態。\n❌ (C) got assigned 意為「被指派、分配」，通常用於任務或人力的指派，不符合生化訊號機制之描述。\n❌ (D) got attacked 意為「遭受攻擊」，文章所描述者為開關未能正常復歸，而非訊號本身受到攻擊。\n📚 出處：英文慣用片語 get stuck in...；Macmillan Dictionary",
+   "psg": "What causes autism is a mystery. One 36 is that a phenomenon called the cellular-danger response (CDR) lies at the root of it. The CDR makes cells put their ordinary activities 37 and instead switch on their defence systems, in reaction to high levels in the bloodstream of chemicals called purines. These are important and widespread 38 : ATP, a molecule that shuttles energy around cells, is a purine; so are half the “genetic letters” in DNA. Cells under viral attack tend to shed them. Too many of them in the blood can thus be a signal of viral infection. In that case 39 the CDR makes perfect sense. But studies have shown that people with autism (and also those with some other brain conditions, such as schizophrenia) often seem to have chronic CDR. The purine signal has somehow 40 in the “on” position. Yet why this happens is obscure."
   },
   {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "is connected to",
+    "is connected from",
+    "are connected to",
+    "are connected from"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105070_301_0202_41.webp",
-   "exp": "✅ (C) are connected to 文法上主詞 they 為複數，搭配複數動詞 are；片語 be connected to 表示「連線至、連接到（保全服務公司）」。\n❌ (A) is connected to 使用單數動詞 is，與複數主詞 they 產生主詞與動詞一致性之文法錯誤。\n❌ (B) is connected from 既犯了主詞為複數却用單數動詞 is 之錯誤，且介係詞用法亦與連線目標不符。\n❌ (D) are connected from 使用介係詞 from，與表示連接或連線至外部服務應使用介係詞 to 之用法不合。\n📚 出處：英文主詞動詞一致性與片語 be connected to；Practical English Usage"
+   "exp": "✅ (C) are connected to 文法上主詞 they 為複數，搭配複數動詞 are；片語 be connected to 表示「連線至、連接到（保全服務公司）」。\n❌ (A) is connected to 使用單數動詞 is，與複數主詞 they 產生主詞與動詞一致性之文法錯誤。\n❌ (B) is connected from 既犯了主詞為複數却用單數動詞 is 之錯誤，且介係詞用法亦與連線目標不符。\n❌ (D) are connected from 使用介係詞 from，與表示連接或連線至外部服務應使用介係詞 to 之用法不合。\n📚 出處：英文主詞動詞一致性與片語 be connected to；Practical English Usage",
+   "psg": "Exactly what constitutes smart living is a matter of conjecture as various aspects of life continue to become digitalized. Some might call their homes smart just because they 41 security service companies that can provide long-distance protection. However, for others, a smart home should have additional features, such as energy-saving 42 . Similarly, a vehicle equipped with a GPS 43 device is smart for some drivers. Nevertheless, others may think smart cars should be able to plan the route to the destination and 44 traffic congestion. As far as smart living is 45 , the sky is the limit. Before the increasingly ICT-enabled world can fully satisfy all users, there shall always be room for development and improvement. Smart living may no longer be a dream."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "fusions",
+    "functions",
+    "factions",
+    "foundations"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/105070_301_0202_42.webp",
-   "exp": "✅ (B) functions 意為「功能」，energy-saving functions 即「節能功能」，呼應前句所提及之額外智慧特點（additional features）。\n❌ (A) fusions 意為「融合、熔合」，不能用來形容智慧家電或建築所具備之省電功能。\n❌ (C) factions 意為「派系、黨派」，指組織內部的小團體，與科技產品功能無關。\n❌ (D) foundations 意為「地基、基礎、基金會」，代入句中無法形成節能功能之語意。\n📚 出處：英文核心字彙 function；Oxford Advanced Learner's Dictionary"
+   "exp": "✅ (B) functions 意為「功能」，energy-saving functions 即「節能功能」，呼應前句所提及之額外智慧特點（additional features）。\n❌ (A) fusions 意為「融合、熔合」，不能用來形容智慧家電或建築所具備之省電功能。\n❌ (C) factions 意為「派系、黨派」，指組織內部的小團體，與科技產品功能無關。\n❌ (D) foundations 意為「地基、基礎、基金會」，代入句中無法形成節能功能之語意。\n📚 出處：英文核心字彙 function；Oxford Advanced Learner's Dictionary",
+   "psg": "Exactly what constitutes smart living is a matter of conjecture as various aspects of life continue to become digitalized. Some might call their homes smart just because they 41 security service companies that can provide long-distance protection. However, for others, a smart home should have additional features, such as energy-saving 42 . Similarly, a vehicle equipped with a GPS 43 device is smart for some drivers. Nevertheless, others may think smart cars should be able to plan the route to the destination and 44 traffic congestion. As far as smart living is 45 , the sky is the limit. Before the increasingly ICT-enabled world can fully satisfy all users, there shall always be room for development and improvement. Smart living may no longer be a dream."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "navigate",
+    "propagator",
+    "propagate",
+    "navigation"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/105070_301_0202_43.webp",
-   "exp": "✅ (D) navigation 意為「導航」，名詞修飾名詞構成複合名詞「GPS navigation device（GPS 導航裝置）」，詞性與語意皆正確。\n❌ (A) navigate 為動詞原形，不能置於冠詞 a 與名詞 device 之間直接作為名詞修飾語。\n❌ (B) propagator 意為「傳播者、宣傳者」，指宣揚思想或繁衍植物之人或物，與汽車導航無涉。\n❌ (C) propagate 為動詞，意為「傳播、繁衍」，詞性不合且語意與車用導航完全無關。\n📚 出處：英文複合名詞搭配 GPS navigation device；Cambridge Dictionary"
+   "exp": "✅ (D) navigation 意為「導航」，名詞修飾名詞構成複合名詞「GPS navigation device（GPS 導航裝置）」，詞性與語意皆正確。\n❌ (A) navigate 為動詞原形，不能置於冠詞 a 與名詞 device 之間直接作為名詞修飾語。\n❌ (B) propagator 意為「傳播者、宣傳者」，指宣揚思想或繁衍植物之人或物，與汽車導航無涉。\n❌ (C) propagate 為動詞，意為「傳播、繁衍」，詞性不合且語意與車用導航完全無關。\n📚 出處：英文複合名詞搭配 GPS navigation device；Cambridge Dictionary",
+   "psg": "Exactly what constitutes smart living is a matter of conjecture as various aspects of life continue to become digitalized. Some might call their homes smart just because they 41 security service companies that can provide long-distance protection. However, for others, a smart home should have additional features, such as energy-saving 42 . Similarly, a vehicle equipped with a GPS 43 device is smart for some drivers. Nevertheless, others may think smart cars should be able to plan the route to the destination and 44 traffic congestion. As far as smart living is 45 , the sky is the limit. Before the increasingly ICT-enabled world can fully satisfy all users, there shall always be room for development and improvement. Smart living may no longer be a dream."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "avoid",
+    "develop",
+    "fasten",
+    "involve"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/105070_301_0202_44.webp",
-   "exp": "✅ (A) avoid 意為「避開、避免」，與 plan the route 對等並列，avoid traffic congestion 意為「避開交通擁塞」，符合智慧汽車功能。\n❌ (B) develop 意為「發展、研發」，代入會變成「發展交通壅塞」，與智慧行車規避塞車之常理相反。\n❌ (C) fasten 意為「繫緊、固定（如 fasten seatbelts）」，不能以 traffic congestion 作為受詞。\n❌ (D) involve 意為「使捲入、涉及」，代入句中會變成「使捲入塞車」，與導航避開車流之目的矛盾。\n📚 出處：英文核心動詞搭配 avoid traffic congestion；Longman Dictionary"
+   "exp": "✅ (A) avoid 意為「避開、避免」，與 plan the route 對等並列，avoid traffic congestion 意為「避開交通擁塞」，符合智慧汽車功能。\n❌ (B) develop 意為「發展、研發」，代入會變成「發展交通壅塞」，與智慧行車規避塞車之常理相反。\n❌ (C) fasten 意為「繫緊、固定（如 fasten seatbelts）」，不能以 traffic congestion 作為受詞。\n❌ (D) involve 意為「使捲入、涉及」，代入句中會變成「使捲入塞車」，與導航避開車流之目的矛盾。\n📚 出處：英文核心動詞搭配 avoid traffic congestion；Longman Dictionary",
+   "psg": "Exactly what constitutes smart living is a matter of conjecture as various aspects of life continue to become digitalized. Some might call their homes smart just because they 41 security service companies that can provide long-distance protection. However, for others, a smart home should have additional features, such as energy-saving 42 . Similarly, a vehicle equipped with a GPS 43 device is smart for some drivers. Nevertheless, others may think smart cars should be able to plan the route to the destination and 44 traffic congestion. As far as smart living is 45 , the sky is the limit. Before the increasingly ICT-enabled world can fully satisfy all users, there shall always be room for development and improvement. Smart living may no longer be a dream."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "confined",
+    "concurred",
+    "concerned",
+    "concluded"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105070_301_0202_45.webp",
-   "exp": "✅ (C) as far as... is concerned 為常見固定片語，意為「就……而言」，整句表示「就智慧生活而言，其發展潛力無可限量」。\n❌ (A) confined 意為「侷限、受限」，若填入會與後文的 the sky is the limit（毫無限制）產生語意矛盾。\n❌ (B) concurred 意為「同意、贊同」，無法與 as far as 構成慣用片語表達「就某事而言」之意。\n❌ (D) concluded 意為「締結、得出結論」，不符合此處表達論述範疇之轉折語法結構。\n📚 出處：英文重要片語 as far as ... is concerned；Collins English Dictionary"
+   "exp": "✅ (C) as far as... is concerned 為常見固定片語，意為「就……而言」，整句表示「就智慧生活而言，其發展潛力無可限量」。\n❌ (A) confined 意為「侷限、受限」，若填入會與後文的 the sky is the limit（毫無限制）產生語意矛盾。\n❌ (B) concurred 意為「同意、贊同」，無法與 as far as 構成慣用片語表達「就某事而言」之意。\n❌ (D) concluded 意為「締結、得出結論」，不符合此處表達論述範疇之轉折語法結構。\n📚 出處：英文重要片語 as far as ... is concerned；Collins English Dictionary",
+   "psg": "Exactly what constitutes smart living is a matter of conjecture as various aspects of life continue to become digitalized. Some might call their homes smart just because they 41 security service companies that can provide long-distance protection. However, for others, a smart home should have additional features, such as energy-saving 42 . Similarly, a vehicle equipped with a GPS 43 device is smart for some drivers. Nevertheless, others may think smart cars should be able to plan the route to the destination and 44 traffic congestion. As far as smart living is 45 , the sky is the limit. Before the increasingly ICT-enabled world can fully satisfy all users, there shall always be room for development and improvement. Smart living may no longer be a dream."
   },
   {
    "n": 46,

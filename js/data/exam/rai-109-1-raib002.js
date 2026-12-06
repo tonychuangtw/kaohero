@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raib002'] = {
     "products",
     "prospects",
     "pretenses",
-    "prophets請依下文回答第 41 題至第 45 題：A 70-foot-tall tree fell near a children’s museum in Pasadena on Tuesday, injuring eight children, authorities said. The"
+    "prophets"
    ],
    "a": 1,
    "exp": "✅ (B) 「prospects for promotion」指升遷的前景或機會。配合「seem to be pretty good」，表示他目前升任業務經理的機會不錯。\n❌ (A) 「products」是產品，無法表示升遷的可能性。\n❌ (C) 「pretenses」是藉口或假象，題目沒有假裝或掩飾的情境。\n❌ (D) 「prophets」是先知，指人，不能表示某人升職的前景。\n📚 出處：英語職場詞彙「升遷前景」"
@@ -579,159 +579,149 @@ window.APP_EXAM_PAPERS['rai-109-1-raib002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "due to",
+    "thanks to",
+    "owing to",
+    "according to"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/109070_801_0203_41.webp",
-   "exp": "✅ (D) 「according to」表示「根據……的說法」。消防局提供受傷兒童的年齡資料，是這則消息的來源。\n❌ (A) 「due to」表示由於，用來交代原因。\n❌ (B) 「thanks to」表示多虧或由於，會把消防局說成造成該結果的因素。\n❌ (C) 「owing to」也表示因為，不能用來引述消防局提供的資訊。\n📚 出處：英語新聞用語「消息來源與原因介系詞片語」"
+   "exp": "✅ (D) 「according to」表示「根據……的說法」。消防局提供受傷兒童的年齡資料，是這則消息的來源。\n❌ (A) 「due to」表示由於，用來交代原因。\n❌ (B) 「thanks to」表示多虧或由於，會把消防局說成造成該結果的因素。\n❌ (C) 「owing to」也表示因為，不能用來引述消防局提供的資訊。\n📚 出處：英語新聞用語「消息來源與原因介系詞片語」",
+   "psg": "A 70-foot-tall tree fell near a children’s museum in Pasadena on Tuesday, injuring eight children, authorities said. The injured children were 6 to 8 years old, 41 the Pasadena Fire Department. A search-and-rescue team, firefighters and police officers cut and tore limbs from the tree to search for 42 victims. Officials from the city’s public works and forestry department were chopping up the tree Tuesday evening as they worked to 43 out why the tree fell. Jennifer Marcus, a Pasadena resident, said that with the drought, “you see a decline of these old trees. You start worrying about something like this happening.” While sending prayers to the family and promising a 44 investigation, city spokesman William Boyer said there was no 45 between the drought and the tree falling. “An independent arborist will come out to look at the tree,” he said. “There is no tie between the drought and the fall of the tree. Right now we just don’t know the cause.”"
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "trapped",
+    "trapping",
+    "liberated",
+    "liberating"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/109070_801_0203_42.webp",
-   "exp": "✅ (A) 「trapped victims」指受困的受害者。搜救人員移開樹枝尋人，受害者是被困住的一方，故用過去分詞。\n❌ (B) 「trapping」帶有主動困住人或物的意思，與受害者的處境不合。\n❌ (C) 「liberated」指已獲釋的，與仍須搜救的情境相反。\n❌ (D) 「liberating」指能使人解脫的，不能描述被倒樹困住的人。\n📚 出處：英語文法「現在分詞與過去分詞作形容詞」"
+   "exp": "✅ (A) 「trapped victims」指受困的受害者。搜救人員移開樹枝尋人，受害者是被困住的一方，故用過去分詞。\n❌ (B) 「trapping」帶有主動困住人或物的意思，與受害者的處境不合。\n❌ (C) 「liberated」指已獲釋的，與仍須搜救的情境相反。\n❌ (D) 「liberating」指能使人解脫的，不能描述被倒樹困住的人。\n📚 出處：英語文法「現在分詞與過去分詞作形容詞」",
+   "psg": "A 70-foot-tall tree fell near a children’s museum in Pasadena on Tuesday, injuring eight children, authorities said. The injured children were 6 to 8 years old, 41 the Pasadena Fire Department. A search-and-rescue team, firefighters and police officers cut and tore limbs from the tree to search for 42 victims. Officials from the city’s public works and forestry department were chopping up the tree Tuesday evening as they worked to 43 out why the tree fell. Jennifer Marcus, a Pasadena resident, said that with the drought, “you see a decline of these old trees. You start worrying about something like this happening.” While sending prayers to the family and promising a 44 investigation, city spokesman William Boyer said there was no 45 between the drought and the tree falling. “An independent arborist will come out to look at the tree,” he said. “There is no tie between the drought and the fall of the tree. Right now we just don’t know the cause.”"
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "try",
+    "work",
+    "call",
+    "figure"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/109070_801_0203_43.webp"
+   "psg": "A 70-foot-tall tree fell near a children’s museum in Pasadena on Tuesday, injuring eight children, authorities said. The injured children were 6 to 8 years old, 41 the Pasadena Fire Department. A search-and-rescue team, firefighters and police officers cut and tore limbs from the tree to search for 42 victims. Officials from the city’s public works and forestry department were chopping up the tree Tuesday evening as they worked to 43 out why the tree fell. Jennifer Marcus, a Pasadena resident, said that with the drought, “you see a decline of these old trees. You start worrying about something like this happening.” While sending prayers to the family and promising a 44 investigation, city spokesman William Boyer said there was no 45 between the drought and the tree falling. “An independent arborist will come out to look at the tree,” he said. “There is no tie between the drought and the fall of the tree. Right now we just don’t know the cause.”"
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "deficient",
+    "thorough",
+    "stimulating",
+    "ridiculous"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/109070_801_0203_44.webp",
-   "exp": "✅ (B) 「a thorough investigation」是徹底的調查。市府承諾追查樹木倒下的原因，並將請獨立樹藝師檢視，符合語境。\n❌ (A) 「deficient」指有缺失的，與市府承諾好好調查的語氣相反。\n❌ (C) 「stimulating」指引發興趣或思考的，未說明調查會有多仔細。\n❌ (D) 「ridiculous」指荒謬可笑的，與慰問家屬時的鄭重態度不合。\n📚 出處：英語搭配「形容調查的周密程度」"
+   "exp": "✅ (B) 「a thorough investigation」是徹底的調查。市府承諾追查樹木倒下的原因，並將請獨立樹藝師檢視，符合語境。\n❌ (A) 「deficient」指有缺失的，與市府承諾好好調查的語氣相反。\n❌ (C) 「stimulating」指引發興趣或思考的，未說明調查會有多仔細。\n❌ (D) 「ridiculous」指荒謬可笑的，與慰問家屬時的鄭重態度不合。\n📚 出處：英語搭配「形容調查的周密程度」",
+   "psg": "A 70-foot-tall tree fell near a children’s museum in Pasadena on Tuesday, injuring eight children, authorities said. The injured children were 6 to 8 years old, 41 the Pasadena Fire Department. A search-and-rescue team, firefighters and police officers cut and tore limbs from the tree to search for 42 victims. Officials from the city’s public works and forestry department were chopping up the tree Tuesday evening as they worked to 43 out why the tree fell. Jennifer Marcus, a Pasadena resident, said that with the drought, “you see a decline of these old trees. You start worrying about something like this happening.” While sending prayers to the family and promising a 44 investigation, city spokesman William Boyer said there was no 45 between the drought and the tree falling. “An independent arborist will come out to look at the tree,” he said. “There is no tie between the drought and the fall of the tree. Right now we just don’t know the cause.”"
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "context",
+    "content",
+    "conduction",
+    "connection"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/109070_801_0203_45.webp",
-   "exp": "✅ (D) 「connection between A and B」指兩件事之間的關聯。後文用「no tie」重述發言人的說法，正好提示答案。\n❌ (A) 「context」是背景或上下文，無法表示乾旱與倒樹之間的關聯。\n❌ (B) 「content」是內容，常指文章、談話等所包含的資訊。\n❌ (C) 「conduction」是熱或電的傳導，與判斷倒樹原因無關。\n📚 出處：英語閱讀「利用同義詞重述判斷文意」"
+   "exp": "✅ (D) 「connection between A and B」指兩件事之間的關聯。後文用「no tie」重述發言人的說法，正好提示答案。\n❌ (A) 「context」是背景或上下文，無法表示乾旱與倒樹之間的關聯。\n❌ (B) 「content」是內容，常指文章、談話等所包含的資訊。\n❌ (C) 「conduction」是熱或電的傳導，與判斷倒樹原因無關。\n📚 出處：英語閱讀「利用同義詞重述判斷文意」",
+   "psg": "A 70-foot-tall tree fell near a children’s museum in Pasadena on Tuesday, injuring eight children, authorities said. The injured children were 6 to 8 years old, 41 the Pasadena Fire Department. A search-and-rescue team, firefighters and police officers cut and tore limbs from the tree to search for 42 victims. Officials from the city’s public works and forestry department were chopping up the tree Tuesday evening as they worked to 43 out why the tree fell. Jennifer Marcus, a Pasadena resident, said that with the drought, “you see a decline of these old trees. You start worrying about something like this happening.” While sending prayers to the family and promising a 44 investigation, city spokesman William Boyer said there was no 45 between the drought and the tree falling. “An independent arborist will come out to look at the tree,” he said. “There is no tie between the drought and the fall of the tree. Right now we just don’t know the cause.”"
   },
   {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "reduce",
+    "recall",
+    "retreat",
+    "return"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/109070_801_0203_46.webp",
-   "exp": "✅ (B) 「recall things」指想起事情。後文提到記憶有困難，呼應患者無法像以往那樣回想事情。\n❌ (A) 「reduce」是減少，通常指降低數量或程度。\n❌ (C) 「retreat」是撤退或後退，無法搭配「things」表達回憶。\n❌ (D) 「return things」指歸還物品，與文中所說的記憶困難無關。\n📚 出處：英語認知詞彙「回想與記憶」"
+   "exp": "✅ (B) 「recall things」指想起事情。後文提到記憶有困難，呼應患者無法像以往那樣回想事情。\n❌ (A) 「reduce」是減少，通常指降低數量或程度。\n❌ (C) 「retreat」是撤退或後退，無法搭配「things」表達回憶。\n❌ (D) 「return things」指歸還物品，與文中所說的記憶困難無關。\n📚 出處：英語認知詞彙「回想與記憶」",
+   "psg": "Alzheimer’s disease attacks the brain. It slowly takes away a person’s abilities to think, to move or to take care of himself. In the beginning, a person cannot 46 things as he used to. Then that person finds it difficult to talk. Finally he feels 47 about where he is, what time it is or who the people around him are. Alzheimer’s usually does not 48 in people before the age of 40, although the youngest person ever discovered to have Alzheimer’s was 27 years old. If a person has begun to have difficulties remembering, thinking or talking, he should see a 49 right away. There are about 4.8 million Americans who have this terrible sickness. Alzheimer’s not only attacks the patient but also the patient’s family. They have to 50 the pain of seeing the one they love live with this problem. It is also very difficult for them to take care of the person who has Alzheimer’s. Scientists are working hard to find a cure for Alzheimer’s, but it is difficult because it affects the brain. It may be a long time before there is a cure."
   },
   {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "elevated",
+    "excited",
+    "unusual",
+    "uncertain"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/109070_801_0203_47.webp",
-   "exp": "✅ (D) 「feel uncertain about」指對某事感到不確定。無法確定自己在哪裡、現在幾點或身邊的人是誰，都切合文意。\n❌ (A) 「elevated」指升高的或高昂的，不能描述辨認人、時、地的困難。\n❌ (B) 「excited」指興奮，文中沒有值得期待的事件。\n❌ (C) 「unusual」指不尋常，無法表達患者對周遭情況沒有把握。\n📚 出處：英語形容詞搭配「對事物感到不確定」"
+   "exp": "✅ (D) 「feel uncertain about」指對某事感到不確定。無法確定自己在哪裡、現在幾點或身邊的人是誰，都切合文意。\n❌ (A) 「elevated」指升高的或高昂的，不能描述辨認人、時、地的困難。\n❌ (B) 「excited」指興奮，文中沒有值得期待的事件。\n❌ (C) 「unusual」指不尋常，無法表達患者對周遭情況沒有把握。\n📚 出處：英語形容詞搭配「對事物感到不確定」",
+   "psg": "Alzheimer’s disease attacks the brain. It slowly takes away a person’s abilities to think, to move or to take care of himself. In the beginning, a person cannot 46 things as he used to. Then that person finds it difficult to talk. Finally he feels 47 about where he is, what time it is or who the people around him are. Alzheimer’s usually does not 48 in people before the age of 40, although the youngest person ever discovered to have Alzheimer’s was 27 years old. If a person has begun to have difficulties remembering, thinking or talking, he should see a 49 right away. There are about 4.8 million Americans who have this terrible sickness. Alzheimer’s not only attacks the patient but also the patient’s family. They have to 50 the pain of seeing the one they love live with this problem. It is also very difficult for them to take care of the person who has Alzheimer’s. Scientists are working hard to find a cure for Alzheimer’s, but it is difficult because it affects the brain. It may be a long time before there is a cure."
   },
   {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 48 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "show up",
+    "end up",
+    "turn up",
+    "wake up"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/109070_801_0203_48.webp"
+   "psg": "Alzheimer’s disease attacks the brain. It slowly takes away a person’s abilities to think, to move or to take care of himself. In the beginning, a person cannot 46 things as he used to. Then that person finds it difficult to talk. Finally he feels 47 about where he is, what time it is or who the people around him are. Alzheimer’s usually does not 48 in people before the age of 40, although the youngest person ever discovered to have Alzheimer’s was 27 years old. If a person has begun to have difficulties remembering, thinking or talking, he should see a 49 right away. There are about 4.8 million Americans who have this terrible sickness. Alzheimer’s not only attacks the patient but also the patient’s family. They have to 50 the pain of seeing the one they love live with this problem. It is also very difficult for them to take care of the person who has Alzheimer’s. Scientists are working hard to find a cure for Alzheimer’s, but it is difficult because it affects the brain. It may be a long time before there is a cure."
   },
   {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "spectator",
+    "journalist",
+    "specialist",
+    "sponsor"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/109070_801_0203_49.webp",
-   "exp": "✅ (C) 「see a specialist」指看專科醫師。前文提到記憶、思考或說話有困難，因此句中的「see」是就醫之意。\n❌ (A) 「spectator」指觀看比賽或表演的觀眾。\n❌ (B) 「journalist」指採訪、報導新聞的記者。\n❌ (D) 「sponsor」指提供資金或支持的贊助者，與診察症狀的情境不合。\n📚 出處：英語醫療詞彙「就醫與專科醫師」"
+   "exp": "✅ (C) 「see a specialist」指看專科醫師。前文提到記憶、思考或說話有困難，因此句中的「see」是就醫之意。\n❌ (A) 「spectator」指觀看比賽或表演的觀眾。\n❌ (B) 「journalist」指採訪、報導新聞的記者。\n❌ (D) 「sponsor」指提供資金或支持的贊助者，與診察症狀的情境不合。\n📚 出處：英語醫療詞彙「就醫與專科醫師」",
+   "psg": "Alzheimer’s disease attacks the brain. It slowly takes away a person’s abilities to think, to move or to take care of himself. In the beginning, a person cannot 46 things as he used to. Then that person finds it difficult to talk. Finally he feels 47 about where he is, what time it is or who the people around him are. Alzheimer’s usually does not 48 in people before the age of 40, although the youngest person ever discovered to have Alzheimer’s was 27 years old. If a person has begun to have difficulties remembering, thinking or talking, he should see a 49 right away. There are about 4.8 million Americans who have this terrible sickness. Alzheimer’s not only attacks the patient but also the patient’s family. They have to 50 the pain of seeing the one they love live with this problem. It is also very difficult for them to take care of the person who has Alzheimer’s. Scientists are working hard to find a cure for Alzheimer’s, but it is difficult because it affects the brain. It may be a long time before there is a cure."
   },
   {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 50 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "bear",
+    "tear",
+    "care",
+    "dare"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/109070_801_0203_50.webp",
-   "exp": "✅ (A) 「bear the pain」表示承受痛苦。家屬因看著所愛的人受疾病影響而心痛，這裡的痛苦是情感上的。\n❌ (B) 「tear」作動詞表示撕裂，無法搭配此處的痛苦來表示忍受。\n❌ (C) 「care」指關心或照料，照顧某人常用「care for」。\n❌ (D) 「dare」指敢於做某事，沒有承受痛苦的意思。\n📚 出處：英語動詞搭配「承受身心痛苦」"
+   "exp": "✅ (A) 「bear the pain」表示承受痛苦。家屬因看著所愛的人受疾病影響而心痛，這裡的痛苦是情感上的。\n❌ (B) 「tear」作動詞表示撕裂，無法搭配此處的痛苦來表示忍受。\n❌ (C) 「care」指關心或照料，照顧某人常用「care for」。\n❌ (D) 「dare」指敢於做某事，沒有承受痛苦的意思。\n📚 出處：英語動詞搭配「承受身心痛苦」",
+   "psg": "Alzheimer’s disease attacks the brain. It slowly takes away a person’s abilities to think, to move or to take care of himself. In the beginning, a person cannot 46 things as he used to. Then that person finds it difficult to talk. Finally he feels 47 about where he is, what time it is or who the people around him are. Alzheimer’s usually does not 48 in people before the age of 40, although the youngest person ever discovered to have Alzheimer’s was 27 years old. If a person has begun to have difficulties remembering, thinking or talking, he should see a 49 right away. There are about 4.8 million Americans who have this terrible sickness. Alzheimer’s not only attacks the patient but also the patient’s family. They have to 50 the pain of seeing the one they love live with this problem. It is also very difficult for them to take care of the person who has Alzheimer’s. Scientists are working hard to find a cure for Alzheimer’s, but it is difficult because it affects the brain. It may be a long time before there is a cure."
   }
  ]
 };

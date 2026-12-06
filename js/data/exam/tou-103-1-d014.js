@@ -990,7 +990,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d014'] = {
     "sông Đạm Thủy",
     "sông Cơ Long",
     "sông Tình yêu",
-    "sông Tăng VănBảo tàng Cố Cung của Đài Loan được xây dựng vào năm 1965 ở một vị trí được cho là “ngọa hổ tàng long”. Bảo"
+    "sông Tăng Văn"
    ],
    "a": 2,
    "exp": "✅ (C) 愛河是高雄市最著名的河川，貫穿市區並注入高雄港，為高雄重要景觀與觀光地標。\n❌ (A) 淡水河位於北部，流經新北、臺北，非高雄。\n❌ (B) 基隆河位於北部，流經基隆、新北與臺北。\n❌ (D) 曾文溪位於台南、嘉義一帶，與高雄市著名河流不符。\n📚 出處：高雄市政府觀光局（愛河介紹）"
@@ -1007,7 +1007,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d014'] = {
     "400,000"
    ],
    "a": 0,
-   "exp": "✅ (A) 國立故宮博物院典藏文物約近70萬件，因展廳空間有限，每次常態展出約1,500件，並定期輪換展品。\n❌ (B) 1,500為同一數字的另一種寫法，題目以「1.500」表示，選項重複，應以(A)為準。\n❌ (C) 1,644與實際展出件數不符。\n❌ (D) 400,000接近典藏總量而非單次展出數量。\n📚 出處：國立故宮博物院（展覽空間與輪展制度說明）"
+   "exp": "✅ (A) 國立故宮博物院典藏文物約近70萬件，因展廳空間有限，每次常態展出約1,500件，並定期輪換展品。\n❌ (B) 1,500為同一數字的另一種寫法，題目以「1.500」表示，選項重複，應以(A)為準。\n❌ (C) 1,644與實際展出件數不符。\n❌ (D) 400,000接近典藏總量而非單次展出數量。\n📚 出處：國立故宮博物院（展覽空間與輪展制度說明）",
+   "psg": "Bảo tàng Cố Cung của Đài Loan được xây dựng vào năm 1965 ở một vị trí được cho là “ngọa hổ tàng long”. Bảo tàng Cố Cung có khoảng 600.000 cổ vật bằng ngọc, ngà, men sứ, đồ đồng, các bức tranh phong cảnh, chân dung quý của Trung Quốc, trong đó chiếm phần lớn là thuộc 4 triều đại Tống - Nguyên - Minh - Thanh. Những cổ vật quí này được Tưởng Giới Thạch chở từ Bắc Kinh ra Đài Loan từ năm 1949 khi ông ra đi cùng với 2,5 triệu dân đại lục. Toàn bộ báu vật này được lưu giữ hết sức cẩn mật bên trong lòng núi ở phía sau và ăn thông với bảo tàng. Số cổ vật tuy lớn nhưng người ta không đưa ra hết mà chỉ trưng bày mỗi đợt khoảng 1.500 món và cứ ba tháng lại thay đổi một lần theo từng chủ đề phục vụ khách tham quan. Người ta đã tính toán rằng với sự luân chuyển này, một du khách phải cần khoảng 117 năm mới có thể chiêm ngưỡng hết 600.000 cổ vật ở bảo tàng Cố Cung. Mỗi ngày có khoảng 200.000 lượt khách tham quan bảo tàng Cố Cung, trong đó chiếm phần lớn là khách từ đại lục sang, kế đó là khách Nhật, Hàn Quốc, Việt Nam... Người bên trong đông nghẹt, di chuyển nhanh, đòi hỏi phải theo sát đoàn. Tuy nhiên, có những cổ vật quí, được xếp vào hàng tác phẩm nghệ thuật, như cây cải xanh được điêu khắc tinh xảo từ phiến ngọc bích hai màu (năm 1644), miếng đá có hình thịt ba rọi (năm 1644) khiến chúng tôi nán lại xem lâu hơn và mấy lần suýt lạc mất người hướng dẫn của mình."
   },
   {
    "n": 72,
@@ -1021,7 +1022,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d014'] = {
     "Trung Quốc"
    ],
    "a": 3,
-   "exp": "✅ (D) 國立故宮博物院的外籍參觀者以中國大陸旅客占比最高，因兩岸文化交流與觀光開放後陸客大量來臺參訪。\n❌ (A) 韓國旅客雖有成長，但人數不及中國大陸旅客。\n❌ (B) 日本旅客為重要客源之一，但非最大宗。\n❌ (C) 越南旅客並非故宮主要外籍客源。\n📚 出處：國立故宮博物院參觀統計（外籍旅客來源分析）"
+   "exp": "✅ (D) 國立故宮博物院的外籍參觀者以中國大陸旅客占比最高，因兩岸文化交流與觀光開放後陸客大量來臺參訪。\n❌ (A) 韓國旅客雖有成長，但人數不及中國大陸旅客。\n❌ (B) 日本旅客為重要客源之一，但非最大宗。\n❌ (C) 越南旅客並非故宮主要外籍客源。\n📚 出處：國立故宮博物院參觀統計（外籍旅客來源分析）",
+   "psg": "Bảo tàng Cố Cung của Đài Loan được xây dựng vào năm 1965 ở một vị trí được cho là “ngọa hổ tàng long”. Bảo tàng Cố Cung có khoảng 600.000 cổ vật bằng ngọc, ngà, men sứ, đồ đồng, các bức tranh phong cảnh, chân dung quý của Trung Quốc, trong đó chiếm phần lớn là thuộc 4 triều đại Tống - Nguyên - Minh - Thanh. Những cổ vật quí này được Tưởng Giới Thạch chở từ Bắc Kinh ra Đài Loan từ năm 1949 khi ông ra đi cùng với 2,5 triệu dân đại lục. Toàn bộ báu vật này được lưu giữ hết sức cẩn mật bên trong lòng núi ở phía sau và ăn thông với bảo tàng. Số cổ vật tuy lớn nhưng người ta không đưa ra hết mà chỉ trưng bày mỗi đợt khoảng 1.500 món và cứ ba tháng lại thay đổi một lần theo từng chủ đề phục vụ khách tham quan. Người ta đã tính toán rằng với sự luân chuyển này, một du khách phải cần khoảng 117 năm mới có thể chiêm ngưỡng hết 600.000 cổ vật ở bảo tàng Cố Cung. Mỗi ngày có khoảng 200.000 lượt khách tham quan bảo tàng Cố Cung, trong đó chiếm phần lớn là khách từ đại lục sang, kế đó là khách Nhật, Hàn Quốc, Việt Nam... Người bên trong đông nghẹt, di chuyển nhanh, đòi hỏi phải theo sát đoàn. Tuy nhiên, có những cổ vật quí, được xếp vào hàng tác phẩm nghệ thuật, như cây cải xanh được điêu khắc tinh xảo từ phiến ngọc bích hai màu (năm 1644), miếng đá có hình thịt ba rọi (năm 1644) khiến chúng tôi nán lại xem lâu hơn và mấy lần suýt lạc mất người hướng dẫn của mình."
   },
   {
    "n": 73,
@@ -1035,7 +1037,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d014'] = {
     "1.500.000"
    ],
    "a": 2,
-   "exp": "✅ (C) 依本文敘述，1949年蔣介石率軍民遷臺，隨行來臺人數約250萬人，是臺灣近代最大規模的移民潮。\n❌ (A) 20萬人與文中數目不符。\n❌ (B) 60萬人亦非本文所述數字。\n❌ (D) 150萬人與文中記載不符。\n📚 出處：本文（蔣介石遷臺隨行人數敘述）"
+   "exp": "✅ (C) 依本文敘述，1949年蔣介石率軍民遷臺，隨行來臺人數約250萬人，是臺灣近代最大規模的移民潮。\n❌ (A) 20萬人與文中數目不符。\n❌ (B) 60萬人亦非本文所述數字。\n❌ (D) 150萬人與文中記載不符。\n📚 出處：本文（蔣介石遷臺隨行人數敘述）",
+   "psg": "Bảo tàng Cố Cung của Đài Loan được xây dựng vào năm 1965 ở một vị trí được cho là “ngọa hổ tàng long”. Bảo tàng Cố Cung có khoảng 600.000 cổ vật bằng ngọc, ngà, men sứ, đồ đồng, các bức tranh phong cảnh, chân dung quý của Trung Quốc, trong đó chiếm phần lớn là thuộc 4 triều đại Tống - Nguyên - Minh - Thanh. Những cổ vật quí này được Tưởng Giới Thạch chở từ Bắc Kinh ra Đài Loan từ năm 1949 khi ông ra đi cùng với 2,5 triệu dân đại lục. Toàn bộ báu vật này được lưu giữ hết sức cẩn mật bên trong lòng núi ở phía sau và ăn thông với bảo tàng. Số cổ vật tuy lớn nhưng người ta không đưa ra hết mà chỉ trưng bày mỗi đợt khoảng 1.500 món và cứ ba tháng lại thay đổi một lần theo từng chủ đề phục vụ khách tham quan. Người ta đã tính toán rằng với sự luân chuyển này, một du khách phải cần khoảng 117 năm mới có thể chiêm ngưỡng hết 600.000 cổ vật ở bảo tàng Cố Cung. Mỗi ngày có khoảng 200.000 lượt khách tham quan bảo tàng Cố Cung, trong đó chiếm phần lớn là khách từ đại lục sang, kế đó là khách Nhật, Hàn Quốc, Việt Nam... Người bên trong đông nghẹt, di chuyển nhanh, đòi hỏi phải theo sát đoàn. Tuy nhiên, có những cổ vật quí, được xếp vào hàng tác phẩm nghệ thuật, như cây cải xanh được điêu khắc tinh xảo từ phiến ngọc bích hai màu (năm 1644), miếng đá có hình thịt ba rọi (năm 1644) khiến chúng tôi nán lại xem lâu hơn và mấy lần suýt lạc mất người hướng dẫn của mình."
   },
   {
    "n": 74,
@@ -1049,7 +1052,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d014'] = {
     "Đi phòng toilet (toa-lét)."
    ],
    "a": 0,
-   "exp": "✅ (A) 依本文敘述，作者因觀賞故宮文物停留稍久，一回神才發現差點跟不上導遊隊伍。\n❌ (B) 文中並未說因故宮人潮擁擠而走失。\n❌ (C) 文中未提及因文物數量太多導致走失。\n❌ (D) 文中未提到作者因如廁而脫隊。\n📚 出處：本文（作者參觀故宮之記述）"
+   "exp": "✅ (A) 依本文敘述，作者因觀賞故宮文物停留稍久，一回神才發現差點跟不上導遊隊伍。\n❌ (B) 文中並未說因故宮人潮擁擠而走失。\n❌ (C) 文中未提及因文物數量太多導致走失。\n❌ (D) 文中未提到作者因如廁而脫隊。\n📚 出處：本文（作者參觀故宮之記述）",
+   "psg": "Bảo tàng Cố Cung của Đài Loan được xây dựng vào năm 1965 ở một vị trí được cho là “ngọa hổ tàng long”. Bảo tàng Cố Cung có khoảng 600.000 cổ vật bằng ngọc, ngà, men sứ, đồ đồng, các bức tranh phong cảnh, chân dung quý của Trung Quốc, trong đó chiếm phần lớn là thuộc 4 triều đại Tống - Nguyên - Minh - Thanh. Những cổ vật quí này được Tưởng Giới Thạch chở từ Bắc Kinh ra Đài Loan từ năm 1949 khi ông ra đi cùng với 2,5 triệu dân đại lục. Toàn bộ báu vật này được lưu giữ hết sức cẩn mật bên trong lòng núi ở phía sau và ăn thông với bảo tàng. Số cổ vật tuy lớn nhưng người ta không đưa ra hết mà chỉ trưng bày mỗi đợt khoảng 1.500 món và cứ ba tháng lại thay đổi một lần theo từng chủ đề phục vụ khách tham quan. Người ta đã tính toán rằng với sự luân chuyển này, một du khách phải cần khoảng 117 năm mới có thể chiêm ngưỡng hết 600.000 cổ vật ở bảo tàng Cố Cung. Mỗi ngày có khoảng 200.000 lượt khách tham quan bảo tàng Cố Cung, trong đó chiếm phần lớn là khách từ đại lục sang, kế đó là khách Nhật, Hàn Quốc, Việt Nam... Người bên trong đông nghẹt, di chuyển nhanh, đòi hỏi phải theo sát đoàn. Tuy nhiên, có những cổ vật quí, được xếp vào hàng tác phẩm nghệ thuật, như cây cải xanh được điêu khắc tinh xảo từ phiến ngọc bích hai màu (năm 1644), miếng đá có hình thịt ba rọi (năm 1644) khiến chúng tôi nán lại xem lâu hơn và mấy lần suýt lạc mất người hướng dẫn của mình."
   },
   {
    "n": 75,
@@ -1060,10 +1064,11 @@ window.APP_EXAM_PAPERS['tou-103-1-d014'] = {
     "1965",
     "1644",
     "117",
-    "10Tour Du Lịch Đài Loan 5 ngày 4 đêm. Giá trọn gói:17.980.000 đồng (người lớn), 16.200.000 đồng (trẻ em). Ngày 1:"
+    "10"
    ],
    "a": 2,
-   "exp": "✅ (C) 依本文敘述，故宮典藏文物數量龐大，若每件都觀賞，約需117年才能全部看完。\n❌ (A) 1965年為故宮在臺開幕之年，非觀賞所需年數。\n❌ (B) 1644年為明朝滅亡之年，與本題無關。\n❌ (D) 10年之數與文中所述不符。\n📚 出處：本文（故宮文物全部觀賞所需年數敘述）"
+   "exp": "✅ (C) 依本文敘述，故宮典藏文物數量龐大，若每件都觀賞，約需117年才能全部看完。\n❌ (A) 1965年為故宮在臺開幕之年，非觀賞所需年數。\n❌ (B) 1644年為明朝滅亡之年，與本題無關。\n❌ (D) 10年之數與文中所述不符。\n📚 出處：本文（故宮文物全部觀賞所需年數敘述）",
+   "psg": "Bảo tàng Cố Cung của Đài Loan được xây dựng vào năm 1965 ở một vị trí được cho là “ngọa hổ tàng long”. Bảo tàng Cố Cung có khoảng 600.000 cổ vật bằng ngọc, ngà, men sứ, đồ đồng, các bức tranh phong cảnh, chân dung quý của Trung Quốc, trong đó chiếm phần lớn là thuộc 4 triều đại Tống - Nguyên - Minh - Thanh. Những cổ vật quí này được Tưởng Giới Thạch chở từ Bắc Kinh ra Đài Loan từ năm 1949 khi ông ra đi cùng với 2,5 triệu dân đại lục. Toàn bộ báu vật này được lưu giữ hết sức cẩn mật bên trong lòng núi ở phía sau và ăn thông với bảo tàng. Số cổ vật tuy lớn nhưng người ta không đưa ra hết mà chỉ trưng bày mỗi đợt khoảng 1.500 món và cứ ba tháng lại thay đổi một lần theo từng chủ đề phục vụ khách tham quan. Người ta đã tính toán rằng với sự luân chuyển này, một du khách phải cần khoảng 117 năm mới có thể chiêm ngưỡng hết 600.000 cổ vật ở bảo tàng Cố Cung. Mỗi ngày có khoảng 200.000 lượt khách tham quan bảo tàng Cố Cung, trong đó chiếm phần lớn là khách từ đại lục sang, kế đó là khách Nhật, Hàn Quốc, Việt Nam... Người bên trong đông nghẹt, di chuyển nhanh, đòi hỏi phải theo sát đoàn. Tuy nhiên, có những cổ vật quí, được xếp vào hàng tác phẩm nghệ thuật, như cây cải xanh được điêu khắc tinh xảo từ phiến ngọc bích hai màu (năm 1644), miếng đá có hình thịt ba rọi (năm 1644) khiến chúng tôi nán lại xem lâu hơn và mấy lần suýt lạc mất người hướng dẫn của mình."
   },
   {
    "n": 76,
@@ -1077,7 +1082,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d014'] = {
     "4"
    ],
    "a": 1,
-   "exp": "✅ (B) 依本行程表，5天4夜行程中安排逛臺灣夜市共2次，分別在不同行程日。\n❌ (A) 1次少於行程表所載次數。\n❌ (C) 3次多於行程表所載次數。\n❌ (D) 4次亦與行程表內容不符。\n📚 出處：本文（臺灣5天4夜行程表）"
+   "exp": "✅ (B) 依本行程表，5天4夜行程中安排逛臺灣夜市共2次，分別在不同行程日。\n❌ (A) 1次少於行程表所載次數。\n❌ (C) 3次多於行程表所載次數。\n❌ (D) 4次亦與行程表內容不符。\n📚 出處：本文（臺灣5天4夜行程表）",
+   "psg": "Tour Du Lịch Đài Loan 5 ngày 4 đêm. Giá trọn gói:17.980.000 đồng (người lớn), 16.200.000 đồng (trẻ em). Ngày 1: TPHCM - Đài Bắc. Đón khách tại ga đi quốc tế sân bay Tân Sơn Nhất, làm thủ tục xuất cảnh đi Đài Bắc. Hướng dẫn viên địa phương đón và đưa đoàn đi ăn tối, sau đó về khách sạn nhận phòng nghỉ. Ngày 2: Đài Bắc. Tham quan phố cổ Đạm Thủy với lối kiến trúc mang đậm sắc thái cổ của Đài Loan. Viện bảo tàng Cố Cung, nơi duy nhất trên thế giới còn bảo lưu những cổ vật quý báu vô giá đã qua 5.000 năm lịch sử. Tòa tháp Taipei 101 tự do mua sắm. Buổi tối, khám phá chợ đêm Sĩ Lâm, thưởng thức món ăn đa dạng tại chợ đêm này. Ngày 3: Đài Bắc - Nam Đầu. Tham quan Phủ Tổng Thống. Sau đó, lên đường đi Nam Đầu, Đài Trung. Dạo thuyền tham quan đầm Nhật Nguyệt, hồ nước ngọt lớn nhất nước Đài Loan. Tham quan Văn Võ miếu ở khu đền thờ Quan Công và Khổng Tử. Thăm trang trại trồng trà Cao Sơn của người dân địa phương, thưởng thức những tách trà Ô Long thơm ngon. Nghỉ đêm tại Atayal Resort. Ngày 4: Nam Đầu - Cao Hùng. Đi xe đến Cao Hùng, thành phố lớn thứ hai của Đài Loan. Tham quan Phật Quang Sơn, chiêm ngưỡng tượng Phật cao 120 mét. Viếng Xuân Thu các, đầm Hoa Liên. Mua sắm tại siêu thị Dream Mall. Khám phá chợ đêm Lục Hợp. Nghỉ đêm tại Cao Hùng. Ngày 5: Cao Hùng - TPHCM. Đáp chuyến bay về TPHCM. Kết thúc chương trình."
   },
   {
    "n": 77,
@@ -1091,7 +1097,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d014'] = {
     "Đài Trung"
    ],
    "a": 2,
-   "exp": "✅ (C) 依本行程表，旅客最後自高雄小港國際機場搭機返回越南。\n❌ (A) 桃園機場為入境（抵達）機場，非返程起飛地。\n❌ (B) 臺北松山機場未列為本行程返程機場。\n❌ (D) 臺中清泉崗機場非本行程使用之返程機場。\n📚 出處：本文（臺灣5天4夜行程表）"
+   "exp": "✅ (C) 依本行程表，旅客最後自高雄小港國際機場搭機返回越南。\n❌ (A) 桃園機場為入境（抵達）機場，非返程起飛地。\n❌ (B) 臺北松山機場未列為本行程返程機場。\n❌ (D) 臺中清泉崗機場非本行程使用之返程機場。\n📚 出處：本文（臺灣5天4夜行程表）",
+   "psg": "Tour Du Lịch Đài Loan 5 ngày 4 đêm. Giá trọn gói:17.980.000 đồng (người lớn), 16.200.000 đồng (trẻ em). Ngày 1: TPHCM - Đài Bắc. Đón khách tại ga đi quốc tế sân bay Tân Sơn Nhất, làm thủ tục xuất cảnh đi Đài Bắc. Hướng dẫn viên địa phương đón và đưa đoàn đi ăn tối, sau đó về khách sạn nhận phòng nghỉ. Ngày 2: Đài Bắc. Tham quan phố cổ Đạm Thủy với lối kiến trúc mang đậm sắc thái cổ của Đài Loan. Viện bảo tàng Cố Cung, nơi duy nhất trên thế giới còn bảo lưu những cổ vật quý báu vô giá đã qua 5.000 năm lịch sử. Tòa tháp Taipei 101 tự do mua sắm. Buổi tối, khám phá chợ đêm Sĩ Lâm, thưởng thức món ăn đa dạng tại chợ đêm này. Ngày 3: Đài Bắc - Nam Đầu. Tham quan Phủ Tổng Thống. Sau đó, lên đường đi Nam Đầu, Đài Trung. Dạo thuyền tham quan đầm Nhật Nguyệt, hồ nước ngọt lớn nhất nước Đài Loan. Tham quan Văn Võ miếu ở khu đền thờ Quan Công và Khổng Tử. Thăm trang trại trồng trà Cao Sơn của người dân địa phương, thưởng thức những tách trà Ô Long thơm ngon. Nghỉ đêm tại Atayal Resort. Ngày 4: Nam Đầu - Cao Hùng. Đi xe đến Cao Hùng, thành phố lớn thứ hai của Đài Loan. Tham quan Phật Quang Sơn, chiêm ngưỡng tượng Phật cao 120 mét. Viếng Xuân Thu các, đầm Hoa Liên. Mua sắm tại siêu thị Dream Mall. Khám phá chợ đêm Lục Hợp. Nghỉ đêm tại Cao Hùng. Ngày 5: Cao Hùng - TPHCM. Đáp chuyến bay về TPHCM. Kết thúc chương trình."
   },
   {
    "n": 78,
@@ -1105,7 +1112,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d014'] = {
     "34.180.000"
    ],
    "a": 3,
-   "exp": "✅ (D) 大人團費17,980,000越南盾，6歲孩童團費16,200,000越南盾，兩人合計34,180,000越南盾。\n❌ (A) 17,980僅為大人團費之千盾單位，未含孩童費用。\n❌ (B) 16,200僅為孩童團費之千盾單位，未含大人費用。\n❌ (C) 34,180缺「000」，單位錯誤，應為34,180,000越南盾。\n📚 出處：本文（臺灣5天4夜行程費用表）"
+   "exp": "✅ (D) 大人團費17,980,000越南盾，6歲孩童團費16,200,000越南盾，兩人合計34,180,000越南盾。\n❌ (A) 17,980僅為大人團費之千盾單位，未含孩童費用。\n❌ (B) 16,200僅為孩童團費之千盾單位，未含大人費用。\n❌ (C) 34,180缺「000」，單位錯誤，應為34,180,000越南盾。\n📚 出處：本文（臺灣5天4夜行程費用表）",
+   "psg": "Tour Du Lịch Đài Loan 5 ngày 4 đêm. Giá trọn gói:17.980.000 đồng (người lớn), 16.200.000 đồng (trẻ em). Ngày 1: TPHCM - Đài Bắc. Đón khách tại ga đi quốc tế sân bay Tân Sơn Nhất, làm thủ tục xuất cảnh đi Đài Bắc. Hướng dẫn viên địa phương đón và đưa đoàn đi ăn tối, sau đó về khách sạn nhận phòng nghỉ. Ngày 2: Đài Bắc. Tham quan phố cổ Đạm Thủy với lối kiến trúc mang đậm sắc thái cổ của Đài Loan. Viện bảo tàng Cố Cung, nơi duy nhất trên thế giới còn bảo lưu những cổ vật quý báu vô giá đã qua 5.000 năm lịch sử. Tòa tháp Taipei 101 tự do mua sắm. Buổi tối, khám phá chợ đêm Sĩ Lâm, thưởng thức món ăn đa dạng tại chợ đêm này. Ngày 3: Đài Bắc - Nam Đầu. Tham quan Phủ Tổng Thống. Sau đó, lên đường đi Nam Đầu, Đài Trung. Dạo thuyền tham quan đầm Nhật Nguyệt, hồ nước ngọt lớn nhất nước Đài Loan. Tham quan Văn Võ miếu ở khu đền thờ Quan Công và Khổng Tử. Thăm trang trại trồng trà Cao Sơn của người dân địa phương, thưởng thức những tách trà Ô Long thơm ngon. Nghỉ đêm tại Atayal Resort. Ngày 4: Nam Đầu - Cao Hùng. Đi xe đến Cao Hùng, thành phố lớn thứ hai của Đài Loan. Tham quan Phật Quang Sơn, chiêm ngưỡng tượng Phật cao 120 mét. Viếng Xuân Thu các, đầm Hoa Liên. Mua sắm tại siêu thị Dream Mall. Khám phá chợ đêm Lục Hợp. Nghỉ đêm tại Cao Hùng. Ngày 5: Cao Hùng - TPHCM. Đáp chuyến bay về TPHCM. Kết thúc chương trình."
   },
   {
    "n": 79,
@@ -1119,7 +1127,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d014'] = {
     "đi ăn tối"
    ],
    "a": 3,
-   "exp": "✅ (D) 依行程表，抵達臺北後第一站即安排用晚餐，之後才進行其他活動。\n❌ (A) 辦理住房入住非抵達後第一項活動。\n❌ (B) 參觀淡水為後續行程，非抵達後立即活動。\n❌ (C) 登臺北101大樓亦排在後續行程中。\n📚 出處：本文（臺灣5天4夜行程表）"
+   "exp": "✅ (D) 依行程表，抵達臺北後第一站即安排用晚餐，之後才進行其他活動。\n❌ (A) 辦理住房入住非抵達後第一項活動。\n❌ (B) 參觀淡水為後續行程，非抵達後立即活動。\n❌ (C) 登臺北101大樓亦排在後續行程中。\n📚 出處：本文（臺灣5天4夜行程表）",
+   "psg": "Tour Du Lịch Đài Loan 5 ngày 4 đêm. Giá trọn gói:17.980.000 đồng (người lớn), 16.200.000 đồng (trẻ em). Ngày 1: TPHCM - Đài Bắc. Đón khách tại ga đi quốc tế sân bay Tân Sơn Nhất, làm thủ tục xuất cảnh đi Đài Bắc. Hướng dẫn viên địa phương đón và đưa đoàn đi ăn tối, sau đó về khách sạn nhận phòng nghỉ. Ngày 2: Đài Bắc. Tham quan phố cổ Đạm Thủy với lối kiến trúc mang đậm sắc thái cổ của Đài Loan. Viện bảo tàng Cố Cung, nơi duy nhất trên thế giới còn bảo lưu những cổ vật quý báu vô giá đã qua 5.000 năm lịch sử. Tòa tháp Taipei 101 tự do mua sắm. Buổi tối, khám phá chợ đêm Sĩ Lâm, thưởng thức món ăn đa dạng tại chợ đêm này. Ngày 3: Đài Bắc - Nam Đầu. Tham quan Phủ Tổng Thống. Sau đó, lên đường đi Nam Đầu, Đài Trung. Dạo thuyền tham quan đầm Nhật Nguyệt, hồ nước ngọt lớn nhất nước Đài Loan. Tham quan Văn Võ miếu ở khu đền thờ Quan Công và Khổng Tử. Thăm trang trại trồng trà Cao Sơn của người dân địa phương, thưởng thức những tách trà Ô Long thơm ngon. Nghỉ đêm tại Atayal Resort. Ngày 4: Nam Đầu - Cao Hùng. Đi xe đến Cao Hùng, thành phố lớn thứ hai của Đài Loan. Tham quan Phật Quang Sơn, chiêm ngưỡng tượng Phật cao 120 mét. Viếng Xuân Thu các, đầm Hoa Liên. Mua sắm tại siêu thị Dream Mall. Khám phá chợ đêm Lục Hợp. Nghỉ đêm tại Cao Hùng. Ngày 5: Cao Hùng - TPHCM. Đáp chuyến bay về TPHCM. Kết thúc chương trình."
   },
   {
    "n": 80,
@@ -1133,7 +1142,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d014'] = {
     "Đạm Thủy"
    ],
    "a": 2,
-   "exp": "✅ (C) 依行程表，參觀總統府之後，行程安排前往南投（如日月潭等景點）。\n❌ (A) 高雄為行程後段前往之地，非總統府之後的下一站。\n❌ (B) 桃園為機場所在地，非此行參觀景點。\n❌ (D) 淡水之行程排在總統府之前，非其後。\n📚 出處：本文（臺灣5天4夜行程表）"
+   "exp": "✅ (C) 依行程表，參觀總統府之後，行程安排前往南投（如日月潭等景點）。\n❌ (A) 高雄為行程後段前往之地，非總統府之後的下一站。\n❌ (B) 桃園為機場所在地，非此行參觀景點。\n❌ (D) 淡水之行程排在總統府之前，非其後。\n📚 出處：本文（臺灣5天4夜行程表）",
+   "psg": "Tour Du Lịch Đài Loan 5 ngày 4 đêm. Giá trọn gói:17.980.000 đồng (người lớn), 16.200.000 đồng (trẻ em). Ngày 1: TPHCM - Đài Bắc. Đón khách tại ga đi quốc tế sân bay Tân Sơn Nhất, làm thủ tục xuất cảnh đi Đài Bắc. Hướng dẫn viên địa phương đón và đưa đoàn đi ăn tối, sau đó về khách sạn nhận phòng nghỉ. Ngày 2: Đài Bắc. Tham quan phố cổ Đạm Thủy với lối kiến trúc mang đậm sắc thái cổ của Đài Loan. Viện bảo tàng Cố Cung, nơi duy nhất trên thế giới còn bảo lưu những cổ vật quý báu vô giá đã qua 5.000 năm lịch sử. Tòa tháp Taipei 101 tự do mua sắm. Buổi tối, khám phá chợ đêm Sĩ Lâm, thưởng thức món ăn đa dạng tại chợ đêm này. Ngày 3: Đài Bắc - Nam Đầu. Tham quan Phủ Tổng Thống. Sau đó, lên đường đi Nam Đầu, Đài Trung. Dạo thuyền tham quan đầm Nhật Nguyệt, hồ nước ngọt lớn nhất nước Đài Loan. Tham quan Văn Võ miếu ở khu đền thờ Quan Công và Khổng Tử. Thăm trang trại trồng trà Cao Sơn của người dân địa phương, thưởng thức những tách trà Ô Long thơm ngon. Nghỉ đêm tại Atayal Resort. Ngày 4: Nam Đầu - Cao Hùng. Đi xe đến Cao Hùng, thành phố lớn thứ hai của Đài Loan. Tham quan Phật Quang Sơn, chiêm ngưỡng tượng Phật cao 120 mét. Viếng Xuân Thu các, đầm Hoa Liên. Mua sắm tại siêu thị Dream Mall. Khám phá chợ đêm Lục Hợp. Nghỉ đêm tại Cao Hùng. Ngày 5: Cao Hùng - TPHCM. Đáp chuyến bay về TPHCM. Kết thúc chương trình."
   }
  ]
 };

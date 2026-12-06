@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['pol-110-1-c008'] = {
     "conspiracy",
     "gangster",
     "smuggling",
-    "vandalism請依下文回答第 41 題至第 45 題：All new cars sold in Europe from 2022 will have technology to limit their speed. New safety rules from the"
+    "vandalism"
    ],
    "a": 3,
    "exp": "✅ (D) vandalism 指蓄意毀損公共財物，vandalism artists 即在公園塗鴉、破壞公共設施的人，與 have committed multiple offenses in the park（在公園多次犯案）相符。\n❌ (A) conspiracy 指共謀，是犯罪型態的法律概念，不用來描述公園裡反覆破壞的行為人。\n❌ (B) gangster 本身即為「幫派份子」的名詞，不能再用來修飾 artists。\n❌ (C) smuggling 指走私，多發生於邊境、港口或機場，與公園情境不合。\n📚 出處：犯罪名詞 vandalism（毀損公物）。"
@@ -579,81 +579,76 @@ window.APP_EXAM_PAPERS['pol-110-1-c008'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "accelerate",
+    "collide",
+    "escort",
+    "require"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/110070_601_0207_41.webp",
-   "exp": "✅ (D) require 意為要求、強制規定。空格所在句為 New safety rules from the European Union will ___ new cars to have... ，require sb./sth. to V 是固定句型，全句指歐盟新安全規定將要求新車配備「智慧速度輔助」系統。\n❌ (A) accelerate 意為加速，是及物或不及物動詞，但不能接「受詞＋to V」的句型。\n❌ (B) collide 意為碰撞，為不及物動詞，且與法規要求的語意無關。\n❌ (C) escort 意為護送、隨行，主詞為法規時語意不通。\n📚 出處：句型 require sb. to V（要求…做…）。"
+   "exp": "✅ (D) require 意為要求、強制規定。空格所在句為 New safety rules from the European Union will ___ new cars to have... ，require sb./sth. to V 是固定句型，全句指歐盟新安全規定將要求新車配備「智慧速度輔助」系統。\n❌ (A) accelerate 意為加速，是及物或不及物動詞，但不能接「受詞＋to V」的句型。\n❌ (B) collide 意為碰撞，為不及物動詞，且與法規要求的語意無關。\n❌ (C) escort 意為護送、隨行，主詞為法規時語意不通。\n📚 出處：句型 require sb. to V（要求…做…）。",
+   "psg": "All new cars sold in Europe from 2022 will have technology to limit their speed. New safety rules from the European Union will 41 new cars to have \"intelligent speed assistance\" systems. These will be 42 equipment on cars, just like seatbelts and airbags. There are 43 things that cars will be fitted with. All cars will have breathalyzers that 44 allow driving if the driver has drunk too much alcohol. Cars must also have advanced emergency braking, a built-in data recorder, drowsiness and distraction monitoring, and sensors to help 45 reversing. The EU said 25,000 people are killed each year on Europe's roads. Most accidents are caused by human error. The new safety systems will reduce road deaths."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "additional",
+    "domestic",
+    "standard",
+    "vulnerable"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/110070_601_0207_42.webp",
-   "exp": "✅ (C) standard equipment 意為標準配備。文中說這些系統會像安全帶與安全氣囊一樣（just like seatbelts and airbags），即成為所有新車都必須具備的標準配備。\n❌ (A) additional 指額外的、選配的，與「像安全帶一樣每輛車都有」的比喻正好相反。\n❌ (B) domestic 指國內的、家用的，與車輛配備的性質無關。\n❌ (D) vulnerable 指易受傷害的，用來形容 equipment 語意不通。\n📚 出處：克漏字語意連貫——standard equipment（標準配備）。"
+   "exp": "✅ (C) standard equipment 意為標準配備。文中說這些系統會像安全帶與安全氣囊一樣（just like seatbelts and airbags），即成為所有新車都必須具備的標準配備。\n❌ (A) additional 指額外的、選配的，與「像安全帶一樣每輛車都有」的比喻正好相反。\n❌ (B) domestic 指國內的、家用的，與車輛配備的性質無關。\n❌ (D) vulnerable 指易受傷害的，用來形容 equipment 語意不通。\n📚 出處：克漏字語意連貫——standard equipment（標準配備）。",
+   "psg": "All new cars sold in Europe from 2022 will have technology to limit their speed. New safety rules from the European Union will 41 new cars to have \"intelligent speed assistance\" systems. These will be 42 equipment on cars, just like seatbelts and airbags. There are 43 things that cars will be fitted with. All cars will have breathalyzers that 44 allow driving if the driver has drunk too much alcohol. Cars must also have advanced emergency braking, a built-in data recorder, drowsiness and distraction monitoring, and sensors to help 45 reversing. The EU said 25,000 people are killed each year on Europe's roads. Most accidents are caused by human error. The new safety systems will reduce road deaths."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "brutal",
+    "other",
+    "regional",
+    "urgent"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/110070_601_0207_43.webp",
-   "exp": "✅ (B) other things 意為「其他（配備）」。前文剛說明智慧速度輔助系統，接著列舉酒測連鎖裝置、自動緊急煞車、行車資料記錄器等，正是承接「還有其他要加裝的東西」。\n❌ (A) brutal 意為殘暴的，不能用來修飾車輛配備。\n❌ (C) regional 指區域性的，但新規適用於全歐盟，並非分區配備。\n❌ (D) urgent 指緊急的，修飾 things 語意不自然，文中也未強調時間急迫。\n📚 出處：克漏字語意連貫——other 的承接功能。"
+   "exp": "✅ (B) other things 意為「其他（配備）」。前文剛說明智慧速度輔助系統，接著列舉酒測連鎖裝置、自動緊急煞車、行車資料記錄器等，正是承接「還有其他要加裝的東西」。\n❌ (A) brutal 意為殘暴的，不能用來修飾車輛配備。\n❌ (C) regional 指區域性的，但新規適用於全歐盟，並非分區配備。\n❌ (D) urgent 指緊急的，修飾 things 語意不自然，文中也未強調時間急迫。\n📚 出處：克漏字語意連貫——other 的承接功能。",
+   "psg": "All new cars sold in Europe from 2022 will have technology to limit their speed. New safety rules from the European Union will 41 new cars to have \"intelligent speed assistance\" systems. These will be 42 equipment on cars, just like seatbelts and airbags. There are 43 things that cars will be fitted with. All cars will have breathalyzers that 44 allow driving if the driver has drunk too much alcohol. Cars must also have advanced emergency braking, a built-in data recorder, drowsiness and distraction monitoring, and sensors to help 45 reversing. The EU said 25,000 people are killed each year on Europe's roads. Most accidents are caused by human error. The new safety systems will reduce road deaths."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "can",
+    "should",
+    "will",
+    "won’t"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/110070_601_0207_44.webp",
-   "exp": "✅ (D) won't（＝will not）表否定。酒測連鎖裝置的功能是「駕駛人飲酒過量時就不讓車子發動」，故 breathalyzers that won't allow driving if the driver has drunk too much alcohol 才符合安全立法的邏輯。\n❌ (A) can 表能力或許可，句意會變成「可以允許酒後駕車」，與立法目的相反。\n❌ (B) should 表建議或義務，同樣成了鼓勵酒駕，不合理。\n❌ (C) will 為肯定的未來式，會使句意變成酒後仍准許駕駛。\n📚 出處：克漏字邏輯判讀——否定助動詞 won't。"
+   "exp": "✅ (D) won't（＝will not）表否定。酒測連鎖裝置的功能是「駕駛人飲酒過量時就不讓車子發動」，故 breathalyzers that won't allow driving if the driver has drunk too much alcohol 才符合安全立法的邏輯。\n❌ (A) can 表能力或許可，句意會變成「可以允許酒後駕車」，與立法目的相反。\n❌ (B) should 表建議或義務，同樣成了鼓勵酒駕，不合理。\n❌ (C) will 為肯定的未來式，會使句意變成酒後仍准許駕駛。\n📚 出處：克漏字邏輯判讀——否定助動詞 won't。",
+   "psg": "All new cars sold in Europe from 2022 will have technology to limit their speed. New safety rules from the European Union will 41 new cars to have \"intelligent speed assistance\" systems. These will be 42 equipment on cars, just like seatbelts and airbags. There are 43 things that cars will be fitted with. All cars will have breathalyzers that 44 allow driving if the driver has drunk too much alcohol. Cars must also have advanced emergency braking, a built-in data recorder, drowsiness and distraction monitoring, and sensors to help 45 reversing. The EU said 25,000 people are killed each year on Europe's roads. Most accidents are caused by human error. The new safety systems will reduce road deaths."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "how",
+    "when",
+    "where",
+    "who"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/110070_601_0207_45.webp",
-   "exp": "✅ (B) when reversing 是時間副詞子句的省略形（＝when the driver is reversing），意為「倒車時」。感測器的功能是在倒車時提供協助，故用 when。\n❌ (A) how 表方式，help how reversing 不合文法結構。\n❌ (C) where 表地點，但句中要表達的是倒車的時機而非地點。\n❌ (D) who 指人，作疑問詞或關係代名詞，後面不能直接接動名詞。\n📚 出處：時間副詞子句省略（when + V-ing）。"
+   "exp": "✅ (B) when reversing 是時間副詞子句的省略形（＝when the driver is reversing），意為「倒車時」。感測器的功能是在倒車時提供協助，故用 when。\n❌ (A) how 表方式，help how reversing 不合文法結構。\n❌ (C) where 表地點，但句中要表達的是倒車的時機而非地點。\n❌ (D) who 指人，作疑問詞或關係代名詞，後面不能直接接動名詞。\n📚 出處：時間副詞子句省略（when + V-ing）。",
+   "psg": "All new cars sold in Europe from 2022 will have technology to limit their speed. New safety rules from the European Union will 41 new cars to have \"intelligent speed assistance\" systems. These will be 42 equipment on cars, just like seatbelts and airbags. There are 43 things that cars will be fitted with. All cars will have breathalyzers that 44 allow driving if the driver has drunk too much alcohol. Cars must also have advanced emergency braking, a built-in data recorder, drowsiness and distraction monitoring, and sensors to help 45 reversing. The EU said 25,000 people are killed each year on Europe's roads. Most accidents are caused by human error. The new safety systems will reduce road deaths."
   },
   {
    "n": 46,

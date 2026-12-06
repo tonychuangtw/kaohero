@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['chu-113-1-e002'] = {
     "give",
     "greet",
     "lend",
-    "take請依下文回答第 41 題至第 45 題"
+    "take"
    ],
    "a": 0,
    "exp": "✅ (A) give away 意為捐出、送人，符合把舊衣服送給需要的人。\n❌ (B) greet 是問候，無此片語。\n❌ (C) lend 是借出，與 away 不搭配。\n❌ (D) take away 是拿走，語意相反。\n📚 出處：英文．片語"
@@ -579,81 +579,76 @@ window.APP_EXAM_PAPERS['chu-113-1-e002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "be",
+    "been",
+    "being",
+    "to be"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/113010_501_0102_41.webp",
-   "exp": "✅ (B) has 之後接過去分詞構成現在完成式，且與 recorded 形成被動，應填 been。\n❌ (A) be 為原形，不能接在 has 之後。\n❌ (C) being 會構成 has being，文法不通。\n❌ (D) to be 不能與 has 連用構成完成式。\n📚 出處：英文．文法／現在完成被動式"
+   "exp": "✅ (B) has 之後接過去分詞構成現在完成式，且與 recorded 形成被動，應填 been。\n❌ (A) be 為原形，不能接在 has 之後。\n❌ (C) being 會構成 has being，文法不通。\n❌ (D) to be 不能與 has 連用構成完成式。\n📚 出處：英文．文法／現在完成被動式",
+   "psg": "A lucid dream occurs when someone is asleep but becomes actively aware that he or she is dreaming. Historically, lucid dreaming has 41 recorded for centuries. Many people have reported that lucid dreams feel very vivid and real. 42 claim that they are able to control the events in a lucid dream as if they are directing a movie in their sleep. Due to its creative nature, a lucid dream can even help people to solve problems and 43 up with new insights. One of the most refreshing and satisfying experiences in lucid dreams is flying. When people dream they are flying, they feel like they are really flying through the clouds. If you are 44 for a lucid dream but have no experience, there are tips for you. Just pay attention to unusual details in your dream to 45 yourself that they are not real. This way you will increase your chances of dreaming lucidly."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Other",
+    "Others",
+    "Another",
+    "The other"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/113010_501_0102_42.webp",
-   "exp": "✅ (B) 前句已提及一部分人的經驗，此處指「另一些人」且作主詞，用複數代名詞 Others。\n❌ (A) Other 為形容詞，須接名詞。\n❌ (C) Another 指另一個，為單數。\n❌ (D) The other 指兩者中的另一個。\n📚 出處：英文．文法／不定代名詞"
+   "exp": "✅ (B) 前句已提及一部分人的經驗，此處指「另一些人」且作主詞，用複數代名詞 Others。\n❌ (A) Other 為形容詞，須接名詞。\n❌ (C) Another 指另一個，為單數。\n❌ (D) The other 指兩者中的另一個。\n📚 出處：英文．文法／不定代名詞",
+   "psg": "A lucid dream occurs when someone is asleep but becomes actively aware that he or she is dreaming. Historically, lucid dreaming has 41 recorded for centuries. Many people have reported that lucid dreams feel very vivid and real. 42 claim that they are able to control the events in a lucid dream as if they are directing a movie in their sleep. Due to its creative nature, a lucid dream can even help people to solve problems and 43 up with new insights. One of the most refreshing and satisfying experiences in lucid dreams is flying. When people dream they are flying, they feel like they are really flying through the clouds. If you are 44 for a lucid dream but have no experience, there are tips for you. Just pay attention to unusual details in your dream to 45 yourself that they are not real. This way you will increase your chances of dreaming lucidly."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "put",
+    "come",
+    "team",
+    "break"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/113010_501_0102_43.webp",
-   "exp": "✅ (B) come up with 意為想出、提出（新見解），符合文意。\n❌ (A) put up with 是忍受。\n❌ (C) team up with 是與人組隊。\n❌ (D) break up with 是與人分手。\n📚 出處：英文．片語"
+   "exp": "✅ (B) come up with 意為想出、提出（新見解），符合文意。\n❌ (A) put up with 是忍受。\n❌ (C) team up with 是與人組隊。\n❌ (D) break up with 是與人分手。\n📚 出處：英文．片語",
+   "psg": "A lucid dream occurs when someone is asleep but becomes actively aware that he or she is dreaming. Historically, lucid dreaming has 41 recorded for centuries. Many people have reported that lucid dreams feel very vivid and real. 42 claim that they are able to control the events in a lucid dream as if they are directing a movie in their sleep. Due to its creative nature, a lucid dream can even help people to solve problems and 43 up with new insights. One of the most refreshing and satisfying experiences in lucid dreams is flying. When people dream they are flying, they feel like they are really flying through the clouds. If you are 44 for a lucid dream but have no experience, there are tips for you. Just pay attention to unusual details in your dream to 45 yourself that they are not real. This way you will increase your chances of dreaming lucidly."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "eager",
+    "humid",
+    "royal",
+    "total"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/113010_501_0102_44.webp",
-   "exp": "✅ (A) be eager for 表示渴望，符合「渴望做清醒夢卻毫無經驗」的文意。\n❌ (B) humid 是潮濕的。\n❌ (C) royal 是皇家的。\n❌ (D) total 是全部的。\n📚 出處：英文．字彙"
+   "exp": "✅ (A) be eager for 表示渴望，符合「渴望做清醒夢卻毫無經驗」的文意。\n❌ (B) humid 是潮濕的。\n❌ (C) royal 是皇家的。\n❌ (D) total 是全部的。\n📚 出處：英文．字彙",
+   "psg": "A lucid dream occurs when someone is asleep but becomes actively aware that he or she is dreaming. Historically, lucid dreaming has 41 recorded for centuries. Many people have reported that lucid dreams feel very vivid and real. 42 claim that they are able to control the events in a lucid dream as if they are directing a movie in their sleep. Due to its creative nature, a lucid dream can even help people to solve problems and 43 up with new insights. One of the most refreshing and satisfying experiences in lucid dreams is flying. When people dream they are flying, they feel like they are really flying through the clouds. If you are 44 for a lucid dream but have no experience, there are tips for you. Just pay attention to unusual details in your dream to 45 yourself that they are not real. This way you will increase your chances of dreaming lucidly."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "admire",
+    "debate",
+    "permit",
+    "remind"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/113010_501_0102_45.webp",
-   "exp": "✅ (D) remind oneself that… 意為提醒自己，符合「提醒自己那些細節並不真實」。\n❌ (A) admire 是欽佩。\n❌ (B) debate 是辯論。\n❌ (C) permit 是允許。\n📚 出處：英文．字彙"
+   "exp": "✅ (D) remind oneself that… 意為提醒自己，符合「提醒自己那些細節並不真實」。\n❌ (A) admire 是欽佩。\n❌ (B) debate 是辯論。\n❌ (C) permit 是允許。\n📚 出處：英文．字彙",
+   "psg": "A lucid dream occurs when someone is asleep but becomes actively aware that he or she is dreaming. Historically, lucid dreaming has 41 recorded for centuries. Many people have reported that lucid dreams feel very vivid and real. 42 claim that they are able to control the events in a lucid dream as if they are directing a movie in their sleep. Due to its creative nature, a lucid dream can even help people to solve problems and 43 up with new insights. One of the most refreshing and satisfying experiences in lucid dreams is flying. When people dream they are flying, they feel like they are really flying through the clouds. If you are 44 for a lucid dream but have no experience, there are tips for you. Just pay attention to unusual details in your dream to 45 yourself that they are not real. This way you will increase your chances of dreaming lucidly."
   },
   {
    "n": 46,

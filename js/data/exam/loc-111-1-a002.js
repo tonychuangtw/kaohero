@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['loc-111-1-a002'] = {
     "barren",
     "captive",
     "decent",
-    "eccentric請依下文回答第 41 題至第 45 題："
+    "eccentric"
    ],
    "a": 3,
    "exp": "✅ (D) eccentric 意為古怪的、異於常人的，符合手持剪刀在街上遊走剪樹葉的行為描述。\n❌ (A) barren 意為貧瘠的、不孕的。\n❌ (B) captive 意為被囚禁的。\n❌ (C) decent 意為正派的、得體的。\n📚 出處：英文字彙。"
@@ -579,64 +579,59 @@ window.APP_EXAM_PAPERS['loc-111-1-a002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "capitalism",
+    "masculinity",
+    "femininity",
+    "consumerism"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/111190_301_0205_41.webp",
-   "exp": "✅ (B) 下文說明高跟鞋原為男性騎馬所穿，並因與波斯的軍事力量相連結而為男性熱烈採用，故原是用來傳達「陽剛氣質（masculinity）」。\n❌ (A) capitalism 與文中的軍事、騎馬脈絡無關。\n❌ (C) femininity 與「originally worn by men」矛盾。\n❌ (D) consumerism 在文中並未提及。\n📚 出處：閱讀測驗；高跟鞋與權力的歷史。"
+   "exp": "✅ (B) 下文說明高跟鞋原為男性騎馬所穿，並因與波斯的軍事力量相連結而為男性熱烈採用，故原是用來傳達「陽剛氣質（masculinity）」。\n❌ (A) capitalism 與文中的軍事、騎馬脈絡無關。\n❌ (C) femininity 與「originally worn by men」矛盾。\n❌ (D) consumerism 在文中並未提及。\n📚 出處：閱讀測驗；高跟鞋與權力的歷史。",
+   "psg": "The relationship between high heels and power depends on the historical time and place. In fact, they were originally worn to convey 41 . The heel was introduced to Europe from Asia in the late 16th century, and was originally worn by men for horse riding because the heel 42 the foot in the stirrup when riding. 43 in the European mind with the military strength of Persia, the heel was enthusiastically adopted by men, and only later worn by 44 . Louis XIV, who ruled France between 1643 and 1715, was one of the first heel influencers. His ornate shoes were 45 any physical exertion – therefore emphasizing his powerful status."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "surrounded",
+    "seduced",
+    "secured",
+    "seasoned"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/111190_301_0205_42.webp",
-   "exp": "✅ (C) secure 意為使固定、穩住；鞋跟的作用是騎馬時把腳穩固在馬鐙中。\n❌ (A) surround 意為包圍，與馬鐙的功能不合。\n❌ (B) seduce 意為誘惑。\n❌ (D) season 意為調味或使成熟。\n📚 出處：閱讀測驗；克漏字。"
+   "exp": "✅ (C) secure 意為使固定、穩住；鞋跟的作用是騎馬時把腳穩固在馬鐙中。\n❌ (A) surround 意為包圍，與馬鐙的功能不合。\n❌ (B) seduce 意為誘惑。\n❌ (D) season 意為調味或使成熟。\n📚 出處：閱讀測驗；克漏字。",
+   "psg": "The relationship between high heels and power depends on the historical time and place. In fact, they were originally worn to convey 41 . The heel was introduced to Europe from Asia in the late 16th century, and was originally worn by men for horse riding because the heel 42 the foot in the stirrup when riding. 43 in the European mind with the military strength of Persia, the heel was enthusiastically adopted by men, and only later worn by 44 . Louis XIV, who ruled France between 1643 and 1715, was one of the first heel influencers. His ornate shoes were 45 any physical exertion – therefore emphasizing his powerful status."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Decorated",
+    "Organized",
+    "Associated",
+    "Consumed"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/111190_301_0205_43.webp",
-   "exp": "✅ (C) Associated with 為固定用法，指鞋跟在歐洲人心中「與」波斯的軍事力量相連結。\n❌ (A) Decorated with 意為以⋯⋯裝飾，語意不合。\n❌ (B) Organized with 不成慣用搭配。\n❌ (D) Consumed with 多用於形容被情緒吞噬。\n📚 出處：閱讀測驗；克漏字。"
+   "exp": "✅ (C) Associated with 為固定用法，指鞋跟在歐洲人心中「與」波斯的軍事力量相連結。\n❌ (A) Decorated with 意為以⋯⋯裝飾，語意不合。\n❌ (B) Organized with 不成慣用搭配。\n❌ (D) Consumed with 多用於形容被情緒吞噬。\n📚 出處：閱讀測驗；克漏字。",
+   "psg": "The relationship between high heels and power depends on the historical time and place. In fact, they were originally worn to convey 41 . The heel was introduced to Europe from Asia in the late 16th century, and was originally worn by men for horse riding because the heel 42 the foot in the stirrup when riding. 43 in the European mind with the military strength of Persia, the heel was enthusiastically adopted by men, and only later worn by 44 . Louis XIV, who ruled France between 1643 and 1715, was one of the first heel influencers. His ornate shoes were 45 any physical exertion – therefore emphasizing his powerful status."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "A. men and boys ＿＿＿ B. horses and riders ＿＿＿ C. women and children D. Europeans and Asians",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "men and boys",
+    "horses and riders",
+    "women and children",
+    "Europeans and Asians"
    ],
    "psg": "The relationship between high heels and power depends on the historical time and place. In fact, they were originally worn to convey 41 . The heel was introduced to Europe from Asia in the late 16th century, and was originally worn by men for horse riding because the heel 42 the foot in the stirrup when riding. 43 in the European mind with the military strength of Persia, the heel was enthusiastically adopted by men, and only later worn by 44 . Louis XIV, who ruled France between 1643 and 1715, was one of the first heel influencers. His ornate shoes were 45 any physical exertion – therefore emphasizing his powerful status.",
-   "needfig": true,
-   "fig": "img/q/111190_301_0205_44.webp",
    "a": 2,
    "exp": "✅ (C) 前文說鞋跟「originally worn by men」，此處以 only later 轉折，接續者自然是後來才穿的女性與兒童。\n❌ (A) men and boys 與前文的男性重複，不成轉折。\n❌ (B) horses and riders 不是穿鞋的主體。\n❌ (D) Europeans and Asians 與性別脈絡不符。\n📚 出處：閱讀測驗；克漏字。"
   },
@@ -644,17 +639,16 @@ window.APP_EXAM_PAPERS['loc-111-1-a002'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "unsuitable for",
+    "uncontrollable for",
+    "supportive of",
+    "disposed of"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/111190_301_0205_45.webp",
-   "exp": "✅ (A) 路易十四華麗的鞋子「不適合（unsuitable for）」任何體力勞動，正因如此才凸顯其不必勞動的尊貴地位。\n❌ (B) uncontrollable for 語意不通。\n❌ (C) supportive of 會使後文的「因而彰顯權力」失去邏輯。\n❌ (D) disposed of 意為處理掉。\n📚 出處：閱讀測驗；克漏字。"
+   "exp": "✅ (A) 路易十四華麗的鞋子「不適合（unsuitable for）」任何體力勞動，正因如此才凸顯其不必勞動的尊貴地位。\n❌ (B) uncontrollable for 語意不通。\n❌ (C) supportive of 會使後文的「因而彰顯權力」失去邏輯。\n❌ (D) disposed of 意為處理掉。\n📚 出處：閱讀測驗；克漏字。",
+   "psg": "The relationship between high heels and power depends on the historical time and place. In fact, they were originally worn to convey 41 . The heel was introduced to Europe from Asia in the late 16th century, and was originally worn by men for horse riding because the heel 42 the foot in the stirrup when riding. 43 in the European mind with the military strength of Persia, the heel was enthusiastically adopted by men, and only later worn by 44 . Louis XIV, who ruled France between 1643 and 1715, was one of the first heel influencers. His ornate shoes were 45 any physical exertion – therefore emphasizing his powerful status."
   },
   {
    "n": 46,

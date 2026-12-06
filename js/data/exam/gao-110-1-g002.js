@@ -441,81 +441,76 @@ window.APP_EXAM_PAPERS['gao-110-1-g002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 31 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Along",
+    "Down",
+    "Toward",
+    "Up"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/110090_301_0105_31.webp",
-   "exp": "✅ (A) 空格後為 with American power，固定用法 along with 表示「隨著、伴隨」，語意為英語隨美國國力而擴散至全球。\n❌ (B) down with 意為「打倒」，語意不合。\n❌ (C) toward 後不接 with。\n❌ (D) up with 多用於 keep up with 等片語，此處不成立。\n📚 出處：英文－介系詞片語 along with 的用法。"
+   "exp": "✅ (A) 空格後為 with American power，固定用法 along with 表示「隨著、伴隨」，語意為英語隨美國國力而擴散至全球。\n❌ (B) down with 意為「打倒」，語意不合。\n❌ (C) toward 後不接 with。\n❌ (D) up with 多用於 keep up with 等片語，此處不成立。\n📚 出處：英文－介系詞片語 along with 的用法。",
+   "psg": "For most of its history, America was precisely the “polyglot boardinghouse” Teddy Roosevelt once worried it would become. That history has turned out very well not just for America, but for English—the most successful language in the history of the world. 31 with American power, English has spread around the globe. At home, wave after wave of immigrants to America have not only learned English but 32 the languages their parents brought with them. Today the typical pattern is that the arriving generation speaks little English, or learns it 33 ; the first children born in America are 34 , but English-dominant, and their children hardly speak the 35 language. This is as true of Hispanics as it is of speakers of smaller languages."
   },
   {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 32 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "appreciated",
+    "decoded",
+    "forgotten",
+    "studied"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/110090_301_0105_32.webp",
-   "exp": "✅ (C) 前句 not only learned English 與 but 後形成對比，說明移民世代學會英語卻「遺忘」了父母帶來的母語。\n❌ (A) appreciated（欣賞）與對比語氣不合。\n❌ (B) decoded（解碼）不合語境。\n❌ (D) studied（研讀）與後文母語流失的敘述矛盾。\n📚 出處：英文－克漏字的語意連貫判斷。"
+   "exp": "✅ (C) 前句 not only learned English 與 but 後形成對比，說明移民世代學會英語卻「遺忘」了父母帶來的母語。\n❌ (A) appreciated（欣賞）與對比語氣不合。\n❌ (B) decoded（解碼）不合語境。\n❌ (D) studied（研讀）與後文母語流失的敘述矛盾。\n📚 出處：英文－克漏字的語意連貫判斷。",
+   "psg": "For most of its history, America was precisely the “polyglot boardinghouse” Teddy Roosevelt once worried it would become. That history has turned out very well not just for America, but for English—the most successful language in the history of the world. 31 with American power, English has spread around the globe. At home, wave after wave of immigrants to America have not only learned English but 32 the languages their parents brought with them. Today the typical pattern is that the arriving generation speaks little English, or learns it 33 ; the first children born in America are 34 , but English-dominant, and their children hardly speak the 35 language. This is as true of Hispanics as it is of speakers of smaller languages."
   },
   {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 33 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "impossibly",
+    "imperfectly",
+    "indefinitely",
+    "intentionally"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/110090_301_0105_33.webp",
-   "exp": "✅ (B) 與前半 speaks little English 並列，說明第一代移民即使學了英語也學得「不完全、不道地」，用 imperfectly。\n❌ (A) impossibly 語意不通。\n❌ (C) indefinitely 指「無限期地」，與學習程度無關。\n❌ (D) intentionally 指「刻意地」，與文意不符。\n📚 出處：英文－副詞語意辨析。"
+   "exp": "✅ (B) 與前半 speaks little English 並列，說明第一代移民即使學了英語也學得「不完全、不道地」，用 imperfectly。\n❌ (A) impossibly 語意不通。\n❌ (C) indefinitely 指「無限期地」，與學習程度無關。\n❌ (D) intentionally 指「刻意地」，與文意不符。\n📚 出處：英文－副詞語意辨析。",
+   "psg": "For most of its history, America was precisely the “polyglot boardinghouse” Teddy Roosevelt once worried it would become. That history has turned out very well not just for America, but for English—the most successful language in the history of the world. 31 with American power, English has spread around the globe. At home, wave after wave of immigrants to America have not only learned English but 32 the languages their parents brought with them. Today the typical pattern is that the arriving generation speaks little English, or learns it 33 ; the first children born in America are 34 , but English-dominant, and their children hardly speak the 35 language. This is as true of Hispanics as it is of speakers of smaller languages."
   },
   {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 34 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "bilingual",
+    "monolingual",
+    "literary",
+    "illiterate"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/110090_301_0105_34.webp",
-   "exp": "✅ (A) 後接 but English-dominant，表示在美國出生的第一代雖「雙語」但以英語為主，故填 bilingual。\n❌ (B) monolingual（單語）與 but 的轉折語氣矛盾。\n❌ (C) literary 指「文學的」，不合語境。\n❌ (D) illiterate 指「不識字的」，語意不合。\n📚 出處：英文－語言學相關字彙。"
+   "exp": "✅ (A) 後接 but English-dominant，表示在美國出生的第一代雖「雙語」但以英語為主，故填 bilingual。\n❌ (B) monolingual（單語）與 but 的轉折語氣矛盾。\n❌ (C) literary 指「文學的」，不合語境。\n❌ (D) illiterate 指「不識字的」，語意不合。\n📚 出處：英文－語言學相關字彙。",
+   "psg": "For most of its history, America was precisely the “polyglot boardinghouse” Teddy Roosevelt once worried it would become. That history has turned out very well not just for America, but for English—the most successful language in the history of the world. 31 with American power, English has spread around the globe. At home, wave after wave of immigrants to America have not only learned English but 32 the languages their parents brought with them. Today the typical pattern is that the arriving generation speaks little English, or learns it 33 ; the first children born in America are 34 , but English-dominant, and their children hardly speak the 35 language. This is as true of Hispanics as it is of speakers of smaller languages."
   },
   {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 35 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "heritage",
+    "source",
+    "sign",
+    "target"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/110090_301_0105_35.webp",
-   "exp": "✅ (A) heritage language 為固定用語，指移民家庭的「傳承語（祖語）」；文意謂第三代幾乎不再說祖先的母語。\n❌ (B) source language 指翻譯中的來源語。\n❌ (C) sign language 指手語。\n❌ (D) target language 指學習或翻譯的目標語。\n📚 出處：英文－heritage language 等語言學用語。"
+   "exp": "✅ (A) heritage language 為固定用語，指移民家庭的「傳承語（祖語）」；文意謂第三代幾乎不再說祖先的母語。\n❌ (B) source language 指翻譯中的來源語。\n❌ (C) sign language 指手語。\n❌ (D) target language 指學習或翻譯的目標語。\n📚 出處：英文－heritage language 等語言學用語。",
+   "psg": "For most of its history, America was precisely the “polyglot boardinghouse” Teddy Roosevelt once worried it would become. That history has turned out very well not just for America, but for English—the most successful language in the history of the world. 31 with American power, English has spread around the globe. At home, wave after wave of immigrants to America have not only learned English but 32 the languages their parents brought with them. Today the typical pattern is that the arriving generation speaks little English, or learns it 33 ; the first children born in America are 34 , but English-dominant, and their children hardly speak the 35 language. This is as true of Hispanics as it is of speakers of smaller languages."
   },
   {
    "n": 36,
@@ -661,61 +656,57 @@ window.APP_EXAM_PAPERS['gao-110-1-g002'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "drill",
+    "drizzle",
+    "drift",
+    "draft"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/110090_301_0105_46.webp"
+   "psg": "How an iceberg travels across the sea is sometimes unpredictable. When an iceberg breaks off from a glacier, it can 46 for thousands of miles, traveling freely across the open ocean. But last week, an iceberg’s journey was interrupted when it got stuck on a 47 part of the seafloor along Greenland’s western coast. In other words, the iceberg was grounded—and it had 48 itself right beside the small island village of Innaarsuit. Such grounded icebergs are actually pretty common, says Fiamma Straneo, who has traveled about 20 times to Greenland’s ice sheet for her work at the Scripps Institution of Oceanography at UC San Diego. What’s unique about the iceberg by Innaarsuit is both its size and its 49 to the village. A grounded iceberg experiences ocean water pushing at it in one direction and the seafloor pushing in another—a 50 that makes it easy for limbs to break off with a splash that can rock boats or flood coasts. The iceberg might even do an entire somersault in the water. Across the world, from the Canadian Arctic to Patagonia in Argentina, that shedding is both a tourist attraction and an issue of concern. The larger the iceberg, the larger the waves it causes if it breaks apart."
   },
   {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "hollow",
+    "shallow",
+    "mellow",
+    "hallow"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/110090_301_0105_47.webp"
+   "psg": "How an iceberg travels across the sea is sometimes unpredictable. When an iceberg breaks off from a glacier, it can 46 for thousands of miles, traveling freely across the open ocean. But last week, an iceberg’s journey was interrupted when it got stuck on a 47 part of the seafloor along Greenland’s western coast. In other words, the iceberg was grounded—and it had 48 itself right beside the small island village of Innaarsuit. Such grounded icebergs are actually pretty common, says Fiamma Straneo, who has traveled about 20 times to Greenland’s ice sheet for her work at the Scripps Institution of Oceanography at UC San Diego. What’s unique about the iceberg by Innaarsuit is both its size and its 49 to the village. A grounded iceberg experiences ocean water pushing at it in one direction and the seafloor pushing in another—a 50 that makes it easy for limbs to break off with a splash that can rock boats or flood coasts. The iceberg might even do an entire somersault in the water. Across the world, from the Canadian Arctic to Patagonia in Argentina, that shedding is both a tourist attraction and an issue of concern. The larger the iceberg, the larger the waves it causes if it breaks apart."
   },
   {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 48 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "lodged",
+    "dodged",
+    "nudged",
+    "judged"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/110090_301_0105_48.webp"
+   "psg": "How an iceberg travels across the sea is sometimes unpredictable. When an iceberg breaks off from a glacier, it can 46 for thousands of miles, traveling freely across the open ocean. But last week, an iceberg’s journey was interrupted when it got stuck on a 47 part of the seafloor along Greenland’s western coast. In other words, the iceberg was grounded—and it had 48 itself right beside the small island village of Innaarsuit. Such grounded icebergs are actually pretty common, says Fiamma Straneo, who has traveled about 20 times to Greenland’s ice sheet for her work at the Scripps Institution of Oceanography at UC San Diego. What’s unique about the iceberg by Innaarsuit is both its size and its 49 to the village. A grounded iceberg experiences ocean water pushing at it in one direction and the seafloor pushing in another—a 50 that makes it easy for limbs to break off with a splash that can rock boats or flood coasts. The iceberg might even do an entire somersault in the water. Across the world, from the Canadian Arctic to Patagonia in Argentina, that shedding is both a tourist attraction and an issue of concern. The larger the iceberg, the larger the waves it causes if it breaks apart."
   },
   {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "proxy",
+    "prolixity",
+    "probity",
+    "proximity"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/110090_301_0105_49.webp"
+   "psg": "How an iceberg travels across the sea is sometimes unpredictable. When an iceberg breaks off from a glacier, it can 46 for thousands of miles, traveling freely across the open ocean. But last week, an iceberg’s journey was interrupted when it got stuck on a 47 part of the seafloor along Greenland’s western coast. In other words, the iceberg was grounded—and it had 48 itself right beside the small island village of Innaarsuit. Such grounded icebergs are actually pretty common, says Fiamma Straneo, who has traveled about 20 times to Greenland’s ice sheet for her work at the Scripps Institution of Oceanography at UC San Diego. What’s unique about the iceberg by Innaarsuit is both its size and its 49 to the village. A grounded iceberg experiences ocean water pushing at it in one direction and the seafloor pushing in another—a 50 that makes it easy for limbs to break off with a splash that can rock boats or flood coasts. The iceberg might even do an entire somersault in the water. Across the world, from the Canadian Arctic to Patagonia in Argentina, that shedding is both a tourist attraction and an issue of concern. The larger the iceberg, the larger the waves it causes if it breaks apart."
   },
   {
    "n": 50,

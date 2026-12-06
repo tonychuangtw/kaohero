@@ -432,7 +432,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raia002'] = {
     "請甲繼續留職停薪，待有相同職位出缺時，再復職",
     "只能讓甲回復原職",
     "以工作性質變更為由，資遣甲，並給予資遣費",
-    "仍可指派甲擔任其他同職等之工作，但不得減少其勞動條件請依下文回答第 31 題至 35 題：Most previous studies on the influence of birth order have looked at children from different families. For"
+    "仍可指派甲擔任其他同職等之工作，但不得減少其勞動條件"
    ],
    "a": 1,
    "exp": "✅ (B) 依性別工作平等法（現性別平等工作法）第 3 條第 9 款及第 17 條規定，育嬰留職停薪期滿申請復職係指「回復受僱者原有工作」，該職位另由他人擔任非屬拒絕復職之法定正當理由，公司應讓甲回復原職。\n❌ (A) 雇主無權片面要求勞工繼續留職停薪等待職缺，期滿受僱者享有依法復職之權利。\n❌ (C) 育嬰留職停薪期滿復職不符合第 17 條第 1 項第 4 款「業務性質變更」之資遣法定要件，雇主不得藉此資遣。\n❌ (D) 法律保障復職以「回復原職」為原則，除符合法定例外事由經主管機關同意外，雇主不得任意改派其他職務。\n📚 出處：性別平等工作法（原性別工作平等法）第 3 條第 9 款、第 17 條"
@@ -441,160 +441,150 @@ window.APP_EXAM_PAPERS['rai-107-1-raia002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 31 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "latter",
+    "later",
+    "latest",
+    "late"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/107070_301_0202_31.webp",
-   "exp": "✅ (B) 「later」表示「較晚」，「later-born children」指在家中排行第二或之後出生的孩子，與「first-born children」（第一個出生的孩子）相對。\n❌ (A) 「latter」指先前提到的兩者中的後者，不能用來修飾「born」表示出生先後。\n❌ (C) 「latest」表示「最晚」，範圍只及於最後出生者。\n❌ (D) 「late」表示時間晚或遲於預期，缺少比較出生先後的意思。\n📚 出處：英文文法「副詞比較級與出生順序的表達」"
+   "exp": "✅ (B) 「later」表示「較晚」，「later-born children」指在家中排行第二或之後出生的孩子，與「first-born children」（第一個出生的孩子）相對。\n❌ (A) 「latter」指先前提到的兩者中的後者，不能用來修飾「born」表示出生先後。\n❌ (C) 「latest」表示「最晚」，範圍只及於最後出生者。\n❌ (D) 「late」表示時間晚或遲於預期，缺少比較出生先後的意思。\n📚 出處：英文文法「副詞比較級與出生順序的表達」",
+   "psg": "Most previous studies on the influence of birth order have looked at children from different families. For instance, some studies have looked at U.S. presidents, Nobel Laureates or NASA astronauts to see whether they are mostly first-born children or 31 born children. However, these studies cannot take into account influences that arise from children being in the same family. A new study suggests that birth order within families has long sparked sibling rivalry, but it might also impact the child’s personality and intelligence. First-borns are typically smarter, 32 younger siblings get better grades and are more outgoing. The findings weigh in on a long-standing debate： What effect if any does birth order have on a person’s life? The results 33 support to some previous hypotheses－for instance, that the eldest sibling tends to have higher aptitude. But the study also 34 other proposed ideas, for example, that first-borns tend to be more extroverted. The findings shed light on the influence of sibling relationships, which often receives less attention compared with 35 the mother-child or father-child relationship. They also suggest some inherent differences between siblings exist, differences that might arise no matter what parents do."
   },
   {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 32 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "when",
+    "since",
+    "while",
+    "as"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/107070_301_0202_32.webp",
-   "exp": "✅ (C) 前句說長子女通常較聰明，後句說弟妹成績較好、個性較外向。「while」在此譯為「而」，用來對照兩組孩子的特徵。\n❌ (A) 「when」表示「當……時」，文中沒有交代事情發生的時間。\n❌ (B) 「since」可表示「自從」或「因為」，此處沒有時間起點或因果關係。\n❌ (D) 「as」可表示「當……時」或「因為」，無法表達此處的對照。\n📚 出處：英文文法「連接詞 while 表示對照」"
+   "exp": "✅ (C) 前句說長子女通常較聰明，後句說弟妹成績較好、個性較外向。「while」在此譯為「而」，用來對照兩組孩子的特徵。\n❌ (A) 「when」表示「當……時」，文中沒有交代事情發生的時間。\n❌ (B) 「since」可表示「自從」或「因為」，此處沒有時間起點或因果關係。\n❌ (D) 「as」可表示「當……時」或「因為」，無法表達此處的對照。\n📚 出處：英文文法「連接詞 while 表示對照」",
+   "psg": "Most previous studies on the influence of birth order have looked at children from different families. For instance, some studies have looked at U.S. presidents, Nobel Laureates or NASA astronauts to see whether they are mostly first-born children or 31 born children. However, these studies cannot take into account influences that arise from children being in the same family. A new study suggests that birth order within families has long sparked sibling rivalry, but it might also impact the child’s personality and intelligence. First-borns are typically smarter, 32 younger siblings get better grades and are more outgoing. The findings weigh in on a long-standing debate： What effect if any does birth order have on a person’s life? The results 33 support to some previous hypotheses－for instance, that the eldest sibling tends to have higher aptitude. But the study also 34 other proposed ideas, for example, that first-borns tend to be more extroverted. The findings shed light on the influence of sibling relationships, which often receives less attention compared with 35 the mother-child or father-child relationship. They also suggest some inherent differences between siblings exist, differences that might arise no matter what parents do."
   },
   {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 33 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "lend",
+    "lead",
+    "rent",
+    "rave"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/107070_301_0202_33.webp",
-   "exp": "✅ (A) 「lend support to」意為「為……提供支持」。研究結果支持部分既有假設，例如排行最大的孩子往往有較高的資質。\n❌ (B) 「lead to」意為「導致」，填入後的「lead support to」無法表達提供佐證。\n❌ (C) 「rent」指付費租用，與研究結果支持假設的語境不合。\n❌ (D) 「rave about」可表示「對……讚不絕口」，不能搭配「support to」表示支持。\n📚 出處：英文慣用語「lend support to 表示提供佐證」"
+   "exp": "✅ (A) 「lend support to」意為「為……提供支持」。研究結果支持部分既有假設，例如排行最大的孩子往往有較高的資質。\n❌ (B) 「lead to」意為「導致」，填入後的「lead support to」無法表達提供佐證。\n❌ (C) 「rent」指付費租用，與研究結果支持假設的語境不合。\n❌ (D) 「rave about」可表示「對……讚不絕口」，不能搭配「support to」表示支持。\n📚 出處：英文慣用語「lend support to 表示提供佐證」",
+   "psg": "Most previous studies on the influence of birth order have looked at children from different families. For instance, some studies have looked at U.S. presidents, Nobel Laureates or NASA astronauts to see whether they are mostly first-born children or 31 born children. However, these studies cannot take into account influences that arise from children being in the same family. A new study suggests that birth order within families has long sparked sibling rivalry, but it might also impact the child’s personality and intelligence. First-borns are typically smarter, 32 younger siblings get better grades and are more outgoing. The findings weigh in on a long-standing debate： What effect if any does birth order have on a person’s life? The results 33 support to some previous hypotheses－for instance, that the eldest sibling tends to have higher aptitude. But the study also 34 other proposed ideas, for example, that first-borns tend to be more extroverted. The findings shed light on the influence of sibling relationships, which often receives less attention compared with 35 the mother-child or father-child relationship. They also suggest some inherent differences between siblings exist, differences that might arise no matter what parents do."
   },
   {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 34 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "opposes",
+    "oppresses",
+    "contradicts",
+    "contracts"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/107070_301_0202_34.webp",
-   "exp": "✅ (C) 研究發現弟妹較外向，與「長子女較外向」的說法相矛盾。「contradicts」正好點出研究結果與這項假設不一致。\n❌ (A) 「opposes」指採取反對立場，句中要表達的是證據與假設之間的矛盾。\n❌ (B) 「oppresses」指壓迫人或群體，無法描述研究與假設的關係。\n❌ (D) 「contracts」可指收縮或締約，均不符合句意。\n📚 出處：英文詞彙辨析「contradict 與 oppose」"
+   "exp": "✅ (C) 研究發現弟妹較外向，與「長子女較外向」的說法相矛盾。「contradicts」正好點出研究結果與這項假設不一致。\n❌ (A) 「opposes」指採取反對立場，句中要表達的是證據與假設之間的矛盾。\n❌ (B) 「oppresses」指壓迫人或群體，無法描述研究與假設的關係。\n❌ (D) 「contracts」可指收縮或締約，均不符合句意。\n📚 出處：英文詞彙辨析「contradict 與 oppose」",
+   "psg": "Most previous studies on the influence of birth order have looked at children from different families. For instance, some studies have looked at U.S. presidents, Nobel Laureates or NASA astronauts to see whether they are mostly first-born children or 31 born children. However, these studies cannot take into account influences that arise from children being in the same family. A new study suggests that birth order within families has long sparked sibling rivalry, but it might also impact the child’s personality and intelligence. First-borns are typically smarter, 32 younger siblings get better grades and are more outgoing. The findings weigh in on a long-standing debate： What effect if any does birth order have on a person’s life? The results 33 support to some previous hypotheses－for instance, that the eldest sibling tends to have higher aptitude. But the study also 34 other proposed ideas, for example, that first-borns tend to be more extroverted. The findings shed light on the influence of sibling relationships, which often receives less attention compared with 35 the mother-child or father-child relationship. They also suggest some inherent differences between siblings exist, differences that might arise no matter what parents do."
   },
   {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "A. those of ＿＿＿ B. that of ＿＿＿ C. which of ＿＿＿ D. part of請依下文回答第 36 題至 40 題：Consumer spending accounts for 70 percent of the gross domestic product, which is the value of everything",
+   "q": "依短文選出第 35 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "those of",
+    "that of",
+    "which of",
+    "part of"
    ],
-   "needfig": true,
-   "fig": "img/q/107070_301_0202_35.webp",
    "a": 1,
-   "exp": "✅ (B) 句中比較手足關係的影響與親子關係的影響。「that」代替前面的單數名詞「influence」，「that of」即「……的影響」。\n❌ (A) 「those」用來代替複數名詞，此處被代替的是單數的「influence」。\n❌ (C) 「which of」用於從一組事物中指出哪一個，此處沒有選擇之意。\n❌ (D) 「part of」指「……的一部分」，會把比較對象變成親子關係的一部分。\n📚 出處：英文文法「比較句中以 that 或 those 代替重複名詞」"
+   "exp": "✅ (B) 句中比較手足關係的影響與親子關係的影響。「that」代替前面的單數名詞「influence」，「that of」即「……的影響」。\n❌ (A) 「those」用來代替複數名詞，此處被代替的是單數的「influence」。\n❌ (C) 「which of」用於從一組事物中指出哪一個，此處沒有選擇之意。\n❌ (D) 「part of」指「……的一部分」，會把比較對象變成親子關係的一部分。\n📚 出處：英文文法「比較句中以 that 或 those 代替重複名詞」",
+   "psg": "Most previous studies on the influence of birth order have looked at children from different families. For instance, some studies have looked at U.S. presidents, Nobel Laureates or NASA astronauts to see whether they are mostly first-born children or 31 born children. However, these studies cannot take into account influences that arise from children being in the same family. A new study suggests that birth order within families has long sparked sibling rivalry, but it might also impact the child’s personality and intelligence. First-borns are typically smarter, 32 younger siblings get better grades and are more outgoing. The findings weigh in on a long-standing debate： What effect if any does birth order have on a person’s life? The results 33 support to some previous hypotheses－for instance, that the eldest sibling tends to have higher aptitude. But the study also 34 other proposed ideas, for example, that first-borns tend to be more extroverted. The findings shed light on the influence of sibling relationships, which often receives less attention compared with 35 the mother-child or father-child relationship. They also suggest some inherent differences between siblings exist, differences that might arise no matter what parents do."
   },
   {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 36 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "broken down",
+    "added up",
+    "piled up",
+    "run down"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/107070_301_0202_36.webp",
-   "exp": "✅ (A) 「be broken down into」意為「被劃分為」。後面列出耐久財、非耐久財與服務，正是把消費支出分成三類。\n❌ (B) 「add up」指加總，題句是把總支出分項列出。\n❌ (C) 「pile up」指堆積，不能表達依支出性質分類。\n❌ (D) 「run down」可指耗盡，與後面列舉三類支出的句意不合。\n📚 出處：英文片語「break down into 表示分解或分類」"
+   "exp": "✅ (A) 「be broken down into」意為「被劃分為」。後面列出耐久財、非耐久財與服務，正是把消費支出分成三類。\n❌ (B) 「add up」指加總，題句是把總支出分項列出。\n❌ (C) 「pile up」指堆積，不能表達依支出性質分類。\n❌ (D) 「run down」可指耗盡，與後面列舉三類支出的句意不合。\n📚 出處：英文片語「break down into 表示分解或分類」",
+   "psg": "Consumer spending accounts for 70 percent of the gross domestic product, which is the value of everything produced in the U.S. in a year. Consumer spending is 36 into durables (large goods, such as big appliances, not purchased very often), nondurables (food, clothing and things that wear out regularly) and services (banking, day care, medical). When the government 37 its monthly consumer confidence index, it is showing the mood of consumers. When confidence 38 , people cut back on spending. Typically, most of that cutback is from durables. After all, those items tend to be more expensive, and their purchase can be postponed. Some services will be cut back－full-service restaurants 39 to fast food, for example－but people still need most of their nondurables and services, such as food and day care. Demand for the products or services you sell is determined by several factors that apply to all consumers. Demand is based partly on the price of substitute and 40 products. If the store across the street or the online vendor charges lower prices for the same product, you must compensate in some way, perhaps with better service."
   },
   {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "relates",
+    "releases",
+    "relieves",
+    "replaces"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/107070_301_0202_37.webp",
-   "exp": "✅ (B) 「release」可指正式公布數據。政府每月公布消費者信心指數，讓人了解消費者對經濟的看法。\n❌ (A) 「relates」可指敘述或使事物產生關聯，沒有發布指數之意。\n❌ (C) 「relieves」指緩解痛苦或壓力，與指數的發布無關。\n❌ (D) 「replaces」指取代，文中沒有更換指數的意思。\n📚 出處：英文詞彙搭配「release 表示公布統計數據」"
+   "exp": "✅ (B) 「release」可指正式公布數據。政府每月公布消費者信心指數，讓人了解消費者對經濟的看法。\n❌ (A) 「relates」可指敘述或使事物產生關聯，沒有發布指數之意。\n❌ (C) 「relieves」指緩解痛苦或壓力，與指數的發布無關。\n❌ (D) 「replaces」指取代，文中沒有更換指數的意思。\n📚 出處：英文詞彙搭配「release 表示公布統計數據」",
+   "psg": "Consumer spending accounts for 70 percent of the gross domestic product, which is the value of everything produced in the U.S. in a year. Consumer spending is 36 into durables (large goods, such as big appliances, not purchased very often), nondurables (food, clothing and things that wear out regularly) and services (banking, day care, medical). When the government 37 its monthly consumer confidence index, it is showing the mood of consumers. When confidence 38 , people cut back on spending. Typically, most of that cutback is from durables. After all, those items tend to be more expensive, and their purchase can be postponed. Some services will be cut back－full-service restaurants 39 to fast food, for example－but people still need most of their nondurables and services, such as food and day care. Demand for the products or services you sell is determined by several factors that apply to all consumers. Demand is based partly on the price of substitute and 40 products. If the store across the street or the online vendor charges lower prices for the same product, you must compensate in some way, perhaps with better service."
   },
   {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "slaps",
+    "falls",
+    "fails",
+    "slips"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/107070_301_0202_38.webp"
+   "psg": "Consumer spending accounts for 70 percent of the gross domestic product, which is the value of everything produced in the U.S. in a year. Consumer spending is 36 into durables (large goods, such as big appliances, not purchased very often), nondurables (food, clothing and things that wear out regularly) and services (banking, day care, medical). When the government 37 its monthly consumer confidence index, it is showing the mood of consumers. When confidence 38 , people cut back on spending. Typically, most of that cutback is from durables. After all, those items tend to be more expensive, and their purchase can be postponed. Some services will be cut back－full-service restaurants 39 to fast food, for example－but people still need most of their nondurables and services, such as food and day care. Demand for the products or services you sell is determined by several factors that apply to all consumers. Demand is based partly on the price of substitute and 40 products. If the store across the street or the online vendor charges lower prices for the same product, you must compensate in some way, perhaps with better service."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "give way",
+    "give up",
+    "give out",
+    "give away"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/107070_301_0202_39.webp",
-   "exp": "✅ (A) 「give way to」意為「讓位給」。消費者縮減開支時，會把原本在有桌邊服務的餐廳用餐改成吃速食。\n❌ (B) 「give up」指放棄，不能與題中的「to fast food」組成表示替代的片語。\n❌ (C) 「give out」可指分發或耗盡，無法表達用餐選擇的改變。\n❌ (D) 「give away」指贈送或洩露，與句意不合。\n📚 出處：英文片語「give way to 表示讓位或被取代」"
+   "exp": "✅ (A) 「give way to」意為「讓位給」。消費者縮減開支時，會把原本在有桌邊服務的餐廳用餐改成吃速食。\n❌ (B) 「give up」指放棄，不能與題中的「to fast food」組成表示替代的片語。\n❌ (C) 「give out」可指分發或耗盡，無法表達用餐選擇的改變。\n❌ (D) 「give away」指贈送或洩露，與句意不合。\n📚 出處：英文片語「give way to 表示讓位或被取代」",
+   "psg": "Consumer spending accounts for 70 percent of the gross domestic product, which is the value of everything produced in the U.S. in a year. Consumer spending is 36 into durables (large goods, such as big appliances, not purchased very often), nondurables (food, clothing and things that wear out regularly) and services (banking, day care, medical). When the government 37 its monthly consumer confidence index, it is showing the mood of consumers. When confidence 38 , people cut back on spending. Typically, most of that cutback is from durables. After all, those items tend to be more expensive, and their purchase can be postponed. Some services will be cut back－full-service restaurants 39 to fast food, for example－but people still need most of their nondurables and services, such as food and day care. Demand for the products or services you sell is determined by several factors that apply to all consumers. Demand is based partly on the price of substitute and 40 products. If the store across the street or the online vendor charges lower prices for the same product, you must compensate in some way, perhaps with better service."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "A. complimentary ＿＿＿ B. complementary ＿＿＿ C. compensatory ＿＿＿ D. compulsory請依下文回答第 41 題至 45 題：Poverty is not created by people who are poor. Poverty has been created by the economic and social system",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "complimentary",
+    "complementary",
+    "compensatory",
+    "compulsory"
    ],
-   "needfig": true,
-   "fig": "img/q/107070_301_0202_40.webp",
    "a": 1,
-   "exp": "✅ (B) 「complementary products」指搭配使用的互補品，例如印表機與墨水。替代品與互補品的價格都可能影響某項商品的需求。\n❌ (A) 「complimentary」可指免費贈送或表示讚美，容易與「complementary」混淆。\n❌ (C) 「compensatory」意為補償性的，指彌補損失。\n❌ (D) 「compulsory」意為強制性的，與商品之間的需求關係無關。\n📚 出處：經濟英文「替代品與互補品」"
+   "exp": "✅ (B) 「complementary products」指搭配使用的互補品，例如印表機與墨水。替代品與互補品的價格都可能影響某項商品的需求。\n❌ (A) 「complimentary」可指免費贈送或表示讚美，容易與「complementary」混淆。\n❌ (C) 「compensatory」意為補償性的，指彌補損失。\n❌ (D) 「compulsory」意為強制性的，與商品之間的需求關係無關。\n📚 出處：經濟英文「替代品與互補品」",
+   "psg": "Consumer spending accounts for 70 percent of the gross domestic product, which is the value of everything produced in the U.S. in a year. Consumer spending is 36 into durables (large goods, such as big appliances, not purchased very often), nondurables (food, clothing and things that wear out regularly) and services (banking, day care, medical). When the government 37 its monthly consumer confidence index, it is showing the mood of consumers. When confidence 38 , people cut back on spending. Typically, most of that cutback is from durables. After all, those items tend to be more expensive, and their purchase can be postponed. Some services will be cut back－full-service restaurants 39 to fast food, for example－but people still need most of their nondurables and services, such as food and day care. Demand for the products or services you sell is determined by several factors that apply to all consumers. Demand is based partly on the price of substitute and 40 products. If the store across the street or the online vendor charges lower prices for the same product, you must compensate in some way, perhaps with better service."
   },
   {
    "n": 41,
@@ -608,7 +598,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raia002'] = {
     "An Approach to Poverty Issues."
    ],
    "a": 3,
-   "exp": "✅ (D) 全文主要探討貧窮產生的體制與觀念根源，並提出發展自僱、將信貸視為人權等具體解決途徑，故以「探討貧窮議題之途徑」（An Approach to Poverty Issues）為最佳篇名與主旨。\n❌ (A) 經濟理論僅在文中被批評為過於狹隘忽視自僱，並非全文核心主題。\n❌ (B) 全文並未討論「人類的智力（Intelligence）」。\n❌ (C) 自僱創業（Self-employment）僅為作者倡議的解決方案之一，無法涵蓋全文對制度根源與金融服務的整體探討。\n📚 出處：英文閱讀測驗；篇章主旨判讀（Main Idea / Best Topic）"
+   "exp": "✅ (D) 全文主要探討貧窮產生的體制與觀念根源，並提出發展自僱、將信貸視為人權等具體解決途徑，故以「探討貧窮議題之途徑」（An Approach to Poverty Issues）為最佳篇名與主旨。\n❌ (A) 經濟理論僅在文中被批評為過於狹隘忽視自僱，並非全文核心主題。\n❌ (B) 全文並未討論「人類的智力（Intelligence）」。\n❌ (C) 自僱創業（Self-employment）僅為作者倡議的解決方案之一，無法涵蓋全文對制度根源與金融服務的整體探討。\n📚 出處：英文閱讀測驗；篇章主旨判讀（Main Idea / Best Topic）",
+   "psg": "Poverty is not created by people who are poor. Poverty has been created by the economic and social system that we have designed for the world. It is the institutions that we have built, which created poverty. It is the concepts we developed to understand the reality around us, which contributed to the creation of poverty, made us see things wrongly, and took us down a wrong path, causing misery for people. It is our policies borne out of our reasoning and theoretical framework, with which we explain interactions among institutions and people that caused this problem for many human beings. It is the failure at the top, rather than lack of capability at the bottom which is the root cause of poverty. The most important step to ending poverty is to create employment and income opportunities for the poor. But orthodox economics recognizes only wage-employment. It has no room for self-employment. Yet self-employment is the quickest and easiest way to create employment for the poor. Credit should be accepted as a human right because it is so important for a person who is looking for an income. Credit can create self-employment instantaneously. We are so much influenced by orthodox economics that we forget that our forefathers did not wait for someone else to create jobs for them. They just went ahead in a routine manner to create their own jobs and incomes. A big step towards eliminating poverty is to make sure that we offer financial services even to the poorest people, that nobody is rejected by a bank on the ground that he or she is a poor person. It will be an uphill task to end poverty in the world unless we create new economic thinking and get rid of the biases in our concepts, institutions, policies, and above all, our mindsets created by the existing orthodoxy."
   },
   {
    "n": 42,
@@ -622,7 +613,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raia002'] = {
     "The economic framework and social system."
    ],
    "a": 3,
-   "exp": "✅ (D) 第一段明確指出「Poverty has been created by the economic and social system that we have designed for the world」，強調貧窮根源在於人類設計的整體經濟架構與社會體系制度。\n❌ (A) 正統經濟理論僅是加深並維繫了既有偏見，並非貧窮的根本原因。\n❌ (B) 銀行拒絕提供窮人貸款是體制缺陷與金融排除的具體現象，非貧窮的根本肇因。\n❌ (C) 缺乏就業機會是正統經濟體系下的結果，作者認為更根本的關鍵在於制度忽視自僱創業與信貸權利。\n📚 出處：英文閱讀測驗；細節理解（Root Cause of Poverty）"
+   "exp": "✅ (D) 第一段明確指出「Poverty has been created by the economic and social system that we have designed for the world」，強調貧窮根源在於人類設計的整體經濟架構與社會體系制度。\n❌ (A) 正統經濟理論僅是加深並維繫了既有偏見，並非貧窮的根本原因。\n❌ (B) 銀行拒絕提供窮人貸款是體制缺陷與金融排除的具體現象，非貧窮的根本肇因。\n❌ (C) 缺乏就業機會是正統經濟體系下的結果，作者認為更根本的關鍵在於制度忽視自僱創業與信貸權利。\n📚 出處：英文閱讀測驗；細節理解（Root Cause of Poverty）",
+   "psg": "Poverty is not created by people who are poor. Poverty has been created by the economic and social system that we have designed for the world. It is the institutions that we have built, which created poverty. It is the concepts we developed to understand the reality around us, which contributed to the creation of poverty, made us see things wrongly, and took us down a wrong path, causing misery for people. It is our policies borne out of our reasoning and theoretical framework, with which we explain interactions among institutions and people that caused this problem for many human beings. It is the failure at the top, rather than lack of capability at the bottom which is the root cause of poverty. The most important step to ending poverty is to create employment and income opportunities for the poor. But orthodox economics recognizes only wage-employment. It has no room for self-employment. Yet self-employment is the quickest and easiest way to create employment for the poor. Credit should be accepted as a human right because it is so important for a person who is looking for an income. Credit can create self-employment instantaneously. We are so much influenced by orthodox economics that we forget that our forefathers did not wait for someone else to create jobs for them. They just went ahead in a routine manner to create their own jobs and incomes. A big step towards eliminating poverty is to make sure that we offer financial services even to the poorest people, that nobody is rejected by a bank on the ground that he or she is a poor person. It will be an uphill task to end poverty in the world unless we create new economic thinking and get rid of the biases in our concepts, institutions, policies, and above all, our mindsets created by the existing orthodoxy."
   },
   {
    "n": 43,
@@ -636,7 +628,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raia002'] = {
     "Poor people lack working capability."
    ],
    "a": 1,
-   "exp": "✅ (B) 文章結尾指出「除非打破既有思維並消除概念、體制與心態上的偏見，否則終結貧窮將是艱鉅任務（an uphill task）」，意即若持續墨守既有偏見，將無法消除貧窮。\n❌ (A) 文中指出正統體系下工作機會有限，且倡導應鼓勵自僱創業與信貸，光靠努力找工作無法終結貧窮。\n❌ (C) 文章第一句即強調「貧窮不是窮人造成的（Poverty is not created by people who are poor）」，窮人不應受責難。\n❌ (D) 第一段強調是頂層體制設計的失敗，而非底層窮人缺乏能力（rather than lack of capability at the bottom）。\n📚 出處：英文閱讀測驗；文意推論與是非判斷（Inference and True/False）"
+   "exp": "✅ (B) 文章結尾指出「除非打破既有思維並消除概念、體制與心態上的偏見，否則終結貧窮將是艱鉅任務（an uphill task）」，意即若持續墨守既有偏見，將無法消除貧窮。\n❌ (A) 文中指出正統體系下工作機會有限，且倡導應鼓勵自僱創業與信貸，光靠努力找工作無法終結貧窮。\n❌ (C) 文章第一句即強調「貧窮不是窮人造成的（Poverty is not created by people who are poor）」，窮人不應受責難。\n❌ (D) 第一段強調是頂層體制設計的失敗，而非底層窮人缺乏能力（rather than lack of capability at the bottom）。\n📚 出處：英文閱讀測驗；文意推論與是非判斷（Inference and True/False）",
+   "psg": "Poverty is not created by people who are poor. Poverty has been created by the economic and social system that we have designed for the world. It is the institutions that we have built, which created poverty. It is the concepts we developed to understand the reality around us, which contributed to the creation of poverty, made us see things wrongly, and took us down a wrong path, causing misery for people. It is our policies borne out of our reasoning and theoretical framework, with which we explain interactions among institutions and people that caused this problem for many human beings. It is the failure at the top, rather than lack of capability at the bottom which is the root cause of poverty. The most important step to ending poverty is to create employment and income opportunities for the poor. But orthodox economics recognizes only wage-employment. It has no room for self-employment. Yet self-employment is the quickest and easiest way to create employment for the poor. Credit should be accepted as a human right because it is so important for a person who is looking for an income. Credit can create self-employment instantaneously. We are so much influenced by orthodox economics that we forget that our forefathers did not wait for someone else to create jobs for them. They just went ahead in a routine manner to create their own jobs and incomes. A big step towards eliminating poverty is to make sure that we offer financial services even to the poorest people, that nobody is rejected by a bank on the ground that he or she is a poor person. It will be an uphill task to end poverty in the world unless we create new economic thinking and get rid of the biases in our concepts, institutions, policies, and above all, our mindsets created by the existing orthodoxy."
   },
   {
    "n": 44,
@@ -650,7 +643,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raia002'] = {
     "Theories."
    ],
    "a": 0,
-   "exp": "✅ (A) mindset 意為「思維模式、心態、觀念」，與選項中的 Concepts（觀念、概念）在語義與思維層面上最為接近。\n❌ (B) Institutions 意為「體制、機構」，文章已將 institutions 與 mindsets 並列為不同層次之概念。\n❌ (C) Intelligences 意為「智力、理解力」，不符心態思維之意。\n❌ (D) Theories 意為「學說、理論」，偏向學術理論體系，而非個人內在之思維心態。\n📚 出處：英文閱讀測驗；語境字彙同義詞辨析（Vocabulary in Context）"
+   "exp": "✅ (A) mindset 意為「思維模式、心態、觀念」，與選項中的 Concepts（觀念、概念）在語義與思維層面上最為接近。\n❌ (B) Institutions 意為「體制、機構」，文章已將 institutions 與 mindsets 並列為不同層次之概念。\n❌ (C) Intelligences 意為「智力、理解力」，不符心態思維之意。\n❌ (D) Theories 意為「學說、理論」，偏向學術理論體系，而非個人內在之思維心態。\n📚 出處：英文閱讀測驗；語境字彙同義詞辨析（Vocabulary in Context）",
+   "psg": "Poverty is not created by people who are poor. Poverty has been created by the economic and social system that we have designed for the world. It is the institutions that we have built, which created poverty. It is the concepts we developed to understand the reality around us, which contributed to the creation of poverty, made us see things wrongly, and took us down a wrong path, causing misery for people. It is our policies borne out of our reasoning and theoretical framework, with which we explain interactions among institutions and people that caused this problem for many human beings. It is the failure at the top, rather than lack of capability at the bottom which is the root cause of poverty. The most important step to ending poverty is to create employment and income opportunities for the poor. But orthodox economics recognizes only wage-employment. It has no room for self-employment. Yet self-employment is the quickest and easiest way to create employment for the poor. Credit should be accepted as a human right because it is so important for a person who is looking for an income. Credit can create self-employment instantaneously. We are so much influenced by orthodox economics that we forget that our forefathers did not wait for someone else to create jobs for them. They just went ahead in a routine manner to create their own jobs and incomes. A big step towards eliminating poverty is to make sure that we offer financial services even to the poorest people, that nobody is rejected by a bank on the ground that he or she is a poor person. It will be an uphill task to end poverty in the world unless we create new economic thinking and get rid of the biases in our concepts, institutions, policies, and above all, our mindsets created by the existing orthodoxy."
   },
   {
    "n": 45,
@@ -661,10 +655,11 @@ window.APP_EXAM_PAPERS['rai-107-1-raia002'] = {
     "Poverty is inherited.",
     "There are not enough jobs.",
     "The poor are denied getting financial services.",
-    "Poverty is a result of interactions among institutions and people.請依下文回答第 46 題至 50 題：The festival of San Fermin, or the Running of the Bulls as it is more commonly known outside Spain, is held"
+    "Poverty is a result of interactions among institutions and people."
    ],
    "a": 0,
-   "exp": "✅ (A) 題目問哪一項未被提及。作者將貧窮歸因於人們建立的經濟與社會制度，全文沒有提到貧窮會代代相傳。\n❌ (B) 作者主張為窮人創造就業與收入機會，並指出傳統經濟學忽略自僱，已談及工作機會不足。\n❌ (C) 作者呼籲銀行提供金融服務給最貧困的人，明確談到窮人被拒於銀行門外的問題。\n❌ (D) 作者討論制度與人之間的互動，也指出相關政策造成貧窮，文中已涉及此說法。\n📚 出處：英文閱讀理解「辨識文中未提及的訊息」"
+   "exp": "✅ (A) 題目問哪一項未被提及。作者將貧窮歸因於人們建立的經濟與社會制度，全文沒有提到貧窮會代代相傳。\n❌ (B) 作者主張為窮人創造就業與收入機會，並指出傳統經濟學忽略自僱，已談及工作機會不足。\n❌ (C) 作者呼籲銀行提供金融服務給最貧困的人，明確談到窮人被拒於銀行門外的問題。\n❌ (D) 作者討論制度與人之間的互動，也指出相關政策造成貧窮，文中已涉及此說法。\n📚 出處：英文閱讀理解「辨識文中未提及的訊息」",
+   "psg": "Poverty is not created by people who are poor. Poverty has been created by the economic and social system that we have designed for the world. It is the institutions that we have built, which created poverty. It is the concepts we developed to understand the reality around us, which contributed to the creation of poverty, made us see things wrongly, and took us down a wrong path, causing misery for people. It is our policies borne out of our reasoning and theoretical framework, with which we explain interactions among institutions and people that caused this problem for many human beings. It is the failure at the top, rather than lack of capability at the bottom which is the root cause of poverty. The most important step to ending poverty is to create employment and income opportunities for the poor. But orthodox economics recognizes only wage-employment. It has no room for self-employment. Yet self-employment is the quickest and easiest way to create employment for the poor. Credit should be accepted as a human right because it is so important for a person who is looking for an income. Credit can create self-employment instantaneously. We are so much influenced by orthodox economics that we forget that our forefathers did not wait for someone else to create jobs for them. They just went ahead in a routine manner to create their own jobs and incomes. A big step towards eliminating poverty is to make sure that we offer financial services even to the poorest people, that nobody is rejected by a bank on the ground that he or she is a poor person. It will be an uphill task to end poverty in the world unless we create new economic thinking and get rid of the biases in our concepts, institutions, policies, and above all, our mindsets created by the existing orthodoxy."
   },
   {
    "n": 46,
@@ -677,7 +672,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raia002'] = {
     "The number and function of the rockets fired.",
     "The importance of runners’ praying to San Fermin."
    ],
-   "a": 0
+   "a": 0,
+   "psg": "The festival of San Fermin, or the Running of the Bulls as it is more commonly known outside Spain, is held in honor of Saint Fermin in Pamplona in Spain every year from 6th to 14th July. It is also traditionally held in other places such as towns and villages across Spain and Portugal, some cities in Mexico, and southern France during the summer. The origin of the run can be traced back to the 14th century in northeastern Spain, where bull breeders needed to transport their bulls from the fields outside the city to the bullring, where they would be killed. To speed up the transporting process, workers would hurry the cattle using tactics of fear and excitement. Later this practice turned into a competition, as young adults would attempt to race in front of the bulls. It seemed that the modern-day celebration has evolved from this as well as individual commercial and bullfighting fiestas. The Pamplona bull run is the highest-profile event of the San Fermin festival. The first bull running is on 7th July, followed by one on each of the following mornings of the festival, beginning every day at 8 a.m. sharp. It all starts with a rocket fired to confirm that the gate of the bullring has been opened. After runners pray to San Fermin, a second rocket announces that the bulls, typically six, have left. The bulls and the runners then proceed along the route. A third rocket is set off once all the bulls have entered the bullring. When the bulls are in the bullpen, the final rocket ends the run. The vast number of participants nowadays adds to the already considerable danger of running alongside wild bulls weighing in the region of 700 kg each. Although plenty security and first-aid personnel are on hand, there is really little they can do to prevent people from injury, or even death, during the running of the bulls."
   },
   {
    "n": 47,
@@ -690,7 +686,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raia002'] = {
     "Rockets are fired to create an atmosphere of excitement for the bull run.",
     "The festival of San Fermin can be traced back to the bullfighting tradition."
    ],
-   "a": 1
+   "a": 1,
+   "psg": "The festival of San Fermin, or the Running of the Bulls as it is more commonly known outside Spain, is held in honor of Saint Fermin in Pamplona in Spain every year from 6th to 14th July. It is also traditionally held in other places such as towns and villages across Spain and Portugal, some cities in Mexico, and southern France during the summer. The origin of the run can be traced back to the 14th century in northeastern Spain, where bull breeders needed to transport their bulls from the fields outside the city to the bullring, where they would be killed. To speed up the transporting process, workers would hurry the cattle using tactics of fear and excitement. Later this practice turned into a competition, as young adults would attempt to race in front of the bulls. It seemed that the modern-day celebration has evolved from this as well as individual commercial and bullfighting fiestas. The Pamplona bull run is the highest-profile event of the San Fermin festival. The first bull running is on 7th July, followed by one on each of the following mornings of the festival, beginning every day at 8 a.m. sharp. It all starts with a rocket fired to confirm that the gate of the bullring has been opened. After runners pray to San Fermin, a second rocket announces that the bulls, typically six, have left. The bulls and the runners then proceed along the route. A third rocket is set off once all the bulls have entered the bullring. When the bulls are in the bullpen, the final rocket ends the run. The vast number of participants nowadays adds to the already considerable danger of running alongside wild bulls weighing in the region of 700 kg each. Although plenty security and first-aid personnel are on hand, there is really little they can do to prevent people from injury, or even death, during the running of the bulls."
   },
   {
    "n": 48,
@@ -703,7 +700,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raia002'] = {
     "Rules for participants in the running of the bulls.",
     "The potential danger of joining the bull running."
    ],
-   "a": 2
+   "a": 2,
+   "psg": "The festival of San Fermin, or the Running of the Bulls as it is more commonly known outside Spain, is held in honor of Saint Fermin in Pamplona in Spain every year from 6th to 14th July. It is also traditionally held in other places such as towns and villages across Spain and Portugal, some cities in Mexico, and southern France during the summer. The origin of the run can be traced back to the 14th century in northeastern Spain, where bull breeders needed to transport their bulls from the fields outside the city to the bullring, where they would be killed. To speed up the transporting process, workers would hurry the cattle using tactics of fear and excitement. Later this practice turned into a competition, as young adults would attempt to race in front of the bulls. It seemed that the modern-day celebration has evolved from this as well as individual commercial and bullfighting fiestas. The Pamplona bull run is the highest-profile event of the San Fermin festival. The first bull running is on 7th July, followed by one on each of the following mornings of the festival, beginning every day at 8 a.m. sharp. It all starts with a rocket fired to confirm that the gate of the bullring has been opened. After runners pray to San Fermin, a second rocket announces that the bulls, typically six, have left. The bulls and the runners then proceed along the route. A third rocket is set off once all the bulls have entered the bullring. When the bulls are in the bullpen, the final rocket ends the run. The vast number of participants nowadays adds to the already considerable danger of running alongside wild bulls weighing in the region of 700 kg each. Although plenty security and first-aid personnel are on hand, there is really little they can do to prevent people from injury, or even death, during the running of the bulls."
   },
   {
    "n": 49,
@@ -716,7 +714,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raia002'] = {
     "Feelings.",
     "Techniques."
    ],
-   "a": 3
+   "a": 3,
+   "psg": "The festival of San Fermin, or the Running of the Bulls as it is more commonly known outside Spain, is held in honor of Saint Fermin in Pamplona in Spain every year from 6th to 14th July. It is also traditionally held in other places such as towns and villages across Spain and Portugal, some cities in Mexico, and southern France during the summer. The origin of the run can be traced back to the 14th century in northeastern Spain, where bull breeders needed to transport their bulls from the fields outside the city to the bullring, where they would be killed. To speed up the transporting process, workers would hurry the cattle using tactics of fear and excitement. Later this practice turned into a competition, as young adults would attempt to race in front of the bulls. It seemed that the modern-day celebration has evolved from this as well as individual commercial and bullfighting fiestas. The Pamplona bull run is the highest-profile event of the San Fermin festival. The first bull running is on 7th July, followed by one on each of the following mornings of the festival, beginning every day at 8 a.m. sharp. It all starts with a rocket fired to confirm that the gate of the bullring has been opened. After runners pray to San Fermin, a second rocket announces that the bulls, typically six, have left. The bulls and the runners then proceed along the route. A third rocket is set off once all the bulls have entered the bullring. When the bulls are in the bullpen, the final rocket ends the run. The vast number of participants nowadays adds to the already considerable danger of running alongside wild bulls weighing in the region of 700 kg each. Although plenty security and first-aid personnel are on hand, there is really little they can do to prevent people from injury, or even death, during the running of the bulls."
   },
   {
    "n": 50,
@@ -729,7 +728,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raia002'] = {
     "Personal and well-intentioned.",
     "Light-hearted and informative."
    ],
-   "a": 3
+   "a": 3,
+   "psg": "The festival of San Fermin, or the Running of the Bulls as it is more commonly known outside Spain, is held in honor of Saint Fermin in Pamplona in Spain every year from 6th to 14th July. It is also traditionally held in other places such as towns and villages across Spain and Portugal, some cities in Mexico, and southern France during the summer. The origin of the run can be traced back to the 14th century in northeastern Spain, where bull breeders needed to transport their bulls from the fields outside the city to the bullring, where they would be killed. To speed up the transporting process, workers would hurry the cattle using tactics of fear and excitement. Later this practice turned into a competition, as young adults would attempt to race in front of the bulls. It seemed that the modern-day celebration has evolved from this as well as individual commercial and bullfighting fiestas. The Pamplona bull run is the highest-profile event of the San Fermin festival. The first bull running is on 7th July, followed by one on each of the following mornings of the festival, beginning every day at 8 a.m. sharp. It all starts with a rocket fired to confirm that the gate of the bullring has been opened. After runners pray to San Fermin, a second rocket announces that the bulls, typically six, have left. The bulls and the runners then proceed along the route. A third rocket is set off once all the bulls have entered the bullring. When the bulls are in the bullpen, the final rocket ends the run. The vast number of participants nowadays adds to the already considerable danger of running alongside wild bulls weighing in the region of 700 kg each. Although plenty security and first-aid personnel are on hand, there is really little they can do to prevent people from injury, or even death, during the running of the bulls."
   }
  ]
 };

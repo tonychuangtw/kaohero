@@ -499,7 +499,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raib002'] = {
     "brilliant",
     "fictional",
     "limited",
-    "sticky請依下文回答第 36 至 40 題：With human growing reliance on plastic for packaging and other uses, eight million tons of plastic are dumped in the"
+    "sticky"
    ],
    "a": 2,
    "exp": "✅ (C) 「a limited amount of sugar」指有限量的糖。空格修飾「amount」，句意是糖的攝取量應有所節制。\n❌ (A) 「brilliant」指明亮或傑出的，不能表示攝取量有上限。\n❌ (B) 「fictional」指虛構的，與實際攝取的糖量無關。\n❌ (D) 「sticky」指黏的，可形容糖的質地，不能形容其數量。\n📚 出處：英語數量詞搭配（「a limited amount of」與不可數名詞）"
@@ -508,81 +508,76 @@ window.APP_EXAM_PAPERS['rai-107-1-raib002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 36 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "accelerating",
+    "accommodating",
+    "accomplishing",
+    "accumulating"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/107070_801_0203_36.webp",
-   "exp": "✅ (D) 「have been accumulating」意為「一直在累積」。下文說每分鐘都有塑膠垃圾進入海洋，說明海裡的塑膠持續增加。\n❌ (A) 「accelerating」指加速，文中沒有比較塑膠移動的速度。\n❌ (B) 「accommodating」指容納，主詞是塑膠碎片，句中也沒有容納的對象。\n❌ (C) 「accomplishing」指完成，通常後接任務或目標。\n📚 出處：英語克漏字（現在完成進行式與累積數量的語意）"
+   "exp": "✅ (D) 「have been accumulating」意為「一直在累積」。下文說每分鐘都有塑膠垃圾進入海洋，說明海裡的塑膠持續增加。\n❌ (A) 「accelerating」指加速，文中沒有比較塑膠移動的速度。\n❌ (B) 「accommodating」指容納，主詞是塑膠碎片，句中也沒有容納的對象。\n❌ (C) 「accomplishing」指完成，通常後接任務或目標。\n📚 出處：英語克漏字（現在完成進行式與累積數量的語意）",
+   "psg": "With human growing reliance on plastic for packaging and other uses, eight million tons of plastic are dumped in the ocean annually. More than five trillion pieces of plastic have been 36 in the oceans, and the equivalent of one garbage truck of plastic waste is being added to the sea every minute. The pieces of plastic 37 smaller pieces due to UV exposure and wave action. These tiny plastic particles are 38 end up in the food chain. The smallest ones, called nano-plastics, sink deep into the ocean and can end up in plankton. Larger pieces, known as micro-plastics, float in water and are eaten by fish, which then get eaten by “apex predators” higher up the food chain-- including humans. When humans consume the fish, they consume the micro-plastics along with it. Research showed that the fish consuming micro-plastics may 39 internal injuries, malnutrition, reduced hatching rates, or a slow and painful death. Research also showed that European shellfish lovers consume up to 11,000 micro-plastics annually, and that the amount of plastic 40 from seafood will increase as plastic pollution in the ocean gets worse. What research hasn't proven yet is how dangerous this plastic consumption might be."
   },
   {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "arise from",
+    "break down into",
+    "consist of",
+    "keep up with"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/107070_801_0203_37.webp",
-   "exp": "✅ (B) 「break down into」指分解成。紫外線照射與海浪作用，使原來的塑膠碎裂成更小的碎片。\n❌ (A) 「arise from」指起因於，會把較小碎片說成原來塑膠的來源。\n❌ (C) 「consist of」指由某些成分組成，無法表達塑膠逐漸碎裂的變化。\n❌ (D) 「keep up with」指跟上，與碎片大小的改變無關。\n📚 出處：英語片語動詞（「break down into」表示分解結果）"
+   "exp": "✅ (B) 「break down into」指分解成。紫外線照射與海浪作用，使原來的塑膠碎裂成更小的碎片。\n❌ (A) 「arise from」指起因於，會把較小碎片說成原來塑膠的來源。\n❌ (C) 「consist of」指由某些成分組成，無法表達塑膠逐漸碎裂的變化。\n❌ (D) 「keep up with」指跟上，與碎片大小的改變無關。\n📚 出處：英語片語動詞（「break down into」表示分解結果）",
+   "psg": "With human growing reliance on plastic for packaging and other uses, eight million tons of plastic are dumped in the ocean annually. More than five trillion pieces of plastic have been 36 in the oceans, and the equivalent of one garbage truck of plastic waste is being added to the sea every minute. The pieces of plastic 37 smaller pieces due to UV exposure and wave action. These tiny plastic particles are 38 end up in the food chain. The smallest ones, called nano-plastics, sink deep into the ocean and can end up in plankton. Larger pieces, known as micro-plastics, float in water and are eaten by fish, which then get eaten by “apex predators” higher up the food chain-- including humans. When humans consume the fish, they consume the micro-plastics along with it. Research showed that the fish consuming micro-plastics may 39 internal injuries, malnutrition, reduced hatching rates, or a slow and painful death. Research also showed that European shellfish lovers consume up to 11,000 micro-plastics annually, and that the amount of plastic 40 from seafood will increase as plastic pollution in the ocean gets worse. What research hasn't proven yet is how dangerous this plastic consumption might be."
   },
   {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "that",
+    "how",
+    "what",
+    "why"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/107070_801_0203_38.webp",
-   "exp": "✅ (C) 「what」相當於「the things that」，在子句中作「end up」的主詞。全句指最後進入食物鏈的，就是這些塑膠微粒。\n❌ (A) 「that」若作連接詞，後面仍缺主詞；若作關係代名詞，此處又缺少先行詞。\n❌ (B) 「how」表示方式，無法作「end up」的主詞。\n❌ (D) 「why」表示原因，同樣無法補上子句所缺的主詞。\n📚 出處：英語關係子句（「what」兼含先行詞並作子句主詞）"
+   "exp": "✅ (C) 「what」相當於「the things that」，在子句中作「end up」的主詞。全句指最後進入食物鏈的，就是這些塑膠微粒。\n❌ (A) 「that」若作連接詞，後面仍缺主詞；若作關係代名詞，此處又缺少先行詞。\n❌ (B) 「how」表示方式，無法作「end up」的主詞。\n❌ (D) 「why」表示原因，同樣無法補上子句所缺的主詞。\n📚 出處：英語關係子句（「what」兼含先行詞並作子句主詞）",
+   "psg": "With human growing reliance on plastic for packaging and other uses, eight million tons of plastic are dumped in the ocean annually. More than five trillion pieces of plastic have been 36 in the oceans, and the equivalent of one garbage truck of plastic waste is being added to the sea every minute. The pieces of plastic 37 smaller pieces due to UV exposure and wave action. These tiny plastic particles are 38 end up in the food chain. The smallest ones, called nano-plastics, sink deep into the ocean and can end up in plankton. Larger pieces, known as micro-plastics, float in water and are eaten by fish, which then get eaten by “apex predators” higher up the food chain-- including humans. When humans consume the fish, they consume the micro-plastics along with it. Research showed that the fish consuming micro-plastics may 39 internal injuries, malnutrition, reduced hatching rates, or a slow and painful death. Research also showed that European shellfish lovers consume up to 11,000 micro-plastics annually, and that the amount of plastic 40 from seafood will increase as plastic pollution in the ocean gets worse. What research hasn't proven yet is how dangerous this plastic consumption might be."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "breed",
+    "engage",
+    "infect",
+    "suffer"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/107070_801_0203_39.webp",
-   "exp": "✅ (D) 「suffer internal injuries」指遭受內傷。後面並列營養不良、孵化率降低等後果，都是魚吃下塑膠後可能遭受的傷害。\n❌ (A) 「breed」指繁殖或滋生，無法表達魚本身受傷。\n❌ (B) 「engage」可指參與，通常用「engage in」接活動。\n❌ (C) 「infect」指使生物感染，句中列舉的傷害並非遭感染的對象。\n📚 出處：英語動賓搭配（「suffer injuries」與並列受詞）"
+   "exp": "✅ (D) 「suffer internal injuries」指遭受內傷。後面並列營養不良、孵化率降低等後果，都是魚吃下塑膠後可能遭受的傷害。\n❌ (A) 「breed」指繁殖或滋生，無法表達魚本身受傷。\n❌ (B) 「engage」可指參與，通常用「engage in」接活動。\n❌ (C) 「infect」指使生物感染，句中列舉的傷害並非遭感染的對象。\n📚 出處：英語動賓搭配（「suffer injuries」與並列受詞）",
+   "psg": "With human growing reliance on plastic for packaging and other uses, eight million tons of plastic are dumped in the ocean annually. More than five trillion pieces of plastic have been 36 in the oceans, and the equivalent of one garbage truck of plastic waste is being added to the sea every minute. The pieces of plastic 37 smaller pieces due to UV exposure and wave action. These tiny plastic particles are 38 end up in the food chain. The smallest ones, called nano-plastics, sink deep into the ocean and can end up in plankton. Larger pieces, known as micro-plastics, float in water and are eaten by fish, which then get eaten by “apex predators” higher up the food chain-- including humans. When humans consume the fish, they consume the micro-plastics along with it. Research showed that the fish consuming micro-plastics may 39 internal injuries, malnutrition, reduced hatching rates, or a slow and painful death. Research also showed that European shellfish lovers consume up to 11,000 micro-plastics annually, and that the amount of plastic 40 from seafood will increase as plastic pollution in the ocean gets worse. What research hasn't proven yet is how dangerous this plastic consumption might be."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "A. absorbed ＿＿＿ B. emerged ＿＿＿ C. moderated ＿＿＿ D. removed請依下文回答第 41 至 45 題：Women’s participation in sports in Afghanistan has gone up in recent years, but there are still many challenges.",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "absorbed",
+    "emerged",
+    "moderated",
+    "removed"
    ],
-   "needfig": true,
-   "fig": "img/q/107070_801_0203_40.webp",
    "a": 0,
-   "exp": "✅ (A) 「plastic absorbed from seafood」意為「從海鮮中攝取的塑膠」。「absorbed」是過去分詞，修飾被人體吸收的塑膠。\n❌ (B) 「emerged」指浮現或出現，與人體攝取塑膠的語意不合。\n❌ (C) 「moderated」指受到節制或緩和，文中沒有調節塑膠的動作。\n❌ (D) 「removed」指被移除，會變成從海鮮裡清除的塑膠量。\n📚 出處：英語分詞構句（過去分詞片語後置修飾名詞）"
+   "exp": "✅ (A) 「plastic absorbed from seafood」意為「從海鮮中攝取的塑膠」。「absorbed」是過去分詞，修飾被人體吸收的塑膠。\n❌ (B) 「emerged」指浮現或出現，與人體攝取塑膠的語意不合。\n❌ (C) 「moderated」指受到節制或緩和，文中沒有調節塑膠的動作。\n❌ (D) 「removed」指被移除，會變成從海鮮裡清除的塑膠量。\n📚 出處：英語分詞構句（過去分詞片語後置修飾名詞）",
+   "psg": "With human growing reliance on plastic for packaging and other uses, eight million tons of plastic are dumped in the ocean annually. More than five trillion pieces of plastic have been 36 in the oceans, and the equivalent of one garbage truck of plastic waste is being added to the sea every minute. The pieces of plastic 37 smaller pieces due to UV exposure and wave action. These tiny plastic particles are 38 end up in the food chain. The smallest ones, called nano-plastics, sink deep into the ocean and can end up in plankton. Larger pieces, known as micro-plastics, float in water and are eaten by fish, which then get eaten by “apex predators” higher up the food chain-- including humans. When humans consume the fish, they consume the micro-plastics along with it. Research showed that the fish consuming micro-plastics may 39 internal injuries, malnutrition, reduced hatching rates, or a slow and painful death. Research also showed that European shellfish lovers consume up to 11,000 micro-plastics annually, and that the amount of plastic 40 from seafood will increase as plastic pollution in the ocean gets worse. What research hasn't proven yet is how dangerous this plastic consumption might be."
   },
   {
    "n": 41,
@@ -596,7 +591,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raib002'] = {
     "The police need to stand nearby."
    ],
    "a": 1,
-   "exp": "✅ (B) 文中以「a belief」引出一項障礙，即有人相信運動有害女性健康。題目問的是阻礙女性的觀念。\n❌ (A) 文中提到體育館不足，沒有說運動必須在室內進行。\n❌ (C) 慢跑者談到安全疑慮，沒有夜間才能慢跑的限制。\n❌ (D) 警察站在附近是文中描述的情景，並非參加運動的必要條件。\n📚 出處：英語閱讀理解（辨認作者明述的信念與障礙）"
+   "exp": "✅ (B) 文中以「a belief」引出一項障礙，即有人相信運動有害女性健康。題目問的是阻礙女性的觀念。\n❌ (A) 文中提到體育館不足，沒有說運動必須在室內進行。\n❌ (C) 慢跑者談到安全疑慮，沒有夜間才能慢跑的限制。\n❌ (D) 警察站在附近是文中描述的情景，並非參加運動的必要條件。\n📚 出處：英語閱讀理解（辨認作者明述的信念與障礙）",
+   "psg": "Women’s participation in sports in Afghanistan has gone up in recent years, but there are still many challenges. These include safety problems, social problems, and parents not wanting their daughters to do sports. Even in school, girls don’t have many chances to exercise since there are not enough gyms and equipment. One major obstacle to women doing sports is a belief that exercise can be bad for a woman’s health. However, some experts on Islam say that exercise is okay for women as long as they follow some rules. The rules include wearing proper clothing and having a female coach. The other major problem is safety. Even though there are policemen standing near where they exercise, many women still say they feel unsafe. One woman who is jogging based on advice from her doctor said that, “The doctor has advised me to exercise but I couldn’t find anywhere in my home town to take regular exercise. So I come all the way to the next town and jog, but I still don’t feel safe there.” Even though there are many difficulties, the benefits of exercise are worthy of the women’s effort. One of the members of the national women’s football team said, “Football changed my life and my personality. Football made me a very strong fighter and a strong woman; a woman with passion and goals. I used football as a tool to stand against all the obstacles and problems which I was and am facing as a woman in a male-dominated country like Afghanistan.”"
   },
   {
    "n": 42,
@@ -610,7 +606,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raib002'] = {
     "Hiring only women as their coaches."
    ],
    "a": 3,
-   "exp": "✅ (D) 文中部分伊斯蘭教專家提出穿著合宜服裝、由女性教練指導兩項條件。選項對應「having a female coach」。\n❌ (A) 專家列出的條件未涉及運動開銷。\n❌ (B) 文中提到父母的反對，但專家沒有要求家庭需求一律優先。\n❌ (C) 對陪同者的說明 αφορά教練的性別，沒有要求只能和家人運動。\n📚 出處：英語閱讀理解（列舉細節與同義改寫）"
+   "exp": "✅ (D) 文中部分伊斯蘭教專家提出穿著合宜服裝、由女性教練指導兩項條件。選項對應「having a female coach」。\n❌ (A) 專家列出的條件未涉及運動開銷。\n❌ (B) 文中提到父母的反對，但專家沒有要求家庭需求一律優先。\n❌ (C) 對陪同者的說明 αφορά教練的性別，沒有要求只能和家人運動。\n📚 出處：英語閱讀理解（列舉細節與同義改寫）",
+   "psg": "Women’s participation in sports in Afghanistan has gone up in recent years, but there are still many challenges. These include safety problems, social problems, and parents not wanting their daughters to do sports. Even in school, girls don’t have many chances to exercise since there are not enough gyms and equipment. One major obstacle to women doing sports is a belief that exercise can be bad for a woman’s health. However, some experts on Islam say that exercise is okay for women as long as they follow some rules. The rules include wearing proper clothing and having a female coach. The other major problem is safety. Even though there are policemen standing near where they exercise, many women still say they feel unsafe. One woman who is jogging based on advice from her doctor said that, “The doctor has advised me to exercise but I couldn’t find anywhere in my home town to take regular exercise. So I come all the way to the next town and jog, but I still don’t feel safe there.” Even though there are many difficulties, the benefits of exercise are worthy of the women’s effort. One of the members of the national women’s football team said, “Football changed my life and my personality. Football made me a very strong fighter and a strong woman; a woman with passion and goals. I used football as a tool to stand against all the obstacles and problems which I was and am facing as a woman in a male-dominated country like Afghanistan.”"
   },
   {
    "n": 43,
@@ -624,7 +621,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raib002'] = {
     "They feel insecure."
    ],
    "a": 3,
-   "exp": "✅ (D) 「Even though」引出讓步語氣。即使警察在附近，許多女性仍覺得不安全；「feel insecure」對應原文「feel unsafe」。\n❌ (A) 文中女性仍到鄰鎮慢跑，沒有說她們見到警察就停止運動。\n❌ (B) 女性表達不安，文中未提到抗議。\n❌ (C) 文章沒有比較警察在場前後的運動時間。\n📚 出處：英語閱讀理解（讓步子句與情緒詞同義改寫）"
+   "exp": "✅ (D) 「Even though」引出讓步語氣。即使警察在附近，許多女性仍覺得不安全；「feel insecure」對應原文「feel unsafe」。\n❌ (A) 文中女性仍到鄰鎮慢跑，沒有說她們見到警察就停止運動。\n❌ (B) 女性表達不安，文中未提到抗議。\n❌ (C) 文章沒有比較警察在場前後的運動時間。\n📚 出處：英語閱讀理解（讓步子句與情緒詞同義改寫）",
+   "psg": "Women’s participation in sports in Afghanistan has gone up in recent years, but there are still many challenges. These include safety problems, social problems, and parents not wanting their daughters to do sports. Even in school, girls don’t have many chances to exercise since there are not enough gyms and equipment. One major obstacle to women doing sports is a belief that exercise can be bad for a woman’s health. However, some experts on Islam say that exercise is okay for women as long as they follow some rules. The rules include wearing proper clothing and having a female coach. The other major problem is safety. Even though there are policemen standing near where they exercise, many women still say they feel unsafe. One woman who is jogging based on advice from her doctor said that, “The doctor has advised me to exercise but I couldn’t find anywhere in my home town to take regular exercise. So I come all the way to the next town and jog, but I still don’t feel safe there.” Even though there are many difficulties, the benefits of exercise are worthy of the women’s effort. One of the members of the national women’s football team said, “Football changed my life and my personality. Football made me a very strong fighter and a strong woman; a woman with passion and goals. I used football as a tool to stand against all the obstacles and problems which I was and am facing as a woman in a male-dominated country like Afghanistan.”"
   },
   {
    "n": 44,
@@ -637,7 +635,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raib002'] = {
     "Both genders make decisions in the country.",
     "Females lead while males follow in the country."
    ],
-   "a": 1
+   "a": 1,
+   "psg": "Women’s participation in sports in Afghanistan has gone up in recent years, but there are still many challenges. These include safety problems, social problems, and parents not wanting their daughters to do sports. Even in school, girls don’t have many chances to exercise since there are not enough gyms and equipment. One major obstacle to women doing sports is a belief that exercise can be bad for a woman’s health. However, some experts on Islam say that exercise is okay for women as long as they follow some rules. The rules include wearing proper clothing and having a female coach. The other major problem is safety. Even though there are policemen standing near where they exercise, many women still say they feel unsafe. One woman who is jogging based on advice from her doctor said that, “The doctor has advised me to exercise but I couldn’t find anywhere in my home town to take regular exercise. So I come all the way to the next town and jog, but I still don’t feel safe there.” Even though there are many difficulties, the benefits of exercise are worthy of the women’s effort. One of the members of the national women’s football team said, “Football changed my life and my personality. Football made me a very strong fighter and a strong woman; a woman with passion and goals. I used football as a tool to stand against all the obstacles and problems which I was and am facing as a woman in a male-dominated country like Afghanistan.”"
   },
   {
    "n": 45,
@@ -648,10 +647,11 @@ window.APP_EXAM_PAPERS['rai-107-1-raib002'] = {
     "Girls should stay after school to exercise.",
     "Schools need to purchase more equipment.",
     "Parents need to talk to an expert on Islam.",
-    "Doctors have to advise girls to exercise.請依下文回答第 46 至 50 題：War is horrible. It is a crime against humanity and utterly ineffective in resolving any kinds of disputes. But we"
+    "Doctors have to advise girls to exercise."
    ],
    "a": 1,
-   "exp": "✅ (B) 原文指出學校缺少體育館與器材，導致女孩運動機會少。增購器材可直接改善其中一項限制。\n❌ (A) 文中指出的是設施與器材不足，未提到女孩放學後留校即可解決。\n❌ (C) 宗教專家談的是運動條件，家長諮詢專家無法補足學校器材。\n❌ (D) 醫師建議運動是慢跑者的個人經驗，與學校資源無關。\n📚 出處：英語閱讀理解（依原因子句推論改善措施）"
+   "exp": "✅ (B) 原文指出學校缺少體育館與器材，導致女孩運動機會少。增購器材可直接改善其中一項限制。\n❌ (A) 文中指出的是設施與器材不足，未提到女孩放學後留校即可解決。\n❌ (C) 宗教專家談的是運動條件，家長諮詢專家無法補足學校器材。\n❌ (D) 醫師建議運動是慢跑者的個人經驗，與學校資源無關。\n📚 出處：英語閱讀理解（依原因子句推論改善措施）",
+   "psg": "Women’s participation in sports in Afghanistan has gone up in recent years, but there are still many challenges. These include safety problems, social problems, and parents not wanting their daughters to do sports. Even in school, girls don’t have many chances to exercise since there are not enough gyms and equipment. One major obstacle to women doing sports is a belief that exercise can be bad for a woman’s health. However, some experts on Islam say that exercise is okay for women as long as they follow some rules. The rules include wearing proper clothing and having a female coach. The other major problem is safety. Even though there are policemen standing near where they exercise, many women still say they feel unsafe. One woman who is jogging based on advice from her doctor said that, “The doctor has advised me to exercise but I couldn’t find anywhere in my home town to take regular exercise. So I come all the way to the next town and jog, but I still don’t feel safe there.” Even though there are many difficulties, the benefits of exercise are worthy of the women’s effort. One of the members of the national women’s football team said, “Football changed my life and my personality. Football made me a very strong fighter and a strong woman; a woman with passion and goals. I used football as a tool to stand against all the obstacles and problems which I was and am facing as a woman in a male-dominated country like Afghanistan.”"
   },
   {
    "n": 46,
@@ -664,7 +664,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raib002'] = {
     "Technological Research",
     "Science and the Natural World"
    ],
-   "a": 1
+   "a": 1,
+   "psg": "War is horrible. It is a crime against humanity and utterly ineffective in resolving any kinds of disputes. But we can’t deny that armed conflicts also gave us brilliant inventions. The patent records of the United States, England, and Germany indicate that war is a powerful stimulus to invention. One of the most famous examples is the sun lamp. In the winter of 1918, half of all children in Berlin were suffering from rickets—a condition whereby bones become soft and deformed. At the time, the exact cause was not known, although it was associated with poverty. Doctor Kurt Huldschinsky decided to conduct an experiment on his patients. He put them under mercury-quartz lamps which emitted ultraviolet light. As the treatment continued, the bones of his patients were getting stronger. In May 1919, when the sun of summer arrived, he had them sit on the terrace in the sun. The results of his experiment, when published, were greeted with great enthusiasm. Children around Germany were brought before the lights. In Dresden, the child welfare services had the city’s street lights dismantled and taken to hospitals to be used for treating children. Researchers later found that Vitamin D is necessary to build up the bones with calcium and the production of Vitamin D is triggered by ultraviolet light. The undernourishment brought on by WWI produced the knowledge to cure the ailment. Another invention that also owed its success to WWI is Daylight Saving Time (DST). The idea of putting the clocks one hour forward in spring and back in autumn was not new when WWI broke out. Benjamin Franklin had suggested it in a letter to The Journal of Paris in 1784. Candles were wasted in the evenings of summer because the sun set before human beings went to bed and sunshine was wasted at the beginning of the day because the sun rose while they still slept. Similar proposals were made in New Zealand in 1895 and in the UK in 1909, but without concrete results. It was WWI that secured the change. Faced with acute shortages of coal, the German authorities announced that from April 30, 1916, the clocks should move forward from 23:00 to midnight to give an extra hour of daylight in the evenings. What started in Germany as a means to save fuels quickly spread to other countries. Britain began three weeks later on May 21, 1916. Other European countries followed. On March 19, 1918, the US Congress established several time zones and made DST official from March 31. After the war ended on November 11, 1918, DST was abandoned, but the idea had been planted and it eventually returned."
   },
   {
    "n": 47,
@@ -677,7 +678,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raib002'] = {
     "One’s skin will turn dark.",
     "The calcium level in the blood will decrease."
    ],
-   "a": 0
+   "a": 0,
+   "psg": "War is horrible. It is a crime against humanity and utterly ineffective in resolving any kinds of disputes. But we can’t deny that armed conflicts also gave us brilliant inventions. The patent records of the United States, England, and Germany indicate that war is a powerful stimulus to invention. One of the most famous examples is the sun lamp. In the winter of 1918, half of all children in Berlin were suffering from rickets—a condition whereby bones become soft and deformed. At the time, the exact cause was not known, although it was associated with poverty. Doctor Kurt Huldschinsky decided to conduct an experiment on his patients. He put them under mercury-quartz lamps which emitted ultraviolet light. As the treatment continued, the bones of his patients were getting stronger. In May 1919, when the sun of summer arrived, he had them sit on the terrace in the sun. The results of his experiment, when published, were greeted with great enthusiasm. Children around Germany were brought before the lights. In Dresden, the child welfare services had the city’s street lights dismantled and taken to hospitals to be used for treating children. Researchers later found that Vitamin D is necessary to build up the bones with calcium and the production of Vitamin D is triggered by ultraviolet light. The undernourishment brought on by WWI produced the knowledge to cure the ailment. Another invention that also owed its success to WWI is Daylight Saving Time (DST). The idea of putting the clocks one hour forward in spring and back in autumn was not new when WWI broke out. Benjamin Franklin had suggested it in a letter to The Journal of Paris in 1784. Candles were wasted in the evenings of summer because the sun set before human beings went to bed and sunshine was wasted at the beginning of the day because the sun rose while they still slept. Similar proposals were made in New Zealand in 1895 and in the UK in 1909, but without concrete results. It was WWI that secured the change. Faced with acute shortages of coal, the German authorities announced that from April 30, 1916, the clocks should move forward from 23:00 to midnight to give an extra hour of daylight in the evenings. What started in Germany as a means to save fuels quickly spread to other countries. Britain began three weeks later on May 21, 1916. Other European countries followed. On March 19, 1918, the US Congress established several time zones and made DST official from March 31. After the war ended on November 11, 1918, DST was abandoned, but the idea had been planted and it eventually returned."
   },
   {
    "n": 48,
@@ -690,7 +692,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raib002'] = {
     "Severe coal shortage had to be tackled.",
     "The government wanted people to be involved in war work."
    ],
-   "a": 2
+   "a": 2,
+   "psg": "War is horrible. It is a crime against humanity and utterly ineffective in resolving any kinds of disputes. But we can’t deny that armed conflicts also gave us brilliant inventions. The patent records of the United States, England, and Germany indicate that war is a powerful stimulus to invention. One of the most famous examples is the sun lamp. In the winter of 1918, half of all children in Berlin were suffering from rickets—a condition whereby bones become soft and deformed. At the time, the exact cause was not known, although it was associated with poverty. Doctor Kurt Huldschinsky decided to conduct an experiment on his patients. He put them under mercury-quartz lamps which emitted ultraviolet light. As the treatment continued, the bones of his patients were getting stronger. In May 1919, when the sun of summer arrived, he had them sit on the terrace in the sun. The results of his experiment, when published, were greeted with great enthusiasm. Children around Germany were brought before the lights. In Dresden, the child welfare services had the city’s street lights dismantled and taken to hospitals to be used for treating children. Researchers later found that Vitamin D is necessary to build up the bones with calcium and the production of Vitamin D is triggered by ultraviolet light. The undernourishment brought on by WWI produced the knowledge to cure the ailment. Another invention that also owed its success to WWI is Daylight Saving Time (DST). The idea of putting the clocks one hour forward in spring and back in autumn was not new when WWI broke out. Benjamin Franklin had suggested it in a letter to The Journal of Paris in 1784. Candles were wasted in the evenings of summer because the sun set before human beings went to bed and sunshine was wasted at the beginning of the day because the sun rose while they still slept. Similar proposals were made in New Zealand in 1895 and in the UK in 1909, but without concrete results. It was WWI that secured the change. Faced with acute shortages of coal, the German authorities announced that from April 30, 1916, the clocks should move forward from 23:00 to midnight to give an extra hour of daylight in the evenings. What started in Germany as a means to save fuels quickly spread to other countries. Britain began three weeks later on May 21, 1916. Other European countries followed. On March 19, 1918, the US Congress established several time zones and made DST official from March 31. After the war ended on November 11, 1918, DST was abandoned, but the idea had been planted and it eventually returned."
   },
   {
    "n": 49,
@@ -703,7 +706,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raib002'] = {
     "To be burned down.",
     "To be taken apart."
    ],
-   "a": 3
+   "a": 3,
+   "psg": "War is horrible. It is a crime against humanity and utterly ineffective in resolving any kinds of disputes. But we can’t deny that armed conflicts also gave us brilliant inventions. The patent records of the United States, England, and Germany indicate that war is a powerful stimulus to invention. One of the most famous examples is the sun lamp. In the winter of 1918, half of all children in Berlin were suffering from rickets—a condition whereby bones become soft and deformed. At the time, the exact cause was not known, although it was associated with poverty. Doctor Kurt Huldschinsky decided to conduct an experiment on his patients. He put them under mercury-quartz lamps which emitted ultraviolet light. As the treatment continued, the bones of his patients were getting stronger. In May 1919, when the sun of summer arrived, he had them sit on the terrace in the sun. The results of his experiment, when published, were greeted with great enthusiasm. Children around Germany were brought before the lights. In Dresden, the child welfare services had the city’s street lights dismantled and taken to hospitals to be used for treating children. Researchers later found that Vitamin D is necessary to build up the bones with calcium and the production of Vitamin D is triggered by ultraviolet light. The undernourishment brought on by WWI produced the knowledge to cure the ailment. Another invention that also owed its success to WWI is Daylight Saving Time (DST). The idea of putting the clocks one hour forward in spring and back in autumn was not new when WWI broke out. Benjamin Franklin had suggested it in a letter to The Journal of Paris in 1784. Candles were wasted in the evenings of summer because the sun set before human beings went to bed and sunshine was wasted at the beginning of the day because the sun rose while they still slept. Similar proposals were made in New Zealand in 1895 and in the UK in 1909, but without concrete results. It was WWI that secured the change. Faced with acute shortages of coal, the German authorities announced that from April 30, 1916, the clocks should move forward from 23:00 to midnight to give an extra hour of daylight in the evenings. What started in Germany as a means to save fuels quickly spread to other countries. Britain began three weeks later on May 21, 1916. Other European countries followed. On March 19, 1918, the US Congress established several time zones and made DST official from March 31. After the war ended on November 11, 1918, DST was abandoned, but the idea had been planted and it eventually returned."
   },
   {
    "n": 50,
@@ -716,7 +720,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raib002'] = {
     "When DST was first practiced, clocks went forward one hour in spring and summer.",
     "The results of Dr. Kurt’s experiment were challenged by many researchers."
    ],
-   "a": 2
+   "a": 2,
+   "psg": "War is horrible. It is a crime against humanity and utterly ineffective in resolving any kinds of disputes. But we can’t deny that armed conflicts also gave us brilliant inventions. The patent records of the United States, England, and Germany indicate that war is a powerful stimulus to invention. One of the most famous examples is the sun lamp. In the winter of 1918, half of all children in Berlin were suffering from rickets—a condition whereby bones become soft and deformed. At the time, the exact cause was not known, although it was associated with poverty. Doctor Kurt Huldschinsky decided to conduct an experiment on his patients. He put them under mercury-quartz lamps which emitted ultraviolet light. As the treatment continued, the bones of his patients were getting stronger. In May 1919, when the sun of summer arrived, he had them sit on the terrace in the sun. The results of his experiment, when published, were greeted with great enthusiasm. Children around Germany were brought before the lights. In Dresden, the child welfare services had the city’s street lights dismantled and taken to hospitals to be used for treating children. Researchers later found that Vitamin D is necessary to build up the bones with calcium and the production of Vitamin D is triggered by ultraviolet light. The undernourishment brought on by WWI produced the knowledge to cure the ailment. Another invention that also owed its success to WWI is Daylight Saving Time (DST). The idea of putting the clocks one hour forward in spring and back in autumn was not new when WWI broke out. Benjamin Franklin had suggested it in a letter to The Journal of Paris in 1784. Candles were wasted in the evenings of summer because the sun set before human beings went to bed and sunshine was wasted at the beginning of the day because the sun rose while they still slept. Similar proposals were made in New Zealand in 1895 and in the UK in 1909, but without concrete results. It was WWI that secured the change. Faced with acute shortages of coal, the German authorities announced that from April 30, 1916, the clocks should move forward from 23:00 to midnight to give an extra hour of daylight in the evenings. What started in Germany as a means to save fuels quickly spread to other countries. Britain began three weeks later on May 21, 1916. Other European countries followed. On March 19, 1918, the US Congress established several time zones and made DST official from March 31. After the war ended on November 11, 1918, DST was abandoned, but the idea had been planted and it eventually returned."
   }
  ]
 };

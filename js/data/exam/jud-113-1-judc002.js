@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
     "reprobation",
     "recommendation",
     "reparation",
-    "renovation請依下文回答第 41 題至第 45 題Scientists believe they have found help for older people suffering from poor eyesight. The solution is shining a"
+    "renovation"
    ],
    "a": 1,
    "exp": "✅ (B) 「a letter of recommendation」意為推薦信，學生請教授代為撰寫推薦信，符合情境。\n❌ (A) 「reprobation」意為譴責，請教授寫譴責信不合理。\n❌ (C) 「reparation」意為賠償、補償，與向教授請求的文件不符。\n❌ (D) 「renovation」意為整修、翻新，與信件無關。\n📚 出處：英文字彙／名詞語意（letter of recommendation 推薦信）"
@@ -579,76 +579,71 @@ window.APP_EXAM_PAPERS['jud-113-1-judc002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "stock",
+    "dose",
+    "loss",
+    "blow"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/113120_301_0205_41.webp"
+   "psg": "Scientists believe they have found help for older people suffering from poor eyesight. The solution is shining a special red light in the eyes for three minutes. Doctors say a three-minute daily 41 of the special red light for two weeks could help improve age-related vision problems. The study was 42 out by a team from University College London. Researchers conducted tests on 24 men and women aged between 28 and 72. They said some cells that help us 43 light had deteriorated in the older people. Doctors say their red light improved the 44 of these people to detect different colors, particularly blue. The vision of these older people improved by as much as 22 percent. The research team is now looking for a 45 partner to produce the special red light with the right wavelength and reliable quality. Doctor Jeffrey, the co-author of the study, said that the populations are aging rapidly and people should get ready for this."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "printed",
+    "dealt",
+    "run",
+    "carried"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/113120_301_0205_42.webp"
+   "psg": "Scientists believe they have found help for older people suffering from poor eyesight. The solution is shining a special red light in the eyes for three minutes. Doctors say a three-minute daily 41 of the special red light for two weeks could help improve age-related vision problems. The study was 42 out by a team from University College London. Researchers conducted tests on 24 men and women aged between 28 and 72. They said some cells that help us 43 light had deteriorated in the older people. Doctors say their red light improved the 44 of these people to detect different colors, particularly blue. The vision of these older people improved by as much as 22 percent. The research team is now looking for a 45 partner to produce the special red light with the right wavelength and reliable quality. Doctor Jeffrey, the co-author of the study, said that the populations are aging rapidly and people should get ready for this."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "process",
+    "processing",
+    "processed",
+    "processes"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/113120_301_0205_43.webp"
+   "psg": "Scientists believe they have found help for older people suffering from poor eyesight. The solution is shining a special red light in the eyes for three minutes. Doctors say a three-minute daily 41 of the special red light for two weeks could help improve age-related vision problems. The study was 42 out by a team from University College London. Researchers conducted tests on 24 men and women aged between 28 and 72. They said some cells that help us 43 light had deteriorated in the older people. Doctors say their red light improved the 44 of these people to detect different colors, particularly blue. The vision of these older people improved by as much as 22 percent. The research team is now looking for a 45 partner to produce the special red light with the right wavelength and reliable quality. Doctor Jeffrey, the co-author of the study, said that the populations are aging rapidly and people should get ready for this."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "cause",
+    "interest",
+    "ability",
+    "service"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/113120_301_0205_44.webp"
+   "psg": "Scientists believe they have found help for older people suffering from poor eyesight. The solution is shining a special red light in the eyes for three minutes. Doctors say a three-minute daily 41 of the special red light for two weeks could help improve age-related vision problems. The study was 42 out by a team from University College London. Researchers conducted tests on 24 men and women aged between 28 and 72. They said some cells that help us 43 light had deteriorated in the older people. Doctors say their red light improved the 44 of these people to detect different colors, particularly blue. The vision of these older people improved by as much as 22 percent. The research team is now looking for a 45 partner to produce the special red light with the right wavelength and reliable quality. Doctor Jeffrey, the co-author of the study, said that the populations are aging rapidly and people should get ready for this."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "political",
+    "numerous",
+    "agricultural",
+    "commercial"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/113120_301_0205_45.webp"
+   "psg": "Scientists believe they have found help for older people suffering from poor eyesight. The solution is shining a special red light in the eyes for three minutes. Doctors say a three-minute daily 41 of the special red light for two weeks could help improve age-related vision problems. The study was 42 out by a team from University College London. Researchers conducted tests on 24 men and women aged between 28 and 72. They said some cells that help us 43 light had deteriorated in the older people. Doctors say their red light improved the 44 of these people to detect different colors, particularly blue. The vision of these older people improved by as much as 22 percent. The research team is now looking for a 45 partner to produce the special red light with the right wavelength and reliable quality. Doctor Jeffrey, the co-author of the study, said that the populations are aging rapidly and people should get ready for this."
   },
   {
    "n": 46,

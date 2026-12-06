@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['pol-112-1-c015'] = {
     "Illegal entry",
     "homicide investigation",
     "fishing supervision",
-    "Maritime navigation請依下文回答第 41 題至第 45 題Like the Navy, the US Coast Guard has mission commitments that span the globe. Its newest cutter classes deliver"
+    "Maritime navigation"
    ],
    "a": 0,
    "exp": "✅ (A) 獲救者被帶到鄰近港口後「依程序移交羈押（transferred to custody）」，代表他們不是單純的海難乘客，而是涉及違法入境；可見海巡的職責之一是查緝非法入境（偷渡）。\n❌ (B) 句中沒有死亡或命案的線索，談不上凶殺案偵辦。\n❌ (C) 漁業監管針對漁船作業與漁獲，被救起者若屬漁業違規，通常裁罰船舶而非將人移送羈押。\n❌ (D) 海上航行本身是任務手段，不是這段敘述所指的執法職責。\n📚 出處：閱讀推論；custody（羈押、拘留）與 illegal entry（非法入境）。"
@@ -579,81 +579,76 @@ window.APP_EXAM_PAPERS['pol-112-1-c015'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Furthermore",
+    "But",
+    "Hence",
+    "So"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/112070_604_0210_41.webp",
-   "exp": "✅ (B) 前句說新一代巡防艦性能大幅提升、有助執行海外任務，空格後卻說海岸防衛隊不像海軍那樣擁有海外基地網與輔助艦隊，前後是明顯的轉折關係，故用 But。\n❌ (A) Furthermore 表遞進補充，但後句並非再加一項優點，而是潑冷水。\n❌ (C) Hence 表因果結果，缺乏基地網不是能力提升造成的結果。\n❌ (D) So 同樣表結果，且語氣口語，與此處的對比關係不符。\n📚 出處：轉折連接詞 but / furthermore / hence / so 之辨析。"
+   "exp": "✅ (B) 前句說新一代巡防艦性能大幅提升、有助執行海外任務，空格後卻說海岸防衛隊不像海軍那樣擁有海外基地網與輔助艦隊，前後是明顯的轉折關係，故用 But。\n❌ (A) Furthermore 表遞進補充，但後句並非再加一項優點，而是潑冷水。\n❌ (C) Hence 表因果結果，缺乏基地網不是能力提升造成的結果。\n❌ (D) So 同樣表結果，且語氣口語，與此處的對比關係不符。\n📚 出處：轉折連接詞 but / furthermore / hence / so 之辨析。",
+   "psg": "Like the Navy, the US Coast Guard has mission commitments that span the globe. Its newest cutter classes deliver greatly improved capability, which should translate to a commensurate leap in the Coast Guard’s ability to fulfill overseas missions. 41 , unlike the Navy, the Coast Guard lacks the robust network of overseas bases and fleet of auxiliary ships to support forward-deployed forces. Cutters also tend to operate independently rather than in groups, and so often they must rely solely on 42 is on board when something goes wrong. For the Coast Guard to fulfill the increasing demand for presence around the world and fully realize the potential of its modernized fleet, the current expeditionary logistics model needs to evolve. Cutters must be better equipped to sustain themselves 43 , and they need more efficient means of in-theater logistics support to contend with the myriad challenges that otherwise will inhibit their operational readiness. From its modest start as “a few armed vessels judiciously stationed at the entrances of our ports,” the Coast Guard 44 a multilayered “trident of forces” with a global range of maritime security, law enforcement, and humanitarian assistance missions. From 2020 to the present, most of the major cutter fleet has deployed from the Atlantic and Pacific coasts to patrol the main narcotrafficking corridors off South and Central America. National security cutters (NSCs) also plied the Bering, Mediterranean, and Black Seas, 45 Oceania and the western Pacific (including two highly publicized transits through the Taiwan Strait)."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "what",
+    "that",
+    "which",
+    "how"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/112070_604_0210_42.webp",
-   "exp": "✅ (A) rely solely on 後面需要一個名詞性成分，而空格後的 is on board 缺少主詞，需用複合關係代名詞 what（＝the thing that）自行帶出先行詞，構成名詞子句「船上所擁有的東西」。\n❌ (B) that 引導名詞子句時後面須為完整句，且不能自帶先行詞；作關係代名詞則前面須有先行詞，本句沒有。\n❌ (C) which 作關係代名詞同樣需要先行詞，介系詞 on 後直接接 which 也須有名詞可修飾。\n❌ (D) how 引導的是「方式」子句，且 how is on board 不成句。\n📚 出處：複合關係代名詞 what＝the thing(s) that。"
+   "exp": "✅ (A) rely solely on 後面需要一個名詞性成分，而空格後的 is on board 缺少主詞，需用複合關係代名詞 what（＝the thing that）自行帶出先行詞，構成名詞子句「船上所擁有的東西」。\n❌ (B) that 引導名詞子句時後面須為完整句，且不能自帶先行詞；作關係代名詞則前面須有先行詞，本句沒有。\n❌ (C) which 作關係代名詞同樣需要先行詞，介系詞 on 後直接接 which 也須有名詞可修飾。\n❌ (D) how 引導的是「方式」子句，且 how is on board 不成句。\n📚 出處：複合關係代名詞 what＝the thing(s) that。",
+   "psg": "Like the Navy, the US Coast Guard has mission commitments that span the globe. Its newest cutter classes deliver greatly improved capability, which should translate to a commensurate leap in the Coast Guard’s ability to fulfill overseas missions. 41 , unlike the Navy, the Coast Guard lacks the robust network of overseas bases and fleet of auxiliary ships to support forward-deployed forces. Cutters also tend to operate independently rather than in groups, and so often they must rely solely on 42 is on board when something goes wrong. For the Coast Guard to fulfill the increasing demand for presence around the world and fully realize the potential of its modernized fleet, the current expeditionary logistics model needs to evolve. Cutters must be better equipped to sustain themselves 43 , and they need more efficient means of in-theater logistics support to contend with the myriad challenges that otherwise will inhibit their operational readiness. From its modest start as “a few armed vessels judiciously stationed at the entrances of our ports,” the Coast Guard 44 a multilayered “trident of forces” with a global range of maritime security, law enforcement, and humanitarian assistance missions. From 2020 to the present, most of the major cutter fleet has deployed from the Atlantic and Pacific coasts to patrol the main narcotrafficking corridors off South and Central America. National security cutters (NSCs) also plied the Bering, Mediterranean, and Black Seas, 45 Oceania and the western Pacific (including two highly publicized transits through the Taiwan Strait)."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "while deploying",
+    "while deployed",
+    "while employing",
+    "while employed"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/112070_604_0210_43.webp",
-   "exp": "✅ (B) 這是由 while they are deployed 省略主詞與 be 動詞而成的分詞構句；cutters 是「被派遣」的一方，須用過去分詞 deployed 表被動，意為「在派遣執勤期間」。\n❌ (A) while deploying 表主動派遣他者，主詞變成執行派遣的一方，與船艦身分不符。\n❌ (C) while employing 指「在僱用／運用（某物）時」，主動語態且語意偏離。\n❌ (D) while employed 意為「在受僱期間」，用於人員而非艦艇部署。\n📚 出處：分詞構句之省略（while + 過去分詞表被動）；deploy（部署）。"
+   "exp": "✅ (B) 這是由 while they are deployed 省略主詞與 be 動詞而成的分詞構句；cutters 是「被派遣」的一方，須用過去分詞 deployed 表被動，意為「在派遣執勤期間」。\n❌ (A) while deploying 表主動派遣他者，主詞變成執行派遣的一方，與船艦身分不符。\n❌ (C) while employing 指「在僱用／運用（某物）時」，主動語態且語意偏離。\n❌ (D) while employed 意為「在受僱期間」，用於人員而非艦艇部署。\n📚 出處：分詞構句之省略（while + 過去分詞表被動）；deploy（部署）。",
+   "psg": "Like the Navy, the US Coast Guard has mission commitments that span the globe. Its newest cutter classes deliver greatly improved capability, which should translate to a commensurate leap in the Coast Guard’s ability to fulfill overseas missions. 41 , unlike the Navy, the Coast Guard lacks the robust network of overseas bases and fleet of auxiliary ships to support forward-deployed forces. Cutters also tend to operate independently rather than in groups, and so often they must rely solely on 42 is on board when something goes wrong. For the Coast Guard to fulfill the increasing demand for presence around the world and fully realize the potential of its modernized fleet, the current expeditionary logistics model needs to evolve. Cutters must be better equipped to sustain themselves 43 , and they need more efficient means of in-theater logistics support to contend with the myriad challenges that otherwise will inhibit their operational readiness. From its modest start as “a few armed vessels judiciously stationed at the entrances of our ports,” the Coast Guard 44 a multilayered “trident of forces” with a global range of maritime security, law enforcement, and humanitarian assistance missions. From 2020 to the present, most of the major cutter fleet has deployed from the Atlantic and Pacific coasts to patrol the main narcotrafficking corridors off South and Central America. National security cutters (NSCs) also plied the Bering, Mediterranean, and Black Seas, 45 Oceania and the western Pacific (including two highly publicized transits through the Taiwan Strait)."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "revolved to",
+    "has revolved to",
+    "dissolved into",
+    "has evolved into"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/112070_604_0210_44.webp",
-   "exp": "✅ (D) evolve into 指「演變成」，配合句首 From its modest start（從最初的規模）到 From 2020 to the present 的時間跨度，須用現在完成式 has evolved into，表示由過去持續發展至今的結果。\n❌ (A) revolved to 時態為過去式且 revolve 意為「旋轉、環繞」，語意與時態皆不合。\n❌ (B) has revolved to 時態雖對，但 revolve 不表示「演變成」，且慣用搭配是 revolve around。\n❌ (C) dissolved into 意為「溶解、瓦解為」，帶有崩解意味，與規模壯大的敘述相反。\n📚 出處：動詞搭配 evolve into；現在完成式表由過去延續至今。"
+   "exp": "✅ (D) evolve into 指「演變成」，配合句首 From its modest start（從最初的規模）到 From 2020 to the present 的時間跨度，須用現在完成式 has evolved into，表示由過去持續發展至今的結果。\n❌ (A) revolved to 時態為過去式且 revolve 意為「旋轉、環繞」，語意與時態皆不合。\n❌ (B) has revolved to 時態雖對，但 revolve 不表示「演變成」，且慣用搭配是 revolve around。\n❌ (C) dissolved into 意為「溶解、瓦解為」，帶有崩解意味，與規模壯大的敘述相反。\n📚 出處：動詞搭配 evolve into；現在完成式表由過去延續至今。",
+   "psg": "Like the Navy, the US Coast Guard has mission commitments that span the globe. Its newest cutter classes deliver greatly improved capability, which should translate to a commensurate leap in the Coast Guard’s ability to fulfill overseas missions. 41 , unlike the Navy, the Coast Guard lacks the robust network of overseas bases and fleet of auxiliary ships to support forward-deployed forces. Cutters also tend to operate independently rather than in groups, and so often they must rely solely on 42 is on board when something goes wrong. For the Coast Guard to fulfill the increasing demand for presence around the world and fully realize the potential of its modernized fleet, the current expeditionary logistics model needs to evolve. Cutters must be better equipped to sustain themselves 43 , and they need more efficient means of in-theater logistics support to contend with the myriad challenges that otherwise will inhibit their operational readiness. From its modest start as “a few armed vessels judiciously stationed at the entrances of our ports,” the Coast Guard 44 a multilayered “trident of forces” with a global range of maritime security, law enforcement, and humanitarian assistance missions. From 2020 to the present, most of the major cutter fleet has deployed from the Atlantic and Pacific coasts to patrol the main narcotrafficking corridors off South and Central America. National security cutters (NSCs) also plied the Bering, Mediterranean, and Black Seas, 45 Oceania and the western Pacific (including two highly publicized transits through the Taiwan Strait)."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "both",
+    "but",
+    "as well as",
+    "as well"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/112070_604_0210_45.webp",
-   "exp": "✅ (C) 空格連接前面的白令海、地中海、黑海與後面的大洋洲、西太平洋兩組地點，需要表「以及」的連接詞組，as well as 正可並列名詞，意為「還有」。\n❌ (A) both 須與 and 成對使用（both A and B），此處沒有 and。\n❌ (B) but 表轉折，前後同為航行海域，無對比可言。\n❌ (D) as well 只能置於句尾作副詞（＝too），不能用來連接兩個名詞。\n📚 出處：連接用法 as well as vs. as well；both...and 配對。"
+   "exp": "✅ (C) 空格連接前面的白令海、地中海、黑海與後面的大洋洲、西太平洋兩組地點，需要表「以及」的連接詞組，as well as 正可並列名詞，意為「還有」。\n❌ (A) both 須與 and 成對使用（both A and B），此處沒有 and。\n❌ (B) but 表轉折，前後同為航行海域，無對比可言。\n❌ (D) as well 只能置於句尾作副詞（＝too），不能用來連接兩個名詞。\n📚 出處：連接用法 as well as vs. as well；both...and 配對。",
+   "psg": "Like the Navy, the US Coast Guard has mission commitments that span the globe. Its newest cutter classes deliver greatly improved capability, which should translate to a commensurate leap in the Coast Guard’s ability to fulfill overseas missions. 41 , unlike the Navy, the Coast Guard lacks the robust network of overseas bases and fleet of auxiliary ships to support forward-deployed forces. Cutters also tend to operate independently rather than in groups, and so often they must rely solely on 42 is on board when something goes wrong. For the Coast Guard to fulfill the increasing demand for presence around the world and fully realize the potential of its modernized fleet, the current expeditionary logistics model needs to evolve. Cutters must be better equipped to sustain themselves 43 , and they need more efficient means of in-theater logistics support to contend with the myriad challenges that otherwise will inhibit their operational readiness. From its modest start as “a few armed vessels judiciously stationed at the entrances of our ports,” the Coast Guard 44 a multilayered “trident of forces” with a global range of maritime security, law enforcement, and humanitarian assistance missions. From 2020 to the present, most of the major cutter fleet has deployed from the Atlantic and Pacific coasts to patrol the main narcotrafficking corridors off South and Central America. National security cutters (NSCs) also plied the Bering, Mediterranean, and Black Seas, 45 Oceania and the western Pacific (including two highly publicized transits through the Taiwan Strait)."
   },
   {
    "n": 46,

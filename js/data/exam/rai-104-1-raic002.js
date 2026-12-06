@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raic002'] = {
     "nature",
     "mountain",
     "lightning",
-    "sunshineLook at your street outside your window. Is it wide? Is it narrow? Read about other streets. Then ＿＿＿ 39 if youranswer is the same.One street is very wide. It is in Argentina. It is the main street of Buenos Aires. It is ＿＿＿ 40 ＿＿＿ 9 de Julio Avenue.(Argentina’s birthday is on July 9, 1816.) How wide is this street? It has twelve lanes! It is over 360 feet wide!One street is very narrow. It is in Germany. It is in the city of Reutlingen. Its name is Spreuerhof Street. It41 ＿＿＿ in 1727. ＿＿＿ 42 a car nor a bike can go down it. Two people can’t walk ＿＿＿ 43 ＿＿＿ at the same time. Somepeople have to turn sideways. Its widest part is twenty inches. Its narrowest part is just twelve inches!"
+    "sunshine"
    ],
    "a": 2,
    "exp": "✅ (C) 「thunder and lightning」指雷聲與閃電，與前文天色轉暗、接著下大雨的天氣變化相符。\n❌ (A) 「nature」意為自然界，並非這場雷雨中的具體天氣現象。\n❌ (B) 「mountain」是山，無法描述持續不到十五分鐘的天氣變化。\n❌ (D) 「sunshine」是陽光，缺乏與此處雷雨情境相應的線索。\n📚 出處：英語天氣詞彙－雷聲與閃電的搭配"
@@ -547,81 +547,76 @@ window.APP_EXAM_PAPERS['rai-104-1-raic002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "walk",
+    "see",
+    "dive",
+    "seem"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104070_901_0206_39.webp",
-   "exp": "✅ (B) 「see if」表示「看看是否……」。作者先問窗外的街道寬不寬，再請讀者讀完其他例子，看看自己的答案是否相同。\n❌ (A) 「walk」指走路，無法表達核對答案。\n❌ (C) 「dive」指潛水，與閱讀後作比較的動作無關。\n❌ (D) 「seem」意為似乎，此處需要能引導讀者確認答案的動詞。\n📚 出處：英語克漏字－「see if」引導間接問句"
+   "exp": "✅ (B) 「see if」表示「看看是否……」。作者先問窗外的街道寬不寬，再請讀者讀完其他例子，看看自己的答案是否相同。\n❌ (A) 「walk」指走路，無法表達核對答案。\n❌ (C) 「dive」指潛水，與閱讀後作比較的動作無關。\n❌ (D) 「seem」意為似乎，此處需要能引導讀者確認答案的動詞。\n📚 出處：英語克漏字－「see if」引導間接問句",
+   "psg": "Look at your street outside your window. Is it wide? Is it narrow? Read about other streets. Then 39 if your answer is the same. One street is very wide. It is in Argentina. It is the main street of Buenos Aires. It is 40 9 de Julio Avenue. (Argentina’s birthday is on July 9, 1816.) How wide is this street? It has twelve lanes! It is over 360 feet wide! One street is very narrow. It is in Germany. It is in the city of Reutlingen. Its name is Spreuerhof Street. It 41 in 1727. 42 a car nor a bike can go down it. Two people can’t walk 43 at the same time. Some people have to turn sideways. Its widest part is twenty inches. Its narrowest part is just twelve inches!"
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "painted",
+    "called",
+    "seen",
+    "lied"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104070_901_0206_40.webp",
-   "exp": "✅ (B) 「It is called」意為「它的名稱是……」，後面接街名。街道是被命名的對象，因此用被動語態。\n❌ (A) 「painted」表示被漆上顏色，文中正在介紹街名。\n❌ (C) 「seen」表示被看見，後接街名無法表達命名關係。\n❌ (D) 「lied」是說謊的過去式或過去分詞，與街道名稱無關。\n📚 出處：英語被動語態－「be called＋名稱」"
+   "exp": "✅ (B) 「It is called」意為「它的名稱是……」，後面接街名。街道是被命名的對象，因此用被動語態。\n❌ (A) 「painted」表示被漆上顏色，文中正在介紹街名。\n❌ (C) 「seen」表示被看見，後接街名無法表達命名關係。\n❌ (D) 「lied」是說謊的過去式或過去分詞，與街道名稱無關。\n📚 出處：英語被動語態－「be called＋名稱」",
+   "psg": "Look at your street outside your window. Is it wide? Is it narrow? Read about other streets. Then 39 if your answer is the same. One street is very wide. It is in Argentina. It is the main street of Buenos Aires. It is 40 9 de Julio Avenue. (Argentina’s birthday is on July 9, 1816.) How wide is this street? It has twelve lanes! It is over 360 feet wide! One street is very narrow. It is in Germany. It is in the city of Reutlingen. Its name is Spreuerhof Street. It 41 in 1727. 42 a car nor a bike can go down it. Two people can’t walk 43 at the same time. Some people have to turn sideways. Its widest part is twenty inches. Its narrowest part is just twelve inches!"
   },
   {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "came",
+    "was ruined",
+    "was built",
+    "flew"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104070_901_0206_41.webp",
-   "exp": "✅ (C) 「in 1727」標出過去的年份，主詞是由人建造的街道，因此用過去式被動語態「was built」，意為「建於1727年」。\n❌ (A) 「came」意為來到，無法交代街道的建造年份。\n❌ (B) 「was ruined」意為遭到毀壞，文中沒有街道受毀的線索。\n❌ (D) 「flew」意為飛行，無法描述街道的歷史。\n📚 出處：英語過去式被動語態－「was／were＋過去分詞」"
+   "exp": "✅ (C) 「in 1727」標出過去的年份，主詞是由人建造的街道，因此用過去式被動語態「was built」，意為「建於1727年」。\n❌ (A) 「came」意為來到，無法交代街道的建造年份。\n❌ (B) 「was ruined」意為遭到毀壞，文中沒有街道受毀的線索。\n❌ (D) 「flew」意為飛行，無法描述街道的歷史。\n📚 出處：英語過去式被動語態－「was／were＋過去分詞」",
+   "psg": "Look at your street outside your window. Is it wide? Is it narrow? Read about other streets. Then 39 if your answer is the same. One street is very wide. It is in Argentina. It is the main street of Buenos Aires. It is 40 9 de Julio Avenue. (Argentina’s birthday is on July 9, 1816.) How wide is this street? It has twelve lanes! It is over 360 feet wide! One street is very narrow. It is in Germany. It is in the city of Reutlingen. Its name is Spreuerhof Street. It 41 in 1727. 42 a car nor a bike can go down it. Two people can’t walk 43 at the same time. Some people have to turn sideways. Its widest part is twenty inches. Its narrowest part is just twelve inches!"
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Both",
+    "Not only",
+    "Either",
+    "Neither"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/104070_901_0206_42.webp",
-   "exp": "✅ (D) 「neither A nor B」表示「A和B都不」。街道很窄，汽車和自行車都無法通過，正好呼應後面的「nor」。\n❌ (A) 「both」與「and」搭配，表示兩者皆是。\n❌ (B) 「not only」通常接「but also」，表示「不但……而且……」。\n❌ (C) 「either」與「or」搭配，表示兩者之中任一。\n📚 出處：英語相關連接詞－「neither…nor…」"
+   "exp": "✅ (D) 「neither A nor B」表示「A和B都不」。街道很窄，汽車和自行車都無法通過，正好呼應後面的「nor」。\n❌ (A) 「both」與「and」搭配，表示兩者皆是。\n❌ (B) 「not only」通常接「but also」，表示「不但……而且……」。\n❌ (C) 「either」與「or」搭配，表示兩者之中任一。\n📚 出處：英語相關連接詞－「neither…nor…」",
+   "psg": "Look at your street outside your window. Is it wide? Is it narrow? Read about other streets. Then 39 if your answer is the same. One street is very wide. It is in Argentina. It is the main street of Buenos Aires. It is 40 9 de Julio Avenue. (Argentina’s birthday is on July 9, 1816.) How wide is this street? It has twelve lanes! It is over 360 feet wide! One street is very narrow. It is in Germany. It is in the city of Reutlingen. Its name is Spreuerhof Street. It 41 in 1727. 42 a car nor a bike can go down it. Two people can’t walk 43 at the same time. Some people have to turn sideways. Its widest part is twenty inches. Its narrowest part is just twelve inches!"
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "abreast",
+    "abroad",
+    "against",
+    "afterwards"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104070_901_0206_43.webp",
-   "exp": "✅ (A) 「walk abreast」意為並肩行走。下句說有些人通過時還得側身，可見街道窄到容不下兩人並排。\n❌ (B) 「abroad」意為在國外或到國外，與並排所需的寬度無關。\n❌ (C) 「against」意為對抗或靠著，此處也缺少它所需的受詞。\n❌ (D) 「afterwards」意為後來，不能說明兩人的相對位置。\n📚 出處：英語方位副詞－「abreast」與並排行進"
+   "exp": "✅ (A) 「walk abreast」意為並肩行走。下句說有些人通過時還得側身，可見街道窄到容不下兩人並排。\n❌ (B) 「abroad」意為在國外或到國外，與並排所需的寬度無關。\n❌ (C) 「against」意為對抗或靠著，此處也缺少它所需的受詞。\n❌ (D) 「afterwards」意為後來，不能說明兩人的相對位置。\n📚 出處：英語方位副詞－「abreast」與並排行進",
+   "psg": "Look at your street outside your window. Is it wide? Is it narrow? Read about other streets. Then 39 if your answer is the same. One street is very wide. It is in Argentina. It is the main street of Buenos Aires. It is 40 9 de Julio Avenue. (Argentina’s birthday is on July 9, 1816.) How wide is this street? It has twelve lanes! It is over 360 feet wide! One street is very narrow. It is in Germany. It is in the city of Reutlingen. Its name is Spreuerhof Street. It 41 in 1727. 42 a car nor a bike can go down it. Two people can’t walk 43 at the same time. Some people have to turn sideways. Its widest part is twenty inches. Its narrowest part is just twelve inches!"
   },
   {
    "n": 44,
@@ -646,7 +641,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raic002'] = {
     "what is time",
     "when is it",
     "what time it is",
-    "when is the timeWhat is acceptable at home doesn’t necessarily apply in other countries. Here are four distinctive customs for you touse as a passport to new experiences and friendships.(1) Be careful when presenting flowers to a friend or business associate in Russia. Yellow flowers signify deceit or a"
+    "when is the time"
    ],
    "a": 2,
    "exp": "✅ (C) 詢問現在幾點用「what time」。放在「Can you tell me」後成為間接問句，須採主詞在動詞前的語序「what time it is」。\n❌ (A) 「what is time」問的是時間的定義，無法詢問鐘點。\n❌ (B) 「when is it」採直接問句語序，通常用來問某事何時發生。\n❌ (D) 「when is the time」既未採間接問句語序，也不是詢問當下鐘點的慣用說法。\n📚 出處：英語名詞子句－間接問句的語序"
@@ -663,7 +658,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic002'] = {
     "Venezuela."
    ],
    "a": 3,
-   "exp": "✅ (D) 文中說，在委內瑞拉受邀到家中用餐，建議比約定時間晚到十至十五分鐘；準時或提早抵達可能被視為太心急。\n❌ (A) 玻利維亞段落談的是適合開口談生意的時機。\n❌ (B) 俄羅斯段落提醒訪客留意送花的種類與顏色。\n❌ (C) 土耳其段落說明商務餐敘由誰付帳。\n📚 出處：英語閱讀理解－依赴宴時間定位段落細節"
+   "exp": "✅ (D) 文中說，在委內瑞拉受邀到家中用餐，建議比約定時間晚到十至十五分鐘；準時或提早抵達可能被視為太心急。\n❌ (A) 玻利維亞段落談的是適合開口談生意的時機。\n❌ (B) 俄羅斯段落提醒訪客留意送花的種類與顏色。\n❌ (C) 土耳其段落說明商務餐敘由誰付帳。\n📚 出處：英語閱讀理解－依赴宴時間定位段落細節",
+   "psg": "What is acceptable at home doesn’t necessarily apply in other countries. Here are four distinctive customs for you to use as a passport to new experiences and friendships. (1) Be careful when presenting flowers to a friend or business associate in Russia. Yellow flowers signify deceit or a relationship break-up. Skip red carnations, too. Traditionally, red carnations are placed on the graves of the dead, or are offered to surviving war veterans. (2) Who needs a watch? Here’s one place where being early or on time is viewed as being rude. In Venezuela if you are invited over to someone’s home for a meal, it’s recommended that you arrive 10 to 15 minutes later than the requested time. Early or punctual guests are viewed as being too eager, even greedy. (3) In Bolivia, it’s rude to discuss business during a social occasion such as a wedding, or a dinner party. The dining experience is meant to enrich personal relationships, not to make deals. If you’re attending a business lunch or dinner, wait until your host brings up the subject of work before diving into the topic. Your Bolivian counterpart will want to chat about family before tackling business issues. (4) When doing business in Turkey, it’s the custom for your host to pay for your meal. Requests to split the bill will be viewed as a polite gesture, but won’t be accepted. If you would like to pay your fair share, Turks recommend inviting your host to a follow-up meal. At that time, you can reciprocate and extend the same courtesies that were offered to you."
   },
   {
    "n": 47,
@@ -677,7 +673,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic002'] = {
     "Don’t send your business associates yellow flowers."
    ],
    "a": 2,
-   "exp": "✅ (C) 文中說土耳其商務餐敘由主人付帳。客人提出分帳雖被視為有禮，主人仍會婉拒；客人可另約一餐回請。\n❌ (A) 避免在婚禮談生意，是文中介紹的玻利維亞習俗。\n❌ (B) 土耳其段落沒有提出會議到場時間的要求。\n❌ (D) 黃花的象徵意義出現在俄羅斯段落。\n📚 出處：英語閱讀理解－土耳其商務餐敘的付帳細節"
+   "exp": "✅ (C) 文中說土耳其商務餐敘由主人付帳。客人提出分帳雖被視為有禮，主人仍會婉拒；客人可另約一餐回請。\n❌ (A) 避免在婚禮談生意，是文中介紹的玻利維亞習俗。\n❌ (B) 土耳其段落沒有提出會議到場時間的要求。\n❌ (D) 黃花的象徵意義出現在俄羅斯段落。\n📚 出處：英語閱讀理解－土耳其商務餐敘的付帳細節",
+   "psg": "What is acceptable at home doesn’t necessarily apply in other countries. Here are four distinctive customs for you to use as a passport to new experiences and friendships. (1) Be careful when presenting flowers to a friend or business associate in Russia. Yellow flowers signify deceit or a relationship break-up. Skip red carnations, too. Traditionally, red carnations are placed on the graves of the dead, or are offered to surviving war veterans. (2) Who needs a watch? Here’s one place where being early or on time is viewed as being rude. In Venezuela if you are invited over to someone’s home for a meal, it’s recommended that you arrive 10 to 15 minutes later than the requested time. Early or punctual guests are viewed as being too eager, even greedy. (3) In Bolivia, it’s rude to discuss business during a social occasion such as a wedding, or a dinner party. The dining experience is meant to enrich personal relationships, not to make deals. If you’re attending a business lunch or dinner, wait until your host brings up the subject of work before diving into the topic. Your Bolivian counterpart will want to chat about family before tackling business issues. (4) When doing business in Turkey, it’s the custom for your host to pay for your meal. Requests to split the bill will be viewed as a polite gesture, but won’t be accepted. If you would like to pay your fair share, Turks recommend inviting your host to a follow-up meal. At that time, you can reciprocate and extend the same courtesies that were offered to you."
   },
   {
    "n": 48,
@@ -691,7 +688,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic002'] = {
     "Bolivian hosts welcome their guests to share the meal expenses."
    ],
    "a": 2,
-   "exp": "✅ (C) 首段指出，在自己國家合宜的行為，到了別國可能有不同解讀；下文用送花、赴宴、談生意與付帳加以說明。\n❌ (A) 文中提醒在俄羅斯送朋友花時應避開紅色康乃馨。\n❌ (B) 文中建議在委內瑞拉受邀到家中用餐時稍晚抵達。\n❌ (D) 玻利維亞段落談餐桌話題，沒有說主人歡迎賓客分攤餐費。\n📚 出處：英語閱讀理解－辨認首段主旨與核對細節"
+   "exp": "✅ (C) 首段指出，在自己國家合宜的行為，到了別國可能有不同解讀；下文用送花、赴宴、談生意與付帳加以說明。\n❌ (A) 文中提醒在俄羅斯送朋友花時應避開紅色康乃馨。\n❌ (B) 文中建議在委內瑞拉受邀到家中用餐時稍晚抵達。\n❌ (D) 玻利維亞段落談餐桌話題，沒有說主人歡迎賓客分攤餐費。\n📚 出處：英語閱讀理解－辨認首段主旨與核對細節",
+   "psg": "What is acceptable at home doesn’t necessarily apply in other countries. Here are four distinctive customs for you to use as a passport to new experiences and friendships. (1) Be careful when presenting flowers to a friend or business associate in Russia. Yellow flowers signify deceit or a relationship break-up. Skip red carnations, too. Traditionally, red carnations are placed on the graves of the dead, or are offered to surviving war veterans. (2) Who needs a watch? Here’s one place where being early or on time is viewed as being rude. In Venezuela if you are invited over to someone’s home for a meal, it’s recommended that you arrive 10 to 15 minutes later than the requested time. Early or punctual guests are viewed as being too eager, even greedy. (3) In Bolivia, it’s rude to discuss business during a social occasion such as a wedding, or a dinner party. The dining experience is meant to enrich personal relationships, not to make deals. If you’re attending a business lunch or dinner, wait until your host brings up the subject of work before diving into the topic. Your Bolivian counterpart will want to chat about family before tackling business issues. (4) When doing business in Turkey, it’s the custom for your host to pay for your meal. Requests to split the bill will be viewed as a polite gesture, but won’t be accepted. If you would like to pay your fair share, Turks recommend inviting your host to a follow-up meal. At that time, you can reciprocate and extend the same courtesies that were offered to you."
   },
   {
    "n": 49,
@@ -705,7 +703,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic002'] = {
     "Remember."
    ],
    "a": 0,
-   "exp": "✅ (A) 前文說主人先請客，客人可在下一餐回請。由此可知「reciprocate」意為回報，最接近「return」在「return a favor」中的意思。\n❌ (B) 「request」意為請求，未表達回報款待。\n❌ (C) 「refuse」意為拒絕，與另約一餐回請的行動不合。\n❌ (D) 「remember」意為記得，沒有以行動回禮之意。\n📚 出處：英語閱讀詞義推論－從回請情境判讀「reciprocate」"
+   "exp": "✅ (A) 前文說主人先請客，客人可在下一餐回請。由此可知「reciprocate」意為回報，最接近「return」在「return a favor」中的意思。\n❌ (B) 「request」意為請求，未表達回報款待。\n❌ (C) 「refuse」意為拒絕，與另約一餐回請的行動不合。\n❌ (D) 「remember」意為記得，沒有以行動回禮之意。\n📚 出處：英語閱讀詞義推論－從回請情境判讀「reciprocate」",
+   "psg": "What is acceptable at home doesn’t necessarily apply in other countries. Here are four distinctive customs for you to use as a passport to new experiences and friendships. (1) Be careful when presenting flowers to a friend or business associate in Russia. Yellow flowers signify deceit or a relationship break-up. Skip red carnations, too. Traditionally, red carnations are placed on the graves of the dead, or are offered to surviving war veterans. (2) Who needs a watch? Here’s one place where being early or on time is viewed as being rude. In Venezuela if you are invited over to someone’s home for a meal, it’s recommended that you arrive 10 to 15 minutes later than the requested time. Early or punctual guests are viewed as being too eager, even greedy. (3) In Bolivia, it’s rude to discuss business during a social occasion such as a wedding, or a dinner party. The dining experience is meant to enrich personal relationships, not to make deals. If you’re attending a business lunch or dinner, wait until your host brings up the subject of work before diving into the topic. Your Bolivian counterpart will want to chat about family before tackling business issues. (4) When doing business in Turkey, it’s the custom for your host to pay for your meal. Requests to split the bill will be viewed as a polite gesture, but won’t be accepted. If you would like to pay your fair share, Turks recommend inviting your host to a follow-up meal. At that time, you can reciprocate and extend the same courtesies that were offered to you."
   },
   {
    "n": 50,
@@ -719,7 +718,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic002'] = {
     "“One man’s trash is another man’s treasure.”"
    ],
    "a": 1,
-   "exp": "✅ (B) 「When in Rome, do as the Romans」意為入境隨俗，能涵蓋全文四個例子：到不同國家，應先了解當地怎樣表達禮貌。\n❌ (A) 「一圖勝千言」談圖像的表達力。\n❌ (C) 「天下沒有白吃的午餐」談取得利益的代價，不能概括四種禮俗。\n❌ (D) 「一人的廢物是另一人的寶物」談物品價值因人而異。\n📚 出處：英語閱讀理解－以諺語概括跨文化禮儀的主旨"
+   "exp": "✅ (B) 「When in Rome, do as the Romans」意為入境隨俗，能涵蓋全文四個例子：到不同國家，應先了解當地怎樣表達禮貌。\n❌ (A) 「一圖勝千言」談圖像的表達力。\n❌ (C) 「天下沒有白吃的午餐」談取得利益的代價，不能概括四種禮俗。\n❌ (D) 「一人的廢物是另一人的寶物」談物品價值因人而異。\n📚 出處：英語閱讀理解－以諺語概括跨文化禮儀的主旨",
+   "psg": "What is acceptable at home doesn’t necessarily apply in other countries. Here are four distinctive customs for you to use as a passport to new experiences and friendships. (1) Be careful when presenting flowers to a friend or business associate in Russia. Yellow flowers signify deceit or a relationship break-up. Skip red carnations, too. Traditionally, red carnations are placed on the graves of the dead, or are offered to surviving war veterans. (2) Who needs a watch? Here’s one place where being early or on time is viewed as being rude. In Venezuela if you are invited over to someone’s home for a meal, it’s recommended that you arrive 10 to 15 minutes later than the requested time. Early or punctual guests are viewed as being too eager, even greedy. (3) In Bolivia, it’s rude to discuss business during a social occasion such as a wedding, or a dinner party. The dining experience is meant to enrich personal relationships, not to make deals. If you’re attending a business lunch or dinner, wait until your host brings up the subject of work before diving into the topic. Your Bolivian counterpart will want to chat about family before tackling business issues. (4) When doing business in Turkey, it’s the custom for your host to pay for your meal. Requests to split the bill will be viewed as a polite gesture, but won’t be accepted. If you would like to pay your fair share, Turks recommend inviting your host to a follow-up meal. At that time, you can reciprocate and extend the same courtesies that were offered to you."
   }
  ]
 };

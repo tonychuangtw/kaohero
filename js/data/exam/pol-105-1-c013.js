@@ -572,7 +572,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c013'] = {
     "valued",
     "violated",
     "vanished",
-    "ventilated請依下文回答第 41 題至第 45 題："
+    "ventilated"
    ],
    "a": 3,
    "exp": "✅ (D) ventilated 意為「通風的」，well ventilated 指「通風良好的」，氧氣鋼瓶具助燃性，存放處必須通風良好以防氧氣積聚助燃。\n❌ (A) valued 意為「受重視的、有價值的」，非描述設備存放環境之物理條件。\n❌ (B) violated 意為「被侵犯的、違背的」，與安全存放指引無涉。\n❌ (C) vanished 意為「消逝的、不見的」，語意不符。\n📚 出處：消防警察專業英文—危險物品與醫療氣體安全管理。"
@@ -581,161 +581,151 @@ window.APP_EXAM_PAPERS['pol-105-1-c013'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "index",
+    "instinct",
+    "incident",
+    "inspection"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105070_602_0210_41.webp",
-   "exp": "✅ (C) incident 意為「事件、意外事故」，此處指消防車在出勤途中發生的車禍事故，符合上下文語意。\n❌ (A) index 意為「指數、索引」，與車禍事故無涉。\n❌ (B) instinct 意為「本能、直覺」，無法代表發生的意外事件。\n❌ (D) inspection 意為「檢查、視察」，並非趕往現場時發生的突發事故。\n📚 出處：消防警察專業英文—災情閱讀測驗。"
+   "exp": "✅ (C) incident 意為「事件、意外事故」，此處指消防車在出勤途中發生的車禍事故，符合上下文語意。\n❌ (A) index 意為「指數、索引」，與車禍事故無涉。\n❌ (B) instinct 意為「本能、直覺」，無法代表發生的意外事件。\n❌ (D) inspection 意為「檢查、視察」，並非趕往現場時發生的突發事故。\n📚 出處：消防警察專業英文—災情閱讀測驗。",
+   "psg": "Five firefighters have been injured after two fire engines came off the road on the way to a crash near Inverness. The fire crews were rushing to the scene of an accident on the B9006 Inverness to Nairn road shortly after 07:00 when the 41 happened. The Scottish Fire and Rescue Service said five of the eight firefighters had been taken to hospital in Inverness. Their 42 are not believed to be life-threatening. Two of the crew had to be freed from the 43 by their colleagues. An 44 is under way into the cause of the crash. It is not yet clear whether the engines 45 or if the weather may have been a factor."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "intakes",
+    "injuries",
+    "ignitions",
+    "injections"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/105070_602_0210_42.webp",
-   "exp": "✅ (B) injuries 意為「傷害、傷勢」，not believed to be life-threatening 指傷勢無生命危險，符合五名消防員送醫之上下文。\n❌ (A) intakes 意為「吸入、攝取量」，不能搭配有無生命危險。\n❌ (C) ignitions 意為「點火、引燃」，與人體受傷情況無關。\n❌ (D) injections 意為「注射、打針」，無法作為危及生命的受傷主體。\n📚 出處：消防警察專業英文—傷患處置與災情報導。"
+   "exp": "✅ (B) injuries 意為「傷害、傷勢」，not believed to be life-threatening 指傷勢無生命危險，符合五名消防員送醫之上下文。\n❌ (A) intakes 意為「吸入、攝取量」，不能搭配有無生命危險。\n❌ (C) ignitions 意為「點火、引燃」，與人體受傷情況無關。\n❌ (D) injections 意為「注射、打針」，無法作為危及生命的受傷主體。\n📚 出處：消防警察專業英文—傷患處置與災情報導。",
+   "psg": "Five firefighters have been injured after two fire engines came off the road on the way to a crash near Inverness. The fire crews were rushing to the scene of an accident on the B9006 Inverness to Nairn road shortly after 07:00 when the 41 happened. The Scottish Fire and Rescue Service said five of the eight firefighters had been taken to hospital in Inverness. Their 42 are not believed to be life-threatening. Two of the crew had to be freed from the 43 by their colleagues. An 44 is under way into the cause of the crash. It is not yet clear whether the engines 45 or if the weather may have been a factor."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "wrong",
+    "wound",
+    "wreckage",
+    "weakness"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105070_602_0210_43.webp",
-   "exp": "✅ (C) wreckage 意為「（車輛或建築）殘骸」，freed from the wreckage 指消防員將受困同仁從翻覆撞毀的車體殘骸中破壞脫困救出。\n❌ (A) wrong 意為「錯誤」，非實體受困空間。\n❌ (B) wound 意為「傷口」，人無法從傷口中「被釋放脫困（freed from）」。\n❌ (D) weakness 意為「虛弱、弱點」，無法作為受困之具體場所。\n📚 出處：消防警察專業英文—車禍破壞脫困搜救（Extrication）。"
+   "exp": "✅ (C) wreckage 意為「（車輛或建築）殘骸」，freed from the wreckage 指消防員將受困同仁從翻覆撞毀的車體殘骸中破壞脫困救出。\n❌ (A) wrong 意為「錯誤」，非實體受困空間。\n❌ (B) wound 意為「傷口」，人無法從傷口中「被釋放脫困（freed from）」。\n❌ (D) weakness 意為「虛弱、弱點」，無法作為受困之具體場所。\n📚 出處：消防警察專業英文—車禍破壞脫困搜救（Extrication）。",
+   "psg": "Five firefighters have been injured after two fire engines came off the road on the way to a crash near Inverness. The fire crews were rushing to the scene of an accident on the B9006 Inverness to Nairn road shortly after 07:00 when the 41 happened. The Scottish Fire and Rescue Service said five of the eight firefighters had been taken to hospital in Inverness. Their 42 are not believed to be life-threatening. Two of the crew had to be freed from the 43 by their colleagues. An 44 is under way into the cause of the crash. It is not yet clear whether the engines 45 or if the weather may have been a factor."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "indication",
+    "institution",
+    "information",
+    "investigation"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/105070_602_0210_44.webp",
-   "exp": "✅ (D) investigation 意為「調查」，與不定冠詞 an 及介系詞 into 搭配，an investigation is under way into... 意為「針對…的原因正在進行調查」。\n❌ (A) indication 意為「跡象、指示」，無法與進行中的事故原因調查行動搭配。\n❌ (B) institution 意為「機構、制度」，不符調查程序之語意。\n❌ (C) information 為不可數名詞，前方不得加不定冠詞 an，文法不合。\n📚 出處：消防警察專業英文—火災與車禍事故原因調查。"
+   "exp": "✅ (D) investigation 意為「調查」，與不定冠詞 an 及介系詞 into 搭配，an investigation is under way into... 意為「針對…的原因正在進行調查」。\n❌ (A) indication 意為「跡象、指示」，無法與進行中的事故原因調查行動搭配。\n❌ (B) institution 意為「機構、制度」，不符調查程序之語意。\n❌ (C) information 為不可數名詞，前方不得加不定冠詞 an，文法不合。\n📚 出處：消防警察專業英文—火災與車禍事故原因調查。",
+   "psg": "Five firefighters have been injured after two fire engines came off the road on the way to a crash near Inverness. The fire crews were rushing to the scene of an accident on the B9006 Inverness to Nairn road shortly after 07:00 when the 41 happened. The Scottish Fire and Rescue Service said five of the eight firefighters had been taken to hospital in Inverness. Their 42 are not believed to be life-threatening. Two of the crew had to be freed from the 43 by their colleagues. An 44 is under way into the cause of the crash. It is not yet clear whether the engines 45 or if the weather may have been a factor."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "caused",
+    "created",
+    "collided",
+    "continued"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105070_602_0210_45.webp",
-   "exp": "✅ (C) collided 為動詞 collide 的過去式，意為「相撞、碰撞」，在此作不及物動詞，指兩輛消防車是否發生了碰撞，符合文意與文法。\n❌ (A) caused 意為「引起、導致」，為及物動詞，後方缺少受詞，文法不通。\n❌ (B) created 意為「創造」，為及物動詞，後方無受詞且語意不合。\n❌ (D) continued 意為「持續、繼續」，無法解釋車禍發生之原因機制。\n📚 出處：消防警察專業英文—交通事故調查與原因分析。"
+   "exp": "✅ (C) collided 為動詞 collide 的過去式，意為「相撞、碰撞」，在此作不及物動詞，指兩輛消防車是否發生了碰撞，符合文意與文法。\n❌ (A) caused 意為「引起、導致」，為及物動詞，後方缺少受詞，文法不通。\n❌ (B) created 意為「創造」，為及物動詞，後方無受詞且語意不合。\n❌ (D) continued 意為「持續、繼續」，無法解釋車禍發生之原因機制。\n📚 出處：消防警察專業英文—交通事故調查與原因分析。",
+   "psg": "Five firefighters have been injured after two fire engines came off the road on the way to a crash near Inverness. The fire crews were rushing to the scene of an accident on the B9006 Inverness to Nairn road shortly after 07:00 when the 41 happened. The Scottish Fire and Rescue Service said five of the eight firefighters had been taken to hospital in Inverness. Their 42 are not believed to be life-threatening. Two of the crew had to be freed from the 43 by their colleagues. An 44 is under way into the cause of the crash. It is not yet clear whether the engines 45 or if the weather may have been a factor."
   },
   {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "circulations",
+    "calculations",
+    "circumstances",
+    "commissions"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105070_602_0210_46.webp",
-   "exp": "✅ (C) circumstances 意為「情況、情境」，causes and circumstances 指火災發生的「成因與情境背景」，為統計報告之標準用語。\n❌ (A) circulations 意為「血液循環、流通、刊物發行量」，不合火災情境描述。\n❌ (B) calculations 意為「計算、演算」，報告主要探討火災原因與發生情境而非數學計算。\n❌ (D) commissions 意為「委員會、佣金」，與火災原因之並列名詞不符。\n📚 出處：消防警察專業英文—NFPA 美國國家防火協會研究報告。"
+   "exp": "✅ (C) circumstances 意為「情況、情境」，causes and circumstances 指火災發生的「成因與情境背景」，為統計報告之標準用語。\n❌ (A) circulations 意為「血液循環、流通、刊物發行量」，不合火災情境描述。\n❌ (B) calculations 意為「計算、演算」，報告主要探討火災原因與發生情境而非數學計算。\n❌ (D) commissions 意為「委員會、佣金」，與火災原因之並列名詞不符。\n📚 出處：消防警察專業英文—NFPA 美國國家防火協會研究報告。",
+   "psg": "Marty Ahrens’ 2015 National Fire Protection Association Report on Home Fires Involving Cooking Equipment examines causes and 46 of home cooking fires that were reported to local fire departments in the U.S. Additional details are provided about fires involving range or cooktops. Cooking-related burns, including cooking scalds and burns caused by 47 with hot cooking equipment, are also discussed. Previously published descriptions of cooking fires are included to 48 how these fires can occur. The report shows that in 2009-2013, U.S. fire departments 49 to an average of 162,400 home structure fires related to cooking equipment per year. This 50 45% of home structure fires, and 33% of all structure fires."
   },
   {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "contact",
+    "combat",
+    "contract",
+    "comment"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/105070_602_0210_47.webp",
-   "exp": "✅ (A) contact 意為「接觸、碰觸」，contact with hot cooking equipment 指「接觸到高溫烹調設備」，為造成接觸性燙傷之成因。\n❌ (B) combat 意為「戰鬥、作戰」，不能用來描述被爐具燙傷。\n❌ (C) contract 意為「契約、合約」，與熱源燙傷之物理接觸無關。\n❌ (D) comment 意為「評論、意見」，無法與 hot equipment 搭配表示致傷原因。\n📚 出處：消防警察專業英文—烹飪火災與燒燙傷預防。"
+   "exp": "✅ (A) contact 意為「接觸、碰觸」，contact with hot cooking equipment 指「接觸到高溫烹調設備」，為造成接觸性燙傷之成因。\n❌ (B) combat 意為「戰鬥、作戰」，不能用來描述被爐具燙傷。\n❌ (C) contract 意為「契約、合約」，與熱源燙傷之物理接觸無關。\n❌ (D) comment 意為「評論、意見」，無法與 hot equipment 搭配表示致傷原因。\n📚 出處：消防警察專業英文—烹飪火災與燒燙傷預防。",
+   "psg": "Marty Ahrens’ 2015 National Fire Protection Association Report on Home Fires Involving Cooking Equipment examines causes and 46 of home cooking fires that were reported to local fire departments in the U.S. Additional details are provided about fires involving range or cooktops. Cooking-related burns, including cooking scalds and burns caused by 47 with hot cooking equipment, are also discussed. Previously published descriptions of cooking fires are included to 48 how these fires can occur. The report shows that in 2009-2013, U.S. fire departments 49 to an average of 162,400 home structure fires related to cooking equipment per year. This 50 45% of home structure fires, and 33% of all structure fires."
   },
   {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 48 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "ignite",
+    "impact",
+    "illustrate",
+    "implement"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105070_602_0210_48.webp",
-   "exp": "✅ (C) illustrate 意為「闡明、舉例說明」，文中收錄火災案例描述係為了說明（illustrate）此類火災如何發生，完全契合文意。\n❌ (A) ignite 意為「點燃、引燃」，文字描述本身無法點燃火災如何發生，動賓搭配不通。\n❌ (B) impact 意為「衝擊、碰撞」，語義與藉由案例描述進行說明不符。\n❌ (D) implement 意為「實施、落實」，通常接政策、方案，不接 how 引導之疑問子句。\n📚 出處：消防警察專業英文—火災預防與案例分析。"
+   "exp": "✅ (C) illustrate 意為「闡明、舉例說明」，文中收錄火災案例描述係為了說明（illustrate）此類火災如何發生，完全契合文意。\n❌ (A) ignite 意為「點燃、引燃」，文字描述本身無法點燃火災如何發生，動賓搭配不通。\n❌ (B) impact 意為「衝擊、碰撞」，語義與藉由案例描述進行說明不符。\n❌ (D) implement 意為「實施、落實」，通常接政策、方案，不接 how 引導之疑問子句。\n📚 出處：消防警察專業英文—火災預防與案例分析。",
+   "psg": "Marty Ahrens’ 2015 National Fire Protection Association Report on Home Fires Involving Cooking Equipment examines causes and 46 of home cooking fires that were reported to local fire departments in the U.S. Additional details are provided about fires involving range or cooktops. Cooking-related burns, including cooking scalds and burns caused by 47 with hot cooking equipment, are also discussed. Previously published descriptions of cooking fires are included to 48 how these fires can occur. The report shows that in 2009-2013, U.S. fire departments 49 to an average of 162,400 home structure fires related to cooking equipment per year. This 50 45% of home structure fires, and 33% of all structure fires."
   },
   {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "recorded",
+    "recruited",
+    "responded",
+    "reconstructed"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105070_602_0210_49.webp",
-   "exp": "✅ (C) responded 為不及物動詞，搭配介系詞 to，respond to fires 是消防專用動詞片語，指消防隊接獲火警出動馳援、因應火災。\n❌ (A) recorded 意為「記錄」，為及物動詞，若選此項後方不應有介系詞 to，文法不合。\n❌ (B) recruited 意為「招募（人員）」，與出勤滅火毫不相關。\n❌ (D) reconstructed 意為「重建、重組」，亦為及物動詞且與出警應對語義不符。\n📚 出處：消防警察專業英文—消防出勤統計與應變（Response）。"
+   "exp": "✅ (C) responded 為不及物動詞，搭配介系詞 to，respond to fires 是消防專用動詞片語，指消防隊接獲火警出動馳援、因應火災。\n❌ (A) recorded 意為「記錄」，為及物動詞，若選此項後方不應有介系詞 to，文法不合。\n❌ (B) recruited 意為「招募（人員）」，與出勤滅火毫不相關。\n❌ (D) reconstructed 意為「重建、重組」，亦為及物動詞且與出警應對語義不符。\n📚 出處：消防警察專業英文—消防出勤統計與應變（Response）。",
+   "psg": "Marty Ahrens’ 2015 National Fire Protection Association Report on Home Fires Involving Cooking Equipment examines causes and 46 of home cooking fires that were reported to local fire departments in the U.S. Additional details are provided about fires involving range or cooktops. Cooking-related burns, including cooking scalds and burns caused by 47 with hot cooking equipment, are also discussed. Previously published descriptions of cooking fires are included to 48 how these fires can occur. The report shows that in 2009-2013, U.S. fire departments 49 to an average of 162,400 home structure fires related to cooking equipment per year. This 50 45% of home structure fires, and 33% of all structure fires."
   },
   {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 50 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "reacts",
+    "resists",
+    "replaces",
+    "represents"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/105070_602_0210_50.webp",
-   "exp": "✅ (D) represents 意為「相當於、佔（比例）」，在統計數據描述中，this represents 45% of... 意即「這佔了家庭建築火災的 45%」，完全正確。\n❌ (A) reacts 意為「反應」，通常搭配 to，無法直接接百分比作為受詞。\n❌ (B) resists 意為「抵抗、抗拒」，語意與統計比例無關。\n❌ (C) replaces 意為「取代、替代」，非描述該類火災佔總數比例之用詞。\n📚 出處：消防警察專業英文—火災統計數據判讀。"
+   "exp": "✅ (D) represents 意為「相當於、佔（比例）」，在統計數據描述中，this represents 45% of... 意即「這佔了家庭建築火災的 45%」，完全正確。\n❌ (A) reacts 意為「反應」，通常搭配 to，無法直接接百分比作為受詞。\n❌ (B) resists 意為「抵抗、抗拒」，語意與統計比例無關。\n❌ (C) replaces 意為「取代、替代」，非描述該類火災佔總數比例之用詞。\n📚 出處：消防警察專業英文—火災統計數據判讀。",
+   "psg": "Marty Ahrens’ 2015 National Fire Protection Association Report on Home Fires Involving Cooking Equipment examines causes and 46 of home cooking fires that were reported to local fire departments in the U.S. Additional details are provided about fires involving range or cooktops. Cooking-related burns, including cooking scalds and burns caused by 47 with hot cooking equipment, are also discussed. Previously published descriptions of cooking fires are included to 48 how these fires can occur. The report shows that in 2009-2013, U.S. fire departments 49 to an average of 162,400 home structure fires related to cooking equipment per year. This 50 45% of home structure fires, and 33% of all structure fires."
   }
  ]
 };

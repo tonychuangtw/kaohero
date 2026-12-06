@@ -726,7 +726,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b014'] = {
     "compartmentalize",
     "communicate",
     "comprehend",
-    "compromise請依下文回答第 52 題至第 56 題Taitung’s Zhiben Wetlands caught fire late Sunday afternoon, burning into the night, fueled by strong"
+    "compromise"
    ],
    "a": 0,
    "exp": "✅ (A) compartmentalize 意為「區隔化、劃分防火區劃」。防火門的功能正是把建築物切分成獨立的防火區劃，延緩火勢由一區蔓延到另一區，與後半句 delay the spread of fire 並列，語意一致。\n❌ (B) communicate 是「溝通、傳達」，建築物本身不會溝通，且與阻火無關。\n❌ (C) comprehend 是「理解」，屬認知動詞，主詞須為人。\n❌ (D) compromise 是「妥協」或「危害（安全性）」，語意與防火門的保護功能相反。\n📚 出處：消防工程用語 compartmentation（防火區劃）；passive fire protection。"
@@ -735,81 +735,76 @@ window.APP_EXAM_PAPERS['pol-112-1-b014'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 52 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "spread",
+    "spreading",
+    "was spread",
+    "being spread"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/112070_506_0207_52.webp",
-   "exp": "✅ (B) 主要子句已有動詞 caught fire，此處需要分詞構句補充說明火勢情形。現在分詞 spreading 與主詞 the fire／wetlands 為主動關係，與前面的 burning into the night、fueled by strong winds 並列，形成「延燒整夜、受強風助長、蔓延達五公頃」的連續描述。\n❌ (A) spread 為原形或過去式，句中已有主要動詞 caught，再放一個限定動詞會造成兩個動詞並列卻無連接詞的錯誤。\n❌ (C) was spread 是被動限定動詞，同樣造成缺少連接詞的結構錯誤，且火勢蔓延應用主動。\n❌ (D) being spread 為被動分詞，語意變成「火被某人散布」，與火勢自行蔓延的主動語意不符。\n📚 出處：分詞構句（現在分詞表主動、與主要子句同時發生）。"
+   "exp": "✅ (B) 主要子句已有動詞 caught fire，此處需要分詞構句補充說明火勢情形。現在分詞 spreading 與主詞 the fire／wetlands 為主動關係，與前面的 burning into the night、fueled by strong winds 並列，形成「延燒整夜、受強風助長、蔓延達五公頃」的連續描述。\n❌ (A) spread 為原形或過去式，句中已有主要動詞 caught，再放一個限定動詞會造成兩個動詞並列卻無連接詞的錯誤。\n❌ (C) was spread 是被動限定動詞，同樣造成缺少連接詞的結構錯誤，且火勢蔓延應用主動。\n❌ (D) being spread 為被動分詞，語意變成「火被某人散布」，與火勢自行蔓延的主動語意不符。\n📚 出處：分詞構句（現在分詞表主動、與主要子句同時發生）。",
+   "psg": "Taitung’s Zhiben Wetlands caught fire late Sunday afternoon, burning into the night, fueled by strong winds, 52 over an area of five hectares. The fire drew the suspicion of environmentalists who completed a survey of endangered bird species in the wetland earlier in the day. They called 53 the Taitung Fire Department to thoroughly investigate whether the fire was an act of 54 . The Society of Wilderness (SOW) and the Wild Bird Society of Taitung County conducted a wild bird field study on Sunday morning, counting the number of endangered bird 55 such as ring-necked pheasants, orioles, and Taiwan thrush. Many of these birds 56 in the shrubs on the north bank of the Zhiben River mouth."
   },
   {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 53 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "into",
+    "at",
+    "upon",
+    "in"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/112070_506_0207_53.webp",
-   "exp": "✅ (C) call upon someone to do something 是固定用法，意為「呼籲、要求某人做某事」。句意為環保團體呼籲臺東縣消防局徹查火災是否為人為縱火，正好符合此搭配。\n❌ (A) call into 不能接人表示要求，call into question 是「對…提出質疑」，受詞須為事物。\n❌ (B) call at 指「（船、車）停靠某地」，受詞為地點而非機關人員。\n❌ (D) call in 雖有「召來、請來協助」之意，但本句為 called ___ the Fire Department to investigate 的「呼籲某人去做某事」結構，慣用搭配是 call upon（= call on）。\n📚 出處：片語 call upon/on sb. to V（呼籲某人做某事）。"
+   "exp": "✅ (C) call upon someone to do something 是固定用法，意為「呼籲、要求某人做某事」。句意為環保團體呼籲臺東縣消防局徹查火災是否為人為縱火，正好符合此搭配。\n❌ (A) call into 不能接人表示要求，call into question 是「對…提出質疑」，受詞須為事物。\n❌ (B) call at 指「（船、車）停靠某地」，受詞為地點而非機關人員。\n❌ (D) call in 雖有「召來、請來協助」之意，但本句為 called ___ the Fire Department to investigate 的「呼籲某人去做某事」結構，慣用搭配是 call upon（= call on）。\n📚 出處：片語 call upon/on sb. to V（呼籲某人做某事）。",
+   "psg": "Taitung’s Zhiben Wetlands caught fire late Sunday afternoon, burning into the night, fueled by strong winds, 52 over an area of five hectares. The fire drew the suspicion of environmentalists who completed a survey of endangered bird species in the wetland earlier in the day. They called 53 the Taitung Fire Department to thoroughly investigate whether the fire was an act of 54 . The Society of Wilderness (SOW) and the Wild Bird Society of Taitung County conducted a wild bird field study on Sunday morning, counting the number of endangered bird 55 such as ring-necked pheasants, orioles, and Taiwan thrush. Many of these birds 56 in the shrubs on the north bank of the Zhiben River mouth."
   },
   {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 54 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "defiance",
+    "valor",
+    "will",
+    "arson"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/112070_506_0207_54.webp",
-   "exp": "✅ (D) arson 意為「縱火（罪）」。an act of arson 即「縱火行為」。前文提到環保人士對火災起火原因起疑、要求消防局徹查，合理懷疑的正是人為縱火。\n❌ (A) defiance 是「公然違抗」，an act of defiance 指反抗行為，與調查火災原因無關。\n❌ (B) valor 是「英勇」，an act of valor 指英勇事蹟，與「起疑並要求調查」的負面語境相反。\n❌ (C) will 作名詞是「意志、遺囑」，an act of will 指意志作用，不能說明火災成因。\n📚 出處：火災調查用語 arson（縱火）；搭配 an act of + 名詞。"
+   "exp": "✅ (D) arson 意為「縱火（罪）」。an act of arson 即「縱火行為」。前文提到環保人士對火災起火原因起疑、要求消防局徹查，合理懷疑的正是人為縱火。\n❌ (A) defiance 是「公然違抗」，an act of defiance 指反抗行為，與調查火災原因無關。\n❌ (B) valor 是「英勇」，an act of valor 指英勇事蹟，與「起疑並要求調查」的負面語境相反。\n❌ (C) will 作名詞是「意志、遺囑」，an act of will 指意志作用，不能說明火災成因。\n📚 出處：火災調查用語 arson（縱火）；搭配 an act of + 名詞。",
+   "psg": "Taitung’s Zhiben Wetlands caught fire late Sunday afternoon, burning into the night, fueled by strong winds, 52 over an area of five hectares. The fire drew the suspicion of environmentalists who completed a survey of endangered bird species in the wetland earlier in the day. They called 53 the Taitung Fire Department to thoroughly investigate whether the fire was an act of 54 . The Society of Wilderness (SOW) and the Wild Bird Society of Taitung County conducted a wild bird field study on Sunday morning, counting the number of endangered bird 55 such as ring-necked pheasants, orioles, and Taiwan thrush. Many of these birds 56 in the shrubs on the north bank of the Zhiben River mouth."
   },
   {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 55 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "species",
+    "spices",
+    "sparks",
+    "specials"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/112070_506_0207_55.webp",
-   "exp": "✅ (A) species 意為「物種」，單複數同形。句中說團體清點瀕危鳥類的數量，並舉環頸雉、黃鸝、臺灣畫眉為例，這些都是「鳥種」，endangered bird species（瀕危鳥種）語意與搭配皆正確。\n❌ (B) spices 是「香料」，與鳥類無關。\n❌ (C) sparks 是「火花」，雖與火災有關，但此處清點的對象是鳥。\n❌ (D) specials 指「特餐、特別節目」，不能用來指生物分類。\n📚 出處：生態英文 endangered species（瀕危物種）；拼字辨析 species／spices。"
+   "exp": "✅ (A) species 意為「物種」，單複數同形。句中說團體清點瀕危鳥類的數量，並舉環頸雉、黃鸝、臺灣畫眉為例，這些都是「鳥種」，endangered bird species（瀕危鳥種）語意與搭配皆正確。\n❌ (B) spices 是「香料」，與鳥類無關。\n❌ (C) sparks 是「火花」，雖與火災有關，但此處清點的對象是鳥。\n❌ (D) specials 指「特餐、特別節目」，不能用來指生物分類。\n📚 出處：生態英文 endangered species（瀕危物種）；拼字辨析 species／spices。",
+   "psg": "Taitung’s Zhiben Wetlands caught fire late Sunday afternoon, burning into the night, fueled by strong winds, 52 over an area of five hectares. The fire drew the suspicion of environmentalists who completed a survey of endangered bird species in the wetland earlier in the day. They called 53 the Taitung Fire Department to thoroughly investigate whether the fire was an act of 54 . The Society of Wilderness (SOW) and the Wild Bird Society of Taitung County conducted a wild bird field study on Sunday morning, counting the number of endangered bird 55 such as ring-necked pheasants, orioles, and Taiwan thrush. Many of these birds 56 in the shrubs on the north bank of the Zhiben River mouth."
   },
   {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 56 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "nest",
+    "nesting",
+    "been nested",
+    "having nested"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/112070_506_0207_56.webp",
-   "exp": "✅ (A) 本句 Many of these birds ___ in the shrubs... 是獨立句子，缺少主要動詞。nest 作動詞意為「築巢、棲息繁殖」，主詞為複數 birds，用原形 nest 表達現在的習性，語意與文法皆成立。\n❌ (B) nesting 為現在分詞，不能單獨當限定動詞，句子會變成沒有動詞的片段。\n❌ (C) been nested 缺少 have／has，且 nest 在此為不及物動詞，無被動用法。\n❌ (D) having nested 是完成分詞，同樣無法充當主要動詞，句子仍不完整。\n📚 出處：句子須有限定動詞（finite verb）；nest 作不及物動詞「築巢」。"
+   "exp": "✅ (A) 本句 Many of these birds ___ in the shrubs... 是獨立句子，缺少主要動詞。nest 作動詞意為「築巢、棲息繁殖」，主詞為複數 birds，用原形 nest 表達現在的習性，語意與文法皆成立。\n❌ (B) nesting 為現在分詞，不能單獨當限定動詞，句子會變成沒有動詞的片段。\n❌ (C) been nested 缺少 have／has，且 nest 在此為不及物動詞，無被動用法。\n❌ (D) having nested 是完成分詞，同樣無法充當主要動詞，句子仍不完整。\n📚 出處：句子須有限定動詞（finite verb）；nest 作不及物動詞「築巢」。",
+   "psg": "Taitung’s Zhiben Wetlands caught fire late Sunday afternoon, burning into the night, fueled by strong winds, 52 over an area of five hectares. The fire drew the suspicion of environmentalists who completed a survey of endangered bird species in the wetland earlier in the day. They called 53 the Taitung Fire Department to thoroughly investigate whether the fire was an act of 54 . The Society of Wilderness (SOW) and the Wild Bird Society of Taitung County conducted a wild bird field study on Sunday morning, counting the number of endangered bird 55 such as ring-necked pheasants, orioles, and Taiwan thrush. Many of these birds 56 in the shrubs on the north bank of the Zhiben River mouth."
   },
   {
    "n": 57,

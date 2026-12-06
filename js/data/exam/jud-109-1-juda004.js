@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['jud-109-1-juda004'] = {
     "daunting",
     "amusing",
     "delighting",
-    "encouraging請回答下列第41題至第45題"
+    "encouraging"
    ],
    "a": 0,
    "exp": "✅ (A) 「daunting」意為「令人卻步的、艱鉅的」，與後半句「但他以智慧與創意迎接挑戰（risen to the challenge）」形成轉折。\n❌ (B) 「amusing」是「有趣的」，與「挑戰」及 but 的轉折語氣不合。\n❌ (C) 「delighting」是「令人高興的」，與 but 轉折語氣不合。\n❌ (D) 「encouraging」是「令人鼓舞的」，與 but 轉折語氣不合。\n📚 出處：英文字彙－形容詞語意辨析（daunting 艱鉅的）"
@@ -578,81 +578,76 @@ window.APP_EXAM_PAPERS['jud-109-1-juda004'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "ultimate",
+    "upmost",
+    "outward",
+    "inbound"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/109130_401_0414_41.webp",
-   "exp": "✅ (C) 「outward」意為「向外的」，「controls over outward transactions」即對居民或外國人直接投資與股權投資「向外（資本流出）」交易的管制，與文末「controls over capital outflows」呼應。\n❌ (A) 「ultimate」是「最終的」，無法說明交易方向。\n❌ (B) 「upmost」是「最上面的」，語意不合。\n❌ (D) 「inbound」是「流入的」，與本文談資本外流管制相反。\n📚 出處：英文克漏字－上下文語意（資本流出管制 outward／outflows）"
+   "exp": "✅ (C) 「outward」意為「向外的」，「controls over outward transactions」即對居民或外國人直接投資與股權投資「向外（資本流出）」交易的管制，與文末「controls over capital outflows」呼應。\n❌ (A) 「ultimate」是「最終的」，無法說明交易方向。\n❌ (B) 「upmost」是「最上面的」，語意不合。\n❌ (D) 「inbound」是「流入的」，與本文談資本外流管制相反。\n📚 出處：英文克漏字－上下文語意（資本流出管制 outward／outflows）",
+   "psg": "Capital controls may be imposed on capital leaving a country or entering it. The former include controls over 41 transactions for direct and equity investments by residents and/or foreigners. For example, restrictions on the repatriation of capital by foreigners can include 42 a period before such repatriation is allowed, and regulations that phase the repatriation according to the availability of foreign exchange. Residents may be restricted 43 their holdings of foreign stocks, either directly or through limits on the permissible portfolios of the country’s investment funds. Law can also restrict bank deposits abroad by residents. Alternatively, bank accounts and transactions 44 in foreign currencies can be made available to residents, and non-interest-bearing capital reserve requirements can be imposed on deposits in foreign currencies, 45 reducing or eliminating the interest paid on them and therefore diminishing their attractiveness. The main purpose of controls over capital out flows is to thwart attempts to shift between currencies during financial crises, which can exacerbate currency depreciation."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "sacrificing",
+    "fortifying",
+    "specifying",
+    "forseeing"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/109130_401_0414_42.webp",
-   "exp": "✅ (C) 「specifying a period before such repatriation is allowed」意為「規定允許匯回資本前須經過的一段期間」，specify（明定）符合管制措施的語意。\n❌ (A) 「sacrificing」是「犧牲」，犧牲一段期間不合語意。\n❌ (B) 「fortifying」是「強化、加固」，不能搭配期間。\n❌ (D) 「foreseeing」（題目拼作 forseeing）是「預見」，管制規定是明定期間而非預見期間。\n📚 出處：英文克漏字－動詞語意辨析（specify 明定）"
+   "exp": "✅ (C) 「specifying a period before such repatriation is allowed」意為「規定允許匯回資本前須經過的一段期間」，specify（明定）符合管制措施的語意。\n❌ (A) 「sacrificing」是「犧牲」，犧牲一段期間不合語意。\n❌ (B) 「fortifying」是「強化、加固」，不能搭配期間。\n❌ (D) 「foreseeing」（題目拼作 forseeing）是「預見」，管制規定是明定期間而非預見期間。\n📚 出處：英文克漏字－動詞語意辨析（specify 明定）",
+   "psg": "Capital controls may be imposed on capital leaving a country or entering it. The former include controls over 41 transactions for direct and equity investments by residents and/or foreigners. For example, restrictions on the repatriation of capital by foreigners can include 42 a period before such repatriation is allowed, and regulations that phase the repatriation according to the availability of foreign exchange. Residents may be restricted 43 their holdings of foreign stocks, either directly or through limits on the permissible portfolios of the country’s investment funds. Law can also restrict bank deposits abroad by residents. Alternatively, bank accounts and transactions 44 in foreign currencies can be made available to residents, and non-interest-bearing capital reserve requirements can be imposed on deposits in foreign currencies, 45 reducing or eliminating the interest paid on them and therefore diminishing their attractiveness. The main purpose of controls over capital out flows is to thwart attempts to shift between currencies during financial crises, which can exacerbate currency depreciation."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "in respect of",
+    "in addition to",
+    "by way of",
+    "in spite of"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/109130_401_0414_43.webp",
-   "exp": "✅ (A) 「in respect of」意為「關於、就……而言」，「restricted in respect of their holdings of foreign stocks」即居民持有外國股票方面受到限制。\n❌ (B) 「in addition to」是「除……之外」，語意不合。\n❌ (C) 「by way of」是「經由、作為」，語意不合。\n❌ (D) 「in spite of」是「儘管」，表讓步，語意不合。\n📚 出處：英文克漏字－介系詞片語（in respect of 關於）"
+   "exp": "✅ (A) 「in respect of」意為「關於、就……而言」，「restricted in respect of their holdings of foreign stocks」即居民持有外國股票方面受到限制。\n❌ (B) 「in addition to」是「除……之外」，語意不合。\n❌ (C) 「by way of」是「經由、作為」，語意不合。\n❌ (D) 「in spite of」是「儘管」，表讓步，語意不合。\n📚 出處：英文克漏字－介系詞片語（in respect of 關於）",
+   "psg": "Capital controls may be imposed on capital leaving a country or entering it. The former include controls over 41 transactions for direct and equity investments by residents and/or foreigners. For example, restrictions on the repatriation of capital by foreigners can include 42 a period before such repatriation is allowed, and regulations that phase the repatriation according to the availability of foreign exchange. Residents may be restricted 43 their holdings of foreign stocks, either directly or through limits on the permissible portfolios of the country’s investment funds. Law can also restrict bank deposits abroad by residents. Alternatively, bank accounts and transactions 44 in foreign currencies can be made available to residents, and non-interest-bearing capital reserve requirements can be imposed on deposits in foreign currencies, 45 reducing or eliminating the interest paid on them and therefore diminishing their attractiveness. The main purpose of controls over capital out flows is to thwart attempts to shift between currencies during financial crises, which can exacerbate currency depreciation."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "distributed",
+    "denominated",
+    "denounced",
+    "discriminated"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/109130_401_0414_44.webp",
-   "exp": "✅ (B) 「denominated in foreign currencies」意為「以外幣計價」，是金融用語的固定搭配，指以外幣計價的銀行帳戶與交易。\n❌ (A) 「distributed」是「分配」，與 in foreign currencies 搭配語意不通。\n❌ (C) 「denounced」是「公開譴責」，語意不合。\n❌ (D) 「discriminated」是「歧視、區別」，語意不合。\n📚 出處：英文克漏字－金融用語（denominated in 以……計價）"
+   "exp": "✅ (B) 「denominated in foreign currencies」意為「以外幣計價」，是金融用語的固定搭配，指以外幣計價的銀行帳戶與交易。\n❌ (A) 「distributed」是「分配」，與 in foreign currencies 搭配語意不通。\n❌ (C) 「denounced」是「公開譴責」，語意不合。\n❌ (D) 「discriminated」是「歧視、區別」，語意不合。\n📚 出處：英文克漏字－金融用語（denominated in 以……計價）",
+   "psg": "Capital controls may be imposed on capital leaving a country or entering it. The former include controls over 41 transactions for direct and equity investments by residents and/or foreigners. For example, restrictions on the repatriation of capital by foreigners can include 42 a period before such repatriation is allowed, and regulations that phase the repatriation according to the availability of foreign exchange. Residents may be restricted 43 their holdings of foreign stocks, either directly or through limits on the permissible portfolios of the country’s investment funds. Law can also restrict bank deposits abroad by residents. Alternatively, bank accounts and transactions 44 in foreign currencies can be made available to residents, and non-interest-bearing capital reserve requirements can be imposed on deposits in foreign currencies, 45 reducing or eliminating the interest paid on them and therefore diminishing their attractiveness. The main purpose of controls over capital out flows is to thwart attempts to shift between currencies during financial crises, which can exacerbate currency depreciation."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "albeit",
+    "after",
+    "unless",
+    "thus"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/109130_401_0414_45.webp",
-   "exp": "✅ (D) 「thus」意為「因此」，後接分詞構句「thus reducing...」表示前述對外幣存款課無息準備金的結果：減少或消除利息，進而降低吸引力。\n❌ (A) 「albeit」是「雖然」，表讓步，與因果關係不合。\n❌ (B) 「after」表時間先後，無法表達結果。\n❌ (C) 「unless」是「除非」，表條件，語意不合。\n📚 出處：英文克漏字－連接詞（thus＋分詞構句表結果）"
+   "exp": "✅ (D) 「thus」意為「因此」，後接分詞構句「thus reducing...」表示前述對外幣存款課無息準備金的結果：減少或消除利息，進而降低吸引力。\n❌ (A) 「albeit」是「雖然」，表讓步，與因果關係不合。\n❌ (B) 「after」表時間先後，無法表達結果。\n❌ (C) 「unless」是「除非」，表條件，語意不合。\n📚 出處：英文克漏字－連接詞（thus＋分詞構句表結果）",
+   "psg": "Capital controls may be imposed on capital leaving a country or entering it. The former include controls over 41 transactions for direct and equity investments by residents and/or foreigners. For example, restrictions on the repatriation of capital by foreigners can include 42 a period before such repatriation is allowed, and regulations that phase the repatriation according to the availability of foreign exchange. Residents may be restricted 43 their holdings of foreign stocks, either directly or through limits on the permissible portfolios of the country’s investment funds. Law can also restrict bank deposits abroad by residents. Alternatively, bank accounts and transactions 44 in foreign currencies can be made available to residents, and non-interest-bearing capital reserve requirements can be imposed on deposits in foreign currencies, 45 reducing or eliminating the interest paid on them and therefore diminishing their attractiveness. The main purpose of controls over capital out flows is to thwart attempts to shift between currencies during financial crises, which can exacerbate currency depreciation."
   },
   {
    "n": 46,
@@ -666,7 +661,8 @@ window.APP_EXAM_PAPERS['jud-109-1-juda004'] = {
     "Ugandans host refugees to receive foreign aid."
    ],
    "a": 0,
-   "exp": "✅ (A) 全文以烏干達為例，說明政府給難民土地並允許工作，可帶來增加消費、提高總收入、吸引外援等好處，主旨是「允許難民工作能帶來效益」。\n❌ (B) 文章指出許多國家禁止難民工作是為保住本國人的工作，但正是要以烏干達說明不同做法更有利，並未說禁止工作能提振經濟。\n❌ (C) 文章對烏干達做法持肯定態度（reap dividends），並非認為有問題。\n❌ (D) 吸引外援只是附帶好處之一，且文中提到烏干達人視難民為兄弟姊妹，並非單純為了外援。\n📚 出處：英文閱讀測驗－主旨題"
+   "exp": "✅ (A) 全文以烏干達為例，說明政府給難民土地並允許工作，可帶來增加消費、提高總收入、吸引外援等好處，主旨是「允許難民工作能帶來效益」。\n❌ (B) 文章指出許多國家禁止難民工作是為保住本國人的工作，但正是要以烏干達說明不同做法更有利，並未說禁止工作能提振經濟。\n❌ (C) 文章對烏干達做法持肯定態度（reap dividends），並非認為有問題。\n❌ (D) 吸引外援只是附帶好處之一，且文中提到烏干達人視難民為兄弟姊妹，並非單純為了外援。\n📚 出處：英文閱讀測驗－主旨題",
+   "psg": "Two years ago, a group of elders in a village in north-western Uganda agreed to lend their land to refugees from South Sudan. About 120,000 are now in the surrounding area. Here they live in tarpaulin shelters and mud-brick huts on a patch of scrub where cows once grazed. Kemis Butele, a gravel-voiced Ugandan elder, explains that hosting refugees is a way for a remote place, long neglected by the central government, to get noticed. He hopes for new schools, clinics and a decent road – and “that our children can get jobs.” There are more than 20 million refugees in the world today, more than at any time since the end of the second world war. Nearly 90% reside in poor countries. In many, to preserve jobs for natives, governments bar refugees from working in the formal economy. Uganda has shown how a different approach can reap dividends. The government gives refugees land plots and lets them work. In some places, the refugees boost local businesses and act as a magnet for foreign aid. Mr. Butele and many other Ugandans see their new neighbors as a benefit, not a burden. Sadly, such attitudes are still the exception. Refugees are “brothers and sisters,”say many Ugandans. Mr. Butele was once one himself. But the welcome is also a pragmatic one. Northern Uganda is so poor that some locals pose as refugees to receive food aid. Others see refugees as buyers for local goods. Elsewhere in Uganda has indeed seen such positive spillover. One study from 2016 found that the presence of Congolese refugees in western Uganda had increased consumption per household. Another estimates that each new refugee household boosts total income, including that of refugees, by $320-430 more than the cost of the aid the household is given. That rises to $560-670 when refugees are given cash instead of rations."
   },
   {
    "n": 47,
@@ -680,7 +676,8 @@ window.APP_EXAM_PAPERS['jud-109-1-juda004'] = {
     "The research shows that refugees have increased consumption per household."
    ],
    "a": 1,
-   "exp": "✅ (B) 文中明言「to preserve jobs for natives, governments bar refugees from working in the formal economy」，即為了保住本國人的工作。\n❌ (A) 文中的 bar 是動詞「禁止」，不是酒吧，也沒提到難民偏好打零工。\n❌ (C) 文中未提及研究顯示移民很少搶走本地人工作。\n❌ (D) 消費增加的研究是在說明難民的正面效益，不是政府禁止難民工作的理由。\n📚 出處：英文閱讀測驗－細節題"
+   "exp": "✅ (B) 文中明言「to preserve jobs for natives, governments bar refugees from working in the formal economy」，即為了保住本國人的工作。\n❌ (A) 文中的 bar 是動詞「禁止」，不是酒吧，也沒提到難民偏好打零工。\n❌ (C) 文中未提及研究顯示移民很少搶走本地人工作。\n❌ (D) 消費增加的研究是在說明難民的正面效益，不是政府禁止難民工作的理由。\n📚 出處：英文閱讀測驗－細節題",
+   "psg": "Two years ago, a group of elders in a village in north-western Uganda agreed to lend their land to refugees from South Sudan. About 120,000 are now in the surrounding area. Here they live in tarpaulin shelters and mud-brick huts on a patch of scrub where cows once grazed. Kemis Butele, a gravel-voiced Ugandan elder, explains that hosting refugees is a way for a remote place, long neglected by the central government, to get noticed. He hopes for new schools, clinics and a decent road – and “that our children can get jobs.” There are more than 20 million refugees in the world today, more than at any time since the end of the second world war. Nearly 90% reside in poor countries. In many, to preserve jobs for natives, governments bar refugees from working in the formal economy. Uganda has shown how a different approach can reap dividends. The government gives refugees land plots and lets them work. In some places, the refugees boost local businesses and act as a magnet for foreign aid. Mr. Butele and many other Ugandans see their new neighbors as a benefit, not a burden. Sadly, such attitudes are still the exception. Refugees are “brothers and sisters,”say many Ugandans. Mr. Butele was once one himself. But the welcome is also a pragmatic one. Northern Uganda is so poor that some locals pose as refugees to receive food aid. Others see refugees as buyers for local goods. Elsewhere in Uganda has indeed seen such positive spillover. One study from 2016 found that the presence of Congolese refugees in western Uganda had increased consumption per household. Another estimates that each new refugee household boosts total income, including that of refugees, by $320-430 more than the cost of the aid the household is given. That rises to $560-670 when refugees are given cash instead of rations."
   },
   {
    "n": 48,
@@ -694,7 +691,8 @@ window.APP_EXAM_PAPERS['jud-109-1-juda004'] = {
     "Excess."
    ],
    "a": 3,
-   "exp": "✅ (D) 「spillover」指「外溢效應」，即效果溢出到其他領域，與「excess（超出、溢出的部分）」意義最接近；文中指難民成為在地商品買家所帶來的正面外溢效果。\n❌ (A) 「dividend」是「紅利、股息」，意思不同。\n❌ (B) 「magnet」是「磁鐵、吸引人的東西」，意思不同。\n❌ (C) 「presence」是「存在、出席」，意思不同。\n📚 出處：英文閱讀測驗－字義題（spillover 外溢效應）"
+   "exp": "✅ (D) 「spillover」指「外溢效應」，即效果溢出到其他領域，與「excess（超出、溢出的部分）」意義最接近；文中指難民成為在地商品買家所帶來的正面外溢效果。\n❌ (A) 「dividend」是「紅利、股息」，意思不同。\n❌ (B) 「magnet」是「磁鐵、吸引人的東西」，意思不同。\n❌ (C) 「presence」是「存在、出席」，意思不同。\n📚 出處：英文閱讀測驗－字義題（spillover 外溢效應）",
+   "psg": "Two years ago, a group of elders in a village in north-western Uganda agreed to lend their land to refugees from South Sudan. About 120,000 are now in the surrounding area. Here they live in tarpaulin shelters and mud-brick huts on a patch of scrub where cows once grazed. Kemis Butele, a gravel-voiced Ugandan elder, explains that hosting refugees is a way for a remote place, long neglected by the central government, to get noticed. He hopes for new schools, clinics and a decent road – and “that our children can get jobs.” There are more than 20 million refugees in the world today, more than at any time since the end of the second world war. Nearly 90% reside in poor countries. In many, to preserve jobs for natives, governments bar refugees from working in the formal economy. Uganda has shown how a different approach can reap dividends. The government gives refugees land plots and lets them work. In some places, the refugees boost local businesses and act as a magnet for foreign aid. Mr. Butele and many other Ugandans see their new neighbors as a benefit, not a burden. Sadly, such attitudes are still the exception. Refugees are “brothers and sisters,”say many Ugandans. Mr. Butele was once one himself. But the welcome is also a pragmatic one. Northern Uganda is so poor that some locals pose as refugees to receive food aid. Others see refugees as buyers for local goods. Elsewhere in Uganda has indeed seen such positive spillover. One study from 2016 found that the presence of Congolese refugees in western Uganda had increased consumption per household. Another estimates that each new refugee household boosts total income, including that of refugees, by $320-430 more than the cost of the aid the household is given. That rises to $560-670 when refugees are given cash instead of rations."
   },
   {
    "n": 49,
@@ -708,7 +706,8 @@ window.APP_EXAM_PAPERS['jud-109-1-juda004'] = {
     "The majority of local businesses see refugees as a benefit."
    ],
    "a": 2,
-   "exp": "✅ (C) 前句說 Butele 等烏干達人視難民為「好處而非負擔」，接著說「這種態度仍屬例外」，意即大多數人仍認為難民是負擔。\n❌ (A) 文中指出近九成難民住在貧窮國家，並非多數偏好住富國，也與此句無關。\n❌ (B) 給難民土地是烏干達的做法，這句話正暗示多數國家並非如此。\n❌ (D) 「例外」表示視難民為好處的人是少數，與「多數在地企業視難民為好處」相反。\n📚 出處：英文閱讀測驗－推論題"
+   "exp": "✅ (C) 前句說 Butele 等烏干達人視難民為「好處而非負擔」，接著說「這種態度仍屬例外」，意即大多數人仍認為難民是負擔。\n❌ (A) 文中指出近九成難民住在貧窮國家，並非多數偏好住富國，也與此句無關。\n❌ (B) 給難民土地是烏干達的做法，這句話正暗示多數國家並非如此。\n❌ (D) 「例外」表示視難民為好處的人是少數，與「多數在地企業視難民為好處」相反。\n📚 出處：英文閱讀測驗－推論題",
+   "psg": "Two years ago, a group of elders in a village in north-western Uganda agreed to lend their land to refugees from South Sudan. About 120,000 are now in the surrounding area. Here they live in tarpaulin shelters and mud-brick huts on a patch of scrub where cows once grazed. Kemis Butele, a gravel-voiced Ugandan elder, explains that hosting refugees is a way for a remote place, long neglected by the central government, to get noticed. He hopes for new schools, clinics and a decent road – and “that our children can get jobs.” There are more than 20 million refugees in the world today, more than at any time since the end of the second world war. Nearly 90% reside in poor countries. In many, to preserve jobs for natives, governments bar refugees from working in the formal economy. Uganda has shown how a different approach can reap dividends. The government gives refugees land plots and lets them work. In some places, the refugees boost local businesses and act as a magnet for foreign aid. Mr. Butele and many other Ugandans see their new neighbors as a benefit, not a burden. Sadly, such attitudes are still the exception. Refugees are “brothers and sisters,”say many Ugandans. Mr. Butele was once one himself. But the welcome is also a pragmatic one. Northern Uganda is so poor that some locals pose as refugees to receive food aid. Others see refugees as buyers for local goods. Elsewhere in Uganda has indeed seen such positive spillover. One study from 2016 found that the presence of Congolese refugees in western Uganda had increased consumption per household. Another estimates that each new refugee household boosts total income, including that of refugees, by $320-430 more than the cost of the aid the household is given. That rises to $560-670 when refugees are given cash instead of rations."
   },
   {
    "n": 50,
@@ -722,7 +721,8 @@ window.APP_EXAM_PAPERS['jud-109-1-juda004'] = {
     "Each new refugee household boosted total income more than the cost of the aid the household was given."
    ],
    "a": 3,
-   "exp": "✅ (D) 文中提到，估計每增加一戶難民，總收入（含難民收入）比該戶所受援助成本多出320至430美元，與選項相符。\n❌ (A) 中央政府並未承諾，學校、診所、道路只是長老 Butele「希望」得到的建設。\n❌ (B) 難民住在貧窮國家是因逃難所致，並非為了提振當地企業或吸引外援；那是部分地區產生的效果。\n❌ (C) 2016年研究發現剛果難民的存在「增加」而非減少每戶消費。\n📚 出處：英文閱讀測驗－細節是非題"
+   "exp": "✅ (D) 文中提到，估計每增加一戶難民，總收入（含難民收入）比該戶所受援助成本多出320至430美元，與選項相符。\n❌ (A) 中央政府並未承諾，學校、診所、道路只是長老 Butele「希望」得到的建設。\n❌ (B) 難民住在貧窮國家是因逃難所致，並非為了提振當地企業或吸引外援；那是部分地區產生的效果。\n❌ (C) 2016年研究發現剛果難民的存在「增加」而非減少每戶消費。\n📚 出處：英文閱讀測驗－細節是非題",
+   "psg": "Two years ago, a group of elders in a village in north-western Uganda agreed to lend their land to refugees from South Sudan. About 120,000 are now in the surrounding area. Here they live in tarpaulin shelters and mud-brick huts on a patch of scrub where cows once grazed. Kemis Butele, a gravel-voiced Ugandan elder, explains that hosting refugees is a way for a remote place, long neglected by the central government, to get noticed. He hopes for new schools, clinics and a decent road – and “that our children can get jobs.” There are more than 20 million refugees in the world today, more than at any time since the end of the second world war. Nearly 90% reside in poor countries. In many, to preserve jobs for natives, governments bar refugees from working in the formal economy. Uganda has shown how a different approach can reap dividends. The government gives refugees land plots and lets them work. In some places, the refugees boost local businesses and act as a magnet for foreign aid. Mr. Butele and many other Ugandans see their new neighbors as a benefit, not a burden. Sadly, such attitudes are still the exception. Refugees are “brothers and sisters,”say many Ugandans. Mr. Butele was once one himself. But the welcome is also a pragmatic one. Northern Uganda is so poor that some locals pose as refugees to receive food aid. Others see refugees as buyers for local goods. Elsewhere in Uganda has indeed seen such positive spillover. One study from 2016 found that the presence of Congolese refugees in western Uganda had increased consumption per household. Another estimates that each new refugee household boosts total income, including that of refugees, by $320-430 more than the cost of the aid the household is given. That rises to $560-670 when refugees are given cash instead of rations."
   }
  ]
 };

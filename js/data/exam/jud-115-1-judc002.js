@@ -642,7 +642,7 @@ window.APP_EXAM_PAPERS['jud-115-1-judc002'] = {
     "purposes",
     "blankets",
     "welfare",
-    "license請依下文回答第 46 題到第 50 題：There are many good reasons why many parents choose to get their kids a pet. First of all, caring for a dog, a cat or"
+    "license"
    ],
    "a": 1,
    "exp": "✅ (B) 「blankets」意為毯子，句意：他們把長者安置在溫暖環境中，並用毯子蓋住以減少熱量流失。\n❌ (A) 「purposes」意為目的，不能用來覆蓋身體。\n❌ (C) 「welfare」意為福利，為抽象名詞，語意不通。\n❌ (D) 「license」意為執照，語意不通。\n📚 出處：英文字彙－名詞語意「blanket」"
@@ -651,81 +651,76 @@ window.APP_EXAM_PAPERS['jud-115-1-judc002'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "honesty",
+    "responsibility",
+    "laziness",
+    "loneliness"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/115120_301_0205_46.webp",
-   "exp": "✅ (B) 「responsibility」意為責任感。後文說寵物不是玩具，需要每天餵食與清理，孩子因此學會管理時間、養成好習慣，可知照顧寵物能教孩子責任感。\n❌ (A) 「honesty」意為誠實，後文未提及。\n❌ (C) 「laziness」意為懶惰，與學習照顧寵物的正面效果相反。\n❌ (D) 「loneliness」意為孤單，不是照顧寵物要教給孩子的東西。\n📚 出處：英文克漏字－上下文語意推論（名詞）"
+   "exp": "✅ (B) 「responsibility」意為責任感。後文說寵物不是玩具，需要每天餵食與清理，孩子因此學會管理時間、養成好習慣，可知照顧寵物能教孩子責任感。\n❌ (A) 「honesty」意為誠實，後文未提及。\n❌ (C) 「laziness」意為懶惰，與學習照顧寵物的正面效果相反。\n❌ (D) 「loneliness」意為孤單，不是照顧寵物要教給孩子的東西。\n📚 出處：英文克漏字－上下文語意推論（名詞）",
+   "psg": "There are many good reasons why many parents choose to get their kids a pet. First of all, caring for a dog, a cat or other pets can teach kids 46 . A pet is no toy and it needs to be fed and cleaned up after on a daily basis. When kids help with care duties, they learn to manage their time and develop good habits for themselves and pets. Also, a pet can be a good source of comfort. It can keep kids 47 when they play with it. It makes kids feel more 48 and brings them joy. 49 , choosing the right pet for your kids is not as easy as it may seem. Many things 50 your children’s age, your lifestyle and care needs must all be carefully considered. After all, you want to ensure that both your kids and the new pet will be happy together for years to come."
   },
   {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "control",
+    "company",
+    "worry",
+    "wealth"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/115120_301_0205_47.webp",
-   "exp": "✅ (B) 「keep someone company」意為陪伴某人，句意：寵物是很好的安慰來源，孩子和牠玩時可以陪伴孩子。\n❌ (A) 「keep kids control」不合語法，語意也不通。\n❌ (C) 「worry」意為擔憂，與前句「安慰來源」矛盾。\n❌ (D) 「wealth」意為財富，語意不通。\n📚 出處：英文慣用語「keep someone company」"
+   "exp": "✅ (B) 「keep someone company」意為陪伴某人，句意：寵物是很好的安慰來源，孩子和牠玩時可以陪伴孩子。\n❌ (A) 「keep kids control」不合語法，語意也不通。\n❌ (C) 「worry」意為擔憂，與前句「安慰來源」矛盾。\n❌ (D) 「wealth」意為財富，語意不通。\n📚 出處：英文慣用語「keep someone company」",
+   "psg": "There are many good reasons why many parents choose to get their kids a pet. First of all, caring for a dog, a cat or other pets can teach kids 46 . A pet is no toy and it needs to be fed and cleaned up after on a daily basis. When kids help with care duties, they learn to manage their time and develop good habits for themselves and pets. Also, a pet can be a good source of comfort. It can keep kids 47 when they play with it. It makes kids feel more 48 and brings them joy. 49 , choosing the right pet for your kids is not as easy as it may seem. Many things 50 your children’s age, your lifestyle and care needs must all be carefully considered. After all, you want to ensure that both your kids and the new pet will be happy together for years to come."
   },
   {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 48 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "at risk",
+    "in time",
+    "on end",
+    "at ease"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/115120_301_0205_48.webp",
-   "exp": "✅ (D) 「at ease」意為安心、自在，句意：寵物讓孩子感到更安心並帶來快樂，與前文「安慰來源」一致。\n❌ (A) 「at risk」意為處於危險中，與正面語意相反。\n❌ (B) 「in time」意為及時，不能形容感受。\n❌ (C) 「on end」意為連續地或豎立著（如hair stands on end），語意不通。\n📚 出處：英文介系詞片語「at ease／at risk／in time／on end」"
+   "exp": "✅ (D) 「at ease」意為安心、自在，句意：寵物讓孩子感到更安心並帶來快樂，與前文「安慰來源」一致。\n❌ (A) 「at risk」意為處於危險中，與正面語意相反。\n❌ (B) 「in time」意為及時，不能形容感受。\n❌ (C) 「on end」意為連續地或豎立著（如hair stands on end），語意不通。\n📚 出處：英文介系詞片語「at ease／at risk／in time／on end」",
+   "psg": "There are many good reasons why many parents choose to get their kids a pet. First of all, caring for a dog, a cat or other pets can teach kids 46 . A pet is no toy and it needs to be fed and cleaned up after on a daily basis. When kids help with care duties, they learn to manage their time and develop good habits for themselves and pets. Also, a pet can be a good source of comfort. It can keep kids 47 when they play with it. It makes kids feel more 48 and brings them joy. 49 , choosing the right pet for your kids is not as easy as it may seem. Many things 50 your children’s age, your lifestyle and care needs must all be carefully considered. After all, you want to ensure that both your kids and the new pet will be happy together for years to come."
   },
   {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Instead",
+    "Therefore",
+    "Nevertheless",
+    "Otherwise"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/115120_301_0205_49.webp",
-   "exp": "✅ (C) 「Nevertheless」意為然而、儘管如此。前文講養寵物的好處，後文轉為選對寵物並不容易，前後語意轉折。\n❌ (A) 「Instead」意為反而、取而代之，用於替代，不是單純轉折。\n❌ (B) 「Therefore」意為因此，表因果，但前後不是因果關係。\n❌ (D) 「Otherwise」意為否則，表假設相反情況，語意不通。\n📚 出處：英文轉折詞與連接副詞「nevertheless」"
+   "exp": "✅ (C) 「Nevertheless」意為然而、儘管如此。前文講養寵物的好處，後文轉為選對寵物並不容易，前後語意轉折。\n❌ (A) 「Instead」意為反而、取而代之，用於替代，不是單純轉折。\n❌ (B) 「Therefore」意為因此，表因果，但前後不是因果關係。\n❌ (D) 「Otherwise」意為否則，表假設相反情況，語意不通。\n📚 出處：英文轉折詞與連接副詞「nevertheless」",
+   "psg": "There are many good reasons why many parents choose to get their kids a pet. First of all, caring for a dog, a cat or other pets can teach kids 46 . A pet is no toy and it needs to be fed and cleaned up after on a daily basis. When kids help with care duties, they learn to manage their time and develop good habits for themselves and pets. Also, a pet can be a good source of comfort. It can keep kids 47 when they play with it. It makes kids feel more 48 and brings them joy. 49 , choosing the right pet for your kids is not as easy as it may seem. Many things 50 your children’s age, your lifestyle and care needs must all be carefully considered. After all, you want to ensure that both your kids and the new pet will be happy together for years to come."
   },
   {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 50 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "such as",
+    "because of",
+    "in spite of",
+    "except for"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/115120_301_0205_50.webp",
-   "exp": "✅ (A) 「such as」意為例如，後面列舉孩子年齡、生活方式與照顧需求，正是舉例說明前面的「many things」。\n❌ (B) 「because of」意為因為，表原因，語意不通。\n❌ (C) 「in spite of」意為儘管，表讓步，語意不通。\n❌ (D) 「except for」意為除了…之外，與後句「都必須仔細考量」矛盾。\n📚 出處：英文片語介系詞「such as」（舉例）"
+   "exp": "✅ (A) 「such as」意為例如，後面列舉孩子年齡、生活方式與照顧需求，正是舉例說明前面的「many things」。\n❌ (B) 「because of」意為因為，表原因，語意不通。\n❌ (C) 「in spite of」意為儘管，表讓步，語意不通。\n❌ (D) 「except for」意為除了…之外，與後句「都必須仔細考量」矛盾。\n📚 出處：英文片語介系詞「such as」（舉例）",
+   "psg": "There are many good reasons why many parents choose to get their kids a pet. First of all, caring for a dog, a cat or other pets can teach kids 46 . A pet is no toy and it needs to be fed and cleaned up after on a daily basis. When kids help with care duties, they learn to manage their time and develop good habits for themselves and pets. Also, a pet can be a good source of comfort. It can keep kids 47 when they play with it. It makes kids feel more 48 and brings them joy. 49 , choosing the right pet for your kids is not as easy as it may seem. Many things 50 your children’s age, your lifestyle and care needs must all be carefully considered. After all, you want to ensure that both your kids and the new pet will be happy together for years to come."
   }
  ]
 };

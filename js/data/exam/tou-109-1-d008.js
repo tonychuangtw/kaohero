@@ -990,7 +990,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
     "Llueve mucho.",
     "Hace viento.",
     "Hay niebla.",
-    "Estamos a cuatro grados bajo cero.Hábitos alimenticios.La cocina española es una de las más variadas del mundo; los platos más típicos son:En el Norte, exquisitos platos de pescado y mariscos. En Asturias es típica la fabada, un guiso abase de alubias. En Castilla todo el mundo conoce el cocido, los callos y las carnes a la brasa. EnAndalucía, un plato excelente para el tiempo caluroso es el gazpacho, una sopa fría de tomate,pimiento, pepino, etc. En Valencia es típica la paella, que es un plato de arroz con casi cualquiercosa.En Hispanoamérica, la variedad es también muy grande. Por ejemplo, en Cuba y Colombiaencontramos el ajiaco, a base de verduras, pollo, pimienta y alcaparras. En Perú y Ecuador estípico el cebiche, que es pescado o marisco marinado en jugo de limón verde. En México están lasenchiladas, hechas con tortillas de harina de maíz rellenas de carne y chiles, así como los burritos oel guacamole, una salsa de aguacate.Por último, es común a todos los países hispanohablantes el gusto por la fruta, de la que existe unagran variedad, desde la fruta tropical hasta la mediterránea."
+    "Estamos a cuatro grados bajo cero."
    ],
    "a": 3,
    "exp": "✅ (D) ¿Qué temperatura hace? 問的是氣溫度數，回答 Estamos a cuatro grados bajo cero（零下四度）才用溫度作答。\n❌ (A) Llueve mucho 講的是降雨情形，不是溫度。\n❌ (B) Hace viento 講的是風大。\n❌ (C) Hay niebla 講的是起霧，屬天氣現象而非氣溫。\n📚 出處：西班牙語天氣表達（temperatura 與 tiempo 的區別）"
@@ -1007,7 +1007,8 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
     "Madrid"
    ],
    "a": 0,
-   "exp": "✅ (A) 文中明寫 En Asturias es típica la fabada, un guiso a base de alubias（阿斯圖里亞斯的代表菜是以白豆為底的燉菜 fabada）。\n❌ (B) 安達魯西亞文中對應的是 gazpacho（番茄冷湯）。\n❌ (C) 瓦倫西亞對應的是 paella（燉飯）。\n❌ (D) 文章談的是北部、卡斯提亞、安達魯西亞與瓦倫西亞，並未把 fabada 歸給馬德里。\n📚 出處：閱讀測驗本文（西班牙飲食習慣 Hábitos alimenticios）"
+   "exp": "✅ (A) 文中明寫 En Asturias es típica la fabada, un guiso a base de alubias（阿斯圖里亞斯的代表菜是以白豆為底的燉菜 fabada）。\n❌ (B) 安達魯西亞文中對應的是 gazpacho（番茄冷湯）。\n❌ (C) 瓦倫西亞對應的是 paella（燉飯）。\n❌ (D) 文章談的是北部、卡斯提亞、安達魯西亞與瓦倫西亞，並未把 fabada 歸給馬德里。\n📚 出處：閱讀測驗本文（西班牙飲食習慣 Hábitos alimenticios）",
+   "psg": "Hábitos alimenticios. La cocina española es una de las más variadas del mundo; los platos más típicos son: En el Norte, exquisitos platos de pescado y mariscos. En Asturias es típica la fabada, un guiso a base de alubias. En Castilla todo el mundo conoce el cocido, los callos y las carnes a la brasa. En Andalucía, un plato excelente para el tiempo caluroso es el gazpacho, una sopa fría de tomate, pimiento, pepino, etc. En Valencia es típica la paella, que es un plato de arroz con casi cualquier cosa. En Hispanoamérica, la variedad es también muy grande. Por ejemplo, en Cuba y Colombia encontramos el ajiaco, a base de verduras, pollo, pimienta y alcaparras. En Perú y Ecuador es típico el cebiche, que es pescado o marisco marinado en jugo de limón verde. En México están las enchiladas, hechas con tortillas de harina de maíz rellenas de carne y chiles, así como los burritos o el guacamole, una salsa de aguacate. Por último, es común a todos los países hispanohablantes el gusto por la fruta, de la que existe una gran variedad, desde la fruta tropical hasta la mediterránea."
   },
   {
    "n": 72,
@@ -1021,7 +1022,8 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
     "es una sopa fría de tomate, pimiento, pepino, etc."
    ],
    "a": 3,
-   "exp": "✅ (D) 文中定義 el gazpacho, una sopa fría de tomate, pimiento, pepino, etc.，即以番茄、青椒、小黃瓜等製成的冷湯，適合炎熱季節。\n❌ (A) 文中把 gazpacho 歸於安達魯西亞，不是馬德里。\n❌ (B) 以白豆為底的燉菜是 fabada。\n❌ (C) 文中強調它是 fría（冷的），不是熱湯。\n📚 出處：閱讀測驗本文（西班牙飲食習慣：gazpacho）"
+   "exp": "✅ (D) 文中定義 el gazpacho, una sopa fría de tomate, pimiento, pepino, etc.，即以番茄、青椒、小黃瓜等製成的冷湯，適合炎熱季節。\n❌ (A) 文中把 gazpacho 歸於安達魯西亞，不是馬德里。\n❌ (B) 以白豆為底的燉菜是 fabada。\n❌ (C) 文中強調它是 fría（冷的），不是熱湯。\n📚 出處：閱讀測驗本文（西班牙飲食習慣：gazpacho）",
+   "psg": "Hábitos alimenticios. La cocina española es una de las más variadas del mundo; los platos más típicos son: En el Norte, exquisitos platos de pescado y mariscos. En Asturias es típica la fabada, un guiso a base de alubias. En Castilla todo el mundo conoce el cocido, los callos y las carnes a la brasa. En Andalucía, un plato excelente para el tiempo caluroso es el gazpacho, una sopa fría de tomate, pimiento, pepino, etc. En Valencia es típica la paella, que es un plato de arroz con casi cualquier cosa. En Hispanoamérica, la variedad es también muy grande. Por ejemplo, en Cuba y Colombia encontramos el ajiaco, a base de verduras, pollo, pimienta y alcaparras. En Perú y Ecuador es típico el cebiche, que es pescado o marisco marinado en jugo de limón verde. En México están las enchiladas, hechas con tortillas de harina de maíz rellenas de carne y chiles, así como los burritos o el guacamole, una salsa de aguacate. Por último, es común a todos los países hispanohablantes el gusto por la fruta, de la que existe una gran variedad, desde la fruta tropical hasta la mediterránea."
   },
   {
    "n": 73,
@@ -1035,7 +1037,8 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
     "es un guiso de carne."
    ],
    "a": 1,
-   "exp": "✅ (B) 文中說 En Perú y Ecuador es típico el cebiche, que es pescado o marisco marinado en jugo de limón verde，即用青檸汁醃漬的魚或海鮮。\n❌ (A) 墨西哥的代表菜文中列的是 enchiladas、burritos 與 guacamole。\n❌ (C) 米飯加各種食材的熱菜是西班牙的 paella。\n❌ (D) 文中未把 cebiche 描述為肉類燉菜，它是生醃海鮮。\n📚 出處：閱讀測驗本文（西語美洲飲食：cebiche）"
+   "exp": "✅ (B) 文中說 En Perú y Ecuador es típico el cebiche, que es pescado o marisco marinado en jugo de limón verde，即用青檸汁醃漬的魚或海鮮。\n❌ (A) 墨西哥的代表菜文中列的是 enchiladas、burritos 與 guacamole。\n❌ (C) 米飯加各種食材的熱菜是西班牙的 paella。\n❌ (D) 文中未把 cebiche 描述為肉類燉菜，它是生醃海鮮。\n📚 出處：閱讀測驗本文（西語美洲飲食：cebiche）",
+   "psg": "Hábitos alimenticios. La cocina española es una de las más variadas del mundo; los platos más típicos son: En el Norte, exquisitos platos de pescado y mariscos. En Asturias es típica la fabada, un guiso a base de alubias. En Castilla todo el mundo conoce el cocido, los callos y las carnes a la brasa. En Andalucía, un plato excelente para el tiempo caluroso es el gazpacho, una sopa fría de tomate, pimiento, pepino, etc. En Valencia es típica la paella, que es un plato de arroz con casi cualquier cosa. En Hispanoamérica, la variedad es también muy grande. Por ejemplo, en Cuba y Colombia encontramos el ajiaco, a base de verduras, pollo, pimienta y alcaparras. En Perú y Ecuador es típico el cebiche, que es pescado o marisco marinado en jugo de limón verde. En México están las enchiladas, hechas con tortillas de harina de maíz rellenas de carne y chiles, así como los burritos o el guacamole, una salsa de aguacate. Por último, es común a todos los países hispanohablantes el gusto por la fruta, de la que existe una gran variedad, desde la fruta tropical hasta la mediterránea."
   },
   {
    "n": 74,
@@ -1049,7 +1052,8 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
     "es una sopa fría de verduras."
    ],
    "a": 1,
-   "exp": "✅ (B) 文中談墨西哥時寫 las enchiladas, hechas con tortillas de harina de maíz rellenas de carne y chiles, así como los burritos，把 burritos 與玉米粉餅皮包肉和辣椒的作法並列，故選此項。\n❌ (A) 瓦倫西亞的代表菜是 paella，不是 burritos。\n❌ (C) 文中沒有把 burritos 說成燉肉。\n❌ (D) 蔬菜冷湯指的是安達魯西亞的 gazpacho。\n📚 出處：閱讀測驗本文（墨西哥飲食：burritos）"
+   "exp": "✅ (B) 文中談墨西哥時寫 las enchiladas, hechas con tortillas de harina de maíz rellenas de carne y chiles, así como los burritos，把 burritos 與玉米粉餅皮包肉和辣椒的作法並列，故選此項。\n❌ (A) 瓦倫西亞的代表菜是 paella，不是 burritos。\n❌ (C) 文中沒有把 burritos 說成燉肉。\n❌ (D) 蔬菜冷湯指的是安達魯西亞的 gazpacho。\n📚 出處：閱讀測驗本文（墨西哥飲食：burritos）",
+   "psg": "Hábitos alimenticios. La cocina española es una de las más variadas del mundo; los platos más típicos son: En el Norte, exquisitos platos de pescado y mariscos. En Asturias es típica la fabada, un guiso a base de alubias. En Castilla todo el mundo conoce el cocido, los callos y las carnes a la brasa. En Andalucía, un plato excelente para el tiempo caluroso es el gazpacho, una sopa fría de tomate, pimiento, pepino, etc. En Valencia es típica la paella, que es un plato de arroz con casi cualquier cosa. En Hispanoamérica, la variedad es también muy grande. Por ejemplo, en Cuba y Colombia encontramos el ajiaco, a base de verduras, pollo, pimienta y alcaparras. En Perú y Ecuador es típico el cebiche, que es pescado o marisco marinado en jugo de limón verde. En México están las enchiladas, hechas con tortillas de harina de maíz rellenas de carne y chiles, así como los burritos o el guacamole, una salsa de aguacate. Por último, es común a todos los países hispanohablantes el gusto por la fruta, de la que existe una gran variedad, desde la fruta tropical hasta la mediterránea."
   },
   {
    "n": 75,
@@ -1060,10 +1064,11 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
     "es una salsa de aguacate.",
     "es una sopa fría de verduras.",
     "es una sopa de pollo.",
-    "es un plato de arroz.Setenta y tres años después de hundirse con más 1.500 pasajeros en las frías aguas de Atlánticonorte, el Titanic fue descubierto a casi 4.000 metros de profundidad y unos 800 kilómetros al surde la isla de Terranova. Para encontrar el buque, que en su época fue considerado“insumergible”, un equipo científico estadounidense y otro francés emplearon algunos de losmás avanzados artefactos. Entre ellos, se encontraban un sonar de alta resolución, que describe conexactitud el perfil del lecho marino, y un vehículo no tripulado, que puede obtener imágenes hasta6.000 metros bajo el nivel de la superficie del océano. Este sumergible, diseñado para la Armadade EE.UU., consiste básicamente en una armazón de metal, de aproximadamente 5 metros delargo, en cuyo interior hay luces estroboscópicas, sonares laterales y cámaras resistentes al agua yla presión. Cuando el sonar registra un posible objetivo, las cámaras son enfocadas en esadirección y sus imágenes se transmiten, a través de un cable conector, a los ordenadores y pantallasinstalados en el buque-madre."
+    "es un plato de arroz."
    ],
    "a": 0,
-   "exp": "✅ (A) 文末提到墨西哥的 el guacamole, una salsa de aguacate，即酪梨製成的醬料。\n❌ (B) 蔬菜冷湯是安達魯西亞的 gazpacho。\n❌ (C) 以蔬菜、雞肉、胡椒與續隨子做的雞湯類菜餚是古巴、哥倫比亞的 ajiaco。\n❌ (D) 米飯類菜餚是西班牙的 paella。\n📚 出處：閱讀測驗本文（墨西哥飲食：guacamole）"
+   "exp": "✅ (A) 文末提到墨西哥的 el guacamole, una salsa de aguacate，即酪梨製成的醬料。\n❌ (B) 蔬菜冷湯是安達魯西亞的 gazpacho。\n❌ (C) 以蔬菜、雞肉、胡椒與續隨子做的雞湯類菜餚是古巴、哥倫比亞的 ajiaco。\n❌ (D) 米飯類菜餚是西班牙的 paella。\n📚 出處：閱讀測驗本文（墨西哥飲食：guacamole）",
+   "psg": "Hábitos alimenticios. La cocina española es una de las más variadas del mundo; los platos más típicos son: En el Norte, exquisitos platos de pescado y mariscos. En Asturias es típica la fabada, un guiso a base de alubias. En Castilla todo el mundo conoce el cocido, los callos y las carnes a la brasa. En Andalucía, un plato excelente para el tiempo caluroso es el gazpacho, una sopa fría de tomate, pimiento, pepino, etc. En Valencia es típica la paella, que es un plato de arroz con casi cualquier cosa. En Hispanoamérica, la variedad es también muy grande. Por ejemplo, en Cuba y Colombia encontramos el ajiaco, a base de verduras, pollo, pimienta y alcaparras. En Perú y Ecuador es típico el cebiche, que es pescado o marisco marinado en jugo de limón verde. En México están las enchiladas, hechas con tortillas de harina de maíz rellenas de carne y chiles, así como los burritos o el guacamole, una salsa de aguacate. Por último, es común a todos los países hispanohablantes el gusto por la fruta, de la que existe una gran variedad, desde la fruta tropical hasta la mediterránea."
   },
   {
    "n": 76,
@@ -1077,7 +1082,8 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
     "artefacto"
    ],
    "a": 0,
-   "exp": "✅ (A) 文中稱鐵達尼號為 buque，載逾 1,500 名乘客沉沒於北大西洋，當年被認為 insumergible（不沉之船），這正是橫渡大西洋的客輪 transatlántico。\n❌ (B) iceberg 是冰山，是撞擊的對象而非船本身。\n❌ (C) astillero 是造船廠，指建造地點。\n❌ (D) artefacto 在文中指搜尋時使用的精密裝置，不是鐵達尼號。\n📚 出處：閱讀測驗本文（鐵達尼號沉船與搜尋）"
+   "exp": "✅ (A) 文中稱鐵達尼號為 buque，載逾 1,500 名乘客沉沒於北大西洋，當年被認為 insumergible（不沉之船），這正是橫渡大西洋的客輪 transatlántico。\n❌ (B) iceberg 是冰山，是撞擊的對象而非船本身。\n❌ (C) astillero 是造船廠，指建造地點。\n❌ (D) artefacto 在文中指搜尋時使用的精密裝置，不是鐵達尼號。\n📚 出處：閱讀測驗本文（鐵達尼號沉船與搜尋）",
+   "psg": "Setenta y tres años después de hundirse con más 1.500 pasajeros en las frías aguas de Atlántico norte, el Titanic fue descubierto a casi 4.000 metros de profundidad y unos 800 kilómetros al sur de la isla de Terranova. Para encontrar el buque, que en su época fue considerado “insumergible”, un equipo científico estadounidense y otro francés emplearon algunos de los más avanzados artefactos. Entre ellos, se encontraban un sonar de alta resolución, que describe con exactitud el perfil del lecho marino, y un vehículo no tripulado, que puede obtener imágenes hasta 6.000 metros bajo el nivel de la superficie del océano. Este sumergible, diseñado para la Armada de EE.UU., consiste básicamente en una armazón de metal, de aproximadamente 5 metros de largo, en cuyo interior hay luces estroboscópicas, sonares laterales y cámaras resistentes al agua y la presión. Cuando el sonar registra un posible objetivo, las cámaras son enfocadas en esa dirección y sus imágenes se transmiten, a través de un cable conector, a los ordenadores y pantallas instalados en el buque-madre."
   },
   {
    "n": 77,
@@ -1091,7 +1097,8 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
     "1.500"
    ],
    "a": 3,
-   "exp": "✅ (D) 文章開頭寫 después de hundirse con más de 1.500 pasajeros，即與一千五百多名乘客一同沉沒，故罹難人數為 1.500。\n❌ (A) 73 是沉沒後到被發現所經過的年數。\n❌ (B) 4.000 是船骸所在的海水深度（公尺）。\n❌ (C) 800 是船骸距紐芬蘭島以南的公里數。\n📚 出處：閱讀測驗本文（鐵達尼號：數字細節辨識）"
+   "exp": "✅ (D) 文章開頭寫 después de hundirse con más de 1.500 pasajeros，即與一千五百多名乘客一同沉沒，故罹難人數為 1.500。\n❌ (A) 73 是沉沒後到被發現所經過的年數。\n❌ (B) 4.000 是船骸所在的海水深度（公尺）。\n❌ (C) 800 是船骸距紐芬蘭島以南的公里數。\n📚 出處：閱讀測驗本文（鐵達尼號：數字細節辨識）",
+   "psg": "Setenta y tres años después de hundirse con más 1.500 pasajeros en las frías aguas de Atlántico norte, el Titanic fue descubierto a casi 4.000 metros de profundidad y unos 800 kilómetros al sur de la isla de Terranova. Para encontrar el buque, que en su época fue considerado “insumergible”, un equipo científico estadounidense y otro francés emplearon algunos de los más avanzados artefactos. Entre ellos, se encontraban un sonar de alta resolución, que describe con exactitud el perfil del lecho marino, y un vehículo no tripulado, que puede obtener imágenes hasta 6.000 metros bajo el nivel de la superficie del océano. Este sumergible, diseñado para la Armada de EE.UU., consiste básicamente en una armazón de metal, de aproximadamente 5 metros de largo, en cuyo interior hay luces estroboscópicas, sonares laterales y cámaras resistentes al agua y la presión. Cuando el sonar registra un posible objetivo, las cámaras son enfocadas en esa dirección y sus imágenes se transmiten, a través de un cable conector, a los ordenadores y pantallas instalados en el buque-madre."
   },
   {
    "n": 78,
@@ -1105,7 +1112,8 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
     "La Armada de EE.UU."
    ],
    "a": 2,
-   "exp": "✅ (C) 文中說那是 un vehículo no tripulado（無人載具），既然無人駕駛，答案是 Nadie（上面沒有任何人）。\n❌ (A) 美國科學團隊是操作者，留在母船上透過纜線接收畫面，並未搭乘該潛具。\n❌ (B) 法國團隊同樣只是參與搜尋作業的一方，文中沒有任何人隨艇下潛的敘述。\n❌ (D) 美國海軍是該潛水器的設計委託方（diseñado para la Armada de EE.UU.），不代表艇上載人。\n📚 出處：閱讀測驗本文（鐵達尼號：vehículo no tripulado）"
+   "exp": "✅ (C) 文中說那是 un vehículo no tripulado（無人載具），既然無人駕駛，答案是 Nadie（上面沒有任何人）。\n❌ (A) 美國科學團隊是操作者，留在母船上透過纜線接收畫面，並未搭乘該潛具。\n❌ (B) 法國團隊同樣只是參與搜尋作業的一方，文中沒有任何人隨艇下潛的敘述。\n❌ (D) 美國海軍是該潛水器的設計委託方（diseñado para la Armada de EE.UU.），不代表艇上載人。\n📚 出處：閱讀測驗本文（鐵達尼號：vehículo no tripulado）",
+   "psg": "Setenta y tres años después de hundirse con más 1.500 pasajeros en las frías aguas de Atlántico norte, el Titanic fue descubierto a casi 4.000 metros de profundidad y unos 800 kilómetros al sur de la isla de Terranova. Para encontrar el buque, que en su época fue considerado “insumergible”, un equipo científico estadounidense y otro francés emplearon algunos de los más avanzados artefactos. Entre ellos, se encontraban un sonar de alta resolución, que describe con exactitud el perfil del lecho marino, y un vehículo no tripulado, que puede obtener imágenes hasta 6.000 metros bajo el nivel de la superficie del océano. Este sumergible, diseñado para la Armada de EE.UU., consiste básicamente en una armazón de metal, de aproximadamente 5 metros de largo, en cuyo interior hay luces estroboscópicas, sonares laterales y cámaras resistentes al agua y la presión. Cuando el sonar registra un posible objetivo, las cámaras son enfocadas en esa dirección y sus imágenes se transmiten, a través de un cable conector, a los ordenadores y pantallas instalados en el buque-madre."
   },
   {
    "n": 79,
@@ -1119,7 +1127,8 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
     "Cámaras."
    ],
    "a": 1,
-   "exp": "✅ (B) 文中列出潛水器內部有 luces estroboscópicas、sonares laterales 與 cámaras；agua y presión 出現在 cámaras resistentes al agua y la presión 這個修飾語中，指攝影機「耐水壓」，並不是裝在裡面的物件，故為正解。\n❌ (A) 閃光燈明文寫在內部配備中。\n❌ (C) 側掃聲納同樣列於內部配備。\n❌ (D) 攝影機也是內部配備之一。\n📚 出處：閱讀測驗本文（鐵達尼號：潛水器配備）"
+   "exp": "✅ (B) 文中列出潛水器內部有 luces estroboscópicas、sonares laterales 與 cámaras；agua y presión 出現在 cámaras resistentes al agua y la presión 這個修飾語中，指攝影機「耐水壓」，並不是裝在裡面的物件，故為正解。\n❌ (A) 閃光燈明文寫在內部配備中。\n❌ (C) 側掃聲納同樣列於內部配備。\n❌ (D) 攝影機也是內部配備之一。\n📚 出處：閱讀測驗本文（鐵達尼號：潛水器配備）",
+   "psg": "Setenta y tres años después de hundirse con más 1.500 pasajeros en las frías aguas de Atlántico norte, el Titanic fue descubierto a casi 4.000 metros de profundidad y unos 800 kilómetros al sur de la isla de Terranova. Para encontrar el buque, que en su época fue considerado “insumergible”, un equipo científico estadounidense y otro francés emplearon algunos de los más avanzados artefactos. Entre ellos, se encontraban un sonar de alta resolución, que describe con exactitud el perfil del lecho marino, y un vehículo no tripulado, que puede obtener imágenes hasta 6.000 metros bajo el nivel de la superficie del océano. Este sumergible, diseñado para la Armada de EE.UU., consiste básicamente en una armazón de metal, de aproximadamente 5 metros de largo, en cuyo interior hay luces estroboscópicas, sonares laterales y cámaras resistentes al agua y la presión. Cuando el sonar registra un posible objetivo, las cámaras son enfocadas en esa dirección y sus imágenes se transmiten, a través de un cable conector, a los ordenadores y pantallas instalados en el buque-madre."
   },
   {
    "n": 80,
@@ -1133,7 +1142,8 @@ window.APP_EXAM_PAPERS['tou-109-1-d008'] = {
     "Al lecho marino."
    ],
    "a": 0,
-   "exp": "✅ (A) 文末說明聲納偵測到目標後，攝影機轉向該方向，影像 se transmiten, a través de un cable conector, a los ordenadores y pantallas instalados en el buque-madre，即傳回母船。\n❌ (B) 潛水器本身是發送端，不是資訊的目的地。\n❌ (C) insumergible（不沉的）是形容當年的鐵達尼號，不是接收單位。\n❌ (D) lecho marino 是海床，是被掃描的對象。\n📚 出處：閱讀測驗本文（鐵達尼號：影像傳輸至母船）"
+   "exp": "✅ (A) 文末說明聲納偵測到目標後，攝影機轉向該方向，影像 se transmiten, a través de un cable conector, a los ordenadores y pantallas instalados en el buque-madre，即傳回母船。\n❌ (B) 潛水器本身是發送端，不是資訊的目的地。\n❌ (C) insumergible（不沉的）是形容當年的鐵達尼號，不是接收單位。\n❌ (D) lecho marino 是海床，是被掃描的對象。\n📚 出處：閱讀測驗本文（鐵達尼號：影像傳輸至母船）",
+   "psg": "Setenta y tres años después de hundirse con más 1.500 pasajeros en las frías aguas de Atlántico norte, el Titanic fue descubierto a casi 4.000 metros de profundidad y unos 800 kilómetros al sur de la isla de Terranova. Para encontrar el buque, que en su época fue considerado “insumergible”, un equipo científico estadounidense y otro francés emplearon algunos de los más avanzados artefactos. Entre ellos, se encontraban un sonar de alta resolución, que describe con exactitud el perfil del lecho marino, y un vehículo no tripulado, que puede obtener imágenes hasta 6.000 metros bajo el nivel de la superficie del océano. Este sumergible, diseñado para la Armada de EE.UU., consiste básicamente en una armazón de metal, de aproximadamente 5 metros de largo, en cuyo interior hay luces estroboscópicas, sonares laterales y cámaras resistentes al agua y la presión. Cuando el sonar registra un posible objetivo, las cámaras son enfocadas en esa dirección y sus imágenes se transmiten, a través de un cable conector, a los ordenadores y pantallas instalados en el buque-madre."
   }
  ]
 };

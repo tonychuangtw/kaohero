@@ -1060,7 +1060,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
     "8% pesakit tidak sedar hidap diabetes",
     "8% pesakit tidak sedar hidap bulimia",
     "penyakit kencing manis tidak membahayakan",
-    "diabetes boleh dikesan melalui pemeriksaan X-rayIndustri kraf tangan tradisional merupakan kerja penghasilan kraf tangan tradisional seperti batik, wayang,"
+    "diabetes boleh dikesan melalui pemeriksaan X-ray"
    ],
    "a": 0,
    "exp": "✅ (A) 引文開頭即指出約 8% 的糖尿病患者不知自己罹病，為全文傳達的主要訊息。\n❌ (B) bulimia（暴食症）文中未提及，屬錯誤置換。\n❌ (C) 糖尿病並非無害，文中強調其併發症風險。\n❌ (D) 文中主張以驗血檢測，而非 X 光檢查。\n📚 出處：閱讀理解：文章主旨之歸納"
@@ -1077,7 +1077,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
     "Industri yang tidak ada masa depan."
    ],
    "a": 2,
-   "exp": "✅ (C) 引文定義傳統手工藝為產製蠟染、皮影等傳統藝術品的行業，故選「產製傳統藝術品的行業」。\n❌ (A) 手工藝與旅遊業關係密切，說「無關」錯誤。\n❌ (B) 鹹魚與椰漿飯屬食品製作，非傳統工藝。\n❌ (D) 文中強調其發展潛力，說「沒有前途」錯誤。\n📚 出處：閱讀理解：傳統手工藝產業之定義"
+   "exp": "✅ (C) 引文定義傳統手工藝為產製蠟染、皮影等傳統藝術品的行業，故選「產製傳統藝術品的行業」。\n❌ (A) 手工藝與旅遊業關係密切，說「無關」錯誤。\n❌ (B) 鹹魚與椰漿飯屬食品製作，非傳統工藝。\n❌ (D) 文中強調其發展潛力，說「沒有前途」錯誤。\n📚 出處：閱讀理解：傳統手工藝產業之定義",
+   "psg": "Industri kraf tangan tradisional merupakan kerja penghasilan kraf tangan tradisional seperti batik, wayang, gasing dan sebagainya. Industri ini berkait rapat dengan industri pelancongan, terutamanya di desa dan juga di tempat pelancongan. Industri ini merupakan satu industri yang berpotensi besar untuk membantu meningkatkan tahap kehidupan masyarakat terutama masyarakat desa dan sementara itu juga memain peranan penting dalam mewarisi kesenian penduduk tempatan. Oleh itu, pelbagai tindakan boleh dilakukan untuk memajukan industri ini ke tingkat yang lebih baik lagi. Langkah yang paling wajar untuk memajukan industri ini adalah dengan membina lebih banyak pusat kraf tangan di tempat yang berkenaan. Dengan adanya penubuhan pusat kraf tangan, sudah pasti akan menggalakkan pekerjaan kraf dan meningkatkan penjualan kraf. Dengan itu, banyak produk kraf boleh dipamerkan dan mudah untuk diperoleh oleh pelancong terutama dari luar negeri. Sementara itu, pusat ini juga boleh dijadikan sebagai tempat mendidik pengusaha atau seniman supaya cara pembuatan kraf boleh diwarisi. Selain itu, kerajaan juga harus mengambil tindakan untuk meningkatkan produktiviti industri ini. Pengenalan teknologi dan reka bentuk yang unik dapat meninggikan lagi keluaran produk industri ini supaya kos menjadi lebih murah dan harga menjadi lebih kompetitif. Produktiviti yang tinggi juga menjadikan industri ini lebih berdaya saing dan kreatif untuk memastikan produk mereka terus mendapat tempat dalam hati pelancong. Kesimpulannya, negara kita mempunyai banyak kraf tangan yang sangat menarik dan dengan tindakan seperti yang disebutkan tadi pasti boleh membantu meningkatkan produktiviti industri kraf tangan."
   },
   {
    "n": 77,
@@ -1091,7 +1092,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
     "mengecilkan"
    ],
    "a": 1,
-   "exp": "✅ (B) meningkatkan 意為「提升、提高」，meninggikan 亦有「提高、增高」之意，可替換。\n❌ (A) menurunkan 意為「降低」，語意相反。\n❌ (C) membesarkan 意為「擴大、養大」，用於事業規模或人，較不合。\n❌ (D) mengecilkan 意為「縮小」，語意相反。\n📚 出處：馬來語近義詞：meningkatkan 之同義替換"
+   "exp": "✅ (B) meningkatkan 意為「提升、提高」，meninggikan 亦有「提高、增高」之意，可替換。\n❌ (A) menurunkan 意為「降低」，語意相反。\n❌ (C) membesarkan 意為「擴大、養大」，用於事業規模或人，較不合。\n❌ (D) mengecilkan 意為「縮小」，語意相反。\n📚 出處：馬來語近義詞：meningkatkan 之同義替換",
+   "psg": "Industri kraf tangan tradisional merupakan kerja penghasilan kraf tangan tradisional seperti batik, wayang, gasing dan sebagainya. Industri ini berkait rapat dengan industri pelancongan, terutamanya di desa dan juga di tempat pelancongan. Industri ini merupakan satu industri yang berpotensi besar untuk membantu meningkatkan tahap kehidupan masyarakat terutama masyarakat desa dan sementara itu juga memain peranan penting dalam mewarisi kesenian penduduk tempatan. Oleh itu, pelbagai tindakan boleh dilakukan untuk memajukan industri ini ke tingkat yang lebih baik lagi. Langkah yang paling wajar untuk memajukan industri ini adalah dengan membina lebih banyak pusat kraf tangan di tempat yang berkenaan. Dengan adanya penubuhan pusat kraf tangan, sudah pasti akan menggalakkan pekerjaan kraf dan meningkatkan penjualan kraf. Dengan itu, banyak produk kraf boleh dipamerkan dan mudah untuk diperoleh oleh pelancong terutama dari luar negeri. Sementara itu, pusat ini juga boleh dijadikan sebagai tempat mendidik pengusaha atau seniman supaya cara pembuatan kraf boleh diwarisi. Selain itu, kerajaan juga harus mengambil tindakan untuk meningkatkan produktiviti industri ini. Pengenalan teknologi dan reka bentuk yang unik dapat meninggikan lagi keluaran produk industri ini supaya kos menjadi lebih murah dan harga menjadi lebih kompetitif. Produktiviti yang tinggi juga menjadikan industri ini lebih berdaya saing dan kreatif untuk memastikan produk mereka terus mendapat tempat dalam hati pelancong. Kesimpulannya, negara kita mempunyai banyak kraf tangan yang sangat menarik dan dengan tindakan seperti yang disebutkan tadi pasti boleh membantu meningkatkan produktiviti industri kraf tangan."
   },
   {
    "n": 78,
@@ -1105,7 +1107,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
     "berdiri"
    ],
    "a": 0,
-   "exp": "✅ (A) membina 意為「建立、建設」，menubuhkan 意為「創立、設立」，兩者為同義詞。\n❌ (B) menaikkan 意為「提高」，與「建立」不同。\n❌ (C) mencari 意為「尋找」，語意不符。\n❌ (D) berdiri 意為「站立」，非及物動詞，不能替換 membina。\n📚 出處：馬來語近義詞：membina 與 menubuhkan"
+   "exp": "✅ (A) membina 意為「建立、建設」，menubuhkan 意為「創立、設立」，兩者為同義詞。\n❌ (B) menaikkan 意為「提高」，與「建立」不同。\n❌ (C) mencari 意為「尋找」，語意不符。\n❌ (D) berdiri 意為「站立」，非及物動詞，不能替換 membina。\n📚 出處：馬來語近義詞：membina 與 menubuhkan",
+   "psg": "Industri kraf tangan tradisional merupakan kerja penghasilan kraf tangan tradisional seperti batik, wayang, gasing dan sebagainya. Industri ini berkait rapat dengan industri pelancongan, terutamanya di desa dan juga di tempat pelancongan. Industri ini merupakan satu industri yang berpotensi besar untuk membantu meningkatkan tahap kehidupan masyarakat terutama masyarakat desa dan sementara itu juga memain peranan penting dalam mewarisi kesenian penduduk tempatan. Oleh itu, pelbagai tindakan boleh dilakukan untuk memajukan industri ini ke tingkat yang lebih baik lagi. Langkah yang paling wajar untuk memajukan industri ini adalah dengan membina lebih banyak pusat kraf tangan di tempat yang berkenaan. Dengan adanya penubuhan pusat kraf tangan, sudah pasti akan menggalakkan pekerjaan kraf dan meningkatkan penjualan kraf. Dengan itu, banyak produk kraf boleh dipamerkan dan mudah untuk diperoleh oleh pelancong terutama dari luar negeri. Sementara itu, pusat ini juga boleh dijadikan sebagai tempat mendidik pengusaha atau seniman supaya cara pembuatan kraf boleh diwarisi. Selain itu, kerajaan juga harus mengambil tindakan untuk meningkatkan produktiviti industri ini. Pengenalan teknologi dan reka bentuk yang unik dapat meninggikan lagi keluaran produk industri ini supaya kos menjadi lebih murah dan harga menjadi lebih kompetitif. Produktiviti yang tinggi juga menjadikan industri ini lebih berdaya saing dan kreatif untuk memastikan produk mereka terus mendapat tempat dalam hati pelancong. Kesimpulannya, negara kita mempunyai banyak kraf tangan yang sangat menarik dan dengan tindakan seperti yang disebutkan tadi pasti boleh membantu meningkatkan produktiviti industri kraf tangan."
   },
   {
    "n": 79,
@@ -1119,7 +1122,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
     "Sewa bangunan di sekitarnya akan naik"
    ],
    "a": 3,
-   "exp": "✅ (D) 「周边建筑物租金上漲」並非設立手工藝中心的好處，文中亦未提及，故為例外項。\n❌ (A) 工藝品可在中心展示，為文中所述好處。\n❌ (B) 可提升工藝品銷售，為文中所述好處。\n❌ (C) 工藝教育更為發展，為文中所述好處。\n📚 出處：閱讀理解：設立手工藝中心之效益判斷"
+   "exp": "✅ (D) 「周边建筑物租金上漲」並非設立手工藝中心的好處，文中亦未提及，故為例外項。\n❌ (A) 工藝品可在中心展示，為文中所述好處。\n❌ (B) 可提升工藝品銷售，為文中所述好處。\n❌ (C) 工藝教育更為發展，為文中所述好處。\n📚 出處：閱讀理解：設立手工藝中心之效益判斷",
+   "psg": "Industri kraf tangan tradisional merupakan kerja penghasilan kraf tangan tradisional seperti batik, wayang, gasing dan sebagainya. Industri ini berkait rapat dengan industri pelancongan, terutamanya di desa dan juga di tempat pelancongan. Industri ini merupakan satu industri yang berpotensi besar untuk membantu meningkatkan tahap kehidupan masyarakat terutama masyarakat desa dan sementara itu juga memain peranan penting dalam mewarisi kesenian penduduk tempatan. Oleh itu, pelbagai tindakan boleh dilakukan untuk memajukan industri ini ke tingkat yang lebih baik lagi. Langkah yang paling wajar untuk memajukan industri ini adalah dengan membina lebih banyak pusat kraf tangan di tempat yang berkenaan. Dengan adanya penubuhan pusat kraf tangan, sudah pasti akan menggalakkan pekerjaan kraf dan meningkatkan penjualan kraf. Dengan itu, banyak produk kraf boleh dipamerkan dan mudah untuk diperoleh oleh pelancong terutama dari luar negeri. Sementara itu, pusat ini juga boleh dijadikan sebagai tempat mendidik pengusaha atau seniman supaya cara pembuatan kraf boleh diwarisi. Selain itu, kerajaan juga harus mengambil tindakan untuk meningkatkan produktiviti industri ini. Pengenalan teknologi dan reka bentuk yang unik dapat meninggikan lagi keluaran produk industri ini supaya kos menjadi lebih murah dan harga menjadi lebih kompetitif. Produktiviti yang tinggi juga menjadikan industri ini lebih berdaya saing dan kreatif untuk memastikan produk mereka terus mendapat tempat dalam hati pelancong. Kesimpulannya, negara kita mempunyai banyak kraf tangan yang sangat menarik dan dengan tindakan seperti yang disebutkan tadi pasti boleh membantu meningkatkan produktiviti industri kraf tangan."
   },
   {
    "n": 80,
@@ -1133,7 +1137,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
     "lokasi"
    ],
    "a": 2,
-   "exp": "✅ (C) berdaya saing 意為「有競爭力的」，kompetitif 亦意為「競爭性的」，兩者同義。\n❌ (A) kreatif 意為「有創意的」，非「競爭」之意。\n❌ (B) komposisi 意為「組成、作曲」，語意不符。\n❌ (D) lokasi 意為「地點」，與競爭力無關。\n📚 出處：馬來語近義詞：berdaya saing 與 kompetitif"
+   "exp": "✅ (C) berdaya saing 意為「有競爭力的」，kompetitif 亦意為「競爭性的」，兩者同義。\n❌ (A) kreatif 意為「有創意的」，非「競爭」之意。\n❌ (B) komposisi 意為「組成、作曲」，語意不符。\n❌ (D) lokasi 意為「地點」，與競爭力無關。\n📚 出處：馬來語近義詞：berdaya saing 與 kompetitif",
+   "psg": "Industri kraf tangan tradisional merupakan kerja penghasilan kraf tangan tradisional seperti batik, wayang, gasing dan sebagainya. Industri ini berkait rapat dengan industri pelancongan, terutamanya di desa dan juga di tempat pelancongan. Industri ini merupakan satu industri yang berpotensi besar untuk membantu meningkatkan tahap kehidupan masyarakat terutama masyarakat desa dan sementara itu juga memain peranan penting dalam mewarisi kesenian penduduk tempatan. Oleh itu, pelbagai tindakan boleh dilakukan untuk memajukan industri ini ke tingkat yang lebih baik lagi. Langkah yang paling wajar untuk memajukan industri ini adalah dengan membina lebih banyak pusat kraf tangan di tempat yang berkenaan. Dengan adanya penubuhan pusat kraf tangan, sudah pasti akan menggalakkan pekerjaan kraf dan meningkatkan penjualan kraf. Dengan itu, banyak produk kraf boleh dipamerkan dan mudah untuk diperoleh oleh pelancong terutama dari luar negeri. Sementara itu, pusat ini juga boleh dijadikan sebagai tempat mendidik pengusaha atau seniman supaya cara pembuatan kraf boleh diwarisi. Selain itu, kerajaan juga harus mengambil tindakan untuk meningkatkan produktiviti industri ini. Pengenalan teknologi dan reka bentuk yang unik dapat meninggikan lagi keluaran produk industri ini supaya kos menjadi lebih murah dan harga menjadi lebih kompetitif. Produktiviti yang tinggi juga menjadikan industri ini lebih berdaya saing dan kreatif untuk memastikan produk mereka terus mendapat tempat dalam hati pelancong. Kesimpulannya, negara kita mempunyai banyak kraf tangan yang sangat menarik dan dengan tindakan seperti yang disebutkan tadi pasti boleh membantu meningkatkan produktiviti industri kraf tangan."
   }
  ]
 };

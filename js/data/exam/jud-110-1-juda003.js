@@ -150,7 +150,7 @@ window.APP_EXAM_PAPERS['jud-110-1-juda003'] = {
     "reciprocal",
     "recreational",
     "redundant",
-    "respective請依下文回答第 11 題至第 15 題One of the ironies of modern life is that everyone is glued to their phones, but nobody uses them as"
+    "respective"
    ],
    "a": 0,
    "exp": "✅ (A) reciprocal 是「相互的、對等的」，後句說一方熱衷互訪、另一方無意維持合作，正說明兩校關係「不對等」。\n❌ (B) recreational 是「娛樂的、休閒的」，與雙方態度落差無關。\n❌ (C) redundant 是「多餘的、冗贅的」，無法對應後句的解釋。\n❌ (D) respective 是「各自的」，多置於名詞前，且不能說明單方面熱衷的情況。\n📚 出處：英文字彙—形容詞辨析（reciprocal 相互的）"
@@ -159,236 +159,221 @@ window.APP_EXAM_PAPERS['jud-110-1-juda003'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 11 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "involves",
+    "evolves",
+    "revolves",
+    "solves"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/110130_401_0204_11.webp"
+   "psg": "One of the ironies of modern life is that everyone is glued to their phones, but nobody uses them as phones anymore. Phone calls are becoming relics of a bygone era, the “phone” part of a smartphone turning vestigial as communication 11 , willingly or not, into data-oriented formats like text messaging and chat apps. The distaste for telephony is especially acute among Millennials, 12 have come of age in a world of AIM and texting, then gchat and iMessage, but it’s hardly limited to young people. When asked, people with a distaste for phone calls argue that they are 13 , especially given alternative methods of contact that don’t make unbidden demands for someone’s undivided attention. In response, some have been diagnosed with a kind of telephoniphobia among this set. When even initiating phone calls is a problem—and even 14 ones, like phoning the local Thai place to order takeout—then anxiety rather than habit may be to blame. But when it 15 taking phone calls, nobody seems to have admitted that using the telephone today is a different material experience than it was 20 or 30 years ago. The telephone used to be truly great, partly because of the situation of its use, and partly because of the nature of the apparatus we used to refer to as the “telephone”—especially the handset."
   },
   {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 12 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "whom",
+    "that",
+    "which",
+    "who"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/110130_401_0204_12.webp"
+   "psg": "One of the ironies of modern life is that everyone is glued to their phones, but nobody uses them as phones anymore. Phone calls are becoming relics of a bygone era, the “phone” part of a smartphone turning vestigial as communication 11 , willingly or not, into data-oriented formats like text messaging and chat apps. The distaste for telephony is especially acute among Millennials, 12 have come of age in a world of AIM and texting, then gchat and iMessage, but it’s hardly limited to young people. When asked, people with a distaste for phone calls argue that they are 13 , especially given alternative methods of contact that don’t make unbidden demands for someone’s undivided attention. In response, some have been diagnosed with a kind of telephoniphobia among this set. When even initiating phone calls is a problem—and even 14 ones, like phoning the local Thai place to order takeout—then anxiety rather than habit may be to blame. But when it 15 taking phone calls, nobody seems to have admitted that using the telephone today is a different material experience than it was 20 or 30 years ago. The telephone used to be truly great, partly because of the situation of its use, and partly because of the nature of the apparatus we used to refer to as the “telephone”—especially the handset."
   },
   {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 13 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "inprobable",
+    "informative",
+    "intrusive",
+    "instrumental"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/110130_401_0204_13.webp"
+   "psg": "One of the ironies of modern life is that everyone is glued to their phones, but nobody uses them as phones anymore. Phone calls are becoming relics of a bygone era, the “phone” part of a smartphone turning vestigial as communication 11 , willingly or not, into data-oriented formats like text messaging and chat apps. The distaste for telephony is especially acute among Millennials, 12 have come of age in a world of AIM and texting, then gchat and iMessage, but it’s hardly limited to young people. When asked, people with a distaste for phone calls argue that they are 13 , especially given alternative methods of contact that don’t make unbidden demands for someone’s undivided attention. In response, some have been diagnosed with a kind of telephoniphobia among this set. When even initiating phone calls is a problem—and even 14 ones, like phoning the local Thai place to order takeout—then anxiety rather than habit may be to blame. But when it 15 taking phone calls, nobody seems to have admitted that using the telephone today is a different material experience than it was 20 or 30 years ago. The telephone used to be truly great, partly because of the situation of its use, and partly because of the nature of the apparatus we used to refer to as the “telephone”—especially the handset."
   },
   {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 14 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "ingenious",
+    "poisonous",
+    "spontaneous",
+    "innocuous"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/110130_401_0204_14.webp"
+   "psg": "One of the ironies of modern life is that everyone is glued to their phones, but nobody uses them as phones anymore. Phone calls are becoming relics of a bygone era, the “phone” part of a smartphone turning vestigial as communication 11 , willingly or not, into data-oriented formats like text messaging and chat apps. The distaste for telephony is especially acute among Millennials, 12 have come of age in a world of AIM and texting, then gchat and iMessage, but it’s hardly limited to young people. When asked, people with a distaste for phone calls argue that they are 13 , especially given alternative methods of contact that don’t make unbidden demands for someone’s undivided attention. In response, some have been diagnosed with a kind of telephoniphobia among this set. When even initiating phone calls is a problem—and even 14 ones, like phoning the local Thai place to order takeout—then anxiety rather than habit may be to blame. But when it 15 taking phone calls, nobody seems to have admitted that using the telephone today is a different material experience than it was 20 or 30 years ago. The telephone used to be truly great, partly because of the situation of its use, and partly because of the nature of the apparatus we used to refer to as the “telephone”—especially the handset."
   },
   {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 15 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "comes to",
+    "departs from",
+    "arrives at",
+    "results in"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/110130_401_0204_15.webp"
+   "psg": "One of the ironies of modern life is that everyone is glued to their phones, but nobody uses them as phones anymore. Phone calls are becoming relics of a bygone era, the “phone” part of a smartphone turning vestigial as communication 11 , willingly or not, into data-oriented formats like text messaging and chat apps. The distaste for telephony is especially acute among Millennials, 12 have come of age in a world of AIM and texting, then gchat and iMessage, but it’s hardly limited to young people. When asked, people with a distaste for phone calls argue that they are 13 , especially given alternative methods of contact that don’t make unbidden demands for someone’s undivided attention. In response, some have been diagnosed with a kind of telephoniphobia among this set. When even initiating phone calls is a problem—and even 14 ones, like phoning the local Thai place to order takeout—then anxiety rather than habit may be to blame. But when it 15 taking phone calls, nobody seems to have admitted that using the telephone today is a different material experience than it was 20 or 30 years ago. The telephone used to be truly great, partly because of the situation of its use, and partly because of the nature of the apparatus we used to refer to as the “telephone”—especially the handset."
   },
   {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 16 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "are commanded to",
+    "are inclined to",
+    "appeal to",
+    "require to"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/110130_401_0204_16.webp",
-   "exp": "✅ (B) are inclined to 是「傾向於」，好的傾聽者「傾向於包容而非批評」，描述其天性，語意最合。\n❌ (A) are commanded to 是「被命令去」，包容並非受命令，語意不合。\n❌ (C) appeal to 是「吸引；呼籲」，to 為介系詞須接名詞或動名詞，接原形 tolerate 文法不合。\n❌ (D) require to 文法錯誤，require 須用 require sb to V 或 be required to V。\n📚 出處：英文克漏字—片語辨析（be inclined to V 傾向於）"
+   "exp": "✅ (B) are inclined to 是「傾向於」，好的傾聽者「傾向於包容而非批評」，描述其天性，語意最合。\n❌ (A) are commanded to 是「被命令去」，包容並非受命令，語意不合。\n❌ (C) appeal to 是「吸引；呼籲」，to 為介系詞須接名詞或動名詞，接原形 tolerate 文法不合。\n❌ (D) require to 文法錯誤，require 須用 require sb to V 或 be required to V。\n📚 出處：英文克漏字—片語辨析（be inclined to V 傾向於）",
+   "psg": "Most people like to talk, but few like to listen; thus listening well is a rare talent that everyone should treasure. Because they hear more, good listeners tend to know more and to be more sensitive to what is going on around them than most people. Moreover, good listeners 16 tolerate rather than to criticize. 17 , they have fewer enemies than most people. Actually, they are probably the most loved of people. However, there are exceptions to that 18 . For example, John Steinbeck is said to have been an excellent listener, 19 he was hated by some of the people he wrote about. 20 his ability to listen contributed to his capacity to write. Nevertheless, the consequences of his listening did not make him popular. Thus, depending on what a good listener does with what he hears, he may pay a price for his talent or go unappreciated in his lifetime."
   },
   {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 17 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Hence",
+    "Likewise",
+    "Otherwise",
+    "Simultaneously"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/110130_401_0204_17.webp",
-   "exp": "✅ (A) Hence 是「因此」，前句說他們包容而不批評，所以樹敵較少，前後為因果關係。\n❌ (B) Likewise 是「同樣地」，用於並列相似情況，不表因果。\n❌ (C) Otherwise 是「否則」，用在相反條件，句意矛盾。\n❌ (D) Simultaneously 是「同時」，只表時間並存，無法說明樹敵少的原因。\n📚 出處：英文克漏字—轉折連接詞（因果：hence）"
+   "exp": "✅ (A) Hence 是「因此」，前句說他們包容而不批評，所以樹敵較少，前後為因果關係。\n❌ (B) Likewise 是「同樣地」，用於並列相似情況，不表因果。\n❌ (C) Otherwise 是「否則」，用在相反條件，句意矛盾。\n❌ (D) Simultaneously 是「同時」，只表時間並存，無法說明樹敵少的原因。\n📚 出處：英文克漏字—轉折連接詞（因果：hence）",
+   "psg": "Most people like to talk, but few like to listen; thus listening well is a rare talent that everyone should treasure. Because they hear more, good listeners tend to know more and to be more sensitive to what is going on around them than most people. Moreover, good listeners 16 tolerate rather than to criticize. 17 , they have fewer enemies than most people. Actually, they are probably the most loved of people. However, there are exceptions to that 18 . For example, John Steinbeck is said to have been an excellent listener, 19 he was hated by some of the people he wrote about. 20 his ability to listen contributed to his capacity to write. Nevertheless, the consequences of his listening did not make him popular. Thus, depending on what a good listener does with what he hears, he may pay a price for his talent or go unappreciated in his lifetime."
   },
   {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 18 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "generality",
+    "incentive",
+    "invention",
+    "preference"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/110130_401_0204_18.webp",
-   "exp": "✅ (A) generality 是「概括的說法、通則」，前文歸納好的傾聽者最受喜愛，接著說這個「通則」有例外，語意連貫。\n❌ (B) incentive 是「誘因、動機」，前文並未提到任何誘因。\n❌ (C) invention 是「發明」，與前文內容無關。\n❌ (D) preference 是「偏好」，前文描述的是普遍現象而非個人喜好。\n📚 出處：英文克漏字—名詞辨析（generality 通則）"
+   "exp": "✅ (A) generality 是「概括的說法、通則」，前文歸納好的傾聽者最受喜愛，接著說這個「通則」有例外，語意連貫。\n❌ (B) incentive 是「誘因、動機」，前文並未提到任何誘因。\n❌ (C) invention 是「發明」，與前文內容無關。\n❌ (D) preference 是「偏好」，前文描述的是普遍現象而非個人喜好。\n📚 出處：英文克漏字—名詞辨析（generality 通則）",
+   "psg": "Most people like to talk, but few like to listen; thus listening well is a rare talent that everyone should treasure. Because they hear more, good listeners tend to know more and to be more sensitive to what is going on around them than most people. Moreover, good listeners 16 tolerate rather than to criticize. 17 , they have fewer enemies than most people. Actually, they are probably the most loved of people. However, there are exceptions to that 18 . For example, John Steinbeck is said to have been an excellent listener, 19 he was hated by some of the people he wrote about. 20 his ability to listen contributed to his capacity to write. Nevertheless, the consequences of his listening did not make him popular. Thus, depending on what a good listener does with what he hears, he may pay a price for his talent or go unappreciated in his lifetime."
   },
   {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 19 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "additionally",
+    "meanwhile",
+    "thus",
+    "yet"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/110130_401_0204_19.webp",
-   "exp": "✅ (D) yet 是「然而」，史坦貝克是傑出傾聽者，「然而」卻被他筆下的一些人所憎恨，前後語意相反，須用轉折連接詞。\n❌ (A) additionally 是「此外」，表補充，無法連接相反的兩件事。\n❌ (B) meanwhile 是「同時」，只表時間關係，不表轉折。\n❌ (C) thus 是「因此」，表因果，與轉折語意相反。\n📚 出處：英文克漏字—轉折連接詞（yet 表讓步轉折）"
+   "exp": "✅ (D) yet 是「然而」，史坦貝克是傑出傾聽者，「然而」卻被他筆下的一些人所憎恨，前後語意相反，須用轉折連接詞。\n❌ (A) additionally 是「此外」，表補充，無法連接相反的兩件事。\n❌ (B) meanwhile 是「同時」，只表時間關係，不表轉折。\n❌ (C) thus 是「因此」，表因果，與轉折語意相反。\n📚 出處：英文克漏字—轉折連接詞（yet 表讓步轉折）",
+   "psg": "Most people like to talk, but few like to listen; thus listening well is a rare talent that everyone should treasure. Because they hear more, good listeners tend to know more and to be more sensitive to what is going on around them than most people. Moreover, good listeners 16 tolerate rather than to criticize. 17 , they have fewer enemies than most people. Actually, they are probably the most loved of people. However, there are exceptions to that 18 . For example, John Steinbeck is said to have been an excellent listener, 19 he was hated by some of the people he wrote about. 20 his ability to listen contributed to his capacity to write. Nevertheless, the consequences of his listening did not make him popular. Thus, depending on what a good listener does with what he hears, he may pay a price for his talent or go unappreciated in his lifetime."
   },
   {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 20 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Instead of",
+    "For the time being",
+    "No doubt",
+    "On account of"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/110130_401_0204_20.webp",
-   "exp": "✅ (C) No doubt 是「無疑地」，後接完整子句：他的傾聽能力無疑有助於寫作，下句再以 Nevertheless 轉折說並未使他受歡迎，結構與語意皆合。\n❌ (A) Instead of 是介系詞片語，後須接名詞或動名詞，不能接完整子句。\n❌ (B) For the time being 是「暫時」，與傾聽能力有助寫作的語意不合。\n❌ (D) On account of 是「由於」，屬介系詞片語，後不能接完整子句。\n📚 出處：英文克漏字—副詞片語與介系詞片語的用法（no doubt）"
+   "exp": "✅ (C) No doubt 是「無疑地」，後接完整子句：他的傾聽能力無疑有助於寫作，下句再以 Nevertheless 轉折說並未使他受歡迎，結構與語意皆合。\n❌ (A) Instead of 是介系詞片語，後須接名詞或動名詞，不能接完整子句。\n❌ (B) For the time being 是「暫時」，與傾聽能力有助寫作的語意不合。\n❌ (D) On account of 是「由於」，屬介系詞片語，後不能接完整子句。\n📚 出處：英文克漏字—副詞片語與介系詞片語的用法（no doubt）",
+   "psg": "Most people like to talk, but few like to listen; thus listening well is a rare talent that everyone should treasure. Because they hear more, good listeners tend to know more and to be more sensitive to what is going on around them than most people. Moreover, good listeners 16 tolerate rather than to criticize. 17 , they have fewer enemies than most people. Actually, they are probably the most loved of people. However, there are exceptions to that 18 . For example, John Steinbeck is said to have been an excellent listener, 19 he was hated by some of the people he wrote about. 20 his ability to listen contributed to his capacity to write. Nevertheless, the consequences of his listening did not make him popular. Thus, depending on what a good listener does with what he hears, he may pay a price for his talent or go unappreciated in his lifetime."
   },
   {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 21 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Acquiring",
+    "Crafting",
+    "Eliminating",
+    "Purchasing"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/110130_401_0204_21.webp",
-   "exp": "✅ (B) Crafting 是「精心製作」，句意為精心製作單件高品質產品往往昂貴又耗時，因此售價必須更高才能獲利，對應企業生產端的觀點。\n❌ (A) Acquiring 是「取得、收購」，屬買方行為，與後文「必須高價出售才能獲利」不合。\n❌ (C) Eliminating 是「淘汰、消除」，消除高品質產品不會造成昂貴耗時。\n❌ (D) Purchasing 是「購買」，同樣屬消費者行為，與賣方獲利的語境不合。\n📚 出處：英文克漏字—動名詞作主詞與動詞辨析（craft 精心製作）"
+   "exp": "✅ (B) Crafting 是「精心製作」，句意為精心製作單件高品質產品往往昂貴又耗時，因此售價必須更高才能獲利，對應企業生產端的觀點。\n❌ (A) Acquiring 是「取得、收購」，屬買方行為，與後文「必須高價出售才能獲利」不合。\n❌ (C) Eliminating 是「淘汰、消除」，消除高品質產品不會造成昂貴耗時。\n❌ (D) Purchasing 是「購買」，同樣屬消費者行為，與賣方獲利的語境不合。\n📚 出處：英文克漏字—動名詞作主詞與動詞辨析（craft 精心製作）",
+   "psg": "“Quality over quantity” is a simple concept taught to us throughout our formative years, but it’s one that fits like a square peg in a round hole in today’s corporate environment. The reason is simple—businesses are established to make money as quickly as possible and at the highest possible margins. 21 single high quality products tends to be expensive and time consuming, and they must be sold at much higher and less attractive prices to the average consumer in order to be profitable. Lower quality work, produced quickly in outsourced factories with a minimal time 22 per product, tends to be far more profitable, with higher margins as well as a lower, more attractive price point for consumers. 23 , business managers shouldn’t entirely overlook the importance of quality over quantity. If your product becomes known for its shoddy construction—and due to the Internet, 24 travels fast—your overall sales will be quickly damaged. Modern consumers are likely to 25 opinions online before purchasing goods. If your product is too cheap, it can also get easily lost in the bargain bin at Wal-Mart alongside a plethora of shoddy, similarly named foreign-made products."
   },
   {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 22 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "commitment",
+    "interaction",
+    "inclusion",
+    "communication"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/110130_401_0204_22.webp",
-   "exp": "✅ (A) commitment 在此指「投入（的時間）」，time commitment per product 即每件產品投入的時間極少，對應前文「快速生產」。\n❌ (B) interaction 是「互動」，與生產每件產品所花的時間無關。\n❌ (C) inclusion 是「包含、納入」，time inclusion 不是慣用搭配。\n❌ (D) communication 是「溝通」，與工廠生產時間無關。\n📚 出處：英文克漏字—名詞搭配（time commitment 時間投入）"
+   "exp": "✅ (A) commitment 在此指「投入（的時間）」，time commitment per product 即每件產品投入的時間極少，對應前文「快速生產」。\n❌ (B) interaction 是「互動」，與生產每件產品所花的時間無關。\n❌ (C) inclusion 是「包含、納入」，time inclusion 不是慣用搭配。\n❌ (D) communication 是「溝通」，與工廠生產時間無關。\n📚 出處：英文克漏字—名詞搭配（time commitment 時間投入）",
+   "psg": "“Quality over quantity” is a simple concept taught to us throughout our formative years, but it’s one that fits like a square peg in a round hole in today’s corporate environment. The reason is simple—businesses are established to make money as quickly as possible and at the highest possible margins. 21 single high quality products tends to be expensive and time consuming, and they must be sold at much higher and less attractive prices to the average consumer in order to be profitable. Lower quality work, produced quickly in outsourced factories with a minimal time 22 per product, tends to be far more profitable, with higher margins as well as a lower, more attractive price point for consumers. 23 , business managers shouldn’t entirely overlook the importance of quality over quantity. If your product becomes known for its shoddy construction—and due to the Internet, 24 travels fast—your overall sales will be quickly damaged. Modern consumers are likely to 25 opinions online before purchasing goods. If your product is too cheap, it can also get easily lost in the bargain bin at Wal-Mart alongside a plethora of shoddy, similarly named foreign-made products."
   },
   {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 23 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Accordingly",
+    "For example",
+    "However",
+    "In other words"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/110130_401_0204_23.webp",
-   "exp": "✅ (C) However 是「然而」，前文說低品質產品更有利潤，後文轉而說經理人不應忽略品質的重要，前後語意相反，須用轉折語。\n❌ (A) Accordingly 是「因此」，表因果，與前後相反的語意衝突。\n❌ (B) For example 是「舉例來說」，後句並非前句的例子。\n❌ (D) In other words 是「換句話說」，後句並非前句的重述。\n📚 出處：英文克漏字—轉折連接詞（however）"
+   "exp": "✅ (C) However 是「然而」，前文說低品質產品更有利潤，後文轉而說經理人不應忽略品質的重要，前後語意相反，須用轉折語。\n❌ (A) Accordingly 是「因此」，表因果，與前後相反的語意衝突。\n❌ (B) For example 是「舉例來說」，後句並非前句的例子。\n❌ (D) In other words 是「換句話說」，後句並非前句的重述。\n📚 出處：英文克漏字—轉折連接詞（however）",
+   "psg": "“Quality over quantity” is a simple concept taught to us throughout our formative years, but it’s one that fits like a square peg in a round hole in today’s corporate environment. The reason is simple—businesses are established to make money as quickly as possible and at the highest possible margins. 21 single high quality products tends to be expensive and time consuming, and they must be sold at much higher and less attractive prices to the average consumer in order to be profitable. Lower quality work, produced quickly in outsourced factories with a minimal time 22 per product, tends to be far more profitable, with higher margins as well as a lower, more attractive price point for consumers. 23 , business managers shouldn’t entirely overlook the importance of quality over quantity. If your product becomes known for its shoddy construction—and due to the Internet, 24 travels fast—your overall sales will be quickly damaged. Modern consumers are likely to 25 opinions online before purchasing goods. If your product is too cheap, it can also get easily lost in the bargain bin at Wal-Mart alongside a plethora of shoddy, similarly named foreign-made products."
   },
   {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 24 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "clue",
+    "word",
+    "dot",
+    "light"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/110130_401_0204_24.webp",
-   "exp": "✅ (B) word 在此指「消息、傳言」，word travels fast 是慣用語「消息傳得很快」，指產品品質差的評價會透過網路迅速流傳。\n❌ (A) clue 是「線索」，clue travels fast 不是慣用說法。\n❌ (C) dot 是「點」，語意不通。\n❌ (D) light travels fast 雖指光速快，但不能表達負面評價流傳的語意。\n📚 出處：英文慣用語—word 的用法（word travels fast 消息傳得快）"
+   "exp": "✅ (B) word 在此指「消息、傳言」，word travels fast 是慣用語「消息傳得很快」，指產品品質差的評價會透過網路迅速流傳。\n❌ (A) clue 是「線索」，clue travels fast 不是慣用說法。\n❌ (C) dot 是「點」，語意不通。\n❌ (D) light travels fast 雖指光速快，但不能表達負面評價流傳的語意。\n📚 出處：英文慣用語—word 的用法（word travels fast 消息傳得快）",
+   "psg": "“Quality over quantity” is a simple concept taught to us throughout our formative years, but it’s one that fits like a square peg in a round hole in today’s corporate environment. The reason is simple—businesses are established to make money as quickly as possible and at the highest possible margins. 21 single high quality products tends to be expensive and time consuming, and they must be sold at much higher and less attractive prices to the average consumer in order to be profitable. Lower quality work, produced quickly in outsourced factories with a minimal time 22 per product, tends to be far more profitable, with higher margins as well as a lower, more attractive price point for consumers. 23 , business managers shouldn’t entirely overlook the importance of quality over quantity. If your product becomes known for its shoddy construction—and due to the Internet, 24 travels fast—your overall sales will be quickly damaged. Modern consumers are likely to 25 opinions online before purchasing goods. If your product is too cheap, it can also get easily lost in the bargain bin at Wal-Mart alongside a plethora of shoddy, similarly named foreign-made products."
   },
   {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 25 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "check in",
+    "draw up",
+    "look on",
+    "scout out"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/110130_401_0204_25.webp",
-   "exp": "✅ (D) scout out 是「搜尋、打探」，scout out opinions online 即消費者購買前會上網查看評價，語意最合。\n❌ (A) check in 是「登記入住、報到」，不能直接接 opinions 表示查看。\n❌ (B) draw up 是「草擬（文件、計畫）」，消費者不是在草擬意見。\n❌ (C) look on 是「旁觀」，為不及物用法，不能接受詞 opinions。\n📚 出處：英文片語動詞辨析（scout out 搜尋、打探）"
+   "exp": "✅ (D) scout out 是「搜尋、打探」，scout out opinions online 即消費者購買前會上網查看評價，語意最合。\n❌ (A) check in 是「登記入住、報到」，不能直接接 opinions 表示查看。\n❌ (B) draw up 是「草擬（文件、計畫）」，消費者不是在草擬意見。\n❌ (C) look on 是「旁觀」，為不及物用法，不能接受詞 opinions。\n📚 出處：英文片語動詞辨析（scout out 搜尋、打探）",
+   "psg": "“Quality over quantity” is a simple concept taught to us throughout our formative years, but it’s one that fits like a square peg in a round hole in today’s corporate environment. The reason is simple—businesses are established to make money as quickly as possible and at the highest possible margins. 21 single high quality products tends to be expensive and time consuming, and they must be sold at much higher and less attractive prices to the average consumer in order to be profitable. Lower quality work, produced quickly in outsourced factories with a minimal time 22 per product, tends to be far more profitable, with higher margins as well as a lower, more attractive price point for consumers. 23 , business managers shouldn’t entirely overlook the importance of quality over quantity. If your product becomes known for its shoddy construction—and due to the Internet, 24 travels fast—your overall sales will be quickly damaged. Modern consumers are likely to 25 opinions online before purchasing goods. If your product is too cheap, it can also get easily lost in the bargain bin at Wal-Mart alongside a plethora of shoddy, similarly named foreign-made products."
   },
   {
    "n": 26,

@@ -526,7 +526,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c002'] = {
     "He found the mummy of a famous governor.",
     "He found the method of making mummies.",
     "He found a king’s pyramid.",
-    "He found the method of building pyramids.請回答第 37 題至第 41 題：I recently moved from Canada to South Korea to work as an English teacher. My first few weeks were ＿＿＿ 37 . I"
+    "He found the method of building pyramids."
    ],
    "a": 0,
    "psg": "The ancient Egyptians believed in life after death. But they also believed that a person couldn’t live forever unless the dead body stayed in good condition. So Egyptians tried to preserve the bodies of the dead. These preserved bodies are called mummies. By studying mummies (and written records), today’s scientists have learned how they were made. To make a mummy, priests first opened up the dead body. Then they removed most of its organs. Organs were dried and placed in special jars. Next, the inside of the body was washed. It was also packed with linen or sawdust and sewn up. Then, the body was covered in a powder called natron. It took 40 days for this salt-like substance to dry out the body. Finally, the body was wrapped in linen bandages and put in a coffin. A few mummies were placed in pyramids. But most were buried in special tombs. The ancient Egyptians knew what they were doing. Many of the discovered mummies have been in good condition. For example, Zahi Hawass, a mummy expert, discovered the mummy of a well-known governor. It was inside a limestone coffin.",
@@ -536,225 +536,211 @@ window.APP_EXAM_PAPERS['pol-102-1-c002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "challenging",
+    "ordinary",
+    "positive",
+    "reluctant"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/102080_401_0203_37.webp",
-   "exp": "✅ (A) challenging 是形容詞「具挑戰性的、艱鉅的」，後文提到作者必須同時應付許多新體驗並對抗孤獨感（struggled to deal with...），可見最初幾週充滿挑戰。\n❌ (B) ordinary 是形容詞「平凡的、普通的」，無法呼應後文面對大量衝擊與掙扎的描寫。\n❌ (C) positive 是形容詞「正面的、積極的」，後文敘述的皆為適應困難與孤立無援的負面壓力，不符語境。\n❌ (D) reluctant 是形容詞「不情願的、勉強的」，通常用來修飾人的心態，不適合形容一段時間（first few weeks）。\n📚 出處：英文字彙；克漏字上下文語意推論 challenging。"
+   "exp": "✅ (A) challenging 是形容詞「具挑戰性的、艱鉅的」，後文提到作者必須同時應付許多新體驗並對抗孤獨感（struggled to deal with...），可見最初幾週充滿挑戰。\n❌ (B) ordinary 是形容詞「平凡的、普通的」，無法呼應後文面對大量衝擊與掙扎的描寫。\n❌ (C) positive 是形容詞「正面的、積極的」，後文敘述的皆為適應困難與孤立無援的負面壓力，不符語境。\n❌ (D) reluctant 是形容詞「不情願的、勉強的」，通常用來修飾人的心態，不適合形容一段時間（first few weeks）。\n📚 出處：英文字彙；克漏字上下文語意推論 challenging。",
+   "psg": "I recently moved from Canada to South Korea to work as an English teacher. My first few weeks were 37 . I struggled to deal with many new experiences all at once and I struggled with the loneliness 38 came from not being able to communicate with the people around me. I knew only one fluent English speaker 39 myself—my employer. 40 my family and friends and moved to a city in which I was the only foreign English teacher, I felt a bit shaken. At the grocery stores, I could not read the food packages. I thought I had bought salt, only to discover that it was sugar when I opened it. Such little frustrations began to add up. I 41 some familiarity—familiar food, familiar sounds, familiar anything! I felt homesick."
   },
   {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "what",
+    "whichever",
+    "that",
+    "who"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/102080_401_0203_38.webp",
-   "exp": "✅ (C) that 在此引導關係子句修飾先行詞 the loneliness，並在子句中作主詞；先行詞為事物而非人，故選關係代名詞 that。\n❌ (A) what 是複合關係代名詞，本身包含先行詞（the thing that），此處已有先行詞 loneliness，不可再用 what。\n❌ (B) whichever 是「無論哪一個」，用於有特定範圍選擇的讓步或名詞子句，不合語法。\n❌ (D) who 是指人的關係代名詞，先行詞 loneliness 為抽象事物，不能用 who 修飾。\n📚 出處：英文文法；關係代名詞 that 引導之形容詞子句。"
+   "exp": "✅ (C) that 在此引導關係子句修飾先行詞 the loneliness，並在子句中作主詞；先行詞為事物而非人，故選關係代名詞 that。\n❌ (A) what 是複合關係代名詞，本身包含先行詞（the thing that），此處已有先行詞 loneliness，不可再用 what。\n❌ (B) whichever 是「無論哪一個」，用於有特定範圍選擇的讓步或名詞子句，不合語法。\n❌ (D) who 是指人的關係代名詞，先行詞 loneliness 為抽象事物，不能用 who 修飾。\n📚 出處：英文文法；關係代名詞 that 引導之形容詞子句。",
+   "psg": "I recently moved from Canada to South Korea to work as an English teacher. My first few weeks were 37 . I struggled to deal with many new experiences all at once and I struggled with the loneliness 38 came from not being able to communicate with the people around me. I knew only one fluent English speaker 39 myself—my employer. 40 my family and friends and moved to a city in which I was the only foreign English teacher, I felt a bit shaken. At the grocery stores, I could not read the food packages. I thought I had bought salt, only to discover that it was sugar when I opened it. Such little frustrations began to add up. I 41 some familiarity—familiar food, familiar sounds, familiar anything! I felt homesick."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "different from",
+    "other than",
+    "regardless of",
+    "due to"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/102080_401_0203_39.webp",
-   "exp": "✅ (B) other than 是介系詞片語「除了……之外（except）」，指作者除了自己之外，只認識一位能說流利英語的人（即雇主），符合語境。\n❌ (A) different from 是「與……不同」，不能表示「除了……之外」的排除語義。\n❌ (C) regardless of 是「不管、不顧」，表示不論條件為何，與句中排除自身指稱他人的意思不符。\n❌ (D) due to 是「由於、因為」，表原因，在此語法與語義皆不通。\n📚 出處：英文介系詞片語；other than（除了……之外）。"
+   "exp": "✅ (B) other than 是介系詞片語「除了……之外（except）」，指作者除了自己之外，只認識一位能說流利英語的人（即雇主），符合語境。\n❌ (A) different from 是「與……不同」，不能表示「除了……之外」的排除語義。\n❌ (C) regardless of 是「不管、不顧」，表示不論條件為何，與句中排除自身指稱他人的意思不符。\n❌ (D) due to 是「由於、因為」，表原因，在此語法與語義皆不通。\n📚 出處：英文介系詞片語；other than（除了……之外）。",
+   "psg": "I recently moved from Canada to South Korea to work as an English teacher. My first few weeks were 37 . I struggled to deal with many new experiences all at once and I struggled with the loneliness 38 came from not being able to communicate with the people around me. I knew only one fluent English speaker 39 myself—my employer. 40 my family and friends and moved to a city in which I was the only foreign English teacher, I felt a bit shaken. At the grocery stores, I could not read the food packages. I thought I had bought salt, only to discover that it was sugar when I opened it. Such little frustrations began to add up. I 41 some familiarity—familiar food, familiar sounds, familiar anything! I felt homesick."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "To leave",
+    "Being left",
+    "Having left",
+    "Despite leaving"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/102080_401_0203_40.webp",
-   "exp": "✅ (C) Having left 為現在完成分詞，引導分詞構句，與後面的 and moved 連接，表示在感到動搖（felt shaken）之前「已經離開」了家人朋友，動作發生在先故用完成分詞。\n❌ (A) To leave 為不定詞表目的，句意並非「為了要離開家人朋友」，不符邏輯。\n❌ (B) Being left 為被動語態，主詞 I 與 leave 之間為主動關係（作者主動離開家人朋友），非被留下。\n❌ (D) Despite leaving 後接動名詞，但後方有 and moved（過去式動詞），文法上無法與 Despite leaving 對稱連接。\n📚 出處：英文文法；完成分詞構句 Having + p.p.。"
+   "exp": "✅ (C) Having left 為現在完成分詞，引導分詞構句，與後面的 and moved 連接，表示在感到動搖（felt shaken）之前「已經離開」了家人朋友，動作發生在先故用完成分詞。\n❌ (A) To leave 為不定詞表目的，句意並非「為了要離開家人朋友」，不符邏輯。\n❌ (B) Being left 為被動語態，主詞 I 與 leave 之間為主動關係（作者主動離開家人朋友），非被留下。\n❌ (D) Despite leaving 後接動名詞，但後方有 and moved（過去式動詞），文法上無法與 Despite leaving 對稱連接。\n📚 出處：英文文法；完成分詞構句 Having + p.p.。",
+   "psg": "I recently moved from Canada to South Korea to work as an English teacher. My first few weeks were 37 . I struggled to deal with many new experiences all at once and I struggled with the loneliness 38 came from not being able to communicate with the people around me. I knew only one fluent English speaker 39 myself—my employer. 40 my family and friends and moved to a city in which I was the only foreign English teacher, I felt a bit shaken. At the grocery stores, I could not read the food packages. I thought I had bought salt, only to discover that it was sugar when I opened it. Such little frustrations began to add up. I 41 some familiarity—familiar food, familiar sounds, familiar anything! I felt homesick."
   },
   {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "A.ended up ＿＿＿ B.took the place of ＿＿＿ C.got rid of ＿＿＿ D.longed for請回答第 42 題至第 45 題：During courtships, young couples tend to neglect differences that in the long run will bring disharmony or even ruin",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "ended up",
+    "took the place of",
+    "got rid of",
+    "longed for"
    ],
-   "needfig": true,
-   "fig": "img/q/102080_401_0203_41.webp",
    "a": 3,
-   "exp": "✅ (D) long for 是動詞片語「渴望」，後文破折號列舉作者渴望熟悉的食物、聲音與事物，並直言感到思鄉（homesick），故 longed for 符合句意。\n❌ (A) ended up 是「結果是、落得……下場」，常接 V-ing 或介系詞片語，不能直接接名詞受詞表渴望。\n❌ (B) took the place of 是「取代、代替」，作者是缺少熟悉事物而非取代之。\n❌ (C) got rid of 是「擺脫、去除」，作者思鄉想要的是獲得熟悉感，而非擺脫它。\n📚 出處：英文動詞片語；long for（渴望、期盼）。"
+   "exp": "✅ (D) long for 是動詞片語「渴望」，後文破折號列舉作者渴望熟悉的食物、聲音與事物，並直言感到思鄉（homesick），故 longed for 符合句意。\n❌ (A) ended up 是「結果是、落得……下場」，常接 V-ing 或介系詞片語，不能直接接名詞受詞表渴望。\n❌ (B) took the place of 是「取代、代替」，作者是缺少熟悉事物而非取代之。\n❌ (C) got rid of 是「擺脫、去除」，作者思鄉想要的是獲得熟悉感，而非擺脫它。\n📚 出處：英文動詞片語；long for（渴望、期盼）。",
+   "psg": "I recently moved from Canada to South Korea to work as an English teacher. My first few weeks were 37 . I struggled to deal with many new experiences all at once and I struggled with the loneliness 38 came from not being able to communicate with the people around me. I knew only one fluent English speaker 39 myself—my employer. 40 my family and friends and moved to a city in which I was the only foreign English teacher, I felt a bit shaken. At the grocery stores, I could not read the food packages. I thought I had bought salt, only to discover that it was sugar when I opened it. Such little frustrations began to add up. I 41 some familiarity—familiar food, familiar sounds, familiar anything! I felt homesick."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "circle around",
+    "deal with",
+    "amount to",
+    "range from"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/102080_401_0203_42.webp",
-   "exp": "✅ (D) range from A to B 是固定片語，表示「範圍涵蓋從 A 到 B」，文中連接微不足道的小事（trivialities）到重大議題（more vital issues），用法完全契合。\n❌ (A) circle around 是「圍繞、環繞」，無 circle around A to B 的對應結構。\n❌ (B) deal with 是「處理、應對」，句中主詞是「差異（differences）」，差異不能「處理」事情。\n❌ (C) amount to 是「總計達、等同於」，後接單一數量或結果，不能搭配 to 形成範圍結構。\n📚 出處：英文動詞片語；range from A to B（範圍從……到……）。"
+   "exp": "✅ (D) range from A to B 是固定片語，表示「範圍涵蓋從 A 到 B」，文中連接微不足道的小事（trivialities）到重大議題（more vital issues），用法完全契合。\n❌ (A) circle around 是「圍繞、環繞」，無 circle around A to B 的對應結構。\n❌ (B) deal with 是「處理、應對」，句中主詞是「差異（differences）」，差異不能「處理」事情。\n❌ (C) amount to 是「總計達、等同於」，後接單一數量或結果，不能搭配 to 形成範圍結構。\n📚 出處：英文動詞片語；range from A to B（範圍從……到……）。",
+   "psg": "During courtships, young couples tend to neglect differences that in the long run will bring disharmony or even ruin to their marriages. These differences can 42 trivialities such as the way one squeezes toothpaste out of a tube to more vital issues like budgeting for familial expenses. And today, more and more couples have 43 clinical psychologists for advice on their different attitudes toward housekeeping when quite a few marriages are actually wrecked because of this neat-messy issue. An old friend of mine happened to be a 44 of it. She kept stray dogs attracting hosts of flies, scattered things around the house, left the front yard unattended, etc., 45 her ex-husband deeply resented all these. She and her ex-husband had been seeing marriage counselors for years before they finally got divorced. So, roadblocks to a happy marriage? Well, they can be anything you can think of."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "turned to",
+    "looked up",
+    "put away",
+    "worked as"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/102080_401_0203_43.webp",
-   "exp": "✅ (A) turn to sb for advice 是固定搭配，表示「向某人尋求建議/求助」；句意指越來越多夫妻向臨床心理師求助，諮詢家事整潔觀念不同的問題。\n❌ (B) look up 是「查閱（字典等）」或「探望」，不能接 for advice 表示求助。\n❌ (C) put away 是「收好、儲存」，與尋求專家諮詢毫無關聯。\n❌ (D) work as 是「擔任……工作」，夫妻並非去擔任心理師，而是尋求其專業協助。\n📚 出處：英文動詞片語；turn to sb for advice（向某人尋求諮詢）。"
+   "exp": "✅ (A) turn to sb for advice 是固定搭配，表示「向某人尋求建議/求助」；句意指越來越多夫妻向臨床心理師求助，諮詢家事整潔觀念不同的問題。\n❌ (B) look up 是「查閱（字典等）」或「探望」，不能接 for advice 表示求助。\n❌ (C) put away 是「收好、儲存」，與尋求專家諮詢毫無關聯。\n❌ (D) work as 是「擔任……工作」，夫妻並非去擔任心理師，而是尋求其專業協助。\n📚 出處：英文動詞片語；turn to sb for advice（向某人尋求諮詢）。",
+   "psg": "During courtships, young couples tend to neglect differences that in the long run will bring disharmony or even ruin to their marriages. These differences can 42 trivialities such as the way one squeezes toothpaste out of a tube to more vital issues like budgeting for familial expenses. And today, more and more couples have 43 clinical psychologists for advice on their different attitudes toward housekeeping when quite a few marriages are actually wrecked because of this neat-messy issue. An old friend of mine happened to be a 44 of it. She kept stray dogs attracting hosts of flies, scattered things around the house, left the front yard unattended, etc., 45 her ex-husband deeply resented all these. She and her ex-husband had been seeing marriage counselors for years before they finally got divorced. So, roadblocks to a happy marriage? Well, they can be anything you can think of."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "victim",
+    "triumph",
+    "sample",
+    "model"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/102080_401_0203_44.webp",
-   "exp": "✅ (A) victim 是名詞「受害者」，a victim of it 指「該問題（整潔習慣衝突導致婚姻破裂）的受害者」，後文敘述她因習慣不良與丈夫爭吵最終離婚，故選 victim。\n❌ (B) triumph 是名詞「勝利、巨大成功」，婚姻以離婚收場顯然不是成功。\n❌ (C) sample 是名詞「樣品、標本」，通常指物品或抽樣調查的樣本，不能用 a sample of it 來指稱遭遇婚變的人。\n❌ (D) model 是名詞「模範、模型」，負面的失敗婚姻絕非值得效法的榜樣。\n📚 出處：英文字彙；上下文語意推論 a victim of。"
+   "exp": "✅ (A) victim 是名詞「受害者」，a victim of it 指「該問題（整潔習慣衝突導致婚姻破裂）的受害者」，後文敘述她因習慣不良與丈夫爭吵最終離婚，故選 victim。\n❌ (B) triumph 是名詞「勝利、巨大成功」，婚姻以離婚收場顯然不是成功。\n❌ (C) sample 是名詞「樣品、標本」，通常指物品或抽樣調查的樣本，不能用 a sample of it 來指稱遭遇婚變的人。\n❌ (D) model 是名詞「模範、模型」，負面的失敗婚姻絕非值得效法的榜樣。\n📚 出處：英文字彙；上下文語意推論 a victim of。",
+   "psg": "During courtships, young couples tend to neglect differences that in the long run will bring disharmony or even ruin to their marriages. These differences can 42 trivialities such as the way one squeezes toothpaste out of a tube to more vital issues like budgeting for familial expenses. And today, more and more couples have 43 clinical psychologists for advice on their different attitudes toward housekeeping when quite a few marriages are actually wrecked because of this neat-messy issue. An old friend of mine happened to be a 44 of it. She kept stray dogs attracting hosts of flies, scattered things around the house, left the front yard unattended, etc., 45 her ex-husband deeply resented all these. She and her ex-husband had been seeing marriage counselors for years before they finally got divorced. So, roadblocks to a happy marriage? Well, they can be anything you can think of."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "A.after ＿＿＿ B.as ＿＿＿ C.while ＿＿＿ D.until請回答第 46 題至第 50 題：Many last names have been handed down for hundreds of years. The first person called Shepard may ＿＿＿ 46 a",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "after",
+    "as",
+    "while",
+    "until"
    ],
-   "needfig": true,
-   "fig": "img/q/102080_401_0203_45.webp",
    "a": 2,
-   "exp": "✅ (C) while 是連接詞，在此表示對比「然而、而」；對比前文女方隨性雜亂的行為（養狗、散落雜物），而前夫則對這些深感厭惡（deeply resented）。\n❌ (A) after 是「在……之後」，表示時間先後順序，無法呈現夫妻兩人生活習慣與心態上的強烈對比。\n❌ (B) as 是「當……之時」或「因為」，無法在此對比兩人的衝突態度。\n❌ (D) until 是「直到……為止」，表示動作持續的終點，不符合上下文兩者對立的邏輯關係。\n📚 出處：英文文法；對比連接詞 while。"
+   "exp": "✅ (C) while 是連接詞，在此表示對比「然而、而」；對比前文女方隨性雜亂的行為（養狗、散落雜物），而前夫則對這些深感厭惡（deeply resented）。\n❌ (A) after 是「在……之後」，表示時間先後順序，無法呈現夫妻兩人生活習慣與心態上的強烈對比。\n❌ (B) as 是「當……之時」或「因為」，無法在此對比兩人的衝突態度。\n❌ (D) until 是「直到……為止」，表示動作持續的終點，不符合上下文兩者對立的邏輯關係。\n📚 出處：英文文法；對比連接詞 while。",
+   "psg": "During courtships, young couples tend to neglect differences that in the long run will bring disharmony or even ruin to their marriages. These differences can 42 trivialities such as the way one squeezes toothpaste out of a tube to more vital issues like budgeting for familial expenses. And today, more and more couples have 43 clinical psychologists for advice on their different attitudes toward housekeeping when quite a few marriages are actually wrecked because of this neat-messy issue. An old friend of mine happened to be a 44 of it. She kept stray dogs attracting hosts of flies, scattered things around the house, left the front yard unattended, etc., 45 her ex-husband deeply resented all these. She and her ex-husband had been seeing marriage counselors for years before they finally got divorced. So, roadblocks to a happy marriage? Well, they can be anything you can think of."
   },
   {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "be",
+    "become",
+    "have been",
+    "have called"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/102080_401_0203_46.webp",
-   "exp": "✅ (C) may have been 是「助動詞 may + 完成式」，用來對過去發生的事實進行推測（當初可能曾是）；句意指第一位被叫 Shepard 的人，在數百年前可能就是牧羊人。\n❌ (A) be 接在 may 後面（may be）是對現在事實的推測，但文章討論的是幾百年前姓氏起源的歷史事實。\n❌ (B) become 為現在式原形動詞，同樣無法表達對過去歷史事實的推測。\n❌ (D) have called 為主動語態「已經打電話/稱呼」，缺少受詞且文法與語意皆不符。\n📚 出處：英文文法；助動詞 may have + p.p. 推測過去事實。"
+   "exp": "✅ (C) may have been 是「助動詞 may + 完成式」，用來對過去發生的事實進行推測（當初可能曾是）；句意指第一位被叫 Shepard 的人，在數百年前可能就是牧羊人。\n❌ (A) be 接在 may 後面（may be）是對現在事實的推測，但文章討論的是幾百年前姓氏起源的歷史事實。\n❌ (B) become 為現在式原形動詞，同樣無法表達對過去歷史事實的推測。\n❌ (D) have called 為主動語態「已經打電話/稱呼」，缺少受詞且文法與語意皆不符。\n📚 出處：英文文法；助動詞 may have + p.p. 推測過去事實。",
+   "psg": "Many last names have been handed down for hundreds of years. The first person called Shepard may 46 a shepherd in the fields. The first person named Taylor was probably a tailor, cutting and 47 clothes for his neighbors. These names are 48 names because they described what a man did for a living. There are lots of names of this type still 49 though they may not describe the man’s job today. Some last names are descriptive names. Perhaps the first person with the surname of Hardy was a strong man who could hunt and fish 50 hours without feeling tired. There are other descriptive names, too, like Short and Longfellow."
   },
   {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "sawing",
+    "sewing",
+    "suing",
+    "sowing"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/102080_401_0203_47.webp",
-   "exp": "✅ (B) sewing 是動詞 sew（縫紉、縫製）的現在分詞，與 cutting（剪裁）以 and 對稱並列，cutting and sewing clothes 即「剪裁與縫製衣服」，指裁縫師的工作。\n❌ (A) sawing 是動詞 saw（鋸）的現在分詞，鋸子用於木工或石材，不能鋸衣服。\n❌ (C) suing 是動詞 sue（控告、起訴）的現在分詞，為法律行為，與製作衣服無關。\n❌ (D) sowing 是動詞 sow（播種）的現在分詞，為農業耕作行為，不能播種衣服。\n📚 出處：英文字彙；形近字辨析 sewing vs. sawing / suing / sowing。"
+   "exp": "✅ (B) sewing 是動詞 sew（縫紉、縫製）的現在分詞，與 cutting（剪裁）以 and 對稱並列，cutting and sewing clothes 即「剪裁與縫製衣服」，指裁縫師的工作。\n❌ (A) sawing 是動詞 saw（鋸）的現在分詞，鋸子用於木工或石材，不能鋸衣服。\n❌ (C) suing 是動詞 sue（控告、起訴）的現在分詞，為法律行為，與製作衣服無關。\n❌ (D) sowing 是動詞 sow（播種）的現在分詞，為農業耕作行為，不能播種衣服。\n📚 出處：英文字彙；形近字辨析 sewing vs. sawing / suing / sowing。",
+   "psg": "Many last names have been handed down for hundreds of years. The first person called Shepard may 46 a shepherd in the fields. The first person named Taylor was probably a tailor, cutting and 47 clothes for his neighbors. These names are 48 names because they described what a man did for a living. There are lots of names of this type still 49 though they may not describe the man’s job today. Some last names are descriptive names. Perhaps the first person with the surname of Hardy was a strong man who could hunt and fish 50 hours without feeling tired. There are other descriptive names, too, like Short and Longfellow."
   },
   {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 48 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "occasional",
+    "occupational",
+    "organizational",
+    "original"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/102080_401_0203_48.webp",
-   "exp": "✅ (B) occupational 是形容詞「職業的」，後文說明「because they described what a man did for a living（因為它們描述了一個人賴以謀生的工作）」，可知這些姓氏屬於職業姓氏。\n❌ (A) occasional 是形容詞「偶爾的、臨時的」，不能用來描述依職業命名的分類。\n❌ (C) organizational 是形容詞「組織的、機構的」，與個人的謀生職業無關。\n❌ (D) original 是形容詞「最初的、原創的」，無法精準指涉「描繪謀生工作」的職業性質。\n📚 出處：英文字彙；名詞衍生形容詞 occupational（職業的）。"
+   "exp": "✅ (B) occupational 是形容詞「職業的」，後文說明「because they described what a man did for a living（因為它們描述了一個人賴以謀生的工作）」，可知這些姓氏屬於職業姓氏。\n❌ (A) occasional 是形容詞「偶爾的、臨時的」，不能用來描述依職業命名的分類。\n❌ (C) organizational 是形容詞「組織的、機構的」，與個人的謀生職業無關。\n❌ (D) original 是形容詞「最初的、原創的」，無法精準指涉「描繪謀生工作」的職業性質。\n📚 出處：英文字彙；名詞衍生形容詞 occupational（職業的）。",
+   "psg": "Many last names have been handed down for hundreds of years. The first person called Shepard may 46 a shepherd in the fields. The first person named Taylor was probably a tailor, cutting and 47 clothes for his neighbors. These names are 48 names because they described what a man did for a living. There are lots of names of this type still 49 though they may not describe the man’s job today. Some last names are descriptive names. Perhaps the first person with the surname of Hardy was a strong man who could hunt and fish 50 hours without feeling tired. There are other descriptive names, too, like Short and Longfellow."
   },
   {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "to use",
+    "be used",
+    "in use",
+    "using"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/102080_401_0203_49.webp",
-   "exp": "✅ (C) in use 是介系詞片語作形容詞用，表示「使用中、現行中」；句意指雖然這些姓氏已不再代表現代人的工作，但這種類型的姓氏仍有許多「現今仍在使用」。\n❌ (A) to use 為不定詞，主詞為 names，名字是被使用，不定詞主動形式不合此處修飾語境。\n❌ (B) be used 為原形被動，本句已有主要動詞 are，不能直接並列另一個原形動詞 be。\n❌ (D) using 為現在分詞表主動進行，名字本身不會主動使用事物，語態錯誤。\n📚 出處：英文慣用語；介系詞片語 in use（使用中、通行中）。"
+   "exp": "✅ (C) in use 是介系詞片語作形容詞用，表示「使用中、現行中」；句意指雖然這些姓氏已不再代表現代人的工作，但這種類型的姓氏仍有許多「現今仍在使用」。\n❌ (A) to use 為不定詞，主詞為 names，名字是被使用，不定詞主動形式不合此處修飾語境。\n❌ (B) be used 為原形被動，本句已有主要動詞 are，不能直接並列另一個原形動詞 be。\n❌ (D) using 為現在分詞表主動進行，名字本身不會主動使用事物，語態錯誤。\n📚 出處：英文慣用語；介系詞片語 in use（使用中、通行中）。",
+   "psg": "Many last names have been handed down for hundreds of years. The first person called Shepard may 46 a shepherd in the fields. The first person named Taylor was probably a tailor, cutting and 47 clothes for his neighbors. These names are 48 names because they described what a man did for a living. There are lots of names of this type still 49 though they may not describe the man’s job today. Some last names are descriptive names. Perhaps the first person with the surname of Hardy was a strong man who could hunt and fish 50 hours without feeling tired. There are other descriptive names, too, like Short and Longfellow."
   },
   {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 50 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "by",
+    "for",
+    "in",
+    "of"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/102080_401_0203_50.webp",
-   "exp": "✅ (B) for 後接一段時間表示「持續……之久」，for hours 即「長達數小時」；句意指 Hardy 的始祖是個強壯的人，能連續打獵與捕魚數小時而不感疲憊。\n❌ (A) by 表時間時意為「在……之前、不遲於」，不能與一段時間（hours）連用表示動作的持續長度。\n❌ (C) in 表時間通常指「在……之內」或「……之後（如 in two hours）」，不用於修飾動作持續進行了數小時。\n❌ (D) of 是介系詞「屬於、關於」，無法接時間名詞表示時間長度。\n📚 出處：英文介系詞；for + 一段時間（表示時間的持續）。"
+   "exp": "✅ (B) for 後接一段時間表示「持續……之久」，for hours 即「長達數小時」；句意指 Hardy 的始祖是個強壯的人，能連續打獵與捕魚數小時而不感疲憊。\n❌ (A) by 表時間時意為「在……之前、不遲於」，不能與一段時間（hours）連用表示動作的持續長度。\n❌ (C) in 表時間通常指「在……之內」或「……之後（如 in two hours）」，不用於修飾動作持續進行了數小時。\n❌ (D) of 是介系詞「屬於、關於」，無法接時間名詞表示時間長度。\n📚 出處：英文介系詞；for + 一段時間（表示時間的持續）。",
+   "psg": "Many last names have been handed down for hundreds of years. The first person called Shepard may 46 a shepherd in the fields. The first person named Taylor was probably a tailor, cutting and 47 clothes for his neighbors. These names are 48 names because they described what a man did for a living. There are lots of names of this type still 49 though they may not describe the man’s job today. Some last names are descriptive names. Perhaps the first person with the surname of Hardy was a strong man who could hunt and fish 50 hours without feeling tired. There are other descriptive names, too, like Short and Longfellow."
   }
  ]
 };

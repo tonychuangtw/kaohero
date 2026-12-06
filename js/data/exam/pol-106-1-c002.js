@@ -514,7 +514,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c002'] = {
     "formidable",
     "incognito",
     "redundant",
-    "versatile請依下文回答第 37 題至第 41 題：Anne Frank kept a diary from 12 June 1942 to 1 August 1944. Initially, she wrote it strictly for herself. Then, one"
+    "versatile"
    ],
    "a": 1,
    "exp": "✅ (B) incognito 表「隱姓埋名地、隱藏身分」，喬治·艾略特為女作家的男性筆名，久而久之真實身分終究會曝光。\n❌ (A) formidable 表「令人敬畏的、艱難強大的」，無法搭配後文真實身分外洩（identity leaked out）的語意。\n❌ (C) redundant 表「多餘的、累贅的、被裁員的」，與作家隱蔽真實身分寫作的情境無關。\n❌ (D) versatile 表「多才多藝的、功能多元的」，指具備多種才華，非隱姓埋名之意。\n📚 出處：進階單字；文學史作家筆名與身分隱蔽詞彙。"
@@ -523,81 +523,76 @@ window.APP_EXAM_PAPERS['pol-106-1-c002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "outcry",
+    "outcast",
+    "broadcast",
+    "broadway"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/106070_401_0204_37.webp",
-   "exp": "✅ (C) broadcast 表「廣播、播送」，radio broadcast 為固定搭配，指荷蘭流亡政府官員透過倫敦電台廣播發表公告。\n❌ (A) outcry 表「公開強烈抗議、吶喊」，不能與 radio 連用指稱電台廣播節目或演說。\n❌ (B) outcast 表「被排斥者、流亡者」，指遭到社會拋棄的人，不能用作廣播媒介。\n❌ (D) broadway 指「百老匯」，特指紐約著名劇院區或大道，與收音機電台播放無涉。\n📚 出處：克漏字測驗；大眾傳播與電台廣播常用搭配 radio broadcast。"
+   "exp": "✅ (C) broadcast 表「廣播、播送」，radio broadcast 為固定搭配，指荷蘭流亡政府官員透過倫敦電台廣播發表公告。\n❌ (A) outcry 表「公開強烈抗議、吶喊」，不能與 radio 連用指稱電台廣播節目或演說。\n❌ (B) outcast 表「被排斥者、流亡者」，指遭到社會拋棄的人，不能用作廣播媒介。\n❌ (D) broadway 指「百老匯」，特指紐約著名劇院區或大道，與收音機電台播放無涉。\n📚 出處：克漏字測驗；大眾傳播與電台廣播常用搭配 radio broadcast。",
+   "psg": "Anne Frank kept a diary from 12 June 1942 to 1 August 1944. Initially, she wrote it strictly for herself. Then, one day in 1944, Gerrit Bolkestein, a member of the Dutch government in exile, announced in a radio 37 from London. After the war, he hoped to collect eyewitness accounts of the suffering of the Dutch people 38 the German occupation. As an example, he specifically mentioned letters and diaries. Then, Anne Frank decided that when the war 39 over, she would publish a book based on her diary. She began rewriting and editing her diary, improving on the text, 40 passages she didn't think were interesting enough and adding others from 41 ."
   },
   {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "by",
+    "for",
+    "over",
+    "under"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/106070_401_0204_38.webp",
-   "exp": "✅ (D) under 表「在…統治、壓迫之下」，under the occupation 為固定片語，指荷蘭人民在德軍佔領統治期間遭受的苦難。\n❌ (A) by 表「藉由、被」，通常接動作的發起者，不與 occupation 連用表達處於佔領統治期間。\n❌ (B) for 表「為了、代表」，無法表達人民身處異族軍事佔領下的受壓迫時空狀態。\n❌ (C) over 表「在…之上、越過」，不能用來表示受外國軍事勢力統轄管制。\n📚 出處：克漏字測驗；介系詞固定搭配 under the occupation。"
+   "exp": "✅ (D) under 表「在…統治、壓迫之下」，under the occupation 為固定片語，指荷蘭人民在德軍佔領統治期間遭受的苦難。\n❌ (A) by 表「藉由、被」，通常接動作的發起者，不與 occupation 連用表達處於佔領統治期間。\n❌ (B) for 表「為了、代表」，無法表達人民身處異族軍事佔領下的受壓迫時空狀態。\n❌ (C) over 表「在…之上、越過」，不能用來表示受外國軍事勢力統轄管制。\n📚 出處：克漏字測驗；介系詞固定搭配 under the occupation。",
+   "psg": "Anne Frank kept a diary from 12 June 1942 to 1 August 1944. Initially, she wrote it strictly for herself. Then, one day in 1944, Gerrit Bolkestein, a member of the Dutch government in exile, announced in a radio 37 from London. After the war, he hoped to collect eyewitness accounts of the suffering of the Dutch people 38 the German occupation. As an example, he specifically mentioned letters and diaries. Then, Anne Frank decided that when the war 39 over, she would publish a book based on her diary. She began rewriting and editing her diary, improving on the text, 40 passages she didn't think were interesting enough and adding others from 41 ."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "had",
+    "was",
+    "been",
+    "being"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/106070_401_0204_39.webp",
-   "exp": "✅ (B) was 是過去式動詞，be over 表「結束」，主句為過去時態（decided ... would publish），副詞子句亦須用過去式 was。\n❌ (A) had 為助動詞或使役動詞，had over 語法不合，無法在句中表達「戰爭結束」。\n❌ (C) been 為過去分詞，前面缺乏助動詞 had，不能單獨作為時間副詞子句的述語動詞。\n❌ (D) being 為現在分詞或動名詞，非限定動詞，不能在 when 引導的子句中擔任主要動詞。\n📚 出處：文法時態；時間副詞子句過去時態呼應與片語 be over。"
+   "exp": "✅ (B) was 是過去式動詞，be over 表「結束」，主句為過去時態（decided ... would publish），副詞子句亦須用過去式 was。\n❌ (A) had 為助動詞或使役動詞，had over 語法不合，無法在句中表達「戰爭結束」。\n❌ (C) been 為過去分詞，前面缺乏助動詞 had，不能單獨作為時間副詞子句的述語動詞。\n❌ (D) being 為現在分詞或動名詞，非限定動詞，不能在 when 引導的子句中擔任主要動詞。\n📚 出處：文法時態；時間副詞子句過去時態呼應與片語 be over。",
+   "psg": "Anne Frank kept a diary from 12 June 1942 to 1 August 1944. Initially, she wrote it strictly for herself. Then, one day in 1944, Gerrit Bolkestein, a member of the Dutch government in exile, announced in a radio 37 from London. After the war, he hoped to collect eyewitness accounts of the suffering of the Dutch people 38 the German occupation. As an example, he specifically mentioned letters and diaries. Then, Anne Frank decided that when the war 39 over, she would publish a book based on her diary. She began rewriting and editing her diary, improving on the text, 40 passages she didn't think were interesting enough and adding others from 41 ."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "relating",
+    "printing",
+    "reading",
+    "omitting"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/106070_401_0204_40.webp",
-   "exp": "✅ (D) omitting 表「刪除、省略」，與後文「加入其他內容（adding others）」形成對仗，指潤飾日記時刪除無趣的段落。\n❌ (A) relating 表「講述、涉及」，與精簡文字、修改日記草稿的編輯行為不符。\n❌ (B) printing 表「印刷、列印」，編輯與改寫日記手稿的階段尚未進入正式排版印刷。\n❌ (C) reading 表「閱讀」，單純閱讀不足以對應後文刪修與增補日記內容的編輯動作。\n📚 出處：克漏字測驗；寫作修訂動作詞彙（omit 與 add 對比）。"
+   "exp": "✅ (D) omitting 表「刪除、省略」，與後文「加入其他內容（adding others）」形成對仗，指潤飾日記時刪除無趣的段落。\n❌ (A) relating 表「講述、涉及」，與精簡文字、修改日記草稿的編輯行為不符。\n❌ (B) printing 表「印刷、列印」，編輯與改寫日記手稿的階段尚未進入正式排版印刷。\n❌ (C) reading 表「閱讀」，單純閱讀不足以對應後文刪修與增補日記內容的編輯動作。\n📚 出處：克漏字測驗；寫作修訂動作詞彙（omit 與 add 對比）。",
+   "psg": "Anne Frank kept a diary from 12 June 1942 to 1 August 1944. Initially, she wrote it strictly for herself. Then, one day in 1944, Gerrit Bolkestein, a member of the Dutch government in exile, announced in a radio 37 from London. After the war, he hoped to collect eyewitness accounts of the suffering of the Dutch people 38 the German occupation. As an example, he specifically mentioned letters and diaries. Then, Anne Frank decided that when the war 39 over, she would publish a book based on her diary. She began rewriting and editing her diary, improving on the text, 40 passages she didn't think were interesting enough and adding others from 41 ."
   },
   {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "memo",
+    "model",
+    "music",
+    "memory"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/106070_401_0204_41.webp",
-   "exp": "✅ (D) memory 表「記憶、回憶」，from memory 為固定片語，指安妮憑藉記憶補寫日記中未詳述的事件細節。\n❌ (A) memo 表「備忘錄、便條」，為單數可數名詞，前面缺乏冠詞 a 或複數形，文法不合。\n❌ (B) model 表「模型、範本」，無法作為回憶錄增補生活回憶內容的來源。\n❌ (C) music 表「音樂」，日記記錄的是生活經歷，不可能從音樂中提取文字內容補充日記。\n📚 出處：克漏字測驗；慣用語搭配 from memory（憑記憶）。"
+   "exp": "✅ (D) memory 表「記憶、回憶」，from memory 為固定片語，指安妮憑藉記憶補寫日記中未詳述的事件細節。\n❌ (A) memo 表「備忘錄、便條」，為單數可數名詞，前面缺乏冠詞 a 或複數形，文法不合。\n❌ (B) model 表「模型、範本」，無法作為回憶錄增補生活回憶內容的來源。\n❌ (C) music 表「音樂」，日記記錄的是生活經歷，不可能從音樂中提取文字內容補充日記。\n📚 出處：克漏字測驗；慣用語搭配 from memory（憑記憶）。",
+   "psg": "Anne Frank kept a diary from 12 June 1942 to 1 August 1944. Initially, she wrote it strictly for herself. Then, one day in 1944, Gerrit Bolkestein, a member of the Dutch government in exile, announced in a radio 37 from London. After the war, he hoped to collect eyewitness accounts of the suffering of the Dutch people 38 the German occupation. As an example, he specifically mentioned letters and diaries. Then, Anne Frank decided that when the war 39 over, she would publish a book based on her diary. She began rewriting and editing her diary, improving on the text, 40 passages she didn't think were interesting enough and adding others from 41 ."
   },
   {
    "n": 42,

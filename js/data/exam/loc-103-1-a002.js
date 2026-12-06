@@ -503,7 +503,7 @@ window.APP_EXAM_PAPERS['loc-103-1-a002'] = {
     "approved"
    ],
    "a": 2,
-   "psg": "為題組 After terrorists struck New York City on September 11, 2001, airport videotapes from Boston revealed a lost opportunity. One of the 35 hijackers, Mohammed Atta, was captured on the security cameras at Boston’s Logan Airport just before boarding his flight. What if that camera 36 a computer database with Atta’s picture in it? Could security personnel have identified him as a risk and removed him from the plane? 37 of face-recognition technology say yes. It is technically possible, they say, to build a reliable system to pick suspicious people out of a crowd by digitally photographing their faces. The possibility of preventing a terrorist attack by spotting the bad guys is 38 . Face-recognition sweeps have been used at football stadiums, in crowded streets, and at airports in the hope of doing just that. The world’s best face-recognition device is the human brain. You may wonder, 39 , how a mother or father can tell the difference between identical twins. The two children may look exactly the same to you, but the parent has no trouble telling one from the other. Somehow, the parent has focused on small combinations of features that distinguish each child. No matter how hard you try, you cannot see the same patterns.",
+   "psg": "After terrorists struck New York City on September 11, 2001, airport videotapes from Boston revealed a lost opportunity. One of the 35 hijackers, Mohammed Atta, was captured on the security cameras at Boston’s Logan Airport just before boarding his flight. What if that camera 36 a computer database with Atta’s picture in it? Could security personnel have identified him as a risk and removed him from the plane? 37 of face-recognition technology say yes. It is technically possible, they say, to build a reliable system to pick suspicious people out of a crowd by digitally photographing their faces. The possibility of preventing a terrorist attack by spotting the bad guys is 38 . Face-recognition sweeps have been used at football stadiums, in crowded streets, and at airports in the hope of doing just that. The world’s best face-recognition device is the human brain. You may wonder, 39 , how a mother or father can tell the difference between identical twins. The two children may look exactly the same to you, but the parent has no trouble telling one from the other. Somehow, the parent has focused on small combinations of features that distinguish each child. No matter how hard you try, you cannot see the same patterns.",
    "exp": "✅ (C) 「alleged」意為「被指稱的、涉嫌的」，用來描述尚未經法院定罪的嫌犯；「One of the alleged hijackers」＝其中一名涉嫌劫機者，符合新聞報導用語。\n❌ (A) 「advertised」意為「被廣告宣傳的」，與劫機者無關。\n❌ (B) 「alienated」意為「被疏離的、疏遠的」，語意不合。\n❌ (D) 「approved」意為「被核准的」，劫機者不會是「被核准的」，語意矛盾。\n📚 出處：英文字彙：形容詞 alleged（涉嫌的）"
   },
   {
@@ -518,7 +518,7 @@ window.APP_EXAM_PAPERS['loc-103-1-a002'] = {
     "was linked to"
    ],
    "a": 2,
-   "psg": "為題組 After terrorists struck New York City on September 11, 2001, airport videotapes from Boston revealed a lost opportunity. One of the 35 hijackers, Mohammed Atta, was captured on the security cameras at Boston’s Logan Airport just before boarding his flight. What if that camera 36 a computer database with Atta’s picture in it? Could security personnel have identified him as a risk and removed him from the plane? 37 of face-recognition technology say yes. It is technically possible, they say, to build a reliable system to pick suspicious people out of a crowd by digitally photographing their faces. The possibility of preventing a terrorist attack by spotting the bad guys is 38 . Face-recognition sweeps have been used at football stadiums, in crowded streets, and at airports in the hope of doing just that. The world’s best face-recognition device is the human brain. You may wonder, 39 , how a mother or father can tell the difference between identical twins. The two children may look exactly the same to you, but the parent has no trouble telling one from the other. Somehow, the parent has focused on small combinations of features that distinguish each child. No matter how hard you try, you cannot see the same patterns.",
+   "psg": "After terrorists struck New York City on September 11, 2001, airport videotapes from Boston revealed a lost opportunity. One of the 35 hijackers, Mohammed Atta, was captured on the security cameras at Boston’s Logan Airport just before boarding his flight. What if that camera 36 a computer database with Atta’s picture in it? Could security personnel have identified him as a risk and removed him from the plane? 37 of face-recognition technology say yes. It is technically possible, they say, to build a reliable system to pick suspicious people out of a crowd by digitally photographing their faces. The possibility of preventing a terrorist attack by spotting the bad guys is 38 . Face-recognition sweeps have been used at football stadiums, in crowded streets, and at airports in the hope of doing just that. The world’s best face-recognition device is the human brain. You may wonder, 39 , how a mother or father can tell the difference between identical twins. The two children may look exactly the same to you, but the parent has no trouble telling one from the other. Somehow, the parent has focused on small combinations of features that distinguish each child. No matter how hard you try, you cannot see the same patterns.",
    "exp": "✅ (C) 本句是與過去事實相反的假設「What if that camera had been linked to a database...?」（如果當時那台攝影機已連上資料庫會怎樣？），談 2001 年已發生的事，須用過去完成式 had been linked to。\n❌ (A) 「being linked to」是分詞，缺少限定動詞，句子不完整。\n❌ (B) 「has been linked to」是現在完成式，不能表達與過去事實相反的假設。\n❌ (D) 「was linked to」是過去式，用於假設時表示與現在事實相反，不符合對過去情況的假設。\n📚 出處：英文文法：假設語氣（與過去事實相反用過去完成式）"
   },
   {
@@ -533,7 +533,7 @@ window.APP_EXAM_PAPERS['loc-103-1-a002'] = {
     "Proprietors"
    ],
    "a": 2,
-   "psg": "為題組 After terrorists struck New York City on September 11, 2001, airport videotapes from Boston revealed a lost opportunity. One of the 35 hijackers, Mohammed Atta, was captured on the security cameras at Boston’s Logan Airport just before boarding his flight. What if that camera 36 a computer database with Atta’s picture in it? Could security personnel have identified him as a risk and removed him from the plane? 37 of face-recognition technology say yes. It is technically possible, they say, to build a reliable system to pick suspicious people out of a crowd by digitally photographing their faces. The possibility of preventing a terrorist attack by spotting the bad guys is 38 . Face-recognition sweeps have been used at football stadiums, in crowded streets, and at airports in the hope of doing just that. The world’s best face-recognition device is the human brain. You may wonder, 39 , how a mother or father can tell the difference between identical twins. The two children may look exactly the same to you, but the parent has no trouble telling one from the other. Somehow, the parent has focused on small combinations of features that distinguish each child. No matter how hard you try, you cannot see the same patterns.",
+   "psg": "After terrorists struck New York City on September 11, 2001, airport videotapes from Boston revealed a lost opportunity. One of the 35 hijackers, Mohammed Atta, was captured on the security cameras at Boston’s Logan Airport just before boarding his flight. What if that camera 36 a computer database with Atta’s picture in it? Could security personnel have identified him as a risk and removed him from the plane? 37 of face-recognition technology say yes. It is technically possible, they say, to build a reliable system to pick suspicious people out of a crowd by digitally photographing their faces. The possibility of preventing a terrorist attack by spotting the bad guys is 38 . Face-recognition sweeps have been used at football stadiums, in crowded streets, and at airports in the hope of doing just that. The world’s best face-recognition device is the human brain. You may wonder, 39 , how a mother or father can tell the difference between identical twins. The two children may look exactly the same to you, but the parent has no trouble telling one from the other. Somehow, the parent has focused on small combinations of features that distinguish each child. No matter how hard you try, you cannot see the same patterns.",
    "exp": "✅ (C) 「Proponents」意為「支持者、擁護者」；後文說他們認為技術上可建立可靠的人臉辨識系統，正是支持該技術者的主張。\n❌ (A) 「Adversaries」意為「敵手、對手」，不會說該技術可行並給予肯定答案。\n❌ (B) 「Opponents」意為「反對者」，與後文「say yes」的肯定立場相反。\n❌ (D) 「Proprietors」意為「所有人、業主」，與「人臉辨識技術的…」搭配語意不通。\n📚 出處：英文字彙：名詞 proponent（支持者）與 opponent（反對者）辨析"
   },
   {
@@ -548,105 +548,98 @@ window.APP_EXAM_PAPERS['loc-103-1-a002'] = {
     "tempting"
    ],
    "a": 3,
-   "psg": "為題組 After terrorists struck New York City on September 11, 2001, airport videotapes from Boston revealed a lost opportunity. One of the 35 hijackers, Mohammed Atta, was captured on the security cameras at Boston’s Logan Airport just before boarding his flight. What if that camera 36 a computer database with Atta’s picture in it? Could security personnel have identified him as a risk and removed him from the plane? 37 of face-recognition technology say yes. It is technically possible, they say, to build a reliable system to pick suspicious people out of a crowd by digitally photographing their faces. The possibility of preventing a terrorist attack by spotting the bad guys is 38 . Face-recognition sweeps have been used at football stadiums, in crowded streets, and at airports in the hope of doing just that. The world’s best face-recognition device is the human brain. You may wonder, 39 , how a mother or father can tell the difference between identical twins. The two children may look exactly the same to you, but the parent has no trouble telling one from the other. Somehow, the parent has focused on small combinations of features that distinguish each child. No matter how hard you try, you cannot see the same patterns.",
+   "psg": "After terrorists struck New York City on September 11, 2001, airport videotapes from Boston revealed a lost opportunity. One of the 35 hijackers, Mohammed Atta, was captured on the security cameras at Boston’s Logan Airport just before boarding his flight. What if that camera 36 a computer database with Atta’s picture in it? Could security personnel have identified him as a risk and removed him from the plane? 37 of face-recognition technology say yes. It is technically possible, they say, to build a reliable system to pick suspicious people out of a crowd by digitally photographing their faces. The possibility of preventing a terrorist attack by spotting the bad guys is 38 . Face-recognition sweeps have been used at football stadiums, in crowded streets, and at airports in the hope of doing just that. The world’s best face-recognition device is the human brain. You may wonder, 39 , how a mother or father can tell the difference between identical twins. The two children may look exactly the same to you, but the parent has no trouble telling one from the other. Somehow, the parent has focused on small combinations of features that distinguish each child. No matter how hard you try, you cannot see the same patterns.",
    "exp": "✅ (D) 「tempting」意為「誘人的、吸引人的」；藉辨識壞人來預防恐攻的可能性很吸引人，因此後文說各地體育場、街道、機場都試用人臉辨識，「希望做到這件事」。\n❌ (A) 「dubious」意為「可疑的、不確定的」，與後文積極試用的語氣不符。\n❌ (B) 「exaggerative」意為「誇大的」，用來形容可能性不自然，也與上下文無關。\n❌ (C) 「remote」意為「渺茫的」，若可能性渺茫就不會廣泛試用，語意矛盾。\n📚 出處：英文字彙：形容詞 tempting（誘人的）；克漏字上下文推論"
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "A.by contrast ＿＿＿ B.for example ＿＿＿ C.however ＿＿＿ D.in addition第 40 題至第 44 題為題組Cave men did not live in caves. But some died in them and their ＿＿＿ 40 thus protected from scavengers and the",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "by contrast",
+    "for example",
+    "however",
+    "in addition"
    ],
-   "needfig": true,
-   "fig": "img/q/103180_301_0205_39.webp",
    "a": 1,
-   "psg": "為題組 After terrorists struck New York City on September 11, 2001, airport videotapes from Boston revealed a lost opportunity. One of the 35 hijackers, Mohammed Atta, was captured on the security cameras at Boston’s Logan Airport just before boarding his flight. What if that camera 36 a computer database with Atta’s picture in it? Could security personnel have identified him as a risk and removed him from the plane? 37 of face-recognition technology say yes. It is technically possible, they say, to build a reliable system to pick suspicious people out of a crowd by digitally photographing their faces. The possibility of preventing a terrorist attack by spotting the bad guys is 38 . Face-recognition sweeps have been used at football stadiums, in crowded streets, and at airports in the hope of doing just that. The world’s best face-recognition device is the human brain. You may wonder, 39 , how a mother or father can tell the difference between identical twins. The two children may look exactly the same to you, but the parent has no trouble telling one from the other. Somehow, the parent has focused on small combinations of features that distinguish each child. No matter how hard you try, you cannot see the same patterns.",
+   "psg": "After terrorists struck New York City on September 11, 2001, airport videotapes from Boston revealed a lost opportunity. One of the 35 hijackers, Mohammed Atta, was captured on the security cameras at Boston’s Logan Airport just before boarding his flight. What if that camera 36 a computer database with Atta’s picture in it? Could security personnel have identified him as a risk and removed him from the plane? 37 of face-recognition technology say yes. It is technically possible, they say, to build a reliable system to pick suspicious people out of a crowd by digitally photographing their faces. The possibility of preventing a terrorist attack by spotting the bad guys is 38 . Face-recognition sweeps have been used at football stadiums, in crowded streets, and at airports in the hope of doing just that. The world’s best face-recognition device is the human brain. You may wonder, 39 , how a mother or father can tell the difference between identical twins. The two children may look exactly the same to you, but the parent has no trouble telling one from the other. Somehow, the parent has focused on small combinations of features that distinguish each child. No matter how hard you try, you cannot see the same patterns.",
    "exp": "✅ (B) 前句說人腦是最好的人臉辨識裝置，下句以父母分辨同卵雙胞胎為例說明，因此用「for example」（例如）引出例證。\n❌ (A) 「by contrast」（相對地）表對比，但下句並非與前句相反，而是支持前句。\n❌ (C) 「however」（然而）表轉折，前後語意一致，不需轉折。\n❌ (D) 「in addition」（此外）表追加新論點，但下句是舉例而非另一個論點。\n📚 出處：英文文法：轉折詞（連接副詞）for example／however／by contrast／in addition 用法"
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "remainings",
+    "remains",
+    "reminders",
+    "recollections"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/103180_301_0205_40.webp",
-   "exp": "✅ (B) 空格指穴居人死後留下的「遺骸」，英文為 remains（恆用複數），與後文 palaeontologists 挖掘檢視相呼應。\n❌ (A) remainings 並非標準英文名詞。\n❌ (C) reminders 指「提醒物」，與遺骸無關。\n❌ (D) recollections 指「回憶」，無法被 scavengers 啃食。\n📚 出處：103 年地方特考三等 法學知識與英文 第 40 題（克漏字 remains 的用法）"
+   "exp": "✅ (B) 空格指穴居人死後留下的「遺骸」，英文為 remains（恆用複數），與後文 palaeontologists 挖掘檢視相呼應。\n❌ (A) remainings 並非標準英文名詞。\n❌ (C) reminders 指「提醒物」，與遺骸無關。\n❌ (D) recollections 指「回憶」，無法被 scavengers 啃食。\n📚 出處：103 年地方特考三等 法學知識與英文 第 40 題（克漏字 remains 的用法）",
+   "psg": "Cave men did not live in caves. But some died in them and their 40 thus protected from scavengers and the elements, lasted long enough for palaeontologists to discover and examine them. 41 between 600,000 and 300,000 years ago, quite a few died in La Sima de los Huesos near Burgos, in Spain. The Bone Pit, as the name translates into English, has yielded 6,500 pieces of human skeletons, 42 at least 28 individuals. Who those people were is a matter of 43 --one that shows the difficulty of popping fossils neatly into boxes marked “species.” They are usually 44 as Homo heidelbergensis, the name given to the first humans who lived in Europe, starting about 600,000 years ago. But they also have features of Homo neanderthalensis (Neanderthal man), a younger species believed to have evolved from heidelbergensis."
   },
   {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Some time",
+    "Some timing",
+    "Sometime",
+    "Sometimes"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/103180_301_0205_41.webp",
-   "exp": "✅ (C) Sometime 為副詞，意為「在某個時候」，可接 between…and… 表示時間範圍，置於句首修飾整句。\n❌ (A) Some time 兩字分寫指「一段時間」，語意不合。\n❌ (B) Some timing 不是慣用語。\n❌ (D) Sometimes 意為「有時候」，表頻率而非特定時點。\n📚 出處：103 年地方特考三等 法學知識與英文 第 41 題（sometime 與 some time、sometimes 的區別）"
+   "exp": "✅ (C) Sometime 為副詞，意為「在某個時候」，可接 between…and… 表示時間範圍，置於句首修飾整句。\n❌ (A) Some time 兩字分寫指「一段時間」，語意不合。\n❌ (B) Some timing 不是慣用語。\n❌ (D) Sometimes 意為「有時候」，表頻率而非特定時點。\n📚 出處：103 年地方特考三等 法學知識與英文 第 41 題（sometime 與 some time、sometimes 的區別）",
+   "psg": "Cave men did not live in caves. But some died in them and their 40 thus protected from scavengers and the elements, lasted long enough for palaeontologists to discover and examine them. 41 between 600,000 and 300,000 years ago, quite a few died in La Sima de los Huesos near Burgos, in Spain. The Bone Pit, as the name translates into English, has yielded 6,500 pieces of human skeletons, 42 at least 28 individuals. Who those people were is a matter of 43 --one that shows the difficulty of popping fossils neatly into boxes marked “species.” They are usually 44 as Homo heidelbergensis, the name given to the first humans who lived in Europe, starting about 600,000 years ago. But they also have features of Homo neanderthalensis (Neanderthal man), a younger species believed to have evolved from heidelbergensis."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "reducing",
+    "replacing",
+    "recording",
+    "representing"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/103180_301_0205_42.webp",
-   "exp": "✅ (D) 6,500 塊人骨「代表」至少 28 個個體，用 representing 表示所代表的數量，語意最通順。\n❌ (A) reducing 意為減少，與骨骸數量的敘述不合。\n❌ (B) replacing 意為取代，語意不通。\n❌ (C) recording 意為記錄，骨骸本身不記錄個體數。\n📚 出處：103 年地方特考三等 法學知識與英文 第 42 題（represent 的用法）"
+   "exp": "✅ (D) 6,500 塊人骨「代表」至少 28 個個體，用 representing 表示所代表的數量，語意最通順。\n❌ (A) reducing 意為減少，與骨骸數量的敘述不合。\n❌ (B) replacing 意為取代，語意不通。\n❌ (C) recording 意為記錄，骨骸本身不記錄個體數。\n📚 出處：103 年地方特考三等 法學知識與英文 第 42 題（represent 的用法）",
+   "psg": "Cave men did not live in caves. But some died in them and their 40 thus protected from scavengers and the elements, lasted long enough for palaeontologists to discover and examine them. 41 between 600,000 and 300,000 years ago, quite a few died in La Sima de los Huesos near Burgos, in Spain. The Bone Pit, as the name translates into English, has yielded 6,500 pieces of human skeletons, 42 at least 28 individuals. Who those people were is a matter of 43 --one that shows the difficulty of popping fossils neatly into boxes marked “species.” They are usually 44 as Homo heidelbergensis, the name given to the first humans who lived in Europe, starting about 600,000 years ago. But they also have features of Homo neanderthalensis (Neanderthal man), a younger species believed to have evolved from heidelbergensis."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "fact",
+    "mistake",
+    "debate",
+    "decree"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/103180_301_0205_43.webp",
-   "exp": "✅ (C) 破折號後說明「這顯示把化石歸入物種分類箱有多困難」，可見這些人究竟是誰仍有「爭議」，a matter of debate 為固定用法。\n❌ (A) a matter of fact 指既定事實，與後文的困難與不確定矛盾。\n❌ (B) a matter of mistake 並非慣用搭配。\n❌ (D) decree 指法令、判決，與學術爭論無關。\n📚 出處：103 年地方特考三等 法學知識與英文 第 43 題（a matter of debate）"
+   "exp": "✅ (C) 破折號後說明「這顯示把化石歸入物種分類箱有多困難」，可見這些人究竟是誰仍有「爭議」，a matter of debate 為固定用法。\n❌ (A) a matter of fact 指既定事實，與後文的困難與不確定矛盾。\n❌ (B) a matter of mistake 並非慣用搭配。\n❌ (D) decree 指法令、判決，與學術爭論無關。\n📚 出處：103 年地方特考三等 法學知識與英文 第 43 題（a matter of debate）",
+   "psg": "Cave men did not live in caves. But some died in them and their 40 thus protected from scavengers and the elements, lasted long enough for palaeontologists to discover and examine them. 41 between 600,000 and 300,000 years ago, quite a few died in La Sima de los Huesos near Burgos, in Spain. The Bone Pit, as the name translates into English, has yielded 6,500 pieces of human skeletons, 42 at least 28 individuals. Who those people were is a matter of 43 --one that shows the difficulty of popping fossils neatly into boxes marked “species.” They are usually 44 as Homo heidelbergensis, the name given to the first humans who lived in Europe, starting about 600,000 years ago. But they also have features of Homo neanderthalensis (Neanderthal man), a younger species believed to have evolved from heidelbergensis."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "declassified",
+    "classified",
+    "catered",
+    "cared"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/103180_301_0205_44.webp",
-   "exp": "✅ (B) 「be classified as＋物種名」意為被歸類為某物種，符合把化石歸入 Homo heidelbergensis 的語境。\n❌ (A) declassified 指解除機密，語意不合。\n❌ (C) catered 指供應餐飲或迎合需求。\n❌ (D) cared 需接介系詞 for／about，且語意不符。\n📚 出處：103 年地方特考三等 法學知識與英文 第 44 題（classify as 的用法）"
+   "exp": "✅ (B) 「be classified as＋物種名」意為被歸類為某物種，符合把化石歸入 Homo heidelbergensis 的語境。\n❌ (A) declassified 指解除機密，語意不合。\n❌ (C) catered 指供應餐飲或迎合需求。\n❌ (D) cared 需接介系詞 for／about，且語意不符。\n📚 出處：103 年地方特考三等 法學知識與英文 第 44 題（classify as 的用法）",
+   "psg": "Cave men did not live in caves. But some died in them and their 40 thus protected from scavengers and the elements, lasted long enough for palaeontologists to discover and examine them. 41 between 600,000 and 300,000 years ago, quite a few died in La Sima de los Huesos near Burgos, in Spain. The Bone Pit, as the name translates into English, has yielded 6,500 pieces of human skeletons, 42 at least 28 individuals. Who those people were is a matter of 43 --one that shows the difficulty of popping fossils neatly into boxes marked “species.” They are usually 44 as Homo heidelbergensis, the name given to the first humans who lived in Europe, starting about 600,000 years ago. But they also have features of Homo neanderthalensis (Neanderthal man), a younger species believed to have evolved from heidelbergensis."
   },
   {
    "n": 45,
@@ -657,7 +650,7 @@ window.APP_EXAM_PAPERS['loc-103-1-a002'] = {
     "The city council wants traders to voluntarily limit the sale of lagers and ciders to 5.5 percent of their dailybusinesses in order to reduce cases of anti-social behavior in the city.",
     "The city council has asked traders in the city to agree to a proposal that no more than 5.5 percent of lagers andciders can be sold through bidding for the sake of social order.",
     "The city council wants traders to sign a voluntary contract limiting the sale of lagers and ciders that areoverpriced so as to reduce anti-social behavior.",
-    "The city council has made a plan with traders to clear higher-strength lagers and ciders from shop shelves aroundthe city so as to curb anti-social behavior.第 46 題至第 50 題為題組Are you a Mac user? For many, home computers have become synonymous with Windows and Bill Gates, but there"
+    "The city council has made a plan with traders to clear higher-strength lagers and ciders from shop shelves aroundthe city so as to curb anti-social behavior."
    ],
    "a": 3,
    "exp": "✅ (D) 原句意為市議會希望業者簽署自願性行為準則，不販售酒精濃度高於 5.5% 的啤酒與蘋果酒，以杜絕酒後脫序行為；D 正確轉述為讓高酒精濃度飲品下架以抑制脫序行為。\n❌ (A) 誤把 5.5% 當成營業額比例，原句指的是酒精濃度。\n❌ (B) 誤將 bid 解為競標，原句的 in a bid to 是「試圖」。\n❌ (C) 原句限制的是酒精濃度，不是價格過高的商品。\n📚 出處：閱讀理解題，in a bid to 與 stronger than 5.5 percent 的語意"
@@ -674,7 +667,8 @@ window.APP_EXAM_PAPERS['loc-103-1-a002'] = {
     "Seattle"
    ],
    "a": 2,
-   "exp": "✅ (C) 蘋果電腦公司 1976 年創立於加州的矽谷（Silicon Valley），賈伯斯與沃茲尼克在庫帕提諾一帶起家。\n❌ (A) 紐約是金融與媒體重鎮，非蘋果創立地。\n❌ (B) 芝加哥與蘋果的創業無關。\n❌ (D) 西雅圖是微軟與亞馬遜的所在地。\n📚 出處：103 年地方特考三等 法學知識與英文 第 46 題（閱讀測驗：賈伯斯與蘋果電腦）"
+   "exp": "✅ (C) 蘋果電腦公司 1976 年創立於加州的矽谷（Silicon Valley），賈伯斯與沃茲尼克在庫帕提諾一帶起家。\n❌ (A) 紐約是金融與媒體重鎮，非蘋果創立地。\n❌ (B) 芝加哥與蘋果的創業無關。\n❌ (D) 西雅圖是微軟與亞馬遜的所在地。\n📚 出處：103 年地方特考三等 法學知識與英文 第 46 題（閱讀測驗：賈伯斯與蘋果電腦）",
+   "psg": "Are you a Mac user? For many, home computers have become synonymous with Windows and Bill Gates, but there has always been a loyal band of Apple and Macintosh users whose devotion to the Apple brand and its co-founder Steven Jobs is almost religious. Steven Jobs and Steven Wozniak dropped out of college and got jobs in Silicon Valley, where they founded the Apple Computer company in 1976, the name based on Jobs’s favorite fruit. They designed the Apple I computer in Jobs’s bedroom, having raised the capital by selling their most valued possessions—an old Volkswagen bus and a scientific calculator. The later model, the Apple Macintosh, introduced the public to point and click graphics. It was the first home computer to be truly user friendly, or as their advertisements put it, \"the computer for the rest of us.\" When IBM released its first PC in 1981, Jobs realized that Apple would have to become a more grown-up company to compete effectively. He brought in John Sculley, the president of Pepsi-Cola, to do the job, asking him, \"Do you want to just sell sugared water, or do you want to change the world?\" Sculley and Jobs began to argue bitterly, however, and after a power struggle, Jobs was reluctantly forced to resign. By 1996 Apple was in trouble due to the dominance of Windows software and the increasing number of PC clones that used it. Jobs, having had great success with his animation studio Pixar, was brought back to the ailing firm for an annual salary of $1, and the company gradually returned to profitability. Apple’s computers cost more than most PCs and have a more limited range of software available for them, but their great appeal has been the attention to design, making Apple the cool computer company. The launch of the stunning multicolored iMac in 1997, followed by the sleek new iMac in 2002, marked the end of the computer as an ugly, utilitarian machine and brought the home computer out of the study and into the lounge. As Steve Jobs put it, \"Other companies don’t care about design. We think it’s vitally important.\" Apple’s fortunes were transformed again with the development of the iPod in 2003 and the iPhone in 2007, which soon became must-have gadgets that brought about a boom in Internet music sales and transformed the cell phone industry. And, of course, they were beautifully stylish."
   },
   {
    "n": 47,
@@ -688,7 +682,8 @@ window.APP_EXAM_PAPERS['loc-103-1-a002'] = {
     "visionary"
    ],
    "a": 3,
-   "exp": "✅ (D) 文章描寫賈伯斯不斷提出領先時代的產品構想，最貼切的形容是 visionary（具遠見的）。\n❌ (A) vengeful 指懷恨報復，非文章對其性格的主要刻畫。\n❌ (B) forgetful 指健忘，與文意無關。\n❌ (C) conservative 指保守，與他勇於創新的形象相反。\n📚 出處：103 年地方特考三等 法學知識與英文 第 47 題"
+   "exp": "✅ (D) 文章描寫賈伯斯不斷提出領先時代的產品構想，最貼切的形容是 visionary（具遠見的）。\n❌ (A) vengeful 指懷恨報復，非文章對其性格的主要刻畫。\n❌ (B) forgetful 指健忘，與文意無關。\n❌ (C) conservative 指保守，與他勇於創新的形象相反。\n📚 出處：103 年地方特考三等 法學知識與英文 第 47 題",
+   "psg": "Are you a Mac user? For many, home computers have become synonymous with Windows and Bill Gates, but there has always been a loyal band of Apple and Macintosh users whose devotion to the Apple brand and its co-founder Steven Jobs is almost religious. Steven Jobs and Steven Wozniak dropped out of college and got jobs in Silicon Valley, where they founded the Apple Computer company in 1976, the name based on Jobs’s favorite fruit. They designed the Apple I computer in Jobs’s bedroom, having raised the capital by selling their most valued possessions—an old Volkswagen bus and a scientific calculator. The later model, the Apple Macintosh, introduced the public to point and click graphics. It was the first home computer to be truly user friendly, or as their advertisements put it, \"the computer for the rest of us.\" When IBM released its first PC in 1981, Jobs realized that Apple would have to become a more grown-up company to compete effectively. He brought in John Sculley, the president of Pepsi-Cola, to do the job, asking him, \"Do you want to just sell sugared water, or do you want to change the world?\" Sculley and Jobs began to argue bitterly, however, and after a power struggle, Jobs was reluctantly forced to resign. By 1996 Apple was in trouble due to the dominance of Windows software and the increasing number of PC clones that used it. Jobs, having had great success with his animation studio Pixar, was brought back to the ailing firm for an annual salary of $1, and the company gradually returned to profitability. Apple’s computers cost more than most PCs and have a more limited range of software available for them, but their great appeal has been the attention to design, making Apple the cool computer company. The launch of the stunning multicolored iMac in 1997, followed by the sleek new iMac in 2002, marked the end of the computer as an ugly, utilitarian machine and brought the home computer out of the study and into the lounge. As Steve Jobs put it, \"Other companies don’t care about design. We think it’s vitally important.\" Apple’s fortunes were transformed again with the development of the iPod in 2003 and the iPhone in 2007, which soon became must-have gadgets that brought about a boom in Internet music sales and transformed the cell phone industry. And, of course, they were beautifully stylish."
   },
   {
    "n": 48,
@@ -702,7 +697,8 @@ window.APP_EXAM_PAPERS['loc-103-1-a002'] = {
     "A lower price"
    ],
    "a": 0,
-   "exp": "✅ (A) 文中指出蘋果電腦與一般個人電腦最大的區隔在於對設計的講究（an attention to design）。\n❌ (B) 適用軟體的廣度反而是 PC 陣營的優勢。\n❌ (C) 檔案管理系統並非文章強調的差異。\n❌ (D) 蘋果產品的價格通常較高，不是以低價取勝。\n📚 出處：103 年地方特考三等 法學知識與英文 第 48 題"
+   "exp": "✅ (A) 文中指出蘋果電腦與一般個人電腦最大的區隔在於對設計的講究（an attention to design）。\n❌ (B) 適用軟體的廣度反而是 PC 陣營的優勢。\n❌ (C) 檔案管理系統並非文章強調的差異。\n❌ (D) 蘋果產品的價格通常較高，不是以低價取勝。\n📚 出處：103 年地方特考三等 法學知識與英文 第 48 題",
+   "psg": "Are you a Mac user? For many, home computers have become synonymous with Windows and Bill Gates, but there has always been a loyal band of Apple and Macintosh users whose devotion to the Apple brand and its co-founder Steven Jobs is almost religious. Steven Jobs and Steven Wozniak dropped out of college and got jobs in Silicon Valley, where they founded the Apple Computer company in 1976, the name based on Jobs’s favorite fruit. They designed the Apple I computer in Jobs’s bedroom, having raised the capital by selling their most valued possessions—an old Volkswagen bus and a scientific calculator. The later model, the Apple Macintosh, introduced the public to point and click graphics. It was the first home computer to be truly user friendly, or as their advertisements put it, \"the computer for the rest of us.\" When IBM released its first PC in 1981, Jobs realized that Apple would have to become a more grown-up company to compete effectively. He brought in John Sculley, the president of Pepsi-Cola, to do the job, asking him, \"Do you want to just sell sugared water, or do you want to change the world?\" Sculley and Jobs began to argue bitterly, however, and after a power struggle, Jobs was reluctantly forced to resign. By 1996 Apple was in trouble due to the dominance of Windows software and the increasing number of PC clones that used it. Jobs, having had great success with his animation studio Pixar, was brought back to the ailing firm for an annual salary of $1, and the company gradually returned to profitability. Apple’s computers cost more than most PCs and have a more limited range of software available for them, but their great appeal has been the attention to design, making Apple the cool computer company. The launch of the stunning multicolored iMac in 1997, followed by the sleek new iMac in 2002, marked the end of the computer as an ugly, utilitarian machine and brought the home computer out of the study and into the lounge. As Steve Jobs put it, \"Other companies don’t care about design. We think it’s vitally important.\" Apple’s fortunes were transformed again with the development of the iPod in 2003 and the iPhone in 2007, which soon became must-have gadgets that brought about a boom in Internet music sales and transformed the cell phone industry. And, of course, they were beautifully stylish."
   },
   {
    "n": 49,
@@ -716,7 +712,8 @@ window.APP_EXAM_PAPERS['loc-103-1-a002'] = {
     "Because he could not deal with the stress of running a company."
    ],
    "a": 2,
-   "exp": "✅ (C) 賈伯斯離開蘋果的原因是與他自百事可樂延攬來的執行長史考利（Sculley）理念衝突、無法共事。\n❌ (A) 文章並未說他厭倦工作。\n❌ (B) 他並非因為得到更好的工作機會而離職。\n❌ (D) 離職導因於經營權之爭，而非承受不了壓力。\n📚 出處：103 年地方特考三等 法學知識與英文 第 49 題"
+   "exp": "✅ (C) 賈伯斯離開蘋果的原因是與他自百事可樂延攬來的執行長史考利（Sculley）理念衝突、無法共事。\n❌ (A) 文章並未說他厭倦工作。\n❌ (B) 他並非因為得到更好的工作機會而離職。\n❌ (D) 離職導因於經營權之爭，而非承受不了壓力。\n📚 出處：103 年地方特考三等 法學知識與英文 第 49 題",
+   "psg": "Are you a Mac user? For many, home computers have become synonymous with Windows and Bill Gates, but there has always been a loyal band of Apple and Macintosh users whose devotion to the Apple brand and its co-founder Steven Jobs is almost religious. Steven Jobs and Steven Wozniak dropped out of college and got jobs in Silicon Valley, where they founded the Apple Computer company in 1976, the name based on Jobs’s favorite fruit. They designed the Apple I computer in Jobs’s bedroom, having raised the capital by selling their most valued possessions—an old Volkswagen bus and a scientific calculator. The later model, the Apple Macintosh, introduced the public to point and click graphics. It was the first home computer to be truly user friendly, or as their advertisements put it, \"the computer for the rest of us.\" When IBM released its first PC in 1981, Jobs realized that Apple would have to become a more grown-up company to compete effectively. He brought in John Sculley, the president of Pepsi-Cola, to do the job, asking him, \"Do you want to just sell sugared water, or do you want to change the world?\" Sculley and Jobs began to argue bitterly, however, and after a power struggle, Jobs was reluctantly forced to resign. By 1996 Apple was in trouble due to the dominance of Windows software and the increasing number of PC clones that used it. Jobs, having had great success with his animation studio Pixar, was brought back to the ailing firm for an annual salary of $1, and the company gradually returned to profitability. Apple’s computers cost more than most PCs and have a more limited range of software available for them, but their great appeal has been the attention to design, making Apple the cool computer company. The launch of the stunning multicolored iMac in 1997, followed by the sleek new iMac in 2002, marked the end of the computer as an ugly, utilitarian machine and brought the home computer out of the study and into the lounge. As Steve Jobs put it, \"Other companies don’t care about design. We think it’s vitally important.\" Apple’s fortunes were transformed again with the development of the iPod in 2003 and the iPhone in 2007, which soon became must-have gadgets that brought about a boom in Internet music sales and transformed the cell phone industry. And, of course, they were beautifully stylish."
   },
   {
    "n": 50,
@@ -730,7 +727,8 @@ window.APP_EXAM_PAPERS['loc-103-1-a002'] = {
     "It was irresponsible and damaging to his career."
    ],
    "a": 1,
-   "exp": "✅ (B) 賈伯斯是在蘋果經營陷入困境時回鍋，帶領公司轉危為安。\n❌ (A) 百事可樂與他的回任無關。\n❌ (C) 皮克斯是他離開蘋果期間投資經營的公司，不是回任的目的。\n❌ (D) 回任被視為蘋果轉機的關鍵，並非不負責任或有損其事業。\n📚 出處：103 年地方特考三等 法學知識與英文 第 50 題"
+   "exp": "✅ (B) 賈伯斯是在蘋果經營陷入困境時回鍋，帶領公司轉危為安。\n❌ (A) 百事可樂與他的回任無關。\n❌ (C) 皮克斯是他離開蘋果期間投資經營的公司，不是回任的目的。\n❌ (D) 回任被視為蘋果轉機的關鍵，並非不負責任或有損其事業。\n📚 出處：103 年地方特考三等 法學知識與英文 第 50 題",
+   "psg": "Are you a Mac user? For many, home computers have become synonymous with Windows and Bill Gates, but there has always been a loyal band of Apple and Macintosh users whose devotion to the Apple brand and its co-founder Steven Jobs is almost religious. Steven Jobs and Steven Wozniak dropped out of college and got jobs in Silicon Valley, where they founded the Apple Computer company in 1976, the name based on Jobs’s favorite fruit. They designed the Apple I computer in Jobs’s bedroom, having raised the capital by selling their most valued possessions—an old Volkswagen bus and a scientific calculator. The later model, the Apple Macintosh, introduced the public to point and click graphics. It was the first home computer to be truly user friendly, or as their advertisements put it, \"the computer for the rest of us.\" When IBM released its first PC in 1981, Jobs realized that Apple would have to become a more grown-up company to compete effectively. He brought in John Sculley, the president of Pepsi-Cola, to do the job, asking him, \"Do you want to just sell sugared water, or do you want to change the world?\" Sculley and Jobs began to argue bitterly, however, and after a power struggle, Jobs was reluctantly forced to resign. By 1996 Apple was in trouble due to the dominance of Windows software and the increasing number of PC clones that used it. Jobs, having had great success with his animation studio Pixar, was brought back to the ailing firm for an annual salary of $1, and the company gradually returned to profitability. Apple’s computers cost more than most PCs and have a more limited range of software available for them, but their great appeal has been the attention to design, making Apple the cool computer company. The launch of the stunning multicolored iMac in 1997, followed by the sleek new iMac in 2002, marked the end of the computer as an ugly, utilitarian machine and brought the home computer out of the study and into the lounge. As Steve Jobs put it, \"Other companies don’t care about design. We think it’s vitally important.\" Apple’s fortunes were transformed again with the development of the iPod in 2003 and the iPhone in 2007, which soon became must-have gadgets that brought about a boom in Internet music sales and transformed the cell phone industry. And, of course, they were beautifully stylish."
   }
  ]
 };

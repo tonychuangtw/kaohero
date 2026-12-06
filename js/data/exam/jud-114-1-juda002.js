@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
     "promoted",
     "prompted",
     "prevented",
-    "preempted請依下文回答第 41 題至第 45 題：The world renowned Songkran, much celebrated on April 13th each year, is the Thai New Year’s national day. In order"
+    "preempted"
    ],
    "a": 1,
    "exp": "✅ (B) 「prompt 人 to V」是促使某人做某事。迫近的雷雨促使我們趕快收拾東西、找室內避雨，語意與句型都相符。\n❌ (A) 「promote」是促進、升遷，不接「人 to 做某事」表示促使。\n❌ (C) 「prevent」是阻止，句型應為 prevent 人 from V-ing，且語意相反。\n❌ (D) 「preempt」是先發制人、搶先取得，不合語意。\n📚 出處：英文字彙－形近字辨析（prompt sb. to do sth. 促使）"
@@ -579,76 +579,71 @@ window.APP_EXAM_PAPERS['jud-114-1-juda002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "compressed",
+    "abridged",
+    "extended",
+    "abbreviated"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/114120_101_0309_41.webp"
+   "psg": "The world renowned Songkran, much celebrated on April 13th each year, is the Thai New Year’s national day. In order to let people go home for this holiday, the Thai government 41 the festival to a seven-day holiday beginning from April 9th to 16th. The word, “Songkran,” which is “samkrānti” in Sanskrit, carries the meaning of “astrological passage” with its 42 of transformation or change. Viewed as ritual cleansing, the Songkran celebrations have people engage themselves to water fighting in public. It has thus become 43 and widespread among Thai and foreign visitors. The origin of Songkran Festival can be 44 back to a Buddhist folk myth concerning harvest and spring. In the city of Sukhavati in Suvvannabhumi, Indra, King of Devas, witnessed the occurrence of corruption in the city where people were sinful for their bad behaviors and they led a life without faith in Dhamma. The king then decided to punish people by having them 45 by lack of water and food. There is even a drought with a hot sun burning people to death."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "capability",
+    "complexity",
+    "coincidence",
+    "connotation"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/114120_101_0309_42.webp"
+   "psg": "The world renowned Songkran, much celebrated on April 13th each year, is the Thai New Year’s national day. In order to let people go home for this holiday, the Thai government 41 the festival to a seven-day holiday beginning from April 9th to 16th. The word, “Songkran,” which is “samkrānti” in Sanskrit, carries the meaning of “astrological passage” with its 42 of transformation or change. Viewed as ritual cleansing, the Songkran celebrations have people engage themselves to water fighting in public. It has thus become 43 and widespread among Thai and foreign visitors. The origin of Songkran Festival can be 44 back to a Buddhist folk myth concerning harvest and spring. In the city of Sukhavati in Suvvannabhumi, Indra, King of Devas, witnessed the occurrence of corruption in the city where people were sinful for their bad behaviors and they led a life without faith in Dhamma. The king then decided to punish people by having them 45 by lack of water and food. There is even a drought with a hot sun burning people to death."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "prevalent",
+    "negligible",
+    "isolated",
+    "occasional"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/114120_101_0309_43.webp"
+   "psg": "The world renowned Songkran, much celebrated on April 13th each year, is the Thai New Year’s national day. In order to let people go home for this holiday, the Thai government 41 the festival to a seven-day holiday beginning from April 9th to 16th. The word, “Songkran,” which is “samkrānti” in Sanskrit, carries the meaning of “astrological passage” with its 42 of transformation or change. Viewed as ritual cleansing, the Songkran celebrations have people engage themselves to water fighting in public. It has thus become 43 and widespread among Thai and foreign visitors. The origin of Songkran Festival can be 44 back to a Buddhist folk myth concerning harvest and spring. In the city of Sukhavati in Suvvannabhumi, Indra, King of Devas, witnessed the occurrence of corruption in the city where people were sinful for their bad behaviors and they led a life without faith in Dhamma. The king then decided to punish people by having them 45 by lack of water and food. There is even a drought with a hot sun burning people to death."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "traced",
+    "spread",
+    "merged",
+    "disregarded"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/114120_101_0309_44.webp"
+   "psg": "The world renowned Songkran, much celebrated on April 13th each year, is the Thai New Year’s national day. In order to let people go home for this holiday, the Thai government 41 the festival to a seven-day holiday beginning from April 9th to 16th. The word, “Songkran,” which is “samkrānti” in Sanskrit, carries the meaning of “astrological passage” with its 42 of transformation or change. Viewed as ritual cleansing, the Songkran celebrations have people engage themselves to water fighting in public. It has thus become 43 and widespread among Thai and foreign visitors. The origin of Songkran Festival can be 44 back to a Buddhist folk myth concerning harvest and spring. In the city of Sukhavati in Suvvannabhumi, Indra, King of Devas, witnessed the occurrence of corruption in the city where people were sinful for their bad behaviors and they led a life without faith in Dhamma. The king then decided to punish people by having them 45 by lack of water and food. There is even a drought with a hot sun burning people to death."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "nurtured",
+    "impaired",
+    "intact",
+    "sound"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/114120_101_0309_45.webp"
+   "psg": "The world renowned Songkran, much celebrated on April 13th each year, is the Thai New Year’s national day. In order to let people go home for this holiday, the Thai government 41 the festival to a seven-day holiday beginning from April 9th to 16th. The word, “Songkran,” which is “samkrānti” in Sanskrit, carries the meaning of “astrological passage” with its 42 of transformation or change. Viewed as ritual cleansing, the Songkran celebrations have people engage themselves to water fighting in public. It has thus become 43 and widespread among Thai and foreign visitors. The origin of Songkran Festival can be 44 back to a Buddhist folk myth concerning harvest and spring. In the city of Sukhavati in Suvvannabhumi, Indra, King of Devas, witnessed the occurrence of corruption in the city where people were sinful for their bad behaviors and they led a life without faith in Dhamma. The king then decided to punish people by having them 45 by lack of water and food. There is even a drought with a hot sun burning people to death."
   },
   {
    "n": 46,

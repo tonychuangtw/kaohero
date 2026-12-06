@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['jud-108-1-judc002'] = {
     "affect",
     "express",
     "appreciate",
-    "experiment請依下文回答第 41 題至第 45 題：Planning a vacation with family members can be a stressful situation if everyone going on the trip has different"
+    "experiment"
    ],
    "a": 2,
    "exp": "✅ (C) 「appreciate」意為「感激」，可直接接受詞。句意：我真的很感激父母為幫助我順利完成大學學業所做的一切。\n❌ (A) 「affect」意為「影響」，與感謝父母的語意不符。\n❌ (B) 「express」意為「表達」，需接 gratitude 等抽象名詞，不能說「表達父母所做的一切」。\n❌ (D) 「experiment」意為「實驗」，且為不及物用法，語意不通。\n📚 出處：英文字彙－動詞辨析（appreciate 感激）"
@@ -578,81 +578,76 @@ window.APP_EXAM_PAPERS['jud-108-1-judc002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Besides",
+    "Therefore",
+    "However",
+    "Otherwise"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/108130_301_0224_41.webp",
-   "exp": "✅ (B) 「Therefore」意為「因此」。前句說家人興趣不同會讓規劃旅行有壓力，後句說「因此」要選擇大家都喜歡的地點，是因果關係。\n❌ (A) 「Besides」意為「此外」，用於補充，不能表達因果。\n❌ (C) 「However」意為「然而」，表轉折，但前後句沒有相反關係。\n❌ (D) 「Otherwise」意為「否則」，用在條件的反面，語意不合。\n📚 出處：英文文法－轉折詞／連接副詞（表因果的 therefore）"
+   "exp": "✅ (B) 「Therefore」意為「因此」。前句說家人興趣不同會讓規劃旅行有壓力，後句說「因此」要選擇大家都喜歡的地點，是因果關係。\n❌ (A) 「Besides」意為「此外」，用於補充，不能表達因果。\n❌ (C) 「However」意為「然而」，表轉折，但前後句沒有相反關係。\n❌ (D) 「Otherwise」意為「否則」，用在條件的反面，語意不合。\n📚 出處：英文文法－轉折詞／連接副詞（表因果的 therefore）",
+   "psg": "Planning a vacation with family members can be a stressful situation if everyone going on the trip has different interests. 41 , it is important to consider a place that provides activities that all will enjoy. It won't be a good family vacation if only one person is having all the fun while 42 feel bored. For example, if the kids want to 43 a ski trip, but you don't ski, consider other options at that place, such as ice skating, or visiting a spa. While it is 44 to pursue different interests and activities in a family trip, planning some time together every day is also important. After all, a family vacation is all about spending 45 time with loved ones. A family vacation will not be complete without creating lasting memories together."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "other",
+    "others",
+    "another",
+    "the others"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/108130_301_0224_42.webp",
-   "exp": "✅ (D) 「the others」指一個特定群體中其餘的全部。句意：只有一個人玩得開心，其他所有家人都覺得無聊，指的是同行家人中其餘的人，故用 the others。\n❌ (A) 「other」是形容詞，後面須接名詞，不能單獨當主詞。\n❌ (B) 「others」指不特定的其他人，不是指同行家人中「其餘全部」。\n❌ (C) 「another」指另一個（單數），與複數動詞 feel 不符。\n📚 出處：英文文法－不定代名詞（other, others, another, the others）"
+   "exp": "✅ (D) 「the others」指一個特定群體中其餘的全部。句意：只有一個人玩得開心，其他所有家人都覺得無聊，指的是同行家人中其餘的人，故用 the others。\n❌ (A) 「other」是形容詞，後面須接名詞，不能單獨當主詞。\n❌ (B) 「others」指不特定的其他人，不是指同行家人中「其餘全部」。\n❌ (C) 「another」指另一個（單數），與複數動詞 feel 不符。\n📚 出處：英文文法－不定代名詞（other, others, another, the others）",
+   "psg": "Planning a vacation with family members can be a stressful situation if everyone going on the trip has different interests. 41 , it is important to consider a place that provides activities that all will enjoy. It won't be a good family vacation if only one person is having all the fun while 42 feel bored. For example, if the kids want to 43 a ski trip, but you don't ski, consider other options at that place, such as ice skating, or visiting a spa. While it is 44 to pursue different interests and activities in a family trip, planning some time together every day is also important. After all, a family vacation is all about spending 45 time with loved ones. A family vacation will not be complete without creating lasting memories together."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "go",
+    "take",
+    "come",
+    "dream"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/108130_301_0224_43.webp",
-   "exp": "✅ (B) 「take a trip」是固定搭配，意為「去旅行」，故「take a ski trip」意為「去滑雪旅行」。\n❌ (A) 「go」要說「go on a trip」，不能直接接 a ski trip。\n❌ (C) 「come」後面不能直接接 a trip 當受詞。\n❌ (D) 「dream」須說「dream of/about」，且語意不合。\n📚 出處：英文字彙－動詞與名詞搭配（take a trip）"
+   "exp": "✅ (B) 「take a trip」是固定搭配，意為「去旅行」，故「take a ski trip」意為「去滑雪旅行」。\n❌ (A) 「go」要說「go on a trip」，不能直接接 a ski trip。\n❌ (C) 「come」後面不能直接接 a trip 當受詞。\n❌ (D) 「dream」須說「dream of/about」，且語意不合。\n📚 出處：英文字彙－動詞與名詞搭配（take a trip）",
+   "psg": "Planning a vacation with family members can be a stressful situation if everyone going on the trip has different interests. 41 , it is important to consider a place that provides activities that all will enjoy. It won't be a good family vacation if only one person is having all the fun while 42 feel bored. For example, if the kids want to 43 a ski trip, but you don't ski, consider other options at that place, such as ice skating, or visiting a spa. While it is 44 to pursue different interests and activities in a family trip, planning some time together every day is also important. After all, a family vacation is all about spending 45 time with loved ones. A family vacation will not be complete without creating lasting memories together."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "dull",
+    "funny",
+    "fine",
+    "bad"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/108130_301_0224_44.webp",
-   "exp": "✅ (C) 「fine」意為「可以的、沒問題的」。句意：雖然在家庭旅行中各自追求不同興趣是可以的，但每天規劃一些相處時間也很重要。\n❌ (A) 「dull」意為「無聊的」，與 While 引導的讓步語氣不合。\n❌ (B) 「funny」意為「好笑的」，語意不合。\n❌ (D) 「bad」意為「不好的」，與前文建議考慮其他活動的立場矛盾。\n📚 出處：英文字彙－形容詞辨析（It is fine to V）、While 表讓步"
+   "exp": "✅ (C) 「fine」意為「可以的、沒問題的」。句意：雖然在家庭旅行中各自追求不同興趣是可以的，但每天規劃一些相處時間也很重要。\n❌ (A) 「dull」意為「無聊的」，與 While 引導的讓步語氣不合。\n❌ (B) 「funny」意為「好笑的」，語意不合。\n❌ (D) 「bad」意為「不好的」，與前文建議考慮其他活動的立場矛盾。\n📚 出處：英文字彙－形容詞辨析（It is fine to V）、While 表讓步",
+   "psg": "Planning a vacation with family members can be a stressful situation if everyone going on the trip has different interests. 41 , it is important to consider a place that provides activities that all will enjoy. It won't be a good family vacation if only one person is having all the fun while 42 feel bored. For example, if the kids want to 43 a ski trip, but you don't ski, consider other options at that place, such as ice skating, or visiting a spa. While it is 44 to pursue different interests and activities in a family trip, planning some time together every day is also important. After all, a family vacation is all about spending 45 time with loved ones. A family vacation will not be complete without creating lasting memories together."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "quality",
+    "quantity",
+    "height",
+    "humor"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/108130_301_0224_45.webp",
-   "exp": "✅ (A) 「quality time」是固定用語，意為「與家人共度的優質時光」。句意：家庭旅行就是要和所愛的人共度優質時光。\n❌ (B) 「quantity」意為「數量」，「quantity time」不是正確用語。\n❌ (C) 「height」意為「高度」，語意不通。\n❌ (D) 「humor」意為「幽默」，「humor time」不是正確搭配。\n📚 出處：英文字彙－慣用搭配（spend quality time with）"
+   "exp": "✅ (A) 「quality time」是固定用語，意為「與家人共度的優質時光」。句意：家庭旅行就是要和所愛的人共度優質時光。\n❌ (B) 「quantity」意為「數量」，「quantity time」不是正確用語。\n❌ (C) 「height」意為「高度」，語意不通。\n❌ (D) 「humor」意為「幽默」，「humor time」不是正確搭配。\n📚 出處：英文字彙－慣用搭配（spend quality time with）",
+   "psg": "Planning a vacation with family members can be a stressful situation if everyone going on the trip has different interests. 41 , it is important to consider a place that provides activities that all will enjoy. It won't be a good family vacation if only one person is having all the fun while 42 feel bored. For example, if the kids want to 43 a ski trip, but you don't ski, consider other options at that place, such as ice skating, or visiting a spa. While it is 44 to pursue different interests and activities in a family trip, planning some time together every day is also important. After all, a family vacation is all about spending 45 time with loved ones. A family vacation will not be complete without creating lasting memories together."
   },
   {
    "n": 46,

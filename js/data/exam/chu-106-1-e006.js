@@ -579,17 +579,16 @@ window.APP_EXAM_PAPERS['chu-106-1-e006'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "take",
+    "get",
+    "have",
+    "pull"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/106010_502_0104_41.webp",
-   "exp": "✅ (C) have influence on 為固定搭配，表示「對……具有影響力」。\n❌ (A) take 不與 influence on 搭配。\n❌ (B) get 亦無此搭配。\n❌ (D) pull 意為拉，語意不合。\n📚 出處：英文片語（have an influence on）"
+   "exp": "✅ (C) have influence on 為固定搭配，表示「對……具有影響力」。\n❌ (A) take 不與 influence on 搭配。\n❌ (B) get 亦無此搭配。\n❌ (D) pull 意為拉，語意不合。\n📚 出處：英文片語（have an influence on）",
+   "psg": "It is vital that parents recognize the strong influence they 41 on their children’s educational decisions and career paths. The most significant factors appear 42 the size of the family, parenting style, and the attitudes parents have about work in general. 43 is essential for parents to recognize that the long, ever-changing process of career choice begins when children are still young. Educators 44 parents who are not aware of the importance of their 45 , positive or negative, influence on their children."
   },
   {
    "n": 42,
@@ -640,17 +639,16 @@ window.APP_EXAM_PAPERS['chu-106-1-e006'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "scattering",
+    "enduring",
+    "finite",
+    "drifting"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/106010_502_0104_45.webp",
-   "exp": "✅ (B) 由「positive or negative, influence on their children」可知空格修飾其影響力的性質，enduring（持久的）最合語意。\n❌ (A) scattering 意為散落的。\n❌ (C) finite 意為有限的，與「持續影響」的語境不合。\n❌ (D) drifting 意為漂流的。\n📚 出處：英文字彙（形容詞辨義）"
+   "exp": "✅ (B) 由「positive or negative, influence on their children」可知空格修飾其影響力的性質，enduring（持久的）最合語意。\n❌ (A) scattering 意為散落的。\n❌ (C) finite 意為有限的，與「持續影響」的語境不合。\n❌ (D) drifting 意為漂流的。\n📚 出處：英文字彙（形容詞辨義）",
+   "psg": "It is vital that parents recognize the strong influence they 41 on their children’s educational decisions and career paths. The most significant factors appear 42 the size of the family, parenting style, and the attitudes parents have about work in general. 43 is essential for parents to recognize that the long, ever-changing process of career choice begins when children are still young. Educators 44 parents who are not aware of the importance of their 45 , positive or negative, influence on their children."
   },
   {
    "n": 46,

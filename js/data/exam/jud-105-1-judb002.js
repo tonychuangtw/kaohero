@@ -513,7 +513,7 @@ window.APP_EXAM_PAPERS['jud-105-1-judb002'] = {
     "endure",
     "inform",
     "embark",
-    "involve請依下文回答第 37 題至第 40 題The word most often used to describe the region of Cappadocia is “otherworldly”. ＿＿＿ 37 in central Anatolia"
+    "involve"
    ],
    "a": 2,
    "exp": "✅ (C) 「embark on」意為展開、著手（旅程或事業），「embark on the journey of…」為固定搭配。\n❌ (A) 「endure」意為忍受，不接介系詞 on。\n❌ (B) 「inform」意為通知，「inform on」是告發某人，不合句意。\n❌ (D) 「involve」意為牽涉，不接 on，也不合句意。\n📚 出處：英文字彙 — 動詞與介系詞搭配（embark on）"
@@ -522,143 +522,134 @@ window.APP_EXAM_PAPERS['jud-105-1-judb002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Placed",
+    "Located",
+    "Inhabited",
+    "Resided"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/105120_201_0408_37.webp",
-   "exp": "✅ (B) 「Located in central Anatolia」為分詞構句，表示「位於安納托利亞中部」，be located in 是描述地理位置的固定說法。\n❌ (A) 「Placed」意為被放置，指人為擺放物品，不用來描述地區的地理位置。\n❌ (C) 「Inhabited」意為被居住，後接 by 表示居住者，不表示位置。\n❌ (D) 「Resided」為不及物動詞，意為居住，主詞須為人，且不能構成被動分詞。\n📚 出處：英文文法 — 分詞構句；be located in（位於）"
+   "exp": "✅ (B) 「Located in central Anatolia」為分詞構句，表示「位於安納托利亞中部」，be located in 是描述地理位置的固定說法。\n❌ (A) 「Placed」意為被放置，指人為擺放物品，不用來描述地區的地理位置。\n❌ (C) 「Inhabited」意為被居住，後接 by 表示居住者，不表示位置。\n❌ (D) 「Resided」為不及物動詞，意為居住，主詞須為人，且不能構成被動分詞。\n📚 出處：英文文法 — 分詞構句；be located in（位於）",
+   "psg": "The word most often used to describe the region of Cappadocia is “otherworldly”. 37 in central Anatolia about 290 kilometers southeast of the Turkish capital of Ankara, Cappadocia attracts tourists by offering an interesting side trip from the usual tour of the Mediterranean coast. In Cappadocia, you can find a rich diversity of sites from various periods, from the time of the Hitties (enemies to the ancient Egyptians) to 38 of the early Christians and to the 13th century Great Silk Road era. But most of what is unique here stems from 39 geological history. Volcanic 40 over the last 10 million years covered the area in ashes, which became compacted to form a soft, porous rock called tuff."
   },
   {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "which",
+    "that",
+    "what",
+    "where"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/105120_201_0408_38.webp"
+   "psg": "The word most often used to describe the region of Cappadocia is “otherworldly”. 37 in central Anatolia about 290 kilometers southeast of the Turkish capital of Ankara, Cappadocia attracts tourists by offering an interesting side trip from the usual tour of the Mediterranean coast. In Cappadocia, you can find a rich diversity of sites from various periods, from the time of the Hitties (enemies to the ancient Egyptians) to 38 of the early Christians and to the 13th century Great Silk Road era. But most of what is unique here stems from 39 geological history. Volcanic 40 over the last 10 million years covered the area in ashes, which became compacted to form a soft, porous rock called tuff."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "her",
+    "its",
+    "their",
+    "his"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/105120_201_0408_39.webp"
+   "psg": "The word most often used to describe the region of Cappadocia is “otherworldly”. 37 in central Anatolia about 290 kilometers southeast of the Turkish capital of Ankara, Cappadocia attracts tourists by offering an interesting side trip from the usual tour of the Mediterranean coast. In Cappadocia, you can find a rich diversity of sites from various periods, from the time of the Hitties (enemies to the ancient Egyptians) to 38 of the early Christians and to the 13th century Great Silk Road era. But most of what is unique here stems from 39 geological history. Volcanic 40 over the last 10 million years covered the area in ashes, which became compacted to form a soft, porous rock called tuff."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "breakdowns",
+    "outcomes",
+    "explorations",
+    "eruptions"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/105120_201_0408_40.webp",
-   "exp": "✅ (D) 「Volcanic eruptions」意為火山爆發，句意為過去一千萬年的火山爆發以火山灰覆蓋該地，壓實形成凝灰岩，語意最通順。\n❌ (A) 「breakdowns」意為故障、崩潰，不與 volcanic 搭配。\n❌ (B) 「outcomes」意為結果，「火山的結果覆蓋地區」語意不明確。\n❌ (C) 「explorations」意為探勘，探勘不會讓地區覆滿火山灰。\n📚 出處：英文字彙 — 名詞搭配（volcanic eruption）"
+   "exp": "✅ (D) 「Volcanic eruptions」意為火山爆發，句意為過去一千萬年的火山爆發以火山灰覆蓋該地，壓實形成凝灰岩，語意最通順。\n❌ (A) 「breakdowns」意為故障、崩潰，不與 volcanic 搭配。\n❌ (B) 「outcomes」意為結果，「火山的結果覆蓋地區」語意不明確。\n❌ (C) 「explorations」意為探勘，探勘不會讓地區覆滿火山灰。\n📚 出處：英文字彙 — 名詞搭配（volcanic eruption）",
+   "psg": "The word most often used to describe the region of Cappadocia is “otherworldly”. 37 in central Anatolia about 290 kilometers southeast of the Turkish capital of Ankara, Cappadocia attracts tourists by offering an interesting side trip from the usual tour of the Mediterranean coast. In Cappadocia, you can find a rich diversity of sites from various periods, from the time of the Hitties (enemies to the ancient Egyptians) to 38 of the early Christians and to the 13th century Great Silk Road era. But most of what is unique here stems from 39 geological history. Volcanic 40 over the last 10 million years covered the area in ashes, which became compacted to form a soft, porous rock called tuff."
   },
   {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "preferred",
+    "occurred",
+    "happened",
+    "tended"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105120_201_0408_41.webp",
-   "exp": "✅ (C) 「happen to + 原形動詞」意為碰巧、恰好；句意為他正在思考時，碰巧聽說市政府推出市民農園計畫。\n❌ (A) 「prefer to hear」意為比較喜歡聽，不合「得知消息」的語境。\n❌ (B) 「occur」不接不定詞表示碰巧，須用「It occurred to him that…」句型。\n❌ (D) 「tend to」意為傾向於，用於描述習慣，不合一次性事件。\n📚 出處：英文文法 — happen to V（碰巧）；動詞＋不定詞句型"
+   "exp": "✅ (C) 「happen to + 原形動詞」意為碰巧、恰好；句意為他正在思考時，碰巧聽說市政府推出市民農園計畫。\n❌ (A) 「prefer to hear」意為比較喜歡聽，不合「得知消息」的語境。\n❌ (B) 「occur」不接不定詞表示碰巧，須用「It occurred to him that…」句型。\n❌ (D) 「tend to」意為傾向於，用於描述習慣，不合一次性事件。\n📚 出處：英文文法 — happen to V（碰巧）；動詞＋不定詞句型",
+   "psg": "In early 2011, former police officer Lin Jsung-yi began thinking about how he would spend his free time after he retired in March that year. As he was pondering, he 41 to hear about a citizen farmers program launched by the city government that allowed local residents to grow produce on plots of land rent-free for six months. He quickly 42 for the program and by July 2011 began his life as an urban farmer. “I thought I would just 43 .” Lin recalls. “But after I started, my interest in gardening grew. Seeing the plants get taller and larger each day gave me a great sense of achievement.” After Lin’s rent-free farming ended in December 2011, he decided to rent a new 44 directly from the landowner and continue what had become his favorite activity. Now he spends one to two hours every morning and at least half a day every weekend working on his farm, doing whatever is necessary: plowing, planting, watering, 45 , weeding, etc. For him, urban farming has not only filled his free time after retirement, but given him the spiritual rewards that he has never experienced before."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "gave in",
+    "worked out",
+    "put down",
+    "signed up"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/105120_201_0408_42.webp",
-   "exp": "✅ (D) 「sign up for」意為報名參加；他很快報名該計畫，並於 2011 年 7 月開始當城市農夫。\n❌ (A) 「give in」意為屈服、讓步，不合句意。\n❌ (B) 「work out」意為解決、運動，不與 for the program 搭配表示報名。\n❌ (C) 「put down」意為放下、記下、鎮壓，不合句意。\n📚 出處：英文片語動詞 — sign up for（報名）"
+   "exp": "✅ (D) 「sign up for」意為報名參加；他很快報名該計畫，並於 2011 年 7 月開始當城市農夫。\n❌ (A) 「give in」意為屈服、讓步，不合句意。\n❌ (B) 「work out」意為解決、運動，不與 for the program 搭配表示報名。\n❌ (C) 「put down」意為放下、記下、鎮壓，不合句意。\n📚 出處：英文片語動詞 — sign up for（報名）",
+   "psg": "In early 2011, former police officer Lin Jsung-yi began thinking about how he would spend his free time after he retired in March that year. As he was pondering, he 41 to hear about a citizen farmers program launched by the city government that allowed local residents to grow produce on plots of land rent-free for six months. He quickly 42 for the program and by July 2011 began his life as an urban farmer. “I thought I would just 43 .” Lin recalls. “But after I started, my interest in gardening grew. Seeing the plants get taller and larger each day gave me a great sense of achievement.” After Lin’s rent-free farming ended in December 2011, he decided to rent a new 44 directly from the landowner and continue what had become his favorite activity. Now he spends one to two hours every morning and at least half a day every weekend working on his farm, doing whatever is necessary: plowing, planting, watering, 45 , weeding, etc. For him, urban farming has not only filled his free time after retirement, but given him the spiritual rewards that he has never experienced before."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "give it a try",
+    "get it over with",
+    "let it go",
+    "put it away"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/105120_201_0408_43.webp",
-   "exp": "✅ (A) 「give it a try」意為試試看；後句說開始後興趣越來越濃，表示原本只打算嘗試一下。\n❌ (B) 「get it over with」意為把（討厭的事）趕快做完，與後文的正面轉折不符。\n❌ (C) 「let it go」意為放手、算了，與參加計畫矛盾。\n❌ (D) 「put it away」意為收起來，不合句意。\n📚 出處：英文慣用語 — give it a try"
+   "exp": "✅ (A) 「give it a try」意為試試看；後句說開始後興趣越來越濃，表示原本只打算嘗試一下。\n❌ (B) 「get it over with」意為把（討厭的事）趕快做完，與後文的正面轉折不符。\n❌ (C) 「let it go」意為放手、算了，與參加計畫矛盾。\n❌ (D) 「put it away」意為收起來，不合句意。\n📚 出處：英文慣用語 — give it a try",
+   "psg": "In early 2011, former police officer Lin Jsung-yi began thinking about how he would spend his free time after he retired in March that year. As he was pondering, he 41 to hear about a citizen farmers program launched by the city government that allowed local residents to grow produce on plots of land rent-free for six months. He quickly 42 for the program and by July 2011 began his life as an urban farmer. “I thought I would just 43 .” Lin recalls. “But after I started, my interest in gardening grew. Seeing the plants get taller and larger each day gave me a great sense of achievement.” After Lin’s rent-free farming ended in December 2011, he decided to rent a new 44 directly from the landowner and continue what had become his favorite activity. Now he spends one to two hours every morning and at least half a day every weekend working on his farm, doing whatever is necessary: plowing, planting, watering, 45 , weeding, etc. For him, urban farming has not only filled his free time after retirement, but given him the spiritual rewards that he has never experienced before."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "asset",
+    "cube",
+    "plot",
+    "block"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105120_201_0408_44.webp",
-   "exp": "✅ (C) 「plot」意為一小塊土地，呼應上文「plots of land」；免費期結束後他向地主租一塊新的地。\n❌ (A) 「asset」意為資產，過於籠統，不是租來耕作的土地單位。\n❌ (B) 「cube」意為立方體，與土地無關。\n❌ (D) 「block」意為街區、塊狀物，不用於指農地。\n📚 出處：英文字彙 — 名詞辨義（plot of land）；上下文線索"
+   "exp": "✅ (C) 「plot」意為一小塊土地，呼應上文「plots of land」；免費期結束後他向地主租一塊新的地。\n❌ (A) 「asset」意為資產，過於籠統，不是租來耕作的土地單位。\n❌ (B) 「cube」意為立方體，與土地無關。\n❌ (D) 「block」意為街區、塊狀物，不用於指農地。\n📚 出處：英文字彙 — 名詞辨義（plot of land）；上下文線索",
+   "psg": "In early 2011, former police officer Lin Jsung-yi began thinking about how he would spend his free time after he retired in March that year. As he was pondering, he 41 to hear about a citizen farmers program launched by the city government that allowed local residents to grow produce on plots of land rent-free for six months. He quickly 42 for the program and by July 2011 began his life as an urban farmer. “I thought I would just 43 .” Lin recalls. “But after I started, my interest in gardening grew. Seeing the plants get taller and larger each day gave me a great sense of achievement.” After Lin’s rent-free farming ended in December 2011, he decided to rent a new 44 directly from the landowner and continue what had become his favorite activity. Now he spends one to two hours every morning and at least half a day every weekend working on his farm, doing whatever is necessary: plowing, planting, watering, 45 , weeding, etc. For him, urban farming has not only filled his free time after retirement, but given him the spiritual rewards that he has never experienced before."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "approaching",
+    "fertilizing",
+    "colliding",
+    "mourning"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/105120_201_0408_45.webp",
-   "exp": "✅ (B) 「fertilizing」意為施肥；與 plowing（耕田）、planting（種植）、watering（澆水）、weeding（除草）並列，同屬農事工作。\n❌ (A) 「approaching」意為接近，非農事。\n❌ (C) 「colliding」意為碰撞，非農事。\n❌ (D) 「mourning」意為哀悼，非農事。\n📚 出處：英文字彙 — 同類詞並列（農事相關動名詞）"
+   "exp": "✅ (B) 「fertilizing」意為施肥；與 plowing（耕田）、planting（種植）、watering（澆水）、weeding（除草）並列，同屬農事工作。\n❌ (A) 「approaching」意為接近，非農事。\n❌ (C) 「colliding」意為碰撞，非農事。\n❌ (D) 「mourning」意為哀悼，非農事。\n📚 出處：英文字彙 — 同類詞並列（農事相關動名詞）",
+   "psg": "In early 2011, former police officer Lin Jsung-yi began thinking about how he would spend his free time after he retired in March that year. As he was pondering, he 41 to hear about a citizen farmers program launched by the city government that allowed local residents to grow produce on plots of land rent-free for six months. He quickly 42 for the program and by July 2011 began his life as an urban farmer. “I thought I would just 43 .” Lin recalls. “But after I started, my interest in gardening grew. Seeing the plants get taller and larger each day gave me a great sense of achievement.” After Lin’s rent-free farming ended in December 2011, he decided to rent a new 44 directly from the landowner and continue what had become his favorite activity. Now he spends one to two hours every morning and at least half a day every weekend working on his farm, doing whatever is necessary: plowing, planting, watering, 45 , weeding, etc. For him, urban farming has not only filled his free time after retirement, but given him the spiritual rewards that he has never experienced before."
   },
   {
    "n": 46,

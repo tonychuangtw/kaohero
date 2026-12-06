@@ -594,81 +594,76 @@ window.APP_EXAM_PAPERS['pol-110-1-c002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "as",
+    "without",
+    "away from",
+    "out of"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/110070_401_0204_41.webp",
-   "exp": "✅ (D) out of 為介系詞片語「出於…（原因或動機）」，out of fear of failure 意為「出於對失敗的恐懼」，符合定型心態者逃避挑戰的心理動機。\n❌ (A) as 為「如同、作為」，在此無法與 fear of failure 連用表達行為的原因。\n❌ (B) without 為「沒有、缺乏」，without fear 表示不懼怕失敗，與定型心態者逃避挑戰的消極行為完全矛盾。\n❌ (C) away from 為「遠離」，表示空間或方向上的距離，不能修飾逃避挑戰的內在原因。\n📚 出處：克漏字測驗；介系詞片語搭配 out of fear（出於恐懼）。"
+   "exp": "✅ (D) out of 為介系詞片語「出於…（原因或動機）」，out of fear of failure 意為「出於對失敗的恐懼」，符合定型心態者逃避挑戰的心理動機。\n❌ (A) as 為「如同、作為」，在此無法與 fear of failure 連用表達行為的原因。\n❌ (B) without 為「沒有、缺乏」，without fear 表示不懼怕失敗，與定型心態者逃避挑戰的消極行為完全矛盾。\n❌ (C) away from 為「遠離」，表示空間或方向上的距離，不能修飾逃避挑戰的內在原因。\n📚 出處：克漏字測驗；介系詞片語搭配 out of fear（出於恐懼）。",
+   "psg": "Carol Dweck suggests that most people’s brains can be described as having a fixed or a growth mindset. Someone with a fixed mindset avoids new challenges 41 fear of failure, whilst someone with a growth mindset sees new problems in everyday life as 42 to be seized and embraced as part of a wider learning experience. Those with a fixed mindset claim that skills and abilities are 43 , but Dweck argues that most successful people tend to have a growth mindset and an ongoing desire to learn and develop personally throughout their life. 44 aware of our resistance to change, it is possible to train ourselves to overcome this resistance and expose ourselves to new activities. Put yourself out of your 45 and give it a go. You will be surprised at how you will develop new ways of thinking through trial and error and how this will improve your resilience and flexibility."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "accidents",
+    "frequencies",
+    "opportunities",
+    "tragedies"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/110070_401_0204_42.webp",
-   "exp": "✅ (C) opportunities 為名詞「機會」，成長心態（growth mindset）者將日常生活中的問題視為把握與學習的「契機（opportunities）」，符合積極正向的文意。\n❌ (A) accidents 為「意外、事故」，帶有負面或不可抗力意涵，不能與被積極把握的學習體驗搭配。\n❌ (B) frequencies 為「頻率、次數」，指事件發生的頻次，無法作為「被把握與擁抱」的對象。\n❌ (D) tragedies 為「悲劇、慘劇」，屬極端負面字眼，完全違背成長心態的正向學習觀點。\n📚 出處：克漏字測驗；正向心理學名詞搭配 see problems as opportunities。"
+   "exp": "✅ (C) opportunities 為名詞「機會」，成長心態（growth mindset）者將日常生活中的問題視為把握與學習的「契機（opportunities）」，符合積極正向的文意。\n❌ (A) accidents 為「意外、事故」，帶有負面或不可抗力意涵，不能與被積極把握的學習體驗搭配。\n❌ (B) frequencies 為「頻率、次數」，指事件發生的頻次，無法作為「被把握與擁抱」的對象。\n❌ (D) tragedies 為「悲劇、慘劇」，屬極端負面字眼，完全違背成長心態的正向學習觀點。\n📚 出處：克漏字測驗；正向心理學名詞搭配 see problems as opportunities。",
+   "psg": "Carol Dweck suggests that most people’s brains can be described as having a fixed or a growth mindset. Someone with a fixed mindset avoids new challenges 41 fear of failure, whilst someone with a growth mindset sees new problems in everyday life as 42 to be seized and embraced as part of a wider learning experience. Those with a fixed mindset claim that skills and abilities are 43 , but Dweck argues that most successful people tend to have a growth mindset and an ongoing desire to learn and develop personally throughout their life. 44 aware of our resistance to change, it is possible to train ourselves to overcome this resistance and expose ourselves to new activities. Put yourself out of your 45 and give it a go. You will be surprised at how you will develop new ways of thinking through trial and error and how this will improve your resilience and flexibility."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "abstract",
+    "objective",
+    "innate",
+    "eligible"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/110070_401_0204_43.webp",
-   "exp": "✅ (C) innate 為形容詞「天生的、先天的」，定型心態（fixed mindset）的核心觀點即認為人的才能與智力是天生固定不可改變的，符合心理學理論與前後文對比。\n❌ (A) abstract 為「抽象的」，與具體相對，非定型心態討論能力本質的重點。\n❌ (B) objective 為「客觀的」，強調不帶個人偏見，無法表達能力是「天生固有」的意涵。\n❌ (D) eligible 為「合格的、有資格的」，用於資格審查，不能修飾個人技能與天賦的本質。\n📚 出處：克漏字測驗；心態致勝（Mindset）心理學形容詞 innate（先天的、天生的）。"
+   "exp": "✅ (C) innate 為形容詞「天生的、先天的」，定型心態（fixed mindset）的核心觀點即認為人的才能與智力是天生固定不可改變的，符合心理學理論與前後文對比。\n❌ (A) abstract 為「抽象的」，與具體相對，非定型心態討論能力本質的重點。\n❌ (B) objective 為「客觀的」，強調不帶個人偏見，無法表達能力是「天生固有」的意涵。\n❌ (D) eligible 為「合格的、有資格的」，用於資格審查，不能修飾個人技能與天賦的本質。\n📚 出處：克漏字測驗；心態致勝（Mindset）心理學形容詞 innate（先天的、天生的）。",
+   "psg": "Carol Dweck suggests that most people’s brains can be described as having a fixed or a growth mindset. Someone with a fixed mindset avoids new challenges 41 fear of failure, whilst someone with a growth mindset sees new problems in everyday life as 42 to be seized and embraced as part of a wider learning experience. Those with a fixed mindset claim that skills and abilities are 43 , but Dweck argues that most successful people tend to have a growth mindset and an ongoing desire to learn and develop personally throughout their life. 44 aware of our resistance to change, it is possible to train ourselves to overcome this resistance and expose ourselves to new activities. Put yourself out of your 45 and give it a go. You will be surprised at how you will develop new ways of thinking through trial and error and how this will improve your resilience and flexibility."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Not become",
+    "Have become",
+    "Becoming",
+    "Became"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/110070_401_0204_44.webp",
-   "exp": "✅ (C) Becoming 為現在分詞引導分詞片語（Becoming aware of...），表「一旦/藉由意識到我們對改變的抗拒」，修飾主句的可能行動，文法結構完全正確。\n❌ (A) Not become 為原形動詞片語，不能直接置於句首作修飾主句的狀詞結構，文法錯誤。\n❌ (B) Have become 為現在完成式之動詞，缺少主詞與連接詞，無法獨立作為修飾主句的從屬結構。\n❌ (D) Became 為過去式動詞，缺少主詞，直接放句首會造成雙重動詞無連接詞的嚴重句型錯誤。\n📚 出處：英文文法；分詞構句（Present Participle Phrase）用法。"
+   "exp": "✅ (C) Becoming 為現在分詞引導分詞片語（Becoming aware of...），表「一旦/藉由意識到我們對改變的抗拒」，修飾主句的可能行動，文法結構完全正確。\n❌ (A) Not become 為原形動詞片語，不能直接置於句首作修飾主句的狀詞結構，文法錯誤。\n❌ (B) Have become 為現在完成式之動詞，缺少主詞與連接詞，無法獨立作為修飾主句的從屬結構。\n❌ (D) Became 為過去式動詞，缺少主詞，直接放句首會造成雙重動詞無連接詞的嚴重句型錯誤。\n📚 出處：英文文法；分詞構句（Present Participle Phrase）用法。",
+   "psg": "Carol Dweck suggests that most people’s brains can be described as having a fixed or a growth mindset. Someone with a fixed mindset avoids new challenges 41 fear of failure, whilst someone with a growth mindset sees new problems in everyday life as 42 to be seized and embraced as part of a wider learning experience. Those with a fixed mindset claim that skills and abilities are 43 , but Dweck argues that most successful people tend to have a growth mindset and an ongoing desire to learn and develop personally throughout their life. 44 aware of our resistance to change, it is possible to train ourselves to overcome this resistance and expose ourselves to new activities. Put yourself out of your 45 and give it a go. You will be surprised at how you will develop new ways of thinking through trial and error and how this will improve your resilience and flexibility."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "culture shock",
+    "comfort zone",
+    "safety belt",
+    "generation gap"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/110070_401_0204_45.webp",
-   "exp": "✅ (B) comfort zone 為名詞片語「舒適圈」，put oneself out of one's comfort zone 為極常見成語，意指「踏出舒適圈、勇於自我挑戰」，完全符合文章核心宗旨。\n❌ (A) culture shock 為「文化衝擊」，指初到異國文化時的不適應感，與個人嘗試新思維無關。\n❌ (C) safety belt 為「安全帶」，指交通工具或高空作業的安全設備，不能與自我心態挑戰搭配。\n❌ (D) generation gap 為「代溝」，指兩代人之間的思維隔閡，不符合跨出個人既有框架的文意。\n📚 出處：克漏字測驗；個人成長常見成語 comfort zone（舒適圈）。"
+   "exp": "✅ (B) comfort zone 為名詞片語「舒適圈」，put oneself out of one's comfort zone 為極常見成語，意指「踏出舒適圈、勇於自我挑戰」，完全符合文章核心宗旨。\n❌ (A) culture shock 為「文化衝擊」，指初到異國文化時的不適應感，與個人嘗試新思維無關。\n❌ (C) safety belt 為「安全帶」，指交通工具或高空作業的安全設備，不能與自我心態挑戰搭配。\n❌ (D) generation gap 為「代溝」，指兩代人之間的思維隔閡，不符合跨出個人既有框架的文意。\n📚 出處：克漏字測驗；個人成長常見成語 comfort zone（舒適圈）。",
+   "psg": "Carol Dweck suggests that most people’s brains can be described as having a fixed or a growth mindset. Someone with a fixed mindset avoids new challenges 41 fear of failure, whilst someone with a growth mindset sees new problems in everyday life as 42 to be seized and embraced as part of a wider learning experience. Those with a fixed mindset claim that skills and abilities are 43 , but Dweck argues that most successful people tend to have a growth mindset and an ongoing desire to learn and develop personally throughout their life. 44 aware of our resistance to change, it is possible to train ourselves to overcome this resistance and expose ourselves to new activities. Put yourself out of your 45 and give it a go. You will be surprised at how you will develop new ways of thinking through trial and error and how this will improve your resilience and flexibility."
   },
   {
    "n": 46,

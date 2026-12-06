@@ -584,7 +584,7 @@ window.APP_EXAM_PAPERS['chu-105-1-e002'] = {
     "have reminded",
     "having been reminded",
     "reminding",
-    "to remindNowadays, computers have become part of our daily lives. People use computers to search for information, orsimply play computer games.I use my computer twice a week. I frequently use it to download pop songs and movies from the Internet. I often"
+    "to remind"
    ],
    "a": 1,
    "exp": "✅ (B) without 是介系詞，後面須接動名詞；主詞 he 是「被提醒」的一方，且提醒若發生也在吃藥之前，故用完成式被動動名詞 having been reminded，全句意為「這次他沒有被提醒就自己吃藥了」。\n❌ (A) have reminded 是原形動詞，不能直接放在介系詞之後。\n❌ (C) reminding 是主動語態，語意會變成「他沒有提醒別人」，與句意不符。\n❌ (D) to remind 為不定詞，不能作介系詞 without 的受詞。\n📚 出處：英文．介系詞＋動名詞；動名詞的完成式被動語態"
@@ -601,7 +601,8 @@ window.APP_EXAM_PAPERS['chu-105-1-e002'] = {
     "twice a day"
    ],
    "a": 2,
-   "exp": "✅ (C) 文中第二段第一句明白寫著 I use my computer twice a week，twice a week 與 two times a week 同義，都是一週兩次。\n❌ (A) every day 是每天，與文中的一週兩次不符。\n❌ (B) every other week 是每隔一週一次，頻率更低。\n❌ (D) twice a day 是一天兩次，把 week 誤看成 day。\n📚 出處：英文．閱讀測驗／細節理解與同義改寫"
+   "exp": "✅ (C) 文中第二段第一句明白寫著 I use my computer twice a week，twice a week 與 two times a week 同義，都是一週兩次。\n❌ (A) every day 是每天，與文中的一週兩次不符。\n❌ (B) every other week 是每隔一週一次，頻率更低。\n❌ (D) twice a day 是一天兩次，把 week 誤看成 day。\n📚 出處：英文．閱讀測驗／細節理解與同義改寫",
+   "psg": "Nowadays, computers have become part of our daily lives. People use computers to search for information, or simply play computer games. I use my computer twice a week. I frequently use it to download pop songs and movies from the Internet. I often use Facebook to keep in touch with friends who are far away. Sometimes I write something and post it on my blog in order to let others know what is going on in my life. Computers are convenient; however, they do cause serious problems. For example, some teenagers play computer games so often that they ignore their studies. They become addicted to computer games and stop interacting with people, finally forgetting how to function in the real world. In addition, long hours of computer use can result in poor eyesight and other health problems."
   },
   {
    "n": 43,
@@ -615,7 +616,8 @@ window.APP_EXAM_PAPERS['chu-105-1-e002'] = {
     "personal relationship"
    ],
    "a": 0,
-   "exp": "✅ (A) 文章列舉的問題有沉迷遊戲荒廢學業、不再與人互動、長時間使用導致視力變差等，唯獨沒有提到「費用昂貴」，故選 expensive cost。\n❌ (B) 文末的 poor eyesight and other health problems 就是健康方面的疑慮。\n❌ (C) 文中 become addicted to computer games 即（電腦遊戲）成癮。\n❌ (D) 文中 stop interacting with people 指人際互動中斷，屬人際關係問題。\n📚 出處：英文．閱讀測驗／except 題型（找未提及的選項）"
+   "exp": "✅ (A) 文章列舉的問題有沉迷遊戲荒廢學業、不再與人互動、長時間使用導致視力變差等，唯獨沒有提到「費用昂貴」，故選 expensive cost。\n❌ (B) 文末的 poor eyesight and other health problems 就是健康方面的疑慮。\n❌ (C) 文中 become addicted to computer games 即（電腦遊戲）成癮。\n❌ (D) 文中 stop interacting with people 指人際互動中斷，屬人際關係問題。\n📚 出處：英文．閱讀測驗／except 題型（找未提及的選項）",
+   "psg": "Nowadays, computers have become part of our daily lives. People use computers to search for information, or simply play computer games. I use my computer twice a week. I frequently use it to download pop songs and movies from the Internet. I often use Facebook to keep in touch with friends who are far away. Sometimes I write something and post it on my blog in order to let others know what is going on in my life. Computers are convenient; however, they do cause serious problems. For example, some teenagers play computer games so often that they ignore their studies. They become addicted to computer games and stop interacting with people, finally forgetting how to function in the real world. In addition, long hours of computer use can result in poor eyesight and other health problems."
   },
   {
    "n": 44,
@@ -629,7 +631,8 @@ window.APP_EXAM_PAPERS['chu-105-1-e002'] = {
     "young people between 13 and 19."
    ],
    "a": 3,
-   "exp": "✅ (D) 作者舉例時說 some teenagers play computer games so often that they ignore their studies，teenager 指 13 到 19 歲（字尾 -teen）的青少年。\n❌ (A) 文中談的是不再與人互動的人，不是朋友很多的人。\n❌ (B) 文中只說忽略課業，並未說他們貧窮或懶惰。\n❌ (C) 文章完全沒有提到老年人。\n📚 出處：英文．閱讀測驗／指涉對象判讀（teenager 的字義）"
+   "exp": "✅ (D) 作者舉例時說 some teenagers play computer games so often that they ignore their studies，teenager 指 13 到 19 歲（字尾 -teen）的青少年。\n❌ (A) 文中談的是不再與人互動的人，不是朋友很多的人。\n❌ (B) 文中只說忽略課業，並未說他們貧窮或懶惰。\n❌ (C) 文章完全沒有提到老年人。\n📚 出處：英文．閱讀測驗／指涉對象判讀（teenager 的字義）",
+   "psg": "Nowadays, computers have become part of our daily lives. People use computers to search for information, or simply play computer games. I use my computer twice a week. I frequently use it to download pop songs and movies from the Internet. I often use Facebook to keep in touch with friends who are far away. Sometimes I write something and post it on my blog in order to let others know what is going on in my life. Computers are convenient; however, they do cause serious problems. For example, some teenagers play computer games so often that they ignore their studies. They become addicted to computer games and stop interacting with people, finally forgetting how to function in the real world. In addition, long hours of computer use can result in poor eyesight and other health problems."
   },
   {
    "n": 45,
@@ -640,92 +643,88 @@ window.APP_EXAM_PAPERS['chu-105-1-e002'] = {
     "eat too much.",
     "don’t wear glasses.",
     "study very hard.",
-    "use computer for too long.The endangered leopard cat is one of only two wild cat species native to Taiwan. They are ash-brown or yellow"
+    "use computer for too long."
    ],
    "a": 3,
-   "exp": "✅ (D) 文末指出 long hours of computer use can result in poor eyesight and other health problems，可知視力不佳是因為長時間使用電腦。\n❌ (A) 文章未提及飲食過量。\n❌ (B) 文章未提到戴不戴眼鏡的問題。\n❌ (C) 文中說的是沉迷電腦而忽略課業，不是用功讀書造成的。\n📚 出處：英文．閱讀測驗／因果關係細節"
+   "exp": "✅ (D) 文末指出 long hours of computer use can result in poor eyesight and other health problems，可知視力不佳是因為長時間使用電腦。\n❌ (A) 文章未提及飲食過量。\n❌ (B) 文章未提到戴不戴眼鏡的問題。\n❌ (C) 文中說的是沉迷電腦而忽略課業，不是用功讀書造成的。\n📚 出處：英文．閱讀測驗／因果關係細節",
+   "psg": "Nowadays, computers have become part of our daily lives. People use computers to search for information, or simply play computer games. I use my computer twice a week. I frequently use it to download pop songs and movies from the Internet. I often use Facebook to keep in touch with friends who are far away. Sometimes I write something and post it on my blog in order to let others know what is going on in my life. Computers are convenient; however, they do cause serious problems. For example, some teenagers play computer games so often that they ignore their studies. They become addicted to computer games and stop interacting with people, finally forgetting how to function in the real world. In addition, long hours of computer use can result in poor eyesight and other health problems."
   },
   {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "in size",
+    "in shape",
+    "in color",
+    "in figure"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105010_501_0103_46.webp",
-   "exp": "✅ (C) 空格前 ash-brown or yellow brown 都是顏色，須用 in color 表示「在顏色方面」，全句意為石虎毛色為灰褐或黃褐色。\n❌ (A) in size 指體型大小，句中談重量的是後半句 weigh three to six kilograms。\n❌ (B) in shape 指形狀或身體狀況，與顏色無關。\n❌ (D) in figure 指人的身材，不用來描述動物毛色。\n📚 出處：英文．介系詞片語 in ＋名詞表「在……方面」"
+   "exp": "✅ (C) 空格前 ash-brown or yellow brown 都是顏色，須用 in color 表示「在顏色方面」，全句意為石虎毛色為灰褐或黃褐色。\n❌ (A) in size 指體型大小，句中談重量的是後半句 weigh three to six kilograms。\n❌ (B) in shape 指形狀或身體狀況，與顏色無關。\n❌ (D) in figure 指人的身材，不用來描述動物毛色。\n📚 出處：英文．介系詞片語 in ＋名詞表「在……方面」",
+   "psg": "The endangered leopard cat is one of only two wild cat species native to Taiwan. They are ash-brown or yellow brown 46 , and weigh three to six kilograms. Their bodies are 55-65 centimeters 47 . Truth be told, leopard cats don’t look all that different from a housecat; the most obvious difference is the white patch they have behind their ears. Miaoli County has a 48 large population of leopard cats and they live right among us. The reason why leopard cats choose to live so close to human habitations is because the grasslands, forests, and fields are full of rodents, birds, and hares on which they prey, and the forests provide the cats 49 protected environment in which to rear their young. Recently, the development in the area has endangered this cleverest of cats. We must work together if we are to save them from the threats they 50 ."
   },
   {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "tall",
+    "fat",
+    "high",
+    "long"
    ],
    "a": 0,
    "alt": [
     3
    ],
-   "needfig": true,
-   "fig": "img/q/105010_501_0103_47.webp"
+   "psg": "The endangered leopard cat is one of only two wild cat species native to Taiwan. They are ash-brown or yellow brown 46 , and weigh three to six kilograms. Their bodies are 55-65 centimeters 47 . Truth be told, leopard cats don’t look all that different from a housecat; the most obvious difference is the white patch they have behind their ears. Miaoli County has a 48 large population of leopard cats and they live right among us. The reason why leopard cats choose to live so close to human habitations is because the grasslands, forests, and fields are full of rodents, birds, and hares on which they prey, and the forests provide the cats 49 protected environment in which to rear their young. Recently, the development in the area has endangered this cleverest of cats. We must work together if we are to save them from the threats they 50 ."
   },
   {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 48 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "relatively",
+    "recklessly",
+    "physically",
+    "optionally"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/105010_501_0103_48.webp",
-   "exp": "✅ (A) 空格修飾形容詞 large，必須用副詞；relatively large 意為「相對來說算多的」，符合苗栗縣石虎族群數量相對較多的語境。\n❌ (B) recklessly 意為魯莽地、不顧後果地，不能用來修飾族群數量的多寡。\n❌ (C) physically 意為身體上、實體上，與 large population 搭配語意不通。\n❌ (D) optionally 意為可選擇地，語意完全不合。\n📚 出處：英文．副詞修飾形容詞與字義辨析"
+   "exp": "✅ (A) 空格修飾形容詞 large，必須用副詞；relatively large 意為「相對來說算多的」，符合苗栗縣石虎族群數量相對較多的語境。\n❌ (B) recklessly 意為魯莽地、不顧後果地，不能用來修飾族群數量的多寡。\n❌ (C) physically 意為身體上、實體上，與 large population 搭配語意不通。\n❌ (D) optionally 意為可選擇地，語意完全不合。\n📚 出處：英文．副詞修飾形容詞與字義辨析",
+   "psg": "The endangered leopard cat is one of only two wild cat species native to Taiwan. They are ash-brown or yellow brown 46 , and weigh three to six kilograms. Their bodies are 55-65 centimeters 47 . Truth be told, leopard cats don’t look all that different from a housecat; the most obvious difference is the white patch they have behind their ears. Miaoli County has a 48 large population of leopard cats and they live right among us. The reason why leopard cats choose to live so close to human habitations is because the grasslands, forests, and fields are full of rodents, birds, and hares on which they prey, and the forests provide the cats 49 protected environment in which to rear their young. Recently, the development in the area has endangered this cleverest of cats. We must work together if we are to save them from the threats they 50 ."
   },
   {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "with",
+    "that",
+    "for",
+    "to"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/105010_501_0103_49.webp",
-   "exp": "✅ (A) provide somebody with something 是固定句型，provide the cats with a protected environment 意為「提供石虎一個受保護的環境」。\n❌ (B) that 是關係代名詞或連接詞，此處後面沒有子句可引導。\n❌ (C) provide for 意為供養、為……預作準備，且用 provide something for somebody 時受詞順序須相反。\n❌ (D) provide to 不是正確搭配，同樣有受詞順序的問題。\n📚 出處：英文．句型 provide A with B／provide B for A"
+   "exp": "✅ (A) provide somebody with something 是固定句型，provide the cats with a protected environment 意為「提供石虎一個受保護的環境」。\n❌ (B) that 是關係代名詞或連接詞，此處後面沒有子句可引導。\n❌ (C) provide for 意為供養、為……預作準備，且用 provide something for somebody 時受詞順序須相反。\n❌ (D) provide to 不是正確搭配，同樣有受詞順序的問題。\n📚 出處：英文．句型 provide A with B／provide B for A",
+   "psg": "The endangered leopard cat is one of only two wild cat species native to Taiwan. They are ash-brown or yellow brown 46 , and weigh three to six kilograms. Their bodies are 55-65 centimeters 47 . Truth be told, leopard cats don’t look all that different from a housecat; the most obvious difference is the white patch they have behind their ears. Miaoli County has a 48 large population of leopard cats and they live right among us. The reason why leopard cats choose to live so close to human habitations is because the grasslands, forests, and fields are full of rodents, birds, and hares on which they prey, and the forests provide the cats 49 protected environment in which to rear their young. Recently, the development in the area has endangered this cleverest of cats. We must work together if we are to save them from the threats they 50 ."
   },
   {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 50 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "deal",
+    "reduce",
+    "pose",
+    "face"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/105010_501_0103_50.webp",
-   "exp": "✅ (D) the threats they ＿＿ 是省略關係代名詞的形容詞子句，空格需要一個及物動詞以 threats 為受詞；face 意為「面對」，the threats they face 即「牠們所面臨的威脅」。\n❌ (A) deal 必須與 with 連用（deal with）才能接受詞，單獨使用不合語法。\n❌ (B) reduce 是減少威脅，但主詞 they 指石虎，牠們無法減少威脅，且與前句 save them from the threats 語意矛盾。\n❌ (C) pose 意為「造成（威脅）」，主詞應是威脅的來源，石虎是受害者而非施加者。\n📚 出處：英文．關係子句中的及物動詞與字義辨析"
+   "exp": "✅ (D) the threats they ＿＿ 是省略關係代名詞的形容詞子句，空格需要一個及物動詞以 threats 為受詞；face 意為「面對」，the threats they face 即「牠們所面臨的威脅」。\n❌ (A) deal 必須與 with 連用（deal with）才能接受詞，單獨使用不合語法。\n❌ (B) reduce 是減少威脅，但主詞 they 指石虎，牠們無法減少威脅，且與前句 save them from the threats 語意矛盾。\n❌ (C) pose 意為「造成（威脅）」，主詞應是威脅的來源，石虎是受害者而非施加者。\n📚 出處：英文．關係子句中的及物動詞與字義辨析",
+   "psg": "The endangered leopard cat is one of only two wild cat species native to Taiwan. They are ash-brown or yellow brown 46 , and weigh three to six kilograms. Their bodies are 55-65 centimeters 47 . Truth be told, leopard cats don’t look all that different from a housecat; the most obvious difference is the white patch they have behind their ears. Miaoli County has a 48 large population of leopard cats and they live right among us. The reason why leopard cats choose to live so close to human habitations is because the grasslands, forests, and fields are full of rodents, birds, and hares on which they prey, and the forests provide the cats 49 protected environment in which to rear their young. Recently, the development in the area has endangered this cleverest of cats. We must work together if we are to save them from the threats they 50 ."
   }
  ]
 };

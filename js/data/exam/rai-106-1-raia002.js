@@ -429,7 +429,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raia002'] = {
     "受僱者提出性別（性傾向）歧視及性騷擾之申訴時，雇主不得為不利之處分",
     "雇主違反本法第四章促進工作平等措施時，受僱者得向刑事法院提起訴訟",
     "法院及主管機關對差別待遇事實之認定，不應審酌性別工作平等會所為之調查報告、評議或處分而自作判斷",
-    "中央主管機關接獲受僱者有關本法第四章促進工作平等措施之申訴時，亦得自行展開調查請依下文回答第 31 題至第 35 題：These are salad days for organizers of petition drives. Never has it been so easy to circulate demands"
+    "中央主管機關接獲受僱者有關本法第四章促進工作平等措施之申訴時，亦得自行展開調查"
    ],
    "a": 0,
    "exp": "✅ (A) 受僱者提出歧視或性騷擾申訴，或協助他人申訴，雇主均不得因此解僱、調職或給予其他不利處分。\n❌ (B) 雇主違反促進工作平等措施時，受僱者得向地方主管機關申訴。單憑此項違反，並無向刑事法院起訴的依據。\n❌ (C) 法院及主管機關認定差別待遇時，應審酌性別平等工作會的調查報告、評議或處分。\n❌ (D) 就第14至20條所定措施，中央主管機關收到申訴後，應於七日內移送地方主管機關。\n📚 出處：[《性別平等工作法》第33、35、36條](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030014)"
@@ -438,156 +438,146 @@ window.APP_EXAM_PAPERS['rai-106-1-raia002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 31 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "erase",
+    "collect",
+    "comprehend",
+    "include"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/106070_131_0202_31.webp"
+   "psg": "These are salad days for organizers of petition drives. Never has it been so easy to circulate demands and 31 virtual signatures. Not long ago, ardent activists clutched clipboards outside grocery stores or student unions as 32 passers-by pretend not to notice them. But social media streamlines the search for the 33 . It follows that these are glum times for college presidents. Zealous students at well-known institutes have leveraged social media to drive away invited graduation-day speakers. They make it look so easy that students elsewhere will surely be tempted to 34 the fun. For example, Former US Secretary of State Condoleezza Rice backed out of the Rutgers graduation ceremony after students 35 her as a “war criminal” for her role in the Bush Administration’s war on terror."
   },
   {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 32 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "apathetic",
+    "sympathetic",
+    "pathetic",
+    "enthusiastic"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/106070_131_0202_32.webp"
+   "psg": "These are salad days for organizers of petition drives. Never has it been so easy to circulate demands and 31 virtual signatures. Not long ago, ardent activists clutched clipboards outside grocery stores or student unions as 32 passers-by pretend not to notice them. But social media streamlines the search for the 33 . It follows that these are glum times for college presidents. Zealous students at well-known institutes have leveraged social media to drive away invited graduation-day speakers. They make it look so easy that students elsewhere will surely be tempted to 34 the fun. For example, Former US Secretary of State Condoleezza Rice backed out of the Rutgers graduation ceremony after students 35 her as a “war criminal” for her role in the Bush Administration’s war on terror."
   },
   {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 33 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "like-minded",
+    "lookalike",
+    "sidekick",
+    "undertaker"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/106070_131_0202_33.webp"
+   "psg": "These are salad days for organizers of petition drives. Never has it been so easy to circulate demands and 31 virtual signatures. Not long ago, ardent activists clutched clipboards outside grocery stores or student unions as 32 passers-by pretend not to notice them. But social media streamlines the search for the 33 . It follows that these are glum times for college presidents. Zealous students at well-known institutes have leveraged social media to drive away invited graduation-day speakers. They make it look so easy that students elsewhere will surely be tempted to 34 the fun. For example, Former US Secretary of State Condoleezza Rice backed out of the Rutgers graduation ceremony after students 35 her as a “war criminal” for her role in the Bush Administration’s war on terror."
   },
   {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 34 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "follow up",
+    "avoid",
+    "join in",
+    "jump"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/106070_131_0202_34.webp"
+   "psg": "These are salad days for organizers of petition drives. Never has it been so easy to circulate demands and 31 virtual signatures. Not long ago, ardent activists clutched clipboards outside grocery stores or student unions as 32 passers-by pretend not to notice them. But social media streamlines the search for the 33 . It follows that these are glum times for college presidents. Zealous students at well-known institutes have leveraged social media to drive away invited graduation-day speakers. They make it look so easy that students elsewhere will surely be tempted to 34 the fun. For example, Former US Secretary of State Condoleezza Rice backed out of the Rutgers graduation ceremony after students 35 her as a “war criminal” for her role in the Bush Administration’s war on terror."
   },
   {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 35 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "accessed",
+    "commended",
+    "denounced",
+    "lauded"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/106070_131_0202_35.webp"
+   "psg": "These are salad days for organizers of petition drives. Never has it been so easy to circulate demands and 31 virtual signatures. Not long ago, ardent activists clutched clipboards outside grocery stores or student unions as 32 passers-by pretend not to notice them. But social media streamlines the search for the 33 . It follows that these are glum times for college presidents. Zealous students at well-known institutes have leveraged social media to drive away invited graduation-day speakers. They make it look so easy that students elsewhere will surely be tempted to 34 the fun. For example, Former US Secretary of State Condoleezza Rice backed out of the Rutgers graduation ceremony after students 35 her as a “war criminal” for her role in the Bush Administration’s war on terror."
   },
   {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 36 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Nevertheless",
+    "Hence",
+    "Additionally",
+    "Conversely"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/106070_131_0202_36.webp",
-   "exp": "✅ (B) 「Hence」意為「因此」。刻板印象使人未見其人就先下判斷，因此它與偏見有關，也就不足為奇。\n❌ (A) 「Nevertheless」意為「儘管如此」，用於引出與前文預期相反的結果。\n❌ (C) 「Additionally」意為「此外」，用於補充另一點，此處後句是從前句推出的結論。\n❌ (D) 「Conversely」意為「反過來說」，後句沒有從相反方向論述。\n📚 出處：英語篇章銜接・表示推論的連接副詞"
+   "exp": "✅ (B) 「Hence」意為「因此」。刻板印象使人未見其人就先下判斷，因此它與偏見有關，也就不足為奇。\n❌ (A) 「Nevertheless」意為「儘管如此」，用於引出與前文預期相反的結果。\n❌ (C) 「Additionally」意為「此外」，用於補充另一點，此處後句是從前句推出的結論。\n❌ (D) 「Conversely」意為「反過來說」，後句沒有從相反方向論述。\n📚 出處：英語篇章銜接・表示推論的連接副詞",
+   "psg": "Stereotypes are a kind of gossip about the world, a gossip that makes us pre-judge people before we ever lay eyes on them. 36 , it is not surprising that stereotypes have something to do with the dark world of prejudice. Explore most prejudices and you will find a cruel stereotype at the core of each one. Why is it that we stereotype the world in such irrational and harmful 37 ? In part, we begin to 38 people in our childhood years. Early in life, as every parent whose child has watched TV knows, we learn to spot the Good Guys 39 the Bad Guys. Some years ago, a social psychologist showed very clearly how powerful these stereotypes of childhood vision are. He secretly asked the most popular kids in an elementary school to make errors in the morning gym exercises. 40 , he asked the class if anyone had noticed any mistakes during gym period. Oh, yes, said the children. But it was the unpopular students in class—the “bad guys”—they remembered as being out of step."
   },
   {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "fashion",
+    "fraction",
+    "fund",
+    "fiction"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/106070_131_0202_37.webp",
-   "exp": "✅ (A) 「fashion」在此指「方式」。「in such irrational and harmful fashion」意為「以如此不理性且有害的方式」，說明人們如何用刻板印象看世界。\n❌ (B) 「fraction」指「一小部分」，表示比例，無法說明行為方式。\n❌ (C) 「fund」指「基金」，與人們看待世界的方式無關。\n❌ (D) 「fiction」指「虛構作品或虛構之事」，無法表達「以某種方式」。\n📚 出處：英語詞義與搭配・「fashion」表示方式的用法"
+   "exp": "✅ (A) 「fashion」在此指「方式」。「in such irrational and harmful fashion」意為「以如此不理性且有害的方式」，說明人們如何用刻板印象看世界。\n❌ (B) 「fraction」指「一小部分」，表示比例，無法說明行為方式。\n❌ (C) 「fund」指「基金」，與人們看待世界的方式無關。\n❌ (D) 「fiction」指「虛構作品或虛構之事」，無法表達「以某種方式」。\n📚 出處：英語詞義與搭配・「fashion」表示方式的用法",
+   "psg": "Stereotypes are a kind of gossip about the world, a gossip that makes us pre-judge people before we ever lay eyes on them. 36 , it is not surprising that stereotypes have something to do with the dark world of prejudice. Explore most prejudices and you will find a cruel stereotype at the core of each one. Why is it that we stereotype the world in such irrational and harmful 37 ? In part, we begin to 38 people in our childhood years. Early in life, as every parent whose child has watched TV knows, we learn to spot the Good Guys 39 the Bad Guys. Some years ago, a social psychologist showed very clearly how powerful these stereotypes of childhood vision are. He secretly asked the most popular kids in an elementary school to make errors in the morning gym exercises. 40 , he asked the class if anyone had noticed any mistakes during gym period. Oh, yes, said the children. But it was the unpopular students in class—the “bad guys”—they remembered as being out of step."
   },
   {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "transform",
+    "terminate",
+    "tolerate",
+    "typecast"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/106070_131_0202_38.webp",
-   "exp": "✅ (D) 「typecast」指「把人定型」。下句舉例說明，孩子很早就學會把人分成好人與壞人，正是給人貼上固定標籤。\n❌ (A) 「transform」指「使改變」，文中改變的是看人的方式嗎？此處談的是將他人歸類。\n❌ (B) 「terminate」指「終止」，無法表達按刻板印象分類的意思。\n❌ (C) 「tolerate」指「容忍」，描述對他人的態度，與把人定型的動作不同。\n📚 出處：英語語境詞彙・由下文例證判斷動詞詞義"
+   "exp": "✅ (D) 「typecast」指「把人定型」。下句舉例說明，孩子很早就學會把人分成好人與壞人，正是給人貼上固定標籤。\n❌ (A) 「transform」指「使改變」，文中改變的是看人的方式嗎？此處談的是將他人歸類。\n❌ (B) 「terminate」指「終止」，無法表達按刻板印象分類的意思。\n❌ (C) 「tolerate」指「容忍」，描述對他人的態度，與把人定型的動作不同。\n📚 出處：英語語境詞彙・由下文例證判斷動詞詞義",
+   "psg": "Stereotypes are a kind of gossip about the world, a gossip that makes us pre-judge people before we ever lay eyes on them. 36 , it is not surprising that stereotypes have something to do with the dark world of prejudice. Explore most prejudices and you will find a cruel stereotype at the core of each one. Why is it that we stereotype the world in such irrational and harmful 37 ? In part, we begin to 38 people in our childhood years. Early in life, as every parent whose child has watched TV knows, we learn to spot the Good Guys 39 the Bad Guys. Some years ago, a social psychologist showed very clearly how powerful these stereotypes of childhood vision are. He secretly asked the most popular kids in an elementary school to make errors in the morning gym exercises. 40 , he asked the class if anyone had noticed any mistakes during gym period. Oh, yes, said the children. But it was the unpopular students in class—the “bad guys”—they remembered as being out of step."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "before",
+    "from",
+    "to",
+    "with"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/106070_131_0202_39.webp",
-   "exp": "✅ (B) 「from」引出用來對照的另一類人。句意是孩子學會分辨好人與壞人，可用「tell A from B」理解。\n❌ (A) 「before」表示「在……之前」，會變成先認出好人，與分類的語意不符。\n❌ (C) 「to」通常表示方向或終點，這裡的壞人並非動作的目標。\n❌ (D) 「with」表示「和……一起」，會變成看見兩類人在一起，無法表達區分。\n📚 出處：英語介系詞・「from」表示區別的用法"
+   "exp": "✅ (B) 「from」引出用來對照的另一類人。句意是孩子學會分辨好人與壞人，可用「tell A from B」理解。\n❌ (A) 「before」表示「在……之前」，會變成先認出好人，與分類的語意不符。\n❌ (C) 「to」通常表示方向或終點，這裡的壞人並非動作的目標。\n❌ (D) 「with」表示「和……一起」，會變成看見兩類人在一起，無法表達區分。\n📚 出處：英語介系詞・「from」表示區別的用法",
+   "psg": "Stereotypes are a kind of gossip about the world, a gossip that makes us pre-judge people before we ever lay eyes on them. 36 , it is not surprising that stereotypes have something to do with the dark world of prejudice. Explore most prejudices and you will find a cruel stereotype at the core of each one. Why is it that we stereotype the world in such irrational and harmful 37 ? In part, we begin to 38 people in our childhood years. Early in life, as every parent whose child has watched TV knows, we learn to spot the Good Guys 39 the Bad Guys. Some years ago, a social psychologist showed very clearly how powerful these stereotypes of childhood vision are. He secretly asked the most popular kids in an elementary school to make errors in the morning gym exercises. 40 , he asked the class if anyone had noticed any mistakes during gym period. Oh, yes, said the children. But it was the unpopular students in class—the “bad guys”—they remembered as being out of step."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Afterward",
+    "Beforehand",
+    "Occasionally",
+    "Periodically"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/106070_131_0202_40.webp",
-   "exp": "✅ (A) 「Afterward」意為「之後」。心理學家先請受歡迎的學生故意做錯動作，等早操結束後才問全班是否注意到錯誤。\n❌ (B) 「Beforehand」意為「事先」，學生須先看過早操，才可能回想其中的錯誤。\n❌ (C) 「Occasionally」意為「偶爾」，表示頻率，無法交代提問的先後順序。\n❌ (D) 「Periodically」意為「定期地」，文中只敘述這一次提問。\n📚 出處：英語篇章銜接・時間順序與頻率副詞"
+   "exp": "✅ (A) 「Afterward」意為「之後」。心理學家先請受歡迎的學生故意做錯動作，等早操結束後才問全班是否注意到錯誤。\n❌ (B) 「Beforehand」意為「事先」，學生須先看過早操，才可能回想其中的錯誤。\n❌ (C) 「Occasionally」意為「偶爾」，表示頻率，無法交代提問的先後順序。\n❌ (D) 「Periodically」意為「定期地」，文中只敘述這一次提問。\n📚 出處：英語篇章銜接・時間順序與頻率副詞",
+   "psg": "Stereotypes are a kind of gossip about the world, a gossip that makes us pre-judge people before we ever lay eyes on them. 36 , it is not surprising that stereotypes have something to do with the dark world of prejudice. Explore most prejudices and you will find a cruel stereotype at the core of each one. Why is it that we stereotype the world in such irrational and harmful 37 ? In part, we begin to 38 people in our childhood years. Early in life, as every parent whose child has watched TV knows, we learn to spot the Good Guys 39 the Bad Guys. Some years ago, a social psychologist showed very clearly how powerful these stereotypes of childhood vision are. He secretly asked the most popular kids in an elementary school to make errors in the morning gym exercises. 40 , he asked the class if anyone had noticed any mistakes during gym period. Oh, yes, said the children. But it was the unpopular students in class—the “bad guys”—they remembered as being out of step."
   },
   {
    "n": 41,

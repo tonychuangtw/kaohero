@@ -710,7 +710,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b014'] = {
     "antipathy",
     "aversion",
     "explosion",
-    "unanimity請依下文回答第 51 題至第 55 題：One of the primary risks of being a firefighter is that of personal physical injury. Firefighters are"
+    "unanimity"
    ],
    "a": 2,
    "exp": "✅ (C) gas explosion 意為「瓦斯爆炸」，火災被認為係由瓦斯爆炸所引發，完全符合消防火災調查情境與詞彙搭配。\n❌ (A) antipathy 意為「反感、厭惡」，為心理情緒詞彙，無法與 gas 搭配造成火災。\n❌ (B) aversion 意為「反感、抱有偏見」，亦為心理狀態詞彙，不合文意。\n❌ (D) unanimity 意為「全體一致、同意」，與瓦斯事故及火災起因毫無關聯。\n📚 出處：火災調查英語詞彙：gas explosion（瓦斯爆炸）。"
@@ -719,81 +719,76 @@ window.APP_EXAM_PAPERS['pol-110-1-b014'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 51 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "adaptation",
+    "hallucination",
+    "inhalation",
+    "manifestation"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/110070_506_0208_51.webp",
-   "exp": "✅ (C) inhalation 意為「吸入」，smoke inhalation 即「吸入性濃煙嗆傷」，為消防人員面臨之主要身體傷害之一，符合文章前後文脈絡。\n❌ (A) adaptation 意為「適應」，無法與 smoke 搭配表示消防員承受之身體傷害。\n❌ (B) hallucination 意為「幻覺」，非濃煙直接造成的吸入性實體傷害。\n❌ (D) manifestation 意為「表徵、顯現」，與煙霧搭配無法構成傷害名稱。\n📚 出處：文章克漏字題：smoke inhalation（吸入性嗆傷）。"
+   "exp": "✅ (C) inhalation 意為「吸入」，smoke inhalation 即「吸入性濃煙嗆傷」，為消防人員面臨之主要身體傷害之一，符合文章前後文脈絡。\n❌ (A) adaptation 意為「適應」，無法與 smoke 搭配表示消防員承受之身體傷害。\n❌ (B) hallucination 意為「幻覺」，非濃煙直接造成的吸入性實體傷害。\n❌ (D) manifestation 意為「表徵、顯現」，與煙霧搭配無法構成傷害名稱。\n📚 出處：文章克漏字題：smoke inhalation（吸入性嗆傷）。",
+   "psg": "One of the primary risks of being a firefighter is that of personal physical injury. Firefighters are susceptible to burns, smoke 51 and crush injuries from collapsing structures. They can suffer from heat exhaustion, as well as long-term job-related illnesses such as asthma, persistent coughing, heart disease, cancer and lung damage. 52 the highly physical nature of the job, all matter of bodily harm can befall firefighters in the line of duty. Some physical fallout from the profession may not materialize 53 years down the road. In addition to the physical perils, firefighters face the potential for mental trauma, particularly in situations involving mass 54 . As first responders on the scene, firefighters and other rescue personnel are often faced with the high stress, high stakes environment of trying to attend to as many people as possible, remove them from danger and assist in aiding treatment, often 55 their duties in tenuous or unfolding situations. The elevated stress levels don’t always dissipate when they leave the scene."
   },
   {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 52 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Apart from",
+    "Compared with",
+    "Due to",
+    "Similar to"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/110070_506_0208_52.webp",
-   "exp": "✅ (C) Due to 意為「由於、因為」，後接名詞片語 the highly physical nature of the job，說明消防工作高度耗費體力導致各種執勤身體傷害之因果關係。\n❌ (A) Apart from 意為「除了……之外」，未能精確表達後文各種傷害源於體力繁重之因果關聯。\n❌ (B) Compared with 意為「與……相較」，此處並非將工作性質與身體傷害進行比較。\n❌ (D) Similar to 意為「與……相似」，文意並非將工作性質比擬為身體傷害。\n📚 出處：文章克漏字題：介系詞片語 Due to（由於）。"
+   "exp": "✅ (C) Due to 意為「由於、因為」，後接名詞片語 the highly physical nature of the job，說明消防工作高度耗費體力導致各種執勤身體傷害之因果關係。\n❌ (A) Apart from 意為「除了……之外」，未能精確表達後文各種傷害源於體力繁重之因果關聯。\n❌ (B) Compared with 意為「與……相較」，此處並非將工作性質與身體傷害進行比較。\n❌ (D) Similar to 意為「與……相似」，文意並非將工作性質比擬為身體傷害。\n📚 出處：文章克漏字題：介系詞片語 Due to（由於）。",
+   "psg": "One of the primary risks of being a firefighter is that of personal physical injury. Firefighters are susceptible to burns, smoke 51 and crush injuries from collapsing structures. They can suffer from heat exhaustion, as well as long-term job-related illnesses such as asthma, persistent coughing, heart disease, cancer and lung damage. 52 the highly physical nature of the job, all matter of bodily harm can befall firefighters in the line of duty. Some physical fallout from the profession may not materialize 53 years down the road. In addition to the physical perils, firefighters face the potential for mental trauma, particularly in situations involving mass 54 . As first responders on the scene, firefighters and other rescue personnel are often faced with the high stress, high stakes environment of trying to attend to as many people as possible, remove them from danger and assist in aiding treatment, often 55 their duties in tenuous or unfolding situations. The elevated stress levels don’t always dissipate when they leave the scene."
   },
   {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 53 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "since",
+    "until",
+    "while",
+    "yet"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/110070_506_0208_53.webp",
-   "exp": "✅ (B) until 意為「直到」，not ... until ... 為固定文法句型，表示職業造成的身體傷害可能「直到許多年後」才會具體顯現出來。\n❌ (A) since 意為「自從、既然」，無法與 not materialize 構成表示直到某時才顯現之文意。\n❌ (C) while 意為「當……之時、雖然」，後接子句，無法直接接時間副詞片語 years down the road。\n❌ (D) yet 意為「尚未、然而」，在此處文法結構無法搭配 not materialize yet years down the road。\n📚 出處：文章克漏字題：not... until... 句型。"
+   "exp": "✅ (B) until 意為「直到」，not ... until ... 為固定文法句型，表示職業造成的身體傷害可能「直到許多年後」才會具體顯現出來。\n❌ (A) since 意為「自從、既然」，無法與 not materialize 構成表示直到某時才顯現之文意。\n❌ (C) while 意為「當……之時、雖然」，後接子句，無法直接接時間副詞片語 years down the road。\n❌ (D) yet 意為「尚未、然而」，在此處文法結構無法搭配 not materialize yet years down the road。\n📚 出處：文章克漏字題：not... until... 句型。",
+   "psg": "One of the primary risks of being a firefighter is that of personal physical injury. Firefighters are susceptible to burns, smoke 51 and crush injuries from collapsing structures. They can suffer from heat exhaustion, as well as long-term job-related illnesses such as asthma, persistent coughing, heart disease, cancer and lung damage. 52 the highly physical nature of the job, all matter of bodily harm can befall firefighters in the line of duty. Some physical fallout from the profession may not materialize 53 years down the road. In addition to the physical perils, firefighters face the potential for mental trauma, particularly in situations involving mass 54 . As first responders on the scene, firefighters and other rescue personnel are often faced with the high stress, high stakes environment of trying to attend to as many people as possible, remove them from danger and assist in aiding treatment, often 55 their duties in tenuous or unfolding situations. The elevated stress levels don’t always dissipate when they leave the scene."
   },
   {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 54 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "casualties",
+    "maneuvers",
+    "operations",
+    "utilizations"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/110070_506_0208_54.webp",
-   "exp": "✅ (A) casualties 意為「傷亡人員」，mass casualties（大量傷亡事件）是消防人員遭遇重大心理創傷（mental trauma）的主要情境，符合文意。\n❌ (B) maneuvers 意為「策略、演習」，非消防員遭遇心理創傷之核心災難情境。\n❌ (C) operations 意為「行動、手術」，mass operations 無法直接說明造成救災人員心靈創傷之死傷慘重原因。\n❌ (D) utilizations 意為「利用、使用」，與大量人員死傷所造成的心理壓力無關。\n📚 出處：文章克漏字題：mass casualties（大量傷亡事件）。"
+   "exp": "✅ (A) casualties 意為「傷亡人員」，mass casualties（大量傷亡事件）是消防人員遭遇重大心理創傷（mental trauma）的主要情境，符合文意。\n❌ (B) maneuvers 意為「策略、演習」，非消防員遭遇心理創傷之核心災難情境。\n❌ (C) operations 意為「行動、手術」，mass operations 無法直接說明造成救災人員心靈創傷之死傷慘重原因。\n❌ (D) utilizations 意為「利用、使用」，與大量人員死傷所造成的心理壓力無關。\n📚 出處：文章克漏字題：mass casualties（大量傷亡事件）。",
+   "psg": "One of the primary risks of being a firefighter is that of personal physical injury. Firefighters are susceptible to burns, smoke 51 and crush injuries from collapsing structures. They can suffer from heat exhaustion, as well as long-term job-related illnesses such as asthma, persistent coughing, heart disease, cancer and lung damage. 52 the highly physical nature of the job, all matter of bodily harm can befall firefighters in the line of duty. Some physical fallout from the profession may not materialize 53 years down the road. In addition to the physical perils, firefighters face the potential for mental trauma, particularly in situations involving mass 54 . As first responders on the scene, firefighters and other rescue personnel are often faced with the high stress, high stakes environment of trying to attend to as many people as possible, remove them from danger and assist in aiding treatment, often 55 their duties in tenuous or unfolding situations. The elevated stress levels don’t always dissipate when they leave the scene."
   },
   {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 55 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "acted on",
+    "being done",
+    "performing",
+    "to tackle"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/110070_506_0208_55.webp",
-   "exp": "✅ (C) performing 意為「執行」，此處為分詞構句，主詞為消防員，以現在分詞主動表述在危急情勢下履行職責（performing their duties），文法正確。\n❌ (A) acted on 為過去分詞或過去式動詞，此處並非被動語態，且 act on 意味遵照執行，不符合受詞 duties 之搭配。\n❌ (B) being done 意為「正在被做」，為被動進行態，消防人員乃是主動履行職責而非職責本身。\n❌ (D) to tackle 意為「去解決、對付」，不定詞表目的或未來，無法作為此處伴隨第一線救災狀態之分詞修飾。\n📚 出處：文章克漏字題：分詞構句與片語 perform one's duties（履行職務）。"
+   "exp": "✅ (C) performing 意為「執行」，此處為分詞構句，主詞為消防員，以現在分詞主動表述在危急情勢下履行職責（performing their duties），文法正確。\n❌ (A) acted on 為過去分詞或過去式動詞，此處並非被動語態，且 act on 意味遵照執行，不符合受詞 duties 之搭配。\n❌ (B) being done 意為「正在被做」，為被動進行態，消防人員乃是主動履行職責而非職責本身。\n❌ (D) to tackle 意為「去解決、對付」，不定詞表目的或未來，無法作為此處伴隨第一線救災狀態之分詞修飾。\n📚 出處：文章克漏字題：分詞構句與片語 perform one's duties（履行職務）。",
+   "psg": "One of the primary risks of being a firefighter is that of personal physical injury. Firefighters are susceptible to burns, smoke 51 and crush injuries from collapsing structures. They can suffer from heat exhaustion, as well as long-term job-related illnesses such as asthma, persistent coughing, heart disease, cancer and lung damage. 52 the highly physical nature of the job, all matter of bodily harm can befall firefighters in the line of duty. Some physical fallout from the profession may not materialize 53 years down the road. In addition to the physical perils, firefighters face the potential for mental trauma, particularly in situations involving mass 54 . As first responders on the scene, firefighters and other rescue personnel are often faced with the high stress, high stakes environment of trying to attend to as many people as possible, remove them from danger and assist in aiding treatment, often 55 their duties in tenuous or unfolding situations. The elevated stress levels don’t always dissipate when they leave the scene."
   },
   {
    "n": 56,

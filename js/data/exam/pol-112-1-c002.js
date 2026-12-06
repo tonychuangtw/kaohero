@@ -430,7 +430,7 @@ window.APP_EXAM_PAPERS['pol-112-1-c002'] = {
     "volcanic",
     "victorious",
     "voluntary",
-    "vulnerable請依下文回答第 31 題至第 35 題"
+    "vulnerable"
    ],
    "a": 2,
    "exp": "✅ (C) voluntary 是「志願的、義務性的」，a voluntary agency 即志工組織；Kevin 自費前往非洲助人，正是志願服務性質。\n❌ (A) volcanic 是「火山的」，形容地質現象，與機構無關。\n❌ (B) victorious 是「勝利的」，形容比賽或戰爭的結果。\n❌ (D) vulnerable 是「易受傷害的」，通常形容弱勢族群，用來修飾機構名稱不合。\n📚 出處：英文字彙；v- 開頭形近字辨析與 voluntary agency。"
@@ -439,161 +439,151 @@ window.APP_EXAM_PAPERS['pol-112-1-c002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 31 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "deluged",
+    "demanded",
+    "demoted",
+    "deceived"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/112070_401_0203_31.webp",
-   "exp": "✅ (B) 空格填過去分詞後位修飾 the optimal form：the optimal form demanded by the modern age（現代社會所要求的最佳型態）。前文說規範被解構後重建，重建的標準自然來自現代的「要求」。\n❌ (A) deluged 是「淹沒、湧入」，deluged by 指被大量事物淹沒，形態本身不會被淹沒。\n❌ (C) demoted 是「降級、貶職」，對象是職位或人員，不能修飾抽象的 form。\n❌ (D) deceived 是「欺騙」，受詞須是人，「被時代欺騙的型態」語意不通。\n📚 出處：英文克漏字；過去分詞片語後位修飾名詞。"
+   "exp": "✅ (B) 空格填過去分詞後位修飾 the optimal form：the optimal form demanded by the modern age（現代社會所要求的最佳型態）。前文說規範被解構後重建，重建的標準自然來自現代的「要求」。\n❌ (A) deluged 是「淹沒、湧入」，deluged by 指被大量事物淹沒，形態本身不會被淹沒。\n❌ (C) demoted 是「降級、貶職」，對象是職位或人員，不能修飾抽象的 form。\n❌ (D) deceived 是「欺騙」，受詞須是人，「被時代欺騙的型態」語意不通。\n📚 出處：英文克漏字；過去分詞片語後位修飾名詞。",
+   "psg": "Sociologists have long marveled at the degree to which the norms of the modern nation-state is imprinted upon the human psyche by its pre-existing ideology, which has permeated individual’s thoughts, muscles, and morality. These norms are then deconstructed and reconstructed into the optimal form 31 by the modern age. In this way individuals go through their day with the expectation that everyone will 32 their generalized assumptions about how a “normal” person will respond and behave. And so children habitually obey, anticipating the wishes of a parent or teacher, as well as the 33 of the police officer, professor, shop-keeper, workplace supervisor, and tax collector. This generalized anticipation becomes the shared common sense around 34 people are expected to orient their thoughts, behaviors, and world views. Such common sense is often bounded by the modern nation-state; 35 in recent years, it has at times gone global. In the process, the unique characters of smaller polities, economies, and societies slowly but surely disappear under the weight of modernity."
   },
   {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 32 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "blur",
+    "deny",
+    "leak",
+    "meet"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/112070_401_0203_32.webp",
-   "exp": "✅ (D) meet 有「符合（期待、假設、標準）」之意，meet their generalized assumptions 即「符合他們對正常人反應的一般假設」，與後文 how a “normal” person will respond 相扣。\n❌ (A) blur 是「使模糊」，模糊假設與「期待人人照常反應」的語意相反。\n❌ (B) deny 是「否認」，否認自己的假設會使全句邏輯反轉。\n❌ (C) leak 是「洩漏」，受詞多為機密資訊，不與 assumptions 搭配。\n📚 出處：英文克漏字；meet expectations/assumptions 的搭配。"
+   "exp": "✅ (D) meet 有「符合（期待、假設、標準）」之意，meet their generalized assumptions 即「符合他們對正常人反應的一般假設」，與後文 how a “normal” person will respond 相扣。\n❌ (A) blur 是「使模糊」，模糊假設與「期待人人照常反應」的語意相反。\n❌ (B) deny 是「否認」，否認自己的假設會使全句邏輯反轉。\n❌ (C) leak 是「洩漏」，受詞多為機密資訊，不與 assumptions 搭配。\n📚 出處：英文克漏字；meet expectations/assumptions 的搭配。",
+   "psg": "Sociologists have long marveled at the degree to which the norms of the modern nation-state is imprinted upon the human psyche by its pre-existing ideology, which has permeated individual’s thoughts, muscles, and morality. These norms are then deconstructed and reconstructed into the optimal form 31 by the modern age. In this way individuals go through their day with the expectation that everyone will 32 their generalized assumptions about how a “normal” person will respond and behave. And so children habitually obey, anticipating the wishes of a parent or teacher, as well as the 33 of the police officer, professor, shop-keeper, workplace supervisor, and tax collector. This generalized anticipation becomes the shared common sense around 34 people are expected to orient their thoughts, behaviors, and world views. Such common sense is often bounded by the modern nation-state; 35 in recent years, it has at times gone global. In the process, the unique characters of smaller polities, economies, and societies slowly but surely disappear under the weight of modernity."
   },
   {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 33 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "authority",
+    "breakdown",
+    "deference",
+    "extortion"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/112070_401_0203_33.webp",
-   "exp": "✅ (A) 空格與前面的 the wishes of a parent or teacher 並列，同樣是「他人的…」：the authority of the police officer（警察的權威）。孩子預先順從父母師長的意願，也預先順從警察等角色的權威。\n❌ (B) breakdown 是「故障、崩潰」，警察的崩潰不是孩子順從的對象。\n❌ (C) deference 是「順從、敬意」，是人民對警察表現的態度，不是警察本身所具有的，方向顛倒。\n❌ (D) extortion 是「勒索」，屬犯罪行為，與本文描述的正常社會化過程不符。\n📚 出處：英文克漏字；並列結構的語意一致性與 authority／deference 方向辨析。"
+   "exp": "✅ (A) 空格與前面的 the wishes of a parent or teacher 並列，同樣是「他人的…」：the authority of the police officer（警察的權威）。孩子預先順從父母師長的意願，也預先順從警察等角色的權威。\n❌ (B) breakdown 是「故障、崩潰」，警察的崩潰不是孩子順從的對象。\n❌ (C) deference 是「順從、敬意」，是人民對警察表現的態度，不是警察本身所具有的，方向顛倒。\n❌ (D) extortion 是「勒索」，屬犯罪行為，與本文描述的正常社會化過程不符。\n📚 出處：英文克漏字；並列結構的語意一致性與 authority／deference 方向辨析。",
+   "psg": "Sociologists have long marveled at the degree to which the norms of the modern nation-state is imprinted upon the human psyche by its pre-existing ideology, which has permeated individual’s thoughts, muscles, and morality. These norms are then deconstructed and reconstructed into the optimal form 31 by the modern age. In this way individuals go through their day with the expectation that everyone will 32 their generalized assumptions about how a “normal” person will respond and behave. And so children habitually obey, anticipating the wishes of a parent or teacher, as well as the 33 of the police officer, professor, shop-keeper, workplace supervisor, and tax collector. This generalized anticipation becomes the shared common sense around 34 people are expected to orient their thoughts, behaviors, and world views. Such common sense is often bounded by the modern nation-state; 35 in recent years, it has at times gone global. In the process, the unique characters of smaller polities, economies, and societies slowly but surely disappear under the weight of modernity."
   },
   {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 34 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "which",
+    "that",
+    "what",
+    "where"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/112070_401_0203_34.webp",
-   "exp": "✅ (A) 空格前的 around 是介系詞，後面需要關係代名詞，先行詞是 the shared common sense：around which people are expected to orient their thoughts（人們被期待圍繞著它來調整思想）。\n❌ (B) that 作關係代名詞時不可緊接在介系詞之後，around that 文法錯誤。\n❌ (C) what 本身含先行詞，前面已有 common sense 就不能再用。\n❌ (D) where 是關係副詞，後面須接完整子句且先行詞為地點；此處 around 已需要受詞，且 common sense 非地點。\n📚 出處：英文語法；「介系詞＋關係代名詞 which」的用法。"
+   "exp": "✅ (A) 空格前的 around 是介系詞，後面需要關係代名詞，先行詞是 the shared common sense：around which people are expected to orient their thoughts（人們被期待圍繞著它來調整思想）。\n❌ (B) that 作關係代名詞時不可緊接在介系詞之後，around that 文法錯誤。\n❌ (C) what 本身含先行詞，前面已有 common sense 就不能再用。\n❌ (D) where 是關係副詞，後面須接完整子句且先行詞為地點；此處 around 已需要受詞，且 common sense 非地點。\n📚 出處：英文語法；「介系詞＋關係代名詞 which」的用法。",
+   "psg": "Sociologists have long marveled at the degree to which the norms of the modern nation-state is imprinted upon the human psyche by its pre-existing ideology, which has permeated individual’s thoughts, muscles, and morality. These norms are then deconstructed and reconstructed into the optimal form 31 by the modern age. In this way individuals go through their day with the expectation that everyone will 32 their generalized assumptions about how a “normal” person will respond and behave. And so children habitually obey, anticipating the wishes of a parent or teacher, as well as the 33 of the police officer, professor, shop-keeper, workplace supervisor, and tax collector. This generalized anticipation becomes the shared common sense around 34 people are expected to orient their thoughts, behaviors, and world views. Such common sense is often bounded by the modern nation-state; 35 in recent years, it has at times gone global. In the process, the unique characters of smaller polities, economies, and societies slowly but surely disappear under the weight of modernity."
   },
   {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 35 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "similarly",
+    "however",
+    "therefore",
+    "namely"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/112070_401_0203_35.webp",
-   "exp": "✅ (B) 前句說這種常識常「受限於現代民族國家」，後句說近年「有時已走向全球」，前後相反，需要轉折語 however。\n❌ (A) similarly 表類比，用於兩句語意相近時，與此處的對比不合。\n❌ (C) therefore 表因果，但「受國界限制」推不出「走向全球」。\n❌ (D) namely 是「也就是說」，用於進一步指名或列舉，不表轉折。\n📚 出處：英文克漏字；轉折連接副詞 however 的判讀。"
+   "exp": "✅ (B) 前句說這種常識常「受限於現代民族國家」，後句說近年「有時已走向全球」，前後相反，需要轉折語 however。\n❌ (A) similarly 表類比，用於兩句語意相近時，與此處的對比不合。\n❌ (C) therefore 表因果，但「受國界限制」推不出「走向全球」。\n❌ (D) namely 是「也就是說」，用於進一步指名或列舉，不表轉折。\n📚 出處：英文克漏字；轉折連接副詞 however 的判讀。",
+   "psg": "Sociologists have long marveled at the degree to which the norms of the modern nation-state is imprinted upon the human psyche by its pre-existing ideology, which has permeated individual’s thoughts, muscles, and morality. These norms are then deconstructed and reconstructed into the optimal form 31 by the modern age. In this way individuals go through their day with the expectation that everyone will 32 their generalized assumptions about how a “normal” person will respond and behave. And so children habitually obey, anticipating the wishes of a parent or teacher, as well as the 33 of the police officer, professor, shop-keeper, workplace supervisor, and tax collector. This generalized anticipation becomes the shared common sense around 34 people are expected to orient their thoughts, behaviors, and world views. Such common sense is often bounded by the modern nation-state; 35 in recent years, it has at times gone global. In the process, the unique characters of smaller polities, economies, and societies slowly but surely disappear under the weight of modernity."
   },
   {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 36 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "to experience",
+    "experienced",
+    "experiences",
+    "experiencing"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/112070_401_0203_36.webp",
-   "exp": "✅ (D) report 可接「受詞＋現在分詞」表示所報導的情形：reports seven percent of Americans experiencing depression in a year（報導每年有 7% 的美國人正經歷憂鬱症）。\n❌ (A) to experience 不定詞不能當 report 的受詞補語，report somebody to V 並非標準用法。\n❌ (B) experienced 是過去分詞表被動，人是「經歷者」而非「被經歷」，語態錯誤。\n❌ (C) experiences 是第三人稱單數動詞，主詞 seven percent of Americans 為複數，主動詞不一致。\n📚 出處：英文語法；動詞＋受詞＋現在分詞的補語結構與主動詞一致。"
+   "exp": "✅ (D) report 可接「受詞＋現在分詞」表示所報導的情形：reports seven percent of Americans experiencing depression in a year（報導每年有 7% 的美國人正經歷憂鬱症）。\n❌ (A) to experience 不定詞不能當 report 的受詞補語，report somebody to V 並非標準用法。\n❌ (B) experienced 是過去分詞表被動，人是「經歷者」而非「被經歷」，語態錯誤。\n❌ (C) experiences 是第三人稱單數動詞，主詞 seven percent of Americans 為複數，主動詞不一致。\n📚 出處：英文語法；動詞＋受詞＋現在分詞的補語結構與主動詞一致。",
+   "psg": "The World Health Organization says that depression is the leading cause of ill health and disability worldwide, affecting 350 million people. The National Institute of Mental Health reports seven percent of Americans 36 depression in a year. Therefore, depression is 37 as we can find depressed people everywhere. A depressed person can ask for extra syrup in their latte without explaining that they need it because they're 38 the infinite darkness of their soul and they've lost all hope of escape. Depression doesn't diminish a person's desire to connect with other people, just their ability. In spite of what you might think, talking to friends and family living 39 depression can be really easy and maybe even fun--the kind of fun 40 people enjoy each other's company effortlessly. Nobody feels awkward, and no one accuses the sad person of ruining the holidays."
   },
   {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "desirable",
+    "popular",
+    "prevalent",
+    "doubtful"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/112070_401_0203_37.webp",
-   "exp": "✅ (C) prevalent 是「普遍存在的」，後面 as we can find depressed people everywhere 正是理由句，說明憂鬱症到處可見。\n❌ (A) desirable 是「令人嚮往的」，語意正面，憂鬱症不是人們想要的。\n❌ (B) popular 是「受歡迎的」，強調受人喜愛，疾病不宜這樣形容。\n❌ (D) doubtful 是「可疑的、不確定的」，但後半句正說到處都看得到，並無可疑之處。\n📚 出處：英文克漏字；prevalent（普遍）與 popular（受歡迎）的語意區別。"
+   "exp": "✅ (C) prevalent 是「普遍存在的」，後面 as we can find depressed people everywhere 正是理由句，說明憂鬱症到處可見。\n❌ (A) desirable 是「令人嚮往的」，語意正面，憂鬱症不是人們想要的。\n❌ (B) popular 是「受歡迎的」，強調受人喜愛，疾病不宜這樣形容。\n❌ (D) doubtful 是「可疑的、不確定的」，但後半句正說到處都看得到，並無可疑之處。\n📚 出處：英文克漏字；prevalent（普遍）與 popular（受歡迎）的語意區別。",
+   "psg": "The World Health Organization says that depression is the leading cause of ill health and disability worldwide, affecting 350 million people. The National Institute of Mental Health reports seven percent of Americans 36 depression in a year. Therefore, depression is 37 as we can find depressed people everywhere. A depressed person can ask for extra syrup in their latte without explaining that they need it because they're 38 the infinite darkness of their soul and they've lost all hope of escape. Depression doesn't diminish a person's desire to connect with other people, just their ability. In spite of what you might think, talking to friends and family living 39 depression can be really easy and maybe even fun--the kind of fun 40 people enjoy each other's company effortlessly. Nobody feels awkward, and no one accuses the sad person of ruining the holidays."
   },
   {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "trapped in",
+    "released from",
+    "dependent on",
+    "fond of"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/112070_401_0203_38.webp",
-   "exp": "✅ (A) trapped in 是「被困在…之中」，they're trapped in the infinite darkness of their soul 與後面 they've lost all hope of escape（失去逃脫希望）完全呼應。\n❌ (B) released from 是「從…被釋放」，已經脫離就不會再說失去逃脫的希望，前後矛盾。\n❌ (C) dependent on 是「依賴」，把黑暗說成依賴對象，語意不合。\n❌ (D) fond of 是「喜愛」，喜歡靈魂的黑暗與失去希望的描述互相牴觸。\n📚 出處：英文克漏字；片語 be trapped in 與上下文一致性。"
+   "exp": "✅ (A) trapped in 是「被困在…之中」，they're trapped in the infinite darkness of their soul 與後面 they've lost all hope of escape（失去逃脫希望）完全呼應。\n❌ (B) released from 是「從…被釋放」，已經脫離就不會再說失去逃脫的希望，前後矛盾。\n❌ (C) dependent on 是「依賴」，把黑暗說成依賴對象，語意不合。\n❌ (D) fond of 是「喜愛」，喜歡靈魂的黑暗與失去希望的描述互相牴觸。\n📚 出處：英文克漏字；片語 be trapped in 與上下文一致性。",
+   "psg": "The World Health Organization says that depression is the leading cause of ill health and disability worldwide, affecting 350 million people. The National Institute of Mental Health reports seven percent of Americans 36 depression in a year. Therefore, depression is 37 as we can find depressed people everywhere. A depressed person can ask for extra syrup in their latte without explaining that they need it because they're 38 the infinite darkness of their soul and they've lost all hope of escape. Depression doesn't diminish a person's desire to connect with other people, just their ability. In spite of what you might think, talking to friends and family living 39 depression can be really easy and maybe even fun--the kind of fun 40 people enjoy each other's company effortlessly. Nobody feels awkward, and no one accuses the sad person of ruining the holidays."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "with",
+    "for",
+    "on",
+    "by"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/112070_401_0203_39.webp",
-   "exp": "✅ (A) live with＋疾病，意為「與疾病共處、患病生活」，family living with depression 即「罹患憂鬱症的家人」，是談論慢性疾病的標準說法。\n❌ (B) for 表目的或對象，live for something 是「為…而活」，語意完全不同。\n❌ (C) on 表依賴維生（live on rice 靠米飯維生），憂鬱症不是維生來源。\n❌ (D) by 表方式或旁邊（live by a rule／live by the sea），不與疾病搭配。\n📚 出處：英文字彙；介系詞搭配 live with（a disease）。"
+   "exp": "✅ (A) live with＋疾病，意為「與疾病共處、患病生活」，family living with depression 即「罹患憂鬱症的家人」，是談論慢性疾病的標準說法。\n❌ (B) for 表目的或對象，live for something 是「為…而活」，語意完全不同。\n❌ (C) on 表依賴維生（live on rice 靠米飯維生），憂鬱症不是維生來源。\n❌ (D) by 表方式或旁邊（live by a rule／live by the sea），不與疾病搭配。\n📚 出處：英文字彙；介系詞搭配 live with（a disease）。",
+   "psg": "The World Health Organization says that depression is the leading cause of ill health and disability worldwide, affecting 350 million people. The National Institute of Mental Health reports seven percent of Americans 36 depression in a year. Therefore, depression is 37 as we can find depressed people everywhere. A depressed person can ask for extra syrup in their latte without explaining that they need it because they're 38 the infinite darkness of their soul and they've lost all hope of escape. Depression doesn't diminish a person's desire to connect with other people, just their ability. In spite of what you might think, talking to friends and family living 39 depression can be really easy and maybe even fun--the kind of fun 40 people enjoy each other's company effortlessly. Nobody feels awkward, and no one accuses the sad person of ruining the holidays."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "which",
+    "where",
+    "whether",
+    "what"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/112070_401_0203_40.webp",
-   "exp": "✅ (B) where 在此為關係副詞，引導修飾 the kind of fun 的子句，指「在那種情境下」人們毫不費力地享受彼此的陪伴；先行詞為抽象情境時仍可用 where。\n❌ (A) which 是關係代名詞，須在子句中擔任主詞或受詞，但後面 people enjoy each other's company 結構已完整。\n❌ (C) whether 引導名詞子句表「是否」，不能修飾前面的名詞。\n❌ (D) what 本身帶先行詞，前面已有 the kind of fun，不可重複。\n📚 出處：英文語法；關係副詞 where 修飾抽象情境名詞。"
+   "exp": "✅ (B) where 在此為關係副詞，引導修飾 the kind of fun 的子句，指「在那種情境下」人們毫不費力地享受彼此的陪伴；先行詞為抽象情境時仍可用 where。\n❌ (A) which 是關係代名詞，須在子句中擔任主詞或受詞，但後面 people enjoy each other's company 結構已完整。\n❌ (C) whether 引導名詞子句表「是否」，不能修飾前面的名詞。\n❌ (D) what 本身帶先行詞，前面已有 the kind of fun，不可重複。\n📚 出處：英文語法；關係副詞 where 修飾抽象情境名詞。",
+   "psg": "The World Health Organization says that depression is the leading cause of ill health and disability worldwide, affecting 350 million people. The National Institute of Mental Health reports seven percent of Americans 36 depression in a year. Therefore, depression is 37 as we can find depressed people everywhere. A depressed person can ask for extra syrup in their latte without explaining that they need it because they're 38 the infinite darkness of their soul and they've lost all hope of escape. Depression doesn't diminish a person's desire to connect with other people, just their ability. In spite of what you might think, talking to friends and family living 39 depression can be really easy and maybe even fun--the kind of fun 40 people enjoy each other's company effortlessly. Nobody feels awkward, and no one accuses the sad person of ruining the holidays."
   },
   {
    "n": 41,

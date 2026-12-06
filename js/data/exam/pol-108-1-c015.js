@@ -640,7 +640,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c015'] = {
     "sustained",
     "retained",
     "detained",
-    "attained請依下文回答第 46 題至第 50 題A ＿＿＿ 46 ＿＿＿ aircraft from the Australian Maritime Safety Agency was searching for the missing ferry heading for"
+    "attained"
    ],
    "a": 2,
    "exp": "✅ (C) detained 意為「扣留、扣押」，海事主管機關對在港口排放廢油污染海域之船舶，得依法採取扣船（detain the ship）處分。\n❌ (A) sustained 意為「承受、維持」，無法表達公權力機關對違法船舶強制扣押之行動。\n❌ (B) retained 意為「保留、保有」，非港口國監督與海事安全管制中扣留船舶之法定標準用詞。\n❌ (D) attained 意為「達到、獲得」，與對污染海域之船舶進行處分之語義不符。\n📚 出處：港口國監督（Port State Control）；海事安全法規英文（Detention of Ships）。"
@@ -649,81 +649,76 @@ window.APP_EXAM_PAPERS['pol-108-1-c015'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "rescue",
+    "commercial",
+    "fighter",
+    "paper"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/108070_604_0211_46.webp",
-   "exp": "✅ (A) rescue 意為「搜救、救援」，rescue aircraft 即為搜救機，符合澳洲海事安全局搜救失蹤渡輪之任務情境。\n❌ (B) commercial 意為「商業的」，commercial aircraft 為商用客機，非海事安全局執行海難搜救任務之機種。\n❌ (C) fighter 意為「戰鬥機」，為空軍作戰機種，非海事搜救單位常態調派之搜救機。\n❌ (D) paper 意為「紙製的」，paper aircraft 為玩具紙飛機，不可能執行實際海空搜救。\n📚 出處：海事英語克漏字測驗；搜救專業英文（Search and Rescue Aircraft）。"
+   "exp": "✅ (A) rescue 意為「搜救、救援」，rescue aircraft 即為搜救機，符合澳洲海事安全局搜救失蹤渡輪之任務情境。\n❌ (B) commercial 意為「商業的」，commercial aircraft 為商用客機，非海事安全局執行海難搜救任務之機種。\n❌ (C) fighter 意為「戰鬥機」，為空軍作戰機種，非海事搜救單位常態調派之搜救機。\n❌ (D) paper 意為「紙製的」，paper aircraft 為玩具紙飛機，不可能執行實際海空搜救。\n📚 出處：海事英語克漏字測驗；搜救專業英文（Search and Rescue Aircraft）。",
+   "psg": "A 46 aircraft from the Australian Maritime Safety Agency was searching for the missing ferry heading for the island republic of Kiribati last week. Local 47 also confirmed this week that 88 people were on board the ferry. Earlier reports 48 50 people on board. Seven passengers were saved on January 28 after being spotted in a 49 dinghy by a New Zealand Air Force Orion patrol plane. The plane 50 a nearby fishing vessel to pick up the survivors, according to Sandra Ford, a spokeswoman of the New Zealand Rescue Coordination Center."
   },
   {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "firefighters",
+    "children",
+    "fishermen",
+    "authorities"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/108070_604_0211_47.webp",
-   "exp": "✅ (D) authorities 指「官方、主管當局」，local authorities 即當地官方機構，負責清查並對外證實渡輪實際搭載人數。\n❌ (A) firefighters 意為「消防隊員」，海難事件之乘客人數統計與官方證實通常非由消防人員主責。\n❌ (B) children 意為「兒童」，不具官方身分，不可能作為對外證實登船人數之權威來源。\n❌ (C) fishermen 意為「漁民」，非掌管旅客名冊或對外發布官方確認數據之當局。\n📚 出處：海事英語克漏字測驗；新聞英文常用語（Local Authorities）。"
+   "exp": "✅ (D) authorities 指「官方、主管當局」，local authorities 即當地官方機構，負責清查並對外證實渡輪實際搭載人數。\n❌ (A) firefighters 意為「消防隊員」，海難事件之乘客人數統計與官方證實通常非由消防人員主責。\n❌ (B) children 意為「兒童」，不具官方身分，不可能作為對外證實登船人數之權威來源。\n❌ (C) fishermen 意為「漁民」，非掌管旅客名冊或對外發布官方確認數據之當局。\n📚 出處：海事英語克漏字測驗；新聞英文常用語（Local Authorities）。",
+   "psg": "A 46 aircraft from the Australian Maritime Safety Agency was searching for the missing ferry heading for the island republic of Kiribati last week. Local 47 also confirmed this week that 88 people were on board the ferry. Earlier reports 48 50 people on board. Seven passengers were saved on January 28 after being spotted in a 49 dinghy by a New Zealand Air Force Orion patrol plane. The plane 50 a nearby fishing vessel to pick up the survivors, according to Sandra Ford, a spokeswoman of the New Zealand Rescue Coordination Center."
   },
   {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 48 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "encountered",
+    "estimated",
+    "encouraged",
+    "enjoined"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/108070_604_0211_48.webp",
-   "exp": "✅ (B) estimated 意為「估計」，句意為「早先的報導估計船上有 50 人」，對比後續確認的 88 人，前後文意連貫。\n❌ (A) encountered 意為「遭遇、偶遇」，報告本身無法「偶遇」人數。\n❌ (C) encouraged 意為「鼓勵、激勵」，無法與媒體報導估計人數搭配。\n❌ (D) enjoined 意為「命令、吩咐」，與新聞報導陳述數據推估之文意不符。\n📚 出處：海事英語克漏字測驗；新聞英文常用動詞（Reports estimated...）。"
+   "exp": "✅ (B) estimated 意為「估計」，句意為「早先的報導估計船上有 50 人」，對比後續確認的 88 人，前後文意連貫。\n❌ (A) encountered 意為「遭遇、偶遇」，報告本身無法「偶遇」人數。\n❌ (C) encouraged 意為「鼓勵、激勵」，無法與媒體報導估計人數搭配。\n❌ (D) enjoined 意為「命令、吩咐」，與新聞報導陳述數據推估之文意不符。\n📚 出處：海事英語克漏字測驗；新聞英文常用動詞（Reports estimated...）。",
+   "psg": "A 46 aircraft from the Australian Maritime Safety Agency was searching for the missing ferry heading for the island republic of Kiribati last week. Local 47 also confirmed this week that 88 people were on board the ferry. Earlier reports 48 50 people on board. Seven passengers were saved on January 28 after being spotted in a 49 dinghy by a New Zealand Air Force Orion patrol plane. The plane 50 a nearby fishing vessel to pick up the survivors, according to Sandra Ford, a spokeswoman of the New Zealand Rescue Coordination Center."
   },
   {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "departing",
+    "diverging",
+    "drifting",
+    "sinking"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/108070_604_0211_49.webp",
-   "exp": "✅ (C) drifting 意為「漂流的」，a drifting dinghy 指在海面上漂流的救生小艇，生還者於漂流小艇中被巡邏機發現。\n❌ (A) departing 意為「啟程出發的」，生還者受困於失控漂流的小艇，非主動出發。\n❌ (B) diverging 意為「分歧的、發散的」，不能用來描述小艇在海面上漂流之狀態。\n❌ (D) sinking 意為「下沉中的」，搜救海面生還者時，受困於漂流艇標準用語為 drifting dinghy。\n📚 出處：海事英語克漏字測驗；海難搜救英文（Drifting Dinghy）。"
+   "exp": "✅ (C) drifting 意為「漂流的」，a drifting dinghy 指在海面上漂流的救生小艇，生還者於漂流小艇中被巡邏機發現。\n❌ (A) departing 意為「啟程出發的」，生還者受困於失控漂流的小艇，非主動出發。\n❌ (B) diverging 意為「分歧的、發散的」，不能用來描述小艇在海面上漂流之狀態。\n❌ (D) sinking 意為「下沉中的」，搜救海面生還者時，受困於漂流艇標準用語為 drifting dinghy。\n📚 出處：海事英語克漏字測驗；海難搜救英文（Drifting Dinghy）。",
+   "psg": "A 46 aircraft from the Australian Maritime Safety Agency was searching for the missing ferry heading for the island republic of Kiribati last week. Local 47 also confirmed this week that 88 people were on board the ferry. Earlier reports 48 50 people on board. Seven passengers were saved on January 28 after being spotted in a 49 dinghy by a New Zealand Air Force Orion patrol plane. The plane 50 a nearby fishing vessel to pick up the survivors, according to Sandra Ford, a spokeswoman of the New Zealand Rescue Coordination Center."
   },
   {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 50 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "distracted",
+    "deflected",
+    "conferred",
+    "diverted"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/108070_604_0211_50.webp",
-   "exp": "✅ (D) diverted 意為「使轉向、使改道」，指巡邏機引導附近的漁船改變航向，前去接起漂流小艇上的生還者。\n❌ (A) distracted 意為「使分心、分散注意力」，與指派船隻救援之情境不符。\n❌ (B) deflected 意為「使偏斜、使偏折」，通常用於物理方向偏折，不用於引導船隻轉向救難。\n❌ (C) conferred 意為「商議、授予」，文法上若接對象通常加 with，無法直接加受詞接不定詞表示指派轉向。\n📚 出處：海事英語克漏字測驗；海難搜救英文（Divert a Vessel to Rescue）。"
+   "exp": "✅ (D) diverted 意為「使轉向、使改道」，指巡邏機引導附近的漁船改變航向，前去接起漂流小艇上的生還者。\n❌ (A) distracted 意為「使分心、分散注意力」，與指派船隻救援之情境不符。\n❌ (B) deflected 意為「使偏斜、使偏折」，通常用於物理方向偏折，不用於引導船隻轉向救難。\n❌ (C) conferred 意為「商議、授予」，文法上若接對象通常加 with，無法直接加受詞接不定詞表示指派轉向。\n📚 出處：海事英語克漏字測驗；海難搜救英文（Divert a Vessel to Rescue）。",
+   "psg": "A 46 aircraft from the Australian Maritime Safety Agency was searching for the missing ferry heading for the island republic of Kiribati last week. Local 47 also confirmed this week that 88 people were on board the ferry. Earlier reports 48 50 people on board. Seven passengers were saved on January 28 after being spotted in a 49 dinghy by a New Zealand Air Force Orion patrol plane. The plane 50 a nearby fishing vessel to pick up the survivors, according to Sandra Ford, a spokeswoman of the New Zealand Rescue Coordination Center."
   }
  ]
 };

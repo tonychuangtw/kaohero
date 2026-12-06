@@ -710,7 +710,7 @@ window.APP_EXAM_PAPERS['pol-115-1-b006'] = {
     "detach",
     "declare",
     "define",
-    "deter20750 -2105021250、21350請依下文回答第 51 題至第 55 題Two Jewish men were stabbed in north London two days ago by an attacker who ran down a"
+    "deter20750 -2105021250、21350"
    ],
    "a": 3,
    "exp": "✅ (D) deter 意為「嚇阻」，deter someone from + Ving 為固定句型，增加市中心巡邏正是為嚇阻潛在犯罪者在假期行搶。\n❌ (A) detach 指使分離、派遣，無法構成 deter…from 的嚇阻語意。\n❌ (B) declare 指宣布，與阻止犯罪的語意不合。\n❌ (C) define 指定義，語意不通。\n📚 出處：字彙 deter A from Ving（嚇阻）／犯罪預防巡邏。"
@@ -719,81 +719,76 @@ window.APP_EXAM_PAPERS['pol-115-1-b006'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 51 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "targeting",
+    "haunting",
+    "ignoring",
+    "staring"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/115060_201_0205_51.webp",
-   "exp": "✅ (A) 空格為分詞構句修飾 an attacker who ran down a street，targeting Jews 表「沿街鎖定猶太人（為攻擊目標）」，與警方認定為疑似恐怖攻擊的情節相符。\n❌ (B) haunting 指鬼魂出沒、縈繞心頭，不用於描述持刀攻擊行為。\n❌ (C) ignoring 指忽視，與攻擊猶太人的事實矛盾。\n❌ (D) staring 須接介系詞 at，且僅表注視，無法解釋後續的攻擊。\n📚 出處：克漏字語意判讀；target（鎖定、以…為目標）。"
+   "exp": "✅ (A) 空格為分詞構句修飾 an attacker who ran down a street，targeting Jews 表「沿街鎖定猶太人（為攻擊目標）」，與警方認定為疑似恐怖攻擊的情節相符。\n❌ (B) haunting 指鬼魂出沒、縈繞心頭，不用於描述持刀攻擊行為。\n❌ (C) ignoring 指忽視，與攻擊猶太人的事實矛盾。\n❌ (D) staring 須接介系詞 at，且僅表注視，無法解釋後續的攻擊。\n📚 出處：克漏字語意判讀；target（鎖定、以…為目標）。",
+   "psg": "Two Jewish men were stabbed in north London two days ago by an attacker who ran down a street 51 Jews in what police said was a suspected terrorist incident. Police said the two victims, aged 76 and 34, were both in a stable condition in hospital, and counter-terror officers, some of whom the suspect also attacked, had arrested a 45-year-old man after stopped him with a Taser 52 gun. The suspect is a British national, born in Somalia, the Metropolitan Police said in a statement. On being arrested, he was initially taken to a hospital. After examination and treatment, he was soon 53 and taken to London police station where he remains in custody on 54 of attempted murder. This stabbing incident is the latest one in a 55 of UK antisemitic attacks. The consecutive attacks have drawn demands for urgent action from Jewish community leaders in London. Israeli Prime Minister Benjamin Netanyahu and the Israeli president also expressed concerns over the safety of Britain’s 290,000 Jews."
   },
   {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 52 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "machine",
+    "shot",
+    "stun",
+    "flare"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/115060_201_0205_52.webp",
-   "exp": "✅ (C) stun gun 即「電擊槍」，Taser 是其知名品牌，員警以電擊槍將嫌犯制伏後逮捕，搭配正確。\n❌ (A) machine gun 是機關槍，警方逮捕嫌犯不會使用，且與 Taser 不相稱。\n❌ (B) shot gun 指霰彈槍（正確拼法為 shotgun），屬致命武器，與 Taser 並列不合。\n❌ (D) flare gun 是信號槍，用於求救示警，不能制伏嫌犯。\n📚 出處：警械英文 Taser／stun gun（電擊槍）。"
+   "exp": "✅ (C) stun gun 即「電擊槍」，Taser 是其知名品牌，員警以電擊槍將嫌犯制伏後逮捕，搭配正確。\n❌ (A) machine gun 是機關槍，警方逮捕嫌犯不會使用，且與 Taser 不相稱。\n❌ (B) shot gun 指霰彈槍（正確拼法為 shotgun），屬致命武器，與 Taser 並列不合。\n❌ (D) flare gun 是信號槍，用於求救示警，不能制伏嫌犯。\n📚 出處：警械英文 Taser／stun gun（電擊槍）。",
+   "psg": "Two Jewish men were stabbed in north London two days ago by an attacker who ran down a street 51 Jews in what police said was a suspected terrorist incident. Police said the two victims, aged 76 and 34, were both in a stable condition in hospital, and counter-terror officers, some of whom the suspect also attacked, had arrested a 45-year-old man after stopped him with a Taser 52 gun. The suspect is a British national, born in Somalia, the Metropolitan Police said in a statement. On being arrested, he was initially taken to a hospital. After examination and treatment, he was soon 53 and taken to London police station where he remains in custody on 54 of attempted murder. This stabbing incident is the latest one in a 55 of UK antisemitic attacks. The consecutive attacks have drawn demands for urgent action from Jewish community leaders in London. Israeli Prime Minister Benjamin Netanyahu and the Israeli president also expressed concerns over the safety of Britain’s 290,000 Jews."
   },
   {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 53 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "dismissed",
+    "released",
+    "prosecuted",
+    "discharged"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/115060_201_0205_53.webp",
-   "exp": "✅ (D) 嫌犯先被送醫，經檢查與治療後「出院」再移送警局，be discharged（from hospital）是出院的正式用語。\n❌ (A) dismissed 指駁回、解職，不用於病患離開醫院。\n❌ (B) released 用於人犯時指釋放、不再拘束，與其後仍被移送警局並持續羈押（remains in custody）矛盾。\n❌ (C) prosecuted 指起訴，須由檢方為之，且時序上不會在送警局之前。\n📚 出處：be discharged from hospital（出院）。"
+   "exp": "✅ (D) 嫌犯先被送醫，經檢查與治療後「出院」再移送警局，be discharged（from hospital）是出院的正式用語。\n❌ (A) dismissed 指駁回、解職，不用於病患離開醫院。\n❌ (B) released 用於人犯時指釋放、不再拘束，與其後仍被移送警局並持續羈押（remains in custody）矛盾。\n❌ (C) prosecuted 指起訴，須由檢方為之，且時序上不會在送警局之前。\n📚 出處：be discharged from hospital（出院）。",
+   "psg": "Two Jewish men were stabbed in north London two days ago by an attacker who ran down a street 51 Jews in what police said was a suspected terrorist incident. Police said the two victims, aged 76 and 34, were both in a stable condition in hospital, and counter-terror officers, some of whom the suspect also attacked, had arrested a 45-year-old man after stopped him with a Taser 52 gun. The suspect is a British national, born in Somalia, the Metropolitan Police said in a statement. On being arrested, he was initially taken to a hospital. After examination and treatment, he was soon 53 and taken to London police station where he remains in custody on 54 of attempted murder. This stabbing incident is the latest one in a 55 of UK antisemitic attacks. The consecutive attacks have drawn demands for urgent action from Jewish community leaders in London. Israeli Prime Minister Benjamin Netanyahu and the Israeli president also expressed concerns over the safety of Britain’s 290,000 Jews."
   },
   {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 54 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "guess",
+    "suspicion",
+    "fear",
+    "doubt"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/115060_201_0205_54.webp",
-   "exp": "✅ (B) on suspicion of + 罪名 是英美警政與新聞的固定用語，指「因涉嫌某罪而被拘留」，此處即涉嫌殺人未遂。\n❌ (A) guess 指猜測，無 on guess of 的用法。\n❌ (C) fear 指恐懼，on fear of 非法律用語。\n❌ (D) doubt 指懷疑某事不成立，語意方向相反，亦無此搭配。\n📚 出處：on suspicion of attempted murder（涉嫌殺人未遂）。"
+   "exp": "✅ (B) on suspicion of + 罪名 是英美警政與新聞的固定用語，指「因涉嫌某罪而被拘留」，此處即涉嫌殺人未遂。\n❌ (A) guess 指猜測，無 on guess of 的用法。\n❌ (C) fear 指恐懼，on fear of 非法律用語。\n❌ (D) doubt 指懷疑某事不成立，語意方向相反，亦無此搭配。\n📚 出處：on suspicion of attempted murder（涉嫌殺人未遂）。",
+   "psg": "Two Jewish men were stabbed in north London two days ago by an attacker who ran down a street 51 Jews in what police said was a suspected terrorist incident. Police said the two victims, aged 76 and 34, were both in a stable condition in hospital, and counter-terror officers, some of whom the suspect also attacked, had arrested a 45-year-old man after stopped him with a Taser 52 gun. The suspect is a British national, born in Somalia, the Metropolitan Police said in a statement. On being arrested, he was initially taken to a hospital. After examination and treatment, he was soon 53 and taken to London police station where he remains in custody on 54 of attempted murder. This stabbing incident is the latest one in a 55 of UK antisemitic attacks. The consecutive attacks have drawn demands for urgent action from Jewish community leaders in London. Israeli Prime Minister Benjamin Netanyahu and the Israeli president also expressed concerns over the safety of Britain’s 290,000 Jews."
   },
   {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 55 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "spate",
+    "piece",
+    "kind",
+    "bit"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/115060_201_0205_55.webp",
-   "exp": "✅ (A) a spate of 意為「一連串、接二連三的」，與下一句 consecutive attacks（連續攻擊）呼應，指本案是近期一連串反猶攻擊中的最新一起。\n❌ (B) a piece of 用於不可數名詞，且無「連續多起」之意。\n❌ (C) a kind of 意為「一種」，無法表達事件接連發生。\n❌ (D) a bit of 指少量、一點點，與連續攻擊引發社會關切的語境不符。\n📚 出處：a spate of（一連串的）。"
+   "exp": "✅ (A) a spate of 意為「一連串、接二連三的」，與下一句 consecutive attacks（連續攻擊）呼應，指本案是近期一連串反猶攻擊中的最新一起。\n❌ (B) a piece of 用於不可數名詞，且無「連續多起」之意。\n❌ (C) a kind of 意為「一種」，無法表達事件接連發生。\n❌ (D) a bit of 指少量、一點點，與連續攻擊引發社會關切的語境不符。\n📚 出處：a spate of（一連串的）。",
+   "psg": "Two Jewish men were stabbed in north London two days ago by an attacker who ran down a street 51 Jews in what police said was a suspected terrorist incident. Police said the two victims, aged 76 and 34, were both in a stable condition in hospital, and counter-terror officers, some of whom the suspect also attacked, had arrested a 45-year-old man after stopped him with a Taser 52 gun. The suspect is a British national, born in Somalia, the Metropolitan Police said in a statement. On being arrested, he was initially taken to a hospital. After examination and treatment, he was soon 53 and taken to London police station where he remains in custody on 54 of attempted murder. This stabbing incident is the latest one in a 55 of UK antisemitic attacks. The consecutive attacks have drawn demands for urgent action from Jewish community leaders in London. Israeli Prime Minister Benjamin Netanyahu and the Israeli president also expressed concerns over the safety of Britain’s 290,000 Jews."
   },
   {
    "n": 56,

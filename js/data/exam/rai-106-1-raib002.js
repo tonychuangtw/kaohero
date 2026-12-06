@@ -484,7 +484,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raib002'] = {
     "conceit",
     "dilemma",
     "feedback",
-    "precaution請依下文回答第 35 題至第 42 題：Legend tells of a strange event in one Japanese town’s history. It says that around 250 years ago, a Japanese"
+    "precaution"
    ],
    "a": 1,
    "exp": "✅ (B) 「dilemma」是難以取捨的兩難處境。「family or career」點出家庭與事業這兩個選擇。\n❌ (A) 「conceit」是自負，形容對自己的看法，與抉擇無關。\n❌ (C) 「feedback」是回饋或意見，句中沒有人在評論表現。\n❌ (D) 「precaution」是預防措施，題幹沒有提到要防範的危險。\n📚 出處：英語名詞辨義與兩難情境"
@@ -493,112 +493,104 @@ window.APP_EXAM_PAPERS['rai-106-1-raib002'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 35 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "disputes",
+    "diseases",
+    "disasters",
+    "discounts"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/106070_141_0203_35.webp",
-   "exp": "✅ (A) 「settle disputes」指解決爭端。下句說把對方風箏拉落地的人便贏得爭論，可知村民用比賽分出誰勝誰負。\n❌ (B) 「diseases」是疾病，與後文的爭論無關。\n❌ (C) 「disasters」是災難，無法由比賽勝負解決。\n❌ (D) 「discounts」是折扣，文中沒有交易或價格線索。\n📚 出處：英語克漏字：settle disputes 的搭配與後文線索"
+   "exp": "✅ (A) 「settle disputes」指解決爭端。下句說把對方風箏拉落地的人便贏得爭論，可知村民用比賽分出誰勝誰負。\n❌ (B) 「diseases」是疾病，與後文的爭論無關。\n❌ (C) 「disasters」是災難，無法由比賽勝負解決。\n❌ (D) 「discounts」是折扣，文中沒有交易或價格線索。\n📚 出處：英語克漏字：settle disputes 的搭配與後文線索",
+   "psg": "Legend tells of a strange event in one Japanese town’s history. It says that around 250 years ago, a Japanese lord gave the village leader of Shirone a giant kite. Over time, it became the custom of the villagers to settle 35 by flying kites. If one villager could snag the other kite and force it to the ground, then the villager would win the argument. Eventually, this tradition of kite battling 36 a festival that takes place every June and has created a town full of people who are so passionate about kite flying that they have been 37 “kite crazy.” For most of the year, the people of Shirone are hardworking, sensible farmers. Once the spring planting is done, though, thoughts turn toward the sky and the kites that will soon 38 it. Before the flying occurs, though, kite construction is on everyone’s mind. Shirone becomes a giant kite factory, and all 39 surfaces seem covered by kite making materials. All of these kites are made by hand in a traditional manner that requires 40 and teamwork. When the festival comes and kites are in the sky, each team’s goal is to capture the other team’s kite by wrapping its rope around the rival’s rope. Once the initial maneuvering is done, brute strength 41 and it becomes a tug of war. The team whose rope snaps or kite drops loses the battling. The team whose rope stays 42 wins the game, but both kites usually end up destroyed."
   },
   {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 36 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "has made for",
+    "has taken after",
+    "has resulted from",
+    "has turned into"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/106070_141_0203_36.webp",
-   "exp": "✅ (D) 「has turned into」意為「已演變成」。搭配表示「最終」的「eventually」，說明鬥風箏的傳統逐漸成為六月的節慶。\n❌ (A) 「has made for」可指有助於促成，沒有直接表達傳統本身的轉變。\n❌ (B) 「has taken after」指與長輩相像，不適合描述習俗演變。\n❌ (C) 「has resulted from」表示起因於，會把節慶說成傳統的起因，顛倒先後。\n📚 出處：英語克漏字：轉變與因果片語"
+   "exp": "✅ (D) 「has turned into」意為「已演變成」。搭配表示「最終」的「eventually」，說明鬥風箏的傳統逐漸成為六月的節慶。\n❌ (A) 「has made for」可指有助於促成，沒有直接表達傳統本身的轉變。\n❌ (B) 「has taken after」指與長輩相像，不適合描述習俗演變。\n❌ (C) 「has resulted from」表示起因於，會把節慶說成傳統的起因，顛倒先後。\n📚 出處：英語克漏字：轉變與因果片語",
+   "psg": "Legend tells of a strange event in one Japanese town’s history. It says that around 250 years ago, a Japanese lord gave the village leader of Shirone a giant kite. Over time, it became the custom of the villagers to settle 35 by flying kites. If one villager could snag the other kite and force it to the ground, then the villager would win the argument. Eventually, this tradition of kite battling 36 a festival that takes place every June and has created a town full of people who are so passionate about kite flying that they have been 37 “kite crazy.” For most of the year, the people of Shirone are hardworking, sensible farmers. Once the spring planting is done, though, thoughts turn toward the sky and the kites that will soon 38 it. Before the flying occurs, though, kite construction is on everyone’s mind. Shirone becomes a giant kite factory, and all 39 surfaces seem covered by kite making materials. All of these kites are made by hand in a traditional manner that requires 40 and teamwork. When the festival comes and kites are in the sky, each team’s goal is to capture the other team’s kite by wrapping its rope around the rival’s rope. Once the initial maneuvering is done, brute strength 41 and it becomes a tug of war. The team whose rope snaps or kite drops loses the battling. The team whose rope stays 42 wins the game, but both kites usually end up destroyed."
   },
   {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "dubbed",
+    "doubled",
+    "doubted",
+    "dumped"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/106070_141_0203_37.webp",
-   "exp": "✅ (A) 「dub」可指替人取稱號。「have been dubbed」表示村民因熱愛風箏而被冠上「kite crazy」的綽號。\n❌ (B) 「doubled」是加倍，文中沒有數量變化。\n❌ (C) 「doubted」是懷疑，不能用來替人命名。\n❌ (D) 「dumped」是丟棄或拋下，與後接的綽號不合。\n📚 出處：英語克漏字：命名動詞 dub 的被動用法"
+   "exp": "✅ (A) 「dub」可指替人取稱號。「have been dubbed」表示村民因熱愛風箏而被冠上「kite crazy」的綽號。\n❌ (B) 「doubled」是加倍，文中沒有數量變化。\n❌ (C) 「doubted」是懷疑，不能用來替人命名。\n❌ (D) 「dumped」是丟棄或拋下，與後接的綽號不合。\n📚 出處：英語克漏字：命名動詞 dub 的被動用法",
+   "psg": "Legend tells of a strange event in one Japanese town’s history. It says that around 250 years ago, a Japanese lord gave the village leader of Shirone a giant kite. Over time, it became the custom of the villagers to settle 35 by flying kites. If one villager could snag the other kite and force it to the ground, then the villager would win the argument. Eventually, this tradition of kite battling 36 a festival that takes place every June and has created a town full of people who are so passionate about kite flying that they have been 37 “kite crazy.” For most of the year, the people of Shirone are hardworking, sensible farmers. Once the spring planting is done, though, thoughts turn toward the sky and the kites that will soon 38 it. Before the flying occurs, though, kite construction is on everyone’s mind. Shirone becomes a giant kite factory, and all 39 surfaces seem covered by kite making materials. All of these kites are made by hand in a traditional manner that requires 40 and teamwork. When the festival comes and kites are in the sky, each team’s goal is to capture the other team’s kite by wrapping its rope around the rival’s rope. Once the initial maneuvering is done, brute strength 41 and it becomes a tug of war. The team whose rope snaps or kite drops loses the battling. The team whose rope stays 42 wins the game, but both kites usually end up destroyed."
   },
   {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "circulate",
+    "operate",
+    "populate",
+    "participate"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/106070_141_0203_38.webp",
-   "exp": "✅ (C) 「it」指天空。「populate」原指居住於某地，此處寫大量風箏即將布滿天空，可以直接接「it」。\n❌ (A) 「circulate」可指四處流動，但「circulate it」會變成使天空流通。\n❌ (B) 「operate」指操作或運轉，天空不是風箏操作的對象。\n❌ (D) 「participate」指參與，通常以「in」引出活動，不能直接接天空。\n📚 出處：英語克漏字：代名詞指涉與及物動詞語意"
+   "exp": "✅ (C) 「it」指天空。「populate」原指居住於某地，此處寫大量風箏即將布滿天空，可以直接接「it」。\n❌ (A) 「circulate」可指四處流動，但「circulate it」會變成使天空流通。\n❌ (B) 「operate」指操作或運轉，天空不是風箏操作的對象。\n❌ (D) 「participate」指參與，通常以「in」引出活動，不能直接接天空。\n📚 出處：英語克漏字：代名詞指涉與及物動詞語意",
+   "psg": "Legend tells of a strange event in one Japanese town’s history. It says that around 250 years ago, a Japanese lord gave the village leader of Shirone a giant kite. Over time, it became the custom of the villagers to settle 35 by flying kites. If one villager could snag the other kite and force it to the ground, then the villager would win the argument. Eventually, this tradition of kite battling 36 a festival that takes place every June and has created a town full of people who are so passionate about kite flying that they have been 37 “kite crazy.” For most of the year, the people of Shirone are hardworking, sensible farmers. Once the spring planting is done, though, thoughts turn toward the sky and the kites that will soon 38 it. Before the flying occurs, though, kite construction is on everyone’s mind. Shirone becomes a giant kite factory, and all 39 surfaces seem covered by kite making materials. All of these kites are made by hand in a traditional manner that requires 40 and teamwork. When the festival comes and kites are in the sky, each team’s goal is to capture the other team’s kite by wrapping its rope around the rival’s rope. Once the initial maneuvering is done, brute strength 41 and it becomes a tug of war. The team whose rope snaps or kite drops loses the battling. The team whose rope stays 42 wins the game, but both kites usually end up destroyed."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "sensible",
+    "incredible",
+    "reliable",
+    "available"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/106070_141_0203_39.webp",
-   "exp": "✅ (D) 「available surfaces」是所有可利用的平面。全鎮忙著製作風箏，連能擺東西的地方都鋪滿了材料。\n❌ (A) 「sensible」指人或做法明智、合理，無法說明桌面能放材料。\n❌ (B) 「incredible」指難以置信，沒有表示空間可供使用。\n❌ (C) 「reliable」指可靠，文中沒有討論平面是否值得信賴。\n📚 出處：英語克漏字：available 與空間可用性"
+   "exp": "✅ (D) 「available surfaces」是所有可利用的平面。全鎮忙著製作風箏，連能擺東西的地方都鋪滿了材料。\n❌ (A) 「sensible」指人或做法明智、合理，無法說明桌面能放材料。\n❌ (B) 「incredible」指難以置信，沒有表示空間可供使用。\n❌ (C) 「reliable」指可靠，文中沒有討論平面是否值得信賴。\n📚 出處：英語克漏字：available 與空間可用性",
+   "psg": "Legend tells of a strange event in one Japanese town’s history. It says that around 250 years ago, a Japanese lord gave the village leader of Shirone a giant kite. Over time, it became the custom of the villagers to settle 35 by flying kites. If one villager could snag the other kite and force it to the ground, then the villager would win the argument. Eventually, this tradition of kite battling 36 a festival that takes place every June and has created a town full of people who are so passionate about kite flying that they have been 37 “kite crazy.” For most of the year, the people of Shirone are hardworking, sensible farmers. Once the spring planting is done, though, thoughts turn toward the sky and the kites that will soon 38 it. Before the flying occurs, though, kite construction is on everyone’s mind. Shirone becomes a giant kite factory, and all 39 surfaces seem covered by kite making materials. All of these kites are made by hand in a traditional manner that requires 40 and teamwork. When the festival comes and kites are in the sky, each team’s goal is to capture the other team’s kite by wrapping its rope around the rival’s rope. Once the initial maneuvering is done, brute strength 41 and it becomes a tug of war. The team whose rope snaps or kite drops loses the battling. The team whose rope stays 42 wins the game, but both kites usually end up destroyed."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "precision",
+    "description",
+    "prescription",
+    "decision"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/106070_141_0203_40.webp",
-   "exp": "✅ (A) 「precision」是精準度。傳統風箏全靠手工製作，既要求製作精準，也需要團隊合作。\n❌ (B) 「description」是描述，文中未要求製作者介紹風箏。\n❌ (C) 「prescription」通常指處方，與手工製作的技藝無關。\n❌ (D) 「decision」是決定，句子談的是製作所需的能力，沒有待選的方案。\n📚 出處：英語克漏字：手工製作語境中的抽象名詞"
+   "exp": "✅ (A) 「precision」是精準度。傳統風箏全靠手工製作，既要求製作精準，也需要團隊合作。\n❌ (B) 「description」是描述，文中未要求製作者介紹風箏。\n❌ (C) 「prescription」通常指處方，與手工製作的技藝無關。\n❌ (D) 「decision」是決定，句子談的是製作所需的能力，沒有待選的方案。\n📚 出處：英語克漏字：手工製作語境中的抽象名詞",
+   "psg": "Legend tells of a strange event in one Japanese town’s history. It says that around 250 years ago, a Japanese lord gave the village leader of Shirone a giant kite. Over time, it became the custom of the villagers to settle 35 by flying kites. If one villager could snag the other kite and force it to the ground, then the villager would win the argument. Eventually, this tradition of kite battling 36 a festival that takes place every June and has created a town full of people who are so passionate about kite flying that they have been 37 “kite crazy.” For most of the year, the people of Shirone are hardworking, sensible farmers. Once the spring planting is done, though, thoughts turn toward the sky and the kites that will soon 38 it. Before the flying occurs, though, kite construction is on everyone’s mind. Shirone becomes a giant kite factory, and all 39 surfaces seem covered by kite making materials. All of these kites are made by hand in a traditional manner that requires 40 and teamwork. When the festival comes and kites are in the sky, each team’s goal is to capture the other team’s kite by wrapping its rope around the rival’s rope. Once the initial maneuvering is done, brute strength 41 and it becomes a tug of war. The team whose rope snaps or kite drops loses the battling. The team whose rope stays 42 wins the game, but both kites usually end up destroyed."
   },
   {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "A.takes it the wrong way B.runs into trouble ＿＿＿ C.gets in the way ＿＿＿ D.comes into play",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "takes it the wrong way",
+    "runs into trouble",
+    "gets in the way",
+    "comes into play"
    ],
    "psg": "Legend tells of a strange event in one Japanese town’s history. It says that around 250 years ago, a Japanese lord gave the village leader of Shirone a giant kite. Over time, it became the custom of the villagers to settle 35 by flying kites. If one villager could snag the other kite and force it to the ground, then the villager would win the argument. Eventually, this tradition of kite battling 36 a festival that takes place every June and has created a town full of people who are so passionate about kite flying that they have been 37 “kite crazy.” For most of the year, the people of Shirone are hardworking, sensible farmers. Once the spring planting is done, though, thoughts turn toward the sky and the kites that will soon 38 it. Before the flying occurs, though, kite construction is on everyone’s mind. Shirone becomes a giant kite factory, and all 39 surfaces seem covered by kite making materials. All of these kites are made by hand in a traditional manner that requires 40 and teamwork. When the festival comes and kites are in the sky, each team’s goal is to capture the other team’s kite by wrapping its rope around the rival’s rope. Once the initial maneuvering is done, brute strength 41 and it becomes a tug of war. The team whose rope snaps or kite drops loses the battling. The team whose rope stays 42 wins the game, but both kites usually end up destroyed.",
-   "needfig": true,
-   "fig": "img/q/106070_141_0203_41.webp",
    "a": 3,
    "exp": "✅ (D) 「comes into play」指開始發揮作用。風箏線纏住後，比賽轉為拔河，這時雙方的力氣便派上用場。\n❌ (A) 「takes it the wrong way」指誤會別人的意思，主詞通常是人。\n❌ (B) 「runs into trouble」指遇到麻煩，與力氣開始影響勝負不合。\n❌ (C) 「gets in the way」指造成阻礙，文中力氣有助於拉贏對方。\n📚 出處：英語克漏字：come into play 的語意與事件順序"
   },
@@ -606,17 +598,16 @@ window.APP_EXAM_PAPERS['rai-106-1-raib002'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "instant",
+    "contact",
+    "intact",
+    "contrast"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/106070_141_0203_42.webp",
-   "exp": "✅ (C) 「stays intact」意為保持完整。前句說繩子斷裂的一隊落敗，因此繩子完好的一隊獲勝。\n❌ (A) 「instant」指立即的，不能描述繩子有無斷裂。\n❌ (B) 「contact」指接觸，不能填入此處表示繩子完好。\n❌ (D) 「contrast」指對比，無法說明獲勝隊伍的繩子處於何種狀態。\n📚 出處：英語克漏字：stay 接形容詞與反義線索"
+   "exp": "✅ (C) 「stays intact」意為保持完整。前句說繩子斷裂的一隊落敗，因此繩子完好的一隊獲勝。\n❌ (A) 「instant」指立即的，不能描述繩子有無斷裂。\n❌ (B) 「contact」指接觸，不能填入此處表示繩子完好。\n❌ (D) 「contrast」指對比，無法說明獲勝隊伍的繩子處於何種狀態。\n📚 出處：英語克漏字：stay 接形容詞與反義線索",
+   "psg": "Legend tells of a strange event in one Japanese town’s history. It says that around 250 years ago, a Japanese lord gave the village leader of Shirone a giant kite. Over time, it became the custom of the villagers to settle 35 by flying kites. If one villager could snag the other kite and force it to the ground, then the villager would win the argument. Eventually, this tradition of kite battling 36 a festival that takes place every June and has created a town full of people who are so passionate about kite flying that they have been 37 “kite crazy.” For most of the year, the people of Shirone are hardworking, sensible farmers. Once the spring planting is done, though, thoughts turn toward the sky and the kites that will soon 38 it. Before the flying occurs, though, kite construction is on everyone’s mind. Shirone becomes a giant kite factory, and all 39 surfaces seem covered by kite making materials. All of these kites are made by hand in a traditional manner that requires 40 and teamwork. When the festival comes and kites are in the sky, each team’s goal is to capture the other team’s kite by wrapping its rope around the rival’s rope. Once the initial maneuvering is done, brute strength 41 and it becomes a tug of war. The team whose rope snaps or kite drops loses the battling. The team whose rope stays 42 wins the game, but both kites usually end up destroyed."
   },
   {
    "n": 43,

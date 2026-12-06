@@ -523,17 +523,16 @@ window.APP_EXAM_PAPERS['loc-104-1-a002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "sedentary",
+    "seductive",
+    "accessible",
+    "adaptable"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104180_301_0206_37.webp",
-   "exp": "✅ (A) 句意為「數位生活方式一點也不是久坐不動的」，後文舉行動運算、手持裝置與無線網路為例，正說明其隨身移動的特性，sedentary（久坐的、固定不動的）最切合。\n❌ (B) seductive 指誘人的、有魅力的，與行動裝置的舉例無關。\n❌ (C) accessible 指易於取得的，但「數位生活遠非易於取得」與後文舉例矛盾。\n❌ (D) adaptable 指適應力強的，說數位生活「遠非可適應的」同樣與文意相反。\n📚 出處：104 年地方特考三等法學知識與英文（英文克漏字）"
+   "exp": "✅ (A) 句意為「數位生活方式一點也不是久坐不動的」，後文舉行動運算、手持裝置與無線網路為例，正說明其隨身移動的特性，sedentary（久坐的、固定不動的）最切合。\n❌ (B) seductive 指誘人的、有魅力的，與行動裝置的舉例無關。\n❌ (C) accessible 指易於取得的，但「數位生活遠非易於取得」與後文舉例矛盾。\n❌ (D) adaptable 指適應力強的，說數位生活「遠非可適應的」同樣與文意相反。\n📚 出處：104 年地方特考三等法學知識與英文（英文克漏字）",
+   "psg": "The digital lifestyle is far from being 37 . Mobile computing, hand-held gadgets and wireless communications all add up to an active on-the-go approach to life, made more fun—and more productive—through technology. A look at the digital lifestyle wouldn’t be complete 38 considering NTT DoCoMo’s latest endeavors. The i-mode service continues to reign 39 as the world’s most popular mobile internet service, providing email and Internet access to more than 46 million 40 . The company is focusing increasingly on transforming the mobile phone into a “lifestyle infrastructure.” Its “Osaifu-Ketai” service, which gives mobile phones wallet-like functions, leverages the convenience of the handset with cashless 41 for everything from riding the train to shopping. A few years ago, you wouldn’t leave home without your plastic credit cards. In today’s digital world, it is our mobile phones and other hand-held gadgets we won’t leave home without."
   },
   {
    "n": 38,
@@ -547,7 +546,7 @@ window.APP_EXAM_PAPERS['loc-104-1-a002'] = {
     "why"
    ],
    "a": 1,
-   "psg": "為題組 The digital lifestyle is far from being 37 . Mobile computing, hand-held gadgets and wireless communications all add up to an active on-the-go approach to life, made more fun—and more productive—through technology. A look at the digital lifestyle wouldn’t be complete 38 considering NTT DoCoMo’s latest endeavors. The i-mode service continues to reign 39 as the world’s most popular mobile internet service, providing email and Internet access to more than 46 million 40 . The company is focusing increasingly on transforming the mobile phone into a “lifestyle infrastructure.” Its “Osaifu-Ketai” service, which gives mobile phones wallet-like functions, leverages the convenience of the handset with cashless 41 for everything from riding the train to shopping. A few years ago, you wouldn’t leave home without your plastic credit cards. In today’s digital world, it is our mobile phones and other hand-held gadgets we won’t leave home without.",
+   "psg": "The digital lifestyle is far from being 37 . Mobile computing, hand-held gadgets and wireless communications all add up to an active on-the-go approach to life, made more fun—and more productive—through technology. A look at the digital lifestyle wouldn’t be complete 38 considering NTT DoCoMo’s latest endeavors. The i-mode service continues to reign 39 as the world’s most popular mobile internet service, providing email and Internet access to more than 46 million 40 . The company is focusing increasingly on transforming the mobile phone into a “lifestyle infrastructure.” Its “Osaifu-Ketai” service, which gives mobile phones wallet-like functions, leverages the convenience of the handset with cashless 41 for everything from riding the train to shopping. A few years ago, you wouldn’t leave home without your plastic credit cards. In today’s digital world, it is our mobile phones and other hand-held gadgets we won’t leave home without.",
    "exp": "✅ (B) 「wouldn't be complete without + V-ing」＝「若不……就不完整」，雙重否定表示一定要談到 NTT DoCoMo，語意通順。\n❌ (A) 「with considering」表示「考慮了反而不完整」，與後文專門介紹 DoCoMo 的語意相反。\n❌ (C) where 是關係副詞／疑問詞，後面要接完整子句，不能直接接動名詞 considering。\n❌ (D) why 同樣須接子句，且「為何考慮」放在此處文意不通。\n📚 出處：英文文法・介系詞 without 接動名詞（雙重否定句型 not … without V-ing）"
   },
   {
@@ -562,7 +561,7 @@ window.APP_EXAM_PAPERS['loc-104-1-a002'] = {
     "magnifying"
    ],
    "a": 0,
-   "psg": "為題組 The digital lifestyle is far from being 37 . Mobile computing, hand-held gadgets and wireless communications all add up to an active on-the-go approach to life, made more fun—and more productive—through technology. A look at the digital lifestyle wouldn’t be complete 38 considering NTT DoCoMo’s latest endeavors. The i-mode service continues to reign 39 as the world’s most popular mobile internet service, providing email and Internet access to more than 46 million 40 . The company is focusing increasingly on transforming the mobile phone into a “lifestyle infrastructure.” Its “Osaifu-Ketai” service, which gives mobile phones wallet-like functions, leverages the convenience of the handset with cashless 41 for everything from riding the train to shopping. A few years ago, you wouldn’t leave home without your plastic credit cards. In today’s digital world, it is our mobile phones and other hand-held gadgets we won’t leave home without.",
+   "psg": "The digital lifestyle is far from being 37 . Mobile computing, hand-held gadgets and wireless communications all add up to an active on-the-go approach to life, made more fun—and more productive—through technology. A look at the digital lifestyle wouldn’t be complete 38 considering NTT DoCoMo’s latest endeavors. The i-mode service continues to reign 39 as the world’s most popular mobile internet service, providing email and Internet access to more than 46 million 40 . The company is focusing increasingly on transforming the mobile phone into a “lifestyle infrastructure.” Its “Osaifu-Ketai” service, which gives mobile phones wallet-like functions, leverages the convenience of the handset with cashless 41 for everything from riding the train to shopping. A few years ago, you wouldn’t leave home without your plastic credit cards. In today’s digital world, it is our mobile phones and other hand-held gadgets we won’t leave home without.",
    "exp": "✅ (A) 「reign supreme」是固定搭配，意為「稱霸、居於首位」，呼應後文 i-mode 是「全世界最受歡迎」的行動上網服務。\n❌ (B) heightened 意為「提高的、加強的」，用來形容情緒或警戒程度，不與 reign 搭配。\n❌ (C) escalating 意為「逐步升高的」，多用於衝突、成本，不能表示稱霸。\n❌ (D) magnifying 意為「放大的」，如 magnifying glass（放大鏡），語意不合。\n📚 出處：英文字彙・慣用搭配（collocation）reign supreme"
   },
   {
@@ -577,24 +576,22 @@ window.APP_EXAM_PAPERS['loc-104-1-a002'] = {
     "cashes"
    ],
    "a": 2,
-   "psg": "為題組 The digital lifestyle is far from being 37 . Mobile computing, hand-held gadgets and wireless communications all add up to an active on-the-go approach to life, made more fun—and more productive—through technology. A look at the digital lifestyle wouldn’t be complete 38 considering NTT DoCoMo’s latest endeavors. The i-mode service continues to reign 39 as the world’s most popular mobile internet service, providing email and Internet access to more than 46 million 40 . The company is focusing increasingly on transforming the mobile phone into a “lifestyle infrastructure.” Its “Osaifu-Ketai” service, which gives mobile phones wallet-like functions, leverages the convenience of the handset with cashless 41 for everything from riding the train to shopping. A few years ago, you wouldn’t leave home without your plastic credit cards. In today’s digital world, it is our mobile phones and other hand-held gadgets we won’t leave home without.",
+   "psg": "The digital lifestyle is far from being 37 . Mobile computing, hand-held gadgets and wireless communications all add up to an active on-the-go approach to life, made more fun—and more productive—through technology. A look at the digital lifestyle wouldn’t be complete 38 considering NTT DoCoMo’s latest endeavors. The i-mode service continues to reign 39 as the world’s most popular mobile internet service, providing email and Internet access to more than 46 million 40 . The company is focusing increasingly on transforming the mobile phone into a “lifestyle infrastructure.” Its “Osaifu-Ketai” service, which gives mobile phones wallet-like functions, leverages the convenience of the handset with cashless 41 for everything from riding the train to shopping. A few years ago, you wouldn’t leave home without your plastic credit cards. In today’s digital world, it is our mobile phones and other hand-held gadgets we won’t leave home without.",
    "exp": "✅ (C) subscribers 意為「用戶、訂閱者」；i-mode 提供電子郵件與網路服務給「超過 4,600 萬名用戶」，語意正確。\n❌ (A) dollars（美元）與「提供電子郵件與上網服務給……」不合，服務對象須是人。\n❌ (B) products（產品）不會使用上網服務，對象錯誤。\n❌ (D) cash 為不可數名詞，沒有 cashes 的複數用法，且語意也不通。\n📚 出處：英文字彙・名詞辨義（subscriber 訂戶）；克漏字上下文判斷"
   },
   {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "A. transitions ＿＿＿ B. transactions ＿＿＿ C. translations ＿＿＿ D. transformations第 42 題至第 46 題為題組In earlier time periods, the absence of dramatic transition to adult life allowed a more intensive interaction among",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "transitions",
+    "transactions",
+    "translations",
+    "transformations"
    ],
-   "needfig": true,
-   "fig": "img/q/104180_301_0206_41.webp",
    "a": 1,
-   "psg": "為題組 The digital lifestyle is far from being 37 . Mobile computing, hand-held gadgets and wireless communications all add up to an active on-the-go approach to life, made more fun—and more productive—through technology. A look at the digital lifestyle wouldn’t be complete 38 considering NTT DoCoMo’s latest endeavors. The i-mode service continues to reign 39 as the world’s most popular mobile internet service, providing email and Internet access to more than 46 million 40 . The company is focusing increasingly on transforming the mobile phone into a “lifestyle infrastructure.” Its “Osaifu-Ketai” service, which gives mobile phones wallet-like functions, leverages the convenience of the handset with cashless 41 for everything from riding the train to shopping. A few years ago, you wouldn’t leave home without your plastic credit cards. In today’s digital world, it is our mobile phones and other hand-held gadgets we won’t leave home without.",
+   "psg": "The digital lifestyle is far from being 37 . Mobile computing, hand-held gadgets and wireless communications all add up to an active on-the-go approach to life, made more fun—and more productive—through technology. A look at the digital lifestyle wouldn’t be complete 38 considering NTT DoCoMo’s latest endeavors. The i-mode service continues to reign 39 as the world’s most popular mobile internet service, providing email and Internet access to more than 46 million 40 . The company is focusing increasingly on transforming the mobile phone into a “lifestyle infrastructure.” Its “Osaifu-Ketai” service, which gives mobile phones wallet-like functions, leverages the convenience of the handset with cashless 41 for everything from riding the train to shopping. A few years ago, you wouldn’t leave home without your plastic credit cards. In today’s digital world, it is our mobile phones and other hand-held gadgets we won’t leave home without.",
    "exp": "✅ (B) cashless transactions＝「無現金交易」；Osaifu-Ketai 讓手機具備錢包功能，從搭電車到購物都能付款，正是交易用途。\n❌ (A) transitions 意為「轉變、過渡」，「無現金的轉變」無法對應搭車、購物的付款情境。\n❌ (C) translations 意為「翻譯」，與錢包功能無關。\n❌ (D) transformations 意為「轉型、變形」，雖與前文 transforming 同字根，但不能與 cashless 搭配表示付款。\n📚 出處：英文字彙・形近字辨義（transition／transaction／translation／transformation）"
   },
   {
@@ -609,7 +606,8 @@ window.APP_EXAM_PAPERS['loc-104-1-a002'] = {
     "Because there were greater differentiations among age groups."
    ],
    "a": 0,
-   "exp": "✅ (A) 文章開頭指出早期社會缺乏明顯的成年過渡儀式，家庭與社區內不同年齡層互動密切，是因為社會與經濟功能尚未依年齡明顯區隔，因而產生延續感與相互依賴。\n❌ (B) 文章未提及早期家庭中老年人口較多，事實上前工業社會老年人口比例更低。\n❌ (C) 角色界線分明反而是後來年齡區隔化的結果，與早期互動密切的原因相反。\n❌ (D) 年齡層差異變大正是造成區隔（segregation）的原因，與題意相反。\n📚 出處：104 年地方特考三等法學知識與英文（閱讀測驗第 42 題至第 46 題）"
+   "exp": "✅ (A) 文章開頭指出早期社會缺乏明顯的成年過渡儀式，家庭與社區內不同年齡層互動密切，是因為社會與經濟功能尚未依年齡明顯區隔，因而產生延續感與相互依賴。\n❌ (B) 文章未提及早期家庭中老年人口較多，事實上前工業社會老年人口比例更低。\n❌ (C) 角色界線分明反而是後來年齡區隔化的結果，與早期互動密切的原因相反。\n❌ (D) 年齡層差異變大正是造成區隔（segregation）的原因，與題意相反。\n📚 出處：104 年地方特考三等法學知識與英文（閱讀測驗第 42 題至第 46 題）",
+   "psg": "In earlier time periods, the absence of dramatic transition to adult life allowed a more intensive interaction among different age groups within the family and the community, thus providing a greater sense of continuity and interdependence among people at various stages of life. But, as greater differentiation in stages of life began to develop, social and economic functions became more closely related to age, and the ages of family members became more streamlined, a greater segregation between age groups emerged. The major changes that have led to the isolation of older people in society today were rooted not so much in changes in family structure or residential arrangements, as has generally been argued, as in the transformation and redefinition of family functions and values. Under the impact of industrialization, the family surrendered many of the functions previously concentrated within the household to other social institutions. The retreat and growing privatism of the modern middle-class family led to the drawing of sharper boundaries between family and community and intensified the segregation of different age groups within the family, leading to the elimination of older people from visible family roles. The transfer of social-welfare functions, one concentrated in the family, to institutions in the larger society further contributed to the segregation of older people. The care of dependent, sick, delinquent, and elderly members of the community, which had been considered part of the family’s obligation in the pre-industrial period, was gradually transferred to specialized institution such as asylums and reformatories. The family ceased to be the only available source of support for its dependent members, and the community ceased to rely on the family as the major agency of welfare and social control."
   },
   {
    "n": 43,
@@ -623,7 +621,8 @@ window.APP_EXAM_PAPERS['loc-104-1-a002'] = {
     "It caused the disappearance of clear roles played by older people within the family."
    ],
    "a": 2,
-   "exp": "✅ (C) 文章指出現代中產階級家庭的退縮與私密化，使老年人被排除於可見的家庭角色之外，造成的是老人的「孤立」而非「獨立」，故本項敘述不正確。\n❌ (A) 文中明言其導致家庭與社區之間劃出更清楚的界線。\n❌ (B) 文中明言其強化了家庭內不同年齡層的區隔。\n❌ (D) 文中明言其導致老年人從可見的家庭角色中消失。\n📚 出處：同上（閱讀測驗第 43 題）"
+   "exp": "✅ (C) 文章指出現代中產階級家庭的退縮與私密化，使老年人被排除於可見的家庭角色之外，造成的是老人的「孤立」而非「獨立」，故本項敘述不正確。\n❌ (A) 文中明言其導致家庭與社區之間劃出更清楚的界線。\n❌ (B) 文中明言其強化了家庭內不同年齡層的區隔。\n❌ (D) 文中明言其導致老年人從可見的家庭角色中消失。\n📚 出處：同上（閱讀測驗第 43 題）",
+   "psg": "In earlier time periods, the absence of dramatic transition to adult life allowed a more intensive interaction among different age groups within the family and the community, thus providing a greater sense of continuity and interdependence among people at various stages of life. But, as greater differentiation in stages of life began to develop, social and economic functions became more closely related to age, and the ages of family members became more streamlined, a greater segregation between age groups emerged. The major changes that have led to the isolation of older people in society today were rooted not so much in changes in family structure or residential arrangements, as has generally been argued, as in the transformation and redefinition of family functions and values. Under the impact of industrialization, the family surrendered many of the functions previously concentrated within the household to other social institutions. The retreat and growing privatism of the modern middle-class family led to the drawing of sharper boundaries between family and community and intensified the segregation of different age groups within the family, leading to the elimination of older people from visible family roles. The transfer of social-welfare functions, one concentrated in the family, to institutions in the larger society further contributed to the segregation of older people. The care of dependent, sick, delinquent, and elderly members of the community, which had been considered part of the family’s obligation in the pre-industrial period, was gradually transferred to specialized institution such as asylums and reformatories. The family ceased to be the only available source of support for its dependent members, and the community ceased to rely on the family as the major agency of welfare and social control."
   },
   {
    "n": 44,
@@ -637,7 +636,8 @@ window.APP_EXAM_PAPERS['loc-104-1-a002'] = {
     "The segregation of different age groups within the family"
    ],
    "a": 0,
-   "exp": "✅ (A) 文章明白表示，造成今日老人孤立的根源「並不在」家庭結構或居住安排的改變，而在家庭功能與價值的轉變，故居住安排不是真正的成因。\n❌ (B) 中產階級家庭的興起是文中明指的成因之一。\n❌ (C) 家庭義務移轉給社會機構（收容、感化等專門機構）是文中明指的成因。\n❌ (D) 家庭內不同年齡層的區隔加深，同為文中所指的成因。\n📚 出處：同上（閱讀測驗第 44 題）"
+   "exp": "✅ (A) 文章明白表示，造成今日老人孤立的根源「並不在」家庭結構或居住安排的改變，而在家庭功能與價值的轉變，故居住安排不是真正的成因。\n❌ (B) 中產階級家庭的興起是文中明指的成因之一。\n❌ (C) 家庭義務移轉給社會機構（收容、感化等專門機構）是文中明指的成因。\n❌ (D) 家庭內不同年齡層的區隔加深，同為文中所指的成因。\n📚 出處：同上（閱讀測驗第 44 題）",
+   "psg": "In earlier time periods, the absence of dramatic transition to adult life allowed a more intensive interaction among different age groups within the family and the community, thus providing a greater sense of continuity and interdependence among people at various stages of life. But, as greater differentiation in stages of life began to develop, social and economic functions became more closely related to age, and the ages of family members became more streamlined, a greater segregation between age groups emerged. The major changes that have led to the isolation of older people in society today were rooted not so much in changes in family structure or residential arrangements, as has generally been argued, as in the transformation and redefinition of family functions and values. Under the impact of industrialization, the family surrendered many of the functions previously concentrated within the household to other social institutions. The retreat and growing privatism of the modern middle-class family led to the drawing of sharper boundaries between family and community and intensified the segregation of different age groups within the family, leading to the elimination of older people from visible family roles. The transfer of social-welfare functions, one concentrated in the family, to institutions in the larger society further contributed to the segregation of older people. The care of dependent, sick, delinquent, and elderly members of the community, which had been considered part of the family’s obligation in the pre-industrial period, was gradually transferred to specialized institution such as asylums and reformatories. The family ceased to be the only available source of support for its dependent members, and the community ceased to rely on the family as the major agency of welfare and social control."
   },
   {
    "n": 45,
@@ -651,7 +651,8 @@ window.APP_EXAM_PAPERS['loc-104-1-a002'] = {
     "To reduce the scope of social-welfare function"
    ],
    "a": 1,
-   "exp": "✅ (B) 依文章邏輯，老人的孤立源於年齡層區隔，因此讓老年人重新融入不同年齡混合的家庭群體，最能減輕其孤立感。\n❌ (A) 廢除傳統家庭結構並非文章主張，反而會削弱其所懷念的跨齡互動。\n❌ (C) 把老人送進專門機構正是造成孤立的原因之一。\n❌ (D) 縮減社會福利功能只會使照顧責任落空，無助於減少孤立。\n📚 出處：同上（閱讀測驗第 45 題）"
+   "exp": "✅ (B) 依文章邏輯，老人的孤立源於年齡層區隔，因此讓老年人重新融入不同年齡混合的家庭群體，最能減輕其孤立感。\n❌ (A) 廢除傳統家庭結構並非文章主張，反而會削弱其所懷念的跨齡互動。\n❌ (C) 把老人送進專門機構正是造成孤立的原因之一。\n❌ (D) 縮減社會福利功能只會使照顧責任落空，無助於減少孤立。\n📚 出處：同上（閱讀測驗第 45 題）",
+   "psg": "In earlier time periods, the absence of dramatic transition to adult life allowed a more intensive interaction among different age groups within the family and the community, thus providing a greater sense of continuity and interdependence among people at various stages of life. But, as greater differentiation in stages of life began to develop, social and economic functions became more closely related to age, and the ages of family members became more streamlined, a greater segregation between age groups emerged. The major changes that have led to the isolation of older people in society today were rooted not so much in changes in family structure or residential arrangements, as has generally been argued, as in the transformation and redefinition of family functions and values. Under the impact of industrialization, the family surrendered many of the functions previously concentrated within the household to other social institutions. The retreat and growing privatism of the modern middle-class family led to the drawing of sharper boundaries between family and community and intensified the segregation of different age groups within the family, leading to the elimination of older people from visible family roles. The transfer of social-welfare functions, one concentrated in the family, to institutions in the larger society further contributed to the segregation of older people. The care of dependent, sick, delinquent, and elderly members of the community, which had been considered part of the family’s obligation in the pre-industrial period, was gradually transferred to specialized institution such as asylums and reformatories. The family ceased to be the only available source of support for its dependent members, and the community ceased to rely on the family as the major agency of welfare and social control."
   },
   {
    "n": 46,
@@ -662,10 +663,11 @@ window.APP_EXAM_PAPERS['loc-104-1-a002'] = {
     "selection",
     "seclusion",
     "separation",
-    "seduction第 47 題至第 50 題為題組We crave chills. It’s why we get a rush when we see Jason take his axe to some unsuspecting teen in “Friday the"
+    "seduction"
    ],
    "a": 2,
-   "exp": "✅ (C) segregation 指將不同群體加以分開、隔離，與 separation（分離、區隔）意義最接近。\n❌ (A) selection 是挑選、選擇，語意不同。\n❌ (B) seclusion 偏指個人的隱居、獨處，不是群體之間的區隔。\n❌ (D) seduction 是誘惑，與本字無關。\n📚 出處：同上（閱讀測驗第 46 題，字義題）"
+   "exp": "✅ (C) segregation 指將不同群體加以分開、隔離，與 separation（分離、區隔）意義最接近。\n❌ (A) selection 是挑選、選擇，語意不同。\n❌ (B) seclusion 偏指個人的隱居、獨處，不是群體之間的區隔。\n❌ (D) seduction 是誘惑，與本字無關。\n📚 出處：同上（閱讀測驗第 46 題，字義題）",
+   "psg": "In earlier time periods, the absence of dramatic transition to adult life allowed a more intensive interaction among different age groups within the family and the community, thus providing a greater sense of continuity and interdependence among people at various stages of life. But, as greater differentiation in stages of life began to develop, social and economic functions became more closely related to age, and the ages of family members became more streamlined, a greater segregation between age groups emerged. The major changes that have led to the isolation of older people in society today were rooted not so much in changes in family structure or residential arrangements, as has generally been argued, as in the transformation and redefinition of family functions and values. Under the impact of industrialization, the family surrendered many of the functions previously concentrated within the household to other social institutions. The retreat and growing privatism of the modern middle-class family led to the drawing of sharper boundaries between family and community and intensified the segregation of different age groups within the family, leading to the elimination of older people from visible family roles. The transfer of social-welfare functions, one concentrated in the family, to institutions in the larger society further contributed to the segregation of older people. The care of dependent, sick, delinquent, and elderly members of the community, which had been considered part of the family’s obligation in the pre-industrial period, was gradually transferred to specialized institution such as asylums and reformatories. The family ceased to be the only available source of support for its dependent members, and the community ceased to rely on the family as the major agency of welfare and social control."
   },
   {
    "n": 47,
@@ -679,7 +681,8 @@ window.APP_EXAM_PAPERS['loc-104-1-a002'] = {
     "Fans of horror enjoy feeling a sense of relief at the end."
    ],
    "a": 2,
-   "exp": "✅ (C) 恐怖片的吸引力來自情緒上的刺激與安全感下的宣洩，而非讓觀眾在理智層面「保持邏輯」；理性分析反而會破壞恐懼帶來的快感。\n❌ (A) 觀眾在情緒上獲得高度激發，是恐怖片受歡迎的原因之一。\n❌ (B) 觀眾明知自己身處安全環境、未面臨真實威脅，因而敢於享受恐懼。\n❌ (D) 結局解除威脅所帶來的放鬆與解脫感，也是吸引觀眾的原因。\n📚 出處：104 年地方特考三等法學知識與英文（閱讀測驗第 47 題至第 50 題）"
+   "exp": "✅ (C) 恐怖片的吸引力來自情緒上的刺激與安全感下的宣洩，而非讓觀眾在理智層面「保持邏輯」；理性分析反而會破壞恐懼帶來的快感。\n❌ (A) 觀眾在情緒上獲得高度激發，是恐怖片受歡迎的原因之一。\n❌ (B) 觀眾明知自己身處安全環境、未面臨真實威脅，因而敢於享受恐懼。\n❌ (D) 結局解除威脅所帶來的放鬆與解脫感，也是吸引觀眾的原因。\n📚 出處：104 年地方特考三等法學知識與英文（閱讀測驗第 47 題至第 50 題）",
+   "psg": "We crave chills. It’s why we get a rush when we see Jason take his axe to some unsuspecting teen in “Friday the 13th” or why we can’t seem to look away when Carrie, dripping with pig’s blood, sets her high-school class on fire. The real question is: why do we pay for the pleasure of being scared? On this, there are various schools of thought. Some believe that fans of horror (be it movies or books) don’t actually experience fear, but are excited instead, while others believe that people are willing to endure the terror because they know there is no real threat, that they are essentially safe. Still others feel that moviegoers are willing to be scared in order to feel a sense of relief at the end. Whatever the reason, movie studios like Seven Arts Pictures, a Los Angeles-based indie movie production company, are counting on customers who are willing to pay to be frightened, by releasing a horror movie like “Night of the Demons. ” In the movie, three friends attend a party held in a mansion where, years prior, six people disappeared and the owner hung herself. “We think that people have a fascination with the dark side, ” said Peter Hoffman, CEO of Seven Arts. “So even though a horror movie might be illogical on an intellectual level, people still like to be uncomfortable on an emotional level. It’s about people facing their fears,” he added. This explanation makes sense and explains why we keep creepy haunted houses busy at Halloween, why we tell ghost stories around the campfire and why we turn out for horror movies like they were giving away free popcorn. It’s because we like it."
   },
   {
    "n": 48,
@@ -693,7 +696,8 @@ window.APP_EXAM_PAPERS['loc-104-1-a002'] = {
     "People count on other customers who are willing to pay."
    ],
    "a": 3,
-   "exp": "✅ (D) 「觀眾指望其他願意付錢的顧客」並非文章論點，文章談的是個人為何願意花錢尋求驚嚇，與他人是否付費無關。\n❌ (A) 人們願意在情緒層面體驗不適，正是文章的核心觀察。\n❌ (B) 人對黑暗面的著迷是文章用以解釋恐怖片魅力的理由。\n❌ (C) 藉由觀影面對並處理自身恐懼，亦為文章所提及。\n📚 出處：同上（閱讀測驗第 48 題）"
+   "exp": "✅ (D) 「觀眾指望其他願意付錢的顧客」並非文章論點，文章談的是個人為何願意花錢尋求驚嚇，與他人是否付費無關。\n❌ (A) 人們願意在情緒層面體驗不適，正是文章的核心觀察。\n❌ (B) 人對黑暗面的著迷是文章用以解釋恐怖片魅力的理由。\n❌ (C) 藉由觀影面對並處理自身恐懼，亦為文章所提及。\n📚 出處：同上（閱讀測驗第 48 題）",
+   "psg": "We crave chills. It’s why we get a rush when we see Jason take his axe to some unsuspecting teen in “Friday the 13th” or why we can’t seem to look away when Carrie, dripping with pig’s blood, sets her high-school class on fire. The real question is: why do we pay for the pleasure of being scared? On this, there are various schools of thought. Some believe that fans of horror (be it movies or books) don’t actually experience fear, but are excited instead, while others believe that people are willing to endure the terror because they know there is no real threat, that they are essentially safe. Still others feel that moviegoers are willing to be scared in order to feel a sense of relief at the end. Whatever the reason, movie studios like Seven Arts Pictures, a Los Angeles-based indie movie production company, are counting on customers who are willing to pay to be frightened, by releasing a horror movie like “Night of the Demons. ” In the movie, three friends attend a party held in a mansion where, years prior, six people disappeared and the owner hung herself. “We think that people have a fascination with the dark side, ” said Peter Hoffman, CEO of Seven Arts. “So even though a horror movie might be illogical on an intellectual level, people still like to be uncomfortable on an emotional level. It’s about people facing their fears,” he added. This explanation makes sense and explains why we keep creepy haunted houses busy at Halloween, why we tell ghost stories around the campfire and why we turn out for horror movies like they were giving away free popcorn. It’s because we like it."
   },
   {
    "n": 49,
@@ -707,7 +711,8 @@ window.APP_EXAM_PAPERS['loc-104-1-a002'] = {
     "The theater always gives away free food."
    ],
    "a": 0,
-   "exp": "✅ (A) 「我們湧向恐怖片，就像戲院在免費送爆米花一樣」是以誇飾比喻人潮之多，意指觀看恐怖片的人數相當龐大。\n❌ (B) 句中的爆米花只是比喻，並非真在描述爆米花的消費量。\n❌ (C) 該句描述的是人數多寡，不是不適感的強度。\n❌ (D) 戲院免費送食物只是假設性的比喻，並非事實陳述。\n📚 出處：同上（閱讀測驗第 49 題，修辭理解）"
+   "exp": "✅ (A) 「我們湧向恐怖片，就像戲院在免費送爆米花一樣」是以誇飾比喻人潮之多，意指觀看恐怖片的人數相當龐大。\n❌ (B) 句中的爆米花只是比喻，並非真在描述爆米花的消費量。\n❌ (C) 該句描述的是人數多寡，不是不適感的強度。\n❌ (D) 戲院免費送食物只是假設性的比喻，並非事實陳述。\n📚 出處：同上（閱讀測驗第 49 題，修辭理解）",
+   "psg": "We crave chills. It’s why we get a rush when we see Jason take his axe to some unsuspecting teen in “Friday the 13th” or why we can’t seem to look away when Carrie, dripping with pig’s blood, sets her high-school class on fire. The real question is: why do we pay for the pleasure of being scared? On this, there are various schools of thought. Some believe that fans of horror (be it movies or books) don’t actually experience fear, but are excited instead, while others believe that people are willing to endure the terror because they know there is no real threat, that they are essentially safe. Still others feel that moviegoers are willing to be scared in order to feel a sense of relief at the end. Whatever the reason, movie studios like Seven Arts Pictures, a Los Angeles-based indie movie production company, are counting on customers who are willing to pay to be frightened, by releasing a horror movie like “Night of the Demons. ” In the movie, three friends attend a party held in a mansion where, years prior, six people disappeared and the owner hung herself. “We think that people have a fascination with the dark side, ” said Peter Hoffman, CEO of Seven Arts. “So even though a horror movie might be illogical on an intellectual level, people still like to be uncomfortable on an emotional level. It’s about people facing their fears,” he added. This explanation makes sense and explains why we keep creepy haunted houses busy at Halloween, why we tell ghost stories around the campfire and why we turn out for horror movies like they were giving away free popcorn. It’s because we like it."
   },
   {
    "n": 50,
@@ -721,7 +726,8 @@ window.APP_EXAM_PAPERS['loc-104-1-a002'] = {
     "Why Horror Movies are Losing Audience"
    ],
    "a": 1,
-   "exp": "✅ (B) 全文在解釋人們為何願意花錢尋求驚嚇的心理，「Why We Pay to Be Scared」最能涵蓋主旨。\n❌ (A) 文章並未主張恐怖片有害情緒健康，反而說明其宣洩功能。\n❌ (C) 文章解釋原因而非教人如何觀賞恐怖片。\n❌ (D) 文章強調恐怖片廣受歡迎，與「觀眾流失」相反。\n📚 出處：同上（閱讀測驗第 50 題，主旨題）"
+   "exp": "✅ (B) 全文在解釋人們為何願意花錢尋求驚嚇的心理，「Why We Pay to Be Scared」最能涵蓋主旨。\n❌ (A) 文章並未主張恐怖片有害情緒健康，反而說明其宣洩功能。\n❌ (C) 文章解釋原因而非教人如何觀賞恐怖片。\n❌ (D) 文章強調恐怖片廣受歡迎，與「觀眾流失」相反。\n📚 出處：同上（閱讀測驗第 50 題，主旨題）",
+   "psg": "We crave chills. It’s why we get a rush when we see Jason take his axe to some unsuspecting teen in “Friday the 13th” or why we can’t seem to look away when Carrie, dripping with pig’s blood, sets her high-school class on fire. The real question is: why do we pay for the pleasure of being scared? On this, there are various schools of thought. Some believe that fans of horror (be it movies or books) don’t actually experience fear, but are excited instead, while others believe that people are willing to endure the terror because they know there is no real threat, that they are essentially safe. Still others feel that moviegoers are willing to be scared in order to feel a sense of relief at the end. Whatever the reason, movie studios like Seven Arts Pictures, a Los Angeles-based indie movie production company, are counting on customers who are willing to pay to be frightened, by releasing a horror movie like “Night of the Demons. ” In the movie, three friends attend a party held in a mansion where, years prior, six people disappeared and the owner hung herself. “We think that people have a fascination with the dark side, ” said Peter Hoffman, CEO of Seven Arts. “So even though a horror movie might be illogical on an intellectual level, people still like to be uncomfortable on an emotional level. It’s about people facing their fears,” he added. This explanation makes sense and explains why we keep creepy haunted houses busy at Halloween, why we tell ghost stories around the campfire and why we turn out for horror movies like they were giving away free popcorn. It’s because we like it."
   }
  ]
 };

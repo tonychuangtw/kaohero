@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['chu-109-1-e002'] = {
     "likely",
     "necessary",
     "terrific",
-    "possible請依下文回答第 41 題至第 45 題A trip to the art museum could have turned into a very costly trip for a 12-year-old boy in Taipei when he lost his"
+    "possible"
    ],
    "a": 2,
    "exp": "✅ (C) terrific 意為極好的、很棒的，用來形容 Anita 換新髮型後看起來很好看，能解釋別人好奇她在哪裡剪髮。\n❌ (A) likely 意為可能的，不能用來形容人的外貌。\n❌ (B) necessary 意為必要的，用於形容人的外表語意不通。\n❌ (D) possible 意為可能的，同樣不能形容外貌。\n📚 出處：《Longman Dictionary of Contemporary English》terrific 詞條"
@@ -579,81 +579,76 @@ window.APP_EXAM_PAPERS['chu-109-1-e002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "led",
+    "lead",
+    "leads",
+    "leading"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/109010_501_0102_41.webp",
-   "exp": "✅ (D) 空格位於 a ＿＿ still life artist 之中，需要形容詞修飾名詞 artist，leading 作形容詞意為「頂尖的、主要的」，符合語法與文意。\n❌ (A) led 是 lead 的過去式或過去分詞，放在冠詞與名詞之間不合語法。\n❌ (B) lead 為原形動詞或名詞，無法在此修飾 artist。\n❌ (C) leads 為第三人稱單數動詞，更不可能置於名詞前作修飾語。\n📚 出處：Murphy, R.《English Grammar in Use》現在分詞作形容詞；本卷第 41 題圖檔選項"
+   "exp": "✅ (D) 空格位於 a ＿＿ still life artist 之中，需要形容詞修飾名詞 artist，leading 作形容詞意為「頂尖的、主要的」，符合語法與文意。\n❌ (A) led 是 lead 的過去式或過去分詞，放在冠詞與名詞之間不合語法。\n❌ (B) lead 為原形動詞或名詞，無法在此修飾 artist。\n❌ (C) leads 為第三人稱單數動詞，更不可能置於名詞前作修飾語。\n📚 出處：Murphy, R.《English Grammar in Use》現在分詞作形容詞；本卷第 41 題圖檔選項",
+   "psg": "A trip to the art museum could have turned into a very costly trip for a 12-year-old boy in Taipei when he lost his balance and put his hand through a painting worth around $1.5 million. The damaged work, “Flowers” by Italian master Paolo Porpora, was part of a Taipei exhibition of artwork by or influenced by Leonardo da Vinci. Porpora was a 41 still life artist who produced baroque-style paintings, often of fruit and flowers. The work was 200cm tall, depicting flowers in a vase. The film 42 by the organizers of the “Face of Leonardo: Images of a Genius” exhibition shows the boy – in shorts, sneakers, a blue T-shirt and holding a drink – walk past the painting, catching his foot and stumbling over. He looks up at the painting, shown later to have a fist-sized gash at the bottom. The boy 43 , looking around at other people in the room. Organizers did not believe that the boy intentionally vandalized the oil painting, saying that it was obvious that the boy did not mean to push it.“All 55 paintings in the venue are 44 pieces and they are very rare and precious,” a post on the exhibition’s Facebook page said. “Once these works are damaged, they are permanently damaged.” Nevertheless, the exhibition organizers decided not to 45 the boy for the damage and said that the painting could be easily restored. This incident, however, made them reconsider displaying valuable paintings in the open."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "released",
+    "relied",
+    "replied",
+    "replaced"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/109010_501_0102_42.webp",
-   "exp": "✅ (A) The film ＿＿ by the organizers 為被動的過去分詞片語修飾 The film，released 意為「（影片）公開發布」，與主辦單位公布監視器畫面的文意相符。\n❌ (B) relied 須與介系詞 on 連用（rely on），且語意為依賴，不合。\n❌ (C) replied 意為回覆，影片不能被「回覆」。\n❌ (D) replaced 意為取代、更換，與公布影片的文意不符。\n📚 出處：《Longman Dictionary of Contemporary English》release 詞條；本卷第 42 題圖檔選項"
+   "exp": "✅ (A) The film ＿＿ by the organizers 為被動的過去分詞片語修飾 The film，released 意為「（影片）公開發布」，與主辦單位公布監視器畫面的文意相符。\n❌ (B) relied 須與介系詞 on 連用（rely on），且語意為依賴，不合。\n❌ (C) replied 意為回覆，影片不能被「回覆」。\n❌ (D) replaced 意為取代、更換，與公布影片的文意不符。\n📚 出處：《Longman Dictionary of Contemporary English》release 詞條；本卷第 42 題圖檔選項",
+   "psg": "A trip to the art museum could have turned into a very costly trip for a 12-year-old boy in Taipei when he lost his balance and put his hand through a painting worth around $1.5 million. The damaged work, “Flowers” by Italian master Paolo Porpora, was part of a Taipei exhibition of artwork by or influenced by Leonardo da Vinci. Porpora was a 41 still life artist who produced baroque-style paintings, often of fruit and flowers. The work was 200cm tall, depicting flowers in a vase. The film 42 by the organizers of the “Face of Leonardo: Images of a Genius” exhibition shows the boy – in shorts, sneakers, a blue T-shirt and holding a drink – walk past the painting, catching his foot and stumbling over. He looks up at the painting, shown later to have a fist-sized gash at the bottom. The boy 43 , looking around at other people in the room. Organizers did not believe that the boy intentionally vandalized the oil painting, saying that it was obvious that the boy did not mean to push it.“All 55 paintings in the venue are 44 pieces and they are very rare and precious,” a post on the exhibition’s Facebook page said. “Once these works are damaged, they are permanently damaged.” Nevertheless, the exhibition organizers decided not to 45 the boy for the damage and said that the painting could be easily restored. This incident, however, made them reconsider displaying valuable paintings in the open."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "sleeps",
+    "freezes",
+    "fails",
+    "scares"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/109010_501_0102_43.webp",
-   "exp": "✅ (B) 男孩撞破畫作後愣住不動、四處張望，freeze 意為「僵住、動彈不得」，最符合後文 looking around at other people 的情境。\n❌ (A) sleeps 意為睡覺，與當場情境不符。\n❌ (C) fails 意為失敗，語意不通且無受詞。\n❌ (D) scares 意為使人害怕，為及物動詞須有受詞，此處應用被動或不及物的 freeze。\n📚 出處：《Longman Dictionary of Contemporary English》freeze 詞條；本卷第 43 題圖檔選項"
+   "exp": "✅ (B) 男孩撞破畫作後愣住不動、四處張望，freeze 意為「僵住、動彈不得」，最符合後文 looking around at other people 的情境。\n❌ (A) sleeps 意為睡覺，與當場情境不符。\n❌ (C) fails 意為失敗，語意不通且無受詞。\n❌ (D) scares 意為使人害怕，為及物動詞須有受詞，此處應用被動或不及物的 freeze。\n📚 出處：《Longman Dictionary of Contemporary English》freeze 詞條；本卷第 43 題圖檔選項",
+   "psg": "A trip to the art museum could have turned into a very costly trip for a 12-year-old boy in Taipei when he lost his balance and put his hand through a painting worth around $1.5 million. The damaged work, “Flowers” by Italian master Paolo Porpora, was part of a Taipei exhibition of artwork by or influenced by Leonardo da Vinci. Porpora was a 41 still life artist who produced baroque-style paintings, often of fruit and flowers. The work was 200cm tall, depicting flowers in a vase. The film 42 by the organizers of the “Face of Leonardo: Images of a Genius” exhibition shows the boy – in shorts, sneakers, a blue T-shirt and holding a drink – walk past the painting, catching his foot and stumbling over. He looks up at the painting, shown later to have a fist-sized gash at the bottom. The boy 43 , looking around at other people in the room. Organizers did not believe that the boy intentionally vandalized the oil painting, saying that it was obvious that the boy did not mean to push it.“All 55 paintings in the venue are 44 pieces and they are very rare and precious,” a post on the exhibition’s Facebook page said. “Once these works are damaged, they are permanently damaged.” Nevertheless, the exhibition organizers decided not to 45 the boy for the damage and said that the painting could be easily restored. This incident, however, made them reconsider displaying valuable paintings in the open."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "authentic",
+    "fake",
+    "unreal",
+    "novel"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/109010_501_0102_44.webp",
-   "exp": "✅ (A) 後文說這些畫作 very rare and precious、一旦損壞就永久損壞，可知展場 55 幅畫都是「真跡」，authentic 意為真正的、真品的。\n❌ (B) fake 意為假的、贗品，與珍貴稀有的敘述矛盾。\n❌ (C) unreal 意為不真實的、虛幻的，通常不用來指藝術品的真偽。\n❌ (D) novel 作形容詞意為新奇的，與真跡無關。\n📚 出處：《Longman Dictionary of Contemporary English》authentic 詞條；本卷第 44 題圖檔選項"
+   "exp": "✅ (A) 後文說這些畫作 very rare and precious、一旦損壞就永久損壞，可知展場 55 幅畫都是「真跡」，authentic 意為真正的、真品的。\n❌ (B) fake 意為假的、贗品，與珍貴稀有的敘述矛盾。\n❌ (C) unreal 意為不真實的、虛幻的，通常不用來指藝術品的真偽。\n❌ (D) novel 作形容詞意為新奇的，與真跡無關。\n📚 出處：《Longman Dictionary of Contemporary English》authentic 詞條；本卷第 44 題圖檔選項",
+   "psg": "A trip to the art museum could have turned into a very costly trip for a 12-year-old boy in Taipei when he lost his balance and put his hand through a painting worth around $1.5 million. The damaged work, “Flowers” by Italian master Paolo Porpora, was part of a Taipei exhibition of artwork by or influenced by Leonardo da Vinci. Porpora was a 41 still life artist who produced baroque-style paintings, often of fruit and flowers. The work was 200cm tall, depicting flowers in a vase. The film 42 by the organizers of the “Face of Leonardo: Images of a Genius” exhibition shows the boy – in shorts, sneakers, a blue T-shirt and holding a drink – walk past the painting, catching his foot and stumbling over. He looks up at the painting, shown later to have a fist-sized gash at the bottom. The boy 43 , looking around at other people in the room. Organizers did not believe that the boy intentionally vandalized the oil painting, saying that it was obvious that the boy did not mean to push it.“All 55 paintings in the venue are 44 pieces and they are very rare and precious,” a post on the exhibition’s Facebook page said. “Once these works are damaged, they are permanently damaged.” Nevertheless, the exhibition organizers decided not to 45 the boy for the damage and said that the painting could be easily restored. This incident, however, made them reconsider displaying valuable paintings in the open."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "chase",
+    "choose",
+    "change",
+    "charge"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/109010_501_0102_45.webp",
-   "exp": "✅ (D) charge sb. for sth. 意為向某人索取（費用）；主辦單位決定不向男孩求償畫作損害，符合後文說畫作可以修復的語境。\n❌ (A) chase 意為追逐、追捕，與賠償無關。\n❌ (B) choose 意為選擇，語意不通。\n❌ (C) change 意為改變，change the boy for the damage 不成句意。\n📚 出處：《Longman Dictionary of Contemporary English》charge 詞條；本卷第 45 題圖檔選項"
+   "exp": "✅ (D) charge sb. for sth. 意為向某人索取（費用）；主辦單位決定不向男孩求償畫作損害，符合後文說畫作可以修復的語境。\n❌ (A) chase 意為追逐、追捕，與賠償無關。\n❌ (B) choose 意為選擇，語意不通。\n❌ (C) change 意為改變，change the boy for the damage 不成句意。\n📚 出處：《Longman Dictionary of Contemporary English》charge 詞條；本卷第 45 題圖檔選項",
+   "psg": "A trip to the art museum could have turned into a very costly trip for a 12-year-old boy in Taipei when he lost his balance and put his hand through a painting worth around $1.5 million. The damaged work, “Flowers” by Italian master Paolo Porpora, was part of a Taipei exhibition of artwork by or influenced by Leonardo da Vinci. Porpora was a 41 still life artist who produced baroque-style paintings, often of fruit and flowers. The work was 200cm tall, depicting flowers in a vase. The film 42 by the organizers of the “Face of Leonardo: Images of a Genius” exhibition shows the boy – in shorts, sneakers, a blue T-shirt and holding a drink – walk past the painting, catching his foot and stumbling over. He looks up at the painting, shown later to have a fist-sized gash at the bottom. The boy 43 , looking around at other people in the room. Organizers did not believe that the boy intentionally vandalized the oil painting, saying that it was obvious that the boy did not mean to push it.“All 55 paintings in the venue are 44 pieces and they are very rare and precious,” a post on the exhibition’s Facebook page said. “Once these works are damaged, they are permanently damaged.” Nevertheless, the exhibition organizers decided not to 45 the boy for the damage and said that the painting could be easily restored. This incident, however, made them reconsider displaying valuable paintings in the open."
   },
   {
    "n": 46,

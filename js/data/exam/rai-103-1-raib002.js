@@ -486,7 +486,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raib002'] = {
     "company",
     "comfort",
     "condition",
-    "competition請回答第 35 題至第 38 題：Vincent Van Gogh, one of the three great Post Impressionists, is regarded as the greatest Dutch painter after"
+    "competition"
    ],
    "a": 0,
    "exp": "✅ (A) 「keep someone company」意為「陪伴某人」。弟弟害怕獨處，所以女孩決定留下來陪他。\n❌ (B) 「comfort」指安慰。表示安慰弟弟可說「comfort him」，不能填入此處表示陪伴。\n❌ (C) 「condition」指狀況或條件，無法搭配成陪伴某人的意思。\n❌ (D) 「competition」指競爭或比賽，與弟弟害怕獨處無關。\n📚 出處：英語固定搭配「keep someone company」"
@@ -502,7 +502,8 @@ window.APP_EXAM_PAPERS['rai-103-1-raib002'] = {
     "Laughed at by one’s peers.",
     "Robbed by some bad guys."
    ],
-   "a": 0
+   "a": 0,
+   "psg": "Vincent Van Gogh, one of the three great Post Impressionists, is regarded as the greatest Dutch painter after Rembrandt. During his short ten-year painting career, he produced more than 800 oil paintings and 700 drawings, but he sold only one of them in his lifetime. At the early age of sixteen, Van Gogh started to learn art dealing and had worked in the Hague, London, and Paris until 1876. Disliking art dealing, Van Gogh began to isolate himself and became a minister. But in 1880, he was dismissed by his superiors and became poor. Then he began to draw. He understood the limitations of learning by himself, so he went to Brussels to study drawing. In 1881, he went to the Hague and produced his first masterpiece, The Potato Eaters, in 1885. He then attended an art school in Belgium. Inspired by the paintings of Peter Paul Rubens at the school, he was soon off to Paris, where he met Gauguin and found Impressionists like Camille Pissarro. Van Gogh established his personal style of painting during his two years’ stay in Paris. Tired of city life, Van Gogh left Paris and rented a house in Arles in the south of France. Gauguin joined him later in October, but in a quarrel on Christmas Eve, Van Gogh cut off part of his own left ear. He was then kept in a psychiatric hospital for one year. Then, he moved to the home of a physician-artist. But two months later, on July 27, 1890, he shot himself and died."
   },
   {
    "n": 36,
@@ -515,7 +516,8 @@ window.APP_EXAM_PAPERS['rai-103-1-raib002'] = {
     "Because the busy city life exhausted his mind and body.",
     "Because he knew very well that he was going to die."
    ],
-   "a": 1
+   "a": 1,
+   "psg": "Vincent Van Gogh, one of the three great Post Impressionists, is regarded as the greatest Dutch painter after Rembrandt. During his short ten-year painting career, he produced more than 800 oil paintings and 700 drawings, but he sold only one of them in his lifetime. At the early age of sixteen, Van Gogh started to learn art dealing and had worked in the Hague, London, and Paris until 1876. Disliking art dealing, Van Gogh began to isolate himself and became a minister. But in 1880, he was dismissed by his superiors and became poor. Then he began to draw. He understood the limitations of learning by himself, so he went to Brussels to study drawing. In 1881, he went to the Hague and produced his first masterpiece, The Potato Eaters, in 1885. He then attended an art school in Belgium. Inspired by the paintings of Peter Paul Rubens at the school, he was soon off to Paris, where he met Gauguin and found Impressionists like Camille Pissarro. Van Gogh established his personal style of painting during his two years’ stay in Paris. Tired of city life, Van Gogh left Paris and rented a house in Arles in the south of France. Gauguin joined him later in October, but in a quarrel on Christmas Eve, Van Gogh cut off part of his own left ear. He was then kept in a psychiatric hospital for one year. Then, he moved to the home of a physician-artist. But two months later, on July 27, 1890, he shot himself and died."
   },
   {
    "n": 37,
@@ -528,7 +530,8 @@ window.APP_EXAM_PAPERS['rai-103-1-raib002'] = {
     "Van Gogh created his personal style of painting when he was very young.",
     "When it comes to art dealing, Van Gogh was a professional."
    ],
-   "a": 0
+   "a": 0,
+   "psg": "Vincent Van Gogh, one of the three great Post Impressionists, is regarded as the greatest Dutch painter after Rembrandt. During his short ten-year painting career, he produced more than 800 oil paintings and 700 drawings, but he sold only one of them in his lifetime. At the early age of sixteen, Van Gogh started to learn art dealing and had worked in the Hague, London, and Paris until 1876. Disliking art dealing, Van Gogh began to isolate himself and became a minister. But in 1880, he was dismissed by his superiors and became poor. Then he began to draw. He understood the limitations of learning by himself, so he went to Brussels to study drawing. In 1881, he went to the Hague and produced his first masterpiece, The Potato Eaters, in 1885. He then attended an art school in Belgium. Inspired by the paintings of Peter Paul Rubens at the school, he was soon off to Paris, where he met Gauguin and found Impressionists like Camille Pissarro. Van Gogh established his personal style of painting during his two years’ stay in Paris. Tired of city life, Van Gogh left Paris and rented a house in Arles in the south of France. Gauguin joined him later in October, but in a quarrel on Christmas Eve, Van Gogh cut off part of his own left ear. He was then kept in a psychiatric hospital for one year. Then, he moved to the home of a physician-artist. But two months later, on July 27, 1890, he shot himself and died."
   },
   {
    "n": 38,
@@ -539,118 +542,112 @@ window.APP_EXAM_PAPERS['rai-103-1-raib002'] = {
     "Van Gogh had become very popular before he died.",
     "Post Impressionists had the tendency of going insane.",
     "At Van Gogh’s time, Paris was the best place in the world to study drawing.",
-    "The life of Van Gogh was full of misfortune and tragedy.請回答第 39 題至第 41 題：Helicopter parents are a new breed, a never-before seen group of overly involved, overly anxious parents. They 39"
+    "The life of Van Gogh was full of misfortune and tragedy."
    ],
-   "a": 3
+   "a": 3,
+   "psg": "Vincent Van Gogh, one of the three great Post Impressionists, is regarded as the greatest Dutch painter after Rembrandt. During his short ten-year painting career, he produced more than 800 oil paintings and 700 drawings, but he sold only one of them in his lifetime. At the early age of sixteen, Van Gogh started to learn art dealing and had worked in the Hague, London, and Paris until 1876. Disliking art dealing, Van Gogh began to isolate himself and became a minister. But in 1880, he was dismissed by his superiors and became poor. Then he began to draw. He understood the limitations of learning by himself, so he went to Brussels to study drawing. In 1881, he went to the Hague and produced his first masterpiece, The Potato Eaters, in 1885. He then attended an art school in Belgium. Inspired by the paintings of Peter Paul Rubens at the school, he was soon off to Paris, where he met Gauguin and found Impressionists like Camille Pissarro. Van Gogh established his personal style of painting during his two years’ stay in Paris. Tired of city life, Van Gogh left Paris and rented a house in Arles in the south of France. Gauguin joined him later in October, but in a quarrel on Christmas Eve, Van Gogh cut off part of his own left ear. He was then kept in a psychiatric hospital for one year. Then, he moved to the home of a physician-artist. But two months later, on July 27, 1890, he shot himself and died."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "crumble",
+    "hover",
+    "plunge",
+    "wrestle"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/103070_801_0204_39.webp"
+   "psg": "Helicopter parents are a new breed, a never-before seen group of overly involved, overly anxious parents. They 39 like helicopters over their children, monitoring their every move. Taiwan is home to three million children between the ages of five and fourteen, and over one million preschoolers and high school students. Their parents 40 an estimated population of six million, which averages 1.5 children per couple. Born mostly between 1961 and 1976, these six million parents went through compulsory education or college around the time when martial law was lifted, and were trained to see educational achievement as the 41 for all success. For them, going to the top school means getting the top job."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "make up",
+    "turn down",
+    "bring up",
+    "put down"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/103070_801_0204_40.webp"
+   "psg": "Helicopter parents are a new breed, a never-before seen group of overly involved, overly anxious parents. They 39 like helicopters over their children, monitoring their every move. Taiwan is home to three million children between the ages of five and fourteen, and over one million preschoolers and high school students. Their parents 40 an estimated population of six million, which averages 1.5 children per couple. Born mostly between 1961 and 1976, these six million parents went through compulsory education or college around the time when martial law was lifted, and were trained to see educational achievement as the 41 for all success. For them, going to the top school means getting the top job."
   },
   {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "A. basis ＿＿＿ B.demonstration ＿＿＿ C.outcome ＿＿＿ D.pride請回答第 42 題至第 45 題：In America, most people use a firm handshake, accompanied by direct eye contact, as the standard 42 .",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "basis",
+    "demonstration",
+    "outcome",
+    "pride"
    ],
-   "needfig": true,
-   "fig": "img/q/103070_801_0204_41.webp",
-   "a": 0
+   "a": 0,
+   "psg": "Helicopter parents are a new breed, a never-before seen group of overly involved, overly anxious parents. They 39 like helicopters over their children, monitoring their every move. Taiwan is home to three million children between the ages of five and fourteen, and over one million preschoolers and high school students. Their parents 40 an estimated population of six million, which averages 1.5 children per couple. Born mostly between 1961 and 1976, these six million parents went through compulsory education or college around the time when martial law was lifted, and were trained to see educational achievement as the 41 for all success. For them, going to the top school means getting the top job."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "behavior",
+    "living",
+    "policy",
+    "greeting"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/103070_801_0204_42.webp",
-   "exp": "✅ (D) 「greeting」指問候。握手並直視對方，是文中描述的標準見面問候方式，後文的擁抱、親吻臉頰也是同類例子。\n❌ (A) 「behavior」泛指行為，無法精確點出這些動作的社交用途。\n❌ (B) 「living」指生活或生計，與見面時的動作無關。\n❌ (C) 「policy」指政策或方針，文中描述的是社交習慣。\n📚 出處：英語克漏字「依同段例子判斷名詞詞義」"
+   "exp": "✅ (D) 「greeting」指問候。握手並直視對方，是文中描述的標準見面問候方式，後文的擁抱、親吻臉頰也是同類例子。\n❌ (A) 「behavior」泛指行為，無法精確點出這些動作的社交用途。\n❌ (B) 「living」指生活或生計，與見面時的動作無關。\n❌ (C) 「policy」指政策或方針，文中描述的是社交習慣。\n📚 出處：英語克漏字「依同段例子判斷名詞詞義」",
+   "psg": "In America, most people use a firm handshake, accompanied by direct eye contact, as the standard 42 . Occasionally, among very good friends, women may briefly hug other women, and men may quickly kiss the cheek of a woman. Males rarely hug one another, however. Occasionally, men may shake hands with the left hand 43 covering the handshake or lightly gripping the forearm. This shows greater warmth and friendship. Many people in the United States tend to stand just about one arm’s 44 away from each other while talking or standing in public. This is called “the comfort zone.” Many American women still enjoy having men open doors for them, help them get seated, and give up their seats in public transportation. 45 increasing emphasis on equality between the sexes, however, there are some women who object to this type of behavior."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "either",
+    "whether",
+    "neither",
+    "rather"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/103070_801_0204_43.webp",
-   "exp": "✅ (A) 「either … or …」列出兩種可能的動作：左手覆在相握的手上，或輕握對方前臂。兩端都是平行的分詞片語。\n❌ (B) 「whether … or …」用來引出「是否」等不確定事項，此處是在列舉實際做法。\n❌ (C) 「neither」通常與「nor」呼應，意思是兩者皆非。\n❌ (D) 「rather」表示取捨時通常搭配「than」，不能與此處的「or」構成該句型。\n📚 出處：英語對等連接詞「either … or …」與平行結構"
+   "exp": "✅ (A) 「either … or …」列出兩種可能的動作：左手覆在相握的手上，或輕握對方前臂。兩端都是平行的分詞片語。\n❌ (B) 「whether … or …」用來引出「是否」等不確定事項，此處是在列舉實際做法。\n❌ (C) 「neither」通常與「nor」呼應，意思是兩者皆非。\n❌ (D) 「rather」表示取捨時通常搭配「than」，不能與此處的「or」構成該句型。\n📚 出處：英語對等連接詞「either … or …」與平行結構",
+   "psg": "In America, most people use a firm handshake, accompanied by direct eye contact, as the standard 42 . Occasionally, among very good friends, women may briefly hug other women, and men may quickly kiss the cheek of a woman. Males rarely hug one another, however. Occasionally, men may shake hands with the left hand 43 covering the handshake or lightly gripping the forearm. This shows greater warmth and friendship. Many people in the United States tend to stand just about one arm’s 44 away from each other while talking or standing in public. This is called “the comfort zone.” Many American women still enjoy having men open doors for them, help them get seated, and give up their seats in public transportation. 45 increasing emphasis on equality between the sexes, however, there are some women who object to this type of behavior."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "width",
+    "length",
+    "range",
+    "distance"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/103070_801_0204_44.webp",
-   "exp": "✅ (B) 「one arm’s length away」表示「相隔約一臂之長」。本文用手臂的長度說明交談時保持的距離。\n❌ (A) 「width」是寬度，指手臂的粗細方向，不符合文意。\n❌ (C) 「range」指範圍，無法構成表示一臂之隔的慣用語。\n❌ (D) 「distance」雖指距離，但以手臂作為量尺時，慣用的搭配是「arm’s length」。\n📚 出處：英語距離用語「an arm’s length」"
+   "exp": "✅ (B) 「one arm’s length away」表示「相隔約一臂之長」。本文用手臂的長度說明交談時保持的距離。\n❌ (A) 「width」是寬度，指手臂的粗細方向，不符合文意。\n❌ (C) 「range」指範圍，無法構成表示一臂之隔的慣用語。\n❌ (D) 「distance」雖指距離，但以手臂作為量尺時，慣用的搭配是「arm’s length」。\n📚 出處：英語距離用語「an arm’s length」",
+   "psg": "In America, most people use a firm handshake, accompanied by direct eye contact, as the standard 42 . Occasionally, among very good friends, women may briefly hug other women, and men may quickly kiss the cheek of a woman. Males rarely hug one another, however. Occasionally, men may shake hands with the left hand 43 covering the handshake or lightly gripping the forearm. This shows greater warmth and friendship. Many people in the United States tend to stand just about one arm’s 44 away from each other while talking or standing in public. This is called “the comfort zone.” Many American women still enjoy having men open doors for them, help them get seated, and give up their seats in public transportation. 45 increasing emphasis on equality between the sexes, however, there are some women who object to this type of behavior."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "A. While ＿＿＿ B. Because ＿＿＿ C. With ＿＿＿ D. By請回答第 46 題至第 50 題：I think that being adopted is a lot like being left-handed. You just don’t notice it unless someone else points it out. I",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "While",
+    "Because",
+    "With",
+    "By"
    ],
-   "needfig": true,
-   "fig": "img/q/103070_801_0204_45.webp",
    "a": 2,
-   "exp": "✅ (C) 「With increasing emphasis on equality」意為「隨著人們日益重視平等」。「with」接名詞片語，交代部分女性反對這類舉動的背景。\n❌ (A) 「while」可引導時間或讓步子句，此處的名詞片語缺少子句所需的謂語。\n❌ (B) 「because」須接子句。若要直接接表示原因的名詞片語，應用「because of」。\n❌ (D) 「by」表示藉由某種方式，此處語意需要的是伴隨的社會背景。\n📚 出處：英語介系詞「with＋名詞片語」表示伴隨背景"
+   "exp": "✅ (C) 「With increasing emphasis on equality」意為「隨著人們日益重視平等」。「with」接名詞片語，交代部分女性反對這類舉動的背景。\n❌ (A) 「while」可引導時間或讓步子句，此處的名詞片語缺少子句所需的謂語。\n❌ (B) 「because」須接子句。若要直接接表示原因的名詞片語，應用「because of」。\n❌ (D) 「by」表示藉由某種方式，此處語意需要的是伴隨的社會背景。\n📚 出處：英語介系詞「with＋名詞片語」表示伴隨背景",
+   "psg": "In America, most people use a firm handshake, accompanied by direct eye contact, as the standard 42 . Occasionally, among very good friends, women may briefly hug other women, and men may quickly kiss the cheek of a woman. Males rarely hug one another, however. Occasionally, men may shake hands with the left hand 43 covering the handshake or lightly gripping the forearm. This shows greater warmth and friendship. Many people in the United States tend to stand just about one arm’s 44 away from each other while talking or standing in public. This is called “the comfort zone.” Many American women still enjoy having men open doors for them, help them get seated, and give up their seats in public transportation. 45 increasing emphasis on equality between the sexes, however, there are some women who object to this type of behavior."
   },
   {
    "n": 46,
@@ -664,7 +661,8 @@ window.APP_EXAM_PAPERS['rai-103-1-raib002'] = {
     "She felt insulted when people commented on her family."
    ],
    "a": 2,
-   "exp": "✅ (C) 作者出生在韓國，兄弟傑森出生在美國密西根州，兩人被同一對父母收養。作者在這個家庭中長大，也逐漸認識自己的韓國文化背景。\n❌ (A) 左撇子是作者用來比喻被收養的感受，文中未說她慣用左手。\n❌ (B) 她自述個性並不特別害羞或孤僻，還會幽默回應別人。\n❌ (D) 她明說別人詢問家庭背景時，自己並未真的感到受冒犯。\n📚 出處：英語閱讀「辨別比喻與作者明示的事實」"
+   "exp": "✅ (C) 作者出生在韓國，兄弟傑森出生在美國密西根州，兩人被同一對父母收養。作者在這個家庭中長大，也逐漸認識自己的韓國文化背景。\n❌ (A) 左撇子是作者用來比喻被收養的感受，文中未說她慣用左手。\n❌ (B) 她自述個性並不特別害羞或孤僻，還會幽默回應別人。\n❌ (D) 她明說別人詢問家庭背景時，自己並未真的感到受冒犯。\n📚 出處：英語閱讀「辨別比喻與作者明示的事實」",
+   "psg": "I think that being adopted is a lot like being left-handed. You just don’t notice it unless someone else points it out. I was constantly hearing the comment, “Jason’s not really your brother, is he?” Not being the particularly shy and reclusive type, I would oftentimes meet a comment like that with raised eyebrows, and a “No, Jason comes from Mars, and I was born right here on the planet Earth.” My brother, Jason, and I were both adopted. Jason was born in Michigan and I, in Korea. Together with my parents we made a family. I can’t say that I am really offended when people see our family together and inquire about it. Education has done a lot to promote the idea that families are made in many ways. Still, there are times when I wish that it were not so obvious that we are different. It wasn’t until I was in my teens that I started to realize that I came from another country, another culture, and that given different circumstances, my life would be completely different. I felt different for the first time. I felt unsure about who I was and had a hard time resolving that. At first I denied my heritage; I wanted to be like everyone else. Fortunately for me, I have the most wonderful parents in the world! They stood by me and when I finally was ready to explore my feelings and needs, they were there to guide and share with me. From one extreme, I went to the other, and immersed myself in learning about my Korean heritage and the history of my birth-country. Slowly I moved towards the middle ground, and am now happily at peace with who I am. I want to say, however, that having a supportive and loving family was essential in reaching the place that I now am."
   },
   {
    "n": 47,
@@ -678,7 +676,8 @@ window.APP_EXAM_PAPERS['rai-103-1-raib002'] = {
     "Because Jason comes from Mars and she was born on Earth."
    ],
    "a": 0,
-   "exp": "✅ (A) 作者提到，別人看見一家人在一起便詢問兩人的關係，她也希望家人間的差異別那麼明顯。由此可推知，兩人外表有明顯差異。\n❌ (B) 文章未提兩人興趣不同，也沒有旁人觀察其興趣的情節。\n❌ (C) 文中描述了作者的個性，沒有比較她與傑森的性格。\n❌ (D) 傑森來自火星是作者回應旁人的玩笑，文中已交代他出生於密西根州。\n📚 出處：英語閱讀「根據敘事線索推論原因、辨識幽默語氣」"
+   "exp": "✅ (A) 作者提到，別人看見一家人在一起便詢問兩人的關係，她也希望家人間的差異別那麼明顯。由此可推知，兩人外表有明顯差異。\n❌ (B) 文章未提兩人興趣不同，也沒有旁人觀察其興趣的情節。\n❌ (C) 文中描述了作者的個性，沒有比較她與傑森的性格。\n❌ (D) 傑森來自火星是作者回應旁人的玩笑，文中已交代他出生於密西根州。\n📚 出處：英語閱讀「根據敘事線索推論原因、辨識幽默語氣」",
+   "psg": "I think that being adopted is a lot like being left-handed. You just don’t notice it unless someone else points it out. I was constantly hearing the comment, “Jason’s not really your brother, is he?” Not being the particularly shy and reclusive type, I would oftentimes meet a comment like that with raised eyebrows, and a “No, Jason comes from Mars, and I was born right here on the planet Earth.” My brother, Jason, and I were both adopted. Jason was born in Michigan and I, in Korea. Together with my parents we made a family. I can’t say that I am really offended when people see our family together and inquire about it. Education has done a lot to promote the idea that families are made in many ways. Still, there are times when I wish that it were not so obvious that we are different. It wasn’t until I was in my teens that I started to realize that I came from another country, another culture, and that given different circumstances, my life would be completely different. I felt different for the first time. I felt unsure about who I was and had a hard time resolving that. At first I denied my heritage; I wanted to be like everyone else. Fortunately for me, I have the most wonderful parents in the world! They stood by me and when I finally was ready to explore my feelings and needs, they were there to guide and share with me. From one extreme, I went to the other, and immersed myself in learning about my Korean heritage and the history of my birth-country. Slowly I moved towards the middle ground, and am now happily at peace with who I am. I want to say, however, that having a supportive and loving family was essential in reaching the place that I now am."
   },
   {
    "n": 48,
@@ -692,7 +691,8 @@ window.APP_EXAM_PAPERS['rai-103-1-raib002'] = {
     "She had difficulty facing the reality."
    ],
    "a": 3,
-   "exp": "✅ (D) 作者剛意識到自己的出身時，對身分感到困惑，起初甚至否認自己的文化根源，可見她一時難以面對這件事。\n❌ (A) 她明說自己第一次感到與別人不同，並未表示當時覺得自己很特別。\n❌ (B) 她後來學習韓國歷史，文中沒有說她當時想回韓國。\n❌ (C) 接納自己是經歷探索後的結果，並非最初反應。\n📚 出處：英語閱讀「依時間順序辨識人物的情緒變化」"
+   "exp": "✅ (D) 作者剛意識到自己的出身時，對身分感到困惑，起初甚至否認自己的文化根源，可見她一時難以面對這件事。\n❌ (A) 她明說自己第一次感到與別人不同，並未表示當時覺得自己很特別。\n❌ (B) 她後來學習韓國歷史，文中沒有說她當時想回韓國。\n❌ (C) 接納自己是經歷探索後的結果，並非最初反應。\n📚 出處：英語閱讀「依時間順序辨識人物的情緒變化」",
+   "psg": "I think that being adopted is a lot like being left-handed. You just don’t notice it unless someone else points it out. I was constantly hearing the comment, “Jason’s not really your brother, is he?” Not being the particularly shy and reclusive type, I would oftentimes meet a comment like that with raised eyebrows, and a “No, Jason comes from Mars, and I was born right here on the planet Earth.” My brother, Jason, and I were both adopted. Jason was born in Michigan and I, in Korea. Together with my parents we made a family. I can’t say that I am really offended when people see our family together and inquire about it. Education has done a lot to promote the idea that families are made in many ways. Still, there are times when I wish that it were not so obvious that we are different. It wasn’t until I was in my teens that I started to realize that I came from another country, another culture, and that given different circumstances, my life would be completely different. I felt different for the first time. I felt unsure about who I was and had a hard time resolving that. At first I denied my heritage; I wanted to be like everyone else. Fortunately for me, I have the most wonderful parents in the world! They stood by me and when I finally was ready to explore my feelings and needs, they were there to guide and share with me. From one extreme, I went to the other, and immersed myself in learning about my Korean heritage and the history of my birth-country. Slowly I moved towards the middle ground, and am now happily at peace with who I am. I want to say, however, that having a supportive and loving family was essential in reaching the place that I now am."
   },
   {
    "n": 49,
@@ -706,7 +706,8 @@ window.APP_EXAM_PAPERS['rai-103-1-raib002'] = {
     "Embarrassed."
    ],
    "a": 2,
-   "exp": "✅ (C) 作者用「at peace with who I am」形容現在的自己，表示她已接納自己的身分，心情平靜。\n❌ (A) 「unsure」是不確定，描述她青少年時期的困惑。\n❌ (B) 「angry」是生氣，文末談到的是接納自己與感謝家人。\n❌ (D) 「embarrassed」是尷尬，與她目前坦然看待自身背景的態度不符。\n📚 出處：英語閱讀「依時間標記與關鍵詞判讀作者態度」"
+   "exp": "✅ (C) 作者用「at peace with who I am」形容現在的自己，表示她已接納自己的身分，心情平靜。\n❌ (A) 「unsure」是不確定，描述她青少年時期的困惑。\n❌ (B) 「angry」是生氣，文末談到的是接納自己與感謝家人。\n❌ (D) 「embarrassed」是尷尬，與她目前坦然看待自身背景的態度不符。\n📚 出處：英語閱讀「依時間標記與關鍵詞判讀作者態度」",
+   "psg": "I think that being adopted is a lot like being left-handed. You just don’t notice it unless someone else points it out. I was constantly hearing the comment, “Jason’s not really your brother, is he?” Not being the particularly shy and reclusive type, I would oftentimes meet a comment like that with raised eyebrows, and a “No, Jason comes from Mars, and I was born right here on the planet Earth.” My brother, Jason, and I were both adopted. Jason was born in Michigan and I, in Korea. Together with my parents we made a family. I can’t say that I am really offended when people see our family together and inquire about it. Education has done a lot to promote the idea that families are made in many ways. Still, there are times when I wish that it were not so obvious that we are different. It wasn’t until I was in my teens that I started to realize that I came from another country, another culture, and that given different circumstances, my life would be completely different. I felt different for the first time. I felt unsure about who I was and had a hard time resolving that. At first I denied my heritage; I wanted to be like everyone else. Fortunately for me, I have the most wonderful parents in the world! They stood by me and when I finally was ready to explore my feelings and needs, they were there to guide and share with me. From one extreme, I went to the other, and immersed myself in learning about my Korean heritage and the history of my birth-country. Slowly I moved towards the middle ground, and am now happily at peace with who I am. I want to say, however, that having a supportive and loving family was essential in reaching the place that I now am."
   },
   {
    "n": 50,
@@ -720,7 +721,8 @@ window.APP_EXAM_PAPERS['rai-103-1-raib002'] = {
     "The author is ashamed of her family background."
    ],
    "a": 0,
-   "exp": "✅ (A) 父母在作者困惑時支持她，等她準備好時又陪她探索。她在結尾說家人的支持不可或缺，可見父母對她接納自己的身分至關重要。\n❌ (B) 她起初否認自己的文化根源，並非一直都想深入了解韓國文化。\n❌ (C) 文中肯定家庭可以有多種組成方式，沒有反對跨文化收養的立場。\n❌ (D) 她目前已坦然接受自己的背景，文末也表達了對家人的感激。\n📚 出處：英語閱讀「結合人物經歷與結尾評語推論主旨」"
+   "exp": "✅ (A) 父母在作者困惑時支持她，等她準備好時又陪她探索。她在結尾說家人的支持不可或缺，可見父母對她接納自己的身分至關重要。\n❌ (B) 她起初否認自己的文化根源，並非一直都想深入了解韓國文化。\n❌ (C) 文中肯定家庭可以有多種組成方式，沒有反對跨文化收養的立場。\n❌ (D) 她目前已坦然接受自己的背景，文末也表達了對家人的感激。\n📚 出處：英語閱讀「結合人物經歷與結尾評語推論主旨」",
+   "psg": "I think that being adopted is a lot like being left-handed. You just don’t notice it unless someone else points it out. I was constantly hearing the comment, “Jason’s not really your brother, is he?” Not being the particularly shy and reclusive type, I would oftentimes meet a comment like that with raised eyebrows, and a “No, Jason comes from Mars, and I was born right here on the planet Earth.” My brother, Jason, and I were both adopted. Jason was born in Michigan and I, in Korea. Together with my parents we made a family. I can’t say that I am really offended when people see our family together and inquire about it. Education has done a lot to promote the idea that families are made in many ways. Still, there are times when I wish that it were not so obvious that we are different. It wasn’t until I was in my teens that I started to realize that I came from another country, another culture, and that given different circumstances, my life would be completely different. I felt different for the first time. I felt unsure about who I was and had a hard time resolving that. At first I denied my heritage; I wanted to be like everyone else. Fortunately for me, I have the most wonderful parents in the world! They stood by me and when I finally was ready to explore my feelings and needs, they were there to guide and share with me. From one extreme, I went to the other, and immersed myself in learning about my Korean heritage and the history of my birth-country. Slowly I moved towards the middle ground, and am now happily at peace with who I am. I want to say, however, that having a supportive and loving family was essential in reaching the place that I now am."
   }
  ]
 };

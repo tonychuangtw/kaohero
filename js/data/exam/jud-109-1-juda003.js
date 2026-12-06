@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['jud-109-1-juda003'] = {
     "numb",
     "cautious",
     "distressed",
-    "sympathetic請回答下列第21題至第25題Humans are a fundamentally social species. They are unable to reproduce and 21 to reproductive age"
+    "sympathetic"
    ],
    "a": 2,
    "exp": "✅ (C) distressed 意為「苦惱的、痛苦的」，人們對留在母國感到苦惱，才可能尋求協助移居更好的地方，因果相符。\n❌ (A) numb 是「麻木的」，麻木無感較不會促使人積極求助移居。\n❌ (B) cautious 是「謹慎的」，對留在母國謹慎無法解釋想移居的動機。\n❌ (D) sympathetic 是「同情的」，「對留在母國感到同情」語意不通。\n📚 出處：英文字彙—形容詞辨析（distressed 苦惱的）"
@@ -299,157 +299,147 @@ window.APP_EXAM_PAPERS['jud-109-1-juda003'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 21 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "surpass",
+    "survive",
+    "surge",
+    "suspend"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/109130_401_0203_21.webp",
-   "exp": "✅ (B) survive 意為「存活」，survive to reproductive age 指「存活到生育年齡」；句意為人類若缺乏群體便無法繁衍，也無法存活到可生育的年紀。\n❌ (A) surpass 是「超越」，「超越到生育年齡」不能接 to 片語，語意不通。\n❌ (C) surge 是「激增、湧起」，不能描述個體活到某年齡。\n❌ (D) suspend 是「暫停、懸掛」，與成長存活無關。\n📚 出處：英文克漏字—動詞辨析（survive to 存活到某階段）"
+   "exp": "✅ (B) survive 意為「存活」，survive to reproductive age 指「存活到生育年齡」；句意為人類若缺乏群體便無法繁衍，也無法存活到可生育的年紀。\n❌ (A) surpass 是「超越」，「超越到生育年齡」不能接 to 片語，語意不通。\n❌ (C) surge 是「激增、湧起」，不能描述個體活到某年齡。\n❌ (D) suspend 是「暫停、懸掛」，與成長存活無關。\n📚 出處：英文克漏字—動詞辨析（survive to 存活到某階段）",
+   "psg": "Humans are a fundamentally social species. They are unable to reproduce and 21 to reproductive age without a group. They lack natural 22 such as slashing canines, bodily armor, or fleetness of foot; they have an extended infancy 23 by years of further development before they reach reproductive maturity. Many of the evolved characteristics that have 24 humans to adapt to a wide range of physical environments, such as tool making and feeding on both animals and plants, and create dependence on collective knowledge and cooperative information sharing 25 individuals and between generations. Humans are, indeed, an obligately interdependent species."
   },
   {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 22 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "defenses",
+    "offenses",
+    "licenses",
+    "disasters"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/109130_401_0203_22.webp"
+   "psg": "Humans are a fundamentally social species. They are unable to reproduce and 21 to reproductive age without a group. They lack natural 22 such as slashing canines, bodily armor, or fleetness of foot; they have an extended infancy 23 by years of further development before they reach reproductive maturity. Many of the evolved characteristics that have 24 humans to adapt to a wide range of physical environments, such as tool making and feeding on both animals and plants, and create dependence on collective knowledge and cooperative information sharing 25 individuals and between generations. Humans are, indeed, an obligately interdependent species."
   },
   {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 23 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "paralyzed",
+    "predicted",
+    "followed",
+    "diagnosed"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/109130_401_0203_23.webp"
+   "psg": "Humans are a fundamentally social species. They are unable to reproduce and 21 to reproductive age without a group. They lack natural 22 such as slashing canines, bodily armor, or fleetness of foot; they have an extended infancy 23 by years of further development before they reach reproductive maturity. Many of the evolved characteristics that have 24 humans to adapt to a wide range of physical environments, such as tool making and feeding on both animals and plants, and create dependence on collective knowledge and cooperative information sharing 25 individuals and between generations. Humans are, indeed, an obligately interdependent species."
   },
   {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 24 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "penetrated",
+    "persuaded",
+    "pertained",
+    "permitted"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/109130_401_0203_24.webp"
+   "psg": "Humans are a fundamentally social species. They are unable to reproduce and 21 to reproductive age without a group. They lack natural 22 such as slashing canines, bodily armor, or fleetness of foot; they have an extended infancy 23 by years of further development before they reach reproductive maturity. Many of the evolved characteristics that have 24 humans to adapt to a wide range of physical environments, such as tool making and feeding on both animals and plants, and create dependence on collective knowledge and cooperative information sharing 25 individuals and between generations. Humans are, indeed, an obligately interdependent species."
   },
   {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "A. among ＿＿＿ B. about ＿＿＿ C. as long as ＿＿＿ D. as well as60140-60340請回答下列第26題至第30題The mass media are a powerful influence on most people. News media and journalism outlets influence",
+   "q": "依短文選出第 25 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "among",
+    "about",
+    "as long as",
+    "as well as"
    ],
-   "needfig": true,
-   "fig": "img/q/109130_401_0203_25.webp",
-   "a": 0
+   "a": 0,
+   "psg": "Humans are a fundamentally social species. They are unable to reproduce and 21 to reproductive age without a group. They lack natural 22 such as slashing canines, bodily armor, or fleetness of foot; they have an extended infancy 23 by years of further development before they reach reproductive maturity. Many of the evolved characteristics that have 24 humans to adapt to a wide range of physical environments, such as tool making and feeding on both animals and plants, and create dependence on collective knowledge and cooperative information sharing 25 individuals and between generations. Humans are, indeed, an obligately interdependent species."
   },
   {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 26 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "faced",
+    "ignored",
+    "taken",
+    "spoken"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/109130_401_0203_26.webp",
-   "exp": "✅ (C) taken；take something lightly 意為「輕忽看待」，not to be taken lightly 指媒體的影響力「不可小覷」。\n❌ (A) faced 是「面對」，face lightly 不是慣用搭配。\n❌ (B) ignored 是「忽視」，ignore 本身已含輕忽之意，「不可被輕輕地忽視」語意矛盾。\n❌ (D) spoken 是「說」，speak lightly 指「輕率地說」，主詞為影響力時語意不通。\n📚 出處：英文克漏字—慣用語（take something lightly 輕忽）"
+   "exp": "✅ (C) taken；take something lightly 意為「輕忽看待」，not to be taken lightly 指媒體的影響力「不可小覷」。\n❌ (A) faced 是「面對」，face lightly 不是慣用搭配。\n❌ (B) ignored 是「忽視」，ignore 本身已含輕忽之意，「不可被輕輕地忽視」語意矛盾。\n❌ (D) spoken 是「說」，speak lightly 指「輕率地說」，主詞為影響力時語意不通。\n📚 出處：英文克漏字—慣用語（take something lightly 輕忽）",
+   "psg": "The mass media are a powerful influence on most people. News media and journalism outlets influence public opinion and democracy itself so their reach and power is not to be 26 lightly. The press has responsibilities to the public interest. Good journalism is good for democracy, but unfortunately the most popular news feeds in most Western countries have 27 poor-quality sensationalism, which is affecting democracy and undermining society. The worst culprit of the last few decades has been the Murdoch empire’s outputs, complete 28 secret political deals that have made and broken entire governments. One of the UK government’s former chief scientific advisers, Sir David King, pointed out that “the threat of terrorism is likely to be far less significant than climate change” but that climate change is too complicated and doesn’t sell well, 29 terrorism “fits the requirements of our news culture perfectly.” The result is a populace that don’t understand the risks facing them. Sensationalism, drama, 30 argumentation and a concentration on frivolity make it hard to appreciate the complexities of the world. The effect is not merely to mislead its readers about the state of the world but to distort the whole political process."
   },
   {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 27 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "dawned on",
+    "degraded into",
+    "delved into",
+    "dwelled on"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/109130_401_0203_27.webp",
-   "exp": "✅ (B) degraded into 意為「淪為、退化成」，熱門新聞淪為低品質的煽情報導，與後文損害民主的負面語意一致。\n❌ (A) dawned on 是「（某人）突然明白」，受詞須為人，不能接煽情主義。\n❌ (C) delved into 是「深入探究」，低品質煽情內容不是探究對象，語意不合。\n❌ (D) dwelled on 是「老是想著、詳述」，無法表達新聞品質淪落的意思。\n📚 出處：英文片語動詞辨析（degrade into 淪為）"
+   "exp": "✅ (B) degraded into 意為「淪為、退化成」，熱門新聞淪為低品質的煽情報導，與後文損害民主的負面語意一致。\n❌ (A) dawned on 是「（某人）突然明白」，受詞須為人，不能接煽情主義。\n❌ (C) delved into 是「深入探究」，低品質煽情內容不是探究對象，語意不合。\n❌ (D) dwelled on 是「老是想著、詳述」，無法表達新聞品質淪落的意思。\n📚 出處：英文片語動詞辨析（degrade into 淪為）",
+   "psg": "The mass media are a powerful influence on most people. News media and journalism outlets influence public opinion and democracy itself so their reach and power is not to be 26 lightly. The press has responsibilities to the public interest. Good journalism is good for democracy, but unfortunately the most popular news feeds in most Western countries have 27 poor-quality sensationalism, which is affecting democracy and undermining society. The worst culprit of the last few decades has been the Murdoch empire’s outputs, complete 28 secret political deals that have made and broken entire governments. One of the UK government’s former chief scientific advisers, Sir David King, pointed out that “the threat of terrorism is likely to be far less significant than climate change” but that climate change is too complicated and doesn’t sell well, 29 terrorism “fits the requirements of our news culture perfectly.” The result is a populace that don’t understand the risks facing them. Sensationalism, drama, 30 argumentation and a concentration on frivolity make it hard to appreciate the complexities of the world. The effect is not merely to mislead its readers about the state of the world but to distort the whole political process."
   },
   {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 28 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "by",
+    "for",
+    "of",
+    "with"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/109130_401_0203_28.webp",
-   "exp": "✅ (D) with；complete with 意為「附帶、連同……一起」，指梅鐸媒體帝國的產出還「附帶」足以扶植或推翻政府的秘密政治交易。\n❌ (A) by 接在 complete 後表示「由……完成」，與後接的秘密交易語意不符。\n❌ (B) for 與 complete 無「附帶」之固定搭配。\n❌ (C) of 與 complete 不構成慣用語。\n📚 出處：英文介系詞—慣用搭配（complete with 附帶、配備）"
+   "exp": "✅ (D) with；complete with 意為「附帶、連同……一起」，指梅鐸媒體帝國的產出還「附帶」足以扶植或推翻政府的秘密政治交易。\n❌ (A) by 接在 complete 後表示「由……完成」，與後接的秘密交易語意不符。\n❌ (B) for 與 complete 無「附帶」之固定搭配。\n❌ (C) of 與 complete 不構成慣用語。\n📚 出處：英文介系詞—慣用搭配（complete with 附帶、配備）",
+   "psg": "The mass media are a powerful influence on most people. News media and journalism outlets influence public opinion and democracy itself so their reach and power is not to be 26 lightly. The press has responsibilities to the public interest. Good journalism is good for democracy, but unfortunately the most popular news feeds in most Western countries have 27 poor-quality sensationalism, which is affecting democracy and undermining society. The worst culprit of the last few decades has been the Murdoch empire’s outputs, complete 28 secret political deals that have made and broken entire governments. One of the UK government’s former chief scientific advisers, Sir David King, pointed out that “the threat of terrorism is likely to be far less significant than climate change” but that climate change is too complicated and doesn’t sell well, 29 terrorism “fits the requirements of our news culture perfectly.” The result is a populace that don’t understand the risks facing them. Sensationalism, drama, 30 argumentation and a concentration on frivolity make it hard to appreciate the complexities of the world. The effect is not merely to mislead its readers about the state of the world but to distort the whole political process."
   },
   {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 29 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "although",
+    "because",
+    "if",
+    "whereas"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/109130_401_0203_29.webp",
-   "exp": "✅ (D) whereas 意為「然而、反之」，用來對比兩件事：氣候變遷太複雜不好賣，「而」恐怖主義完全符合新聞文化需求。\n❌ (A) although 表讓步「雖然」，但前句已有 but，且此處是兩者並列對照而非讓步。\n❌ (B) because 表原因，恐怖主義符合新聞需求並非氣候變遷難賣的原因。\n❌ (C) if 表條件，「如果恐怖主義符合需求」與引述的肯定陳述不符。\n📚 出處：英文文法—對比連接詞（whereas 表對照）"
+   "exp": "✅ (D) whereas 意為「然而、反之」，用來對比兩件事：氣候變遷太複雜不好賣，「而」恐怖主義完全符合新聞文化需求。\n❌ (A) although 表讓步「雖然」，但前句已有 but，且此處是兩者並列對照而非讓步。\n❌ (B) because 表原因，恐怖主義符合新聞需求並非氣候變遷難賣的原因。\n❌ (C) if 表條件，「如果恐怖主義符合需求」與引述的肯定陳述不符。\n📚 出處：英文文法—對比連接詞（whereas 表對照）",
+   "psg": "The mass media are a powerful influence on most people. News media and journalism outlets influence public opinion and democracy itself so their reach and power is not to be 26 lightly. The press has responsibilities to the public interest. Good journalism is good for democracy, but unfortunately the most popular news feeds in most Western countries have 27 poor-quality sensationalism, which is affecting democracy and undermining society. The worst culprit of the last few decades has been the Murdoch empire’s outputs, complete 28 secret political deals that have made and broken entire governments. One of the UK government’s former chief scientific advisers, Sir David King, pointed out that “the threat of terrorism is likely to be far less significant than climate change” but that climate change is too complicated and doesn’t sell well, 29 terrorism “fits the requirements of our news culture perfectly.” The result is a populace that don’t understand the risks facing them. Sensationalism, drama, 30 argumentation and a concentration on frivolity make it hard to appreciate the complexities of the world. The effect is not merely to mislead its readers about the state of the world but to distort the whole political process."
   },
   {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "A. shallow ＿＿＿ B. valid ＿＿＿ C. legal ＿＿＿ D. neutral請回答下列第31題至第35題The Canadian government is hoping to use artificial intelligence (AI) to inform how it mounts legal challenges",
+   "q": "依短文選出第 30 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "shallow",
+    "valid",
+    "legal",
+    "neutral"
    ],
-   "needfig": true,
-   "fig": "img/q/109130_401_0203_30.webp",
    "a": 0,
-   "exp": "✅ (A) shallow 意為「膚淺的」，shallow argumentation 指膚淺的論述，與煽情、戲劇化、聚焦瑣事並列，共同妨礙人們理解世界的複雜性。\n❌ (B) valid 是「有效的、合理的」，屬正面詞，與並列的負面因素不一致。\n❌ (C) legal 是「合法的」，與媒體論述品質的批評無關。\n❌ (D) neutral 是「中立的」，中立的論述不會使人難以理解世界，與文意相反。\n📚 出處：英文克漏字—形容詞辨析（shallow 膚淺的）"
+   "exp": "✅ (A) shallow 意為「膚淺的」，shallow argumentation 指膚淺的論述，與煽情、戲劇化、聚焦瑣事並列，共同妨礙人們理解世界的複雜性。\n❌ (B) valid 是「有效的、合理的」，屬正面詞，與並列的負面因素不一致。\n❌ (C) legal 是「合法的」，與媒體論述品質的批評無關。\n❌ (D) neutral 是「中立的」，中立的論述不會使人難以理解世界，與文意相反。\n📚 出處：英文克漏字—形容詞辨析（shallow 膚淺的）",
+   "psg": "The mass media are a powerful influence on most people. News media and journalism outlets influence public opinion and democracy itself so their reach and power is not to be 26 lightly. The press has responsibilities to the public interest. Good journalism is good for democracy, but unfortunately the most popular news feeds in most Western countries have 27 poor-quality sensationalism, which is affecting democracy and undermining society. The worst culprit of the last few decades has been the Murdoch empire’s outputs, complete 28 secret political deals that have made and broken entire governments. One of the UK government’s former chief scientific advisers, Sir David King, pointed out that “the threat of terrorism is likely to be far less significant than climate change” but that climate change is too complicated and doesn’t sell well, 29 terrorism “fits the requirements of our news culture perfectly.” The result is a populace that don’t understand the risks facing them. Sensationalism, drama, 30 argumentation and a concentration on frivolity make it hard to appreciate the complexities of the world. The effect is not merely to mislead its readers about the state of the world but to distort the whole political process."
   },
   {
    "n": 31,
@@ -463,7 +453,8 @@ window.APP_EXAM_PAPERS['jud-109-1-juda003'] = {
     "The Use of AI to Entrench Discriminatory Legal Practices in Canada."
    ],
    "a": 1,
-   "exp": "✅ (B) 全文主軸是加拿大政府打算用 AI 處理移民與難民案件的法律研究與審查，並帶出相關疑慮，「政府尋求以 AI 處理移民議題」最能概括。\n❌ (A) 電腦系統與人權影響只是文中提到的疑慮之一，範圍過窄。\n❌ (C) 文章重點是使用 AI，而非渥太華可能面臨的法律挑戰本身。\n❌ (D) 以 AI 鞏固歧視性做法只是 Lex Gill 提出的風險，不是全文主旨。\n📚 出處：英文閱讀測驗—主旨題（最佳標題）"
+   "exp": "✅ (B) 全文主軸是加拿大政府打算用 AI 處理移民與難民案件的法律研究與審查，並帶出相關疑慮，「政府尋求以 AI 處理移民議題」最能概括。\n❌ (A) 電腦系統與人權影響只是文中提到的疑慮之一，範圍過窄。\n❌ (C) 文章重點是使用 AI，而非渥太華可能面臨的法律挑戰本身。\n❌ (D) 以 AI 鞏固歧視性做法只是 Lex Gill 提出的風險，不是全文主旨。\n📚 出處：英文閱讀測驗—主旨題（最佳標題）",
+   "psg": "The Canadian government is hoping to use artificial intelligence (AI) to inform how it mounts legal challenges to immigration and refugee claims as part of a new pilot program. Ottawa plans on using the emerging technology to reduce government lawyers’ need to perform their own legal research, a costly and time-consuming process. But there are already concerns that the nuanced and difficult nature of many refugee and immigration claims may be lost on those government computer systems, leading to massive human-rights implications. And the government admits that it hopes to use AI and machine learning, eventually, to help determine refugee applications themselves. The plan is all laid out in a request for information submitted to industry. The request for information asks industry to submit their own technological solutions for a joint pilot project, run by Citizenship and Immigration Canada and Justice Canada, to “support case law and legal research, facilitate trend analysis in litigation, predict litigation outcomes, and help develop legal advice and assessments,” according to a government spokesperson. The government hopes that, if the pilot is a success, front-line immigration officials in Canada and abroad could use this technology “to aid in their assessment of the merits of an application before decisions are finalized.” Lex Gill, a research fellow who specializes in AI and public policy, said replacing human work with algorithms, especially if the data that goes into them is itself flawed, will always pose potential human-rights concerns. “There is the risk that instead of improving the situation, these technologies may just entrench or encourage unfair or discriminatory practices,” she said. But while the debate around those risks continues, Ottawa is already getting set to roll out the pilot project."
   },
   {
    "n": 32,
@@ -477,7 +468,8 @@ window.APP_EXAM_PAPERS['jud-109-1-juda003'] = {
     "It may replace human work with algorithms and pose potential human-rights concerns.60140-60340"
    ],
    "a": 2,
-   "exp": "✅ (C) 文中指出渥太華打算用這項新興科技「減少政府律師自行做法律研究的需要，因為那是昂貴又耗時的程序」，即使用的理由。\n❌ (A) 請業界提交技術方案是推動試辦的方式，不是使用 AI 的理由。\n❌ (B) 大規模人權影響是外界的疑慮，不是政府使用的原因。\n❌ (D) 以演算法取代人力帶來人權疑慮是批評者的看法，並非政府採用動機。\n📚 出處：英文閱讀測驗—細節題（原因）"
+   "exp": "✅ (C) 文中指出渥太華打算用這項新興科技「減少政府律師自行做法律研究的需要，因為那是昂貴又耗時的程序」，即使用的理由。\n❌ (A) 請業界提交技術方案是推動試辦的方式，不是使用 AI 的理由。\n❌ (B) 大規模人權影響是外界的疑慮，不是政府使用的原因。\n❌ (D) 以演算法取代人力帶來人權疑慮是批評者的看法，並非政府採用動機。\n📚 出處：英文閱讀測驗—細節題（原因）",
+   "psg": "The Canadian government is hoping to use artificial intelligence (AI) to inform how it mounts legal challenges to immigration and refugee claims as part of a new pilot program. Ottawa plans on using the emerging technology to reduce government lawyers’ need to perform their own legal research, a costly and time-consuming process. But there are already concerns that the nuanced and difficult nature of many refugee and immigration claims may be lost on those government computer systems, leading to massive human-rights implications. And the government admits that it hopes to use AI and machine learning, eventually, to help determine refugee applications themselves. The plan is all laid out in a request for information submitted to industry. The request for information asks industry to submit their own technological solutions for a joint pilot project, run by Citizenship and Immigration Canada and Justice Canada, to “support case law and legal research, facilitate trend analysis in litigation, predict litigation outcomes, and help develop legal advice and assessments,” according to a government spokesperson. The government hopes that, if the pilot is a success, front-line immigration officials in Canada and abroad could use this technology “to aid in their assessment of the merits of an application before decisions are finalized.” Lex Gill, a research fellow who specializes in AI and public policy, said replacing human work with algorithms, especially if the data that goes into them is itself flawed, will always pose potential human-rights concerns. “There is the risk that instead of improving the situation, these technologies may just entrench or encourage unfair or discriminatory practices,” she said. But while the debate around those risks continues, Ottawa is already getting set to roll out the pilot project."
   },
   {
    "n": 33,
@@ -491,7 +483,8 @@ window.APP_EXAM_PAPERS['jud-109-1-juda003'] = {
     "The data on the Canadian government computer systems is itself flawed."
    ],
    "a": 0,
-   "exp": "✅ (A) 文中提到外界擔心移民案件的細微複雜性會被電腦系統忽略，導致重大人權影響，因此「在移民業務使用 AI 可能引發人權問題」為真。\n❌ (B) 預測訴訟結果只是請業界提案的目標，政府尚未實際採用。\n❌ (C) 政府只是「希望最終」用 AI 協助決定難民申請，並未成功使用。\n❌ (D) 資料有缺陷是 Lex Gill 的假設性說法（especially if），文中未說政府系統資料本身有缺陷。\n📚 出處：英文閱讀測驗—是非細節題"
+   "exp": "✅ (A) 文中提到外界擔心移民案件的細微複雜性會被電腦系統忽略，導致重大人權影響，因此「在移民業務使用 AI 可能引發人權問題」為真。\n❌ (B) 預測訴訟結果只是請業界提案的目標，政府尚未實際採用。\n❌ (C) 政府只是「希望最終」用 AI 協助決定難民申請，並未成功使用。\n❌ (D) 資料有缺陷是 Lex Gill 的假設性說法（especially if），文中未說政府系統資料本身有缺陷。\n📚 出處：英文閱讀測驗—是非細節題",
+   "psg": "The Canadian government is hoping to use artificial intelligence (AI) to inform how it mounts legal challenges to immigration and refugee claims as part of a new pilot program. Ottawa plans on using the emerging technology to reduce government lawyers’ need to perform their own legal research, a costly and time-consuming process. But there are already concerns that the nuanced and difficult nature of many refugee and immigration claims may be lost on those government computer systems, leading to massive human-rights implications. And the government admits that it hopes to use AI and machine learning, eventually, to help determine refugee applications themselves. The plan is all laid out in a request for information submitted to industry. The request for information asks industry to submit their own technological solutions for a joint pilot project, run by Citizenship and Immigration Canada and Justice Canada, to “support case law and legal research, facilitate trend analysis in litigation, predict litigation outcomes, and help develop legal advice and assessments,” according to a government spokesperson. The government hopes that, if the pilot is a success, front-line immigration officials in Canada and abroad could use this technology “to aid in their assessment of the merits of an application before decisions are finalized.” Lex Gill, a research fellow who specializes in AI and public policy, said replacing human work with algorithms, especially if the data that goes into them is itself flawed, will always pose potential human-rights concerns. “There is the risk that instead of improving the situation, these technologies may just entrench or encourage unfair or discriminatory practices,” she said. But while the debate around those risks continues, Ottawa is already getting set to roll out the pilot project."
   },
   {
    "n": 34,
@@ -505,7 +498,8 @@ window.APP_EXAM_PAPERS['jud-109-1-juda003'] = {
     "Ottawa is getting ready to execute the pilot project."
    ],
    "a": 3,
-   "exp": "✅ (D) 末句 Ottawa is already getting set to roll out the pilot project 意為渥太華「已準備好推出」試辦計畫，即準備執行。\n❌ (A) 文中說風險辯論仍在進行，但渥太華並非要去評估風險，而是照樣推出。\n❌ (B) 終止計畫與「準備推出」相反。\n❌ (C) 延後計畫同樣與 getting set to roll out 相反。\n📚 出處：英文閱讀測驗—句意理解（get set to、roll out）"
+   "exp": "✅ (D) 末句 Ottawa is already getting set to roll out the pilot project 意為渥太華「已準備好推出」試辦計畫，即準備執行。\n❌ (A) 文中說風險辯論仍在進行，但渥太華並非要去評估風險，而是照樣推出。\n❌ (B) 終止計畫與「準備推出」相反。\n❌ (C) 延後計畫同樣與 getting set to roll out 相反。\n📚 出處：英文閱讀測驗—句意理解（get set to、roll out）",
+   "psg": "The Canadian government is hoping to use artificial intelligence (AI) to inform how it mounts legal challenges to immigration and refugee claims as part of a new pilot program. Ottawa plans on using the emerging technology to reduce government lawyers’ need to perform their own legal research, a costly and time-consuming process. But there are already concerns that the nuanced and difficult nature of many refugee and immigration claims may be lost on those government computer systems, leading to massive human-rights implications. And the government admits that it hopes to use AI and machine learning, eventually, to help determine refugee applications themselves. The plan is all laid out in a request for information submitted to industry. The request for information asks industry to submit their own technological solutions for a joint pilot project, run by Citizenship and Immigration Canada and Justice Canada, to “support case law and legal research, facilitate trend analysis in litigation, predict litigation outcomes, and help develop legal advice and assessments,” according to a government spokesperson. The government hopes that, if the pilot is a success, front-line immigration officials in Canada and abroad could use this technology “to aid in their assessment of the merits of an application before decisions are finalized.” Lex Gill, a research fellow who specializes in AI and public policy, said replacing human work with algorithms, especially if the data that goes into them is itself flawed, will always pose potential human-rights concerns. “There is the risk that instead of improving the situation, these technologies may just entrench or encourage unfair or discriminatory practices,” she said. But while the debate around those risks continues, Ottawa is already getting set to roll out the pilot project."
   },
   {
    "n": 35,
@@ -516,10 +510,11 @@ window.APP_EXAM_PAPERS['jud-109-1-juda003'] = {
     "A little awkward.",
     "A bit notorious.",
     "Slightly different.",
-    "Somewhat annoyed.請回答下列第36題至第40題One of the most fashionable ideas in business is that companies should earn their crust from subscribers,"
+    "Somewhat annoyed."
    ],
    "a": 2,
-   "exp": "✅ (C) nuanced 意為「有細微差異的」，文中指難民與移民案件各有細微差別而難以處理，與「略有不同」最接近。\n❌ (A) a little awkward 是「有點尷尬、笨拙」，與細微差異無關。\n❌ (B) a bit notorious 是「有點惡名昭彰」，語意不符。\n❌ (D) somewhat annoyed 是「有點惱怒」，形容情緒，不能說明案件性質。\n📚 出處：英文閱讀測驗—字義題（nuanced 細微差別的）"
+   "exp": "✅ (C) nuanced 意為「有細微差異的」，文中指難民與移民案件各有細微差別而難以處理，與「略有不同」最接近。\n❌ (A) a little awkward 是「有點尷尬、笨拙」，與細微差異無關。\n❌ (B) a bit notorious 是「有點惡名昭彰」，語意不符。\n❌ (D) somewhat annoyed 是「有點惱怒」，形容情緒，不能說明案件性質。\n📚 出處：英文閱讀測驗—字義題（nuanced 細微差別的）",
+   "psg": "The Canadian government is hoping to use artificial intelligence (AI) to inform how it mounts legal challenges to immigration and refugee claims as part of a new pilot program. Ottawa plans on using the emerging technology to reduce government lawyers’ need to perform their own legal research, a costly and time-consuming process. But there are already concerns that the nuanced and difficult nature of many refugee and immigration claims may be lost on those government computer systems, leading to massive human-rights implications. And the government admits that it hopes to use AI and machine learning, eventually, to help determine refugee applications themselves. The plan is all laid out in a request for information submitted to industry. The request for information asks industry to submit their own technological solutions for a joint pilot project, run by Citizenship and Immigration Canada and Justice Canada, to “support case law and legal research, facilitate trend analysis in litigation, predict litigation outcomes, and help develop legal advice and assessments,” according to a government spokesperson. The government hopes that, if the pilot is a success, front-line immigration officials in Canada and abroad could use this technology “to aid in their assessment of the merits of an application before decisions are finalized.” Lex Gill, a research fellow who specializes in AI and public policy, said replacing human work with algorithms, especially if the data that goes into them is itself flawed, will always pose potential human-rights concerns. “There is the risk that instead of improving the situation, these technologies may just entrench or encourage unfair or discriminatory practices,” she said. But while the debate around those risks continues, Ottawa is already getting set to roll out the pilot project."
   },
   {
    "n": 36,
@@ -532,7 +527,8 @@ window.APP_EXAM_PAPERS['jud-109-1-juda003'] = {
     "Dropbox and many other star firms are floating their shares.",
     "More home-delivery companies are offering new programs to get more “paying users.”"
    ],
-   "a": 0
+   "a": 0,
+   "psg": "One of the most fashionable ideas in business is that companies should earn their crust from subscribers, who are “locked in” for a period of time, rather than from customers who can easily switch to another provider at any time. Subscription models are seen by many investors and executives as the holy grail, because they promise a recurring stream of revenue. But the approach suffers from three underappreaciated problems. Acquiring subscribers can be eye-wateringly expensive. Their urge to run away is often only temporarily suppressed. And consumers may have more than one relationship at a time. The best-known subscription model is probably Amazon Prime. It has about 80m members in America alone and for $99 a year offers film and music, speedy delivery of goods and even discounts on goods such as baby food. There are many other examples. Netflix offers a wall of TV for a monthly fee. And more are coming. Venture-capital firms are pouring money into subscription-based home-delivery firms that bring to your doorstep meals, pills or even fresh underpants. Zuora, a software firm, talks of the rise of the “subscription economy.” Several star firms floating their shares this year have subscription models. Dropbox, a cloud-storage firm, listed on NASDAQ on March 23rd and is worth $13bn. It boasts 500m registered users and wants to convert them into “paying users,” of whom there are already 11m, who get a superior service. Spotify, a music streaming firm that listed on April 3rd, has 159m users but derives its $27bn valuation from 71m “premium subscribers” who pay to listen without adverts. On average each generates 13 times more sales and 27 times more gross profit than users who pay no fee."
   },
   {
    "n": 37,
@@ -545,7 +541,8 @@ window.APP_EXAM_PAPERS['jud-109-1-juda003'] = {
     "the ultimate solution",
     "the way home"
    ],
-   "a": 2
+   "a": 2,
+   "psg": "One of the most fashionable ideas in business is that companies should earn their crust from subscribers, who are “locked in” for a period of time, rather than from customers who can easily switch to another provider at any time. Subscription models are seen by many investors and executives as the holy grail, because they promise a recurring stream of revenue. But the approach suffers from three underappreaciated problems. Acquiring subscribers can be eye-wateringly expensive. Their urge to run away is often only temporarily suppressed. And consumers may have more than one relationship at a time. The best-known subscription model is probably Amazon Prime. It has about 80m members in America alone and for $99 a year offers film and music, speedy delivery of goods and even discounts on goods such as baby food. There are many other examples. Netflix offers a wall of TV for a monthly fee. And more are coming. Venture-capital firms are pouring money into subscription-based home-delivery firms that bring to your doorstep meals, pills or even fresh underpants. Zuora, a software firm, talks of the rise of the “subscription economy.” Several star firms floating their shares this year have subscription models. Dropbox, a cloud-storage firm, listed on NASDAQ on March 23rd and is worth $13bn. It boasts 500m registered users and wants to convert them into “paying users,” of whom there are already 11m, who get a superior service. Spotify, a music streaming firm that listed on April 3rd, has 159m users but derives its $27bn valuation from 71m “premium subscribers” who pay to listen without adverts. On average each generates 13 times more sales and 27 times more gross profit than users who pay no fee."
   },
   {
    "n": 38,
@@ -558,7 +555,8 @@ window.APP_EXAM_PAPERS['jud-109-1-juda003'] = {
     "The subscribers incapable of controlling their desire to change their providers.",
     "Subscribers prone to make purchases with several firms at the same time."
    ],
-   "a": 1
+   "a": 1,
+   "psg": "One of the most fashionable ideas in business is that companies should earn their crust from subscribers, who are “locked in” for a period of time, rather than from customers who can easily switch to another provider at any time. Subscription models are seen by many investors and executives as the holy grail, because they promise a recurring stream of revenue. But the approach suffers from three underappreaciated problems. Acquiring subscribers can be eye-wateringly expensive. Their urge to run away is often only temporarily suppressed. And consumers may have more than one relationship at a time. The best-known subscription model is probably Amazon Prime. It has about 80m members in America alone and for $99 a year offers film and music, speedy delivery of goods and even discounts on goods such as baby food. There are many other examples. Netflix offers a wall of TV for a monthly fee. And more are coming. Venture-capital firms are pouring money into subscription-based home-delivery firms that bring to your doorstep meals, pills or even fresh underpants. Zuora, a software firm, talks of the rise of the “subscription economy.” Several star firms floating their shares this year have subscription models. Dropbox, a cloud-storage firm, listed on NASDAQ on March 23rd and is worth $13bn. It boasts 500m registered users and wants to convert them into “paying users,” of whom there are already 11m, who get a superior service. Spotify, a music streaming firm that listed on April 3rd, has 159m users but derives its $27bn valuation from 71m “premium subscribers” who pay to listen without adverts. On average each generates 13 times more sales and 27 times more gross profit than users who pay no fee."
   },
   {
    "n": 39,
@@ -571,7 +569,8 @@ window.APP_EXAM_PAPERS['jud-109-1-juda003'] = {
     "Speedy delivery of goods",
     "No adverts for music"
    ],
-   "a": 3
+   "a": 3,
+   "psg": "One of the most fashionable ideas in business is that companies should earn their crust from subscribers, who are “locked in” for a period of time, rather than from customers who can easily switch to another provider at any time. Subscription models are seen by many investors and executives as the holy grail, because they promise a recurring stream of revenue. But the approach suffers from three underappreaciated problems. Acquiring subscribers can be eye-wateringly expensive. Their urge to run away is often only temporarily suppressed. And consumers may have more than one relationship at a time. The best-known subscription model is probably Amazon Prime. It has about 80m members in America alone and for $99 a year offers film and music, speedy delivery of goods and even discounts on goods such as baby food. There are many other examples. Netflix offers a wall of TV for a monthly fee. And more are coming. Venture-capital firms are pouring money into subscription-based home-delivery firms that bring to your doorstep meals, pills or even fresh underpants. Zuora, a software firm, talks of the rise of the “subscription economy.” Several star firms floating their shares this year have subscription models. Dropbox, a cloud-storage firm, listed on NASDAQ on March 23rd and is worth $13bn. It boasts 500m registered users and wants to convert them into “paying users,” of whom there are already 11m, who get a superior service. Spotify, a music streaming firm that listed on April 3rd, has 159m users but derives its $27bn valuation from 71m “premium subscribers” who pay to listen without adverts. On average each generates 13 times more sales and 27 times more gross profit than users who pay no fee."
   },
   {
    "n": 40,
@@ -584,7 +583,8 @@ window.APP_EXAM_PAPERS['jud-109-1-juda003'] = {
     "Netflix",
     "Dropbox"
    ],
-   "a": 3
+   "a": 3,
+   "psg": "One of the most fashionable ideas in business is that companies should earn their crust from subscribers, who are “locked in” for a period of time, rather than from customers who can easily switch to another provider at any time. Subscription models are seen by many investors and executives as the holy grail, because they promise a recurring stream of revenue. But the approach suffers from three underappreaciated problems. Acquiring subscribers can be eye-wateringly expensive. Their urge to run away is often only temporarily suppressed. And consumers may have more than one relationship at a time. The best-known subscription model is probably Amazon Prime. It has about 80m members in America alone and for $99 a year offers film and music, speedy delivery of goods and even discounts on goods such as baby food. There are many other examples. Netflix offers a wall of TV for a monthly fee. And more are coming. Venture-capital firms are pouring money into subscription-based home-delivery firms that bring to your doorstep meals, pills or even fresh underpants. Zuora, a software firm, talks of the rise of the “subscription economy.” Several star firms floating their shares this year have subscription models. Dropbox, a cloud-storage firm, listed on NASDAQ on March 23rd and is worth $13bn. It boasts 500m registered users and wants to convert them into “paying users,” of whom there are already 11m, who get a superior service. Spotify, a music streaming firm that listed on April 3rd, has 159m users but derives its $27bn valuation from 71m “premium subscribers” who pay to listen without adverts. On average each generates 13 times more sales and 27 times more gross profit than users who pay no fee."
   }
  ]
 };

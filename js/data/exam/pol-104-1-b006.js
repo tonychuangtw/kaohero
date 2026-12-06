@@ -712,7 +712,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b006'] = {
     "ignorance",
     "paradox",
     "reception",
-    "inhalation請依下文回答第 51 題至第 55 題：French police on Thursday were hunting a trio of thieves who made off with a handbag containing 5 million euros"
+    "inhalation"
    ],
    "a": 3,
    "exp": "✅ (D) smoke inhalation 意為「吸入濃煙／濃煙嗆傷」，為火災與礦坑爆炸事件中最常見之呼吸道傷害醫學用語。\n❌ (A) ignorance 意為「無知、不知」，無法與 smoke 搭配作為傷勢名稱。\n❌ (B) paradox 意為「悖論、矛盾」，非傷患生理病症。\n❌ (C) reception 意為「接待、接收」，不符合災後醫療處置語境。\n📚 出處：外事警察與災害救援英語（smoke inhalation 濃煙吸入、嗆傷）。"
@@ -721,81 +721,76 @@ window.APP_EXAM_PAPERS['pol-104-1-b006'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 51 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "anxious",
+    "eligible",
+    "notorious",
+    "strategic"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104070_501_0207_51.webp",
-   "exp": "✅ (C) be notorious for 為常用片語，意為「因……而惡名昭彰」，指該隧道因經常發生針對受困車陣旅客之劫案而惡名遠播。\n❌ (A) anxious 意為「焦慮的、渴望的」，不能用以修飾隧道惡名昭彰之特性。\n❌ (B) eligible 意為「符合資格的」，與犯罪高發地點之語意毫不相干。\n❌ (D) strategic 意為「戰略性的」，無法與後面犯罪劫案之負面臭名搭配。\n📚 出處：克漏字篇章字彙與片語（be notorious for 因…而惡名昭彰）。"
+   "exp": "✅ (C) be notorious for 為常用片語，意為「因……而惡名昭彰」，指該隧道因經常發生針對受困車陣旅客之劫案而惡名遠播。\n❌ (A) anxious 意為「焦慮的、渴望的」，不能用以修飾隧道惡名昭彰之特性。\n❌ (B) eligible 意為「符合資格的」，與犯罪高發地點之語意毫不相干。\n❌ (D) strategic 意為「戰略性的」，無法與後面犯罪劫案之負面臭名搭配。\n📚 出處：克漏字篇章字彙與片語（be notorious for 因…而惡名昭彰）。",
+   "psg": "French police on Thursday were hunting a trio of thieves who made off with a handbag containing 5 million euros (US$5.4 million) worth of Chanel jewels in a smash-and-grab on the highway between Paris and Charles de Gaulle Airport. A Taiwanese art collector was traveling in a taxi on Wednesday afternoon through a long tunnel 51 for robbery attacks on tourists stuck in traffic when the thieves smashed a car window and 52 her handbag. The 1.3km Landy tunnel is taken by most people arriving at Charles de Gaulle Airport and heading into Paris and is the ideal spot for smash-and-grabs. “It is often 53 delinquency. They aren’t afraid of anything, know the area and escape through emergency exits,” the source said. A driver distracted and talking on his cellphone, a handbag left on a passenger seat or luxury cars carrying tourists with possibly wads of cash on them are all easy 54 . In February 2010, Christina Chernovetska, daughter of the then mayor of Kiev, was the victim of a similar robbery when a bag she said contained jewels worth 4.5 million euros was stolen from her. Saudi prince Abdul Aziz bin Fahd, the multimillionaire son of the late King Fahd, 55 victim to a spectacular armed raid on his convoy in Paris in August last year, in which 250,000 euros and diplomatic papers were stolen."
   },
   {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 52 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "appreciated",
+    "complimented",
+    "kidnapped",
+    "snatched"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/104070_501_0207_52.webp",
-   "exp": "✅ (D) snatch 意為「強奪、搶走」，歹徒砸碎車窗並奪走被害人手提包，完全契合飛車敲窗強盜（smash-and-grab）之情節。\n❌ (A) appreciate 意為「欣賞、感激」，與歹徒強盜搶劫行為相反。\n❌ (B) compliment 意為「讚美、恭維」，不合犯罪作案情境。\n❌ (C) kidnap 意為「綁架」，受詞通常為人，不能用於奪取手提包。\n📚 出處：刑偵與犯罪動詞（snatch 強奪、搶走）。"
+   "exp": "✅ (D) snatch 意為「強奪、搶走」，歹徒砸碎車窗並奪走被害人手提包，完全契合飛車敲窗強盜（smash-and-grab）之情節。\n❌ (A) appreciate 意為「欣賞、感激」，與歹徒強盜搶劫行為相反。\n❌ (B) compliment 意為「讚美、恭維」，不合犯罪作案情境。\n❌ (C) kidnap 意為「綁架」，受詞通常為人，不能用於奪取手提包。\n📚 出處：刑偵與犯罪動詞（snatch 強奪、搶走）。",
+   "psg": "French police on Thursday were hunting a trio of thieves who made off with a handbag containing 5 million euros (US$5.4 million) worth of Chanel jewels in a smash-and-grab on the highway between Paris and Charles de Gaulle Airport. A Taiwanese art collector was traveling in a taxi on Wednesday afternoon through a long tunnel 51 for robbery attacks on tourists stuck in traffic when the thieves smashed a car window and 52 her handbag. The 1.3km Landy tunnel is taken by most people arriving at Charles de Gaulle Airport and heading into Paris and is the ideal spot for smash-and-grabs. “It is often 53 delinquency. They aren’t afraid of anything, know the area and escape through emergency exits,” the source said. A driver distracted and talking on his cellphone, a handbag left on a passenger seat or luxury cars carrying tourists with possibly wads of cash on them are all easy 54 . In February 2010, Christina Chernovetska, daughter of the then mayor of Kiev, was the victim of a similar robbery when a bag she said contained jewels worth 4.5 million euros was stolen from her. Saudi prince Abdul Aziz bin Fahd, the multimillionaire son of the late King Fahd, 55 victim to a spectacular armed raid on his convoy in Paris in August last year, in which 250,000 euros and diplomatic papers were stolen."
   },
   {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 53 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "decent",
+    "global",
+    "local",
+    "vacant"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104070_501_0207_53.webp",
-   "exp": "✅ (C) local 意為「當地的、在地的」，後文指出歹徒「熟稔當地地形並自緊急出口逃脫」，證實係當地少年犯罪（local delinquency）。\n❌ (A) decent 意為「正派的、體面的」，與違法犯罪（delinquency）在語意上互相矛盾。\n❌ (B) global 意為「全球的」，此處描述熟知地形之區域性犯罪，非跨國全球性犯罪。\n❌ (D) vacant 意為「空缺的、空出的」，無法用於形容青少年犯罪模式。\n📚 出處：犯罪學與語境推論（local delinquency 在地少年犯罪）。"
+   "exp": "✅ (C) local 意為「當地的、在地的」，後文指出歹徒「熟稔當地地形並自緊急出口逃脫」，證實係當地少年犯罪（local delinquency）。\n❌ (A) decent 意為「正派的、體面的」，與違法犯罪（delinquency）在語意上互相矛盾。\n❌ (B) global 意為「全球的」，此處描述熟知地形之區域性犯罪，非跨國全球性犯罪。\n❌ (D) vacant 意為「空缺的、空出的」，無法用於形容青少年犯罪模式。\n📚 出處：犯罪學與語境推論（local delinquency 在地少年犯罪）。",
+   "psg": "French police on Thursday were hunting a trio of thieves who made off with a handbag containing 5 million euros (US$5.4 million) worth of Chanel jewels in a smash-and-grab on the highway between Paris and Charles de Gaulle Airport. A Taiwanese art collector was traveling in a taxi on Wednesday afternoon through a long tunnel 51 for robbery attacks on tourists stuck in traffic when the thieves smashed a car window and 52 her handbag. The 1.3km Landy tunnel is taken by most people arriving at Charles de Gaulle Airport and heading into Paris and is the ideal spot for smash-and-grabs. “It is often 53 delinquency. They aren’t afraid of anything, know the area and escape through emergency exits,” the source said. A driver distracted and talking on his cellphone, a handbag left on a passenger seat or luxury cars carrying tourists with possibly wads of cash on them are all easy 54 . In February 2010, Christina Chernovetska, daughter of the then mayor of Kiev, was the victim of a similar robbery when a bag she said contained jewels worth 4.5 million euros was stolen from her. Saudi prince Abdul Aziz bin Fahd, the multimillionaire son of the late King Fahd, 55 victim to a spectacular armed raid on his convoy in Paris in August last year, in which 250,000 euros and diplomatic papers were stolen."
   },
   {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 54 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "destinations",
+    "escapes",
+    "robberies",
+    "targets"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/104070_501_0207_54.webp",
-   "exp": "✅ (D) easy targets 意為「容易下手的目標／容易得手的獵物」，講電話分心的駕駛或將名牌包置於乘客座之遊客皆為歹徒眼中的容易下手目標。\n❌ (A) destinations 意為「目的地」，駕駛與手提包並非地點目的地。\n❌ (B) escapes 意為「逃跑、逃脫路徑」，不合描述潛在被害對象之句意。\n❌ (C) robberies 意為「搶劫案」，文中列舉之分心駕駛與手提包是犯罪的目標受害者，而非犯罪事件本身。\n📚 出處：犯罪防範英語常用語（easy targets 容易得手的下手目標）。"
+   "exp": "✅ (D) easy targets 意為「容易下手的目標／容易得手的獵物」，講電話分心的駕駛或將名牌包置於乘客座之遊客皆為歹徒眼中的容易下手目標。\n❌ (A) destinations 意為「目的地」，駕駛與手提包並非地點目的地。\n❌ (B) escapes 意為「逃跑、逃脫路徑」，不合描述潛在被害對象之句意。\n❌ (C) robberies 意為「搶劫案」，文中列舉之分心駕駛與手提包是犯罪的目標受害者，而非犯罪事件本身。\n📚 出處：犯罪防範英語常用語（easy targets 容易得手的下手目標）。",
+   "psg": "French police on Thursday were hunting a trio of thieves who made off with a handbag containing 5 million euros (US$5.4 million) worth of Chanel jewels in a smash-and-grab on the highway between Paris and Charles de Gaulle Airport. A Taiwanese art collector was traveling in a taxi on Wednesday afternoon through a long tunnel 51 for robbery attacks on tourists stuck in traffic when the thieves smashed a car window and 52 her handbag. The 1.3km Landy tunnel is taken by most people arriving at Charles de Gaulle Airport and heading into Paris and is the ideal spot for smash-and-grabs. “It is often 53 delinquency. They aren’t afraid of anything, know the area and escape through emergency exits,” the source said. A driver distracted and talking on his cellphone, a handbag left on a passenger seat or luxury cars carrying tourists with possibly wads of cash on them are all easy 54 . In February 2010, Christina Chernovetska, daughter of the then mayor of Kiev, was the victim of a similar robbery when a bag she said contained jewels worth 4.5 million euros was stolen from her. Saudi prince Abdul Aziz bin Fahd, the multimillionaire son of the late King Fahd, 55 victim to a spectacular armed raid on his convoy in Paris in August last year, in which 250,000 euros and diplomatic papers were stolen."
   },
   {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 55 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "fell",
+    "murdered",
+    "rescued",
+    "stabbed"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104070_501_0207_55.webp",
-   "exp": "✅ (A) fall victim to 為固定片語，意為「成為……的受害者」，此處使用過去式 fell victim to，指沙烏地王子成為武裝車隊搶案的受害者。\n❌ (B) murder 意為「謀殺」，若表受害應作被動 was murdered，且後文載明王子僅財物被搶，並未遇害身亡。\n❌ (C) rescue 意為「救援」，若指獲救文法須為 was rescued，且不能與 victim to 搭配。\n❌ (D) stabbed 意為「被刺傷」，無法與 victim to 結合形成「淪為受害者」之慣用片語。\n📚 出處：外事犯罪英文慣用語（fall victim to 淪為…的被害人）。"
+   "exp": "✅ (A) fall victim to 為固定片語，意為「成為……的受害者」，此處使用過去式 fell victim to，指沙烏地王子成為武裝車隊搶案的受害者。\n❌ (B) murder 意為「謀殺」，若表受害應作被動 was murdered，且後文載明王子僅財物被搶，並未遇害身亡。\n❌ (C) rescue 意為「救援」，若指獲救文法須為 was rescued，且不能與 victim to 搭配。\n❌ (D) stabbed 意為「被刺傷」，無法與 victim to 結合形成「淪為受害者」之慣用片語。\n📚 出處：外事犯罪英文慣用語（fall victim to 淪為…的被害人）。",
+   "psg": "French police on Thursday were hunting a trio of thieves who made off with a handbag containing 5 million euros (US$5.4 million) worth of Chanel jewels in a smash-and-grab on the highway between Paris and Charles de Gaulle Airport. A Taiwanese art collector was traveling in a taxi on Wednesday afternoon through a long tunnel 51 for robbery attacks on tourists stuck in traffic when the thieves smashed a car window and 52 her handbag. The 1.3km Landy tunnel is taken by most people arriving at Charles de Gaulle Airport and heading into Paris and is the ideal spot for smash-and-grabs. “It is often 53 delinquency. They aren’t afraid of anything, know the area and escape through emergency exits,” the source said. A driver distracted and talking on his cellphone, a handbag left on a passenger seat or luxury cars carrying tourists with possibly wads of cash on them are all easy 54 . In February 2010, Christina Chernovetska, daughter of the then mayor of Kiev, was the victim of a similar robbery when a bag she said contained jewels worth 4.5 million euros was stolen from her. Saudi prince Abdul Aziz bin Fahd, the multimillionaire son of the late King Fahd, 55 victim to a spectacular armed raid on his convoy in Paris in August last year, in which 250,000 euros and diplomatic papers were stolen."
   },
   {
    "n": 56,

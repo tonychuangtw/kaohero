@@ -721,33 +721,31 @@ window.APP_EXAM_PAPERS['pol-112-1-b018'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 51 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "coordination",
+    "ordination",
+    "cooperation",
+    "operation"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/112070_511_0209_51.webp",
-   "exp": "✅ (D) 句意為「本裝置設計可在水深達 250 英尺處作業」。operation 指機具的運轉、作業，be designed for operation in... 是說明設備的使用環境，語意最自然。\n❌ (A) coordination 是協調、統合，用於人員或事務之間的配合，不能描述一部裝置在水下運轉。\n❌ (B) ordination 指宗教上的授聖職或排序，與海事機具的使用完全無關。\n❌ (C) cooperation 是合作，須有兩方以上共同行動，句中主詞僅 the unit 一部裝置，語意不合。\n📚 出處：operation（運轉、作業）之名詞用法；be designed for + N 表設計用途。"
+   "exp": "✅ (D) 句意為「本裝置設計可在水深達 250 英尺處作業」。operation 指機具的運轉、作業，be designed for operation in... 是說明設備的使用環境，語意最自然。\n❌ (A) coordination 是協調、統合，用於人員或事務之間的配合，不能描述一部裝置在水下運轉。\n❌ (B) ordination 指宗教上的授聖職或排序，與海事機具的使用完全無關。\n❌ (C) cooperation 是合作，須有兩方以上共同行動，句中主詞僅 the unit 一部裝置，語意不合。\n📚 出處：operation（運轉、作業）之名詞用法；be designed for + N 表設計用途。",
+   "psg": "The unit is designed for 51 in water depths of up to 250 feet. The unit is also designed for ocean 52 , afloat on its own hull with its legs intact and fully raised so that the spud can tip is 12.38 feet below the bottom of the hull. The lightweight is the condition of the unit before loading 53 , fuel, water, or stores. For the Coastal Driller, the lightweight 54 the basic hull weight and the fixed weight. The fixed weight is that which is permanently attached to the unit, which includes a portion that is 55 and a portion that can be moved."
   },
   {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 52 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "preserve",
+    "reserve",
+    "transit",
+    "deposit"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/112070_511_0209_52.webp",
-   "exp": "✅ (C) ocean transit 指「越洋運送、海上航渡」，句意是本裝置除可於水下作業外，也設計成能以海路轉運，transit 正是運輸過程的標準用字。\n❌ (A) preserve 作動詞是保存，作名詞是保護區，ocean preserve 變成海洋保護區，與設備用途無關。\n❌ (B) reserve 是儲備、保留區，ocean reserve 同指海洋保留區，不是裝置的功能。\n❌ (D) deposit 是沉積物、存款或押金，ocean deposit 指海底沉積作用，語意不合。\n📚 出處：transit（運送、通行）之名詞用法；in transit／ocean transit 海事英文搭配。"
+   "exp": "✅ (C) ocean transit 指「越洋運送、海上航渡」，句意是本裝置除可於水下作業外，也設計成能以海路轉運，transit 正是運輸過程的標準用字。\n❌ (A) preserve 作動詞是保存，作名詞是保護區，ocean preserve 變成海洋保護區，與設備用途無關。\n❌ (B) reserve 是儲備、保留區，ocean reserve 同指海洋保留區，不是裝置的功能。\n❌ (D) deposit 是沉積物、存款或押金，ocean deposit 指海底沉積作用，語意不合。\n📚 出處：transit（運送、通行）之名詞用法；in transit／ocean transit 海事英文搭配。",
+   "psg": "The unit is designed for 51 in water depths of up to 250 feet. The unit is also designed for ocean 52 , afloat on its own hull with its legs intact and fully raised so that the spud can tip is 12.38 feet below the bottom of the hull. The lightweight is the condition of the unit before loading 53 , fuel, water, or stores. For the Coastal Driller, the lightweight 54 the basic hull weight and the fixed weight. The fixed weight is that which is permanently attached to the unit, which includes a portion that is 55 and a portion that can be moved."
   },
   {
    "n": 53,

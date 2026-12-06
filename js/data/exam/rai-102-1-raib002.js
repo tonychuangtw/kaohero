@@ -428,7 +428,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raib002'] = {
     "雇主得於解僱時敘明理由，則該解僱為合法",
     "甲若於該公司任職未滿一年，則該解僱為合法",
     "雇主若因受僱者之性傾向予以解僱，該勞動契約之終止不生效力",
-    "雇主得基於性傾向而對於受僱者給予差別待遇請回答第 31 題至第 33 題：If knowledge is power, then literacy is the key to the kingdom. For centuries, the ability to read and write has given"
+    "雇主得基於性傾向而對於受僱者給予差別待遇"
    ],
    "a": 2,
    "exp": "✅ (C) 雇主因甲的性傾向將他解僱，構成法律禁止的差別待遇。該終止不生效力，勞動契約仍存在。\n❌ (A) 雇主即使明示理由，也不能使歧視性解僱合法。\n❌ (B) 禁止性傾向歧視的保障，沒有任職滿一年的門檻。\n❌ (D) 雇主不得因性傾向而在解僱、資遣或退休等事項上給予差別待遇。\n📚 出處：[性別平等工作法第11條第1項、第3項](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030014)"
@@ -444,7 +444,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raib002'] = {
     "The autonomous citizenry in a free society.",
     "The relationship of knowledge, power, and corruption."
    ],
-   "a": 0
+   "a": 0,
+   "psg": "If knowledge is power, then literacy is the key to the kingdom. For centuries, the ability to read and write has given power to those who possessed it, although access to book learning—indeed, to books themselves—was often limited to a privileged minority. Today, by contrast, we inhabit a digital age in which written texts are more widely and democratically available than ever before. A prerequisite for access, however, is still the ability to comprehend and appraise those texts. Individuals who lack strong skills for finding, understanding, and evaluating written information cannot easily arm themselves with that information or use it to advance the causes they value. And because a free society depends on an informed and autonomous citizenry, the loss is not theirs alone. As we confront some of the great questions of our time—about war and diplomacy, immigration and citizenship, health care and human rights, and fair access to education and employment—literacy liberates us from dependence on received wisdom and allows us to find and weigh the evidence ourselves. Simply put, literacy is cornerstone of our freedom."
   },
   {
    "n": 32,
@@ -457,7 +458,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raib002'] = {
     "The privileged minority.",
     "Every individual eager to learn."
    ],
-   "a": 2
+   "a": 2,
+   "psg": "If knowledge is power, then literacy is the key to the kingdom. For centuries, the ability to read and write has given power to those who possessed it, although access to book learning—indeed, to books themselves—was often limited to a privileged minority. Today, by contrast, we inhabit a digital age in which written texts are more widely and democratically available than ever before. A prerequisite for access, however, is still the ability to comprehend and appraise those texts. Individuals who lack strong skills for finding, understanding, and evaluating written information cannot easily arm themselves with that information or use it to advance the causes they value. And because a free society depends on an informed and autonomous citizenry, the loss is not theirs alone. As we confront some of the great questions of our time—about war and diplomacy, immigration and citizenship, health care and human rights, and fair access to education and employment—literacy liberates us from dependence on received wisdom and allows us to find and weigh the evidence ourselves. Simply put, literacy is cornerstone of our freedom."
   },
   {
    "n": 33,
@@ -468,153 +470,145 @@ window.APP_EXAM_PAPERS['rai-102-1-raib002'] = {
     "Foundation.",
     "Ceremony.",
     "Procedure.",
-    "Etiquette.請回答第 34 題至第 37 題：All that you will need to decorate your birdhouse are a few simple tools you probably already have at home. You"
+    "Etiquette."
    ],
-   "a": 0
+   "a": 0,
+   "psg": "If knowledge is power, then literacy is the key to the kingdom. For centuries, the ability to read and write has given power to those who possessed it, although access to book learning—indeed, to books themselves—was often limited to a privileged minority. Today, by contrast, we inhabit a digital age in which written texts are more widely and democratically available than ever before. A prerequisite for access, however, is still the ability to comprehend and appraise those texts. Individuals who lack strong skills for finding, understanding, and evaluating written information cannot easily arm themselves with that information or use it to advance the causes they value. And because a free society depends on an informed and autonomous citizenry, the loss is not theirs alone. As we confront some of the great questions of our time—about war and diplomacy, immigration and citizenship, health care and human rights, and fair access to education and employment—literacy liberates us from dependence on received wisdom and allows us to find and weigh the evidence ourselves. Simply put, literacy is cornerstone of our freedom."
   },
   {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 34 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "durable",
+    "edible",
+    "sociable",
+    "portable"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/102080_801_0204_34.webp",
-   "exp": "✅ (A) 「durable」意為耐用的。鳥屋放在戶外，油漆除了對鳥安全，也要夠耐用，能經得起風吹日曬。\n❌ (B) 「edible」指可食用的，對鳥安全不等於可供食用。\n❌ (C) 「sociable」形容人或動物喜愛交際，不能形容油漆的性能。\n❌ (D) 「portable」指便於攜帶，無法說明油漆為何適合戶外環境。\n📚 出處：英語形容詞辨義與語境線索「戶外用品的耐用性」"
+   "exp": "✅ (A) 「durable」意為耐用的。鳥屋放在戶外，油漆除了對鳥安全，也要夠耐用，能經得起風吹日曬。\n❌ (B) 「edible」指可食用的，對鳥安全不等於可供食用。\n❌ (C) 「sociable」形容人或動物喜愛交際，不能形容油漆的性能。\n❌ (D) 「portable」指便於攜帶，無法說明油漆為何適合戶外環境。\n📚 出處：英語形容詞辨義與語境線索「戶外用品的耐用性」",
+   "psg": "All that you will need to decorate your birdhouse are a few simple tools you probably already have at home. You also need some paint. When painting the birdhouse, make sure the paint is safe for the birds as well as 34 enough for an outdoor setting. Exterior latex paint is ideal. But this type of paint tends to be sold in large quantities and can be costly if you are using a 35 of colors. Many craft stores now carry small containers of exterior latex or exterior acrylic craft paints in a 36 spectrum of colors. These paints will 37 your birdhouse project well. Use white and black or dark brown paints to lighten or darken your colors. Finding all the supplies you will need and preparing your work space before you begin to paint will make decorating the birdhouse more pleasant and cleanup easier."
   },
   {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 35 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "dynasty",
+    "facility",
+    "majesty",
+    "variety"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/102080_801_0204_35.webp",
-   "exp": "✅ (D) 「a variety of colors」指多種顏色。油漆按大容量販售，若每種顏色都要買一桶，花費自然較高。\n❌ (A) 「dynasty」指王朝，無法表示顏色的種類。\n❌ (B) 「facility」可指設施，不能用來表達顏色多樣。\n❌ (C) 「majesty」指威嚴或莊嚴，與購買多色油漆的成本無關。\n📚 出處：英語數量片語「a variety of＋複數名詞」"
+   "exp": "✅ (D) 「a variety of colors」指多種顏色。油漆按大容量販售，若每種顏色都要買一桶，花費自然較高。\n❌ (A) 「dynasty」指王朝，無法表示顏色的種類。\n❌ (B) 「facility」可指設施，不能用來表達顏色多樣。\n❌ (C) 「majesty」指威嚴或莊嚴，與購買多色油漆的成本無關。\n📚 出處：英語數量片語「a variety of＋複數名詞」",
+   "psg": "All that you will need to decorate your birdhouse are a few simple tools you probably already have at home. You also need some paint. When painting the birdhouse, make sure the paint is safe for the birds as well as 34 enough for an outdoor setting. Exterior latex paint is ideal. But this type of paint tends to be sold in large quantities and can be costly if you are using a 35 of colors. Many craft stores now carry small containers of exterior latex or exterior acrylic craft paints in a 36 spectrum of colors. These paints will 37 your birdhouse project well. Use white and black or dark brown paints to lighten or darken your colors. Finding all the supplies you will need and preparing your work space before you begin to paint will make decorating the birdhouse more pleasant and cleanup easier."
   },
   {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 36 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "high",
+    "long",
+    "tall",
+    "wide"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/102080_801_0204_36.webp",
-   "exp": "✅ (D) 「a wide spectrum of colors」意為涵蓋多種色彩。「spectrum」在此指可選顏色的範圍，用「wide」表示範圍廣。\n❌ (A) 「high」表示高度或程度高，不能表達顏色種類多。\n❌ (B) 「long」形容長度或時間，與色彩範圍的慣用搭配不合。\n❌ (C) 「tall」描述人或物的高度，不適合形容抽象範圍。\n📚 出處：英語形容詞與名詞搭配「a wide spectrum of」"
+   "exp": "✅ (D) 「a wide spectrum of colors」意為涵蓋多種色彩。「spectrum」在此指可選顏色的範圍，用「wide」表示範圍廣。\n❌ (A) 「high」表示高度或程度高，不能表達顏色種類多。\n❌ (B) 「long」形容長度或時間，與色彩範圍的慣用搭配不合。\n❌ (C) 「tall」描述人或物的高度，不適合形容抽象範圍。\n📚 出處：英語形容詞與名詞搭配「a wide spectrum of」",
+   "psg": "All that you will need to decorate your birdhouse are a few simple tools you probably already have at home. You also need some paint. When painting the birdhouse, make sure the paint is safe for the birds as well as 34 enough for an outdoor setting. Exterior latex paint is ideal. But this type of paint tends to be sold in large quantities and can be costly if you are using a 35 of colors. Many craft stores now carry small containers of exterior latex or exterior acrylic craft paints in a 36 spectrum of colors. These paints will 37 your birdhouse project well. Use white and black or dark brown paints to lighten or darken your colors. Finding all the supplies you will need and preparing your work space before you begin to paint will make decorating the birdhouse more pleasant and cleanup easier."
   },
   {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "A. build ＿＿＿ B. reserve ＿＿＿ C. serve ＿＿＿ D. describe請回答第 38 題至第 42 題：In 1368, a Buddhist monk called Chu Yuan-chang led a revolt in China against the Mongols, who ruled China at that",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "build",
+    "reserve",
+    "serve",
+    "describe"
    ],
-   "needfig": true,
-   "fig": "img/q/102080_801_0204_37.webp",
    "a": 2,
-   "exp": "✅ (C) 「serve」在此指滿足某項需要。「serve your birdhouse project well」表示這些油漆很適合用來裝飾鳥屋。\n❌ (A) 「build」指建造，油漆的用途是上色，無法建造鳥屋。\n❌ (B) 「reserve」指預留或保留，與油漆的適用性無關。\n❌ (D) 「describe」指用語言描述，油漆本身不會說明這項計畫。\n📚 出處：英語動詞多義與搭配「serve … well」"
+   "exp": "✅ (C) 「serve」在此指滿足某項需要。「serve your birdhouse project well」表示這些油漆很適合用來裝飾鳥屋。\n❌ (A) 「build」指建造，油漆的用途是上色，無法建造鳥屋。\n❌ (B) 「reserve」指預留或保留，與油漆的適用性無關。\n❌ (D) 「describe」指用語言描述，油漆本身不會說明這項計畫。\n📚 出處：英語動詞多義與搭配「serve … well」",
+   "psg": "All that you will need to decorate your birdhouse are a few simple tools you probably already have at home. You also need some paint. When painting the birdhouse, make sure the paint is safe for the birds as well as 34 enough for an outdoor setting. Exterior latex paint is ideal. But this type of paint tends to be sold in large quantities and can be costly if you are using a 35 of colors. Many craft stores now carry small containers of exterior latex or exterior acrylic craft paints in a 36 spectrum of colors. These paints will 37 your birdhouse project well. Use white and black or dark brown paints to lighten or darken your colors. Finding all the supplies you will need and preparing your work space before you begin to paint will make decorating the birdhouse more pleasant and cleanup easier."
   },
   {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "found",
+    "founded",
+    "had found",
+    "was founding"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/102080_801_0204_38.webp",
-   "exp": "✅ (B) 「found」作「創立」解，過去式是「founded」。起義成功後，朱元璋建立明朝，兩件事都用簡單過去式敘述。\n❌ (A) 「found」作「創立」是原形，作過去式則是「找到」。\n❌ (C) 「had found」意為先前已找到，動詞意思不合。\n❌ (D) 「was founding」強調當時正在創立，題句敘述的是已完成的歷史事件。\n📚 出處：英語簡單過去式與動詞辨義「found／find」"
+   "exp": "✅ (B) 「found」作「創立」解，過去式是「founded」。起義成功後，朱元璋建立明朝，兩件事都用簡單過去式敘述。\n❌ (A) 「found」作「創立」是原形，作過去式則是「找到」。\n❌ (C) 「had found」意為先前已找到，動詞意思不合。\n❌ (D) 「was founding」強調當時正在創立，題句敘述的是已完成的歷史事件。\n📚 出處：英語簡單過去式與動詞辨義「found／find」",
+   "psg": "In 1368, a Buddhist monk called Chu Yuan-chang led a revolt in China against the Mongols, who ruled China at that time. His revolt succeeded and Chu Yuan-chang 38 a new family of Chinese rulers called the Ming Dynasty. The early Ming rulers extended the Great Wall of China, which had 39 been built to keep the Mongols out. They also brought the province of Yunnan 40 their control and forced Korea to pay a tribute to China. Soon, the Chinese decided to 41 from foreign contacts altogether. They were 42 and did not want anything from abroad. They regarded foreigners as barbaric, uncivilized people."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "originally",
+    "psychologically",
+    "rhetorically",
+    "voluntarily"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/102080_801_0204_39.webp",
-   "exp": "✅ (A) 「originally」指起初、原本。前句說明朝初期擴建長城，關係子句則回頭說明長城原先興建的目的。\n❌ (B) 「psychologically」指在心理層面上，不能交代興建的原意。\n❌ (C) 「rhetorically」指在修辭上，與實際建造工程無關。\n❌ (D) 「voluntarily」指自願地，文中沒有討論建造者是否自願。\n📚 出處：英語時間副詞「originally」與過去完成式被動語態"
+   "exp": "✅ (A) 「originally」指起初、原本。前句說明朝初期擴建長城，關係子句則回頭說明長城原先興建的目的。\n❌ (B) 「psychologically」指在心理層面上，不能交代興建的原意。\n❌ (C) 「rhetorically」指在修辭上，與實際建造工程無關。\n❌ (D) 「voluntarily」指自願地，文中沒有討論建造者是否自願。\n📚 出處：英語時間副詞「originally」與過去完成式被動語態",
+   "psg": "In 1368, a Buddhist monk called Chu Yuan-chang led a revolt in China against the Mongols, who ruled China at that time. His revolt succeeded and Chu Yuan-chang 38 a new family of Chinese rulers called the Ming Dynasty. The early Ming rulers extended the Great Wall of China, which had 39 been built to keep the Mongols out. They also brought the province of Yunnan 40 their control and forced Korea to pay a tribute to China. Soon, the Chinese decided to 41 from foreign contacts altogether. They were 42 and did not want anything from abroad. They regarded foreigners as barbaric, uncivilized people."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "beyond",
+    "over",
+    "under",
+    "without"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/102080_801_0204_40.webp",
-   "exp": "✅ (C) 「bring … under one’s control」意為將某人或某地納入控制。句中指明朝將雲南納入統治。\n❌ (A) 「beyond their control」表示超出他們的控制，意思相反。\n❌ (B) 「over」可出現在「control over Yunnan」，但題句的語序不同。\n❌ (D) 「without」表示沒有，無法表達取得統治權的結果。\n📚 出處：英語介系詞搭配「bring … under one’s control」"
+   "exp": "✅ (C) 「bring … under one’s control」意為將某人或某地納入控制。句中指明朝將雲南納入統治。\n❌ (A) 「beyond their control」表示超出他們的控制，意思相反。\n❌ (B) 「over」可出現在「control over Yunnan」，但題句的語序不同。\n❌ (D) 「without」表示沒有，無法表達取得統治權的結果。\n📚 出處：英語介系詞搭配「bring … under one’s control」",
+   "psg": "In 1368, a Buddhist monk called Chu Yuan-chang led a revolt in China against the Mongols, who ruled China at that time. His revolt succeeded and Chu Yuan-chang 38 a new family of Chinese rulers called the Ming Dynasty. The early Ming rulers extended the Great Wall of China, which had 39 been built to keep the Mongols out. They also brought the province of Yunnan 40 their control and forced Korea to pay a tribute to China. Soon, the Chinese decided to 41 from foreign contacts altogether. They were 42 and did not want anything from abroad. They regarded foreigners as barbaric, uncivilized people."
   },
   {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "prevent",
+    "expand",
+    "stem",
+    "withdraw"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/102080_801_0204_41.webp",
-   "exp": "✅ (D) 「withdraw from」指退出或停止參與。後文說他們不想從外國取得任何東西，可知此處指決定全面停止對外交往。\n❌ (A) 「prevent」指阻止，通常須指出阻止誰或什麼事。\n❌ (B) 「expand」指擴大，與停止往來的文意相反。\n❌ (C) 「stem from」意為源自，不能表示主動退出往來。\n📚 出處：英語動詞與介系詞搭配「withdraw from／stem from」"
+   "exp": "✅ (D) 「withdraw from」指退出或停止參與。後文說他們不想從外國取得任何東西，可知此處指決定全面停止對外交往。\n❌ (A) 「prevent」指阻止，通常須指出阻止誰或什麼事。\n❌ (B) 「expand」指擴大，與停止往來的文意相反。\n❌ (C) 「stem from」意為源自，不能表示主動退出往來。\n📚 出處：英語動詞與介系詞搭配「withdraw from／stem from」",
+   "psg": "In 1368, a Buddhist monk called Chu Yuan-chang led a revolt in China against the Mongols, who ruled China at that time. His revolt succeeded and Chu Yuan-chang 38 a new family of Chinese rulers called the Ming Dynasty. The early Ming rulers extended the Great Wall of China, which had 39 been built to keep the Mongols out. They also brought the province of Yunnan 40 their control and forced Korea to pay a tribute to China. Soon, the Chinese decided to 41 from foreign contacts altogether. They were 42 and did not want anything from abroad. They regarded foreigners as barbaric, uncivilized people."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "ready-made",
+    "family-oriented",
+    "self-sufficient",
+    "counter-balanced"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/102080_801_0204_42.webp",
-   "exp": "✅ (C) 「self-sufficient」意為自給自足的。後文說他們不想從國外取得任何東西，正好說明他們認為自身所需可以自行供應。\n❌ (A) 「ready-made」指現成的，通常形容已製好的物品。\n❌ (B) 「family-oriented」指重視家庭的，與對外物資需求無關。\n❌ (D) 「counter-balanced」指受到制衡或抵銷，文中未提相反力量。\n📚 出處：英語複合形容詞「self-sufficient」與上下文釋義"
+   "exp": "✅ (C) 「self-sufficient」意為自給自足的。後文說他們不想從國外取得任何東西，正好說明他們認為自身所需可以自行供應。\n❌ (A) 「ready-made」指現成的，通常形容已製好的物品。\n❌ (B) 「family-oriented」指重視家庭的，與對外物資需求無關。\n❌ (D) 「counter-balanced」指受到制衡或抵銷，文中未提相反力量。\n📚 出處：英語複合形容詞「self-sufficient」與上下文釋義",
+   "psg": "In 1368, a Buddhist monk called Chu Yuan-chang led a revolt in China against the Mongols, who ruled China at that time. His revolt succeeded and Chu Yuan-chang 38 a new family of Chinese rulers called the Ming Dynasty. The early Ming rulers extended the Great Wall of China, which had 39 been built to keep the Mongols out. They also brought the province of Yunnan 40 their control and forced Korea to pay a tribute to China. Soon, the Chinese decided to 41 from foreign contacts altogether. They were 42 and did not want anything from abroad. They regarded foreigners as barbaric, uncivilized people."
   },
   {
    "n": 43,

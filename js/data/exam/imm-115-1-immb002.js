@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['imm-115-1-immb002'] = {
     "connecting",
     "implying",
     "offering",
-    "pursuing請依下文回答第 41 題至第 45 題At 6 a.m. on 1 October 1964, two sleek trains set off in opposite directions in a daring experiment. The two"
+    "pursuing"
    ],
    "a": 1,
    "exp": "✅ (B) 「implying」意為「顯示、暗示」。五月出口成長 3%，這項數據顯示經濟比許多投資人原先估計的更強勁。「that」引導的子句說明數據暗示的內容。\n❌ (A) 「connecting」意為「連結」，通常用「connect A to B」表示把兩者連起來。\n❌ (C) 「offering」意為「提供」，後面可接「evidence」（證據），此處不能直接接「that」子句來表達「顯示」。\n❌ (D) 「pursuing」意為「追求」，受詞通常是目標或機會，與根據數據作出推論的語意不合。\n📚 出處：英文文法「現在分詞片語補充說明前句」與動詞搭配「imply that」"
@@ -579,76 +579,71 @@ window.APP_EXAM_PAPERS['imm-115-1-immb002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "harbors",
+    "geography",
+    "destinations",
+    "accommodation"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/115060_401_0503_41.webp"
+   "psg": "At 6 a.m. on 1 October 1964, two sleek trains set off in opposite directions in a daring experiment. The two trains reached their 41 , Tokyo and Osaka, exactly on time, at 10 a.m., depositing their passengers after a 320- mile journey that had once taken almost seven hours. This was the 42 of Japan’s Shinkansen era. 43 the 1964 Tokyo Olympic Games, the Shinkansen, or the bullet train, marked the country’s astonishing recovery from the trauma of WWII. Japan’s challenging topography and widely 44 climates, from the freezing winters of the north to the tropical humidity farther south, have made Japanese railroad engineers world leaders in rail technology. Not least of these is seismic activity. Japan is one of the most geologically unstable places on the planet, prone to earthquakes and tsunamis. Despite these factors, there has not been a single 45 as a result of a rail crash over its history. More than a means of transportation, the Shinkansen has become a potent symbol of Japan’s continuing economic and technological development."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "dawn",
+    "fall",
+    "oath",
+    "hedge"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/115060_401_0503_42.webp"
+   "psg": "At 6 a.m. on 1 October 1964, two sleek trains set off in opposite directions in a daring experiment. The two trains reached their 41 , Tokyo and Osaka, exactly on time, at 10 a.m., depositing their passengers after a 320- mile journey that had once taken almost seven hours. This was the 42 of Japan’s Shinkansen era. 43 the 1964 Tokyo Olympic Games, the Shinkansen, or the bullet train, marked the country’s astonishing recovery from the trauma of WWII. Japan’s challenging topography and widely 44 climates, from the freezing winters of the north to the tropical humidity farther south, have made Japanese railroad engineers world leaders in rail technology. Not least of these is seismic activity. Japan is one of the most geologically unstable places on the planet, prone to earthquakes and tsunamis. Despite these factors, there has not been a single 45 as a result of a rail crash over its history. More than a means of transportation, the Shinkansen has become a potent symbol of Japan’s continuing economic and technological development."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "With surprise at",
+    "On grounds of",
+    "To the extent of",
+    "In tandem with"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/115060_401_0503_43.webp"
+   "psg": "At 6 a.m. on 1 October 1964, two sleek trains set off in opposite directions in a daring experiment. The two trains reached their 41 , Tokyo and Osaka, exactly on time, at 10 a.m., depositing their passengers after a 320- mile journey that had once taken almost seven hours. This was the 42 of Japan’s Shinkansen era. 43 the 1964 Tokyo Olympic Games, the Shinkansen, or the bullet train, marked the country’s astonishing recovery from the trauma of WWII. Japan’s challenging topography and widely 44 climates, from the freezing winters of the north to the tropical humidity farther south, have made Japanese railroad engineers world leaders in rail technology. Not least of these is seismic activity. Japan is one of the most geologically unstable places on the planet, prone to earthquakes and tsunamis. Despite these factors, there has not been a single 45 as a result of a rail crash over its history. More than a means of transportation, the Shinkansen has become a potent symbol of Japan’s continuing economic and technological development."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "steady",
+    "similar",
+    "constant",
+    "varying"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/115060_401_0503_44.webp"
+   "psg": "At 6 a.m. on 1 October 1964, two sleek trains set off in opposite directions in a daring experiment. The two trains reached their 41 , Tokyo and Osaka, exactly on time, at 10 a.m., depositing their passengers after a 320- mile journey that had once taken almost seven hours. This was the 42 of Japan’s Shinkansen era. 43 the 1964 Tokyo Olympic Games, the Shinkansen, or the bullet train, marked the country’s astonishing recovery from the trauma of WWII. Japan’s challenging topography and widely 44 climates, from the freezing winters of the north to the tropical humidity farther south, have made Japanese railroad engineers world leaders in rail technology. Not least of these is seismic activity. Japan is one of the most geologically unstable places on the planet, prone to earthquakes and tsunamis. Despite these factors, there has not been a single 45 as a result of a rail crash over its history. More than a means of transportation, the Shinkansen has become a potent symbol of Japan’s continuing economic and technological development."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "residue",
+    "creation",
+    "compression",
+    "fatality"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/115060_401_0503_45.webp"
+   "psg": "At 6 a.m. on 1 October 1964, two sleek trains set off in opposite directions in a daring experiment. The two trains reached their 41 , Tokyo and Osaka, exactly on time, at 10 a.m., depositing their passengers after a 320- mile journey that had once taken almost seven hours. This was the 42 of Japan’s Shinkansen era. 43 the 1964 Tokyo Olympic Games, the Shinkansen, or the bullet train, marked the country’s astonishing recovery from the trauma of WWII. Japan’s challenging topography and widely 44 climates, from the freezing winters of the north to the tropical humidity farther south, have made Japanese railroad engineers world leaders in rail technology. Not least of these is seismic activity. Japan is one of the most geologically unstable places on the planet, prone to earthquakes and tsunamis. Despite these factors, there has not been a single 45 as a result of a rail crash over its history. More than a means of transportation, the Shinkansen has become a potent symbol of Japan’s continuing economic and technological development."
   },
   {
    "n": 46,

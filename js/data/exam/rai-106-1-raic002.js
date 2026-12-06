@@ -644,7 +644,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raic002'] = {
     "dirty",
     "salty",
     "tasty",
-    "horribleFanta is a world famous fruit-flavored carbonated soft drink. Today, there are more than 100 flavors all"
+    "horrible"
    ],
    "a": 2
   },
@@ -659,7 +659,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic002'] = {
     "The secret recipes of Fanta.",
     "The variation of soft drinks."
    ],
-   "a": 1
+   "a": 1,
+   "psg": "Fanta is a world famous fruit-flavored carbonated soft drink. Today, there are more than 100 flavors all over the world. However, few know that the birth of this tasty drink is associated with Nazi Germany. During WWII, there was a trading ban between the United States and Germany, which meant the Coca-Cola syrup was not allowed to be imported to the manufacturer in Germany. Max Keith, the head of the German Coca-Cola company, decided to develop a new soft drink in place of Coke, using ingredients available in the country at that time. He used apple fiber, leftover from cider pressing, and whey, a byproduct from cheese making, to develop a yellow-colored drink. Keith asked his employees to use their “Fantasie” (the German word for imagination) and create an impressive name for this new product. On hearing this, one of the employees Joe Knipp immediately came up with the name Fanta. Little did Keith and Knipp know that the mixture of leftovers would soon become popular and someday even take the world by storm. Throughout the war, the flavor of Fanta varied depending on what ingredients were available. Despite the severe devastation in Germany during the war, the company maintained stable profits, with an annual production of sixty million bottles. After the war, Fanta was introduced to the United States. Today, Fanta is available in 188 countries. Of the 100 flavors, Fanta Orange is the most popular one. Some flavors are available in some countries only. For example, in Japan there is Japanese Peach Fanta, and in Hong Kong there is Sour Green Apple Fanta. In Germany, elderflower is used to produce Fanta. Fanta never stops renewing itself, either by creating new flavors, bottles or with captivating advertising campaigns."
   },
   {
    "n": 47,
@@ -672,7 +673,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic002'] = {
     "Top priority.",
     "Creative thinking."
    ],
-   "a": 3
+   "a": 3,
+   "psg": "Fanta is a world famous fruit-flavored carbonated soft drink. Today, there are more than 100 flavors all over the world. However, few know that the birth of this tasty drink is associated with Nazi Germany. During WWII, there was a trading ban between the United States and Germany, which meant the Coca-Cola syrup was not allowed to be imported to the manufacturer in Germany. Max Keith, the head of the German Coca-Cola company, decided to develop a new soft drink in place of Coke, using ingredients available in the country at that time. He used apple fiber, leftover from cider pressing, and whey, a byproduct from cheese making, to develop a yellow-colored drink. Keith asked his employees to use their “Fantasie” (the German word for imagination) and create an impressive name for this new product. On hearing this, one of the employees Joe Knipp immediately came up with the name Fanta. Little did Keith and Knipp know that the mixture of leftovers would soon become popular and someday even take the world by storm. Throughout the war, the flavor of Fanta varied depending on what ingredients were available. Despite the severe devastation in Germany during the war, the company maintained stable profits, with an annual production of sixty million bottles. After the war, Fanta was introduced to the United States. Today, Fanta is available in 188 countries. Of the 100 flavors, Fanta Orange is the most popular one. Some flavors are available in some countries only. For example, in Japan there is Japanese Peach Fanta, and in Hong Kong there is Sour Green Apple Fanta. In Germany, elderflower is used to produce Fanta. Fanta never stops renewing itself, either by creating new flavors, bottles or with captivating advertising campaigns."
   },
   {
    "n": 48,
@@ -685,7 +687,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic002'] = {
     "Sales of Coke were dropping due to the breakout of WWII.",
     "He couldn’t get the syrup needed for the production of Coke."
    ],
-   "a": 3
+   "a": 3,
+   "psg": "Fanta is a world famous fruit-flavored carbonated soft drink. Today, there are more than 100 flavors all over the world. However, few know that the birth of this tasty drink is associated with Nazi Germany. During WWII, there was a trading ban between the United States and Germany, which meant the Coca-Cola syrup was not allowed to be imported to the manufacturer in Germany. Max Keith, the head of the German Coca-Cola company, decided to develop a new soft drink in place of Coke, using ingredients available in the country at that time. He used apple fiber, leftover from cider pressing, and whey, a byproduct from cheese making, to develop a yellow-colored drink. Keith asked his employees to use their “Fantasie” (the German word for imagination) and create an impressive name for this new product. On hearing this, one of the employees Joe Knipp immediately came up with the name Fanta. Little did Keith and Knipp know that the mixture of leftovers would soon become popular and someday even take the world by storm. Throughout the war, the flavor of Fanta varied depending on what ingredients were available. Despite the severe devastation in Germany during the war, the company maintained stable profits, with an annual production of sixty million bottles. After the war, Fanta was introduced to the United States. Today, Fanta is available in 188 countries. Of the 100 flavors, Fanta Orange is the most popular one. Some flavors are available in some countries only. For example, in Japan there is Japanese Peach Fanta, and in Hong Kong there is Sour Green Apple Fanta. In Germany, elderflower is used to produce Fanta. Fanta never stops renewing itself, either by creating new flavors, bottles or with captivating advertising campaigns."
   },
   {
    "n": 49,
@@ -698,7 +701,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic002'] = {
     "The war didn’t stop people from consuming this tasty drink.",
     "The recipe of Fanta was invented by the employee Joe Knipp."
    ],
-   "a": 2
+   "a": 2,
+   "psg": "Fanta is a world famous fruit-flavored carbonated soft drink. Today, there are more than 100 flavors all over the world. However, few know that the birth of this tasty drink is associated with Nazi Germany. During WWII, there was a trading ban between the United States and Germany, which meant the Coca-Cola syrup was not allowed to be imported to the manufacturer in Germany. Max Keith, the head of the German Coca-Cola company, decided to develop a new soft drink in place of Coke, using ingredients available in the country at that time. He used apple fiber, leftover from cider pressing, and whey, a byproduct from cheese making, to develop a yellow-colored drink. Keith asked his employees to use their “Fantasie” (the German word for imagination) and create an impressive name for this new product. On hearing this, one of the employees Joe Knipp immediately came up with the name Fanta. Little did Keith and Knipp know that the mixture of leftovers would soon become popular and someday even take the world by storm. Throughout the war, the flavor of Fanta varied depending on what ingredients were available. Despite the severe devastation in Germany during the war, the company maintained stable profits, with an annual production of sixty million bottles. After the war, Fanta was introduced to the United States. Today, Fanta is available in 188 countries. Of the 100 flavors, Fanta Orange is the most popular one. Some flavors are available in some countries only. For example, in Japan there is Japanese Peach Fanta, and in Hong Kong there is Sour Green Apple Fanta. In Germany, elderflower is used to produce Fanta. Fanta never stops renewing itself, either by creating new flavors, bottles or with captivating advertising campaigns."
   },
   {
    "n": 50,
@@ -711,7 +715,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic002'] = {
     "Fanta Orange was favored by a small group of people.",
     "The production of Fanta was forced to stop for a while after the war."
    ],
-   "a": 1
+   "a": 1,
+   "psg": "Fanta is a world famous fruit-flavored carbonated soft drink. Today, there are more than 100 flavors all over the world. However, few know that the birth of this tasty drink is associated with Nazi Germany. During WWII, there was a trading ban between the United States and Germany, which meant the Coca-Cola syrup was not allowed to be imported to the manufacturer in Germany. Max Keith, the head of the German Coca-Cola company, decided to develop a new soft drink in place of Coke, using ingredients available in the country at that time. He used apple fiber, leftover from cider pressing, and whey, a byproduct from cheese making, to develop a yellow-colored drink. Keith asked his employees to use their “Fantasie” (the German word for imagination) and create an impressive name for this new product. On hearing this, one of the employees Joe Knipp immediately came up with the name Fanta. Little did Keith and Knipp know that the mixture of leftovers would soon become popular and someday even take the world by storm. Throughout the war, the flavor of Fanta varied depending on what ingredients were available. Despite the severe devastation in Germany during the war, the company maintained stable profits, with an annual production of sixty million bottles. After the war, Fanta was introduced to the United States. Today, Fanta is available in 188 countries. Of the 100 flavors, Fanta Orange is the most popular one. Some flavors are available in some countries only. For example, in Japan there is Japanese Peach Fanta, and in Hong Kong there is Sour Green Apple Fanta. In Germany, elderflower is used to produce Fanta. Fanta never stops renewing itself, either by creating new flavors, bottles or with captivating advertising campaigns."
   }
  ]
 };

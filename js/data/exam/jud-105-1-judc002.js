@@ -568,7 +568,7 @@ window.APP_EXAM_PAPERS['jud-105-1-judc002'] = {
     "difference",
     "difficulty",
     "action",
-    "addition請依下文回答第 41 題至第 45 題：The Philippines’ most active volcano is showing signs of ＿＿＿ 41 . Mount Mayon, located in the eastern"
+    "addition"
    ],
    "a": 1,
    "exp": "✅ (B) 「without difficulty」意為「毫不困難地」，呼應前句「作業很簡單」，句意「我毫不費力就寫完了」。\n❌ (A) 「without difference」意為「沒有差別」，與完成作業語意不合。\n❌ (C) 「without action」意為「沒有行動」，沒有行動就不可能完成作業。\n❌ (D) 「without addition」意為「沒有加法／增加」，語意不通。\n📚 出處：英文片語—「without difficulty」（毫不困難地）"
@@ -577,76 +577,71 @@ window.APP_EXAM_PAPERS['jud-105-1-judc002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "awakening",
+    "dying",
+    "firing",
+    "sleeping"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/105120_301_0305_41.webp"
+   "psg": "The Philippines’ most active volcano is showing signs of 41 . Mount Mayon, located in the eastern Philippines, has been sending huge chunks of lava 42 down its slopes in a gradual eruption that could soon turn colossal. The Philippine Institute of Volcanology and Seismology has warned that a “hazardous eruption” of the volcano is possible within just a few weeks. Mayon has erupted 50 times in the 43 500 years. An eruption in 1993 caused 79 deaths, 44 subsequent eruptions forced thousands of people in nearby villages to evacuate. The most 45 volcanic eruption was in 1813, when the entire town of Cagsawa was wiped out. “We are praying that it would not be the worst-case scenario,” said Herbie Aguas, mayor Santo Domingo, one of the villages closest to the volcano."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "walking",
+    "throwing",
+    "rolling",
+    "driving"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105120_301_0305_42.webp"
+   "psg": "The Philippines’ most active volcano is showing signs of 41 . Mount Mayon, located in the eastern Philippines, has been sending huge chunks of lava 42 down its slopes in a gradual eruption that could soon turn colossal. The Philippine Institute of Volcanology and Seismology has warned that a “hazardous eruption” of the volcano is possible within just a few weeks. Mayon has erupted 50 times in the 43 500 years. An eruption in 1993 caused 79 deaths, 44 subsequent eruptions forced thousands of people in nearby villages to evacuate. The most 45 volcanic eruption was in 1813, when the entire town of Cagsawa was wiped out. “We are praying that it would not be the worst-case scenario,” said Herbie Aguas, mayor Santo Domingo, one of the villages closest to the volcano."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "almost",
+    "exact",
+    "future",
+    "past"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/105120_301_0305_43.webp"
+   "psg": "The Philippines’ most active volcano is showing signs of 41 . Mount Mayon, located in the eastern Philippines, has been sending huge chunks of lava 42 down its slopes in a gradual eruption that could soon turn colossal. The Philippine Institute of Volcanology and Seismology has warned that a “hazardous eruption” of the volcano is possible within just a few weeks. Mayon has erupted 50 times in the 43 500 years. An eruption in 1993 caused 79 deaths, 44 subsequent eruptions forced thousands of people in nearby villages to evacuate. The most 45 volcanic eruption was in 1813, when the entire town of Cagsawa was wiped out. “We are praying that it would not be the worst-case scenario,” said Herbie Aguas, mayor Santo Domingo, one of the villages closest to the volcano."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "and",
+    "so",
+    "for",
+    "since"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/105120_301_0305_44.webp"
+   "psg": "The Philippines’ most active volcano is showing signs of 41 . Mount Mayon, located in the eastern Philippines, has been sending huge chunks of lava 42 down its slopes in a gradual eruption that could soon turn colossal. The Philippine Institute of Volcanology and Seismology has warned that a “hazardous eruption” of the volcano is possible within just a few weeks. Mayon has erupted 50 times in the 43 500 years. An eruption in 1993 caused 79 deaths, 44 subsequent eruptions forced thousands of people in nearby villages to evacuate. The most 45 volcanic eruption was in 1813, when the entire town of Cagsawa was wiped out. “We are praying that it would not be the worst-case scenario,” said Herbie Aguas, mayor Santo Domingo, one of the villages closest to the volcano."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "contagious",
+    "destructive",
+    "minimal",
+    "marvelous"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/105120_301_0305_45.webp"
+   "psg": "The Philippines’ most active volcano is showing signs of 41 . Mount Mayon, located in the eastern Philippines, has been sending huge chunks of lava 42 down its slopes in a gradual eruption that could soon turn colossal. The Philippine Institute of Volcanology and Seismology has warned that a “hazardous eruption” of the volcano is possible within just a few weeks. Mayon has erupted 50 times in the 43 500 years. An eruption in 1993 caused 79 deaths, 44 subsequent eruptions forced thousands of people in nearby villages to evacuate. The most 45 volcanic eruption was in 1813, when the entire town of Cagsawa was wiped out. “We are praying that it would not be the worst-case scenario,” said Herbie Aguas, mayor Santo Domingo, one of the villages closest to the volcano."
   },
   {
    "n": 46,

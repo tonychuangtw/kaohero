@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['jud-115-1-judb002'] = {
     "grades",
     "gains",
     "grinds",
-    "glides請依下文回答第 41 題到第 45 題：Anxiety and depression among school-aged children and teens in the United States are on the rise. Recent research"
+    "glides"
    ],
    "a": 2,
    "exp": "✅ (C) 「grind one's teeth」是磨牙。句意：Sally 一直抱怨她丈夫睡覺時磨牙。\n❌ (A) 「grade」是評分、分級，語意不通。\n❌ (B) 「gain」是獲得，語意不通。\n❌ (D) 「glide」是滑行，不接 teeth 當受詞。\n📚 出處：英文字彙－常用搭配（grind one's teeth）"
@@ -579,81 +579,76 @@ window.APP_EXAM_PAPERS['jud-115-1-judb002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "contesting",
+    "contending",
+    "contracting",
+    "contributing"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/115120_201_0204_41.webp",
-   "exp": "✅ (D) 「a contributing factor」是促成因素。文章先說兒童焦慮、憂鬱增加，再說研究指出獨立遊戲（的減少）是其中一個相關因素，用 contributing 最合理。\n❌ (A) 「contesting」是爭奪、質疑，不能修飾 factor。\n❌ (B) 「contending」是競爭的，語意不合。\n❌ (C) 「contracting」是收縮、訂約，語意不合。\n📚 出處：英文克漏字－字彙搭配（contributing factor）"
+   "exp": "✅ (D) 「a contributing factor」是促成因素。文章先說兒童焦慮、憂鬱增加，再說研究指出獨立遊戲（的減少）是其中一個相關因素，用 contributing 最合理。\n❌ (A) 「contesting」是爭奪、質疑，不能修飾 factor。\n❌ (B) 「contending」是競爭的，語意不合。\n❌ (C) 「contracting」是收縮、訂約，語意不合。\n📚 出處：英文克漏字－字彙搭配（contributing factor）",
+   "psg": "Anxiety and depression among school-aged children and teens in the United States are on the rise. Recent research in child development points to independent \"child's play\" as a 41 factor. Independent activity, especially play, is a direct source of children's happiness and a way to build long-term psychological 42 . Opportunities for children and teens to play and engage in activities that involve some degree of risk and personal responsibility away from adults, 43 , have declined over decades. Between 1950 and 2010, the average length of the school year in the U.S. increased by five weeks, and by 2014, the average time 44 in recess for elementary schools was just 26.9 minutes a day. The rise in school time and pressure to achieve may have impacted mental health not only by detracting 45 time for independent activities but also by fear of academic failure. It is suggested doctors and public policy makers need to promote change by recognizing that children need ever-increasing opportunities to manage their own activities independently."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "reliance",
+    "resistance",
+    "residence",
+    "resonance"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/115120_201_0204_42.webp",
-   "exp": "✅ (B) 句意：獨立遊戲是兒童快樂的直接來源，也是建立長期心理「resistance」（抵抗力、韌性）的方式，指抵抗心理壓力的能力，符合上下文。\n❌ (A) 「reliance」是依賴，與「獨立」活動的主旨相反。\n❌ (C) 「residence」是住所，語意不通。\n❌ (D) 「resonance」是共鳴，與建立心理能力無關。\n📚 出處：英文克漏字－字彙辨析（resistance）"
+   "exp": "✅ (B) 句意：獨立遊戲是兒童快樂的直接來源，也是建立長期心理「resistance」（抵抗力、韌性）的方式，指抵抗心理壓力的能力，符合上下文。\n❌ (A) 「reliance」是依賴，與「獨立」活動的主旨相反。\n❌ (C) 「residence」是住所，語意不通。\n❌ (D) 「resonance」是共鳴，與建立心理能力無關。\n📚 出處：英文克漏字－字彙辨析（resistance）",
+   "psg": "Anxiety and depression among school-aged children and teens in the United States are on the rise. Recent research in child development points to independent \"child's play\" as a 41 factor. Independent activity, especially play, is a direct source of children's happiness and a way to build long-term psychological 42 . Opportunities for children and teens to play and engage in activities that involve some degree of risk and personal responsibility away from adults, 43 , have declined over decades. Between 1950 and 2010, the average length of the school year in the U.S. increased by five weeks, and by 2014, the average time 44 in recess for elementary schools was just 26.9 minutes a day. The rise in school time and pressure to achieve may have impacted mental health not only by detracting 45 time for independent activities but also by fear of academic failure. It is suggested doctors and public policy makers need to promote change by recognizing that children need ever-increasing opportunities to manage their own activities independently."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "however",
+    "likewise",
+    "moreover",
+    "therefore"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/115120_201_0204_43.webp",
-   "exp": "✅ (A) 前文說獨立遊戲對兒童很重要，此處說這類機會數十年來卻減少了，前後語意轉折，用「however」（然而）。\n❌ (B) 「likewise」是同樣地，表示相似，不是轉折。\n❌ (C) 「moreover」是此外，表示補充，不是轉折。\n❌ (D) 「therefore」是因此，表示因果，前後並非因果關係。\n📚 出處：英文克漏字－轉折連接副詞（however）"
+   "exp": "✅ (A) 前文說獨立遊戲對兒童很重要，此處說這類機會數十年來卻減少了，前後語意轉折，用「however」（然而）。\n❌ (B) 「likewise」是同樣地，表示相似，不是轉折。\n❌ (C) 「moreover」是此外，表示補充，不是轉折。\n❌ (D) 「therefore」是因此，表示因果，前後並非因果關係。\n📚 出處：英文克漏字－轉折連接副詞（however）",
+   "psg": "Anxiety and depression among school-aged children and teens in the United States are on the rise. Recent research in child development points to independent \"child's play\" as a 41 factor. Independent activity, especially play, is a direct source of children's happiness and a way to build long-term psychological 42 . Opportunities for children and teens to play and engage in activities that involve some degree of risk and personal responsibility away from adults, 43 , have declined over decades. Between 1950 and 2010, the average length of the school year in the U.S. increased by five weeks, and by 2014, the average time 44 in recess for elementary schools was just 26.9 minutes a day. The rise in school time and pressure to achieve may have impacted mental health not only by detracting 45 time for independent activities but also by fear of academic failure. It is suggested doctors and public policy makers need to promote change by recognizing that children need ever-increasing opportunities to manage their own activities independently."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "spend",
+    "spent",
+    "spends",
+    "spending"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/115120_201_0204_44.webp",
-   "exp": "✅ (B) 「the average time spent in recess」中「spent」是過去分詞當後位修飾，表示被動「花在下課休息的時間」，句子主要動詞是後面的 was。\n❌ (A) 「spend」是原形動詞，句中已有主要動詞 was，不能再放一個動詞。\n❌ (C) 「spends」是現在式單數動詞，同樣造成兩個主要動詞。\n❌ (D) 「spending」現在分詞表主動，時間不會「花費」，語意應為被動。\n📚 出處：英文文法－分詞後位修飾（過去分詞表被動）"
+   "exp": "✅ (B) 「the average time spent in recess」中「spent」是過去分詞當後位修飾，表示被動「花在下課休息的時間」，句子主要動詞是後面的 was。\n❌ (A) 「spend」是原形動詞，句中已有主要動詞 was，不能再放一個動詞。\n❌ (C) 「spends」是現在式單數動詞，同樣造成兩個主要動詞。\n❌ (D) 「spending」現在分詞表主動，時間不會「花費」，語意應為被動。\n📚 出處：英文文法－分詞後位修飾（過去分詞表被動）",
+   "psg": "Anxiety and depression among school-aged children and teens in the United States are on the rise. Recent research in child development points to independent \"child's play\" as a 41 factor. Independent activity, especially play, is a direct source of children's happiness and a way to build long-term psychological 42 . Opportunities for children and teens to play and engage in activities that involve some degree of risk and personal responsibility away from adults, 43 , have declined over decades. Between 1950 and 2010, the average length of the school year in the U.S. increased by five weeks, and by 2014, the average time 44 in recess for elementary schools was just 26.9 minutes a day. The rise in school time and pressure to achieve may have impacted mental health not only by detracting 45 time for independent activities but also by fear of academic failure. It is suggested doctors and public policy makers need to promote change by recognizing that children need ever-increasing opportunities to manage their own activities independently."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "A. to ＿＿＿ B. for ＿＿＿ C. away ＿＿＿ D. from請依下文回答第 46 題到第 50 題：Japan plans to boost its tumbling birth rate by funding artificial intelligence matchmaking schemes to help residents",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "to",
+    "for",
+    "away",
+    "from"
    ],
-   "needfig": true,
-   "fig": "img/q/115120_201_0204_45.webp",
    "a": 3,
-   "exp": "✅ (D) 「detract from」是固定搭配，意思是減損、使減少。句意：上課時間增加和成就壓力，不只減少了獨立活動的時間，還造成對課業失敗的恐懼。\n❌ (A) 「detract to」不是正確搭配。\n❌ (B) 「detract for」不是正確搭配。\n❌ (C) 「away」是副詞，「detract away time」不合文法。\n📚 出處：英文文法－動詞與介系詞搭配（detract from）"
+   "exp": "✅ (D) 「detract from」是固定搭配，意思是減損、使減少。句意：上課時間增加和成就壓力，不只減少了獨立活動的時間，還造成對課業失敗的恐懼。\n❌ (A) 「detract to」不是正確搭配。\n❌ (B) 「detract for」不是正確搭配。\n❌ (C) 「away」是副詞，「detract away time」不合文法。\n📚 出處：英文文法－動詞與介系詞搭配（detract from）",
+   "psg": "Anxiety and depression among school-aged children and teens in the United States are on the rise. Recent research in child development points to independent \"child's play\" as a 41 factor. Independent activity, especially play, is a direct source of children's happiness and a way to build long-term psychological 42 . Opportunities for children and teens to play and engage in activities that involve some degree of risk and personal responsibility away from adults, 43 , have declined over decades. Between 1950 and 2010, the average length of the school year in the U.S. increased by five weeks, and by 2014, the average time 44 in recess for elementary schools was just 26.9 minutes a day. The rise in school time and pressure to achieve may have impacted mental health not only by detracting 45 time for independent activities but also by fear of academic failure. It is suggested doctors and public policy makers need to promote change by recognizing that children need ever-increasing opportunities to manage their own activities independently."
   },
   {
    "n": 46,
@@ -667,7 +662,8 @@ window.APP_EXAM_PAPERS['jud-115-1-judb002'] = {
     "Japan will use AI to help young couples have more jobs."
    ],
    "a": 1,
-   "exp": "✅ (B) 全文從第一句起就講日本計畫資助以 AI 進行婚配媒合，幫居民找到伴侶，以提高出生率，所以主旨是用 AI 協助人們、藉此提升出生率。\n❌ (A) 出生數創新低只是第一段的背景資料，不是全文主旨。\n❌ (C) 文中說的是補助地方政府使用 AI 媒合系統，不是需要更多 AI 機器。\n❌ (D) 文中 AI 是用來配對交往對象，不是幫人找工作。\n📚 出處：英文閱讀測驗－主旨題"
+   "exp": "✅ (B) 全文從第一句起就講日本計畫資助以 AI 進行婚配媒合，幫居民找到伴侶，以提高出生率，所以主旨是用 AI 協助人們、藉此提升出生率。\n❌ (A) 出生數創新低只是第一段的背景資料，不是全文主旨。\n❌ (C) 文中說的是補助地方政府使用 AI 媒合系統，不是需要更多 AI 機器。\n❌ (D) 文中 AI 是用來配對交往對象，不是幫人找工作。\n📚 出處：英文閱讀測驗－主旨題",
+   "psg": "Japan plans to boost its tumbling birth rate by funding artificial intelligence matchmaking schemes to help residents find love. Last year the number of babies born in Japan fell below 865,000 - a record low. The fast-greying nation has long been searching for ways to reverse one of the world's lowest fertility rates. Boosting the use of AI tech is one of its latest efforts. From next year it will subsidize local governments already running or starting projects that use AI to pair people up. The government plans to allocate local authorities 2 billion yen to boost the birth rate. Many already offer human- run matchmaking services and some have introduced AI systems in the hope they will perform a more sophisticated analysis of the standardized forms where people submit their details. Some of the existing systems are limited to considering criteria such as income and age, only producing a result if there is an exact match. Local media say that the funding is meant to help the government use more expensive, advanced systems that take things like hobbies and values into account. Sachiko Horiguchi, a socio-cultural and medical anthropologist at Japan's Temple University, thinks there are better ways for the government to bump up the birth rate than subsidizing AI matchmaking - such as helping young people earning low wages. She pointed to a recent report which suggests a link between lower income levels and the loss of interest in romantic relationships among young Japanese adults. Japan's population is projected to fall from a peak of 128 million in 2017 to less than 53 million by the end of the century. By helping local governments run AI-powered matchmaking initiatives, it is hoped that the nation's declining birthrate can be reversed."
   },
   {
    "n": 47,
@@ -681,7 +677,8 @@ window.APP_EXAM_PAPERS['jud-115-1-judb002'] = {
     "They will offer 2 billion yen to boost people's income levels."
    ],
    "a": 0,
-   "exp": "✅ (A) 第二段指出部分現有系統只考慮收入、年齡等條件，且只有完全符合時才會產生結果，可見現有系統配對效果不佳。\n❌ (B) 文中說許多地方政府已經提供人工媒合服務，所以「從未辦過」錯誤。\n❌ (C) 文中沒有說新系統不需要個人資料，反而會考慮興趣、價值觀等更多資訊。\n❌ (D) 20 億日圓是中央政府撥給地方政府用來提高出生率，不是用來提高收入。\n📚 出處：英文閱讀測驗－細節題"
+   "exp": "✅ (A) 第二段指出部分現有系統只考慮收入、年齡等條件，且只有完全符合時才會產生結果，可見現有系統配對效果不佳。\n❌ (B) 文中說許多地方政府已經提供人工媒合服務，所以「從未辦過」錯誤。\n❌ (C) 文中沒有說新系統不需要個人資料，反而會考慮興趣、價值觀等更多資訊。\n❌ (D) 20 億日圓是中央政府撥給地方政府用來提高出生率，不是用來提高收入。\n📚 出處：英文閱讀測驗－細節題",
+   "psg": "Japan plans to boost its tumbling birth rate by funding artificial intelligence matchmaking schemes to help residents find love. Last year the number of babies born in Japan fell below 865,000 - a record low. The fast-greying nation has long been searching for ways to reverse one of the world's lowest fertility rates. Boosting the use of AI tech is one of its latest efforts. From next year it will subsidize local governments already running or starting projects that use AI to pair people up. The government plans to allocate local authorities 2 billion yen to boost the birth rate. Many already offer human- run matchmaking services and some have introduced AI systems in the hope they will perform a more sophisticated analysis of the standardized forms where people submit their details. Some of the existing systems are limited to considering criteria such as income and age, only producing a result if there is an exact match. Local media say that the funding is meant to help the government use more expensive, advanced systems that take things like hobbies and values into account. Sachiko Horiguchi, a socio-cultural and medical anthropologist at Japan's Temple University, thinks there are better ways for the government to bump up the birth rate than subsidizing AI matchmaking - such as helping young people earning low wages. She pointed to a recent report which suggests a link between lower income levels and the loss of interest in romantic relationships among young Japanese adults. Japan's population is projected to fall from a peak of 128 million in 2017 to less than 53 million by the end of the century. By helping local governments run AI-powered matchmaking initiatives, it is hoped that the nation's declining birthrate can be reversed."
   },
   {
    "n": 48,
@@ -695,7 +692,8 @@ window.APP_EXAM_PAPERS['jud-115-1-judb002'] = {
     "Reduced income levels are responsible for the low birth rate."
    ],
    "a": 3,
-   "exp": "✅ (D) 堀口佐知子教授認為與其補助 AI 媒合，不如協助低薪年輕人，並引述報告指出收入較低與年輕人對戀愛失去興趣有關，即收入減少是低出生率的原因。\n❌ (A) 她沒有說 AI 服務會讓年輕人低薪，低薪是原本的問題。\n❌ (B) 文中沒有提到 AI 交友軟體受不受年輕人歡迎。\n❌ (C) 文中說的是對戀愛失去興趣，不是覺得戀愛困難，也沒有說「大多數」。\n📚 出處：英文閱讀測驗－細節題（人物觀點）"
+   "exp": "✅ (D) 堀口佐知子教授認為與其補助 AI 媒合，不如協助低薪年輕人，並引述報告指出收入較低與年輕人對戀愛失去興趣有關，即收入減少是低出生率的原因。\n❌ (A) 她沒有說 AI 服務會讓年輕人低薪，低薪是原本的問題。\n❌ (B) 文中沒有提到 AI 交友軟體受不受年輕人歡迎。\n❌ (C) 文中說的是對戀愛失去興趣，不是覺得戀愛困難，也沒有說「大多數」。\n📚 出處：英文閱讀測驗－細節題（人物觀點）",
+   "psg": "Japan plans to boost its tumbling birth rate by funding artificial intelligence matchmaking schemes to help residents find love. Last year the number of babies born in Japan fell below 865,000 - a record low. The fast-greying nation has long been searching for ways to reverse one of the world's lowest fertility rates. Boosting the use of AI tech is one of its latest efforts. From next year it will subsidize local governments already running or starting projects that use AI to pair people up. The government plans to allocate local authorities 2 billion yen to boost the birth rate. Many already offer human- run matchmaking services and some have introduced AI systems in the hope they will perform a more sophisticated analysis of the standardized forms where people submit their details. Some of the existing systems are limited to considering criteria such as income and age, only producing a result if there is an exact match. Local media say that the funding is meant to help the government use more expensive, advanced systems that take things like hobbies and values into account. Sachiko Horiguchi, a socio-cultural and medical anthropologist at Japan's Temple University, thinks there are better ways for the government to bump up the birth rate than subsidizing AI matchmaking - such as helping young people earning low wages. She pointed to a recent report which suggests a link between lower income levels and the loss of interest in romantic relationships among young Japanese adults. Japan's population is projected to fall from a peak of 128 million in 2017 to less than 53 million by the end of the century. By helping local governments run AI-powered matchmaking initiatives, it is hoped that the nation's declining birthrate can be reversed."
   },
   {
    "n": 49,
@@ -709,7 +707,8 @@ window.APP_EXAM_PAPERS['jud-115-1-judb002'] = {
     "The nation's birth rate is expected to double in the coming years."
    ],
    "a": 0,
-   "exp": "✅ (A) 最後一句說，透過協助地方政府推行 AI 媒合計畫，希望扭轉國家下降的出生率（the declining birthrate can be reversed），也就是期望國家不再越生越少。\n❌ (B) 作者的結論是希望出生率回升，不是預期繼續下降。\n❌ (C) 人口預測下滑只是背景，作者結論是對政策抱持希望。\n❌ (D) 文中沒有提到出生率會加倍。\n📚 出處：英文閱讀測驗－推論題（作者結論）"
+   "exp": "✅ (A) 最後一句說，透過協助地方政府推行 AI 媒合計畫，希望扭轉國家下降的出生率（the declining birthrate can be reversed），也就是期望國家不再越生越少。\n❌ (B) 作者的結論是希望出生率回升，不是預期繼續下降。\n❌ (C) 人口預測下滑只是背景，作者結論是對政策抱持希望。\n❌ (D) 文中沒有提到出生率會加倍。\n📚 出處：英文閱讀測驗－推論題（作者結論）",
+   "psg": "Japan plans to boost its tumbling birth rate by funding artificial intelligence matchmaking schemes to help residents find love. Last year the number of babies born in Japan fell below 865,000 - a record low. The fast-greying nation has long been searching for ways to reverse one of the world's lowest fertility rates. Boosting the use of AI tech is one of its latest efforts. From next year it will subsidize local governments already running or starting projects that use AI to pair people up. The government plans to allocate local authorities 2 billion yen to boost the birth rate. Many already offer human- run matchmaking services and some have introduced AI systems in the hope they will perform a more sophisticated analysis of the standardized forms where people submit their details. Some of the existing systems are limited to considering criteria such as income and age, only producing a result if there is an exact match. Local media say that the funding is meant to help the government use more expensive, advanced systems that take things like hobbies and values into account. Sachiko Horiguchi, a socio-cultural and medical anthropologist at Japan's Temple University, thinks there are better ways for the government to bump up the birth rate than subsidizing AI matchmaking - such as helping young people earning low wages. She pointed to a recent report which suggests a link between lower income levels and the loss of interest in romantic relationships among young Japanese adults. Japan's population is projected to fall from a peak of 128 million in 2017 to less than 53 million by the end of the century. By helping local governments run AI-powered matchmaking initiatives, it is hoped that the nation's declining birthrate can be reversed."
   },
   {
    "n": 50,
@@ -723,7 +722,8 @@ window.APP_EXAM_PAPERS['jud-115-1-judb002'] = {
     "Machines."
    ],
    "a": 2,
-   "exp": "✅ (C) 「initiatives」在此指（新的）計畫、方案，「AI-powered matchmaking initiatives」就是以 AI 推動的媒合計畫，與「plans」最接近。\n❌ (A) 「funds」是資金，中央政府提供的是資金，但地方政府執行的是計畫。\n❌ (B) 「apps」是應用程式，範圍太窄，文中指的是整體推動的方案。\n❌ (D) 「machines」是機器，與 initiatives 的意思無關。\n📚 出處：英文閱讀測驗－字義推測題"
+   "exp": "✅ (C) 「initiatives」在此指（新的）計畫、方案，「AI-powered matchmaking initiatives」就是以 AI 推動的媒合計畫，與「plans」最接近。\n❌ (A) 「funds」是資金，中央政府提供的是資金，但地方政府執行的是計畫。\n❌ (B) 「apps」是應用程式，範圍太窄，文中指的是整體推動的方案。\n❌ (D) 「machines」是機器，與 initiatives 的意思無關。\n📚 出處：英文閱讀測驗－字義推測題",
+   "psg": "Japan plans to boost its tumbling birth rate by funding artificial intelligence matchmaking schemes to help residents find love. Last year the number of babies born in Japan fell below 865,000 - a record low. The fast-greying nation has long been searching for ways to reverse one of the world's lowest fertility rates. Boosting the use of AI tech is one of its latest efforts. From next year it will subsidize local governments already running or starting projects that use AI to pair people up. The government plans to allocate local authorities 2 billion yen to boost the birth rate. Many already offer human- run matchmaking services and some have introduced AI systems in the hope they will perform a more sophisticated analysis of the standardized forms where people submit their details. Some of the existing systems are limited to considering criteria such as income and age, only producing a result if there is an exact match. Local media say that the funding is meant to help the government use more expensive, advanced systems that take things like hobbies and values into account. Sachiko Horiguchi, a socio-cultural and medical anthropologist at Japan's Temple University, thinks there are better ways for the government to bump up the birth rate than subsidizing AI matchmaking - such as helping young people earning low wages. She pointed to a recent report which suggests a link between lower income levels and the loss of interest in romantic relationships among young Japanese adults. Japan's population is projected to fall from a peak of 128 million in 2017 to less than 53 million by the end of the century. By helping local governments run AI-powered matchmaking initiatives, it is hoped that the nation's declining birthrate can be reversed."
   }
  ]
 };

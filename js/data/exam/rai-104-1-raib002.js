@@ -613,7 +613,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raib002'] = {
     "The Vikings carved the fronts of their ships into the shape of a dragon’s head to frighten enemies.",
     "The Vikings invaded the coasts of Britain and Iceland.",
     "The main power of the Vikings’ longship was the wind.",
-    "The Vikings protected their boat by putting their shields along its side.請依下文回答第 44 題至第 47 題：With winter upon us, offices are seeing more people calling in sick. But there are still many more who 44 coming"
+    "The Vikings protected their boat by putting their shields along its side."
    ],
    "psg": "The Viking age lasted from AD 790 to 1100. The Vikings were mainly from Norway, Denmark, and Sweden, and were the best shipbuilders and seamen of their time. They were able to travel long distances in their longships and attack towns on the coasts of Britain and Ireland. They reached Greenland, Iceland, and even America. The Vikings’ boats were long, narrow, light, and flexible. They made them out of oak wood. The typical length of a longship was about 20 meters. The hulls of the ships were shallow so that they could dock on beaches and sail in shallow water. A longship had a large, square, woolen sail, which the Vikings covered in horse fat to make it waterproof. The main power for the longship was from the oars, which were all along the ship. There were usually a crew of about 60 men who rowed the boat. The sailors usually placed their shields along the side of the boat for protection. They also carved the fronts of their ships into the shape of a dragon’s head in order to scare the enemies.",
    "a": 2
@@ -622,61 +622,57 @@ window.APP_EXAM_PAPERS['rai-104-1-raib002'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "argue against",
+    "insist on",
+    "cope with",
+    "beware of"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104070_141_0203_44.webp"
+   "psg": "With winter upon us, offices are seeing more people calling in sick. But there are still many more who 44 coming in, no matter how ill they are. Are they really doing any good when they drag themselves into work? It’s referred to as “presenteeism,” where sick workers perform well below their abilities, make more mistakes, and pass their illness on to their co-workers, 45 staying at home and getting over whatever is ailing them. A US study found that the phenomenon of coming in when you’re sick 46 the economy up to $150 billion US. So why do people feel compelled to sit at their desks coughing and sniffling rather than rest at home? Many workers feel their job is 47 to miss while half feel guilty about their co-workers having to pick up the slack. Some just prefer to be at work, while others can’t afford not to be."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "instead of",
+    "regardless of",
+    "in spite of",
+    "in terms of"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104070_141_0203_45.webp"
+   "psg": "With winter upon us, offices are seeing more people calling in sick. But there are still many more who 44 coming in, no matter how ill they are. Are they really doing any good when they drag themselves into work? It’s referred to as “presenteeism,” where sick workers perform well below their abilities, make more mistakes, and pass their illness on to their co-workers, 45 staying at home and getting over whatever is ailing them. A US study found that the phenomenon of coming in when you’re sick 46 the economy up to $150 billion US. So why do people feel compelled to sit at their desks coughing and sniffling rather than rest at home? Many workers feel their job is 47 to miss while half feel guilty about their co-workers having to pick up the slack. Some just prefer to be at work, while others can’t afford not to be."
   },
   {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "takes",
+    "spends",
+    "costs",
+    "wastes"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104070_141_0203_46.webp"
+   "psg": "With winter upon us, offices are seeing more people calling in sick. But there are still many more who 44 coming in, no matter how ill they are. Are they really doing any good when they drag themselves into work? It’s referred to as “presenteeism,” where sick workers perform well below their abilities, make more mistakes, and pass their illness on to their co-workers, 45 staying at home and getting over whatever is ailing them. A US study found that the phenomenon of coming in when you’re sick 46 the economy up to $150 billion US. So why do people feel compelled to sit at their desks coughing and sniffling rather than rest at home? Many workers feel their job is 47 to miss while half feel guilty about their co-workers having to pick up the slack. Some just prefer to be at work, while others can’t afford not to be."
   },
   {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "so important",
+    "too important",
+    "very important",
+    "important enough"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104070_141_0203_47.webp"
+   "psg": "With winter upon us, offices are seeing more people calling in sick. But there are still many more who 44 coming in, no matter how ill they are. Are they really doing any good when they drag themselves into work? It’s referred to as “presenteeism,” where sick workers perform well below their abilities, make more mistakes, and pass their illness on to their co-workers, 45 staying at home and getting over whatever is ailing them. A US study found that the phenomenon of coming in when you’re sick 46 the economy up to $150 billion US. So why do people feel compelled to sit at their desks coughing and sniffling rather than rest at home? Many workers feel their job is 47 to miss while half feel guilty about their co-workers having to pick up the slack. Some just prefer to be at work, while others can’t afford not to be."
   },
   {
    "n": 48,

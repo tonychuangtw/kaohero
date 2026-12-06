@@ -432,7 +432,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b002'] = {
     "請甲繼續留職停薪，待有相同職位出缺時，再復職",
     "只能讓甲回復原職",
     "以工作性質變更為由，資遣甲，並給予資遣費",
-    "仍可指派甲擔任其他同職等之工作，但不得減少其勞動條件請依下文回答第 31 題至 35 題：Most previous studies on the influence of birth order have looked at children from different families. For"
+    "仍可指派甲擔任其他同職等之工作，但不得減少其勞動條件"
    ],
    "a": 1,
    "exp": "✅ (B) 依性別工作平等法（現性別平等工作法）第 3 條第 9 款及第 17 條規定，育嬰留職停薪期滿申請復職係指「回復受僱者原有工作」，該職位另由他人擔任非屬拒絕復職之法定正當理由，公司應讓甲回復原職。\n❌ (A) 雇主無權片面要求勞工繼續留職停薪等待職缺，期滿受僱者享有依法復職之權利。\n❌ (C) 育嬰留職停薪期滿復職不符合第 17 條第 1 項第 4 款「業務性質變更」之資遣法定要件，雇主不得藉此資遣。\n❌ (D) 法律保障復職以「回復原職」為原則，除符合法定例外事由經主管機關同意外，雇主不得任意改派其他職務。\n📚 出處：性別平等工作法（原性別工作平等法）第 3 條第 9 款、第 17 條"
@@ -441,161 +441,151 @@ window.APP_EXAM_PAPERS['pol-107-1-b002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 31 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "latter",
+    "later",
+    "latest",
+    "late"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/107070_301_0202_31.webp",
-   "exp": "✅ (B) later 為副詞修飾 born，構成複合形容詞 \"later-born\"（較晚出生的、弟妹），與前文的 \"first-born children\"（長子／長女）形成出生順序上的對比。\n❌ (A) latter 意為「（兩者中的）後者」，不與 born 連用構成出生順序形容詞。\n❌ (C) latest 意為「最新的、最晚的」，此處為泛稱出生順序靠後的子女，不使用最高級。\n❌ (D) late 意為「遲的、晚的」，與 born 連用修飾出生排行時習慣使用比較級 later-born。\n📚 出處：英文克漏字篇章理解；常見複合形容詞用法（first-born / later-born）"
+   "exp": "✅ (B) later 為副詞修飾 born，構成複合形容詞 \"later-born\"（較晚出生的、弟妹），與前文的 \"first-born children\"（長子／長女）形成出生順序上的對比。\n❌ (A) latter 意為「（兩者中的）後者」，不與 born 連用構成出生順序形容詞。\n❌ (C) latest 意為「最新的、最晚的」，此處為泛稱出生順序靠後的子女，不使用最高級。\n❌ (D) late 意為「遲的、晚的」，與 born 連用修飾出生排行時習慣使用比較級 later-born。\n📚 出處：英文克漏字篇章理解；常見複合形容詞用法（first-born / later-born）",
+   "psg": "Most previous studies on the influence of birth order have looked at children from different families. For instance, some studies have looked at U.S. presidents, Nobel Laureates or NASA astronauts to see whether they are mostly first-born children or 31 born children. However, these studies cannot take into account influences that arise from children being in the same family. A new study suggests that birth order within families has long sparked sibling rivalry, but it might also impact the child’s personality and intelligence. First-borns are typically smarter, 32 younger siblings get better grades and are more outgoing. The findings weigh in on a long-standing debate： What effect if any does birth order have on a person’s life? The results 33 support to some previous hypotheses－for instance, that the eldest sibling tends to have higher aptitude. But the study also 34 other proposed ideas, for example, that first-borns tend to be more extroverted. The findings shed light on the influence of sibling relationships, which often receives less attention compared with 35 the mother-child or father-child relationship. They also suggest some inherent differences between siblings exist, differences that might arise no matter what parents do."
   },
   {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 32 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "when",
+    "since",
+    "while",
+    "as"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/107070_301_0202_32.webp",
-   "exp": "✅ (C) 連接詞 while 在此表示「對比、然而」，用以引導子句呈現長子（通常較聰明）與年幼弟妹（成績較好且更外向）兩者人格表現之對照。\n❌ (A) when 意為「當……之時」，強調特定時間點，無法呈現前後兩子句的對比關係。\n❌ (B) since 意為「自從」或「因為」，前後句非因果關係。\n❌ (D) as 意為「如同、由於、當……之時」，在此缺乏強烈對比轉折功能。\n📚 出處：英文文法；對比從屬連接詞（while / whereas）之用法"
+   "exp": "✅ (C) 連接詞 while 在此表示「對比、然而」，用以引導子句呈現長子（通常較聰明）與年幼弟妹（成績較好且更外向）兩者人格表現之對照。\n❌ (A) when 意為「當……之時」，強調特定時間點，無法呈現前後兩子句的對比關係。\n❌ (B) since 意為「自從」或「因為」，前後句非因果關係。\n❌ (D) as 意為「如同、由於、當……之時」，在此缺乏強烈對比轉折功能。\n📚 出處：英文文法；對比從屬連接詞（while / whereas）之用法",
+   "psg": "Most previous studies on the influence of birth order have looked at children from different families. For instance, some studies have looked at U.S. presidents, Nobel Laureates or NASA astronauts to see whether they are mostly first-born children or 31 born children. However, these studies cannot take into account influences that arise from children being in the same family. A new study suggests that birth order within families has long sparked sibling rivalry, but it might also impact the child’s personality and intelligence. First-borns are typically smarter, 32 younger siblings get better grades and are more outgoing. The findings weigh in on a long-standing debate： What effect if any does birth order have on a person’s life? The results 33 support to some previous hypotheses－for instance, that the eldest sibling tends to have higher aptitude. But the study also 34 other proposed ideas, for example, that first-borns tend to be more extroverted. The findings shed light on the influence of sibling relationships, which often receives less attention compared with 35 the mother-child or father-child relationship. They also suggest some inherent differences between siblings exist, differences that might arise no matter what parents do."
   },
   {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 33 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "lend",
+    "lead",
+    "rent",
+    "rave"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/107070_301_0202_33.webp",
-   "exp": "✅ (A) 動詞片語 \"lend support to\" 為固定搭配，意為「為……提供支持、證實（某論點或假說）」，與後文 support to some previous hypotheses 完全相符。\n❌ (B) lead 意為「引導、帶領」，常見搭配為 lead to（導致），不構成 lead support to。\n❌ (C) rent 意為「出租、租借」，與文意無關。\n❌ (D) rave 意為「胡言亂語、熱烈讚揚」，常接 about 或 over，不與 support to 搭配。\n📚 出處：英文動詞片語搭配（lend support to 證實／支持某假說）"
+   "exp": "✅ (A) 動詞片語 \"lend support to\" 為固定搭配，意為「為……提供支持、證實（某論點或假說）」，與後文 support to some previous hypotheses 完全相符。\n❌ (B) lead 意為「引導、帶領」，常見搭配為 lead to（導致），不構成 lead support to。\n❌ (C) rent 意為「出租、租借」，與文意無關。\n❌ (D) rave 意為「胡言亂語、熱烈讚揚」，常接 about 或 over，不與 support to 搭配。\n📚 出處：英文動詞片語搭配（lend support to 證實／支持某假說）",
+   "psg": "Most previous studies on the influence of birth order have looked at children from different families. For instance, some studies have looked at U.S. presidents, Nobel Laureates or NASA astronauts to see whether they are mostly first-born children or 31 born children. However, these studies cannot take into account influences that arise from children being in the same family. A new study suggests that birth order within families has long sparked sibling rivalry, but it might also impact the child’s personality and intelligence. First-borns are typically smarter, 32 younger siblings get better grades and are more outgoing. The findings weigh in on a long-standing debate： What effect if any does birth order have on a person’s life? The results 33 support to some previous hypotheses－for instance, that the eldest sibling tends to have higher aptitude. But the study also 34 other proposed ideas, for example, that first-borns tend to be more extroverted. The findings shed light on the influence of sibling relationships, which often receives less attention compared with 35 the mother-child or father-child relationship. They also suggest some inherent differences between siblings exist, differences that might arise no matter what parents do."
   },
   {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 34 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "opposes",
+    "oppresses",
+    "contradicts",
+    "contracts"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/107070_301_0202_34.webp",
-   "exp": "✅ (C) contradicts 意為「與……相牴觸、反駁」，前句為 lend support（支持），本句由轉折連接詞 But 引導，選 contradicts 正好構成語義對比（支持某些假說，但反駁了其他觀點）。\n❌ (A) opposes 意為「反對、抗拒」，通常以人為主詞表達主觀意向，形容客觀研究結果與觀點不符應使用 contradict。\n❌ (B) oppresses 意為「壓迫、沉重壓制」，與研究檢驗假說之語境無關。\n❌ (D) contracts 意為「訂約、收縮、感染疾病」，不符合文意。\n📚 出處：英文篇章詞彙辨析；語義對稱與轉折（support vs. contradict）"
+   "exp": "✅ (C) contradicts 意為「與……相牴觸、反駁」，前句為 lend support（支持），本句由轉折連接詞 But 引導，選 contradicts 正好構成語義對比（支持某些假說，但反駁了其他觀點）。\n❌ (A) opposes 意為「反對、抗拒」，通常以人為主詞表達主觀意向，形容客觀研究結果與觀點不符應使用 contradict。\n❌ (B) oppresses 意為「壓迫、沉重壓制」，與研究檢驗假說之語境無關。\n❌ (D) contracts 意為「訂約、收縮、感染疾病」，不符合文意。\n📚 出處：英文篇章詞彙辨析；語義對稱與轉折（support vs. contradict）",
+   "psg": "Most previous studies on the influence of birth order have looked at children from different families. For instance, some studies have looked at U.S. presidents, Nobel Laureates or NASA astronauts to see whether they are mostly first-born children or 31 born children. However, these studies cannot take into account influences that arise from children being in the same family. A new study suggests that birth order within families has long sparked sibling rivalry, but it might also impact the child’s personality and intelligence. First-borns are typically smarter, 32 younger siblings get better grades and are more outgoing. The findings weigh in on a long-standing debate： What effect if any does birth order have on a person’s life? The results 33 support to some previous hypotheses－for instance, that the eldest sibling tends to have higher aptitude. But the study also 34 other proposed ideas, for example, that first-borns tend to be more extroverted. The findings shed light on the influence of sibling relationships, which often receives less attention compared with 35 the mother-child or father-child relationship. They also suggest some inherent differences between siblings exist, differences that might arise no matter what parents do."
   },
   {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "A. those of ＿＿＿ B. that of ＿＿＿ C. which of ＿＿＿ D. part of請依下文回答第 36 題至 40 題：Consumer spending accounts for 70 percent of the gross domestic product, which is the value of everything",
+   "q": "依短文選出第 35 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "those of",
+    "that of",
+    "which of",
+    "part of"
    ],
-   "needfig": true,
-   "fig": "img/q/107070_301_0202_35.webp",
    "a": 1,
-   "exp": "✅ (B) that of 用於代換前文出現過的單數不可數名詞 \"the influence\"，即 compared with that of the mother-child...（相較於母子關係的影響），符合英文避免重複之代名詞用法。\n❌ (A) those of 用以指代複數名詞，此處欲代換之中心名詞 the influence 為單數，不可用複數代名詞 those。\n❌ (C) which of 為疑問代名詞或關係代名詞結構，無法在此作介系詞 with 之受詞表示「……的影響」。\n❌ (D) part of 意為「……的一部分」，文句為手足影響力與親子影響力兩者相互對比，非部分與整體關係。\n📚 出處：英文代名詞用法；單數名詞之代換結構（that of）"
+   "exp": "✅ (B) that of 用於代換前文出現過的單數不可數名詞 \"the influence\"，即 compared with that of the mother-child...（相較於母子關係的影響），符合英文避免重複之代名詞用法。\n❌ (A) those of 用以指代複數名詞，此處欲代換之中心名詞 the influence 為單數，不可用複數代名詞 those。\n❌ (C) which of 為疑問代名詞或關係代名詞結構，無法在此作介系詞 with 之受詞表示「……的影響」。\n❌ (D) part of 意為「……的一部分」，文句為手足影響力與親子影響力兩者相互對比，非部分與整體關係。\n📚 出處：英文代名詞用法；單數名詞之代換結構（that of）",
+   "psg": "Most previous studies on the influence of birth order have looked at children from different families. For instance, some studies have looked at U.S. presidents, Nobel Laureates or NASA astronauts to see whether they are mostly first-born children or 31 born children. However, these studies cannot take into account influences that arise from children being in the same family. A new study suggests that birth order within families has long sparked sibling rivalry, but it might also impact the child’s personality and intelligence. First-borns are typically smarter, 32 younger siblings get better grades and are more outgoing. The findings weigh in on a long-standing debate： What effect if any does birth order have on a person’s life? The results 33 support to some previous hypotheses－for instance, that the eldest sibling tends to have higher aptitude. But the study also 34 other proposed ideas, for example, that first-borns tend to be more extroverted. The findings shed light on the influence of sibling relationships, which often receives less attention compared with 35 the mother-child or father-child relationship. They also suggest some inherent differences between siblings exist, differences that might arise no matter what parents do."
   },
   {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 36 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "broken down",
+    "added up",
+    "piled up",
+    "run down"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/107070_301_0202_36.webp",
-   "exp": "✅ (A) 動詞片語 \"be broken down into\" 意為「被細分為、拆解為」，指消費支出被劃分為耐用品、非耐用品與服務三大部分。\n❌ (B) added up 意為「合計、加總」，常接 to，語意為數值總和而非項目分類。\n❌ (C) piled up 意為「堆積、堆累」，與支出分類無關。\n❌ (D) run down 意為「撞倒、耗盡電力、衰敗」，不合文意。\n📚 出處：英文動詞片語搭配（break down into 分解／分類）"
+   "exp": "✅ (A) 動詞片語 \"be broken down into\" 意為「被細分為、拆解為」，指消費支出被劃分為耐用品、非耐用品與服務三大部分。\n❌ (B) added up 意為「合計、加總」，常接 to，語意為數值總和而非項目分類。\n❌ (C) piled up 意為「堆積、堆累」，與支出分類無關。\n❌ (D) run down 意為「撞倒、耗盡電力、衰敗」，不合文意。\n📚 出處：英文動詞片語搭配（break down into 分解／分類）",
+   "psg": "Consumer spending accounts for 70 percent of the gross domestic product, which is the value of everything produced in the U.S. in a year. Consumer spending is 36 into durables (large goods, such as big appliances, not purchased very often), nondurables (food, clothing and things that wear out regularly) and services (banking, day care, medical). When the government 37 its monthly consumer confidence index, it is showing the mood of consumers. When confidence 38 , people cut back on spending. Typically, most of that cutback is from durables. After all, those items tend to be more expensive, and their purchase can be postponed. Some services will be cut back－full-service restaurants 39 to fast food, for example－but people still need most of their nondurables and services, such as food and day care. Demand for the products or services you sell is determined by several factors that apply to all consumers. Demand is based partly on the price of substitute and 40 products. If the store across the street or the online vendor charges lower prices for the same product, you must compensate in some way, perhaps with better service."
   },
   {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "relates",
+    "releases",
+    "relieves",
+    "replaces"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/107070_301_0202_37.webp",
-   "exp": "✅ (B) releases 意為「發布、公布」，政府定期發布官方統計數據或經濟指標（monthly consumer confidence index）慣用動詞 release。\n❌ (A) relates 意為「有關聯、敘述」，常與 to 連用，不作官方發布指標之意。\n❌ (C) relieves 意為「緩解、減輕」，不符合句意。\n❌ (D) replaces 意為「取代、更換」，與政府公布經濟指標之文意不合。\n📚 出處：英文動詞搭配；經濟數據發布（release an index）"
+   "exp": "✅ (B) releases 意為「發布、公布」，政府定期發布官方統計數據或經濟指標（monthly consumer confidence index）慣用動詞 release。\n❌ (A) relates 意為「有關聯、敘述」，常與 to 連用，不作官方發布指標之意。\n❌ (C) relieves 意為「緩解、減輕」，不符合句意。\n❌ (D) replaces 意為「取代、更換」，與政府公布經濟指標之文意不合。\n📚 出處：英文動詞搭配；經濟數據發布（release an index）",
+   "psg": "Consumer spending accounts for 70 percent of the gross domestic product, which is the value of everything produced in the U.S. in a year. Consumer spending is 36 into durables (large goods, such as big appliances, not purchased very often), nondurables (food, clothing and things that wear out regularly) and services (banking, day care, medical). When the government 37 its monthly consumer confidence index, it is showing the mood of consumers. When confidence 38 , people cut back on spending. Typically, most of that cutback is from durables. After all, those items tend to be more expensive, and their purchase can be postponed. Some services will be cut back－full-service restaurants 39 to fast food, for example－but people still need most of their nondurables and services, such as food and day care. Demand for the products or services you sell is determined by several factors that apply to all consumers. Demand is based partly on the price of substitute and 40 products. If the store across the street or the online vendor charges lower prices for the same product, you must compensate in some way, perhaps with better service."
   },
   {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "slaps",
+    "falls",
+    "fails",
+    "slips"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/107070_301_0202_38.webp",
-   "exp": "✅ (B) falls 意為「下降、跌落」，此處指當消費者信心指數下滑（When confidence falls），民眾便會開始緊縮開支。\n❌ (A) slaps 意為「掌摑、拍打」，與信心指數無涉。\n❌ (C) fails 意為「失敗、未能達成」，不能直接用以形容信心指數或水準之數值下滑。\n❌ (D) slips 意為「滑倒、滑落」，雖然可指微幅滑落，但在形容信心顯著下跌時 falls 最為常用且為官方標準答案。\n📚 出處：英文動詞語義辨析；指數與趨勢之升降表達（fall）"
+   "exp": "✅ (B) falls 意為「下降、跌落」，此處指當消費者信心指數下滑（When confidence falls），民眾便會開始緊縮開支。\n❌ (A) slaps 意為「掌摑、拍打」，與信心指數無涉。\n❌ (C) fails 意為「失敗、未能達成」，不能直接用以形容信心指數或水準之數值下滑。\n❌ (D) slips 意為「滑倒、滑落」，雖然可指微幅滑落，但在形容信心顯著下跌時 falls 最為常用且為官方標準答案。\n📚 出處：英文動詞語義辨析；指數與趨勢之升降表達（fall）",
+   "psg": "Consumer spending accounts for 70 percent of the gross domestic product, which is the value of everything produced in the U.S. in a year. Consumer spending is 36 into durables (large goods, such as big appliances, not purchased very often), nondurables (food, clothing and things that wear out regularly) and services (banking, day care, medical). When the government 37 its monthly consumer confidence index, it is showing the mood of consumers. When confidence 38 , people cut back on spending. Typically, most of that cutback is from durables. After all, those items tend to be more expensive, and their purchase can be postponed. Some services will be cut back－full-service restaurants 39 to fast food, for example－but people still need most of their nondurables and services, such as food and day care. Demand for the products or services you sell is determined by several factors that apply to all consumers. Demand is based partly on the price of substitute and 40 products. If the store across the street or the online vendor charges lower prices for the same product, you must compensate in some way, perhaps with better service."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "give way",
+    "give up",
+    "give out",
+    "give away"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/107070_301_0202_39.webp",
-   "exp": "✅ (A) 動詞片語 \"give way to\" 意為「讓位給、被……所取代」，在此指景氣不佳時，昂貴的全套服務餐廳消費讓位給平價速食（被速食取代）。\n❌ (B) give up 意為「放棄」，通常後接名詞或動名詞，不與 to 連用表示被另一事物取代。\n❌ (C) give out 意為「分發、耗盡」，與文意不合。\n❌ (D) give away 意為「贈送、洩露秘密」，不合文意。\n📚 出處：英文動詞片語（give way to 讓位給／被……取代）"
+   "exp": "✅ (A) 動詞片語 \"give way to\" 意為「讓位給、被……所取代」，在此指景氣不佳時，昂貴的全套服務餐廳消費讓位給平價速食（被速食取代）。\n❌ (B) give up 意為「放棄」，通常後接名詞或動名詞，不與 to 連用表示被另一事物取代。\n❌ (C) give out 意為「分發、耗盡」，與文意不合。\n❌ (D) give away 意為「贈送、洩露秘密」，不合文意。\n📚 出處：英文動詞片語（give way to 讓位給／被……取代）",
+   "psg": "Consumer spending accounts for 70 percent of the gross domestic product, which is the value of everything produced in the U.S. in a year. Consumer spending is 36 into durables (large goods, such as big appliances, not purchased very often), nondurables (food, clothing and things that wear out regularly) and services (banking, day care, medical). When the government 37 its monthly consumer confidence index, it is showing the mood of consumers. When confidence 38 , people cut back on spending. Typically, most of that cutback is from durables. After all, those items tend to be more expensive, and their purchase can be postponed. Some services will be cut back－full-service restaurants 39 to fast food, for example－but people still need most of their nondurables and services, such as food and day care. Demand for the products or services you sell is determined by several factors that apply to all consumers. Demand is based partly on the price of substitute and 40 products. If the store across the street or the online vendor charges lower prices for the same product, you must compensate in some way, perhaps with better service."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "A. complimentary ＿＿＿ B. complementary ＿＿＿ C. compensatory ＿＿＿ D. compulsory請依下文回答第 41 題至 45 題：Poverty is not created by people who are poor. Poverty has been created by the economic and social system",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "complimentary",
+    "complementary",
+    "compensatory",
+    "compulsory"
    ],
-   "needfig": true,
-   "fig": "img/q/107070_301_0202_40.webp",
    "a": 1,
-   "exp": "✅ (B) complementary 意為「互補的」，在經濟學中 \"substitute and complementary products\" 為固定專業術語，指「替代品與互補品」。\n❌ (A) complimentary 意為「免費贈送的、讚美的」，拼法為 -i-，與經濟學互補概念無關。\n❌ (C) compensatory 意為「賠償的、補償性的」，通常用於法律賠償金或工資補償。\n❌ (D) compulsory 意為「強制的、義務的」，與市場商品分類無涉。\n📚 出處：經濟學專業英文詞彙；substitute and complementary goods（替代品與互補品）"
+   "exp": "✅ (B) complementary 意為「互補的」，在經濟學中 \"substitute and complementary products\" 為固定專業術語，指「替代品與互補品」。\n❌ (A) complimentary 意為「免費贈送的、讚美的」，拼法為 -i-，與經濟學互補概念無關。\n❌ (C) compensatory 意為「賠償的、補償性的」，通常用於法律賠償金或工資補償。\n❌ (D) compulsory 意為「強制的、義務的」，與市場商品分類無涉。\n📚 出處：經濟學專業英文詞彙；substitute and complementary goods（替代品與互補品）",
+   "psg": "Consumer spending accounts for 70 percent of the gross domestic product, which is the value of everything produced in the U.S. in a year. Consumer spending is 36 into durables (large goods, such as big appliances, not purchased very often), nondurables (food, clothing and things that wear out regularly) and services (banking, day care, medical). When the government 37 its monthly consumer confidence index, it is showing the mood of consumers. When confidence 38 , people cut back on spending. Typically, most of that cutback is from durables. After all, those items tend to be more expensive, and their purchase can be postponed. Some services will be cut back－full-service restaurants 39 to fast food, for example－but people still need most of their nondurables and services, such as food and day care. Demand for the products or services you sell is determined by several factors that apply to all consumers. Demand is based partly on the price of substitute and 40 products. If the store across the street or the online vendor charges lower prices for the same product, you must compensate in some way, perhaps with better service."
   },
   {
    "n": 41,
@@ -609,7 +599,8 @@ window.APP_EXAM_PAPERS['pol-107-1-b002'] = {
     "An Approach to Poverty Issues."
    ],
    "a": 3,
-   "exp": "✅ (D) 全文主要探討貧窮產生的體制與觀念根源，並提出發展自僱、將信貸視為人權等具體解決途徑，故以「探討貧窮議題之途徑」（An Approach to Poverty Issues）為最佳篇名與主旨。\n❌ (A) 經濟理論僅在文中被批評為過於狹隘忽視自僱，並非全文核心主題。\n❌ (B) 全文並未討論「人類的智力（Intelligence）」。\n❌ (C) 自僱創業（Self-employment）僅為作者倡議的解決方案之一，無法涵蓋全文對制度根源與金融服務的整體探討。\n📚 出處：英文閱讀測驗；篇章主旨判讀（Main Idea / Best Topic）"
+   "exp": "✅ (D) 全文主要探討貧窮產生的體制與觀念根源，並提出發展自僱、將信貸視為人權等具體解決途徑，故以「探討貧窮議題之途徑」（An Approach to Poverty Issues）為最佳篇名與主旨。\n❌ (A) 經濟理論僅在文中被批評為過於狹隘忽視自僱，並非全文核心主題。\n❌ (B) 全文並未討論「人類的智力（Intelligence）」。\n❌ (C) 自僱創業（Self-employment）僅為作者倡議的解決方案之一，無法涵蓋全文對制度根源與金融服務的整體探討。\n📚 出處：英文閱讀測驗；篇章主旨判讀（Main Idea / Best Topic）",
+   "psg": "Poverty is not created by people who are poor. Poverty has been created by the economic and social system that we have designed for the world. It is the institutions that we have built, which created poverty. It is the concepts we developed to understand the reality around us, which contributed to the creation of poverty, made us see things wrongly, and took us down a wrong path, causing misery for people. It is our policies borne out of our reasoning and theoretical framework, with which we explain interactions among institutions and people that caused this problem for many human beings. It is the failure at the top, rather than lack of capability at the bottom which is the root cause of poverty. The most important step to ending poverty is to create employment and income opportunities for the poor. But orthodox economics recognizes only wage-employment. It has no room for self-employment. Yet self-employment is the quickest and easiest way to create employment for the poor. Credit should be accepted as a human right because it is so important for a person who is looking for an income. Credit can create self-employment instantaneously. We are so much influenced by orthodox economics that we forget that our forefathers did not wait for someone else to create jobs for them. They just went ahead in a routine manner to create their own jobs and incomes. A big step towards eliminating poverty is to make sure that we offer financial services even to the poorest people, that nobody is rejected by a bank on the ground that he or she is a poor person. It will be an uphill task to end poverty in the world unless we create new economic thinking and get rid of the biases in our concepts, institutions, policies, and above all, our mindsets created by the existing orthodoxy."
   },
   {
    "n": 42,
@@ -623,7 +614,8 @@ window.APP_EXAM_PAPERS['pol-107-1-b002'] = {
     "The economic framework and social system."
    ],
    "a": 3,
-   "exp": "✅ (D) 第一段明確指出「Poverty has been created by the economic and social system that we have designed for the world」，強調貧窮根源在於人類設計的整體經濟架構與社會體系制度。\n❌ (A) 正統經濟理論僅是加深並維繫了既有偏見，並非貧窮的根本原因。\n❌ (B) 銀行拒絕提供窮人貸款是體制缺陷與金融排除的具體現象，非貧窮的根本肇因。\n❌ (C) 缺乏就業機會是正統經濟體系下的結果，作者認為更根本的關鍵在於制度忽視自僱創業與信貸權利。\n📚 出處：英文閱讀測驗；細節理解（Root Cause of Poverty）"
+   "exp": "✅ (D) 第一段明確指出「Poverty has been created by the economic and social system that we have designed for the world」，強調貧窮根源在於人類設計的整體經濟架構與社會體系制度。\n❌ (A) 正統經濟理論僅是加深並維繫了既有偏見，並非貧窮的根本原因。\n❌ (B) 銀行拒絕提供窮人貸款是體制缺陷與金融排除的具體現象，非貧窮的根本肇因。\n❌ (C) 缺乏就業機會是正統經濟體系下的結果，作者認為更根本的關鍵在於制度忽視自僱創業與信貸權利。\n📚 出處：英文閱讀測驗；細節理解（Root Cause of Poverty）",
+   "psg": "Poverty is not created by people who are poor. Poverty has been created by the economic and social system that we have designed for the world. It is the institutions that we have built, which created poverty. It is the concepts we developed to understand the reality around us, which contributed to the creation of poverty, made us see things wrongly, and took us down a wrong path, causing misery for people. It is our policies borne out of our reasoning and theoretical framework, with which we explain interactions among institutions and people that caused this problem for many human beings. It is the failure at the top, rather than lack of capability at the bottom which is the root cause of poverty. The most important step to ending poverty is to create employment and income opportunities for the poor. But orthodox economics recognizes only wage-employment. It has no room for self-employment. Yet self-employment is the quickest and easiest way to create employment for the poor. Credit should be accepted as a human right because it is so important for a person who is looking for an income. Credit can create self-employment instantaneously. We are so much influenced by orthodox economics that we forget that our forefathers did not wait for someone else to create jobs for them. They just went ahead in a routine manner to create their own jobs and incomes. A big step towards eliminating poverty is to make sure that we offer financial services even to the poorest people, that nobody is rejected by a bank on the ground that he or she is a poor person. It will be an uphill task to end poverty in the world unless we create new economic thinking and get rid of the biases in our concepts, institutions, policies, and above all, our mindsets created by the existing orthodoxy."
   },
   {
    "n": 43,
@@ -637,7 +629,8 @@ window.APP_EXAM_PAPERS['pol-107-1-b002'] = {
     "Poor people lack working capability."
    ],
    "a": 1,
-   "exp": "✅ (B) 文章結尾指出「除非打破既有思維並消除概念、體制與心態上的偏見，否則終結貧窮將是艱鉅任務（an uphill task）」，意即若持續墨守既有偏見，將無法消除貧窮。\n❌ (A) 文中指出正統體系下工作機會有限，且倡導應鼓勵自僱創業與信貸，光靠努力找工作無法終結貧窮。\n❌ (C) 文章第一句即強調「貧窮不是窮人造成的（Poverty is not created by people who are poor）」，窮人不應受責難。\n❌ (D) 第一段強調是頂層體制設計的失敗，而非底層窮人缺乏能力（rather than lack of capability at the bottom）。\n📚 出處：英文閱讀測驗；文意推論與是非判斷（Inference and True/False）"
+   "exp": "✅ (B) 文章結尾指出「除非打破既有思維並消除概念、體制與心態上的偏見，否則終結貧窮將是艱鉅任務（an uphill task）」，意即若持續墨守既有偏見，將無法消除貧窮。\n❌ (A) 文中指出正統體系下工作機會有限，且倡導應鼓勵自僱創業與信貸，光靠努力找工作無法終結貧窮。\n❌ (C) 文章第一句即強調「貧窮不是窮人造成的（Poverty is not created by people who are poor）」，窮人不應受責難。\n❌ (D) 第一段強調是頂層體制設計的失敗，而非底層窮人缺乏能力（rather than lack of capability at the bottom）。\n📚 出處：英文閱讀測驗；文意推論與是非判斷（Inference and True/False）",
+   "psg": "Poverty is not created by people who are poor. Poverty has been created by the economic and social system that we have designed for the world. It is the institutions that we have built, which created poverty. It is the concepts we developed to understand the reality around us, which contributed to the creation of poverty, made us see things wrongly, and took us down a wrong path, causing misery for people. It is our policies borne out of our reasoning and theoretical framework, with which we explain interactions among institutions and people that caused this problem for many human beings. It is the failure at the top, rather than lack of capability at the bottom which is the root cause of poverty. The most important step to ending poverty is to create employment and income opportunities for the poor. But orthodox economics recognizes only wage-employment. It has no room for self-employment. Yet self-employment is the quickest and easiest way to create employment for the poor. Credit should be accepted as a human right because it is so important for a person who is looking for an income. Credit can create self-employment instantaneously. We are so much influenced by orthodox economics that we forget that our forefathers did not wait for someone else to create jobs for them. They just went ahead in a routine manner to create their own jobs and incomes. A big step towards eliminating poverty is to make sure that we offer financial services even to the poorest people, that nobody is rejected by a bank on the ground that he or she is a poor person. It will be an uphill task to end poverty in the world unless we create new economic thinking and get rid of the biases in our concepts, institutions, policies, and above all, our mindsets created by the existing orthodoxy."
   },
   {
    "n": 44,
@@ -651,7 +644,8 @@ window.APP_EXAM_PAPERS['pol-107-1-b002'] = {
     "Theories."
    ],
    "a": 0,
-   "exp": "✅ (A) mindset 意為「思維模式、心態、觀念」，與選項中的 Concepts（觀念、概念）在語義與思維層面上最為接近。\n❌ (B) Institutions 意為「體制、機構」，文章已將 institutions 與 mindsets 並列為不同層次之概念。\n❌ (C) Intelligences 意為「智力、理解力」，不符心態思維之意。\n❌ (D) Theories 意為「學說、理論」，偏向學術理論體系，而非個人內在之思維心態。\n📚 出處：英文閱讀測驗；語境字彙同義詞辨析（Vocabulary in Context）"
+   "exp": "✅ (A) mindset 意為「思維模式、心態、觀念」，與選項中的 Concepts（觀念、概念）在語義與思維層面上最為接近。\n❌ (B) Institutions 意為「體制、機構」，文章已將 institutions 與 mindsets 並列為不同層次之概念。\n❌ (C) Intelligences 意為「智力、理解力」，不符心態思維之意。\n❌ (D) Theories 意為「學說、理論」，偏向學術理論體系，而非個人內在之思維心態。\n📚 出處：英文閱讀測驗；語境字彙同義詞辨析（Vocabulary in Context）",
+   "psg": "Poverty is not created by people who are poor. Poverty has been created by the economic and social system that we have designed for the world. It is the institutions that we have built, which created poverty. It is the concepts we developed to understand the reality around us, which contributed to the creation of poverty, made us see things wrongly, and took us down a wrong path, causing misery for people. It is our policies borne out of our reasoning and theoretical framework, with which we explain interactions among institutions and people that caused this problem for many human beings. It is the failure at the top, rather than lack of capability at the bottom which is the root cause of poverty. The most important step to ending poverty is to create employment and income opportunities for the poor. But orthodox economics recognizes only wage-employment. It has no room for self-employment. Yet self-employment is the quickest and easiest way to create employment for the poor. Credit should be accepted as a human right because it is so important for a person who is looking for an income. Credit can create self-employment instantaneously. We are so much influenced by orthodox economics that we forget that our forefathers did not wait for someone else to create jobs for them. They just went ahead in a routine manner to create their own jobs and incomes. A big step towards eliminating poverty is to make sure that we offer financial services even to the poorest people, that nobody is rejected by a bank on the ground that he or she is a poor person. It will be an uphill task to end poverty in the world unless we create new economic thinking and get rid of the biases in our concepts, institutions, policies, and above all, our mindsets created by the existing orthodoxy."
   },
   {
    "n": 45,
@@ -665,7 +659,8 @@ window.APP_EXAM_PAPERS['pol-107-1-b002'] = {
     "Poverty is a result of interactions among institutions and people."
    ],
    "a": 0,
-   "exp": "✅ (A) 全文完全未提及「貧窮是遺傳世襲的（Poverty is inherited）」，作者反而認為貧窮是外在社會與經濟體制缺陷所造成的結果。\n❌ (B) 文中提到正統經濟學僅承認薪資就業（wage-employment）且無法提供足夠工作機會，屬文中提及之原因。\n❌ (C) 第二段提到窮人被銀行拒絕提供金融服務（denied financial services），屬文中提及貧窮持續的原因。\n❌ (D) 第一段指出體制政策解釋機構與人之間的互動關係造成了此問題，屬文中提及之內容。\n📚 出處：英文閱讀測驗；細節排除題（NOT Mentioned）"
+   "exp": "✅ (A) 全文完全未提及「貧窮是遺傳世襲的（Poverty is inherited）」，作者反而認為貧窮是外在社會與經濟體制缺陷所造成的結果。\n❌ (B) 文中提到正統經濟學僅承認薪資就業（wage-employment）且無法提供足夠工作機會，屬文中提及之原因。\n❌ (C) 第二段提到窮人被銀行拒絕提供金融服務（denied financial services），屬文中提及貧窮持續的原因。\n❌ (D) 第一段指出體制政策解釋機構與人之間的互動關係造成了此問題，屬文中提及之內容。\n📚 出處：英文閱讀測驗；細節排除題（NOT Mentioned）",
+   "psg": "Poverty is not created by people who are poor. Poverty has been created by the economic and social system that we have designed for the world. It is the institutions that we have built, which created poverty. It is the concepts we developed to understand the reality around us, which contributed to the creation of poverty, made us see things wrongly, and took us down a wrong path, causing misery for people. It is our policies borne out of our reasoning and theoretical framework, with which we explain interactions among institutions and people that caused this problem for many human beings. It is the failure at the top, rather than lack of capability at the bottom which is the root cause of poverty. The most important step to ending poverty is to create employment and income opportunities for the poor. But orthodox economics recognizes only wage-employment. It has no room for self-employment. Yet self-employment is the quickest and easiest way to create employment for the poor. Credit should be accepted as a human right because it is so important for a person who is looking for an income. Credit can create self-employment instantaneously. We are so much influenced by orthodox economics that we forget that our forefathers did not wait for someone else to create jobs for them. They just went ahead in a routine manner to create their own jobs and incomes. A big step towards eliminating poverty is to make sure that we offer financial services even to the poorest people, that nobody is rejected by a bank on the ground that he or she is a poor person. It will be an uphill task to end poverty in the world unless we create new economic thinking and get rid of the biases in our concepts, institutions, policies, and above all, our mindsets created by the existing orthodoxy."
   },
   {
    "n": 46,

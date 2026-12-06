@@ -999,81 +999,76 @@ window.APP_EXAM_PAPERS['tou-111-1-l008'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "A. Castilla y León ＿＿＿ B. EspañaC. Andalucía ＿＿＿ D. Castilla-La Mancha",
+   "q": "依短文選出第 71 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Castilla y León",
+    "España",
+    "Andalucía",
+    "Castilla-La Mancha"
    ],
-   "needfig": true,
-   "fig": "img/q/111040_505_0405_71.webp",
    "a": 1,
-   "exp": "✅ (B) 正確。克漏字文章第一句「Madrid es la capital de España desde 1562...」（馬德里自1562年起為西班牙首都），馬德里為西班牙國家的首都，故填「España」。\n❌ (A) 錯誤。「Castilla y León」（卡斯提亞-雷昂）為西班牙西北部的自治區，其首府並非馬德里。\n❌ (C) 錯誤。「Andalucía」（安達魯西亞）為西班牙南部自治區，首府為塞維亞（Sevilla）。\n❌ (D) 錯誤。「Castilla-La Mancha」（卡斯提亞-拉曼查）為西班牙中部自治區，首府為托雷多（Toledo）。\n📚 出處：西班牙地理歷史常識與首都地位（Madrid, capital de España）"
+   "exp": "✅ (B) 正確。克漏字文章第一句「Madrid es la capital de España desde 1562...」（馬德里自1562年起為西班牙首都），馬德里為西班牙國家的首都，故填「España」。\n❌ (A) 錯誤。「Castilla y León」（卡斯提亞-雷昂）為西班牙西北部的自治區，其首府並非馬德里。\n❌ (C) 錯誤。「Andalucía」（安達魯西亞）為西班牙南部自治區，首府為塞維亞（Sevilla）。\n❌ (D) 錯誤。「Castilla-La Mancha」（卡斯提亞-拉曼查）為西班牙中部自治區，首府為托雷多（Toledo）。\n📚 出處：西班牙地理歷史常識與首都地位（Madrid, capital de España）",
+   "psg": "Madrid es la capital de 71 desde 1562 y la ciudad española más grande: tiene más de tres millones de 72 . Su población está aumentando y cada vez viven en ella más personas procedentes de diferentes países y culturas. Está situada en el 73 del país, en una meseta, cerca de la sierra. Madrid tiene muchos monumentos de diferentes épocas históricas. El Prado, su 74 más famoso, es uno de los más importantes del mundo. Está muy bien comunicada, y Barajas, su 75 , tiene vuelos a muchas partes del mundo, muchos de ellos a Latinoamérica."
   },
   {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 72 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "estudiantes",
+    "profesores",
+    "habitantes",
+    "niños"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/111040_505_0405_72.webp",
-   "exp": "✅ (C) 正確。文章接續敘述「tiene más de tres millones de habitantes. Su población está aumentando...」（擁有三百多萬居民，其人口正在增加），統計城市總人口數時使用名詞「habitantes」（居民、人口）。\n❌ (A) 錯誤。「estudiantes」（學生）僅為特定身分群體，無法代表城市的三百萬常住總人口。\n❌ (B) 錯誤。「profesores」（教師）為特定職業群體，非城市總人口之衡量單位。\n❌ (D) 錯誤。「niños」（兒童）僅為特定年齡群體，非衡量整個城市總人口規模的詞彙。\n📚 出處：西語人口統計與城市地理詞彙（habitantes 居民）"
+   "exp": "✅ (C) 正確。文章接續敘述「tiene más de tres millones de habitantes. Su población está aumentando...」（擁有三百多萬居民，其人口正在增加），統計城市總人口數時使用名詞「habitantes」（居民、人口）。\n❌ (A) 錯誤。「estudiantes」（學生）僅為特定身分群體，無法代表城市的三百萬常住總人口。\n❌ (B) 錯誤。「profesores」（教師）為特定職業群體，非城市總人口之衡量單位。\n❌ (D) 錯誤。「niños」（兒童）僅為特定年齡群體，非衡量整個城市總人口規模的詞彙。\n📚 出處：西語人口統計與城市地理詞彙（habitantes 居民）",
+   "psg": "Madrid es la capital de 71 desde 1562 y la ciudad española más grande: tiene más de tres millones de 72 . Su población está aumentando y cada vez viven en ella más personas procedentes de diferentes países y culturas. Está situada en el 73 del país, en una meseta, cerca de la sierra. Madrid tiene muchos monumentos de diferentes épocas históricas. El Prado, su 74 más famoso, es uno de los más importantes del mundo. Está muy bien comunicada, y Barajas, su 75 , tiene vuelos a muchas partes del mundo, muchos de ellos a Latinoamérica."
   },
   {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 73 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "norte",
+    "sur",
+    "este",
+    "centro"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/111040_505_0405_73.webp",
-   "exp": "✅ (D) 正確。文章敘述馬德里之地理位置「Está situada en el centro del país, en una meseta...」（位於國家的中部高原，靠近山脈），馬德里地處伊比利半島正中央，故填「centro」。\n❌ (A) 錯誤。「norte」（北部）為巴斯克、加利西亞等地區之方位。\n❌ (B) 錯誤。「sur」（南部）為安達魯西亞等地區之方位。\n❌ (C) 錯誤。「este」（東部）為瓦倫西亞、加泰隆尼亞等沿海地區之方位。\n📚 出處：西班牙地理位置與方位名詞（centro 中部）"
+   "exp": "✅ (D) 正確。文章敘述馬德里之地理位置「Está situada en el centro del país, en una meseta...」（位於國家的中部高原，靠近山脈），馬德里地處伊比利半島正中央，故填「centro」。\n❌ (A) 錯誤。「norte」（北部）為巴斯克、加利西亞等地區之方位。\n❌ (B) 錯誤。「sur」（南部）為安達魯西亞等地區之方位。\n❌ (C) 錯誤。「este」（東部）為瓦倫西亞、加泰隆尼亞等沿海地區之方位。\n📚 出處：西班牙地理位置與方位名詞（centro 中部）",
+   "psg": "Madrid es la capital de 71 desde 1562 y la ciudad española más grande: tiene más de tres millones de 72 . Su población está aumentando y cada vez viven en ella más personas procedentes de diferentes países y culturas. Está situada en el 73 del país, en una meseta, cerca de la sierra. Madrid tiene muchos monumentos de diferentes épocas históricas. El Prado, su 74 más famoso, es uno de los más importantes del mundo. Está muy bien comunicada, y Barajas, su 75 , tiene vuelos a muchas partes del mundo, muchos de ellos a Latinoamérica."
   },
   {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 74 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "hotel",
+    "bar",
+    "museo",
+    "banco"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/111040_505_0405_74.webp",
-   "exp": "✅ (C) 正確。文章提到「El Prado, su museo más famoso, es uno de los más importantes del mundo」（普拉多博物館為其最著名的博物館，亦是全球最重要的博物館之一），El Prado 為世界聞名的美術館/博物館（museo）。\n❌ (A) 錯誤。「hotel」意為飯店，普拉多並非飯店名稱。\n❌ (B) 錯誤。「bar」意為酒吧，與普拉多之世界級文化地位不合。\n❌ (D) 錯誤。「banco」意為銀行，普拉多並非金融機構。\n📚 出處：西班牙文化藝術景點與博物館名詞（Museo del Prado）"
+   "exp": "✅ (C) 正確。文章提到「El Prado, su museo más famoso, es uno de los más importantes del mundo」（普拉多博物館為其最著名的博物館，亦是全球最重要的博物館之一），El Prado 為世界聞名的美術館/博物館（museo）。\n❌ (A) 錯誤。「hotel」意為飯店，普拉多並非飯店名稱。\n❌ (B) 錯誤。「bar」意為酒吧，與普拉多之世界級文化地位不合。\n❌ (D) 錯誤。「banco」意為銀行，普拉多並非金融機構。\n📚 出處：西班牙文化藝術景點與博物館名詞（Museo del Prado）",
+   "psg": "Madrid es la capital de 71 desde 1562 y la ciudad española más grande: tiene más de tres millones de 72 . Su población está aumentando y cada vez viven en ella más personas procedentes de diferentes países y culturas. Está situada en el 73 del país, en una meseta, cerca de la sierra. Madrid tiene muchos monumentos de diferentes épocas históricas. El Prado, su 74 más famoso, es uno de los más importantes del mundo. Está muy bien comunicada, y Barajas, su 75 , tiene vuelos a muchas partes del mundo, muchos de ellos a Latinoamérica."
   },
   {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "A. puerto ＿＿＿ B. aeropuerto ＿＿＿ C. muelle ＿＿＿ D. estaciónTURISMO DE LIBRERÍAS",
+   "q": "依短文選出第 75 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "puerto",
+    "aeropuerto",
+    "muelle",
+    "estación"
    ],
-   "needfig": true,
-   "fig": "img/q/111040_505_0405_75.webp",
    "a": 1,
-   "exp": "✅ (B) 正確。文章結尾提到「y Barajas, su aeropuerto, tiene vuelos a muchas partes del mundo...」（其巴拉哈斯機場擁有飛往世界各地的航班），Barajas 為馬德里之主要國際機場，故選「aeropuerto」。\n❌ (A) 錯誤。「puerto」（港口）馬德里地處內陸高原並無海岸海港，且後文提到具有航班（vuelos）。\n❌ (C) 錯誤。「muelle」（碼頭）為水運碼頭設施，與飛往拉美的航空班機（vuelos）無關。\n❌ (D) 錯誤。「estación」（車站）通常指火車站或巴士站，有飛往世界各地航班之設施必須為機場。\n📚 出處：西班牙國際航空交通與機場名稱（aeropuerto de Barajas）"
+   "exp": "✅ (B) 正確。文章結尾提到「y Barajas, su aeropuerto, tiene vuelos a muchas partes del mundo...」（其巴拉哈斯機場擁有飛往世界各地的航班），Barajas 為馬德里之主要國際機場，故選「aeropuerto」。\n❌ (A) 錯誤。「puerto」（港口）馬德里地處內陸高原並無海岸海港，且後文提到具有航班（vuelos）。\n❌ (C) 錯誤。「muelle」（碼頭）為水運碼頭設施，與飛往拉美的航空班機（vuelos）無關。\n❌ (D) 錯誤。「estación」（車站）通常指火車站或巴士站，有飛往世界各地航班之設施必須為機場。\n📚 出處：西班牙國際航空交通與機場名稱（aeropuerto de Barajas）",
+   "psg": "Madrid es la capital de 71 desde 1562 y la ciudad española más grande: tiene más de tres millones de 72 . Su población está aumentando y cada vez viven en ella más personas procedentes de diferentes países y culturas. Está situada en el 73 del país, en una meseta, cerca de la sierra. Madrid tiene muchos monumentos de diferentes épocas históricas. El Prado, su 74 más famoso, es uno de los más importantes del mundo. Está muy bien comunicada, y Barajas, su 75 , tiene vuelos a muchas partes del mundo, muchos de ellos a Latinoamérica."
   },
   {
    "n": 76,

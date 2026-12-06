@@ -488,7 +488,8 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    ],
    "needfig": true,
    "fig": "img/q/103120_201_0203_33.webp",
-   "a": 0
+   "a": 0,
+   "psg": "Sir John Templeton, a financial legend, was a great teacher and investor with a gentle and loving disposition. 33 His success lay in patiently waiting for prices to reach points of maximum pessimism. Initially, he led me into global emerging markets by asking me to manage the first Templeton fund. 34 Moreover, he taught us to open our mind to the world to find the best investment opportunities. More important, he showed us that to be successful in any endeavor, particularly investing, we need to keep an open mind and be willing to learn. His investment career spanned five decades. 35 Though he was famous as a financial-industry legend and visionary, we knew him as a man of strong principles and wisdom. He was also a loving father to his children and friend to all who worked with him. 36 Not only did he practice it himself, he also showed us that only through humility can we achieve great understanding."
   },
   {
    "n": 34,
@@ -503,7 +504,8 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    ],
    "needfig": true,
    "fig": "img/q/103120_201_0203_34.webp",
-   "a": 0
+   "a": 0,
+   "psg": "Sir John Templeton, a financial legend, was a great teacher and investor with a gentle and loving disposition. 33 His success lay in patiently waiting for prices to reach points of maximum pessimism. Initially, he led me into global emerging markets by asking me to manage the first Templeton fund. 34 Moreover, he taught us to open our mind to the world to find the best investment opportunities. More important, he showed us that to be successful in any endeavor, particularly investing, we need to keep an open mind and be willing to learn. His investment career spanned five decades. 35 Though he was famous as a financial-industry legend and visionary, we knew him as a man of strong principles and wisdom. He was also a loving father to his children and friend to all who worked with him. 36 Not only did he practice it himself, he also showed us that only through humility can we achieve great understanding."
   },
   {
    "n": 35,
@@ -518,7 +520,8 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    ],
    "needfig": true,
    "fig": "img/q/103120_201_0203_35.webp",
-   "a": 1
+   "a": 1,
+   "psg": "Sir John Templeton, a financial legend, was a great teacher and investor with a gentle and loving disposition. 33 His success lay in patiently waiting for prices to reach points of maximum pessimism. Initially, he led me into global emerging markets by asking me to manage the first Templeton fund. 34 Moreover, he taught us to open our mind to the world to find the best investment opportunities. More important, he showed us that to be successful in any endeavor, particularly investing, we need to keep an open mind and be willing to learn. His investment career spanned five decades. 35 Though he was famous as a financial-industry legend and visionary, we knew him as a man of strong principles and wisdom. He was also a loving father to his children and friend to all who worked with him. 36 Not only did he practice it himself, he also showed us that only through humility can we achieve great understanding."
   },
   {
    "n": 36,
@@ -533,7 +536,8 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    ],
    "needfig": true,
    "fig": "img/q/103120_201_0203_36.webp",
-   "a": 2
+   "a": 2,
+   "psg": "Sir John Templeton, a financial legend, was a great teacher and investor with a gentle and loving disposition. 33 His success lay in patiently waiting for prices to reach points of maximum pessimism. Initially, he led me into global emerging markets by asking me to manage the first Templeton fund. 34 Moreover, he taught us to open our mind to the world to find the best investment opportunities. More important, he showed us that to be successful in any endeavor, particularly investing, we need to keep an open mind and be willing to learn. His investment career spanned five decades. 35 Though he was famous as a financial-industry legend and visionary, we knew him as a man of strong principles and wisdom. He was also a loving father to his children and friend to all who worked with him. 36 Not only did he practice it himself, he also showed us that only through humility can we achieve great understanding."
   },
   {
    "n": 37,

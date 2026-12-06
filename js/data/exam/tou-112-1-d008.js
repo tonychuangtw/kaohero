@@ -990,7 +990,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
     "dudas",
     "dude",
     "dudes",
-    "dudaLa Semana Santa es una fiesta religiosa muy importante en España y sobre todo en Andalucía. Suele"
+    "duda"
    ],
    "a": 2,
    "exp": "✅ (C) dudes 為動詞 dudar 的現在虛擬式第二人稱單數，對 tú 的否定命令句式為「no + 虛擬式現在時」，與前後文 quieres、hazlo 之人稱完全呼應。\n❌ (A) dudas 為陳述式現在時，否定命令句不可使用陳述式。\n❌ (B) dude 為 usted（您）之命令式，與上下文針對 tú（你）的人稱代名詞與動詞不一致。\n❌ (D) duda 為肯定命令式第二人稱單數（tú），但在否定命令句（no lo...）中不可使用肯定命令式。\n📚 出處：西班牙語文法（否定命令式 imperativo negativo）"
@@ -1007,7 +1007,8 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
     "Banda de tambor"
    ],
    "a": 1,
-   "exp": "✅ (B) costalero 意為聖週遊行中的「抬轎者/轎伕」，指以肩膀與後頸扛負沉重聖像座台（paso）巡行街道的成員。\n❌ (A) nazareno 指身穿長袍、頭戴尖頂錐帽（capirote）伴隨隊伍遊行的懺悔信眾。\n❌ (C) saeta 指遊行隊伍經過時，民眾由建築陽台上演唱的哀傷虔誠無伴奏佛朗明哥聖歌。\n❌ (D) Banda de tambor 指伴隨遊行節奏演奏的鼓隊樂團。\n📚 出處：西班牙傳統文化（安達魯西亞聖週遊行各部角色）"
+   "exp": "✅ (B) costalero 意為聖週遊行中的「抬轎者/轎伕」，指以肩膀與後頸扛負沉重聖像座台（paso）巡行街道的成員。\n❌ (A) nazareno 指身穿長袍、頭戴尖頂錐帽（capirote）伴隨隊伍遊行的懺悔信眾。\n❌ (C) saeta 指遊行隊伍經過時，民眾由建築陽台上演唱的哀傷虔誠無伴奏佛朗明哥聖歌。\n❌ (D) Banda de tambor 指伴隨遊行節奏演奏的鼓隊樂團。\n📚 出處：西班牙傳統文化（安達魯西亞聖週遊行各部角色）",
+   "psg": "La Semana Santa es una fiesta religiosa muy importante en España y sobre todo en Andalucía. Suele caer en marzo o abril. La de Sevilla está declarada de Interés Turístico Internacional. Se celebra desde el siglo XVI: alrededor de cincuenta mil personas se visten de nazarenos para desfilar en las cincuenta y ocho procesiones que se organizan, mientras los costaleros cargan los pasos sobre sus espaldas. Los pasos son esculturas barrocas que rememoran la pasión, la muerte y resurrección de Jesús y son acompañados por los penitentes, los nazarenos ataviados con túnica y capirote y las bandas de tambores y en medio del perfume de incienso. Todos los días hay procesiones por la tarde y por la noche. Cada cofradía sale de su iglesia y tiene establacido su propio recorrido. En las procesiones resulta muy emocionante escuchar las saetas, canciones flamencas que la gente canta a capella desde los balcones en honor a las imágenes religiosas. En aquellos días se suelen comer dulces típicos tales como torrijas, pan duro reblandecido con leche, azúcar, canela y huevo frito en aceite y pestiños."
   },
   {
    "n": 72,
@@ -1021,7 +1022,8 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
     "pestiño"
    ],
    "a": 2,
-   "exp": "✅ (C) paso 指聖週遊行隊伍中所扛抬、雕刻精美的「聖轎/聖像雕塑座台」，通常生動刻劃耶穌受難或聖母哀慟之場景。\n❌ (A) saeta 是聖週遊行中演唱的無伴奏佛朗明哥宗教歌曲。\n❌ (B) nazareno 是穿著長罩袍參與遊行行列的信徒。\n❌ (D) pestiño 是西班牙南部聖週期間常食用的傳統油炸蜂蜜甜點。\n📚 出處：西班牙文化與宗教藝術（聖週 paso 之定義）"
+   "exp": "✅ (C) paso 指聖週遊行隊伍中所扛抬、雕刻精美的「聖轎/聖像雕塑座台」，通常生動刻劃耶穌受難或聖母哀慟之場景。\n❌ (A) saeta 是聖週遊行中演唱的無伴奏佛朗明哥宗教歌曲。\n❌ (B) nazareno 是穿著長罩袍參與遊行行列的信徒。\n❌ (D) pestiño 是西班牙南部聖週期間常食用的傳統油炸蜂蜜甜點。\n📚 出處：西班牙文化與宗教藝術（聖週 paso 之定義）",
+   "psg": "La Semana Santa es una fiesta religiosa muy importante en España y sobre todo en Andalucía. Suele caer en marzo o abril. La de Sevilla está declarada de Interés Turístico Internacional. Se celebra desde el siglo XVI: alrededor de cincuenta mil personas se visten de nazarenos para desfilar en las cincuenta y ocho procesiones que se organizan, mientras los costaleros cargan los pasos sobre sus espaldas. Los pasos son esculturas barrocas que rememoran la pasión, la muerte y resurrección de Jesús y son acompañados por los penitentes, los nazarenos ataviados con túnica y capirote y las bandas de tambores y en medio del perfume de incienso. Todos los días hay procesiones por la tarde y por la noche. Cada cofradía sale de su iglesia y tiene establacido su propio recorrido. En las procesiones resulta muy emocionante escuchar las saetas, canciones flamencas que la gente canta a capella desde los balcones en honor a las imágenes religiosas. En aquellos días se suelen comer dulces típicos tales como torrijas, pan duro reblandecido con leche, azúcar, canela y huevo frito en aceite y pestiños."
   },
   {
    "n": 73,
@@ -1035,7 +1037,8 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
     "flores"
    ],
    "a": 2,
-   "exp": "✅ (C) dulces 意為「甜點、甜食」，torrijas 是西班牙聖週最具代表性的節慶甜點，以麵包浸泡牛奶或紅酒後裹蛋汁油炸，再撒上肉桂粉與糖。\n❌ (A) juguetes 意為玩具。\n❌ (B) estatuas 意為雕像。\n❌ (D) flores 意為花卉。\n📚 出處：西班牙節慶飲食文化（聖週傳統甜點 Torrijas）"
+   "exp": "✅ (C) dulces 意為「甜點、甜食」，torrijas 是西班牙聖週最具代表性的節慶甜點，以麵包浸泡牛奶或紅酒後裹蛋汁油炸，再撒上肉桂粉與糖。\n❌ (A) juguetes 意為玩具。\n❌ (B) estatuas 意為雕像。\n❌ (D) flores 意為花卉。\n📚 出處：西班牙節慶飲食文化（聖週傳統甜點 Torrijas）",
+   "psg": "La Semana Santa es una fiesta religiosa muy importante en España y sobre todo en Andalucía. Suele caer en marzo o abril. La de Sevilla está declarada de Interés Turístico Internacional. Se celebra desde el siglo XVI: alrededor de cincuenta mil personas se visten de nazarenos para desfilar en las cincuenta y ocho procesiones que se organizan, mientras los costaleros cargan los pasos sobre sus espaldas. Los pasos son esculturas barrocas que rememoran la pasión, la muerte y resurrección de Jesús y son acompañados por los penitentes, los nazarenos ataviados con túnica y capirote y las bandas de tambores y en medio del perfume de incienso. Todos los días hay procesiones por la tarde y por la noche. Cada cofradía sale de su iglesia y tiene establacido su propio recorrido. En las procesiones resulta muy emocionante escuchar las saetas, canciones flamencas que la gente canta a capella desde los balcones en honor a las imágenes religiosas. En aquellos días se suelen comer dulces típicos tales como torrijas, pan duro reblandecido con leche, azúcar, canela y huevo frito en aceite y pestiños."
   },
   {
    "n": 74,
@@ -1049,7 +1052,8 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
     "Primavera"
    ],
    "a": 3,
-   "exp": "✅ (D) Primavera 意為「春季」，西班牙聖週落於每年三月下旬至四月中旬之間（春分後首個月圓後的第一個星期日），屬於春天。\n❌ (A) Invierno 意為冬季。\n❌ (B) Verano 意為夏季。\n❌ (C) Estío 意為仲夏、盛暑。\n📚 出處：西班牙文化與節慶曆法（聖週舉行時節）"
+   "exp": "✅ (D) Primavera 意為「春季」，西班牙聖週落於每年三月下旬至四月中旬之間（春分後首個月圓後的第一個星期日），屬於春天。\n❌ (A) Invierno 意為冬季。\n❌ (B) Verano 意為夏季。\n❌ (C) Estío 意為仲夏、盛暑。\n📚 出處：西班牙文化與節慶曆法（聖週舉行時節）",
+   "psg": "La Semana Santa es una fiesta religiosa muy importante en España y sobre todo en Andalucía. Suele caer en marzo o abril. La de Sevilla está declarada de Interés Turístico Internacional. Se celebra desde el siglo XVI: alrededor de cincuenta mil personas se visten de nazarenos para desfilar en las cincuenta y ocho procesiones que se organizan, mientras los costaleros cargan los pasos sobre sus espaldas. Los pasos son esculturas barrocas que rememoran la pasión, la muerte y resurrección de Jesús y son acompañados por los penitentes, los nazarenos ataviados con túnica y capirote y las bandas de tambores y en medio del perfume de incienso. Todos los días hay procesiones por la tarde y por la noche. Cada cofradía sale de su iglesia y tiene establacido su propio recorrido. En las procesiones resulta muy emocionante escuchar las saetas, canciones flamencas que la gente canta a capella desde los balcones en honor a las imágenes religiosas. En aquellos días se suelen comer dulces típicos tales como torrijas, pan duro reblandecido con leche, azúcar, canela y huevo frito en aceite y pestiños."
   },
   {
    "n": 75,
@@ -1060,90 +1064,86 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
     "músicos",
     "religiosos",
     "turistas",
-    "pasajerosLa espectacular ciudad inca del Machu Picchu es, sin duda, el gran atractivo de 76 ＿＿＿ Machu"
+    "pasajeros"
    ],
    "a": 1,
-   "exp": "✅ (B) religiosos 意為「宗教人士、虔誠信眾」，cofradías 指天主教信友依教會法規組成的宗教善會/兄弟會，專責管理堂區聖像與籌辦遊行。\n❌ (A) músicos 意為音樂家、樂手，非兄弟會的組成本質。\n❌ (C) turistas 意為觀光客。\n❌ (D) pasajeros 意為乘客或旅客。\n📚 出處：西班牙宗教文化（天主教兄弟會 Cofradía 之定義）"
+   "exp": "✅ (B) religiosos 意為「宗教人士、虔誠信眾」，cofradías 指天主教信友依教會法規組成的宗教善會/兄弟會，專責管理堂區聖像與籌辦遊行。\n❌ (A) músicos 意為音樂家、樂手，非兄弟會的組成本質。\n❌ (C) turistas 意為觀光客。\n❌ (D) pasajeros 意為乘客或旅客。\n📚 出處：西班牙宗教文化（天主教兄弟會 Cofradía 之定義）",
+   "psg": "La Semana Santa es una fiesta religiosa muy importante en España y sobre todo en Andalucía. Suele caer en marzo o abril. La de Sevilla está declarada de Interés Turístico Internacional. Se celebra desde el siglo XVI: alrededor de cincuenta mil personas se visten de nazarenos para desfilar en las cincuenta y ocho procesiones que se organizan, mientras los costaleros cargan los pasos sobre sus espaldas. Los pasos son esculturas barrocas que rememoran la pasión, la muerte y resurrección de Jesús y son acompañados por los penitentes, los nazarenos ataviados con túnica y capirote y las bandas de tambores y en medio del perfume de incienso. Todos los días hay procesiones por la tarde y por la noche. Cada cofradía sale de su iglesia y tiene establacido su propio recorrido. En las procesiones resulta muy emocionante escuchar las saetas, canciones flamencas que la gente canta a capella desde los balcones en honor a las imágenes religiosas. En aquellos días se suelen comer dulces típicos tales como torrijas, pan duro reblandecido con leche, azúcar, canela y huevo frito en aceite y pestiños."
   },
   {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 76 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Lima",
+    "Cusco",
+    "Amazonas",
+    "San Martín"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/112040_205_0410_76.webp",
-   "exp": "✅ (B) Cusco（庫斯科）為印加帝國古都，馬丘比丘（Machu Picchu）即位於秘魯庫斯科地區，為當地最著名之地標。\n❌ (A) Lima（利馬）是秘魯首都，位於太平洋沿岸沙漠平原，非馬丘比丘所在地。\n❌ (C) Amazonas（亞馬遜省）位於秘魯北部雨林地帶，非古城所在地。\n❌ (D) San Martín（聖馬丁省）位於秘魯北部內陸，非印加古城所在地。\n📚 出處：南美地理與觀光（秘魯庫斯科與馬丘比丘）"
+   "exp": "✅ (B) Cusco（庫斯科）為印加帝國古都，馬丘比丘（Machu Picchu）即位於秘魯庫斯科地區，為當地最著名之地標。\n❌ (A) Lima（利馬）是秘魯首都，位於太平洋沿岸沙漠平原，非馬丘比丘所在地。\n❌ (C) Amazonas（亞馬遜省）位於秘魯北部雨林地帶，非古城所在地。\n❌ (D) San Martín（聖馬丁省）位於秘魯北部內陸，非印加古城所在地。\n📚 出處：南美地理與觀光（秘魯庫斯科與馬丘比丘）",
+   "psg": "La espectacular ciudad inca del Machu Picchu es, sin duda, el gran atractivo de 76 Machu Picchu es considerada una obra maestra de la arquitectura y la ingeniería. 77 peculiares características arquitectónicas y paisajistas, y el velo de misterio que ha tejido 78 su alrededor, buena parte de la literatura publicada sobre el sitio, lo han convertido en uno de los destinos turísticos más populares 79 . Machu Picchu está en la Lista del Patrimonio de la Humanidad de la Unesco desde 1983, como parte de todo un conjunto cultural y ecológico conocido bajo la denominación Santuario histórico de Machu Picchu. El 7 de julio de 2007 Machu Picchu fue declarada como una de las nuevas siete 80 del mundo moderno en una ceremonia realizada en Lisboa, Portugal, que contó con la participación de cien millones de votantes en el mundo entero."
   },
   {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 77 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Sus",
+    "Cuyas",
+    "De sus",
+    "Suyas"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/112040_205_0410_77.webp",
-   "exp": "✅ (A) Sus 為非重讀所有格形容詞第三人稱複數，置於名詞片語 peculiares características 之前修飾，意為「它的（馬丘比丘的）」。\n❌ (B) Cuyas 為關係所有格代名詞，用於引導關係從屬子句，不能置於新句子句首獨立修飾主詞。\n❌ (C) De sus 加上介系詞 de 形成介系詞片語，無法與後面名詞並列充當及物動詞的主詞。\n❌ (D) Suyas 為重讀所有格形容詞，必須置於名詞之後或與冠詞連用，不能直接置於名詞前。\n📚 出處：西班牙語文法（所有格形容詞的位置與用法）"
+   "exp": "✅ (A) Sus 為非重讀所有格形容詞第三人稱複數，置於名詞片語 peculiares características 之前修飾，意為「它的（馬丘比丘的）」。\n❌ (B) Cuyas 為關係所有格代名詞，用於引導關係從屬子句，不能置於新句子句首獨立修飾主詞。\n❌ (C) De sus 加上介系詞 de 形成介系詞片語，無法與後面名詞並列充當及物動詞的主詞。\n❌ (D) Suyas 為重讀所有格形容詞，必須置於名詞之後或與冠詞連用，不能直接置於名詞前。\n📚 出處：西班牙語文法（所有格形容詞的位置與用法）",
+   "psg": "La espectacular ciudad inca del Machu Picchu es, sin duda, el gran atractivo de 76 Machu Picchu es considerada una obra maestra de la arquitectura y la ingeniería. 77 peculiares características arquitectónicas y paisajistas, y el velo de misterio que ha tejido 78 su alrededor, buena parte de la literatura publicada sobre el sitio, lo han convertido en uno de los destinos turísticos más populares 79 . Machu Picchu está en la Lista del Patrimonio de la Humanidad de la Unesco desde 1983, como parte de todo un conjunto cultural y ecológico conocido bajo la denominación Santuario histórico de Machu Picchu. El 7 de julio de 2007 Machu Picchu fue declarada como una de las nuevas siete 80 del mundo moderno en una ceremonia realizada en Lisboa, Portugal, que contó con la participación de cien millones de votantes en el mundo entero."
   },
   {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 78 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "entre",
+    "en",
+    "para",
+    "a"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/112040_205_0410_78.webp",
-   "exp": "✅ (D) a 與 su alrededor 構成西班牙語固定片語「a su alrededor」，意為「圍繞在它的周圍、在它四周」。\n❌ (A) entre 意為在……之間，不與 su alrededor 搭配成此慣用片語。\n❌ (B) en 意為在……之內，圍繞某物四周之固定片語介系詞用 a 而非 en。\n❌ (C) para 意為為了、對於，語意與介系詞固定搭配皆不合。\n📚 出處：西班牙語文法（介系詞固定片語 a su alrededor）"
+   "exp": "✅ (D) a 與 su alrededor 構成西班牙語固定片語「a su alrededor」，意為「圍繞在它的周圍、在它四周」。\n❌ (A) entre 意為在……之間，不與 su alrededor 搭配成此慣用片語。\n❌ (B) en 意為在……之內，圍繞某物四周之固定片語介系詞用 a 而非 en。\n❌ (C) para 意為為了、對於，語意與介系詞固定搭配皆不合。\n📚 出處：西班牙語文法（介系詞固定片語 a su alrededor）",
+   "psg": "La espectacular ciudad inca del Machu Picchu es, sin duda, el gran atractivo de 76 Machu Picchu es considerada una obra maestra de la arquitectura y la ingeniería. 77 peculiares características arquitectónicas y paisajistas, y el velo de misterio que ha tejido 78 su alrededor, buena parte de la literatura publicada sobre el sitio, lo han convertido en uno de los destinos turísticos más populares 79 . Machu Picchu está en la Lista del Patrimonio de la Humanidad de la Unesco desde 1983, como parte de todo un conjunto cultural y ecológico conocido bajo la denominación Santuario histórico de Machu Picchu. El 7 de julio de 2007 Machu Picchu fue declarada como una de las nuevas siete 80 del mundo moderno en una ceremonia realizada en Lisboa, Portugal, que contó con la participación de cien millones de votantes en el mundo entero."
   },
   {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 79 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "de la planeta",
+    "del planeta",
+    "de planeta",
+    "de planetas"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/112040_205_0410_79.webp",
-   "exp": "✅ (B) del planeta 由 de + el planeta 縮合而成，名詞 planeta 雖以 -a 結尾但屬陽性名詞（el planeta），最高級限定範圍固定使用 del planeta（全世界的）。\n❌ (A) de la planeta 語法錯誤，planeta 為陽性名詞，不可搭配陰性冠詞 la。\n❌ (C) de planeta 缺少定冠詞，不符合西語最高級修飾範圍之語法習慣。\n❌ (D) de planetas 使用複數形，全世界範圍習慣使用單數名詞 el planeta。\n📚 出處：西班牙語文法（名詞陽性特殊規則與最高級用法）"
+   "exp": "✅ (B) del planeta 由 de + el planeta 縮合而成，名詞 planeta 雖以 -a 結尾但屬陽性名詞（el planeta），最高級限定範圍固定使用 del planeta（全世界的）。\n❌ (A) de la planeta 語法錯誤，planeta 為陽性名詞，不可搭配陰性冠詞 la。\n❌ (C) de planeta 缺少定冠詞，不符合西語最高級修飾範圍之語法習慣。\n❌ (D) de planetas 使用複數形，全世界範圍習慣使用單數名詞 el planeta。\n📚 出處：西班牙語文法（名詞陽性特殊規則與最高級用法）",
+   "psg": "La espectacular ciudad inca del Machu Picchu es, sin duda, el gran atractivo de 76 Machu Picchu es considerada una obra maestra de la arquitectura y la ingeniería. 77 peculiares características arquitectónicas y paisajistas, y el velo de misterio que ha tejido 78 su alrededor, buena parte de la literatura publicada sobre el sitio, lo han convertido en uno de los destinos turísticos más populares 79 . Machu Picchu está en la Lista del Patrimonio de la Humanidad de la Unesco desde 1983, como parte de todo un conjunto cultural y ecológico conocido bajo la denominación Santuario histórico de Machu Picchu. El 7 de julio de 2007 Machu Picchu fue declarada como una de las nuevas siete 80 del mundo moderno en una ceremonia realizada en Lisboa, Portugal, que contó con la participación de cien millones de votantes en el mundo entero."
   },
   {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 80 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "maravillas",
+    "perlas",
+    "geografías",
+    "categorías"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/112040_205_0410_80.webp",
-   "exp": "✅ (A) maravillas 與 siete 連用構成固定專有名詞「siete maravillas del mundo」（世界七大奇蹟），馬丘比丘於 2007 年獲選為世界新七大奇蹟之一。\n❌ (B) perlas 意為珍珠，非世界奇蹟票選專有詞彙。\n❌ (C) geografías 意為地理或地形景觀，語意不通。\n❌ (D) categorías 意為範疇、類別，不合文意。\n📚 出處：世界文化常識（世界新七大奇蹟 Nuevas siete maravillas del mundo）"
+   "exp": "✅ (A) maravillas 與 siete 連用構成固定專有名詞「siete maravillas del mundo」（世界七大奇蹟），馬丘比丘於 2007 年獲選為世界新七大奇蹟之一。\n❌ (B) perlas 意為珍珠，非世界奇蹟票選專有詞彙。\n❌ (C) geografías 意為地理或地形景觀，語意不通。\n❌ (D) categorías 意為範疇、類別，不合文意。\n📚 出處：世界文化常識（世界新七大奇蹟 Nuevas siete maravillas del mundo）",
+   "psg": "La espectacular ciudad inca del Machu Picchu es, sin duda, el gran atractivo de 76 Machu Picchu es considerada una obra maestra de la arquitectura y la ingeniería. 77 peculiares características arquitectónicas y paisajistas, y el velo de misterio que ha tejido 78 su alrededor, buena parte de la literatura publicada sobre el sitio, lo han convertido en uno de los destinos turísticos más populares 79 . Machu Picchu está en la Lista del Patrimonio de la Humanidad de la Unesco desde 1983, como parte de todo un conjunto cultural y ecológico conocido bajo la denominación Santuario histórico de Machu Picchu. El 7 de julio de 2007 Machu Picchu fue declarada como una de las nuevas siete 80 del mundo moderno en una ceremonia realizada en Lisboa, Portugal, que contó con la participación de cien millones de votantes en el mundo entero."
   }
  ]
 };

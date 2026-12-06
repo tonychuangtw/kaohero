@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c013'] = {
     "issued",
     "refused",
     "authenticated",
-    "whistled請依下文回答第 41 題至第 45 題"
+    "whistled"
    ],
    "a": 0,
    "exp": "✅ (A) issue a warning 是固定搭配，指發布警告。玉山國家公園四月連續發生兩起重大事故後，當地警方對所有遊客發布安全警示。\n❌ (B) refused 是拒絕，不能與 warning 搭配成「拒絕警告」的合理語意。\n❌ (C) authenticated 指鑑定真偽，語意不合。\n❌ (D) whistled 是吹口哨、吹哨子，不接 warning 作受詞。\n📚 出處：搭配詞—issue a warning。"
@@ -579,76 +579,71 @@ window.APP_EXAM_PAPERS['pol-115-1-c013'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "ravaged",
+    "ransomed",
+    "rummaged",
+    "salvaged"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/115060_242_0209_41.webp"
+   "psg": "Bird and bat boxes have been installed across a landscape 41 by wildfire as part of efforts to bring wildlife back. The blaze at Langdale Moor in the North York Moors National Park, England, started on 11 August and burned for more than 40 days, covering nearly 10 sq miles (25 sq km) at its 42 . The moorland was home to species including redstarts and cuckoos, but nesting spots were destroyed in the fire. Whitby Naturalists Club built 25 custom-made nesting boxes, which they have installed on part of the affected moorland, and a spokesperson said: “The fire was 43 . It was really nasty to see, so it’s important for migrating birds to find a suitable home quickly.” The blaze was likely to have been caused by someone cooking using a campfire or gas burner, an investigation found. As well as destroying 44 , the fire also damaged existing bird and bat boxes and killed off vital food sources for 45 such as kestrels, merlin falcons, and owls."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "core",
+    "own",
+    "height",
+    "disposal"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/115060_242_0209_42.webp"
+   "psg": "Bird and bat boxes have been installed across a landscape 41 by wildfire as part of efforts to bring wildlife back. The blaze at Langdale Moor in the North York Moors National Park, England, started on 11 August and burned for more than 40 days, covering nearly 10 sq miles (25 sq km) at its 42 . The moorland was home to species including redstarts and cuckoos, but nesting spots were destroyed in the fire. Whitby Naturalists Club built 25 custom-made nesting boxes, which they have installed on part of the affected moorland, and a spokesperson said: “The fire was 43 . It was really nasty to see, so it’s important for migrating birds to find a suitable home quickly.” The blaze was likely to have been caused by someone cooking using a campfire or gas burner, an investigation found. As well as destroying 44 , the fire also damaged existing bird and bat boxes and killed off vital food sources for 45 such as kestrels, merlin falcons, and owls."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "felicitous",
+    "devastating",
+    "gratifying",
+    "decrepit"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/115060_242_0209_43.webp"
+   "psg": "Bird and bat boxes have been installed across a landscape 41 by wildfire as part of efforts to bring wildlife back. The blaze at Langdale Moor in the North York Moors National Park, England, started on 11 August and burned for more than 40 days, covering nearly 10 sq miles (25 sq km) at its 42 . The moorland was home to species including redstarts and cuckoos, but nesting spots were destroyed in the fire. Whitby Naturalists Club built 25 custom-made nesting boxes, which they have installed on part of the affected moorland, and a spokesperson said: “The fire was 43 . It was really nasty to see, so it’s important for migrating birds to find a suitable home quickly.” The blaze was likely to have been caused by someone cooking using a campfire or gas burner, an investigation found. As well as destroying 44 , the fire also damaged existing bird and bat boxes and killed off vital food sources for 45 such as kestrels, merlin falcons, and owls."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "combustibles",
+    "hollows",
+    "emigrants",
+    "habitats"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/115060_242_0209_44.webp"
+   "psg": "Bird and bat boxes have been installed across a landscape 41 by wildfire as part of efforts to bring wildlife back. The blaze at Langdale Moor in the North York Moors National Park, England, started on 11 August and burned for more than 40 days, covering nearly 10 sq miles (25 sq km) at its 42 . The moorland was home to species including redstarts and cuckoos, but nesting spots were destroyed in the fire. Whitby Naturalists Club built 25 custom-made nesting boxes, which they have installed on part of the affected moorland, and a spokesperson said: “The fire was 43 . It was really nasty to see, so it’s important for migrating birds to find a suitable home quickly.” The blaze was likely to have been caused by someone cooking using a campfire or gas burner, an investigation found. As well as destroying 44 , the fire also damaged existing bird and bat boxes and killed off vital food sources for 45 such as kestrels, merlin falcons, and owls."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "preys",
+    "predators",
+    "prayers",
+    "preachers"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/115060_242_0209_45.webp"
+   "psg": "Bird and bat boxes have been installed across a landscape 41 by wildfire as part of efforts to bring wildlife back. The blaze at Langdale Moor in the North York Moors National Park, England, started on 11 August and burned for more than 40 days, covering nearly 10 sq miles (25 sq km) at its 42 . The moorland was home to species including redstarts and cuckoos, but nesting spots were destroyed in the fire. Whitby Naturalists Club built 25 custom-made nesting boxes, which they have installed on part of the affected moorland, and a spokesperson said: “The fire was 43 . It was really nasty to see, so it’s important for migrating birds to find a suitable home quickly.” The blaze was likely to have been caused by someone cooking using a campfire or gas burner, an investigation found. As well as destroying 44 , the fire also damaged existing bird and bat boxes and killed off vital food sources for 45 such as kestrels, merlin falcons, and owls."
   },
   {
    "n": 46,

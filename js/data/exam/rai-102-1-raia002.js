@@ -542,7 +542,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raia002'] = {
     "alienation",
     "annihilation",
     "aspirations",
-    "assumptions請回答第 39 題至第 42 題：Evaluating job applicants on the basis of embedded life interests is a useful macro approach to matching"
+    "assumptions"
    ],
    "a": 2,
    "exp": "✅ (C) aspirations 意為「志向、抱負」，have aspirations to do sth 為常用搭配，指她從小就立志成為首位女總理。\n❌ (A) alienation 意為疏離、異化，無法與成為總理之正向職涯志願搭配。\n❌ (B) annihilation 意為消滅、徹底毀滅，語義完全錯誤。\n❌ (D) assumptions 意為假設、臆測，與長期抱負的語意不符。\n📚 出處：英文名詞字彙（aspirations 抱負、志願）"
@@ -551,65 +551,61 @@ window.APP_EXAM_PAPERS['rai-102-1-raia002'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "are afflicted with",
+    "are intrigued by",
+    "are fed up with",
+    "are ignorant of"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/102080_301_0202_39.webp",
-   "exp": "✅ (B) 「are intrigued by」意為「對……深感興趣」。後文說這些人很好奇，想找出更好的科技應用方式，可知他們也想了解事物如何運作。\n❌ (A) 「are afflicted with」指受疾病或困境折磨，與好奇心無關。\n❌ (C) 「are fed up with」指對某事感到厭煩，與主動探索的態度相反。\n❌ (D) 「are ignorant of」指不了解某事，只說明知識不足，無法表達興趣。\n📚 出處：英文克漏字｜表達興趣的片語與上下文線索"
+   "exp": "✅ (B) 「are intrigued by」意為「對……深感興趣」。後文說這些人很好奇，想找出更好的科技應用方式，可知他們也想了解事物如何運作。\n❌ (A) 「are afflicted with」指受疾病或困境折磨，與好奇心無關。\n❌ (C) 「are fed up with」指對某事感到厭煩，與主動探索的態度相反。\n❌ (D) 「are ignorant of」指不了解某事，只說明知識不足，無法表達興趣。\n📚 出處：英文克漏字｜表達興趣的片語與上下文線索",
+   "psg": "Evaluating job applicants on the basis of embedded life interests is a useful macro approach to matching job candidates with jobs they excel at. People with a life interest in the application of technology 39 how things work and are curious about finding better ways to use technology to solve business problems. People with 40 analysis background excel at running the numbers and see it as the best way to figure out business solutions. Theory and concept people enjoy thinking and talking about abstract ideas. People with a life interest in creative production are imaginative thinkers, comfortable and engaged during brainstorming sessions. Many of them have an interest in the arts and 41 creative industries such as entertainment. Individuals with a life interest in coaching and mentoring like to teach. Many like feeling useful to others; some genuinely take satisfaction from the success of those they counsel. Individuals with a life interest in enterprise control like to be in charge. They are happiest when they have authority over their little piece of universe in decision-making. They ask for as much responsibility as possible in any work situation. Because many people have more than one interest, these classifications of life interests may 42 in an individual. So do not try to pigeonhole individuals too narrowly."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "subjective",
+    "superlative",
+    "qualitative",
+    "quantitative"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/102080_301_0202_40.webp",
-   "exp": "✅ (D) 「running the numbers」指做數據運算。擅長用數字分析商業問題，正符合「quantitative analysis」（量化分析）的特點。\n❌ (A) 「subjective」指主觀的，強調個人感受或判斷。\n❌ (B) 「superlative」指極出色的，只評價表現，沒有指出分析方法。\n❌ (C) 「qualitative」指定性的，著重事物的性質、經驗或意義；題幹強調數字運算。\n📚 出處：英文克漏字｜量化與質性分析詞彙"
+   "exp": "✅ (D) 「running the numbers」指做數據運算。擅長用數字分析商業問題，正符合「quantitative analysis」（量化分析）的特點。\n❌ (A) 「subjective」指主觀的，強調個人感受或判斷。\n❌ (B) 「superlative」指極出色的，只評價表現，沒有指出分析方法。\n❌ (C) 「qualitative」指定性的，著重事物的性質、經驗或意義；題幹強調數字運算。\n📚 出處：英文克漏字｜量化與質性分析詞彙",
+   "psg": "Evaluating job applicants on the basis of embedded life interests is a useful macro approach to matching job candidates with jobs they excel at. People with a life interest in the application of technology 39 how things work and are curious about finding better ways to use technology to solve business problems. People with 40 analysis background excel at running the numbers and see it as the best way to figure out business solutions. Theory and concept people enjoy thinking and talking about abstract ideas. People with a life interest in creative production are imaginative thinkers, comfortable and engaged during brainstorming sessions. Many of them have an interest in the arts and 41 creative industries such as entertainment. Individuals with a life interest in coaching and mentoring like to teach. Many like feeling useful to others; some genuinely take satisfaction from the success of those they counsel. Individuals with a life interest in enterprise control like to be in charge. They are happiest when they have authority over their little piece of universe in decision-making. They ask for as much responsibility as possible in any work situation. Because many people have more than one interest, these classifications of life interests may 42 in an individual. So do not try to pigeonhole individuals too narrowly."
   },
   {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "gravitate toward",
+    "refrain from",
+    "discriminate against",
+    "conflict with"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/102080_301_0202_41.webp",
-   "exp": "✅ (A) 「gravitate toward」指受吸引而自然靠近。這些人對藝術有興趣，因此容易被娛樂等創意產業吸引。\n❌ (B) 「refrain from」指克制自己、避免做某事，與受興趣吸引的方向相反。\n❌ (C) 「discriminate against」指歧視或差別對待，文中沒有不公平對待的意思。\n❌ (D) 「conflict with」指與……衝突，無法表達興趣與職業的契合。\n📚 出處：英文克漏字｜表達趨向的動詞片語"
+   "exp": "✅ (A) 「gravitate toward」指受吸引而自然靠近。這些人對藝術有興趣，因此容易被娛樂等創意產業吸引。\n❌ (B) 「refrain from」指克制自己、避免做某事，與受興趣吸引的方向相反。\n❌ (C) 「discriminate against」指歧視或差別對待，文中沒有不公平對待的意思。\n❌ (D) 「conflict with」指與……衝突，無法表達興趣與職業的契合。\n📚 出處：英文克漏字｜表達趨向的動詞片語",
+   "psg": "Evaluating job applicants on the basis of embedded life interests is a useful macro approach to matching job candidates with jobs they excel at. People with a life interest in the application of technology 39 how things work and are curious about finding better ways to use technology to solve business problems. People with 40 analysis background excel at running the numbers and see it as the best way to figure out business solutions. Theory and concept people enjoy thinking and talking about abstract ideas. People with a life interest in creative production are imaginative thinkers, comfortable and engaged during brainstorming sessions. Many of them have an interest in the arts and 41 creative industries such as entertainment. Individuals with a life interest in coaching and mentoring like to teach. Many like feeling useful to others; some genuinely take satisfaction from the success of those they counsel. Individuals with a life interest in enterprise control like to be in charge. They are happiest when they have authority over their little piece of universe in decision-making. They ask for as much responsibility as possible in any work situation. Because many people have more than one interest, these classifications of life interests may 42 in an individual. So do not try to pigeonhole individuals too narrowly."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "disintegrate",
+    "overlap",
+    "submerge",
+    "vanish"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/102080_301_0202_42.webp",
-   "exp": "✅ (B) 「overlap」意為「重疊」。前句說許多人有多種興趣，所以同一個人可能同時符合幾種分類，這也解釋了作者為何提醒讀者別把人分得太窄。\n❌ (A) 「disintegrate」指瓦解，多種興趣並存不表示分類會瓦解。\n❌ (C) 「submerge」指淹沒或沉入水中，無法表達類別之間的關係。\n❌ (D) 「vanish」指消失，與多種興趣同時存在的意思不合。\n📚 出處：英文克漏字｜依因果關係判斷動詞語意"
+   "exp": "✅ (B) 「overlap」意為「重疊」。前句說許多人有多種興趣，所以同一個人可能同時符合幾種分類，這也解釋了作者為何提醒讀者別把人分得太窄。\n❌ (A) 「disintegrate」指瓦解，多種興趣並存不表示分類會瓦解。\n❌ (C) 「submerge」指淹沒或沉入水中，無法表達類別之間的關係。\n❌ (D) 「vanish」指消失，與多種興趣同時存在的意思不合。\n📚 出處：英文克漏字｜依因果關係判斷動詞語意",
+   "psg": "Evaluating job applicants on the basis of embedded life interests is a useful macro approach to matching job candidates with jobs they excel at. People with a life interest in the application of technology 39 how things work and are curious about finding better ways to use technology to solve business problems. People with 40 analysis background excel at running the numbers and see it as the best way to figure out business solutions. Theory and concept people enjoy thinking and talking about abstract ideas. People with a life interest in creative production are imaginative thinkers, comfortable and engaged during brainstorming sessions. Many of them have an interest in the arts and 41 creative industries such as entertainment. Individuals with a life interest in coaching and mentoring like to teach. Many like feeling useful to others; some genuinely take satisfaction from the success of those they counsel. Individuals with a life interest in enterprise control like to be in charge. They are happiest when they have authority over their little piece of universe in decision-making. They ask for as much responsibility as possible in any work situation. Because many people have more than one interest, these classifications of life interests may 42 in an individual. So do not try to pigeonhole individuals too narrowly."
   },
   {
    "n": 43,
@@ -648,7 +644,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raia002'] = {
     "In the paper, it is contended that human emotion is created by biochemical processes of the human bodyrather than by cultural factors.",
     "The paper asserts that human emotion is the result of biochemical processes which are in turn shaped by culturalinfluences.",
     "The paper hypothesizes that there is a biochemical foundation for human emotion, while admitting that culturalinfluences cannot be neglected.",
-    "It is hypothesized in the paper that human emotion has a biochemical origin and is exempted from culturalinfluences.請回答第 46 題至第 50 題：The Saisiyat people—one of Taiwan’s officially recognized aboriginal groups—have a unique ritual ceremony called"
+    "It is hypothesized in the paper that human emotion has a biochemical origin and is exempted from culturalinfluences."
    ],
    "a": 2,
    "exp": "✅ (C) 「without scanting」意為「未低估」。論文假設情緒有生化基礎，也承認文化影響可能幾乎同等重要，符合「cannot be neglected」（不可忽視）。\n❌ (A) 「rather than」排除了文化因素，改變原意。\n❌ (B) 「in turn shaped by」把文化寫成塑造生化過程的原因，原句未提出這層因果關係。\n❌ (D) 「exempted from」表示情緒不受文化影響，與原意相反。\n📚 出處：英文句意改寫｜否定片語與因果關係辨析"
@@ -664,7 +660,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raia002'] = {
     "It is a Saisiyat ceremony in which Japanese silver grass is used as sacrifice.",
     "It is a Saisiyat ceremony that has a history as long as four hundred years."
    ],
-   "a": 3
+   "a": 3,
+   "psg": "The Saisiyat people—one of Taiwan’s officially recognized aboriginal groups—have a unique ritual ceremony called Pas-ta’al. That ceremony is said to have been carried out for as many as 400 years. Today, it takes place every two years. And every ten years, it is larger and takes on added significance. The most recent ten-year ceremony was held in 2006 at two complementary and overlapping sites in northern Taiwan during the full moon of the 10th lunar month. Thousands gathered for the first day of the ceremony in Wufeng, Hsinchu County. Tourists from all over the island joined the local villagers in the elaborate ceremony in an open field. Men and women were dancing and singing, arms crossed, hand-in-hand, and moving in and out of a huge circle. Native Saisiyat people all wore bright red and white traditional costumes with intricate weaving and beading. Some had ornate decorations at the back, from which hung mirrors, beads, and bells that rang and clanged as the dancers moved. Tourists were welcome but were asked to stay away from particular areas where secret rituals were performed by village elders. They were also advised to tie Japanese silver grass around their arms, cameras, and recorders."
   },
   {
    "n": 47,
@@ -677,7 +674,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raia002'] = {
     "It is held only when the Japanese silver grass is fully grown.",
     "It takes place only at Wufeng, Hsinchu County."
    ],
-   "a": 1
+   "a": 1,
+   "psg": "The Saisiyat people—one of Taiwan’s officially recognized aboriginal groups—have a unique ritual ceremony called Pas-ta’al. That ceremony is said to have been carried out for as many as 400 years. Today, it takes place every two years. And every ten years, it is larger and takes on added significance. The most recent ten-year ceremony was held in 2006 at two complementary and overlapping sites in northern Taiwan during the full moon of the 10th lunar month. Thousands gathered for the first day of the ceremony in Wufeng, Hsinchu County. Tourists from all over the island joined the local villagers in the elaborate ceremony in an open field. Men and women were dancing and singing, arms crossed, hand-in-hand, and moving in and out of a huge circle. Native Saisiyat people all wore bright red and white traditional costumes with intricate weaving and beading. Some had ornate decorations at the back, from which hung mirrors, beads, and bells that rang and clanged as the dancers moved. Tourists were welcome but were asked to stay away from particular areas where secret rituals were performed by village elders. They were also advised to tie Japanese silver grass around their arms, cameras, and recorders."
   },
   {
    "n": 48,
@@ -690,7 +688,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raia002'] = {
     "Tourists and villagers dance in a big circle in an open field.",
     "Tourists are advised to tie Japanese silver grass around their arms and cameras."
    ],
-   "a": 0
+   "a": 0,
+   "psg": "The Saisiyat people—one of Taiwan’s officially recognized aboriginal groups—have a unique ritual ceremony called Pas-ta’al. That ceremony is said to have been carried out for as many as 400 years. Today, it takes place every two years. And every ten years, it is larger and takes on added significance. The most recent ten-year ceremony was held in 2006 at two complementary and overlapping sites in northern Taiwan during the full moon of the 10th lunar month. Thousands gathered for the first day of the ceremony in Wufeng, Hsinchu County. Tourists from all over the island joined the local villagers in the elaborate ceremony in an open field. Men and women were dancing and singing, arms crossed, hand-in-hand, and moving in and out of a huge circle. Native Saisiyat people all wore bright red and white traditional costumes with intricate weaving and beading. Some had ornate decorations at the back, from which hung mirrors, beads, and bells that rang and clanged as the dancers moved. Tourists were welcome but were asked to stay away from particular areas where secret rituals were performed by village elders. They were also advised to tie Japanese silver grass around their arms, cameras, and recorders."
   },
   {
    "n": 49,
@@ -703,7 +702,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raia002'] = {
     "Japanese tourists are invited to the big ceremony every ten years.",
     "Pas-ta’al takes place in mid-October every year."
    ],
-   "a": 1
+   "a": 1,
+   "psg": "The Saisiyat people—one of Taiwan’s officially recognized aboriginal groups—have a unique ritual ceremony called Pas-ta’al. That ceremony is said to have been carried out for as many as 400 years. Today, it takes place every two years. And every ten years, it is larger and takes on added significance. The most recent ten-year ceremony was held in 2006 at two complementary and overlapping sites in northern Taiwan during the full moon of the 10th lunar month. Thousands gathered for the first day of the ceremony in Wufeng, Hsinchu County. Tourists from all over the island joined the local villagers in the elaborate ceremony in an open field. Men and women were dancing and singing, arms crossed, hand-in-hand, and moving in and out of a huge circle. Native Saisiyat people all wore bright red and white traditional costumes with intricate weaving and beading. Some had ornate decorations at the back, from which hung mirrors, beads, and bells that rang and clanged as the dancers moved. Tourists were welcome but were asked to stay away from particular areas where secret rituals were performed by village elders. They were also advised to tie Japanese silver grass around their arms, cameras, and recorders."
   },
   {
    "n": 50,
@@ -716,7 +716,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raia002'] = {
     "The Saisiyat people use beads, bells, and mirrors as decorations in their daily clothing.",
     "Pas-ta’al is only partially open to the public."
    ],
-   "a": 3
+   "a": 3,
+   "psg": "The Saisiyat people—one of Taiwan’s officially recognized aboriginal groups—have a unique ritual ceremony called Pas-ta’al. That ceremony is said to have been carried out for as many as 400 years. Today, it takes place every two years. And every ten years, it is larger and takes on added significance. The most recent ten-year ceremony was held in 2006 at two complementary and overlapping sites in northern Taiwan during the full moon of the 10th lunar month. Thousands gathered for the first day of the ceremony in Wufeng, Hsinchu County. Tourists from all over the island joined the local villagers in the elaborate ceremony in an open field. Men and women were dancing and singing, arms crossed, hand-in-hand, and moving in and out of a huge circle. Native Saisiyat people all wore bright red and white traditional costumes with intricate weaving and beading. Some had ornate decorations at the back, from which hung mirrors, beads, and bells that rang and clanged as the dancers moved. Tourists were welcome but were asked to stay away from particular areas where secret rituals were performed by village elders. They were also advised to tie Japanese silver grass around their arms, cameras, and recorders."
   }
  ]
 };

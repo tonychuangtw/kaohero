@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raic006'] = {
     "A",
     "An",
     "The",
-    "These請依下文回答第 41 題至第 45 題："
+    "These"
    ],
    "a": 2,
    "exp": "✅ (C) 第一句用「a kitten」首次介紹一隻小貓，第二句再說同一隻貓的樣子，應以「the kitten」回指。\n❌ (A) 再用「a」會把小貓當成尚未指明的對象。\n❌ (B) 「an」用在母音音素開頭的詞前，「kitten」以子音開頭。\n❌ (D) 「these」指這些，須搭配複數名詞「kittens」。\n📚 出處：英語冠詞——首次提及與定冠詞回指"
@@ -578,81 +578,76 @@ window.APP_EXAM_PAPERS['rai-104-1-raic006'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "as",
+    "like",
+    "with",
+    "of"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104070_902_0205_41.webp",
-   "exp": "✅ (A) 「be described as」意為「被描述為」。傳記把鈴木描述為一個安靜、內向的人，因此用「as」引出對他的描述。\n❌ (B) 「like」表示相似，句中直接描述鈴木本人的個性，沒有拿他與別人相比。\n❌ (C) 「with」可引出描述時使用的細節或工具，無法在此引出人物類型。\n❌ (D) 「of」不能接在「is described」後表達「被描述為」。\n📚 出處：英語句型「describe A as B」的被動式"
+   "exp": "✅ (A) 「be described as」意為「被描述為」。傳記把鈴木描述為一個安靜、內向的人，因此用「as」引出對他的描述。\n❌ (B) 「like」表示相似，句中直接描述鈴木本人的個性，沒有拿他與別人相比。\n❌ (C) 「with」可引出描述時使用的細節或工具，無法在此引出人物類型。\n❌ (D) 「of」不能接在「is described」後表達「被描述為」。\n📚 出處：英語句型「describe A as B」的被動式",
+   "psg": "Akira Suzuki is now famous for his work in the theater, but his early ambition was to be a writer. In his biography, which has just been published, Suzuki is described 41 a quiet, introverted sort of man. He wrote his first play when he was in primary school, and his first “haiku” (a special kind of Japanese poem) when he was just six years old. Nowadays, 42 he still believes poetry is the highest form of art, he is better known as a playwright 43 written more than thirty plays. He has also moved into films, not as an actor but as a 44 for films such as The Fifth Samurai, which was highly successful. In the future, he plans to write a novel 45 his childhood. Is Suzuki a historian, poet, dramatist, screenwriter or a novelist?"
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "when",
+    "because",
+    "if",
+    "although"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/104070_902_0205_42.webp",
-   "exp": "✅ (D) 鈴木雖然仍認為詩是最高的藝術形式，卻以劇作家身分更為人知。兩句帶有轉折，用「although」表示讓步。\n❌ (A) 「when」引出時間，題目沒有在交代他何時成名。\n❌ (B) 「because」引出原因，推崇詩並非他以戲劇聞名的原因。\n❌ (C) 「if」表示假設，但作者已把鈴木對詩的看法當作事實。\n📚 出處：英語讓步副詞子句「although」"
+   "exp": "✅ (D) 鈴木雖然仍認為詩是最高的藝術形式，卻以劇作家身分更為人知。兩句帶有轉折，用「although」表示讓步。\n❌ (A) 「when」引出時間，題目沒有在交代他何時成名。\n❌ (B) 「because」引出原因，推崇詩並非他以戲劇聞名的原因。\n❌ (C) 「if」表示假設，但作者已把鈴木對詩的看法當作事實。\n📚 出處：英語讓步副詞子句「although」",
+   "psg": "Akira Suzuki is now famous for his work in the theater, but his early ambition was to be a writer. In his biography, which has just been published, Suzuki is described 41 a quiet, introverted sort of man. He wrote his first play when he was in primary school, and his first “haiku” (a special kind of Japanese poem) when he was just six years old. Nowadays, 42 he still believes poetry is the highest form of art, he is better known as a playwright 43 written more than thirty plays. He has also moved into films, not as an actor but as a 44 for films such as The Fifth Samurai, which was highly successful. In the future, he plans to write a novel 45 his childhood. Is Suzuki a historian, poet, dramatist, screenwriter or a novelist?"
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "has",
+    "had",
+    "having",
+    "have"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104070_902_0205_43.webp",
-   "exp": "✅ (C) 「having written more than thirty plays」是完成分詞構句，補充鈴木已寫過三十多部戲的經歷，說明他為何以劇作家聞名。\n❌ (A) 「has written」是完整謂語，若修飾「playwright」，前面需有「who」等連接成分。\n❌ (B) 「had written」也是完整謂語，且文中沒有需要對照的過去時間點。\n❌ (D) 「have written」不能直接接在此處，也不與第三人稱單數主詞一致。\n📚 出處：英語非限定動詞——「having＋過去分詞」"
+   "exp": "✅ (C) 「having written more than thirty plays」是完成分詞構句，補充鈴木已寫過三十多部戲的經歷，說明他為何以劇作家聞名。\n❌ (A) 「has written」是完整謂語，若修飾「playwright」，前面需有「who」等連接成分。\n❌ (B) 「had written」也是完整謂語，且文中沒有需要對照的過去時間點。\n❌ (D) 「have written」不能直接接在此處，也不與第三人稱單數主詞一致。\n📚 出處：英語非限定動詞——「having＋過去分詞」",
+   "psg": "Akira Suzuki is now famous for his work in the theater, but his early ambition was to be a writer. In his biography, which has just been published, Suzuki is described 41 a quiet, introverted sort of man. He wrote his first play when he was in primary school, and his first “haiku” (a special kind of Japanese poem) when he was just six years old. Nowadays, 42 he still believes poetry is the highest form of art, he is better known as a playwright 43 written more than thirty plays. He has also moved into films, not as an actor but as a 44 for films such as The Fifth Samurai, which was highly successful. In the future, he plans to write a novel 45 his childhood. Is Suzuki a historian, poet, dramatist, screenwriter or a novelist?"
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "publisher",
+    "screenwriter",
+    "porter",
+    "dreamer"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104070_902_0205_44.webp",
-   "exp": "✅ (B) 鈴木原本寫舞臺劇，後來也為電影撰寫劇本。「screenwriter」指電影或電視編劇，符合他的寫作經歷。\n❌ (A) 「publisher」指出版者，主要負責出版書刊。\n❌ (C) 「porter」指搬運工，例如替旅客搬運行李的人。\n❌ (D) 「dreamer」指愛作夢或懷抱理想的人，無法說明他在電影製作中擔任的工作。\n📚 出處：英語職業詞彙與電影製作分工"
+   "exp": "✅ (B) 鈴木原本寫舞臺劇，後來也為電影撰寫劇本。「screenwriter」指電影或電視編劇，符合他的寫作經歷。\n❌ (A) 「publisher」指出版者，主要負責出版書刊。\n❌ (C) 「porter」指搬運工，例如替旅客搬運行李的人。\n❌ (D) 「dreamer」指愛作夢或懷抱理想的人，無法說明他在電影製作中擔任的工作。\n📚 出處：英語職業詞彙與電影製作分工",
+   "psg": "Akira Suzuki is now famous for his work in the theater, but his early ambition was to be a writer. In his biography, which has just been published, Suzuki is described 41 a quiet, introverted sort of man. He wrote his first play when he was in primary school, and his first “haiku” (a special kind of Japanese poem) when he was just six years old. Nowadays, 42 he still believes poetry is the highest form of art, he is better known as a playwright 43 written more than thirty plays. He has also moved into films, not as an actor but as a 44 for films such as The Fifth Samurai, which was highly successful. In the future, he plans to write a novel 45 his childhood. Is Suzuki a historian, poet, dramatist, screenwriter or a novelist?"
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "instead of",
+    "rather than",
+    "based on",
+    "next to"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104070_902_0205_45.webp",
-   "exp": "✅ (C) 「a novel based on his childhood」指一本取材自他童年經歷的小說。「based on」修飾小說，交代創作素材的來源。\n❌ (A) 「instead of」表示取代，童年並非小說要取代的事物。\n❌ (B) 「rather than」表示兩者間的取捨，句中沒有兩項寫作選擇。\n❌ (D) 「next to」表示位置相鄰，無法表達作品取材自何處。\n📚 出處：英語過去分詞片語「based on」作後位修飾語"
+   "exp": "✅ (C) 「a novel based on his childhood」指一本取材自他童年經歷的小說。「based on」修飾小說，交代創作素材的來源。\n❌ (A) 「instead of」表示取代，童年並非小說要取代的事物。\n❌ (B) 「rather than」表示兩者間的取捨，句中沒有兩項寫作選擇。\n❌ (D) 「next to」表示位置相鄰，無法表達作品取材自何處。\n📚 出處：英語過去分詞片語「based on」作後位修飾語",
+   "psg": "Akira Suzuki is now famous for his work in the theater, but his early ambition was to be a writer. In his biography, which has just been published, Suzuki is described 41 a quiet, introverted sort of man. He wrote his first play when he was in primary school, and his first “haiku” (a special kind of Japanese poem) when he was just six years old. Nowadays, 42 he still believes poetry is the highest form of art, he is better known as a playwright 43 written more than thirty plays. He has also moved into films, not as an actor but as a 44 for films such as The Fifth Samurai, which was highly successful. In the future, he plans to write a novel 45 his childhood. Is Suzuki a historian, poet, dramatist, screenwriter or a novelist?"
   },
   {
    "n": 46,

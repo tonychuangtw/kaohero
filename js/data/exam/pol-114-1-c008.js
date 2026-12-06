@@ -584,7 +584,7 @@ window.APP_EXAM_PAPERS['pol-114-1-c008'] = {
     "detections",
     "validations",
     "cooperations",
-    "regulations請依下文回答第 42 題至第 46 題The police killing of George Floyd in the spring of 2020 ＿＿＿ 42 ＿＿＿ significant attention from the public."
+    "regulations"
    ],
    "a": 3,
    "exp": "✅ (D) traffic regulations 指交通法規；闖紅燈、超速都是違反交通法規的行為，才會被警察攔停、盤問並開罰單。\n❌ (A) detection 是偵測、查獲的行為，不能被「違反」。\n❌ (B) validation 是確認、驗證（證件、停車券）。\n❌ (C) cooperation 是合作，與違規行為的對象不符。\n📚 出處：字彙搭配 violate traffic regulations／traffic laws。"
@@ -593,81 +593,76 @@ window.APP_EXAM_PAPERS['pol-114-1-c008'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "attended",
+    "applied",
+    "attached",
+    "aroused"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/114060_601_0209_42.webp",
-   "exp": "✅ (D) arouse 意為引起（注意、情緒）；arouse significant attention from the public 指 2020 年春天佛洛伊德命案引發大眾高度關注，為全文的起點。\n❌ (A) attend 是出席、參加，attend attention 不成詞。\n❌ (B) apply 是申請、應用，與 attention 無此搭配。\n❌ (C) attach 須寫成 attach importance to 才表示重視，不能直接接 attention 表示引起注意。\n📚 出處：字彙 arouse／attract attention；克漏字第 1 句。"
+   "exp": "✅ (D) arouse 意為引起（注意、情緒）；arouse significant attention from the public 指 2020 年春天佛洛伊德命案引發大眾高度關注，為全文的起點。\n❌ (A) attend 是出席、參加，attend attention 不成詞。\n❌ (B) apply 是申請、應用，與 attention 無此搭配。\n❌ (C) attach 須寫成 attach importance to 才表示重視，不能直接接 attention 表示引起注意。\n📚 出處：字彙 arouse／attract attention；克漏字第 1 句。",
+   "psg": "The police killing of George Floyd in the spring of 2020 42 significant attention from the public. Many people wanted to know how policing in America would change so that innocent individuals would 43 be afraid of being killed during encounters with the police. In 44 to the public outcry for police reform and social justice, the U.S. House of Representatives passed the George Floyd Justice in Policing Act of 2020. The bill 45 implicit racial bias, increases the use of body-worn cameras for federal officers, and imposes 46 on no-knock warrants and chokeholds. However, the bill failed to pass the Senate and consequently did not become law."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "by all means",
+    "no longer",
+    "somewhat",
+    "exactly"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/114060_601_0209_43.webp",
-   "exp": "✅ (B) no longer 意為「不再」；民眾想知道美國警政如何改革，好讓無辜民眾在與警察接觸時「不再」擔心遭到殺害，符合改革期待的語意。\n❌ (A) by all means 意為「務必、當然可以」，與 be afraid 連用語意矛盾。\n❌ (C) somewhat 表示「有點」，變成仍有點害怕，與期待改革後的結果不合。\n❌ (D) exactly 表示「確切地」，置於此處語意不通。\n📚 出處：片語 no longer；克漏字上下文連貫。"
+   "exp": "✅ (B) no longer 意為「不再」；民眾想知道美國警政如何改革，好讓無辜民眾在與警察接觸時「不再」擔心遭到殺害，符合改革期待的語意。\n❌ (A) by all means 意為「務必、當然可以」，與 be afraid 連用語意矛盾。\n❌ (C) somewhat 表示「有點」，變成仍有點害怕，與期待改革後的結果不合。\n❌ (D) exactly 表示「確切地」，置於此處語意不通。\n📚 出處：片語 no longer；克漏字上下文連貫。",
+   "psg": "The police killing of George Floyd in the spring of 2020 42 significant attention from the public. Many people wanted to know how policing in America would change so that innocent individuals would 43 be afraid of being killed during encounters with the police. In 44 to the public outcry for police reform and social justice, the U.S. House of Representatives passed the George Floyd Justice in Policing Act of 2020. The bill 45 implicit racial bias, increases the use of body-worn cameras for federal officers, and imposes 46 on no-knock warrants and chokeholds. However, the bill failed to pass the Senate and consequently did not become law."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "response",
+    "terms",
+    "favor",
+    "defiance"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/114060_601_0209_44.webp",
-   "exp": "✅ (A) in response to 為固定片語，意為「為回應……」；眾議院是為回應社會要求警政改革與社會正義的呼聲，才通過 2020 年喬治佛洛伊德警政正義法案。\n❌ (B) in terms of 意為「就……而言」，無法表達通過法案的回應關係。\n❌ (C) in favor of 意為「贊成、支持」，後面應接所支持的主張，而非公眾抗議聲浪。\n❌ (D) in defiance of 意為「公然違抗」，與順應民意通過法案的語意相反。\n📚 出處：片語 in response to（為回應）。"
+   "exp": "✅ (A) in response to 為固定片語，意為「為回應……」；眾議院是為回應社會要求警政改革與社會正義的呼聲，才通過 2020 年喬治佛洛伊德警政正義法案。\n❌ (B) in terms of 意為「就……而言」，無法表達通過法案的回應關係。\n❌ (C) in favor of 意為「贊成、支持」，後面應接所支持的主張，而非公眾抗議聲浪。\n❌ (D) in defiance of 意為「公然違抗」，與順應民意通過法案的語意相反。\n📚 出處：片語 in response to（為回應）。",
+   "psg": "The police killing of George Floyd in the spring of 2020 42 significant attention from the public. Many people wanted to know how policing in America would change so that innocent individuals would 43 be afraid of being killed during encounters with the police. In 44 to the public outcry for police reform and social justice, the U.S. House of Representatives passed the George Floyd Justice in Policing Act of 2020. The bill 45 implicit racial bias, increases the use of body-worn cameras for federal officers, and imposes 46 on no-knock warrants and chokeholds. However, the bill failed to pass the Senate and consequently did not become law."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "enhances",
+    "elicits",
+    "reduces",
+    "resigns"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/114060_601_0209_45.webp",
-   "exp": "✅ (C) 該法案的三項內容都是改革導向：reduces implicit racial bias（減少隱性種族偏見）、增加聯邦員警配戴密錄器、對無敲門搜索令與鎖喉制伏設限，三個動詞語意一致。\n❌ (A) enhance 是提升、強化，法案不可能反而提升種族偏見。\n❌ (B) elicit 是引出、誘出，與改革目的相反。\n❌ (D) resign 是辭職，且多為不及物，不能接 racial bias 為受詞。\n📚 出處：字彙 reduce／enhance／elicit；克漏字語意一致性。"
+   "exp": "✅ (C) 該法案的三項內容都是改革導向：reduces implicit racial bias（減少隱性種族偏見）、增加聯邦員警配戴密錄器、對無敲門搜索令與鎖喉制伏設限，三個動詞語意一致。\n❌ (A) enhance 是提升、強化，法案不可能反而提升種族偏見。\n❌ (B) elicit 是引出、誘出，與改革目的相反。\n❌ (D) resign 是辭職，且多為不及物，不能接 racial bias 為受詞。\n📚 出處：字彙 reduce／enhance／elicit；克漏字語意一致性。",
+   "psg": "The police killing of George Floyd in the spring of 2020 42 significant attention from the public. Many people wanted to know how policing in America would change so that innocent individuals would 43 be afraid of being killed during encounters with the police. In 44 to the public outcry for police reform and social justice, the U.S. House of Representatives passed the George Floyd Justice in Policing Act of 2020. The bill 45 implicit racial bias, increases the use of body-worn cameras for federal officers, and imposes 46 on no-knock warrants and chokeholds. However, the bill failed to pass the Senate and consequently did not become law."
   },
   {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "habitation",
+    "limitations",
+    "conservations",
+    "perseverance"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/114060_601_0209_46.webp",
-   "exp": "✅ (B) impose limitations on… 為固定搭配，意為「對……加以限制」；法案對無敲門搜索令與鎖喉制伏設下限制，與前文的改革措施一脈相承。\n❌ (A) habitation 是居住、住所，與 impose 不搭配。\n❌ (C) conservation 是保育、節約（資源、能源）。\n❌ (D) perseverance 是毅力、堅持不懈。\n📚 出處：片語 impose limitations／restrictions on。"
+   "exp": "✅ (B) impose limitations on… 為固定搭配，意為「對……加以限制」；法案對無敲門搜索令與鎖喉制伏設下限制，與前文的改革措施一脈相承。\n❌ (A) habitation 是居住、住所，與 impose 不搭配。\n❌ (C) conservation 是保育、節約（資源、能源）。\n❌ (D) perseverance 是毅力、堅持不懈。\n📚 出處：片語 impose limitations／restrictions on。",
+   "psg": "The police killing of George Floyd in the spring of 2020 42 significant attention from the public. Many people wanted to know how policing in America would change so that innocent individuals would 43 be afraid of being killed during encounters with the police. In 44 to the public outcry for police reform and social justice, the U.S. House of Representatives passed the George Floyd Justice in Policing Act of 2020. The bill 45 implicit racial bias, increases the use of body-worn cameras for federal officers, and imposes 46 on no-knock warrants and chokeholds. However, the bill failed to pass the Senate and consequently did not become law."
   },
   {
    "n": 47,

@@ -598,7 +598,7 @@ window.APP_EXAM_PAPERS['chu-102-1-e006'] = {
     "Yes. It’s great.",
     "May I take your order?",
     "Yes, please do.",
-    "Could you buy some bread for me?Online learning is also called distance education. Many American colleges and universities have been offering it for"
+    "Could you buy some bread for me?"
    ],
    "a": 3,
    "exp": "✅ (D) Lisa 問「要不要幫你買什麼」，John 請她順便買麵包，Lisa 才接得上「好啊，還要別的嗎？」。\n❌ (A) 「很棒」答非所問，也接不上 Anything else。\n❌ (B) 「我可以幫您點餐嗎」是店員對顧客的用語，說話者身分相反。\n❌ (C) 「好的，請便」沒有說出要買什麼，後面的「還要別的嗎」就沒有著落。\n📚 出處：日常對話應答（請人代購的請託語）"
@@ -607,81 +607,76 @@ window.APP_EXAM_PAPERS['chu-102-1-e006'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "technicians",
+    "colleagues",
+    "professors",
+    "nurses"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/102010_502_0104_43.webp",
-   "exp": "✅ (C) 線上課程由受過線上教學訓練的「教授」（professors）授課，與後文 live lectures by a professor 前後呼應。\n❌ (A) technicians 是技術人員，負責設備維護而非授課。\n❌ (B) colleagues 指同事，無法說明是誰上課。\n❌ (D) nurses 是護理人員，與線上教學無關。\n📚 出處：克漏字上下文線索（前後文重複出現的關鍵字）"
+   "exp": "✅ (C) 線上課程由受過線上教學訓練的「教授」（professors）授課，與後文 live lectures by a professor 前後呼應。\n❌ (A) technicians 是技術人員，負責設備維護而非授課。\n❌ (B) colleagues 指同事，無法說明是誰上課。\n❌ (D) nurses 是護理人員，與線上教學無關。\n📚 出處：克漏字上下文線索（前後文重複出現的關鍵字）",
+   "psg": "Online learning is also called distance education. Many American colleges and universities have been offering it for years. Online classes are usually taught by 43 who have been trained in online teaching. These classes can be highly interactive, 44 students communicate with each other and their teachers. Some classes require students to all log in at the same time so they can 45 live lectures by a professor. Students can also ask questions and work together on team projects. Many schools offer online education. Students should be especially careful of programs that offer a degree 46 for little or no work. These are known as diploma mills, and are illegal in the United States. Educational advisers also say that before you enter any program, make sure the work will 47 in your country."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "where",
+    "which",
+    "that",
+    "when"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/102010_502_0104_44.webp",
-   "exp": "✅ (A) 空格補述「在這樣的課堂情境中」學生彼此及與老師互動，先行詞指情境，用關係副詞 where（＝in which）。\n❌ (B) which 是關係代名詞，但後面 students communicate with each other 結構完整，不缺主詞或受詞。\n❌ (C) that 同樣需在子句中擔任主詞或受詞，且不能用於此種補述說明。\n❌ (D) when 表時間，與 interactive 所描述的互動情境不搭。\n📚 出處：關係副詞 where（＝in which）引導關係子句"
+   "exp": "✅ (A) 空格補述「在這樣的課堂情境中」學生彼此及與老師互動，先行詞指情境，用關係副詞 where（＝in which）。\n❌ (B) which 是關係代名詞，但後面 students communicate with each other 結構完整，不缺主詞或受詞。\n❌ (C) that 同樣需在子句中擔任主詞或受詞，且不能用於此種補述說明。\n❌ (D) when 表時間，與 interactive 所描述的互動情境不搭。\n📚 出處：關係副詞 where（＝in which）引導關係子句",
+   "psg": "Online learning is also called distance education. Many American colleges and universities have been offering it for years. Online classes are usually taught by 43 who have been trained in online teaching. These classes can be highly interactive, 44 students communicate with each other and their teachers. Some classes require students to all log in at the same time so they can 45 live lectures by a professor. Students can also ask questions and work together on team projects. Many schools offer online education. Students should be especially careful of programs that offer a degree 46 for little or no work. These are known as diploma mills, and are illegal in the United States. Educational advisers also say that before you enter any program, make sure the work will 47 in your country."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "join",
+    "participate",
+    "make",
+    "listen"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/102010_502_0104_45.webp",
-   "exp": "✅ (A) join 是及物動詞，可直接接受詞，join live lectures 表示「參加教授的現場授課」。\n❌ (B) participate 是不及物動詞，須說 participate in live lectures。\n❌ (C) make 指製作，學生不是製作課程，語意不合。\n❌ (D) listen 是不及物動詞，須加介系詞 to 才能接受詞。\n📚 出處：及物與不及物動詞的搭配（join / participate in / listen to）"
+   "exp": "✅ (A) join 是及物動詞，可直接接受詞，join live lectures 表示「參加教授的現場授課」。\n❌ (B) participate 是不及物動詞，須說 participate in live lectures。\n❌ (C) make 指製作，學生不是製作課程，語意不合。\n❌ (D) listen 是不及物動詞，須加介系詞 to 才能接受詞。\n📚 出處：及物與不及物動詞的搭配（join / participate in / listen to）",
+   "psg": "Online learning is also called distance education. Many American colleges and universities have been offering it for years. Online classes are usually taught by 43 who have been trained in online teaching. These classes can be highly interactive, 44 students communicate with each other and their teachers. Some classes require students to all log in at the same time so they can 45 live lectures by a professor. Students can also ask questions and work together on team projects. Many schools offer online education. Students should be especially careful of programs that offer a degree 46 for little or no work. These are known as diploma mills, and are illegal in the United States. Educational advisers also say that before you enter any program, make sure the work will 47 in your country."
   },
   {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "exchange",
+    "in return",
+    "require",
+    "in need"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/102010_502_0104_46.webp",
-   "exp": "✅ (B) in return for 意為「作為……的回報」，此句指「只要付出很少甚至不必做功課，就給你學位」，正是野雞大學的特徵。\n❌ (A) exchange 須用 in exchange for，單獨 exchange 無法構成介系詞片語。\n❌ (C) require 是動詞，插在名詞 degree 之後句構不通。\n❌ (D) in need 意為「有需要的、貧困的」，語意不合。\n📚 出處：片語 in return for／in exchange for"
+   "exp": "✅ (B) in return for 意為「作為……的回報」，此句指「只要付出很少甚至不必做功課，就給你學位」，正是野雞大學的特徵。\n❌ (A) exchange 須用 in exchange for，單獨 exchange 無法構成介系詞片語。\n❌ (C) require 是動詞，插在名詞 degree 之後句構不通。\n❌ (D) in need 意為「有需要的、貧困的」，語意不合。\n📚 出處：片語 in return for／in exchange for",
+   "psg": "Online learning is also called distance education. Many American colleges and universities have been offering it for years. Online classes are usually taught by 43 who have been trained in online teaching. These classes can be highly interactive, 44 students communicate with each other and their teachers. Some classes require students to all log in at the same time so they can 45 live lectures by a professor. Students can also ask questions and work together on team projects. Many schools offer online education. Students should be especially careful of programs that offer a degree 46 for little or no work. These are known as diploma mills, and are illegal in the United States. Educational advisers also say that before you enter any program, make sure the work will 47 in your country."
   },
   {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "regard",
+    "be regarded",
+    "recognize",
+    "be recognized"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/102010_502_0104_47.webp",
-   "exp": "✅ (D) 主詞 the work（修習的課業）與 recognize 是被動關係，指「這些學分學歷在你的國家會不會被承認」，故用 will be recognized。\n❌ (A) regard 是主動，且須搭配 as＋補語。\n❌ (B) be regarded 之後必須接 as＋名詞才完整，句子會缺補語。\n❌ (C) recognize 為主動語態，課業本身不會去承認別人。\n📚 出處：被動語態（will be + 過去分詞）"
+   "exp": "✅ (D) 主詞 the work（修習的課業）與 recognize 是被動關係，指「這些學分學歷在你的國家會不會被承認」，故用 will be recognized。\n❌ (A) regard 是主動，且須搭配 as＋補語。\n❌ (B) be regarded 之後必須接 as＋名詞才完整，句子會缺補語。\n❌ (C) recognize 為主動語態，課業本身不會去承認別人。\n📚 出處：被動語態（will be + 過去分詞）",
+   "psg": "Online learning is also called distance education. Many American colleges and universities have been offering it for years. Online classes are usually taught by 43 who have been trained in online teaching. These classes can be highly interactive, 44 students communicate with each other and their teachers. Some classes require students to all log in at the same time so they can 45 live lectures by a professor. Students can also ask questions and work together on team projects. Many schools offer online education. Students should be especially careful of programs that offer a degree 46 for little or no work. These are known as diploma mills, and are illegal in the United States. Educational advisers also say that before you enter any program, make sure the work will 47 in your country."
   },
   {
    "n": 48,

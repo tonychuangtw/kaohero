@@ -503,7 +503,7 @@ window.APP_EXAM_PAPERS['loc-105-1-a002'] = {
     "Casinos generate wealth to the general public.",
     "The poor feel more enticed to gambling.",
     "Government should introduce gambling to the rich.",
-    "Casino buildings appeal to the less optimistic.第 36 題至第 40 題為題組Drug patents create short-term monopolies. The deal is simple: the drug inventor makes its formula public and in"
+    "Casino buildings appeal to the less optimistic."
    ],
    "a": 1,
    "exp": "✅ (B) 原句意為「興建新賭場會誘使較不富裕者賭得更多」，B 說窮人更受賭博誘惑，語意相符。\n❌ (A) 原句未提賭場為大眾創造財富。\n❌ (C) 原句的對象是較不富裕者，不是向富人推廣賭博。\n❌ (D) less affluent 是較不富裕，不是 less optimistic（較不樂觀）。\n📚 出處：閱讀理解題，句意改寫；affluent 意為富裕的"
@@ -512,161 +512,151 @@ window.APP_EXAM_PAPERS['loc-105-1-a002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 36 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "granting",
+    "proven",
+    "granted",
+    "proving"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105180_301_0205_36.webp",
-   "exp": "✅ (C) 「in exchange is granted a competition-free run」為被動語態，需用過去分詞 granted（被授予）。\n❌ (A) granting 為主動，與 is 搭配語意不合。\n❌ (B) proven 意為「被證實」，語意不通。\n❌ (D) proving 同樣語意不合。\n📚 出處：被動語態與 grant 的用法。"
+   "exp": "✅ (C) 「in exchange is granted a competition-free run」為被動語態，需用過去分詞 granted（被授予）。\n❌ (A) granting 為主動，與 is 搭配語意不合。\n❌ (B) proven 意為「被證實」，語意不通。\n❌ (D) proving 同樣語意不合。\n📚 出處：被動語態與 grant 的用法。",
+   "psg": "Drug patents create short-term monopolies. The deal is simple: the drug inventor makes its formula public and in exchange is 36 a competition-free run at the market, lasting up to 20 years. This gives pioneers time to 37 the costs of researching and developing new compounds, vital when creating a new medicine can cost up to $5 billion. The patent guarantees a 38 return, meaning companies have both the means and the incentive to keep innovating. When the patent reaches its expiry date, the comfortable monopoly evaporates, replaced by 39 competition. 40 have three ways of defending themselves. They are marketing, nudging customers towards newer drugs still protected by patent, and paying the competitors not to produce."
   },
   {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "reform",
+    "render",
+    "recoup",
+    "release"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105180_301_0205_37.webp",
-   "exp": "✅ (C) recoup the costs 指「收回（研發）成本」，最合文意。\n❌ (A) reform 為改革，不與 costs 搭配。\n❌ (B) render 為提供、致使，語意不合。\n❌ (D) release 為釋出，與收回成本相反。\n📚 出處：動詞搭配 recoup the costs。"
+   "exp": "✅ (C) recoup the costs 指「收回（研發）成本」，最合文意。\n❌ (A) reform 為改革，不與 costs 搭配。\n❌ (B) render 為提供、致使，語意不合。\n❌ (D) release 為釋出，與收回成本相反。\n📚 出處：動詞搭配 recoup the costs。",
+   "psg": "Drug patents create short-term monopolies. The deal is simple: the drug inventor makes its formula public and in exchange is 36 a competition-free run at the market, lasting up to 20 years. This gives pioneers time to 37 the costs of researching and developing new compounds, vital when creating a new medicine can cost up to $5 billion. The patent guarantees a 38 return, meaning companies have both the means and the incentive to keep innovating. When the patent reaches its expiry date, the comfortable monopoly evaporates, replaced by 39 competition. 40 have three ways of defending themselves. They are marketing, nudging customers towards newer drugs still protected by patent, and paying the competitors not to produce."
   },
   {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "recent",
+    "slim",
+    "decent",
+    "trivial"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105180_301_0205_38.webp",
-   "exp": "✅ (C) a decent return 指「可觀的報酬」，才使藥廠有持續創新的誘因。\n❌ (A) recent 為時間上的「近期」，修飾 return 不合邏輯。\n❌ (B) slim 為微薄，與「有誘因創新」矛盾。\n❌ (D) trivial 為微不足道，同樣矛盾。\n📚 出處：形容詞語意辨析。"
+   "exp": "✅ (C) a decent return 指「可觀的報酬」，才使藥廠有持續創新的誘因。\n❌ (A) recent 為時間上的「近期」，修飾 return 不合邏輯。\n❌ (B) slim 為微薄，與「有誘因創新」矛盾。\n❌ (D) trivial 為微不足道，同樣矛盾。\n📚 出處：形容詞語意辨析。",
+   "psg": "Drug patents create short-term monopolies. The deal is simple: the drug inventor makes its formula public and in exchange is 36 a competition-free run at the market, lasting up to 20 years. This gives pioneers time to 37 the costs of researching and developing new compounds, vital when creating a new medicine can cost up to $5 billion. The patent guarantees a 38 return, meaning companies have both the means and the incentive to keep innovating. When the patent reaches its expiry date, the comfortable monopoly evaporates, replaced by 39 competition. 40 have three ways of defending themselves. They are marketing, nudging customers towards newer drugs still protected by patent, and paying the competitors not to produce."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "cut-throat",
+    "cutaway",
+    "cut-out",
+    "cutback"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/105180_301_0205_39.webp",
-   "exp": "✅ (A) cut-throat competition 為固定搭配，指專利到期後的「割喉式競爭」。\n❌ (B) cutaway 指剖面圖或剪接。\n❌ (C) cut-out 指切割圖樣或斷路器。\n❌ (D) cutback 指削減。\n📚 出處：固定搭配 cut-throat competition。"
+   "exp": "✅ (A) cut-throat competition 為固定搭配，指專利到期後的「割喉式競爭」。\n❌ (B) cutaway 指剖面圖或剪接。\n❌ (C) cut-out 指切割圖樣或斷路器。\n❌ (D) cutback 指削減。\n📚 出處：固定搭配 cut-throat competition。",
+   "psg": "Drug patents create short-term monopolies. The deal is simple: the drug inventor makes its formula public and in exchange is 36 a competition-free run at the market, lasting up to 20 years. This gives pioneers time to 37 the costs of researching and developing new compounds, vital when creating a new medicine can cost up to $5 billion. The patent guarantees a 38 return, meaning companies have both the means and the incentive to keep innovating. When the patent reaches its expiry date, the comfortable monopoly evaporates, replaced by 39 competition. 40 have three ways of defending themselves. They are marketing, nudging customers towards newer drugs still protected by patent, and paying the competitors not to produce."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Incomings",
+    "Outgoings",
+    "Incumbents",
+    "Departments"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105180_301_0205_40.webp",
-   "exp": "✅ (C) Incumbents 指原已在位的既有廠商，正是面臨學名藥競爭而須防禦的一方。\n❌ (A) Incomings 非指企業。\n❌ (B) Outgoings 指支出。\n❌ (D) Departments 指部門，與文意不合。\n📚 出處：incumbent 的名詞用法。"
+   "exp": "✅ (C) Incumbents 指原已在位的既有廠商，正是面臨學名藥競爭而須防禦的一方。\n❌ (A) Incomings 非指企業。\n❌ (B) Outgoings 指支出。\n❌ (D) Departments 指部門，與文意不合。\n📚 出處：incumbent 的名詞用法。",
+   "psg": "Drug patents create short-term monopolies. The deal is simple: the drug inventor makes its formula public and in exchange is 36 a competition-free run at the market, lasting up to 20 years. This gives pioneers time to 37 the costs of researching and developing new compounds, vital when creating a new medicine can cost up to $5 billion. The patent guarantees a 38 return, meaning companies have both the means and the incentive to keep innovating. When the patent reaches its expiry date, the comfortable monopoly evaporates, replaced by 39 competition. 40 have three ways of defending themselves. They are marketing, nudging customers towards newer drugs still protected by patent, and paying the competitors not to produce."
   },
   {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "completely",
+    "continually",
+    "comparatively",
+    "conveniently"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105180_301_0205_41.webp",
-   "exp": "✅ (C) 與奧地利的 20% 相比，0.6% 是「相對地」低，用 comparatively。\n❌ (A) completely 修飾 low 語意過絕對。\n❌ (B) continually 表持續，與比較語境不合。\n❌ (D) conveniently 語意不通。\n📚 出處：副詞語意辨析。"
+   "exp": "✅ (C) 與奧地利的 20% 相比，0.6% 是「相對地」低，用 comparatively。\n❌ (A) completely 修飾 low 語意過絕對。\n❌ (B) continually 表持續，與比較語境不合。\n❌ (D) conveniently 語意不通。\n📚 出處：副詞語意辨析。",
+   "psg": "Approximately 0.6 percent of Taiwan's total cultivated farmland adopts organic farming. It is 41 low. The figure is alarming if it is contrasted with that of Austria: about 20 percent of all Austrian farmland is 42 organic cultivation. Food safety issues are 43 Taiwan's march toward chemical-free agriculture. Farmers' markets are gaining in 44 . Besides, supermarkets are 45 organic produce. The future seems promising."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "devoted to",
+    "adopted to",
+    "akin to",
+    "according to"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/105180_301_0205_42.webp",
-   "exp": "✅ (A) be devoted to 指（土地）「投入於」有機耕作。\n❌ (B) adopt 的主詞應為人或機構，且此處為被動搭配不合。\n❌ (C) akin to 意為「類似於」。\n❌ (D) according to 意為「根據」。\n📚 出處：片語 be devoted to。"
+   "exp": "✅ (A) be devoted to 指（土地）「投入於」有機耕作。\n❌ (B) adopt 的主詞應為人或機構，且此處為被動搭配不合。\n❌ (C) akin to 意為「類似於」。\n❌ (D) according to 意為「根據」。\n📚 出處：片語 be devoted to。",
+   "psg": "Approximately 0.6 percent of Taiwan's total cultivated farmland adopts organic farming. It is 41 low. The figure is alarming if it is contrasted with that of Austria: about 20 percent of all Austrian farmland is 42 organic cultivation. Food safety issues are 43 Taiwan's march toward chemical-free agriculture. Farmers' markets are gaining in 44 . Besides, supermarkets are 45 organic produce. The future seems promising."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "acting",
+    "attracting",
+    "amending",
+    "accelerating"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/105180_301_0205_43.webp",
-   "exp": "✅ (D) 食安問題「加速」了臺灣邁向無化學農業的進程，用 accelerating。\n❌ (A) acting 語意不完整。\n❌ (B) attracting 為吸引，與 march 不搭配。\n❌ (C) amending 為修正，語意不合。\n📚 出處：動詞語意辨析。"
+   "exp": "✅ (D) 食安問題「加速」了臺灣邁向無化學農業的進程，用 accelerating。\n❌ (A) acting 語意不完整。\n❌ (B) attracting 為吸引，與 march 不搭配。\n❌ (C) amending 為修正，語意不合。\n📚 出處：動詞語意辨析。",
+   "psg": "Approximately 0.6 percent of Taiwan's total cultivated farmland adopts organic farming. It is 41 low. The figure is alarming if it is contrasted with that of Austria: about 20 percent of all Austrian farmland is 42 organic cultivation. Food safety issues are 43 Taiwan's march toward chemical-free agriculture. Farmers' markets are gaining in 44 . Besides, supermarkets are 45 organic produce. The future seems promising."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "parity",
+    "popularity",
+    "personality",
+    "purity"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/105180_301_0205_44.webp",
-   "exp": "✅ (B) gain in popularity 為固定用法，指農夫市集日漸受歡迎。\n❌ (A) parity 指同等、平價。\n❌ (C) personality 指個性。\n❌ (D) purity 指純度。\n📚 出處：片語 gain in popularity。"
+   "exp": "✅ (B) gain in popularity 為固定用法，指農夫市集日漸受歡迎。\n❌ (A) parity 指同等、平價。\n❌ (C) personality 指個性。\n❌ (D) purity 指純度。\n📚 出處：片語 gain in popularity。",
+   "psg": "Approximately 0.6 percent of Taiwan's total cultivated farmland adopts organic farming. It is 41 low. The figure is alarming if it is contrasted with that of Austria: about 20 percent of all Austrian farmland is 42 organic cultivation. Food safety issues are 43 Taiwan's march toward chemical-free agriculture. Farmers' markets are gaining in 44 . Besides, supermarkets are 45 organic produce. The future seems promising."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "peeling",
+    "paying",
+    "cleaning",
+    "stocking"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/105180_301_0205_45.webp",
-   "exp": "✅ (D) stock 作動詞指「進貨、陳列販售」，超市開始販售有機農產品。\n❌ (A) peeling 為削皮。\n❌ (B) paying 語意不完整。\n❌ (C) cleaning 為清洗。\n📚 出處：動詞 stock 的用法。"
+   "exp": "✅ (D) stock 作動詞指「進貨、陳列販售」，超市開始販售有機農產品。\n❌ (A) peeling 為削皮。\n❌ (B) paying 語意不完整。\n❌ (C) cleaning 為清洗。\n📚 出處：動詞 stock 的用法。",
+   "psg": "Approximately 0.6 percent of Taiwan's total cultivated farmland adopts organic farming. It is 41 low. The figure is alarming if it is contrasted with that of Austria: about 20 percent of all Austrian farmland is 42 organic cultivation. Food safety issues are 43 Taiwan's march toward chemical-free agriculture. Farmers' markets are gaining in 44 . Besides, supermarkets are 45 organic produce. The future seems promising."
   },
   {
    "n": 46,
@@ -680,7 +670,8 @@ window.APP_EXAM_PAPERS['loc-105-1-a002'] = {
     "How to Govern Britain"
    ],
    "a": 0,
-   "exp": "✅ (A) 全文綜述查爾斯王儲的性格、生活、公務與婚姻，以「未來國王的一生」為題最切合。\n❌ (B) 與卡蜜拉的感情僅為文中一段。\n❌ (C) 壞脾氣只是文章開頭提及的外界印象。\n❌ (D) 文中未談治理英國的方法。\n📚 出處：閱讀測驗的主旨題。"
+   "exp": "✅ (A) 全文綜述查爾斯王儲的性格、生活、公務與婚姻，以「未來國王的一生」為題最切合。\n❌ (B) 與卡蜜拉的感情僅為文中一段。\n❌ (C) 壞脾氣只是文章開頭提及的外界印象。\n❌ (D) 文中未談治理英國的方法。\n📚 出處：閱讀測驗的主旨題。",
+   "psg": "Prince Charles is often portrayed as bad-tempered and spoiled. There are stories that every day seven eggs are boiled for his breakfast so that he can find one that is cooked just the way he likes it. His toothpaste is squeezed onto his toothbrush for him. And his bath towel is folded over a chair in a particular way when he gets out of his royal bath. Prince Charles is eccentric, and he admits it. He talks to trees and plants. He wants to save wildlife but enjoys hunting, shooting, and fishing. He dresses for dinner, even if he's eating alone. He's a great socializer. Poets, artists, writers, broadcasters, politicians, actors, and singers all eat at his table. Arriving at Highgrove, his family home, on a Saturday afternoon, guests are entertained in the height of luxury. They are then sent on their way before lunch on Sunday, having been shown around his beautifully-kept gardens. The Prince also entertains extravagantly at Sandringham, one of the Queen's homes, at least twice a year. There are picnic lunches on the beach, expeditions to local churches, and lavish dinners with organic food. Conversation is lively, but the heir to the throne has to be careful about what he says, because he knows only too well that anything he says in private may be repeated in public. The future monarch that we don't see is a man of great humor who cares passionately about the state of the British nation and is devoted to his two children, William and Harry. He is madly in love with \"his darling wife,\" which is how he refers to Camilla in public. Together Charles and Camilla perform royal duties, both at home and abroad. He attends over 500 public engagements a year. He visits hospitals, youth groups, performing artists, charities, and business conferences. He hosts receptions to welcome visiting heads of state and VIPs. He travels abroad extensively, as an ambassador to the United Kingdom, representing trade and industry. He works hard to promote greater understanding between different religions. Camilla shares Charles's passion for hunting and also his interest in conservation of towns and countryside. The one thing she leaves to Charles is skiing. She prefers to stay at home when he makes his annual trip to Klosters in Switzerland."
   },
   {
    "n": 47,
@@ -694,7 +685,8 @@ window.APP_EXAM_PAPERS['loc-105-1-a002'] = {
     "entertaining guests"
    ],
    "a": 3,
-   "exp": "✅ (D) 文中指出他是 a great socializer，經常在 Highgrove 與 Sandringham 盛大招待賓客。\n❌ (A) 文中未提及駕駛飛機。\n❌ (B) 摺浴巾是僕役為他所做的事。\n❌ (C) 文中說他對樹木說話，未說他喜歡種樹。\n📚 出處：閱讀測驗的細節題。"
+   "exp": "✅ (D) 文中指出他是 a great socializer，經常在 Highgrove 與 Sandringham 盛大招待賓客。\n❌ (A) 文中未提及駕駛飛機。\n❌ (B) 摺浴巾是僕役為他所做的事。\n❌ (C) 文中說他對樹木說話，未說他喜歡種樹。\n📚 出處：閱讀測驗的細節題。",
+   "psg": "Prince Charles is often portrayed as bad-tempered and spoiled. There are stories that every day seven eggs are boiled for his breakfast so that he can find one that is cooked just the way he likes it. His toothpaste is squeezed onto his toothbrush for him. And his bath towel is folded over a chair in a particular way when he gets out of his royal bath. Prince Charles is eccentric, and he admits it. He talks to trees and plants. He wants to save wildlife but enjoys hunting, shooting, and fishing. He dresses for dinner, even if he's eating alone. He's a great socializer. Poets, artists, writers, broadcasters, politicians, actors, and singers all eat at his table. Arriving at Highgrove, his family home, on a Saturday afternoon, guests are entertained in the height of luxury. They are then sent on their way before lunch on Sunday, having been shown around his beautifully-kept gardens. The Prince also entertains extravagantly at Sandringham, one of the Queen's homes, at least twice a year. There are picnic lunches on the beach, expeditions to local churches, and lavish dinners with organic food. Conversation is lively, but the heir to the throne has to be careful about what he says, because he knows only too well that anything he says in private may be repeated in public. The future monarch that we don't see is a man of great humor who cares passionately about the state of the British nation and is devoted to his two children, William and Harry. He is madly in love with \"his darling wife,\" which is how he refers to Camilla in public. Together Charles and Camilla perform royal duties, both at home and abroad. He attends over 500 public engagements a year. He visits hospitals, youth groups, performing artists, charities, and business conferences. He hosts receptions to welcome visiting heads of state and VIPs. He travels abroad extensively, as an ambassador to the United Kingdom, representing trade and industry. He works hard to promote greater understanding between different religions. Camilla shares Charles's passion for hunting and also his interest in conservation of towns and countryside. The one thing she leaves to Charles is skiing. She prefers to stay at home when he makes his annual trip to Klosters in Switzerland."
   },
   {
    "n": 48,
@@ -708,7 +700,8 @@ window.APP_EXAM_PAPERS['loc-105-1-a002'] = {
     "traveling"
    ],
    "a": 1,
-   "exp": "✅ (B) 文末指出滑雪是卡蜜拉留給查爾斯一人的活動，他赴瑞士滑雪時她寧可留在家中。\n❌ (A) 她與查爾斯同樣熱愛狩獵。\n❌ (C) 文中未指其對募款無興趣。\n❌ (D) 兩人共同在國內外執行公務出訪。\n📚 出處：閱讀測驗的細節題。"
+   "exp": "✅ (B) 文末指出滑雪是卡蜜拉留給查爾斯一人的活動，他赴瑞士滑雪時她寧可留在家中。\n❌ (A) 她與查爾斯同樣熱愛狩獵。\n❌ (C) 文中未指其對募款無興趣。\n❌ (D) 兩人共同在國內外執行公務出訪。\n📚 出處：閱讀測驗的細節題。",
+   "psg": "Prince Charles is often portrayed as bad-tempered and spoiled. There are stories that every day seven eggs are boiled for his breakfast so that he can find one that is cooked just the way he likes it. His toothpaste is squeezed onto his toothbrush for him. And his bath towel is folded over a chair in a particular way when he gets out of his royal bath. Prince Charles is eccentric, and he admits it. He talks to trees and plants. He wants to save wildlife but enjoys hunting, shooting, and fishing. He dresses for dinner, even if he's eating alone. He's a great socializer. Poets, artists, writers, broadcasters, politicians, actors, and singers all eat at his table. Arriving at Highgrove, his family home, on a Saturday afternoon, guests are entertained in the height of luxury. They are then sent on their way before lunch on Sunday, having been shown around his beautifully-kept gardens. The Prince also entertains extravagantly at Sandringham, one of the Queen's homes, at least twice a year. There are picnic lunches on the beach, expeditions to local churches, and lavish dinners with organic food. Conversation is lively, but the heir to the throne has to be careful about what he says, because he knows only too well that anything he says in private may be repeated in public. The future monarch that we don't see is a man of great humor who cares passionately about the state of the British nation and is devoted to his two children, William and Harry. He is madly in love with \"his darling wife,\" which is how he refers to Camilla in public. Together Charles and Camilla perform royal duties, both at home and abroad. He attends over 500 public engagements a year. He visits hospitals, youth groups, performing artists, charities, and business conferences. He hosts receptions to welcome visiting heads of state and VIPs. He travels abroad extensively, as an ambassador to the United Kingdom, representing trade and industry. He works hard to promote greater understanding between different religions. Camilla shares Charles's passion for hunting and also his interest in conservation of towns and countryside. The one thing she leaves to Charles is skiing. She prefers to stay at home when he makes his annual trip to Klosters in Switzerland."
   },
   {
    "n": 49,
@@ -722,7 +715,8 @@ window.APP_EXAM_PAPERS['loc-105-1-a002'] = {
     "The Prince enjoys hunting with his wife."
    ],
    "a": 1,
-   "exp": "✅ (B) 此項不實：文中列舉他出席逾 500 場公開活動、訪視醫院與慈善團體、促進宗教理解，職責遠不止代表國家從事貿易。\n❌ (A) 文中稱他熱切關心國家，敘述為真。\n❌ (C) 文中說他固定招待賓客，敘述為真。\n❌ (D) 文中說卡蜜拉與他共享狩獵之好，敘述為真。\n📚 出處：閱讀測驗的是非題。"
+   "exp": "✅ (B) 此項不實：文中列舉他出席逾 500 場公開活動、訪視醫院與慈善團體、促進宗教理解，職責遠不止代表國家從事貿易。\n❌ (A) 文中稱他熱切關心國家，敘述為真。\n❌ (C) 文中說他固定招待賓客，敘述為真。\n❌ (D) 文中說卡蜜拉與他共享狩獵之好，敘述為真。\n📚 出處：閱讀測驗的是非題。",
+   "psg": "Prince Charles is often portrayed as bad-tempered and spoiled. There are stories that every day seven eggs are boiled for his breakfast so that he can find one that is cooked just the way he likes it. His toothpaste is squeezed onto his toothbrush for him. And his bath towel is folded over a chair in a particular way when he gets out of his royal bath. Prince Charles is eccentric, and he admits it. He talks to trees and plants. He wants to save wildlife but enjoys hunting, shooting, and fishing. He dresses for dinner, even if he's eating alone. He's a great socializer. Poets, artists, writers, broadcasters, politicians, actors, and singers all eat at his table. Arriving at Highgrove, his family home, on a Saturday afternoon, guests are entertained in the height of luxury. They are then sent on their way before lunch on Sunday, having been shown around his beautifully-kept gardens. The Prince also entertains extravagantly at Sandringham, one of the Queen's homes, at least twice a year. There are picnic lunches on the beach, expeditions to local churches, and lavish dinners with organic food. Conversation is lively, but the heir to the throne has to be careful about what he says, because he knows only too well that anything he says in private may be repeated in public. The future monarch that we don't see is a man of great humor who cares passionately about the state of the British nation and is devoted to his two children, William and Harry. He is madly in love with \"his darling wife,\" which is how he refers to Camilla in public. Together Charles and Camilla perform royal duties, both at home and abroad. He attends over 500 public engagements a year. He visits hospitals, youth groups, performing artists, charities, and business conferences. He hosts receptions to welcome visiting heads of state and VIPs. He travels abroad extensively, as an ambassador to the United Kingdom, representing trade and industry. He works hard to promote greater understanding between different religions. Camilla shares Charles's passion for hunting and also his interest in conservation of towns and countryside. The one thing she leaves to Charles is skiing. She prefers to stay at home when he makes his annual trip to Klosters in Switzerland."
   },
   {
    "n": 50,
@@ -736,7 +730,8 @@ window.APP_EXAM_PAPERS['loc-105-1-a002'] = {
     "He loves organic foods."
    ],
    "a": 1,
-   "exp": "✅ (B) 文中緊接「He is eccentric」之後即說 He talks to trees and plants。\n❌ (A) 常被引述並非其被視為古怪的原因。\n❌ (C) 代表英國利益屬正式公務。\n❌ (D) 喜愛有機食物僅為飲食偏好的描述。\n📚 出處：閱讀測驗的因果細節題。"
+   "exp": "✅ (B) 文中緊接「He is eccentric」之後即說 He talks to trees and plants。\n❌ (A) 常被引述並非其被視為古怪的原因。\n❌ (C) 代表英國利益屬正式公務。\n❌ (D) 喜愛有機食物僅為飲食偏好的描述。\n📚 出處：閱讀測驗的因果細節題。",
+   "psg": "Prince Charles is often portrayed as bad-tempered and spoiled. There are stories that every day seven eggs are boiled for his breakfast so that he can find one that is cooked just the way he likes it. His toothpaste is squeezed onto his toothbrush for him. And his bath towel is folded over a chair in a particular way when he gets out of his royal bath. Prince Charles is eccentric, and he admits it. He talks to trees and plants. He wants to save wildlife but enjoys hunting, shooting, and fishing. He dresses for dinner, even if he's eating alone. He's a great socializer. Poets, artists, writers, broadcasters, politicians, actors, and singers all eat at his table. Arriving at Highgrove, his family home, on a Saturday afternoon, guests are entertained in the height of luxury. They are then sent on their way before lunch on Sunday, having been shown around his beautifully-kept gardens. The Prince also entertains extravagantly at Sandringham, one of the Queen's homes, at least twice a year. There are picnic lunches on the beach, expeditions to local churches, and lavish dinners with organic food. Conversation is lively, but the heir to the throne has to be careful about what he says, because he knows only too well that anything he says in private may be repeated in public. The future monarch that we don't see is a man of great humor who cares passionately about the state of the British nation and is devoted to his two children, William and Harry. He is madly in love with \"his darling wife,\" which is how he refers to Camilla in public. Together Charles and Camilla perform royal duties, both at home and abroad. He attends over 500 public engagements a year. He visits hospitals, youth groups, performing artists, charities, and business conferences. He hosts receptions to welcome visiting heads of state and VIPs. He travels abroad extensively, as an ambassador to the United Kingdom, representing trade and industry. He works hard to promote greater understanding between different religions. Camilla shares Charles's passion for hunting and also his interest in conservation of towns and countryside. The one thing she leaves to Charles is skiing. She prefers to stay at home when he makes his annual trip to Klosters in Switzerland."
   }
  ]
 };

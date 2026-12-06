@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['jud-110-1-judc002'] = {
     "relatively",
     "automatically",
     "severely",
-    "previously請依下文回答第 41 題至第 45 題："
+    "previously"
    ],
    "a": 3,
    "exp": "✅ (D) 「previously」先前。句意：公司最終決定激怒了工會，因為這與先前承諾的內容相反；過去完成式「had been promised」也呼應「先前」。\n❌ (A) 「relatively」相對地，修飾承諾語意不通。\n❌ (B) 「automatically」自動地，承諾不會自動做出，語意不合。\n❌ (C) 「severely」嚴重地，不能用來修飾承諾。\n📚 出處：英文字彙（副詞辨析）；過去完成式表示更早發生的動作"
@@ -579,76 +579,71 @@ window.APP_EXAM_PAPERS['jud-110-1-judc002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "cages",
+    "grams",
+    "ruins",
+    "wings"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/110130_301_0207_41.webp"
+   "psg": "Animals communicate with members of their own species and other species. They do this all the time to attract mates, to form social bonds, and to warn off predators. For instance, many male birds use their colorful 41 and feathers to attract female birds. Bees return to the hive to do a wiggling dance 42 shows other bees where the food is located. To scare off predators, some poisonous frogs make use of their brightly colored skin and the blowfish swallow water to expand to twice their 43 . Moreover, male and female mockingbirds copy the calls of other bird species and use complicated songs to attract mates. Baboons groom each other’s fur 44 so as to form close bonds with other members in their group. Amazingly, some animals, 45 mountain lions, use scent from their glands to mark their territories. Despite our advanced technology, we are just beginning to catch a glimpse of how animals really communicate."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "and",
+    "who",
+    "that",
+    "what"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/110130_301_0207_42.webp"
+   "psg": "Animals communicate with members of their own species and other species. They do this all the time to attract mates, to form social bonds, and to warn off predators. For instance, many male birds use their colorful 41 and feathers to attract female birds. Bees return to the hive to do a wiggling dance 42 shows other bees where the food is located. To scare off predators, some poisonous frogs make use of their brightly colored skin and the blowfish swallow water to expand to twice their 43 . Moreover, male and female mockingbirds copy the calls of other bird species and use complicated songs to attract mates. Baboons groom each other’s fur 44 so as to form close bonds with other members in their group. Amazingly, some animals, 45 mountain lions, use scent from their glands to mark their territories. Despite our advanced technology, we are just beginning to catch a glimpse of how animals really communicate."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "bath",
+    "hall",
+    "post",
+    "size"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/110130_301_0207_43.webp"
+   "psg": "Animals communicate with members of their own species and other species. They do this all the time to attract mates, to form social bonds, and to warn off predators. For instance, many male birds use their colorful 41 and feathers to attract female birds. Bees return to the hive to do a wiggling dance 42 shows other bees where the food is located. To scare off predators, some poisonous frogs make use of their brightly colored skin and the blowfish swallow water to expand to twice their 43 . Moreover, male and female mockingbirds copy the calls of other bird species and use complicated songs to attract mates. Baboons groom each other’s fur 44 so as to form close bonds with other members in their group. Amazingly, some animals, 45 mountain lions, use scent from their glands to mark their territories. Despite our advanced technology, we are just beginning to catch a glimpse of how animals really communicate."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "horribly",
+    "regularly",
+    "rarely",
+    "similarly"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/110130_301_0207_44.webp"
+   "psg": "Animals communicate with members of their own species and other species. They do this all the time to attract mates, to form social bonds, and to warn off predators. For instance, many male birds use their colorful 41 and feathers to attract female birds. Bees return to the hive to do a wiggling dance 42 shows other bees where the food is located. To scare off predators, some poisonous frogs make use of their brightly colored skin and the blowfish swallow water to expand to twice their 43 . Moreover, male and female mockingbirds copy the calls of other bird species and use complicated songs to attract mates. Baboons groom each other’s fur 44 so as to form close bonds with other members in their group. Amazingly, some animals, 45 mountain lions, use scent from their glands to mark their territories. Despite our advanced technology, we are just beginning to catch a glimpse of how animals really communicate."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "due to",
+    "such as",
+    "because of",
+    "in spite of"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/110130_301_0207_45.webp"
+   "psg": "Animals communicate with members of their own species and other species. They do this all the time to attract mates, to form social bonds, and to warn off predators. For instance, many male birds use their colorful 41 and feathers to attract female birds. Bees return to the hive to do a wiggling dance 42 shows other bees where the food is located. To scare off predators, some poisonous frogs make use of their brightly colored skin and the blowfish swallow water to expand to twice their 43 . Moreover, male and female mockingbirds copy the calls of other bird species and use complicated songs to attract mates. Baboons groom each other’s fur 44 so as to form close bonds with other members in their group. Amazingly, some animals, 45 mountain lions, use scent from their glands to mark their territories. Despite our advanced technology, we are just beginning to catch a glimpse of how animals really communicate."
   },
   {
    "n": 46,

@@ -710,7 +710,7 @@ window.APP_EXAM_PAPERS['pol-104-1-b018'] = {
     "undermines",
     "estimates",
     "comprises",
-    "releases請依下文回答第 51 題至第 52 題：After five decades of Coast Guard Auxiliary service, friends and family honored a Palm Beach Gardens man"
+    "releases"
    ],
    "a": 2,
    "exp": "✅ (C) 「comprises」意為「包含、由……組成」，主詞為該系統（The system），受詞為 17 座雷達設施，符合「系統由多個設施組成」之語法與文意。\n❌ (A) 「undermines」意為「削弱、暗中破壞」，與建置雷達系統之正面功能完全相反。\n❌ (B) 「estimates」意為「估計」，雷達站為已部署之實體設備，不能用估計來搭配數量。\n❌ (D) 「releases」意為「釋放、發布」，無法用來表達系統所包含之硬體設施。\n📚 出處：專業英文常用動詞（comprise 包含、由……組成）。"
@@ -719,80 +719,74 @@ window.APP_EXAM_PAPERS['pol-104-1-b018'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 51 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "was to be",
+    "had been",
+    "has been",
+    "would have been"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/104070_511_0211_51.webp",
-   "exp": "✅ (D) 「would have been」為與過去事實相反之假設語氣，文意指該名已故隊員若在世見到這場為他舉辦的告別紀念儀式，「一定會感到十分感激」，符合哀悼逝者之虛擬假設語境。\n❌ (A) 「was to be」表過去預定之計畫或命運，無法傳達對逝者感受之假設與推測。\n❌ (B) 「had been」為過去完成式，表示在某過去時間點之前已經完成之狀態，該紀念儀式係於其身故後舉行，生前不可能已經表達感激。\n❌ (C) 「has been」為現在完成式，主句動詞 said 為過去式，時態不一致且逝者已矣不宜用現在式。\n📚 出處：英文法假設語氣與過去推測（would have been + 形容詞）。"
+   "exp": "✅ (D) 「would have been」為與過去事實相反之假設語氣，文意指該名已故隊員若在世見到這場為他舉辦的告別紀念儀式，「一定會感到十分感激」，符合哀悼逝者之虛擬假設語境。\n❌ (A) 「was to be」表過去預定之計畫或命運，無法傳達對逝者感受之假設與推測。\n❌ (B) 「had been」為過去完成式，表示在某過去時間點之前已經完成之狀態，該紀念儀式係於其身故後舉行，生前不可能已經表達感激。\n❌ (C) 「has been」為現在完成式，主句動詞 said 為過去式，時態不一致且逝者已矣不宜用現在式。\n📚 出處：英文法假設語氣與過去推測（would have been + 形容詞）。",
+   "psg": "After five decades of Coast Guard Auxiliary service, friends and family honored a Palm Beach Gardens man Tuesday before burying him at sea. People who knew William P. Kaufmann said he 51 grateful for the memorial service at Station Lake Worth Inlet, a place he thought of as home. Two servicemen presented Kaufmann’s son with a flag before scattering his ashes three miles off shore. Kaufmann, 96, was often spotted wearing his Auxiliary uniform, and he seldom left the house 52 his Coast Guard hat. He was proud to answer anyone who asked about it that he was still an active member, said Pearl Ginsburg, 85, his companion of seven years."
   },
   {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 52 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "without",
+    "with",
+    "on",
+    "over"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104070_511_0211_52.webp",
-   "exp": "✅ (A) 「seldom left the house without his Coast Guard hat」運用雙重否定（seldom 與 without），表示「出門必定戴著他的海巡帽」，呼應後文他對隊員身分感到無比自豪之語境。\n❌ (B) 「with」代入會變成「很少戴帽子出門」，與後文逢人便驕傲展示帽子與身分之文意完全相反。\n❌ (C) 「on」為介系詞在……之上，不能在此作離家外出時穿戴配件之伴隨介系詞。\n❌ (D) 「over」意為在……上方或越過，無法用於此處表達隨身穿戴之修飾。\n📚 出處：英文雙重否定修辭（seldom/never ... without ... 必定）。"
+   "exp": "✅ (A) 「seldom left the house without his Coast Guard hat」運用雙重否定（seldom 與 without），表示「出門必定戴著他的海巡帽」，呼應後文他對隊員身分感到無比自豪之語境。\n❌ (B) 「with」代入會變成「很少戴帽子出門」，與後文逢人便驕傲展示帽子與身分之文意完全相反。\n❌ (C) 「on」為介系詞在……之上，不能在此作離家外出時穿戴配件之伴隨介系詞。\n❌ (D) 「over」意為在……上方或越過，無法用於此處表達隨身穿戴之修飾。\n📚 出處：英文雙重否定修辭（seldom/never ... without ... 必定）。",
+   "psg": "After five decades of Coast Guard Auxiliary service, friends and family honored a Palm Beach Gardens man Tuesday before burying him at sea. People who knew William P. Kaufmann said he 51 grateful for the memorial service at Station Lake Worth Inlet, a place he thought of as home. Two servicemen presented Kaufmann’s son with a flag before scattering his ashes three miles off shore. Kaufmann, 96, was often spotted wearing his Auxiliary uniform, and he seldom left the house 52 his Coast Guard hat. He was proud to answer anyone who asked about it that he was still an active member, said Pearl Ginsburg, 85, his companion of seven years."
   },
   {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 53 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "conspicuous",
+    "notorious",
+    "protected",
+    "invoked"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104070_511_0211_53.webp",
-   "exp": "✅ (C) 「protected」意為「受保護的、保育類的」，食蛇龜與柴棺龜皆屬受法律保護之保育類野生動物（protected species），在走私查緝語境中完全契合。\n❌ (A) 「conspicuous」意為「顯眼的、引人注目的」，非指動植物法定保育地位之用詞。\n❌ (B) 「notorious」意為「惡名昭彰的」，通常形容具有負面名聲之罪犯，不適用於被走私之保育類動物。\n❌ (D) 「invoked」為動詞過去分詞，意為「被援引、被祈求」，與野生動物修飾無關。\n📚 出處：生態保育與海巡專業英語（protected species 保育物種）。"
+   "exp": "✅ (C) 「protected」意為「受保護的、保育類的」，食蛇龜與柴棺龜皆屬受法律保護之保育類野生動物（protected species），在走私查緝語境中完全契合。\n❌ (A) 「conspicuous」意為「顯眼的、引人注目的」，非指動植物法定保育地位之用詞。\n❌ (B) 「notorious」意為「惡名昭彰的」，通常形容具有負面名聲之罪犯，不適用於被走私之保育類動物。\n❌ (D) 「invoked」為動詞過去分詞，意為「被援引、被祈求」，與野生動物修飾無關。\n📚 出處：生態保育與海巡專業英語（protected species 保育物種）。",
+   "psg": "In the past few years, Taiwan has seen a sharp spike in the number of animals smuggled to China. Most of them are 53 Chinese box turtles and yellow pond turtles. From 2006 to 2013, more than 11,000 turtles were confiscated from smugglers. In Taiwan, each turtle sells for $30 but in China, they can fetch up to $200. Last year saw an especially large number of confiscations: 7,010 turtles were confiscated by Taiwan’s coast guard -- more than any other year. 54 in China, they would be worth $1.4m. 55 is Chinese people’s increasing wealth and appetite for exotic cuisine, unusual pets and traditional Chinese medicine. Turtles are the easiest target because they stand a better chance of surviving the smuggling process -- they can go without food and water for longer periods of time 56 other animals. The turtles are also considered by Chinese as good luck charms that can bring fortune to their owners."
   },
   {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 54 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Having sold",
+    "If sold",
+    "After selling",
+    "Upon selling"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104070_511_0211_54.webp",
-   "exp": "✅ (B) 「If sold in China」為條件假設副詞子句之省略分詞構句（原為 If they were sold...），烏龜與販賣為被動關係，且後句接假設語氣 would be worth，故選 If sold。\n❌ (A) 「Having sold」為現在分詞完成式表主動，主詞烏龜（they）無法主動販售自己，文法錯誤。\n❌ (C) 「After selling」為動名詞表主動動作，缺乏被動語態，主詞搭配不當。\n❌ (D) 「Upon selling」意為「一賣出就……」，同樣為主動形式，與被查獲之烏龜受詞身分不合。\n📚 出處：英文法分詞構句與條件假設句（If + 過去分詞）。"
+   "exp": "✅ (B) 「If sold in China」為條件假設副詞子句之省略分詞構句（原為 If they were sold...），烏龜與販賣為被動關係，且後句接假設語氣 would be worth，故選 If sold。\n❌ (A) 「Having sold」為現在分詞完成式表主動，主詞烏龜（they）無法主動販售自己，文法錯誤。\n❌ (C) 「After selling」為動名詞表主動動作，缺乏被動語態，主詞搭配不當。\n❌ (D) 「Upon selling」意為「一賣出就……」，同樣為主動形式，與被查獲之烏龜受詞身分不合。\n📚 出處：英文法分詞構句與條件假設句（If + 過去分詞）。",
+   "psg": "In the past few years, Taiwan has seen a sharp spike in the number of animals smuggled to China. Most of them are 53 Chinese box turtles and yellow pond turtles. From 2006 to 2013, more than 11,000 turtles were confiscated from smugglers. In Taiwan, each turtle sells for $30 but in China, they can fetch up to $200. Last year saw an especially large number of confiscations: 7,010 turtles were confiscated by Taiwan’s coast guard -- more than any other year. 54 in China, they would be worth $1.4m. 55 is Chinese people’s increasing wealth and appetite for exotic cuisine, unusual pets and traditional Chinese medicine. Turtles are the easiest target because they stand a better chance of surviving the smuggling process -- they can go without food and water for longer periods of time 56 other animals. The turtles are also considered by Chinese as good luck charms that can bring fortune to their owners."
   },
   {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "A.What is driving the demand ＿＿＿ B.The one who requires mostC.No matter how much they sell ＿＿＿ D.Those who intend to buy",
+   "q": "依短文選出第 55 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "What is driving the demand",
+    "The one who requires most",
+    "No matter how much they sell",
+    "Those who intend to buy"
    ],
    "psg": "In the past few years, Taiwan has seen a sharp spike in the number of animals smuggled to China. Most of them are 53 Chinese box turtles and yellow pond turtles. From 2006 to 2013, more than 11,000 turtles were confiscated from smugglers. In Taiwan, each turtle sells for $30 but in China, they can fetch up to $200. Last year saw an especially large number of confiscations: 7,010 turtles were confiscated by Taiwan’s coast guard -- more than any other year. 54 in China, they would be worth $1.4m. 55 is Chinese people’s increasing wealth and appetite for exotic cuisine, unusual pets and traditional Chinese medicine. Turtles are the easiest target because they stand a better chance of surviving the smuggling process -- they can go without food and water for longer periods of time 56 other animals. The turtles are also considered by Chinese as good luck charms that can bring fortune to their owners.",
-   "needfig": true,
-   "fig": "img/q/104070_511_0211_55.webp",
    "a": 0,
    "exp": "✅ (A) 「What is driving the demand」是由 what 引導之名詞子句作全句主詞，意為「驅動此一需求的主因」，後接單數動詞 is 及名詞補語，語法與邏輯完全吻合。\n❌ (B) 「The one who requires most」指代特定個人，無法與後方敘述之財富增加及多元嗜好等抽象現象搭配。\n❌ (C) 「No matter how much they sell」為讓步副詞子句，不可直接作為主要子句之主詞。\n❌ (D) 「Those who intend to buy」為複數名詞片語（指打算購買的人們），若作主詞動詞應使用 are 而非 is。\n📚 出處：英文法名詞子句作主詞（What-clause as subject）。"
   },
@@ -800,80 +794,74 @@ window.APP_EXAM_PAPERS['pol-104-1-b018'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 56 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "close to",
+    "similar to",
+    "compared to",
+    "other than"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104070_511_0211_56.webp",
-   "exp": "✅ (C) 「compared to」為分詞片語表「與……相較之下」，此處用以比較烏龜與其他動物在缺乏水與食物時之耐受存活時間，文意流暢精準。\n❌ (A) 「close to」意為「接近、靠近」，無法在此建立烏龜與其他動物之間的比較關係。\n❌ (B) 「similar to」意為「與……相似」，此處旨在強調烏龜耐受力優於其他動物之差異，非強調相似。\n❌ (D) 「other than」意為「除了……之外」，代入句中會形成語意邏輯混亂。\n📚 出處：英文比較分詞片語（compared to 與……相比）。"
+   "exp": "✅ (C) 「compared to」為分詞片語表「與……相較之下」，此處用以比較烏龜與其他動物在缺乏水與食物時之耐受存活時間，文意流暢精準。\n❌ (A) 「close to」意為「接近、靠近」，無法在此建立烏龜與其他動物之間的比較關係。\n❌ (B) 「similar to」意為「與……相似」，此處旨在強調烏龜耐受力優於其他動物之差異，非強調相似。\n❌ (D) 「other than」意為「除了……之外」，代入句中會形成語意邏輯混亂。\n📚 出處：英文比較分詞片語（compared to 與……相比）。",
+   "psg": "In the past few years, Taiwan has seen a sharp spike in the number of animals smuggled to China. Most of them are 53 Chinese box turtles and yellow pond turtles. From 2006 to 2013, more than 11,000 turtles were confiscated from smugglers. In Taiwan, each turtle sells for $30 but in China, they can fetch up to $200. Last year saw an especially large number of confiscations: 7,010 turtles were confiscated by Taiwan’s coast guard -- more than any other year. 54 in China, they would be worth $1.4m. 55 is Chinese people’s increasing wealth and appetite for exotic cuisine, unusual pets and traditional Chinese medicine. Turtles are the easiest target because they stand a better chance of surviving the smuggling process -- they can go without food and water for longer periods of time 56 other animals. The turtles are also considered by Chinese as good luck charms that can bring fortune to their owners."
   },
   {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 57 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "such as",
+    "prior to",
+    "now that",
+    "looking for"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104070_511_0211_57.webp",
-   "exp": "✅ (A) 「such as」用於列舉具體實例，句中用來列舉人類對海洋造成之具體衝擊（如過度捕撈、逕流污染及傾倒廢棄物），用法完全吻合。\n❌ (B) 「prior to」意為「在……之前」，表時間先後順序，無法用於列舉實例。\n❌ (C) 「now that」為從屬連接詞，意為「既然、由於」，後需引導完整子句。\n❌ (D) 「looking for」意為「尋找」，與上下文文意毫無關聯。\n📚 出處：英文舉例連接詞（such as 例如）。"
+   "exp": "✅ (A) 「such as」用於列舉具體實例，句中用來列舉人類對海洋造成之具體衝擊（如過度捕撈、逕流污染及傾倒廢棄物），用法完全吻合。\n❌ (B) 「prior to」意為「在……之前」，表時間先後順序，無法用於列舉實例。\n❌ (C) 「now that」為從屬連接詞，意為「既然、由於」，後需引導完整子句。\n❌ (D) 「looking for」意為「尋找」，與上下文文意毫無關聯。\n📚 出處：英文舉例連接詞（such as 例如）。",
+   "psg": "Although oceans cover two-thirds of the surface of the Earth, they are surprisingly vulnerable to human influences, 57 overfishing, pollution from run-off, and dumping of waste. This kind of pollution can have serious economic and health impacts by killing marine life and damaging habitats and ecosystems. Toxins from pesticides, fertilizers, and other chemicals used on farms 58 nearby rivers that flow into the ocean, and this can cause extensive loss of marine life in bays and estuaries, 59 the creation of dead zones. The dumping of industrial, nuclear and other waste into oceans was legal until the early 1970’s when 60 . However, illegal dumping still occurs in many places."
   },
   {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 58 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "dissolve",
+    "contaminate",
+    "solidify",
+    "transform"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104070_511_0211_58.webp",
-   "exp": "✅ (B) 「contaminate」意為「污染、毒害」，句中指農藥、化肥與化學毒素流入並「污染」流入海洋之鄰近河流，符合環境保護專業語境。\n❌ (A) 「dissolve」意為「溶解」，受詞為整條河流（nearby rivers），毒素不會溶解河流本身，搭配不當。\n❌ (C) 「solidify」意為「使凝固、固化」，與液態河流遭受毒素污染之文意相悖。\n❌ (D) 「transform」意為「轉變、使改變」，缺乏負面污染毒害之明確語意。\n📚 出處：海洋生態環境保護專業英文（contaminate 污染）。"
+   "exp": "✅ (B) 「contaminate」意為「污染、毒害」，句中指農藥、化肥與化學毒素流入並「污染」流入海洋之鄰近河流，符合環境保護專業語境。\n❌ (A) 「dissolve」意為「溶解」，受詞為整條河流（nearby rivers），毒素不會溶解河流本身，搭配不當。\n❌ (C) 「solidify」意為「使凝固、固化」，與液態河流遭受毒素污染之文意相悖。\n❌ (D) 「transform」意為「轉變、使改變」，缺乏負面污染毒害之明確語意。\n📚 出處：海洋生態環境保護專業英文（contaminate 污染）。",
+   "psg": "Although oceans cover two-thirds of the surface of the Earth, they are surprisingly vulnerable to human influences, 57 overfishing, pollution from run-off, and dumping of waste. This kind of pollution can have serious economic and health impacts by killing marine life and damaging habitats and ecosystems. Toxins from pesticides, fertilizers, and other chemicals used on farms 58 nearby rivers that flow into the ocean, and this can cause extensive loss of marine life in bays and estuaries, 59 the creation of dead zones. The dumping of industrial, nuclear and other waste into oceans was legal until the early 1970’s when 60 . However, illegal dumping still occurs in many places."
   },
   {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 59 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "leads to",
+    "being led to",
+    "led to",
+    "leading to"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/104070_511_0211_59.webp",
-   "exp": "✅ (D) 「leading to」為現在分詞片語表自然伴隨之結果，前句說明毒素造成海洋生物大量死亡，進一步「導致／造成（leading to）」海洋死區的形成，文法正確。\n❌ (A) 「leads to」為限定動詞單數形式，前面已有完整子句且逗號後缺乏對等連接詞，會造成結構錯誤。\n❌ (B) 「being led to」為被動進行分詞形式，dead zones 為結果名詞，此處應使用主動引導結果。\n❌ (C) 「led to」為過去分詞或過去式動詞，無法在此作為表達順承結果之主動分詞修飾。\n📚 出處：英文法分詞構句（leading to 導致……之結果分詞片語）。"
+   "exp": "✅ (D) 「leading to」為現在分詞片語表自然伴隨之結果，前句說明毒素造成海洋生物大量死亡，進一步「導致／造成（leading to）」海洋死區的形成，文法正確。\n❌ (A) 「leads to」為限定動詞單數形式，前面已有完整子句且逗號後缺乏對等連接詞，會造成結構錯誤。\n❌ (B) 「being led to」為被動進行分詞形式，dead zones 為結果名詞，此處應使用主動引導結果。\n❌ (C) 「led to」為過去分詞或過去式動詞，無法在此作為表達順承結果之主動分詞修飾。\n📚 出處：英文法分詞構句（leading to 導致……之結果分詞片語）。",
+   "psg": "Although oceans cover two-thirds of the surface of the Earth, they are surprisingly vulnerable to human influences, 57 overfishing, pollution from run-off, and dumping of waste. This kind of pollution can have serious economic and health impacts by killing marine life and damaging habitats and ecosystems. Toxins from pesticides, fertilizers, and other chemicals used on farms 58 nearby rivers that flow into the ocean, and this can cause extensive loss of marine life in bays and estuaries, 59 the creation of dead zones. The dumping of industrial, nuclear and other waste into oceans was legal until the early 1970’s when 60 . However, illegal dumping still occurs in many places."
   },
   {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "A.it first came to reality ＿＿＿ B.it was first regulatedC.they came into existence ＿＿＿ D.they became updated",
+   "q": "依短文選出第 60 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "it first came to reality",
+    "it was first regulated",
+    "they came into existence",
+    "they became updated"
    ],
    "psg": "Although oceans cover two-thirds of the surface of the Earth, they are surprisingly vulnerable to human influences, 57 overfishing, pollution from run-off, and dumping of waste. This kind of pollution can have serious economic and health impacts by killing marine life and damaging habitats and ecosystems. Toxins from pesticides, fertilizers, and other chemicals used on farms 58 nearby rivers that flow into the ocean, and this can cause extensive loss of marine life in bays and estuaries, 59 the creation of dead zones. The dumping of industrial, nuclear and other waste into oceans was legal until the early 1970’s when 60 . However, illegal dumping still occurs in many places.",
-   "needfig": true,
-   "fig": "img/q/104070_511_0211_60.webp",
    "a": 1,
    "exp": "✅ (B) 「it was first regulated」指廢棄物傾倒行為（the dumping，以單數 it 指代）在 1970 年代初「首次受到法律規範管制」（如 1972 年倫敦公約），前後文歷史事實與文義完全契合。\n❌ (A) 「it first came to reality」意為「首次成為現實」，廢棄物傾倒早已存在且合法，並非此時才成為現實。\n❌ (C) 「they came into existence」中代名詞 they 與主要子句主詞 the dumping（單數）單複數不一致，且語意不合。\n❌ (D) 「they became updated」代名詞同樣不符，且法規是此時首度制定管制，並非更新。\n📚 出處：國際海洋公約與環保法規英文（ocean dumping regulation 海洋傾倒管制）。"
   }

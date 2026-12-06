@@ -712,7 +712,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b006'] = {
     "cocaine",
     "ecstasy",
     "heroin",
-    "nicotine請依下文回答第 51 題至第 55 題The Customs Administration’s canine division last year helped customs officers ＿＿＿ 51 758kg of"
+    "nicotine"
    ],
    "a": 3,
    "exp": "✅ (D) nicotine 是「尼古丁」，即菸品與電子煙的成癮物質。句中談禁止電子煙的產製與販售、並將吸菸年齡由 18 提高到 20，防制的正是年輕人的尼古丁成癮。\n❌ (A) cocaine 是古柯鹼，屬毒品，不是菸品成分。\n❌ (B) ecstasy 是搖頭丸（MDMA），與菸害防制無關。\n❌ (C) heroin 是海洛因，同屬管制毒品，非電子煙所含的成癮物質。\n📚 出處：字彙 nicotine addiction；菸害防制法（電子煙禁令、吸菸年齡 20 歲）。"
@@ -721,81 +721,76 @@ window.APP_EXAM_PAPERS['pol-112-1-b006'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 51 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "intercept",
+    "intrigue",
+    "impact",
+    "imply"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/112070_501_0205_51.webp",
-   "exp": "✅ (A) intercept 意為「攔截、查獲」；緝毒犬協助關務人員攔查到 758 公斤毒品，helped + 受詞 + 原形動詞的結構後接 intercept 最合語意。\n❌ (B) intrigue 是「激起好奇、密謀」，不能用於查獲毒品。\n❌ (C) impact 是「衝擊、影響」，無法與毒品重量構成查緝語意。\n❌ (D) imply 是「暗示」，與查緝行為無關。\n📚 出處：緝毒英文 intercept drugs（攔查毒品）。"
+   "exp": "✅ (A) intercept 意為「攔截、查獲」；緝毒犬協助關務人員攔查到 758 公斤毒品，helped + 受詞 + 原形動詞的結構後接 intercept 最合語意。\n❌ (B) intrigue 是「激起好奇、密謀」，不能用於查獲毒品。\n❌ (C) impact 是「衝擊、影響」，無法與毒品重量構成查緝語意。\n❌ (D) imply 是「暗示」，與查緝行為無關。\n📚 出處：緝毒英文 intercept drugs（攔查毒品）。",
+   "psg": "The Customs Administration’s canine division last year helped customs officers 51 758kg of illegal drugs, which were valued at NT$330 million (US$11.86 million). Most of the narcotics detected by sniffer dogs were ketamine, the agency said. Taiwan has 37 detection dogs, with each dog working with one dog handler. Detection dogs are put 52 duty whenever high-risk flights arrive, and they must finish 53 the luggage in about 10 minutes, it added. With the establishment of the Maritime Express Consignments Clearance service at the Keelung Customs Office and the construction of Taiwan Taoyuan International Airport’s Terminal 3 expected to be completed in 2026, the center said it is aiming to expand the canine division from 37 to 44 sniffer dogs by 2025. The center said that its main task in the next few years is to train more Labradors to find tobacco, narcotics or explosives 54 the Military Police Command, the National Fire Agency, the National Police Agency, the Bureau of Animal and Plant Inspection and Quarantine, and other agencies. The success rate of training Labrador puppies to become detection dogs has reached more than 20 percent, as puppies born from second-generation dams tend to be stronger and healthier, it said. As the 55 of puppies is expected to double in the next three years, people living south of Taoyuan or north of Yunlin County are encouraged to become foster families of puppies, the center said, adding that companies in central Taiwan can offer facilities for puppy training."
   },
   {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 52 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "by",
+    "with",
+    "on",
+    "in"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/112070_501_0205_52.webp",
-   "exp": "✅ (C) be put on duty 是固定用法，on duty 意為「執勤中、值勤」；句意為高風險班機抵達時就把緝毒犬派上勤務。\n❌ (A) by duty 不是英文慣用搭配。\n❌ (B) with duty 無法表達「值勤」的意思。\n❌ (D) in duty 亦非正確搭配，只有 in the line of duty（因公）等完整片語才成立。\n📚 出處：片語 on duty（值勤中）。"
+   "exp": "✅ (C) be put on duty 是固定用法，on duty 意為「執勤中、值勤」；句意為高風險班機抵達時就把緝毒犬派上勤務。\n❌ (A) by duty 不是英文慣用搭配。\n❌ (B) with duty 無法表達「值勤」的意思。\n❌ (D) in duty 亦非正確搭配，只有 in the line of duty（因公）等完整片語才成立。\n📚 出處：片語 on duty（值勤中）。",
+   "psg": "The Customs Administration’s canine division last year helped customs officers 51 758kg of illegal drugs, which were valued at NT$330 million (US$11.86 million). Most of the narcotics detected by sniffer dogs were ketamine, the agency said. Taiwan has 37 detection dogs, with each dog working with one dog handler. Detection dogs are put 52 duty whenever high-risk flights arrive, and they must finish 53 the luggage in about 10 minutes, it added. With the establishment of the Maritime Express Consignments Clearance service at the Keelung Customs Office and the construction of Taiwan Taoyuan International Airport’s Terminal 3 expected to be completed in 2026, the center said it is aiming to expand the canine division from 37 to 44 sniffer dogs by 2025. The center said that its main task in the next few years is to train more Labradors to find tobacco, narcotics or explosives 54 the Military Police Command, the National Fire Agency, the National Police Agency, the Bureau of Animal and Plant Inspection and Quarantine, and other agencies. The success rate of training Labrador puppies to become detection dogs has reached more than 20 percent, as puppies born from second-generation dams tend to be stronger and healthier, it said. As the 55 of puppies is expected to double in the next three years, people living south of Taoyuan or north of Yunlin County are encouraged to become foster families of puppies, the center said, adding that companies in central Taiwan can offer facilities for puppy training."
   },
   {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 53 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "to sniff",
+    "sniff",
+    "sniffed",
+    "sniffing"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/112070_501_0205_53.webp",
-   "exp": "✅ (D) finish 後面只能接動名詞（V-ing）作受詞，故用 sniffing；句意為緝毒犬必須在約 10 分鐘內嗅聞完所有行李。\n❌ (A) to sniff 為不定詞，不能當 finish 的受詞。\n❌ (B) sniff 原形動詞無法直接接在 finish 之後。\n❌ (C) sniffed 為過去式／過去分詞，放在 must finish 之後不構成合法結構。\n📚 出處：動詞語法 finish + V-ing。"
+   "exp": "✅ (D) finish 後面只能接動名詞（V-ing）作受詞，故用 sniffing；句意為緝毒犬必須在約 10 分鐘內嗅聞完所有行李。\n❌ (A) to sniff 為不定詞，不能當 finish 的受詞。\n❌ (B) sniff 原形動詞無法直接接在 finish 之後。\n❌ (C) sniffed 為過去式／過去分詞，放在 must finish 之後不構成合法結構。\n📚 出處：動詞語法 finish + V-ing。",
+   "psg": "The Customs Administration’s canine division last year helped customs officers 51 758kg of illegal drugs, which were valued at NT$330 million (US$11.86 million). Most of the narcotics detected by sniffer dogs were ketamine, the agency said. Taiwan has 37 detection dogs, with each dog working with one dog handler. Detection dogs are put 52 duty whenever high-risk flights arrive, and they must finish 53 the luggage in about 10 minutes, it added. With the establishment of the Maritime Express Consignments Clearance service at the Keelung Customs Office and the construction of Taiwan Taoyuan International Airport’s Terminal 3 expected to be completed in 2026, the center said it is aiming to expand the canine division from 37 to 44 sniffer dogs by 2025. The center said that its main task in the next few years is to train more Labradors to find tobacco, narcotics or explosives 54 the Military Police Command, the National Fire Agency, the National Police Agency, the Bureau of Animal and Plant Inspection and Quarantine, and other agencies. The success rate of training Labrador puppies to become detection dogs has reached more than 20 percent, as puppies born from second-generation dams tend to be stronger and healthier, it said. As the 55 of puppies is expected to double in the next three years, people living south of Taoyuan or north of Yunlin County are encouraged to become foster families of puppies, the center said, adding that companies in central Taiwan can offer facilities for puppy training."
   },
   {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 54 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "on behalf of",
+    "regardless of",
+    "insomuch as",
+    "in spite of"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/112070_501_0205_54.webp",
-   "exp": "✅ (A) on behalf of 意為「代表、為了…（的需要）」；句意是該中心未來主要任務是為憲兵指揮部、消防署、警政署、動植物防疫檢疫單位等機關代訓能偵測菸品、毒品或爆裂物的拉布拉多犬。\n❌ (B) regardless of 是「不管、不顧」，與代訓語意不通。\n❌ (C) insomuch as 意為「到…的程度、因為」，是連接副詞用法，後面不接機關名稱的名詞片語。\n❌ (D) in spite of 是「儘管」，與句意矛盾。\n📚 出處：片語 on behalf of（代表、為…）。"
+   "exp": "✅ (A) on behalf of 意為「代表、為了…（的需要）」；句意是該中心未來主要任務是為憲兵指揮部、消防署、警政署、動植物防疫檢疫單位等機關代訓能偵測菸品、毒品或爆裂物的拉布拉多犬。\n❌ (B) regardless of 是「不管、不顧」，與代訓語意不通。\n❌ (C) insomuch as 意為「到…的程度、因為」，是連接副詞用法，後面不接機關名稱的名詞片語。\n❌ (D) in spite of 是「儘管」，與句意矛盾。\n📚 出處：片語 on behalf of（代表、為…）。",
+   "psg": "The Customs Administration’s canine division last year helped customs officers 51 758kg of illegal drugs, which were valued at NT$330 million (US$11.86 million). Most of the narcotics detected by sniffer dogs were ketamine, the agency said. Taiwan has 37 detection dogs, with each dog working with one dog handler. Detection dogs are put 52 duty whenever high-risk flights arrive, and they must finish 53 the luggage in about 10 minutes, it added. With the establishment of the Maritime Express Consignments Clearance service at the Keelung Customs Office and the construction of Taiwan Taoyuan International Airport’s Terminal 3 expected to be completed in 2026, the center said it is aiming to expand the canine division from 37 to 44 sniffer dogs by 2025. The center said that its main task in the next few years is to train more Labradors to find tobacco, narcotics or explosives 54 the Military Police Command, the National Fire Agency, the National Police Agency, the Bureau of Animal and Plant Inspection and Quarantine, and other agencies. The success rate of training Labrador puppies to become detection dogs has reached more than 20 percent, as puppies born from second-generation dams tend to be stronger and healthier, it said. As the 55 of puppies is expected to double in the next three years, people living south of Taoyuan or north of Yunlin County are encouraged to become foster families of puppies, the center said, adding that companies in central Taiwan can offer facilities for puppy training."
   },
   {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 55 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "volume",
+    "number",
+    "latitude",
+    "length"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/112070_501_0205_55.webp",
-   "exp": "✅ (B) puppy 為可數名詞，數量須用 number；the number of puppies is expected to double 意為幼犬數量預計在未來三年倍增，且 the number of 當主詞時動詞用單數 is，與原句一致。\n❌ (A) volume 用於不可數的量、體積或交易量，不用來數幼犬隻數。\n❌ (C) latitude 是「緯度、自由裁量空間」，語意不合。\n❌ (D) length 是「長度」，與數量無關。\n📚 出處：數量表達 the number of + 複數可數名詞。"
+   "exp": "✅ (B) puppy 為可數名詞，數量須用 number；the number of puppies is expected to double 意為幼犬數量預計在未來三年倍增，且 the number of 當主詞時動詞用單數 is，與原句一致。\n❌ (A) volume 用於不可數的量、體積或交易量，不用來數幼犬隻數。\n❌ (C) latitude 是「緯度、自由裁量空間」，語意不合。\n❌ (D) length 是「長度」，與數量無關。\n📚 出處：數量表達 the number of + 複數可數名詞。",
+   "psg": "The Customs Administration’s canine division last year helped customs officers 51 758kg of illegal drugs, which were valued at NT$330 million (US$11.86 million). Most of the narcotics detected by sniffer dogs were ketamine, the agency said. Taiwan has 37 detection dogs, with each dog working with one dog handler. Detection dogs are put 52 duty whenever high-risk flights arrive, and they must finish 53 the luggage in about 10 minutes, it added. With the establishment of the Maritime Express Consignments Clearance service at the Keelung Customs Office and the construction of Taiwan Taoyuan International Airport’s Terminal 3 expected to be completed in 2026, the center said it is aiming to expand the canine division from 37 to 44 sniffer dogs by 2025. The center said that its main task in the next few years is to train more Labradors to find tobacco, narcotics or explosives 54 the Military Police Command, the National Fire Agency, the National Police Agency, the Bureau of Animal and Plant Inspection and Quarantine, and other agencies. The success rate of training Labrador puppies to become detection dogs has reached more than 20 percent, as puppies born from second-generation dams tend to be stronger and healthier, it said. As the 55 of puppies is expected to double in the next three years, people living south of Taoyuan or north of Yunlin County are encouraged to become foster families of puppies, the center said, adding that companies in central Taiwan can offer facilities for puppy training."
   },
   {
    "n": 56,

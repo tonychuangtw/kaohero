@@ -990,7 +990,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d007'] = {
     "Worauf",
     "Was",
     "Wann",
-    "WohinWohin mit kleinen Kindern?"
+    "Wohin"
    ],
    "a": 1,
    "exp": "✅ (B) 句意為「我們現在還能做的事，就是等警察來」，主語從句用「Was ... machen können」，「was」作 machen 的第四格受詞，故選 Was。\n❌ (A) 「Worauf」是代詞副詞，需對應 auf + Akk.，但 machen 直接支配第四格，不用介系詞。\n❌ (C) 「Wann」問時間，與「machen können」的受詞缺位不符。\n❌ (D) 「Wohin」問方向，不合句意。\n📚 出處：德語語法：關係／疑問代詞 was 引導主語從句"
@@ -1007,7 +1007,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d007'] = {
     "Kindergarten für große Kinder."
    ],
    "a": 2,
-   "exp": "✅ (C) Kinderkrippen（托嬰中心）、Tagesmütter（日間保母）、private Kindergruppen（私人兒童小組）都是照顧三歲以下幼兒的托育機構，故選 C。\n❌ (A) 三歲以上兒童上的是 Kindergarten（幼稚園），非這些機構。\n❌ (B) 「Kindergarten 之後」指的是學齡前後的照護，與 Krippe 等不符。\n❌ (D) 「大孩子的幼稚園」概念錯誤，這些機構對象是嬰幼兒。\n📚 出處：德國／奧地利幼兒托育制度：Krippe 與 Kindergarten 的年齡區分"
+   "exp": "✅ (C) Kinderkrippen（托嬰中心）、Tagesmütter（日間保母）、private Kindergruppen（私人兒童小組）都是照顧三歲以下幼兒的托育機構，故選 C。\n❌ (A) 三歲以上兒童上的是 Kindergarten（幼稚園），非這些機構。\n❌ (B) 「Kindergarten 之後」指的是學齡前後的照護，與 Krippe 等不符。\n❌ (D) 「大孩子的幼稚園」概念錯誤，這些機構對象是嬰幼兒。\n📚 出處：德國／奧地利幼兒托育制度：Krippe 與 Kindergarten 的年齡區分",
+   "psg": "Wohin mit kleinen Kindern? Für Kinder ab 3 Jahren gibt es in Österreich, wenn auch nicht in ausreichender Zahl, Kindergärten. Wohin wenden sich aber jene Eltern, deren Kind jünger als 3 Jahre ist? Diese Frage stellen sich vor allem Mütter, die ihr Kind alleine erziehen, und Väter, die berufstätig sein müssen, um ihre Familie erhalten zu können. Theoretisch können diese Eltern aus drei Varianten wählen: Sie können ihre Kleinen in eine Kinderkrippe geben, wo 15 bis 20 Kinder von mehreren ausgebildeten Kindergärtnerinnen tagsüber betreut werden. Wer eine individuelle Betreuung bevorzugt, entscheidet sich vielleicht für eine Tagesmutter, die in ihrer Wohnung neben ihren eigenen Kindern noch bis zu drei \"Tageskinder\" betreut. Eine dritte Möglichkeit ist eine private Kindergruppe, wo wenige Kinder (im Durchschnitt fünf bis acht) von einer erfahrenen Kindergärtnerin betreut werden. Praktisch finden von den ca. 300.000 kleinen Österreichern unter 3 Jahren nur ca. 6 Prozent einen Betreuungsplatz. Daher fordert die Psychologin Martina Stoll eine sofortige Erhöhung des Angebotes. Eine Ausweitung des Angebotes sollte so schnell wie möglich in Angriff genommen werden. Das Ziel ist es, \"ein möglichst breites und gutes Angebot sicherzustellen\". Denn es sei nicht entscheidend, wo ein Kind den Tag verbringt, sondern wie es betreut wird: Neuesten Untersuchungen zufolge legen Eltern größten Wert darauf, dass ihre Kinder nur von erfahrenem Personal betreut werden, die Gruppen nicht zu groß sind und dass auf gesunde Ernährung geachtet wird. Das Angebot an Spielzeug sowie die räumliche Ausstattung ist den meisten demnach weniger wichtig."
   },
   {
    "n": 72,
@@ -1021,7 +1022,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d007'] = {
     "viel zu viel Betreuungseinrichtungen für Kleinkinder."
    ],
    "a": 2,
-   "exp": "✅ (C) 文中指出奧地利三歲以下幼兒的托育機構嚴重不足，故選「viel zu wenig Betreuungseinrichtungen für Kleinkinder」。\n❌ (A) 「每個幼兒都有托育名額」與文中批評不足的說法相反。\n❌ (B) 「名額多於待托育兒童」亦與短缺的事實矛盾。\n❌ (D) 「托育機構過多」與文意完全相反。\n📚 出處：閱讀測驗文本：奧地利幼兒托育名額不足之報導"
+   "exp": "✅ (C) 文中指出奧地利三歲以下幼兒的托育機構嚴重不足，故選「viel zu wenig Betreuungseinrichtungen für Kleinkinder」。\n❌ (A) 「每個幼兒都有托育名額」與文中批評不足的說法相反。\n❌ (B) 「名額多於待托育兒童」亦與短缺的事實矛盾。\n❌ (D) 「托育機構過多」與文意完全相反。\n📚 出處：閱讀測驗文本：奧地利幼兒托育名額不足之報導",
+   "psg": "Wohin mit kleinen Kindern? Für Kinder ab 3 Jahren gibt es in Österreich, wenn auch nicht in ausreichender Zahl, Kindergärten. Wohin wenden sich aber jene Eltern, deren Kind jünger als 3 Jahre ist? Diese Frage stellen sich vor allem Mütter, die ihr Kind alleine erziehen, und Väter, die berufstätig sein müssen, um ihre Familie erhalten zu können. Theoretisch können diese Eltern aus drei Varianten wählen: Sie können ihre Kleinen in eine Kinderkrippe geben, wo 15 bis 20 Kinder von mehreren ausgebildeten Kindergärtnerinnen tagsüber betreut werden. Wer eine individuelle Betreuung bevorzugt, entscheidet sich vielleicht für eine Tagesmutter, die in ihrer Wohnung neben ihren eigenen Kindern noch bis zu drei \"Tageskinder\" betreut. Eine dritte Möglichkeit ist eine private Kindergruppe, wo wenige Kinder (im Durchschnitt fünf bis acht) von einer erfahrenen Kindergärtnerin betreut werden. Praktisch finden von den ca. 300.000 kleinen Österreichern unter 3 Jahren nur ca. 6 Prozent einen Betreuungsplatz. Daher fordert die Psychologin Martina Stoll eine sofortige Erhöhung des Angebotes. Eine Ausweitung des Angebotes sollte so schnell wie möglich in Angriff genommen werden. Das Ziel ist es, \"ein möglichst breites und gutes Angebot sicherzustellen\". Denn es sei nicht entscheidend, wo ein Kind den Tag verbringt, sondern wie es betreut wird: Neuesten Untersuchungen zufolge legen Eltern größten Wert darauf, dass ihre Kinder nur von erfahrenem Personal betreut werden, die Gruppen nicht zu groß sind und dass auf gesunde Ernährung geachtet wird. Das Angebot an Spielzeug sowie die räumliche Ausstattung ist den meisten demnach weniger wichtig."
   },
   {
    "n": 73,
@@ -1035,7 +1037,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d007'] = {
     "längere Ausbildung für das Kinderbetreuungspersonal."
    ],
    "a": 2,
-   "exp": "✅ (C) Martina Stoll 主張大幅增加幼兒托育名額，故選「wesentlich mehr Kinderbetreuungsplätze für Kleinkinder」。\n❌ (A) 她要求的是增加而非減少托育機構。\n❌ (B) 文中訴求重點是名額數量，而非人員訓練品質。\n❌ (D) 「延長托育人員培訓」並非她的主張。\n📚 出處：閱讀測驗文本：Martina Stoll 對托育政策的訴求"
+   "exp": "✅ (C) Martina Stoll 主張大幅增加幼兒托育名額，故選「wesentlich mehr Kinderbetreuungsplätze für Kleinkinder」。\n❌ (A) 她要求的是增加而非減少托育機構。\n❌ (B) 文中訴求重點是名額數量，而非人員訓練品質。\n❌ (D) 「延長托育人員培訓」並非她的主張。\n📚 出處：閱讀測驗文本：Martina Stoll 對托育政策的訴求",
+   "psg": "Wohin mit kleinen Kindern? Für Kinder ab 3 Jahren gibt es in Österreich, wenn auch nicht in ausreichender Zahl, Kindergärten. Wohin wenden sich aber jene Eltern, deren Kind jünger als 3 Jahre ist? Diese Frage stellen sich vor allem Mütter, die ihr Kind alleine erziehen, und Väter, die berufstätig sein müssen, um ihre Familie erhalten zu können. Theoretisch können diese Eltern aus drei Varianten wählen: Sie können ihre Kleinen in eine Kinderkrippe geben, wo 15 bis 20 Kinder von mehreren ausgebildeten Kindergärtnerinnen tagsüber betreut werden. Wer eine individuelle Betreuung bevorzugt, entscheidet sich vielleicht für eine Tagesmutter, die in ihrer Wohnung neben ihren eigenen Kindern noch bis zu drei \"Tageskinder\" betreut. Eine dritte Möglichkeit ist eine private Kindergruppe, wo wenige Kinder (im Durchschnitt fünf bis acht) von einer erfahrenen Kindergärtnerin betreut werden. Praktisch finden von den ca. 300.000 kleinen Österreichern unter 3 Jahren nur ca. 6 Prozent einen Betreuungsplatz. Daher fordert die Psychologin Martina Stoll eine sofortige Erhöhung des Angebotes. Eine Ausweitung des Angebotes sollte so schnell wie möglich in Angriff genommen werden. Das Ziel ist es, \"ein möglichst breites und gutes Angebot sicherzustellen\". Denn es sei nicht entscheidend, wo ein Kind den Tag verbringt, sondern wie es betreut wird: Neuesten Untersuchungen zufolge legen Eltern größten Wert darauf, dass ihre Kinder nur von erfahrenem Personal betreut werden, die Gruppen nicht zu groß sind und dass auf gesunde Ernährung geachtet wird. Das Angebot an Spielzeug sowie die räumliche Ausstattung ist den meisten demnach weniger wichtig."
   },
   {
    "n": 74,
@@ -1049,7 +1052,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d007'] = {
     "für Kindergärten."
    ],
    "a": 0,
-   "exp": "✅ (A) 文中強調托育名額對「單親及在職父母」特別重要，故選之。\n❌ (B) 「對大城市父母重要」範圍過窄，非文中重點。\n❌ (C) 「對年輕父母重要」未涵蓋在職與單親的需求。\n❌ (D) 「對幼稚園重要」主客顛倒，托育名額是為家長與幼兒而設。\n📚 出處：閱讀測驗文本：托育名額對單親與在職父母的重要性"
+   "exp": "✅ (A) 文中強調托育名額對「單親及在職父母」特別重要，故選之。\n❌ (B) 「對大城市父母重要」範圍過窄，非文中重點。\n❌ (C) 「對年輕父母重要」未涵蓋在職與單親的需求。\n❌ (D) 「對幼稚園重要」主客顛倒，托育名額是為家長與幼兒而設。\n📚 出處：閱讀測驗文本：托育名額對單親與在職父母的重要性",
+   "psg": "Wohin mit kleinen Kindern? Für Kinder ab 3 Jahren gibt es in Österreich, wenn auch nicht in ausreichender Zahl, Kindergärten. Wohin wenden sich aber jene Eltern, deren Kind jünger als 3 Jahre ist? Diese Frage stellen sich vor allem Mütter, die ihr Kind alleine erziehen, und Väter, die berufstätig sein müssen, um ihre Familie erhalten zu können. Theoretisch können diese Eltern aus drei Varianten wählen: Sie können ihre Kleinen in eine Kinderkrippe geben, wo 15 bis 20 Kinder von mehreren ausgebildeten Kindergärtnerinnen tagsüber betreut werden. Wer eine individuelle Betreuung bevorzugt, entscheidet sich vielleicht für eine Tagesmutter, die in ihrer Wohnung neben ihren eigenen Kindern noch bis zu drei \"Tageskinder\" betreut. Eine dritte Möglichkeit ist eine private Kindergruppe, wo wenige Kinder (im Durchschnitt fünf bis acht) von einer erfahrenen Kindergärtnerin betreut werden. Praktisch finden von den ca. 300.000 kleinen Österreichern unter 3 Jahren nur ca. 6 Prozent einen Betreuungsplatz. Daher fordert die Psychologin Martina Stoll eine sofortige Erhöhung des Angebotes. Eine Ausweitung des Angebotes sollte so schnell wie möglich in Angriff genommen werden. Das Ziel ist es, \"ein möglichst breites und gutes Angebot sicherzustellen\". Denn es sei nicht entscheidend, wo ein Kind den Tag verbringt, sondern wie es betreut wird: Neuesten Untersuchungen zufolge legen Eltern größten Wert darauf, dass ihre Kinder nur von erfahrenem Personal betreut werden, die Gruppen nicht zu groß sind und dass auf gesunde Ernährung geachtet wird. Das Angebot an Spielzeug sowie die räumliche Ausstattung ist den meisten demnach weniger wichtig."
   },
   {
    "n": 75,
@@ -1063,7 +1067,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d007'] = {
     "dass das Essen gut ist.Busfahren in Berlin"
    ],
    "a": 1,
-   "exp": "✅ (B) 文中指出家長最重視托育品質在於「有經驗的托育人員」，故選之。\n❌ (A) 「托育空間布置美觀」非文中強調的重點。\n❌ (C) 「玩具多」亦非家長最重視的品質指標。\n❌ (D) 「伙食好」雖是考量，但文中凸顯的是人員經驗。\n📚 出處：閱讀測驗文本：家長重視托育品質中的托育人員經驗"
+   "exp": "✅ (B) 文中指出家長最重視托育品質在於「有經驗的托育人員」，故選之。\n❌ (A) 「托育空間布置美觀」非文中強調的重點。\n❌ (C) 「玩具多」亦非家長最重視的品質指標。\n❌ (D) 「伙食好」雖是考量，但文中凸顯的是人員經驗。\n📚 出處：閱讀測驗文本：家長重視托育品質中的托育人員經驗",
+   "psg": "Wohin mit kleinen Kindern? Für Kinder ab 3 Jahren gibt es in Österreich, wenn auch nicht in ausreichender Zahl, Kindergärten. Wohin wenden sich aber jene Eltern, deren Kind jünger als 3 Jahre ist? Diese Frage stellen sich vor allem Mütter, die ihr Kind alleine erziehen, und Väter, die berufstätig sein müssen, um ihre Familie erhalten zu können. Theoretisch können diese Eltern aus drei Varianten wählen: Sie können ihre Kleinen in eine Kinderkrippe geben, wo 15 bis 20 Kinder von mehreren ausgebildeten Kindergärtnerinnen tagsüber betreut werden. Wer eine individuelle Betreuung bevorzugt, entscheidet sich vielleicht für eine Tagesmutter, die in ihrer Wohnung neben ihren eigenen Kindern noch bis zu drei \"Tageskinder\" betreut. Eine dritte Möglichkeit ist eine private Kindergruppe, wo wenige Kinder (im Durchschnitt fünf bis acht) von einer erfahrenen Kindergärtnerin betreut werden. Praktisch finden von den ca. 300.000 kleinen Österreichern unter 3 Jahren nur ca. 6 Prozent einen Betreuungsplatz. Daher fordert die Psychologin Martina Stoll eine sofortige Erhöhung des Angebotes. Eine Ausweitung des Angebotes sollte so schnell wie möglich in Angriff genommen werden. Das Ziel ist es, \"ein möglichst breites und gutes Angebot sicherzustellen\". Denn es sei nicht entscheidend, wo ein Kind den Tag verbringt, sondern wie es betreut wird: Neuesten Untersuchungen zufolge legen Eltern größten Wert darauf, dass ihre Kinder nur von erfahrenem Personal betreut werden, die Gruppen nicht zu groß sind und dass auf gesunde Ernährung geachtet wird. Das Angebot an Spielzeug sowie die räumliche Ausstattung ist den meisten demnach weniger wichtig."
   },
   {
    "n": 76,

@@ -500,7 +500,7 @@ window.APP_EXAM_PAPERS['jud-104-1-juda002'] = {
     "incidental",
     "desperate",
     "mature",
-    "innate請依下文回答第 36 題至第 40 題：Preschoolers and kindergartners represent one of the fastest-growing markets for after-school tutors. Parents think that"
+    "innate"
    ],
    "a": 3,
    "exp": "✅ (D) 「innate」意思是天生的、與生俱來的。後句說小鹿一出生就立刻試著走路，表示走路是天生的能力。\n❌ (A) 「incidental」意思是附帶的、偶然的，不符合天生能力的描述。\n❌ (B) 「desperate」意思是絕望的、拚命的，不用來形容能力的來源。\n❌ (C) 「mature」意思是成熟的，但後句說剛開始走得不穩，表示能力還不成熟。\n📚 出處：英文字彙—形容詞（innate 天生的）"
@@ -509,76 +509,71 @@ window.APP_EXAM_PAPERS['jud-104-1-juda002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 36 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "anxious",
+    "handsome",
+    "foreign",
+    "divorced"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104120_101_0308_36.webp"
+   "psg": "Preschoolers and kindergartners represent one of the fastest-growing markets for after-school tutors. Parents think that if their kids learn to read before first grade, it will ultimately help them get into college and get good jobs. 36 moms and dads are no longer satisfied with traditional nursery school which focuses on learning through play. And of course, after years of Baby Einstein marketing, some parents have become 37 that the more math and reading skills their children master, the better. One mom began sending her daughter to after-school tutoring shortly before the child’s third birthday. To the mom’s 38 , after only a few weeks, the child was found not only counting the 14 dots on her homework work sheet but also writing the number 14 beside them. Because of such a quick effect, after-school tutoring services geared toward small children are popping up everywhere. This phenomenon may be intensified by a study published recently. Researchers who examined long-term data on 36,000 preschoolers found that the best 39 of success in later school years was in entering kindergarten with elementary math and reading skills, although experts did caution that these findings should not be taken as 40 of academic drills for preschoolers. According to the research, the kinds of skills that matter in affecting later learning are such basics as the knowledge of letters and the order of numbers. These are things parents can pretty easily convey to their children at home. There is really no need to expect too much too soon and hurt the child’s ability to become lifelong learners."
   },
   {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "contradicted",
+    "convinced",
+    "confronted",
+    "converted"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104120_101_0308_37.webp"
+   "psg": "Preschoolers and kindergartners represent one of the fastest-growing markets for after-school tutors. Parents think that if their kids learn to read before first grade, it will ultimately help them get into college and get good jobs. 36 moms and dads are no longer satisfied with traditional nursery school which focuses on learning through play. And of course, after years of Baby Einstein marketing, some parents have become 37 that the more math and reading skills their children master, the better. One mom began sending her daughter to after-school tutoring shortly before the child’s third birthday. To the mom’s 38 , after only a few weeks, the child was found not only counting the 14 dots on her homework work sheet but also writing the number 14 beside them. Because of such a quick effect, after-school tutoring services geared toward small children are popping up everywhere. This phenomenon may be intensified by a study published recently. Researchers who examined long-term data on 36,000 preschoolers found that the best 39 of success in later school years was in entering kindergarten with elementary math and reading skills, although experts did caution that these findings should not be taken as 40 of academic drills for preschoolers. According to the research, the kinds of skills that matter in affecting later learning are such basics as the knowledge of letters and the order of numbers. These are things parents can pretty easily convey to their children at home. There is really no need to expect too much too soon and hurt the child’s ability to become lifelong learners."
   },
   {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "disappointment",
+    "determination",
+    "delight",
+    "disapproval"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104120_101_0308_38.webp"
+   "psg": "Preschoolers and kindergartners represent one of the fastest-growing markets for after-school tutors. Parents think that if their kids learn to read before first grade, it will ultimately help them get into college and get good jobs. 36 moms and dads are no longer satisfied with traditional nursery school which focuses on learning through play. And of course, after years of Baby Einstein marketing, some parents have become 37 that the more math and reading skills their children master, the better. One mom began sending her daughter to after-school tutoring shortly before the child’s third birthday. To the mom’s 38 , after only a few weeks, the child was found not only counting the 14 dots on her homework work sheet but also writing the number 14 beside them. Because of such a quick effect, after-school tutoring services geared toward small children are popping up everywhere. This phenomenon may be intensified by a study published recently. Researchers who examined long-term data on 36,000 preschoolers found that the best 39 of success in later school years was in entering kindergarten with elementary math and reading skills, although experts did caution that these findings should not be taken as 40 of academic drills for preschoolers. According to the research, the kinds of skills that matter in affecting later learning are such basics as the knowledge of letters and the order of numbers. These are things parents can pretty easily convey to their children at home. There is really no need to expect too much too soon and hurt the child’s ability to become lifelong learners."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "evidence",
+    "contract",
+    "frame",
+    "dedication"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104120_101_0308_39.webp"
+   "psg": "Preschoolers and kindergartners represent one of the fastest-growing markets for after-school tutors. Parents think that if their kids learn to read before first grade, it will ultimately help them get into college and get good jobs. 36 moms and dads are no longer satisfied with traditional nursery school which focuses on learning through play. And of course, after years of Baby Einstein marketing, some parents have become 37 that the more math and reading skills their children master, the better. One mom began sending her daughter to after-school tutoring shortly before the child’s third birthday. To the mom’s 38 , after only a few weeks, the child was found not only counting the 14 dots on her homework work sheet but also writing the number 14 beside them. Because of such a quick effect, after-school tutoring services geared toward small children are popping up everywhere. This phenomenon may be intensified by a study published recently. Researchers who examined long-term data on 36,000 preschoolers found that the best 39 of success in later school years was in entering kindergarten with elementary math and reading skills, although experts did caution that these findings should not be taken as 40 of academic drills for preschoolers. According to the research, the kinds of skills that matter in affecting later learning are such basics as the knowledge of letters and the order of numbers. These are things parents can pretty easily convey to their children at home. There is really no need to expect too much too soon and hurt the child’s ability to become lifelong learners."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "an endorsement",
+    "an illusion",
+    "an expression",
+    "an enjoyment"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104120_101_0308_40.webp"
+   "psg": "Preschoolers and kindergartners represent one of the fastest-growing markets for after-school tutors. Parents think that if their kids learn to read before first grade, it will ultimately help them get into college and get good jobs. 36 moms and dads are no longer satisfied with traditional nursery school which focuses on learning through play. And of course, after years of Baby Einstein marketing, some parents have become 37 that the more math and reading skills their children master, the better. One mom began sending her daughter to after-school tutoring shortly before the child’s third birthday. To the mom’s 38 , after only a few weeks, the child was found not only counting the 14 dots on her homework work sheet but also writing the number 14 beside them. Because of such a quick effect, after-school tutoring services geared toward small children are popping up everywhere. This phenomenon may be intensified by a study published recently. Researchers who examined long-term data on 36,000 preschoolers found that the best 39 of success in later school years was in entering kindergarten with elementary math and reading skills, although experts did caution that these findings should not be taken as 40 of academic drills for preschoolers. According to the research, the kinds of skills that matter in affecting later learning are such basics as the knowledge of letters and the order of numbers. These are things parents can pretty easily convey to their children at home. There is really no need to expect too much too soon and hurt the child’s ability to become lifelong learners."
   },
   {
    "n": 41,

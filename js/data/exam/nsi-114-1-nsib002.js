@@ -566,7 +566,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsib002'] = {
     "excessive",
     "desperate",
     "graceful",
-    "mechanic請依下文回答第 41 題至第 45 題"
+    "mechanic"
    ],
    "a": 1,
    "exp": "✅ (B) 「a desperate need for」指對某事有極迫切的需求。全句表示迫切需要更多研究，以了解癌症的成因並尋找治療方法。\n❌ (A) 「excessive」意為過度的，會變成批評研究需求超出合理程度。\n❌ (C) 「graceful」意為優雅的，多形容姿態或動作。\n❌ (D) 「mechanic」通常是指機械修理工的名詞，無法表達需求迫切。\n📚 出處：英語搭配詞「a desperate need for」"
@@ -575,156 +575,146 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsib002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "also",
+    "never",
+    "rarely",
+    "much"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/114060_951_0205_41.webp"
+   "psg": "Sandy has always been quiet and sensitive. Her feelings are very easily hurt. She is 41 quick to doubt herself. She takes life seriously: when 42 laugh, she only smiles. She can’t remember ever really having 43 . For Sandy, life is something to be endured. Last week she read a newspaper article about someone who was being 44 for depression, and now she wonders if she might have a similar problem. Sandy thinks to herself, “I’ve never really been happy. Could I be depressed? Others who suffer from depression don’t seem so different 45 me.”"
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "another",
+    "others",
+    "ones",
+    "the other"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/114060_951_0205_42.webp"
+   "psg": "Sandy has always been quiet and sensitive. Her feelings are very easily hurt. She is 41 quick to doubt herself. She takes life seriously: when 42 laugh, she only smiles. She can’t remember ever really having 43 . For Sandy, life is something to be endured. Last week she read a newspaper article about someone who was being 44 for depression, and now she wonders if she might have a similar problem. Sandy thinks to herself, “I’ve never really been happy. Could I be depressed? Others who suffer from depression don’t seem so different 45 me.”"
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "face",
+    "fun",
+    "failure",
+    "figure"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/114060_951_0205_43.webp"
+   "psg": "Sandy has always been quiet and sensitive. Her feelings are very easily hurt. She is 41 quick to doubt herself. She takes life seriously: when 42 laugh, she only smiles. She can’t remember ever really having 43 . For Sandy, life is something to be endured. Last week she read a newspaper article about someone who was being 44 for depression, and now she wonders if she might have a similar problem. Sandy thinks to herself, “I’ve never really been happy. Could I be depressed? Others who suffer from depression don’t seem so different 45 me.”"
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "entertained",
+    "developed",
+    "treated",
+    "granted"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/114060_951_0205_44.webp"
+   "psg": "Sandy has always been quiet and sensitive. Her feelings are very easily hurt. She is 41 quick to doubt herself. She takes life seriously: when 42 laugh, she only smiles. She can’t remember ever really having 43 . For Sandy, life is something to be endured. Last week she read a newspaper article about someone who was being 44 for depression, and now she wonders if she might have a similar problem. Sandy thinks to herself, “I’ve never really been happy. Could I be depressed? Others who suffer from depression don’t seem so different 45 me.”"
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "as",
+    "except",
+    "from",
+    "like"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/114060_951_0205_45.webp"
+   "psg": "Sandy has always been quiet and sensitive. Her feelings are very easily hurt. She is 41 quick to doubt herself. She takes life seriously: when 42 laugh, she only smiles. She can’t remember ever really having 43 . For Sandy, life is something to be endured. Last week she read a newspaper article about someone who was being 44 for depression, and now she wonders if she might have a similar problem. Sandy thinks to herself, “I’ve never really been happy. Could I be depressed? Others who suffer from depression don’t seem so different 45 me.”"
   },
   {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "One",
+    "Each",
+    "Another",
+    "The other"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/114060_951_0205_46.webp",
-   "exp": "✅ (C) 開頭說書中有好幾篇文章，先介紹其中一篇，再用「Another passage」引出另外一篇，接續說明它的主題。\n❌ (A) 「One」可用來首次引出一篇，此處接在已介紹的一篇之後，缺少「另外」的語意。\n❌ (B) 「Each」指每一篇，會變成所有文章都討論同一主題。\n❌ (D) 「The other」指特定的另一篇，本文未將文章限定為兩篇。\n📚 出處：英語限定詞「one」與「another」的篇章銜接"
+   "exp": "✅ (C) 開頭說書中有好幾篇文章，先介紹其中一篇，再用「Another passage」引出另外一篇，接續說明它的主題。\n❌ (A) 「One」可用來首次引出一篇，此處接在已介紹的一篇之後，缺少「另外」的語意。\n❌ (B) 「Each」指每一篇，會變成所有文章都討論同一主題。\n❌ (D) 「The other」指特定的另一篇，本文未將文章限定為兩篇。\n📚 出處：英語限定詞「one」與「another」的篇章銜接",
+   "psg": "This book included several readings about language and communication. One discussion was about the different communication systems among animals. 46 passage discussed the methods some scientists are using to teach human language to animals. We know, of course, that human language itself 47 many forms. 48 language is not the same as spoken language. Some communication systems 49 the Morse Code or American Sign Languages use audible signals or hand gestures to communicate. There are hundreds of different languages used in different areas of the world. And now, 50 Deborah Tannen, there seem to be important differences between the languages of men and women."
   },
   {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "speaks",
+    "takes",
+    "causes",
+    "finishes"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/114060_951_0205_47.webp",
-   "exp": "✅ (B) 「take many forms」意為呈現多種形式。主詞「human language」是單數，因此用「takes」，並銜接下文的書面語與口語。\n❌ (A) 「speaks」意為說話，不能搭配「many forms」表示呈現多種形式。\n❌ (C) 「causes」表示造成，與此處描述語言本身的形式不合。\n❌ (D) 「finishes」意為完成或結束，無法表達語言形式多樣。\n📚 出處：英語動詞搭配「take many forms」"
+   "exp": "✅ (B) 「take many forms」意為呈現多種形式。主詞「human language」是單數，因此用「takes」，並銜接下文的書面語與口語。\n❌ (A) 「speaks」意為說話，不能搭配「many forms」表示呈現多種形式。\n❌ (C) 「causes」表示造成，與此處描述語言本身的形式不合。\n❌ (D) 「finishes」意為完成或結束，無法表達語言形式多樣。\n📚 出處：英語動詞搭配「take many forms」",
+   "psg": "This book included several readings about language and communication. One discussion was about the different communication systems among animals. 46 passage discussed the methods some scientists are using to teach human language to animals. We know, of course, that human language itself 47 many forms. 48 language is not the same as spoken language. Some communication systems 49 the Morse Code or American Sign Languages use audible signals or hand gestures to communicate. There are hundreds of different languages used in different areas of the world. And now, 50 Deborah Tannen, there seem to be important differences between the languages of men and women."
   },
   {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 48 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Second",
+    "Native",
+    "Foreign",
+    "Written"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/114060_951_0205_48.webp",
-   "exp": "✅ (D) 「written language」是書面語，與後面的「spoken language」（口語）分別透過文字、聲音表達，正好說明語言有不同形式。\n❌ (A) 「second language」是第二語言，也可以用口語表達。\n❌ (B) 「native language」是母語，說明習得背景，沒有指出表達方式。\n❌ (C) 「foreign language」是外語，同樣有書面與口語形式。\n📚 出處：英語詞義對照「written language」與「spoken language」"
+   "exp": "✅ (D) 「written language」是書面語，與後面的「spoken language」（口語）分別透過文字、聲音表達，正好說明語言有不同形式。\n❌ (A) 「second language」是第二語言，也可以用口語表達。\n❌ (B) 「native language」是母語，說明習得背景，沒有指出表達方式。\n❌ (C) 「foreign language」是外語，同樣有書面與口語形式。\n📚 出處：英語詞義對照「written language」與「spoken language」",
+   "psg": "This book included several readings about language and communication. One discussion was about the different communication systems among animals. 46 passage discussed the methods some scientists are using to teach human language to animals. We know, of course, that human language itself 47 many forms. 48 language is not the same as spoken language. Some communication systems 49 the Morse Code or American Sign Languages use audible signals or hand gestures to communicate. There are hundreds of different languages used in different areas of the world. And now, 50 Deborah Tannen, there seem to be important differences between the languages of men and women."
   },
   {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "at first",
+    "such as",
+    "in contrast",
+    "by definition"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/114060_951_0205_49.webp",
-   "exp": "✅ (B) 「such as」意為例如。前面是「溝通系統」這個類別，後面的摩斯電碼與美國手語是兩個實例。\n❌ (A) 「at first」意為起初，用於交代時間順序。\n❌ (C) 「in contrast」意為相較之下，用於指出差異，此處只在列舉例子。\n❌ (D) 「by definition」意為依定義而言，後面的兩個例子並非溝通系統的定義。\n📚 出處：英語舉例片語「such as」"
+   "exp": "✅ (B) 「such as」意為例如。前面是「溝通系統」這個類別，後面的摩斯電碼與美國手語是兩個實例。\n❌ (A) 「at first」意為起初，用於交代時間順序。\n❌ (C) 「in contrast」意為相較之下，用於指出差異，此處只在列舉例子。\n❌ (D) 「by definition」意為依定義而言，後面的兩個例子並非溝通系統的定義。\n📚 出處：英語舉例片語「such as」",
+   "psg": "This book included several readings about language and communication. One discussion was about the different communication systems among animals. 46 passage discussed the methods some scientists are using to teach human language to animals. We know, of course, that human language itself 47 many forms. 48 language is not the same as spoken language. Some communication systems 49 the Morse Code or American Sign Languages use audible signals or hand gestures to communicate. There are hundreds of different languages used in different areas of the world. And now, 50 Deborah Tannen, there seem to be important differences between the languages of men and women."
   },
   {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 50 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "owing to",
+    "opposite to",
+    "belonging to",
+    "according to"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/114060_951_0205_50.webp",
-   "exp": "✅ (D) 「according to」接人名表示「根據某人的說法」。作者藉此交代，關於男女用語差異的觀點來自黛博拉・坦嫩。\n❌ (A) 「owing to」意為由於，會將研究者誤當成造成語言差異的原因。\n❌ (B) 「opposite to」表示位置相對或性質相反，不能用來引述觀點。\n❌ (C) 「belonging to」意為屬於，表達歸屬關係，不能標示說法來源。\n📚 出處：英語引述觀點的介系詞片語「according to」"
+   "exp": "✅ (D) 「according to」接人名表示「根據某人的說法」。作者藉此交代，關於男女用語差異的觀點來自黛博拉・坦嫩。\n❌ (A) 「owing to」意為由於，會將研究者誤當成造成語言差異的原因。\n❌ (B) 「opposite to」表示位置相對或性質相反，不能用來引述觀點。\n❌ (C) 「belonging to」意為屬於，表達歸屬關係，不能標示說法來源。\n📚 出處：英語引述觀點的介系詞片語「according to」",
+   "psg": "This book included several readings about language and communication. One discussion was about the different communication systems among animals. 46 passage discussed the methods some scientists are using to teach human language to animals. We know, of course, that human language itself 47 many forms. 48 language is not the same as spoken language. Some communication systems 49 the Morse Code or American Sign Languages use audible signals or hand gestures to communicate. There are hundreds of different languages used in different areas of the world. And now, 50 Deborah Tannen, there seem to be important differences between the languages of men and women."
   }
  ]
 };

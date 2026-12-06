@@ -528,7 +528,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raia002'] = {
     "deriding",
     "laundering",
     "lobbying",
-    "modifying請依下文回答第 38 題至第 40 題If you want to actively keep the marriage happy, how do you do that? Don't fix the bad, but 38 the good. Research"
+    "modifying"
    ],
    "a": 2,
    "exp": "✅ (C) 「lobby 人或機構 to do something」意為遊說對方採取行動。石油公司花了數百萬歐元遊說國會通過法案。\n❌ (A) 「deriding」是嘲弄，無法表達爭取國會支持法案的意思。\n❌ (B) 「laundering」可指洗錢，這時受詞應是資金，題中的受詞是國會。\n❌ (D) 「modifying」是修改。若指修改法案，受詞應是法案本身。\n📚 出處：英語動詞搭配「lobby someone to do something」"
@@ -537,127 +537,119 @@ window.APP_EXAM_PAPERS['rai-104-1-raia002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "decline",
+    "delete",
+    "increase",
+    "ignite"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104070_131_0202_38.webp",
-   "exp": "✅ (C) 「the good」指婚姻中美好的部分。「increase the good」就是讓美好的事更多，呼應維持婚姻幸福的目標。\n❌ (A) 「decline」作及物動詞時指婉拒，放在此處會變成拒絕美好的事物。\n❌ (B) 「delete」指刪除，會使美好的部分變少，與文意相反。\n❌ (D) 「ignite」指點燃，可引申為激起熱情，與此處的「the good」搭配不自然。\n📚 出處：英語克漏字判讀「上下文對比與動詞搭配」"
+   "exp": "✅ (C) 「the good」指婚姻中美好的部分。「increase the good」就是讓美好的事更多，呼應維持婚姻幸福的目標。\n❌ (A) 「decline」作及物動詞時指婉拒，放在此處會變成拒絕美好的事物。\n❌ (B) 「delete」指刪除，會使美好的部分變少，與文意相反。\n❌ (D) 「ignite」指點燃，可引申為激起熱情，與此處的「the good」搭配不自然。\n📚 出處：英語克漏字判讀「上下文對比與動詞搭配」",
+   "psg": "If you want to actively keep the marriage happy, how do you do that? Don't fix the bad, but 38 the good. Research indicates that when people 39 their relationship improvement attempts on changing the partner, individuals reported more negative improvement strategies, lower improvement success, and, in turn, more negative relationship evaluations. Results suggest that targeting the partner may do more 40 than good despite that relationship evaluations pivot on whether the partner produces change."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "focused",
+    "foresaw",
+    "flirted",
+    "filtered"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104070_131_0202_39.webp"
+   "psg": "If you want to actively keep the marriage happy, how do you do that? Don't fix the bad, but 38 the good. Research indicates that when people 39 their relationship improvement attempts on changing the partner, individuals reported more negative improvement strategies, lower improvement success, and, in turn, more negative relationship evaluations. Results suggest that targeting the partner may do more 40 than good despite that relationship evaluations pivot on whether the partner produces change."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "essence",
+    "rattle",
+    "components",
+    "harm"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/104070_131_0202_40.webp"
+   "psg": "If you want to actively keep the marriage happy, how do you do that? Don't fix the bad, but 38 the good. Research indicates that when people 39 their relationship improvement attempts on changing the partner, individuals reported more negative improvement strategies, lower improvement success, and, in turn, more negative relationship evaluations. Results suggest that targeting the partner may do more 40 than good despite that relationship evaluations pivot on whether the partner produces change."
   },
   {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "In contrast",
+    "In other words",
+    "In detail",
+    "In doubt"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104070_131_0202_41.webp",
-   "exp": "✅ (B) 「In other words」意為「換句話說」。後句說二十多歲的人仍像青少年，正好用白話解釋前句的「青春期延長」。\n❌ (A) 「In contrast」表示對比，但前後兩句表達相同觀點。\n❌ (C) 「In detail」指詳細地說明，後句只換個說法，沒有補充細節。\n❌ (D) 「In doubt」表示尚有疑問，後句並未質疑前句的說法。\n📚 出處：英語篇章銜接「用轉承語重述前意」"
+   "exp": "✅ (B) 「In other words」意為「換句話說」。後句說二十多歲的人仍像青少年，正好用白話解釋前句的「青春期延長」。\n❌ (A) 「In contrast」表示對比，但前後兩句表達相同觀點。\n❌ (C) 「In detail」指詳細地說明，後句只換個說法，沒有補充細節。\n❌ (D) 「In doubt」表示尚有疑問，後句並未質疑前句的說法。\n📚 出處：英語篇章銜接「用轉承語重述前意」",
+   "psg": "Journalists and researchers have been looking for new ways to describe the changes in the lives of the millennial generation. Some say today’s 20-somethings are living an “extended adolescence.” 41, they are still like teenagers. Others say they are having a “delayed adulthood.” The term “boomerang kids” is popular. That means young people leave their parents’ house 42 , like a boomerang thrown through the air, later return. Research psychologist Jeffrey Arnett says these terms can suggest that many Americans 43 20-somethings. He says, “There’s a tendency at least in the United States for people to look at this negatively and to deplore it and say what’s wrong with them that they won’t grow up?” He calls the 20s a “special decade of life.” He says Americans should consider the positive aspects. For example, 20-somethings usually have a series of school and work experiences. They may have several serious romantic relationships. Or they might try living in different cities or even different countries. “It’s the freest time of your life. It’s the one time of your life 44 you can get up and go basically anywhere you want and travel and experience new things, do a service project in some remote part of the world, or just experience the freedom of being 45 in your 20s.” He calls this a time of “emerging adulthood.” In other words, 20-somethings are more mature than adolescents but not quite full adults. He says because emerging adults try so many things, they will ultimately make better choices about work, love and home."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "as to",
+    "or",
+    "but",
+    "so that"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104070_131_0202_42.webp",
-   "exp": "✅ (C) 「but」連接「leave」與「later return」兩個動作。年輕人離開父母家，後來卻像迴力鏢般回來，語意形成轉折。\n❌ (A) 「as to」意為「關於」，無法連接離家與返家兩個動作。\n❌ (B) 「or」表示二選一，文中兩個動作先後都發生了。\n❌ (D) 「so that」常表示目的；年輕人離家並非為了日後返家。\n📚 出處：英語文法「對等連接詞與並列動詞」"
+   "exp": "✅ (C) 「but」連接「leave」與「later return」兩個動作。年輕人離開父母家，後來卻像迴力鏢般回來，語意形成轉折。\n❌ (A) 「as to」意為「關於」，無法連接離家與返家兩個動作。\n❌ (B) 「or」表示二選一，文中兩個動作先後都發生了。\n❌ (D) 「so that」常表示目的；年輕人離家並非為了日後返家。\n📚 出處：英語文法「對等連接詞與並列動詞」",
+   "psg": "Journalists and researchers have been looking for new ways to describe the changes in the lives of the millennial generation. Some say today’s 20-somethings are living an “extended adolescence.” 41, they are still like teenagers. Others say they are having a “delayed adulthood.” The term “boomerang kids” is popular. That means young people leave their parents’ house 42 , like a boomerang thrown through the air, later return. Research psychologist Jeffrey Arnett says these terms can suggest that many Americans 43 20-somethings. He says, “There’s a tendency at least in the United States for people to look at this negatively and to deplore it and say what’s wrong with them that they won’t grow up?” He calls the 20s a “special decade of life.” He says Americans should consider the positive aspects. For example, 20-somethings usually have a series of school and work experiences. They may have several serious romantic relationships. Or they might try living in different cities or even different countries. “It’s the freest time of your life. It’s the one time of your life 44 you can get up and go basically anywhere you want and travel and experience new things, do a service project in some remote part of the world, or just experience the freedom of being 45 in your 20s.” He calls this a time of “emerging adulthood.” In other words, 20-somethings are more mature than adolescents but not quite full adults. He says because emerging adults try so many things, they will ultimately make better choices about work, love and home."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "are consistent with",
+    "have modified with",
+    "have satisfied with",
+    "are frustrated with"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/104070_131_0202_43.webp",
-   "exp": "✅ (D) 「are frustrated with」表示「對……感到失望或不耐」。下文有人抱怨年輕人怎麼還不長大，正流露出這種不滿。\n❌ (A) 「are consistent with」表示「與……一致」，無法表達抱怨的態度。\n❌ (B) 「have modified」表示已修改某事物，「with」後接年輕人無法表達對他們的評價。\n❌ (C) 表示「對……滿意」應用「are satisfied with」，而且滿意也與下文語氣相反。\n📚 出處：英語形容詞搭配「be frustrated with」與上下文語氣判讀"
+   "exp": "✅ (D) 「are frustrated with」表示「對……感到失望或不耐」。下文有人抱怨年輕人怎麼還不長大，正流露出這種不滿。\n❌ (A) 「are consistent with」表示「與……一致」，無法表達抱怨的態度。\n❌ (B) 「have modified」表示已修改某事物，「with」後接年輕人無法表達對他們的評價。\n❌ (C) 表示「對……滿意」應用「are satisfied with」，而且滿意也與下文語氣相反。\n📚 出處：英語形容詞搭配「be frustrated with」與上下文語氣判讀",
+   "psg": "Journalists and researchers have been looking for new ways to describe the changes in the lives of the millennial generation. Some say today’s 20-somethings are living an “extended adolescence.” 41, they are still like teenagers. Others say they are having a “delayed adulthood.” The term “boomerang kids” is popular. That means young people leave their parents’ house 42 , like a boomerang thrown through the air, later return. Research psychologist Jeffrey Arnett says these terms can suggest that many Americans 43 20-somethings. He says, “There’s a tendency at least in the United States for people to look at this negatively and to deplore it and say what’s wrong with them that they won’t grow up?” He calls the 20s a “special decade of life.” He says Americans should consider the positive aspects. For example, 20-somethings usually have a series of school and work experiences. They may have several serious romantic relationships. Or they might try living in different cities or even different countries. “It’s the freest time of your life. It’s the one time of your life 44 you can get up and go basically anywhere you want and travel and experience new things, do a service project in some remote part of the world, or just experience the freedom of being 45 in your 20s.” He calls this a time of “emerging adulthood.” In other words, 20-somethings are more mature than adolescents but not quite full adults. He says because emerging adults try so many things, they will ultimately make better choices about work, love and home."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "when",
+    "which",
+    "what",
+    "how"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104070_131_0202_44.webp",
-   "exp": "✅ (A) 先行詞「the one time of your life」指人生中的一段時期。後面的子句主詞、動詞齊全，用關係副詞「when」表示「在那段時間」。\n❌ (B) 「which」單獨使用時須在關係子句中充當主詞或受詞，此處缺的是時間副詞。\n❌ (C) 「what」本身已包含先行詞的意思，不能再接在「time」後修飾它。\n❌ (D) 「how」表示方式，與此處要說明的時間不符。\n📚 出處：英語文法「關係副詞 when 與時間先行詞」"
+   "exp": "✅ (A) 先行詞「the one time of your life」指人生中的一段時期。後面的子句主詞、動詞齊全，用關係副詞「when」表示「在那段時間」。\n❌ (B) 「which」單獨使用時須在關係子句中充當主詞或受詞，此處缺的是時間副詞。\n❌ (C) 「what」本身已包含先行詞的意思，不能再接在「time」後修飾它。\n❌ (D) 「how」表示方式，與此處要說明的時間不符。\n📚 出處：英語文法「關係副詞 when 與時間先行詞」",
+   "psg": "Journalists and researchers have been looking for new ways to describe the changes in the lives of the millennial generation. Some say today’s 20-somethings are living an “extended adolescence.” 41, they are still like teenagers. Others say they are having a “delayed adulthood.” The term “boomerang kids” is popular. That means young people leave their parents’ house 42 , like a boomerang thrown through the air, later return. Research psychologist Jeffrey Arnett says these terms can suggest that many Americans 43 20-somethings. He says, “There’s a tendency at least in the United States for people to look at this negatively and to deplore it and say what’s wrong with them that they won’t grow up?” He calls the 20s a “special decade of life.” He says Americans should consider the positive aspects. For example, 20-somethings usually have a series of school and work experiences. They may have several serious romantic relationships. Or they might try living in different cities or even different countries. “It’s the freest time of your life. It’s the one time of your life 44 you can get up and go basically anywhere you want and travel and experience new things, do a service project in some remote part of the world, or just experience the freedom of being 45 in your 20s.” He calls this a time of “emerging adulthood.” In other words, 20-somethings are more mature than adolescents but not quite full adults. He says because emerging adults try so many things, they will ultimately make better choices about work, love and home."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "up hill",
+    "on your own",
+    "off and on",
+    "one at a time"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104070_131_0202_45.webp",
-   "exp": "✅ (B) 「on your own」指獨立自主。前文說二十多歲的人可以自己決定去哪裡、體驗什麼，因此這裡指享受獨立生活的自由。\n❌ (A) 「up hill」表示往坡上走，與自主安排生活無關。\n❌ (C) 「off and on」意為斷斷續續，描述事情發生的頻率。\n❌ (D) 「one at a time」意為一次一個，描述逐一進行的方式。\n📚 出處：英語慣用語「on your own」"
+   "exp": "✅ (B) 「on your own」指獨立自主。前文說二十多歲的人可以自己決定去哪裡、體驗什麼，因此這裡指享受獨立生活的自由。\n❌ (A) 「up hill」表示往坡上走，與自主安排生活無關。\n❌ (C) 「off and on」意為斷斷續續，描述事情發生的頻率。\n❌ (D) 「one at a time」意為一次一個，描述逐一進行的方式。\n📚 出處：英語慣用語「on your own」",
+   "psg": "Journalists and researchers have been looking for new ways to describe the changes in the lives of the millennial generation. Some say today’s 20-somethings are living an “extended adolescence.” 41, they are still like teenagers. Others say they are having a “delayed adulthood.” The term “boomerang kids” is popular. That means young people leave their parents’ house 42 , like a boomerang thrown through the air, later return. Research psychologist Jeffrey Arnett says these terms can suggest that many Americans 43 20-somethings. He says, “There’s a tendency at least in the United States for people to look at this negatively and to deplore it and say what’s wrong with them that they won’t grow up?” He calls the 20s a “special decade of life.” He says Americans should consider the positive aspects. For example, 20-somethings usually have a series of school and work experiences. They may have several serious romantic relationships. Or they might try living in different cities or even different countries. “It’s the freest time of your life. It’s the one time of your life 44 you can get up and go basically anywhere you want and travel and experience new things, do a service project in some remote part of the world, or just experience the freedom of being 45 in your 20s.” He calls this a time of “emerging adulthood.” In other words, 20-somethings are more mature than adolescents but not quite full adults. He says because emerging adults try so many things, they will ultimately make better choices about work, love and home."
   },
   {
    "n": 46,
@@ -671,7 +663,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raia002'] = {
     "Sophomores lose their passions as the first-year novelty and excitement disappear."
    ],
    "a": 1,
-   "exp": "✅ (B) 本文第一段說明大二學生面臨熱情消退與方向迷失之「大二低潮（sophomore slump）」，第二段闡述 Career-scape 整合學習計畫如何協助學生克服此低潮並規劃生涯，故 (B) 最符合全文主旨。\n❌ (A) 僅提及第一段中大二學生可能怠惰或休學之困境現象，未涵蓋第二段解決方案。\n❌ (C) 僅為 Career-scape 方案內容的一環，未能涵蓋全文克服大二低潮之核心主旨。\n❌ (D) 僅為第一段提及的新鮮感消失等成因細節，非全文之核心總結。\n📚 出處：英文閱讀測驗主旨題（Main Idea）；文章問題－解決方案結構分析"
+   "exp": "✅ (B) 本文第一段說明大二學生面臨熱情消退與方向迷失之「大二低潮（sophomore slump）」，第二段闡述 Career-scape 整合學習計畫如何協助學生克服此低潮並規劃生涯，故 (B) 最符合全文主旨。\n❌ (A) 僅提及第一段中大二學生可能怠惰或休學之困境現象，未涵蓋第二段解決方案。\n❌ (C) 僅為 Career-scape 方案內容的一環，未能涵蓋全文克服大二低潮之核心主旨。\n❌ (D) 僅為第一段提及的新鮮感消失等成因細節，非全文之核心總結。\n📚 出處：英文閱讀測驗主旨題（Main Idea）；文章問題－解決方案結構分析",
+   "psg": "For more than 50 years, those in higher education have recognized the “sophomore slump.” After the first year filled with novelty and excitement, sophomores often struggle to find their passions and set their goals, which leaves them with a sense of inertia and disorganization. They realize there are discrepancies between their expectations and the realities of college which lead to feelings of uncertainty about their futures. Consequently, sophomores may become disengaged and may even drop out. Moreover, without the aid of an intentional process to work through this confusion, sophomores are left to choose majors of careers they know little about. Career-scape (C-scape) is one university’s unique sophomore year integrated learning experience, designed to help students to plan their careers. It takes students through a comprehensive process of discovering and integrating their personal and professional landscapes, using their personal compass to define their direction, and personally mapping the steps to get there. This program is unique because it builds on Fink’s seminal framework on integrated design of significant learning experiences. The aim of C-scape is to actively engage sophomores in the process of taking responsibility for their own learning and their future personal and professional success."
   },
   {
    "n": 47,
@@ -685,7 +678,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raia002'] = {
     "It is a bump a sophomore encounters after mountain climbing."
    ],
    "a": 2,
-   "exp": "✅ (C) 依第一段所述，大二生在大一的新奇與興奮感消退後，常感到迷惘怠惰（a sense of inertia），故「sophomore slump」意指大一興奮感減退後所產生的消極停滯狀態。\n❌ (A) 文中未指大一學業失敗被當（fails the first year），非因成績不及格引起。\n❌ (B) 誤取 slump 與 uphill drive 之字面開車爬坡意義，偏離文章心理學涵義。\n❌ (D) 誤將比喻字眼與登山遭遇障礙（mountain climbing）做字面連結，脫離文意。\n📚 出處：英文閱讀測驗詞意推論題；第一段 sophomore slump 語境分析"
+   "exp": "✅ (C) 依第一段所述，大二生在大一的新奇與興奮感消退後，常感到迷惘怠惰（a sense of inertia），故「sophomore slump」意指大一興奮感減退後所產生的消極停滯狀態。\n❌ (A) 文中未指大一學業失敗被當（fails the first year），非因成績不及格引起。\n❌ (B) 誤取 slump 與 uphill drive 之字面開車爬坡意義，偏離文章心理學涵義。\n❌ (D) 誤將比喻字眼與登山遭遇障礙（mountain climbing）做字面連結，脫離文意。\n📚 出處：英文閱讀測驗詞意推論題；第一段 sophomore slump 語境分析",
+   "psg": "For more than 50 years, those in higher education have recognized the “sophomore slump.” After the first year filled with novelty and excitement, sophomores often struggle to find their passions and set their goals, which leaves them with a sense of inertia and disorganization. They realize there are discrepancies between their expectations and the realities of college which lead to feelings of uncertainty about their futures. Consequently, sophomores may become disengaged and may even drop out. Moreover, without the aid of an intentional process to work through this confusion, sophomores are left to choose majors of careers they know little about. Career-scape (C-scape) is one university’s unique sophomore year integrated learning experience, designed to help students to plan their careers. It takes students through a comprehensive process of discovering and integrating their personal and professional landscapes, using their personal compass to define their direction, and personally mapping the steps to get there. This program is unique because it builds on Fink’s seminal framework on integrated design of significant learning experiences. The aim of C-scape is to actively engage sophomores in the process of taking responsibility for their own learning and their future personal and professional success."
   },
   {
    "n": 48,
@@ -699,7 +693,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raia002'] = {
     "They see the discrepancies between their expectations and college realities."
    ],
    "a": 0,
-   "exp": "✅ (A) 第一段僅提及學生面臨期望與大學現實之落差（expectations and realities），並未提到「錯過或未察覺目標與職涯之間的差距（miss the discrepancies between goals and careers）」，故 (A) 非文中原因。\n❌ (B) 第一段指出「struggle to find their passions and set their goals」，失去熱情且難以設定目標確為文中原因。\n❌ (C) 第一段提及「After the first year filled with novelty and excitement...」，大一新鮮感消退確為成因之一。\n❌ (D) 第一段指出「realize there are discrepancies between their expectations and the realities of college」，察覺期望與大學現實之差距確為成因。\n📚 出處：英文閱讀測驗細節排除題；第一段因果關係文意比對"
+   "exp": "✅ (A) 第一段僅提及學生面臨期望與大學現實之落差（expectations and realities），並未提到「錯過或未察覺目標與職涯之間的差距（miss the discrepancies between goals and careers）」，故 (A) 非文中原因。\n❌ (B) 第一段指出「struggle to find their passions and set their goals」，失去熱情且難以設定目標確為文中原因。\n❌ (C) 第一段提及「After the first year filled with novelty and excitement...」，大一新鮮感消退確為成因之一。\n❌ (D) 第一段指出「realize there are discrepancies between their expectations and the realities of college」，察覺期望與大學現實之差距確為成因。\n📚 出處：英文閱讀測驗細節排除題；第一段因果關係文意比對",
+   "psg": "For more than 50 years, those in higher education have recognized the “sophomore slump.” After the first year filled with novelty and excitement, sophomores often struggle to find their passions and set their goals, which leaves them with a sense of inertia and disorganization. They realize there are discrepancies between their expectations and the realities of college which lead to feelings of uncertainty about their futures. Consequently, sophomores may become disengaged and may even drop out. Moreover, without the aid of an intentional process to work through this confusion, sophomores are left to choose majors of careers they know little about. Career-scape (C-scape) is one university’s unique sophomore year integrated learning experience, designed to help students to plan their careers. It takes students through a comprehensive process of discovering and integrating their personal and professional landscapes, using their personal compass to define their direction, and personally mapping the steps to get there. This program is unique because it builds on Fink’s seminal framework on integrated design of significant learning experiences. The aim of C-scape is to actively engage sophomores in the process of taking responsibility for their own learning and their future personal and professional success."
   },
   {
    "n": 49,
@@ -713,7 +708,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raia002'] = {
     "It helps sophomores to use a compass to find their direction while traveling."
    ],
    "a": 1,
-   "exp": "✅ (B) 依第二段敘述，C-scape 設計宗旨為「designed to help students to plan their careers」，引導學生整合個人與專業領域、確立方向並規劃生涯藍圖，故 (B) 正確。\n❌ (A) 文中 mapping the steps 係指規劃未來步驟，非指在校園中辨識方向或走動（get around the campus）。\n❌ (C) 計畫旨在自我探索與生涯整合理念，非教導學生拿實體指南針在就業市場找工作。\n❌ (D) compass 為個人生涯導向之隱喻，非指實際旅遊時尋找方向。\n📚 出處：英文閱讀測驗細節理解題；第二段 C-scape 宗旨與隱喻解析"
+   "exp": "✅ (B) 依第二段敘述，C-scape 設計宗旨為「designed to help students to plan their careers」，引導學生整合個人與專業領域、確立方向並規劃生涯藍圖，故 (B) 正確。\n❌ (A) 文中 mapping the steps 係指規劃未來步驟，非指在校園中辨識方向或走動（get around the campus）。\n❌ (C) 計畫旨在自我探索與生涯整合理念，非教導學生拿實體指南針在就業市場找工作。\n❌ (D) compass 為個人生涯導向之隱喻，非指實際旅遊時尋找方向。\n📚 出處：英文閱讀測驗細節理解題；第二段 C-scape 宗旨與隱喻解析",
+   "psg": "For more than 50 years, those in higher education have recognized the “sophomore slump.” After the first year filled with novelty and excitement, sophomores often struggle to find their passions and set their goals, which leaves them with a sense of inertia and disorganization. They realize there are discrepancies between their expectations and the realities of college which lead to feelings of uncertainty about their futures. Consequently, sophomores may become disengaged and may even drop out. Moreover, without the aid of an intentional process to work through this confusion, sophomores are left to choose majors of careers they know little about. Career-scape (C-scape) is one university’s unique sophomore year integrated learning experience, designed to help students to plan their careers. It takes students through a comprehensive process of discovering and integrating their personal and professional landscapes, using their personal compass to define their direction, and personally mapping the steps to get there. This program is unique because it builds on Fink’s seminal framework on integrated design of significant learning experiences. The aim of C-scape is to actively engage sophomores in the process of taking responsibility for their own learning and their future personal and professional success."
   },
   {
    "n": 50,
@@ -727,7 +723,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raia002'] = {
     "It is a program built on the framework of integrated design of significant learning experiences."
    ],
    "a": 2,
-   "exp": "✅ (C) C-scape 協助學生規劃的是「個人與專業發展藍圖（personal and professional landscapes）」，並非拿指南針繪製實體的「校園景觀地圖（campus landscape）」，選項誤將隱喻當成字面事實，故為非。\n❌ (A) 第二段文末明述該計畫旨在使學生「taking responsibility for their own learning」，敘述正確。\n❌ (B) 第二段指出其目標為協助學生整合個人與專業藍圖以獲致成功，敘述正確。\n❌ (D) 第二段指出該計畫建構於「Fink's seminal framework on integrated design of significant learning experiences」，敘述正確。\n📚 出處：英文閱讀測驗細節排除題；第二段事實與隱喻辨析"
+   "exp": "✅ (C) C-scape 協助學生規劃的是「個人與專業發展藍圖（personal and professional landscapes）」，並非拿指南針繪製實體的「校園景觀地圖（campus landscape）」，選項誤將隱喻當成字面事實，故為非。\n❌ (A) 第二段文末明述該計畫旨在使學生「taking responsibility for their own learning」，敘述正確。\n❌ (B) 第二段指出其目標為協助學生整合個人與專業藍圖以獲致成功，敘述正確。\n❌ (D) 第二段指出該計畫建構於「Fink's seminal framework on integrated design of significant learning experiences」，敘述正確。\n📚 出處：英文閱讀測驗細節排除題；第二段事實與隱喻辨析",
+   "psg": "For more than 50 years, those in higher education have recognized the “sophomore slump.” After the first year filled with novelty and excitement, sophomores often struggle to find their passions and set their goals, which leaves them with a sense of inertia and disorganization. They realize there are discrepancies between their expectations and the realities of college which lead to feelings of uncertainty about their futures. Consequently, sophomores may become disengaged and may even drop out. Moreover, without the aid of an intentional process to work through this confusion, sophomores are left to choose majors of careers they know little about. Career-scape (C-scape) is one university’s unique sophomore year integrated learning experience, designed to help students to plan their careers. It takes students through a comprehensive process of discovering and integrating their personal and professional landscapes, using their personal compass to define their direction, and personally mapping the steps to get there. This program is unique because it builds on Fink’s seminal framework on integrated design of significant learning experiences. The aim of C-scape is to actively engage sophomores in the process of taking responsibility for their own learning and their future personal and professional success."
   }
  ]
 };

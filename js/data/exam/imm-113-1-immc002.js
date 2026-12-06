@@ -640,7 +640,7 @@ window.APP_EXAM_PAPERS['imm-113-1-immc002'] = {
     "slippery",
     "stormy",
     "sticky",
-    "stingy請依下文回答第 46 題至第 50 題In the supermarket, you grab a toothpaste box which has a green leaf symbol and says “eco-friendly.” You go to"
+    "stingy"
    ],
    "a": 0,
    "exp": "✅ (A) 「slippery」指濕滑、容易讓人滑倒。路上的積雪正在融化，地面因而濕滑，符合前後句的因果關係。\n❌ (B) 「stormy」指有暴風雨的，用來形容天氣，無法描述路面的觸感。\n❌ (C) 「sticky」指黏黏的、有黏性的，融雪並不會讓路面產生黏性。\n❌ (D) 「stingy」指吝嗇的，通常形容人不願花錢或與人分享。\n📚 出處：英語詞彙辨析（描述路面狀態的形容詞）"
@@ -649,76 +649,71 @@ window.APP_EXAM_PAPERS['imm-113-1-immc002'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "dismay",
+    "relief",
+    "patriot",
+    "ecstasy"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/113060_402_0204_46.webp"
+   "psg": "In the supermarket, you grab a toothpaste box which has a green leaf symbol and says “eco-friendly.” You go to the checkout. While in line, you look up company reviews on your phone. To your 46 , the reviews say this company has been making untruthful, misleading claims. You’ve just experienced greenwashing, a marketing 47 that uses false information to sell products to consumers who care about the environment. Today, consumers have become more interested in 48 brands. Many companies attempt to benefit the environment and advertise their hard work; 49 , many others make false claims to attract customers to buy their greenwashed products. To avoid greenwashed products, consumers should look for a certificate label and more transparent information. 50 the common greenwashing words, including “green,” “natural,” “eco-friendly,” and “plant-based.” Perhaps the best way to ensure that you are environmentally aware is to reduce the amount you buy and reuse what you have."
   },
   {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "capacity",
+    "occupation",
+    "revenue",
+    "technique"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/113060_402_0204_47.webp"
+   "psg": "In the supermarket, you grab a toothpaste box which has a green leaf symbol and says “eco-friendly.” You go to the checkout. While in line, you look up company reviews on your phone. To your 46 , the reviews say this company has been making untruthful, misleading claims. You’ve just experienced greenwashing, a marketing 47 that uses false information to sell products to consumers who care about the environment. Today, consumers have become more interested in 48 brands. Many companies attempt to benefit the environment and advertise their hard work; 49 , many others make false claims to attract customers to buy their greenwashed products. To avoid greenwashed products, consumers should look for a certificate label and more transparent information. 50 the common greenwashing words, including “green,” “natural,” “eco-friendly,” and “plant-based.” Perhaps the best way to ensure that you are environmentally aware is to reduce the amount you buy and reuse what you have."
   },
   {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 48 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "ubiquitous",
+    "luxurious",
+    "prohibitive",
+    "sustainable"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/113060_402_0204_48.webp"
+   "psg": "In the supermarket, you grab a toothpaste box which has a green leaf symbol and says “eco-friendly.” You go to the checkout. While in line, you look up company reviews on your phone. To your 46 , the reviews say this company has been making untruthful, misleading claims. You’ve just experienced greenwashing, a marketing 47 that uses false information to sell products to consumers who care about the environment. Today, consumers have become more interested in 48 brands. Many companies attempt to benefit the environment and advertise their hard work; 49 , many others make false claims to attract customers to buy their greenwashed products. To avoid greenwashed products, consumers should look for a certificate label and more transparent information. 50 the common greenwashing words, including “green,” “natural,” “eco-friendly,” and “plant-based.” Perhaps the best way to ensure that you are environmentally aware is to reduce the amount you buy and reuse what you have."
   },
   {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "as a result",
+    "on the other hand",
+    "for one thing",
+    "in other words"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/113060_402_0204_49.webp"
+   "psg": "In the supermarket, you grab a toothpaste box which has a green leaf symbol and says “eco-friendly.” You go to the checkout. While in line, you look up company reviews on your phone. To your 46 , the reviews say this company has been making untruthful, misleading claims. You’ve just experienced greenwashing, a marketing 47 that uses false information to sell products to consumers who care about the environment. Today, consumers have become more interested in 48 brands. Many companies attempt to benefit the environment and advertise their hard work; 49 , many others make false claims to attract customers to buy their greenwashed products. To avoid greenwashed products, consumers should look for a certificate label and more transparent information. 50 the common greenwashing words, including “green,” “natural,” “eco-friendly,” and “plant-based.” Perhaps the best way to ensure that you are environmentally aware is to reduce the amount you buy and reuse what you have."
   },
   {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 50 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Beware of",
+    "Along with",
+    "Instead of",
+    "Judging from"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/113060_402_0204_50.webp"
+   "psg": "In the supermarket, you grab a toothpaste box which has a green leaf symbol and says “eco-friendly.” You go to the checkout. While in line, you look up company reviews on your phone. To your 46 , the reviews say this company has been making untruthful, misleading claims. You’ve just experienced greenwashing, a marketing 47 that uses false information to sell products to consumers who care about the environment. Today, consumers have become more interested in 48 brands. Many companies attempt to benefit the environment and advertise their hard work; 49 , many others make false claims to attract customers to buy their greenwashed products. To avoid greenwashed products, consumers should look for a certificate label and more transparent information. 50 the common greenwashing words, including “green,” “natural,” “eco-friendly,” and “plant-based.” Perhaps the best way to ensure that you are environmentally aware is to reduce the amount you buy and reuse what you have."
   }
  ]
 };

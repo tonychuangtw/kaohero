@@ -150,7 +150,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c002'] = {
     "impressed",
     "kidnapped",
     "motivated",
-    "permitted請依下文回答第 11 題至第 15 題："
+    "permitted"
    ],
    "a": 1,
    "exp": "✅ (B) kidnapped 是「綁架」；歹徒綁走數名觀光客並索取巨款才肯放人，與 demanded a huge sum of money for releasing them 的邏輯一致。\n❌ (A) impressed 是「使印象深刻」，不會因此索取贖金。\n❌ (C) motivated 是「激勵」，與恐怖分子的行為語意矛盾。\n❌ (D) permitted 是「允許」，與後面的「釋放」重複且不合理。\n📚 出處：英文字彙；kidnap sb and demand ransom 犯罪新聞常見用語。"
@@ -159,81 +159,76 @@ window.APP_EXAM_PAPERS['pol-111-1-c002'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 11 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "for",
+    "lest",
+    "which",
+    "unless"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/111070_401_0203_11.webp",
-   "exp": "✅ (A) 本句為 they can live anywhere ___ the app business can be run without an office，for 在此是對等連接詞，表「因為」，說明可以住在任何地方的理由：app 生意不必有辦公室也能經營。\n❌ (B) lest 表「以免」，後面子句須用 should + 原形動詞，且語意是避免某事發生，與此處不合。\n❌ (C) which 是關係代名詞，但後面子句 the app business can be run 主詞受詞齊全，沒有空缺可填。\n❌ (D) unless 表「除非」，會變成「除非不用辦公室才能住任何地方」，與文意相反。\n📚 出處：英文語法；對等連接詞 for（等同 because）表原因。"
+   "exp": "✅ (A) 本句為 they can live anywhere ___ the app business can be run without an office，for 在此是對等連接詞，表「因為」，說明可以住在任何地方的理由：app 生意不必有辦公室也能經營。\n❌ (B) lest 表「以免」，後面子句須用 should + 原形動詞，且語意是避免某事發生，與此處不合。\n❌ (C) which 是關係代名詞，但後面子句 the app business can be run 主詞受詞齊全，沒有空缺可填。\n❌ (D) unless 表「除非」，會變成「除非不用辦公室才能住任何地方」，與文意相反。\n📚 出處：英文語法；對等連接詞 for（等同 because）表原因。",
+   "psg": "With the widespread use of smart phones and other mobile devices, more and more people are starting to make money from applications, or apps. Such appreneurs include people of all ages and they can live anywhere 11 the app business can be run without an office. To get started, the first step is to sign up as a developer with the platform 12 you are going to create your apps. 13 to popular belief, an appreneur does not have to be a programmer himself or herself. Today, a lot of people use apps to play games, learn languages, track their health, and meet new friends, to name but a few. They enjoy the 14 of instantly getting something they find useful. They are willing to rely on apps to make their lives simpler and more productive. This is exactly why the app market is expected to be 15 even faster in the years to come. Welcome to the age of apps!"
   },
   {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 12 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "what",
+    "which",
+    "where",
+    "how"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/111070_401_0203_12.webp",
-   "exp": "✅ (C) 本句為 sign up as a developer with the platform ___ you are going to create your apps，先行詞 the platform 有「地點」性質，後面子句結構完整，須用關係副詞 where（等於 on which）。\n❌ (A) what 不能有先行詞，無法引導形容詞子句。\n❌ (B) which 當關係代名詞須在子句中當主詞或受詞，此子句無空缺（除非寫成 on which）。\n❌ (D) how 引導的子句表方式，且 how 不可與先行詞連用。\n📚 出處：英文語法；關係副詞 where 等同 on/in which。"
+   "exp": "✅ (C) 本句為 sign up as a developer with the platform ___ you are going to create your apps，先行詞 the platform 有「地點」性質，後面子句結構完整，須用關係副詞 where（等於 on which）。\n❌ (A) what 不能有先行詞，無法引導形容詞子句。\n❌ (B) which 當關係代名詞須在子句中當主詞或受詞，此子句無空缺（除非寫成 on which）。\n❌ (D) how 引導的子句表方式，且 how 不可與先行詞連用。\n📚 出處：英文語法；關係副詞 where 等同 on/in which。",
+   "psg": "With the widespread use of smart phones and other mobile devices, more and more people are starting to make money from applications, or apps. Such appreneurs include people of all ages and they can live anywhere 11 the app business can be run without an office. To get started, the first step is to sign up as a developer with the platform 12 you are going to create your apps. 13 to popular belief, an appreneur does not have to be a programmer himself or herself. Today, a lot of people use apps to play games, learn languages, track their health, and meet new friends, to name but a few. They enjoy the 14 of instantly getting something they find useful. They are willing to rely on apps to make their lives simpler and more productive. This is exactly why the app market is expected to be 15 even faster in the years to come. Welcome to the age of apps!"
   },
   {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 13 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Contrary",
+    "Diligent",
+    "Multiple",
+    "Physical"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/111070_401_0203_13.webp",
-   "exp": "✅ (A) 本句為 ___ to popular belief, an appreneur does not have to be a programmer，contrary to popular belief 是固定片語「與一般認知相反」，正好帶出「app 創業者不必自己會寫程式」的反差。\n❌ (B) Diligent 是「勤奮的」，沒有 diligent to 的用法。\n❌ (C) Multiple 是「多重的」，形容詞要直接修飾名詞，不能接 to 引導的片語。\n❌ (D) Physical 是「身體的、物理的」，語意與句構都不合。\n📚 出處：英文片語；contrary to popular belief。"
+   "exp": "✅ (A) 本句為 ___ to popular belief, an appreneur does not have to be a programmer，contrary to popular belief 是固定片語「與一般認知相反」，正好帶出「app 創業者不必自己會寫程式」的反差。\n❌ (B) Diligent 是「勤奮的」，沒有 diligent to 的用法。\n❌ (C) Multiple 是「多重的」，形容詞要直接修飾名詞，不能接 to 引導的片語。\n❌ (D) Physical 是「身體的、物理的」，語意與句構都不合。\n📚 出處：英文片語；contrary to popular belief。",
+   "psg": "With the widespread use of smart phones and other mobile devices, more and more people are starting to make money from applications, or apps. Such appreneurs include people of all ages and they can live anywhere 11 the app business can be run without an office. To get started, the first step is to sign up as a developer with the platform 12 you are going to create your apps. 13 to popular belief, an appreneur does not have to be a programmer himself or herself. Today, a lot of people use apps to play games, learn languages, track their health, and meet new friends, to name but a few. They enjoy the 14 of instantly getting something they find useful. They are willing to rely on apps to make their lives simpler and more productive. This is exactly why the app market is expected to be 15 even faster in the years to come. Welcome to the age of apps!"
   },
   {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 14 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "annual",
+    "luxury",
+    "outlet",
+    "lottery"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/111070_401_0203_14.webp",
-   "exp": "✅ (B) 本句為 They enjoy the ___ of instantly getting something they find useful，luxury 除了「奢侈品」外也指「難得的享受」，the luxury of + V-ing 即「享有做某事的優渥待遇」，指立刻取得好用 app 的快意。\n❌ (A) annual 是形容詞「每年的」，不能放在 the...of 結構中當名詞。\n❌ (C) outlet 是「出口、暢貨中心」，與立即取得的享受無關。\n❌ (D) lottery 是「樂透彩券」，靠運氣中獎，與下載 app 的即時取得不同。\n📚 出處：英文字彙；the luxury of + V-ing 用法。"
+   "exp": "✅ (B) 本句為 They enjoy the ___ of instantly getting something they find useful，luxury 除了「奢侈品」外也指「難得的享受」，the luxury of + V-ing 即「享有做某事的優渥待遇」，指立刻取得好用 app 的快意。\n❌ (A) annual 是形容詞「每年的」，不能放在 the...of 結構中當名詞。\n❌ (C) outlet 是「出口、暢貨中心」，與立即取得的享受無關。\n❌ (D) lottery 是「樂透彩券」，靠運氣中獎，與下載 app 的即時取得不同。\n📚 出處：英文字彙；the luxury of + V-ing 用法。",
+   "psg": "With the widespread use of smart phones and other mobile devices, more and more people are starting to make money from applications, or apps. Such appreneurs include people of all ages and they can live anywhere 11 the app business can be run without an office. To get started, the first step is to sign up as a developer with the platform 12 you are going to create your apps. 13 to popular belief, an appreneur does not have to be a programmer himself or herself. Today, a lot of people use apps to play games, learn languages, track their health, and meet new friends, to name but a few. They enjoy the 14 of instantly getting something they find useful. They are willing to rely on apps to make their lives simpler and more productive. This is exactly why the app market is expected to be 15 even faster in the years to come. Welcome to the age of apps!"
   },
   {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 15 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "expanding",
+    "declining",
+    "accumulating",
+    "cooperating"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/111070_401_0203_15.webp",
-   "exp": "✅ (A) 本句為 the app market is expected to be ___ even faster in the years to come，expanding 指市場規模持續且更快速擴大，呼應全文看好 app 商機的語氣。\n❌ (B) declining 是「衰退」，與前文人人依賴 app 的正面描述矛盾。\n❌ (C) accumulating 是「累積」，主詞通常是金錢、灰塵等可堆積之物，不用於市場規模。\n❌ (D) cooperating 是「合作」，主詞須為人或組織，市場本身不會互相合作。\n📚 出處：英文字彙；the market expands 市場擴張。"
+   "exp": "✅ (A) 本句為 the app market is expected to be ___ even faster in the years to come，expanding 指市場規模持續且更快速擴大，呼應全文看好 app 商機的語氣。\n❌ (B) declining 是「衰退」，與前文人人依賴 app 的正面描述矛盾。\n❌ (C) accumulating 是「累積」，主詞通常是金錢、灰塵等可堆積之物，不用於市場規模。\n❌ (D) cooperating 是「合作」，主詞須為人或組織，市場本身不會互相合作。\n📚 出處：英文字彙；the market expands 市場擴張。",
+   "psg": "With the widespread use of smart phones and other mobile devices, more and more people are starting to make money from applications, or apps. Such appreneurs include people of all ages and they can live anywhere 11 the app business can be run without an office. To get started, the first step is to sign up as a developer with the platform 12 you are going to create your apps. 13 to popular belief, an appreneur does not have to be a programmer himself or herself. Today, a lot of people use apps to play games, learn languages, track their health, and meet new friends, to name but a few. They enjoy the 14 of instantly getting something they find useful. They are willing to rely on apps to make their lives simpler and more productive. This is exactly why the app market is expected to be 15 even faster in the years to come. Welcome to the age of apps!"
   },
   {
    "n": 16,
@@ -304,7 +299,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c002'] = {
     "Health Begins in Our Daily Lives.",
     "Depression Originates in Our Jobs.",
     "How to Translate Knowledge into Meaningful Action.",
-    "Tackling Diabetes Is Easy.請依下文回答第 21 題至第 25 題："
+    "Tackling Diabetes Is Easy."
    ],
    "psg": "We all think we understand the formula for keeping healthy-- eat right, exercise, don’t smoke, skip dessert. But that picture is vastly incomplete, perhaps fatally so. While our individual health is highly dependent on our daily behaviors, it may be even more strongly influenced by the social and environmental conditions in which we live. Smith, a prestigious doctor, argues that the future of our health, and our healthcare system, depends on growing and supporting a new generation of healthcare practitioners who look upriver at the source of our health problems, rather than simply opting for quick-hit symptomatic relief. These “Upstreamists,” as he calls them, are practitioners on the frontlines of health who see that health (like sickness) is more than a chemical equation that can be balanced with pills and procedures administered within clinic walls. They see, rather, that health begins in our everyday lives, in the places where we live, work, eat and play. Upstreamists — who may be doctors, nurses or other clinicians — know that asthma can start in the air around us, or from the mold in the walls of our homes. They understand that obesity, diabetes and heart disease partly originate in our busy modern schedules, in the unhealthy food choices available in our stores and even in the way our neighborhoods are designed. They believe that depression, anxiety and high blood pressure can arise from chronically stressful conditions at work and home. And, just as important, these caregivers understand how to translate this knowledge into meaningful action.",
    "a": 0,
@@ -314,81 +309,76 @@ window.APP_EXAM_PAPERS['pol-111-1-c002'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 21 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "cover",
+    "issue",
+    "title",
+    "volume"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/111070_401_0203_21.webp",
-   "exp": "✅ (C) 本句為 the ___ of the book was Uncle Tom's Cabin，title 是「書名」，《湯姆叔叔的小屋》正是這本書的書名。\n❌ (A) cover 是「封面」，封面不會等同於一個書名。\n❌ (B) issue 是「議題」或期刊的「期號」，不用來指書名。\n❌ (D) volume 是「冊數、音量」，語意不合。\n📚 出處：英文字彙；the title of the book。"
+   "exp": "✅ (C) 本句為 the ___ of the book was Uncle Tom's Cabin，title 是「書名」，《湯姆叔叔的小屋》正是這本書的書名。\n❌ (A) cover 是「封面」，封面不會等同於一個書名。\n❌ (B) issue 是「議題」或期刊的「期號」，不用來指書名。\n❌ (D) volume 是「冊數、音量」，語意不合。\n📚 出處：英文字彙；the title of the book。",
+   "psg": "In 1853, a very important book against slavery was written by a woman who hated slavery. Her name was Harriet Beecher Stowe, and the 21 of the book was Uncle Tom’s Cabin. The book quickly sold 100,000 copies; 22 helped create a wave of hatred against slavery in the North. When 23 why she wrote it, Stowe stated that she had not written the book. She said, “God wrote it. I merely wrote His 24 .” Uncle Tom’s Cabin 25 the start of the Civil War between the North and the South. In fact, when Abraham Lincoln met Harriet Beecher Stowe, he asked, “Is this the little woman whose book made such a great war?”"
   },
   {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 22 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "who",
+    "he",
+    "which",
+    "it"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/111070_401_0203_22.webp",
-   "exp": "✅ (D) 分號前後各是完整的獨立子句，空格要當後句的主詞，指前面提到的那本書（及其熱賣），故用代名詞 it。\n❌ (A) who 是指人的關係代名詞，書不是人，分號後也不能接關係子句。\n❌ (B) he 指男性，指涉對象錯誤。\n❌ (C) which 引導非限定關係子句時前面應用逗號，不能以分號隔開。\n📚 出處：英文語法；分號連接兩個獨立子句與代名詞指涉。"
+   "exp": "✅ (D) 分號前後各是完整的獨立子句，空格要當後句的主詞，指前面提到的那本書（及其熱賣），故用代名詞 it。\n❌ (A) who 是指人的關係代名詞，書不是人，分號後也不能接關係子句。\n❌ (B) he 指男性，指涉對象錯誤。\n❌ (C) which 引導非限定關係子句時前面應用逗號，不能以分號隔開。\n📚 出處：英文語法；分號連接兩個獨立子句與代名詞指涉。",
+   "psg": "In 1853, a very important book against slavery was written by a woman who hated slavery. Her name was Harriet Beecher Stowe, and the 21 of the book was Uncle Tom’s Cabin. The book quickly sold 100,000 copies; 22 helped create a wave of hatred against slavery in the North. When 23 why she wrote it, Stowe stated that she had not written the book. She said, “God wrote it. I merely wrote His 24 .” Uncle Tom’s Cabin 25 the start of the Civil War between the North and the South. In fact, when Abraham Lincoln met Harriet Beecher Stowe, he asked, “Is this the little woman whose book made such a great war?”"
   },
   {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 23 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "asked",
+    "asking",
+    "having asked",
+    "was asking"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/111070_401_0203_23.webp",
-   "exp": "✅ (A) 本句為 When ___ why she wrote it, Stowe stated...，是分詞構句的省略：When (she was) asked，主詞 Stowe 是被問的一方，故用過去分詞表被動。\n❌ (B) asking 為主動，變成 Stowe 在問別人，與後面她作答的內容不符。\n❌ (C) having asked 是完成主動分詞，同樣表示她發問，語態錯誤。\n❌ (D) was asking 是過去進行式，When 子句省略主詞後不能保留 be 動詞與主動進行式。\n📚 出處：英文語法；when + 過去分詞的被動分詞構句。"
+   "exp": "✅ (A) 本句為 When ___ why she wrote it, Stowe stated...，是分詞構句的省略：When (she was) asked，主詞 Stowe 是被問的一方，故用過去分詞表被動。\n❌ (B) asking 為主動，變成 Stowe 在問別人，與後面她作答的內容不符。\n❌ (C) having asked 是完成主動分詞，同樣表示她發問，語態錯誤。\n❌ (D) was asking 是過去進行式，When 子句省略主詞後不能保留 be 動詞與主動進行式。\n📚 出處：英文語法；when + 過去分詞的被動分詞構句。",
+   "psg": "In 1853, a very important book against slavery was written by a woman who hated slavery. Her name was Harriet Beecher Stowe, and the 21 of the book was Uncle Tom’s Cabin. The book quickly sold 100,000 copies; 22 helped create a wave of hatred against slavery in the North. When 23 why she wrote it, Stowe stated that she had not written the book. She said, “God wrote it. I merely wrote His 24 .” Uncle Tom’s Cabin 25 the start of the Civil War between the North and the South. In fact, when Abraham Lincoln met Harriet Beecher Stowe, he asked, “Is this the little woman whose book made such a great war?”"
   },
   {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 24 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "suppression",
+    "dictation",
+    "qualification",
+    "impersonation"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/111070_401_0203_24.webp",
-   "exp": "✅ (B) dictation 是「口述、聽寫的內容」；Stowe 說這本書是神寫的，她只是寫下神的口述，藉此表明自己僅是代筆記錄者。\n❌ (A) suppression 是「壓制、抑制」，與書寫行為無關。\n❌ (C) qualification 是「資格、條件」，不能被人寫下來。\n❌ (D) impersonation 是「冒充、模仿他人」，語意不合。\n📚 出處：英文字彙；write down someone's dictation。"
+   "exp": "✅ (B) dictation 是「口述、聽寫的內容」；Stowe 說這本書是神寫的，她只是寫下神的口述，藉此表明自己僅是代筆記錄者。\n❌ (A) suppression 是「壓制、抑制」，與書寫行為無關。\n❌ (C) qualification 是「資格、條件」，不能被人寫下來。\n❌ (D) impersonation 是「冒充、模仿他人」，語意不合。\n📚 出處：英文字彙；write down someone's dictation。",
+   "psg": "In 1853, a very important book against slavery was written by a woman who hated slavery. Her name was Harriet Beecher Stowe, and the 21 of the book was Uncle Tom’s Cabin. The book quickly sold 100,000 copies; 22 helped create a wave of hatred against slavery in the North. When 23 why she wrote it, Stowe stated that she had not written the book. She said, “God wrote it. I merely wrote His 24 .” Uncle Tom’s Cabin 25 the start of the Civil War between the North and the South. In fact, when Abraham Lincoln met Harriet Beecher Stowe, he asked, “Is this the little woman whose book made such a great war?”"
   },
   {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 25 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "discouraged",
+    "forbade",
+    "cancelled out",
+    "contributed to"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/111070_401_0203_25.webp",
-   "exp": "✅ (D) contributed to 意為「促成、助長」；下文林肯問她是不是那位「寫書引發大戰的小婦人」，可知該書促成了南北戰爭爆發。\n❌ (A) discouraged 是「阻止、使氣餒」，與林肯的話語意相反。\n❌ (B) forbade 是「禁止」，一本書無法禁止戰爭發生。\n❌ (C) cancelled out 是「抵銷」，用於兩股力量互相消除，語意不合。\n📚 出處：英文片語；contribute to 促成。"
+   "exp": "✅ (D) contributed to 意為「促成、助長」；下文林肯問她是不是那位「寫書引發大戰的小婦人」，可知該書促成了南北戰爭爆發。\n❌ (A) discouraged 是「阻止、使氣餒」，與林肯的話語意相反。\n❌ (B) forbade 是「禁止」，一本書無法禁止戰爭發生。\n❌ (C) cancelled out 是「抵銷」，用於兩股力量互相消除，語意不合。\n📚 出處：英文片語；contribute to 促成。",
+   "psg": "In 1853, a very important book against slavery was written by a woman who hated slavery. Her name was Harriet Beecher Stowe, and the 21 of the book was Uncle Tom’s Cabin. The book quickly sold 100,000 copies; 22 helped create a wave of hatred against slavery in the North. When 23 why she wrote it, Stowe stated that she had not written the book. She said, “God wrote it. I merely wrote His 24 .” Uncle Tom’s Cabin 25 the start of the Civil War between the North and the South. In fact, when Abraham Lincoln met Harriet Beecher Stowe, he asked, “Is this the little woman whose book made such a great war?”"
   },
   {
    "n": 26,

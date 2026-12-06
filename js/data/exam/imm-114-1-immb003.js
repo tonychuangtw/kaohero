@@ -149,7 +149,7 @@ window.APP_EXAM_PAPERS['imm-114-1-immb003'] = {
     "endangering",
     "enhancing",
     "envisioning",
-    "evolving請依下文回答第 11 題至第 15 題Earthquakes are caused by the movement of 50-mile-thick plates that comprise the earth’s crust. More"
+    "evolving"
    ],
    "a": 1,
    "exp": "✅ (B) 「enhance」指提升。「by enhancing」說明社群媒體如何改變溝通方式，即讓訊息更容易廣泛傳播，並提高溝通效率。\n❌ (A) 「endanger」指危及，與提升傳播效果的語意相反。\n❌ (C) 「envision」指設想，僅表示在腦中想像。\n❌ (D) 「evolve」指逐步演變，與表示提高效率的慣用搭配「enhance efficiency」不合。\n📚 出處：英語動詞搭配「enhance efficiency」與「by＋動名詞」"
@@ -158,81 +158,76 @@ window.APP_EXAM_PAPERS['imm-114-1-immb003'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 11 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "accepting by",
+    "except by",
+    "additional to",
+    "in addition"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/114060_807_0219_11.webp",
-   "exp": "✅ (B) 「except」引出例外，「by」接被動語態中執行偵測的儀器。句意是震動極微弱，只有靈敏的地震儀能測到。\n❌ (A) 「accepting」意為「接受」，無法引出唯一例外。\n❌ (C) 「additional to」表示額外增加，與此處限定偵測能力的語意不合。\n❌ (D) 「in addition」意為「此外」，若要直接接名詞須加「to」，且仍無例外之意。\n📚 出處：英語例外表達「except」與被動語態的「by」片語"
+   "exp": "✅ (B) 「except」引出例外，「by」接被動語態中執行偵測的儀器。句意是震動極微弱，只有靈敏的地震儀能測到。\n❌ (A) 「accepting」意為「接受」，無法引出唯一例外。\n❌ (C) 「additional to」表示額外增加，與此處限定偵測能力的語意不合。\n❌ (D) 「in addition」意為「此外」，若要直接接名詞須加「to」，且仍無例外之意。\n📚 出處：英語例外表達「except」與被動語態的「by」片語",
+   "psg": "Earthquakes are caused by the movement of 50-mile-thick plates that comprise the earth’s crust. More than two thousand earthquakes occur daily somewhere on our planet, but about 95 percent of them are too weak to be felt 11 sensitive seismometers. 12 are felt by humans, most cause relatively little damage, particularly if they occur in sparely 13 areas. Scientists have observed that certain phenomena seem to occur before an earthquake as the pressure within the plates intensifies. Myriads of tiny cracks appear in the rock, causing it to expand and uplift the ground above it. The pressure squeezes water out of the rock, thereby 14 nearby water levels. Also the rock becomes more resistant to electric current, and radon gas is released. Scientists hope that these 15 phenomena will provide keys to predict when and where an earthquake will occur, thereby enabling them to warn people to evacuate the area. While the earthquake itself cannot be prevented, at least lives may be saved."
   },
   {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 12 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Of those",
+    "Among them that",
+    "Of those that",
+    "Of them"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/114060_807_0219_12.webp",
-   "exp": "✅ (C) 「Of those that are felt by humans」意為「在人類能感覺到的那些地震中」。「that」在關係子句中作主詞，逗號後的「most」指其中大多數。\n❌ (A) 「Of those」後直接接「are felt」，缺少引導關係子句的主詞「that」。\n❌ (B) 「them」是人稱代名詞，此處應用可接受限定修飾的「those」。\n❌ (D) 「Of them」可表示「它們之中」，但無法銜接緊接其後的「are felt」。\n📚 出處：英語部分結構「of those」與主格關係代名詞"
+   "exp": "✅ (C) 「Of those that are felt by humans」意為「在人類能感覺到的那些地震中」。「that」在關係子句中作主詞，逗號後的「most」指其中大多數。\n❌ (A) 「Of those」後直接接「are felt」，缺少引導關係子句的主詞「that」。\n❌ (B) 「them」是人稱代名詞，此處應用可接受限定修飾的「those」。\n❌ (D) 「Of them」可表示「它們之中」，但無法銜接緊接其後的「are felt」。\n📚 出處：英語部分結構「of those」與主格關係代名詞",
+   "psg": "Earthquakes are caused by the movement of 50-mile-thick plates that comprise the earth’s crust. More than two thousand earthquakes occur daily somewhere on our planet, but about 95 percent of them are too weak to be felt 11 sensitive seismometers. 12 are felt by humans, most cause relatively little damage, particularly if they occur in sparely 13 areas. Scientists have observed that certain phenomena seem to occur before an earthquake as the pressure within the plates intensifies. Myriads of tiny cracks appear in the rock, causing it to expand and uplift the ground above it. The pressure squeezes water out of the rock, thereby 14 nearby water levels. Also the rock becomes more resistant to electric current, and radon gas is released. Scientists hope that these 15 phenomena will provide keys to predict when and where an earthquake will occur, thereby enabling them to warn people to evacuate the area. While the earthquake itself cannot be prevented, at least lives may be saved."
   },
   {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 13 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "inhabiting",
+    "inhabit",
+    "inhabitant",
+    "inhabited"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/114060_807_0219_13.webp",
-   "exp": "✅ (D) 「inhabit」指居住於某地。人居住在地區，從地區的角度便用過去分詞「inhabited」修飾「areas」，表示人煙稀少的地區。\n❌ (A) 「inhabiting」有主動意味，會變成地區本身居住在某處。\n❌ (B) 「inhabit」是原形動詞，不能直接放在此處修飾「areas」。\n❌ (C) 「inhabitant」是名詞「居民」，不能在此接受副詞修飾來表達居住密度。\n📚 出處：英語過去分詞作形容詞與搭配「sparsely inhabited areas」"
+   "exp": "✅ (D) 「inhabit」指居住於某地。人居住在地區，從地區的角度便用過去分詞「inhabited」修飾「areas」，表示人煙稀少的地區。\n❌ (A) 「inhabiting」有主動意味，會變成地區本身居住在某處。\n❌ (B) 「inhabit」是原形動詞，不能直接放在此處修飾「areas」。\n❌ (C) 「inhabitant」是名詞「居民」，不能在此接受副詞修飾來表達居住密度。\n📚 出處：英語過去分詞作形容詞與搭配「sparsely inhabited areas」",
+   "psg": "Earthquakes are caused by the movement of 50-mile-thick plates that comprise the earth’s crust. More than two thousand earthquakes occur daily somewhere on our planet, but about 95 percent of them are too weak to be felt 11 sensitive seismometers. 12 are felt by humans, most cause relatively little damage, particularly if they occur in sparely 13 areas. Scientists have observed that certain phenomena seem to occur before an earthquake as the pressure within the plates intensifies. Myriads of tiny cracks appear in the rock, causing it to expand and uplift the ground above it. The pressure squeezes water out of the rock, thereby 14 nearby water levels. Also the rock becomes more resistant to electric current, and radon gas is released. Scientists hope that these 15 phenomena will provide keys to predict when and where an earthquake will occur, thereby enabling them to warn people to evacuate the area. While the earthquake itself cannot be prevented, at least lives may be saved."
   },
   {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 14 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "rises",
+    "raising",
+    "raises",
+    "arising"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/114060_807_0219_14.webp",
-   "exp": "✅ (B) 「thereby raising nearby water levels」表示「因而使附近水位升高」。「raising」以水位為受詞，分詞片語說明水被擠出岩石的結果。\n❌ (A) 「rises」指主詞本身上升，不能直接接受詞「nearby water levels」。\n❌ (C) 「raises」雖可接受詞，但它是限定動詞；此處要用分詞承接前句的結果。\n❌ (D) 「arising」指發生或出現，也不能直接接水位作受詞。\n📚 出處：英語結果分詞構句「thereby＋現在分詞」與「raise／rise」辨義"
+   "exp": "✅ (B) 「thereby raising nearby water levels」表示「因而使附近水位升高」。「raising」以水位為受詞，分詞片語說明水被擠出岩石的結果。\n❌ (A) 「rises」指主詞本身上升，不能直接接受詞「nearby water levels」。\n❌ (C) 「raises」雖可接受詞，但它是限定動詞；此處要用分詞承接前句的結果。\n❌ (D) 「arising」指發生或出現，也不能直接接水位作受詞。\n📚 出處：英語結果分詞構句「thereby＋現在分詞」與「raise／rise」辨義",
+   "psg": "Earthquakes are caused by the movement of 50-mile-thick plates that comprise the earth’s crust. More than two thousand earthquakes occur daily somewhere on our planet, but about 95 percent of them are too weak to be felt 11 sensitive seismometers. 12 are felt by humans, most cause relatively little damage, particularly if they occur in sparely 13 areas. Scientists have observed that certain phenomena seem to occur before an earthquake as the pressure within the plates intensifies. Myriads of tiny cracks appear in the rock, causing it to expand and uplift the ground above it. The pressure squeezes water out of the rock, thereby 14 nearby water levels. Also the rock becomes more resistant to electric current, and radon gas is released. Scientists hope that these 15 phenomena will provide keys to predict when and where an earthquake will occur, thereby enabling them to warn people to evacuate the area. While the earthquake itself cannot be prevented, at least lives may be saved."
   },
   {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 15 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "interrelated",
+    "interrelate",
+    "opposite",
+    "oppositional"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/114060_807_0219_15.webp",
-   "exp": "✅ (A) 「interrelated」意為「彼此相關的」。上文將岩石裂開、地面隆起及水位上升等現象連結到板塊壓力增加，故可用來修飾「phenomena」。\n❌ (B) 「interrelate」是動詞原形，不能放在「these」與名詞之間作此修飾。\n❌ (C) 「opposite」指相反的，文中沒有說這些現象互為反面。\n❌ (D) 「oppositional」指持反對態度或對抗性的，與自然現象間的關聯不合。\n📚 出處：英語形容詞辨義與上下文指涉「these interrelated phenomena」"
+   "exp": "✅ (A) 「interrelated」意為「彼此相關的」。上文將岩石裂開、地面隆起及水位上升等現象連結到板塊壓力增加，故可用來修飾「phenomena」。\n❌ (B) 「interrelate」是動詞原形，不能放在「these」與名詞之間作此修飾。\n❌ (C) 「opposite」指相反的，文中沒有說這些現象互為反面。\n❌ (D) 「oppositional」指持反對態度或對抗性的，與自然現象間的關聯不合。\n📚 出處：英語形容詞辨義與上下文指涉「these interrelated phenomena」",
+   "psg": "Earthquakes are caused by the movement of 50-mile-thick plates that comprise the earth’s crust. More than two thousand earthquakes occur daily somewhere on our planet, but about 95 percent of them are too weak to be felt 11 sensitive seismometers. 12 are felt by humans, most cause relatively little damage, particularly if they occur in sparely 13 areas. Scientists have observed that certain phenomena seem to occur before an earthquake as the pressure within the plates intensifies. Myriads of tiny cracks appear in the rock, causing it to expand and uplift the ground above it. The pressure squeezes water out of the rock, thereby 14 nearby water levels. Also the rock becomes more resistant to electric current, and radon gas is released. Scientists hope that these 15 phenomena will provide keys to predict when and where an earthquake will occur, thereby enabling them to warn people to evacuate the area. While the earthquake itself cannot be prevented, at least lives may be saved."
   },
   {
    "n": 16,

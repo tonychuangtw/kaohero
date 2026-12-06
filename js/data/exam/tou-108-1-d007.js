@@ -1074,46 +1074,43 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 76 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "darauf",
+    "daran",
+    "dafür",
+    "dazu"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/108040_204_0409_76.webp"
+   "psg": "Taiwan ist zu jeder Jahreszeit ein attraktives Reiseziel. Viele Aktivitäten sind ganzjährig möglich. Ideale Reisebedingungen – vor allem für Rundreisen – herrschen vorrangig im Herbst und im Frühjahr. Baden ist das ganze Jahr über möglich, in den kälteren Monaten jedoch nur im tropischen Süden oder in den heißen Quellen im Bergland. Von Mai bis September finden Wassersportfreunde ideale Voraussetzungen. Reisen in die Berge sind an zehn Monaten im Jahr zu empfehlen. Im Juli und August sollte man wegen der starken Regenfälle (76) verzichten, da Erdrutsche Wege unpassierbar machen können. Auch wenn das chinesische Neujahrsfest mit all seinen Feierlichkeiten sehr attraktiv ist, sollte ein Besuch in dieser Zeit nur dann (77) gezogen werden, wenn Sie Anschluss an eine Familie in Taiwan haben. Es ist ein stark familiär geprägtes Fest und die Hauptreise- und Urlaubszeit der Taiwaner. Viele Geschäfte haben in dieser Zeit geschlossen. Hotels, Flugzeuge und Züge sind meist schon Wochen vorher (78) ."
   },
   {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 77 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "in Kauf",
+    "in Gang",
+    "in Betrieb",
+    "in Erwägung"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/108040_204_0409_77.webp"
+   "psg": "Taiwan ist zu jeder Jahreszeit ein attraktives Reiseziel. Viele Aktivitäten sind ganzjährig möglich. Ideale Reisebedingungen – vor allem für Rundreisen – herrschen vorrangig im Herbst und im Frühjahr. Baden ist das ganze Jahr über möglich, in den kälteren Monaten jedoch nur im tropischen Süden oder in den heißen Quellen im Bergland. Von Mai bis September finden Wassersportfreunde ideale Voraussetzungen. Reisen in die Berge sind an zehn Monaten im Jahr zu empfehlen. Im Juli und August sollte man wegen der starken Regenfälle (76) verzichten, da Erdrutsche Wege unpassierbar machen können. Auch wenn das chinesische Neujahrsfest mit all seinen Feierlichkeiten sehr attraktiv ist, sollte ein Besuch in dieser Zeit nur dann (77) gezogen werden, wenn Sie Anschluss an eine Familie in Taiwan haben. Es ist ein stark familiär geprägtes Fest und die Hauptreise- und Urlaubszeit der Taiwaner. Viele Geschäfte haben in dieser Zeit geschlossen. Hotels, Flugzeuge und Züge sind meist schon Wochen vorher (78) ."
   },
   {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 78 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "ausgeglichen",
+    "ausgebucht",
+    "aussortiert",
+    "ausgeschieden"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/108040_204_0409_78.webp"
+   "psg": "Taiwan ist zu jeder Jahreszeit ein attraktives Reiseziel. Viele Aktivitäten sind ganzjährig möglich. Ideale Reisebedingungen – vor allem für Rundreisen – herrschen vorrangig im Herbst und im Frühjahr. Baden ist das ganze Jahr über möglich, in den kälteren Monaten jedoch nur im tropischen Süden oder in den heißen Quellen im Bergland. Von Mai bis September finden Wassersportfreunde ideale Voraussetzungen. Reisen in die Berge sind an zehn Monaten im Jahr zu empfehlen. Im Juli und August sollte man wegen der starken Regenfälle (76) verzichten, da Erdrutsche Wege unpassierbar machen können. Auch wenn das chinesische Neujahrsfest mit all seinen Feierlichkeiten sehr attraktiv ist, sollte ein Besuch in dieser Zeit nur dann (77) gezogen werden, wenn Sie Anschluss an eine Familie in Taiwan haben. Es ist ein stark familiär geprägtes Fest und die Hauptreise- und Urlaubszeit der Taiwaner. Viele Geschäfte haben in dieser Zeit geschlossen. Hotels, Flugzeuge und Züge sind meist schon Wochen vorher (78) ."
   },
   {
    "n": 79,
@@ -1127,7 +1124,8 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
     "Weil die meisten Hotels zu der Zeit keine freien Zimmer haben."
    ],
    "a": 2,
-   "exp": "✅ (C) 農曆春節期間台灣正值冬季，天氣雖偏涼但並非特別惡劣，「天氣太差」不是不建議外國旅客此時來訪的理由，故本題選它。\n❌ (A) 春節返鄉與出遊人潮使景點、交通處處爆滿，確實是不建議前來的理由。\n❌ (B) 許多商家、小吃店春節期間休息數日，旅客生活不便，理由成立。\n❌ (D) 旅館在春節旺季一房難求且價格高漲，也是實際存在的困擾。\n📚 出處：台灣觀光常識：農曆春節期間的交通、商家與住宿狀況"
+   "exp": "✅ (C) 農曆春節期間台灣正值冬季，天氣雖偏涼但並非特別惡劣，「天氣太差」不是不建議外國旅客此時來訪的理由，故本題選它。\n❌ (A) 春節返鄉與出遊人潮使景點、交通處處爆滿，確實是不建議前來的理由。\n❌ (B) 許多商家、小吃店春節期間休息數日，旅客生活不便，理由成立。\n❌ (D) 旅館在春節旺季一房難求且價格高漲，也是實際存在的困擾。\n📚 出處：台灣觀光常識：農曆春節期間的交通、商家與住宿狀況",
+   "psg": "Taiwan ist zu jeder Jahreszeit ein attraktives Reiseziel. Viele Aktivitäten sind ganzjährig möglich. Ideale Reisebedingungen – vor allem für Rundreisen – herrschen vorrangig im Herbst und im Frühjahr. Baden ist das ganze Jahr über möglich, in den kälteren Monaten jedoch nur im tropischen Süden oder in den heißen Quellen im Bergland. Von Mai bis September finden Wassersportfreunde ideale Voraussetzungen. Reisen in die Berge sind an zehn Monaten im Jahr zu empfehlen. Im Juli und August sollte man wegen der starken Regenfälle (76) verzichten, da Erdrutsche Wege unpassierbar machen können. Auch wenn das chinesische Neujahrsfest mit all seinen Feierlichkeiten sehr attraktiv ist, sollte ein Besuch in dieser Zeit nur dann (77) gezogen werden, wenn Sie Anschluss an eine Familie in Taiwan haben. Es ist ein stark familiär geprägtes Fest und die Hauptreise- und Urlaubszeit der Taiwaner. Viele Geschäfte haben in dieser Zeit geschlossen. Hotels, Flugzeuge und Züge sind meist schon Wochen vorher (78) ."
   },
   {
    "n": 80,
@@ -1141,7 +1139,8 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
     "Weil es häufig Erdbeben gibt."
    ],
    "a": 1,
-   "exp": "✅ (B) 七、八月是台灣的颱風與梅雨後的強降雨季節，山區豪雨容易引發土石流與坍方，因此不建議此時入山。\n❌ (A) 高山氣溫其實比平地低，「太熱」不是入山的主要風險。\n❌ (C) 入山證（生態保護區、管制區）全年皆可依規定申請，並非夏季不予核發。\n❌ (D) 地震在台灣沒有明顯的季節性，不會集中在七、八月。\n📚 出處：台灣氣候與登山安全：颱風季（7–9 月）豪雨與土石流風險"
+   "exp": "✅ (B) 七、八月是台灣的颱風與梅雨後的強降雨季節，山區豪雨容易引發土石流與坍方，因此不建議此時入山。\n❌ (A) 高山氣溫其實比平地低，「太熱」不是入山的主要風險。\n❌ (C) 入山證（生態保護區、管制區）全年皆可依規定申請，並非夏季不予核發。\n❌ (D) 地震在台灣沒有明顯的季節性，不會集中在七、八月。\n📚 出處：台灣氣候與登山安全：颱風季（7–9 月）豪雨與土石流風險",
+   "psg": "Taiwan ist zu jeder Jahreszeit ein attraktives Reiseziel. Viele Aktivitäten sind ganzjährig möglich. Ideale Reisebedingungen – vor allem für Rundreisen – herrschen vorrangig im Herbst und im Frühjahr. Baden ist das ganze Jahr über möglich, in den kälteren Monaten jedoch nur im tropischen Süden oder in den heißen Quellen im Bergland. Von Mai bis September finden Wassersportfreunde ideale Voraussetzungen. Reisen in die Berge sind an zehn Monaten im Jahr zu empfehlen. Im Juli und August sollte man wegen der starken Regenfälle (76) verzichten, da Erdrutsche Wege unpassierbar machen können. Auch wenn das chinesische Neujahrsfest mit all seinen Feierlichkeiten sehr attraktiv ist, sollte ein Besuch in dieser Zeit nur dann (77) gezogen werden, wenn Sie Anschluss an eine Familie in Taiwan haben. Es ist ein stark familiär geprägtes Fest und die Hauptreise- und Urlaubszeit der Taiwaner. Viele Geschäfte haben in dieser Zeit geschlossen. Hotels, Flugzeuge und Züge sind meist schon Wochen vorher (78) ."
   }
  ]
 };

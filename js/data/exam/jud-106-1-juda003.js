@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['jud-106-1-juda003'] = {
     "established",
     "maintained",
     "promoted",
-    "transformed請依下文回答第 21 題至第 24 題：It is true that we have the freedom to do whatever we want. However, exercise of this kind of freedom can have"
+    "transformed"
    ],
    "a": 3,
    "exp": "✅ (D) transformed 指「徹底改變」，越來越多旅客改用網路服務，使傳統航空市場被電子商務「劇烈改變」，與 dramatically 搭配最合。\n❌ (A) established 是「建立」，傳統市場不是由電子商務建立的。\n❌ (B) maintained 是「維持」，與旅客轉向網路的變化語意相反。\n❌ (C) promoted 是「促進、推廣」，無法說明市場型態的劇烈轉變。\n📚 出處：英文字彙—動詞辨析（transform 轉變）；被動語態"
@@ -299,64 +299,59 @@ window.APP_EXAM_PAPERS['jud-106-1-juda003'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 21 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "consolation",
+    "consequences",
+    "coherences",
+    "consistency"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/106130_401_0202_21.webp",
-   "exp": "✅ (B) consequences 指「後果」，negative consequences 為常見搭配；下一句說「伴隨問題的自由不是真自由」，可知此處是行使自由會帶來負面後果。\n❌ (A) consolation 是「安慰」，negative consolation 不合邏輯。\n❌ (C) coherences 是「連貫性」，與自由帶來的問題無關。\n❌ (D) consistency 是「一致性」，無法呼應後文的「problems」。\n📚 出處：英文克漏字—名詞辨析（consequence 後果）"
+   "exp": "✅ (B) consequences 指「後果」，negative consequences 為常見搭配；下一句說「伴隨問題的自由不是真自由」，可知此處是行使自由會帶來負面後果。\n❌ (A) consolation 是「安慰」，negative consolation 不合邏輯。\n❌ (C) coherences 是「連貫性」，與自由帶來的問題無關。\n❌ (D) consistency 是「一致性」，無法呼應後文的「problems」。\n📚 出處：英文克漏字—名詞辨析（consequence 後果）",
+   "psg": "It is true that we have the freedom to do whatever we want. However, exercise of this kind of freedom can have negative 21 . Any freedom which may be followed with problems is not true freedom. For instance, we have the freedom to 22 in the vibrant night life in a metropolis and spend tomorrow’s money. 23 , this kind of freedom is transient. Any freedom that does not last is not true freedom. The true freedom is enjoying peace, happiness, and a clear 24 ."
   },
   {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 22 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "overindulge",
+    "overrule",
+    "overextend",
+    "overload"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/106130_401_0202_22.webp",
-   "exp": "✅ (A) overindulge 指「過度沉溺、放縱」，overindulge in 為固定搭配；沉溺於大都市的夜生活並花掉明天的錢，正是文中要批評的放縱。\n❌ (B) overrule 是「否決、駁回」，不接 in 夜生活。\n❌ (C) overextend 是「過度擴張」，多指資源或承諾，不與 in the night life 搭配。\n❌ (D) overload 是「使超載」，為及物動詞，語意不合。\n📚 出處：英文克漏字—動詞辨析（overindulge in 沉溺於）；over- 字首"
+   "exp": "✅ (A) overindulge 指「過度沉溺、放縱」，overindulge in 為固定搭配；沉溺於大都市的夜生活並花掉明天的錢，正是文中要批評的放縱。\n❌ (B) overrule 是「否決、駁回」，不接 in 夜生活。\n❌ (C) overextend 是「過度擴張」，多指資源或承諾，不與 in the night life 搭配。\n❌ (D) overload 是「使超載」，為及物動詞，語意不合。\n📚 出處：英文克漏字—動詞辨析（overindulge in 沉溺於）；over- 字首",
+   "psg": "It is true that we have the freedom to do whatever we want. However, exercise of this kind of freedom can have negative 21 . Any freedom which may be followed with problems is not true freedom. For instance, we have the freedom to 22 in the vibrant night life in a metropolis and spend tomorrow’s money. 23 , this kind of freedom is transient. Any freedom that does not last is not true freedom. The true freedom is enjoying peace, happiness, and a clear 24 ."
   },
   {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 23 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "In addition to",
+    "Unfortunately",
+    "Since then",
+    "For the beginning"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/106130_401_0202_23.webp",
-   "exp": "✅ (B) Unfortunately 意為「遺憾的是」，前句描述放縱享樂的自由，此句轉為指出這種自由短暫易逝，以轉折語氣銜接最合。\n❌ (A) In addition to 是介系詞片語，後須接名詞，不能單獨加逗號引導子句。\n❌ (C) Since then 表「從那時起」，前文沒有時間點可承接。\n❌ (D) For the beginning 不是慣用轉承語（應為 In the beginning／To begin with），且語意不合。\n📚 出處：英文克漏字—轉折語與連接詞（Unfortunately 表轉折）"
+   "exp": "✅ (B) Unfortunately 意為「遺憾的是」，前句描述放縱享樂的自由，此句轉為指出這種自由短暫易逝，以轉折語氣銜接最合。\n❌ (A) In addition to 是介系詞片語，後須接名詞，不能單獨加逗號引導子句。\n❌ (C) Since then 表「從那時起」，前文沒有時間點可承接。\n❌ (D) For the beginning 不是慣用轉承語（應為 In the beginning／To begin with），且語意不合。\n📚 出處：英文克漏字—轉折語與連接詞（Unfortunately 表轉折）",
+   "psg": "It is true that we have the freedom to do whatever we want. However, exercise of this kind of freedom can have negative 21 . Any freedom which may be followed with problems is not true freedom. For instance, we have the freedom to 22 in the vibrant night life in a metropolis and spend tomorrow’s money. 23 , this kind of freedom is transient. Any freedom that does not last is not true freedom. The true freedom is enjoying peace, happiness, and a clear 24 ."
   },
   {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "A. pseudoscience ＿＿＿ B. conscience ＿＿＿ C. sequence ＿＿＿ D. resistance60340、6054060740－60940請依下文回答第 25 題至第 26 題：Political conventions in America attract all kinds of people besides delegates. 25 wish to attract attention to",
+   "q": "依短文選出第 24 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "pseudoscience",
+    "conscience",
+    "sequence",
+    "resistance"
    ],
    "psg": "It is true that we have the freedom to do whatever we want. However, exercise of this kind of freedom can have negative 21 . Any freedom which may be followed with problems is not true freedom. For instance, we have the freedom to 22 in the vibrant night life in a metropolis and spend tomorrow’s money. 23 , this kind of freedom is transient. Any freedom that does not last is not true freedom. The true freedom is enjoying peace, happiness, and a clear 24 .",
-   "needfig": true,
-   "fig": "img/q/106130_401_0202_24.webp",
    "a": 1,
    "exp": "✅ (B) conscience 指「良心」，a clear conscience 為固定搭配「問心無愧」；真正的自由是享有平靜、快樂與問心無愧。\n❌ (A) pseudoscience 是「偽科學」，與自由、平靜無關。\n❌ (C) sequence 是「順序、序列」，a clear sequence 語意不合。\n❌ (D) resistance 是「抵抗」，與平靜快樂並列不通。\n📚 出處：英文克漏字—固定搭配（a clear conscience 問心無愧）"
   },
@@ -364,81 +359,76 @@ window.APP_EXAM_PAPERS['jud-106-1-juda003'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 25 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Those groups who",
+    "Groups of whom",
+    "Groups with which",
+    "Some of the groups"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/106130_401_0202_25.webp",
-   "exp": "✅ (A) Those groups who 引導關係子句「those groups who wish to attract attention…」作主詞，主要動詞為後面的 demonstrate，句構完整。\n❌ (B) Groups of whom 須接完整子句如「of whom some…」，此處接 wish 句構錯誤。\n❌ (C) Groups with which 後須接主詞＋動詞，但空格後直接是 wish，缺少主詞。\n❌ (D) Some of the groups 若當主詞接 wish，句中又有 demonstrate，形成兩個主要動詞，句構錯誤。\n📚 出處：英文文法—關係代名詞（主格 who 引導形容詞子句）"
+   "exp": "✅ (A) Those groups who 引導關係子句「those groups who wish to attract attention…」作主詞，主要動詞為後面的 demonstrate，句構完整。\n❌ (B) Groups of whom 須接完整子句如「of whom some…」，此處接 wish 句構錯誤。\n❌ (C) Groups with which 後須接主詞＋動詞，但空格後直接是 wish，缺少主詞。\n❌ (D) Some of the groups 若當主詞接 wish，句中又有 demonstrate，形成兩個主要動詞，句構錯誤。\n📚 出處：英文文法—關係代名詞（主格 who 引導形容詞子句）",
+   "psg": "Political conventions in America attract all kinds of people besides delegates. 25 wish to attract attention to their political and social causes demonstrate outside the convention halls. The pro-life people, the pro-choice people, the supporters of nuclear energy, the opponents of nuclear energy, and the pro-gays and anti-gays are probably the most common groups. Another social-political group is the one 26 more civil rights and better economic opportunities for minorities. The other groups just like to poke fun at the candidates. For instance, at most conventions you will find at least a couple of people wearing masks of their favorite or least favorite candidates. No matter who they are or what their reasons are for going to the conventions, these people always add color to the sometimes boring conventions."
   },
   {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 26 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "charging",
+    "advocating",
+    "deposing",
+    "ravishing"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/106130_401_0202_26.webp",
-   "exp": "✅ (B) advocating 指「提倡、倡導」，此團體「倡導」為少數族群爭取更多民權與經濟機會，為現在分詞修飾 the one。\n❌ (A) charging 是「收費、控告、衝鋒」，charging more civil rights 語意不通。\n❌ (C) deposing 是「罷黜、廢黜」，與爭取權利語意相反。\n❌ (D) ravishing 是「使著迷、強奪」，與爭取民權無關。\n📚 出處：英文克漏字—動詞辨析（advocate 倡導）；分詞片語修飾名詞"
+   "exp": "✅ (B) advocating 指「提倡、倡導」，此團體「倡導」為少數族群爭取更多民權與經濟機會，為現在分詞修飾 the one。\n❌ (A) charging 是「收費、控告、衝鋒」，charging more civil rights 語意不通。\n❌ (C) deposing 是「罷黜、廢黜」，與爭取權利語意相反。\n❌ (D) ravishing 是「使著迷、強奪」，與爭取民權無關。\n📚 出處：英文克漏字—動詞辨析（advocate 倡導）；分詞片語修飾名詞",
+   "psg": "Political conventions in America attract all kinds of people besides delegates. 25 wish to attract attention to their political and social causes demonstrate outside the convention halls. The pro-life people, the pro-choice people, the supporters of nuclear energy, the opponents of nuclear energy, and the pro-gays and anti-gays are probably the most common groups. Another social-political group is the one 26 more civil rights and better economic opportunities for minorities. The other groups just like to poke fun at the candidates. For instance, at most conventions you will find at least a couple of people wearing masks of their favorite or least favorite candidates. No matter who they are or what their reasons are for going to the conventions, these people always add color to the sometimes boring conventions."
   },
   {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 27 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "sick",
+    "cheap",
+    "lost",
+    "universal"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/106130_401_0202_27.webp",
-   "exp": "✅ (D) universal 指「普遍的」，「天賦是普遍存在的，但機會不是」，與 but opportunity is not 形成對比，也呼應出國後看見自身特權的主旨。\n❌ (A) sick 是「生病的」，與天賦搭配不合邏輯。\n❌ (B) cheap 是「廉價的」，「天賦廉價、機會不廉價」不符文意。\n❌ (C) lost 是「失去的」，「天賦失去但機會沒有」與後文不合。\n📚 出處：英文克漏字—形容詞辨析（universal 普遍的）；對比句構"
+   "exp": "✅ (D) universal 指「普遍的」，「天賦是普遍存在的，但機會不是」，與 but opportunity is not 形成對比，也呼應出國後看見自身特權的主旨。\n❌ (A) sick 是「生病的」，與天賦搭配不合邏輯。\n❌ (B) cheap 是「廉價的」，「天賦廉價、機會不廉價」不符文意。\n❌ (C) lost 是「失去的」，「天賦失去但機會沒有」與後文不合。\n📚 出處：英文克漏字—形容詞辨析（universal 普遍的）；對比句構",
+   "psg": "Young people are encouraged to travel outside their comfort zones. From afar, it’s often easier to see our own privileges and responsibilities. They will realize that talent is 27 , but opportunity is not. In fact, 28 has destabilized our own country and the world as a whole. Compassion shouldn’t depend on the color of one’s skin or 29 . We can try to chip away at problems both here and abroad."
   },
   {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 28 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "inequality",
+    "balance",
+    "harmony",
+    "honesty"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/106130_401_0202_28.webp",
-   "exp": "✅ (A) inequality 指「不平等」，前句說機會並非人人都有，因此正是「不平等」動搖了國家與世界的穩定。\n❌ (B) balance 是「平衡」，平衡不會造成不穩定，語意相反。\n❌ (C) harmony 是「和諧」，和諧不會動搖國家。\n❌ (D) honesty 是「誠實」，與機會不均、社會動盪無關。\n📚 出處：英文克漏字—名詞辨析（inequality 不平等）"
+   "exp": "✅ (A) inequality 指「不平等」，前句說機會並非人人都有，因此正是「不平等」動搖了國家與世界的穩定。\n❌ (B) balance 是「平衡」，平衡不會造成不穩定，語意相反。\n❌ (C) harmony 是「和諧」，和諧不會動搖國家。\n❌ (D) honesty 是「誠實」，與機會不均、社會動盪無關。\n📚 出處：英文克漏字—名詞辨析（inequality 不平等）",
+   "psg": "Young people are encouraged to travel outside their comfort zones. From afar, it’s often easier to see our own privileges and responsibilities. They will realize that talent is 27 , but opportunity is not. In fact, 28 has destabilized our own country and the world as a whole. Compassion shouldn’t depend on the color of one’s skin or 29 . We can try to chip away at problems both here and abroad."
   },
   {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 29 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "passenger",
+    "passage",
+    "password",
+    "passport"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/106130_401_0202_29.webp",
-   "exp": "✅ (D) passport 指「護照」，此處代表國籍；「同情心不應取決於膚色或國籍」，與 skin color 並列為身分差異。\n❌ (A) passenger 是「乘客」，與膚色並列無意義。\n❌ (B) passage 是「通道、段落」，不能表達身分差異。\n❌ (C) password 是「密碼」，與同情心無關。\n📚 出處：英文克漏字—名詞辨析（pass- 開頭字彙；passport 代指國籍）"
+   "exp": "✅ (D) passport 指「護照」，此處代表國籍；「同情心不應取決於膚色或國籍」，與 skin color 並列為身分差異。\n❌ (A) passenger 是「乘客」，與膚色並列無意義。\n❌ (B) passage 是「通道、段落」，不能表達身分差異。\n❌ (C) password 是「密碼」，與同情心無關。\n📚 出處：英文克漏字—名詞辨析（pass- 開頭字彙；passport 代指國籍）",
+   "psg": "Young people are encouraged to travel outside their comfort zones. From afar, it’s often easier to see our own privileges and responsibilities. They will realize that talent is 27 , but opportunity is not. In fact, 28 has destabilized our own country and the world as a whole. Compassion shouldn’t depend on the color of one’s skin or 29 . We can try to chip away at problems both here and abroad."
   },
   {
    "n": 30,

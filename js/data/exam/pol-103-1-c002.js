@@ -192,7 +192,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c002'] = {
     "circular",
     "fragile",
     "nervous",
-    "sloppy請回答第 14 題至第 16 題：Of all the proposals aimed at improving America’s failing schools, there’s one idea kids will really like:"
+    "sloppy"
    ],
    "a": 3,
    "exp": "✅ (D) sloppy 是「草率的、馬虎的」，do a sloppy job 指工作做得很馬虎隨便，與後文「與他交涉簡直是一場噩夢」語氣一致。\n❌ (A) circular 是「圓形的、循環的」，不能用來評價施作工程的品質優劣。\n❌ (B) fragile 是「易碎的、脆弱的」，形容物體易破或體質虛弱，不能形容工作做得差。\n❌ (C) nervous 是「緊張的、擔心的」，形容人的心理狀態，不修飾工程成果。\n📚 出處：英文字彙；評價工作品質之常見形容詞 sloppy。"
@@ -201,129 +201,121 @@ window.APP_EXAM_PAPERS['pol-103-1-c002'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 14 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "anxious",
+    "excited",
+    "global",
+    "knowledgeable"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/103070_401_0203_14.webp",
-   "exp": "✅ (B) excited 是「興奮的、躍躍欲試的」，get excited about 是常見片語，呼應前文「孩子真心喜歡的概念」，指學童會對學校生活更感興趣與期待。\n❌ (A) anxious 是「焦慮的、憂心的」，與前文提倡讓孩子喜歡上學的正向語境不合。\n❌ (C) global 是「全球的、總體的」，無法用以描述學童對學校的心理感受。\n❌ (D) knowledgeable 是「博學的、有知識的」，本段重點在激發學童對學校的熱情與興趣（excited about），非單純具備知識。\n📚 出處：英文克漏字測驗；情緒形容詞與片語搭配 get excited about。"
+   "exp": "✅ (B) excited 是「興奮的、躍躍欲試的」，get excited about 是常見片語，呼應前文「孩子真心喜歡的概念」，指學童會對學校生活更感興趣與期待。\n❌ (A) anxious 是「焦慮的、憂心的」，與前文提倡讓孩子喜歡上學的正向語境不合。\n❌ (C) global 是「全球的、總體的」，無法用以描述學童對學校的心理感受。\n❌ (D) knowledgeable 是「博學的、有知識的」，本段重點在激發學童對學校的熱情與興趣（excited about），非單純具備知識。\n📚 出處：英文克漏字測驗；情緒形容詞與片語搭配 get excited about。",
+   "psg": "Of all the proposals aimed at improving America’s failing schools, there’s one idea kids will really like: more video games and fewer books. At least a number of educators hope so, arguing that children would get more 14 about school and that video games can present real-life problems to solve. Nobody is talking about putting 15 video games into classrooms, particularly those which may encourage aggressive behavior. 16 , educators such as Indiana University professor Sasha Barab are developing alternative video games that can teach as well as entertain. For instance, in one game designed by Barab, the player assumes the role of an investigator seeking to find out why fish are dying in a virtual park."
   },
   {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 15 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "educational",
+    "funny",
+    "ordinary",
+    "violent"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/103070_401_0203_15.webp",
-   "exp": "✅ (D) violent 是「暴力的」，後文受詞補語特別指明「特別是那些可能助長攻擊行為的遊戲（encourage aggressive behavior）」，故此處指暴力電玩。\n❌ (A) educational 是「具教育性的」，引進具教育功能的電玩正是教育家所提倡的，與句中「沒人主張引進」相反。\n❌ (B) funny 是「好笑的、有趣的」，與後文助長攻擊性行為無關。\n❌ (C) ordinary 是「普通的」，無法呼應後文引起攻擊行為之危險性。\n📚 出處：英文克漏字測驗；語意對比與名詞修飾詞選擇。"
+   "exp": "✅ (D) violent 是「暴力的」，後文受詞補語特別指明「特別是那些可能助長攻擊行為的遊戲（encourage aggressive behavior）」，故此處指暴力電玩。\n❌ (A) educational 是「具教育性的」，引進具教育功能的電玩正是教育家所提倡的，與句中「沒人主張引進」相反。\n❌ (B) funny 是「好笑的、有趣的」，與後文助長攻擊性行為無關。\n❌ (C) ordinary 是「普通的」，無法呼應後文引起攻擊行為之危險性。\n📚 出處：英文克漏字測驗；語意對比與名詞修飾詞選擇。",
+   "psg": "Of all the proposals aimed at improving America’s failing schools, there’s one idea kids will really like: more video games and fewer books. At least a number of educators hope so, arguing that children would get more 14 about school and that video games can present real-life problems to solve. Nobody is talking about putting 15 video games into classrooms, particularly those which may encourage aggressive behavior. 16 , educators such as Indiana University professor Sasha Barab are developing alternative video games that can teach as well as entertain. For instance, in one game designed by Barab, the player assumes the role of an investigator seeking to find out why fish are dying in a virtual park."
   },
   {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 16 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Regardless",
+    "Consequently",
+    "Instead",
+    "Respectively"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/103070_401_0203_16.webp",
-   "exp": "✅ (C) Instead 是副詞「取而代之、反而」，承接前述「並非要引進暴力電玩」，而是轉向研發兼具教學與娛樂性質的替代電玩。\n❌ (A) Regardless 是「無論如何、不顧」，通常置於句末或後接 of，不作為句首承接替代方案的轉折副詞。\n❌ (B) Consequently 是「因此、結果」，表示順承因果關係，本句為作法上的反向轉折。\n❌ (D) Respectively 是「各自地、分別地」，用於依序列舉各項，語法與語意皆不符。\n📚 出處：英文克漏字測驗；轉折副詞之邏輯銜接。"
+   "exp": "✅ (C) Instead 是副詞「取而代之、反而」，承接前述「並非要引進暴力電玩」，而是轉向研發兼具教學與娛樂性質的替代電玩。\n❌ (A) Regardless 是「無論如何、不顧」，通常置於句末或後接 of，不作為句首承接替代方案的轉折副詞。\n❌ (B) Consequently 是「因此、結果」，表示順承因果關係，本句為作法上的反向轉折。\n❌ (D) Respectively 是「各自地、分別地」，用於依序列舉各項，語法與語意皆不符。\n📚 出處：英文克漏字測驗；轉折副詞之邏輯銜接。",
+   "psg": "Of all the proposals aimed at improving America’s failing schools, there’s one idea kids will really like: more video games and fewer books. At least a number of educators hope so, arguing that children would get more 14 about school and that video games can present real-life problems to solve. Nobody is talking about putting 15 video games into classrooms, particularly those which may encourage aggressive behavior. 16 , educators such as Indiana University professor Sasha Barab are developing alternative video games that can teach as well as entertain. For instance, in one game designed by Barab, the player assumes the role of an investigator seeking to find out why fish are dying in a virtual park."
   },
   {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 17 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "deceived",
+    "relieved",
+    "delighted",
+    "offended"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/103070_401_0203_17.webp",
-   "exp": "✅ (D) offended 是「感到被冒犯的、憤怒不悅的」，與 deeply hurt（深感傷害）並列，精確描述遭八卦謠言中傷時當事人的受害反應。\n❌ (A) deceived 是「受騙的、被蒙蔽的」，當事人是謠言受害者而非被騙者。\n❌ (B) relieved 是「如釋重負的、安心的」，為正面情緒，與深受傷害矛盾。\n❌ (C) delighted 是「高興的、歡喜的」，為正面情緒，與情境完全相反。\n📚 出處：英文克漏字測驗；情緒形容詞與並列語意判斷。"
+   "exp": "✅ (D) offended 是「感到被冒犯的、憤怒不悅的」，與 deeply hurt（深感傷害）並列，精確描述遭八卦謠言中傷時當事人的受害反應。\n❌ (A) deceived 是「受騙的、被蒙蔽的」，當事人是謠言受害者而非被騙者。\n❌ (B) relieved 是「如釋重負的、安心的」，為正面情緒，與深受傷害矛盾。\n❌ (C) delighted 是「高興的、歡喜的」，為正面情緒，與情境完全相反。\n📚 出處：英文克漏字測驗；情緒形容詞與並列語意判斷。",
+   "psg": "A woman repeated a bit of gossip about a neighbor. Within a few days the whole community knew the story. The person it concerned was deeply hurt and 17 . Later, the woman responsible for spreading the rumor learned that it was completely untrue. She was very sorry and went to a wise old sage to find out what she could do to 18 the damage. “Go to the marketplace,” he said, “and purchase a chicken, and have it killed. Then on your way home, pluck its feathers and drop them one by one along the road.” 19 surprised by this advice, the woman did what she was told. The next day the wise man said, “Now, go and collect all those feathers you dropped yesterday and bring them back to me.” The woman followed the same road, but to her 20 the wind had blown all the feathers away. After searching for hours, she returned 21 only three in her hand. “You see,” said the old sage, “it’s easy to drop them, but it’s impossible to get them back. So it is with gossip. It doesn’t take much to spread a rumor, but once you do, you can never completely undo the wrong.”"
   },
   {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 18 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "prepare",
+    "regain",
+    "repair",
+    "propose"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/103070_401_0203_18.webp",
-   "exp": "✅ (C) repair 是「修復、彌補」，repair the damage 是常用搭配，意指「彌補所造成的損害與傷害」，符合婦人自知理虧想補救的心情。\n❌ (A) prepare 是「準備」，prepare the damage 語意不通。\n❌ (B) regain 是「重新獲得、收復」，damage（傷害、損害）不是失去後要取回的正向事物。\n❌ (D) propose 是「提議、求婚」，與 damage 無法搭配構成補救之意。\n📚 出處：英文克漏字測驗；動詞與 damage 之搭配詞 repair the damage。"
+   "exp": "✅ (C) repair 是「修復、彌補」，repair the damage 是常用搭配，意指「彌補所造成的損害與傷害」，符合婦人自知理虧想補救的心情。\n❌ (A) prepare 是「準備」，prepare the damage 語意不通。\n❌ (B) regain 是「重新獲得、收復」，damage（傷害、損害）不是失去後要取回的正向事物。\n❌ (D) propose 是「提議、求婚」，與 damage 無法搭配構成補救之意。\n📚 出處：英文克漏字測驗；動詞與 damage 之搭配詞 repair the damage。",
+   "psg": "A woman repeated a bit of gossip about a neighbor. Within a few days the whole community knew the story. The person it concerned was deeply hurt and 17 . Later, the woman responsible for spreading the rumor learned that it was completely untrue. She was very sorry and went to a wise old sage to find out what she could do to 18 the damage. “Go to the marketplace,” he said, “and purchase a chicken, and have it killed. Then on your way home, pluck its feathers and drop them one by one along the road.” 19 surprised by this advice, the woman did what she was told. The next day the wise man said, “Now, go and collect all those feathers you dropped yesterday and bring them back to me.” The woman followed the same road, but to her 20 the wind had blown all the feathers away. After searching for hours, she returned 21 only three in her hand. “You see,” said the old sage, “it’s easy to drop them, but it’s impossible to get them back. So it is with gossip. It doesn’t take much to spread a rumor, but once you do, you can never completely undo the wrong.”"
   },
   {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 19 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Since",
+    "Although",
+    "Until",
+    "Otherwise"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/103070_401_0203_19.webp",
-   "exp": "✅ (B) Although 是「雖然、儘管」，引導省略主詞與 be 動詞的讓步分詞構句（Although [she was] surprised...），表「雖然對此建議感到吃驚，她仍照做了」。\n❌ (A) Since 是「因為；自從」，驚訝並非照著做的原因，因果邏輯不合。\n❌ (C) Until 是「直到……為止」，時間邏輯與連接詞語法不符。\n❌ (D) Otherwise 是副詞「否則」，無法作為從屬連接詞引導分詞片語。\n📚 出處：英文文法；從屬連接詞引導之分詞構句。"
+   "exp": "✅ (B) Although 是「雖然、儘管」，引導省略主詞與 be 動詞的讓步分詞構句（Although [she was] surprised...），表「雖然對此建議感到吃驚，她仍照做了」。\n❌ (A) Since 是「因為；自從」，驚訝並非照著做的原因，因果邏輯不合。\n❌ (C) Until 是「直到……為止」，時間邏輯與連接詞語法不符。\n❌ (D) Otherwise 是副詞「否則」，無法作為從屬連接詞引導分詞片語。\n📚 出處：英文文法；從屬連接詞引導之分詞構句。",
+   "psg": "A woman repeated a bit of gossip about a neighbor. Within a few days the whole community knew the story. The person it concerned was deeply hurt and 17 . Later, the woman responsible for spreading the rumor learned that it was completely untrue. She was very sorry and went to a wise old sage to find out what she could do to 18 the damage. “Go to the marketplace,” he said, “and purchase a chicken, and have it killed. Then on your way home, pluck its feathers and drop them one by one along the road.” 19 surprised by this advice, the woman did what she was told. The next day the wise man said, “Now, go and collect all those feathers you dropped yesterday and bring them back to me.” The woman followed the same road, but to her 20 the wind had blown all the feathers away. After searching for hours, she returned 21 only three in her hand. “You see,” said the old sage, “it’s easy to drop them, but it’s impossible to get them back. So it is with gossip. It doesn’t take much to spread a rumor, but once you do, you can never completely undo the wrong.”"
   },
   {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 20 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "order",
+    "hope",
+    "dismay",
+    "concern"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/103070_401_0203_20.webp",
-   "exp": "✅ (C) dismay 是「沮喪、驚慌」，to one's dismay 為固定片語，意為「令某人感到沮喪的是」，描述婦人發現羽毛全被風吹走時的失望心情。\n❌ (A) order 是「順序、訂單」，不能用於 to one's order 表情感反應。\n❌ (B) hope 是「希望」，羽毛被吹走並非她所期望之結果。\n❌ (D) concern 是「關心、掛念」，非此固定情緒片語的標準用法。\n📚 出處：英文片語；to one's + 情緒名詞結構。"
+   "exp": "✅ (C) dismay 是「沮喪、驚慌」，to one's dismay 為固定片語，意為「令某人感到沮喪的是」，描述婦人發現羽毛全被風吹走時的失望心情。\n❌ (A) order 是「順序、訂單」，不能用於 to one's order 表情感反應。\n❌ (B) hope 是「希望」，羽毛被吹走並非她所期望之結果。\n❌ (D) concern 是「關心、掛念」，非此固定情緒片語的標準用法。\n📚 出處：英文片語；to one's + 情緒名詞結構。",
+   "psg": "A woman repeated a bit of gossip about a neighbor. Within a few days the whole community knew the story. The person it concerned was deeply hurt and 17 . Later, the woman responsible for spreading the rumor learned that it was completely untrue. She was very sorry and went to a wise old sage to find out what she could do to 18 the damage. “Go to the marketplace,” he said, “and purchase a chicken, and have it killed. Then on your way home, pluck its feathers and drop them one by one along the road.” 19 surprised by this advice, the woman did what she was told. The next day the wise man said, “Now, go and collect all those feathers you dropped yesterday and bring them back to me.” The woman followed the same road, but to her 20 the wind had blown all the feathers away. After searching for hours, she returned 21 only three in her hand. “You see,” said the old sage, “it’s easy to drop them, but it’s impossible to get them back. So it is with gossip. It doesn’t take much to spread a rumor, but once you do, you can never completely undo the wrong.”"
   },
   {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 21 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "with",
+    "on",
+    "from",
+    "by"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/103070_401_0203_21.webp",
-   "exp": "✅ (A) with 是介系詞「帶著、具有」，returned with only three in her hand 表「返回時手中僅帶著三根羽毛」，表示伴隨狀態。\n❌ (B) on 是「在……之上」，不能表示攜帶物品返回的伴隨情狀。\n❌ (C) from 是「從、來自」，後方接受詞為三根羽毛而非地點，介系詞不合。\n❌ (D) by 是「藉由、在……旁」，無法表達手中拿著物品回來的情形。\n📚 出處：英文文法；介系詞 with 表示伴隨狀態。"
+   "exp": "✅ (A) with 是介系詞「帶著、具有」，returned with only three in her hand 表「返回時手中僅帶著三根羽毛」，表示伴隨狀態。\n❌ (B) on 是「在……之上」，不能表示攜帶物品返回的伴隨情狀。\n❌ (C) from 是「從、來自」，後方接受詞為三根羽毛而非地點，介系詞不合。\n❌ (D) by 是「藉由、在……旁」，無法表達手中拿著物品回來的情形。\n📚 出處：英文文法；介系詞 with 表示伴隨狀態。",
+   "psg": "A woman repeated a bit of gossip about a neighbor. Within a few days the whole community knew the story. The person it concerned was deeply hurt and 17 . Later, the woman responsible for spreading the rumor learned that it was completely untrue. She was very sorry and went to a wise old sage to find out what she could do to 18 the damage. “Go to the marketplace,” he said, “and purchase a chicken, and have it killed. Then on your way home, pluck its feathers and drop them one by one along the road.” 19 surprised by this advice, the woman did what she was told. The next day the wise man said, “Now, go and collect all those feathers you dropped yesterday and bring them back to me.” The woman followed the same road, but to her 20 the wind had blown all the feathers away. After searching for hours, she returned 21 only three in her hand. “You see,” said the old sage, “it’s easy to drop them, but it’s impossible to get them back. So it is with gossip. It doesn’t take much to spread a rumor, but once you do, you can never completely undo the wrong.”"
   },
   {
    "n": 22,
@@ -337,7 +329,8 @@ window.APP_EXAM_PAPERS['pol-103-1-c002'] = {
     "1828, Germany."
    ],
    "a": 3,
-   "exp": "✅ (D) 1828, Germany 是正確答案。第一段明確指出他是德國人（A German），於 1847 年 19 歲時移民美國，推算出生年份為 1847－19＝1828 年，出生地為德國。\n❌ (A) 1847, America 錯誤，1847 年是他移民美國的年份，並非出生年或出生地。\n❌ (B) 1847, Germany 錯誤，1847 年是他 19 歲時，推算出生年份應為 1828 年。\n❌ (C) 1828, America 錯誤，他出生於德國，直到 19 歲才移民美國。\n📚 出處：英文閱讀測驗；文章細節理解與年代計算。"
+   "exp": "✅ (D) 1828, Germany 是正確答案。第一段明確指出他是德國人（A German），於 1847 年 19 歲時移民美國，推算出生年份為 1847－19＝1828 年，出生地為德國。\n❌ (A) 1847, America 錯誤，1847 年是他移民美國的年份，並非出生年或出生地。\n❌ (B) 1847, Germany 錯誤，1847 年是他 19 歲時，推算出生年份應為 1828 年。\n❌ (C) 1828, America 錯誤，他出生於德國，直到 19 歲才移民美國。\n📚 出處：英文閱讀測驗；文章細節理解與年代計算。",
+   "psg": "The life of Levi Strauss is a US success story. A German who immigrated to America in 1847 at age nineteen, Levi Strauss began by selling needles, thread, and buttons in New York. On the invitation of his brother-in-law, he sailed to San Francisco in 1853. Gold had been discovered in California a few years before, and the Gold Rush had begun. The population exploded as more and more people came to try to get rich overnight. Suddenly, thousands of people started mining for gold. Strauss noticed that the miners complained that their pants were always tearing easily and that the pockets ripped apart as soon as one put a few nuggets in them. Levi Strauss saw a business opportunity. He began making pants out of some heavy brown canvas he had brought to use for tents or wagon covers. These new pants were stiff, but they sold briskly. When the original fabric was used up, Strauss went to Europe for more. What he got was a lighter, more flexible fabric from Nîmes, France, called serge de Nîmes. This cloth, which became known as denim, proved even more useful for pants, since it was just as strong but much more comfortable. With indigo, the pants were dyed the familiar blue color. Miners still complained about problems with their pockets. On the advice of Nevada tailor Jacob Davis, Strauss went to a blacksmith and had the jeans pockets reinforced with metal rivets. In 1873, they patented the popular innovation. The rivets, along with the patterned stitching on the hip pockets, became Levi trademarks."
   },
   {
    "n": 23,
@@ -351,7 +344,8 @@ window.APP_EXAM_PAPERS['pol-103-1-c002'] = {
     "His brother-in-law’s warm invitation."
    ],
    "a": 1,
-   "exp": "✅ (B) Miners’ complaint about their easily-torn pants. 是正確答案。第二段末指出淘金礦工抱怨褲子極易破損、口袋放金塊就裂開，史特勞斯由此看見商機並著手製褲。\n❌ (A) 販售針線材料是他早期在紐約的本業，並非啟發他製作工作褲的主因。\n❌ (C) 他是先用帆布做褲子，原布料用罄後才自歐洲引進丹寧布，非因發現新布料而起步。\n❌ (D) 姊夫的邀請是他前往舊金山的原因，非開始製作褲子的靈感來源。\n📚 出處：英文閱讀測驗；文章細節與因果推論。"
+   "exp": "✅ (B) Miners’ complaint about their easily-torn pants. 是正確答案。第二段末指出淘金礦工抱怨褲子極易破損、口袋放金塊就裂開，史特勞斯由此看見商機並著手製褲。\n❌ (A) 販售針線材料是他早期在紐約的本業，並非啟發他製作工作褲的主因。\n❌ (C) 他是先用帆布做褲子，原布料用罄後才自歐洲引進丹寧布，非因發現新布料而起步。\n❌ (D) 姊夫的邀請是他前往舊金山的原因，非開始製作褲子的靈感來源。\n📚 出處：英文閱讀測驗；文章細節與因果推論。",
+   "psg": "The life of Levi Strauss is a US success story. A German who immigrated to America in 1847 at age nineteen, Levi Strauss began by selling needles, thread, and buttons in New York. On the invitation of his brother-in-law, he sailed to San Francisco in 1853. Gold had been discovered in California a few years before, and the Gold Rush had begun. The population exploded as more and more people came to try to get rich overnight. Suddenly, thousands of people started mining for gold. Strauss noticed that the miners complained that their pants were always tearing easily and that the pockets ripped apart as soon as one put a few nuggets in them. Levi Strauss saw a business opportunity. He began making pants out of some heavy brown canvas he had brought to use for tents or wagon covers. These new pants were stiff, but they sold briskly. When the original fabric was used up, Strauss went to Europe for more. What he got was a lighter, more flexible fabric from Nîmes, France, called serge de Nîmes. This cloth, which became known as denim, proved even more useful for pants, since it was just as strong but much more comfortable. With indigo, the pants were dyed the familiar blue color. Miners still complained about problems with their pockets. On the advice of Nevada tailor Jacob Davis, Strauss went to a blacksmith and had the jeans pockets reinforced with metal rivets. In 1873, they patented the popular innovation. The rivets, along with the patterned stitching on the hip pockets, became Levi trademarks."
   },
   {
    "n": 24,
@@ -365,7 +359,8 @@ window.APP_EXAM_PAPERS['pol-103-1-c002'] = {
     "Rivets"
    ],
    "a": 3,
-   "exp": "✅ (D) Rivets（鉚釘）是正確答案。第四段說明為解決口袋破損問題，史特勞斯找鐵匠在牛仔褲口袋釘上金屬鉚釘加固（reinforced with metal rivets）。\n❌ (A) Nuggets 是「金塊」，為礦工放入褲袋導致破損的重物，非解決問題的零件。\n❌ (B) Canvas 是「帆布」，為最初製褲材料，未能解決口袋被金塊撕裂的問題。\n❌ (C) Denim 是「丹寧布」，雖比帆布舒適耐磨，但礦工仍抱怨口袋破損，最終靠鉚釘解決。\n📚 出處：英文閱讀測驗；文章關鍵事實理解。"
+   "exp": "✅ (D) Rivets（鉚釘）是正確答案。第四段說明為解決口袋破損問題，史特勞斯找鐵匠在牛仔褲口袋釘上金屬鉚釘加固（reinforced with metal rivets）。\n❌ (A) Nuggets 是「金塊」，為礦工放入褲袋導致破損的重物，非解決問題的零件。\n❌ (B) Canvas 是「帆布」，為最初製褲材料，未能解決口袋被金塊撕裂的問題。\n❌ (C) Denim 是「丹寧布」，雖比帆布舒適耐磨，但礦工仍抱怨口袋破損，最終靠鉚釘解決。\n📚 出處：英文閱讀測驗；文章關鍵事實理解。",
+   "psg": "The life of Levi Strauss is a US success story. A German who immigrated to America in 1847 at age nineteen, Levi Strauss began by selling needles, thread, and buttons in New York. On the invitation of his brother-in-law, he sailed to San Francisco in 1853. Gold had been discovered in California a few years before, and the Gold Rush had begun. The population exploded as more and more people came to try to get rich overnight. Suddenly, thousands of people started mining for gold. Strauss noticed that the miners complained that their pants were always tearing easily and that the pockets ripped apart as soon as one put a few nuggets in them. Levi Strauss saw a business opportunity. He began making pants out of some heavy brown canvas he had brought to use for tents or wagon covers. These new pants were stiff, but they sold briskly. When the original fabric was used up, Strauss went to Europe for more. What he got was a lighter, more flexible fabric from Nîmes, France, called serge de Nîmes. This cloth, which became known as denim, proved even more useful for pants, since it was just as strong but much more comfortable. With indigo, the pants were dyed the familiar blue color. Miners still complained about problems with their pockets. On the advice of Nevada tailor Jacob Davis, Strauss went to a blacksmith and had the jeans pockets reinforced with metal rivets. In 1873, they patented the popular innovation. The rivets, along with the patterned stitching on the hip pockets, became Levi trademarks."
   },
   {
    "n": 25,
@@ -379,7 +374,8 @@ window.APP_EXAM_PAPERS['pol-103-1-c002'] = {
     "Serge de Nîmes is a kind of blue dye."
    ],
    "a": 0,
-   "exp": "✅ (A) Strauss once sold needles and buttons in New York. 為正確敘述，第一段明確提及他在紐約時以販賣針、線及鈕扣起家。\n❌ (B) 敘述錯誤，第二段指明淘金熱（Gold Rush）發生在加州（California），而非內華達州。\n❌ (C) 敘述錯誤，第三段提到帆布褲雖硬（stiff），但銷售極佳（sold briskly），並非少有人買。\n❌ (D) 敘述錯誤，serge de Nîmes 是產自法國尼姆的一種布料（即丹寧布），藍色染料則是靛藍（indigo）。\n📚 出處：英文閱讀測驗；文章綜合細節是非判斷。"
+   "exp": "✅ (A) Strauss once sold needles and buttons in New York. 為正確敘述，第一段明確提及他在紐約時以販賣針、線及鈕扣起家。\n❌ (B) 敘述錯誤，第二段指明淘金熱（Gold Rush）發生在加州（California），而非內華達州。\n❌ (C) 敘述錯誤，第三段提到帆布褲雖硬（stiff），但銷售極佳（sold briskly），並非少有人買。\n❌ (D) 敘述錯誤，serge de Nîmes 是產自法國尼姆的一種布料（即丹寧布），藍色染料則是靛藍（indigo）。\n📚 出處：英文閱讀測驗；文章綜合細節是非判斷。",
+   "psg": "The life of Levi Strauss is a US success story. A German who immigrated to America in 1847 at age nineteen, Levi Strauss began by selling needles, thread, and buttons in New York. On the invitation of his brother-in-law, he sailed to San Francisco in 1853. Gold had been discovered in California a few years before, and the Gold Rush had begun. The population exploded as more and more people came to try to get rich overnight. Suddenly, thousands of people started mining for gold. Strauss noticed that the miners complained that their pants were always tearing easily and that the pockets ripped apart as soon as one put a few nuggets in them. Levi Strauss saw a business opportunity. He began making pants out of some heavy brown canvas he had brought to use for tents or wagon covers. These new pants were stiff, but they sold briskly. When the original fabric was used up, Strauss went to Europe for more. What he got was a lighter, more flexible fabric from Nîmes, France, called serge de Nîmes. This cloth, which became known as denim, proved even more useful for pants, since it was just as strong but much more comfortable. With indigo, the pants were dyed the familiar blue color. Miners still complained about problems with their pockets. On the advice of Nevada tailor Jacob Davis, Strauss went to a blacksmith and had the jeans pockets reinforced with metal rivets. In 1873, they patented the popular innovation. The rivets, along with the patterned stitching on the hip pockets, became Levi trademarks."
   },
   {
    "n": 26,
@@ -697,7 +693,8 @@ window.APP_EXAM_PAPERS['pol-103-1-c002'] = {
    "a": 0,
    "needfig": true,
    "fig": "img/q/103070_401_0203_46.webp",
-   "exp": "✅ (A) A Cat Personality Test to Match Cats with Owners 是最佳標題。全文主旨介紹「Feline-ality」貓咪性格測驗計畫，旨在透過評估貓咪性格以配對最合適的認養人，提高收養成功率。\n❌ (B) 錯誤，Monsma 是動物救援聯盟主管而非科學家，文章重點在配對計畫而非科學研究。\n❌ (C) 錯誤，華盛頓特區的動物庇護所僅為試行該計畫的機構之一，非文章探討主題。\n❌ (D) 錯誤，該計畫目的在於「評估與媒合」現有性格，並非「改善或訓練」貓咪的社交能力。\n📚 出處：英文閱讀測驗；文章主旨與最佳標題判讀。"
+   "exp": "✅ (A) A Cat Personality Test to Match Cats with Owners 是最佳標題。全文主旨介紹「Feline-ality」貓咪性格測驗計畫，旨在透過評估貓咪性格以配對最合適的認養人，提高收養成功率。\n❌ (B) 錯誤，Monsma 是動物救援聯盟主管而非科學家，文章重點在配對計畫而非科學研究。\n❌ (C) 錯誤，華盛頓特區的動物庇護所僅為試行該計畫的機構之一，非文章探討主題。\n❌ (D) 錯誤，該計畫目的在於「評估與媒合」現有性格，並非「改善或訓練」貓咪的社交能力。\n📚 出處：英文閱讀測驗；文章主旨與最佳標題判讀。",
+   "psg": "Jim Monsma of the Washington Animal Rescue League in Washington D.C. is now using the Feline-ality program, a personality test designed to match cats with prospective owners. The program assesses a variety of behaviors in individual cats, and then tallies those assessments to place the cat into nine personality categories, which can be matched with a family’s situation and desires. It’s not unlike a magazine quiz to find out “Which kind of cat are you?” The program is used at 45 shelters, with additional facilities preparing to use it. As part of the personality test on a cat named Barnaby, Monsma brings Barnaby into an unfamiliar room and opens his cat carrier. Barnaby shoots out and takes charge, checking out the room and everything in it. Monsma uses a stopwatch to track how much time Barnaby spends on social interactions. For example, he adds up how many seconds Barnaby spends trying to get on his lap. He also monitors his noises and blink rate, both indicators of sociability. Monsma then initiates some interactions, offering a hand, three different toys, and hugs. Each transaction earns Barnaby some points. His total comes out high on both scales—he’s both highly sociable and highly confident. Equally important to the Feline-ality program is the fact that people differ, too. Adopters fill out a questionnaire and the results give them a color code, telling them which set of personality types would be best for them to consider. The program aims to end animal-human mismatches, often a reason cats are returned to the shelter, Monsma says. He says the program has helped to increase adoption in shelters that have tested the Feline-ality program, partly because people find the process fun."
   },
   {
    "n": 47,
@@ -711,7 +708,8 @@ window.APP_EXAM_PAPERS['pol-103-1-c002'] = {
     "Monitor some indicators of the cat’s sociability."
    ],
    "a": 2,
-   "exp": "✅ (C) Offer the cat some food to see how fast he eats. 未在測驗中執行。第二段詳細描述互動過程包括提供手、三種玩具與擁抱，完全未提及給予食物或測量進食速度。\n❌ (A) 步驟有執行，第二段提到將 Barnaby 帶入陌生房間（unfamiliar room），即貓咪未去過的新環境。\n❌ (B) 步驟有執行，第二段提到使用碼錶記錄花在社交互動上的時間（track how much time Barnaby spends on social interactions）。\n❌ (D) 步驟有執行，第二段提到監測叫聲與眨眼頻率等社交指標（noises and blink rate, both indicators of sociability）。\n📚 出處：英文閱讀測驗；細節事實反向檢驗。"
+   "exp": "✅ (C) Offer the cat some food to see how fast he eats. 未在測驗中執行。第二段詳細描述互動過程包括提供手、三種玩具與擁抱，完全未提及給予食物或測量進食速度。\n❌ (A) 步驟有執行，第二段提到將 Barnaby 帶入陌生房間（unfamiliar room），即貓咪未去過的新環境。\n❌ (B) 步驟有執行，第二段提到使用碼錶記錄花在社交互動上的時間（track how much time Barnaby spends on social interactions）。\n❌ (D) 步驟有執行，第二段提到監測叫聲與眨眼頻率等社交指標（noises and blink rate, both indicators of sociability）。\n📚 出處：英文閱讀測驗；細節事實反向檢驗。",
+   "psg": "Jim Monsma of the Washington Animal Rescue League in Washington D.C. is now using the Feline-ality program, a personality test designed to match cats with prospective owners. The program assesses a variety of behaviors in individual cats, and then tallies those assessments to place the cat into nine personality categories, which can be matched with a family’s situation and desires. It’s not unlike a magazine quiz to find out “Which kind of cat are you?” The program is used at 45 shelters, with additional facilities preparing to use it. As part of the personality test on a cat named Barnaby, Monsma brings Barnaby into an unfamiliar room and opens his cat carrier. Barnaby shoots out and takes charge, checking out the room and everything in it. Monsma uses a stopwatch to track how much time Barnaby spends on social interactions. For example, he adds up how many seconds Barnaby spends trying to get on his lap. He also monitors his noises and blink rate, both indicators of sociability. Monsma then initiates some interactions, offering a hand, three different toys, and hugs. Each transaction earns Barnaby some points. His total comes out high on both scales—he’s both highly sociable and highly confident. Equally important to the Feline-ality program is the fact that people differ, too. Adopters fill out a questionnaire and the results give them a color code, telling them which set of personality types would be best for them to consider. The program aims to end animal-human mismatches, often a reason cats are returned to the shelter, Monsma says. He says the program has helped to increase adoption in shelters that have tested the Feline-ality program, partly because people find the process fun."
   },
   {
    "n": 48,
@@ -727,7 +725,8 @@ window.APP_EXAM_PAPERS['pol-103-1-c002'] = {
    "a": 2,
    "needfig": true,
    "fig": "img/q/103070_401_0203_48.webp",
-   "exp": "✅ (C) More cats have been adopted than before in shelters that use the program. 為正確敘述。第四段末句指出試辦該計畫的收容所貓咪認養率明顯提高（helped to increase adoption）。\n❌ (A) 敘述錯誤，第四段指出認養人覺得此過程十分有趣（find the process fun），並非浪費時間。\n❌ (B) 敘述錯誤，第一段指出已有 45 家收容所採用，並有更多機構籌備中，非僅有一家。\n❌ (D) 敘述錯誤，第三段首句即指出認養人的性格差異「同等重要」（Equally important），並未偏重貓咪。\n📚 出處：英文閱讀測驗；文章事實是非判斷。"
+   "exp": "✅ (C) More cats have been adopted than before in shelters that use the program. 為正確敘述。第四段末句指出試辦該計畫的收容所貓咪認養率明顯提高（helped to increase adoption）。\n❌ (A) 敘述錯誤，第四段指出認養人覺得此過程十分有趣（find the process fun），並非浪費時間。\n❌ (B) 敘述錯誤，第一段指出已有 45 家收容所採用，並有更多機構籌備中，非僅有一家。\n❌ (D) 敘述錯誤，第三段首句即指出認養人的性格差異「同等重要」（Equally important），並未偏重貓咪。\n📚 出處：英文閱讀測驗；文章事實是非判斷。",
+   "psg": "Jim Monsma of the Washington Animal Rescue League in Washington D.C. is now using the Feline-ality program, a personality test designed to match cats with prospective owners. The program assesses a variety of behaviors in individual cats, and then tallies those assessments to place the cat into nine personality categories, which can be matched with a family’s situation and desires. It’s not unlike a magazine quiz to find out “Which kind of cat are you?” The program is used at 45 shelters, with additional facilities preparing to use it. As part of the personality test on a cat named Barnaby, Monsma brings Barnaby into an unfamiliar room and opens his cat carrier. Barnaby shoots out and takes charge, checking out the room and everything in it. Monsma uses a stopwatch to track how much time Barnaby spends on social interactions. For example, he adds up how many seconds Barnaby spends trying to get on his lap. He also monitors his noises and blink rate, both indicators of sociability. Monsma then initiates some interactions, offering a hand, three different toys, and hugs. Each transaction earns Barnaby some points. His total comes out high on both scales—he’s both highly sociable and highly confident. Equally important to the Feline-ality program is the fact that people differ, too. Adopters fill out a questionnaire and the results give them a color code, telling them which set of personality types would be best for them to consider. The program aims to end animal-human mismatches, often a reason cats are returned to the shelter, Monsma says. He says the program has helped to increase adoption in shelters that have tested the Feline-ality program, partly because people find the process fun."
   },
   {
    "n": 49,
@@ -741,7 +740,8 @@ window.APP_EXAM_PAPERS['pol-103-1-c002'] = {
     "In the construction plan for a shelter."
    ],
    "a": 1,
-   "exp": "✅ (B) In a newspaper.（報紙）最為可能。文章報導動物收容所引進貓咪個性測驗的新進展，引述負責人言論與實際案例，兼具生活趣味與時事資訊，典型屬於報紙新聞或生活專題。\n❌ (A) 百科全書（encyclopedia）多記載體系完整之定論知識，較少刊載特定機構現行試辦活動的特寫報導。\n❌ (C) 化學教科書（chemistry textbook）內容為物質科學與化學原理，與動物領養及性格測驗毫無關聯。\n❌ (D) 收容所建造計畫（construction plan）屬於建築工程與設施規劃文件，非報導性文章。\n📚 出處：英文閱讀測驗；文章體裁與刊載來源推論。"
+   "exp": "✅ (B) In a newspaper.（報紙）最為可能。文章報導動物收容所引進貓咪個性測驗的新進展，引述負責人言論與實際案例，兼具生活趣味與時事資訊，典型屬於報紙新聞或生活專題。\n❌ (A) 百科全書（encyclopedia）多記載體系完整之定論知識，較少刊載特定機構現行試辦活動的特寫報導。\n❌ (C) 化學教科書（chemistry textbook）內容為物質科學與化學原理，與動物領養及性格測驗毫無關聯。\n❌ (D) 收容所建造計畫（construction plan）屬於建築工程與設施規劃文件，非報導性文章。\n📚 出處：英文閱讀測驗；文章體裁與刊載來源推論。",
+   "psg": "Jim Monsma of the Washington Animal Rescue League in Washington D.C. is now using the Feline-ality program, a personality test designed to match cats with prospective owners. The program assesses a variety of behaviors in individual cats, and then tallies those assessments to place the cat into nine personality categories, which can be matched with a family’s situation and desires. It’s not unlike a magazine quiz to find out “Which kind of cat are you?” The program is used at 45 shelters, with additional facilities preparing to use it. As part of the personality test on a cat named Barnaby, Monsma brings Barnaby into an unfamiliar room and opens his cat carrier. Barnaby shoots out and takes charge, checking out the room and everything in it. Monsma uses a stopwatch to track how much time Barnaby spends on social interactions. For example, he adds up how many seconds Barnaby spends trying to get on his lap. He also monitors his noises and blink rate, both indicators of sociability. Monsma then initiates some interactions, offering a hand, three different toys, and hugs. Each transaction earns Barnaby some points. His total comes out high on both scales—he’s both highly sociable and highly confident. Equally important to the Feline-ality program is the fact that people differ, too. Adopters fill out a questionnaire and the results give them a color code, telling them which set of personality types would be best for them to consider. The program aims to end animal-human mismatches, often a reason cats are returned to the shelter, Monsma says. He says the program has helped to increase adoption in shelters that have tested the Feline-ality program, partly because people find the process fun."
   },
   {
    "n": 50,
@@ -755,7 +755,8 @@ window.APP_EXAM_PAPERS['pol-103-1-c002'] = {
     "Shelters."
    ],
    "a": 3,
-   "exp": "✅ (D) Shelters（收容所/庇護所）為正確指涉。第一段最後一句「The program is used at 45 shelters, with additional facilities preparing to use it」，facilities 作為同義代名詞承接前述之 shelters，指其他準備採行該計畫的動物收容機構。\n❌ (A) Scientists 是「科學家」，facilities 為名詞「設施、機構」，並非指涉人類。\n❌ (B) Programs 是「計畫、方案」，facilities 是引進並執行該方案的場所，非方案本身。\n❌ (C) Owners 是「飼主、領養人」，為自然人，與表示機構設施的 facilities 不符。\n📚 出處：英文閱讀測驗；代名詞與同義字詞指涉理解。"
+   "exp": "✅ (D) Shelters（收容所/庇護所）為正確指涉。第一段最後一句「The program is used at 45 shelters, with additional facilities preparing to use it」，facilities 作為同義代名詞承接前述之 shelters，指其他準備採行該計畫的動物收容機構。\n❌ (A) Scientists 是「科學家」，facilities 為名詞「設施、機構」，並非指涉人類。\n❌ (B) Programs 是「計畫、方案」，facilities 是引進並執行該方案的場所，非方案本身。\n❌ (C) Owners 是「飼主、領養人」，為自然人，與表示機構設施的 facilities 不符。\n📚 出處：英文閱讀測驗；代名詞與同義字詞指涉理解。",
+   "psg": "Jim Monsma of the Washington Animal Rescue League in Washington D.C. is now using the Feline-ality program, a personality test designed to match cats with prospective owners. The program assesses a variety of behaviors in individual cats, and then tallies those assessments to place the cat into nine personality categories, which can be matched with a family’s situation and desires. It’s not unlike a magazine quiz to find out “Which kind of cat are you?” The program is used at 45 shelters, with additional facilities preparing to use it. As part of the personality test on a cat named Barnaby, Monsma brings Barnaby into an unfamiliar room and opens his cat carrier. Barnaby shoots out and takes charge, checking out the room and everything in it. Monsma uses a stopwatch to track how much time Barnaby spends on social interactions. For example, he adds up how many seconds Barnaby spends trying to get on his lap. He also monitors his noises and blink rate, both indicators of sociability. Monsma then initiates some interactions, offering a hand, three different toys, and hugs. Each transaction earns Barnaby some points. His total comes out high on both scales—he’s both highly sociable and highly confident. Equally important to the Feline-ality program is the fact that people differ, too. Adopters fill out a questionnaire and the results give them a color code, telling them which set of personality types would be best for them to consider. The program aims to end animal-human mismatches, often a reason cats are returned to the shelter, Monsma says. He says the program has helped to increase adoption in shelters that have tested the Feline-ality program, partly because people find the process fun."
   }
  ]
 };

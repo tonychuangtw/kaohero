@@ -1059,7 +1059,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d007'] = {
     "Maria Kirche",
     "Kloster Reichenau",
     "Kloster Saint Augustin",
-    "Kloster BregenzDu brauchst Mut um Nein zu sagen."
+    "Kloster Bregenz"
    ],
    "a": 1,
    "exp": "✅ (B) 文中說 die größte Insel Reichenau mit ihrem gleichnamigen Kloster（賴興瑙島與同名的修道院），gleichnamig 即「同名」，故修道院叫 Kloster Reichenau，且列入 UNESCO 世界文化遺產。\n❌ (A) Maria Kirche 只是常見的教堂名稱，文中未提及。\n❌ (C) Saint Augustin 是法語形式的名稱，與這座島上的本篤會修道院無關。\n❌ (D) 布雷根茲在湖的奧地利岸，文中只提到那裡的音樂節（Bregenzer Festspiele），不是賴興瑙島上的修道院。\n📚 出處：Bodensee-Region 短文（Insel Reichenau, gleichnamiges Kloster, UNESCO-Welterbe）"
@@ -1068,65 +1068,61 @@ window.APP_EXAM_PAPERS['tou-106-1-d007'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 76 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "sind",
+    "werden",
+    "haben",
+    "möchten"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/106040_404_0409_76.webp",
-   "exp": "✅ (B) 原句 So werden oft Jugendliche gesehen 是被動語態現在式：werden + 過去分詞 gesehen，意為「青少年常被這樣看待」，承接前一句別人貼上的標籤 faul, arrogant, gewalttätig und kriminell。\n❌ (A) sein + Partizip II 只表狀態結果，sehen 不能構成這種狀態被動。\n❌ (C) haben + gesehen 是主動完成式，但 Jugendliche 在句中是被看的對象，不是看的人。\n❌ (D) möchten 是情態動詞，後面須接原形 sehen，不能接過去分詞。\n📚 出處：被動語態 werden + Partizip II"
+   "exp": "✅ (B) 原句 So werden oft Jugendliche gesehen 是被動語態現在式：werden + 過去分詞 gesehen，意為「青少年常被這樣看待」，承接前一句別人貼上的標籤 faul, arrogant, gewalttätig und kriminell。\n❌ (A) sein + Partizip II 只表狀態結果，sehen 不能構成這種狀態被動。\n❌ (C) haben + gesehen 是主動完成式，但 Jugendliche 在句中是被看的對象，不是看的人。\n❌ (D) möchten 是情態動詞，後面須接原形 sehen，不能接過去分詞。\n📚 出處：被動語態 werden + Partizip II",
+   "psg": "Du brauchst Mut um Nein zu sagen. Faul, arrogant, gewalttätig und kriminell. So 76 oft Jugendliche gesehen, die scheinbar ziellos in Jugendgangs die Zeit totschlagen. Was aber wirklich dahintersteckt, fragen die 77 . Jugendliche, die keine Anerkennung in ihrer Familie und keine Erfolge im sozialen Umfeld finden, suchen ihren Platz in Gruppen am Rande der Gesellschaft. Um richtig dazugehören, nehmen sie oft das kriminelle Verhalten ihrer neuen Clique an, auch wenn sie dieses Verhalten eigentlich nicht für richtig halten. Die Aktion „Welt ohne Gewalt“ mit ihrem Motto „Bleib stark!“ möchte den Jugendlichen zeigen, 78 es Ausdruck von Stärke und Selbstbewusstsein ist, auf Gewalt zu verzichten. Die jungen Menschen werden dabei unterstützt, ihre Talente und Fähigkeiten zu 79 . Der Gesellschaft und Politik bringt die Ursachen für das extreme Verhalten der Jugendlichen aufgezeigt werden. Denn nur wenn sich an der sozialen Ausgrenzung, Armut sowie den fehlenden Bildungsabschlüssen und mangelnden Zukunftsperspektiven der Jugendlichen etwas ändert, werden diese wieder Mut und insbesondere Hoffnung auf eine bessere Zukunft finden."
   },
   {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 77 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "wenigsten",
+    "wenigen",
+    "stellen",
+    "sollen"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/106040_404_0409_77.webp",
-   "exp": "✅ (A) Was aber wirklich dahintersteckt, fragen die wenigsten.（但真正的原因是什麼，極少有人去問。）wenigst- 是 wenig 的最高級，加定冠詞名詞化指人，作句子主詞。\n❌ (B) die wenigen 指「那少數（已知的）人」，須有前文所指，此處慣用的是最高級 die wenigsten。\n❌ (C) stellen 是動詞，句中變位動詞已是 fragen，不能再拿一個原形動詞當主詞。\n❌ (D) sollen 是情態動詞，同樣無法充當 fragen 的主詞。\n📚 出處：形容詞最高級名詞化（die wenigsten）"
+   "exp": "✅ (A) Was aber wirklich dahintersteckt, fragen die wenigsten.（但真正的原因是什麼，極少有人去問。）wenigst- 是 wenig 的最高級，加定冠詞名詞化指人，作句子主詞。\n❌ (B) die wenigen 指「那少數（已知的）人」，須有前文所指，此處慣用的是最高級 die wenigsten。\n❌ (C) stellen 是動詞，句中變位動詞已是 fragen，不能再拿一個原形動詞當主詞。\n❌ (D) sollen 是情態動詞，同樣無法充當 fragen 的主詞。\n📚 出處：形容詞最高級名詞化（die wenigsten）",
+   "psg": "Du brauchst Mut um Nein zu sagen. Faul, arrogant, gewalttätig und kriminell. So 76 oft Jugendliche gesehen, die scheinbar ziellos in Jugendgangs die Zeit totschlagen. Was aber wirklich dahintersteckt, fragen die 77 . Jugendliche, die keine Anerkennung in ihrer Familie und keine Erfolge im sozialen Umfeld finden, suchen ihren Platz in Gruppen am Rande der Gesellschaft. Um richtig dazugehören, nehmen sie oft das kriminelle Verhalten ihrer neuen Clique an, auch wenn sie dieses Verhalten eigentlich nicht für richtig halten. Die Aktion „Welt ohne Gewalt“ mit ihrem Motto „Bleib stark!“ möchte den Jugendlichen zeigen, 78 es Ausdruck von Stärke und Selbstbewusstsein ist, auf Gewalt zu verzichten. Die jungen Menschen werden dabei unterstützt, ihre Talente und Fähigkeiten zu 79 . Der Gesellschaft und Politik bringt die Ursachen für das extreme Verhalten der Jugendlichen aufgezeigt werden. Denn nur wenn sich an der sozialen Ausgrenzung, Armut sowie den fehlenden Bildungsabschlüssen und mangelnden Zukunftsperspektiven der Jugendlichen etwas ändert, werden diese wieder Mut und insbesondere Hoffnung auf eine bessere Zukunft finden."
   },
   {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 78 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "ob",
+    "obwohl",
+    "dass",
+    "trotzdem"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/106040_404_0409_78.webp",
-   "exp": "✅ (C) 句構是 zeigen, dass es … Ausdruck von Stärke ist, auf Gewalt zu verzichten（讓青少年看見：放棄暴力才是力量與自信的展現）。dass 引導受詞子句，es 是先行虛主詞，指向後面的 zu 不定式片語，變位動詞 ist 置子句句尾。\n❌ (A) ob 表「是否」，這個宣導行動要傳達的是明確主張，不是提出疑問。\n❌ (B) obwohl（雖然）表讓步，前後文沒有轉折關係。\n❌ (D) trotzdem 是副詞，不能引導從屬子句（句中動詞 ist 已後置）。\n📚 出處：受詞子句連接詞 dass 與虛主詞 es + zu-Infinitiv"
+   "exp": "✅ (C) 句構是 zeigen, dass es … Ausdruck von Stärke ist, auf Gewalt zu verzichten（讓青少年看見：放棄暴力才是力量與自信的展現）。dass 引導受詞子句，es 是先行虛主詞，指向後面的 zu 不定式片語，變位動詞 ist 置子句句尾。\n❌ (A) ob 表「是否」，這個宣導行動要傳達的是明確主張，不是提出疑問。\n❌ (B) obwohl（雖然）表讓步，前後文沒有轉折關係。\n❌ (D) trotzdem 是副詞，不能引導從屬子句（句中動詞 ist 已後置）。\n📚 出處：受詞子句連接詞 dass 與虛主詞 es + zu-Infinitiv",
+   "psg": "Du brauchst Mut um Nein zu sagen. Faul, arrogant, gewalttätig und kriminell. So 76 oft Jugendliche gesehen, die scheinbar ziellos in Jugendgangs die Zeit totschlagen. Was aber wirklich dahintersteckt, fragen die 77 . Jugendliche, die keine Anerkennung in ihrer Familie und keine Erfolge im sozialen Umfeld finden, suchen ihren Platz in Gruppen am Rande der Gesellschaft. Um richtig dazugehören, nehmen sie oft das kriminelle Verhalten ihrer neuen Clique an, auch wenn sie dieses Verhalten eigentlich nicht für richtig halten. Die Aktion „Welt ohne Gewalt“ mit ihrem Motto „Bleib stark!“ möchte den Jugendlichen zeigen, 78 es Ausdruck von Stärke und Selbstbewusstsein ist, auf Gewalt zu verzichten. Die jungen Menschen werden dabei unterstützt, ihre Talente und Fähigkeiten zu 79 . Der Gesellschaft und Politik bringt die Ursachen für das extreme Verhalten der Jugendlichen aufgezeigt werden. Denn nur wenn sich an der sozialen Ausgrenzung, Armut sowie den fehlenden Bildungsabschlüssen und mangelnden Zukunftsperspektiven der Jugendlichen etwas ändert, werden diese wieder Mut und insbesondere Hoffnung auf eine bessere Zukunft finden."
   },
   {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 79 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "entfalten",
+    "entfaltet",
+    "fördert",
+    "verlangen"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/106040_404_0409_79.webp",
-   "exp": "✅ (A) ihre Talente und Fähigkeiten zu entfalten——zu 之後必須接動詞原形，entfalten（施展、發揮）與 Talente、Fähigkeiten 是標準搭配。\n❌ (B) entfaltet 是變位形式或過去分詞，不能接在 zu 後面。\n❌ (C) fördert 同樣是變位形式，且 fördern（促進）的動作者是外界，語態與此處「青少年發揮自己的才能」不合。\n❌ (D) verlangen 是「要求」，「要求自己的天賦」語意不通。\n📚 出處：zu + Infinitiv 結構與搭配 Talente entfalten"
+   "exp": "✅ (A) ihre Talente und Fähigkeiten zu entfalten——zu 之後必須接動詞原形，entfalten（施展、發揮）與 Talente、Fähigkeiten 是標準搭配。\n❌ (B) entfaltet 是變位形式或過去分詞，不能接在 zu 後面。\n❌ (C) fördert 同樣是變位形式，且 fördern（促進）的動作者是外界，語態與此處「青少年發揮自己的才能」不合。\n❌ (D) verlangen 是「要求」，「要求自己的天賦」語意不通。\n📚 出處：zu + Infinitiv 結構與搭配 Talente entfalten",
+   "psg": "Du brauchst Mut um Nein zu sagen. Faul, arrogant, gewalttätig und kriminell. So 76 oft Jugendliche gesehen, die scheinbar ziellos in Jugendgangs die Zeit totschlagen. Was aber wirklich dahintersteckt, fragen die 77 . Jugendliche, die keine Anerkennung in ihrer Familie und keine Erfolge im sozialen Umfeld finden, suchen ihren Platz in Gruppen am Rande der Gesellschaft. Um richtig dazugehören, nehmen sie oft das kriminelle Verhalten ihrer neuen Clique an, auch wenn sie dieses Verhalten eigentlich nicht für richtig halten. Die Aktion „Welt ohne Gewalt“ mit ihrem Motto „Bleib stark!“ möchte den Jugendlichen zeigen, 78 es Ausdruck von Stärke und Selbstbewusstsein ist, auf Gewalt zu verzichten. Die jungen Menschen werden dabei unterstützt, ihre Talente und Fähigkeiten zu 79 . Der Gesellschaft und Politik bringt die Ursachen für das extreme Verhalten der Jugendlichen aufgezeigt werden. Denn nur wenn sich an der sozialen Ausgrenzung, Armut sowie den fehlenden Bildungsabschlüssen und mangelnden Zukunftsperspektiven der Jugendlichen etwas ändert, werden diese wieder Mut und insbesondere Hoffnung auf eine bessere Zukunft finden."
   },
   {
    "n": 80,
@@ -1140,7 +1136,8 @@ window.APP_EXAM_PAPERS['tou-106-1-d007'] = {
     "Man sollte faul und arrogant sein, damit man seine Stärke zeigen kann."
    ],
    "a": 1,
-   "exp": "✅ (B) 文中說 Die Aktion Welt ohne Gewalt mit ihrem Motto Bleib stark! möchte den Jugendlichen zeigen, dass es Ausdruck von Stärke ist, auf Gewalt zu verzichten——「堅強」指的是不因為同儕都動粗就跟著暴力，守住自己原本的樣子。\n❌ (A) 要比別人強、在衝突中取勝，正是這個反暴力行動要破除的觀念。\n❌ (C) 文中談的是內在立場的堅定，不是用外表展現強壯。\n❌ (D) faul 與 arrogant 是文章開頭列出的刻板印象標籤，不是行動所提倡的態度。\n📚 出處：短文 Du brauchst Mut um Nein zu sagen（Motto Bleib stark!）"
+   "exp": "✅ (B) 文中說 Die Aktion Welt ohne Gewalt mit ihrem Motto Bleib stark! möchte den Jugendlichen zeigen, dass es Ausdruck von Stärke ist, auf Gewalt zu verzichten——「堅強」指的是不因為同儕都動粗就跟著暴力，守住自己原本的樣子。\n❌ (A) 要比別人強、在衝突中取勝，正是這個反暴力行動要破除的觀念。\n❌ (C) 文中談的是內在立場的堅定，不是用外表展現強壯。\n❌ (D) faul 與 arrogant 是文章開頭列出的刻板印象標籤，不是行動所提倡的態度。\n📚 出處：短文 Du brauchst Mut um Nein zu sagen（Motto Bleib stark!）",
+   "psg": "Du brauchst Mut um Nein zu sagen. Faul, arrogant, gewalttätig und kriminell. So 76 oft Jugendliche gesehen, die scheinbar ziellos in Jugendgangs die Zeit totschlagen. Was aber wirklich dahintersteckt, fragen die 77 . Jugendliche, die keine Anerkennung in ihrer Familie und keine Erfolge im sozialen Umfeld finden, suchen ihren Platz in Gruppen am Rande der Gesellschaft. Um richtig dazugehören, nehmen sie oft das kriminelle Verhalten ihrer neuen Clique an, auch wenn sie dieses Verhalten eigentlich nicht für richtig halten. Die Aktion „Welt ohne Gewalt“ mit ihrem Motto „Bleib stark!“ möchte den Jugendlichen zeigen, 78 es Ausdruck von Stärke und Selbstbewusstsein ist, auf Gewalt zu verzichten. Die jungen Menschen werden dabei unterstützt, ihre Talente und Fähigkeiten zu 79 . Der Gesellschaft und Politik bringt die Ursachen für das extreme Verhalten der Jugendlichen aufgezeigt werden. Denn nur wenn sich an der sozialen Ausgrenzung, Armut sowie den fehlenden Bildungsabschlüssen und mangelnden Zukunftsperspektiven der Jugendlichen etwas ändert, werden diese wieder Mut und insbesondere Hoffnung auf eine bessere Zukunft finden."
   }
  ]
 };

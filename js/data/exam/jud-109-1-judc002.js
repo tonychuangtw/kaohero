@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['jud-109-1-judc002'] = {
     "aided",
     "inspired",
     "burst",
-    "operated請依下文回答第 41 題至第 45 題In 1271, 17-year-old Marco Polo left Venice to begin one of the most amazing odysseys of all time. Marco,"
+    "operated"
    ],
    "a": 1,
    "exp": "✅ (B) 「inspire someone to do」意思是「激勵某人去做」，句意：馬拉拉驚人的勇氣激勵了許多女孩去研究政治、性別議題、社會正義與和平。\n❌ (A) 「aided」意思是「幫助」，較少用「aid someone to do」的句型，且與「勇氣」搭配不自然。\n❌ (C) 「burst」意思是「爆裂」，語意完全不合。\n❌ (D) 「operated」意思是「操作、經營」，不能用在勇氣影響他人。\n📚 出處：英文字彙・動詞句型（inspire sb. to V）"
@@ -579,81 +579,76 @@ window.APP_EXAM_PAPERS['jud-109-1-judc002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "restored",
+    "destroyed",
+    "changed",
+    "spoiled"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/109130_301_0219_41.webp",
-   "exp": "✅ (C) 「changed」意思是「改變」，句意：馬可波羅見聞並報導的奧祕，不僅「改變」了他的一生，也改變了歐洲人的生活。\n❌ (A) 「restored」意思是「恢復」，他的見聞帶來新事物，不是恢復原狀。\n❌ (B) 「destroyed」意思是「摧毀」，文章對他的旅程是正面描述，語意不合。\n❌ (D) 「spoiled」意思是「破壞、寵壞」，同樣是負面語意，不合文意。\n📚 出處：英文克漏字・上下文語意判斷（Marco Polo 文章第41題）"
+   "exp": "✅ (C) 「changed」意思是「改變」，句意：馬可波羅見聞並報導的奧祕，不僅「改變」了他的一生，也改變了歐洲人的生活。\n❌ (A) 「restored」意思是「恢復」，他的見聞帶來新事物，不是恢復原狀。\n❌ (B) 「destroyed」意思是「摧毀」，文章對他的旅程是正面描述，語意不合。\n❌ (D) 「spoiled」意思是「破壞、寵壞」，同樣是負面語意，不合文意。\n📚 出處：英文克漏字・上下文語意判斷（Marco Polo 文章第41題）",
+   "psg": "In 1271, 17-year-old Marco Polo left Venice to begin one of the most amazing odysseys of all time. Marco, along with his father Nicolo and his uncle Maffeo, was about to enter Asia, a land completely unknown to Europe. The mysteries that Marco Polo saw and reported 41 not only his life but also the lives of Europeans in general. Marco Polo was amazed by the wonders and riches he saw. The sophistication of the Orient made Europe seem 42 . While the weavers of Venice were just learning to work with silk, Oriental weavers had been producing exquisite brocade for centuries. In making porcelain, Oriental 43 had long used techniques that were unknown in the West. Throughout the empire of Kublai Khan, money made of paper was used for business 44 , something unheard of in Europe. In all, Marco Polo spent 24 years 45 the Eastern world from Venice to Cathay. The diary of his travels remains a remarkable tale of adventure as well as a record of the Orient of the thirteenth century."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "primitive",
+    "advanced",
+    "modernized",
+    "scientific"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/109130_301_0219_42.webp",
-   "exp": "✅ (A) 「primitive」意思是「原始的、落後的」，句意：東方的精緻使歐洲顯得「落後」，後文舉威尼斯織工才剛學絲織為例證。\n❌ (B) 「advanced」意思是「先進的」，與上下文東方比歐洲進步的對比相反。\n❌ (C) 「modernized」意思是「現代化的」，同樣表示進步，不合文意。\n❌ (D) 「scientific」意思是「科學的」，也是正面意思，不合對比語氣。\n📚 出處：英文克漏字・上下文語意判斷（Marco Polo 文章第42題）"
+   "exp": "✅ (A) 「primitive」意思是「原始的、落後的」，句意：東方的精緻使歐洲顯得「落後」，後文舉威尼斯織工才剛學絲織為例證。\n❌ (B) 「advanced」意思是「先進的」，與上下文東方比歐洲進步的對比相反。\n❌ (C) 「modernized」意思是「現代化的」，同樣表示進步，不合文意。\n❌ (D) 「scientific」意思是「科學的」，也是正面意思，不合對比語氣。\n📚 出處：英文克漏字・上下文語意判斷（Marco Polo 文章第42題）",
+   "psg": "In 1271, 17-year-old Marco Polo left Venice to begin one of the most amazing odysseys of all time. Marco, along with his father Nicolo and his uncle Maffeo, was about to enter Asia, a land completely unknown to Europe. The mysteries that Marco Polo saw and reported 41 not only his life but also the lives of Europeans in general. Marco Polo was amazed by the wonders and riches he saw. The sophistication of the Orient made Europe seem 42 . While the weavers of Venice were just learning to work with silk, Oriental weavers had been producing exquisite brocade for centuries. In making porcelain, Oriental 43 had long used techniques that were unknown in the West. Throughout the empire of Kublai Khan, money made of paper was used for business 44 , something unheard of in Europe. In all, Marco Polo spent 24 years 45 the Eastern world from Venice to Cathay. The diary of his travels remains a remarkable tale of adventure as well as a record of the Orient of the thirteenth century."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "architects",
+    "sailors",
+    "weavers",
+    "craftsmen"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/109130_301_0219_43.webp",
-   "exp": "✅ (D) 「craftsmen」意思是「工匠」，句意：在製作瓷器方面，東方「工匠」早已使用西方未知的技術。製作瓷器的人是工匠。\n❌ (A) 「architects」意思是「建築師」，與製作瓷器無關。\n❌ (B) 「sailors」意思是「水手」，與製作瓷器無關。\n❌ (C) 「weavers」意思是「織工」，是織布的人，前句已說過織錦，與瓷器無關。\n📚 出處：英文克漏字・上下文語意判斷（Marco Polo 文章第43題）"
+   "exp": "✅ (D) 「craftsmen」意思是「工匠」，句意：在製作瓷器方面，東方「工匠」早已使用西方未知的技術。製作瓷器的人是工匠。\n❌ (A) 「architects」意思是「建築師」，與製作瓷器無關。\n❌ (B) 「sailors」意思是「水手」，與製作瓷器無關。\n❌ (C) 「weavers」意思是「織工」，是織布的人，前句已說過織錦，與瓷器無關。\n📚 出處：英文克漏字・上下文語意判斷（Marco Polo 文章第43題）",
+   "psg": "In 1271, 17-year-old Marco Polo left Venice to begin one of the most amazing odysseys of all time. Marco, along with his father Nicolo and his uncle Maffeo, was about to enter Asia, a land completely unknown to Europe. The mysteries that Marco Polo saw and reported 41 not only his life but also the lives of Europeans in general. Marco Polo was amazed by the wonders and riches he saw. The sophistication of the Orient made Europe seem 42 . While the weavers of Venice were just learning to work with silk, Oriental weavers had been producing exquisite brocade for centuries. In making porcelain, Oriental 43 had long used techniques that were unknown in the West. Throughout the empire of Kublai Khan, money made of paper was used for business 44 , something unheard of in Europe. In all, Marco Polo spent 24 years 45 the Eastern world from Venice to Cathay. The diary of his travels remains a remarkable tale of adventure as well as a record of the Orient of the thirteenth century."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "transitions",
+    "transactions",
+    "translation",
+    "transformation"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/109130_301_0219_44.webp",
-   "exp": "✅ (B) 「transactions」意思是「交易」，「business transactions」是「商業交易」，句意：在忽必烈帝國，紙幣被用於商業交易。\n❌ (A) 「transitions」意思是「轉變、過渡」，紙幣用於「商業過渡」語意不通。\n❌ (C) 「translation」意思是「翻譯」，與紙幣用途無關。\n❌ (D) 「transformation」意思是「轉型」，與紙幣用途無關。\n📚 出處：英文克漏字・字彙辨析（Marco Polo 文章第44題：business transactions）"
+   "exp": "✅ (B) 「transactions」意思是「交易」，「business transactions」是「商業交易」，句意：在忽必烈帝國，紙幣被用於商業交易。\n❌ (A) 「transitions」意思是「轉變、過渡」，紙幣用於「商業過渡」語意不通。\n❌ (C) 「translation」意思是「翻譯」，與紙幣用途無關。\n❌ (D) 「transformation」意思是「轉型」，與紙幣用途無關。\n📚 出處：英文克漏字・字彙辨析（Marco Polo 文章第44題：business transactions）",
+   "psg": "In 1271, 17-year-old Marco Polo left Venice to begin one of the most amazing odysseys of all time. Marco, along with his father Nicolo and his uncle Maffeo, was about to enter Asia, a land completely unknown to Europe. The mysteries that Marco Polo saw and reported 41 not only his life but also the lives of Europeans in general. Marco Polo was amazed by the wonders and riches he saw. The sophistication of the Orient made Europe seem 42 . While the weavers of Venice were just learning to work with silk, Oriental weavers had been producing exquisite brocade for centuries. In making porcelain, Oriental 43 had long used techniques that were unknown in the West. Throughout the empire of Kublai Khan, money made of paper was used for business 44 , something unheard of in Europe. In all, Marco Polo spent 24 years 45 the Eastern world from Venice to Cathay. The diary of his travels remains a remarkable tale of adventure as well as a record of the Orient of the thirteenth century."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "recovering",
+    "proposing",
+    "sheltering",
+    "exploring"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/109130_301_0219_45.webp",
-   "exp": "✅ (D) 「spend + 時間 + V-ing」表示花時間做某事；「exploring」意思是「探索」，句意：馬可波羅花了24年探索從威尼斯到中國的東方世界。\n❌ (A) 「recovering」意思是「恢復」，與旅行東方的語意不合。\n❌ (B) 「proposing」意思是「提議」，不能接「東方世界」作受詞表達旅行。\n❌ (C) 「sheltering」意思是「庇護」，語意不合。\n📚 出處：英文克漏字・字彙與句型（Marco Polo 文章第45題：spend time V-ing）"
+   "exp": "✅ (D) 「spend + 時間 + V-ing」表示花時間做某事；「exploring」意思是「探索」，句意：馬可波羅花了24年探索從威尼斯到中國的東方世界。\n❌ (A) 「recovering」意思是「恢復」，與旅行東方的語意不合。\n❌ (B) 「proposing」意思是「提議」，不能接「東方世界」作受詞表達旅行。\n❌ (C) 「sheltering」意思是「庇護」，語意不合。\n📚 出處：英文克漏字・字彙與句型（Marco Polo 文章第45題：spend time V-ing）",
+   "psg": "In 1271, 17-year-old Marco Polo left Venice to begin one of the most amazing odysseys of all time. Marco, along with his father Nicolo and his uncle Maffeo, was about to enter Asia, a land completely unknown to Europe. The mysteries that Marco Polo saw and reported 41 not only his life but also the lives of Europeans in general. Marco Polo was amazed by the wonders and riches he saw. The sophistication of the Orient made Europe seem 42 . While the weavers of Venice were just learning to work with silk, Oriental weavers had been producing exquisite brocade for centuries. In making porcelain, Oriental 43 had long used techniques that were unknown in the West. Throughout the empire of Kublai Khan, money made of paper was used for business 44 , something unheard of in Europe. In all, Marco Polo spent 24 years 45 the Eastern world from Venice to Cathay. The diary of his travels remains a remarkable tale of adventure as well as a record of the Orient of the thirteenth century."
   },
   {
    "n": 46,

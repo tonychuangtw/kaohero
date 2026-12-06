@@ -572,7 +572,7 @@ window.APP_EXAM_PAPERS['jud-111-1-judb002'] = {
     "domestic",
     "dramatic",
     "energetic",
-    "automatic請依下文回答第 41 題至第 45 題："
+    "automatic"
    ],
    "a": 0,
    "exp": "✅ (A) 「domestic violence」是固定說法，意思是「家庭暴力」。句意：有些受家暴的婦女因為孩子而選擇沉默。\n❌ (B) 「dramatic」是「戲劇性的」，不與 violence 構成此意。\n❌ (C) 「energetic」是「精力充沛的」，語意不合。\n❌ (D) 「automatic」是「自動的」，語意不合。\n📚 出處：英文字彙－常見搭配詞（domestic violence）"
@@ -581,76 +581,71 @@ window.APP_EXAM_PAPERS['jud-111-1-judb002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "recognize",
+    "derive",
+    "exchange",
+    "combine"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/111130_201_0206_41.webp"
+   "psg": "Communication is crucial for a social species and particularly for human infants who are dependent on others for years. When children start to learn language, they first learn to 41 words (as well as emotional tones, etc.) and only later produce words or the signs of sign language. There is no good way to 42 exactly what an infant understands, so almost all of the research has been about what words children produce. As an important first step in producing language, a child must learn to produce the sounds of her language, 43 she already can perceive. These efforts are known as babbling, and similar practice takes place in the hand movements of children learning signed languages. 44 the child can produce enough of the basic phonemes of her language, the production of words starts and there is no looking back. The generally accepted 45 is that a child learns an average of ten new words a day between the ages of 2 and 12. At the beginning, the learning is slower, more like ten words per week. With these early words, the child is able to name her experiences and communicate with her caregivers."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "hear",
+    "plan",
+    "read",
+    "tell"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/111130_201_0206_42.webp"
+   "psg": "Communication is crucial for a social species and particularly for human infants who are dependent on others for years. When children start to learn language, they first learn to 41 words (as well as emotional tones, etc.) and only later produce words or the signs of sign language. There is no good way to 42 exactly what an infant understands, so almost all of the research has been about what words children produce. As an important first step in producing language, a child must learn to produce the sounds of her language, 43 she already can perceive. These efforts are known as babbling, and similar practice takes place in the hand movements of children learning signed languages. 44 the child can produce enough of the basic phonemes of her language, the production of words starts and there is no looking back. The generally accepted 45 is that a child learns an average of ten new words a day between the ages of 2 and 12. At the beginning, the learning is slower, more like ten words per week. With these early words, the child is able to name her experiences and communicate with her caregivers."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "which",
+    "what",
+    "where",
+    "that"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/111130_201_0206_43.webp"
+   "psg": "Communication is crucial for a social species and particularly for human infants who are dependent on others for years. When children start to learn language, they first learn to 41 words (as well as emotional tones, etc.) and only later produce words or the signs of sign language. There is no good way to 42 exactly what an infant understands, so almost all of the research has been about what words children produce. As an important first step in producing language, a child must learn to produce the sounds of her language, 43 she already can perceive. These efforts are known as babbling, and similar practice takes place in the hand movements of children learning signed languages. 44 the child can produce enough of the basic phonemes of her language, the production of words starts and there is no looking back. The generally accepted 45 is that a child learns an average of ten new words a day between the ages of 2 and 12. At the beginning, the learning is slower, more like ten words per week. With these early words, the child is able to name her experiences and communicate with her caregivers."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Before",
+    "Lest",
+    "Shortly",
+    "Once"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/111130_201_0206_44.webp"
+   "psg": "Communication is crucial for a social species and particularly for human infants who are dependent on others for years. When children start to learn language, they first learn to 41 words (as well as emotional tones, etc.) and only later produce words or the signs of sign language. There is no good way to 42 exactly what an infant understands, so almost all of the research has been about what words children produce. As an important first step in producing language, a child must learn to produce the sounds of her language, 43 she already can perceive. These efforts are known as babbling, and similar practice takes place in the hand movements of children learning signed languages. 44 the child can produce enough of the basic phonemes of her language, the production of words starts and there is no looking back. The generally accepted 45 is that a child learns an average of ten new words a day between the ages of 2 and 12. At the beginning, the learning is slower, more like ten words per week. With these early words, the child is able to name her experiences and communicate with her caregivers."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "estimate",
+    "placement",
+    "objection",
+    "treatment"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/111130_201_0206_45.webp"
+   "psg": "Communication is crucial for a social species and particularly for human infants who are dependent on others for years. When children start to learn language, they first learn to 41 words (as well as emotional tones, etc.) and only later produce words or the signs of sign language. There is no good way to 42 exactly what an infant understands, so almost all of the research has been about what words children produce. As an important first step in producing language, a child must learn to produce the sounds of her language, 43 she already can perceive. These efforts are known as babbling, and similar practice takes place in the hand movements of children learning signed languages. 44 the child can produce enough of the basic phonemes of her language, the production of words starts and there is no looking back. The generally accepted 45 is that a child learns an average of ten new words a day between the ages of 2 and 12. At the beginning, the learning is slower, more like ten words per week. With these early words, the child is able to name her experiences and communicate with her caregivers."
   },
   {
    "n": 46,

@@ -990,7 +990,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d006'] = {
     "le sport de raquette",
     "le sport nautique",
     "le sport de combat",
-    "l'athlétismeC'est quoi, la Fête des lumières ?Des bougies colorées sur toutes les fenêtres et balcons, des rues pleines de monde, des façades illuminées, la"
+    "l'athlétisme"
    ],
    "a": 1,
    "exp": "✅ (B) 游泳（la natation）是在水中進行的運動，屬於水上／水上運動類（le sport nautique）。\n❌ (A) 「le sport de raquette」（球拍類運動）如網球、羽球，與游泳無關。\n❌ (C) 「le sport de combat」（格鬥類運動）如柔道、拳擊。\n❌ (D) 「l'athlétisme」（田徑）指跑、跳、投等項目，不含游泳。\n📚 出處：法語運動分類詞彙（sport nautique 水上運動）"
@@ -1007,7 +1007,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d006'] = {
     "l'origine de la Fête des lumières"
    ],
    "a": 3,
-   "exp": "✅ (D) 文章開頭以「C'est quoi, la Fête des lumières ?」發問，接著說明蠟燭、燈火與街景，全篇在介紹光明節的由來與樣貌。\n❌ (A) 「des bougies colorées」（彩色蠟燭）只是文中描述的細節之一，非全文主題。\n❌ (B) 「l'illumination」（點燈、照明）同樣只是現象描述。\n❌ (C) 「la Sainte Vierge Marie」（聖母瑪利亞）是背景因素之一，但文章主旨在說明節慶的起源。\n📚 出處：閱讀理解題（文章主旨判讀：l'origine de la Fête des lumières）"
+   "exp": "✅ (D) 文章開頭以「C'est quoi, la Fête des lumières ?」發問，接著說明蠟燭、燈火與街景，全篇在介紹光明節的由來與樣貌。\n❌ (A) 「des bougies colorées」（彩色蠟燭）只是文中描述的細節之一，非全文主題。\n❌ (B) 「l'illumination」（點燈、照明）同樣只是現象描述。\n❌ (C) 「la Sainte Vierge Marie」（聖母瑪利亞）是背景因素之一，但文章主旨在說明節慶的起源。\n📚 出處：閱讀理解題（文章主旨判讀：l'origine de la Fête des lumières）",
+   "psg": "C'est quoi, la Fête des lumières ? Des bougies colorées sur toutes les fenêtres et balcons, des rues pleines de monde, des façades illuminées, la Fête des lumières, à Lyon, attire chaque année des millions de visiteurs pendant quatre jours. D'où vient cette tradition d'allumer des bougies un peu partout dans la ville ? Pour comprendre l'origine de cette tradition, il faut remonter au 8 décembre 1852. Ce jour-là, une immense statue de la Vierge était installée au sommet de la chapelle de la colline de Fourvière. Les Lyonnais considéraient que la Vierge était à l'origine de la fin de la peste dans leur ville, deux cents ans plus tôt. La Fête des lumières célébrait l'installation de la statue. Les Lyonnais déposaient plusieurs bougies devant leur maison pour lui rendre hommage. La chapelle d'origine n'existe plus, elle a été reconstruite. Pour y accéder, il faut monter des centaines de marches ou prendre la ficelle – c'est le nom donné au funiculaire –, une sorte de train qui monte presque à la verticale ! Ce wagon transporte les gens au sommet de la colline."
   },
   {
    "n": 72,
@@ -1021,7 +1022,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d006'] = {
     "Lyon"
    ],
    "a": 3,
-   "exp": "✅ (D) 光明節（Fête des lumières）是法國里昂（Lyon）的著名節慶，文中提及 Fourvière 山丘與 Lyonnais，皆指向里昂。\n❌ (A) 「Lille」（里爾）是法國北部城市，與此節慶無關。\n❌ (B) 「la chapelle」（小教堂）是建築物，非城市名。\n❌ (C) 「la colline de Fourvière」（富維耶山丘）是里昂的地標，不是城市。\n📚 出處：法國文化常識：里昂光明節（Fête des lumières de Lyon）"
+   "exp": "✅ (D) 光明節（Fête des lumières）是法國里昂（Lyon）的著名節慶，文中提及 Fourvière 山丘與 Lyonnais，皆指向里昂。\n❌ (A) 「Lille」（里爾）是法國北部城市，與此節慶無關。\n❌ (B) 「la chapelle」（小教堂）是建築物，非城市名。\n❌ (C) 「la colline de Fourvière」（富維耶山丘）是里昂的地標，不是城市。\n📚 出處：法國文化常識：里昂光明節（Fête des lumières de Lyon）",
+   "psg": "C'est quoi, la Fête des lumières ? Des bougies colorées sur toutes les fenêtres et balcons, des rues pleines de monde, des façades illuminées, la Fête des lumières, à Lyon, attire chaque année des millions de visiteurs pendant quatre jours. D'où vient cette tradition d'allumer des bougies un peu partout dans la ville ? Pour comprendre l'origine de cette tradition, il faut remonter au 8 décembre 1852. Ce jour-là, une immense statue de la Vierge était installée au sommet de la chapelle de la colline de Fourvière. Les Lyonnais considéraient que la Vierge était à l'origine de la fin de la peste dans leur ville, deux cents ans plus tôt. La Fête des lumières célébrait l'installation de la statue. Les Lyonnais déposaient plusieurs bougies devant leur maison pour lui rendre hommage. La chapelle d'origine n'existe plus, elle a été reconstruite. Pour y accéder, il faut monter des centaines de marches ou prendre la ficelle – c'est le nom donné au funiculaire –, une sorte de train qui monte presque à la verticale ! Ce wagon transporte les gens au sommet de la colline."
   },
   {
    "n": 73,
@@ -1035,7 +1037,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d006'] = {
     "l'installation du funiculaire"
    ],
    "a": 2,
-   "exp": "✅ (C) 里昂光明節起源於 1852 年，為感謝聖母並慶祝富維耶山丘上聖母雕像（statue de la Vierge）的安置完成而點燈。\n❌ (A) 「la chapelle de la colline de Fourvière」是地點，不是節慶所慶祝的對象。\n❌ (B) 「la peste」（瘟疫）是歷史上里昂曾祈求聖母保護的背景，但節慶的直接由來是雕像安置。\n❌ (D) 「l'installation du funiculaire」（纜車的設置）與節慶起源無關。\n📚 出處：里昂光明節歷史（1852 年聖母雕像安置）"
+   "exp": "✅ (C) 里昂光明節起源於 1852 年，為感謝聖母並慶祝富維耶山丘上聖母雕像（statue de la Vierge）的安置完成而點燈。\n❌ (A) 「la chapelle de la colline de Fourvière」是地點，不是節慶所慶祝的對象。\n❌ (B) 「la peste」（瘟疫）是歷史上里昂曾祈求聖母保護的背景，但節慶的直接由來是雕像安置。\n❌ (D) 「l'installation du funiculaire」（纜車的設置）與節慶起源無關。\n📚 出處：里昂光明節歷史（1852 年聖母雕像安置）",
+   "psg": "C'est quoi, la Fête des lumières ? Des bougies colorées sur toutes les fenêtres et balcons, des rues pleines de monde, des façades illuminées, la Fête des lumières, à Lyon, attire chaque année des millions de visiteurs pendant quatre jours. D'où vient cette tradition d'allumer des bougies un peu partout dans la ville ? Pour comprendre l'origine de cette tradition, il faut remonter au 8 décembre 1852. Ce jour-là, une immense statue de la Vierge était installée au sommet de la chapelle de la colline de Fourvière. Les Lyonnais considéraient que la Vierge était à l'origine de la fin de la peste dans leur ville, deux cents ans plus tôt. La Fête des lumières célébrait l'installation de la statue. Les Lyonnais déposaient plusieurs bougies devant leur maison pour lui rendre hommage. La chapelle d'origine n'existe plus, elle a été reconstruite. Pour y accéder, il faut monter des centaines de marches ou prendre la ficelle – c'est le nom donné au funiculaire –, une sorte de train qui monte presque à la verticale ! Ce wagon transporte les gens au sommet de la colline."
   },
   {
    "n": 74,
@@ -1049,7 +1052,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d006'] = {
     "Pour attirer des touristes"
    ],
    "a": 1,
-   "exp": "✅ (B) 里昂居民在窗前與門前擺放多盞蠟燭，是為了向聖母（la Vierge）致意，表達感恩與敬意。\n❌ (A) 「Pour rendre leur maison plus belle」（讓屋子更美）只是表面效果，非居民的本意。\n❌ (C) 「Pour rendre hommage à la chapelle d'origine」（向最初的小教堂致敬）與史實不符。\n❌ (D) 「Pour attirer des touristes」（吸引觀光客）是後來的觀光效應，非當年點燭的動機。\n📚 出處：里昂光明節習俗（點蠟燭向聖母致敬）"
+   "exp": "✅ (B) 里昂居民在窗前與門前擺放多盞蠟燭，是為了向聖母（la Vierge）致意，表達感恩與敬意。\n❌ (A) 「Pour rendre leur maison plus belle」（讓屋子更美）只是表面效果，非居民的本意。\n❌ (C) 「Pour rendre hommage à la chapelle d'origine」（向最初的小教堂致敬）與史實不符。\n❌ (D) 「Pour attirer des touristes」（吸引觀光客）是後來的觀光效應，非當年點燭的動機。\n📚 出處：里昂光明節習俗（點蠟燭向聖母致敬）",
+   "psg": "C'est quoi, la Fête des lumières ? Des bougies colorées sur toutes les fenêtres et balcons, des rues pleines de monde, des façades illuminées, la Fête des lumières, à Lyon, attire chaque année des millions de visiteurs pendant quatre jours. D'où vient cette tradition d'allumer des bougies un peu partout dans la ville ? Pour comprendre l'origine de cette tradition, il faut remonter au 8 décembre 1852. Ce jour-là, une immense statue de la Vierge était installée au sommet de la chapelle de la colline de Fourvière. Les Lyonnais considéraient que la Vierge était à l'origine de la fin de la peste dans leur ville, deux cents ans plus tôt. La Fête des lumières célébrait l'installation de la statue. Les Lyonnais déposaient plusieurs bougies devant leur maison pour lui rendre hommage. La chapelle d'origine n'existe plus, elle a été reconstruite. Pour y accéder, il faut monter des centaines de marches ou prendre la ficelle – c'est le nom donné au funiculaire –, une sorte de train qui monte presque à la verticale ! Ce wagon transporte les gens au sommet de la colline."
   },
   {
    "n": 75,
@@ -1060,10 +1064,11 @@ window.APP_EXAM_PAPERS['tou-104-1-d006'] = {
     "Fourvière",
     "la Vierge",
     "la ficelle",
-    "les funéraillesSaint-Germain-des-Prés, dans le 6e arrondissement, est le quartier mythique de la rive gauche. Sur la place de"
+    "les funérailles"
    ],
    "a": 2,
-   "exp": "✅ (C) 里昂人暱稱富維耶纜車為「la ficelle」（細繩），因其纜索與陡峭爬坡的路線而得名。\n❌ (A) 「Fourvière」是山丘與聖殿所在的地名，非纜車暱稱。\n❌ (B) 「la Vierge」指聖母，與纜車無關。\n❌ (D) 「les funérailles」意為「葬禮」，與 funiculaire 僅拼字相近，屬望文生義的陷阱。\n📚 出處：里昂地方詞彙：funiculaire 俗稱 la ficelle"
+   "exp": "✅ (C) 里昂人暱稱富維耶纜車為「la ficelle」（細繩），因其纜索與陡峭爬坡的路線而得名。\n❌ (A) 「Fourvière」是山丘與聖殿所在的地名，非纜車暱稱。\n❌ (B) 「la Vierge」指聖母，與纜車無關。\n❌ (D) 「les funérailles」意為「葬禮」，與 funiculaire 僅拼字相近，屬望文生義的陷阱。\n📚 出處：里昂地方詞彙：funiculaire 俗稱 la ficelle",
+   "psg": "C'est quoi, la Fête des lumières ? Des bougies colorées sur toutes les fenêtres et balcons, des rues pleines de monde, des façades illuminées, la Fête des lumières, à Lyon, attire chaque année des millions de visiteurs pendant quatre jours. D'où vient cette tradition d'allumer des bougies un peu partout dans la ville ? Pour comprendre l'origine de cette tradition, il faut remonter au 8 décembre 1852. Ce jour-là, une immense statue de la Vierge était installée au sommet de la chapelle de la colline de Fourvière. Les Lyonnais considéraient que la Vierge était à l'origine de la fin de la peste dans leur ville, deux cents ans plus tôt. La Fête des lumières célébrait l'installation de la statue. Les Lyonnais déposaient plusieurs bougies devant leur maison pour lui rendre hommage. La chapelle d'origine n'existe plus, elle a été reconstruite. Pour y accéder, il faut monter des centaines de marches ou prendre la ficelle – c'est le nom donné au funiculaire –, une sorte de train qui monte presque à la verticale ! Ce wagon transporte les gens au sommet de la colline."
   },
   {
    "n": 76,
@@ -1077,7 +1082,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d006'] = {
     "Deux écrivains renommés de l’existentialisme."
    ],
    "a": 0,
-   "exp": "✅ (A) 文章開頭即指出 Saint-Germain-des-Prés 是左岸神話般的街區，並接著介紹 Quartier latin，全篇主題為兩個巴黎傳奇街區。\n❌ (B) 「Deux personnages illustres」（兩位名人）文中並未以人物為報導主軸。\n❌ (C) 「Deux monuments historiques」（兩座歷史古蹟）並非報導重點。\n❌ (D) 「Deux écrivains renommés de l'existentialisme」（兩位存在主義名作家）只是提及的文化背景，非主題。\n📚 出處：閱讀理解題（報導主旨：兩個巴黎傳奇街區）"
+   "exp": "✅ (A) 文章開頭即指出 Saint-Germain-des-Prés 是左岸神話般的街區，並接著介紹 Quartier latin，全篇主題為兩個巴黎傳奇街區。\n❌ (B) 「Deux personnages illustres」（兩位名人）文中並未以人物為報導主軸。\n❌ (C) 「Deux monuments historiques」（兩座歷史古蹟）並非報導重點。\n❌ (D) 「Deux écrivains renommés de l'existentialisme」（兩位存在主義名作家）只是提及的文化背景，非主題。\n📚 出處：閱讀理解題（報導主旨：兩個巴黎傳奇街區）",
+   "psg": "Saint-Germain-des-Prés, dans le 6e arrondissement, est le quartier mythique de la rive gauche. Sur la place de Saint-Germain-des-Prés, au Cœur de Paris, sa jolie petite église et ses célèbres cafés : la Brasserie Lipp, le Café de Flore, Les Deux Magots. Autrefois fréquentés par Simone de Beauvoir et Jean-Paul Sartre, au temps de l’existentialisme, ils contribuent à la légende du quartier. Adjacent à Saint-Germain-des-Prés, dans le 5e arrondissement, un autre quartier tout aussi mythique de la rive gauche, le Quartier latin. A l’origine, le quartier des écoles. C’est là que se trouve l’université de Paris-Sorbonne. Cette illustre université accueille des étudiants depuis le XIIIe siècle ! Cette tradition intellectuelle et étudiante explique la présence importante de maisons d’éditions et de librairies. Aujourd’hui encore, Saint-Germain-des-Prés et le Quartier latin sont des lieux stratégiques de la vie culturelle parisienne et des quartiers très branchés."
   },
   {
    "n": 77,
@@ -1091,7 +1097,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d006'] = {
     "ses célèbres écrivains."
    ],
    "a": 1,
-   "exp": "✅ (B) Saint-Germain-des-Prés 以咖啡館聞名，如 Café de Flore、Les Deux Magots，是文人與哲學家聚集的傳奇場所。\n❌ (A) 「ses célèbres restaurants」（著名餐廳）並非該區最鮮明的特色。\n❌ (C) 「ses célèbres musées」（著名博物館）非其標誌。\n❌ (D) 「ses célèbres écrivains」（著名作家）是聚集於此的人物，但題目問的是街區本身的特色。\n📚 出處：法國文化常識：Saint-Germain-des-Prés 的著名咖啡館"
+   "exp": "✅ (B) Saint-Germain-des-Prés 以咖啡館聞名，如 Café de Flore、Les Deux Magots，是文人與哲學家聚集的傳奇場所。\n❌ (A) 「ses célèbres restaurants」（著名餐廳）並非該區最鮮明的特色。\n❌ (C) 「ses célèbres musées」（著名博物館）非其標誌。\n❌ (D) 「ses célèbres écrivains」（著名作家）是聚集於此的人物，但題目問的是街區本身的特色。\n📚 出處：法國文化常識：Saint-Germain-des-Prés 的著名咖啡館",
+   "psg": "Saint-Germain-des-Prés, dans le 6e arrondissement, est le quartier mythique de la rive gauche. Sur la place de Saint-Germain-des-Prés, au Cœur de Paris, sa jolie petite église et ses célèbres cafés : la Brasserie Lipp, le Café de Flore, Les Deux Magots. Autrefois fréquentés par Simone de Beauvoir et Jean-Paul Sartre, au temps de l’existentialisme, ils contribuent à la légende du quartier. Adjacent à Saint-Germain-des-Prés, dans le 5e arrondissement, un autre quartier tout aussi mythique de la rive gauche, le Quartier latin. A l’origine, le quartier des écoles. C’est là que se trouve l’université de Paris-Sorbonne. Cette illustre université accueille des étudiants depuis le XIIIe siècle ! Cette tradition intellectuelle et étudiante explique la présence importante de maisons d’éditions et de librairies. Aujourd’hui encore, Saint-Germain-des-Prés et le Quartier latin sont des lieux stratégiques de la vie culturelle parisienne et des quartiers très branchés."
   },
   {
    "n": 78,
@@ -1105,7 +1112,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d006'] = {
     "ses lieux stratégiques."
    ],
    "a": 0,
-   "exp": "✅ (A) 拉丁區（Quartier latin）因索邦大學等眾多高等教育機構聚集而得名，以其大學與學校著稱。\n❌ (B) 「ses boutiques de mode」（時尚精品店）非拉丁區的特徵。\n❌ (C) 「ses monuments historiques」（歷史古蹟）雖有，但非其識別特色。\n❌ (D) 「ses lieux stratégiques」（戰略地點）與該區學術性格不符。\n📚 出處：法國文化常識：拉丁區以大學與學校聞名"
+   "exp": "✅ (A) 拉丁區（Quartier latin）因索邦大學等眾多高等教育機構聚集而得名，以其大學與學校著稱。\n❌ (B) 「ses boutiques de mode」（時尚精品店）非拉丁區的特徵。\n❌ (C) 「ses monuments historiques」（歷史古蹟）雖有，但非其識別特色。\n❌ (D) 「ses lieux stratégiques」（戰略地點）與該區學術性格不符。\n📚 出處：法國文化常識：拉丁區以大學與學校聞名",
+   "psg": "Saint-Germain-des-Prés, dans le 6e arrondissement, est le quartier mythique de la rive gauche. Sur la place de Saint-Germain-des-Prés, au Cœur de Paris, sa jolie petite église et ses célèbres cafés : la Brasserie Lipp, le Café de Flore, Les Deux Magots. Autrefois fréquentés par Simone de Beauvoir et Jean-Paul Sartre, au temps de l’existentialisme, ils contribuent à la légende du quartier. Adjacent à Saint-Germain-des-Prés, dans le 5e arrondissement, un autre quartier tout aussi mythique de la rive gauche, le Quartier latin. A l’origine, le quartier des écoles. C’est là que se trouve l’université de Paris-Sorbonne. Cette illustre université accueille des étudiants depuis le XIIIe siècle ! Cette tradition intellectuelle et étudiante explique la présence importante de maisons d’éditions et de librairies. Aujourd’hui encore, Saint-Germain-des-Prés et le Quartier latin sont des lieux stratégiques de la vie culturelle parisienne et des quartiers très branchés."
   },
   {
    "n": 79,
@@ -1119,7 +1127,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d006'] = {
     "architecturale."
    ],
    "a": 2,
-   "exp": "✅ (C) 這兩個街區之所以傳奇，是因為長久以來在文化與知識（culturelle et intellectuelle）上的深厚傳統，孕育眾多作家與思想家。\n❌ (A) 「artisanale」（手工業的）非其傳統特徵。\n❌ (B) 「culinaire」（烹飪的）雖有咖啡館，但非核心。\n❌ (D) 「architecturale」（建築的）非其被稱為神話街區的主因。\n📚 出處：閱讀理解題（兩區的文化與知識傳統）"
+   "exp": "✅ (C) 這兩個街區之所以傳奇，是因為長久以來在文化與知識（culturelle et intellectuelle）上的深厚傳統，孕育眾多作家與思想家。\n❌ (A) 「artisanale」（手工業的）非其傳統特徵。\n❌ (B) 「culinaire」（烹飪的）雖有咖啡館，但非核心。\n❌ (D) 「architecturale」（建築的）非其被稱為神話街區的主因。\n📚 出處：閱讀理解題（兩區的文化與知識傳統）",
+   "psg": "Saint-Germain-des-Prés, dans le 6e arrondissement, est le quartier mythique de la rive gauche. Sur la place de Saint-Germain-des-Prés, au Cœur de Paris, sa jolie petite église et ses célèbres cafés : la Brasserie Lipp, le Café de Flore, Les Deux Magots. Autrefois fréquentés par Simone de Beauvoir et Jean-Paul Sartre, au temps de l’existentialisme, ils contribuent à la légende du quartier. Adjacent à Saint-Germain-des-Prés, dans le 5e arrondissement, un autre quartier tout aussi mythique de la rive gauche, le Quartier latin. A l’origine, le quartier des écoles. C’est là que se trouve l’université de Paris-Sorbonne. Cette illustre université accueille des étudiants depuis le XIIIe siècle ! Cette tradition intellectuelle et étudiante explique la présence importante de maisons d’éditions et de librairies. Aujourd’hui encore, Saint-Germain-des-Prés et le Quartier latin sont des lieux stratégiques de la vie culturelle parisienne et des quartiers très branchés."
   },
   {
    "n": 80,
@@ -1133,7 +1142,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d006'] = {
     "sur la place de Saint-Germain-des-Prés."
    ],
    "a": 2,
-   "exp": "✅ (C) 巴黎索邦大學（Université Paris-Sorbonne）位於拉丁區（Quartier latin），該區是大學與學校聚集之地。\n❌ (A) 「à la rive droite」（在右岸）錯誤，索邦在塞納河左岸。\n❌ (B) 「à l'extérieur de Paris」（在巴黎市外）錯誤，索邦位於巴黎市內。\n❌ (D) 「sur la place de Saint-Germain-des-Prés」錯誤，索邦不在聖日耳曼德佩廣場上，而在拉丁區。\n📚 出處：法國地理常識：索邦大學位於巴黎拉丁區"
+   "exp": "✅ (C) 巴黎索邦大學（Université Paris-Sorbonne）位於拉丁區（Quartier latin），該區是大學與學校聚集之地。\n❌ (A) 「à la rive droite」（在右岸）錯誤，索邦在塞納河左岸。\n❌ (B) 「à l'extérieur de Paris」（在巴黎市外）錯誤，索邦位於巴黎市內。\n❌ (D) 「sur la place de Saint-Germain-des-Prés」錯誤，索邦不在聖日耳曼德佩廣場上，而在拉丁區。\n📚 出處：法國地理常識：索邦大學位於巴黎拉丁區",
+   "psg": "Saint-Germain-des-Prés, dans le 6e arrondissement, est le quartier mythique de la rive gauche. Sur la place de Saint-Germain-des-Prés, au Cœur de Paris, sa jolie petite église et ses célèbres cafés : la Brasserie Lipp, le Café de Flore, Les Deux Magots. Autrefois fréquentés par Simone de Beauvoir et Jean-Paul Sartre, au temps de l’existentialisme, ils contribuent à la légende du quartier. Adjacent à Saint-Germain-des-Prés, dans le 5e arrondissement, un autre quartier tout aussi mythique de la rive gauche, le Quartier latin. A l’origine, le quartier des écoles. C’est là que se trouve l’université de Paris-Sorbonne. Cette illustre université accueille des étudiants depuis le XIIIe siècle ! Cette tradition intellectuelle et étudiante explique la présence importante de maisons d’éditions et de librairies. Aujourd’hui encore, Saint-Germain-des-Prés et le Quartier latin sont des lieux stratégiques de la vie culturelle parisienne et des quartiers très branchés."
   }
  ]
 };

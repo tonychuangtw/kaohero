@@ -990,7 +990,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
     "muncul",
     "turun",
     "tiba",
-    "terbitSejak akhir-akhir ini, kadar kemalangan jalan raya yang mengakibatkan nyawa terkorban semakin meningkat."
+    "terbit"
    ],
    "a": 3,
    "exp": "✅ (D) 題目要求 terbenam（下沉、落下）的反義詞；terbit 指太陽「升起、出現」，與 terbenam matahari（日落）正好相反。\n❌ (A) muncul 是「出現」，雖有現身之意，但較通用，非指日月升落的反義對比。\n❌ (B) turun 是「下降」，與 terbenam 同向，非反義。\n❌ (C) tiba 是「抵達」，與日落的沉沒義無反義關係。\n📚 出處：馬來語反義詞：terbenam 對 terbit（日落對日出）"
@@ -1007,7 +1007,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
     "Banyak surat saman dikeluarkan."
    ],
    "a": 1,
-   "exp": "✅ (B) 題幹報導指出 kemalangan yang mengakibatkan nyawa terkorban semakin meningkat，即車禍造成死亡人數增加，故 kesan 為「許多人喪命」。\n❌ (A) ramai yang cedera 是「很多人受傷」，題幹強調的是 nyawa terkorban（喪命），非單純受傷。\n❌ (C) banyak kenderaan yang rosak 是「許多車輛損壞」，題幹未提及車輛損毀。\n❌ (D) banyak surat saman dikeluarkan 是「開出許多罰單」，與題幹所述後果不符。\n📚 出處：馬來語閱讀理解：kesan kemalangan jalan raya（車禍後果）"
+   "exp": "✅ (B) 題幹報導指出 kemalangan yang mengakibatkan nyawa terkorban semakin meningkat，即車禍造成死亡人數增加，故 kesan 為「許多人喪命」。\n❌ (A) ramai yang cedera 是「很多人受傷」，題幹強調的是 nyawa terkorban（喪命），非單純受傷。\n❌ (C) banyak kenderaan yang rosak 是「許多車輛損壞」，題幹未提及車輛損毀。\n❌ (D) banyak surat saman dikeluarkan 是「開出許多罰單」，與題幹所述後果不符。\n📚 出處：馬來語閱讀理解：kesan kemalangan jalan raya（車禍後果）",
+   "psg": "Sejak akhir-akhir ini, kadar kemalangan jalan raya yang mengakibatkan nyawa terkorban semakin meningkat. Untuk mengelakkan berlakunya kemalangan itu, kita mestilah mengamalkan sikap berhati-hati dan bertimbang rasa ketika memandu di jalan raya. Janganlah memandu dengan laju atau secara berbahaya. Elakkan memandu dalam keadaan mabuk kerana boleh membahayakan diri sendiri dan juga orang lain. Murid-murid sekolah juga terdedah kepada bahaya kemalangan di jalan raya. Oleh itu, sebelum melintasi jalan raya, kita seharusnya menoleh ke kanan dan ke kiri dahulu. Bagi murid-murid yang menunggang basikal pula, elakkan daripada bersaing dengan kawan-kawan kerana boleh mengundang bahaya. Selain itu, kita perlu mematuhi kempen-kempen keselamatan jalan raya yang diadakan oleh pihak kerajaan. Pihak polis trafik pula, perlu sentiasa membuat rondaan dan mengadakan sekatan jalan raya bagi memastikan semua pemandu mematuhi peraturan di jalan raya. Kita mestilah sentiasa ingat supaya memandu mengikut peraturan dan bukannya mengikut perasaan."
   },
   {
    "n": 72,
@@ -1021,7 +1022,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
     "Menahan kereta yang sedang bergerak."
    ],
    "a": 1,
-   "exp": "✅ (B) 過馬路前必須「向左、向右看」確認來車，這是交通安全的基本動作，menoleh ke kanan dan ke kiri 正確。\n❌ (A) berjalan perlahan-lahan 只說慢慢走，未包含左右查看的關鍵步驟。\n❌ (C) 奔跑並快速穿越反而危險，無法確保安全。\n❌ (D) menahan kereta 是「攔下正在行駛的車」，既危險又不合理。\n📚 出處：交通安全教育：過馬路「左右查看」原則"
+   "exp": "✅ (B) 過馬路前必須「向左、向右看」確認來車，這是交通安全的基本動作，menoleh ke kanan dan ke kiri 正確。\n❌ (A) berjalan perlahan-lahan 只說慢慢走，未包含左右查看的關鍵步驟。\n❌ (C) 奔跑並快速穿越反而危險，無法確保安全。\n❌ (D) menahan kereta 是「攔下正在行駛的車」，既危險又不合理。\n📚 出處：交通安全教育：過馬路「左右查看」原則",
+   "psg": "Sejak akhir-akhir ini, kadar kemalangan jalan raya yang mengakibatkan nyawa terkorban semakin meningkat. Untuk mengelakkan berlakunya kemalangan itu, kita mestilah mengamalkan sikap berhati-hati dan bertimbang rasa ketika memandu di jalan raya. Janganlah memandu dengan laju atau secara berbahaya. Elakkan memandu dalam keadaan mabuk kerana boleh membahayakan diri sendiri dan juga orang lain. Murid-murid sekolah juga terdedah kepada bahaya kemalangan di jalan raya. Oleh itu, sebelum melintasi jalan raya, kita seharusnya menoleh ke kanan dan ke kiri dahulu. Bagi murid-murid yang menunggang basikal pula, elakkan daripada bersaing dengan kawan-kawan kerana boleh mengundang bahaya. Selain itu, kita perlu mematuhi kempen-kempen keselamatan jalan raya yang diadakan oleh pihak kerajaan. Pihak polis trafik pula, perlu sentiasa membuat rondaan dan mengadakan sekatan jalan raya bagi memastikan semua pemandu mematuhi peraturan di jalan raya. Kita mestilah sentiasa ingat supaya memandu mengikut peraturan dan bukannya mengikut perasaan."
   },
   {
    "n": 73,
@@ -1035,7 +1037,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
     "Menggunakan telefon bimbit semasa memandu."
    ],
    "a": 2,
-   "exp": "✅ (C) berhati-hati dan bertimbang rasa di jalan raya 即「在路上小心並體諒他人」，是避免車禍的正確態度與做法。\n❌ (A) memandu dengan laju 是「高速駕駛」，超速正是肇事主因。\n❌ (B) memandu dalam keadaan mabuk 是「酒駕」，屬違法且極易釀禍。\n❌ (D) 開車使用手機分心，會增加事故風險，非防範之道。\n📚 出處：道路安全宣導：防制車禍之正確駕駛行為"
+   "exp": "✅ (C) berhati-hati dan bertimbang rasa di jalan raya 即「在路上小心並體諒他人」，是避免車禍的正確態度與做法。\n❌ (A) memandu dengan laju 是「高速駕駛」，超速正是肇事主因。\n❌ (B) memandu dalam keadaan mabuk 是「酒駕」，屬違法且極易釀禍。\n❌ (D) 開車使用手機分心，會增加事故風險，非防範之道。\n📚 出處：道路安全宣導：防制車禍之正確駕駛行為",
+   "psg": "Sejak akhir-akhir ini, kadar kemalangan jalan raya yang mengakibatkan nyawa terkorban semakin meningkat. Untuk mengelakkan berlakunya kemalangan itu, kita mestilah mengamalkan sikap berhati-hati dan bertimbang rasa ketika memandu di jalan raya. Janganlah memandu dengan laju atau secara berbahaya. Elakkan memandu dalam keadaan mabuk kerana boleh membahayakan diri sendiri dan juga orang lain. Murid-murid sekolah juga terdedah kepada bahaya kemalangan di jalan raya. Oleh itu, sebelum melintasi jalan raya, kita seharusnya menoleh ke kanan dan ke kiri dahulu. Bagi murid-murid yang menunggang basikal pula, elakkan daripada bersaing dengan kawan-kawan kerana boleh mengundang bahaya. Selain itu, kita perlu mematuhi kempen-kempen keselamatan jalan raya yang diadakan oleh pihak kerajaan. Pihak polis trafik pula, perlu sentiasa membuat rondaan dan mengadakan sekatan jalan raya bagi memastikan semua pemandu mematuhi peraturan di jalan raya. Kita mestilah sentiasa ingat supaya memandu mengikut peraturan dan bukannya mengikut perasaan."
   },
   {
    "n": 74,
@@ -1049,7 +1052,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
     "Pihak kebajian"
    ],
    "a": 2,
-   "exp": "✅ (C) pihak polis 即「警方」，負責道路巡邏、取締違規與維持交通安全，故須經常巡邏者為警察。\n❌ (A) murid-murid 是「學生」，是被宣導對象，非巡邏執行者。\n❌ (B) pihak sekolah 是「校方」，負責校內事務，不負責道路巡邏。\n❌ (D) pihak kebajikan 為「福利單位」，與道路巡邏無關。\n📚 出處：馬來語閱讀理解：道路巡邏之權責單位"
+   "exp": "✅ (C) pihak polis 即「警方」，負責道路巡邏、取締違規與維持交通安全，故須經常巡邏者為警察。\n❌ (A) murid-murid 是「學生」，是被宣導對象，非巡邏執行者。\n❌ (B) pihak sekolah 是「校方」，負責校內事務，不負責道路巡邏。\n❌ (D) pihak kebajikan 為「福利單位」，與道路巡邏無關。\n📚 出處：馬來語閱讀理解：道路巡邏之權責單位",
+   "psg": "Sejak akhir-akhir ini, kadar kemalangan jalan raya yang mengakibatkan nyawa terkorban semakin meningkat. Untuk mengelakkan berlakunya kemalangan itu, kita mestilah mengamalkan sikap berhati-hati dan bertimbang rasa ketika memandu di jalan raya. Janganlah memandu dengan laju atau secara berbahaya. Elakkan memandu dalam keadaan mabuk kerana boleh membahayakan diri sendiri dan juga orang lain. Murid-murid sekolah juga terdedah kepada bahaya kemalangan di jalan raya. Oleh itu, sebelum melintasi jalan raya, kita seharusnya menoleh ke kanan dan ke kiri dahulu. Bagi murid-murid yang menunggang basikal pula, elakkan daripada bersaing dengan kawan-kawan kerana boleh mengundang bahaya. Selain itu, kita perlu mematuhi kempen-kempen keselamatan jalan raya yang diadakan oleh pihak kerajaan. Pihak polis trafik pula, perlu sentiasa membuat rondaan dan mengadakan sekatan jalan raya bagi memastikan semua pemandu mematuhi peraturan di jalan raya. Kita mestilah sentiasa ingat supaya memandu mengikut peraturan dan bukannya mengikut perasaan."
   },
   {
    "n": 75,
@@ -1060,10 +1064,11 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
     "berlumba",
     "bercakap",
     "terburu-buru",
-    "memotongMigrain merupakan sejenis penyakit yang disebabkan oleh aliran darah dan perubahan kimia di bahagian"
+    "memotong"
    ],
    "a": 0,
-   "exp": "✅ (A) bersaing 意為「競爭、較勁」，與 berlumba（比賽、角逐）語意最接近，故為正解。\n❌ (B) bercakap 是「說話」，與競爭義無關。\n❌ (C) terburu-buru 是「匆忙、倉促」，非競爭之意。\n❌ (D) memotong 是「切割、超車」，不表示競爭。\n📚 出處：馬來語同義詞：bersaing 對 berlumba"
+   "exp": "✅ (A) bersaing 意為「競爭、較勁」，與 berlumba（比賽、角逐）語意最接近，故為正解。\n❌ (B) bercakap 是「說話」，與競爭義無關。\n❌ (C) terburu-buru 是「匆忙、倉促」，非競爭之意。\n❌ (D) memotong 是「切割、超車」，不表示競爭。\n📚 出處：馬來語同義詞：bersaing 對 berlumba",
+   "psg": "Sejak akhir-akhir ini, kadar kemalangan jalan raya yang mengakibatkan nyawa terkorban semakin meningkat. Untuk mengelakkan berlakunya kemalangan itu, kita mestilah mengamalkan sikap berhati-hati dan bertimbang rasa ketika memandu di jalan raya. Janganlah memandu dengan laju atau secara berbahaya. Elakkan memandu dalam keadaan mabuk kerana boleh membahayakan diri sendiri dan juga orang lain. Murid-murid sekolah juga terdedah kepada bahaya kemalangan di jalan raya. Oleh itu, sebelum melintasi jalan raya, kita seharusnya menoleh ke kanan dan ke kiri dahulu. Bagi murid-murid yang menunggang basikal pula, elakkan daripada bersaing dengan kawan-kawan kerana boleh mengundang bahaya. Selain itu, kita perlu mematuhi kempen-kempen keselamatan jalan raya yang diadakan oleh pihak kerajaan. Pihak polis trafik pula, perlu sentiasa membuat rondaan dan mengadakan sekatan jalan raya bagi memastikan semua pemandu mematuhi peraturan di jalan raya. Kita mestilah sentiasa ingat supaya memandu mengikut peraturan dan bukannya mengikut perasaan."
   },
   {
    "n": 76,
@@ -1077,7 +1082,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
     "Penyakit yang berpunca daripada aliran darah dan perubahan kimia di bahagian otak."
    ],
    "a": 3,
-   "exp": "✅ (D) 題幹首句明確指出 migrain 是由腦部血液流動與化學變化所引起的疾病，故定義為源自腦部血流與化學變化的疾病。\n❌ (A) 偏頭痛並非高危險傳染病，說法錯誤。\n❌ (B) 偏頭痛不會直接導致失明，誇大且不正確。\n❌ (C) 偏頭痛不是經空氣傳播、攻擊腦部功能的病毒。\n📚 出處：偏頭痛（migrain）之定義：腦部血流與化學變化"
+   "exp": "✅ (D) 題幹首句明確指出 migrain 是由腦部血液流動與化學變化所引起的疾病，故定義為源自腦部血流與化學變化的疾病。\n❌ (A) 偏頭痛並非高危險傳染病，說法錯誤。\n❌ (B) 偏頭痛不會直接導致失明，誇大且不正確。\n❌ (C) 偏頭痛不是經空氣傳播、攻擊腦部功能的病毒。\n📚 出處：偏頭痛（migrain）之定義：腦部血流與化學變化",
+   "psg": "Migrain merupakan sejenis penyakit yang disebabkan oleh aliran darah dan perubahan kimia di bahagian otak. Perubahan ini menyebabkan arteri yang membekalkan darah ke otak tersekat dan mengakibatkan sakit kepala yang teruk. Terdapat enam simptom migrain iaitu sakit kepala berpanjangan yang teruk di bahagian sebelah kanan kepala dan diikuti dengan denyutan yang kuat. Seterusnya, gangguan saraf pada pandangan seperti di titik buta. Ada ketikanya sebelum sakit kepala terjadi, objek yang dilihat menjadi lebih daripada satu. Selain itu, cahaya yang terang dan bunyi yang kuat juga akan menjadi begitu sensitif kepada pesakit migrain. Dalam kes yang paling teruk, sakit kepala yang dialami akan diikuti dengan rasa tidak selesa di bahagian perut, loya, muntah dan cirit-birit. Selain daripada itu, faktor keturunan juga memainkan peranan. Makanan yang mengandungi monosodium glutamate (MSG) seperti serbuk perasa, keju, coklat, kekacang dan aspartame juga boleh menyebabkan migrain. Migrain boleh dirawat melalui tiga cara iaitu dengan pengambilan ubat-ubatan, tanpa ubat-ubatan atau dengan penggunaan herba. Pengambilan ubat seperti ergotamine dan dihydroergotamine mampu mengecutkan saluran darah. Jadual tidur dan makanan yang sempurna juga mampu mengelakkan migrain. Pokok sembung juga boleh digunakan bagi merawat migrain."
   },
   {
    "n": 77,
@@ -1091,7 +1097,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
     "ubat-ubatan"
    ],
    "a": 0,
-   "exp": "✅ (A) 以 pokok sembung（一種草藥植物）治療偏頭痛，屬使用草本植物的療法，故為 penggunaan herba（草藥使用）。\n❌ (B) tanpa ubat-ubatan 是「不用藥物」，但草藥本身即為一種藥用材料，說法不精確。\n❌ (C) rawatan hospital 是「醫院治療」，與自行使用草藥不符。\n❌ (D) ubat-ubatan 指現代藥物，與使用草藥植物的方法不同。\n📚 出處：傳統草藥療法：pokok sembung 之應用"
+   "exp": "✅ (A) 以 pokok sembung（一種草藥植物）治療偏頭痛，屬使用草本植物的療法，故為 penggunaan herba（草藥使用）。\n❌ (B) tanpa ubat-ubatan 是「不用藥物」，但草藥本身即為一種藥用材料，說法不精確。\n❌ (C) rawatan hospital 是「醫院治療」，與自行使用草藥不符。\n❌ (D) ubat-ubatan 指現代藥物，與使用草藥植物的方法不同。\n📚 出處：傳統草藥療法：pokok sembung 之應用",
+   "psg": "Migrain merupakan sejenis penyakit yang disebabkan oleh aliran darah dan perubahan kimia di bahagian otak. Perubahan ini menyebabkan arteri yang membekalkan darah ke otak tersekat dan mengakibatkan sakit kepala yang teruk. Terdapat enam simptom migrain iaitu sakit kepala berpanjangan yang teruk di bahagian sebelah kanan kepala dan diikuti dengan denyutan yang kuat. Seterusnya, gangguan saraf pada pandangan seperti di titik buta. Ada ketikanya sebelum sakit kepala terjadi, objek yang dilihat menjadi lebih daripada satu. Selain itu, cahaya yang terang dan bunyi yang kuat juga akan menjadi begitu sensitif kepada pesakit migrain. Dalam kes yang paling teruk, sakit kepala yang dialami akan diikuti dengan rasa tidak selesa di bahagian perut, loya, muntah dan cirit-birit. Selain daripada itu, faktor keturunan juga memainkan peranan. Makanan yang mengandungi monosodium glutamate (MSG) seperti serbuk perasa, keju, coklat, kekacang dan aspartame juga boleh menyebabkan migrain. Migrain boleh dirawat melalui tiga cara iaitu dengan pengambilan ubat-ubatan, tanpa ubat-ubatan atau dengan penggunaan herba. Pengambilan ubat seperti ergotamine dan dihydroergotamine mampu mengecutkan saluran darah. Jadual tidur dan makanan yang sempurna juga mampu mengelakkan migrain. Pokok sembung juga boleh digunakan bagi merawat migrain."
   },
   {
    "n": 78,
@@ -1105,7 +1112,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
     "sakit kepala berpanjangan diikuti loya, muntah, cirit-birit dan keadaan perut yang kurang menyenangkan"
    ],
    "a": 3,
-   "exp": "✅ (D) 題幹所述最嚴重症狀為持續頭痛並伴隨噁心、嘔吐、腹瀉與腸胃不適，涵蓋症狀最多、程度最重。\n❌ (A) 視覺神經干擾只是偏頭痛的前兆或伴隨症狀之一，非最嚴重者。\n❌ (B) 對強光與噪音敏感雖常見，但嚴重程度不及合併腸胃症狀。\n❌ (C) 持續性右側搏動性頭痛是典型表現，但未包含嘔吐腹瀉等嚴重症狀。\n📚 出處：偏頭痛症狀：頭痛合併噁心、嘔吐、腹瀉"
+   "exp": "✅ (D) 題幹所述最嚴重症狀為持續頭痛並伴隨噁心、嘔吐、腹瀉與腸胃不適，涵蓋症狀最多、程度最重。\n❌ (A) 視覺神經干擾只是偏頭痛的前兆或伴隨症狀之一，非最嚴重者。\n❌ (B) 對強光與噪音敏感雖常見，但嚴重程度不及合併腸胃症狀。\n❌ (C) 持續性右側搏動性頭痛是典型表現，但未包含嘔吐腹瀉等嚴重症狀。\n📚 出處：偏頭痛症狀：頭痛合併噁心、嘔吐、腹瀉",
+   "psg": "Migrain merupakan sejenis penyakit yang disebabkan oleh aliran darah dan perubahan kimia di bahagian otak. Perubahan ini menyebabkan arteri yang membekalkan darah ke otak tersekat dan mengakibatkan sakit kepala yang teruk. Terdapat enam simptom migrain iaitu sakit kepala berpanjangan yang teruk di bahagian sebelah kanan kepala dan diikuti dengan denyutan yang kuat. Seterusnya, gangguan saraf pada pandangan seperti di titik buta. Ada ketikanya sebelum sakit kepala terjadi, objek yang dilihat menjadi lebih daripada satu. Selain itu, cahaya yang terang dan bunyi yang kuat juga akan menjadi begitu sensitif kepada pesakit migrain. Dalam kes yang paling teruk, sakit kepala yang dialami akan diikuti dengan rasa tidak selesa di bahagian perut, loya, muntah dan cirit-birit. Selain daripada itu, faktor keturunan juga memainkan peranan. Makanan yang mengandungi monosodium glutamate (MSG) seperti serbuk perasa, keju, coklat, kekacang dan aspartame juga boleh menyebabkan migrain. Migrain boleh dirawat melalui tiga cara iaitu dengan pengambilan ubat-ubatan, tanpa ubat-ubatan atau dengan penggunaan herba. Pengambilan ubat seperti ergotamine dan dihydroergotamine mampu mengecutkan saluran darah. Jadual tidur dan makanan yang sempurna juga mampu mengelakkan migrain. Pokok sembung juga boleh digunakan bagi merawat migrain."
   },
   {
    "n": 79,
@@ -1119,7 +1127,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
     "saluran darah yang mengembang dan mengecut dengan pantas"
    ],
    "a": 3,
-   "exp": "✅ (D) 血管急速擴張與收縮其實是偏頭痛發作時的機制或表現，而非「導致」偏頭痛的外在因素，故為例外項。\n❌ (A) 吃太多巧克力與堅果是已知的偏頭痛誘發因素。\n❌ (B) 家族有偏頭痛病史屬遺傳因素，確為成因之一。\n❌ (C) 血液輸送至腦部不順暢是題幹所述偏頭痛成因。\n📚 出處：偏頭痛誘發因素：飲食、遺傳、腦部血流"
+   "exp": "✅ (D) 血管急速擴張與收縮其實是偏頭痛發作時的機制或表現，而非「導致」偏頭痛的外在因素，故為例外項。\n❌ (A) 吃太多巧克力與堅果是已知的偏頭痛誘發因素。\n❌ (B) 家族有偏頭痛病史屬遺傳因素，確為成因之一。\n❌ (C) 血液輸送至腦部不順暢是題幹所述偏頭痛成因。\n📚 出處：偏頭痛誘發因素：飲食、遺傳、腦部血流",
+   "psg": "Migrain merupakan sejenis penyakit yang disebabkan oleh aliran darah dan perubahan kimia di bahagian otak. Perubahan ini menyebabkan arteri yang membekalkan darah ke otak tersekat dan mengakibatkan sakit kepala yang teruk. Terdapat enam simptom migrain iaitu sakit kepala berpanjangan yang teruk di bahagian sebelah kanan kepala dan diikuti dengan denyutan yang kuat. Seterusnya, gangguan saraf pada pandangan seperti di titik buta. Ada ketikanya sebelum sakit kepala terjadi, objek yang dilihat menjadi lebih daripada satu. Selain itu, cahaya yang terang dan bunyi yang kuat juga akan menjadi begitu sensitif kepada pesakit migrain. Dalam kes yang paling teruk, sakit kepala yang dialami akan diikuti dengan rasa tidak selesa di bahagian perut, loya, muntah dan cirit-birit. Selain daripada itu, faktor keturunan juga memainkan peranan. Makanan yang mengandungi monosodium glutamate (MSG) seperti serbuk perasa, keju, coklat, kekacang dan aspartame juga boleh menyebabkan migrain. Migrain boleh dirawat melalui tiga cara iaitu dengan pengambilan ubat-ubatan, tanpa ubat-ubatan atau dengan penggunaan herba. Pengambilan ubat seperti ergotamine dan dihydroergotamine mampu mengecutkan saluran darah. Jadual tidur dan makanan yang sempurna juga mampu mengelakkan migrain. Pokok sembung juga boleh digunakan bagi merawat migrain."
   },
   {
    "n": 80,
@@ -1133,7 +1142,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d016'] = {
     "jenis"
    ],
    "a": 0,
-   "exp": "✅ (A) simptom 意為「症狀」，指疾病表現出的徵候，即 gejala penyakit，故為正解。\n❌ (B) kesan 是「結果、影響」，非症狀之意。\n❌ (C) punca 是「原因、根源」，與症狀概念相反。\n❌ (D) jenis 是「種類」，不表示疾病的徵候。\n📚 出處：馬來語詞彙：simptom 對 gejala penyakit"
+   "exp": "✅ (A) simptom 意為「症狀」，指疾病表現出的徵候，即 gejala penyakit，故為正解。\n❌ (B) kesan 是「結果、影響」，非症狀之意。\n❌ (C) punca 是「原因、根源」，與症狀概念相反。\n❌ (D) jenis 是「種類」，不表示疾病的徵候。\n📚 出處：馬來語詞彙：simptom 對 gejala penyakit",
+   "psg": "Migrain merupakan sejenis penyakit yang disebabkan oleh aliran darah dan perubahan kimia di bahagian otak. Perubahan ini menyebabkan arteri yang membekalkan darah ke otak tersekat dan mengakibatkan sakit kepala yang teruk. Terdapat enam simptom migrain iaitu sakit kepala berpanjangan yang teruk di bahagian sebelah kanan kepala dan diikuti dengan denyutan yang kuat. Seterusnya, gangguan saraf pada pandangan seperti di titik buta. Ada ketikanya sebelum sakit kepala terjadi, objek yang dilihat menjadi lebih daripada satu. Selain itu, cahaya yang terang dan bunyi yang kuat juga akan menjadi begitu sensitif kepada pesakit migrain. Dalam kes yang paling teruk, sakit kepala yang dialami akan diikuti dengan rasa tidak selesa di bahagian perut, loya, muntah dan cirit-birit. Selain daripada itu, faktor keturunan juga memainkan peranan. Makanan yang mengandungi monosodium glutamate (MSG) seperti serbuk perasa, keju, coklat, kekacang dan aspartame juga boleh menyebabkan migrain. Migrain boleh dirawat melalui tiga cara iaitu dengan pengambilan ubat-ubatan, tanpa ubat-ubatan atau dengan penggunaan herba. Pengambilan ubat seperti ergotamine dan dihydroergotamine mampu mengecutkan saluran darah. Jadual tidur dan makanan yang sempurna juga mampu mengelakkan migrain. Pokok sembung juga boleh digunakan bagi merawat migrain."
   }
  ]
 };

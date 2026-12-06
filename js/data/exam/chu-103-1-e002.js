@@ -572,7 +572,7 @@ window.APP_EXAM_PAPERS['chu-103-1-e002'] = {
     "prepare",
     "prepares",
     "prepared",
-    "preparingJackie Chan, possibly one of the biggest movie stars in the world, is famous for his action movies."
+    "preparing"
    ],
    "a": 2,
    "exp": "✅ (C) have + 受詞 + 過去分詞，表示「使某事被完成」。documents 是被準備的對象，兩者為被動關係，故用過去分詞 prepared。\n❌ (A) prepare 為原形，have + 受詞 + 原形是「叫某人去做」，受詞必須是動作的執行者，文件不能自己準備。\n❌ (B) prepares 是第三人稱單數現在式，不能出現在受詞補語的位置。\n❌ (D) preparing 表示受詞正主動進行該動作，但文件無法主動準備自己。\n📚 出處：英文．文法／使役動詞 have 的受詞補語"
@@ -581,81 +581,76 @@ window.APP_EXAM_PAPERS['chu-103-1-e002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "career",
+    "family",
+    "childhood",
+    "retirement"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/103010_501_0103_41.webp",
-   "exp": "✅ (A) career 意為職業生涯。空格前後說他在準備成為下一個李小龍時就開始運用喜劇，指的正是他演藝生涯的早期（early in his career）。\n❌ (B) family 指家庭，與準備當下一個李小龍的演員歷程無關。\n❌ (C) childhood 指童年，但他當時已是投入武打片的成年演員。\n❌ (D) retirement 指退休，與 early 及後文持續拍片的敘述矛盾。\n📚 出處：英文．克漏字／上下文文意判斷（career）"
+   "exp": "✅ (A) career 意為職業生涯。空格前後說他在準備成為下一個李小龍時就開始運用喜劇，指的正是他演藝生涯的早期（early in his career）。\n❌ (B) family 指家庭，與準備當下一個李小龍的演員歷程無關。\n❌ (C) childhood 指童年，但他當時已是投入武打片的成年演員。\n❌ (D) retirement 指退休，與 early 及後文持續拍片的敘述矛盾。\n📚 出處：英文．克漏字／上下文文意判斷（career）",
+   "psg": "Jackie Chan, possibly one of the biggest movie stars in the world, is famous for his action movies. In fact, Chan’s movies are more than simple action movies—they are action-comedies. He started using comedy early in his 41 when he was preparing to be the next Bruce Lee. He realized that his 42 face would stop him from being as tough as Lee, so he started to use comedy. But Chan quickly found that using humor was not so simple. His movie “Rush Hour” was a much 43 success in America and Europe than in Asia. Chan says this was because in different countries people have a different sense of humor. The humor in “Rush Hour” just didn’t work with 44 audiences. “From that time, I knew that I would have to make 45 movies a year; one for Asian market and one for American market.” Everyone likes humor, but the humor everyone likes is different."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "sad",
+    "angry",
+    "friendly",
+    "tiresome"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/103010_501_0103_42.webp",
-   "exp": "✅ (C) friendly 意為友善、親和的。句意是他發現自己這張親切的臉讓他無法像李小龍那樣硬派（as tough as Lee），所以改走喜劇路線，前後形成對比而合理。\n❌ (A) sad 悲傷的臉並不妨礙表現強悍，無法解釋他為何改演喜劇。\n❌ (B) angry 生氣的臉反而更接近 tough 的形象，與 stop him from being tough 矛盾。\n❌ (D) tiresome 意為令人厭煩的，用來形容臉不合語意，也與後文邏輯無關。\n📚 出處：英文．克漏字／上下文文意判斷（friendly）"
+   "exp": "✅ (C) friendly 意為友善、親和的。句意是他發現自己這張親切的臉讓他無法像李小龍那樣硬派（as tough as Lee），所以改走喜劇路線，前後形成對比而合理。\n❌ (A) sad 悲傷的臉並不妨礙表現強悍，無法解釋他為何改演喜劇。\n❌ (B) angry 生氣的臉反而更接近 tough 的形象，與 stop him from being tough 矛盾。\n❌ (D) tiresome 意為令人厭煩的，用來形容臉不合語意，也與後文邏輯無關。\n📚 出處：英文．克漏字／上下文文意判斷（friendly）",
+   "psg": "Jackie Chan, possibly one of the biggest movie stars in the world, is famous for his action movies. In fact, Chan’s movies are more than simple action movies—they are action-comedies. He started using comedy early in his 41 when he was preparing to be the next Bruce Lee. He realized that his 42 face would stop him from being as tough as Lee, so he started to use comedy. But Chan quickly found that using humor was not so simple. His movie “Rush Hour” was a much 43 success in America and Europe than in Asia. Chan says this was because in different countries people have a different sense of humor. The humor in “Rush Hour” just didn’t work with 44 audiences. “From that time, I knew that I would have to make 45 movies a year; one for Asian market and one for American market.” Everyone likes humor, but the humor everyone likes is different."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "taller",
+    "heavier",
+    "bigger",
+    "darker"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/103010_501_0103_43.webp",
-   "exp": "✅ (C) a bigger success 是「更大的成功」的慣用搭配，句中有 than 故須用比較級。後文說明各地幽默感不同，正說明《尖峰時刻》在歐美比在亞洲更賣座。\n❌ (A) taller 用於形容身高，不能修飾抽象名詞 success。\n❌ (B) heavier 指重量較重，與成功程度無關。\n❌ (D) darker 指顏色深或氣氛陰暗，與票房成功的比較不符。\n📚 出處：英文．克漏字／比較級與名詞搭配"
+   "exp": "✅ (C) a bigger success 是「更大的成功」的慣用搭配，句中有 than 故須用比較級。後文說明各地幽默感不同，正說明《尖峰時刻》在歐美比在亞洲更賣座。\n❌ (A) taller 用於形容身高，不能修飾抽象名詞 success。\n❌ (B) heavier 指重量較重，與成功程度無關。\n❌ (D) darker 指顏色深或氣氛陰暗，與票房成功的比較不符。\n📚 出處：英文．克漏字／比較級與名詞搭配",
+   "psg": "Jackie Chan, possibly one of the biggest movie stars in the world, is famous for his action movies. In fact, Chan’s movies are more than simple action movies—they are action-comedies. He started using comedy early in his 41 when he was preparing to be the next Bruce Lee. He realized that his 42 face would stop him from being as tough as Lee, so he started to use comedy. But Chan quickly found that using humor was not so simple. His movie “Rush Hour” was a much 43 success in America and Europe than in Asia. Chan says this was because in different countries people have a different sense of humor. The humor in “Rush Hour” just didn’t work with 44 audiences. “From that time, I knew that I would have to make 45 movies a year; one for Asian market and one for American market.” Everyone likes humor, but the humor everyone likes is different."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Asian",
+    "African",
+    "American",
+    "European"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/103010_501_0103_44.webp",
-   "exp": "✅ (A) Asian。前句已說該片在美國、歐洲比在亞洲更成功，此處便是解釋片中的幽默對亞洲觀眾行不通，前後邏輯一致，也呼應後文他要分別為亞洲與美國市場拍片。\n❌ (B) African 全文未提及非洲市場。\n❌ (C) American 與前句「在美國很成功」相牴觸。\n❌ (D) European 與前句「在歐洲很成功」相牴觸。\n📚 出處：英文．克漏字／上下文邏輯推斷"
+   "exp": "✅ (A) Asian。前句已說該片在美國、歐洲比在亞洲更成功，此處便是解釋片中的幽默對亞洲觀眾行不通，前後邏輯一致，也呼應後文他要分別為亞洲與美國市場拍片。\n❌ (B) African 全文未提及非洲市場。\n❌ (C) American 與前句「在美國很成功」相牴觸。\n❌ (D) European 與前句「在歐洲很成功」相牴觸。\n📚 出處：英文．克漏字／上下文邏輯推斷",
+   "psg": "Jackie Chan, possibly one of the biggest movie stars in the world, is famous for his action movies. In fact, Chan’s movies are more than simple action movies—they are action-comedies. He started using comedy early in his 41 when he was preparing to be the next Bruce Lee. He realized that his 42 face would stop him from being as tough as Lee, so he started to use comedy. But Chan quickly found that using humor was not so simple. His movie “Rush Hour” was a much 43 success in America and Europe than in Asia. Chan says this was because in different countries people have a different sense of humor. The humor in “Rush Hour” just didn’t work with 44 audiences. “From that time, I knew that I would have to make 45 movies a year; one for Asian market and one for American market.” Everyone likes humor, but the humor everyone likes is different."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "one",
+    "two",
+    "three",
+    "four"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/103010_501_0103_45.webp",
-   "exp": "✅ (B) two。分號後已明白指出 one for Asian market and one for American market，一年要拍的正好是兩部電影。\n❌ (A) one 只有一部，無法同時滿足亞洲與美國兩個市場。\n❌ (C) three 文中只列出兩個市場，沒有第三部的依據。\n❌ (D) four 同樣缺乏文本根據。\n📚 出處：英文．克漏字／數量訊息對應"
+   "exp": "✅ (B) two。分號後已明白指出 one for Asian market and one for American market，一年要拍的正好是兩部電影。\n❌ (A) one 只有一部，無法同時滿足亞洲與美國兩個市場。\n❌ (C) three 文中只列出兩個市場，沒有第三部的依據。\n❌ (D) four 同樣缺乏文本根據。\n📚 出處：英文．克漏字／數量訊息對應",
+   "psg": "Jackie Chan, possibly one of the biggest movie stars in the world, is famous for his action movies. In fact, Chan’s movies are more than simple action movies—they are action-comedies. He started using comedy early in his 41 when he was preparing to be the next Bruce Lee. He realized that his 42 face would stop him from being as tough as Lee, so he started to use comedy. But Chan quickly found that using humor was not so simple. His movie “Rush Hour” was a much 43 success in America and Europe than in Asia. Chan says this was because in different countries people have a different sense of humor. The humor in “Rush Hour” just didn’t work with 44 audiences. “From that time, I knew that I would have to make 45 movies a year; one for Asian market and one for American market.” Everyone likes humor, but the humor everyone likes is different."
   },
   {
    "n": 46,

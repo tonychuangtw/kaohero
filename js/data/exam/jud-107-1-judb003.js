@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['jud-107-1-judb003'] = {
     "ethic",
     "ethnic",
     "moral",
-    "mortal請依下文回答第 41 題至第 45 題：The deal struck between Iran and six world powers over its nuclear program should see sanctions against the"
+    "mortal"
    ],
    "a": 1,
    "exp": "✅ (B) 「ethnic groups」意為族群、種族群體，句意為夏威夷是由不同族群組成、沒有任何一個族群占多數的多元文化社會。\n❌ (A) 「ethic」意為倫理（名詞），不能修飾 groups，易與 ethnic 混淆。\n❌ (C) 「moral」意為道德的，不合語意。\n❌ (D) 「mortal」意為會死的、致命的，不合語意。\n📚 出處：英文字彙「易混淆字辨析—ethnic / ethic」"
@@ -579,79 +579,74 @@ window.APP_EXAM_PAPERS['jud-107-1-judb003'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "lifting",
+    "impact",
+    "possibility",
+    "activation"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/107130_501_0417_41.webp"
+   "psg": "The deal struck between Iran and six world powers over its nuclear program should see sanctions against the country beginning to ease by next year. Iranians are hoping the 41 of travel restrictions could prompt an influx of international tourists. Travel agencies have already seen an increase in demand. With its ancient architecture, 42 landscapes and warm people, tour companies describe Iran as one of the unexplored jewels of the Middle East. But the country’s 43 since the 1979 Islamic Revolution has seen visitor numbers from the West fall. The latest 44 show only 90,000 arrivals from North America and the European Union in 2013. Former diplomat Mehrdad Khonsari said there’s a lot of work to do. “The difficulties we’ve had in Iran have definitely hurt the tourist industry in the sense that people are afraid to go. But those people that 45 and overcame these considerations and visited Iran were never sorry,” said Khonsari."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "emerging",
+    "resulting",
+    "demanding",
+    "breathtaking"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/107130_501_0417_42.webp"
+   "psg": "The deal struck between Iran and six world powers over its nuclear program should see sanctions against the country beginning to ease by next year. Iranians are hoping the 41 of travel restrictions could prompt an influx of international tourists. Travel agencies have already seen an increase in demand. With its ancient architecture, 42 landscapes and warm people, tour companies describe Iran as one of the unexplored jewels of the Middle East. But the country’s 43 since the 1979 Islamic Revolution has seen visitor numbers from the West fall. The latest 44 show only 90,000 arrivals from North America and the European Union in 2013. Former diplomat Mehrdad Khonsari said there’s a lot of work to do. “The difficulties we’ve had in Iran have definitely hurt the tourist industry in the sense that people are afraid to go. But those people that 45 and overcame these considerations and visited Iran were never sorry,” said Khonsari."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "export",
+    "isolation",
+    "transportation",
+    "population"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/107130_501_0417_43.webp",
-   "exp": "✅ (B) 「isolation」意為孤立。空格後說自1979年伊斯蘭革命以來，來自西方的遊客人數下降，表示伊朗在國際上的孤立導致觀光客減少，「the country's isolation」語意通順。\n❌ (A) 「export」意為出口，與遊客減少無因果關係。\n❌ (C) 「transportation」意為交通運輸，無法說明西方遊客減少的原因。\n❌ (D) 「population」意為人口，與遊客人數下降無關。\n📚 出處：英文克漏字「上下文因果關係—名詞語意判斷」"
+   "exp": "✅ (B) 「isolation」意為孤立。空格後說自1979年伊斯蘭革命以來，來自西方的遊客人數下降，表示伊朗在國際上的孤立導致觀光客減少，「the country's isolation」語意通順。\n❌ (A) 「export」意為出口，與遊客減少無因果關係。\n❌ (C) 「transportation」意為交通運輸，無法說明西方遊客減少的原因。\n❌ (D) 「population」意為人口，與遊客人數下降無關。\n📚 出處：英文克漏字「上下文因果關係—名詞語意判斷」",
+   "psg": "The deal struck between Iran and six world powers over its nuclear program should see sanctions against the country beginning to ease by next year. Iranians are hoping the 41 of travel restrictions could prompt an influx of international tourists. Travel agencies have already seen an increase in demand. With its ancient architecture, 42 landscapes and warm people, tour companies describe Iran as one of the unexplored jewels of the Middle East. But the country’s 43 since the 1979 Islamic Revolution has seen visitor numbers from the West fall. The latest 44 show only 90,000 arrivals from North America and the European Union in 2013. Former diplomat Mehrdad Khonsari said there’s a lot of work to do. “The difficulties we’ve had in Iran have definitely hurt the tourist industry in the sense that people are afraid to go. But those people that 45 and overcame these considerations and visited Iran were never sorry,” said Khonsari."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "figures",
+    "fingers",
+    "fashions",
+    "fragments"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/107130_501_0417_44.webp",
-   "exp": "✅ (A) 「figures」在此指統計數字，「The latest figures show only 90,000 arrivals」意為最新數據顯示只有9萬人次到訪。\n❌ (B) 「fingers」意為手指，不合語意。\n❌ (C) 「fashions」意為流行、時尚，不合語意。\n❌ (D) 「fragments」意為碎片，不合語意。\n📚 出處：英文克漏字「字彙語意—figures（統計數字）」"
+   "exp": "✅ (A) 「figures」在此指統計數字，「The latest figures show only 90,000 arrivals」意為最新數據顯示只有9萬人次到訪。\n❌ (B) 「fingers」意為手指，不合語意。\n❌ (C) 「fashions」意為流行、時尚，不合語意。\n❌ (D) 「fragments」意為碎片，不合語意。\n📚 出處：英文克漏字「字彙語意—figures（統計數字）」",
+   "psg": "The deal struck between Iran and six world powers over its nuclear program should see sanctions against the country beginning to ease by next year. Iranians are hoping the 41 of travel restrictions could prompt an influx of international tourists. Travel agencies have already seen an increase in demand. With its ancient architecture, 42 landscapes and warm people, tour companies describe Iran as one of the unexplored jewels of the Middle East. But the country’s 43 since the 1979 Islamic Revolution has seen visitor numbers from the West fall. The latest 44 show only 90,000 arrivals from North America and the European Union in 2013. Former diplomat Mehrdad Khonsari said there’s a lot of work to do. “The difficulties we’ve had in Iran have definitely hurt the tourist industry in the sense that people are afraid to go. But those people that 45 and overcame these considerations and visited Iran were never sorry,” said Khonsari."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "voted",
+    "violated",
+    "ventured",
+    "volunteered"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/107130_501_0417_45.webp",
-   "exp": "✅ (C) 「venture」意為冒險前往、大膽嘗試。前文說人們因害怕而不敢去，後接「overcame these considerations and visited Iran」，指那些敢於冒險、克服顧慮前往伊朗的人。\n❌ (A) 「voted」意為投票，與前往旅遊無關。\n❌ (B) 「violated」意為違反，須接受詞且不合語意。\n❌ (D) 「volunteered」意為自願，與克服恐懼前往的語意不如 ventured 貼切，且未表達冒險之意。\n📚 出處：英文克漏字「字彙語意—venture（冒險前往）」"
+   "exp": "✅ (C) 「venture」意為冒險前往、大膽嘗試。前文說人們因害怕而不敢去，後接「overcame these considerations and visited Iran」，指那些敢於冒險、克服顧慮前往伊朗的人。\n❌ (A) 「voted」意為投票，與前往旅遊無關。\n❌ (B) 「violated」意為違反，須接受詞且不合語意。\n❌ (D) 「volunteered」意為自願，與克服恐懼前往的語意不如 ventured 貼切，且未表達冒險之意。\n📚 出處：英文克漏字「字彙語意—venture（冒險前往）」",
+   "psg": "The deal struck between Iran and six world powers over its nuclear program should see sanctions against the country beginning to ease by next year. Iranians are hoping the 41 of travel restrictions could prompt an influx of international tourists. Travel agencies have already seen an increase in demand. With its ancient architecture, 42 landscapes and warm people, tour companies describe Iran as one of the unexplored jewels of the Middle East. But the country’s 43 since the 1979 Islamic Revolution has seen visitor numbers from the West fall. The latest 44 show only 90,000 arrivals from North America and the European Union in 2013. Former diplomat Mehrdad Khonsari said there’s a lot of work to do. “The difficulties we’ve had in Iran have definitely hurt the tourist industry in the sense that people are afraid to go. But those people that 45 and overcame these considerations and visited Iran were never sorry,” said Khonsari."
   },
   {
    "n": 46,

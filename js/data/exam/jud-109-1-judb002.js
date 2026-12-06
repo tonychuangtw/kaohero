@@ -638,7 +638,7 @@ window.APP_EXAM_PAPERS['jud-109-1-judb002'] = {
     "endurance",
     "evacuation",
     "expenditure",
-    "extension請回答下列第46題至第50題Thought to have been constructed since the 1930s, Perth Blue Boat House has been rebuilt and repaired on a number"
+    "extension"
    ],
    "a": 2,
    "exp": "✅ (C) 「expenditure」意為「支出、經費」，「expenditure on research and development」即研發支出，與預算主題相符。\n❌ (A) 「endurance」意為「耐力、忍耐」，不合語意。\n❌ (B) 「evacuation」意為「撤離、疏散」，不合語意。\n❌ (D) 「extension」意為「延長、擴展」，不能與 on R&D 搭配表示預算項目。\n📚 出處：英文字彙—名詞辨義（expenditure 支出）"
@@ -647,81 +647,76 @@ window.APP_EXAM_PAPERS['jud-109-1-judb002'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "rather than",
+    "instead of",
+    "deprived of",
+    "due to"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/109130_201_0413_46.webp",
-   "exp": "✅ (D) 「due to」意為「由於」，句意：最近由於在 Instagram 上爆紅，這間船屋成了知名觀光景點，表示原因。\n❌ (A) 「rather than」意為「而不是」，表示取捨，不合語意。\n❌ (B) 「instead of」意為「代替、而不是」，語意相反。\n❌ (C) 「deprived of」意為「被剝奪…」，不合語意。\n📚 出處：英文文法—表原因的介系詞片語（due to）；克漏字"
+   "exp": "✅ (D) 「due to」意為「由於」，句意：最近由於在 Instagram 上爆紅，這間船屋成了知名觀光景點，表示原因。\n❌ (A) 「rather than」意為「而不是」，表示取捨，不合語意。\n❌ (B) 「instead of」意為「代替、而不是」，語意相反。\n❌ (C) 「deprived of」意為「被剝奪…」，不合語意。\n📚 出處：英文文法—表原因的介系詞片語（due to）；克漏字",
+   "psg": "Thought to have been constructed since the 1930s, Perth Blue Boat House has been rebuilt and repaired on a number of occasions and has had lots of uses. For decades, locals drove past this bright blue wooden house several times a day without noticing. But recently, 46 its popularity on Instagram, the boathouse has become a well-known tourist attraction. There has been a(n) 47 of visitors to this area, with tour buses and self-driven visitors stopping here for pictures. Popularity, 48 , can come with problems. The closest public toilet is 1.5 miles away. Tourists go to a nearby restaurant to use the toilets. The owner 49 that some had been rude, disruptive and even verbally abusive. 50 this problem, Perth’s city council has decided to build its first solar-powered toilet. It will reportedly cost US$278,000 to install and an additional $14,000 per year for maintenance."
   },
   {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "increase",
+    "aversion",
+    "division",
+    "ratio"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/109130_201_0413_47.webp",
-   "exp": "✅ (A) 「an increase of visitors」意為「遊客增加」，後文提到遊覽車與自駕遊客停下拍照，呼應人潮變多；冠詞 a(n) 也對應母音開頭的 increase。\n❌ (B) 「aversion」意為「厭惡」，與爆紅的情境相反。\n❌ (C) 「division」意為「分割、部門」，不合語意。\n❌ (D) 「ratio」意為「比例」，須說明是何者比何者，不合語意。\n📚 出處：英文字彙—名詞辨義（increase 增加）；克漏字"
+   "exp": "✅ (A) 「an increase of visitors」意為「遊客增加」，後文提到遊覽車與自駕遊客停下拍照，呼應人潮變多；冠詞 a(n) 也對應母音開頭的 increase。\n❌ (B) 「aversion」意為「厭惡」，與爆紅的情境相反。\n❌ (C) 「division」意為「分割、部門」，不合語意。\n❌ (D) 「ratio」意為「比例」，須說明是何者比何者，不合語意。\n📚 出處：英文字彙—名詞辨義（increase 增加）；克漏字",
+   "psg": "Thought to have been constructed since the 1930s, Perth Blue Boat House has been rebuilt and repaired on a number of occasions and has had lots of uses. For decades, locals drove past this bright blue wooden house several times a day without noticing. But recently, 46 its popularity on Instagram, the boathouse has become a well-known tourist attraction. There has been a(n) 47 of visitors to this area, with tour buses and self-driven visitors stopping here for pictures. Popularity, 48 , can come with problems. The closest public toilet is 1.5 miles away. Tourists go to a nearby restaurant to use the toilets. The owner 49 that some had been rude, disruptive and even verbally abusive. 50 this problem, Perth’s city council has decided to build its first solar-powered toilet. It will reportedly cost US$278,000 to install and an additional $14,000 per year for maintenance."
   },
   {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 48 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "therefore",
+    "likewise",
+    "though",
+    "once"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/109130_201_0413_48.webp",
-   "exp": "✅ (C) 「though」置於句中作插入語，意為「不過、然而」，前文講爆紅的好處，此句轉折說人氣也會帶來問題，語意相符。\n❌ (A) 「therefore」意為「因此」，表因果，但前後是轉折而非因果。\n❌ (B) 「likewise」意為「同樣地」，表類比，不合轉折語意。\n❌ (D) 「once」意為「一旦、曾經」，放在此處語意不通。\n📚 出處：英文文法—轉折連接副詞（though）；克漏字"
+   "exp": "✅ (C) 「though」置於句中作插入語，意為「不過、然而」，前文講爆紅的好處，此句轉折說人氣也會帶來問題，語意相符。\n❌ (A) 「therefore」意為「因此」，表因果，但前後是轉折而非因果。\n❌ (B) 「likewise」意為「同樣地」，表類比，不合轉折語意。\n❌ (D) 「once」意為「一旦、曾經」，放在此處語意不通。\n📚 出處：英文文法—轉折連接副詞（though）；克漏字",
+   "psg": "Thought to have been constructed since the 1930s, Perth Blue Boat House has been rebuilt and repaired on a number of occasions and has had lots of uses. For decades, locals drove past this bright blue wooden house several times a day without noticing. But recently, 46 its popularity on Instagram, the boathouse has become a well-known tourist attraction. There has been a(n) 47 of visitors to this area, with tour buses and self-driven visitors stopping here for pictures. Popularity, 48 , can come with problems. The closest public toilet is 1.5 miles away. Tourists go to a nearby restaurant to use the toilets. The owner 49 that some had been rude, disruptive and even verbally abusive. 50 this problem, Perth’s city council has decided to build its first solar-powered toilet. It will reportedly cost US$278,000 to install and an additional $14,000 per year for maintenance."
   },
   {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "promoted",
+    "complained",
+    "reminded",
+    "prescribed"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/109130_201_0413_49.webp",
-   "exp": "✅ (B) 「complain that…」意為「抱怨…」，遊客跑去附近餐廳借廁所，老闆抱怨有些人粗魯、擾亂甚至口出惡言，語意相符。\n❌ (A) 「promote」意為「推廣、升遷」，不合語意。\n❌ (C) 「remind」須接人作受詞（remind sb. that…），且語意不合。\n❌ (D) 「prescribe」意為「開處方、規定」，不合語意。\n📚 出處：英文字彙—動詞辨義（complain 抱怨）；克漏字"
+   "exp": "✅ (B) 「complain that…」意為「抱怨…」，遊客跑去附近餐廳借廁所，老闆抱怨有些人粗魯、擾亂甚至口出惡言，語意相符。\n❌ (A) 「promote」意為「推廣、升遷」，不合語意。\n❌ (C) 「remind」須接人作受詞（remind sb. that…），且語意不合。\n❌ (D) 「prescribe」意為「開處方、規定」，不合語意。\n📚 出處：英文字彙—動詞辨義（complain 抱怨）；克漏字",
+   "psg": "Thought to have been constructed since the 1930s, Perth Blue Boat House has been rebuilt and repaired on a number of occasions and has had lots of uses. For decades, locals drove past this bright blue wooden house several times a day without noticing. But recently, 46 its popularity on Instagram, the boathouse has become a well-known tourist attraction. There has been a(n) 47 of visitors to this area, with tour buses and self-driven visitors stopping here for pictures. Popularity, 48 , can come with problems. The closest public toilet is 1.5 miles away. Tourists go to a nearby restaurant to use the toilets. The owner 49 that some had been rude, disruptive and even verbally abusive. 50 this problem, Perth’s city council has decided to build its first solar-powered toilet. It will reportedly cost US$278,000 to install and an additional $14,000 per year for maintenance."
   },
   {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 50 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "To solve",
+    "After solving",
+    "To depict",
+    "After depicting"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/109130_201_0413_50.webp",
-   "exp": "✅ (A) 「To solve this problem」為不定詞表目的，意為「為了解決這個問題」，市議會決定興建太陽能廁所，語意正確。\n❌ (B) 「After solving」意為「解決之後」，但興建廁所正是解決問題的手段，時間順序不合。\n❌ (C) 「To depict」意為「為了描繪」，不合語意。\n❌ (D) 「After depicting」意為「描繪之後」，不合語意。\n📚 出處：英文文法—不定詞表目的（to + 原形動詞）；克漏字"
+   "exp": "✅ (A) 「To solve this problem」為不定詞表目的，意為「為了解決這個問題」，市議會決定興建太陽能廁所，語意正確。\n❌ (B) 「After solving」意為「解決之後」，但興建廁所正是解決問題的手段，時間順序不合。\n❌ (C) 「To depict」意為「為了描繪」，不合語意。\n❌ (D) 「After depicting」意為「描繪之後」，不合語意。\n📚 出處：英文文法—不定詞表目的（to + 原形動詞）；克漏字",
+   "psg": "Thought to have been constructed since the 1930s, Perth Blue Boat House has been rebuilt and repaired on a number of occasions and has had lots of uses. For decades, locals drove past this bright blue wooden house several times a day without noticing. But recently, 46 its popularity on Instagram, the boathouse has become a well-known tourist attraction. There has been a(n) 47 of visitors to this area, with tour buses and self-driven visitors stopping here for pictures. Popularity, 48 , can come with problems. The closest public toilet is 1.5 miles away. Tourists go to a nearby restaurant to use the toilets. The owner 49 that some had been rude, disruptive and even verbally abusive. 50 this problem, Perth’s city council has decided to build its first solar-powered toilet. It will reportedly cost US$278,000 to install and an additional $14,000 per year for maintenance."
   }
  ]
 };

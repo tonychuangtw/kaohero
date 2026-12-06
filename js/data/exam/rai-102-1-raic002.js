@@ -566,7 +566,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic002'] = {
     "made",
     "bought",
     "lent",
-    "borrowed請回答第 41 題至第 45 題："
+    "borrowed"
    ],
    "a": 3,
    "exp": "✅ (D) 「borrowed」表示借入。主詞是到圖書館的讀者，書從圖書館交到他手上，所以用「borrowed a book」。\n❌ (A) 「made」表示製作，句中沒有編製書籍的情境。\n❌ (B) 「bought」表示買下，涉及付款取得所有權，與一般借閱情境不符。\n❌ (C) 「lent」表示借出，要由提供書給別人的一方作主詞。\n📚 出處：英語詞彙概念「借入與借出的動作方向」"
@@ -583,7 +583,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic002'] = {
     "in a fast-running brook."
    ],
    "a": 1,
-   "exp": "✅ (B) 首句指出兩種花都生長在「quiet ponds or lakes」，即水面平靜的池塘或湖泊，這就是共同的自然棲地。\n❌ (A) 「on the bank」指河岸上，與文中所述的水中環境不同。\n❌ (C) 文中未將瀑布上方列為兩者的棲地。\n❌ (D) 「fast-running」表示水流湍急，與文中的平靜水域相反。\n📚 出處：本卷蓮花與睡蓮短文「共同棲地的細節辨識」"
+   "exp": "✅ (B) 首句指出兩種花都生長在「quiet ponds or lakes」，即水面平靜的池塘或湖泊，這就是共同的自然棲地。\n❌ (A) 「on the bank」指河岸上，與文中所述的水中環境不同。\n❌ (C) 文中未將瀑布上方列為兩者的棲地。\n❌ (D) 「fast-running」表示水流湍急，與文中的平靜水域相反。\n📚 出處：本卷蓮花與睡蓮短文「共同棲地的細節辨識」",
+   "psg": "Many people cannot tell the difference between the lotus and the water lily because the flowers and leaves have a similar appearance and both kinds of flowers grow in quiet ponds or lakes. In some ways, however, these flowers are very different. First of all, lotus flowers usually reach up out of the water, while the water lily rests on the floating leaves. Secondly, the pads or ridged leaves of the lotus flowers are completely rounded while those of the water lily have a split in them from the outer edge to the center. Finally, the lotus flower has the religious significance of purity in Asia while the water lily is mostly associated with feminine beauty and nymphs (water spirits), as in Greek culture. Although they have different characteristics and meanings, both the lotus and the water lily are highly appreciated in various cultures."
   },
   {
    "n": 42,
@@ -597,7 +598,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic002'] = {
     "The leaves of the water lily are also called pads."
    ],
    "a": 1,
-   "exp": "✅ (B) 文中說蓮葉呈完整圓形，睡蓮葉則有一道從外緣通向中心的裂口。因此，說睡蓮葉完整無缺是錯的。\n❌ (A) 文中說睡蓮的花靠在「floating leaves」上，支持葉片浮在水面的說法。\n❌ (C) 比較句以「ridged leaves」描述葉片，指出兩者的差異在於有無裂口。\n❌ (D) 「pads」是文中用來指稱這類葉片的名詞。\n📚 出處：本卷蓮花與睡蓮短文「葉形對照與否定題判讀」"
+   "exp": "✅ (B) 文中說蓮葉呈完整圓形，睡蓮葉則有一道從外緣通向中心的裂口。因此，說睡蓮葉完整無缺是錯的。\n❌ (A) 文中說睡蓮的花靠在「floating leaves」上，支持葉片浮在水面的說法。\n❌ (C) 比較句以「ridged leaves」描述葉片，指出兩者的差異在於有無裂口。\n❌ (D) 「pads」是文中用來指稱這類葉片的名詞。\n📚 出處：本卷蓮花與睡蓮短文「葉形對照與否定題判讀」",
+   "psg": "Many people cannot tell the difference between the lotus and the water lily because the flowers and leaves have a similar appearance and both kinds of flowers grow in quiet ponds or lakes. In some ways, however, these flowers are very different. First of all, lotus flowers usually reach up out of the water, while the water lily rests on the floating leaves. Secondly, the pads or ridged leaves of the lotus flowers are completely rounded while those of the water lily have a split in them from the outer edge to the center. Finally, the lotus flower has the religious significance of purity in Asia while the water lily is mostly associated with feminine beauty and nymphs (water spirits), as in Greek culture. Although they have different characteristics and meanings, both the lotus and the water lily are highly appreciated in various cultures."
   },
   {
    "n": 43,
@@ -611,7 +613,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic002'] = {
     "a poisonous flower."
    ],
    "a": 1,
-   "exp": "✅ (B) 文中指出蓮花在亞洲具有象徵純潔的宗教意義，因此可概括為「a religious symbol」。\n❌ (A) 文章沒有提到婚禮，也沒有將婚禮用途列為蓮花的特色。\n❌ (C) 「extinct」指已滅絕，與文中描述蓮花生長於池湖的情形不符。\n❌ (D) 「poisonous」指有毒，文中並未提及毒性。\n📚 出處：本卷蓮花與睡蓮短文「蓮花的文化象徵與同義改寫」"
+   "exp": "✅ (B) 文中指出蓮花在亞洲具有象徵純潔的宗教意義，因此可概括為「a religious symbol」。\n❌ (A) 文章沒有提到婚禮，也沒有將婚禮用途列為蓮花的特色。\n❌ (C) 「extinct」指已滅絕，與文中描述蓮花生長於池湖的情形不符。\n❌ (D) 「poisonous」指有毒，文中並未提及毒性。\n📚 出處：本卷蓮花與睡蓮短文「蓮花的文化象徵與同義改寫」",
+   "psg": "Many people cannot tell the difference between the lotus and the water lily because the flowers and leaves have a similar appearance and both kinds of flowers grow in quiet ponds or lakes. In some ways, however, these flowers are very different. First of all, lotus flowers usually reach up out of the water, while the water lily rests on the floating leaves. Secondly, the pads or ridged leaves of the lotus flowers are completely rounded while those of the water lily have a split in them from the outer edge to the center. Finally, the lotus flower has the religious significance of purity in Asia while the water lily is mostly associated with feminine beauty and nymphs (water spirits), as in Greek culture. Although they have different characteristics and meanings, both the lotus and the water lily are highly appreciated in various cultures."
   },
   {
    "n": 44,
@@ -625,7 +628,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic002'] = {
     "everlasting love."
    ],
    "a": 0,
-   "exp": "✅ (A) 文章以希臘文化為例，將睡蓮與女性之美及水中精靈相連。文中用「water spirits」解釋「nymphs」，可直接對應選項。\n❌ (B) 純潔是文中蓮花在亞洲的象徵，選項混淆了兩種花。\n❌ (C) 「fertility」指生育力，與文中的女性之美意義不同。\n❌ (D) 文章沒有把睡蓮與永恆的愛連結。\n📚 出處：本卷蓮花與睡蓮短文「文化象徵與括號釋義」"
+   "exp": "✅ (A) 文章以希臘文化為例，將睡蓮與女性之美及水中精靈相連。文中用「water spirits」解釋「nymphs」，可直接對應選項。\n❌ (B) 純潔是文中蓮花在亞洲的象徵，選項混淆了兩種花。\n❌ (C) 「fertility」指生育力，與文中的女性之美意義不同。\n❌ (D) 文章沒有把睡蓮與永恆的愛連結。\n📚 出處：本卷蓮花與睡蓮短文「文化象徵與括號釋義」",
+   "psg": "Many people cannot tell the difference between the lotus and the water lily because the flowers and leaves have a similar appearance and both kinds of flowers grow in quiet ponds or lakes. In some ways, however, these flowers are very different. First of all, lotus flowers usually reach up out of the water, while the water lily rests on the floating leaves. Secondly, the pads or ridged leaves of the lotus flowers are completely rounded while those of the water lily have a split in them from the outer edge to the center. Finally, the lotus flower has the religious significance of purity in Asia while the water lily is mostly associated with feminine beauty and nymphs (water spirits), as in Greek culture. Although they have different characteristics and meanings, both the lotus and the water lily are highly appreciated in various cultures."
   },
   {
    "n": 45,
@@ -636,90 +640,86 @@ window.APP_EXAM_PAPERS['rai-102-1-raic002'] = {
     "story about the lives of plants.",
     "debate about religions.",
     "comparison of two kinds of flowers.",
-    "plea for conservation of nature.請回答第 46 題至第 50 題："
+    "plea for conservation of nature."
    ],
    "a": 2,
-   "exp": "✅ (C) 文章先指出蓮花與睡蓮外觀和棲地相似，再依序比較花的位置、葉形及文化象徵，全文主旨是比較兩種花。\n❌ (A) 文章沒有按時間敘述植物的生長故事。\n❌ (B) 宗教象徵只是其中一項比較，文中也沒有辯論宗教觀點。\n❌ (D) 結尾說兩種花都受人欣賞，並未呼籲採取保育行動。\n📚 出處：本卷蓮花與睡蓮短文「比較型段落的主旨判讀」"
+   "exp": "✅ (C) 文章先指出蓮花與睡蓮外觀和棲地相似，再依序比較花的位置、葉形及文化象徵，全文主旨是比較兩種花。\n❌ (A) 文章沒有按時間敘述植物的生長故事。\n❌ (B) 宗教象徵只是其中一項比較，文中也沒有辯論宗教觀點。\n❌ (D) 結尾說兩種花都受人欣賞，並未呼籲採取保育行動。\n📚 出處：本卷蓮花與睡蓮短文「比較型段落的主旨判讀」",
+   "psg": "Many people cannot tell the difference between the lotus and the water lily because the flowers and leaves have a similar appearance and both kinds of flowers grow in quiet ponds or lakes. In some ways, however, these flowers are very different. First of all, lotus flowers usually reach up out of the water, while the water lily rests on the floating leaves. Secondly, the pads or ridged leaves of the lotus flowers are completely rounded while those of the water lily have a split in them from the outer edge to the center. Finally, the lotus flower has the religious significance of purity in Asia while the water lily is mostly associated with feminine beauty and nymphs (water spirits), as in Greek culture. Although they have different characteristics and meanings, both the lotus and the water lily are highly appreciated in various cultures."
   },
   {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "also",
+    "but",
+    "again",
+    "never"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/102080_901_0205_46.webp",
-   "exp": "✅ (A) 前句說人們不僅能用手機通話，後句接著列出上網、收發郵件等用途。「they can also」正好表示「他們也可以」。\n❌ (B) 「but」若用來連接兩個子句，應放在後句主詞前，不能填在「can」與「use」之間來連接兩句。\n❌ (C) 「again」表示再次做同一件事，文中列的是不同用途。\n❌ (D) 「never」表示從不，會否定文中列出的用途。\n📚 出處：英語克漏字概念「遞進語意與副詞位置」"
+   "exp": "✅ (A) 前句說人們不僅能用手機通話，後句接著列出上網、收發郵件等用途。「they can also」正好表示「他們也可以」。\n❌ (B) 「but」若用來連接兩個子句，應放在後句主詞前，不能填在「can」與「use」之間來連接兩句。\n❌ (C) 「again」表示再次做同一件事，文中列的是不同用途。\n❌ (D) 「never」表示從不，會否定文中列出的用途。\n📚 出處：英語克漏字概念「遞進語意與副詞位置」",
+   "psg": "The appearance of smartphones has changed people’s life to a large degree. Not only can people use them to make and receive phone calls, they can 46 use them to surf on the Internet, send and receive emails, communicate with each other through video and make new friends. They have helped make human contact become easier and more 47 than before. Besides helping people to connect 48 each other, smartphones allow people to have fun. People can watch videos and movies online as well as play many different online games either with themselves or with others. Using the camera function 49 by smartphones, people can take pictures of themselves, their family and friends and even things that interest them. Now smartphones have also been used as a kind of credit card. 50 , people can use them to pay for their grocery shopping without taking the money with them."
   },
   {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "helpful",
+    "general",
+    "confusing",
+    "frequent"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/102080_901_0205_47.webp",
-   "exp": "✅ (D) 手機讓人能通話、寄信、視訊，因此聯絡變得更容易，也比以前更頻繁。「more frequent」形容聯絡次數增加。\n❌ (A) 「helpful」指有幫助，文中沒有比較每次聯絡的效用。\n❌ (B) 「general」指一般的或概括的，無法描述聯絡次數的改變。\n❌ (C) 「confusing」指令人困惑，與溝通變得更容易的文意不合。\n📚 出處：英語克漏字概念「比較級與聯絡頻率的語意搭配」"
+   "exp": "✅ (D) 手機讓人能通話、寄信、視訊，因此聯絡變得更容易，也比以前更頻繁。「more frequent」形容聯絡次數增加。\n❌ (A) 「helpful」指有幫助，文中沒有比較每次聯絡的效用。\n❌ (B) 「general」指一般的或概括的，無法描述聯絡次數的改變。\n❌ (C) 「confusing」指令人困惑，與溝通變得更容易的文意不合。\n📚 出處：英語克漏字概念「比較級與聯絡頻率的語意搭配」",
+   "psg": "The appearance of smartphones has changed people’s life to a large degree. Not only can people use them to make and receive phone calls, they can 46 use them to surf on the Internet, send and receive emails, communicate with each other through video and make new friends. They have helped make human contact become easier and more 47 than before. Besides helping people to connect 48 each other, smartphones allow people to have fun. People can watch videos and movies online as well as play many different online games either with themselves or with others. Using the camera function 49 by smartphones, people can take pictures of themselves, their family and friends and even things that interest them. Now smartphones have also been used as a kind of credit card. 50 , people can use them to pay for their grocery shopping without taking the money with them."
   },
   {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 48 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "from",
+    "for",
+    "with",
+    "about"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/102080_901_0205_48.webp",
-   "exp": "✅ (C) 「connect with someone」表示與某人聯繫。「each other」意為彼此，全句說手機有助於人們互相聯絡。\n❌ (A) 「from」通常標示來源，此處要引出聯絡的對象。\n❌ (B) 「for」可表示目的或受益者，無法構成此處「與人聯繫」的搭配。\n❌ (D) 「about」可引出談論的主題，但「each other」在此指互相聯絡的人。\n📚 出處：英語片語概念「動詞與介系詞搭配：connect with」"
+   "exp": "✅ (C) 「connect with someone」表示與某人聯繫。「each other」意為彼此，全句說手機有助於人們互相聯絡。\n❌ (A) 「from」通常標示來源，此處要引出聯絡的對象。\n❌ (B) 「for」可表示目的或受益者，無法構成此處「與人聯繫」的搭配。\n❌ (D) 「about」可引出談論的主題，但「each other」在此指互相聯絡的人。\n📚 出處：英語片語概念「動詞與介系詞搭配：connect with」",
+   "psg": "The appearance of smartphones has changed people’s life to a large degree. Not only can people use them to make and receive phone calls, they can 46 use them to surf on the Internet, send and receive emails, communicate with each other through video and make new friends. They have helped make human contact become easier and more 47 than before. Besides helping people to connect 48 each other, smartphones allow people to have fun. People can watch videos and movies online as well as play many different online games either with themselves or with others. Using the camera function 49 by smartphones, people can take pictures of themselves, their family and friends and even things that interest them. Now smartphones have also been used as a kind of credit card. 50 , people can use them to pay for their grocery shopping without taking the money with them."
   },
   {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "provide",
+    "provided",
+    "providing",
+    "to provide"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/102080_901_0205_49.webp",
-   "exp": "✅ (B) 相機功能由手機提供，故用過去分詞「provided」修飾「function」。「provided by smartphones」相當於「that is provided by smartphones」。\n❌ (A) 「provide」是原形，不能直接放在名詞後表達這個被動關係。\n❌ (C) 「providing」表主動，會讓功能成為提供者。\n❌ (D) 「to provide」是主動不定詞，無法表達功能由手機提供。\n📚 出處：英語文法概念「過去分詞片語後位修飾名詞」"
+   "exp": "✅ (B) 相機功能由手機提供，故用過去分詞「provided」修飾「function」。「provided by smartphones」相當於「that is provided by smartphones」。\n❌ (A) 「provide」是原形，不能直接放在名詞後表達這個被動關係。\n❌ (C) 「providing」表主動，會讓功能成為提供者。\n❌ (D) 「to provide」是主動不定詞，無法表達功能由手機提供。\n📚 出處：英語文法概念「過去分詞片語後位修飾名詞」",
+   "psg": "The appearance of smartphones has changed people’s life to a large degree. Not only can people use them to make and receive phone calls, they can 46 use them to surf on the Internet, send and receive emails, communicate with each other through video and make new friends. They have helped make human contact become easier and more 47 than before. Besides helping people to connect 48 each other, smartphones allow people to have fun. People can watch videos and movies online as well as play many different online games either with themselves or with others. Using the camera function 49 by smartphones, people can take pictures of themselves, their family and friends and even things that interest them. Now smartphones have also been used as a kind of credit card. 50 , people can use them to pay for their grocery shopping without taking the money with them."
   },
   {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 50 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "As well",
+    "Such as",
+    "For instance",
+    "As if"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/102080_901_0205_50.webp",
-   "exp": "✅ (C) 前句說手機可用來付款，後句舉出買食品雜貨時不用帶現金的情境。「For instance」可放在句首，引出這個例子。\n❌ (A) 「As well」表示「也」，通常放在句末，無法交代此處的舉例關係。\n❌ (B) 「Such as」通常引出例示的名詞或片語，此處逗點後是完整句子。\n❌ (D) 「As if」表示「彷彿」，用來引出比擬，與實際付款的例子不合。\n📚 出處：英語篇章概念「引出例子的轉承語」"
+   "exp": "✅ (C) 前句說手機可用來付款，後句舉出買食品雜貨時不用帶現金的情境。「For instance」可放在句首，引出這個例子。\n❌ (A) 「As well」表示「也」，通常放在句末，無法交代此處的舉例關係。\n❌ (B) 「Such as」通常引出例示的名詞或片語，此處逗點後是完整句子。\n❌ (D) 「As if」表示「彷彿」，用來引出比擬，與實際付款的例子不合。\n📚 出處：英語篇章概念「引出例子的轉承語」",
+   "psg": "The appearance of smartphones has changed people’s life to a large degree. Not only can people use them to make and receive phone calls, they can 46 use them to surf on the Internet, send and receive emails, communicate with each other through video and make new friends. They have helped make human contact become easier and more 47 than before. Besides helping people to connect 48 each other, smartphones allow people to have fun. People can watch videos and movies online as well as play many different online games either with themselves or with others. Using the camera function 49 by smartphones, people can take pictures of themselves, their family and friends and even things that interest them. Now smartphones have also been used as a kind of credit card. 50 , people can use them to pay for their grocery shopping without taking the money with them."
   }
  ]
 };

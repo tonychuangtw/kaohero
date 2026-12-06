@@ -500,7 +500,7 @@ window.APP_EXAM_PAPERS['loc-107-1-b002'] = {
     "confidentially",
     "comparatively",
     "compassionately",
-    "comfortably第 36 題至第 40 題為題組：Fidget spinners are driving many adults crazy, but one Texas woman is warning about her daughter’s dangerous"
+    "comfortably"
    ],
    "a": 1,
    "exp": "✅ (B) comparatively 意為「相對地、比較起來」，與 whereas 的對比句型相合：鄉間房子便宜，都市房子相對昂貴。\n❌ (A) confidentially 是機密地。\n❌ (C) compassionately 是有同情心地。\n❌ (D) comfortably 是舒適地。\n📚 出處：英文字彙（comparatively 的用法）"
@@ -509,241 +509,226 @@ window.APP_EXAM_PAPERS['loc-107-1-b002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 36 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "serve as",
+    "take after",
+    "make up",
+    "look into"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/107190_401_0206_36.webp",
-   "exp": "✅ (A) serve as 意為「充當、作為」，「盼這段經歷能作為對其他家長的警告」語意最合。\n❌ (B) take after 指長得像、性格像某長輩。\n❌ (C) make up 指編造或組成、和好。\n❌ (D) look into 指調查。\n📚 出處：動詞片語 serve as"
+   "exp": "✅ (A) serve as 意為「充當、作為」，「盼這段經歷能作為對其他家長的警告」語意最合。\n❌ (B) take after 指長得像、性格像某長輩。\n❌ (C) make up 指編造或組成、和好。\n❌ (D) look into 指調查。\n📚 出處：動詞片語 serve as",
+   "psg": "Fidget spinners are driving many adults crazy, but one Texas woman is warning about her daughter’s dangerous experience. The mother is sharing her experience in hopes it will 36 a warning to other parents about the choking hazards of the latest toy craze. A fidget spinner has a stable middle and a disc with two or three paddles that can be spun, 37 a ceiling fan, to relax the user. Kelly Rose Joniec of Houston wrote in a Facebook post that she was on her way home Saturday afternoon when she heard Britton, her 10-year-old daughter, choking in the back seat. She 38 and discovered that her daughter had swallowed one of the bearings from her fidget spinner. 39 trying to dislodge the small piece of metal with the Heimlich maneuver, Joniec took Britton to the nearest urgent care center. Doctors were unable to tell where the object 40 . It wasn’t until after an ambulance ride to Texas Children’s Hospital that an X-ray revealed the round metal bearing in the girl’s esophagus."
   },
   {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "familiar with",
+    "identified with",
+    "much like",
+    "contrary to"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/107190_401_0206_37.webp",
-   "exp": "✅ (C) 空格在說明指尖陀螺的葉片「像吊扇一樣」旋轉，用 much like 表比擬。\n❌ (A) familiar with 指對某事熟悉，主詞須為人。\n❌ (B) identified with 指認同、等同於。\n❌ (D) contrary to 指與……相反，語意不合。\n📚 出處：介系詞片語 much like"
+   "exp": "✅ (C) 空格在說明指尖陀螺的葉片「像吊扇一樣」旋轉，用 much like 表比擬。\n❌ (A) familiar with 指對某事熟悉，主詞須為人。\n❌ (B) identified with 指認同、等同於。\n❌ (D) contrary to 指與……相反，語意不合。\n📚 出處：介系詞片語 much like",
+   "psg": "Fidget spinners are driving many adults crazy, but one Texas woman is warning about her daughter’s dangerous experience. The mother is sharing her experience in hopes it will 36 a warning to other parents about the choking hazards of the latest toy craze. A fidget spinner has a stable middle and a disc with two or three paddles that can be spun, 37 a ceiling fan, to relax the user. Kelly Rose Joniec of Houston wrote in a Facebook post that she was on her way home Saturday afternoon when she heard Britton, her 10-year-old daughter, choking in the back seat. She 38 and discovered that her daughter had swallowed one of the bearings from her fidget spinner. 39 trying to dislodge the small piece of metal with the Heimlich maneuver, Joniec took Britton to the nearest urgent care center. Doctors were unable to tell where the object 40 . It wasn’t until after an ambulance ride to Texas Children’s Hospital that an X-ray revealed the round metal bearing in the girl’s esophagus."
   },
   {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "pulled in",
+    "pulled over",
+    "pulled up",
+    "pulled out"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/107190_401_0206_38.webp",
-   "exp": "✅ (B) 母親開車途中聽見女兒噎住，應是「把車停靠路邊」，pull over 即此意。\n❌ (A) pull in 多指車輛駛入車位或火車進站。\n❌ (C) pull up 雖可指停車，但慣用語境為停在某處前方，不如 pull over 貼切。\n❌ (D) pull out 指駛離、退出。\n📚 出處：動詞片語 pull over"
+   "exp": "✅ (B) 母親開車途中聽見女兒噎住，應是「把車停靠路邊」，pull over 即此意。\n❌ (A) pull in 多指車輛駛入車位或火車進站。\n❌ (C) pull up 雖可指停車，但慣用語境為停在某處前方，不如 pull over 貼切。\n❌ (D) pull out 指駛離、退出。\n📚 出處：動詞片語 pull over",
+   "psg": "Fidget spinners are driving many adults crazy, but one Texas woman is warning about her daughter’s dangerous experience. The mother is sharing her experience in hopes it will 36 a warning to other parents about the choking hazards of the latest toy craze. A fidget spinner has a stable middle and a disc with two or three paddles that can be spun, 37 a ceiling fan, to relax the user. Kelly Rose Joniec of Houston wrote in a Facebook post that she was on her way home Saturday afternoon when she heard Britton, her 10-year-old daughter, choking in the back seat. She 38 and discovered that her daughter had swallowed one of the bearings from her fidget spinner. 39 trying to dislodge the small piece of metal with the Heimlich maneuver, Joniec took Britton to the nearest urgent care center. Doctors were unable to tell where the object 40 . It wasn’t until after an ambulance ride to Texas Children’s Hospital that an X-ray revealed the round metal bearing in the girl’s esophagus."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "If",
+    "Beyond",
+    "After",
+    "Since"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/107190_401_0206_39.webp",
-   "exp": "✅ (C) 「在嘗試用哈姆立克法未果之後，才將女兒送醫」，用 After 引導表先後的分詞構句。\n❌ (A) If 表假設，與已發生的事實不合。\n❌ (B) Beyond 為介系詞，語意不通。\n❌ (D) Since 表原因或自從，與句意不符。\n📚 出處：分詞構句的連接詞"
+   "exp": "✅ (C) 「在嘗試用哈姆立克法未果之後，才將女兒送醫」，用 After 引導表先後的分詞構句。\n❌ (A) If 表假設，與已發生的事實不合。\n❌ (B) Beyond 為介系詞，語意不通。\n❌ (D) Since 表原因或自從，與句意不符。\n📚 出處：分詞構句的連接詞",
+   "psg": "Fidget spinners are driving many adults crazy, but one Texas woman is warning about her daughter’s dangerous experience. The mother is sharing her experience in hopes it will 36 a warning to other parents about the choking hazards of the latest toy craze. A fidget spinner has a stable middle and a disc with two or three paddles that can be spun, 37 a ceiling fan, to relax the user. Kelly Rose Joniec of Houston wrote in a Facebook post that she was on her way home Saturday afternoon when she heard Britton, her 10-year-old daughter, choking in the back seat. She 38 and discovered that her daughter had swallowed one of the bearings from her fidget spinner. 39 trying to dislodge the small piece of metal with the Heimlich maneuver, Joniec took Britton to the nearest urgent care center. Doctors were unable to tell where the object 40 . It wasn’t until after an ambulance ride to Texas Children’s Hospital that an X-ray revealed the round metal bearing in the girl’s esophagus."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "A.stuck ＿＿＿ B.is stuck ＿＿＿ C.has gotten stuck ＿＿＿ D.had gotten stuck第 41 題至第 45 題為題組：There are books, e-books, and then there are audio books. Have you ever heard of books you can interact",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "stuck",
+    "is stuck",
+    "has gotten stuck",
+    "had gotten stuck"
    ],
-   "needfig": true,
-   "fig": "img/q/107190_401_0206_40.webp",
    "a": 3,
-   "exp": "✅ (D) 主要子句為過去式 were unable to tell，異物「先前已卡住」屬過去完成，用 had gotten stuck。\n❌ (A) stuck 為過去式，無法表達先於過去的時間。\n❌ (B) is stuck 為現在式，與時態不符。\n❌ (C) has gotten stuck 為現在完成式，與過去時態不符。\n📚 出處：過去完成式的用法"
+   "exp": "✅ (D) 主要子句為過去式 were unable to tell，異物「先前已卡住」屬過去完成，用 had gotten stuck。\n❌ (A) stuck 為過去式，無法表達先於過去的時間。\n❌ (B) is stuck 為現在式，與時態不符。\n❌ (C) has gotten stuck 為現在完成式，與過去時態不符。\n📚 出處：過去完成式的用法",
+   "psg": "Fidget spinners are driving many adults crazy, but one Texas woman is warning about her daughter’s dangerous experience. The mother is sharing her experience in hopes it will 36 a warning to other parents about the choking hazards of the latest toy craze. A fidget spinner has a stable middle and a disc with two or three paddles that can be spun, 37 a ceiling fan, to relax the user. Kelly Rose Joniec of Houston wrote in a Facebook post that she was on her way home Saturday afternoon when she heard Britton, her 10-year-old daughter, choking in the back seat. She 38 and discovered that her daughter had swallowed one of the bearings from her fidget spinner. 39 trying to dislodge the small piece of metal with the Heimlich maneuver, Joniec took Britton to the nearest urgent care center. Doctors were unable to tell where the object 40 . It wasn’t until after an ambulance ride to Texas Children’s Hospital that an X-ray revealed the round metal bearing in the girl’s esophagus."
   },
   {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "replaces",
+    "introduces",
+    "places",
+    "offers"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/107190_401_0206_41.webp",
-   "exp": "✅ (A) 真人圖書館是「以真人取代紙本書」，replace A with B 為固定用法。\n❌ (B) introduce 慣用 introduce A to B。\n❌ (C) place 指放置，與 with 不搭配。\n❌ (D) offer 慣用 offer A to B。\n📚 出處：replace A with B"
+   "exp": "✅ (A) 真人圖書館是「以真人取代紙本書」，replace A with B 為固定用法。\n❌ (B) introduce 慣用 introduce A to B。\n❌ (C) place 指放置，與 with 不搭配。\n❌ (D) offer 慣用 offer A to B。\n📚 出處：replace A with B",
+   "psg": "There are books, e-books, and then there are audio books. Have you ever heard of books you can interact with? Or a Human Library? Human Library is a library of people. The concept is similar to that of a traditional library, but it 41 paper books with human beings. In this library, you can 42 humans as a living book, listen to their stories, and interact with them. One can borrow each book for 30 minutes and have a one-on-one conversation and learn about their experiences. Human Library is a platform that gives people, 43 are human books, an opportunity to talk about the issues they represent with the readers. 44 , it also gives the reader an opportunity to be more accepting and understanding. Both the books and the readers have 45 new to learn from the experience. While the human books find it as a way to express themselves, the readers get to look at society from a broader perspective."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "provide",
+    "loan",
+    "lend",
+    "borrow"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/107190_401_0206_42.webp",
-   "exp": "✅ (D) 讀者在此「借閱」真人書，主詞為 you（借方），用 borrow。\n❌ (A) provide 為提供，主詞應為圖書館。\n❌ (B) loan 為出借，方向相反。\n❌ (C) lend 為借出，方向相反。\n📚 出處：borrow 與 lend 的區別"
+   "exp": "✅ (D) 讀者在此「借閱」真人書，主詞為 you（借方），用 borrow。\n❌ (A) provide 為提供，主詞應為圖書館。\n❌ (B) loan 為出借，方向相反。\n❌ (C) lend 為借出，方向相反。\n📚 出處：borrow 與 lend 的區別",
+   "psg": "There are books, e-books, and then there are audio books. Have you ever heard of books you can interact with? Or a Human Library? Human Library is a library of people. The concept is similar to that of a traditional library, but it 41 paper books with human beings. In this library, you can 42 humans as a living book, listen to their stories, and interact with them. One can borrow each book for 30 minutes and have a one-on-one conversation and learn about their experiences. Human Library is a platform that gives people, 43 are human books, an opportunity to talk about the issues they represent with the readers. 44 , it also gives the reader an opportunity to be more accepting and understanding. Both the books and the readers have 45 new to learn from the experience. While the human books find it as a way to express themselves, the readers get to look at society from a broader perspective."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "they",
+    "that",
+    "who",
+    "which"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/107190_401_0206_43.webp",
-   "exp": "✅ (C) 先行詞 people 為人，且逗號後為非限定關係子句，須用關係代名詞 who。\n❌ (A) they 為人稱代名詞，不能引導子句。\n❌ (B) that 不可用於非限定關係子句。\n❌ (D) which 的先行詞須為事物。\n📚 出處：非限定關係子句"
+   "exp": "✅ (C) 先行詞 people 為人，且逗號後為非限定關係子句，須用關係代名詞 who。\n❌ (A) they 為人稱代名詞，不能引導子句。\n❌ (B) that 不可用於非限定關係子句。\n❌ (D) which 的先行詞須為事物。\n📚 出處：非限定關係子句",
+   "psg": "There are books, e-books, and then there are audio books. Have you ever heard of books you can interact with? Or a Human Library? Human Library is a library of people. The concept is similar to that of a traditional library, but it 41 paper books with human beings. In this library, you can 42 humans as a living book, listen to their stories, and interact with them. One can borrow each book for 30 minutes and have a one-on-one conversation and learn about their experiences. Human Library is a platform that gives people, 43 are human books, an opportunity to talk about the issues they represent with the readers. 44 , it also gives the reader an opportunity to be more accepting and understanding. Both the books and the readers have 45 new to learn from the experience. While the human books find it as a way to express themselves, the readers get to look at society from a broader perspective."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Meanwhile",
+    "However",
+    "Therefore",
+    "Otherwise"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/107190_401_0206_44.webp",
-   "exp": "✅ (A) 前句說平台給真人書表達的機會，本句再補述同時也給讀者機會，用 Meanwhile 表並行。\n❌ (B) However 表轉折，前後語意並不相反。\n❌ (C) Therefore 表因果，語意不合。\n❌ (D) Otherwise 表否則，語意不合。\n📚 出處：轉承語的用法"
+   "exp": "✅ (A) 前句說平台給真人書表達的機會，本句再補述同時也給讀者機會，用 Meanwhile 表並行。\n❌ (B) However 表轉折，前後語意並不相反。\n❌ (C) Therefore 表因果，語意不合。\n❌ (D) Otherwise 表否則，語意不合。\n📚 出處：轉承語的用法",
+   "psg": "There are books, e-books, and then there are audio books. Have you ever heard of books you can interact with? Or a Human Library? Human Library is a library of people. The concept is similar to that of a traditional library, but it 41 paper books with human beings. In this library, you can 42 humans as a living book, listen to their stories, and interact with them. One can borrow each book for 30 minutes and have a one-on-one conversation and learn about their experiences. Human Library is a platform that gives people, 43 are human books, an opportunity to talk about the issues they represent with the readers. 44 , it also gives the reader an opportunity to be more accepting and understanding. Both the books and the readers have 45 new to learn from the experience. While the human books find it as a way to express themselves, the readers get to look at society from a broader perspective."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "A.anything ＿＿＿ B.something ＿＿＿ C.everything ＿＿＿ D.nothing第 46 題至第 50 題為題組：Urban legends are popular stories alleged to be true and passed from individual to individual via oral or written",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "anything",
+    "something",
+    "everything",
+    "nothing"
    ],
-   "needfig": true,
-   "fig": "img/q/107190_401_0206_45.webp",
    "a": 1,
-   "exp": "✅ (B) 肯定句中表「某些新東西」用 something new，符合雙方都有所學的語意。\n❌ (A) anything 多用於否定句或疑問句。\n❌ (C) everything new 語氣過強且不合文意。\n❌ (D) nothing 為否定，與句意相反。\n📚 出處：不定代名詞 something 的用法"
+   "exp": "✅ (B) 肯定句中表「某些新東西」用 something new，符合雙方都有所學的語意。\n❌ (A) anything 多用於否定句或疑問句。\n❌ (C) everything new 語氣過強且不合文意。\n❌ (D) nothing 為否定，與句意相反。\n📚 出處：不定代名詞 something 的用法",
+   "psg": "There are books, e-books, and then there are audio books. Have you ever heard of books you can interact with? Or a Human Library? Human Library is a library of people. The concept is similar to that of a traditional library, but it 41 paper books with human beings. In this library, you can 42 humans as a living book, listen to their stories, and interact with them. One can borrow each book for 30 minutes and have a one-on-one conversation and learn about their experiences. Human Library is a platform that gives people, 43 are human books, an opportunity to talk about the issues they represent with the readers. 44 , it also gives the reader an opportunity to be more accepting and understanding. Both the books and the readers have 45 new to learn from the experience. While the human books find it as a way to express themselves, the readers get to look at society from a broader perspective."
   },
   {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Eventually",
+    "Surprisingly",
+    "Typically",
+    "Accidentally"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/107190_401_0206_46.webp",
-   "exp": "✅ (C) 空格後說明都市傳說「通常」涉及離奇、恐怖或超自然事件，用 Typically。\n❌ (A) Eventually 表最終，與敘述通則不合。\n❌ (B) Surprisingly 表出人意料，語氣不符。\n❌ (D) Accidentally 表偶然，語意不合。\n📚 出處：副詞的語意辨析"
+   "exp": "✅ (C) 空格後說明都市傳說「通常」涉及離奇、恐怖或超自然事件，用 Typically。\n❌ (A) Eventually 表最終，與敘述通則不合。\n❌ (B) Surprisingly 表出人意料，語氣不符。\n❌ (D) Accidentally 表偶然，語意不合。\n📚 出處：副詞的語意辨析",
+   "psg": "Urban legends are popular stories alleged to be true and passed from individual to individual via oral or written (e.g., forwarded email) communication. 46 , said stories concern outlandish, humiliating, humorous, terrifying, or supernatural events--events which, in the telling, always seem to happen to someone other than the teller. In lieu of evidence, the conveyor of an urban legend relies on narrative flourishes and/or reference to supposedly 47 sources (e.g., “I heard this from a friend of a friend,” or “This really happened to my sister’s co-worker’s hairdresser”) to 48 its credibility. Urban legends are a type of folklore--defined as the beliefs, stories and traditions of ordinary people (“the folk”)--so one way of differentiating between urban legends and other kinds of narrative (popular fiction, for example) is by examining where they come from and how they are disseminated. Legends arise spontaneously and are rarely 49 to a single point of origin. Because they end up being repeated by many different people in many different places, the stories tend to change over time. Hence, no two 50 of an urban legend are ever exactly alike; there can be as many variants as there are tellers of the tale."
   },
   {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "wealthy",
+    "trustworthy",
+    "fantastic",
+    "distractive"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/107190_401_0206_47.webp",
-   "exp": "✅ (B) 傳述者援引「看似可信的」消息來源以增強可信度，用 trustworthy。\n❌ (A) wealthy 指富有，與來源無關。\n❌ (C) fantastic 指極好或荒誕，語意不合。\n❌ (D) distractive 指使人分心，語意不合。\n📚 出處：形容詞的語意辨析"
+   "exp": "✅ (B) 傳述者援引「看似可信的」消息來源以增強可信度，用 trustworthy。\n❌ (A) wealthy 指富有，與來源無關。\n❌ (C) fantastic 指極好或荒誕，語意不合。\n❌ (D) distractive 指使人分心，語意不合。\n📚 出處：形容詞的語意辨析",
+   "psg": "Urban legends are popular stories alleged to be true and passed from individual to individual via oral or written (e.g., forwarded email) communication. 46 , said stories concern outlandish, humiliating, humorous, terrifying, or supernatural events--events which, in the telling, always seem to happen to someone other than the teller. In lieu of evidence, the conveyor of an urban legend relies on narrative flourishes and/or reference to supposedly 47 sources (e.g., “I heard this from a friend of a friend,” or “This really happened to my sister’s co-worker’s hairdresser”) to 48 its credibility. Urban legends are a type of folklore--defined as the beliefs, stories and traditions of ordinary people (“the folk”)--so one way of differentiating between urban legends and other kinds of narrative (popular fiction, for example) is by examining where they come from and how they are disseminated. Legends arise spontaneously and are rarely 49 to a single point of origin. Because they end up being repeated by many different people in many different places, the stories tend to change over time. Hence, no two 50 of an urban legend are ever exactly alike; there can be as many variants as there are tellers of the tale."
   },
   {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 48 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "strengthen",
+    "tighten",
+    "explore",
+    "soften"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/107190_401_0206_48.webp",
-   "exp": "✅ (A) 引述來源的目的在「強化」其可信度，用 strengthen。\n❌ (B) tighten 指收緊，不與 credibility 搭配。\n❌ (C) explore 指探索，語意不合。\n❌ (D) soften 指軟化、削弱，語意相反。\n📚 出處：動詞與名詞的搭配"
+   "exp": "✅ (A) 引述來源的目的在「強化」其可信度，用 strengthen。\n❌ (B) tighten 指收緊，不與 credibility 搭配。\n❌ (C) explore 指探索，語意不合。\n❌ (D) soften 指軟化、削弱，語意相反。\n📚 出處：動詞與名詞的搭配",
+   "psg": "Urban legends are popular stories alleged to be true and passed from individual to individual via oral or written (e.g., forwarded email) communication. 46 , said stories concern outlandish, humiliating, humorous, terrifying, or supernatural events--events which, in the telling, always seem to happen to someone other than the teller. In lieu of evidence, the conveyor of an urban legend relies on narrative flourishes and/or reference to supposedly 47 sources (e.g., “I heard this from a friend of a friend,” or “This really happened to my sister’s co-worker’s hairdresser”) to 48 its credibility. Urban legends are a type of folklore--defined as the beliefs, stories and traditions of ordinary people (“the folk”)--so one way of differentiating between urban legends and other kinds of narrative (popular fiction, for example) is by examining where they come from and how they are disseminated. Legends arise spontaneously and are rarely 49 to a single point of origin. Because they end up being repeated by many different people in many different places, the stories tend to change over time. Hence, no two 50 of an urban legend are ever exactly alike; there can be as many variants as there are tellers of the tale."
   },
   {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "disposable",
+    "portable",
+    "reliable",
+    "traceable"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/107190_401_0206_49.webp",
-   "exp": "✅ (D) 傳說自發產生，「鮮少能追溯到單一源頭」，be traceable to 即可追溯至。\n❌ (A) disposable 指可拋棄的。\n❌ (B) portable 指可攜帶的。\n❌ (C) reliable 指可靠的，與 to a single point of origin 不搭配。\n📚 出處：形容詞 traceable 的搭配"
+   "exp": "✅ (D) 傳說自發產生，「鮮少能追溯到單一源頭」，be traceable to 即可追溯至。\n❌ (A) disposable 指可拋棄的。\n❌ (B) portable 指可攜帶的。\n❌ (C) reliable 指可靠的，與 to a single point of origin 不搭配。\n📚 出處：形容詞 traceable 的搭配",
+   "psg": "Urban legends are popular stories alleged to be true and passed from individual to individual via oral or written (e.g., forwarded email) communication. 46 , said stories concern outlandish, humiliating, humorous, terrifying, or supernatural events--events which, in the telling, always seem to happen to someone other than the teller. In lieu of evidence, the conveyor of an urban legend relies on narrative flourishes and/or reference to supposedly 47 sources (e.g., “I heard this from a friend of a friend,” or “This really happened to my sister’s co-worker’s hairdresser”) to 48 its credibility. Urban legends are a type of folklore--defined as the beliefs, stories and traditions of ordinary people (“the folk”)--so one way of differentiating between urban legends and other kinds of narrative (popular fiction, for example) is by examining where they come from and how they are disseminated. Legends arise spontaneously and are rarely 49 to a single point of origin. Because they end up being repeated by many different people in many different places, the stories tend to change over time. Hence, no two 50 of an urban legend are ever exactly alike; there can be as many variants as there are tellers of the tale."
   },
   {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 50 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "visions",
+    "editions",
+    "versions",
+    "missions"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/107190_401_0206_50.webp",
-   "exp": "✅ (C) 故事流傳中不斷變化，故「沒有兩個版本完全相同」，version 指版本。\n❌ (A) vision 指視力、願景。\n❌ (B) edition 指出版品的版次，不適用於口傳故事。\n❌ (D) mission 指任務。\n📚 出處：名詞 version 的語意"
+   "exp": "✅ (C) 故事流傳中不斷變化，故「沒有兩個版本完全相同」，version 指版本。\n❌ (A) vision 指視力、願景。\n❌ (B) edition 指出版品的版次，不適用於口傳故事。\n❌ (D) mission 指任務。\n📚 出處：名詞 version 的語意",
+   "psg": "Urban legends are popular stories alleged to be true and passed from individual to individual via oral or written (e.g., forwarded email) communication. 46 , said stories concern outlandish, humiliating, humorous, terrifying, or supernatural events--events which, in the telling, always seem to happen to someone other than the teller. In lieu of evidence, the conveyor of an urban legend relies on narrative flourishes and/or reference to supposedly 47 sources (e.g., “I heard this from a friend of a friend,” or “This really happened to my sister’s co-worker’s hairdresser”) to 48 its credibility. Urban legends are a type of folklore--defined as the beliefs, stories and traditions of ordinary people (“the folk”)--so one way of differentiating between urban legends and other kinds of narrative (popular fiction, for example) is by examining where they come from and how they are disseminated. Legends arise spontaneously and are rarely 49 to a single point of origin. Because they end up being repeated by many different people in many different places, the stories tend to change over time. Hence, no two 50 of an urban legend are ever exactly alike; there can be as many variants as there are tellers of the tale."
   }
  ]
 };

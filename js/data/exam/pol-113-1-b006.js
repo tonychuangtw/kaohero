@@ -710,7 +710,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b006'] = {
     "collaborative",
     "cognitive",
     "contemplative",
-    "conductive50720-5102051220-51320請依下文回答第 51 題至第 55 題Addiction has become one of our society's most pressing problems and most tragic illnesses. Every year,"
+    "conductive50720-5102051220-51320"
    ],
    "a": 1,
    "exp": "✅ (B) cognitive warfare（認知作戰）指以設定議題、散布假訊息的手法改變民眾認知與自我認同，正對應句中「許多人無法分辨正當資訊與被操弄的資訊」。\n❌ (A) collaborative 意為「合作的」，與敵對的資訊操弄相反。\n❌ (C) contemplative 意為「沉思的、冥想的」，不能修飾 warfare。\n❌ (D) conductive 意為「傳導的」，屬物理性質用語，語意不通。\n📚 出處：時事字彙 cognitive warfare（認知作戰）、disinformation（假訊息）。"
@@ -719,81 +719,76 @@ window.APP_EXAM_PAPERS['pol-113-1-b006'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 51 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "was used to",
+    "used to",
+    "had been used to",
+    "had used to"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/113060_501_0205_51.webp",
-   "exp": "✅ (B) 空格後接原形動詞 affect，且與後半句的 now affects 形成今昔對比，需要表示「過去曾經、現在不再」的 used to + 原形動詞。\n❌ (A) was used to 後面須接名詞或動名詞，表「習慣於」，接原形 affect 不合文法。\n❌ (C) had been used to 同樣是「習慣於」，且為過去完成式，與句中 now 的對比不符。\n❌ (D) had used to 不是標準用法，表示過去的習慣只用 used to。\n📚 出處：used to + V 原形（過去習慣）與 be used to + V-ing（習慣於）之辨。"
+   "exp": "✅ (B) 空格後接原形動詞 affect，且與後半句的 now affects 形成今昔對比，需要表示「過去曾經、現在不再」的 used to + 原形動詞。\n❌ (A) was used to 後面須接名詞或動名詞，表「習慣於」，接原形 affect 不合文法。\n❌ (C) had been used to 同樣是「習慣於」，且為過去完成式，與句中 now 的對比不符。\n❌ (D) had used to 不是標準用法，表示過去的習慣只用 used to。\n📚 出處：used to + V 原形（過去習慣）與 be used to + V-ing（習慣於）之辨。",
+   "psg": "Addiction has become one of our society's most pressing problems and most tragic illnesses. Every year, it tears away at the heart of millions of families and creeps closer to children's doorstep. What 51 affect only those who could afford indulgence, now affects the world at large. The human soul yearns 52 love and acceptance and the mind often thinks we need to alter ourselves in order to achieve that. Addiction 53 any nature is spiritual bankruptcy. By and large, people who are addicted are very spiritual. The successful results of the Twelve Step Program, which is based on a connection to a Higher Power, prove just that. Sensitive people have a very difficult time 54 the heartbreak in our world. In the midst of all the confusion and injury, substance is used in order to numb feelings. Therefore, once 55 to recover, the ability to identify one's feelings is vitally important."
   },
   {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 52 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "for",
+    "to",
+    "at",
+    "in"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/113060_501_0205_52.webp",
-   "exp": "✅ (A) yearn 是不及物動詞，須搭配介系詞 for 才能接渴望的對象，yearn for love and acceptance 即「渴望愛與接納」。\n❌ (B) yearn to 後面須接原形動詞（yearn to be loved），不能直接接名詞 love。\n❌ (C) yearn at 並非既有搭配。\n❌ (D) yearn in 亦無此用法。\n📚 出處：動詞搭配 yearn for / long for + N；yearn to + V。"
+   "exp": "✅ (A) yearn 是不及物動詞，須搭配介系詞 for 才能接渴望的對象，yearn for love and acceptance 即「渴望愛與接納」。\n❌ (B) yearn to 後面須接原形動詞（yearn to be loved），不能直接接名詞 love。\n❌ (C) yearn at 並非既有搭配。\n❌ (D) yearn in 亦無此用法。\n📚 出處：動詞搭配 yearn for / long for + N；yearn to + V。",
+   "psg": "Addiction has become one of our society's most pressing problems and most tragic illnesses. Every year, it tears away at the heart of millions of families and creeps closer to children's doorstep. What 51 affect only those who could afford indulgence, now affects the world at large. The human soul yearns 52 love and acceptance and the mind often thinks we need to alter ourselves in order to achieve that. Addiction 53 any nature is spiritual bankruptcy. By and large, people who are addicted are very spiritual. The successful results of the Twelve Step Program, which is based on a connection to a Higher Power, prove just that. Sensitive people have a very difficult time 54 the heartbreak in our world. In the midst of all the confusion and injury, substance is used in order to numb feelings. Therefore, once 55 to recover, the ability to identify one's feelings is vitally important."
   },
   {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 53 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "to",
+    "of",
+    "by",
+    "in"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/113060_501_0205_53.webp",
-   "exp": "✅ (B) of any nature 是固定用法，意為「任何性質的」，整句是「任何性質的成癮都是心靈上的破產」，用來修飾前面的 Addiction。\n❌ (A) to any nature 無此搭配，語意不通。\n❌ (C) by nature 才是「天生地」，加上 any 後不成慣用語。\n❌ (D) in nature 意為「本質上」，改成 in any nature 語意錯亂。\n📚 出處：片語 of + 抽象名詞（of any nature = of any kind）。"
+   "exp": "✅ (B) of any nature 是固定用法，意為「任何性質的」，整句是「任何性質的成癮都是心靈上的破產」，用來修飾前面的 Addiction。\n❌ (A) to any nature 無此搭配，語意不通。\n❌ (C) by nature 才是「天生地」，加上 any 後不成慣用語。\n❌ (D) in nature 意為「本質上」，改成 in any nature 語意錯亂。\n📚 出處：片語 of + 抽象名詞（of any nature = of any kind）。",
+   "psg": "Addiction has become one of our society's most pressing problems and most tragic illnesses. Every year, it tears away at the heart of millions of families and creeps closer to children's doorstep. What 51 affect only those who could afford indulgence, now affects the world at large. The human soul yearns 52 love and acceptance and the mind often thinks we need to alter ourselves in order to achieve that. Addiction 53 any nature is spiritual bankruptcy. By and large, people who are addicted are very spiritual. The successful results of the Twelve Step Program, which is based on a connection to a Higher Power, prove just that. Sensitive people have a very difficult time 54 the heartbreak in our world. In the midst of all the confusion and injury, substance is used in order to numb feelings. Therefore, once 55 to recover, the ability to identify one's feelings is vitally important."
   },
   {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 54 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "surviving",
+    "being survived",
+    "for surviving",
+    "to survive"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/113060_501_0205_54.webp",
-   "exp": "✅ (A) have a difficult time (in) + V-ing 是固定句型，表示「做某事有困難」，故填動名詞 surviving，意為「難以熬過世間的心碎」。\n❌ (B) being survived 是被動語態，主詞 people 是承受心碎並活下來的人，語意顛倒。\n❌ (C) 此句型中的 in 可以省略，但不會換成 for，for surviving 不合句型。\n❌ (D) have a difficult time 後不接不定詞，to survive 不合慣用法。\n📚 出處：句型 have a hard / difficult time (in) V-ing。"
+   "exp": "✅ (A) have a difficult time (in) + V-ing 是固定句型，表示「做某事有困難」，故填動名詞 surviving，意為「難以熬過世間的心碎」。\n❌ (B) being survived 是被動語態，主詞 people 是承受心碎並活下來的人，語意顛倒。\n❌ (C) 此句型中的 in 可以省略，但不會換成 for，for surviving 不合句型。\n❌ (D) have a difficult time 後不接不定詞，to survive 不合慣用法。\n📚 出處：句型 have a hard / difficult time (in) V-ing。",
+   "psg": "Addiction has become one of our society's most pressing problems and most tragic illnesses. Every year, it tears away at the heart of millions of families and creeps closer to children's doorstep. What 51 affect only those who could afford indulgence, now affects the world at large. The human soul yearns 52 love and acceptance and the mind often thinks we need to alter ourselves in order to achieve that. Addiction 53 any nature is spiritual bankruptcy. By and large, people who are addicted are very spiritual. The successful results of the Twelve Step Program, which is based on a connection to a Higher Power, prove just that. Sensitive people have a very difficult time 54 the heartbreak in our world. In the midst of all the confusion and injury, substance is used in order to numb feelings. Therefore, once 55 to recover, the ability to identify one's feelings is vitally important."
   },
   {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 55 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "decided",
+    "decides",
+    "deciding",
+    "being decided"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/113060_501_0205_55.webp",
-   "exp": "✅ (C) once 引導的副詞子句可簡化成分詞構句；「決定要復原」是主動的動作，故用現在分詞 deciding，意即「一旦決定要復原」。\n❌ (A) decided 在此會被讀成過去分詞的被動用法，但 decide 在此為主動語意，不能被動。\n❌ (B) decides 是限定動詞，副詞子句若用限定動詞就必須寫出主詞，不能只留 once decides。\n❌ (D) being decided 是被動進行式，主詞並非被決定的對象，語意不通。\n📚 出處：副詞子句的分詞簡化（once / when / while + V-ing）。"
+   "exp": "✅ (C) once 引導的副詞子句可簡化成分詞構句；「決定要復原」是主動的動作，故用現在分詞 deciding，意即「一旦決定要復原」。\n❌ (A) decided 在此會被讀成過去分詞的被動用法，但 decide 在此為主動語意，不能被動。\n❌ (B) decides 是限定動詞，副詞子句若用限定動詞就必須寫出主詞，不能只留 once decides。\n❌ (D) being decided 是被動進行式，主詞並非被決定的對象，語意不通。\n📚 出處：副詞子句的分詞簡化（once / when / while + V-ing）。",
+   "psg": "Addiction has become one of our society's most pressing problems and most tragic illnesses. Every year, it tears away at the heart of millions of families and creeps closer to children's doorstep. What 51 affect only those who could afford indulgence, now affects the world at large. The human soul yearns 52 love and acceptance and the mind often thinks we need to alter ourselves in order to achieve that. Addiction 53 any nature is spiritual bankruptcy. By and large, people who are addicted are very spiritual. The successful results of the Twelve Step Program, which is based on a connection to a Higher Power, prove just that. Sensitive people have a very difficult time 54 the heartbreak in our world. In the midst of all the confusion and injury, substance is used in order to numb feelings. Therefore, once 55 to recover, the ability to identify one's feelings is vitally important."
   },
   {
    "n": 56,

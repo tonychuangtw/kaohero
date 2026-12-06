@@ -587,81 +587,76 @@ window.APP_EXAM_PAPERS['gao-107-1-p002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "deceitful",
+    "alarming",
+    "prosperous",
+    "thoughtful"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/107090_401_0211_41.webp",
-   "exp": "✅ (B) 文中指出 99% 的幼龜與 87% 的成龜皆為雌性，這樣的結果令人憂心，故填 alarming（令人擔憂的）。\n❌ (A) deceitful 意為欺騙的，與文意不合。\n❌ (C) prosperous 意為繁榮的，語意相反。\n❌ (D) thoughtful 意為體貼、深思的，不合語境。\n📚 出處：英文－克漏字（氣候變遷與綠蠵龜性別）。"
+   "exp": "✅ (B) 文中指出 99% 的幼龜與 87% 的成龜皆為雌性，這樣的結果令人憂心，故填 alarming（令人擔憂的）。\n❌ (A) deceitful 意為欺騙的，與文意不合。\n❌ (C) prosperous 意為繁榮的，語意相反。\n❌ (D) thoughtful 意為體貼、深思的，不合語境。\n📚 出處：英文－克漏字（氣候變遷與綠蠵龜性別）。",
+   "psg": "Climate change is having a significant effect on one of the biggest green turtle populations in the world. A study shows that 99% of immature green turtles born in the northern part of Australia’s Great Barrier Reef are female. Among adult turtles, 87% are female. The result is 41 —rising temperatures have turned sea turtle population female. The sex of a sea turtle is 42 by the temperature of the nesting environment. Warm temperatures produce more female hatchlings, and cooler temperatures produce more males. During the past two decades, temperatures in northern Great Barrier Reef have increased to the point that virtually no male turtles are produced, 43 raises new concerns over the immediate threats of climate change to the population’s future. Sea turtles, protected under the Endangered Species Act, are among the most ancient species roaming the oceans and have adjusted to shifting climates. Increasing numbers of females may 44 be a good thing for its population. The reproductive potential can be boosted. The problem, however, is that the modern climate appears to be changing faster than turtles can adjust to it. Species evolve 45 climate and other environmental changes, but they need time for that. According to researchers of World Wildlife Fund Australia, setting up shade cloth to cool beaches might help, but the only sustainable solution is to stop climate change."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "maintained",
+    "classified",
+    "determined",
+    "straightened"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/107090_401_0211_42.webp",
-   "exp": "✅ (C) 海龜的性別「由」築巢環境的溫度所決定，被動語態填 determined。\n❌ (A) maintained 意為維持，語意不通。\n❌ (B) classified 意為分類，與溫度決定性別的機制不符。\n❌ (D) straightened 意為弄直，語意不合。\n📚 出處：英文－克漏字（動詞語意選擇）。"
+   "exp": "✅ (C) 海龜的性別「由」築巢環境的溫度所決定，被動語態填 determined。\n❌ (A) maintained 意為維持，語意不通。\n❌ (B) classified 意為分類，與溫度決定性別的機制不符。\n❌ (D) straightened 意為弄直，語意不合。\n📚 出處：英文－克漏字（動詞語意選擇）。",
+   "psg": "Climate change is having a significant effect on one of the biggest green turtle populations in the world. A study shows that 99% of immature green turtles born in the northern part of Australia’s Great Barrier Reef are female. Among adult turtles, 87% are female. The result is 41 —rising temperatures have turned sea turtle population female. The sex of a sea turtle is 42 by the temperature of the nesting environment. Warm temperatures produce more female hatchlings, and cooler temperatures produce more males. During the past two decades, temperatures in northern Great Barrier Reef have increased to the point that virtually no male turtles are produced, 43 raises new concerns over the immediate threats of climate change to the population’s future. Sea turtles, protected under the Endangered Species Act, are among the most ancient species roaming the oceans and have adjusted to shifting climates. Increasing numbers of females may 44 be a good thing for its population. The reproductive potential can be boosted. The problem, however, is that the modern climate appears to be changing faster than turtles can adjust to it. Species evolve 45 climate and other environmental changes, but they need time for that. According to researchers of World Wildlife Fund Australia, setting up shade cloth to cool beaches might help, but the only sustainable solution is to stop climate change."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "while",
+    "whatever",
+    "which",
+    "whether"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/107090_401_0211_43.webp",
-   "exp": "✅ (C) 空格引導非限定關係子句，以 which 指涉前一整句所述的現象並作為 raises 的主詞。\n❌ (A) while 為連接詞，其後須接完整子句。\n❌ (B) whatever 語意不通。\n❌ (D) whether 用於引導名詞子句，不作主詞的關係代名詞。\n📚 出處：英文－關係代名詞。"
+   "exp": "✅ (C) 空格引導非限定關係子句，以 which 指涉前一整句所述的現象並作為 raises 的主詞。\n❌ (A) while 為連接詞，其後須接完整子句。\n❌ (B) whatever 語意不通。\n❌ (D) whether 用於引導名詞子句，不作主詞的關係代名詞。\n📚 出處：英文－關係代名詞。",
+   "psg": "Climate change is having a significant effect on one of the biggest green turtle populations in the world. A study shows that 99% of immature green turtles born in the northern part of Australia’s Great Barrier Reef are female. Among adult turtles, 87% are female. The result is 41 —rising temperatures have turned sea turtle population female. The sex of a sea turtle is 42 by the temperature of the nesting environment. Warm temperatures produce more female hatchlings, and cooler temperatures produce more males. During the past two decades, temperatures in northern Great Barrier Reef have increased to the point that virtually no male turtles are produced, 43 raises new concerns over the immediate threats of climate change to the population’s future. Sea turtles, protected under the Endangered Species Act, are among the most ancient species roaming the oceans and have adjusted to shifting climates. Increasing numbers of females may 44 be a good thing for its population. The reproductive potential can be boosted. The problem, however, is that the modern climate appears to be changing faster than turtles can adjust to it. Species evolve 45 climate and other environmental changes, but they need time for that. According to researchers of World Wildlife Fund Australia, setting up shade cloth to cool beaches might help, but the only sustainable solution is to stop climate change."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "once again",
+    "little by little",
+    "worst of all",
+    "at first"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/107090_401_0211_44.webp",
-   "exp": "✅ (D) 前句先說雌龜增加「起初」看似是好事，後句以 The problem, however 轉折，故填 at first。\n❌ (A) once again 意為再一次，與文意不符。\n❌ (B) little by little 意為逐漸地，不合轉折語氣。\n❌ (C) worst of all 意為最糟的是，語氣過強且方向相反。\n📚 出處：英文－克漏字（轉折語氣）。"
+   "exp": "✅ (D) 前句先說雌龜增加「起初」看似是好事，後句以 The problem, however 轉折，故填 at first。\n❌ (A) once again 意為再一次，與文意不符。\n❌ (B) little by little 意為逐漸地，不合轉折語氣。\n❌ (C) worst of all 意為最糟的是，語氣過強且方向相反。\n📚 出處：英文－克漏字（轉折語氣）。",
+   "psg": "Climate change is having a significant effect on one of the biggest green turtle populations in the world. A study shows that 99% of immature green turtles born in the northern part of Australia’s Great Barrier Reef are female. Among adult turtles, 87% are female. The result is 41 —rising temperatures have turned sea turtle population female. The sex of a sea turtle is 42 by the temperature of the nesting environment. Warm temperatures produce more female hatchlings, and cooler temperatures produce more males. During the past two decades, temperatures in northern Great Barrier Reef have increased to the point that virtually no male turtles are produced, 43 raises new concerns over the immediate threats of climate change to the population’s future. Sea turtles, protected under the Endangered Species Act, are among the most ancient species roaming the oceans and have adjusted to shifting climates. Increasing numbers of females may 44 be a good thing for its population. The reproductive potential can be boosted. The problem, however, is that the modern climate appears to be changing faster than turtles can adjust to it. Species evolve 45 climate and other environmental changes, but they need time for that. According to researchers of World Wildlife Fund Australia, setting up shade cloth to cool beaches might help, but the only sustainable solution is to stop climate change."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "at the risk of",
+    "in response to",
+    "in place of",
+    "on the verge of"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/107090_401_0211_45.webp",
-   "exp": "✅ (B) 物種係「為因應」氣候與其他環境變遷而演化，故填 in response to。\n❌ (A) at the risk of 意為冒著…的風險。\n❌ (C) in place of 意為取代。\n❌ (D) on the verge of 意為瀕臨。\n📚 出處：英文－介系詞片語。"
+   "exp": "✅ (B) 物種係「為因應」氣候與其他環境變遷而演化，故填 in response to。\n❌ (A) at the risk of 意為冒著…的風險。\n❌ (C) in place of 意為取代。\n❌ (D) on the verge of 意為瀕臨。\n📚 出處：英文－介系詞片語。",
+   "psg": "Climate change is having a significant effect on one of the biggest green turtle populations in the world. A study shows that 99% of immature green turtles born in the northern part of Australia’s Great Barrier Reef are female. Among adult turtles, 87% are female. The result is 41 —rising temperatures have turned sea turtle population female. The sex of a sea turtle is 42 by the temperature of the nesting environment. Warm temperatures produce more female hatchlings, and cooler temperatures produce more males. During the past two decades, temperatures in northern Great Barrier Reef have increased to the point that virtually no male turtles are produced, 43 raises new concerns over the immediate threats of climate change to the population’s future. Sea turtles, protected under the Endangered Species Act, are among the most ancient species roaming the oceans and have adjusted to shifting climates. Increasing numbers of females may 44 be a good thing for its population. The reproductive potential can be boosted. The problem, however, is that the modern climate appears to be changing faster than turtles can adjust to it. Species evolve 45 climate and other environmental changes, but they need time for that. According to researchers of World Wildlife Fund Australia, setting up shade cloth to cool beaches might help, but the only sustainable solution is to stop climate change."
   },
   {
    "n": 46,

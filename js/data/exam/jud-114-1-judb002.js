@@ -571,7 +571,7 @@ window.APP_EXAM_PAPERS['jud-114-1-judb002'] = {
     "shrink",
     "separate",
     "shovel",
-    "splash請依下文回答第 41 題至第 45 題：Behavioral scientists have found that good listening is one of the most important things we can do to improve our"
+    "splash"
    ],
    "a": 0,
    "exp": "✅ (A) 「shrink」意為「縮水」，羊毛衣放進洗衣機洗可能會縮水，語意合理。\n❌ (B) 「separate」意為「分開」，不是羊毛衣洗後的常見問題。\n❌ (C) 「shovel」意為「用鏟子鏟」，語意不合。\n❌ (D) 「splash」意為「濺起水花」，不是毛衣本身會發生的變化。\n📚 出處：英文字彙—動詞（shrink 縮水）"
@@ -580,81 +580,76 @@ window.APP_EXAM_PAPERS['jud-114-1-judb002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "bored",
+    "ignored",
+    "understood",
+    "emptied"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/114120_201_0204_41.webp",
-   "exp": "✅ (C) 句意「一對一對話中的傾聽，就是對他人感興趣並讓對方覺得被理解」，「make them feel understood」符合良好傾聽的主旨。\n❌ (A) 「bored」意為「感到無聊」，與良好傾聽的目的相反。\n❌ (B) 「ignored」意為「被忽視」，與傾聽的目的相反。\n❌ (D) 「emptied」意為「被掏空」，語意不合。\n📚 出處：英文克漏字—上下文語意判斷（make sb. feel + 過去分詞）"
+   "exp": "✅ (C) 句意「一對一對話中的傾聽，就是對他人感興趣並讓對方覺得被理解」，「make them feel understood」符合良好傾聽的主旨。\n❌ (A) 「bored」意為「感到無聊」，與良好傾聽的目的相反。\n❌ (B) 「ignored」意為「被忽視」，與傾聽的目的相反。\n❌ (D) 「emptied」意為「被掏空」，語意不合。\n📚 出處：英文克漏字—上下文語意判斷（make sb. feel + 過去分詞）",
+   "psg": "Behavioral scientists have found that good listening is one of the most important things we can do to improve our relationships, develop our worldview, and even change people’s minds. Listening in a one-on-one conversation is about being interested in another person and making them feel 41 . There are no universally agreed-upon definitions of high-quality listening, but researchers have found that merely smiling and nodding at set intervals doesn’t quite work. Therefore, in addition to actively attending to a speaker’s words, good listeners also use questions and body language that 42 their understanding and their desire to understand. Once the conversation begins, one of the most important things you can do is try not to interrupt. This doesn't mean you need to stay completely silent. If you do interject, 43 , look for natural pauses to ask open-ended questions that help the speaker dive deeper into their own thoughts. Another great way is 44 summarizing what you just heard and asking if you’ve missed anything. This would show the speaker that you’re truly trying to understand them rather than just waiting for your 45 to talk. Finally, don’t be afraid of silence; it’s okay to ask for a moment to formulate your response and take a second to think, which can benefit the speaker as well."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "hide",
+    "indicate",
+    "challenge",
+    "reduce"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/114120_201_0204_42.webp",
-   "exp": "✅ (B) 「indicate」意為「表明、顯示」，句意是好的傾聽者會用提問與肢體語言「表明」自己的理解以及想要理解的意願。\n❌ (A) 「hide」意為「隱藏」，與傾聽者想讓對方感受到被理解的目的相反。\n❌ (C) 「challenge」意為「質疑、挑戰」，用肢體語言質疑自己的理解，語意不通。\n❌ (D) 「reduce」意為「減少」，減少理解與想理解的意願，與良好傾聽相反。\n📚 出處：英文克漏字—上下文語意判斷（indicate 表明、顯示）"
+   "exp": "✅ (B) 「indicate」意為「表明、顯示」，句意是好的傾聽者會用提問與肢體語言「表明」自己的理解以及想要理解的意願。\n❌ (A) 「hide」意為「隱藏」，與傾聽者想讓對方感受到被理解的目的相反。\n❌ (C) 「challenge」意為「質疑、挑戰」，用肢體語言質疑自己的理解，語意不通。\n❌ (D) 「reduce」意為「減少」，減少理解與想理解的意願，與良好傾聽相反。\n📚 出處：英文克漏字—上下文語意判斷（indicate 表明、顯示）",
+   "psg": "Behavioral scientists have found that good listening is one of the most important things we can do to improve our relationships, develop our worldview, and even change people’s minds. Listening in a one-on-one conversation is about being interested in another person and making them feel 41 . There are no universally agreed-upon definitions of high-quality listening, but researchers have found that merely smiling and nodding at set intervals doesn’t quite work. Therefore, in addition to actively attending to a speaker’s words, good listeners also use questions and body language that 42 their understanding and their desire to understand. Once the conversation begins, one of the most important things you can do is try not to interrupt. This doesn't mean you need to stay completely silent. If you do interject, 43 , look for natural pauses to ask open-ended questions that help the speaker dive deeper into their own thoughts. Another great way is 44 summarizing what you just heard and asking if you’ve missed anything. This would show the speaker that you’re truly trying to understand them rather than just waiting for your 45 to talk. Finally, don’t be afraid of silence; it’s okay to ask for a moment to formulate your response and take a second to think, which can benefit the speaker as well."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "in fact",
+    "thus",
+    "that is",
+    "however"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/114120_201_0204_43.webp",
-   "exp": "✅ (D) 前句說「這不代表你必須完全沉默」，本句「If you do interject, however, …」表示「不過若真要插話，應找自然的停頓」，用 however 表轉折語氣。\n❌ (A) 「in fact」意為「事實上」，用於補充強調，無法表達「若要插話則應注意」的讓步轉折。\n❌ (B) 「thus」意為「因此」，表因果，前後文並非因果關係。\n❌ (C) 「that is」意為「也就是說」，用於換句話說，語意不合。\n📚 出處：英文克漏字—轉折連接詞（however）"
+   "exp": "✅ (D) 前句說「這不代表你必須完全沉默」，本句「If you do interject, however, …」表示「不過若真要插話，應找自然的停頓」，用 however 表轉折語氣。\n❌ (A) 「in fact」意為「事實上」，用於補充強調，無法表達「若要插話則應注意」的讓步轉折。\n❌ (B) 「thus」意為「因此」，表因果，前後文並非因果關係。\n❌ (C) 「that is」意為「也就是說」，用於換句話說，語意不合。\n📚 出處：英文克漏字—轉折連接詞（however）",
+   "psg": "Behavioral scientists have found that good listening is one of the most important things we can do to improve our relationships, develop our worldview, and even change people’s minds. Listening in a one-on-one conversation is about being interested in another person and making them feel 41 . There are no universally agreed-upon definitions of high-quality listening, but researchers have found that merely smiling and nodding at set intervals doesn’t quite work. Therefore, in addition to actively attending to a speaker’s words, good listeners also use questions and body language that 42 their understanding and their desire to understand. Once the conversation begins, one of the most important things you can do is try not to interrupt. This doesn't mean you need to stay completely silent. If you do interject, 43 , look for natural pauses to ask open-ended questions that help the speaker dive deeper into their own thoughts. Another great way is 44 summarizing what you just heard and asking if you’ve missed anything. This would show the speaker that you’re truly trying to understand them rather than just waiting for your 45 to talk. Finally, don’t be afraid of silence; it’s okay to ask for a moment to formulate your response and take a second to think, which can benefit the speaker as well."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "at",
+    "by",
+    "for",
+    "to"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/114120_201_0204_44.webp",
-   "exp": "✅ (B) 「by + V-ing」表示「藉由某種方式」，「Another great way is by summarizing…」指另一個好方法是藉由摘要所聽內容並確認是否遺漏。\n❌ (A) 「at summarizing」用於 be good at 等搭配，不能表示方法。\n❌ (C) 「for summarizing」表示目的或用途，不能說明「方法是什麼」。\n❌ (D) 「to summarizing」中 to 為介系詞時需特定搭配（如 look forward to），此處不通。\n📚 出處：英文文法—介系詞 by + 動名詞（表方法、手段）"
+   "exp": "✅ (B) 「by + V-ing」表示「藉由某種方式」，「Another great way is by summarizing…」指另一個好方法是藉由摘要所聽內容並確認是否遺漏。\n❌ (A) 「at summarizing」用於 be good at 等搭配，不能表示方法。\n❌ (C) 「for summarizing」表示目的或用途，不能說明「方法是什麼」。\n❌ (D) 「to summarizing」中 to 為介系詞時需特定搭配（如 look forward to），此處不通。\n📚 出處：英文文法—介系詞 by + 動名詞（表方法、手段）",
+   "psg": "Behavioral scientists have found that good listening is one of the most important things we can do to improve our relationships, develop our worldview, and even change people’s minds. Listening in a one-on-one conversation is about being interested in another person and making them feel 41 . There are no universally agreed-upon definitions of high-quality listening, but researchers have found that merely smiling and nodding at set intervals doesn’t quite work. Therefore, in addition to actively attending to a speaker’s words, good listeners also use questions and body language that 42 their understanding and their desire to understand. Once the conversation begins, one of the most important things you can do is try not to interrupt. This doesn't mean you need to stay completely silent. If you do interject, 43 , look for natural pauses to ask open-ended questions that help the speaker dive deeper into their own thoughts. Another great way is 44 summarizing what you just heard and asking if you’ve missed anything. This would show the speaker that you’re truly trying to understand them rather than just waiting for your 45 to talk. Finally, don’t be afraid of silence; it’s okay to ask for a moment to formulate your response and take a second to think, which can benefit the speaker as well."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "path",
+    "limit",
+    "concern",
+    "turn"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/114120_201_0204_45.webp",
-   "exp": "✅ (D) 「wait for your turn to talk」意為「等著輪到你說話」，句意是摘要能顯示你真心想理解對方，而不只是等著輪到自己發言。\n❌ (A) 「path」意為「路徑」，不能與 to talk 搭配表輪流發言。\n❌ (B) 「limit」意為「限制」，語意不合。\n❌ (C) 「concern」意為「關心、擔憂」，語意不合。\n📚 出處：英文字彙—慣用語（wait for one's turn 等候輪到自己）"
+   "exp": "✅ (D) 「wait for your turn to talk」意為「等著輪到你說話」，句意是摘要能顯示你真心想理解對方，而不只是等著輪到自己發言。\n❌ (A) 「path」意為「路徑」，不能與 to talk 搭配表輪流發言。\n❌ (B) 「limit」意為「限制」，語意不合。\n❌ (C) 「concern」意為「關心、擔憂」，語意不合。\n📚 出處：英文字彙—慣用語（wait for one's turn 等候輪到自己）",
+   "psg": "Behavioral scientists have found that good listening is one of the most important things we can do to improve our relationships, develop our worldview, and even change people’s minds. Listening in a one-on-one conversation is about being interested in another person and making them feel 41 . There are no universally agreed-upon definitions of high-quality listening, but researchers have found that merely smiling and nodding at set intervals doesn’t quite work. Therefore, in addition to actively attending to a speaker’s words, good listeners also use questions and body language that 42 their understanding and their desire to understand. Once the conversation begins, one of the most important things you can do is try not to interrupt. This doesn't mean you need to stay completely silent. If you do interject, 43 , look for natural pauses to ask open-ended questions that help the speaker dive deeper into their own thoughts. Another great way is 44 summarizing what you just heard and asking if you’ve missed anything. This would show the speaker that you’re truly trying to understand them rather than just waiting for your 45 to talk. Finally, don’t be afraid of silence; it’s okay to ask for a moment to formulate your response and take a second to think, which can benefit the speaker as well."
   },
   {
    "n": 46,

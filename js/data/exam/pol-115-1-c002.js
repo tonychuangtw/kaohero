@@ -430,7 +430,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c002'] = {
     "sneaked",
     "restricted",
     "crushed",
-    "whispered請依下文回答第 31 題至第 35 題One morning, a woman was buying some grocery items for her home. When she went to the billing counter,"
+    "whispered"
    ],
    "a": 3,
    "exp": "✅ (D) whispered 是「低聲說」，因為不想被別人聽見，所以把祕密在耳邊輕聲說出，與 overhear 相呼應。\n❌ (A) sneaked 是「偷偷溜」，指人潛行移動，受詞不會是祕密。\n❌ (B) restricted 是「限制」，用於範圍或權限，不能接 into my ear。\n❌ (C) crushed 是「壓碎、擊潰」，語意與說話動作無關。\n📚 出處：英文字彙；動詞 whisper 與 overhear。"
@@ -439,80 +439,74 @@ window.APP_EXAM_PAPERS['pol-115-1-c002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 31 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "demanded",
+    "noticed",
+    "offered",
+    "revised"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/115060_441_0203_31.webp",
-   "exp": "✅ (B) noticed 是「注意到、發現」，她結帳時發現帳單金額遠超過身上的錢，因而尷尬，前後語意連貫。\n❌ (A) demanded 是「要求」，後面應接要求的事物，不能用來表達察覺。\n❌ (C) offered 是「主動提供」，主詞行為方向錯誤，她並未提供什麼。\n❌ (D) revised 是「修訂、修改」，用於文章或計畫，無法修改帳單事實。\n📚 出處：克漏字；動詞語意判斷 notice that 子句。"
+   "exp": "✅ (B) noticed 是「注意到、發現」，她結帳時發現帳單金額遠超過身上的錢，因而尷尬，前後語意連貫。\n❌ (A) demanded 是「要求」，後面應接要求的事物，不能用來表達察覺。\n❌ (C) offered 是「主動提供」，主詞行為方向錯誤，她並未提供什麼。\n❌ (D) revised 是「修訂、修改」，用於文章或計畫，無法修改帳單事實。\n📚 出處：克漏字；動詞語意判斷 notice that 子句。",
+   "psg": "One morning, a woman was buying some grocery items for her home. When she went to the billing counter, she 31 that the bill was much more than the money she had at that point of time. Embarrassed, she hurriedly started 32 some items from her basket. 33 , the counter attendant gave her a flower, and she was surprised. The attendant said, “I 34 go to visit my mother in a hospital with a flower. But yesterday morning, she told me that I 35 my money on it and stopped accepting it. I listened to her and didn’t bring a flower to the hospital today. But I still love to buy it. So, please accept it, I will think my mother has accepted it.”"
   },
   {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 32 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "clarifying",
+    "defining",
+    "removing",
+    "sharpening"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/115060_441_0203_32.webp",
-   "exp": "✅ (C) removing 是「拿掉、移除」，錢不夠時只好匆忙把部分商品從購物籃中取出，start + V-ing 結構正確。\n❌ (A) clarifying 是「澄清」，用於說明疑點，不能用於籃中商品。\n❌ (B) defining 是「下定義」，屬語言解釋行為。\n❌ (D) sharpening 是「削尖、使銳利」，用於刀具或鉛筆。\n📚 出處：克漏字；start + V-ing 與動詞 remove。"
+   "exp": "✅ (C) removing 是「拿掉、移除」，錢不夠時只好匆忙把部分商品從購物籃中取出，start + V-ing 結構正確。\n❌ (A) clarifying 是「澄清」，用於說明疑點，不能用於籃中商品。\n❌ (B) defining 是「下定義」，屬語言解釋行為。\n❌ (D) sharpening 是「削尖、使銳利」，用於刀具或鉛筆。\n📚 出處：克漏字；start + V-ing 與動詞 remove。",
+   "psg": "One morning, a woman was buying some grocery items for her home. When she went to the billing counter, she 31 that the bill was much more than the money she had at that point of time. Embarrassed, she hurriedly started 32 some items from her basket. 33 , the counter attendant gave her a flower, and she was surprised. The attendant said, “I 34 go to visit my mother in a hospital with a flower. But yesterday morning, she told me that I 35 my money on it and stopped accepting it. I listened to her and didn’t bring a flower to the hospital today. But I still love to buy it. So, please accept it, I will think my mother has accepted it.”"
   },
   {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 33 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "At this moment",
+    "In the same way",
+    "On the one hand",
+    "By the same token"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/115060_441_0203_33.webp",
-   "exp": "✅ (A) At this moment 是「就在這時候」，用來銜接她正把商品放回去、店員突然遞花的情節轉折。\n❌ (B) In the same way 表示「以同樣方式」，前後並非相同做法。\n❌ (C) On the one hand 須與 on the other hand 成對出現，文中沒有對比的另一面。\n❌ (D) By the same token 意為「同理、基於同樣理由」，前後不是同一邏輯的延伸。\n📚 出處：克漏字；轉承語 at this moment。"
+   "exp": "✅ (A) At this moment 是「就在這時候」，用來銜接她正把商品放回去、店員突然遞花的情節轉折。\n❌ (B) In the same way 表示「以同樣方式」，前後並非相同做法。\n❌ (C) On the one hand 須與 on the other hand 成對出現，文中沒有對比的另一面。\n❌ (D) By the same token 意為「同理、基於同樣理由」，前後不是同一邏輯的延伸。\n📚 出處：克漏字；轉承語 at this moment。",
+   "psg": "One morning, a woman was buying some grocery items for her home. When she went to the billing counter, she 31 that the bill was much more than the money she had at that point of time. Embarrassed, she hurriedly started 32 some items from her basket. 33 , the counter attendant gave her a flower, and she was surprised. The attendant said, “I 34 go to visit my mother in a hospital with a flower. But yesterday morning, she told me that I 35 my money on it and stopped accepting it. I listened to her and didn’t bring a flower to the hospital today. But I still love to buy it. So, please accept it, I will think my mother has accepted it.”"
   },
   {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 34 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "was used to",
+    "am used to",
+    "use to",
+    "used to"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/115060_441_0203_34.webp",
-   "exp": "✅ (D) used to 表示「過去經常、以前都會」，後接原形動詞 go，說明店員以前總帶著花去醫院看母親，與下文「但昨天起不帶了」形成對比。\n❌ (A) was used to 意為「過去習慣於」，後面須接 V-ing 或名詞，不能直接接 go。\n❌ (B) am used to 同樣須接 V-ing，且現在式與後文的過去事實衝突。\n❌ (C) use to 為錯誤形式，肯定句的過去習慣一律用 used to。\n📚 出處：英文文法；used to + 原形 V 與 be used to + V-ing 的區別。"
+   "exp": "✅ (D) used to 表示「過去經常、以前都會」，後接原形動詞 go，說明店員以前總帶著花去醫院看母親，與下文「但昨天起不帶了」形成對比。\n❌ (A) was used to 意為「過去習慣於」，後面須接 V-ing 或名詞，不能直接接 go。\n❌ (B) am used to 同樣須接 V-ing，且現在式與後文的過去事實衝突。\n❌ (C) use to 為錯誤形式，肯定句的過去習慣一律用 used to。\n📚 出處：英文文法；used to + 原形 V 與 be used to + V-ing 的區別。",
+   "psg": "One morning, a woman was buying some grocery items for her home. When she went to the billing counter, she 31 that the bill was much more than the money she had at that point of time. Embarrassed, she hurriedly started 32 some items from her basket. 33 , the counter attendant gave her a flower, and she was surprised. The attendant said, “I 34 go to visit my mother in a hospital with a flower. But yesterday morning, she told me that I 35 my money on it and stopped accepting it. I listened to her and didn’t bring a flower to the hospital today. But I still love to buy it. So, please accept it, I will think my mother has accepted it.”"
   },
   {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "A. will not waste ＿＿＿ B. shouldn’t have wasted C. didn’t waste ＿＿＿ D. am not wasting請依下文回答第 36 題至第 40 題Robin Hood is one of England’s most famous legendary figures. He is said to have lived in the 12th century, during",
+   "q": "依短文選出第 35 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "will not waste",
+    "shouldn’t have wasted",
+    "didn’t waste",
+    "am not wasting"
    ],
    "psg": "One morning, a woman was buying some grocery items for her home. When she went to the billing counter, she 31 that the bill was much more than the money she had at that point of time. Embarrassed, she hurriedly started 32 some items from her basket. 33 , the counter attendant gave her a flower, and she was surprised. The attendant said, “I 34 go to visit my mother in a hospital with a flower. But yesterday morning, she told me that I 35 my money on it and stopped accepting it. I listened to her and didn’t bring a flower to the hospital today. But I still love to buy it. So, please accept it, I will think my mother has accepted it.”",
-   "needfig": true,
-   "fig": "img/q/115060_441_0203_35.webp",
    "a": 1,
    "exp": "✅ (B) shouldn't have wasted 表示「本來不該把錢浪費在那上面（但已經浪費了）」，母親是在責備已發生的行為，正符合語境。\n❌ (A) will not waste 是未來式的陳述，無法表達對過去行為的責備。\n❌ (C) didn't waste 只是敘述沒有浪費，與母親叫他別再買花的語意相反。\n❌ (D) am not wasting 為現在進行式，時態與「yesterday told me」的過去情境不合。\n📚 出處：英文文法；should not have + p.p. 表示對過去的責備或悔意。"
   },
@@ -520,81 +514,76 @@ window.APP_EXAM_PAPERS['pol-115-1-c002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 36 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "outlaw",
+    "astronaut",
+    "elector",
+    "author"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/115060_441_0203_36.webp",
-   "exp": "✅ (A) outlaw 是「法外之徒、綠林好漢」，羅賓漢劫富濟貧、與郡長對抗，正是被官方視為不法之徒的身分。\n❌ (B) astronaut 是「太空人」，十二世紀不可能有此職業。\n❌ (C) elector 是「選舉人」，與偷富濟貧的行為無關。\n❌ (D) author 是「作者」，羅賓漢是傳說主角而非寫書的人。\n📚 出處：克漏字；名詞 outlaw 與傳說人物身分判斷。"
+   "exp": "✅ (A) outlaw 是「法外之徒、綠林好漢」，羅賓漢劫富濟貧、與郡長對抗，正是被官方視為不法之徒的身分。\n❌ (B) astronaut 是「太空人」，十二世紀不可能有此職業。\n❌ (C) elector 是「選舉人」，與偷富濟貧的行為無關。\n❌ (D) author 是「作者」，羅賓漢是傳說主角而非寫書的人。\n📚 出處：克漏字；名詞 outlaw 與傳說人物身分判斷。",
+   "psg": "Robin Hood is one of England’s most famous legendary figures. He is said to have lived in the 12th century, during the reign of King Richard the Lionheart. Robin Hood was an 36 who became famous for stealing from the rich and giving to the poor. His story is set in Sherwood Forest, which is located in Nottinghamshire, England. 37 the legend, Robin Hood was an expert archer who fought against the Sheriff of Nottingham, who was seen as a cruel and unfair ruler. Robin Hood is often 38 as a hero, as he fought for justice and helped those in need. 39 no historical evidence proves Robin Hood’s existence, his story has been passed down through ballads, books, and films. The legend of Robin Hood 40 themes of fairness, justice, and fighting against corruption. Over time, his image has become a symbol of resistance against injustice and a champion for the poor."
   },
   {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "As soon as",
+    "In contrast to",
+    "Instead of",
+    "According to"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/115060_441_0203_37.webp",
-   "exp": "✅ (D) According to 意為「根據……」，後接 the legend（傳說），引出傳說中羅賓漢是神射手的內容。\n❌ (A) As soon as 是「一……就……」，須接子句，後面只有名詞片語。\n❌ (B) In contrast to 表示「與……相反」，但前後文並非對照關係。\n❌ (C) Instead of 意為「而非」，會否定傳說內容，與下文陳述矛盾。\n📚 出處：英文片語；according to + 名詞。"
+   "exp": "✅ (D) According to 意為「根據……」，後接 the legend（傳說），引出傳說中羅賓漢是神射手的內容。\n❌ (A) As soon as 是「一……就……」，須接子句，後面只有名詞片語。\n❌ (B) In contrast to 表示「與……相反」，但前後文並非對照關係。\n❌ (C) Instead of 意為「而非」，會否定傳說內容，與下文陳述矛盾。\n📚 出處：英文片語；according to + 名詞。",
+   "psg": "Robin Hood is one of England’s most famous legendary figures. He is said to have lived in the 12th century, during the reign of King Richard the Lionheart. Robin Hood was an 36 who became famous for stealing from the rich and giving to the poor. His story is set in Sherwood Forest, which is located in Nottinghamshire, England. 37 the legend, Robin Hood was an expert archer who fought against the Sheriff of Nottingham, who was seen as a cruel and unfair ruler. Robin Hood is often 38 as a hero, as he fought for justice and helped those in need. 39 no historical evidence proves Robin Hood’s existence, his story has been passed down through ballads, books, and films. The legend of Robin Hood 40 themes of fairness, justice, and fighting against corruption. Over time, his image has become a symbol of resistance against injustice and a champion for the poor."
   },
   {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "explored",
+    "supplied",
+    "portrayed",
+    "retracted"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/115060_441_0203_38.webp",
-   "exp": "✅ (C) portrayed 是「描繪、刻畫」，be portrayed as a hero 即「常被描寫成英雄」，與後句為正義而戰相符。\n❌ (A) explored 是「探索」，be explored as 不符此處語意。\n❌ (B) supplied 是「供應」，用於物資提供。\n❌ (D) retracted 是「收回（言論）」，指撤回聲明，語意不通。\n📚 出處：克漏字；be portrayed as + 身分。"
+   "exp": "✅ (C) portrayed 是「描繪、刻畫」，be portrayed as a hero 即「常被描寫成英雄」，與後句為正義而戰相符。\n❌ (A) explored 是「探索」，be explored as 不符此處語意。\n❌ (B) supplied 是「供應」，用於物資提供。\n❌ (D) retracted 是「收回（言論）」，指撤回聲明，語意不通。\n📚 出處：克漏字；be portrayed as + 身分。",
+   "psg": "Robin Hood is one of England’s most famous legendary figures. He is said to have lived in the 12th century, during the reign of King Richard the Lionheart. Robin Hood was an 36 who became famous for stealing from the rich and giving to the poor. His story is set in Sherwood Forest, which is located in Nottinghamshire, England. 37 the legend, Robin Hood was an expert archer who fought against the Sheriff of Nottingham, who was seen as a cruel and unfair ruler. Robin Hood is often 38 as a hero, as he fought for justice and helped those in need. 39 no historical evidence proves Robin Hood’s existence, his story has been passed down through ballads, books, and films. The legend of Robin Hood 40 themes of fairness, justice, and fighting against corruption. Over time, his image has become a symbol of resistance against injustice and a champion for the poor."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Although",
+    "Since",
+    "If",
+    "Where"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/115060_441_0203_39.webp",
-   "exp": "✅ (A) Although 表「雖然」，雖無史料證明羅賓漢確有其人，其故事仍透過歌謠、書籍與電影流傳，前後為讓步關係。\n❌ (B) Since 表「既然、因為」，會變成因為沒有證據所以故事流傳，因果不通。\n❌ (C) If 表「如果」，此處是既成事實而非假設。\n❌ (D) Where 引導地方子句，與句意不合。\n📚 出處：英文文法；讓步連接詞 although。"
+   "exp": "✅ (A) Although 表「雖然」，雖無史料證明羅賓漢確有其人，其故事仍透過歌謠、書籍與電影流傳，前後為讓步關係。\n❌ (B) Since 表「既然、因為」，會變成因為沒有證據所以故事流傳，因果不通。\n❌ (C) If 表「如果」，此處是既成事實而非假設。\n❌ (D) Where 引導地方子句，與句意不合。\n📚 出處：英文文法；讓步連接詞 although。",
+   "psg": "Robin Hood is one of England’s most famous legendary figures. He is said to have lived in the 12th century, during the reign of King Richard the Lionheart. Robin Hood was an 36 who became famous for stealing from the rich and giving to the poor. His story is set in Sherwood Forest, which is located in Nottinghamshire, England. 37 the legend, Robin Hood was an expert archer who fought against the Sheriff of Nottingham, who was seen as a cruel and unfair ruler. Robin Hood is often 38 as a hero, as he fought for justice and helped those in need. 39 no historical evidence proves Robin Hood’s existence, his story has been passed down through ballads, books, and films. The legend of Robin Hood 40 themes of fairness, justice, and fighting against corruption. Over time, his image has become a symbol of resistance against injustice and a champion for the poor."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "reflects",
+    "competes",
+    "closes",
+    "distracts"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/115060_441_0203_40.webp",
-   "exp": "✅ (A) reflects 是「反映」，羅賓漢傳說反映公平、正義與對抗腐敗等主題，主詞單數配 -s 形亦正確。\n❌ (B) competes 是「競爭」，為不及物動詞，須接 with/for。\n❌ (C) closes 是「關閉」，與 themes 無法搭配。\n❌ (D) distracts 是「使分心」，受詞應為人，語意不合。\n📚 出處：克漏字；動詞 reflect 表「反映（主題、現象）」。"
+   "exp": "✅ (A) reflects 是「反映」，羅賓漢傳說反映公平、正義與對抗腐敗等主題，主詞單數配 -s 形亦正確。\n❌ (B) competes 是「競爭」，為不及物動詞，須接 with/for。\n❌ (C) closes 是「關閉」，與 themes 無法搭配。\n❌ (D) distracts 是「使分心」，受詞應為人，語意不合。\n📚 出處：克漏字；動詞 reflect 表「反映（主題、現象）」。",
+   "psg": "Robin Hood is one of England’s most famous legendary figures. He is said to have lived in the 12th century, during the reign of King Richard the Lionheart. Robin Hood was an 36 who became famous for stealing from the rich and giving to the poor. His story is set in Sherwood Forest, which is located in Nottinghamshire, England. 37 the legend, Robin Hood was an expert archer who fought against the Sheriff of Nottingham, who was seen as a cruel and unfair ruler. Robin Hood is often 38 as a hero, as he fought for justice and helped those in need. 39 no historical evidence proves Robin Hood’s existence, his story has been passed down through ballads, books, and films. The legend of Robin Hood 40 themes of fairness, justice, and fighting against corruption. Over time, his image has become a symbol of resistance against injustice and a champion for the poor."
   },
   {
    "n": 41,

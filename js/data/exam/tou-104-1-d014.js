@@ -990,7 +990,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d014'] = {
     "Tân Trúc ở vùng Tây Bắc Đài Loan lâu đời là thành phố nhất.",
     "Tân Trúc là thành phố nhất lâu đời ở vùng Tây Bắc Đài Loan.",
     "Tân Trúc là thành phố lâu đời nhất ở vùng Tây Bắc Đài Loan.",
-    "Tân Trúc là Đài Loan vùng Tây Bắc thành phố lâu đời nhất.Cố đô Đài NamLà cố đô của Đài Loan xưa, Đài nam là thành phố rất thích hợp dành cho khách du lịch Đài Loan để tham"
+    "Tân Trúc là Đài Loan vùng Tây Bắc thành phố lâu đời nhất.Cố đô Đài Nam"
    ],
    "a": 2,
    "exp": "✅ (C) 「thành phố lâu đời nhất ở vùng Tây Bắc Đài Loan」意為「臺灣西北部最古老的城市」，形容詞最高級「lâu đời nhất」與修飾語後置皆正確。\n❌ (A) 「lâu đời là thành phố nhất」語序混亂，nhất位置錯誤。\n❌ (B) 「thành phố nhất lâu đời」語序錯誤，nhất應緊接形容詞之後。\n❌ (D) 選項文字轉檔毀損，且「Đài Loan vùng Tây Bắc thành phố」語序錯亂。\n📚 出處：越南語語法：名詞短語與最高級形容詞「lâu đời nhất」之語序"
@@ -1007,7 +1007,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d014'] = {
     "Bảo tàng văn học dân tộc"
    ],
    "a": 2,
-   "exp": "✅ (C) 「Thành cổ Phượng Sơn」（鳳山古城）位於高雄市，並非臺南市之古蹟，故為正確答案。\n❌ (A) 「Pháo đài Eternal Golden」（億載金城）位於臺南安平，屬臺南古蹟。\n❌ (B) 「Pháo đài Anping」（安平古堡）位於臺南安平，屬臺南古蹟。\n❌ (D) 「Bảo tàng văn học dân tộc」（國家文學館）位於臺南，屬臺南文化景點。\n📚 出處：臺灣古蹟地理：臺南市古蹟（安平古堡、億載金城、國家文學館）與高雄鳳山古城之區別"
+   "exp": "✅ (C) 「Thành cổ Phượng Sơn」（鳳山古城）位於高雄市，並非臺南市之古蹟，故為正確答案。\n❌ (A) 「Pháo đài Eternal Golden」（億載金城）位於臺南安平，屬臺南古蹟。\n❌ (B) 「Pháo đài Anping」（安平古堡）位於臺南安平，屬臺南古蹟。\n❌ (D) 「Bảo tàng văn học dân tộc」（國家文學館）位於臺南，屬臺南文化景點。\n📚 出處：臺灣古蹟地理：臺南市古蹟（安平古堡、億載金城、國家文學館）與高雄鳳山古城之區別",
+   "psg": "Là cố đô của Đài Loan xưa, Đài nam là thành phố rất thích hợp dành cho khách du lịch Đài Loan để tham quan, nghỉ dưỡng và tìm hiểu những nét truyền thống cổ. Pháo đài Eternal Golden được xây dựng từ thế kỷ XIX bởi một kỹ sư người Pháp nhằm chống lại sự xâm lược của người Nhật. Hiện nay pháo đài đã trở thành nơi tham quan phục vụ khách du lịch. Ngoài pháo đài Eternal Golden du khách còn có cơ hội tham quan Pháo đài Zeelandia hay còn gọi là pháo đài Anping, được người Hà Lan xây dựng vào năm 1653. Đứng ở nơi này du khách có thể nhìn biển từ trên cao và đây đúng là một nơi tuyệt đẹp để ngắm hoàng hôn. Đài Loan là một trong những nước châu Á có nền văn học khổng lồ qua nhiều thế kỉ. Chính vì thế, bảo tàng văn học dân tộc là nơi không thể không đến khi thăm Đài Nam. Bảo tàng nằm ở số 1, đường Zhongzheng, khánh thành vào năm 2003. Trước khi trở thành bảo tàng lưu giữ nền văn học dân tộc, nơi đây từng là tòa thị chính thành phố Đài Nam từ năm 1916. Đến nơi đây, du khách không chỉ có thể tìm hiểu được nền văn học, các nhà văn, nhà thơ lớn của Đài Loan qua nhiều thế kỉ, mà còn được chiêm ngưỡng kiến trúc đẹp, lạ mắt của bảo tàng."
   },
   {
    "n": 72,
@@ -1021,7 +1022,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d014'] = {
     "Người Tây Ban Nha"
    ],
    "a": 0,
-   "exp": "✅ (A) 安平古堡（pháo đài Anping）前身為熱蘭遮城，係1624年由荷蘭人（người Hà Lan）所建。\n❌ (B) 法國人未曾於臺南建造安平古堡。\n❌ (C) 葡萄牙人僅航經臺灣並稱其為福爾摩沙，未在臺南築城。\n❌ (D) 西班牙人於1626年佔領臺灣北部，建聖多明哥城（今淡水紅毛城），非安平古堡。\n📚 出處：臺灣歷史：荷蘭人1624年建熱蘭遮城（今安平古堡）"
+   "exp": "✅ (A) 安平古堡（pháo đài Anping）前身為熱蘭遮城，係1624年由荷蘭人（người Hà Lan）所建。\n❌ (B) 法國人未曾於臺南建造安平古堡。\n❌ (C) 葡萄牙人僅航經臺灣並稱其為福爾摩沙，未在臺南築城。\n❌ (D) 西班牙人於1626年佔領臺灣北部，建聖多明哥城（今淡水紅毛城），非安平古堡。\n📚 出處：臺灣歷史：荷蘭人1624年建熱蘭遮城（今安平古堡）",
+   "psg": "Là cố đô của Đài Loan xưa, Đài nam là thành phố rất thích hợp dành cho khách du lịch Đài Loan để tham quan, nghỉ dưỡng và tìm hiểu những nét truyền thống cổ. Pháo đài Eternal Golden được xây dựng từ thế kỷ XIX bởi một kỹ sư người Pháp nhằm chống lại sự xâm lược của người Nhật. Hiện nay pháo đài đã trở thành nơi tham quan phục vụ khách du lịch. Ngoài pháo đài Eternal Golden du khách còn có cơ hội tham quan Pháo đài Zeelandia hay còn gọi là pháo đài Anping, được người Hà Lan xây dựng vào năm 1653. Đứng ở nơi này du khách có thể nhìn biển từ trên cao và đây đúng là một nơi tuyệt đẹp để ngắm hoàng hôn. Đài Loan là một trong những nước châu Á có nền văn học khổng lồ qua nhiều thế kỉ. Chính vì thế, bảo tàng văn học dân tộc là nơi không thể không đến khi thăm Đài Nam. Bảo tàng nằm ở số 1, đường Zhongzheng, khánh thành vào năm 2003. Trước khi trở thành bảo tàng lưu giữ nền văn học dân tộc, nơi đây từng là tòa thị chính thành phố Đài Nam từ năm 1916. Đến nơi đây, du khách không chỉ có thể tìm hiểu được nền văn học, các nhà văn, nhà thơ lớn của Đài Loan qua nhiều thế kỉ, mà còn được chiêm ngưỡng kiến trúc đẹp, lạ mắt của bảo tàng."
   },
   {
    "n": 73,
@@ -1035,7 +1037,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d014'] = {
     "ngôn ngữ dân tộc"
    ],
    "a": 2,
-   "exp": "✅ (C) 國家文學館（Bảo tàng văn học dân tộc）為保存臺灣「民族文學」（văn học dân tộc）之場所，故填 văn học dân tộc。\n❌ (A) 「lịch sử dân tộc」意為民族歷史，非文學館收藏主題。\n❌ (B) 「văn hóa dân tộc」意為民族文化，範圍過廣且非館名所指。\n❌ (D) 「ngôn ngữ dân tộc」意為民族語言，與文學館性質不符。\n📚 出處：國立臺灣文學館（Bảo tàng văn học dân tộc）之設立宗旨"
+   "exp": "✅ (C) 國家文學館（Bảo tàng văn học dân tộc）為保存臺灣「民族文學」（văn học dân tộc）之場所，故填 văn học dân tộc。\n❌ (A) 「lịch sử dân tộc」意為民族歷史，非文學館收藏主題。\n❌ (B) 「văn hóa dân tộc」意為民族文化，範圍過廣且非館名所指。\n❌ (D) 「ngôn ngữ dân tộc」意為民族語言，與文學館性質不符。\n📚 出處：國立臺灣文學館（Bảo tàng văn học dân tộc）之設立宗旨",
+   "psg": "Là cố đô của Đài Loan xưa, Đài nam là thành phố rất thích hợp dành cho khách du lịch Đài Loan để tham quan, nghỉ dưỡng và tìm hiểu những nét truyền thống cổ. Pháo đài Eternal Golden được xây dựng từ thế kỷ XIX bởi một kỹ sư người Pháp nhằm chống lại sự xâm lược của người Nhật. Hiện nay pháo đài đã trở thành nơi tham quan phục vụ khách du lịch. Ngoài pháo đài Eternal Golden du khách còn có cơ hội tham quan Pháo đài Zeelandia hay còn gọi là pháo đài Anping, được người Hà Lan xây dựng vào năm 1653. Đứng ở nơi này du khách có thể nhìn biển từ trên cao và đây đúng là một nơi tuyệt đẹp để ngắm hoàng hôn. Đài Loan là một trong những nước châu Á có nền văn học khổng lồ qua nhiều thế kỉ. Chính vì thế, bảo tàng văn học dân tộc là nơi không thể không đến khi thăm Đài Nam. Bảo tàng nằm ở số 1, đường Zhongzheng, khánh thành vào năm 2003. Trước khi trở thành bảo tàng lưu giữ nền văn học dân tộc, nơi đây từng là tòa thị chính thành phố Đài Nam từ năm 1916. Đến nơi đây, du khách không chỉ có thể tìm hiểu được nền văn học, các nhà văn, nhà thơ lớn của Đài Loan qua nhiều thế kỉ, mà còn được chiêm ngưỡng kiến trúc đẹp, lạ mắt của bảo tàng."
   },
   {
    "n": 74,
@@ -1049,7 +1052,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d014'] = {
     "chống lại sự xâm lược của người Nhật"
    ],
    "a": 3,
-   "exp": "✅ (D) 億載金城（Pháo đài Eternal Golden）為1874年沈葆楨為防禦日本（người Nhật）侵犯而建造，故選「抵抗日本侵略」。\n❌ (A) 「ngắm cảnh hoàng hôn」意為觀賞夕陽，非建城目的。\n❌ (B) 「phục vụ khách du lịch」意為服務觀光客，為後世功能非建城原意。\n❌ (C) 建城目的為防日本而非荷蘭，荷蘭人早在1662年已離臺。\n📚 出處：臺灣歷史：億載金城（二鯤鯓砲台）為沈葆楨1874年防日所建"
+   "exp": "✅ (D) 億載金城（Pháo đài Eternal Golden）為1874年沈葆楨為防禦日本（người Nhật）侵犯而建造，故選「抵抗日本侵略」。\n❌ (A) 「ngắm cảnh hoàng hôn」意為觀賞夕陽，非建城目的。\n❌ (B) 「phục vụ khách du lịch」意為服務觀光客，為後世功能非建城原意。\n❌ (C) 建城目的為防日本而非荷蘭，荷蘭人早在1662年已離臺。\n📚 出處：臺灣歷史：億載金城（二鯤鯓砲台）為沈葆楨1874年防日所建",
+   "psg": "Là cố đô của Đài Loan xưa, Đài nam là thành phố rất thích hợp dành cho khách du lịch Đài Loan để tham quan, nghỉ dưỡng và tìm hiểu những nét truyền thống cổ. Pháo đài Eternal Golden được xây dựng từ thế kỷ XIX bởi một kỹ sư người Pháp nhằm chống lại sự xâm lược của người Nhật. Hiện nay pháo đài đã trở thành nơi tham quan phục vụ khách du lịch. Ngoài pháo đài Eternal Golden du khách còn có cơ hội tham quan Pháo đài Zeelandia hay còn gọi là pháo đài Anping, được người Hà Lan xây dựng vào năm 1653. Đứng ở nơi này du khách có thể nhìn biển từ trên cao và đây đúng là một nơi tuyệt đẹp để ngắm hoàng hôn. Đài Loan là một trong những nước châu Á có nền văn học khổng lồ qua nhiều thế kỉ. Chính vì thế, bảo tàng văn học dân tộc là nơi không thể không đến khi thăm Đài Nam. Bảo tàng nằm ở số 1, đường Zhongzheng, khánh thành vào năm 2003. Trước khi trở thành bảo tàng lưu giữ nền văn học dân tộc, nơi đây từng là tòa thị chính thành phố Đài Nam từ năm 1916. Đến nơi đây, du khách không chỉ có thể tìm hiểu được nền văn học, các nhà văn, nhà thơ lớn của Đài Loan qua nhiều thế kỉ, mà còn được chiêm ngưỡng kiến trúc đẹp, lạ mắt của bảo tàng."
   },
   {
    "n": 75,
@@ -1063,7 +1067,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d014'] = {
     "lâu đài cổ của Đài Nam"
    ],
    "a": 1,
-   "exp": "✅ (B) 國家文學館現址建築日治時期為臺南州廳（tòa thị chính thành phố Đài Nam），即臺南市政府廳舍，故選市政府。\n❌ (A) 該建築從未作為臺灣歷史博物館使用。\n❌ (C) 該建築為日治官署，非臺南古城（thành cổ）。\n❌ (D) 該建築非古堡（lâu đài cổ），古堡指安平古堡等。\n📚 出處：國立臺灣文學館館舍沿革：原臺南州廳（臺南市政府）建築"
+   "exp": "✅ (B) 國家文學館現址建築日治時期為臺南州廳（tòa thị chính thành phố Đài Nam），即臺南市政府廳舍，故選市政府。\n❌ (A) 該建築從未作為臺灣歷史博物館使用。\n❌ (C) 該建築為日治官署，非臺南古城（thành cổ）。\n❌ (D) 該建築非古堡（lâu đài cổ），古堡指安平古堡等。\n📚 出處：國立臺灣文學館館舍沿革：原臺南州廳（臺南市政府）建築",
+   "psg": "Là cố đô của Đài Loan xưa, Đài nam là thành phố rất thích hợp dành cho khách du lịch Đài Loan để tham quan, nghỉ dưỡng và tìm hiểu những nét truyền thống cổ. Pháo đài Eternal Golden được xây dựng từ thế kỷ XIX bởi một kỹ sư người Pháp nhằm chống lại sự xâm lược của người Nhật. Hiện nay pháo đài đã trở thành nơi tham quan phục vụ khách du lịch. Ngoài pháo đài Eternal Golden du khách còn có cơ hội tham quan Pháo đài Zeelandia hay còn gọi là pháo đài Anping, được người Hà Lan xây dựng vào năm 1653. Đứng ở nơi này du khách có thể nhìn biển từ trên cao và đây đúng là một nơi tuyệt đẹp để ngắm hoàng hôn. Đài Loan là một trong những nước châu Á có nền văn học khổng lồ qua nhiều thế kỉ. Chính vì thế, bảo tàng văn học dân tộc là nơi không thể không đến khi thăm Đài Nam. Bảo tàng nằm ở số 1, đường Zhongzheng, khánh thành vào năm 2003. Trước khi trở thành bảo tàng lưu giữ nền văn học dân tộc, nơi đây từng là tòa thị chính thành phố Đài Nam từ năm 1916. Đến nơi đây, du khách không chỉ có thể tìm hiểu được nền văn học, các nhà văn, nhà thơ lớn của Đài Loan qua nhiều thế kỉ, mà còn được chiêm ngưỡng kiến trúc đẹp, lạ mắt của bảo tàng."
   },
   {
    "n": 76,

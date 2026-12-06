@@ -640,7 +640,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c008'] = {
     "extortion",
     "homicide",
     "burglary",
-    "arson請依下文回答第 46 題至第 50 題"
+    "arson"
    ],
    "a": 3,
    "exp": "✅ (D) arson 意為「放火罪、縱火」。醉漢因球賽結果不滿而放火燒人行道旁停放的車輛，所犯正是放火罪。\n❌ (A) extortion 意為「恐嚇取財、勒索」，須有以惡害通知取財之行為。\n❌ (B) homicide 意為「殺人」，須有致人於死之結果。\n❌ (C) burglary 意為「侵入住宅竊盜」，重點在非法侵入並行竊。\n📚 出處：字彙 arson（縱火）；刑法第 173 條至第 175 條放火罪。"
@@ -649,81 +649,76 @@ window.APP_EXAM_PAPERS['pol-113-1-c008'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "are",
+    "is",
+    "be",
+    "to be"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/113060_601_0208_46.webp",
-   "exp": "✅ (B) 空格的主詞是 the quality（品質），中心語為單數名詞，其後 of handcuffing instructions in local police departments and training academies 只是修飾語，故動詞須用單數的 is。\n❌ (A) are 是複數動詞，會誤把修飾語中的 instructions 或 academies 當成主詞。\n❌ (C) be 是原形動詞，此處為主要子句的限定動詞，必須有時態與人稱變化，不能用原形。\n❌ (D) to be 是不定詞，無法單獨充當子句的主要動詞。\n📚 出處：主詞動詞一致（以主詞中心語判斷單複數）。"
+   "exp": "✅ (B) 空格的主詞是 the quality（品質），中心語為單數名詞，其後 of handcuffing instructions in local police departments and training academies 只是修飾語，故動詞須用單數的 is。\n❌ (A) are 是複數動詞，會誤把修飾語中的 instructions 或 academies 當成主詞。\n❌ (C) be 是原形動詞，此處為主要子句的限定動詞，必須有時態與人稱變化，不能用原形。\n❌ (D) to be 是不定詞，無法單獨充當子句的主要動詞。\n📚 出處：主詞動詞一致（以主詞中心語判斷單複數）。",
+   "psg": "Upon arresting a suspect, the police often uses handcuffs to put the subject in control. Using this device properly is vital because it will not only protect nearby officers but also make it difficult for the suspect to escape. Nevertheless, as a retired policeman from Chicago Police Department points out, the quality of handcuffing instructions in local police departments and training academies 46 not consistent. As a result, some cadets and officers do not know an effective way to apply handcuffs or why this handcuffing method is so effective. According to the retiree, effective handcuffing includes the following procedures. First, police officers should handcuff the subject behind the back 47 cuffing in front is required for a legitimate cause, such as a transport. Next, officers should cuff the subject’s palms facing outward and place the cuffs on the subject’s wrists. In this way, the officers can 48 the subject’s hand dexterity. Humans can usually use their hands in a coordinated manner when their palms face each other. Turning them outward greatly reduces that ability. Furthermore, the positioning of the hands and 49 of the cuffs can limit the subject’s access to the keyways of the cuffs. With palms facing out and cuffs on the wrists, the subject can 50 get their fingers near the locking mechanism."
   },
   {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "because",
+    "despite",
+    "unless",
+    "while"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/113060_601_0208_47.webp",
-   "exp": "✅ (C) unless 意為「除非」。原則上應將受銬人雙手銬於背後，「除非」有正當事由（如戒護解送）而須銬於身前，前後恰為原則與例外的關係。\n❌ (A) because 表原因，填入後變成「因為前銬有正當事由，所以要背銬」，邏輯矛盾。\n❌ (B) despite 是介系詞，後面須接名詞或動名詞，不能直接引導後方的完整子句。\n❌ (D) while 表「當……時」或「雖然」，無法表達此處的例外條件。\n📚 出處：從屬連接詞 unless（除非）；介系詞 despite 與連接詞的區別。"
+   "exp": "✅ (C) unless 意為「除非」。原則上應將受銬人雙手銬於背後，「除非」有正當事由（如戒護解送）而須銬於身前，前後恰為原則與例外的關係。\n❌ (A) because 表原因，填入後變成「因為前銬有正當事由，所以要背銬」，邏輯矛盾。\n❌ (B) despite 是介系詞，後面須接名詞或動名詞，不能直接引導後方的完整子句。\n❌ (D) while 表「當……時」或「雖然」，無法表達此處的例外條件。\n📚 出處：從屬連接詞 unless（除非）；介系詞 despite 與連接詞的區別。",
+   "psg": "Upon arresting a suspect, the police often uses handcuffs to put the subject in control. Using this device properly is vital because it will not only protect nearby officers but also make it difficult for the suspect to escape. Nevertheless, as a retired policeman from Chicago Police Department points out, the quality of handcuffing instructions in local police departments and training academies 46 not consistent. As a result, some cadets and officers do not know an effective way to apply handcuffs or why this handcuffing method is so effective. According to the retiree, effective handcuffing includes the following procedures. First, police officers should handcuff the subject behind the back 47 cuffing in front is required for a legitimate cause, such as a transport. Next, officers should cuff the subject’s palms facing outward and place the cuffs on the subject’s wrists. In this way, the officers can 48 the subject’s hand dexterity. Humans can usually use their hands in a coordinated manner when their palms face each other. Turning them outward greatly reduces that ability. Furthermore, the positioning of the hands and 49 of the cuffs can limit the subject’s access to the keyways of the cuffs. With palms facing out and cuffs on the wrists, the subject can 50 get their fingers near the locking mechanism."
   },
   {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 48 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "corroborate",
+    "catch",
+    "constrain",
+    "commit"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/113060_601_0208_48.webp",
-   "exp": "✅ (C) constrain 意為「限制、約束」。由下文可知掌心朝外上銬會大幅降低雙手協調運作的能力，正是「限制」受銬人手部的靈活度。\n❌ (A) corroborate 意為「佐證、證實」，受詞多為證據或說法。\n❌ (B) catch 意為「抓住」，受詞應為具體的人或物，不能抓住靈活度。\n❌ (D) commit 意為「犯（罪）、承諾、投入」，與限制手部功能無關。\n📚 出處：字彙 constrain（限制）；上下文推論（Turning them outward greatly reduces that ability）。"
+   "exp": "✅ (C) constrain 意為「限制、約束」。由下文可知掌心朝外上銬會大幅降低雙手協調運作的能力，正是「限制」受銬人手部的靈活度。\n❌ (A) corroborate 意為「佐證、證實」，受詞多為證據或說法。\n❌ (B) catch 意為「抓住」，受詞應為具體的人或物，不能抓住靈活度。\n❌ (D) commit 意為「犯（罪）、承諾、投入」，與限制手部功能無關。\n📚 出處：字彙 constrain（限制）；上下文推論（Turning them outward greatly reduces that ability）。",
+   "psg": "Upon arresting a suspect, the police often uses handcuffs to put the subject in control. Using this device properly is vital because it will not only protect nearby officers but also make it difficult for the suspect to escape. Nevertheless, as a retired policeman from Chicago Police Department points out, the quality of handcuffing instructions in local police departments and training academies 46 not consistent. As a result, some cadets and officers do not know an effective way to apply handcuffs or why this handcuffing method is so effective. According to the retiree, effective handcuffing includes the following procedures. First, police officers should handcuff the subject behind the back 47 cuffing in front is required for a legitimate cause, such as a transport. Next, officers should cuff the subject’s palms facing outward and place the cuffs on the subject’s wrists. In this way, the officers can 48 the subject’s hand dexterity. Humans can usually use their hands in a coordinated manner when their palms face each other. Turning them outward greatly reduces that ability. Furthermore, the positioning of the hands and 49 of the cuffs can limit the subject’s access to the keyways of the cuffs. With palms facing out and cuffs on the wrists, the subject can 50 get their fingers near the locking mechanism."
   },
   {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "which",
+    "one",
+    "them",
+    "that"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/113060_601_0208_49.webp",
-   "exp": "✅ (D) 空格與前面的 the positioning 並列，指「手銬的位置」，須用 that 代替前面出現過的不可數名詞 positioning，即 the positioning of the hands and that of the cuffs。\n❌ (A) which 是關係代名詞，必須引導關係子句，此處並無子句可引導。\n❌ (B) one 只能代替可數的單數名詞，positioning 在此是不可數的抽象名詞。\n❌ (C) them 是複數受格代名詞，既不符數的一致，也不能後接 of 片語形成這種並列比較。\n📚 出處：代用詞 that／those 代替前述名詞以避免重複。"
+   "exp": "✅ (D) 空格與前面的 the positioning 並列，指「手銬的位置」，須用 that 代替前面出現過的不可數名詞 positioning，即 the positioning of the hands and that of the cuffs。\n❌ (A) which 是關係代名詞，必須引導關係子句，此處並無子句可引導。\n❌ (B) one 只能代替可數的單數名詞，positioning 在此是不可數的抽象名詞。\n❌ (C) them 是複數受格代名詞，既不符數的一致，也不能後接 of 片語形成這種並列比較。\n📚 出處：代用詞 that／those 代替前述名詞以避免重複。",
+   "psg": "Upon arresting a suspect, the police often uses handcuffs to put the subject in control. Using this device properly is vital because it will not only protect nearby officers but also make it difficult for the suspect to escape. Nevertheless, as a retired policeman from Chicago Police Department points out, the quality of handcuffing instructions in local police departments and training academies 46 not consistent. As a result, some cadets and officers do not know an effective way to apply handcuffs or why this handcuffing method is so effective. According to the retiree, effective handcuffing includes the following procedures. First, police officers should handcuff the subject behind the back 47 cuffing in front is required for a legitimate cause, such as a transport. Next, officers should cuff the subject’s palms facing outward and place the cuffs on the subject’s wrists. In this way, the officers can 48 the subject’s hand dexterity. Humans can usually use their hands in a coordinated manner when their palms face each other. Turning them outward greatly reduces that ability. Furthermore, the positioning of the hands and 49 of the cuffs can limit the subject’s access to the keyways of the cuffs. With palms facing out and cuffs on the wrists, the subject can 50 get their fingers near the locking mechanism."
   },
   {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 50 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "eventually",
+    "barely",
+    "accordingly",
+    "voluntarily"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/113060_601_0208_50.webp",
-   "exp": "✅ (B) barely 意為「幾乎不」。掌心朝外且手銬銬在手腕上時，受銬人幾乎無法讓手指碰到鎖孔機構，正呼應前文限制其接近鑰匙孔的效果。\n❌ (A) eventually 意為「最終」，填入後變成最後仍能碰到鎖孔，與上銬目的相反。\n❌ (C) accordingly 意為「因此、相應地」，語意上等於仍然碰得到鎖孔。\n❌ (D) voluntarily 意為「自願地」，與此處描述能力受限的語境不合。\n📚 出處：半否定副詞 barely／hardly／scarcely 的語意。"
+   "exp": "✅ (B) barely 意為「幾乎不」。掌心朝外且手銬銬在手腕上時，受銬人幾乎無法讓手指碰到鎖孔機構，正呼應前文限制其接近鑰匙孔的效果。\n❌ (A) eventually 意為「最終」，填入後變成最後仍能碰到鎖孔，與上銬目的相反。\n❌ (C) accordingly 意為「因此、相應地」，語意上等於仍然碰得到鎖孔。\n❌ (D) voluntarily 意為「自願地」，與此處描述能力受限的語境不合。\n📚 出處：半否定副詞 barely／hardly／scarcely 的語意。",
+   "psg": "Upon arresting a suspect, the police often uses handcuffs to put the subject in control. Using this device properly is vital because it will not only protect nearby officers but also make it difficult for the suspect to escape. Nevertheless, as a retired policeman from Chicago Police Department points out, the quality of handcuffing instructions in local police departments and training academies 46 not consistent. As a result, some cadets and officers do not know an effective way to apply handcuffs or why this handcuffing method is so effective. According to the retiree, effective handcuffing includes the following procedures. First, police officers should handcuff the subject behind the back 47 cuffing in front is required for a legitimate cause, such as a transport. Next, officers should cuff the subject’s palms facing outward and place the cuffs on the subject’s wrists. In this way, the officers can 48 the subject’s hand dexterity. Humans can usually use their hands in a coordinated manner when their palms face each other. Turning them outward greatly reduces that ability. Furthermore, the positioning of the hands and 49 of the cuffs can limit the subject’s access to the keyways of the cuffs. With palms facing out and cuffs on the wrists, the subject can 50 get their fingers near the locking mechanism."
   }
  ]
 };

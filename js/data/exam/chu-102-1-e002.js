@@ -603,7 +603,7 @@ window.APP_EXAM_PAPERS['chu-102-1-e002'] = {
     "How would you like it cooked?",
     "Which part would you like?",
     "How fast should we serve you?",
-    "Do you prefer your steak well done?Advertisements are everywhere. In order to draw our attention, advertisements have been ＿＿＿ 43 ＿＿＿ in different"
+    "Do you prefer your steak well done?"
    ],
    "a": 0,
    "exp": "✅ (A) Tommy 回答 Medium（五分熟），可見服務生問的是牛排要幾分熟，(A) How would you like it cooked? 正是餐廳詢問熟度的標準說法。\n❌ (B) 問的是要哪個部位，答案應是 sirloin、ribeye 之類。\n❌ (C) 問上菜速度，回答不會是熟度。\n❌ (D) 這是 Yes/No 問句，回答應為 Yes 或 No，不會直接說 Medium。\n📚 出處：英文．會話／餐廳點餐用語與牛排熟度（rare, medium, well done）"
@@ -612,81 +612,76 @@ window.APP_EXAM_PAPERS['chu-102-1-e002'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "suffered",
+    "removed",
+    "explained",
+    "displayed"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/102010_501_0103_43.webp",
-   "exp": "✅ (D) 空格在 have been ___ in different mediums and forms，指廣告以不同媒介與形式「被展示」出來，display（展示、陳列）最合文意。\n❌ (A) suffered 指遭受痛苦，廣告不會「被遭受」。\n❌ (B) removed 是移除，與下文廣告無所不在的主旨相反。\n❌ (C) explained 是解釋說明，與 in different mediums and forms 的呈現方式不搭。\n📚 出處：英文．克漏字／display 的被動用法與上下文語意推斷"
+   "exp": "✅ (D) 空格在 have been ___ in different mediums and forms，指廣告以不同媒介與形式「被展示」出來，display（展示、陳列）最合文意。\n❌ (A) suffered 指遭受痛苦，廣告不會「被遭受」。\n❌ (B) removed 是移除，與下文廣告無所不在的主旨相反。\n❌ (C) explained 是解釋說明，與 in different mediums and forms 的呈現方式不搭。\n📚 出處：英文．克漏字／display 的被動用法與上下文語意推斷",
+   "psg": "Advertisements are everywhere. In order to draw our attention, advertisements have been 43 in different mediums and forms. They have been shown in buses and cars to 44 that people can see them wherever they go. They can also be seen in balloons floating up in the air. On the Internet, advertisements will pop up on the 45 so that people cannot avoid them. Although most people might feel excited when first seeing them, they can still 46 them away whenever they like. But people can do almost nothing about it if pop-up ads 47 on television. It can really affect people and most people aren’t happy to see them."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "take care",
+    "make sure",
+    "pay off",
+    "act out"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/102010_501_0103_44.webp",
-   "exp": "✅ (B) 空格後接 that 子句「人們無論走到哪都看得到」，make sure that...（確保……）為固定用法，說明廣告放在公車與汽車上的目的。\n❌ (A) take care 後面接 of 或 to V，不接 that 子句表示確保。\n❌ (C) pay off 意為回本、有代價，語意與句構皆不合。\n❌ (D) act out 是把……演出來，與確保能見度無關。\n📚 出處：英文．片語／make sure that 子句"
+   "exp": "✅ (B) 空格後接 that 子句「人們無論走到哪都看得到」，make sure that...（確保……）為固定用法，說明廣告放在公車與汽車上的目的。\n❌ (A) take care 後面接 of 或 to V，不接 that 子句表示確保。\n❌ (C) pay off 意為回本、有代價，語意與句構皆不合。\n❌ (D) act out 是把……演出來，與確保能見度無關。\n📚 出處：英文．片語／make sure that 子句",
+   "psg": "Advertisements are everywhere. In order to draw our attention, advertisements have been 43 in different mediums and forms. They have been shown in buses and cars to 44 that people can see them wherever they go. They can also be seen in balloons floating up in the air. On the Internet, advertisements will pop up on the 45 so that people cannot avoid them. Although most people might feel excited when first seeing them, they can still 46 them away whenever they like. But people can do almost nothing about it if pop-up ads 47 on television. It can really affect people and most people aren’t happy to see them."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "screen",
+    "keyboard",
+    "mouse",
+    "printer"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/102010_501_0103_45.webp",
-   "exp": "✅ (A) 談的是網路上的彈出式廣告，會在電腦「螢幕」上跳出來讓人避不掉，screen 最合文意。\n❌ (B) keyboard 是鍵盤，屬輸入裝置，廣告不會出現在上面。\n❌ (C) mouse 是滑鼠，同為輸入裝置。\n❌ (D) printer 是印表機，彈出式廣告不會從印表機出現。\n📚 出處：英文．克漏字／電腦相關字彙與語意搭配"
+   "exp": "✅ (A) 談的是網路上的彈出式廣告，會在電腦「螢幕」上跳出來讓人避不掉，screen 最合文意。\n❌ (B) keyboard 是鍵盤，屬輸入裝置，廣告不會出現在上面。\n❌ (C) mouse 是滑鼠，同為輸入裝置。\n❌ (D) printer 是印表機，彈出式廣告不會從印表機出現。\n📚 出處：英文．克漏字／電腦相關字彙與語意搭配",
+   "psg": "Advertisements are everywhere. In order to draw our attention, advertisements have been 43 in different mediums and forms. They have been shown in buses and cars to 44 that people can see them wherever they go. They can also be seen in balloons floating up in the air. On the Internet, advertisements will pop up on the 45 so that people cannot avoid them. Although most people might feel excited when first seeing them, they can still 46 them away whenever they like. But people can do almost nothing about it if pop-up ads 47 on television. It can really affect people and most people aren’t happy to see them."
   },
   {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "smile",
+    "take",
+    "click",
+    "wipe"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/102010_501_0103_46.webp",
-   "exp": "✅ (C) 句意為人們雖然一開始覺得新奇，但仍可隨時把彈出廣告「點掉」，click...away 指按滑鼠把視窗關掉，與下句電視廣告無法可施形成對比。\n❌ (A) smile 是微笑，不及物，無法把東西弄走。\n❌ (B) take them away 是把東西拿走，用於實體物品，不合螢幕操作。\n❌ (D) wipe them away 是擦掉（眼淚、灰塵），不用於關閉網頁視窗。\n📚 出處：英文．片語／click away 與上下文對比關係"
+   "exp": "✅ (C) 句意為人們雖然一開始覺得新奇，但仍可隨時把彈出廣告「點掉」，click...away 指按滑鼠把視窗關掉，與下句電視廣告無法可施形成對比。\n❌ (A) smile 是微笑，不及物，無法把東西弄走。\n❌ (B) take them away 是把東西拿走，用於實體物品，不合螢幕操作。\n❌ (D) wipe them away 是擦掉（眼淚、灰塵），不用於關閉網頁視窗。\n📚 出處：英文．片語／click away 與上下文對比關係",
+   "psg": "Advertisements are everywhere. In order to draw our attention, advertisements have been 43 in different mediums and forms. They have been shown in buses and cars to 44 that people can see them wherever they go. They can also be seen in balloons floating up in the air. On the Internet, advertisements will pop up on the 45 so that people cannot avoid them. Although most people might feel excited when first seeing them, they can still 46 them away whenever they like. But people can do almost nothing about it if pop-up ads 47 on television. It can really affect people and most people aren’t happy to see them."
   },
   {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "perform",
+    "watch",
+    "appear",
+    "sing"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/102010_501_0103_47.webp",
-   "exp": "✅ (C) 空格主詞是 pop-up ads，句意為若彈出式廣告「出現」在電視上，人們幾乎無計可施，appear（出現）最合文意。\n❌ (A) perform 指表演，主詞通常是人。\n❌ (B) watch 是觀看，廣告不會看電視，主客顛倒。\n❌ (D) sing 是唱歌，廣告本身不會唱歌。\n📚 出處：英文．克漏字／appear 的用法與主詞搭配"
+   "exp": "✅ (C) 空格主詞是 pop-up ads，句意為若彈出式廣告「出現」在電視上，人們幾乎無計可施，appear（出現）最合文意。\n❌ (A) perform 指表演，主詞通常是人。\n❌ (B) watch 是觀看，廣告不會看電視，主客顛倒。\n❌ (D) sing 是唱歌，廣告本身不會唱歌。\n📚 出處：英文．克漏字／appear 的用法與主詞搭配",
+   "psg": "Advertisements are everywhere. In order to draw our attention, advertisements have been 43 in different mediums and forms. They have been shown in buses and cars to 44 that people can see them wherever they go. They can also be seen in balloons floating up in the air. On the Internet, advertisements will pop up on the 45 so that people cannot avoid them. Although most people might feel excited when first seeing them, they can still 46 them away whenever they like. But people can do almost nothing about it if pop-up ads 47 on television. It can really affect people and most people aren’t happy to see them."
   },
   {
    "n": 48,

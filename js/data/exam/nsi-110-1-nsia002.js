@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsia002'] = {
     "cautious",
     "careful",
     "risky",
-    "positive請依下文回答第 21 題至第 25 題：Shingles is a painful skin rash. It is caused by the varicella zoster virus. Shingles usually appears in"
+    "positive"
    ],
    "a": 2,
    "exp": "✅ (C) 「at stake」表示有遭受損失的可能。約三千個工作機會可能不保，因此用「risky」形容遷移決定有風險。\n❌ (A) 「cautious」指謹慎的，題目沒有提到公司如何防範風險。\n❌ (B) 「careful」指小心周詳的，無法從可能失去的職缺推知決策過程周詳。\n❌ (D) 「positive」指正面、有利的，後文強調的是可能的損失。\n📚 出處：英語慣用語「at stake 與風險語境」"
@@ -299,139 +299,129 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsia002'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 21 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "in",
+    "of",
+    "at",
+    "about"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/110070_351_0212_21.webp"
+   "psg": "Shingles is a painful skin rash. It is caused by the varicella zoster virus. Shingles usually appears in a band, a strip, or a small area on one side of the face or body. Shingles is most common 21 older adults and people who have weak immune systems because of stress, injury, certain medicines, or other reasons. Most people who get shingles will get better and will not get it again. But it is possible to get shingles more than once. Shingles occurs when the virus that causes chickenpox to 22 up again in your body. After you get better from chickenpox, the virus “sleeps” in your nerve roots. In some people, it stays 23 forever. In others, the virus “wakes up” when disease, stress,aging, or some medications weaken the immune system.It is not clear why this happens. But after the virus becomes 24 again, it can only cause shingles, not chickenpox. Usually, one can’t catch shingles from someone else who has shingles. But there is a small chance that a person with a shingles rash can 25 the virus to another person. If you have shingles, avoid close contact with people until after the rash blisters heal."
   },
   {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 22 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "set",
+    "look",
+    "close",
+    "start"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/110070_351_0212_22.webp"
+   "psg": "Shingles is a painful skin rash. It is caused by the varicella zoster virus. Shingles usually appears in a band, a strip, or a small area on one side of the face or body. Shingles is most common 21 older adults and people who have weak immune systems because of stress, injury, certain medicines, or other reasons. Most people who get shingles will get better and will not get it again. But it is possible to get shingles more than once. Shingles occurs when the virus that causes chickenpox to 22 up again in your body. After you get better from chickenpox, the virus “sleeps” in your nerve roots. In some people, it stays 23 forever. In others, the virus “wakes up” when disease, stress,aging, or some medications weaken the immune system.It is not clear why this happens. But after the virus becomes 24 again, it can only cause shingles, not chickenpox. Usually, one can’t catch shingles from someone else who has shingles. But there is a small chance that a person with a shingles rash can 25 the virus to another person. If you have shingles, avoid close contact with people until after the rash blisters heal."
   },
   {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 23 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "alive",
+    "dormant",
+    "fatal",
+    "silent"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/110070_351_0212_23.webp"
+   "psg": "Shingles is a painful skin rash. It is caused by the varicella zoster virus. Shingles usually appears in a band, a strip, or a small area on one side of the face or body. Shingles is most common 21 older adults and people who have weak immune systems because of stress, injury, certain medicines, or other reasons. Most people who get shingles will get better and will not get it again. But it is possible to get shingles more than once. Shingles occurs when the virus that causes chickenpox to 22 up again in your body. After you get better from chickenpox, the virus “sleeps” in your nerve roots. In some people, it stays 23 forever. In others, the virus “wakes up” when disease, stress,aging, or some medications weaken the immune system.It is not clear why this happens. But after the virus becomes 24 again, it can only cause shingles, not chickenpox. Usually, one can’t catch shingles from someone else who has shingles. But there is a small chance that a person with a shingles rash can 25 the virus to another person. If you have shingles, avoid close contact with people until after the rash blisters heal."
   },
   {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 24 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "active",
+    "avid",
+    "accurate",
+    "absent"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/110070_351_0212_24.webp"
+   "psg": "Shingles is a painful skin rash. It is caused by the varicella zoster virus. Shingles usually appears in a band, a strip, or a small area on one side of the face or body. Shingles is most common 21 older adults and people who have weak immune systems because of stress, injury, certain medicines, or other reasons. Most people who get shingles will get better and will not get it again. But it is possible to get shingles more than once. Shingles occurs when the virus that causes chickenpox to 22 up again in your body. After you get better from chickenpox, the virus “sleeps” in your nerve roots. In some people, it stays 23 forever. In others, the virus “wakes up” when disease, stress,aging, or some medications weaken the immune system.It is not clear why this happens. But after the virus becomes 24 again, it can only cause shingles, not chickenpox. Usually, one can’t catch shingles from someone else who has shingles. But there is a small chance that a person with a shingles rash can 25 the virus to another person. If you have shingles, avoid close contact with people until after the rash blisters heal."
   },
   {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 25 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "smear",
+    "skip",
+    "spread",
+    "stop"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/110070_351_0212_25.webp"
+   "psg": "Shingles is a painful skin rash. It is caused by the varicella zoster virus. Shingles usually appears in a band, a strip, or a small area on one side of the face or body. Shingles is most common 21 older adults and people who have weak immune systems because of stress, injury, certain medicines, or other reasons. Most people who get shingles will get better and will not get it again. But it is possible to get shingles more than once. Shingles occurs when the virus that causes chickenpox to 22 up again in your body. After you get better from chickenpox, the virus “sleeps” in your nerve roots. In some people, it stays 23 forever. In others, the virus “wakes up” when disease, stress,aging, or some medications weaken the immune system.It is not clear why this happens. But after the virus becomes 24 again, it can only cause shingles, not chickenpox. Usually, one can’t catch shingles from someone else who has shingles. But there is a small chance that a person with a shingles rash can 25 the virus to another person. If you have shingles, avoid close contact with people until after the rash blisters heal."
   },
   {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 26 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "scene",
+    "dilemma",
+    "controversy",
+    "trend"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/110070_351_0212_26.webp",
-   "exp": "✅ (D) 「trend」指趨勢。戲院發現近來穿睡衣來看電影的人愈來愈多，「increasing」提示這是一段時間內的變化。\n❌ (A) 「scene」指場景，只描述眼前所見，無法表達人數增加的趨勢。\n❌ (B) 「dilemma」指兩難，文中沒有兩個難以取捨的選擇。\n❌ (C) 「controversy」指爭議，此處描述的是觀眾行為，爭議在公告之後才出現。\n📚 出處：英語克漏字「依時間與數量線索判斷 trend」"
+   "exp": "✅ (D) 「trend」指趨勢。戲院發現近來穿睡衣來看電影的人愈來愈多，「increasing」提示這是一段時間內的變化。\n❌ (A) 「scene」指場景，只描述眼前所見，無法表達人數增加的趨勢。\n❌ (B) 「dilemma」指兩難，文中沒有兩個難以取捨的選擇。\n❌ (C) 「controversy」指爭議，此處描述的是觀眾行為，爭議在公告之後才出現。\n📚 出處：英語克漏字「依時間與數量線索判斷 trend」",
+   "psg": "A cinema in New Zealand has imposed a restriction banning people from wearing pajamas and rubber rain boots to the theater for noticing an increasing 26 of film lovers turning up in pajamas recently. It decided to raise dress standard and announce the ban in a Facebook post saying,“Just a friendly 27 that we have a dress code at Hawera Cinemas. It’s simple really, as long as you are 28 dressed and are wearing clean footwear you are good to go.” Many people positively agree with the new dress code, and even wouldn’t feel being offended 29 . But certainly, not everyone is happy with the new restriction about dress. Some argue that the cinema has no right to 30 the dress of customers, and some even called the theater “fashion police.”"
   },
   {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 27 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "memory",
+    "reminder",
+    "momentum",
+    "recall"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/110070_351_0212_27.webp",
-   "exp": "✅ (B) 「a friendly reminder that…」是公告常用語，表示「溫馨提醒您……」，後面的子句交代戲院有服裝規定。\n❌ (A) 「memory」指記憶，無法表達公告提醒觀眾的用意。\n❌ (C) 「momentum」指動能或聲勢，與告知規定無關。\n❌ (D) 「recall」作名詞可指回想或產品召回，不適用於這則公告。\n📚 出處：英語公告用語「a friendly reminder that」"
+   "exp": "✅ (B) 「a friendly reminder that…」是公告常用語，表示「溫馨提醒您……」，後面的子句交代戲院有服裝規定。\n❌ (A) 「memory」指記憶，無法表達公告提醒觀眾的用意。\n❌ (C) 「momentum」指動能或聲勢，與告知規定無關。\n❌ (D) 「recall」作名詞可指回想或產品召回，不適用於這則公告。\n📚 出處：英語公告用語「a friendly reminder that」",
+   "psg": "A cinema in New Zealand has imposed a restriction banning people from wearing pajamas and rubber rain boots to the theater for noticing an increasing 26 of film lovers turning up in pajamas recently. It decided to raise dress standard and announce the ban in a Facebook post saying,“Just a friendly 27 that we have a dress code at Hawera Cinemas. It’s simple really, as long as you are 28 dressed and are wearing clean footwear you are good to go.” Many people positively agree with the new dress code, and even wouldn’t feel being offended 29 . But certainly, not everyone is happy with the new restriction about dress. Some argue that the cinema has no right to 30 the dress of customers, and some even called the theater “fashion police.”"
   },
   {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 28 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "appropriately",
+    "respectively",
+    "specifically",
+    "informally"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/110070_351_0212_28.webp",
-   "exp": "✅ (A) 「appropriately dressed」指出穿著得體、符合場合要求。它與鞋子乾淨並列，同是戲院對觀眾服裝的要求。\n❌ (B) 「respectively」指分別地，須有依序對應的項目。\n❌ (C) 「specifically」指具體地或特別地，無法表達服裝是否合宜。\n❌ (D) 「informally」指穿著休閒，無法涵蓋公告所說的得體要求。\n📚 出處：英語副詞搭配「appropriately dressed」"
+   "exp": "✅ (A) 「appropriately dressed」指出穿著得體、符合場合要求。它與鞋子乾淨並列，同是戲院對觀眾服裝的要求。\n❌ (B) 「respectively」指分別地，須有依序對應的項目。\n❌ (C) 「specifically」指具體地或特別地，無法表達服裝是否合宜。\n❌ (D) 「informally」指穿著休閒，無法涵蓋公告所說的得體要求。\n📚 出處：英語副詞搭配「appropriately dressed」",
+   "psg": "A cinema in New Zealand has imposed a restriction banning people from wearing pajamas and rubber rain boots to the theater for noticing an increasing 26 of film lovers turning up in pajamas recently. It decided to raise dress standard and announce the ban in a Facebook post saying,“Just a friendly 27 that we have a dress code at Hawera Cinemas. It’s simple really, as long as you are 28 dressed and are wearing clean footwear you are good to go.” Many people positively agree with the new dress code, and even wouldn’t feel being offended 29 . But certainly, not everyone is happy with the new restriction about dress. Some argue that the cinema has no right to 30 the dress of customers, and some even called the theater “fashion police.”"
   },
   {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "A. the other way around ＿＿＿ B. on the other handC. in the first place ＿＿＿ D. at any cost",
+   "q": "依短文選出第 29 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "the other way around",
+    "on the other hand",
+    "in the first place",
+    "at any cost"
    ],
    "psg": "A cinema in New Zealand has imposed a restriction banning people from wearing pajamas and rubber rain boots to the theater for noticing an increasing 26 of film lovers turning up in pajamas recently. It decided to raise dress standard and announce the ban in a Facebook post saying,“Just a friendly 27 that we have a dress code at Hawera Cinemas. It’s simple really, as long as you are 28 dressed and are wearing clean footwear you are good to go.” Many people positively agree with the new dress code, and even wouldn’t feel being offended 29 . But certainly, not everyone is happy with the new restriction about dress. Some argue that the cinema has no right to 30 the dress of customers, and some even called the theater “fashion police.”",
-   "needfig": true,
-   "fig": "img/q/110070_351_0212_29.webp",
    "a": 2,
    "exp": "✅ (C) 「in the first place」在否定語境中可譯為「本來就」。許多人贊成服裝規定，原本就不覺得受到冒犯。\n❌ (A) 「the other way around」指情況正好相反，句中沒有可對調的關係。\n❌ (B) 「on the other hand」用來引出另一面，此句仍在說支持者的看法。\n❌ (D) 「at any cost」指不惜任何代價，與描述感受不合。\n📚 出處：英語慣用語「in the first place 的強調用法」"
   },
@@ -439,97 +429,91 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsia002'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 30 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "regulate",
+    "alternate",
+    "confirm",
+    "describe"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/110070_351_0212_30.webp",
-   "exp": "✅ (A) 「regulate」指以規則限制或管理。反對者稱戲院為「fashion police」，正是批評戲院管束顧客的穿著。\n❌ (B) 「alternate」指交替或輪流，與制定服裝規定無關。\n❌ (C) 「confirm」指確認，無法表達以規定限制顧客。\n❌ (D) 「describe」指描述，反對者質疑的是管制服裝的權限。\n📚 出處：英語詞彙「規範行為的動詞 regulate」"
+   "exp": "✅ (A) 「regulate」指以規則限制或管理。反對者稱戲院為「fashion police」，正是批評戲院管束顧客的穿著。\n❌ (B) 「alternate」指交替或輪流，與制定服裝規定無關。\n❌ (C) 「confirm」指確認，無法表達以規定限制顧客。\n❌ (D) 「describe」指描述，反對者質疑的是管制服裝的權限。\n📚 出處：英語詞彙「規範行為的動詞 regulate」",
+   "psg": "A cinema in New Zealand has imposed a restriction banning people from wearing pajamas and rubber rain boots to the theater for noticing an increasing 26 of film lovers turning up in pajamas recently. It decided to raise dress standard and announce the ban in a Facebook post saying,“Just a friendly 27 that we have a dress code at Hawera Cinemas. It’s simple really, as long as you are 28 dressed and are wearing clean footwear you are good to go.” Many people positively agree with the new dress code, and even wouldn’t feel being offended 29 . But certainly, not everyone is happy with the new restriction about dress. Some argue that the cinema has no right to 30 the dress of customers, and some even called the theater “fashion police.”"
   },
   {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 31 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "proposed",
+    "confirmed",
+    "violated",
+    "governed"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/110070_351_0212_31.webp",
-   "exp": "✅ (D) 「be governed by」指受某項法則約束。「I give myself」說明法則由自己訂立，表達康德所說的自律。\n❌ (A) 「proposed」指被提出，句中受法則約束的主體是人。\n❌ (B) 「confirmed」指被證實，與依循法則行動無關。\n❌ (C) 「violated」指遭違反或侵犯，無法表達人遵循自訂法則的意思。\n📚 出處：英語被動語態「be governed by 與自律概念」"
+   "exp": "✅ (D) 「be governed by」指受某項法則約束。「I give myself」說明法則由自己訂立，表達康德所說的自律。\n❌ (A) 「proposed」指被提出，句中受法則約束的主體是人。\n❌ (B) 「confirmed」指被證實，與依循法則行動無關。\n❌ (C) 「violated」指遭違反或侵犯，無法表達人遵循自訂法則的意思。\n📚 出處：英語被動語態「be governed by 與自律概念」",
+   "psg": "Against utilitarian and empiricist philosophers, Immanuel Kant argued that we must think of ourselves as more than a bundle of preferences and desires. To be free is to be autonomous, and to be autonomous is to be 31 by a law I give myself. John Rawls adapted Kant’s conception of the autonomous self and drew upon it in theory of justice. Like Kant, Rawls observed that the choices we make often show morally arbitrary contingencies. Someone’s choices to work in a sweatshop, for example, might 32 dire economic necessity, not free choice in any meaningful sense. So if we want society to be a voluntary arrangement, we can’t base it on actual 33 ; we should ask instead what principles of justice we would agree to if we 34 our particular interests and advantages, and choose behind a veil of ignorance. Kant’s idea of an autonomous will and Rawls’s idea of a hypothetical agreement behind a veil of ignorance have this in common: both conceive the moral agent as 35 his or her particular aims and attachments. When we wish the moral law or choose the principles of justice, we do so without reference to the roles and identities that situate us in the world and make us the particular people we are."
   },
   {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 32 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "reflect",
+    "impact",
+    "include",
+    "reduce"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/110070_351_0212_32.webp",
-   "exp": "✅ (A) 「reflect」指反映。選擇去血汗工廠工作，可能反映經濟上的迫切需要，這正是作者質疑選擇有多自由的理由。\n❌ (B) 「impact」指影響，會變成這個選擇影響經濟需要，顛倒了文意。\n❌ (C) 「include」指包含，無法表達選擇透露了背後的處境。\n❌ (D) 「reduce」指減少，談的是選擇後的效果，偏離句意。\n📚 出處：英語動詞辨義「reflect 表示反映處境」"
+   "exp": "✅ (A) 「reflect」指反映。選擇去血汗工廠工作，可能反映經濟上的迫切需要，這正是作者質疑選擇有多自由的理由。\n❌ (B) 「impact」指影響，會變成這個選擇影響經濟需要，顛倒了文意。\n❌ (C) 「include」指包含，無法表達選擇透露了背後的處境。\n❌ (D) 「reduce」指減少，談的是選擇後的效果，偏離句意。\n📚 出處：英語動詞辨義「reflect 表示反映處境」",
+   "psg": "Against utilitarian and empiricist philosophers, Immanuel Kant argued that we must think of ourselves as more than a bundle of preferences and desires. To be free is to be autonomous, and to be autonomous is to be 31 by a law I give myself. John Rawls adapted Kant’s conception of the autonomous self and drew upon it in theory of justice. Like Kant, Rawls observed that the choices we make often show morally arbitrary contingencies. Someone’s choices to work in a sweatshop, for example, might 32 dire economic necessity, not free choice in any meaningful sense. So if we want society to be a voluntary arrangement, we can’t base it on actual 33 ; we should ask instead what principles of justice we would agree to if we 34 our particular interests and advantages, and choose behind a veil of ignorance. Kant’s idea of an autonomous will and Rawls’s idea of a hypothetical agreement behind a veil of ignorance have this in common: both conceive the moral agent as 35 his or her particular aims and attachments. When we wish the moral law or choose the principles of justice, we do so without reference to the roles and identities that situate us in the world and make us the particular people we are."
   },
   {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 33 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "rejection",
+    "consent",
+    "negation",
+    "rebuttal"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/110070_351_0212_33.webp",
-   "exp": "✅ (B) 「actual consent」指現實中給予的同意。前文指出選擇可能出於生計壓力，後文才改問在假設條件下人們會同意哪些原則。\n❌ (A) 「rejection」指拒絕，無法呼應「自願安排」所需的同意。\n❌ (C) 「negation」指否定，與後文「agree to」的呼應不合。\n❌ (D) 「rebuttal」指對論點的反駁，並非表示當事人同意。\n📚 出處：英語閱讀「由 agree to 辨識同義名詞 consent」"
+   "exp": "✅ (B) 「actual consent」指現實中給予的同意。前文指出選擇可能出於生計壓力，後文才改問在假設條件下人們會同意哪些原則。\n❌ (A) 「rejection」指拒絕，無法呼應「自願安排」所需的同意。\n❌ (C) 「negation」指否定，與後文「agree to」的呼應不合。\n❌ (D) 「rebuttal」指對論點的反駁，並非表示當事人同意。\n📚 出處：英語閱讀「由 agree to 辨識同義名詞 consent」",
+   "psg": "Against utilitarian and empiricist philosophers, Immanuel Kant argued that we must think of ourselves as more than a bundle of preferences and desires. To be free is to be autonomous, and to be autonomous is to be 31 by a law I give myself. John Rawls adapted Kant’s conception of the autonomous self and drew upon it in theory of justice. Like Kant, Rawls observed that the choices we make often show morally arbitrary contingencies. Someone’s choices to work in a sweatshop, for example, might 32 dire economic necessity, not free choice in any meaningful sense. So if we want society to be a voluntary arrangement, we can’t base it on actual 33 ; we should ask instead what principles of justice we would agree to if we 34 our particular interests and advantages, and choose behind a veil of ignorance. Kant’s idea of an autonomous will and Rawls’s idea of a hypothetical agreement behind a veil of ignorance have this in common: both conceive the moral agent as 35 his or her particular aims and attachments. When we wish the moral law or choose the principles of justice, we do so without reference to the roles and identities that situate us in the world and make us the particular people we are."
   },
   {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 34 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "decide on",
+    "gear up",
+    "look for",
+    "set aside"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/110070_351_0212_34.webp",
-   "exp": "✅ (D) 「set aside」指暫時擱置。文中的「無知之幕」要求人們選擇正義原則時，把自身特有的利益與優勢先放到一旁。\n❌ (A) 「decide on」指選定，會變成先選定自身利益。\n❌ (B) 「gear up」指做好準備，常接「for」引出要準備的事。\n❌ (C) 「look for」指尋找，與暫且排除個人利益的文意相反。\n📚 出處：英語片語動詞「set aside 表示暫不考慮」"
+   "exp": "✅ (D) 「set aside」指暫時擱置。文中的「無知之幕」要求人們選擇正義原則時，把自身特有的利益與優勢先放到一旁。\n❌ (A) 「decide on」指選定，會變成先選定自身利益。\n❌ (B) 「gear up」指做好準備，常接「for」引出要準備的事。\n❌ (C) 「look for」指尋找，與暫且排除個人利益的文意相反。\n📚 出處：英語片語動詞「set aside 表示暫不考慮」",
+   "psg": "Against utilitarian and empiricist philosophers, Immanuel Kant argued that we must think of ourselves as more than a bundle of preferences and desires. To be free is to be autonomous, and to be autonomous is to be 31 by a law I give myself. John Rawls adapted Kant’s conception of the autonomous self and drew upon it in theory of justice. Like Kant, Rawls observed that the choices we make often show morally arbitrary contingencies. Someone’s choices to work in a sweatshop, for example, might 32 dire economic necessity, not free choice in any meaningful sense. So if we want society to be a voluntary arrangement, we can’t base it on actual 33 ; we should ask instead what principles of justice we would agree to if we 34 our particular interests and advantages, and choose behind a veil of ignorance. Kant’s idea of an autonomous will and Rawls’s idea of a hypothetical agreement behind a veil of ignorance have this in common: both conceive the moral agent as 35 his or her particular aims and attachments. When we wish the moral law or choose the principles of justice, we do so without reference to the roles and identities that situate us in the world and make us the particular people we are."
   },
   {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 35 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "adjacent to",
+    "different from",
+    "independent of",
+    "responsible for"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/110070_351_0212_35.webp",
-   "exp": "✅ (C) 「independent of」指不受……左右。下句說作道德判斷時無須參照個人的角色與身分，呼應判斷可獨立於個人目標與情感依附。\n❌ (A) 「adjacent to」指位置相鄰，無法描述兩者在判斷上的關係。\n❌ (B) 「different from」僅表示不同，沒有不受左右的意思。\n❌ (D) 「responsible for」指對……負責，文中沒有討論責任歸屬。\n📚 出處：英語形容詞搭配「independent of」"
+   "exp": "✅ (C) 「independent of」指不受……左右。下句說作道德判斷時無須參照個人的角色與身分，呼應判斷可獨立於個人目標與情感依附。\n❌ (A) 「adjacent to」指位置相鄰，無法描述兩者在判斷上的關係。\n❌ (B) 「different from」僅表示不同，沒有不受左右的意思。\n❌ (D) 「responsible for」指對……負責，文中沒有討論責任歸屬。\n📚 出處：英語形容詞搭配「independent of」",
+   "psg": "Against utilitarian and empiricist philosophers, Immanuel Kant argued that we must think of ourselves as more than a bundle of preferences and desires. To be free is to be autonomous, and to be autonomous is to be 31 by a law I give myself. John Rawls adapted Kant’s conception of the autonomous self and drew upon it in theory of justice. Like Kant, Rawls observed that the choices we make often show morally arbitrary contingencies. Someone’s choices to work in a sweatshop, for example, might 32 dire economic necessity, not free choice in any meaningful sense. So if we want society to be a voluntary arrangement, we can’t base it on actual 33 ; we should ask instead what principles of justice we would agree to if we 34 our particular interests and advantages, and choose behind a veil of ignorance. Kant’s idea of an autonomous will and Rawls’s idea of a hypothetical agreement behind a veil of ignorance have this in common: both conceive the moral agent as 35 his or her particular aims and attachments. When we wish the moral law or choose the principles of justice, we do so without reference to the roles and identities that situate us in the world and make us the particular people we are."
   },
   {
    "n": 36,

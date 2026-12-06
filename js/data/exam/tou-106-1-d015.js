@@ -990,7 +990,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
     "ada manisannya",
     "kurang manis",
     "terlalu manis",
-    "tidak begitu manis（請閱讀以下短文，並根據內容之理解回答 71―75 題）Edukasi Jendela AlamBila Anda sedang libur, cobalah datang ke arena bernama Jendela Alam yang berada di Lembang,Bandung. Jendela Alam adalah arena belajar, tempat outbound dan rekreasi untuk anak-anak dan dewasadengan sentuhan alam yang indah dan udara yang sejuk, cocok pula sebagai tempat wisata keluarga untukmengenal alam.Selain tempat hiburan, Jendela Alam juga sebagai sarana edukasi. Dengan atmosfir keindahan alam danudara yang sejuk, anak-anak bisa terlibat dalam ragam kegiatan pertanian seperti bercocok tanam,pembibitan, perkebunan, dan peternakan. Selain itu, anak-anak juga bisa menunggang kuda poni, memberimakan kelinci, ayam, dan bebek."
+    "tidak begitu manis（請閱讀以下短文，並根據內容之理解回答 71―75 題）"
    ],
    "a": 2,
    "exp": "✅ (C) ke-an 形式用在形容詞上表示「過度」，manis（甜）→ kemanisan 即「太甜」，如 kepanasan（太熱）、kebesaran（太大）。\n❌ (A) 「有蜜餞」是 ada manisannya，manisan 與 kemanisan 是不同的詞。\n❌ (B) 「不夠甜」是 kurang manis，語意相反。\n❌ (D) 「不太甜」是 tidak begitu manis，同樣與「過度」相反。\n📚 出處：印尼語 ke-an 表過度（kemanisan／kebesaran）"
@@ -1007,7 +1007,8 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
     "Jakarta Barat"
    ],
    "a": 1,
-   "exp": "✅ (B) 文章第一句即說 Jendela Alam「berada di Lembang, Bandung」，位於萬隆的楞邦（Lembang）。\n❌ (A) Bekasi 在西爪哇靠近雅加達，文中未提及。\n❌ (C) Medan 在蘇門答臘北部，與文意不符。\n❌ (D) Jakarta Barat（西雅加達）同樣不是文中地點。\n📚 出處：短文〈Edukasi Jendela Alam〉第一段"
+   "exp": "✅ (B) 文章第一句即說 Jendela Alam「berada di Lembang, Bandung」，位於萬隆的楞邦（Lembang）。\n❌ (A) Bekasi 在西爪哇靠近雅加達，文中未提及。\n❌ (C) Medan 在蘇門答臘北部，與文意不符。\n❌ (D) Jakarta Barat（西雅加達）同樣不是文中地點。\n📚 出處：短文〈Edukasi Jendela Alam〉第一段",
+   "psg": "Edukasi Jendela Alam Bila Anda sedang libur, cobalah datang ke arena bernama Jendela Alam yang berada di Lembang, Bandung. Jendela Alam adalah arena belajar, tempat outbound dan rekreasi untuk anak-anak dan dewasa dengan sentuhan alam yang indah dan udara yang sejuk, cocok pula sebagai tempat wisata keluarga untuk mengenal alam. Selain tempat hiburan, Jendela Alam juga sebagai sarana edukasi. Dengan atmosfir keindahan alam dan udara yang sejuk, anak-anak bisa terlibat dalam ragam kegiatan pertanian seperti bercocok tanam, pembibitan, perkebunan, dan peternakan. Selain itu, anak-anak juga bisa menunggang kuda poni, memberi makan kelinci, ayam, dan bebek."
   },
   {
    "n": 72,
@@ -1021,7 +1022,8 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
     "persaingan"
    ],
    "a": 0,
-   "exp": "✅ (A) edukasi 是外來語，等同印尼語 pendidikan（教育）。文中說 Jendela Alam「juga sebagai sarana edukasi（也是教育設施）」，正是教育之意。\n❌ (B) permainan 是「遊戲」，文中的遊憩用 hiburan／rekreasi 表示。\n❌ (C) pertanian 是「農業」，只是教育內容之一，不是 edukasi 的字義。\n❌ (D) persaingan 是「競爭」，文中完全沒有這層意思。\n📚 出處：短文〈Edukasi Jendela Alam〉第二段；外來語 edukasi＝pendidikan"
+   "exp": "✅ (A) edukasi 是外來語，等同印尼語 pendidikan（教育）。文中說 Jendela Alam「juga sebagai sarana edukasi（也是教育設施）」，正是教育之意。\n❌ (B) permainan 是「遊戲」，文中的遊憩用 hiburan／rekreasi 表示。\n❌ (C) pertanian 是「農業」，只是教育內容之一，不是 edukasi 的字義。\n❌ (D) persaingan 是「競爭」，文中完全沒有這層意思。\n📚 出處：短文〈Edukasi Jendela Alam〉第二段；外來語 edukasi＝pendidikan",
+   "psg": "Edukasi Jendela Alam Bila Anda sedang libur, cobalah datang ke arena bernama Jendela Alam yang berada di Lembang, Bandung. Jendela Alam adalah arena belajar, tempat outbound dan rekreasi untuk anak-anak dan dewasa dengan sentuhan alam yang indah dan udara yang sejuk, cocok pula sebagai tempat wisata keluarga untuk mengenal alam. Selain tempat hiburan, Jendela Alam juga sebagai sarana edukasi. Dengan atmosfir keindahan alam dan udara yang sejuk, anak-anak bisa terlibat dalam ragam kegiatan pertanian seperti bercocok tanam, pembibitan, perkebunan, dan peternakan. Selain itu, anak-anak juga bisa menunggang kuda poni, memberi makan kelinci, ayam, dan bebek."
   },
   {
    "n": 73,
@@ -1035,7 +1037,8 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
     "Di arena Jendela Alam, anak-anak bisa menunggang kuda poni"
    ],
    "a": 2,
-   "exp": "✅ (C) 本題問「不符合」文意者。文章強調的是自然風光、農牧體驗等貼近大自然的活動，完全沒有提到現代化或電子化的娛樂設施，故 C 與文意不符。\n❌ (A) 文中明說「sentuhan alam yang indah dan udara yang sejuk」，空氣涼爽、風景優美，符合文意。\n❌ (B) 文中列出 bercocok tanam、pembibitan、perkebunan、peternakan 等農業活動，符合文意。\n❌ (D) 文末提到孩子可以 menunggang kuda poni（騎小馬），符合文意。\n📚 出處：短文〈Edukasi Jendela Alam〉第二段"
+   "exp": "✅ (C) 本題問「不符合」文意者。文章強調的是自然風光、農牧體驗等貼近大自然的活動，完全沒有提到現代化或電子化的娛樂設施，故 C 與文意不符。\n❌ (A) 文中明說「sentuhan alam yang indah dan udara yang sejuk」，空氣涼爽、風景優美，符合文意。\n❌ (B) 文中列出 bercocok tanam、pembibitan、perkebunan、peternakan 等農業活動，符合文意。\n❌ (D) 文末提到孩子可以 menunggang kuda poni（騎小馬），符合文意。\n📚 出處：短文〈Edukasi Jendela Alam〉第二段",
+   "psg": "Edukasi Jendela Alam Bila Anda sedang libur, cobalah datang ke arena bernama Jendela Alam yang berada di Lembang, Bandung. Jendela Alam adalah arena belajar, tempat outbound dan rekreasi untuk anak-anak dan dewasa dengan sentuhan alam yang indah dan udara yang sejuk, cocok pula sebagai tempat wisata keluarga untuk mengenal alam. Selain tempat hiburan, Jendela Alam juga sebagai sarana edukasi. Dengan atmosfir keindahan alam dan udara yang sejuk, anak-anak bisa terlibat dalam ragam kegiatan pertanian seperti bercocok tanam, pembibitan, perkebunan, dan peternakan. Selain itu, anak-anak juga bisa menunggang kuda poni, memberi makan kelinci, ayam, dan bebek."
   },
   {
    "n": 74,
@@ -1049,7 +1052,8 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
     "pertanian"
    ],
    "a": 3,
-   "exp": "✅ (D) 文中原句為「ragam kegiatan pertanian seperti bercocok tanam, pembibitan, perkebunan, dan peternakan」，明確歸類為農業（pertanian）活動。\n❌ (A) keuangan 是「金融、財務」，與耕作育苗無關。\n❌ (B) kemanusiaan 是「人道（事務）」，不是這類生產活動。\n❌ (C) pengobatan 是「醫療」，文中未提及。\n📚 出處：短文〈Edukasi Jendela Alam〉第二段"
+   "exp": "✅ (D) 文中原句為「ragam kegiatan pertanian seperti bercocok tanam, pembibitan, perkebunan, dan peternakan」，明確歸類為農業（pertanian）活動。\n❌ (A) keuangan 是「金融、財務」，與耕作育苗無關。\n❌ (B) kemanusiaan 是「人道（事務）」，不是這類生產活動。\n❌ (C) pengobatan 是「醫療」，文中未提及。\n📚 出處：短文〈Edukasi Jendela Alam〉第二段",
+   "psg": "Edukasi Jendela Alam Bila Anda sedang libur, cobalah datang ke arena bernama Jendela Alam yang berada di Lembang, Bandung. Jendela Alam adalah arena belajar, tempat outbound dan rekreasi untuk anak-anak dan dewasa dengan sentuhan alam yang indah dan udara yang sejuk, cocok pula sebagai tempat wisata keluarga untuk mengenal alam. Selain tempat hiburan, Jendela Alam juga sebagai sarana edukasi. Dengan atmosfir keindahan alam dan udara yang sejuk, anak-anak bisa terlibat dalam ragam kegiatan pertanian seperti bercocok tanam, pembibitan, perkebunan, dan peternakan. Selain itu, anak-anak juga bisa menunggang kuda poni, memberi makan kelinci, ayam, dan bebek."
   },
   {
    "n": 75,
@@ -1060,10 +1064,11 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
     "bebek",
     "kelinci",
     "kuda poni",
-    "buaya（請閱讀以下短文，並根據內容之理解回答 76―80 題）Wisata Budaya dan Boga ke Jalan Dihua di TaipeiJalan Dihua bukan sembarang jalan, walaupun kecil dan sempit, di kedua sisi penuh dengan pertokoanyang menjual barang-barang dari makanan hasil laut yang mahal seperti sirip ikan dan sarang burung,jamur kuping dan jamur shitake impor maupun lokal sampai obat-obatan tradisional Tiongkok juga tersediadi sana, bahkan menjadi pusat grosir semua barang kebutuhan hampir seluruh pedagang di Taiwan. Selainitu, andapun bisa membeli bahan-bahan Teh Susu Mutiara di sana. Selesai membeli barang-barang tadi,anda bisa menikmati makanan khas Taiwan yang banyak dijual di depot-depot yang terletak di depan pasargrosir kain yang juga berlokasi di jalan Dihua. Dan tempat ini sudah dijadikan pusat budaya yangdilestarikan pemda karena bangunan-bangunannya kuno dan sangat bersejarah."
+    "buaya（請閱讀以下短文，並根據內容之理解回答 76―80 題）"
    ],
    "a": 3,
-   "exp": "✅ (D) 文中列舉的動物是 kuda poni（小馬）、kelinci（兔子）、ayam（雞）、bebek（鴨），並未出現 buaya（鱷魚），故選 D。\n❌ (A) bebek（鴨）文中明白寫到孩子可以餵食。\n❌ (B) kelinci（兔子）也在可餵食的動物之列。\n❌ (C) kuda poni（小馬）可供騎乘，文中有提到。\n📚 出處：短文〈Edukasi Jendela Alam〉第二段末句"
+   "exp": "✅ (D) 文中列舉的動物是 kuda poni（小馬）、kelinci（兔子）、ayam（雞）、bebek（鴨），並未出現 buaya（鱷魚），故選 D。\n❌ (A) bebek（鴨）文中明白寫到孩子可以餵食。\n❌ (B) kelinci（兔子）也在可餵食的動物之列。\n❌ (C) kuda poni（小馬）可供騎乘，文中有提到。\n📚 出處：短文〈Edukasi Jendela Alam〉第二段末句",
+   "psg": "Edukasi Jendela Alam Bila Anda sedang libur, cobalah datang ke arena bernama Jendela Alam yang berada di Lembang, Bandung. Jendela Alam adalah arena belajar, tempat outbound dan rekreasi untuk anak-anak dan dewasa dengan sentuhan alam yang indah dan udara yang sejuk, cocok pula sebagai tempat wisata keluarga untuk mengenal alam. Selain tempat hiburan, Jendela Alam juga sebagai sarana edukasi. Dengan atmosfir keindahan alam dan udara yang sejuk, anak-anak bisa terlibat dalam ragam kegiatan pertanian seperti bercocok tanam, pembibitan, perkebunan, dan peternakan. Selain itu, anak-anak juga bisa menunggang kuda poni, memberi makan kelinci, ayam, dan bebek."
   },
   {
    "n": 76,
@@ -1077,7 +1082,8 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
     "Karena masyarakat setempat masih berpandangan kuno."
    ],
    "a": 1,
-   "exp": "✅ (B) 文末說此地已被地方政府列為保存的文化中心，原因是「bangunan-bangunannya kuno dan sangat bersejarah」——建築古老且極具歷史價值。\n❌ (A) 遊客多是結果不是被保存的理由，文中也未以此為由。\n❌ (C) 文中完全沒有提到捷運站。\n❌ (D) 說當地居民思想守舊，文中並無此意，且與文化保存無關。\n📚 出處：短文〈Wisata Budaya dan Boga ke Jalan Dihua〉末句"
+   "exp": "✅ (B) 文末說此地已被地方政府列為保存的文化中心，原因是「bangunan-bangunannya kuno dan sangat bersejarah」——建築古老且極具歷史價值。\n❌ (A) 遊客多是結果不是被保存的理由，文中也未以此為由。\n❌ (C) 文中完全沒有提到捷運站。\n❌ (D) 說當地居民思想守舊，文中並無此意，且與文化保存無關。\n📚 出處：短文〈Wisata Budaya dan Boga ke Jalan Dihua〉末句",
+   "psg": "Wisata Budaya dan Boga ke Jalan Dihua di Taipei Jalan Dihua bukan sembarang jalan, walaupun kecil dan sempit, di kedua sisi penuh dengan pertokoan yang menjual barang-barang dari makanan hasil laut yang mahal seperti sirip ikan dan sarang burung, jamur kuping dan jamur shitake impor maupun lokal sampai obat-obatan tradisional Tiongkok juga tersedia di sana, bahkan menjadi pusat grosir semua barang kebutuhan hampir seluruh pedagang di Taiwan. Selain itu, andapun bisa membeli bahan-bahan Teh Susu Mutiara di sana. Selesai membeli barang-barang tadi, anda bisa menikmati makanan khas Taiwan yang banyak dijual di depot-depot yang terletak di depan pasar grosir kain yang juga berlokasi di jalan Dihua. Dan tempat ini sudah dijadikan pusat budaya yang dilestarikan pemda karena bangunan-bangunannya kuno dan sangat bersejarah."
   },
   {
    "n": 77,
@@ -1091,7 +1097,8 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
     "bahan untuk membuat teh susu mutiara"
    ],
    "a": 3,
-   "exp": "✅ (D) 文中在列舉乾貨、中藥後接著說「andapun bisa membeli bahan-bahan Teh Susu Mutiara di sana」，即還能買到珍珠奶茶的原料。\n❌ (A) 文中沒有提到違禁的古文物。\n❌ (B) 迪化街不是外幣兌換的場所，文中未提。\n❌ (C) 販售瀕危野生動物既違法，文中也完全沒有這樣的敘述。\n📚 出處：短文〈Wisata Budaya dan Boga ke Jalan Dihua〉第一段"
+   "exp": "✅ (D) 文中在列舉乾貨、中藥後接著說「andapun bisa membeli bahan-bahan Teh Susu Mutiara di sana」，即還能買到珍珠奶茶的原料。\n❌ (A) 文中沒有提到違禁的古文物。\n❌ (B) 迪化街不是外幣兌換的場所，文中未提。\n❌ (C) 販售瀕危野生動物既違法，文中也完全沒有這樣的敘述。\n📚 出處：短文〈Wisata Budaya dan Boga ke Jalan Dihua〉第一段",
+   "psg": "Wisata Budaya dan Boga ke Jalan Dihua di Taipei Jalan Dihua bukan sembarang jalan, walaupun kecil dan sempit, di kedua sisi penuh dengan pertokoan yang menjual barang-barang dari makanan hasil laut yang mahal seperti sirip ikan dan sarang burung, jamur kuping dan jamur shitake impor maupun lokal sampai obat-obatan tradisional Tiongkok juga tersedia di sana, bahkan menjadi pusat grosir semua barang kebutuhan hampir seluruh pedagang di Taiwan. Selain itu, andapun bisa membeli bahan-bahan Teh Susu Mutiara di sana. Selesai membeli barang-barang tadi, anda bisa menikmati makanan khas Taiwan yang banyak dijual di depot-depot yang terletak di depan pasar grosir kain yang juga berlokasi di jalan Dihua. Dan tempat ini sudah dijadikan pusat budaya yang dilestarikan pemda karena bangunan-bangunannya kuno dan sangat bersejarah."
   },
   {
    "n": 78,
@@ -1105,7 +1112,8 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
     "jalan Dihua menjadi tempat tinggal sementara para pedagang dari seluruh Taiwan"
    ],
    "a": 2,
-   "exp": "✅ (C) 「menjadi pusat grosir semua barang kebutuhan hampir seluruh pedagang di Taiwan」意為迪化街的商家是批發中心，供應全台幾乎所有商家所需的貨品。\n❌ (A) 主客顛倒，做批發的是迪化街的店家，不是全台商販。\n❌ (B) 與原意相反，正因為商販都來此批貨才稱為批發中心。\n❌ (D) 文中談的是批貨，不是商販暫時居住的地方。\n📚 出處：短文〈Wisata Budaya dan Boga ke Jalan Dihua〉第一段；grosir＝批發"
+   "exp": "✅ (C) 「menjadi pusat grosir semua barang kebutuhan hampir seluruh pedagang di Taiwan」意為迪化街的商家是批發中心，供應全台幾乎所有商家所需的貨品。\n❌ (A) 主客顛倒，做批發的是迪化街的店家，不是全台商販。\n❌ (B) 與原意相反，正因為商販都來此批貨才稱為批發中心。\n❌ (D) 文中談的是批貨，不是商販暫時居住的地方。\n📚 出處：短文〈Wisata Budaya dan Boga ke Jalan Dihua〉第一段；grosir＝批發",
+   "psg": "Wisata Budaya dan Boga ke Jalan Dihua di Taipei Jalan Dihua bukan sembarang jalan, walaupun kecil dan sempit, di kedua sisi penuh dengan pertokoan yang menjual barang-barang dari makanan hasil laut yang mahal seperti sirip ikan dan sarang burung, jamur kuping dan jamur shitake impor maupun lokal sampai obat-obatan tradisional Tiongkok juga tersedia di sana, bahkan menjadi pusat grosir semua barang kebutuhan hampir seluruh pedagang di Taiwan. Selain itu, andapun bisa membeli bahan-bahan Teh Susu Mutiara di sana. Selesai membeli barang-barang tadi, anda bisa menikmati makanan khas Taiwan yang banyak dijual di depot-depot yang terletak di depan pasar grosir kain yang juga berlokasi di jalan Dihua. Dan tempat ini sudah dijadikan pusat budaya yang dilestarikan pemda karena bangunan-bangunannya kuno dan sangat bersejarah."
   },
   {
    "n": 79,
@@ -1119,7 +1127,8 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
     "bisa menikmati makanan khas Taiwan yang banyak dijual di depot-depot"
    ],
    "a": 3,
-   "exp": "✅ (D) wisata boga 即「美食之旅」。文中說買完東西後可以在布市前的小吃攤（depot-depot）享用台灣特色美食，這正是能進行美食之旅的原因。\n❌ (A) 與文意相反，文中明說有很多賣吃的攤子。\n❌ (B) 文中沒有任何禁止販售的敘述。\n❌ (C) 迪化街被列為文化保存區，不是國家公園（taman nasional）。\n📚 出處：短文〈Wisata Budaya dan Boga ke Jalan Dihua〉第一段"
+   "exp": "✅ (D) wisata boga 即「美食之旅」。文中說買完東西後可以在布市前的小吃攤（depot-depot）享用台灣特色美食，這正是能進行美食之旅的原因。\n❌ (A) 與文意相反，文中明說有很多賣吃的攤子。\n❌ (B) 文中沒有任何禁止販售的敘述。\n❌ (C) 迪化街被列為文化保存區，不是國家公園（taman nasional）。\n📚 出處：短文〈Wisata Budaya dan Boga ke Jalan Dihua〉第一段",
+   "psg": "Wisata Budaya dan Boga ke Jalan Dihua di Taipei Jalan Dihua bukan sembarang jalan, walaupun kecil dan sempit, di kedua sisi penuh dengan pertokoan yang menjual barang-barang dari makanan hasil laut yang mahal seperti sirip ikan dan sarang burung, jamur kuping dan jamur shitake impor maupun lokal sampai obat-obatan tradisional Tiongkok juga tersedia di sana, bahkan menjadi pusat grosir semua barang kebutuhan hampir seluruh pedagang di Taiwan. Selain itu, andapun bisa membeli bahan-bahan Teh Susu Mutiara di sana. Selesai membeli barang-barang tadi, anda bisa menikmati makanan khas Taiwan yang banyak dijual di depot-depot yang terletak di depan pasar grosir kain yang juga berlokasi di jalan Dihua. Dan tempat ini sudah dijadikan pusat budaya yang dilestarikan pemda karena bangunan-bangunannya kuno dan sangat bersejarah."
   },
   {
    "n": 80,
@@ -1133,7 +1142,8 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
     "berdekatan dengan tempat tinggalnya"
    ],
    "a": 1,
-   "exp": "✅ (B) 文中提到迪化街有 pasar grosir kain（布料批發市場），服裝設計科系的學生正是為了買作業所需的布料而來採購。\n❌ (A) 學生是去買材料，不是去開珍奶店。\n❌ (C) 文中沒有說學生住在迪化街。\n❌ (D) 「住得近」文中並未提及，也不是採購布料的原因。\n📚 出處：短文〈Wisata Budaya dan Boga ke Jalan Dihua〉第一段（pasar grosir kain）"
+   "exp": "✅ (B) 文中提到迪化街有 pasar grosir kain（布料批發市場），服裝設計科系的學生正是為了買作業所需的布料而來採購。\n❌ (A) 學生是去買材料，不是去開珍奶店。\n❌ (C) 文中沒有說學生住在迪化街。\n❌ (D) 「住得近」文中並未提及，也不是採購布料的原因。\n📚 出處：短文〈Wisata Budaya dan Boga ke Jalan Dihua〉第一段（pasar grosir kain）",
+   "psg": "Wisata Budaya dan Boga ke Jalan Dihua di Taipei Jalan Dihua bukan sembarang jalan, walaupun kecil dan sempit, di kedua sisi penuh dengan pertokoan yang menjual barang-barang dari makanan hasil laut yang mahal seperti sirip ikan dan sarang burung, jamur kuping dan jamur shitake impor maupun lokal sampai obat-obatan tradisional Tiongkok juga tersedia di sana, bahkan menjadi pusat grosir semua barang kebutuhan hampir seluruh pedagang di Taiwan. Selain itu, andapun bisa membeli bahan-bahan Teh Susu Mutiara di sana. Selesai membeli barang-barang tadi, anda bisa menikmati makanan khas Taiwan yang banyak dijual di depot-depot yang terletak di depan pasar grosir kain yang juga berlokasi di jalan Dihua. Dan tempat ini sudah dijadikan pusat budaya yang dilestarikan pemda karena bangunan-bangunannya kuno dan sangat bersejarah."
   }
  ]
 };

@@ -579,16 +579,14 @@ window.APP_EXAM_PAPERS['jud-115-1-juda002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "A. for the sake of working ＿＿＿ B. without much effortC. on account of the setback ＿＿＿ D. in spite of the convenience",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "for the sake of working",
+    "without much effort",
+    "on account of the setback",
+    "in spite of the convenience"
    ],
    "psg": "In the modern era, traveling has become significantly more accessible, primarily due to technological advancements and expansive transport networks. Nowadays, travelers can arrange accommodations, reserve flights, and navigate foreign cities via digital platforms 41 . No longer are they required to 42 to a more conventional means of seeking help from local travel agencies and tour operators, which is more time consuming and costly. Nonetheless, the proliferation of budget airlines and mass tourism brought about by modern tourism has engendered surprising 43 , notably environmental degradation and cultural assimilation. 44 , it is obligatory for travelers to adopt responsible practices, such as minimizing waste and respecting local customs. 45 conscious efforts, tourists can uphold sustainable tourism and preserve the integrity of destinations for future generations.",
-   "needfig": true,
-   "fig": "img/q/115120_101_0312_41.webp",
    "a": 1,
    "exp": "✅ (B) 「without much effort」意思是不費太多力氣。前文說科技讓旅行更容易，旅客可以透過數位平台「輕鬆地」安排住宿、訂機票、在外國城市導航，語意連貫。\n❌ (A) 「for the sake of working」意思是為了工作，文意講的是旅遊的便利，與工作無關。\n❌ (C) 「on account of the setback」意思是因為挫折，與科技帶來便利的正面敘述矛盾。\n❌ (D) 「in spite of the convenience」意思是儘管很方便，讓步語氣與前後文不合。\n📚 出處：英文克漏字：上下文語意連貫（副詞片語）"
   },

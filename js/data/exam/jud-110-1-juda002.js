@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['jud-110-1-juda002'] = {
     "tingling",
     "tempering",
     "twittering",
-    "twinkling請依下文回答第 41 題至第 45 題With the advent of freezers, we’re able to preserve our food longer than before. But is there a difference"
+    "twinkling"
    ],
    "a": 0,
    "exp": "✅ (A) 「tingling」是「刺痛、發麻的」，形容從髮根一路傳到全身皮膚的麻刺感，與後面「起雞皮疙瘩、發冷」一致。\n❌ (B) 「tempering」是「調和、（金屬）回火」，不能形容身體感覺。\n❌ (C) 「twittering」是「（鳥）吱喳叫」，形容聲音，不合語意。\n❌ (D) 「twinkling」是「閃爍的」，形容光線，不能形容皮膚感覺。\n📚 出處：英文字彙「tingling sensation」（感官形容詞）"
@@ -579,76 +579,71 @@ window.APP_EXAM_PAPERS['jud-110-1-juda002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "instead of",
+    "in terms of",
+    "in place of",
+    "in spite of"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/110130_101_0315_41.webp"
+   "psg": "With the advent of freezers, we’re able to preserve our food longer than before. But is there a difference between fresh and frozen produce 41 nutrition? Well, it highly depends on the circumstances. Most food you take off the shelf in a grocery store 42 under-ripe to avoid damage during travel time. This means it hasn’t yet reached its peak nutrition. Furthermore, the minute it is picked, its nutritional content begins to 43 . When it finally appears on your dinner table days later, the food may lose up to 50 percent of its nutritional value. Frozen foods, 44 , are picked when they’re ripe and frozen immediately. 45 the quick freeze process may affect some of the vitamin content, it essentially locks most of the nutrients in place. Compared with the fresh produce that has been sitting around for days, there’s no doubt that frozen foods contain more nutrition."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "was harvesting",
+    "has harvested",
+    "had harvested",
+    "has been harvested"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/110130_101_0315_42.webp"
+   "psg": "With the advent of freezers, we’re able to preserve our food longer than before. But is there a difference between fresh and frozen produce 41 nutrition? Well, it highly depends on the circumstances. Most food you take off the shelf in a grocery store 42 under-ripe to avoid damage during travel time. This means it hasn’t yet reached its peak nutrition. Furthermore, the minute it is picked, its nutritional content begins to 43 . When it finally appears on your dinner table days later, the food may lose up to 50 percent of its nutritional value. Frozen foods, 44 , are picked when they’re ripe and frozen immediately. 45 the quick freeze process may affect some of the vitamin content, it essentially locks most of the nutrients in place. Compared with the fresh produce that has been sitting around for days, there’s no doubt that frozen foods contain more nutrition."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "descend",
+    "deflate",
+    "deprive",
+    "deteriorate"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/110130_101_0315_43.webp"
+   "psg": "With the advent of freezers, we’re able to preserve our food longer than before. But is there a difference between fresh and frozen produce 41 nutrition? Well, it highly depends on the circumstances. Most food you take off the shelf in a grocery store 42 under-ripe to avoid damage during travel time. This means it hasn’t yet reached its peak nutrition. Furthermore, the minute it is picked, its nutritional content begins to 43 . When it finally appears on your dinner table days later, the food may lose up to 50 percent of its nutritional value. Frozen foods, 44 , are picked when they’re ripe and frozen immediately. 45 the quick freeze process may affect some of the vitamin content, it essentially locks most of the nutrients in place. Compared with the fresh produce that has been sitting around for days, there’s no doubt that frozen foods contain more nutrition."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "in the meantime",
+    "in some respects",
+    "on the other hand",
+    "for the time being"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/110130_101_0315_44.webp"
+   "psg": "With the advent of freezers, we’re able to preserve our food longer than before. But is there a difference between fresh and frozen produce 41 nutrition? Well, it highly depends on the circumstances. Most food you take off the shelf in a grocery store 42 under-ripe to avoid damage during travel time. This means it hasn’t yet reached its peak nutrition. Furthermore, the minute it is picked, its nutritional content begins to 43 . When it finally appears on your dinner table days later, the food may lose up to 50 percent of its nutritional value. Frozen foods, 44 , are picked when they’re ripe and frozen immediately. 45 the quick freeze process may affect some of the vitamin content, it essentially locks most of the nutrients in place. Compared with the fresh produce that has been sitting around for days, there’s no doubt that frozen foods contain more nutrition."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Although",
+    "Despite",
+    "However",
+    "Nonetheless"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/110130_101_0315_45.webp"
+   "psg": "With the advent of freezers, we’re able to preserve our food longer than before. But is there a difference between fresh and frozen produce 41 nutrition? Well, it highly depends on the circumstances. Most food you take off the shelf in a grocery store 42 under-ripe to avoid damage during travel time. This means it hasn’t yet reached its peak nutrition. Furthermore, the minute it is picked, its nutritional content begins to 43 . When it finally appears on your dinner table days later, the food may lose up to 50 percent of its nutritional value. Frozen foods, 44 , are picked when they’re ripe and frozen immediately. 45 the quick freeze process may affect some of the vitamin content, it essentially locks most of the nutrients in place. Compared with the fresh produce that has been sitting around for days, there’s no doubt that frozen foods contain more nutrition."
   },
   {
    "n": 46,

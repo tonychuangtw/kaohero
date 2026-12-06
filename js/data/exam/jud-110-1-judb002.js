@@ -585,7 +585,7 @@ window.APP_EXAM_PAPERS['jud-110-1-judb002'] = {
     "exasperate",
     "demonstrate",
     "exaggerate",
-    "evaluate請依下文回答第 42 題至第 45 題："
+    "evaluate"
    ],
    "a": 2,
    "exp": "✅ (C) 「exaggerate」誇大。後句說他感冒就說自己快死了，正是「誇大」事情的程度。\n❌ (A) 「exasperate」激怒，與後句例子不符。\n❌ (B) 「demonstrate」示範、證明，不能說明「感冒說成快死」。\n❌ (D) 「evaluate」評估，後句例子是誇大而非評估。\n📚 出處：英文字彙（形近字辨析 exaggerate／exasperate）"
@@ -594,64 +594,60 @@ window.APP_EXAM_PAPERS['jud-110-1-judb002'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "for cooking",
+    "into cooking",
+    "to cook",
+    "to cooking"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/110130_201_0206_42.webp"
+   "psg": "In Texas, people take chili seriously. So seriously that from May to November, hundreds of Texans devote their weekends 42 giant pots of it in chili cookoffs. These contests are carefully organized in cities and towns throughout the state, each one 43 that it sponsors the best one around. 44 other states have their own version of the cookoff, Texas sets the standards. The Chili Appreciation Society International in Dallas has established rules and regulations as well as a point system for determining the winners. There is even a newspaper, the Goat Gap Gazette in Houston, that is 45 for chili heads, the name given to those who are passionate about chili making. It publishes a complete list of competitions in the United States and provides useful hints and bits of gossip for its subscribers."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "boasted",
+    "boasts",
+    "boasting",
+    "will boast"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/110130_201_0206_43.webp",
-   "exp": "✅ (C) 「boasting」。前句已有完整主要子句，「each one ___ that…」是獨立分詞構句，表示「每個城鎮都誇稱自己主辦的比賽最好」，需用現在分詞 boasting。\n❌ (A) 「boasted」為過去式動詞，逗號後無連接詞不能再接一個限定動詞，且時態與全文現在式不合。\n❌ (B) 「boasts」為限定動詞，兩個子句間缺連接詞，造成連寫句。\n❌ (D) 「will boast」同樣是限定動詞，文法不通。\n📚 出處：英文文法「獨立分詞構句（名詞＋V-ing）」"
+   "exp": "✅ (C) 「boasting」。前句已有完整主要子句，「each one ___ that…」是獨立分詞構句，表示「每個城鎮都誇稱自己主辦的比賽最好」，需用現在分詞 boasting。\n❌ (A) 「boasted」為過去式動詞，逗號後無連接詞不能再接一個限定動詞，且時態與全文現在式不合。\n❌ (B) 「boasts」為限定動詞，兩個子句間缺連接詞，造成連寫句。\n❌ (D) 「will boast」同樣是限定動詞，文法不通。\n📚 出處：英文文法「獨立分詞構句（名詞＋V-ing）」",
+   "psg": "In Texas, people take chili seriously. So seriously that from May to November, hundreds of Texans devote their weekends 42 giant pots of it in chili cookoffs. These contests are carefully organized in cities and towns throughout the state, each one 43 that it sponsors the best one around. 44 other states have their own version of the cookoff, Texas sets the standards. The Chili Appreciation Society International in Dallas has established rules and regulations as well as a point system for determining the winners. There is even a newspaper, the Goat Gap Gazette in Houston, that is 45 for chili heads, the name given to those who are passionate about chili making. It publishes a complete list of competitions in the United States and provides useful hints and bits of gossip for its subscribers."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Whatever",
+    "Before",
+    "After",
+    "Even though"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/110130_201_0206_44.webp",
-   "exp": "✅ (D) 「Even though」儘管。前後語意轉折：「儘管其他州也有自己的辣椒烹飪賽，德州才是訂定標準的地方」。\n❌ (A) 「Whatever」無論什麼，後面子句不能是完整的 other states have…，文法與語意都不合。\n❌ (B) 「Before」在…之前，時間關係與文意無關。\n❌ (C) 「After」在…之後，同樣無法表達讓步轉折。\n📚 出處：英文文法「讓步副詞子句（even though）」"
+   "exp": "✅ (D) 「Even though」儘管。前後語意轉折：「儘管其他州也有自己的辣椒烹飪賽，德州才是訂定標準的地方」。\n❌ (A) 「Whatever」無論什麼，後面子句不能是完整的 other states have…，文法與語意都不合。\n❌ (B) 「Before」在…之前，時間關係與文意無關。\n❌ (C) 「After」在…之後，同樣無法表達讓步轉折。\n📚 出處：英文文法「讓步副詞子句（even though）」",
+   "psg": "In Texas, people take chili seriously. So seriously that from May to November, hundreds of Texans devote their weekends 42 giant pots of it in chili cookoffs. These contests are carefully organized in cities and towns throughout the state, each one 43 that it sponsors the best one around. 44 other states have their own version of the cookoff, Texas sets the standards. The Chili Appreciation Society International in Dallas has established rules and regulations as well as a point system for determining the winners. There is even a newspaper, the Goat Gap Gazette in Houston, that is 45 for chili heads, the name given to those who are passionate about chili making. It publishes a complete list of competitions in the United States and provides useful hints and bits of gossip for its subscribers."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "inclusively",
+    "exclusively",
+    "externally",
+    "internally"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/110130_201_0206_45.webp",
-   "exp": "✅ (B) 「exclusively」專門地、僅僅。這份報紙「專門」為熱衷做辣椒料理的 chili heads 發行，後句刊登比賽清單與小道消息也呼應此義。\n❌ (A) 「inclusively」包含地，與 for chili heads 搭配不通。\n❌ (C) 「externally」外部地，語意不符。\n❌ (D) 「internally」內部地，語意不符。\n📚 出處：英文字彙（副詞 exclusively 的用法）"
+   "exp": "✅ (B) 「exclusively」專門地、僅僅。這份報紙「專門」為熱衷做辣椒料理的 chili heads 發行，後句刊登比賽清單與小道消息也呼應此義。\n❌ (A) 「inclusively」包含地，與 for chili heads 搭配不通。\n❌ (C) 「externally」外部地，語意不符。\n❌ (D) 「internally」內部地，語意不符。\n📚 出處：英文字彙（副詞 exclusively 的用法）",
+   "psg": "In Texas, people take chili seriously. So seriously that from May to November, hundreds of Texans devote their weekends 42 giant pots of it in chili cookoffs. These contests are carefully organized in cities and towns throughout the state, each one 43 that it sponsors the best one around. 44 other states have their own version of the cookoff, Texas sets the standards. The Chili Appreciation Society International in Dallas has established rules and regulations as well as a point system for determining the winners. There is even a newspaper, the Goat Gap Gazette in Houston, that is 45 for chili heads, the name given to those who are passionate about chili making. It publishes a complete list of competitions in the United States and provides useful hints and bits of gossip for its subscribers."
   },
   {
    "n": 46,

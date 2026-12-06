@@ -566,7 +566,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raib002'] = {
     "convenient",
     "glorious",
     "laborious",
-    "mutual請依下文回答第 41 題至第 45 題：In a recent study, professional male dancers trained in either ballet or capoeira, a Brazilian martial art, were asked"
+    "mutual"
    ],
    "a": 2,
    "exp": "✅ (C) 「laborious」指費時費力。印刷術出現前，製作一本書十分費工，後面的「full of chances for error」又指出過程中容易出錯。\n❌ (A) 「convenient」指方便，與費工且容易出錯的過程不合。\n❌ (B) 「glorious」指光榮或輝煌，無法說明製書的難度。\n❌ (D) 「mutual」指雙方共有或相互的，題幹沒有描述雙方關係。\n📚 出處：英語形容工作難度的詞彙「laborious」"
@@ -575,80 +575,74 @@ window.APP_EXAM_PAPERS['rai-110-1-raib002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "related to",
+    "resulted in",
+    "made up of",
+    "thought of as"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/110070_141_0203_41.webp",
-   "exp": "✅ (A) 「two areas related to movement」是兩個與動作有關的腦區。「related to movement」放在名詞後，說明研究者關注哪些區域。\n❌ (B) 「resulted in」表示導致，題意沒有說這兩區造成了某個動作。\n❌ (C) 「made up of」表示由……組成，動作不是腦區的組成成分。\n❌ (D) 「thought of as」表示被視為，腦區本身不能被視為動作。\n📚 出處：英語過去分詞片語作後位修飾語「related to」"
+   "exp": "✅ (A) 「two areas related to movement」是兩個與動作有關的腦區。「related to movement」放在名詞後，說明研究者關注哪些區域。\n❌ (B) 「resulted in」表示導致，題意沒有說這兩區造成了某個動作。\n❌ (C) 「made up of」表示由……組成，動作不是腦區的組成成分。\n❌ (D) 「thought of as」表示被視為，腦區本身不能被視為動作。\n📚 出處：英語過去分詞片語作後位修飾語「related to」",
+   "psg": "In a recent study, professional male dancers trained in either ballet or capoeira, a Brazilian martial art, were asked to watch videos of both dance styles. Their brains were scanned during the process and two areas 41 movement were focused – the pre-motor cortex and the visual-motor integration cortex. Both of the areas showed more activity when a skilled dancer saw movements he had been trained to perform, compared with watching movements he hadn’ t been trained to perform. The study also scanned the brains of those who were not dancers. It was found that there was no difference in their brain activity whether they watched ballet or capoeira. 42 , their brains did not discriminate. The result shows that by lying still and simply watching others move, you can activate movement areas of the brain 43 you were moving yourself! These areas contain mirror neurons, which are believed to be vitally important to human behaviour – to interpret other people’s actions and intentions. They have probably been fundamental to our 44 , allowing us to imitate our parents and quickly transfer skills and culture to the next generation. Perhaps greater knowledge of this mirror system could help injured athletes and dancers. They can continue to train without moving a muscle – by simply watching someone else do the movements 45 their bodily injury recovers. There is also an appealing though completely untested idea that maybe disorders such as autism have something to do with disruption of these mirror neuron systems."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "What’s more",
+    "For instance",
+    "In other words",
+    "On the contrary"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/110070_141_0203_42.webp",
-   "exp": "✅ (C) 非舞者看兩種舞蹈時，腦部活動沒有差別。後句「their brains did not discriminate」重述這項結果，因此用「In other words」（換句話說）。\n❌ (A) 「What’s more」用來補充新資訊，此處沒有增加另一項發現。\n❌ (B) 「For instance」用來舉例，後句沒有提出具體例子。\n❌ (D) 「On the contrary」表示恰好相反，前後兩句意思一致。\n📚 出處：英語篇章轉承語「In other words」與同義重述"
+   "exp": "✅ (C) 非舞者看兩種舞蹈時，腦部活動沒有差別。後句「their brains did not discriminate」重述這項結果，因此用「In other words」（換句話說）。\n❌ (A) 「What’s more」用來補充新資訊，此處沒有增加另一項發現。\n❌ (B) 「For instance」用來舉例，後句沒有提出具體例子。\n❌ (D) 「On the contrary」表示恰好相反，前後兩句意思一致。\n📚 出處：英語篇章轉承語「In other words」與同義重述",
+   "psg": "In a recent study, professional male dancers trained in either ballet or capoeira, a Brazilian martial art, were asked to watch videos of both dance styles. Their brains were scanned during the process and two areas 41 movement were focused – the pre-motor cortex and the visual-motor integration cortex. Both of the areas showed more activity when a skilled dancer saw movements he had been trained to perform, compared with watching movements he hadn’ t been trained to perform. The study also scanned the brains of those who were not dancers. It was found that there was no difference in their brain activity whether they watched ballet or capoeira. 42 , their brains did not discriminate. The result shows that by lying still and simply watching others move, you can activate movement areas of the brain 43 you were moving yourself! These areas contain mirror neurons, which are believed to be vitally important to human behaviour – to interpret other people’s actions and intentions. They have probably been fundamental to our 44 , allowing us to imitate our parents and quickly transfer skills and culture to the next generation. Perhaps greater knowledge of this mirror system could help injured athletes and dancers. They can continue to train without moving a muscle – by simply watching someone else do the movements 45 their bodily injury recovers. There is also an appealing though completely untested idea that maybe disorders such as autism have something to do with disruption of these mirror neuron systems."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "as if",
+    "now that",
+    "given that",
+    "even though"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/110070_141_0203_43.webp",
-   "exp": "✅ (A) 觀察者明明靜躺著，動作相關腦區卻被活化，彷彿自己也在動。「as if」能引出這個與實際情況不同的比較。\n❌ (B) 「now that」意為既然，會把自己正在動當作已知事實。\n❌ (C) 「given that」意為考量到，適合引出前提，無法表達彷彿身歷其境。\n❌ (D) 「even though」意為儘管，會把觀察者正在動當作事實，與靜躺矛盾。\n📚 出處：英語假設比較句型「as if＋主詞＋過去式」"
+   "exp": "✅ (A) 觀察者明明靜躺著，動作相關腦區卻被活化，彷彿自己也在動。「as if」能引出這個與實際情況不同的比較。\n❌ (B) 「now that」意為既然，會把自己正在動當作已知事實。\n❌ (C) 「given that」意為考量到，適合引出前提，無法表達彷彿身歷其境。\n❌ (D) 「even though」意為儘管，會把觀察者正在動當作事實，與靜躺矛盾。\n📚 出處：英語假設比較句型「as if＋主詞＋過去式」",
+   "psg": "In a recent study, professional male dancers trained in either ballet or capoeira, a Brazilian martial art, were asked to watch videos of both dance styles. Their brains were scanned during the process and two areas 41 movement were focused – the pre-motor cortex and the visual-motor integration cortex. Both of the areas showed more activity when a skilled dancer saw movements he had been trained to perform, compared with watching movements he hadn’ t been trained to perform. The study also scanned the brains of those who were not dancers. It was found that there was no difference in their brain activity whether they watched ballet or capoeira. 42 , their brains did not discriminate. The result shows that by lying still and simply watching others move, you can activate movement areas of the brain 43 you were moving yourself! These areas contain mirror neurons, which are believed to be vitally important to human behaviour – to interpret other people’s actions and intentions. They have probably been fundamental to our 44 , allowing us to imitate our parents and quickly transfer skills and culture to the next generation. Perhaps greater knowledge of this mirror system could help injured athletes and dancers. They can continue to train without moving a muscle – by simply watching someone else do the movements 45 their bodily injury recovers. There is also an appealing though completely untested idea that maybe disorders such as autism have something to do with disruption of these mirror neuron systems."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "evolution",
+    "occupation",
+    "transmission",
+    "conservation"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/110070_141_0203_44.webp",
-   "exp": "✅ (A) 「evolution」指演化。後文提到人類能模仿父母，把技能和文化傳給下一代，以此說明鏡像神經元可能在人類演化中扮演的角色。\n❌ (B) 「occupation」指職業，文意涵蓋人類世代發展，未限定某種工作。\n❌ (C) 「transmission」指傳遞；文中被傳遞的是技能和文化，「our transmission」無法表達人類的演化。\n❌ (D) 「conservation」指保存或保育，沒有涵蓋文中的世代發展。\n📚 出處：英語克漏字的上下文推論與詞義辨析「evolution」"
+   "exp": "✅ (A) 「evolution」指演化。後文提到人類能模仿父母，把技能和文化傳給下一代，以此說明鏡像神經元可能在人類演化中扮演的角色。\n❌ (B) 「occupation」指職業，文意涵蓋人類世代發展，未限定某種工作。\n❌ (C) 「transmission」指傳遞；文中被傳遞的是技能和文化，「our transmission」無法表達人類的演化。\n❌ (D) 「conservation」指保存或保育，沒有涵蓋文中的世代發展。\n📚 出處：英語克漏字的上下文推論與詞義辨析「evolution」",
+   "psg": "In a recent study, professional male dancers trained in either ballet or capoeira, a Brazilian martial art, were asked to watch videos of both dance styles. Their brains were scanned during the process and two areas 41 movement were focused – the pre-motor cortex and the visual-motor integration cortex. Both of the areas showed more activity when a skilled dancer saw movements he had been trained to perform, compared with watching movements he hadn’ t been trained to perform. The study also scanned the brains of those who were not dancers. It was found that there was no difference in their brain activity whether they watched ballet or capoeira. 42 , their brains did not discriminate. The result shows that by lying still and simply watching others move, you can activate movement areas of the brain 43 you were moving yourself! These areas contain mirror neurons, which are believed to be vitally important to human behaviour – to interpret other people’s actions and intentions. They have probably been fundamental to our 44 , allowing us to imitate our parents and quickly transfer skills and culture to the next generation. Perhaps greater knowledge of this mirror system could help injured athletes and dancers. They can continue to train without moving a muscle – by simply watching someone else do the movements 45 their bodily injury recovers. There is also an appealing though completely untested idea that maybe disorders such as autism have something to do with disruption of these mirror neuron systems."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "A. once ＿＿＿ B. until ＿＿＿ C. after ＿＿＿ D. because請依下文回答第 46 至第 50 題：Marc Potenza, a psychiatrist at Yale and the director of the school’s Program for Research on Impulsivity and",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "once",
+    "until",
+    "after",
+    "because"
    ],
    "psg": "In a recent study, professional male dancers trained in either ballet or capoeira, a Brazilian martial art, were asked to watch videos of both dance styles. Their brains were scanned during the process and two areas 41 movement were focused – the pre-motor cortex and the visual-motor integration cortex. Both of the areas showed more activity when a skilled dancer saw movements he had been trained to perform, compared with watching movements he hadn’ t been trained to perform. The study also scanned the brains of those who were not dancers. It was found that there was no difference in their brain activity whether they watched ballet or capoeira. 42 , their brains did not discriminate. The result shows that by lying still and simply watching others move, you can activate movement areas of the brain 43 you were moving yourself! These areas contain mirror neurons, which are believed to be vitally important to human behaviour – to interpret other people’s actions and intentions. They have probably been fundamental to our 44 , allowing us to imitate our parents and quickly transfer skills and culture to the next generation. Perhaps greater knowledge of this mirror system could help injured athletes and dancers. They can continue to train without moving a muscle – by simply watching someone else do the movements 45 their bodily injury recovers. There is also an appealing though completely untested idea that maybe disorders such as autism have something to do with disruption of these mirror neuron systems.",
-   "needfig": true,
-   "fig": "img/q/110070_141_0203_45.webp",
    "a": 1,
    "exp": "✅ (B) 「continue ... until ...」表示某項活動持續到一個時間點。運動員或舞者在受傷期間可以觀看別人練習，一直持續到傷勢復原。\n❌ (A) 「once」指一旦，會變成復原後才開始這樣練習。\n❌ (C) 「after」會把觀察訓練放在復原之後，與幫助傷者的文意不合。\n❌ (D) 「because」引出原因，無法標示這種練習持續到何時。\n📚 出處：英語時間連接詞「until」與持續動作"
   },
@@ -664,7 +658,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raib002'] = {
     "The causes and effects of addiction."
    ],
    "a": 1,
-   "exp": "✅ (B) 第一段追問不同成癮行為的本質是否相同，第二段再談網路成癮難以衡量之處。「成癮之謎」能涵蓋兩段共同探討的問題。\n❌ (A) 債務等危害只是例子，無法涵蓋全文對成癮分類的討論。\n❌ (C) 文章提到醫師治療患者，卻沒有介紹戒除成癮的方法。\n❌ (D) 文中比較不同成癮的表現，沒有系統說明其成因與後果。\n📚 出處：英語閱讀理解的主旨判斷（從兩段共同問題歸納）"
+   "exp": "✅ (B) 第一段追問不同成癮行為的本質是否相同，第二段再談網路成癮難以衡量之處。「成癮之謎」能涵蓋兩段共同探討的問題。\n❌ (A) 債務等危害只是例子，無法涵蓋全文對成癮分類的討論。\n❌ (C) 文章提到醫師治療患者，卻沒有介紹戒除成癮的方法。\n❌ (D) 文中比較不同成癮的表現，沒有系統說明其成因與後果。\n📚 出處：英語閱讀理解的主旨判斷（從兩段共同問題歸納）",
+   "psg": "Marc Potenza, a psychiatrist at Yale and the director of the school’s Program for Research on Impulsivity and Impulse Control Disorders, has been treating addiction for more than two decades. Early in his career, he, like most others studying addiction at the time, focused on substance-abuse problems— cocaine and heroin addicts, alcoholics, and the like. Soon, however, he noticed patients with other problems that were more difficult to classify. There were, for example, the sufferers of trichotillomania, the inescapable urge to pull your hair until it falls out. Others had been committed for problem gambling： they couldn’t stop no matter how much debt they had accumulated. It was to this second class of behaviors—at the time, they were not called addictions—that he turned his attention. Were they, he wondered, fundamentally the same? In recent years, however, Potenza has been increasingly treating a new kind of problem： people who come to him because they can’t get off the Internet. In some ways, it seems exactly like the behavioral addictions that he has been treating for years, with much of the same consequences. There’s something different, and more complicated, about Internet addiction, though. Unlike gambling or even trichotillomania, it’s more difficult to pin down a quantifiable, negative effect of Internet use."
   },
   {
    "n": 47,
@@ -678,7 +673,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raib002'] = {
     "We can always classify an addiction if we continue to work on our research for a long time."
    ],
    "a": 1,
-   "exp": "✅ (B) 第二段指出，相較於賭博，網路使用的負面影響更難明確量化，這使網路成癮問題更複雜。\n❌ (A) 原文說負面影響更「difficult to pin down」，意思是更難確定。\n❌ (C) 醫師追問不同類型的成癮是否本質相同，並未斷言兩者毫無共通點。\n❌ (D) 文中沒有保證研究時間夠長，就一定能將所有成癮分類。\n📚 出處：英語閱讀理解的比較關係與細節定位「more difficult」"
+   "exp": "✅ (B) 第二段指出，相較於賭博，網路使用的負面影響更難明確量化，這使網路成癮問題更複雜。\n❌ (A) 原文說負面影響更「difficult to pin down」，意思是更難確定。\n❌ (C) 醫師追問不同類型的成癮是否本質相同，並未斷言兩者毫無共通點。\n❌ (D) 文中沒有保證研究時間夠長，就一定能將所有成癮分類。\n📚 出處：英語閱讀理解的比較關係與細節定位「more difficult」",
+   "psg": "Marc Potenza, a psychiatrist at Yale and the director of the school’s Program for Research on Impulsivity and Impulse Control Disorders, has been treating addiction for more than two decades. Early in his career, he, like most others studying addiction at the time, focused on substance-abuse problems— cocaine and heroin addicts, alcoholics, and the like. Soon, however, he noticed patients with other problems that were more difficult to classify. There were, for example, the sufferers of trichotillomania, the inescapable urge to pull your hair until it falls out. Others had been committed for problem gambling： they couldn’t stop no matter how much debt they had accumulated. It was to this second class of behaviors—at the time, they were not called addictions—that he turned his attention. Were they, he wondered, fundamentally the same? In recent years, however, Potenza has been increasingly treating a new kind of problem： people who come to him because they can’t get off the Internet. In some ways, it seems exactly like the behavioral addictions that he has been treating for years, with much of the same consequences. There’s something different, and more complicated, about Internet addiction, though. Unlike gambling or even trichotillomania, it’s more difficult to pin down a quantifiable, negative effect of Internet use."
   },
   {
    "n": 48,
@@ -692,7 +688,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raib002'] = {
     "They tried to win as much money as possible."
    ],
    "a": 1,
-   "exp": "✅ (B) 第一段以「they couldn’t stop」直接說明原因。即使債務不斷累積，這些人仍無法停止賭博，因而被送治。\n❌ (A) 單純喜歡賭博不足以解釋被送治的原因，文中強調的是失去控制。\n❌ (C) 原文說無論積欠多少債務都停不下來，沒有說他們負債很少。\n❌ (D) 文章未將想贏更多錢列為原因。\n📚 出處：英語閱讀理解的原因定位與讓步句型「no matter how much」"
+   "exp": "✅ (B) 第一段以「they couldn’t stop」直接說明原因。即使債務不斷累積，這些人仍無法停止賭博，因而被送治。\n❌ (A) 單純喜歡賭博不足以解釋被送治的原因，文中強調的是失去控制。\n❌ (C) 原文說無論積欠多少債務都停不下來，沒有說他們負債很少。\n❌ (D) 文章未將想贏更多錢列為原因。\n📚 出處：英語閱讀理解的原因定位與讓步句型「no matter how much」",
+   "psg": "Marc Potenza, a psychiatrist at Yale and the director of the school’s Program for Research on Impulsivity and Impulse Control Disorders, has been treating addiction for more than two decades. Early in his career, he, like most others studying addiction at the time, focused on substance-abuse problems— cocaine and heroin addicts, alcoholics, and the like. Soon, however, he noticed patients with other problems that were more difficult to classify. There were, for example, the sufferers of trichotillomania, the inescapable urge to pull your hair until it falls out. Others had been committed for problem gambling： they couldn’t stop no matter how much debt they had accumulated. It was to this second class of behaviors—at the time, they were not called addictions—that he turned his attention. Were they, he wondered, fundamentally the same? In recent years, however, Potenza has been increasingly treating a new kind of problem： people who come to him because they can’t get off the Internet. In some ways, it seems exactly like the behavioral addictions that he has been treating for years, with much of the same consequences. There’s something different, and more complicated, about Internet addiction, though. Unlike gambling or even trichotillomania, it’s more difficult to pin down a quantifiable, negative effect of Internet use."
   },
   {
    "n": 49,
@@ -706,7 +703,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raib002'] = {
     "We may conclude that it is impossible to get rid of Internet addiction."
    ],
    "a": 2,
-   "exp": "✅ (C) 第二段用「In some ways」限定比較範圍，說網路成癮在某些方面與醫師過去處理的行為成癮十分相似，後果也有共通處。\n❌ (A) 文章沒有判定網路成癮在診斷上應歸為精神疾病。\n❌ (B) 作者討論負面影響難以量化，沒有說已找出網路成癮的成因。\n❌ (D) 治療有困難不能推論一定無法戒除，原文也沒有此結論。\n📚 出處：英語閱讀理解的範圍限定語「in some ways」"
+   "exp": "✅ (C) 第二段用「In some ways」限定比較範圍，說網路成癮在某些方面與醫師過去處理的行為成癮十分相似，後果也有共通處。\n❌ (A) 文章沒有判定網路成癮在診斷上應歸為精神疾病。\n❌ (B) 作者討論負面影響難以量化，沒有說已找出網路成癮的成因。\n❌ (D) 治療有困難不能推論一定無法戒除，原文也沒有此結論。\n📚 出處：英語閱讀理解的範圍限定語「in some ways」",
+   "psg": "Marc Potenza, a psychiatrist at Yale and the director of the school’s Program for Research on Impulsivity and Impulse Control Disorders, has been treating addiction for more than two decades. Early in his career, he, like most others studying addiction at the time, focused on substance-abuse problems— cocaine and heroin addicts, alcoholics, and the like. Soon, however, he noticed patients with other problems that were more difficult to classify. There were, for example, the sufferers of trichotillomania, the inescapable urge to pull your hair until it falls out. Others had been committed for problem gambling： they couldn’t stop no matter how much debt they had accumulated. It was to this second class of behaviors—at the time, they were not called addictions—that he turned his attention. Were they, he wondered, fundamentally the same? In recent years, however, Potenza has been increasingly treating a new kind of problem： people who come to him because they can’t get off the Internet. In some ways, it seems exactly like the behavioral addictions that he has been treating for years, with much of the same consequences. There’s something different, and more complicated, about Internet addiction, though. Unlike gambling or even trichotillomania, it’s more difficult to pin down a quantifiable, negative effect of Internet use."
   },
   {
    "n": 50,
@@ -720,7 +718,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raib002'] = {
     "Gambling addiction."
    ],
    "a": 0,
-   "exp": "✅ (A) 第一段列舉物質濫用個案時提到「alcoholics」（酒精成癮者）。這類問題涉及對酒精這種物質的使用。\n❌ (B) 「trichotillomania」指拔毛症，文中描述的是難以克制的拔毛衝動。\n❌ (C) 「Internet addiction」涉及無法停止上網，沒有指向特定物質的使用。\n❌ (D) 「gambling addiction」涉及失控的賭博行為，作者將它與物質濫用分開討論。\n📚 出處：英語閱讀理解的分類與列舉「substance-abuse problems」"
+   "exp": "✅ (A) 第一段列舉物質濫用個案時提到「alcoholics」（酒精成癮者）。這類問題涉及對酒精這種物質的使用。\n❌ (B) 「trichotillomania」指拔毛症，文中描述的是難以克制的拔毛衝動。\n❌ (C) 「Internet addiction」涉及無法停止上網，沒有指向特定物質的使用。\n❌ (D) 「gambling addiction」涉及失控的賭博行為，作者將它與物質濫用分開討論。\n📚 出處：英語閱讀理解的分類與列舉「substance-abuse problems」",
+   "psg": "Marc Potenza, a psychiatrist at Yale and the director of the school’s Program for Research on Impulsivity and Impulse Control Disorders, has been treating addiction for more than two decades. Early in his career, he, like most others studying addiction at the time, focused on substance-abuse problems— cocaine and heroin addicts, alcoholics, and the like. Soon, however, he noticed patients with other problems that were more difficult to classify. There were, for example, the sufferers of trichotillomania, the inescapable urge to pull your hair until it falls out. Others had been committed for problem gambling： they couldn’t stop no matter how much debt they had accumulated. It was to this second class of behaviors—at the time, they were not called addictions—that he turned his attention. Were they, he wondered, fundamentally the same? In recent years, however, Potenza has been increasingly treating a new kind of problem： people who come to him because they can’t get off the Internet. In some ways, it seems exactly like the behavioral addictions that he has been treating for years, with much of the same consequences. There’s something different, and more complicated, about Internet addiction, though. Unlike gambling or even trichotillomania, it’s more difficult to pin down a quantifiable, negative effect of Internet use."
   }
  ]
 };

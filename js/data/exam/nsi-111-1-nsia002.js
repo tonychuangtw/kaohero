@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia002'] = {
     "confidential",
     "confirmative",
     "superficial",
-    "supplementary請依下文回答第 21 題至第 25 題：The most common question that curator Edward Bleiberg fields from visitors is a straightforward but"
+    "supplementary"
    ],
    "a": 3,
    "exp": "✅ (D) 「supplementary information」指補充資料。後面的「or extra information」用近義詞說明，註腳可用來補充正文。\n❌ (A) 「confidential」指機密的，與補充資料的功能無關。\n❌ (B) 「confirmative」指具有證實作用的，範圍與「額外的」不同。\n❌ (C) 「superficial」指膚淺的或表面的，放入註腳的資料未必膚淺。\n📚 出處：英語學術寫作詞彙「supplementary information」"
@@ -299,91 +299,84 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia002'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 21 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "oversees",
+    "alienates",
+    "devastates",
+    "fortells"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/111070_351_0211_21.webp"
+   "psg": "The most common question that curator Edward Bleiberg fields from visitors is a straightforward but salient one：Why are the statues’ noses broken？Bleiberg, who 21 the Brooklyn museum's extensive holdings of Egyptian, Classical and ancient Near Eastern art, was surprised the first few times he heard this question. He had taken for 22 that the sculptures were damaged; his training in Egyptology encouraged visualizing how a statue would look if it were still 23 . It might seem inevitable that after thousands of years, an ancient artifact would show wear and 24 . But this simple observation led Bleiberg to uncover a widespread pattern of deliberate destruction, which pointed to a complex set of reasons why most works of Egyptian art came to be 25 in the first place."
   },
   {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 22 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "convinced",
+    "granted",
+    "poached",
+    "abridged"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/111070_351_0211_22.webp"
+   "psg": "The most common question that curator Edward Bleiberg fields from visitors is a straightforward but salient one：Why are the statues’ noses broken？Bleiberg, who 21 the Brooklyn museum's extensive holdings of Egyptian, Classical and ancient Near Eastern art, was surprised the first few times he heard this question. He had taken for 22 that the sculptures were damaged; his training in Egyptology encouraged visualizing how a statue would look if it were still 23 . It might seem inevitable that after thousands of years, an ancient artifact would show wear and 24 . But this simple observation led Bleiberg to uncover a widespread pattern of deliberate destruction, which pointed to a complex set of reasons why most works of Egyptian art came to be 25 in the first place."
   },
   {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 23 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "tolerant",
+    "latent",
+    "alert",
+    "intact"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/111070_351_0211_23.webp"
+   "psg": "The most common question that curator Edward Bleiberg fields from visitors is a straightforward but salient one：Why are the statues’ noses broken？Bleiberg, who 21 the Brooklyn museum's extensive holdings of Egyptian, Classical and ancient Near Eastern art, was surprised the first few times he heard this question. He had taken for 22 that the sculptures were damaged; his training in Egyptology encouraged visualizing how a statue would look if it were still 23 . It might seem inevitable that after thousands of years, an ancient artifact would show wear and 24 . But this simple observation led Bleiberg to uncover a widespread pattern of deliberate destruction, which pointed to a complex set of reasons why most works of Egyptian art came to be 25 in the first place."
   },
   {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 24 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "layer",
+    "fair",
+    "tear",
+    "display"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/111070_351_0211_24.webp"
+   "psg": "The most common question that curator Edward Bleiberg fields from visitors is a straightforward but salient one：Why are the statues’ noses broken？Bleiberg, who 21 the Brooklyn museum's extensive holdings of Egyptian, Classical and ancient Near Eastern art, was surprised the first few times he heard this question. He had taken for 22 that the sculptures were damaged; his training in Egyptology encouraged visualizing how a statue would look if it were still 23 . It might seem inevitable that after thousands of years, an ancient artifact would show wear and 24 . But this simple observation led Bleiberg to uncover a widespread pattern of deliberate destruction, which pointed to a complex set of reasons why most works of Egyptian art came to be 25 in the first place."
   },
   {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 25 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "debarked",
+    "defaced",
+    "deserted",
+    "despised"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/111070_351_0211_25.webp"
+   "psg": "The most common question that curator Edward Bleiberg fields from visitors is a straightforward but salient one：Why are the statues’ noses broken？Bleiberg, who 21 the Brooklyn museum's extensive holdings of Egyptian, Classical and ancient Near Eastern art, was surprised the first few times he heard this question. He had taken for 22 that the sculptures were damaged; his training in Egyptology encouraged visualizing how a statue would look if it were still 23 . It might seem inevitable that after thousands of years, an ancient artifact would show wear and 24 . But this simple observation led Bleiberg to uncover a widespread pattern of deliberate destruction, which pointed to a complex set of reasons why most works of Egyptian art came to be 25 in the first place."
   },
   {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "A. what is possible ＿＿＿ B. where is possibility C. what possible ＿＿＿ D. where possible",
+   "q": "依短文選出第 26 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "what is possible",
+    "where is possibility",
+    "what possible",
+    "where possible"
    ],
    "psg": "Environmental protection is the practice of protecting the natural environment by individuals, organizations and governments. Its objectives are to conserve natural resources and the existing natural environment and, 26 , to repair damage and reverse trends. Due to the pressures of overconsumption, population growth and technology, the biophysical environment is being degraded, sometimes permanently. This has been recognized, and governments have begun putting 27 on activities that cause environmental degradation. Since the 1960s, environmental movements have created more 28 of the various environmental problems. There is disagreement on the extent of the environmental impact of human activity and even scientific dishonesty occurs, so protection measures are occasionally debated. Discussion concerning environmental protection often focuses on the role of government, legislation, and law enforcement. 29 , in its broadest sense, environmental protection may be seen to be the responsibility of all the people and not simply that of government. Decisions that impact the environment will ideally 30 a broad range of stakeholders including industry, indigenous groups, environmental group and community representatives. Gradually, environmental decision-making processes are evolving to reflect this broad base of stakeholders and are becoming more collaborative in many countries.",
-   "needfig": true,
-   "fig": "img/q/111070_351_0211_26.webp",
    "a": 3,
    "exp": "✅ (D) 「where possible」可還原為「where it is possible」，表示在可行的情況下。它修飾後面的修復損害與扭轉趨勢。\n❌ (A) 「what is possible」指可行之事，不能在此充當條件副詞語。\n❌ (B) 「where is possibility」採疑問句語序，無法插入句中表示條件。\n❌ (C) 「what possible」缺少完整結構，無法表達在可行情況下。\n📚 出處：英語副詞子句省略「where possible」"
   },

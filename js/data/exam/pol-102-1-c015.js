@@ -584,7 +584,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c015'] = {
     "oilers",
     "wipers",
     "ordinary sailors",
-    "chief officerInternational Convention on Maritime Search and Rescue (SAR) deals with the requirements of establishing"
+    "chief officer"
    ],
    "a": 2,
    "exp": "✅ (C) 船上甲板部乙級船員（deck ratings）包括木匠（carpenters）、全能水手（able seamen）以及「普通水手（ordinary sailors / seamen）」。\n❌ (A) oilers（機匠/加油工）屬於輪機部（engine department）之乙級船員。\n❌ (B) wipers（擦機工）亦屬於輪機部之乙級船員，負責輪機艙清潔保養。\n❌ (D) chief officer（大副）屬於甲板部之甲級船員／高級船員（deck officer），非乙級船員（rating）。\n📚 出處：STCW 國際海員培訓、發證和值班標準公約；海員職稱與編制。"
@@ -593,145 +593,136 @@ window.APP_EXAM_PAPERS['pol-102-1-c015'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "A.Coast Guard Agency ＿＿＿ B.Accident Reporting CenterC.Rescue Co-ordination Center ＿＿＿ D.Search Reporting Agency",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Coast Guard Agency",
+    "Accident Reporting Center",
+    "Rescue Co-ordination Center",
+    "Search Reporting Agency"
    ],
-   "needfig": true,
-   "fig": "img/q/102080_603_0212_42.webp",
    "a": 2,
-   "exp": "✅ (C) 依 1979 年《國際海上搜尋救助公約》（SAR Convention）第 2 章規定，締約國應設立「搜救協調中心（Rescue Co-ordination Center, RCC）」，並指派具備英語能力之受訓人員全天 24 小時值勤。\n❌ (A) Coast Guard Agency（海岸巡防署）為國家執法機關，非公約專指之全天候搜救協調組織 RCC。\n❌ (B) Accident Reporting Center（事故報告中心）非 SAR 公約規範之法定搜救協調機構。\n❌ (D) Search Reporting Agency（搜尋通報處）亦非國際搜救公約規範之專有名稱。\n📚 出處：1979 年國際海上搜尋救助公約（SAR Convention）第 2 章；IAMSAR 手冊。"
+   "exp": "✅ (C) 依 1979 年《國際海上搜尋救助公約》（SAR Convention）第 2 章規定，締約國應設立「搜救協調中心（Rescue Co-ordination Center, RCC）」，並指派具備英語能力之受訓人員全天 24 小時值勤。\n❌ (A) Coast Guard Agency（海岸巡防署）為國家執法機關，非公約專指之全天候搜救協調組織 RCC。\n❌ (B) Accident Reporting Center（事故報告中心）非 SAR 公約規範之法定搜救協調機構。\n❌ (D) Search Reporting Agency（搜尋通報處）亦非國際搜救公約規範之專有名稱。\n📚 出處：1979 年國際海上搜尋救助公約（SAR Convention）第 2 章；IAMSAR 手冊。",
+   "psg": "International Convention on Maritime Search and Rescue (SAR) deals with the requirements of establishing search and rescue services for persons in distress at sea by each State. According to the Convention, Parties are required to establish 42 and to operate it on a 24-hour basis by trained staff with the working knowledge of English. Parties should also be capable of receiving distress 43 on a 24-hour basis. States are also required to ensure the closest practicable co-ordination between maritime and 44 services. The Convention outlines the operating procedures to be followed in the event of emergencies and during SAR operations. This includes the designation of 45 , and his duties."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "alerts",
+    "calling",
+    "warning",
+    "alarms"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/102080_603_0212_43.webp",
-   "exp": "✅ (A) 依搜救公約及 GMDSS 體系規範，搜救單位必須具備 24 小時持續接收「遇險警報（distress alerts）」之能力；distress alerts 為海難求救訊號之標準海事英文術語。\n❌ (B) calling 為一般呼叫或召喚，遇險警報之公約標準用語固定為 alerts。\n❌ (C) warning 指警告（如氣象警告 navigational/weather warning），非遇難人員發出之求救信號。\n❌ (D) alarms 偏向設備之內部蜂鳴聲或警報器，公約指稱通訊網絡接收之遇險訊號為 alerts。\n📚 出處：國際海上搜尋救助公約（SAR Convention）；全球海上遇險與安全系統（GMDSS）。"
+   "exp": "✅ (A) 依搜救公約及 GMDSS 體系規範，搜救單位必須具備 24 小時持續接收「遇險警報（distress alerts）」之能力；distress alerts 為海難求救訊號之標準海事英文術語。\n❌ (B) calling 為一般呼叫或召喚，遇險警報之公約標準用語固定為 alerts。\n❌ (C) warning 指警告（如氣象警告 navigational/weather warning），非遇難人員發出之求救信號。\n❌ (D) alarms 偏向設備之內部蜂鳴聲或警報器，公約指稱通訊網絡接收之遇險訊號為 alerts。\n📚 出處：國際海上搜尋救助公約（SAR Convention）；全球海上遇險與安全系統（GMDSS）。",
+   "psg": "International Convention on Maritime Search and Rescue (SAR) deals with the requirements of establishing search and rescue services for persons in distress at sea by each State. According to the Convention, Parties are required to establish 42 and to operate it on a 24-hour basis by trained staff with the working knowledge of English. Parties should also be capable of receiving distress 43 on a 24-hour basis. States are also required to ensure the closest practicable co-ordination between maritime and 44 services. The Convention outlines the operating procedures to be followed in the event of emergencies and during SAR operations. This includes the designation of 45 , and his duties."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "nautical",
+    "aeronautical",
+    "inland",
+    "domestic"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/102080_603_0212_44.webp",
-   "exp": "✅ (B) 依 SAR 公約規定，締約國應確保海上（maritime）搜救與「航空（aeronautical）」搜救部門之間建立最緊密之協調；海空搜救協同為 IAMSAR 手冊之核心準則。\n❌ (A) nautical 意為航海的，與前文 maritime 同義重複，無法表達海空跨部門協調。\n❌ (C) inland 意為內陸的，搜救公約主要強調海上與空中搜救力量之密切配合。\n❌ (D) domestic 意為國內的，與 maritime 並列在文意與搜救協調專業語境中皆不相稱。\n📚 出處：國際航空與海事搜尋救助手冊（IAMSAR Manual）；SAR 公約。"
+   "exp": "✅ (B) 依 SAR 公約規定，締約國應確保海上（maritime）搜救與「航空（aeronautical）」搜救部門之間建立最緊密之協調；海空搜救協同為 IAMSAR 手冊之核心準則。\n❌ (A) nautical 意為航海的，與前文 maritime 同義重複，無法表達海空跨部門協調。\n❌ (C) inland 意為內陸的，搜救公約主要強調海上與空中搜救力量之密切配合。\n❌ (D) domestic 意為國內的，與 maritime 並列在文意與搜救協調專業語境中皆不相稱。\n📚 出處：國際航空與海事搜尋救助手冊（IAMSAR Manual）；SAR 公約。",
+   "psg": "International Convention on Maritime Search and Rescue (SAR) deals with the requirements of establishing search and rescue services for persons in distress at sea by each State. According to the Convention, Parties are required to establish 42 and to operate it on a 24-hour basis by trained staff with the working knowledge of English. Parties should also be capable of receiving distress 43 on a 24-hour basis. States are also required to ensure the closest practicable co-ordination between maritime and 44 services. The Convention outlines the operating procedures to be followed in the event of emergencies and during SAR operations. This includes the designation of 45 , and his duties."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "A.On Scene Advisor ＿＿＿ B.Search and Rescue Mission Co-ordinatorC.Co-ordinator Surface Search ＿＿＿ D.On Scene CommanderSmuggling, stowaway, terrorism and piracy are the potential threats that could prejudice the national ＿＿＿ 46 of a",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "On Scene Advisor",
+    "Search and Rescue Mission Co-ordinator",
+    "Co-ordinator Surface Search",
+    "On Scene Commander"
    ],
-   "needfig": true,
-   "fig": "img/q/102080_603_0212_45.webp",
    "a": 3,
-   "exp": "✅ (D) 依 SAR 公約及 IAMSAR 手冊規定，於海難搜救現場指派負責指揮統籌各搜救單位行動者，稱為「現場指揮官（On Scene Commander, OSC）」。\n❌ (A) On Scene Advisor 意為現場顧問，搜救指揮體制中並未設立此職位名稱。\n❌ (B) Search and Rescue Mission Co-ordinator（SMC，搜救任務協調員）係於搜救協調中心（RCC）內運作指揮，非現場操作程序中直接指派之現場負責人。\n❌ (C) Co-ordinator Surface Search（水面搜尋協調員）僅於未指派 OSC 時負責水面協調，非最代表性之現場指揮官。\n📚 出處：國際航空與海事搜尋救助手冊（IAMSAR Manual）現場指揮架構。"
+   "exp": "✅ (D) 依 SAR 公約及 IAMSAR 手冊規定，於海難搜救現場指派負責指揮統籌各搜救單位行動者，稱為「現場指揮官（On Scene Commander, OSC）」。\n❌ (A) On Scene Advisor 意為現場顧問，搜救指揮體制中並未設立此職位名稱。\n❌ (B) Search and Rescue Mission Co-ordinator（SMC，搜救任務協調員）係於搜救協調中心（RCC）內運作指揮，非現場操作程序中直接指派之現場負責人。\n❌ (C) Co-ordinator Surface Search（水面搜尋協調員）僅於未指派 OSC 時負責水面協調，非最代表性之現場指揮官。\n📚 出處：國際航空與海事搜尋救助手冊（IAMSAR Manual）現場指揮架構。",
+   "psg": "International Convention on Maritime Search and Rescue (SAR) deals with the requirements of establishing search and rescue services for persons in distress at sea by each State. According to the Convention, Parties are required to establish 42 and to operate it on a 24-hour basis by trained staff with the working knowledge of English. Parties should also be capable of receiving distress 43 on a 24-hour basis. States are also required to ensure the closest practicable co-ordination between maritime and 44 services. The Convention outlines the operating procedures to be followed in the event of emergencies and during SAR operations. This includes the designation of 45 , and his duties."
   },
   {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "welfare",
+    "safety",
+    "security",
+    "geography"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/102080_603_0212_46.webp",
-   "exp": "✅ (C) 走私、偷渡、恐怖主義與海盜活動，均為危害國家「安全（security）」之潛在重大威脅；「國家安全（national security）」為固定之政治與海事執法專有名詞。\n❌ (A) welfare 意為福利或福祉，走私與恐攻最直接危及的是國家安全而非福利政策。\n❌ (B) safety 多指個別設施或作業上之安全防護，國家層級的主權與安全固定搭配 security。\n❌ (D) geography 意為地理地形，國家地理環境非犯罪行為直接侵害之法益。\n📚 出處：海事安全與執法英文；國家安全（National Security）概念。"
+   "exp": "✅ (C) 走私、偷渡、恐怖主義與海盜活動，均為危害國家「安全（security）」之潛在重大威脅；「國家安全（national security）」為固定之政治與海事執法專有名詞。\n❌ (A) welfare 意為福利或福祉，走私與恐攻最直接危及的是國家安全而非福利政策。\n❌ (B) safety 多指個別設施或作業上之安全防護，國家層級的主權與安全固定搭配 security。\n❌ (D) geography 意為地理地形，國家地理環境非犯罪行為直接侵害之法益。\n📚 出處：海事安全與執法英文；國家安全（National Security）概念。",
+   "psg": "Smuggling, stowaway, terrorism and piracy are the potential threats that could prejudice the national 46 of a country. Smuggling is the delivery of any things or any persons secretly and illegally from one place to another. Stowaway is a 47 being hidden on a ship/an aircraft, or in cargo which is subsequently loaded on the ship/aircraft, without the 48 of the Master or Pilot. The third threat aforementioned can be defined as any actions that are intended to cause death or serious bodily harm to civilians with the purpose of compelling a government to do or 49 from doing any acts. Piracy is an ancient and established threat to ships, people and cargoes of which the main aim is the 50 of valuables and cash."
   },
   {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "weapon",
+    "batch of stores",
+    "person",
+    "treasure"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/102080_603_0212_47.webp",
-   "exp": "✅ (C) 依國際海事組織（IMO）與便利國際海運公約之定義，偷渡客（stowaway）是指未獲船長或機長同意而私自藏匿於船艦、飛機或貨物中的「人（person）」。\n❌ (A) weapon 意為武器，私運武器屬於走私犯罪（smuggling），stowaway 指涉主體為人。\n❌ (B) batch of stores 意為一批船用品或物資，非偷渡客。\n❌ (D) treasure 意為寶藏、珍寶，與偷渡藏匿之定義無關。\n📚 出處：便利國際海運公約（FAL Convention）偷渡者（Stowaway）之法定定義。"
+   "exp": "✅ (C) 依國際海事組織（IMO）與便利國際海運公約之定義，偷渡客（stowaway）是指未獲船長或機長同意而私自藏匿於船艦、飛機或貨物中的「人（person）」。\n❌ (A) weapon 意為武器，私運武器屬於走私犯罪（smuggling），stowaway 指涉主體為人。\n❌ (B) batch of stores 意為一批船用品或物資，非偷渡客。\n❌ (D) treasure 意為寶藏、珍寶，與偷渡藏匿之定義無關。\n📚 出處：便利國際海運公約（FAL Convention）偷渡者（Stowaway）之法定定義。",
+   "psg": "Smuggling, stowaway, terrorism and piracy are the potential threats that could prejudice the national 46 of a country. Smuggling is the delivery of any things or any persons secretly and illegally from one place to another. Stowaway is a 47 being hidden on a ship/an aircraft, or in cargo which is subsequently loaded on the ship/aircraft, without the 48 of the Master or Pilot. The third threat aforementioned can be defined as any actions that are intended to cause death or serious bodily harm to civilians with the purpose of compelling a government to do or 49 from doing any acts. Piracy is an ancient and established threat to ships, people and cargoes of which the main aim is the 50 of valuables and cash."
   },
   {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 48 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "content",
+    "consent",
+    "confirm",
+    "concept"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/102080_603_0212_48.webp",
-   "exp": "✅ (B) 偷渡行為之關鍵構成要件為未經船長或機長之「同意（consent）」；without the consent of the Master 為公約明定之標準法規片語。\n❌ (A) content 意為內容或滿意，填入此處文意完全不通。\n❌ (C) confirm 為動詞（確認），介係詞 the 之後應接名詞，且語意亦不符。\n❌ (D) concept 意為概念或觀念，不能用以表示當事人之許可或同意。\n📚 出處：便利國際海運公約（FAL Convention）偷渡行為之構成要件。"
+   "exp": "✅ (B) 偷渡行為之關鍵構成要件為未經船長或機長之「同意（consent）」；without the consent of the Master 為公約明定之標準法規片語。\n❌ (A) content 意為內容或滿意，填入此處文意完全不通。\n❌ (C) confirm 為動詞（確認），介係詞 the 之後應接名詞，且語意亦不符。\n❌ (D) concept 意為概念或觀念，不能用以表示當事人之許可或同意。\n📚 出處：便利國際海運公約（FAL Convention）偷渡行為之構成要件。",
+   "psg": "Smuggling, stowaway, terrorism and piracy are the potential threats that could prejudice the national 46 of a country. Smuggling is the delivery of any things or any persons secretly and illegally from one place to another. Stowaway is a 47 being hidden on a ship/an aircraft, or in cargo which is subsequently loaded on the ship/aircraft, without the 48 of the Master or Pilot. The third threat aforementioned can be defined as any actions that are intended to cause death or serious bodily harm to civilians with the purpose of compelling a government to do or 49 from doing any acts. Piracy is an ancient and established threat to ships, people and cargoes of which the main aim is the 50 of valuables and cash."
   },
   {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "absent",
+    "abandon",
+    "abstain",
+    "abstract"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/102080_603_0212_49.webp",
-   "exp": "✅ (C) 恐怖主義之定義包括脅迫政府採取或「放棄／克制不做（abstain）」某種行為；「abstain from doing sth」為標準動詞片語，意為戒除或不做某事。\n❌ (A) absent 為形容詞（缺席的）或及物動詞，搭配 absent oneself from，無法直接作為助動詞後之原形動詞搭配。\n❌ (B) abandon 意為放棄，其後直接接名詞賓語，不接 from doing。\n❌ (D) abstract 意為摘要或抽象化，填入此處文意不通。\n📚 出處：國際反恐相關公約之恐怖主義定義；英文動詞片語（abstain from）。"
+   "exp": "✅ (C) 恐怖主義之定義包括脅迫政府採取或「放棄／克制不做（abstain）」某種行為；「abstain from doing sth」為標準動詞片語，意為戒除或不做某事。\n❌ (A) absent 為形容詞（缺席的）或及物動詞，搭配 absent oneself from，無法直接作為助動詞後之原形動詞搭配。\n❌ (B) abandon 意為放棄，其後直接接名詞賓語，不接 from doing。\n❌ (D) abstract 意為摘要或抽象化，填入此處文意不通。\n📚 出處：國際反恐相關公約之恐怖主義定義；英文動詞片語（abstain from）。",
+   "psg": "Smuggling, stowaway, terrorism and piracy are the potential threats that could prejudice the national 46 of a country. Smuggling is the delivery of any things or any persons secretly and illegally from one place to another. Stowaway is a 47 being hidden on a ship/an aircraft, or in cargo which is subsequently loaded on the ship/aircraft, without the 48 of the Master or Pilot. The third threat aforementioned can be defined as any actions that are intended to cause death or serious bodily harm to civilians with the purpose of compelling a government to do or 49 from doing any acts. Piracy is an ancient and established threat to ships, people and cargoes of which the main aim is the 50 of valuables and cash."
   },
   {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 50 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "attachment",
+    "theft",
+    "achievement",
+    "earning"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/102080_603_0212_50.webp",
-   "exp": "✅ (B) 句意指海盜行為的主要目的是「竊取／掠奪（theft）」貴重財物與現金；theft 意為盜竊、掠奪。\n❌ (A) attachment 意為扣押、附著或附件，非海盜行為之非法掠奪目的。\n❌ (C) achievement 意為成就或達成，海盜掠奪他人財物並非正當成就。\n❌ (D) earning 意為薪資或勞動報酬，海盜係以暴力犯罪手段奪取財物而非賺取收入。\n📚 出處：聯合國海洋法公約（UNCLOS）第 101 條海盜行為定義；海事法學。"
+   "exp": "✅ (B) 句意指海盜行為的主要目的是「竊取／掠奪（theft）」貴重財物與現金；theft 意為盜竊、掠奪。\n❌ (A) attachment 意為扣押、附著或附件，非海盜行為之非法掠奪目的。\n❌ (C) achievement 意為成就或達成，海盜掠奪他人財物並非正當成就。\n❌ (D) earning 意為薪資或勞動報酬，海盜係以暴力犯罪手段奪取財物而非賺取收入。\n📚 出處：聯合國海洋法公約（UNCLOS）第 101 條海盜行為定義；海事法學。",
+   "psg": "Smuggling, stowaway, terrorism and piracy are the potential threats that could prejudice the national 46 of a country. Smuggling is the delivery of any things or any persons secretly and illegally from one place to another. Stowaway is a 47 being hidden on a ship/an aircraft, or in cargo which is subsequently loaded on the ship/aircraft, without the 48 of the Master or Pilot. The third threat aforementioned can be defined as any actions that are intended to cause death or serious bodily harm to civilians with the purpose of compelling a government to do or 49 from doing any acts. Piracy is an ancient and established threat to ships, people and cargoes of which the main aim is the 50 of valuables and cash."
   }
  ]
 };

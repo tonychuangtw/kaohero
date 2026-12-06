@@ -644,7 +644,7 @@ window.APP_EXAM_PAPERS['rai-112-1-raic002'] = {
     "traditions",
     "fractions",
     "functions",
-    "foundations請依下文回答第 46 題至第 50 題"
+    "foundations"
    ],
    "a": 2,
    "exp": "✅ (C) 「functions」指功能。「various functions」就是各種功能，符合智慧型手機能讓日常生活更便利的語意。\n❌ (A) 「traditions」是傳統，無法指稱手機能執行的工作。\n❌ (B) 「fractions」是分數或小部分，與手機提供的用途無關。\n❌ (D) 「foundations」可指地基或基金會，不能表示手機的各項功能。\n📚 出處：英語科技詞彙「智慧型手機的功能與用途」"
@@ -653,76 +653,71 @@ window.APP_EXAM_PAPERS['rai-112-1-raic002'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "on",
+    "with",
+    "to",
+    "by"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/112070_901_0204_46.webp"
+   "psg": "We have all seen really horrific images and accounts from the extensive and unrelenting attacks 46 civilians and civilian sites being conducted by Russian forces in Ukraine. There have been numerous credible reports of hospitals, schools, theaters, etc., being intentionally attacked, as well as 47 attacks. Russia's forces have destroyed apartment buildings, schools, hospitals, other elements of the critical civilian 48 . We've been shocked by images of Russian forces and strikes hitting civilian sites in Mariupol, 49 the maternity hospital, a museum, and an art school. The United Nations and other credible observers have 50 hundreds of civilian deaths. We believe that the exact civilian death toll will be in the thousands."
   },
   {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "indiscriminate",
+    "insightful",
+    "indispensable",
+    "independent"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/112070_901_0204_47.webp"
+   "psg": "We have all seen really horrific images and accounts from the extensive and unrelenting attacks 46 civilians and civilian sites being conducted by Russian forces in Ukraine. There have been numerous credible reports of hospitals, schools, theaters, etc., being intentionally attacked, as well as 47 attacks. Russia's forces have destroyed apartment buildings, schools, hospitals, other elements of the critical civilian 48 . We've been shocked by images of Russian forces and strikes hitting civilian sites in Mariupol, 49 the maternity hospital, a museum, and an art school. The United Nations and other credible observers have 50 hundreds of civilian deaths. We believe that the exact civilian death toll will be in the thousands."
   },
   {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 48 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "parliament",
+    "propriety",
+    "infrastructure",
+    "instrument"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/112070_901_0204_48.webp"
+   "psg": "We have all seen really horrific images and accounts from the extensive and unrelenting attacks 46 civilians and civilian sites being conducted by Russian forces in Ukraine. There have been numerous credible reports of hospitals, schools, theaters, etc., being intentionally attacked, as well as 47 attacks. Russia's forces have destroyed apartment buildings, schools, hospitals, other elements of the critical civilian 48 . We've been shocked by images of Russian forces and strikes hitting civilian sites in Mariupol, 49 the maternity hospital, a museum, and an art school. The United Nations and other credible observers have 50 hundreds of civilian deaths. We believe that the exact civilian death toll will be in the thousands."
   },
   {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "where",
+    "that",
+    "including",
+    "against"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/112070_901_0204_49.webp"
+   "psg": "We have all seen really horrific images and accounts from the extensive and unrelenting attacks 46 civilians and civilian sites being conducted by Russian forces in Ukraine. There have been numerous credible reports of hospitals, schools, theaters, etc., being intentionally attacked, as well as 47 attacks. Russia's forces have destroyed apartment buildings, schools, hospitals, other elements of the critical civilian 48 . We've been shocked by images of Russian forces and strikes hitting civilian sites in Mariupol, 49 the maternity hospital, a museum, and an art school. The United Nations and other credible observers have 50 hundreds of civilian deaths. We believe that the exact civilian death toll will be in the thousands."
   },
   {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 50 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "informed",
+    "transformed",
+    "transmitted",
+    "confirmed"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/112070_901_0204_50.webp"
+   "psg": "We have all seen really horrific images and accounts from the extensive and unrelenting attacks 46 civilians and civilian sites being conducted by Russian forces in Ukraine. There have been numerous credible reports of hospitals, schools, theaters, etc., being intentionally attacked, as well as 47 attacks. Russia's forces have destroyed apartment buildings, schools, hospitals, other elements of the critical civilian 48 . We've been shocked by images of Russian forces and strikes hitting civilian sites in Mariupol, 49 the maternity hospital, a museum, and an art school. The United Nations and other credible observers have 50 hundreds of civilian deaths. We believe that the exact civilian death toll will be in the thousands."
   }
  ]
 };

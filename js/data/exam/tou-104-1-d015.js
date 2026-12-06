@@ -1077,7 +1077,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
     "Sunyatsen Memorial Hall"
    ],
    "a": 1,
-   "exp": "✅ (B) 題意為若以自然景觀為優先，哪個景點不容錯過？陽明山國家公園（Yangmingshan National Park）以自然風光著稱，故選 B。\n❌ (A) 北投溫泉雖為自然資源，但以溫泉泡湯為主，非典型山景。\n❌ (C) 台北 101 為人工建築，非自然景觀。\n❌ (D) 國父紀念館為人文建築。\n📚 出處：台灣觀光景點（陽明山國家公園自然景觀）"
+   "exp": "✅ (B) 題意為若以自然景觀為優先，哪個景點不容錯過？陽明山國家公園（Yangmingshan National Park）以自然風光著稱，故選 B。\n❌ (A) 北投溫泉雖為自然資源，但以溫泉泡湯為主，非典型山景。\n❌ (C) 台北 101 為人工建築，非自然景觀。\n❌ (D) 國父紀念館為人文建築。\n📚 出處：台灣觀光景點（陽明山國家公園自然景觀）",
+   "psg": "Jika pemandangan alam menjadi prioritas anda selama berlibur di Taipei, Yangmingshan National Park harus menjadi destinasi pertama yang tidak boleh dilewatkan. Taman yang terletak 30 menit perjalanan dari pusat kota ini dikelilingi tebing berbatu, padang rumput pegunungan, dan danau yang tenang. Waktu terbaik untuk mengunjunginya adalah sekitar bulan Februari dan Maret karena bunga sakura sedang bermekaran dan kebun bunga yang berwarna-warni sedang memamerkan warna-warna terindahnya. Dirancang dengan design budaya China yang sangat kental, taman nasional yang terletak di dekat Gunung Shamao dan Gunung Qixing ini menawarkan pemandangan pegunungan yang megah dan udara yang sejuk."
   },
   {
    "n": 77,
@@ -1091,7 +1092,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
     "2 ½ jam"
    ],
    "a": 1,
-   "exp": "✅ (B) 依教材/導覽資料，從台北市中心到陽明山國家公園車程約半小時，故選 B。\n❌ (A) 1 小時過長。\n❌ (C) 2 小時明顯過長。\n❌ (D) 2.5 小時更不符合實際。\n📚 出處：陽明山國家公園交通資訊（車程約 30 分鐘）"
+   "exp": "✅ (B) 依教材/導覽資料，從台北市中心到陽明山國家公園車程約半小時，故選 B。\n❌ (A) 1 小時過長。\n❌ (C) 2 小時明顯過長。\n❌ (D) 2.5 小時更不符合實際。\n📚 出處：陽明山國家公園交通資訊（車程約 30 分鐘）",
+   "psg": "Jika pemandangan alam menjadi prioritas anda selama berlibur di Taipei, Yangmingshan National Park harus menjadi destinasi pertama yang tidak boleh dilewatkan. Taman yang terletak 30 menit perjalanan dari pusat kota ini dikelilingi tebing berbatu, padang rumput pegunungan, dan danau yang tenang. Waktu terbaik untuk mengunjunginya adalah sekitar bulan Februari dan Maret karena bunga sakura sedang bermekaran dan kebun bunga yang berwarna-warni sedang memamerkan warna-warna terindahnya. Dirancang dengan design budaya China yang sangat kental, taman nasional yang terletak di dekat Gunung Shamao dan Gunung Qixing ini menawarkan pemandangan pegunungan yang megah dan udara yang sejuk."
   },
   {
    "n": 78,
@@ -1105,7 +1107,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
     "Februari dan Maret"
    ],
    "a": 3,
-   "exp": "✅ (D) 陽明山花季以春季櫻花盛開聞名，二、三月為最佳賞花時節，故選 D。\n❌ (A) 十一、十二月非花期。\n❌ (B) 十、十一月為秋季，非花季。\n❌ (C) 一、二月雖近春天，但樱花最盛為二、三月。\n📚 出處：陽明山花季（二月至三月櫻花盛開）"
+   "exp": "✅ (D) 陽明山花季以春季櫻花盛開聞名，二、三月為最佳賞花時節，故選 D。\n❌ (A) 十一、十二月非花期。\n❌ (B) 十、十一月為秋季，非花季。\n❌ (C) 一、二月雖近春天，但樱花最盛為二、三月。\n📚 出處：陽明山花季（二月至三月櫻花盛開）",
+   "psg": "Jika pemandangan alam menjadi prioritas anda selama berlibur di Taipei, Yangmingshan National Park harus menjadi destinasi pertama yang tidak boleh dilewatkan. Taman yang terletak 30 menit perjalanan dari pusat kota ini dikelilingi tebing berbatu, padang rumput pegunungan, dan danau yang tenang. Waktu terbaik untuk mengunjunginya adalah sekitar bulan Februari dan Maret karena bunga sakura sedang bermekaran dan kebun bunga yang berwarna-warni sedang memamerkan warna-warna terindahnya. Dirancang dengan design budaya China yang sangat kental, taman nasional yang terletak di dekat Gunung Shamao dan Gunung Qixing ini menawarkan pemandangan pegunungan yang megah dan udara yang sejuk."
   },
   {
    "n": 79,
@@ -1119,7 +1122,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
     "Bunga warna-warni bermekaran pada saat anda berkunjung ke Yangmingshan National Park."
    ],
    "a": 0,
-   "exp": "✅ (A) 文中描述陽明山帶有濃厚中國文化風格的設計，「dirancang dengan design budaya China yang sangat kental」與文意相符。\n❌ (B) 文中陽明山鄰近紗帽山與七星山，非「遠離」。\n❌ (C) 文中櫻花於二、三月盛開，此選項與文意相反。\n❌ (D) 文中確有繽紛花卉綻放，然此非題目所述「中國文化設計」重點，且為正確敘述但非最佳答案。\n📚 出處：陽明山國家公園介紹（中國式庭園設計）"
+   "exp": "✅ (A) 文中描述陽明山帶有濃厚中國文化風格的設計，「dirancang dengan design budaya China yang sangat kental」與文意相符。\n❌ (B) 文中陽明山鄰近紗帽山與七星山，非「遠離」。\n❌ (C) 文中櫻花於二、三月盛開，此選項與文意相反。\n❌ (D) 文中確有繽紛花卉綻放，然此非題目所述「中國文化設計」重點，且為正確敘述但非最佳答案。\n📚 出處：陽明山國家公園介紹（中國式庭園設計）",
+   "psg": "Jika pemandangan alam menjadi prioritas anda selama berlibur di Taipei, Yangmingshan National Park harus menjadi destinasi pertama yang tidak boleh dilewatkan. Taman yang terletak 30 menit perjalanan dari pusat kota ini dikelilingi tebing berbatu, padang rumput pegunungan, dan danau yang tenang. Waktu terbaik untuk mengunjunginya adalah sekitar bulan Februari dan Maret karena bunga sakura sedang bermekaran dan kebun bunga yang berwarna-warni sedang memamerkan warna-warna terindahnya. Dirancang dengan design budaya China yang sangat kental, taman nasional yang terletak di dekat Gunung Shamao dan Gunung Qixing ini menawarkan pemandangan pegunungan yang megah dan udara yang sejuk."
   },
   {
    "n": 80,
@@ -1133,7 +1137,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
     "Karena bunga sakura sedang bermekaran, sehingga bulan Februari dan Maret adalah waktu yang terbaik"
    ],
    "a": 0,
-   "exp": "✅ (A) 題問「何者與文章不符」，文中陽明山被列為不可錯過的景點，選項 A「harus menjadi destinasi pertama yang patut dilewatkan」（應成為第一個可略過的景點）與文意相反，故為答案。\n❌ (B) 文中稱二、三月為最佳造訪時機，與文章相符。\n❌ (C) 文中提及中國文化風格設計，與文章相符。\n❌ (D) 文中因櫻花盛開而推薦二、三月，與文章相符。\n📚 出處：陽明山國家公園介紹（閱讀理解，判斷與文意不符者）"
+   "exp": "✅ (A) 題問「何者與文章不符」，文中陽明山被列為不可錯過的景點，選項 A「harus menjadi destinasi pertama yang patut dilewatkan」（應成為第一個可略過的景點）與文意相反，故為答案。\n❌ (B) 文中稱二、三月為最佳造訪時機，與文章相符。\n❌ (C) 文中提及中國文化風格設計，與文章相符。\n❌ (D) 文中因櫻花盛開而推薦二、三月，與文章相符。\n📚 出處：陽明山國家公園介紹（閱讀理解，判斷與文意不符者）",
+   "psg": "Jika pemandangan alam menjadi prioritas anda selama berlibur di Taipei, Yangmingshan National Park harus menjadi destinasi pertama yang tidak boleh dilewatkan. Taman yang terletak 30 menit perjalanan dari pusat kota ini dikelilingi tebing berbatu, padang rumput pegunungan, dan danau yang tenang. Waktu terbaik untuk mengunjunginya adalah sekitar bulan Februari dan Maret karena bunga sakura sedang bermekaran dan kebun bunga yang berwarna-warni sedang memamerkan warna-warna terindahnya. Dirancang dengan design budaya China yang sangat kental, taman nasional yang terletak di dekat Gunung Shamao dan Gunung Qixing ini menawarkan pemandangan pegunungan yang megah dan udara yang sejuk."
   }
  ]
 };

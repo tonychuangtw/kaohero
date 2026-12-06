@@ -513,7 +513,7 @@ window.APP_EXAM_PAPERS['jud-105-1-judb003'] = {
     "endure",
     "inform",
     "embark",
-    "involve請依下文回答第 37 題至第 40 題The word most often used to describe the region of Cappadocia is “otherworldly”. 37 in central Anatolia"
+    "involve"
    ],
    "a": 2,
    "exp": "✅ (C) 「embark on」是展開、著手（旅程或事業），「embark on the journey of…」是固定搭配。句意：大學畢業後決定去巴黎，展開成為糕點師的旅程。\n❌ (A) 「endure」是忍受，是及物動詞，不接 on。\n❌ (B) 「inform」是通知，「inform on」是告發某人，語意不合。\n❌ (D) 「involve」是牽涉、包含，不接 on，也不符合句意。\n📚 出處：英文動詞片語（embark on）"
@@ -522,141 +522,132 @@ window.APP_EXAM_PAPERS['jud-105-1-judb003'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Placed",
+    "Located",
+    "Inhabited",
+    "Resided"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/105120_501_0410_37.webp"
+   "psg": "The word most often used to describe the region of Cappadocia is “otherworldly”. 37 in central Anatolia about 290 kilometers southeast of the Turkish capital of Ankara, Cappadocia attracts tourists by offering an interesting side trip from the usual tour of the Mediterranean coast. In Cappadocia, you can find a rich diversity of sites from various periods, from the time of the Hitties (enemies to the ancient Egyptians) to 38 of the early Christians and to the 13th century Great Silk Road era. But most of what is unique here stems from 39 geological history. Volcanic 40 over the last 10 million years covered the area in ashes, which became compacted to form a soft, porous rock called tuff."
   },
   {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "which",
+    "that",
+    "what",
+    "where"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/105120_501_0410_38.webp"
+   "psg": "The word most often used to describe the region of Cappadocia is “otherworldly”. 37 in central Anatolia about 290 kilometers southeast of the Turkish capital of Ankara, Cappadocia attracts tourists by offering an interesting side trip from the usual tour of the Mediterranean coast. In Cappadocia, you can find a rich diversity of sites from various periods, from the time of the Hitties (enemies to the ancient Egyptians) to 38 of the early Christians and to the 13th century Great Silk Road era. But most of what is unique here stems from 39 geological history. Volcanic 40 over the last 10 million years covered the area in ashes, which became compacted to form a soft, porous rock called tuff."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "her",
+    "its",
+    "their",
+    "his"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/105120_501_0410_39.webp"
+   "psg": "The word most often used to describe the region of Cappadocia is “otherworldly”. 37 in central Anatolia about 290 kilometers southeast of the Turkish capital of Ankara, Cappadocia attracts tourists by offering an interesting side trip from the usual tour of the Mediterranean coast. In Cappadocia, you can find a rich diversity of sites from various periods, from the time of the Hitties (enemies to the ancient Egyptians) to 38 of the early Christians and to the 13th century Great Silk Road era. But most of what is unique here stems from 39 geological history. Volcanic 40 over the last 10 million years covered the area in ashes, which became compacted to form a soft, porous rock called tuff."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "breakdowns",
+    "outcomes",
+    "explorations",
+    "eruptions"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/105120_501_0410_40.webp"
+   "psg": "The word most often used to describe the region of Cappadocia is “otherworldly”. 37 in central Anatolia about 290 kilometers southeast of the Turkish capital of Ankara, Cappadocia attracts tourists by offering an interesting side trip from the usual tour of the Mediterranean coast. In Cappadocia, you can find a rich diversity of sites from various periods, from the time of the Hitties (enemies to the ancient Egyptians) to 38 of the early Christians and to the 13th century Great Silk Road era. But most of what is unique here stems from 39 geological history. Volcanic 40 over the last 10 million years covered the area in ashes, which became compacted to form a soft, porous rock called tuff."
   },
   {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "preferred",
+    "occurred",
+    "happened",
+    "tended"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105120_501_0410_41.webp",
-   "exp": "✅ (C) 「happen to V」是碰巧做某事。句意：他在思考退休生活時，碰巧聽到市政府推出的市民農夫計畫。\n❌ (A) 「prefer to」是比較喜歡，「偏好聽到」與上下文不連貫。\n❌ (B) 「occur」不能接人當主詞再接不定詞；要說「It occurred to him that…」。\n❌ (D) 「tend to」是傾向於，表示習慣，不符合一次性聽聞的情境。\n📚 出處：英文文法（happen to + 原形動詞）；克漏字"
+   "exp": "✅ (C) 「happen to V」是碰巧做某事。句意：他在思考退休生活時，碰巧聽到市政府推出的市民農夫計畫。\n❌ (A) 「prefer to」是比較喜歡，「偏好聽到」與上下文不連貫。\n❌ (B) 「occur」不能接人當主詞再接不定詞；要說「It occurred to him that…」。\n❌ (D) 「tend to」是傾向於，表示習慣，不符合一次性聽聞的情境。\n📚 出處：英文文法（happen to + 原形動詞）；克漏字",
+   "psg": "In early 2011, former police officer Lin Jsung-yi began thinking about how he would spend his free time after he retired in March that year. As he was pondering, he 41 to hear about a citizen farmers program launched by the city government that allowed local residents to grow produce on plots of land rent-free for six months. He quickly 42 for the program and by July 2011 began his life as an urban farmer. “I thought I would just 43 .” Lin recalls. “But after I started, my interest in gardening grew. Seeing the plants get taller and larger each day gave me a great sense of achievement.” After Lin’s rent-free farming ended in December 2011, he decided to rent a new 44 directly from the landowner and continue what had become his favorite activity. Now he spends one to two hours every morning and at least half a day every weekend working on his farm, doing whatever is necessary: plowing, planting, watering, 45 , weeding, etc. For him, urban farming has not only filled his free time after retirement, but given him the spiritual rewards that he has never experienced before."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "gave in",
+    "worked out",
+    "put down",
+    "signed up"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/105120_501_0410_42.webp",
-   "exp": "✅ (D) 「sign up for」是報名參加。他很快報名了這個計畫，2011年7月就開始當城市農夫。\n❌ (A) 「give in」是屈服、讓步，不符句意。\n❌ (B) 「work out」是解決、運動、成功，「work out for the program」語意不通。\n❌ (C) 「put down」是放下、鎮壓、記下，與報名無關。\n📚 出處：英文片語動詞（sign up for）；克漏字"
+   "exp": "✅ (D) 「sign up for」是報名參加。他很快報名了這個計畫，2011年7月就開始當城市農夫。\n❌ (A) 「give in」是屈服、讓步，不符句意。\n❌ (B) 「work out」是解決、運動、成功，「work out for the program」語意不通。\n❌ (C) 「put down」是放下、鎮壓、記下，與報名無關。\n📚 出處：英文片語動詞（sign up for）；克漏字",
+   "psg": "In early 2011, former police officer Lin Jsung-yi began thinking about how he would spend his free time after he retired in March that year. As he was pondering, he 41 to hear about a citizen farmers program launched by the city government that allowed local residents to grow produce on plots of land rent-free for six months. He quickly 42 for the program and by July 2011 began his life as an urban farmer. “I thought I would just 43 .” Lin recalls. “But after I started, my interest in gardening grew. Seeing the plants get taller and larger each day gave me a great sense of achievement.” After Lin’s rent-free farming ended in December 2011, he decided to rent a new 44 directly from the landowner and continue what had become his favorite activity. Now he spends one to two hours every morning and at least half a day every weekend working on his farm, doing whatever is necessary: plowing, planting, watering, 45 , weeding, etc. For him, urban farming has not only filled his free time after retirement, but given him the spiritual rewards that he has never experienced before."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "give it a try",
+    "get it over with",
+    "let it go",
+    "put it away"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/105120_501_0410_43.webp",
-   "exp": "✅ (A) 「give it a try」是試試看。下文說「但開始後我對園藝越來越有興趣」，可知他原本只是想試試看。\n❌ (B) 「get it over with」是把（討厭的事）趕快做完，與後文興趣漸增不符。\n❌ (C) 「let it go」是放手、算了，與參加計畫的行動矛盾。\n❌ (D) 「put it away」是收起來，不合句意。\n📚 出處：英文慣用語（give it a try）；克漏字"
+   "exp": "✅ (A) 「give it a try」是試試看。下文說「但開始後我對園藝越來越有興趣」，可知他原本只是想試試看。\n❌ (B) 「get it over with」是把（討厭的事）趕快做完，與後文興趣漸增不符。\n❌ (C) 「let it go」是放手、算了，與參加計畫的行動矛盾。\n❌ (D) 「put it away」是收起來，不合句意。\n📚 出處：英文慣用語（give it a try）；克漏字",
+   "psg": "In early 2011, former police officer Lin Jsung-yi began thinking about how he would spend his free time after he retired in March that year. As he was pondering, he 41 to hear about a citizen farmers program launched by the city government that allowed local residents to grow produce on plots of land rent-free for six months. He quickly 42 for the program and by July 2011 began his life as an urban farmer. “I thought I would just 43 .” Lin recalls. “But after I started, my interest in gardening grew. Seeing the plants get taller and larger each day gave me a great sense of achievement.” After Lin’s rent-free farming ended in December 2011, he decided to rent a new 44 directly from the landowner and continue what had become his favorite activity. Now he spends one to two hours every morning and at least half a day every weekend working on his farm, doing whatever is necessary: plowing, planting, watering, 45 , weeding, etc. For him, urban farming has not only filled his free time after retirement, but given him the spiritual rewards that he has never experienced before."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "asset",
+    "cube",
+    "plot",
+    "block"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105120_501_0410_44.webp",
-   "exp": "✅ (C) 「plot」是一小塊地。前文提到「plots of land rent-free」，免租期結束後他向地主另租一塊新地，前後呼應。\n❌ (A) 「asset」是資產，範圍太廣，不能具體指種菜的土地。\n❌ (B) 「cube」是立方體，與土地無關。\n❌ (D) 「block」是街區或塊狀物，不用來指耕地。\n📚 出處：英文字彙（名詞 plot of land）；克漏字"
+   "exp": "✅ (C) 「plot」是一小塊地。前文提到「plots of land rent-free」，免租期結束後他向地主另租一塊新地，前後呼應。\n❌ (A) 「asset」是資產，範圍太廣，不能具體指種菜的土地。\n❌ (B) 「cube」是立方體，與土地無關。\n❌ (D) 「block」是街區或塊狀物，不用來指耕地。\n📚 出處：英文字彙（名詞 plot of land）；克漏字",
+   "psg": "In early 2011, former police officer Lin Jsung-yi began thinking about how he would spend his free time after he retired in March that year. As he was pondering, he 41 to hear about a citizen farmers program launched by the city government that allowed local residents to grow produce on plots of land rent-free for six months. He quickly 42 for the program and by July 2011 began his life as an urban farmer. “I thought I would just 43 .” Lin recalls. “But after I started, my interest in gardening grew. Seeing the plants get taller and larger each day gave me a great sense of achievement.” After Lin’s rent-free farming ended in December 2011, he decided to rent a new 44 directly from the landowner and continue what had become his favorite activity. Now he spends one to two hours every morning and at least half a day every weekend working on his farm, doing whatever is necessary: plowing, planting, watering, 45 , weeding, etc. For him, urban farming has not only filled his free time after retirement, but given him the spiritual rewards that he has never experienced before."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "approaching",
+    "fertilizing",
+    "colliding",
+    "mourning"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/105120_501_0410_45.webp",
-   "exp": "✅ (B) 「fertilizing」是施肥，與犁田、種植、澆水、除草同屬耕作工作。\n❌ (A) 「approaching」是接近，不是農務。\n❌ (C) 「colliding」是碰撞，與耕作無關。\n❌ (D) 「mourning」是哀悼，與耕作無關。\n📚 出處：英文字彙（農務相關動名詞）；克漏字"
+   "exp": "✅ (B) 「fertilizing」是施肥，與犁田、種植、澆水、除草同屬耕作工作。\n❌ (A) 「approaching」是接近，不是農務。\n❌ (C) 「colliding」是碰撞，與耕作無關。\n❌ (D) 「mourning」是哀悼，與耕作無關。\n📚 出處：英文字彙（農務相關動名詞）；克漏字",
+   "psg": "In early 2011, former police officer Lin Jsung-yi began thinking about how he would spend his free time after he retired in March that year. As he was pondering, he 41 to hear about a citizen farmers program launched by the city government that allowed local residents to grow produce on plots of land rent-free for six months. He quickly 42 for the program and by July 2011 began his life as an urban farmer. “I thought I would just 43 .” Lin recalls. “But after I started, my interest in gardening grew. Seeing the plants get taller and larger each day gave me a great sense of achievement.” After Lin’s rent-free farming ended in December 2011, he decided to rent a new 44 directly from the landowner and continue what had become his favorite activity. Now he spends one to two hours every morning and at least half a day every weekend working on his farm, doing whatever is necessary: plowing, planting, watering, 45 , weeding, etc. For him, urban farming has not only filled his free time after retirement, but given him the spiritual rewards that he has never experienced before."
   },
   {
    "n": 46,

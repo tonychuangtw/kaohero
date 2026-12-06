@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic002'] = {
     "visual",
     "auditory",
     "odorous",
-    "tactile請依下文回答第 41 題至第 45 題：About 20 minutes west of Quebec City in Canada, there is a unique place—the only hotel in North America made"
+    "tactile"
    ],
    "a": 0,
    "exp": "✅ (A) 「visual」意為視覺的。朋友透過觀看社群網站的大頭照形成對你的印象，因此照片是個人形象的視覺呈現。\n❌ (B) 「auditory」指聽覺的，適合描述聲音。\n❌ (C) 「odorous」指有氣味的，照片並非透過嗅覺傳遞形象。\n❌ (D) 「tactile」指觸覺的，例如用手感受到物體的質地。\n📚 出處：英語感官形容詞——「visual、auditory、odorous、tactile」"
@@ -578,81 +578,76 @@ window.APP_EXAM_PAPERS['rai-109-1-raic002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "according to",
+    "in addition to",
+    "because of",
+    "on behalf of"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/109070_901_0205_41.webp",
-   "exp": "✅ (C) 「This」指前句所說的室內比室外暖。接下來提到牆厚達120公分，因此用「because of the walls」說明原因。\n❌ (A) 「according to」指「根據」，用來交代消息或判斷的依據。\n❌ (B) 「in addition to」指「除了……之外還有」，用來增加項目。\n❌ (D) 「on behalf of」指「代表」，通常用於代表某人或團體行事。\n📚 出處：英語原因介系詞片語——「because of＋名詞」"
+   "exp": "✅ (C) 「This」指前句所說的室內比室外暖。接下來提到牆厚達120公分，因此用「because of the walls」說明原因。\n❌ (A) 「according to」指「根據」，用來交代消息或判斷的依據。\n❌ (B) 「in addition to」指「除了……之外還有」，用來增加項目。\n❌ (D) 「on behalf of」指「代表」，通常用於代表某人或團體行事。\n📚 出處：英語原因介系詞片語——「because of＋名詞」",
+   "psg": "About 20 minutes west of Quebec City in Canada, there is a unique place—the only hotel in North America made entirely of ice and snow. It was freezing. The outside temperature was -28ºC! But it was warmer inside than outside— about 14ºC. This is 41 the walls. They are 120 centimeters 42 . And the hotel was absolutely wonderful! The floors and ceilings were ice. There were beautiful ice sculptures everywhere. There were also two art galleries, a movie theater, a skating rink, and a wedding chapel. 43 the drinking glasses were made of ice! And in the rooms? Yes, the beds were made of ice. Hotel guests slept 44 a cozy sleeping bag on a mattress. It was a lot of fun! They build the ice hotel every year in December, and guests can stay there from January to March. In past years, more than 4,000 guests stayed 45 one night. Beaches, mountains, lakes, museums--boring! The place to go is the ice hotel."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "thick",
+    "thickness",
+    "thickening",
+    "thickly"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/109070_901_0205_42.webp",
-   "exp": "✅ (A) 「120 centimeters thick」就是「120公分厚」。英文描述尺寸時，可用「數量＋單位＋形容詞」，此處的「thick」說明牆的厚度。\n❌ (B) 「thickness」是名詞，須改用「120 centimeters in thickness」。\n❌ (C) 「thickening」表示增厚的過程，句中只在陳述尺寸。\n❌ (D) 「thickly」是副詞，不能在此充當描述牆壁尺寸的形容詞。\n📚 出處：英語度量句型——「數量＋單位＋形容詞」"
+   "exp": "✅ (A) 「120 centimeters thick」就是「120公分厚」。英文描述尺寸時，可用「數量＋單位＋形容詞」，此處的「thick」說明牆的厚度。\n❌ (B) 「thickness」是名詞，須改用「120 centimeters in thickness」。\n❌ (C) 「thickening」表示增厚的過程，句中只在陳述尺寸。\n❌ (D) 「thickly」是副詞，不能在此充當描述牆壁尺寸的形容詞。\n📚 出處：英語度量句型——「數量＋單位＋形容詞」",
+   "psg": "About 20 minutes west of Quebec City in Canada, there is a unique place—the only hotel in North America made entirely of ice and snow. It was freezing. The outside temperature was -28ºC! But it was warmer inside than outside— about 14ºC. This is 41 the walls. They are 120 centimeters 42 . And the hotel was absolutely wonderful! The floors and ceilings were ice. There were beautiful ice sculptures everywhere. There were also two art galleries, a movie theater, a skating rink, and a wedding chapel. 43 the drinking glasses were made of ice! And in the rooms? Yes, the beds were made of ice. Hotel guests slept 44 a cozy sleeping bag on a mattress. It was a lot of fun! They build the ice hotel every year in December, and guests can stay there from January to March. In past years, more than 4,000 guests stayed 45 one night. Beaches, mountains, lakes, museums--boring! The place to go is the ice hotel."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "But",
+    "Despite",
+    "Even",
+    "However"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/109070_901_0205_43.webp",
-   "exp": "✅ (C) 「Even the drinking glasses」意為「連喝水的杯子都……」。前文已提到冰地板和冰雕，作者再舉冰杯，強調這個令人意外的例子。\n❌ (A) 「But」表示轉折，冰杯與前面的冰製物品沒有相反關係。\n❌ (B) 「Despite」意為「儘管」，是介系詞，不能直接引介此處的完整子句。\n❌ (D) 「However」表示「然而」，也無法表達「連……都」的遞進語氣。\n📚 出處：英語焦點副詞——「even」強調出乎意料的例子"
+   "exp": "✅ (C) 「Even the drinking glasses」意為「連喝水的杯子都……」。前文已提到冰地板和冰雕，作者再舉冰杯，強調這個令人意外的例子。\n❌ (A) 「But」表示轉折，冰杯與前面的冰製物品沒有相反關係。\n❌ (B) 「Despite」意為「儘管」，是介系詞，不能直接引介此處的完整子句。\n❌ (D) 「However」表示「然而」，也無法表達「連……都」的遞進語氣。\n📚 出處：英語焦點副詞——「even」強調出乎意料的例子",
+   "psg": "About 20 minutes west of Quebec City in Canada, there is a unique place—the only hotel in North America made entirely of ice and snow. It was freezing. The outside temperature was -28ºC! But it was warmer inside than outside— about 14ºC. This is 41 the walls. They are 120 centimeters 42 . And the hotel was absolutely wonderful! The floors and ceilings were ice. There were beautiful ice sculptures everywhere. There were also two art galleries, a movie theater, a skating rink, and a wedding chapel. 43 the drinking glasses were made of ice! And in the rooms? Yes, the beds were made of ice. Hotel guests slept 44 a cozy sleeping bag on a mattress. It was a lot of fun! They build the ice hotel every year in December, and guests can stay there from January to March. In past years, more than 4,000 guests stayed 45 one night. Beaches, mountains, lakes, museums--boring! The place to go is the ice hotel."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "about",
+    "at",
+    "in",
+    "until"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/109070_901_0205_44.webp",
-   "exp": "✅ (C) 旅客睡在睡袋「裡面」，所以用「in a cozy sleeping bag」。後面的「on a mattress」則說明睡袋和人都在床墊上。\n❌ (A) 「about」可表示「關於」或「大約」，無法表達睡在袋內。\n❌ (B) 「at」常把地點視為一個位置，不能表現睡袋包住身體的關係。\n❌ (D) 「until」表示「直到某個時間」，睡袋不是時間終點。\n📚 出處：英語位置介系詞——「in」表內部與「on」表接觸面"
+   "exp": "✅ (C) 旅客睡在睡袋「裡面」，所以用「in a cozy sleeping bag」。後面的「on a mattress」則說明睡袋和人都在床墊上。\n❌ (A) 「about」可表示「關於」或「大約」，無法表達睡在袋內。\n❌ (B) 「at」常把地點視為一個位置，不能表現睡袋包住身體的關係。\n❌ (D) 「until」表示「直到某個時間」，睡袋不是時間終點。\n📚 出處：英語位置介系詞——「in」表內部與「on」表接觸面",
+   "psg": "About 20 minutes west of Quebec City in Canada, there is a unique place—the only hotel in North America made entirely of ice and snow. It was freezing. The outside temperature was -28ºC! But it was warmer inside than outside— about 14ºC. This is 41 the walls. They are 120 centimeters 42 . And the hotel was absolutely wonderful! The floors and ceilings were ice. There were beautiful ice sculptures everywhere. There were also two art galleries, a movie theater, a skating rink, and a wedding chapel. 43 the drinking glasses were made of ice! And in the rooms? Yes, the beds were made of ice. Hotel guests slept 44 a cozy sleeping bag on a mattress. It was a lot of fun! They build the ice hotel every year in December, and guests can stay there from January to March. In past years, more than 4,000 guests stayed 45 one night. Beaches, mountains, lakes, museums--boring! The place to go is the ice hotel."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "at least",
+    "at once",
+    "at hand",
+    "at present"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/109070_901_0205_45.webp",
-   "exp": "✅ (A) 「at least one night」指「至少一晚」，設定住宿天數的下限。前面的「more than 4,000」說的是人數，兩個數量各有修飾語。\n❌ (B) 「at once」意為立刻或同時，無法修飾一晚以表示最低天數。\n❌ (C) 「at hand」意為在手邊或即將到來，與住宿長短無關。\n❌ (D) 「at present」意為目前，與句首表示過去的時間不合。\n📚 出處：英語數量片語——「at least」表示下限"
+   "exp": "✅ (A) 「at least one night」指「至少一晚」，設定住宿天數的下限。前面的「more than 4,000」說的是人數，兩個數量各有修飾語。\n❌ (B) 「at once」意為立刻或同時，無法修飾一晚以表示最低天數。\n❌ (C) 「at hand」意為在手邊或即將到來，與住宿長短無關。\n❌ (D) 「at present」意為目前，與句首表示過去的時間不合。\n📚 出處：英語數量片語——「at least」表示下限",
+   "psg": "About 20 minutes west of Quebec City in Canada, there is a unique place—the only hotel in North America made entirely of ice and snow. It was freezing. The outside temperature was -28ºC! But it was warmer inside than outside— about 14ºC. This is 41 the walls. They are 120 centimeters 42 . And the hotel was absolutely wonderful! The floors and ceilings were ice. There were beautiful ice sculptures everywhere. There were also two art galleries, a movie theater, a skating rink, and a wedding chapel. 43 the drinking glasses were made of ice! And in the rooms? Yes, the beds were made of ice. Hotel guests slept 44 a cozy sleeping bag on a mattress. It was a lot of fun! They build the ice hotel every year in December, and guests can stay there from January to March. In past years, more than 4,000 guests stayed 45 one night. Beaches, mountains, lakes, museums--boring! The place to go is the ice hotel."
   },
   {
    "n": 46,

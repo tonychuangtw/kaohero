@@ -608,7 +608,7 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
     "It takes more than a poor memory to forgive other people and forget the hateful things they did to us.",
     "Even with a poor memory, we won’t be able to forgive others for the hateful things they did to us unless we havea forgiving nature.",
     "A forgiving nature and a poor memory work hand in hand to help people forgive others for the hateful thingsthey did to us.",
-    "Even before we can truly forgive others, it will be hard for us to forget the hateful things they did to us.Do you wear a mask? I’m not talking about a Halloween mask of the killer from Scream or anything. I’m talking"
+    "Even before we can truly forgive others, it will be hard for us to forget the hateful things they did to us."
    ],
    "a": 1
   },
@@ -624,7 +624,8 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
     "Wanting to be somebody else"
    ],
    "a": 3,
-   "exp": "✅ (D) 第二段說作者先決定想讓別人如何看待自己，再配合那個形象穿衣、說笑和交友。戴面具的動機是想成為另一種人。\n❌ (A) 第一段用萬聖節面具帶出話題，並已排除字面意思。\n❌ (B) 展現真實性情是摘下面具後的改變，時間順序相反。\n❌ (C) 作者談的是自己想給人的印象，文中沒有提及父母施壓。\n📚 出處：本卷面具題組第二段，閱讀理解之人物動機"
+   "exp": "✅ (D) 第二段說作者先決定想讓別人如何看待自己，再配合那個形象穿衣、說笑和交友。戴面具的動機是想成為另一種人。\n❌ (A) 第一段用萬聖節面具帶出話題，並已排除字面意思。\n❌ (B) 展現真實性情是摘下面具後的改變，時間順序相反。\n❌ (C) 作者談的是自己想給人的印象，文中沒有提及父母施壓。\n📚 出處：本卷面具題組第二段，閱讀理解之人物動機",
+   "psg": "Do you wear a mask? I’m not talking about a Halloween mask of the killer from Scream or anything. I’m talking about going out of your way to look different on the outside than how you feel on the inside. These masks can be made up of many different things: the way you dress, the way you act, and the people you hang out with. I used to wear many masks. I decided how I wanted to be perceived, and then did what I needed to do to get that image across, whether it was wearing certain clothes, or laughing at things that weren’t funny, or hanging around with a certain group of people even if they weren’t the ones I felt I had the most in common with. But at the end of the day, I couldn’t change who I was. Wearing these masks just left me feeling more frustrated than ever that I wasn’t the person I thought I should be. In fact the person I thought I should be didn’t exist. I’ve finally stopped wearing masks, and realized it’s a lot easier to breathe without doing it through a piece of plastic. The best part is to find that people actually like me for who I am, when I let my true colors show."
   },
   {
    "n": 45,
@@ -638,7 +639,8 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
     "Hanging out with people one likes"
    ],
    "a": 1,
-   "exp": "✅ (B) 作者把外在表現與內心感受不一致比作戴面具。說出自己根本不相信的話，正符合這個定義。\n❌ (A) 為了舒服而選衣服，符合個人感受，沒有刻意裝扮成他人的意思。\n❌ (C) 覺得好笑而笑是真實反應。作者舉的例子是明明不好笑卻裝笑。\n❌ (D) 和喜歡的人來往反映真實喜好，與為了形象而刻意選擇朋友圈不同。\n📚 出處：本卷面具題組第一、二段，依文中定義判斷事例"
+   "exp": "✅ (B) 作者把外在表現與內心感受不一致比作戴面具。說出自己根本不相信的話，正符合這個定義。\n❌ (A) 為了舒服而選衣服，符合個人感受，沒有刻意裝扮成他人的意思。\n❌ (C) 覺得好笑而笑是真實反應。作者舉的例子是明明不好笑卻裝笑。\n❌ (D) 和喜歡的人來往反映真實喜好，與為了形象而刻意選擇朋友圈不同。\n📚 出處：本卷面具題組第一、二段，依文中定義判斷事例",
+   "psg": "Do you wear a mask? I’m not talking about a Halloween mask of the killer from Scream or anything. I’m talking about going out of your way to look different on the outside than how you feel on the inside. These masks can be made up of many different things: the way you dress, the way you act, and the people you hang out with. I used to wear many masks. I decided how I wanted to be perceived, and then did what I needed to do to get that image across, whether it was wearing certain clothes, or laughing at things that weren’t funny, or hanging around with a certain group of people even if they weren’t the ones I felt I had the most in common with. But at the end of the day, I couldn’t change who I was. Wearing these masks just left me feeling more frustrated than ever that I wasn’t the person I thought I should be. In fact the person I thought I should be didn’t exist. I’ve finally stopped wearing masks, and realized it’s a lot easier to breathe without doing it through a piece of plastic. The best part is to find that people actually like me for who I am, when I let my true colors show."
   },
   {
    "n": 46,
@@ -652,7 +654,8 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
     "The people he or she wanted to make friends with did not exist."
    ],
    "a": 1,
-   "exp": "✅ (B) 第二段末指出，作者以為自己應該成為的那個人根本不存在。刻意模仿這個理想形象，也無法改變真實的自己，因而感到挫折。\n❌ (A) 作者確實做得到刻意裝笑等行為，感到挫折的原因在於追求的形象。\n❌ (C) 衣服只是塑造形象的工具，文中未說衣服不存在。\n❌ (D) 作者確實曾和特定群體交往，困難不在於找不到這些人。\n📚 出處：本卷面具題組第二段，閱讀理解之因果與指涉"
+   "exp": "✅ (B) 第二段末指出，作者以為自己應該成為的那個人根本不存在。刻意模仿這個理想形象，也無法改變真實的自己，因而感到挫折。\n❌ (A) 作者確實做得到刻意裝笑等行為，感到挫折的原因在於追求的形象。\n❌ (C) 衣服只是塑造形象的工具，文中未說衣服不存在。\n❌ (D) 作者確實曾和特定群體交往，困難不在於找不到這些人。\n📚 出處：本卷面具題組第二段，閱讀理解之因果與指涉",
+   "psg": "Do you wear a mask? I’m not talking about a Halloween mask of the killer from Scream or anything. I’m talking about going out of your way to look different on the outside than how you feel on the inside. These masks can be made up of many different things: the way you dress, the way you act, and the people you hang out with. I used to wear many masks. I decided how I wanted to be perceived, and then did what I needed to do to get that image across, whether it was wearing certain clothes, or laughing at things that weren’t funny, or hanging around with a certain group of people even if they weren’t the ones I felt I had the most in common with. But at the end of the day, I couldn’t change who I was. Wearing these masks just left me feeling more frustrated than ever that I wasn’t the person I thought I should be. In fact the person I thought I should be didn’t exist. I’ve finally stopped wearing masks, and realized it’s a lot easier to breathe without doing it through a piece of plastic. The best part is to find that people actually like me for who I am, when I let my true colors show."
   },
   {
    "n": 47,
@@ -666,55 +669,53 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
     "A Halloween make-up"
    ],
    "a": 2,
-   "exp": "✅ (C) 「a piece of plastic」延續全文的面具比喻，指作者為迎合他人目光而塑造的虛假形象。拿掉它便能自在呼吸、展現真實性情。\n❌ (A) 全文在談刻意偽裝自己，沒有討論布料。\n❌ (B) 呼吸變得容易是卸下偽裝的感受，文中沒有使用氧氣面罩的情節。\n❌ (D) 作者在開頭已說明，這裡的面具與萬聖節裝扮無關。\n📚 出處：本卷面具題組第三段，延伸比喻與詞語指涉"
+   "exp": "✅ (C) 「a piece of plastic」延續全文的面具比喻，指作者為迎合他人目光而塑造的虛假形象。拿掉它便能自在呼吸、展現真實性情。\n❌ (A) 全文在談刻意偽裝自己，沒有討論布料。\n❌ (B) 呼吸變得容易是卸下偽裝的感受，文中沒有使用氧氣面罩的情節。\n❌ (D) 作者在開頭已說明，這裡的面具與萬聖節裝扮無關。\n📚 出處：本卷面具題組第三段，延伸比喻與詞語指涉",
+   "psg": "Do you wear a mask? I’m not talking about a Halloween mask of the killer from Scream or anything. I’m talking about going out of your way to look different on the outside than how you feel on the inside. These masks can be made up of many different things: the way you dress, the way you act, and the people you hang out with. I used to wear many masks. I decided how I wanted to be perceived, and then did what I needed to do to get that image across, whether it was wearing certain clothes, or laughing at things that weren’t funny, or hanging around with a certain group of people even if they weren’t the ones I felt I had the most in common with. But at the end of the day, I couldn’t change who I was. Wearing these masks just left me feeling more frustrated than ever that I wasn’t the person I thought I should be. In fact the person I thought I should be didn’t exist. I’ve finally stopped wearing masks, and realized it’s a lot easier to breathe without doing it through a piece of plastic. The best part is to find that people actually like me for who I am, when I let my true colors show."
   },
   {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "A. The money to be made from ethanol is driving farmers to plant more corn and switch lands from other crops.B. Ethanol also can be made from materials such as wood and grasses.C. The boom in corn demand helps boost the farm economies in many states.D. The ripples of rising corn prices have also spread beyond America’s borders.",
+   "q": "依短文選出第 48 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "The money to be made from ethanol is driving farmers to plant more corn and switch lands from other crops.",
+    "Ethanol also can be made from materials such as wood and grasses.",
+    "The boom in corn demand helps boost the farm economies in many states.",
+    "The ripples of rising corn prices have also spread beyond America’s borders."
    ],
-   "needfig": true,
-   "fig": "img/q/102120_301_0105_48.webp",
    "a": 1,
-   "exp": "✅ (B) 前句列出美國用玉米、巴西用甘蔗製造乙醇。「also」接著補充木材與草類也可當原料，延續整段主題。\n❌ (A) 農民因利潤而改種玉米，談的是種植決策，沒有補充原料種類。\n❌ (C) 玉米需求帶動各州農業經濟，焦點已轉為經濟效益。\n❌ (D) 玉米漲價波及國外，需要先有價格上漲的前文，此處尚未談到價格。\n📚 出處：本卷乙醇題組第二段，篇章結構之同類舉例與遞加"
+   "exp": "✅ (B) 前句列出美國用玉米、巴西用甘蔗製造乙醇。「also」接著補充木材與草類也可當原料，延續整段主題。\n❌ (A) 農民因利潤而改種玉米，談的是種植決策，沒有補充原料種類。\n❌ (C) 玉米需求帶動各州農業經濟，焦點已轉為經濟效益。\n❌ (D) 玉米漲價波及國外，需要先有價格上漲的前文，此處尚未談到價格。\n📚 出處：本卷乙醇題組第二段，篇章結構之同類舉例與遞加",
+   "psg": "各題答案內容不重複 While the appeal of a renewable, home-grown alternative to foreign oil has put ethanol front and center in US energy policy discussions, the fuel still faces critics who question its feasibility as a replacement for oil and its impact on the environment. Ethanol is an alcohol-based fuel generally made from the starch or sugars in crops like corn, barley, sugar cane, and sugar beets. Almost all of the ethanol produced in the United States comes from corn, while Brazil—the second-largest producer of ethanol—uses sugar cane. 48 Ethanol use has increased in the past decade. It is now available at nearly 1,200 pumps in the States. 49 President Bush called in January 2007 for mandatory alternative fuel use to grow to 35 billion gallons by 2017. However, not all analysts think that ethanol is the answer to America’s energy needs, despite increased ethanol use. While proponents stress ethanol’s benefits for reducing dependence on fossil fuels, critics say that it takes a significant amount of “old” energy resources to produce it. Moreover, to support ethanol production, American government provides a 51-cent subsidy to refineries for every gallon of ethanol blended into gasoline. Critics say that government support has increased pressure on corn production, while driving up the cost of corn and diverting an increasing proportion of the corn crop for the fuel. 50 In Mexico, the price of tortillas, traditionally made with corn and a staple of the Mexican diet, tripled during the latter half of 2006, according to a recent Washington Post article. Another expert also expressed concern that the demand for sugar cane for ethanol could result in the destruction of the Amazon rainforest."
   },
   {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "A. Ethanol also can be made from materials such as wood and grasses.B. Just last year alone, the United States produced almost 5 billion gallons of the fuel.C. That number will likely grow.D. The ripples of rising corn prices have also spread beyond America’s borders.",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Ethanol also can be made from materials such as wood and grasses.",
+    "Just last year alone, the United States produced almost 5 billion gallons of the fuel.",
+    "That number will likely grow.",
+    "The ripples of rising corn prices have also spread beyond America’s borders."
    ],
-   "needfig": true,
-   "fig": "img/q/102120_301_0105_49.webp",
    "a": 2,
-   "exp": "✅ (C) 「That number」回指前句全美近1,200座供應乙醇的加油泵。「will likely grow」預測數量上升，接到下句擴大替代燃料使用的政策目標。\n❌ (A) 木材和草類是原料，屬於上一段的主題。\n❌ (B) 去年的產量雖與乙醇有關，卻從加油泵數量跳到另一項過去統計，銜接較弱。\n❌ (D) 前後句都在談美國乙醇使用情況，尚未討論玉米價格的跨國影響。\n📚 出處：本卷乙醇題組第三段，指示詞回指與時態銜接"
+   "exp": "✅ (C) 「That number」回指前句全美近1,200座供應乙醇的加油泵。「will likely grow」預測數量上升，接到下句擴大替代燃料使用的政策目標。\n❌ (A) 木材和草類是原料，屬於上一段的主題。\n❌ (B) 去年的產量雖與乙醇有關，卻從加油泵數量跳到另一項過去統計，銜接較弱。\n❌ (D) 前後句都在談美國乙醇使用情況，尚未討論玉米價格的跨國影響。\n📚 出處：本卷乙醇題組第三段，指示詞回指與時態銜接",
+   "psg": "各題答案內容不重複 While the appeal of a renewable, home-grown alternative to foreign oil has put ethanol front and center in US energy policy discussions, the fuel still faces critics who question its feasibility as a replacement for oil and its impact on the environment. Ethanol is an alcohol-based fuel generally made from the starch or sugars in crops like corn, barley, sugar cane, and sugar beets. Almost all of the ethanol produced in the United States comes from corn, while Brazil—the second-largest producer of ethanol—uses sugar cane. 48 Ethanol use has increased in the past decade. It is now available at nearly 1,200 pumps in the States. 49 President Bush called in January 2007 for mandatory alternative fuel use to grow to 35 billion gallons by 2017. However, not all analysts think that ethanol is the answer to America’s energy needs, despite increased ethanol use. While proponents stress ethanol’s benefits for reducing dependence on fossil fuels, critics say that it takes a significant amount of “old” energy resources to produce it. Moreover, to support ethanol production, American government provides a 51-cent subsidy to refineries for every gallon of ethanol blended into gasoline. Critics say that government support has increased pressure on corn production, while driving up the cost of corn and diverting an increasing proportion of the corn crop for the fuel. 50 In Mexico, the price of tortillas, traditionally made with corn and a staple of the Mexican diet, tripled during the latter half of 2006, according to a recent Washington Post article. Another expert also expressed concern that the demand for sugar cane for ethanol could result in the destruction of the Amazon rainforest."
   },
   {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "A. The ripples of rising corn prices have also spread beyond America’s borders.B. Ethanol also can be made from materials such as wood and grasses.C. Just last year alone, the United States produced almost 5 billion gallons of the fuel.D. The boom in corn demand helps boost the farm economies in many states.",
+   "q": "依短文選出第 50 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "The ripples of rising corn prices have also spread beyond America’s borders.",
+    "Ethanol also can be made from materials such as wood and grasses.",
+    "Just last year alone, the United States produced almost 5 billion gallons of the fuel.",
+    "The boom in corn demand helps boost the farm economies in many states."
    ],
-   "needfig": true,
-   "fig": "img/q/102120_301_0105_50.webp",
    "a": 0,
-   "exp": "✅ (A) 上段末提到美國玉米價格上升，下句舉墨西哥玉米餅價格漲至三倍為例。「beyond America’s borders」把美國的漲價問題接到國外的實例。\n❌ (B) 改談乙醇原料，無法帶出墨西哥食品價格的變化。\n❌ (C) 美國去年的乙醇產量無法點出下句要說明的跨國影響。\n❌ (D) 美國各州農業經濟受益，與下句墨西哥消費者面臨主食漲價的焦點不同。\n📚 出處：本卷乙醇題組第四、五段，跨段銜接與主題句"
+   "exp": "✅ (A) 上段末提到美國玉米價格上升，下句舉墨西哥玉米餅價格漲至三倍為例。「beyond America’s borders」把美國的漲價問題接到國外的實例。\n❌ (B) 改談乙醇原料，無法帶出墨西哥食品價格的變化。\n❌ (C) 美國去年的乙醇產量無法點出下句要說明的跨國影響。\n❌ (D) 美國各州農業經濟受益，與下句墨西哥消費者面臨主食漲價的焦點不同。\n📚 出處：本卷乙醇題組第四、五段，跨段銜接與主題句",
+   "psg": "各題答案內容不重複 While the appeal of a renewable, home-grown alternative to foreign oil has put ethanol front and center in US energy policy discussions, the fuel still faces critics who question its feasibility as a replacement for oil and its impact on the environment. Ethanol is an alcohol-based fuel generally made from the starch or sugars in crops like corn, barley, sugar cane, and sugar beets. Almost all of the ethanol produced in the United States comes from corn, while Brazil—the second-largest producer of ethanol—uses sugar cane. 48 Ethanol use has increased in the past decade. It is now available at nearly 1,200 pumps in the States. 49 President Bush called in January 2007 for mandatory alternative fuel use to grow to 35 billion gallons by 2017. However, not all analysts think that ethanol is the answer to America’s energy needs, despite increased ethanol use. While proponents stress ethanol’s benefits for reducing dependence on fossil fuels, critics say that it takes a significant amount of “old” energy resources to produce it. Moreover, to support ethanol production, American government provides a 51-cent subsidy to refineries for every gallon of ethanol blended into gasoline. Critics say that government support has increased pressure on corn production, while driving up the cost of corn and diverting an increasing proportion of the corn crop for the fuel. 50 In Mexico, the price of tortillas, traditionally made with corn and a staple of the Mexican diet, tripled during the latter half of 2006, according to a recent Washington Post article. Another expert also expressed concern that the demand for sugar cane for ethanol could result in the destruction of the Amazon rainforest."
   }
  ]
 };

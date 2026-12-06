@@ -738,7 +738,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b006'] = {
     "policy development",
     "negative discipline",
     "training",
-    "supervision50720-5102051220-51320請依下文回答第 53 題至第 57 題："
+    "supervision50720-5102051220-51320"
    ],
    "a": 1,
    "exp": "✅ (B) negative discipline 意為「負向懲戒/消極懲戒」，指事後之懲罰手段，並非預防（prevent）職場性騷擾之前瞻性預防機制。\n❌ (A) policy development 意為「政策制定」，建立明確之防制指引與規章為有效預防騷擾之措施。\n❌ (C) training 意為「員工訓練」，透過在職性平教育能提高全員警覺並防範騷擾行為。\n❌ (D) supervision 意為「主管督導」，落實日常督導能及早發決並防範職場不當言行。\n📚 出處：警察專業英文（職場管理與性騷擾防治）。"
@@ -747,81 +747,76 @@ window.APP_EXAM_PAPERS['pol-106-1-b006'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 53 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "defense",
+    "detention",
+    "offence",
+    "offer"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/106070_501_0207_53.webp",
-   "exp": "✅ (C) offence 意為「犯罪、違法行為」，文中警方強調認真對待所有侵害個人案件，並將記錄調查此起「違法案件」（offence）。\n❌ (A) defense 意為「防衛、辯護」，警方調查之客體為犯罪事實而非辯護。\n❌ (B) detention 意為「拘留、扣留」，為強制處分措施，非指代受調查之犯罪案件。\n❌ (D) offer 意為「提議、出價」，與立案調查案件之語意毫無關聯。\n📚 出處：警察專業英文（犯罪調查與報案程序）。"
+   "exp": "✅ (C) offence 意為「犯罪、違法行為」，文中警方強調認真對待所有侵害個人案件，並將記錄調查此起「違法案件」（offence）。\n❌ (A) defense 意為「防衛、辯護」，警方調查之客體為犯罪事實而非辯護。\n❌ (B) detention 意為「拘留、扣留」，為強制處分措施，非指代受調查之犯罪案件。\n❌ (D) offer 意為「提議、出價」，與立案調查案件之語意毫無關聯。\n📚 出處：警察專業英文（犯罪調查與報案程序）。",
+   "psg": "We take all personal crimes very seriously and will record and investigate this 53 even if you do not want to give your details. However, you must know that the investigation and ability to 54 the suspect(s) is severely limited if the police cannot contact you. You may specify how you are contacted and if contacting you would cause you any difficulties. We will not pass on your details without your consent and would ask you to consider giving your details 55 . Once submitted, our Contact Handlers will review the form’s contents within 24 hours, 56 the risk and take appropriate action. Please be assured that we will 57 contact you if you have given us permission to do so."
   },
   {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 54 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "project",
+    "produce",
+    "protect",
+    "prosecute"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/106070_501_0207_54.webp",
-   "exp": "✅ (D) prosecute 意為「起訴、檢控」，文中說明若報案人無法聯繫，警方調查及「追訴」（prosecute）嫌疑人之能力將受到嚴重限制。\n❌ (A) project 意為「規劃、投射」，不能與起訴或處理嫌犯搭配。\n❌ (B) produce 意為「生產、提出」，不符合追究嫌犯刑事責任之法律用語。\n❌ (C) protect 意為「保護」，警方偵查之目的在於將嫌疑人繩之以法，非在於保護嫌疑人。\n📚 出處：警察專業英文（刑事訴訟與案件偵查）。"
+   "exp": "✅ (D) prosecute 意為「起訴、檢控」，文中說明若報案人無法聯繫，警方調查及「追訴」（prosecute）嫌疑人之能力將受到嚴重限制。\n❌ (A) project 意為「規劃、投射」，不能與起訴或處理嫌犯搭配。\n❌ (B) produce 意為「生產、提出」，不符合追究嫌犯刑事責任之法律用語。\n❌ (C) protect 意為「保護」，警方偵查之目的在於將嫌疑人繩之以法，非在於保護嫌疑人。\n📚 出處：警察專業英文（刑事訴訟與案件偵查）。",
+   "psg": "We take all personal crimes very seriously and will record and investigate this 53 even if you do not want to give your details. However, you must know that the investigation and ability to 54 the suspect(s) is severely limited if the police cannot contact you. You may specify how you are contacted and if contacting you would cause you any difficulties. We will not pass on your details without your consent and would ask you to consider giving your details 55 . Once submitted, our Contact Handlers will review the form’s contents within 24 hours, 56 the risk and take appropriate action. Please be assured that we will 57 contact you if you have given us permission to do so."
   },
   {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 55 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "contently",
+    "confidentially",
+    "conversely",
+    "consistently"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/106070_501_0207_55.webp",
-   "exp": "✅ (B) confidentially 意為「保密地」，文章承諾未獲同意絕不外流個資，鼓勵民眾安心在「保密狀態下」提供個人資料。\n❌ (A) contently 意為「滿意地、滿足地」，與報案提供個資之情境不合。\n❌ (C) conversely 意為「相反地」，為邏輯轉折詞，不能修飾提供資料之安全方式。\n❌ (D) consistently 意為「一貫地」，無法凸顯警方承諾對個人資料嚴加保密之主旨。\n📚 出處：警察專業英文（被害人保護與個人資料保密）。"
+   "exp": "✅ (B) confidentially 意為「保密地」，文章承諾未獲同意絕不外流個資，鼓勵民眾安心在「保密狀態下」提供個人資料。\n❌ (A) contently 意為「滿意地、滿足地」，與報案提供個資之情境不合。\n❌ (C) conversely 意為「相反地」，為邏輯轉折詞，不能修飾提供資料之安全方式。\n❌ (D) consistently 意為「一貫地」，無法凸顯警方承諾對個人資料嚴加保密之主旨。\n📚 出處：警察專業英文（被害人保護與個人資料保密）。",
+   "psg": "We take all personal crimes very seriously and will record and investigate this 53 even if you do not want to give your details. However, you must know that the investigation and ability to 54 the suspect(s) is severely limited if the police cannot contact you. You may specify how you are contacted and if contacting you would cause you any difficulties. We will not pass on your details without your consent and would ask you to consider giving your details 55 . Once submitted, our Contact Handlers will review the form’s contents within 24 hours, 56 the risk and take appropriate action. Please be assured that we will 57 contact you if you have given us permission to do so."
   },
   {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 56 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "assess",
+    "allow",
+    "appoint",
+    "approach"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/106070_501_0207_56.webp",
-   "exp": "✅ (A) assess 意為「評估」，assess the risk 為警政常用片語，指專責人員將在 24 小時內審視表單並「評估風險」以採取適當行動。\n❌ (B) allow 意為「允許」，無法與 the risk 形成合乎文意之動作搭配。\n❌ (C) appoint 意為「任命、指派」，不合於對危害程度進行專業研判之語境。\n❌ (D) approach 意為「靠近、處理」，不如 assess 精準表達風險評估與分析之專業意涵。\n📚 出處：警察專業英文（風險評估與危安處置）。"
+   "exp": "✅ (A) assess 意為「評估」，assess the risk 為警政常用片語，指專責人員將在 24 小時內審視表單並「評估風險」以採取適當行動。\n❌ (B) allow 意為「允許」，無法與 the risk 形成合乎文意之動作搭配。\n❌ (C) appoint 意為「任命、指派」，不合於對危害程度進行專業研判之語境。\n❌ (D) approach 意為「靠近、處理」，不如 assess 精準表達風險評估與分析之專業意涵。\n📚 出處：警察專業英文（風險評估與危安處置）。",
+   "psg": "We take all personal crimes very seriously and will record and investigate this 53 even if you do not want to give your details. However, you must know that the investigation and ability to 54 the suspect(s) is severely limited if the police cannot contact you. You may specify how you are contacted and if contacting you would cause you any difficulties. We will not pass on your details without your consent and would ask you to consider giving your details 55 . Once submitted, our Contact Handlers will review the form’s contents within 24 hours, 56 the risk and take appropriate action. Please be assured that we will 57 contact you if you have given us permission to do so."
   },
   {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 57 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "simply",
+    "only",
+    "naturally",
+    "barely"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/106070_501_0207_57.webp",
-   "exp": "✅ (B) only 意為「只有、僅僅」，文中警方保證「唯有在」取得報案人同意時才會與其聯繫，強調嚴守隱私承諾。\n❌ (A) simply 意為「僅僅、簡單地」，無法精準表達受特定條件限制之承諾語氣。\n❌ (C) naturally 意為「自然地」，不符合警方強調未獲許可絕不主動打擾之承諾意旨。\n❌ (D) barely 意為「幾乎不」，置入句中語意矛盾。\n📚 出處：警察專業英文（被害人隱私承諾與溝通原則）。"
+   "exp": "✅ (B) only 意為「只有、僅僅」，文中警方保證「唯有在」取得報案人同意時才會與其聯繫，強調嚴守隱私承諾。\n❌ (A) simply 意為「僅僅、簡單地」，無法精準表達受特定條件限制之承諾語氣。\n❌ (C) naturally 意為「自然地」，不符合警方強調未獲許可絕不主動打擾之承諾意旨。\n❌ (D) barely 意為「幾乎不」，置入句中語意矛盾。\n📚 出處：警察專業英文（被害人隱私承諾與溝通原則）。",
+   "psg": "We take all personal crimes very seriously and will record and investigate this 53 even if you do not want to give your details. However, you must know that the investigation and ability to 54 the suspect(s) is severely limited if the police cannot contact you. You may specify how you are contacted and if contacting you would cause you any difficulties. We will not pass on your details without your consent and would ask you to consider giving your details 55 . Once submitted, our Contact Handlers will review the form’s contents within 24 hours, 56 the risk and take appropriate action. Please be assured that we will 57 contact you if you have given us permission to do so."
   },
   {
    "n": 58,

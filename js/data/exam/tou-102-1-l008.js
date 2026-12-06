@@ -1060,7 +1060,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l008'] = {
     "de vuestro",
     "de vos",
     "vuestro",
-    "vosotrosLa TomatinaEn el pueblo de Buñol, provincia de Valencia, el 28 de agosto de cada año tiene lugar una batalla muy especial, la"
+    "vosotrosLa Tomatina"
    ],
    "a": 2,
    "exp": "✅ (C) 正確。此題語意為「我認識你們的那位朋友」，「vuestro」為「你們的」，符合所有格形容詞用法。原文括號處應補入所有格。\n❌ (A) 錯誤。「de vuestro」語法不完整，不成詞組。\n❌ (B) 錯誤。「de vos」為「你們的」但屬 vosotros 的特殊用法，語法搭配不順。\n❌ (D) 錯誤。此選項因轉檔與後方文章標題「La Tomatina」黏連而毀損，無法作為有效選項。\n📚 出處：西班牙語所有格形容詞（vuestro / vuestra）。"
@@ -1077,7 +1077,8 @@ window.APP_EXAM_PAPERS['tou-102-1-l008'] = {
     "enemigos"
    ],
    "a": 2,
-   "exp": "✅ (C) 正確。「proyectiles」意為「拋射物」，文章指丟擲的番茄，故最接近「objetos」（物體）。\n❌ (A) 錯誤。「proyectos」意為「計畫」，字形相近但語意不同。\n❌ (B) 錯誤。「programas」意為「節目、計畫」，與拋射物無關。\n❌ (D) 錯誤。「enemigos」意為「敵人」，非物體。\n📚 出處：西班牙語同義詞理解（proyectiles ≈ objetos）。"
+   "exp": "✅ (C) 正確。「proyectiles」意為「拋射物」，文章指丟擲的番茄，故最接近「objetos」（物體）。\n❌ (A) 錯誤。「proyectos」意為「計畫」，字形相近但語意不同。\n❌ (B) 錯誤。「programas」意為「節目、計畫」，與拋射物無關。\n❌ (D) 錯誤。「enemigos」意為「敵人」，非物體。\n📚 出處：西班牙語同義詞理解（proyectiles ≈ objetos）。",
+   "psg": "En el pueblo de Buñol, provincia de Valencia, el 28 de agosto de cada año tiene lugar una batalla muy especial, la «Tomatina», porque en ella los proyectiles empleados son tomates. Esta contienda es en realidad un festejo dentro de la semana de fiestas que cada año el pueblo de Buñol celebra en honor de su patrón, San Luis Bertrán. El furor y la diversión son tan grandes que llegan a emplearse hasta 50.000 kilos de dicha hortaliza en la casi hora y media que dura la refriega. Unas 6.000 personas, la mayoría con el torso desnudo, participan en ella. En el curso de la batalla los bomberos intervienen de vez en cuando. Con sus mangueras echan formidables chorros de agua sobre los contendientes, principalmente para refrescarles la piel, pues les escuece por efecto del zumo de tomate."
   },
   {
    "n": 77,
@@ -1091,7 +1092,8 @@ window.APP_EXAM_PAPERS['tou-102-1-l008'] = {
     "sandía"
    ],
    "a": 1,
-   "exp": "✅ (B) 正確。「hortaliza」意為「蔬菜」，與「verdura」（蔬菜）同義，最為接近。\n❌ (A) 錯誤。「hostal」意為「旅館」，字形相近但意義相差甚遠。\n❌ (C) 錯誤。「verdad」意為「真理」，字形相近但非蔬菜。\n❌ (D) 錯誤。「sandía」意為「西瓜」，是水果而非蔬菜的通稱。\n📚 出處：西班牙語同義詞理解（hortaliza ≈ verdura）。"
+   "exp": "✅ (B) 正確。「hortaliza」意為「蔬菜」，與「verdura」（蔬菜）同義，最為接近。\n❌ (A) 錯誤。「hostal」意為「旅館」，字形相近但意義相差甚遠。\n❌ (C) 錯誤。「verdad」意為「真理」，字形相近但非蔬菜。\n❌ (D) 錯誤。「sandía」意為「西瓜」，是水果而非蔬菜的通稱。\n📚 出處：西班牙語同義詞理解（hortaliza ≈ verdura）。",
+   "psg": "En el pueblo de Buñol, provincia de Valencia, el 28 de agosto de cada año tiene lugar una batalla muy especial, la «Tomatina», porque en ella los proyectiles empleados son tomates. Esta contienda es en realidad un festejo dentro de la semana de fiestas que cada año el pueblo de Buñol celebra en honor de su patrón, San Luis Bertrán. El furor y la diversión son tan grandes que llegan a emplearse hasta 50.000 kilos de dicha hortaliza en la casi hora y media que dura la refriega. Unas 6.000 personas, la mayoría con el torso desnudo, participan en ella. En el curso de la batalla los bomberos intervienen de vez en cuando. Con sus mangueras echan formidables chorros de agua sobre los contendientes, principalmente para refrescarles la piel, pues les escuece por efecto del zumo de tomate."
   },
   {
    "n": 78,
@@ -1105,7 +1107,8 @@ window.APP_EXAM_PAPERS['tou-102-1-l008'] = {
     "Para ayudar a los heridos."
    ],
    "a": 1,
-   "exp": "✅ (B) 正確。依 La Tomatina 活動的慣例，消防隊員在場是為了灑水（echar agua），控制場面與沖洗參加者。\n❌ (A) 錯誤。「apagar el fuego」意為「滅火」，活動中並無火災。\n❌ (C) 錯誤。「hacer el juego」意為「進行遊戲」，非消防隊任務。\n❌ (D) 錯誤。「ayudar a los heridos」意為「協助傷者」，非文中所述主要工作。\n📚 出處：西班牙 La Tomatina 節慶文化常識。"
+   "exp": "✅ (B) 正確。依 La Tomatina 活動的慣例，消防隊員在場是為了灑水（echar agua），控制場面與沖洗參加者。\n❌ (A) 錯誤。「apagar el fuego」意為「滅火」，活動中並無火災。\n❌ (C) 錯誤。「hacer el juego」意為「進行遊戲」，非消防隊任務。\n❌ (D) 錯誤。「ayudar a los heridos」意為「協助傷者」，非文中所述主要工作。\n📚 出處：西班牙 La Tomatina 節慶文化常識。",
+   "psg": "En el pueblo de Buñol, provincia de Valencia, el 28 de agosto de cada año tiene lugar una batalla muy especial, la «Tomatina», porque en ella los proyectiles empleados son tomates. Esta contienda es en realidad un festejo dentro de la semana de fiestas que cada año el pueblo de Buñol celebra en honor de su patrón, San Luis Bertrán. El furor y la diversión son tan grandes que llegan a emplearse hasta 50.000 kilos de dicha hortaliza en la casi hora y media que dura la refriega. Unas 6.000 personas, la mayoría con el torso desnudo, participan en ella. En el curso de la batalla los bomberos intervienen de vez en cuando. Con sus mangueras echan formidables chorros de agua sobre los contendientes, principalmente para refrescarles la piel, pues les escuece por efecto del zumo de tomate."
   },
   {
    "n": 79,
@@ -1119,7 +1122,8 @@ window.APP_EXAM_PAPERS['tou-102-1-l008'] = {
     "amigo"
    ],
    "a": 3,
-   "exp": "✅ (D) 正確。「contendiente」意為「競爭者、對手」，與「amigo」（朋友）意義最不相近，故選意義最遠者。\n❌ (A) 錯誤。「competidor」意為「競爭者」，與 contendiente 同義。\n❌ (B) 錯誤。「retador」意為「挑戰者」，意義相近。\n❌ (C) 錯誤。「rival」意為「對手」，意義相近。\n📚 出處：西班牙語近義詞與反義詞辨析（contendiente 的相關詞）。"
+   "exp": "✅ (D) 正確。「contendiente」意為「競爭者、對手」，與「amigo」（朋友）意義最不相近，故選意義最遠者。\n❌ (A) 錯誤。「competidor」意為「競爭者」，與 contendiente 同義。\n❌ (B) 錯誤。「retador」意為「挑戰者」，意義相近。\n❌ (C) 錯誤。「rival」意為「對手」，意義相近。\n📚 出處：西班牙語近義詞與反義詞辨析（contendiente 的相關詞）。",
+   "psg": "En el pueblo de Buñol, provincia de Valencia, el 28 de agosto de cada año tiene lugar una batalla muy especial, la «Tomatina», porque en ella los proyectiles empleados son tomates. Esta contienda es en realidad un festejo dentro de la semana de fiestas que cada año el pueblo de Buñol celebra en honor de su patrón, San Luis Bertrán. El furor y la diversión son tan grandes que llegan a emplearse hasta 50.000 kilos de dicha hortaliza en la casi hora y media que dura la refriega. Unas 6.000 personas, la mayoría con el torso desnudo, participan en ella. En el curso de la batalla los bomberos intervienen de vez en cuando. Con sus mangueras echan formidables chorros de agua sobre los contendientes, principalmente para refrescarles la piel, pues les escuece por efecto del zumo de tomate."
   },
   {
    "n": 80,
@@ -1133,7 +1137,8 @@ window.APP_EXAM_PAPERS['tou-102-1-l008'] = {
     "En honor a su patrón."
    ],
    "a": 2,
-   "exp": "✅ (C) 正確。依 La Tomatina 的描述，多數參與者裸著上身（con el torso desnudo）投入番茄大戰。\n❌ (A) 錯誤。「De vez en cuando」意為「偶爾」，非參與方式的描述。\n❌ (B) 錯誤。「Sobre los contendientes」意為「在競爭者之上」，語意不明。\n❌ (D) 錯誤。「En honor a su patrón」意為「紀念其主保聖人」，為活動緣由而非參與方式。\n📚 出處：西班牙 La Tomatina 節慶文化描述（torso desnudo）。"
+   "exp": "✅ (C) 正確。依 La Tomatina 的描述，多數參與者裸著上身（con el torso desnudo）投入番茄大戰。\n❌ (A) 錯誤。「De vez en cuando」意為「偶爾」，非參與方式的描述。\n❌ (B) 錯誤。「Sobre los contendientes」意為「在競爭者之上」，語意不明。\n❌ (D) 錯誤。「En honor a su patrón」意為「紀念其主保聖人」，為活動緣由而非參與方式。\n📚 出處：西班牙 La Tomatina 節慶文化描述（torso desnudo）。",
+   "psg": "En el pueblo de Buñol, provincia de Valencia, el 28 de agosto de cada año tiene lugar una batalla muy especial, la «Tomatina», porque en ella los proyectiles empleados son tomates. Esta contienda es en realidad un festejo dentro de la semana de fiestas que cada año el pueblo de Buñol celebra en honor de su patrón, San Luis Bertrán. El furor y la diversión son tan grandes que llegan a emplearse hasta 50.000 kilos de dicha hortaliza en la casi hora y media que dura la refriega. Unas 6.000 personas, la mayoría con el torso desnudo, participan en ella. En el curso de la batalla los bomberos intervienen de vez en cuando. Con sus mangueras echan formidables chorros de agua sobre los contendientes, principalmente para refrescarles la piel, pues les escuece por efecto del zumo de tomate."
   }
  ]
 };

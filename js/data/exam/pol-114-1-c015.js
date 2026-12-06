@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['pol-114-1-c015'] = {
     "hatchway",
     "girder",
     "beam",
-    "bulkhead請依下文回答第 41 題至第 45 題The Taiwan Coast Guard Administration (CGA) safeguards Taiwan's maritime interests. It operates as a"
+    "bulkhead"
    ],
    "a": 3,
    "exp": "✅ (D) bulkhead 是船內的隔艙壁，把船體分隔成數個水密艙區；各隔艙間的水密門若未關緊，進水便會跨艙蔓延而導致船舶沉沒。\n❌ (A) hatchway 是艙口，供貨物與人員進出的開口。\n❌ (B) girder 是縱樑，屬結構構件。\n❌ (C) beam 是橫樑，亦可指船寬。\n📚 出處：船舶結構英文 bulkhead（水密隔艙壁）、watertight door。"
@@ -579,81 +579,76 @@ window.APP_EXAM_PAPERS['pol-114-1-c015'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "consolidation",
+    "enforcement",
+    "federal",
+    "security"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/114060_604_0211_41.webp",
-   "exp": "✅ (B) 空格所在為 It operates as a law ＿ agency，law enforcement agency 是固定用語，指「執法機關」；海巡署正是海域的執法機關。\n❌ (A) consolidation 指合併、整併，law consolidation 不成詞。\n❌ (C) federal agency 是「聯邦機關」，我國非聯邦制，與 law 連用亦不通。\n❌ (D) law security 不成搭配；security 一詞文中另以 the security of Taiwan's coastline 出現。\n📚 出處：片語 law enforcement agency（執法機關）。"
+   "exp": "✅ (B) 空格所在為 It operates as a law ＿ agency，law enforcement agency 是固定用語，指「執法機關」；海巡署正是海域的執法機關。\n❌ (A) consolidation 指合併、整併，law consolidation 不成詞。\n❌ (C) federal agency 是「聯邦機關」，我國非聯邦制，與 law 連用亦不通。\n❌ (D) law security 不成搭配；security 一詞文中另以 the security of Taiwan's coastline 出現。\n📚 出處：片語 law enforcement agency（執法機關）。",
+   "psg": "The Taiwan Coast Guard Administration (CGA) safeguards Taiwan's maritime interests. It operates as a law 41 agency under the Ocean Affairs Council. The CGA was formed on February 1, 2000. This formation occurred 42 the merging of multiple agencies. Its main objective is the security of Taiwan's coastline and surrounding waters. Key commitments of the CGA include protecting Taiwan's territorial waters. It also focuses on preventing illegal activities such as 43 and illegal immigration. Conserving marine ecosystems is another key commitment. 44 , this agency responds to search and rescue operations. It also ensures the safe and 45 use of the seas. This is achieved by upholding maritime laws and regulations."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "beyond",
+    "during",
+    "through",
+    "within"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/114060_604_0211_42.webp",
-   "exp": "✅ (C) 句意為「此一成立是＿多個機關整併而發生」，through 表方法、途徑，說明海巡署是透過整併多個機關而成立。\n❌ (A) beyond 是「超越、在…之外」，語意不合。\n❌ (B) during 表「在…期間」，只點出時間而未說明成立方式，與 occurred 搭配語意鬆散。\n❌ (D) within 表「在…之內」，指範圍。\n📚 出處：介系詞用法 through（藉由、經由）。"
+   "exp": "✅ (C) 句意為「此一成立是＿多個機關整併而發生」，through 表方法、途徑，說明海巡署是透過整併多個機關而成立。\n❌ (A) beyond 是「超越、在…之外」，語意不合。\n❌ (B) during 表「在…期間」，只點出時間而未說明成立方式，與 occurred 搭配語意鬆散。\n❌ (D) within 表「在…之內」，指範圍。\n📚 出處：介系詞用法 through（藉由、經由）。",
+   "psg": "The Taiwan Coast Guard Administration (CGA) safeguards Taiwan's maritime interests. It operates as a law 41 agency under the Ocean Affairs Council. The CGA was formed on February 1, 2000. This formation occurred 42 the merging of multiple agencies. Its main objective is the security of Taiwan's coastline and surrounding waters. Key commitments of the CGA include protecting Taiwan's territorial waters. It also focuses on preventing illegal activities such as 43 and illegal immigration. Conserving marine ecosystems is another key commitment. 44 , this agency responds to search and rescue operations. It also ensures the safe and 45 use of the seas. This is achieved by upholding maritime laws and regulations."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "scamming",
+    "smuggling",
+    "soliciting",
+    "stalking"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/114060_604_0211_43.webp",
-   "exp": "✅ (B) 空格與 illegal immigration（非法移民）並列，同屬海巡防制的非法活動；smuggling（走私、偷渡）正是海域執法的主要打擊對象。\n❌ (A) scamming 是詐騙，非海域查緝的典型項目。\n❌ (C) soliciting 指招攬、拉客。\n❌ (D) stalking 是跟蹤騷擾，屬陸上治安事件。\n📚 出處：海巡任務英文 smuggling and illegal immigration。"
+   "exp": "✅ (B) 空格與 illegal immigration（非法移民）並列，同屬海巡防制的非法活動；smuggling（走私、偷渡）正是海域執法的主要打擊對象。\n❌ (A) scamming 是詐騙，非海域查緝的典型項目。\n❌ (C) soliciting 指招攬、拉客。\n❌ (D) stalking 是跟蹤騷擾，屬陸上治安事件。\n📚 出處：海巡任務英文 smuggling and illegal immigration。",
+   "psg": "The Taiwan Coast Guard Administration (CGA) safeguards Taiwan's maritime interests. It operates as a law 41 agency under the Ocean Affairs Council. The CGA was formed on February 1, 2000. This formation occurred 42 the merging of multiple agencies. Its main objective is the security of Taiwan's coastline and surrounding waters. Key commitments of the CGA include protecting Taiwan's territorial waters. It also focuses on preventing illegal activities such as 43 and illegal immigration. Conserving marine ecosystems is another key commitment. 44 , this agency responds to search and rescue operations. It also ensures the safe and 45 use of the seas. This is achieved by upholding maritime laws and regulations."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "However",
+    "Likewise",
+    "Moreover",
+    "Therefore"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/114060_604_0211_44.webp",
-   "exp": "✅ (C) 前句說保育海洋生態是另一項重點任務，後句再加上搜救任務，屬於「補充、再加一項」的關係，用 Moreover（此外、而且）銜接最恰當。\n❌ (A) However 表轉折，前後句並無相反語意。\n❌ (B) Likewise 表「同樣地」，用於兩者做法相似的類比，此處是增列職掌。\n❌ (D) Therefore 表因果結論，保育生態不會導出搜救任務。\n📚 出處：轉折語辨析 Moreover / However / Likewise / Therefore。"
+   "exp": "✅ (C) 前句說保育海洋生態是另一項重點任務，後句再加上搜救任務，屬於「補充、再加一項」的關係，用 Moreover（此外、而且）銜接最恰當。\n❌ (A) However 表轉折，前後句並無相反語意。\n❌ (B) Likewise 表「同樣地」，用於兩者做法相似的類比，此處是增列職掌。\n❌ (D) Therefore 表因果結論，保育生態不會導出搜救任務。\n📚 出處：轉折語辨析 Moreover / However / Likewise / Therefore。",
+   "psg": "The Taiwan Coast Guard Administration (CGA) safeguards Taiwan's maritime interests. It operates as a law 41 agency under the Ocean Affairs Council. The CGA was formed on February 1, 2000. This formation occurred 42 the merging of multiple agencies. Its main objective is the security of Taiwan's coastline and surrounding waters. Key commitments of the CGA include protecting Taiwan's territorial waters. It also focuses on preventing illegal activities such as 43 and illegal immigration. Conserving marine ecosystems is another key commitment. 44 , this agency responds to search and rescue operations. It also ensures the safe and 45 use of the seas. This is achieved by upholding maritime laws and regulations."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "fearful",
+    "hopeful",
+    "lawful",
+    "powerful"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/114060_604_0211_45.webp",
-   "exp": "✅ (C) 空格與 safe 並列修飾 use of the seas，且下一句說明此係「藉由維護海事法規」達成，故應填 lawful（合法的）——確保海洋被安全且合法地使用。\n❌ (A) fearful 是「可怕的、害怕的」，語意不合。\n❌ (B) hopeful 是「充滿希望的」，與法規維護無關。\n❌ (D) powerful 是「強大的」，不能用來修飾使用海洋的方式。\n📚 出處：上下文語意連貫；lawful use 與 upholding maritime laws and regulations 呼應。"
+   "exp": "✅ (C) 空格與 safe 並列修飾 use of the seas，且下一句說明此係「藉由維護海事法規」達成，故應填 lawful（合法的）——確保海洋被安全且合法地使用。\n❌ (A) fearful 是「可怕的、害怕的」，語意不合。\n❌ (B) hopeful 是「充滿希望的」，與法規維護無關。\n❌ (D) powerful 是「強大的」，不能用來修飾使用海洋的方式。\n📚 出處：上下文語意連貫；lawful use 與 upholding maritime laws and regulations 呼應。",
+   "psg": "The Taiwan Coast Guard Administration (CGA) safeguards Taiwan's maritime interests. It operates as a law 41 agency under the Ocean Affairs Council. The CGA was formed on February 1, 2000. This formation occurred 42 the merging of multiple agencies. Its main objective is the security of Taiwan's coastline and surrounding waters. Key commitments of the CGA include protecting Taiwan's territorial waters. It also focuses on preventing illegal activities such as 43 and illegal immigration. Conserving marine ecosystems is another key commitment. 44 , this agency responds to search and rescue operations. It also ensures the safe and 45 use of the seas. This is achieved by upholding maritime laws and regulations."
   },
   {
    "n": 46,

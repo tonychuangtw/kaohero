@@ -122,7 +122,7 @@ window.APP_EXAM_PAPERS['pol-104-1-c002'] = {
     "diagnosis",
     "geometry",
     "prescription",
-    "rehearsal請依下文回答第 9 題至第 13 題：Most writers find it difficult to find a subject to write on. A method frequently used to gather ideas is brainstorming."
+    "rehearsal"
    ],
    "a": 0,
    "exp": "✅ (A) diagnosis 意為「診斷」，a definitive diagnosis 指「明確確切的診斷」，符合醫生在動用強烈副作用藥物前必須先確立病因的語境。\n❌ (B) geometry 意為「幾何學」，屬數學學科，與醫療診斷治療毫無關聯。\n❌ (C) prescription 意為「處方籤」，確診才是開立處方與進行治療的前提。\n❌ (D) rehearsal 意為「排演、預演」，用於戲劇表演領域，不合醫療情境。\n📚 出處：醫學與健康常規英文字彙（definitive diagnosis）。"
@@ -131,81 +131,76 @@ window.APP_EXAM_PAPERS['pol-104-1-c002'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 9 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "owing",
+    "occurring",
+    "reacting",
+    "according"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104070_401_0204_9.webp",
-   "exp": "✅ (C) reacting 意為「做出反應、相互激盪」，動詞片語 react to each other 指討論時與會者相互回應，與 talking 並列為分詞。\n❌ (A) owing 作介系詞片語 owing to 表「因為」，無法作動詞與 talking 並列修飾人。\n❌ (B) occurring 意為「發生」，若接 to sb 表示「某人突然想起」，不可用主詞 people 搭配 occurring to each other。\n❌ (D) according 作介系詞片語 according to 表「根據」，詞性與語意皆無法在此作分詞動詞。\n📚 出處：動詞片語搭配（react to）與現在分詞對等連接用法。"
+   "exp": "✅ (C) reacting 意為「做出反應、相互激盪」，動詞片語 react to each other 指討論時與會者相互回應，與 talking 並列為分詞。\n❌ (A) owing 作介系詞片語 owing to 表「因為」，無法作動詞與 talking 並列修飾人。\n❌ (B) occurring 意為「發生」，若接 to sb 表示「某人突然想起」，不可用主詞 people 搭配 occurring to each other。\n❌ (D) according 作介系詞片語 according to 表「根據」，詞性與語意皆無法在此作分詞動詞。\n📚 出處：動詞片語搭配（react to）與現在分詞對等連接用法。",
+   "psg": "Most writers find it difficult to find a subject to write on. A method frequently used to gather ideas is brainstorming. The method has been used for many years in business. You get a group of people around a table, and they try to solve a problem. The people simply start talking and 9 to each other, then ideas come out in the process. Brainstorming is particularly valuable to the writer 10 it offers a technique for getting suggestions and leads for a subject. Most of us brainstorm 11 . You start with something—anything—and with a pencil and paper you talk to yourself. At first you write down whatever comes to mind. But after a few phrases appear, you gently apply pressure and shape some of the material as it 12 . Only when the ideas tend to get 13 should you come to a conclusion that may provide a subject. This may not be your final subject, but at least it is a beginning."
   },
   {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 10 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "because",
+    "unless",
+    "whereas",
+    "though"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104070_401_0204_10.webp",
-   "exp": "✅ (A) because 意為「因為」，為從屬連接詞，在此引導原因副詞子句，說明腦力激盪對寫作者很有價值的原因。\n❌ (B) unless 意為「除非」，引導條件子句，會使因果關係顛倒且文意不通。\n❌ (C) whereas 意為「然而、反之」，引導表對比的子句，此處兩子句並非對立關係。\n❌ (D) though 意為「雖然」，引導讓步子句，放入句中會破壞後方原因支持前句的邏輯。\n📚 出處：英文副詞子句從屬連接詞（because 表原因）。"
+   "exp": "✅ (A) because 意為「因為」，為從屬連接詞，在此引導原因副詞子句，說明腦力激盪對寫作者很有價值的原因。\n❌ (B) unless 意為「除非」，引導條件子句，會使因果關係顛倒且文意不通。\n❌ (C) whereas 意為「然而、反之」，引導表對比的子句，此處兩子句並非對立關係。\n❌ (D) though 意為「雖然」，引導讓步子句，放入句中會破壞後方原因支持前句的邏輯。\n📚 出處：英文副詞子句從屬連接詞（because 表原因）。",
+   "psg": "Most writers find it difficult to find a subject to write on. A method frequently used to gather ideas is brainstorming. The method has been used for many years in business. You get a group of people around a table, and they try to solve a problem. The people simply start talking and 9 to each other, then ideas come out in the process. Brainstorming is particularly valuable to the writer 10 it offers a technique for getting suggestions and leads for a subject. Most of us brainstorm 11 . You start with something—anything—and with a pencil and paper you talk to yourself. At first you write down whatever comes to mind. But after a few phrases appear, you gently apply pressure and shape some of the material as it 12 . Only when the ideas tend to get 13 should you come to a conclusion that may provide a subject. This may not be your final subject, but at least it is a beginning."
   },
   {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 11 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "hence",
+    "hardly",
+    "otherwise",
+    "alone"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/104070_401_0204_11.webp",
-   "exp": "✅ (D) alone 意為「獨自地」，副詞修飾動詞 brainstorm，呼應後文「拿著紙筆跟自己對話（talk to yourself）」的個人發想方式。\n❌ (A) hence 意為「因此」，為轉折副詞，通常置於句首表示結論，不可直接修飾動詞動作。\n❌ (B) hardly 意為「幾乎不」，否定副詞會使句子變成「多數人幾乎不進行腦力激盪」，與後文描述相悖。\n❌ (C) otherwise 意為「否則、在其他方面」，不合此處描述個人獨自進行頭腦風暴的語境。\n📚 出處：副詞語意理解與上下文線索推論。"
+   "exp": "✅ (D) alone 意為「獨自地」，副詞修飾動詞 brainstorm，呼應後文「拿著紙筆跟自己對話（talk to yourself）」的個人發想方式。\n❌ (A) hence 意為「因此」，為轉折副詞，通常置於句首表示結論，不可直接修飾動詞動作。\n❌ (B) hardly 意為「幾乎不」，否定副詞會使句子變成「多數人幾乎不進行腦力激盪」，與後文描述相悖。\n❌ (C) otherwise 意為「否則、在其他方面」，不合此處描述個人獨自進行頭腦風暴的語境。\n📚 出處：副詞語意理解與上下文線索推論。",
+   "psg": "Most writers find it difficult to find a subject to write on. A method frequently used to gather ideas is brainstorming. The method has been used for many years in business. You get a group of people around a table, and they try to solve a problem. The people simply start talking and 9 to each other, then ideas come out in the process. Brainstorming is particularly valuable to the writer 10 it offers a technique for getting suggestions and leads for a subject. Most of us brainstorm 11 . You start with something—anything—and with a pencil and paper you talk to yourself. At first you write down whatever comes to mind. But after a few phrases appear, you gently apply pressure and shape some of the material as it 12 . Only when the ideas tend to get 13 should you come to a conclusion that may provide a subject. This may not be your final subject, but at least it is a beginning."
   },
   {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 12 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "interprets",
+    "emerges",
+    "acquires",
+    "operates"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104070_401_0204_12.webp",
-   "exp": "✅ (B) emerges 意為「浮現、顯露」，as it emerges 指「當構想材料逐漸浮現出來時」，符合靈感逐步產生的過程。\n❌ (A) interprets 意為「詮釋、口譯」，主詞 material 為無生命之構想素材，不會主動詮釋。\n❌ (C) acquires 意為「獲得、購得」，及物動詞後方需接賓語，且素材不會主動獲得事物。\n❌ (D) operates 意為「運作、操作」，指機械或機構之運轉，無法形容文字靈感自然浮現。\n📚 出處：克漏字動詞語意辨析（emerge 浮現）。"
+   "exp": "✅ (B) emerges 意為「浮現、顯露」，as it emerges 指「當構想材料逐漸浮現出來時」，符合靈感逐步產生的過程。\n❌ (A) interprets 意為「詮釋、口譯」，主詞 material 為無生命之構想素材，不會主動詮釋。\n❌ (C) acquires 意為「獲得、購得」，及物動詞後方需接賓語，且素材不會主動獲得事物。\n❌ (D) operates 意為「運作、操作」，指機械或機構之運轉，無法形容文字靈感自然浮現。\n📚 出處：克漏字動詞語意辨析（emerge 浮現）。",
+   "psg": "Most writers find it difficult to find a subject to write on. A method frequently used to gather ideas is brainstorming. The method has been used for many years in business. You get a group of people around a table, and they try to solve a problem. The people simply start talking and 9 to each other, then ideas come out in the process. Brainstorming is particularly valuable to the writer 10 it offers a technique for getting suggestions and leads for a subject. Most of us brainstorm 11 . You start with something—anything—and with a pencil and paper you talk to yourself. At first you write down whatever comes to mind. But after a few phrases appear, you gently apply pressure and shape some of the material as it 12 . Only when the ideas tend to get 13 should you come to a conclusion that may provide a subject. This may not be your final subject, but at least it is a beginning."
   },
   {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 13 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "abstract",
+    "efficient",
+    "general",
+    "specific"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/104070_401_0204_13.webp",
-   "exp": "✅ (D) specific 意為「具體的、明確的」，指腦力激盪時點子逐步收斂並變得具體清晰時，才足以提煉出寫作主題。\n❌ (A) abstract 意為「抽象的」，若點子依舊抽象難明，便無法具體形成明確的寫作主題。\n❌ (B) efficient 意為「有效率的」，多形容人做事或機械運作，不能用來形容寫作構想。\n❌ (C) general 意為「籠統的、普遍的」，與 specific 相反，過於寬泛的點子無法確立為特定寫作主題。\n📚 出處：形容詞對比辨析（specific vs. abstract/general）。"
+   "exp": "✅ (D) specific 意為「具體的、明確的」，指腦力激盪時點子逐步收斂並變得具體清晰時，才足以提煉出寫作主題。\n❌ (A) abstract 意為「抽象的」，若點子依舊抽象難明，便無法具體形成明確的寫作主題。\n❌ (B) efficient 意為「有效率的」，多形容人做事或機械運作，不能用來形容寫作構想。\n❌ (C) general 意為「籠統的、普遍的」，與 specific 相反，過於寬泛的點子無法確立為特定寫作主題。\n📚 出處：形容詞對比辨析（specific vs. abstract/general）。",
+   "psg": "Most writers find it difficult to find a subject to write on. A method frequently used to gather ideas is brainstorming. The method has been used for many years in business. You get a group of people around a table, and they try to solve a problem. The people simply start talking and 9 to each other, then ideas come out in the process. Brainstorming is particularly valuable to the writer 10 it offers a technique for getting suggestions and leads for a subject. Most of us brainstorm 11 . You start with something—anything—and with a pencil and paper you talk to yourself. At first you write down whatever comes to mind. But after a few phrases appear, you gently apply pressure and shape some of the material as it 12 . Only when the ideas tend to get 13 should you come to a conclusion that may provide a subject. This may not be your final subject, but at least it is a beginning."
   },
   {
    "n": 14,
@@ -461,65 +456,61 @@ window.APP_EXAM_PAPERS['pol-104-1-c002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 31 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "took",
+    "cost",
+    "used",
+    "spent"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/104070_401_0204_31.webp",
-   "exp": "✅ (D) spent 是 spend（度過）的過去式，主詞為人（Pablo），受詞為時間（the first ten years of his life），spend time in + 地方 為標準用法。\n❌ (A) took 表花費時間時，主詞通常為事物或虛主詞 It，不能以人作主詞接時間表示度過歲月。\n❌ (B) cost 表花費金錢或代價，主詞多為購買的事物，不可用人作主詞接時間。\n❌ (C) used 意為「使用」，生命前十年的時光應用 spend（度過）而非使用。\n📚 出處：動詞花費與度過時光之用法辨析（spend time in...）。"
+   "exp": "✅ (D) spent 是 spend（度過）的過去式，主詞為人（Pablo），受詞為時間（the first ten years of his life），spend time in + 地方 為標準用法。\n❌ (A) took 表花費時間時，主詞通常為事物或虛主詞 It，不能以人作主詞接時間表示度過歲月。\n❌ (B) cost 表花費金錢或代價，主詞多為購買的事物，不可用人作主詞接時間。\n❌ (C) used 意為「使用」，生命前十年的時光應用 spend（度過）而非使用。\n📚 出處：動詞花費與度過時光之用法辨析（spend time in...）。",
+   "psg": "Pablo Picasso was born on October 25, 1881 to Don José Ruiz Blasco and Doña Maria Picasso Lopez. Pablo 31 the first ten years of his life in Malaga, Spain. The family was far from rich, and when two other children were born, 32 was often difficult to make ends meet. When Don José has offered a better-paid job, he accepted it 33 , and the Picassos moved to the provincial capital of La Coruna, where they lived for the next four years. In 1892, Pablo entered the School of Fine Arts, but it was mostly his father who taught him painting. By 1894 Pablo’s works were so well executed for a boy of his age that his father, recognizing Pablo’s amazing 34 , decided to hand his brush and palette to his son and declared that he would never paint again."
   },
   {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 32 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "it",
+    "what",
+    "which",
+    "that"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104070_401_0204_32.webp",
-   "exp": "✅ (A) it 在此作為「虛主詞（formal subject）」，代指後方真正的主詞不定詞片語「to make ends meet（使收支平衡）」，為常見句型「It is/was + adj. + to V」。\n❌ (B) what 為複合關係代名詞或疑問代名詞，置於此處文法結構不完整。\n❌ (C) which 為關係代名詞，在此並非引導關係子句修飾先行詞，不能作子句的代主詞。\n❌ (D) that 為指示代名詞，不能用於後接真主詞不定詞片語之虛主詞句型中。\n📚 出處：英文基本句型：虛主詞 It 的用法（It was difficult to V）。"
+   "exp": "✅ (A) it 在此作為「虛主詞（formal subject）」，代指後方真正的主詞不定詞片語「to make ends meet（使收支平衡）」，為常見句型「It is/was + adj. + to V」。\n❌ (B) what 為複合關係代名詞或疑問代名詞，置於此處文法結構不完整。\n❌ (C) which 為關係代名詞，在此並非引導關係子句修飾先行詞，不能作子句的代主詞。\n❌ (D) that 為指示代名詞，不能用於後接真主詞不定詞片語之虛主詞句型中。\n📚 出處：英文基本句型：虛主詞 It 的用法（It was difficult to V）。",
+   "psg": "Pablo Picasso was born on October 25, 1881 to Don José Ruiz Blasco and Doña Maria Picasso Lopez. Pablo 31 the first ten years of his life in Malaga, Spain. The family was far from rich, and when two other children were born, 32 was often difficult to make ends meet. When Don José has offered a better-paid job, he accepted it 33 , and the Picassos moved to the provincial capital of La Coruna, where they lived for the next four years. In 1892, Pablo entered the School of Fine Arts, but it was mostly his father who taught him painting. By 1894 Pablo’s works were so well executed for a boy of his age that his father, recognizing Pablo’s amazing 34 , decided to hand his brush and palette to his son and declared that he would never paint again."
   },
   {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 33 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "significantly",
+    "immediately",
+    "lately",
+    "lovely"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104070_401_0204_33.webp",
-   "exp": "✅ (B) immediately 意為「立刻、毫不遲疑地」，副詞修飾動詞 accepted，符合因家中經濟窘迫而立即接受高薪工作的邏輯。\n❌ (A) significantly 意為「顯著地、重大地」，修飾接受工作的動作在語意上不自然。\n❌ (C) lately 意為「最近、近來」，常與現在完成式連用，不可作方式副詞修飾過去特定動作。\n❌ (D) lovely 意為「可愛的、美好的」，字尾雖為 -ly 但為形容詞，不可作副詞修飾動詞。\n📚 出處：副詞語意辨析與修飾動詞用法。"
+   "exp": "✅ (B) immediately 意為「立刻、毫不遲疑地」，副詞修飾動詞 accepted，符合因家中經濟窘迫而立即接受高薪工作的邏輯。\n❌ (A) significantly 意為「顯著地、重大地」，修飾接受工作的動作在語意上不自然。\n❌ (C) lately 意為「最近、近來」，常與現在完成式連用，不可作方式副詞修飾過去特定動作。\n❌ (D) lovely 意為「可愛的、美好的」，字尾雖為 -ly 但為形容詞，不可作副詞修飾動詞。\n📚 出處：副詞語意辨析與修飾動詞用法。",
+   "psg": "Pablo Picasso was born on October 25, 1881 to Don José Ruiz Blasco and Doña Maria Picasso Lopez. Pablo 31 the first ten years of his life in Malaga, Spain. The family was far from rich, and when two other children were born, 32 was often difficult to make ends meet. When Don José has offered a better-paid job, he accepted it 33 , and the Picassos moved to the provincial capital of La Coruna, where they lived for the next four years. In 1892, Pablo entered the School of Fine Arts, but it was mostly his father who taught him painting. By 1894 Pablo’s works were so well executed for a boy of his age that his father, recognizing Pablo’s amazing 34 , decided to hand his brush and palette to his son and declared that he would never paint again."
   },
   {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 34 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "memory",
+    "speed",
+    "defect",
+    "talent"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/104070_401_0204_34.webp",
-   "exp": "✅ (D) talent 意為「天賦、才華」，畢卡索年幼時畫作技巧極為純熟，父親見識到其驚人的繪畫天賦後決定退隱讓位。\n❌ (A) memory 意為「記憶力」，繪畫作品的優異執行反映的是藝術才華而非單純記憶。\n❌ (B) speed 意為「速度」，父親決定讓位是因為作品表現出的非凡藝術水準，而非作畫速度。\n❌ (C) defect 意為「缺點、缺陷」，與前文描繪其技藝精湛（well executed）之正面評價矛盾。\n📚 出處：名詞詞義辨析與文章脈絡理解。"
+   "exp": "✅ (D) talent 意為「天賦、才華」，畢卡索年幼時畫作技巧極為純熟，父親見識到其驚人的繪畫天賦後決定退隱讓位。\n❌ (A) memory 意為「記憶力」，繪畫作品的優異執行反映的是藝術才華而非單純記憶。\n❌ (B) speed 意為「速度」，父親決定讓位是因為作品表現出的非凡藝術水準，而非作畫速度。\n❌ (C) defect 意為「缺點、缺陷」，與前文描繪其技藝精湛（well executed）之正面評價矛盾。\n📚 出處：名詞詞義辨析與文章脈絡理解。",
+   "psg": "Pablo Picasso was born on October 25, 1881 to Don José Ruiz Blasco and Doña Maria Picasso Lopez. Pablo 31 the first ten years of his life in Malaga, Spain. The family was far from rich, and when two other children were born, 32 was often difficult to make ends meet. When Don José has offered a better-paid job, he accepted it 33 , and the Picassos moved to the provincial capital of La Coruna, where they lived for the next four years. In 1892, Pablo entered the School of Fine Arts, but it was mostly his father who taught him painting. By 1894 Pablo’s works were so well executed for a boy of his age that his father, recognizing Pablo’s amazing 34 , decided to hand his brush and palette to his son and declared that he would never paint again."
   },
   {
    "n": 35,

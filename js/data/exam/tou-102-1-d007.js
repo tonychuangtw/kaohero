@@ -1064,90 +1064,86 @@ window.APP_EXAM_PAPERS['tou-102-1-d007'] = {
     "Man sollte stärker sein als die anderen, damit man in Streit gewinnt.",
     "Man sollte nicht gewalttätig werden, um seine Stärke zu zeigen.",
     "Man sollte mit seinem Aussehen demonstrieren, wie stark man ist.",
-    "Man sollte faul und arrogant sein, damit man seine Stärke zeigen kann.„Der Staat gibt zu viel Geld für Studenten aus“"
+    "Man sollte faul und arrogant sein, damit man seine Stärke zeigen kann."
    ],
    "a": 1,
-   "exp": "✅ (B) 該標語「Bleib stark!」強調以非暴力的方式展現堅強，故選「不應以暴力來證明自己的強大」。\n❌ (A) 「要比別人強才能在爭執中獲勝」曲解標語，將堅強誤為壓倒他人。\n❌ (C) 「用外表顯示自己多強」與文本主旨無關。\n❌ (D) 「懶散傲慢以顯示強大」明顯與標語意涵相反。\n📚 出處：德語閱讀教材主題「Du brauchst Mut, um Nein zu sagen」之標語理解"
+   "exp": "✅ (B) 該標語「Bleib stark!」強調以非暴力的方式展現堅強，故選「不應以暴力來證明自己的強大」。\n❌ (A) 「要比別人強才能在爭執中獲勝」曲解標語，將堅強誤為壓倒他人。\n❌ (C) 「用外表顯示自己多強」與文本主旨無關。\n❌ (D) 「懶散傲慢以顯示強大」明顯與標語意涵相反。\n📚 出處：德語閱讀教材主題「Du brauchst Mut, um Nein zu sagen」之標語理解",
+   "psg": "Du brauchst Mut um Nein zu sagen. Faul, arrogant, gewalttätig und kriminell. So 71 oft Jugendliche gesehen, die scheinbar ziellos in Jugendgangs die Zeit totschlagen. Was aber wirklich dahintersteckt, fragen die 72 . Jugendliche, die keine Anerkennung in ihrer Familie und keine Erfolge im sozialen Umfeld finden, suchen ihren Platz in Gruppen am Rande der Gesellschaft. Um richtig dazugehören, nehmen sie oft das kriminelle Verhalten ihrer neuen Clique an, auch wenn sie dieses Verhalten eigentlich nicht für richtig halten. Die Aktion „Welt ohne Gewalt“ mit ihrem Motto „Bleib stark!“ möchte den Jugendlichen zeigen, 73 es Ausdruck von Stärke und Selbstbewußtsein ist, auf Gewalt zu verzichten. Die jungen Menschen werden dabei unterstützt, ihre Talente und Fähigkeiten zu 74 . Der Gesellschaft und Politik müssen die Ursachen für das extreme Verhalten der Jugendlichen aufgezeigt werden. Denn nur wenn sich an der sozialen Ausgrenzung, Armut sowie den fehlenden Bildungsabschlüssen und mangelnden Zukunftsperspektiven der Jugendlichen etwas ändert, werden diese wieder Mut und insbesondere Hoffnung auf eine bessere Zukunft finden. （請回答第 71 題至第 75 題）"
   },
   {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 76 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Milliarden",
+    "nichts",
+    "Feuer",
+    "Dollar"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/102040_404_0409_76.webp",
-   "exp": "✅ (A) 句子是「Deutschland steckt jedes Jahr ＿＿ in die Bildung」，片語「Geld in etwas stecken」意為「把錢投入某事」。填入「Milliarden」（數十億）作受詞，指德國每年投入數十億（歐元）於教育，正好與後句「Doch das Geld ist falsch angelegt（但這筆錢投錯地方）」的轉折相呼應。\n❌ (B) 「nichts」是「什麼都沒有」，若國家分文未投，後文就無「錢被投錯地方」可談，前後矛盾。\n❌ (C) 「Feuer」是火，與教育經費無關，語意不通。\n❌ (D) 「Dollar」是美元，德國使用歐元；且貨幣單位須有數字在前（如 zehn Milliarden Euro），單獨填入不成句。\n📚 出處：德語慣用搭配 Geld in etwas stecken＋數量名詞 Milliarde 的複數用法"
+   "exp": "✅ (A) 句子是「Deutschland steckt jedes Jahr ＿＿ in die Bildung」，片語「Geld in etwas stecken」意為「把錢投入某事」。填入「Milliarden」（數十億）作受詞，指德國每年投入數十億（歐元）於教育，正好與後句「Doch das Geld ist falsch angelegt（但這筆錢投錯地方）」的轉折相呼應。\n❌ (B) 「nichts」是「什麼都沒有」，若國家分文未投，後文就無「錢被投錯地方」可談，前後矛盾。\n❌ (C) 「Feuer」是火，與教育經費無關，語意不通。\n❌ (D) 「Dollar」是美元，德國使用歐元；且貨幣單位須有數字在前（如 zehn Milliarden Euro），單獨填入不成句。\n📚 出處：德語慣用搭配 Geld in etwas stecken＋數量名詞 Milliarde 的複數用法",
+   "psg": "„Der Staat gibt zu viel Geld für Studenten aus“ Deutschland steckt jedes Jahr 76 in die Bildung. Doch das Geld ist falsch angelegt, meinen Experten. Denn von Freibeträgen und kostenfreien 77 profitieren vor allem die Reichen. Der Zugang zu Bildung ist in Deutschland bekanntlich besonders ungleich verteilt – und das liegt nach Einschätzung von liberalen Ökonomen an groben Fehlern im System: Der Staat gibt zu viel Geld für Studenten, zu wenig dagegen für Vorschulkinder aus. „In Deutschland 78 die Verteilung der öffentlichen und privaten Finanzierungslasten der Bildung auf dem Kopf“, heißt es in einer Studie zur Bildungsfinanzierung, die die Stiftung Marktwirtschaft in Berlin vorstellte. In der vorschulischen Phase werde zu sehr, in der Hochschulphase dagegen zu wenig auf private Initiative vertraut. Um diesen Mangel zu beheben, wollen die Ökonomen Studiengebühren erheben und sämtliche Steuerfreibeträge für Eltern ersatzlos streichen, den Besuch von Kindergärten dagegen direkt fördern. Einkommensschwächere Familien sollten Gutscheine für Kitaplätze bekommen, die sie frei nach Wahl bei einem privaten oder öffentlichen Träger einlösen können. Darüber hinaus könnten die Familien zum Beispiel durch 79 auf staatliche Transfers gelockt werden, ihre Kinder tatsächlich in einen Kindergarten zu schicken."
   },
   {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 77 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Universitäten",
+    "Häuser",
+    "Autos",
+    "Studienplätzen"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/102040_404_0409_77.webp",
-   "exp": "✅ (D) 空格在「von Freibeträgen und kostenfreien ＿＿ profitieren vor allem die Reichen」中，與「Freibeträge（免稅額）」並列，須是另一項國家給的免費福利。「Studienplätzen」（大學就學名額）正合，指免學費的大學名額最得利的是有錢人；介系詞 von 支配第三格，複數第三格字尾加 -n，形式也正確。後文經濟學家主張改收「Studiengebühren（學費）」，更確認談的是就學名額。\n❌ (A) 「Universitäten」是大學這個機構本身，無法說「免費的大學」為個人帶來利益，與 Freibeträge 這類給人民的補助不對等。\n❌ (B) 「Häuser」房子與全文教育經費分配的主題無關。\n❌ (C) 「Autos」汽車同樣離題，與教育補助無涉。\n📚 出處：德語克漏字：文意連貫（Freibeträge／kostenfreie Studienplätze）與 von＋第三格複數字尾 -n"
+   "exp": "✅ (D) 空格在「von Freibeträgen und kostenfreien ＿＿ profitieren vor allem die Reichen」中，與「Freibeträge（免稅額）」並列，須是另一項國家給的免費福利。「Studienplätzen」（大學就學名額）正合，指免學費的大學名額最得利的是有錢人；介系詞 von 支配第三格，複數第三格字尾加 -n，形式也正確。後文經濟學家主張改收「Studiengebühren（學費）」，更確認談的是就學名額。\n❌ (A) 「Universitäten」是大學這個機構本身，無法說「免費的大學」為個人帶來利益，與 Freibeträge 這類給人民的補助不對等。\n❌ (B) 「Häuser」房子與全文教育經費分配的主題無關。\n❌ (C) 「Autos」汽車同樣離題，與教育補助無涉。\n📚 出處：德語克漏字：文意連貫（Freibeträge／kostenfreie Studienplätze）與 von＋第三格複數字尾 -n",
+   "psg": "„Der Staat gibt zu viel Geld für Studenten aus“ Deutschland steckt jedes Jahr 76 in die Bildung. Doch das Geld ist falsch angelegt, meinen Experten. Denn von Freibeträgen und kostenfreien 77 profitieren vor allem die Reichen. Der Zugang zu Bildung ist in Deutschland bekanntlich besonders ungleich verteilt – und das liegt nach Einschätzung von liberalen Ökonomen an groben Fehlern im System: Der Staat gibt zu viel Geld für Studenten, zu wenig dagegen für Vorschulkinder aus. „In Deutschland 78 die Verteilung der öffentlichen und privaten Finanzierungslasten der Bildung auf dem Kopf“, heißt es in einer Studie zur Bildungsfinanzierung, die die Stiftung Marktwirtschaft in Berlin vorstellte. In der vorschulischen Phase werde zu sehr, in der Hochschulphase dagegen zu wenig auf private Initiative vertraut. Um diesen Mangel zu beheben, wollen die Ökonomen Studiengebühren erheben und sämtliche Steuerfreibeträge für Eltern ersatzlos streichen, den Besuch von Kindergärten dagegen direkt fördern. Einkommensschwächere Familien sollten Gutscheine für Kitaplätze bekommen, die sie frei nach Wahl bei einem privaten oder öffentlichen Träger einlösen können. Darüber hinaus könnten die Familien zum Beispiel durch 79 auf staatliche Transfers gelockt werden, ihre Kinder tatsächlich in einen Kindergarten zu schicken."
   },
   {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 78 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "steht",
+    "ist",
+    "steckt",
+    "versteht"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/102040_404_0409_78.webp",
-   "exp": "✅ (A) 慣用語「auf dem Kopf stehen」字面是「頭下腳上站著」，引申為「顛倒、本末倒置」。句子是引言倒裝句：In Deutschland steht die Verteilung ... auf dem Kopf，意為「德國教育經費公私分攤的方式整個顛倒了」，正呼應下文「學前階段太靠私人、大學階段太靠國家」。\n❌ (B) 「ist」搭配 auf dem Kopf 不是固定用法，無「顛倒」之意，語意落空。\n❌ (C) 「steckt」是插著、卡住，與 auf dem Kopf 無搭配關係。\n❌ (D) 「versteht」是理解，需要人當主詞、事物當受詞，主詞 die Verteilung 無法「理解」，語意與句法都不合。\n📚 出處：德語慣用語 auf dem Kopf stehen（顛倒、本末倒置）"
+   "exp": "✅ (A) 慣用語「auf dem Kopf stehen」字面是「頭下腳上站著」，引申為「顛倒、本末倒置」。句子是引言倒裝句：In Deutschland steht die Verteilung ... auf dem Kopf，意為「德國教育經費公私分攤的方式整個顛倒了」，正呼應下文「學前階段太靠私人、大學階段太靠國家」。\n❌ (B) 「ist」搭配 auf dem Kopf 不是固定用法，無「顛倒」之意，語意落空。\n❌ (C) 「steckt」是插著、卡住，與 auf dem Kopf 無搭配關係。\n❌ (D) 「versteht」是理解，需要人當主詞、事物當受詞，主詞 die Verteilung 無法「理解」，語意與句法都不合。\n📚 出處：德語慣用語 auf dem Kopf stehen（顛倒、本末倒置）",
+   "psg": "„Der Staat gibt zu viel Geld für Studenten aus“ Deutschland steckt jedes Jahr 76 in die Bildung. Doch das Geld ist falsch angelegt, meinen Experten. Denn von Freibeträgen und kostenfreien 77 profitieren vor allem die Reichen. Der Zugang zu Bildung ist in Deutschland bekanntlich besonders ungleich verteilt – und das liegt nach Einschätzung von liberalen Ökonomen an groben Fehlern im System: Der Staat gibt zu viel Geld für Studenten, zu wenig dagegen für Vorschulkinder aus. „In Deutschland 78 die Verteilung der öffentlichen und privaten Finanzierungslasten der Bildung auf dem Kopf“, heißt es in einer Studie zur Bildungsfinanzierung, die die Stiftung Marktwirtschaft in Berlin vorstellte. In der vorschulischen Phase werde zu sehr, in der Hochschulphase dagegen zu wenig auf private Initiative vertraut. Um diesen Mangel zu beheben, wollen die Ökonomen Studiengebühren erheben und sämtliche Steuerfreibeträge für Eltern ersatzlos streichen, den Besuch von Kindergärten dagegen direkt fördern. Einkommensschwächere Familien sollten Gutscheine für Kitaplätze bekommen, die sie frei nach Wahl bei einem privaten oder öffentlichen Träger einlösen können. Darüber hinaus könnten die Familien zum Beispiel durch 79 auf staatliche Transfers gelockt werden, ihre Kinder tatsächlich in einen Kindergarten zu schicken."
   },
   {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 79 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Einkommen",
+    "Steuer",
+    "Zuschläge",
+    "Spende"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/102040_404_0409_79.webp",
-   "exp": "✅ (C) 空格在「durch ＿＿ auf staatliche Transfers ... gelockt werden」，指用什麼手段吸引家庭真的把孩子送進幼稚園。「Zuschläge」是（對國家給付的）加給、額外補助，加碼發錢正是誘因；durch 支配第四格，複數 Zuschläge 形式也正確。\n❌ (A) 「Einkommen」是家庭本身的收入，不是國家提供的誘因手段。\n❌ (B) 「Steuer」是稅，屬於負擔而非獎勵，無法「引誘」家庭配合。\n❌ (D) 「Spende」是民間捐款，與句中「staatliche Transfers（國家給付）」的脈絡不符，且單數可數名詞須帶冠詞。\n📚 出處：德語介系詞 durch＋第四格表手段；Zuschlag（加給）與 staatliche Transfers 的搭配"
+   "exp": "✅ (C) 空格在「durch ＿＿ auf staatliche Transfers ... gelockt werden」，指用什麼手段吸引家庭真的把孩子送進幼稚園。「Zuschläge」是（對國家給付的）加給、額外補助，加碼發錢正是誘因；durch 支配第四格，複數 Zuschläge 形式也正確。\n❌ (A) 「Einkommen」是家庭本身的收入，不是國家提供的誘因手段。\n❌ (B) 「Steuer」是稅，屬於負擔而非獎勵，無法「引誘」家庭配合。\n❌ (D) 「Spende」是民間捐款，與句中「staatliche Transfers（國家給付）」的脈絡不符，且單數可數名詞須帶冠詞。\n📚 出處：德語介系詞 durch＋第四格表手段；Zuschlag（加給）與 staatliche Transfers 的搭配",
+   "psg": "„Der Staat gibt zu viel Geld für Studenten aus“ Deutschland steckt jedes Jahr 76 in die Bildung. Doch das Geld ist falsch angelegt, meinen Experten. Denn von Freibeträgen und kostenfreien 77 profitieren vor allem die Reichen. Der Zugang zu Bildung ist in Deutschland bekanntlich besonders ungleich verteilt – und das liegt nach Einschätzung von liberalen Ökonomen an groben Fehlern im System: Der Staat gibt zu viel Geld für Studenten, zu wenig dagegen für Vorschulkinder aus. „In Deutschland 78 die Verteilung der öffentlichen und privaten Finanzierungslasten der Bildung auf dem Kopf“, heißt es in einer Studie zur Bildungsfinanzierung, die die Stiftung Marktwirtschaft in Berlin vorstellte. In der vorschulischen Phase werde zu sehr, in der Hochschulphase dagegen zu wenig auf private Initiative vertraut. Um diesen Mangel zu beheben, wollen die Ökonomen Studiengebühren erheben und sämtliche Steuerfreibeträge für Eltern ersatzlos streichen, den Besuch von Kindergärten dagegen direkt fördern. Einkommensschwächere Familien sollten Gutscheine für Kitaplätze bekommen, die sie frei nach Wahl bei einem privaten oder öffentlichen Träger einlösen können. Darüber hinaus könnten die Familien zum Beispiel durch 79 auf staatliche Transfers gelockt werden, ihre Kinder tatsächlich in einen Kindergarten zu schicken."
   },
   {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "A. Life of Pi: Schiffbruch mit Tiger – eine fantastische ÜberlebensgeschichteB. Viele Leben, ein TigerC. Life of Pi: Schiffbruch mit Tiger – ein deutscher Film im KinoD. Abenteuergeschichte und religiöse Parabel",
+   "q": "Lesen Sie zuerst den Text. Entscheiden Sie, zu welcher Überschrift dieser Text am besten passt.",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Life of Pi: Schiffbruch mit Tiger – eine fantastische Überlebensgeschichte",
+    "Viele Leben, ein Tiger",
+    "Life of Pi: Schiffbruch mit Tiger – ein deutscher Film im Kino",
+    "Abenteuergeschichte und religiöse Parabel"
    ],
-   "needfig": true,
-   "fig": "img/q/102040_404_0409_80.webp",
    "a": 0,
-   "exp": "✅ (A) 本題要選最合適的標題。全文說李安把被視為「不可拍」的 Yann Martel 同名小說搬上銀幕，花四年拍成少年 Pi 的冒險求生故事。「Life of Pi: Schiffbruch mit Tiger – eine fantastische Überlebensgeschichte（與虎共難的船難——一個奇幻的求生故事）」同時點出片名與全文核心（Überlebensgeschichte），涵蓋面最完整。\n❌ (B) 「Viele Leben, ein Tiger（許多生命，一隻老虎）」文中從未談多重生命的主題，與內容不符。\n❌ (C) 文中明白寫導演是台灣人（der taiwanesische Filmemacher）、大部分在台灣拍攝，只是 2012 年 12 月 26 日在德語區上映，稱其為「ein deutscher Film」是錯的。\n❌ (D) 「Abenteuergeschichte und religiöse Parabel（冒險故事與宗教寓言）」中的宗教寓言全文未提，且未點出影片名，涵蓋不足。\n📚 出處：德語閱讀測驗：選標題（Überschrift）須涵蓋全文主旨且不得與內容牴觸"
+   "exp": "✅ (A) 本題要選最合適的標題。全文說李安把被視為「不可拍」的 Yann Martel 同名小說搬上銀幕，花四年拍成少年 Pi 的冒險求生故事。「Life of Pi: Schiffbruch mit Tiger – eine fantastische Überlebensgeschichte（與虎共難的船難——一個奇幻的求生故事）」同時點出片名與全文核心（Überlebensgeschichte），涵蓋面最完整。\n❌ (B) 「Viele Leben, ein Tiger（許多生命，一隻老虎）」文中從未談多重生命的主題，與內容不符。\n❌ (C) 文中明白寫導演是台灣人（der taiwanesische Filmemacher）、大部分在台灣拍攝，只是 2012 年 12 月 26 日在德語區上映，稱其為「ein deutscher Film」是錯的。\n❌ (D) 「Abenteuergeschichte und religiöse Parabel（冒險故事與宗教寓言）」中的宗教寓言全文未提，且未點出影片名，涵蓋不足。\n📚 出處：德語閱讀測驗：選標題（Überschrift）須涵蓋全文主旨且不得與內容牴觸",
+   "psg": "Lesen Sie zuerst den Text. Entscheiden Sie, zu welcher Überschrift dieser Text am besten passt. Das jüngste Werk von Regisseur Ang Lee ist vielleicht auch sein ehrgeizigstes: Mit „Life of Pi: Schiffbruch mit Tiger“ wagte er sich an den als “unverfilmbar” geltenden gleichnamigen Roman von Yann Martel. Vier Jahre arbeitete der taiwanesische Filmemacher an der abenteuerlichen Überlebensgeschichte des Jungen Pi. Lee pickte sich den 17-jährigen Hauptdarsteller Suraj Sharma aus 3000 Bewerbern heraus. Ein Großteil des Films wurde in Taiwan gedreht. Ang Lee arbeitete mit einem Team von 150 Leuten aus der ganzen Welt, darunter Experten für 3D, Animation und visuelle Kunst. Der Film startet in deutschsprachigen Ländern am 26. Dezember 2012."
   }
  ]
 };

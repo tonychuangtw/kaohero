@@ -684,7 +684,8 @@ window.APP_EXAM_PAPERS['jud-103-1-juda002'] = {
    ],
    "needfig": true,
    "fig": "img/q/103120_101_0412_47.webp",
-   "a": 1
+   "a": 1,
+   "psg": "Even in this modern, high-tech age, money is still a great cultural taboo that is rarely discussed openly in the United States, experts say. People can find advice from many self-help books on how to become rich. 47 Not until recently, with large numbers of people afflicted by what psychologists call “money disorders,” psychologists and financial planners seem to have found a way to join forces in the budding field of financial therapy, where budget planning meets psychological counseling. While it is difficult to pinpoint the number of patients or practitioners, experts in psychology and financial planning say the number of professionals offering to treat money disorders has multiplied in the last few years. 48 For example, Dr. Brad Klontz, a financial psychologist, in his study looked at various money disorders at a treatment center, Onsite, in Nashville. 49 It costs $2,650 and involves six days of group therapy and financial counseling to treat a wide variety of unhealthy and self-destructive behaviors that are not as extreme as pathological gambling or compulsive shopping. Nevertheless, under the American Psychological Association’s professional code of ethics, therapist should not enter into outside relationships with clients, including business arrangements like financial planning. 50 “It could violate the ethical standards of the mental health field if a financial planner who was also trained as a therapist crossed the boundary from asset management or coaching into the realm of providing therapy,” said Dr. Klontz."
   },
   {
    "n": 48,
@@ -699,7 +700,8 @@ window.APP_EXAM_PAPERS['jud-103-1-juda002'] = {
    ],
    "needfig": true,
    "fig": "img/q/103120_101_0412_48.webp",
-   "a": 2
+   "a": 2,
+   "psg": "Even in this modern, high-tech age, money is still a great cultural taboo that is rarely discussed openly in the United States, experts say. People can find advice from many self-help books on how to become rich. 47 Not until recently, with large numbers of people afflicted by what psychologists call “money disorders,” psychologists and financial planners seem to have found a way to join forces in the budding field of financial therapy, where budget planning meets psychological counseling. While it is difficult to pinpoint the number of patients or practitioners, experts in psychology and financial planning say the number of professionals offering to treat money disorders has multiplied in the last few years. 48 For example, Dr. Brad Klontz, a financial psychologist, in his study looked at various money disorders at a treatment center, Onsite, in Nashville. 49 It costs $2,650 and involves six days of group therapy and financial counseling to treat a wide variety of unhealthy and self-destructive behaviors that are not as extreme as pathological gambling or compulsive shopping. Nevertheless, under the American Psychological Association’s professional code of ethics, therapist should not enter into outside relationships with clients, including business arrangements like financial planning. 50 “It could violate the ethical standards of the mental health field if a financial planner who was also trained as a therapist crossed the boundary from asset management or coaching into the realm of providing therapy,” said Dr. Klontz."
   },
   {
    "n": 49,
@@ -714,7 +716,8 @@ window.APP_EXAM_PAPERS['jud-103-1-juda002'] = {
    ],
    "needfig": true,
    "fig": "img/q/103120_101_0412_49.webp",
-   "a": 0
+   "a": 0,
+   "psg": "Even in this modern, high-tech age, money is still a great cultural taboo that is rarely discussed openly in the United States, experts say. People can find advice from many self-help books on how to become rich. 47 Not until recently, with large numbers of people afflicted by what psychologists call “money disorders,” psychologists and financial planners seem to have found a way to join forces in the budding field of financial therapy, where budget planning meets psychological counseling. While it is difficult to pinpoint the number of patients or practitioners, experts in psychology and financial planning say the number of professionals offering to treat money disorders has multiplied in the last few years. 48 For example, Dr. Brad Klontz, a financial psychologist, in his study looked at various money disorders at a treatment center, Onsite, in Nashville. 49 It costs $2,650 and involves six days of group therapy and financial counseling to treat a wide variety of unhealthy and self-destructive behaviors that are not as extreme as pathological gambling or compulsive shopping. Nevertheless, under the American Psychological Association’s professional code of ethics, therapist should not enter into outside relationships with clients, including business arrangements like financial planning. 50 “It could violate the ethical standards of the mental health field if a financial planner who was also trained as a therapist crossed the boundary from asset management or coaching into the realm of providing therapy,” said Dr. Klontz."
   },
   {
    "n": 50,
@@ -729,7 +732,8 @@ window.APP_EXAM_PAPERS['jud-103-1-juda002'] = {
    ],
    "needfig": true,
    "fig": "img/q/103120_101_0412_50.webp",
-   "a": 2
+   "a": 2,
+   "psg": "Even in this modern, high-tech age, money is still a great cultural taboo that is rarely discussed openly in the United States, experts say. People can find advice from many self-help books on how to become rich. 47 Not until recently, with large numbers of people afflicted by what psychologists call “money disorders,” psychologists and financial planners seem to have found a way to join forces in the budding field of financial therapy, where budget planning meets psychological counseling. While it is difficult to pinpoint the number of patients or practitioners, experts in psychology and financial planning say the number of professionals offering to treat money disorders has multiplied in the last few years. 48 For example, Dr. Brad Klontz, a financial psychologist, in his study looked at various money disorders at a treatment center, Onsite, in Nashville. 49 It costs $2,650 and involves six days of group therapy and financial counseling to treat a wide variety of unhealthy and self-destructive behaviors that are not as extreme as pathological gambling or compulsive shopping. Nevertheless, under the American Psychological Association’s professional code of ethics, therapist should not enter into outside relationships with clients, including business arrangements like financial planning. 50 “It could violate the ethical standards of the mental health field if a financial planner who was also trained as a therapist crossed the boundary from asset management or coaching into the realm of providing therapy,” said Dr. Klontz."
   }
  ]
 };

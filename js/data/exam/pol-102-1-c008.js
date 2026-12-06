@@ -655,7 +655,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c008'] = {
     "Because no one survived except Wong-yu Man.",
     "Because they found bullet holes in the plane.",
     "Because they took the plane out of the ocean.",
-    "Because Wong-yu Man told them the whole story.Crime analyses have been largely ＿＿＿ 47 through technological advances. Crime analysts historically used"
+    "Because Wong-yu Man told them the whole story."
    ],
    "a": 1,
    "psg": "Some people are afraid of flying. They are worried that the plane will crash or that someone may hijack it. People who hijack a plane usually threaten to kill the passengers or blow up the plane if they do not get what they want. Hijackers often want money, but sometimes they want other things—to have their friends let out of jail, or to go to another country. The first hijacking occurred on June 16, 1948, on a plane traveling from Macau to Hong Kong. Some men with guns told the pilot that they wanted money. The pilot tried to fight them off, but the hijackers shot him. The plane crashed into the ocean, and nearly everyone on it died. Only one man survived. His name was Wong-yu Man. When the police brought the plane out of the ocean, they looked at it very carefully. They found bullet holes in its walls. That’s how they knew there had been a hijacking. A police officer sat near Wong-yu Man’s bed in the hospital. Before long, Wong-yu Man started to talk in his sleep. “Where are my men?” his said. “Are they all right? Did they get the money?” The police officer wrote everything down. He thought that Wong-yu was one of the hijackers, and he was right. When Wong-yu came out of the hospital, he went to jail for a long time.",
@@ -665,65 +665,61 @@ window.APP_EXAM_PAPERS['pol-102-1-c008'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "abolished",
+    "enlarged",
+    "centralized",
+    "enhanced"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/102080_601_0208_47.webp",
-   "exp": "✅ (D) enhanced 意為「增強、提升」；依文意，犯罪分析因科技進步而獲得大幅提升（Crime analyses have been largely enhanced through technological advances），符合文意脈絡。\n❌ (A) abolished 意為「廢除」，科技發展使犯罪分析更為發達與精密，而非廢除犯罪分析。\n❌ (B) enlarged 意為「放大、擴大尺寸」，多用於物體體積或照片尺寸之放大，修飾分析能力之精進不若 enhanced 適切。\n❌ (C) centralized 意為「集中化」，文中通篇強調科技帶來的分析效能精進，而非強調權力或架構的集中。\n📚 出處：警察專業英文——科技執法與犯罪分析技術（crime analysis enhanced through technological advances）。"
+   "exp": "✅ (D) enhanced 意為「增強、提升」；依文意，犯罪分析因科技進步而獲得大幅提升（Crime analyses have been largely enhanced through technological advances），符合文意脈絡。\n❌ (A) abolished 意為「廢除」，科技發展使犯罪分析更為發達與精密，而非廢除犯罪分析。\n❌ (B) enlarged 意為「放大、擴大尺寸」，多用於物體體積或照片尺寸之放大，修飾分析能力之精進不若 enhanced 適切。\n❌ (C) centralized 意為「集中化」，文中通篇強調科技帶來的分析效能精進，而非強調權力或架構的集中。\n📚 出處：警察專業英文——科技執法與犯罪分析技術（crime analysis enhanced through technological advances）。",
+   "psg": "Crime analyses have been largely 47 through technological advances. Crime analysts historically used simplified maps to examine and monitor crime in their respective jurisdictions. Pin-mapping was used to locate what are now referred to as 48 of criminal activity. Computers now provide sophisticated analyses of criminal behavior and other aspects of crime and justice, which largely assist with crime 49 and law enforcement efforts. Computerized crime mapping via geographic information systems (GIS) applications enables researchers to analyze multiple layers of data to 50 relationships among times, trends, shifts, ecological variables, locations, and other factors."
   },
   {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 48 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "margin",
+    "hotspots",
+    "flashpoint",
+    "periphery"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/102080_601_0208_48.webp",
-   "exp": "✅ (B) hotspots 意為「熱點」；hotspots of criminal activity 為犯罪學專有名詞「犯罪熱點」，指昔日以地圖插針（Pin-mapping）標記之犯罪密集發生區域。\n❌ (A) margin 意為「頁邊、邊界」，不能用來指犯罪高度聚集之熱點區域。\n❌ (C) flashpoint 意為「爆發點、燃點」，多指政治或社會衝突爆發之地點，非地理犯罪分析之熱點術語。\n❌ (D) periphery 意為「外圍、邊陲」，與犯罪集中之中心熱點語義恰好相反。\n📚 出處：警察專業英文——犯罪熱點分析與圖釘標註法（crime hotspots and pin-mapping）。"
+   "exp": "✅ (B) hotspots 意為「熱點」；hotspots of criminal activity 為犯罪學專有名詞「犯罪熱點」，指昔日以地圖插針（Pin-mapping）標記之犯罪密集發生區域。\n❌ (A) margin 意為「頁邊、邊界」，不能用來指犯罪高度聚集之熱點區域。\n❌ (C) flashpoint 意為「爆發點、燃點」，多指政治或社會衝突爆發之地點，非地理犯罪分析之熱點術語。\n❌ (D) periphery 意為「外圍、邊陲」，與犯罪集中之中心熱點語義恰好相反。\n📚 出處：警察專業英文——犯罪熱點分析與圖釘標註法（crime hotspots and pin-mapping）。",
+   "psg": "Crime analyses have been largely 47 through technological advances. Crime analysts historically used simplified maps to examine and monitor crime in their respective jurisdictions. Pin-mapping was used to locate what are now referred to as 48 of criminal activity. Computers now provide sophisticated analyses of criminal behavior and other aspects of crime and justice, which largely assist with crime 49 and law enforcement efforts. Computerized crime mapping via geographic information systems (GIS) applications enables researchers to analyze multiple layers of data to 50 relationships among times, trends, shifts, ecological variables, locations, and other factors."
   },
   {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "prevention",
+    "simulation",
+    "communication",
+    "distribution"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/102080_601_0208_49.webp",
-   "exp": "✅ (A) prevention 意為「預防」；crime prevention 為固定專業名詞「犯罪預防」，電腦精密分析能大幅協助犯罪預防與執法工作（assist with crime prevention and law enforcement efforts）。\n❌ (B) simulation 意為「模擬」，執法與犯罪分析之根本目的在於防制犯罪，而非單純模擬犯罪。\n❌ (C) communication 意為「溝通、通訊」，無法與 crime 搭配形成符合文意之警政概念。\n❌ (D) distribution 意為「分發、分配」，無「犯罪分配」之合理概念，文意不通。\n📚 出處：警察專業英文——犯罪預防與電腦化警政分析（crime prevention and law enforcement efforts）。"
+   "exp": "✅ (A) prevention 意為「預防」；crime prevention 為固定專業名詞「犯罪預防」，電腦精密分析能大幅協助犯罪預防與執法工作（assist with crime prevention and law enforcement efforts）。\n❌ (B) simulation 意為「模擬」，執法與犯罪分析之根本目的在於防制犯罪，而非單純模擬犯罪。\n❌ (C) communication 意為「溝通、通訊」，無法與 crime 搭配形成符合文意之警政概念。\n❌ (D) distribution 意為「分發、分配」，無「犯罪分配」之合理概念，文意不通。\n📚 出處：警察專業英文——犯罪預防與電腦化警政分析（crime prevention and law enforcement efforts）。",
+   "psg": "Crime analyses have been largely 47 through technological advances. Crime analysts historically used simplified maps to examine and monitor crime in their respective jurisdictions. Pin-mapping was used to locate what are now referred to as 48 of criminal activity. Computers now provide sophisticated analyses of criminal behavior and other aspects of crime and justice, which largely assist with crime 49 and law enforcement efforts. Computerized crime mapping via geographic information systems (GIS) applications enables researchers to analyze multiple layers of data to 50 relationships among times, trends, shifts, ecological variables, locations, and other factors."
   },
   {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 50 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "intensify",
+    "qualify",
+    "satisfy",
+    "identify"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/102080_601_0208_50.webp",
-   "exp": "✅ (D) identify 意為「查明、辨識」；GIS 地理資訊系統讓研究人員能分析多層數據，以查明並辨識（to identify relationships）時間、趨勢、地點與生態變項之間的關係。\n❌ (A) intensify 意為「加劇、使強烈」，研究者分析客觀數據是為了找出關聯，而非使關聯變得更劇烈。\n❌ (B) qualify 意為「具備資格、限定」，與後方受詞 relationships（關聯性）無法合理搭配。\n❌ (C) satisfy 意為「滿足、使滿意」，分析數據非為滿足關係，不符科學研究之語境。\n📚 出處：警察專業英文——地理資訊系統（GIS）與犯罪關聯分析（identifying relationships via GIS crime mapping）。"
+   "exp": "✅ (D) identify 意為「查明、辨識」；GIS 地理資訊系統讓研究人員能分析多層數據，以查明並辨識（to identify relationships）時間、趨勢、地點與生態變項之間的關係。\n❌ (A) intensify 意為「加劇、使強烈」，研究者分析客觀數據是為了找出關聯，而非使關聯變得更劇烈。\n❌ (B) qualify 意為「具備資格、限定」，與後方受詞 relationships（關聯性）無法合理搭配。\n❌ (C) satisfy 意為「滿足、使滿意」，分析數據非為滿足關係，不符科學研究之語境。\n📚 出處：警察專業英文——地理資訊系統（GIS）與犯罪關聯分析（identifying relationships via GIS crime mapping）。",
+   "psg": "Crime analyses have been largely 47 through technological advances. Crime analysts historically used simplified maps to examine and monitor crime in their respective jurisdictions. Pin-mapping was used to locate what are now referred to as 48 of criminal activity. Computers now provide sophisticated analyses of criminal behavior and other aspects of crime and justice, which largely assist with crime 49 and law enforcement efforts. Computerized crime mapping via geographic information systems (GIS) applications enables researchers to analyze multiple layers of data to 50 relationships among times, trends, shifts, ecological variables, locations, and other factors."
   }
  ]
 };

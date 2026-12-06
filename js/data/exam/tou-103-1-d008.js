@@ -992,7 +992,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d008'] = {
     "funcionen",
     "funcionan",
     "han funcionado",
-    "habían funcionadoLa historia del café ha dado lugar a diferentes leyendas y teorías sobre su origen. La creencia más extendida"
+    "habían funcionado"
    ],
    "a": 0,
    "exp": "✅ (A) funcionen 為虛擬式現在式，因主要子句 Espero que 表達期望，從屬子句動詞須用虛擬式。\n❌ (B) funcionan 為直陳式現在式，不能用於 Espero que 之後。\n❌ (C) han funcionado 為直陳式現在完成式，同樣不合虛擬式要求。\n❌ (D) habían funcionado 為直陳式過去完成式，語法與語意皆不合。\n📚 出處：西班牙語虛擬式用法（Espero que + subjuntivo）"
@@ -1009,7 +1009,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d008'] = {
     "África"
    ],
    "a": 2,
-   "exp": "✅ (C) 咖啡起源於衣索比亞（Etiopía），此為一般公認的咖啡原產地。\n❌ (A) 哥倫比亞是現今重要咖啡產國，但非原產地。\n❌ (B) 巴西是現代最大咖啡產國，亦非原產地。\n❌ (D) África 範圍太廣，題目要求具體的國家，應為 Etiopía。\n📚 出處：西班牙語閱讀（咖啡歷史常識：原產地衣索比亞）"
+   "exp": "✅ (C) 咖啡起源於衣索比亞（Etiopía），此為一般公認的咖啡原產地。\n❌ (A) 哥倫比亞是現今重要咖啡產國，但非原產地。\n❌ (B) 巴西是現代最大咖啡產國，亦非原產地。\n❌ (D) África 範圍太廣，題目要求具體的國家，應為 Etiopía。\n📚 出處：西班牙語閱讀（咖啡歷史常識：原產地衣索比亞）",
+   "psg": "La historia del café ha dado lugar a diferentes leyendas y teorías sobre su origen. La creencia más extendida es que procede de la zona de Etiopía. La leyenda cuenta que un pastor descubrió que cuando sus cabras comían los frutos del café estaban llenas de vitalidad, y se los llevó a un monje. El monje coció los frutos verdes y decepcionado por el mal sabor los tiró al fuego, donde al tostarse desprendieron un exquisito aroma y se le ocurrió hacer una bebida con los frutos tostados. Los europeos descubrieron el café a mediados del siglo XVI y en el siglo XVII, en Paris, se convirtió en una moda. El café necesita un clima tropical y las plantaciones tienen que estar a una altura de entre 200 y 800 metros sobre el nivel del mar. Se cree que llegó al continente americano a través de un monje jesuita. Actualmente los países que más café producen y exportan son Colombia y Brasil, aunque también hay muchos productores en África. El Comercio Justo intenta que los trabajadores tengan salarios justos, que trabajen en condiciones dignas y se respeten sus derechos. Además está prohibido el trabajo infantil."
   },
   {
    "n": 72,
@@ -1023,7 +1024,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d008'] = {
     "XVII"
    ],
    "a": 2,
-   "exp": "✅ (C) 咖啡約於十六世紀（siglo XVI）傳入歐洲，故選 XVI。\n❌ (A) 二十世紀太晚，咖啡早已在歐洲普及。\n❌ (B) 十二世紀過早，咖啡尚未傳入歐洲。\n❌ (D) 十七世紀雖咖啡館興盛，但傳入歐洲的時間點為十六世紀中葉。\n📚 出處：西班牙語閱讀（咖啡傳入歐洲的歷史：十六世紀）"
+   "exp": "✅ (C) 咖啡約於十六世紀（siglo XVI）傳入歐洲，故選 XVI。\n❌ (A) 二十世紀太晚，咖啡早已在歐洲普及。\n❌ (B) 十二世紀過早，咖啡尚未傳入歐洲。\n❌ (D) 十七世紀雖咖啡館興盛，但傳入歐洲的時間點為十六世紀中葉。\n📚 出處：西班牙語閱讀（咖啡傳入歐洲的歷史：十六世紀）",
+   "psg": "La historia del café ha dado lugar a diferentes leyendas y teorías sobre su origen. La creencia más extendida es que procede de la zona de Etiopía. La leyenda cuenta que un pastor descubrió que cuando sus cabras comían los frutos del café estaban llenas de vitalidad, y se los llevó a un monje. El monje coció los frutos verdes y decepcionado por el mal sabor los tiró al fuego, donde al tostarse desprendieron un exquisito aroma y se le ocurrió hacer una bebida con los frutos tostados. Los europeos descubrieron el café a mediados del siglo XVI y en el siglo XVII, en Paris, se convirtió en una moda. El café necesita un clima tropical y las plantaciones tienen que estar a una altura de entre 200 y 800 metros sobre el nivel del mar. Se cree que llegó al continente americano a través de un monje jesuita. Actualmente los países que más café producen y exportan son Colombia y Brasil, aunque también hay muchos productores en África. El Comercio Justo intenta que los trabajadores tengan salarios justos, que trabajen en condiciones dignas y se respeten sus derechos. Además está prohibido el trabajo infantil."
   },
   {
    "n": 73,
@@ -1037,7 +1039,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d008'] = {
     "el monje"
    ],
    "a": 3,
-   "exp": "✅ (D) 依咖啡起源傳說，是修道僧侶（el monje）將咖啡果實投入火中，才散發出香味。\n❌ (A) 牧羊人雖發現羊吃咖啡果，但把果實丟入火中的是僧侶。\n❌ (B) 山羊是吃果實的動物，不會丟果實入火。\n❌ (C) 一般非洲人並非此傳說中的行動者。\n📚 出處：西班牙語閱讀（咖啡起源傳說：僧侶投火）"
+   "exp": "✅ (D) 依咖啡起源傳說，是修道僧侶（el monje）將咖啡果實投入火中，才散發出香味。\n❌ (A) 牧羊人雖發現羊吃咖啡果，但把果實丟入火中的是僧侶。\n❌ (B) 山羊是吃果實的動物，不會丟果實入火。\n❌ (C) 一般非洲人並非此傳說中的行動者。\n📚 出處：西班牙語閱讀（咖啡起源傳說：僧侶投火）",
+   "psg": "La historia del café ha dado lugar a diferentes leyendas y teorías sobre su origen. La creencia más extendida es que procede de la zona de Etiopía. La leyenda cuenta que un pastor descubrió que cuando sus cabras comían los frutos del café estaban llenas de vitalidad, y se los llevó a un monje. El monje coció los frutos verdes y decepcionado por el mal sabor los tiró al fuego, donde al tostarse desprendieron un exquisito aroma y se le ocurrió hacer una bebida con los frutos tostados. Los europeos descubrieron el café a mediados del siglo XVI y en el siglo XVII, en Paris, se convirtió en una moda. El café necesita un clima tropical y las plantaciones tienen que estar a una altura de entre 200 y 800 metros sobre el nivel del mar. Se cree que llegó al continente americano a través de un monje jesuita. Actualmente los países que más café producen y exportan son Colombia y Brasil, aunque también hay muchos productores en África. El Comercio Justo intenta que los trabajadores tengan salarios justos, que trabajen en condiciones dignas y se respeten sus derechos. Además está prohibido el trabajo infantil."
   },
   {
    "n": 74,
@@ -1051,7 +1054,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d008'] = {
     "Francia"
    ],
    "a": 0,
-   "exp": "✅ (A) 依文中敘述，現今咖啡主要產國之一為哥倫比亞（Colombia）。\n❌ (B) África 為大陸而非國家，且題目問「國家」。\n❌ (C) Etiopía 是原產地，非文中所述現今主要產國。\n❌ (D) 法國不產咖啡，不可能為主要產國。\n📚 出處：西班牙語閱讀（咖啡主要生產國：哥倫比亞）"
+   "exp": "✅ (A) 依文中敘述，現今咖啡主要產國之一為哥倫比亞（Colombia）。\n❌ (B) África 為大陸而非國家，且題目問「國家」。\n❌ (C) Etiopía 是原產地，非文中所述現今主要產國。\n❌ (D) 法國不產咖啡，不可能為主要產國。\n📚 出處：西班牙語閱讀（咖啡主要生產國：哥倫比亞）",
+   "psg": "La historia del café ha dado lugar a diferentes leyendas y teorías sobre su origen. La creencia más extendida es que procede de la zona de Etiopía. La leyenda cuenta que un pastor descubrió que cuando sus cabras comían los frutos del café estaban llenas de vitalidad, y se los llevó a un monje. El monje coció los frutos verdes y decepcionado por el mal sabor los tiró al fuego, donde al tostarse desprendieron un exquisito aroma y se le ocurrió hacer una bebida con los frutos tostados. Los europeos descubrieron el café a mediados del siglo XVI y en el siglo XVII, en Paris, se convirtió en una moda. El café necesita un clima tropical y las plantaciones tienen que estar a una altura de entre 200 y 800 metros sobre el nivel del mar. Se cree que llegó al continente americano a través de un monje jesuita. Actualmente los países que más café producen y exportan son Colombia y Brasil, aunque también hay muchos productores en África. El Comercio Justo intenta que los trabajadores tengan salarios justos, que trabajen en condiciones dignas y se respeten sus derechos. Además está prohibido el trabajo infantil."
   },
   {
    "n": 75,
@@ -1062,10 +1066,11 @@ window.APP_EXAM_PAPERS['tou-103-1-d008'] = {
     "más tiempo libre",
     "horarios flexibles",
     "más derechos",
-    "salarios justosLa historia del vino chileno comienza con la llegada de los españoles al territorio que hoy conocemos como"
+    "salarios justos"
    ],
    "a": 3,
-   "exp": "✅ (D) 公平貿易（Comercio Justo）的宗旨是保障生產者獲得合理的工資與待遇，故選 salarios justos（公平薪資）。\n❌ (A) 更多閒暇時間非公平貿易的核心訴求。\n❌ (B) 彈性工時亦非其主要目標。\n❌ (C) 「更多權利」過於籠統，公平貿易具體主張的是公平薪資與合理交易條件。\n📚 出處：西班牙語閱讀（公平貿易 Comercio Justo 概念）"
+   "exp": "✅ (D) 公平貿易（Comercio Justo）的宗旨是保障生產者獲得合理的工資與待遇，故選 salarios justos（公平薪資）。\n❌ (A) 更多閒暇時間非公平貿易的核心訴求。\n❌ (B) 彈性工時亦非其主要目標。\n❌ (C) 「更多權利」過於籠統，公平貿易具體主張的是公平薪資與合理交易條件。\n📚 出處：西班牙語閱讀（公平貿易 Comercio Justo 概念）",
+   "psg": "La historia del café ha dado lugar a diferentes leyendas y teorías sobre su origen. La creencia más extendida es que procede de la zona de Etiopía. La leyenda cuenta que un pastor descubrió que cuando sus cabras comían los frutos del café estaban llenas de vitalidad, y se los llevó a un monje. El monje coció los frutos verdes y decepcionado por el mal sabor los tiró al fuego, donde al tostarse desprendieron un exquisito aroma y se le ocurrió hacer una bebida con los frutos tostados. Los europeos descubrieron el café a mediados del siglo XVI y en el siglo XVII, en Paris, se convirtió en una moda. El café necesita un clima tropical y las plantaciones tienen que estar a una altura de entre 200 y 800 metros sobre el nivel del mar. Se cree que llegó al continente americano a través de un monje jesuita. Actualmente los países que más café producen y exportan son Colombia y Brasil, aunque también hay muchos productores en África. El Comercio Justo intenta que los trabajadores tengan salarios justos, que trabajen en condiciones dignas y se respeten sus derechos. Además está prohibido el trabajo infantil."
   },
   {
    "n": 76,
@@ -1079,7 +1084,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d008'] = {
     "la historia del vino chileno comienza alrededor del siglo 14."
    ],
    "a": 2,
-   "exp": "✅ (C) 文中指出西班牙傳教士為了彌撒用酒而將葡萄引入智利，故選此項。\n❌ (A) 最早智利葡萄並非源自法國，而是隨西班牙征服者傳入。\n❌ (B) 智利葡萄酒並非征服者與原住民葡萄混種而成。\n❌ (D) 文中所述歷史始於十六世紀西班牙人抵達，非十四世紀。\n📚 出處：西班牙語閱讀（智利葡萄酒歷史：傳教士引進）"
+   "exp": "✅ (C) 文中指出西班牙傳教士為了彌撒用酒而將葡萄引入智利，故選此項。\n❌ (A) 最早智利葡萄並非源自法國，而是隨西班牙征服者傳入。\n❌ (B) 智利葡萄酒並非征服者與原住民葡萄混種而成。\n❌ (D) 文中所述歷史始於十六世紀西班牙人抵達，非十四世紀。\n📚 出處：西班牙語閱讀（智利葡萄酒歷史：傳教士引進）",
+   "psg": "La historia del vino chileno comienza con la llegada de los españoles al territorio que hoy conocemos como Chile, alrededor del siglo XVI. Fueron los sacerdotes los primeros en elaborar pequeñas cantidades de vino para la eucaristía. Las cepas españolas se adaptaron rápidamente al suelo chileno. La vid encontró en la zona central de Chile un hábitar ideal, por su clima mediterráneo y su producción fue creciendo, llegando al punto de que Felipe II decretó prohibir nuevas plantaciones. La prohibición duró hasta 1678. Otra prohibición se decretó durante el régimen napoléonico en España, a comienzos del siglo XIX, al considerar que el vino producido en Chile competía en precio con el producido en España. En 1863 se detectó una plaga de filoxera en Francia, que fue extendiéndose por Europa, destruyendo las cepas de calidad europeas, transformándose poco a poco en una catástrofe de carácter mundial. Las cepas chilenas, sin embargo, se mantuvieron libres de la playa y contribuyeron posteriomente, en gran medida, a la recuperación mundial de la industria vitivinícola. En 1902 el vino comenzó a ser tributado con altos impuestos, lo que desanimó la producción. La producción de vinos para exportación vio su recuperación en la década de 1980, cuando productores mundiales reconocieron la calidad de las cepas chilenas y decidieron invertir en ellas. Desde finales de la década, Chile ha pasado a ocupar un lugar destacado entre los productores mundiales de vino."
   },
   {
    "n": 77,
@@ -1093,7 +1099,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d008'] = {
     "en el siglo XIX se prohibieron los vinos chilenos."
    ],
    "a": 3,
-   "exp": "✅ (D) 文中提到十九世紀曾禁止智利葡萄酒（prohibieron los vinos chilenos），故選此項。\n❌ (A) 禁止出口的是西班牙國王時期，題目所述與文中內容不符。\n❌ (B) 文中未提拿破崙時代擔心西班牙酒優於法國酒。\n❌ (C) 產量成長並非因西班牙傳教士的幫助，而是其他因素。\n📚 出處：西班牙語閱讀（智利葡萄酒歷史：十九世紀禁酒）"
+   "exp": "✅ (D) 文中提到十九世紀曾禁止智利葡萄酒（prohibieron los vinos chilenos），故選此項。\n❌ (A) 禁止出口的是西班牙國王時期，題目所述與文中內容不符。\n❌ (B) 文中未提拿破崙時代擔心西班牙酒優於法國酒。\n❌ (C) 產量成長並非因西班牙傳教士的幫助，而是其他因素。\n📚 出處：西班牙語閱讀（智利葡萄酒歷史：十九世紀禁酒）",
+   "psg": "La historia del vino chileno comienza con la llegada de los españoles al territorio que hoy conocemos como Chile, alrededor del siglo XVI. Fueron los sacerdotes los primeros en elaborar pequeñas cantidades de vino para la eucaristía. Las cepas españolas se adaptaron rápidamente al suelo chileno. La vid encontró en la zona central de Chile un hábitar ideal, por su clima mediterráneo y su producción fue creciendo, llegando al punto de que Felipe II decretó prohibir nuevas plantaciones. La prohibición duró hasta 1678. Otra prohibición se decretó durante el régimen napoléonico en España, a comienzos del siglo XIX, al considerar que el vino producido en Chile competía en precio con el producido en España. En 1863 se detectó una plaga de filoxera en Francia, que fue extendiéndose por Europa, destruyendo las cepas de calidad europeas, transformándose poco a poco en una catástrofe de carácter mundial. Las cepas chilenas, sin embargo, se mantuvieron libres de la playa y contribuyeron posteriomente, en gran medida, a la recuperación mundial de la industria vitivinícola. En 1902 el vino comenzó a ser tributado con altos impuestos, lo que desanimó la producción. La producción de vinos para exportación vio su recuperación en la década de 1980, cuando productores mundiales reconocieron la calidad de las cepas chilenas y decidieron invertir en ellas. Desde finales de la década, Chile ha pasado a ocupar un lugar destacado entre los productores mundiales de vino."
   },
   {
    "n": 78,
@@ -1107,7 +1114,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d008'] = {
     "extendió por toda Europa menos España."
    ],
    "a": 1,
-   "exp": "✅ (B) 文中指出根瘤蚜蟲害（filoxera）並未傳入智利，故選「no llegó a Chile」。\n❌ (A) 蚜蟲害並非起源於智利。\n❌ (C) 蚜蟲害並非在法國終結。\n❌ (D) 文中說的是傳遍歐洲並未及於智利，不是「除西班牙外全歐」。\n📚 出處：西班牙語閱讀（智利葡萄酒與根瘤蚜蟲害）"
+   "exp": "✅ (B) 文中指出根瘤蚜蟲害（filoxera）並未傳入智利，故選「no llegó a Chile」。\n❌ (A) 蚜蟲害並非起源於智利。\n❌ (C) 蚜蟲害並非在法國終結。\n❌ (D) 文中說的是傳遍歐洲並未及於智利，不是「除西班牙外全歐」。\n📚 出處：西班牙語閱讀（智利葡萄酒與根瘤蚜蟲害）",
+   "psg": "La historia del vino chileno comienza con la llegada de los españoles al territorio que hoy conocemos como Chile, alrededor del siglo XVI. Fueron los sacerdotes los primeros en elaborar pequeñas cantidades de vino para la eucaristía. Las cepas españolas se adaptaron rápidamente al suelo chileno. La vid encontró en la zona central de Chile un hábitar ideal, por su clima mediterráneo y su producción fue creciendo, llegando al punto de que Felipe II decretó prohibir nuevas plantaciones. La prohibición duró hasta 1678. Otra prohibición se decretó durante el régimen napoléonico en España, a comienzos del siglo XIX, al considerar que el vino producido en Chile competía en precio con el producido en España. En 1863 se detectó una plaga de filoxera en Francia, que fue extendiéndose por Europa, destruyendo las cepas de calidad europeas, transformándose poco a poco en una catástrofe de carácter mundial. Las cepas chilenas, sin embargo, se mantuvieron libres de la playa y contribuyeron posteriomente, en gran medida, a la recuperación mundial de la industria vitivinícola. En 1902 el vino comenzó a ser tributado con altos impuestos, lo que desanimó la producción. La producción de vinos para exportación vio su recuperación en la década de 1980, cuando productores mundiales reconocieron la calidad de las cepas chilenas y decidieron invertir en ellas. Desde finales de la década, Chile ha pasado a ocupar un lugar destacado entre los productores mundiales de vino."
   },
   {
    "n": 79,
@@ -1121,7 +1129,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d008'] = {
     "ayudaron la industria vitivinícola."
    ],
    "a": 0,
-   "exp": "✅ (A) 文中說 1902 年高額賦稅並未帶動葡萄酒生產，故選「no animaron la producción de vinos」。\n❌ (B) 高稅不利出口，並非帶動出口。\n❌ (C) 高稅並未促成智利葡萄酒復甦。\n❌ (D) 高稅未幫助葡萄酒產業，反而造成阻礙。\n📚 出處：西班牙語閱讀（1902 年智利葡萄酒高稅政策）"
+   "exp": "✅ (A) 文中說 1902 年高額賦稅並未帶動葡萄酒生產，故選「no animaron la producción de vinos」。\n❌ (B) 高稅不利出口，並非帶動出口。\n❌ (C) 高稅並未促成智利葡萄酒復甦。\n❌ (D) 高稅未幫助葡萄酒產業，反而造成阻礙。\n📚 出處：西班牙語閱讀（1902 年智利葡萄酒高稅政策）",
+   "psg": "La historia del vino chileno comienza con la llegada de los españoles al territorio que hoy conocemos como Chile, alrededor del siglo XVI. Fueron los sacerdotes los primeros en elaborar pequeñas cantidades de vino para la eucaristía. Las cepas españolas se adaptaron rápidamente al suelo chileno. La vid encontró en la zona central de Chile un hábitar ideal, por su clima mediterráneo y su producción fue creciendo, llegando al punto de que Felipe II decretó prohibir nuevas plantaciones. La prohibición duró hasta 1678. Otra prohibición se decretó durante el régimen napoléonico en España, a comienzos del siglo XIX, al considerar que el vino producido en Chile competía en precio con el producido en España. En 1863 se detectó una plaga de filoxera en Francia, que fue extendiéndose por Europa, destruyendo las cepas de calidad europeas, transformándose poco a poco en una catástrofe de carácter mundial. Las cepas chilenas, sin embargo, se mantuvieron libres de la playa y contribuyeron posteriomente, en gran medida, a la recuperación mundial de la industria vitivinícola. En 1902 el vino comenzó a ser tributado con altos impuestos, lo que desanimó la producción. La producción de vinos para exportación vio su recuperación en la década de 1980, cuando productores mundiales reconocieron la calidad de las cepas chilenas y decidieron invertir en ellas. Desde finales de la década, Chile ha pasado a ocupar un lugar destacado entre los productores mundiales de vino."
   },
   {
    "n": 80,
@@ -1135,7 +1144,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d008'] = {
     "la producción mundial de vinos no se recuperó en la década de 1980 por la calidad de vinos chilenos."
    ],
    "a": 2,
-   "exp": "✅ (C) 文中指出智利葡萄酒已被列為世界葡萄酒產品中受肯定的一員，故選此項。\n❌ (A) 文中未提 1902 年後有人想賣智利葡萄藤賺錢。\n❌ (B) 文中未說智利葡萄藤為世界最佳。\n❌ (D) 文中未將 1980 年代世界葡萄酒產量未復甦歸因於智利葡萄酒品質。\n📚 出處：西班牙語閱讀（智利葡萄酒獲國際肯定）"
+   "exp": "✅ (C) 文中指出智利葡萄酒已被列為世界葡萄酒產品中受肯定的一員，故選此項。\n❌ (A) 文中未提 1902 年後有人想賣智利葡萄藤賺錢。\n❌ (B) 文中未說智利葡萄藤為世界最佳。\n❌ (D) 文中未將 1980 年代世界葡萄酒產量未復甦歸因於智利葡萄酒品質。\n📚 出處：西班牙語閱讀（智利葡萄酒獲國際肯定）",
+   "psg": "La historia del vino chileno comienza con la llegada de los españoles al territorio que hoy conocemos como Chile, alrededor del siglo XVI. Fueron los sacerdotes los primeros en elaborar pequeñas cantidades de vino para la eucaristía. Las cepas españolas se adaptaron rápidamente al suelo chileno. La vid encontró en la zona central de Chile un hábitar ideal, por su clima mediterráneo y su producción fue creciendo, llegando al punto de que Felipe II decretó prohibir nuevas plantaciones. La prohibición duró hasta 1678. Otra prohibición se decretó durante el régimen napoléonico en España, a comienzos del siglo XIX, al considerar que el vino producido en Chile competía en precio con el producido en España. En 1863 se detectó una plaga de filoxera en Francia, que fue extendiéndose por Europa, destruyendo las cepas de calidad europeas, transformándose poco a poco en una catástrofe de carácter mundial. Las cepas chilenas, sin embargo, se mantuvieron libres de la playa y contribuyeron posteriomente, en gran medida, a la recuperación mundial de la industria vitivinícola. En 1902 el vino comenzó a ser tributado con altos impuestos, lo que desanimó la producción. La producción de vinos para exportación vio su recuperación en la década de 1980, cuando productores mundiales reconocieron la calidad de las cepas chilenas y decidieron invertir en ellas. Desde finales de la década, Chile ha pasado a ocupar un lugar destacado entre los productores mundiales de vino."
   }
  ]
 };

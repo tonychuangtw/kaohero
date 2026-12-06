@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['jud-112-1-judb002'] = {
     "constituted",
     "distributed",
     "elaborated",
-    "terminated請依下文回答第 41 題至第 45 題When initiating a conversation, note how close you are standing to the person opposite you. Personal space is an"
+    "terminated"
    ],
    "a": 0,
    "exp": "✅ (A) 「constitute」是構成。「constituted a major blow to our plans」意思是總經理拒絕出售公司，對我們的計畫構成重大打擊，語意通順。\n❌ (B) 「distributed」是分配、分發，「分配一個打擊」語意不通。\n❌ (C) 「elaborated」是詳細說明，不能接「a blow」作受詞。\n❌ (D) 「terminated」是終止。「終止一個打擊」不合邏輯；如果要說終止計畫，受詞應是 plans。\n📚 出處：英文字彙・動詞（constitute a blow 構成打擊）"
@@ -579,76 +579,71 @@ window.APP_EXAM_PAPERS['jud-112-1-judb002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "affects",
+    "upsets",
+    "defeats",
+    "reduces"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/112130_201_0206_41.webp"
+   "psg": "When initiating a conversation, note how close you are standing to the person opposite you. Personal space is an essential concept in many cultures, and how much or little you give often 41 the first impression you make. 42 , in most Western nations, locals do not like standing close to one another. In these countries, it is customary for people to back away when they feel their space has been 43 . On the other hand, South Americans stand in close 44 to one another. When you are meeting one of them, keep in mind that it’s 45 to step backwards during a conversation. A good rule of thumb is to stand at least an arm’s length away from your speaking partner."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "In contrast",
+    "In conclusion",
+    "For example",
+    "At least"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/112130_201_0206_42.webp"
+   "psg": "When initiating a conversation, note how close you are standing to the person opposite you. Personal space is an essential concept in many cultures, and how much or little you give often 41 the first impression you make. 42 , in most Western nations, locals do not like standing close to one another. In these countries, it is customary for people to back away when they feel their space has been 43 . On the other hand, South Americans stand in close 44 to one another. When you are meeting one of them, keep in mind that it’s 45 to step backwards during a conversation. A good rule of thumb is to stand at least an arm’s length away from your speaking partner."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "observed",
+    "violated",
+    "induced",
+    "provided"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/112130_201_0206_43.webp"
+   "psg": "When initiating a conversation, note how close you are standing to the person opposite you. Personal space is an essential concept in many cultures, and how much or little you give often 41 the first impression you make. 42 , in most Western nations, locals do not like standing close to one another. In these countries, it is customary for people to back away when they feel their space has been 43 . On the other hand, South Americans stand in close 44 to one another. When you are meeting one of them, keep in mind that it’s 45 to step backwards during a conversation. A good rule of thumb is to stand at least an arm’s length away from your speaking partner."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "animosity",
+    "allocation",
+    "proximity",
+    "prominence"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/112130_201_0206_44.webp"
+   "psg": "When initiating a conversation, note how close you are standing to the person opposite you. Personal space is an essential concept in many cultures, and how much or little you give often 41 the first impression you make. 42 , in most Western nations, locals do not like standing close to one another. In these countries, it is customary for people to back away when they feel their space has been 43 . On the other hand, South Americans stand in close 44 to one another. When you are meeting one of them, keep in mind that it’s 45 to step backwards during a conversation. A good rule of thumb is to stand at least an arm’s length away from your speaking partner."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "contagious",
+    "disrespectful",
+    "militant",
+    "rebellious"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/112130_201_0206_45.webp"
+   "psg": "When initiating a conversation, note how close you are standing to the person opposite you. Personal space is an essential concept in many cultures, and how much or little you give often 41 the first impression you make. 42 , in most Western nations, locals do not like standing close to one another. In these countries, it is customary for people to back away when they feel their space has been 43 . On the other hand, South Americans stand in close 44 to one another. When you are meeting one of them, keep in mind that it’s 45 to step backwards during a conversation. A good rule of thumb is to stand at least an arm’s length away from your speaking partner."
   },
   {
    "n": 46,

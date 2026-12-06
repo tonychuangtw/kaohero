@@ -50,10 +50,14 @@ for (const [pid, r] of Object.entries(data)) {
     const k = prev.o.length - 1, o = prev.o[k];
     const head = r.psg[st].slice(0, 12);
     let at = head.length >= 8 ? o.indexOf(head) : -1;
+    if (at < 0) {   // 空白不一樣（轉檔時連在一起）：去空白比，再換算回原位置
+      const i = nsp(o).indexOf(nsp(r.psg[st]).slice(0, 12));
+      if (i > 0) { let c = 0; for (at = 0; at < o.length; at++) { if (/\S/.test(o[at])) { if (c === i) break; c++; } } }
+    }
     const g = o.search(GLUE);
     if (g > 0 && (at < 0 || g < at)) at = g;
     if (at > 0) {
-      const cut = o.slice(0, at).trim();
+      const cut = o.slice(0, at).replace(/(?:[（(【]|請?依據?下.|[閱閲].下.)\s*[，,]?\s*(?:回答)?\s*$/, '').trim();
       if (cut) { fixes.push(`${pid} #${prev.n} ${JSON.stringify(o.slice(0, 50))} → ${JSON.stringify(cut)}`); prev.o[k] = cut; nFix++; touched++; }
     }
   }

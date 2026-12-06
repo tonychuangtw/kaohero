@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['jud-106-1-juda004'] = {
     "diverse",
     "fragile",
     "intact",
-    "obscure請依下文回答第 41 至 45 題：By far some of the most prestigious centers of European learning today stand where they were founded eight"
+    "obscure"
    ],
    "a": 2,
    "exp": "✅ (C) 「intact」意為「完整無損的」，句意為今日垃圾的材料在我們離世後仍會完好存在，對比過去垃圾會分解。\n❌ (A) 「diverse」意為「多樣的」，無法與「不會分解」形成對比。\n❌ (B) 「fragile」意為「易碎的」，與材料長久不壞的語意相反。\n❌ (D) 「obscure」意為「模糊、不為人知的」，與垃圾不分解無關。\n📚 出處：英文字彙－形容詞辨義（intact）"
@@ -578,76 +578,71 @@ window.APP_EXAM_PAPERS['jud-106-1-juda004'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "with regard to",
+    "in spite of",
+    "except for",
+    "along with"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/106130_401_0417_41.webp"
+   "psg": "By far some of the most prestigious centers of European learning today stand where they were founded eight hundred years ago: Oxford and Cambridge in England; the University of Paris in France; the University of Bologna in Italy. European universities developed in the late twelfth and early thirteenth centuries 41 the emergence of city life. Earlier medieval schools were most often 42 the monasteries, which were perforce situated in rural areas. As cities grew in importance, schools also developed at urban monasteries or under the 43 of bishops whose cathedrals were in the towns. The cathedral school was a direct 44 of the increasing importance of towns and the increasing power of bishops, the spiritual leaders of town life. In Italy, town life had been relatively strong throughout the early Middle Ages, so there was a tradition of schools which were controlled by the common people. The center of medical studies in Salerno and the law faculty of Bologna had been in 45 hands since the tenth century."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "accustomed to",
+    "associated with",
+    "consistent with",
+    "entitled to"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/106130_401_0417_42.webp"
+   "psg": "By far some of the most prestigious centers of European learning today stand where they were founded eight hundred years ago: Oxford and Cambridge in England; the University of Paris in France; the University of Bologna in Italy. European universities developed in the late twelfth and early thirteenth centuries 41 the emergence of city life. Earlier medieval schools were most often 42 the monasteries, which were perforce situated in rural areas. As cities grew in importance, schools also developed at urban monasteries or under the 43 of bishops whose cathedrals were in the towns. The cathedral school was a direct 44 of the increasing importance of towns and the increasing power of bishops, the spiritual leaders of town life. In Italy, town life had been relatively strong throughout the early Middle Ages, so there was a tradition of schools which were controlled by the common people. The center of medical studies in Salerno and the law faculty of Bologna had been in 45 hands since the tenth century."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "escort",
+    "aegis",
+    "tremor",
+    "sway"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/106130_401_0417_43.webp"
+   "psg": "By far some of the most prestigious centers of European learning today stand where they were founded eight hundred years ago: Oxford and Cambridge in England; the University of Paris in France; the University of Bologna in Italy. European universities developed in the late twelfth and early thirteenth centuries 41 the emergence of city life. Earlier medieval schools were most often 42 the monasteries, which were perforce situated in rural areas. As cities grew in importance, schools also developed at urban monasteries or under the 43 of bishops whose cathedrals were in the towns. The cathedral school was a direct 44 of the increasing importance of towns and the increasing power of bishops, the spiritual leaders of town life. In Italy, town life had been relatively strong throughout the early Middle Ages, so there was a tradition of schools which were controlled by the common people. The center of medical studies in Salerno and the law faculty of Bologna had been in 45 hands since the tenth century."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "offshoot",
+    "initiative",
+    "catastrophe",
+    "fraud"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/106130_401_0417_44.webp"
+   "psg": "By far some of the most prestigious centers of European learning today stand where they were founded eight hundred years ago: Oxford and Cambridge in England; the University of Paris in France; the University of Bologna in Italy. European universities developed in the late twelfth and early thirteenth centuries 41 the emergence of city life. Earlier medieval schools were most often 42 the monasteries, which were perforce situated in rural areas. As cities grew in importance, schools also developed at urban monasteries or under the 43 of bishops whose cathedrals were in the towns. The cathedral school was a direct 44 of the increasing importance of towns and the increasing power of bishops, the spiritual leaders of town life. In Italy, town life had been relatively strong throughout the early Middle Ages, so there was a tradition of schools which were controlled by the common people. The center of medical studies in Salerno and the law faculty of Bologna had been in 45 hands since the tenth century."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "A. secular ＿＿＿ B. financial ＿＿＿ C. spiritual ＿＿＿ D. mercantile請依下文回答第 46 至 50 題：The word volcano can describe anything from a single opening in the earth a few meters across to a field of",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "secular",
+    "financial",
+    "spiritual",
+    "mercantile"
    ],
-   "needfig": true,
-   "fig": "img/q/106130_401_0417_45.webp",
-   "a": 0
+   "a": 0,
+   "psg": "By far some of the most prestigious centers of European learning today stand where they were founded eight hundred years ago: Oxford and Cambridge in England; the University of Paris in France; the University of Bologna in Italy. European universities developed in the late twelfth and early thirteenth centuries 41 the emergence of city life. Earlier medieval schools were most often 42 the monasteries, which were perforce situated in rural areas. As cities grew in importance, schools also developed at urban monasteries or under the 43 of bishops whose cathedrals were in the towns. The cathedral school was a direct 44 of the increasing importance of towns and the increasing power of bishops, the spiritual leaders of town life. In Italy, town life had been relatively strong throughout the early Middle Ages, so there was a tradition of schools which were controlled by the common people. The center of medical studies in Salerno and the law faculty of Bologna had been in 45 hands since the tenth century."
   },
   {
    "n": 46,
@@ -661,7 +656,8 @@ window.APP_EXAM_PAPERS['jud-106-1-juda004'] = {
     "To analyze the threats of volcanic eruptions."
    ],
    "a": 1,
-   "exp": "✅ (B) 全文依序說明火山的定義、噴發持續時間、噴發頻率是否增加、最高的火山及遇噴發時的應對，屬介紹火山相關事實。\n❌ (A) 第二段指出火山活動「並未」更頻繁，只是監測回報增加，並非解釋活動率上升。\n❌ (C) 文中未說明火山噴發的成因。\n❌ (D) 文中僅最後一段提及應對方法，並未分析噴發威脅，不是全文主旨。\n📚 出處：英文閱讀測驗－主旨題（main purpose）"
+   "exp": "✅ (B) 全文依序說明火山的定義、噴發持續時間、噴發頻率是否增加、最高的火山及遇噴發時的應對，屬介紹火山相關事實。\n❌ (A) 第二段指出火山活動「並未」更頻繁，只是監測回報增加，並非解釋活動率上升。\n❌ (C) 文中未說明火山噴發的成因。\n❌ (D) 文中僅最後一段提及應對方法，並未分析噴發威脅，不是全文主旨。\n📚 出處：英文閱讀測驗－主旨題（main purpose）",
+   "psg": "The word volcano can describe anything from a single opening in the earth a few meters across to a field of connected openings that might be 20 kilometers or more in width. Most researchers consider any set of openings that are connected to a large central core as a single “volcano”. Otherwise, they would have to deal with an endless number of names for each individual opening. Italy’s Stromboli has been almost constantly erupting for over 2400 years, but most eruptions do not last that long. Currently, there are about 15 volcanoes worldwide that have been actively erupting for the last 30 years. On the other end of the scale, about ten percent of volcanoes have eruptions which last for just a single day. The majority of the eruptions lasted three months or less. This means the average time from beginning to end is usually about seven weeks. From the number of volcanic eruptions detected over the past few hundred years, it would appear that they are becoming much more frequent over time. However, when researchers tracked the growth in reported eruptions along with the growth of the human population, they realized that volcanic activity wasn’t actually becoming more frequent. Instead, as people spread over more areas of the earth’s surface, the monitoring and reporting of volcanic activity inevitably increased with the expanding population. The highest volcano when measured from sea level to its top is Ojos del Salado in the Andes mountains in South America. It is 6,887 meters above sea level. However, when measured from its base on the surface of the earth to the top, a different set of volcanoes become the highest ones. Some volcanoes in the Mauna Loa zone near Hawaii rise as much as 19 kilometers above their bases at the bottom of the Pacific Ocean. The first thing to do when caught near a volcanic eruption is to avoid a potentially disastrous situation, listen to the radio and travel only as instructed by the local police or other authorities. Stay away from lava, mud and flying rocks. Avoid river areas and low-lying regions. Before you leave the house, put on a long-sleeved shirt, long pants, and eyeglasses or sunglasses to protect your eyes. Wear an emergency mask or hold a wet cloth over your face if you do not have one. Since ash can damage engine parts, refrain from driving if possible. If you decide not to leave the house, close all windows and doors to prevent ash from getting inside."
   },
   {
    "n": 47,
@@ -677,7 +673,8 @@ window.APP_EXAM_PAPERS['jud-106-1-juda004'] = {
    "a": 1,
    "alt": [
     3
-   ]
+   ],
+   "psg": "The word volcano can describe anything from a single opening in the earth a few meters across to a field of connected openings that might be 20 kilometers or more in width. Most researchers consider any set of openings that are connected to a large central core as a single “volcano”. Otherwise, they would have to deal with an endless number of names for each individual opening. Italy’s Stromboli has been almost constantly erupting for over 2400 years, but most eruptions do not last that long. Currently, there are about 15 volcanoes worldwide that have been actively erupting for the last 30 years. On the other end of the scale, about ten percent of volcanoes have eruptions which last for just a single day. The majority of the eruptions lasted three months or less. This means the average time from beginning to end is usually about seven weeks. From the number of volcanic eruptions detected over the past few hundred years, it would appear that they are becoming much more frequent over time. However, when researchers tracked the growth in reported eruptions along with the growth of the human population, they realized that volcanic activity wasn’t actually becoming more frequent. Instead, as people spread over more areas of the earth’s surface, the monitoring and reporting of volcanic activity inevitably increased with the expanding population. The highest volcano when measured from sea level to its top is Ojos del Salado in the Andes mountains in South America. It is 6,887 meters above sea level. However, when measured from its base on the surface of the earth to the top, a different set of volcanoes become the highest ones. Some volcanoes in the Mauna Loa zone near Hawaii rise as much as 19 kilometers above their bases at the bottom of the Pacific Ocean. The first thing to do when caught near a volcanic eruption is to avoid a potentially disastrous situation, listen to the radio and travel only as instructed by the local police or other authorities. Stay away from lava, mud and flying rocks. Avoid river areas and low-lying regions. Before you leave the house, put on a long-sleeved shirt, long pants, and eyeglasses or sunglasses to protect your eyes. Wear an emergency mask or hold a wet cloth over your face if you do not have one. Since ash can damage engine parts, refrain from driving if possible. If you decide not to leave the house, close all windows and doors to prevent ash from getting inside."
   },
   {
    "n": 48,
@@ -691,7 +688,8 @@ window.APP_EXAM_PAPERS['jud-106-1-juda004'] = {
     "A long-sleeved shirt."
    ],
    "a": 2,
-   "exp": "✅ (C) 原句「Wear an emergency mask or hold a wet cloth over your face if you do not have one」，one 代指前面提到的 emergency mask，意思是沒有緊急口罩時就用濕布摀臉。\n❌ (A) 濕布是沒有 one 時的替代品，one 不可能指濕布本身。\n❌ (B) 火山噴發不是可以「擁有」的物品，代入語意不通。\n❌ (D) 長袖襯衫出現在前一句，與「用濕布摀臉」的替代關係無關。\n📚 出處：英文閱讀測驗－代名詞指涉題"
+   "exp": "✅ (C) 原句「Wear an emergency mask or hold a wet cloth over your face if you do not have one」，one 代指前面提到的 emergency mask，意思是沒有緊急口罩時就用濕布摀臉。\n❌ (A) 濕布是沒有 one 時的替代品，one 不可能指濕布本身。\n❌ (B) 火山噴發不是可以「擁有」的物品，代入語意不通。\n❌ (D) 長袖襯衫出現在前一句，與「用濕布摀臉」的替代關係無關。\n📚 出處：英文閱讀測驗－代名詞指涉題",
+   "psg": "The word volcano can describe anything from a single opening in the earth a few meters across to a field of connected openings that might be 20 kilometers or more in width. Most researchers consider any set of openings that are connected to a large central core as a single “volcano”. Otherwise, they would have to deal with an endless number of names for each individual opening. Italy’s Stromboli has been almost constantly erupting for over 2400 years, but most eruptions do not last that long. Currently, there are about 15 volcanoes worldwide that have been actively erupting for the last 30 years. On the other end of the scale, about ten percent of volcanoes have eruptions which last for just a single day. The majority of the eruptions lasted three months or less. This means the average time from beginning to end is usually about seven weeks. From the number of volcanic eruptions detected over the past few hundred years, it would appear that they are becoming much more frequent over time. However, when researchers tracked the growth in reported eruptions along with the growth of the human population, they realized that volcanic activity wasn’t actually becoming more frequent. Instead, as people spread over more areas of the earth’s surface, the monitoring and reporting of volcanic activity inevitably increased with the expanding population. The highest volcano when measured from sea level to its top is Ojos del Salado in the Andes mountains in South America. It is 6,887 meters above sea level. However, when measured from its base on the surface of the earth to the top, a different set of volcanoes become the highest ones. Some volcanoes in the Mauna Loa zone near Hawaii rise as much as 19 kilometers above their bases at the bottom of the Pacific Ocean. The first thing to do when caught near a volcanic eruption is to avoid a potentially disastrous situation, listen to the radio and travel only as instructed by the local police or other authorities. Stay away from lava, mud and flying rocks. Avoid river areas and low-lying regions. Before you leave the house, put on a long-sleeved shirt, long pants, and eyeglasses or sunglasses to protect your eyes. Wear an emergency mask or hold a wet cloth over your face if you do not have one. Since ash can damage engine parts, refrain from driving if possible. If you decide not to leave the house, close all windows and doors to prevent ash from getting inside."
   },
   {
    "n": 49,
@@ -705,7 +703,8 @@ window.APP_EXAM_PAPERS['jud-106-1-juda004'] = {
     "Close all the windows and doors when staying indoors."
    ],
    "a": 3,
-   "exp": "✅ (D) 第四段說「If you decide not to leave the house, close all windows and doors to prevent ash from getting inside」，留在室內應關閉所有門窗。\n❌ (A) 文中要求「Avoid ... low-lying regions」，並建議盡量不要開車，因火山灰會損壞引擎。\n❌ (B) 文中要求「Avoid river areas」，不應沿河行走。\n❌ (C) 文中建議出門前穿「long-sleeved shirt」長袖襯衫，不是短袖。\n📚 出處：英文閱讀測驗－細節題"
+   "exp": "✅ (D) 第四段說「If you decide not to leave the house, close all windows and doors to prevent ash from getting inside」，留在室內應關閉所有門窗。\n❌ (A) 文中要求「Avoid ... low-lying regions」，並建議盡量不要開車，因火山灰會損壞引擎。\n❌ (B) 文中要求「Avoid river areas」，不應沿河行走。\n❌ (C) 文中建議出門前穿「long-sleeved shirt」長袖襯衫，不是短袖。\n📚 出處：英文閱讀測驗－細節題",
+   "psg": "The word volcano can describe anything from a single opening in the earth a few meters across to a field of connected openings that might be 20 kilometers or more in width. Most researchers consider any set of openings that are connected to a large central core as a single “volcano”. Otherwise, they would have to deal with an endless number of names for each individual opening. Italy’s Stromboli has been almost constantly erupting for over 2400 years, but most eruptions do not last that long. Currently, there are about 15 volcanoes worldwide that have been actively erupting for the last 30 years. On the other end of the scale, about ten percent of volcanoes have eruptions which last for just a single day. The majority of the eruptions lasted three months or less. This means the average time from beginning to end is usually about seven weeks. From the number of volcanic eruptions detected over the past few hundred years, it would appear that they are becoming much more frequent over time. However, when researchers tracked the growth in reported eruptions along with the growth of the human population, they realized that volcanic activity wasn’t actually becoming more frequent. Instead, as people spread over more areas of the earth’s surface, the monitoring and reporting of volcanic activity inevitably increased with the expanding population. The highest volcano when measured from sea level to its top is Ojos del Salado in the Andes mountains in South America. It is 6,887 meters above sea level. However, when measured from its base on the surface of the earth to the top, a different set of volcanoes become the highest ones. Some volcanoes in the Mauna Loa zone near Hawaii rise as much as 19 kilometers above their bases at the bottom of the Pacific Ocean. The first thing to do when caught near a volcanic eruption is to avoid a potentially disastrous situation, listen to the radio and travel only as instructed by the local police or other authorities. Stay away from lava, mud and flying rocks. Avoid river areas and low-lying regions. Before you leave the house, put on a long-sleeved shirt, long pants, and eyeglasses or sunglasses to protect your eyes. Wear an emergency mask or hold a wet cloth over your face if you do not have one. Since ash can damage engine parts, refrain from driving if possible. If you decide not to leave the house, close all windows and doors to prevent ash from getting inside."
   },
   {
    "n": 50,
@@ -719,7 +718,8 @@ window.APP_EXAM_PAPERS['jud-106-1-juda004'] = {
     "It has been proved by scientists that volcanoes have become more active than ever."
    ],
    "a": 1,
-   "exp": "✅ (B) 第一段指出「The majority of the eruptions lasted three months or less」，多數噴發不超過三個月。\n❌ (A) 文中提到 Stromboli 已持續噴發超過2400年，且有15座火山近30年持續噴發，30年並非噴發時間上限。\n❌ (C) Ojos del Salado 是從「海平面」量起最高的火山；從地表底部量起，夏威夷 Mauna Loa 一帶的火山更高，故敘述不精確。\n❌ (D) 第二段指出研究者發現火山活動「並沒有」更頻繁，只是人口擴張使監測回報增加。\n📚 出處：英文閱讀測驗－細節是非題"
+   "exp": "✅ (B) 第一段指出「The majority of the eruptions lasted three months or less」，多數噴發不超過三個月。\n❌ (A) 文中提到 Stromboli 已持續噴發超過2400年，且有15座火山近30年持續噴發，30年並非噴發時間上限。\n❌ (C) Ojos del Salado 是從「海平面」量起最高的火山；從地表底部量起，夏威夷 Mauna Loa 一帶的火山更高，故敘述不精確。\n❌ (D) 第二段指出研究者發現火山活動「並沒有」更頻繁，只是人口擴張使監測回報增加。\n📚 出處：英文閱讀測驗－細節是非題",
+   "psg": "The word volcano can describe anything from a single opening in the earth a few meters across to a field of connected openings that might be 20 kilometers or more in width. Most researchers consider any set of openings that are connected to a large central core as a single “volcano”. Otherwise, they would have to deal with an endless number of names for each individual opening. Italy’s Stromboli has been almost constantly erupting for over 2400 years, but most eruptions do not last that long. Currently, there are about 15 volcanoes worldwide that have been actively erupting for the last 30 years. On the other end of the scale, about ten percent of volcanoes have eruptions which last for just a single day. The majority of the eruptions lasted three months or less. This means the average time from beginning to end is usually about seven weeks. From the number of volcanic eruptions detected over the past few hundred years, it would appear that they are becoming much more frequent over time. However, when researchers tracked the growth in reported eruptions along with the growth of the human population, they realized that volcanic activity wasn’t actually becoming more frequent. Instead, as people spread over more areas of the earth’s surface, the monitoring and reporting of volcanic activity inevitably increased with the expanding population. The highest volcano when measured from sea level to its top is Ojos del Salado in the Andes mountains in South America. It is 6,887 meters above sea level. However, when measured from its base on the surface of the earth to the top, a different set of volcanoes become the highest ones. Some volcanoes in the Mauna Loa zone near Hawaii rise as much as 19 kilometers above their bases at the bottom of the Pacific Ocean. The first thing to do when caught near a volcanic eruption is to avoid a potentially disastrous situation, listen to the radio and travel only as instructed by the local police or other authorities. Stay away from lava, mud and flying rocks. Avoid river areas and low-lying regions. Before you leave the house, put on a long-sleeved shirt, long pants, and eyeglasses or sunglasses to protect your eyes. Wear an emergency mask or hold a wet cloth over your face if you do not have one. Since ash can damage engine parts, refrain from driving if possible. If you decide not to leave the house, close all windows and doors to prevent ash from getting inside."
   }
  ]
 };

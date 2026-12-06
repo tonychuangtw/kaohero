@@ -595,7 +595,7 @@ window.APP_EXAM_PAPERS['jud-102-1-judc002'] = {
     "persuaded",
     "proved",
     "pursued",
-    "permittedAstronauts eat freeze-dried foods from plastic bags. Freeze-drying is a special 43 that removes moisture from"
+    "permitted"
    ],
    "a": 0,
    "exp": "✅ (A) 「persuade＋人＋to＋原形動詞」表示說服某人做某事。媽媽本來用不到新鍋，卻受到推銷員說服而購買。\n❌ (B) 「proved」意為「證明」，用來證實事情真假，無法表達勸購。\n❌ (C) 「pursued」意為「追求、追趕」，沒有說服對方購物的意思。\n❌ (D) 「permitted」意為「准許」。句中說的是推銷，沒有媽媽需要獲准購物的線索。\n📚 出處：英文動詞句型「persuade someone to do something」"
@@ -604,65 +604,61 @@ window.APP_EXAM_PAPERS['jud-102-1-judc002'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "process",
+    "product",
+    "property",
+    "prospect"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/102120_501_0107_43.webp",
-   "exp": "✅ (A) 「process」是「過程、處理程序」。後面的關係子句解釋冷凍乾燥如何去除急凍食品中的水分，描述的正是一種處理程序。\n❌ (B) 「product」是「產品」，指處理後得到的東西。\n❌ (C) 「property」是「性質、特性」，不能指食品經歷的處理程序。\n❌ (D) 「prospect」是「前景、可能性」，與去除水分的做法無關。\n📚 出處：英文克漏字「process」與定義線索"
+   "exp": "✅ (A) 「process」是「過程、處理程序」。後面的關係子句解釋冷凍乾燥如何去除急凍食品中的水分，描述的正是一種處理程序。\n❌ (B) 「product」是「產品」，指處理後得到的東西。\n❌ (C) 「property」是「性質、特性」，不能指食品經歷的處理程序。\n❌ (D) 「prospect」是「前景、可能性」，與去除水分的做法無關。\n📚 出處：英文克漏字「process」與定義線索",
+   "psg": "Astronauts eat freeze-dried foods from plastic bags. Freeze-drying is a special 43 that removes moisture from foods that have been quick-frozen. When food is treated in this way, it lasts for a long time without spoiling. It is also lightweight and easy to pack in a spacecraft, where every ounce and every inch count. When an astronaut is ready to eat, he uses a special 44 to inject water into the package. The water he injects replaces the 45 moisture that was removed from the food. Now the freeze-dried food will taste 46 fresh food. The astronaut can use hot or cold water for his meal. He can have hot soups as well as cold drinks."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "advice",
+    "device",
+    "notice",
+    "service"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/102120_501_0107_44.webp",
-   "exp": "✅ (B) 「device」是「器具、裝置」。後面的「to inject water into the package」說明用途，太空人用這件器具把水注入包裝。\n❌ (A) 「advice」是不可數名詞「建議」，不能直接接在「a special」之後，也無法用來注水。\n❌ (C) 「notice」指「通知、公告」，與注水所需的器具無關。\n❌ (D) 「service」是「服務」，無法指稱手中操作的裝置。\n📚 出處：英文克漏字「device」與表示用途的不定詞"
+   "exp": "✅ (B) 「device」是「器具、裝置」。後面的「to inject water into the package」說明用途，太空人用這件器具把水注入包裝。\n❌ (A) 「advice」是不可數名詞「建議」，不能直接接在「a special」之後，也無法用來注水。\n❌ (C) 「notice」指「通知、公告」，與注水所需的器具無關。\n❌ (D) 「service」是「服務」，無法指稱手中操作的裝置。\n📚 出處：英文克漏字「device」與表示用途的不定詞",
+   "psg": "Astronauts eat freeze-dried foods from plastic bags. Freeze-drying is a special 43 that removes moisture from foods that have been quick-frozen. When food is treated in this way, it lasts for a long time without spoiling. It is also lightweight and easy to pack in a spacecraft, where every ounce and every inch count. When an astronaut is ready to eat, he uses a special 44 to inject water into the package. The water he injects replaces the 45 moisture that was removed from the food. Now the freeze-dried food will taste 46 fresh food. The astronaut can use hot or cold water for his meal. He can have hot soups as well as cold drinks."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "abnormal",
+    "formal",
+    "marginal",
+    "original"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/102120_501_0107_45.webp",
-   "exp": "✅ (D) 「original」意為「原有的」。後文說這些水分先前已從食物中移除，因此注水是為了補回食物原有的水分。\n❌ (A) 「abnormal」意為「異常的」，文章沒有說水分有異常。\n❌ (B) 「formal」意為「正式的」，不能描述水分原先就存在。\n❌ (C) 「marginal」可指「微小的、邊際的」，題目要辨認的是被移除的那部分水分，沒有比較多寡。\n📚 出處：英文克漏字「original」與關係子句線索"
+   "exp": "✅ (D) 「original」意為「原有的」。後文說這些水分先前已從食物中移除，因此注水是為了補回食物原有的水分。\n❌ (A) 「abnormal」意為「異常的」，文章沒有說水分有異常。\n❌ (B) 「formal」意為「正式的」，不能描述水分原先就存在。\n❌ (C) 「marginal」可指「微小的、邊際的」，題目要辨認的是被移除的那部分水分，沒有比較多寡。\n📚 出處：英文克漏字「original」與關係子句線索",
+   "psg": "Astronauts eat freeze-dried foods from plastic bags. Freeze-drying is a special 43 that removes moisture from foods that have been quick-frozen. When food is treated in this way, it lasts for a long time without spoiling. It is also lightweight and easy to pack in a spacecraft, where every ounce and every inch count. When an astronaut is ready to eat, he uses a special 44 to inject water into the package. The water he injects replaces the 45 moisture that was removed from the food. Now the freeze-dried food will taste 46 fresh food. The astronaut can use hot or cold water for his meal. He can have hot soups as well as cold drinks."
   },
   {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "A. like ＿＿＿ B. to like ＿＿＿ C. likely ＿＿＿ D. alikeHer life seemed perfect to many people. Diana Spencer was born in 1961 to wealthy parents in Sandringham,",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "like",
+    "to like",
+    "likely",
+    "alike"
    ],
-   "needfig": true,
-   "fig": "img/q/102120_501_0107_46.webp",
    "a": 0,
-   "exp": "✅ (A) 「taste like＋名詞」表示「嚐起來像……」。此處以「fresh food」為比較對象，說明加水後的凍乾食品嚐起來像新鮮食物。\n❌ (B) 「to like」作不定詞時表示「喜歡」，無法連接味道的比較對象。\n❌ (C) 「likely」意為「可能的、很可能」，無法在此引出比較對象。\n❌ (D) 「alike」可用在「The two foods taste alike」表示兩者味道相似，後面不能直接接比較對象。\n📚 出處：英文感官動詞句型「taste like」與「taste alike」"
+   "exp": "✅ (A) 「taste like＋名詞」表示「嚐起來像……」。此處以「fresh food」為比較對象，說明加水後的凍乾食品嚐起來像新鮮食物。\n❌ (B) 「to like」作不定詞時表示「喜歡」，無法連接味道的比較對象。\n❌ (C) 「likely」意為「可能的、很可能」，無法在此引出比較對象。\n❌ (D) 「alike」可用在「The two foods taste alike」表示兩者味道相似，後面不能直接接比較對象。\n📚 出處：英文感官動詞句型「taste like」與「taste alike」",
+   "psg": "Astronauts eat freeze-dried foods from plastic bags. Freeze-drying is a special 43 that removes moisture from foods that have been quick-frozen. When food is treated in this way, it lasts for a long time without spoiling. It is also lightweight and easy to pack in a spacecraft, where every ounce and every inch count. When an astronaut is ready to eat, he uses a special 44 to inject water into the package. The water he injects replaces the 45 moisture that was removed from the food. Now the freeze-dried food will taste 46 fresh food. The astronaut can use hot or cold water for his meal. He can have hot soups as well as cold drinks."
   },
   {
    "n": 47,

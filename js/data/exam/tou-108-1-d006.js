@@ -999,81 +999,76 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 71 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "réunir",
+    "réunisse",
+    "réunissant",
+    "réunit"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/108040_203_0408_71.webp",
-   "exp": "✅ (C) 空格接在名詞組 son premier Guide Taipei 之後補充說明其內容，須用現在分詞 réunissant（集結了…）作分詞形容語，等於 qui réunit 110 établissements。\n❌ (A) réunir 是原形動詞，前面沒有可接原形的動詞或介系詞，結構不成立。\n❌ (B) réunisse 是虛擬式現在時，句中沒有引導虛擬式的連接詞 que。\n❌ (D) réunit 是限定式現在時，若要使用必須加上關係代名詞 qui，單獨放在名詞後會形成兩個並列動詞。\n📚 出處：現在分詞作分詞形容語（participe présent）"
+   "exp": "✅ (C) 空格接在名詞組 son premier Guide Taipei 之後補充說明其內容，須用現在分詞 réunissant（集結了…）作分詞形容語，等於 qui réunit 110 établissements。\n❌ (A) réunir 是原形動詞，前面沒有可接原形的動詞或介系詞，結構不成立。\n❌ (B) réunisse 是虛擬式現在時，句中沒有引導虛擬式的連接詞 que。\n❌ (D) réunit 是限定式現在時，若要使用必須加上關係代名詞 qui，單獨放在名詞後會形成兩個並列動詞。\n📚 出處：現在分詞作分詞形容語（participe présent）",
+   "psg": "Michelin dévoile la sélection de son premier Guide Taipei, 71 110 établissements, 33 types de cuisine et 20 restaurants récompensés par une ou plusieurs étoiles. «Taipei est une ville 72 dispose d’une histoire 73 incroyablement riche et la variété des types de cuisine qu’on 74 trouve est étonnante. Taipei est également devenue une scène gourmande dynamique et innovante, pour le plus grand plaisir de la clientèle locale qui est toujours plus désireuse de découvrir de nouvelles saveurs et de faire de nouvelles expériences.» 75 Michael Ellis, Directeur international des guides Michelin."
   },
   {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 72 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "qui",
+    "dont",
+    "que",
+    "duquel"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/108040_203_0408_72.webp",
-   "exp": "✅ (A) 空格後的 dispose d'une histoire 缺主詞，先行詞是 une ville，故用主詞關係代名詞 qui：une ville qui dispose d'une histoire…\n❌ (B) dont 代替 de ＋ 名詞，但 disposer de 的 de 後面已有補語 une histoire，不缺 de 的成分。\n❌ (C) que 是直接受詞關係代名詞，此處子句缺的是主詞。\n❌ (D) duquel 用於介系詞後的間接補語，句中沒有這種介系詞結構。\n📚 出處：關係代名詞 qui（主詞）與 que / dont 的功能區別"
+   "exp": "✅ (A) 空格後的 dispose d'une histoire 缺主詞，先行詞是 une ville，故用主詞關係代名詞 qui：une ville qui dispose d'une histoire…\n❌ (B) dont 代替 de ＋ 名詞，但 disposer de 的 de 後面已有補語 une histoire，不缺 de 的成分。\n❌ (C) que 是直接受詞關係代名詞，此處子句缺的是主詞。\n❌ (D) duquel 用於介系詞後的間接補語，句中沒有這種介系詞結構。\n📚 出處：關係代名詞 qui（主詞）與 que / dont 的功能區別",
+   "psg": "Michelin dévoile la sélection de son premier Guide Taipei, 71 110 établissements, 33 types de cuisine et 20 restaurants récompensés par une ou plusieurs étoiles. «Taipei est une ville 72 dispose d’une histoire 73 incroyablement riche et la variété des types de cuisine qu’on 74 trouve est étonnante. Taipei est également devenue une scène gourmande dynamique et innovante, pour le plus grand plaisir de la clientèle locale qui est toujours plus désireuse de découvrir de nouvelles saveurs et de faire de nouvelles expériences.» 75 Michael Ellis, Directeur international des guides Michelin."
   },
   {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 73 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "politique",
+    "scientifique",
+    "gastronomique",
+    "biologique"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/108040_203_0408_73.webp",
-   "exp": "✅ (C) 全文談的是米其林指南、餐廳與美食，histoire gastronomique（美食史）才能與下文的 variété des types de cuisine 相呼應。\n❌ (A) politique（政治的）與米其林美食指南的主題無關。\n❌ (B) scientifique（科學的）同樣偏離餐飲脈絡。\n❌ (D) biologique 指生物學的或有機的，不能形容一座城市的歷史。\n📚 出處：形容詞 gastronomique 與美食主題字彙"
+   "exp": "✅ (C) 全文談的是米其林指南、餐廳與美食，histoire gastronomique（美食史）才能與下文的 variété des types de cuisine 相呼應。\n❌ (A) politique（政治的）與米其林美食指南的主題無關。\n❌ (B) scientifique（科學的）同樣偏離餐飲脈絡。\n❌ (D) biologique 指生物學的或有機的，不能形容一座城市的歷史。\n📚 出處：形容詞 gastronomique 與美食主題字彙",
+   "psg": "Michelin dévoile la sélection de son premier Guide Taipei, 71 110 établissements, 33 types de cuisine et 20 restaurants récompensés par une ou plusieurs étoiles. «Taipei est une ville 72 dispose d’une histoire 73 incroyablement riche et la variété des types de cuisine qu’on 74 trouve est étonnante. Taipei est également devenue une scène gourmande dynamique et innovante, pour le plus grand plaisir de la clientèle locale qui est toujours plus désireuse de découvrir de nouvelles saveurs et de faire de nouvelles expériences.» 75 Michael Ellis, Directeur international des guides Michelin."
   },
   {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 74 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "le",
+    "la",
+    "en",
+    "y"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/108040_203_0408_74.webp",
-   "exp": "✅ (D) 空格代替表地點的 à Taipei，須用副代名詞 y：les types de cuisine qu'on y trouve（在這裡找得到的菜系）。\n❌ (A) le 是直接受詞代名詞，但受詞已由關係代名詞 que 承擔，再加 le 會重複。\n❌ (B) la 同樣是直接受詞代名詞，重複且性別也無所指。\n❌ (C) en 代替 de ＋ 名詞或表數量，語意是「從那裡」或「其中一些」，不能表示在某地。\n📚 出處：副代名詞 y 代替地點補語"
+   "exp": "✅ (D) 空格代替表地點的 à Taipei，須用副代名詞 y：les types de cuisine qu'on y trouve（在這裡找得到的菜系）。\n❌ (A) le 是直接受詞代名詞，但受詞已由關係代名詞 que 承擔，再加 le 會重複。\n❌ (B) la 同樣是直接受詞代名詞，重複且性別也無所指。\n❌ (C) en 代替 de ＋ 名詞或表數量，語意是「從那裡」或「其中一些」，不能表示在某地。\n📚 出處：副代名詞 y 代替地點補語",
+   "psg": "Michelin dévoile la sélection de son premier Guide Taipei, 71 110 établissements, 33 types de cuisine et 20 restaurants récompensés par une ou plusieurs étoiles. «Taipei est une ville 72 dispose d’une histoire 73 incroyablement riche et la variété des types de cuisine qu’on 74 trouve est étonnante. Taipei est également devenue une scène gourmande dynamique et innovante, pour le plus grand plaisir de la clientèle locale qui est toujours plus désireuse de découvrir de nouvelles saveurs et de faire de nouvelles expériences.» 75 Michael Ellis, Directeur international des guides Michelin."
   },
   {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 75 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "publiait",
+    "déclarait",
+    "présentait",
+    "déposait"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/108040_203_0408_75.webp",
-   "exp": "✅ (B) 引號結束後接說話者姓名職銜，屬引語的插入句，動詞須表示「說」，déclarait（表示、宣稱）最貼切。\n❌ (A) publiait 是出版刊載，主詞應是出版單位而非引語的發言人。\n❌ (C) présentait 是介紹、呈現，需要受詞（介紹什麼），不能單獨引導引語。\n❌ (D) déposait 是存放、提出（申請、訴狀），不用於引述談話。\n📚 出處：引語插入句的言說動詞（déclarer / affirmer / expliquer）"
+   "exp": "✅ (B) 引號結束後接說話者姓名職銜，屬引語的插入句，動詞須表示「說」，déclarait（表示、宣稱）最貼切。\n❌ (A) publiait 是出版刊載，主詞應是出版單位而非引語的發言人。\n❌ (C) présentait 是介紹、呈現，需要受詞（介紹什麼），不能單獨引導引語。\n❌ (D) déposait 是存放、提出（申請、訴狀），不用於引述談話。\n📚 出處：引語插入句的言說動詞（déclarer / affirmer / expliquer）",
+   "psg": "Michelin dévoile la sélection de son premier Guide Taipei, 71 110 établissements, 33 types de cuisine et 20 restaurants récompensés par une ou plusieurs étoiles. «Taipei est une ville 72 dispose d’une histoire 73 incroyablement riche et la variété des types de cuisine qu’on 74 trouve est étonnante. Taipei est également devenue une scène gourmande dynamique et innovante, pour le plus grand plaisir de la clientèle locale qui est toujours plus désireuse de découvrir de nouvelles saveurs et de faire de nouvelles expériences.» 75 Michael Ellis, Directeur international des guides Michelin."
   },
   {
    "n": 76,

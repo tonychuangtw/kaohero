@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['jud-113-1-juda003'] = {
     "pleased",
     "guilty",
     "indifferent",
-    "wronged請依下文回答第 21 題至第 25 題The prevalence of food allergies in the nation has nearly doubled within a decade, while peanut"
+    "wronged"
    ],
    "a": 3,
    "exp": "✅ (D) wronged 指「受委屈的、被冤枉的」，明明不是 John 的錯卻被嚴厲責罵，他沮喪走出辦公室時感到很委屈。\n❌ (A) pleased 是「高興的」，與 dejectedly（沮喪地）矛盾。\n❌ (B) guilty 是「內疚的」，但題目明說不是他的錯，沒有理由內疚。\n❌ (C) indifferent 是「漠不關心的」，與沮喪的情緒不符。\n📚 出處：英文字彙—形容詞辨析（wronged 受委屈的）"
@@ -299,161 +299,151 @@ window.APP_EXAM_PAPERS['jud-113-1-juda003'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 21 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "rise",
+    "decline",
+    "mend",
+    "fence"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/113120_401_0203_21.webp",
-   "exp": "✅ (A) rise 指「上升」，on the rise 是「正在增加、上升中」的慣用語，呼應前句食物過敏盛行率十年內幾乎倍增。\n❌ (B) decline 是「下降」，on the decline 表示減少，與全文過敏增加的內容相反。\n❌ (C) mend 是「修補」，on the mend 是「病情好轉」，不合語境。\n❌ (D) fence 是「籬笆」，on the fence 是「猶豫不決」，與過敏趨勢無關。\n📚 出處：英文克漏字—介系詞片語（on the rise 增加中）"
+   "exp": "✅ (A) rise 指「上升」，on the rise 是「正在增加、上升中」的慣用語，呼應前句食物過敏盛行率十年內幾乎倍增。\n❌ (B) decline 是「下降」，on the decline 表示減少，與全文過敏增加的內容相反。\n❌ (C) mend 是「修補」，on the mend 是「病情好轉」，不合語境。\n❌ (D) fence 是「籬笆」，on the fence 是「猶豫不決」，與過敏趨勢無關。\n📚 出處：英文克漏字—介系詞片語（on the rise 增加中）",
+   "psg": "The prevalence of food allergies in the nation has nearly doubled within a decade, while peanut sensitivity is on the 21 among young children, according to Linkou Chang Gung Memorial Hospital. From 2004 to 2017, the percentage of those aged 4 to 18 with food allergies 22 from 7.7 to 10.4 percent, Director Su, Kuan-wen of the Division of Pediatric Allergy, Immunology, and Rheumatology told a news conference. Among adults, the percentage increased from 6.4 to 12.5 percent over the period, he said, citing a survey with 16,800 23 responses. The percentage increases are roughly on a par with global trends, as most nations have seen a two to fivefold increase in recent decades, Su said. Genetics cannot fully account for the rapid increase, meaning that environmental factors are a 24 cause, he said. The top three food allergies among elementary school students treated at the hospital were shellfish, peanuts, and eggs, he said. However, among junior high school students and adults, the top three were shellfish, fish, and peanuts 25 , he added. “ This shows that nut allergies are becoming more common among the younger generation, negating the belief that such allergies are only prevalent in other nations,” Su said."
   },
   {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 22 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "implied",
+    "improved",
+    "increased",
+    "interpreted"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/113120_401_0203_22.webp",
-   "exp": "✅ (C) increased 指「增加」，increase from 7.7 to 10.4 percent 表示比例從 7.7% 升到 10.4%，與下一句 the percentage increased from 6.4 to 12.5 percent 句型呼應。\n❌ (A) implied 是「暗示」，不能接 from...to... 表示數字變化。\n❌ (B) improved 是「改善」，過敏比例上升不是改善，語意錯誤。\n❌ (D) interpreted 是「詮釋、口譯」，與數字變化無關。\n📚 出處：英文克漏字—動詞辨析（increase from A to B）"
+   "exp": "✅ (C) increased 指「增加」，increase from 7.7 to 10.4 percent 表示比例從 7.7% 升到 10.4%，與下一句 the percentage increased from 6.4 to 12.5 percent 句型呼應。\n❌ (A) implied 是「暗示」，不能接 from...to... 表示數字變化。\n❌ (B) improved 是「改善」，過敏比例上升不是改善，語意錯誤。\n❌ (D) interpreted 是「詮釋、口譯」，與數字變化無關。\n📚 出處：英文克漏字—動詞辨析（increase from A to B）",
+   "psg": "The prevalence of food allergies in the nation has nearly doubled within a decade, while peanut sensitivity is on the 21 among young children, according to Linkou Chang Gung Memorial Hospital. From 2004 to 2017, the percentage of those aged 4 to 18 with food allergies 22 from 7.7 to 10.4 percent, Director Su, Kuan-wen of the Division of Pediatric Allergy, Immunology, and Rheumatology told a news conference. Among adults, the percentage increased from 6.4 to 12.5 percent over the period, he said, citing a survey with 16,800 23 responses. The percentage increases are roughly on a par with global trends, as most nations have seen a two to fivefold increase in recent decades, Su said. Genetics cannot fully account for the rapid increase, meaning that environmental factors are a 24 cause, he said. The top three food allergies among elementary school students treated at the hospital were shellfish, peanuts, and eggs, he said. However, among junior high school students and adults, the top three were shellfish, fish, and peanuts 25 , he added. “ This shows that nut allergies are becoming more common among the younger generation, negating the belief that such allergies are only prevalent in other nations,” Su said."
   },
   {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 23 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "false",
+    "dubious",
+    "unsound",
+    "valid"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/113120_401_0203_23.webp",
-   "exp": "✅ (D) valid 指「有效的」，valid responses 即「有效回覆、有效問卷」，研究引用調查時以有效樣本數為依據。\n❌ (A) false 是「錯誤的」，引用 16,800 份錯誤回覆作為證據不合理。\n❌ (B) dubious 是「可疑的」，以可疑資料佐證結論不合理。\n❌ (C) unsound 是「不健全、站不住腳的」，同樣與引用調查佐證的目的矛盾。\n📚 出處：英文克漏字—形容詞辨析（valid responses 有效問卷）"
+   "exp": "✅ (D) valid 指「有效的」，valid responses 即「有效回覆、有效問卷」，研究引用調查時以有效樣本數為依據。\n❌ (A) false 是「錯誤的」，引用 16,800 份錯誤回覆作為證據不合理。\n❌ (B) dubious 是「可疑的」，以可疑資料佐證結論不合理。\n❌ (C) unsound 是「不健全、站不住腳的」，同樣與引用調查佐證的目的矛盾。\n📚 出處：英文克漏字—形容詞辨析（valid responses 有效問卷）",
+   "psg": "The prevalence of food allergies in the nation has nearly doubled within a decade, while peanut sensitivity is on the 21 among young children, according to Linkou Chang Gung Memorial Hospital. From 2004 to 2017, the percentage of those aged 4 to 18 with food allergies 22 from 7.7 to 10.4 percent, Director Su, Kuan-wen of the Division of Pediatric Allergy, Immunology, and Rheumatology told a news conference. Among adults, the percentage increased from 6.4 to 12.5 percent over the period, he said, citing a survey with 16,800 23 responses. The percentage increases are roughly on a par with global trends, as most nations have seen a two to fivefold increase in recent decades, Su said. Genetics cannot fully account for the rapid increase, meaning that environmental factors are a 24 cause, he said. The top three food allergies among elementary school students treated at the hospital were shellfish, peanuts, and eggs, he said. However, among junior high school students and adults, the top three were shellfish, fish, and peanuts 25 , he added. “ This shows that nut allergies are becoming more common among the younger generation, negating the belief that such allergies are only prevalent in other nations,” Su said."
   },
   {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 24 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "like",
+    "likelihood",
+    "likely",
+    "liking"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/113120_401_0203_24.webp",
-   "exp": "✅ (C) likely 是形容詞「可能的」，a likely cause 即「可能的原因」，空格在冠詞 a 與名詞 cause 之間，需形容詞；遺傳無法完全解釋，故環境因素是可能原因。\n❌ (A) like 作形容詞是「相似的」，a like cause 意思不對。\n❌ (B) likelihood 是名詞「可能性」，不能放在冠詞與名詞之間修飾 cause。\n❌ (D) liking 是名詞「喜好」，詞性與語意皆不合。\n📚 出處：英文克漏字—詞性判斷（形容詞修飾名詞：a likely cause）"
+   "exp": "✅ (C) likely 是形容詞「可能的」，a likely cause 即「可能的原因」，空格在冠詞 a 與名詞 cause 之間，需形容詞；遺傳無法完全解釋，故環境因素是可能原因。\n❌ (A) like 作形容詞是「相似的」，a like cause 意思不對。\n❌ (B) likelihood 是名詞「可能性」，不能放在冠詞與名詞之間修飾 cause。\n❌ (D) liking 是名詞「喜好」，詞性與語意皆不合。\n📚 出處：英文克漏字—詞性判斷（形容詞修飾名詞：a likely cause）",
+   "psg": "The prevalence of food allergies in the nation has nearly doubled within a decade, while peanut sensitivity is on the 21 among young children, according to Linkou Chang Gung Memorial Hospital. From 2004 to 2017, the percentage of those aged 4 to 18 with food allergies 22 from 7.7 to 10.4 percent, Director Su, Kuan-wen of the Division of Pediatric Allergy, Immunology, and Rheumatology told a news conference. Among adults, the percentage increased from 6.4 to 12.5 percent over the period, he said, citing a survey with 16,800 23 responses. The percentage increases are roughly on a par with global trends, as most nations have seen a two to fivefold increase in recent decades, Su said. Genetics cannot fully account for the rapid increase, meaning that environmental factors are a 24 cause, he said. The top three food allergies among elementary school students treated at the hospital were shellfish, peanuts, and eggs, he said. However, among junior high school students and adults, the top three were shellfish, fish, and peanuts 25 , he added. “ This shows that nut allergies are becoming more common among the younger generation, negating the belief that such allergies are only prevalent in other nations,” Su said."
   },
   {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 25 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "respectably",
+    "respectedly",
+    "respectfully",
+    "respectively"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/113120_401_0203_25.webp",
-   "exp": "✅ (D) respectively 指「分別地、依序地」，表示前三名依序為貝類、魚類、花生，常放在列舉項目之後。\n❌ (A) respectably 是「體面地、相當地」，與排序無關。\n❌ (B) respectedly 不是標準英文用字，屬干擾選項。\n❌ (C) respectfully 是「恭敬地」，與列舉排名無關。\n📚 出處：英文克漏字—易混淆副詞（respectively／respectfully／respectably）"
+   "exp": "✅ (D) respectively 指「分別地、依序地」，表示前三名依序為貝類、魚類、花生，常放在列舉項目之後。\n❌ (A) respectably 是「體面地、相當地」，與排序無關。\n❌ (B) respectedly 不是標準英文用字，屬干擾選項。\n❌ (C) respectfully 是「恭敬地」，與列舉排名無關。\n📚 出處：英文克漏字—易混淆副詞（respectively／respectfully／respectably）",
+   "psg": "The prevalence of food allergies in the nation has nearly doubled within a decade, while peanut sensitivity is on the 21 among young children, according to Linkou Chang Gung Memorial Hospital. From 2004 to 2017, the percentage of those aged 4 to 18 with food allergies 22 from 7.7 to 10.4 percent, Director Su, Kuan-wen of the Division of Pediatric Allergy, Immunology, and Rheumatology told a news conference. Among adults, the percentage increased from 6.4 to 12.5 percent over the period, he said, citing a survey with 16,800 23 responses. The percentage increases are roughly on a par with global trends, as most nations have seen a two to fivefold increase in recent decades, Su said. Genetics cannot fully account for the rapid increase, meaning that environmental factors are a 24 cause, he said. The top three food allergies among elementary school students treated at the hospital were shellfish, peanuts, and eggs, he said. However, among junior high school students and adults, the top three were shellfish, fish, and peanuts 25 , he added. “ This shows that nut allergies are becoming more common among the younger generation, negating the belief that such allergies are only prevalent in other nations,” Su said."
   },
   {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 26 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "restricts",
+    "mandates",
+    "prohibits",
+    "reduces"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/113120_401_0203_26.webp",
-   "exp": "✅ (B) mandates 指「強制規定、明文要求」，身心障礙者權益保障法規定大眾運輸須設置博愛座，後半句 the law does not specify 形成「雖有規定設置，卻未規定誰可使用」的對照。\n❌ (A) restricts 是「限制」，法律是要求設置博愛座，不是限制。\n❌ (C) prohibits 是「禁止」，與現況設有博愛座相反。\n❌ (D) reduces 是「減少」，與保障身障者權益的立法目的不符。\n📚 出處：英文克漏字—動詞辨析（mandate 強制規定）"
+   "exp": "✅ (B) mandates 指「強制規定、明文要求」，身心障礙者權益保障法規定大眾運輸須設置博愛座，後半句 the law does not specify 形成「雖有規定設置，卻未規定誰可使用」的對照。\n❌ (A) restricts 是「限制」，法律是要求設置博愛座，不是限制。\n❌ (C) prohibits 是「禁止」，與現況設有博愛座相反。\n❌ (D) reduces 是「減少」，與保障身障者權益的立法目的不符。\n📚 出處：英文克漏字—動詞辨析（mandate 強制規定）",
+   "psg": "The recent controversies surrounding priority seats on public transportation in Taiwan have highlighted the need for clearer guidelines and better public understanding of their purpose. While the “People with Disabilities Rights Protection Act” 26 the provision of priority seats on public transportation, the law does not specify who is eligible to 27 them. Despite the frequent news of people fighting over priority seats, the Welfare Ministry in Taiwan has stated that priority seats will not be abolished, but 28 to the law may be considered. In the face of recent controversies, it’s about time to consider expanding the definition of “those with actual needs” to include more groups, which has been proposed but was not passed by the previous legislature. In addition to top-down legal regulations, it is also important to 29 a spirit of mutual understanding from the bottom up through public education. Everyone needs to learn to identify who is most in need, and should not hastily judge who is eligible to sit in priority seating based solely on age and appearance. To better avoid unnecessary conflicts and misunderstandings, clearer guidelines, public education, and a spirit of mutual respect among passengers are all 30 . Only through collective effort can we create a more inclusive and considerate public transportation environment."
   },
   {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 27 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "access",
+    "possess",
+    "acquire",
+    "own"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/113120_401_0203_27.webp",
-   "exp": "✅ (A) access 指「使用、取得使用權」，eligible to access them 即「有資格使用博愛座」，符合座位是供人使用而非擁有的語境。\n❌ (B) possess 是「擁有」，乘客不會擁有座位。\n❌ (C) acquire 是「取得、獲得（所有權）」，同樣不合座位使用的情境。\n❌ (D) own 是「擁有」，與 possess 同理不合。\n📚 出處：英文克漏字—動詞辨析（access 使用）"
+   "exp": "✅ (A) access 指「使用、取得使用權」，eligible to access them 即「有資格使用博愛座」，符合座位是供人使用而非擁有的語境。\n❌ (B) possess 是「擁有」，乘客不會擁有座位。\n❌ (C) acquire 是「取得、獲得（所有權）」，同樣不合座位使用的情境。\n❌ (D) own 是「擁有」，與 possess 同理不合。\n📚 出處：英文克漏字—動詞辨析（access 使用）",
+   "psg": "The recent controversies surrounding priority seats on public transportation in Taiwan have highlighted the need for clearer guidelines and better public understanding of their purpose. While the “People with Disabilities Rights Protection Act” 26 the provision of priority seats on public transportation, the law does not specify who is eligible to 27 them. Despite the frequent news of people fighting over priority seats, the Welfare Ministry in Taiwan has stated that priority seats will not be abolished, but 28 to the law may be considered. In the face of recent controversies, it’s about time to consider expanding the definition of “those with actual needs” to include more groups, which has been proposed but was not passed by the previous legislature. In addition to top-down legal regulations, it is also important to 29 a spirit of mutual understanding from the bottom up through public education. Everyone needs to learn to identify who is most in need, and should not hastily judge who is eligible to sit in priority seating based solely on age and appearance. To better avoid unnecessary conflicts and misunderstandings, clearer guidelines, public education, and a spirit of mutual respect among passengers are all 30 . Only through collective effort can we create a more inclusive and considerate public transportation environment."
   },
   {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 28 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "questions",
+    "hazards",
+    "replies",
+    "modifications"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/113120_401_0203_28.webp",
-   "exp": "✅ (D) modifications 指「修改、修正」，modifications to the law 即「修法」，與前面「不會廢除博愛座」形成 but 的對照，也呼應後句擴大「有需要者」的定義。\n❌ (A) questions 是「問題、質疑」，questions to the law 搭配不自然，且主管機關不會說「考慮質疑法律」。\n❌ (B) hazards 是「危險」，與修法語境無關。\n❌ (C) replies 是「回覆」，replies to the law 語意不通。\n📚 出處：英文克漏字—名詞辨析（modification to 對…的修改）"
+   "exp": "✅ (D) modifications 指「修改、修正」，modifications to the law 即「修法」，與前面「不會廢除博愛座」形成 but 的對照，也呼應後句擴大「有需要者」的定義。\n❌ (A) questions 是「問題、質疑」，questions to the law 搭配不自然，且主管機關不會說「考慮質疑法律」。\n❌ (B) hazards 是「危險」，與修法語境無關。\n❌ (C) replies 是「回覆」，replies to the law 語意不通。\n📚 出處：英文克漏字—名詞辨析（modification to 對…的修改）",
+   "psg": "The recent controversies surrounding priority seats on public transportation in Taiwan have highlighted the need for clearer guidelines and better public understanding of their purpose. While the “People with Disabilities Rights Protection Act” 26 the provision of priority seats on public transportation, the law does not specify who is eligible to 27 them. Despite the frequent news of people fighting over priority seats, the Welfare Ministry in Taiwan has stated that priority seats will not be abolished, but 28 to the law may be considered. In the face of recent controversies, it’s about time to consider expanding the definition of “those with actual needs” to include more groups, which has been proposed but was not passed by the previous legislature. In addition to top-down legal regulations, it is also important to 29 a spirit of mutual understanding from the bottom up through public education. Everyone needs to learn to identify who is most in need, and should not hastily judge who is eligible to sit in priority seating based solely on age and appearance. To better avoid unnecessary conflicts and misunderstandings, clearer guidelines, public education, and a spirit of mutual respect among passengers are all 30 . Only through collective effort can we create a more inclusive and considerate public transportation environment."
   },
   {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 29 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "break",
+    "foster",
+    "disrupt",
+    "represent"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/113120_401_0203_29.webp",
-   "exp": "✅ (B) foster 指「培養、促進」，foster a spirit of mutual understanding 即「培養互相理解的精神」，與 through public education 由下而上推動的語境相合。\n❌ (A) break 是「打破」，與要建立互諒精神的方向相反。\n❌ (C) disrupt 是「破壞、擾亂」，同樣與文意相反。\n❌ (D) represent 是「代表」，「代表互諒精神」無法呼應透過教育推動的意思。\n📚 出處：英文克漏字—動詞辨析（foster 培養）"
+   "exp": "✅ (B) foster 指「培養、促進」，foster a spirit of mutual understanding 即「培養互相理解的精神」，與 through public education 由下而上推動的語境相合。\n❌ (A) break 是「打破」，與要建立互諒精神的方向相反。\n❌ (C) disrupt 是「破壞、擾亂」，同樣與文意相反。\n❌ (D) represent 是「代表」，「代表互諒精神」無法呼應透過教育推動的意思。\n📚 出處：英文克漏字—動詞辨析（foster 培養）",
+   "psg": "The recent controversies surrounding priority seats on public transportation in Taiwan have highlighted the need for clearer guidelines and better public understanding of their purpose. While the “People with Disabilities Rights Protection Act” 26 the provision of priority seats on public transportation, the law does not specify who is eligible to 27 them. Despite the frequent news of people fighting over priority seats, the Welfare Ministry in Taiwan has stated that priority seats will not be abolished, but 28 to the law may be considered. In the face of recent controversies, it’s about time to consider expanding the definition of “those with actual needs” to include more groups, which has been proposed but was not passed by the previous legislature. In addition to top-down legal regulations, it is also important to 29 a spirit of mutual understanding from the bottom up through public education. Everyone needs to learn to identify who is most in need, and should not hastily judge who is eligible to sit in priority seating based solely on age and appearance. To better avoid unnecessary conflicts and misunderstandings, clearer guidelines, public education, and a spirit of mutual respect among passengers are all 30 . Only through collective effort can we create a more inclusive and considerate public transportation environment."
   },
   {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 30 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "indispensable",
+    "considerate",
+    "predictable",
+    "unreliable"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/113120_401_0203_30.webp",
-   "exp": "✅ (A) indispensable 指「不可或缺的」，清楚的規範、公眾教育與互相尊重三者都不可或缺，呼應下一句「唯有共同努力」才能營造友善環境。\n❌ (B) considerate 是「體貼的」，用來形容人，不能形容規範與教育。\n❌ (C) predictable 是「可預測的」，與文意無關。\n❌ (D) unreliable 是「不可靠的」，與作者肯定這些措施的立場相反。\n📚 出處：英文克漏字—形容詞辨析（indispensable 不可或缺的）"
+   "exp": "✅ (A) indispensable 指「不可或缺的」，清楚的規範、公眾教育與互相尊重三者都不可或缺，呼應下一句「唯有共同努力」才能營造友善環境。\n❌ (B) considerate 是「體貼的」，用來形容人，不能形容規範與教育。\n❌ (C) predictable 是「可預測的」，與文意無關。\n❌ (D) unreliable 是「不可靠的」，與作者肯定這些措施的立場相反。\n📚 出處：英文克漏字—形容詞辨析（indispensable 不可或缺的）",
+   "psg": "The recent controversies surrounding priority seats on public transportation in Taiwan have highlighted the need for clearer guidelines and better public understanding of their purpose. While the “People with Disabilities Rights Protection Act” 26 the provision of priority seats on public transportation, the law does not specify who is eligible to 27 them. Despite the frequent news of people fighting over priority seats, the Welfare Ministry in Taiwan has stated that priority seats will not be abolished, but 28 to the law may be considered. In the face of recent controversies, it’s about time to consider expanding the definition of “those with actual needs” to include more groups, which has been proposed but was not passed by the previous legislature. In addition to top-down legal regulations, it is also important to 29 a spirit of mutual understanding from the bottom up through public education. Everyone needs to learn to identify who is most in need, and should not hastily judge who is eligible to sit in priority seating based solely on age and appearance. To better avoid unnecessary conflicts and misunderstandings, clearer guidelines, public education, and a spirit of mutual respect among passengers are all 30 . Only through collective effort can we create a more inclusive and considerate public transportation environment."
   },
   {
    "n": 31,

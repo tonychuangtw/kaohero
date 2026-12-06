@@ -567,7 +567,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raic002'] = {
     "conservative",
     "invaluable",
     "legitimate",
-    "prestigious請依下文回答第 41 題至第 45 題：Don't be alarmed if fellow passengers start stripping off after boarding a metro train in Taipei. Chancesare they think they've found a swimming pool inside 41 . To celebrate being the host city of Universiade2017--the Olympics for international university athletes--the Taiwanese capital has transformed a six-car traininto six different sports 42 --a running track, a soccer pitch, a baseball field, a basketball pitch, a field forthrowing sports and a swimming pool. And the eye-popping 3D artworks have inspired 43 commuters todive in. \"We hope to bring sports 44 to their daily life,\" says a spokesperson for the city's Department ofInformation and Tourism. It is a fun 45 to raise awareness about sport in general among Taiwanese and getthe public to get involved in the games."
+    "prestigious"
    ],
    "a": 3,
    "exp": "✅ (D) 「prestigious」意為「享有盛譽的」。下句說貝多芬的傑作廣受世界各地樂迷推崇，正可說明他的聲望。\n❌ (A) 「conservative」指「保守的」，題目未描述他的觀念或作風。\n❌ (B) 「invaluable」指「極其寶貴的」，著重價值，與後句強調的聲譽不同。\n❌ (C) 「legitimate」指「合法的、正當的」，與作品受推崇無關。\n📚 出處：英語詞彙・依上下文區分聲望與價值"
@@ -576,81 +576,76 @@ window.APP_EXAM_PAPERS['rai-108-1-raic002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "the transit",
+    "the camp",
+    "the carriage",
+    "the chamber"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/108070_901_0205_41.webp",
-   "exp": "✅ (C) 「carriage」指列車的車廂。乘客登上捷運後，以為在車廂裡看見泳池，與下文改造六節車廂相呼應。\n❌ (A) 「transit」指運輸或運送過程，不能具體指乘客所在的車廂。\n❌ (B) 「camp」指營地，與登上列車的場景不合。\n❌ (D) 「chamber」多指房間或內室，並非文中列車車廂的用語。\n📚 出處：英語克漏字・交通工具詞彙與上下文指涉"
+   "exp": "✅ (C) 「carriage」指列車的車廂。乘客登上捷運後，以為在車廂裡看見泳池，與下文改造六節車廂相呼應。\n❌ (A) 「transit」指運輸或運送過程，不能具體指乘客所在的車廂。\n❌ (B) 「camp」指營地，與登上列車的場景不合。\n❌ (D) 「chamber」多指房間或內室，並非文中列車車廂的用語。\n📚 出處：英語克漏字・交通工具詞彙與上下文指涉",
+   "psg": "Don't be alarmed if fellow passengers start stripping off after boarding a metro train in Taipei. Chances are they think they've found a swimming pool inside 41 . To celebrate being the host city of Universiade 2017--the Olympics for international university athletes--the Taiwanese capital has transformed a six-car train into six different sports 42 --a running track, a soccer pitch, a baseball field, a basketball pitch, a field for throwing sports and a swimming pool. And the eye-popping 3D artworks have inspired 43 commuters to dive in. \"We hope to bring sports 44 to their daily life,\" says a spokesperson for the city's Department of Information and Tourism. It is a fun 45 to raise awareness about sport in general among Taiwanese and get the public to get involved in the games."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "venues",
+    "tools",
+    "comission",
+    "diplomacy"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/108070_901_0205_42.webp",
-   "exp": "✅ (A) 「sports venues」指運動場地。破折號後列出的跑道、足球場、棒球場與泳池，都是場地的例子。\n❌ (B) 「tools」是工具，無法統稱球場與泳池。\n❌ (C) 圖中「comission」應為「commission」，常指委員會或佣金，與場地無關。\n❌ (D) 「diplomacy」指外交，與後文列舉的運動設施不合。\n📚 出處：英語克漏字・用列舉內容判斷上位詞"
+   "exp": "✅ (A) 「sports venues」指運動場地。破折號後列出的跑道、足球場、棒球場與泳池，都是場地的例子。\n❌ (B) 「tools」是工具，無法統稱球場與泳池。\n❌ (C) 圖中「comission」應為「commission」，常指委員會或佣金，與場地無關。\n❌ (D) 「diplomacy」指外交，與後文列舉的運動設施不合。\n📚 出處：英語克漏字・用列舉內容判斷上位詞",
+   "psg": "Don't be alarmed if fellow passengers start stripping off after boarding a metro train in Taipei. Chances are they think they've found a swimming pool inside 41 . To celebrate being the host city of Universiade 2017--the Olympics for international university athletes--the Taiwanese capital has transformed a six-car train into six different sports 42 --a running track, a soccer pitch, a baseball field, a basketball pitch, a field for throwing sports and a swimming pool. And the eye-popping 3D artworks have inspired 43 commuters to dive in. \"We hope to bring sports 44 to their daily life,\" says a spokesperson for the city's Department of Information and Tourism. It is a fun 45 to raise awareness about sport in general among Taiwanese and get the public to get involved in the games."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "few",
+    "a few",
+    "little",
+    "a little"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/108070_901_0205_43.webp",
-   "exp": "✅ (B) 「commuters」是可數複數名詞。「a few commuters」表示有幾位通勤者受到立體圖像吸引，呼應展出引起反應的語氣。\n❌ (A) 「few」也可接可數複數，但強調人少到幾乎沒有。\n❌ (C) 「little」修飾不可數名詞，表示幾乎沒有。\n❌ (D) 「a little」表示有一點，也用於不可數名詞。\n📚 出處：英語文法・可數與不可數名詞的數量詞"
+   "exp": "✅ (B) 「commuters」是可數複數名詞。「a few commuters」表示有幾位通勤者受到立體圖像吸引，呼應展出引起反應的語氣。\n❌ (A) 「few」也可接可數複數，但強調人少到幾乎沒有。\n❌ (C) 「little」修飾不可數名詞，表示幾乎沒有。\n❌ (D) 「a little」表示有一點，也用於不可數名詞。\n📚 出處：英語文法・可數與不可數名詞的數量詞",
+   "psg": "Don't be alarmed if fellow passengers start stripping off after boarding a metro train in Taipei. Chances are they think they've found a swimming pool inside 41 . To celebrate being the host city of Universiade 2017--the Olympics for international university athletes--the Taiwanese capital has transformed a six-car train into six different sports 42 --a running track, a soccer pitch, a baseball field, a basketball pitch, a field for throwing sports and a swimming pool. And the eye-popping 3D artworks have inspired 43 commuters to dive in. \"We hope to bring sports 44 to their daily life,\" says a spokesperson for the city's Department of Information and Tourism. It is a fun 45 to raise awareness about sport in general among Taiwanese and get the public to get involved in the games."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "open",
+    "opposed",
+    "wider",
+    "closer"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/108070_901_0205_44.webp",
-   "exp": "✅ (D) 「bring sports closer to their daily life」意為「讓運動更貼近日常生活」，呼應把捷運車廂變成運動場景的做法。\n❌ (A) 「open」指開放的，放在此處無法表達拉近距離。\n❌ (B) 「opposed to」意為「反對、與……對立」，與推廣目的相反。\n❌ (C) 「wider」意為「更寬的」，不適用於此處表示接近的句型。\n📚 出處：英語句型・「bring A closer to B」的用法"
+   "exp": "✅ (D) 「bring sports closer to their daily life」意為「讓運動更貼近日常生活」，呼應把捷運車廂變成運動場景的做法。\n❌ (A) 「open」指開放的，放在此處無法表達拉近距離。\n❌ (B) 「opposed to」意為「反對、與……對立」，與推廣目的相反。\n❌ (C) 「wider」意為「更寬的」，不適用於此處表示接近的句型。\n📚 出處：英語句型・「bring A closer to B」的用法",
+   "psg": "Don't be alarmed if fellow passengers start stripping off after boarding a metro train in Taipei. Chances are they think they've found a swimming pool inside 41 . To celebrate being the host city of Universiade 2017--the Olympics for international university athletes--the Taiwanese capital has transformed a six-car train into six different sports 42 --a running track, a soccer pitch, a baseball field, a basketball pitch, a field for throwing sports and a swimming pool. And the eye-popping 3D artworks have inspired 43 commuters to dive in. \"We hope to bring sports 44 to their daily life,\" says a spokesperson for the city's Department of Information and Tourism. It is a fun 45 to raise awareness about sport in general among Taiwanese and get the public to get involved in the games."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "campaign",
+    "exercise",
+    "market",
+    "practice"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/108070_901_0205_45.webp",
-   "exp": "✅ (A) 「campaign」指為特定目標策劃的宣傳活動。改造車廂是為了提升大眾對運動的關注並鼓勵參與賽事。\n❌ (B) 「exercise」可指運動或練習，文中重點是向公眾宣傳。\n❌ (C) 「market」是市場，題目未描述買賣場所或消費族群。\n❌ (D) 「practice」通常指練習或慣行做法，無法點出這次宣傳活動的目的。\n📚 出處：英語克漏字・依活動目的辨別名詞"
+   "exp": "✅ (A) 「campaign」指為特定目標策劃的宣傳活動。改造車廂是為了提升大眾對運動的關注並鼓勵參與賽事。\n❌ (B) 「exercise」可指運動或練習，文中重點是向公眾宣傳。\n❌ (C) 「market」是市場，題目未描述買賣場所或消費族群。\n❌ (D) 「practice」通常指練習或慣行做法，無法點出這次宣傳活動的目的。\n📚 出處：英語克漏字・依活動目的辨別名詞",
+   "psg": "Don't be alarmed if fellow passengers start stripping off after boarding a metro train in Taipei. Chances are they think they've found a swimming pool inside 41 . To celebrate being the host city of Universiade 2017--the Olympics for international university athletes--the Taiwanese capital has transformed a six-car train into six different sports 42 --a running track, a soccer pitch, a baseball field, a basketball pitch, a field for throwing sports and a swimming pool. And the eye-popping 3D artworks have inspired 43 commuters to dive in. \"We hope to bring sports 44 to their daily life,\" says a spokesperson for the city's Department of Information and Tourism. It is a fun 45 to raise awareness about sport in general among Taiwanese and get the public to get involved in the games."
   },
   {
    "n": 46,

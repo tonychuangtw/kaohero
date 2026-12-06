@@ -513,7 +513,7 @@ window.APP_EXAM_PAPERS['jud-104-1-judb003'] = {
     "trial",
     "attempt",
     "concern",
-    "progress請依下文回答第 37 題至第 40 題：Smart, successful, funny, and handsome, Robin Williams ＿＿＿ 37 ＿＿＿ to have it all. And yet, today he is dead."
+    "progress"
    ],
    "a": 1,
    "exp": "✅ (B) 「make no attempt to + 原形動詞」是固定句型，意思是「完全沒有試圖去做」。句意是雖然我們要他們別讓我們等，他們卻完全沒有設法加快送貨。\n❌ (A) 「trial」是試驗、審判，沒有「make no trial to do」的用法。\n❌ (C) 「concern」是關心、擔憂，不與 make … to do 搭配。\n❌ (D) 「progress」是進展，「make progress」後面不接 to 不定詞。\n📚 出處：英文句型—「make an attempt to do」（試圖做某事）"
@@ -522,17 +522,16 @@ window.APP_EXAM_PAPERS['jud-104-1-judb003'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "agreed",
+    "entered",
+    "returned",
+    "seemed"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/104120_241_0311_37.webp",
-   "exp": "✅ (D) 「seemed to have it all」意思是「看起來擁有一切」。前面說他聰明、成功、風趣又帥氣，後面卻說他已經過世，表示他只是「看似」擁有一切，「seem to + 原形動詞」符合句型與語意。\n❌ (A) 「agreed to have it all」是同意擁有一切，語意不通。\n❌ (B) 「entered」是進入，不接 to 不定詞。\n❌ (C) 「returned to」後面接地點或狀態，「回到擁有一切」語意不通。\n📚 出處：英文克漏字—連綴動詞「seem to + 原形動詞」（看似）"
+   "exp": "✅ (D) 「seemed to have it all」意思是「看起來擁有一切」。前面說他聰明、成功、風趣又帥氣，後面卻說他已經過世，表示他只是「看似」擁有一切，「seem to + 原形動詞」符合句型與語意。\n❌ (A) 「agreed to have it all」是同意擁有一切，語意不通。\n❌ (B) 「entered」是進入，不接 to 不定詞。\n❌ (C) 「returned to」後面接地點或狀態，「回到擁有一切」語意不通。\n📚 出處：英文克漏字—連綴動詞「seem to + 原形動詞」（看似）",
+   "psg": "Smart, successful, funny, and handsome, Robin Williams 37 to have it all. And yet, today he is dead. Apparently, by his own choice. But why? What went wrong? The joy, spontaneity, and humor of Robin Williams likely 38 the daily torment he endured in his on-again-off-again struggle with depression. He made us laugh out here, but he was in pain in there. Unfortunately, I know that pain. In his death, we have lost one of the most talented and creative spirits on the planet. Still, his death by suicide should be a wake-up call for us all. It is to remind us that many of us are walking a 39 line－smiling on the outside while slowly dying on the inside. I didn’t know Robin personally, so I am unable to speak with any certainty as to why he chose to end his life. But I have 40 that kind of torment and pain. For years, I, too, struggled with depression. And many days, I still do."
   },
   {
    "n": 38,
@@ -548,39 +547,38 @@ window.APP_EXAM_PAPERS['jud-104-1-judb003'] = {
    "a": 1,
    "needfig": true,
    "fig": "img/q/104120_241_0311_38.webp",
-   "exp": "✅ (B) 「masked」是掩飾。句意是他的喜悅與幽默「掩蓋了」他與憂鬱症長期搏鬥的日常痛苦，與下句「他讓我們笑，內心卻很痛苦」相呼應。\n❌ (A) 「decorated」是裝飾，不能說喜悅裝飾了痛苦。\n❌ (C) 「poisoned」是毒害，喜悅與幽默不會毒害痛苦，語意不通。\n❌ (D) 「rejected」是拒絕，與後文他仍在痛苦中的敘述矛盾。\n📚 出處：英文克漏字—動詞「mask」（掩飾）"
+   "exp": "✅ (B) 「masked」是掩飾。句意是他的喜悅與幽默「掩蓋了」他與憂鬱症長期搏鬥的日常痛苦，與下句「他讓我們笑，內心卻很痛苦」相呼應。\n❌ (A) 「decorated」是裝飾，不能說喜悅裝飾了痛苦。\n❌ (C) 「poisoned」是毒害，喜悅與幽默不會毒害痛苦，語意不通。\n❌ (D) 「rejected」是拒絕，與後文他仍在痛苦中的敘述矛盾。\n📚 出處：英文克漏字—動詞「mask」（掩飾）",
+   "psg": "Smart, successful, funny, and handsome, Robin Williams 37 to have it all. And yet, today he is dead. Apparently, by his own choice. But why? What went wrong? The joy, spontaneity, and humor of Robin Williams likely 38 the daily torment he endured in his on-again-off-again struggle with depression. He made us laugh out here, but he was in pain in there. Unfortunately, I know that pain. In his death, we have lost one of the most talented and creative spirits on the planet. Still, his death by suicide should be a wake-up call for us all. It is to remind us that many of us are walking a 39 line－smiling on the outside while slowly dying on the inside. I didn’t know Robin personally, so I am unable to speak with any certainty as to why he chose to end his life. But I have 40 that kind of torment and pain. For years, I, too, struggled with depression. And many days, I still do."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "clear",
+    "grey",
+    "fine",
+    "sharp"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104120_241_0311_39.webp",
-   "exp": "✅ (C) 「walk a fine line」是慣用語，意思是「在微妙的界線上小心行走」。後面破折號解釋為外表微笑、內心卻慢慢死去，正是在兩種狀態間勉強維持的意思。\n❌ (A) 「clear line」是清楚的界線，沒有這種慣用語，也不合文意。\n❌ (B) 「grey line」不是慣用語。\n❌ (D) 「sharp line」是明顯的界線，不表示勉強維持平衡。\n📚 出處：英文慣用語—「walk a fine line」（在兩者間小心拿捏）"
+   "exp": "✅ (C) 「walk a fine line」是慣用語，意思是「在微妙的界線上小心行走」。後面破折號解釋為外表微笑、內心卻慢慢死去，正是在兩種狀態間勉強維持的意思。\n❌ (A) 「clear line」是清楚的界線，沒有這種慣用語，也不合文意。\n❌ (B) 「grey line」不是慣用語。\n❌ (D) 「sharp line」是明顯的界線，不表示勉強維持平衡。\n📚 出處：英文慣用語—「walk a fine line」（在兩者間小心拿捏）",
+   "psg": "Smart, successful, funny, and handsome, Robin Williams 37 to have it all. And yet, today he is dead. Apparently, by his own choice. But why? What went wrong? The joy, spontaneity, and humor of Robin Williams likely 38 the daily torment he endured in his on-again-off-again struggle with depression. He made us laugh out here, but he was in pain in there. Unfortunately, I know that pain. In his death, we have lost one of the most talented and creative spirits on the planet. Still, his death by suicide should be a wake-up call for us all. It is to remind us that many of us are walking a 39 line－smiling on the outside while slowly dying on the inside. I didn’t know Robin personally, so I am unable to speak with any certainty as to why he chose to end his life. But I have 40 that kind of torment and pain. For years, I, too, struggled with depression. And many days, I still do."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "experienced",
+    "avoided",
+    "proposed",
+    "operated"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104120_241_0311_40.webp",
-   "exp": "✅ (A) 「experienced」是經歷過。作者說他不認識羅賓，但他「經歷過」那種折磨和痛苦，後句「多年來我也與憂鬱症搏鬥」正好說明。\n❌ (B) 「avoided」是避開，與後句作者也曾受憂鬱症所苦矛盾。\n❌ (C) 「proposed」是提議，不能提議痛苦。\n❌ (D) 「operated」是操作、經營，不合文意。\n📚 出處：英文克漏字—動詞「experience」（經歷）與上下文線索"
+   "exp": "✅ (A) 「experienced」是經歷過。作者說他不認識羅賓，但他「經歷過」那種折磨和痛苦，後句「多年來我也與憂鬱症搏鬥」正好說明。\n❌ (B) 「avoided」是避開，與後句作者也曾受憂鬱症所苦矛盾。\n❌ (C) 「proposed」是提議，不能提議痛苦。\n❌ (D) 「operated」是操作、經營，不合文意。\n📚 出處：英文克漏字—動詞「experience」（經歷）與上下文線索",
+   "psg": "Smart, successful, funny, and handsome, Robin Williams 37 to have it all. And yet, today he is dead. Apparently, by his own choice. But why? What went wrong? The joy, spontaneity, and humor of Robin Williams likely 38 the daily torment he endured in his on-again-off-again struggle with depression. He made us laugh out here, but he was in pain in there. Unfortunately, I know that pain. In his death, we have lost one of the most talented and creative spirits on the planet. Still, his death by suicide should be a wake-up call for us all. It is to remind us that many of us are walking a 39 line－smiling on the outside while slowly dying on the inside. I didn’t know Robin personally, so I am unable to speak with any certainty as to why he chose to end his life. But I have 40 that kind of torment and pain. For years, I, too, struggled with depression. And many days, I still do."
   },
   {
    "n": 41,
@@ -605,7 +603,7 @@ window.APP_EXAM_PAPERS['jud-104-1-judb003'] = {
     "archaic",
     "digital",
     "medieval",
-    "pre-natal請依下文回答第 43 題至第 46 題：People think turkeys are very dumb because they don’t know enough to come in out of the rain. In fact, they’ve been"
+    "pre-natal"
    ],
    "a": 1,
    "exp": "✅ (B) 「digital age」是數位時代。後句提到科技改變了年輕情侶的戀愛方式，所以應是「數位時代」。\n❌ (A) 「archaic」是古老的、過時的，與科技不合。\n❌ (C) 「medieval」是中世紀的，與科技無關。\n❌ (D) 「pre-natal」是出生前的、產前的，不合文意。\n📚 出處：英文字彙—固定搭配「the digital age」（數位時代）"
@@ -614,61 +612,57 @@ window.APP_EXAM_PAPERS['jud-104-1-judb003'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "completely",
+    "partly",
+    "hardly",
+    "only"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/104120_241_0311_43.webp"
+   "psg": "People think turkeys are very dumb because they don’t know enough to come in out of the rain. In fact, they’ve been known to hold their mouths open during rainstorms and drown! But that’s 43 true of the domesticated turkey. The wild turkey is one of nature’s most cunning creatures. Wild turkeys are very wary, 44 mothers with chicks. They are rarely seen by humans. They hide in the bushes where their natural coloring makes them just about 45 their natural enemies. Unlike the domesticated turkey, the wild bird is a powerful flyer. When it is frightened, the wild turkey spreads its five-to six-foot wings and flies away at up to 50 miles per hour. Even on the ground the bird is 46 and can run as fast as 25 miles per hour."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "especially",
+    "despite",
+    "except",
+    "even"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104120_241_0311_44.webp"
+   "psg": "People think turkeys are very dumb because they don’t know enough to come in out of the rain. In fact, they’ve been known to hold their mouths open during rainstorms and drown! But that’s 43 true of the domesticated turkey. The wild turkey is one of nature’s most cunning creatures. Wild turkeys are very wary, 44 mothers with chicks. They are rarely seen by humans. They hide in the bushes where their natural coloring makes them just about 45 their natural enemies. Unlike the domesticated turkey, the wild bird is a powerful flyer. When it is frightened, the wild turkey spreads its five-to six-foot wings and flies away at up to 50 miles per hour. Even on the ground the bird is 46 and can run as fast as 25 miles per hour."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "scared of",
+    "attractive to",
+    "invisible from",
+    "confused with"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104120_241_0311_45.webp"
+   "psg": "People think turkeys are very dumb because they don’t know enough to come in out of the rain. In fact, they’ve been known to hold their mouths open during rainstorms and drown! But that’s 43 true of the domesticated turkey. The wild turkey is one of nature’s most cunning creatures. Wild turkeys are very wary, 44 mothers with chicks. They are rarely seen by humans. They hide in the bushes where their natural coloring makes them just about 45 their natural enemies. Unlike the domesticated turkey, the wild bird is a powerful flyer. When it is frightened, the wild turkey spreads its five-to six-foot wings and flies away at up to 50 miles per hour. Even on the ground the bird is 46 and can run as fast as 25 miles per hour."
   },
   {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "noisy",
+    "speedy",
+    "clumsy",
+    "handy"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104120_241_0311_46.webp"
+   "psg": "People think turkeys are very dumb because they don’t know enough to come in out of the rain. In fact, they’ve been known to hold their mouths open during rainstorms and drown! But that’s 43 true of the domesticated turkey. The wild turkey is one of nature’s most cunning creatures. Wild turkeys are very wary, 44 mothers with chicks. They are rarely seen by humans. They hide in the bushes where their natural coloring makes them just about 45 their natural enemies. Unlike the domesticated turkey, the wild bird is a powerful flyer. When it is frightened, the wild turkey spreads its five-to six-foot wings and flies away at up to 50 miles per hour. Even on the ground the bird is 46 and can run as fast as 25 miles per hour."
   },
   {
    "n": 47,

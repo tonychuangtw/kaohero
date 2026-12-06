@@ -1062,7 +1062,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l006'] = {
     "un messager",
     "le vent",
     "le facteur",
-    "le hasardLes conséquences du réchauffement climatique sont l'augmentation de la concentration de dioxyde de carbone,"
+    "le hasard"
    ],
    "a": 3,
    "exp": "✅ (D) 本題依官方答案為 le hasard（偶然、機緣），指小男孩是偶然被棄於他們家門口。由於題組文章未提供，僅能依答案與題意判斷。\n❌ (A) un messager（使者）文中並未提及。\n❌ (B) le vent（風）非文中人物。\n❌ (C) le facteur（郵差）文中亦未提及。\n📚 出處：法語閱讀理解（le hasard 表偶然機緣）"
@@ -1079,7 +1079,8 @@ window.APP_EXAM_PAPERS['tou-102-1-l006'] = {
     "Des effets du réchauffement climatique."
    ],
    "a": 3,
-   "exp": "✅ (D) 文章開頭即提及 « Les conséquences du réchauffement climatique »（氣候暖化的後果），全篇主題為暖化效應，故選「氣候暖化的影響」。\n❌ (A) 動植物相僅為文中可能提及的部分細節，非全文主旨。\n❌ (B) 島嶼居民亦僅為細節之一。\n❌ (C) 環境難民是暖化後果之一，非全文總主題。\n📚 出處：法語閱讀理解（文章主旨判斷：réchauffement climatique 的後果）"
+   "exp": "✅ (D) 文章開頭即提及 « Les conséquences du réchauffement climatique »（氣候暖化的後果），全篇主題為暖化效應，故選「氣候暖化的影響」。\n❌ (A) 動植物相僅為文中可能提及的部分細節，非全文主旨。\n❌ (B) 島嶼居民亦僅為細節之一。\n❌ (C) 環境難民是暖化後果之一，非全文總主題。\n📚 出處：法語閱讀理解（文章主旨判斷：réchauffement climatique 的後果）",
+   "psg": "Les conséquences du réchauffement climatique sont l'augmentation de la concentration de dioxyde de carbone, l'élévation des températures (les projections des scientifiques s'échelonnent entre + 1 et + 6 degrés!) et la montée du niveau des océans et des mers. Il est aujourd'hui difficile de lister avec précision tous les effets à long terme mais on pense que dans les siècles à venir il y aura un risque accru de déforestation, de tempêtes, de sécheresses ou d'inondations, une modification de l'écosystème (apparition et disparition d'espèces de la faune et de la flore), et cela selon les régions du globe et le nombre de degrés d'augmentation de la température globale. L'un des effets déjà existant est donc la montée des océans. Voici un exemple concret avec Tuvalu, un archipel polynésien de 9 îles habitées par 11 000 personnes : selon les calculs des scientifiques, ces îlots dont l'altitude ne dépasse pas 3 mètres au-dessus de la mer devraient être engloutis dans une cinquantaine d'années. En parallèle, on peut noter que l'activité humaine a multiplié les phénomènes hostiles : pollutions dues à des accidents industriels, désertification, déforestation… Faudra-t-il créer un jour un statut d'éco-réfugié? En tous cas, le Conseil intergouvernemental sur les changements climatiques (IPCC) de l'Organisation Météorologique Mondiale estime qu'en 2050, les réfugiés de l'environnement seront 150 millions. Ils fuiront principalement l'érosion des sols et la hausse du niveau des océans."
   },
   {
    "n": 77,
@@ -1093,7 +1094,8 @@ window.APP_EXAM_PAPERS['tou-102-1-l006'] = {
     "êtres inanimés"
    ],
    "a": 2,
-   "exp": "✅ (C) la faune 指某一地區的全部「動物」，故選 animaux。\n❌ (A) plantes（植物）對應的是 la flore（植物相）。\n❌ (B) poissons（魚類）只是動物的一部分，範圍過窄。\n❌ (D) êtres inanimés（無生物）與 faune 的定義不符。\n📚 出處：法語詞彙（faune 動物相／flore 植物相）"
+   "exp": "✅ (C) la faune 指某一地區的全部「動物」，故選 animaux。\n❌ (A) plantes（植物）對應的是 la flore（植物相）。\n❌ (B) poissons（魚類）只是動物的一部分，範圍過窄。\n❌ (D) êtres inanimés（無生物）與 faune 的定義不符。\n📚 出處：法語詞彙（faune 動物相／flore 植物相）",
+   "psg": "Les conséquences du réchauffement climatique sont l'augmentation de la concentration de dioxyde de carbone, l'élévation des températures (les projections des scientifiques s'échelonnent entre + 1 et + 6 degrés!) et la montée du niveau des océans et des mers. Il est aujourd'hui difficile de lister avec précision tous les effets à long terme mais on pense que dans les siècles à venir il y aura un risque accru de déforestation, de tempêtes, de sécheresses ou d'inondations, une modification de l'écosystème (apparition et disparition d'espèces de la faune et de la flore), et cela selon les régions du globe et le nombre de degrés d'augmentation de la température globale. L'un des effets déjà existant est donc la montée des océans. Voici un exemple concret avec Tuvalu, un archipel polynésien de 9 îles habitées par 11 000 personnes : selon les calculs des scientifiques, ces îlots dont l'altitude ne dépasse pas 3 mètres au-dessus de la mer devraient être engloutis dans une cinquantaine d'années. En parallèle, on peut noter que l'activité humaine a multiplié les phénomènes hostiles : pollutions dues à des accidents industriels, désertification, déforestation… Faudra-t-il créer un jour un statut d'éco-réfugié? En tous cas, le Conseil intergouvernemental sur les changements climatiques (IPCC) de l'Organisation Météorologique Mondiale estime qu'en 2050, les réfugiés de l'environnement seront 150 millions. Ils fuiront principalement l'érosion des sols et la hausse du niveau des océans."
   },
   {
    "n": 78,
@@ -1107,7 +1109,8 @@ window.APP_EXAM_PAPERS['tou-102-1-l006'] = {
     "Ces îlots devraient devenir plus nombreux."
    ],
    "a": 1,
-   "exp": "✅ (B) 句中 « devraient être engloutis »（應會被吞沒）意謂這些小島將被海水淹沒而消失，故選「這些小島應會消失」。\n❌ (A) agrandir（變大）與 engloutir（吞沒）意思相反。\n❌ (C) devenir plus petits（變小）不等於被海水吞沒消失。\n❌ (D) devenir plus nombreux（數量變多）與句意無關。\n📚 出處：法語閱讀理解（être englouti ＝ 被吞沒、消失）"
+   "exp": "✅ (B) 句中 « devraient être engloutis »（應會被吞沒）意謂這些小島將被海水淹沒而消失，故選「這些小島應會消失」。\n❌ (A) agrandir（變大）與 engloutir（吞沒）意思相反。\n❌ (C) devenir plus petits（變小）不等於被海水吞沒消失。\n❌ (D) devenir plus nombreux（數量變多）與句意無關。\n📚 出處：法語閱讀理解（être englouti ＝ 被吞沒、消失）",
+   "psg": "Les conséquences du réchauffement climatique sont l'augmentation de la concentration de dioxyde de carbone, l'élévation des températures (les projections des scientifiques s'échelonnent entre + 1 et + 6 degrés!) et la montée du niveau des océans et des mers. Il est aujourd'hui difficile de lister avec précision tous les effets à long terme mais on pense que dans les siècles à venir il y aura un risque accru de déforestation, de tempêtes, de sécheresses ou d'inondations, une modification de l'écosystème (apparition et disparition d'espèces de la faune et de la flore), et cela selon les régions du globe et le nombre de degrés d'augmentation de la température globale. L'un des effets déjà existant est donc la montée des océans. Voici un exemple concret avec Tuvalu, un archipel polynésien de 9 îles habitées par 11 000 personnes : selon les calculs des scientifiques, ces îlots dont l'altitude ne dépasse pas 3 mètres au-dessus de la mer devraient être engloutis dans une cinquantaine d'années. En parallèle, on peut noter que l'activité humaine a multiplié les phénomènes hostiles : pollutions dues à des accidents industriels, désertification, déforestation… Faudra-t-il créer un jour un statut d'éco-réfugié? En tous cas, le Conseil intergouvernemental sur les changements climatiques (IPCC) de l'Organisation Météorologique Mondiale estime qu'en 2050, les réfugiés de l'environnement seront 150 millions. Ils fuiront principalement l'érosion des sols et la hausse du niveau des océans."
   },
   {
    "n": 79,
@@ -1121,7 +1124,8 @@ window.APP_EXAM_PAPERS['tou-102-1-l006'] = {
     "Parce qu’il n’y aura pas assez de dioxyde pour eux."
    ],
    "a": 1,
-   "exp": "✅ (B) 依文章邏輯，海平面上升淹沒島嶼與沿海土地，使居民失去居住空間，因而產生大量環境難民，故選「因為沒有足夠空間」。\n❌ (A) 缺水並非本文所述主因。\n❌ (C) 缺糧亦非文中所述主因。\n❌ (D) 二氧化物過多為暖化成因，非難民產生的直接原因。\n📚 出處：法語閱讀理解（réfugiés environnementaux 之成因：居住空間喪失）"
+   "exp": "✅ (B) 依文章邏輯，海平面上升淹沒島嶼與沿海土地，使居民失去居住空間，因而產生大量環境難民，故選「因為沒有足夠空間」。\n❌ (A) 缺水並非本文所述主因。\n❌ (C) 缺糧亦非文中所述主因。\n❌ (D) 二氧化物過多為暖化成因，非難民產生的直接原因。\n📚 出處：法語閱讀理解（réfugiés environnementaux 之成因：居住空間喪失）",
+   "psg": "Les conséquences du réchauffement climatique sont l'augmentation de la concentration de dioxyde de carbone, l'élévation des températures (les projections des scientifiques s'échelonnent entre + 1 et + 6 degrés!) et la montée du niveau des océans et des mers. Il est aujourd'hui difficile de lister avec précision tous les effets à long terme mais on pense que dans les siècles à venir il y aura un risque accru de déforestation, de tempêtes, de sécheresses ou d'inondations, une modification de l'écosystème (apparition et disparition d'espèces de la faune et de la flore), et cela selon les régions du globe et le nombre de degrés d'augmentation de la température globale. L'un des effets déjà existant est donc la montée des océans. Voici un exemple concret avec Tuvalu, un archipel polynésien de 9 îles habitées par 11 000 personnes : selon les calculs des scientifiques, ces îlots dont l'altitude ne dépasse pas 3 mètres au-dessus de la mer devraient être engloutis dans une cinquantaine d'années. En parallèle, on peut noter que l'activité humaine a multiplié les phénomènes hostiles : pollutions dues à des accidents industriels, désertification, déforestation… Faudra-t-il créer un jour un statut d'éco-réfugié? En tous cas, le Conseil intergouvernemental sur les changements climatiques (IPCC) de l'Organisation Météorologique Mondiale estime qu'en 2050, les réfugiés de l'environnement seront 150 millions. Ils fuiront principalement l'érosion des sols et la hausse du niveau des océans."
   },
   {
    "n": 80,
@@ -1135,7 +1139,8 @@ window.APP_EXAM_PAPERS['tou-102-1-l006'] = {
     "La montée du niveau des océans et des mers."
    ],
    "a": 0,
-   "exp": "✅ (A) 工業事故（accidents industriels）並非文章所列氣候暖化的後果，故為答案。\n❌ (B) 生物消失是暖化後果之一，文中確有提及。\n❌ (C) 水災（inondations）亦為暖化後果之一。\n❌ (D) 海洋海平面上升是文章明確指出的暖化後果。\n📚 出處：法語閱讀理解（réchauffement climatique 的後果：生物消失、水災、海平面上升）"
+   "exp": "✅ (A) 工業事故（accidents industriels）並非文章所列氣候暖化的後果，故為答案。\n❌ (B) 生物消失是暖化後果之一，文中確有提及。\n❌ (C) 水災（inondations）亦為暖化後果之一。\n❌ (D) 海洋海平面上升是文章明確指出的暖化後果。\n📚 出處：法語閱讀理解（réchauffement climatique 的後果：生物消失、水災、海平面上升）",
+   "psg": "Les conséquences du réchauffement climatique sont l'augmentation de la concentration de dioxyde de carbone, l'élévation des températures (les projections des scientifiques s'échelonnent entre + 1 et + 6 degrés!) et la montée du niveau des océans et des mers. Il est aujourd'hui difficile de lister avec précision tous les effets à long terme mais on pense que dans les siècles à venir il y aura un risque accru de déforestation, de tempêtes, de sécheresses ou d'inondations, une modification de l'écosystème (apparition et disparition d'espèces de la faune et de la flore), et cela selon les régions du globe et le nombre de degrés d'augmentation de la température globale. L'un des effets déjà existant est donc la montée des océans. Voici un exemple concret avec Tuvalu, un archipel polynésien de 9 îles habitées par 11 000 personnes : selon les calculs des scientifiques, ces îlots dont l'altitude ne dépasse pas 3 mètres au-dessus de la mer devraient être engloutis dans une cinquantaine d'années. En parallèle, on peut noter que l'activité humaine a multiplié les phénomènes hostiles : pollutions dues à des accidents industriels, désertification, déforestation… Faudra-t-il créer un jour un statut d'éco-réfugié? En tous cas, le Conseil intergouvernemental sur les changements climatiques (IPCC) de l'Organisation Météorologique Mondiale estime qu'en 2050, les réfugiés de l'environnement seront 150 millions. Ils fuiront principalement l'érosion des sols et la hausse du niveau des océans."
   }
  ]
 };

@@ -164,7 +164,7 @@ window.APP_EXAM_PAPERS['jud-107-1-juda003'] = {
     "consist",
     "insist",
     "resist",
-    "persist請依下文回答第 12 題至第 13 題：The two great Puritan entrepreneurs of culture in the twentieth century, Walt Disney"
+    "persist"
    ],
    "a": 0,
    "exp": "✅ (A) consist of 意為「由…組成」，語言能力傳統上被認為由聽說讀寫四種技能組成，語意與介系詞 of 都吻合。\n❌ (B) insist 意為「堅持」，搭配 on，不接 of，語意也不符。\n❌ (C) resist 意為「抵抗」，及物動詞不接 of，語意不通。\n❌ (D) persist 意為「堅持、持續」，搭配 in，無「組成」之意。\n📚 出處：英文字彙—動詞片語（consist of 由…組成）"
@@ -173,32 +173,29 @@ window.APP_EXAM_PAPERS['jud-107-1-juda003'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 12 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "supplement",
+    "complement",
+    "transcript",
+    "transformation"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/107130_401_0203_12.webp",
-   "exp": "✅ (D) transformation 意為「轉變」，空格後接 from accepting square values to accepting plastic values，「從…轉變到…」正是轉變的過程，語意最合。\n❌ (A) supplement 意為「補充」，無法搭配 from…to… 表達價值觀的變化。\n❌ (B) complement 意為「互補物」，與中產階級價值觀的改變無關。\n❌ (C) transcript 意為「文字紀錄、成績單」，語意不通。\n📚 出處：英文字彙—名詞辨析（transformation from A to B 從 A 轉變為 B）"
+   "exp": "✅ (D) transformation 意為「轉變」，空格後接 from accepting square values to accepting plastic values，「從…轉變到…」正是轉變的過程，語意最合。\n❌ (A) supplement 意為「補充」，無法搭配 from…to… 表達價值觀的變化。\n❌ (B) complement 意為「互補物」，與中產階級價值觀的改變無關。\n❌ (C) transcript 意為「文字紀錄、成績單」，語意不通。\n📚 出處：英文字彙—名詞辨析（transformation from A to B 從 A 轉變為 B）",
+   "psg": "The two great Puritan entrepreneurs of culture in the twentieth century, Walt Disney of Disneyland and Hugh M. Hefner of Playboy, illustrate the 12 of the USA’s middle class from accepting square values to accepting plastic values, which represents wanting to be fashionable and successful without paying the price. If Disney’s attempts to employ technology to create a Middle American utopia resulted in a plastic universe of dancing dolls, animated mermaids, and, finally, an enervated and dehumanized world where technology was the only god, Hefner’s 13 efforts to produce a secular playground were considerably less horrible."
   },
   {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "A. parallel ＿＿＿ B. retarded ＿＿＿ C. irrevelant ＿＿＿ D. apathetic60440、6064061040、61140請依下文回答第 14 題至第 15 題：Around the world, people are looking for new, longer-lasting sources of energy. One of these",
+   "q": "依短文選出第 13 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "parallel",
+    "retarded",
+    "irrevelant",
+    "apathetic"
    ],
    "psg": "The two great Puritan entrepreneurs of culture in the twentieth century, Walt Disney of Disneyland and Hugh M. Hefner of Playboy, illustrate the 12 of the USA’s middle class from accepting square values to accepting plastic values, which represents wanting to be fashionable and successful without paying the price. If Disney’s attempts to employ technology to create a Middle American utopia resulted in a plastic universe of dancing dolls, animated mermaids, and, finally, an enervated and dehumanized world where technology was the only god, Hefner’s 13 efforts to produce a secular playground were considerably less horrible.",
-   "needfig": true,
-   "fig": "img/q/107130_401_0203_13.webp",
    "a": 0,
    "exp": "✅ (A) parallel 意為「類似的、平行的」，文章把 Disney 與 Hefner 對照：Disney 用科技打造烏托邦，Hefner「類似的」努力則是打造世俗遊樂場，語意最合。\n❌ (B) retarded 意為「遲緩的」，帶貶義且與兩人對比的脈絡無關。\n❌ (C) irrevelant（應為 irrelevant）意為「不相關的」，與文中刻意並列比較兩人相矛盾。\n❌ (D) apathetic 意為「冷漠的」，「冷漠的努力」語意自相矛盾。\n📚 出處：英文克漏字—形容詞辨析（parallel 類似的、平行的）"
   },
@@ -206,145 +203,136 @@ window.APP_EXAM_PAPERS['jud-107-1-juda003'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 14 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "susceptible",
+    "sustainable",
+    "suffocating",
+    "suspicious"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/107130_401_0203_14.webp",
-   "exp": "✅ (B) sustainable 意為「可永續的」，後句說我們不會像用完煤和石油那樣用完風，正說明風能可永續，語意最合。\n❌ (A) susceptible 意為「易受影響的」，與能源不會耗盡無關。\n❌ (C) suffocating 意為「令人窒息的」，與上下文無關。\n❌ (D) suspicious 意為「可疑的」，「風是可疑的」語意不通。\n📚 出處：英文克漏字—形容詞辨析（sustainable 永續的）"
+   "exp": "✅ (B) sustainable 意為「可永續的」，後句說我們不會像用完煤和石油那樣用完風，正說明風能可永續，語意最合。\n❌ (A) susceptible 意為「易受影響的」，與能源不會耗盡無關。\n❌ (C) suffocating 意為「令人窒息的」，與上下文無關。\n❌ (D) suspicious 意為「可疑的」，「風是可疑的」語意不通。\n📚 出處：英文克漏字—形容詞辨析（sustainable 永續的）",
+   "psg": "Around the world, people are looking for new, longer-lasting sources of energy. One of these sources is the wind. Using wind turbines to generate electricity creates no air pollution and requires no fuel. Besides, wind is free! Building a turbine or mill costs money, but the wind itself costs nothing. In addition to being free, wind is 14 . We won't run out of wind the way we will run out of coal, oil, or other fuel sources. In fact, the power that wind can create is much greater than the power that the world’s current energy consumption needs. And the power can help people or small communities be 15 . They would rely only on their turbine, not a city power grid. The key to making wind power work seems to be building more and better turbines. If we do that, it seems likely that wind power will be more and more important in our future."
   },
   {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 15 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "self-enticing",
+    "self-conscious",
+    "self-deceiving",
+    "self-reliant"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/107130_401_0203_15.webp",
-   "exp": "✅ (D) self-reliant 意為「自給自足的、自立的」，後句說他們只依靠自己的風機而不靠城市電網，正是自給自足，語意最合。\n❌ (A) self-enticing 意為「自我誘惑的」，與能源自主無關。\n❌ (B) self-conscious 意為「難為情的、自我意識強的」，與電力供應無關。\n❌ (C) self-deceiving 意為「自欺的」，語意不通。\n📚 出處：英文克漏字—複合形容詞（self-reliant 自立的）"
+   "exp": "✅ (D) self-reliant 意為「自給自足的、自立的」，後句說他們只依靠自己的風機而不靠城市電網，正是自給自足，語意最合。\n❌ (A) self-enticing 意為「自我誘惑的」，與能源自主無關。\n❌ (B) self-conscious 意為「難為情的、自我意識強的」，與電力供應無關。\n❌ (C) self-deceiving 意為「自欺的」，語意不通。\n📚 出處：英文克漏字—複合形容詞（self-reliant 自立的）",
+   "psg": "Around the world, people are looking for new, longer-lasting sources of energy. One of these sources is the wind. Using wind turbines to generate electricity creates no air pollution and requires no fuel. Besides, wind is free! Building a turbine or mill costs money, but the wind itself costs nothing. In addition to being free, wind is 14 . We won't run out of wind the way we will run out of coal, oil, or other fuel sources. In fact, the power that wind can create is much greater than the power that the world’s current energy consumption needs. And the power can help people or small communities be 15 . They would rely only on their turbine, not a city power grid. The key to making wind power work seems to be building more and better turbines. If we do that, it seems likely that wind power will be more and more important in our future."
   },
   {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 16 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "mutual",
+    "binary",
+    "bizarre",
+    "minimal"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/107130_401_0203_16.webp",
-   "exp": "✅ (A) mutual 意為「相互的」，溝通行動中參與者透過提出能獲得認同的論點，追求「相互理解」（mutual understanding），語意最合。\n❌ (B) binary 意為「二元的」，binary understanding 不合語境。\n❌ (C) bizarre 意為「怪異的」，與追求共識的溝通無關。\n❌ (D) minimal 意為「最低限度的」，溝通行動追求的不是最少的理解。\n📚 出處：英文克漏字—搭配詞（mutual understanding 相互理解）"
+   "exp": "✅ (A) mutual 意為「相互的」，溝通行動中參與者透過提出能獲得認同的論點，追求「相互理解」（mutual understanding），語意最合。\n❌ (B) binary 意為「二元的」，binary understanding 不合語境。\n❌ (C) bizarre 意為「怪異的」，與追求共識的溝通無關。\n❌ (D) minimal 意為「最低限度的」，溝通行動追求的不是最少的理解。\n📚 出處：英文克漏字—搭配詞（mutual understanding 相互理解）",
+   "psg": "Discourse is an idealized and formalized version of communicative action. In communicative action participants search for 16 understanding by offering arguments that could command assent. As 17 to strategic action, where participants are primarily interested in bringing about a desired behavioral response, in communicative action participants are interested in bringing about 18 understanding. For example, in strategic action participants often attempt to 19 each other by introducing influences unrelated to the merits of an argument, such as threats, bribes, or coercion. Such inducements can bring about the desired behavior even in situation 20 the other player is not convinced that there are any inherently good reasons to act that way."
   },
   {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 17 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "supposed",
+    "opposed",
+    "committed",
+    "admitted"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/107130_401_0203_17.webp",
-   "exp": "✅ (B) as opposed to 意為「與…相對、相較於」，用來對照策略行動與溝通行動，語意最合。\n❌ (A) as supposed to 不是正確的英文片語（常見誤用）。\n❌ (C) committed to 意為「致力於」，as committed to 無法表達對比。\n❌ (D) admitted to 意為「被准許進入、承認」，與對比語意無關。\n📚 出處：英文片語—對比用法（as opposed to 相對於）"
+   "exp": "✅ (B) as opposed to 意為「與…相對、相較於」，用來對照策略行動與溝通行動，語意最合。\n❌ (A) as supposed to 不是正確的英文片語（常見誤用）。\n❌ (C) committed to 意為「致力於」，as committed to 無法表達對比。\n❌ (D) admitted to 意為「被准許進入、承認」，與對比語意無關。\n📚 出處：英文片語—對比用法（as opposed to 相對於）",
+   "psg": "Discourse is an idealized and formalized version of communicative action. In communicative action participants search for 16 understanding by offering arguments that could command assent. As 17 to strategic action, where participants are primarily interested in bringing about a desired behavioral response, in communicative action participants are interested in bringing about 18 understanding. For example, in strategic action participants often attempt to 19 each other by introducing influences unrelated to the merits of an argument, such as threats, bribes, or coercion. Such inducements can bring about the desired behavior even in situation 20 the other player is not convinced that there are any inherently good reasons to act that way."
   },
   {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 18 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "genuine",
+    "literary",
+    "neutral",
+    "trivial"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/107130_401_0203_18.webp",
-   "exp": "✅ (A) genuine 意為「真正的、真誠的」，相對於策略行動只求行為反應，溝通行動求的是「真正的理解」，語意最合。\n❌ (B) literary 意為「文學的」，與理解的性質無關。\n❌ (C) neutral 意為「中立的」，neutral understanding 不合語境。\n❌ (D) trivial 意為「瑣碎的」，與追求理解的重點相反。\n📚 出處：英文克漏字—形容詞辨析（genuine 真正的）"
+   "exp": "✅ (A) genuine 意為「真正的、真誠的」，相對於策略行動只求行為反應，溝通行動求的是「真正的理解」，語意最合。\n❌ (B) literary 意為「文學的」，與理解的性質無關。\n❌ (C) neutral 意為「中立的」，neutral understanding 不合語境。\n❌ (D) trivial 意為「瑣碎的」，與追求理解的重點相反。\n📚 出處：英文克漏字—形容詞辨析（genuine 真正的）",
+   "psg": "Discourse is an idealized and formalized version of communicative action. In communicative action participants search for 16 understanding by offering arguments that could command assent. As 17 to strategic action, where participants are primarily interested in bringing about a desired behavioral response, in communicative action participants are interested in bringing about 18 understanding. For example, in strategic action participants often attempt to 19 each other by introducing influences unrelated to the merits of an argument, such as threats, bribes, or coercion. Such inducements can bring about the desired behavior even in situation 20 the other player is not convinced that there are any inherently good reasons to act that way."
   },
   {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 19 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "switch",
+    "sway",
+    "stalk",
+    "stammer"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/107130_401_0203_19.webp",
-   "exp": "✅ (B) sway 意為「左右、影響（他人）」，策略行動中參與者以威脅、賄賂、脅迫等論點以外的因素影響對方，語意最合。\n❌ (A) switch 意為「轉換、交換」，「轉換彼此」語意不通。\n❌ (C) stalk 意為「跟蹤」，與以利誘或威脅說服他人無關。\n❌ (D) stammer 意為「結巴」，為不及物動詞，不能接 each other 為受詞。\n📚 出處：英文克漏字—動詞辨析（sway 左右、影響）"
+   "exp": "✅ (B) sway 意為「左右、影響（他人）」，策略行動中參與者以威脅、賄賂、脅迫等論點以外的因素影響對方，語意最合。\n❌ (A) switch 意為「轉換、交換」，「轉換彼此」語意不通。\n❌ (C) stalk 意為「跟蹤」，與以利誘或威脅說服他人無關。\n❌ (D) stammer 意為「結巴」，為不及物動詞，不能接 each other 為受詞。\n📚 出處：英文克漏字—動詞辨析（sway 左右、影響）",
+   "psg": "Discourse is an idealized and formalized version of communicative action. In communicative action participants search for 16 understanding by offering arguments that could command assent. As 17 to strategic action, where participants are primarily interested in bringing about a desired behavioral response, in communicative action participants are interested in bringing about 18 understanding. For example, in strategic action participants often attempt to 19 each other by introducing influences unrelated to the merits of an argument, such as threats, bribes, or coercion. Such inducements can bring about the desired behavior even in situation 20 the other player is not convinced that there are any inherently good reasons to act that way."
   },
   {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 20 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "where",
+    "which",
+    "what",
+    "why"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/107130_401_0203_20.webp",
-   "exp": "✅ (A) where 為關係副詞，先行詞 situation 屬於抽象情境，用 where 引導完整子句 the other player is not convinced…，文法與語意皆正確。\n❌ (B) which 為關係代名詞，在子句中須當主詞或受詞，但後面子句已完整，不能用 which。\n❌ (C) what 是複合關係代名詞，本身含先行詞，不能接在 situation 之後。\n❌ (D) why 的先行詞應為 reason，不能修飾 situation。\n📚 出處：英文文法—關係副詞（where 修飾 situation／case 等抽象情境）"
+   "exp": "✅ (A) where 為關係副詞，先行詞 situation 屬於抽象情境，用 where 引導完整子句 the other player is not convinced…，文法與語意皆正確。\n❌ (B) which 為關係代名詞，在子句中須當主詞或受詞，但後面子句已完整，不能用 which。\n❌ (C) what 是複合關係代名詞，本身含先行詞，不能接在 situation 之後。\n❌ (D) why 的先行詞應為 reason，不能修飾 situation。\n📚 出處：英文文法—關係副詞（where 修飾 situation／case 等抽象情境）",
+   "psg": "Discourse is an idealized and formalized version of communicative action. In communicative action participants search for 16 understanding by offering arguments that could command assent. As 17 to strategic action, where participants are primarily interested in bringing about a desired behavioral response, in communicative action participants are interested in bringing about 18 understanding. For example, in strategic action participants often attempt to 19 each other by introducing influences unrelated to the merits of an argument, such as threats, bribes, or coercion. Such inducements can bring about the desired behavior even in situation 20 the other player is not convinced that there are any inherently good reasons to act that way."
   },
   {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "A. Charity depends on one’s profession.B. Happiness depends on how little we earn and how much we give.C. How much we give depends.D. There is strong evidence that those who are generous end up better off.60440、6064061040、61140",
+   "q": "依短文選出第 21 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Charity depends on one’s profession.",
+    "Happiness depends on how little we earn and how much we give.",
+    "How much we give depends.",
+    "There is strong evidence that those who are generous end up better off."
    ],
-   "needfig": true,
-   "fig": "img/q/107130_401_0203_21.webp",
    "a": 3,
-   "exp": "✅ (D) 前句說行善可能帶來快樂，後句接著說捐款與志願服務會讓付出者受益；「有強力證據顯示慷慨者最後過得更好」正好銜接兩句，承上啟下。\n❌ (A)「行善取決於職業」與上下文談的「付出帶來快樂」無關。\n❌ (B)「快樂取決於賺得少、給得多」中「賺得少」與後文無關，論點偏離。\n❌ (C)「我們給多少要看情況」語意不完整，也無法銜接後句的付出者受益。\n📚 出處：英文篇章結構—主題句與支持句的銜接"
+   "exp": "✅ (D) 前句說行善可能帶來快樂，後句接著說捐款與志願服務會讓付出者受益；「有強力證據顯示慷慨者最後過得更好」正好銜接兩句，承上啟下。\n❌ (A)「行善取決於職業」與上下文談的「付出帶來快樂」無關。\n❌ (B)「快樂取決於賺得少、給得多」中「賺得少」與後文無關，論點偏離。\n❌ (C)「我們給多少要看情況」語意不完整，也無法銜接後句的付出者受益。\n📚 出處：英文篇章結構—主題句與支持句的銜接",
+   "psg": "The paths of charity may lead us to happiness. 21 . Donating and volunteering bring benefits to those who give. In terms of quantifying “happiness,” spending money on oneself barely moves the needle, but spending on others causes a significant increase. 22 . When people give to a cause they believe in, they become problem solvers, rather than bystanders or victims of circumstances."
   },
   {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "A. Happiness provides an index to our wealth.B. It is easier for a camel to go through the eye of a needle than for the rich to enter the kingdom ofGod.C. Such actions imbue us with “self-efficacy.”D. Wealth can solve a host of problems.請依下文回答第 23 題至第 25 題：Money is an important part of life, and one should learn to manage it wisely. However, it isn’t",
+   "q": "依短文選出第 22 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Happiness provides an index to our wealth.",
+    "It is easier for a camel to go through the eye of a needle than for the rich to enter the kingdom ofGod.",
+    "Such actions imbue us with “self-efficacy.”",
+    "Wealth can solve a host of problems."
    ],
-   "needfig": true,
-   "fig": "img/q/107130_401_0203_22.webp",
    "a": 2,
-   "exp": "✅ (C)「這類行為讓我們充滿自我效能感」，such actions 指前句的為他人花錢，self-efficacy 又與後句「成為問題解決者而非旁觀者」呼應，銜接最好。\n❌ (A)「快樂可作為財富的指標」與付出帶來快樂的論述無關。\n❌ (B)「駱駝穿過針眼比富人進天國還容易」是批評富人的聖經語句，與上下文論點不連貫。\n❌ (D)「財富能解決許多問題」強調金錢本身，而非付出的效果，與後句不連貫。\n📚 出處：英文篇章結構—指示詞（such actions）承接前文"
+   "exp": "✅ (C)「這類行為讓我們充滿自我效能感」，such actions 指前句的為他人花錢，self-efficacy 又與後句「成為問題解決者而非旁觀者」呼應，銜接最好。\n❌ (A)「快樂可作為財富的指標」與付出帶來快樂的論述無關。\n❌ (B)「駱駝穿過針眼比富人進天國還容易」是批評富人的聖經語句，與上下文論點不連貫。\n❌ (D)「財富能解決許多問題」強調金錢本身，而非付出的效果，與後句不連貫。\n📚 出處：英文篇章結構—指示詞（such actions）承接前文",
+   "psg": "The paths of charity may lead us to happiness. 21 . Donating and volunteering bring benefits to those who give. In terms of quantifying “happiness,” spending money on oneself barely moves the needle, but spending on others causes a significant increase. 22 . When people give to a cause they believe in, they become problem solvers, rather than bystanders or victims of circumstances."
   },
   {
    "n": 23,
@@ -460,7 +448,7 @@ window.APP_EXAM_PAPERS['jud-107-1-juda003'] = {
     "Bakery.",
     "Pharmacy.",
     "Cafeteria.",
-    "Printing.60440、6064061040、61140請依下文回答第 31 題至第 35 題：Earth is poorly named. The ocean ＿＿＿ 31 ＿＿＿ almost three-quarters of the planet. The ocean provides3 billon people with almost a fifth of their protein, making fish a bigger source of the stuff than beef."
+    "Printing.60440、6064061040、61140"
    ],
    "psg": "We lived on Waverly Place, in a warm, clean, two-bedroom flat that sat above a small Chinese bakery specializing in steamed pastries and dim sum. In the early morning, when the alley was still quiet, I could smell fragrant red beans as they were cooked down to a pasty sweetness. By daybreak, our flat was heavy with the odor of fried sesame balls and sweet curdled chicken crescents. From my bed, I would listen as my father got ready for work, then locked the door behind him, one-two-three clicks. At the end of our two-block alley was a small sandlot playground with swings and slides well-shined down the middle with use. The play area was bordered by wood-slat benches where old-country people sat cracking roasted watermelon seeds with their golden teeth and scattering the husks to an impatient gathering of gurgling pigeons. The best playground, however, was the dark alley itself. It was crammed with daily mysteries and adventures. My brothers and I would peer into the medicinal herb-shop, watching old Li dole out onto a stiff sheet of white paper the right amount of insect shells, saffron-colored seeds, and pungent leaves for his ailing customers. It was said that he once cured a woman dying of an ancestral curse that had eluded the best of American doctors. Next to the pharmacy was a printer who specialized in gold-embossed wedding invitations and festive red banners. Farther down the street was Ping Yuen Fish Market. The front window displayed a tank crowded with doomed fish and turtles struggling to gain footing on the slimy green-tiled sides. Inside, the butchers with their bloodstained white smocks deftly gutted the fish while customers cried out their orders and shouted, “Give me your freshest,” to which the butchers always protested, “All are freshest.”",
    "a": 2,
@@ -470,77 +458,72 @@ window.APP_EXAM_PAPERS['jud-107-1-juda003'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 31 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "covers",
+    "imposes",
+    "discloses",
+    "exposes"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/107130_401_0203_31.webp",
-   "exp": "✅ (A) cover 意為「覆蓋、佔（面積）」，海洋覆蓋地球近四分之三的面積，也呼應前句「地球這個名字取得不好」，語意最合。\n❌ (B) impose 意為「強加」，「海洋強加了四分之三」語意不通。\n❌ (C) disclose 意為「揭露、透露」，與面積覆蓋無關。\n❌ (D) expose 意為「暴露」，與海洋佔地球面積的語意相反。\n📚 出處：英文克漏字—動詞辨析（cover 覆蓋、佔面積）"
+   "exp": "✅ (A) cover 意為「覆蓋、佔（面積）」，海洋覆蓋地球近四分之三的面積，也呼應前句「地球這個名字取得不好」，語意最合。\n❌ (B) impose 意為「強加」，「海洋強加了四分之三」語意不通。\n❌ (C) disclose 意為「揭露、透露」，與面積覆蓋無關。\n❌ (D) expose 意為「暴露」，與海洋佔地球面積的語意相反。\n📚 出處：英文克漏字—動詞辨析（cover 覆蓋、佔面積）",
+   "psg": "Earth is poorly named. The ocean 31 almost three-quarters of the planet. The ocean provides 3 billon people with almost a fifth of their protein, making fish a bigger source of the stuff than beef. Fishing and aquaculture assure the 32 of one in ten of the world’s people. Climate and weather systems depend on the temperature patterns of the ocean and its interactions with the atmosphere. If anything ought to be too big to fail, it is the ocean. Humans have long 33 that the ocean’s size allowed them to put anything they wanted into it and to take anything they wanted out. Changing temperatures and chemistry, overfishing and pollution have stressed its ecosystems for decades. The ocean stores more than nine-tenths of the heat trapped on Earth by greenhouse-gas emissions. 34 , coral reefs are suffering; scientists expect almost all corals to be gone by 2050. By the middle of this century the ocean could contain more plastic than fish by weight. Ground down into tiny pieces, it is eaten by fish and then by people. Appetite for fish grows 35 : almost 90% of stocks are fished either at or beyond their sustainable limits. The ocean nurtures humanity. Humanity treats it with contempt."
   },
   {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 32 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "recreations",
+    "livelihoods",
+    "restorations",
+    "utilities"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/107130_401_0203_32.webp"
+   "psg": "Earth is poorly named. The ocean 31 almost three-quarters of the planet. The ocean provides 3 billon people with almost a fifth of their protein, making fish a bigger source of the stuff than beef. Fishing and aquaculture assure the 32 of one in ten of the world’s people. Climate and weather systems depend on the temperature patterns of the ocean and its interactions with the atmosphere. If anything ought to be too big to fail, it is the ocean. Humans have long 33 that the ocean’s size allowed them to put anything they wanted into it and to take anything they wanted out. Changing temperatures and chemistry, overfishing and pollution have stressed its ecosystems for decades. The ocean stores more than nine-tenths of the heat trapped on Earth by greenhouse-gas emissions. 34 , coral reefs are suffering; scientists expect almost all corals to be gone by 2050. By the middle of this century the ocean could contain more plastic than fish by weight. Ground down into tiny pieces, it is eaten by fish and then by people. Appetite for fish grows 35 : almost 90% of stocks are fished either at or beyond their sustainable limits. The ocean nurtures humanity. Humanity treats it with contempt."
   },
   {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 33 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "discarded",
+    "withheld",
+    "assumed",
+    "overseen"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/107130_401_0203_33.webp"
+   "psg": "Earth is poorly named. The ocean 31 almost three-quarters of the planet. The ocean provides 3 billon people with almost a fifth of their protein, making fish a bigger source of the stuff than beef. Fishing and aquaculture assure the 32 of one in ten of the world’s people. Climate and weather systems depend on the temperature patterns of the ocean and its interactions with the atmosphere. If anything ought to be too big to fail, it is the ocean. Humans have long 33 that the ocean’s size allowed them to put anything they wanted into it and to take anything they wanted out. Changing temperatures and chemistry, overfishing and pollution have stressed its ecosystems for decades. The ocean stores more than nine-tenths of the heat trapped on Earth by greenhouse-gas emissions. 34 , coral reefs are suffering; scientists expect almost all corals to be gone by 2050. By the middle of this century the ocean could contain more plastic than fish by weight. Ground down into tiny pieces, it is eaten by fish and then by people. Appetite for fish grows 35 : almost 90% of stocks are fished either at or beyond their sustainable limits. The ocean nurtures humanity. Humanity treats it with contempt."
   },
   {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 34 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "On and off",
+    "All the same",
+    "At all costs",
+    "As a result"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/107130_401_0203_34.webp"
+   "psg": "Earth is poorly named. The ocean 31 almost three-quarters of the planet. The ocean provides 3 billon people with almost a fifth of their protein, making fish a bigger source of the stuff than beef. Fishing and aquaculture assure the 32 of one in ten of the world’s people. Climate and weather systems depend on the temperature patterns of the ocean and its interactions with the atmosphere. If anything ought to be too big to fail, it is the ocean. Humans have long 33 that the ocean’s size allowed them to put anything they wanted into it and to take anything they wanted out. Changing temperatures and chemistry, overfishing and pollution have stressed its ecosystems for decades. The ocean stores more than nine-tenths of the heat trapped on Earth by greenhouse-gas emissions. 34 , coral reefs are suffering; scientists expect almost all corals to be gone by 2050. By the middle of this century the ocean could contain more plastic than fish by weight. Ground down into tiny pieces, it is eaten by fish and then by people. Appetite for fish grows 35 : almost 90% of stocks are fished either at or beyond their sustainable limits. The ocean nurtures humanity. Humanity treats it with contempt."
   },
   {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 35 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "nevertheless",
+    "thereafter",
+    "whereby",
+    "henceforth"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/107130_401_0203_35.webp"
+   "psg": "Earth is poorly named. The ocean 31 almost three-quarters of the planet. The ocean provides 3 billon people with almost a fifth of their protein, making fish a bigger source of the stuff than beef. Fishing and aquaculture assure the 32 of one in ten of the world’s people. Climate and weather systems depend on the temperature patterns of the ocean and its interactions with the atmosphere. If anything ought to be too big to fail, it is the ocean. Humans have long 33 that the ocean’s size allowed them to put anything they wanted into it and to take anything they wanted out. Changing temperatures and chemistry, overfishing and pollution have stressed its ecosystems for decades. The ocean stores more than nine-tenths of the heat trapped on Earth by greenhouse-gas emissions. 34 , coral reefs are suffering; scientists expect almost all corals to be gone by 2050. By the middle of this century the ocean could contain more plastic than fish by weight. Ground down into tiny pieces, it is eaten by fish and then by people. Appetite for fish grows 35 : almost 90% of stocks are fished either at or beyond their sustainable limits. The ocean nurtures humanity. Humanity treats it with contempt."
   },
   {
    "n": 36,

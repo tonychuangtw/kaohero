@@ -571,7 +571,7 @@ window.APP_EXAM_PAPERS['rai-111-1-raib002'] = {
     "continuous",
     "endless",
     "momentary",
-    "permanent請依下文回答第 41 題至第 45 題：Shakespeare and Company is an English-language bookshop in Paris. It was opened in 1951 and has been a meeting"
+    "permanent"
    ],
    "a": 2,
    "exp": "✅ (C) 「momentary relief」指短暫的緩解。服藥後不到一小時頭痛就復發，可知藥效維持不久。\n❌ (A) 「continuous」指持續不中斷，與疼痛再次出現不合。\n❌ (B) 「endless」指無止境的，比句中實際維持的時間長得多。\n❌ (D) 「permanent」指永久的，與頭痛復發直接矛盾。\n📚 出處：英語時間形容詞與語境線索「within an hour」"
@@ -580,76 +580,71 @@ window.APP_EXAM_PAPERS['rai-111-1-raib002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "since",
+    "before",
+    "either",
+    "instead"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/111070_801_0202_41.webp"
+   "psg": "Shakespeare and Company is an English-language bookshop in Paris. It was opened in 1951 and has been a meeting place for Anglophone writers and readers 41 . Founded by American George Whitman, the bookstore was originally called Le Mistral. In 1964, Whitman renamed his store 42 a bookseller he admired, Sylvia Beach, who’d founded the original Shakespeare and Company in 1919. Through his bookstore, Whitman endeavored to carry on the spirit of Beach’s shop. From the first day the store opened, writers, artists, and intellectuals were invited to sleep in the bookstore in various cots that are dotted around the place. These people, 43 as \"tumbleweeds,\" have to promise to read a book a day, help at the shop for a few hours a day, and produce a one-page autobiography. American actor Ethan Hawke is among a(n) 44 30,000 people who have tumbleweeded at the store--he stayed there for six nights when he arrived in Paris at age 16. Whitman passed away in 2011, two days before his 98th birthday. Now his daughter, Sylvia Whitman, is following in her father’s footsteps and is dedicated to keeping the spirit of the bookstore 45 . Under her direction, it should remain a center for Parisian literary life for many years to come."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "as well as",
+    "in honor of",
+    "in contrast to",
+    "as soon as"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/111070_801_0202_42.webp"
+   "psg": "Shakespeare and Company is an English-language bookshop in Paris. It was opened in 1951 and has been a meeting place for Anglophone writers and readers 41 . Founded by American George Whitman, the bookstore was originally called Le Mistral. In 1964, Whitman renamed his store 42 a bookseller he admired, Sylvia Beach, who’d founded the original Shakespeare and Company in 1919. Through his bookstore, Whitman endeavored to carry on the spirit of Beach’s shop. From the first day the store opened, writers, artists, and intellectuals were invited to sleep in the bookstore in various cots that are dotted around the place. These people, 43 as \"tumbleweeds,\" have to promise to read a book a day, help at the shop for a few hours a day, and produce a one-page autobiography. American actor Ethan Hawke is among a(n) 44 30,000 people who have tumbleweeded at the store--he stayed there for six nights when he arrived in Paris at age 16. Whitman passed away in 2011, two days before his 98th birthday. Now his daughter, Sylvia Whitman, is following in her father’s footsteps and is dedicated to keeping the spirit of the bookstore 45 . Under her direction, it should remain a center for Parisian literary life for many years to come."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "called for",
+    "named after",
+    "associated with",
+    "referred to"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/111070_801_0202_43.webp"
+   "psg": "Shakespeare and Company is an English-language bookshop in Paris. It was opened in 1951 and has been a meeting place for Anglophone writers and readers 41 . Founded by American George Whitman, the bookstore was originally called Le Mistral. In 1964, Whitman renamed his store 42 a bookseller he admired, Sylvia Beach, who’d founded the original Shakespeare and Company in 1919. Through his bookstore, Whitman endeavored to carry on the spirit of Beach’s shop. From the first day the store opened, writers, artists, and intellectuals were invited to sleep in the bookstore in various cots that are dotted around the place. These people, 43 as \"tumbleweeds,\" have to promise to read a book a day, help at the shop for a few hours a day, and produce a one-page autobiography. American actor Ethan Hawke is among a(n) 44 30,000 people who have tumbleweeded at the store--he stayed there for six nights when he arrived in Paris at age 16. Whitman passed away in 2011, two days before his 98th birthday. Now his daughter, Sylvia Whitman, is following in her father’s footsteps and is dedicated to keeping the spirit of the bookstore 45 . Under her direction, it should remain a center for Parisian literary life for many years to come."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "formulated",
+    "concluded",
+    "estimated",
+    "accelerated"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/111070_801_0202_44.webp"
+   "psg": "Shakespeare and Company is an English-language bookshop in Paris. It was opened in 1951 and has been a meeting place for Anglophone writers and readers 41 . Founded by American George Whitman, the bookstore was originally called Le Mistral. In 1964, Whitman renamed his store 42 a bookseller he admired, Sylvia Beach, who’d founded the original Shakespeare and Company in 1919. Through his bookstore, Whitman endeavored to carry on the spirit of Beach’s shop. From the first day the store opened, writers, artists, and intellectuals were invited to sleep in the bookstore in various cots that are dotted around the place. These people, 43 as \"tumbleweeds,\" have to promise to read a book a day, help at the shop for a few hours a day, and produce a one-page autobiography. American actor Ethan Hawke is among a(n) 44 30,000 people who have tumbleweeded at the store--he stayed there for six nights when he arrived in Paris at age 16. Whitman passed away in 2011, two days before his 98th birthday. Now his daughter, Sylvia Whitman, is following in her father’s footsteps and is dedicated to keeping the spirit of the bookstore 45 . Under her direction, it should remain a center for Parisian literary life for many years to come."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "secret",
+    "alive",
+    "tense",
+    "urgent"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/111070_801_0202_45.webp"
+   "psg": "Shakespeare and Company is an English-language bookshop in Paris. It was opened in 1951 and has been a meeting place for Anglophone writers and readers 41 . Founded by American George Whitman, the bookstore was originally called Le Mistral. In 1964, Whitman renamed his store 42 a bookseller he admired, Sylvia Beach, who’d founded the original Shakespeare and Company in 1919. Through his bookstore, Whitman endeavored to carry on the spirit of Beach’s shop. From the first day the store opened, writers, artists, and intellectuals were invited to sleep in the bookstore in various cots that are dotted around the place. These people, 43 as \"tumbleweeds,\" have to promise to read a book a day, help at the shop for a few hours a day, and produce a one-page autobiography. American actor Ethan Hawke is among a(n) 44 30,000 people who have tumbleweeded at the store--he stayed there for six nights when he arrived in Paris at age 16. Whitman passed away in 2011, two days before his 98th birthday. Now his daughter, Sylvia Whitman, is following in her father’s footsteps and is dedicated to keeping the spirit of the bookstore 45 . Under her direction, it should remain a center for Parisian literary life for many years to come."
   },
   {
    "n": 46,

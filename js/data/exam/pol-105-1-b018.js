@@ -710,7 +710,7 @@ window.APP_EXAM_PAPERS['pol-105-1-b018'] = {
     "conjugation",
     "enunciation",
     "revocation",
-    "subvention請依下文回答第 51 題至第 55 題："
+    "subvention"
    ],
    "a": 2,
    "exp": "✅ (C) revocation 意為「撤銷、廢止」，海員證書之「暫扣或撤銷」（suspension or revocation of credentials）為海事法制處分標準對應詞，在處分前享有聽證權利。\n❌ (A) conjugation 意為「動詞變化、結合」，與證照處分無關。\n❌ (B) enunciation 意為「清晰發音、發表」，非海事監理行政處分。\n❌ (D) subvention 意為「補助金、津貼」，與海員違規受懲處之情境相反。\n📚 出處：水上警察專業英文：海員證照管理、正當法律程序與聽證權利。"
@@ -719,161 +719,151 @@ window.APP_EXAM_PAPERS['pol-105-1-b018'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 51 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "refute",
+    "relay",
+    "repent",
+    "reserve"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/105070_511_0211_51.webp",
-   "exp": "✅ (B) relay 意為「轉發、傳遞」，衛星於數分鐘內「轉發」來自任何海域的遇險警報（relay distress alerts），符合海難衛星通信系統（如 Cospas-Sarsat）運作原理。\n❌ (A) refute 意為「反駁、駁斥」，人造衛星無法且無須對求救警報進行駁斥。\n❌ (C) repent 意為「懺悔、後悔」，屬個人宗教或道德行為，不適用於衛星功能。\n❌ (D) reserve 意為「保留、預訂」，無法表達將遇難警報即時通報搜救中心之文意。\n📚 出處：水上警察專業英文：全球海上遇險與安全系統（GMDSS）衛星通報。"
+   "exp": "✅ (B) relay 意為「轉發、傳遞」，衛星於數分鐘內「轉發」來自任何海域的遇險警報（relay distress alerts），符合海難衛星通信系統（如 Cospas-Sarsat）運作原理。\n❌ (A) refute 意為「反駁、駁斥」，人造衛星無法且無須對求救警報進行駁斥。\n❌ (C) repent 意為「懺悔、後悔」，屬個人宗教或道德行為，不適用於衛星功能。\n❌ (D) reserve 意為「保留、預訂」，無法表達將遇難警報即時通報搜救中心之文意。\n📚 出處：水上警察專業英文：全球海上遇險與安全系統（GMDSS）衛星通報。",
+   "psg": "Innovative technologies and new operational concepts will revolutionize maritime emergency response. Global satellites will 51 distress alerts within minutes, from any maritime region. Electronic 52 devices, advances in satellite-based sensors, and worldwide vessel tracking systems will make it easier to find those 53 . Coast Guard search efforts will not be hampered by darkness or reduced 54 . Remotely piloted vehicles coupled with automated 55 systems will further reduce search times and improve recovery success."
   },
   {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 52 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "ticketing",
+    "shifting",
+    "positioning",
+    "vending"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105070_511_0211_52.webp",
-   "exp": "✅ (C) positioning 意為「定位」，electronic positioning devices 指電子定位設備（如 GPS、EPIRB），結合衛星與追蹤系統能快速標定遇難位置，文意完全相符。\n❌ (A) ticketing 意為「票務、開罰單」，與海上搜救定位設備無關。\n❌ (B) shifting 意為「變動、輪班」，非電子定位裝置之術語。\n❌ (D) vending 意為「自動販賣、銷售」，非搜救或船舶航行安全器材。\n📚 出處：水上警察專業英文：海事搜救（SAR）與電子定位科技。"
+   "exp": "✅ (C) positioning 意為「定位」，electronic positioning devices 指電子定位設備（如 GPS、EPIRB），結合衛星與追蹤系統能快速標定遇難位置，文意完全相符。\n❌ (A) ticketing 意為「票務、開罰單」，與海上搜救定位設備無關。\n❌ (B) shifting 意為「變動、輪班」，非電子定位裝置之術語。\n❌ (D) vending 意為「自動販賣、銷售」，非搜救或船舶航行安全器材。\n📚 出處：水上警察專業英文：海事搜救（SAR）與電子定位科技。",
+   "psg": "Innovative technologies and new operational concepts will revolutionize maritime emergency response. Global satellites will 51 distress alerts within minutes, from any maritime region. Electronic 52 devices, advances in satellite-based sensors, and worldwide vessel tracking systems will make it easier to find those 53 . Coast Guard search efforts will not be hampered by darkness or reduced 54 . Remotely piloted vehicles coupled with automated 55 systems will further reduce search times and improve recovery success."
   },
   {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 53 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "at large",
+    "by default",
+    "in peril",
+    "on deck"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105070_511_0211_53.webp",
-   "exp": "✅ (C) in peril 意為「處於險境中、遇難」，those in peril at sea（海上遇難者）為國際海事搜尋與救助之核心對象慣用片語，代入最切合句意。\n❌ (A) at large 意為「逍遙法外、大體上」，通常形容逃犯或通論，非指待搜救之遇難者。\n❌ (B) by default 意為「默認、缺席」，與遭遇海上急難之語意無關。\n❌ (D) on deck 意為「在甲板上」，搜救對象為遇險人員，不限於在甲板上之人。\n📚 出處：水上警察專業英文：國際海空搜尋救助（IAMSAR）常用詞彙。"
+   "exp": "✅ (C) in peril 意為「處於險境中、遇難」，those in peril at sea（海上遇難者）為國際海事搜尋與救助之核心對象慣用片語，代入最切合句意。\n❌ (A) at large 意為「逍遙法外、大體上」，通常形容逃犯或通論，非指待搜救之遇難者。\n❌ (B) by default 意為「默認、缺席」，與遭遇海上急難之語意無關。\n❌ (D) on deck 意為「在甲板上」，搜救對象為遇險人員，不限於在甲板上之人。\n📚 出處：水上警察專業英文：國際海空搜尋救助（IAMSAR）常用詞彙。",
+   "psg": "Innovative technologies and new operational concepts will revolutionize maritime emergency response. Global satellites will 51 distress alerts within minutes, from any maritime region. Electronic 52 devices, advances in satellite-based sensors, and worldwide vessel tracking systems will make it easier to find those 53 . Coast Guard search efforts will not be hampered by darkness or reduced 54 . Remotely piloted vehicles coupled with automated 55 systems will further reduce search times and improve recovery success."
   },
   {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 54 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "altitude",
+    "compartment",
+    "humidity",
+    "visibility"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/105070_511_0211_54.webp",
-   "exp": "✅ (D) visibility 意為「能見度」，海巡搜救行動不再受黑夜或「低能見度（reduced visibility，如濃霧、暴風雨）」所阻礙，符合海象與搜救技術情境。\n❌ (A) altitude 意為「高度、海拔」，非海上船艇或搜救作業主要視線受阻因素。\n❌ (B) compartment 意為「隔間、船艙」，與黑暗（darkness）並列作為氣象環境障礙不合邏輯。\n❌ (C) humidity 意為「濕度」，高低濕度並非直接阻礙搜救人員尋找目標之主要視距障礙。\n📚 出處：水上警察專業英文：海上能見度與全天候搜救作業。"
+   "exp": "✅ (D) visibility 意為「能見度」，海巡搜救行動不再受黑夜或「低能見度（reduced visibility，如濃霧、暴風雨）」所阻礙，符合海象與搜救技術情境。\n❌ (A) altitude 意為「高度、海拔」，非海上船艇或搜救作業主要視線受阻因素。\n❌ (B) compartment 意為「隔間、船艙」，與黑暗（darkness）並列作為氣象環境障礙不合邏輯。\n❌ (C) humidity 意為「濕度」，高低濕度並非直接阻礙搜救人員尋找目標之主要視距障礙。\n📚 出處：水上警察專業英文：海上能見度與全天候搜救作業。",
+   "psg": "Innovative technologies and new operational concepts will revolutionize maritime emergency response. Global satellites will 51 distress alerts within minutes, from any maritime region. Electronic 52 devices, advances in satellite-based sensors, and worldwide vessel tracking systems will make it easier to find those 53 . Coast Guard search efforts will not be hampered by darkness or reduced 54 . Remotely piloted vehicles coupled with automated 55 systems will further reduce search times and improve recovery success."
   },
   {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 55 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "hallucination",
+    "identification",
+    "procrastination",
+    "termination"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/105070_511_0211_55.webp",
-   "exp": "✅ (B) identification 意為「識別、辨識」，無人遙控載具搭配「自動辨識系統（automated identification systems）」能加速識別遇險目標，大幅縮短搜救時間。\n❌ (A) hallucination 意為「幻覺、妄想」，非科技自動化系統名稱。\n❌ (C) procrastination 意為「拖延、耽擱」，與搜救系統功能完全相悖。\n❌ (D) termination 意為「終止、結束」，無法表達對搜救目標之自動識別機能。\n📚 出處：水上警察專業英文：無人載具與自動識別科技在海事搜救之應用。"
+   "exp": "✅ (B) identification 意為「識別、辨識」，無人遙控載具搭配「自動辨識系統（automated identification systems）」能加速識別遇險目標，大幅縮短搜救時間。\n❌ (A) hallucination 意為「幻覺、妄想」，非科技自動化系統名稱。\n❌ (C) procrastination 意為「拖延、耽擱」，與搜救系統功能完全相悖。\n❌ (D) termination 意為「終止、結束」，無法表達對搜救目標之自動識別機能。\n📚 出處：水上警察專業英文：無人載具與自動識別科技在海事搜救之應用。",
+   "psg": "Innovative technologies and new operational concepts will revolutionize maritime emergency response. Global satellites will 51 distress alerts within minutes, from any maritime region. Electronic 52 devices, advances in satellite-based sensors, and worldwide vessel tracking systems will make it easier to find those 53 . Coast Guard search efforts will not be hampered by darkness or reduced 54 . Remotely piloted vehicles coupled with automated 55 systems will further reduce search times and improve recovery success."
   },
   {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 56 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "changing climate",
+    "designing vessels",
+    "eliciting responses",
+    "standing watch"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/105070_511_0211_56.webp",
-   "exp": "✅ (D) standing watch 意為「當值、值更」，甲板高級船員（deck officer）在船上之核心職責為當值航行或港口警戒（standing watch），符合海事輪值工作職責。\n❌ (A) changing climate 意為「改變氣候」，非個別船員或船舶保全人員之工作職掌。\n❌ (B) designing vessels 意為「設計船舶」，係造船工程師之專業，非船上甲板船員工作。\n❌ (C) eliciting responses 意為「引出回應」，非航海人員之常態核心職務。\n📚 出處：水上警察專業英文：STCW 公約與船上甲板人員當值規範。"
+   "exp": "✅ (D) standing watch 意為「當值、值更」，甲板高級船員（deck officer）在船上之核心職責為當值航行或港口警戒（standing watch），符合海事輪值工作職責。\n❌ (A) changing climate 意為「改變氣候」，非個別船員或船舶保全人員之工作職掌。\n❌ (B) designing vessels 意為「設計船舶」，係造船工程師之專業，非船上甲板船員工作。\n❌ (C) eliciting responses 意為「引出回應」，非航海人員之常態核心職務。\n📚 出處：水上警察專業英文：STCW 公約與船上甲板人員當值規範。",
+   "psg": "Marine Security (MARSEC) requires that ships carry a designated vessel security officer and that this person be responsible for the ship’s security plan. It is expected that the security officer will be a senior deck officer who has a responsibility for 56 . The responsibilities include developing the ship’s security plan, ensuring appropriate 57 training being provided for officers and crew, ensuring that the ship 58 the security plan, and maintaining knowledge relating to international laws, 59 regulations, current security threats and patterns relating to security issues. The ship’s security officer is to act as a 60 between the ship, relevant authorities and the company’s security officer. Typically this individual would be involved with undertaking risk assessments, developing strategies and evaluating points of vulnerability."
   },
   {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 57 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "adequate",
+    "deficient",
+    "limited",
+    "sentimental"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/105070_511_0211_57.webp",
-   "exp": "✅ (A) adequate 意為「足夠的、適當的」，ensuring appropriate adequate training 指確保為船員提供「適當且充足的」保全防衛訓練，符合 ISPS 規範要求。\n❌ (B) deficient 意為「缺乏的、不足的」，與強化船舶保全所需之訓練標準相反。\n❌ (C) limited 意為「有限的」，無法達到全面性船舶保全能力之建構目標。\n❌ (D) sentimental 意為「多愁善感的、情感的」，與客觀專業之安全訓練無關。\n📚 出處：國際船舶與港口設施保全章程（ISPS Code）；船舶保全訓練。"
+   "exp": "✅ (A) adequate 意為「足夠的、適當的」，ensuring appropriate adequate training 指確保為船員提供「適當且充足的」保全防衛訓練，符合 ISPS 規範要求。\n❌ (B) deficient 意為「缺乏的、不足的」，與強化船舶保全所需之訓練標準相反。\n❌ (C) limited 意為「有限的」，無法達到全面性船舶保全能力之建構目標。\n❌ (D) sentimental 意為「多愁善感的、情感的」，與客觀專業之安全訓練無關。\n📚 出處：國際船舶與港口設施保全章程（ISPS Code）；船舶保全訓練。",
+   "psg": "Marine Security (MARSEC) requires that ships carry a designated vessel security officer and that this person be responsible for the ship’s security plan. It is expected that the security officer will be a senior deck officer who has a responsibility for 56 . The responsibilities include developing the ship’s security plan, ensuring appropriate 57 training being provided for officers and crew, ensuring that the ship 58 the security plan, and maintaining knowledge relating to international laws, 59 regulations, current security threats and patterns relating to security issues. The ship’s security officer is to act as a 60 between the ship, relevant authorities and the company’s security officer. Typically this individual would be involved with undertaking risk assessments, developing strategies and evaluating points of vulnerability."
   },
   {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 58 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "complies with",
+    "deviates from",
+    "surrenders to",
+    "tunes off"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/105070_511_0211_58.webp",
-   "exp": "✅ (A) complies with 意為「遵守、符合」，動詞片語 complies with the security plan 表確保船舶完全符合並嚴格執行保全計畫，用法精準。\n❌ (B) deviates from 意為「偏離、違背」，與保全主管應督導落實計畫之職責相悖。\n❌ (C) surrenders to 意為「向…投降」，語意不通且無法與保全計畫搭配。\n❌ (D) tunes off 意為「關閉、不予理會」，與落實保全規範之管理要求完全相反。\n📚 出處：國際船舶與港口設施保全章程（ISPS Code）；船舶保全計畫（SSP）之遵行。"
+   "exp": "✅ (A) complies with 意為「遵守、符合」，動詞片語 complies with the security plan 表確保船舶完全符合並嚴格執行保全計畫，用法精準。\n❌ (B) deviates from 意為「偏離、違背」，與保全主管應督導落實計畫之職責相悖。\n❌ (C) surrenders to 意為「向…投降」，語意不通且無法與保全計畫搭配。\n❌ (D) tunes off 意為「關閉、不予理會」，與落實保全規範之管理要求完全相反。\n📚 出處：國際船舶與港口設施保全章程（ISPS Code）；船舶保全計畫（SSP）之遵行。",
+   "psg": "Marine Security (MARSEC) requires that ships carry a designated vessel security officer and that this person be responsible for the ship’s security plan. It is expected that the security officer will be a senior deck officer who has a responsibility for 56 . The responsibilities include developing the ship’s security plan, ensuring appropriate 57 training being provided for officers and crew, ensuring that the ship 58 the security plan, and maintaining knowledge relating to international laws, 59 regulations, current security threats and patterns relating to security issues. The ship’s security officer is to act as a 60 between the ship, relevant authorities and the company’s security officer. Typically this individual would be involved with undertaking risk assessments, developing strategies and evaluating points of vulnerability."
   },
   {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 59 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "academic",
+    "domestic",
+    "epidemic",
+    "hypothetic"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/105070_511_0211_59.webp",
-   "exp": "✅ (B) domestic 意為「國內的」，與前文 international laws 形成對比與涵蓋，指掌握國際海事法與各國「國內法規（domestic regulations）」，語意周延切合。\n❌ (A) academic 意為「學術的」，海事保全實務遵循者為實定法律命令，非純學術理論。\n❌ (C) epidemic 意為「流行病的」，非保全法規管理的主要對象。\n❌ (D) hypothetic 意為「假設的」，船舶營運必須遵行具體現行法規而非假設性規定。\n📚 出處：水上警察專業英文：海事保全法規架構（國際法與國內法）。"
+   "exp": "✅ (B) domestic 意為「國內的」，與前文 international laws 形成對比與涵蓋，指掌握國際海事法與各國「國內法規（domestic regulations）」，語意周延切合。\n❌ (A) academic 意為「學術的」，海事保全實務遵循者為實定法律命令，非純學術理論。\n❌ (C) epidemic 意為「流行病的」，非保全法規管理的主要對象。\n❌ (D) hypothetic 意為「假設的」，船舶營運必須遵行具體現行法規而非假設性規定。\n📚 出處：水上警察專業英文：海事保全法規架構（國際法與國內法）。",
+   "psg": "Marine Security (MARSEC) requires that ships carry a designated vessel security officer and that this person be responsible for the ship’s security plan. It is expected that the security officer will be a senior deck officer who has a responsibility for 56 . The responsibilities include developing the ship’s security plan, ensuring appropriate 57 training being provided for officers and crew, ensuring that the ship 58 the security plan, and maintaining knowledge relating to international laws, 59 regulations, current security threats and patterns relating to security issues. The ship’s security officer is to act as a 60 between the ship, relevant authorities and the company’s security officer. Typically this individual would be involved with undertaking risk assessments, developing strategies and evaluating points of vulnerability."
   },
   {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 60 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "pagan",
+    "nominator",
+    "liaison",
+    "devastator"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105070_511_0211_60.webp",
-   "exp": "✅ (C) liaison 意為「聯絡人、協調者」，act as a liaison between A and B 指擔任各方溝通橋樑，船舶保全主管（SSO）依法須擔任船端、主管機關與公司間之聯絡窗口。\n❌ (A) pagan 意為「異教徒」，與海事組織架構完全無涉。\n❌ (B) nominator 意為「提名人」，無法表達在多方組織間負責訊息協調溝通之角色。\n❌ (D) devastator 意為「毀滅者、破壞者」，與維護安全及協調工作之職責相反。\n📚 出處：國際船舶與港口設施保全章程（ISPS Code）；船舶保全主管（SSO）之職能。"
+   "exp": "✅ (C) liaison 意為「聯絡人、協調者」，act as a liaison between A and B 指擔任各方溝通橋樑，船舶保全主管（SSO）依法須擔任船端、主管機關與公司間之聯絡窗口。\n❌ (A) pagan 意為「異教徒」，與海事組織架構完全無涉。\n❌ (B) nominator 意為「提名人」，無法表達在多方組織間負責訊息協調溝通之角色。\n❌ (D) devastator 意為「毀滅者、破壞者」，與維護安全及協調工作之職責相反。\n📚 出處：國際船舶與港口設施保全章程（ISPS Code）；船舶保全主管（SSO）之職能。",
+   "psg": "Marine Security (MARSEC) requires that ships carry a designated vessel security officer and that this person be responsible for the ship’s security plan. It is expected that the security officer will be a senior deck officer who has a responsibility for 56 . The responsibilities include developing the ship’s security plan, ensuring appropriate 57 training being provided for officers and crew, ensuring that the ship 58 the security plan, and maintaining knowledge relating to international laws, 59 regulations, current security threats and patterns relating to security issues. The ship’s security officer is to act as a 60 between the ship, relevant authorities and the company’s security officer. Typically this individual would be involved with undertaking risk assessments, developing strategies and evaluating points of vulnerability."
   }
  ]
 };

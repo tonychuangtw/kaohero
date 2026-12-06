@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['jud-107-1-juda002'] = {
     "on hand",
     "on his feet",
     "under the weather",
-    "with conscience請依下文回答第 41 至 45 題：As birds awaken the early risers at dawn on the farm, one person is already up; in fact, he hasn’t even been to bed."
+    "with conscience"
    ],
    "a": 1,
    "exp": "✅ (B) 「be back on one's feet」意思是康復、恢復健康。句意是：David 得了 A 型流感，休息吃藥一週後，應該很快就會康復（in no time）。\n❌ (A) 「on hand」意思是在手邊、可供使用，不能表示康復。\n❌ (C) 「under the weather」意思是身體不舒服，和康復的語意相反。\n❌ (D) 「with conscience」意思是有良心，和病癒無關。\n📚 出處：英文慣用語「back on one's feet」「under the weather」（健康狀態）"
@@ -578,76 +578,71 @@ window.APP_EXAM_PAPERS['jud-107-1-juda002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "contestant",
+    "contingent",
+    "consecutive",
+    "converging"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/107130_101_0414_41.webp"
+   "psg": "As birds awaken the early risers at dawn on the farm, one person is already up; in fact, he hasn’t even been to bed. Sixty-four-year-old Thai Ngoc, from central Quang Nam province in Vietnam, claims that he has not slept for 33 years! “My insomnia started many years ago after I got a fever. I have tried sleeping pills and Vietnamese traditional medicine, but nothing helps, not even to get me to sleep for a few minutes,” said Ngoc. But amazingly, despite 11,700 41 sleepless nights since then, he has never once been sick. “Fortunately, the insomnia doesn’t seem to have had a negative 42 on my health. I still feel healthy and can farm like other men. I even carry two 50-kilogram bags of fertilizer for four kilometers every day.” 43 his wife, when Ngoc went for a medical checkup recently, his doctor said he was in perfect health except for a minor 44 in liver function. Ngoc lives with his six children on his farm at the foot of a mountain. He spends the day farming and taking care of his pigs and chickens, and at night he often does extra farm work or guards his farm to prevent theft. His neighbor Vu said that Ngoc volunteered to help beat a drum during the night and guard the house for the relatives of the dead during 45 ceremonies so that they could take a nap. Vu also said that when the villagers were planting sugar cane, several people asked Ngoc to be their “alarm clock” and wake them up early in the morning to go to work as he was up anyway."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "image",
+    "impact",
+    "imprint",
+    "impression"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/107130_101_0414_42.webp"
+   "psg": "As birds awaken the early risers at dawn on the farm, one person is already up; in fact, he hasn’t even been to bed. Sixty-four-year-old Thai Ngoc, from central Quang Nam province in Vietnam, claims that he has not slept for 33 years! “My insomnia started many years ago after I got a fever. I have tried sleeping pills and Vietnamese traditional medicine, but nothing helps, not even to get me to sleep for a few minutes,” said Ngoc. But amazingly, despite 11,700 41 sleepless nights since then, he has never once been sick. “Fortunately, the insomnia doesn’t seem to have had a negative 42 on my health. I still feel healthy and can farm like other men. I even carry two 50-kilogram bags of fertilizer for four kilometers every day.” 43 his wife, when Ngoc went for a medical checkup recently, his doctor said he was in perfect health except for a minor 44 in liver function. Ngoc lives with his six children on his farm at the foot of a mountain. He spends the day farming and taking care of his pigs and chickens, and at night he often does extra farm work or guards his farm to prevent theft. His neighbor Vu said that Ngoc volunteered to help beat a drum during the night and guard the house for the relatives of the dead during 45 ceremonies so that they could take a nap. Vu also said that when the villagers were planting sugar cane, several people asked Ngoc to be their “alarm clock” and wake them up early in the morning to go to work as he was up anyway."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "According to",
+    "Because of",
+    "Due to",
+    "Except for"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/107130_101_0414_43.webp"
+   "psg": "As birds awaken the early risers at dawn on the farm, one person is already up; in fact, he hasn’t even been to bed. Sixty-four-year-old Thai Ngoc, from central Quang Nam province in Vietnam, claims that he has not slept for 33 years! “My insomnia started many years ago after I got a fever. I have tried sleeping pills and Vietnamese traditional medicine, but nothing helps, not even to get me to sleep for a few minutes,” said Ngoc. But amazingly, despite 11,700 41 sleepless nights since then, he has never once been sick. “Fortunately, the insomnia doesn’t seem to have had a negative 42 on my health. I still feel healthy and can farm like other men. I even carry two 50-kilogram bags of fertilizer for four kilometers every day.” 43 his wife, when Ngoc went for a medical checkup recently, his doctor said he was in perfect health except for a minor 44 in liver function. Ngoc lives with his six children on his farm at the foot of a mountain. He spends the day farming and taking care of his pigs and chickens, and at night he often does extra farm work or guards his farm to prevent theft. His neighbor Vu said that Ngoc volunteered to help beat a drum during the night and guard the house for the relatives of the dead during 45 ceremonies so that they could take a nap. Vu also said that when the villagers were planting sugar cane, several people asked Ngoc to be their “alarm clock” and wake them up early in the morning to go to work as he was up anyway."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "fault",
+    "tone",
+    "decline",
+    "mistake"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/107130_101_0414_44.webp"
+   "psg": "As birds awaken the early risers at dawn on the farm, one person is already up; in fact, he hasn’t even been to bed. Sixty-four-year-old Thai Ngoc, from central Quang Nam province in Vietnam, claims that he has not slept for 33 years! “My insomnia started many years ago after I got a fever. I have tried sleeping pills and Vietnamese traditional medicine, but nothing helps, not even to get me to sleep for a few minutes,” said Ngoc. But amazingly, despite 11,700 41 sleepless nights since then, he has never once been sick. “Fortunately, the insomnia doesn’t seem to have had a negative 42 on my health. I still feel healthy and can farm like other men. I even carry two 50-kilogram bags of fertilizer for four kilometers every day.” 43 his wife, when Ngoc went for a medical checkup recently, his doctor said he was in perfect health except for a minor 44 in liver function. Ngoc lives with his six children on his farm at the foot of a mountain. He spends the day farming and taking care of his pigs and chickens, and at night he often does extra farm work or guards his farm to prevent theft. His neighbor Vu said that Ngoc volunteered to help beat a drum during the night and guard the house for the relatives of the dead during 45 ceremonies so that they could take a nap. Vu also said that when the villagers were planting sugar cane, several people asked Ngoc to be their “alarm clock” and wake them up early in the morning to go to work as he was up anyway."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "A. funeral ＿＿＿ B. wedding ＿＿＿ C. baptism ＿＿＿ D. opening請依下文回答第 46 至 50 題：One of the fastest growing industries around the globe is the creative and cultural industries. The industries",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "funeral",
+    "wedding",
+    "baptism",
+    "opening"
    ],
-   "needfig": true,
-   "fig": "img/q/107130_101_0414_45.webp",
-   "a": 0
+   "a": 0,
+   "psg": "As birds awaken the early risers at dawn on the farm, one person is already up; in fact, he hasn’t even been to bed. Sixty-four-year-old Thai Ngoc, from central Quang Nam province in Vietnam, claims that he has not slept for 33 years! “My insomnia started many years ago after I got a fever. I have tried sleeping pills and Vietnamese traditional medicine, but nothing helps, not even to get me to sleep for a few minutes,” said Ngoc. But amazingly, despite 11,700 41 sleepless nights since then, he has never once been sick. “Fortunately, the insomnia doesn’t seem to have had a negative 42 on my health. I still feel healthy and can farm like other men. I even carry two 50-kilogram bags of fertilizer for four kilometers every day.” 43 his wife, when Ngoc went for a medical checkup recently, his doctor said he was in perfect health except for a minor 44 in liver function. Ngoc lives with his six children on his farm at the foot of a mountain. He spends the day farming and taking care of his pigs and chickens, and at night he often does extra farm work or guards his farm to prevent theft. His neighbor Vu said that Ngoc volunteered to help beat a drum during the night and guard the house for the relatives of the dead during 45 ceremonies so that they could take a nap. Vu also said that when the villagers were planting sugar cane, several people asked Ngoc to be their “alarm clock” and wake them up early in the morning to go to work as he was up anyway."
   },
   {
    "n": 46,
@@ -660,7 +655,8 @@ window.APP_EXAM_PAPERS['jud-107-1-juda002'] = {
     "Persuasion",
     "Classification"
    ],
-   "a": 0
+   "a": 0,
+   "psg": "One of the fastest growing industries around the globe is the creative and cultural industries. The industries basically combine arts, culture, business and technology. In Europe, the United Kingdom owns the hugest amount of creative sectors owing to the active and effective promotion of the government. With its excellent track record, the UK is regarded as a pioneer and a world leader in sustaining the development of creative and cultural industries. According to the UK’s definition, the creative and cultural industries generally refer to those industries that rely on original creativity, expertise and talent and have the capacity to generate wealth and jobs by means of the advancement of intellectual property. In total, there are thirteen sectors that can be seen as belonging to the creative and cultural industries, including advertising, architecture, the art and antiques market, crafts, design, designer fashion, film, interactive leisure software, music, the performing arts, publishing, software, and television and radio. Later definition of the industries has also added the aspects of enhancing social inclusion, cultural diversity and human development to the initial one. In comparison with other countries such as the UK, Hong Kong, Australia and New Zealand, Taiwan still has space for the development of the creative and cultural industries. Although not necessarily coming in large number, three of the most prosperous cases in Taiwan include Liuli Gongfang, Seagull Group, and PiLi International. Liuli Gongfang emerged as a small enterprise and then became one of the world’s leading glassware makers. The Seagull Group has an internationally renowned brand, “Fran,” because of its successful promotion strategies. PiLi International with its incorporation of multimedia has remarkably converted itself from a traditional puppet theatre troupe into a modern and flourishing venture. While still adhering to the original puppet show philosophy, PiLi has in effect woven the modern and contemporary culture into the puppet show tradition so nicely that it has become a great success in the creative industry. PiLi’s innovative commercialization of traditional culture has received much admiration as well as an excellent model for related industries to imitate. In 2002, PiLi was also certified by the Government Information Office as part of an “important emerging industry,” recognizing its significant role in the creative and cultural industries. With the rapid emergence of these industries, both the government and the people in Taiwan have also paid much attention to the growth of these industries."
   },
   {
    "n": 47,
@@ -673,7 +669,8 @@ window.APP_EXAM_PAPERS['jud-107-1-juda002'] = {
     "They entail creativity and culture that inspire individual talent and skills to develop social welfare.",
     "They use intellectual property to protect personal knowledge and skills in order to gain profits in the market."
    ],
-   "a": 1
+   "a": 1,
+   "psg": "One of the fastest growing industries around the globe is the creative and cultural industries. The industries basically combine arts, culture, business and technology. In Europe, the United Kingdom owns the hugest amount of creative sectors owing to the active and effective promotion of the government. With its excellent track record, the UK is regarded as a pioneer and a world leader in sustaining the development of creative and cultural industries. According to the UK’s definition, the creative and cultural industries generally refer to those industries that rely on original creativity, expertise and talent and have the capacity to generate wealth and jobs by means of the advancement of intellectual property. In total, there are thirteen sectors that can be seen as belonging to the creative and cultural industries, including advertising, architecture, the art and antiques market, crafts, design, designer fashion, film, interactive leisure software, music, the performing arts, publishing, software, and television and radio. Later definition of the industries has also added the aspects of enhancing social inclusion, cultural diversity and human development to the initial one. In comparison with other countries such as the UK, Hong Kong, Australia and New Zealand, Taiwan still has space for the development of the creative and cultural industries. Although not necessarily coming in large number, three of the most prosperous cases in Taiwan include Liuli Gongfang, Seagull Group, and PiLi International. Liuli Gongfang emerged as a small enterprise and then became one of the world’s leading glassware makers. The Seagull Group has an internationally renowned brand, “Fran,” because of its successful promotion strategies. PiLi International with its incorporation of multimedia has remarkably converted itself from a traditional puppet theatre troupe into a modern and flourishing venture. While still adhering to the original puppet show philosophy, PiLi has in effect woven the modern and contemporary culture into the puppet show tradition so nicely that it has become a great success in the creative industry. PiLi’s innovative commercialization of traditional culture has received much admiration as well as an excellent model for related industries to imitate. In 2002, PiLi was also certified by the Government Information Office as part of an “important emerging industry,” recognizing its significant role in the creative and cultural industries. With the rapid emergence of these industries, both the government and the people in Taiwan have also paid much attention to the growth of these industries."
   },
   {
    "n": 48,
@@ -686,7 +683,8 @@ window.APP_EXAM_PAPERS['jud-107-1-juda002'] = {
     "Web Services",
     "Video Games"
    ],
-   "a": 3
+   "a": 3,
+   "psg": "One of the fastest growing industries around the globe is the creative and cultural industries. The industries basically combine arts, culture, business and technology. In Europe, the United Kingdom owns the hugest amount of creative sectors owing to the active and effective promotion of the government. With its excellent track record, the UK is regarded as a pioneer and a world leader in sustaining the development of creative and cultural industries. According to the UK’s definition, the creative and cultural industries generally refer to those industries that rely on original creativity, expertise and talent and have the capacity to generate wealth and jobs by means of the advancement of intellectual property. In total, there are thirteen sectors that can be seen as belonging to the creative and cultural industries, including advertising, architecture, the art and antiques market, crafts, design, designer fashion, film, interactive leisure software, music, the performing arts, publishing, software, and television and radio. Later definition of the industries has also added the aspects of enhancing social inclusion, cultural diversity and human development to the initial one. In comparison with other countries such as the UK, Hong Kong, Australia and New Zealand, Taiwan still has space for the development of the creative and cultural industries. Although not necessarily coming in large number, three of the most prosperous cases in Taiwan include Liuli Gongfang, Seagull Group, and PiLi International. Liuli Gongfang emerged as a small enterprise and then became one of the world’s leading glassware makers. The Seagull Group has an internationally renowned brand, “Fran,” because of its successful promotion strategies. PiLi International with its incorporation of multimedia has remarkably converted itself from a traditional puppet theatre troupe into a modern and flourishing venture. While still adhering to the original puppet show philosophy, PiLi has in effect woven the modern and contemporary culture into the puppet show tradition so nicely that it has become a great success in the creative industry. PiLi’s innovative commercialization of traditional culture has received much admiration as well as an excellent model for related industries to imitate. In 2002, PiLi was also certified by the Government Information Office as part of an “important emerging industry,” recognizing its significant role in the creative and cultural industries. With the rapid emergence of these industries, both the government and the people in Taiwan have also paid much attention to the growth of these industries."
   },
   {
    "n": 49,
@@ -699,7 +697,8 @@ window.APP_EXAM_PAPERS['jud-107-1-juda002'] = {
     "Its notable merchandising of the puppets into popular culture figures.",
     "Its productive integration of the old and the new into the puppet shows."
    ],
-   "a": 3
+   "a": 3,
+   "psg": "One of the fastest growing industries around the globe is the creative and cultural industries. The industries basically combine arts, culture, business and technology. In Europe, the United Kingdom owns the hugest amount of creative sectors owing to the active and effective promotion of the government. With its excellent track record, the UK is regarded as a pioneer and a world leader in sustaining the development of creative and cultural industries. According to the UK’s definition, the creative and cultural industries generally refer to those industries that rely on original creativity, expertise and talent and have the capacity to generate wealth and jobs by means of the advancement of intellectual property. In total, there are thirteen sectors that can be seen as belonging to the creative and cultural industries, including advertising, architecture, the art and antiques market, crafts, design, designer fashion, film, interactive leisure software, music, the performing arts, publishing, software, and television and radio. Later definition of the industries has also added the aspects of enhancing social inclusion, cultural diversity and human development to the initial one. In comparison with other countries such as the UK, Hong Kong, Australia and New Zealand, Taiwan still has space for the development of the creative and cultural industries. Although not necessarily coming in large number, three of the most prosperous cases in Taiwan include Liuli Gongfang, Seagull Group, and PiLi International. Liuli Gongfang emerged as a small enterprise and then became one of the world’s leading glassware makers. The Seagull Group has an internationally renowned brand, “Fran,” because of its successful promotion strategies. PiLi International with its incorporation of multimedia has remarkably converted itself from a traditional puppet theatre troupe into a modern and flourishing venture. While still adhering to the original puppet show philosophy, PiLi has in effect woven the modern and contemporary culture into the puppet show tradition so nicely that it has become a great success in the creative industry. PiLi’s innovative commercialization of traditional culture has received much admiration as well as an excellent model for related industries to imitate. In 2002, PiLi was also certified by the Government Information Office as part of an “important emerging industry,” recognizing its significant role in the creative and cultural industries. With the rapid emergence of these industries, both the government and the people in Taiwan have also paid much attention to the growth of these industries."
   },
   {
    "n": 50,
@@ -712,7 +711,8 @@ window.APP_EXAM_PAPERS['jud-107-1-juda002'] = {
     "Its profitable marketing of the traditional puppet shows.",
     "Its wise utilization of contemporary cultural asset."
    ],
-   "a": 2
+   "a": 2,
+   "psg": "One of the fastest growing industries around the globe is the creative and cultural industries. The industries basically combine arts, culture, business and technology. In Europe, the United Kingdom owns the hugest amount of creative sectors owing to the active and effective promotion of the government. With its excellent track record, the UK is regarded as a pioneer and a world leader in sustaining the development of creative and cultural industries. According to the UK’s definition, the creative and cultural industries generally refer to those industries that rely on original creativity, expertise and talent and have the capacity to generate wealth and jobs by means of the advancement of intellectual property. In total, there are thirteen sectors that can be seen as belonging to the creative and cultural industries, including advertising, architecture, the art and antiques market, crafts, design, designer fashion, film, interactive leisure software, music, the performing arts, publishing, software, and television and radio. Later definition of the industries has also added the aspects of enhancing social inclusion, cultural diversity and human development to the initial one. In comparison with other countries such as the UK, Hong Kong, Australia and New Zealand, Taiwan still has space for the development of the creative and cultural industries. Although not necessarily coming in large number, three of the most prosperous cases in Taiwan include Liuli Gongfang, Seagull Group, and PiLi International. Liuli Gongfang emerged as a small enterprise and then became one of the world’s leading glassware makers. The Seagull Group has an internationally renowned brand, “Fran,” because of its successful promotion strategies. PiLi International with its incorporation of multimedia has remarkably converted itself from a traditional puppet theatre troupe into a modern and flourishing venture. While still adhering to the original puppet show philosophy, PiLi has in effect woven the modern and contemporary culture into the puppet show tradition so nicely that it has become a great success in the creative industry. PiLi’s innovative commercialization of traditional culture has received much admiration as well as an excellent model for related industries to imitate. In 2002, PiLi was also certified by the Government Information Office as part of an “important emerging industry,” recognizing its significant role in the creative and cultural industries. With the rapid emergence of these industries, both the government and the people in Taiwan have also paid much attention to the growth of these industries."
   }
  ]
 };

@@ -149,7 +149,7 @@ window.APP_EXAM_PAPERS['imm-113-1-immb003'] = {
     "fill",
     "retrieve",
     "update",
-    "inform請依下文回答第 11 題至第 15 題"
+    "inform"
    ],
    "a": 2,
    "exp": "✅ (C) 「update your address」指更新地址。讓辦事處留有最新地址，才能及時收到信件與通知。\n❌ (A) 「fill」指填滿，表示在欄位填入地址通常用「fill in your address」。\n❌ (B) 「retrieve」指取回或調出既有資料，無法表示更正地址。\n❌ (D) 「inform」通常以人或機構為受詞，如「inform this office of your new address」。\n📚 出處：英語動詞搭配「update an address」與「inform someone of something」"
@@ -158,81 +158,76 @@ window.APP_EXAM_PAPERS['imm-113-1-immb003'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 11 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "associate",
+    "contact",
+    "cling",
+    "organize"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/113060_808_0219_11.webp",
-   "exp": "✅ (A) 「associate A with B」意為「把 A 和 B 聯繫起來」。孩子把書頁上的文字與聽見的話語及其含意連結起來。\n❌ (B) 「contact」作動詞指聯絡或接觸，不能表示在心中建立關聯。\n❌ (C) 「cling」常接「to」，意為緊抓或依附，無法直接接受詞「the words」。\n❌ (D) 「organize」指整理或編排，文中沒有重新排列文字的動作。\n📚 出處：英語動詞句型「associate A with B」"
+   "exp": "✅ (A) 「associate A with B」意為「把 A 和 B 聯繫起來」。孩子把書頁上的文字與聽見的話語及其含意連結起來。\n❌ (B) 「contact」作動詞指聯絡或接觸，不能表示在心中建立關聯。\n❌ (C) 「cling」常接「to」，意為緊抓或依附，無法直接接受詞「the words」。\n❌ (D) 「organize」指整理或編排，文中沒有重新排列文字的動作。\n📚 出處：英語動詞句型「associate A with B」",
+   "psg": "Before children can read, the process of comprehending text begins when someone reads a picture book to them. Young children listen to the words, see the pictures in the book, and may start to 11 the words on the page with the words they are hearing and the ideas these words represent. In order to learn comprehension 12 , students need modeling, practice, and feedback. For example, when students preview a text, they tap into what they already know and that knowledge will help them understand the text they are about to read. In other words, their 13 knowledge provides a framework for any new information they read. Moreover, when students make predictions about the text they are about to read, this exercise sets up 14 based on their prior knowledge about similar topics. As they read, students may mentally revise their prediction as they gain more information. In addition, identifying the main ideas and making a summary requires students to 15 what points are important and put those points in their own words. Furthermore, asking and answering questions about a text is another strategy that helps students focus on the meaning of the text. Teachers can help by modeling both the process of asking good questions and strategies for finding the answers in the text."
   },
   {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 12 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "restrictions",
+    "regulations",
+    "simulations",
+    "strategies"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/113060_808_0219_12.webp",
-   "exp": "✅ (D) 「comprehension strategies」指閱讀理解策略。後文列舉預覽文章、預測內容、整理摘要與提問，都是幫助讀者理解文章的方法。\n❌ (A) 「restrictions」指限制，後文沒有列出受限制的行為。\n❌ (B) 「regulations」指規章，預覽和摘要都是閱讀方法，並非規章。\n❌ (C) 「simulations」指模擬活動，無法概括這些閱讀方法。\n📚 出處：英語克漏字的上下文線索與閱讀理解策略"
+   "exp": "✅ (D) 「comprehension strategies」指閱讀理解策略。後文列舉預覽文章、預測內容、整理摘要與提問，都是幫助讀者理解文章的方法。\n❌ (A) 「restrictions」指限制，後文沒有列出受限制的行為。\n❌ (B) 「regulations」指規章，預覽和摘要都是閱讀方法，並非規章。\n❌ (C) 「simulations」指模擬活動，無法概括這些閱讀方法。\n📚 出處：英語克漏字的上下文線索與閱讀理解策略",
+   "psg": "Before children can read, the process of comprehending text begins when someone reads a picture book to them. Young children listen to the words, see the pictures in the book, and may start to 11 the words on the page with the words they are hearing and the ideas these words represent. In order to learn comprehension 12 , students need modeling, practice, and feedback. For example, when students preview a text, they tap into what they already know and that knowledge will help them understand the text they are about to read. In other words, their 13 knowledge provides a framework for any new information they read. Moreover, when students make predictions about the text they are about to read, this exercise sets up 14 based on their prior knowledge about similar topics. As they read, students may mentally revise their prediction as they gain more information. In addition, identifying the main ideas and making a summary requires students to 15 what points are important and put those points in their own words. Furthermore, asking and answering questions about a text is another strategy that helps students focus on the meaning of the text. Teachers can help by modeling both the process of asking good questions and strategies for finding the answers in the text."
   },
   {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 13 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "perished",
+    "acquired",
+    "excluded",
+    "paralyzed"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/113060_808_0219_13.webp",
-   "exp": "✅ (B) 「acquired knowledge」指已習得的知識。「In other words」引出前句的改述，對應「what they already know」，也就是理解新資訊時用到的既有知識。\n❌ (A) 「perished」指已死亡或毀滅，與仍可運用的知識不合。\n❌ (C) 「excluded」指被排除，與學生運用這些知識理解文章不合。\n❌ (D) 「paralyzed」指癱瘓或無法運作，不能表示已習得。\n📚 出處：英語克漏字的改述線索「in other words」"
+   "exp": "✅ (B) 「acquired knowledge」指已習得的知識。「In other words」引出前句的改述，對應「what they already know」，也就是理解新資訊時用到的既有知識。\n❌ (A) 「perished」指已死亡或毀滅，與仍可運用的知識不合。\n❌ (C) 「excluded」指被排除，與學生運用這些知識理解文章不合。\n❌ (D) 「paralyzed」指癱瘓或無法運作，不能表示已習得。\n📚 出處：英語克漏字的改述線索「in other words」",
+   "psg": "Before children can read, the process of comprehending text begins when someone reads a picture book to them. Young children listen to the words, see the pictures in the book, and may start to 11 the words on the page with the words they are hearing and the ideas these words represent. In order to learn comprehension 12 , students need modeling, practice, and feedback. For example, when students preview a text, they tap into what they already know and that knowledge will help them understand the text they are about to read. In other words, their 13 knowledge provides a framework for any new information they read. Moreover, when students make predictions about the text they are about to read, this exercise sets up 14 based on their prior knowledge about similar topics. As they read, students may mentally revise their prediction as they gain more information. In addition, identifying the main ideas and making a summary requires students to 15 what points are important and put those points in their own words. Furthermore, asking and answering questions about a text is another strategy that helps students focus on the meaning of the text. Teachers can help by modeling both the process of asking good questions and strategies for finding the answers in the text."
   },
   {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 14 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "locations",
+    "operations",
+    "establishments",
+    "expectations"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/113060_808_0219_14.webp",
-   "exp": "✅ (D) 「expectations」指對接下來內容的預期。學生依既有知識預測文章內容，讀到新資訊後再修正預測。\n❌ (A) 「locations」指地點，文中沒有要求學生找出位置。\n❌ (B) 「operations」指操作或運作，無法表達學生預想的內容。\n❌ (C) 「establishments」可指機構或營業場所，與預測文章內容無關。\n📚 出處：英語閱讀策略中的預測與語意線索「predictions」"
+   "exp": "✅ (D) 「expectations」指對接下來內容的預期。學生依既有知識預測文章內容，讀到新資訊後再修正預測。\n❌ (A) 「locations」指地點，文中沒有要求學生找出位置。\n❌ (B) 「operations」指操作或運作，無法表達學生預想的內容。\n❌ (C) 「establishments」可指機構或營業場所，與預測文章內容無關。\n📚 出處：英語閱讀策略中的預測與語意線索「predictions」",
+   "psg": "Before children can read, the process of comprehending text begins when someone reads a picture book to them. Young children listen to the words, see the pictures in the book, and may start to 11 the words on the page with the words they are hearing and the ideas these words represent. In order to learn comprehension 12 , students need modeling, practice, and feedback. For example, when students preview a text, they tap into what they already know and that knowledge will help them understand the text they are about to read. In other words, their 13 knowledge provides a framework for any new information they read. Moreover, when students make predictions about the text they are about to read, this exercise sets up 14 based on their prior knowledge about similar topics. As they read, students may mentally revise their prediction as they gain more information. In addition, identifying the main ideas and making a summary requires students to 15 what points are important and put those points in their own words. Furthermore, asking and answering questions about a text is another strategy that helps students focus on the meaning of the text. Teachers can help by modeling both the process of asking good questions and strategies for finding the answers in the text."
   },
   {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 15 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "dislocate",
+    "determine",
+    "unsettle",
+    "cultivate"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/113060_808_0219_15.webp",
-   "exp": "✅ (B) 「determine what points are important」意為「判斷哪些是重點」。寫摘要時要先選出要點，才能用自己的話重述。\n❌ (A) 「dislocate」指使移位或使關節脫臼，沒有判斷之意。\n❌ (C) 「unsettle」指使不安或擾亂，無法表達辨識重點。\n❌ (D) 「cultivate」指栽培或培養，與篩選文章要點不合。\n📚 出處：英語動詞「determine」接疑問詞子句與摘要策略"
+   "exp": "✅ (B) 「determine what points are important」意為「判斷哪些是重點」。寫摘要時要先選出要點，才能用自己的話重述。\n❌ (A) 「dislocate」指使移位或使關節脫臼，沒有判斷之意。\n❌ (C) 「unsettle」指使不安或擾亂，無法表達辨識重點。\n❌ (D) 「cultivate」指栽培或培養，與篩選文章要點不合。\n📚 出處：英語動詞「determine」接疑問詞子句與摘要策略",
+   "psg": "Before children can read, the process of comprehending text begins when someone reads a picture book to them. Young children listen to the words, see the pictures in the book, and may start to 11 the words on the page with the words they are hearing and the ideas these words represent. In order to learn comprehension 12 , students need modeling, practice, and feedback. For example, when students preview a text, they tap into what they already know and that knowledge will help them understand the text they are about to read. In other words, their 13 knowledge provides a framework for any new information they read. Moreover, when students make predictions about the text they are about to read, this exercise sets up 14 based on their prior knowledge about similar topics. As they read, students may mentally revise their prediction as they gain more information. In addition, identifying the main ideas and making a summary requires students to 15 what points are important and put those points in their own words. Furthermore, asking and answering questions about a text is another strategy that helps students focus on the meaning of the text. Teachers can help by modeling both the process of asking good questions and strategies for finding the answers in the text."
   },
   {
    "n": 16,

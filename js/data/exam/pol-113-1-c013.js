@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['pol-113-1-c013'] = {
     "raise",
     "weigh",
     "indicate",
-    "mitigate請依下文回答第 41 題至第 45 題"
+    "mitigate"
    ],
    "a": 3,
    "exp": "✅ (D) mitigate 意為「減輕、緩和（風險或損害）」；火場中建物結構倒塌是潛在風險，消防人員須正確評估並以有效作為設法降低該風險，與 risk 的搭配為 mitigate the risk。\n❌ (A) raise 指提高，提高風險與救災目的相反。\n❌ (B) weigh 是權衡、衡量，句中 assess 已表達評估之意，語意重複且未回應「以有效作為處理」。\n❌ (C) indicate 指指出、顯示，僅為說明而非降低風險的行動。\n📚 出處：風險管理用語 risk mitigation；動詞搭配辨析。"
@@ -579,81 +579,76 @@ window.APP_EXAM_PAPERS['pol-113-1-c013'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "won",
+    "exceeded",
+    "beaten",
+    "excelled"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/113060_602_0209_41.webp",
-   "exp": "✅ (B) exceeded。本句說地震震動本身造成的損失，被 1923 年東京大地震後續的火災所「超過」。exceed 意為「超過、勝過」，用被動 be exceeded by 表示 A 的規模不如 B，是描述災損比較的常用語。\n❌ (A) won 為 win 的過去分詞，win 的受詞是比賽、獎項，不能說損失被火災「贏了」。\n❌ (C) beaten 雖有擊敗之意，但用於競賽或對手之間，形容災損數量的比較並不自然。\n❌ (D) excelled 指在某方面表現優異，多為不及物或接 at/in，語意屬正面評價，與災害損失不符。\n📚 出處：動詞 exceed 的被動用法；災害損失比較語境。"
+   "exp": "✅ (B) exceeded。本句說地震震動本身造成的損失，被 1923 年東京大地震後續的火災所「超過」。exceed 意為「超過、勝過」，用被動 be exceeded by 表示 A 的規模不如 B，是描述災損比較的常用語。\n❌ (A) won 為 win 的過去分詞，win 的受詞是比賽、獎項，不能說損失被火災「贏了」。\n❌ (C) beaten 雖有擊敗之意，但用於競賽或對手之間，形容災損數量的比較並不自然。\n❌ (D) excelled 指在某方面表現優異，多為不及物或接 at/in，語意屬正面評價，與災害損失不符。\n📚 出處：動詞 exceed 的被動用法；災害損失比較語境。",
+   "psg": "The fire in San Francisco following the 1906 earthquake was the largest urban fire in history up to that time, only to be 41 by the fire following the 1923 Tokyo earthquake. The earthquake and 42 fire caused an estimated 3,000 deaths and $524 million in property loss. Fire that ignited in San Francisco soon after the 43 of the earthquake burned for three days because of the lack of water to control it. Damage in San Francisco was 44 , with 28,000 buildings destroyed, 80 percent of which were 45 fire rather than ground shaking. Fires also intensified the loss at Fort Bragg and Santa Rosa, California."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "preceding",
+    "earlier",
+    "additional",
+    "resulting"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/113060_602_0209_42.webp",
-   "exp": "✅ (D) resulting。此處指舊金山地震以及「隨之而生的」火災共同造成約 3,000 人死亡與 5 億 2,400 萬美元財產損失。resulting 作形容詞，表示由前述事件所導致的結果，與地震引發火災的因果關係相符。\n❌ (A) preceding 指在前的、先於某事的，火災發生在地震之後，時序相反。\n❌ (B) earlier 指較早的，同樣與火災發生於地震之後的事實矛盾。\n❌ (C) additional 只表示「額外的、另外的」，未點出因果關係，且暗示火災與地震無關。\n📚 出處：分詞作形容詞；因果語意 resulting fire。"
+   "exp": "✅ (D) resulting。此處指舊金山地震以及「隨之而生的」火災共同造成約 3,000 人死亡與 5 億 2,400 萬美元財產損失。resulting 作形容詞，表示由前述事件所導致的結果，與地震引發火災的因果關係相符。\n❌ (A) preceding 指在前的、先於某事的，火災發生在地震之後，時序相反。\n❌ (B) earlier 指較早的，同樣與火災發生於地震之後的事實矛盾。\n❌ (C) additional 只表示「額外的、另外的」，未點出因果關係，且暗示火災與地震無關。\n📚 出處：分詞作形容詞；因果語意 resulting fire。",
+   "psg": "The fire in San Francisco following the 1906 earthquake was the largest urban fire in history up to that time, only to be 41 by the fire following the 1923 Tokyo earthquake. The earthquake and 42 fire caused an estimated 3,000 deaths and $524 million in property loss. Fire that ignited in San Francisco soon after the 43 of the earthquake burned for three days because of the lack of water to control it. Damage in San Francisco was 44 , with 28,000 buildings destroyed, 80 percent of which were 45 fire rather than ground shaking. Fires also intensified the loss at Fort Bragg and Santa Rosa, California."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "onset",
+    "release",
+    "recovery",
+    "end"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/113060_602_0209_43.webp",
-   "exp": "✅ (A) onset。句意為火災在地震「發生（開始）」後不久於舊金山燃起。onset 指（疾病、災害等不好事件的）開始、發作，soon after the onset of 為常見搭配。\n❌ (B) release 指釋放、發布，地震不以 release 描述其開始。\n❌ (C) recovery 是復原、重建，發生在災後較長期的階段，與 soon after 引起火災的時點不合。\n❌ (D) end 指結束，若指地震結束後，語意雖勉強可通，但無法表達「地震一發生火即燃起」的緊接關係，且 onset 才是慣用語。\n📚 出處：名詞 onset 的用法（負面事件的開始）。"
+   "exp": "✅ (A) onset。句意為火災在地震「發生（開始）」後不久於舊金山燃起。onset 指（疾病、災害等不好事件的）開始、發作，soon after the onset of 為常見搭配。\n❌ (B) release 指釋放、發布，地震不以 release 描述其開始。\n❌ (C) recovery 是復原、重建，發生在災後較長期的階段，與 soon after 引起火災的時點不合。\n❌ (D) end 指結束，若指地震結束後，語意雖勉強可通，但無法表達「地震一發生火即燃起」的緊接關係，且 onset 才是慣用語。\n📚 出處：名詞 onset 的用法（負面事件的開始）。",
+   "psg": "The fire in San Francisco following the 1906 earthquake was the largest urban fire in history up to that time, only to be 41 by the fire following the 1923 Tokyo earthquake. The earthquake and 42 fire caused an estimated 3,000 deaths and $524 million in property loss. Fire that ignited in San Francisco soon after the 43 of the earthquake burned for three days because of the lack of water to control it. Damage in San Francisco was 44 , with 28,000 buildings destroyed, 80 percent of which were 45 fire rather than ground shaking. Fires also intensified the loss at Fort Bragg and Santa Rosa, California."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "minor",
+    "devastating",
+    "moderate",
+    "enigmatic"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/113060_602_0209_44.webp",
-   "exp": "✅ (B) devastating。後句說明有 28,000 棟建築被摧毀，足見損害極為慘重，故用 devastating（毀滅性的、災難性的）形容舊金山的災情，前後語意一致。\n❌ (A) minor 指輕微的，與兩萬八千棟建物全毀的規模明顯矛盾。\n❌ (C) moderate 指中等程度的，同樣低估了災損。\n❌ (D) enigmatic 指神秘難解的，用於形容人或現象費解，不能形容災害程度。\n📚 出處：形容詞語意辨析；災損程度用語 devastating。"
+   "exp": "✅ (B) devastating。後句說明有 28,000 棟建築被摧毀，足見損害極為慘重，故用 devastating（毀滅性的、災難性的）形容舊金山的災情，前後語意一致。\n❌ (A) minor 指輕微的，與兩萬八千棟建物全毀的規模明顯矛盾。\n❌ (C) moderate 指中等程度的，同樣低估了災損。\n❌ (D) enigmatic 指神秘難解的，用於形容人或現象費解，不能形容災害程度。\n📚 出處：形容詞語意辨析；災損程度用語 devastating。",
+   "psg": "The fire in San Francisco following the 1906 earthquake was the largest urban fire in history up to that time, only to be 41 by the fire following the 1923 Tokyo earthquake. The earthquake and 42 fire caused an estimated 3,000 deaths and $524 million in property loss. Fire that ignited in San Francisco soon after the 43 of the earthquake burned for three days because of the lack of water to control it. Damage in San Francisco was 44 , with 28,000 buildings destroyed, 80 percent of which were 45 fire rather than ground shaking. Fires also intensified the loss at Fort Bragg and Santa Rosa, California."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "resulting in",
+    "leading to",
+    "due to",
+    "bringing about"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/113060_602_0209_45.webp",
-   "exp": "✅ (C) due to。空格後接名詞 fire，且與 rather than ground shaking 對比，說明八成的建物毀損是「由於」火災而非地震震動。due to 為介系詞片語，可置於 be 動詞後接名詞表示原因，句構為 which were due to fire。\n❌ (A) resulting in 意為「導致」，方向相反：建物毀損不是導致火災的原因。\n❌ (B) leading to 同樣表示「造成某結果」，因果方向與句意顛倒。\n❌ (D) bringing about 也是「引起、促成」，且為分詞片語，不能接在 were 之後構成此句。\n📚 出處：因果表達 due to（結果 + due to + 原因）與 result in / lead to（原因 + 動詞 + 結果）的方向差異。"
+   "exp": "✅ (C) due to。空格後接名詞 fire，且與 rather than ground shaking 對比，說明八成的建物毀損是「由於」火災而非地震震動。due to 為介系詞片語，可置於 be 動詞後接名詞表示原因，句構為 which were due to fire。\n❌ (A) resulting in 意為「導致」，方向相反：建物毀損不是導致火災的原因。\n❌ (B) leading to 同樣表示「造成某結果」，因果方向與句意顛倒。\n❌ (D) bringing about 也是「引起、促成」，且為分詞片語，不能接在 were 之後構成此句。\n📚 出處：因果表達 due to（結果 + due to + 原因）與 result in / lead to（原因 + 動詞 + 結果）的方向差異。",
+   "psg": "The fire in San Francisco following the 1906 earthquake was the largest urban fire in history up to that time, only to be 41 by the fire following the 1923 Tokyo earthquake. The earthquake and 42 fire caused an estimated 3,000 deaths and $524 million in property loss. Fire that ignited in San Francisco soon after the 43 of the earthquake burned for three days because of the lack of water to control it. Damage in San Francisco was 44 , with 28,000 buildings destroyed, 80 percent of which were 45 fire rather than ground shaking. Fires also intensified the loss at Fort Bragg and Santa Rosa, California."
   },
   {
    "n": 46,

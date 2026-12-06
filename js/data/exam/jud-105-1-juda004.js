@@ -498,7 +498,7 @@ window.APP_EXAM_PAPERS['jud-105-1-juda004'] = {
     "knock",
     "slam",
     "bump",
-    "smash請依下文回答第 36 題至第 39 題"
+    "smash"
    ],
    "a": 2,
    "exp": "✅ (C) 「bump into」是片語，意為「偶然遇見」，句意：下次偶遇他時，我可能還是認不出他。\n❌ (A) 「knock into」多指「撞上」，不作「巧遇」解。\n❌ (B) 「slam into」意為「猛烈撞上」，與巧遇語意不符。\n❌ (D) 「smash into」意為「猛撞」，同樣不是巧遇之意。\n📚 出處：英文片語－bump into（偶遇）"
@@ -507,125 +507,117 @@ window.APP_EXAM_PAPERS['jud-105-1-juda004'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 36 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "sign",
+    "size",
+    "search",
+    "sample"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/105120_401_0409_36.webp"
+   "psg": "The American computer company IBM says it has developed a microprocessor – a computer chip – that works much like the human brain. IBM calls the chip True North. It is the 36 of a postage stamp. The chip has 5.4 billion tiny parts that work like the human brain’s neurons and synapses. Neurons and synapses are the cells and electric forces that carry messages 37 the brain. True North has 1 million neurons and 256 million synapses. The human brain has 100 billion neurons and up to 150 trillion synapses. IBM says it can program the new chip to understand difficult problems and then solve them as humans would. The company says the True North chip could be used as a brain for 38 robots. It can also be used for controlling new kinds of wheel chairs or for recording conversations 39 several people and then making a printed record of those conversations. True North is still being tested. But IBM says it could be available for public use in two to three years. The chip is just one example of machines becoming more and more like humans. This field of study is called artificial intelligence, or AI. Some experts believe computers will someday become more intelligent than humans."
   },
   {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "come and go",
+    "left and right",
+    "good and bad",
+    "to and from"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/105120_401_0409_37.webp"
+   "psg": "The American computer company IBM says it has developed a microprocessor – a computer chip – that works much like the human brain. IBM calls the chip True North. It is the 36 of a postage stamp. The chip has 5.4 billion tiny parts that work like the human brain’s neurons and synapses. Neurons and synapses are the cells and electric forces that carry messages 37 the brain. True North has 1 million neurons and 256 million synapses. The human brain has 100 billion neurons and up to 150 trillion synapses. IBM says it can program the new chip to understand difficult problems and then solve them as humans would. The company says the True North chip could be used as a brain for 38 robots. It can also be used for controlling new kinds of wheel chairs or for recording conversations 39 several people and then making a printed record of those conversations. True North is still being tested. But IBM says it could be available for public use in two to three years. The chip is just one example of machines becoming more and more like humans. This field of study is called artificial intelligence, or AI. Some experts believe computers will someday become more intelligent than humans."
   },
   {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "black and white",
+    "lost and found",
+    "search-and-rescue",
+    "life-and-death"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105120_401_0409_38.webp"
+   "psg": "The American computer company IBM says it has developed a microprocessor – a computer chip – that works much like the human brain. IBM calls the chip True North. It is the 36 of a postage stamp. The chip has 5.4 billion tiny parts that work like the human brain’s neurons and synapses. Neurons and synapses are the cells and electric forces that carry messages 37 the brain. True North has 1 million neurons and 256 million synapses. The human brain has 100 billion neurons and up to 150 trillion synapses. IBM says it can program the new chip to understand difficult problems and then solve them as humans would. The company says the True North chip could be used as a brain for 38 robots. It can also be used for controlling new kinds of wheel chairs or for recording conversations 39 several people and then making a printed record of those conversations. True North is still being tested. But IBM says it could be available for public use in two to three years. The chip is just one example of machines becoming more and more like humans. This field of study is called artificial intelligence, or AI. Some experts believe computers will someday become more intelligent than humans."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "involving",
+    "neglecting",
+    "bypassing",
+    "excluding"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/105120_401_0409_39.webp"
+   "psg": "The American computer company IBM says it has developed a microprocessor – a computer chip – that works much like the human brain. IBM calls the chip True North. It is the 36 of a postage stamp. The chip has 5.4 billion tiny parts that work like the human brain’s neurons and synapses. Neurons and synapses are the cells and electric forces that carry messages 37 the brain. True North has 1 million neurons and 256 million synapses. The human brain has 100 billion neurons and up to 150 trillion synapses. IBM says it can program the new chip to understand difficult problems and then solve them as humans would. The company says the True North chip could be used as a brain for 38 robots. It can also be used for controlling new kinds of wheel chairs or for recording conversations 39 several people and then making a printed record of those conversations. True North is still being tested. But IBM says it could be available for public use in two to three years. The chip is just one example of machines becoming more and more like humans. This field of study is called artificial intelligence, or AI. Some experts believe computers will someday become more intelligent than humans."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "A.Endorphins not only make us feel better, but reduce pain as well.B.Studies show that smiling reduces stress and stress-related hormones.C.We can even get the benefits of smiling just by making ourselves smile.D.In other words, we smile because something happens that makes us happy.",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Endorphins not only make us feel better, but reduce pain as well.",
+    "Studies show that smiling reduces stress and stress-related hormones.",
+    "We can even get the benefits of smiling just by making ourselves smile.",
+    "In other words, we smile because something happens that makes us happy."
    ],
-   "needfig": true,
-   "fig": "img/q/105120_401_0409_40.webp",
    "a": 1,
-   "exp": "✅ (B) 空格前說微笑對健康有益，空格後「It also lowers blood pressure」用 also 承接，前句須先列出一項生理效益：微笑降低壓力及壓力荷爾蒙，最為銜接。\n❌ (A) 「Endorphins」在此尚未出現，直接談腦內啡的作用前後文斷裂。\n❌ (C) 「just by making ourselves smile」屬後段刻意微笑的總結，放在此處過早。\n❌ (D) 「In other words」換句話說，但前文並無可換句話說的內容，且此處談健康效益而非微笑原因。\n📚 出處：英文閱讀－篇章結構（轉承詞 also 的銜接）"
+   "exp": "✅ (B) 空格前說微笑對健康有益，空格後「It also lowers blood pressure」用 also 承接，前句須先列出一項生理效益：微笑降低壓力及壓力荷爾蒙，最為銜接。\n❌ (A) 「Endorphins」在此尚未出現，直接談腦內啡的作用前後文斷裂。\n❌ (C) 「just by making ourselves smile」屬後段刻意微笑的總結，放在此處過早。\n❌ (D) 「In other words」換句話說，但前文並無可換句話說的內容，且此處談健康效益而非微笑原因。\n📚 出處：英文閱讀－篇章結構（轉承詞 also 的銜接）",
+   "psg": "Research shows that smiling has many positive effects on our health. This might explain why the people in the studies with bigger smiles had longer lives. 40 It also lowers blood pressure. Smiling can affect the brain in the same way as exercise. For example, it increases the amount of feel-good hormones such as serotonin and endorphins. 41 Furthermore, recent brain research shows that just the act of smiling can actually make us happier. 42 But then, our smiles send a message back to the brain that makes us feel even happier. Smiling is clearly good for us. 43 It is easy to see that smiling is much more than just an expression of happiness. It’s a powerful tool for maintaining both emotional and physical health."
   },
   {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "A.Endorphins not only make us feel better, but reduce pain as well.B.Studies show that smiling reduces stress and stress-related hormones.C.We can even get the benefits of smiling just by making ourselves smile.D.In other words, we smile because something happens that makes us happy.",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Endorphins not only make us feel better, but reduce pain as well.",
+    "Studies show that smiling reduces stress and stress-related hormones.",
+    "We can even get the benefits of smiling just by making ourselves smile.",
+    "In other words, we smile because something happens that makes us happy."
    ],
-   "needfig": true,
-   "fig": "img/q/105120_401_0409_41.webp",
    "a": 0,
-   "exp": "✅ (A) 空格前一句最後提到「serotonin and endorphins」，接著說明腦內啡不僅讓我們感覺更好，還能減輕疼痛，承接最自然。\n❌ (B) 降低壓力的內容應放在第40題，接在血壓之前；放此處則與 also 的銜接不合。\n❌ (C) 「刻意微笑也能獲益」是全文結論性說法，應接在「Smiling is clearly good for us」之後。\n❌ (D) 此處在說明荷爾蒙作用，並非解釋微笑的成因。\n📚 出處：英文閱讀－篇章結構（指涉詞承接）"
+   "exp": "✅ (A) 空格前一句最後提到「serotonin and endorphins」，接著說明腦內啡不僅讓我們感覺更好，還能減輕疼痛，承接最自然。\n❌ (B) 降低壓力的內容應放在第40題，接在血壓之前；放此處則與 also 的銜接不合。\n❌ (C) 「刻意微笑也能獲益」是全文結論性說法，應接在「Smiling is clearly good for us」之後。\n❌ (D) 此處在說明荷爾蒙作用，並非解釋微笑的成因。\n📚 出處：英文閱讀－篇章結構（指涉詞承接）",
+   "psg": "Research shows that smiling has many positive effects on our health. This might explain why the people in the studies with bigger smiles had longer lives. 40 It also lowers blood pressure. Smiling can affect the brain in the same way as exercise. For example, it increases the amount of feel-good hormones such as serotonin and endorphins. 41 Furthermore, recent brain research shows that just the act of smiling can actually make us happier. 42 But then, our smiles send a message back to the brain that makes us feel even happier. Smiling is clearly good for us. 43 It is easy to see that smiling is much more than just an expression of happiness. It’s a powerful tool for maintaining both emotional and physical health."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "A.Endorphins not only make us feel better, but reduce pain as well.B.Studies show that smiling reduces stress and stress-related hormones.C.We can even get the benefits of smiling just by making ourselves smile.D.In other words, we smile because something happens that makes us happy.",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Endorphins not only make us feel better, but reduce pain as well.",
+    "Studies show that smiling reduces stress and stress-related hormones.",
+    "We can even get the benefits of smiling just by making ourselves smile.",
+    "In other words, we smile because something happens that makes us happy."
    ],
-   "needfig": true,
-   "fig": "img/q/105120_401_0409_42.webp",
    "a": 3,
-   "exp": "✅ (D) 空格後「But then, our smiles send a message back to the brain」用 But then 轉折，前句須先說明一般認知：我們是因為發生了令人高興的事才微笑，之後再補充微笑會回饋大腦、讓人更快樂。\n❌ (A) 腦內啡減痛與「微笑回饋大腦」的轉折無關。\n❌ (B) 降低壓力屬第40題的生理效益，不能形成 But then 的對比。\n❌ (C) 刻意微笑也能獲益是結論句，應放在「Smiling is clearly good for us」之後。\n📚 出處：英文閱讀－篇章結構（轉折語 But then）"
+   "exp": "✅ (D) 空格後「But then, our smiles send a message back to the brain」用 But then 轉折，前句須先說明一般認知：我們是因為發生了令人高興的事才微笑，之後再補充微笑會回饋大腦、讓人更快樂。\n❌ (A) 腦內啡減痛與「微笑回饋大腦」的轉折無關。\n❌ (B) 降低壓力屬第40題的生理效益，不能形成 But then 的對比。\n❌ (C) 刻意微笑也能獲益是結論句，應放在「Smiling is clearly good for us」之後。\n📚 出處：英文閱讀－篇章結構（轉折語 But then）",
+   "psg": "Research shows that smiling has many positive effects on our health. This might explain why the people in the studies with bigger smiles had longer lives. 40 It also lowers blood pressure. Smiling can affect the brain in the same way as exercise. For example, it increases the amount of feel-good hormones such as serotonin and endorphins. 41 Furthermore, recent brain research shows that just the act of smiling can actually make us happier. 42 But then, our smiles send a message back to the brain that makes us feel even happier. Smiling is clearly good for us. 43 It is easy to see that smiling is much more than just an expression of happiness. It’s a powerful tool for maintaining both emotional and physical health."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "A.Endorphins not only make us feel better, but reduce pain as well.B.Studies show that smiling reduces stress and stress-related hormones.C.We can even get the benefits of smiling just by making ourselves smile.D.In other words, we smile because something happens that makes us happy.請依下文回答第 44 題至第 47 題Some 66m years ago Earth was hit by a space rock reckoned to have been 10km across. The resulting chaos",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Endorphins not only make us feel better, but reduce pain as well.",
+    "Studies show that smiling reduces stress and stress-related hormones.",
+    "We can even get the benefits of smiling just by making ourselves smile.",
+    "In other words, we smile because something happens that makes us happy."
    ],
-   "needfig": true,
-   "fig": "img/q/105120_401_0409_43.webp",
    "a": 2,
-   "exp": "✅ (C) 空格前說「微笑顯然對我們有益」，接著用 even 進一步指出：只要讓自己笑，就能得到這些好處，再導出結論「微笑不只是快樂的表現」。\n❌ (A) 腦內啡減痛屬細部說明，應接在提到 endorphins 的句子之後。\n❌ (B) 降低壓力是第一項列舉的健康效益，不適合放在總結段。\n❌ (D) 說明一般微笑成因應接在 But then 之前，不能放在結論處。\n📚 出處：英文閱讀－篇章結構（遞進詞 even 與結論銜接）"
+   "exp": "✅ (C) 空格前說「微笑顯然對我們有益」，接著用 even 進一步指出：只要讓自己笑，就能得到這些好處，再導出結論「微笑不只是快樂的表現」。\n❌ (A) 腦內啡減痛屬細部說明，應接在提到 endorphins 的句子之後。\n❌ (B) 降低壓力是第一項列舉的健康效益，不適合放在總結段。\n❌ (D) 說明一般微笑成因應接在 But then 之前，不能放在結論處。\n📚 出處：英文閱讀－篇章結構（遞進詞 even 與結論銜接）",
+   "psg": "Research shows that smiling has many positive effects on our health. This might explain why the people in the studies with bigger smiles had longer lives. 40 It also lowers blood pressure. Smiling can affect the brain in the same way as exercise. For example, it increases the amount of feel-good hormones such as serotonin and endorphins. 41 Furthermore, recent brain research shows that just the act of smiling can actually make us happier. 42 But then, our smiles send a message back to the brain that makes us feel even happier. Smiling is clearly good for us. 43 It is easy to see that smiling is much more than just an expression of happiness. It’s a powerful tool for maintaining both emotional and physical health."
   },
   {
    "n": 44,

@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c008'] = {
     "drones",
     "handcuffs",
     "sirens",
-    "batons請依下文回答第 41 題至第 45 題The unauthorized ＿＿＿ 41 ＿＿＿ of private images without consent has become a serious issue in recent years. Many victims"
+    "batons"
    ],
    "a": 3,
    "exp": "✅ (D) batons 警棍。處理失控嫌犯時，建議先使用警棍這類低致命性警械，而非立即動用槍械，符合用槍前應優先選擇侵害較小手段的原則。\n❌ (A) drones 無人機用於空中偵蒐、搜索，無法直接制止失控者。\n❌ (B) handcuffs 手銬是戒具，用於已受控制者，對仍在抵抗的人無法直接施用。\n❌ (C) sirens 警笛屬警示、通行用途，不是制止人身的器械。\n📚 出處：警械使用條例（使用槍械前應衡酌情況使用其他警械）；less-lethal weapons。"
@@ -579,81 +579,76 @@ window.APP_EXAM_PAPERS['pol-115-1-c008'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "spread",
+    "retribution",
+    "deface",
+    "investment"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/115060_241_0208_41.webp",
-   "exp": "✅ (A) spread 散布（名詞）。文意為「未經同意而未獲授權地散布私密影像」，the unauthorized spread of private images 語意與詞性都相符。\n❌ (B) retribution 是報應、懲罰，與散布影像無關。\n❌ (C) deface 是動詞「毀損外觀、塗汙」，此處 the unauthorized ___ of 需要名詞。\n❌ (D) investment 是投資，語意完全不合。\n📚 出處：克漏字—名詞詞義與詞性判斷；the spread of（……的散布）。"
+   "exp": "✅ (A) spread 散布（名詞）。文意為「未經同意而未獲授權地散布私密影像」，the unauthorized spread of private images 語意與詞性都相符。\n❌ (B) retribution 是報應、懲罰，與散布影像無關。\n❌ (C) deface 是動詞「毀損外觀、塗汙」，此處 the unauthorized ___ of 需要名詞。\n❌ (D) investment 是投資，語意完全不合。\n📚 出處：克漏字—名詞詞義與詞性判斷；the spread of（……的散布）。",
+   "psg": "The unauthorized 41 of private images without consent has become a serious issue in recent years. Many victims suffer emotional 42 when their images are shared online without permission. Police officers play an important role in handling such cases by providing 43 to victims. They also work to prevent further distribution by 44 suspects and removing harmful content. Public 45 and responsible online behavior are essential to reduce this type of crime."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "harm",
+    "nuance",
+    "rebirth",
+    "volition"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/115060_241_0208_42.webp",
-   "exp": "✅ (A) harm 傷害。影像未經同意被放到網路上時，被害人承受的是情緒上的傷害，emotional harm 為常見搭配。\n❌ (B) nuance 指細微差異、語意的微妙之處。\n❌ (C) rebirth 是重生、復興，語意方向相反。\n❌ (D) volition 是意志、自由意願，不能被 suffer。\n📚 出處：suffer emotional harm／distress（承受精神上傷害）。"
+   "exp": "✅ (A) harm 傷害。影像未經同意被放到網路上時，被害人承受的是情緒上的傷害，emotional harm 為常見搭配。\n❌ (B) nuance 指細微差異、語意的微妙之處。\n❌ (C) rebirth 是重生、復興，語意方向相反。\n❌ (D) volition 是意志、自由意願，不能被 suffer。\n📚 出處：suffer emotional harm／distress（承受精神上傷害）。",
+   "psg": "The unauthorized 41 of private images without consent has become a serious issue in recent years. Many victims suffer emotional 42 when their images are shared online without permission. Police officers play an important role in handling such cases by providing 43 to victims. They also work to prevent further distribution by 44 suspects and removing harmful content. Public 45 and responsible online behavior are essential to reduce this type of crime."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "acquisition",
+    "resistance",
+    "reliance",
+    "protection"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/115060_241_0208_43.webp",
-   "exp": "✅ (D) protection 保護。空格前為 providing ___ to victims，警察在此類案件中的重要角色是提供被害人保護。\n❌ (A) acquisition 是取得、收購，提供「取得」給被害人語意不通。\n❌ (B) resistance 是抵抗、阻力。\n❌ (C) reliance 是依賴、信賴，不會由警方「提供」。\n📚 出處：provide protection to victims（提供被害人保護）。"
+   "exp": "✅ (D) protection 保護。空格前為 providing ___ to victims，警察在此類案件中的重要角色是提供被害人保護。\n❌ (A) acquisition 是取得、收購，提供「取得」給被害人語意不通。\n❌ (B) resistance 是抵抗、阻力。\n❌ (C) reliance 是依賴、信賴，不會由警方「提供」。\n📚 出處：provide protection to victims（提供被害人保護）。",
+   "psg": "The unauthorized 41 of private images without consent has become a serious issue in recent years. Many victims suffer emotional 42 when their images are shared online without permission. Police officers play an important role in handling such cases by providing 43 to victims. They also work to prevent further distribution by 44 suspects and removing harmful content. Public 45 and responsible online behavior are essential to reduce this type of crime."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "respecting",
+    "advertising",
+    "surrendering",
+    "identifying"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/115060_241_0208_44.webp",
-   "exp": "✅ (D) identifying 查出（身分）。警方藉由查出嫌犯身分並移除有害內容，以防止影像繼續流傳，by + V-ing 表方法。\n❌ (A) respecting 是尊重，尊重嫌犯無法防止散布。\n❌ (B) advertising 是為……做廣告，語意相反。\n❌ (C) surrendering 是投降、交出，動作者應是嫌犯本人而非警方。\n📚 出處：identify suspects（查明嫌犯身分）；by + V-ing 表方法。"
+   "exp": "✅ (D) identifying 查出（身分）。警方藉由查出嫌犯身分並移除有害內容，以防止影像繼續流傳，by + V-ing 表方法。\n❌ (A) respecting 是尊重，尊重嫌犯無法防止散布。\n❌ (B) advertising 是為……做廣告，語意相反。\n❌ (C) surrendering 是投降、交出，動作者應是嫌犯本人而非警方。\n📚 出處：identify suspects（查明嫌犯身分）；by + V-ing 表方法。",
+   "psg": "The unauthorized 41 of private images without consent has become a serious issue in recent years. Many victims suffer emotional 42 when their images are shared online without permission. Police officers play an important role in handling such cases by providing 43 to victims. They also work to prevent further distribution by 44 suspects and removing harmful content. Public 45 and responsible online behavior are essential to reduce this type of crime."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "negligence",
+    "concussion",
+    "endurance",
+    "awareness"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/115060_241_0208_45.webp",
-   "exp": "✅ (D) awareness 意識、認知。公眾對此問題的認知與負責任的網路行為，是減少這類犯罪的關鍵，public awareness 為固定搭配。\n❌ (A) negligence 是疏忽、過失，反而會增加犯罪。\n❌ (B) concussion 是腦震盪，屬醫學用語。\n❌ (C) endurance 是耐力、忍耐力，與防制犯罪無關。\n📚 出處：public awareness（公眾意識）；raise awareness of a problem。"
+   "exp": "✅ (D) awareness 意識、認知。公眾對此問題的認知與負責任的網路行為，是減少這類犯罪的關鍵，public awareness 為固定搭配。\n❌ (A) negligence 是疏忽、過失，反而會增加犯罪。\n❌ (B) concussion 是腦震盪，屬醫學用語。\n❌ (C) endurance 是耐力、忍耐力，與防制犯罪無關。\n📚 出處：public awareness（公眾意識）；raise awareness of a problem。",
+   "psg": "The unauthorized 41 of private images without consent has become a serious issue in recent years. Many victims suffer emotional 42 when their images are shared online without permission. Police officers play an important role in handling such cases by providing 43 to victims. They also work to prevent further distribution by 44 suspects and removing harmful content. Public 45 and responsible online behavior are essential to reduce this type of crime."
   },
   {
    "n": 46,

@@ -594,7 +594,7 @@ window.APP_EXAM_PAPERS['jud-102-1-judb002'] = {
     "pessimism",
     "performance",
     "perseverance",
-    "preservationHalloween has become a lot more than candy, costumes, and decorations. It is big ＿＿＿ 43 ＿＿＿ . According to the"
+    "preservation"
    ],
    "a": 2
   },
@@ -602,65 +602,61 @@ window.APP_EXAM_PAPERS['jud-102-1-judb002'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "business",
+    "contribution",
+    "retail",
+    "sale"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/102120_401_0106_43.webp",
-   "exp": "✅ (A) 「big business」指能帶來龐大營收的商業活動。下文談萬聖節對零售商的重要性與商品銷售額，正好說明商機之大。\n❌ (B) 「contribution」指貢獻，文中沒有提到對誰作出貢獻。\n❌ (C) 「retail」指零售業，「big retail」不能在此表達節日帶來龐大商機。\n❌ (D) 「sale」可指一次交易或特賣會，文中談的是整體節慶消費。\n📚 出處：本卷萬聖節克漏字第一段（商業慣用語與上下文線索）"
+   "exp": "✅ (A) 「big business」指能帶來龐大營收的商業活動。下文談萬聖節對零售商的重要性與商品銷售額，正好說明商機之大。\n❌ (B) 「contribution」指貢獻，文中沒有提到對誰作出貢獻。\n❌ (C) 「retail」指零售業，「big retail」不能在此表達節日帶來龐大商機。\n❌ (D) 「sale」可指一次交易或特賣會，文中談的是整體節慶消費。\n📚 出處：本卷萬聖節克漏字第一段（商業慣用語與上下文線索）",
+   "psg": "Halloween has become a lot more than candy, costumes, and decorations. It is big 43 . According to the International Retail Association, Halloween is the second most important holiday for retailers. It is second only 44 Christmas. Supermarkets, drugstores, costume shops, and many other stores are full of candy, costumes, and other Halloween 45 . Business has been excellent at many stores for several weeks. In some cases, store hours have been 46 to meet the increased demand. The Retail Association says that candy is the best-selling Halloween product. Americans eat $950 million in candy every Halloween. The other best-sellers for the Halloween season are costumes, masks, make-up, wigs, and home decorations. Retailers expect to sell $2.5 billion worth of Halloween merchandise."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "by",
+    "in",
+    "to",
+    "with"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/102120_401_0106_44.webp",
-   "exp": "✅ (C) 「second only to」是「僅次於」的固定搭配。對零售商而言，聖誕節排名第一，萬聖節緊接在後。\n❌ (A) 「by」可表示差距或方式，此處空格後面是用來比較的節日。\n❌ (B) 「in」可引出排名的範圍，例如在班上排第二，聖誕節在此是比較對象。\n❌ (D) 「with」可表示和某人並列，無法表達僅次於聖誕節的排名關係。\n📚 出處：本卷萬聖節克漏字第一段（比較片語「second only to」）"
+   "exp": "✅ (C) 「second only to」是「僅次於」的固定搭配。對零售商而言，聖誕節排名第一，萬聖節緊接在後。\n❌ (A) 「by」可表示差距或方式，此處空格後面是用來比較的節日。\n❌ (B) 「in」可引出排名的範圍，例如在班上排第二，聖誕節在此是比較對象。\n❌ (D) 「with」可表示和某人並列，無法表達僅次於聖誕節的排名關係。\n📚 出處：本卷萬聖節克漏字第一段（比較片語「second only to」）",
+   "psg": "Halloween has become a lot more than candy, costumes, and decorations. It is big 43 . According to the International Retail Association, Halloween is the second most important holiday for retailers. It is second only 44 Christmas. Supermarkets, drugstores, costume shops, and many other stores are full of candy, costumes, and other Halloween 45 . Business has been excellent at many stores for several weeks. In some cases, store hours have been 46 to meet the increased demand. The Retail Association says that candy is the best-selling Halloween product. Americans eat $950 million in candy every Halloween. The other best-sellers for the Halloween season are costumes, masks, make-up, wigs, and home decorations. Retailers expect to sell $2.5 billion worth of Halloween merchandise."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "activities",
+    "customers",
+    "products",
+    "trifles"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/102120_401_0106_45.webp",
-   "exp": "✅ (C) 前文列出糖果和服裝，再用「other Halloween products」概括其他萬聖節商品。「other」提示空格與前述物品同類。\n❌ (A) 「activities」指活動，糖果和服裝不屬於活動。\n❌ (B) 「customers」指顧客，不能用來統稱前面列舉的商品。\n❌ (D) 「trifles」指瑣事或微不足道的東西，原文沒有強調物品價值低微。\n📚 出處：本卷萬聖節克漏字第二段（並列語意與上位詞）"
+   "exp": "✅ (C) 前文列出糖果和服裝，再用「other Halloween products」概括其他萬聖節商品。「other」提示空格與前述物品同類。\n❌ (A) 「activities」指活動，糖果和服裝不屬於活動。\n❌ (B) 「customers」指顧客，不能用來統稱前面列舉的商品。\n❌ (D) 「trifles」指瑣事或微不足道的東西，原文沒有強調物品價值低微。\n📚 出處：本卷萬聖節克漏字第二段（並列語意與上位詞）",
+   "psg": "Halloween has become a lot more than candy, costumes, and decorations. It is big 43 . According to the International Retail Association, Halloween is the second most important holiday for retailers. It is second only 44 Christmas. Supermarkets, drugstores, costume shops, and many other stores are full of candy, costumes, and other Halloween 45 . Business has been excellent at many stores for several weeks. In some cases, store hours have been 46 to meet the increased demand. The Retail Association says that candy is the best-selling Halloween product. Americans eat $950 million in candy every Halloween. The other best-sellers for the Halloween season are costumes, masks, make-up, wigs, and home decorations. Retailers expect to sell $2.5 billion worth of Halloween merchandise."
   },
   {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 46 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "declared",
+    "extended",
+    "decreased",
+    "executed"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/102120_401_0106_46.webp",
-   "exp": "✅ (B) 「store hours have been extended」意為營業時間已延長。後面的目的語指出商店要因應增加的需求，說明延長的原因。\n❌ (A) 「declared」指宣布，僅宣布營業時間無法說明商店如何多服務顧客。\n❌ (C) 「decreased」指減少，縮短營業時間與文中因應需求增加的方向相反。\n❌ (D) 「executed」指執行，通常用於計畫或任務，不能用來表示延長時段。\n📚 出處：本卷萬聖節克漏字第二段（營業時間的動詞搭配與被動語態）"
+   "exp": "✅ (B) 「store hours have been extended」意為營業時間已延長。後面的目的語指出商店要因應增加的需求，說明延長的原因。\n❌ (A) 「declared」指宣布，僅宣布營業時間無法說明商店如何多服務顧客。\n❌ (C) 「decreased」指減少，縮短營業時間與文中因應需求增加的方向相反。\n❌ (D) 「executed」指執行，通常用於計畫或任務，不能用來表示延長時段。\n📚 出處：本卷萬聖節克漏字第二段（營業時間的動詞搭配與被動語態）",
+   "psg": "Halloween has become a lot more than candy, costumes, and decorations. It is big 43 . According to the International Retail Association, Halloween is the second most important holiday for retailers. It is second only 44 Christmas. Supermarkets, drugstores, costume shops, and many other stores are full of candy, costumes, and other Halloween 45 . Business has been excellent at many stores for several weeks. In some cases, store hours have been 46 to meet the increased demand. The Retail Association says that candy is the best-selling Halloween product. Americans eat $950 million in candy every Halloween. The other best-sellers for the Halloween season are costumes, masks, make-up, wigs, and home decorations. Retailers expect to sell $2.5 billion worth of Halloween merchandise."
   },
   {
    "n": 47,

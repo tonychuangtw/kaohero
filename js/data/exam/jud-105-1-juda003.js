@@ -94,7 +94,7 @@ window.APP_EXAM_PAPERS['jud-105-1-juda003'] = {
     "milestone",
     "inscription",
     "landscape",
-    "complement請依下文回答第 7 題至第 11 題："
+    "complement"
    ],
    "a": 3,
    "exp": "✅ (D) complement 意為「補充物、使更完美之物」，檯燈與家具、地毯很搭，為客廳增色，正是 a beautiful complement to 的用法。\n❌ (A) milestone 是「里程碑」，指重要事件，與家飾搭配無關。\n❌ (B) inscription 是「題字、碑文」，與檯燈語意不符。\n❌ (C) landscape 是「風景、景觀」，一盞檯燈不能稱為客廳的風景。\n📚 出處：英文字彙—名詞辨析（complement 補充、相得益彰之物；勿與 compliment 讚美混淆）"
@@ -103,48 +103,44 @@ window.APP_EXAM_PAPERS['jud-105-1-juda003'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 7 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "tight",
+    "bright",
+    "highlight",
+    "upright"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/105120_401_0202_7.webp",
-   "exp": "✅ (D) upright 作副詞意為「直立地」，walk upright on our hind-legs 指人類總是以後肢直立行走，這對哺乳類是很特殊的移動方式。\n❌ (A) tight 是「緊緊地」，「緊緊地走」語意不通。\n❌ (B) bright 是「明亮地」，與行走姿態無關。\n❌ (C) highlight 是名詞或動詞「強調、精彩部分」，不能修飾 walk。\n📚 出處：英文克漏字—副詞辨析（walk upright 直立行走）"
+   "exp": "✅ (D) upright 作副詞意為「直立地」，walk upright on our hind-legs 指人類總是以後肢直立行走，這對哺乳類是很特殊的移動方式。\n❌ (A) tight 是「緊緊地」，「緊緊地走」語意不通。\n❌ (B) bright 是「明亮地」，與行走姿態無關。\n❌ (C) highlight 是名詞或動詞「強調、精彩部分」，不能修飾 walk。\n📚 出處：英文克漏字—副詞辨析（walk upright 直立行走）",
+   "psg": "What is particularly interesting about our species? For a start, we walk 7 on our hind-legs at all times, which is an extremely unusual way of getting around for a mammal. There are also several unusual 8 about our head, not least of which is the very large brain it contains… Our forelimbs, being freed from helping us to get about, possess a very high degree of 9 skill. Part of this skill lies in the anatomical structure of the hands, but the 10 element is, of course, the power of the brain…The most obvious product of our hands and brains is technology. No other animal maneuvers the world in the extensive and arbitrary way that humans do. The termites 11 constructing intricately structured mounds which create their own “air-conditioned” environment inside. However, the termites cannot choose to build a cathedral instead. Humans are unique because they have the capacity to choose what they do."
   },
   {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 8 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "fingers",
+    "feathers",
+    "features",
+    "figures"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105120_401_0202_8.webp",
-   "exp": "✅ (C) features 意為「特徵」，several unusual features about our head 指頭部有幾項不尋常的特徵，其中最主要是很大的腦。\n❌ (A) fingers 是「手指」，不會長在頭上。\n❌ (B) feathers 是「羽毛」，人類沒有羽毛。\n❌ (D) figures 是「數字、人物、身形」，不能指頭部的特點。\n📚 出處：英文克漏字—名詞辨析（feature 特徵）"
+   "exp": "✅ (C) features 意為「特徵」，several unusual features about our head 指頭部有幾項不尋常的特徵，其中最主要是很大的腦。\n❌ (A) fingers 是「手指」，不會長在頭上。\n❌ (B) feathers 是「羽毛」，人類沒有羽毛。\n❌ (D) figures 是「數字、人物、身形」，不能指頭部的特點。\n📚 出處：英文克漏字—名詞辨析（feature 特徵）",
+   "psg": "What is particularly interesting about our species? For a start, we walk 7 on our hind-legs at all times, which is an extremely unusual way of getting around for a mammal. There are also several unusual 8 about our head, not least of which is the very large brain it contains… Our forelimbs, being freed from helping us to get about, possess a very high degree of 9 skill. Part of this skill lies in the anatomical structure of the hands, but the 10 element is, of course, the power of the brain…The most obvious product of our hands and brains is technology. No other animal maneuvers the world in the extensive and arbitrary way that humans do. The termites 11 constructing intricately structured mounds which create their own “air-conditioned” environment inside. However, the termites cannot choose to build a cathedral instead. Humans are unique because they have the capacity to choose what they do."
   },
   {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "A.meditative ＿＿＿ B.calculative ＿＿＿ C.manipulative ＿＿＿ D.possesive60140‒6034060740‒60940",
+   "q": "依短文選出第 9 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "meditative",
+    "calculative",
+    "manipulative",
+    "possesive"
    ],
    "psg": "What is particularly interesting about our species? For a start, we walk 7 on our hind-legs at all times, which is an extremely unusual way of getting around for a mammal. There are also several unusual 8 about our head, not least of which is the very large brain it contains… Our forelimbs, being freed from helping us to get about, possess a very high degree of 9 skill. Part of this skill lies in the anatomical structure of the hands, but the 10 element is, of course, the power of the brain…The most obvious product of our hands and brains is technology. No other animal maneuvers the world in the extensive and arbitrary way that humans do. The termites 11 constructing intricately structured mounds which create their own “air-conditioned” environment inside. However, the termites cannot choose to build a cathedral instead. Humans are unique because they have the capacity to choose what they do.",
-   "needfig": true,
-   "fig": "img/q/105120_401_0202_9.webp",
    "a": 2,
    "exp": "✅ (C) manipulative 意為「操作的、靈巧操控的」，前肢不必用來行走，因此有高度的操作技巧（manipulative skill），下文也提到手的構造。\n❌ (A) meditative 是「冥想的、沉思的」，與前肢的技巧無關。\n❌ (B) calculative 是「算計的」，描述心智而非手部動作。\n❌ (D) possessive 是「占有欲強的」（題目拼成 possesive），與手部技能無關。\n📚 出處：英文克漏字—形容詞辨析（manipulative skill 操作技能）"
   },
@@ -152,145 +148,136 @@ window.APP_EXAM_PAPERS['jud-105-1-juda003'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 10 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "racial",
+    "crucial",
+    "spatial",
+    "cultural"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/105120_401_0202_10.webp",
-   "exp": "✅ (B) crucial 意為「關鍵的、決定性的」，手部技能一部分來自手的構造，但關鍵要素當然是大腦的能力，以 but 形成對比。\n❌ (A) racial 是「種族的」，與手部技能無關。\n❌ (C) spatial 是「空間的」，「空間要素是大腦能力」語意不通。\n❌ (D) cultural 是「文化的」，大腦能力屬生理而非文化要素。\n📚 出處：英文克漏字—形容詞辨析（crucial 關鍵的）"
+   "exp": "✅ (B) crucial 意為「關鍵的、決定性的」，手部技能一部分來自手的構造，但關鍵要素當然是大腦的能力，以 but 形成對比。\n❌ (A) racial 是「種族的」，與手部技能無關。\n❌ (C) spatial 是「空間的」，「空間要素是大腦能力」語意不通。\n❌ (D) cultural 是「文化的」，大腦能力屬生理而非文化要素。\n📚 出處：英文克漏字—形容詞辨析（crucial 關鍵的）",
+   "psg": "What is particularly interesting about our species? For a start, we walk 7 on our hind-legs at all times, which is an extremely unusual way of getting around for a mammal. There are also several unusual 8 about our head, not least of which is the very large brain it contains… Our forelimbs, being freed from helping us to get about, possess a very high degree of 9 skill. Part of this skill lies in the anatomical structure of the hands, but the 10 element is, of course, the power of the brain…The most obvious product of our hands and brains is technology. No other animal maneuvers the world in the extensive and arbitrary way that humans do. The termites 11 constructing intricately structured mounds which create their own “air-conditioned” environment inside. However, the termites cannot choose to build a cathedral instead. Humans are unique because they have the capacity to choose what they do."
   },
   {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 11 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "are able to",
+    "are proud to",
+    "are capable of",
+    "are thinking of"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105120_401_0202_11.webp",
-   "exp": "✅ (C) are capable of 後接動名詞 constructing，意為「有能力建造」，白蟻能建出結構精巧的蟻丘，但無法選擇改建教堂。\n❌ (A) are able to 後面要接原形動詞（construct），接 constructing 不合語法。\n❌ (B) are proud to 後接原形動詞，且「以建造為傲」不符本文說的是能力。\n❌ (D) are thinking of 是「正考慮」，暗示主觀選擇，與下文白蟻「無法選擇」矛盾。\n📚 出處：英文文法—be capable of + V-ing 與 be able to + V 的區別"
+   "exp": "✅ (C) are capable of 後接動名詞 constructing，意為「有能力建造」，白蟻能建出結構精巧的蟻丘，但無法選擇改建教堂。\n❌ (A) are able to 後面要接原形動詞（construct），接 constructing 不合語法。\n❌ (B) are proud to 後接原形動詞，且「以建造為傲」不符本文說的是能力。\n❌ (D) are thinking of 是「正考慮」，暗示主觀選擇，與下文白蟻「無法選擇」矛盾。\n📚 出處：英文文法—be capable of + V-ing 與 be able to + V 的區別",
+   "psg": "What is particularly interesting about our species? For a start, we walk 7 on our hind-legs at all times, which is an extremely unusual way of getting around for a mammal. There are also several unusual 8 about our head, not least of which is the very large brain it contains… Our forelimbs, being freed from helping us to get about, possess a very high degree of 9 skill. Part of this skill lies in the anatomical structure of the hands, but the 10 element is, of course, the power of the brain…The most obvious product of our hands and brains is technology. No other animal maneuvers the world in the extensive and arbitrary way that humans do. The termites 11 constructing intricately structured mounds which create their own “air-conditioned” environment inside. However, the termites cannot choose to build a cathedral instead. Humans are unique because they have the capacity to choose what they do."
   },
   {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 12 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "was convoked",
+    "was invoked",
+    "was provoked",
+    "was revoked"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/105120_401_0202_12.webp",
-   "exp": "✅ (B) was invoked 意為「被援引、被拿來使用」，Maradona 的名字被當作最高等級的讚美詞，例如「你的滑板好 Maradona」。\n❌ (A) was convoked 是「被召集（開會）」，對象是人或會議，不是名字。\n❌ (C) was provoked 是「被激怒、被引起」，語意不通。\n❌ (D) was revoked 是「被撤銷、被廢止」，與「當作讚美」相反。\n📚 出處：英文克漏字—字根 voke 的動詞辨析（invoke 援引）"
+   "exp": "✅ (B) was invoked 意為「被援引、被拿來使用」，Maradona 的名字被當作最高等級的讚美詞，例如「你的滑板好 Maradona」。\n❌ (A) was convoked 是「被召集（開會）」，對象是人或會議，不是名字。\n❌ (C) was provoked 是「被激怒、被引起」，語意不通。\n❌ (D) was revoked 是「被撤銷、被廢止」，與「當作讚美」相反。\n📚 出處：英文克漏字—字根 voke 的動詞辨析（invoke 援引）",
+   "psg": "The highest compliment anyone could pay anyone else when I was growing up in England in the 1980s was “skill” (as in “man, your new skateboard is so skill”), and nobody was more skill than Diego Armando Maradona. His name 12 as the highest form of praise, on the soccer field and elsewhere (“man, your new skateboard is so Maradona”). Then I saw him score against Italy in the 1986 World Cup, leaping several feet into the air outside the left edge of the six-yard box to tap the ball deftly over the outstretched right leg of the Italian captain, past the outstretched arms of the keeper, and into the bottom right-hand corner of the goal. It was evident that Maradona was not merely skillful, but skill 13 . The next time Maradona scored was June 22, the day Argentina played against England. The two nations had last clashed four years earlier, not on a soccer field but in the Falklands War. By the time Britain had retaken the islands from Argentina, more than 900 men (most of them Argentines) had lost their lives. The victory saw Margaret Thatcher’s popularity soar in Britain; in contrast, the defeat 14 the downfall of the right-wing military junta that had ruled Argentina since 1976. All that was ancient history four years later. Maradona scored both of Argentina’s goals in a 2-1 victory over England. The second of them, 11 dazzling seconds of superhuman skill, was voted Goal of the Century in 2002. When Maradona executed an exquisite arabesque, stretching his right leg elegantly behind him, I would not have been surprised if he 15 into the air and started flying. He appeared to be moving through a different 16 from the England players, who came to tackle him only once he was already past them. It’s amazing!"
   },
   {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 13 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "embarrassed",
+    "embargoed",
+    "embodied",
+    "embroiled"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105120_401_0202_13.webp",
-   "exp": "✅ (C) embodied 意為「具體化的、化身的」，skill embodied 指 Maradona 不只技巧好，而是「skill 的化身」，呼應前文把 skill 當讚美詞。\n❌ (A) embarrassed 是「尷尬的」，與精彩進球的讚嘆相反。\n❌ (B) embargoed 是「被禁運的」，屬貿易用語，語意不通。\n❌ (D) embroiled 是「捲入（糾紛）的」，與讚美無關。\n📚 出處：英文克漏字—形容詞辨析（embodied 具體化、化身）"
+   "exp": "✅ (C) embodied 意為「具體化的、化身的」，skill embodied 指 Maradona 不只技巧好，而是「skill 的化身」，呼應前文把 skill 當讚美詞。\n❌ (A) embarrassed 是「尷尬的」，與精彩進球的讚嘆相反。\n❌ (B) embargoed 是「被禁運的」，屬貿易用語，語意不通。\n❌ (D) embroiled 是「捲入（糾紛）的」，與讚美無關。\n📚 出處：英文克漏字—形容詞辨析（embodied 具體化、化身）",
+   "psg": "The highest compliment anyone could pay anyone else when I was growing up in England in the 1980s was “skill” (as in “man, your new skateboard is so skill”), and nobody was more skill than Diego Armando Maradona. His name 12 as the highest form of praise, on the soccer field and elsewhere (“man, your new skateboard is so Maradona”). Then I saw him score against Italy in the 1986 World Cup, leaping several feet into the air outside the left edge of the six-yard box to tap the ball deftly over the outstretched right leg of the Italian captain, past the outstretched arms of the keeper, and into the bottom right-hand corner of the goal. It was evident that Maradona was not merely skillful, but skill 13 . The next time Maradona scored was June 22, the day Argentina played against England. The two nations had last clashed four years earlier, not on a soccer field but in the Falklands War. By the time Britain had retaken the islands from Argentina, more than 900 men (most of them Argentines) had lost their lives. The victory saw Margaret Thatcher’s popularity soar in Britain; in contrast, the defeat 14 the downfall of the right-wing military junta that had ruled Argentina since 1976. All that was ancient history four years later. Maradona scored both of Argentina’s goals in a 2-1 victory over England. The second of them, 11 dazzling seconds of superhuman skill, was voted Goal of the Century in 2002. When Maradona executed an exquisite arabesque, stretching his right leg elegantly behind him, I would not have been surprised if he 15 into the air and started flying. He appeared to be moving through a different 16 from the England players, who came to tackle him only once he was already past them. It’s amazing!"
   },
   {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 14 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "contributed to",
+    "focused on",
+    "relied on",
+    "stemmed from"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/105120_401_0202_14.webp",
-   "exp": "✅ (A) contributed to 意為「促成、導致」，福克蘭戰爭戰敗促成阿根廷軍政府垮台，與前句「勝利使柴契爾聲望上升」形成對比。\n❌ (B) focused on 是「專注於」，「戰敗專注於垮台」語意不通。\n❌ (C) relied on 是「依賴」，戰敗不會依賴政權垮台。\n❌ (D) stemmed from 是「源自」，因果方向顛倒，變成垮台導致戰敗。\n📚 出處：英文片語動詞（contribute to 促成、導致）"
+   "exp": "✅ (A) contributed to 意為「促成、導致」，福克蘭戰爭戰敗促成阿根廷軍政府垮台，與前句「勝利使柴契爾聲望上升」形成對比。\n❌ (B) focused on 是「專注於」，「戰敗專注於垮台」語意不通。\n❌ (C) relied on 是「依賴」，戰敗不會依賴政權垮台。\n❌ (D) stemmed from 是「源自」，因果方向顛倒，變成垮台導致戰敗。\n📚 出處：英文片語動詞（contribute to 促成、導致）",
+   "psg": "The highest compliment anyone could pay anyone else when I was growing up in England in the 1980s was “skill” (as in “man, your new skateboard is so skill”), and nobody was more skill than Diego Armando Maradona. His name 12 as the highest form of praise, on the soccer field and elsewhere (“man, your new skateboard is so Maradona”). Then I saw him score against Italy in the 1986 World Cup, leaping several feet into the air outside the left edge of the six-yard box to tap the ball deftly over the outstretched right leg of the Italian captain, past the outstretched arms of the keeper, and into the bottom right-hand corner of the goal. It was evident that Maradona was not merely skillful, but skill 13 . The next time Maradona scored was June 22, the day Argentina played against England. The two nations had last clashed four years earlier, not on a soccer field but in the Falklands War. By the time Britain had retaken the islands from Argentina, more than 900 men (most of them Argentines) had lost their lives. The victory saw Margaret Thatcher’s popularity soar in Britain; in contrast, the defeat 14 the downfall of the right-wing military junta that had ruled Argentina since 1976. All that was ancient history four years later. Maradona scored both of Argentina’s goals in a 2-1 victory over England. The second of them, 11 dazzling seconds of superhuman skill, was voted Goal of the Century in 2002. When Maradona executed an exquisite arabesque, stretching his right leg elegantly behind him, I would not have been surprised if he 15 into the air and started flying. He appeared to be moving through a different 16 from the England players, who came to tackle him only once he was already past them. It’s amazing!"
   },
   {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 15 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "had taken off",
+    "has taken off",
+    "took off",
+    "was taking off"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/105120_401_0202_15.webp",
-   "exp": "✅ (A) had taken off 用於與過去事實相反的假設：主要子句 would not have been surprised 是 would have + p.p.，if 子句須用過去完成式 had + p.p.，並與後面的 started 相對應。\n❌ (B) has taken off 是現在完成式，不能用在與過去事實相反的假設語氣。\n❌ (C) took off 是簡單過去式，屬與現在事實相反的假設，與主要子句時態不合。\n❌ (D) was taking off 是過去進行式，不符假設語氣的時態要求。\n📚 出處：英文文法—假設語氣（與過去事實相反：If + had p.p., would have p.p.）"
+   "exp": "✅ (A) had taken off 用於與過去事實相反的假設：主要子句 would not have been surprised 是 would have + p.p.，if 子句須用過去完成式 had + p.p.，並與後面的 started 相對應。\n❌ (B) has taken off 是現在完成式，不能用在與過去事實相反的假設語氣。\n❌ (C) took off 是簡單過去式，屬與現在事實相反的假設，與主要子句時態不合。\n❌ (D) was taking off 是過去進行式，不符假設語氣的時態要求。\n📚 出處：英文文法—假設語氣（與過去事實相反：If + had p.p., would have p.p.）",
+   "psg": "The highest compliment anyone could pay anyone else when I was growing up in England in the 1980s was “skill” (as in “man, your new skateboard is so skill”), and nobody was more skill than Diego Armando Maradona. His name 12 as the highest form of praise, on the soccer field and elsewhere (“man, your new skateboard is so Maradona”). Then I saw him score against Italy in the 1986 World Cup, leaping several feet into the air outside the left edge of the six-yard box to tap the ball deftly over the outstretched right leg of the Italian captain, past the outstretched arms of the keeper, and into the bottom right-hand corner of the goal. It was evident that Maradona was not merely skillful, but skill 13 . The next time Maradona scored was June 22, the day Argentina played against England. The two nations had last clashed four years earlier, not on a soccer field but in the Falklands War. By the time Britain had retaken the islands from Argentina, more than 900 men (most of them Argentines) had lost their lives. The victory saw Margaret Thatcher’s popularity soar in Britain; in contrast, the defeat 14 the downfall of the right-wing military junta that had ruled Argentina since 1976. All that was ancient history four years later. Maradona scored both of Argentina’s goals in a 2-1 victory over England. The second of them, 11 dazzling seconds of superhuman skill, was voted Goal of the Century in 2002. When Maradona executed an exquisite arabesque, stretching his right leg elegantly behind him, I would not have been surprised if he 15 into the air and started flying. He appeared to be moving through a different 16 from the England players, who came to tackle him only once he was already past them. It’s amazing!"
   },
   {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 16 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "time capsule",
+    "time card",
+    "time clock",
+    "time frame"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/105120_401_0202_16.webp",
-   "exp": "✅ (D) time frame 意為「時間框架」，指 Maradona 彷彿身處與英格蘭球員不同的時間維度，對方總在他過人之後才來搶球。\n❌ (A) time capsule 是「時空膠囊」，指埋存物品留給後世，語意不合。\n❌ (B) time card 是「工時卡」，與比賽描寫無關。\n❌ (C) time clock 是「打卡鐘」，同樣與語境無關。\n📚 出處：英文克漏字—複合名詞辨析（time frame 時間框架）"
+   "exp": "✅ (D) time frame 意為「時間框架」，指 Maradona 彷彿身處與英格蘭球員不同的時間維度，對方總在他過人之後才來搶球。\n❌ (A) time capsule 是「時空膠囊」，指埋存物品留給後世，語意不合。\n❌ (B) time card 是「工時卡」，與比賽描寫無關。\n❌ (C) time clock 是「打卡鐘」，同樣與語境無關。\n📚 出處：英文克漏字—複合名詞辨析（time frame 時間框架）",
+   "psg": "The highest compliment anyone could pay anyone else when I was growing up in England in the 1980s was “skill” (as in “man, your new skateboard is so skill”), and nobody was more skill than Diego Armando Maradona. His name 12 as the highest form of praise, on the soccer field and elsewhere (“man, your new skateboard is so Maradona”). Then I saw him score against Italy in the 1986 World Cup, leaping several feet into the air outside the left edge of the six-yard box to tap the ball deftly over the outstretched right leg of the Italian captain, past the outstretched arms of the keeper, and into the bottom right-hand corner of the goal. It was evident that Maradona was not merely skillful, but skill 13 . The next time Maradona scored was June 22, the day Argentina played against England. The two nations had last clashed four years earlier, not on a soccer field but in the Falklands War. By the time Britain had retaken the islands from Argentina, more than 900 men (most of them Argentines) had lost their lives. The victory saw Margaret Thatcher’s popularity soar in Britain; in contrast, the defeat 14 the downfall of the right-wing military junta that had ruled Argentina since 1976. All that was ancient history four years later. Maradona scored both of Argentina’s goals in a 2-1 victory over England. The second of them, 11 dazzling seconds of superhuman skill, was voted Goal of the Century in 2002. When Maradona executed an exquisite arabesque, stretching his right leg elegantly behind him, I would not have been surprised if he 15 into the air and started flying. He appeared to be moving through a different 16 from the England players, who came to tackle him only once he was already past them. It’s amazing!"
   },
   {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 17 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "unites",
+    "collaborates",
+    "counteracts",
+    "circumscribes"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/105120_401_0202_17.webp",
-   "exp": "✅ (B) collaborates 意為「配合、合作」，旅店老闆不拆穿現實、不傷唐吉軻德的心，而是配合他演出，下文也說老闆演得很好。\n❌ (A) unites 是「聯合、結合」，多指團結成一體，不表「配合演戲」。\n❌ (C) counteracts 是「抵制、抵消」，與不戳破他的善意相反。\n❌ (D) circumscribes 是「限制、劃界」，語意不通。\n📚 出處：英文克漏字—動詞辨析（collaborate with 與…合作）"
+   "exp": "✅ (B) collaborates 意為「配合、合作」，旅店老闆不拆穿現實、不傷唐吉軻德的心，而是配合他演出，下文也說老闆演得很好。\n❌ (A) unites 是「聯合、結合」，多指團結成一體，不表「配合演戲」。\n❌ (C) counteracts 是「抵制、抵消」，與不戳破他的善意相反。\n❌ (D) circumscribes 是「限制、劃界」，語意不通。\n📚 出處：英文克漏字—動詞辨析（collaborate with 與…合作）",
+   "psg": "In his long journey of fantasy, Don Quixote arrives at an inn, which he calls A Spectacular Castle. Entering the castle, he requests that the innkeeper, whom he believes to be a king, declare him a knight. Instead of revealing the reality and hurting Don Quixote’s feelings, the innkeeper 17 with him. In this knight-declaring comedy, the innkeeper plays well. The other guests, however, play a 18 joke on him. To defend his pride as well as his title, Don Quixote challenges them, but ends up being beatened severely."
   },
   {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 18 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "tangible",
+    "malicious",
+    "neutral",
+    "tactile"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/105120_401_0202_18.webp",
-   "exp": "✅ (B) malicious 意為「惡意的」，其他客人以 however 與好心的老闆對比，對唐吉軻德開了惡意玩笑，導致他挑戰他們卻被痛打。\n❌ (A) tangible 是「有形的、可觸摸的」，不能修飾玩笑。\n❌ (C) neutral 是「中立的」，與 however 所帶出的對比不符。\n❌ (D) tactile 是「觸覺的」，與玩笑無關。\n📚 出處：英文克漏字—形容詞辨析（play a malicious joke 開惡意玩笑）"
+   "exp": "✅ (B) malicious 意為「惡意的」，其他客人以 however 與好心的老闆對比，對唐吉軻德開了惡意玩笑，導致他挑戰他們卻被痛打。\n❌ (A) tangible 是「有形的、可觸摸的」，不能修飾玩笑。\n❌ (C) neutral 是「中立的」，與 however 所帶出的對比不符。\n❌ (D) tactile 是「觸覺的」，與玩笑無關。\n📚 出處：英文克漏字—形容詞辨析（play a malicious joke 開惡意玩笑）",
+   "psg": "In his long journey of fantasy, Don Quixote arrives at an inn, which he calls A Spectacular Castle. Entering the castle, he requests that the innkeeper, whom he believes to be a king, declare him a knight. Instead of revealing the reality and hurting Don Quixote’s feelings, the innkeeper 17 with him. In this knight-declaring comedy, the innkeeper plays well. The other guests, however, play a 18 joke on him. To defend his pride as well as his title, Don Quixote challenges them, but ends up being beatened severely."
   },
   {
    "n": 19,
@@ -324,76 +311,71 @@ window.APP_EXAM_PAPERS['jud-105-1-juda003'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "A.The same spirit of protest also touched literature.B.Frost wrote poetry that was based on ordinary speech and was accessible to a large audience.C.His typical characters are joyless men and women who spend their days contemplating their own failure.D.His first volumes, A Boy’s Will (1913) and North of Boston (1914) gained him a popularity that lasted half a century.",
+   "q": "依短文選出第 21 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "The same spirit of protest also touched literature.",
+    "Frost wrote poetry that was based on ordinary speech and was accessible to a large audience.",
+    "His typical characters are joyless men and women who spend their days contemplating their own failure.",
+    "His first volumes, A Boy’s Will (1913) and North of Boston (1914) gained him a popularity that lasted half a century."
    ],
-   "needfig": true,
-   "fig": "img/q/105120_401_0202_21.webp",
-   "a": 0
+   "a": 0,
+   "psg": "In the early years of the 1900’s, many different groups were demanding reform and renewal: black writers, labor organizers, supporters of women’s rights, and muckraking journalists. 21 Modernism, as much of this new work and theory came to be called, was based on the belief that all the existing structures that governed life and art—social, religious, and political—had broken down. Order was replaced by fragments, and the typical modernist work often seems difficult to understand. Despite modernism’s influence, important work was done in the early 1900’s of a more familiar sort. 22 Robinson’s poems are often set in a fictional New England town called “Tillbury.” 23 “Eros Turannos” (1916), one of his finest poems, portrays a woman’s desperate and self-destructive love for a man she knows will betray her. Robert Frost was probably the best-known American poet of the 1900’s. 24 At that time, modernists wrote verse which was difficult and obscure. 25 He was born in California, but he lived most of his long life in New England. His poetry is filled with the landscapes, seasons, and people of that region."
   },
   {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "A.The same spirit of protest also touched literature.B.Frost wrote poetry that was based on ordinary speech and was accessible to a large audience.C.His typical characters are joyless men and women who spend their days contemplating their own failure.D.In particular, Edwin Arlington Robinson and Robert Frost used the scenes and voices of New England to create memorablepoetry.60140‒6034060740‒60940",
+   "q": "依短文選出第 22 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "The same spirit of protest also touched literature.",
+    "Frost wrote poetry that was based on ordinary speech and was accessible to a large audience.",
+    "His typical characters are joyless men and women who spend their days contemplating their own failure.",
+    "In particular, Edwin Arlington Robinson and Robert Frost used the scenes and voices of New England to create memorablepoetry."
    ],
-   "needfig": true,
-   "fig": "img/q/105120_401_0202_22.webp",
-   "a": 3
+   "a": 3,
+   "psg": "In the early years of the 1900’s, many different groups were demanding reform and renewal: black writers, labor organizers, supporters of women’s rights, and muckraking journalists. 21 Modernism, as much of this new work and theory came to be called, was based on the belief that all the existing structures that governed life and art—social, religious, and political—had broken down. Order was replaced by fragments, and the typical modernist work often seems difficult to understand. Despite modernism’s influence, important work was done in the early 1900’s of a more familiar sort. 22 Robinson’s poems are often set in a fictional New England town called “Tillbury.” 23 “Eros Turannos” (1916), one of his finest poems, portrays a woman’s desperate and self-destructive love for a man she knows will betray her. Robert Frost was probably the best-known American poet of the 1900’s. 24 At that time, modernists wrote verse which was difficult and obscure. 25 He was born in California, but he lived most of his long life in New England. His poetry is filled with the landscapes, seasons, and people of that region."
   },
   {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "A.Frost wrote poetry that was based on ordinary speech and was accessible to a large audience.B.His typical characters are joyless men and women who spend their days contemplating their own failure.C.His first volumes, A Boy’s Will (1913) and North of Boston (1914) gained him a popularity that kept through half a century.D.In particular, Edwin Arlington Robinson and Robert Frost used the scenes and voices of New England to create memorablepoetry.",
+   "q": "依短文選出第 23 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Frost wrote poetry that was based on ordinary speech and was accessible to a large audience.",
+    "His typical characters are joyless men and women who spend their days contemplating their own failure.",
+    "His first volumes, A Boy’s Will (1913) and North of Boston (1914) gained him a popularity that kept through half a century.",
+    "In particular, Edwin Arlington Robinson and Robert Frost used the scenes and voices of New England to create memorablepoetry."
    ],
-   "needfig": true,
-   "fig": "img/q/105120_401_0202_23.webp",
-   "a": 1
+   "a": 1,
+   "psg": "In the early years of the 1900’s, many different groups were demanding reform and renewal: black writers, labor organizers, supporters of women’s rights, and muckraking journalists. 21 Modernism, as much of this new work and theory came to be called, was based on the belief that all the existing structures that governed life and art—social, religious, and political—had broken down. Order was replaced by fragments, and the typical modernist work often seems difficult to understand. Despite modernism’s influence, important work was done in the early 1900’s of a more familiar sort. 22 Robinson’s poems are often set in a fictional New England town called “Tillbury.” 23 “Eros Turannos” (1916), one of his finest poems, portrays a woman’s desperate and self-destructive love for a man she knows will betray her. Robert Frost was probably the best-known American poet of the 1900’s. 24 At that time, modernists wrote verse which was difficult and obscure. 25 He was born in California, but he lived most of his long life in New England. His poetry is filled with the landscapes, seasons, and people of that region."
   },
   {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "A.Frost wrote poetry that was based on ordinary speech and was accessible to a large audience.B.His typical characters are joyless men and women who spend their days contemplating their own failure.C.His first volumes, A Boy’s Will (1913) and North of Boston (1914) gained him a popularity that kept through half a century.D.In particular, Edwin Arlington Robinson and Robert Frost used the scenes and voices of New England to create memorablepoetry.",
+   "q": "依短文選出第 24 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Frost wrote poetry that was based on ordinary speech and was accessible to a large audience.",
+    "His typical characters are joyless men and women who spend their days contemplating their own failure.",
+    "His first volumes, A Boy’s Will (1913) and North of Boston (1914) gained him a popularity that kept through half a century.",
+    "In particular, Edwin Arlington Robinson and Robert Frost used the scenes and voices of New England to create memorablepoetry."
    ],
-   "needfig": true,
-   "fig": "img/q/105120_401_0202_24.webp",
-   "a": 2
+   "a": 2,
+   "psg": "In the early years of the 1900’s, many different groups were demanding reform and renewal: black writers, labor organizers, supporters of women’s rights, and muckraking journalists. 21 Modernism, as much of this new work and theory came to be called, was based on the belief that all the existing structures that governed life and art—social, religious, and political—had broken down. Order was replaced by fragments, and the typical modernist work often seems difficult to understand. Despite modernism’s influence, important work was done in the early 1900’s of a more familiar sort. 22 Robinson’s poems are often set in a fictional New England town called “Tillbury.” 23 “Eros Turannos” (1916), one of his finest poems, portrays a woman’s desperate and self-destructive love for a man she knows will betray her. Robert Frost was probably the best-known American poet of the 1900’s. 24 At that time, modernists wrote verse which was difficult and obscure. 25 He was born in California, but he lived most of his long life in New England. His poetry is filled with the landscapes, seasons, and people of that region."
   },
   {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "A.Frost wrote poetry that was based on ordinary speech and was accessible to a large audience.B.His typical characters are joyless men and women who spend their days contemplating their own failure.C.The same spirit of protest also touched literature.D.In particular, Edwin Arlington Robinson and Robert Frost used the scenes and voices of New England to create memorablepoetry.請依下文回答第 26 題至第 30 題：",
+   "q": "依短文選出第 25 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Frost wrote poetry that was based on ordinary speech and was accessible to a large audience.",
+    "His typical characters are joyless men and women who spend their days contemplating their own failure.",
+    "The same spirit of protest also touched literature.",
+    "In particular, Edwin Arlington Robinson and Robert Frost used the scenes and voices of New England to create memorablepoetry."
    ],
-   "needfig": true,
-   "fig": "img/q/105120_401_0202_25.webp",
-   "a": 0
+   "a": 0,
+   "psg": "In the early years of the 1900’s, many different groups were demanding reform and renewal: black writers, labor organizers, supporters of women’s rights, and muckraking journalists. 21 Modernism, as much of this new work and theory came to be called, was based on the belief that all the existing structures that governed life and art—social, religious, and political—had broken down. Order was replaced by fragments, and the typical modernist work often seems difficult to understand. Despite modernism’s influence, important work was done in the early 1900’s of a more familiar sort. 22 Robinson’s poems are often set in a fictional New England town called “Tillbury.” 23 “Eros Turannos” (1916), one of his finest poems, portrays a woman’s desperate and self-destructive love for a man she knows will betray her. Robert Frost was probably the best-known American poet of the 1900’s. 24 At that time, modernists wrote verse which was difficult and obscure. 25 He was born in California, but he lived most of his long life in New England. His poetry is filled with the landscapes, seasons, and people of that region."
   },
   {
    "n": 26,

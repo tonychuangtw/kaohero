@@ -514,7 +514,7 @@ window.APP_EXAM_PAPERS['gao-104-1-g002'] = {
     "determination",
     "alleviation",
     "alienation",
-    "feasibility請依下文回答第 37 題至第 40 題An airplane maker, an airline and a biofuel company are working together to make fuel ＿＿＿ 37 ＿＿＿ tobacco"
+    "feasibility"
    ],
    "a": 3,
    "exp": "✅ (D) feasibility 意為「可行性」，我們對你所提計畫的可行性存疑。\n❌ (A) determination 是決心。\n❌ (B) alleviation 是減輕。\n❌ (C) alienation 是疏離。\n📚 出處：英文字彙（feasibility 的字義）"
@@ -523,129 +523,121 @@ window.APP_EXAM_PAPERS['gao-104-1-g002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "to",
+    "by",
+    "for",
+    "from"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/104080_201_0111_37.webp",
-   "exp": "✅ (D) make A from B 表「以 B 為原料製成 A」，此處指以菸草種子油製造燃料。\n❌ (A) to 無法表示原料來源。\n❌ (B) by 用於表方法或手段，不接原料。\n❌ (C) for 表目的，語意不合。\n📚 出處：介系詞 from 表原料"
+   "exp": "✅ (D) make A from B 表「以 B 為原料製成 A」，此處指以菸草種子油製造燃料。\n❌ (A) to 無法表示原料來源。\n❌ (B) by 用於表方法或手段，不接原料。\n❌ (C) for 表目的，語意不合。\n📚 出處：介系詞 from 表原料",
+   "psg": "An airplane maker, an airline and a biofuel company are working together to make fuel 37 tobacco plant seed oil. The companies are Boeing, South African Airways and SkyNRG. They are using a new tobacco plant 38 “Solaris.” The Dutch biofuel company SkyNRG developed the plant. It contains less of the drug nicotine than traditional tobacco. Julie Felgar works on environmental issues for Boeing. She said the plant also has many more seeds than traditional tobacco plants 39 . She said only the oil from the seeds will 40 to make biofuel now. But researchers are trying to develop ways to use the entire plant to make fuel. Ian Cruickshank is an environmental issues specialist for South African Airways Group. He said the special tobacco permits growth of a marketable biofuel crop without supporting smoking."
   },
   {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "knew as",
+    "knew for",
+    "known as",
+    "known for"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104080_201_0111_38.webp",
-   "exp": "✅ (C) be known as 意為「以……之名為人所知」，此處指這種新菸草名為「Solaris」。\n❌ (A) knew as 為主動過去式，與被動語意不合。\n❌ (B) knew for 同樣為主動式且搭配錯誤。\n❌ (D) be known for 表「以……著稱（因某特質）」，後接原因而非名稱。\n📚 出處：be known as 與 be known for 的區別"
+   "exp": "✅ (C) be known as 意為「以……之名為人所知」，此處指這種新菸草名為「Solaris」。\n❌ (A) knew as 為主動過去式，與被動語意不合。\n❌ (B) knew for 同樣為主動式且搭配錯誤。\n❌ (D) be known for 表「以……著稱（因某特質）」，後接原因而非名稱。\n📚 出處：be known as 與 be known for 的區別",
+   "psg": "An airplane maker, an airline and a biofuel company are working together to make fuel 37 tobacco plant seed oil. The companies are Boeing, South African Airways and SkyNRG. They are using a new tobacco plant 38 “Solaris.” The Dutch biofuel company SkyNRG developed the plant. It contains less of the drug nicotine than traditional tobacco. Julie Felgar works on environmental issues for Boeing. She said the plant also has many more seeds than traditional tobacco plants 39 . She said only the oil from the seeds will 40 to make biofuel now. But researchers are trying to develop ways to use the entire plant to make fuel. Ian Cruickshank is an environmental issues specialist for South African Airways Group. He said the special tobacco permits growth of a marketable biofuel crop without supporting smoking."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "do",
+    "having",
+    "take",
+    "glow"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104080_201_0111_39.webp",
-   "exp": "✅ (A) 比較句中以代動詞 do 代替前面的 has many seeds，避免重複。\n❌ (B) having 為分詞，無法充當比較子句的動詞。\n❌ (C) take 語意不合。\n❌ (D) glow 語意不合。\n📚 出處：代動詞 do 的用法"
+   "exp": "✅ (A) 比較句中以代動詞 do 代替前面的 has many seeds，避免重複。\n❌ (B) having 為分詞，無法充當比較子句的動詞。\n❌ (C) take 語意不合。\n❌ (D) glow 語意不合。\n📚 出處：代動詞 do 的用法",
+   "psg": "An airplane maker, an airline and a biofuel company are working together to make fuel 37 tobacco plant seed oil. The companies are Boeing, South African Airways and SkyNRG. They are using a new tobacco plant 38 “Solaris.” The Dutch biofuel company SkyNRG developed the plant. It contains less of the drug nicotine than traditional tobacco. Julie Felgar works on environmental issues for Boeing. She said the plant also has many more seeds than traditional tobacco plants 39 . She said only the oil from the seeds will 40 to make biofuel now. But researchers are trying to develop ways to use the entire plant to make fuel. Ian Cruickshank is an environmental issues specialist for South African Airways Group. He said the special tobacco permits growth of a marketable biofuel crop without supporting smoking."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "be using",
+    "be used",
+    "use",
+    "have used"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104080_201_0111_40.webp",
-   "exp": "✅ (B) 主詞 the oil 為被使用者，須用被動語態 will be used。\n❌ (A) be using 為主動進行式。\n❌ (C) use 為主動且時態不合。\n❌ (D) have used 為主動完成式。\n📚 出處：被動語態"
+   "exp": "✅ (B) 主詞 the oil 為被使用者，須用被動語態 will be used。\n❌ (A) be using 為主動進行式。\n❌ (C) use 為主動且時態不合。\n❌ (D) have used 為主動完成式。\n📚 出處：被動語態",
+   "psg": "An airplane maker, an airline and a biofuel company are working together to make fuel 37 tobacco plant seed oil. The companies are Boeing, South African Airways and SkyNRG. They are using a new tobacco plant 38 “Solaris.” The Dutch biofuel company SkyNRG developed the plant. It contains less of the drug nicotine than traditional tobacco. Julie Felgar works on environmental issues for Boeing. She said the plant also has many more seeds than traditional tobacco plants 39 . She said only the oil from the seeds will 40 to make biofuel now. But researchers are trying to develop ways to use the entire plant to make fuel. Ian Cruickshank is an environmental issues specialist for South African Airways Group. He said the special tobacco permits growth of a marketable biofuel crop without supporting smoking."
   },
   {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "what",
+    "which",
+    "whose",
+    "that"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104080_201_0111_41.webp",
-   "exp": "✅ (C) 空格後為名詞 work，須用所有格關係代名詞 whose，表「她的工作」。\n❌ (A) what 不可作關係代名詞修飾先行詞。\n❌ (B) which 的先行詞為事物且不作所有格。\n❌ (D) that 不可作所有格關係代名詞。\n📚 出處：所有格關係代名詞 whose"
+   "exp": "✅ (C) 空格後為名詞 work，須用所有格關係代名詞 whose，表「她的工作」。\n❌ (A) what 不可作關係代名詞修飾先行詞。\n❌ (B) which 的先行詞為事物且不作所有格。\n❌ (D) that 不可作所有格關係代名詞。\n📚 出處：所有格關係代名詞 whose",
+   "psg": "Many are the journalists who dream about reporting on the world’s deadliest scenes of strife. Few are the ones who actually do it. Even fewer are those who do it well. Camille Lepage, a young photographer from France who was educated in the U.K. but 41 work took her far from Europe, was among the latter. Last fall, Lepage ventured into the Central Africa Republic, where a coup staged by mainly Muslim rebels had crumpled the state and prompted largely Christian militias to retaliate with fury. She spent her time 42 the fighters and also those most affected by the turmoil, while learning all she could about its roots. William Daniels, a photographer who worked with her here, 43 that locals respected her commitment and professionalism. “She was very active, very patient, very passionate about this work,” he says. “Very brave.” On May 13 the office of French President Francois Hollande issued a statement 44 Lepage’s death, at the age of 26, which it described as murder. French peacekeeping troops had discovered her body after they stopped a car driven by antibalaka militiamen. On a recent trip to New York City, Lepage admitted to fears about the conflict she was covering but said that she did not seek out scenes of violence on purpose. 45 , she wanted, in a way typical of her, to find the humanity in that bleak situation. The pictures she made in her brief life will define how she will be remembered, but the pictures she was going to take will help form her legacy."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "photograph",
+    "photographed",
+    "to photograph",
+    "photographing"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/104080_201_0111_42.webp",
-   "exp": "✅ (D) spend time (in) V-ing 為固定用法，故用 photographing。\n❌ (A) photograph 為原形動詞，不合句型。\n❌ (B) photographed 為過去式或過去分詞。\n❌ (C) to photograph 不與 spend time 搭配。\n📚 出處：spend time V-ing"
+   "exp": "✅ (D) spend time (in) V-ing 為固定用法，故用 photographing。\n❌ (A) photograph 為原形動詞，不合句型。\n❌ (B) photographed 為過去式或過去分詞。\n❌ (C) to photograph 不與 spend time 搭配。\n📚 出處：spend time V-ing",
+   "psg": "Many are the journalists who dream about reporting on the world’s deadliest scenes of strife. Few are the ones who actually do it. Even fewer are those who do it well. Camille Lepage, a young photographer from France who was educated in the U.K. but 41 work took her far from Europe, was among the latter. Last fall, Lepage ventured into the Central Africa Republic, where a coup staged by mainly Muslim rebels had crumpled the state and prompted largely Christian militias to retaliate with fury. She spent her time 42 the fighters and also those most affected by the turmoil, while learning all she could about its roots. William Daniels, a photographer who worked with her here, 43 that locals respected her commitment and professionalism. “She was very active, very patient, very passionate about this work,” he says. “Very brave.” On May 13 the office of French President Francois Hollande issued a statement 44 Lepage’s death, at the age of 26, which it described as murder. French peacekeeping troops had discovered her body after they stopped a car driven by antibalaka militiamen. On a recent trip to New York City, Lepage admitted to fears about the conflict she was covering but said that she did not seek out scenes of violence on purpose. 45 , she wanted, in a way typical of her, to find the humanity in that bleak situation. The pictures she made in her brief life will define how she will be remembered, but the pictures she was going to take will help form her legacy."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "postpones",
+    "refutes",
+    "specializes",
+    "recalls"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/104080_201_0111_43.webp",
-   "exp": "✅ (D) 同事「回憶說」當地人敬重她的投入與專業，recall that 語意最合。\n❌ (A) postpone 指延後，不接 that 子句。\n❌ (B) refute 指駁斥，與下文的讚美相矛盾。\n❌ (C) specialize 指專精，需接 in。\n📚 出處：動詞語意與句型搭配"
+   "exp": "✅ (D) 同事「回憶說」當地人敬重她的投入與專業，recall that 語意最合。\n❌ (A) postpone 指延後，不接 that 子句。\n❌ (B) refute 指駁斥，與下文的讚美相矛盾。\n❌ (C) specialize 指專精，需接 in。\n📚 出處：動詞語意與句型搭配",
+   "psg": "Many are the journalists who dream about reporting on the world’s deadliest scenes of strife. Few are the ones who actually do it. Even fewer are those who do it well. Camille Lepage, a young photographer from France who was educated in the U.K. but 41 work took her far from Europe, was among the latter. Last fall, Lepage ventured into the Central Africa Republic, where a coup staged by mainly Muslim rebels had crumpled the state and prompted largely Christian militias to retaliate with fury. She spent her time 42 the fighters and also those most affected by the turmoil, while learning all she could about its roots. William Daniels, a photographer who worked with her here, 43 that locals respected her commitment and professionalism. “She was very active, very patient, very passionate about this work,” he says. “Very brave.” On May 13 the office of French President Francois Hollande issued a statement 44 Lepage’s death, at the age of 26, which it described as murder. French peacekeeping troops had discovered her body after they stopped a car driven by antibalaka militiamen. On a recent trip to New York City, Lepage admitted to fears about the conflict she was covering but said that she did not seek out scenes of violence on purpose. 45 , she wanted, in a way typical of her, to find the humanity in that bleak situation. The pictures she made in her brief life will define how she will be remembered, but the pictures she was going to take will help form her legacy."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "approving",
+    "confirming",
+    "recovering",
+    "supporting"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/104080_201_0111_44.webp",
-   "exp": "✅ (B) 法國總統府發表聲明「證實」她的死訊，用現在分詞 confirming 修飾 statement。\n❌ (A) approving 指批准，語意不合。\n❌ (C) recovering 指復原、尋回，語意不合。\n❌ (D) supporting 指支持，語意不合。\n📚 出處：分詞片語作後位修飾"
+   "exp": "✅ (B) 法國總統府發表聲明「證實」她的死訊，用現在分詞 confirming 修飾 statement。\n❌ (A) approving 指批准，語意不合。\n❌ (C) recovering 指復原、尋回，語意不合。\n❌ (D) supporting 指支持，語意不合。\n📚 出處：分詞片語作後位修飾",
+   "psg": "Many are the journalists who dream about reporting on the world’s deadliest scenes of strife. Few are the ones who actually do it. Even fewer are those who do it well. Camille Lepage, a young photographer from France who was educated in the U.K. but 41 work took her far from Europe, was among the latter. Last fall, Lepage ventured into the Central Africa Republic, where a coup staged by mainly Muslim rebels had crumpled the state and prompted largely Christian militias to retaliate with fury. She spent her time 42 the fighters and also those most affected by the turmoil, while learning all she could about its roots. William Daniels, a photographer who worked with her here, 43 that locals respected her commitment and professionalism. “She was very active, very patient, very passionate about this work,” he says. “Very brave.” On May 13 the office of French President Francois Hollande issued a statement 44 Lepage’s death, at the age of 26, which it described as murder. French peacekeeping troops had discovered her body after they stopped a car driven by antibalaka militiamen. On a recent trip to New York City, Lepage admitted to fears about the conflict she was covering but said that she did not seek out scenes of violence on purpose. 45 , she wanted, in a way typical of her, to find the humanity in that bleak situation. The pictures she made in her brief life will define how she will be remembered, but the pictures she was going to take will help form her legacy."
   },
   {
    "n": 45,
@@ -661,7 +653,8 @@ window.APP_EXAM_PAPERS['gao-104-1-g002'] = {
    "a": 0,
    "needfig": true,
    "fig": "img/q/104080_201_0111_45.webp",
-   "exp": "✅ (A) 前句說她並非刻意尋找暴力場面，後句轉為「反而」想在困境中尋找人性，用 Instead。\n❌ (B) As 為連接詞或介系詞，不可單獨作轉承語。\n❌ (C) Otherwise 表「否則」，語意不合。\n❌ (D) Accordingly 表「因此」，語意不合。\n📚 出處：轉承語 Instead 的用法"
+   "exp": "✅ (A) 前句說她並非刻意尋找暴力場面，後句轉為「反而」想在困境中尋找人性，用 Instead。\n❌ (B) As 為連接詞或介系詞，不可單獨作轉承語。\n❌ (C) Otherwise 表「否則」，語意不合。\n❌ (D) Accordingly 表「因此」，語意不合。\n📚 出處：轉承語 Instead 的用法",
+   "psg": "Many are the journalists who dream about reporting on the world’s deadliest scenes of strife. Few are the ones who actually do it. Even fewer are those who do it well. Camille Lepage, a young photographer from France who was educated in the U.K. but 41 work took her far from Europe, was among the latter. Last fall, Lepage ventured into the Central Africa Republic, where a coup staged by mainly Muslim rebels had crumpled the state and prompted largely Christian militias to retaliate with fury. She spent her time 42 the fighters and also those most affected by the turmoil, while learning all she could about its roots. William Daniels, a photographer who worked with her here, 43 that locals respected her commitment and professionalism. “She was very active, very patient, very passionate about this work,” he says. “Very brave.” On May 13 the office of French President Francois Hollande issued a statement 44 Lepage’s death, at the age of 26, which it described as murder. French peacekeeping troops had discovered her body after they stopped a car driven by antibalaka militiamen. On a recent trip to New York City, Lepage admitted to fears about the conflict she was covering but said that she did not seek out scenes of violence on purpose. 45 , she wanted, in a way typical of her, to find the humanity in that bleak situation. The pictures she made in her brief life will define how she will be remembered, but the pictures she was going to take will help form her legacy."
   },
   {
    "n": 46,

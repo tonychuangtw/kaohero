@@ -738,7 +738,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b014'] = {
     "Sofa",
     "Drape",
     "Carpet",
-    "BillboardIn an earlier report published in Fire Findings we discussed results from testing performed on certain"
+    "Billboard"
    ],
    "a": 0,
    "exp": "✅ (A) 依消防法第11條第1項規定，地面樓層達十一層以上建築物應使用附防焰標籤之物品為地毯、窗簾、布幕、展示用廣告板等，沙發（Sofa）並非該條法定強制應具防焰標籤之品項，得免附標籤使用。\n❌ (B) 窗簾（Drape）為消防法第11條第1項明文列舉之法定防焰物品，依法必須附有防焰標籤。\n❌ (C) 地毯（Carpet）為消防法第11條第1項明文列舉之法定防焰物品，依法必須附有防焰標籤。\n❌ (D) 展示用廣告板（Billboard）為消防法第11條第1項明文列舉之法定防焰物品，依法必須附有防焰標籤。\n📚 出處：消防法第11條第1項。"
@@ -747,129 +747,121 @@ window.APP_EXAM_PAPERS['pol-103-1-b014'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 53 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "installed",
+    "introduced",
+    "inscribed",
+    "instilled"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/103070_506_0209_53.webp",
-   "exp": "✅ (A) installed 意為「安裝、鋪設」，此處作過去分詞片語「installed on attic floors...」修飾前述隔熱建材，表示安裝鋪設在閣樓地板上，符合工程施作語意。\n❌ (B) introduced 意為「引進、介紹」，不能用來描述將建材實體鋪設安裝於地板之動作。\n❌ (C) inscribed 意為「題寫、銘刻」，與隔熱材料之安裝工程無關。\n❌ (D) instilled 意為「灌輸、漸漸灌入」，通常用於觀念或液體，無法與建材鋪設搭配。\n📚 出處：英文過去分詞修飾用法；建築防火與隔熱材料規範。"
+   "exp": "✅ (A) installed 意為「安裝、鋪設」，此處作過去分詞片語「installed on attic floors...」修飾前述隔熱建材，表示安裝鋪設在閣樓地板上，符合工程施作語意。\n❌ (B) introduced 意為「引進、介紹」，不能用來描述將建材實體鋪設安裝於地板之動作。\n❌ (C) inscribed 意為「題寫、銘刻」，與隔熱材料之安裝工程無關。\n❌ (D) instilled 意為「灌輸、漸漸灌入」，通常用於觀念或液體，無法與建材鋪設搭配。\n📚 出處：英文過去分詞修飾用法；建築防火與隔熱材料規範。",
+   "psg": "In an earlier report published in Fire Findings we discussed results from testing performed on certain reflective radiant barrier laminated sheet material, which is purchased in rolls. This is the material commonly 53 on attic floors (above the insulation) to provide an effective thermally reflective barrier above the ceiling of a building. That testing demonstrated 54 that, if electrically energized by incidental contact with a powered conductor in a standard branch circuit, this material would arc and 55 rather violently and would frequently catch fire and sustain flame. Clearly, this could 56 other nearby more flammable materials, and thus initiate a major structure fire."
   },
   {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 54 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "conceitedly",
+    "conclusively",
+    "conceivably",
+    "conceptually"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/103070_506_0209_54.webp",
-   "exp": "✅ (B) conclusively 意為「確鑿地、結論性地」，副詞修飾動詞「demonstrated」，表示實驗結果無可置疑地證明了該材料具有引發電弧之安全疑慮。\n❌ (A) conceitedly 意為「自負地、驕傲地」，用以形容個人性格態度，無法用於修飾科學實驗驗證。\n❌ (C) conceivably 意為「可想像地、大概」，無法彰顯實驗所獲致之明確確鑿證明。\n❌ (D) conceptually 意為「概念上地」，與實際物理實驗測試所得之具體實質結果不符。\n📚 出處：專業英文副詞修飾動詞語意；火災調查實驗技術報告用語。"
+   "exp": "✅ (B) conclusively 意為「確鑿地、結論性地」，副詞修飾動詞「demonstrated」，表示實驗結果無可置疑地證明了該材料具有引發電弧之安全疑慮。\n❌ (A) conceitedly 意為「自負地、驕傲地」，用以形容個人性格態度，無法用於修飾科學實驗驗證。\n❌ (C) conceivably 意為「可想像地、大概」，無法彰顯實驗所獲致之明確確鑿證明。\n❌ (D) conceptually 意為「概念上地」，與實際物理實驗測試所得之具體實質結果不符。\n📚 出處：專業英文副詞修飾動詞語意；火災調查實驗技術報告用語。",
+   "psg": "In an earlier report published in Fire Findings we discussed results from testing performed on certain reflective radiant barrier laminated sheet material, which is purchased in rolls. This is the material commonly 53 on attic floors (above the insulation) to provide an effective thermally reflective barrier above the ceiling of a building. That testing demonstrated 54 that, if electrically energized by incidental contact with a powered conductor in a standard branch circuit, this material would arc and 55 rather violently and would frequently catch fire and sustain flame. Clearly, this could 56 other nearby more flammable materials, and thus initiate a major structure fire."
   },
   {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 55 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "spew",
+    "split",
+    "sprint",
+    "spark"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/103070_506_0209_55.webp",
-   "exp": "✅ (D) spark 意為「迸發火花、產生火星」，與「arc」（產生電弧）構成電氣短路常見之現象搭配（arc and spark），符合通電劇烈爆出火花之描述。\n❌ (A) spew 意為「噴出、湧出」，多指液體或氣體大量湧出，與電弧短路現象不符。\n❌ (B) split 意為「劈開、分裂」，非電器接觸短路時之放電物理表徵。\n❌ (C) sprint 意為「衝刺、全速快跑」，用於生物快速奔跑，無法用於物理火花。\n📚 出處：電氣火災學（Electrical Fire Causes）電弧與火花放電現象。"
+   "exp": "✅ (D) spark 意為「迸發火花、產生火星」，與「arc」（產生電弧）構成電氣短路常見之現象搭配（arc and spark），符合通電劇烈爆出火花之描述。\n❌ (A) spew 意為「噴出、湧出」，多指液體或氣體大量湧出，與電弧短路現象不符。\n❌ (B) split 意為「劈開、分裂」，非電器接觸短路時之放電物理表徵。\n❌ (C) sprint 意為「衝刺、全速快跑」，用於生物快速奔跑，無法用於物理火花。\n📚 出處：電氣火災學（Electrical Fire Causes）電弧與火花放電現象。",
+   "psg": "In an earlier report published in Fire Findings we discussed results from testing performed on certain reflective radiant barrier laminated sheet material, which is purchased in rolls. This is the material commonly 53 on attic floors (above the insulation) to provide an effective thermally reflective barrier above the ceiling of a building. That testing demonstrated 54 that, if electrically energized by incidental contact with a powered conductor in a standard branch circuit, this material would arc and 55 rather violently and would frequently catch fire and sustain flame. Clearly, this could 56 other nearby more flammable materials, and thus initiate a major structure fire."
   },
   {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 56 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "incur",
+    "inflate",
+    "ignite",
+    "ignore"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/103070_506_0209_56.webp",
-   "exp": "✅ (C) ignite 意為「點燃、引燃」，指電弧火花能點燃附近其他更易燃的材料（ignite other nearby more flammable materials），進而引發建築大火。\n❌ (A) incur 意為「招致、引起（損失或費用）」，受詞不能接易燃物以表示起火。\n❌ (B) inflate 意為「膨脹、充氣」，與引發火災燃燒之語意無關。\n❌ (D) ignore 意為「忽視、忽略」，與火花延燒引發火災之因果關係完全相悖。\n📚 出處：火災學燃燒與引燃（Ignition）名詞動詞搭配。"
+   "exp": "✅ (C) ignite 意為「點燃、引燃」，指電弧火花能點燃附近其他更易燃的材料（ignite other nearby more flammable materials），進而引發建築大火。\n❌ (A) incur 意為「招致、引起（損失或費用）」，受詞不能接易燃物以表示起火。\n❌ (B) inflate 意為「膨脹、充氣」，與引發火災燃燒之語意無關。\n❌ (D) ignore 意為「忽視、忽略」，與火花延燒引發火災之因果關係完全相悖。\n📚 出處：火災學燃燒與引燃（Ignition）名詞動詞搭配。",
+   "psg": "In an earlier report published in Fire Findings we discussed results from testing performed on certain reflective radiant barrier laminated sheet material, which is purchased in rolls. This is the material commonly 53 on attic floors (above the insulation) to provide an effective thermally reflective barrier above the ceiling of a building. That testing demonstrated 54 that, if electrically energized by incidental contact with a powered conductor in a standard branch circuit, this material would arc and 55 rather violently and would frequently catch fire and sustain flame. Clearly, this could 56 other nearby more flammable materials, and thus initiate a major structure fire."
   },
   {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 57 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "maneuvered",
+    "mandated",
+    "massaged",
+    "manufactured"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/103070_506_0209_57.webp",
-   "exp": "✅ (A) maneuvered 意為「操縱、調動」，指消防載具透過遠端遙控（remote control）被靈活操縱行駛進入火場實際著火點，符合救災機器人運作語意。\n❌ (B) mandated 意為「命令、委任」，不能用於機械車輛之實體行駛操控。\n❌ (C) massaged 意為「按摩」，置於自動化滅火載具之行駛控制顯屬荒謬。\n❌ (D) manufactured 意為「製造」，載具係在火場中行駛移動，並非在火場製造。\n📚 出處：消防機械與無人遙控消防車（Robotic Firefighting Apparatus）操作用語。"
+   "exp": "✅ (A) maneuvered 意為「操縱、調動」，指消防載具透過遠端遙控（remote control）被靈活操縱行駛進入火場實際著火點，符合救災機器人運作語意。\n❌ (B) mandated 意為「命令、委任」，不能用於機械車輛之實體行駛操控。\n❌ (C) massaged 意為「按摩」，置於自動化滅火載具之行駛控制顯屬荒謬。\n❌ (D) manufactured 意為「製造」，載具係在火場中行駛移動，並非在火場製造。\n📚 出處：消防機械與無人遙控消防車（Robotic Firefighting Apparatus）操作用語。",
+   "psg": "The remote firefighting apparatus of this invention provides a firefighting vehicle which can be transported to the general location of a fire, connected to a water supply hose, and 57 by remote or self-contained control to the actual fire, and there to dispense water from the supply hose through a 58 and onto the fire. The apparatus is preferably driven by a pair of independent, continuous tracks, thereby enabling superior turning and climbing ability. The apparatus may include a video monitor to 59 real-time images to the operator. The nozzle and monitor are preferably mounted in a vertically rotatable turret portion on top of the vehicle, enabling water 60 from 0° (ground level) to approximately 120° (past vertical) or more, including a 90° (vertical) \"self-protection\" position which saturates the apparatus itself with water."
   },
   {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 58 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "norm",
+    "nozzle",
+    "nomad",
+    "nominee"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/103070_506_0209_58.webp",
-   "exp": "✅ (B) nozzle 意為「噴嘴、水線瞄子」，消防載具自送水水帶取水後經由瞄子（nozzle）將水噴注於火點上，且後文亦再次提及「nozzle and monitor」。\n❌ (A) norm 意為「基準、常態規範」，不能作為管線末端出水之物理配件。\n❌ (C) nomad 意為「游牧民、流浪者」，與消防噴水滅火設備毫無關聯。\n❌ (D) nominee 意為「被提名人」，文意不合。\n📚 出處：消防裝備器材常用英文（Firefighting Nozzle 消防瞄子）。"
+   "exp": "✅ (B) nozzle 意為「噴嘴、水線瞄子」，消防載具自送水水帶取水後經由瞄子（nozzle）將水噴注於火點上，且後文亦再次提及「nozzle and monitor」。\n❌ (A) norm 意為「基準、常態規範」，不能作為管線末端出水之物理配件。\n❌ (C) nomad 意為「游牧民、流浪者」，與消防噴水滅火設備毫無關聯。\n❌ (D) nominee 意為「被提名人」，文意不合。\n📚 出處：消防裝備器材常用英文（Firefighting Nozzle 消防瞄子）。",
+   "psg": "The remote firefighting apparatus of this invention provides a firefighting vehicle which can be transported to the general location of a fire, connected to a water supply hose, and 57 by remote or self-contained control to the actual fire, and there to dispense water from the supply hose through a 58 and onto the fire. The apparatus is preferably driven by a pair of independent, continuous tracks, thereby enabling superior turning and climbing ability. The apparatus may include a video monitor to 59 real-time images to the operator. The nozzle and monitor are preferably mounted in a vertically rotatable turret portion on top of the vehicle, enabling water 60 from 0° (ground level) to approximately 120° (past vertical) or more, including a 90° (vertical) \"self-protection\" position which saturates the apparatus itself with water."
   },
   {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 59 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "transmit",
+    "transit",
+    "transact",
+    "transect"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/103070_506_0209_59.webp",
-   "exp": "✅ (A) transmit 意為「傳送、傳輸」，「transmit real-time images」指機器人上方之視訊攝影機將火場即時影像傳輸給後方操作員。\n❌ (B) transit 意為「通行、過境、運輸」，指實體人或貨物之移動，無法指影像信號之傳輸。\n❌ (C) transact 意為「辦理、執行（交易）」，用於商業事務，無法搭配視訊影像。\n❌ (D) transect 意為「橫切、橫斷」，為生物或幾何採樣術語，不符文意。\n📚 出處：遠距影像傳輸技術用語（transmit real-time images）。"
+   "exp": "✅ (A) transmit 意為「傳送、傳輸」，「transmit real-time images」指機器人上方之視訊攝影機將火場即時影像傳輸給後方操作員。\n❌ (B) transit 意為「通行、過境、運輸」，指實體人或貨物之移動，無法指影像信號之傳輸。\n❌ (C) transact 意為「辦理、執行（交易）」，用於商業事務，無法搭配視訊影像。\n❌ (D) transect 意為「橫切、橫斷」，為生物或幾何採樣術語，不符文意。\n📚 出處：遠距影像傳輸技術用語（transmit real-time images）。",
+   "psg": "The remote firefighting apparatus of this invention provides a firefighting vehicle which can be transported to the general location of a fire, connected to a water supply hose, and 57 by remote or self-contained control to the actual fire, and there to dispense water from the supply hose through a 58 and onto the fire. The apparatus is preferably driven by a pair of independent, continuous tracks, thereby enabling superior turning and climbing ability. The apparatus may include a video monitor to 59 real-time images to the operator. The nozzle and monitor are preferably mounted in a vertically rotatable turret portion on top of the vehicle, enabling water 60 from 0° (ground level) to approximately 120° (past vertical) or more, including a 90° (vertical) \"self-protection\" position which saturates the apparatus itself with water."
   },
   {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 60 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "consumption",
+    "shortage",
+    "management",
+    "discharge"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/103070_506_0209_60.webp",
-   "exp": "✅ (D) discharge 意為「釋放、排出、噴射」，「water discharge」在消防領域專指由水帶瞄子將水噴出，此處指噴嘴可於0度至120度仰角範圍內射水滅火。\n❌ (A) consumption 意為「消耗、用量」，無法用角度範圍（0° to 120°）描述消耗量。\n❌ (B) shortage 意為「短缺、不足」，置入句中文意矛盾不通。\n❌ (C) management 意為「管理、處置」，無法搭配水流在特定旋轉角度下之射水動作。\n📚 出處：消防泵浦與瞄子射水性能術語（water discharge 射水/出水）。"
+   "exp": "✅ (D) discharge 意為「釋放、排出、噴射」，「water discharge」在消防領域專指由水帶瞄子將水噴出，此處指噴嘴可於0度至120度仰角範圍內射水滅火。\n❌ (A) consumption 意為「消耗、用量」，無法用角度範圍（0° to 120°）描述消耗量。\n❌ (B) shortage 意為「短缺、不足」，置入句中文意矛盾不通。\n❌ (C) management 意為「管理、處置」，無法搭配水流在特定旋轉角度下之射水動作。\n📚 出處：消防泵浦與瞄子射水性能術語（water discharge 射水/出水）。",
+   "psg": "The remote firefighting apparatus of this invention provides a firefighting vehicle which can be transported to the general location of a fire, connected to a water supply hose, and 57 by remote or self-contained control to the actual fire, and there to dispense water from the supply hose through a 58 and onto the fire. The apparatus is preferably driven by a pair of independent, continuous tracks, thereby enabling superior turning and climbing ability. The apparatus may include a video monitor to 59 real-time images to the operator. The nozzle and monitor are preferably mounted in a vertically rotatable turret portion on top of the vehicle, enabling water 60 from 0° (ground level) to approximately 120° (past vertical) or more, including a 90° (vertical) \"self-protection\" position which saturates the apparatus itself with water."
   }
  ]
 };

@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['loc-108-1-b002'] = {
     "abstain from",
     "intercede with",
     "participate in",
-    "succumb to請依下文回答第 41 題至第 45 題Cheerleading is an organized sports activity combining dance, gymnastics, and stunt elements to cheer on teams."
+    "succumb to"
    ],
    "a": 2,
    "exp": "✅ (C) participate in 意為「參與」，鼓勵大學生在課餘參與社團活動以培養技能與責任感。\n❌ (A) abstain from 是戒除、避免。\n❌ (B) intercede with 是向……說情。\n❌ (D) succumb to 是屈服於。\n📚 出處：英文片語（participate in）"
@@ -579,81 +579,76 @@ window.APP_EXAM_PAPERS['loc-108-1-b002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "which",
+    "where",
+    "when",
+    "how"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/108190_401_0206_41.webp",
-   "exp": "✅ (B) 先行詞為地點 the United States，且關係子句結構完整，須用關係副詞 where。\n❌ (A) which 作關係代名詞時，子句中會缺少主詞或受詞，此處並不缺。\n❌ (C) when 的先行詞須為時間。\n❌ (D) how 不可用於有先行詞的關係子句。\n📚 出處：關係副詞 where"
+   "exp": "✅ (B) 先行詞為地點 the United States，且關係子句結構完整，須用關係副詞 where。\n❌ (A) which 作關係代名詞時，子句中會缺少主詞或受詞，此處並不缺。\n❌ (C) when 的先行詞須為時間。\n❌ (D) how 不可用於有先行詞的關係子句。\n📚 出處：關係副詞 where",
+   "psg": "Cheerleading is an organized sports activity combining dance, gymnastics, and stunt elements to cheer on teams. It originated in Britain in the 1860s when students began to cheer in unison for their favorite athletes at sports events. A decade later cheerleading crossed overseas to the United States, 41 it remains the most common. 42 women currently dominate the field, cheerleading was begun by men. In the 1920s women became involved in cheerleading, but it was not until 1940s that they joined in large numbers, since so many college-aged men went off to fight in World War II. In 1948, Lawrence Herkimer, the father of modern cheerleading, founded the National Cheerleaders Association and held the first cheerleading camp. He established the first cheer uniform company and invented the iconic cheer accessory, pom poms. 43 Herkimer, cheerleading would not be the sport that we know and love today. The history of competitive cheerleading dates back to the late 1960s, when the International Cheerleading Foundation began 44 the top ten college cheerleading squads as well as handing out Cheerleader All America awards. As the popularity of cheerleading grew, so 45 the stunts, tumbling and skill level of the cheerleaders participating. Today competitive cheerleading is one of the most popular sports in the United States and it has become a multi-million-dollar industry that shows no signs of slowing down."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Once",
+    "Because",
+    "Unless",
+    "Although"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/108190_401_0206_42.webp",
-   "exp": "✅ (D) 「雖然現今由女性主導，啦啦隊最初卻是男性發起的」，前後語意相反，用 Although。\n❌ (A) Once 表「一旦」或「曾經」，無法表達轉折。\n❌ (B) Because 表原因，與前後對比不合。\n❌ (C) Unless 表「除非」，語意不合。\n📚 出處：讓步連接詞 Although"
+   "exp": "✅ (D) 「雖然現今由女性主導，啦啦隊最初卻是男性發起的」，前後語意相反，用 Although。\n❌ (A) Once 表「一旦」或「曾經」，無法表達轉折。\n❌ (B) Because 表原因，與前後對比不合。\n❌ (C) Unless 表「除非」，語意不合。\n📚 出處：讓步連接詞 Although",
+   "psg": "Cheerleading is an organized sports activity combining dance, gymnastics, and stunt elements to cheer on teams. It originated in Britain in the 1860s when students began to cheer in unison for their favorite athletes at sports events. A decade later cheerleading crossed overseas to the United States, 41 it remains the most common. 42 women currently dominate the field, cheerleading was begun by men. In the 1920s women became involved in cheerleading, but it was not until 1940s that they joined in large numbers, since so many college-aged men went off to fight in World War II. In 1948, Lawrence Herkimer, the father of modern cheerleading, founded the National Cheerleaders Association and held the first cheerleading camp. He established the first cheer uniform company and invented the iconic cheer accessory, pom poms. 43 Herkimer, cheerleading would not be the sport that we know and love today. The history of competitive cheerleading dates back to the late 1960s, when the International Cheerleading Foundation began 44 the top ten college cheerleading squads as well as handing out Cheerleader All America awards. As the popularity of cheerleading grew, so 45 the stunts, tumbling and skill level of the cheerleaders participating. Today competitive cheerleading is one of the most popular sports in the United States and it has become a multi-million-dollar industry that shows no signs of slowing down."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Because of",
+    "Apart from",
+    "Like",
+    "Without"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/108190_401_0206_43.webp",
-   "exp": "✅ (D) 「若沒有 Herkimer，啦啦隊就不會是今日的樣貌」，與 would not be 的假設語氣相合，用 Without。\n❌ (A) Because of 表原因，與假設語氣不合。\n❌ (B) Apart from 表「除……之外」，語意不合。\n❌ (C) Like 表「像」，語意不合。\n📚 出處：Without 引導的隱含假設語氣"
+   "exp": "✅ (D) 「若沒有 Herkimer，啦啦隊就不會是今日的樣貌」，與 would not be 的假設語氣相合，用 Without。\n❌ (A) Because of 表原因，與假設語氣不合。\n❌ (B) Apart from 表「除……之外」，語意不合。\n❌ (C) Like 表「像」，語意不合。\n📚 出處：Without 引導的隱含假設語氣",
+   "psg": "Cheerleading is an organized sports activity combining dance, gymnastics, and stunt elements to cheer on teams. It originated in Britain in the 1860s when students began to cheer in unison for their favorite athletes at sports events. A decade later cheerleading crossed overseas to the United States, 41 it remains the most common. 42 women currently dominate the field, cheerleading was begun by men. In the 1920s women became involved in cheerleading, but it was not until 1940s that they joined in large numbers, since so many college-aged men went off to fight in World War II. In 1948, Lawrence Herkimer, the father of modern cheerleading, founded the National Cheerleaders Association and held the first cheerleading camp. He established the first cheer uniform company and invented the iconic cheer accessory, pom poms. 43 Herkimer, cheerleading would not be the sport that we know and love today. The history of competitive cheerleading dates back to the late 1960s, when the International Cheerleading Foundation began 44 the top ten college cheerleading squads as well as handing out Cheerleader All America awards. As the popularity of cheerleading grew, so 45 the stunts, tumbling and skill level of the cheerleaders participating. Today competitive cheerleading is one of the most popular sports in the United States and it has become a multi-million-dollar industry that shows no signs of slowing down."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "charging",
+    "adapting",
+    "figuring",
+    "ranking"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/108190_401_0206_44.webp",
-   "exp": "✅ (D) begin 後接動名詞，且與 as well as handing out 形成對稱，指開始「排名」前十大大學啦啦隊。\n❌ (A) charging 指收費或指控，語意不合。\n❌ (B) adapting 指改編、適應，語意不合。\n❌ (C) figuring 指估算，與受詞搭配不通。\n📚 出處：動名詞的對稱結構"
+   "exp": "✅ (D) begin 後接動名詞，且與 as well as handing out 形成對稱，指開始「排名」前十大大學啦啦隊。\n❌ (A) charging 指收費或指控，語意不合。\n❌ (B) adapting 指改編、適應，語意不合。\n❌ (C) figuring 指估算，與受詞搭配不通。\n📚 出處：動名詞的對稱結構",
+   "psg": "Cheerleading is an organized sports activity combining dance, gymnastics, and stunt elements to cheer on teams. It originated in Britain in the 1860s when students began to cheer in unison for their favorite athletes at sports events. A decade later cheerleading crossed overseas to the United States, 41 it remains the most common. 42 women currently dominate the field, cheerleading was begun by men. In the 1920s women became involved in cheerleading, but it was not until 1940s that they joined in large numbers, since so many college-aged men went off to fight in World War II. In 1948, Lawrence Herkimer, the father of modern cheerleading, founded the National Cheerleaders Association and held the first cheerleading camp. He established the first cheer uniform company and invented the iconic cheer accessory, pom poms. 43 Herkimer, cheerleading would not be the sport that we know and love today. The history of competitive cheerleading dates back to the late 1960s, when the International Cheerleading Foundation began 44 the top ten college cheerleading squads as well as handing out Cheerleader All America awards. As the popularity of cheerleading grew, so 45 the stunts, tumbling and skill level of the cheerleaders participating. Today competitive cheerleading is one of the most popular sports in the United States and it has become a multi-million-dollar industry that shows no signs of slowing down."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "did",
+    "that",
+    "what",
+    "were"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/108190_401_0206_45.webp",
-   "exp": "✅ (A) so＋助動詞＋主詞的倒裝句表「也是如此」，前句用過去式 grew，故用 did。\n❌ (B) that 無法構成倒裝。\n❌ (C) what 無法構成倒裝。\n❌ (D) were 與前句的動詞型態不一致。\n📚 出處：so 引導的倒裝句"
+   "exp": "✅ (A) so＋助動詞＋主詞的倒裝句表「也是如此」，前句用過去式 grew，故用 did。\n❌ (B) that 無法構成倒裝。\n❌ (C) what 無法構成倒裝。\n❌ (D) were 與前句的動詞型態不一致。\n📚 出處：so 引導的倒裝句",
+   "psg": "Cheerleading is an organized sports activity combining dance, gymnastics, and stunt elements to cheer on teams. It originated in Britain in the 1860s when students began to cheer in unison for their favorite athletes at sports events. A decade later cheerleading crossed overseas to the United States, 41 it remains the most common. 42 women currently dominate the field, cheerleading was begun by men. In the 1920s women became involved in cheerleading, but it was not until 1940s that they joined in large numbers, since so many college-aged men went off to fight in World War II. In 1948, Lawrence Herkimer, the father of modern cheerleading, founded the National Cheerleaders Association and held the first cheerleading camp. He established the first cheer uniform company and invented the iconic cheer accessory, pom poms. 43 Herkimer, cheerleading would not be the sport that we know and love today. The history of competitive cheerleading dates back to the late 1960s, when the International Cheerleading Foundation began 44 the top ten college cheerleading squads as well as handing out Cheerleader All America awards. As the popularity of cheerleading grew, so 45 the stunts, tumbling and skill level of the cheerleaders participating. Today competitive cheerleading is one of the most popular sports in the United States and it has become a multi-million-dollar industry that shows no signs of slowing down."
   },
   {
    "n": 46,

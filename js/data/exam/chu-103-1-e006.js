@@ -573,7 +573,7 @@ window.APP_EXAM_PAPERS['chu-103-1-e006'] = {
     "crisis",
     "conflict",
     "climate",
-    "criticismThose who are in favor of bringing the wolves back to Yellowstone have their arguments. Biologists say that"
+    "criticism"
    ],
    "a": 3,
    "exp": "✅ (D) 前句說有人批評 BMI 太籠統、不實用，Despite the ___（儘管有這些⋯⋯）後面接轉折語氣，空格應指前面提到的「批評」，故選 criticism。\n❌ (A) crisis 是危機，前文並未提到任何危機。\n❌ (B) conflict 是衝突、對立，指雙方對抗，非單方面的批評意見。\n❌ (C) climate 是氣候或氛圍，與前句語意無關。\n📚 出處：語意銜接與 despite 的讓步關係"
@@ -582,33 +582,31 @@ window.APP_EXAM_PAPERS['chu-103-1-e006'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "use",
+    "play",
+    "give",
+    "worth"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/103010_502_0104_41.webp",
-   "exp": "✅ (B) play a part (in) 是固定搭配，意為「扮演⋯⋯的角色、發揮作用」；本句指狼在這片荒野生態系中扮演重要角色。\n❌ (A) use 不與 an important part 搭配成此語意。\n❌ (C) give a part 指「給出一部分」，不合語境。\n❌ (D) worth 是形容詞（值得），不能直接當動詞用於此結構。\n📚 出處：固定搭配 play an important part in（克漏字 41）"
+   "exp": "✅ (B) play a part (in) 是固定搭配，意為「扮演⋯⋯的角色、發揮作用」；本句指狼在這片荒野生態系中扮演重要角色。\n❌ (A) use 不與 an important part 搭配成此語意。\n❌ (C) give a part 指「給出一部分」，不合語境。\n❌ (D) worth 是形容詞（值得），不能直接當動詞用於此結構。\n📚 出處：固定搭配 play an important part in（克漏字 41）",
+   "psg": "Those who are in favor of bringing the wolves back to Yellowstone have their arguments. Biologists say that wolves 41 an important part in the ecosystem of this wilderness area. Through their 42 they remove the weak and diseased members of the elk and deer populations. They keep the population 43 growing too large. Naturalists believe the wolves are an essential part of the wilderness. And they are the only part of the ecosystem that is 44 from the Yellowstone area. Naturalists want to restore Yellowstone to the way it 45 before Columbus set foot in America in 1492. They want visitors to the park to have the experience of hearing wolves howl at night—an experience many describe as the best the wilderness has to offer."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "mating",
+    "hunting",
+    "growing",
+    "bombing"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/103010_502_0104_42.webp",
-   "exp": "✅ (B) 後文說狼藉此除去麋鹿群中衰弱和生病的個體，能達成這件事的是狼的「獵食」行為，故選 hunting。\n❌ (A) mating 是交配，與淘汰弱病個體無關。\n❌ (C) growing 是成長，無法解釋移除其他物種的弱病成員。\n❌ (D) bombing 是轟炸，用於動物行為完全不合理。\n📚 出處：語意判斷與名詞 hunting（克漏字 42）"
+   "exp": "✅ (B) 後文說狼藉此除去麋鹿群中衰弱和生病的個體，能達成這件事的是狼的「獵食」行為，故選 hunting。\n❌ (A) mating 是交配，與淘汰弱病個體無關。\n❌ (C) growing 是成長，無法解釋移除其他物種的弱病成員。\n❌ (D) bombing 是轟炸，用於動物行為完全不合理。\n📚 出處：語意判斷與名詞 hunting（克漏字 42）",
+   "psg": "Those who are in favor of bringing the wolves back to Yellowstone have their arguments. Biologists say that wolves 41 an important part in the ecosystem of this wilderness area. Through their 42 they remove the weak and diseased members of the elk and deer populations. They keep the population 43 growing too large. Naturalists believe the wolves are an essential part of the wilderness. And they are the only part of the ecosystem that is 44 from the Yellowstone area. Naturalists want to restore Yellowstone to the way it 45 before Columbus set foot in America in 1492. They want visitors to the park to have the experience of hearing wolves howl at night—an experience many describe as the best the wilderness has to offer."
   },
   {
    "n": 43,
@@ -624,39 +622,38 @@ window.APP_EXAM_PAPERS['chu-103-1-e006'] = {
    "a": 3,
    "needfig": true,
    "fig": "img/q/103010_502_0104_43.webp",
-   "exp": "✅ (D) keep＋受詞＋from＋Ving 表「使⋯⋯不致於做某事」；They keep the population from growing too large＝狼群使鹿群數量不致於過度膨脹。\n❌ (A) to 不能接在 keep＋受詞之後形成動名詞結構。\n❌ (B) keep on Ving 的主詞是持續動作者本身，會變成「鹿群持續長太多」，與狼的功能相反。\n❌ (C) keep out 意為「不讓進入」，其後不接 Ving 表示阻止某事發生。\n📚 出處：句型 keep ... from Ving（克漏字 43）"
+   "exp": "✅ (D) keep＋受詞＋from＋Ving 表「使⋯⋯不致於做某事」；They keep the population from growing too large＝狼群使鹿群數量不致於過度膨脹。\n❌ (A) to 不能接在 keep＋受詞之後形成動名詞結構。\n❌ (B) keep on Ving 的主詞是持續動作者本身，會變成「鹿群持續長太多」，與狼的功能相反。\n❌ (C) keep out 意為「不讓進入」，其後不接 Ving 表示阻止某事發生。\n📚 出處：句型 keep ... from Ving（克漏字 43）",
+   "psg": "Those who are in favor of bringing the wolves back to Yellowstone have their arguments. Biologists say that wolves 41 an important part in the ecosystem of this wilderness area. Through their 42 they remove the weak and diseased members of the elk and deer populations. They keep the population 43 growing too large. Naturalists believe the wolves are an essential part of the wilderness. And they are the only part of the ecosystem that is 44 from the Yellowstone area. Naturalists want to restore Yellowstone to the way it 45 before Columbus set foot in America in 1492. They want visitors to the park to have the experience of hearing wolves howl at night—an experience many describe as the best the wilderness has to offer."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "to miss",
+    "missed",
+    "missing",
+    "to be missed"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/103010_502_0104_44.webp",
-   "exp": "✅ (C) be missing 是固定用法，意為「不見了、缺席的」；本句指狼是黃石公園生態系中唯一缺失的一環。\n❌ (A) to miss 是不定詞主動，變成「生態系要去想念」，語意不通。\n❌ (B) missed 作被動過去分詞意為「被想念」，此處要表達的是「缺少」的狀態。\n❌ (D) to be missed 表被動不定詞「將被想念」，同樣不是缺席之意。\n📚 出處：形容詞化用法 be missing（克漏字 44）"
+   "exp": "✅ (C) be missing 是固定用法，意為「不見了、缺席的」；本句指狼是黃石公園生態系中唯一缺失的一環。\n❌ (A) to miss 是不定詞主動，變成「生態系要去想念」，語意不通。\n❌ (B) missed 作被動過去分詞意為「被想念」，此處要表達的是「缺少」的狀態。\n❌ (D) to be missed 表被動不定詞「將被想念」，同樣不是缺席之意。\n📚 出處：形容詞化用法 be missing（克漏字 44）",
+   "psg": "Those who are in favor of bringing the wolves back to Yellowstone have their arguments. Biologists say that wolves 41 an important part in the ecosystem of this wilderness area. Through their 42 they remove the weak and diseased members of the elk and deer populations. They keep the population 43 growing too large. Naturalists believe the wolves are an essential part of the wilderness. And they are the only part of the ecosystem that is 44 from the Yellowstone area. Naturalists want to restore Yellowstone to the way it 45 before Columbus set foot in America in 1492. They want visitors to the park to have the experience of hearing wolves howl at night—an experience many describe as the best the wilderness has to offer."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "A. is ＿＿＿ B. was ＿＿＿ C. were ＿＿＿ D. has beenWhen people get married, they usually plan to have children. Sometimes, however, a couple cannot have a child of",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "is",
+    "was",
+    "were",
+    "has been"
    ],
-   "needfig": true,
-   "fig": "img/q/103010_502_0104_45.webp",
    "a": 1,
-   "exp": "✅ (B) restore ... to the way it ___ before Columbus set foot in America in 1492 指回復到 1492 年之前的樣子，時間點在過去且主詞 it 為單數，故用過去式 was。\n❌ (A) is 是現在式，與 before 1492 的過去時間不符。\n❌ (C) were 雖是過去式，但主詞 it 為單數，動詞形式不一致。\n❌ (D) has been 是現在完成式，強調延續到現在，與明確過去時間點連用不合文法。\n📚 出處：過去簡單式與明確過去時間的搭配（克漏字 45）"
+   "exp": "✅ (B) restore ... to the way it ___ before Columbus set foot in America in 1492 指回復到 1492 年之前的樣子，時間點在過去且主詞 it 為單數，故用過去式 was。\n❌ (A) is 是現在式，與 before 1492 的過去時間不符。\n❌ (C) were 雖是過去式，但主詞 it 為單數，動詞形式不一致。\n❌ (D) has been 是現在完成式，強調延續到現在，與明確過去時間點連用不合文法。\n📚 出處：過去簡單式與明確過去時間的搭配（克漏字 45）",
+   "psg": "Those who are in favor of bringing the wolves back to Yellowstone have their arguments. Biologists say that wolves 41 an important part in the ecosystem of this wilderness area. Through their 42 they remove the weak and diseased members of the elk and deer populations. They keep the population 43 growing too large. Naturalists believe the wolves are an essential part of the wilderness. And they are the only part of the ecosystem that is 44 from the Yellowstone area. Naturalists want to restore Yellowstone to the way it 45 before Columbus set foot in America in 1492. They want visitors to the park to have the experience of hearing wolves howl at night—an experience many describe as the best the wilderness has to offer."
   },
   {
    "n": 46,

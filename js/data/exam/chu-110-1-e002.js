@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['chu-110-1-e002'] = {
     "introduce",
     "depend",
     "insist",
-    "desire請依下文回答第 41 題至第 45 題According to two recent studies, the annual cost of workplace absence in the U.K. has risen to 10.5 billion pounds,"
+    "desire"
    ],
    "a": 2,
    "exp": "✅ (C) 後句說「而我相信他們」，可知前句是兩人堅稱與犯罪無關；insist that 表示堅持主張，語意與句型皆相符。\n❌ (A) introduce 意為介紹，語意不合。\n❌ (B) depend 為不及物動詞，須接 on，不能直接接 that 子句。\n❌ (D) desire 意為渴望，其後的 that 子句須用原形動詞且語意不合。\n📚 出處：英文句型—動詞後接 that 子句的用法"
@@ -579,81 +579,76 @@ window.APP_EXAM_PAPERS['chu-110-1-e002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "leave",
+    "left",
+    "leaving",
+    "to leave"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/110010_501_0102_41.webp",
-   "exp": "✅ (C) 空格位於 with 之後的受詞 500 people 之後，構成「with＋受詞＋現在分詞」的附帶狀況結構，表示主動離職，故用 leaving 。\n❌ (A) leave 為原形動詞，不能直接用於 with 結構中。\n❌ (B) left 為過去分詞，表被動，但 people 與 leave 是主動關係。\n❌ (D) to leave 在此結構中表目的或未來，與每週實際發生的事實不符。\n📚 出處：英文句型—with 的附帶狀況用法（ with＋O＋V-ing ）"
+   "exp": "✅ (C) 空格位於 with 之後的受詞 500 people 之後，構成「with＋受詞＋現在分詞」的附帶狀況結構，表示主動離職，故用 leaving 。\n❌ (A) leave 為原形動詞，不能直接用於 with 結構中。\n❌ (B) left 為過去分詞，表被動，但 people 與 leave 是主動關係。\n❌ (D) to leave 在此結構中表目的或未來，與每週實際發生的事實不符。\n📚 出處：英文句型—with 的附帶狀況用法（ with＋O＋V-ing ）",
+   "psg": "According to two recent studies, the annual cost of workplace absence in the U.K. has risen to 10.5 billion pounds, with 500 people 41 employment every week because of work-related injury or illness. Ill health is now the main 42 of joblessness in the U.K., with repetitive strain injury, back strain, and stress the three top reasons for absence. One study found that employees took an average of 7.8 days off work through sickness last year, a 43 from 8.5 days the previous year. “Absence is a huge cost to business—the worst performing firms have twice the absence rates of the best ones,” said one research unit. Many companies believe 44 to 15% of absences are not genuine. Overindulging in alcohol is the main reason for pulling a sickie, one survey has found. A third of British 45 would call in sick after a drunken night. But more than half said they would think again if their pay was cut."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "cause",
+    "care",
+    "caution",
+    "case"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/110010_501_0102_42.webp",
-   "exp": "✅ (A) 句意為「健康不佳如今是英國失業的主要原因」，cause 意為原因，與 of joblessness 搭配最自然。\n❌ (B) care 意為照顧、關心，語意不合。\n❌ (C) caution 意為警告、謹慎，無法與失業構成因果搭配。\n❌ (D) case 意為案例，the main case of joblessness 語意不通。\n📚 出處：英文詞彙—名詞語意與介系詞搭配"
+   "exp": "✅ (A) 句意為「健康不佳如今是英國失業的主要原因」，cause 意為原因，與 of joblessness 搭配最自然。\n❌ (B) care 意為照顧、關心，語意不合。\n❌ (C) caution 意為警告、謹慎，無法與失業構成因果搭配。\n❌ (D) case 意為案例，the main case of joblessness 語意不通。\n📚 出處：英文詞彙—名詞語意與介系詞搭配",
+   "psg": "According to two recent studies, the annual cost of workplace absence in the U.K. has risen to 10.5 billion pounds, with 500 people 41 employment every week because of work-related injury or illness. Ill health is now the main 42 of joblessness in the U.K., with repetitive strain injury, back strain, and stress the three top reasons for absence. One study found that employees took an average of 7.8 days off work through sickness last year, a 43 from 8.5 days the previous year. “Absence is a huge cost to business—the worst performing firms have twice the absence rates of the best ones,” said one research unit. Many companies believe 44 to 15% of absences are not genuine. Overindulging in alcohol is the main reason for pulling a sickie, one survey has found. A third of British 45 would call in sick after a drunken night. But more than half said they would think again if their pay was cut."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "break",
+    "fall",
+    "step",
+    "period"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/110010_501_0102_43.webp",
-   "exp": "✅ (B) 請假天數由前一年的 8.5 天降為 7.8 天，是數字的下降，a fall from 8.5 days 意為「較 8.5 天減少」。\n❌ (A) break 意為中斷、休息，不能表示數值下降。\n❌ (C) step 意為步驟，語意不合。\n❌ (D) period 意為期間，與比較兩年數字的語境不符。\n📚 出處：英文詞彙—描述數據變化的名詞（ rise / fall ）"
+   "exp": "✅ (B) 請假天數由前一年的 8.5 天降為 7.8 天，是數字的下降，a fall from 8.5 days 意為「較 8.5 天減少」。\n❌ (A) break 意為中斷、休息，不能表示數值下降。\n❌ (C) step 意為步驟，語意不合。\n❌ (D) period 意為期間，與比較兩年數字的語境不符。\n📚 出處：英文詞彙—描述數據變化的名詞（ rise / fall ）",
+   "psg": "According to two recent studies, the annual cost of workplace absence in the U.K. has risen to 10.5 billion pounds, with 500 people 41 employment every week because of work-related injury or illness. Ill health is now the main 42 of joblessness in the U.K., with repetitive strain injury, back strain, and stress the three top reasons for absence. One study found that employees took an average of 7.8 days off work through sickness last year, a 43 from 8.5 days the previous year. “Absence is a huge cost to business—the worst performing firms have twice the absence rates of the best ones,” said one research unit. Many companies believe 44 to 15% of absences are not genuine. Overindulging in alcohol is the main reason for pulling a sickie, one survey has found. A third of British 45 would call in sick after a drunken night. But more than half said they would think again if their pay was cut."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "below",
+    "in",
+    "up",
+    "with"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/110010_501_0102_44.webp",
-   "exp": "✅ (C) up to 15% 意為「高達百分之十五」，表示數量的上限，符合「許多公司相信高達 15% 的請假並非真有其事」的語意。\n❌ (A) below 15% 意為低於百分之十五，與強調比例之高的語氣不符。\n❌ (B) in 無法與百分比構成此種搭配。\n❌ (D) with 同樣不能構成表示上限的慣用語。\n📚 出處：英文片語—up to 表示數量上限"
+   "exp": "✅ (C) up to 15% 意為「高達百分之十五」，表示數量的上限，符合「許多公司相信高達 15% 的請假並非真有其事」的語意。\n❌ (A) below 15% 意為低於百分之十五，與強調比例之高的語氣不符。\n❌ (B) in 無法與百分比構成此種搭配。\n❌ (D) with 同樣不能構成表示上限的慣用語。\n📚 出處：英文片語—up to 表示數量上限",
+   "psg": "According to two recent studies, the annual cost of workplace absence in the U.K. has risen to 10.5 billion pounds, with 500 people 41 employment every week because of work-related injury or illness. Ill health is now the main 42 of joblessness in the U.K., with repetitive strain injury, back strain, and stress the three top reasons for absence. One study found that employees took an average of 7.8 days off work through sickness last year, a 43 from 8.5 days the previous year. “Absence is a huge cost to business—the worst performing firms have twice the absence rates of the best ones,” said one research unit. Many companies believe 44 to 15% of absences are not genuine. Overindulging in alcohol is the main reason for pulling a sickie, one survey has found. A third of British 45 would call in sick after a drunken night. But more than half said they would think again if their pay was cut."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "workers",
+    "owners",
+    "robots",
+    "strangers"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/110010_501_0102_45.webp",
-   "exp": "✅ (A) 全文討論的是員工請病假的情形，「三分之一的英國員工會在宿醉後打電話請病假」，故空格應為 workers 。\n❌ (B) owners 指的是雇主或老闆，與請病假的主體不符。\n❌ (C) robots 意為機器人，不會喝醉也不會請假。\n❌ (D) strangers 意為陌生人，與職場缺勤的主題無關。\n📚 出處：英文閱讀—依上下文推斷指涉對象"
+   "exp": "✅ (A) 全文討論的是員工請病假的情形，「三分之一的英國員工會在宿醉後打電話請病假」，故空格應為 workers 。\n❌ (B) owners 指的是雇主或老闆，與請病假的主體不符。\n❌ (C) robots 意為機器人，不會喝醉也不會請假。\n❌ (D) strangers 意為陌生人，與職場缺勤的主題無關。\n📚 出處：英文閱讀—依上下文推斷指涉對象",
+   "psg": "According to two recent studies, the annual cost of workplace absence in the U.K. has risen to 10.5 billion pounds, with 500 people 41 employment every week because of work-related injury or illness. Ill health is now the main 42 of joblessness in the U.K., with repetitive strain injury, back strain, and stress the three top reasons for absence. One study found that employees took an average of 7.8 days off work through sickness last year, a 43 from 8.5 days the previous year. “Absence is a huge cost to business—the worst performing firms have twice the absence rates of the best ones,” said one research unit. Many companies believe 44 to 15% of absences are not genuine. Overindulging in alcohol is the main reason for pulling a sickie, one survey has found. A third of British 45 would call in sick after a drunken night. But more than half said they would think again if their pay was cut."
   },
   {
    "n": 46,

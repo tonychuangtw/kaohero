@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsia002'] = {
     "relaxes",
     "irritates",
     "bypasses",
-    "stimulates請依下文回答第 21 題至第 25 題People tell stories for various reasons. Some stories are told to entertain, while others aim to pass on"
+    "stimulates"
    ],
    "a": 3,
    "exp": "✅ (D) 「stimulates」指使活動增強。後面的心跳加快、呼吸加深，具體說明這種化學物質如何刺激身體產生反應。\n❌ (A) 「relaxes」指使放鬆，與心跳加快的線索不合。\n❌ (B) 「irritates」通常指使人惱怒或使組織發炎、不適，與此處的愉悅反應不合。\n❌ (C) 「bypasses」指繞過，無法解釋該物質對身體的直接作用。\n📚 出處：英語詞彙｜由結果判斷生理反應動詞"
@@ -299,156 +299,146 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsia002'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 21 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "at least",
+    "in contrast",
+    "above all",
+    "that is"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/114060_351_0212_21.webp"
+   "psg": "People tell stories for various reasons. Some stories are told to entertain, while others aim to pass on wisdom, knowledge, and morals to future generations. For young children, stories play a crucial role in their lives. Not only do children learn about the world around them through stories but 21 , they build up a foundation for future learning as well. Research has shown that there is a strong association between children’s success in school and their experiences with storybooks and storytelling in their mother 22 from an early age. Children who 23 well on literacy tests tend to have stories read or told to them before starting their formal education. In regard to the significance of stories in children's literacy development, studies suggest that most of the new vocabulary children 24 in their school years are acquired through stories they read or listen to. The value of stories, nevertheless, should not be limited to language acquisition; stories can also bring gains in personal, emotional and learning development in children 25 those in language."
   },
   {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 22 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "dialect",
+    "accent",
+    "pidgin",
+    "tongue"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/114060_351_0212_22.webp"
+   "psg": "People tell stories for various reasons. Some stories are told to entertain, while others aim to pass on wisdom, knowledge, and morals to future generations. For young children, stories play a crucial role in their lives. Not only do children learn about the world around them through stories but 21 , they build up a foundation for future learning as well. Research has shown that there is a strong association between children’s success in school and their experiences with storybooks and storytelling in their mother 22 from an early age. Children who 23 well on literacy tests tend to have stories read or told to them before starting their formal education. In regard to the significance of stories in children's literacy development, studies suggest that most of the new vocabulary children 24 in their school years are acquired through stories they read or listen to. The value of stories, nevertheless, should not be limited to language acquisition; stories can also bring gains in personal, emotional and learning development in children 25 those in language."
   },
   {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 23 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "compete",
+    "experience",
+    "inquire",
+    "perform"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/114060_351_0212_23.webp"
+   "psg": "People tell stories for various reasons. Some stories are told to entertain, while others aim to pass on wisdom, knowledge, and morals to future generations. For young children, stories play a crucial role in their lives. Not only do children learn about the world around them through stories but 21 , they build up a foundation for future learning as well. Research has shown that there is a strong association between children’s success in school and their experiences with storybooks and storytelling in their mother 22 from an early age. Children who 23 well on literacy tests tend to have stories read or told to them before starting their formal education. In regard to the significance of stories in children's literacy development, studies suggest that most of the new vocabulary children 24 in their school years are acquired through stories they read or listen to. The value of stories, nevertheless, should not be limited to language acquisition; stories can also bring gains in personal, emotional and learning development in children 25 those in language."
   },
   {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 24 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "take on",
+    "pick up",
+    "show up",
+    "depend on"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/114060_351_0212_24.webp"
+   "psg": "People tell stories for various reasons. Some stories are told to entertain, while others aim to pass on wisdom, knowledge, and morals to future generations. For young children, stories play a crucial role in their lives. Not only do children learn about the world around them through stories but 21 , they build up a foundation for future learning as well. Research has shown that there is a strong association between children’s success in school and their experiences with storybooks and storytelling in their mother 22 from an early age. Children who 23 well on literacy tests tend to have stories read or told to them before starting their formal education. In regard to the significance of stories in children's literacy development, studies suggest that most of the new vocabulary children 24 in their school years are acquired through stories they read or listen to. The value of stories, nevertheless, should not be limited to language acquisition; stories can also bring gains in personal, emotional and learning development in children 25 those in language."
   },
   {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 25 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "beyond",
+    "between",
+    "without",
+    "beneath"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/114060_351_0212_25.webp"
+   "psg": "People tell stories for various reasons. Some stories are told to entertain, while others aim to pass on wisdom, knowledge, and morals to future generations. For young children, stories play a crucial role in their lives. Not only do children learn about the world around them through stories but 21 , they build up a foundation for future learning as well. Research has shown that there is a strong association between children’s success in school and their experiences with storybooks and storytelling in their mother 22 from an early age. Children who 23 well on literacy tests tend to have stories read or told to them before starting their formal education. In regard to the significance of stories in children's literacy development, studies suggest that most of the new vocabulary children 24 in their school years are acquired through stories they read or listen to. The value of stories, nevertheless, should not be limited to language acquisition; stories can also bring gains in personal, emotional and learning development in children 25 those in language."
   },
   {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 26 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "count on",
+    "bolster",
+    "fend off",
+    "undermine"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/114060_351_0212_26.webp",
-   "exp": "✅ (B) 「bolster」意為「強化」。前句指出商船防護薄弱，保全服務的目的正是提升其「defensive capacities」（防禦能力）。\n❌ (A) 「count on」指依靠，不能表達服務帶來的改善。\n❌ (C) 「fend off」指抵擋，其受詞應是威脅，題中的受詞卻是商船自身的防禦能力。\n❌ (D) 「undermine」指削弱，與提供保全服務的目的相反。\n📚 出處：英語克漏字｜依動詞受詞與目的判斷詞義"
+   "exp": "✅ (B) 「bolster」意為「強化」。前句指出商船防護薄弱，保全服務的目的正是提升其「defensive capacities」（防禦能力）。\n❌ (A) 「count on」指依靠，不能表達服務帶來的改善。\n❌ (C) 「fend off」指抵擋，其受詞應是威脅，題中的受詞卻是商船自身的防禦能力。\n❌ (D) 「undermine」指削弱，與提供保全服務的目的相反。\n📚 出處：英語克漏字｜依動詞受詞與目的判斷詞義",
+   "psg": "Because of their valuable cargo and minimal defenses, merchant ships make especially attractive targets for maritime pirates. In response, some private companies offer security services to 26 merchant ships’ defensive capacities. Vessels can hire armed security personnel to accompany them on voyages. Or, an escort vessel can be hired to 27 dangerous shipping lanes. Because of the high risk and expense 28 the latter service, it’s an option that would likely only be used by ships carrying rare or most valuable commodities. In fact, many shipping firms choose to forego any additional security 29 , opting instead to simply pay the ransom should one of their vessels be hijacked. Unfortunately, 30 say, doing so emboldens hijackers and encourages piracy."
   },
   {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 27 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "raid",
+    "block",
+    "patrol",
+    "navigate"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/114060_351_0212_27.webp",
-   "exp": "✅ (C) 「patrol」意為「巡邏」。「patrol dangerous shipping lanes」指巡邏危險航道，能說明護航船提供的保全服務。\n❌ (A) 「raid」指突襲，與護航船的保護職責不符。\n❌ (B) 「block」指阻斷，封鎖航道會妨礙船舶通行。\n❌ (D) 「navigate」可指航行通過某水域，僅說明船隻移動，未點出保全任務。\n📚 出處：英語克漏字｜航海動詞與上下文語意"
+   "exp": "✅ (C) 「patrol」意為「巡邏」。「patrol dangerous shipping lanes」指巡邏危險航道，能說明護航船提供的保全服務。\n❌ (A) 「raid」指突襲，與護航船的保護職責不符。\n❌ (B) 「block」指阻斷，封鎖航道會妨礙船舶通行。\n❌ (D) 「navigate」可指航行通過某水域，僅說明船隻移動，未點出保全任務。\n📚 出處：英語克漏字｜航海動詞與上下文語意",
+   "psg": "Because of their valuable cargo and minimal defenses, merchant ships make especially attractive targets for maritime pirates. In response, some private companies offer security services to 26 merchant ships’ defensive capacities. Vessels can hire armed security personnel to accompany them on voyages. Or, an escort vessel can be hired to 27 dangerous shipping lanes. Because of the high risk and expense 28 the latter service, it’s an option that would likely only be used by ships carrying rare or most valuable commodities. In fact, many shipping firms choose to forego any additional security 29 , opting instead to simply pay the ransom should one of their vessels be hijacked. Unfortunately, 30 say, doing so emboldens hijackers and encourages piracy."
   },
   {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 28 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "reliant on",
+    "extracted from",
+    "manipulated by",
+    "associated with"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/114060_351_0212_28.webp",
-   "exp": "✅ (D) 「associated with」意為「與……有關的」，放在名詞後修飾風險與費用，說明兩者都與後一種服務有關。\n❌ (A) 「reliant on」指仰賴，題意並非風險與費用需要倚靠某項服務。\n❌ (B) 「extracted from」指從某物提取，不適合描述服務伴隨的風險。\n❌ (C) 「manipulated by」指受操控，文中未提到有人操控風險與費用。\n📚 出處：英語句法｜「associated with」作名詞後位修飾語"
+   "exp": "✅ (D) 「associated with」意為「與……有關的」，放在名詞後修飾風險與費用，說明兩者都與後一種服務有關。\n❌ (A) 「reliant on」指仰賴，題意並非風險與費用需要倚靠某項服務。\n❌ (B) 「extracted from」指從某物提取，不適合描述服務伴隨的風險。\n❌ (C) 「manipulated by」指受操控，文中未提到有人操控風險與費用。\n📚 出處：英語句法｜「associated with」作名詞後位修飾語",
+   "psg": "Because of their valuable cargo and minimal defenses, merchant ships make especially attractive targets for maritime pirates. In response, some private companies offer security services to 26 merchant ships’ defensive capacities. Vessels can hire armed security personnel to accompany them on voyages. Or, an escort vessel can be hired to 27 dangerous shipping lanes. Because of the high risk and expense 28 the latter service, it’s an option that would likely only be used by ships carrying rare or most valuable commodities. In fact, many shipping firms choose to forego any additional security 29 , opting instead to simply pay the ransom should one of their vessels be hijacked. Unfortunately, 30 say, doing so emboldens hijackers and encourages piracy."
   },
   {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 29 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "agents",
+    "objectives",
+    "measures",
+    "reasons"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/114060_351_0212_29.webp",
-   "exp": "✅ (C) 「security measures」指安全措施，能統稱前文的保全服務。「forego」表示放棄，符合許多公司選擇不採取額外措施的文意。\n❌ (A) 「agents」指人員，只涵蓋人力，無法概括前述各種做法。\n❌ (B) 「objectives」指目標，這些公司放棄的是具體措施。\n❌ (D) 「reasons」指理由，文中沒有放棄某項理由之意。\n📚 出處：英語克漏字｜名詞搭配「security measures」"
+   "exp": "✅ (C) 「security measures」指安全措施，能統稱前文的保全服務。「forego」表示放棄，符合許多公司選擇不採取額外措施的文意。\n❌ (A) 「agents」指人員，只涵蓋人力，無法概括前述各種做法。\n❌ (B) 「objectives」指目標，這些公司放棄的是具體措施。\n❌ (D) 「reasons」指理由，文中沒有放棄某項理由之意。\n📚 出處：英語克漏字｜名詞搭配「security measures」",
+   "psg": "Because of their valuable cargo and minimal defenses, merchant ships make especially attractive targets for maritime pirates. In response, some private companies offer security services to 26 merchant ships’ defensive capacities. Vessels can hire armed security personnel to accompany them on voyages. Or, an escort vessel can be hired to 27 dangerous shipping lanes. Because of the high risk and expense 28 the latter service, it’s an option that would likely only be used by ships carrying rare or most valuable commodities. In fact, many shipping firms choose to forego any additional security 29 , opting instead to simply pay the ransom should one of their vessels be hijacked. Unfortunately, 30 say, doing so emboldens hijackers and encourages piracy."
   },
   {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 30 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "critics",
+    "amateurs",
+    "referees",
+    "proponents"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/114060_351_0212_30.webp",
-   "exp": "✅ (A) 「critics」指批評者。這些人認為支付贖金會助長海盜行為，說話者對該做法持批評態度。\n❌ (B) 「amateurs」指業餘人士，文中沒有討論說話者的專業程度。\n❌ (C) 「referees」指裁判，這段話沒有競賽或裁決的情境。\n❌ (D) 「proponents」指支持者，與此處指出該做法有害的立場不合。\n📚 出處：英語克漏字｜依引述內容辨識說話者立場"
+   "exp": "✅ (A) 「critics」指批評者。這些人認為支付贖金會助長海盜行為，說話者對該做法持批評態度。\n❌ (B) 「amateurs」指業餘人士，文中沒有討論說話者的專業程度。\n❌ (C) 「referees」指裁判，這段話沒有競賽或裁決的情境。\n❌ (D) 「proponents」指支持者，與此處指出該做法有害的立場不合。\n📚 出處：英語克漏字｜依引述內容辨識說話者立場",
+   "psg": "Because of their valuable cargo and minimal defenses, merchant ships make especially attractive targets for maritime pirates. In response, some private companies offer security services to 26 merchant ships’ defensive capacities. Vessels can hire armed security personnel to accompany them on voyages. Or, an escort vessel can be hired to 27 dangerous shipping lanes. Because of the high risk and expense 28 the latter service, it’s an option that would likely only be used by ships carrying rare or most valuable commodities. In fact, many shipping firms choose to forego any additional security 29 , opting instead to simply pay the ransom should one of their vessels be hijacked. Unfortunately, 30 say, doing so emboldens hijackers and encourages piracy."
   },
   {
    "n": 31,
