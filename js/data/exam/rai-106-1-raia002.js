@@ -446,7 +446,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raia002'] = {
     "include"
    ],
    "a": 1,
-   "psg": "These are salad days for organizers of petition drives. Never has it been so easy to circulate demands and 31 virtual signatures. Not long ago, ardent activists clutched clipboards outside grocery stores or student unions as 32 passers-by pretend not to notice them. But social media streamlines the search for the 33 . It follows that these are glum times for college presidents. Zealous students at well-known institutes have leveraged social media to drive away invited graduation-day speakers. They make it look so easy that students elsewhere will surely be tempted to 34 the fun. For example, Former US Secretary of State Condoleezza Rice backed out of the Rutgers graduation ceremony after students 35 her as a “war criminal” for her role in the Bush Administration’s war on terror."
+   "psg": "These are salad days for organizers of petition drives. Never has it been so easy to circulate demands and 31 virtual signatures. Not long ago, ardent activists clutched clipboards outside grocery stores or student unions as 32 passers-by pretend not to notice them. But social media streamlines the search for the 33 . It follows that these are glum times for college presidents. Zealous students at well-known institutes have leveraged social media to drive away invited graduation-day speakers. They make it look so easy that students elsewhere will surely be tempted to 34 the fun. For example, Former US Secretary of State Condoleezza Rice backed out of the Rutgers graduation ceremony after students 35 her as a “war criminal” for her role in the Bush Administration’s war on terror.",
+   "exp": "✅ (B) 「collect signatures」意為「募集簽名」。連署發起人透過網路傳達訴求，也能募集電子簽名。\n❌ (A) 「erase」意為「抹去」，會使已有的簽名消失，與募集連署的目的相反。\n❌ (C) 「comprehend」意為「理解」，可指理解訴求，但無法表達募集簽名的動作。\n❌ (D) 「include」意為「將……列入」，可指文件內含簽名，未表達向支持者徵求簽名的過程。\n📚 出處：英語動詞與名詞搭配「collect signatures」"
   },
   {
    "n": 32,
@@ -460,7 +461,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raia002'] = {
     "enthusiastic"
    ],
    "a": 0,
-   "psg": "These are salad days for organizers of petition drives. Never has it been so easy to circulate demands and 31 virtual signatures. Not long ago, ardent activists clutched clipboards outside grocery stores or student unions as 32 passers-by pretend not to notice them. But social media streamlines the search for the 33 . It follows that these are glum times for college presidents. Zealous students at well-known institutes have leveraged social media to drive away invited graduation-day speakers. They make it look so easy that students elsewhere will surely be tempted to 34 the fun. For example, Former US Secretary of State Condoleezza Rice backed out of the Rutgers graduation ceremony after students 35 her as a “war criminal” for her role in the Bush Administration’s war on terror."
+   "psg": "These are salad days for organizers of petition drives. Never has it been so easy to circulate demands and 31 virtual signatures. Not long ago, ardent activists clutched clipboards outside grocery stores or student unions as 32 passers-by pretend not to notice them. But social media streamlines the search for the 33 . It follows that these are glum times for college presidents. Zealous students at well-known institutes have leveraged social media to drive away invited graduation-day speakers. They make it look so easy that students elsewhere will surely be tempted to 34 the fun. For example, Former US Secretary of State Condoleezza Rice backed out of the Rutgers graduation ceremony after students 35 her as a “war criminal” for her role in the Bush Administration’s war on terror.",
+   "exp": "✅ (A) 「apathetic」意為「漠不關心的」。路人假裝沒看見徵求連署的人，正好與熱心的倡議者形成對比。\n❌ (B) 「sympathetic」指表示同情或認同，文中沒有路人支持倡議的線索。\n❌ (C) 「pathetic」指令人憐憫或覺得可悲，無法表達路人對連署缺乏興趣。\n❌ (D) 「enthusiastic」指熱衷、積極，適合形容發起人，與路人的反應相反。\n📚 出處：英語態度形容詞辨義與上下文對比"
   },
   {
    "n": 33,
@@ -474,7 +476,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raia002'] = {
     "undertaker"
    ],
    "a": 0,
-   "psg": "These are salad days for organizers of petition drives. Never has it been so easy to circulate demands and 31 virtual signatures. Not long ago, ardent activists clutched clipboards outside grocery stores or student unions as 32 passers-by pretend not to notice them. But social media streamlines the search for the 33 . It follows that these are glum times for college presidents. Zealous students at well-known institutes have leveraged social media to drive away invited graduation-day speakers. They make it look so easy that students elsewhere will surely be tempted to 34 the fun. For example, Former US Secretary of State Condoleezza Rice backed out of the Rutgers graduation ceremony after students 35 her as a “war criminal” for her role in the Bush Administration’s war on terror."
+   "psg": "These are salad days for organizers of petition drives. Never has it been so easy to circulate demands and 31 virtual signatures. Not long ago, ardent activists clutched clipboards outside grocery stores or student unions as 32 passers-by pretend not to notice them. But social media streamlines the search for the 33 . It follows that these are glum times for college presidents. Zealous students at well-known institutes have leveraged social media to drive away invited graduation-day speakers. They make it look so easy that students elsewhere will surely be tempted to 34 the fun. For example, Former US Secretary of State Condoleezza Rice backed out of the Rutgers graduation ceremony after students 35 her as a “war criminal” for her role in the Bush Administration’s war on terror.",
+   "exp": "✅ (A) 「the like-minded」指志同道合的人。社群媒體讓發起人更容易找到認同訴求、願意連署的人。\n❌ (B) 「lookalike」指長相相似的人，相似之處在外貌，與連署立場無關。\n❌ (C) 「sidekick」指某人的搭檔或助手，文中要找的是認同訴求的群眾。\n❌ (D) 「undertaker」指殯葬業者，與尋找連署支持者的語境無關。\n📚 出處：英語文法「the＋形容詞」泛指一類人"
   },
   {
    "n": 34,
@@ -488,7 +491,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raia002'] = {
     "jump"
    ],
    "a": 2,
-   "psg": "These are salad days for organizers of petition drives. Never has it been so easy to circulate demands and 31 virtual signatures. Not long ago, ardent activists clutched clipboards outside grocery stores or student unions as 32 passers-by pretend not to notice them. But social media streamlines the search for the 33 . It follows that these are glum times for college presidents. Zealous students at well-known institutes have leveraged social media to drive away invited graduation-day speakers. They make it look so easy that students elsewhere will surely be tempted to 34 the fun. For example, Former US Secretary of State Condoleezza Rice backed out of the Rutgers graduation ceremony after students 35 her as a “war criminal” for her role in the Bush Administration’s war on terror."
+   "psg": "These are salad days for organizers of petition drives. Never has it been so easy to circulate demands and 31 virtual signatures. Not long ago, ardent activists clutched clipboards outside grocery stores or student unions as 32 passers-by pretend not to notice them. But social media streamlines the search for the 33 . It follows that these are glum times for college presidents. Zealous students at well-known institutes have leveraged social media to drive away invited graduation-day speakers. They make it look so easy that students elsewhere will surely be tempted to 34 the fun. For example, Former US Secretary of State Condoleezza Rice backed out of the Rutgers graduation ceremony after students 35 her as a “war criminal” for her role in the Bush Administration’s war on terror.",
+   "exp": "✅ (C) 「join in the fun」意為「加入同樂」。前文說這件事看起來很容易，因此其他學校的學生也會想跟著參與。\n❌ (A) 「follow up」指後續追蹤或採取進一步行動，沒有加入活動的意思。\n❌ (B) 「avoid」意為「避開」，與學生受到吸引、想要參與的語意相反。\n❌ (D) 「jump」指跳躍，直接接「the fun」無法表達加入活動。\n📚 出處：英語片語動詞「join in」與慣用搭配「join in the fun」"
   },
   {
    "n": 35,
@@ -502,7 +506,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raia002'] = {
     "lauded"
    ],
    "a": 2,
-   "psg": "These are salad days for organizers of petition drives. Never has it been so easy to circulate demands and 31 virtual signatures. Not long ago, ardent activists clutched clipboards outside grocery stores or student unions as 32 passers-by pretend not to notice them. But social media streamlines the search for the 33 . It follows that these are glum times for college presidents. Zealous students at well-known institutes have leveraged social media to drive away invited graduation-day speakers. They make it look so easy that students elsewhere will surely be tempted to 34 the fun. For example, Former US Secretary of State Condoleezza Rice backed out of the Rutgers graduation ceremony after students 35 her as a “war criminal” for her role in the Bush Administration’s war on terror."
+   "psg": "These are salad days for organizers of petition drives. Never has it been so easy to circulate demands and 31 virtual signatures. Not long ago, ardent activists clutched clipboards outside grocery stores or student unions as 32 passers-by pretend not to notice them. But social media streamlines the search for the 33 . It follows that these are glum times for college presidents. Zealous students at well-known institutes have leveraged social media to drive away invited graduation-day speakers. They make it look so easy that students elsewhere will surely be tempted to 34 the fun. For example, Former US Secretary of State Condoleezza Rice backed out of the Rutgers graduation ceremony after students 35 her as a “war criminal” for her role in the Bush Administration’s war on terror.",
+   "exp": "✅ (C) 「denounce A as B」意為「公開譴責 A 是 B」。學生以「戰犯」一詞抨擊萊斯，顯示他們強烈反對她。\n❌ (A) 「accessed」意為「存取、進入」，常用於資料或系統，無法表達譴責。\n❌ (B) 「commended」意為「稱許、表揚」，與學生使用「戰犯」一詞的語氣相反。\n❌ (D) 「lauded」意為「高度讚揚」，不符合學生指責萊斯的情境。\n📚 出處：英語動詞句型「denounce A as B」與褒貶詞義辨析"
   },
   {
    "n": 36,
