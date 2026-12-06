@@ -137,7 +137,8 @@ window.APP_EXAM_PAPERS['dtt-106-2-dtt3'] = {
     "⑧⑥②①⑤④⑦③",
     "⑥⑧①②⑤④⑦③"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) ⑥→⑧→①→②→⑤→④→⑦→③。用個人牙托取終印模、灌出工作模型，再製作咬合基底並上咬合器。排牙及齒肉塑形後包埋聚合，最後磨調人工牙的咬合接觸。\n❌ (A) 個人牙托製作在初步模型上，⑥應早於工作模型⑧。\n❌ (B) 咬合基底須貼合工作模型，因此⑧應在①之前。\n❌ (C) 須先用咬合基底與咬合堤記錄顎間關係，才能依記錄上咬合器，①應早於②。\n📚 出處：[全口義齒的傳統製作流程](https://pressbooks.uiowa.edu/app/uploads/sites/396/2025/07/Clinical-Guide-to-Denture-Fabrication-Suppliment.pdf)"
   },
   {
    "n": 10,
@@ -608,7 +609,8 @@ window.APP_EXAM_PAPERS['dtt-106-2-dtt3'] = {
     "②③",
     "②④"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) ②③正確。上顎主連接體邊緣與游離齦緣至少相距 6 mm，可減少牙齦刺激。前緣終止於突出腭皺襞的後斜面，舌尖較不易感到邊緣突出。\n❌ (A) ①主連接體首重剛性，才能將負荷分散至牙弓兩側。⑤外形轉折應圓滑，尖角容易集中應力。\n❌ (B) ③正確，但④跨越齦緣應接近直角，以縮短覆蓋牙齦的距離。\n❌ (D) ②的距離正確，但④所述的 45 度斜跨會增加牙齦覆蓋範圍。\n📚 出處：[《McCracken’s Removable Partial Prosthodontics》〈Major and Minor Connectors〉](https://shop.elsevier.com/books/mccrackens-removable-partial-prosthodontics/carr/978-0-323-33990-2)"
   },
   {
    "n": 44,
@@ -705,7 +707,8 @@ window.APP_EXAM_PAPERS['dtt-106-2-dtt3'] = {
     "①②⑤",
     "③④⑤"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) ①②⑤正確。咬合面鉤靠座呈圓角三角形，座底與鄰面小連接體的夾角小於 90 度，可防止鉤靠受力時向外滑。切緣鉤靠常用於下顎犬齒，座寬約 2.5 mm、深約 1.5 mm。\n❌ (A) ③長型咬合面鉤靠的典型適應情形是後方支柱臼齒向近心傾斜，見於 Kennedy 第二類第一變型或第三類。\n❌ (B) ④倒 V 形雖正確，但上顎犬齒的舌側隆凸通常較發達，更適合製作此種鉤靠座。\n❌ (D) ⑤正確，但③誤列適應情形，④也誤列主要使用的牙位。\n📚 出處：[《McCracken’s Removable Partial Prosthodontics》〈Rests and Rest Seats〉](https://shop.elsevier.com/books/mccrackens-removable-partial-prosthodontics/carr/978-0-323-33990-2)"
   },
   {
    "n": 51,
@@ -775,7 +778,8 @@ window.APP_EXAM_PAPERS['dtt-106-2-dtt3'] = {
     "②④⑤",
     "③④⑤"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) ①②⑤錯誤。傳統藻膠印模消毒後應儘速灌模，等候兩小時可能失水收縮。濕紙巾直接接觸印模可能使其吸水膨脹。石膏模型宜用飽和石膏水浸濕，以免表面溶解。\n❌ (A) ③正確。牙面過乾時藻膠容易黏附，取模時可能撕裂，造成模型細節缺損。\n❌ (C) ④正確。按建議水粉比、以約 22°C 的水調拌，有助控制稠度及凝膠時間。\n❌ (D) 此組只有⑤錯誤。③是印模細節缺損的可能原因，④是適當的調拌方式。\n📚 出處：[《Stewart’s Clinical Removable Partial Prosthodontics》〈The First Diagnostic Appointment〉](https://www.quintessence-publishing.com/usa/en/product-info/814873/stewarts-clinical-removable-partial-prosthodontics)"
   },
   {
    "n": 56,
@@ -788,7 +792,8 @@ window.APP_EXAM_PAPERS['dtt-106-2-dtt3'] = {
     "③④",
     "③⑤"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) ①③正確。鄰接引導面下方及小連接體會跨越的倒凹，須沿選定的置入途徑平行封凹，使剛性支架能順利就位，並保留引導面的接觸。\n❌ (B) ②牙齦溝及④支架下方的大組織倒凹，均屬任意封凹的範圍。\n❌ (C) ③需要平行封凹，但④的大組織倒凹可用蠟填平，無須依置入方向修整。\n❌ (D) ⑤須預留間隙，讓樹脂包住金屬固位結構，屬於緩衝處理。\n📚 出處：[《McCracken’s Removable Partial Prosthodontics》〈Surveying〉主模型封凹與緩衝](https://library.rsgmiikbw.com/index.php?bid=166&fid=101&p=fstream-pdf#page=154)"
   },
   {
    "n": 57,
@@ -801,7 +806,8 @@ window.APP_EXAM_PAPERS['dtt-106-2-dtt3'] = {
     "②→①→④→③→⑤",
     "①→②→④→③→⑤"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) ②→①→④→③→⑤。先用分析桿選定置入途徑，再以三點定位記錄模型傾角。依此方向畫出最大豐隆線，用倒凹量規標定鉤尖位置，最後封閉妨礙置入的倒凹。\n❌ (A) 三點定位須在置入途徑選定後進行，測量固位倒凹也應在畫線後進行。\n❌ (B) ③與④顛倒。先畫出最大豐隆線，才能辨認其齦側的倒凹區並量測深度。\n❌ (D) ①與②顛倒。尚未選定置入途徑，就無從記錄要重現的模型傾角。\n📚 出處：[《McCracken’s Removable Partial Prosthodontics》〈Surveying〉](https://shop.elsevier.com/books/mccrackens-removable-partial-prosthodontics/carr/978-0-323-33990-2)"
   },
   {
    "n": 58,
@@ -939,7 +945,8 @@ window.APP_EXAM_PAPERS['dtt-106-2-dtt3'] = {
     "②→①→③→④→⑤",
     "③→④→⑤→②→①"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) ②→①→③→⑤→④。先選咬合器，用相容的面弓轉移上顎位置並固定上顎模型，再將顎間關係記錄穩定就位，據以定位下顎模型。\n❌ (A) 面弓需配合所選咬合器，且下顎定位前須先固定顎間關係記錄。\n❌ (C) ④與⑤顛倒。下顎模型須藉記錄重現它與上顎的相對位置。\n❌ (D) 面弓轉移提供上顎模型相對於咬合器鉸鏈軸的位置，因此①須早於③。\n📚 出處：[《Air Force Dental Laboratory Manual》〈Clasp-Retained Removable Partial Dentures〉模型裝戴程序](https://dentaltechnology.org/reference-library/air-force-dental-laboratory-manual/volume-1/chapter-08)"
   },
   {
    "n": 68,
@@ -1036,7 +1043,8 @@ window.APP_EXAM_PAPERS['dtt-106-2-dtt3'] = {
     "①④",
     "③④"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) ①④正確。包埋盒法可在口外使用熱聚合樹脂，樹脂聚合較完全，襯底有足夠強度，殘留單體較少，對黏膜的刺激也較小。\n❌ (A) ①正確，但②的貼合性仍受印模精度及聚合收縮影響，無法單憑包埋方式判定較佳。\n❌ (B) ④正確，但加熱聚合及冷卻會使基底尺寸變化，②並非此法固有的優點。\n❌ (D) 殘嵴有大倒凹時，硬質襯底容易卡入倒凹，反而妨礙義齒就位與取出，故③錯誤。\n📚 出處：[活動局部義齒襯底的聚合方式與殘留單體](https://jcda.ca/article/b84)、[熱聚合襯底的尺寸變化](https://www.jstage.jst.go.jp/article/jpr/68/4/68_JPR_D_24_00234/_pdf)"
   },
   {
    "n": 75,
@@ -1063,7 +1071,8 @@ window.APP_EXAM_PAPERS['dtt-106-2-dtt3'] = {
     "③→④→②→⑤→①",
     "②→④→⑤→①→③"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) ③→②→④→⑤→①。先在口內確認牙架完全就位，再於游離端製作樹脂印模基底。邊緣成形後以橡膠材料取印模，最後依新印模重新灌注原模型的游離端區。\n❌ (A) 修正模型須依新印模灌注，①應在⑤之後。\n❌ (C) ④與②顛倒。須先有樹脂基底，才有承載邊緣成形材料的位置。\n❌ (D) 口內試戴放得太晚。若牙架未完全就位，印模會記下牙架與殘嵴之間錯誤的位置關係。\n📚 出處：[游離端活動局部義齒的修正模型印模法](https://pmc.ncbi.nlm.nih.gov/articles/PMC3220079/)"
   },
   {
    "n": 77,
