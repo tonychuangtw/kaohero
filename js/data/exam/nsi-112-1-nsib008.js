@@ -322,7 +322,8 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsib008'] = {
     "NOT(a XOR b)"
    ],
    "a": 0,
-   "fig": "img/q/112070_952_1607_22.webp"
+   "fig": "img/q/112070_952_1607_22.webp",
+   "exp": "✅ (A) a、b 各自經過 NOT 閘，再送入 AND 閘。依德摩根定律，(NOT a) AND (NOT b) 等於 NOT(a OR b)，只有兩個輸入皆為 0 時才輸出 1。\n❌ (B) 當 a＝0、b＝1 時，NOT(a AND b) 輸出 1，圖中電路輸出 0。\n❌ (C) XOR 在兩輸入不同時輸出 1，圖中電路此時輸出 0。\n❌ (D) 兩輸入皆為 1 時，NOT(a XOR b) 輸出 1，圖中電路輸出 0。\n📚 出處：布林代數的德摩根定律與邏輯閘真值表"
   },
   {
    "n": 23,
@@ -571,7 +572,8 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsib008'] = {
     "No ＿＿＿ UnitCIS15 ＿＿＿ 5"
    ],
    "a": 1,
-   "fig": "img/q/112070_952_1607_40.webp"
+   "fig": "img/q/112070_952_1607_40.webp",
+   "exp": "✅ (B) WHERE Unit = 5 篩出 CIS15、CIS17、CIS51 三門課。SELECT No, Unit 指定只顯示課號與學分，因此結果有三列、兩欄。\n❌ (A) 多列出 CIS19 與 CIS52，兩門課的學分分別為 4 與 6，均不符合篩選條件。\n❌ (C) 三門課都符合條件，但多列出 SELECT 未指定的 Course-Name 欄。\n❌ (D) 只列出 CIS15，漏掉同為 5 學分的 CIS17 與 CIS51。\n📚 出處：SQL 查詢的 SELECT 欄位選取與 WHERE 資料列篩選"
   }
  ]
 };
