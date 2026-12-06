@@ -325,7 +325,8 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
     "Without the chief UN envoy's hard work, the carrot-and-stick strategy itself might not have brought about serious negotiations.",
     "With the carrot-and-stick strategy alone, serious negotiations did not result from the tireless efforts of the chief UN envoy."
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C)「had it not been for」是「if it had not been for」的倒裝，意為「若非」。若非聯合國首席特使的努力，光靠軟硬兼施的策略可能無法促成認真談判。\n❌ (A) 把「光靠策略可能不夠」改成特使只用這項策略推動談判。\n❌ (B)「effortlessly」意為「毫不費力」，與特使不懈的努力相反，原句也未說談判已完成。\n❌ (D) 否定特使的努力促成談判，顛倒了原句的因果關係。\n📚 出處：英語文法／過去反事實條件句與倒裝"
   },
   {
    "n": 23,
@@ -366,7 +367,8 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
     "Major cities in the world will be charged for causing heavy traffic on their streets and for contributing to the greenhouse effect.",
     "Major cities in the world begin to charge drivers for speed driving that contributes to greenhouse gas emissions."
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 最接近原意。道路交通是溫室氣體排放的重要來源，因此各大城市開始向駕駛收取壅塞費，藉此減少車流。\n❌ (B)「will be charged」表示城市將被收費，原句中城市是收費的一方。\n❌ (C) 同樣把城市當成付費者，還把交通壅塞說成城市被收費的理由。\n❌ (D) 把收取壅塞費誤解成對超速駕駛收費，原句未提車速。\n📚 出處：英語閱讀／因果連接詞「since」與交通詞彙「congestion charge」"
   },
   {
    "n": 26,
