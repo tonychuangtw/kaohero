@@ -320,7 +320,8 @@ window.APP_EXAM_PAPERS['slp-114-2-slp5'] = {
    ],
    "a": 2,
    "fig": "img/q/114100_105_0505_22.webp",
-   "needfig": true
+   "needfig": true,
+   "exp": "✅ (C) 「烤」的聲母由送氣的 [kʰ] 變成不送氣的 [k]，兩者都是軟顎塞音，只差送氣特徵。可用「烤／搞」練習聽辨與產出這項對比。\n❌ (A) 「烤」的聲母整個省略，須先練習在音節開頭發出聲母。\n❌ (B) 以 [t] 取代 [kʰ]，發音部位由軟顎移到齒齦，也失去送氣，涉及兩項差異。\n❌ (D) 兩個音節的聲母都換成 [n]，韻母也改變，單練送氣無法涵蓋這些錯誤。\n📚 出處：[構音與音韻介入：區辨特徵治療法](https://www.zu.edu.jo/UploadFile/Library/E_Books/Files/LibraryFile_171055_35.pdf#page=135)"
   },
   {
    "n": 23,
