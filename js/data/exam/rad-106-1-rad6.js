@@ -558,7 +558,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad6'] = {
     "123I-IBZM"
    ],
    "a": 1,
-   "fig": "img/q/106020_309_66_39.webp"
+   "fig": "img/q/106020_309_66_39.webp",
+   "exp": "✅ (B) ¹¹¹In-pentetreotide 可結合分化良好的神經內分泌腫瘤常表現的體抑素受體，使圖中肝區病灶顯影。藥物經腎臟排泄，膀胱也可見明顯活性。\n❌ (A) ⁹⁹ᵐTc-RBC 是標記紅血球，可藉延遲血池影像辨認肝血管瘤。\n❌ (C) ²⁰¹TlCl 的鉈離子可像鉀離子一樣被活細胞攝取，常用於心肌灌流造影。\n❌ (D) ¹²³I-IBZM 結合多巴胺 D₂ 類受體，用於評估腦部紋狀體。\n📚 出處：[SNM 體抑素受體閃爍造影指引：¹¹¹In-pentetreotide 的適應症與正常分布](https://snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2011/SRS_Final_V2_0.pdf)"
   },
   {
    "n": 40,
@@ -1003,7 +1004,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad6'] = {
     "V為 Compton backscatter"
    ],
    "a": 1,
-   "fig": "img/q/106020_309_66_71.webp"
+   "fig": "img/q/106020_309_66_71.webp",
+   "exp": "✅ (B) III 約在 50 keV，是單次康普頓散射傳給電子的最大能量（140 − 90.4 ≈ 49.6 keV）。這是連續譜的康普頓邊緣，稱為「康普頓峰」有誤。\n❌ (A) 碘的特性 X 光逸出晶體，偵測到的能量比主峰少約 28 keV，故 I 為碘逃逸峰。\n❌ (C) 散射角不同，電子獲得的能量也不同，形成 IV 所示的低能連續平台。\n❌ (D) 光子在晶體外經 180° 背向散射後，剩餘能量為 140／(1＋2×140／511) ≈ 90.4 keV，對應 V。\n📚 出處：[MIT 康普頓散射實驗：加馬能譜的康普頓邊緣與背向散射](https://stuff.mit.edu/afs/athena/course/22/22.09/lab_writeups/Compton.pdf)"
   },
   {
    "n": 72,
