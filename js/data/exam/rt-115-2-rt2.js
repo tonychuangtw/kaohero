@@ -781,7 +781,8 @@ window.APP_EXAM_PAPERS['rt-115-2-rt2'] = {
     "美國職業安全衛生署（OSHA）限制人員於環境暴露戊二醛濃度應低於 0.2 pbm"
    ],
    "a": 3,
-   "fig": "img/q/115090_313_0902_55.webp"
+   "fig": "img/q/115090_313_0902_55.webp",
+   "exp": "✅ (D) 美國聯邦 OSHA 未訂定戊二醛的法定容許暴露限值。0.2 ppm 是 NIOSH 建議的暴露上限，題圖也將 ppm 誤植為 pbm。\n❌ (A) 體外試驗曾觀察到鹼性戊二醛在 10 分鐘內殺死結核分枝桿菌。臨床器材消毒所需時間仍須依產品標示。\n❌ (B) 戊二醛蒸氣會刺激眼睛與鼻咽黏膜，可引起流淚、鼻腔或喉嚨不適。\n❌ (C) 一般鹼性配方活化後可使用約 14 天，部分穩定配方可達 28～30 天，期間仍須確認有效濃度。\n📚 出處：[OSHA〈醫院職業危害：戊二醛〉](https://www.osha.gov/etools/hospitals/hospital-wide-hazards/glutaraldehyde)、[CDC《醫療機構消毒與滅菌指引》「化學消毒劑：戊二醛」](https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/chemical-disinfectants.html)"
   },
   {
    "n": 56,
@@ -1046,7 +1047,8 @@ window.APP_EXAM_PAPERS['rt-115-2-rt2'] = {
     "竇性心搏過速 (sinus tachycardia)"
    ],
    "a": 2,
-   "fig": "img/q/115090_313_0902_74.webp"
+   "fig": "img/q/115090_313_0902_74.webp",
+   "exp": "✅ (C) 相鄰 R 波的間距忽長忽短，沒有重複規律。基線可見細小起伏，辨認不出一致的 P 波，符合心房顫動。\n❌ (A) 典型心房撲動可見等距、連續的鋸齒狀撲動波，本圖的基線起伏並無此規律。\n❌ (B) 心室頻脈通常呈現連續快速的寬 QRS 波群，本圖的 QRS 波群狹窄。\n❌ (D) 竇性心搏過速時，每個 QRS 波群前應有形態一致的竇性 P 波，且心律通常規則。\n📚 出處：[2023 ACC/AHA/ACCP/HRS《心房顫動診斷與處置指引》表 4「心房顫動的定義與心電圖特徵」](https://pmc.ncbi.nlm.nih.gov/articles/PMC11104284/)"
   },
   {
    "n": 75,
