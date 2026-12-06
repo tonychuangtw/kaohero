@@ -12,7 +12,7 @@
   python3 ~/TelegramClaude/kaoguhero/tools/gen_civil.py [gao|local] [--limit N]
 產出：out/<pid>.js、outimg/*.webp、<spec>-index.json、<spec>-skipped.json、figs.json
 """
-import os, re, sys, json, glob, collections
+import unicodedata, os, re, sys, json, glob, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import parse as P
 import parse_gao as G
@@ -97,6 +97,19 @@ SPECS = {
            'lvlkey': {1: 's'},
            'require': ('高考', '高等'), 'trackreq': '社會工作師', 'multi': True,
            'note': {1: '大學相關科系畢業；專業科目為申論 2 題加 40 題測驗'}},
+    # 心理師（2026-12-07 補收）：臨床、諮商兩種類科當兩個等別；專業科目是「申論 2 題＋測驗」混合卷，只收測驗。
+    # rows 的類科名前綴歷年不同（高考／高等／專技高考），盤點時已統一改成「臨床心理師_臨床心理師」這種寫法，等別看底線前面。
+    # 102～109 年一年兩次，110 年起一年一次（rows 帶 once，標題不寫第幾次）。工作目錄 ~/exam-pdfs/psy
+    'psy': {'cat': 'medical', 'exam': 'psy', 'prefix': 'psy', 'multi': True, 'fullparen': True,
+            'levels': [(1, '臨床心理師', ('臨床心理師',)), (2, '諮商心理師', ('諮商心理師',))],
+            'lvlkey': {1: 'psya', 2: 'psyb'},
+            'note': {1: '臨床心理所碩士以上；各科為申論加測驗，本站收測驗題',
+                     2: '諮商心理所碩士以上；各科為申論加測驗，本站收測驗題'}},
+    # 公共衛生師（2026-12-07 補收）：110 年首辦、一年一次，也是申論＋測驗混合卷。工作目錄 ~/exam-pdfs/phs
+    'phs': {'cat': 'medical', 'exam': 'phs', 'prefix': 'phs', 'multi': True, 'fullparen': True,
+            'levels': [(1, '公共衛生師', ('高考', '高等'))], 'trackreq': '公共衛生師',
+            'lvlkey': {1: 'phs'},
+            'note': {1: '公共衛生相關系所畢業；各科為申論加測驗，本站收測驗題'}},
     # 專技消防設備人員（2026-11-06 每日小更新補收；與地政士、驗船師同場，每年一次）：高考消防設備師、普考消防設備士
     # 收成同一種考試、兩個等別。專業科目是「申論＋測驗」混合卷，只收測驗；地政士專業科目全是申論，沒收。
     # 科目 key 前綴 f／h：index-spec 的 subjects 是全站共用命名空間，其他字母已被占用。
@@ -205,6 +218,7 @@ def canon(sn):
         return s.replace('(', '（').replace(')', '）').strip() or sn.strip()
     s = re.sub(r'[（(](?![一二三四五六七八九十]\s*[）)])[^（()）]*[）)]', '', s)
     if SPEC.get('cutopen'): s = re.sub(r'[（(][^（()）]*$', '', s)     # 只對新收的考試開（舊考試重跑不換 key）；平臺把長說明截斷、沒有右括號（司法特考 海巡法規(包括…大陸礁層）
+    if SPEC.get('fullparen'): s = s.replace('(', '（').replace(')', '）')     # 總論(一) 與 特論（一）統一成全形
     return s.strip() or sn.strip()
 
 
@@ -224,6 +238,7 @@ def key_of(reg, lvl, name):
     return reg[k]['key']
 
 
+CODE_ONCE = set()     # 那年只辦一次的考試代碼（rows 檔帶 once），multi 的標題不寫「第幾次」
 CODE_NTH = {}     # 考試代碼 → 次別（一年兩次的考試，rows 檔裡寫 nth；沒寫就是 1）
 
 
@@ -233,12 +248,14 @@ def papers_of(work):
     for fn in sorted(glob.glob(os.path.join(work, 'rows-*.json'))):
         d = json.load(open(fn))
         CODE_NTH[d['code']] = int(d.get('nth') or 1)
+        if d.get('once'): CODE_ONCE.add(d['code'])
         roc = int(os.path.basename(fn)[5:8])
         seen = collections.OrderedDict()
         for c, cn, s, sn in d['rows']:
-            e = seen.setdefault(s, {'c': c, 'cn': cn, 'sn': sn, 'tracks': []})
+            # 兩位數科目代碼各類科會重複（111 年臨床／諮商心理師都是 11～66），只認代碼會整個類科消失
+            e = seen.setdefault((s, re.sub(r'包括|[\s（）()、，,「」]', '', sn)), {'c': c, 'cn': cn, 'sn': sn, 'tracks': []})
             if cn and cn not in e['tracks']: e['tracks'].append(cn)
-        for s, e in seen.items():
+        for (s, _), e in seen.items():
             cn = e['cn']
             # SPEC['require'] 會把同一次考試裡別種考試的類科擋掉，而平臺列出來的第一個類科
             # 剛好是被擋掉那種的話（例：國文一卷同時掛在鐵路高員三級與警察三等底下，鐵路排前面），
@@ -288,6 +305,7 @@ def main():
             if os.path.exists('pdf/%s_%s_%s_a.pdf' % (r[1], r[2], r[4]))]
     dup = collisions(rows)
     done, skipped, figs = [], [], []
+    pdfmap = {}                  # pid → PDF／圖檔前綴，補圖、回頭查原卷用
     made = set()      # 真的成卷的科目 key；只登記過但整個家族都沒收進來的（例：導遊阿拉伯語整批解析失敗）
                       # 不寫進索引，否則站上會多一個點進去沒有卷的科目
     tracks = collections.defaultdict(lambda: collections.defaultdict(set))   # lvl → 類科 → {key}
@@ -388,7 +406,8 @@ def main():
         lvname = [x[1] for x in SPEC['levels'] if x[0] == lvl][0]
         paper = {'id': pid, 'cat': SPEC['cat'], 'exam': SPEC['exam'], 'stage': lvl,
                  'roc': roc, 'nth': nth, 'code': code, 'subj': key,
-                 'title': ('%d 年第%s次　%s' % (roc, '一二三'[nth - 1], name)) if SPEC.get('multi')
+                 'title': ('%d 年　%s' % (roc, name)) if code in CODE_ONCE else
+                          ('%d 年第%s次　%s' % (roc, '一二三'[nth - 1], name)) if SPEC.get('multi')
                           else '%d 年　%s　%s' % (roc, lvname, name),
                  'subjName': name,
                  'src': '考選部考畢試題查詢平臺公開之試題與標準答案',
@@ -397,8 +416,10 @@ def main():
               'window.APP_EXAM_PAPERS = window.APP_EXAM_PAPERS || {};\n'
               "window.APP_EXAM_PAPERS['%s'] = %s;\n") % (
               paper['title'], len(qs), pid, json.dumps(paper, ensure_ascii=False, indent=1))
+        # 舊 PDF 把「不行理列」寫成相容區字碼（U+F900 起），看起來一樣但搜尋找不到
+        js = re.sub('[\uf900-\ufaff]', lambda m: unicodedata.normalize('NFKC', m.group(0)), js)
         open(os.path.join('out', pid + '.js'), 'w', encoding='utf-8').write(js)
-        done.append([pid, len(qs)])
+        done.append([pid, len(qs)]); pdfmap[pid] = '%s_%s_%s' % (code, c, s)
         made.add(key)
         if limit and len(done) >= limit: break
     save_reg(reg)
@@ -410,6 +431,7 @@ def main():
     idx['levels'] = [{'no': no, 'name': nm, 'note': SPEC['note'][no]} for no, nm, _ in SPEC['levels']]
     json.dump(idx, open('%s-index.json' % spec_name, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     json.dump(skipped, open('%s-skipped.json' % spec_name, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump(pdfmap, open('%s-pdf.json' % spec_name, 'w', encoding='utf-8'), indent=0)
     json.dump(figs, open('figs.json', 'w', encoding='utf-8'), ensure_ascii=False)
     print('成卷 %d、題 %d、需裁圖 %d、跳過 %d' % (
         len(done), sum(n for _, n in done), len(figs), len(skipped)))

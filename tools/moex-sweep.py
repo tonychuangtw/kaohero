@@ -8,11 +8,15 @@
   python3 tools/moex-sweep.py <工作目錄> [S|Q|M] [--has-answer|--essay|清單.json]
 產出：pdf/<code>_<c>_<s>_{a,q,m}.pdf、sweep-<t>.log
 """
-import sys, os, json, glob, time
+import re, sys, os, json, glob, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import moexlib as M
 
 TAG = {'Q': 'q', 'S': 'a', 'M': 'm'}
+
+def moexkey(sn):
+    return re.sub(r'包括|[\s（）()、，,「」]', '', sn)
+
 
 def picks(work):
     """[(code, c, s, sn, cn)]：每個 (code, s) 取第一個類科"""
@@ -21,8 +25,9 @@ def picks(work):
         d = json.load(open(fn))
         seen = set()
         for c, cn, s, sn in d['rows']:
-            if s in seen: continue
-            seen.add(s)
+            k = (s, moexkey(sn))   # 兩位數科目代碼各類科會重複（111 年臨床／諮商心理師都是 11～66），要連名稱一起認
+            if k in seen: continue
+            seen.add(k)
             out.append((d['code'], c, s, sn, cn))
     return out
 

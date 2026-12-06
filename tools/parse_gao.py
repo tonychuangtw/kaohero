@@ -24,7 +24,9 @@ QNUM = re.compile(r'(?m)^([ \t]*)([\ue0c6-\ue0cf])')
 # 教檢卷「閱讀下文後，回答 1-5 題」
 PSG = re.compile(r'請依下(?:文|列)(?:短文)?回答第\s*(\d+)\s*題至第\s*(\d+)\s*題[：:]?'
                  r'|閱讀下(?:文|列短文)後?[，,]?\s*回答\s*(\d+)\s*[-–~－至]\s*(\d+)\s*題')
-TESTPART = re.compile(r'乙[、,]\s*測驗(?:題)?部分')
+# 111 年起電腦化測驗的混合卷寫「一、申論題…二、測驗題」，兩段都從 1 編號；不切掉申論，
+# 題數剛好對、整卷答案卻往後錯位（2026-12-07 心理師 111-1 起）
+TESTPART = re.compile(r'乙[、,]\s*測驗(?:題)?部分|(?m:^[ \t\f]*[二三][、,.．]\s*測驗題(?=[ \t\r]*$|\s*1\s*[.．]))')
 # parse.py 的表頭過濾沒收「頁次」，它會混進題目段落把選項拆解弄壞（115 法學第 45 題）
 PAGEHDR = re.compile(r'^\s*(?:(頁\s*次|代\s*號|類\s*科|科\s*目)\s*[：:]|\d+\s*年公務人員|全一張|全一頁|[（(]背面[）)])')
 
@@ -251,6 +253,15 @@ def _cut_plain(body, wide, expect):
     return out
 
 
+def _overlap(qs):
+    """選項 D 的開頭又出現在下一題題幹開頭的題數（兩題切重疊了）。"""
+    n = 0
+    for a, b in zip(qs, qs[1:]):
+        d = (a.get('o') or [''])[-1].strip(); s = (b.get('q') or '').strip()
+        if len(d) >= 14 and len(s) >= 10 and d[:12] == s[:12]: n += 1
+    return 1 if n >= 3 else 0
+
+
 def _one(pdf, expect, layout):
     t = P.text(pdf, layout=layout)
     t = QNUM.sub(lambda m: '%s%d. ' % (m.group(1), ord(m.group(2)) - 0xE0C6 + 1), t)
@@ -268,9 +279,13 @@ def _one(pdf, expect, layout):
             best = qs; break
         if best is None or len(qs) > len(best): best = qs
     if expect and (len(best) != expect or any(q.get('needfig') for q in best)):
-        for fn in (lambda: _cut_nonum(body, flat), lambda: _cut_plain(body, wide, expect)):
+        # 題號抓得齊、只是有幾題要裁圖的卷，不可以換成 _cut_nonum：它看不到題號，
+        # 會把每題選項 D 跟下一題題幹切在一起（2026-12-07 心理師 102-1 整卷中招）
+        fns = [lambda: _cut_plain(body, wide, expect)]
+        if len(best) != expect: fns.insert(0, lambda: _cut_nonum(body, flat))
+        for fn in fns:
             qs = fn()
-            if len(qs) == expect and not any(q.get('needfig') for q in qs):
+            if len(qs) == expect and not _overlap(qs) and not any(q.get('needfig') for q in qs):
                 best = qs; break
     _attach_tail(best)
     _attach_psg(best, body, flat)

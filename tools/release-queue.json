@@ -2502,5 +2502,404 @@
    "day": "2026-12-06"
   }
  ],
- "preparing": []
+ "preparing": [
+  {
+   "name": "115 年心理師",
+   "pids": [
+    "psy-115-1-psya001",
+    "psy-115-1-psya002",
+    "psy-115-1-psya003",
+    "psy-115-1-psya004",
+    "psy-115-1-psya005",
+    "psy-115-1-psya006",
+    "psy-115-1-psyb001",
+    "psy-115-1-psyb002",
+    "psy-115-1-psyb003",
+    "psy-115-1-psyb004",
+    "psy-115-1-psyb005",
+    "psy-115-1-psyb006"
+   ]
+  },
+  {
+   "name": "115 年公共衛生師",
+   "pids": [
+    "phs-115-1-phs001",
+    "phs-115-1-phs003",
+    "phs-115-1-phs004",
+    "phs-115-1-phs005",
+    "phs-115-1-phs006"
+   ]
+  },
+  {
+   "name": "114 年心理師",
+   "pids": [
+    "psy-114-1-psya001",
+    "psy-114-1-psya002",
+    "psy-114-1-psya003",
+    "psy-114-1-psya004",
+    "psy-114-1-psya005",
+    "psy-114-1-psya006",
+    "psy-114-1-psyb001",
+    "psy-114-1-psyb002",
+    "psy-114-1-psyb003",
+    "psy-114-1-psyb004",
+    "psy-114-1-psyb005",
+    "psy-114-1-psyb006"
+   ]
+  },
+  {
+   "name": "114 年公共衛生師",
+   "pids": [
+    "phs-114-1-phs001",
+    "phs-114-1-phs002",
+    "phs-114-1-phs003",
+    "phs-114-1-phs004",
+    "phs-114-1-phs005",
+    "phs-114-1-phs006"
+   ]
+  },
+  {
+   "name": "113 年心理師",
+   "pids": [
+    "psy-113-1-psya001",
+    "psy-113-1-psya002",
+    "psy-113-1-psya003",
+    "psy-113-1-psya004",
+    "psy-113-1-psya005",
+    "psy-113-1-psya006",
+    "psy-113-1-psyb001",
+    "psy-113-1-psyb002",
+    "psy-113-1-psyb003",
+    "psy-113-1-psyb004",
+    "psy-113-1-psyb005",
+    "psy-113-1-psyb006"
+   ]
+  },
+  {
+   "name": "113 年公共衛生師",
+   "pids": [
+    "phs-113-1-phs001",
+    "phs-113-1-phs002",
+    "phs-113-1-phs003",
+    "phs-113-1-phs004",
+    "phs-113-1-phs005",
+    "phs-113-1-phs006"
+   ]
+  },
+  {
+   "name": "112 年心理師",
+   "pids": [
+    "psy-112-1-psya001",
+    "psy-112-1-psya002",
+    "psy-112-1-psya003",
+    "psy-112-1-psya004",
+    "psy-112-1-psya005",
+    "psy-112-1-psya006",
+    "psy-112-1-psyb001",
+    "psy-112-1-psyb002",
+    "psy-112-1-psyb003",
+    "psy-112-1-psyb004",
+    "psy-112-1-psyb005",
+    "psy-112-1-psyb006"
+   ]
+  },
+  {
+   "name": "112 年公共衛生師",
+   "pids": [
+    "phs-112-1-phs001",
+    "phs-112-1-phs003",
+    "phs-112-1-phs004",
+    "phs-112-1-phs005",
+    "phs-112-1-phs006"
+   ]
+  },
+  {
+   "name": "111 年心理師",
+   "pids": [
+    "psy-111-1-psya001",
+    "psy-111-1-psya002",
+    "psy-111-1-psya003",
+    "psy-111-1-psya004",
+    "psy-111-1-psya005",
+    "psy-111-1-psya006",
+    "psy-111-1-psyb001",
+    "psy-111-1-psyb002",
+    "psy-111-1-psyb003",
+    "psy-111-1-psyb004",
+    "psy-111-1-psyb005",
+    "psy-111-1-psyb006"
+   ]
+  },
+  {
+   "name": "111 年公共衛生師",
+   "pids": [
+    "phs-111-1-phs001",
+    "phs-111-1-phs002",
+    "phs-111-1-phs003",
+    "phs-111-1-phs004",
+    "phs-111-1-phs005",
+    "phs-111-1-phs006"
+   ]
+  },
+  {
+   "name": "110 年心理師",
+   "pids": [
+    "psy-110-1-psya001",
+    "psy-110-1-psya002",
+    "psy-110-1-psya003",
+    "psy-110-1-psya004",
+    "psy-110-1-psya005",
+    "psy-110-1-psya006",
+    "psy-110-1-psyb001",
+    "psy-110-1-psyb002",
+    "psy-110-1-psyb003",
+    "psy-110-1-psyb004",
+    "psy-110-1-psyb005",
+    "psy-110-1-psyb006"
+   ]
+  },
+  {
+   "name": "110 年公共衛生師",
+   "pids": [
+    "phs-110-1-phs001",
+    "phs-110-1-phs002",
+    "phs-110-1-phs003",
+    "phs-110-1-phs004",
+    "phs-110-1-phs005",
+    "phs-110-1-phs006"
+   ]
+  },
+  {
+   "name": "109 年心理師",
+   "pids": [
+    "psy-109-1-psya001",
+    "psy-109-1-psya002",
+    "psy-109-1-psya003",
+    "psy-109-1-psya004",
+    "psy-109-1-psya005",
+    "psy-109-1-psya006",
+    "psy-109-1-psyb001",
+    "psy-109-1-psyb002",
+    "psy-109-1-psyb003",
+    "psy-109-1-psyb004",
+    "psy-109-1-psyb005",
+    "psy-109-1-psyb006",
+    "psy-109-2-psya001",
+    "psy-109-2-psya002",
+    "psy-109-2-psya003",
+    "psy-109-2-psya004",
+    "psy-109-2-psya005",
+    "psy-109-2-psya006",
+    "psy-109-2-psyb001",
+    "psy-109-2-psyb002",
+    "psy-109-2-psyb003",
+    "psy-109-2-psyb004",
+    "psy-109-2-psyb005",
+    "psy-109-2-psyb006"
+   ]
+  },
+  {
+   "name": "108 年心理師",
+   "pids": [
+    "psy-108-1-psya001",
+    "psy-108-1-psya002",
+    "psy-108-1-psya003",
+    "psy-108-1-psya004",
+    "psy-108-1-psya005",
+    "psy-108-1-psya006",
+    "psy-108-1-psyb001",
+    "psy-108-1-psyb002",
+    "psy-108-1-psyb003",
+    "psy-108-1-psyb004",
+    "psy-108-1-psyb005",
+    "psy-108-1-psyb006",
+    "psy-108-2-psya001",
+    "psy-108-2-psya002",
+    "psy-108-2-psya003",
+    "psy-108-2-psya004",
+    "psy-108-2-psya005",
+    "psy-108-2-psya006",
+    "psy-108-2-psyb001",
+    "psy-108-2-psyb002",
+    "psy-108-2-psyb003",
+    "psy-108-2-psyb004",
+    "psy-108-2-psyb005",
+    "psy-108-2-psyb006"
+   ]
+  },
+  {
+   "name": "107 年心理師",
+   "pids": [
+    "psy-107-1-psya001",
+    "psy-107-1-psya002",
+    "psy-107-1-psya003",
+    "psy-107-1-psya004",
+    "psy-107-1-psya005",
+    "psy-107-1-psya006",
+    "psy-107-1-psyb001",
+    "psy-107-1-psyb002",
+    "psy-107-1-psyb003",
+    "psy-107-1-psyb004",
+    "psy-107-1-psyb005",
+    "psy-107-1-psyb006",
+    "psy-107-2-psya001",
+    "psy-107-2-psya002",
+    "psy-107-2-psya003",
+    "psy-107-2-psya004",
+    "psy-107-2-psya005",
+    "psy-107-2-psya006",
+    "psy-107-2-psyb001",
+    "psy-107-2-psyb002",
+    "psy-107-2-psyb003",
+    "psy-107-2-psyb004",
+    "psy-107-2-psyb005",
+    "psy-107-2-psyb006"
+   ]
+  },
+  {
+   "name": "106 年心理師",
+   "pids": [
+    "psy-106-1-psya001",
+    "psy-106-1-psya002",
+    "psy-106-1-psya003",
+    "psy-106-1-psya004",
+    "psy-106-1-psya005",
+    "psy-106-1-psya006",
+    "psy-106-1-psyb001",
+    "psy-106-1-psyb002",
+    "psy-106-1-psyb003",
+    "psy-106-1-psyb004",
+    "psy-106-1-psyb005",
+    "psy-106-1-psyb006",
+    "psy-106-2-psya001",
+    "psy-106-2-psya002",
+    "psy-106-2-psya003",
+    "psy-106-2-psya004",
+    "psy-106-2-psya005",
+    "psy-106-2-psya006",
+    "psy-106-2-psyb001",
+    "psy-106-2-psyb002",
+    "psy-106-2-psyb003",
+    "psy-106-2-psyb004",
+    "psy-106-2-psyb005",
+    "psy-106-2-psyb006"
+   ]
+  },
+  {
+   "name": "105 年心理師",
+   "pids": [
+    "psy-105-1-psya001",
+    "psy-105-1-psya002",
+    "psy-105-1-psya003",
+    "psy-105-1-psya004",
+    "psy-105-1-psya005",
+    "psy-105-1-psya006",
+    "psy-105-1-psyb001",
+    "psy-105-1-psyb002",
+    "psy-105-1-psyb003",
+    "psy-105-1-psyb004",
+    "psy-105-1-psyb005",
+    "psy-105-1-psyb006",
+    "psy-105-2-psya001",
+    "psy-105-2-psya002",
+    "psy-105-2-psya003",
+    "psy-105-2-psya004",
+    "psy-105-2-psya005",
+    "psy-105-2-psya006",
+    "psy-105-2-psyb001",
+    "psy-105-2-psyb002",
+    "psy-105-2-psyb003",
+    "psy-105-2-psyb004",
+    "psy-105-2-psyb005",
+    "psy-105-2-psyb006"
+   ]
+  },
+  {
+   "name": "104 年心理師",
+   "pids": [
+    "psy-104-1-psya001",
+    "psy-104-1-psya002",
+    "psy-104-1-psya003",
+    "psy-104-1-psya004",
+    "psy-104-1-psya005",
+    "psy-104-1-psya006",
+    "psy-104-1-psyb001",
+    "psy-104-1-psyb002",
+    "psy-104-1-psyb003",
+    "psy-104-1-psyb004",
+    "psy-104-1-psyb005",
+    "psy-104-1-psyb006",
+    "psy-104-2-psya001",
+    "psy-104-2-psya002",
+    "psy-104-2-psya003",
+    "psy-104-2-psya004",
+    "psy-104-2-psya005",
+    "psy-104-2-psya006",
+    "psy-104-2-psyb001",
+    "psy-104-2-psyb002",
+    "psy-104-2-psyb003",
+    "psy-104-2-psyb004",
+    "psy-104-2-psyb005",
+    "psy-104-2-psyb006"
+   ]
+  },
+  {
+   "name": "103 年心理師",
+   "pids": [
+    "psy-103-1-psya001",
+    "psy-103-1-psya002",
+    "psy-103-1-psya003",
+    "psy-103-1-psya004",
+    "psy-103-1-psya005",
+    "psy-103-1-psya006",
+    "psy-103-1-psyb001",
+    "psy-103-1-psyb002",
+    "psy-103-1-psyb003",
+    "psy-103-1-psyb004",
+    "psy-103-1-psyb005",
+    "psy-103-1-psyb006",
+    "psy-103-2-psya001",
+    "psy-103-2-psya002",
+    "psy-103-2-psya003",
+    "psy-103-2-psya004",
+    "psy-103-2-psya005",
+    "psy-103-2-psya006",
+    "psy-103-2-psyb001",
+    "psy-103-2-psyb002",
+    "psy-103-2-psyb003",
+    "psy-103-2-psyb004",
+    "psy-103-2-psyb005",
+    "psy-103-2-psyb006"
+   ]
+  },
+  {
+   "name": "102 年心理師",
+   "pids": [
+    "psy-102-1-psya001",
+    "psy-102-1-psya002",
+    "psy-102-1-psya003",
+    "psy-102-1-psya004",
+    "psy-102-1-psya005",
+    "psy-102-1-psya006",
+    "psy-102-1-psyb001",
+    "psy-102-1-psyb002",
+    "psy-102-1-psyb003",
+    "psy-102-1-psyb004",
+    "psy-102-1-psyb005",
+    "psy-102-1-psyb006",
+    "psy-102-2-psya001",
+    "psy-102-2-psya002",
+    "psy-102-2-psya003",
+    "psy-102-2-psya004",
+    "psy-102-2-psya005",
+    "psy-102-2-psya006",
+    "psy-102-2-psyb001",
+    "psy-102-2-psyb002",
+    "psy-102-2-psyb003",
+    "psy-102-2-psyb004",
+    "psy-102-2-psyb005",
+    "psy-102-2-psyb006"
+   ]
+  }
+ ]
 }
