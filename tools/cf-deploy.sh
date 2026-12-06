@@ -34,16 +34,19 @@ node tools/release-hidden-assets.js "$filters/pages" "$filters/images" || exit 1
 touch "$R2DONE"
 NEW=$(LC_ALL=C comm -23 <(ls img/q | LC_ALL=C sort) <(LC_ALL=C sort -u "$R2DONE" "$filters/images"))
 if [ -n "$NEW" ]; then
-  n=0; fail=0
   # 金鑰經檔案描述子給 curl，不放命令列參數（ps、systemctl status 會整串印出來）
-  while read -r f; do
-    [ -z "$f" ] && continue
-    code=$(curl -s -o /dev/null -w '%{http_code}' -X PUT \
+  # 3 張同時傳：一張約 0.8 秒，再多會撞 Cloudflare API 每 5 分 1,200 次的上限（整批 429）
+  put() {
+    local code
+    code=$(curl -s -m 60 -o /dev/null -w '%{http_code}' -X PUT \
       -H @<(printf 'Authorization: Bearer %s' "$CF_PAGES_TOKEN") -H "Content-Type: image/webp" \
-      --data-binary @"img/q/$f" \
-      "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/r2/buckets/$BUCKET/objects/q/$f")
-    if [ "$code" = 200 ]; then echo "$f" >> "$R2DONE"; n=$((n+1)); else fail=$((fail+1)); fi
-  done <<< "$NEW"
+      --data-binary @"img/q/$1" \
+      "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/r2/buckets/$BUCKET/objects/q/$1")
+    if [ "$code" = 200 ]; then echo "$1" >> "$R2DONE"; echo ok; else echo "bad $code"; fi
+  }
+  export -f put; export BUCKET R2DONE
+  res=$(printf '%s\n' "$NEW" | xargs -d '\n' -P 3 -I{} bash -c 'put "$1"' _ {})
+  n=$(grep -c '^ok' <<< "$res"); fail=$(grep -c '^bad' <<< "$res")
   log "R2 上傳 $n 張、失敗 $fail 張"
   [ $fail -gt 0 ] && exit 1
 fi
