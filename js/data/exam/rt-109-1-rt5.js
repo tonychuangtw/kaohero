@@ -748,7 +748,8 @@ window.APP_EXAM_PAPERS['rt-109-1-rt5'] = {
     "氣胸持續由胸管漏氣"
    ],
    "a": 3,
-   "fig": "img/q/109020_313_55_53.webp"
+   "fig": "img/q/109020_313_55_53.webp",
+   "exp": "✅ (D) 容積－時間曲線在呼氣末停於零線上方，下一次吸氣前才突然歸零，表示測得的呼出量小於吸入量。病人有血氣胸，最可能是部分氣體由受傷的肺漏入胸膜腔，再經胸管排出。\n❌ (A) 氣管血塊使氣道阻力上升，定流量送氣時會使尖峰吸氣壓升高，難以解釋圖中的漏氣波形。\n❌ (B) 支氣管痙攣會使呼氣延長，典型表現是下一次吸氣開始時仍有呼氣流量。\n❌ (C) 肺水腫使肺順應性下降，送入相同潮氣量需要較高的平台壓，無法解釋呼氣末的容積落差。\n📚 出處：呼吸器容積－時間曲線的漏氣判讀。[《Rapid Interpretation of Ventilator Waveforms》〈Leaks〉](https://criticalcare.cooperhealth.org/fellows/wp-content/uploads/sites/4/2019/07/Rapid-Interpretation-of-Ventilator-Waveform.pdf#page=114)"
   },
   {
    "n": 54,
