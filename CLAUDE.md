@@ -230,6 +230,25 @@ node tools/set-psg.js /tmp/psg.json --write && node tools/exp-skip-drop.js --rea
 - 克漏字題原本是 `needfig` 空白題（圖只裁到選項列），set-psg 從 layout 那行切出選項文字、拿掉 needfig／fig
 - 2026-10-04 救回 1,622 題（245 卷）、克漏字補選項 496 題、切掉黏住的選項尾巴 297 處
 
+## 轉檔毛病：先跑檢查，再對原卷修（2026-12-07）
+
+`node test/lint.js [--all]` 列出全站（含待上架）的轉檔毛病，訊息寫怎麼修；`test/test.js` 會擋已上架卷。新收考試抄進站後先跑到沒輸出再開 worker。
+相容區漢字由 `tools/clean_compat.py` 處理，四支 gen 與 set-exp 寫檔時已自動轉。
+
+**字形還原**：文字層的圈號全變成同一個字、或韓文變亂字時，字形編號還在。用 pymupdf `page.get_texttrace()`，每個字元的 `c[1]` 是字形編號：
+MingLiU 圈號 33627＝①…33636＝⑩；韓文 Batang 的字碼＝字形編號＋36266。換別的字型要先拿看得懂的字對一次。
+
+檢查抓不到、要知道的：
+- **pymupdf、Pillow 在 `~/.venvs/pdf`**，系統 python 沒有。重建：`python3 -m venv ~/.venvs/pdf && ~/.venvs/pdf/bin/pip install pymupdf pillow numpy`
+- **`pdftotext` 卡住不動**：腳本讀到不存在的檔會等 stdin，呼叫時加 `timeout` 與 `</dev/null`
+- **圖掛成別卷的**：`tools/pid-pdf.json` 指到補辦場的 PDF（中醫 106 年第二次）。裁完要抽看題幹是否一致
+- **裁出來的圖帶到下一題**：題組共用圖會被裁進上一題，要切掉並掛到後面幾題
+- **畫底線、公式、結構式**在文字層看不到：整題裁圖掛 `q.fig`，文字保留；選項本身是圖才用 `needfig`
+- **重裁同名圖，線上還是舊圖**：R2 補傳只比檔名。先拿 `~/.cache/kaohero-deploy.lock`，從 `~/.cache/kaohero-r2.list` 刪掉那幾個檔名，再 `CF_WAIT=1 bash tools/cf-deploy.sh --force`
+- **一次加幾千張圖，部署會晚很久**：圖一張一張傳，全部傳完才部署網頁（`cf-deploy.log` 久沒新行，先看 `wc -l ~/.cache/kaohero-r2.list` 有沒有在增加）
+- **改題庫要拿 `~/.cache/kaohero-exp-commit.lock`**，測過就提交。放著不提交，worker 測試失敗時會 `git checkout` 把那卷退回舊版（12/07 放射線器材學 112 年第二次）
+- 醫師 PDF 在 `~/exam-pdfs/doc`，考選部的類科名帶「高考_」前綴
+
 ## 申論題庫（2026-09-24，Tony「付費用戶申論題可批改」的第一段）
 
 申論卷沒有標準答案，選擇題那套收不進來；改成另一個題庫：`#/essays`（科目列表）、`#/essay/<key>`（歷年題目＋原卷 PDF 連結＋參考架構）。
