@@ -587,7 +587,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judb002'] = {
     "reduces"
    ],
    "a": 0,
-   "psg": "When initiating a conversation, note how close you are standing to the person opposite you. Personal space is an essential concept in many cultures, and how much or little you give often 41 the first impression you make. 42 , in most Western nations, locals do not like standing close to one another. In these countries, it is customary for people to back away when they feel their space has been 43 . On the other hand, South Americans stand in close 44 to one another. When you are meeting one of them, keep in mind that it’s 45 to step backwards during a conversation. A good rule of thumb is to stand at least an arm’s length away from your speaking partner."
+   "psg": "When initiating a conversation, note how close you are standing to the person opposite you. Personal space is an essential concept in many cultures, and how much or little you give often 41 the first impression you make. 42 , in most Western nations, locals do not like standing close to one another. In these countries, it is customary for people to back away when they feel their space has been 43 . On the other hand, South Americans stand in close 44 to one another. When you are meeting one of them, keep in mind that it’s 45 to step backwards during a conversation. A good rule of thumb is to stand at least an arm’s length away from your speaking partner.",
+   "exp": "✅ (A)「affects」意為「影響」。談話時給對方多少空間，會影響對方對你的第一印象，印象可能好也可能壞。\n❌ (B)「upsets」可指「使人心煩」，但此處受詞是「第一印象」，並非感到不安的人。\n❌ (C)「defeats」指「擊敗」，第一印象不是可被擊敗的對手。\n❌ (D)「reduces」指「減少」，文中沒有說第一印象的程度會降低。\n📚 出處：英語詞彙與搭配｜動詞「affect」與名詞片語「first impression」"
   },
   {
    "n": 42,
@@ -601,7 +602,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judb002'] = {
     "At least"
    ],
    "a": 2,
-   "psg": "When initiating a conversation, note how close you are standing to the person opposite you. Personal space is an essential concept in many cultures, and how much or little you give often 41 the first impression you make. 42 , in most Western nations, locals do not like standing close to one another. In these countries, it is customary for people to back away when they feel their space has been 43 . On the other hand, South Americans stand in close 44 to one another. When you are meeting one of them, keep in mind that it’s 45 to step backwards during a conversation. A good rule of thumb is to stand at least an arm’s length away from your speaking partner."
+   "psg": "When initiating a conversation, note how close you are standing to the person opposite you. Personal space is an essential concept in many cultures, and how much or little you give often 41 the first impression you make. 42 , in most Western nations, locals do not like standing close to one another. In these countries, it is customary for people to back away when they feel their space has been 43 . On the other hand, South Americans stand in close 44 to one another. When you are meeting one of them, keep in mind that it’s 45 to step backwards during a conversation. A good rule of thumb is to stand at least an arm’s length away from your speaking partner.",
+   "exp": "✅ (C)「For example」意為「舉例來說」。前句談個人空間的重要性，接著以多數西方國家的交談習慣為例。\n❌ (A)「In contrast」用於對照。文中到介紹南美人的習慣時，才開始比較兩者的差異。\n❌ (B)「In conclusion」用於總結，後句則引入具體事例。\n❌ (D)「At least」表示「至少」，無法表達此處的舉例關係。\n📚 出處：英語篇章銜接｜舉例、對照與總結的轉折語"
   },
   {
    "n": 43,
@@ -615,7 +617,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judb002'] = {
     "provided"
    ],
    "a": 1,
-   "psg": "When initiating a conversation, note how close you are standing to the person opposite you. Personal space is an essential concept in many cultures, and how much or little you give often 41 the first impression you make. 42 , in most Western nations, locals do not like standing close to one another. In these countries, it is customary for people to back away when they feel their space has been 43 . On the other hand, South Americans stand in close 44 to one another. When you are meeting one of them, keep in mind that it’s 45 to step backwards during a conversation. A good rule of thumb is to stand at least an arm’s length away from your speaking partner."
+   "psg": "When initiating a conversation, note how close you are standing to the person opposite you. Personal space is an essential concept in many cultures, and how much or little you give often 41 the first impression you make. 42 , in most Western nations, locals do not like standing close to one another. In these countries, it is customary for people to back away when they feel their space has been 43 . On the other hand, South Americans stand in close 44 to one another. When you are meeting one of them, keep in mind that it’s 45 to step backwards during a conversation. A good rule of thumb is to stand at least an arm’s length away from your speaking partner.",
+   "exp": "✅ (B)「violated」意為「受到侵犯」。對方站得太近時，人們覺得個人空間受到侵犯，因此往後退。\n❌ (A)「observed」可指「受到觀察」或「受到遵守」，均無法表達對方越界的意思。\n❌ (C)「induced」指「被引發」，常用於反應或狀態，與個人空間不搭。\n❌ (D)「provided」指「獲得提供」，與因空間不足而後退的情境不合。\n📚 出處：英語詞彙與搭配｜「violate someone’s personal space」的被動用法"
   },
   {
    "n": 44,
@@ -629,7 +632,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judb002'] = {
     "prominence"
    ],
    "a": 2,
-   "psg": "When initiating a conversation, note how close you are standing to the person opposite you. Personal space is an essential concept in many cultures, and how much or little you give often 41 the first impression you make. 42 , in most Western nations, locals do not like standing close to one another. In these countries, it is customary for people to back away when they feel their space has been 43 . On the other hand, South Americans stand in close 44 to one another. When you are meeting one of them, keep in mind that it’s 45 to step backwards during a conversation. A good rule of thumb is to stand at least an arm’s length away from your speaking partner."
+   "psg": "When initiating a conversation, note how close you are standing to the person opposite you. Personal space is an essential concept in many cultures, and how much or little you give often 41 the first impression you make. 42 , in most Western nations, locals do not like standing close to one another. In these countries, it is customary for people to back away when they feel their space has been 43 . On the other hand, South Americans stand in close 44 to one another. When you are meeting one of them, keep in mind that it’s 45 to step backwards during a conversation. A good rule of thumb is to stand at least an arm’s length away from your speaking partner.",
+   "exp": "✅ (C)「in close proximity to」是固定搭配，表示「與……距離很近」，呼應前文對談話距離的比較。\n❌ (A)「animosity」指「敵意」，描述人際態度，無法表示站立距離。\n❌ (B)「allocation」指「分配」，通常用於資源或名額，與站位無關。\n❌ (D)「prominence」指「顯著、突出」，無法表示兩人彼此靠近。\n📚 出處：英語固定片語｜表示空間距離的「in close proximity to」"
   },
   {
    "n": 45,
@@ -643,7 +647,8 @@ window.APP_EXAM_PAPERS['jud-112-1-judb002'] = {
     "rebellious"
    ],
    "a": 1,
-   "psg": "When initiating a conversation, note how close you are standing to the person opposite you. Personal space is an essential concept in many cultures, and how much or little you give often 41 the first impression you make. 42 , in most Western nations, locals do not like standing close to one another. In these countries, it is customary for people to back away when they feel their space has been 43 . On the other hand, South Americans stand in close 44 to one another. When you are meeting one of them, keep in mind that it’s 45 to step backwards during a conversation. A good rule of thumb is to stand at least an arm’s length away from your speaking partner."
+   "psg": "When initiating a conversation, note how close you are standing to the person opposite you. Personal space is an essential concept in many cultures, and how much or little you give often 41 the first impression you make. 42 , in most Western nations, locals do not like standing close to one another. In these countries, it is customary for people to back away when they feel their space has been 43 . On the other hand, South Americans stand in close 44 to one another. When you are meeting one of them, keep in mind that it’s 45 to step backwards during a conversation. A good rule of thumb is to stand at least an arm’s length away from your speaking partner.",
+   "exp": "✅ (B)「disrespectful」意為「失禮的」。依短文所述，對方習慣靠近交談，此時往後退可能被理解為不尊重對方。\n❌ (A)「contagious」指「會傳染的、具感染力的」，文中未談疾病或情緒的傳播。\n❌ (C)「militant」指「鬥爭性強的」，後退並未表現出對抗態度。\n❌ (D)「rebellious」指「叛逆的」，文中沒有反抗權威的意思。\n📚 出處：英語語境選詞｜人際禮儀形容詞「disrespectful」"
   },
   {
    "n": 46,
