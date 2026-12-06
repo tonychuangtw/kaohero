@@ -532,7 +532,8 @@ window.APP_EXAM_PAPERS['rad-113-1-rad3'] = {
     "signal uniformity"
    ],
    "a": 1,
-   "fig": "img/q/113020_309_33_37.webp"
+   "fig": "img/q/113020_309_33_37.webp",
+   "exp": "✅ (B) 圖中三組亮孔由左至右逐漸變小，孔距也縮短。觀察同一橫列或直行中的四個孔能否逐一分辨，即可評估水平與垂直方向的高對比空間解析度。\n❌ (A) 切層厚度準確度需量測斜坡在影像上形成的亮帶長度，再換算實際切層厚度。\n❌ (C) 射頻中心頻率校準是利用磁振訊號的頻譜找出共振峰，據以設定中心頻率。\n❌ (D) 訊號均勻度需在假體內成分均一的區域比較最高與最低訊號強度。\n📚 出處：美國放射學會（ACR）《Large and Medium Phantom Test Guidance》〈High-Contrast Spatial Resolution〉。"
   },
   {
    "n": 38,
