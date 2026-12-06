@@ -237,7 +237,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad6'] = {
     "I-NaI18 18"
    ],
    "a": 0,
-   "fig": "img/q/115090_309_0605_16.webp"
+   "fig": "img/q/115090_309_0605_16.webp",
+   "exp": "✅ (A) ⁹⁹ᵐTc-MIBI 是親脂性陽離子，受膜電位驅動而聚集於粒線體，無法藉其攝取判斷鈉／碘同向轉運蛋白（NIS）的活性。\n❌ (B) 高鎝酸根（⁹⁹ᵐTcO₄⁻）可由 NIS 運入細胞，因此能以加馬攝影偵測腫瘤。\n❌ (C) ¹²³I-NaI 解離出的碘離子可由 NIS 攝取，並以 SPECT 造影。\n❌ (D) ¹²⁴I-NaI 同樣提供可由 NIS 攝取的碘離子，且 ¹²⁴I 可放出正子，適合 PET 造影。\n📚 出處：[鈉／碘同向轉運蛋白的受質與報導基因造影](https://www.jacc.org/doi/full/10.1016/j.jacc.2008.06.051)"
   },
   {
    "n": 17,
@@ -473,7 +474,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad6'] = {
     "惡性細胞一般富含葡萄糖-6-磷酸酵素（glucose-6-phosphatase）",
     "¹⁸F-FDG-6-phosphate 會大量累積滯留在癌細胞內"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 惡性細胞並非普遍富含葡萄糖-6-磷酸酶。此酵素會使 FDG-6-磷酸去磷酸化，讓游離的 FDG 得以離開細胞，降低滯留量。\n❌ (A) 許多惡性腫瘤、轉移灶及活化的發炎細胞都會增加葡萄糖攝取，因此皆可呈現 FDG 高攝取。\n❌ (B) ¹⁸F-FDG 經葡萄糖轉運蛋白進入細胞後，由己糖激酶轉成 ¹⁸F-FDG-6-磷酸。\n❌ (D) FDG-6-磷酸難以繼續進行糖解，也難以穿過細胞膜，因此可在許多癌細胞內累積。\n📚 出處：[¹⁸F-FDG 的細胞攝取、磷酸化與代謝滯留](https://pmc.ncbi.nlm.nih.gov/articles/PMC1505592/)"
   },
   {
    "n": 34,
@@ -785,7 +787,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad6'] = {
     "¹²⁹I"
    ],
    "a": 3,
-   "fig": "img/q/115090_309_0605_55.webp"
+   "fig": "img/q/115090_309_0605_55.webp",
+   "exp": "✅ (D) ¹²⁹I 與 ¹²⁵I 放出的低能光子能量相近，且 ¹²⁹I 半衰期長，可長期作為 ¹²⁵I 計數能窗的校正源。\n❌ (A) ²²⁶Ra 主要放出 α 粒子，其約 186 keV 的加馬射線也高於 ¹²⁵I 的光子能量。\n❌ (B) ⁶⁸Ge 的子核 ⁶⁸Ga 放出正子，產生的 511 keV 互毀光子遠高於 ¹²⁵I 的計數能窗。\n❌ (C) ¹³⁷Cs 射源的主要加馬光峰約為 662 keV，與 ¹²⁵I 約 27～35 keV 的光子能量相差甚遠。\n📚 出處：[加馬計數器的低能光子校正與 ¹²⁹I 模擬標準源](https://nucleus.iaea.org/sites/orpnet/training/InternalDosimetry_old/Shared%20Documents/Fin_Unit5_Direct%20Methods_Indiv_Monitoring_LA.pdf#page=10)"
   },
   {
    "n": 56,
