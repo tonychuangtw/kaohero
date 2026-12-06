@@ -695,7 +695,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad3'] = {
     "⁶⁰₂₇Co→⁶⁰₂₈Ni＋⁰₋₁β＋ν̄＋γ",
     "⁶⁰₂₈Ni＋⁰₋₁e→⁶⁰₂₇Co＋ν＋γ"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 反應爐中的穩定鈷-59 捕獲一個中子後放出 γ 光子，形成鈷-60。質量數由 59 增至 60，原子序仍為 27。\n❌ (A) 鐵-57 受 α 粒子撞擊後放出質子，雖可生成鈷-60，但這類帶電粒子反應並非常規量產方法。\n❌ (C) 鈷-60 經 β⁻ 衰變成鎳-60，此過程會消耗鈷-60。\n❌ (D) 鎳-60 是穩定核種，無法經自發性電子捕獲變成鈷-60。\n📚 出處：放射性核種製備－中子活化與輻射捕獲反應（n,γ）"
   },
   {
    "n": 50,
@@ -809,7 +810,8 @@ window.APP_EXAM_PAPERS['rad-107-1-rad3'] = {
    ],
    "a": 0,
    "fig": "img/q/107020_309_33_57.webp",
-   "needfig": true
+   "needfig": true,
+   "exp": "✅ (A) 機架右上方標有「Biograph 16」，是整合式 PET/CT。PET 顯示示蹤劑在體內的分布，CT 提供對應的解剖位置。\n❌ (B) 圖中為 CT 模擬定位機，利用 X 光取得放射治療規劃所需的斷層影像。\n❌ (C) 圖中為螺旋斷層放射治療機，環形機架內的直線加速器可繞病人旋轉照射。\n❌ (D) 圖中可見開放式機架，機頭懸在病床上方，與 PET/CT 讓病床穿過環形掃描孔的構造不同。\n📚 出處：PET/CT 融合造影與放射治療設備辨識。[Siemens Biograph PET/CT 系列](https://www.siemens-healthineers.com/molecular-imaging/pet-ct)、[Accuray 螺旋斷層放射治療原理](https://www.accuray.com/tomotherapy/tomotherapy-history/)"
   },
   {
    "n": 58,
