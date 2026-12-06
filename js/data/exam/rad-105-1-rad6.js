@@ -595,7 +595,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad6'] = {
    "type": "single",
    "q": "使用99mTc-DMSA進行腎臟核醫檢查，可診斷下列何種疾病？",
    "o": [
-    "輸 管腎盂阻 （ureteropelvic junction obstruction）",
+    "輸尿管腎盂阻塞（ureteropelvic junction obstruction）",
     "異位腎（ectopic kidney）",
     "腎結石（renal stone）",
     "腎血管性高血壓（renovascular hypertension）"

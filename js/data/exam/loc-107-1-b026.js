@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['loc-107-1-b026'] = {
     "I + CN-",
     "-H ＿＿＿ H ＿＿＿ + CNH3C ＿＿＿ Cl"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107190_435_2902_1.webp"
   },
   {
    "n": 2,
@@ -53,7 +54,8 @@ window.APP_EXAM_PAPERS['loc-107-1-b026'] = {
     "N",
     "NN ＿＿＿ CH2CH3"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107190_435_2902_3.webp"
   },
   {
    "n": 4,
@@ -202,7 +204,8 @@ window.APP_EXAM_PAPERS['loc-107-1-b026'] = {
     "NO2COCH3 ＿＿＿ COCH3",
     "Li, NH3, EtOH"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107190_435_2902_13.webp"
   },
   {
    "n": 14,

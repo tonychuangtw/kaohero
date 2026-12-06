@@ -317,7 +317,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med3'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下 何種藥物 可使用於non-ST elevation myocardial infarction或 穩定心絞痛患者？",
+   "q": "下列何種藥物不可使用於non-ST elevation myocardial infarction或不穩定心絞痛患者？",
    "o": [
     "aspirin",
     "low-molecular-weight heparin",

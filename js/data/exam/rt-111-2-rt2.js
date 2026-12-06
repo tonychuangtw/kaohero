@@ -1043,7 +1043,8 @@ window.APP_EXAM_PAPERS['rt-111-2-rt2'] = {
     "陽離子差增加",
     "動脈血氣體分析變化結果與大量灌注normal saline無關"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/111100_313_22_74.webp"
   },
   {
    "n": 75,

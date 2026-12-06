@@ -196,7 +196,8 @@ window.APP_EXAM_PAPERS['gao-113-1-g005'] = {
     "Y＝√(KL)",
     "Y＝K＋L"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/113080_319_0807_13.webp"
   },
   {
    "n": 14,

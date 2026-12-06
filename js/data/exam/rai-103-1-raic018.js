@@ -406,7 +406,8 @@ window.APP_EXAM_PAPERS['rai-103-1-raic018'] = {
     "K30 ≥ 15 kg/cm3",
     "MR ≥ 150 kg/m3"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103070_909_1805_28.webp"
   },
   {
    "n": 29,

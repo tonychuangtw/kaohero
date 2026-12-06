@@ -124,7 +124,8 @@ window.APP_EXAM_PAPERS['loc-110-1-b026'] = {
     "+",
     "+O O OHO"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110190_438_3002_8.webp"
   },
   {
    "n": 9,
@@ -215,7 +216,8 @@ window.APP_EXAM_PAPERS['loc-110-1-b026'] = {
     "IIIH ＿＿＿ BrBr ＿＿＿ H ＿＿＿ Br ＿＿＿ H H ＿＿＿ Br",
     "IV ＿＿＿ H ＿＿＿ BrH ＿＿＿ H ＿＿＿ HI ＿＿＿ II ＿＿＿ III ＿＿＿ IV"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110190_438_3002_14.webp"
   },
   {
    "n": 15,
@@ -242,7 +244,8 @@ window.APP_EXAM_PAPERS['loc-110-1-b026'] = {
     "II < I < III < IV NH2",
     "II < III < I < IVNNO2I II III IV"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110190_438_3002_16.webp"
   },
   {
    "n": 17,

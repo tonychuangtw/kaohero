@@ -221,7 +221,8 @@ window.APP_EXAM_PAPERS['rt-106-1-rt6'] = {
     "Matrix metalloprotease",
     "TGF-β1"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106020_313_66_15.webp"
   },
   {
    "n": 16,

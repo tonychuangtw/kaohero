@@ -95,7 +95,8 @@ window.APP_EXAM_PAPERS['rad-112-1-rad5'] = {
     "48",
     "55"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/112020_309_55_6.webp"
   },
   {
    "n": 7,

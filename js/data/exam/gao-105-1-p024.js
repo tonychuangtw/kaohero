@@ -40,7 +40,8 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
     "一對外消旋型混合產物",
     "內消旋型產物和一對外消旋型混合產物"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105080_445_2007_2.webp"
   },
   {
    "n": 3,
@@ -159,7 +160,8 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
     "H3CH2 C O CH2CH3 2 CH3CH2OH(2) H3O+O (1) C6H5MgBr OH",
     "H2C CH2 (2) H3O +"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105080_445_2007_10.webp"
   },
   {
    "n": 11,
@@ -385,7 +387,8 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
     "3",
     "4"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105080_445_2007_25.webp"
   }
  ]
 };

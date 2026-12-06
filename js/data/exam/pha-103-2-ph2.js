@@ -419,7 +419,8 @@ window.APP_EXAM_PAPERS['pha-103-2-ph2'] = {
     "Hc＞Hd",
     "Hd＞Ha"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/103090_310_22_29.webp"
   },
   {
    "n": 30,

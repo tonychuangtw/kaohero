@@ -110,7 +110,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot5'] = {
     "貝萊嬰兒發展量表（Bayley Scales of Infant Development）",
     "嬰兒動作評估測驗（Movement Assessment of Infant）",
     "兒童動作評估組合（Movement Assessment Battery for Children）",
-    "皮巴迪動作發展 表（Peabody Developmental Motor Scales）"
+    "皮巴迪動作發展量表（Peabody Developmental Motor Scales）"
    ],
    "a": 2,
    "exp": "✅ (C) 兒童動作評估組合（Movement Assessment Battery for Children, MABC）適用年齡為4～12歲，2歲兒童不適用。\n❌ (A) 貝萊嬰兒發展量表（BSID）適用於1～42個月嬰兒，可用於2歲。\n❌ (B) 嬰兒動作評估測驗（MAI）適用於0～12個月，較適用於小嬰兒，非2歲首選但仍涵蓋相關範圍。\n❌ (D) 皮巴迪動作發展量表（PDMS）適用0～5歲，可用於2歲。\n📚 出處：小兒職能治療學；兒童標準化動作評估工具適用年齡"

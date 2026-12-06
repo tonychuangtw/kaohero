@@ -847,7 +847,8 @@ window.APP_EXAM_PAPERS['rt-113-2-rt1'] = {
     "pH < 7.4",
     "PaCO2 上升"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/113090_313_11_60.webp"
   },
   {
    "n": 61,
@@ -874,7 +875,8 @@ window.APP_EXAM_PAPERS['rt-113-2-rt1'] = {
     "PaCO 上升，[HCO -]下降2 3",
     "PaCO 下降，[HCO -]下降2 3"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/113090_313_11_62.webp"
   },
   {
    "n": 63,

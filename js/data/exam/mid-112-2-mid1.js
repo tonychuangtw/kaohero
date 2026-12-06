@@ -81,7 +81,8 @@ window.APP_EXAM_PAPERS['mid-112-2-mid1'] = {
     "HCO -",
     "H2CO3"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112100_310_11_5.webp"
   },
   {
    "n": 6,

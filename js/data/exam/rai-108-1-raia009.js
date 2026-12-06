@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raia009'] = {
     "u× v ≤ u v",
     "u•v ≤ u v"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108070_703_2203_1.webp"
   },
   {
    "n": 2,
@@ -127,7 +128,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raia009'] = {
     "− 17ei (π −tan (0.25))",
     "17ei (π −tan (0.25))"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108070_703_2203_8.webp"
   },
   {
    "n": 9,
@@ -169,7 +171,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raia009'] = {
     "－23+14i",
     "－23－14i"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108070_703_2203_11.webp"
   },
   {
    "n": 12,
@@ -182,7 +185,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raia009'] = {
     "xy = 2 − cos( x )",
     "xy = 2 + cos( x)2 2dy d2y"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108070_703_2203_12.webp"
   },
   {
    "n": 13,
@@ -209,7 +213,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raia009'] = {
     "φ = y 2 + x 2 e −4 x",
     "φ = y 2 + x 4e−4 x"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108070_703_2203_14.webp"
   },
   {
    "n": 15,
@@ -222,7 +227,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raia009'] = {
     "a0 ⎛⎜1 + x 4 + ... ⎞⎟ + a1 ⎛⎜ x + x 2 + x 3 + ⎞1 1 1 1x 4 + ... ⎟ ，其中 a0 , a1 為常數⎝ 12 ⎠ ⎝ 2 3 24 ⎠⎛ 1 ⎞ ⎛ 1 1 1 4 ⎞",
     "a 0 ⎜1 − x 4 + ... ⎟ + a1 ⎜ x + x 2 + x 3 + x + ... ⎟ ，其中 a0 , a1 為常數⎝ 12 ⎠ ⎝ 2 6 24 ⎠6s"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108070_703_2203_15.webp"
   },
   {
    "n": 16,
@@ -277,7 +283,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raia009'] = {
     "⎪1,",
     "x≥2⎩"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108070_703_2203_19.webp"
   },
   {
    "n": 20,

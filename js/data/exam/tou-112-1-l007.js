@@ -992,7 +992,8 @@ window.APP_EXAM_PAPERS['tou-112-1-l007'] = {
     "östlich um",
     "im Osten von"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/112040_504_0404_70.webp"
   },
   {
    "n": 71,

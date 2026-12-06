@@ -380,7 +380,8 @@ window.APP_EXAM_PAPERS['rai-112-1-raib006'] = {
     "xx = 5, yy = 3",
     "xx = 3, yy = 5"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/112070_807_1606_26.webp"
   },
   {
    "n": 27,
@@ -463,7 +464,8 @@ window.APP_EXAM_PAPERS['rai-112-1-raib006'] = {
     "300 200",
     "300 400"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112070_807_1606_32.webp"
   },
   {
    "n": 33,

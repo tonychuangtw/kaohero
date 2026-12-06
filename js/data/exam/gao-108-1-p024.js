@@ -309,7 +309,8 @@ window.APP_EXAM_PAPERS['gao-108-1-p024'] = {
     "NHCH3",
     "O"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108090_447_1807_20.webp"
   },
   {
    "n": 21,

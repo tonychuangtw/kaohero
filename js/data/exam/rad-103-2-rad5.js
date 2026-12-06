@@ -740,7 +740,8 @@ window.APP_EXAM_PAPERS['rad-103-2-rad5'] = {
     "皮膚下中心軸各點之劑量近似於Kerma",
     "通過照射面積的光子總數相等"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103090_308_55_52.webp"
   },
   {
    "n": 53,
@@ -801,10 +802,10 @@ window.APP_EXAM_PAPERS['rad-103-2-rad5'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "依據ICRU的定義，子宮頸癌腔內近接放射治療計畫所考慮的直腸劑量參考點， 從正面X光片（frontal radiograph） 看位於何處？",
+   "q": "依據ICRU的定義，子宮頸癌腔內近接放射治療計畫所考慮的直腸劑量參考點，若從正面X光片（frontal radiograph）來看位於何處？",
    "o": [
     "位於tandem下方",
-    "位於 個ovoid 中間",
+    "位於兩個ovoid 中間",
     "位於陰道壁後方5 mm",
     "位於膀胱壁後方5 mm"
    ],
@@ -814,7 +815,7 @@ window.APP_EXAM_PAPERS['rad-103-2-rad5'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "下列近接治 所使用的射源中，何者只會釋放光子？",
+   "q": "下列近接治療所使用的射源中，何者只會釋放光子？",
    "o": [
     "137Cs",
     "198Au",
@@ -869,7 +870,7 @@ window.APP_EXAM_PAPERS['rad-103-2-rad5'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "光子射束經過楔形濾器（wedge）後，則下 敘述何者正確？",
+   "q": "光子射束經過楔形濾器（wedge）後，則下列敘述何者正確？",
    "o": [
     "衰減低能光子，造成射束軟化（softening）",
     "產生光電效應，造成射束軟化（softening）",

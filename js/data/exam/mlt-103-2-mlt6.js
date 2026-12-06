@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt6'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "下 何者是細菌對quinolones類抗生素產生抗藥性的可能原因？①DNA gyrase 產生突變②革蘭氏陰性菌胞外膜porin結構改變 ③細菌細胞膜上藥物輸出幫浦（drug efflux pump）表現增加",
+   "q": "下列何者是細菌對quinolones類抗生素產生抗藥性的可能原因？①DNA gyrase 產生突變②革蘭氏陰性菌胞外膜porin結構改變 ③細菌細胞膜上藥物輸出幫浦（drug efflux pump）表現增加",
    "o": [
     "僅①②",
     "僅②③",

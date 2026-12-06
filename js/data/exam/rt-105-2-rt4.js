@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下 那一種通氣型態為支持型（supported）呼吸？",
+   "q": "下列那一種通氣型態為支持型（supported）呼吸？",
    "o": [
     "病人自行引發及終止呼吸，但吸氣限制由呼吸器決定",
     "病人自行引發呼吸，吸氣限制及終止由呼吸器決定",
@@ -832,7 +832,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "下列有關使用過高的吐氣末陽壓（PEEP），對正常心臟功能病人生 作用及影響的敘述，何者正確？ ① 低腦內壓 ②低胸內壓 ③ 低 ④ 低心輸出 ⑤增加肺動脈阻 ⑥增加血壓",
+   "q": "下列有關使用過高的吐氣末陽壓（PEEP），對正常心臟功能病人生理作用及影響的敘述，何者正確？ ①降低腦內壓 ②降低胸內壓 ③降低尿量④降低心輸出量⑤增加肺動脈阻力⑥增加血壓",
    "o": [
     "僅③④⑤",
     "僅③⑤⑥",
@@ -954,11 +954,11 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "使用高頻 振盪通氣（high frequency oscillatory ventilation）時，主要是依靠下列何者來增加氧合功能？",
+   "q": "使用高頻率振盪通氣（high frequency oscillatory ventilation）時，主要是依靠下列何者來增加氧合功能？",
    "o": [
     "提高平均氣道壓（mean airway pressure）",
-    "提高潮氣 （tidal volume）",
-    "減少氣 速（flow rate）",
+    "提高潮氣量（tidal volume）",
+    "減少氣流流速（flow rate）",
     "縮短吸氣時間（inspiratory time）"
    ],
    "a": 0,

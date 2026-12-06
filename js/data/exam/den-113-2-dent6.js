@@ -942,7 +942,8 @@ window.APP_EXAM_PAPERS['den-113-2-dent6'] = {
     "100",
     "10"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/113090_304_66_66.webp"
   },
   {
    "n": 67,

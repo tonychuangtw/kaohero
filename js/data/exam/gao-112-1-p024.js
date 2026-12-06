@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['gao-112-1-p024'] = {
     "(E)-2-Hydroxymethyl-2-butenoic acid",
     "(E)-3-Hydroxymethyl-2-butenoic acid"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112090_451_3118_1.webp"
   },
   {
    "n": 2,
@@ -158,7 +159,8 @@ window.APP_EXAM_PAPERS['gao-112-1-p024'] = {
     "B<A<D<E<C",
     "E<C<A<D<B"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112090_451_3118_10.webp"
   },
   {
    "n": 11,
@@ -187,7 +189,8 @@ window.APP_EXAM_PAPERS['gao-112-1-p024'] = {
     "O",
     "OOO"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/112090_451_3118_12.webp"
   },
   {
    "n": 13,
@@ -200,7 +203,8 @@ window.APP_EXAM_PAPERS['gao-112-1-p024'] = {
     "OsO4, NMO",
     "1. Hg(OAc)2, H2O2. NaBH4"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112090_451_3118_13.webp"
   },
   {
    "n": 14,

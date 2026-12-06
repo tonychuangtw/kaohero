@@ -880,7 +880,8 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
     "Saudara di rumah",
     "Istri dan tetangga di rumah"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107040_212_0417_62.webp"
   },
   {
    "n": 63,

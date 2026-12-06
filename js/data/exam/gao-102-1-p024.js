@@ -98,7 +98,8 @@ window.APP_EXAM_PAPERS['gao-102-1-p024'] = {
     "4",
     "5"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102090_443_1907_6.webp"
   },
   {
    "n": 7,
@@ -142,7 +143,8 @@ window.APP_EXAM_PAPERS['gao-102-1-p024'] = {
     "H2 N",
     "HCCH22CHCCH CH22COCO22HH ＿＿＿ N C ＿＿＿ CH2CH2CO2H"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/102090_443_1907_9.webp"
   },
   {
    "n": 10,
@@ -187,7 +189,8 @@ window.APP_EXAM_PAPERS['gao-102-1-p024'] = {
     "NCCH3",
     "NC ＿＿＿ CH3H3CH2C ＿＿＿ CH2CH3"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102090_443_1907_12.webp"
   },
   {
    "n": 13,
@@ -348,7 +351,8 @@ window.APP_EXAM_PAPERS['gao-102-1-p024'] = {
     "化合物 B 的鹼性大於化合物 A；化合物 C 的鹼性大於化合物 D",
     "化合物 B 的鹼性大於化合物 A；化合物 D 的鹼性大於化合物 C"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/102090_443_1907_23.webp"
   },
   {
    "n": 24,

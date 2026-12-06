@@ -40,7 +40,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic015'] = {
     "0.6",
     "0.3−4"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110070_908_2114_2.webp"
   },
   {
    "n": 3,
@@ -176,7 +177,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic015'] = {
     "－Y 與 Y－Y",
     "V－V 與 －"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110070_908_2114_12.webp"
   },
   {
    "n": 13,
@@ -203,7 +205,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic015'] = {
     "T－雙 V",
     "U－雙"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110070_908_2114_14.webp"
   },
   {
    "n": 15,

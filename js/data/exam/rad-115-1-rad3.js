@@ -576,7 +576,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad3'] = {
     "I thyroid scan",
     "I MIBG scan"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115020_309_0602_40.webp"
   },
   {
    "n": 41,
@@ -589,7 +590,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad3'] = {
     "Mo / Tc188 188",
     "W / Re"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115020_309_0602_41.webp"
   },
   {
    "n": 42,
@@ -785,7 +787,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad3'] = {
     "2.2×10-30",
     "3.3×10"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/115020_309_0602_55.webp"
   },
   {
    "n": 56,

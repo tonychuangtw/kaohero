@@ -464,7 +464,8 @@ window.APP_EXAM_PAPERS['rai-112-1-raic014'] = {
     "v1 + v2 = 30 2 sin(100t + 225°)V",
     "v1 + v2 = 30 2 sin(100t + 90°)V"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112070_907_2108_31.webp"
   },
   {
    "n": 32,

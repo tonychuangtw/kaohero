@@ -70,7 +70,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raia009'] = {
     "-6",
     "0∫"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102080_708_2205_4.webp"
   },
   {
    "n": 5,

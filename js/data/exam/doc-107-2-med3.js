@@ -314,9 +314,9 @@ window.APP_EXAM_PAPERS['doc-107-2-med3'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "黃疸是 床上常 的症 。有一個20 歲 輕男性，無任何肝臟病史，門診主訴 健康檢查中，發現血清 Bilirubin 2.9/0.5 ㎎/dL（Total/Direct, reference value:＜1.0/＜0.3 mg/dL），其他肝功能檢查都正常，血清 肝炎標誌都是陰性反應； 學檢查無 常，沒有搔癢症狀。下 何種診斷最有可能？",
+   "q": "黃疸是臨床上常見的症狀。有一個20 歲年輕男性，無任何肝臟病史，門診主訴例行健康檢查中，發現血清 Bilirubin 2.9/0.5 ㎎/dL（Total/Direct, reference value:＜1.0/＜0.3 mg/dL），其他肝功能檢查都正常，血清 肝炎標誌都是陰性反應；理學檢查無異常，沒有搔癢症狀。下列何種診斷最有可能？",
    "o": [
-    "肝內膽汁滯 （Cholestasis）",
+    "肝內膽汁滯留（Cholestasis）",
     "Dubin-Johnson Syndrome",
     "Gilbert's Syndrome",
     "Rotor Syndrome"

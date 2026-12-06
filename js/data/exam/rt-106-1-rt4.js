@@ -877,7 +877,8 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
     "更換成高頻振盪通氣（HFOV）",
     "增加 PEEP，維持 PIP 不變，補充 NaHCO3 至正常 pH 值"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106020_313_44_62.webp"
   },
   {
    "n": 63,

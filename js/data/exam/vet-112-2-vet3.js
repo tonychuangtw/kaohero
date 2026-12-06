@@ -1073,7 +1073,8 @@ window.APP_EXAM_PAPERS['vet-112-2-vet3'] = {
     "PCO2的改變稱為呼吸性異常，需較長的時間進行代償作用",
     "PCO2的改變稱為呼吸性異常，可於數分鐘內完成代償作用"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/112100_314_33_76.webp"
   },
   {
    "n": 77,
@@ -1100,7 +1101,8 @@ window.APP_EXAM_PAPERS['vet-112-2-vet3'] = {
     "hyperchloremia",
     "pH下降"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/112100_314_33_78.webp"
   },
   {
    "n": 79,

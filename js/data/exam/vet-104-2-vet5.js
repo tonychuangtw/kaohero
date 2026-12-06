@@ -61,11 +61,11 @@ window.APP_EXAM_PAPERS['vet-104-2-vet5'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下 有關Bordetella bronchiseptica 的敘述，何者錯誤？",
+   "q": "下列有關Bordetella bronchiseptica 的敘述，何者錯誤？",
    "o": [
-    "該菌為具運動性之革 氏陰性短桿菌",
+    "該菌為具運動性之革蘭氏陰性短桿菌",
     "與Pasteurella multocida可引起萎縮性鼻炎",
-    "毒力株具有凝集血球能",
+    "毒力株具有凝集血球能力",
     "無法在MacConkey 培養基上生長"
    ],
    "a": 3
@@ -74,7 +74,7 @@ window.APP_EXAM_PAPERS['vet-104-2-vet5'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下 那一種細菌 是屬於螺旋菌目（Spirochaetales）？",
+   "q": "下列那一種細菌不是屬於螺旋菌目（Spirochaetales）？",
    "o": [
     "Leptospira Tarassovi",
     "Campylobacter coli",

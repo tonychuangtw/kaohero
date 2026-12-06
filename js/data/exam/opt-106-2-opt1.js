@@ -423,10 +423,10 @@ window.APP_EXAM_PAPERS['opt-106-2-opt1'] = {
    "type": "single",
    "q": "下列關於視覺傳導途徑的順序，何者錯誤？",
    "o": [
-    "感光細胞（photoreceptor）Æ雙極神經細胞（bipolar cell）",
-    "視網膜神經節細胞（retinal ganglion cell）Æ視神經（optic nerve）",
-    "視徑（optic tract）Æ視交叉（optic chiasm）",
-    "外側膝狀核（lateral geniculate body）Æ視放射（optic radiation）"
+    "感光細胞（photoreceptor）→雙極神經細胞（bipolar cell）",
+    "視網膜神經節細胞（retinal ganglion cell）→視神經（optic nerve）",
+    "視徑（optic tract）→視交叉（optic chiasm）",
+    "外側膝狀核（lateral geniculate body）→視放射（optic radiation）"
    ],
    "a": 2
   },

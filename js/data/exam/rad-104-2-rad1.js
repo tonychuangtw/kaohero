@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad1'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "關於前庭系統（vestibular system）中毛細胞（hair cell）的敘述，下 何者最正確？",
+   "q": "關於前庭系統（vestibular system）中毛細胞（hair cell）的敘述，下列何者最正確？",
    "o": [
     "身體靜止時，所有毛細胞均產生去極化（depolarization）",
     "當身體瞬間加速時，所有毛細胞會因彎曲，產生去極化（depolarization）",

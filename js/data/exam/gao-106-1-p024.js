@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['gao-106-1-p024'] = {
     "互相為結構異構物",
     "相同化合物"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106090_442_1607_1.webp"
   },
   {
    "n": 2,
@@ -226,7 +227,8 @@ window.APP_EXAM_PAPERS['gao-106-1-p024'] = {
     "NH2",
     "HOOC ＿＿＿ COOH ＿＿＿ H 2N"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106090_442_1607_14.webp"
   },
   {
    "n": 15,

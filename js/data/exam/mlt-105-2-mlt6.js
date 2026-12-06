@@ -706,7 +706,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt6'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下 何者是細菌對aminoglycosides類抗生素產生抗藥性的可能原因？",
+   "q": "下列何者是細菌對aminoglycosides類抗生素產生抗藥性的可能原因？",
    "o": [
     "細胞壁合成前驅物質（precursors）產生突變",
     "β-lactamase產生",
@@ -720,7 +720,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt6'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "下 何種抗菌劑不屬於macrolides類？",
+   "q": "下列何種抗菌劑不屬於macrolides類？",
    "o": [
     "erythromycin",
     "streptomycin",

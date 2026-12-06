@@ -100,7 +100,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raia009'] = {
     "9",
     "11"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106070_705_2103_6.webp"
   },
   {
    "n": 7,
@@ -113,7 +114,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raia009'] = {
     "− e4",
     "− e3"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106070_705_2103_7.webp"
   },
   {
    "n": 8,
@@ -139,7 +141,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raia009'] = {
     "若 q = 1 ，則此級數可能收斂也可能發散",
     "若此級數收斂，則其級數和（sum of the series）為 1/(1-q)"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106070_705_2103_9.webp"
   },
   {
    "n": 10,
@@ -208,7 +211,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raia009'] = {
     "2",
     "3s"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/106070_705_2103_14.webp"
   },
   {
    "n": 15,
@@ -261,7 +265,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raia009'] = {
     "1",
     "5"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106070_705_2103_18.webp"
   },
   {
    "n": 19,
@@ -274,7 +279,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raia009'] = {
     "⎩ 0,",
     "elsewhere"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106070_705_2103_19.webp"
   },
   {
    "n": 20,

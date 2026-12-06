@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['den-107-1-dent5'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下 有關生理靜止位置（physiological rest position）的敘述，何者正確？",
+   "q": "下列有關生理靜止位置（physiological rest position）的敘述，何者正確？",
    "o": [
     "製作全口義齒時，最常用來決定水平的顎間關係（horizontal jaw relation）",
     "此位置容易受到頭、頸部姿勢的影響",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['den-107-1-dent5'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "在建立全口義齒的上、下顎咬合關係時的臨床步驟，下列順序何者最為合理？ ①決定咬合垂直高（occlusal vertical dimension） ②決定上、下顎水平關係 ③以咬合堤（occlusal rim）紀錄咬合平面的位置 ④決定髁頭導引（condylar guidance） ⑤建立咬合模式（occlusal scheme）",
+   "q": "在建立全口義齒的上、下顎咬合關係時的臨床步驟，下列順序何者最為合理？ ①決定咬合垂直高度（occlusal vertical dimension） ②決定上、下顎水平關係 ③以咬合堤（occlusal rim）紀錄咬合平面的位置 ④決定髁頭導引（condylar guidance） ⑤建立咬合模式（occlusal scheme）",
    "o": [
     "①②③④⑤",
     "③①②④⑤",

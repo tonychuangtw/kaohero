@@ -222,7 +222,8 @@ window.APP_EXAM_PAPERS['mid-115-2-mid2'] = {
     "Gentamicin 3 mg/mL 1gtt OU QD，採平躺姿，滴於雙眼上穹窿處®",
     "nystatin（Statin ）V.T. 0.1 MU/vag supp HS，採屈膝仰臥，塞入陰道內 1 吋2 ®"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/115090_310_1101_15.webp"
   },
   {
    "n": 16,

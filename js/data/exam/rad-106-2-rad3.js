@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad3'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "使用一平 X光柵（parallel grid），柵高（height of the grid strip）為2.4 mm且鉛條間寬（grid stripinterspace width）為300 µm，已知SID（source-to-image receptor distance）為120 cm，則影像接受器中央軸到截止距離（distance to cutoff）為多少cm？",
+   "q": "使用一平行X光柵（parallel grid），柵高（height of the grid strip）為2.4 mm且鉛條間寬（grid stripinterspace width）為300 µm，已知SID（source-to-image receptor distance）為120 cm，則影像接受器中央軸到截止距離（distance to cutoff）為多少cm？",
    "o": [
     "5",
     "10",
@@ -349,9 +349,9 @@ window.APP_EXAM_PAPERS['rad-106-2-rad3'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "當X光攝影系統的管電壓增加時，X光機輸出X光的 （quantity）及品質（quality）分別會做何改變？",
+   "q": "當X光攝影系統的管電壓增加時，X光機輸出X光的量（quantity）及品質（quality）分別會做何改變？",
    "o": [
-    "增加， 變",
+    "增加，不變",
     "下降，變低",
     "增加，變高",
     "增加，變低"

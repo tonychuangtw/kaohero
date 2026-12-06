@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph4'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "25歲男性因過敏性結膜炎，醫師處方Spersallerg Eye Drops®（內含antazoline、tetrahydrozoline、methylhydroxypropylcellulose、benzalkonium chloride）1 gtt od tid。下用藥指導何者錯誤？",
+   "q": "25歲男性因過敏性結膜炎，醫師處方Spersallerg Eye Drops®（內含antazoline、tetrahydrozoline、methylhydroxypropylcellulose、benzalkonium chloride）1 gtt od tid。下列用藥指導何者錯誤？",
    "o": [
     "此藥水應每日三次，每次點一滴藥水於右眼",
     "藥水開封後4週，若未用完，須將剩餘的藥液丟棄",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph4'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "有關懷孕及哺乳婦女之用藥安全，下 敘述何者正確？",
+   "q": "有關懷孕及哺乳婦女之用藥安全，下列敘述何者正確？",
    "o": [
     "懷孕時，ACEI及ARB為治療高血壓之首選",
     "懷孕時，carbamazepine及valproate為治療癲癇之首選",

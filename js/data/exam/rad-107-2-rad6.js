@@ -624,8 +624,8 @@ window.APP_EXAM_PAPERS['rad-107-2-rad6'] = {
    "q": "下圖造影結果最可能的診斷是：",
    "o": [
     "腸道出血（intestinal bleeding）",
-    "輸 管腎盂阻 （ureteropelvic junction obstruction）",
-    "膀胱輸 管逆 （vesicoureteral reflux）",
+    "輸尿管腎盂阻塞（ureteropelvic junction obstruction）",
+    "膀胱輸尿管逆流（vesicoureteral reflux）",
     "胃食道逆流攝影（gastroesophageal reflux）"
    ],
    "a": 2,

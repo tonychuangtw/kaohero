@@ -415,7 +415,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt1'] = {
    "type": "single",
    "q": "正常呼吸時，下列何者測得的壓力於吸氣期和呼氣期最可能都是負壓（negative pressure）？",
    "o": [
-    "膜間壓（intrapleural pressure）",
+    "肋膜間壓（intrapleural pressure）",
     "肺泡壓（alveolar pressure）",
     "跨肺壓（transpulmonary pressure）",
     "呼吸系統壓（respiratory system pressure）"

@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "病人使用容積控制型通氣模式時，下 那些因素增加會引起尖峰氣道壓（peak airway pressure）增加？ ①肺順應性（compliance） ②氣道阻力（airway resistance） ③潮氣容積（tidal volume） ④氣流流速（flow rate） ⑤自發性吐氣末陽壓（auto-PEEP） ⑥吐氣時間（expiratory time）",
+   "q": "病人使用容積控制型通氣模式時，下列那些因素增加會引起尖峰氣道壓（peak airway pressure）增加？ ①肺順應性（compliance） ②氣道阻力（airway resistance） ③潮氣容積（tidal volume） ④氣流流速（flow rate） ⑤自發性吐氣末陽壓（auto-PEEP） ⑥吐氣時間（expiratory time）",
    "o": [
     "僅①②⑤⑥",
     "僅①③④⑤",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "呼吸時壓力容積環（pressure-volume loop）如下圖，那一區塊代表吐氣期的氣道阻 ？",
+   "q": "呼吸時壓力容積環（pressure-volume loop）如下圖，那一區塊代表吐氣期的氣道阻力？",
    "o": [
     "區塊AFBC",
     "區塊AFBD",
@@ -122,8 +122,8 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "o": [
     "人工氣道內徑大小",
     "人工氣道類別",
-    "補償程 百分比",
-    "吸氣 速"
+    "補償程度百分比",
+    "吸氣流速"
    ],
    "a": 3,
    "exp": "✅ (D) ATC即時測量吸氣流速，依流速估算人工氣道壓降，因此不必另設吸氣流速。\n❌ (A) 管徑越小，同流速下壓降越大，須輸入內徑。\n❌ (B) 氣管內管與氣切管的阻力特性不同，須指定類別。\n❌ (C) 補償百分比決定呼吸器要抵銷多少人工氣道阻力。\n📚 出處：自動管路補償的壓力－流量原理與設定"

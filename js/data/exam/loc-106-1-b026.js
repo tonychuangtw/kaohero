@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
     "Br",
     "BrBr"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106190_435_2602_1.webp"
   },
   {
    "n": 2,
@@ -55,7 +56,8 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
     "4",
     "5"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/106190_435_2602_3.webp"
   },
   {
    "n": 4,
@@ -110,7 +112,8 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
     "HBr",
     "HBr, H2O2"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106190_435_2602_7.webp"
   },
   {
    "n": 8,
@@ -123,7 +126,8 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
     "③",
     "④"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/106190_435_2602_8.webp"
   },
   {
    "n": 9,
@@ -210,7 +214,8 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
     "+ ＿＿＿ NH2HNaOCH3",
     "O"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106190_435_2602_14.webp"
   },
   {
    "n": 15,
@@ -340,7 +345,8 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
     "II 和 IV",
     "III 和 IV"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106190_435_2602_23.webp"
   },
   {
    "n": 24,

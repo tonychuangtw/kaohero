@@ -232,8 +232,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med5'] = {
    "q": "一位58歲長期在太陽下工作的工人鼻尖出現了一個不會疼痛的硬塊，身體檢查為一個8mm在皮膚表層不會移 動的突起腫塊，表面是發亮蠟狀，並可看到表淺的末梢血管擴張現象，而且腫塊突起處有一小潰瘍，經切片 證實為皮膚癌，最可能為下列何者？",
    "o": [
     "基底細胞癌（basal cell carcinoma）",
-    "狀細胞癌（squamous cell carcinoma）",
-    "性黑色素細胞瘤（malignant melanoma）",
+    "鱗狀細胞癌（squamous cell carcinoma）",
+    "惡性黑色素細胞瘤（malignant melanoma）",
     "默克細胞癌（Merkel cell carcinoma）"
    ],
    "a": 0,

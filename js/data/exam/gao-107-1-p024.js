@@ -40,7 +40,8 @@ window.APP_EXAM_PAPERS['gao-107-1-p024'] = {
     "II > I > III > IV",
     "II > I > IV > III"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107090_448_1807_2.webp"
   },
   {
    "n": 3,
@@ -295,7 +296,8 @@ window.APP_EXAM_PAPERS['gao-107-1-p024'] = {
     "Ph P CHCH + ＿＿＿ Ph3P=O3 ＿＿＿ 3O ＿＿＿ OH ＿＿＿ - ＿＿＿ OHO",
     "O"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107090_448_1807_19.webp"
   },
   {
    "n": 20,
@@ -351,7 +353,8 @@ window.APP_EXAM_PAPERS['gao-107-1-p024'] = {
     "HO ＿＿＿ OH",
     "HO ＿＿＿ OHH2 N ＿＿＿ HO ＿＿＿ OH"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107090_448_1807_23.webp"
   },
   {
    "n": 24,

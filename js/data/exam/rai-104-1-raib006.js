@@ -337,7 +337,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raib006'] = {
     "此陣列 string 一共有 6 個元素且此宣告與「char string[]={'f ','i','r','s','t','\\0'};」相同",
     "此陣列 string 一共有 7 個元素且此宣告與「char string[]={'\\0', 'f ','i','r','s','t','\\0'};」相同"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104070_808_1310_23.webp"
   },
   {
    "n": 24,
@@ -392,7 +393,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raib006'] = {
     "k=2",
     "k=3"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104070_808_1310_27.webp"
   },
   {
    "n": 28,

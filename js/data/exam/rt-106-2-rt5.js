@@ -139,7 +139,8 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
     "PaO /FiO 低於 200 mm Hg2 2",
     "胸腔X光顯示單側肺浸潤（pulmonary infiltrates）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106100_313_55_9.webp"
   },
   {
    "n": 10,
@@ -166,7 +167,8 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
     "維持SaO 在90%以上",
     "PaO 不重要，避免CO retension才是重點2 2"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106100_313_55_11.webp"
   },
   {
    "n": 12,
@@ -207,7 +209,8 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
     "Nasal cannula 2 L/min",
     "Air entrainment mask 50%"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106100_313_55_14.webp"
   },
   {
    "n": 15,
@@ -334,12 +337,12 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "使用主動脈內氣球幫浦（intra-aortic balloon pump, IABP），下 敘述何者錯誤？",
+   "q": "使用主動脈內氣球幫浦（intra-aortic balloon pump, IABP），下列敘述何者錯誤？",
    "o": [
     "氣球在心臟舒張期打開",
-    "可幫助穩定並改善急性重 二尖瓣回 、主動脈瓣回 患者之血 動 態",
+    "可幫助穩定並改善急性重度二尖瓣回流、主動脈瓣回流患者之血行動力狀態",
     "可減少心臟後負載",
-    "可能可以增加冠 動脈灌"
+    "可能可以增加冠狀動脈灌流"
    ],
    "a": 1
   },
@@ -653,7 +656,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "成人使用3100B高頻 振盪通氣（high frequency oscillation ventilation），ABG（arterial blood gas）顯示PaO2 40 mm Hg，下列檢測何者錯誤？",
+   "q": "成人使用3100B高頻率振盪通氣（high frequency oscillation ventilation），ABG（arterial blood gas）顯示PaO2 40 mm Hg，下列檢測何者錯誤？",
    "o": [
     "recruitment maneuvers",
     "調高平均氣道壓力",
@@ -730,7 +733,8 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
     "當吸入 80% 氧氣時，其數值不會受到影響2 代表肺泡氧氣分壓",
     "PAO"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106100_313_55_52.webp"
   },
   {
    "n": 53,

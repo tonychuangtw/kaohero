@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt6'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下 那些是第二線的抗結核藥物？①p-aminosalicylic acid (PAS) ②kanamycin ③rifampin ④ethambutol",
+   "q": "下列那些是第二線的抗結核藥物？①p-aminosalicylic acid (PAS) ②kanamycin ③rifampin ④ethambutol",
    "o": [
     "①②",
     "①③",

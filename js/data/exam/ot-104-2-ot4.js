@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot4'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "有關庫曼生活技能評估 表（Kohlman Evaluation of Living Skills）的敘述何者正確？",
+   "q": "有關庫曼生活技能評估量表（Kohlman Evaluation of Living Skills）的敘述何者正確？",
    "o": [
     "適用於擬定出院計畫",
     "具敏感度，適合作為擬定治療計畫之依據",

@@ -40,7 +40,8 @@ window.APP_EXAM_PAPERS['gao-111-1-p024'] = {
     "(2S,3S)-3-chlorobutan-2-ol",
     "(2S,3R)-3-chlorobutan-2-ol"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111090_450_2021_2.webp"
   },
   {
    "n": 3,
@@ -145,7 +146,8 @@ window.APP_EXAM_PAPERS['gao-111-1-p024'] = {
     "Hc",
     "Hd"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111090_450_2021_9.webp"
   },
   {
    "n": 10,
@@ -254,7 +256,8 @@ window.APP_EXAM_PAPERS['gao-111-1-p024'] = {
     "H2SO4, 25℃",
     "H"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111090_450_2021_16.webp"
   },
   {
    "n": 17,
@@ -267,7 +270,8 @@ window.APP_EXAM_PAPERS['gao-111-1-p024'] = {
     "紫外光（254 nm）照射 10 小時",
     "CH3MgBr/四氫呋喃溶液"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111090_450_2021_17.webp"
   },
   {
    "n": 18,
@@ -295,7 +299,8 @@ window.APP_EXAM_PAPERS['gao-111-1-p024'] = {
     "C 和 E",
     "D"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111090_450_2021_19.webp"
   },
   {
    "n": 20,

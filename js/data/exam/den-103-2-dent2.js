@@ -641,7 +641,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "牙科用微 子型樹脂（microfilled resin）之填 （filler）中，下列何者較常被使用？",
+   "q": "牙科用微粒子型樹脂（microfilled resin）之填料（filler）中，下列何者較常被使用？",
    "o": [
     "長石（feldspar）",
     "矽烷（silane）",

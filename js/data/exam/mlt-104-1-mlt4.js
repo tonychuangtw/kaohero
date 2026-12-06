@@ -1085,7 +1085,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt4'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "下 何者屬於副黏液病毒科（Paramyxoviridae）？",
+   "q": "下列何者屬於副黏液病毒科（Paramyxoviridae）？",
    "o": [
     "metapneumovirus",
     "echovirus 1",

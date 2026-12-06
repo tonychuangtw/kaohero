@@ -610,7 +610,8 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
     "A forgiving nature and a poor memory work hand in hand to help people forgive others for the hateful thingsthey did to us.",
     "Even before we can truly forgive others, it will be hard for us to forget the hateful things they did to us."
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102120_301_0105_43.webp"
   },
   {
    "n": 44,

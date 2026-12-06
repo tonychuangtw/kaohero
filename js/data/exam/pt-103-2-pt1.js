@@ -594,7 +594,7 @@ window.APP_EXAM_PAPERS['pt-103-2-pt1'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "控制梭內肌纖維（intrafusal muscle fiber）的運動神經元，被歸 為下列何者？",
+   "q": "控制梭內肌纖維（intrafusal muscle fiber）的運動神經元，被歸類為下列何者？",
    "o": [
     "α運動神經元",
     "β運動神經元",

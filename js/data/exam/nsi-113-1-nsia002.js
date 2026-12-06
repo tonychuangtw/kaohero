@@ -110,7 +110,8 @@ window.APP_EXAM_PAPERS['nsi-113-1-nsia002'] = {
     "evacuate",
     "evaluate"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/113060_351_0211_7.webp"
   },
   {
    "n": 8,
@@ -151,7 +152,8 @@ window.APP_EXAM_PAPERS['nsi-113-1-nsia002'] = {
     "delinquent",
     "proficient"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/113060_351_0211_10.webp"
   },
   {
    "n": 11,

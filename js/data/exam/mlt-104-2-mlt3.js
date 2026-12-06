@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt3'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "下列何種維生素在醣 、胺基酸及脂質代謝上有著重要的功能，主要以flavinadenine dinucleotide（FAD）和flavin mononucleotide （FMN）的輔酶形式 作用？",
+   "q": "下列何種維生素在醣類、胺基酸及脂質代謝上有著重要的功能，主要以flavinadenine dinucleotide（FAD）和flavin mononucleotide （FMN）的輔酶形式來作用？",
    "o": [
     "生物素",
     "菸鹼酸",

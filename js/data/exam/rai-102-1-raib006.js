@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raib006'] = {
     "212",
     "218"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/102080_810_1411_1.webp"
   },
   {
    "n": 2,
@@ -298,7 +299,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raib006'] = {
     "DCABEFG",
     "ABCFGED"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102080_810_1411_20.webp"
   },
   {
    "n": 21,

@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt3'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下 何種檢驗的血液檢體必須放在冰水中運送？",
+   "q": "下列何種檢驗的血液檢體必須放在冰水中運送？",
    "o": [
     "acid phosphatase",
     "alkaline phosphatase",

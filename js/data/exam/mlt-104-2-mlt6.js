@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt6'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下 那些是第一線的抗結核藥物？①Streptomycin ②Kanamycin ③Rifampin④Ethambutol",
+   "q": "下列那些是第一線的抗結核藥物？①Streptomycin ②Kanamycin ③Rifampin④Ethambutol",
    "o": [
     "①②",
     "②③",
@@ -819,7 +819,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt6'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "厭氧菌的藥物感受性較不適合用下 何種方法檢測？",
+   "q": "厭氧菌的藥物感受性較不適合用下列何種方法檢測？",
    "o": [
     "Agar dilution method",
     "Broth dilution method",

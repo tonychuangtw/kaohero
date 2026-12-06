@@ -487,7 +487,8 @@ window.APP_EXAM_PAPERS['rt-110-2-rt1'] = {
     "pH與PCO2",
     "PCO 與HCO -2 3"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110100_313_11_34.webp"
   },
   {
    "n": 35,
@@ -878,7 +879,8 @@ window.APP_EXAM_PAPERS['rt-110-2-rt1'] = {
     "下降1 mEq/L",
     "下降5 mEq/L"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110100_313_11_62.webp"
   },
   {
    "n": 63,

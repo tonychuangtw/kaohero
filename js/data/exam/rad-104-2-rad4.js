@@ -568,7 +568,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad4'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "pixel size 的大小，與下 何者最有關？",
+   "q": "pixel size 的大小，與下列何者最有關？",
    "o": [
     "slice thickness",
     "scan FOV",
@@ -1128,7 +1128,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad4'] = {
     "折射假影（refraction shadow）",
     "彗尾假影（comet tail artifact）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104090_309_44_79.webp"
   },
   {
    "n": 80,

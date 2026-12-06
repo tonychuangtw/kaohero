@@ -40,7 +40,8 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
     "急性肺損傷：PaO /FiO 200 mm Hg；急性呼吸窘迫症候群：PaO2/FiO2 300 mm Hg2 2",
     "急性肺損傷：PaO /FiO 300 mm Hg；急性呼吸窘迫症候群：PaO2/FiO2 300 mm Hg2 2"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/103090_306_55_2.webp"
   },
   {
    "n": 3,
@@ -401,11 +402,11 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下 那一項治 是用 增加多重器官衰竭症候群（MODS）病人的氧氣輸送（oxygendelivery）？",
+   "q": "下列那一項治療不是用來增加多重器官衰竭症候群（MODS）病人的氧氣輸送（oxygendelivery）？",
    "o": [
     "以紅血球濃縮液輸血（packed red blood cells transfusion）",
-    "輸液 法（volume expansion by fluid infusion）",
-    "使用抗生素治",
+    "輸液療法（volume expansion by fluid infusion）",
+    "使用抗生素治療",
     "使用吐氣末陽壓（positive end-expiratory pressure, PEEP）"
    ],
    "a": 2
@@ -678,7 +679,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "有關新生兒氣漏症候群（air leak syndrome）病患使用高頻 振盪通氣（HFOV）設定的原則，下列何者錯誤？",
+   "q": "有關新生兒氣漏症候群（air leak syndrome）病患使用高頻率振盪通氣（HFOV）設定的原則，下列何者錯誤？",
    "o": [
     "平均氣道壓力（Paw）較傳統正壓呼吸器的平均氣道壓力高1～2 cm H2O",
     "體重 ＜ 750 gm，頻率（HZ）設定15",
@@ -1071,7 +1072,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "o": [
     "再給予IV類固醇（劑量0.5 mg/Kg）",
     "馬上給經鼻陽壓呼吸器（nasal CPAP）防止呼吸衰竭",
-    "可考慮給予氦氧混合（helium-oxygen mixture）氣體治",
+    "可考慮給予氦氧混合（helium-oxygen mixture）氣體治療",
     "給予吸入性N-acetylcysteine"
    ],
    "a": 2,

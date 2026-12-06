@@ -67,7 +67,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raia009'] = {
     "(−2 x)i − ( ze x ) j + (2 z − 1)k",
     "(−2 x) − ( ze x ) + (2 z − 1)⎡1 2 ⎤ ＿＿＿ ⎡ 1 − 2⎤ ＿＿＿ −1⎥ ，且 X AX = D ，其中 D 為對角矩陣，求 det(A ) ："
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105070_708_2102_4.webp"
   },
   {
    "n": 5,
@@ -80,7 +81,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raia009'] = {
     "5100 + 4100",
     "0"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/105070_708_2102_5.webp"
   },
   {
    "n": 6,
@@ -137,7 +139,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raia009'] = {
     "− ei (0.25π + 2 nπ ) ，n 為整數",
     "ei (0.25π + 2 nπ ) ，n 為整數1 − cosh z"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105070_708_2102_9.webp"
   },
   {
    "n": 10,
@@ -194,7 +197,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raia009'] = {
     "a + b = −2 .5",
     "a + b = 2 .5"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105070_708_2102_13.webp"
   },
   {
    "n": 14,
@@ -235,7 +239,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raia009'] = {
     "∑n=0(n + 1)(n + 2) z n , | z |< 1",
     "∑2 n=0(n + 1)(n + 2) z n , | z |< 1"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/105070_708_2102_16.webp"
   },
   {
    "n": 17,

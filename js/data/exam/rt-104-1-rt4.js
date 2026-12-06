@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "病人使用容積控制型（volume-controlled）通氣模式時，降低吸氣流速（flow rate）而其他的設定不變，會產生下列那些現象？①平均氣道壓變小 ②尖峰吸氣壓變小 ③呼吸次 增加 ④吸氣時間延長 ⑤潮氣容積增加",
+   "q": "病人使用容積控制型（volume-controlled）通氣模式時，降低吸氣流速（flow rate）而其他的設定不變，會產生下列那些現象？①平均氣道壓變小 ②尖峰吸氣壓變小 ③呼吸次數增加 ④吸氣時間延長 ⑤潮氣容積增加",
    "o": [
     "僅①④",
     "僅②④",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "病人使用容積控制型通氣時，如吸氣流速設定從40 調高為60 L/min，而其他的設定 變，會有下 那些現象產生？①plateau pressure變大 ②peak inspiratory pressure變大 ③transairway pressure變大④transpulmonary pressure變大 ⑤transrespiratory pressure變大 ⑥transthoracicpressure變大",
+   "q": "病人使用容積控制型通氣時，如吸氣流速設定從40 調高為60 L/min，而其他的設定不變，會有下列那些現象產生？①plateau pressure變大 ②peak inspiratory pressure變大 ③transairway pressure變大④transpulmonary pressure變大 ⑤transrespiratory pressure變大 ⑥transthoracicpressure變大",
    "o": [
     "僅③⑤⑥",
     "僅②③⑤",
@@ -312,7 +312,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下 設定何者不會減少壓力支持型通氣（PSV）之潮氣容積？① 低吸氣 速 ② 低上升時間（rise time） ③ 低呼吸次數 ④ 低支持壓力",
+   "q": "下列設定何者不會減少壓力支持型通氣（PSV）之潮氣容積？①降低吸氣流速 ②降低上升時間（rise time） ③降低呼吸次數 ④降低支持壓力",
    "o": [
     "僅①②③",
     "僅②③④",
@@ -470,7 +470,8 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
     "侵襲性陽壓通氣",
     "非侵襲性陽壓通氣"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104020_306_44_33.webp"
   },
   {
    "n": 34,
@@ -535,10 +536,11 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "o": [
     "絕對適應症：PaO2/FiO2<100",
     "儘量使用非侵襲性呼吸器（如 BiPAP、CPAP 等）",
-    "病情一旦 化，建議儘早氣管內管插管照護",
-    "PaO2/FiO2<200 且 PaCO2>50 mm Hg 及血 動 態 穩定"
+    "若病情一旦惡化，建議儘早氣管內管插管照護",
+    "PaO2/FiO2<200 且 PaCO2>50 mm Hg 及血流動力狀態不穩定"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104020_306_44_38.webp"
   },
   {
    "n": 39,
@@ -858,7 +860,8 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
     "降低平均氣道壓",
     "維持目前設定"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104020_306_44_61.webp"
   },
   {
    "n": 62,
@@ -906,7 +909,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "病人使用高頻 振盪通氣（high frequency oscillation ventilation）時，當 FiO2 > 0.7 其動脈血液氣體分析值 PaO2 = 30 mm Hg、PaCO2 = 80 mm Hg，應如何調整？",
+   "q": "病人使用高頻率振盪通氣（high frequency oscillation ventilation）時，當 FiO2 > 0.7 其動脈血液氣體分析值 PaO2 = 30 mm Hg、PaCO2 = 80 mm Hg，應如何調整？",
    "o": [
     "增加吸氣時間，增加氧氣濃度",
     "增加振幅（△P），增加氧氣濃度",

@@ -662,11 +662,11 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "逆 性核醫膀胱攝影（retrograde radionuclide cystography）用以診斷下 何種疾病？",
+   "q": "逆行性核醫膀胱攝影（retrograde radionuclide cystography）用以診斷下列何種疾病？",
    "o": [
-    "膀胱輸 管逆 （vesicoureteral reflux）",
+    "膀胱輸尿管逆流（vesicoureteral reflux）",
     "良性攝護腺肥大（benign prostate hypertrophy）",
-    "輸 管結石（ureter stone）",
+    "輸尿管結石（ureter stone）",
     "膀胱癌（bladder cancer）"
    ],
    "a": 0
@@ -691,10 +691,10 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "type": "single",
    "q": "碘化鈉閃爍偵檢器中，訊號產生的先後順序為下列何者？",
    "o": [
-    "碘化鈉晶體、光電倍增管、計 器、脈高鑑別器",
-    "碘化鈉晶體、脈高鑑別器、光電倍增管、計 器",
-    "碘化鈉晶體、光電倍增管、脈高鑑別器、計 器",
-    "光電倍增管、碘化鈉晶體、計 器、脈高鑑別器"
+    "碘化鈉晶體、光電倍增管、計數器、脈高鑑別器",
+    "碘化鈉晶體、脈高鑑別器、光電倍增管、計數器",
+    "碘化鈉晶體、光電倍增管、脈高鑑別器、計數器",
+    "光電倍增管、碘化鈉晶體、計數器、脈高鑑別器"
    ],
    "a": 2
   },
@@ -800,14 +800,15 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "下 何者 是125I標幟於抗體時的氧化劑？",
+   "q": "下列何者不是125I標幟於抗體時的氧化劑？",
    "o": [
     "Chloramine T",
     "Iodogen",
     "Iodo-bead",
     "Stannous chloride"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104090_309_66_57.webp"
   },
   {
    "n": 58,
@@ -1086,7 +1087,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
     "1%",
     "10%"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104090_309_66_77.webp"
   },
   {
    "n": 78,

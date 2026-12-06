@@ -469,7 +469,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下 有關Hodgkin lymphoma的敘述，何者錯誤？",
+   "q": "下列有關Hodgkin lymphoma的敘述，何者錯誤？",
    "o": [
     "ESR和CRP通常會升高，是監測此疾病的預後指標",
     "出現的Reed-Sternberg cell常為單核的大型細胞，目前認為此細胞為T-lymphoid lineage",

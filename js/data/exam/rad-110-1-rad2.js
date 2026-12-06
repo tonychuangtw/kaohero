@@ -67,7 +67,8 @@ window.APP_EXAM_PAPERS['rad-110-1-rad2'] = {
     "1.44×T -1×Za",
     "1.44×Ta×Z"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110020_309_22_4.webp"
   },
   {
    "n": 5,
@@ -94,7 +95,8 @@ window.APP_EXAM_PAPERS['rad-110-1-rad2'] = {
     "887",
     "113"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110020_309_22_6.webp"
   },
   {
    "n": 7,
@@ -891,7 +893,8 @@ window.APP_EXAM_PAPERS['rad-110-1-rad2'] = {
     "H2O2",
     "HO2"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110020_309_22_63.webp"
   },
   {
    "n": 64,

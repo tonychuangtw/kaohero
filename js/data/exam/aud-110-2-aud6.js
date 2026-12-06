@@ -346,7 +346,8 @@ window.APP_EXAM_PAPERS['aud-110-2-aud6'] = {
     "老年性聽損（presbycusis）為感音神經型聽力損失，其純音聽力圖特徵為雙側對稱型且為高頻率斜降趨勢",
     "長時間暴露在高音強聲音下所造成的聽力受損，可能導致永久性聽閾升高（permanent threshold，尤其對於高頻率範圍（3k Hz～6k Hz）較為顯著shift）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110111_110_0906_24.webp"
   },
   {
    "n": 25,

@@ -236,7 +236,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad6'] = {
     "I-NaI",
     "I-NaI18 18"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/115090_309_0605_16.webp"
   },
   {
    "n": 17,
@@ -783,7 +784,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad6'] = {
     "Cs",
     "I"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/115090_309_0605_55.webp"
   },
   {
    "n": 56,

@@ -40,7 +40,8 @@ window.APP_EXAM_PAPERS['tou-109-1-l008'] = {
     "X",
     "segunda"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109040_505_0405_2.webp"
   },
   {
    "n": 3,

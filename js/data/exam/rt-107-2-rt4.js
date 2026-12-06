@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "使用陽壓呼吸器病人的 PIP = 40 cm H2O，Pplateau = 35 cm H2O，PEEP = 5 cm H2O，使用方形波 flow rate= 60 L/min，則氣道阻 （Raw）是多少cm H2O/L/sec？",
+   "q": "使用陽壓呼吸器病人的 PIP = 40 cm H2O，Pplateau = 35 cm H2O，PEEP = 5 cm H2O，使用方形波 flow rate= 60 L/min，則氣道阻力（Raw）是多少cm H2O/L/sec？",
    "o": [
     "0.5",
     "1",
@@ -706,10 +706,10 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "type": "single",
    "q": "使用呼吸器的病人如突然發生呼吸窘迫，可能是病人的問題，也可能是呼吸器的問題，下列何者純屬病人的問題？",
    "o": [
-    "啟動敏感度設定 當",
+    "啟動敏感度設定不當",
     "吐氣末陽壓設定不當",
     "吸氣流速設定不足",
-    "呼吸驅 常"
+    "呼吸驅力異常"
    ],
    "a": 3
   },

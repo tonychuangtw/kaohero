@@ -669,7 +669,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "成人使用高頻 振盪通氣（HFOV），下列設定何者會影響到 oscillating piston 的移動範圍？",
+   "q": "成人使用高頻率振盪通氣（HFOV），下列設定何者會影響到 oscillating piston 的移動範圍？",
    "o": [
     "amplitude",
     "mean airway pressure",
@@ -682,7 +682,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "成人使用 3100B 高頻 振盪通氣（high frequency oscillation ventilation），FiO2 1.0，SpO2 85% 調高平均氣道壓力之原則，下列何者正確？",
+   "q": "成人使用 3100B 高頻率振盪通氣（high frequency oscillation ventilation），FiO2 1.0，SpO2 85% 調高平均氣道壓力之原則，下列何者正確？",
    "o": [
     "每次調高平均氣道壓力 3 cm H2O",
     "每次調高平均氣道壓力 5 cm H2O",

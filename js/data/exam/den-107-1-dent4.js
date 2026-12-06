@@ -801,7 +801,8 @@ window.APP_EXAM_PAPERS['den-107-1-dent4'] = {
     "Marsupialization",
     "Curettage"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107020_304_44_56.webp"
   },
   {
    "n": 57,

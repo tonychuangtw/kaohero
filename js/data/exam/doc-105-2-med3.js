@@ -865,7 +865,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "53歲男性，無既往病史。主訴在一海邊漁釣場釣魚時被魚鰭刺及右手掌，之後數週皮膚傷口逐漸惡化形成一 2公分直徑中央有 慢性潰瘍之圓形肉芽腫，帶有分泌物。經皮膚切片檢查，病理變化有肉芽腫（granuloma）、 氏巨大細胞（Langhans’giant cells）、且有多量嗜酸性桿菌，而且檢體在分支桿菌培養只在 30°C 培養長出菌。下列何者是最可能致病菌？",
+   "q": "53歲男性，無既往病史。主訴在一海邊漁釣場釣魚時被魚鰭刺及右手掌，之後數週皮膚傷口逐漸惡化形成一 2公分直徑中央有 慢性潰瘍之圓形肉芽腫，帶有分泌物。經皮膚切片檢查，病理變化有肉芽腫（granuloma）、蘭氏巨大細胞（Langhans’giant cells）、且有多量嗜酸性桿菌，而且檢體在分支桿菌培養只在 30°C 培養長出菌。下列何者是最可能致病菌？",
    "o": [
     "Mycobacterium abscessus",
     "Mycobacterium kansasii",
@@ -1075,7 +1075,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "下 何者藥物不會有引起急性尿滯留（acute urinary retention）的副作用？",
+   "q": "下列何者藥物不會有引起急性尿滯留（acute urinary retention）的副作用？",
    "o": [
     "α-腎上腺素作用劑（α- adrenergic agents）",
     "抗組織胺（antihistamines）",

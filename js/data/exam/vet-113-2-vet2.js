@@ -206,7 +206,8 @@ window.APP_EXAM_PAPERS['vet-113-2-vet2'] = {
     "oseltamivir",
     "famciclovir"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/113090_314_22_14.webp"
   },
   {
    "n": 15,
@@ -289,7 +290,8 @@ window.APP_EXAM_PAPERS['vet-113-2-vet2'] = {
     "腹瀉",
     "醫源性內毒素中毒症P P"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/113090_314_22_20.webp"
   },
   {
    "n": 21,
@@ -302,7 +304,8 @@ window.APP_EXAM_PAPERS['vet-113-2-vet2'] = {
     "tylosin",
     "tiamulin"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/113090_314_22_21.webp"
   },
   {
    "n": 22,

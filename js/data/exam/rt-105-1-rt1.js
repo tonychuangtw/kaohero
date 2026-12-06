@@ -569,7 +569,8 @@ window.APP_EXAM_PAPERS['rt-105-1-rt1'] = {
     "正常的CaO2約20 vol %",
     "正常的C O2約15 vol %"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105020_313_11_40.webp"
   },
   {
    "n": 41,

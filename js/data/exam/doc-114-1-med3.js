@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med3'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "47 歲男性，曾頭暈昏倒多次，心電圖檢查顯示多發性心室期外收縮。磁振造影發現左心室較大，下壁及下外側壁收縮 功能較差，顯影劑注射後，磁振造影出現顯影劑延遲增強（late gadolinium enhancement, LGE），如附圖所示。下 敘述何者錯誤？",
+   "q": "47 歲男性，曾頭暈昏倒多次，心電圖檢查顯示多發性心室期外收縮。磁振造影發現左心室較大，下壁及下外側壁收縮 功能較差，顯影劑注射後，磁振造影出現顯影劑延遲增強（late gadolinium enhancement, LGE），如附圖所示。下列敘述何者錯誤？",
    "o": [
     "此病患的 LGE 位於心壁的中外層（mid myocardial, epicardial region），是典型浸潤型疾病 （infiltration）的特殊表現，如肉瘤病（sarcoidosis），在此切片檢查（biopsy）可增加陽性率",
     "如果是擴大型心肌病變的 LGE 多位於心壁中間（midwall），呈現斑塊（patchy）或是細線狀（linear）， 最常見位置是 basal septum",

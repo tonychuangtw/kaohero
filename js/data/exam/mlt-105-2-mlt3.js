@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt3'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列何種血漿蛋白質在急性發炎反應時會下 ？",
+   "q": "下列何種血漿蛋白質在急性發炎反應時會下降？",
    "o": [
     "α1-acid glycoprotein",
     "ceruloplasmin",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt3'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "NaF可抑制下 何種酵素之作用，使血糖濃度維持穩定？",
+   "q": "NaF可抑制下列何種酵素之作用，使血糖濃度維持穩定？",
    "o": [
     "enolase",
     "aldolase",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt3'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下 何者與aldosterone分泌過量無關？",
+   "q": "下列何者與aldosterone分泌過量無關？",
    "o": [
     "Addison disease",
     "Conn syndrome",

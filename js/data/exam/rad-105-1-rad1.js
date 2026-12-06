@@ -534,12 +534,12 @@ window.APP_EXAM_PAPERS['rad-105-1-rad1'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "在生理狀態下，關於聽覺的敘述，下 何者最正確？",
+   "q": "在生理狀態下，關於聽覺的敘述，下列何者最正確？",
    "o": [
     "低頻率的聲音會使鼓膜（tympanic membrane）的振動頻率增加",
     "鼓膜（tympanic membrane）是聲音放大的最主要所在",
-    "圓窗（oval window）與鼓膜（tympanic membrane）震動大小是一樣的",
-    "音 大小，可使耳蝸神經（cochlear nerve）動作電位產生的頻 改變"
+    "卵圓窗（oval window）與鼓膜（tympanic membrane）震動大小是一樣的",
+    "音量大小，可使耳蝸神經（cochlear nerve）動作電位產生的頻率改變"
    ],
    "a": 3
   },

@@ -200,7 +200,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raia009'] = {
     "r = π (b − cosθ )",
     "r = b(π − b cosθ )"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104070_708_2203_13.webp"
   },
   {
    "n": 14,

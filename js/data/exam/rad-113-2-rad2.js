@@ -54,7 +54,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad2'] = {
     "27",
     "11v v"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/113090_309_22_3.webp"
   },
   {
    "n": 4,
@@ -921,7 +922,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad2'] = {
     "①②③",
     "③①②"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/113090_309_22_65.webp"
   },
   {
    "n": 66,

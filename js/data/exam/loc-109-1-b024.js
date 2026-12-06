@@ -250,7 +250,8 @@ window.APP_EXAM_PAPERS['loc-109-1-b024'] = {
     "( A + B)( A + B) = B",
     "A + B + AB = B"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109190_439_2713_17.webp"
   },
   {
    "n": 18,

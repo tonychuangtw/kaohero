@@ -583,7 +583,8 @@ window.APP_EXAM_PAPERS['vet-105-2-vet6'] = {
     "腸炎弧菌（Vibrio parahemolyticus）",
     "肉毒桿菌（Clostridium botulinum）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105100_314_66_41.webp"
   },
   {
    "n": 42,

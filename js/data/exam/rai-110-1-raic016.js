@@ -584,7 +584,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
     "落在-30 dB/decade 至-10 dB/decade 之間",
     "小於-30 dB/decade"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110070_909_2103_39.webp"
   },
   {
    "n": 40,

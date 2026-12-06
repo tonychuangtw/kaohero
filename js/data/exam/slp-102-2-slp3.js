@@ -663,10 +663,10 @@ window.APP_EXAM_PAPERS['slp-102-2-slp3'] = {
    "type": "single",
    "q": "當兒童說出「小猴子，香蕉」，語言治療師回以：「哇！小猴子吃香蕉。小猴子在樹上吃香蕉。小猴子喜歡吃香蕉。大象也喜歡吃香蕉唷！你看，香蕉是水果，長得彎彎的，有黃色的外皮，咬起來軟軟的，吃起來甜甜的。」以上語言治療師所運用的語言治療技巧依序為：",
    "o": [
-    "示範（modeling）Æ 擴展（expansion）Æ 延伸（extension）",
-    "詳述（expatiation） Æ 延伸（extension）Æ 擴展（expansion）",
-    "擴展（expansion）Æ 延伸（extension）Æ 詳述（expatiation）",
-    "延伸（extension）Æ 自我談話（self talk）Æ 擴展（expansion）"
+    "示範（modeling）→擴展（expansion）→延伸（extension）",
+    "詳述（expatiation）→延伸（extension）→擴展（expansion）",
+    "擴展（expansion）→延伸（extension）→詳述（expatiation）",
+    "延伸（extension）→自我談話（self talk）→擴展（expansion）"
    ],
    "a": 2
   },

@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad3'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "一個柵板（grid）係由40 µm柵條寬（grid strip width）與360 µm柵條間寬（grid strip interspace width）組合而成，試計算此柵板表面X光的吸收 為多少%？",
+   "q": "一個柵板（grid）係由40 µm柵條寬（grid strip width）與360 µm柵條間寬（grid strip interspace width）組合而成，試計算此柵板表面X光的吸收率為多少%？",
    "o": [
     "10",
     "12.5",
@@ -246,10 +246,10 @@ window.APP_EXAM_PAPERS['rad-104-2-rad3'] = {
    "type": "single",
    "q": "X光設備其能量輸出的半值層（half-value layer）愈厚，則表示：",
    "o": [
-    "只有特性 射光子能通過",
-    "通過光子其特性 射所占比 大",
-    "通過光子的平均能 愈小",
-    "通過光子的平均能 愈大"
+    "只有特性輻射光子能通過",
+    "通過光子其特性輻射所占比例大",
+    "通過光子的平均能量愈小",
+    "通過光子的平均能量愈大"
    ],
    "a": 3
   },

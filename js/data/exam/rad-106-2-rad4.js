@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad4'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下 那一種檢查通常無法同時觀察膽道與胰管之病變？",
+   "q": "下列那一種檢查通常無法同時觀察膽道與胰管之病變？",
    "o": [
     "MRCP（magnetic resonance cholangiopancreatography）",
     "ERCP（endoscopic retrograde cholangiopancreatography）",

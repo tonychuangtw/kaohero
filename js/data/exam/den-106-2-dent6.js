@@ -94,7 +94,7 @@ window.APP_EXAM_PAPERS['den-106-2-dent6'] = {
     "多生牙（supernumerary teeth）",
     "先天性缺牙（congenitally missing teeth）",
     "畸形牙（malformed teeth）",
-    "位萌出（ectopic eruption）"
+    "異位萌出（ectopic eruption）"
    ],
    "a": 2,
    "exp": "✅ (C) 形態分化期決定牙冠與牙根的外形，此期受到干擾就會形成形狀異常的畸形牙（如錐狀牙、牛型牙、雙生牙）。\n❌ (A) 多生牙源於「初生期」牙板活性異常。\n❌ (B) 先天缺牙同樣源於初生期的起始障礙。\n❌ (D) 異位萌出是萌發階段的問題，與形態分化無關。\n📚 出處：Ten Cate's Oral Histology，牙齒發育異常章節"
@@ -145,9 +145,9 @@ window.APP_EXAM_PAPERS['den-106-2-dent6'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下 何種顱顏牙齒生長特徵較 常 於長期鼻呼吸道阻 之青少年患者？",
+   "q": "下列何種顱顏牙齒生長特徵較不常見於長期鼻呼吸道阻塞之青少年患者？",
    "o": [
-    "前顏面高 增加",
+    "前顏面高度增加",
     "前牙深咬",
     "前牙開咬",
     "上顎牙弓狹窄"

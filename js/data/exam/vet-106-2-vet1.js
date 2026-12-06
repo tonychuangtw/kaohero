@@ -497,7 +497,8 @@ window.APP_EXAM_PAPERS['vet-106-2-vet1'] = {
     "Chastek paralysis：腦凝固壞死造成麻痺",
     "myasthenia gravis：由維生素K缺乏引起"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106100_314_11_35.webp"
   },
   {
    "n": 36,

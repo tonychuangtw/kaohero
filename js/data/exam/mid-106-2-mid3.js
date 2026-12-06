@@ -54,7 +54,8 @@ window.APP_EXAM_PAPERS['mid-106-2-mid3'] = {
     "呼吸器使用，使PaCO 維持在40 mmHg以上",
     "若無IICP症狀時，可立即停止使用Mannitol"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106100_310_33_3.webp"
   },
   {
    "n": 4,
@@ -358,7 +359,8 @@ window.APP_EXAM_PAPERS['mid-106-2-mid3'] = {
     "動脈血液氣體分析顯現pH>7.35、PaO >70 mmHg、PaCO >40 mmHg2 2",
     "呼吸器氧氣濃度超過40％，減少慢性肺發育不良及視網膜纖維增生症"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106100_310_33_25.webp"
   },
   {
    "n": 26,

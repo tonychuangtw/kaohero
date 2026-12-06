@@ -150,7 +150,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
     "153Sm-EDTMP",
     "89Sr-SrCl"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109100_309_66_10.webp"
   },
   {
    "n": 11,
@@ -697,7 +698,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
     "99mTc-sulfur colloid",
     "99mTc-MAA"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109100_309_66_49.webp"
   },
   {
    "n": 50,

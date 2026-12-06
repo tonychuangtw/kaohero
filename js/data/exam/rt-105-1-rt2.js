@@ -115,7 +115,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "我國現行呼吸治 師法中，第 11 條有關「歇業」或「停業」規定，應於事實發生日起，多久內報請機關備查？",
+   "q": "我國現行呼吸治療師法中，第 11 條有關「歇業」或「停業」規定，應於事實發生日起，多久內報請機關備查？",
    "o": [
     "7日",
     "14日",
@@ -374,7 +374,8 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
     "換氣量不足",
     "血色素不足"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105020_313_22_26.webp"
   },
   {
    "n": 27,
@@ -711,7 +712,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "下 何種情況 適用 heat and moisture exchanger（HME）？①潮氣容積約為 400 mL ②體溫 39 ℃ ③吐氣潮氣容積/吸氣潮氣容積：380/500 mL ④使用無 cuff 之人工氣道 ⑤痰液濃稠",
+   "q": "下列何種情況不適用 heat and moisture exchanger（HME）？①潮氣容積約為 400 mL ②體溫 39 ℃ ③吐氣潮氣容積/吸氣潮氣容積：380/500 mL ④使用無 cuff 之人工氣道 ⑤痰液濃稠",
    "o": [
     "①②③④⑤",
     "僅①③",
@@ -724,7 +725,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "呼吸器患者，選用人工鼻為濕化裝置，通氣時下 那一段氣道內的 humidity deficit 最低？",
+   "q": "呼吸器患者，選用人工鼻為濕化裝置，通氣時下列那一段氣道內的 humidity deficit 最低？",
    "o": [
     "鼻腔 nose cavity",
     "口咽部 oropharynx",
@@ -948,7 +949,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "誘發性肺量計（incentive spirometry）執行呼吸訓練後，下 何者不是成效評估的指標？",
+   "q": "誘發性肺量計（incentive spirometry）執行呼吸訓練後，下列何者不是成效評估的指標？",
    "o": [
     "肺活量增加",
     "肺餘容積增加",

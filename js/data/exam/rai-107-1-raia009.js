@@ -88,7 +88,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raia009'] = {
     "15",
     "20"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107070_704_1903_5.webp"
   },
   {
    "n": 6,
@@ -143,7 +144,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raia009'] = {
     "2",
     "4"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107070_704_1903_9.webp"
   },
   {
    "n": 10,
@@ -272,7 +274,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raia009'] = {
     "1",
     "7"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107070_704_1903_18.webp"
   },
   {
    "n": 19,

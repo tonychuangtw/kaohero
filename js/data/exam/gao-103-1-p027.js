@@ -150,7 +150,8 @@ window.APP_EXAM_PAPERS['gao-103-1-p027'] = {
     "Y+XZ'",
     "'+YZ'"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103080_444_1405_9.webp"
   },
   {
    "n": 10,
@@ -265,7 +266,8 @@ window.APP_EXAM_PAPERS['gao-103-1-p027'] = {
     "9 Gbps",
     "3 Gbps"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103080_444_1405_17.webp"
   },
   {
    "n": 18,

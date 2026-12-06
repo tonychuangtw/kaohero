@@ -552,7 +552,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下 有關一氧化氮（nitric oxide, NO）的敘述，何者正確？①在 L-arginine pathway 中，使血管放鬆的是cyclic AMP ②NO 之催化酶 iNOS 的作用需要 Ca2+ 的輔助 ③NO 會和 Hb 結合，NOHb 經氧化之後，其代謝產物為 NO2 / NO3 ④NO inhalation 會 低肺動脈壓",
+   "q": "下列有關一氧化氮（nitric oxide, NO）的敘述，何者正確？①在 L-arginine pathway 中，使血管放鬆的是cyclic AMP ②NO 之催化酶 iNOS 的作用需要 Ca2+ 的輔助 ③NO 會和 Hb 結合，NOHb 經氧化之後，其代謝產物為 NO2 / NO3 ④NO inhalation 會降低肺動脈壓",
    "o": [
     "僅①②③",
     "僅③④",
@@ -676,7 +676,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下 何種 況，會造成等溫飽和界線（isothermic saturation boundary）向下偏移？①使用嘴巴呼吸 ②每分鐘通氣量減少 ③濕氣治療選用 heated pneumatic jet nebulizer ④使用人工氣道",
+   "q": "下列何種狀況，會造成等溫飽和界線（isothermic saturation boundary）向下偏移？①使用嘴巴呼吸 ②每分鐘通氣量減少 ③濕氣治療選用 heated pneumatic jet nebulizer ④使用人工氣道",
    "o": [
     "僅②③④",
     "僅①④",
@@ -760,9 +760,9 @@ window.APP_EXAM_PAPERS['rt-107-2-rt2'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "一位肺炎病患使用 partial rebreathing mask，氧氣 設定為 8 L/min，病患呼吸平穩，SpO2 = 88％，此時最適合的處置為何？",
+   "q": "一位肺炎病患使用 partial rebreathing mask，氧氣流量設定為 8 L/min，病患呼吸平穩，SpO2 = 88％，此時最適合的處置為何？",
    "o": [
-    "增加氧氣",
+    "增加氧氣流量",
     "改用 non-rebreathing mask",
     "改用 venturi mask",
     "改用 BiPAP"
@@ -926,7 +926,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt2'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Intermittent positive pressure breathing（IPPB）治 時建議之最小潮氣容積應占吸氣量（inspiratorycapacity）的多少比率（％）？",
+   "q": "Intermittent positive pressure breathing（IPPB）治療時建議之最小潮氣容積應占吸氣量（inspiratorycapacity）的多少比率（％）？",
    "o": [
     "20",
     "25",

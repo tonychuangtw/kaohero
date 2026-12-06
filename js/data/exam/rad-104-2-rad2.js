@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad2'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "磁振造影技術中，①取樣頻寬（bandwidth） ②激發次 （NEX, number of excitation） ③相位編碼數目（Ny, phase encoding steps），上述三者與影像訊雜比（SNR）之間的關係，何者正確？",
+   "q": "磁振造影技術中，①取樣頻寬（bandwidth） ②激發次數（NEX, number of excitation） ③相位編碼數目（Ny, phase encoding steps），上述三者與影像訊雜比（SNR）之間的關係，何者正確？",
    "o": [
     "SNR 與①開根號成反比，與②開根號成反比，與③開根號成反比",
     "SNR 與①開根號成正比，與②開根號成正比，與③開根號成正比",

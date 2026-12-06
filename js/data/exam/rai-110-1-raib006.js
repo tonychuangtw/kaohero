@@ -262,7 +262,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raib006'] = {
     "20",
     "40"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110070_806_1608_18.webp"
   },
   {
    "n": 19,
@@ -552,7 +553,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raib006'] = {
     "cdefab",
     "bcdefa"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110070_806_1608_39.webp"
   },
   {
    "n": 40,

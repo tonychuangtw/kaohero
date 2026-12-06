@@ -41,7 +41,8 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
     "1)氫化鋁鋰(LiAlH4), 2)酸 H3O+",
     "1)二異丁基氫化鋁(DIBAL-H), 2)酸 H3O+"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/112200_445_3407_2.webp"
   },
   {
    "n": 3,
@@ -131,7 +132,8 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
     "2<3<1",
     "2<1<3"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112200_445_3407_8.webp"
   },
   {
    "n": 9,
@@ -188,7 +190,8 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
     "3",
     "4"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/112200_445_3407_12.webp"
   },
   {
    "n": 13,
@@ -293,7 +296,8 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
     "H2SO4",
     "FeBr3BrNO2"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112200_445_3407_19.webp"
   },
   {
    "n": 20,

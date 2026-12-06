@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列有關高頻 振盪通氣（HFOV）之描述，何者錯誤？",
+   "q": "下列有關高頻率振盪通氣（HFOV）之描述，何者錯誤？",
    "o": [
     "避免肺泡重複開合可降低呼吸器引發肺部損傷發生",
     "ET tube 管徑越大可提供較好的換氣量",
@@ -679,7 +679,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "成人使用 3100B 高頻 振盪通氣（high frequency oscillation ventilation），chest wiggle factor 的振幅範圍，應該調整下列那一項設定？",
+   "q": "成人使用 3100B 高頻率振盪通氣（high frequency oscillation ventilation），chest wiggle factor 的振幅範圍，應該調整下列那一項設定？",
    "o": [
     "流速",
     "平均氣道壓力",

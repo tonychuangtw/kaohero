@@ -448,7 +448,8 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt1'] = {
     "上下顎齒列的對咬關係為 1 齒對 1 齒的接觸",
     "上顎頰側咬頭是支持咬頭（supporting cusps）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102110_112_0801_31.webp"
   },
   {
    "n": 32,

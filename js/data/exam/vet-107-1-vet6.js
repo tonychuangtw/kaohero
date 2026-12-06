@@ -977,7 +977,8 @@ window.APP_EXAM_PAPERS['vet-107-1-vet6'] = {
     "數字式編碼（numeric codes）",
     "符號（symbols）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/107020_314_66_69.webp"
   },
   {
    "n": 70,

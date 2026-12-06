@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt2'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "依據本國呼吸治療師法，呼吸治療師是指下 何種人員？①進入呼吸治療學系在校生 ②呼吸治療學系的應屆或歷屆畢業生③在醫 機構內執業的呼吸治療師",
+   "q": "依據本國呼吸治療師法，呼吸治療師是指下列何種人員？①進入呼吸治療學系在校生 ②呼吸治療學系的應屆或歷屆畢業生③在醫療機構內執業的呼吸治療師",
    "o": [
     "僅①",
     "僅③",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列有關安寧療護之描述，何者正確？①第一所安寧院「聖克里斯多福安寧院」是於 1967 由西西里‧桑德思醫師（DameCicely Saunders）創立 ②安寧療護 是一個機構或場所，是疾病末期如癌症之照顧 ，藉人性化照顧，使生死 無憾 ③台灣的安寧緩和醫療條例是於 2000 年 6 月 7 日立法通過 ④預立「不施行心肺復甦術意願書」時，比照遺書，須經法院公證",
+   "q": "下列有關安寧療護之描述，何者正確？①第一所安寧院「聖克里斯多福安寧院」是於 1967年由西西里‧桑德思醫師（DameCicely Saunders）創立 ②安寧療護不是一個機構或場所，是疾病末期如癌症之照顧理念，藉人性化照顧，使生死兩無憾 ③台灣的安寧緩和醫療條例是於 2000 年 6 月 7 日立法通過 ④預立「不施行心肺復甦術意願書」時，比照遺書，須經法院公證",
    "o": [
     "僅①②",
     "僅②③",
@@ -102,12 +102,12 @@ window.APP_EXAM_PAPERS['rt-105-2-rt2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "呼吸治療師應尊重病人自主權，在徵詢病人的自主意願前，下 何者 是病人應具備的基本條件？",
+   "q": "呼吸治療師應尊重病人自主權，在徵詢病人的自主意願前，下列何者不是病人應具備的基本條件？",
    "o": [
-    "具判斷能",
-    "具基本教育程",
-    "意 清楚",
-    "具法 上 為"
+    "具判斷能力",
+    "具基本教育程度",
+    "意識清楚",
+    "具法律上行為"
    ],
    "a": 1
   },
@@ -681,7 +681,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt2'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下 何種患者適用無加溫型 pneumatic jet nebulizer？①痰液黏稠之 chronic bronchitis 病患 ②氣切術後患者③bronchospasm ④epiglottitis ⑤氣管內管拔除後併咽喉水腫",
+   "q": "下列何種患者適用無加溫型 pneumatic jet nebulizer？①痰液黏稠之 chronic bronchitis 病患 ②氣切術後患者③bronchospasm ④epiglottitis ⑤氣管內管拔除後併咽喉水腫",
    "o": [
     "僅①③④",
     "僅①②④⑤",
@@ -766,7 +766,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt2'] = {
    "type": "single",
    "q": "大部分 ultrasonic nebulizer 的設定項目中，那一項是無法調整或改變的？",
    "o": [
-    "振盪頻 （frequency）",
+    "振盪頻率（frequency）",
     "振幅（amplitude）",
     "氣體流量（gas flow）",
     "所有設定皆可調整"
@@ -918,7 +918,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt2'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Intermittent positive pressure breathing（IPPB）治 設備仍保留 negative end-expiratory pressure（NEEP）功能的機型為何？",
+   "q": "Intermittent positive pressure breathing（IPPB）治療設備仍保留 negative end-expiratory pressure（NEEP）功能的機型為何？",
    "o": [
     "Bennett PR-1",
     "Bennett PR-2",

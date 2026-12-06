@@ -65,10 +65,11 @@ window.APP_EXAM_PAPERS['rad-115-2-rad1'] = {
    "o": [
     "伸趾長肌（extensor digitorum longus）",
     "脛前肌（tibialis anterior）",
-    "伸�長肌（extensor hallucis longus）",
+    "伸拇長肌（extensor hallucis longus）",
     "第三腓骨肌（fibularis tertius）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115090_309_0104_4.webp"
   },
   {
    "n": 5,
@@ -755,7 +756,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad1'] = {
     "腎小管上皮細胞 Na -K ATPase 的活性下降",
     "抗利尿激素的釋放下降"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115090_309_0104_53.webp"
   },
   {
    "n": 54,

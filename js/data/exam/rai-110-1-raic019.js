@@ -112,7 +112,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic019'] = {
     "相對誤差",
     "容許閉合差"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/110070_905_2302_7.webp"
   },
   {
    "n": 8,
@@ -321,7 +322,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic019'] = {
     "L / (WE + WN )",
     "L/ (W + W )EN"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110070_905_2302_22.webp"
   },
   {
    "n": 23,

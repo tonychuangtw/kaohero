@@ -265,7 +265,8 @@ window.APP_EXAM_PAPERS['mid-113-2-mid1'] = {
     "血液中氫離子上升，重碳酸根（HCO -）上升",
     "血液中氫離子下降，重碳酸根（HCO -）下降"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/113090_310_11_18.webp"
   },
   {
    "n": 19,
@@ -320,7 +321,8 @@ window.APP_EXAM_PAPERS['mid-113-2-mid1'] = {
     "楔形",
     "方形ERBB2（HER2）基因增幅（amplification）較常見於下列何種腫瘤？"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/113090_310_11_22.webp"
   },
   {
    "n": 23,

@@ -54,7 +54,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad2'] = {
     "1018",
     "1019"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108030_309_22_3.webp"
   },
   {
    "n": 4,

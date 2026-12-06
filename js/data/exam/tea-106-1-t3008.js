@@ -96,7 +96,8 @@ window.APP_EXAM_PAPERS['tea-106-1-t3008'] = {
     "𝑥 ≤ 3",
     "𝑥 ≤ 2"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/tea_106_30_5_6.webp"
   },
   {
    "n": 7,

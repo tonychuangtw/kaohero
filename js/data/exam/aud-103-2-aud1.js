@@ -578,10 +578,10 @@ window.APP_EXAM_PAPERS['aud-103-2-aud1'] = {
    "type": "single",
    "q": "聽覺中樞神經，包括耳蝸神經核（cochlear nucleus, CN）、上橄欖體（superior olivary complex, SOC）、下丘（inferior colliculus, IC）、外側丘系（lateral lemniscus, LL），從內側膝狀體（medial geniculate body）起，由中樞往末梢的排列順序，下列何者正確？",
    "o": [
-    "LLÆICÆSOCÆCN",
-    "CNÆSOCÆLLÆIC",
-    "CNÆSOCÆICÆLL",
-    "ICÆLLÆSOCÆCN"
+    "LL→IC→SOC→CN",
+    "CN→SOC→LL→IC",
+    "CN→SOC→IC→LL",
+    "IC→LL→SOC→CN"
    ],
    "a": 3
   },

@@ -1100,7 +1100,8 @@ window.APP_EXAM_PAPERS['den-111-2-dent4'] = {
     "inferior border of ramus",
     "ascending ramus"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111100_304_44_77.webp"
   },
   {
    "n": 78,
@@ -1113,7 +1114,8 @@ window.APP_EXAM_PAPERS['den-111-2-dent4'] = {
     "艾伯氏症候群（Apert's syndrome）",
     "副甲狀腺機能過旺（hyperparathyroidism）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111100_304_44_78.webp"
   },
   {
    "n": 79,

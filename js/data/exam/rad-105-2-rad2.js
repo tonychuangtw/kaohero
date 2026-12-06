@@ -90,7 +90,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "能 為511 keV的光子與電子發生不合調散射（incoherent scattering）作用，則散射光子的能 （keV）範圍為何？",
+   "q": "能量為511 keV的光子與電子發生不合調散射（incoherent scattering）作用，則散射光子的能量（keV）範圍為何？",
    "o": [
     "0～170",
     "0～340",
@@ -181,7 +181,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad2'] = {
     "2.63 cGy",
     "2.63 Gy"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/105100_309_22_12.webp"
   },
   {
    "n": 13,
@@ -695,7 +696,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad2'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "已知0.6 MeV 之γ光子通 為1×108個光子⁄秒‧cm2，其在軟組織中的能 吸收係 為0.0339 cm-1，軟組織的密 為1.04g/cm3，試求其吸收劑 為多少Gy/hr？",
+   "q": "已知0.6 MeV 之γ光子通率為1×108個光子⁄秒‧cm2，其在軟組織中的能量吸收係數為0.0339 cm-1，軟組織的密度為1.04g/cm3，試求其吸收劑量率為多少Gy/hr？",
    "o": [
     "0.770",
     "0.992",
@@ -911,7 +912,8 @@ window.APP_EXAM_PAPERS['rad-105-2-rad2'] = {
     "U",
     "T"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105100_309_22_64.webp"
   },
   {
    "n": 65,

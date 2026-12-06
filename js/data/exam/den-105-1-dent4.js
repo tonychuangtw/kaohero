@@ -879,7 +879,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent4'] = {
     "當患者有中等程度到嚴重的齒槽骨喪失",
     "常配合分角線法照射",
     "乳牙根管治療時常喜歡使用",
-    "以5°～8°向上的垂直角 照射"
+    "以5°～8°向上的垂直角度照射"
    ],
    "a": 0,
    "exp": "✅ (A) 垂直咬翼片把影像板直立，可涵蓋到較深的骨嵴高度，適用於中重度齒槽骨喪失的病人。\n❌ (B) 咬翼片走的是平行技術，不是分角線法。\n❌ (C) 乳牙根管治療多用根尖片。\n❌ (D) 咬翼片的垂直角度約為 +8 到 +10 度，但這不是使用垂直式的理由。\n📚 出處：White and Pharoah, Oral Radiology，口內攝影技術章節"
@@ -1089,7 +1089,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent4'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "有關直接 位放射線影像（direct digital radiography），下列敘述何者錯誤？",
+   "q": "有關直接數位放射線影像（direct digital radiography），下列敘述何者錯誤？",
    "o": [
     "感應片（receptor）較易折損",
     "CMOS system屬之",

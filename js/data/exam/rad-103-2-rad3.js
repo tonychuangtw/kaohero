@@ -269,7 +269,7 @@ window.APP_EXAM_PAPERS['rad-103-2-rad3'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "數位放射攝影(digital radiography)系統中，若影像接收器（image receptor）大小為40 cm ×40 cm，影像矩陣（image matrix）大小為4096 × 4096，每一個畫素（pixel）的灰階數為16384，儲存此張影像至少需要多少位元組（bytes）的記憶體容 ？",
+   "q": "數位放射攝影(digital radiography)系統中，若影像接收器（image receptor）大小為40 cm ×40 cm，影像矩陣（image matrix）大小為4096 × 4096，每一個畫素（pixel）的灰階數為16384，儲存此張影像至少需要多少位元組（bytes）的記憶體容量？",
    "o": [
     "26.2 MB",
     "172 MB",
@@ -370,9 +370,9 @@ window.APP_EXAM_PAPERS['rad-103-2-rad3'] = {
    "type": "single",
    "q": "旋轉陽極靶材料中常使用鉬（Mo）與石墨（graphite），其主要目的為何？",
    "o": [
-    "增加陽極靶熱容",
+    "增加陽極靶熱容量",
     "增加X光子產生效率",
-    "增加管電 值",
+    "增加管電流值",
     "降低旋轉陽極的轉速"
    ],
    "a": 0
@@ -667,7 +667,8 @@ window.APP_EXAM_PAPERS['rad-103-2-rad3'] = {
     "(1.0000T) ＋(1.0000T) －(1.0000T)",
     "(1.0000 T)"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/103090_308_33_47.webp"
   },
   {
    "n": 48,

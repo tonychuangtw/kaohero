@@ -68,7 +68,8 @@ window.APP_EXAM_PAPERS['slp-108-2-slp5'] = {
     "[pj]",
     "[p̪ ]"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108110_109_0805_4.webp"
   },
   {
    "n": 5,

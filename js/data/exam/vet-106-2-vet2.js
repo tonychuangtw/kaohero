@@ -96,7 +96,8 @@ window.APP_EXAM_PAPERS['vet-106-2-vet2'] = {
     "藥物之半衰期",
     "藥物之廓清率"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106100_314_22_6.webp"
   },
   {
    "n": 7,
@@ -192,7 +193,8 @@ window.APP_EXAM_PAPERS['vet-106-2-vet2'] = {
     "CO",
     "hydrogen cyanide"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106100_314_22_13.webp"
   },
   {
    "n": 14,
@@ -581,7 +583,8 @@ window.APP_EXAM_PAPERS['vet-106-2-vet2'] = {
     "captopril",
     "enalapril"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106100_314_22_41.webp"
   },
   {
    "n": 42,
@@ -594,7 +597,8 @@ window.APP_EXAM_PAPERS['vet-106-2-vet2'] = {
     "Cimetidine具抑制cytochrome P-450的作用",
     "Ranitidine和cromolyn的作用機制相同"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106100_314_22_42.webp"
   },
   {
    "n": 43,
@@ -984,7 +988,8 @@ window.APP_EXAM_PAPERS['vet-106-2-vet2'] = {
     "robendine",
     "semduramicin"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106100_314_22_70.webp"
   },
   {
    "n": 71,

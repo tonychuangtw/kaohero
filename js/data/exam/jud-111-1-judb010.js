@@ -42,7 +42,8 @@ window.APP_EXAM_PAPERS['jud-111-1-judb010'] = {
     "Lombroso",
     "是主要代表人物之一"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111130_206_0703_2.webp"
   },
   {
    "n": 3,

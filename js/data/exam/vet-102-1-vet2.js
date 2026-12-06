@@ -53,7 +53,8 @@ window.APP_EXAM_PAPERS['vet-102-1-vet2'] = {
     "藥物之血漿蛋白結合比高",
     "排除遵循零階動力學（zero-order kinetics）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102020_307_22_3.webp"
   },
   {
    "n": 4,

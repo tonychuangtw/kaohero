@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot3'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "若脊髓損傷患者的受傷處以下與損傷同側的肢體仍保有痛覺和溫 覺，稱為下列何者？",
+   "q": "若脊髓損傷患者的受傷處以下與損傷同側的肢體仍保有痛覺和溫度覺，稱為下列何者？",
    "o": [
     "前索症候群（anterior cord syndrome）",
     "後索症候群（posterior cord syndrome）",

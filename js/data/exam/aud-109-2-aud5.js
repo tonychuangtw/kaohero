@@ -682,7 +682,8 @@ window.APP_EXAM_PAPERS['aud-109-2-aud5'] = {
     "迄今的文獻報告指出，周邊神經病變主要影響本體覺而產生症狀，對於前庭系統本身並無影響",
     "造成周邊神經病變病人姿勢或步態不穩定的原因，其一為對腳踝動作的感受性降低（reduced ankle，從而本體覺反饋性的腳踝力量增加（increased ankle strength）所致movement perception）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109110_110_0905_48.webp"
   },
   {
    "n": 49,

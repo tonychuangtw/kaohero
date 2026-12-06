@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt2'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是我國呼吸治 師執業執照的更新定？ ①已發照屆滿六 ②更換工作地點 ③職位職務更改④取得有效之150點以上繼續教育課程積分",
+   "q": "下列何者是我國呼吸治療師執業執照的更新定？ ①已發照屆滿六年②更換工作地點 ③職位職務更改④取得有效之150點以上繼續教育課程積分",
    "o": [
     "僅①",
     "僅①④",
@@ -227,7 +227,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt2'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "發展一項 床診 指引（clinical practice guidelines），最主要的限制是下列何者？",
+   "q": "發展一項臨床診療指引（clinical practice guidelines），最主要的限制是下列何者？",
    "o": [
     "沒有足夠的證據以支持現行的診療",
     "經費不足",
@@ -316,7 +316,8 @@ window.APP_EXAM_PAPERS['rt-106-2-rt2'] = {
     "95 mm Hg",
     "99 mm Hg"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/106100_313_22_22.webp"
   },
   {
    "n": 23,
@@ -529,11 +530,11 @@ window.APP_EXAM_PAPERS['rt-106-2-rt2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Air entrainment system 的氧氣濃 最不受下 那一項因素影響？",
+   "q": "Air entrainment system 的氧氣濃度最不受下列那一項因素影響？",
    "o": [
     "空氣混入口（entrainment port）的大小",
     "噴射口（jet）的大小",
-    "氧氣的 設定",
+    "氧氣的流量設定",
     "氣體出口端的大小"
    ],
    "a": 2
@@ -556,7 +557,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "依據 clinical practice guideline（AARC）— Oxygen Therapy，慢性阻塞性肺疾病患接受氧氣治 ，應多久評估一次病患？",
+   "q": "依據 clinical practice guideline（AARC）— Oxygen Therapy，慢性阻塞性肺疾病患接受氧氣治療，應多久評估一次病患？",
    "o": [
     "1 小時",
     "2 小時",
@@ -569,11 +570,11 @@ window.APP_EXAM_PAPERS['rt-106-2-rt2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "新生兒氧氣治 的敘述，下 何者錯誤？",
+   "q": "新生兒氧氣治療的敘述，下列何者錯誤？",
    "o": [
     "給氧的安全目標為 SpO2 ：88％～94％",
     "給氧的安全目標為 PaO2 ：60～80 mm Hg",
-    "須每 2 個小時監測一次氧合 況2 ＜ 60 mm Hg 或 SaO2 ＜ 90％，就須給與氧氣治療",
+    "須每 2 個小時監測一次氧合狀況2 ＜ 60 mm Hg 或 SaO2 ＜ 90％，就須給與氧氣治療",
     "PaO"
    ],
    "a": 2
@@ -762,7 +763,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt2'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "下 對於 small-particle aerosol generator（SPAG）設備的敘述，何者正確？①乾燥艙（drying chamber）之功能為除去氣源的水氣 ②為 Ribavirin 藥物的噴霧設備 ③工作壓力為 50 psig ④霧氣 子 MMAD 約 1.2-1.4 µm ⑤設備中只有一隻提供噴霧的流量表 ⑥可與呼吸器 接使用",
+   "q": "下列對於 small-particle aerosol generator（SPAG）設備的敘述，何者正確？①乾燥艙（drying chamber）之功能為除去氣源的水氣 ②為 Ribavirin 藥物的噴霧設備 ③工作壓力為 50 psig ④霧氣粒子 MMAD 約 1.2-1.4 µm ⑤設備中只有一隻提供噴霧的流量表 ⑥可與呼吸器連接使用",
    "o": [
     "僅②④⑥",
     "僅②④",
@@ -931,7 +932,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt2'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "誘發性肺量計（incentive spirometer）之療效，下 何者錯誤？",
+   "q": "誘發性肺量計（incentive spirometer）之療效，下列何者錯誤？",
    "o": [
     "證據顯示誘發性肺量計比單純深呼吸訓練有效",
     "誘發性肺量計與 intermittent positive pressure breathing（IPPB）之療效相似",
@@ -945,7 +946,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt2'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下 何者 是 intermittent positive pressure breathing（IPPB）治 設備的特性？",
+   "q": "下列何者不是 intermittent positive pressure breathing（IPPB）治療設備的特性？",
    "o": [
     "patient triggered",
     "pressure and time limited",

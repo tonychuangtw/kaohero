@@ -110,7 +110,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad5'] = {
     "8.33",
     "12.0"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/115020_309_0604_7.webp"
   },
   {
    "n": 8,
@@ -263,7 +264,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad5'] = {
     "免疫組織染色 carbonic anhydrase IX（CA9）",
     "F-EF5"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/115020_309_0604_18.webp"
   },
   {
    "n": 19,
@@ -401,7 +403,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad5'] = {
     "82",
     "86"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/115020_309_0604_28.webp"
   },
   {
    "n": 29,
@@ -624,7 +627,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad5'] = {
     "快速的腎臟代謝特性",
     "從孳生器得到高比活度製劑"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/115020_309_0604_44.webp"
   },
   {
    "n": 45,
@@ -637,7 +641,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad5'] = {
     "0.0693 day",
     "0.0139 day"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/115020_309_0604_45.webp"
   },
   {
    "n": 46,
@@ -677,7 +682,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad5'] = {
     "③④",
     "②③"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/115020_309_0604_48.webp"
   },
   {
    "n": 49,
@@ -704,7 +710,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad5'] = {
     "近距離內 Ir 在組織中的光子衰減量會由散射光子補償",
     "因組織 5 公分內是 Ir 的劑量增建區範圍，不會造成組織衰減"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/115020_309_0604_50.webp"
   },
   {
    "n": 51,

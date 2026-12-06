@@ -37,7 +37,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt3'] = {
    "o": [
     "熔點",
     "沸點",
-    "界溫度",
+    "臨界溫度",
     "露點（dew point）"
    ],
    "a": 2,
@@ -318,7 +318,8 @@ window.APP_EXAM_PAPERS['rt-106-2-rt3'] = {
     "PO",
     "HCO - 數值必須在目標值 ± 6 mmol/L 內"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106100_313_33_22.webp"
   },
   {
    "n": 23,
@@ -387,7 +388,8 @@ window.APP_EXAM_PAPERS['rt-106-2-rt3'] = {
     "僅①②③",
     "①②③④"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106100_313_33_27.webp"
   },
   {
    "n": 28,

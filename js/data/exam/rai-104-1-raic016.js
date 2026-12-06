@@ -435,7 +435,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
     "增加 RC",
     "增加 C 值RB RCVoQ1RS CViRE"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104070_909_2104_29.webp"
   },
   {
    "n": 30,

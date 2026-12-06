@@ -819,7 +819,8 @@ window.APP_EXAM_PAPERS['vet-106-2-vet3'] = {
     "folate↑，vitamin B ↓，TLI↑",
     "folate↓，vitamin B ↓，TLI↑"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106100_314_33_58.webp"
   },
   {
    "n": 59,
@@ -1014,7 +1015,8 @@ window.APP_EXAM_PAPERS['vet-106-2-vet3'] = {
     "30：1",
     "40：1"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106100_314_33_72.webp"
   },
   {
    "n": 73,

@@ -584,7 +584,8 @@ window.APP_EXAM_PAPERS['vet-115-2-vet3'] = {
     "0.3",
     "3-"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115090_314_1003_41.webp"
   },
   {
    "n": 42,
@@ -1114,7 +1115,8 @@ window.APP_EXAM_PAPERS['vet-115-2-vet3'] = {
     "PaCO2 正常、HCO3 輕微上升、HCO3 /H2CO3 比值輕微上升- -",
     "PaCO2 顯著上升、HCO3 顯著上升、HCO3 /H2CO3 比值顯著上升"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/115090_314_1003_79.webp"
   },
   {
    "n": 80,

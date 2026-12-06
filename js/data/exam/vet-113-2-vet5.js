@@ -698,7 +698,8 @@ window.APP_EXAM_PAPERS['vet-113-2-vet5'] = {
     "剛分娩的母牛",
     "種公牛Salmonella Dublin主要造成下列何種動物的敗血症？"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/113090_314_55_49.webp"
   },
   {
    "n": 50,
@@ -768,7 +769,8 @@ window.APP_EXAM_PAPERS['vet-113-2-vet5'] = {
     "canine distemper virus",
     "feline foamy virusToxoplasma gondii在何種動物腸道進行有性生殖？"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/113090_314_55_54.webp"
   },
   {
    "n": 55,

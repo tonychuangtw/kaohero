@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['vet-106-1-vet5'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下 那一種細菌的菌落可能呈現荷包蛋狀？",
+   "q": "下列那一種細菌的菌落可能呈現荷包蛋狀？",
    "o": [
     "Actinobacillus spp.",
     "Bordetella spp.",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['vet-106-1-vet5'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下 那一種細菌具有芽孢，並於革蘭氏染色下可見鼓槌狀型態？",
+   "q": "下列那一種細菌具有芽孢，並於革蘭氏染色下可見鼓槌狀型態？",
    "o": [
     "Bacillus anthracis",
     "Staphylococcus aureus",

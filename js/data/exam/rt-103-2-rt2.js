@@ -532,7 +532,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "有關氧氣治 之危險併發症，下列何者錯誤？",
+   "q": "有關氧氣治療之危險併發症，下列何者錯誤？",
    "o": [
     "resorption atelectasis",
     "oxygen toxicity",
@@ -766,12 +766,12 @@ window.APP_EXAM_PAPERS['rt-103-2-rt2'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "下 那一種肺功能測試可評估氣喘患者支氣管擴張劑噴霧治 的效應？",
+   "q": "下列那一種肺功能測試可評估氣喘患者支氣管擴張劑噴霧治療的效應？",
    "o": [
     "FEV1（％）",
     "肺殘餘容積（residual volume）",
-    "肺活 （vital capacity）",
-    "每分鐘通氣 （minute ventilation）"
+    "肺活量（vital capacity）",
+    "每分鐘通氣量（minute ventilation）"
    ],
    "a": 0,
    "exp": "✅ (A) 比較用藥前後第一秒用力呼氣量（FEV₁），可量化氣道阻塞是否改善。氣道擴張後，病人通常能在第一秒呼出更多氣體。\n❌ (B) 殘餘容積反映空氣滯留，並非氣喘藥效評估的首選指標。\n❌ (C) 肺活量記錄總氣量，單獨使用較難反映呼氣速度改善。\n❌ (D) 每分鐘通氣量受呼吸頻率與深度影響，對氣道擴張缺乏特異性。\n📚 出處：[ATS／ERS《肺量測定標準》支氣管擴張劑反應測試](https://pmc.ncbi.nlm.nih.gov/articles/PMC6794117/)"
@@ -780,7 +780,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt2'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Amyotrophic lateral sclerosis（ALS）病患，醫師囑化痰藥物吸入治療，下 那一種設備適用此病患？",
+   "q": "Amyotrophic lateral sclerosis（ALS）病患，醫師囑化痰藥物吸入治療，下列那一種設備適用此病患？",
    "o": [
     "breath-actuated nebulizer",
     "intermittent positive pressure breathing（IPPB）",
@@ -810,7 +810,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt2'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "使用 metered-dose inhaler，如在吸氣末閉氣，可增加氣霧 子以何種方式在呼吸道內降沉？",
+   "q": "使用 metered-dose inhaler，如在吸氣末閉氣，可增加氣霧粒子以何種方式在呼吸道內降沉？",
    "o": [
     "inertial impaction",
     "sedimentation",

@@ -97,7 +97,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raia011'] = {
     "NPV > 0",
     "NPV = 00.3 0.8"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108070_702_1812_6.webp"
   },
   {
    "n": 7,
@@ -110,7 +111,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raia011'] = {
     "L 與 K 的替代彈性小於 1",
     "L 與 K 的替代彈性大於 1"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108070_702_1812_7.webp"
   },
   {
    "n": 8,

@@ -757,7 +757,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt1'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "使用低壓氣囊（low pressure cuff）的氣切病患，當接受高壓氧治 時，其氣囊易扁塌，此現象可以下列那項定律解釋？",
+   "q": "使用低壓氣囊（low pressure cuff）的氣切病患，當接受高壓氧治療時，其氣囊易扁塌，此現象可以下列那項定律解釋？",
    "o": [
     "Boyle's law",
     "Gay-Lussac's law",

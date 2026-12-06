@@ -290,7 +290,8 @@ window.APP_EXAM_PAPERS['rt-106-1-rt2'] = {
     "上呼吸道阻塞",
     "小呼吸道疾病"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106020_313_22_20.webp"
   },
   {
    "n": 21,
@@ -449,9 +450,9 @@ window.APP_EXAM_PAPERS['rt-106-1-rt2'] = {
    "q": "下列敘述鋼瓶閥門之索引安全接頭（Indexed Safety Connections），何者錯誤？",
    "o": [
     "依據美國對於小鋼瓶氣閥針指引安全系統（PISS）中的規定，二氧化碳針孔指示位置為 2 和 5",
-    "大鋼瓶與其 接物間的高壓螺紋接頭，為美國標準安全系統（ASSS）",
+    "大鋼瓶與其連接物間的高壓螺紋接頭，為美國標準安全系統（ASSS）",
     "美國壓縮氣體協會（CGA）訂定鋼瓶接頭使用規範，其中適用於 A 至 E 型小型鋼瓶的系統為 PISS",
-    "直徑指 安全系統（DISS）適用於壓 200 psig 以下"
+    "直徑指數安全系統（DISS）適用於壓力200 psig 以下"
    ],
    "a": 0,
    "exp": "✅ (A) 純二氧化碳小鋼瓶的針孔位置是 1、6。題列的 2、5 是氧氣，兩種配置可防止氣體接錯。\n❌ (B) 大型鋼瓶以氣體專用的高壓螺紋接頭連接調壓設備。\n❌ (C) A 至 E 型小鋼瓶使用針孔索引安全系統，以針位區分氣體。\n❌ (D) DISS 用於較低壓的醫療氣體連接，以接頭尺寸區分氣體，適用壓力至 200 psig。\n📚 出處：醫療氣體設備「高壓螺紋、針孔索引與直徑索引安全系統」"
@@ -557,7 +558,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "使用高濃度氧氣，為避免氧氣毒性傷害（O2 toxicity），下 何種為安全的使用方法？",
+   "q": "使用高濃度氧氣，為避免氧氣毒性傷害（O2 toxicity），下列何種為安全的使用方法？",
    "o": [
     "FiO2 ＝ 100％，使用時間 ＞ 24小時",
     "FiO2 ＝ 80％，使用時間 ＞ 48 小時",
@@ -570,7 +571,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "6 個月大男嬰，因支氣管炎須使用 FiO2 50％ ，下 何者最適用？",
+   "q": "6 個月大男嬰，因支氣管炎須使用 FiO2 50％ ，下列何者最適用？",
    "o": [
     "mist tent",
     "oxyhood",
@@ -697,8 +698,8 @@ window.APP_EXAM_PAPERS['rt-106-1-rt2'] = {
    "type": "single",
    "q": "使用 simple reservoir humidifier，呼吸器管路常有積水產生，是何種因素導致？",
    "o": [
-    "相對濕度百分比下",
-    "絕對濕度下",
+    "相對濕度百分比下降",
+    "絕對濕度下降",
     "氣體含水最大可容量（water holding capacity）變大",
     "蒸發效應"
    ],
@@ -736,7 +737,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt2'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "霧氣 子的幾何標準偏差（geometric standard deviation，GSD）為 1.5， 子大小範圍為 4.5-2 µm，此霧氣 子 massmedian aerodynamic diameter（MMAD）為多少 µm？",
+   "q": "霧氣粒子的幾何標準偏差（geometric standard deviation，GSD）為 1.5，粒子大小範圍為 4.5-2 µm，此霧氣粒子 massmedian aerodynamic diameter（MMAD）為多少 µm？",
    "o": [
     "9",
     "6.5",
@@ -942,7 +943,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt2'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下 何者 是 Vortran IPPB（intermittent positive pressure breathing）治 設備的特點？",
+   "q": "下列何者不是 Vortran IPPB（intermittent positive pressure breathing）治療設備的特點？",
    "o": [
     "便宜",
     "單一病患多次使用、避免交互感染",
@@ -1010,7 +1011,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt2'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "下列何項氧氣濃度分析儀（oxygen analyzer） 常用於病房內監測？",
+   "q": "下列何項氧氣濃度分析儀（oxygen analyzer）不常用於病房內監測？",
    "o": [
     "polarographic electrode",
     "galvanic fuel cell",

@@ -374,7 +374,7 @@ window.APP_EXAM_PAPERS['pt-104-2-pt6'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下 藥物何者最不會影響支氣管擴張?",
+   "q": "下列藥物何者最不會影響支氣管擴張?",
    "o": [
     "抗膽鹼類藥物（anticholinergic drugs）",
     "化痰類藥物（acetylcysteine）",

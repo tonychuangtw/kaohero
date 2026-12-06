@@ -54,7 +54,8 @@ window.APP_EXAM_PAPERS['vet-113-2-vet1'] = {
     "①③④",
     "②③④"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/113090_314_11_3.webp"
   },
   {
    "n": 4,

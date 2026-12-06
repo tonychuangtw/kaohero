@@ -617,7 +617,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad6'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "使用99mTc-DTPA氣霧化成小懸浮 子（aerosol particles）進 肺通氣掃描時，例行的放射藥物劑量與備製為：",
+   "q": "使用99mTc-DTPA氣霧化成小懸浮粒子（aerosol particles）進行肺通氣掃描時，例行的放射藥物劑量與備製為：",
    "o": [
     "1～2mL體積內含10～15 mCi 的99mTc-DTPA",
     "4～5mL體積內含35～40 mCi 的99mTc-DTPA",
@@ -631,7 +631,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "使用99mTc-DTPA氣霧化成小懸浮 子（aerosol particles）進 肺通氣掃描時，下列敘述何者正確？",
+   "q": "使用99mTc-DTPA氣霧化成小懸浮粒子（aerosol particles）進行肺通氣掃描時，下列敘述何者正確？",
    "o": [
     "若用以偵測肺泡-微血管通透性（permeability）的改變，則進行多方位的靜態攝影",
     "若要進行多方位的靜態攝影，必須根據後位（posterior view）攝影200K～300K計數收錄時間，其他方位攝影的收錄時間與後位的收錄時間一致",

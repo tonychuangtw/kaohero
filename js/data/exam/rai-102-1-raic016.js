@@ -391,7 +391,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "-25 dB/decade 至 0 dB/decade",
     "< -25 dB/decade"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102080_908_2104_26.webp"
   },
   {
    "n": 27,

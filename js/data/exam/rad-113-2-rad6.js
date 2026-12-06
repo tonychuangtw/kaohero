@@ -122,7 +122,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
     "13N-NH",
     "99mTc-phytate"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/113090_309_66_8.webp"
   },
   {
    "n": 9,

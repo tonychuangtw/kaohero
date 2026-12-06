@@ -698,10 +698,10 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
    "type": "single",
    "q": "以噪音刺激右耳會造成左耳的耳聲傳射反應（OAE response）受到抑制（suppression），請問這樣的抑制主要是經由下列那些構造？",
    "o": [
-    "左側內橄欖核（medial olivary complex, MOC）Æ 非交叉橄欖耳蝸束（uncrossed olivocochlear bundle,UCOCB）Æ 左耳外毛細胞（outer hair cell, OHC）",
-    "右側 MOCÆ 交叉橄欖核耳蝸束（crossed olivocochlear bundle, COCB）Æ 左耳 OHC",
-    "左側 MOCÆUCOCBÆ 左耳內毛細胞（inner hair cell, IHC）",
-    "右側 MOCÆCOCBÆ 左耳 IHC"
+    "左側內橄欖核（medial olivary complex, MOC）→非交叉橄欖耳蝸束（uncrossed olivocochlear bundle,UCOCB）→左耳外毛細胞（outer hair cell, OHC）",
+    "右側 MOC→交叉橄欖核耳蝸束（crossed olivocochlear bundle, COCB）→左耳 OHC",
+    "左側 MOC→UCOCB→左耳內毛細胞（inner hair cell, IHC）",
+    "右側 MOC→COCB→左耳 IHC"
    ],
    "a": 1
   },

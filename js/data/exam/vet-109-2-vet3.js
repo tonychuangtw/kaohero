@@ -988,7 +988,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet3'] = {
     "呼吸性酸中毒",
     "呼吸性鹼中毒"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109100_314_33_70.webp"
   },
   {
    "n": 71,
@@ -1015,7 +1016,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet3'] = {
     "上升0.7 mmHg PaCO2",
     "下降0.7 mmHg PaCO2"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109100_314_33_72.webp"
   },
   {
    "n": 73,

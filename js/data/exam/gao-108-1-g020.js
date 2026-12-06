@@ -185,7 +185,8 @@ window.APP_EXAM_PAPERS['gao-108-1-g020'] = {
     "c1x + c2 x4 + a1 + a2 x2",
     "c1x + c2 x4 + a1x2 + a2 x4 ln(x)"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108090_266_1401_12.webp"
   },
   {
    "n": 13,

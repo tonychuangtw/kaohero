@@ -529,7 +529,8 @@ window.APP_EXAM_PAPERS['slp-111-2-slp4'] = {
     "腦幹中風（brainstem stroke）",
     "帕金森氏症（Parkinson’s disease）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/111110_107_0604_37.webp"
   },
   {
    "n": 38,

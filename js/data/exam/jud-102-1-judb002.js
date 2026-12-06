@@ -596,7 +596,8 @@ window.APP_EXAM_PAPERS['jud-102-1-judb002'] = {
     "perseverance",
     "preservation"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102120_401_0106_42.webp"
   },
   {
    "n": 43,

@@ -128,7 +128,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic014'] = {
     "2",
     "4"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102080_906_2109_8.webp"
   },
   {
    "n": 9,

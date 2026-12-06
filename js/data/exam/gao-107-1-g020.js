@@ -183,7 +183,8 @@ window.APP_EXAM_PAPERS['gao-107-1-g020'] = {
     "y(t ) = sin 2t",
     "y (t ) = 2 sin 2t"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107090_360_1402_12.webp"
   },
   {
    "n": 13,

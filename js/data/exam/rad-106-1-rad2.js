@@ -165,7 +165,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad2'] = {
     "180",
     "240"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106020_309_22_11.webp"
   },
   {
    "n": 12,
@@ -596,7 +597,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad2'] = {
     "TE TB",
     "T TPE"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106020_309_22_42.webp"
   },
   {
    "n": 43,
@@ -847,7 +849,8 @@ window.APP_EXAM_PAPERS['rad-106-1-rad2'] = {
     "29.0 mm",
     "58.0 mm"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106020_309_22_60.webp"
   },
   {
    "n": 61,

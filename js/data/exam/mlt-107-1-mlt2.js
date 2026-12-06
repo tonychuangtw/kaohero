@@ -681,7 +681,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Bernard Soulier Syndrome主要是血小板的何種膜蛋白質 常？",
+   "q": "Bernard Soulier Syndrome主要是血小板的何種膜蛋白質異常？",
    "o": [
     "Glycoprotein Ia",
     "Glycoprotein Ib",

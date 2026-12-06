@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med4'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "16歲男學生身體診察顯示 側睪丸均為2～3毫升，性釋素 激試驗顯示睪固酮（Testosterone）＜1.0 ng/mL， 泡促素（FSH）之最高值為89.7 IU/L，黃體促素（LH）之最高值為68.6 IU/L。下列何者最符合病 人診斷？",
+   "q": "16歲男學生身體診察顯示兩側睪丸均為2～3毫升，性釋素刺激試驗顯示睪固酮（Testosterone）＜1.0 ng/mL，濾泡促素（FSH）之最高值為89.7 IU/L，黃體促素（LH）之最高值為68.6 IU/L。下列何者最符合病 人診斷？",
    "o": [
     "柯林菲特氏症（Klinefelter syndrome）",
     "卡門氏症（Kallmann syndrome）",

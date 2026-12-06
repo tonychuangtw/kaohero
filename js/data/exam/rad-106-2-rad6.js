@@ -1063,7 +1063,8 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
     "R =∆T×Rs t",
     "R =∆T×R ×Rs t t"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106100_309_66_75.webp"
   },
   {
    "n": 76,

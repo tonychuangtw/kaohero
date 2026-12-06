@@ -678,7 +678,8 @@ window.APP_EXAM_PAPERS['rt-112-2-rt1'] = {
     "①③⑤",
     "②③④⑤"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112100_313_11_48.webp"
   },
   {
    "n": 49,
@@ -872,7 +873,8 @@ window.APP_EXAM_PAPERS['rt-112-2-rt1'] = {
     "糖尿病酮酸中毒（diabetic ketoacidosis）",
     "腎小管性酸中毒（renal tubular acidosis）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/112100_313_11_62.webp"
   },
   {
    "n": 63,
@@ -885,7 +887,8 @@ window.APP_EXAM_PAPERS['rt-112-2-rt1'] = {
     "細胞外體液容積（extracellular fluid volume）上升",
     "血液中CO2分壓上升"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/112100_313_11_63.webp"
   },
   {
    "n": 64,

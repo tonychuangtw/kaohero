@@ -69,7 +69,8 @@ window.APP_EXAM_PAPERS['chu-102-1-e029'] = {
     "Vo1、Vo2 均為-/+10 V",
     "Vo1、Vo2 均為 4 sin(ωt)V"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102010_514_0701_4.webp"
   },
   {
    "n": 5,

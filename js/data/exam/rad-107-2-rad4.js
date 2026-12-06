@@ -1053,7 +1053,7 @@ window.APP_EXAM_PAPERS['rad-107-2-rad4'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "電腦斷層劑量指標（Computed Tomography dose index, CTDI）廣泛的應用於評估病患接受掃描時的劑量，除了使用筆型游 腔外，下列何者亦可使用？",
+   "q": "電腦斷層劑量指標（Computed Tomography dose index, CTDI）廣泛的應用於評估病患接受掃描時的劑量，除了使用筆型游離腔外，下列何者亦可使用？",
    "o": [
     "膠片配章（film badge）",
     "袖珍劑量筆（pocket dosimeter）",

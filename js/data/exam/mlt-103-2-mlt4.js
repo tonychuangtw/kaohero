@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt4'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "下 RNA 病毒中，何者之核酸，不同片段間，容易發生混種（reassortment）？",
+   "q": "下列RNA 病毒中，何者之核酸，不同片段間，容易發生混種（reassortment）？",
    "o": [
     "輪狀病毒（rotavirus )",
     "副黏液病毒（paramyxovirus）",
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt4'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "下 何種病毒，其傳染途徑與其他三者 同？",
+   "q": "下列何種病毒，其傳染途徑與其他三者不同？",
    "o": [
     "伊波拉病毒",
     "日本腦炎病毒",

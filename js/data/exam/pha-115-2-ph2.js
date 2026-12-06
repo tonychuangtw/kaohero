@@ -40,7 +40,8 @@ window.APP_EXAM_PAPERS['pha-115-2-ph2'] = {
     "NH42-",
     "S"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/115090_305_0402_2.webp"
   },
   {
    "n": 3,

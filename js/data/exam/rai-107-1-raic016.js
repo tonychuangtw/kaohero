@@ -346,7 +346,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raic016'] = {
     "9 mA",
     "12 mA"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107070_909_1803_23.webp"
   },
   {
    "n": 24,

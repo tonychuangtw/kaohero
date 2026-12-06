@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['gao-112-1-g020'] = {
     "C1e4 x + C2e−3 x + ( − e−2 x ) − e 2 x",
     "C1e4 x + C2e−3x + e−2 x − e2 x12 10 6 12 20"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112090_373_2801_1.webp"
   },
   {
    "n": 2,
@@ -39,7 +40,8 @@ window.APP_EXAM_PAPERS['gao-112-1-g020'] = {
     "− cos(2 x) · ln csc(2 x) + tan(2 x)",
     "− cos(2 x) · ln sec(2 x) + tan(2 x)6 6"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/112090_373_2801_2.webp"
   },
   {
    "n": 3,

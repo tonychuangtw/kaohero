@@ -599,14 +599,15 @@ window.APP_EXAM_PAPERS['rt-104-1-rt2'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "週早產兒，為預防 hyperoxia，須採用下30 那一種監測方法？",
+   "q": "週早產兒，為預防 hyperoxia，須採用下列那一種監測方法？",
    "o": [
     "PtcO2（transcutaneous）",
     "PtcCO2（transcutaneous）",
     "end-tidal O2",
     "end-tidal CO2"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104020_306_22_43.webp"
   },
   {
    "n": 44,

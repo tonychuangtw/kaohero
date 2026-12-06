@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt4'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下 那一種細胞具有免疫球蛋白重鏈（heavy chain）基因之胚原序 （germline sequence）？",
+   "q": "下列那一種細胞具有免疫球蛋白重鏈（heavy chain）基因之胚原序列（germline sequence）？",
    "o": [
     "成熟之B細胞",
     "活化之B細胞",

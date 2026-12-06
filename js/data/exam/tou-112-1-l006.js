@@ -264,7 +264,8 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
     "du 1er au 7e",
     "de 1er à 7e"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112040_503_0403_18.webp"
   },
   {
    "n": 19,

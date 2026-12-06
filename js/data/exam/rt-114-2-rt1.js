@@ -679,7 +679,8 @@ window.APP_EXAM_PAPERS['rt-114-2-rt1'] = {
     "氧氣解離曲線（HbO 2 curve）向右偏移",
     "PCO 2降低"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/114090_313_0901_48.webp"
   },
   {
    "n": 49,
@@ -872,7 +873,8 @@ window.APP_EXAM_PAPERS['rt-114-2-rt1'] = {
     "PaCO 上升，[HCO -]下降2 3",
     "PaCO 下降，[HCO -]下降2 3"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/114090_313_0901_62.webp"
   },
   {
    "n": 63,

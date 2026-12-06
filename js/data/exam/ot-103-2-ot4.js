@@ -321,7 +321,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot4'] = {
    "o": [
     "吉爾霍夫拿（Kielhofner）之人類職能模式（Model of Human Occupation）",
     "克里斯森（Christiansen）之人、環境、職能表現架構（Person-Environment-Occupational Performance model）",
-    "旦（Dunn）之人 表現生態論（Ecology of Human Performance model）",
+    "旦（Dunn）之人類表現生態論（Ecology of Human Performance model）",
     "薛楷得（Schkade）之職能適應論（Occupational Adaptation）"
    ],
    "a": 2,
@@ -415,7 +415,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot4'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "許先生是一位慢性精神病患，在接受艾倫認知測驗時，在點纏縫分測驗項目中只需治療者一次示範後， 可改正皮線的方向性，請問許先生的「艾倫認知階層（Allen CognitiveLevel）」可能為？",
+   "q": "許先生是一位慢性精神病患，在接受艾倫認知測驗時，在點纏縫分測驗項目中只需治療者一次示範後，便可改正皮線的方向性，請問許先生的「艾倫認知階層（Allen CognitiveLevel）」可能為？",
    "o": [
     "5.4",
     "5.8",

@@ -726,7 +726,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad5'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下 那些可用於評估治療計畫的優劣？①isodose distribution ②beam’s eye view ③depthdose distribution ④DVH",
+   "q": "下列那些可用於評估治療計畫的優劣？①isodose distribution ②beam’s eye view ③depthdose distribution ④DVH",
    "o": [
     "①②③④",
     "僅①②③",

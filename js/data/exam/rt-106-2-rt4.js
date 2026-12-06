@@ -466,9 +466,9 @@ window.APP_EXAM_PAPERS['rt-106-2-rt4'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "體重70公斤的急性呼吸窘迫症候群（ARDS）病人接受呼吸器治 ，呼吸器設定為：FiO2＝0.7，呼吸次數＝20次/min，潮氣容積＝420 mL，PEEP＝8 cm H2O。其動脈血液氣體呈現：pH＝7.420；PaCO2＝35 mmHg；PaO2＝50 mm Hg，欲改善其低血氧，則改變那個設定最恰當？",
+   "q": "體重70公斤的急性呼吸窘迫症候群（ARDS）病人接受呼吸器治療，呼吸器設定為：FiO2＝0.7，呼吸次數＝20次/min，潮氣容積＝420 mL，PEEP＝8 cm H2O。其動脈血液氣體呈現：pH＝7.420；PaCO2＝35 mmHg；PaO2＝50 mm Hg，欲改善其低血氧，則改變那個設定最恰當？",
    "o": [
-    "增加吸入氧氣濃",
+    "增加吸入氧氣濃度",
     "增加潮氣容積",
     "增加吐氣末正壓值",
     "增加呼吸次數"
@@ -930,7 +930,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt4'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "病人使用高頻 振盪通氣（high frequency oscillatory ventilation）時，當 FiO2 > 0.7 其動脈血液氣體分析值PaO2 = 40 mm Hg、PaCO2 = 25 mm Hg，應如何調整？",
+   "q": "病人使用高頻率振盪通氣（high frequency oscillatory ventilation）時，當 FiO2 > 0.7 其動脈血液氣體分析值PaO2 = 40 mm Hg、PaCO2 = 25 mm Hg，應如何調整？",
    "o": [
     "增加吸氣時間，增加氧氣濃度",
     "增加流速，增加吸氣時間",
@@ -1117,7 +1117,8 @@ window.APP_EXAM_PAPERS['rt-106-2-rt4'] = {
     "僅②④⑤",
     "僅①④⑥"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106100_313_44_79.webp"
   },
   {
    "n": 80,

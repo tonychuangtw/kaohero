@@ -648,7 +648,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic002'] = {
     "tasty",
     "horrible"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106070_901_0205_45.webp"
   },
   {
    "n": 46,

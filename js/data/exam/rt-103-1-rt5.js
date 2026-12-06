@@ -758,7 +758,8 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
     "Vital capacity＞10 mL/kg",
     "VD/VT＞0.6"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/103020_306_55_54.webp"
   },
   {
    "n": 55,

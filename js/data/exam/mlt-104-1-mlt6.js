@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt6'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下 何種抗菌劑 含β-lactam環？",
+   "q": "下列何種抗菌劑不含β-lactam環？",
    "o": [
     "Carbapenem",
     "Penicillin V",

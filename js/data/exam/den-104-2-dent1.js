@@ -680,7 +680,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "有關造釉細胞平滑端（smooth-ended ameloblasts）的敘述，下 何者正確？",
+   "q": "有關造釉細胞平滑端（smooth-ended ameloblasts）的敘述，下列何者正確？",
    "o": [
     "出現在牙釉質形成（amelogenesis）過程中的組織分化期（histodifferentiation stage）",
     "有旺盛的內噬作用（endocytotic activity）",

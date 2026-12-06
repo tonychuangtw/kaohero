@@ -427,12 +427,12 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "針對心臟重症患者使用肺動脈導管監測時，下 何者正確？",
+   "q": "針對心臟重症患者使用肺動脈導管監測時，下列何者正確？",
    "o": [
-    "急性心室中膈缺損的患者，肺動脈之血氧飽和 會較右心房為高",
-    "心包膜填 的患者，舒張末期右心房壓 會較 pulmonary wedge pressure 為低",
-    "右心室梗 的患者，舒張末期右心房壓 會與 pulmonary wedge pressure 相同",
-    "左心室梗 的患者，舒張末期左心房壓 會與 pulmonary wedge pressure 相同"
+    "急性心室中膈缺損的患者，肺動脈之血氧飽和度會較右心房為高",
+    "心包膜填塞的患者，舒張末期右心房壓力會較 pulmonary wedge pressure 為低",
+    "右心室梗塞的患者，舒張末期右心房壓力會與 pulmonary wedge pressure 相同",
+    "左心室梗塞的患者，舒張末期左心房壓力會與 pulmonary wedge pressure 相同"
    ],
    "a": 0
   },
@@ -662,7 +662,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "當新生兒高頻 振盪通氣（high frequency oscillation）FiO2 < 0.7 其動脈血液分析 PaO2100 mm Hg，PaCO2 25 mm Hg，應如何調整 HFOV？",
+   "q": "當新生兒高頻率振盪通氣（high frequency oscillation）FiO2 < 0.7 其動脈血液分析 PaO2100 mm Hg，PaCO2 25 mm Hg，應如何調整 HFOV？",
    "o": [
     "增加吸氣時間，降低氧氣濃度",
     "增加流速，增加吸氣時間",
@@ -676,7 +676,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "成人使用 3100B 高頻 振盪通氣（high frequency oscillation ventilation），ABG（arterialblood gas）中，PaCO2 突然上升到 90 mm Hg，應立即處置，下列敘述何者錯誤？",
+   "q": "成人使用 3100B 高頻率振盪通氣（high frequency oscillation ventilation），ABG（arterialblood gas）中，PaCO2 突然上升到 90 mm Hg，應立即處置，下列敘述何者錯誤？",
    "o": [
     "先以甦醒球bagging",
     "用suction tube檢測氣管內管的通暢性",

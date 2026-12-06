@@ -909,7 +909,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt1'] = {
     "寰椎－枕骨關節（atlanto-occipital joint）",
     "寰椎－軸椎關節（atlanto-axial joint）",
     "第四－第五頸椎關節（C4-C5 joint）",
-    "第 －第七頸椎關節（C6-C7 joint）"
+    "第六－第七頸椎關節（C6-C7 joint）"
    ],
    "a": 0,
    "exp": "✅ (A) 點頭（yes 動作）發生於寰椎－枕骨關節，主要在枕骨髁與寰椎間的屈伸。\n❌ (B) 寰椎－軸椎關節負責左右搖頭（no 動作）的旋轉。\n❌ (C) C4-C5 為典型頸椎關節，非主要點頭位置。\n❌ (D) C6-C7 亦為典型頸椎關節，非點頭主要關節。\n📚 出處：Gray's Anatomy for Students，頸椎上段關節（atlanto-occipital 與 atlanto-axial joint）"

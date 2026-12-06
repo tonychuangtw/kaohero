@@ -54,7 +54,8 @@ window.APP_EXAM_PAPERS['slp-114-2-slp5'] = {
     "[x]：voiced velar fricative",
     "[ h]：aspirated"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/114100_105_0505_3.webp"
   },
   {
    "n": 4,

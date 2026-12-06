@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad3'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "一柵板，柵條寬（grid strip width）為30 µm，柵條間寬（grid strip interspace width）為300µm，求柵板頻 （grid frequency）為多少lines/cm？",
+   "q": "一柵板，柵條寬（grid strip width）為30 µm，柵條間寬（grid strip interspace width）為300µm，求柵板頻率（grid frequency）為多少lines/cm？",
    "o": [
     "30",
     "50",
@@ -1105,7 +1105,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad3'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "在PET儀器中，最常使用以進 衰減校正（attenuation correction）的正子射出放射核種為：",
+   "q": "在PET儀器中，最常使用以進行衰減校正（attenuation correction）的正子射出放射核種為：",
    "o": [
     "235U",
     "82Rb",

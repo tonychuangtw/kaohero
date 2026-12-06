@@ -193,7 +193,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
     "13N-NH",
     "15O-H O"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112100_309_66_13.webp"
   },
   {
    "n": 14,

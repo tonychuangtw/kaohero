@@ -874,7 +874,7 @@ window.APP_EXAM_PAPERS['den-104-1-dent4'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "側顱放射線攝影（lateral cephalometric radiography），以下 何者為基準 考線？",
+   "q": "側顱放射線攝影（lateral cephalometric radiography），以下列何者為基準參考線？",
    "o": [
     "Mandibular plane",
     "Occlusal plane",

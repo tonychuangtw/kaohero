@@ -480,7 +480,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raic012'] = {
     "1",
     "1 2 + k3k1 + k 2 + k 3 k1 + k 2"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105070_906_2208_33.webp"
   },
   {
    "n": 34,

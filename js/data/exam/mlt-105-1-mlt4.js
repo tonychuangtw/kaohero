@@ -961,7 +961,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt4'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下 有關漢他病毒之敘述，何者錯誤？",
+   "q": "下列有關漢他病毒之敘述，何者錯誤？",
    "o": [
     "主要由rodents傳播",
     "可能造成出血熱",
@@ -1059,7 +1059,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt4'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "某病毒的檢測，使用免疫螢光染色，其中常使用並產生綠色螢光以供辨 的標幟物是：",
+   "q": "某病毒的檢測，使用免疫螢光染色，其中常使用並產生綠色螢光以供辨識的標幟物是：",
    "o": [
     "alkaline phosphatase",
     "rhodamine isothiocyanate",

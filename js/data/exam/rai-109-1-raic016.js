@@ -142,7 +142,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
     "100 μA",
     "10 μA"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109070_909_2003_9.webp"
   },
   {
    "n": 10,
@@ -570,7 +571,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
     "± j2 2",
     "−1 ± j 2"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109070_909_2003_38.webp"
   },
   {
    "n": 39,

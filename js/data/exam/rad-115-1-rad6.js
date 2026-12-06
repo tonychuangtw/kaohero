@@ -40,7 +40,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad6'] = {
     "Zn (α, p) Ga68 67",
     "Zn (p, 2n) Ga99 99m"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/115020_309_0605_2.webp"
   },
   {
    "n": 3,
@@ -164,7 +165,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad6'] = {
     "52",
     "4899m"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115020_309_0605_11.webp"
   },
   {
    "n": 12,
@@ -247,7 +249,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad6'] = {
     "Zr",
     "I"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/115020_309_0605_17.webp"
   },
   {
    "n": 18,
@@ -768,7 +771,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad6'] = {
     "Ga",
     "Sr99m"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/115020_309_0605_54.webp"
   },
   {
    "n": 55,
@@ -920,7 +924,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad6'] = {
     "P",
     "Sr"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/115020_309_0605_65.webp"
   },
   {
    "n": 66,

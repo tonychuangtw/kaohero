@@ -964,7 +964,7 @@ window.APP_EXAM_PAPERS['pt-105-2-pt5'] = {
    "type": "single",
    "q": "下列何者會呈現蹠趾（MTP）關節過度背屈及近端與遠端趾骨（PIP and DIP）關節屈曲？",
    "o": [
-    "槌 趾（mallet toes）",
+    "槌狀趾（mallet toes）",
     "爪型趾（claw toes）",
     "鎚狀趾（hammer toes）",
     "摩頓氏足（Morton’s foot）"

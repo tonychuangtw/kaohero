@@ -634,10 +634,10 @@ window.APP_EXAM_PAPERS['doc-105-1-med4'] = {
    "type": "single",
    "q": "20歲女性，近一個月在小腿出現疼痛的紅紫色結節（如圖）；一年前開始反覆出現口腔潰 瘍，曾因為葡萄膜炎（uveitis）在眼科就診，最可能之診斷為何？",
    "o": [
-    "疤痕性 天疱瘡（cicatricial pemphigoid）",
+    "疤痕性類天疱瘡（cicatricial pemphigoid）",
     "多形性紅斑（erythema multiforme）",
     "尋常性天疱瘡（pemphigus vulgaris）",
-    "貝 特氏病（Behçet’s disease）"
+    "貝塞特氏病（Behçet’s disease）"
    ],
    "a": 3,
    "exp": "✅ (D) 反覆口腔潰瘍、葡萄膜炎，加上小腿疼痛的紅紫色結節（結節性紅斑樣病灶）——這三者合起來是貝賽特氏病的典型組合，屬於侵犯各種口徑血管的血管炎。\n❌ (A) 疤痕性類天疱瘡侵犯黏膜並造成結疤（尤其結膜），不會有下肢結節。\n❌ (B) 多形性紅斑是靶心狀病灶，好發於四肢末端。\n❌ (C) 尋常性天疱瘡是鬆弛性水疱與廣泛黏膜糜爛，不會有結節性紅斑。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Behçet's Syndrome。",

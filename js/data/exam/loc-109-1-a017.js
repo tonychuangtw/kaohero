@@ -41,7 +41,8 @@ window.APP_EXAM_PAPERS['loc-109-1-a017'] = {
     "3",
     "0"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109190_343_2612_2.webp"
   },
   {
    "n": 3,
@@ -68,7 +69,8 @@ window.APP_EXAM_PAPERS['loc-109-1-a017'] = {
     "20",
     "251 0"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109190_343_2612_4.webp"
   },
   {
    "n": 5,
@@ -169,7 +171,8 @@ window.APP_EXAM_PAPERS['loc-109-1-a017'] = {
     "cos − sin",
     "cos + sin, 0≤ ≤1"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109190_343_2612_11.webp"
   },
   {
    "n": 12,
@@ -245,7 +248,8 @@ window.APP_EXAM_PAPERS['loc-109-1-a017'] = {
     "3",
     "2( )"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109190_343_2612_16.webp"
   },
   {
    "n": 17,

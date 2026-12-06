@@ -908,12 +908,12 @@ window.APP_EXAM_PAPERS['doc-106-2-med4'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "對於雙極性疾患（bipolar disorder）治 之敘述，何者正確？",
+   "q": "對於雙極性疾患（bipolar disorder）治療之敘述，何者正確？",
    "o": [
     "急性躁期可以給予鋰鹽、抗癲癇藥物、或抗精神病藥物治療",
     "維持（maintenance）治療可使用抗癲癇藥物或鋰鹽，但只有鋰鹽需進行血中藥物濃度監測",
     "抗癲癇藥物 lamotrigine 對於預防躁症效果優於其他抗癲癇藥物",
-    "電痙攣治 （electroconvulsive therapy）不適合治療雙極性疾患之鬱期"
+    "電痙攣治療（electroconvulsive therapy）不適合治療雙極性疾患之鬱期"
    ],
    "a": 0,
    "exp": "✅ (A) 急性躁症的治療選項包括鋰鹽、抗癲癇類情緒穩定劑（valproate、carbamazepine）與第二代抗精神病藥，可單用或合併使用。\n❌ (B) valproate 與 carbamazepine 同樣需要監測血中濃度，並非只有鋰鹽。\n❌ (C) lamotrigine 的強項是預防「鬱期」復發，對躁症的預防效果反而較弱。\n❌ (D) 電痙攣治療對雙極性疾患的鬱期（尤其合併自殺意念或拒食者）效果極佳，是重要的治療選項。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Psychiatric Disorders（Bipolar disorder treatment）；Katzung, 15th ed.。"
