@@ -396,10 +396,10 @@ window.APP_EXAM_PAPERS['rt-111-2-rt1'] = {
    "type": "single",
    "q": "病人因肺部實質化（consolidation）而造成低血氧性缺氧，與下列何項定律有關？",
    "o": [
-    "Dalton's 分壓定律",
-    "Graham's 定律",
-    "Fick's 定律",
-    "Henry's 定律"
+    "Dalton's 分壓定律",
+    "Graham's 定律",
+    "Fick's 定律",
+    "Henry's 定律"
    ],
    "a": 2,
    "exp": "✅ (C) Fick 定律指出，氣體擴散量與有效交換面積及分壓差成正比，與屏障厚度成反比。肺實質化減少有效換氣面積，仍有灌流的無通氣區也會造成肺內分流。\n❌ (A) Dalton 定律說明混合氣體的總壓等於各氣體分壓之和。\n❌ (B) Graham 定律比較不同分子量氣體的逸散速率。\n❌ (D) Henry 定律描述氣體分壓與液中溶解量的關係。\n📚 出處：Fick 氣體擴散定律與肺實質化的分流效應"
@@ -631,7 +631,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "大葉性肺炎（lobar pneumonia）病患，氣體交換功能受損所造成的低血氧症，其原因與下列那一氣體定律有關？",
+   "q": "大葉性肺炎（lobar pneumonia）病患，氣體交換功能受損所造成的低血氧症，其原因與下列那一氣體定律有關？",
    "o": [
     "Boyle's law",
     "Dalton's Law",

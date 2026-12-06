@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "臨床試驗中，實施盲性程序（blinding or masking）是一項重要的執行技巧，藥廠規劃盲性之主要目的為 何？",
+   "q": "臨床試驗中，實施盲性程序（blinding or masking）是一項重要的執行技巧，藥廠規劃盲性之主要目的為 何？",
    "o": [
     "去除介入組和對照組執行上的系統性偏差，以保證兩組的執行程序可比",
     "去除介入組的霍桑效應（Hawthorne effect）",

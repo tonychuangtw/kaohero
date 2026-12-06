@@ -213,7 +213,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad4'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "關於乳房攝影技術的敘述，下列何者正確？",
+   "q": "關於乳房攝影技術的敘述，下列何者正確？",
    "o": [
     "進行放大攝影（magnification）技術時，必須增加物體與影像接受器的距離（OID）",
     "為增加影像亮度，使用較低的管電流時間（mAs）曝光條件",
@@ -1096,7 +1096,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad4'] = {
    "o": [
     "霍夫曼編碼（Huffman coding）",
     "區塊編碼（block coding）",
-    "離散餘弦轉換（discrete cosine transform, DCT）",
+    "離散餘弦轉換（discrete cosine transform, DCT）",
     "小波轉換（wavelet transform）"
    ],
    "a": 3,

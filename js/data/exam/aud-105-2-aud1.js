@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['aud-105-2-aud1'] = {
    "type": "single",
    "q": "有關耳蝸內淋巴（endolymph）及外淋巴（perilymph）的敘述，下列何者錯誤？",
    "o": [
-    "內淋巴的鉀離子濃度高於外淋巴",
+    "內淋巴的鉀離子濃度高於外淋巴",
     "外淋巴類似腦脊髓液，含較多鈉離子",
     "科蒂氏器（organ of Corti）上毛細胞的纖毛（stereocilia）是浸潤於內淋巴",
     "內淋巴透過網狀板（reticular lamina）與外淋巴互相交通"

@@ -667,10 +667,10 @@ window.APP_EXAM_PAPERS['den-113-2-dent1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "關於馮艾勃納氏增生線（incremental lines of von Ebner）的敘述，下列何者正確？",
+   "q": "關於馮艾勃納氏增生線（incremental lines of von Ebner）的敘述，下列何者正確？",
    "o": [
     "為一牙釉質增生線",
-    "由低度鈣化所造成",
+    "由低度鈣化所造成",
     "其走向與牙釉柱（enamel rod）平行",
     "與每五天為週期的膠原蛋白方向改變有關"
    ],

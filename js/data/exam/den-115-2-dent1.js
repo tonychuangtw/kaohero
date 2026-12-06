@@ -833,7 +833,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent1'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "關於湯姆氏顆粒層（granular layer of Tomes）之敘述，下列何者最正確？",
+   "q": "關於湯姆氏顆粒層（granular layer of Tomes）之敘述，下列何者最正確？",
    "o": [
     "易於牙本質牙釉質交界（dentinoenamel junction）處出現",
     "在蘇木素—伊紅染色之牙齒切片（hematoxylin-eosin-stained tooth section）可明顯呈現",

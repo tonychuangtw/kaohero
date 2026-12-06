@@ -722,7 +722,7 @@ window.APP_EXAM_PAPERS['pt-103-1-pt4'] = {
    "type": "single",
    "q": "要評估一般中風病患之認知狀態，最適合使用的量表是：",
    "o": [
-    "瑞秋洛斯阿米哥斯（Rancho Los Amigos）認知功能量表",
+    "瑞秋洛斯阿米哥斯（Rancho Los Amigos）認知功能量表",
     "簡易心智量表（Mini-Mental State Examination）",
     "巴氏量表（Barthel index）",
     "葛拉思可氏昏迷指數（Glasgow Coma Scale）"

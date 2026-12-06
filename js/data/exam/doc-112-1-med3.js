@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med3'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "一位45歲男性因肝功能異常來門診，沒有肥胖（BMI 23 kg/m2），喝酒史：每星期五次，每次兩罐啤酒（500 毫升，5% alcohol），長達15年，抽血檢查發現AST/ALT：85/52 U/L（reference value：≦40/40）、HBsAg陰 性反應、anti-HCV Ab陽性反應，腹部超音波檢查時發現有中度脂肪肝。下列評估與敘述，何者較不適當？",
+   "q": "一位45歲男性因肝功能異常來門診，沒有肥胖（BMI 23 kg/m2），喝酒史：每星期五次，每次兩罐啤酒（500 毫升，5% alcohol），長達15年，抽血檢查發現AST/ALT：85/52 U/L（reference value：≦40/40）、HBsAg陰 性反應、anti-HCV Ab陽性反應，腹部超音波檢查時發現有中度脂肪肝。下列評估與敘述，何者較不適當？",
    "o": [
     "患者可能已經發生酒精性脂肪肝疾病（alcoholic fatty liver disease）",
     "酒精性脂肪肝疾病之發生與肥胖以及胰島素抗性（insulin resistance）有密切相關",

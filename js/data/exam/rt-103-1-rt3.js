@@ -938,7 +938,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt3'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "有關肺部擴張所採用的持續最大吸氣（sustained maximum inspiration），下列敘述何者正確？①從肺殘餘量（residual volume）開始吸氣 ②吸到肺總容積（total lung capacity） ③吸完後要閉氣至少 3 秒 ④是長、慢、深的吸氣",
+   "q": "有關肺部擴張所採用的持續最大吸氣（sustained maximum inspiration），下列敘述何者正確？①從肺殘餘量（residual volume）開始吸氣 ②吸到肺總容積（total lung capacity） ③吸完後要閉氣至少 3 秒 ④是長、慢、深的吸氣",
    "o": [
     "僅①②③",
     "僅①③④",

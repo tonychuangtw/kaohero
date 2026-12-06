@@ -19,12 +19,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "一位 60 歲農夫，農忙時被樹葉刮傷眼球。數日後，因眼睛疼痛就診。細隙燈檢查發現角膜中央有一 4 毫米大的白色浸潤（infiltration），病灶邊緣模糊，並有數個衛星狀的小病灶（satellite lesions）。 下列那一項處置或敘述錯誤？",
+   "q": "一位 60 歲農夫，農忙時被樹葉刮傷眼球。數日後，因眼睛疼痛就診。細隙燈檢查發現角膜中央有一 4 毫米大的白色浸潤（infiltration），病灶邊緣模糊，並有數個衛星狀的小病灶（satellite lesions）。 下列那一項處置或敘述錯誤？",
    "o": [
     "病人需接受角膜病灶之刮除抹片（scraping smear）及微生物培養",
     "最可能的診斷是黴菌性角膜炎",
-    "應給予類固醇點眼治療",
-    "若藥物治療無效時，則需手術治療"
+    "應給予類固醇點眼治療",
+    "若藥物治療無效時，則需手術治療"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤：黴菌性角膜炎「絕對禁用」類固醇——類固醇抑制局部免疫會讓黴菌大量增生、病灶迅速惡化甚至角膜穿孔。\n❌ (A) 正確：刮除病灶做抹片與培養（含黴菌培養）是確診的必要步驟。\n❌ (B) 正確：植物（樹葉、稻穗）刮傷、羽毛狀邊界模糊的浸潤加上「衛星病灶」，是黴菌性角膜炎的典型。\n❌ (D) 正確：藥物無效時需做治療性角膜移植或結膜瓣覆蓋。\n📚 出處：Kanski's Clinical Ophthalmology, 9th ed.（Fungal keratitis）。"
@@ -33,12 +33,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是引發裂孔型視網膜剝離（rhegmatogenous retinal detachment）較常見之原因？",
+   "q": "下列何者是引發裂孔型視網膜剝離（rhegmatogenous retinal detachment）較常見之原因？",
    "o": [
-    "後玻璃體剝離",
+    "後玻璃體剝離",
     "玻璃體出血",
-    "視網膜中心動脈阻塞",
-    "背基型糖尿病視網膜病變"
+    "視網膜中心動脈阻塞",
+    "背基型糖尿病視網膜病變"
    ],
    "a": 0,
    "exp": "✅ (A) 裂孔性視網膜剝離的起點是「視網膜出現裂孔」——最常見的成因就是年齡或近視造成的「後玻璃體剝離」，玻璃體在剝離時拉扯視網膜而形成破洞。\n❌ (B) 玻璃體出血本身不會造成裂孔（雖然常與後玻璃體剝離同時發生）。\n❌ (C) 視網膜中心動脈阻塞造成的是缺血性壞死，不會有裂孔。\n❌ (D) 背景型糖尿病視網膜病變若造成剝離，屬「牽引性」而非裂孔性。\n📚 出處：Kanski's Clinical Ophthalmology, 9th ed.（Rhegmatogenous retinal detachment）。"
@@ -47,11 +47,11 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "利用視網膜雷射（laser photocoagulation）治療糖尿病視網膜病變的功效，不包括下列何者？",
+   "q": "利用視網膜雷射（laser photocoagulation）治療糖尿病視網膜病變的功效，不包括下列何者？",
    "o": [
     "可防止微血管瘤（microaneurysms）之發生",
     "可促使視網膜新生血管（neovascularization）之消退",
-    "可減緩牽引型視網膜剝離（tractional retinal detachment）之惡化",
+    "可減緩牽引型視網膜剝離（tractional retinal detachment）之惡化",
     "可減少玻璃體出血（vitreous hemorrhage）之機會"
    ],
    "a": 0,
@@ -61,12 +61,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列有關遠視眼（hyperopia 或 hypermetropia）的敘述，何者較正確？",
+   "q": "下列有關遠視眼（hyperopia 或 hypermetropia）的敘述，何者較正確？",
    "o": [
-    "遠視眼看遠處，是不必戴上眼鏡就可以看得清楚的",
-    "遠視眼看近物，不戴眼鏡是看不清楚的",
+    "遠視眼看遠處，是不必戴上眼鏡就可以看得清楚的",
+    "遠視眼看近物，不戴眼鏡是看不清楚的",
     "遠視眼球的遠點（far point）位在無限遠（infinity）處",
-    "足月（full term）新生兒（new-born）的眼球，絕大多數均為遠視眼"
+    "足月（full term）新生兒（new-born）的眼球，絕大多數均為遠視眼"
    ],
    "a": 3,
    "exp": "✅ (D) 足月新生兒的眼軸短（約 17 mm），絕大多數是「遠視眼」（約 +2 到 +3 屈光度），隨著眼球發育才逐漸走向正視。\n❌ (A) 錯誤：輕度遠視的年輕人靠調節力可以看清遠處，但這是「用調節換來的」；度數較深或調節力衰退後，看遠一樣模糊。\n❌ (B) 敘述不夠精確：遠視眼看近物確實更吃力（需要更多調節），但年輕人仍可能靠調節看清。\n❌ (C) 錯誤：遠點在「無限遠」的是正視眼；遠視眼的遠點是在眼球後方的虛焦點。\n📚 出處：AAO Basic and Clinical Science Course, Section 3: Clinical Optics（Hyperopia; emmetropization）。"
@@ -75,12 +75,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是治療慢性淚囊炎（chronic dacryocystitis）的最佳方法？",
+   "q": "下列何者是治療慢性淚囊炎（chronic dacryocystitis）的最佳方法？",
    "o": [
-    "淚囊切除",
-    "淚囊切開排膿",
-    "淚囊鼻腔吻合術",
-    "結膜淚囊鼻腔吻合術"
+    "淚囊切除",
+    "淚囊切開排膿",
+    "淚囊鼻腔吻合術",
+    "結膜淚囊鼻腔吻合術"
    ],
    "a": 2,
    "exp": "✅ (C) 慢性淚囊炎的根本問題是「鼻淚管阻塞」造成淚液滯留與感染——最佳治療是淚囊鼻腔吻合術，在淚囊與鼻腔之間造一個新通道讓淚液引流。\n❌ (A) 淚囊切除只解決感染但病人會終身溢淚，只用於老年或無法接受吻合術者。\n❌ (B) 切開排膿只是急性膿瘍期的暫時處置。\n❌ (D) 結膜淚囊鼻腔吻合術（放置 Jones 管）用於淚小管完全阻塞的特殊情況。\n📚 出處：Kanski's Clinical Ophthalmology, 9th ed.（Chronic dacryocystitis: DCR）。"
@@ -89,11 +89,11 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "有關眼瞼腫瘤的治療，下列何者是最可靠且最有效的方法？",
+   "q": "有關眼瞼腫瘤的治療，下列何者是最可靠且最有效的方法？",
    "o": [
-    "內科治療",
-    "手術治療",
-    "放射療法",
+    "內科治療",
+    "手術治療",
+    "放射療法",
     "定期觀察"
    ],
    "a": 1,
@@ -103,12 +103,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "有關上鞏膜炎（episcleritis），下列敘述何者錯誤？",
+   "q": "有關上鞏膜炎（episcleritis），下列敘述何者錯誤？",
    "o": [
     "好發於 20 至 50 歲病人",
-    "使用 10% phenylephrine 點眼，不會讓充血的上鞏膜血管變白，因此可與鞏膜炎（scleritis）作鑑別 診斷",
-    "與鞏膜炎比較，屬於較良性，且大部分可自動緩解",
-    "可能會復發"
+    "使用 10% phenylephrine 點眼，不會讓充血的上鞏膜血管變白，因此可與鞏膜炎（scleritis）作鑑別 診斷",
+    "與鞏膜炎比較，屬於較良性，且大部分可自動緩解",
+    "可能會復發"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤：正好相反——點 10% 苯腎上腺素後，「上鞏膜炎」的表淺血管會收縮而變白；「鞏膜炎」的深層血管不會褪色。這正是床邊鑑別兩者的方法。\n❌ (A) 正確：好發於 20–50 歲的年輕成人，女性較多。\n❌ (C) 正確：屬良性、自限性疾病，多在 1–2 週內自行緩解。\n❌ (D) 正確：容易復發（約六成病人會再發）。\n📚 出處：Kanski's Clinical Ophthalmology, 9th ed.（Episcleritis vs scleritis）。"
@@ -117,12 +117,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列有關原發性隅角開放型青光眼的敘述，何者較正確？",
+   "q": "下列有關原發性隅角開放型青光眼的敘述，何者較正確？",
    "o": [
     "看電影後，眼壓會有增高的現象",
-    "常會有不明原因的頭痛",
-    "病人經常在傍晚時分感覺視力模糊",
-    "大多數病例無明顯症狀"
+    "常會有不明原因的頭痛",
+    "病人經常在傍晚時分感覺視力模糊",
+    "大多數病例無明顯症狀"
    ],
    "a": 3,
    "exp": "✅ (D) 原發性隅角開放型青光眼的可怕之處就在於「幾乎完全沒有症狀」——眼壓緩慢上升、周邊視野由外往內悄悄流失，病人往往到中心視力受損才發現，因此定期檢查極為重要。\n❌ (A) 在暗處（看電影）瞳孔放大而眼壓上升，是「隅角閉鎖型」的誘發情境。\n❌ (B) 頭痛、眼痛與虹視同樣是閉鎖型的症狀。\n❌ (C) 傍晚光線變暗時視力模糊也偏向閉鎖型。\n📚 出處：Kanski's Clinical Ophthalmology, 9th ed.（Primary open-angle glaucoma）。"
@@ -131,9 +131,9 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是構成 Waldeyer’s ring 的一部分？",
+   "q": "下列何者不是構成 Waldeyer’s ring 的一部分？",
    "o": [
-    "歐氏管開口周圍的淋巴組織（Gerlach’s tonsil）",
+    "歐氏管開口周圍的淋巴組織（Gerlach’s tonsil）",
     "腺樣體（adenoid）",
     "舌扁桃（lingual tonsil）",
     "Virchow’s node"
@@ -145,11 +145,11 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "小新是個 5 個月大的小男孩，35 週自然生產，體重 2500 公克，生產過程順利，生長曲線及發展指標 正常，但是最近兩個月來媽媽發現小新喝奶及哭鬧時會有奇怪的呼吸聲，若是俯臥休息時聲音會消 失，帶到門診醫生檢查發現有吸氣性的喘鳴聲，請問他最有可能是下列那種診斷？",
+   "q": "小新是個 5 個月大的小男孩，35 週自然生產，體重 2500 公克，生產過程順利，生長曲線及發展指標 正常，但是最近兩個月來媽媽發現小新喝奶及哭鬧時會有奇怪的呼吸聲，若是俯臥休息時聲音會消 失，帶到門診醫生檢查發現有吸氣性的喘鳴聲，請問他最有可能是下列那種診斷？",
    "o": [
     "聲門下狹窄（subglottic stenosis）",
     "軟喉症（laryngomalacia）",
-    "兩側聲帶麻痺（bilateral vocal palsy）",
+    "兩側聲帶麻痺（bilateral vocal palsy）",
     "氣管軟化症（tracheomalacia）"
    ],
    "a": 1,
@@ -159,11 +159,11 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列關於鼻腔黏膜上之黏液毯的敘述，何者正確？",
+   "q": "下列關於鼻腔黏膜上之黏液毯的敘述，何者正確？",
    "o": [
-    "主要是由呼吸上皮中的纖毛細胞之分泌物構成",
-    "此黏液毯僅分布於鼻腔及鼻竇中，不存在於口咽及氣管中",
-    "黏液毯可以吸附灰塵細菌及微小粒子，並隨著纖毛運動將這些物質往口咽部移動",
+    "主要是由呼吸上皮中的纖毛細胞之分泌物構成",
+    "此黏液毯僅分布於鼻腔及鼻竇中，不存在於口咽及氣管中",
+    "黏液毯可以吸附灰塵細菌及微小粒子，並隨著纖毛運動將這些物質往口咽部移動",
     "在酸性環境下，其纖毛運動及溶小體活性最佳"
    ],
    "a": 2,
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "鼻前部出血時，常發生在什麼位置？",
+   "q": "鼻前部出血時，常發生在什麼位置？",
    "o": [
     "下鼻甲前端",
     "中鼻甲前端",
@@ -187,11 +187,11 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是鼻竇炎造成之眼眶併發症？",
+   "q": "下列何者不是鼻竇炎造成之眼眶併發症？",
    "o": [
     "眼眶蜂窩組織炎",
     "骨膜下膿腫",
-    "乙狀竇栓塞",
+    "乙狀竇栓塞",
     "眼眶膿腫"
    ],
    "a": 2,
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "病患突發性臉頰疼痛，欲鑑別上頜竇是否蓄膿，選擇下列那一種 X 光檢查最理想？",
+   "q": "病患突發性臉頰疼痛，欲鑑別上頜竇是否蓄膿，選擇下列那一種 X 光檢查最理想？",
    "o": [
     "skull PA view",
     "skull lateral view",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "溫差測驗（caloric test）主要用來檢測：",
+   "q": "溫差測驗（caloric test）主要用來檢測：",
    "o": [
     "水平半規管",
     "垂直半規管",
@@ -244,12 +244,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "28 歲男性，無過去病史，因右小腿骨折，接受內固定手術。麻醉以腰椎硬脊膜外阻斷術施行。麻醉 前血壓為 120/80 mmHg，心跳每分鐘 70 下；在推完 17 mL 含有 1：200,000 epinephrine 的 2% lidocaine 溶液三分鐘後，病患主訴頭暈、嘴麻、耳鳴，此時血壓為 140/92 mmHg，心跳每分鐘 110 下，接著 病患發生全身抽筋。請問此時的診斷最可能是什麼？",
+   "q": "28 歲男性，無過去病史，因右小腿骨折，接受內固定手術。麻醉以腰椎硬脊膜外阻斷術施行。麻醉 前血壓為 120/80 mmHg，心跳每分鐘 70 下；在推完 17 mL 含有 1：200,000 epinephrine 的 2% lidocaine 溶液三分鐘後，病患主訴頭暈、嘴麻、耳鳴，此時血壓為 140/92 mmHg，心跳每分鐘 110 下，接著 病患發生全身抽筋。請問此時的診斷最可能是什麼？",
    "o": [
     "癲癇發作（epilepsy attack）",
     "中風（stroke）",
     "意外 lidocaine 靜脈注射（inadvertent lidocaine intravascular injection）",
-    "電解質不平衡（electrolytes imbalance）"
+    "電解質不平衡（electrolytes imbalance）"
    ],
    "a": 2,
    "exp": "✅ (C) 硬脊膜外注射大量局部麻醉藥後三分鐘內出現「嘴唇麻、耳鳴、頭暈」接著全身抽搐，且合併腎上腺素造成的心搏過速與血壓上升——這是典型的局部麻醉藥全身毒性（不慎注入血管），處置是停藥、給氧、以苯二氮平類止痙並考慮脂質乳劑救援。\n❌ (A) 28 歲無癲癇病史，且症狀有明確的前驅毒性徵象。\n❌ (B) 中風不會有嘴麻耳鳴的漸進前驅症狀後才抽搐。\n❌ (D) 電解質不平衡不會在三分鐘內突發。\n📚 出處：Miller's Anesthesia, 9th ed.（Local anesthetic systemic toxicity）。"
@@ -258,7 +258,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "造成攝護腺手術中併發 TURP 症候群之可能原因，下列何者錯誤？",
+   "q": "造成攝護腺手術中併發 TURP 症候群之可能原因，下列何者錯誤？",
    "o": [
     "循環體液過多",
     "水中毒",
@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種 neurotransmitter 是屬於抑制性（inhibitory）的？",
+   "q": "下列那一種 neurotransmitter 是屬於抑制性（inhibitory）的？",
    "o": [
     "glutamate",
     "substance P",
@@ -287,7 +287,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列何者最常被用來評估臨床疼痛？",
+   "q": "下列何者最常被用來評估臨床疼痛？",
    "o": [
     "numeric rating scale",
     "visual analog scale（VAS）",
@@ -301,11 +301,11 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "關於中央靜脈導管置放術（central venous catheterization）的敘述，下列何者錯誤？",
+   "q": "關於中央靜脈導管置放術（central venous catheterization）的敘述，下列何者錯誤？",
    "o": [
-    "一般就成功率而言，經外頸靜脈置放的成功率遠比經內頸靜脈置放的成功率高",
-    "若需要長期使用考量，則經鎖骨下靜脈置放中央靜脈導管比經由股靜脈置放要來的適當",
-    "置放中央靜脈導管時，以頭低腳高的姿勢（Trendelenburg position），可使內頸靜脈血管較易鼓脹、 較易成功置放，且可以減少發生空氣栓塞的機會",
+    "一般就成功率而言，經外頸靜脈置放的成功率遠比經內頸靜脈置放的成功率高",
+    "若需要長期使用考量，則經鎖骨下靜脈置放中央靜脈導管比經由股靜脈置放要來的適當",
+    "置放中央靜脈導管時，以頭低腳高的姿勢（Trendelenburg position），可使內頸靜脈血管較易鼓脹、 較易成功置放，且可以減少發生空氣栓塞的機會",
     "中央靜脈導管置放術可能產生氣胸（pneumothorax）、乳糜胸（chylothorax）等併發症"
    ],
    "a": 0,
@@ -315,12 +315,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "影響吸入性麻醉氣體麻醉深度的決定因素為何？",
+   "q": "影響吸入性麻醉氣體麻醉深度的決定因素為何？",
    "o": [
-    "呼吸速率",
+    "呼吸速率",
     "麻醉藥物之效能（potency）",
-    "麻醉藥物腦中濃度",
-    "心輸出量（cardiac output）"
+    "麻醉藥物腦中濃度",
+    "心輸出量（cardiac output）"
    ],
    "a": 2,
    "exp": "✅ (C) 麻醉深度最終取決於「藥物在腦（作用部位）的分壓／濃度」——肺泡濃度只是用來間接反映腦中分壓的指標。\n❌ (A) 呼吸速率影響的是藥物送達肺泡的速度（誘導快慢），不是最終深度。\n❌ (B) 效能決定「需要多少濃度」，但深度仍由實際到達腦部的濃度決定。\n❌ (D) 心輸出量影響攝取速率（心輸出量高則誘導變慢），同樣屬於過程而非決定因素。\n📚 出處：Miller's Anesthesia, 9th ed.（Uptake and distribution）。"
@@ -329,12 +329,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "藥物在血液中的濃度會隨著作用時間的延長而下降，其中藥物排除半衰期（elimination half-life）與 藥物的何種特性有關？",
+   "q": "藥物在血液中的濃度會隨著作用時間的延長而下降，其中藥物排除半衰期（elimination half-life）與 藥物的何種特性有關？",
    "o": [
-    "與分布體積（volume of distribution）成反比，和廓清速率（rate of clearance）成反比",
-    "與分布體積（volume of distribution）成反比，和廓清速率（rate of clearance）成正比",
-    "與分布體積（volume of distribution）成正比，和廓清速率（rate of clearance）成反比",
-    "與分布體積（volume of distribution）成正比，和廓清速率（rate of clearance）成正比"
+    "與分布體積（volume of distribution）成反比，和廓清速率（rate of clearance）成反比",
+    "與分布體積（volume of distribution）成反比，和廓清速率（rate of clearance）成正比",
+    "與分布體積（volume of distribution）成正比，和廓清速率（rate of clearance）成反比",
+    "與分布體積（volume of distribution）成正比，和廓清速率（rate of clearance）成正比"
    ],
    "a": 2,
    "exp": "✅ (C) 排除半衰期＝0.693 × 分布體積 ÷ 清除率——因此與「分布體積成正比」（藥物分布愈廣，血中濃度下降愈慢）、與「清除率成反比」（清得愈快，半衰期愈短）。\n❌ (A) 兩者都寫成反比，錯誤。\n❌ (B) 方向完全顛倒。\n❌ (D) 清除率的關係寫反了。\n📚 出處：Miller's Anesthesia, 9th ed.（Pharmacokinetic principles）。"
@@ -343,12 +343,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "有關小兒生理之敘述，何者正確？",
+   "q": "有關小兒生理之敘述，何者正確？",
    "o": [
-    "新生兒體表面積對體重比值低，所以容易失溫",
+    "新生兒體表面積對體重比值低，所以容易失溫",
     "新生兒產熱主要是靠顫抖（shivering）",
-    "心輸出量主要是依賴心率",
-    "體液所占的比率比成年人低"
+    "心輸出量主要是依賴心率",
+    "體液所占的比率比成年人低"
    ],
    "a": 2,
    "exp": "✅ (C) 新生兒的心室順應性差、每跳輸出量幾乎固定——心輸出量「主要靠心率」維持，因此新生兒的心搏過緩會直接造成心輸出量崩跌（這也是新生兒急救特別強調心率的原因）。\n❌ (A) 錯誤：新生兒體表面積對體重的比值「高」，才容易散熱失溫。\n❌ (B) 錯誤：新生兒不會顫抖產熱，靠的是「棕色脂肪」的非顫抖性產熱。\n❌ (D) 錯誤：新生兒的體液占體重比例「高於」成人（約 75–80%）。\n📚 出處：Miller's Anesthesia, 9th ed.；Nelson, 21st ed.（Neonatal physiology）。"
@@ -357,12 +357,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "手術性子宮鏡對於治療下列何種症狀較不適用？",
+   "q": "手術性子宮鏡對於治療下列何種症狀較不適用？",
    "o": [
     "子宮黏膜下肌瘤",
     "多次試管嬰兒失敗",
     "子宮中隔",
-    "接近更年期之婦女，正常子宮但經血過多"
+    "接近更年期之婦女，正常子宮但經血過多"
    ],
    "a": 1,
    "exp": "✅ (B) 較不適用：「多次試管嬰兒失敗」本身不是子宮鏡「手術」的適應症——子宮鏡在此的角色是診斷性檢查（若發現息肉、沾黏或中隔才進一步手術）。\n❌ (A) 適用：黏膜下肌瘤可經子宮鏡切除。\n❌ (C) 適用：子宮中隔可經子宮鏡切開。\n❌ (D) 適用：近更年期婦女的經血過多可做子宮內膜燒灼（在排除惡性之後）。\n📚 出處：Williams Gynecology, 4th ed.（Operative hysteroscopy: indications）。"
@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "健康婦女的陰道最常見的 normal flora 為何？",
+   "q": "健康婦女的陰道最常見的 normal flora 為何？",
    "o": [
     "Bacteroides",
     "Staphylococcus aureus",
@@ -385,12 +385,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "停經後婦女最常見的骨盆腫瘤為：",
+   "q": "停經後婦女最常見的骨盆腫瘤為：",
    "o": [
     "黃體囊腫（corpus luteum cyst）",
     "生殖細胞腫瘤（germ cell tumor）",
     "肌瘤（leiomyoma）",
-    "子宮內膜異位症（endometriosis）"
+    "子宮內膜異位症（endometriosis）"
    ],
    "a": 2,
    "exp": "✅ (C) 子宮肌瘤是女性最常見的骨盆腫瘤——停經後雖然會萎縮，但既存的肌瘤仍在，因此仍是停經後最常見的骨盆腫瘤（停經後「快速長大」的肌瘤則要懷疑肉瘤）。\n❌ (A) 黃體囊腫是排卵後的生理性囊腫，停經後不會出現。\n❌ (B) 生殖細胞腫瘤好發於 20 歲以下。\n❌ (D) 子宮內膜異位症是雌激素依賴性疾病，停經後多會消退。\n📚 出處：Williams Gynecology, 4th ed.（Leiomyoma epidemiology）。"
@@ -413,12 +413,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "關於檢查輸卵管因子所引起不孕症的敘述，何者錯誤？",
+   "q": "關於檢查輸卵管因子所引起不孕症的敘述，何者錯誤？",
    "o": [
-    "輸卵管攝影結果為近端輸卵管阻塞，會建議再做一次輸卵管攝影",
-    "輸卵管攝影檢查通常在月經週期的第 16 到 21 天之間執行",
-    "若兩側輸卵管嚴重水腫，會建議先將輸卵管阻斷或切除後，再做試管嬰兒",
-    "做輸卵管攝影檢查，建議吃預防性抗生素"
+    "輸卵管攝影結果為近端輸卵管阻塞，會建議再做一次輸卵管攝影",
+    "輸卵管攝影檢查通常在月經週期的第 16 到 21 天之間執行",
+    "若兩側輸卵管嚴重水腫，會建議先將輸卵管阻斷或切除後，再做試管嬰兒",
+    "做輸卵管攝影檢查，建議吃預防性抗生素"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤：輸卵管攝影應在「月經週期第 6–11 天」（經血乾淨之後、排卵之前）進行——第 16–21 天已可能受孕，此時做檢查會有輻射暴露胚胎的風險。\n❌ (A) 正確：近端阻塞常是輸卵管痙攣造成的假象，建議再做一次或改以腹腔鏡通色劑確認。\n❌ (C) 正確：嚴重輸卵管水腫會使胚胎著床率下降，試管嬰兒前應先阻斷或切除。\n❌ (D) 正確：有骨盆腔感染病史者建議預防性抗生素。\n📚 出處：Speroff's Clinical Gynecologic Endocrinology and Infertility, 9th ed.（Hysterosalpingography）。"
@@ -427,12 +427,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "造成 recurrent spontaneous abortion 的原因很多，下列那項因素所占的比例最高？",
+   "q": "造成 recurrent spontaneous abortion 的原因很多，下列那項因素所占的比例最高？",
    "o": [
     "免疫因素（immunologic factors）",
     "遺傳因素（genetic factors）",
     "解剖結構因素（anatomic factors）",
-    "內分泌因素（endocrine factors）"
+    "內分泌因素（endocrine factors）"
    ],
    "a": 0,
    "exp": "✅ (A) 依本題採用的分類，免疫因素（抗磷脂質症候群等）在反覆性流產的病因中占比最高。（須留意：現行文獻認為約半數的反覆性流產「找不到原因」，在可辨識的原因中，胚胎染色體異常與抗磷脂質症候群都是主要角色。）\n❌ (B) 遺傳（父母染色體平衡轉位）約占 2–5%。\n❌ (C) 解剖結構異常（中隔子宮、沾黏）約占 10–15%。\n❌ (D) 內分泌因素（甲狀腺、糖尿病、黃體不足）約占 15–20%。\n📚 出處：Speroff's Clinical Gynecologic Endocrinology and Infertility, 9th ed.（Recurrent pregnancy loss）。"
@@ -441,7 +441,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "目前常用於治療子宮內膜異位症的方式，不包括下列那一項？",
+   "q": "目前常用於治療子宮內膜異位症的方式，不包括下列那一項？",
    "o": [
     "給予 progestin",
     "給予 danazol",
@@ -455,9 +455,9 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列因素當中，那一項影響受孕的程度最小？",
+   "q": "下列因素當中，那一項影響受孕的程度最小？",
    "o": [
-    "輸卵管阻塞（tubal obstruction）",
+    "輸卵管阻塞（tubal obstruction）",
     "肌層內子宮肌瘤（intramural myoma）",
     "子宮腔中隔（septum）",
     "子宮內沾黏（intrauterine synechiae）"
@@ -469,7 +469,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列何種型態的細胞進行第一次減數分裂會形成半倍數細胞（haploid cells）？",
+   "q": "下列何種型態的細胞進行第一次減數分裂會形成半倍數細胞（haploid cells）？",
    "o": [
     "spermatogonia",
     "primary spermatocyte",
@@ -483,10 +483,10 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列對於嚴重的卵巢過度刺激症候群（ovarian hyperstimulation syndrome, OHSS）的處理，何者不適當？",
+   "q": "下列對於嚴重的卵巢過度刺激症候群（ovarian hyperstimulation syndrome, OHSS）的處理，何者不適當？",
    "o": [
     "使用 hCG 注射",
-    "記錄病患輸入輸出量、體重及腹圍",
+    "記錄病患輸入輸出量、體重及腹圍",
     "使用白蛋白（albumin）輸液",
     "腹腔放液（paracentesis）"
    ],
@@ -497,9 +497,9 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "一位 30 歲女性，BMI＝36，經診斷為多囊性卵巢症候群（polycystic ovary syndrome）來醫院求診， 主訴想要懷孕。下列那種治療或建議對她幫助最少？",
+   "q": "一位 30 歲女性，BMI＝36，經診斷為多囊性卵巢症候群（polycystic ovary syndrome）來醫院求診， 主訴想要懷孕。下列那種治療或建議對她幫助最少？",
    "o": [
-    "安排陰道超音波及輸卵管攝影檢查，並請先生進行精液檢查（semen analysis）",
+    "安排陰道超音波及輸卵管攝影檢查，並請先生進行精液檢查（semen analysis）",
     "減重",
     "metformin or clomiphene",
     "spironolactone"
@@ -511,12 +511,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "下列有關骨質疏鬆（osteoporosis）的敘述，何者錯誤？",
+   "q": "下列有關骨質疏鬆（osteoporosis）的敘述，何者錯誤？",
    "o": [
-    "體重過輕、長期抽菸飲酒的人較易發生",
+    "體重過輕、長期抽菸飲酒的人較易發生",
     "停經越早，發生骨質疏鬆的機會越大",
-    "定義為雙能量 X 光骨質密度吸收測量儀（dual energy X-ray absorptiometry, DXA）檢查，T-score 介於-1～-2.5 標準差之間",
-    "雙磷酸鹽類（biphosphonates）藥物可有效預防骨質疏鬆症"
+    "定義為雙能量 X 光骨質密度吸收測量儀（dual energy X-ray absorptiometry, DXA）檢查，T-score 介於-1～-2.5 標準差之間",
+    "雙磷酸鹽類（biphosphonates）藥物可有效預防骨質疏鬆症"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤：T 值介於 −1 至 −2.5 之間是「骨質缺乏（osteopenia）」；骨質疏鬆的定義是 T 值「小於或等於 −2.5」。\n❌ (A) 正確：體重過輕、吸菸與過量飲酒都是危險因子。\n❌ (B) 正確：停經愈早，暴露於低雌激素的時間愈長，骨質流失愈多。\n❌ (D) 正確：雙磷酸鹽可有效預防與治療骨質疏鬆並降低骨折率。\n📚 出處：WHO Diagnostic Criteria for Osteoporosis；Harrison's, 21st ed.。"
@@ -525,12 +525,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "一對夫妻到門診作不孕症檢查，妻子 30 歲，月經週期正常，週期第 3 天 FSH 7.2 IU/L，雙側輸卵管 通暢，先生的精蟲數目為 20 萬/mL，活動力 10%，先生的染色體為 46XY，無 Y chromosome microdeletion。你會建議他們作何治療？",
+   "q": "一對夫妻到門診作不孕症檢查，妻子 30 歲，月經週期正常，週期第 3 天 FSH 7.2 IU/L，雙側輸卵管 通暢，先生的精蟲數目為 20 萬/mL，活動力 10%，先生的染色體為 46XY，無 Y chromosome microdeletion。你會建議他們作何治療？",
    "o": [
     "人工受精（intrauterine insemination; IUI）",
     "傳統試管嬰兒（in vitro fertilization; IVF）",
     "細胞內精蟲顯微注射（intracytoplasmic sperm injection; ICSI）",
-    "禮物嬰兒（gamete intrafallopian transfer; GIFT）"
+    "禮物嬰兒（gamete intrafallopian transfer; GIFT）"
    ],
    "a": 2,
    "exp": "✅ (C) 精蟲數目只有每毫升 20 萬（正常應在 1,500 萬以上）且活動力僅 10%——屬「嚴重寡弱精症」，唯一有效的方式是把單一精蟲直接注入卵子的細胞質內顯微注射。\n❌ (A) 人工授精需要足夠數量的活動精蟲，本例遠遠不足。\n❌ (B) 傳統試管嬰兒需要精蟲自行穿透卵子，這樣的精蟲品質受精率極低。\n❌ (D) 禮物嬰兒同樣依賴精蟲自行受精，且現今已極少施行。\n📚 出處：Speroff's Clinical Gynecologic Endocrinology and Infertility, 9th ed.（ICSI indications）。"
@@ -539,7 +539,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "一位 27 歲已婚婦女，第二胎生產後一年罹患持續性絨毛膜腫瘤（persistent trophoblastic tumor），可 能轉移的部位何者最常見？",
+   "q": "一位 27 歲已婚婦女，第二胎生產後一年罹患持續性絨毛膜腫瘤（persistent trophoblastic tumor），可 能轉移的部位何者最常見？",
    "o": [
     "lung",
     "liver",
@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "與子宮頸腺癌相關性最強的人類乳突病毒是：",
+   "q": "與子宮頸腺癌相關性最強的人類乳突病毒是：",
    "o": [
     "HPV 16",
     "HPV 18",
@@ -567,7 +567,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "目前臺灣婦女子宮頸感染人類乳突病毒（HPV）的盛行率（prevalence）約為多少？",
+   "q": "目前臺灣婦女子宮頸感染人類乳突病毒（HPV）的盛行率（prevalence）約為多少？",
    "o": [
     "15%",
     "35%",
@@ -583,9 +583,9 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "type": "single",
    "q": "腹腔鏡手術目前較適合使用於那一種癌症的手術？",
    "o": [
-    "卵巢癌",
+    "卵巢癌",
     "子宮內膜癌",
-    "輸卵管癌",
+    "輸卵管癌",
     "外陰癌"
    ],
    "a": 1,
@@ -595,7 +595,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "在快速生長的婦癌中，其癌細胞由一個變成兩個的時間（doubling time）最短而化療最見成效的是：",
+   "q": "在快速生長的婦癌中，其癌細胞由一個變成兩個的時間（doubling time）最短而化療最見成效的是：",
    "o": [
     "ovarian serous cystadenocarcinoma",
     "choriocarcinoma",
@@ -609,7 +609,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "目前上市的子宮頸癌疫苗，主要是以人類乳突病毒（HPV）的那一種蛋白質為抗原做為免疫防治的 基礎？",
+   "q": "目前上市的子宮頸癌疫苗，主要是以人類乳突病毒（HPV）的那一種蛋白質為抗原做為免疫防治的 基礎？",
    "o": [
     "E5",
     "E6",
@@ -623,7 +623,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "胎盤剝離會導致母體血液中何種成分下降？",
+   "q": "胎盤剝離會導致母體血液中何種成分下降？",
    "o": [
     "plasmin",
     "D-dimer",
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "一位 30 歲之初產婦懷孕 36 週時因高血壓（170/120 mm/Hg）及蛋白尿（3.1 g/24 hours）住院，住院 時發現patellar reflex有增加的情況，主治醫師隨即指示給予MgSO4。給予MgSO4之前，下列何種檢驗 數據為絕對必須？",
+   "q": "一位 30 歲之初產婦懷孕 36 週時因高血壓（170/120 mm/Hg）及蛋白尿（3.1 g/24 hours）住院，住院 時發現patellar reflex有增加的情況，主治醫師隨即指示給予MgSO4。給予MgSO4之前，下列何種檢驗 數據為絕對必須？",
    "o": [
     "肝功能",
     "腎功能",
@@ -651,12 +651,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "一位 22 歲女性，第一胎，懷孕 24 週，平常並沒有不適，在診所發現胎兒右側輕微腦水腫，轉來醫 學中心門診檢查，請問安排下列何種檢查為最佳？",
+   "q": "一位 22 歲女性，第一胎，懷孕 24 週，平常並沒有不適，在診所發現胎兒右側輕微腦水腫，轉來醫 學中心門診檢查，請問安排下列何種檢查為最佳？",
    "o": [
     "全血檢查",
     "高層次超音波",
     "母血唐氏症篩檢",
-    "母血糖尿病篩檢"
+    "母血糖尿病篩檢"
    ],
    "a": 1,
    "exp": "✅ (B) 在診所發現胎兒腦室輕度擴大，轉診醫學中心後最該做的是「高層次（第二階）超音波」——系統性地檢查所有器官，看是單獨的異常還是合併其他結構畸形（這會直接影響預後判斷與後續是否做羊膜穿刺）。\n❌ (A) 母親的全血檢查對胎兒腦部異常沒有幫助。\n❌ (C) 母血唐氏症篩檢在已有結構異常時已無意義（應直接做診斷性的羊膜穿刺）。\n❌ (D) 糖尿病篩檢與此無關。\n📚 出處：Williams Obstetrics, 26th ed.（Fetal ventriculomegaly: evaluation）。"
@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "臺灣常見的貝他型海洋性貧血症（β thalassemia），其致病基因是位於第幾對染色體上？",
+   "q": "臺灣常見的貝他型海洋性貧血症（β thalassemia），其致病基因是位於第幾對染色體上？",
    "o": [
     "9",
     "11",
@@ -679,12 +679,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "一位 28 歲婦女連續經歷二次懷孕初期（＜12 weeks）之胚胎死亡，血液染色體檢查發現她本人帶有 第十三及十四號染色體之間的羅勃森氏轉位（Robertsonian translocation），核型為 45,XX,der(13;14) (q10;q10)。她目前懷孕 17 週，下列何種處理方式最適當？",
+   "q": "一位 28 歲婦女連續經歷二次懷孕初期（＜12 weeks）之胚胎死亡，血液染色體檢查發現她本人帶有 第十三及十四號染色體之間的羅勃森氏轉位（Robertsonian translocation），核型為 45,XX,der(13;14) (q10;q10)。她目前懷孕 17 週，下列何種處理方式最適當？",
    "o": [
     "建議終止懷孕",
-    "告知胎兒染色體異常機會較高，應接受羊膜腔穿刺檢查",
-    "建議接受詳細超音波檢查，若超音波檢查有問題，再接受羊膜腔穿刺檢查",
-    "建議接受母血篩檢，以決定是否進一步接受羊膜腔穿刺檢查"
+    "告知胎兒染色體異常機會較高，應接受羊膜腔穿刺檢查",
+    "建議接受詳細超音波檢查，若超音波檢查有問題，再接受羊膜腔穿刺檢查",
+    "建議接受母血篩檢，以決定是否進一步接受羊膜腔穿刺檢查"
    ],
    "a": 1,
    "exp": "✅ (B) 母親帶有羅伯森氏轉位，胎兒有相當高的機率出現不平衡的染色體異常（第 13 對三體或單體、單親源二體）——因此應直接接受「羊膜穿刺」做確定診斷。\n❌ (A) 尚未確認胎兒是否異常就建議終止懷孕，不恰當。\n❌ (C) 許多染色體異常在超音波上看不出來，等超音波有問題才檢查會漏掉。\n❌ (D) 母血篩檢只是機率估算，對已知高風險的帶因者應直接做診斷性檢查。\n📚 出處：Williams Obstetrics, 26th ed.（Robertsonian translocation carriers）。"
@@ -693,12 +693,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "劉太太今年 38 歲，丈夫劉先生今年 52 歲，接受人工生殖進行試管嬰兒而順利懷孕。劉太太擔心自 己是高齡產婦，關於她此次懷孕的敘述，下列何者錯誤？",
+   "q": "劉太太今年 38 歲，丈夫劉先生今年 52 歲，接受人工生殖進行試管嬰兒而順利懷孕。劉太太擔心自 己是高齡產婦，關於她此次懷孕的敘述，下列何者錯誤？",
    "o": [
-    "若進行試管嬰兒時有接受精蟲注射（intracytoplasmic sperm injection, ICSI），不會提高胎兒染色體 異常的風險",
-    "高齡父親並不會增加胎兒唐氏症的風險",
-    "約有 50%的胚胎死亡原因是因為染色體異常",
-    "唐氏症的發生原因常常是卵子在進行減數分裂時發生分離不完全（nondisjunction）所導致"
+    "若進行試管嬰兒時有接受精蟲注射（intracytoplasmic sperm injection, ICSI），不會提高胎兒染色體 異常的風險",
+    "高齡父親並不會增加胎兒唐氏症的風險",
+    "約有 50%的胚胎死亡原因是因為染色體異常",
+    "唐氏症的發生原因常常是卵子在進行減數分裂時發生分離不完全（nondisjunction）所導致"
    ],
    "a": 0,
    "exp": "✅ (A) 錯誤：單一精蟲顯微注射「確實會」略為提高胎兒染色體異常（尤其性染色體異常）與印記疾病的風險——因為它跳過了自然的精子篩選機制，且接受此技術的男性本身常帶有遺傳因素。\n❌ (B) 正確：唐氏症的風險與「母親」年齡相關；父親高齡增加的是新發生的體染色體顯性點突變（如軟骨發育不全）。\n❌ (C) 正確：早期流產約有半數源自胚胎染色體異常。\n❌ (D) 正確：唐氏症多因卵子減數分裂時第 21 對染色體不分離。\n📚 出處：Williams Obstetrics, 26th ed.（ART and congenital anomalies）。"
@@ -707,12 +707,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "承上題，劉太太打算接受羊膜穿刺，但是擔心羊膜穿刺的安全性，下列敘述何者錯誤？",
+   "q": "承上題，劉太太打算接受羊膜穿刺，但是擔心羊膜穿刺的安全性，下列敘述何者錯誤？",
    "o": [
-    "建議接受羊膜穿刺的週數是在妊娠 14 到 20 週",
-    "羊膜穿刺的併發症有 1～2%可能會早期破水以及小於 0.1%機會發生絨毛膜羊膜炎",
-    "羊膜穿刺後胎兒流產的機會在千分之五以下",
-    "羊水細胞進行染色體分析（G-banding）可以偵測微缺失症候群，例如 CATCH22 症候群等"
+    "建議接受羊膜穿刺的週數是在妊娠 14 到 20 週",
+    "羊膜穿刺的併發症有 1～2%可能會早期破水以及小於 0.1%機會發生絨毛膜羊膜炎",
+    "羊膜穿刺後胎兒流產的機會在千分之五以下",
+    "羊水細胞進行染色體分析（G-banding）可以偵測微缺失症候群，例如 CATCH22 症候群等"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤：傳統的染色體核型分析（G 帶）解析度約 5–10 Mb，「偵測不到」CATCH22（22q11.2 缺失）這類微缺失——必須用螢光原位雜交或染色體微陣列。\n❌ (A) 正確：羊膜穿刺建議在妊娠 16–20 週（本題寫 14–20 週亦屬合理範圍）。\n❌ (B) 正確：早期破水約 1–2%，絨毛膜羊膜炎低於 0.1%。\n❌ (C) 正確：現代羊膜穿刺造成的流產風險已低於 0.5%（千分之五）。\n📚 出處：Williams Obstetrics, 26th ed.（Amniocentesis; chromosomal microarray）。"
@@ -721,12 +721,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "承上題，劉太太羊水報告結果發現胎兒具有透納氏症（45,X），下列敘述何者錯誤？",
+   "q": "承上題，劉太太羊水報告結果發現胎兒具有透納氏症（45,X），下列敘述何者錯誤？",
    "o": [
-    "透納氏症是唯一可以存活下來的單染色體疾病（monosomy）",
-    "在頸部水腫且合併染色體異常的胎兒中，透納氏症占多數",
+    "透納氏症是唯一可以存活下來的單染色體疾病（monosomy）",
+    "在頸部水腫且合併染色體異常的胎兒中，透納氏症占多數",
     "透納氏症的胎兒常合併有先天性心臟病，尤其是主動脈狹窄",
-    "鑲嵌型的透納氏症胎兒若為 45,X/46,XX 則可以存活，若為 45,X/46,XY 則不能存活"
+    "鑲嵌型的透納氏症胎兒若為 45,X/46,XX 則可以存活，若為 45,X/46,XY 則不能存活"
    ],
    "void": true,
    "a": 0,
@@ -736,7 +736,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "足月時，臀位產的發生率約為多少？",
+   "q": "足月時，臀位產的發生率約為多少？",
    "o": [
     "0.5%",
     "4.0%",
@@ -750,7 +750,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "88 歲女性居住在護理之家，身體狀況不甚良好，近來有解尿及排便障礙，內診時發現整個子宮脫垂 至外陰部，下列何種治療較適當？",
+   "q": "88 歲女性居住在護理之家，身體狀況不甚良好，近來有解尿及排便障礙，內診時發現整個子宮脫垂 至外陰部，下列何種治療較適當？",
    "o": [
     "經腹部子宮懸吊手術（transabdominal uterine suspension）",
     "嘗試子宮托（trial of pessary）",
@@ -764,12 +764,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "一位 32 歲女性，結婚多年未懷孕，主訴無任何系統性疾病，子宮輸卵管攝影如下圖。雙側輸卵管水 腫大於 4 公分，下列處置，何者懷孕機會較高？",
+   "q": "一位 32 歲女性，結婚多年未懷孕，主訴無任何系統性疾病，子宮輸卵管攝影如下圖。雙側輸卵管水 腫大於 4 公分，下列處置，何者懷孕機會較高？",
    "o": [
-    "接受輸卵管修補手術",
-    "接受輸卵管切除後做 IVF（in vitro fertilization）",
-    "直接施行 IVF（in vitro fertilization）",
-    "直接施行 IUI（intrauterine insemination）"
+    "接受輸卵管修補手術",
+    "接受輸卵管切除後做 IVF（in vitro fertilization）",
+    "直接施行 IVF（in vitro fertilization）",
+    "直接施行 IUI（intrauterine insemination）"
    ],
    "a": 1,
    "exp": "✅ (B) 大於 3 公分的輸卵管水腫會使試管嬰兒的著床率與懷孕率減半（積液逆流入子宮腔具胚胎毒性）——先做輸卵管切除（或近端阻斷）再做試管嬰兒，可使懷孕率倍增。\n❌ (A) 嚴重水腫的輸卵管黏膜與纖毛已破壞，修補手術的自然懷孕率極低且子宮外孕風險高。\n❌ (C) 不先處理水腫就做試管嬰兒，成功率明顯較差。\n❌ (D) 輸卵管完全阻塞時，人工授精毫無意義。\n📚 出處：ASRM Practice Committee（Salpingectomy for hydrosalpinx before IVF）。",
@@ -779,7 +779,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "下圖中顯示女孩走路有內八步態的最主要原因是：",
+   "q": "下圖中顯示女孩走路有內八步態的最主要原因是：",
    "o": [
     "脛骨內旋（tibial medial torsion）",
     "脛骨外旋（tibial lateral torsion）",
@@ -794,11 +794,11 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "尿動力學檢查顯示膀胱灌注到 60 毫升時膀胱內壓開始上升，膀胱容量 80 毫升時膀胱內壓為 73 公分 水柱，EMG 標示的是尿道外括約肌肌電圖（如附圖所示），這位成年病人最可能罹患的是下列何種 疾病？",
+   "q": "尿動力學檢查顯示膀胱灌注到 60 毫升時膀胱內壓開始上升，膀胱容量 80 毫升時膀胱內壓為 73 公分 水柱，EMG 標示的是尿道外括約肌肌電圖（如附圖所示），這位成年病人最可能罹患的是下列何種 疾病？",
    "o": [
-    "糖尿病排尿困難",
-    "第六胸髓損傷",
-    "第二腰椎爆裂性骨折",
+    "糖尿病排尿困難",
+    "第六胸髓損傷",
+    "第二腰椎爆裂性骨折",
     "第四、五腰椎椎間盤突出"
    ],
    "a": 1,
@@ -809,11 +809,11 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為傳導性失語症（conduction aphasia）最常發生的病變位置？",
+   "q": "下列何者為傳導性失語症（conduction aphasia）最常發生的病變位置？",
    "o": [
-    "弓狀束（arcuate fasciculus）",
+    "弓狀束（arcuate fasciculus）",
     "基底核（basal ganglion）",
-    "布洛卡氏（Broca）區",
+    "布洛卡氏（Broca）區",
     "魏尼凱氏（Wernicke）區"
    ],
    "a": 0,
@@ -823,11 +823,11 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "頸髓損傷 5 年病人，雙膝無法彎曲，雙膝 X 光片如下圖，其診斷最可能是：",
+   "q": "頸髓損傷 5 年病人，雙膝無法彎曲，雙膝 X 光片如下圖，其診斷最可能是：",
    "o": [
     "骨癌",
     "骨質疏鬆",
-    "異位性鈣化症",
+    "異位性鈣化症",
     "退化性膝關節炎"
    ],
    "a": 2,
@@ -838,12 +838,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "陳先生幾天前忽然出現下背疼痛與右腿麻痛伴隨著工作吃力，腰椎核磁共振掃描（MRI）出現腰椎 第四、第五節間椎間盤突出。下列何種復健治療最適合？",
+   "q": "陳先生幾天前忽然出現下背疼痛與右腿麻痛伴隨著工作吃力，腰椎核磁共振掃描（MRI）出現腰椎 第四、第五節間椎間盤突出。下列何種復健治療最適合？",
    "o": [
-    "下背熱敷配合骨盆牽引治療（pelvic traction）",
-    "電刺激（electric stimulation）",
+    "下背熱敷配合骨盆牽引治療（pelvic traction）",
+    "電刺激（electric stimulation）",
     "超音波（ultrasound）",
-    "水療（hydrotherapy）"
+    "水療（hydrotherapy）"
    ],
    "a": 0,
    "exp": "✅ (A) 急性期腰椎椎間盤突出合併神經根症狀，最常用的復健組合是「熱敷加骨盆牽引」——熱敷放鬆肌肉、牽引減少椎間盤內壓並擴大椎間孔以減輕神經根壓迫。\n❌ (B) 電刺激主要用於止痛，效果較侷限。\n❌ (C) 超音波熱療對深部椎間盤病灶的幫助有限。\n❌ (D) 水療多用於慢性疼痛與運動訓練階段。\n📚 出處：Braddom's Physical Medicine and Rehabilitation, 6th ed.（Lumbar traction for disc herniation）。"
@@ -852,12 +852,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "一位因糖尿病足感染接受脛骨截肢（trans-tibial amputation）的患者，其術後復健不包含：",
+   "q": "一位因糖尿病足感染接受脛骨截肢（trans-tibial amputation）的患者，其術後復健不包含：",
    "o": [
     "使用彈性繃帶減少殘肢水腫",
     "輕拍殘肢藉以減敏感（desensitization）",
     "坐臥時在膝關節後方墊枕頭以減輕疼痛",
-    "儘早開始接受肌力訓練"
+    "儘早開始接受肌力訓練"
    ],
    "a": 2,
    "exp": "✅ (C) 不包含：在膝關節後方墊枕頭會造成「膝屈曲攣縮」——一旦形成就無法穿戴義肢，是截肢術後最該避免的擺位錯誤。\n❌ (A) 包含：彈性繃帶（八字纏繞）可消腫並塑形殘肢。\n❌ (B) 包含：輕拍與按摩殘肢有助於減敏與減少幻肢痛。\n❌ (D) 包含：及早開始肌力與關節活動訓練，為裝義肢做準備。\n📚 出處：Braddom's Physical Medicine and Rehabilitation, 6th ed.（Postamputation care）。"
@@ -866,10 +866,10 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "一位 45 歲家庭主婦，無明顯受傷病史，主訴近三個月來經常左肩疼痛。左上臂外展（abduction）時 疼痛會加重，睡覺時壓迫更是劇痛難以入眠。身體診查發現：左肩外展肌力下降，但屈曲（anterior flexion）被動關節活動度正常。X 光檢查：左肩有一直徑約 1 公分之白色斑塊。此病患最可能診斷為 下列何者？",
+   "q": "一位 45 歲家庭主婦，無明顯受傷病史，主訴近三個月來經常左肩疼痛。左上臂外展（abduction）時 疼痛會加重，睡覺時壓迫更是劇痛難以入眠。身體診查發現：左肩外展肌力下降，但屈曲（anterior flexion）被動關節活動度正常。X 光檢查：左肩有一直徑約 1 公分之白色斑塊。此病患最可能診斷為 下列何者？",
    "o": [
-    "黏連性關節囊炎（adhesive capsulitis）",
-    "旋轉肌肌腱撕裂傷（rotator cuff tear）",
+    "黏連性關節囊炎（adhesive capsulitis）",
+    "旋轉肌肌腱撕裂傷（rotator cuff tear）",
     "棘上肌鈣化性肌腱炎（calcified supraspinatus tendinitis）",
     "肱二頭肌肌腱炎（bicipital tendinitis）"
    ],
@@ -880,12 +880,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "跳躍者膝痛（jumper’s knee）主要指的是下列何種病變？",
+   "q": "跳躍者膝痛（jumper’s knee）主要指的是下列何種病變？",
    "o": [
     "髕骨軟化症（chondromallacia patellae）",
     "髕肌腱炎（patellar tendinitis）",
-    "前十字韌帶裂傷（anterior cruciate ligament tear）",
-    "半月狀軟骨破裂（meniscus rupture）"
+    "前十字韌帶裂傷（anterior cruciate ligament tear）",
+    "半月狀軟骨破裂（meniscus rupture）"
    ],
    "a": 1,
    "exp": "✅ (B) 跳躍者膝指的是「髕腱炎」——病灶在髕骨下極的肌腱附著處，好發於籃球、排球等需反覆跳躍的運動員。\n❌ (A) 髕骨軟化症是髕骨關節面軟骨的退化，表現為上下樓梯與久坐後膝前痛。\n❌ (C) 前十字韌帶斷裂是急性扭轉受傷後的膝關節不穩定。\n❌ (D) 半月板破裂會有關節線壓痛、絞鎖與卡住感。\n📚 出處：Braddom's Physical Medicine and Rehabilitation, 6th ed.（Patellar tendinopathy）。"
@@ -894,12 +894,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "接受過心臟移植的病患要運動時，判斷運動訓練強度最適當的指標為何？",
+   "q": "接受過心臟移植的病患要運動時，判斷運動訓練強度最適當的指標為何？",
    "o": [
-    "自覺用力係數（rating of perceived exertion）",
-    "心跳速率（heart rate）",
+    "自覺用力係數（rating of perceived exertion）",
+    "心跳速率（heart rate）",
     "血壓（blood pressure）",
-    "體表氧血紅素飽和度（SpO2）"
+    "體表氧血紅素飽和度（SpO2）"
    ],
    "a": 0,
    "exp": "✅ (A) 心臟移植後的心臟是「去神經化」的——心率不會隨運動迅速上升、也不受自律神經調控，因此不能用心率當強度指標，改用「自覺用力係數」（Borg 量表）最恰當。\n❌ (B) 心率反應遲鈍且不可靠，正是不能用的原因。\n❌ (C) 血壓不是運動處方的強度指標。\n❌ (D) 血氧飽和度用於肺部疾病的監測。\n📚 出處：AACVPR Guidelines；Braddom's, 6th ed.（Exercise after heart transplantation）。"
@@ -908,12 +908,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "有關慢性阻塞性肺病（COPD）病患，其肺功能測試的結果，下列何者最為正確？",
+   "q": "有關慢性阻塞性肺病（COPD）病患，其肺功能測試的結果，下列何者最為正確？",
    "o": [
-    "肺活量（vital capacity）增加",
-    "全肺量（total lung capacity）增加",
-    "肺餘量（residual volume）下降",
-    "最大自主性換氣量（maximal voluntary ventilation）增加"
+    "肺活量（vital capacity）增加",
+    "全肺量（total lung capacity）增加",
+    "肺餘量（residual volume）下降",
+    "最大自主性換氣量（maximal voluntary ventilation）增加"
    ],
    "a": 1,
    "exp": "✅ (B) 慢性阻塞性肺病因氣體滯留與過度充氣，「肺總量增加」（呈桶狀胸）。\n❌ (A) 錯誤：肺活量（肺總量減殘氣量）反而「減少」。\n❌ (C) 錯誤：殘氣量明顯「增加」（這是過度充氣的核心）。\n❌ (D) 錯誤：最大自主換氣量因氣流阻塞而「下降」。\n📚 出處：GOLD Report；Harrison's, 21st ed.（Lung volumes in COPD）。"
@@ -922,11 +922,11 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "一位老太太因為骨質疏鬆症而有第十胸椎的壓迫性骨折（T10 compression fracture），則下列那一種 背架最為合適？",
+   "q": "一位老太太因為骨質疏鬆症而有第十胸椎的壓迫性骨折（T10 compression fracture），則下列那一種 背架最為合適？",
    "o": [
-    "奈特－泰勒氏（Knight-Taylor）背架",
-    "威廉氏（William）背架",
-    "奈特氏（Knight）背架",
+    "奈特－泰勒氏（Knight-Taylor）背架",
+    "威廉氏（William）背架",
+    "奈特氏（Knight）背架",
     "密爾瓦基（Milwaukee）背架"
    ],
    "a": 0,
@@ -936,7 +936,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "一位 1 歲大的幼童至門診就診，家長主訴幼童至今仍無法獨立坐立，無法站立，伸手取物時有奇怪 動作，臉部常出現奇怪表情；出生史為足月產出生，產檢無任何異常，但出生後因新生兒高膽紅素 血症（hyperbilirubinemia）曾接受照光治療，新生兒篩選除聽力減弱（hearing loss）外，無其他顯著 異常，初步診斷為腦性麻痺。他最可能是下列何種腦性麻痺？",
+   "q": "一位 1 歲大的幼童至門診就診，家長主訴幼童至今仍無法獨立坐立，無法站立，伸手取物時有奇怪 動作，臉部常出現奇怪表情；出生史為足月產出生，產檢無任何異常，但出生後因新生兒高膽紅素 血症（hyperbilirubinemia）曾接受照光治療，新生兒篩選除聽力減弱（hearing loss）外，無其他顯著 異常，初步診斷為腦性麻痺。他最可能是下列何種腦性麻痺？",
    "o": [
     "低張型（hypotonic type）",
     "徐動型（athetoid type）",
@@ -950,11 +950,11 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是發展年齡 3 歲左右的正常行為表現？",
+   "q": "下列何者不是發展年齡 3 歲左右的正常行為表現？",
    "o": [
-    "騎三輪腳踏車",
+    "騎三輪腳踏車",
     "會畫圈圈",
-    "會溜直排輪",
+    "會溜直排輪",
     "跑得很穩"
    ],
    "a": 2,
@@ -978,7 +978,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "某腦中風患者語言理解能力與說話流利度皆有缺損，但是對於醫護人員給予的口頭指令，皆可以完 整重複說出。該病患最可能罹患那一種類型的失語症？",
+   "q": "某腦中風患者語言理解能力與說話流利度皆有缺損，但是對於醫護人員給予的口頭指令，皆可以完 整重複說出。該病患最可能罹患那一種類型的失語症？",
    "o": [
     "Wernicke 氏失語症",
     "傳導性失語症（conduction aphasia）",
@@ -992,12 +992,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "有關巴氏量表（Barthel Index）與功能獨立評量（Functional Independence Measure）兩者之內容比較， 下列敘述何者錯誤？",
+   "q": "有關巴氏量表（Barthel Index）與功能獨立評量（Functional Independence Measure）兩者之內容比較， 下列敘述何者錯誤？",
    "o": [
-    "兩者都是分數越高表示功能越獨立",
-    "功能獨立評量包含了溝通能力及社會認知的評量",
-    "巴氏量表單項評分最高分是 7 分",
-    "功能獨立評量單項在 5 分（含）以下表示該功能需要協助"
+    "兩者都是分數越高表示功能越獨立",
+    "功能獨立評量包含了溝通能力及社會認知的評量",
+    "巴氏量表單項評分最高分是 7 分",
+    "功能獨立評量單項在 5 分（含）以下表示該功能需要協助"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤：巴氏量表的單項計分是 0、5、10（進食與移位最高 15）分，「沒有 7 分」這個計分；單項 7 分是功能獨立量表（1–7 分）的計分方式。\n❌ (A) 正確：兩者都是分數愈高代表愈獨立。\n❌ (B) 正確：功能獨立量表除了運動項目，還包含溝通與社會認知（這是它與巴氏量表最大的差異）。\n❌ (D) 正確：功能獨立量表 6–7 分代表獨立，5 分以下代表需要他人協助。\n📚 出處：Braddom's Physical Medicine and Rehabilitation, 6th ed.（Barthel Index and FIM）。"
@@ -1006,12 +1006,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是正常老年人在泌尿功能上因老化造成的影響？",
+   "q": "下列何者不是正常老年人在泌尿功能上因老化造成的影響？",
    "o": [
-    "膀胱容量變小",
-    "尿流速率變慢",
-    "最大尿道閉鎖壓（maximal urethral closure pressure）降低",
-    "未抑制之膀胱逼尿肌收縮（uninhibited detrusor contraction）增加"
+    "膀胱容量變小",
+    "尿流速率變慢",
+    "最大尿道閉鎖壓（maximal urethral closure pressure）降低",
+    "未抑制之膀胱逼尿肌收縮（uninhibited detrusor contraction）增加"
    ],
    "a": 3,
    "exp": "✅ (D) 不是「正常老化」：無抑制性的逼尿肌收縮（逼尿肌過動）屬於病理狀態（膀胱過動症），雖然老年人常見，但不能視為正常的生理老化。\n❌ (A) 是老化變化：膀胱容量隨年齡下降。\n❌ (B) 是老化變化：尿流速率變慢。\n❌ (C) 是老化變化：尿道最大閉鎖壓下降（尤其停經後女性）。\n📚 出處：Hazzard's Geriatric Medicine and Gerontology, 7th ed.（Age-related changes in the urinary tract）。"
@@ -1020,7 +1020,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "64 歲男性病患，出現下肢疼痛酸麻及無力，接受磁振造影檢查，上圖為矢狀面 T2 影像，下圖為橫 切面 T1 影像；白色箭號所指之病變，何者最為正確？",
+   "q": "64 歲男性病患，出現下肢疼痛酸麻及無力，接受磁振造影檢查，上圖為矢狀面 T2 影像，下圖為橫 切面 T1 影像；白色箭號所指之病變，何者最為正確？",
    "o": [
     "neurogenic tumor",
     "epidural hematoma",
@@ -1035,7 +1035,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "37 歲男性，抽菸、喝酒、嚼檳榔。最近兩週口腔痛，左下頷腫痛。根據此二張注射含碘顯影劑的 CT （如附圖所示），最可能的診斷是：",
+   "q": "37 歲男性，抽菸、喝酒、嚼檳榔。最近兩週口腔痛，左下頷腫痛。根據此二張注射含碘顯影劑的 CT （如附圖所示），最可能的診斷是：",
    "o": [
     "buccal mucosa carcinoma",
     "tongue carcinoma",
@@ -1050,7 +1050,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "46 歲男性病人兩週前受傷後主訴肩部疼痛及擺動幅度限制。附圖為本次就診之肩部 X 光攝影及電腦 斷層掃描。最不可能的表現或診斷為何？",
+   "q": "46 歲男性病人兩週前受傷後主訴肩部疼痛及擺動幅度限制。附圖為本次就診之肩部 X 光攝影及電腦 斷層掃描。最不可能的表現或診斷為何？",
    "o": [
     "anterior shoulder dislocation",
     "posterior shoulder dislocation",
@@ -1065,12 +1065,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "40 歲林女士發現數月來月經不規則出血。醫師為她做腹部 X 光攝影，顯示骨盆腔病變如左下圖示。接 著又為她做骨盆腔之 CT 檢查，結果發現異常如右下圖示。林女士最可能罹患什麼病？",
+   "q": "40 歲林女士發現數月來月經不規則出血。醫師為她做腹部 X 光攝影，顯示骨盆腔病變如左下圖示。接 著又為她做骨盆腔之 CT 檢查，結果發現異常如右下圖示。林女士最可能罹患什麼病？",
    "o": [
     "子宮內妊娠囊（intrauterine gestational sac）",
-    "異位性妊娠（ectopic pregnancy）",
-    "卵巢皮樣囊腫（dermoid cyst）",
-    "卵巢癌（ovarian cancer）"
+    "異位性妊娠（ectopic pregnancy）",
+    "卵巢皮樣囊腫（dermoid cyst）",
+    "卵巢癌（ovarian cancer）"
    ],
    "a": 2,
    "exp": "✅ (C) 骨盆腔 X 光看到含「牙齒或鈣化」的病灶，電腦斷層顯示囊性腫瘤內含「脂肪成分」——脂肪加鈣化的組合是卵巢成熟囊性畸胎瘤（皮樣囊腫）的診斷特徵。\n❌ (A) 子宮內妊娠囊不會有牙齒鈣化。\n❌ (B) 子宮外孕是急症，不會以數月的月經不規則表現，也不會有鈣化。\n❌ (D) 卵巢癌是實質性、不均勻強化的腫瘤，常合併腹水與腹膜結節。\n📚 出處：Williams Gynecology, 4th ed.（Mature cystic teratoma imaging）。",
@@ -1080,11 +1080,11 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "有關外傷性耳膜破裂之敘述，下列何者錯誤？",
+   "q": "有關外傷性耳膜破裂之敘述，下列何者錯誤？",
    "o": [
-    "絕大部分的耳膜破裂可自行癒合",
+    "絕大部分的耳膜破裂可自行癒合",
     "應衛教病人避免水或液體進入耳道造成感染",
-    "大多數是在耳膜的緊張部（pars tensa）破裂，若是在後上部分（posterosuperior quadrant）可傷及 聽小骨鏈（ossicular chain）",
+    "大多數是在耳膜的緊張部（pars tensa）破裂，若是在後上部分（posterosuperior quadrant）可傷及 聽小骨鏈（ossicular chain）",
     "應給予口服或外用抗生素以免二次感染"
    ],
    "a": 3,
@@ -1094,12 +1094,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "一位懷孕 32 週的 40 歲婦女，因嚴重頭痛與視力模糊而至急診就醫，來急診時，血壓 165/115 mmHg， 身體診查發現下肢嚴重水腫，下列處理何者不適當？",
+   "q": "一位懷孕 32 週的 40 歲婦女，因嚴重頭痛與視力模糊而至急診就醫，來急診時，血壓 165/115 mmHg， 身體診查發現下肢嚴重水腫，下列處理何者不適當？",
    "o": [
-    "處理方式比照子癎症（eclampsia），需緊急會診婦產科醫師",
-    "可給予 ACE inhibitor 處理高血壓的問題",
+    "處理方式比照子癎症（eclampsia），需緊急會診婦產科醫師",
+    "可給予 ACE inhibitor 處理高血壓的問題",
     "可給予MgSO4（magnesium sulfate）",
-    "考慮將胎兒生出來是治療的重要關鍵"
+    "考慮將胎兒生出來是治療的重要關鍵"
    ],
    "a": 1,
    "exp": "✅ (B) 不適當：血管收縮素轉化酶抑制劑在懷孕期是「絕對禁忌」——會造成胎兒腎衰竭、羊水過少與顱骨發育不良；孕期高血壓應用 labetalol、hydralazine 或 nifedipine。\n❌ (A) 適當：嚴重子癲前症隨時可能抽搐，須以子癲症的規格處理並緊急會診。\n❌ (C) 適當：硫酸鎂是預防抽搐的首選。\n❌ (D) 適當：終止妊娠（生出胎兒與胎盤）是子癲前症唯一的根本治療。\n📚 出處：Williams Obstetrics, 26th ed.；ACOG（Preeclampsia with severe features）。"
@@ -1108,12 +1108,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "一位 70 歲男性至急診室就診，主訴近二日左側眼皮不能閉合、流眼淚、嘴角下垂，下列敘述何者不 恰當？",
+   "q": "一位 70 歲男性至急診室就診，主訴近二日左側眼皮不能閉合、流眼淚、嘴角下垂，下列敘述何者不 恰當？",
    "o": [
     "為典型的貝爾氏麻痺（Bell’s palsy），可完全排除腦血管疾病的可能",
     "致病原因可能與單純疱疹病毒（HSV）感染有關",
-    "人工淚液與眼藥膏可以避免眼角膜過於乾燥",
-    "可開立口服類固醇治療"
+    "人工淚液與眼藥膏可以避免眼角膜過於乾燥",
+    "可開立口服類固醇治療"
    ],
    "a": 0,
    "exp": "✅ (A) 不恰當：貝爾氏麻痺屬「排除性診斷」——必須先確認是「周邊型」（額頭皺紋也消失、眼睛閉不上）並排除中風、腫瘤與感染；不能一看到臉歪就宣稱「完全排除腦血管疾病」，尤其 70 歲有血管危險因子的病人。\n❌ (B) 恰當：單純疱疹病毒再活化是目前最被接受的病因假說。\n❌ (C) 恰當：眼睛閉不全需人工淚液與眼藥膏（睡覺時貼眼）保護角膜。\n❌ (D) 恰當：發病 72 小時內給予口服類固醇可提高恢復率。\n📚 出處：AAN Practice Guideline: Bell's Palsy；Adams and Victor's, 11th ed.。"
@@ -1122,7 +1122,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "某醫院耳鼻喉科陳醫師從事臨床研究時，為了方便，手術中順便採集病人血液並留存病人檢體作為 爾後實驗分析使用，他的病人並不知道此一狀況，該研究投稿時，期刊主編要求陳醫師提出病人知 情同意的證明，陳醫師遲遲未能提出，請問陳醫師違反了那一個國際宣言的規範？",
+   "q": "某醫院耳鼻喉科陳醫師從事臨床研究時，為了方便，手術中順便採集病人血液並留存病人檢體作為 爾後實驗分析使用，他的病人並不知道此一狀況，該研究投稿時，期刊主編要求陳醫師提出病人知 情同意的證明，陳醫師遲遲未能提出，請問陳醫師違反了那一個國際宣言的規範？",
    "o": [
     "日內瓦宣言",
     "赫爾辛基宣言",
@@ -1136,12 +1136,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "依據現行醫師執業登記及繼續教育辦法的規定，繼續教育學分不包括下列那一項？",
+   "q": "依據現行醫師執業登記及繼續教育辦法的規定，繼續教育學分不包括下列那一項？",
    "o": [
     "醫學課程",
-    "醫學倫理",
-    "醫療相關法規",
-    "醫務管理"
+    "醫學倫理",
+    "醫療相關法規",
+    "醫務管理"
    ],
    "a": 3,
    "exp": "✅ (D) 依《醫師執業登記及繼續教育辦法》，醫師繼續教育的內容包括專業課程、醫學倫理、醫療相關法規與感染管制及性別議題——「醫務管理」不在法定的學分項目中。\n❌ (A) 包括：專業（醫學）課程是主體。\n❌ (B) 包括：醫學倫理有規定的最低學分數。\n❌ (C) 包括：醫療相關法規同樣有最低學分要求。\n📚 出處：我國《醫師執業登記及繼續教育辦法》。"

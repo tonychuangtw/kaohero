@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['nur-109-2-nur2'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列護理評估，何者屬於客觀資料（objective data）？",
+   "q": "下列護理評估，何者屬於客觀資料（objective data）？",
    "o": [
     "病人：「我幾乎每小時上一次廁所」",
     "看護：「他每天晚上平均醒來 3～4 次」",

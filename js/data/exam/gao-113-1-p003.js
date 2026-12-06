@@ -218,10 +218,10 @@ window.APP_EXAM_PAPERS['gao-113-1-p003'] = {
    "type": "single",
    "q": "「某行政首長試圖增加該機關的編制員額以便擁有更大的權力、甚至彰顯其官威，但實際上並沒有足夠的業務可供執行」，此最近似於何種組織病象？",
    "o": [
-    "邁爾斯定律（Miles’ Law）",
-    "墨菲定律（Murphy’s Law）",
-    "寡頭鐵律（Iron Law of Oligarchy）",
-    "白京生定律（Parkinson’s Law）"
+    "邁爾斯定律（Miles’ Law）",
+    "墨菲定律（Murphy’s Law）",
+    "寡頭鐵律（Iron Law of Oligarchy）",
+    "白京生定律（Parkinson’s Law）"
    ],
    "a": 3,
    "exp": "✅ (D) 白京生定律指出行政機關傾向自行增加員額與層級，形成與實際業務量無關的組織膨脹。\n❌ (A) 邁爾斯定律指「立場決定於所處的位置」。\n❌ (B) 墨菲定律指可能出錯的事終將出錯。\n❌ (C) 寡頭鐵律指組織終將由少數菁英把持。\n📚 出處：C. N. Parkinson—白京生定律（Parkinson's Law）。"

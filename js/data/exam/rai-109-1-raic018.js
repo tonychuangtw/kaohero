@@ -370,9 +370,9 @@ window.APP_EXAM_PAPERS['rai-109-1-raic018'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "鐵路車輛在直線軌道上正常位置時，其各部分左右上下不得超出的界限，稱為：",
+   "q": "鐵路車輛在直線軌道上正常位置時，其各部分左右上下不得超出的界限，稱為：",
    "o": [
-    "車輛界限（Rolling Stock Gauge）",
+    "車輛界限（Rolling Stock Gauge）",
     "動態包絡線（Dynamic Envelop）",
     "縮小淨空（Limit Gauge）",
     "建築界限（Infrastructure Gauge）"

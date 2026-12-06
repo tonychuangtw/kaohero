@@ -851,7 +851,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列脊髓脊膜膨出（myelomeningocele）的併發症中，何者最少見？",
+   "q": "下列脊髓脊膜膨出（myelomeningocele）的併發症中，何者最少見？",
    "o": [
     "神經性膀胱問題",
     "水腦症",

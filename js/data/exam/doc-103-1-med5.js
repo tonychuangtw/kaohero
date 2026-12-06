@@ -19,11 +19,11 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "70 歲女性病人接受亞全胃切除術（subtotal gastrectomy）時，下列敘述何者錯誤？",
+   "q": "70 歲女性病人接受亞全胃切除術（subtotal gastrectomy）時，下列敘述何者錯誤？",
    "o": [
-    "不需要使用預防性抗生素",
-    "要有良好的止血",
-    "不要殘留異物於手術部位",
+    "不需要使用預防性抗生素",
+    "要有良好的止血",
+    "不要殘留異物於手術部位",
     "維持病人正常體溫"
    ],
    "a": 0,
@@ -33,12 +33,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "在長期無法進食之受傷病人，其體內營養之補充途徑，已經證明以腸道營養（enteral nutrition）優於 非腸道營養（parenteral nutrition），下列原因何者錯誤？",
+   "q": "在長期無法進食之受傷病人，其體內營養之補充途徑，已經證明以腸道營養（enteral nutrition）優於 非腸道營養（parenteral nutrition），下列原因何者錯誤？",
    "o": [
     "價格較低",
     "合併症較少",
-    "腸道黏膜（intestinal mucosa）較不易萎縮",
-    "易引發吸入性肺炎（aspiration pneumonia）"
+    "腸道黏膜（intestinal mucosa）較不易萎縮",
+    "易引發吸入性肺炎（aspiration pneumonia）"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤：吸入性肺炎是「腸道營養的風險」而非它優於靜脈營養的理由——把缺點寫成優點，敘述方向錯誤。\n❌ (A) 正確：腸道營養費用遠低於全靜脈營養。\n❌ (B) 正確：避免中心靜脈導管相關的感染、氣胸與血栓等併發症。\n❌ (C) 正確：食物直接刺激腸黏膜可維持絨毛結構與腸道屏障，減少細菌移生。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Enteral vs parenteral nutrition）；ASPEN Guidelines。"
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是全靜脈營養（total parenteral nutrition）之適應症？",
+   "q": "下列何者不是全靜脈營養（total parenteral nutrition）之適應症？",
    "o": [
     "嚴重頭部外傷引起之昏迷",
     "長期腸麻痺（prolonged ileus）",
@@ -61,12 +61,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "造成傷口裂開（wound dehiscence）的危險因子，下列何者錯誤？",
+   "q": "造成傷口裂開（wound dehiscence）的危險因子，下列何者錯誤？",
    "o": [
-    "年輕人",
+    "年輕人",
     "肥胖",
-    "糖尿病",
-    "化學治療"
+    "糖尿病",
+    "化學治療"
    ],
    "a": 0,
    "exp": "✅ (A) 錯誤：年輕是傷口癒合的「保護」因子；高齡才是傷口裂開的危險因子。\n❌ (B) 是危險因子：肥胖使腹壁張力增加、脂肪層血流差。\n❌ (C) 是危險因子：糖尿病影響膠原合成與白血球功能。\n❌ (D) 是危險因子：化學治療抑制細胞增生與免疫功能，延遲癒合。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Wound dehiscence: risk factors）。"
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "有關傷口癒合的敘述，下列何者錯誤？",
+   "q": "有關傷口癒合的敘述，下列何者錯誤？",
    "o": [
     "secondary healing 的疤痕較 primary healing 明顯",
     "傷口癒合三個步驟依順序為：inflammatory、maturational、proliferative",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "根據 Japanese Society for Gastrointestinal Endoscopy 制定的準則，須符合某些標準才能使用 endoscopic mucosal resection（EMR）治療食道癌（esophageal cancer），下列何者錯誤？",
+   "q": "根據 Japanese Society for Gastrointestinal Endoscopy 制定的準則，須符合某些標準才能使用 endoscopic mucosal resection（EMR）治療食道癌（esophageal cancer），下列何者錯誤？",
    "o": [
     "腫瘤大小≦2 cm",
     "腫瘤侵犯食道壁小於三分之一圈（circumference）",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "一位 25 歲年輕女性，乳房檢查發現左乳外側有一 2.1 公分之腫瘤，粗針切片檢查為浸潤性管道癌（ infiltrating ductal carcinoma），腋下無觸摸到淋巴結，其他檢查遠處未轉移，其癌症臨床分期（clinical stage）為下列何者？",
+   "q": "一位 25 歲年輕女性，乳房檢查發現左乳外側有一 2.1 公分之腫瘤，粗針切片檢查為浸潤性管道癌（ infiltrating ductal carcinoma），腋下無觸摸到淋巴結，其他檢查遠處未轉移，其癌症臨床分期（clinical stage）為下列何者？",
    "o": [
     "T1N0M0",
     "T2N0M0",
@@ -117,12 +117,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列敘述，何者錯誤？",
+   "q": "下列敘述，何者錯誤？",
    "o": [
     "手術前應考慮停止使用抗凝血劑",
-    "需要輸血時應以全血（whole blood）為優先考量",
+    "需要輸血時應以全血（whole blood）為優先考量",
     "手術時應做好止血",
-    "貧血病人，若是其 Hb > 8.0 g/dL，除非需做緊急手術，否則應以紅血球輸血（red blood cell transfusion） 以外的手段來增加或恢復紅血球的量"
+    "貧血病人，若是其 Hb > 8.0 g/dL，除非需做緊急手術，否則應以紅血球輸血（red blood cell transfusion） 以外的手段來增加或恢復紅血球的量"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤：現代輸血原則是「成分輸血」——缺什麼補什麼（缺紅血球給濃厚紅血球、缺凝血因子給血漿），全血只用於大量出血的極少數情境，不應列為優先。\n❌ (A) 正確：術前依手術出血風險與血栓風險評估後停用抗凝血劑。\n❌ (C) 正確：術中確實止血是減少輸血的根本。\n❌ (D) 正確：現行採「限制型輸血策略」，血紅素在 7–8 g/dL 以上且無活動性出血或缺血症狀者，應以鐵劑等方式改善而非輸血。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Transfusion therapy）；AABB Guidelines。"
@@ -131,10 +131,10 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "一位 10 天大的男嬰送至醫院，媽媽主訴男嬰自 2 天前不斷吐膽汁及哭鬧不安，鋇劑上消化攝影 （upper GI study）如下圖，最有可能的診斷是：",
+   "q": "一位 10 天大的男嬰送至醫院，媽媽主訴男嬰自 2 天前不斷吐膽汁及哭鬧不安，鋇劑上消化攝影 （upper GI study）如下圖，最有可能的診斷是：",
    "o": [
     "十二指腸蹼（duodenal web）",
-    "環狀胰臟（annual pancreas）",
+    "環狀胰臟（annual pancreas）",
     "上腸繫膜動脈症候群（superior mesenteric artery syndrome）",
     "腸旋轉合併中腸扭轉（malrotation with midgut volvulus）"
    ],
@@ -161,12 +161,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "60 歲蕭先生早上六點起床後發現左側無力，隔日因意識不清被家人送至急診，於急診時右側瞳孔已 呈現放大且無反射，電腦斷層檢查如下圖，下列何項處置對蕭先生並無幫助？",
+   "q": "60 歲蕭先生早上六點起床後發現左側無力，隔日因意識不清被家人送至急診，於急診時右側瞳孔已 呈現放大且無反射，電腦斷層檢查如下圖，下列何項處置對蕭先生並無幫助？",
    "o": [
     "給予 mannitol",
     "施打靜脈血栓溶解劑（intravenous tissue plasminogen activator）",
-    "氣管內管插管併給予過度換氣（hyperventilation）",
-    "施行顱骨切除術（craniectomy）"
+    "氣管內管插管併給予過度換氣（hyperventilation）",
+    "施行顱骨切除術（craniectomy）"
    ],
    "a": 1,
    "exp": "✅ (B) 沒有幫助：病人症狀從前一天早上開始（超過 24 小時），且電腦斷層已顯示大範圍梗塞合併腦腫脹與腦疝脫（瞳孔放大固定）——遠超過靜脈血栓溶解劑的 4.5 小時時間窗，此時給予只會造成致命性出血。\n❌ (A) 有幫助：甘露醇可暫時降腦壓。\n❌ (C) 有幫助：插管保護氣道，短暫過度換氣可急性降腦壓（作為銜接手術的手段）。\n❌ (D) 有幫助：惡性中大腦動脈梗塞的減壓性顱骨切除術可顯著降低死亡率。\n📚 出處：AHA/ASA Guidelines for the Early Management of Acute Ischemic Stroke（Malignant MCA infarction）。",
@@ -176,7 +176,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "腦部血流約占心輸出量（cardiac output）的多少百分比？",
+   "q": "腦部血流約占心輸出量（cardiac output）的多少百分比？",
    "o": [
     "6%",
     "15%",
@@ -190,11 +190,11 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "關於脈絡叢乳頭狀瘤（choroid plexus papilloma），下列敘述何者正確？",
+   "q": "關於脈絡叢乳頭狀瘤（choroid plexus papilloma），下列敘述何者正確？",
    "o": [
-    "兒童的脈絡叢乳頭狀瘤大多生長在小腦天幕下方（usually infratentorial）",
-    "成人的脈絡叢乳頭狀瘤大多生長在側腦室（lateral ventricle）",
-    "脈絡叢腫瘤有可能為惡性",
+    "兒童的脈絡叢乳頭狀瘤大多生長在小腦天幕下方（usually infratentorial）",
+    "成人的脈絡叢乳頭狀瘤大多生長在側腦室（lateral ventricle）",
+    "脈絡叢腫瘤有可能為惡性",
     "手術移除腫瘤後，水腦症大都會痊癒"
    ],
    "a": 2,
@@ -214,28 +214,28 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 高血壓病人突發劇烈頭痛合併頸部僵硬，電腦斷層顯示基底池、外側裂與腦溝內呈現高密度的血液——這是蜘蛛膜下腔出血的典型影像。\n❌ (A) 硬腦膜上出血是顱骨內側的雙凸透鏡形血塊，多有外傷史。\n❌ (C) 硬腦膜下出血是沿顱骨內側的新月形血塊。\n❌ (D) 缺血性中風在急性期斷層上是低密度或看不出變化，不會是高密度。\n📚 出處：Adams and Victor's Principles of Neurology, 11th ed.（Subarachnoid hemorrhage: CT findings）。",
-   "psg": "57 歲王先生平時有高血壓但無規則服藥控制，在家中看電視時突發劇烈頭痛合併頸部僵硬，因頭痛 難耐被送至急診室，腦部電腦斷層檢查如圖（原卷附圖，本站未收錄）。"
+   "psg": "57 歲王先生平時有高血壓但無規則服藥控制，在家中看電視時突發劇烈頭痛合併頸部僵硬，因頭痛 難耐被送至急診室，腦部電腦斷層檢查如圖（原卷附圖，本站未收錄）。"
   },
   {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "經初步治療，待王先生狀況穩定後，應進一步安排下列何項檢查以確定病灶位置？",
+   "q": "經初步治療，待王先生狀況穩定後，應進一步安排下列何項檢查以確定病灶位置？",
    "o": [
-    "神經傳導速率檢查（nerve conduction velocity testing）",
-    "腰椎穿刺（lumbar puncture）",
+    "神經傳導速率檢查（nerve conduction velocity testing）",
+    "腰椎穿刺（lumbar puncture）",
     "腦部電腦斷層血管照影（computed tomography angiography）",
     "腦電圖（EEG）"
    ],
    "a": 2,
    "exp": "✅ (C) 確認蜘蛛膜下腔出血後，下一步是找出出血來源（多為動脈瘤）——電腦斷層血管攝影快速、非侵入性、敏感度高，是目前的第一線檢查（傳統導管血管攝影仍是黃金標準與治療途徑）。\n❌ (A) 神經傳導檢查評估的是周邊神經，與此無關。\n❌ (B) 斷層已確診出血，再做腰椎穿刺不但無益還有腦疝脫風險。\n❌ (D) 腦波無法定位血管病灶。\n📚 出處：AHA/ASA Guidelines for Aneurysmal Subarachnoid Hemorrhage。",
-   "psg": "57 歲王先生平時有高血壓但無規則服藥控制，在家中看電視時突發劇烈頭痛合併頸部僵硬，因頭痛 難耐被送至急診室，腦部電腦斷層檢查如圖（原卷附圖，本站未收錄）。"
+   "psg": "57 歲王先生平時有高血壓但無規則服藥控制，在家中看電視時突發劇烈頭痛合併頸部僵硬，因頭痛 難耐被送至急診室，腦部電腦斷層檢查如圖（原卷附圖，本站未收錄）。"
   },
   {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "確定病灶後，王先生選擇接受開刀治療，術後恢復順利，但一週後開始出現嗜睡、意識不清，抽血 檢查鈉離子 136 mEq/L，電腦斷層檢查如下圖，王先生可能出現何種併發症？",
+   "q": "確定病灶後，王先生選擇接受開刀治療，術後恢復順利，但一週後開始出現嗜睡、意識不清，抽血 檢查鈉離子 136 mEq/L，電腦斷層檢查如下圖，王先生可能出現何種併發症？",
    "o": [
     "血管痙攣（vasospasm）",
     "急性水腦症（acute hydrocephalus）",
@@ -244,18 +244,18 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 出血後第 4 至 14 天（本例第 7 天）出現的意識變差與新的神經缺損，血鈉正常、也已手術處理動脈瘤——最典型的就是「腦血管痙攣」造成的延遲性腦缺血，處置為維持血容積、給予 nimodipine，必要時做血管內治療。\n❌ (B) 急性水腦症多發生在出血後的頭幾天，且斷層會看到腦室明顯擴大。\n❌ (C) 動脈瘤已手術夾閉，再出血機率大幅降低，且再出血會是突發劇烈頭痛而非漸進嗜睡。\n❌ (D) 血鈉 136 屬正常範圍，不足以解釋意識變化。\n📚 出處：AHA/ASA Guidelines（Cerebral vasospasm and delayed cerebral ischemia）。",
-   "psg": "57 歲王先生平時有高血壓但無規則服藥控制，在家中看電視時突發劇烈頭痛合併頸部僵硬，因頭痛 難耐被送至急診室，腦部電腦斷層檢查如圖（原卷附圖，本站未收錄）。",
+   "psg": "57 歲王先生平時有高血壓但無規則服藥控制，在家中看電視時突發劇烈頭痛合併頸部僵硬，因頭痛 難耐被送至急診室，腦部電腦斷層檢查如圖（原卷附圖，本站未收錄）。",
    "fig": "img/q/103030_102_0105_16.webp"
   },
   {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "王大明在打籃球接球時不小心，本來應該手掌接球卻變成右手中指接球，頓時手指就腫起來，幾天 後消腫手指最後一節就垂下來，怎麼用力都沒辦法伸直。最適當的診斷為何？",
+   "q": "王大明在打籃球接球時不小心，本來應該手掌接球卻變成右手中指接球，頓時手指就腫起來，幾天 後消腫手指最後一節就垂下來，怎麼用力都沒辦法伸直。最適當的診斷為何？",
    "o": [
     "板機指（trigger finger）",
-    "狹窄性肌腱滑膜炎（de Quervain's tenosynovitis）",
-    "鎚狀指（mallet finger）",
+    "狹窄性肌腱滑膜炎（de Quervain's tenosynovitis）",
+    "鎚狀指（mallet finger）",
     "手部鈕扣畸形（boutonniére deformity）"
    ],
    "a": 2,
@@ -265,12 +265,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "最常用來重建下頷骨的骨皮瓣包括腓骨（fibula）、髂骨（iliac）、肩胛骨（scapula），下列敘述何 者錯誤？",
+   "q": "最常用來重建下頷骨的骨皮瓣包括腓骨（fibula）、髂骨（iliac）、肩胛骨（scapula），下列敘述何 者錯誤？",
    "o": [
-    "腓骨皮瓣（fibula osteocutaneous flap）由腓動脈（peroneal artery）供應血流，對皮瓣提供處的後遺 症最小",
+    "腓骨皮瓣（fibula osteocutaneous flap）由腓動脈（peroneal artery）供應血流，對皮瓣提供處的後遺 症最小",
     "髂骨皮瓣（iliac osteocutaneous flap）對皮瓣提供處的後遺症最小，所能帶的血管根蒂（pedicle）較短",
-    "肩胛骨皮瓣（scapula osteocutaneous flap）由肩胛下動脈（subscapular artery）供應血流，可以連同 周圍的骨頭、肌肉和皮膚一起取，形成複合式皮瓣",
-    "對良性的下頷骨缺損，腓骨皮瓣（fibula osteocutaneous flap）可以合併牙科植體手術（osseointegrated implantation for dentition or prosthetic anchors）"
+    "肩胛骨皮瓣（scapula osteocutaneous flap）由肩胛下動脈（subscapular artery）供應血流，可以連同 周圍的骨頭、肌肉和皮膚一起取，形成複合式皮瓣",
+    "對良性的下頷骨缺損，腓骨皮瓣（fibula osteocutaneous flap）可以合併牙科植體手術（osseointegrated implantation for dentition or prosthetic anchors）"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤：髂骨皮瓣的供區後遺症「最大」（術後疼痛明顯、疝氣與步態影響），而且它的血管蒂（旋髂深動脈）本來就短；對供區後遺症最小的是腓骨皮瓣。\n❌ (A) 正確：腓骨皮瓣由腓動脈供養，骨長足夠、可做多段截骨塑形，供區後遺症小。\n❌ (C) 正確：肩胛骨皮瓣由肩胛下動脈系統供養，可組成含骨、肌肉與皮膚的複合皮瓣。\n❌ (D) 正確：腓骨的雙皮質結構適合植牙，是下頷重建後恢復咬合功能的首選。\n📚 出處：Neligan, Plastic Surgery（Mandibular reconstruction）。"
@@ -279,7 +279,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列何者位於手腕背側第六個伸肌腱腔室內（extensor compartment）？",
+   "q": "下列何者位於手腕背側第六個伸肌腱腔室內（extensor compartment）？",
    "o": [
     "伸食指肌（extensor indicis proprius）",
     "伸拇長肌（extensor pollicis longus）",
@@ -293,12 +293,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "使用根蒂性橫腹直肌肌皮瓣（pedicled transverse rectus abdominis myocutaneous（TRAM）flap），下 列敘述何者錯誤？",
+   "q": "使用根蒂性橫腹直肌肌皮瓣（pedicled transverse rectus abdominis myocutaneous（TRAM）flap），下 列敘述何者錯誤？",
    "o": [
-    "血流供應來自深下腹動脈（deep inferior epigastric artery）",
+    "血流供應來自深下腹動脈（deep inferior epigastric artery）",
     "任何大小與下垂的乳房都適合此重建方式",
     "抽菸和肥胖為相對禁忌症",
-    "皮瓣血流僅來自單一血管根蒂時，zone IV 的血液循環最差"
+    "皮瓣血流僅來自單一血管根蒂時，zone IV 的血液循環最差"
    ],
    "void": true,
    "a": 0,
@@ -308,7 +308,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "急診常有受傷需縫合的傷口，關於拆線時間，下列敘述何者正確？①頭皮 6～8 天 ②眼皮 10～14 天 ③背部 12～14 天 ④四肢 12～14 天",
+   "q": "急診常有受傷需縫合的傷口，關於拆線時間，下列敘述何者正確？①頭皮 6～8 天 ②眼皮 10～14 天 ③背部 12～14 天 ④四肢 12～14 天",
    "o": [
     "①②④",
     "①②③",
@@ -322,12 +322,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "肺靜脈回流完全異常（total anomalous pulmonary venous return）的病人，雖有不同程度的缺氧狀態 （desaturated），一般皆可以採用選擇性（elective）手術方式來處理，但有下列何種情況，則必須以 緊急性（emergent）手術方式處理？",
+   "q": "肺靜脈回流完全異常（total anomalous pulmonary venous return）的病人，雖有不同程度的缺氧狀態 （desaturated），一般皆可以採用選擇性（elective）手術方式來處理，但有下列何種情況，則必須以 緊急性（emergent）手術方式處理？",
    "o": [
-    "有混合型的回流路徑者",
-    "心上型（supracardiac type）肺靜脈回流完全異常",
-    "不論那一型，只要回流路徑有阻塞（obstructed）者",
-    "心內型（intracardiac type）肺靜脈回流完全異常，但不流入冠狀竇（coronary sinus）而是直接注入 右心房者"
+    "有混合型的回流路徑者",
+    "心上型（supracardiac type）肺靜脈回流完全異常",
+    "不論那一型，只要回流路徑有阻塞（obstructed）者",
+    "心內型（intracardiac type）肺靜脈回流完全異常，但不流入冠狀竇（coronary sinus）而是直接注入 右心房者"
    ],
    "a": 2,
    "exp": "✅ (C) 只要肺靜脈回流路徑有「阻塞」，肺靜脈壓急速升高造成嚴重肺水腫與缺氧，內科治療無效（連葉克膜也難救），必須「緊急手術」解除阻塞——這與型別無關。\n❌ (A) 混合型雖然手術複雜，但無阻塞時仍可擇期。\n❌ (B) 心上型是最常見的型態，無阻塞時可擇期手術。\n❌ (D) 心內型直接注入右心房者通常沒有阻塞，屬擇期手術。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Total anomalous pulmonary venous return: obstructed TAPVR is a surgical emergency）。"
@@ -336,12 +336,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列有關不停跳冠狀動脈繞道手術（off-pump coronary artery bypass grafting）之敘述，何者錯誤？",
+   "q": "下列有關不停跳冠狀動脈繞道手術（off-pump coronary artery bypass grafting）之敘述，何者錯誤？",
    "o": [
-    "可以降低手術後心房震顫",
+    "可以降低手術後心房震顫",
     "可以減少術中及術後的輸血",
-    "血液動力學不穩定之病人應優先考慮不停跳冠狀動脈繞道手術",
-    "合併有腎功能不良及肺氣腫的病人應優先考慮不停跳冠狀動脈繞道手術"
+    "血液動力學不穩定之病人應優先考慮不停跳冠狀動脈繞道手術",
+    "合併有腎功能不良及肺氣腫的病人應優先考慮不停跳冠狀動脈繞道手術"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤：血行動力學「不穩定」的病人反而不適合不停跳手術——手術中搬動心臟做吻合會進一步壓迫心室、使血壓崩潰，這類病人應在體外循環支持下進行。\n❌ (A) 正確：避免體外循環可降低術後心房顫動的發生率。\n❌ (B) 正確：不用體外循環可減少血液稀釋與凝血功能破壞，輸血量下降。\n❌ (D) 正確：腎功能不良與肺氣腫的病人最能從避免體外循環的全身發炎反應中獲益。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Off-pump CABG: indications and contraindications）。"
@@ -350,7 +350,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "此時下列那些治療方式對此男嬰有幫助？①Blalock-Taussig 分流術 ②心房中隔氣球造口術（balloon atrial septostomy） ③前列腺素靜脈注射（PGE1 infusion） ④肺動脈環縮術（PA banding）",
+   "q": "此時下列那些治療方式對此男嬰有幫助？①Blalock-Taussig 分流術 ②心房中隔氣球造口術（balloon atrial septostomy） ③前列腺素靜脈注射（PGE1 infusion） ④肺動脈環縮術（PA banding）",
    "o": [
     "①②",
     "②③",
@@ -359,7 +359,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 完全性大動脈轉位且沒有心室或心房中隔缺損時，體循環與肺循環完全平行——保命關鍵是「增加兩循環間的混合」：②心房中隔氣球造口術（Rashkind 術）製造心房交通，③前列腺素 E1 維持動脈導管開放。\n❌ (A) 含①，錯誤。\n❌ (C) 含①，錯誤。\n❌ (D) 含①④，錯誤。①的問題：Blalock-Taussig 分流是用來「增加肺血流」（法洛氏四重症等肺血流不足的病灶），本例肺血流並不缺乏。④的問題：肺動脈環縮術用於肺血流過多的病灶，此時做只會惡化缺氧。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（D-TGA: initial management）。",
-   "psg": "一位 3000 公克的男嬰，出生時就發現有發紺現象，經緊急作心臟超音波檢查，發現大動脈血管轉 位，並沒有肺動脈狹窄，左右兩心室發育良好，沒有心室中隔缺損，也沒有心房中隔缺損。"
+   "psg": "一位 3000 公克的男嬰，出生時就發現有發紺現象，經緊急作心臟超音波檢查，發現大動脈血管轉 位，並沒有肺動脈狹窄，左右兩心室發育良好，沒有心室中隔缺損，也沒有心房中隔缺損。"
   },
   {
    "n": 25,
@@ -374,28 +374,28 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 動脈轉換術（Jatene 手術）是目前完全性大動脈轉位的標準根治術式——把主動脈與肺動脈切斷互換並重新植入冠狀動脈，使左心室恢復為體循環心室，解剖與生理都得到矯正。\n❌ (A) 全腔靜脈肺動脈吻合是單心室循環（芬坦手術）的最終步驟，本例雙心室發育良好，不該走這條路。\n❌ (B) Rastelli 術式用於大動脈轉位「合併心室中隔缺損與肺動脈狹窄」者。\n❌ (D) 諾伍德手術用於左心發育不良症候群。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Arterial switch operation）。",
-   "psg": "一位 3000 公克的男嬰，出生時就發現有發紺現象，經緊急作心臟超音波檢查，發現大動脈血管轉 位，並沒有肺動脈狹窄，左右兩心室發育良好，沒有心室中隔缺損，也沒有心房中隔缺損。"
+   "psg": "一位 3000 公克的男嬰，出生時就發現有發紺現象，經緊急作心臟超音波檢查，發現大動脈血管轉 位，並沒有肺動脈狹窄，左右兩心室發育良好，沒有心室中隔缺損，也沒有心房中隔缺損。"
   },
   {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "要執行此項手術的時間點，最好在出生後 2 個星期內手術且最遲不要超過 6 個星期，其原因何在？",
+   "q": "要執行此項手術的時間點，最好在出生後 2 個星期內手術且最遲不要超過 6 個星期，其原因何在？",
    "o": [
     "心房中隔氣球造口術效果無法持久",
     "超過 6 個星期之後，左心室功能會退化，無法承擔體循環工作",
-    "超過 6 個星期之後，母體之抗體消失，易發生手術感染",
-    "2 個星期之內手術，冠狀動脈比較容易分離（dissection）"
+    "超過 6 個星期之後，母體之抗體消失，易發生手術感染",
+    "2 個星期之內手術，冠狀動脈比較容易分離（dissection）"
    ],
    "a": 1,
    "exp": "✅ (B) 在大動脈轉位中，左心室原本只需打進低阻力的肺循環——出生後隨著肺阻力下降，左心室會逐漸「退化」（心肌變薄）。超過 6 週再做動脈轉換，左心室已無法承擔體循環的高後負荷，術後會心衰竭（此時必須先做肺動脈環縮做「左心室訓練」）。\n❌ (A) 氣球造口的效果通常可維持數週到數月，不是限定手術時間的主因。\n❌ (C) 母源抗體與手術感染無此關聯。\n❌ (D) 冠狀動脈的移植難度與年齡並非如此線性相關。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Timing of arterial switch: left ventricular deconditioning）。",
-   "psg": "一位 3000 公克的男嬰，出生時就發現有發紺現象，經緊急作心臟超音波檢查，發現大動脈血管轉 位，並沒有肺動脈狹窄，左右兩心室發育良好，沒有心室中隔缺損，也沒有心房中隔缺損。"
+   "psg": "一位 3000 公克的男嬰，出生時就發現有發紺現象，經緊急作心臟超音波檢查，發現大動脈血管轉 位，並沒有肺動脈狹窄，左右兩心室發育良好，沒有心室中隔缺損，也沒有心房中隔缺損。"
   },
   {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列那種肺功能檢查數值最常被使用於術前手術風險的評估？",
+   "q": "下列那種肺功能檢查數值最常被使用於術前手術風險的評估？",
    "o": [
     "TLC（total lung capacity）",
     "FRC（functional residual capacity）",
@@ -409,7 +409,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "肺癌病人出現惡性肋膜腔積液（malignant pleural effusion），在 TNM 分期中，至少是屬於那一期？",
+   "q": "肺癌病人出現惡性肋膜腔積液（malignant pleural effusion），在 TNM 分期中，至少是屬於那一期？",
    "o": [
     "ⅡA",
     "ⅡB",
@@ -423,10 +423,10 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "對於食道的主要血液供應，下列何者錯誤？",
+   "q": "對於食道的主要血液供應，下列何者錯誤？",
    "o": [
-    "上甲狀腺動脈",
-    "下甲狀腺動脈",
+    "上甲狀腺動脈",
+    "下甲狀腺動脈",
     "胸主動脈",
     "左胃動脈"
    ],
@@ -437,12 +437,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列何者非氣胸手術適應症？",
+   "q": "下列何者非氣胸手術適應症？",
    "o": [
-    "復發性氣胸",
-    "合併大量血胸",
-    "插完胸管後立即追蹤的 X 光呈現肺塌陷",
-    "張力性氣胸"
+    "復發性氣胸",
+    "合併大量血胸",
+    "插完胸管後立即追蹤的 X 光呈現肺塌陷",
+    "張力性氣胸"
    ],
    "a": 2,
    "exp": "✅ (C) 不是手術適應症：剛放完胸管的追蹤 X 光上肺還沒完全撐開很常見（需要時間排氣），只要引流通暢就繼續觀察——真正的適應症是「持續漏氣超過 5–7 天」或「肺持續無法擴張」。\n❌ (A) 是適應症：同側復發性氣胸。\n❌ (B) 是適應症：合併大量血胸須開胸止血。\n❌ (D) 是適應症：張力性氣胸雖先針刺減壓與放胸管，但若源自須處理的病灶（如巨大肺氣泡）仍需手術。\n📚 出處：BTS Pleural Disease Guideline；Sabiston, 21st ed.（Indications for surgery in pneumothorax）。"
@@ -451,7 +451,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "就解剖位置而言，食道有三個狹窄部位，下列何者錯誤？",
+   "q": "就解剖位置而言，食道有三個狹窄部位，下列何者錯誤？",
    "o": [
     "cricopharyngeus muscle 處",
     "食道與左主支氣管交會處",
@@ -465,10 +465,10 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Pseudomyxoma peritonei 通常是由何處之腫瘤破裂引起？",
+   "q": "Pseudomyxoma peritonei 通常是由何處之腫瘤破裂引起？",
    "o": [
     "胃（stomach）",
-    "闌尾或卵巢（appendix or ovary）",
+    "闌尾或卵巢（appendix or ovary）",
     "空腸（jejunum）",
     "迴腸（ileum）"
    ],
@@ -479,12 +479,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是腹腔鏡手術與傳統開腹手術的主要差別？",
+   "q": "下列何者不是腹腔鏡手術與傳統開腹手術的主要差別？",
    "o": [
     "傷口較小",
     "術後止痛藥需要較少",
     "手術較快",
-    "復原較快"
+    "復原較快"
    ],
    "a": 2,
    "exp": "✅ (C) 不是主要差別：腹腔鏡手術的「手術時間」通常與開腹相當甚至更長（尤其學習曲線期間）——它的優勢在於術後恢復，而非台上速度。\n❌ (A) 是差別：只有數個小切口。\n❌ (B) 是差別：術後疼痛較輕，止痛藥用量減少。\n❌ (D) 是差別：住院天數短、恢復日常活動快。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Minimally invasive surgery: outcomes）。"
@@ -493,12 +493,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "一位 30 歲男性，因急性膽囊炎在某醫學中心接受腹腔鏡膽囊切除治療，出院後一週上腹不適，但無反 彈痛，輕微黃疸，被送回原醫院急診部，抽血檢查結果：白血球 15000 /mm3，血清胰臟酵素正常， AST 及 ALT 均在正常值兩倍內，血清總膽色素 2.2 mg/dL，直接型膽色素 1.5 mg/dL，經腹部超音波 檢查發現肝內膽管粗細正常，但在肝臟下緣有直徑 15 公分大之無回音區，則第一時間應考慮如何處 理最為恰當？",
+   "q": "一位 30 歲男性，因急性膽囊炎在某醫學中心接受腹腔鏡膽囊切除治療，出院後一週上腹不適，但無反 彈痛，輕微黃疸，被送回原醫院急診部，抽血檢查結果：白血球 15000 /mm3，血清胰臟酵素正常， AST 及 ALT 均在正常值兩倍內，血清總膽色素 2.2 mg/dL，直接型膽色素 1.5 mg/dL，經腹部超音波 檢查發現肝內膽管粗細正常，但在肝臟下緣有直徑 15 公分大之無回音區，則第一時間應考慮如何處 理最為恰當？",
    "o": [
     "此為腸道因手術穿孔，需緊急開腹手術修補",
-    "此為總膽管截斷，需安排 PTCD 引流",
-    "此為術後膽汁滲漏，可先電腦斷層影像導引下放置引流管先行引流",
-    "此為術後膽囊管斷端滲漏，應進行手術重新將斷端夾好"
+    "此為總膽管截斷，需安排 PTCD 引流",
+    "此為術後膽汁滲漏，可先電腦斷層影像導引下放置引流管先行引流",
+    "此為術後膽囊管斷端滲漏，應進行手術重新將斷端夾好"
    ],
    "a": 2,
    "exp": "✅ (C) 腹腔鏡膽囊切除後一週出現上腹不適、輕度直接型膽紅素上升、肝內膽管不擴張，而肝下有 15 公分的無回音區——這是術後「膽汁滲漏」形成的膽汁瘤，第一步是影像導引下經皮引流（之後再視情況做內視鏡逆行性膽胰管攝影放支架）。\n❌ (A) 腸穿孔會有明顯腹膜炎徵象與游離空氣，本例無反彈痛。\n❌ (B) 總膽管截斷會造成肝內膽管明顯擴張與深度黃疸，本例膽管粗細正常。\n❌ (D) 在急性期直接開刀處理斷端，不如先引流控制感染再處理，是較差的第一步。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Bile leak after cholecystectomy）。"
@@ -507,12 +507,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "對於胰島素瘤（insulinoma），下列敘述何者錯誤？",
+   "q": "對於胰島素瘤（insulinoma），下列敘述何者錯誤？",
    "o": [
-    "神經症狀如精神混亂、視覺模糊，異常行為很常見",
-    "交感神經症狀如心悸、手部抖動很常見",
-    "可以使用 selective arterial calcium stimulation 及肝靜脈血測定胰島素值來定位腫瘤",
-    "皮膚病變 necrolytic migratory erythema 很常見"
+    "神經症狀如精神混亂、視覺模糊，異常行為很常見",
+    "交感神經症狀如心悸、手部抖動很常見",
+    "可以使用 selective arterial calcium stimulation 及肝靜脈血測定胰島素值來定位腫瘤",
+    "皮膚病變 necrolytic migratory erythema 很常見"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤：壞死性遊走性紅斑是「升糖素瘤」的皮膚特徵，不是胰島素瘤。\n❌ (A) 正確：低血糖造成的神經低糖症狀（混亂、視力模糊、行為異常、癲癇）很常見。\n❌ (B) 正確：低血糖引發的交感反應（心悸、發抖、盜汗）同樣常見。\n❌ (C) 正確：選擇性動脈鈣刺激合併肝靜脈取樣是定位小型胰島素瘤的有效方法。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Insulinoma; glucagonoma）。"
@@ -521,12 +521,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "一位 80 歲男性，因昨日開始有腹脹及嘔吐的症狀來急診就診，病人表示之前也有過幾次類似的症狀， 身體診查顯示體溫為 36℃，呼吸每分鐘 16 下，心跳每分鐘 80 下，腹部檢查顯示下腹有一開刀的疤 痕、腹部脹大（distended）、無壓痛（tenderness）的症狀，放置鼻胃管後，病人自覺症狀改善，追 蹤的影像學檢查如下圖，下列敘述何者錯誤？",
+   "q": "一位 80 歲男性，因昨日開始有腹脹及嘔吐的症狀來急診就診，病人表示之前也有過幾次類似的症狀， 身體診查顯示體溫為 36℃，呼吸每分鐘 16 下，心跳每分鐘 80 下，腹部檢查顯示下腹有一開刀的疤 痕、腹部脹大（distended）、無壓痛（tenderness）的症狀，放置鼻胃管後，病人自覺症狀改善，追 蹤的影像學檢查如下圖，下列敘述何者錯誤？",
    "o": [
-    "病人可能有缺水（dehydration）狀況，需給予輸液補充（fluid resuscitation）及監測尿量",
-    "病人需要大量給予水分時，可以考慮放置中央靜脈導管（central venous catheter）以監測水分給予 的狀況",
-    "若出現腹部疼痛或 peritoneal sign，則表示有腸壞死的可能性",
-    "支持性療法（supportive care）不適用於這位病人"
+    "病人可能有缺水（dehydration）狀況，需給予輸液補充（fluid resuscitation）及監測尿量",
+    "病人需要大量給予水分時，可以考慮放置中央靜脈導管（central venous catheter）以監測水分給予 的狀況",
+    "若出現腹部疼痛或 peritoneal sign，則表示有腸壞死的可能性",
+    "支持性療法（supportive care）不適用於這位病人"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤：本例是腹部手術後沾黏造成的「部分性」小腸阻塞（放鼻胃管後症狀改善、無腹膜炎徵象、生命徵象穩定）——支持性療法（禁食、鼻胃管減壓、輸液與電解質矯正）正是首選，約七成可免於手術。\n❌ (A) 正確：嘔吐與腸腔積液造成脫水，需輸液並以尿量監測復甦是否足夠。\n❌ (B) 正確：高齡病人需大量輸液時，中央靜脈導管有助於監測與給藥。\n❌ (C) 正確：出現持續腹痛、壓痛或腹膜刺激徵象，代表可能已絞窄壞死，須緊急手術。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Adhesive small bowel obstruction: nonoperative management）。",
@@ -536,11 +536,11 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "關於消化性潰瘍手術之方法，下列敘述何者正確？",
+   "q": "關於消化性潰瘍手術之方法，下列敘述何者正確？",
    "o": [
-    "truncal vagotomy 一般不需要同時施行 pyloroplasty 手術",
-    "highly selective vagotomy 要同時切除支配 gastric antrum 的迷走神經",
-    "所謂 Billroth I procedure 指的是將切掉 antrum 的胃與近端空腸吻合",
+    "truncal vagotomy 一般不需要同時施行 pyloroplasty 手術",
+    "highly selective vagotomy 要同時切除支配 gastric antrum 的迷走神經",
+    "所謂 Billroth I procedure 指的是將切掉 antrum 的胃與近端空腸吻合",
     "對於太大的胃潰瘍，可以考慮做 truncal vagotomy 及 antrectomy"
    ],
    "a": 3,
@@ -550,11 +550,11 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "膽道出血（hemobilia）發生的原因，由過去的外傷性為主，慢慢轉變成醫源性（iatrogenic），下列 敘述何者最不適當？",
+   "q": "膽道出血（hemobilia）發生的原因，由過去的外傷性為主，慢慢轉變成醫源性（iatrogenic），下列 敘述何者最不適當？",
    "o": [
-    "以動脈出血為主要原因，而肝門靜脈出血則少見且容易自動止血",
-    "手術治療是最佳止血方式，血管栓塞及保守治療只有輔助角色",
-    "臨床症狀有典型三項：上腹痛、上消化道出血、黃疸",
+    "以動脈出血為主要原因，而肝門靜脈出血則少見且容易自動止血",
+    "手術治療是最佳止血方式，血管栓塞及保守治療只有輔助角色",
+    "臨床症狀有典型三項：上腹痛、上消化道出血、黃疸",
     "影像診斷工具有內視鏡、電腦斷層、血管攝影等"
    ],
    "a": 1,
@@ -564,12 +564,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "關於急性闌尾炎（acute appendicitis）臨床診斷及治療之敘述，下列何者不適當？",
+   "q": "關於急性闌尾炎（acute appendicitis）臨床診斷及治療之敘述，下列何者不適當？",
    "o": [
-    "腹部超音波優點是高敏感性（sensitivity）及特異性（specificity），缺點是其正確性倚賴施行者之 經驗（operator-dependent）",
-    "電腦斷層具有高敏感性（sensitivity）（90%）及特異性（specificity）（85%），且又可降低陰性 闌尾切除比率（negative appendectomy），是目前診斷闌尾炎之必要工具",
-    "最常分離出之細菌為 Escherichia coli 及 Bacteroides",
-    "經腹腔鏡闌尾切除（laparoscopic appendectomy）可以提供較短術後恢復時間及傷口美觀，且對於 可能破裂之闌尾炎，經審慎評估後也可嘗試使用"
+    "腹部超音波優點是高敏感性（sensitivity）及特異性（specificity），缺點是其正確性倚賴施行者之 經驗（operator-dependent）",
+    "電腦斷層具有高敏感性（sensitivity）（90%）及特異性（specificity）（85%），且又可降低陰性 闌尾切除比率（negative appendectomy），是目前診斷闌尾炎之必要工具",
+    "最常分離出之細菌為 Escherichia coli 及 Bacteroides",
+    "經腹腔鏡闌尾切除（laparoscopic appendectomy）可以提供較短術後恢復時間及傷口美觀，且對於 可能破裂之闌尾炎，經審慎評估後也可嘗試使用"
    ],
    "a": 1,
    "exp": "✅ (B) 不適當：急性闌尾炎「主要是臨床診斷」——電腦斷層雖敏感度與特異度都超過九成，但屬輔助工具（用於診斷不明確者），不能說是「必要」工具；對年輕女性與兒童更應優先考慮超音波以避免輻射。\n❌ (A) 適當：超音波無輻射，但高度依賴操作者經驗。\n❌ (C) 適當：大腸桿菌與脆弱擬桿菌是最常分離出的菌。\n❌ (D) 適當：腹腔鏡闌尾切除恢復快、傷口小，破裂性闌尾炎經評估後也可施行。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Acute appendicitis: diagnosis）。"
@@ -578,11 +578,11 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "李老太太今年 83 歲，主訴昨晚上廁所後，其右腹股溝有一腫塊，接著肚子腫脹，就診前曾嘔吐一次， 且昨晚至今無排氣情形。觸診時發現右側腹股溝韌帶下緣有一個 2 公分突出物，其腹部 KUB 如下圖， 考慮其年紀、性別及臨床，最有可能之診斷為何？",
+   "q": "李老太太今年 83 歲，主訴昨晚上廁所後，其右腹股溝有一腫塊，接著肚子腫脹，就診前曾嘔吐一次， 且昨晚至今無排氣情形。觸診時發現右側腹股溝韌帶下緣有一個 2 公分突出物，其腹部 KUB 如下圖， 考慮其年紀、性別及臨床，最有可能之診斷為何？",
    "o": [
-    "急性闌尾炎（acute appendicitis）合併破裂",
+    "急性闌尾炎（acute appendicitis）合併破裂",
     "骨盆腔發炎（pelvic inflammatory disease）",
-    "右側股疝氣（femoral hernia）合併腸阻塞",
+    "右側股疝氣（femoral hernia）合併腸阻塞",
     "升結腸腫瘤（ascending colon cancer）"
    ],
    "a": 2,
@@ -593,12 +593,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "承上題，病人就診時口渴且尿少、顏色深，則下列治療何者須優先給予？",
+   "q": "承上題，病人就診時口渴且尿少、顏色深，則下列治療何者須優先給予？",
    "o": [
-    "鼻胃管置入並減壓（decompression）及充足之靜脈輸液治療",
-    "立刻將病人推進開刀房接受手術，無須等待，以避免小腸壞死",
+    "鼻胃管置入並減壓（decompression）及充足之靜脈輸液治療",
+    "立刻將病人推進開刀房接受手術，無須等待，以避免小腸壞死",
     "給予廣泛性抗生素並照會婦產科醫師",
-    "給予靜脈注射促腸蠕動劑及灌腸（enema）治療"
+    "給予靜脈注射促腸蠕動劑及灌腸（enema）治療"
    ],
    "a": 0,
    "exp": "✅ (A) 口渴、尿少且顏色深代表明顯脫水——腸阻塞的病人第一步是「鼻胃管減壓＋積極靜脈輸液」矯正血容積與電解質，同時持續評估有無絞窄徵象。\n❌ (B) 沒有腹膜炎徵象時不需立刻開刀；而且在嚴重脫水未矯正前貿然麻醉，反而危險。\n❌ (C) 沒有感染或婦科病灶的證據。\n❌ (D) 機械性阻塞時給促蠕動劑與灌腸會增加腸內壓，可能導致穿孔，是禁忌。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Initial management of bowel obstruction）。",
@@ -608,7 +608,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "一位 45 歲女性，甲狀腺機能亢進接受 propylthiouracil 治療半年，因有過敏同時給 prednisolone（5 mg） 每天兩顆，病人接受甲狀腺右葉全切除及左葉次全切除。第二天病人體溫為 38.3℃，全身無力，血 壓較低，下列檢查何者對診斷最有幫助？",
+   "q": "一位 45 歲女性，甲狀腺機能亢進接受 propylthiouracil 治療半年，因有過敏同時給 prednisolone（5 mg） 每天兩顆，病人接受甲狀腺右葉全切除及左葉次全切除。第二天病人體溫為 38.3℃，全身無力，血 壓較低，下列檢查何者對診斷最有幫助？",
    "o": [
     "血中 T3",
     "血中 T4",
@@ -622,7 +622,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "承上題，上述病人應給予下列那些治療：①0.9%鹽水 ②hydrocortisone ③甲狀腺素 ④5%葡萄糖 液（dextrose）：",
+   "q": "承上題，上述病人應給予下列那些治療：①0.9%鹽水 ②hydrocortisone ③甲狀腺素 ④5%葡萄糖 液（dextrose）：",
    "o": [
     "①②③",
     "②③④",
@@ -636,11 +636,11 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是罹患乳癌的危險因子？",
+   "q": "下列何者不是罹患乳癌的危險因子？",
    "o": [
     "40 歲懷孕生第一胎小孩",
-    "帶有 BRCA1 基因之變異",
-    "曾罹患乳房纖維腺瘤（fibroadenoma）",
+    "帶有 BRCA1 基因之變異",
+    "曾罹患乳房纖維腺瘤（fibroadenoma）",
     "乳腺非典型性管道增生（atypical ductal hyperplasia）"
    ],
    "a": 2,
@@ -650,12 +650,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "有關 fine needle aspiration cytology（FNAC），下列敘述何者錯誤？",
+   "q": "有關 fine needle aspiration cytology（FNAC），下列敘述何者錯誤？",
    "o": [
     "FNAC 可能有偽陽性",
     "FNAC 可能有偽陰性",
     "FNAC 無法分辨 in situ（non-invasive）cancer 與 invasive cancer",
-    "FNAC 結果為陽性且乳房 X 光攝影為 BI-RADS category 4 以上，即可確診為乳癌並切除全乳房"
+    "FNAC 結果為陽性且乳房 X 光攝影為 BI-RADS category 4 以上，即可確診為乳癌並切除全乳房"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤：細針抽吸細胞學只能看細胞形態，無法判斷是否有間質侵犯——不能單憑它就決定做全乳房切除，必須先以粗針切片取得組織學診斷（含侵犯與否、受體狀態）。\n❌ (A) 正確：有偽陽性的可能（雖然比例低）。\n❌ (B) 正確：取樣誤差可造成偽陰性，臨床高度懷疑時不可因陰性而排除。\n❌ (C) 正確：無法區分原位癌與侵犯癌，正是它最大的限制。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Breast biopsy techniques）。"
@@ -664,7 +664,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "膽道閉鎖（biliary atresia）的病人接受過葛西氏手術（Kasai operation）後的用藥不包括：",
+   "q": "膽道閉鎖（biliary atresia）的病人接受過葛西氏手術（Kasai operation）後的用藥不包括：",
    "o": [
     "steroid",
     "cyclosporine",
@@ -678,12 +678,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "有關 Meckel's diverticulum 常見的倂發症，下列何者錯誤？",
+   "q": "有關 Meckel's diverticulum 常見的倂發症，下列何者錯誤？",
    "o": [
     "出血",
     "發炎",
-    "腸阻塞",
-    "惡性變化"
+    "腸阻塞",
+    "惡性變化"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤：美克爾憩室發生惡性變化（類癌、胃腸道基質瘤）極為罕見，不算「常見」併發症。\n❌ (A) 常見：異位胃黏膜分泌胃酸造成鄰近潰瘍出血，是兒童無痛性大量下消化道出血最常見的原因。\n❌ (B) 常見：憩室炎的表現與闌尾炎極為相似。\n❌ (C) 常見：可因腸套疊、扭轉或索帶造成腸阻塞。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Meckel's diverticulum: rule of 2s and complications）。"
@@ -692,7 +692,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "有關腹壁缺損（abdominal wall defect）的敘述，下列何者正確？①臍膨出（omphalocele）的腹壁缺口 較大 ②裂腹畸形（gastroschisis）較常合併染色體異常 ③肝臟膨出較常見於臍膨出（omphalocele） ④裂腹畸形（gastroschisis）具有包囊（sac），而臍膨出（omphalocele）則否",
+   "q": "有關腹壁缺損（abdominal wall defect）的敘述，下列何者正確？①臍膨出（omphalocele）的腹壁缺口 較大 ②裂腹畸形（gastroschisis）較常合併染色體異常 ③肝臟膨出較常見於臍膨出（omphalocele） ④裂腹畸形（gastroschisis）具有包囊（sac），而臍膨出（omphalocele）則否",
    "o": [
     "②③",
     "①③",
@@ -708,10 +708,10 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "type": "single",
    "q": "關於下消化道出血（LGI bleeding）的敘述，何者錯誤？",
    "o": [
-    "治療下消化道出血的首要目標是穩定心跳及血壓",
+    "治療下消化道出血的首要目標是穩定心跳及血壓",
     "當患者的生命徵象穩定時，應該尋找出血位置",
-    "手術是挽救患者唯一的治療方法",
-    "血管攝影（angiography）可以用於尋找出血位置及治療"
+    "手術是挽救患者唯一的治療方法",
+    "血管攝影（angiography）可以用於尋找出血位置及治療"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤：下消化道出血約有八成會自行停止，主力治療是「內視鏡止血」與「血管栓塞」，手術只保留給出血無法控制或反覆大量出血者——絕不是唯一的方法。\n❌ (A) 正確：先穩定生命徵象（輸液、輸血）永遠是第一步。\n❌ (B) 正確：穩定後才做大腸鏡、血管攝影或核醫掃描定位出血點。\n❌ (D) 正確：血管攝影可同時診斷與栓塞治療。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Lower GI bleeding: management）。"
@@ -720,12 +720,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "一位兩個月大的孩童，自出生後即被發現在右側胸鎖乳突肌之下三分之一處的前緣有一小孔，會流 出透明黏液，最可能的診斷為：",
+   "q": "一位兩個月大的孩童，自出生後即被發現在右側胸鎖乳突肌之下三分之一處的前緣有一小孔，會流 出透明黏液，最可能的診斷為：",
    "o": [
-    "第一對鰓裂瘻管（branchial cleft fistula）",
-    "第二對鰓裂瘻管（branchial cleft fistula）",
-    "第三對鰓裂瘻管（branchial cleft fistula）",
-    "第四對鰓裂瘻管（branchial cleft fistula）"
+    "第一對鰓裂瘻管（branchial cleft fistula）",
+    "第二對鰓裂瘻管（branchial cleft fistula）",
+    "第三對鰓裂瘻管（branchial cleft fistula）",
+    "第四對鰓裂瘻管（branchial cleft fistula）"
    ],
    "a": 1,
    "exp": "✅ (B) 開口在「胸鎖乳突肌前緣下三分之一」的頸部側面瘻管，是第二鰓裂異常——這也是所有鰓裂異常中最常見的一型（約九成）。\n❌ (A) 第一鰓裂異常的開口在耳下、下頜角附近，與外耳道相關。\n❌ (C) 第三鰓裂異常罕見，開口位置較低且瘻管走向甲狀舌骨膜與梨狀窩。\n❌ (D) 第四鰓裂異常極罕見，常以左側反覆化膿性甲狀腺炎表現。\n📚 出處：Cummings Otolaryngology, 7th ed.（Branchial cleft anomalies）。"
@@ -734,12 +734,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "關於大腸直腸穿刺傷（penetrating colorectal injury）的敘述，下列何者錯誤？",
+   "q": "關於大腸直腸穿刺傷（penetrating colorectal injury）的敘述，下列何者錯誤？",
    "o": [
-    "大腸直腸穿刺傷的處理必須考慮受傷的機制、受傷後到外科手術間的時間延遲、病人腹膜腔內所 受到感染的程度",
-    "直接修復（primary repair）穿刺傷只適用於生命徵象穩定且傷害及感染程度較輕的病人",
-    "所有伴隨有腸繫膜內血管損傷的患者都可以進行直接修復（primary repair）",
-    "直腸穿刺傷的直接修復（primary repair）比大腸的穿刺傷修復困難，且大部分的直腸穿刺傷都伴隨 著相當程度的感染，也因此經常需要人工肛門來輔助治療"
+    "大腸直腸穿刺傷的處理必須考慮受傷的機制、受傷後到外科手術間的時間延遲、病人腹膜腔內所 受到感染的程度",
+    "直接修復（primary repair）穿刺傷只適用於生命徵象穩定且傷害及感染程度較輕的病人",
+    "所有伴隨有腸繫膜內血管損傷的患者都可以進行直接修復（primary repair）",
+    "直腸穿刺傷的直接修復（primary repair）比大腸的穿刺傷修復困難，且大部分的直腸穿刺傷都伴隨 著相當程度的感染，也因此經常需要人工肛門來輔助治療"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤：伴隨腸繫膜血管損傷代表該段腸道血流可能不足——在血流未確認良好的情況下做直接修補，吻合處會壞死滲漏，這類病人多需切除該段腸道甚至做腸造口。\n❌ (A) 正確：受傷機轉、延遲時間與污染程度是決定修補或造口的三大考量。\n❌ (B) 正確：直接修補適用於生命徵象穩定、污染輕微、無大量輸血需求者。\n❌ (D) 正確：直腸位於骨盆深部、多為腹膜外，修補困難且污染重，常需近端轉流性造口。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Colorectal trauma）。"
@@ -748,12 +748,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "關於肛門上皮樣細胞癌（anal epidermoid carcinoma）的敘述，下列何者錯誤？",
+   "q": "關於肛門上皮樣細胞癌（anal epidermoid carcinoma）的敘述，下列何者錯誤？",
    "o": [
-    "其細胞種類不同於直腸癌（rectal cancer）",
-    "放射線治療合併化學治療（chemoradiation）是主要治療",
-    "腹部會陰聯合切除術（abdominoperineal resection）是轉移性病況（metastatic disease）時的治療首選",
-    "鼠蹊部淋巴腺是可能的轉移位置，且發生此處轉移時，通常患者的預後較為不好"
+    "其細胞種類不同於直腸癌（rectal cancer）",
+    "放射線治療合併化學治療（chemoradiation）是主要治療",
+    "腹部會陰聯合切除術（abdominoperineal resection）是轉移性病況（metastatic disease）時的治療首選",
+    "鼠蹊部淋巴腺是可能的轉移位置，且發生此處轉移時，通常患者的預後較為不好"
    ],
    "void": true,
    "a": 0,
@@ -763,12 +763,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "關於微創手術（minimally invasive surgery）的敘述，下列何者錯誤？",
+   "q": "關於微創手術（minimally invasive surgery）的敘述，下列何者錯誤？",
    "o": [
-    "微創手術的好處包括減少術後疼痛及腸道功能恢復較快，因此改善了大腸癌患者術後的生活品質",
-    "微創手術的運用並不會不利於大腸癌的治療",
+    "微創手術的好處包括減少術後疼痛及腸道功能恢復較快，因此改善了大腸癌患者術後的生活品質",
+    "微創手術的運用並不會不利於大腸癌的治療",
     "微創手術無法像傳統開腹手術一樣有清楚的手術視野",
-    "隨著微創手術訓練的進展，腹腔鏡手術的普及性已逐年提高"
+    "隨著微創手術訓練的進展，腹腔鏡手術的普及性已逐年提高"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤：腹腔鏡的鏡頭具放大效果並可深入骨盆等狹窄空間，視野往往比開腹「更清楚」（尤其骨盆深部的全直腸繫膜切除）。\n❌ (A) 正確：術後疼痛少、腸功能恢復快、住院短。\n❌ (B) 正確：多項大型試驗（COST、COLOR、CLASICC）證實腹腔鏡與開腹在大腸癌的存活與復發率相當。\n❌ (D) 正確：隨著訓練與器械進步，普及率逐年上升。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Laparoscopic colectomy for cancer）。"
@@ -777,11 +777,11 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "40 歲成人在下列何種情況，不需要優先選擇做大腸纖維內視鏡檢查？",
+   "q": "40 歲成人在下列何種情況，不需要優先選擇做大腸纖維內視鏡檢查？",
    "o": [
-    "大便潛血反應陽性者",
+    "大便潛血反應陽性者",
     "有大腸癌家族史者",
-    "長期便秘者",
+    "長期便秘者",
     "有大腸瘜肉（polyp）病史者"
    ],
    "a": 2,
@@ -791,12 +791,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是機器手臂輔助內視鏡手術的特點？",
+   "q": "下列何者不是機器手臂輔助內視鏡手術的特點？",
    "o": [
     "二維平面視野",
     "可以消除主刀者手術時手部晃動",
-    "主刀者不需助手幫忙，可以自己調整鏡頭方向",
-    "手術器械可以進入狹小空間，進行角度困難的動作"
+    "主刀者不需助手幫忙，可以自己調整鏡頭方向",
+    "手術器械可以進入狹小空間，進行角度困難的動作"
    ],
    "a": 0,
    "exp": "✅ (A) 不是特點：機器手臂系統提供的是「三維立體」高解析視野——二維平面是傳統腹腔鏡的限制，正是機器手臂要克服的缺點。\n❌ (B) 是特點：系統會過濾操作者的手部生理性震顫。\n❌ (C) 是特點：主刀者可自行控制鏡頭，視野穩定不需扶鏡助手。\n❌ (D) 是特點：腕式器械有七個自由度，可在狹窄空間做大角度縫合。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Robotic surgery: advantages）。"
@@ -805,12 +805,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "有關內生軟骨瘤（enchondroma）之敘述，下列何者錯誤？",
+   "q": "有關內生軟骨瘤（enchondroma）之敘述，下列何者錯誤？",
    "o": [
-    "常見於手或腳的近端指（趾）骨",
+    "常見於手或腳的近端指（趾）骨",
     "所謂 Maffucci’s syndrome 是指多發性內生軟骨瘤造成肢體變形",
-    "常造成病理性骨折",
-    "侵犯長骨時，在 X 光片下內含物可見到鈣化點"
+    "常造成病理性骨折",
+    "侵犯長骨時，在 X 光片下內含物可見到鈣化點"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤：多發性內生軟骨瘤造成肢體變形的是「奧利爾氏病」（Ollier disease）；馬富奇症候群是多發性內生軟骨瘤「合併軟組織血管瘤」，且惡性轉變風險更高。\n❌ (A) 正確：手足的短管狀骨（近端指骨最多）是最好發部位。\n❌ (C) 正確：骨皮質變薄，輕微外力即造成病理性骨折，常是初次發現的原因。\n❌ (D) 正確：侵犯長骨時 X 光可見特徵性的爆米花狀或環弧狀軟骨鈣化。\n📚 出處：WHO Classification of Tumours of Soft Tissue and Bone；Rockwood and Green's, 9th ed.。"
@@ -819,11 +819,11 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "有關以雙磷酸鹽藥物治療骨質疏鬆症之敘述，下列何者錯誤？",
+   "q": "有關以雙磷酸鹽藥物治療骨質疏鬆症之敘述，下列何者錯誤？",
    "o": [
     "主要與骨骼中羥基磷灰石（hydroxyapatite）結合",
-    "已證實可有效增加骨質密度",
-    "不須合併使用鈣片及維生素 D",
+    "已證實可有效增加骨質密度",
+    "不須合併使用鈣片及維生素 D",
     "有預防再次骨折的功效"
    ],
    "a": 2,
@@ -833,12 +833,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "關於開放性骨折（open fracture），下列敘述何者錯誤？",
+   "q": "關於開放性骨折（open fracture），下列敘述何者錯誤？",
    "o": [
-    "依據 Gustilo-Anderson 的分類，骨折處傷口大於 10 公分，同時合併嚴重軟組織及血管損傷時，屬 於第 II 型開放性骨折（type II open fracture）",
-    "開放性骨折（open fracture）的病人送達急診室時，應立即投予適當的抗生素治療",
-    "較大傷口的開放性骨折（open fracture）應儘速至手術室中進行徹底的清洗及清創，不建議在急診 室進行傷口探查（exploration of the wounds）",
-    "第 I 型開放性骨折（type I open fracture）的傷口通常可進行初級縫合（primary closure）；第 III 型 開放性骨折（type III open fracture）的傷口則不應進行初級縫合（primary closure）"
+    "依據 Gustilo-Anderson 的分類，骨折處傷口大於 10 公分，同時合併嚴重軟組織及血管損傷時，屬 於第 II 型開放性骨折（type II open fracture）",
+    "開放性骨折（open fracture）的病人送達急診室時，應立即投予適當的抗生素治療",
+    "較大傷口的開放性骨折（open fracture）應儘速至手術室中進行徹底的清洗及清創，不建議在急診 室進行傷口探查（exploration of the wounds）",
+    "第 I 型開放性骨折（type I open fracture）的傷口通常可進行初級縫合（primary closure）；第 III 型 開放性骨折（type III open fracture）的傷口則不應進行初級縫合（primary closure）"
    ],
    "a": 0,
    "exp": "✅ (A) 錯誤：傷口大於 10 公分並合併嚴重軟組織與血管損傷，屬「第 III 型」（其中合併需修補的動脈損傷者為 IIIC）——第 II 型是傷口 1–10 公分且無廣泛軟組織損傷。\n❌ (B) 正確：開放性骨折應在到院後盡快（一小時內）給予抗生素，這是降低感染率最重要的措施。\n❌ (C) 正確：急診室探查傷口只會增加污染，應在手術室徹底清創沖洗。\n❌ (D) 正確：第 I 型可一期縫合；第 III 型污染嚴重，應開放引流待二次評估。\n📚 出處：Rockwood and Green's Fractures in Adults, 9th ed.（Gustilo-Anderson classification and management）。"
@@ -847,12 +847,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "一位 35 歲男性從高處跌落，造成第七、八胸椎骨折脫位及脊髓損傷，導致雙側下肢癱瘓，肌力 0 分。 下列那一項徵象存在時，日後神經功能恢復預後最佳？",
+   "q": "一位 35 歲男性從高處跌落，造成第七、八胸椎骨折脫位及脊髓損傷，導致雙側下肢癱瘓，肌力 0 分。 下列那一項徵象存在時，日後神經功能恢復預後最佳？",
    "o": [
     "踝陣攣現象（ankle clonus）",
     "巴氏反射現象（Babinski's sign）",
     "深層肌腱反射（deep tendon reflex）增強",
-    "薦髓機能保留（sacral sparing）"
+    "薦髓機能保留（sacral sparing）"
    ],
    "a": 3,
    "exp": "✅ (D) 薦髓機能保留（肛門周圍感覺存在、肛門括約肌可自主收縮、深部肛門壓覺存在）代表脊髓「不完全」損傷——這是預後最重要的指標，日後仍有相當的恢復機會。\n❌ (A) 踝陣攣只代表上運動神經元徵象，是脊髓休克結束的表現，與恢復程度無關。\n❌ (B) 巴賓斯基徵象同理，不代表功能會恢復。\n❌ (C) 深部肌腱反射增強同樣只反映上運動神經元病變，不是預後指標。\n📚 出處：ASIA Impairment Scale；Rockwood and Green's, 9th ed.（Spinal cord injury: sacral sparing）。"
@@ -861,7 +861,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "剝離性骨軟骨炎（osteochondritis dissecans）可在許多關節部位發生，下列何處最少發生此症？",
+   "q": "剝離性骨軟骨炎（osteochondritis dissecans）可在許多關節部位發生，下列何處最少發生此症？",
    "o": [
     "肘關節",
     "肩關節",
@@ -875,7 +875,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "50 歲的陳先生是位網球愛好者，他最近為了準備公司企業盃網球賽，連續 2 週密集參加網球集訓。 結果他發覺肘關節外側疼痛，特別是手部用力握拳、或是腕部用力向背側屈曲（wrist extension）這 些動作，症狀特別嚴重。陳先生最可能傷到那條肌腱？",
+   "q": "50 歲的陳先生是位網球愛好者，他最近為了準備公司企業盃網球賽，連續 2 週密集參加網球集訓。 結果他發覺肘關節外側疼痛，特別是手部用力握拳、或是腕部用力向背側屈曲（wrist extension）這 些動作，症狀特別嚴重。陳先生最可能傷到那條肌腱？",
    "o": [
     "橈側屈腕肌（flexor carpi radialis muscle）",
     "深屈指肌（flexor digitorum profundus muscle）",
@@ -889,12 +889,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "有關成骨不全症（osteogenesis imperfecta）之敘述，下列何者錯誤？",
+   "q": "有關成骨不全症（osteogenesis imperfecta）之敘述，下列何者錯誤？",
    "o": [
     "均屬於體染色體隱性（autosomal recessive）遺傳疾病",
     "大都源於第一型膠原蛋白（type I collagen）遺傳疾病",
-    "最常見的臨床問題是長骨反覆骨折（recurrent fracture）",
-    "多處切骨矯正及骨髓內釘固定，可降低骨折的再發"
+    "最常見的臨床問題是長骨反覆骨折（recurrent fracture）",
+    "多處切骨矯正及骨髓內釘固定，可降低骨折的再發"
    ],
    "a": 0,
    "exp": "✅ (A) 錯誤：成骨不全症「大多數」是體染色體「顯性」遺傳（COL1A1／COL1A2 基因突變），只有少數罕見亞型屬隱性。\n❌ (B) 正確：絕大多數源自第一型膠原蛋白的量或質異常。\n❌ (C) 正確：反覆長骨骨折是最主要的臨床問題（另有藍鞏膜、聽力障礙、牙齒發育不全）。\n❌ (D) 正確：多處切骨矯正加上可延長式骨髓內釘（Sofield 手術）可矯正變形並降低再骨折。\n📚 出處：Tachdjian's Pediatric Orthopaedics（Osteogenesis imperfecta）。"
@@ -903,7 +903,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "一位 30 歲的男性，主訴有下背痛合併左下肢坐骨神經痛，磁振造影（MRI）檢查顯示在第四、五腰 椎左側椎孔外有椎間盤突出（extraforaminal disc herniation）。最有可能受到壓迫刺激的神經根是下 列何者？",
+   "q": "一位 30 歲的男性，主訴有下背痛合併左下肢坐骨神經痛，磁振造影（MRI）檢查顯示在第四、五腰 椎左側椎孔外有椎間盤突出（extraforaminal disc herniation）。最有可能受到壓迫刺激的神經根是下 列何者？",
    "o": [
     "左側第二腰椎神經根",
     "左側第三腰椎神經根",
@@ -917,12 +917,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "下列那類病人較不容易產生尿酸結石？",
+   "q": "下列那類病人較不容易產生尿酸結石？",
    "o": [
     "痛風（gout）的病人",
     "myeloproliferative disorders 的病人",
-    "惡性腫瘤接受抗癌藥物治療的病人",
-    "神經性膀胱常有尿路感染的病人"
+    "惡性腫瘤接受抗癌藥物治療的病人",
+    "神經性膀胱常有尿路感染的病人"
    ],
    "a": 3,
    "exp": "✅ (D) 神經性膀胱合併反覆尿路感染的病人，因分解尿素的細菌使尿液「鹼化」，形成的是磷酸銨鎂（鳥糞石）結石——尿酸結石反而需要「酸性」尿液才會沉澱。\n❌ (A) 容易：痛風病人尿酸過高且尿液偏酸。\n❌ (B) 容易：骨髓增生性疾病細胞代謝旺盛，尿酸產量大增。\n❌ (C) 容易：化療造成腫瘤溶解，大量尿酸排出。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（Uric acid stones vs struvite stones）。"
@@ -931,7 +931,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列何種尿路結石，其成分含鎂？",
+   "q": "下列何種尿路結石，其成分含鎂？",
    "o": [
     "struvite",
     "whewellite",
@@ -945,12 +945,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "一位 35 歲女性被診斷出腎臟有 angiomyolipoma（AML），下列敘述何者錯誤？",
+   "q": "一位 35 歲女性被診斷出腎臟有 angiomyolipoma（AML），下列敘述何者錯誤？",
    "o": [
     "使用超音波或電腦斷層診斷此症比用血管攝影方法準確",
-    "若為 tuberous sclerosis 患者罹患 AML，則 AML 常為雙側且多發性",
-    "約 25%之 AML 可能自發性破裂引發後腹腔出血",
-    "tuberous sclerosis 患者若罹患 AML，其 AML 病理組織形態，與非 tuberous sclerosis 患者所罹患的 AML 病理組織形態不同"
+    "若為 tuberous sclerosis 患者罹患 AML，則 AML 常為雙側且多發性",
+    "約 25%之 AML 可能自發性破裂引發後腹腔出血",
+    "tuberous sclerosis 患者若罹患 AML，其 AML 病理組織形態，與非 tuberous sclerosis 患者所罹患的 AML 病理組織形態不同"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤：結節性硬化症病人的血管肌肉脂肪瘤與偶發型的病理組織形態「相同」（都由血管、平滑肌與脂肪三種成分構成），差別在於前者常為雙側多發、體積較大且較早發病。\n❌ (A) 正確：超音波與電腦斷層可偵測其中的脂肪成分，診斷準確度高於血管攝影。\n❌ (B) 正確：結節性硬化症相關者典型為雙側、多發性。\n❌ (C) 正確：腫瘤（尤其大於 4 公分）內的動脈瘤可能破裂造成後腹腔大出血（溫特-鮑姆症候群）。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（Renal angiomyolipoma）。"
@@ -959,12 +959,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是腎臟癌之腫瘤伴隨症候群（paraneoplastic syndromes）？",
+   "q": "下列何者不是腎臟癌之腫瘤伴隨症候群（paraneoplastic syndromes）？",
    "o": [
     "紅血球增多症（erythrocytosis）",
     "低血鈣症（hypocalcemia）",
     "高血壓",
-    "非轉移性肝功能異常（Stauffer’s syndrome）"
+    "非轉移性肝功能異常（Stauffer’s syndrome）"
    ],
    "a": 1,
    "exp": "✅ (B) 腎細胞癌造成的是「高血鈣」（腫瘤分泌副甲狀腺素相關蛋白），不是低血鈣。\n❌ (A) 是：腫瘤分泌紅血球生成素造成紅血球增多症。\n❌ (C) 是：腎素分泌增加造成高血壓。\n❌ (D) 是：史陶佛症候群為非轉移性的肝功能異常，切除腫瘤後可回復。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（Paraneoplastic syndromes in RCC）。"
@@ -973,12 +973,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "有關前列腺肥大造成之下泌尿道症狀（lower urinary tract symptoms）之敘述，下列何者錯誤？",
+   "q": "有關前列腺肥大造成之下泌尿道症狀（lower urinary tract symptoms）之敘述，下列何者錯誤？",
    "o": [
-    "病人常主訴半夜起來小便，尿流特別細小緩慢",
-    "下泌尿道症狀，通常可以分為阻塞型（obstructive）及刺激型（irritative）症狀兩大類",
-    "頻尿及夜尿次數增加，是屬於阻塞型症狀",
-    "尿不乾淨，有大量殘尿的病人，比較會頻尿及夜尿；但是頻尿及夜尿的病人，不一定有大量殘尿"
+    "病人常主訴半夜起來小便，尿流特別細小緩慢",
+    "下泌尿道症狀，通常可以分為阻塞型（obstructive）及刺激型（irritative）症狀兩大類",
+    "頻尿及夜尿次數增加，是屬於阻塞型症狀",
+    "尿不乾淨，有大量殘尿的病人，比較會頻尿及夜尿；但是頻尿及夜尿的病人，不一定有大量殘尿"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤：頻尿與夜尿屬於「刺激型（儲尿期）」症狀；阻塞型（排尿期）症狀是尿流變細、猶豫、間斷、用力解尿與滴滴答答。\n❌ (A) 正確：夜尿與尿流細小是良性攝護腺肥大的典型主訴。\n❌ (B) 正確：下泌尿道症狀確實分為阻塞型與刺激型兩大類。\n❌ (D) 正確：殘尿多者膀胱有效容量變小而頻尿；但頻尿的原因也可能是膀胱過動，不一定有殘尿。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（LUTS classification）。"
@@ -987,7 +987,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "一位 50 歲婦女，過去曾因子宮頸癌接受過骨盆腔放射線治療，最近三年有頻尿、急尿及膀胱脹尿時 疼痛的症狀，但排尿後疼痛可以減輕。尿液檢查並沒有白血球或紅血球增加，病人也沒有尿液滲漏 的現象，排尿量約 100 毫升，沒有殘尿。請問她最可能的診斷為：",
+   "q": "一位 50 歲婦女，過去曾因子宮頸癌接受過骨盆腔放射線治療，最近三年有頻尿、急尿及膀胱脹尿時 疼痛的症狀，但排尿後疼痛可以減輕。尿液檢查並沒有白血球或紅血球增加，病人也沒有尿液滲漏 的現象，排尿量約 100 毫升，沒有殘尿。請問她最可能的診斷為：",
    "o": [
     "間質性膀胱炎",
     "放射性膀胱炎",
@@ -1001,10 +1001,10 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列何項危險因子不會影響陰莖海綿體血流量（penile blood flow，PBF）？",
+   "q": "下列何項危險因子不會影響陰莖海綿體血流量（penile blood flow，PBF）？",
    "o": [
     "抽菸",
-    "糖尿病",
+    "糖尿病",
     "高血壓",
     "心因性（psychogenic）勃起功能障礙"
    ],
@@ -1015,11 +1015,11 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列有關尿道下裂之敘述，何者錯誤？",
+   "q": "下列有關尿道下裂之敘述，何者錯誤？",
    "o": [
-    "尿道開口近膀胱端者比近尿道口者容易矯正",
-    "手術矯正前給予雄性荷爾蒙製劑，可能有助於手術的進行",
-    "在青春期前短暫給予睪固酮不會影響未來陰莖的發育",
+    "尿道開口近膀胱端者比近尿道口者容易矯正",
+    "手術矯正前給予雄性荷爾蒙製劑，可能有助於手術的進行",
+    "在青春期前短暫給予睪固酮不會影響未來陰莖的發育",
     "7～9%會合併隱睪症，9～16%會合併腹股溝疝氣或陰囊積水"
    ],
    "a": 0,
@@ -1029,7 +1029,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "病人主訴腹脹、反胃、腹部悶痛。腹部電腦斷層檢查呈現腸阻塞如附圖。下列造成此病人腸阻塞的 原因，那一項最正確？",
+   "q": "病人主訴腹脹、反胃、腹部悶痛。腹部電腦斷層檢查呈現腸阻塞如附圖。下列造成此病人腸阻塞的 原因，那一項最正確？",
    "o": [
     "phytobezoar",
     "intussusception",
@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "下圖為一位 41 歲女性腰椎之磁振造影矢狀面 T1 及 T2 影像。第四及第五腰椎體內中央部分有橫向之 高訊號變化。請問此高訊號的骨髓變化為何？",
+   "q": "下圖為一位 41 歲女性腰椎之磁振造影矢狀面 T1 及 T2 影像。第四及第五腰椎體內中央部分有橫向之 高訊號變化。請問此高訊號的骨髓變化為何？",
    "o": [
     "infectious spondylitis",
     "transverse fracture of vertebral bodies",
@@ -1059,12 +1059,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "有關神經性膀胱症的評估，下列敘述何者錯誤？",
+   "q": "有關神經性膀胱症的評估，下列敘述何者錯誤？",
    "o": [
     "詳細病史詢問與身體診查仍為最重要的評估項目",
-    "尿路動力學檢查主要用於評估膀胱肌肉強度與收縮時程",
-    "解尿膀胱尿道攝影主要在檢查解尿時的解剖構造異常",
-    "一般並不需要腎臟超音波檢查"
+    "尿路動力學檢查主要用於評估膀胱肌肉強度與收縮時程",
+    "解尿膀胱尿道攝影主要在檢查解尿時的解剖構造異常",
+    "一般並不需要腎臟超音波檢查"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤：神經性膀胱的最大威脅是「上泌尿道受損」（膀胱內高壓造成水腎與腎功能惡化），因此腎臟超音波是必要且需定期追蹤的檢查。\n❌ (A) 正確：病史（神經疾病、排尿日記）與身體檢查（薦髓反射、肛門張力）仍是評估基礎。\n❌ (B) 正確：尿路動力學可測逼尿肌壓力、收縮型態與逼尿肌括約肌協同失調。\n❌ (C) 正確：排尿性膀胱尿道攝影可看膀胱形狀（聖誕樹狀）、膀胱輸尿管逆流與尿道異常。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（Evaluation of neurogenic bladder）。"
@@ -1073,12 +1073,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "有關老人 hip fracture 的敘述，下列何者錯誤？",
+   "q": "有關老人 hip fracture 的敘述，下列何者錯誤？",
    "o": [
-    "常見於骨質疏鬆的病人",
-    "一般而言，手術是較好的處理方式",
-    "骨折手術後一年內 mortality rate 仍會上升",
-    "術後應儘量不要讓病人下床活動"
+    "常見於骨質疏鬆的病人",
+    "一般而言，手術是較好的處理方式",
+    "骨折手術後一年內 mortality rate 仍會上升",
+    "術後應儘量不要讓病人下床活動"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤：髖部骨折術後應「盡早下床活動」——臥床會造成肺炎、褥瘡、深層靜脈栓塞、肌肉萎縮與譫妄，這些併發症正是高死亡率的主因。\n❌ (A) 正確：絕大多數是骨質疏鬆病人的低能量跌倒骨折。\n❌ (B) 正確：手術（內固定或關節置換）能讓病人及早負重活動，優於保守治療。\n❌ (C) 正確：即使手術成功，術後一年死亡率仍高達兩到三成。\n📚 出處：Rockwood and Green's Fractures in Adults, 9th ed.（Hip fractures in the elderly）。"
@@ -1087,12 +1087,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "救護人員在參與災難的救援工作後，壓力調適過程中，下列敘述何者錯誤？",
+   "q": "救護人員在參與災難的救援工作後，壓力調適過程中，下列敘述何者錯誤？",
    "o": [
-    "對風險判斷力下降，工作效率與配合度變差是警訊",
-    "醫護人員對於處理罹難者遺骸較有經驗，故少有困擾",
+    "對風險判斷力下降，工作效率與配合度變差是警訊",
+    "醫護人員對於處理罹難者遺骸較有經驗，故少有困擾",
     "成熟的人格特質有助調適",
-    "曾接受災難醫學訓練者較具抗壓性"
+    "曾接受災難醫學訓練者較具抗壓性"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤：處理罹難者遺骸（尤其是大量、兒童或殘缺的遺體）對醫護人員同樣造成強烈的心理衝擊——「有經驗所以不受影響」是危險的迷思，這類任務正是災難救援中最需要心理支持的環節之一。\n❌ (A) 正確：判斷力下降、效率變差與人際衝突增加，都是壓力過載的警訊。\n❌ (C) 正確：成熟穩定的人格特質與良好的支持系統有助調適。\n❌ (D) 正確：事前接受災難醫學訓練與演練者，抗壓性與應變能力較佳。\n📚 出處：災難醫學與救災人員心理健康指引（WHO/IASC Guidelines on Mental Health in Emergency Settings）。"
@@ -1101,12 +1101,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "一位 22 歲男性，因右側睪丸疼痛腫脹，合併發燒、噁心而至急診就診，有關身體診查及實驗室檢查 之判讀，下列敘述何者錯誤？",
+   "q": "一位 22 歲男性，因右側睪丸疼痛腫脹，合併發燒、噁心而至急診就診，有關身體診查及實驗室檢查 之判讀，下列敘述何者錯誤？",
    "o": [
     "陰囊外觀的紅腫或硬塊，無法區分副睪－睪丸炎（epididymo-orchitis）或睪丸扭轉（testicular torsion）",
     "右側提睪肌反射（cremasteric reflex）消失，診斷偏向為睪丸扭轉",
     "Prehn sign 陽性，診斷偏向為副睪－睪丸炎，可以排除睪丸扭轉的可能",
-    "彩色杜卜勒超音波顯示睪丸血流正常或增加，診斷偏向為副睪－睪丸炎"
+    "彩色杜卜勒超音波顯示睪丸血流正常或增加，診斷偏向為副睪－睪丸炎"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤：普連氏徵象（托高陰囊後疼痛減輕）雖較支持副睪炎，但敏感度與特異度都不足以「排除」睪丸扭轉——臨床上只要懷疑扭轉就必須緊急超音波或直接手術探查，不能靠這個徵象放心。\n❌ (A) 正確：紅腫硬塊是共通的表現，無鑑別力。\n❌ (B) 正確：患側提睪肌反射消失是睪丸扭轉相當有價值的徵象。\n❌ (D) 正確：都卜勒顯示血流正常或增加傾向副睪睪丸炎；血流減少或消失則是扭轉。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（Acute scrotum: physical findings）。"
@@ -1115,9 +1115,9 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "病人車禍瀕臨死亡，他的器官要捐給需要的人，有關器官移植受贈者順位的決定主要依據，下列何 者錯誤？",
+   "q": "病人車禍瀕臨死亡，他的器官要捐給需要的人，有關器官移植受贈者順位的決定主要依據，下列何 者錯誤？",
    "o": [
-    "受贈者的疾病嚴重度",
+    "受贈者的疾病嚴重度",
     "受贈者等待移植時間的長短",
     "受贈者接受器官移植的預後",
     "受贈者的社經地位"
@@ -1129,12 +1129,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "某癌症病人手術後本來還算穩定，但卻疑似因為護理人員打錯了藥物，導致病人死亡，如果你是主 治醫師，最不宜採取下列那一項措施？",
+   "q": "某癌症病人手術後本來還算穩定，但卻疑似因為護理人員打錯了藥物，導致病人死亡，如果你是主 治醫師，最不宜採取下列那一項措施？",
    "o": [
     "向病人安全委員會通報",
-    "通知護理部進行根本原因分析",
+    "通知護理部進行根本原因分析",
     "妥善跟病人家屬解釋及溝通",
-    "為保護護理同仁協助掩蓋真相"
+    "為保護護理同仁協助掩蓋真相"
    ],
    "a": 3,
    "exp": "✅ (D) 最不宜：掩蓋真相既違反誠實原則與病人家屬的知情權，也違反病人安全的通報文化，還可能構成偽造文書與湮滅證據等法律責任——而且掩蓋會讓同樣的錯誤再次發生。\n❌ (A) 適當：通報病人安全委員會是異常事件的正式管道。\n❌ (B) 適當：根本原因分析著眼於系統缺失而非懲罰個人，是預防再犯的關鍵。\n❌ (C) 適當：誠實揭露（disclosure）與充分溝通反而能降低訴訟並維持信任。\n📚 出處：病人安全通報系統作業規範；IOM, To Err Is Human；Beauchamp & Childress。"
@@ -1143,12 +1143,12 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "80 歲的陳老先生身體一向硬朗，行動自如、心智正常，最近經確診得到攝護腺癌，而且已經有骨轉 移，泌尿科醫師建議進行手術及睪丸摘除，經向陳老先生解釋，陳老先生願意接受手術但拒絕摘除 睪丸。陳老先生的兒子跟主治醫師要求手術麻醉後就一併摘除睪丸，反正陳老先生年紀也大了，留 著睪丸用處不大，手術後他自然就會接受。主治醫師應該照著做嗎？",
+   "q": "80 歲的陳老先生身體一向硬朗，行動自如、心智正常，最近經確診得到攝護腺癌，而且已經有骨轉 移，泌尿科醫師建議進行手術及睪丸摘除，經向陳老先生解釋，陳老先生願意接受手術但拒絕摘除 睪丸。陳老先生的兒子跟主治醫師要求手術麻醉後就一併摘除睪丸，反正陳老先生年紀也大了，留 著睪丸用處不大，手術後他自然就會接受。主治醫師應該照著做嗎？",
    "o": [
-    "應該，因為子女可以代為決定",
+    "應該，因為子女可以代為決定",
     "應該，因為對病情控制有幫助",
-    "不應該，因為陳老先生的自主權應受到尊重",
-    "不應該，因為陳老先生的兒子沒有簽手術同意書"
+    "不應該，因為陳老先生的自主權應受到尊重",
+    "不應該，因為陳老先生的兒子沒有簽手術同意書"
    ],
    "a": 2,
    "exp": "✅ (C) 不應該：陳老先生「心智正常」，具完全的決定能力，他明確拒絕摘除睪丸——未經其同意在麻醉後逕行切除，是侵犯自主權的傷害行為，也構成醫療上的傷害與法律責任。\n❌ (A) 病人本人有決定能力時，子女沒有代為決定的權限。\n❌ (B) 對病情有幫助不能凌駕病人明確的拒絕（那正是家長式醫療的錯誤）。\n❌ (D) 理由不成立：問題核心是病人本人的意願，不是誰簽了同意書。\n📚 出處：Beauchamp & Childress, Principles of Biomedical Ethics（Respect for autonomy）；我國《醫療法》第 63、64 條。"

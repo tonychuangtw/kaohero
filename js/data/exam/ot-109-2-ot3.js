@@ -24,7 +24,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot3'] = {
     "D1 屈曲（D1 flexion）與緩慢反轉（slow reversal）",
     "D1 伸直（D1 extension）與保持－放鬆（hold-relax）",
     "D2 屈曲（D2 flexion）與保持－收縮（hold-contract）",
-    "D2 伸直（D2 extension）與節律性旋轉（rhythmic rotation）"
+    "D2 伸直（D2 extension）與節律性旋轉（rhythmic rotation）"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：PNF 中 D1 屈曲動作型態本就包含手腕屈曲（搭配前臂旋後、橈側偏移等），且緩慢反轉（slow reversal）可先做拮抗肌再轉為主動肌收縮，適合增強手腕屈肌。\n❌ (B) D1 伸直與腕屈曲方向相反，保持－放鬆主要用於降低張力而非增強肌力。\n❌ (C) D2 屈曲以腕伸展為主，動作型態不符。\n❌ (D) D2 伸直亦以腕伸展為主，且節律性旋轉用於降低張力。\n📚 出處：PNF 治療技術（Adler 等《PNF in Practice》）上肢 D1/D2 動作型態與 slow reversal 技巧"
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot3'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "頸髓第六節（C6）完全性損傷的患者可使用下列那種裝具協助抓握？",
+   "q": "頸髓第六節（C6）完全性損傷的患者可使用下列那種裝具協助抓握？",
    "o": [
     "手腕驅動式腕手裝具（wrist-driven wrist-hand orthosis）",
     "背側動態伸展副木（dorsal dynamic extension splint）",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot3'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "在輔助科技中有關輸入控制方法，下列何者不屬於直接選取（direct selection）的方式？",
+   "q": "在輔助科技中有關輸入控制方法，下列何者不屬於直接選取（direct selection）的方式？",
    "o": [
     "用手去控制搖桿",
     "用口含棒點選鍵盤",

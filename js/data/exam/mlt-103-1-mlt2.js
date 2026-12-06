@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "依據 FAB分類，AML M2最可能出現下列何種染色體異常？",
+   "q": "依據 FAB分類，AML M2最可能出現下列何種染色體異常？",
    "o": [
     "t(2;8)",
     "t(9;22)",
@@ -525,7 +525,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列關於myelodysplastic syndrome（MDS）的預後，何者錯誤？",
+   "q": "下列關於myelodysplastic syndrome（MDS）的預後，何者錯誤？",
    "o": [
     "出現5q-syndrome者，屬於low-risk MDS",
     "refractory anemia with excess blasts（RAEB）屬於high-risk MDS",

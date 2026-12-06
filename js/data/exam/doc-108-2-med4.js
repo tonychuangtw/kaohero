@@ -106,7 +106,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "q": "新生兒出生後，發現腹腔內臟突出，並有一層薄膜覆蓋包住並與臍帶相連，最有可能的診斷為何？",
    "o": [
     "臍膨出（omphalocele）",
-    "腹裂（gastroschisis）",
+    "腹裂（gastroschisis）",
     "臍疝氣（umbilical hernia）",
     "臍肉芽腫（umbilical granuloma）"
    ],

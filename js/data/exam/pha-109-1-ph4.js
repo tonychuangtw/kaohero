@@ -511,7 +511,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph4'] = {
    "type": "single",
    "q": "有關醫藥疏失風險管理常用之「根本原因分析法（root cause analysis）」，下列敘述何者正確？",
    "o": [
-    "針對可能發生的疏失進行風險優先指數計算，並進行處理排序",
+    "針對可能發生的疏失進行風險優先指數計算，並進行處理排序",
     "可透過魚骨圖（fishbone diagram）進行因果分析",
     "又稱為失效模式和效應分析（failure modes and effects analysis）",
     "可由臨床藥學組組長獨立完成"

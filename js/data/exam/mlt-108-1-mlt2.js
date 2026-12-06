@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "某病患的⾎液檢驗報告如下：RBC 6×106/μL、Hb 12 g/dL、Hct 35%、MCV 55 fL，⾎清ferritin、⾎清鐵和TIBC均正常，Hb A2 6%；則推測其最可能罹患下列何種貧⾎？",
+   "q": "某病患的血液檢驗報告如下：RBC 6×106/μL、Hb 12 g/dL、Hct 35%、MCV 55 fL，血清ferritin、血清鐵和TIBC均正常，Hb A2 6%；則推測其最可能罹患下列何種貧血？",
    "o": [
     "α-thalassemia minor",
     "Hb E disease",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "正常成⼈⾎液中Hb F含量為何？",
+   "q": "正常成人血液中Hb F含量為何？",
    "o": [
     "0.5～0.8%",
     "3.5～8.0%",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列何種貧⾎不會出現splenomegaly？",
+   "q": "下列何種貧血不會出現splenomegaly？",
    "o": [
     "β-thalassemia major",
     "Hereditary spherocytosis",
@@ -61,9 +61,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列何種因素會降低⼈體對於鐵的吸收效率？",
+   "q": "下列何種因素會降低人體對於鐵的吸收效率？",
    "o": [
-    "⼆價鐵食物",
+    "二價鐵食物",
     "懷孕",
     "缺鐵",
     "茶"
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可⽤於檢驗遺傳性球型紅⾎球增多症（hereditary spherocytosis）？",
+   "q": "下列何者可用於檢驗遺傳性球型紅血球增多症（hereditary spherocytosis）？",
    "o": [
     "Sugar water test",
     "Osmotic fragility test",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "紅⾎球利⽤下列何種代謝途徑⽣產90%的ATP？",
+   "q": "紅血球利用下列何種代謝途徑生產90%的ATP？",
    "o": [
     "Luebering-Rapoport shunt",
     "Methemoglobin reductase pathway",
@@ -103,11 +103,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "急性出⾎引起的⼤紅⾎球症（macrocytosis）常併發下列何種特徵？",
+   "q": "急性出血引起的大紅血球症（macrocytosis）常併發下列何種特徵？",
    "o": [
-    "網狀紅⾎球數⽬增多",
+    "網狀紅血球數目增多",
     "Megaloblastic change",
-    "全⾎球減少症（pancytopenia）",
+    "全血球減少症（pancytopenia）",
     "Macro-ovalocytes"
    ],
    "a": 0,
@@ -117,12 +117,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列有關⼈類造⾎之敘述，何者錯誤？",
+   "q": "下列有關人類造血之敘述，何者錯誤？",
    "o": [
-    "卵黃囊造⾎發⽣於胚胎時期前6星期",
-    "肝臟造⾎發⽣於胎齡2～7個⽉",
-    "脾臟造⾎發⽣於胎齡3～6個⽉",
-    "骨髓造⾎發⽣於出⽣後"
+    "卵黃囊造血發生於胚胎時期前6星期",
+    "肝臟造血發生於胎齡2～7個月",
+    "脾臟造血發生於胎齡3～6個月",
+    "骨髓造血發生於出生後"
    ],
    "a": 3,
    "exp": "✅ (D) 骨髓造血並非出生後才開始，胎齡約第 5 個月起骨髓即開始參與造血，出生後成為主要造血器官，故此敘述錯誤。\n❌ (A) 卵黃囊造血約在胚胎前 6 週，敘述正確。\n❌ (B) 肝臟造血約胎齡 2～7 個月，敘述正確。\n❌ (C) 脾臟造血約胎齡 3～6 個月，敘述正確。\n📚 出處：Williams Hematology 造血發育章節；胚胎至出生後造血器官之演變。"
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "若⾎管內發⽣⼤量溶⾎，下列檢驗結果何者正確？",
+   "q": "若血管內發生大量溶血，下列檢驗結果何者正確？",
    "o": [
     "Methemalbumin呈陰性",
     "Urine hemosiderin增加",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列何種⽩⾎病最容易引起瀰漫性⾎管內凝⾎（DIC）？",
+   "q": "下列何種白血病最容易引起瀰漫性血管內凝血（DIC）？",
    "o": [
     "AML M2",
     "AML M3",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "FAB分類的急性骨髓性⽩⾎病中，下列何者為⾎⼩板系列的疾病？",
+   "q": "FAB分類的急性骨髓性白血病中，下列何者為血小板系列的疾病？",
    "o": [
     "AML M0",
     "AML M5",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "顆粒性⽩⾎球細胞質內的初級顆粒及次級顆粒之形成，分別於成熟過程中的那⼀階段開始出現？",
+   "q": "顆粒性白血球細胞質內的初級顆粒及次級顆粒之形成，分別於成熟過程中的那一階段開始出現？",
    "o": [
     "Myeloblast；Promyelocyte",
     "Promyelocyte；Myelocyte",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "某50歲男性因上腹疼痛⾄醫院求診，經診斷為消化性潰瘍，同時⾎液常規檢查發現Hb 11.7 g/dL、MCV 92.5fL、⾎⼩板475,000/μL、WBC 158,420/μL；WBC分類為blast 1%、promyelocyte 6.5%、myelocyte 16%、metamyelocyte 14.5%、basophil 0.5%、eosinophil 1.5%、band neutrophil 23%及segmented neutrophil31%、monocyte 4.5%、lymphocyte 1.5%、LAP score 17；則推測最可能罹患下列何種疾病？",
+   "q": "某50歲男性因上腹疼痛至醫院求診，經診斷為消化性潰瘍，同時血液常規檢查發現Hb 11.7 g/dL、MCV 92.5fL、血小板475,000/μL、WBC 158,420/μL；WBC分類為blast 1%、promyelocyte 6.5%、myelocyte 16%、metamyelocyte 14.5%、basophil 0.5%、eosinophil 1.5%、band neutrophil 23%及segmented neutrophil31%、monocyte 4.5%、lymphocyte 1.5%、LAP score 17；則推測最可能罹患下列何種疾病？",
    "o": [
     "Myelodysplastic syndrome",
     "Leukemoid reaction",
@@ -201,12 +201,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "有關成⼈急性骨髓性⽩⾎病（acute myeloid leukemia）⾎癌細胞染⾊體變化的敘述，下列何者錯誤？",
+   "q": "有關成人急性骨髓性白血病（acute myeloid leukemia）血癌細胞染色體變化的敘述，下列何者錯誤？",
    "o": [
-    "以傳統染⾊體分析⽅法，⼤約⾼達95%的病⼈都有異常",
-    "缺少⼀條第七號染⾊體（monosomy 7）者，常有較短的存活期",
-    "同時有⾄少三種染⾊體異常者，常有較短的存活期",
-    "男性病⼈少了Y染⾊體（－Y）者，不屬於⾼危險類型（high-risk）"
+    "以傳統染色體分析方法，大約高達95%的病人都有異常",
+    "缺少一條第七號染色體（monosomy 7）者，常有較短的存活期",
+    "同時有至少三種染色體異常者，常有較短的存活期",
+    "男性病人少了Y染色體（－Y）者，不屬於高危險類型（high-risk）"
    ],
    "a": 0,
    "exp": "✅ (A) 傳統染色體分析約 50～60% 的成人 AML 可偵測到異常，並非高達 95%，故此敘述錯誤。\n❌ (B) Monosomy 7 屬不良預後高危險群，存活期較短，敘述正確。\n❌ (C) 複雜染色體異常（至少三種）預後差、存活期短，敘述正確。\n❌ (D) 單獨 −Y 不列為高危險類型，敘述正確。\n📚 出處：Williams Hematology 急性骨髓性白血病章節；AML 染色體異常之預後意義。"
@@ -217,10 +217,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "type": "single",
    "q": "下列關於B細胞成熟過程的敘述，何者錯誤？",
    "o": [
-    "TdT會在D區域加入⼀些新的鹼基（bases）⽽增加變異性",
-    "細胞表⾯免疫球蛋⽩（surface immunoglobulin）僅在成熟B細胞（mature B cells）階段才會出現",
+    "TdT會在D區域加入一些新的鹼基（bases）而增加變異性",
+    "細胞表面免疫球蛋白（surface immunoglobulin）僅在成熟B細胞（mature B cells）階段才會出現",
     "intracytoplasmic CD22是pre-B及pro-B細胞的重要特徵",
-    "重鏈的基因重組發⽣在輕鏈之前"
+    "重鏈的基因重組發生在輕鏈之前"
    ],
    "a": 1,
    "exp": "✅ (B) 細胞表面免疫球蛋白最早在 immature B cell 階段即出現（作為 IgM 受體），並非僅在成熟 B 細胞階段才出現，故此敘述錯誤。\n❌ (A) TdT 在 V(D)J 重組時於 D 區域加入隨機核苷酸（N regions），增加多樣性，敘述正確。\n❌ (C) 細胞質 CD22 為 pro-B 與 pre-B 細胞的重要標記，敘述正確。\n❌ (D) 重鏈基因重組先於輕鏈，敘述正確。\n📚 出處：Janeway's Immunobiology B 細胞發育章節；表面 Ig 出現之階段。"
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "在嗜中性⽩⾎球⽣成的過程中，細胞在下列何時期開始停⽌分裂？",
+   "q": "在嗜中性白血球生成的過程中，細胞在下列何時期開始停止分裂？",
    "o": [
     "Myeloblast",
     "Promyelocyte",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Rituximab是⼀種anti-CD20 antibody，常⽤來治療下列何種疾病？",
+   "q": "Rituximab是一種anti-CD20 antibody，常用來治療下列何種疾病？",
    "o": [
     "B-cell lymphoma",
     "T-cell lymphoma",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "當懷疑lupus anticoagulant時，需要執⾏混合試驗（mixing study），其最主要⽬的為證明下列何者？",
+   "q": "當懷疑lupus anticoagulant時，需要執行混合試驗（mixing study），其最主要目的為證明下列何者？",
    "o": [
     "確認有factor deficiency",
     "確認有inhibitor",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是protein C抗凝⾎系統活化時的輔因⼦（cofactor）？",
+   "q": "下列何者是protein C抗凝血系統活化時的輔因子（cofactor）？",
    "o": [
     "Plasminogen",
     "Antithrombin",
@@ -287,10 +287,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "type": "single",
    "q": "下列關於VWD的敘述，何者錯誤？",
    "o": [
-    "主要為體染⾊體異常疾病",
-    "VWD的發⽣率非常低，比⾎友病更低",
-    "第2型病⼈主要為VWF功能不佳所致",
-    "第3型病⼈⾎漿中VWF含量非常低"
+    "主要為體染色體異常疾病",
+    "VWD的發生率非常低，比血友病更低",
+    "第2型病人主要為VWF功能不佳所致",
+    "第3型病人血漿中VWF含量非常低"
    ],
    "a": 1,
    "exp": "✅ (B) VWD 是最常見的遺傳性出血疾病，發生率遠高於血友病，故敘述錯誤。\n❌ (A) VWD 主要為體染色體遺傳（多數為顯性），敘述正確。\n❌ (C) 第 2 型 VWD 主因 VWF 功能異常，敘述正確。\n❌ (D) 第 3 型病人血漿中 VWF 含量極低甚至測不到，敘述正確。\n📚 出處：Hoffbrand, Essential Haematology；von Willebrand disease 分類與流行病學。"
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為⾎⼩板凝集試驗的激活劑（agonist）？①collagen ②thrombin ③thrombomodulin ④ATP",
+   "q": "下列何者為血小板凝集試驗的激活劑（agonist）？①collagen ②thrombin ③thrombomodulin ④ATP",
    "o": [
     "①②",
     "①④",
@@ -315,9 +315,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "type": "single",
    "q": "有關gray platelet syndrome的敘述，下列何者錯誤？",
    "o": [
-    "出現巨⼤⾎⼩板",
-    "輕度⾎⼩板減少",
-    "⾎⼩板表⾯醣蛋⽩結構正常",
+    "出現巨大血小板",
+    "輕度血小板減少",
+    "血小板表面醣蛋白結構正常",
     "α顆粒內涵物正常"
    ],
    "a": 3,
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是thrombin可⽔解或活化的凝⾎因⼦？",
+   "q": "下列何者不是thrombin可水解或活化的凝血因子？",
    "o": [
     "Factor I",
     "Tissue factor",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "⼀般⾎液凝固篩檢試驗所使⽤之檸檬酸鈉（sodium citrate）濃度，下列何者最合適？",
+   "q": "一般血液凝固篩檢試驗所使用之檸檬酸鈉（sodium citrate）濃度，下列何者最合適？",
    "o": [
     "2.2%",
     "2.7%",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為凝⾎因⼦的抑制⼦（inhibitor）？",
+   "q": "下列何者為凝血因子的抑制子（inhibitor）？",
    "o": [
     "α1-antiplasmin",
     "Heparin cofactor",
@@ -371,10 +371,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "type": "single",
    "q": "下列有關activated protein C resistance之敘述，何者正確？",
    "o": [
-    "⻄⽅⼈動脈栓塞發⽣之重要危險因⼦",
-    "亞洲⼈靜脈栓塞發⽣之重要危險因⼦",
-    "無法抑制凝⾎的進⾏",
-    "Protein C基因產⽣突變"
+    "西方人動脈栓塞發生之重要危險因子",
+    "亞洲人靜脈栓塞發生之重要危險因子",
+    "無法抑制凝血的進行",
+    "Protein C基因產生突變"
    ],
    "a": 2,
    "exp": "✅ (C) Activated protein C resistance（APCR）最常見原因是 Factor V Leiden 突變，使 activated protein C 無法有效切割 Factor Va/VIIIa，導致凝血無法被適當終止，故「無法抑制凝血進行」正確。\n❌ (A) APCR 主要造成靜脈栓塞風險增加，而非動脈栓塞，且西方人常見而非「動脈」栓塞主因。\n❌ (B) APCR 在亞洲人極少見，不是亞洲人靜脈栓塞的重要危險因子。\n❌ (D) 突變位於 F5 基因（Factor V Leiden），不是 Protein C 基因突變。\n📚 出處：Hoffman Hematology 血栓傾向章節；Factor V Leiden 與 activated protein C resistance。"
@@ -383,11 +383,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "65歲女性，急診時主訴為發燒、腎功能異常、全⾝多處出⾎點，檢驗結果：⾎⾊素5 g/dL、⾎⼩板8,000/μL、PT 12.8秒（參考值11.3～14.6秒）、APTT 30秒（參考值25～34秒）、出⾎時間延⻑、D-dimer在正常範圍內、haptoglobin 5 mg/dL（參考值50～250 mg/dL）、⾎液抹片檢查發現fragmented RBC，則下列何種檢驗對確定診斷最有幫助？",
+   "q": "65歲女性，急診時主訴為發燒、腎功能異常、全身多處出血點，檢驗結果：血色素5 g/dL、血小板8,000/μL、PT 12.8秒（參考值11.3～14.6秒）、APTT 30秒（參考值25～34秒）、出血時間延長、D-dimer在正常範圍內、haptoglobin 5 mg/dL（參考值50～250 mg/dL）、血液抹片檢查發現fragmented RBC，則下列何種檢驗對確定診斷最有幫助？",
    "o": [
-    "⾎中ADAMTS13活性",
-    "⾎⼩板凝集試驗",
-    "⾎中FDP level",
+    "血中ADAMTS13活性",
+    "血小板凝集試驗",
+    "血中FDP level",
     "骨髓穿刺檢查"
    ],
    "a": 0,
@@ -397,12 +397,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "有關接觸因⼦（contact factors）缺乏症之敘述，下列何者錯誤？",
+   "q": "有關接觸因子（contact factors）缺乏症之敘述，下列何者錯誤？",
    "o": [
-    "病⼈會嚴重出⾎",
-    "遺傳模式為體染⾊體隱性（autosomal recessive）",
-    "病⼈⼀般不需要補充凝⾎因⼦",
-    "接觸因⼦在⽌⾎功能之⾓⾊仍不清楚"
+    "病人會嚴重出血",
+    "遺傳模式為體染色體隱性（autosomal recessive）",
+    "病人一般不需要補充凝血因子",
+    "接觸因子在止血功能之角色仍不清楚"
    ],
    "a": 0,
    "exp": "✅ (A) 接觸因子（Factor XII、prekallikrein、high molecular weight kininogen）缺乏症患者，雖 APTT 明顯延長，但臨床上幾乎不出血，故「病人會嚴重出血」是錯誤敘述。\n❌ (B) 接觸因子缺乏多為體染色體隱性遺傳，此敘述正確。\n❌ (C) 因不出血，一般不需補充凝血因子，此敘述正確。\n❌ (D) 接觸因子在生理性止血中的真正角色仍不清楚，此敘述正確。\n📚 出處：Hemostasis and Thrombosis 接觸系統章節；Factor XII deficiency 與出血表現不一致。"
@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "type": "single",
    "q": "唾液試驗結果如下表，依此檢驗結果，可以認定此受檢者為：",
    "o": [
-    "不分泌型，故唾液試驗無法得知⾎型",
+    "不分泌型，故唾液試驗無法得知血型",
     "AB型不分泌型",
     "無法判斷須重作檢驗",
     "AB型分泌型"
@@ -426,12 +426,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "病⼈輸⾎前檢查結果如下表，則下列何者正確？",
+   "q": "病人輸血前檢查結果如下表，則下列何者正確？",
    "o": [
-    "病⼈有冷型⾃體抗體",
-    "病⼈有溫型⾃體抗體",
-    "病⼈有異體抗體，但臨床意義可能不重要",
-    "篩檢細胞1與2之反應價數不同，表⽰病⼈⼀定有兩種或以上之不規則抗體"
+    "病人有冷型自體抗體",
+    "病人有溫型自體抗體",
+    "病人有異體抗體，但臨床意義可能不重要",
+    "篩檢細胞1與2之反應價數不同，表示病人一定有兩種或以上之不規則抗體"
    ],
    "a": 2,
    "exp": "✅ (C) 輸血前抗體篩檢若呈陽性且反應價數低、無溶血跡象，常為臨床意義不明確的異體抗體（如低效價、常溫反應性抗體）。選項 C 敘述與此類反應相符。\n❌ (A) 冷型自體抗體通常呈現 panagglutination，包含自體對照陽性，單由篩檢細胞無法直接認定。\n❌ (B) 溫型自體抗體多造成 DAT 陽性與溶血，題目未提供此證據。\n❌ (D) 兩篩檢細胞反應價數不同，只表示抗體對不同抗原表現細胞反應差異，不能斷定一定有兩種以上不規則抗體。\n📚 出處：AABB Technical Manual 抗體篩檢與鑑定章節；臨床意義不明確抗體之判讀。",
@@ -441,7 +441,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "紅⾎球加入⽊瓜酵素（papain）後，下列何種⾎型抗原會被破壞？",
+   "q": "紅血球加入木瓜酵素（papain）後，下列何種血型抗原會被破壞？",
    "o": [
     "Duffy系統",
     "Rh系統",
@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "DAT（direct antiglobulin test）在下列那些情況下呈陽性反應？①⾃體免疫性溶⾎ ②溶⾎性輸⾎反應 ③冷凝性疾病 ④因⺟親抗體引起新⽣兒溶⾎症",
+   "q": "DAT（direct antiglobulin test）在下列那些情況下呈陽性反應？①自體免疫性溶血 ②溶血性輸血反應 ③冷凝性疾病 ④因母親抗體引起新生兒溶血症",
    "o": [
     "①②③",
     "①②④",
@@ -469,12 +469,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "A2⾎型病⼈體內形成anti-A1，其⾎型檢驗結果，最可能為：",
+   "q": "A2血型病人體內形成anti-A1，其血型檢驗結果，最可能為：",
    "o": [
-    "細胞定型anti-A（＋）、anti-B（0）；⾎清定型A1 cell（＋）、B cell（＋）",
-    "細胞定型anti-A（＋）、anti-B（＋）；⾎清定型A1 cell（＋）、B cell（＋）",
-    "細胞定型anti-A（＋）、anti-B（0）；⾎清定型A1 cell（0）、B cell（＋）",
-    "細胞定型anti-A（0）、anti-B（0）；⾎清定型A1 cell（＋）、B cell（＋）"
+    "細胞定型anti-A（＋）、anti-B（0）；血清定型A1 cell（＋）、B cell（＋）",
+    "細胞定型anti-A（＋）、anti-B（＋）；血清定型A1 cell（＋）、B cell（＋）",
+    "細胞定型anti-A（＋）、anti-B（0）；血清定型A1 cell（0）、B cell（＋）",
+    "細胞定型anti-A（0）、anti-B（0）；血清定型A1 cell（＋）、B cell（＋）"
    ],
    "a": 0,
    "exp": "✅ (A) A2 亞型病人血清中可能產生 anti-A1，與 A1 細胞呈陽性。細胞定型 anti-A 陽性、anti-B 陰性（A 型）；血清定型因 anti-A1 存在，A1 cell（＋）、B cell（＋）。故選項 A 最符合。\n❌ (B) 細胞定型 anti-A 及 anti-B 皆陽性為 AB 型，與 A2 血型不符。\n❌ (C) 血清定型 A1 cell（0）表示無 anti-A1，與 A2 病人常伴 anti-A1 的特徵不符。\n❌ (D) 細胞定型 anti-A（0）、anti-B（0）為 O 型，與 A2 不符。\n📚 出處：AABB Technical Manual ABO 亞型章節；A2 與 anti-A1。"
@@ -483,7 +483,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "輸⾎前檢驗結果如下：anti-A（4＋）、anti-B（0）、A1 cell（1＋）、B cell（4＋），抗體篩檢陰性，疑為ABO亞⾎型，則⽤下列何種試劑加做檢驗最合理？",
+   "q": "輸血前檢驗結果如下：anti-A（4＋）、anti-B（0）、A1 cell（1＋）、B cell（4＋），抗體篩檢陰性，疑為ABO亞血型，則用下列何種試劑加做檢驗最合理？",
    "o": [
     "Ulex europaeus",
     "Dolichos biflorus",
@@ -497,7 +497,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "國⼈普遍存在的Sew385等位基因，其紅⾎球的Lewis表現型為：",
+   "q": "國人普遍存在的Sew385等位基因，其紅血球的Lewis表現型為：",
    "o": [
     "Le（a＋b－）",
     "Le（a－b－）",
@@ -511,7 +511,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "文獻報告，可以引起輸⾎相關移植物反宿主反應（TA-GVHD）之⾎品為何？①⾎⼩板濃厚液 ②新鮮製備之⾎漿 ③紅⾎球濃厚液 ④新鮮冷凍⾎漿",
+   "q": "文獻報告，可以引起輸血相關移植物反宿主反應（TA-GVHD）之血品為何？①血小板濃厚液 ②新鮮製備之血漿 ③紅血球濃厚液 ④新鮮冷凍血漿",
    "o": [
     "①②④",
     "①③④",
@@ -525,12 +525,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "親⼦鑑定案例，下列何者不屬於直接排除親⼦之可能性？",
+   "q": "親子鑑定案例，下列何者不屬於直接排除親子之可能性？",
    "o": [
-    "ABO⾎型：⽗O、⺟A、⼩孩B",
-    "⾎型：⽗MN、⺟MM、⼩孩MM",
-    "short tandem repeat檢驗：⽗D18S51：17型、⺟D18S51：11型、⼩孩D18S51：11，21型",
-    "⾎型：⽗Jk（a＋b－）、⺟Jk（a＋b－）、⼩孩Jk（a＋b＋）"
+    "ABO血型：父O、母A、小孩B",
+    "血型：父MN、母MM、小孩MM",
+    "short tandem repeat檢驗：父D18S51：17型、母D18S51：11型、小孩D18S51：11，21型",
+    "血型：父Jk（a＋b－）、母Jk（a＋b－）、小孩Jk（a＋b＋）"
    ],
    "a": 1,
    "exp": "✅ (B) 父 MN、母 MM、小孩 MM：父親可提供 M 或 N，母親提供 M，小孩得 MM 完全可能，故不構成直接排除親子關係。\n❌ (A) 父 O、母 A、小孩 B：O 型父親不可能帶 B 等位基因，且母 A 型若為 AA 亦不能提供 B，屬直接排除。\n❌ (C) STR 檢驗中父親 D18S51 為 17 型，小孩為 11 與 21 型，父親未能提供任何對偶基因（17 不在小孩型別中），屬直接排除。\n❌ (D) 父 Jk(a＋b－)、母 Jk(a＋b－)、小孩 Jk(a＋b＋)：雙親皆無 Jkb 等位基因表現，小孩卻有 Jkb，屬直接排除。\n📚 出處：AABB Technical Manual 親子鑑定章節；直接排除之遺傳標記判讀。"
@@ -539,7 +539,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "ABO⾎型中，H抗原量最少者為：",
+   "q": "ABO血型中，H抗原量最少者為：",
    "o": [
     "A",
     "B",
@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "臺灣規定病⼈輸⾎紀錄應⾄少保存幾年？",
+   "q": "臺灣規定病人輸血紀錄應至少保存幾年？",
    "o": [
     "1",
     "2",
@@ -567,12 +567,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列有關執⾏緊急輸⾎之處置，何者錯誤？",
+   "q": "下列有關執行緊急輸血之處置，何者錯誤？",
    "o": [
-    "無法取得病⼈檢體，給與O型全⾎",
-    "無法取得病⼈檢體，給與O型紅⾎球濃厚液",
-    "已知病⼈⾎型，給與同⾎型全⾎",
-    "已知病⼈⾎型，給與同⾎型紅⾎球濃厚液"
+    "無法取得病人檢體，給與O型全血",
+    "無法取得病人檢體，給與O型紅血球濃厚液",
+    "已知病人血型，給與同血型全血",
+    "已知病人血型，給與同血型紅血球濃厚液"
    ],
    "a": 0,
    "exp": "✅ (A) 緊急輸血若無法取得病人檢體，應給與 O 型紅血球濃厚液（必要時 O 型陰性），而非 O 型全血；全血含血漿可能含高力價 anti-A/anti-B，造成溶血風險，故此處置錯誤。\n❌ (B) 無法取得檢體時給 O 型紅血球濃厚液為標準作法，敘述正確。\n❌ (C) 已知病人血型時給同血型全血在庫存允許下可接受，敘述正確。\n❌ (D) 已知血型給同血型紅血球濃厚液是常規作法，敘述正確。\n📚 出處：AABB Technical Manual 緊急輸血章節；未取得檢體時之 O 型紅血球使用原則。"
@@ -581,7 +581,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Megaloblastic anemia病⼈的紅⾎球⺟細胞（normoblasts）最主要具有下列何種問題？",
+   "q": "Megaloblastic anemia病人的紅血球母細胞（normoblasts）最主要具有下列何種問題？",
    "o": [
     "RNA合成有問題",
     "DNA合成有問題",
@@ -610,12 +610,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下列那種疾病在被確診時，病⼈的Hb數值可能正常？",
+   "q": "下列那種疾病在被確診時，病人的Hb數值可能正常？",
    "o": [
     "G6PD缺乏症",
-    "溫型⾃體免疫型溶⾎性貧⾎",
+    "溫型自體免疫型溶血性貧血",
     "March hemoglobinuria",
-    "同合⼦型Hb E症"
+    "同合子型Hb E症"
    ],
    "a": 0,
    "exp": "✅ (A) G6PD 缺乏症平時 Hb 可正常，僅在接觸氧化性藥物、蠶豆或感染等誘發急性溶血時才出現貧血，故確診時（基因檢測）Hb 常為正常。\n❌ (B) 溫型自體免疫溶血性貧血在確診時多已有明顯貧血與黃疸。\n❌ (C) March hemoglobinuria 為行軍或劇烈運動後溶血，發作時 Hb 下降。\n❌ (D) 同合子型 Hb E 症表現為中度貧血、MCV 偏低，確診時通常已有貧血。\n📚 出處：G6PD 缺乏症之臨床表現；Wintrobe's Clinical Hematology 溶血性貧血章節。"
@@ -624,12 +624,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "有關造⾎的敘述，下列何者錯誤？",
+   "q": "有關造血的敘述，下列何者錯誤？",
    "o": [
-    "缺乏Vit.B12或葉酸時，骨髓檢查只會發現紅⾎球⽣成異常",
-    "紅⾎球⽣成需要鐵質、Vit.B12及葉酸",
-    "當病⼈出現無效性紅⾎球⽣成時，腸道鐵質之吸收會增加",
-    "⾎紅素的合成需要δ-aminolevulinic acid synthase"
+    "缺乏Vit.B12或葉酸時，骨髓檢查只會發現紅血球生成異常",
+    "紅血球生成需要鐵質、Vit.B12及葉酸",
+    "當病人出現無效性紅血球生成時，腸道鐵質之吸收會增加",
+    "血紅素的合成需要δ-aminolevulinic acid synthase"
    ],
    "a": 0,
    "exp": "✅ (A) 此敘述錯誤。Vit.B12 或葉酸缺乏造成 DNA 合成障礙，屬全血球性影響，骨髓除紅血球生成異常外，亦可見巨核球與顆粒球系異常（如 hypersegmented neutrophil），並非「只」紅血球生成異常。\n❌ (B) 紅血球生成確需鐵質（血紅素原料）、Vit.B12 及葉酸（DNA 合成），敘述正確。\n❌ (C) 無效性紅血球生成及貧血會使腸道鐵吸收代償性增加，敘述正確。\n❌ (D) δ-aminolevulinic acid synthase 為血紅素（heme）合成之起始酵素，敘述正確。\n📚 出處：Wintrobe's Clinical Hematology；巨紅芽性貧血與 heme 合成章節。"
@@ -638,12 +638,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "有關紅⾎球⽣成素（EPO）之敘述，下列何者錯誤？",
+   "q": "有關紅血球生成素（EPO）之敘述，下列何者錯誤？",
    "o": [
     "EPO主要由腎臟腎絲球旁juxtaglomerular（JG）cell分泌",
-    "⻑時間在⾼⼭上⽣活，⾎清EPO量可能上升，進⽽造成紅⾎球數量增多",
-    "慢性阻塞性肺病（COPD）病⼈，通常⾎清EPO量會上升",
-    "當腎臟細胞hypoxia-inducible factor（HIF）表現量上升時，⾎中EPO量會上升"
+    "長時間在高山上生活，血清EPO量可能上升，進而造成紅血球數量增多",
+    "慢性阻塞性肺病（COPD）病人，通常血清EPO量會上升",
+    "當腎臟細胞hypoxia-inducible factor（HIF）表現量上升時，血中EPO量會上升"
    ],
    "a": 0,
    "exp": "✅ (A) 此敘述錯誤。EPO 主要由腎臟皮質的間質纖維母細胞（peritubular interstitial cells）分泌，而非腎絲球旁的 juxtaglomerular cell（JG cell，主要分泌 renin）。\n❌ (B) 高山低氧環境會刺激 EPO 分泌，導致紅血球增多，敘述正確。\n❌ (C) COPD 病人長期缺氧，血清 EPO 通常上升，敘述正確。\n❌ (D) HIF 表現量上升會促進 EPO 基因轉錄，使血中 EPO 上升，敘述正確。\n📚 出處：Wintrobe's Clinical Hematology 紅血球生成素章節；腎臟 EPO 生成細胞。"
@@ -652,12 +652,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "有關有核紅⾎球（N-RBC）之敘述，下列何者錯誤？",
+   "q": "有關有核紅血球（N-RBC）之敘述，下列何者錯誤？",
    "o": [
-    "骨髓外造⾎時，周邊⾎液抹片可⾒N-RBC",
-    "⼤量出⾎的外傷病⼈，其周邊⾎液常可⾒⼤量N-RBC",
-    "⼤量N-RBC出現在周邊⾎液，將造成病⼈⽩⾎球計數偽性上升",
-    "N-RBC的細胞質可因Hb之存在⽽出現嗜酸性染⾊"
+    "骨髓外造血時，周邊血液抹片可見N-RBC",
+    "大量出血的外傷病人，其周邊血液常可見大量N-RBC",
+    "大量N-RBC出現在周邊血液，將造成病人白血球計數偽性上升",
+    "N-RBC的細胞質可因Hb之存在而出現嗜酸性染色"
    ],
    "a": 1,
    "exp": "✅ (B) 此敘述錯誤。大量出血的外傷病人周邊血液出現的是「帶核紅血球」需骨髓釋放或髓外造血，急性出血通常先有網狀紅血球增多，並不會「常可見大量 N-RBC」；大量 N-RBC 反而見於嚴重溶血、髓外造血或骨髓侵潤。\n❌ (A) 髓外造血（如骨髓纖維化）時周邊血液可見 N-RBC，敘述正確。\n❌ (C) N-RBC 不易被溶血劑完全破壞，於自動計數時會被誤計為白血球，造成偽性上升，敘述正確。\n❌ (D) N-RBC 胞質因含血紅素而呈嗜酸性染色，敘述正確。\n📚 出處：Wintrobe's Clinical Hematology；周邊血液抹片帶核紅血球判讀。"
@@ -666,7 +666,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "⼀位24歲女性罹患腸道疾病多年且經常腹瀉，近⽇發現Hb 9.2g/dL，MCV 125fL，校正後reticulocyte0.8%，病⼈可能為下列那種情況？",
+   "q": "一位24歲女性罹患腸道疾病多年且經常腹瀉，近日發現Hb 9.2g/dL，MCV 125fL，校正後reticulocyte0.8%，病人可能為下列那種情況？",
    "o": [
     "抽菸效應",
     "葉酸缺乏",
@@ -680,12 +680,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列有關⾎管內溶⾎最常⾒的檢驗特徵，何者錯誤？",
+   "q": "下列有關血管內溶血最常見的檢驗特徵，何者錯誤？",
    "o": [
-    "⾎紅素⾎症（hemoglobinemia）",
-    "⾼鐵⾎紅質⽩蛋⽩⾎症（methemalbuminemia）",
-    "⾎鐵質尿症（hemosiderinuria）",
-    "⾎鐵沉積症（hemochromatosis）"
+    "血紅素血症（hemoglobinemia）",
+    "高鐵血紅質白蛋白血症（methemalbuminemia）",
+    "血鐵質尿症（hemosiderinuria）",
+    "血鐵沉積症（hemochromatosis）"
    ],
    "a": 3,
    "exp": "✅ (D) 血管內溶血的主要檢驗特徵為血紅素血症、高鐵血紅質白蛋白血症、血鐵質尿症及血紅素尿，血鐵沉積症（hemochromatosis）為長期鐵質過度沉積之疾病，並非血管內溶血之特徵。\n❌ (A) 血管內溶血釋出游離血紅素造成血紅素血症，正確。\n❌ (B) 游離血紅素氧化為高鐵血紅素後與白蛋白結合形成 methemalbumin，正確。\n❌ (C) 血紅素被腎小管吸收分解成血鐵質，隨尿排出形成 hemosiderinuria，正確。\n📚 出處：Wintrobe's Clinical Hematology 溶血性貧血章節；血管內溶血實驗室特徵。"
@@ -694,7 +694,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為新⽣兒溶⾎性疾病（hemolytic disease of newborn）引起的貧⾎？",
+   "q": "下列何者為新生兒溶血性疾病（hemolytic disease of newborn）引起的貧血？",
    "o": [
     "Hereditary hemolytic anemia",
     "Acquired autoimmune hemolytic anemia",
@@ -710,7 +710,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "type": "single",
    "q": "有關intrinsic factor（IF）的敘述，下列何者正確？",
    "o": [
-    "是⼀種醣蛋⽩",
+    "是一種醣蛋白",
     "由腸壁細胞合成",
     "IF的type II抗體會阻斷IF與Vit.B12的結合",
     "IF的type I抗體會阻斷IF-Vit.B12複合體與腸壁結合"
@@ -722,12 +722,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "某女性受檢者之⾎液檢體測得紅⾎球佔⾎液體積33%，紅⾎球數⽬3.3×106/μL，⾎⾊素11g/dL，下列敘述何者錯誤？",
+   "q": "某女性受檢者之血液檢體測得紅血球佔血液體積33%，紅血球數目3.3×106/μL，血色素11g/dL，下列敘述何者錯誤？",
    "o": [
     "MCV=100fL",
     "MCHC=33.3%",
     "MCH=150pg",
-    "可能有貧⾎症狀"
+    "可能有貧血症狀"
    ],
    "a": 2,
    "exp": "✅ (C) 此敘述錯誤。MCH = Hb ÷ RBC = 11 g/dL ÷ 3.3×10⁶/μL = 11 ÷ 33 × 1000 ≈ 33 pg，而非 150 pg。\n❌ (A) MCV = Hct ÷ RBC = 33% ÷ 3.3×10⁶/μL = 100 fL，正確。\n❌ (B) MCHC = Hb ÷ Hct = 11 ÷ 33 = 33.3%，正確。\n❌ (D) Hb 11 g/dL 對女性而言已屬輕度貧血，故可能有貧血症狀，正確。\n📚 出處：血液學紅血球指數計算；臨床血液學之 MCV、MCH、MCHC 定義。"
@@ -736,7 +736,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "⼈類第11號染⾊體含有下列那些⾎紅蛋⽩（globin）基因？",
+   "q": "人類第11號染色體含有下列那些血紅蛋白（globin）基因？",
    "o": [
     "α1, β, Gγ, Aγ, δ, ζ, α",
     "ζ, α1, α2",
@@ -750,12 +750,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是多發性骨髓瘤（multiple myeloma）病患常⾒的臨床症狀？",
+   "q": "下列何者不是多發性骨髓瘤（multiple myeloma）病患常見的臨床症狀？",
    "o": [
     "骨頭疼痛",
-    "貧⾎",
+    "貧血",
     "腎衰竭",
-    "低⾎鈣"
+    "低血鈣"
    ],
    "a": 3,
    "exp": "✅ (D) 多發性骨髓瘤常有骨頭疼痛（骨溶蝕）、貧血、腎衰竭、高血鈣等症狀；因骨破壞釋出鈣質，病人多為高血鈣而非低血鈣，故「低血鈣」不是常見症狀。\n❌ (A) 骨髓瘤浸潤與骨溶蝕病變造成骨頭疼痛，常見。\n❌ (B) 骨髓被浸潤及造血受抑造成貧血，常見。\n❌ (C) 單株輕鏈（Bence Jones protein）與高血鈣導致腎衰竭，常見。\n📚 出處：Williams Hematology 多發性骨髓瘤章節；CRAB 症狀（高血鈣、腎衰竭、貧血、骨病變）。"
@@ -764,7 +764,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "慢性骨髓性⽩⾎病（CML）的費城染⾊體所造成之BCR-ABL1異常融合蛋⽩質具下列何種活性，導致細胞快速增⽣？",
+   "q": "慢性骨髓性白血病（CML）的費城染色體所造成之BCR-ABL1異常融合蛋白質具下列何種活性，導致細胞快速增生？",
    "o": [
     "Alkaline phosphatase",
     "Cyclin-D kinase",
@@ -778,7 +778,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "在臺灣，下列那⼀種免疫型惡性淋巴瘤的比例最⾼？",
+   "q": "在臺灣，下列那一種免疫型惡性淋巴瘤的比例最高？",
    "o": [
     "T cell",
     "B cell",
@@ -792,12 +792,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "某位新⽣兒早上8：00的⽩⾎球數⽬為13,000/μL、嗜中性球為40%、淋巴球為25%，下午5：00⽩⾎球數⽬為 26,000/μL、嗜中性球為30%、淋巴球為45%，下列敘述何者正確？",
+   "q": "某位新生兒早上8：00的白血球數目為13,000/μL、嗜中性球為40%、淋巴球為25%，下午5：00白血球數目為 26,000/μL、嗜中性球為30%、淋巴球為45%，下列敘述何者正確？",
    "o": [
-    "該新⽣兒早上8：00的⽩⾎球數⽬⾼於參考值範圍",
-    "該新⽣兒下午5：00的⽩⾎球數⽬低於參考值範圍",
-    "⽩⾎球數⽬參考值範圍於不同年齡皆⼀致",
-    "新⽣兒的⽩⾎球數⽬參考值範圍較成⼈者為⾼"
+    "該新生兒早上8：00的白血球數目高於參考值範圍",
+    "該新生兒下午5：00的白血球數目低於參考值範圍",
+    "白血球數目參考值範圍於不同年齡皆一致",
+    "新生兒的白血球數目參考值範圍較成人者為高"
    ],
    "a": 3,
    "exp": "✅ (D) 新生兒的白血球參考值範圍原本就高於成人，剛出生白血球可達 9,000～30,000/μL，故其參考值上限較成人為高。\n❌ (A) 新生兒早上 8:00 白血球 13,000/μL 落在新生兒正常範圍內，並不高於參考值。\n❌ (B) 下午 5:00 白血球 26,000/μL 亦在新生兒可接受範圍內，並非低於參考值。\n❌ (C) 白血球參考值隨年齡不同而異，新生兒明顯高於成人，並非一致。\n📚 出處：臨床血液學；新生兒與各年齡層白血球計數參考值差異。"
@@ -806,12 +806,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "以流式細胞儀（flow cytometry）與⾃動化全⾎細胞計數（complete blood count, CBC）儀進⾏⽩⾎球檢驗時，下列何者最正確？",
+   "q": "以流式細胞儀（flow cytometry）與自動化全血細胞計數（complete blood count, CBC）儀進行白血球檢驗時，下列何者最正確？",
    "o": [
-    "⼆者皆須先將紅⾎球溶解，並進⾏螢光抗體標⽰",
-    "⾃動化全⾎細胞計數上機前不需溶解紅⾎球，也可不需使⽤螢光抗體標⽰",
-    "流式細胞儀上機前需先離⼼將紅⾎球移除",
-    "流式細胞儀使⽤後樣本，可以直接再⽤⾃動化全⾎細胞計數分析，反之亦然"
+    "二者皆須先將紅血球溶解，並進行螢光抗體標示",
+    "自動化全血細胞計數上機前不需溶解紅血球，也可不需使用螢光抗體標示",
+    "流式細胞儀上機前需先離心將紅血球移除",
+    "流式細胞儀使用後樣本，可以直接再用自動化全血細胞計數分析，反之亦然"
    ],
    "a": 1,
    "exp": "✅ (B) 自動化全血細胞計數儀分析時雖會以溶血劑處理紅血球以計數白血球，但樣本上機前不需事先溶血，也不一定需要螢光抗體標示；而流式細胞儀則需溶血、標示抗體等前處理，故選 B。\n❌ (A) 並非兩者都須先溶血並進行螢光抗體標示，自動計數儀不須螢光標示。\n❌ (C) 流式細胞儀通常以溶血方式處理紅血球而非離心移除。\n❌ (D) 兩者前處理不同（抗體標示、溶血），用過之樣本不可直接交互使用。\n📚 出處：臨床血液學檢驗技術；自動化血球計數儀與流式細胞儀之原理差異。"
@@ -820,7 +820,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為正常成⼈主要的造⾎器官？",
+   "q": "下列何者為正常成人主要的造血器官？",
    "o": [
     "肝臟",
     "腎臟",
@@ -848,7 +848,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是⼈類初級（primary）的淋巴細胞⽣成器官？①bone marrow ②thymus ③spleen ④lymphnodes ⑤liver",
+   "q": "下列那些是人類初級（primary）的淋巴細胞生成器官？①bone marrow ②thymus ③spleen ④lymphnodes ⑤liver",
    "o": [
     "③⑤",
     "①④",
@@ -862,7 +862,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Infectious mononucleosis的⾎液檢驗變化包括下列何者？①lymphocytosis ②pleomorphic atypicallymphocytes ③antibody against EBV ④heterophile antibody",
+   "q": "Infectious mononucleosis的血液檢驗變化包括下列何者？①lymphocytosis ②pleomorphic atypicallymphocytes ③antibody against EBV ④heterophile antibody",
    "o": [
     "①②③④",
     "僅①②③",
@@ -876,7 +876,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列那種染⾊體變化常⾒於化療藥物etoposide引起的therapy-related AML？",
+   "q": "下列那種染色體變化常見於化療藥物etoposide引起的therapy-related AML？",
    "o": [
     "t(9;22)BCR-ABL1",
     "t(12;21)ETV6-RUNX1",
@@ -890,12 +890,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是凝⾎第八因⼦與第九因⼦的共通性質？",
+   "q": "下列何者不是凝血第八因子與第九因子的共通性質？",
    "o": [
-    "兩者皆屬於肝臟製造的維⽣素K依賴型凝⾎因⼦",
-    "缺乏第八或第九因⼦所引起的疾病皆為⾎友病",
-    "臨床篩檢試驗皆使⽤APTT",
-    "兩者的基因皆座落於X染⾊體"
+    "兩者皆屬於肝臟製造的維生素K依賴型凝血因子",
+    "缺乏第八或第九因子所引起的疾病皆為血友病",
+    "臨床篩檢試驗皆使用APTT",
+    "兩者的基因皆座落於X染色體"
    ],
    "a": 0,
    "exp": "✅ (A) 第八因子（FVIII）並非維生素K依賴型凝血因子。維生素K依賴因子為II、VII、IX、X及protein C、S、Z，FVIII由肝臟及內皮細胞製造但不需維生素K。第九因子（FIX）才是維生素K依賴型。故「兩者皆屬維生素K依賴」錯誤。\n❌ (B) FVIII缺乏為hemophilia A，FIX缺乏為hemophilia B，兩者皆屬血友病，敘述正確。\n❌ (C) 兩者缺乏皆造成內因性路徑障礙，APTT延長，篩檢正確。\n❌ (D) FVIII與FIX基因皆位於X染色體（Xq28與Xq27.1），X-linked隱性遺傳，敘述正確。\n📚 出處：Robbins Basic Pathology 出血性疾病章節；Harrison's 凝血因子特性表；FVIII非維生素K依賴。"
@@ -904,7 +904,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "那⼀型von Willebrand disease（VWD）的特徵是von Willebrand factor（VWF）吸附凝⾎第八因⼦能⼒下降？",
+   "q": "那一型von Willebrand disease（VWD）的特徵是von Willebrand factor（VWF）吸附凝血第八因子能力下降？",
    "o": [
     "Type 2A",
     "Type 2B",
@@ -920,9 +920,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "type": "single",
    "q": "有關von Willebrand factor（VWF）之敘述，下列何者錯誤？",
    "o": [
-    "儲存於⾎⼩板α顆粒或內⽪細胞Weibel-Palade bodies",
-    "受⾎型影響，O型⼈⾎中VWF含量最低",
-    "Ristocetin可誘導VWF吸附於⾎⼩板表⾯",
+    "儲存於血小板α顆粒或內皮細胞Weibel-Palade bodies",
+    "受血型影響，O型人血中VWF含量最低",
+    "Ristocetin可誘導VWF吸附於血小板表面",
     "VWF缺乏導致VWD，其症狀男性較女性嚴重"
    ],
    "a": 3,
@@ -932,12 +932,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "有關肝素（heparin）作⽤模式，下列敘述何者錯誤？",
+   "q": "有關肝素（heparin）作用模式，下列敘述何者錯誤？",
    "o": [
-    "誘發⾎⼩板數⽬下降⽽達到抗凝⾎效果",
-    "可使⽤於治療及預防靜脈⾎栓",
+    "誘發血小板數目下降而達到抗凝血效果",
+    "可使用於治療及預防靜脈血栓",
     "實驗室以APTT試驗監測肝素療效，通常需維持參考值上限1.5～2.5倍",
-    "低分⼦量肝素（low molecular weight heparin）可使⽤於孕婦"
+    "低分子量肝素（low molecular weight heparin）可使用於孕婦"
    ],
    "a": 0,
    "exp": "✅ (A) Heparin本身不透過誘發血小板下降來抗凝血；其抗凝機轉是與antithrombin III結合，增強其對thrombin及factor Xa的抑制。血小板下降是heparin-induced thrombocytopenia（HIT）的併發症，非治療機轉。故敘述錯誤。\n❌ (B) Heparin用於靜脈血栓的治療與預防，正確。\n❌ (C) 以APTT監測unfractionated heparin，維持參考值上限1.5–2.5倍，正確。\n❌ (D) LMWH不通過胎盤，可用於孕婦，正確。\n📚 出處：Goodman & Gilman's Pharmacological Basis of Therapeutics 抗凝血藥章節；heparin-antithrombin機轉與HIT。"
@@ -948,10 +948,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "type": "single",
    "q": "當結合檢驗前風險（pretest probability）臨床評估時，下列那項檢驗最適合排除肺動脈栓塞？",
    "o": [
-    "D⼆聚體（d-dimer）定性檢驗",
-    "D⼆聚體（d-dimer）定量檢驗",
-    "纖維蛋⽩裂解產物（FDP）定性檢驗",
-    "纖維蛋⽩裂解產物（FDP）定量檢驗"
+    "D二聚體（d-dimer）定性檢驗",
+    "D二聚體（d-dimer）定量檢驗",
+    "纖維蛋白裂解產物（FDP）定性檢驗",
+    "纖維蛋白裂解產物（FDP）定量檢驗"
    ],
    "a": 1,
    "exp": "✅ (B) 定量D-dimer配合臨床pretest probability（如Wells score）最適合排除肺動脈栓塞。定量檢驗敏感度高，陰性預測值佳，可安全排除低度風險患者。\n❌ (A) 定性D-dimer敏感度及標準化不足，較不適合排除PE。\n❌ (C) FDP特異性低，多種情況（手術、發炎）皆上升，不適合排除PE。\n❌ (D) 定量FDP亦缺乏特異性，非排除PE的首選。\n📚 出處：Harrison's Principles of Internal Medicine 肺栓塞章節；D-dimer定量檢驗結合pretest probability的診斷流程。"
@@ -960,10 +960,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列何者與⾎液同半胱胺酸（homocysteine）濃度上升最無關？",
+   "q": "下列何者與血液同半胱胺酸（homocysteine）濃度上升最無關？",
    "o": [
     "葉酸缺乏",
-    "維⽣素B6缺乏",
+    "維生素B6缺乏",
     "methylenetetrahydrofolate還原酶基因突變",
     "蛋胺酸（methionine）缺乏"
    ],
@@ -974,12 +974,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下表有關⾎⼩板減少症與A型⾎友病之比較，何者最不恰當？",
+   "q": "下表有關血小板減少症與A型血友病之比較，何者最不恰當？",
    "o": [
     "①臨床表現",
     "②Bleeding time",
     "③PFA-100 Closure time",
-    "④凝⾎檢查 aPTT"
+    "④凝血檢查 aPTT"
    ],
    "a": 2,
    "exp": "✅ (C) PFA-100 closure time在血小板減少症與A型血友病的比較最不恰當。PFA-100對vWD及血小板功能異常敏感，但對A型血友病（FVIII缺乏）通常正常或僅輕微延長，無法有效區分兩者；血小板減少症則可能延長。故此項作為鑑別依據最不合適。\n❌ (A) 臨床表現（黏膜出血 vs 深部關節肌肉出血）具鑑別價值。\n❌ (B) Bleeding time在血小板減少時延長，在A型血友病通常正常，可區分。\n❌ (D) aPTT在A型血友病延長，在血小板減少症正常，具鑑別價值。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods 止血檢驗章節；PFA-100的適應症與限制。",
@@ -989,7 +989,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "有關內⽪細胞製造的抗⾎⼩板凝集物質，下列何者錯誤？",
+   "q": "有關內皮細胞製造的抗血小板凝集物質，下列何者錯誤？",
    "o": [
     "NO",
     "ADPase",
@@ -1003,7 +1003,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "在⾎⼩板內進⾏以下反應，下列有關此反應之敘述，何者正確？",
+   "q": "在血小板內進行以下反應，下列有關此反應之敘述，何者正確？",
    "o": [
     "終產物為 thromboxane A2；cAMP濃度上升",
     "終產物為 prostacyclin ；cAMP濃度上升",
@@ -1018,7 +1018,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "以標準試劑濃度檢測Bernard Soulier syndrome病⼈⾎⼩板之凝集功能，下列何者為最常⾒的結果？",
+   "q": "以標準試劑濃度檢測Bernard Soulier syndrome病人血小板之凝集功能，下列何者為最常見的結果？",
    "o": [
     "圖①",
     "圖②",
@@ -1033,12 +1033,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "有關⾎⼩板促進⾎液凝固之敘述，下列何者錯誤？",
+   "q": "有關血小板促進血液凝固之敘述，下列何者錯誤？",
    "o": [
-    "⾎⼩板表⾯提供磷脂質（phospholipid），有利於外因性路徑tenase之形成",
-    "⾎⼩板表⾯提供磷脂質，有利於prothrombinase之形成",
-    "⾎⼩板表⾯提供磷脂質，有利內因性路徑tenase之形成",
-    "⾎⼩板表⾯提供磷脂質，有利於thrombomodulin-thrombin complex之形成"
+    "血小板表面提供磷脂質（phospholipid），有利於外因性路徑tenase之形成",
+    "血小板表面提供磷脂質，有利於prothrombinase之形成",
+    "血小板表面提供磷脂質，有利內因性路徑tenase之形成",
+    "血小板表面提供磷脂質，有利於thrombomodulin-thrombin complex之形成"
    ],
    "a": 3,
    "exp": "✅ (D) Thrombomodulin由內皮細胞表現，與thrombin結合成複合體後活化protein C，屬抗凝血機轉，並非血小板表面磷脂質所促進。血小板表面磷脂質主要參與tenase及prothrombinase複合體形成。故錯誤。\n❌ (A) 血小板表面磷脂質（PF3）促進外因性路徑tenase（TF-VIIa-IXa）形成。\n❌ (B) 血小板磷脂質促進prothrombinase（Xa-Va）形成，利於凝血酶生成。\n❌ (C) 血小板磷脂質亦促進內因性路徑tenase（VIIIa-IXa）形成。\n📚 出處：Williams Hematology 血小板與凝血機轉章節；血小板磷脂質在tenase及prothrombinase的角色。"
@@ -1047,7 +1047,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下列何者最常在⾎庫檢驗中造成冷凝集素產⽣的凝集作⽤？",
+   "q": "下列何者最常在血庫檢驗中造成冷凝集素產生的凝集作用？",
    "o": [
     "Anti-I",
     "Anti-P",
@@ -1061,11 +1061,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "發⽣輸⾎反應時，下列何種情境應檢測病⼈IgA濃度？",
+   "q": "發生輸血反應時，下列何種情境應檢測病人IgA濃度？",
    "o": [
-    "懷疑IgA引起之溶⾎反應",
-    "懷疑輸⾎相關急性肺傷害",
-    "懷疑輸⾎相關移植體反宿主反應",
+    "懷疑IgA引起之溶血反應",
+    "懷疑輸血相關急性肺傷害",
+    "懷疑輸血相關移植體反宿主反應",
     "懷疑休克性過敏反應"
    ],
    "a": 3,
@@ -1075,12 +1075,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "輸⾎後⼆星期病⼈出現發燒、全⾎球低下、紅疹、肝功能異常。懷疑下列何種輸⾎反應時，需檢測病⼈⾎液中是否有捐贈者之淋巴球，以確認是否有chimerism現象？",
+   "q": "輸血後二星期病人出現發燒、全血球低下、紅疹、肝功能異常。懷疑下列何種輸血反應時，需檢測病人血液中是否有捐贈者之淋巴球，以確認是否有chimerism現象？",
    "o": [
-    "延遲性溶⾎反應",
-    "輸⾎相關急性肺傷害",
-    "輸⾎相關移植體反宿主反應",
-    "輸⾎後巨細胞病毒感染"
+    "延遲性溶血反應",
+    "輸血相關急性肺傷害",
+    "輸血相關移植體反宿主反應",
+    "輸血後巨細胞病毒感染"
    ],
    "a": 2,
    "exp": "✅ (C) 輸血後2週出現發燒、全血球低下、紅疹、肝功能異常，高度懷疑輸血相關移植體反宿主反應（TA-GVHD）。確認需檢測病人血液中是否有捐贈者淋巴球（chimerism），證明捐贈者淋巴球在病人體內存活並增殖。\n❌ (A) 延遲性溶血反應主要表現為黃疸、貧血，無全血球低下。\n❌ (B) TRALI表現為急性呼吸窘迫，無肝異常或chimerism。\n❌ (D) 巨細胞病毒感染無捐贈者淋巴球chimerism的特徵。\n📚 出處：Technical Manual of the American Association of Blood Banks TA-GVHD章節；chimerism檢測與診斷。"
@@ -1089,7 +1089,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "⼩章最近臉⾊蒼⽩，醫師發現他⾎中⽩⾎球超標（過⾼），⾎液抹片如下圖。下列何者是最可能的診斷？",
+   "q": "小章最近臉色蒼白，醫師發現他血中白血球超標（過高），血液抹片如下圖。下列何者是最可能的診斷？",
    "o": [
     "Burkitt lymphoma",
     "Hairy cell leukemia",
@@ -1104,7 +1104,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "承上題，下列何種表⾯標記組合最能代表圖中的腫瘤細胞？",
+   "q": "承上題，下列何種表面標記組合最能代表圖中的腫瘤細胞？",
    "o": [
     "CD5(+)CD19(+)CD23(+)",
     "CD5(+)CD19(-)CD23(+)",
@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "35歲男性因腹脹就醫，CBC檢驗結果為WBC 65.6×109/L、RBC 3.05×1012/L、Hb 9.1g/dL、PLT280×109/L，周邊⾎液抹片如圖，箭頭所指為下列何種細胞？",
+   "q": "35歲男性因腹脹就醫，CBC檢驗結果為WBC 65.6×109/L、RBC 3.05×1012/L、Hb 9.1g/dL、PLT280×109/L，周邊血液抹片如圖，箭頭所指為下列何種細胞？",
    "o": [
     "Blast",
     "Promyelocyte",
@@ -1134,7 +1134,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "承上題，其LAP score為12，則此病例的⾎液細胞最可能發⽣下列那種染⾊體轉位？",
+   "q": "承上題，其LAP score為12，則此病例的血液細胞最可能發生下列那種染色體轉位？",
    "o": [
     "t(9;22)BCR-ABL1",
     "t(12;21)ETV6-RUNX1",

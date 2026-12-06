@@ -12,9 +12,10 @@
   python3 ~/TelegramClaude/kaoguhero/tools/gen_civil.py [gao|local] [--limit N]
 產出：out/<pid>.js、outimg/*.webp、<spec>-index.json、<spec>-skipped.json、figs.json
 """
-import unicodedata, os, re, sys, json, glob, collections
+import os, re, sys, json, glob, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import parse as P
+from clean_compat import fix as fix_compat
 import parse_gao as G
 
 LAB = 'ABCDE'      # 少數卷是五選一
@@ -416,9 +417,7 @@ def main():
               'window.APP_EXAM_PAPERS = window.APP_EXAM_PAPERS || {};\n'
               "window.APP_EXAM_PAPERS['%s'] = %s;\n") % (
               paper['title'], len(qs), pid, json.dumps(paper, ensure_ascii=False, indent=1))
-        # 舊 PDF 把「不行理列」寫成相容區字碼（U+F900 起），看起來一樣但搜尋找不到
-        js = re.sub('[\uf900-\ufaff]', lambda m: unicodedata.normalize('NFKC', m.group(0)), js)
-        open(os.path.join('out', pid + '.js'), 'w', encoding='utf-8').write(js)
+        open(os.path.join('out', pid + '.js'), 'w', encoding='utf-8').write(fix_compat(js))
         done.append([pid, len(qs)]); pdfmap[pid] = '%s_%s_%s' % (code, c, s)
         made.add(key)
         if limit and len(done) >= limit: break

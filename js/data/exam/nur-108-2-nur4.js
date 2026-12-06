@@ -1116,7 +1116,7 @@ window.APP_EXAM_PAPERS['nur-108-2-nur4'] = {
    "q": "王小弟，8 歲，罹患細菌性腦膜炎（bacterial meningitis），下列徵象何者正確？",
    "o": [
     "巴氏徵象（Barlow's sign）陰性",
-    "布魯金斯基氏徵象（Brudzinski's sign）陽性",
+    "布魯金斯基氏徵象（Brudzinski's sign）陽性",
     "克爾尼格氏徵象（Kernig's sign）陰性",
     "反彈性疼痛（Rebounding pain）陽性"
    ],

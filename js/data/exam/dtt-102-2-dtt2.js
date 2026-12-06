@@ -19,12 +19,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列有關包埋材的敘述，何者正確？",
+   "q": "下列有關包埋材的敘述，何者正確？",
    "o": [
     "與石膏結合包埋材（gypsum-bonded investment）比較，磷酸結合包埋材（phosphate-bonded investment）工作時間（working time）較長",
-    "造成石膏結合包埋材溫度膨脹（thermal expansion）是因石膏固態相形變（solid-state phase transformation）",
+    "造成石膏結合包埋材溫度膨脹（thermal expansion）是因石膏固態相形變（solid-state phase transformation）",
     "磷酸結合包埋材結合劑（binder）的主要成分之一是磷酸鉀（potassium phosphate）",
-    "高熔點金屬鑄造時，可使用磷酸結合包埋材"
+    "高熔點金屬鑄造時，可使用磷酸結合包埋材"
    ],
    "a": 3,
    "exp": "✅ (D) 磷酸結合包埋材能承受較高的燒模與鑄造溫度，適用於高熔點合金。\n❌ (A) 磷酸結合包埋材的工作時間通常較短，實際時間也受配方與調拌溫度影響。\n❌ (B) 熱膨脹主要來自石英或方石英等二氧化矽耐火材的晶型轉變。\n❌ (C) 傳統磷酸結合劑的主要反應物是磷酸二氫銨與氧化鎂。\n📚 出處：牙科鑄造包埋材的結合劑、耐火材與熱膨脹"
@@ -33,12 +33,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "鑄造時使用離心技術（centrifugal technique），下列敘述何者正確？",
+   "q": "鑄造時使用離心技術（centrifugal technique），下列敘述何者正確？",
    "o": [
     "3 毫米直徑的鑄道（sprue）常用於小臼齒的鑄造",
-    "鑄道接在牙齒的正中窩（central fossa）比較理想",
-    "鑄道（sprue）可在鑄造時幫助金屬在重要部位先硬化",
-    "金屬牙冠蠟型包埋時，蠟型到鑄造環（ring）頂端的距離至少必須要有 3 毫米"
+    "鑄道接在牙齒的正中窩（central fossa）比較理想",
+    "鑄道（sprue）可在鑄造時幫助金屬在重要部位先硬化",
+    "金屬牙冠蠟型包埋時，蠟型到鑄造環（ring）頂端的距離至少必須要有 3 毫米"
    ],
    "a": 2
   },
@@ -46,12 +46,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是金屬橋體（metal pontic）的優點？",
+   "q": "下列何者不是金屬橋體（metal pontic）的優點？",
    "o": [
     "生物相容性（biocompatible）",
-    "強度（strength）",
+    "強度（strength）",
     "簡單的製作步驟",
-    "適用於修復垂直空間不足的位置"
+    "適用於修復垂直空間不足的位置"
    ],
    "a": 0,
    "exp": "✅ (A) 生物相容性取決於合金成分、表面拋光及清潔狀況，無法單憑全金屬設計認定為其特有優點。\n❌ (B) 橋體由金屬整體承力，能抵抗後牙區的咬合負荷。\n❌ (C) 全金屬橋體省去築瓷、燒瓷等鑲面步驟。\n❌ (D) 不必另留瓷層厚度，垂直空間有限時較容易保留足夠的承力截面。\n📚 出處：《Contemporary Fixed Prosthodontics》〈Pontic Design〉"
@@ -60,11 +60,11 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列何者橋體設計，不適用金屬-陶瓷（metal-ceramic）材料？",
+   "q": "下列何者橋體設計，不適用金屬-陶瓷（metal-ceramic）材料？",
    "o": [
     "衛生橋體（sanitary pontic）",
-    "卵型橋體（ovate pontic）",
-    "改良式覆嵴橋體（modified ridge lap pontic）",
+    "卵型橋體（ovate pontic）",
+    "改良式覆嵴橋體（modified ridge lap pontic）",
     "錐型橋體（conical pontic）"
    ],
    "a": 0
@@ -73,7 +73,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列金屬合金（metal alloy）的金含量，由大排到小，何者正確？",
+   "q": "下列金屬合金（metal alloy）的金含量，由大排到小，何者正確？",
    "o": [
     "Jelenko O > Cameo > Option > Jelstar",
     "Cameo > Jelenko O > Option > Jelstar",
@@ -87,12 +87,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列何種橋體設計，不會接觸到橋體下的黏膜（mucosa）？",
+   "q": "下列何種橋體設計，不會接觸到橋體下的黏膜（mucosa）？",
    "o": [
     "衛生橋體（sanitary pontic）",
-    "改良式覆嵴橋體（modified ridge lap pontic）",
+    "改良式覆嵴橋體（modified ridge lap pontic）",
     "錐型橋體（conical pontic）",
-    "卵型橋體（ovate pontic）"
+    "卵型橋體（ovate pontic）"
    ],
    "a": 0,
    "exp": "✅ (A) 衛生橋體的底部完全離開牙嵴，清潔用具可從橋體下方通過。\n❌ (B) 改良式覆嵴橋體仍在頰側接觸牙嵴，以維持外觀。\n❌ (C) 錐型橋體以圓鈍尖端小範圍接觸嵴頂。\n❌ (D) 卵型橋體的凸面伸入軟組織凹窩，形成自然的萌出輪廓。\n📚 出處：《Contemporary Fixed Prosthodontics》〈Pontic Design〉"
@@ -101,12 +101,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是金屬鑄造（casting）時產生很多小結（multiple nodules）的可能原因？",
+   "q": "下列何者不是金屬鑄造（casting）時產生很多小結（multiple nodules）的可能原因？",
    "o": [
-    "包埋時抽真空不足（inadequate vacuum）",
-    "不適當的毛刷技術（improper brush technique）",
-    "表面活性劑不足（lack of surfactant）",
-    "溫度上升太快（too-rapid heating）"
+    "包埋時抽真空不足（inadequate vacuum）",
+    "不適當的毛刷技術（improper brush technique）",
+    "表面活性劑不足（lack of surfactant）",
+    "溫度上升太快（too-rapid heating）"
    ],
    "a": 3,
    "exp": "✅ (D) 升溫過快容易使包埋模龜裂，金屬流入裂縫形成薄鰭；多發圓形小結則是蠟型表面氣泡留下的痕跡。\n❌ (A) 抽真空不足會使調好的包埋材殘留較多空氣。\n❌ (B) 毛刷塗布不當，容易把氣泡留在蠟型的溝窩處。\n❌ (C) 表面活性劑不足使包埋漿不易潤濕蠟面，氣泡較難排開。\n📚 出處：失蠟鑄造缺陷之表面小結與鰭狀突起"
@@ -115,10 +115,10 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "關於石膏結合包埋材（gypsum-bonded investment）敘述，下列何者錯誤？",
+   "q": "關於石膏結合包埋材（gypsum-bonded investment）敘述，下列何者錯誤？",
    "o": [
     "減少水粉比（water/powder），可增加包埋材的聚合膨脹（setting expansion）",
-    "增加鑄造環內襯（ring liner）厚度，可增加包埋材的聚合膨脹（setting expansion）",
+    "增加鑄造環內襯（ring liner）厚度，可增加包埋材的聚合膨脹（setting expansion）",
     "減少攪拌時間，可增加包埋材的聚合膨脹（setting expansion）",
     "濕潤的鑄造環內襯（wet ring liner），可增加包埋材的吸濕性膨脹（hygroscopic expansion）"
    ],
@@ -129,7 +129,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "在牙骨質牙釉質交界（cemento-enamel junction, CEJ）處，上顎牙齒頰舌方向的寬度，下列排序何者最正確？",
+   "q": "在牙骨質牙釉質交界（cemento-enamel junction, CEJ）處，上顎牙齒頰舌方向的寬度，下列排序何者最正確？",
    "o": [
     "第一小臼齒 > 正中門齒 > 犬齒",
     "犬齒 > 第一小臼齒 > 正中門齒",
@@ -143,7 +143,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下顎牙齒牙骨質牙釉質交界（cemento-enamel junction, CEJ）處的直徑，下列排序何者錯誤？",
+   "q": "下顎牙齒牙骨質牙釉質交界（cemento-enamel junction, CEJ）處的直徑，下列排序何者錯誤？",
    "o": [
     "近遠心（mesial-distal）方向，正中門齒 < 側門齒",
     "頰舌（facial-lingual）方向，第二小臼齒 < 第一小臼齒",
@@ -160,12 +160,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列有關金屬-瓷鑲面牙冠設計的敘述，何者正確？",
+   "q": "下列有關金屬-瓷鑲面牙冠設計的敘述，何者正確？",
    "o": [
-    "製作金屬-瓷鑲面牙冠（metal-ceramic veneer crown）的金屬底部構造（metal substructure）有均勻厚度比較理想，因為可以得到較理想的金屬強度",
-    "對咬牙咬合點必須離金屬-瓷交界（metal-porcelain junction）至少 2 毫米以上",
-    "金屬底部構造（metal substructure）在金屬-瓷交界（metal-porcelain junction）處，絕對不可有尖銳角度（sharp angle）",
-    "金屬-瓷鑲面牙冠（metal-ceramic veneer crown）瓷的厚度須至少 2 毫米，否則瓷容易碎裂"
+    "製作金屬-瓷鑲面牙冠（metal-ceramic veneer crown）的金屬底部構造（metal substructure）有均勻厚度比較理想，因為可以得到較理想的金屬強度",
+    "對咬牙咬合點必須離金屬-瓷交界（metal-porcelain junction）至少 2 毫米以上",
+    "金屬底部構造（metal substructure）在金屬-瓷交界（metal-porcelain junction）處，絕對不可有尖銳角度（sharp angle）",
+    "金屬-瓷鑲面牙冠（metal-ceramic veneer crown）瓷的厚度須至少 2 毫米，否則瓷容易碎裂"
    ],
    "a": 2,
    "exp": "✅ (C) 支架承托瓷層的轉角應圓鈍，以免尖角造成應力集中。交界邊緣仍可設計成界線清楚的對接。\n❌ (A) 支架應隨牙冠外形調整厚度，讓鑲瓷均勻受托。\n❌ (B) 咬合點應避開交界，常見建議距離為 1.5 mm，並非一律至少 2 mm。\n❌ (D) 瓷層無須至少 2 mm，過厚且缺乏支撐反而容易崩裂。\n📚 出處：[《Crowns and Bridges》金瓷交界與咬合接觸設計](https://www.mohp.gov.eg/theducation/SecondGroup/Dental_specialty/Term1/Crowns-and-bridges-fixed-prostheses/Crowns-and-bridges-fixed-prostheses.pdf#page=81)"
@@ -174,7 +174,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是卵型橋體（ovate pontic）的優點？",
+   "q": "下列何者不是卵型橋體（ovate pontic）的優點？",
    "o": [
     "非常好的美觀（superior esthetics）",
     "適用於牙嵴缺損（residual ridge defects）",
@@ -188,12 +188,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "金屬-瓷牙冠（metal-ceramic crown）使用金-鉑-鈀（gold-platinum-palladium）鑄造金屬時，下列何者正確？",
+   "q": "金屬-瓷牙冠（metal-ceramic crown）使用金-鉑-鈀（gold-platinum-palladium）鑄造金屬時，下列何者正確？",
    "o": [
-    "選用的鑄造金屬溫度收縮係數（thermal contraction coefficient, α）必須小於選用陶瓷的溫度收縮係數",
-    "使用銅（copper）可加強金屬的強度",
-    "加入鐵（iron）可以增強陶瓷與金屬之間的鍵結",
-    "不可加入錫（tin）以免影響陶瓷的顏色及美觀"
+    "選用的鑄造金屬溫度收縮係數（thermal contraction coefficient, α）必須小於選用陶瓷的溫度收縮係數",
+    "使用銅（copper）可加強金屬的強度",
+    "加入鐵（iron）可以增強陶瓷與金屬之間的鍵結",
+    "不可加入錫（tin）以免影響陶瓷的顏色及美觀"
    ],
    "a": 2,
    "exp": "✅ (C) 少量鐵可在合金表面形成氧化物，使瓷與金屬之間產生化學鍵結。\n❌ (A) 金屬的熱收縮係數通常宜略大於瓷，使冷卻後的瓷層承受輕微壓應力。\n❌ (B) 銅雖可硬化一般鑄金合金，但易氧化、影響瓷色，非此類高金金瓷合金的典型強化成分。\n❌ (D) 錫可少量加入以形成有利於鍵結的氧化層。\n📚 出處：金－鉑－鈀烤瓷合金之微量元素與氧化層鍵結"
@@ -202,7 +202,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "根據美國牙醫學會（American Dental Association, ADA）的分類，下列何者屬於貴金屬（noble metal）？",
+   "q": "根據美國牙醫學會（American Dental Association, ADA）的分類，下列何者屬於貴金屬（noble metal）？",
    "o": [
     "Jelenko O",
     "Cameo",
@@ -216,7 +216,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "根據美國牙醫學會（American Dental Association, ADA）的分類，下列何者屬於高貴金屬（high-noblemetal）？",
+   "q": "根據美國牙醫學會（American Dental Association, ADA）的分類，下列何者屬於高貴金屬（high-noblemetal）？",
    "o": [
     "Protocol",
     "Liberty",
@@ -230,10 +230,10 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Pindex 單齒模（die）系統與 DiLok 單齒模系統相比較，下列何項描述不是 Pindex 單齒模系統的優點？",
+   "q": "Pindex 單齒模（die）系統與 DiLok 單齒模系統相比較，下列何項描述不是 Pindex 單齒模系統的優點？",
    "o": [
     "可移動（removable）的單齒模",
-    "倒模時不會受到干擾（unimpeded）",
+    "倒模時不會受到干擾（unimpeded）",
     "需要特殊設備",
     "體積比較小"
    ],
@@ -244,12 +244,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列有關銲接的敘述，何者錯誤？",
+   "q": "下列有關銲接的敘述，何者錯誤？",
    "o": [
-    "理想的銲接縫隙（soldering gap）約為 0.25 mm",
-    "後銲（post ceramic soldering）的主要缺點之一是銲接處強度（strength）不足",
-    "銲接用熔媒（soldering flux）主要作用是去除金屬氧化層",
-    "銲接時，陶瓷表面不可碰到銲接用熔媒"
+    "理想的銲接縫隙（soldering gap）約為 0.25 mm",
+    "後銲（post ceramic soldering）的主要缺點之一是銲接處強度（strength）不足",
+    "銲接用熔媒（soldering flux）主要作用是去除金屬氧化層",
+    "銲接時，陶瓷表面不可碰到銲接用熔媒"
    ],
    "a": 1,
    "exp": "✅ (B) 正確完成的後銲接頭可有足夠強度。主要限制是已燒好的瓷面須避免受損，銲後再燒瓷也可能使填料重熔。\n❌ (A) 約 0.25 mm 是常用的接縫設計值，可供熔融填料流入。\n❌ (C) 熔媒可去除或溶解氧化物，使填料潤濕金屬表面。\n❌ (D) 熔媒接觸瓷面可能侵蝕或污染表面，應避免。\n📚 出處：《Contemporary Fixed Prosthodontics》〈Connectors for Partial Fixed Dental Prostheses〉"
@@ -263,7 +263,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
     "偏向頰側（buccal）",
     "中間（middle）位置",
     "偏向舌側（lingual）",
-    "因人而異不一定"
+    "因人而異不一定"
    ],
    "a": 0,
    "exp": "✅ (A) 從咬合面看，上顎第二小臼齒的遠頰側與第一大臼齒的近頰側較突出，使兩牙接觸區偏頰側。\n❌ (B) 上顎兩顆小臼齒間的接觸較接近中央，本題問的是第二小臼齒與第一大臼齒之間。\n❌ (C) 此處通常是舌側鄰間隙較開闊，接觸區偏向另一側。\n❌ (D) 個體雖有差異，正常牙列仍有典型位置。\n📚 出處：《Wheeler’s Dental Anatomy, Physiology and Occlusion》[鄰接區與鄰間隙](https://library.csbmcampus.com/library_csbm/books/dental-technology/2.pdf#page=107)"
@@ -272,12 +272,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列有關橋體設計的敘述，何者錯誤？",
+   "q": "下列有關橋體設計的敘述，何者錯誤？",
    "o": [
-    "覆嵴橋體（ridge lap pontic）在舌側或頰側皆可模仿真牙的萌出部輪廓（emergence profile）",
-    "改良式覆嵴橋體（modified ridge lap pontic）舌側部位形狀豐隆（convex）較容易清潔",
+    "覆嵴橋體（ridge lap pontic）在舌側或頰側皆可模仿真牙的萌出部輪廓（emergence profile）",
+    "改良式覆嵴橋體（modified ridge lap pontic）舌側部位形狀豐隆（convex）較容易清潔",
     "錐型橋體（conical pontic）適合用於殘嵴較寬的後牙區",
-    "卵型橋體（ovate pontic）是所有橋體設計中最美觀的選擇"
+    "卵型橋體（ovate pontic）是所有橋體設計中最美觀的選擇"
    ],
    "a": 2,
    "exp": "✅ (C) 錐型橋體適合較窄的後牙殘嵴。若牙嵴寬平，小接觸點兩旁容易留下積食空間。\n❌ (A) 傳統覆嵴橋體跨在牙嵴上，頰、舌兩側皆能模擬真牙外形。\n❌ (B) 改良式覆嵴橋體的舌側修成凸面，便於牙線貼面清潔。\n❌ (D) 卵型橋體底部伸入軟組織凹窩，可塑造最自然的萌出輪廓。\n📚 出處：《Contemporary Fixed Prosthodontics》〈Pontic Design〉"
@@ -286,7 +286,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Munsell color order system 中的明度（value）對應於 CIELAB color system 的？",
+   "q": "Munsell color order system 中的明度（value）對應於 CIELAB color system 的？",
    "o": [
     "L*",
     "a*",
@@ -300,12 +300,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "根據美國牙醫學會（American Dental Association, ADA）的分類，高強度牙科硬石膏（high-strengthdental stone），屬於那一類牙用石膏製品（dental gypsum products）？",
+   "q": "根據美國牙醫學會（American Dental Association, ADA）的分類，高強度牙科硬石膏（high-strengthdental stone），屬於那一類牙用石膏製品（dental gypsum products）？",
    "o": [
-    "第二類（type II）",
-    "第三類（type III）",
-    "第四類（type IV）",
-    "第五類（type V）"
+    "第二類（type II）",
+    "第三類（type III）",
+    "第四類（type IV）",
+    "第五類（type V）"
    ],
    "a": 2
   },
@@ -316,9 +316,9 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "q": "使用 Vitapan 3D-Master shape guide 比色板比色步驟，一般先選擇：",
    "o": [
     "色別（hue）",
-    "色度（chroma）",
-    "亮度（lightness）",
-    "透明度（translucency）"
+    "色度（chroma）",
+    "亮度（lightness）",
+    "透明度（translucency）"
    ],
    "a": 2,
    "exp": "✅ (C) 3D-MASTER 先比較天然牙與哪一組色片最接近明暗程度，選定亮度組後再細分。\n❌ (A) 色別在最後判斷，觀察牙色相對於中間色偏紅或偏黃。\n❌ (B) 色度是顏色的濃淡，於選定亮度後比較。\n❌ (D) 透明度有助描述切端外觀，並非這套比色板的第一個分組依據。\n📚 出處：[VITA Toothguide 3D-MASTER 比色三步驟](https://mam.vita-zahnfabrik.com/portal/ecms_mdb_download.php?fallback=de&id=136738&neuste_version=1&sprache=en#page=6)"
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "請從下列金屬合金（metal alloy），選出楊氏係數（Young’s modulus）最低者：",
+   "q": "請從下列金屬合金（metal alloy），選出楊氏係數（Young’s modulus）最低者：",
    "o": [
     "Jelenko O",
     "Cameo",
@@ -343,12 +343,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "根據 Siebert 對於缺牙殘留牙嵴形變（residual ridge deformity）的分類，下列何者是第一類缺損（ClassI defect）的分類？",
+   "q": "根據 Siebert 對於缺牙殘留牙嵴形變（residual ridge deformity）的分類，下列何者是第一類缺損（ClassI defect）的分類？",
    "o": [
-    "牙嵴頰舌側寬度與牙嵴高度不變",
-    "牙嵴頰舌側寬度不變，牙嵴高度變低",
-    "牙嵴頰舌側寬度變小，牙嵴高度不變",
-    "牙嵴頰舌側寬度變小，牙嵴高度變低"
+    "牙嵴頰舌側寬度與牙嵴高度不變",
+    "牙嵴頰舌側寬度不變，牙嵴高度變低",
+    "牙嵴頰舌側寬度變小，牙嵴高度不變",
+    "牙嵴頰舌側寬度變小，牙嵴高度變低"
    ],
    "a": 2,
    "exp": "✅ (C) Seibert 第一類是水平向缺損，從咬合面看牙嵴變窄，但嵴頂仍保有原來的高度。\n❌ (A) 寬度與高度都正常，沒有此分類所描述的缺損。\n❌ (B) 僅高度降低屬第二類，也稱垂直向缺損。\n❌ (D) 寬度與高度同時減少屬第三類，為合併缺損。\n📚 出處：Seibert 缺牙殘嵴缺損分類"
@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列那種金屬成分，可以很快的形成金屬氧化層，提供賤金屬鑄造合金（base metal casting alloy）抗腐蝕（corrosion resistance）的作用？",
+   "q": "下列那種金屬成分，可以很快的形成金屬氧化層，提供賤金屬鑄造合金（base metal casting alloy）抗腐蝕（corrosion resistance）的作用？",
    "o": [
     "鎳（nickel）",
     "鈷（cobalt）",
@@ -371,12 +371,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "對於不同橋體（pontic）設計所建議的位置，下列敘述何者錯誤？",
+   "q": "對於不同橋體（pontic）設計所建議的位置，下列敘述何者錯誤？",
    "o": [
-    "鞍狀覆嵴橋體（saddle ridge lap pontic）可用於上顎後牙",
+    "鞍狀覆嵴橋體（saddle ridge lap pontic）可用於上顎後牙",
     "錐型橋體（conical pontic）可用於無美觀需求的臼齒",
-    "改良式覆嵴橋體（modified ridge lap pontic）可用於上顎小臼齒",
-    "卵型橋體（ovate pontic）可用於上顎小臼齒"
+    "改良式覆嵴橋體（modified ridge lap pontic）可用於上顎小臼齒",
+    "卵型橋體（ovate pontic）可用於上顎小臼齒"
    ],
    "a": 0,
    "exp": "✅ (A) 鞍狀覆嵴橋體的凹形底面包覆牙嵴，牙線難以清潔，因此上顎後牙也不建議採用。\n❌ (B) 錐型以小面積接觸嵴頂，可用於美觀需求低且牙嵴較窄的臼齒區。\n❌ (C) 改良式覆嵴設計在頰側維持自然外觀，適合可見的上顎小臼齒。\n❌ (D) 牙嵴條件足夠時，卵型橋體可用於上顎小臼齒以重建萌出輪廓。\n📚 出處：《Contemporary Fixed Prosthodontics》〈Pontic Design〉"
@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Mark II 全瓷修復物系統結晶相（crystalline phase）的主要成分是：",
+   "q": "Mark II 全瓷修復物系統結晶相（crystalline phase）的主要成分是：",
    "o": [
     "白榴石（Leucite）",
     "焦矽酸鋰（Lithium disilicate）",
@@ -399,9 +399,9 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可以考慮不需使用全部鑄造冠（complete cast crown）？",
+   "q": "下列何者可以考慮不需使用全部鑄造冠（complete cast crown）？",
    "o": [
-    "短的臨床牙冠（clinical crown）",
+    "短的臨床牙冠（clinical crown）",
     "固定義齒為活動義齒的支柱牙",
     "牙齒的頰側或舌側有完整的牙齒結構",
     "四個單位固定牙橋的支柱牙（abutment）"
@@ -413,9 +413,9 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列何種印模材料取出的模型，不適合使用環氧樹脂材料倒模型？",
+   "q": "下列何種印模材料取出的模型，不適合使用環氧樹脂材料倒模型？",
    "o": [
-    "多硫化物印模材（polysulfide impression materials）",
+    "多硫化物印模材（polysulfide impression materials）",
     "加成式矽膠（addition silicone）印模材",
     "聚乙醚（polyether）印模材",
     "縮合式矽膠（condensation silicone）印模材"
@@ -427,12 +427,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是使用環氧樹脂材料作為單齒模（die）材料的優點？",
+   "q": "下列何者是使用環氧樹脂材料作為單齒模（die）材料的優點？",
    "o": [
-    "抗磨耗能力（abrasion resistance）",
+    "抗磨耗能力（abrasion resistance）",
     "聚合收縮（polymerization shrinkage）",
     "適用於水凝膠印模材（hydrocolloid impression materials）",
-    "適用於多硫化物印模材（polysulfide impression materials）"
+    "適用於多硫化物印模材（polysulfide impression materials）"
    ],
    "a": 0,
    "exp": "✅ (A) 環氧樹脂單齒模較耐磨，反覆製作、取戴蠟型時，牙頸邊緣較能維持清晰。\n❌ (B) 聚合收縮會造成尺寸誤差，是製作精密齒模的限制。\n❌ (C) 含水的水凝膠印模與傳統環氧樹脂配合不佳。\n❌ (D) 多硫化物與傳統樹脂齒模的相容性有限，不能列為一般優點。\n📚 出處：《Contemporary Fixed Prosthodontics》[〈Definitive Casts and Dies〉樹脂單齒模](https://pocketdentistry.com/17-definitive-casts-and-dies/)"
@@ -441,7 +441,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "IPS Empress 全瓷修復物系統結晶相（crystalline phase）的主要成分是：",
+   "q": "IPS Empress 全瓷修復物系統結晶相（crystalline phase）的主要成分是：",
    "o": [
     "白榴石（Leucite）",
     "焦矽酸鋰（Lithium disilicate）",
@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "IPS Empress 2 全瓷修復物系統結晶相（crystalline phase）的主要成分是：",
+   "q": "IPS Empress 2 全瓷修復物系統結晶相（crystalline phase）的主要成分是：",
    "o": [
     "白榴石（Leucite）",
     "焦矽酸鋰（Lithium disilicate）",
@@ -469,7 +469,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "In-Ceram 全瓷修復物系統結晶相（crystalline phase）的主要成分是：",
+   "q": "In-Ceram 全瓷修復物系統結晶相（crystalline phase）的主要成分是：",
    "o": [
     "白榴石（Leucite）",
     "焦矽酸鋰（Lithium disilicate）",
@@ -486,9 +486,9 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "q": "使用 Vita Lumin vacuum shade guides 比色板比色步驟，一般先選擇：",
    "o": [
     "色別（hue）",
-    "色度（chroma）",
-    "明度（value）",
-    "透明度（translucency）"
+    "色度（chroma）",
+    "明度（value）",
+    "透明度（translucency）"
    ],
    "a": 0,
    "exp": "✅ (A) Vita Lumin Vacuum 依傳統排列先比較 A、B、C、D 色系，找出天然牙最接近的色別，再選同組色片。\n❌ (B) 色度表示顏色濃淡，通常在選定色系後比較。\n❌ (C) 先選明度是 VITA 3D-MASTER 的標準流程，兩套比色板的分組不同。\n❌ (D) 透明度可用來描述切端特徵，並非此比色板的起始分組。\n📚 出處：Vita Lumin Vacuum 傳統色別分組與比色順序"
@@ -497,7 +497,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "金屬-瓷鑲面修復體（metal-ceramic veneer restorations）燒瓷的溫度範圍為何？",
+   "q": "金屬-瓷鑲面修復體（metal-ceramic veneer restorations）燒瓷的溫度範圍為何？",
    "o": [
     "950 oC-1020 oC",
     "1090 oC-1260 oC",
@@ -511,12 +511,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "鉀（potassium）與鈉（sodium）在牙科用瓷粉內的主要作用，下列何者正確？",
+   "q": "鉀（potassium）與鈉（sodium）在牙科用瓷粉內的主要作用，下列何者正確？",
    "o": [
-    "讓瓷粉熔融溫度（softening temperature）增加",
-    "讓瓷粉熱膨脹係數（coefficient of thermal expansion）增加",
+    "讓瓷粉熔融溫度（softening temperature）增加",
+    "讓瓷粉熱膨脹係數（coefficient of thermal expansion）增加",
     "讓瓷結晶化（crystallization）增加",
-    "讓陶瓷透明度（translucency）增加"
+    "讓陶瓷透明度（translucency）增加"
    ],
    "a": 1,
    "exp": "✅ (B) 鉀、鈉的氧化物可修飾矽酸鹽玻璃網絡，使熱膨脹係數提高，有助於調整瓷與金屬的熱匹配。\n❌ (A) 這些鹼金屬氧化物有助熔作用，通常使軟化溫度下降。\n❌ (C) 結晶量還取決於組成與熱處理，不能概括為加鉀、鈉就增加。\n❌ (D) 透光性受晶體、玻璃相與孔隙的光散射影響，並非兩者的主要作用。\n📚 出處：牙科瓷粉之玻璃網絡修飾劑與熱膨脹係數"
@@ -525,7 +525,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "一般而言，不透光瓷（opaque porcelain）的厚度，理想上最大值為多少毫米（mm）？",
+   "q": "一般而言，不透光瓷（opaque porcelain）的厚度，理想上最大值為多少毫米（mm）？",
    "o": [
     "0.01",
     "0.05",
@@ -539,12 +539,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "金屬-陶瓷贋復物（metal-ceramic restoration）在陶瓷部分有氣泡產生，以下何者原因最正確？",
+   "q": "金屬-陶瓷贋復物（metal-ceramic restoration）在陶瓷部分有氣泡產生，以下何者原因最正確？",
    "o": [
     "烘烤（firing）多次",
-    "支架（framework）設計不良",
-    "金屬-陶瓷接合（combination）不良",
-    "不透光瓷（opaque porcelain）太厚"
+    "支架（framework）設計不良",
+    "金屬-陶瓷接合（combination）不良",
+    "不透光瓷（opaque porcelain）太厚"
    ],
    "a": 0
   },
@@ -552,12 +552,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "氧化釔（yttrium oxide） 被用於加強牙科用陶瓷的強度，屬於下列何種加強原理？",
+   "q": "氧化釔（yttrium oxide） 被用於加強牙科用陶瓷的強度，屬於下列何種加強原理？",
    "o": [
     "結晶加強（crystalline reinforcement）",
     "化學加強（chemical strengthening）",
-    "應力導致變性（stress-induced transformation）",
-    "避免應力腐蝕（prevention of stress corrosion）"
+    "應力導致變性（stress-induced transformation）",
+    "避免應力腐蝕（prevention of stress corrosion）"
    ],
    "a": 2,
    "exp": "✅ (C) 氧化釔使氧化鋯的四方晶相保留至室溫。裂紋尖端的應力促使其轉成單斜晶相，局部體積膨脹產生壓應力，阻止裂紋擴展。\n❌ (A) 單純添加硬晶粒無法說明此處的晶相轉變。\n❌ (B) 化學強化通常指表面離子交換產生壓應力。\n❌ (D) 避免應力腐蝕著重抑制環境促使裂紋緩慢生長。\n📚 出處：釔穩定四方氧化鋯之應力誘發相變增韌"
@@ -566,7 +566,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "學者 McLean 所提出的鋁冠心陶瓷（aluminous core ceramics）全瓷修復物系統，其不透光內冠心（opaque inner core）含多少重量比例的氧化鋁以加強其強度？",
+   "q": "學者 McLean 所提出的鋁冠心陶瓷（aluminous core ceramics）全瓷修復物系統，其不透光內冠心（opaque inner core）含多少重量比例的氧化鋁以加強其強度？",
    "o": [
     "20%",
     "30%",
@@ -580,7 +580,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列何種全瓷修復物，是利用滑動鑄造（slip-casting）步驟產出？",
+   "q": "下列何種全瓷修復物，是利用滑動鑄造（slip-casting）步驟產出？",
    "o": [
     "In-Ceram",
     "Empress Cosmo",
@@ -594,7 +594,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "In-Ceram Spinell 含有以下何種成分，可增加贋復物的透明度（translucency）？",
+   "q": "In-Ceram Spinell 含有以下何種成分，可增加贋復物的透明度（translucency）？",
    "o": [
     "ZrO2",
     "Ca10(PO4)6(OH)2",
@@ -608,7 +608,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下列何種全瓷修復物，是利用熱壓（heat-pressed）步驟產出？",
+   "q": "下列何種全瓷修復物，是利用熱壓（heat-pressed）步驟產出？",
    "o": [
     "Captek",
     "IPS Empress 2",
@@ -622,7 +622,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "衛生橋體的底部與牙嵴間，應留有多少空間，才能有利於清潔？",
+   "q": "衛生橋體的底部與牙嵴間，應留有多少空間，才能有利於清潔？",
    "o": [
     "0.5 mm",
     "1 mm",
@@ -636,12 +636,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列何者最不會造成鑄造時不足或過多的膨脹？",
+   "q": "下列何者最不會造成鑄造時不足或過多的膨脹？",
    "o": [
-    "包埋材不當的水粉比例",
-    "不合適的蠟型位置",
-    "不正確的調和時間",
-    "不正確的燒解（burnout）蠟型溫度"
+    "包埋材不當的水粉比例",
+    "不合適的蠟型位置",
+    "不正確的調和時間",
+    "不正確的燒解（burnout）蠟型溫度"
    ],
    "a": 1,
    "exp": "✅ (B) 蠟型位置主要影響周圍模壁厚度、排氣與充填。在四個選項中，它最少直接改變包埋材本身的膨脹量。\n❌ (A) 水粉比改變晶體間距與凝固膨脹。\n❌ (C) 調和時間影響晶核形成，會改變凝固膨脹。\n❌ (D) 燒模溫度決定耐火材的熱膨脹能否充分發生。\n📚 出處：包埋材凝固膨脹、熱膨脹與鑄件尺寸誤差"
@@ -650,12 +650,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是金屬鑄造時產生鰭狀（fin）缺陷的原因？",
+   "q": "下列何者不是金屬鑄造時產生鰭狀（fin）缺陷的原因？",
    "o": [
-    "包埋時抽真空不足（inadequate vacuum）",
+    "包埋時抽真空不足（inadequate vacuum）",
     "增加水粉比（water/powder ratio）",
     "包埋模（mold）未乾就開始加熱",
-    "蠟型離包埋材邊緣太靠近"
+    "蠟型離包埋材邊緣太靠近"
    ],
    "a": 0,
    "exp": "✅ (A) 抽真空不足容易留下氣泡，鑄件表面形成圓形小結。鰭狀突起則是金屬流進包埋模裂縫所形成。\n❌ (B) 水粉比過高使凝固後的模壁較弱，容易破裂。\n❌ (C) 在包埋模尚未充分凝固、仍過濕時加熱，蒸氣壓可能撐裂模壁。\n❌ (D) 蠟型太接近外緣使局部模壁過薄，較難承受熱應力與鑄造壓力。\n📚 出處：失蠟鑄造之模壁破裂與鰭狀缺陷"
@@ -664,11 +664,11 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "牙科近年來常使用鈦合金作為牙冠的材料。下列何者不是其優點？",
+   "q": "牙科近年來常使用鈦合金作為牙冠的材料。下列何者不是其優點？",
    "o": [
     "生物相容性優",
     "抗腐蝕性佳",
-    "密度低",
+    "密度低",
     "擁有很高的熔點約 1668 oF"
    ],
    "a": 3,
@@ -680,10 +680,10 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "type": "single",
    "q": "最能決定銲劑抵抗變色與腐蝕的是：",
    "o": [
-    "Ag/Cu 的比例",
-    "Au/Cu 的比例",
-    "Pd/Cu 的比例",
-    "Ag/Pd 的比例"
+    "Ag/Cu 的比例",
+    "Au/Cu 的比例",
+    "Pd/Cu 的比例",
+    "Ag/Pd 的比例"
    ],
    "a": 0,
    "exp": "✅ (A) 對傳統牙科銲料，除貴金屬總量外，銀與銅的相對含量也是影響接頭變色與腐蝕的重要指標。\n❌ (B) 金有助耐蝕，但 Au/Cu 比漏掉了銀的影響。\n❌ (C) Pd/Cu 比無法表達銀與銅在銲料中的相對配比。\n❌ (D) Ag/Pd 比未計入銅，無法代表本題所指的成分指標。\n📚 出處：《Contemporary Fixed Prosthodontics》[〈Connectors for Partial Fixed Dental Prostheses〉銲料性質](https://pocketdentistry.com/28-connectors-for-partial-fixed-dental-prostheses/)"
@@ -692,12 +692,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "銲劑中如果要增加流動性最需：",
+   "q": "銲劑中如果要增加流動性最需：",
    "o": [
-    "增加銅的量",
-    "增加金的量",
-    "增加銀的量",
-    "增加鈀的量"
+    "增加銅的量",
+    "增加金的量",
+    "增加銀的量",
+    "增加鈀的量"
    ],
    "a": 2,
    "exp": "✅ (C) 增加銀含量可提高傳統牙科銲料的流動性，熔融填料較易在乾淨的金屬表面鋪展並流入接縫。\n❌ (A) 增加銅反而會降低這類銲料的流動性。\n❌ (B) 金主要影響貴金屬含量與抗腐蝕性。\n❌ (D) 鈀常用來調整熔融範圍與強度，增加流動性的代表成分為銀。\n📚 出處：《Contemporary Fixed Prosthodontics》[〈Connectors for Partial Fixed Dental Prostheses〉銲料流動性](https://pocketdentistry.com/28-connectors-for-partial-fixed-dental-prostheses/)"
@@ -706,12 +706,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種金屬最不適用於銲接？",
+   "q": "下列那一種金屬最不適用於銲接？",
    "o": [
-    "Type III 金合金",
-    "Type IV 金合金",
-    "鈦合金",
-    "賤金屬合金"
+    "Type III 金合金",
+    "Type IV 金合金",
+    "鈦合金",
+    "賤金屬合金"
    ],
    "a": 2,
    "exp": "✅ (C) 鈦合金在高溫下反應性強，表面迅速形成氧化層，妨礙填料金屬潤濕，因此傳統牙科銲接最難施作。\n❌ (A) 第 III 型金合金可用相容的金銲料連接。\n❌ (B) 第 IV 型金合金也可銲接，操作時需控制熱處理對強度的影響。\n❌ (D) 常用鎳鉻、鈷鉻合金雖會氧化，仍可配合專用熔媒與銲料連接。\n📚 出處：牙科合金銲接之氧化膜、潤濕性與材料選擇"
@@ -720,12 +720,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "全金屬冠的設計，對於功能性咬頭斜面（functional cusp bevel）的敘述，何者錯誤？",
+   "q": "全金屬冠的設計，對於功能性咬頭斜面（functional cusp bevel）的敘述，何者錯誤？",
    "o": [
-    "確保贋復物有合適的外型輪廓",
-    "有利於保存牙齒的結構",
-    "斜面（bevel）通常與長軸成 45 度角",
-    "會造成贋復物較差的持久性"
+    "確保贋復物有合適的外型輪廓",
+    "有利於保存牙齒的結構",
+    "斜面（bevel）通常與長軸成 45 度角",
+    "會造成贋復物較差的持久性"
    ],
    "a": 3,
    "exp": "✅ (D) 功能性咬頭斜面為主要受力區提供足夠金屬厚度，可減少變形或磨穿，有助於修復體耐久。\n❌ (A) 局部預留厚度，可在正常咬頭輪廓內完成全冠。\n❌ (B) 只在需要處增加修磨，可避免為求間隙而過度降低整個咬合面。\n❌ (C) 傳統斜面與牙長軸約呈 45°，實際方向配合對咬牙的功能斜面。\n📚 出處：全鑄造冠牙體預備之功能性咬頭斜面"
@@ -734,7 +734,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "全金屬冠邊緣的最佳設計應為：",
+   "q": "全金屬冠邊緣的最佳設計應為：",
    "o": [
     "0.5 mm 的弧形緣（chamfer）",
     "0.3 mm 的肩（shoulder）",
@@ -748,12 +748,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "有關全金屬冠的設計，下列何者錯誤？",
+   "q": "有關全金屬冠的設計，下列何者錯誤？",
    "o": [
-    "使用金合金時，常使用 ADA type III 或 type IV 的金合金",
-    "修磨咬合面時，應順著牙齒的自然解剖性輪廓",
-    "修磨軸壁時，應平行牙齒的長軸",
-    "理想的邊緣，應置放在牙齦下"
+    "使用金合金時，常使用 ADA type III 或 type IV 的金合金",
+    "修磨咬合面時，應順著牙齒的自然解剖性輪廓",
+    "修磨軸壁時，應平行牙齒的長軸",
+    "理想的邊緣，應置放在牙齦下"
    ],
    "a": 3,
    "exp": "✅ (D) 齒質與美觀條件允許時，冠緣以齦上為宜，較容易修整、取模與清潔，也較少刺激牙周組織。\n❌ (A) 第 III、IV 型鑄金合金有足夠強度，常用於承力的鑄造修復體。\n❌ (B) 咬合面依原有溝脊分面修磨，可均勻留出金屬空間。\n❌ (C) 軸壁大致沿牙長軸與就位方向預備，對向壁仍需向咬合方略為聚合。\n📚 出處：全鑄造冠之牙體預備與冠緣位置"
@@ -762,12 +762,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列贋復體中，使用年限最長、強度最大的是：",
+   "q": "下列贋復體中，使用年限最長、強度最大的是：",
    "o": [
-    "全金屬冠",
+    "全金屬冠",
     "全瓷牙冠",
-    "陶瓷熔合金屬牙冠",
-    "樹脂鑲面金屬冠"
+    "陶瓷熔合金屬牙冠",
+    "樹脂鑲面金屬冠"
    ],
    "a": 0,
    "exp": "✅ (A) 在題列傳統冠型中，全金屬冠由單一金屬結構承力，韌性好，又無鑲面剝落問題，長期耐用性佳。\n❌ (B) 傳統全瓷冠美觀，但脆性使裂紋較容易在拉應力下擴展。\n❌ (C) 金瓷冠有金屬支撐，外層瓷仍可能崩裂。\n❌ (D) 樹脂鑲面可能磨耗、變色或與金屬分離，影響長期使用。\n📚 出處：傳統全金屬冠、全瓷冠與鑲面冠之力學特性"
@@ -776,12 +776,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "製作瓷-金屬冠時，為避免瓷破裂，下列何者錯誤？",
+   "q": "製作瓷-金屬冠時，為避免瓷破裂，下列何者錯誤？",
    "o": [
-    "瓷的厚度不超過 2 mm",
-    "如需同時達到美觀的目的，瓷的厚度不少於 1 mm",
-    "正確地製作金屬支架是很重要的",
-    "金屬支架應有相同均勻的厚度"
+    "瓷的厚度不超過 2 mm",
+    "如需同時達到美觀的目的，瓷的厚度不少於 1 mm",
+    "正確地製作金屬支架是很重要的",
+    "金屬支架應有相同均勻的厚度"
    ],
    "a": 3,
    "exp": "✅ (D) 金屬支架的厚度應配合最後牙冠外形調整，尤其要托住咬頭與邊緣嵴。一律等厚可能留下過厚、懸空的瓷。\n❌ (A) 傳統設計一般將瓷厚控制在 2 mm 以內，以降低破裂風險。\n❌ (B) 美觀區常需約 1 mm 的築瓷空間才能呈現色澤與層次。\n❌ (C) 支架的剛性、外形與圓鈍轉角都會影響瓷的受力。\n📚 出處：金瓷冠之解剖型金屬支架與鑲面瓷厚度"
@@ -790,12 +790,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列有關卵型橋體與改良式覆嵴橋體的敘述，何者錯誤？",
+   "q": "下列有關卵型橋體與改良式覆嵴橋體的敘述，何者錯誤？",
    "o": [
-    "卵型橋體之美觀優於改良式覆嵴橋體",
-    "卵型橋體與改良式覆嵴橋體牙齦接觸處都有凹陷",
-    "卵型橋體之強度優於改良式覆嵴橋體",
-    "製作過程中卵型橋體較麻煩，可能需要額外的牙齦手術"
+    "卵型橋體之美觀優於改良式覆嵴橋體",
+    "卵型橋體與改良式覆嵴橋體牙齦接觸處都有凹陷",
+    "卵型橋體之強度優於改良式覆嵴橋體",
+    "製作過程中卵型橋體較麻煩，可能需要額外的牙齦手術"
    ],
    "a": 1,
    "exp": "✅ (B) 卵型橋體的組織面為圓凸形，凹窩位在牙齦。改良式覆嵴橋體也應避免形成難以清潔的凹面。\n❌ (A) 卵型橋體可呈現由齦緣自然萌出的外觀。\n❌ (C) 卵型橋體的頸部較豐厚，可減少改良式覆嵴設計在頰齦端出現的無支撐薄瓷。\n❌ (D) 為取得適當軟組織凹窩，有時需以暫時橋體塑形或施行手術。\n📚 出處：[卵型橋體之組織面形態與結構比較](https://dt.mahidol.ac.th/th/file/2017/08/Restoration-of-maxillary-anterior-bridges-with-ovate-pontics.pdf#page=10)"
@@ -804,12 +804,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "有關牙橋的連接體（connector），下列何者錯誤？",
+   "q": "有關牙橋的連接體（connector），下列何者錯誤？",
    "o": [
-    "連接體大部分為剛性連接體（rigid connector），有需要時也會採非剛性連接體（non-rigid connector）",
-    "剛性連接體大部分是鑄造型的連接體，此方式較方便且可減少技工製作時的繁複步驟",
-    "熔接連接體（welding connector）時，採熔點較低的填料（filler）金屬",
-    "銲接連接體（soldering connector）時，採熔點較低的填料（filler）金屬"
+    "連接體大部分為剛性連接體（rigid connector），有需要時也會採非剛性連接體（non-rigid connector）",
+    "剛性連接體大部分是鑄造型的連接體，此方式較方便且可減少技工製作時的繁複步驟",
+    "熔接連接體（welding connector）時，採熔點較低的填料（filler）金屬",
+    "銲接連接體（soldering connector）時，採熔點較低的填料（filler）金屬"
    ],
    "a": 2,
    "exp": "✅ (C) 熔接靠母材在接合處局部熔合，可以不加填料。使用較低熔點填料、保持母材固態，是銲接的特徵。\n❌ (A) 多數固定牙橋使用剛性連接體，特定支柱排列才考慮可相對移動的連接體。\n❌ (B) 剛性連接體可與支架一體鑄造，免去另行接合的步驟。\n❌ (D) 銲接時先熔化較低熔點的填料，使其流入接縫。\n📚 出處：固定牙橋連接體之鑄造、熔接與銲接"
@@ -818,7 +818,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "牙科使用的銲接，其填料金屬應該：",
+   "q": "牙科使用的銲接，其填料金屬應該：",
    "o": [
     "低於 450 oF",
     "高於 450 oF",
@@ -831,12 +831,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "成功牙橋橋體的設計，應符合生物性、機械性及美觀性三方面的考量。下列那一項不屬於機械性的考量？",
+   "q": "成功牙橋橋體的設計，應符合生物性、機械性及美觀性三方面的考量。下列那一項不屬於機械性的考量？",
    "o": [
     "堅硬（rigid）",
     "足夠的燒瓷空間",
-    "強壯的連接體",
-    "理想的金屬支架設計"
+    "強壯的連接體",
+    "理想的金屬支架設計"
    ],
    "a": 1,
    "exp": "✅ (B) 依橋體設計的典型分類，預留足夠燒瓷空間，是為了建立牙色、透光層次與自然外形，歸入美觀考量。\n❌ (A) 剛性決定橋體受咬合力時抵抗彎曲的能力。\n❌ (C) 連接體須有足夠截面，才能承受支柱與橋體間傳遞的力量。\n❌ (D) 支架的跨距、截面與支撐外形都影響負荷分布。\n📚 出處：《Contemporary Fixed Prosthodontics》〈Pontic Design〉橋體設計的三類考量"
@@ -845,12 +845,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Siebert 將殘嵴（residual ridge）的外型分類，下列何者錯誤？",
+   "q": "Siebert 將殘嵴（residual ridge）的外型分類，下列何者錯誤？",
    "o": [
-    "Class I---牙嵴的唇舌側寬度減少，高度正常",
-    "Class II---牙嵴的唇舌側寬度正常，高度減低",
-    "Class III---牙嵴的唇舌側寬度減少，高度也減低",
-    "Class IV---牙嵴的唇舌側寬度正常，高度也正常"
+    "Class I---牙嵴的唇舌側寬度減少，高度正常",
+    "Class II---牙嵴的唇舌側寬度正常，高度減低",
+    "Class III---牙嵴的唇舌側寬度減少，高度也減低",
+    "Class IV---牙嵴的唇舌側寬度正常，高度也正常"
    ],
    "a": 3,
    "exp": "✅ (D) Seibert 殘嵴缺損分類只有第 I、II、III 類。寬度與高度皆正常表示沒有缺損，未另設為第 IV 類。\n❌ (A) 第 I 類是水平缺損，牙嵴變窄而高度保留。\n❌ (B) 第 II 類是垂直缺損，牙嵴變低而寬度保留。\n❌ (C) 第 III 類為合併缺損，高度、寬度均減少。\n📚 出處：Seibert 殘嵴水平、垂直及合併缺損分類"
@@ -859,12 +859,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "牙科用瓷最能有效地抵抗下列那種力量？",
+   "q": "牙科用瓷最能有效地抵抗下列那種力量？",
    "o": [
-    "壓力（compressive loading）",
-    "張力（tensile loading）",
-    "傾斜力（oblique loading）",
-    "側方力（lateral loading）"
+    "壓力（compressive loading）",
+    "張力（tensile loading）",
+    "傾斜力（oblique loading）",
+    "側方力（lateral loading）"
    ],
    "a": 0,
    "exp": "✅ (A) 牙科瓷的抗壓能力強。壓力傾向使微裂紋閉合，因此較能承受方向適當、分布均勻的壓縮負荷。\n❌ (B) 張力會使微裂紋張開並擴展，是脆性陶瓷的弱點。\n❌ (C) 傾斜力可造成彎曲與剪力，使局部瓷面承受張力。\n❌ (D) 側方力容易產生彎矩，增加邊緣與薄弱區崩裂風險。\n📚 出處：牙科陶瓷之脆性斷裂與抗壓、抗拉特性"
@@ -873,11 +873,11 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "有關瓷-金屬牙冠或牙橋金屬支架的設計，下列何者錯誤？",
+   "q": "有關瓷-金屬牙冠或牙橋金屬支架的設計，下列何者錯誤？",
    "o": [
-    "在金屬-瓷交界處，瓷至少要保有 0.5 mm 的厚度",
-    "瓷與金屬間有清楚明確的界線",
-    "牙橋連接體的設計，外形與位置均重要",
+    "在金屬-瓷交界處，瓷至少要保有 0.5 mm 的厚度",
+    "瓷與金屬間有清楚明確的界線",
+    "牙橋連接體的設計，外形與位置均重要",
     "置放咬合位置的設計對牙冠成功與否，沒有影響"
    ],
    "a": 3,
@@ -887,12 +887,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "瓷-金屬牙冠的金屬支架設計中，咬合位置的置放，何者錯誤？",
+   "q": "瓷-金屬牙冠的金屬支架設計中，咬合位置的置放，何者錯誤？",
    "o": [
-    "可置放於金屬上",
+    "可置放於金屬上",
     "可置放於瓷面上",
-    "不合適置放在瓷-金屬的交界面上，應距離交界面至少 1 mm 左右",
-    "如無法避免置放在瓷-金屬交界面上，應修改支架設計，置放在支撐足夠的瓷上"
+    "不合適置放在瓷-金屬的交界面上，應距離交界面至少 1 mm 左右",
+    "如無法避免置放在瓷-金屬交界面上，應修改支架設計，置放在支撐足夠的瓷上"
    ],
    "void": true,
    "a": 0
@@ -901,12 +901,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "瓷-金屬牙冠的蠟型，在蠟回切（cut back）過程中，何者錯誤？",
+   "q": "瓷-金屬牙冠的蠟型，在蠟回切（cut back）過程中，何者錯誤？",
    "o": [
-    "鄰接面接觸點的設計，可在瓷-金屬交界面",
-    "瓷鑲面的內面應力求平滑圓鈍避免銳角",
-    "瓷-金屬交界面應成 90 度的方形接合（butt-joint）",
-    "邊緣處為避免鑄造時變形，會建立一處約 0.5 mm 厚的頸（collar）"
+    "鄰接面接觸點的設計，可在瓷-金屬交界面",
+    "瓷鑲面的內面應力求平滑圓鈍避免銳角",
+    "瓷-金屬交界面應成 90 度的方形接合（butt-joint）",
+    "邊緣處為避免鑄造時變形，會建立一處約 0.5 mm 厚的頸（collar）"
    ],
    "a": 0,
    "exp": "✅ (A) 鄰接接觸區應完整落在金屬或有支撐的瓷面上。若跨在金瓷交界，調整接觸時容易損傷瓷緣。\n❌ (B) 支撐瓷層的轉角圓鈍，可降低局部應力集中。\n❌ (C) 交界採約 90° 對接，可讓瓷緣保有厚度，避免薄片狀延伸。\n❌ (D) 邊緣保留約 0.5 mm 厚的金屬頸圈，可增加剛性、減少變形。\n📚 出處：金瓷冠蠟型回切之鄰接區、對接緣與金屬頸圈"
@@ -915,9 +915,9 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "瓷-金屬牙冠的金屬選擇中，那一項與瓷接合最有關？",
+   "q": "瓷-金屬牙冠的金屬選擇中，那一項與瓷接合最有關？",
    "o": [
-    "硬度（hardness）",
+    "硬度（hardness）",
     "熱收縮（thermal contraction）",
     "潛變（creep）",
     "韌性（toughness）"
@@ -929,12 +929,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "常用的合金分三類，貴金屬（noble metal）係指：",
+   "q": "常用的合金分三類，貴金屬（noble metal）係指：",
    "o": [
-    "含貴金屬之重量比例小於 25%",
-    "含貴金屬之重量比例至少 25%",
-    "含金的比例小於 5%",
-    "含金的比例大於 5%"
+    "含貴金屬之重量比例小於 25%",
+    "含貴金屬之重量比例至少 25%",
+    "含金的比例小於 5%",
+    "含金的比例大於 5%"
    ],
    "a": 1,
    "exp": "✅ (B) ADA 分類以重量百分比計算。貴金屬總量至少 25% 即達此門檻，符合更高條件者另列為高貴金屬合金。\n❌ (A) 貴金屬總量低於 25% 屬以賤金屬為主的合金。\n❌ (C) 即使含金少於 5%，仍須把鈀、鉑等貴金屬一併計算。\n❌ (D) 含金超過 5% 不能保證貴金屬總量達 25%。\n📚 出處：[ADA 間接修復材料之鑄造合金分類](https://www.ada.org/resources/ada-library/oral-health-topics/materials-for-indirect-restorations)"
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "依據美國牙醫學會（American Dental Association, ADA）對金屬的分類，那一種屬於貴金屬（noble metal）？",
+   "q": "依據美國牙醫學會（American Dental Association, ADA）對金屬的分類，那一種屬於貴金屬（noble metal）？",
    "o": [
     "Au-Pt-Pd",
     "Au-Pd",
@@ -957,12 +957,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "考量瓷-金屬牙冠的製作，下列敘述何者最正確？",
+   "q": "考量瓷-金屬牙冠的製作，下列敘述何者最正確？",
    "o": [
-    "瓷-金屬牙冠的製作，符合保存牙齒結構的原則，較全瓷牙冠佳",
-    "瓷-金屬牙冠的製作，所使用金屬的特性，應有較小的熔合範圍",
-    "瓷-金屬牙冠的製作，所使用金屬的特性，應有較高的熱膨脹",
-    "牙科使用的瓷的熔合溫度約 960 oC，故不能使用傳統的金合金，必須使用特殊金屬"
+    "瓷-金屬牙冠的製作，符合保存牙齒結構的原則，較全瓷牙冠佳",
+    "瓷-金屬牙冠的製作，所使用金屬的特性，應有較小的熔合範圍",
+    "瓷-金屬牙冠的製作，所使用金屬的特性，應有較高的熱膨脹",
+    "牙科使用的瓷的熔合溫度約 960 oC，故不能使用傳統的金合金，必須使用特殊金屬"
    ],
    "a": 3,
    "exp": "✅ (D) 傳統鑲面瓷約在 960 °C 燒成，須選用固相線夠高、能抗高溫變形且可與瓷鍵結的專用烤瓷合金。\n❌ (A) 金瓷冠須同時容納金屬與瓷層，無法概括為比全瓷冠更省齒質。\n❌ (B) 即使熔融範圍窄，若固相線太低仍無法承受燒瓷。\n❌ (C) 熱膨脹係數須與瓷匹配，兩者差距過大會留下有害應力。\n📚 出處：烤瓷合金之固相線、抗高溫變形與熱膨脹匹配"
@@ -971,11 +971,11 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "瓷-金屬牙冠與全瓷牙冠相比較，下列何者錯誤？",
+   "q": "瓷-金屬牙冠與全瓷牙冠相比較，下列何者錯誤？",
    "o": [
-    "瓷-金屬牙冠的邊緣密合性佳",
-    "瓷-金屬牙冠的耐久性差",
-    "瓷-金屬牙冠可當部分可撤式活動義齒的支撐",
+    "瓷-金屬牙冠的邊緣密合性佳",
+    "瓷-金屬牙冠的耐久性差",
+    "瓷-金屬牙冠可當部分可撤式活動義齒的支撐",
     "全瓷牙冠的美觀佳"
    ],
    "a": 1,
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "製作全金屬冠時，鄰接面弧形緣（chamfer）的外緣與鄰牙應至少相距：",
+   "q": "製作全金屬冠時，鄰接面弧形緣（chamfer）的外緣與鄰牙應至少相距：",
    "o": [
     "0.3 mm",
     "0.4 mm",
@@ -999,12 +999,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "瓷-金屬牙冠製作時，處理金屬內襯（metal coping）時，下列那一項是錯誤？",
+   "q": "瓷-金屬牙冠製作時，處理金屬內襯（metal coping）時，下列那一項是錯誤？",
    "o": [
-    "處理金屬內襯，不能有銳角，避免瓷加得不均勻",
-    "金屬內襯最好呈凹面，可避免應力集中造成瓷的龜裂",
-    "處理金屬內襯時，修磨的方向應相同",
-    "金屬內襯需有平整面，瓷才好加上去"
+    "處理金屬內襯，不能有銳角，避免瓷加得不均勻",
+    "金屬內襯最好呈凹面，可避免應力集中造成瓷的龜裂",
+    "處理金屬內襯時，修磨的方向應相同",
+    "金屬內襯需有平整面，瓷才好加上去"
    ],
    "a": 1,
    "exp": "✅ (B) 支架的承瓷面應依牙冠解剖外形給予平順支撐。刻意做成凹面會使局部瓷層過厚，增加龜裂風險。\n❌ (A) 去除銳角可避免瓷厚驟變與局部應力集中。\n❌ (C) 朝一致方向修磨，有助避免摺疊的金屬表層夾入磨屑。\n❌ (D) 承瓷面須整修均勻、無深溝，使瓷料能貼合並均勻堆築。\n📚 出處：金瓷冠金屬內襯之承瓷外形與表面修整"
@@ -1013,12 +1013,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "鑄造有鰭狀（fin）產生時，下列何者是最不可能的原因？",
+   "q": "鑄造有鰭狀（fin）產生時，下列何者是最不可能的原因？",
    "o": [
-    "加熱的速度太快",
+    "加熱的速度太快",
     "包埋材調合時震盪太多",
-    "蠟型太接近包埋環的邊緣",
-    "不當增加包埋材的水粉比例"
+    "蠟型太接近包埋環的邊緣",
+    "不當增加包埋材的水粉比例"
    ],
    "a": 1,
    "exp": "✅ (B) 鰭狀突起來自金屬流入模壁裂縫。過度震盪主要影響包埋漿的均勻性，在四項中最少直接造成裂模。\n❌ (A) 加熱太快會使模內溫差或蒸氣壓增加，促使模壁開裂。\n❌ (C) 蠟型太靠近環緣會使局部模壁太薄，受力時較易破裂。\n❌ (D) 水粉比過高會降低包埋模強度，使其較不耐鑄造壓力。\n📚 出處：鑄件鰭狀缺陷之包埋模強度與熱裂"
@@ -1027,12 +1027,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "包埋材不當的水粉比例，可能不會造成下列何種鑄造失敗？",
+   "q": "包埋材不當的水粉比例，可能不會造成下列何種鑄造失敗？",
    "o": [
-    "鑄造不完整",
-    "鰭狀（fin）",
+    "鑄造不完整",
+    "鰭狀（fin）",
     "鑄造物表面粗糙",
-    "膨脹不足或過多"
+    "膨脹不足或過多"
    ],
    "a": 0,
    "exp": "✅ (A) 鑄造不完整是金屬未能充滿模穴，優先考慮熔湯或鑄模太冷、鑄造壓力不足或排氣不良；與水粉比的關聯較間接。\n❌ (B) 水分過多會使包埋模變弱，產生裂縫後可形成金屬薄鰭。\n❌ (C) 不當水粉比會影響模壁表面品質，使鑄件粗糙。\n❌ (D) 水粉比會改變凝固膨脹量，使鑄件尺寸偏離預期。\n📚 出處：[GC 磷酸結合包埋材技術手冊之鑄造缺陷排查](https://www.gc.dental/europe/sites/europe.gc.dental/files/products/downloads/fujivestsuper/manual/MAN_Phosphate_Bonded_Investments_en.pdf)"
@@ -1041,7 +1041,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "銲接（soldering）時，銲接處的縫隙最理想距離為：",
+   "q": "銲接（soldering）時，銲接處的縫隙最理想距離為：",
    "o": [
     "0.55 mm",
     "0.45 mm",
@@ -1055,7 +1055,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "非剛性連接體的設計，Mortise 是：",
+   "q": "非剛性連接體的設計，Mortise 是：",
    "o": [
     "即 male part，通常放在橋體上",
     "即 male part，通常放在固位體上",
@@ -1069,12 +1069,12 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "製作成功的瓷-金屬牙冠，下列那一項錯誤？",
+   "q": "製作成功的瓷-金屬牙冠，下列那一項錯誤？",
    "o": [
-    "瓷可利用機械性的鍵結與金屬相結合",
-    "瓷可利用化學性的鍵結與金屬相結合",
-    "不透光瓷（opaque porcelain）可將金屬顏色覆蓋",
-    "瓷-金屬牙冠顏色之主要來源來自於 body porcelain"
+    "瓷可利用機械性的鍵結與金屬相結合",
+    "瓷可利用化學性的鍵結與金屬相結合",
+    "不透光瓷（opaque porcelain）可將金屬顏色覆蓋",
+    "瓷-金屬牙冠顏色之主要來源來自於 body porcelain"
    ],
    "a": 3,
    "exp": "✅ (D) 依贋復學名詞定義，金瓷冠的基本色主要由不透光瓷提供。體瓷在此基礎上調整色度、深度與外形。\n❌ (A) 瓷可進入金屬表面的微小不規則處，形成機械性嵌合。\n❌ (B) 合金表面的適當氧化層可參與金屬與瓷之間的化學鍵結。\n❌ (C) 不透光瓷能遮蔽底層金屬及其氧化物的顏色。\n📚 出處：[《The Glossary of Prosthodontic Terms》opaque porcelain 詞條](https://academyofprosthodontics.org/lib_ap_articles_download/GPT9.pdf#page=63)"
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "最不宜出現在前牙的局部覆蓋冠是那一種？",
+   "q": "最不宜出現在前牙的局部覆蓋冠是那一種？",
    "o": [
     "3/4 局部覆蓋冠",
     "針式嵌體（pinledge）",
@@ -1099,10 +1099,10 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "type": "single",
    "q": "有關銲劑之敘述，何者最正確？",
    "o": [
-    "以是否含金，將銲劑分兩類，group I 為不含金，group II 則含金",
-    "以燒瓷時機，將銲劑分兩類，一為燒瓷前銲劑，另一類為燒瓷後銲劑",
-    "燒瓷前銲劑採 low-fusing 金屬",
-    "燒瓷後銲劑採 high-fusing 金屬"
+    "以是否含金，將銲劑分兩類，group I 為不含金，group II 則含金",
+    "以燒瓷時機，將銲劑分兩類，一為燒瓷前銲劑，另一類為燒瓷後銲劑",
+    "燒瓷前銲劑採 low-fusing 金屬",
+    "燒瓷後銲劑採 high-fusing 金屬"
    ],
    "a": 1,
    "exp": "✅ (B) 金瓷修復體可依接合時機選用燒瓷前銲料或燒瓷後銲料，兩者須配合不同的加熱順序。\n❌ (A) 含金銲料也可用於燒瓷前，不能用題述的有無金來區分前、後銲料。\n❌ (C) 前銲接頭需承受後續燒瓷，通常選較高熔溫的填料。\n❌ (D) 後銲要保護已燒成的瓷面，通常選較低熔溫的填料。\n📚 出處：[《Crowns and Bridges》〈Soldering and Welding〉燒瓷前後銲接](https://www.mohp.gov.eg/theducation/SecondGroup/Dental_specialty/Term1/Crowns-and-bridges-fixed-prostheses/Crowns-and-bridges-fixed-prostheses.pdf#page=65)"
@@ -1111,11 +1111,11 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "下列那一項不是銲劑應具備的特性？",
+   "q": "下列那一項不是銲劑應具備的特性？",
    "o": [
-    "擁有抵抗變色及腐蝕的能力",
-    "流動性差",
-    "足夠強度",
+    "擁有抵抗變色及腐蝕的能力",
+    "流動性差",
+    "足夠強度",
     "顏色協調"
    ],
    "a": 1,
@@ -1125,11 +1125,11 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "有關瓷-金屬牙冠修復體敘述，下列那項非其優點？",
+   "q": "有關瓷-金屬牙冠修復體敘述，下列那項非其優點？",
    "o": [
-    "由於使用鑄造之合金，與牙齒的密合度佳",
-    "材料穩定不易變色",
-    "可承受咬合力，磨耗程度與硬樹脂相仿",
+    "由於使用鑄造之合金，與牙齒的密合度佳",
+    "材料穩定不易變色",
+    "可承受咬合力，磨耗程度與硬樹脂相仿",
     "使用期限較可預期"
    ],
    "a": 2,

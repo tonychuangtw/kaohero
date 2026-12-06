@@ -604,7 +604,7 @@ window.APP_EXAM_PAPERS['nur-115-3-nur4'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "有關高胱胺酸尿症（homocystinuria）之敘述，下列何者錯誤？",
+   "q": "有關高胱胺酸尿症（homocystinuria）之敘述，下列何者錯誤？",
    "o": [
     "是一種體染色體顯性遺傳",
     "會出現水晶體脫垂和眼睛的病變",

@@ -63,7 +63,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph1'] = {
    "type": "single",
    "q": "有關四環黴素藥物（tetracyclines）之敘述，下列何者錯誤？",
    "o": [
-    "抗菌機轉為抑制細菌 ribosomal peptidyl transferase 的活性，使蛋白質不能合成",
+    "抗菌機轉為抑制細菌 ribosomal peptidyl transferase 的活性，使蛋白質不能合成",
     "與牛奶或含鎂或鋁制酸劑合用時，會使藥物失去抗菌活性",
     "產生抗藥性最主要的機制是細菌產生 Tet efflux pump",
     "不宜 8 歲以下幼童使用"
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph1'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Amphotericin B 與下列何者藥物併用時，具有協同殺菌作用，對隱球菌導致的腦膜炎（cryptococcalmeningitis）有較佳的療效？",
+   "q": "Amphotericin B 與下列何者藥物併用時，具有協同殺菌作用，對隱球菌導致的腦膜炎（cryptococcalmeningitis）有較佳的療效？",
    "o": [
     "voriconazole",
     "caspofungin",

@@ -1043,7 +1043,7 @@ window.APP_EXAM_PAPERS['rad-115-2-rad6'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "[ Rn→ Po＋α＋∆Q]， Rn 原子質量為 222.0176 amu， Po 原子質量為 218.0090 amu，α質量為 4.0015amu， He 原子質量為 4.0026 amu，反應能∆Q 為何？",
+   "q": "[ Rn→ Po＋α＋∆Q]， Rn 原子質量為 222.0176 amu， Po 原子質量為 218.0090 amu，α質量為 4.0015amu， He 原子質量為 4.0026 amu，反應能∆Q 為何？",
    "o": [
     "4.57 MeV",
     "5.59 MeV",

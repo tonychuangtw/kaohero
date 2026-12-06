@@ -188,7 +188,7 @@ window.APP_EXAM_PAPERS['slp-113-2-slp5'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "一位兒童經轉介內容得知其有語言障礙情形，但聽力、智能、感官正常，經評估發現個案將「媽媽」說[a a]、「沒有」說[a ia]，有許多語音錯誤不一致的現象；進行口腔檢查時，即使給予視覺示範和動作提示，個案仍無法做出要求的動作，例如不會吹氣。下列何者最可能是此個案的言語問題？",
+   "q": "一位兒童經轉介內容得知其有語言障礙情形，但聽力、智能、感官正常，經評估發現個案將「媽媽」說[a a]、「沒有」說[a ia]，有許多語音錯誤不一致的現象；進行口腔檢查時，即使給予視覺示範和動作提示，個案仍無法做出要求的動作，例如不會吹氣。下列何者最可能是此個案的言語問題？",
    "o": [
     "單純兒童言語失用症（Childhood apraxia of speech）",
     "單純口腔失用症（Oral apraxia）",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['slp-113-2-slp5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "自我監控（self-monitoring）可促進構音／音韻治療的類化（generalization），下列敘述何者正確？",
+   "q": "自我監控（self-monitoring）可促進構音／音韻治療的類化（generalization），下列敘述何者正確？",
    "o": [
     "協 助 個 案 建 立 自 我 監 控 （ self-monitoring ） 的 技 巧 ， 前 期 通 常 要 避 免 外 部 的 監 控 （ externaldiscrimination/monitoring）",
     "自我監控（self-monitoring）技巧的使用不受個案的生理及社會心理能力限制",

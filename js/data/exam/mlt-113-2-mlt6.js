@@ -990,12 +990,12 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "關於新型隱球菌（ Cryptococcus neoformans）致病性的敘述，下列何者最不適當？",
+   "q": "關於新型隱球菌（ Cryptococcus neoformans）致病性的敘述，下列何者最不適當？",
    "o": [
     "主要致病物質是莢膜多醣",
     "常會引發腦膜炎",
     "主要經腸胃道入侵人體",
-    "容易侵入免疫力低下的患者"
+    "容易侵入免疫力低下的患者"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：Cryptococcus neoformans 主要經由吸入含莢膜的酵母菌感染肺部，再血行擴散至中樞神經引起腦膜炎，並非經腸胃道入侵。\n❌ (A) 莢膜多醣是其最重要的致病物質，可抑制吞噬作用與補體活化。\n❌ (B) 最常見的臨床表現即為隱球菌性腦膜炎。\n❌ (D) 特別容易侵犯免疫力低下者，如 AIDS 患者。\n📚 出處：臨床微生物學「隱球菌致病機轉」；Jawetz Medical Microbiology, Cryptococcus 章節。"

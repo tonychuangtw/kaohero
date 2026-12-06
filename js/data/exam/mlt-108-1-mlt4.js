@@ -22,8 +22,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "q": "有關發炎反應之敘述，下列何者錯誤？",
    "o": [
     "會有紅、腫、熱、痛等症狀",
-    "⾎管通透性降低，限制⽩⾎球的滲透",
-    "⾎流供應量增加",
+    "血管通透性降低，限制白血球的滲透",
+    "血流供應量增加",
     "許多細胞激素會參與發炎反應"
    ],
    "a": 1,
@@ -33,12 +33,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀種情形屬於被動免疫（passive immunity）？",
+   "q": "下列那一種情形屬於被動免疫（passive immunity）？",
    "o": [
-    "注射抗蛇毒⾎清以中和蛇毒",
-    "⾃然感染所引起之免疫作⽤",
-    "注射疫苗，產⽣抗體",
-    "吸入細菌毒素⽽產⽣抗毒素"
+    "注射抗蛇毒血清以中和蛇毒",
+    "自然感染所引起之免疫作用",
+    "注射疫苗，產生抗體",
+    "吸入細菌毒素而產生抗毒素"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：被動免疫是指直接將現成抗體（或致敏淋巴球）輸入個體，使立即獲得保護但無記憶性；注射抗蛇毒血清即直接提供抗體中和蛇毒，屬被動免疫。\n❌ (B) 自然感染使宿主自行產生抗體與記憶細胞，屬自然主動免疫。\n❌ (C) 接種疫苗刺激自身免疫系統產生抗體與記憶，屬人工主動免疫。\n❌ (D) 吸入細菌毒素（如破傷風毒素）後由宿主自行產生抗毒素，屬自然主動免疫。\n📚 出處：Janeway's Immunobiology 第 1 章 Basic Concepts in Immunology（active vs passive immunity 分類）；Robbins Basic Pathology 免疫系統章節。"
@@ -49,7 +49,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "type": "single",
    "q": "下列何者不是細胞激素的特性？",
    "o": [
-    "成分為蛋⽩質",
+    "成分為蛋白質",
     "可活化參與免疫反應的細胞",
     "可調節免疫細胞之功能",
     "其活性具有抗原特異性"
@@ -61,11 +61,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀種作⽤⼒不會發⽣在抗原與抗體的結合反應中？",
+   "q": "下列那一種作用力不會發生在抗原與抗體的結合反應中？",
    "o": [
     "氫鍵",
-    "凡得⽡爾⼒",
-    "疏⽔性交互作⽤",
+    "凡得瓦爾力",
+    "疏水性交互作用",
     "共價鍵"
    ],
    "a": 3,
@@ -77,8 +77,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "type": "single",
    "q": "下列何者不是T細胞活化的共同必要條件？",
    "o": [
-    "IL-2⽣成",
-    "IL-10⽣成",
+    "IL-2生成",
+    "IL-10生成",
     "TCR-MHC-peptide signal",
     "costimulatory signal"
    ],
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "慢性⾁芽腫病⼈（chronic granulomatous disease, CGD）最主要缺乏下列何種分⼦？",
+   "q": "慢性肉芽腫病人（chronic granulomatous disease, CGD）最主要缺乏下列何種分子？",
    "o": [
     "phagosomal NADPH oxidase",
     "superoxide dismutase",
@@ -120,7 +120,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "q": "下列有關免疫毒素（immunotoxin）的敘述，何者正確？",
    "o": [
     "是由毒殺性T細胞所釋放的毒素",
-    "是由⾃然殺⼿細胞所釋放的毒素",
+    "是由自然殺手細胞所釋放的毒素",
     "是由巨噬細胞所釋放可溶解細胞的毒素",
     "是由抗體與毒素所組成"
    ],
@@ -131,10 +131,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "散射比濁法（nephelometry）的原理是利⽤抗原抗體結合後產⽣下列何種反應？",
+   "q": "散射比濁法（nephelometry）的原理是利用抗原抗體結合後產生下列何種反應？",
    "o": [
     "沉澱反應",
-    "呈⾊反應",
+    "呈色反應",
     "中和反應",
     "抑制反應"
    ],
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "操作混合淋巴球反應（mixed lymphocyte reaction, MLR）時，所使⽤之mitomycin C的作⽤為何？",
+   "q": "操作混合淋巴球反應（mixed lymphocyte reaction, MLR）時，所使用之mitomycin C的作用為何？",
    "o": [
     "活化反應細胞（responder cells）之分裂",
     "抑制反應細胞（responder cells）之分裂",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Rh⾎型不合所造成的溶⾎，主要是因為下列何種抗體？",
+   "q": "Rh血型不合所造成的溶血，主要是因為下列何種抗體？",
    "o": [
     "Anti-A",
     "Anti-B",
@@ -175,9 +175,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "type": "single",
    "q": "下列有關Arthus reaction之敘述，何者錯誤？",
    "o": [
-    "是⼀種全⾝性的反應",
-    "會有肥⼤細胞（mast cells）參與",
-    "會有嗜中性⽩⾎球（neutrophils）參與",
+    "是一種全身性的反應",
+    "會有肥大細胞（mast cells）參與",
+    "會有嗜中性白血球（neutrophils）參與",
     "補體會活化"
    ],
    "a": 0,
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "抗核抗體檢測結果如下圖所⽰，報告應為下列何種型態？",
+   "q": "抗核抗體檢測結果如下圖所示，報告應為下列何種型態？",
    "o": [
     "斑點型（speckled）",
     "核仁型（nucleolar）",
@@ -204,9 +204,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "type": "single",
    "q": "下列有關移植前panel-reactive antibodies（PRAs）檢驗之敘述，何者錯誤？",
    "o": [
-    "可利⽤流式細胞儀技術檢驗",
-    "可利⽤ELISA⽅法檢驗",
-    "檢驗器官接受者有無對抗⼈類⽩⾎球抗原之抗體",
+    "可利用流式細胞儀技術檢驗",
+    "可利用ELISA方法檢驗",
+    "檢驗器官接受者有無對抗人類白血球抗原之抗體",
     "此檢驗對避免移植後急性排斥反應非常重要"
    ],
    "a": 3,
@@ -218,9 +218,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "type": "single",
    "q": "下列敘述何者正確？",
    "o": [
-    "MHC class I呈獻內⽣性抗原給CD4+ T細胞",
+    "MHC class I呈獻內生性抗原給CD4+ T細胞",
     "MHC class I呈獻外來抗原給CD4+ T細胞",
-    "MHC class II呈獻內⽣性抗原給CD4+ T細胞",
+    "MHC class II呈獻內生性抗原給CD4+ T細胞",
     "MHC class II呈獻外來抗原給CD4+ T細胞"
    ],
    "a": 3,
@@ -230,7 +230,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "早期⾎清學測試被視為單獨的HLA抗原，後來被發現可以分裂成2個或3個鄰近的抗原，此現象稱為：",
+   "q": "早期血清學測試被視為單獨的HLA抗原，後來被發現可以分裂成2個或3個鄰近的抗原，此現象稱為：",
    "o": [
     "antigen share",
     "antigen draft",
@@ -244,11 +244,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "利⽤重組的adenosine deaminase最主要⽤來治療下列何種特定的免疫缺陷疾病？",
+   "q": "利用重組的adenosine deaminase最主要用來治療下列何種特定的免疫缺陷疾病？",
    "o": [
-    "X連鎖型無伽瑪球蛋⽩⾎症（X-linked agammaglobulinemia）",
-    "⽩⾎球黏附缺陷（leukocyte adhesion deficiency）",
-    "⼀般多變性免疫缺陷症（common variable immunodeficiency）",
+    "X連鎖型無伽瑪球蛋白血症（X-linked agammaglobulinemia）",
+    "白血球黏附缺陷（leukocyte adhesion deficiency）",
+    "一般多變性免疫缺陷症（common variable immunodeficiency）",
     "嚴重混合型免疫缺陷症（severe combined immunodeficiency）"
    ],
    "a": 3,
@@ -258,11 +258,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "相對於正常細胞，癌細胞對⽣⻑因⼦及⾎清之需求度為何？",
+   "q": "相對於正常細胞，癌細胞對生長因子及血清之需求度為何？",
    "o": [
     "增加",
     "降低",
-    "⼀樣",
+    "一樣",
     "無相關"
    ],
    "a": 1,
@@ -272,7 +272,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可藉由破壞腫瘤內的⾎管內⽪細胞，來抑制腫瘤誘發的⾎管新⽣作⽤？",
+   "q": "下列何者可藉由破壞腫瘤內的血管內皮細胞，來抑制腫瘤誘發的血管新生作用？",
    "o": [
     "TNF-α",
     "TNF-β",
@@ -317,8 +317,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "q": "下列何種疫苗之接種可作為惡性腫瘤之非特異性免疫療法？",
    "o": [
     "卡介苗（BCG）",
-    "狂⽝病毒疫苗",
-    "⿇疹疫苗",
+    "狂犬病毒疫苗",
+    "麻疹疫苗",
     "B型肝炎疫苗"
    ],
    "a": 0,
@@ -328,12 +328,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "在正常⾎清中，下列何種急性期蛋⽩（Acute phase proteins）的濃度最少？",
+   "q": "在正常血清中，下列何種急性期蛋白（Acute phase proteins）的濃度最少？",
    "o": [
-    "α1-抗胰蛋⽩酶（α1-Antitrypsin）",
-    "纖維蛋⽩原（Fibrinogen）",
+    "α1-抗胰蛋白酶（α1-Antitrypsin）",
+    "纖維蛋白原（Fibrinogen）",
     "補體3（C3）",
-    "C反應蛋⽩（C-reactive protein）"
+    "C反應蛋白（C-reactive protein）"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：CRP 在正常血清中濃度最低（約 <1 mg/L），急性期可迅速上升數百至數千倍，是最敏感的急性期蛋白，因此正常時含量最少。\n❌ (A) α1-抗胰蛋白酶正常濃度約 1–2 g/L，屬中等濃度急性期蛋白。\n❌ (B) 纖維蛋白原正常約 2–4 g/L，為含量豐富的凝血與急性期蛋白。\n❌ (C) C3 正常約 1–1.5 g/L，屬含量高的補體急性期蛋白。\n📚 出處：Tietz Clinical Chemistry 急性期蛋白章節；Abbas 免疫學 innate immunity 急性期反應。"
@@ -342,7 +342,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "最主要早期判斷B型肝炎患者由急性期進入恢復期之⾎清學標誌為何？",
+   "q": "最主要早期判斷B型肝炎患者由急性期進入恢復期之血清學標誌為何？",
    "o": [
     "Anti-HBc",
     "Anti-HBe",
@@ -358,9 +358,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "type": "single",
    "q": "有關肝炎（Hepatitis）之敘述，下列何者錯誤？",
    "o": [
-    "A型肝炎主要經由糞－⼝為傳染途徑",
+    "A型肝炎主要經由糞－口為傳染途徑",
     "完整的D型肝炎病毒為Dane particle",
-    "C型肝炎可以經由針頭傳染或非針頭傳染⽅式感染",
+    "C型肝炎可以經由針頭傳染或非針頭傳染方式感染",
     "D型肝炎病毒之傳染需要B型肝炎病毒之協助"
    ],
    "a": 1,
@@ -370,7 +370,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀種分⼦不屬於補體的古典路徑（classical pathway）？",
+   "q": "下列那一種分子不屬於補體的古典路徑（classical pathway）？",
    "o": [
     "C1q",
     "C1r, C1s",
@@ -387,8 +387,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "q": "下列何者最不適合做為凝集（agglutination）試驗的carrier？",
    "o": [
     "乳膠顆粒",
-    "綿⽺紅⾎球",
-    "奈米⾦顆粒",
+    "綿羊紅血球",
+    "奈米金顆粒",
     "細菌"
    ],
    "void": true,
@@ -412,7 +412,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列何者最能⽤於檢測⿇疹（Measles）疫苗的反應？",
+   "q": "下列何者最能用於檢測麻疹（Measles）疫苗的反應？",
    "o": [
     "Serum anti-measles IgG",
     "CSF anti-measles IgG",
@@ -426,7 +426,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列何種梅毒試驗（Syphilis test）是測定treponemal specific antibodies的⽅法？",
+   "q": "下列何種梅毒試驗（Syphilis test）是測定treponemal specific antibodies的方法？",
    "o": [
     "Venereal Disease Research Laboratory（VDRL）",
     "Rapid plasma reagin（RPR）",
@@ -440,7 +440,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "過敏性休克（anaphylactic shock）是⼀種急性且嚴重的過敏反應，下列何者與其發⽣相關性最⼤？",
+   "q": "過敏性休克（anaphylactic shock）是一種急性且嚴重的過敏反應，下列何者與其發生相關性最大？",
    "o": [
     "IgE",
     "IgG",
@@ -454,10 +454,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "因ABO⾎型輸⾎錯誤引起之最主要過敏反應屬於：",
+   "q": "因ABO血型輸血錯誤引起之最主要過敏反應屬於：",
    "o": [
-    "第⼀型",
-    "第⼆型",
+    "第一型",
+    "第二型",
     "第三型",
     "第四型"
    ],
@@ -468,11 +468,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "⾃體免疫疾病與常⾒⾃體抗體的配對，下列何者正確？",
+   "q": "自體免疫疾病與常見自體抗體的配對，下列何者正確？",
    "o": [
-    "Anti-acetylcholine receptor antibody；重症肌無⼒（Myasthenia Gravis）",
+    "Anti-acetylcholine receptor antibody；重症肌無力（Myasthenia Gravis）",
     "Anti-DNA antibody；乳糜瀉（Celiac Disease）",
-    "Anti-thyroglobulin antibody；第⼀型糖尿病（Type 1 diabetes mellitus）",
+    "Anti-thyroglobulin antibody；第一型糖尿病（Type 1 diabetes mellitus）",
     "Anti-Glutamic acid decarboxylase (GAD) antibody；僵直性脊椎炎（Ankylosing Spondylitis）"
    ],
    "a": 0,
@@ -496,12 +496,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列那些最可能出現於全⾝性紅斑性狼瘡（SLE）患者？",
+   "q": "下列那些最可能出現於全身性紅斑性狼瘡（SLE）患者？",
    "o": [
     "anti-ribosomal P protein antibody陽性",
     "補體C3，C4增加",
     "Anti-cyclic citrullinated peptide（CCP）陽性",
-    "無法使⽤非類固醇類抗發炎藥物（NSAID）治療"
+    "無法使用非類固醇類抗發炎藥物（NSAID）治療"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：Anti-ribosomal P protein antibody 為 SLE 的特異性抗體之一，與精神症狀、腎炎等有關，確實可能出現於 SLE 患者。\n❌ (B) SLE 活動期因免疫複合體消耗補體，C3、C4 通常下降而非增加。\n❌ (C) Anti-CCP 主要見於類風濕性關節炎，非 SLE 特徵抗體。\n❌ (D) SLE 患者仍可使用 NSAID 治療關節症狀，並非無法使用。\n📚 出處：Robbins Basic Pathology SLE 章節；Harrison's 系統性紅斑性狼瘡自體抗體與補體變化。"
@@ -510,7 +510,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "在癌症末期之免疫抑制微環境（immunosuppressive microenvironment）對腫瘤⽣⻑有益，下列何種分⼦比較少發現在此微環境中？",
+   "q": "在癌症末期之免疫抑制微環境（immunosuppressive microenvironment）對腫瘤生長有益，下列何種分子比較少發現在此微環境中？",
    "o": [
     "IDO（indoleamine-2,3-dioxygenase）",
     "TGF-beta",
@@ -527,8 +527,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "q": "下列何種疫苗是屬於類毒素疫苗？",
    "o": [
     "霍亂疫苗",
-    "⽩喉疫苗",
-    "⾁毒桿菌疫苗",
+    "白喉疫苗",
+    "肉毒桿菌疫苗",
     "鼠疫疫苗"
    ],
    "a": 1,
@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "近年發現發炎體（inflammasome）的活化會影響發炎激素（如IL-1）的⽣成，下列何者不是發炎體？",
+   "q": "近年發現發炎體（inflammasome）的活化會影響發炎激素（如IL-1）的生成，下列何者不是發炎體？",
    "o": [
     "NLRP3",
     "NLRC4",
@@ -552,7 +552,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "近年來發現先天性淋巴細胞（innate lymphoid cell, ILC）分為三個亞群，其中ILC2在活化後，可釋放如IL-5及IL-13的細胞激素，進⽽激活肥⼤細胞（mast cells）及嗜酸性球（eosinophils）等。下述何種細胞激素組合可促使ILC2的⽣成及活化？",
+   "q": "近年來發現先天性淋巴細胞（innate lymphoid cell, ILC）分為三個亞群，其中ILC2在活化後，可釋放如IL-5及IL-13的細胞激素，進而激活肥大細胞（mast cells）及嗜酸性球（eosinophils）等。下述何種細胞激素組合可促使ILC2的生成及活化？",
    "o": [
     "IL-7, IL-12, IL-15",
     "IL-7, TSLP, IL-33, IL-25",
@@ -566,7 +566,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "活化的T細胞（activated T cells）或調控型T細胞（Regulatory T cells, Treg）上常有CD25的表現。CD25是什麼分⼦？",
+   "q": "活化的T細胞（activated T cells）或調控型T細胞（Regulatory T cells, Treg）上常有CD25的表現。CD25是什麼分子？",
    "o": [
     "the α chain of the IL-2 receptor",
     "the β chain of the IL-2 receptor",
@@ -582,10 +582,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "type": "single",
    "q": "有關死病毒的疫苗（killed vaccine）的敘述，下列何者錯誤？",
    "o": [
-    "可刺激IgM的產⽣",
-    "無突變成野⽣型病毒的風險",
-    "通常⽤來做⼝服疫苗",
-    "可刺激IgG的產⽣"
+    "可刺激IgM的產生",
+    "無突變成野生型病毒的風險",
+    "通常用來做口服疫苗",
+    "可刺激IgG的產生"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：死病毒疫苗通常以注射方式接種，因不活化病毒無法在腸道複製，口服效果差，故「通常用來做口服疫苗」敘述錯誤。\n❌ (A) 死疫苗仍可刺激 IgM 產生，敘述正確。\n❌ (B) 死疫苗無複製能力，不會突變成野生型病毒，敘述正確。\n❌ (D) 死疫苗可刺激 IgG 產生，尤其配合佐劑與追加劑，敘述正確。\n📚 出處：微生物免疫學疫苗章節（killed vaccine 特性）；Abbas 疫苗種類與接種途徑。"
@@ -608,7 +608,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "假如某 RNA 病毒，其上有⼀序列為5'AUGCUGCAGACUUGCA3'，此序列之互補（complementary）RNA序列為下列何者？",
+   "q": "假如某 RNA 病毒，其上有一序列為5'AUGCUGCAGACUUGCA3'，此序列之互補（complementary）RNA序列為下列何者？",
    "o": [
     "5'AUGCUGCAGACUUGCA3'",
     "3'AUGCUGCAGACUUGCA5'",
@@ -622,12 +622,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列何種病毒於懷孕期感染，比較不會造成新⽣兒的先天性缺陷？",
+   "q": "下列何種病毒於懷孕期感染，比較不會造成新生兒的先天性缺陷？",
    "o": [
-    "⼈類巨細胞病毒（human cytomegalovirus）",
+    "人類巨細胞病毒（human cytomegalovirus）",
     "腺病毒（adenovirus）",
-    "單純疱疹病毒第⼀型（herpes simplex virus type 1）",
-    "德國⿇疹病毒（rubella virus）"
+    "單純疱疹病毒第一型（herpes simplex virus type 1）",
+    "德國麻疹病毒（rubella virus）"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：腺病毒（adenovirus）在孕期感染通常只造成母體呼吸道或腸胃道症狀，經胎盤垂直傳染少且無明確致畸性，故最不會造成新生兒先天性缺陷。\n❌ (A) 人類巨細胞病毒是已開發國家最常見的先天性感染病原，可致小頭症、聽力喪失、智能障礙。\n❌ (C) 單純疱疹病毒第一型可在分娩時經產道感染新生兒，造成新生兒疱疹（播散性或中樞神經型）。\n❌ (D) 德國麻疹病毒是典型致畸原（TORCH 中的 R），孕早期感染造成白內障、耳聾、心臟缺損。\n📚 出處：Mandell Principles and Practice of Infectious Diseases TORCH 章節；Murray Medical Microbiology 先天性與新生兒感染。"
@@ -636,7 +636,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列何種病毒的基因體（genome）最⻑？",
+   "q": "下列何種病毒的基因體（genome）最長？",
    "o": [
     "parvovirus",
     "Kaposi's sarcoma-associated herpesvirus",
@@ -664,10 +664,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀種病毒之受體為ICAM-1？",
+   "q": "下列那一種病毒之受體為ICAM-1？",
    "o": [
     "流感病毒（influenza virus）",
-    "⿐病毒（rhinovirus）",
+    "鼻病毒（rhinovirus）",
     "副流感病毒（parainfluenza virus）",
     "JC病毒（JC polyomavirus）"
    ],
@@ -678,7 +678,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是⼈類反轉錄病毒複製所需酵素？",
+   "q": "下列何者不是人類反轉錄病毒複製所需酵素？",
    "o": [
     "reverse transcriptase",
     "integrase",
@@ -692,7 +692,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "在第⼀型⼈類免疫不全病毒（HIV-1）中，下列那⼀個基因的點突變會對治療藥物lamivudine產⽣抗藥性？",
+   "q": "在第一型人類免疫不全病毒（HIV-1）中，下列那一個基因的點突變會對治療藥物lamivudine產生抗藥性？",
    "o": [
     "gag",
     "env",
@@ -706,7 +706,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "抗流感病毒藥物⾦剛烷胺（amantadine）所針對之標的（target）為何？",
+   "q": "抗流感病毒藥物金剛烷胺（amantadine）所針對之標的（target）為何？",
    "o": [
     "M2 ion channel",
     "M1 matrix",
@@ -720,12 +720,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "有關⼩RNA病毒（Picornaviridae）與杯狀病毒（Caliciviridae）的敘述，下列何者錯誤？",
+   "q": "有關小RNA病毒（Picornaviridae）與杯狀病毒（Caliciviridae）的敘述，下列何者錯誤？",
    "o": [
     "均為不具套膜的病毒",
     "均為RNA病毒",
-    "都只有⼀個ORF（open reading frame），轉譯成polyprotein，再切割成很多個蛋⽩",
-    "核蛋⽩均呈⼆⼗⾯體對稱（icosahedral symmetry）"
+    "都只有一個ORF（open reading frame），轉譯成polyprotein，再切割成很多個蛋白",
+    "核蛋白均呈二十面體對稱（icosahedral symmetry）"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：Picornaviridae 確實只有一個 ORF 轉譯成單一 polyprotein，但 Caliciviridae 基因體有 2～3 個 ORF，其中 ORF1 轉譯非結構蛋白、ORF2/3 各自轉譯結構蛋白，故「都只有一個 ORF」敘述錯誤。\n❌ (A) 兩科皆為無套膜的裸病毒，敘述正確。\n❌ (B) 兩科基因體皆為單股正性 RNA，敘述正確。\n❌ (D) 兩科核殼體皆呈二十面體對稱，敘述正確。\n📚 出處：Fields Virology Picornaviridae 與 Caliciviridae 基因體結構章節；Murray Medical Microbiology 病毒分類。"
@@ -734,7 +734,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列有關狂⽝病毒（rabies virus）之敘述，何者錯誤？",
+   "q": "下列有關狂犬病毒（rabies virus）之敘述，何者錯誤？",
    "o": [
     "屬於桿狀病毒科（Rhabdoviridae）",
     "含單股負性RNA（ssRNA(－)）",
@@ -752,7 +752,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "o": [
     "腮腺炎病毒（mumps virus）",
     "黃熱病毒（yellow fever virus）",
-    "登⾰病毒（dengue virus）",
+    "登革病毒（dengue virus）",
     "C型肝炎病毒（hepatitis C virus）"
    ],
    "a": 0,
@@ -762,7 +762,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列何種RNA病毒感染，以HE染⾊（hematoxylin-eosin staining），可在細胞核與細胞質中均觀察到嗜酸性包涵體？",
+   "q": "下列何種RNA病毒感染，以HE染色（hematoxylin-eosin staining），可在細胞核與細胞質中均觀察到嗜酸性包涵體？",
    "o": [
     "reovirus",
     "parainfluenza virus",
@@ -778,10 +778,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "type": "single",
    "q": "關於抗原或抗體檢驗的敘述，下列何者為非？",
    "o": [
-    "如果3天內要做檢驗，⾎清或⾎漿檢體可放於4℃",
-    "如果超過3星期，才要做檢驗，⾎清或⾎漿檢體可放於－20℃",
-    "如果超過3星期，才要做檢驗，⾎清或⾎漿檢體可放於－70℃",
-    "檢體只能⽤⾎清或⾎漿檢體，無法⽤唾液或尿液"
+    "如果3天內要做檢驗，血清或血漿檢體可放於4℃",
+    "如果超過3星期，才要做檢驗，血清或血漿檢體可放於－20℃",
+    "如果超過3星期，才要做檢驗，血清或血漿檢體可放於－70℃",
+    "檢體只能用血清或血漿檢體，無法用唾液或尿液"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：抗原或抗體檢驗並非只能用血清或血漿，唾液、尿液、腦脊髓液、糞便等檢體也可用於特定抗原或抗體檢測，故此敘述為非。\n❌ (A) 短時間（3 天內）檢驗可置 4℃ 保存，敘述正確。\n❌ (B) 超過 3 星期才檢驗可置 −20℃，敘述正確。\n❌ (C) 超過 3 星期需較長期保存時置 −70℃ 更佳，敘述正確。\n📚 出處：臨床血清免疫學檢體處理原則；Murray Medical Microbiology 免疫診斷學檢體保存與種類章節。"
@@ -792,10 +792,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "type": "single",
    "q": "關於A型及B型流感病毒的實驗室診斷，下列何者最不適切？",
    "o": [
-    "可以適當的細胞進⾏病毒培養",
-    "可⽤RT-PCR的⽅式檢測病毒核酸",
-    "⽬前並無以抗原檢測⽅式進⾏快速篩檢",
-    "⽀氣管洗出液（bronchial washes）可以為檢測流感病毒之檢體"
+    "可以適當的細胞進行病毒培養",
+    "可用RT-PCR的方式檢測病毒核酸",
+    "目前並無以抗原檢測方式進行快速篩檢",
+    "支氣管洗出液（bronchial washes）可以為檢測流感病毒之檢體"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：目前已有以抗原檢測方式（如快速流感抗原檢驗、免疫層析法）進行 A／B 型流感快速篩檢，故「無抗原快速篩檢」的敘述最不適切。\n❌ (A) 可用 MDCK 等適當細胞進行病毒培養，正確。\n❌ (B) RT-PCR 可檢測流感病毒核酸，靈敏度佳，正確。\n❌ (D) 支氣管洗出液可作為流感病毒檢體，正確。\n📚 出處：CDC 流感實驗室診斷指引；Murray Medical Microbiology 流感病毒實驗室診斷章節。"
@@ -807,8 +807,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "q": "關於流感病毒的疫苗，下列敘述何者有誤？",
    "o": [
     "每年皆須重新選擇適當的參考病毒株",
-    "⽬前全世界皆禁⽌使⽤⼈類流感病毒減毒性活疫苗",
-    "可⽤雞胚蛋來培養流感疫苗病毒株",
+    "目前全世界皆禁止使用人類流感病毒減毒性活疫苗",
+    "可用雞胚蛋來培養流感疫苗病毒株",
     "季節性流感疫苗通常同時包含A型及B型流感病毒"
    ],
    "a": 1,
@@ -820,10 +820,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "type": "single",
    "q": "下列敘述何者為非？",
    "o": [
-    "可⽤螢光染⾊法，確認、區分herpes simplex virus type-1（HSV-1）與 HSV-2的型別",
+    "可用螢光染色法，確認、區分herpes simplex virus type-1（HSV-1）與 HSV-2的型別",
     "varicella-zoster virus（VZV）較難培養，最好將檢體立刻接種於細胞",
     "A549細胞是培養cytomegalovirus（CMV）最好的細胞",
-    "CMV感染細胞所產⽣的細胞病變可能於幾天或幾週後才出現"
+    "CMV感染細胞所產生的細胞病變可能於幾天或幾週後才出現"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：CMV 最好的培養細胞為人類成纖維母細胞（如 MRC-5、WI-38、HEL），A549 為肺癌細胞株，主要用於呼吸道病毒、腺病毒等，並非 CMV 最佳細胞，故此敘述為非。\n❌ (A) 螢光染色法可用單株抗體區分 HSV-1 與 HSV-2，正確。\n❌ (B) VZV 相當不穩定，檢體宜立即接種於細胞，正確。\n❌ (D) CMV CPE 出現緩慢，可能需數天至數週，正確。\n📚 出處：Murray Medical Microbiology 疱疹病毒實驗室診斷章節；臨床病毒學細胞培養指引。"
@@ -846,12 +846,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "如果⼀個檢體中含有兩種以上的病毒，可⽤下列何種⽅法分別純化出個別的病毒？",
+   "q": "如果一個檢體中含有兩種以上的病毒，可用下列何種方法分別純化出個別的病毒？",
    "o": [
-    "將檢體接種於⼩鼠",
+    "將檢體接種於小鼠",
     "溶斑定量法（plaque formation assay）",
-    "將檢體接種於雞胚胎蛋之⽺膜腔",
-    "電⼦顯微鏡觀察、分離"
+    "將檢體接種於雞胚胎蛋之羊膜腔",
+    "電子顯微鏡觀察、分離"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：溶斑定量法（plaque formation assay）可在培養細胞上將混合病毒稀釋後產生個別溶斑，挑取單一溶斑即可純化出單一病毒株，為實驗室純化病毒常用方法。\n❌ (A) 接種小鼠僅能用於特定病毒且無法選擇性分離混合病毒。\n❌ (C) 接種羊膜腔只能增殖對雞胚敏感的病毒，無法分離混合病毒。\n❌ (D) 電子顯微鏡只能觀察病毒形態，無法進行分離純化。\n📚 出處：臨床病毒學病毒分離與純化技術章節；Fields Virology 病毒培養與定量方法。"
@@ -862,10 +862,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "type": "single",
    "q": "下列有關以細胞培養病毒的敘述，何者正確？",
    "o": [
-    "可⽤⼀種細胞株培養出所有臨床常⾒的病毒",
+    "可用一種細胞株培養出所有臨床常見的病毒",
     "老化的細胞（aged cells）較容易分離培養出病毒",
     "相同細胞被不同病毒感染時，出現細胞病變（CPE, cytopathic effect）的時間也相同",
-    "於⼀個培養⽫內，可以同時培養兩種以上不同的細胞"
+    "於一個培養皿內，可以同時培養兩種以上不同的細胞"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：在同一個培養皿內可同時培養兩種以上不同細胞（mixed cell culture），用以增加不同病毒的生長機會，為臨床病毒培養常用策略。\n❌ (A) 沒有一種細胞株能培養所有臨床常見病毒，須依病毒選擇適當細胞。\n❌ (B) 老化的細胞代謝與分裂能力下降，較不利病毒分離，年輕健康細胞較佳。\n❌ (C) 不同病毒引起的 CPE 出現時間不同，如 HSV 快、CMV 慢，並非相同。\n📚 出處：Murray Medical Microbiology 病毒細胞培養章節；臨床病毒學細胞培養與 CPE 判讀。"
@@ -874,10 +874,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "B19細⼩病毒（parvovrius B19）感染時，下列敘述何者錯誤？",
+   "q": "B19細小病毒（parvovrius B19）感染時，下列敘述何者錯誤？",
    "o": [
-    "經由糞⼝途徑傳染",
-    "感染紅⾎球⽣成⺟細胞，並造成細胞死亡",
+    "經由糞口途徑傳染",
+    "感染紅血球生成母細胞，並造成細胞死亡",
     "懷孕婦女感染可通過胎盤造成先天性感染",
     "引發之免疫反應可能導致關節炎等症狀"
    ],
@@ -888,7 +888,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "B型肝炎病毒⾎清檢驗中測出HBeAg陽性，代表下列何種狀況？",
+   "q": "B型肝炎病毒血清檢驗中測出HBeAg陽性，代表下列何種狀況？",
    "o": [
     "曾被感染，但已痊癒",
     "曾接受過疫苗",
@@ -902,7 +902,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "⼈類巨細胞病毒（human cytomegalovirus） 感染下列何種細胞可引發細胞病變（cytopathic effect）？",
+   "q": "人類巨細胞病毒（human cytomegalovirus） 感染下列何種細胞可引發細胞病變（cytopathic effect）？",
    "o": [
     "human embryonic lung fibroblast cell",
     "rhabdomyosarcoma cell",
@@ -916,10 +916,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列何種病毒的感染，最可能造成新⽣兒⽣⻑遲緩、黃疸、肝脾腫⼤、⼩腦症及視網膜炎？",
+   "q": "下列何種病毒的感染，最可能造成新生兒生長遲緩、黃疸、肝脾腫大、小腦症及視網膜炎？",
    "o": [
-    "⼈類巨細胞病毒（human cytomegalovirus）",
-    "第⼀型⼈類免疫缺乏病毒（human immunodeficiency virus type 1, HIV-1）",
+    "人類巨細胞病毒（human cytomegalovirus）",
+    "第一型人類免疫缺乏病毒（human immunodeficiency virus type 1, HIV-1）",
     "呼吸道融合病毒（respiratory syncytial virus）",
     "腮腺炎病毒（mumps virus）"
    ],
@@ -930,12 +930,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為⼈類腫瘤病毒？",
+   "q": "下列何者為人類腫瘤病毒？",
    "o": [
-    "B19細⼩病毒（parvovirus B19）",
+    "B19細小病毒（parvovirus B19）",
     "Norwalk病毒（Norwalk virus）",
-    "⼈類乳突病毒（human papillomavirus）",
-    "⽔痘病毒（varicella-zoster virus）"
+    "人類乳突病毒（human papillomavirus）",
+    "水痘病毒（varicella-zoster virus）"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：人類乳突病毒（HPV）為 DNA 腫瘤病毒，高危險型（如 16、18 型）與子宮頸癌等惡性腫瘤發生密切相關。\n❌ (A) B19 細小病毒引起第五病、溶血危象，非致癌病毒。\n❌ (B) Norwalk 病毒引起急性腸胃炎，不致癌。\n❌ (D) 水痘帶狀疱疹病毒引起水痘與帶狀疱疹，非人類腫瘤病毒。\n📚 出處：Murray Medical Microbiology 病毒學章節 Papillomavirus 與腫瘤病毒；Robbins Basic Pathology 病毒致癌章節。"
@@ -944,12 +944,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下列何種疱疹病毒已經有臨床⽤疫苗？",
+   "q": "下列何種疱疹病毒已經有臨床用疫苗？",
    "o": [
-    "第⼀型疱疹病毒（herpes simplex virus type 1）",
-    "第⼆型疱疹病毒（herpes simplex virus type 2）",
-    "⽔痘病毒（varicella-zoster virus）",
-    "⼈類巨細胞病毒（human cytomegalovirus）"
+    "第一型疱疹病毒（herpes simplex virus type 1）",
+    "第二型疱疹病毒（herpes simplex virus type 2）",
+    "水痘病毒（varicella-zoster virus）",
+    "人類巨細胞病毒（human cytomegalovirus）"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：水痘帶狀疱疹病毒已有活性減毒疫苗（Varivax、Zostavax）及重組疫苗供臨床使用。\n❌ (A) HSV-1 尚無核准臨床疫苗。\n❌ (B) HSV-2 尚無核准臨床疫苗。\n❌ (D) CMV 疫苗仍在研發階段，尚無核准上市疫苗。\n📚 出處：Murray Medical Microbiology 病毒學章節 Herpesviruses 疫苗；CDC 疫苗建議（Varicella vaccine）。"
@@ -962,8 +962,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "o": [
     "疫苗成分為去活化處理的天花病毒（variola virus）",
     "接種處有疤痕出現代表接種成功",
-    "世界衛⽣組織於1980年正式宣布天花已經從地球上根除，並全⾯停⽌施打疫苗",
-    "⽬前我國有儲備凍結乾燥疫苗供緊急使⽤"
+    "世界衛生組織於1980年正式宣布天花已經從地球上根除，並全面停止施打疫苗",
+    "目前我國有儲備凍結乾燥疫苗供緊急使用"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：天花疫苗成分為活性減毒牛痘病毒（vaccinia virus），並非去活化天花病毒，故敘述錯誤。\n❌ (B) 接種後出現接種成功疤痕（Jennerian scar）代表免疫成功。\n❌ (C) WHO 於 1980 年宣布天花根除並停止常規施打。\n❌ (D) 我國儲備凍結乾燥牛痘疫苗以供緊急防疫使用。\n📚 出處：Murray Medical Microbiology 病毒學章節 Poxviruses 與天花根除；疾管署天花疫苗儲備政策。"
@@ -986,7 +986,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列何種抗病毒藥物不需要病毒酵素的活化即可直接作⽤？",
+   "q": "下列何種抗病毒藥物不需要病毒酵素的活化即可直接作用？",
    "o": [
     "cidofovir",
     "ganciclovir",
@@ -1002,9 +1002,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "type": "single",
    "q": "有關腺病毒（adenovirus）的敘述，下列何者錯誤？",
    "o": [
-    "只能以⾎清型分型",
-    "⾎清型分型依據是hexon protein及fiber protein的差異",
-    "不同⾎清型可引發不同類型的疾病",
+    "只能以血清型分型",
+    "血清型分型依據是hexon protein及fiber protein的差異",
+    "不同血清型可引發不同類型的疾病",
     "可能在腺體細胞造成潛伏（latent）感染"
    ],
    "a": 0,
@@ -1014,7 +1014,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "⽬前臨床採⽤的antiretroviral therapy（ART）的治療⽅法，不包括下列何者？",
+   "q": "目前臨床採用的antiretroviral therapy（ART）的治療方法，不包括下列何者？",
    "o": [
     "neuraminidase inhibitors",
     "protease inhibitors",
@@ -1028,7 +1028,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "D型肝炎病毒（hepatitis D virus）是⼀種缺陷病毒，病毒複製時需要依靠下列何種病毒協助製造其外殼蛋⽩？",
+   "q": "D型肝炎病毒（hepatitis D virus）是一種缺陷病毒，病毒複製時需要依靠下列何種病毒協助製造其外殼蛋白？",
    "o": [
     "Ａ型肝炎病毒（hepatitis A virus）",
     "EB病毒（Epstein-Barr virus）",
@@ -1042,12 +1042,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "有關⽬前臨床上常⽤的HIV檢驗，下列何者錯誤？",
+   "q": "有關目前臨床上常用的HIV檢驗，下列何者錯誤？",
    "o": [
-    "空窗期⼀般是指病毒抗原偵測不到的時期 ，平均期間為感染後3個⽉",
-    "臨床實驗室常⽤⻄⽅墨點法（Western blot）作為確認試驗",
-    "⽬前已有⾎清學快篩試劑可區分HIV-1與HIV-2",
-    "可⽤唾液來做篩檢（salivary antibody test）"
+    "空窗期一般是指病毒抗原偵測不到的時期 ，平均期間為感染後3個月",
+    "臨床實驗室常用西方墨點法（Western blot）作為確認試驗",
+    "目前已有血清學快篩試劑可區分HIV-1與HIV-2",
+    "可用唾液來做篩檢（salivary antibody test）"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：空窗期是指感染後抗體尚未產生、而抗原或核酸可能仍偵測不到的期間，並非僅指抗原偵測不到；且平均約 2–4 週（非 3 個月），敘述錯誤。\n❌ (B) Western blot 曾為常用確認試驗（現多以核酸或免疫分析搭配）。\n❌ (C) 已有血清學快篩可區分 HIV-1 與 HIV-2。\n❌ (D) 唾液可用於 HIV 抗體篩檢（oral fluid test）。\n📚 出處：Murray Medical Microbiology HIV 檢驗章節；CDC HIV 檢驗與空窗期指引。"
@@ -1058,10 +1058,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "type": "single",
    "q": "關於臨床檢驗SARS冠狀病毒（SARS-CoV），下列何者錯誤？",
    "o": [
-    "⼀般送驗的檢體以⿐咽拭⼦或咽喉拭⼦為主",
+    "一般送驗的檢體以鼻咽拭子或咽喉拭子為主",
     "病毒亦可以在呼吸道以外的檢體偵測到",
-    "臨床常規性檢驗以病毒培養加上免疫螢光染⾊來做鑑定",
-    "在患者肺部可以偵測到⾼量的細胞激素（cytokines），例如: IL-6、IL-1等"
+    "臨床常規性檢驗以病毒培養加上免疫螢光染色來做鑑定",
+    "在患者肺部可以偵測到高量的細胞激素（cytokines），例如: IL-6、IL-1等"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：SARS-CoV 臨床診斷以 RT-PCR 偵測病毒核酸為主，病毒培養需高等級實驗室且不作為常規檢驗方法，故敘述錯誤。\n❌ (A) 糞便鼻咽拭子或咽喉拭子為主要送驗檢體。\n❌ (B) 病毒亦可在呼吸道以外檢體（如糞便、尿液）偵測到。\n❌ (D) 患者肺部可見高量細胞激素（IL-6、IL-1 等）造成免疫病理損傷。\n📚 出處：Murray Medical Microbiology 病毒學章節 Coronaviruses；WHO SARS 實驗室檢驗指引。"
@@ -1073,9 +1073,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "q": "關於伊波拉病毒（Ebola virus）的敘述，下列何者錯誤？",
    "o": [
     "歸類於絲狀病毒科（Filoviridae）",
-    "會引起出⾎熱（hemorrhagic Fever）",
+    "會引起出血熱（hemorrhagic Fever）",
     "病毒顆粒所帶之基因組為單股正向RNA（single-stranded, positive-sense RNA）",
-    "病毒顆粒表⾯上的glycoprotein（GP）對於結合細胞上之受體（receptor）很重要"
+    "病毒顆粒表面上的glycoprotein（GP）對於結合細胞上之受體（receptor）很重要"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：伊波拉病毒基因組為單股負向 RNA（negative-sense ssRNA），非正向 RNA，故敘述錯誤。\n❌ (A) 伊波拉病毒歸類於絲狀病毒科（Filoviridae）。\n❌ (B) 伊波拉病毒會引起伊波拉出血熱。\n❌ (D) 表面醣蛋白 GP 對結合細胞受體及致病性至關重要。\n📚 出處：Murray Medical Microbiology 病毒學章節 Filoviruses；Fields Virology「Ebolavirus」。"
@@ -1084,12 +1084,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "有關狂⽝病毒（rabies virus）的構造與感染，下列敘述何者錯誤？",
+   "q": "有關狂犬病毒（rabies virus）的構造與感染，下列敘述何者錯誤？",
    "o": [
-    "狂⽝病毒是桿狀病毒科（Rhabdoviridae）中唯⼀對⼈類具有致病性的病毒",
-    "狂⽝病毒具有單股分節正性RNA基因體（segmented, positive-sense, single-stranded RNA）",
-    "台灣曾在野⽣鼬獾與野⽣錢鼠檢驗出狂⽝病毒",
-    "狂⽝病毒主要在神經元細胞（neuron）中複製病毒顆粒"
+    "狂犬病毒是桿狀病毒科（Rhabdoviridae）中唯一對人類具有致病性的病毒",
+    "狂犬病毒具有單股分節正性RNA基因體（segmented, positive-sense, single-stranded RNA）",
+    "台灣曾在野生鼬獾與野生錢鼠檢驗出狂犬病毒",
+    "狂犬病毒主要在神經元細胞（neuron）中複製病毒顆粒"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：狂犬病毒基因體為單股負向、不分節的 RNA，並非分節正性 RNA，故敘述錯誤。\n❌ (A) 狂犬病毒為 Rhabdoviridae 中唯一對人類具致病性之病毒。\n❌ (C) 台灣曾在野生鼬獾與錢鼠檢出狂犬病毒。\n❌ (D) 狂犬病毒主要在神經元細胞內複製。\n📚 出處：Murray Medical Microbiology 病毒學章節 Rhabdoviruses；疾管署狂犬病監測資料。"
@@ -1098,7 +1098,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "下列病毒基因片段（gene fragment）數⽬由多⾄少排列順序：①A型流感病毒（influenza A virus） ②輪狀病毒（rotavirus） ③C型流感病毒（influenza C virus） ④漢他病毒（Hantaan virus）",
+   "q": "下列病毒基因片段（gene fragment）數目由多至少排列順序：①A型流感病毒（influenza A virus） ②輪狀病毒（rotavirus） ③C型流感病毒（influenza C virus） ④漢他病毒（Hantaan virus）",
    "o": [
     "①②③④",
     "②①③④",
@@ -1126,12 +1126,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "下列何種症狀，最不常⾒於⿇疹病毒（measles virus）感染？",
+   "q": "下列何種症狀，最不常見於麻疹病毒（measles virus）感染？",
    "o": [
     "腹瀉",
-    "上呼吸道症狀如咳嗽、⿐炎",
+    "上呼吸道症狀如咳嗽、鼻炎",
     "發燒",
-    "⾎⼩板功能異常"
+    "血小板功能異常"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：麻疹病毒感染最常見症狀為發燒、咳嗽、鼻炎、結膜炎及皮疹，腹瀉亦常見；血小板功能異常並非典型表現，故最不常見。\n❌ (A) 腹瀉為麻疹常見腸胃道症狀之一。\n❌ (B) 咳嗽、鼻炎為麻疹前驅期典型上呼吸道症狀（三 C：cough、coryza、conjunctivitis）。\n❌ (C) 發燒為麻疹前驅期常見症狀。\n📚 出處：Murray Medical Microbiology 病毒學章節 Measles virus；Nelson Textbook of Pediatrics 麻疹臨床表現。"

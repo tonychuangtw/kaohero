@@ -931,10 +931,10 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt6'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "菌落黏稠，屬酵母菌，其尿素酶反應呈陽性，懷疑是 Cryptococcus neoformans，下列何項試驗結果最適合做為鑑定之依據？",
+   "q": "菌落黏稠，屬酵母菌，其尿素酶反應呈陽性，懷疑是 Cryptococcus neoformans，下列何項試驗結果最適合做為鑑定之依據？",
    "o": [
-    "能在bird seed agar生長，產生深棕色菌落",
-    "能在Cornmeal agar生長，但不會產生假菌絲",
+    "能在bird seed agar生長，產生深棕色菌落",
+    "能在Cornmeal agar生長，但不會產生假菌絲",
     "Germ tube 試驗陰性",
     "Nitrate reduction test 陽性反應"
    ],

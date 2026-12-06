@@ -597,7 +597,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "成人使用高頻率振盪通氣（HFOV）關於 frequency 的設定，下列何者錯誤？",
+   "q": "成人使用高頻率振盪通氣（HFOV）關於 frequency 的設定，下列何者錯誤？",
    "o": [
     "調整範圍可以由 3 到 15 Hz",
     "起始設定由 5 到 6 Hz 開始",

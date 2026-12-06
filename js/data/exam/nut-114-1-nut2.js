@@ -189,7 +189,7 @@ window.APP_EXAM_PAPERS['nut-114-1-nut2'] = {
    "type": "single",
    "q": "下列何者與ketone body合成的增加相關性最低？",
    "o": [
-    "減少利用CHO提供能量",
+    "減少利用CHO提供能量",
     "減少glycolysis",
     "減少oxaloacetate生成",
     "減少acetyl-CoA生成"

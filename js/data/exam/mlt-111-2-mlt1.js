@@ -259,7 +259,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "正常腦波圖中，頻率由快到慢依序排列，下列何者正確？",
+   "q": "正常腦波圖中，頻率由快到慢依序排列，下列何者正確？",
    "o": [
     "α波，β波，θ波，δ波",
     "β波，α波，θ波，δ波",
@@ -977,8 +977,8 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt1'] = {
    "q": "先天性骨與軟骨疾病，與其主要受影響的細胞或基因之配對，下列何者錯誤？",
    "o": [
     "軟骨發育不全（achondroplasia），FGFR3基因",
-    "致死性軟骨發育不全（thanatophoric dysplasia），軟骨細胞（chondrocyte）",
-    "骨發生不全（osteogenesis imperfecta），第一型膠原蛋白基因（type I collagen gene）",
+    "致死性軟骨發育不全（thanatophoric dysplasia），軟骨細胞（chondrocyte）",
+    "骨發生不全（osteogenesis imperfecta），第一型膠原蛋白基因（type I collagen gene）",
     "骨石化症（osteopetrosis），成骨細胞（osteoblast）"
    ],
    "a": 3,

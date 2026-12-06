@@ -340,7 +340,7 @@ window.APP_EXAM_PAPERS['rad-115-2-rad4'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下圖為靜脈注射泌尿道攝影，最有可能診斷為何？",
+   "q": "下圖為靜脈注射泌尿道攝影，最有可能診斷為何？",
    "o": [
     "雙套集尿系統",
     "馬蹄腎",
@@ -906,7 +906,7 @@ window.APP_EXAM_PAPERS['rad-115-2-rad4'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "關於骨質密度（bone mineral density, BMD）之測定，下列敘述何者錯誤？",
+   "q": "關於骨質密度（bone mineral density, BMD）之測定，下列敘述何者錯誤？",
    "o": [
     "使用雙能量 X 光吸收儀（DXA）進行檢查所得到的輻射線劑量比一張胸部 X 光還高",
     "定量超音波（QUS）可藉由量測傳導速度與衰減值分析骨質結構",

@@ -998,7 +998,7 @@ window.APP_EXAM_PAPERS['nur-105-2-nur1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為婦女生殖道中的常在菌叢（normal flora）？",
+   "q": "下列何者為婦女生殖道中的常在菌叢（normal flora）？",
    "o": [
     "Streptococcus agalactiae",
     "Streptococcus pyogenes",

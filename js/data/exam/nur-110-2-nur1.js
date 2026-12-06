@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['nur-110-2-nur1'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "有關排卵過程的敘述，下列何者正確？",
+   "q": "有關排卵過程的敘述，下列何者正確？",
    "o": [
     "單一高劑量雌激素（estrogen）即可促進排卵",
     "濾泡刺激素（FSH）使顆粒細胞黃體化",
@@ -1041,7 +1041,7 @@ window.APP_EXAM_PAPERS['nur-110-2-nur1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "關於肉毒梭孢桿菌（Clostridium botulinum）感染之敘述，下列何者錯誤？",
+   "q": "關於肉毒梭孢桿菌（Clostridium botulinum）感染之敘述，下列何者錯誤？",
    "o": [
     "此菌是一種產生芽孢之厭氧菌",
     "感染者應立即給予疫苗治療",

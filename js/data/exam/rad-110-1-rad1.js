@@ -581,7 +581,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad1'] = {
    "type": "single",
    "q": "關於老花眼（presbyopia）的敘述，下列何者最正確？",
    "o": [
-    "因睫狀肌（ciliary muscle）調節不良所致",
+    "因睫狀肌（ciliary muscle）調節不良所致",
     "因水晶體（lens）硬度增加所致",
     "未適當矯正是造成白內障（cataract）的主因",
     "因眼球直徑過長所導致"

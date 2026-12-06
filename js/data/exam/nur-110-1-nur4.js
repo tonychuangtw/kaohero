@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['nur-110-1-nur4'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "感染麻疹（measles）在卡他期（catarrhal stage）的病童之 3C 症狀，下列敘述何者不適當？",
+   "q": "感染麻疹（measles）在卡他期（catarrhal stage）的病童之 3C 症狀，下列敘述何者不適當？",
    "o": [
     "結膜炎（conjunctivitis）",
     "鼻炎（coryza）",
@@ -1125,11 +1125,11 @@ window.APP_EXAM_PAPERS['nur-110-1-nur4'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "有關兒童腦性麻痺的型態及表徵，下列敘述何者不適當？",
+   "q": "有關兒童腦性麻痺的型態及表徵，下列敘述何者不適當？",
    "o": [
     "運動失調型（ataxic）因小腦功能病變而導致平衡和協調障礙",
     "痙攣型（spastic）因錐體徑路病變而肌肉持續性出現高張力",
-    "運動困難型（dyskinetic）因錐體外徑路病變而有不自主運動",
+    "運動困難型（dyskinetic）因錐體外徑路病變而有不自主運動",
     "徐動型（athetoid）因基底核受損而使雙下肢麻痺"
    ],
    "a": 3,

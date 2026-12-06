@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad4'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "有關下腔靜脈濾器（IVC filter）的敘述，下列何者錯誤？",
+   "q": "有關下腔靜脈濾器（IVC filter）的敘述，下列何者錯誤？",
    "o": [
     "為預防肺動脈栓塞而設計的裝置",
     "應置放於兩側腎靜脈出口上方",
@@ -700,7 +700,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad4'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "要測量血管中的血流速度，可使用下列何種MRA？",
+   "q": "要測量血管中的血流速度，可使用下列何種MRA？",
    "o": [
     "2D PC（phase contrast）",
     "3D TOF（time-of-flight）",
@@ -759,8 +759,8 @@ window.APP_EXAM_PAPERS['rad-109-1-rad4'] = {
    "type": "single",
    "q": "在磁振造影中，如何避免訊號間的串音（cross talk）現象？",
    "o": [
-    "增加梯度磁場的斜率",
-    "減少梯度磁場的斜率",
+    "增加梯度磁場的斜率",
+    "減少梯度磁場的斜率",
     "增加相鄰切面的間距",
     "降低相鄰切面的間距"
    ],

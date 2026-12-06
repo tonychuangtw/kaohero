@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['nur-112-2-nur1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "尿 素 和 下 列 那 一 種 物 質 的 累 積 會 造 成 腎 臟 髓 質 組 織 間 的 高 滲 透 度 （ hyperosmolar medullary renalinterstitium）？",
+   "q": "尿 素 和 下 列 那 一 種 物 質 的 累 積 會 造 成 腎 臟 髓 質 組 織 間 的 高 滲 透 度 （ hyperosmolar medullary renalinterstitium）？",
    "o": [
     "二氧化碳",
     "葡萄糖",

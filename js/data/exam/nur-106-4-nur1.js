@@ -1055,7 +1055,7 @@ window.APP_EXAM_PAPERS['nur-106-4-nur1'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "Amphotericin B 破壞真菌細胞的主要標的是下列那一項？",
+   "q": "Amphotericin B 破壞真菌細胞的主要標的是下列那一項？",
    "o": [
     "細胞壁",
     "細胞膜",

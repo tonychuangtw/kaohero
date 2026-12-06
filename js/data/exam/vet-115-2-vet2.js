@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['vet-115-2-vet2'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "下列何者抑制細菌細胞壁合成的第三階段，其作用機制與 penicillin 相同，且具有殺菌性作用？",
+   "q": "下列何者抑制細菌細胞壁合成的第三階段，其作用機制與 penicillin 相同，且具有殺菌性作用？",
    "o": [
     "chlortetracycline",
     "clarithromycin",

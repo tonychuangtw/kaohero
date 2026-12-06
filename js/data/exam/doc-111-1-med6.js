@@ -695,7 +695,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med6'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "30歲婦女，已結婚但未生小孩，抹片異常，內診僅發現子宮頸1 cm腫瘤，切片檢查結果為侵襲性鱗狀細胞癌 （invasive squamous cell carcinoma），基質侵襲深度為5 mm，骨盆腔電腦斷層及膀胱鏡檢查正常。依照FIGO staging（2018）該病人的子宮頸癌分期為：",
+   "q": "30歲婦女，已結婚但未生小孩，抹片異常，內診僅發現子宮頸1 cm腫瘤，切片檢查結果為侵襲性鱗狀細胞癌 （invasive squamous cell carcinoma），基質侵襲深度為5 mm，骨盆腔電腦斷層及膀胱鏡檢查正常。依照FIGO staging（2018）該病人的子宮頸癌分期為：",
    "o": [
     "stage IB1",
     "stage IIA1",

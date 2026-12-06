@@ -888,7 +888,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt4'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列何種病毒感染最有可能造成關節炎的症狀？",
+   "q": "下列何種病毒感染最有可能造成關節炎的症狀？",
    "o": [
     "Cytomegalovirus",
     "Parvovirus B19",
@@ -930,7 +930,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt4'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "有關檢體來源及其可得知病毒感染的配對，下列何者錯誤？",
+   "q": "有關檢體來源及其可得知病毒感染的配對，下列何者錯誤？",
    "o": [
     "尿液檢測／Human T-lymphotropic virus type 2（HTLV-2）",
     "血液／Human cytomegalovirus",

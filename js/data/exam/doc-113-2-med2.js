@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "有關間日瘧原蟲（Plasmodium vivax），下列敘述何者錯誤？",
+   "q": "有關間日瘧原蟲（Plasmodium vivax），下列敘述何者錯誤？",
    "o": [
     "其裂殖子（merozoite）主要侵犯年輕的紅血球，如網狀紅血球（reticulocyte）",
     "Duffy血型抗原是該瘧原蟲的附著部位",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med2'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "有關隱孢子蟲（Cryptosporidium spp.），下列敘述何者錯誤？",
+   "q": "有關隱孢子蟲（Cryptosporidium spp.），下列敘述何者錯誤？",
    "o": [
     "人隱孢子蟲（C. hominis）及小隱孢子蟲（C. parvum）最常感染人類",
     "僅存在於宿主腸道上皮刷狀緣",

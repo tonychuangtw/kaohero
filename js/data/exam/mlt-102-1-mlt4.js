@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列那種細胞能協助 Macrophage 去殺滅 intracellular parasites？",
+   "q": "下列那種細胞能協助 Macrophage 去殺滅 intracellular parasites？",
    "o": [
     "B cell",
     "Fibroblast",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "B 細胞的活化需要兩個訊息，第一個是 BCR，第二個訊息的傳遞是由什麼分子的連結造成的？",
+   "q": "B 細胞的活化需要兩個訊息，第一個是 BCR，第二個訊息的傳遞是由什麼分子的連結造成的？",
    "o": [
     "B cell----CD40，T cell----CD40L",
     "B cell----CD40，T cell----CD28",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "在淋巴結的構造中，什麼部位可以發現大量的 B 淋巴細胞？",
+   "q": "在淋巴結的構造中，什麼部位可以發現大量的 B 淋巴細胞？",
    "o": [
     "Germinal center",
     "Paracortex",
@@ -61,12 +61,12 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列何者並非位於初級淋巴器官（primary lymphoid organ）中淋巴球的特性？",
+   "q": "下列何者並非位於初級淋巴器官（primary lymphoid organ）中淋巴球的特性？",
    "o": [
-    "會進行細胞分裂",
-    "會進行細胞分化",
+    "會進行細胞分裂",
+    "會進行細胞分化",
     "會與其他細胞有相互作用",
-    "外來抗原參與初級淋巴器官中淋巴球的發育分化作用"
+    "外來抗原參與初級淋巴器官中淋巴球的發育分化作用"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：初級淋巴器官（骨髓、胸腺）內淋巴球的發育分化為抗原獨立（antigen-independent）過程，不需外來抗原參與，故此敘述並非其特性。\n❌ (A) 初級淋巴器官內淋巴球進行旺盛的細胞分裂以擴增族群。\n❌ (B) 淋巴球在此進行分化，如 T 細胞完成 positive/negative selection。\n❌ (C) 胸腺中發育中的淋巴球會與 thymic epithelial cell、dendritic cell 相互作用。\n📚 出處：Janeway's Immunobiology 第 7 章淋巴球發育；Abbas Cellular and Molecular Immunology 淋巴器官章節。"
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "造成抗體多樣性（diversity）的原因很多，請問下列那一個與 complementarity-determining region（CDR）的變異最無關？",
+   "q": "造成抗體多樣性（diversity）的原因很多，請問下列那一個與 complementarity-determining region（CDR）的變異最無關？",
    "o": [
     "Multiple germ-line segments",
     "Junctional flexibility",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "全身 complement receptor 1（CR1）的總量最多分布在那一種細胞表面？",
+   "q": "全身 complement receptor 1（CR1）的總量最多分布在那一種細胞表面？",
    "o": [
     "Neutrophil",
     "NK cell",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "正常新生兒的血中那一種免疫球蛋白和成人的量相當？",
+   "q": "正常新生兒的血中那一種免疫球蛋白和成人的量相當？",
    "o": [
     "IgA",
     "IgM",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列何種細胞的 MHC class II 分子不須活化誘導過程即可持續（constitutive）表現在細胞膜上？",
+   "q": "下列何種細胞的 MHC class II 分子不須活化誘導過程即可持續（constitutive）表現在細胞膜上？",
    "o": [
     "Helper T cell",
     "Cytotoxic T cell",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "TLR3（Toll-like receptor 3）主要辨識的結合物質（ligand）為：",
+   "q": "TLR3（Toll-like receptor 3）主要辨識的結合物質（ligand）為：",
    "o": [
     "LPS",
     "dsRNA",
@@ -173,12 +173,12 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "有關於補體的試驗，下列敘述何者錯誤？",
+   "q": "有關於補體的試驗，下列敘述何者錯誤？",
    "o": [
-    "Hemolytic assay 一般用兔子抗體吸附於羊的紅血球來測",
-    "C3, C4 濃度可以用 hemolytic assay 測得",
-    "常用 CH50 來表示",
-    "血清檢體通常要保存於零下 80 度"
+    "Hemolytic assay 一般用兔子抗體吸附於羊的紅血球來測",
+    "C3, C4 濃度可以用 hemolytic assay 測得",
+    "常用 CH50 來表示",
+    "血清檢體通常要保存於零下 80 度"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：Hemolytic assay（CH50）測定的是補體總溶血活性（classical pathway 整體功能），而非個別 C3、C4 濃度；C3、C4 濃度須以 immunoturbidimetry 或 nephlometry 等免疫化學方法測定。\n❌ (A) CH50 assay 一般以兔子抗羊紅血球抗體（hemolysin）致敏羊紅血球作為活化補體的目標，敘述正確。\n❌ (C) 臨床上常以 CH50 表示 classical pathway 整體補體活性，敘述正確。\n❌ (D) 血清檢體補體易失活，通常需保存於 −80°C，敘述正確。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods 補體檢測章節。"
@@ -187,11 +187,11 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列何者最不常用於定量免疫球蛋白？",
+   "q": "下列何者最不常用於定量免疫球蛋白？",
    "o": [
     "凝集法",
     "散射比濁法",
-    "輻射免疫擴散法",
+    "輻射免疫擴散法",
     "酵素免疫分析法"
    ],
    "a": 0,
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "抗體與抗原間之總結合能力稱之為：",
+   "q": "抗體與抗原間之總結合能力稱之為：",
    "o": [
     "Affinity",
     "Avidity",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種免疫缺陷疾病之發生率最高？",
+   "q": "下列那一種免疫缺陷疾病之發生率最高？",
    "o": [
     "Selective IgA deficiency",
     "X-linked agammaglobulinemia（XLA）",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "A 型鏈球菌分泌的下列何種酵素可以溶解血栓？",
+   "q": "A 型鏈球菌分泌的下列何種酵素可以溶解血栓？",
    "o": [
     "Streptolysin O",
     "Hyaluronidase",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列何項定量分析技術可做為慢性 B 型肝炎於追蹤療效時的評估試驗？",
+   "q": "下列何項定量分析技術可做為慢性 B 型肝炎於追蹤療效時的評估試驗？",
    "o": [
     "HBsAg concentration",
     "Anti-HBc Ab titration",
@@ -257,12 +257,12 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列何者並非二次免疫反應（secondary immune response）之特性？",
+   "q": "下列何者並非二次免疫反應（secondary immune response）之特性？",
    "o": [
     "主要產生的抗體為 IgG",
     "抗體產生較快",
     "抗體產生較多",
-    "抗體親和力較小"
+    "抗體親和力較小"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：二次免疫反應因記憶 B 細胞經 somatic hypermutation 與親和力成熟，產生抗體的親和力較初次反應更高，故「親和力較小」錯誤。\n❌ (A) 二次反應主要經 class switching 產生 IgG（初次以 IgM 為主），敘述正確。\n❌ (B) 記憶 B 細胞反應迅速，抗體較快出現，敘述正確。\n❌ (C) 二次反應抗體產生量遠多於初次反應，敘述正確。\n📚 出處：Abbas Cellular and Molecular Immunology 體液免疫反應章節；Janeway's Immunobiology 初次與二次免疫反應。"
@@ -271,12 +271,12 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "有關 HIV 的試驗，下列敘述何者錯誤？",
+   "q": "有關 HIV 的試驗，下列敘述何者錯誤？",
    "o": [
     "P24 抗原可以在空窗期被偵測",
-    "HIV 的 RNA 可以顯示血液中活病毒的量",
+    "HIV 的 RNA 可以顯示血液中活病毒的量",
     "Western blot 是 anti-HIV 抗體的確認試驗",
-    "T 淋巴球中 HIV 的 DNA 的量可以被當作治療的指標"
+    "T 淋巴球中 HIV 的 DNA 的量可以被當作治療的指標"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：評估 HIV 治療療效的指標為血漿 HIV RNA viral load（病毒量），而非周邊 T 淋巴球中 HIV DNA 的量，故敘述錯誤。\n❌ (A) P24 抗原在感染後約 2–3 週即可測得，可縮短空窗期，敘述正確。\n❌ (B) HIV RNA 定量反映血液中複製中病毒量，為療效監測核心，敘述正確。\n❌ (C) Western blot 偵測 anti-HIV 抗體，為確認試驗，敘述正確。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods HIV 診斷章節；Murray Medical Microbiology HIV 檢測。"
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "肥胖細胞（mast cell）表面具有下列何種接受體，與 IgE 抗體有高親和力的結合？",
+   "q": "肥胖細胞（mast cell）表面具有下列何種接受體，與 IgE 抗體有高親和力的結合？",
    "o": [
     "FcεRI",
     "FcεRII",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Rh 陰性的產婦在生下 Rh 陽性的胎兒後，必須立即注射下列何種抗體，以避免孕婦被誘發產生 Rh 抗體？",
+   "q": "Rh 陰性的產婦在生下 Rh 陽性的胎兒後，必須立即注射下列何種抗體，以避免孕婦被誘發產生 Rh 抗體？",
    "o": [
     "Rh IgG",
     "Rh IgM",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於第四型過敏之細胞媒介反應（Type IV cell-mediated reactions）？",
+   "q": "下列何者屬於第四型過敏之細胞媒介反應（Type IV cell-mediated reactions）？",
    "o": [
     "Arthus reaction",
     "Contact dermatitis",
@@ -355,11 +355,11 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Addison’s disease 是下列何種器官出現自體抗體？",
+   "q": "Addison’s disease 是下列何種器官出現自體抗體？",
    "o": [
     "胰臟",
     "脾臟",
-    "甲狀腺",
+    "甲狀腺",
     "腎上腺"
    ],
    "a": 3,
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "器官移植進行捐贈者與受贈者淋巴細胞混合反應（Mixed lymphocyte reaction），主要是評估何種 MHC配合程度？",
+   "q": "器官移植進行捐贈者與受贈者淋巴細胞混合反應（Mixed lymphocyte reaction），主要是評估何種 MHC配合程度？",
    "o": [
     "class I",
     "class II",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列何者之移植最不會引起排斥反應？",
+   "q": "下列何者之移植最不會引起排斥反應？",
    "o": [
     "腎臟",
     "心臟",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列何種病毒感染與癌症最無直接相關？",
+   "q": "下列何種病毒感染與癌症最無直接相關？",
    "o": [
     "EBV（Epstein-Barr virus）",
     "HBV（Hepatitis B virus）",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可當做治療卵巢癌的指標？",
+   "q": "下列何者可當做治療卵巢癌的指標？",
    "o": [
     "CA-15-3",
     "PSA",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列何種疫苗是屬於減毒疫苗？",
+   "q": "下列何種疫苗是屬於減毒疫苗？",
    "o": [
     "沙克疫苗",
     "B 肝疫苗",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列何種試驗目前最不適用於臨床過敏疾病的診斷？",
+   "q": "下列何種試驗目前最不適用於臨床過敏疾病的診斷？",
    "o": [
     "Allergen-specific IgE",
     "Basophil cell count",
@@ -467,12 +467,12 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列關於細胞表面抗原之“CD＂分類的敘述，何者錯誤？",
+   "q": "下列關於細胞表面抗原之“CD＂分類的敘述，何者錯誤？",
    "o": [
     "CD3 是 T 細胞的標記",
     "CD14 是單核球的標記",
     "CD19 是 B 細胞的標記",
-    "CD45 是自然殺手細胞的標記"
+    "CD45 是自然殺手細胞的標記"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：CD45 為白血球共同抗原（leukocyte common antigen），表現於所有白血球，並非自然殺手細胞專屬標記；NK 細胞常用標記為 CD16、CD56。\n❌ (A) CD3 為 T 細胞標記，與 TCR 形成複合體傳遞訊息，敘述正確。\n❌ (B) CD14 為單核球／巨噬細胞標記，辨識 LPS，敘述正確。\n❌ (C) CD19 為 B 細胞標記，參與 B 細胞活化，敘述正確。\n📚 出處：臨床血清免疫學——CD 分類與細胞表面標記；Janeway's Immunobiology 附錄 CD 分子表。"
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列流式細胞分析儀的參數中，何者用以顯示細胞大小？",
+   "q": "下列流式細胞分析儀的參數中，何者用以顯示細胞大小？",
    "o": [
     "FSC",
     "SSC",
@@ -495,12 +495,12 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列細胞表面分子與其功能之配對中，何者正確？",
+   "q": "下列細胞表面分子與其功能之配對中，何者正確？",
    "o": [
     "CD25：transferrin 接受體",
     "CD14：調控 IgE 生成",
-    "CD59：T 淋巴球活化指標",
-    "CD20：調控 B 淋巴球增生與分化"
+    "CD59：T 淋巴球活化指標",
+    "CD20：調控 B 淋巴球增生與分化"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：CD20 表現於成熟 B 細胞，參與 B 淋巴球的增生與分化調控，其配對正確。\n❌ (A) CD25 為 IL-2 受體 α 鏈，是 T 細胞活化指標，並非 transferrin 接受體（transferrin receptor 為 CD71）。\n❌ (B) CD14 為單核球／巨噬細胞的 LPS 接受體，調控 IgE 生成的是 CD23（低親和性 IgE Fc 受體）。\n❌ (C) CD59 為補體調控蛋白，抑制膜攻擊複合物形成，非 T 淋巴球活化指標（活化指標為 CD25、CD69）。\n📚 出處：臨床血清免疫學——CD 分子功能表；Janeway's Immunobiology 附錄 CD 分子與其配體。"
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "當患者罹患細菌所引起的敗血性休克，其巨噬細胞會大量分泌那種細胞激素？",
+   "q": "當患者罹患細菌所引起的敗血性休克，其巨噬細胞會大量分泌那種細胞激素？",
    "o": [
     "IL-1",
     "IL-2",
@@ -523,12 +523,12 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列有關 T 淋巴球與 B 淋巴球對抗原的辨識之敘述，何者正確？",
+   "q": "下列有關 T 淋巴球與 B 淋巴球對抗原的辨識之敘述，何者正確？",
    "o": [
-    "B 淋巴球能辨識第一類或第二類 MHC 分子呈現之抗原",
-    "T 淋巴球只能辨識第一類或第二類 MHC 分子呈現之抗原",
-    "兩種細胞均能辨識與細胞外基質（extracellular matrix）結合的抗原",
-    "兩種細胞均不需要其他細胞的協助就能夠辨識抗原"
+    "B 淋巴球能辨識第一類或第二類 MHC 分子呈現之抗原",
+    "T 淋巴球只能辨識第一類或第二類 MHC 分子呈現之抗原",
+    "兩種細胞均能辨識與細胞外基質（extracellular matrix）結合的抗原",
+    "兩種細胞均不需要其他細胞的協助就能夠辨識抗原"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：T 淋巴球（TCR）只能辨識由 MHC 分子呈現的抗原胜肽——CD8⁺ T 細胞辨識 MHC class I、CD4⁺ T 細胞辨識 MHC class II，敘述正確。\n❌ (A) B 淋巴球（BCR）直接辨識游離抗原，不須 MHC 呈現，故錯誤。\n❌ (C) B 細胞可辨識與細胞外基質結合的抗原，但 T 細胞須經 APC 處理呈現，兩者並非均能辨識。\n❌ (D) T 細胞須靠 APC 協助，B 細胞面對 T 依賴性抗原亦須 Th 細胞協助，敘述錯誤。\n📚 出處：Janeway's Immunobiology 抗原辨識與淋巴細胞活化章節；Robbins 免疫系統基本概念。"
@@ -537,11 +537,11 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列有關 chronic granulomatous disease（CGD）的敘述，何者錯誤？",
+   "q": "下列有關 chronic granulomatous disease（CGD）的敘述，何者錯誤？",
    "o": [
     "H2O2的產生沒有問題，但是HOCl的產生有問題",
     "主要是因為 phox（phagosome oxidase）的缺陷造成",
-    "70%的 CGD 是屬於性聯遺傳",
+    "70%的 CGD 是屬於性聯遺傳",
     "CGD 的病人常受到細菌及黴菌的感染"
    ],
    "a": 0,
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是與鏈球菌感染相關的自體免疫疾病？",
+   "q": "下列何者是與鏈球菌感染相關的自體免疫疾病？",
    "o": [
     "溶血性貧血",
     "風濕性心臟病",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "胰島素依賴型糖尿病（IDDM），自體免疫攻擊的目標是蘭氏小島（islets of Langerhans）中的何種細胞？",
+   "q": "胰島素依賴型糖尿病（IDDM），自體免疫攻擊的目標是蘭氏小島（islets of Langerhans）中的何種細胞？",
    "o": [
     "所有細胞",
     "α 細胞",
@@ -579,10 +579,10 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "若要測定孕婦是否近期感染德國麻疹，最常使用下列何種方法？",
+   "q": "若要測定孕婦是否近期感染德國麻疹，最常使用下列何種方法？",
    "o": [
     "MAC-酵素免疫法（MAC-ELISA）",
-    "顆粒凝集法（particle agglutination）",
+    "顆粒凝集法（particle agglutination）",
     "補體結合反應（complement fixation assay）",
     "中和反應（neutralization assay）"
    ],
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "有關生物安全性，下列敘述何者錯誤？",
+   "q": "有關生物安全性，下列敘述何者錯誤？",
    "o": [
     "一般學生實驗用之微生物實驗室屬於 BSL-1",
     "BSL-2 實驗室必須為負壓設計",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列何種細胞最常用來培養流感病毒？",
+   "q": "下列何種細胞最常用來培養流感病毒？",
    "o": [
     "MDCK cell",
     "HeLa cell",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列病毒中，何者對 Chloroform 處理敏感（sensitive）？",
+   "q": "下列病毒中，何者對 Chloroform 處理敏感（sensitive）？",
    "o": [
     "腺病毒（Adenovirus）",
     "腸病毒（Enterovirus）",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下列有關病毒培養的敘述，何者錯誤？",
+   "q": "下列有關病毒培養的敘述，何者錯誤？",
    "o": [
     "採檢時間最好在病發三天內",
     "檢體採檢後應常溫送檢",
@@ -663,9 +663,9 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "用血液凝集試驗（Hemagglutination assay）來分析 A 型流行性感冒病毒（Influenza A virus）時，在 4℃而不在 37℃作用的原因，是因為：",
+   "q": "用血液凝集試驗（Hemagglutination assay）來分析 A 型流行性感冒病毒（Influenza A virus）時，在 4℃而不在 37℃作用的原因，是因為：",
    "o": [
-    "在 37℃時，病毒活性易被破壞",
+    "在 37℃時，病毒活性易被破壞",
     "增強 hemagglutinin 的作用",
     "避免 neuraminidase 的作用",
     "避免 M2 的作用"
@@ -691,10 +691,10 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列何者的結果為陽性最能表示檢體中有具感染力的病毒株？",
+   "q": "下列何者的結果為陽性最能表示檢體中有具感染力的病毒株？",
    "o": [
     "細胞培養",
-    "聚合酶連鎖反應（Polymerase chain reaction）",
+    "聚合酶連鎖反應（Polymerase chain reaction）",
     "專一性的病毒 IgG",
     "專一性的病毒 IgA"
    ],
@@ -705,12 +705,12 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "shell-vial assay 最早是用來減少下列那一種病毒的培養時間？",
+   "q": "shell-vial assay 最早是用來減少下列那一種病毒的培養時間？",
    "o": [
-    "輪狀病毒（Rotavirus）",
-    "人類乳突狀瘤病毒（Human papillomavirus）",
+    "輪狀病毒（Rotavirus）",
+    "人類乳突狀瘤病毒（Human papillomavirus）",
     "腸病毒（Enterovirus）",
-    "人類巨細胞病毒（Human cytomegalovirus）"
+    "人類巨細胞病毒（Human cytomegalovirus）"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：shell-vial assay 是將檢體低速離心接種於蓋玻片上的細胞單層，再以螢光標記抗體偵測早期抗原，可將人類巨細胞病毒（CMV）培養由傳統數週縮短至 24～48 小時。\n❌ (A) 輪狀病毒通常以電子顯微鏡或抗原檢驗診斷，不易以細胞培養增殖。\n❌ (B) 人類乳突瘤病毒難以常規細胞培養，多以 PCR 或原位雜交偵測。\n❌ (C) 腸病毒培養雖可應用 shell-vial 技術，但此技術最早且最主要的應用對象為 CMV。\n📚 出處：Murray Medical Microbiology 病毒學 Cytomegalovirus 實驗室診斷；臨床病毒檢驗學 shell-vial 急速培養技術。"
@@ -722,7 +722,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "q": "以腦脊髓液檢測患者是否受單純疱疹病毒（Herpes simplex virus）感染的最適當方法為：",
    "o": [
     "病毒培養",
-    "以聚合酶連鎖反應（PCR）檢測病毒之 DNA",
+    "以聚合酶連鎖反應（PCR）檢測病毒之 DNA",
     "以酵素免疫分析法檢測病毒抗原",
     "以乳膠凝集法檢測病毒抗原"
    ],
@@ -733,9 +733,9 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "作 NASBA（nucleic acid sequence-base amplification）試驗時，不須下列那一種酵素的存在？",
+   "q": "作 NASBA（nucleic acid sequence-base amplification）試驗時，不須下列那一種酵素的存在？",
    "o": [
-    "反轉錄酶",
+    "反轉錄酶",
     "RNase H",
     "Taq polymerase",
     "T7 RNA polymerase"
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Parvovirus B19 不會造成下列何種疾病？",
+   "q": "Parvovirus B19 不會造成下列何種疾病？",
    "o": [
     "Sixth disease",
     "Transient aplastic anemia",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列何種痘病毒僅感染人類？",
+   "q": "下列何種痘病毒僅感染人類？",
    "o": [
     "天花病毒（Variola virus）",
     "猴痘病毒（Monkeypox virus）",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "抗病毒藥物 Acyclovir 可抑制下列何種病毒酵素之作用？",
+   "q": "抗病毒藥物 Acyclovir 可抑制下列何種病毒酵素之作用？",
    "o": [
     "DNA polymerase",
     "Protease",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "人類乳突狀瘤病毒（Papillomavirus）可能導致癌症發生，是因下列何段基因可與 p53 蛋白結合所致？",
+   "q": "人類乳突狀瘤病毒（Papillomavirus）可能導致癌症發生，是因下列何段基因可與 p53 蛋白結合所致？",
    "o": [
     "E1",
     "E2",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "下列何者與 B 型肝炎病毒的感染力及聚合酶活性有正相關性？",
+   "q": "下列何者與 B 型肝炎病毒的感染力及聚合酶活性有正相關性？",
    "o": [
     "HBeAg",
     "HBsAg",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "受人類巨細胞病毒（cytomegalovirus）感染的細胞中所出現的包涵體為何？",
+   "q": "受人類巨細胞病毒（cytomegalovirus）感染的細胞中所出現的包涵體為何？",
    "o": [
     "Owl’s eye",
     "Guarnieri inclusion bodies",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列何病毒具有雙股 DNA 基因體（double-stranded DNA genome）？",
+   "q": "下列何病毒具有雙股 DNA 基因體（double-stranded DNA genome）？",
    "o": [
     "Vaccinia virus",
     "Parvovirus B19",
@@ -859,12 +859,12 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列有關 Cytomegalovirus（CMV）的敘述，何者最正確？",
+   "q": "下列有關 Cytomegalovirus（CMV）的敘述，何者最正確？",
    "o": [
     "可穿過胎盤感染胎兒",
-    "CMV 感染健康的人通常造成臨床症狀",
+    "CMV 感染健康的人通常造成臨床症狀",
     "可由病人的紅血球細胞培養",
-    "目前沒有 CMV 的臨床治療方式"
+    "目前沒有 CMV 的臨床治療方式"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：CMV 可經胎盤垂直感染胎兒，造成先天性巨細胞病毒症（cytomegalic inclusion disease），出現小頭、智能障礙、肝脾腫大、視網膜炎等，是先天性感染最常見的病毒病因。\n❌ (B) CMV 感染免疫功能正常者多為無症狀或僅類單核球增多症輕症，不常造成明顯臨床症狀。\n❌ (C) CMV 主要感染人類纖維母細胞與上皮細胞，實驗室以 human fibroblast（如 MRC-5、HEL）培養，血液檢體須用白血球層（buffy coat），紅血球不適合。\n❌ (D) 已有 ganciclovir、valganciclovir、foscarnet、cidofovir 等抗 CMV 藥物可供臨床治療。\n📚 出處：Murray Medical Microbiology 病毒學章節 Herpesviridae（CMV）；CDC 先天性 CMV 感染指引。"
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "最適合人類巨細胞病毒（Cytomegalovirus）繁殖生長之細胞類型為：",
+   "q": "最適合人類巨細胞病毒（Cytomegalovirus）繁殖生長之細胞類型為：",
    "o": [
     "上皮細胞（human epithelium cell）",
     "肝臟細胞（hepatocyte）",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列何種肝炎病毒的基因體為 DNA？",
+   "q": "下列何種肝炎病毒的基因體為 DNA？",
    "o": [
     "Hepatitis A virus",
     "Hepatitis B virus",
@@ -901,12 +901,12 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "下列有關溶菌斑（plaque assay）實驗的敘述，何者錯誤？",
+   "q": "下列有關溶菌斑（plaque assay）實驗的敘述，何者錯誤？",
    "o": [
-    "可用來精確定量病毒",
-    "可用來分離病毒株",
-    "大多以台盼藍（trypan blue）染色",
-    "可加瓊脂（agar）、洋菜糖（agarose）或是甲基纖維素（methyl cellulose）在細胞上方來固定病毒的移動"
+    "可用來精確定量病毒",
+    "可用來分離病毒株",
+    "大多以台盼藍（trypan blue）染色",
+    "可加瓊脂（agar）、洋菜糖（agarose）或是甲基纖維素（methyl cellulose）在細胞上方來固定病毒的移動"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：溶菌斑試驗（plaque assay）是將病毒稀釋後接種單層細胞，覆以 agar、agarose 或 methyl cellulose 限制病毒擴散，經固定與染色（常用 crystal violet 或 neutral red）後計數溶菌斑，用以精確定量的活病毒、計算 PFU，並可分離純化病毒株；並非以 trypan blue 染色。\n❌ (A) 每個溶菌斑代表一個感染性病毒顆粒，可精確定量病毒效價（PFU/mL），敘述正確。\n❌ (B) 挑取單一溶菌斑可純化分離病毒株（plaque purification），敘述正確。\n❌ (D) 上覆瓊脂、洋菜糖或甲基纖維素可固定病毒移動、限制其僅感染鄰近細胞，敘述正確。\n📚 出處：Flint Principles of Virology 病毒定量與 assay 章節；Manual of Clinical Microbiology 病毒學實驗方法。"
@@ -915,11 +915,11 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種病毒並非負極性（negative stranded）RNA 病毒？",
+   "q": "下列那一種病毒並非負極性（negative stranded）RNA 病毒？",
    "o": [
     "仙台病毒（Sendai virus）",
     "狂犬病病毒（Rabies virus）",
-    "立百病毒（Nipah virus）",
+    "立百病毒（Nipah virus）",
     "德國麻疹病毒（Rubella virus）"
    ],
    "a": 3,
@@ -929,10 +929,10 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列何種病毒感染不會造成患者有腹瀉的症狀？",
+   "q": "下列何種病毒感染不會造成患者有腹瀉的症狀？",
    "o": [
-    "諾瓦克病毒（Norwalk virus）",
-    "輪狀病毒（Rotavirus）",
+    "諾瓦克病毒（Norwalk virus）",
+    "輪狀病毒（Rotavirus）",
     "B19 小病毒（Parvovirus B19）",
     "腺病毒第 40 型（Adenovirus type 40）"
    ],
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "流行性感冒病毒（Influenza virus）的複製，除了需要 PA, PB1, PB2 蛋白質外，還需要下列那一種蛋白質？",
+   "q": "流行性感冒病毒（Influenza virus）的複製，除了需要 PA, PB1, PB2 蛋白質外，還需要下列那一種蛋白質？",
    "o": [
     "NS1",
     "M1",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種病毒是第一個被證實經由蚊子感染的節肢動物媒介病毒？",
+   "q": "下列那一種病毒是第一個被證實經由蚊子感染的節肢動物媒介病毒？",
    "o": [
     "黃熱病毒（Yellow fever virus）",
     "登革病毒（Dengue virus）",
@@ -971,10 +971,10 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列有關人類 T 細胞白血病病毒（Human T cell leukemia virus）之敘述，何者錯誤？",
+   "q": "下列有關人類 T 細胞白血病病毒（Human T cell leukemia virus）之敘述，何者錯誤？",
    "o": [
-    "屬於反轉錄病毒科（Retroviridae）",
-    "病毒含有反轉錄酵素",
+    "屬於反轉錄病毒科（Retroviridae）",
+    "病毒含有反轉錄酵素",
     "第二型病毒與成人 T 細胞白血病（Adult T cell leukemia）之形成有關",
     "以酵素免疫分析法檢測抗體可分辨出第一型及第二型"
    ],
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "輪狀病毒的中和抗體主要是針對那一個抗原？",
+   "q": "輪狀病毒的中和抗體主要是針對那一個抗原？",
    "o": [
     "VP1",
     "VP2",
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "流感病毒（Influenza virus）快速抗原試驗多檢測下列那一種抗原？",
+   "q": "流感病毒（Influenza virus）快速抗原試驗多檢測下列那一種抗原？",
    "o": [
     "Neuraminidase",
     "Hemagglutinin",
@@ -1013,12 +1013,12 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "下列有關登革病毒（Dengue virus）的敘述，何者錯誤？",
+   "q": "下列有關登革病毒（Dengue virus）的敘述，何者錯誤？",
    "o": [
     "共有 4 種血清型",
     "可在 C6/36 或 AP61 蚊子細胞中生長",
-    "成對血清 HI 效價差異 > 4 倍可判定為確定病例",
-    "初次感染後，當再次感染不同血清型的病毒，有免疫保護能力"
+    "成對血清 HI 效價差異 > 4 倍可判定為確定病例",
+    "初次感染後，當再次感染不同血清型的病毒，有免疫保護能力"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：初次感染某一血清型登革病毒後，對該型有終身免疫，但對其他三型僅有短暫部分保護；再次感染不同血清型時，因抗體依賴性增強作用（ADE）反而可能增加重症登革熱風險，並非具免疫保護力，故敘述錯誤。\n❌ (A) 登革病毒共有 DENV-1、2、3、4 四種血清型，敘述正確。\n❌ (B) 登革病毒可在 C6/36 及 AP61 蚊子細胞株中生長，為實驗室常用分離細胞，敘述正確。\n❌ (C) 成對血清血凝集抑制（HI）效價差異大於 4 倍，可作為確定病例的血清學依據，敘述正確。\n📚 出處：CDC 登革熱防治工作指引；Murray Medical Microbiology Flaviviridae 章節。"
@@ -1027,7 +1027,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "副流感病毒的血清型共有那幾型？",
+   "q": "副流感病毒的血清型共有那幾型？",
    "o": [
     "A, B",
     "1, 2, 3",
@@ -1041,12 +1041,12 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下列有關麻疹病毒的敘述，何者正確？",
+   "q": "下列有關麻疹病毒的敘述，何者正確？",
    "o": [
     "會引起亞急性硬化性泛腦炎（subacute sclerosing panencephalitis）",
     "一般建議嬰兒九個月大即可施打疫苗",
-    "在小孩初次感染所造成的症狀較成年人初次感染嚴重",
-    "孕婦感染會造成胎兒先天性耳聾"
+    "在小孩初次感染所造成的症狀較成年人初次感染嚴重",
+    "孕婦感染會造成胎兒先天性耳聾"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：麻疹病毒感染後極少數（約百萬分之一）會於數年後發生亞急性硬化性泛腦炎（SSPE），為持續性中樞神經感染所致，屬遲發性併發症。\n❌ (B) 台灣現行麻疹疫苗接種時程為出生滿 12 個月與滿 5 歲至入國小前各接種一劑 MMR，並非九個月大即常規施打。\n❌ (C) 麻疹初次感染在成人通常症狀較兒童嚴重，併發症（如肺炎、腦炎）比例較高，敘述相反。\n❌ (D) 孕婦感染麻疹可能造成流產、早產，但先天性耳聾主要見於德國麻疹病毒垂直感染，非麻疹病毒之典型表現。\n📚 出處：衛生福利部疾病管制署麻疹疫苗接種建議；Murray Medical Microbiology Paramyxoviridae（Measles）章節。"
@@ -1055,7 +1055,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種病毒顆粒的核蛋白不是 helical symmetry？",
+   "q": "下列那一種病毒顆粒的核蛋白不是 helical symmetry？",
    "o": [
     "Orthomyxoviridae",
     "Paramyxoviridae",
@@ -1069,10 +1069,10 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "下列有關漢他病毒（Hantavirus）之敘述，何者錯誤？",
+   "q": "下列有關漢他病毒（Hantavirus）之敘述，何者錯誤？",
    "o": [
     "具有 three segments of positive-stranded genomic RNAs",
-    "以囓齒類動物為媒介",
+    "以囓齒類動物為媒介",
     "與 Hantavirus pulmonary syndrome（HPS）有關",
     "屬於 Bunyaviridae"
    ],
@@ -1083,9 +1083,9 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不屬於 C 型肝炎病毒製造的蛋白？",
+   "q": "下列何者不屬於 C 型肝炎病毒製造的蛋白？",
    "o": [
-    "反轉錄酶",
+    "反轉錄酶",
     "RNA-dependent RNA polymerase",
     "protease",
     "NTPase-helicase"
@@ -1097,9 +1097,9 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種病毒不會因藥物毒癮者共用針頭而相互感染？",
+   "q": "下列那一種病毒不會因藥物毒癮者共用針頭而相互感染？",
    "o": [
-    "人類免疫不全病毒（Human immunodeficiency virus）",
+    "人類免疫不全病毒（Human immunodeficiency virus）",
     "B 型肝炎病毒（Hepatitis B virus）",
     "C 型肝炎病毒（Hepatitis C virus）",
     "漢他病毒（Hantavirus）"
@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "H5N1 型禽流感為何型流行性感冒病毒？",
+   "q": "H5N1 型禽流感為何型流行性感冒病毒？",
    "o": [
     "Influenza A virus",
     "Influenza B virus",
@@ -1125,12 +1125,12 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "一般而言，下列那種病毒的巨型胜肽可經由 frame-shift 的機制產生？",
+   "q": "一般而言，下列那種病毒的巨型胜肽可經由 frame-shift 的機制產生？",
    "o": [
     "腸病毒 71 型（Enterovirus 71）",
-    "人類免疫不全病毒（Human immunodeficiency virus）",
+    "人類免疫不全病毒（Human immunodeficiency virus）",
     "呼吸道細胞融合性病毒（Respiratory syncytial virus）",
-    "人類疱疹病毒（Human herpes virus）"
+    "人類疱疹病毒（Human herpes virus）"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：人類免疫不全病毒（HIV）的 gag 與 pol 基因之間存在重疊，轉譯時經由核糖體框架移位（ribosomal frame-shifting）機制產生 Gag-Pol 融合蛋白，再經蛋白酶切割成 Gag 與 Pol 產物。\n❌ (A) 腸病毒 71 型屬 Picornaviridae，基因體轉譯為單一多蛋白後由蛋白酶切割，不經 frame-shift。\n❌ (C) 呼吸道融合性病毒（RSV）以轉錄終止與再起始調控各基因表現，非 frame-shift。\n❌ (D) 人類疱疹病毒（如 CMV）基因體為 DNA，各基因獨立轉譯，不涉及 RNA frame-shift。\n📚 出處：Knipe Fields Virology Retroviridae（HIV Gag-Pol frame-shifting）章節；Murray Medical Microbiology 反轉錄病毒基因表現。"

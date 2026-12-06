@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt1'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "下列那一些定律與氣體的擴散有關？①Dalton's law ②Graham's law ③Henry's law ④Fick's law⑤Boyle's law",
+   "q": "下列那一些定律與氣體的擴散有關？①Dalton's law ②Graham's law ③Henry's law ④Fick's law⑤Boyle's law",
    "o": [
     "僅①③④",
     "僅②③④",

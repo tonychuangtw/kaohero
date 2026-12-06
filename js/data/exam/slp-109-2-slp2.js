@@ -256,7 +256,7 @@ window.APP_EXAM_PAPERS['slp-109-2-slp2'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "關於旋律語調治療法（Melodic Intonation Therapy, MIT） ，下列敘述何者正確？①適用於非流暢型的失語症者 ②教失語症者唱歌的音樂治療 ③選擇失語症者喜歡的歌曲 ④是一種行為治療",
+   "q": "關於旋律語調治療法（Melodic Intonation Therapy, MIT） ，下列敘述何者正確？①適用於非流暢型的失語症者 ②教失語症者唱歌的音樂治療 ③選擇失語症者喜歡的歌曲 ④是一種行為治療",
    "o": [
     "①②③",
     "②③④",

@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['nut-112-2-nut3'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Sodium-glucose transporter 2 inhibitors 類降血糖藥，如：Canagliflozin（Invokana）控制血糖的機制，主要作用於下列何種器官？",
+   "q": "Sodium-glucose transporter 2 inhibitors 類降血糖藥，如：Canagliflozin（Invokana）控制血糖的機制，主要作用於下列何種器官？",
    "o": [
     "胰臟 beta 細胞",
     "小腸",

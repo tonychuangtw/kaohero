@@ -535,7 +535,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp3'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "有關蘭道克雷夫症候群（Landau-Kleffner syndrome, LKS）的敘述何者正確？",
+   "q": "有關蘭道克雷夫症候群（Landau-Kleffner syndrome, LKS）的敘述何者正確？",
    "o": [
     "發病年齡越小，預後越佳",
     "因癲癇造成失語症",

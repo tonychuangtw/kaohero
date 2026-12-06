@@ -653,7 +653,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph3'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "依下列藥品仿單所提供的資訊，此藥品最可能屬於下列何種控釋劑型？Dexilant® 60 mg capsule：主成分為dexlansoprazole，在中性及鹼性環境下比在酸性環境更為穩定。 此口服膠囊含2種不同顆粒的混合物，分別具有不同的pH-dependent溶解特性。另外此劑型內含之非活性成分包括：hydroxypropyl cellulose、hydroxypropyl methylcellulose等。",
+   "q": "依下列藥品仿單所提供的資訊，此藥品最可能屬於下列何種控釋劑型？Dexilant® 60 mg capsule：主成分為dexlansoprazole，在中性及鹼性環境下比在酸性環境更為穩定。 此口服膠囊含2種不同顆粒的混合物，分別具有不同的pH-dependent溶解特性。另外此劑型內含之非活性成分包括：hydroxypropyl cellulose、hydroxypropyl methylcellulose等。",
    "o": [
     "coated beads、enteric-coated capsules",
     "ion-exchange resin system、extended release capsules",
@@ -908,9 +908,9 @@ window.APP_EXAM_PAPERS['pha-113-2-ph3'] = {
    "q": "下列何者可推估口服藥物之吸收速率常數？",
    "o": [
     "以Loo-Riegelman法用於一室藥動模式藥物",
-    "以Wagner-Nelson法利用藥物被吸收分率數值對時間作圖",
+    "以Wagner-Nelson法利用藥物被吸收分率數值對時間作圖",
     "以Wagner-Nelson法先推算出藥物分布速率常數後計算推估",
-    "以尿藥數據計算藥物未吸收分率之對數值對時間作圖推估"
+    "以尿藥數據計算藥物未吸收分率之對數值對時間作圖推估"
    ],
    "a": 3,
    "exp": "✅ (D) 以尿藥數據算出各時間點尚未被吸收的分率，取對數對時間作圖所得直線的斜率即可求出吸收速率常數，這是不需血中濃度資料的標準做法。\n❌ (A) Loo-Riegelman 法是為「二室」模式設計的，用在一室模式並不適當。\n❌ (B) Wagner-Nelson 法是把「未被吸收」分率取對數對時間作圖，不是被吸收分率。\n❌ (C) 需要先求分布速率常數的是 Loo-Riegelman 法，Wagner-Nelson 法並無此步驟。\n📚 出處：吸收速率常數的推估方法，藥物動力學。"

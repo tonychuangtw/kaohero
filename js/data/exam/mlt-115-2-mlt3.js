@@ -943,12 +943,12 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt3'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下列何者之血中濃度愈高表示細菌性敗血症或敗血性休克可能性愈高？",
+   "q": "下列何者之血中濃度愈高表示細菌性敗血症或敗血性休克可能性愈高？",
    "o": [
     "前白蛋白（prealbumin）",
     "C-胜肽（C-peptide）",
-    "降鈣素（calcitonin）",
-    "前降鈣素原（procalcitonin, PCT）"
+    "降鈣素（calcitonin）",
+    "前降鈣素原（procalcitonin, PCT）"
    ],
    "a": 3,
    "exp": "✅ (D) 前降鈣素原（procalcitonin, PCT）在細菌感染時由全身組織大量生成，血中濃度愈高代表細菌性敗血症或敗血性休克的可能性愈高，為常用的嚴重細菌感染指標。\n❌ (A) 前白蛋白為營養與肝合成功能指標，與感染嚴重度無特異關係。\n❌ (B) C-胜肽反映胰島β細胞分泌胰島素的能力，用於糖尿病評估。\n❌ (C) 降鈣素主要由甲狀腺 C 細胞分泌，與甲狀腺髓質癌相關，非敗血症指標。\n📚 出處：Tietz Fundamentals of Clinical Chemistry and Molecular Diagnostics，感染與發炎標誌章；PCT 臨床應用文獻"

@@ -890,7 +890,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent4'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "為了補償curve of Monson，在照射臼齒區的咬翼片（bitewing）時，X光cone的垂直角度（vertical angulation）為下列何者？",
+   "q": "為了補償curve of Monson，在照射臼齒區的咬翼片（bitewing）時，X光cone的垂直角度（vertical angulation）為下列何者？",
    "o": [
     "向下15°～18°",
     "向上15°～18°",

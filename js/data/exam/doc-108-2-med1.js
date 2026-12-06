@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med1'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "有關腹股溝管（inguinal canal）的敘述，下列何者正確？",
+   "q": "有關腹股溝管（inguinal canal）的敘述，下列何者正確？",
    "o": [
     "男性腹股溝管通過精索（spermatic cord），女性通過卵巢韌帶（ligament of the ovary）",
     "胚胎期間，鞘突（vaginal process）只發生在男性個體",

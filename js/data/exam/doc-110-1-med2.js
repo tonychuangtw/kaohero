@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "type": "single",
    "q": "張先生嗜吃生魚片，最近常出現腹部絞痛、腹鳴（borborygmus）、腹瀉、厭食、噁心、嘔吐及低血壓等症 狀，並伴隨有低蛋白血症、低血鉀及低血鈣等嚴重電解質失衡病症，張先生最有可能感染下列何種寄生蟲？",
    "o": [
-    "菲律賓毛線蟲（Capillaria philippinensis）",
+    "菲律賓毛線蟲（Capillaria philippinensis）",
     "海獸胃線蟲（Anisakis spp.）",
     "旋毛蟲（Trichinella spiralis）",
     "有棘頜口線蟲（Gnathostoma spinigerum）"
@@ -430,7 +430,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
     "感染人體會引起嗜伊紅性腦膜炎（eosinophilic meningitis）",
     "確認診斷是在腦脊髓液中發現蟲體",
     "吃生菜沙拉不會感染",
-    "患者腦脊髓液中嗜酸性白血球（eosinophil）異常增加"
+    "患者腦脊髓液中嗜酸性白血球（eosinophil）異常增加"
    ],
    "a": 2,
    "exp": "✅ (C) 這一句錯了：生菜若被中間宿主（非洲大蝸牛、蛞蝓）爬過而殘留含第三期幼蟲的黏液，或夾帶小型螺類，一樣可能感染——臨床上不少病例正是吃生菜或喝未過濾的蔬果汁而來。\n❌ (A) 這一句是對的：幼蟲移行至中樞神經，是嗜伊紅性腦膜炎最常見的病因。\n❌ (B) 這一句是對的：在腦脊髓液中找到蟲體是確診依據（但實際上找到的機率不高，多半靠病史與血清學）。\n❌ (D) 這一句是對的：腦脊髓液中嗜酸性球比例明顯上升（常超過 10%）是本病的標誌。\n📚 出處：Mandell, Douglas, and Bennett's, 9th ed., Angiostrongylus cantonensis；臺灣衛生福利部疾病管制署《廣東住血線蟲感染症》防治指引。"
@@ -458,7 +458,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
     "日本血吸蟲（Schistosoma japonicum）",
     "衛氏肺吸蟲（Paragonimus westermani）",
     "薑片蟲（Fasciolopsis buski）",
-    "異形異形吸蟲（Heterophyes heterophyes）"
+    "異形異形吸蟲（Heterophyes heterophyes）"
    ],
    "a": 2,
    "exp": "✅ (C) 薑片蟲是寄生在小腸腔內的大型吸蟲，成蟲不會離開腸道進入血流或組織，因此不會造成腦部異位病變；症狀以腹瀉、腹痛與吸收不良為主。\n❌ (A) 日本血吸蟲的蟲卵可經血流栓塞到腦部，是腦血吸蟲病的主因。\n❌ (B) 衛氏肺吸蟲的幼蟲可異位移行至腦部，造成腦肺吸蟲病（癲癇、佔位病灶）。\n❌ (D) 異形異形吸蟲的蟲卵可經腸壁進入血流栓塞於腦或心臟，造成異位病變。\n📚 出處：Markell and Voge's Medical Parasitology, 9th ed., Trematodes；Mandell, Douglas, and Bennett's, 9th ed., Trematode infections。"

@@ -245,7 +245,7 @@ window.APP_EXAM_PAPERS['nut-104-1-nut5'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列何種營養素使用紅血球轉酮酶活性係數（erythrocyte transketolase activity coefficient, ETKAC）評估？",
+   "q": "下列何種營養素使用紅血球轉酮酶活性係數（erythrocyte transketolase activity coefficient, ETKAC）評估？",
    "o": [
     "維生素 B1",
     "維生素 B2",
@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['nut-104-1-nut5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "「食物是否有益健康，比起美味更重要。□非常同意 □同意 □中立 □不同意 □非常不同意」。此題目選項之量表類別屬於下列何者？",
+   "q": "「食物是否有益健康，比起美味更重要。□非常同意 □同意 □中立 □不同意 □非常不同意」。此題目選項之量表類別屬於下列何者？",
    "o": [
     "次序量尺（ordinal scale）",
     "名義量尺（nominal scale）",
@@ -359,9 +359,9 @@ window.APP_EXAM_PAPERS['nut-104-1-nut5'] = {
    "type": "single",
    "q": "有關計畫行為理論（theory of planned behavior），下列敘述何者錯誤？",
    "o": [
-    "理性行動論（theory of reasoned action）為其前身",
+    "理性行動論（theory of reasoned action）為其前身",
     "自我效能（self-efficacy）是計畫行為理論中所新增的影響因子",
-    "行為意向（behavioral intention）是決定某種行為是否發生的最直接影響因子",
+    "行為意向（behavioral intention）是決定某種行為是否發生的最直接影響因子",
     "對於某些個人飲食行為而言，例如：是否攝取低脂飲食，態度（attitude）的影響比主觀規範（subjectivenorm）為大"
    ],
    "a": 1,
@@ -389,7 +389,7 @@ window.APP_EXAM_PAPERS['nut-104-1-nut5'] = {
    "o": [
     "指示（instructions）",
     "解讀（interpreting）",
-    "自我表露（self-disclosure）",
+    "自我表露（self-disclosure）",
     "摘要（summarizing）"
    ],
    "a": 1,

@@ -78,7 +78,7 @@ window.APP_EXAM_PAPERS['dtt-107-2-dtt1'] = {
    "q": "下列何者是形成口腔底部最主要之肌肉？",
    "o": [
     "頦舌骨肌（geniohyoid muscle）",
-    "腭咽肌（palatopharyngeal muscle）",
+    "腭咽肌（palatopharyngeal muscle）",
     "下顎舌骨肌（mylohyoid muscle）",
     "莖突舌骨肌（stylohyoid muscle）"
    ],
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['dtt-107-2-dtt1'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "顳顎關節的關節韌帶指的是下列那三條？",
+   "q": "顳顎關節的關節韌帶指的是下列那三條？",
    "o": [
     "下 顎 韌 帶 （ mandibular ligament ） ， 蝶 骨 下 顎 韌 帶 （ sphenomandibular ligament ） 和 鼓 下 顎 韌 帶（tympanomandibular ligament）",
     "鼓 下 顎 韌 帶 （ tympanomandibular ligament ） ， 盤 鎚 韌 帶 （ discomalleolar ligament ） 和 顳 顎 韌 帶（temporomandibular ligament）",
@@ -120,7 +120,7 @@ window.APP_EXAM_PAPERS['dtt-107-2-dtt1'] = {
    "q": "有關咬合之敘述，下列何者錯誤？",
    "o": [
     "正中咬合為中心咬合，由牙齒決定",
-    "邊際運動以下顎切齒中心點作記錄",
+    "邊際運動以下顎切齒中心點作記錄",
     "正中關係為中心關係，是骨頭對骨頭的關係",
     "正常咬合時，上顎第一大臼齒的近心舌阜會咬在下顎第一大臼齒的遠心頰側發育溝"
    ],
@@ -130,12 +130,12 @@ window.APP_EXAM_PAPERS['dtt-107-2-dtt1'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下顎骨進行單純開閉運動時，其繞著髁狀突（condylar process）橫軸旋轉之運動稱為：",
+   "q": "下顎骨進行單純開閉運動時，其繞著髁狀突（condylar process）橫軸旋轉之運動稱為：",
    "o": [
-    "樞紐運動（hinge movement）",
+    "樞紐運動（hinge movement）",
     "前突運動（protrusion movement）",
-    "班奈特運動（Bennett movement）",
-    "滑行運動（sliding movement）"
+    "班奈特運動（Bennett movement）",
+    "滑行運動（sliding movement）"
    ],
    "a": 0,
    "exp": "✅ (A) 下顎繞通過左右髁頭的橫軸旋轉，稱為樞紐運動，可見於張口初期。\n❌ (B) 前突運動使下顎整體向前，兩側髁頭也隨之前移。\n❌ (C) 班奈特運動指下顎側向運動時，朝工作側產生的側移。\n❌ (D) 滑行運動涉及關節面的相對平移，與題述的單純旋轉不同。\n📚 出處：咬合學的顳顎關節旋轉與平移運動"
@@ -410,7 +410,7 @@ window.APP_EXAM_PAPERS['dtt-107-2-dtt1'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "典型五牙阜型的下顎第一大臼齒，具有：①近心頰側牙阜 ②遠心頰側牙阜 ③遠心牙阜 ④近心舌側牙阜 ⑤遠心舌側牙阜等五個牙阜，依面積大小順序之排列，下列何者正確？",
+   "q": "典型五牙阜型的下顎第一大臼齒，具有：①近心頰側牙阜 ②遠心頰側牙阜 ③遠心牙阜 ④近心舌側牙阜 ⑤遠心舌側牙阜等五個牙阜，依面積大小順序之排列，下列何者正確？",
    "o": [
     "④→⑤→①→②→③",
     "①→②→③→④→⑤",

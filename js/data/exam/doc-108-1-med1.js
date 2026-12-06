@@ -19,12 +19,12 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "有關⼩腦的敘述，下列何者錯誤？",
+   "q": "有關小腦的敘述，下列何者錯誤？",
    "o": [
-    "背側脊髓⼩腦徑（dorsal spinocerebellar tract）主要由nucleus thoracicus（⼜稱 Clarke's column或 nucleus dorsalis）發出",
-    "背側脊髓⼩腦徑（dorsal spinocerebellar tract）左右交叉後由下⼩腦腳（inferior cerebellar peduncle）進 入⼩腦",
-    "上⼩腦腳（superior cerebellar peduncle）含有進、出⼩腦的神經纖維",
-    "中⼩腦腳（middle cerebellar peduncle）含橋腦核（pontine nucleus）發出之神經纖維"
+    "背側脊髓小腦徑（dorsal spinocerebellar tract）主要由nucleus thoracicus（又稱 Clarke's column或 nucleus dorsalis）發出",
+    "背側脊髓小腦徑（dorsal spinocerebellar tract）左右交叉後由下小腦腳（inferior cerebellar peduncle）進 入小腦",
+    "上小腦腳（superior cerebellar peduncle）含有進、出小腦的神經纖維",
+    "中小腦腳（middle cerebellar peduncle）含橋腦核（pontine nucleus）發出之神經纖維"
    ],
    "a": 1,
    "exp": "✅ (B) 錯的是這一項：背側脊髓小腦徑是「不交叉」的——它由同側的胸核（Clarke 柱）發出後直接上行，經同側下小腦腳進入小腦，因此小腦接收的是同側肢體的本體感覺訊息。\n❌ (A) 它確實源自 C8～L3 的胸核（Clarke 柱），敘述正確。\n❌ (C) 上小腦腳以傳出纖維（齒狀核到紅核與丘腦）為主，但也含腹側脊髓小腦徑這條「傳入」纖維，因此是進出兼具。\n❌ (D) 中小腦腳幾乎全部由對側橋腦核發出的橋腦小腦纖維構成，敘述正確。\n📚 出處：Snell's Clinical Neuroanatomy, 8th ed., Ch. The Spinal Cord／The Cerebellum。"
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "甲狀腺切除⼿術不慎傷及喉外神經（external laryngeal nerve），下列何肌的功能最可能受損？",
+   "q": "甲狀腺切除手術不慎傷及喉外神經（external laryngeal nerve），下列何肌的功能最可能受損？",
    "o": [
     "環狀甲骨肌（cricothyroid muscle）",
     "甲狀杓骨肌（thyroarytenoid muscle）",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列何者的分泌物最不可能流經過半⽉裂孔（hiatus semilunaris）？",
+   "q": "下列何者的分泌物最不可能流經過半月裂孔（hiatus semilunaris）？",
    "o": [
     "額竇（frontal sinus）",
     "前篩竇（anterior ethmoidal sinus）",
@@ -61,10 +61,10 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "兩眼同時看向正上⽅，為何種神經之作⽤？",
+   "q": "兩眼同時看向正上方，為何種神經之作用？",
    "o": [
     "眼神經（ophthalmic nerve）",
-    "滑⾞神經（trochlear nerve）",
+    "滑車神經（trochlear nerve）",
     "動眼神經（oculomotor nerve）",
     "外展神經（abducent nerve）"
    ],
@@ -77,8 +77,8 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "type": "single",
    "q": "胸骨柄正中間處的穿刺傷，最可能傷及下列何者？",
    "o": [
-    "主動脈⼸（aortic arch）",
-    "左⼼室（left ventricle）",
+    "主動脈弓（aortic arch）",
+    "左心室（left ventricle）",
     "肺動脈幹（pulmonary trunk）",
     "上腔靜脈（superior vena cava）"
    ],
@@ -108,7 +108,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
     "主動脈",
     "下腔靜脈",
     "食道",
-    "肝⾨靜脈"
+    "肝門靜脈"
    ],
    "a": 1,
    "exp": "✅ (B) 下腔靜脈在第 8 胸椎高度穿過橫膈的「中央腱」（腔靜脈孔）；因為中央腱在吸氣時被拉緊撐開，反而有助於靜脈回流。\n❌ (A) 主動脈經第 12 胸椎高度的主動脈裂孔，該裂孔由左右膈腳與正中弓狀韌帶圍成，嚴格說是「在橫膈之後」通過而非穿過肌肉。\n❌ (C) 食道經第 10 胸椎的食道裂孔，位於右膈腳的肌肉纖維之中（吸氣時收縮可防逆流）。\n❌ (D) 肝門靜脈完全在腹腔內走行，根本不穿過橫膈。\n📚 出處：Moore's Clinically Oriented Anatomy, 8th ed., Ch. Abdomen（Diaphragmatic apertures）。"
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "陰部神經（pudendal nerve）位於坐骨肛⾨窩（ischioanal fossa）的何處？",
+   "q": "陰部神經（pudendal nerve）位於坐骨肛門窩（ischioanal fossa）的何處？",
    "o": [
     "內側壁",
     "外側壁",
@@ -131,10 +131,10 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列何者⾛在下肢的內側？",
+   "q": "下列何者走在下肢的內側？",
    "o": [
-    "⼤隱靜脈（great saphenous vein）",
-    "⼩隱靜脈（small saphenous vein）",
+    "大隱靜脈（great saphenous vein）",
+    "小隱靜脈（small saphenous vein）",
     "膕靜脈（popliteal vein）",
     "股靜脈（femoral vein）"
    ],
@@ -145,9 +145,9 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "肱骨外科頸（surgical neck of humerus）骨折，最可能傷及那⼀條神經？",
+   "q": "肱骨外科頸（surgical neck of humerus）骨折，最可能傷及那一條神經？",
    "o": [
-    "肌⽪神經（musculocutaneous nerve）",
+    "肌皮神經（musculocutaneous nerve）",
     "正中神經（median nerve）",
     "尺神經（ulnar nerve）",
     "腋神經（axillary nerve）"
@@ -187,12 +187,12 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "關於視覺⽪質（visual cortex）的敘述，下列何者錯誤？",
+   "q": "關於視覺皮質（visual cortex）的敘述，下列何者錯誤？",
    "o": [
-    "視覺聯合⽪質（visual association cortex）位於額葉（frontal lobe）",
-    "初級視覺⽪質（primary visual cortex）位於枕葉（occipital lobe）",
-    "視覺聯合⽪質（visual association cortex）可參與顏⾊判定與辨別",
-    "初級視覺⽪質（primary visual cortex）接受外側膝狀體（lateral geniculate body）傳入之訊息"
+    "視覺聯合皮質（visual association cortex）位於額葉（frontal lobe）",
+    "初級視覺皮質（primary visual cortex）位於枕葉（occipital lobe）",
+    "視覺聯合皮質（visual association cortex）可參與顏色判定與辨別",
+    "初級視覺皮質（primary visual cortex）接受外側膝狀體（lateral geniculate body）傳入之訊息"
    ],
    "a": 0,
    "exp": "✅ (A) 錯的是這一項：視覺聯合皮質位於「枕葉周圍以及往頂葉與顳葉延伸」的區域（Brodmann 18、19 區及背側、腹側視覺路徑），不在額葉。\n❌ (B) 初級視覺皮質在枕葉的距狀溝兩側（Brodmann 17 區），敘述正確。\n❌ (C) 顏色的辨識由腹側路徑的 V4 區（枕顳交界）負責，屬視覺聯合皮質，敘述正確。\n❌ (D) 外側膝狀體的纖維經視放射投射到初級視覺皮質，敘述正確。\n📚 出處：Snell's Clinical Neuroanatomy, 8th ed., Ch. The Structure and Functional Localization of the Cerebral Cortex。"
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "正常⼈⼀側眼睛受到強光照射，雙眼瞳孔收縮，有關此反應之敘述，下列何者錯誤？",
+   "q": "正常人一側眼睛受到強光照射，雙眼瞳孔收縮，有關此反應之敘述，下列何者錯誤？",
    "o": [
     "此為瞳孔光反射（pupillary light reflex）",
     "頂蓋前區（pretectal area）參與其機轉",
@@ -219,7 +219,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "o": [
     "可發出前庭脊髓徑（vestibulospinal tract）",
     "部分神經纖維併入內側縱束（medial longitudinal fasciculus）",
-    "主要與⼩腦齒狀核（dentate nucleus）相連繫",
+    "主要與小腦齒狀核（dentate nucleus）相連繫",
     "可參與前庭眼球反射（vestibulo-ocular reflex）"
    ],
    "a": 2,
@@ -229,9 +229,9 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "海⾺（hippocampus）最主要之傳入纖維（afferent fiber）來⾃何處？",
+   "q": "海馬（hippocampus）最主要之傳入纖維（afferent fiber）來自何處？",
    "o": [
-    "內⿐⽪質（entorhinal cortex）",
+    "內鼻皮質（entorhinal cortex）",
     "扣帶迴（cingulate gyrus）",
     "杏仁核（amygdala）",
     "韁核（habenular nucleus）"
@@ -243,12 +243,12 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "刺激淚腺（lacrimal gland）分泌的副交感節後神經纖維（parasympathetic postganglionic fibers）源⾃於下 列何者？",
+   "q": "刺激淚腺（lacrimal gland）分泌的副交感節後神經纖維（parasympathetic postganglionic fibers）源自於下 列何者？",
    "o": [
     "睫狀神經節（ciliary ganglion）",
     "膝神經節（geniculate ganglion）",
     "翼腭神經節（pterygopalatine ganglion）",
-    "⽿神經節（otic ganglion）"
+    "耳神經節（otic ganglion）"
    ],
    "a": 2,
    "exp": "✅ (C) 支配淚腺的副交感路徑是：上唾液核 → 顏面神經的中間神經 → 大岩淺神經 → 翼管神經 → 在「翼腭神經節」換神經元 → 節後纖維隨顴神經與淚腺神經到達淚腺。\n❌ (A) 睫狀神經節換元的是支配瞳孔括約肌與睫狀肌的動眼神經副交感纖維。\n❌ (B) 膝神經節是顏面神經的「感覺」神經節（味覺的神經元本體），不是副交感換元處。\n❌ (D) 耳神經節換元的是支配耳下腺的舌咽神經副交感纖維。\n📚 出處：Moore's Clinically Oriented Anatomy, 8th ed., Ch. Head（Autonomic ganglia of the head）；Gray's Anatomy, 41st ed.。"
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀頸部筋膜（fascia）位於舌骨下肌（infrahyoid muscles）後⾯，並覆蓋在甲狀腺（thyroid gland） 表⾯？",
+   "q": "下列那一頸部筋膜（fascia）位於舌骨下肌（infrahyoid muscles）後面，並覆蓋在甲狀腺（thyroid gland） 表面？",
    "o": [
     "包圍層（investing layer）",
     "頸動脈鞘（carotid sheath）",
@@ -271,11 +271,11 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列何者⽀配前、中顱窩（anterior and middle cranial fossae）的硬腦膜（dura mater）及⼩腦天幕 （tentorium cerebelli）？",
+   "q": "下列何者支配前、中顱窩（anterior and middle cranial fossae）的硬腦膜（dura mater）及小腦天幕 （tentorium cerebelli）？",
    "o": [
     "舌咽神經（glossopharyngeal nerve）",
     "三叉神經（trigeminal nerve）",
-    "迷⾛神經（vagus nerve）",
+    "迷走神經（vagus nerve）",
     "舌下神經（hypoglossal nerve）"
    ],
    "a": 1,
@@ -288,9 +288,9 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "q": "在胎兒時期，卵圓孔（oval foramen）可溝通下列何者？",
    "o": [
     "主動脈與肺動脈",
-    "右⼼房與右⼼室",
-    "右⼼房與左⼼房",
-    "右⼼室與左⼼室"
+    "右心房與右心室",
+    "右心房與左心房",
+    "右心室與左心室"
    ],
    "a": 2,
    "exp": "✅ (C) 卵圓孔是心房中隔上的開口，讓從胎盤回來的含氧血由「右心房」直接進入「左心房」，繞過尚未運作的肺循環；出生後左心房壓上升把第一中隔的瓣膜壓上，形成卵圓窩。\n❌ (A) 溝通主動脈與肺動脈的是「動脈導管」。\n❌ (B) 右心房與右心室之間是三尖瓣，不是卵圓孔。\n❌ (D) 右心室與左心室之間在正常心臟是完整的心室中隔（有缺損才是心室中隔缺損）。\n📚 出處：Langman's Medical Embryology, 14th ed., Ch. Cardiovascular System；Moore's Clinically Oriented Anatomy, 8th ed.。"
@@ -299,10 +299,10 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下肺葉病灶刺激貼著縱隔及橫膈中央的壁層胸膜⽽引起頸部疼痛，最有可能是下列那⼀條神經所引發之痛？",
+   "q": "下肺葉病灶刺激貼著縱隔及橫膈中央的壁層胸膜而引起頸部疼痛，最有可能是下列那一條神經所引發之痛？",
    "o": [
     "肋間神經",
-    "迷⾛神經",
+    "迷走神經",
     "膈神經",
     "交感神經幹"
    ],
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不負責乳腺之⾎液供應？",
+   "q": "下列何者不負責乳腺之血液供應？",
    "o": [
     "肋間動脈（intercostal artery）",
     "內胸動脈（internal thoracic artery）",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "施⾏⼼包膜穿刺術（pericardiocentesis）時，由那⼀個位置下針，可減低刺破肋膜腔（pleural cavity）之機 會？",
+   "q": "施行心包膜穿刺術（pericardiocentesis）時，由那一個位置下針，可減低刺破肋膜腔（pleural cavity）之機 會？",
    "o": [
     "胸骨右側第六肋間",
     "胸骨左側第三肋間",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "正常年輕男性直立姿勢時，⼼尖（apex）之體表投影位置，最有可能在：",
+   "q": "正常年輕男性直立姿勢時，心尖（apex）之體表投影位置，最有可能在：",
    "o": [
     "第四肋間鎖骨中線外側",
     "左側乳頭處",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "上腸繫膜淋巴結（superior mesenteric lymph nodes），最不可能引流來⾃下列何處的淋巴？",
+   "q": "上腸繫膜淋巴結（superior mesenteric lymph nodes），最不可能引流來自下列何處的淋巴？",
    "o": [
     "胰脾淋巴結（pancreaticosplenic lymph node）",
     "腸繫膜淋巴結（mesenteric lymph node）",
@@ -373,7 +373,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "o": [
     "腹橫肌（transversus abdominis muscle）",
     "提睪肌（cremaster muscle）",
-    "⾁膜肌（dartos muscle）",
+    "肉膜肌（dartos muscle）",
     "閉孔外肌（obturator externus）"
    ],
    "a": 2,
@@ -383,10 +383,10 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不連接於⼦宮體的兩側？",
+   "q": "下列何者不連接於子宮體的兩側？",
    "o": [
     "卵巢韌帶（ovary ligament）",
-    "⼦宮圓韌帶（round ligament of the uterus）",
+    "子宮圓韌帶（round ligament of the uterus）",
     "闊韌帶（broad ligament）",
     "主韌帶（cardinal ligamnet）"
    ],
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是陰部神經（pudendal nerve）的分⽀？",
+   "q": "下列何者不是陰部神經（pudendal nerve）的分支？",
    "o": [
     "陰莖背神經（dorsal nerve of penis）",
     "下直腸神經（inferior rectal nerve）",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下肢的內側迴旋股動脈（medial circumflex femoral artery）與外側迴旋股動脈（lateral circumflex femoral artery）是下列何者的直接分⽀？",
+   "q": "下肢的內側迴旋股動脈（medial circumflex femoral artery）與外側迴旋股動脈（lateral circumflex femoral artery）是下列何者的直接分支？",
    "o": [
     "股動脈（femoral artery）",
     "深股動脈（deep femoral artery）",
@@ -425,10 +425,10 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "肩胛上切迹（suprascapular notch）處的肩胛上神經（suprascapular nerve)受傷時，那兩塊肌⾁會直接受到 影響？",
+   "q": "肩胛上切迹（suprascapular notch）處的肩胛上神經（suprascapular nerve)受傷時，那兩塊肌肉會直接受到 影響？",
    "o": [
-    "棘下肌（infraspinatus）與⼩圓肌（teres minor）",
-    "三⾓肌（deltoid muscle）與⼩圓肌（teres minor）",
+    "棘下肌（infraspinatus）與小圓肌（teres minor）",
+    "三角肌（deltoid muscle）與小圓肌（teres minor）",
     "棘上肌（supraspinatus）與棘下肌（infraspinatus）",
     "棘上肌（supraspinatus）與肩胛下肌（subscapularis）"
    ],
@@ -439,12 +439,12 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是單⼀並沒有成對的構造？",
+   "q": "下列何者是單一並沒有成對的構造？",
    "o": [
-    "脊髓前動脈（anterior spinal artery）與⼤腦前交通動脈（anterior communicating artery）",
-    "脊髓後動脈（posterior spinal artery）與⼤腦後交通動脈（posterior communicating artery）",
-    "脊髓前動脈（anterior spinal artery）與⼤腦後交通動脈（posterior communicating artery）",
-    "脊髓後動脈（posterior spinal artery）與⼤腦前交通動脈（anterior communicating artery）"
+    "脊髓前動脈（anterior spinal artery）與大腦前交通動脈（anterior communicating artery）",
+    "脊髓後動脈（posterior spinal artery）與大腦後交通動脈（posterior communicating artery）",
+    "脊髓前動脈（anterior spinal artery）與大腦後交通動脈（posterior communicating artery）",
+    "脊髓後動脈（posterior spinal artery）與大腦前交通動脈（anterior communicating artery）"
    ],
    "a": 0,
    "exp": "✅ (A) 脊髓前動脈由左右椎動脈的分支「匯合成單一條」，沿脊髓前正中裂下行；前交通動脈同樣是連接左右大腦前動脈的「單一」短血管——兩者都是不成對構造。\n❌ (B) 脊髓後動脈與後交通動脈都是左右各一的成對血管。\n❌ (C) 後交通動脈是成對的。\n❌ (D) 脊髓後動脈是成對的。\n📚 出處：Gray's Anatomy, 41st ed., Ch. Blood Supply of the Brain and Spinal Cord；Snell's Clinical Neuroanatomy, 8th ed.。"
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列何者會製造⼈類絨⽑膜促性腺激素（human chorionic gonadotrophin）？",
+   "q": "下列何者會製造人類絨毛膜促性腺激素（human chorionic gonadotrophin）？",
    "o": [
     "腦下腺（pituitary gland）前葉",
     "融合滋養層（syncytiotrophoblast）",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "胚胎發育第四週時，橫中隔（septum transversum）的位置是相對於下列何種體節（somite）之⾼度？",
+   "q": "胚胎發育第四週時，橫中隔（septum transversum）的位置是相對於下列何種體節（somite）之高度？",
    "o": [
     "枕節",
     "頸節",
@@ -483,9 +483,9 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "type": "single",
    "q": "下列有關膀胱（urinary bladder）的敘述，何者錯誤？",
    "o": [
-    "內襯上⽪的胚胎起源是內胚層（endoderm）",
-    "膀胱三⾓（trigone）起源於後腎管（metanephric duct）",
-    "六歲時進入⼤骨盆（greater pelvis）",
+    "內襯上皮的胚胎起源是內胚層（endoderm）",
+    "膀胱三角（trigone）起源於後腎管（metanephric duct）",
+    "六歲時進入大骨盆（greater pelvis）",
     "在胚胎時期與尿囊（allantois）相連"
    ],
    "a": 1,
@@ -497,9 +497,9 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "type": "single",
    "q": "有關動脈韌帶（ligamentum arteriosum）的敘述，何者正確？",
    "o": [
-    "位於主動脈⼸（aortic arch）與肺動脈幹（pulmonary trunk）間",
-    "胎兒出⽣後由臍動脈（umbilical artery）閉鎖形成",
-    "胚胎時期只攜帶缺氧⾎",
+    "位於主動脈弓（aortic arch）與肺動脈幹（pulmonary trunk）間",
+    "胎兒出生後由臍動脈（umbilical artery）閉鎖形成",
+    "胚胎時期只攜帶缺氧血",
     "連接肺動脈（pulmonary artery）與肺靜脈（pulmonary vein）"
    ],
    "a": 0,
@@ -509,12 +509,12 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "下列何者衍⽣⾃脊索（notochord）？",
+   "q": "下列何者衍生自脊索（notochord）？",
    "o": [
     "椎體（body of vertebra）",
     "髓核（nucleus pulposus）",
     "纖維環（anulus fibrosus）",
-    "椎⼸（vertebral arch）"
+    "椎弓（vertebral arch）"
    ],
    "a": 1,
    "exp": "✅ (B) 脊索在椎體形成後大部分退化消失，只有位於椎間盤中央的部分保留下來成為「髓核」；脊索殘餘細胞若持續存在並增生，可形成脊索瘤（好發於薦尾部與斜坡）。\n❌ (A) 椎體由生骨節（sclerotome）的間質細胞形成，不是脊索。\n❌ (C) 纖維環由生骨節細胞形成的纖維軟骨環繞髓核而成。\n❌ (D) 椎弓同樣源自生骨節。\n📚 出處：Langman's Medical Embryology, 14th ed., Ch. Skeletal System（Vertebral column）。"
@@ -553,10 +553,10 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "type": "single",
    "q": "下列關於脂肪組織（adipose tissue）的敘述，何者正確？",
    "o": [
-    "⽩⾊脂肪組織（white adipose tissue）主要是產⽣熱能，棕⾊脂肪組織（brown adipose tissue）主要是儲 存能量",
-    "脂肪細胞中的脂肪⼩滴（lipid droplet）是由漿膜（plasma membrane）包裹起來",
-    "⽩⾊脂肪細胞（white adipocyte）中有很多⼩顆的脂肪⼩滴（lipid droplet），⽽棕⾊脂肪細胞內的則為⼀ ⼤顆",
-    "棕⾊脂肪組織（brown adipose tissue）在新⽣兒含量多且分布廣，隨著成⻑會逐漸減少"
+    "白色脂肪組織（white adipose tissue）主要是產生熱能，棕色脂肪組織（brown adipose tissue）主要是儲 存能量",
+    "脂肪細胞中的脂肪小滴（lipid droplet）是由漿膜（plasma membrane）包裹起來",
+    "白色脂肪細胞（white adipocyte）中有很多小顆的脂肪小滴（lipid droplet），而棕色脂肪細胞內的則為一 大顆",
+    "棕色脂肪組織（brown adipose tissue）在新生兒含量多且分布廣，隨著成長會逐漸減少"
    ],
    "a": 3,
    "exp": "✅ (D) 棕色脂肪在新生兒含量多、分布於肩胛間、頸部、腋窩與腎周圍，靠 UCP-1 產生非顫抖性產熱維持體溫；隨年齡增長逐漸減少（成人僅殘存少量於鎖骨上與脊椎旁）。\n❌ (A) 功能寫反了：白色脂肪負責「儲存能量」，棕色脂肪負責「產熱」。\n❌ (B) 脂肪小滴沒有典型的雙層磷脂膜包覆，其表面是單層磷脂加上 perilipin 等蛋白。\n❌ (C) 型態寫反了：白色脂肪細胞是「單一大脂滴」把細胞核擠到邊緣；棕色脂肪細胞才是多顆小脂滴加上大量粒線體。\n📚 出處：Ross & Pawlina, Histology: A Text and Atlas, 8th ed., Ch. Adipose Tissue。"
@@ -567,9 +567,9 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "type": "single",
    "q": "下列有關神經元（neuron）對受傷（injury）後反應的敘述，何者錯誤？",
    "o": [
-    "在神經受傷處遠端的軸突（axon）會出現順⾏性退化（anterograde degeneration）",
-    "神經損傷導致神經元細胞體內尼⽒⼩體（Nissl body）的消失，稱為染⾊質溶解（chromatolysis）",
-    "在周邊神經系統，於神經受傷處會有單核球衍⽣之吞噬細胞（monocyte-derived macrophage）的聚集",
+    "在神經受傷處遠端的軸突（axon）會出現順行性退化（anterograde degeneration）",
+    "神經損傷導致神經元細胞體內尼氏小體（Nissl body）的消失，稱為染色質溶解（chromatolysis）",
+    "在周邊神經系統，於神經受傷處會有單核球衍生之吞噬細胞（monocyte-derived macrophage）的聚集",
     "在中樞神經系統，於神經受傷處主要由寡樹突膠細胞（oligodendrocyte）負責髓鞘（myelin）的分解清除"
    ],
    "a": 3,
@@ -579,11 +579,11 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列何種器官內不具有淋巴⼩結（lymphatic nodules）？",
+   "q": "下列何種器官內不具有淋巴小結（lymphatic nodules）？",
    "o": [
     "胸腺（thymus）",
     "脾臟（spleen）",
-    "⼩腸（small intestine）",
+    "小腸（small intestine）",
     "扁桃體（tonsil）"
    ],
    "a": 0,
@@ -593,12 +593,12 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "在肛⾨直腸連接處（anorectal junction）的位置，會觀察到下列何項構造？",
+   "q": "在肛門直腸連接處（anorectal junction）的位置，會觀察到下列何項構造？",
    "o": [
-    "直腸（rectum）上⽪有許多杯狀細胞（goblet cells）",
-    "直腸（rectum）上⽪為複層扁平上⽪（stratified squamous epithelium）",
-    "肛⾨（anus）有Peyer's patch",
-    "肛⾨（anus）肌外層的縱⾛肌⾁（longitudinal layer of muscularis externa）有顯著加厚作為內括約肌 （internal sphincter）"
+    "直腸（rectum）上皮有許多杯狀細胞（goblet cells）",
+    "直腸（rectum）上皮為複層扁平上皮（stratified squamous epithelium）",
+    "肛門（anus）有Peyer's patch",
+    "肛門（anus）肌外層的縱走肌肉（longitudinal layer of muscularis externa）有顯著加厚作為內括約肌 （internal sphincter）"
    ],
    "a": 0,
    "exp": "✅ (A) 直腸的黏膜是單層柱狀上皮，且「杯狀細胞特別多」（比大腸其他部位更多），以分泌大量黏液潤滑糞便。\n❌ (B) 複層扁平上皮出現在齒狀線「以下」的肛管，直腸本身仍是單層柱狀。\n❌ (C) 培氏斑位於迴腸，不在肛門。\n❌ (D) 內肛門括約肌是肌外層「環走肌」的顯著增厚，不是縱走肌。\n📚 出處：Ross & Pawlina, Histology: A Text and Atlas, 8th ed., Ch. Digestive System II（Anal canal）。"
@@ -611,7 +611,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "o": [
     "壁細胞（parietal cells）",
     "微皺襞細胞（M cells/microfold cells）",
-    "Paneth⽒細胞（Paneth cells）",
+    "Paneth氏細胞（Paneth cells）",
     "杯狀細胞（goblet cells）"
    ],
    "a": 0,
@@ -621,12 +621,12 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列有關構成表⽪（epidermis）的細胞敘述，何者錯誤？",
+   "q": "下列有關構成表皮（epidermis）的細胞敘述，何者錯誤？",
    "o": [
-    "⾓質細胞（keratinocyte）是表⽪中含量最多的細胞",
-    "⿊⾊素細胞（melanocyte）的細胞體主要分布在表⽪的基底層（stratum basale）",
-    "默克⽿⽒細胞（Merkel's cell）主要分布在表⽪的棘狀層（stratum spinosum）",
-    "蘭格罕⽒細胞（Langerhans' cell）具有樹突狀突起（dendritic process），是⼀種抗原呈現細胞（antigen- presenting cell）"
+    "角質細胞（keratinocyte）是表皮中含量最多的細胞",
+    "黑色素細胞（melanocyte）的細胞體主要分布在表皮的基底層（stratum basale）",
+    "默克耳氏細胞（Merkel's cell）主要分布在表皮的棘狀層（stratum spinosum）",
+    "蘭格罕氏細胞（Langerhans' cell）具有樹突狀突起（dendritic process），是一種抗原呈現細胞（antigen- presenting cell）"
    ],
    "a": 2,
    "exp": "✅ (C) 錯的是這一項：默克爾細胞位於表皮的「基底層」，與感覺神經末梢形成默克爾盤，負責精細觸覺與質地辨識。\n❌ (A) 角質細胞約占表皮細胞的 90% 以上，是主要成分。\n❌ (B) 黑色素細胞的細胞體位於基底層，其樹突伸入棘狀層把黑色素小體送給角質細胞。\n❌ (D) 蘭格罕氏細胞是表皮內的樹突狀抗原呈現細胞（源自骨髓），主要分布在棘狀層。\n📚 出處：Ross & Pawlina, Histology: A Text and Atlas, 8th ed., Ch. Integumentary System。"
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列①⾄④項中那些物質運輸⽅向是由⾼濃度到低濃度？ ①鈣離⼦經由幫浦（Ca2+ ATPase） 回收⾄肌漿網（sarcoplasmic reticulum） ②鈉離⼦經由鈉-葡萄糖共同轉運蛋⽩（sodium-glucose cotransporter）進入⼩腸表⽪細胞內 ③近端腎⼩管氫離⼦經由鈉-氫逆向運輸（Na+-H+ countertransport）分泌⾄管腔 ④鉀離⼦經由滲漏性鉀離⼦通道（leak K+ channels）流出細胞",
+   "q": "下列①至④項中那些物質運輸方向是由高濃度到低濃度？ ①鈣離子經由幫浦（Ca2+ ATPase） 回收至肌漿網（sarcoplasmic reticulum） ②鈉離子經由鈉-葡萄糖共同轉運蛋白（sodium-glucose cotransporter）進入小腸表皮細胞內 ③近端腎小管氫離子經由鈉-氫逆向運輸（Na+-H+ countertransport）分泌至管腔 ④鉀離子經由滲漏性鉀離子通道（leak K+ channels）流出細胞",
    "o": [
     "①③",
     "②③",
@@ -679,10 +679,10 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "type": "single",
    "q": "氣味受器（odorant receptors）主要位於下列何處？",
    "o": [
-    "嗅球（olfactory bulb）之⽑叢狀細胞（tufted cells）上",
+    "嗅球（olfactory bulb）之毛叢狀細胞（tufted cells）上",
     "嗅球（olfactory bulb）之僧帽細胞（mitral cells）上",
-    "嗅覺⽪質（olfactory cortex）的感覺神經元上",
-    "嗅覺上⽪（olfactory epithelium）內的感覺神經元上"
+    "嗅覺皮質（olfactory cortex）的感覺神經元上",
+    "嗅覺上皮（olfactory epithelium）內的感覺神經元上"
    ],
    "a": 3,
    "exp": "✅ (D) 氣味受器是七次穿膜的 G 蛋白偶聯受體，位於嗅覺上皮內「嗅覺感覺神經元」的纖毛膜上；每個神經元只表現一種受體，其軸突穿過篩板進入嗅球的同一個絲球體。\n❌ (A) 毛叢狀細胞是嗅球內的第二級神經元，接收訊息而非偵測氣味分子。\n❌ (B) 僧帽細胞同樣是嗅球的輸出神經元。\n❌ (C) 嗅覺皮質是更高階的處理中樞，不直接接觸氣味分子。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. The Chemical Senses；Kandel's Principles of Neural Science, 6th ed.。"
@@ -694,9 +694,9 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "q": "Caudate nucleus主導下列何種功能？",
    "o": [
     "情緒控制",
-    "動作執⾏",
-    "調控⾃律神經",
-    "記憶能⼒"
+    "動作執行",
+    "調控自律神經",
+    "記憶能力"
    ],
    "a": 1,
    "exp": "✅ (B) 尾狀核是基底核（紋狀體）的一部分，透過「皮質—基底核—丘腦—皮質」迴路參與動作的選擇、啟動與抑制；亨丁頓舞蹈症正是尾狀核萎縮而出現不自主動作，是它與動作控制關係的最佳佐證。\n❌ (A) 情緒的產生與調控以杏仁核與邊緣系統為主。\n❌ (C) 自律神經的整合中樞在下視丘與腦幹。\n❌ (D) 陳述性記憶由海馬與內側顳葉負責。\n📚 出處：Kandel's Principles of Neural Science, 6th ed., Ch. The Basal Ganglia；Snell's Clinical Neuroanatomy, 8th ed.。"
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀種肌細胞具有最低的ATPase活性？",
+   "q": "下列那一種肌細胞具有最低的ATPase活性？",
    "o": [
     "slow oxidative fibers",
     "smooth muscle fibers",
@@ -733,11 +733,11 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "骨骼肌收縮時tropomyosin發⽣結構變化，會導致下列何種反應？",
+   "q": "骨骼肌收縮時tropomyosin發生結構變化，會導致下列何種反應？",
    "o": [
     "Ca2+離開troponin後啟動骨骼肌收縮",
     "暴露出actin上的myosin結合位置，使骨骼肌收縮",
-    "分解ATP產⽣能量使actin與myosin結合，並產⽣滑動",
+    "分解ATP產生能量使actin與myosin結合，並產生滑動",
     "tropomyosin與myosin接合，啟動骨骼肌收縮"
    ],
    "a": 1,
@@ -747,12 +747,12 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "因⾞禍⽽急需輸⾎患者的⾎型為AB型，在場三⼈中，⼩李⾎型是A型，⼩吳是B型，⼩何是O型，下列敘述何 者正確？",
+   "q": "因車禍而急需輸血患者的血型為AB型，在場三人中，小李血型是A型，小吳是B型，小何是O型，下列敘述何 者正確？",
    "o": [
-    "只有⼩李及⼩吳可捐⾎給患者",
-    "只有⼩何可捐⾎給患者",
-    "三⼈均可捐⾎給患者",
-    "三⼈均不可捐⾎給患者"
+    "只有小李及小吳可捐血給患者",
+    "只有小何可捐血給患者",
+    "三人均可捐血給患者",
+    "三人均不可捐血給患者"
    ],
    "a": 2,
    "exp": "✅ (C) AB 型的人血漿中「既沒有 anti-A 也沒有 anti-B 抗體」，因此接受 A、B、O 任何一型的紅血球都不會被凝集，是所謂的「萬能受血者」（就紅血球輸注而言；若輸全血或血漿則另有考量）。\n❌ (A) 排除小何（O 型）並不正確——O 型紅血球沒有 A、B 抗原，是最安全的選擇。\n❌ (B) 只留小何反而把可用的 A 型與 B 型排除掉。\n❌ (D) 三人都不能捐的說法完全不符合 ABO 相容原則。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. Blood Types; Transfusion。"
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "正常情況下，下列何種⾎漿蛋⽩主要由肝臟⽣成？",
+   "q": "正常情況下，下列何種血漿蛋白主要由肝臟生成？",
    "o": [
     "protein C",
     "von Willebrand factor（vWF）",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "⼼臟舒張期時的⼼雜⾳（murmur）可由下列何者引起？",
+   "q": "心臟舒張期時的心雜音（murmur）可由下列何者引起？",
    "o": [
     "房室瓣狹窄、主動脈瓣狹窄",
     "房室瓣閉鎖不全、主動脈瓣閉鎖不全",
@@ -789,12 +789,12 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列何者最可能增加⼼肌細胞的收縮⼒（contractility）？",
+   "q": "下列何者最可能增加心肌細胞的收縮力（contractility）？",
    "o": [
-    "促進肌漿網（sarcoplasmic reticulum）上的鈣離⼦幫浦（Ca2+ ATPase）的活性",
-    "抑制肌漿網（sarcoplasmic reticulum）上ryanodine receptors的作⽤",
-    "抑制細胞膜上鈉－鉀幫浦（Na+-K+ ATPase）的作⽤",
-    "增加細胞膜上鈉－鈣交換蛋⽩（Na+-Ca2+ exchanger）的活性"
+    "促進肌漿網（sarcoplasmic reticulum）上的鈣離子幫浦（Ca2+ ATPase）的活性",
+    "抑制肌漿網（sarcoplasmic reticulum）上ryanodine receptors的作用",
+    "抑制細胞膜上鈉－鉀幫浦（Na+-K+ ATPase）的作用",
+    "增加細胞膜上鈉－鈣交換蛋白（Na+-Ca2+ exchanger）的活性"
    ],
    "a": 2,
    "exp": "✅ (C) 抑制鈉鉀幫浦（毛地黃的機轉）使細胞內鈉上升，鈉鈣交換蛋白排鈣的驅動力減弱，細胞內與肌漿網儲存的鈣因而增加，收縮力隨之上升。\n❌ (A) 促進肌漿網鈣幫浦會加速把鈣收回儲存池，反而縮短收縮並降低收縮期的細胞質鈣濃度（不過它確實加速「舒張」）。\n❌ (B) 抑制 ryanodine 受體會減少鈣的釋放，收縮力下降。\n❌ (D) 增加鈉鈣交換蛋白活性等於加速把鈣排出細胞，收縮力下降。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. Heart Muscle；Katzung Basic & Clinical Pharmacology, 15th ed.（Digitalis）。"
@@ -803,12 +803,12 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀個敘述最符合在休息狀態下，⼼房纖維顫動（atrial fibrillation）的病患之⾝體情況？",
+   "q": "下列那一個敘述最符合在休息狀態下，心房纖維顫動（atrial fibrillation）的病患之身體情況？",
    "o": [
-    "⼼電圖上P波較正常⼈明顯",
-    "⼼電圖上QRS波正常但R-R間隔不規則",
-    "⼼室充⾎（ventricular filling）效率明顯下降了30～40%或更多",
-    "因為房室結（A-V node）傳導的延遲，⼼室跳動速率明顯下降"
+    "心電圖上P波較正常人明顯",
+    "心電圖上QRS波正常但R-R間隔不規則",
+    "心室充血（ventricular filling）效率明顯下降了30～40%或更多",
+    "因為房室結（A-V node）傳導的延遲，心室跳動速率明顯下降"
    ],
    "a": 1,
    "exp": "✅ (B) 心房顫動的心電圖特徵是「P 波消失（代之以顫動波）、QRS 形態正常但 R-R 間距完全不規則」——因為心房的雜亂電衝動經房室結不規則地下傳。\n❌ (A) P 波是消失而不是更明顯。\n❌ (C) 失去心房收縮（atrial kick）約損失 20～30% 的心室充盈，且主要在運動或心室僵硬時才明顯；休息狀態下降幅沒有 30～40% 那麼大。\n❌ (D) 未經藥物控制的心房顫動，心室速率通常是「加快」且不規則，不是明顯下降。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. Cardiac Arrhythmias；Braunwald's Heart Disease, 12th ed.。"
@@ -833,7 +833,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "type": "single",
    "q": "下列何者不屬於肺氣腫（emphysema）應有的變化？",
    "o": [
-    "呼吸道阻⼒增加（increased airway resistance）",
+    "呼吸道阻力增加（increased airway resistance）",
     "擴散容積增加（increased diffusing capacity）",
     "總肺容量增加（increased total lung capacity）",
     "通氣灌流失衡（ventilation perfusion mismatch）"
@@ -845,11 +845,11 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "登⼭者進入⾼海拔地區時，動脈氧分壓降為80 mmHg時，最主要是發⽣下列何種反應所造成？",
+   "q": "登山者進入高海拔地區時，動脈氧分壓降為80 mmHg時，最主要是發生下列何種反應所造成？",
    "o": [
-    "呼吸性酸⾎症（respiratory acidosis）",
-    "紅⾎球減少製造 2,3-⼆磷⽢油酯（2,3-diphosphoglycerate），以便增加⾎紅素對氧氣親和⼒",
-    "主動脈體（aortic body）因缺氧⽽抑制神經衝動",
+    "呼吸性酸血症（respiratory acidosis）",
+    "紅血球減少製造 2,3-二磷甘油酯（2,3-diphosphoglycerate），以便增加血紅素對氧氣親和力",
+    "主動脈體（aortic body）因缺氧而抑制神經衝動",
     "每分鐘通氣量（ventilation）增加"
    ],
    "a": 3,
@@ -859,11 +859,11 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列何者氧分壓（PO₂）最⾼？",
+   "q": "下列何者氧分壓（PO₂）最高？",
    "o": [
     "肺泡（alveolus）",
-    "肺泡微⾎管（alveolar capillary）內⾎液",
-    "體動脈⾎（systemic arterial blood）",
+    "肺泡微血管（alveolar capillary）內血液",
+    "體動脈血（systemic arterial blood）",
     "呼出氣體（expired air）"
    ],
    "a": 3,
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列何者最具有刺激胃黏膜增⽣（growth of the gastric mucosa）的功能？",
+   "q": "下列何者最具有刺激胃黏膜增生（growth of the gastric mucosa）的功能？",
    "o": [
     "膽囊收縮素（cholecystokinin）",
     "胃泌素（gastrin）",
@@ -892,7 +892,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
     "nitric oxide及vasoactive intestinal polypeptide分泌過多",
     "食道的myenteric plexus缺損",
     "會厭軟骨（epiglottis）之功能缺陷",
-    "幽⾨狹窄（pylorostenosis）"
+    "幽門狹窄（pylorostenosis）"
    ],
    "a": 1,
    "exp": "✅ (B) 食道弛緩不能的病理基礎是食道體部與下食道括約肌的「肌間神經叢（Auerbach 叢）抑制性神經元退化」；失去一氧化氮與血管活性腸肽的抑制訊號後，括約肌無法鬆弛、食道體部也失去蠕動。\n❌ (A) 方向相反：一氧化氮與血管活性腸肽正是「不足」而不是過多。\n❌ (C) 會厭軟骨的功能缺陷造成的是吞嚥時嗆咳（口咽期吞嚥障礙），不是食道體部的問題。\n❌ (D) 幽門狹窄造成的是胃出口阻塞與嘔吐，與食道無關。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. Propulsion and Mixing of Food；Sabiston Textbook of Surgery, 21st ed.。"
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "在不分泌唾液的狀況下，下列那些營養成分在⼈體中仍可被消化？①醣類 ②脂肪 ③蛋⽩質",
+   "q": "在不分泌唾液的狀況下，下列那些營養成分在人體中仍可被消化？①醣類 ②脂肪 ③蛋白質",
    "o": [
     "僅①②",
     "僅②③",
@@ -915,12 +915,12 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列有關第⼆型⽔通道蛋⽩（aquaporin 2）之敘述，何者正確？",
+   "q": "下列有關第二型水通道蛋白（aquaporin 2）之敘述，何者正確？",
    "o": [
-    "其轉位⾄細胞膜之現象是受⾎管加壓素(vasopressin)所調控",
-    "主要存在於亨利⽒環下降枝（descending limb of loop of Henle）",
-    "協助⽔分⼦由⾼張（hypertonic）向低張（hypotonic）處移動",
-    "負責進⾏⽔分的主動運輸（active transport）"
+    "其轉位至細胞膜之現象是受血管加壓素(vasopressin)所調控",
+    "主要存在於亨利氏環下降枝（descending limb of loop of Henle）",
+    "協助水分子由高張（hypertonic）向低張（hypotonic）處移動",
+    "負責進行水分的主動運輸（active transport）"
    ],
    "a": 0,
    "exp": "✅ (A) 第二型水通道蛋白位於集尿管主細胞的儲存囊泡中；抗利尿激素（血管加壓素）作用於 V2 受體、經 cAMP-PKA 使囊泡插入「頂端膜」，水才得以被再吸收——這正是抗利尿激素調節尿液濃縮的分子機轉。\n❌ (B) 亨利氏環下降枝的水通道是第一型（AQP1），且不受抗利尿激素調控。\n❌ (C) 水的移動方向是由低張（低滲透壓）往高張處，也就是往滲透壓高的髓質間質。\n❌ (D) 水通道是被動的通道蛋白，水的移動靠滲透壓差而非主動運輸。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. Urine Concentration and Dilution。"
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列何者最不常作為腎⼩管之管腔內氫離⼦的酸鹼緩衝物質？",
+   "q": "下列何者最不常作為腎小管之管腔內氫離子的酸鹼緩衝物質？",
    "o": [
     "HCO3-",
     "HPO42-",
@@ -943,12 +943,12 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下列有關腎⼩管葡萄糖再吸收的描述，何者正確？",
+   "q": "下列有關腎小管葡萄糖再吸收的描述，何者正確？",
    "o": [
-    "遠端腎⼩管頂膜（apical membrane）利⽤第⼀型葡萄糖運輸蛋⽩（glucose transporter 1）再吸收葡萄糖",
-    "遠端腎⼩管基底外側膜（basolateral membrane）利⽤第⼀型鈉依賴性葡萄糖運輸蛋⽩（sodium- dependent glucose transporter 1）再吸收葡萄糖",
-    "近端腎⼩管頂膜（apical membrane）主要利⽤第⼆型鈉依賴性葡萄糖運輸蛋⽩（sodium-dependent glucose transporter 2）再吸收葡萄糖",
-    "近端腎⼩管基底外側膜（basolateral membrane）主要利⽤第⼀型葡萄糖運輸蛋⽩（glucose transporter 1）再吸收葡萄糖"
+    "遠端腎小管頂膜（apical membrane）利用第一型葡萄糖運輸蛋白（glucose transporter 1）再吸收葡萄糖",
+    "遠端腎小管基底外側膜（basolateral membrane）利用第一型鈉依賴性葡萄糖運輸蛋白（sodium- dependent glucose transporter 1）再吸收葡萄糖",
+    "近端腎小管頂膜（apical membrane）主要利用第二型鈉依賴性葡萄糖運輸蛋白（sodium-dependent glucose transporter 2）再吸收葡萄糖",
+    "近端腎小管基底外側膜（basolateral membrane）主要利用第一型葡萄糖運輸蛋白（glucose transporter 1）再吸收葡萄糖"
    ],
    "a": 2,
    "exp": "✅ (C) 濾過的葡萄糖幾乎全在「近曲小管」被再吸收：管腔（頂端）面主要靠高容量低親和力的 SGLT2（約九成），遠端再由 SGLT1 補足；SGLT2 抑制劑正是作用於此而讓糖從尿排出。\n❌ (A) 遠端腎小管不負責葡萄糖再吸收。\n❌ (B) 基底外側膜使用的是不依賴鈉的 GLUT 家族，不是 SGLT1。\n❌ (D) 近曲小管基底外側膜用的是 GLUT2（把葡萄糖送出細胞進入血液），不是 GLUT1。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. Tubular Reabsorption and Secretion。"
@@ -957,11 +957,11 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列何者最不會隨晝夜⽣物時鐘⽽改變？",
+   "q": "下列何者最不會隨晝夜生物時鐘而改變？",
    "o": [
     "體溫",
-    "⽪質醇（cortisol）分泌",
-    "褪⿊激素（melatonin）分泌",
+    "皮質醇（cortisol）分泌",
+    "褪黑激素（melatonin）分泌",
     "胰島素分泌"
    ],
    "a": 3,
@@ -976,7 +976,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
     "促使膽固醇轉變成妊烯醇酮（pregnenolone）",
     "促使膽固醇進入細胞內",
     "促使膽固醇送入粒線體內",
-    "促使膽固醇轉變成低密度脂蛋⽩（low density lipoprotein）"
+    "促使膽固醇轉變成低密度脂蛋白（low density lipoprotein）"
    ],
    "a": 2,
    "exp": "✅ (C) 類固醇合成急性調節蛋白（StAR）的功能是把膽固醇從粒線體外膜「運送到內膜」——這一步是類固醇合成的限速步驟，也是 ACTH 與 LH 急性刺激類固醇生成時的作用點。\n❌ (A) 把膽固醇轉成妊烯醇酮的是粒線體內膜上的側鏈切斷酶（CYP11A1），StAR 只負責把原料送進去。\n❌ (B) 膽固醇進入細胞靠的是低密度脂蛋白受體的胞吞作用。\n❌ (D) 低密度脂蛋白是在肝臟由極低密度脂蛋白代謝而來，與 StAR 無關。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. Adrenocortical Hormones；Boron & Boulpaep Medical Physiology, 3rd ed.。"
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀種激素主要是進入細胞內與其受器（receptor）結合⽽產⽣作⽤？",
+   "q": "下列那一種激素主要是進入細胞內與其受器（receptor）結合而產生作用？",
    "o": [
     "thyroid hormone",
     "insulin",
@@ -999,12 +999,12 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列有關以激素治療因⼿術切除腦下垂體腫瘤（pituitary adenoma）所導致前葉功能全⾯性降低之敘述，何 者正確？",
+   "q": "下列有關以激素治療因手術切除腦下垂體腫瘤（pituitary adenoma）所導致前葉功能全面性降低之敘述，何 者正確？",
    "o": [
-    "只補充雄性素（androgen）即可恢復病患精⼦製造能⼒",
+    "只補充雄性素（androgen）即可恢復病患精子製造能力",
     "不需要補充甲狀腺素（thyroid hormone）",
-    "需補充抗利尿激素（ADH）以防⽌尿崩症",
-    "當處於壓⼒（stress）狀況時，需補充額外之腎上腺⽪質素（cortisol）"
+    "需補充抗利尿激素（ADH）以防止尿崩症",
+    "當處於壓力（stress）狀況時，需補充額外之腎上腺皮質素（cortisol）"
    ],
    "a": 3,
    "exp": "✅ (D) 全垂體前葉功能低下的病人終生需補充糖皮質素，且在感染、手術、外傷等壓力狀況下必須「加倍或更多劑量」（壓力劑量），否則會發生腎上腺危象而致命。\n❌ (A) 精子生成需要 FSH 作用於塞氏細胞加上睪丸內的高濃度睪固酮；只補充外源性雄性素反而回饋抑制性腺軸，精蟲數不升反降，欲生育者需給 hCG 加 FSH。\n❌ (B) 促甲狀腺激素缺乏造成次發性甲狀腺低能，必須補充甲狀腺素（但要先補足類固醇再補甲狀腺素，以免誘發危象）。\n❌ (C) 抗利尿激素由「後葉」釋放；單純前葉功能低下不會造成尿崩症（且缺乏皮質醇時反而可能掩蓋尿崩）。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Hypopituitarism；Guyton and Hall Textbook of Medical Physiology, 14th ed.。"
@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "⾎睪屏障（blood testis barrier）具有保護下列何種細胞之功能？",
+   "q": "血睪屏障（blood testis barrier）具有保護下列何種細胞之功能？",
    "o": [
     "Leydig cells",
     "myoid cells",
@@ -1027,7 +1027,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "下列何者對於乳汁⽣成（milk synthesis）扮演最重要的⾓⾊？",
+   "q": "下列何者對於乳汁生成（milk synthesis）扮演最重要的角色？",
    "o": [
     "oxytocin",
     "prolactin",
@@ -1055,11 +1055,11 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀種⽣化實驗技術無法直接應⽤於蛋⽩質⾝分鑑定？",
+   "q": "下列那一種生化實驗技術無法直接應用於蛋白質身分鑑定？",
    "o": [
-    "⻄⽅墨點法（Western blot analysis）",
+    "西方墨點法（Western blot analysis）",
     "質譜法（mass spectrometry）",
-    "分⼦篩管柱層析法（size-exclusion chromatography）",
+    "分子篩管柱層析法（size-exclusion chromatography）",
     "胺基端序列分析（N-terminal sequencing）"
    ],
    "a": 2,
@@ -1069,10 +1069,10 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "下列A到D蛋⽩質的混合物，在適當的條件下，以凝膠過濾⾊層分析法（gel filtration chromatography）分離 時，第⼆順位沖提出來的蛋⽩質為何？",
+   "q": "下列A到D蛋白質的混合物，在適當的條件下，以凝膠過濾色層分析法（gel filtration chromatography）分離 時，第二順位沖提出來的蛋白質為何？",
    "o": [
-    "細胞⾊素c（cytochrome c）Mr=13,000",
-    "免疫球蛋⽩G（immunoglobulin G）Mr=145,000",
+    "細胞色素c（cytochrome c）Mr=13,000",
+    "免疫球蛋白G（immunoglobulin G）Mr=145,000",
     "核醣核酸酶A（ribonuclease A）Mr=13,700",
     "核醣核酸聚合酶（RNA polymerase）Mr=450,000"
    ],
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀種維⽣素的化學結構含有鈷離⼦（cobalt ion）？",
+   "q": "下列那一種維生素的化學結構含有鈷離子（cobalt ion）？",
    "o": [
     "vitamin K",
     "vitamin E",
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "維⽣素A（vitamin A）會與細胞中下列那⼀類蛋⽩質直接結合，以調控基因表達？",
+   "q": "維生素A（vitamin A）會與細胞中下列那一類蛋白質直接結合，以調控基因表達？",
    "o": [
     "calcitriol receptor",
     "receptor tyrosine kinases",
@@ -1111,10 +1111,10 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "霍亂弧菌（Vibrio cholerae）會產出霍亂毒素（cholera toxin），催化Gsα（即stimulatory G蛋⽩α次單元） 之 ADP-ribosylation，⽽使Gsα的GTPase活性受抑制，下列有關此毒素作⽤在病⼈腸內上⽪細胞之敘述何者錯 誤？",
+   "q": "霍亂弧菌（Vibrio cholerae）會產出霍亂毒素（cholera toxin），催化Gsα（即stimulatory G蛋白α次單元） 之 ADP-ribosylation，而使Gsα的GTPase活性受抑制，下列有關此毒素作用在病人腸內上皮細胞之敘述何者錯 誤？",
    "o": [
     "細胞中Gsα無法活化下游效應物（effectors）",
-    "細胞中Gsα與Gs蛋⽩βγ次單元的重新結合（re-association）受到抑制",
+    "細胞中Gsα與Gs蛋白βγ次單元的重新結合（re-association）受到抑制",
     "細胞中adenylyl cyclase持續活化",
     "細胞中cAMP增加"
    ],
@@ -1125,7 +1125,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "下列有關酵素異常的敘述，何者最可能導致痛風（gout）的發⽣？",
+   "q": "下列有關酵素異常的敘述，何者最可能導致痛風（gout）的發生？",
    "o": [
     "缺乏citrate synthase",
     "5-phosphoribosyl-1-pyrophosphate synthetase活性降低",
@@ -1139,7 +1139,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 81,
    "pt": 1,
    "type": "single",
-   "q": "在⼤腸桿菌中，下列何者為Dam甲基化酶（Dam methylase）所扮演的功能？",
+   "q": "在大腸桿菌中，下列何者為Dam甲基化酶（Dam methylase）所扮演的功能？",
    "o": [
     "甲基化尿嘧啶（uracil），使之轉化為胸腺嘧啶（thymine）",
     "對DNA模板股（template strand）的修飾，以便DNA修復系統的辨認",
@@ -1153,7 +1153,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 82,
    "pt": 1,
    "type": "single",
-   "q": "⼤腸桿菌的DNA polymerase I本⾝不具有下列何種活性？",
+   "q": "大腸桿菌的DNA polymerase I本身不具有下列何種活性？",
    "o": [
     "含3'→5'外切酵素（exonuclease）活性",
     "含DNA gyrase活性",
@@ -1167,12 +1167,12 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 83,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是真核細胞組蛋⽩去⼄醯酶（histone deacetylase）之主要功能？",
+   "q": "下列何者是真核細胞組蛋白去乙醯酶（histone deacetylase）之主要功能？",
    "o": [
     "調節基因之轉錄",
-    "增加組蛋⽩之濃度",
-    "減少mRNA轉譯之作⽤",
-    "增加真核起始因⼦2（eIF2）蛋⽩質之穩定性"
+    "增加組蛋白之濃度",
+    "減少mRNA轉譯之作用",
+    "增加真核起始因子2（eIF2）蛋白質之穩定性"
    ],
    "a": 0,
    "exp": "✅ (A) 組蛋白去乙醯酶移除組蛋白尾端離胺酸上的乙醯基，恢復其正電荷而與帶負電的 DNA 緊密結合，染色質變得緻密（異染色質化），因而「抑制」基因轉錄——它是表觀遺傳調控的核心酵素之一，也是抗癌藥 HDAC 抑制劑的標的。\n❌ (B) 它不改變組蛋白的合成量。\n❌ (C) 它作用在細胞核的轉錄層次，不直接調控轉譯。\n❌ (D) eIF2 的穩定性與磷酸化調控屬轉譯起始的範疇，與 HDAC 無關。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. Regulation of Gene Expression（Chromatin remodeling）。"
@@ -1181,10 +1181,10 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 84,
    "pt": 1,
    "type": "single",
-   "q": "關於真核⽣物DNA複製的敘述，下列何者錯誤？",
+   "q": "關於真核生物DNA複製的敘述，下列何者錯誤？",
    "o": [
-    "主要由DNA polymerase I進⾏DNA複製",
-    "複製起始需要RNA引⼦（primer）",
+    "主要由DNA polymerase I進行DNA複製",
+    "複製起始需要RNA引子（primer）",
     "Helicase可解開雙股螺旋DNA",
     "Replication protein A（ RPA）可與單股DNA結合"
    ],
@@ -1195,12 +1195,12 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 85,
    "pt": 1,
    "type": "single",
-   "q": "在⼤腸桿菌中，下列何者為利⽤弱化作⽤（attenuation）以調控⾊胺酸操縱⼦（Trp operon）表現的調控機 制？",
+   "q": "在大腸桿菌中，下列何者為利用弱化作用（attenuation）以調控色胺酸操縱子（Trp operon）表現的調控機 制？",
    "o": [
-    "弱化機制是調控⾊胺酸⽣合成酵素表現的唯⼀機制",
-    "前導肽（leader peptide）直接對RNA聚合酶作⽤，以弱化⾊胺酸⽣合成酵素基因的轉錄表現",
-    "前導肽上的⾊胺酸編碼⼦（Trp codons）是主要的遺傳設計，可⽤以偵測細胞中⾊胺酸的含量",
-    "當⾊胺酸在細胞中的量很低時，會引發⾊胺酸操縱⼦的弱化作⽤"
+    "弱化機制是調控色胺酸生合成酵素表現的唯一機制",
+    "前導肽（leader peptide）直接對RNA聚合酶作用，以弱化色胺酸生合成酵素基因的轉錄表現",
+    "前導肽上的色胺酸編碼子（Trp codons）是主要的遺傳設計，可用以偵測細胞中色胺酸的含量",
+    "當色胺酸在細胞中的量很低時，會引發色胺酸操縱子的弱化作用"
    ],
    "a": 2,
    "exp": "✅ (C) 弱化作用的機關就在前導肽序列中「連續的色胺酸密碼子」：色胺酸充足時核糖體順利讀過這段，使 mRNA 折出終止子髮夾而提早終止轉錄；色胺酸不足時核糖體卡住，改折出抗終止子構型讓轉錄繼續——等於用核糖體當作色胺酸濃度的感應器。\n❌ (A) 除了弱化作用，還有阻遏蛋白（TrpR 加色胺酸）調控啟動子，兩層機制並存。\n❌ (B) 前導肽本身不作用在 RNA 聚合酶上；決定成敗的是核糖體移動速度所造成的 mRNA 二級結構。\n❌ (D) 方向相反：色胺酸「充足」時才發生弱化（提早終止），不足時反而讓轉錄通過。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. Regulation of Gene Expression（Attenuation）。"
@@ -1209,9 +1209,9 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 86,
    "pt": 1,
    "type": "single",
-   "q": "細菌的DNA錯配修復（mismatch repair）主要是利⽤下列何種DNA的修飾反應，以判斷那⼀股為模板股 （template strand）？",
+   "q": "細菌的DNA錯配修復（mismatch repair）主要是利用下列何種DNA的修飾反應，以判斷那一股為模板股 （template strand）？",
    "o": [
-    "⼄醯化（acetylation）",
+    "乙醯化（acetylation）",
     "磷酸化（phosphorylation）",
     "甲基化（methylation）",
     "醣化（glycation）"
@@ -1227,8 +1227,8 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "o": [
     "此酵素被磷酸化後可被活化",
     "此酵素只存在於肝臟",
-    "利⽤glucose-6-phosphate做為葡萄糖單元的供給者",
-    "將葡萄糖殘基以（α1→4）鍵結⾄肝醣鏈（glycogen chain）之非還原端"
+    "利用glucose-6-phosphate做為葡萄糖單元的供給者",
+    "將葡萄糖殘基以（α1→4）鍵結至肝醣鏈（glycogen chain）之非還原端"
    ],
    "a": 3,
    "exp": "✅ (D) 肝醣合成酶把 UDP-葡萄糖上的葡萄糖殘基，以 α(1→4) 鍵接到肝醣鏈的「非還原端」延長鏈長；分支則由分支酶另外以 α(1→6) 鍵建立。\n❌ (A) 方向相反：磷酸化使肝醣合成酶「失活」（b 型），去磷酸化才活化（a 型）——與肝醣磷解酶恰好相反。\n❌ (B) 肌肉也含大量肝醣合成酶（肌肉肝醣供自身使用，肝臟肝醣供全身血糖）。\n❌ (C) 葡萄糖單元的供給者是「UDP-葡萄糖」，不是葡萄糖 6-磷酸。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. Carbohydrate Biosynthesis in Plants and Bacteria／Glycogen Metabolism。"
@@ -1237,7 +1237,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 88,
    "pt": 1,
    "type": "single",
-   "q": "缺乏維⽣素B1（thiamine）⽽引起的代謝性乳酸中毒（lactic acidosis）與下列那個酵素的功能異常有關？",
+   "q": "缺乏維生素B1（thiamine）而引起的代謝性乳酸中毒（lactic acidosis）與下列那個酵素的功能異常有關？",
    "o": [
     "異檸檬酸脫氫酶（isocitrate dehydrogenase）",
     "乳酸脫氫酶（lactate dehydrogenase）",
@@ -1251,10 +1251,10 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 89,
    "pt": 1,
    "type": "single",
-   "q": "⼀位第⼀型糖尿病（type 1 diabetes mellitus）患者注射胰島素（insulin）後，未進食以⾄低⾎糖昏迷，下列 何者是造成低⾎糖的最主要因素？",
+   "q": "一位第一型糖尿病（type 1 diabetes mellitus）患者注射胰島素（insulin）後，未進食以至低血糖昏迷，下列 何者是造成低血糖的最主要因素？",
    "o": [
-    "胰島素增加肝臟組織的第⼀型葡萄糖運輸蛋⽩（GLUT1）的作⽤",
-    "胰島素增加肝外組織的第四型葡萄糖運輸蛋⽩（GLUT4）的作⽤",
+    "胰島素增加肝臟組織的第一型葡萄糖運輸蛋白（GLUT1）的作用",
+    "胰島素增加肝外組織的第四型葡萄糖運輸蛋白（GLUT4）的作用",
     "胰島素增加肝臟hexokinase的活性",
     "胰島素增加肝外組織hexokinase的活性"
    ],
@@ -1282,9 +1282,9 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "q": "下列有關glutathione（GSH）的敘述，何者錯誤 ？",
    "o": [
     "由Glu、Cys及Gly三種胺基酸組成",
-    "某些種類的leukotriene的⽣合成需要glutathione的參與",
-    "GSH被氧化時，經由雙硫鍵的形成產⽣glutathione disulfide（GSSG）",
-    "glutathione reductase利⽤ATP可直接將GSSG還原成2個GSH"
+    "某些種類的leukotriene的生合成需要glutathione的參與",
+    "GSH被氧化時，經由雙硫鍵的形成產生glutathione disulfide（GSSG）",
+    "glutathione reductase利用ATP可直接將GSSG還原成2個GSH"
    ],
    "a": 3,
    "exp": "✅ (D) 錯的是這一項：麩胱甘肽還原酶使用的是「NADPH」（來自五碳糖磷酸路徑）而非 ATP，把 GSSG 還原回兩分子 GSH——這也是 G6PD 缺乏症病人抗氧化能力不足、遇氧化壓力就溶血的原因。\n❌ (A) 它是由麩胺酸、半胱胺酸與甘胺酸構成的三肽（且麩胺酸以 γ-羧基形成不尋常的胜肽鍵）。\n❌ (B) 白三烯 C4 的生合成需要麩胱甘肽與白三烯 A4 結合，敘述正確。\n❌ (C) 兩個 GSH 的硫氫基氧化形成雙硫鍵即成 GSSG，敘述正確。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. Biosynthesis of Amino Acids／Glycolysis（Pentose phosphate pathway）。"
@@ -1293,7 +1293,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 92,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀種胺基酸為腎上腺素（epinephrine）⽣合成的前驅物？",
+   "q": "下列那一種胺基酸為腎上腺素（epinephrine）生合成的前驅物？",
    "o": [
     "glycine",
     "tryptophan",
@@ -1307,7 +1307,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 93,
    "pt": 1,
    "type": "single",
-   "q": "下列何種物質可經由轉氨基作⽤（transamination）直接合成glutamic acid？",
+   "q": "下列何種物質可經由轉氨基作用（transamination）直接合成glutamic acid？",
    "o": [
     "α-ketoglutarate",
     "pyruvate",
@@ -1321,7 +1321,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 94,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀種胺基酸是⾎清素（serotonin）⽣合成的前驅物？",
+   "q": "下列那一種胺基酸是血清素（serotonin）生合成的前驅物？",
    "o": [
     "arginine",
     "glutamic acid",
@@ -1338,7 +1338,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "q": "下列關於ATP synthase的敘述，何者錯誤？",
    "o": [
     "位於粒線體內膜",
-    "使⽤粒線體內膜兩側的氫離⼦濃度差合成ATP",
+    "使用粒線體內膜兩側的氫離子濃度差合成ATP",
     "ATP會在粒線體內膜及外膜之間的間隙中形成",
     "合成ATP的過程中涉及ATP synthase之四級結構變化"
    ],
@@ -1349,12 +1349,12 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 96,
    "pt": 1,
    "type": "single",
-   "q": "下列關於電⼦傳遞鏈的敘述，何者錯誤？",
+   "q": "下列關於電子傳遞鏈的敘述，何者錯誤？",
    "o": [
-    "氧分⼦（O2）為電⼦最終的接受者",
-    "NADH的氧化發⽣於complex I",
-    "Coenzyme Q（CoQ）可協助將電⼦由complex I傳遞⾄complex II",
-    "Cytochrome c（Cyt c）可協助將電⼦由complex III傳遞⾄complex IV"
+    "氧分子（O2）為電子最終的接受者",
+    "NADH的氧化發生於complex I",
+    "Coenzyme Q（CoQ）可協助將電子由complex I傳遞至complex II",
+    "Cytochrome c（Cyt c）可協助將電子由complex III傳遞至complex IV"
    ],
    "a": 2,
    "exp": "✅ (C) 錯的是這一項：輔酶 Q 接收來自複合體 I「與」複合體 II 的電子，再把它們交給「複合體 III」；複合體 I 與 II 之間並沒有電子傳遞的先後關係——兩者是並聯的入口。\n❌ (A) 氧分子在複合體 IV 接受電子並與質子結合成水，是最終電子受體。\n❌ (B) 複合體 I（NADH 去氫酶）把 NADH 氧化成 NAD⁺ 並取走電子。\n❌ (D) 細胞色素 c 是位於膜間隙側的可移動載體，把電子由複合體 III 送到複合體 IV。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. Oxidative Phosphorylation（Electron transfer reactions）。"
@@ -1363,10 +1363,10 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 97,
    "pt": 1,
    "type": "single",
-   "q": "下列何種情況會刺激DNA合成所需酵素的⽣成，進⽽使細胞週期從G1期進入S期？",
+   "q": "下列何種情況會刺激DNA合成所需酵素的生成，進而使細胞週期從G1期進入S期？",
    "o": [
-    "p53蛋⽩質被活化",
-    "p21蛋⽩質⼤量產⽣",
+    "p53蛋白質被活化",
+    "p21蛋白質大量產生",
     "CDK2磷酸化retinoblastoma protein（pRb）",
     "形成pRb-E2F複合體"
    ],
@@ -1377,12 +1377,12 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 98,
    "pt": 1,
    "type": "single",
-   "q": "下列何種蛋⽩質與G蛋⽩（G protein）的訊息傳遞路徑無關？",
+   "q": "下列何種蛋白質與G蛋白（G protein）的訊息傳遞路徑無關？",
    "o": [
     "類固醇受體（steroid receptors）",
     "腺苷酸環化酶（adenylyl cyclase）",
     "磷脂酶C（phospholipase C）",
-    "Ras蛋⽩"
+    "Ras蛋白"
    ],
    "a": 0,
    "exp": "✅ (A) 類固醇受體是「細胞內（細胞質或細胞核）」的轉錄因子，配體結合後直接進核調控基因；整條路徑不涉及 G 蛋白、第二訊使或膜受體。\n❌ (B) 腺苷酸環化酶是 Gs／Gi 蛋白最典型的下游效應物。\n❌ (C) 磷脂酶 Cβ 由 Gq 蛋白活化，產生 IP3 與二醯甘油。\n❌ (D) Ras 是小分子 G 蛋白（單體 GTP 酶），同屬 GTP 結合蛋白家族的訊息傳遞分子。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. Biosignaling（Nuclear hormone receptors vs. G protein-coupled receptors）。"
@@ -1393,10 +1393,10 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "type": "single",
    "q": "攜鈣素（Calmodulin）不具有下列那種特性？",
    "o": [
-    "與鈣離⼦結合會改變其構型",
-    "含有⼀個兩性（amphipathic）的β層（β-sheet）能與標靶蛋⽩質（target protein）相互作⽤",
-    "調節許多蛋⽩激酶（protein kinase）的活性",
-    "以螺旋-環-螺旋結構（helix-loop-helix motif）與鈣離⼦結合"
+    "與鈣離子結合會改變其構型",
+    "含有一個兩性（amphipathic）的β層（β-sheet）能與標靶蛋白質（target protein）相互作用",
+    "調節許多蛋白激酶（protein kinase）的活性",
+    "以螺旋-環-螺旋結構（helix-loop-helix motif）與鈣離子結合"
    ],
    "a": 1,
    "exp": "✅ (B) 錯的是這一項：攜鈣素與標靶蛋白互動所用的是「兩性 α 螺旋」——鈣結合後暴露疏水面，把標靶蛋白上的兩性螺旋像雙手一樣包夾住；它並沒有以兩性 β 層來執行這個功能。\n❌ (A) 結合四個鈣離子後構型大幅改變並暴露疏水口袋，是它作為鈣感應器的基礎。\n❌ (C) 它調控肌凝蛋白輕鏈激酶、鈣攜鈣素依賴性蛋白激酶與磷酸二酯酶等多種酵素。\n❌ (D) 它含四個 EF-hand（螺旋—環—螺旋）模體，各結合一個鈣離子。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. Biosignaling（Calcium as a second messenger; calmodulin）。"
@@ -1405,7 +1405,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 100,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是實驗室中⽤來將質體（plasmid）直接轉形（transformation）進入細菌的最常⽤的⽅法？",
+   "q": "下列何者是實驗室中用來將質體（plasmid）直接轉形（transformation）進入細菌的最常用的方法？",
    "o": [
     "低電壓電泳法（low-voltage electrophoresis）將質體牽引入細菌中",
     "帶有質體的噬菌體轉染法（transfection）",

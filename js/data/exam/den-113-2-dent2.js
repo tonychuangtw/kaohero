@@ -698,7 +698,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent2'] = {
    "o": [
     "當溫度於1500℃時，氧化鋯的穩定相為四方晶系（tetragonal phase, T phase）",
     "當溫度於800℃時，氧化鋯的穩定相為單斜晶系（monoclinic phase, M phase）",
-    "當溫度於2000℃時，氧化鋯的穩定相為立方晶系（cubic phase, C phase）",
+    "當溫度於2000℃時，氧化鋯的穩定相為立方晶系（cubic phase, C phase）",
     "當從T phase 轉到M phase，會產生體積膨脹約3～5%"
    ],
    "a": 2,

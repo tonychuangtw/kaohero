@@ -837,7 +837,7 @@ window.APP_EXAM_PAPERS['pt-109-2-pt4'] = {
     "口臉部動作障礙（orofacial dyskinesia）",
     "不正常的姿勢性張力（abnormal postural tone)",
     "肢體僵硬（rigidity）",
-    "輪替運動障礙（dysdiadochokinesia）"
+    "輪替運動障礙（dysdiadochokinesia）"
    ],
    "a": 3,
    "exp": "✅ (D) 輪替運動障礙（dysdiadochokinesia）是小腦損傷患者快速交替動作障礙的表現，不是遲發性運動障礙（tardive dyskinesia）的典型症狀。\n❌ (A) 口臉部不自主動作（orofacial dyskinesia）是遲發性運動障礙最常見表現之一。\n❌ (B) 不正常姿勢性張力為其常見症狀之一。\n❌ (C) 肢體僵硬（rigidity）為抗精神病藥物引起之錐體外症狀的一環，常見於遲發性運動障礙。\n📚 出處：神經物理治療學－錐體外症候群與遲發性運動障礙（tardive dyskinesia）之臨床表現。"

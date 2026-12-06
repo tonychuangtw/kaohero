@@ -231,7 +231,7 @@ window.APP_EXAM_PAPERS['nut-103-2-nut3'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "關於粥狀瀉（celiac disease）患者之營養照護，下列敘述那些正確？①少量多餐 ②蘇打餅乾做為點心③補充水分 ④增加脂肪攝取，補充熱量①② ①③ ②④ ③④",
+   "q": "關於粥狀瀉（celiac disease）患者之營養照護，下列敘述那些正確？①少量多餐 ②蘇打餅乾做為點心③補充水分 ④增加脂肪攝取，補充熱量①② ①③ ②④ ③④",
    "o": [
     "",
     "",
@@ -261,7 +261,7 @@ window.APP_EXAM_PAPERS['nut-103-2-nut3'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "有關血糖調控的敘述，下列何者錯誤？胰島素（insulin）抑制脂肪分解，並使血糖下降腎上腺皮質類固醇（adrenal corticosteroids）促進消化道對葡萄糖的吸收，使血糖上升昇糖激素（glucagon）促進肝臟內肝醣分解，使血糖上升ACTH（adrenocorticotropic hormone）減少組織對葡萄糖的利用，使血糖上升",
+   "q": "有關血糖調控的敘述，下列何者錯誤？胰島素（insulin）抑制脂肪分解，並使血糖下降腎上腺皮質類固醇（adrenal corticosteroids）促進消化道對葡萄糖的吸收，使血糖上升昇糖激素（glucagon）促進肝臟內肝醣分解，使血糖上升ACTH（adrenocorticotropic hormone）減少組織對葡萄糖的利用，使血糖上升",
    "o": [
     "",
     "",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['nut-103-2-nut3'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是脂肪代謝之衍生物？白三烯素（leukotrienes） 一氧化氮（nitric oxide）前列腺素（prostaglandins） 前凝素（thromboxanes）",
+   "q": "下列何者不是脂肪代謝之衍生物？白三烯素（leukotrienes） 一氧化氮（nitric oxide）前列腺素（prostaglandins） 前凝素（thromboxanes）",
    "o": [
     "",
     "",

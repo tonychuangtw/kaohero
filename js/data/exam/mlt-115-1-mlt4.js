@@ -819,7 +819,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt4'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "下列何種病毒感染最有可能造成關節炎的症狀？",
+   "q": "下列何種病毒感染最有可能造成關節炎的症狀？",
    "o": [
     "cytomegalovirus",
     "parvovirus B19",
@@ -861,7 +861,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt4'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列何種病毒最可能由尿液中培養分離？",
+   "q": "下列何種病毒最可能由尿液中培養分離？",
    "o": [
     "human herpesvirus 7",
     "cytomegalovirus",

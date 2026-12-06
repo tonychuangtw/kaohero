@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "⼀個正常的⼈，做⼼電圖時將左右⼿的誘導電極錯置⽤反，不會出現下列何種現象？",
+   "q": "一個正常的人，做心電圖時將左右手的誘導電極錯置用反，不會出現下列何種現象？",
    "o": [
     "第I導QRS波會變為負向波",
     "V1、V2導不會受到影響",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "EKG紀錄紙分成⼤⼩⽅格，最⼤格⻑寬為：",
+   "q": "EKG紀錄紙分成大小方格，最大格長寬為：",
    "o": [
     "1×1 mm",
     "1×2 mm",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "⼼電圖標準⼗⼆導中的第II導在六軸系統中的⾓度為：",
+   "q": "心電圖標準十二導中的第II導在六軸系統中的角度為：",
    "o": [
     "0度",
     "30度",
@@ -61,11 +61,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "⾼⾎鉀症（hyperkalemia）之⼼電圖特徵為何？",
+   "q": "高血鉀症（hyperkalemia）之心電圖特徵為何？",
    "o": [
     "U波下降",
-    "⾼聳尖形T波",
-    "QTc間隔延⻑",
+    "高聳尖形T波",
+    "QTc間隔延長",
     "ST段下降"
    ],
    "a": 1,
@@ -75,11 +75,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "⼀般⼼電圖導線，以⽇本製規格，左⼿放的導極是以下列何種顏⾊為記號？",
+   "q": "一般心電圖導線，以日本製規格，左手放的導極是以下列何種顏色為記號？",
    "o": [
     "黃",
-    "⿊",
-    "⽩",
+    "黑",
+    "白",
     "紅"
    ],
    "a": 0,
@@ -89,9 +89,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是須作緊急處理之異常⼼電圖？",
+   "q": "下列何者是須作緊急處理之異常心電圖？",
    "o": [
-    "完全⼼臟阻滯",
+    "完全心臟阻滯",
     "右側枝傳導阻滯",
     "左側枝傳導阻滯",
     "聯結節律"
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "正常⼈每分鐘⼼跳 72 次，則其⼼電圖⼆個連續 QRS 波間隔時間約為幾秒？",
+   "q": "正常人每分鐘心跳 72 次，則其心電圖二個連續 QRS 波間隔時間約為幾秒？",
    "o": [
     "0.12",
     "0.35",
@@ -117,9 +117,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是國際腦波學會所推薦記錄腦波電極放置⽅法的名稱？",
+   "q": "下列何者不是國際腦波學會所推薦記錄腦波電極放置方法的名稱？",
    "o": [
-    "Jasper ⽒法",
+    "Jasper 氏法",
     "Motreal 法",
     "10－20 電極配置法",
     "Benedict 法"
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "正常成⼈之腦波，於何處測得的β波最強？",
+   "q": "正常成人之腦波，於何處測得的β波最強？",
    "o": [
     "枕葉",
     "額葉",
@@ -162,8 +162,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "q": "快速動眼期（rapid eye movement, REM）睡眠中，下列何者下降？",
    "o": [
     "眼球運動",
-    "⼼跳速率",
-    "頸部肌⾁運動",
+    "心跳速率",
+    "頸部肌肉運動",
     "呼吸速率"
    ],
    "a": 2,
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "當⾎液pH = 7.4 時，且磷酸鹽系統之pK=6.8，則HPO42-/H2PO4-為：",
+   "q": "當血液pH = 7.4 時，且磷酸鹽系統之pK=6.8，則HPO42-/H2PO4-為：",
    "o": [
     "80／20",
     "80／40",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為⾎漿中最重要的non-carbonate緩衝系統？",
+   "q": "下列何者為血漿中最重要的non-carbonate緩衝系統？",
    "o": [
     "globulin",
     "albumin",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "⾎液氣體分析試驗有封⼝的heparinized 動脈⾎放置於室溫⼀⼩時以上，則 mmHg、 mmHg及pH可能發⽣的變化依序是：",
+   "q": "血液氣體分析試驗有封口的heparinized 動脈血放置於室溫一小時以上，則 mmHg、 mmHg及pH可能發生的變化依序是：",
    "o": [
     "增加、增加、增加",
     "減少、減少、減少",
@@ -216,12 +216,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列關於超⾳波的敘述，何者錯誤？",
+   "q": "下列關於超音波的敘述，何者錯誤？",
    "o": [
-    "腹部超⾳波常⽤頻率為 12～14 MHz",
-    "超⾳波在液態中傳遞良好，於氣態中傳遞較差",
-    "⾳波頻率越⾼，⾳波穿透⼒越差",
-    "⾳波頻率越⾼，影像解析度越佳"
+    "腹部超音波常用頻率為 12～14 MHz",
+    "超音波在液態中傳遞良好，於氣態中傳遞較差",
+    "音波頻率越高，音波穿透力越差",
+    "音波頻率越高，影像解析度越佳"
    ],
    "a": 0,
    "exp": "✅ (A) 腹部超音波常用頻率為 2～5 MHz（成人），以兼顧穿透力；12～14 MHz 屬高頻，僅適用於甲狀腺、乳房、血管等表淺組織，故敘述錯誤。\n❌ (B) 超音波在液體中傳導良好、在氣體中衰減極大，敘述正確。\n❌ (C) 頻率越高波長越短，穿透力越差，敘述正確。\n❌ (D) 頻率越高波長越短，空間解析度越佳，敘述正確。\n📚 出處：臨床生理學與病理學－超音波學，頻率與穿透力、解析度之關係及腹部檢查頻率選擇"
@@ -230,11 +230,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列⼼電圖波形何者在急性⼼肌梗塞時最早出現？",
+   "q": "下列心電圖波形何者在急性心肌梗塞時最早出現？",
    "o": [
     "出現Q波",
     "T波倒置",
-    "T波變⾼",
+    "T波變高",
     "ST段下降"
    ],
    "a": 2,
@@ -244,12 +244,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "依⼼電圖基本法則，當肌⾁束⼀樣⼤時，去極化電流朝向導極擴散，則⼼電圖產⽣：",
+   "q": "依心電圖基本法則，當肌肉束一樣大時，去極化電流朝向導極擴散，則心電圖產生：",
    "o": [
     "向上波",
     "向下波",
     "雙向波",
-    "⼀條直線"
+    "一條直線"
    ],
    "a": 0,
    "exp": "✅ (A) 依心電圖基本法則，去極化電流朝向導極（電極）方向擴散時，記錄到向上（正向）波；背離導極時則記錄到向下波。\n❌ (B) 向下波是去極化電流背離導極方向時所產生。\n❌ (C) 雙向波出現於電流方向與導極垂直，或先靠近後遠離的情況。\n❌ (D) 一條直線代表該導極無電位差或等電位狀態，非去極化朝向導極的結果。\n📚 出處：臨床生理學與病理學－心電圖學，Einthoven 法則與去極化電流方向判定"
@@ -258,12 +258,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "這張⼼電圖最可能是何種疾病？",
+   "q": "這張心電圖最可能是何種疾病？",
    "o": [
-    "急性前壁⼼肌梗塞",
-    "急性⼼包膜炎",
-    "急性⼼內膜炎",
-    "急性下壁⼼肌梗塞"
+    "急性前壁心肌梗塞",
+    "急性心包膜炎",
+    "急性心內膜炎",
+    "急性下壁心肌梗塞"
    ],
    "a": 1,
    "fig": "img/q/108030_308_11_18.webp"
@@ -272,12 +272,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "關於⼼臟⽔平⾯電⼒位置的敘述，下列何者正確？",
+   "q": "關於心臟水平面電力位置的敘述，下列何者正確？",
    "o": [
-    "體型⾼瘦者多呈⽔平，肥胖者多呈垂直",
-    "吸氣時⼼臟偏向⽔平⽽呈現逆時針旋轉（counter clockwise rotation）",
+    "體型高瘦者多呈水平，肥胖者多呈垂直",
+    "吸氣時心臟偏向水平而呈現逆時針旋轉（counter clockwise rotation）",
     "過渡帶（transitional zone）出現在V1、V2稱為逆時針旋轉",
-    "嬰兒通常可⾒順時針旋轉（clockwise rotation）"
+    "嬰兒通常可見順時針旋轉（clockwise rotation）"
    ],
    "a": 2,
    "exp": "✅ (C) 水平面旋轉的判定以胸前導過渡帶（transitional zone，R/S 相等處）位置為準：過渡帶提早出現在 V1、V2 表示心臟逆時針旋轉（counterclockwise rotation），延後至 V5、V6 則為順時針旋轉。\n❌ (A) 體型高瘦者心臟多呈垂直（垂懸型），肥胖者多呈水平，選項敘述相反。\n❌ (B) 吸氣時橫膈下降、心臟變垂直且順時針旋轉，非水平與逆時針。\n❌ (D) 嬰兒右心室相對較大，通常呈順時針旋轉並可見右心室優勢，但此與過渡帶判定標準無關，且非該題所問的正確敘述核心。\n📚 出處：臨床生理學與病理學－心電圖學，心臟水平面旋轉（順／逆時針）與過渡帶判定"
@@ -286,11 +286,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "某⼈⼼電圖結果如下，其最合適的判讀為：",
+   "q": "某人心電圖結果如下，其最合適的判讀為：",
    "o": [
     "竇性頻脈（sinus tachycardia）",
-    "上⼼室頻脈（supraventricular tachycardia）",
-    "⼼室頻脈（ventricular tachycardia）",
+    "上心室頻脈（supraventricular tachycardia）",
+    "心室頻脈（ventricular tachycardia）",
     "竇性不整脈（sinus arrhythmia）"
    ],
    "a": 1,
@@ -300,7 +300,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "閉眼時的腦波圖中，其振幅最⾼的α波會出現於下列那⼀個位置？",
+   "q": "閉眼時的腦波圖中，其振幅最高的α波會出現於下列那一個位置？",
    "o": [
     "F7",
     "O2",
@@ -319,7 +319,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
     "眼球運動",
     "流汗",
     "咬牙",
-    "⼼臟電流"
+    "心臟電流"
    ],
    "a": 1,
    "exp": "✅ (B) 基線動搖（baseline sway／drift）主要因電極阻抗隨時間變動所致，流汗使皮膚電解質分布改變、電極接觸阻抗改變，造成緩慢的基線漂移，是常見主因。\n❌ (A) 眼球運動在腦波上表現為額極明顯的快速眼球動作偽差（如眨眼波），屬節律性偽差而非緩慢基線漂移主因。\n❌ (C) 咬牙（咀嚼肌收縮）產生高頻肌電偽差，波形呈現快速棘波樣干擾，不是基線動搖。\n❌ (D) 心臟電流造成心電圖偽差（QRS 重疊出現），屬週期性規則偽差，非基線漂移。\n📚 出處：臨床生理學與病理學－腦電圖學，腦波檢查偽差（artifact）之分類與辨識"
@@ -328,7 +328,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "在腦波的波形中，50μV代表⾼度為多少mm？",
+   "q": "在腦波的波形中，50μV代表高度為多少mm？",
    "o": [
     "1",
     "5",
@@ -342,12 +342,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "在代償作⽤未發⽣以前，下列何者容易造成代謝性鹼中毒？",
+   "q": "在代償作用未發生以前，下列何者容易造成代謝性鹼中毒？",
    "o": [
     "胰臟炎",
     "甲狀腺機能亢進",
     "飢餓",
-    "幽⾨⼗⼆指腸阻塞"
+    "幽門十二指腸阻塞"
    ],
    "a": 3,
    "exp": "✅ (D) 幽門十二指腸阻塞造成大量胃酸（HCl）隨嘔吐流失，同時胃液中的 H⁺ 與 Cl⁻ 喪失，體液碳酸氫根相對增加，在代償未發生前容易造成代謝性鹼中毒。\n❌ (A) 胰臟炎常因脂肪壞死、乳酸堆積與脫水造成代謝性酸中毒。\n❌ (B) 甲狀腺機能亢進主要影響代謝速率，並不會單獨造成明顯代謝性鹼中毒。\n❌ (C) 飢餓時酮體（酸性物質）生成增加，易導致代謝性酸中毒。\n📚 出處：臨床生理學與病理學－酸鹼平衡，代謝性鹼中毒之病因（胃酸流失）"
@@ -356,12 +356,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "為了保持肺泡膨脹，減少表⾯張⼒，故肺泡表⾯散布著何種脂蛋⽩，且由何種細胞所分泌？",
+   "q": "為了保持肺泡膨脹，減少表面張力，故肺泡表面散布著何種脂蛋白，且由何種細胞所分泌？",
    "o": [
-    "肺泡蛋⽩（alveolar protein）；⼆型柱狀細胞所分泌",
-    "表⾯張⼒素（surfactant）；⼆型上⽪細胞所分泌",
-    "肺泡蛋⽩（alveolar protein）；⼀型上⽪細胞所分泌",
-    "表⾯張⼒素（surfactant）；⼀型上⽪細胞所分泌"
+    "肺泡蛋白（alveolar protein）；二型柱狀細胞所分泌",
+    "表面張力素（surfactant）；二型上皮細胞所分泌",
+    "肺泡蛋白（alveolar protein）；一型上皮細胞所分泌",
+    "表面張力素（surfactant）；一型上皮細胞所分泌"
    ],
    "a": 1,
    "exp": "✅ (B) 肺泡表面由第二型肺泡上皮細胞（type II pneumocyte）分泌表面張力素（surfactant），可降低肺泡表面張力、維持肺泡膨脹穩定，避免塌陷。\n❌ (A) 名稱與分泌細胞皆錯，肺泡蛋白（alveolar protein）非降低表面張力的主要物質，且第二型細胞非柱狀細胞。\n❌ (C) 表面張力素並非由第一型上皮細胞分泌，第一型細胞主要負責氣體交換。\n❌ (D) 名稱正確但分泌細胞錯，第一型上皮細胞不分泌表面張力素。\n📚 出處：臨床生理學與病理學－呼吸生理，肺泡表面張力素與第二型肺泡上皮細胞"
@@ -370,7 +370,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "⼀氧化碳肺功能擴散能⼒（DLCO）檢查中，受測者必須吸入CO與O2混合氣幾秒？",
+   "q": "一氧化碳肺功能擴散能力（DLCO）檢查中，受測者必須吸入CO與O2混合氣幾秒？",
    "o": [
     "10",
     "15",
@@ -386,10 +386,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "type": "single",
    "q": "關於呼吸功能的敘述，下列何者正確？",
    "o": [
-    "⾝體內CO2運送主要是以直接溶解在⾎液的形式",
-    "Cl-會在紅⾎球運送CO2的機制中進入紅⾎球",
-    "⾎紅素與氧的結合不會受到pH值改變的影響",
-    "碳酸酐酶（carbonic anhydrase）是紅⾎球運送組織O2機制中的重要酵素"
+    "身體內CO2運送主要是以直接溶解在血液的形式",
+    "Cl-會在紅血球運送CO2的機制中進入紅血球",
+    "血紅素與氧的結合不會受到pH值改變的影響",
+    "碳酸酐酶（carbonic anhydrase）是紅血球運送組織O2機制中的重要酵素"
    ],
    "a": 1,
    "exp": "✅ (B) 紅血球運送 CO₂ 時，CO₂ 進入紅血球經碳酸酐酶轉成 HCO₃⁻ 與 H⁺，HCO₃⁻ 擴散出細胞，Cl⁻ 則進入紅血球以維持電荷平衡，此即氯離子移動（chloride shift）。\n❌ (A) CO₂ 運送主要以 HCO₃⁻ 形式（約 70%）及與血紅素結合（約 23%），直接溶解者僅約 7%。\n❌ (C) 血紅素與氧的結合受 pH 影響極大，pH 下降使解離曲線右移（Bohr 效應），故本敘述錯誤。\n❌ (D) 碳酸酐酶主要與 CO₂ 運送有關，並非運送組織 O₂ 的酵素。\n📚 出處：臨床生理學與病理學－呼吸生理，CO₂ 運送與氯離子移動（chloride shift）"
@@ -401,7 +401,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "q": "下列何者無法直接由肺量計（spirometer）肺功能檢查測得？",
    "o": [
     "肺活量（VC）",
-    "最⼤吸氣量（MIC）",
+    "最大吸氣量（MIC）",
     "潮氣容積（TV）",
     "肺餘容積（RV）"
    ],
@@ -412,7 +412,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "肺活量（VC）：3,500mL，⼀秒⽤⼒呼氣量（FEV1.0）：1,500mL，功能殘餘量（FRC）：3,000mL，最⼤吸氣量（MIC）：2,500mL，呼氣儲備容積（ERV）：1,000mL，則肺總容量（TLC）為多少mL？",
+   "q": "肺活量（VC）：3,500mL，一秒用力呼氣量（FEV1.0）：1,500mL，功能殘餘量（FRC）：3,000mL，最大吸氣量（MIC）：2,500mL，呼氣儲備容積（ERV）：1,000mL，則肺總容量（TLC）為多少mL？",
    "o": [
     "3,500",
     "4,500",
@@ -426,7 +426,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "慢性肺氣腫之病患易發⽣下列何種現象？",
+   "q": "慢性肺氣腫之病患易發生下列何種現象？",
    "o": [
     "及 FEV1均下降",
     "及 FEV1均上升",
@@ -441,9 +441,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "影響肺活量的⽣理因素，下列何者較不重要？",
+   "q": "影響肺活量的生理因素，下列何者較不重要？",
    "o": [
-    "⾝⾼",
+    "身高",
     "年齡",
     "體重",
     "性別"
@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "超⾳波左肋間之掃描⽅式，多使⽤於下列何種器官之掃描？",
+   "q": "超音波左肋間之掃描方式，多使用於下列何種器官之掃描？",
    "o": [
     "脾臟",
     "胰臟",
@@ -469,12 +469,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "超⾳波的換能器是利⽤何種原理，由換能器內的晶體將電⼦脈衝轉換成超⾳波或將超⾳波轉換成電⼦脈衝？",
+   "q": "超音波的換能器是利用何種原理，由換能器內的晶體將電子脈衝轉換成超音波或將超音波轉換成電子脈衝？",
    "o": [
     "光電效應",
     "壓電效應",
-    "杜⼘勒效應",
-    "⽜頓第三運動定律"
+    "杜卜勒效應",
+    "牛頓第三運動定律"
    ],
    "a": 1,
    "exp": "✅ (B) 超音波換能器內的壓電晶體（如石英、PZT）利用壓電效應（piezoelectric effect），通電時產生形變發出超音波，受回聲壓力時產生電位，達成電能與聲能雙向轉換。\n❌ (A) 光電效應是光子撞擊材料釋放電子的現象，與超音波換能無關。\n❌ (C) 杜卜勒效應是相對運動造成頻率改變，用於測血流速度，非換能器原理。\n❌ (D) 牛頓第三運動定律為作用力與反作用力，與晶體電聲轉換機制無關。\n📚 出處：臨床生理學與病理學－超音波檢查學，壓電效應與換能器原理"
@@ -483,7 +483,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "超⾳波在腎臟的傳導速度⼤約為何（m/sec）？",
+   "q": "超音波在腎臟的傳導速度大約為何（m/sec）？",
    "o": [
     "350",
     "1,500",
@@ -497,11 +497,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "超⾳波橫向解析度與下列何者關係較密切？",
+   "q": "超音波橫向解析度與下列何者關係較密切？",
    "o": [
-    "波⻑",
-    "分⾙（dB）",
-    "⾳束直徑（beam diameter）",
+    "波長",
+    "分貝（dB）",
+    "音束直徑（beam diameter）",
     "速度"
    ],
    "a": 2,
@@ -511,12 +511,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "如圖之膽囊超⾳波, ⽩⾊箭頭A及箭頭B所指可能是何種影像？",
+   "q": "如圖之膽囊超音波, 白色箭頭A及箭頭B所指可能是何種影像？",
    "o": [
-    "A為膽息⾁，B為⾳影（acoustic shadow）",
-    "A為膽息⾁，B為回⾳增益",
-    "A為膽囊結⽯，B為⾳影（acoustic shadow）",
-    "A為膽囊結⽯，B為回⾳增益"
+    "A為膽息肉，B為音影（acoustic shadow）",
+    "A為膽息肉，B為回音增益",
+    "A為膽囊結石，B為音影（acoustic shadow）",
+    "A為膽囊結石，B為回音增益"
    ],
    "a": 2,
    "fig": "img/q/108030_308_11_36.webp",
@@ -526,12 +526,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀項的⼼電圖敘述是錯誤的？",
+   "q": "下列那一項的心電圖敘述是錯誤的？",
    "o": [
-    "右⼼症病⼈的R波從V1～V6由⼩變⼤",
-    "右⼼房增⼤會出現尖聳P波",
-    "⼼肌梗塞的急性期出現上凸形ST節",
-    "⽑地黃效應造成ST節成匙狀下降"
+    "右心症病人的R波從V1～V6由小變大",
+    "右心房增大會出現尖聳P波",
+    "心肌梗塞的急性期出現上凸形ST節",
+    "毛地黃效應造成ST節成匙狀下降"
    ],
    "a": 0,
    "exp": "✅ (A) 右心室肥大時，V₁ 出現高 R 波、V₅～V₆ 出現深 S 波，R 波由 V₁ 到 V₆ 應「由大變小」，題目敘述「由小變大」是錯誤的（該敘述為正常左心室優勢或左心室肥大特徵）。\n❌ (B) 右心房增大會在 II、III、aVF 出現尖聳高振幅的肺性 P 波（P pulmonale），敘述正確。\n❌ (C) 急性心肌梗塞初期可見 ST 段上升且呈上凸形（coved），屬典型變化，敘述正確。\n❌ (D) 毛地黃效應造成 ST 段呈匙狀（scooped）下降，即典型 digitalis effect，敘述正確。\n📚 出處：臨床生理學與病理學－心電圖學，心室肥大、肺性 P 波與 ST 段變化判讀"
@@ -540,12 +540,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "有關微⾎管氣體交換的敘述，下列何者錯誤？",
+   "q": "有關微血管氣體交換的敘述，下列何者錯誤？",
    "o": [
-    "CO2濃度升⾼時，可使O2的解離曲線右移",
-    "CO2濃度升⾼時，促使O2與Hb結合",
+    "CO2濃度升高時，可使O2的解離曲線右移",
+    "CO2濃度升高時，促使O2與Hb結合",
     "O2與Hb結合將促使CO2釋放",
-    "在肺泡微⾎管氣體交換主要受何爾登（Haldane）效應的影響"
+    "在肺泡微血管氣體交換主要受何爾登（Haldane）效應的影響"
    ],
    "a": 1,
    "exp": "✅ (B) CO₂ 濃度升高會使 pH 下降（H⁺ 增加），依波爾效應（Bohr effect）促使 O₂ 與 Hb 解離（曲線右移），故「促使 O₂ 與 Hb 結合」敘述錯誤。\n❌ (A) CO₂ 升高造成 pH 下降使氧解離曲線右移，敘述正確。\n❌ (C) O₂ 與 Hb 結合後，Hb 對 CO₂ 親和力下降，促使 CO₂ 釋放，即何爾登效應（Haldane effect），敘述正確。\n❌ (D) 肺泡微血管氣體交換中，O₂ 結合促使 CO₂ 排出，主要受何爾登效應影響，敘述正確。\n📚 出處：臨床生理學與病理學－呼吸生理，波爾效應與何爾登效應"
@@ -554,12 +554,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀項疾病的⼼電圖比較不會出現顛倒的T波？",
+   "q": "下列那一項疾病的心電圖比較不會出現顛倒的T波？",
    "o": [
-    "⼼肌缺氧",
-    "⼼肌梗塞",
+    "心肌缺氧",
+    "心肌梗塞",
     "甲狀腺機能亢進",
-    "左⼼室肥⼤"
+    "左心室肥大"
    ],
    "a": 2,
    "exp": "✅ (C) 甲狀腺機能亢進主要造成竇性心搏過速、心房顫動等心律不整，並不會典型地出現 T 波顛倒，故選之。\n❌ (A) 心肌缺氧時 T 波常呈對稱性顛倒，是典型表現。\n❌ (B) 心肌梗塞演變過程中，T 波會由高尖轉為對稱性顛倒。\n❌ (D) 左心室肥大常伴隨側壁導程（V₅、V₆、I、aVL）T 波顛倒（strain pattern）。\n📚 出處：臨床生理學與病理學－心電圖學，T 波變化之判讀（心肌缺氧、梗塞、心室肥大）"
@@ -568,7 +568,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀種疾病與代謝性酸中毒最不相關？",
+   "q": "下列那一種疾病與代謝性酸中毒最不相關？",
    "o": [
     "持續性嘔吐",
     "腎衰竭",
@@ -582,12 +582,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為最重要之促組織纖維化因⼦（fibrogenic agent）？",
+   "q": "下列何者為最重要之促組織纖維化因子（fibrogenic agent）？",
    "o": [
-    "α型轉化⽣⻑因⼦（TGF-α）",
-    "β型轉化⽣⻑因⼦（TGF-β）",
-    "⾎⼩板衍⽣性⽣⻑因⼦（PDGF）",
-    "腫瘤壞死因⼦（TNF）"
+    "α型轉化生長因子（TGF-α）",
+    "β型轉化生長因子（TGF-β）",
+    "血小板衍生性生長因子（PDGF）",
+    "腫瘤壞死因子（TNF）"
    ],
    "a": 1,
    "exp": "✅ (B) TGF-β 是最重要的促纖維化因子，能活化纖維母細胞、促進膠原蛋白與細胞外基質合成，並抑制基質分解，是各種器官纖維化的核心介質。\n❌ (A) TGF-α 屬表皮生長因子家族，主要促進上皮細胞增生，與纖維化關聯性遠不如 TGF-β。\n❌ (C) PDGF 主要促進纖維母細胞與平滑肌細胞的趨化與增生，屬輔助角色，非最重要之促纖維化因子。\n❌ (D) TNF 為促發炎細胞激素，主要參與發炎反應，並非促纖維化的主要因子。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease，組織修復與纖維化章節（TGF-β 為主要 fibrogenic cytokine）"
@@ -596,9 +596,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列何種訊息傳導⽅式與傷⼝癒合過程最為相關？",
+   "q": "下列何種訊息傳導方式與傷口癒合過程最為相關？",
    "o": [
-    "⾃分泌（autocrine）傳導",
+    "自分泌（autocrine）傳導",
     "旁分泌（paracrine）傳導",
     "內分泌（endocrine）傳導",
     "外分泌（exocrine）傳導"
@@ -612,10 +612,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "type": "single",
    "q": "下列有關基因體印記（genomic imprinting）之敘述，何者錯誤？",
    "o": [
-    "可發⽣在來⾃⽗親或來⾃⺟親之等位基因（genetic allele）上",
-    "基因體印記發⽣在體細胞（somatic cells）分裂時",
+    "可發生在來自父親或來自母親之等位基因（genetic allele）上",
+    "基因體印記發生在體細胞（somatic cells）分裂時",
     "基因體印記可藉由DNA的甲基化（methylation）達成",
-    "當印記發⽣在來⾃⽗親的等位基因時，只有來⾃⺟親的等位基因可被轉錄成RNA及蛋⽩質"
+    "當印記發生在來自父親的等位基因時，只有來自母親的等位基因可被轉錄成RNA及蛋白質"
    ],
    "a": 1,
    "exp": "✅ (B) 基因體印記是在生殖細胞（精子或卵子形成）時建立，屬於親源特異性的表觀遺傳修飾，並非發生在體細胞分裂時，故本敘述錯誤。\n❌ (A) 印記可發生於來自父源或母源的等位基因上，敘述正確。\n❌ (C) 印記可經由 DNA 甲基化等表觀遺傳機制達成，敘述正確。\n❌ (D) 若父源等位基因被印記（沉默），則只有母源等位基因可表現轉錄，敘述正確。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease，遺傳疾病章節（genomic imprinting）"
@@ -624,12 +624,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列何種⽪膚病變與⽇曬最不相關？",
+   "q": "下列何種皮膚病變與日曬最不相關？",
    "o": [
     "彈性纖維變性（elastosis）",
     "基底細胞癌（basal cell carcinoma）",
     "鱗狀細胞癌（squamous cell carcinoma）",
-    "⿂鱗癬（ichthyosis）"
+    "魚鱗癬（ichthyosis）"
    ],
    "a": 3,
    "exp": "✅ (D) 魚鱗癬（ichthyosis）多為先天遺傳性角化異常疾病（如尋常性魚鱗癬），與日曬無直接關聯，故與日曬最不相關。\n❌ (A) 彈性纖維變性（elastosis）為長期日曬造成真皮彈性纖維退化，與日曬密切相關。\n❌ (B) 基底細胞癌好發於長期曝曬部位（如顏面），紫外線為主要致病因子。\n❌ (C) 鱗狀細胞癌同樣與紫外線累積曝曬密切相關。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease，皮膚疾病章節（UV radiation and skin disorders）"
@@ -640,10 +640,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "type": "single",
    "q": "有關粥狀動脈硬化（atherosclerosis）的敘述，下列何者錯誤？",
    "o": [
-    "家族性⾼膽固醇⾎症（familial hypercholesterolemia）是其危險因⼦",
-    "⾼⾎壓是其危險因⼦",
-    "停經後婦女荷爾蒙替補療法（postmenopausal hormone replacement）能有效減少其發⽣",
-    "主要是⾎管內膜（intima）的疾病"
+    "家族性高膽固醇血症（familial hypercholesterolemia）是其危險因子",
+    "高血壓是其危險因子",
+    "停經後婦女荷爾蒙替補療法（postmenopausal hormone replacement）能有效減少其發生",
+    "主要是血管內膜（intima）的疾病"
    ],
    "a": 2,
    "exp": "✅ (C) 大型研究（如 WHI）顯示停經後荷爾蒙替補療法並不能有效減少粥狀動脈硬化心血管事件，反而可能增加風險，故本敘述錯誤。\n❌ (A) 家族性高膽固醇血症因 LDL 受體缺陷導致嚴重高血脂，是明確危險因子。\n❌ (B) 高血壓會造成內皮損傷，是粥狀動脈硬化的重要危險因子。\n❌ (D) 粥狀動脈硬化主要病變位於血管內膜（intima），敘述正確。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease，血管疾病章節（atherosclerosis risk factors）"
@@ -652,12 +652,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下列有關何杰⾦⽒淋巴瘤（Hodgkin lymphoma）的敘述，何者錯誤？",
+   "q": "下列有關何杰金氏淋巴瘤（Hodgkin lymphoma）的敘述，何者錯誤？",
    "o": [
-    "經常發⽣在頸部淋巴結",
-    "好發於年輕⼈",
+    "經常發生在頸部淋巴結",
+    "好發於年輕人",
     "腫瘤細胞叫做Reed-Sternberg細胞",
-    "病⼈很少活過5年"
+    "病人很少活過5年"
    ],
    "a": 3,
    "exp": "✅ (D) 何杰金氏淋巴瘤是治癒率相當高的惡性腫瘤，早期患者五年存活率可達 80～90% 以上，故「很少活過 5 年」錯誤。\n❌ (A) 常以無痛性頸部淋巴結腫大表現，敘述正確。\n❌ (B) 好發於年輕成人（呈雙峰分布），敘述正確。\n❌ (C) 特徵性腫瘤細胞為 Reed-Sternberg 細胞，敘述正確。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease，造血與淋巴系統章節（Hodgkin lymphoma）"
@@ -666,7 +666,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為最常⾒的惡性卵巢腫瘤？",
+   "q": "下列何者為最常見的惡性卵巢腫瘤？",
    "o": [
     "卵黃囊瘤（yolk sac tumor）",
     "漿液性腺癌（serous adenocarcinoma）",
@@ -682,10 +682,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "type": "single",
    "q": "下列有關氣喘（asthma）的敘述，何者正確？",
    "o": [
-    "⼤多為第四型過敏反應（type IV hypersensitivity）所引起",
-    "常有⼤量IgG抗體產⽣",
+    "大多為第四型過敏反應（type IV hypersensitivity）所引起",
+    "常有大量IgG抗體產生",
     "病毒感染不會引發氣喘",
-    "氣喘患者不⼀定有家族史"
+    "氣喘患者不一定有家族史"
    ],
    "a": 3,
    "exp": "✅ (D) 氣喘為多重基因與環境交互作用所致，患者不一定有明顯家族史，敘述正確。\n❌ (A) 氣喘主要為第一型（IgE 媒介）過敏反應，而非第四型。\n❌ (B) 氣喘與 IgE 抗體產生有關，而非大量 IgG。\n❌ (C) 呼吸道病毒感染是誘發氣喘急性發作的重要因子，敘述錯誤。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease，肺臟疾病章節（asthma pathogenesis）"
@@ -694,7 +694,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列何種病毒感染不會產⽣慢性肝病？",
+   "q": "下列何種病毒感染不會產生慢性肝病？",
    "o": [
     "B型肝炎",
     "C型肝炎",
@@ -712,7 +712,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "o": [
     "引起之疼痛與前列腺素E2（prostaglandin E2）過多有關",
     "好發於頭蓋骨",
-    "引起之疼痛可以⽔楊酸類藥物（如阿斯匹靈）緩解",
+    "引起之疼痛可以水楊酸類藥物（如阿斯匹靈）緩解",
     "引起之疼痛多出現於夜間（nocturnal pain）"
    ],
    "a": 1,
@@ -722,11 +722,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "病患開⼑後，殘留在軟組織中的⼿術縫線所造成的炎症是屬於下列何者？",
+   "q": "病患開刀後，殘留在軟組織中的手術縫線所造成的炎症是屬於下列何者？",
    "o": [
     "卡他性炎症（catarrhal inflammation）",
     "潰瘍性炎症（ulcerative inflammation）",
-    "⾁芽腫性炎症（granulomatous inflammation）",
+    "肉芽腫性炎症（granulomatous inflammation）",
     "偽膜性炎症（pseudomembranous inflammation）"
    ],
    "a": 2,
@@ -750,10 +750,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是以⾃體隱性（autosomal recessive）遺傳？",
+   "q": "下列何者是以自體隱性（autosomal recessive）遺傳？",
    "o": [
-    "⾊素性乾⽪症（xeroderma pigmentosum）",
-    "家族性⼤腸息⾁症（familial adenomatous polyposis）",
+    "色素性乾皮症（xeroderma pigmentosum）",
+    "家族性大腸息肉症（familial adenomatous polyposis）",
     "李–彿美尼症候群（Li-Fraumeni syndrome）",
     "痣樣基底細胞癌症候群（nevoid basal cell carcinoma syndrome）"
    ],
@@ -767,7 +767,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "q": "下列何者為良性腫瘤？",
    "o": [
     "淋巴瘤（lymphoma）",
-    "⿊⾊素細胞瘤（melanoma）",
+    "黑色素細胞瘤（melanoma）",
     "精原細胞瘤（seminoma）",
     "多形性腺瘤（pleomorphic adenoma）"
    ],
@@ -780,9 +780,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "type": "single",
    "q": "前哨淋巴結（sentinel lymph node）的定義為下列何者？",
    "o": [
-    "接受原發腫瘤流出之淋巴液的第⼀個淋巴結",
-    "呼吸道入⼝的淋巴結",
-    "⾝體體表的淋巴結",
+    "接受原發腫瘤流出之淋巴液的第一個淋巴結",
+    "呼吸道入口的淋巴結",
+    "身體體表的淋巴結",
     "眼睛周遭的淋巴結"
    ],
    "a": 0,
@@ -795,7 +795,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "q": "下列何者是囊腫纖維症（cystic fibrosis）最常影響的器官？",
    "o": [
     "肺臟",
-    "⼼臟",
+    "心臟",
     "脾臟",
     "腦"
    ],
@@ -806,7 +806,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "病患⻑期飲⽤深井⽔造成下肢的烏腳病，最可能是⽔中含有下列何種重⾦屬？",
+   "q": "病患長期飲用深井水造成下肢的烏腳病，最可能是水中含有下列何種重金屬？",
    "o": [
     "砷（arsenic）",
     "鉛（lead）",
@@ -820,12 +820,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "成年⼈的軟骨症（osteomalacia）與下列何種維⽣素攝取不⾜有關？",
+   "q": "成年人的軟骨症（osteomalacia）與下列何種維生素攝取不足有關？",
    "o": [
-    "維⽣素A",
-    "維⽣素C",
-    "維⽣素D",
-    "維⽣素E"
+    "維生素A",
+    "維生素C",
+    "維生素D",
+    "維生素E"
    ],
    "a": 2,
    "exp": "✅ (C) 軟骨症為成人骨質礦化不足，主因維生素 D 缺乏導致鈣、磷代謝異常，使骨樣基質無法正常礦化。\n❌ (A) 維生素 A 缺乏主要造成夜盲、乾眼與上皮化生。\n❌ (B) 維生素 C 缺乏造成壞血病，影響膠原合成。\n❌ (D) 維生素 E 缺乏主要影響抗氧化與神經功能。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease，營養與骨骼疾病章節（osteomalacia, vitamin D deficiency）"
@@ -848,12 +848,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "感染造成中性⽩⾎球聚集，局部組織液化性壞死，最容易形成下列何種變化？",
+   "q": "感染造成中性白血球聚集，局部組織液化性壞死，最容易形成下列何種變化？",
    "o": [
     "膿瘍（abscess）",
     "乾性壞疽（dry gangrene）",
     "細胞凋亡（apoptosis）",
-    "⾁芽腫（granuloma）"
+    "肉芽腫（granuloma）"
    ],
    "a": 0,
    "exp": "✅ (A) 化膿性細菌感染引起大量中性白血球浸潤，局部組織液化性壞死、pus 堆積，形成膿瘍。\n❌ (B) 乾性壞疽多發生於四肢缺血，非化膿性感染所致。\n❌ (C) 細胞凋亡為單一細胞計畫性死亡，不會聚集中性白血球。\n❌ (D) 肉芽腫為慢性發炎形成之上皮樣細胞與巨細胞聚集，非急性化膿性變化。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease，炎症章節（abscess formation）"
@@ -864,10 +864,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "type": "single",
    "q": "關於T細胞為媒介的免疫過度反應（T cell-mediated hypersensitivity）的敘述，下列何者正確？",
    "o": [
-    "此反應是由巨噬細胞（macrophages）分泌⼲擾素γ（interferon-γ）活化T細胞所致",
-    "T細胞會分泌間⽩素17（interleukin 17），造成組織傷害並刺激纖維⺟細胞導致纖維化病變",
+    "此反應是由巨噬細胞（macrophages）分泌干擾素γ（interferon-γ）活化T細胞所致",
+    "T細胞會分泌間白素17（interleukin 17），造成組織傷害並刺激纖維母細胞導致纖維化病變",
     "多發性硬化症（multiple sclerosis）被認為主要是因為T細胞為媒介的免疫過度反應所造成的疾病",
-    "典型的⾁芽腫發炎反應（granulomatous inflammation）主要是由巨噬細胞（macrophages）、B淋巴細胞與漿細胞形成"
+    "典型的肉芽腫發炎反應（granulomatous inflammation）主要是由巨噬細胞（macrophages）、B淋巴細胞與漿細胞形成"
    ],
    "a": 2,
    "exp": "✅ (C) 多發性硬化症（multiple sclerosis）是典型由 CD4+ T 細胞媒介的第四型（遲發型）免疫過度反應，T 細胞攻擊中樞神經髓鞘造成脫髓鞘病變。\n❌ (A) 干擾素-γ 主要由活化 T 細胞（Th1）分泌，用以活化巨噬細胞，方向相反。\n❌ (B) 分泌 IL-17 的是 Th17 細胞，主要吸引嗜中性白血球造成發炎；刺激纖維母細胞導致纖維化者多為 Th2 相關細胞激素（如 IL-13、TGF-β）。\n❌ (D) 肉芽腫發炎主要由巨噬細胞、類上皮細胞及 Langhans 多核巨細胞構成，並非以 B 淋巴細胞與漿細胞為主。\n📚 出處：Robbins Basic Pathology, 10th ed., Ch.3 Immunity 之第四型（T cell-mediated）過敏反應與多發性硬化症致病機轉"
@@ -878,9 +878,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "type": "single",
    "q": "引起下列疾病最主要的免疫過度反應中，何者與引起急性風濕熱（acute rheumatic fever）最為相近？",
    "o": [
-    "葛瑞夫茲⽒病（Graves disease）",
+    "葛瑞夫茲氏病（Graves disease）",
     "結核病（tuberculosis）",
-    "A型鏈球菌感染引起的廣泛增⽣性腎絲球腎炎（diffuse proliferative glomerulonephritis）",
+    "A型鏈球菌感染引起的廣泛增生性腎絲球腎炎（diffuse proliferative glomerulonephritis）",
     "氣喘（asthma）"
    ],
    "a": 0,
@@ -892,10 +892,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "type": "single",
    "q": "下列何者主要屬於免疫複合體（immune complex）沉積造成的疾病？",
    "o": [
-    "重症肌無⼒（myasthenia gravis）",
-    "⾎清病（serum sickness）",
-    "第⼀型糖尿病（diabetes mellitus type I）",
-    "克隆⽒症（Crohn's disease）"
+    "重症肌無力（myasthenia gravis）",
+    "血清病（serum sickness）",
+    "第一型糖尿病（diabetes mellitus type I）",
+    "克隆氏症（Crohn's disease）"
    ],
    "a": 1,
    "exp": "✅ (B) 血清病（serum sickness）是典型第三型免疫複合體疾病，外來抗原與抗體形成循環免疫複合體沉積於血管壁、腎絲球等處，活化補體造成組織損傷。\n❌ (A) 重症肌無力屬第二型，是抗乙醯膽鹼受體自體抗體阻斷神經肌肉傳導。\n❌ (C) 第一型糖尿病屬第四型 T 細胞媒介，T 細胞破壞胰島 β 細胞。\n❌ (D) 克隆氏症為腸道發炎性疾病，機轉主要為 T 細胞媒介之免疫失調，非免疫複合體沉積。\n📚 出處：Robbins Basic Pathology, 10th ed., Ch.3 之第三型（immune complex-mediated）過敏反應"
@@ -904,12 +904,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "關於⼼肌梗塞（myocardial infarction）的敘述，下列何者正確？",
+   "q": "關於心肌梗塞（myocardial infarction）的敘述，下列何者正確？",
    "o": [
-    "⾼⾎壓是造成急性⼼肌梗塞的最主要成因",
-    "急性期的透壁（transmural）⼼肌梗塞，典型的⼼電圖表現為ST段升⾼",
-    "20天前發⽣的⼼肌梗塞，在病⼈⾎中仍可驗出過⾼的肌紅蛋⽩（myoglobin）",
-    "造成⼼肌梗塞的不可逆傷害是由靠近⼼包膜的⼼肌細胞開始，再逐漸擴展到⼼內膜區域"
+    "高血壓是造成急性心肌梗塞的最主要成因",
+    "急性期的透壁（transmural）心肌梗塞，典型的心電圖表現為ST段升高",
+    "20天前發生的心肌梗塞，在病人血中仍可驗出過高的肌紅蛋白（myoglobin）",
+    "造成心肌梗塞的不可逆傷害是由靠近心包膜的心肌細胞開始，再逐漸擴展到心內膜區域"
    ],
    "a": 1,
    "exp": "✅ (B) 透壁性（transmural）心肌梗塞指壞死貫穿全層心室壁，急性期心電圖典型表現為 ST 段上升（ST elevation MI），對應全層心肌損傷。\n❌ (A) 急性心肌梗塞最主要成因是冠狀動脈粥狀硬化斑塊破裂並形成血栓，高血壓只是重要危險因子。\n❌ (C) 肌紅蛋白在梗塞後約 24 小時內即由尿液排出，20 天後早已下降至正常，無法驗出過高值。\n❌ (D) 冠脈血流中斷後，最早且最嚴重受損的是心內膜下心肌（離血流供應最遠），壞死由心內膜向心包膜方向擴展，敘述方向相反。\n📚 出處：Robbins Basic Pathology, 10th ed., Ch.11 缺血性心臟病之心肌梗塞病理與心電圖變化"
@@ -920,10 +920,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "type": "single",
    "q": "關於主動脈瘤（aortic aneurysm）與主動脈剝離（aortic dissection）的敘述，下列何者正確？",
    "o": [
-    "⾺凡⽒症候群（Marfan syndrome）是因FBN1基因異常，比較容易發⽣主動脈剝離",
+    "馬凡氏症候群（Marfan syndrome）是因FBN1基因異常，比較容易發生主動脈剝離",
     "主動脈瘤最主要的兩個成因為動脈硬化與第三期梅毒",
-    "動脈硬化造成的主動脈瘤主要發⽣在主動脈⼸",
-    "主動脈瘤與主動脈剝離發⽣率都是胸主動脈遠⾼於腹主動脈"
+    "動脈硬化造成的主動脈瘤主要發生在主動脈弓",
+    "主動脈瘤與主動脈剝離發生率都是胸主動脈遠高於腹主動脈"
    ],
    "a": 0,
    "exp": "✅ (A) 馬凡氏症候群為 FBN1 基因突變造成原纖維蛋白（fibrillin-1）缺陷，主動脈中層（media）囊狀變性、變薄弱，易形成主動脈瘤並發生主動脈剝離。\n❌ (B) 主動脈瘤兩大主要成因是動脈硬化與高血壓（及中層變性），第三期梅毒已少見。\n❌ (C) 動脈硬化性主動脈瘤最常見於腹主動脈（腎動脈以下），而非主動脈弓。\n❌ (D) 主動脈瘤與剝離皆以腹主動脈（尤以胸腹交界以下）發生率遠高於胸主動脈，敘述相反。\n📚 出處：Robbins Basic Pathology, 10th ed., Ch.11 血管疾病之主動脈瘤與馬凡氏症候群"
@@ -932,7 +932,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀種甲狀腺腫瘤之細胞核最常呈現⽑玻璃狀（ground glass）或含偽包涵體（pseudoinclusion）？",
+   "q": "下列那一種甲狀腺腫瘤之細胞核最常呈現毛玻璃狀（ground glass）或含偽包涵體（pseudoinclusion）？",
    "o": [
     "乳突狀癌",
     "濾泡癌",
@@ -946,11 +946,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下列何者與傳染性單核⽩⾎球增多症（infectious mononucleosis）最有關？",
+   "q": "下列何者與傳染性單核白血球增多症（infectious mononucleosis）最有關？",
    "o": [
-    "廣泛性⾎管內凝固（disseminated intravascular coagulation）",
-    "von Willebrand⽒病（von Willebrand disease）",
-    "⼈類疱疹病毒第八型（human herpesvirus-8）",
+    "廣泛性血管內凝固（disseminated intravascular coagulation）",
+    "von Willebrand氏病（von Willebrand disease）",
+    "人類疱疹病毒第八型（human herpesvirus-8）",
     "Epstein-Barr病毒（Epstein-Barr virus）"
    ],
    "a": 3,
@@ -960,12 +960,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "肌⼩節（sarcomere）基因突變是下列何種疾病的最主要成因？",
+   "q": "肌小節（sarcomere）基因突變是下列何種疾病的最主要成因？",
    "o": [
-    "肥厚型⼼肌症（hypertrophic cardiomyopathy）",
-    "先天性肺動脈⾼壓（pulmonary arterial hypertension）",
-    "擴張型⼼肌症（dilated cardiomyopathy）",
-    "限制型⼼肌症（restrictive cardiomyopathy）"
+    "肥厚型心肌症（hypertrophic cardiomyopathy）",
+    "先天性肺動脈高壓（pulmonary arterial hypertension）",
+    "擴張型心肌症（dilated cardiomyopathy）",
+    "限制型心肌症（restrictive cardiomyopathy）"
    ],
    "a": 0,
    "exp": "✅ (A) 肥厚型心肌症（hypertrophic cardiomyopathy）最主要成因為肌小節收縮蛋白基因突變（如 MYH7、MYBPC3 等），屬體染色體顯性遺傳，導致心肌不對稱肥厚。\n❌ (B) 先天性肺動脈高壓多與 BMPR2 等基因突變或不明原因有關，非肌小節基因突變所致。\n❌ (C) 擴張型心肌症成因以病毒感染、酒精、冠狀動脈疾病、基因突變（如 titin）等為主，非以肌小節基因突變為首要。\n❌ (D) 限制型心肌症多因類澱粉沉積、心內膜纖維化等，非肌小節基因突變。\n📚 出處：Robbins Basic Pathology, 10th ed., Ch.11 心肌症之分類與肥厚型心肌症致病基因"
@@ -976,10 +976,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "type": "single",
    "q": "糖尿病病患胰臟的病理變化，下列何者最有可能？",
    "o": [
-    "⼤部分的第⼀型糖尿病病患，其胰島的數⽬增多且體積增⼤",
-    "早期第⼆型糖尿病患，其胰島內含⼤量嗜醶性⽩⾎球浸潤",
-    "第⼆型糖尿病的⻑期病患，胰島內常有類澱粉沉積",
-    "糖尿病⺟親所產下之⾎糖正常新⽣兒，其胰島萎縮且數⽬減⼩"
+    "大部分的第一型糖尿病病患，其胰島的數目增多且體積增大",
+    "早期第二型糖尿病患，其胰島內含大量嗜醶性白血球浸潤",
+    "第二型糖尿病的長期病患，胰島內常有類澱粉沉積",
+    "糖尿病母親所產下之血糖正常新生兒，其胰島萎縮且數目減小"
    ],
    "a": 2,
    "exp": "✅ (C) 第二型糖尿病長期病患，胰島內常見類澱粉（amyloid）沉積（由胰島澱粉樣多肽 IAPP 形成），同時 β 細胞質量減少。\n❌ (A) 第一型糖尿病因自體免疫破壞 β 細胞，胰島數目與體積是減少而非增多增大。\n❌ (B) 早期第二型糖尿病不會有大量嗜鹼性白血球浸潤，糖尿病相關的胰島發炎（insulitis）以淋巴球為主，見於第一型。\n❌ (D) 糖尿病母親所生血糖正常新生兒，其胰島通常因母體高血糖刺激而增生、肥大，並非萎縮變小。\n📚 出處：Robbins Basic Pathology, 10th ed., Ch.19 糖尿病之胰臟病理變化（胰島類澱粉沉積）"
@@ -988,11 +988,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "惡性間⽪瘤（malignant mesothelioma）與下列何種物質之接觸史最為相關？",
+   "q": "惡性間皮瘤（malignant mesothelioma）與下列何種物質之接觸史最為相關？",
    "o": [
     "鐵（iron）",
     "銅（copper）",
-    "⽯綿（asbestos）",
+    "石綿（asbestos）",
     "碳（carbon）"
    ],
    "a": 2,
@@ -1002,12 +1002,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "腦神經元（neuron）出現red neurons之組織學變化，是在⼤腦缺⾎多久之後最為明顯？",
+   "q": "腦神經元（neuron）出現red neurons之組織學變化，是在大腦缺血多久之後最為明顯？",
    "o": [
-    "1⼩時",
-    "2⼩時",
-    "6⼩時",
-    "12⼩時"
+    "1小時",
+    "2小時",
+    "6小時",
+    "12小時"
    ],
    "a": 3,
    "exp": "✅ (D) 大腦缺血後約 12～24 小時（甚至 12 小時起），受損神經元胞質濃縮、核固縮深染、胞質呈強嗜酸性（紅色），稱為 red neurons，是急性缺血神經元損傷的典型組織學表現。\n❌ (A) 1 小時：過早，組織學尚無明顯 red neuron 變化。\n❌ (B) 2 小時：亦早於典型 red neuron 出現時間。\n❌ (C) 6 小時：部分細胞可能已有變化，但最明顯約在 12～24 小時。\n📚 出處：Robbins Basic Pathology, 10th ed., Ch.28 中樞神經系統缺血之 red neurons 組織學時序"
@@ -1016,11 +1016,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "肝臟惡性腫瘤中，最常⾒之病理類型為下列何者？",
+   "q": "肝臟惡性腫瘤中，最常見之病理類型為下列何者？",
    "o": [
     "肝細胞癌（hepatocellular carcinoma）",
     "膽管癌（cholangiocarcinoma）",
-    "⾎管⾁瘤（angiosarcoma）",
+    "血管肉瘤（angiosarcoma）",
     "轉移癌（metastatic carcinoma）"
    ],
    "a": 3,
@@ -1030,7 +1030,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "下列何者與良性攝護腺增⽣之關係最為密切？",
+   "q": "下列何者與良性攝護腺增生之關係最為密切？",
    "o": [
     "dehydroepiandrosterone",
     "androstenedione",
@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為家族性腺瘤性息⾁病（familial adenomatous polyposis）最主要之基因突變？",
+   "q": "下列何者為家族性腺瘤性息肉病（familial adenomatous polyposis）最主要之基因突變？",
    "o": [
     "APC",
     "BRAF",
@@ -1058,7 +1058,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "顳葉海⾺迴疝（uncal herniation）最容易造成下列那⼀對腦神經受損？",
+   "q": "顳葉海馬迴疝（uncal herniation）最容易造成下列那一對腦神經受損？",
    "o": [
     "視神經",
     "動眼神經",
@@ -1072,11 +1072,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "造成陰囊腫塊最常⾒的原因為下列何者？",
+   "q": "造成陰囊腫塊最常見的原因為下列何者？",
    "o": [
-    "⽔囊腫（hydrocele）",
+    "水囊腫（hydrocele）",
     "精索靜脈曲張（varicocele）",
-    "⾎囊腫（hematocele）",
+    "血囊腫（hematocele）",
     "乳糜囊腫（chylocele）"
    ],
    "a": 0,
@@ -1086,7 +1086,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "在家族型亮細胞腎癌（familial clear cell renal cell carcinoma）的發⽣機轉中，下列何者最有關？",
+   "q": "在家族型亮細胞腎癌（familial clear cell renal cell carcinoma）的發生機轉中，下列何者最有關？",
    "o": [
     "MET gene activation",
     "VHL gene mutation",
@@ -1100,11 +1100,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "下列何者相對較少轉移⾄腦部？",
+   "q": "下列何者相對較少轉移至腦部？",
    "o": [
     "侵襲性乳管癌（invasive ductal carcinoma of breast）",
-    "⽪膚基底細胞癌（basal cell carcinoma of skin）",
-    "⽪膚⿊⾊素瘤（melanoma of skin）",
+    "皮膚基底細胞癌（basal cell carcinoma of skin）",
+    "皮膚黑色素瘤（melanoma of skin）",
     "腎細胞癌（renal cell carcinoma）"
    ],
    "a": 1,
@@ -1114,12 +1114,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt1'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "5歲幼童最近常抱怨頭痛，早上起床時最痛，伴隨嘔吐、噁⼼，以及⾛路容易跌倒等現象，腦部電腦斷層檢查顯⽰後顱窩腫塊。最可能診斷為下列何者？",
+   "q": "5歲幼童最近常抱怨頭痛，早上起床時最痛，伴隨嘔吐、噁心，以及走路容易跌倒等現象，腦部電腦斷層檢查顯示後顱窩腫塊。最可能診斷為下列何者？",
    "o": [
-    "髓⺟細胞瘤（medulloblastoma）",
-    "⽣殖細胞瘤（germinoma）",
+    "髓母細胞瘤（medulloblastoma）",
+    "生殖細胞瘤（germinoma）",
     "寡樹突神經膠細胞瘤（oligodendroglioma）",
-    "神經膠質⺟細胞瘤（glioblastoma）"
+    "神經膠質母細胞瘤（glioblastoma）"
    ],
    "a": 0,
    "exp": "✅ (A) 5 歲幼童出現晨間頭痛、嘔吐、走路不穩及後顱窩腫塊，最符合髓母細胞瘤（medulloblastoma），為小兒最常見的惡性腦瘤，源自小腦。\n❌ (B) 生殖細胞瘤（germinoma）好發於青春期、松果體或鞍上區，非典型後顱窩小腦腫塊。\n❌ (C) 寡樹突神經膠細胞瘤多見於成人，好發大腦半球。\n❌ (D) 神經膠質母細胞瘤（glioblastoma）主要見於成人，小兒少見。\n📚 出處：Robbins Basic Pathology, 10th ed., Ch.28 小兒中樞神經腫瘤之 medulloblastoma"

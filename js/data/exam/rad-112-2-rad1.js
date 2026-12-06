@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad1'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "女性生殖構造中，下列何者是龜頭（glans penis）同源構造（homologous organ）？",
+   "q": "女性生殖構造中，下列何者是龜頭（glans penis）同源構造（homologous organ）？",
    "o": [
     "陰蒂（clitoris）",
     "大陰唇（labia majora）",
@@ -677,9 +677,9 @@ window.APP_EXAM_PAPERS['rad-112-2-rad1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "關於肺表面張力素（surfactant）的敘述，下列何者錯誤？",
+   "q": "關於肺表面張力素（surfactant）的敘述，下列何者錯誤？",
    "o": [
-    "由第二型肺泡細胞所分泌",
+    "由第二型肺泡細胞所分泌",
     "深呼吸會拉扯到肺泡壁，能促進表面張力素的分泌",
     "可提高肺的順應性，使肺臟更容易回縮呼氣",
     "若分泌不足，容易造成體積小的肺泡塌陷"

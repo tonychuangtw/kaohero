@@ -35,10 +35,10 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "type": "single",
    "q": "有關藥品命名的敘述，下列何者錯誤？",
    "o": [
-    "局部⿇醉劑常以「caine」結尾",
+    "局部麻醉劑常以「caine」結尾",
     "β-blocker常以「olol」結尾",
-    "⽣物鹼（alkaloids）常以「ine」結尾",
-    "由Streptomyces所產⽣的抗⽣素，常以「micin」結尾"
+    "生物鹼（alkaloids）常以「ine」結尾",
+    "由Streptomyces所產生的抗生素，常以「micin」結尾"
    ],
    "a": 3,
    "exp": "✅ (D) 傳統命名中，鏈黴菌屬（Streptomyces）產生的抗生素常用「-mycin」，如 streptomycin。「-micin」則常見於小單孢菌屬來源的藥物，如 gentamicin。\n❌ (A) Lidocaine、procaine 都是以「-caine」結尾的局部麻醉劑。\n❌ (B) Atenolol、propranolol 都是以「-olol」結尾的 β 阻斷劑。\n❌ (C) Morphine、atropine 等生物鹼的名稱常以「-ine」結尾。\n📚 出處：藥品命名－常見藥名字尾與抗生素來源"
@@ -64,9 +64,9 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "q": "有關劑型的敘述，下列何者錯誤？",
    "o": [
     "栓劑的溶解常和溫度相關",
-    "⼝服磨粉後的腸衣錠不能增加⽣體可⽤率（bioavailability）",
+    "口服磨粉後的腸衣錠不能增加生體可用率（bioavailability）",
     "1號膠囊的容量為0.5mL",
-    "⽔溶性軟膏的基質常為petrolatum"
+    "水溶性軟膏的基質常為petrolatum"
    ],
    "a": 3,
    "exp": "✅ (D) Petrolatum（凡士林）是油脂性基質，難溶於水。水溶性軟膏常用不同分子量的聚乙二醇調配。\n❌ (A) 可可脂等脂肪性栓劑基質會在接近體溫時熔融，因而釋放藥物。\n❌ (B) 磨粉會破壞腸衣的延遲釋放功能。提早釋藥不保證提高生體可用率，怕酸的成分還可能被胃酸破壞。\n❌ (C) 標準 1 號硬膠囊的容積約為 0.5 mL，能裝入的重量則取決於粉末密度。\n📚 出處：藥劑學－軟膏基質、栓劑、腸衣錠與硬膠囊"
@@ -75,12 +75,12 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "有關經⽪吸收（transdermal absorption）藥品的敘述，下列何者正確？",
+   "q": "有關經皮吸收（transdermal absorption）藥品的敘述，下列何者正確？",
    "o": [
-    "增加藥品的脂溶性，必可平⾏增加藥品的吸收",
-    "經⽪膚吸收的過程中皆不會發⽣藥品的代謝",
-    "因吸收緩慢，同⼀劑量的⽪膚貼布常能以相同的⽅式⽤於不同種別的動物",
-    "Fentanyl⽌痛貼布現已被使⽤於⽝、貓與⾺"
+    "增加藥品的脂溶性，必可平行增加藥品的吸收",
+    "經皮膚吸收的過程中皆不會發生藥品的代謝",
+    "因吸收緩慢，同一劑量的皮膚貼布常能以相同的方式用於不同種別的動物",
+    "Fentanyl止痛貼布現已被使用於犬、貓與馬"
    ],
    "a": 3,
    "exp": "✅ (D) 犬、貓與馬都有使用 fentanyl 經皮貼布的紀錄。貼布持續釋藥，實際進入血液的量仍有個體與物種差異。\n❌ (A) 藥物既要進入脂質豐富的角質層，也要離開角質層進入含水組織，脂溶性並非愈高愈好。\n❌ (B) 皮膚含代謝酵素，可在部分藥物進入全身循環前將其代謝。\n❌ (C) 不同物種的皮膚通透性與藥物清除率不同，無法直接套用同一貼布劑量。\n📚 出處：經皮給藥－皮膚屏障與物種差異；[馬的 fentanyl 貼布藥動學研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC10987731/)"
@@ -91,10 +91,10 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "type": "single",
    "q": "有關投藥的敘述，下列何者正確？",
    "o": [
-    "除了靜脈注射外，其他任何給藥⽅式皆需要經過吸收步驟才會產⽣藥效",
-    "若能增快胃的排空速率，必能增加吸收⼝服藥品的百分率",
-    "投予的劑量（dose）為預測藥效的最佳⽅式",
-    "緩釋劑型常可保持較為穩定的⾎中濃度"
+    "除了靜脈注射外，其他任何給藥方式皆需要經過吸收步驟才會產生藥效",
+    "若能增快胃的排空速率，必能增加吸收口服藥品的百分率",
+    "投予的劑量（dose）為預測藥效的最佳方式",
+    "緩釋劑型常可保持較為穩定的血中濃度"
    ],
    "a": 3,
    "exp": "✅ (D) 緩釋劑型使藥物在較長時間內逐步釋出，可減少血中濃度的峰谷差。\n❌ (A) 在皮膚表面或腸腔內局部作用的藥物，無須先吸收進入血液即可生效。\n❌ (B) 胃排空加快可能使藥物較早到達小腸，但吸收總量還受溶解度及通透性影響。\n❌ (C) 同一劑量可產生不同的作用部位濃度與反應，單憑劑量難以預測藥效。\n📚 出處：生物藥劑學－給藥途徑、吸收速率與緩釋劑型"
@@ -105,10 +105,10 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "type": "single",
    "q": "有關靜脈注射barbital和thiopental的敘述，下列何者正確？",
    "o": [
-    "注射1分鐘後，barbital在腦中濃度較⾎中濃度為⾼",
-    "注射1分鐘後，thiopental在腦中濃度較⾎中濃度為⾼",
-    "注射1分鐘後，在腦中thiopental的濃度較barbital的濃度為⾼",
-    "barbital的脂溶性較thiopental為⾼"
+    "注射1分鐘後，barbital在腦中濃度較血中濃度為高",
+    "注射1分鐘後，thiopental在腦中濃度較血中濃度為高",
+    "注射1分鐘後，在腦中thiopental的濃度較barbital的濃度為高",
+    "barbital的脂溶性較thiopental為高"
    ],
    "a": 2,
    "exp": "✅ (C) 在可比較的靜脈給藥條件下，thiopental 脂溶性較高，能較快通過血腦障壁，因此注射初期的腦中濃度較 barbital 高。\n❌ (A) Barbital 進入腦組織較慢，注射初期藥物主要仍在血液中。\n❌ (B) Thiopental 迅速入腦，不代表腦中濃度超過血中濃度；實測初期腦／血濃度比可低於 1。\n❌ (D) 兩藥的脂溶性順序相反，thiopental 較高。\n📚 出處：巴比妥類的早期分布與血腦障壁；[歐洲藥品管理局 thiopental 評估報告](https://www.ema.europa.eu/en/documents/mrl-report/thiopental-sodium-summary-report-committee-veterinary-medicinal-products_en.pdf)"
@@ -117,12 +117,12 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "有關⾎漿蛋⽩結合特性的敘述，下列何者正確？",
+   "q": "有關血漿蛋白結合特性的敘述，下列何者正確？",
    "o": [
-    "半衰期⻑的藥品皆是因藥品與⽩蛋⽩以共價鍵結合",
-    "與⾎漿蛋⽩結合的藥品⼀定無法經由腎臟排泄",
-    "嚴重的低⽩蛋⽩⾎症不會改變藥品的⽩蛋⽩結合率",
-    "在嚴重的肝硬化時，主要是降低酸性藥品和⽩蛋⽩結合"
+    "半衰期長的藥品皆是因藥品與白蛋白以共價鍵結合",
+    "與血漿蛋白結合的藥品一定無法經由腎臟排泄",
+    "嚴重的低白蛋白血症不會改變藥品的白蛋白結合率",
+    "在嚴重的肝硬化時，主要是降低酸性藥品和白蛋白結合"
    ],
    "a": 3,
    "exp": "✅ (D) 嚴重肝硬化可使白蛋白合成減少。許多酸性藥物主要與白蛋白結合，因此其游離比例容易上升。\n❌ (A) 多數藥物與白蛋白可逆結合；半衰期還取決於分布容積與清除率。\n❌ (B) 結合態不易經腎絲球濾出，藥物解離後仍可由腎臟排泄。\n❌ (C) 嚴重低白蛋白血症會減少可用結合位置，改變蛋白結合率。\n📚 出處：藥物動力學－血漿蛋白結合與肝病"
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "若擬於 60 L⽔量之⽔族箱中投予 25 ppm之A藥，購得含A藥有效成分 10%之藥劑，則應加入多少mL之該藥劑，始能達到預期之效果？",
+   "q": "若擬於 60 L水量之水族箱中投予 25 ppm之A藥，購得含A藥有效成分 10%之藥劑，則應加入多少mL之該藥劑，始能達到預期之效果？",
    "o": [
     "0.15",
     "1.5",
@@ -145,11 +145,11 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "影響藥物能否穿過⾎腦障壁（blood-brain barrier）的主要因素為何？",
+   "q": "影響藥物能否穿過血腦障壁（blood-brain barrier）的主要因素為何？",
    "o": [
-    "藥物的分⼦量",
+    "藥物的分子量",
     "藥物的脂溶性",
-    "藥物的⽣體可⽤率",
+    "藥物的生體可用率",
     "藥物的排除速率"
    ],
    "a": 1,
@@ -159,10 +159,10 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "⽣體可⽤率（bioavailability）愈⾼，代表投藥後：",
+   "q": "生體可用率（bioavailability）愈高，代表投藥後：",
    "o": [
     "脂肪組織中累積愈多",
-    "藥物半衰期愈⻑",
+    "藥物半衰期愈長",
     "藥物分布愈廣",
     "能被吸收之藥物愈多"
    ],
@@ -173,11 +173,11 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "⻑時間使⽤某⼀藥品，藥效漸減⽽需增加劑量才能達到原始效果的現象稱為：",
+   "q": "長時間使用某一藥品，藥效漸減而需增加劑量才能達到原始效果的現象稱為：",
    "o": [
     "成癮性（addiction）",
     "感受性（sensitivity）",
-    "專⼀性（specificity）",
+    "專一性（specificity）",
     "耐受性（tolerance）"
    ],
    "a": 3,
@@ -187,12 +187,12 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是藥物動⼒學Cmax之意義？",
+   "q": "下列何者是藥物動力學Cmax之意義？",
    "o": [
-    "藥物之最⼤代謝速率",
-    "藥物最⼤之分布容積",
-    "⾎漿中藥物之最⾼濃度",
-    "藥物所產⽣之最⼤效應"
+    "藥物之最大代謝速率",
+    "藥物最大之分布容積",
+    "血漿中藥物之最高濃度",
+    "藥物所產生之最大效應"
    ],
    "a": 2,
    "exp": "✅ (C) Cmax 是給藥後血漿濃度對時間曲線的峰值。到達該峰值的時間另稱 Tmax。\n❌ (A) 代謝酵素達飽和時的最大反應速率以 Vmax 表示。\n❌ (B) 分布容積以 Vd 表示，單位為體積或體積／體重。\n❌ (D) 藥物可產生的最大效應以 Emax 表示。\n📚 出處：藥物動力學－血漿濃度曲線、Cmax 與 Tmax"
@@ -201,10 +201,10 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "使⽤ketamine後的⿇醉恢復期，較易⾒的副作⽤為何？",
+   "q": "使用ketamine後的麻醉恢復期，較易見的副作用為何？",
    "o": [
     "呼吸抑制",
-    "低⾎壓",
+    "低血壓",
     "腎毒性",
     "蹣跚興奮"
    ],
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列何者對於增強肝臟P-450代謝酵素活性有最⼤效果？",
+   "q": "下列何者對於增強肝臟P-450代謝酵素活性有最大效果？",
    "o": [
     "amobarbital",
     "secobarbital",
@@ -243,12 +243,12 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "吸入性⿇醉劑在肺泡中的氣體濃度下降速率愈快，則表⽰：",
+   "q": "吸入性麻醉劑在肺泡中的氣體濃度下降速率愈快，則表示：",
    "o": [
-    "⽣物轉換速率愈快",
-    "⿇醉之恢復愈快",
-    "溶解度愈⼤",
-    "⿇醉劑之重分布"
+    "生物轉換速率愈快",
+    "麻醉之恢復愈快",
+    "溶解度愈大",
+    "麻醉劑之重分布"
    ],
    "a": 1,
    "exp": "✅ (B) 停止給予吸入性麻醉劑後，肺泡分壓下降愈快，愈有利於麻醉劑從血液與腦組織移出，通常甦醒也愈快。\n❌ (A) 肺泡濃度下降主要反映呼出清除，不能據此推定肝臟代謝加快。\n❌ (C) 血液溶解度高通常會增加體內儲存量，使洗出較慢。\n❌ (D) 重分布描述藥物在組織間移動，無法單獨代表肺泡濃度下降的臨床意義。\n📚 出處：吸入麻醉藥動力學－肺泡分壓、洗出與甦醒"
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列何者無法阻斷神經肌⾁接合處終板電位的產⽣？",
+   "q": "下列何者無法阻斷神經肌肉接合處終板電位的產生？",
    "o": [
     "succinylcholine",
     "pancuronium",
@@ -271,12 +271,12 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "有關scopolamine的使⽤，下列何者正確？",
+   "q": "有關scopolamine的使用，下列何者正確？",
    "o": [
-    "為⻑效型藥物",
+    "為長效型藥物",
     "可治療因motion sickness引起的嘔吐",
-    "主要作⽤為拮抗α2-受體",
-    "最常⽤於貓"
+    "主要作用為拮抗α2-受體",
+    "最常用於貓"
    ],
    "a": 1,
    "exp": "✅ (B) Scopolamine 阻斷中樞毒蕈鹼受體，減弱前庭系統傳往嘔吐中樞的訊號，因此可防治動暈引起的噁心、嘔吐。\n❌ (A) 長時間作用可由經皮貼片持續釋藥達成，不能把所有劑型一概歸為長效。\n❌ (C) 主要標的是毒蕈鹼型乙醯膽鹼受體，與 α₂ 受體不同。\n❌ (D) 其用途取決於前庭性嘔吐的機轉，沒有「最常用於貓」的物種限定。\n📚 出處：止吐藥理－前庭膽鹼訊號；[scopolamine 貼片仿單](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/017874Orig1s052lbl.pdf)"
@@ -285,11 +285,11 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為β1-腎上腺素性受體活化後之主要藥理作⽤？",
+   "q": "下列何者為β1-腎上腺素性受體活化後之主要藥理作用？",
    "o": [
     "散瞳",
     "抑制唾液分泌",
-    "增加⼼跳速率",
+    "增加心跳速率",
     "抑制肝醣分解"
    ],
    "a": 2,
@@ -299,11 +299,11 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為經⼝投予phenylephrine之主要臨床⽤途？",
+   "q": "下列何者為經口投予phenylephrine之主要臨床用途？",
    "o": [
-    "解除⿐黏膜充⾎",
-    "治療腦性⾼⾎壓",
-    "治療鬱⾎性⼼衰竭",
+    "解除鼻黏膜充血",
+    "治療腦性高血壓",
+    "治療鬱血性心衰竭",
     "收縮瞳孔治療青光眼"
    ],
    "a": 0,
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列治療⾼⾎壓的藥物，何者之作⽤機制為刺激腦幹神經細胞α2接受器，因⽽降低交感神經活性？",
+   "q": "下列治療高血壓的藥物，何者之作用機制為刺激腦幹神經細胞α2接受器，因而降低交感神經活性？",
    "o": [
     "reserpine",
     "prazosin",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列何者會抑制鈣離⼦流入⼼臟傳導系統的細胞？",
+   "q": "下列何者會抑制鈣離子流入心臟傳導系統的細胞？",
    "o": [
     "amiodarone",
     "atenolol",
@@ -340,7 +340,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為鈣離⼦阻斷劑，且能使⾎管平滑肌擴張？",
+   "q": "下列何者為鈣離子阻斷劑，且能使血管平滑肌擴張？",
    "o": [
     "amlodipine",
     "minoxidil",
@@ -354,12 +354,12 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為使⽤enalapril後之主要藥理作⽤？",
+   "q": "下列何者為使用enalapril後之主要藥理作用？",
    "o": [
-    "增加⼼肌收縮⼒",
+    "增加心肌收縮力",
     "促進腎素（renin）分泌",
-    "擴張靜脈及⼩動脈",
-    "利尿⽽消除肺部積⽔"
+    "擴張靜脈及小動脈",
+    "利尿而消除肺部積水"
    ],
    "a": 2,
    "exp": "✅ (C) Enalapril 的活性代謝物抑制血管張力素轉換酶，減少血管張力素 II 生成，使靜脈及小動脈舒張，降低前負荷與後負荷。\n❌ (A) Enalapril 沒有直接增強心肌收縮力的作用。\n❌ (B) 腎素可因負回饋減弱而升高，這是後續反應。\n❌ (D) 醛固酮減少可減輕鈉水滯留，但直接利尿消除肺水腫並非主要作用。\n📚 出處：心血管藥理學－ACE 抑制劑與腎素－血管張力素系統"
@@ -368,12 +368,12 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Chlorothiazide利尿劑主要作⽤於腎⼩管的那個部位？",
+   "q": "Chlorothiazide利尿劑主要作用於腎小管的那個部位？",
    "o": [
-    "近曲⼩管（proximal tubule）",
+    "近曲小管（proximal tubule）",
     "收集管（collecting tubule）",
-    "亨利⽒環上昇端（ascending limb of the loop of Henle）",
-    "遠曲⼩管（distal tubule）"
+    "亨利氏環上昇端（ascending limb of the loop of Henle）",
+    "遠曲小管（distal tubule）"
    ],
    "a": 3,
    "exp": "✅ (D) Chlorothiazide 屬 thiazide 類，在遠曲小管前段抑制 Na⁺/Cl⁻ 共運輸，使鈉、氯與水的排出量增加。\n❌ (A) 近曲小管是碳酸酐酶抑制劑的主要作用位置。\n❌ (B) 收集管是醛固酮拮抗劑與上皮鈉通道阻斷劑的主要作用位置。\n❌ (C) 亨利氏環粗上昇支是環利尿劑的主要作用位置。\n📚 出處：腎臟藥理學－利尿劑的腎元作用部位"
@@ -382,7 +382,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "使⽤下列何種利尿劑可能引發⾼⾎鉀之副作⽤？",
+   "q": "使用下列何種利尿劑可能引發高血鉀之副作用？",
    "o": [
     "bumetanide",
     "ethacrynic acid",
@@ -396,7 +396,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列何者作⽤於亨利⽒環上昇端？",
+   "q": "下列何者作用於亨利氏環上昇端？",
    "o": [
     "ethacrynic acid",
     "amiloride",
@@ -410,7 +410,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列何者之作⽤機制主要為抑制碳酸酐酶？",
+   "q": "下列何者之作用機制主要為抑制碳酸酐酶？",
    "o": [
     "acetazolamide",
     "aminophylline",
@@ -424,10 +424,10 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是ranitidine促進胃腸蠕動的作⽤機轉？",
+   "q": "下列何者是ranitidine促進胃腸蠕動的作用機轉？",
    "o": [
     "刺激腸道神經",
-    "抑制⼄醯膽鹼酯酶（acetylcholinesterase）",
+    "抑制乙醯膽鹼酯酶（acetylcholinesterase）",
     "阻斷組織胺（histamine）受體",
     "阻斷多巴胺（dopamine）受體"
    ],
@@ -438,7 +438,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列影響腸胃功能的藥物中，何者最容易引起尿液滯留的副作⽤？",
+   "q": "下列影響腸胃功能的藥物中，何者最容易引起尿液滯留的副作用？",
    "o": [
     "cimetidine",
     "misoprostol",
@@ -452,7 +452,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列何者經⼝投予⽝後，可能會導致糞便呈現⿊⾊？",
+   "q": "下列何者經口投予犬後，可能會導致糞便呈現黑色？",
    "o": [
     "bismuth subsalicylate",
     "misoprostol",
@@ -466,7 +466,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不具⽌吐作⽤？",
+   "q": "下列何者不具止吐作用？",
    "o": [
     "dolasetron",
     "droperidol",
@@ -479,7 +479,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列⽀氣管擴張劑何者屬於非選擇性β-受體致效劑（nonselective β-receptor agonists）？",
+   "q": "下列支氣管擴張劑何者屬於非選擇性β-受體致效劑（nonselective β-receptor agonists）？",
    "o": [
     "ephedrine",
     "isoetharine",
@@ -493,7 +493,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀種鴉片類藥物之鎮咳作⽤遠⼤於鎮痛作⽤？",
+   "q": "下列那一種鴉片類藥物之鎮咳作用遠大於鎮痛作用？",
    "o": [
     "codeine",
     "fentanyl",
@@ -507,7 +507,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物不具有鎮咳作⽤？",
+   "q": "下列何種藥物不具有鎮咳作用？",
    "o": [
     "hydrocodone",
     "butorphanol",
@@ -535,12 +535,12 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "貓因下列何種因素⽽需⼩⼼使⽤NSAIDs藥物？",
+   "q": "貓因下列何種因素而需小心使用NSAIDs藥物？",
    "o": [
     "無法排泄此類藥物",
-    "NSAIDs對⾎中蛋⽩具⾼度結合⼒，致使藥物半衰期很⻑，容易有藥物蓄積中毒情形",
-    "cytochrome p450及葡萄醛酸接合系統不⾜",
-    "P-醣蛋⽩質排除效率低"
+    "NSAIDs對血中蛋白具高度結合力，致使藥物半衰期很長，容易有藥物蓄積中毒情形",
+    "cytochrome p450及葡萄醛酸接合系統不足",
+    "P-醣蛋白質排除效率低"
    ],
    "a": 2,
    "exp": "✅ (C) 貓對部分藥物的肝臟代謝能力較低，尤其某些葡萄醛酸接合途徑受限，會延長部分 NSAIDs 的清除時間。不同 CYP 酵素的活性各異，不能概括為全面不足。\n❌ (A) 貓仍可排泄藥物，清除速率隨成分而異。\n❌ (B) 高蛋白結合也見於其他物種，單憑結合率無法判定半衰期。\n❌ (D) P-醣蛋白外排效率低並非此處主要的物種差異。\n📚 出處：貓的藥物代謝與葡萄醛酸接合；[ISFM／AAFP 貓長期使用 NSAIDs 指引](https://pmc.ncbi.nlm.nih.gov/articles/PMC11103309/)"
@@ -563,7 +563,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列何者主要作⽤於⾎清素的受體？",
+   "q": "下列何者主要作用於血清素的受體？",
    "o": [
     "atropine",
     "cloprostenol",
@@ -577,7 +577,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列何者具有⾎管擴張活性？",
+   "q": "下列何者具有血管擴張活性？",
    "o": [
     "bradykinin",
     "diphenhydramine",
@@ -591,7 +591,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可⽤於治療副甲狀腺功能低下症？",
+   "q": "下列何者可用於治療副甲狀腺功能低下症？",
    "o": [
     "dihydrotachysterol",
     "calcitonin",
@@ -605,7 +605,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下列何者因需在動物體內轉化後才具有活性，故應避免使⽤於貓？",
+   "q": "下列何者因需在動物體內轉化後才具有活性，故應避免使用於貓？",
    "o": [
     "prednisone",
     "prednisolone",
@@ -619,7 +619,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬⻑效型glucocorticoids？",
+   "q": "下列何者屬長效型glucocorticoids？",
    "o": [
     "hydrocortisone",
     "cortisone",
@@ -633,7 +633,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "⾁食獸因下列何種維⽣素被不飽和脂肪酸破壞⽽缺乏時，易發⽣脂肪組織炎？",
+   "q": "肉食獸因下列何種維生素被不飽和脂肪酸破壞而缺乏時，易發生脂肪組織炎？",
    "o": [
     "A",
     "B",
@@ -661,7 +661,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列何者含有動物體內⼤部分的鐵？",
+   "q": "下列何者含有動物體內大部分的鐵？",
    "o": [
     "globulin",
     "hemoglobin",
@@ -689,7 +689,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列何者之作⽤機制為抑制病毒的核糖核蛋⽩進入宿主細胞？",
+   "q": "下列何者之作用機制為抑制病毒的核糖核蛋白進入宿主細胞？",
    "o": [
     "amantadine",
     "zidovudine",
@@ -703,10 +703,10 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為idoxuridine的作⽤機制？",
+   "q": "下列何者為idoxuridine的作用機制？",
    "o": [
-    "防⽌病毒轉錄後的轉譯作⽤",
-    "終⽌病毒的DNA的合成",
+    "防止病毒轉錄後的轉譯作用",
+    "終止病毒的DNA的合成",
     "抑制神經胺酸酶",
     "抑制病毒脫殼"
    ],
@@ -716,7 +716,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "於產食性經濟動物屠宰前之停藥期間，主要由下列那⼀因素所決定？",
+   "q": "於產食性經濟動物屠宰前之停藥期間，主要由下列那一因素所決定？",
    "o": [
     "給藥之間隔",
     "給藥之途徑",
@@ -735,7 +735,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
     "細胞壁不完整",
     "細胞膜破裂",
     "DNA裂解",
-    "蛋⽩質胺基酸變異"
+    "蛋白質胺基酸變異"
    ],
    "a": 2,
    "exp": "✅ (C) Fluoroquinolones 抑制 DNA 迴旋酶及第四型拓樸異構酶，使已切開的細菌 DNA 無法正常重新接合，累積 DNA 斷裂。\n❌ (A) 細胞壁不完整是抑制肽聚醣合成的典型結果，例如 β-內醯胺類的作用。\n❌ (B) 直接破壞細胞膜通透性是多黏菌素等藥物的作用。\n❌ (D) 胺基醣苷類可引起轉譯誤讀；這與 fluoroquinolones 的 DNA 標的不同。\n📚 出處：抗菌藥理學－氟喹諾酮類與細菌拓樸異構酶"
@@ -744,7 +744,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀藥物為耐酸⽽可以⼝服給予之廣效性青黴素？",
+   "q": "下列那一藥物為耐酸而可以口服給予之廣效性青黴素？",
    "o": [
     "methicillin",
     "ticarcillin",
@@ -758,10 +758,10 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "單環內醯胺類（monobactams）藥物，主要使⽤於治療下列何種微⽣物之嚴重感染？",
+   "q": "單環內醯胺類（monobactams）藥物，主要使用於治療下列何種微生物之嚴重感染？",
    "o": [
-    "⾰蘭⽒陰性菌",
-    "⾰蘭⽒陽性菌",
+    "革蘭氏陰性菌",
+    "革蘭氏陽性菌",
     "黴漿菌",
     "原蟲"
    ],
@@ -772,7 +772,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "下列何者的作⽤機制與細菌核糖體30S次單位體無關？",
+   "q": "下列何者的作用機制與細菌核糖體30S次單位體無關？",
    "o": [
     "oxytetracycline",
     "neomycin",
@@ -800,7 +800,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "下列何種macrolides臨床上使⽤會造成⼼臟毒性？",
+   "q": "下列何種macrolides臨床上使用會造成心臟毒性？",
    "o": [
     "tilmicosin",
     "tylosin",
@@ -813,7 +813,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Carbadox劑量過⾼易引起保育豬⽣⻑遲緩、便秘、脫⽔等不良反應，其原因與下列何者有關？",
+   "q": "Carbadox劑量過高易引起保育豬生長遲緩、便秘、脫水等不良反應，其原因與下列何者有關？",
    "o": [
     "hypernatremia",
     "hypercalcemia",
@@ -841,7 +841,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列何項組合可⽤於治療由Rhodococcus equi引起⾺的肺炎？",
+   "q": "下列何項組合可用於治療由Rhodococcus equi引起馬的肺炎？",
    "o": [
     "clarithromycin+rifampin",
     "cefoxitin+clindamycin",
@@ -855,7 +855,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "某⽝服⽤某藥物後產⽣跛⾏、聽⼒受損、⽪膚發疹、蛋⽩尿及⾎液學檢查有BUN、creatinine增加情況，其最有可能為服⽤下列何種藥物中毒所致？",
+   "q": "某犬服用某藥物後產生跛行、聽力受損、皮膚發疹、蛋白尿及血液學檢查有BUN、creatinine增加情況，其最有可能為服用下列何種藥物中毒所致？",
    "o": [
     "macrolides",
     "lincosamides",
@@ -869,12 +869,12 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為vincristine毒殺腫瘤細胞的主要作⽤機制？",
+   "q": "下列何者為vincristine毒殺腫瘤細胞的主要作用機制？",
    "o": [
     "抑制胸腺嘧啶核苷酸合成酶（thymidylate synthase）",
     "抑制細胞有絲分裂紡錘體微管的形成",
     "抑制核糖核苷酸還原酶（ribonucleotide reductase）",
-    "抑制第⼆型拓樸異構酶（topoisomerase-II）"
+    "抑制第二型拓樸異構酶（topoisomerase-II）"
    ],
    "a": 1,
    "exp": "✅ (B) Vincristine 結合微管蛋白，抑制微管聚合，使有絲分裂紡錘體無法正常形成，細胞因而停在分裂中期。\n❌ (A) 抑制胸腺嘧啶核苷酸合成酶是 fluorouracil 活性代謝物的作用。\n❌ (C) 抑制核糖核苷酸還原酶是 hydroxyurea 的代表機轉。\n❌ (D) Etoposide 等藥作用於第二型拓樸異構酶，干擾 DNA 重新接合。\n📚 出處：腫瘤藥理學－長春花生物鹼與有絲分裂紡錘體"
@@ -883,9 +883,9 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "⽝隻使⽤cyclophosphamide，⽣物轉化產⽣acrolein最可能引起下列何種毒性？",
+   "q": "犬隻使用cyclophosphamide，生物轉化產生acrolein最可能引起下列何種毒性？",
    "o": [
-    "⼼肌病變",
+    "心肌病變",
     "肺纖維化",
     "膀胱炎",
     "神經病變"
@@ -897,11 +897,11 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Rimantadine抗病毒作⽤機制是：",
+   "q": "Rimantadine抗病毒作用機制是：",
    "o": [
     "抑制病毒顆粒組裝",
-    "⼲擾病毒合成蛋⽩質",
-    "⼲擾病毒合成DNA",
+    "干擾病毒合成蛋白質",
+    "干擾病毒合成DNA",
     "抑制reverse transcriptase"
    ],
    "a": 0
@@ -910,9 +910,9 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "⼤多數抗腫瘤藥物會影響骨髓的造⾎機能，原因為何？",
+   "q": "大多數抗腫瘤藥物會影響骨髓的造血機能，原因為何？",
    "o": [
-    "藥物促使腫瘤細胞轉移⾄骨髓",
+    "藥物促使腫瘤細胞轉移至骨髓",
     "藥物抑制骨髓細胞的分裂",
     "藥物殺死腫瘤細胞時釋放出毒性物質所致",
     "藥物引起的過敏性反應"
@@ -924,7 +924,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為抑菌性抗⽣素？",
+   "q": "下列何者為抑菌性抗生素？",
    "o": [
     "amoxicillin",
     "oxytetracycline",
@@ -938,7 +938,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下列何種抗菌劑為作⽤於30S核糖體次單位，且⼝服吸收差？",
+   "q": "下列何種抗菌劑為作用於30S核糖體次單位，且口服吸收差？",
    "o": [
     "paromomycin",
     "tylosin",
@@ -952,12 +952,12 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "為降低難溶性磺胺劑在泌尿系統中產⽣結⽯，下列處置何者錯誤？",
+   "q": "為降低難溶性磺胺劑在泌尿系統中產生結石，下列處置何者錯誤？",
    "o": [
-    "併⽤同類藥",
-    "供給充分⽔分",
+    "併用同類藥",
+    "供給充分水分",
     "降低尿液的pH值",
-    "併⽤NaHCO3"
+    "併用NaHCO3"
    ],
    "a": 2,
    "exp": "✅ (C) 多數磺胺劑是弱酸。降低尿液 pH 會增加較難溶的非離子型比例，使藥物更易析出結晶。\n❌ (A) 傳統複方在相同總劑量下分用數種磺胺劑，可降低各成分超過自身溶解度的機會。\n❌ (B) 充分供水可增加尿量、降低尿中藥物濃度。\n❌ (D) 碳酸氫鈉可使尿液鹼化，提高弱酸性磺胺劑的離子化比例與溶解度。\n📚 出處：獸醫抗菌藥理學－磺胺劑結晶尿與尿液酸鹼度"
@@ -966,7 +966,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為外寄⽣蟲殺滅劑？",
+   "q": "下列何者為外寄生蟲殺滅劑？",
    "o": [
     "naphazoline",
     "lodoxamide",
@@ -980,7 +980,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列何者⽤於噴灑於家⽤物及動物⾝上，以預防跳蚤之蟲卵、蛹及幼蟲發育為成體？",
+   "q": "下列何者用於噴灑於家用物及動物身上，以預防跳蚤之蟲卵、蛹及幼蟲發育為成體？",
    "o": [
     "methoprene",
     "methoxychlor",
@@ -1008,10 +1008,10 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "臨床上，對於貓分離出Malassezia spp.的外⽿道炎，下列何者為最佳醫療⽅案？",
+   "q": "臨床上，對於貓分離出Malassezia spp.的外耳道炎，下列何者為最佳醫療方案？",
    "o": [
-    "⼝服tacrolimus",
-    "肌⾁注射amphotericin B",
+    "口服tacrolimus",
+    "肌肉注射amphotericin B",
     "局部塗抹nystatin",
     "局部塗抹imiquimod"
    ],
@@ -1022,12 +1022,12 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為amphotericin B併⽤itraconazole的主要⽬的？",
+   "q": "下列何者為amphotericin B併用itraconazole的主要目的？",
    "o": [
     "不會進入體循環",
-    "皆為⼝服投藥⽅便且有加乘作⽤",
+    "皆為口服投藥方便且有加乘作用",
     "降低腎毒性",
-    "治療⽝和貓的腎上腺⽪質機能亢進症"
+    "治療犬和貓的腎上腺皮質機能亢進症"
    ],
    "a": 2,
    "exp": "✅ (C) 在適合的療程中，以 itraconazole 併用或接續治療，可減少所需的 amphotericin B 累積量，因而降低腎損傷風險。\n❌ (A) 口服 itraconazole 可被吸收，靜脈給予 amphotericin B 更會直接進入體循環。\n❌ (B) Amphotericin B 口服吸收很差，全身性感染通常須注射，也不能一概認定併用有加乘效果。\n❌ (D) 此組合用於黴菌感染，沒有以治療腎上腺皮質機能亢進為目的。\n📚 出處：全身性抗黴菌治療－amphotericin B 的累積劑量與腎毒性"
@@ -1036,7 +1036,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下列何者結合⾄DNA並⼲擾寄⽣蟲複製，可⽤於治療⽝焦蟲症？",
+   "q": "下列何者結合至DNA並干擾寄生蟲複製，可用於治療犬焦蟲症？",
    "o": [
     "dichlorophene",
     "clorsulon",
@@ -1064,7 +1064,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "Amphotericin B與黴菌細胞膜中何種固醇類的結合⼒特別強？",
+   "q": "Amphotericin B與黴菌細胞膜中何種固醇類的結合力特別強？",
    "o": [
     "tetrahymanol",
     "sitosterol",
@@ -1078,7 +1078,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為治療⽝隻慢性銅中毒的⾸選解毒劑？",
+   "q": "下列何者為治療犬隻慢性銅中毒的首選解毒劑？",
    "o": [
     "penicillamine",
     "sodium thiosulfate",
@@ -1092,7 +1092,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "Desferrioxamine緩慢的靜脈點滴注射⽤以治療下列何種⾦屬中毒？",
+   "q": "Desferrioxamine緩慢的靜脈點滴注射用以治療下列何種金屬中毒？",
    "o": [
     "鐵",
     "銅",
@@ -1122,8 +1122,8 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "type": "single",
    "q": "有關有機氯殺蟲劑的敘述，下列何者錯誤？",
    "o": [
-    "易溶於⽔親脂性",
-    "環境中殘留時間⻑",
+    "易溶於水親脂性",
+    "環境中殘留時間長",
     "易儲存於脂肪中",
     "幼齡動物較老年動物感受性強"
    ],

@@ -231,10 +231,10 @@ window.APP_EXAM_PAPERS['rad-112-1-rad1'] = {
    "type": "single",
    "q": "小明因車禍後腦著地，自此老是感覺視力模糊而看不清楚，醫師初步檢查眼睛的結構及運作並無問題，研判可能是視覺皮質受損，該皮質位於下列何處？",
    "o": [
-    "額葉（frontal lobe）",
-    "枕葉（occipital lobe）",
-    "頂葉（parietal lobe）",
-    "顳葉（temporal lobe）"
+    "額葉（frontal lobe）",
+    "枕葉（occipital lobe）",
+    "頂葉（parietal lobe）",
+    "顳葉（temporal lobe）"
    ],
    "a": 1,
    "exp": "✅ (B) 初級視覺皮質位於枕葉內側的距狀溝兩岸。即使眼球構造完好，這裡受損仍會影響視覺。\n❌ (A) 額葉有控制隨意運動及眼球掃視的區域。\n❌ (C) 頂葉參與體感覺與視空間處理，初級視覺訊息先到枕葉。\n❌ (D) 顳葉參與聽覺及視覺物體辨認，與初級視覺皮質的位置不同。\n📚 出處：大腦皮質功能定位與初級視覺皮質"

@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "校準耳罩型耳機（supra-aural earphone），需要用下列何種耦合器（coupler）？",
+   "q": "校準耳罩型耳機（supra-aural earphone），需要用下列何種耦合器（coupler）？",
    "o": [
     "2-cc coupler",
     "4-cc coupler",
@@ -33,10 +33,10 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "短暫音（click）呈現的時間（duration）與頻率的關係敘述何者正確？",
+   "q": "短暫音（click）呈現的時間（duration）與頻率的關係敘述何者正確？",
    "o": [
-    "時間越長頻率的特定性佳",
-    "能量最高的頻率為呈現時間的倒數",
+    "時間越長頻率的特定性佳",
+    "能量最高的頻率為呈現時間的倒數",
     "時間越短，頻譜集中於高頻",
     "時間越短，頻譜越寬"
    ],
@@ -46,12 +46,12 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列何種情況需要進行聽力檢查儀器校準？",
+   "q": "下列何種情況需要進行聽力檢查儀器校準？",
    "o": [
-    "更換耳機上的軟墊（cushion）時",
-    "耳機損壞需更新時",
-    "更換刺激音按鍵時",
-    "更換耳機的頭帶（head band）時"
+    "更換耳機上的軟墊（cushion）時",
+    "耳機損壞需更新時",
+    "更換刺激音按鍵時",
+    "更換耳機的頭帶（head band）時"
    ],
    "a": 1,
    "exp": "✅ (B) 即使是同型號，每副耳機的靈敏度仍可能不同。更換耳機後，須重新量測各頻率的輸出，確認與聽力計刻度相符。\n❌ (A) 換用原規格耳墊後應確認密合與狀況，通常無須因此重新校準整機。\n❌ (C) 更換刺激按鍵須檢查訊號能否正常啟閉，按鍵本身不負責聲電轉換。\n❌ (D) 更換同規格頭帶後應確認夾力，並未更換決定輸出靈敏度的耳機單體。\n📚 出處：聽力計與換能器的配對校準；[原廠使用手冊，校準與維護](https://www.oaktreeproducts.com/img/product/description/r27a-dd45%20user%20manual.pdf#page=47)"
@@ -60,11 +60,11 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "純音聽力檢查設備校準純音的起始-結束時間（rise-fall time）需使用何項設備？",
+   "q": "純音聽力檢查設備校準純音的起始-結束時間（rise-fall time）需使用何項設備？",
    "o": [
-    "頻率計算器（frequency counter）",
+    "頻率計算器（frequency counter）",
     "多用電表（multimeter）",
-    "數位示波器（digital oscilloscope）",
+    "數位示波器（digital oscilloscope）",
     "音壓計（sound level meter）"
    ],
    "a": 2,
@@ -102,12 +102,12 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "聽阻檢查設備（acoustic impedance devices）需校準的項目不包含下列何項？",
+   "q": "聽阻檢查設備（acoustic impedance devices）需校準的項目不包含下列何項？",
    "o": [
     "全諧和失真（total harmonic distortion）",
     "等同輸入噪音（equivalent input noise）",
-    "壓力（air pressure）",
-    "頻率準度（frequency accuracy）"
+    "壓力（air pressure）",
+    "頻率準度（frequency accuracy）"
    ],
    "a": 1,
    "exp": "✅ (B) 等同輸入噪音是將設備自身產生的噪音折算到輸入端，常用於評估助聽器的內部噪音。\n❌ (A) 探測音或反射刺激音若有過多諧波，會影響量測，因此須確認失真量。\n❌ (C) 鼓室圖以耳道壓力為橫軸，壓力系統的準確度須校準。\n❌ (D) 探測音及刺激音的實際頻率須符合設定值，因此要檢查頻率準度。\n📚 出處：聲導抗儀的探測音、刺激音與氣壓校準"
@@ -116,7 +116,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "在人耳可聽見的音域中，頭部相關轉換函數（head-related transfer function, HRTF）對於那個音域範圍的傳遞，影響較大？",
+   "q": "在人耳可聽見的音域中，頭部相關轉換函數（head-related transfer function, HRTF）對於那個音域範圍的傳遞，影響較大？",
    "o": [
     "超音波（ultrasound）",
     "低音頻的部分",
@@ -130,7 +130,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "根據美國國家標準局（ANSI）的定義，當兩個聲音之響度（loudness）與音調（pitch）都一樣時，人類仍可分辨其不同，最主要是靠以下何種聲音特質？",
+   "q": "根據美國國家標準局（ANSI）的定義，當兩個聲音之響度（loudness）與音調（pitch）都一樣時，人類仍可分辨其不同，最主要是靠以下何種聲音特質？",
    "o": [
     "音質（timbre）",
     "音長（decay）",
@@ -146,10 +146,10 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "type": "single",
    "q": "有關鼓膜的解剖描述何者錯誤？",
    "o": [
-    "鬆弛部包含有放射狀纖維（radial fibers）",
-    "鼓膜緊連槌骨柄（manubrium of malleus）",
-    "錐狀的頂部稱為鼓膜凸（umbo）",
-    "鼓膜由外向內凹陷呈錐狀"
+    "鬆弛部包含有放射狀纖維（radial fibers）",
+    "鼓膜緊連槌骨柄（manubrium of malleus）",
+    "錐狀的頂部稱為鼓膜凸（umbo）",
+    "鼓膜由外向內凹陷呈錐狀"
    ],
    "a": 0,
    "exp": "✅ (A) 排列整齊的放射狀及環狀纖維屬於鼓膜緊張部。鬆弛部缺少這種規則的纖維排列。\n❌ (B) 槌骨柄附著於鼓膜內面，會隨鼓膜振動。\n❌ (C) 槌骨柄末端將鼓膜牽向內側，形成錐尖，稱為鼓膜臍或鼓膜凸。\n❌ (D) 從外耳道觀看，鼓膜中央向中耳方向內陷，整體近似淺錐。\n📚 出處：鼓膜的緊張部、鬆弛部與鼓膜臍"
@@ -158,12 +158,12 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "根據方位辨識雙重理論（duplex theory of localization），當聲源頻率低於 2000 Hz 時，下列何者為主要聲源辨識的線索？",
+   "q": "根據方位辨識雙重理論（duplex theory of localization），當聲源頻率低於 2000 Hz 時，下列何者為主要聲源辨識的線索？",
    "o": [
-    "兩耳音量差（interaural level difference, ILD）",
-    "兩耳頻譜差（interaural spectral difference, ISD）",
-    "兩耳時間差（interaural time difference, ITD）",
-    "兩耳音量差與兩耳位相差"
+    "兩耳音量差（interaural level difference, ILD）",
+    "兩耳頻譜差（interaural spectral difference, ISD）",
+    "兩耳時間差（interaural time difference, ITD）",
+    "兩耳音量差與兩耳位相差"
    ],
    "a": 2,
    "exp": "✅ (C) 低頻聲容易繞過頭部，兩耳聲級相近。聽覺系統主要利用聲波抵達兩耳的時間差來判斷左右。\n❌ (A) 頭影造成的兩耳音量差在高頻較明顯。\n❌ (B) 頻譜形狀較常用於判斷上下與前後，並非雙重理論的主要低頻線索。\n❌ (D) 低頻的兩耳相位差可反映時間差，但音量差通常不是同等主要的線索。\n📚 出處：瑞利聲源定位雙重理論"
@@ -172,12 +172,12 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "具單一頻率的弦波（A）受另一相近頻率（B）改變振幅，頻譜分析的表現為何？",
+   "q": "具單一頻率的弦波（A）受另一相近頻率（B）改變振幅，頻譜分析的表現為何？",
    "o": [
     "頻譜僅呈現為 2A-B",
-    "頻譜呈現三頻率為 A, A+B, A-B",
-    "頻譜僅呈現兩頻率為 2B+A, 2B-A",
-    "頻譜呈現三頻率為 2A-B, 2A+B, A-B"
+    "頻譜呈現三頻率為 A, A+B, A-B",
+    "頻譜僅呈現兩頻率為 2B+A, 2B-A",
+    "頻譜呈現三頻率為 2A-B, 2A+B, A-B"
    ],
    "a": 1,
    "exp": "✅ (B) 一般振幅調變會保留載波 A。載波與調變波 B 相乘再展開，會多出 A＋B 和 |A−B| 兩個邊帶。\n❌ (A) 2A−B 是三階交互調變可能產生的頻率，且選項漏了載波。\n❌ (C) 一般單音振幅調變的邊帶與載波相隔 B，並非 2B。\n❌ (D) 2A±B 以兩倍載波頻率為中心，與一般振幅調變的頻譜不同。\n📚 出處：單音振幅調變的載波、上下邊帶與積化和差"
@@ -186,12 +186,12 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "根據古典心理物理學方法（psychophysical methods），兩個聽能完全相同的人，可能會有不同的聽閾值，因為兩個人有不同的：",
+   "q": "根據古典心理物理學方法（psychophysical methods），兩個聽能完全相同的人，可能會有不同的聽閾值，因為兩個人有不同的：",
    "o": [
-    "偵測率（detectability）",
+    "偵測率（detectability）",
     "反應偏差（response bias）",
-    "失誤率（miss）",
-    "錯誤警報率（false alarm）"
+    "失誤率（miss）",
+    "錯誤警報率（false alarm）"
    ],
    "a": 1,
    "exp": "✅ (B) 微弱聲音聽不確定時，一人傾向答「有」，另一人要很確定才答「有」。即使感覺敏感度相同，測得的聽閾也可能不同。\n❌ (A) 偵測敏感度代表區分訊號與噪音的能力，題幹已設定兩人聽能相同。\n❌ (C) 失誤是有訊號卻答「無」，其比率會受反應準則影響。\n❌ (D) 錯誤警報是無訊號卻答「有」，也是反應準則影響的結果。\n📚 出處：心理物理測閾的反應偏差與決策準則"
@@ -214,12 +214,12 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "在低感覺音量（low sensation level）下，對於頻率差閾（frequency difference limen）之敘述，何者正確？",
+   "q": "在低感覺音量（low sensation level）下，對於頻率差閾（frequency difference limen）之敘述，何者正確？",
    "o": [
-    "2000 Hz 較 1000 Hz 區辨率差",
-    "超過 1000 Hz 以上頻率愈高愈容易區辨",
-    "200 Hz 以下最易區辨",
-    "500 Hz 至 1000 Hz 間最易區辨"
+    "2000 Hz 較 1000 Hz 區辨率差",
+    "超過 1000 Hz 以上頻率愈高愈容易區辨",
+    "200 Hz 以下最易區辨",
+    "500 Hz 至 1000 Hz 間最易區辨"
    ],
    "a": 0,
    "exp": "✅ (A) 以 Hz 表示頻率差閾時，在相同的低感覺位準下，2000 Hz 通常比 1000 Hz 需要更大的頻率變化，才能聽出音高不同。\n❌ (B) 頻率升高時，能察覺的最小頻差通常會增大。\n❌ (C) 低於 200 Hz 不代表差閾一定最小，尤其接近聽閾時，音高更難判斷。\n❌ (D) 最小差閾的位置受感覺位準及刺激條件影響，不能固定指定為 500 至 1000 Hz。\n📚 出處：純音頻率差閾與感覺位準；[Wier 等人的頻率辨別研究](https://pubmed.ncbi.nlm.nih.gov/833369/)"
@@ -228,12 +228,12 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "聽覺系統對訊號之敏感度受時長（duration）的影響，何項敘述錯誤？",
+   "q": "聽覺系統對訊號之敏感度受時長（duration）的影響，何項敘述錯誤？",
    "o": [
-    "低頻率比起高頻率的訊號需要較長的時長",
-    "相同時長下，低頻率比高頻率需要較高的強度",
-    "相同頻率時，時長與強度成正比",
-    "低音量下，增加時長可提高偵測的容易度"
+    "低頻率比起高頻率的訊號需要較長的時長",
+    "相同時長下，低頻率比高頻率需要較高的強度",
+    "相同頻率時，時長與強度成正比",
+    "低音量下，增加時長可提高偵測的容易度"
    ],
    "a": 2,
    "exp": "✅ (C) 固定頻率下，在聽覺時間整合的範圍內，延長短音通常會降低偵測所需的強度，兩者並非成正比。\n❌ (A) 低頻的每一週期較長，若要包含相同週期數，刺激必須持續較久。\n❌ (B) 以低頻與人耳較敏感的中高頻相比，相同時長的低頻短音通常需要較高聲壓才聽得到。\n❌ (D) 微弱短音持續較久，可讓聽覺系統累積更多訊息，提高偵測機會。\n📚 出處：短音偵測的時間整合與強度閾值"
@@ -242,11 +242,11 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "關於聽覺神經纖維（auditory nerve fibers）的敘述，下列何者錯誤？",
+   "q": "關於聽覺神經纖維（auditory nerve fibers）的敘述，下列何者錯誤？",
    "o": [
-    "依照頻譜組織分布（tonotopic organization）的特性排列",
+    "依照頻譜組織分布（tonotopic organization）的特性排列",
     "將聲音以神經電波（neural spikes）的方式，傳至耳蝸神經核（cochlear nucleus）",
-    "將聲音由機械能（mechanical energy），轉換為電生理訊號（electrical signal）",
+    "將聲音由機械能（mechanical energy），轉換為電生理訊號（electrical signal）",
     "屬於第八對腦神經"
    ],
    "a": 2,
@@ -256,7 +256,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "根據韋伯定理（Weber-Fechner law），當頻率（f）介於 600 Hz 到 2000 Hz 之間，差異頻率與頻率的比率（△f / f）為：",
+   "q": "根據韋伯定理（Weber-Fechner law），當頻率（f）介於 600 Hz 到 2000 Hz 之間，差異頻率與頻率的比率（△f / f）為：",
    "o": [
     "1 Hz",
     "10 Hz",
@@ -284,12 +284,12 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "關於訊號偵測理論（theory of signal detection, TSD）的四種可能結果，下列何者不包括在內？",
+   "q": "關於訊號偵測理論（theory of signal detection, TSD）的四種可能結果，下列何者不包括在內？",
    "o": [
-    "命中率（hit）",
-    "反應率（reaction）",
-    "失誤率（miss）",
-    "正確拒絕率（correct rejection）"
+    "命中率（hit）",
+    "反應率（reaction）",
+    "失誤率（miss）",
+    "正確拒絕率（correct rejection）"
    ],
    "a": 1,
    "exp": "✅ (B) 訊號偵測理論將「實際有無訊號」與「回答有無訊號」交叉成四種結果。「反應」未區分實際狀態，並非其中一類。\n❌ (A) 有訊號且回答「有」，屬於命中。\n❌ (C) 有訊號卻回答「無」，屬於失誤或漏報。\n❌ (D) 無訊號且回答「無」，屬於正確拒絕。無訊號卻回答「有」則是錯誤警報。\n📚 出處：訊號偵測理論的四格決策表"
@@ -300,9 +300,9 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "type": "single",
    "q": "聲波在內耳的那一個階段，開始轉變為在液體波動的機械能？",
    "o": [
-    "在鐙骨底部（stapes footplate）與卵圓窗（oval window）相連接處",
+    "在鐙骨底部（stapes footplate）與卵圓窗（oval window）相連接處",
     "透過纖毛細胞開始",
-    "由鐙骨底部（stapes footplate）與圓窗（round window）相連接處",
+    "由鐙骨底部（stapes footplate）與圓窗（round window）相連接處",
     "由耳蝸的蝸孔（helicotrema）以上"
    ],
    "a": 0,
@@ -314,10 +314,10 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "type": "single",
    "q": "聽覺系統受寬頻白高斯噪音（wide band white Gaussian noise）遮蔽下，對於偵測純音訊號的敘述何者正確？",
    "o": [
-    "純音的頻率愈高所需訊雜比愈高",
-    "低遮蔽訊號音量時高頻率與低頻率的訊雜比相等",
-    "純音的頻率愈低所需要的訊雜比愈高",
-    "高遮蔽訊號音量時高頻率與低頻率的訊雜比相等"
+    "純音的頻率愈高所需訊雜比愈高",
+    "低遮蔽訊號音量時高頻率與低頻率的訊雜比相等",
+    "純音的頻率愈低所需要的訊雜比愈高",
+    "高遮蔽訊號音量時高頻率與低頻率的訊雜比相等"
    ],
    "a": 0,
    "exp": "✅ (A) 白噪音每 Hz 的功率相同。高頻聽覺濾波器通常較寬，通過的噪音較多，因此純音要高出噪音頻譜位準更多才聽得到。\n❌ (B) 降低遮蔽音量不會使各頻率的濾波器頻寬相等。\n❌ (C) 低頻濾波器通常較窄，納入的遮蔽噪音較少，方向相反。\n❌ (D) 提高遮蔽音量也無法使高、低頻的臨界比一律相等。\n📚 出處：寬頻噪音遮蔽下的純音臨界比與聽覺濾波器"
@@ -326,7 +326,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "中心頻率為 1000 Hz 之窄頻噪音音強為 65 dB SPL，使用聲壓計以 A 刻度測量值為：",
+   "q": "中心頻率為 1000 Hz 之窄頻噪音音強為 65 dB SPL，使用聲壓計以 A 刻度測量值為：",
    "o": [
     "25 dB SPL",
     "25 dBA",
@@ -340,12 +340,12 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "聽覺系統對頻譜差異的處理能力，下列何項錯誤？",
+   "q": "聽覺系統對頻譜差異的處理能力，下列何項錯誤？",
    "o": [
-    "小量頻譜差異在高頻率區域之辨識能力佳",
-    "小量頻譜差異在低頻率區域之辨識能力佳",
-    "在複雜頻（complex tone）的頻譜辨識可能察覺不存在於組成頻譜中之頻率",
-    "頻率的差異察覺會受到訊息的週期數影響"
+    "小量頻譜差異在高頻率區域之辨識能力佳",
+    "小量頻譜差異在低頻率區域之辨識能力佳",
+    "在複雜頻（complex tone）的頻譜辨識可能察覺不存在於組成頻譜中之頻率",
+    "頻率的差異察覺會受到訊息的週期數影響"
    ],
    "a": 0,
    "exp": "✅ (A) 若以相同 Hz 的微小頻差比較，高頻區的聽覺濾波器通常較寬，細小頻譜差異反而較難分開。\n❌ (B) 較低頻區的濾波器通常較窄，有助於分辨相鄰的頻率成分。\n❌ (C) 諧波的共同週期可使人聽出缺失基頻的音高，即使頻譜中沒有該基頻成分。\n❌ (D) 短音所含週期過少會使音高線索較弱，影響頻率辨別。\n📚 出處：聽覺頻率解析度、缺失基頻與音高辨別"
@@ -354,11 +354,11 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "聽覺系統對兩不同音頻的非線性（nonlinear）產出音頻最敏感者為：",
+   "q": "聽覺系統對兩不同音頻的非線性（nonlinear）產出音頻最敏感者為：",
    "o": [
-    "頻率相減（difference tone）",
+    "頻率相減（difference tone）",
     "第一諧頻（first harmonic）",
-    "頻率立方體差（cubic-difference tone）",
+    "頻率立方體差（cubic-difference tone）",
     "第二諧頻（second harmonic）"
    ],
    "a": 2,
@@ -370,10 +370,10 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "type": "single",
    "q": "所謂的共同調變遮蔽釋放（comodulation masking release）指的是：",
    "o": [
-    "相同頻率調變（frequency modulation）的方式增加訊號偵測的線索",
-    "相同振幅調變包絡（amplitude-modulated envelope）使目標和線索容易偵測",
-    "相異振幅調變包絡使目標和線索容易偵測",
-    "相異頻率調變的方式增加訊號偵測的線索"
+    "相同頻率調變（frequency modulation）的方式增加訊號偵測的線索",
+    "相同振幅調變包絡（amplitude-modulated envelope）使目標和線索容易偵測",
+    "相異振幅調變包絡使目標和線索容易偵測",
+    "相異頻率調變的方式增加訊號偵測的線索"
    ],
    "a": 1,
    "exp": "✅ (B) 不同頻帶的遮蔽噪音若以相同節奏變強、變弱，聽者可利用共同低谷，辨認目標頻帶中額外出現的訊號。\n❌ (A) 共同變化的是遮蔽音的振幅包絡，無須改變其瞬時頻率。\n❌ (C) 各帶包絡若彼此無關，就缺少預測目標頻帶噪音起伏的線索。\n❌ (D) 不同的頻率調變不會提供題目所指的共同振幅起伏。\n📚 出處：共同調變遮蔽釋放與跨頻帶包絡線索"
@@ -382,7 +382,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "遮蔽訊號頻率可遮蔽更高頻率多過於較低的頻率的現象是：",
+   "q": "遮蔽訊號頻率可遮蔽更高頻率多過於較低的頻率的現象是：",
    "o": [
     "向上擴散遮蔽（upward spread of masking）",
     "音頻遮蔽（tonal masking）",
@@ -396,7 +396,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "雙耳聆聽耳機訊號，當雙耳間相位差超過 180°時，聲音的察覺為：",
+   "q": "雙耳聆聽耳機訊號，當雙耳間相位差超過 180°時，聲音的察覺為：",
    "o": [
     "在正後方位置",
     "在正前方位置",
@@ -409,7 +409,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "當兩個正弦波的開始位相（starting phase）相差 π，則這兩個正弦波的開始相位相差幾度？",
+   "q": "當兩個正弦波的開始位相（starting phase）相差 π，則這兩個正弦波的開始相位相差幾度？",
    "o": [
     "90°",
     "180°",
@@ -423,9 +423,9 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "定義一個正弦波的主要三元素，下列何者不包括在內？",
+   "q": "定義一個正弦波的主要三元素，下列何者不包括在內？",
    "o": [
-    "頻率（frequency）",
+    "頻率（frequency）",
     "週期（period）",
     "振幅（amplitude）",
     "開始相位（starting phase）"
@@ -437,7 +437,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "聲音壓力值（sound pressure level, SPL）之分貝數是指相對於多少壓力的單位（pascal, Pa）？（µ=micro-）",
+   "q": "聲音壓力值（sound pressure level, SPL）之分貝數是指相對於多少壓力的單位（pascal, Pa）？（µ=micro-）",
    "o": [
     "1 µPa",
     "2 µPa",
@@ -451,7 +451,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "人類聽覺的範圍在 1 單位到 100,000,000,000,000 單位的聲音響度之間，那麼，若以分貝（dB）表示，人類聽覺可以忍受的最大音量為：",
+   "q": "人類聽覺的範圍在 1 單位到 100,000,000,000,000 單位的聲音響度之間，那麼，若以分貝（dB）表示，人類聽覺可以忍受的最大音量為：",
    "o": [
     "1014 分貝",
     "10-14 分貝",
@@ -479,7 +479,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "請問純音聽閾值（pure-tone threshold）測試，聽力圖（audiogram）上，縱軸的單位是：",
+   "q": "請問純音聽閾值（pure-tone threshold）測試，聽力圖（audiogram）上，縱軸的單位是：",
    "o": [
     "dB",
     "dBA",
@@ -493,12 +493,12 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "內耳的何項解剖構造扮演柯氏器的鉀離子再循環至血管紋（stria vascularis）主要角色？",
+   "q": "內耳的何項解剖構造扮演柯氏器的鉀離子再循環至血管紋（stria vascularis）主要角色？",
    "o": [
     "基底膜（basilar membrane）",
-    "螺旋韌帶（spiral ligament）",
-    "雷氏膜（Reissner’s membrane）",
-    "螺旋緣（spiral limbus）"
+    "螺旋韌帶（spiral ligament）",
+    "雷氏膜（Reissner’s membrane）",
+    "螺旋緣（spiral limbus）"
    ],
    "a": 1,
    "exp": "✅ (B) 螺旋韌帶位於耳蝸外側壁，其纖維細胞參與鉀離子運輸，並與血管紋共同維持內淋巴的高鉀環境。\n❌ (A) 基底膜承載柯氏器，其主要作用是產生具有頻率選擇性的振動。\n❌ (C) 雷氏膜分隔前庭階與中階，維持兩側液體區隔。\n❌ (D) 螺旋緣位在耳蝸內側，為覆膜的附著處，並非題目所指的外側壁回收途徑。\n📚 出處：耳蝸外側壁的鉀離子循環與血管紋"
@@ -509,10 +509,10 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "type": "single",
    "q": "聲學的線性系統（linear system）指的是改變聲音之何種特性？",
    "o": [
-    "振幅和組成頻率之相位",
-    "頻率或倍數頻率組成",
+    "振幅和組成頻率之相位",
+    "頻率或倍數頻率組成",
     "時間組成",
-    "原頻率的倍數頻率及新頻率組成"
+    "原頻率的倍數頻率及新頻率組成"
    ],
    "a": 0,
    "exp": "✅ (A) 在一般線性時不變聲學系統中，每個輸入正弦成分仍以原頻率輸出，但其振幅可增減，相位也可偏移。\n❌ (B) 改變現有頻率或產生倍頻，不是這類系統對正弦波的作用。\n❌ (C) 僅說時間組成無法描述各頻率的增益。波形即使在時間上改變，仍可由振幅與相位變化說明。\n❌ (D) 若單一純音輸入後產生原本沒有的諧波，代表出現非線性失真。\n📚 出處：線性時不變系統的頻率響應"
@@ -521,7 +521,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "兩個起始相位為 0°的 500 Hz 與 1000 Hz 弦波經過多少時間後，即時相位（instantaneous phase）會相同？",
+   "q": "兩個起始相位為 0°的 500 Hz 與 1000 Hz 弦波經過多少時間後，即時相位（instantaneous phase）會相同？",
    "o": [
     "2 ms",
     "1.5 ms",
@@ -535,12 +535,12 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "有關 A 刻度分貝數加權（dBA）的敘述何者正確？",
+   "q": "有關 A 刻度分貝數加權（dBA）的敘述何者正確？",
    "o": [
-    "參考 40 dB SPL 的頻率曲線作為基準線",
-    "非常高頻率和低頻率的成分貢獻度低",
+    "參考 40 dB SPL 的頻率曲線作為基準線",
+    "非常高頻率和低頻率的成分貢獻度低",
     "與 dB HL 單位的定義相同，可互換",
-    "用以計算純音能量的單位"
+    "用以計算純音能量的單位"
    ],
    "a": 1,
    "exp": "✅ (B) A 加權對低頻與極高頻都給予衰減。同樣的未加權聲壓下，這些成分對總 dBA 讀值的貢獻較小。\n❌ (A) 設計依據與 40 phon 等響度曲線有關，只有在 1 kHz 時，40 phon 的參考純音才是 40 dB SPL。\n❌ (C) dB HL 的基準是各頻率的參考聽閾，與 A 加權曲線不同。\n❌ (D) dBA 表示加權聲壓位準，無法單憑它求出純音的總能量。\n📚 出處：A 頻率加權與等響度曲線"
@@ -551,10 +551,10 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "type": "single",
    "q": "血液供給最後供給耳蝸的血管為：",
    "o": [
-    "迷路動脈（labyrinthine artery）",
+    "迷路動脈（labyrinthine artery）",
     "共同耳蝸動脈（common cochlear artery）",
     "基底動脈（basilar artery）",
-    "螺旋蝸軸動脈（spiral modiolar artery）"
+    "螺旋蝸軸動脈（spiral modiolar artery）"
    ],
    "a": 3,
    "exp": "✅ (D) 螺旋蝸軸動脈沿蝸軸行走，再發出細小分支供應耳蝸各圈，是選項中最接近耳蝸組織的供血動脈。\n❌ (A) 迷路動脈進入內耳後還會分支，亦供應前庭系統。\n❌ (B) 共同耳蝸動脈是較上游的分支，之後才分出通往耳蝸的血管。\n❌ (C) 基底動脈屬更上游的椎基底動脈系統，未直接沿蝸軸供血。\n📚 出處：內耳血管分支與螺旋蝸軸動脈"
@@ -563,12 +563,12 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "有關高絲噪音（Gaussian noise）之敘述，下列何項正確？",
+   "q": "有關高絲噪音（Gaussian noise）之敘述，下列何項正確？",
    "o": [
-    "振幅強度變化機率為常態分布",
-    "模擬多數人說話時的噪音情境",
-    "頻率轉換變化機率呈現亂數變化",
-    "低頻噪音呈現較多能量"
+    "振幅強度變化機率為常態分布",
+    "模擬多數人說話時的噪音情境",
+    "頻率轉換變化機率呈現亂數變化",
+    "低頻噪音呈現較多能量"
    ],
    "a": 0,
    "exp": "✅ (A) 高斯噪音的定義是瞬時振幅服從常態分布。以零均值為例，接近零的振幅較常出現，極大的正、負振幅較少見。\n❌ (B) 多人同時說話形成多人語音噪音，定義取決於聲源。\n❌ (C) 高斯描述振幅的機率分布，並未規定頻率要如何隨機轉換。\n❌ (D) 低頻能量是否較多取決於功率頻譜，高斯噪音也可以有平坦的頻譜。\n📚 出處：噪音的振幅機率分布與功率頻譜"
@@ -577,10 +577,10 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下行神經的未跨傳橄欖耳蝸束（uncrossed olivocochlear bundle）之神經支配何者正確？",
+   "q": "下行神經的未跨傳橄欖耳蝸束（uncrossed olivocochlear bundle）之神經支配何者正確？",
    "o": [
     "直接支配於同側的內毛細胞上",
-    "內側橄欖核延伸的神經纖維少數支配內毛細胞",
+    "內側橄欖核延伸的神經纖維少數支配內毛細胞",
     "內側橄欖核的神經纖維未具髓鞘",
     "內側橄欖核延伸的神經纖維直接支配外毛細胞"
    ],
@@ -591,7 +591,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列那一解剖位置處理較高頻率訊號與雙耳間音量差異？",
+   "q": "下列那一解剖位置處理較高頻率訊號與雙耳間音量差異？",
    "o": [
     "外側上橄欖核（lateral superior olive）",
     "內側上橄欖核（medial superior olive）",
@@ -605,12 +605,12 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "內側膝狀體（medial geniculate body）的功能，不包括下列何者？",
+   "q": "內側膝狀體（medial geniculate body）的功能，不包括下列何者？",
    "o": [
     "強化對側的低頻訊息",
     "聲源定位",
-    "兩耳間強度差的處理",
-    "兩耳間時間差的處理"
+    "兩耳間強度差的處理",
+    "兩耳間時間差的處理"
    ],
    "a": 0,
    "exp": "✅ (A) 內側膝狀體是視丘的聽覺中繼核，接收多種頻率與雙耳訊息，沒有專門強化對側低頻的既定功能。\n❌ (B) 部分神經元對聲源方向有選擇性，可參與聲源定位。\n❌ (C) 改變兩耳的強度差，會改變部分內側膝狀體神經元的反應。\n❌ (D) 部分神經元對雙耳相位差敏感，可保留聲音抵達兩耳的時間線索。\n📚 出處：聽覺視丘的雙耳定位線索；[內側膝狀體神經元定位反應研究](https://pubmed.ncbi.nlm.nih.gov/3351575/)"
@@ -632,10 +632,10 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列關於 type I 聽神經元的描述何者正確？",
+   "q": "下列關於 type I 聽神經元的描述何者正確？",
    "o": [
     "一般 type II 神經元直徑較 type I 為大",
-    "稱為外螺旋纖維（outer spiral fiber）",
+    "稱為外螺旋纖維（outer spiral fiber）",
     "支配外毛細胞",
     "為雙極（bipolar）神經細胞"
    ],
@@ -646,9 +646,9 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下列關於螺旋神經節（spiral ganglion）的描述，何者正確？",
+   "q": "下列關於螺旋神經節（spiral ganglion）的描述，何者正確？",
    "o": [
-    "多數為偽單極（pseudo-monopolar）的神經元結構",
+    "多數為偽單極（pseudo-monopolar）的神經元結構",
     "5%為無髓鞘（unmyelinated）神經細胞",
     "70%為髓鞘神經細胞",
     "30%為雙極（bipolar）的神經元結構"
@@ -664,7 +664,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
     "內頸動脈通道（internal carotid artery canal）",
     "頸靜脈球（jugular bulb）",
     "耳蝸岬（cochlear promontory）",
-    "錐狀體隆起（pyramidal eminence）"
+    "錐狀體隆起（pyramidal eminence）"
    ],
    "a": 1,
    "exp": "✅ (B) 頸靜脈球位在鼓室底壁下方，兩者之間通常只隔著薄骨板，因此鼓室底壁又稱頸靜脈壁。\n❌ (A) 內頸動脈管主要與鼓室前壁相鄰。\n❌ (C) 耳蝸岬由耳蝸底圈向外隆起，位於鼓室內側壁。\n❌ (D) 錐狀隆起位於鼓室後壁，內藏鐙骨肌。\n📚 出處：鼓室各壁及其相鄰構造"
@@ -673,11 +673,11 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列有關下丘（inferior colliculus, IC）的敘述，何者錯誤？",
+   "q": "下列有關下丘（inferior colliculus, IC）的敘述，何者錯誤？",
    "o": [
-    "在 IC 只處理水平的方位辨識（localization）",
-    "在 IC 可以觀察到刺激-抑制（excitatory-inhibitory）反應",
-    "在 IC 可以觀察到刺激-刺激（excitatory- excitatory）反應",
+    "在 IC 只處理水平的方位辨識（localization）",
+    "在 IC 可以觀察到刺激-抑制（excitatory-inhibitory）反應",
+    "在 IC 可以觀察到刺激-刺激（excitatory- excitatory）反應",
     "IC 可以接收單耳（monaural）和雙耳（binaural）的訊息"
    ],
    "a": 0,
@@ -687,7 +687,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "根據聽覺行波理論（traveling wave theory），當高音頻聲音刺激內耳時，耳蝸基底膜（basilarmembrane）的最大位移（maximal displacement）會出現在何處？",
+   "q": "根據聽覺行波理論（traveling wave theory），當高音頻聲音刺激內耳時，耳蝸基底膜（basilarmembrane）的最大位移（maximal displacement）會出現在何處？",
    "o": [
     "靠近底圈（base）處",
     "靠近頂圈（apex）處",
@@ -701,9 +701,9 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "關於引起 auditory brainstem-evoked responses（ABR）所使用的刺激音，下列何者最適合？",
+   "q": "關於引起 auditory brainstem-evoked responses（ABR）所使用的刺激音，下列何者最適合？",
    "o": [
-    "250 ms 緩升緩降的複合音（complex sound）",
+    "250 ms 緩升緩降的複合音（complex sound）",
     "爆破音（tone burst）",
     "白噪音",
     "語言音素的基頻（fundamental frequency）"
@@ -715,12 +715,12 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "下列有關外側上橄欖核（lateral superior olive, LSO）的敘述，何者正確？",
+   "q": "下列有關外側上橄欖核（lateral superior olive, LSO）的敘述，何者正確？",
    "o": [
-    "LSO 對同側（ipsilateral）刺激通常呈抑制反應（inhibitory）",
-    "LSO 對同側（ipsilateral）刺激通常呈刺激反應（excitatory）",
-    "LSO 對對側（contralateral）刺激通常呈刺激反應（excitatory）",
-    "LSO 只接受雙耳（binaural）刺激不接受單耳（monaural）刺激"
+    "LSO 對同側（ipsilateral）刺激通常呈抑制反應（inhibitory）",
+    "LSO 對同側（ipsilateral）刺激通常呈刺激反應（excitatory）",
+    "LSO 對對側（contralateral）刺激通常呈刺激反應（excitatory）",
+    "LSO 只接受雙耳（binaural）刺激不接受單耳（monaural）刺激"
    ],
    "a": 1,
    "exp": "✅ (B) 同側耳蝸核的興奮性輸入會提高外側上橄欖核神經元的放電率，是比較兩耳音量的基礎。\n❌ (A) 典型迴路中，同側耳提供興奮輸入。\n❌ (C) 對側耳的訊號經梯形體內側核轉接後，通常對外側上橄欖核產生抑制。\n❌ (D) 單獨刺激同側耳就能引起反應，並不要求兩耳必須同時受刺激。\n📚 出處：外側上橄欖核的同側興奮與對側抑制"
@@ -729,11 +729,11 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "物理聲學始自於三個基本量（quantity），下列何者不包括在內？",
+   "q": "物理聲學始自於三個基本量（quantity），下列何者不包括在內？",
    "o": [
-    "功率（power）",
+    "功率（power）",
     "位移（displacement）",
-    "質量（mass）",
+    "質量（mass）",
     "時間（time）"
    ],
    "a": 0,
@@ -743,12 +743,12 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個結構不具有頻譜組織分布（tonotopic organization）之特性？",
+   "q": "下列那一個結構不具有頻譜組織分布（tonotopic organization）之特性？",
    "o": [
     "聽覺皮質（auditory cortex）",
     "外側丘系（lateral lemniscus）",
     "下丘（inferior colliculus）",
-    "外側膝狀體（lateral geniculate body）"
+    "外側膝狀體（lateral geniculate body）"
    ],
    "a": 3,
    "exp": "✅ (D) 外側膝狀體是視覺中繼核，神經元依視網膜位置排列。聽覺在視丘的中繼核是內側膝狀體。\n❌ (A) 初級聽覺皮質沿皮質表面形成特徵頻率梯度。\n❌ (B) 外側丘系及其相關聽覺核團會傳遞保有頻率排列的上行訊息。\n❌ (C) 下丘中央核依特徵頻率分層，相近頻率的神經元聚集在相近位置。\n📚 出處：上行聽覺路徑的頻率拓樸與視丘膝狀體"
@@ -757,12 +757,12 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "頻率（frequency）的定義：",
+   "q": "頻率（frequency）的定義：",
    "o": [
-    "每單位時間振動的次數",
-    "每單位質量所占的體積",
-    "每單位面積所承受之重量",
-    "每單位時間所消耗的功率"
+    "每單位時間振動的次數",
+    "每單位質量所占的體積",
+    "每單位面積所承受之重量",
+    "每單位時間所消耗的功率"
    ],
    "a": 0,
    "exp": "✅ (A) 頻率是單位時間內完成的振動週期數。若 0.5 秒振動 100 次，頻率就是 100÷0.5＝200 Hz。\n❌ (B) 體積除以質量是比體積，為密度的倒數。\n❌ (C) 重量是力，力除以面積得到壓力，單位為 Pa。\n❌ (D) 能量除以時間才是功率。功率再除以時間不會得到振動次數。\n📚 出處：週期運動的頻率定義與赫茲"
@@ -773,10 +773,10 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "type": "single",
    "q": "所謂雙耳聽覺（diotic listening）是指：",
    "o": [
-    "同一刺激音同時播放至兩耳",
-    "不同刺激音同時播放至兩耳",
-    "同一刺激音在不同時刻，分別播放至兩耳",
-    "不同刺激音，在不同時刻，分別播放至兩耳"
+    "同一刺激音同時播放至兩耳",
+    "不同刺激音同時播放至兩耳",
+    "同一刺激音在不同時刻，分別播放至兩耳",
+    "不同刺激音，在不同時刻，分別播放至兩耳"
    ],
    "a": 0,
    "exp": "✅ (A) Diotic listening 指兩耳同時接收相同波形，例如把同一段單聲道錄音以相同音量、相同相位送入左右耳機。\n❌ (B) 兩耳同時接收不同訊號稱為 dichotic listening。\n❌ (C) 分別在不同時刻播放，兩耳的刺激時間已不相同。\n❌ (D) 訊號內容和播放時間都不同，兩耳無法同時接收相同刺激。\n📚 出處：雙耳同訊號與雙耳分訊號聆聽"
@@ -785,11 +785,11 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "在中樞聽覺神經系統中，個別神經元的型態（morphology），不包含下列何者？",
+   "q": "在中樞聽覺神經系統中，個別神經元的型態（morphology），不包含下列何者？",
    "o": [
-    "叢狀細胞（bushy cells）",
-    "輪狀細胞（cartwheel cells）",
-    "放射狀細胞（stellate cells）",
+    "叢狀細胞（bushy cells）",
+    "輪狀細胞（cartwheel cells）",
+    "放射狀細胞（stellate cells）",
     "護膜細胞（cuticle cells）"
    ],
    "a": 3,
@@ -813,12 +813,12 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "有關傳入聽覺神經纖維（afferent auditory nerve fibers），下列敘述何者正確？",
+   "q": "有關傳入聽覺神經纖維（afferent auditory nerve fibers），下列敘述何者正確？",
    "o": [
-    "有 95%的傳入聽覺神經纖維，與內毛細胞以突觸（synapse）相連",
+    "有 95%的傳入聽覺神經纖維，與內毛細胞以突觸（synapse）相連",
     "與外毛細胞為一對一突觸",
     "具有大規模的側向抑制（lateral inhibition）",
-    "絕大多數均不具髓鞘（myelin sheath）"
+    "絕大多數均不具髓鞘（myelin sheath）"
    ],
    "a": 0,
    "exp": "✅ (A) 約九成至九成五的耳蝸傳入纖維屬第一型，主要與內毛細胞形成突觸，負責傳遞大部分聲音訊息。\n❌ (B) 一條第二型纖維可接收多個外毛細胞的輸入。\n❌ (C) 大規模側向抑制依賴神經迴路，並非周邊傳入纖維彼此連接的典型特性。\n❌ (D) 占多數的第一型纖維，其軸突大部分路段有髓鞘。\n📚 出處：內、外毛細胞的傳入神經支配"
@@ -827,7 +827,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "雙耳訊息處理在下列那一神經解剖構造為最低層次？",
+   "q": "雙耳訊息處理在下列那一神經解剖構造為最低層次？",
    "o": [
     "梯形體（trapezoid body）",
     "上橄欖複合體（superior olivary complex）",
@@ -841,12 +841,12 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "內耳的柯氏器（organ of Corti）質量變化的原因為：",
+   "q": "內耳的柯氏器（organ of Corti）質量變化的原因為：",
    "o": [
-    "內毛細胞（inner hair cells）和外毛細胞（outer hair cells）分布的數量差異",
-    "外毛細胞分布數量差異",
-    "支持細胞（supporting cells）分布數量差異",
-    "覆膜（tectorial membrane）厚度的增加"
+    "內毛細胞（inner hair cells）和外毛細胞（outer hair cells）分布的數量差異",
+    "外毛細胞分布數量差異",
+    "支持細胞（supporting cells）分布數量差異",
+    "覆膜（tectorial membrane）厚度的增加"
    ],
    "a": 2,
    "exp": "✅ (C) 柯氏器的質量包含毛細胞與周圍的支持組織。不同耳蝸位置的支持細胞數量與大小有差異，可造成局部組織質量改變。\n❌ (A) 內、外毛細胞的典型排列分別為一列與三列，兩類數量不同不足以解釋各位置的質量差。\n❌ (B) 只計算外毛細胞，會忽略占有相當體積的支持組織。\n❌ (D) 覆膜厚度會影響振動負載，不能直接用來推算柯氏器細胞組織本身的質量。\n📚 出處：柯氏器的支持細胞與耳蝸縱向構造差異"
@@ -855,10 +855,10 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "雙頻抑制（two-tone suppression）與特徵頻率（characteristic frequency, CF）關係說明何者錯誤？",
+   "q": "雙頻抑制（two-tone suppression）與特徵頻率（characteristic frequency, CF）關係說明何者錯誤？",
    "o": [
-    "特徵頻率的神經放電量會因為另一頻率之刺激音加入而下降",
-    "在低音量產生抑制的效果上，低於 CF 的訊號比高於 CF 的佳",
+    "特徵頻率的神經放電量會因為另一頻率之刺激音加入而下降",
+    "在低音量產生抑制的效果上，低於 CF 的訊號比高於 CF 的佳",
     "可證明耳蝸的非線性特色",
     "雙頻抑制可影響聽神經元的調音曲線（tuning curves）"
    ],
@@ -883,10 +883,10 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列何者沒有保護耳道（ear canal）的功能？",
+   "q": "下列何者沒有保護耳道（ear canal）的功能？",
    "o": [
     "耳垢（cerumen）",
-    "耳道內皮脂分泌的油脂（sebaceous oil）",
+    "耳道內皮脂分泌的油脂（sebaceous oil）",
     "耳道內的細毛（tiny hairs in the canal）",
     "耳膜（ear drum）"
    ],
@@ -897,12 +897,12 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "外耳（outer ear）的結構，不包括下列何者？",
+   "q": "外耳（outer ear）的結構，不包括下列何者？",
    "o": [
     "聽小骨（ossicles）",
     "耳殼（concha）",
     "耳道（ear canal）",
-    "耳廓（pinna）"
+    "耳廓（pinna）"
    ],
    "a": 0,
    "exp": "✅ (A) 槌骨、砧骨與鐙骨位於中耳鼓室，連接鼓膜與卵圓窗，因此應歸入中耳。\n❌ (B) 耳甲腔是耳廓中央通向耳道的凹陷，屬外耳。\n❌ (C) 外耳道從耳甲腔延伸至鼓膜，負責引導聲波。\n❌ (D) 耳廓是頭部外側可見的集音構造，屬外耳。\n📚 出處：外耳與中耳的解剖分界"
@@ -911,11 +911,11 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "耳咽管的功能之一，是使中耳腔內的壓力與外界的壓力可以達到平衡；下列那一個動作，無法使中耳腔內外壓力平衡？",
+   "q": "耳咽管的功能之一，是使中耳腔內的壓力與外界的壓力可以達到平衡；下列那一個動作，無法使中耳腔內外壓力平衡？",
    "o": [
     "掏耳朵",
     "打哈欠",
-    "嚼口香糖",
+    "嚼口香糖",
     "吞口水"
    ],
    "a": 0,
@@ -939,7 +939,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下列關於響度單位“sone＂與“phon＂的敘述，何者正確？",
+   "q": "下列關於響度單位“sone＂與“phon＂的敘述，何者正確？",
    "o": [
     "1 sone=10 phon",
     "1 sone=20 phon",
@@ -955,8 +955,8 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "type": "single",
    "q": "聽小骨（ossicular chain）的主要功能是：",
    "o": [
-    "補償（compensate）聲波由空氣傳遞至耳蝸的淋巴液的阻抗差異",
-    "平衡中耳腔內外的空氣壓力",
+    "補償（compensate）聲波由空氣傳遞至耳蝸的淋巴液的阻抗差異",
+    "平衡中耳腔內外的空氣壓力",
     "將耳道的積水排出",
     "支撐中耳結構，以防中耳塌陷"
    ],
@@ -967,12 +967,12 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "一個沒有耳廓（pinna）的人，在聽覺上可能造成什麼困難？",
+   "q": "一個沒有耳廓（pinna）的人，在聽覺上可能造成什麼困難？",
    "o": [
-    "無法聽見自己說話的聲音",
-    "無法聽見音樂",
+    "無法聽見自己說話的聲音",
+    "無法聽見音樂",
     "無法在聲場辨別音源的方位（localizing sound）",
-    "處於音量過高的吵雜的社交場合溝通有困難"
+    "處於音量過高的吵雜的社交場合溝通有困難"
    ],
    "a": 2
   },
@@ -980,10 +980,10 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列關於鐙骨肌（stapedius muscle）的描述何者錯誤？",
+   "q": "下列關於鐙骨肌（stapedius muscle）的描述何者錯誤？",
    "o": [
-    "一端與鐙骨的頸部相連",
-    "一端與錐狀突（pyramidal eminence）相連",
+    "一端與鐙骨的頸部相連",
+    "一端與錐狀突（pyramidal eminence）相連",
     "受到第五對腦神經所支配",
     "人體上最小的肌肉"
    ],
@@ -994,11 +994,11 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列那一項的中耳放大功能之效能最大？",
+   "q": "下列那一項的中耳放大功能之效能最大？",
    "o": [
-    "無阻抗（reactance）下的頻率共振效益",
+    "無阻抗（reactance）下的頻率共振效益",
     "鼓膜曲面（curved membrane）的機制",
-    "面積比例（area ratio）",
+    "面積比例（area ratio）",
     "聽小骨槓桿（ossicular lever）"
    ],
    "a": 2,
@@ -1008,12 +1008,12 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "有關內耳外淋巴液（perilymph）的敘述何者錯誤？",
+   "q": "有關內耳外淋巴液（perilymph）的敘述何者錯誤？",
    "o": [
     "存在於鼓室階與前庭階中",
-    "鈉離子濃度較鉀離子濃度高",
+    "鈉離子濃度較鉀離子濃度高",
     "是細胞外液體（extracellular fluid）",
-    "比內淋巴液的鉀離子濃度高"
+    "比內淋巴液的鉀離子濃度高"
    ],
    "a": 3,
    "exp": "✅ (D) 外淋巴液的鉀濃度較低。耳蝸中階內的內淋巴液才富含鉀離子，兩者的高低關係寫反了。\n❌ (A) 前庭階與鼓階均充滿外淋巴液，兩階在耳蝸頂端經蝸孔相通。\n❌ (B) 外淋巴液的主要陽離子是鈉，鈉濃度高於鉀濃度。\n❌ (C) 外淋巴液位在細胞外，其離子組成也接近典型細胞外液。\n📚 出處：內淋巴液與外淋巴液的位置及離子組成"
@@ -1036,7 +1036,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "關於剪切力（shearing force）作用於耳蝸的敘述何者正確？",
+   "q": "關於剪切力（shearing force）作用於耳蝸的敘述何者正確？",
    "o": [
     "基底膜與覆膜向上運動，外毛細胞朝向最長纖毛端傾倒而產生興奮",
     "基底膜與覆膜向上運動，內毛細胞朝向最短纖毛端傾倒而產生興奮",
@@ -1055,7 +1055,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
     "外毛細胞內的靜止電位（resting potential）為接近+70 mV",
     "內毛細胞內的靜止電位為接近-100 mV",
     "內毛與外毛細胞內的靜止電位相同",
-    "內淋巴的與身體其他部位的電位差為接近+80 mV"
+    "內淋巴的與身體其他部位的電位差為接近+80 mV"
    ],
    "a": 3,
    "exp": "✅ (D) 以外淋巴液為接近 0 mV 的參考，耳蝸中階內淋巴液約為＋80 mV，稱為耳蝸內電位，主要由血管紋維持。\n❌ (A) 外毛細胞內的靜止電位為負值，典型值約 −70 mV。\n❌ (B) 內毛細胞常見靜止電位約 −45 至 −60 mV，通常未達 −100 mV。\n❌ (C) 兩類毛細胞的典型靜止電位不同，外毛細胞一般較負。\n📚 出處：耳蝸內電位與毛細胞靜止膜電位"
@@ -1064,12 +1064,12 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "關於外毛細胞功能的敘述，下列何者錯誤？",
+   "q": "關於外毛細胞功能的敘述，下列何者錯誤？",
    "o": [
-    "細胞長度改變可能改變基底膜硬度",
-    "立體纖毛（stereocilia）與覆膜（tectorial membrane）相連接",
-    "外毛細胞的喪失會導致重度聽力損失",
-    "聲音刺激會導致外毛細胞的收縮或延展"
+    "細胞長度改變可能改變基底膜硬度",
+    "立體纖毛（stereocilia）與覆膜（tectorial membrane）相連接",
+    "外毛細胞的喪失會導致重度聽力損失",
+    "聲音刺激會導致外毛細胞的收縮或延展"
    ],
    "a": 2,
    "exp": "✅ (C) 單獨喪失外毛細胞主要使耳蝸失去主動增益，不能一概判定為重度聽損。殘存聽力也取決於內毛細胞與神經功能。\n❌ (A) 外毛細胞改變長度可改變柯氏器的機械負載，影響基底膜的有效剛性與振動。\n❌ (B) 外毛細胞最長一列立體纖毛的頂端與覆膜相連。\n❌ (D) 聲音引起膜電位變化，經運動蛋白 prestin 使細胞快速縮短或伸長。\n📚 出處：外毛細胞電動性與耳蝸主動放大"
@@ -1080,7 +1080,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "type": "single",
    "q": "顳骨的那一部分包含聽覺和平衡感覺器官及內聽道（internal auditory canal）？",
    "o": [
-    "鱗狀部（squamous portion）",
+    "鱗狀部（squamous portion）",
     "乳突部（mastoid portion）",
     "鼓室部（tympanic portion）",
     "岩部（petrous portion）"
@@ -1092,9 +1092,9 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "耳咽管的閉合與那條肌肉相關？",
+   "q": "耳咽管的閉合與那條肌肉相關？",
    "o": [
-    "腭咽肌（palatopharyngeus muscle）",
+    "腭咽肌（palatopharyngeus muscle）",
     "腭張肌（tensor palatini muscle）",
     "懸雍垂肌（uvulae muscle）",
     "腭舌肌（palatoglossus muscle）"
@@ -1106,7 +1106,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "耳蝸的血液供給為下列那一條血管？",
+   "q": "耳蝸的血液供給為下列那一條血管？",
    "o": [
     "小腦下前動脈（anterior inferior cerebellar artery）",
     "大腦前動脈（anterior cerebral artery）",
@@ -1120,7 +1120,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud1'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "人類內耳耳蝸血液循環，最為源頭之動脈血管為何？",
+   "q": "人類內耳耳蝸血液循環，最為源頭之動脈血管為何？",
    "o": [
     "labyrinthine artery",
     "basilar artery",

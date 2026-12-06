@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pt-112-1-pt6'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "針對冠狀動脈繞道手術病患術後，右肺下肺葉外側基支做姿位引流，其姿勢應為：",
+   "q": "針對冠狀動脈繞道手術病患術後，右肺下肺葉外側基支做姿位引流，其姿勢應為：",
    "o": [
     "左側臥，身體再向前傾45°，床尾抬高30°～45°",
     "右側臥，身體再向前傾45°，床尾抬高30°～45°",
@@ -779,7 +779,7 @@ window.APP_EXAM_PAPERS['pt-112-1-pt6'] = {
    "o": [
     "嬰幼兒綜合發展測驗（Comprehensive Developmental Inventory for Infants and Toddlers）",
     "阿爾伯塔嬰兒動作量表（Alberta Infant Motor Scale）",
-    "皮巴迪動作量表第二版（Peabody Developmental Motor Scale-second edition）",
+    "皮巴迪動作量表第二版（Peabody Developmental Motor Scale-second edition）",
     "粗大動作功能量表（Gross Motor Function Measure）"
    ],
    "a": 1,

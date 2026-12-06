@@ -735,7 +735,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "骨性牙本質（osteodentin）最常出現在下列何種結構中？",
+   "q": "骨性牙本質（osteodentin）最常出現在下列何種結構中？",
    "o": [
     "原生牙本質（primary dentin）",
     "繼生牙本質（secondary dentin）",
@@ -749,7 +749,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent1'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "牙本質形成時，微血管不會出現於下列何處？",
+   "q": "牙本質形成時，微血管不會出現於下列何處？",
    "o": [
     "牙本前質（predentin）",
     "造牙本質細胞層（odontoblastic layer）",

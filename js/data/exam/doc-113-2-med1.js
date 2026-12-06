@@ -192,7 +192,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
     "腭咽肌（palatopharyngeus）",
     "頸闊肌（platysma）",
     "鼓室張肌（tensor tympani）",
-    "莖突咽肌（stylopharyngeus）"
+    "莖突咽肌（stylopharyngeus）"
    ],
    "a": 2,
    "exp": "✅ (C) 鼓室張肌：與腭帆張肌同源自「第一咽弓」，因此都由三叉神經下頷支支配（兩者名稱皆含「張肌」正可幫助記憶）。\n❌ (A) 腭咽肌：源自第四咽弓，由迷走神經支配。\n❌ (B) 頸闊肌：源自第二咽弓，由顏面神經支配。\n❌ (D) 莖突咽肌：源自第三咽弓，由舌咽神經支配。\n📚 出處：Moore《Clinically Oriented Anatomy》第 9 版，咽弓衍生物章。"
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "上甲狀腺靜脈（superior thyroid vein）的血液，通常注入下列何者？",
+   "q": "上甲狀腺靜脈（superior thyroid vein）的血液，通常注入下列何者？",
    "o": [
     "外頸靜脈（external jugular vein）",
     "內頸靜脈（internal jugular vein）",

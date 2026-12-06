@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['nut-110-1-nut5'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列那一項不屬於 PRECEDE-PROCEDE 模式中的第二階段（流行病學的診斷）？",
+   "q": "下列那一項不屬於 PRECEDE-PROCEDE 模式中的第二階段（流行病學的診斷）？",
    "o": [
     "罹病率",
     "生育率",
@@ -413,9 +413,9 @@ window.APP_EXAM_PAPERS['nut-110-1-nut5'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "評估某社區慢性疾病防治計畫成效，若每年花費 150 萬元，對該社區 1,000 位民眾進行慢性病防治與介入，則每年將至少節省慢性疾病的醫療支出達 400 萬元。其所採取的評估方法，屬於下列何者？",
+   "q": "評估某社區慢性疾病防治計畫成效，若每年花費 150 萬元，對該社區 1,000 位民眾進行慢性病防治與介入，則每年將至少節省慢性疾病的醫療支出達 400 萬元。其所採取的評估方法，屬於下列何者？",
    "o": [
-    "成本利益分析（cost-benefit analysis）",
+    "成本利益分析（cost-benefit analysis）",
     "成本價值分析（cost-utility analysis）",
     "成本效益分析（cost-effectiveness analysis）",
     "成本最小值分析（cost-minimization analysis）"

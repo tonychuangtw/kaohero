@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt3'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列有關血清蛋白質濃度與其相對臨床意義的敘述，何者錯誤？",
+   "q": "下列有關血清蛋白質濃度與其相對臨床意義的敘述，何者錯誤？",
    "o": [
     "transferrin於急性感染時會上升",
     "ceruloplasmin於威爾森氏症會下降",
@@ -360,7 +360,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt3'] = {
     "存在於血腦障壁（blood-brain-barrier）上幫助葡萄糖運送",
     "需胰島素（insulin）協助葡萄糖運送入細胞",
     "可將果糖送入腸道細胞內",
-    "負責運送葡萄糖進入蘭氏小島β cells"
+    "負責運送葡萄糖進入蘭氏小島β cells"
    ],
    "a": 2,
    "exp": "✅ (C) GLUT5 是果糖專一轉運子，主要分布在腸道上皮細胞的頂端膜，負責將腸腔果糖送入腸道細胞；亦見於精子與腎臟。\n❌ (A) 血腦障壁葡萄糖運送主要由 GLUT1 負責，非 GLUT5。\n❌ (B) GLUT5 不依賴胰島素，屬於 facilitative 轉運；受胰島素調控的是 GLUT4。\n❌ (D) 胰島 β 細胞葡萄糖進入主要靠 GLUT2，屬胰島素非依賴性。\n📚 出處：Tietz Fundamentals of Clinical Chemistry 碳水化合物代謝章節「GLUT 家族」"
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt3'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是醣類中常見之三碳醛糖？",
+   "q": "下列何者是醣類中常見之三碳醛糖？",
    "o": [
     "fructose",
     "galactose",
@@ -385,8 +385,8 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt3'] = {
    "type": "single",
    "q": "下列敘述何者不能用來當作診斷患有糖尿病的依據？",
    "o": [
-    "甲女士糖化血色素 7.5 %",
-    "乙先生果糖胺 205 μmol/L",
+    "甲女士糖化血色素 7.5 %",
+    "乙先生果糖胺 205 μmol/L",
     "丙女士隨機採檢血漿葡萄糖 220 mg/dL",
     "丁先生口服葡萄糖耐量試驗（OGTT）2小時 13 mmol/L"
    ],

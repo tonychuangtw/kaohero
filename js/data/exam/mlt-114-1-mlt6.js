@@ -571,7 +571,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt6'] = {
    "o": [
     "peptone 和 carbohydrate 的比例是 5：1",
     "pH 指示劑是 bromothymol blue",
-    "若細菌能代謝 medium 中的醣類，則 medium 會從綠色轉黃色",
+    "若細菌能代謝 medium 中的醣類，則 medium 會從綠色轉黃色",
     "比 TSI agar 含有較低濃度的 peptone"
    ],
    "a": 0,
@@ -974,7 +974,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt6'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "伺機性真菌 Zygomycetes 科在顯微鏡下觀察可見到不分節菌絲（nonseptate hyphae）的孢子囊柄（sporangiophore），其下有假根長出，上有孢子囊（sporangium），則此菌屬最可能為下列何者？",
+   "q": "伺機性真菌 Zygomycetes 科在顯微鏡下觀察可見到不分節菌絲（nonseptate hyphae）的孢子囊柄（sporangiophore），其下有假根長出，上有孢子囊（sporangium），則此菌屬最可能為下列何者？",
    "o": [
     "Aspergillus",
     "Fusarium",

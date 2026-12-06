@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['nut-104-2-nut1'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "飢餓時，下列何者是增加血糖濃度最重要的酵素？",
+   "q": "飢餓時，下列何者是增加血糖濃度最重要的酵素？",
    "o": [
     "肝臟細胞之 glycogen phosphorylase",
     "肝臟細胞之 pyruvate kinase",

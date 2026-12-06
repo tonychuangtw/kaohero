@@ -529,7 +529,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "使用薄層層析法分離methionine、alanine、serine及leucine 四種胺基酸，若使用矽膠做為固定相，n-butanol-acetic acid-water（5:1:5）為移動相時，則此四種胺基酸何者Rf值最小？",
+   "q": "使用薄層層析法分離methionine、alanine、serine及leucine 四種胺基酸，若使用矽膠做為固定相，n-butanol-acetic acid-water（5:1:5）為移動相時，則此四種胺基酸何者Rf值最小？",
    "o": [
     "methionine",
     "alanine",
@@ -739,7 +739,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph2'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列關於生藥成分forskolin之敘述，何者錯誤？",
+   "q": "下列關於生藥成分forskolin之敘述，何者錯誤？",
    "o": [
     "屬於sesquiterpenoid類成分",
     "基原植物為Coleus forskohlii",
@@ -753,7 +753,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph2'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列生藥成分，何者具有兩個五碳環結構？",
+   "q": "下列生藥成分，何者具有兩個五碳環結構？",
    "o": [
     "d-camphor",
     "d-α-pinene",

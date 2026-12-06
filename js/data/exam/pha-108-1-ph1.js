@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是直接作⽤在serine/threonine kinase receptor？",
+   "q": "下列何者是直接作用在serine/threonine kinase receptor？",
    "o": [
     "ANP",
     "EGF",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Clonidine容易產⽣withdrawal hypertensive crisis，此作⽤的主要原因為何？",
+   "q": "Clonidine容易產生withdrawal hypertensive crisis，此作用的主要原因為何？",
    "o": [
     "降低alpha2-adrenoceptor表現量",
     "增加alpha1-adrenoceptor表現量",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "為篩檢⼈體內代謝酵素CYP3A4之活性，選⽤下列何種藥物當作指標最適當？",
+   "q": "為篩檢人體內代謝酵素CYP3A4之活性，選用下列何種藥物當作指標最適當？",
    "o": [
     "caffeine",
     "dextromethorphan",
@@ -77,10 +77,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "type": "single",
    "q": "下列敘述何者正確？",
    "o": [
-    "cefoxitin比起ceftazidime對格蘭⽒陰性菌更廣效",
+    "cefoxitin比起ceftazidime對格蘭氏陰性菌更廣效",
     "ceftazidime可有效治療綠膿桿菌",
-    "ceftazidime不會受到β-lactamase⽔解",
-    "ceftriaxone與ceftazidime在腎功能不佳的病⼈都需調整劑量使⽤"
+    "ceftazidime不會受到β-lactamase水解",
+    "ceftriaxone與ceftazidime在腎功能不佳的病人都需調整劑量使用"
    ],
    "a": 1,
    "exp": "✅ (B) ceftazidime 是少數具抗綠膿桿菌活性的第三代 cephalosporin，臨床上用於 Pseudomonas aeruginosa 感染。\n❌ (A) cefoxitin 屬第二代（cephamycin），對格蘭氏陰性菌的涵蓋不如第三代廣。\n❌ (C) ceftazidime 仍會被 ESBL 等 β-lactamase 水解。\n❌ (D) ceftriaxone 主要經膽汁排除，腎功能不佳時通常不需調整劑量。\n📚 出處：Katzung, Beta-Lactam Antibiotics"
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物不是因為直接造成細胞DNA損傷⽽毒殺癌細胞？",
+   "q": "下列何種藥物不是因為直接造成細胞DNA損傷而毒殺癌細胞？",
    "o": [
     "methotrexate",
     "doxorubicin",
@@ -105,10 +105,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "type": "single",
    "q": "有關抗腫瘤藥物cetuximab的敘述，下列何者錯誤？",
    "o": [
-    "是⼀種對抗EGFR的單株抗體⽤藥",
-    "適⽤於腫瘤基因RAS產⽣突變之病⼈",
-    "可與irinotecan併⽤於治療轉移性⼤腸直腸癌",
-    "可與放射線療法合併使⽤於治療局部性頭頸癌，但有極低比率（1%）可能造成病患猝死"
+    "是一種對抗EGFR的單株抗體用藥",
+    "適用於腫瘤基因RAS產生突變之病人",
+    "可與irinotecan併用於治療轉移性大腸直腸癌",
+    "可與放射線療法合併使用於治療局部性頭頸癌，但有極低比率（1%）可能造成病患猝死"
    ],
    "a": 1,
    "exp": "✅ (B) 本題選錯誤者。RAS 基因突變的大腸直腸癌病人使用 cetuximab 無效，臨床上僅用於 RAS 野生型（wild type）病人。\n❌ (A) cetuximab 確為抗 EGFR 的嵌合型單株抗體。\n❌ (C) 可與 irinotecan 併用治療轉移性大腸直腸癌。\n❌ (D) 併用放射治療於局部晚期頭頸癌，並有極低比率的猝死報告。\n📚 出處：Katzung, Targeted Therapy—Monoclonal Antibodies"
@@ -119,9 +119,9 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "type": "single",
    "q": "有關免疫檢查點抑制劑（immune checkpoint inhibitor），下列何者錯誤？",
    "o": [
-    "有針對腫瘤或免疫T細胞上受體作⽤之抑制劑",
+    "有針對腫瘤或免疫T細胞上受體作用之抑制劑",
     "avelumab與pembrolizumab皆可阻斷PD-1與PD-L1的結合",
-    "比起傳統化療藥物例如alkylating agents副作⽤⼩",
+    "比起傳統化療藥物例如alkylating agents副作用小",
     "belimumab可有效的阻斷T細胞上CD2的活化"
    ],
    "a": 3,
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可和黴菌細胞膜之麥⾓固醇（ergosterol）結合，造成細胞膜穿孔⽽達到殺菌作⽤？",
+   "q": "下列何者可和黴菌細胞膜之麥角固醇（ergosterol）結合，造成細胞膜穿孔而達到殺菌作用？",
    "o": [
     "amphotericin B",
     "caspofungin",
@@ -145,12 +145,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "免疫抑制劑cyclosporin A運⽤於器官移植，以防⽌排斥作⽤。下列敘述何者錯誤？",
+   "q": "免疫抑制劑cyclosporin A運用於器官移植，以防止排斥作用。下列敘述何者錯誤？",
    "o": [
-    "在T細胞內與cyclophilin結合成複合體，以抑制calcineurin作⽤",
-    "降低NF-AT轉錄因⼦之活性",
-    "增加IFN-γ之產⽣",
-    "可運⽤於⾃體免疫疾病（autoimmune disorders）"
+    "在T細胞內與cyclophilin結合成複合體，以抑制calcineurin作用",
+    "降低NF-AT轉錄因子之活性",
+    "增加IFN-γ之產生",
+    "可運用於自體免疫疾病（autoimmune disorders）"
    ],
    "a": 2,
    "exp": "✅ (C) 本題選錯誤者。cyclosporin A 抑制 IL-2 等細胞激素轉錄，會「減少」IFN-γ 的產生。\n❌ (A) 與 cyclophilin 結合後抑制 calcineurin，敘述正確。\n❌ (B) calcineurin 受抑後 NF-AT 無法去磷酸化入核，活性下降。\n❌ (D) 亦用於類風濕性關節炎、乾癬等自體免疫疾病。\n📚 出處：Katzung, Immunosuppressive Agents"
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列藥物何者可結合抗凝⾎藥物rivaroxaban，以緩解其過度抗凝⾎反應，減低出⾎之副作⽤？",
+   "q": "下列藥物何者可結合抗凝血藥物rivaroxaban，以緩解其過度抗凝血反應，減低出血之副作用？",
    "o": [
     "andexanet alfa",
     "protamine sulfate",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "使⽤下列何種降⾎脂藥物最有可能使⾎中HDL顯著增加？",
+   "q": "使用下列何種降血脂藥物最有可能使血中HDL顯著增加？",
    "o": [
     "niacin",
     "cholestyramine",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "陳先⽣腦下垂體⻑腺瘤（adenoma），且發現⾎中含⼤量之⽣⻑激素（growth hormone），經進⾏⼿術切除腺瘤後，仍發現⾎中⽣⻑激素濃度過⾼，此時給與下列何種藥物應可降低⽣⻑激素過度分泌的問題？",
+   "q": "陳先生腦下垂體長腺瘤（adenoma），且發現血中含大量之生長激素（growth hormone），經進行手術切除腺瘤後，仍發現血中生長激素濃度過高，此時給與下列何種藥物應可降低生長激素過度分泌的問題？",
    "o": [
     "atosiban",
     "conivaptan",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Methimazole可抑制下列何種機制，⽽達到抗甲狀腺功能亢進之作⽤？",
+   "q": "Methimazole可抑制下列何種機制，而達到抗甲狀腺功能亢進之作用？",
    "o": [
     "5'-deiodinase",
     "thyroid peroxidase",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列選擇性雌性素受體調節劑（selective estrogen receptor modulator）與其主要臨床⽤途之配對，何者正確？",
+   "q": "下列選擇性雌性素受體調節劑（selective estrogen receptor modulator）與其主要臨床用途之配對，何者正確？",
    "o": [
     "bazedoxifene－治療乳癌",
     "clomiphene－改善停經後症狀，例如：熱潮紅，失眠",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "含氨基之雙磷酸鹽類藥物（amino bisphosphonates），例如alendronate，可以藉由抑制下列何種機制⽽降低噬骨細胞（osteoclast）的活性？",
+   "q": "含氨基之雙磷酸鹽類藥物（amino bisphosphonates），例如alendronate，可以藉由抑制下列何種機制而降低噬骨細胞（osteoclast）的活性？",
    "o": [
     "farnesyl pyrophosphate synthase",
     "HMG-CoA reductase",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "針對抗利尿激素ADH受體拮抗藥物tolvaptan具有利尿作⽤，其主要作⽤在collecting tubule以⼲擾下列何種管道（channel）？",
+   "q": "針對抗利尿激素ADH受體拮抗藥物tolvaptan具有利尿作用，其主要作用在collecting tubule以干擾下列何種管道（channel）？",
    "o": [
     "aquaporin",
     "Na+",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Liddle's syndrome為⼀種顯性遺傳疾病，促進腎臟對鈉離⼦回收及鉀離⼦釋出，下列何種利尿劑最適合緩解此病症？",
+   "q": "Liddle's syndrome為一種顯性遺傳疾病，促進腎臟對鈉離子回收及鉀離子釋出，下列何種利尿劑最適合緩解此病症？",
    "o": [
     "amiloride",
     "spironolactone",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Eplerenone能降低⼼肌梗塞後輕中度⼼衰竭病⼈的死亡率，其作⽤機制為何？",
+   "q": "Eplerenone能降低心肌梗塞後輕中度心衰竭病人的死亡率，其作用機制為何？",
    "o": [
     "selective plasminogen inhibitor",
     "selective glycoprotein IIb/IIIa receptor blocker",
@@ -285,12 +285,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "有關強⼼配醣體⽑地黃之治療使⽤，下列何者正確？",
+   "q": "有關強心配醣體毛地黃之治療使用，下列何者正確？",
    "o": [
-    "可⽤於治療⼼衰竭或合併有Wolff-Parkinson-White syndrome和atrial fibrillation之病⼈",
-    "⽑地黃中毒時可先以flecainide抑制⼼律不整，再給digoxin immune fab",
-    "可⽤於治療⼼衰竭或⼼房顫動（atrial fibrillation）",
-    "治療⼼衰竭的安全有效治療劑量範圍很寬"
+    "可用於治療心衰竭或合併有Wolff-Parkinson-White syndrome和atrial fibrillation之病人",
+    "毛地黃中毒時可先以flecainide抑制心律不整，再給digoxin immune fab",
+    "可用於治療心衰竭或心房顫動（atrial fibrillation）",
+    "治療心衰竭的安全有效治療劑量範圍很寬"
    ],
    "a": 2,
    "exp": "✅ (C) digoxin 可用於心衰竭以及心房顫動的心室率控制。\n❌ (A) 合併 WPW 症候群的心房顫動禁用 digoxin，因抑制房室結傳導反而促使衝動走旁路，可能引發心室顫動。\n❌ (B) 中毒時禁用 class IC 的 flecainide；處置為矯正電解質、必要時給 digoxin immune Fab。\n❌ (D) digoxin 治療指數狹窄，安全範圍很窄而非很寬。\n📚 出處：Katzung, Drugs Used in Heart Failure"
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Ranolazine⽤於⼼絞痛治療的藥理機制為何？",
+   "q": "Ranolazine用於心絞痛治療的藥理機制為何？",
    "o": [
     "block late component of calcium channel",
     "block late component of sodium current",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "⻑期服⽤β-blockers治療⾼⾎壓，病⼈若突然停藥，常⾒的戒斷症狀為何？",
+   "q": "長期服用β-blockers治療高血壓，病人若突然停藥，常見的戒斷症狀為何？",
    "o": [
     "decreased intensity of angina",
     "bradycardia",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Fibrates可經由活化PPAR-α途徑增加三酸⽢油酯等的脂質分解，常⽤來治療⾼三酸⽢油酯⾎症（hypertriglyceridemia），其副作⽤不包括下列何者？",
+   "q": "Fibrates可經由活化PPAR-α途徑增加三酸甘油酯等的脂質分解，常用來治療高三酸甘油酯血症（hypertriglyceridemia），其副作用不包括下列何者？",
    "o": [
     "myopathy",
     "arrhythmias",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物可抑制正腎上腺素轉運體（norepinephrine transporter, NET），導致突觸間隙正腎上腺素濃度顯著上升，進⽽提升⾃主神經系統反應？",
+   "q": "下列何種藥物可抑制正腎上腺素轉運體（norepinephrine transporter, NET），導致突觸間隙正腎上腺素濃度顯著上升，進而提升自主神經系統反應？",
    "o": [
     "cocaine",
     "cannabinoid",
@@ -372,8 +372,8 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "q": "下列有關腎上腺受體拮抗劑之敘述，何者錯誤？",
    "o": [
     "propranolol可減少偏頭痛的頻率與程度",
-    "carvedilol可以緩解慢性⼼衰竭病患致死率",
-    "metoprolol可延⻑⼼肌梗塞病患存活率",
+    "carvedilol可以緩解慢性心衰竭病患致死率",
+    "metoprolol可延長心肌梗塞病患存活率",
     "isoproterenol可以緩解青光眼"
    ],
    "a": 3,
@@ -383,12 +383,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列關於⾃主神經之敘述，何者錯誤？",
+   "q": "下列關於自主神經之敘述，何者錯誤？",
    "o": [
-    "活化眼睛虹膜輻射狀肌alpha受體，產⽣散瞳",
-    "活化眼睛虹膜環狀肌毒蕈鹼受體，產⽣縮瞳",
-    "活化眼睛睫狀上⽪細胞beta受體，減少眼房液產⽣，減少眼內壓",
-    "活化眼睛alpha2受體，減少眼房液⽣成，減少眼內壓"
+    "活化眼睛虹膜輻射狀肌alpha受體，產生散瞳",
+    "活化眼睛虹膜環狀肌毒蕈鹼受體，產生縮瞳",
+    "活化眼睛睫狀上皮細胞beta受體，減少眼房液產生，減少眼內壓",
+    "活化眼睛alpha2受體，減少眼房液生成，減少眼內壓"
    ],
    "a": 2,
    "exp": "✅ (C) 本題選錯誤者。睫狀上皮的 β 受體被「活化」會增加房水生成、升高眼壓；減少房水生成的是 β 阻斷劑。\n❌ (A) 虹膜輻射狀肌的 α1 受體活化造成散瞳，敘述正確。\n❌ (B) 虹膜環狀肌的毒蕈鹼受體活化造成縮瞳，敘述正確。\n❌ (D) α2 受體活化（如 brimonidine）減少房水生成並促進葡萄膜鞏膜外流，降眼壓。\n📚 出處：Katzung, Cholinoceptor-Activating Drugs；Adrenoceptor Agonists"
@@ -397,12 +397,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是terbutaline治療氣喘時的主要副作⽤？",
+   "q": "下列何者是terbutaline治療氣喘時的主要副作用？",
    "o": [
     "嗜睡",
     "便秘",
-    "⼼跳加快",
-    "肌⾁顫抖"
+    "心跳加快",
+    "肌肉顫抖"
    ],
    "a": 3,
    "exp": "✅ (D) terbutaline 為 β2 促效劑，最常見的副作用是骨骼肌顫抖（skeletal muscle tremor），源自骨骼肌上的 β2 受體。\n❌ (A) 它不引起嗜睡。\n❌ (B) 便秘不是其典型副作用。\n❌ (C) 心跳加快可能出現，但屬較高劑量時的 β1 交叉作用，非最主要者。\n📚 出處：Katzung, Drugs Used in Asthma"
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物，⽤於治療⼤腸激躁症？",
+   "q": "下列何種藥物，用於治療大腸激躁症？",
    "o": [
     "alosetron",
     "domperidone",
@@ -428,7 +428,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列消化性潰瘍治療藥物，何者是結合到腸胃道潰瘍部位的蛋⽩質來保護受損黏膜？",
+   "q": "下列消化性潰瘍治療藥物，何者是結合到腸胃道潰瘍部位的蛋白質來保護受損黏膜？",
    "o": [
     "omeprazole",
     "antacids",
@@ -442,7 +442,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀個⽌痛藥物是屬於fenamates類型？",
+   "q": "下列那一個止痛藥物是屬於fenamates類型？",
    "o": [
     "meclofenamic acid",
     "sulindac",
@@ -458,10 +458,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "type": "single",
    "q": "有關methotrexate的敘述，下列何者正確？",
    "o": [
-    "對於癌症並無治療效⽤",
+    "對於癌症並無治療效用",
     "半衰期為6～9天",
-    "主要作⽤在COX-2上",
-    "可⽤於類風濕性關節炎治療"
+    "主要作用在COX-2上",
+    "可用於類風濕性關節炎治療"
    ],
    "a": 3,
    "exp": "✅ (D) methotrexate 低劑量每週給藥是類風濕性關節炎的第一線疾病修飾抗風濕藥（DMARD）。\n❌ (A) 它是重要的抗癌藥（白血病、絨毛膜癌、淋巴瘤等）。\n❌ (B) 其半衰期約 3～10 小時，並非 6～9 天。\n❌ (C) 它抑制 dihydrofolate reductase，不作用於 COX-2。\n📚 出處：Katzung, NSAIDs, DMARDs"
@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物最適⽤於預防非類固醇鎮痛抗發炎藥（NSAIDs）引起之消化性潰瘍？",
+   "q": "下列何種藥物最適用於預防非類固醇鎮痛抗發炎藥（NSAIDs）引起之消化性潰瘍？",
    "o": [
     "alprostadil",
     "bimatoprost",
@@ -484,12 +484,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "鴉片類藥物產⽣的作⽤主要是因為活化mu, delta或kappa受體所致，下列那⼀項作⽤並不是因為活化mu受體所導致？",
+   "q": "鴉片類藥物產生的作用主要是因為活化mu, delta或kappa受體所致，下列那一項作用並不是因為活化mu受體所導致？",
    "o": [
-    "⽌痛",
+    "止痛",
     "鎮靜",
     "呼吸抑制",
-    "⼼搏過速"
+    "心搏過速"
    ],
    "a": 3,
    "exp": "✅ (D) 本題選非 μ 受體作用者。類鴉片通常造成心搏「過緩」（迷走張力增加），心搏過速不是活化 μ 受體的典型作用。\n❌ (A) 止痛是 μ 受體活化的核心作用。\n❌ (B) 鎮靜為 μ 受體介導的常見作用。\n❌ (C) 呼吸抑制是 μ 受體活化最危險的作用。\n📚 出處：Katzung, Opioid Analgesics & Antagonists"
@@ -498,7 +498,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "阿寬和同學慶祝⽣⽇喝酒到不省⼈事，產⽣所謂的“blackouts”，此時⾼濃度酒精的主要作⽤機制為何？",
+   "q": "阿寬和同學慶祝生日喝酒到不省人事，產生所謂的“blackouts”，此時高濃度酒精的主要作用機制為何？",
    "o": [
     "抑制GABAA受體",
     "活化5-HT受體",
@@ -514,10 +514,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "type": "single",
    "q": "下列關於melatonin之敘述，何者為正確？",
    "o": [
-    "ramelteon的作⽤機制只影響melatonin的MT1受體（receptor）",
+    "ramelteon的作用機制只影響melatonin的MT1受體（receptor）",
     "melatonin是由腦下垂體（pituitary gland）分泌",
-    "ramelteon常和fluvoxamine合⽤，⽤於治療憂鬱症",
-    "ramelteon的副作⽤為疲勞、頭暈和影響內分泌"
+    "ramelteon常和fluvoxamine合用，用於治療憂鬱症",
+    "ramelteon的副作用為疲勞、頭暈和影響內分泌"
    ],
    "a": 3,
    "exp": "✅ (D) ramelteon 的常見副作用包括疲倦、頭暈，並可能升高泌乳素、降低睪固酮等內分泌影響。\n❌ (A) ramelteon 同時作用於 MT1 與 MT2 受體。\n❌ (B) 褪黑激素由松果體（pineal gland）分泌，不是腦下垂體。\n❌ (C) fluvoxamine 抑制 CYP1A2，會大幅提高 ramelteon 血中濃度，屬應避免的併用。\n📚 出處：Katzung, Sedative-Hypnotic Drugs"
@@ -526,7 +526,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是抗焦慮症常⽤之藥物？",
+   "q": "下列何者不是抗焦慮症常用之藥物？",
    "o": [
     "diazepam",
     "buspirone",
@@ -540,12 +540,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列有關影響⿇醉誘導速率因素的敘述，何者錯誤？",
+   "q": "下列有關影響麻醉誘導速率因素的敘述，何者錯誤？",
    "o": [
-    "增加⼼輸出量時，誘導速率會加速",
-    "⿇醉劑溶解度⾼時，誘導速率慢",
+    "增加心輸出量時，誘導速率會加速",
+    "麻醉劑溶解度高時，誘導速率慢",
     "肺泡換氣速率增加時，誘導速率會加速",
-    "提⾼氣體混合中吸入性⿇醉劑比例時，誘導速率會加速"
+    "提高氣體混合中吸入性麻醉劑比例時，誘導速率會加速"
    ],
    "a": 0,
    "exp": "✅ (A) 本題選錯誤者。心輸出量增加會把麻醉劑更快帶離肺泡、稀釋於全身血液，使肺泡濃度上升變慢，誘導「變慢」。\n❌ (B) 血／氣分配係數高（溶解度高）者誘導較慢，敘述正確。\n❌ (C) 肺泡換氣速率增加會加速誘導。\n❌ (D) 提高吸入氣中麻醉劑的分壓會加速誘導。\n📚 出處：Katzung, General Anesthetics"
@@ -554,12 +554,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列關於服⽤nortriptyline所產⽣之副作⽤，何者錯誤？",
+   "q": "下列關於服用nortriptyline所產生之副作用，何者錯誤？",
    "o": [
     "視覺模糊（blurred vision）",
     "便秘",
-    "⾎壓升⾼",
-    "⼼律不整"
+    "血壓升高",
+    "心律不整"
    ],
    "a": 2,
    "exp": "✅ (C) 本題選錯誤者。三環抗鬱劑因阻斷 α1 受體，典型造成「姿勢性低血壓」，而非血壓升高。\n❌ (A) 抗膽鹼作用造成視力模糊。\n❌ (B) 抗膽鹼作用造成便秘。\n❌ (D) 阻斷心臟鈉通道可致心律不整，過量時尤其危險。\n📚 出處：Katzung, Antidepressant Agents"
@@ -570,10 +570,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "type": "single",
    "q": "下列有關penicillamine的敘述，何者錯誤？",
    "o": [
-    "為⽔溶性penicillin derivative",
+    "為水溶性penicillin derivative",
     "治療鐵中毒",
     "治療類風溼性關節炎",
-    "D-Penicillamine比L-Penicillamine毒性⼩"
+    "D-Penicillamine比L-Penicillamine毒性小"
    ],
    "a": 1,
    "exp": "✅ (B) 本題選錯誤者。penicillamine 是銅、鉛、汞的螯合劑（用於威爾森氏症），鐵中毒的解毒劑是 deferoxamine。\n❌ (A) 它確為水溶性的青黴素衍生物（三甲基半胱胺酸）。\n❌ (C) 可作為類風濕性關節炎的疾病修飾藥。\n❌ (D) 臨床使用 D 型，因 L 型毒性較大。\n📚 出處：Katzung, Heavy Metal Intoxication & Chelators"
@@ -582,7 +582,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物主要以acetylation的⽅式代謝？",
+   "q": "下列何種藥物主要以acetylation的方式代謝？",
    "o": [
     "indomethacin",
     "lidocaine",
@@ -596,7 +596,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "若消旋體（racemates）之其中⼀個鏡像異構物呈現最主要的藥理活性，該成分可稱為：",
+   "q": "若消旋體（racemates）之其中一個鏡像異構物呈現最主要的藥理活性，該成分可稱為：",
    "o": [
     "leader",
     "eutomer",
@@ -641,7 +641,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀個藥物的結構中含有lysine residue？",
+   "q": "下列那一個藥物的結構中含有lysine residue？",
    "o": [
     "lisinopril",
     "moexipril",
@@ -671,7 +671,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Silver sulfadiazine的結構含有下列那⼀種雜環？",
+   "q": "Silver sulfadiazine的結構含有下列那一種雜環？",
    "o": [
     "isoxazole",
     "pyridine",
@@ -685,7 +685,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下圖藥物抑菌作⽤的標的為：",
+   "q": "下圖藥物抑菌作用的標的為：",
    "o": [
     "transamidase",
     "dihydropteroate synthase",
@@ -700,7 +700,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列何種抗⽣素可抑制細菌細胞壁的⽣合成？",
+   "q": "下列何種抗生素可抑制細菌細胞壁的生合成？",
    "o": [
     "spectinomycin",
     "erythromycin",
@@ -714,7 +714,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下列何種酵素可催化purine nucleotides⽣合成？",
+   "q": "下列何種酵素可催化purine nucleotides生合成？",
    "o": [
     "hypoxanthine guanine phosphoribosyl transferase（HGPRT）",
     "amidophosphoribosyl transferase",
@@ -742,7 +742,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "蛋⽩質⽣物製劑不具有下列何種特性？",
+   "q": "蛋白質生物製劑不具有下列何種特性？",
    "o": [
     "chemical instability",
     "genetic instability",
@@ -760,7 +760,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "o": [
     "還原",
     "醯化",
-    "⽔解",
+    "水解",
     "氧化"
    ],
    "a": 3,
@@ -787,9 +787,9 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "q": "下列有關EMLA（Eutectic Mixture of a Local Anesthetic）軟膏之敘述，何者錯誤？",
    "o": [
     "含2.5% lidocaine及2.5% prilocaine",
-    "適⽤於表⽪",
-    "適⽤於黏膜",
-    "可能產⽣變性⾎紅蛋⽩⾎症（methemoglobinemia）之毒性"
+    "適用於表皮",
+    "適用於黏膜",
+    "可能產生變性血紅蛋白血症（methemoglobinemia）之毒性"
    ],
    "a": 2,
    "exp": "✅ (C) 本題選錯誤者。EMLA 用於完整皮膚的表面麻醉，不適用於黏膜（黏膜吸收快，易致全身毒性）。\n❌ (A) 含 lidocaine 2.5% 與 prilocaine 2.5% 的共熔混合物，敘述正確。\n❌ (B) 適用於表皮，如靜脈穿刺前止痛。\n❌ (D) prilocaine 的代謝物 o-toluidine 可造成變性血紅蛋白血症。\n📚 出處：Katzung, Local Anesthetics"
@@ -802,8 +802,8 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "o": [
     "屬於消旋體（racemic mixture）",
     "其S-(-)之異構物稱為levobupivacaine",
-    "levobupivacaine之⼼臟毒性⼤於bupivacaine",
-    "以注射⽅式投藥"
+    "levobupivacaine之心臟毒性大於bupivacaine",
+    "以注射方式投藥"
    ],
    "a": 2,
    "exp": "✅ (C) 本題選錯誤者。levobupivacaine 的心臟毒性比消旋 bupivacaine「小」，這正是分離單一鏡像異構物上市的理由。\n❌ (A) bupivacaine 上市品為消旋體，敘述正確。\n❌ (B) 其 S-(−) 異構物即 levobupivacaine。\n❌ (D) 以注射方式作為浸潤、神經阻斷與硬膜外麻醉。\n📚 出處：Katzung, Local Anesthetics"
@@ -814,7 +814,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "type": "single",
    "q": "下列有關atropine與scopolamine之敘述，何者錯誤？",
    "o": [
-    "⼆者皆屬於tropane類⽣物鹼",
+    "二者皆屬於tropane類生物鹼",
     "tropane為piperidine與pyrrolidine形成之雙環結構",
     "atropine即是(±)-hyoscyamine",
     "scopolamine即是(±)-hyoscine"
@@ -826,7 +826,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "下列⾎清胺（serotonin）受體中，何者屬於離⼦通道（ion channel）型？",
+   "q": "下列血清胺（serotonin）受體中，何者屬於離子通道（ion channel）型？",
    "o": [
     "5-HT1",
     "5-HT2",
@@ -842,10 +842,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "type": "single",
    "q": "下列有關melatonin的敘述，何者正確？",
    "o": [
-    "具有⼀個chiral center，以L-tryptophan為⽣合成起始物",
-    "不具有chiral center，以L-tryptophan為⽣合成起始物",
-    "具有⼀個chiral center，以D-tryptophan為⽣合成起始物",
-    "不具有chiral center，以D-tryptophan為⽣合成起始物"
+    "具有一個chiral center，以L-tryptophan為生合成起始物",
+    "不具有chiral center，以L-tryptophan為生合成起始物",
+    "具有一個chiral center，以D-tryptophan為生合成起始物",
+    "不具有chiral center，以D-tryptophan為生合成起始物"
    ],
    "a": 1,
    "exp": "✅ (B) melatonin（N-acetyl-5-methoxytryptamine）分子中沒有手性中心，其生合成以 L-tryptophan 為起始物，經 5-羥化、脫羧、乙醯化與 O-甲基化而成。\n❌ (A) 它並不具手性中心。\n❌ (C) 起始物不是 D-tryptophan，且無手性中心。\n❌ (D) 無手性中心正確，但起始物寫成 D-tryptophan 有誤。\n📚 出處：Foye's Principles of Medicinal Chemistry, CNS Agents"
@@ -854,7 +854,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為下圖化合物進⾏glucuronidation代謝的最主要位置？",
+   "q": "下列何者為下圖化合物進行glucuronidation代謝的最主要位置？",
    "o": [
     "1",
     "2",
@@ -885,7 +885,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列何者常⽤於鴉片成癮治療？",
+   "q": "下列何者常用於鴉片成癮治療？",
    "o": [
     "nalbuphine",
     "buprenorphine",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "下列MAO-B抑制劑，何者具有propargylamine結構，⽤於治療Parkinson disease？",
+   "q": "下列MAO-B抑制劑，何者具有propargylamine結構，用於治療Parkinson disease？",
    "o": [
     "rasagiline",
     "phenelzine",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列肌⾁鬆弛劑中，何者屬於glycerol monoether衍⽣物？",
+   "q": "下列肌肉鬆弛劑中，何者屬於glycerol monoether衍生物？",
    "o": [
     "meprobamate",
     "cyclobenzaprine",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列中樞降⾎壓劑中，何者可選擇性結合I1受體，對α2受體結合⼒低，不會產⽣鎮靜作⽤？",
+   "q": "下列中樞降血壓劑中，何者可選擇性結合I1受體，對α2受體結合力低，不會產生鎮靜作用？",
    "o": [
     "agmatine",
     "clonidine",
@@ -957,12 +957,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Sodium nitroprusside須避光保存，有活性的溶液應為下列何種顏⾊？",
+   "q": "Sodium nitroprusside須避光保存，有活性的溶液應為下列何種顏色？",
    "o": [
-    "紅棕⾊",
-    "黃⾊",
-    "綠⾊",
-    "藍⾊"
+    "紅棕色",
+    "黃色",
+    "綠色",
+    "藍色"
    ],
    "a": 0,
    "exp": "✅ (A) 新鮮配製的 nitroprusside 水溶液呈淡紅棕（橘褐）色；若變成藍色表示已分解，不可使用，且須避光保存。\n❌ (B) 黃色不是其正常外觀。\n❌ (C) 綠色亦非正常顏色。\n❌ (D) 藍色代表已降解失效。\n📚 出處：Katzung, Vasodilators；藥品仿單"
@@ -973,10 +973,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "type": "single",
    "q": "有關digoxin和digitoxin的比較，下列何者錯誤？",
    "o": [
-    "digoxin比digitoxin多了C12-OH，所以極性較⼤",
-    "digoxin與⾎清蛋⽩的結合⼒比digitoxin低",
-    "digoxin不被肝臟代謝，⽽digitoxin經肝臟代謝",
-    "digoxin的⼝服劑量是digitoxin的⼆倍"
+    "digoxin比digitoxin多了C12-OH，所以極性較大",
+    "digoxin與血清蛋白的結合力比digitoxin低",
+    "digoxin不被肝臟代謝，而digitoxin經肝臟代謝",
+    "digoxin的口服劑量是digitoxin的二倍"
    ],
    "a": 3,
    "exp": "✅ (D) 本題選錯誤者。digoxin 與 digitoxin 的口服劑量相近（皆為微克級），並非兩倍關係。\n❌ (A) digoxin 較 digitoxin 多一個 C12-OH，極性較大，敘述正確。\n❌ (B) 極性較大使其血清蛋白結合率較低（約 25% vs 90%以上）。\n❌ (C) digoxin 主要以原型經腎排除，digitoxin 則靠肝臟代謝。\n📚 出處：Foye's Principles of Medicinal Chemistry, Cardiac Glycosides"
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下圖化合物降⾎脂作⽤，主要是由何⽽來？",
+   "q": "下圖化合物降血脂作用，主要是由何而來？",
    "o": [
     "減少膽固醇在腸道之吸收",
     "使LDL不易被氧化",
@@ -1018,7 +1018,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "o": [
     "結構屬於thiazolidinediones",
     "屬於PPARγ agonists",
-    "其作⽤為增加細胞對insulin的敏感度",
+    "其作用為增加細胞對insulin的敏感度",
     "主要以原型態排出體外"
    ],
    "a": 3,
@@ -1043,7 +1043,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "Prednisolone的抗發炎活性約為hydrocortisone之四倍，⽽其鈉離⼦滯留則較低，主要是由於prednisolone：",
+   "q": "Prednisolone的抗發炎活性約為hydrocortisone之四倍，而其鈉離子滯留則較低，主要是由於prednisolone：",
    "o": [
     "在C-1和C-2間導入C=C雙鍵",
     "在C-6和C-7間導入C=C雙鍵",
@@ -1116,10 +1116,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "type": "single",
    "q": "下列有關retapamulin的敘述，何者錯誤？",
    "o": [
-    "為半合成的⼆萜衍⽣物",
+    "為半合成的二萜衍生物",
     "C-14之sulfamylacetate moiety為重要的藥效基團",
-    "抑制蛋⽩質50S ribosomal subunit",
-    "外⽤投藥時，仍有明顯的吸收"
+    "抑制蛋白質50S ribosomal subunit",
+    "外用投藥時，仍有明顯的吸收"
    ],
    "a": 3,
    "exp": "✅ (D) 本題選錯誤者。retapamulin 為外用軟膏，全身吸收極低，這正是其局部使用的安全基礎。\n❌ (A) 由 pleuromutilin 半合成而得，屬二萜類衍生物。\n❌ (B) C-14 側鏈的硫代乙酸酯部位是關鍵藥效基團。\n❌ (C) 作用於 50S 核糖體次單元的肽基轉移酶中心，抑制蛋白質合成。\n📚 出處：Foye's Principles of Medicinal Chemistry, Antibacterial Agents"
@@ -1133,7 +1133,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
     "可治療HCV感染",
     "結構中有urea moiety",
     "結構中有pyrazine ring",
-    "可與pegylated interferon α-2b及ribavirin併⽤"
+    "可與pegylated interferon α-2b及ribavirin併用"
    ],
    "a": 2,
    "exp": "✅ (C) 本題選錯誤者。boceprevir 結構中並無 pyrazine 環，其骨架為含 α-酮醯胺的擬肽結構。\n❌ (A) 為 HCV NS3/4A 蛋白酶抑制劑，用於 C 型肝炎。\n❌ (B) 結構中確有脲（urea）部位。\n❌ (D) 臨床上與 peg-interferon α-2b 及 ribavirin 三合一併用。\n📚 出處：Foye's Principles of Medicinal Chemistry, Antiviral Agents"
@@ -1146,7 +1146,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "o": [
     "為HIV整合酶抑制劑（integrase inhibitor）",
     "結構中含有furan ring",
-    "⼝服易吸收",
+    "口服易吸收",
     "食物不會影響吸收速率"
    ],
    "a": 1,

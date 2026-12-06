@@ -1119,10 +1119,10 @@ window.APP_EXAM_PAPERS['vet-114-2-vet4'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "下列何種內泌素，可促使睪丸的賽托利細胞（Sertoli cell）分泌雄性素結合蛋白（androgen bindingprotein）？",
+   "q": "下列何種內泌素，可促使睪丸的賽托利細胞（Sertoli cell）分泌雄性素結合蛋白（androgen bindingprotein）？",
    "o": [
-    "腎上腺皮質刺激素（ACTH）",
-    "濾泡刺激素（FSH）",
+    "腎上腺皮質刺激素（ACTH）",
+    "濾泡刺激素（FSH）",
     "黃體激素（LH）",
     "睪固酮（testosterone）"
    ],

@@ -275,7 +275,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c019'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "乙炔爆炸，當其燃燒速度達 2416 m/sec 時，稱為下列何種爆炸？",
+   "q": "乙炔爆炸，當其燃燒速度達 2416 m/sec 時，稱為下列何種爆炸？",
    "o": [
     "爆轟（detonation）",
     "爆燃（deflagration）",

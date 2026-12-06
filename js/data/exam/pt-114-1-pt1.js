@@ -47,12 +47,12 @@ window.APP_EXAM_PAPERS['pt-114-1-pt1'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "橈骨（radius）遠端與下列那些腕骨（carpus）形成關節？",
+   "q": "橈骨（radius）遠端與下列那些腕骨（carpus）形成關節？",
    "o": [
-    "三角骨（triquetrum）、豆狀骨（pisiform）",
-    "舟狀骨（scaphoid）、月狀骨（lunate）",
+    "三角骨（triquetrum）、豆狀骨（pisiform）",
+    "舟狀骨（scaphoid）、月狀骨（lunate）",
     "大多角骨（trapezium）、小多角骨（trapezoid）",
-    "頭狀骨（capitate）、鉤狀骨（hamate）"
+    "頭狀骨（capitate）、鉤狀骨（hamate）"
    ],
    "a": 1,
    "exp": "✅ (B) 橈骨遠端（distal radius）的腕關節面主要與舟狀骨（scaphoid）及月狀骨（lunate）形成關節，故為構成腕關節的主要骨骼。\n❌ (A) 三角骨與豆狀骨位在尺側，主要與尺骨遠端及腕骨間形成關節。\n❌ (C) 大多角骨與小多角骨位在橈側遠端，與舟狀骨及第一、二掌骨相接。\n❌ (D) 頭狀骨與鉤狀骨位於腕骨中央及尺側，不直接與橈骨遠端形成關節。\n📚 出處：Gray's Anatomy for Students，腕關節（radiocarpal joint）骨骼組成"
@@ -864,11 +864,11 @@ window.APP_EXAM_PAPERS['pt-114-1-pt1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "有關空凹足（pes cavus）相關敘述，下列何者錯誤？",
+   "q": "有關空凹足（pes cavus）相關敘述，下列何者錯誤？",
    "o": [
     "可能由於神經系統疾病：脊柱裂、小兒麻痺導致",
-    "腓腸肌和比目魚肌肌肉無力",
-    "腓骨長肌、腓骨短肌肌肉長度過長",
+    "腓腸肌和比目魚肌肌肉無力",
+    "腓骨長肌、腓骨短肌肌肉長度過長",
     "屈 長肌和屈趾長肌收縮過度"
    ],
    "a": 2,

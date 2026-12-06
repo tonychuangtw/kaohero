@@ -1004,7 +1004,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt3'] = {
    "type": "single",
    "q": "有關各種上肢裝具（orthosis）之敘述，下列何者錯誤？",
    "o": [
-    "環狀副木（ring splint）可用於減少指關節變形",
+    "環狀副木（ring splint）可用於減少指關節變形",
     "蜘蛛副木（spider splint）可用於抓握的動作訓練",
     "糖夾型副木（sugar-tong splint）可用於前臂骨折後的固定",
     "抗痙攣抓握裝具（anti-spasticity grasp orthosis）可抑制張力，矯正嚴重痙攣"
@@ -1088,7 +1088,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt3'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "一位經橈骨截肢（transradial amputation）患者穿著義肢在揮桿打高爾夫球時，發現肘關節屈曲角度不足，下列何者是最不可能造成此問題的原因？",
+   "q": "一位經橈骨截肢（transradial amputation）患者穿著義肢在揮桿打高爾夫球時，發現肘關節屈曲角度不足，下列何者是最不可能造成此問題的原因？",
    "o": [
     "殘肢長度過長",
     "義肢懸吊太鬆",

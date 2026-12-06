@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "由153個胺基酸所組成的蛋⽩質其分⼦量⼤⼩約為多少kDa？",
+   "q": "由153個胺基酸所組成的蛋白質其分子量大小約為多少kDa？",
    "o": [
     "12.4",
     "16.8",
@@ -33,11 +33,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "利⽤分⼦⼤⼩不同來分離蛋⽩質，使⽤下列何種⽅法較佳？",
+   "q": "利用分子大小不同來分離蛋白質，使用下列何種方法較佳？",
    "o": [
-    "親和性⾊層分析法（Affinity chromatography）",
-    "濾紙⾊層分析法（Paper chromatography）",
-    "離⼦交換層析法（Ion-exchange chromatography）",
+    "親和性色層分析法（Affinity chromatography）",
+    "濾紙色層分析法（Paper chromatography）",
+    "離子交換層析法（Ion-exchange chromatography）",
     "凝膠過濾層析法（Gel filtration chromatography）"
    ],
    "a": 3,
@@ -47,10 +47,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "尿素循環中，是由下列何種胺基酸⽔解後產⽣尿素？",
+   "q": "尿素循環中，是由下列何種胺基酸水解後產生尿素？",
    "o": [
     "精胺酸（Arginine）",
-    "天⾨冬醯胺（Asparagine）",
+    "天門冬醯胺（Asparagine）",
     "麩胺醯胺（Glutamine）",
     "離胺酸（Lysine）"
    ],
@@ -61,12 +61,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "利⽤Nephelometric method定量蛋⽩質時，下列敘述何者錯誤？",
+   "q": "利用Nephelometric method定量蛋白質時，下列敘述何者錯誤？",
    "o": [
-    "偵測抗原抗體反應後產⽣的螢光強度",
-    "可以使⽤end point或kinetic⽅式偵測",
+    "偵測抗原抗體反應後產生的螢光強度",
+    "可以使用end point或kinetic方式偵測",
     "若抗原過量，可能導致偵測結果偏低",
-    "會受到脂⾎（Lipemia）的影響"
+    "會受到脂血（Lipemia）的影響"
    ],
    "a": 0,
    "exp": "✅ (A) 濁度法（nephelometry）偵測的是抗原抗體複合物散射光的強度，並非螢光；測螢光者為螢光免疫分析法。\n❌ (B) 濁度法可以終點法（end point）或速率法（kinetic）偵測複合物生成速率，敘述正確。\n❌ (C) 抗原過量時形成可溶性小複合物，散射光下降使結果偽低（hook effect），敘述正確。\n❌ (D) 脂血造成檢體本身混濁，會干擾散射光測定，敘述正確。\n📚 出處：臨床生化學「免疫化學分析」：nephelometry 原理與干擾"
@@ -75,12 +75,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "在pH 8.6條件下，進⾏⾎清蛋⽩質電泳，下列敘述何者錯誤？",
+   "q": "在pH 8.6條件下，進行血清蛋白質電泳，下列敘述何者錯誤？",
    "o": [
-    "⽩蛋⽩帶負電最多，所以向陽極移動最快",
+    "白蛋白帶負電最多，所以向陽極移動最快",
     "C-reactive protein向陰極移動",
     "γ-globulin向陰極移動",
-    "Prealbumin介於⽩蛋⽩與α1-globulin之間"
+    "Prealbumin介於白蛋白與α1-globulin之間"
    ],
    "a": 3,
    "exp": "✅ (D) 在 pH 8.6 血清蛋白電泳中，prealbumin 移動最快、跑在白蛋白之前（正極側），並非位於白蛋白與 α1-globulin 之間；故本敘述錯誤。\n❌ (A) 白蛋白等電點最低、帶負電最多，向陽極移動最快，敘述正確。\n❌ (B) CRP 屬急性期蛋白，位於 γ 區帶，向陰極移動，敘述正確。\n❌ (C) γ-globulin 接近等電點，電荷弱，向陰極（緩慢）移動，敘述正確。\n📚 出處：臨床生化學「血清蛋白電泳」：prealbumin 位於白蛋白前方"
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "利⽤Kjeldahl method定量蛋⽩質，計算出含氮量後，必須乘以下列何者才是蛋⽩質含量？",
+   "q": "利用Kjeldahl method定量蛋白質，計算出含氮量後，必須乘以下列何者才是蛋白質含量？",
    "o": [
     "62.5",
     "16",
@@ -103,11 +103,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列何者在肝細胞內的濃度會決定細胞是否進⾏葡萄糖新⽣作⽤（Gluconeogenesis）或糖解作⽤（Glycolysis）？",
+   "q": "下列何者在肝細胞內的濃度會決定細胞是否進行葡萄糖新生作用（Gluconeogenesis）或糖解作用（Glycolysis）？",
    "o": [
-    "果糖 2,6-⼆磷酸（Fructose 2,6-bisphosphate）",
+    "果糖 2,6-二磷酸（Fructose 2,6-bisphosphate）",
     "葡萄糖 6-磷酸（Glucose 6-phosphate）",
-    "⼄醯輔酶A（Acetyl-CoA）",
+    "乙醯輔酶A（Acetyl-CoA）",
     "果糖 6-磷酸（Fructose 6-phosphate）"
    ],
    "a": 0,
@@ -117,11 +117,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "ABO⾎型起源於紅⾎球表⾯H抗原的那種多樣性？",
+   "q": "ABO血型起源於紅血球表面H抗原的那種多樣性？",
    "o": [
-    "蛋⽩質的⻑短",
+    "蛋白質的長短",
     "所接的脂質不同",
-    "醣化⽅式不同",
+    "醣化方式不同",
     "H抗原表現量多寡"
    ],
    "a": 2,
@@ -131,12 +131,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列何種酵素活性與合成丙⼆醯輔酶A（Malonyl-CoA）有關？",
+   "q": "下列何種酵素活性與合成丙二醯輔酶A（Malonyl-CoA）有關？",
    "o": [
-    "⼄醯輔酶A羧化酶（Acetyl-CoA carboxylase）",
+    "乙醯輔酶A羧化酶（Acetyl-CoA carboxylase）",
     "轉醛醇酶（Transaldolase）",
     "轉澱粉酶（Transamylase）",
-    "蛋⽩質磷酸酶（Protein phosphatase）"
+    "蛋白質磷酸酶（Protein phosphatase）"
    ],
    "a": 0,
    "exp": "✅ (A) 乙醯輔酶A羧化酶（ACC）催化乙醯輔酶A羧化為丙二醯輔酶A，是脂肪酸合成的速率決定步驟。\n❌ (B) 轉醛醇酶屬五碳糖磷酸途徑，與丙二醯輔酶A無關。\n❌ (C) 轉澱粉酶非此代謝途徑之酵素，名稱亦非標準生化酵素。\n❌ (D) 蛋白質磷酸酶負責去磷酸化，不催化丙二醯輔酶A合成。\n📚 出處：Lehninger 生化學「脂肪酸合成」：acetyl-CoA carboxylase 產生 malonyl-CoA"
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列那種脂蛋⽩不含Apolipoprotein B-100？",
+   "q": "下列那種脂蛋白不含Apolipoprotein B-100？",
    "o": [
     "HDL",
     "LDL",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是造成⾎清上層外觀呈現乳狀物質的主要成分？",
+   "q": "下列何者是造成血清上層外觀呈現乳狀物質的主要成分？",
    "o": [
     "VLDL",
     "HDL",
@@ -173,12 +173,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "⼈體中利⽤脂肪酸代謝以產⽣能量時，會需要連結下列何者為其下游代謝途徑？",
+   "q": "人體中利用脂肪酸代謝以產生能量時，會需要連結下列何者為其下游代謝途徑？",
    "o": [
-    "糖解作⽤",
+    "糖解作用",
     "檸檬酸循環",
     "五碳糖磷酸途徑",
-    "葡萄糖新⽣作⽤"
+    "葡萄糖新生作用"
    ],
    "a": 1,
    "exp": "✅ (B) 脂肪酸經 β-氧化產生乙醯輔酶A，乙醯輔酶A須進入檸檬酸循環（TCA cycle）進一步氧化產生能量，故脂肪酸代謝連結的下游途徑為檸檬酸循環。\n❌ (A) 糖解作用分解葡萄糖，不是脂肪酸代謝的下游。\n❌ (C) 五碳糖磷酸途徑產生 NADPH 與核糖，與脂肪酸氧化供能無直接連結。\n❌ (D) 糖質新生是由非醣類合成葡萄糖，方向與產能相反。\n📚 出處：Lehninger 生化學「脂肪酸氧化與檸檬酸循環」"
@@ -189,10 +189,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "type": "single",
    "q": "下列有關酵素的敘述，何者錯誤？",
    "o": [
-    "pH值會影響酵素作⽤",
+    "pH值會影響酵素作用",
     "構成酵素的主成分為脂質",
-    "溫度會影響酵素作⽤",
-    "酵素具專⼀性"
+    "溫度會影響酵素作用",
+    "酵素具專一性"
    ],
    "a": 1,
    "exp": "✅ (B) 酵素的主成分為蛋白質（少數為 RNA），並非脂質；脂質僅少數酵素輔基或膜酵素環境所需，故本敘述錯誤。\n❌ (A) pH 改變會影響酵素活性中心的解離狀態與構型，敘述正確。\n❌ (C) 溫度影響分子動能與酵素變性，敘述正確。\n❌ (D) 酵素具受質專一性，只催化特定受質反應，敘述正確。\n📚 出處：臨床生化學「酵素學概論」：酵素化學本質為蛋白質"
@@ -205,8 +205,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "o": [
     "是形成過渡態（Transition state）中的反應中間物（Reaction intermediate）所需的能量",
     "等於反應物與產物之間所含能量的差異",
-    "所謂速率決定步驟多為具最⾼活化能的反應步驟",
-    "酵素的主要功⽤即為降低反應活化能"
+    "所謂速率決定步驟多為具最高活化能的反應步驟",
+    "酵素的主要功用即為降低反應活化能"
    ],
    "a": 1,
    "exp": "✅ (B) 活化能是反應物到達過渡態所需克服的能量障礙，不等於反應物與產物之間的能量差（後者為自由能變化 ΔG）；故本敘述錯誤。\n❌ (A) 活化能即形成過渡態反應中間物所需之能量，敘述正確。\n❌ (C) 速率決定步驟通常是活化能最高的步驟，敘述正確。\n❌ (D) 酵素藉降低活化能加速反應，為其主要功用，敘述正確。\n📚 出處：臨床生化學「酵素動力學」：活化能與過渡態概念"
@@ -215,12 +215,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Anti-Müllerian hormone（AMH）是⼀種醣蛋⽩激素，可以做為下列何者的預測因⼦？",
+   "q": "Anti-Müllerian hormone（AMH）是一種醣蛋白激素，可以做為下列何者的預測因子？",
    "o": [
     "卵巢的濾泡庫存量",
-    "⼦宮外孕",
+    "子宮外孕",
     "輸卵管閉鎖",
-    "⼦宮內膜癌"
+    "子宮內膜癌"
    ],
    "a": 0,
    "exp": "✅ (A) AMH 由卵巢顆粒細胞分泌，血中濃度反映小竇濾泡數量，是評估卵巢濾泡庫存量（ovarian reserve）的良好指標。\n❌ (B) 子宮外孕診斷依 hCG 與超音波，與 AMH 無關。\n❌ (C) 輸卵管閉鎖與 AMH 濃度無關聯。\n❌ (D) 子宮內膜癌無 AMH 預測角色。\n📚 出處：生殖內分泌學「卵巢儲備評估」：AMH 與卵巢濾泡庫存量"
@@ -246,8 +246,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "q": "呼吸性酸中毒會出現下列何種補償機制？",
    "o": [
     "氨形成減少",
-    "⾎液⼆氧化碳分壓增加",
-    "⾎漿重碳酸鹽增加",
+    "血液二氧化碳分壓增加",
+    "血漿重碳酸鹽增加",
     "呼吸速率下降"
    ],
    "a": 2,
@@ -257,12 +257,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "慢性腎衰竭病⼈⾎中的電解質常會降低的是：",
+   "q": "慢性腎衰竭病人血中的電解質常會降低的是：",
    "o": [
-    "鉀離⼦",
+    "鉀離子",
     "磷酸鹽",
-    "鈣離⼦",
-    "有機酸離⼦"
+    "鈣離子",
+    "有機酸離子"
    ],
    "a": 2,
    "exp": "✅ (C) 慢性腎衰竭因腎臟活化維生素D能力下降、磷酸鹽滯留及低白蛋白，使血中鈣離子常降低（低血鈣）。\n❌ (A) 腎衰竭因排鉀能力下降，血鉀通常升高而非降低。\n❌ (B) 磷酸鹽因排泄不良而滯留，血中濃度升高。\n❌ (D) 有機酸離子因排泄障礙而堆積升高，非降低。\n📚 出處：臨床生化學「腎功能與電解質」：慢性腎衰竭之低血鈣、高血磷"
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "合成視紫紅質（Rhodopsin）所需之維⽣素A為下列何者？",
+   "q": "合成視紫紅質（Rhodopsin）所需之維生素A為下列何者？",
    "o": [
     "11-順式視黃醛（11-cis retinal）",
     "11-反式視黃酸（11-trans retinoic acid）",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列那個維⽣素與其接受器結合後，可直接進入細胞核調節特定基因的轉錄？",
+   "q": "下列那個維生素與其接受器結合後，可直接進入細胞核調節特定基因的轉錄？",
    "o": [
     "Vitamin C",
     "Vitamin A",
@@ -301,8 +301,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "type": "single",
    "q": "下列何者是細胞中主要的one-carbon unit攜帶者，並直接參與核酸和胺基酸的合成代謝？",
    "o": [
-    "維⽣素A",
-    "維⽣素C",
+    "維生素A",
+    "維生素C",
     "Folate",
     "Niacin"
    ],
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "葡萄糖氧化酶（Glucose oxidase）對何種型式的葡萄糖有專⼀性？",
+   "q": "葡萄糖氧化酶（Glucose oxidase）對何種型式的葡萄糖有專一性？",
    "o": [
     "α-D-葡萄糖",
     "β-D-葡萄糖",
@@ -329,10 +329,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "type": "single",
    "q": "下列有關抗凝劑的敘述，何者正確？",
    "o": [
-    "EDTA的檢體可⽤於Alkaline phosphatase、CK等檢測",
-    "NaF的功能為抑制糖解作⽤，並不具抗凝劑的功能",
-    "Heparin的檢體不適合⽤在有Polymerase chain reaction的檢驗⽅法",
-    "Sodium citrate常⽤於⾎液凝固試驗，通常與6倍體積的⾎液混合效果最好"
+    "EDTA的檢體可用於Alkaline phosphatase、CK等檢測",
+    "NaF的功能為抑制糖解作用，並不具抗凝劑的功能",
+    "Heparin的檢體不適合用在有Polymerase chain reaction的檢驗方法",
+    "Sodium citrate常用於血液凝固試驗，通常與6倍體積的血液混合效果最好"
    ],
    "a": 2,
    "exp": "✅ (C) Heparin 會抑制聚合酶連鎖反應（PCR）中的 Taq 聚合酶，故肝素抗凝檢體不適合 PCR 檢驗，通常改用 EDTA 或檸檬酸鈉。\n❌ (A) EDTA 會螯合鎂、鋅等二價金屬離子，抑制鹼性磷酸酶（ALP）與 CK 活性，不宜用於此類檢測。\n❌ (B) NaF 除抑制烯醇化酶阻斷糖解外，亦具輕度抗凝作用（與草酸鹽併用），敘述有誤。\n❌ (D) 檸檬酸鈉用於凝血試驗是與血液以 1:9 混合（一份抗凝劑對九份血液），非 6 倍體積。\n📚 出處：臨床生化學檢體採集與抗凝劑章節；CLSI 血液檢體指引"
@@ -343,9 +343,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "type": "single",
    "q": "下列有關 Cloned enzyme donor immunoassay（CEDIA）的敘述，何者正確？",
    "o": [
-    "為⼀種異質性（heterogeneous）免疫分析",
+    "為一種異質性（heterogeneous）免疫分析",
     "標誌酵素的活性與待測物濃度成正比",
-    "不適⽤於⼩分⼦藥物的檢測",
+    "不適用於小分子藥物的檢測",
     "酵素標誌於抗體上"
    ],
    "a": 1,
@@ -355,12 +355,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "利⽤Uricase單⼀酵素反應測定⾎清尿酸，下列何種分光光度計光源不適合⽤來測量尿酸吸光值的下降？",
+   "q": "利用Uricase單一酵素反應測定血清尿酸，下列何種分光光度計光源不適合用來測量尿酸吸光值的下降？",
    "o": [
     "重氫燈",
     "鎢絲燈",
-    "⽯英氫燈",
-    "⾼壓⽔銀燈"
+    "石英氫燈",
+    "高壓水銀燈"
    ],
    "a": 1,
    "exp": "✅ (B) Uricase 法將尿酸氧化成 allantoin 與 H2O2，尿酸在約 293 nm 有最大吸收，測定其吸光值下降需紫外光光源；鎢絲燈主要發可見光與近紅外光，不適合紫外區測量。\n❌ (A) 重氫燈可提供紫外光，適用。\n❌ (C) 石英氫燈發紫外光，適用。\n❌ (D) 高壓水銀燈可發紫外光，適用。\n📚 出處：臨床生化學分光光度計光源與尿酸測定章節"
@@ -383,9 +383,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "⾼胱胺酸尿症（Homocystinuria）是下列那⼀個酵素異常所引起之疾病？",
+   "q": "高胱胺酸尿症（Homocystinuria）是下列那一個酵素異常所引起之疾病？",
    "o": [
-    "延胡索醯⼄醯⼄酸⽔解酶（Fumarylacetoacetate hydrolase）",
+    "延胡索醯乙醯乙酸水解酶（Fumarylacetoacetate hydrolase）",
     "升龍膽酸氧化酶（Homogentisic acid oxidase）",
     "胱硫醚β-合成酶（Cystathionine β-synthase）",
     "同型半胱氨酸羥化酶（Homocysteine hydroxylase）"
@@ -397,11 +397,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "磷鎢酸法（Phosphotungstic acid method）常⽤來測定下列何者？",
+   "q": "磷鎢酸法（Phosphotungstic acid method）常用來測定下列何者？",
    "o": [
-    "⾎中尿素氮（BUN）",
+    "血中尿素氮（BUN）",
     "肌酸酐（Creatinine）",
-    "氯離⼦（Chloride）",
+    "氯離子（Chloride）",
     "尿酸（Uric acid）"
    ],
    "a": 3,
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "酪胺酸代謝路徑中的那⼀種酵素缺乏與第1,2,3型酪胺酸⾎症（Tyrosinemia type I, II, and III）皆無關？",
+   "q": "酪胺酸代謝路徑中的那一種酵素缺乏與第1,2,3型酪胺酸血症（Tyrosinemia type I, II, and III）皆無關？",
    "o": [
     "Tyrosine aminotransferase",
     "Homogentisic acid oxidase",
@@ -425,12 +425,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀種胺基酸在⼈體中無法合成，因此是必需胺基酸？",
+   "q": "下列那一種胺基酸在人體中無法合成，因此是必需胺基酸？",
    "o": [
     "麩胺酸（Glutamic acid）",
-    "天⾨冬胺酸（Aspartic acid）",
+    "天門冬胺酸（Aspartic acid）",
     "酪胺酸（Tyrosine）",
-    "⽩胺酸（Leucine）"
+    "白胺酸（Leucine）"
    ],
    "a": 3,
    "exp": "✅ (D) 白胺酸（Leucine）為人體無法合成的必需胺基酸，需由飲食攝取，屬支鏈胺基酸之一。\n❌ (A) 麩胺酸可由 α-酮戊二酸轉胺生成，非必需。\n❌ (B) 天門冬胺酸可由草醯乙酸轉胺生成，非必需。\n❌ (C) 酪胺酸可由苯丙胺酸羥化生成，屬條件性必需，非典型必需胺基酸。\n📚 出處：Lehninger 生物化學「必需胺基酸」章節"
@@ -439,12 +439,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "以雙縮脲法（Biuret method）測定蛋⽩質時，所產⽣的產物顏⾊為：",
+   "q": "以雙縮脲法（Biuret method）測定蛋白質時，所產生的產物顏色為：",
    "o": [
-    "紅⾊",
-    "黃⾊",
-    "綠⾊",
-    "紫⾊"
+    "紅色",
+    "黃色",
+    "綠色",
+    "紫色"
    ],
    "a": 3,
    "exp": "✅ (D) 雙縮脲法（Biuret method）在鹼性環境下，銅離子與蛋白質胜肽鍵形成紫紅色錯合物，於 540 nm 比色定量總蛋白，故產物為紫色。\n❌ (A) 紅色非雙縮脲法呈色。\n❌ (B) 黃色非雙縮脲法呈色。\n❌ (C) 綠色非雙縮脲法呈色。\n📚 出處：臨床生化學蛋白質測定章節「雙縮脲法原理」"
@@ -495,10 +495,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列胺基酸中，那⼀個的Hydropathy index（HI） 亦即疏⽔性（Hydrophobicity）最⾼？",
+   "q": "下列胺基酸中，那一個的Hydropathy index（HI） 亦即疏水性（Hydrophobicity）最高？",
    "o": [
     "丙胺酸（Alanine）",
-    "異⽩胺酸（Isoleucine）",
+    "異白胺酸（Isoleucine）",
     "半胱胺酸（Cysteine）",
     "麩胺酸（Glutamic acid）"
    ],
@@ -509,12 +509,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "關於⾎漿和⾎清蛋⽩的比較，下列敘述何者最為準確？",
+   "q": "關於血漿和血清蛋白的比較，下列敘述何者最為準確？",
    "o": [
     "兩者沒有區別",
-    "Fibrinogen在⾎漿中較⾎清中少",
-    "⾎漿的粘度（Viscosity）比⾎清低",
-    "⾎清的總蛋⽩濃度比⾎漿低"
+    "Fibrinogen在血漿中較血清中少",
+    "血漿的粘度（Viscosity）比血清低",
+    "血清的總蛋白濃度比血漿低"
    ],
    "a": 3,
    "exp": "✅ (D) 血清為血液凝固後去除纖維蛋白原所得，血漿則含纖維蛋白原等凝血蛋白，故血清總蛋白濃度較血漿低（約少 2–4 g/L）。\n❌ (A) 兩者不同，血漿含纖維蛋白原，血清不含。\n❌ (B) Fibrinogen 在血漿中較血清多，敘述相反。\n❌ (C) 血漿含纖維蛋白原，粘度較血清高，非低。\n📚 出處：臨床生化學血液檢體章節「血漿與血清的比較」"
@@ -523,10 +523,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "使⽤Creatinine deaminase檢測肌酸酐（Creatinine）濃度，下列何者最有效？",
+   "q": "使用Creatinine deaminase檢測肌酸酐（Creatinine）濃度，下列何者最有效？",
    "o": [
-    "直接搭配選擇性電極，偵測銨離⼦⽣成速率",
-    "搭配Creatine kinase反應，偵測銨離⼦⽣成速率",
+    "直接搭配選擇性電極，偵測銨離子生成速率",
+    "搭配Creatine kinase反應，偵測銨離子生成速率",
     "搭配Creatine kinase反應，偵測NADH消耗速率",
     "直接搭配選擇性電極，偵測NADH消耗速率"
    ],
@@ -539,10 +539,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "type": "single",
    "q": "下列關於HbA1c的敘述，何者錯誤？",
    "o": [
-    "是⼀種醣蛋⽩",
+    "是一種醣蛋白",
     "其形成的過程需要酵素催化",
-    "可⽤來評估糖尿病控制的情形",
-    "是⾎紅素β鏈N端之Valine與葡萄糖形成的產物"
+    "可用來評估糖尿病控制的情形",
+    "是血紅素β鏈N端之Valine與葡萄糖形成的產物"
    ],
    "a": 1,
    "exp": "✅ (B) HbA1c 為血紅素 β 鏈 N 端纈胺酸與葡萄糖經非酵素性糖化（Amadori 重排）形成，此過程不需酵素催化，故「需酵素催化」為錯誤敘述。\n❌ (A) HbA1c 屬醣蛋白（glycated protein），敘述正確。\n❌ (C) 可反映過去 2–3 個月平均血糖，用於評估糖尿病控制，敘述正確。\n❌ (D) 為 β 鏈 N 端 Valine 與葡萄糖結合產物，敘述正確。\n📚 出處：臨床生化學糖尿病章節「HbA1c 的形成與臨床意義」"
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列各種脂蛋⽩依密度⼤⼩排列，何者正確？",
+   "q": "下列各種脂蛋白依密度大小排列，何者正確？",
    "o": [
     "VLDL＜IDL＜LDL",
     "LDL＜IDL＜VLDL",
@@ -579,12 +579,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "⾎液中由腸道吸收的三酸⽢油脂（Triglyceride,TG）主要是由何種脂蛋⽩運送？",
+   "q": "血液中由腸道吸收的三酸甘油脂（Triglyceride,TG）主要是由何種脂蛋白運送？",
    "o": [
     "乳糜微粒（Chylomicron）",
-    "⽩蛋⽩（Albumin）",
-    "⾼密度脂蛋⽩膽固醇（HDL）",
-    "低密度脂蛋⽩膽固醇（LDL）"
+    "白蛋白（Albumin）",
+    "高密度脂蛋白膽固醇（HDL）",
+    "低密度脂蛋白膽固醇（LDL）"
    ],
    "a": 0,
    "exp": "✅ (A) 飲食吸收的長鏈三酸甘油酯在小腸黏膜再合成後，先組裝成乳糜微粒（chylomicron）經淋巴管、胸管進入血液運送，是餐後運送外源性TG的主要脂蛋白。\n❌ (B) 白蛋白主要運送游離脂肪酸，而非三酸甘油酯。\n❌ (C) HDL負責膽固醇逆向運輸，將周邊組織膽固醇帶回肝臟。\n❌ (D) LDL主要運送內源性膽固醇至周邊組織，不是運送 TG。\n📚 出處：臨床生化學脂質代謝章節「脂蛋白種類與功能」"
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "根據ADA（American Diabetes Association）之建議，使⽤2-hour OGTT（Oral Glucose ToleranceTest），則下列那⼀個⾎糖數值可能被診斷為Impaired glucose tolerance？",
+   "q": "根據ADA（American Diabetes Association）之建議，使用2-hour OGTT（Oral Glucose ToleranceTest），則下列那一個血糖數值可能被診斷為Impaired glucose tolerance？",
    "o": [
     "127 mg/dL",
     "138 mg/dL",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀個試劑可⽤在Direct HDL-Cholesterol分析⽅法中？",
+   "q": "下列那一個試劑可用在Direct HDL-Cholesterol分析方法中？",
    "o": [
     "Sulfated cyclodextrin",
     "Magnesium sulfate和Dextran sulfate",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "糖化⾎紅素HbA1C 可作為糖尿病的參考項⽬，當⾎中HbA1C 濃度⼤於下列何數值時，可診斷為糖尿病？",
+   "q": "糖化血紅素HbA1C 可作為糖尿病的參考項目，當血中HbA1C 濃度大於下列何數值時，可診斷為糖尿病？",
    "o": [
     "0.65%",
     "6.5%",
@@ -639,7 +639,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "o": [
     "可參與乳糜微粒之代謝",
     "可參與VLDL之代謝",
-    "基因缺乏會導致第V型⾼脂蛋⽩⾎症",
+    "基因缺乏會導致第V型高脂蛋白血症",
     "不包含於β-lipoprotein"
    ],
    "a": 2,
@@ -649,11 +649,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下列有關以電泳法來分析⾎清中肌酸激酶（CK）同功酶的敘述，何者正確？",
+   "q": "下列有關以電泳法來分析血清中肌酸激酶（CK）同功酶的敘述，何者正確？",
    "o": [
     "檢體需室溫保存，不可冷藏或冷凍",
     "在pH 8.6之電泳條件下，CK-3向陽極移動之速度最快",
-    "電泳結束，加入反應試劑後，可以可⾒光或螢光進⾏偵測",
+    "電泳結束，加入反應試劑後，可以可見光或螢光進行偵測",
     "電泳結束後，與電泳膠反應之試劑含有NADH和乳酸脫氫酶"
    ],
    "a": 2,
@@ -663,11 +663,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "⾎液中Ammonia增⾼，常⽤於評估下列何種情況？",
+   "q": "血液中Ammonia增高，常用於評估下列何種情況？",
    "o": [
     "肺炎",
     "肝昏迷",
-    "⾼膽固醇⾎症",
+    "高膽固醇血症",
     "吸收不良"
    ],
    "a": 1,
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "以 4-nitrophenyl phosphate 為受質檢測 ALP活性時，其產物為黃⾊，此反應需在 pH值為多少時進⾏？",
+   "q": "以 4-nitrophenyl phosphate 為受質檢測 ALP活性時，其產物為黃色，此反應需在 pH值為多少時進行？",
    "o": [
     "2",
     "4",
@@ -691,10 +691,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "以Nitrophenyl phosphate為受質測定Alkaline phosphatase（ALP）活性時，若試劑加入Amino alcohol，如Diethanol amine（DEA），可促進反應之進⾏，其原理為下列何者？",
+   "q": "以Nitrophenyl phosphate為受質測定Alkaline phosphatase（ALP）活性時，若試劑加入Amino alcohol，如Diethanol amine（DEA），可促進反應之進行，其原理為下列何者？",
    "o": [
     "Amino alcohol可作為Phosphate-accepting buffer",
-    "Amino alcohol可促進ALP與Nitrophenyl phosphate之親和⼒",
+    "Amino alcohol可促進ALP與Nitrophenyl phosphate之親和力",
     "Amino alcohol可抑制Phosphate從受質脫離",
     "Amino alcohol可提昇Nitrophenyl phosphate之溶解度"
    ],
@@ -709,8 +709,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "o": [
     "不需要測CK酵素活性",
     "可同時以anti-M及anti-B抗體測定CK-MB",
-    "會受Adenylate kinase（AK）之⼲擾",
-    "不受溶⾎影響"
+    "會受Adenylate kinase（AK）之干擾",
+    "不受溶血影響"
    ],
    "a": 2,
    "exp": "✅ (C) 免疫分析法偵測CK-MB蛋白質量，不依賴酵素活性；adenylate kinase之干擾主要出現於活性測定法中，免疫法技術上並非以此為主要干擾。\n❌ (A) 免疫法是定量蛋白質，不需測酵素活性。\n❌ (B) 可利用anti-M與anti-B抗體設計免疫分析測定CK-MB。\n❌ (D) 特異性抗體法相對不受溶血（主要影響LDH）干擾。\n📚 出處：臨床生化學酵素檢驗「CK-MB免疫分析法」"
@@ -719,12 +719,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "於競爭性抑制劑（Competitive inhibitor）存在下進⾏酵素反應時，下列敘述何者錯誤？",
+   "q": "於競爭性抑制劑（Competitive inhibitor）存在下進行酵素反應時，下列敘述何者錯誤？",
    "o": [
     "抑制劑之結構與受質相近",
-    "K m提⾼",
-    "最⼤反應速率（Vmax）不受影響",
-    "以Lineweaver-Burk⽅程式作圖，有抑制劑及無抑制劑之直線交會於X軸上"
+    "K m提高",
+    "最大反應速率（Vmax）不受影響",
+    "以Lineweaver-Burk方程式作圖，有抑制劑及無抑制劑之直線交會於X軸上"
    ],
    "a": 3,
    "exp": "✅ (D) 競爭性抑制下Lineweaver-Burk作圖，有無抑制劑之直線交於Y軸同一點（1/Vmax相同），並非交於X軸，故錯誤。\n❌ (A) 競爭性抑制劑結構與受質相近，競爭活性位。\n❌ (B) 需較高受質濃度克服抑制，故Km（表觀）提高。\n❌ (C) Vmax不受影響，高受質時可被克服。\n📚 出處：酵素動力學「競爭性抑制之Lineweaver-Burk圖形」"
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀個酵素屬於轉移酶（Transferase）？",
+   "q": "下列那一個酵素屬於轉移酶（Transferase）？",
    "o": [
     "Alkaline phosphatase（ALP）",
     "Creatine kinase（CK）",
@@ -747,12 +747,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "以動⼒學分析法進⾏肌酸激酶（Creatine kinase）常規檢驗分析時，下列何者錯誤？",
+   "q": "以動力學分析法進行肌酸激酶（Creatine kinase）常規檢驗分析時，下列何者錯誤？",
    "o": [
-    "必須使⽤恆溫裝置",
+    "必須使用恆溫裝置",
     "酵素活性與反應速率成正比",
     "必須連續定時多點測量",
-    "必須採⽤酵素標準液進⾏校正"
+    "必須採用酵素標準液進行校正"
    ],
    "a": 3,
    "exp": "✅ (D) 動力學法測定CK活性時，反應速率與酵素量成正比，以摩爾吸光係數直接計算即可；不需另以酵素標準液校正。\n❌ (A) 酵素反應需恆溫（通常37℃）控制。\n❌ (B) 動力學法核心即活性與速率成正比。\n❌ (C) 需連續多點測量反應速率。\n📚 出處：臨床生化學酵素動力學測定法"
@@ -775,10 +775,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "膽紅素對於環境中的那⼀種因素特別敏感，在檢體處理時應特別注意？",
+   "q": "膽紅素對於環境中的那一種因素特別敏感，在檢體處理時應特別注意？",
    "o": [
     "溫度",
-    "壓⼒",
+    "壓力",
     "酸鹼值",
     "光線"
    ],
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "在酵素動⼒學測定物質時，有時會加入 NADH 作為第⼆受質。請問 NADH 的測定波⻑為多少nm？",
+   "q": "在酵素動力學測定物質時，有時會加入 NADH 作為第二受質。請問 NADH 的測定波長為多少nm？",
    "o": [
     "280",
     "340",
@@ -808,7 +808,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
     "由腦下腺前葉所分泌",
     "抑制Glucagon及Insulin的分泌",
     "抑制Growth hormone的分泌",
-    "調整⾎糖濃度的恒定"
+    "調整血糖濃度的恒定"
    ],
    "a": 0,
    "exp": "✅ (A) Somatostatin由下視丘、胰島D細胞及胃腸道分泌，並非腦下腺前葉分泌，敘述錯誤。\n❌ (B) 可抑制升糖素及胰島素分泌。\n❌ (C) 可抑制生長激素分泌。\n❌ (D) 藉抑制多種激素調節血糖恆定。\n📚 出處：內分泌學「Somatostatin來源與功能」"
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "估算具有⽣物活性的睪固酮（Testosterone）含量，應檢測⾎清睪固酮及下列何者？",
+   "q": "估算具有生物活性的睪固酮（Testosterone）含量，應檢測血清睪固酮及下列何者？",
    "o": [
     "DHEA-S",
     "E2",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "健康未懷孕的年輕女性體內，其Estrone（E1）、Estradiol（E2）與Estriol（E3）的⽣物活性，由⾼⾄低排列順序應為下列何者？",
+   "q": "健康未懷孕的年輕女性體內，其Estrone（E1）、Estradiol（E2）與Estriol（E3）的生物活性，由高至低排列順序應為下列何者？",
    "o": [
     "E1，E2，E3",
     "E3，E2，E1",
@@ -847,7 +847,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "部分的睪固酮（Testosterone）在肝臟與脂肪組織中會代謝為雌⼆醇，是因為這些組織中表現何種酵素？",
+   "q": "部分的睪固酮（Testosterone）在肝臟與脂肪組織中會代謝為雌二醇，是因為這些組織中表現何種酵素？",
    "o": [
     "CYP19（Aromatase）",
     "5α-reductase",
@@ -875,12 +875,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "關於蛋⽩質激素抑鈣素（Calcitonin）的敘述，下列何者錯誤？",
+   "q": "關於蛋白質激素抑鈣素（Calcitonin）的敘述，下列何者錯誤？",
    "o": [
     "主要由甲狀腺濾泡細胞分泌",
-    "在⾎液鈣離⼦濃度增加後⽽分泌",
+    "在血液鈣離子濃度增加後而分泌",
     "可做為甲狀腺癌的腫瘤標誌",
-    "能抑制骨組織釋放鈣離⼦"
+    "能抑制骨組織釋放鈣離子"
    ],
    "a": 0,
    "exp": "✅ (A) 錯誤。Calcitonin 主要由甲狀腺的濾泡旁細胞（C 細胞，parafollicular cells）分泌，而非甲狀腺濾泡細胞；濾泡細胞負責製造甲狀腺素（T3/T4）。\n❌ (B) 正確。血鈣升高時會刺激 C 細胞分泌 calcitonin，以降低血鈣，屬負回饋調控。\n❌ (C) 正確。甲狀腺髓質癌（源自 C 細胞）會大量分泌 calcitonin，故可作為其腫瘤標誌與追蹤指標。\n❌ (D) 正確。Calcitonin 抑制蝕骨細胞活性，減少骨組織釋放鈣離子，以降低血鈣。\n📚 出處：臨床生化學「內分泌與鈣磷代謝」章節，Calcitonin 生理功能與來源"
@@ -889,10 +889,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "關於成⼈⾎漿之Adrenocorticotropic hormone（ACTH）濃度變化，下列敘述何者正確？",
+   "q": "關於成人血漿之Adrenocorticotropic hormone（ACTH）濃度變化，下列敘述何者正確？",
    "o": [
-    "無⽇夜變化",
-    "上午8點⾄10點為⾼峰",
+    "無日夜變化",
+    "上午8點至10點為高峰",
     "夜間為上午的2倍",
     "夜間為上午的4倍"
    ],
@@ -917,10 +917,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "多發性骨髓瘤（Multiple myeloma）是⼀種漿細胞不正常增⽣的⼀種惡性疾病。下列何者最適⽤於偵測多發性骨髓瘤？",
+   "q": "多發性骨髓瘤（Multiple myeloma）是一種漿細胞不正常增生的一種惡性疾病。下列何者最適用於偵測多發性骨髓瘤？",
    "o": [
     "攝護腺組織的特異性抗原（Prostate-specific antigen, PSA）",
-    "β2微球蛋⽩（β2-Microglobulin）",
+    "β2微球蛋白（β2-Microglobulin）",
     "HER-2/neu",
     "C-胜肽（C-peptide）"
    ],
@@ -931,9 +931,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "臨床上常發現吸菸患者會引起下列何種腫瘤標誌升⾼，⽽造成偽陽性的可能？",
+   "q": "臨床上常發現吸菸患者會引起下列何種腫瘤標誌升高，而造成偽陽性的可能？",
    "o": [
-    "甲胎兒蛋⽩（α-Fetoprotein, AFP）",
+    "甲胎兒蛋白（α-Fetoprotein, AFP）",
     "攝護腺特異性抗原（Prostate-specific antigen, PSA）",
     "癌胚胎抗原（Carcinoembryonic antigen, CEA）",
     "腫瘤標誌19-9（Cancer antigen 19-9, CA 19-9）"
@@ -945,7 +945,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "有關攝護腺特異蛋⽩（Prostate-specific antigen, PSA）的敘述，下列何者錯誤？",
+   "q": "有關攝護腺特異蛋白（Prostate-specific antigen, PSA）的敘述，下列何者錯誤？",
    "o": [
     "可作為攝護腺癌的腫瘤標誌",
     "正常攝護腺細胞不會表現",
@@ -959,7 +959,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "醛固酮（Aldosterone）主要由腎上腺⽪質（Adrenal cortex）的那⼀層產⽣？",
+   "q": "醛固酮（Aldosterone）主要由腎上腺皮質（Adrenal cortex）的那一層產生？",
    "o": [
     "束狀層（Zona fasciculata）",
     "透明層（Zona pellucida）",
@@ -973,7 +973,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Phosphate在正常成⼈⾎漿中存在的形式有：①free form ②protein-bound form ③complexed form，若依比例多寡排序，則下列何者正確？",
+   "q": "Phosphate在正常成人血漿中存在的形式有：①free form ②protein-bound form ③complexed form，若依比例多寡排序，則下列何者正確？",
    "o": [
     "①＞②＞③",
     "①＞③＞②",
@@ -987,7 +987,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不會導致低⾎鈣（Hypocalcemia）？",
+   "q": "下列何者不會導致低血鈣（Hypocalcemia）？",
    "o": [
     "Primary hypoparathyroidism",
     "Hypomagnesemia",
@@ -1001,7 +1001,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "Parathyroid hormone（PTH）升⾼時對blood及urine無機磷（Pi）之影響為下列何者？",
+   "q": "Parathyroid hormone（PTH）升高時對blood及urine無機磷（Pi）之影響為下列何者？",
    "o": [
     "blood Pi下降，urine Pi下降",
     "blood Pi下降，urine Pi上升",
@@ -1015,12 +1015,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "遠端腎⼩管對電解質的調控，與下列何者最有關係？",
+   "q": "遠端腎小管對電解質的調控，與下列何者最有關係？",
    "o": [
-    "鎂離⼦",
-    "鉀離⼦",
-    "鈣離⼦",
-    "氯離⼦"
+    "鎂離子",
+    "鉀離子",
+    "鈣離子",
+    "氯離子"
    ],
    "a": 1,
    "exp": "✅ (B) 遠端腎小管（遠曲小管與集尿管）透過 aldosterone 調控鈉再吸收與鉀分泌，是鉀離子排泄最主要的調節部位。\n❌ (A) 鎂主要於亨利氏環粗上升支被動與主動再吸收，遠端調控非其主要機轉。\n❌ (C) 鈣受 PTH 於遠端小管調控，但與本題「電解質調控主角」之敘述相比，鉀更典型。\n❌ (D) 氯離子多隨鈉被動跟隨運輸，非遠端小管特有調控焦點。\n📚 出處：臨床生化學「腎臟電解質調控」章節，遠端小管與鉀排泄"
@@ -1029,7 +1029,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "檢測代謝性酸中毒患者之⾎液檢體，下列何種變化最明顯？",
+   "q": "檢測代謝性酸中毒患者之血液檢體，下列何種變化最明顯？",
    "o": [
     "Concentration of dissolved CO2（cdCO2）過量",
     "Concentration of dissolved CO2（cdCO2）減少",
@@ -1043,7 +1043,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "體液流失過多，⾝體的代償反應為何？",
+   "q": "體液流失過多，身體的代償反應為何？",
    "o": [
     "減少ADH的分泌",
     "增加ADH的分泌",
@@ -1057,7 +1057,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "⽬前可⽤於尿液與⾎液，最可靠且常⽤的驗孕試劑，是檢測下列何種成分？",
+   "q": "目前可用於尿液與血液，最可靠且常用的驗孕試劑，是檢測下列何種成分？",
    "o": [
     "α-Fetoprotein",
     "Luteinizing hormone",
@@ -1071,12 +1071,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "相較於⽔溶性維⽣素，脂溶性維⽣素常具有下列那⼀種特性？",
+   "q": "相較於水溶性維生素，脂溶性維生素常具有下列那一種特性？",
    "o": [
     "常具有輔酶功能",
-    "常被微⽣物利⽤",
-    "在體內貯存時間較⻑",
-    "在消化道比⽔溶性維⽣素吸收快"
+    "常被微生物利用",
+    "在體內貯存時間較長",
+    "在消化道比水溶性維生素吸收快"
    ],
    "a": 2,
    "exp": "✅ (C) 脂溶性維生素（A、D、E、K）可貯存於肝臟與脂肪組織，因此體內留存時間較長，缺乏症狀需較久才出現。\n❌ (A) 具輔酶功能者多為水溶性維生素（如 B 群），非脂溶性之共同特性。\n❌ (B) 被微生物利用並非脂溶性維生素之特性；部分水溶性維生素可由腸道菌合成。\n❌ (D) 脂溶性維生素吸收需膽鹽與脂肪消化協助，過程較慢，並非較快。\n📚 出處：臨床生化學「維生素」章節，脂溶性與水溶性維生素之比較"
@@ -1087,10 +1087,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "type": "single",
    "q": "下列有關Acetaminophen中毒之敘述，何者錯誤？",
    "o": [
-    "此藥物在過量服⽤時，會因細胞⾊素 P450（Cytochrome P450）之作⽤⽽產⽣⼤量⾼毒性之代謝產物",
-    "在服⽤建議劑量下，此藥物之代謝機制⼤部分為直接與麩胱⽢肽（Glutathione）結合",
-    "中毒時會造成⾎清中丙胺酸轉胺酶（Alanine aminotransferase）活性上升",
-    "N-⼄醯半胱胺酸（N-Acetylcysteine）為其解毒劑"
+    "此藥物在過量服用時，會因細胞色素 P450（Cytochrome P450）之作用而產生大量高毒性之代謝產物",
+    "在服用建議劑量下，此藥物之代謝機制大部分為直接與麩胱甘肽（Glutathione）結合",
+    "中毒時會造成血清中丙胺酸轉胺酶（Alanine aminotransferase）活性上升",
+    "N-乙醯半胱胺酸（N-Acetylcysteine）為其解毒劑"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤。治療劑量下 acetaminophen 大部分經 glucuronidation 與 sulfation 代謝，僅少部分由 CYP450 代謝；與 glutathione 結合的是毒性中間產物 NAPQI，並非直接結合。\n❌ (A) 正確。過量時 CYP450（主要 CYP2E1）產生大量高毒性 NAPQI。\n❌ (C) 正確。中毒造成肝細胞壞死，ALT 明顯上升。\n❌ (D) 正確。N-acetylcysteine 補充 glutathione，為標準解毒劑。\n📚 出處：臨床生化學「治療藥物監測與中毒」章節，Acetaminophen 代謝與中毒"
@@ -1116,9 +1116,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "q": "下列何種毒性致癌物為酒精（Ethanol）在肝臟所代謝的產物？",
    "o": [
     "甲醛（Formaldehyde）",
-    "⼄醛（Acetaldehyde）",
+    "乙醛（Acetaldehyde）",
     "甲酸（Formic acid）",
-    "⼄酸（Acetic acid）"
+    "乙酸（Acetic acid）"
    ],
    "a": 1,
    "exp": "✅ (B) 酒精（ethanol）經肝臟酒精脫氫酶（ADH）氧化為乙醛（acetaldehyde），乙醛為毒性致癌物，再經 ALDH 代謝為乙酸。\n❌ (A) 甲醛為甲醇代謝之中間產物，非乙醇主要產物。\n❌ (C) 甲酸為甲醇中毒之毒性代謝物，造成代謝性酸中毒與視神經傷害。\n❌ (D) 乙酸為乙醇代謝之最終無毒產物，非致癌毒性中間物。\n📚 出處：臨床生化學「酒精與毒性物質代謝」章節，乙醇之肝臟代謝途徑"
@@ -1127,12 +1127,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "甲醇或⼄⼆醇中毒時會造成陰離⼦差上升之代謝性酸中毒，下列敘述何者正確？",
+   "q": "甲醇或乙二醇中毒時會造成陰離子差上升之代謝性酸中毒，下列敘述何者正確？",
    "o": [
     "甲醇不會被酒精脫氫酶代謝",
-    "⼄⼆醇造成陰離⼦差上升乃因glyoxal之產⽣",
-    "甲醇或⼄⼆醇在體內代謝會造成有機酸之累積",
-    "甲醇造成陰離⼦差上升乃因其會在腎臟形成草酸鈣結晶"
+    "乙二醇造成陰離子差上升乃因glyoxal之產生",
+    "甲醇或乙二醇在體內代謝會造成有機酸之累積",
+    "甲醇造成陰離子差上升乃因其會在腎臟形成草酸鈣結晶"
    ],
    "a": 2,
    "exp": "✅ (C) 甲醇與乙二醇在體內經代謝產生有機酸（甲酸、羥乙酸、草酸等），累積造成高陰離子差代謝性酸中毒。\n❌ (A) 甲醇會經酒精脫氫酶代謝為甲醛再成甲酸，此敘述錯誤。\n❌ (B) 乙二醇造成陰離子差上升主要因羥乙酸、甘醇酸等酸性代謝物，而非 glyoxal。\n❌ (D) 草酸鈣結晶造成腎損傷，但陰離子差上升主因酸性代謝物累積，非結晶本身。\n📚 出處：臨床生化學「中毒與酸鹼異常」章節，甲醇／乙二醇中毒機轉"

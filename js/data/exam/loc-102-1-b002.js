@@ -19,10 +19,10 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "依憲法增修條文之規定，有關公務人員考績之法制事項，是屬於下列何者之職權？",
+   "q": "依憲法增修條文之規定，有關公務人員考績之法制事項，是屬於下列何者之職權？",
    "o": [
-    "行政院",
-    "立法院",
+    "行政院",
+    "立法院",
     "考試院",
     "司法院"
    ],
@@ -33,10 +33,10 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "關於憲法之解釋，應由下列何者為之？",
+   "q": "關於憲法之解釋，應由下列何者為之？",
    "o": [
-    "行政院法規會",
-    "立法院",
+    "行政院法規會",
+    "立法院",
     "監察院",
     "司法院"
    ],
@@ -47,12 +47,12 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "有關國稅與地方稅之劃分敘述，下列何者正確？",
+   "q": "有關國稅與地方稅之劃分敘述，下列何者正確？",
    "o": [
-    "由中央立法並執行之",
-    "由中央立法交由縣執行之",
-    "由地方立法",
-    "由地方立法並執行之"
+    "由中央立法並執行之",
+    "由中央立法交由縣執行之",
+    "由地方立法",
+    "由地方立法並執行之"
    ],
    "a": 0,
    "exp": "✅ (A) 憲法第 107 條規定，國稅與省稅、縣稅之劃分由中央立法並執行之。\n❌ (B) 該事項不屬中央立法交由縣執行的類型。\n❌ (C) 稅目劃分不由地方立法。\n❌ (D) 亦非地方立法並執行。\n📚 出處：憲法第 107 條；財政收支劃分法"
@@ -61,12 +61,12 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "依憲法增修條文之規定，有關國民健康之基本國策，國家應推行：",
+   "q": "依憲法增修條文之規定，有關國民健康之基本國策，國家應推行：",
    "o": [
     "全民健康保險",
     "全民人壽保險",
     "建設全民免費運動中心",
-    "醫療事業公有化"
+    "醫療事業公有化"
    ],
    "a": 0,
    "exp": "✅ (A) 憲法增修條文第 10 條第 5 項規定，國家應推行全民健康保險，並促進現代和傳統醫藥之研究發展。\n❌ (B) 憲法未規定推行全民人壽保險。\n❌ (C) 免費運動中心非憲法明定的基本國策。\n❌ (D) 憲法未要求醫療事業公有化。\n📚 出處：憲法第 157 條；憲法增修條文第 10 條"
@@ -75,11 +75,11 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "依司法院大法官解釋，下列何者屬於憲法中具有本質之重要性，如修改條文予以變更，則憲法整體規範秩序將形同破毀？",
+   "q": "依司法院大法官解釋，下列何者屬於憲法中具有本質之重要性，如修改條文予以變更，則憲法整體規範秩序將形同破毀？",
    "o": [
     "總統之職權",
     "中央與地方分權之權限分配",
-    "權力分立與制衡",
+    "權力分立與制衡",
     "釋憲機關之職權"
    ],
    "a": 2,
@@ -89,12 +89,12 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "以下何者並非司法院大法官釋字第 580 號，對於「契約自由」之見解？",
+   "q": "以下何者並非司法院大法官釋字第 580 號，對於「契約自由」之見解？",
    "o": [
     "係源於個人之人格發展自由，個人得自由決定其生活資源之使用、收益及處分",
-    "契約自由包含締結契約與消極不締結契約之自由",
-    "契約自由之限制，得由行政機關基於維護公益之必要，以行政處分為之",
-    "屬於憲法第 22 條所保障之一般自由權利"
+    "契約自由包含締結契約與消極不締結契約之自由",
+    "契約自由之限制，得由行政機關基於維護公益之必要，以行政處分為之",
+    "屬於憲法第 22 條所保障之一般自由權利"
    ],
    "a": 2,
    "exp": "✅ (C) 釋字第 580 號並未謂契約自由得由行政機關逕以行政處分限制；對契約自由的限制仍應符合法律保留與比例原則。\n❌ (A) 是。契約自由源於個人人格發展自由。\n❌ (B) 是。包含締約與不締約的自由。\n❌ (D) 是。屬憲法第 22 條所保障的自由權。\n📚 出處：憲法第 22、23 條；司法院釋字第 580 號解釋"
@@ -103,12 +103,12 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "憲法第 23 條所稱之「必要」，屬於下列何種原則？",
+   "q": "憲法第 23 條所稱之「必要」，屬於下列何種原則？",
    "o": [
-    "比例原則",
-    "依法行政原則",
+    "比例原則",
+    "依法行政原則",
     "明確性原則",
-    "裁量原則"
+    "裁量原則"
    ],
    "a": 0,
    "exp": "✅ (A)「所必要者」要求限制手段須為達成目的所必要，即比例原則的規範依據。\n❌ (B) 依法行政原則拘束行政機關的行為依據。\n❌ (C) 明確性原則要求規範內容可理解、可預見。\n❌ (D) 裁量原則規範行政機關行使裁量的界限。\n📚 出處：憲法第 23 條；行政程序法第 7 條"
@@ -117,10 +117,10 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "除法律另有規定外，下列何者不屬於「法律保留」範圍？",
+   "q": "除法律另有規定外，下列何者不屬於「法律保留」範圍？",
    "o": [
     "大學自治事項",
-    "基本權利之限制",
+    "基本權利之限制",
     "國家機關之職權與總員額",
     "各級法院之組織"
    ],
@@ -131,11 +131,11 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "依據司法院大法官釋字第 443 號，役男出境處理辦法限制役男出境的相關規定，主要意旨為何？",
+   "q": "依據司法院大法官釋字第 443 號，役男出境處理辦法限制役男出境的相關規定，主要意旨為何？",
    "o": [
     "違憲，對人身自由之重大限制",
-    "違憲，未得法律具體明確授權限制遷徙自由",
-    "合憲，符合法律保留原則",
+    "違憲，未得法律具體明確授權限制遷徙自由",
+    "合憲，符合法律保留原則",
     "合憲，符合授權明確性原則"
    ],
    "a": 1,
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列何者係屬人民之司法受益權？",
+   "q": "下列何者係屬人民之司法受益權？",
    "o": [
     "請願",
     "訴訟",
@@ -159,9 +159,9 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "依憲法第 132 條之規定，選舉應嚴禁下列那一種行為？",
+   "q": "依憲法第 132 條之規定，選舉應嚴禁下列那一種行為？",
    "o": [
-    "威脅利誘",
+    "威脅利誘",
     "脫黨",
     "政黨輔選",
     "公務員下班後助選"
@@ -173,10 +173,10 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "依憲法本文之規定，下列何者有依法公布法律，發布命令的權限？",
+   "q": "依憲法本文之規定，下列何者有依法公布法律，發布命令的權限？",
    "o": [
-    "立法院院長",
-    "行政院院長",
+    "立法院院長",
+    "行政院院長",
     "總統府秘書長",
     "總統"
    ],
@@ -187,11 +187,11 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "司法院大法官組成之憲法法庭，審理下列何者？",
+   "q": "司法院大法官組成之憲法法庭，審理下列何者？",
    "o": [
-    "統一解釋命令案",
+    "統一解釋命令案",
     "總統、副總統之彈劾案",
-    "統一解釋法律案",
+    "統一解釋法律案",
     "非常上訴"
    ],
    "a": 1,
@@ -201,12 +201,12 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "司法院依據憲法規定，並未擁有下列何種權限？",
+   "q": "司法院依據憲法規定，並未擁有下列何種權限？",
    "o": [
     "解釋憲法",
-    "統一解釋法律",
-    "統一解釋命令",
-    "制定法律"
+    "統一解釋法律",
+    "統一解釋命令",
+    "制定法律"
    ],
    "a": 3,
    "exp": "✅ (D) 制定法律是立法院的職權，司法院僅有法律提案權而無制定權。\n❌ (A) 司法院解釋憲法。\n❌ (B) 司法院統一解釋法律。\n❌ (C) 司法院統一解釋命令。\n📚 出處：憲法第 62、78 條；司法院釋字第 175 號解釋"
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列考試中，何者不是考試院掌理的考試？",
+   "q": "下列考試中，何者不是考試院掌理的考試？",
    "o": [
     "普通考試",
     "高等考試",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "依司法院大法官釋字第 472 號，國家為謀社會福利應實施社會保險制度；…惟對於無力繳納保費者，國家應給予適當之救助…。此點為以下何種基本權功能？",
+   "q": "依司法院大法官釋字第 472 號，國家為謀社會福利應實施社會保險制度；…惟對於無力繳納保費者，國家應給予適當之救助…。此點為以下何種基本權功能？",
    "o": [
     "人民的義務",
     "程序保障功能",
@@ -243,12 +243,12 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "依司法院大法官解釋，下列何者違反比例原則？",
+   "q": "依司法院大法官解釋，下列何者違反比例原則？",
    "o": [
-    "傳染病防治法規定曾與傳染病病人接觸者，得令遷入指定之處所檢查",
-    "電信法規定未經核准擅自使用無線電頻率者，應予處罰及沒收電信器材",
-    "社會秩序維護法規定無正當理由，跟追他人，經勸阻不聽者，處新臺幣 3 千元以下罰鍰或申誡",
-    "所得稅法規定扣繳義務人不按實補報扣繳憑單者，一律按應扣未扣或短扣之稅額處 3 倍之罰鍰"
+    "傳染病防治法規定曾與傳染病病人接觸者，得令遷入指定之處所檢查",
+    "電信法規定未經核准擅自使用無線電頻率者，應予處罰及沒收電信器材",
+    "社會秩序維護法規定無正當理由，跟追他人，經勸阻不聽者，處新臺幣 3 千元以下罰鍰或申誡",
+    "所得稅法規定扣繳義務人不按實補報扣繳憑單者，一律按應扣未扣或短扣之稅額處 3 倍之罰鍰"
    ],
    "a": 3,
    "exp": "✅ (D) 釋字第 673 號認為，扣繳義務人違反義務一律處三倍罰鍰、未設減輕或免除的彈性，已逾必要程度，違反比例原則。\n❌ (A) 為防治傳染病所必要，合憲（釋字第 690 號）。\n❌ (B) 釋字第 678 號認電信法的處罰與沒收規定合憲。\n❌ (C) 釋字第 689 號認跟追條款的處罰未違反比例原則。\n📚 出處：憲法第 23 條；司法院釋字第 673、678、689、690 號解釋"
@@ -257,12 +257,12 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列關於我國婚姻與家庭制度之敘述，何者錯誤？",
+   "q": "下列關於我國婚姻與家庭制度之敘述，何者錯誤？",
    "o": [
     "婚姻自由為憲法所保障之自由權",
-    "民法關於重婚無效之規定，不受憲法之保障",
-    "婚姻與家庭為社會形成與發展之基礎，受憲法制度性保障",
-    "性行為自由受憲法第 22 條之保障，並應受婚姻與家庭制度之制約"
+    "民法關於重婚無效之規定，不受憲法之保障",
+    "婚姻與家庭為社會形成與發展之基礎，受憲法制度性保障",
+    "性行為自由受憲法第 22 條之保障，並應受婚姻與家庭制度之制約"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤在此。重婚無效的規定正是為維護一夫一妻的婚姻制度，屬憲法制度性保障的具體化，而非不受憲法保障。\n❌ (A) 正確。婚姻自由受憲法第 22 條保障。\n❌ (C) 正確。婚姻與家庭受憲法制度性保障（釋字第 554 號）。\n❌ (D) 正確。性行為自由應受婚姻與家庭制度的制約（釋字第 554 號）。\n📚 出處：憲法第 22 條；民法第 985、988 條；司法院釋字第 362、552、554 號解釋"
@@ -271,12 +271,12 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "依司法院大法官釋字第 694 號，所得稅法規定扶養其他親屬或家屬須未滿 20 歲或年滿 60 歲始得減除免稅額，係違反下列何種原則？",
+   "q": "依司法院大法官釋字第 694 號，所得稅法規定扶養其他親屬或家屬須未滿 20 歲或年滿 60 歲始得減除免稅額，係違反下列何種原則？",
    "o": [
-    "比例原則",
+    "比例原則",
     "平等原則",
     "信賴保護原則",
-    "裁量權正當行使原則"
+    "裁量權正當行使原則"
    ],
    "a": 1,
    "exp": "✅ (B) 釋字第 694 號認為，以受扶養者的年齡設限而排除其他實際受扶養親屬的免稅額，形成無正當理由的差別待遇，違反平等原則。\n❌ (A) 該解釋以平等原則為審查基準，非比例原則。\n❌ (C) 未涉及信賴保護。\n❌ (D) 亦非裁量權行使的問題。\n📚 出處：憲法第 7、19 條；司法院釋字第 694 號解釋"
@@ -285,11 +285,11 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "關於侵權責任，下列敘述何者錯誤？",
+   "q": "關於侵權責任，下列敘述何者錯誤？",
    "o": [
-    "僱用人對受僱人執行職務所生的損害，必須負起疏於監督的侵權責任",
+    "僱用人對受僱人執行職務所生的損害，必須負起疏於監督的侵權責任",
     "百貨公司對電梯瑕疵所引起顧客的損害，必須負起疏於維護的侵權責任",
-    "定作人對於承攬人因施作勞務所生的損害，必須負起疏於監督的侵權責任",
+    "定作人對於承攬人因施作勞務所生的損害，必須負起疏於監督的侵權責任",
     "父母對小孩打破別人窗戶，必須負起疏於監督的侵權責任"
    ],
    "a": 2,
@@ -299,12 +299,12 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "社團總會之召集程序或決議方法，違反法令或章程之法律效果為何？",
+   "q": "社團總會之召集程序或決議方法，違反法令或章程之法律效果為何？",
    "o": [
     "無效",
     "社員得以意思表示撤銷之",
-    "出席社員當場表示異議者，得於決議後 3 個月內，請求法院撤銷其決議",
-    "效力未定"
+    "出席社員當場表示異議者，得於決議後 3 個月內，請求法院撤銷其決議",
+    "效力未定"
    ],
    "a": 2,
    "exp": "✅ (C) 民法第 56 條規定，總會的召集程序或決議方法違反法令或章程時，出席社員得於決議當時表示異議，並於決議後三個月內請求法院撤銷其決議。\n❌ (A) 決議內容違反法令或章程者始為無效。\n❌ (B) 撤銷須請求法院為之，不能逕以意思表示撤銷。\n❌ (D) 並非效力未定。\n📚 出處：民法第 56 條"
@@ -313,12 +313,12 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "甲未獲乙之授權，竟擅自以甲自己之名義，將乙之腳踏車所有權移轉於惡意之丙，其法律效果為何？",
+   "q": "甲未獲乙之授權，竟擅自以甲自己之名義，將乙之腳踏車所有權移轉於惡意之丙，其法律效果為何？",
    "o": [
-    "甲之處分行為有效",
-    "甲之處分行為無效",
-    "乙得撤銷甲之處分行為",
-    "乙承認，甲之處分行為始生效力"
+    "甲之處分行為有效",
+    "甲之處分行為無效",
+    "乙得撤銷甲之處分行為",
+    "乙承認，甲之處分行為始生效力"
    ],
    "a": 3,
    "exp": "✅ (D) 甲以自己名義處分他人之物，屬無權處分，依民法第 118 條經有權利人乙承認始生效力。\n❌ (A) 未經承認前不生效力。\n❌ (B) 並非確定無效，而是效力未定。\n❌ (C) 乙的權利是承認與否，不是撤銷。\n📚 出處：民法第 118 條；丙為惡意故不受善意取得保護（第 801、948 條）"
@@ -327,12 +327,12 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "甲在汽車中放置炸彈，引爆炸彈後造成車內之乘客 A、B 兩人死亡，甲之行為應如何論罪？",
+   "q": "甲在汽車中放置炸彈，引爆炸彈後造成車內之乘客 A、B 兩人死亡，甲之行為應如何論罪？",
    "o": [
-    "甲成立兩個殺人罪，且一罪一罰",
-    "甲以一行為觸犯兩個殺人罪，成立想像競合",
-    "甲以概括犯意，連續二行為觸犯殺人罪，為連續犯",
-    "甲利用同一個機會觸犯兩個殺人罪，為集合犯"
+    "甲成立兩個殺人罪，且一罪一罰",
+    "甲以一行為觸犯兩個殺人罪，成立想像競合",
+    "甲以概括犯意，連續二行為觸犯殺人罪，為連續犯",
+    "甲利用同一個機會觸犯兩個殺人罪，為集合犯"
    ],
    "a": 1,
    "exp": "✅ (B) 甲僅有引爆炸彈一個行為，卻侵害 A、B 二人的生命法益而觸犯二個殺人罪，屬一行為觸犯數罪名的想像競合，從一重處斷。\n❌ (A) 僅一個行為，不成立數罪併罰的一罪一罰。\n❌ (C) 連續犯須有數個行為，且該規定已於 95 年刪除。\n❌ (D) 集合犯係指本質上預定反覆實施的構成要件行為，與本件不符。\n📚 出處：刑法第 55 條（想像競合）"
@@ -341,12 +341,12 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列關於刑事責任之敘述，何者正確？",
+   "q": "下列關於刑事責任之敘述，何者正確？",
    "o": [
-    "故意行為之處罰，以有特別規定者，為限",
-    "行為人對於構成犯罪之事實，預見其發生而其發生並不違背其本意者，以過失論",
-    "行為人對於構成犯罪之事實，雖預見其能發生而確信其不發生者，以故意論",
-    "除有正當理由而無法避免者外，不得因不知法律而免除刑事責任"
+    "故意行為之處罰，以有特別規定者，為限",
+    "行為人對於構成犯罪之事實，預見其發生而其發生並不違背其本意者，以過失論",
+    "行為人對於構成犯罪之事實，雖預見其能發生而確信其不發生者，以故意論",
+    "除有正當理由而無法避免者外，不得因不知法律而免除刑事責任"
    ],
    "a": 3,
    "exp": "✅ (D) 刑法第 16 條規定，除有正當理由而屬無法避免者外，不得因不知法律而免除刑事責任。\n❌ (A) 顛倒了原則，須有特別規定始處罰的是過失行為。\n❌ (B) 預見其發生而其發生不違背本意者，以「故意」論（間接故意）。\n❌ (C) 預見能發生而確信其不發生者，以「過失」論（有認識過失）。\n📚 出處：刑法第 12、13、14、16 條"
@@ -355,12 +355,12 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "甲出版社未經消費者乙要約逕自寄送雜誌，並載明：「若不欲訂閱，請寄回本社。」下列敘述，何者正確？",
+   "q": "甲出版社未經消費者乙要約逕自寄送雜誌，並載明：「若不欲訂閱，請寄回本社。」下列敘述，何者正確？",
    "o": [
-    "消費者乙若不欲訂閱，應依企業經營者要求寄回商品",
-    "消費者乙在寄送後逾 1 個月未表示承諾時，視為同意購買該商品",
+    "消費者乙若不欲訂閱，應依企業經營者要求寄回商品",
+    "消費者乙在寄送後逾 1 個月未表示承諾時，視為同意購買該商品",
     "寄送人經消費者乙定相當期限通知取回而逾期未取回或無法通知者，視為拋棄其寄投之商品",
-    "消費者乙對於寄回商品所支出之費用，不得對甲請求"
+    "消費者乙對於寄回商品所支出之費用，不得對甲請求"
    ],
    "a": 2,
    "exp": "✅ (C) 消費者保護法第 20 條規定，寄送人經消費者定相當期限通知取回而逾期未取回或無法通知者，視為拋棄其寄投的商品。\n❌ (A) 消費者不負保管及寄回義務。\n❌ (B) 未為承諾者不因逾期而視為同意購買。\n❌ (D) 因寄送物所受的損害及支出的費用，得向寄送人請求償還。\n📚 出處：消費者保護法第 20 條；民法第 161 條"
@@ -369,12 +369,12 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "依行政組織之概念，衛生福利部中央健康保險署之性質為下列何者？",
+   "q": "依行政組織之概念，衛生福利部中央健康保險署之性質為下列何者？",
    "o": [
-    "行政機關",
+    "行政機關",
     "國營事業",
-    "行政法人",
-    "醫療機構"
+    "行政法人",
+    "醫療機構"
    ],
    "a": 0,
    "exp": "✅ (A) 中央健康保險署是依組織法設立、有獨立編制與預算、得對外行使公權力並表示意思的機關。\n❌ (B) 它不是以營利為目的的國營事業。\n❌ (C) 行政法人須依法律另行設立，健保署非行政法人。\n❌ (D) 它是保險人與主管機關，不是提供診療的醫療機構。\n📚 出處：行政程序法第 2 條；中央行政機關組織基準法；全民健康保險法"
@@ -383,12 +383,12 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "依司法院大法官解釋，下列何者屬於應由法律直接規範之「國會保留」（絕對法律保留）的事項？",
+   "q": "依司法院大法官解釋，下列何者屬於應由法律直接規範之「國會保留」（絕對法律保留）的事項？",
    "o": [
-    "役男入出境的管理",
-    "消滅時效制度",
+    "役男入出境的管理",
+    "消滅時效制度",
     "空氣污染防制費的徵收標準",
-    "全民健康保險不給付的診療服務及藥品項目"
+    "全民健康保險不給付的診療服務及藥品項目"
    ],
    "a": 1,
    "exp": "✅ (B) 釋字第 474 號指出，消滅時效制度攸關人民權利義務的存續，其要件與效果應以法律明定，不得授權以命令定之。\n❌ (A) 役男入出境管理得由法律授權以命令規範細節（釋字第 443 號的層級化保留）。\n❌ (C) 空污費徵收標準得由法律授權以命令定之（釋字第 426 號）。\n❌ (D) 健保不給付項目得由法律授權訂定（釋字第 524 號要求授權明確）。\n📚 出處：憲法第 23 條；司法院釋字第 426、443、474、524 號解釋"
@@ -397,12 +397,12 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列關於共同著作之敘述，何者錯誤？",
+   "q": "下列關於共同著作之敘述，何者錯誤？",
    "o": [
-    "共同著作係指 2 人以上共同完成之著作，其各人之創作不能分離利用",
-    "共同著作之著作財產權存續至最後死亡之著作人死亡後 50 年",
-    "共同著作之利用，須經全體著作財產權人之過半數同意",
-    "共同著作之著作人，得於著作人中選定代表人行使著作人格權"
+    "共同著作係指 2 人以上共同完成之著作，其各人之創作不能分離利用",
+    "共同著作之著作財產權存續至最後死亡之著作人死亡後 50 年",
+    "共同著作之利用，須經全體著作財產權人之過半數同意",
+    "共同著作之著作人，得於著作人中選定代表人行使著作人格權"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤在此。著作權法第 40 條之 1 規定，共同著作的著作財產權，非經著作財產權人全體同意不得行使，並非過半數即可。\n❌ (A) 正確。共同著作以各人創作不能分離利用為要件。\n❌ (B) 正確。存續至最後死亡的著作人死亡後五十年。\n❌ (D) 正確。得選定代表人行使著作人格權。\n📚 出處：著作權法第 8、19、31、40 條之 1"
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "若家庭暴力之被害人有受家庭暴力之急迫危險時，依家庭暴力防治法得經由聲請法院核發緊急保護令保護被害人，以避免法院核發通常保護令之審理期程過長而緩不濟急，請問緊急保護令之聲請，得由何者為之？",
+   "q": "若家庭暴力之被害人有受家庭暴力之急迫危險時，依家庭暴力防治法得經由聲請法院核發緊急保護令保護被害人，以避免法院核發通常保護令之審理期程過長而緩不濟急，請問緊急保護令之聲請，得由何者為之？",
    "o": [
     "被害人",
     "檢察官、警察機關或直轄市、縣（市）主管機關",
@@ -425,12 +425,12 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "消費者債務清理條例與消費者債務清理條例施行細則的關係是：",
+   "q": "消費者債務清理條例與消費者債務清理條例施行細則的關係是：",
    "o": [
     "特別法與普通法",
     "母法與子法",
-    "原則法與例外法",
-    "強行法與任意法"
+    "原則法與例外法",
+    "強行法與任意法"
    ],
    "a": 1,
    "exp": "✅ (B) 施行細則是依本條例授權訂定、就本條例施行事項所為的補充規定，兩者為母法與子法的關係。\n❌ (A) 特別法與普通法是同位階規範間就同一事項的規定關係。\n❌ (C) 原則法與例外法是同一法內的規範關係。\n❌ (D) 強行法與任意法是依當事人得否排除適用而區分。\n📚 出處：中央法規標準法第 3、7 條"
@@ -615,7 +615,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
     "Prepare for the summer while you are in the winter."
    ],
    "a": 1,
-   "psg": "For many, summer is the time to shed the extra pounds piled on all winter. But for some of those trying to lose weight, there’s often this one spot on their body that just won’t let go of that fat. It turns out there’s a genetic reason for this and the information is proving helpful to researchers trying to learn who is at risk for diabetes. Dr. Ronald Kahn, president of Boston’s Joslin Diabetes Center, says the research stems from basic questions people ask of him. He explains, “People ask me as a diabetes and obesity expert, … ‘Doctor, why is it that when I gain weight it always goes to my belly?’ Or, ‘When I lose weight my face gets thin and my hips stay big?’” Kahn and his team have identified genes that match up to where our bodies store fat. Kahn said fat location is an important risk factor in developing diabetes. He said, “When fat is inter-abdominal—that is, inside our bellies, the so-called beer belly type of obesity—this fat creates more insulin resistance. And remember that insulin is the major hormone that controls our blood sugar.” He said doctors might one day be able to analyze someone’s genes and warn those with the greatest disposition for large bellies. 閱讀上文，回答第 43 題至第 46 題",
+   "psg": "For many, summer is the time to shed the extra pounds piled on all winter. But for some of those trying to lose weight, there’s often this one spot on their body that just won’t let go of that fat. It turns out there’s a genetic reason for this and the information is proving helpful to researchers trying to learn who is at risk for diabetes. Dr. Ronald Kahn, president of Boston’s Joslin Diabetes Center, says the research stems from basic questions people ask of him. He explains, “People ask me as a diabetes and obesity expert, … ‘Doctor, why is it that when I gain weight it always goes to my belly?’ Or, ‘When I lose weight my face gets thin and my hips stay big?’” Kahn and his team have identified genes that match up to where our bodies store fat. Kahn said fat location is an important risk factor in developing diabetes. He said, “When fat is inter-abdominal—that is, inside our bellies, the so-called beer belly type of obesity—this fat creates more insulin resistance. And remember that insulin is the major hormone that controls our blood sugar.” He said doctors might one day be able to analyze someone’s genes and warn those with the greatest disposition for large bellies. 閱讀上文，回答第 43 題至第 46 題",
    "exp": "✅ (B) 全文主旨：研究人員找到與「脂肪囤積部位」相對應的基因，說明脂肪長在哪裡（例如減肥時某處就是瘦不下來）有遺傳上的原因，並可藉此找出糖尿病高風險者，故選「體重（脂肪分布）可能由基因決定」。\n❌ (A) 文中說的是腹內脂肪造成胰島素阻抗、是糖尿病的風險因子，並非「糖尿病來自多餘體重」，且這只是細節。\n❌ (C) 文中提到脂肪可能囤在臉、臀部、腹部等不同部位，並非只存在肚子。\n❌ (D) 夏天減肥只是開頭引言，不是主旨。\n📚 出處：英文閱讀測驗－主旨題（main idea）"
   },
   {
@@ -630,7 +630,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
     "People with too much hormone that controls the blood sugar."
    ],
    "a": 2,
-   "psg": "For many, summer is the time to shed the extra pounds piled on all winter. But for some of those trying to lose weight, there’s often this one spot on their body that just won’t let go of that fat. It turns out there’s a genetic reason for this and the information is proving helpful to researchers trying to learn who is at risk for diabetes. Dr. Ronald Kahn, president of Boston’s Joslin Diabetes Center, says the research stems from basic questions people ask of him. He explains, “People ask me as a diabetes and obesity expert, … ‘Doctor, why is it that when I gain weight it always goes to my belly?’ Or, ‘When I lose weight my face gets thin and my hips stay big?’” Kahn and his team have identified genes that match up to where our bodies store fat. Kahn said fat location is an important risk factor in developing diabetes. He said, “When fat is inter-abdominal—that is, inside our bellies, the so-called beer belly type of obesity—this fat creates more insulin resistance. And remember that insulin is the major hormone that controls our blood sugar.” He said doctors might one day be able to analyze someone’s genes and warn those with the greatest disposition for large bellies. 閱讀上文，回答第 43 題至第 46 題",
+   "psg": "For many, summer is the time to shed the extra pounds piled on all winter. But for some of those trying to lose weight, there’s often this one spot on their body that just won’t let go of that fat. It turns out there’s a genetic reason for this and the information is proving helpful to researchers trying to learn who is at risk for diabetes. Dr. Ronald Kahn, president of Boston’s Joslin Diabetes Center, says the research stems from basic questions people ask of him. He explains, “People ask me as a diabetes and obesity expert, … ‘Doctor, why is it that when I gain weight it always goes to my belly?’ Or, ‘When I lose weight my face gets thin and my hips stay big?’” Kahn and his team have identified genes that match up to where our bodies store fat. Kahn said fat location is an important risk factor in developing diabetes. He said, “When fat is inter-abdominal—that is, inside our bellies, the so-called beer belly type of obesity—this fat creates more insulin resistance. And remember that insulin is the major hormone that controls our blood sugar.” He said doctors might one day be able to analyze someone’s genes and warn those with the greatest disposition for large bellies. 閱讀上文，回答第 43 題至第 46 題",
    "exp": "✅ (C) 文中 Kahn 指出腹內脂肪（the so-called beer belly type of obesity，即「啤酒肚」型肥胖）會造成較多胰島素阻抗，是發展成糖尿病的重要風險因子，故啤酒肚者風險最高。\n❌ (A) 「臀部大」只出現在民眾的提問中，文中未說它與糖尿病有關。\n❌ (B) 文中說的是「胰島素阻抗」（insulin resistance），不是體內胰島素太多。\n❌ (D) 控制血糖的激素就是胰島素，文中同樣未說激素過多會致病。\n📚 出處：英文閱讀測驗－細節題（insulin resistance、beer belly）"
   },
   {
@@ -645,7 +645,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
     "Inheritance."
    ],
    "a": 0,
-   "psg": "For many, summer is the time to shed the extra pounds piled on all winter. But for some of those trying to lose weight, there’s often this one spot on their body that just won’t let go of that fat. It turns out there’s a genetic reason for this and the information is proving helpful to researchers trying to learn who is at risk for diabetes. Dr. Ronald Kahn, president of Boston’s Joslin Diabetes Center, says the research stems from basic questions people ask of him. He explains, “People ask me as a diabetes and obesity expert, … ‘Doctor, why is it that when I gain weight it always goes to my belly?’ Or, ‘When I lose weight my face gets thin and my hips stay big?’” Kahn and his team have identified genes that match up to where our bodies store fat. Kahn said fat location is an important risk factor in developing diabetes. He said, “When fat is inter-abdominal—that is, inside our bellies, the so-called beer belly type of obesity—this fat creates more insulin resistance. And remember that insulin is the major hormone that controls our blood sugar.” He said doctors might one day be able to analyze someone’s genes and warn those with the greatest disposition for large bellies. 閱讀上文，回答第 43 題至第 46 題",
+   "psg": "For many, summer is the time to shed the extra pounds piled on all winter. But for some of those trying to lose weight, there’s often this one spot on their body that just won’t let go of that fat. It turns out there’s a genetic reason for this and the information is proving helpful to researchers trying to learn who is at risk for diabetes. Dr. Ronald Kahn, president of Boston’s Joslin Diabetes Center, says the research stems from basic questions people ask of him. He explains, “People ask me as a diabetes and obesity expert, … ‘Doctor, why is it that when I gain weight it always goes to my belly?’ Or, ‘When I lose weight my face gets thin and my hips stay big?’” Kahn and his team have identified genes that match up to where our bodies store fat. Kahn said fat location is an important risk factor in developing diabetes. He said, “When fat is inter-abdominal—that is, inside our bellies, the so-called beer belly type of obesity—this fat creates more insulin resistance. And remember that insulin is the major hormone that controls our blood sugar.” He said doctors might one day be able to analyze someone’s genes and warn those with the greatest disposition for large bellies. 閱讀上文，回答第 43 題至第 46 題",
    "exp": "✅ (A) 「disposition」在此指「傾向、體質」，句意是醫師未來可分析基因，提醒那些「最容易長出大肚子」的人，與「tendency（傾向）」同義。\n❌ (B) 「defense」是「防禦」，與句意不合。\n❌ (C) 「discrimination」是「歧視；辨別」，與句意不合。\n❌ (D) 「inheritance」是「遺傳；繼承」，雖與基因相關，但 disposition 本身意指傾向，不等於遺傳。\n📚 出處：英文閱讀測驗－字義題（disposition＝tendency, inclination）"
   },
   {
@@ -660,7 +660,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
     "The genes inherited from one’s family."
    ],
    "a": 3,
-   "psg": "For many, summer is the time to shed the extra pounds piled on all winter. But for some of those trying to lose weight, there’s often this one spot on their body that just won’t let go of that fat. It turns out there’s a genetic reason for this and the information is proving helpful to researchers trying to learn who is at risk for diabetes. Dr. Ronald Kahn, president of Boston’s Joslin Diabetes Center, says the research stems from basic questions people ask of him. He explains, “People ask me as a diabetes and obesity expert, … ‘Doctor, why is it that when I gain weight it always goes to my belly?’ Or, ‘When I lose weight my face gets thin and my hips stay big?’” Kahn and his team have identified genes that match up to where our bodies store fat. Kahn said fat location is an important risk factor in developing diabetes. He said, “When fat is inter-abdominal—that is, inside our bellies, the so-called beer belly type of obesity—this fat creates more insulin resistance. And remember that insulin is the major hormone that controls our blood sugar.” He said doctors might one day be able to analyze someone’s genes and warn those with the greatest disposition for large bellies. 閱讀上文，回答第 43 題至第 46 題",
+   "psg": "For many, summer is the time to shed the extra pounds piled on all winter. But for some of those trying to lose weight, there’s often this one spot on their body that just won’t let go of that fat. It turns out there’s a genetic reason for this and the information is proving helpful to researchers trying to learn who is at risk for diabetes. Dr. Ronald Kahn, president of Boston’s Joslin Diabetes Center, says the research stems from basic questions people ask of him. He explains, “People ask me as a diabetes and obesity expert, … ‘Doctor, why is it that when I gain weight it always goes to my belly?’ Or, ‘When I lose weight my face gets thin and my hips stay big?’” Kahn and his team have identified genes that match up to where our bodies store fat. Kahn said fat location is an important risk factor in developing diabetes. He said, “When fat is inter-abdominal—that is, inside our bellies, the so-called beer belly type of obesity—this fat creates more insulin resistance. And remember that insulin is the major hormone that controls our blood sugar.” He said doctors might one day be able to analyze someone’s genes and warn those with the greatest disposition for large bellies. 閱讀上文，回答第 43 題至第 46 題",
    "exp": "✅ (D) 文中說 Kahn 團隊找到與身體囤積脂肪部位相對應的基因（identified genes that match up to where our bodies store fat），可見脂肪長在哪裡是由遺傳的基因決定。\n❌ (A) 文中未提到吃的食物種類會決定脂肪位置。\n❌ (B) 食量多寡影響的是胖瘦，文中未說它決定脂肪分布。\n❌ (C) 因果顛倒：是脂肪位置（腹內脂肪）影響糖尿病風險，不是糖尿病傾向決定脂肪位置。\n📚 出處：英文閱讀測驗－細節題（genes and fat location）"
   },
   {

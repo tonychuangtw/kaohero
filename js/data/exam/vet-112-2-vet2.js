@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['vet-112-2-vet2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列何者並非diazepam的臨床用途？",
+   "q": "下列何者並非diazepam的臨床用途？",
    "o": [
     "抗痙攣劑",
     "寧神劑",

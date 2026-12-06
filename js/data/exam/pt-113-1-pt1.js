@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['pt-113-1-pt1'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列何種構造在小腸（small intestine）與大腸（large intestine）皆有？",
+   "q": "下列何種構造在小腸（small intestine）與大腸（large intestine）皆有？",
    "o": [
     "絨毛（villus）",
     "杯狀細胞（goblet cell）",

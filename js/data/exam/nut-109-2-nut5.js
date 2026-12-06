@@ -231,10 +231,10 @@ window.APP_EXAM_PAPERS['nut-109-2-nut5'] = {
    "type": "single",
    "q": "維生素 B12 缺乏時，會產生下列何種狀況？",
    "o": [
-    "尿中甲醯亞胺麩胺酸（formiminoglutamic acid）排出量增加",
-    "尿液甲基丙二酸（methylmalonic acid）排出量增加",
+    "尿中甲醯亞胺麩胺酸（formiminoglutamic acid）排出量增加",
+    "尿液甲基丙二酸（methylmalonic acid）排出量增加",
     "血漿中同半胱胺酸（homocysteine）濃度下降",
-    "尿液黃尿酸（xanthurenic acid）排出量增加"
+    "尿液黃尿酸（xanthurenic acid）排出量增加"
    ],
    "a": 1,
    "exp": "✅ (B) 維生素 B12 缺乏會使甲基丙二醯輔酶 A 轉化受阻，導致尿中甲基丙二酸（MMA）排出量增加，為敏感指標。\n❌ (A) 尿中甲醯亞胺麩胺酸（FIGLU）增加為葉酸缺乏之指標。\n❌ (C) 維生素 B12 缺乏會使同半胱胺酸濃度上升而非下降。\n❌ (D) 尿液黃尿酸（xanthurenic acid）增加為維生素 B6 缺乏之指標。\n📚 出處：公共衛生營養學─維生素 B12 生化評估章節"

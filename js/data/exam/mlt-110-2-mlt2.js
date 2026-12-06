@@ -415,7 +415,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "某50歲男性病患，出現頭痛、面部潮紅的症狀，醫生觸診發現脾臟腫大，實驗室檢查發現其Hb 20 g/dL、Hct50%、LAP score上升、JAK2 mutation（＋），則此病患最可能得到下列何種疾病？",
+   "q": "某50歲男性病患，出現頭痛、面部潮紅的症狀，醫生觸診發現脾臟腫大，實驗室檢查發現其Hb 20 g/dL、Hct50%、LAP score上升、JAK2 mutation（＋），則此病患最可能得到下列何種疾病？",
    "o": [
     "Myelofibrosis",
     "Aplastic anemia",
@@ -625,10 +625,10 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt2'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列關於疾病與檢查結果的組合，何者正確？",
+   "q": "下列關於疾病與檢查結果的組合，何者正確？",
    "o": [
-    "Gray platelet syndrome－血小板黏著（adhesion）異常",
-    "Glanzmann thrombasthenia－血小板凝集（aggregation）異常",
+    "Gray platelet syndrome－血小板黏著（adhesion）異常",
+    "Glanzmann thrombasthenia－血小板凝集（aggregation）異常",
     "血友病－PT延長",
     "VWD－urea solubility test異常"
    ],
@@ -695,7 +695,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt2'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "根據行政院衛生福利部公布之捐血標準，捐分離術血小板每次至少須間隔多久？",
+   "q": "根據行政院衛生福利部公布之捐血標準，捐分離術血小板每次至少須間隔多久？",
    "o": [
     "2星期",
     "3星期",

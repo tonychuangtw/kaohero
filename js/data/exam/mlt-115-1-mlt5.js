@@ -894,7 +894,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt5'] = {
     "檢驗報告時效（turnaround time, TAT）",
     "檢驗程序的驗證（verification）",
     "檢驗程序的確認（validation）",
-    "檢驗量測值的量測不確定度（measurement uncertainty, MU）"
+    "檢驗量測值的量測不確定度（measurement uncertainty, MU）"
    ],
    "a": 2,
    "exp": "✅ (C) 自行開發（in-house）之法則、試劑與流程屬尚未建立性能規格的方法，須先完成確認（validation）建立其性能，才能提供服務。\n❌ (A) TAT 是服務效率指標，非方法上線前的品質評估核心。\n❌ (B) verification 用於既有已確效方法導入時確認實驗室表現，不適用自行開發方法。\n❌ (D) 量測不確定度是定量檢驗的後續評估項目，且定性檢測不強調 MU。\n📚 出處：ISO 15189 醫學實驗室認證（方法確認 validation 與驗證 verification 之區別）"

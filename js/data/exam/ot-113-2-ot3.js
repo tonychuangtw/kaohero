@@ -36,7 +36,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot3'] = {
    "q": "一位腦中風個案患側上肢無主動動作且肌肉張力鬆弛（flaccid），職能治療師首先誘發患側手肘屈曲動作（elbow flexion），希望個案產生屈曲協同動作（flexor synergy），而使得肌肉張力增加。此治療師最有可能依據下列那一個治療理論？",
    "o": [
     "動態系統理論（dynamic systems theory）",
-    "本體神經肌肉誘發（proprioceptive neuromuscular facilitation）",
+    "本體神經肌肉誘發（proprioceptive neuromuscular facilitation）",
     "玻巴斯動作發展治療（Bobath approach）",
     "布朗斯壯動作治療（Brunnstrom's Movement Therapy）"
    ],
@@ -47,12 +47,12 @@ window.APP_EXAM_PAPERS['ot-113-2-ot3'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "一名個案的病歷記錄其改良版愛許瓦式痙攣量表（modified Ashworth Scale for Grading Spasticity）的等級為2，請問其臨床表現最可能為下列何者？",
+   "q": "一名個案的病歷記錄其改良版愛許瓦式痙攣量表（modified Ashworth Scale for Grading Spasticity）的等級為2，請問其臨床表現最可能為下列何者？",
    "o": [
-    "個案肌肉張力過高，且肢體持續屈曲或伸直狀態",
-    "個案肌肉張力過高，給予牽張反射測試時，會於大部分的關節活動範圍感到阻力，但肢體仍可輕易被移動",
-    "個案肌肉張力過高，給予牽張反射測試時，會於末段關節活動範圍感到阻力，但肢體仍可輕易被移動",
-    "個案肌肉張力過高，給予牽張反射測試時，會於大部分的關節活動範圍感到阻力，且肢體不易被移動"
+    "個案肌肉張力過高，且肢體持續屈曲或伸直狀態",
+    "個案肌肉張力過高，給予牽張反射測試時，會於大部分的關節活動範圍感到阻力，但肢體仍可輕易被移動",
+    "個案肌肉張力過高，給予牽張反射測試時，會於末段關節活動範圍感到阻力，但肢體仍可輕易被移動",
+    "個案肌肉張力過高，給予牽張反射測試時，會於大部分的關節活動範圍感到阻力，且肢體不易被移動"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：改良版愛許瓦式量表等級2代表肌肉張力明顯增加，在大部分關節活動範圍都可感到阻力，但肢體仍可輕易被移動。\n❌ (A) 肢體持續屈曲或伸直、幾乎無法移動，屬於等級4（患側僵直）的表現。\n❌ (C) 只在末段關節活動範圍感到阻力，屬於等級1+的表現，程度較輕。\n❌ (D) 大部分關節活動範圍都感到阻力且不易被移動，屬於等級3的表現。\n📚 出處：Modified Ashworth Scale for Grading Spasticity 分級標準（0、1、1+、2、3、4）"
@@ -467,9 +467,9 @@ window.APP_EXAM_PAPERS['ot-113-2-ot3'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "神經肌肉電刺激（Neuromuscular Electrical Stimulation）的適應症，下列何者錯誤？",
+   "q": "神經肌肉電刺激（Neuromuscular Electrical Stimulation）的適應症，下列何者錯誤？",
    "o": [
-    "增加或維持關節活動度",
+    "增加或維持關節活動度",
     "誘發肌肉功能",
     "改善肌肉痙攣",
     "降低疼痛"
@@ -556,7 +556,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot3'] = {
     "逆掃描（inverse scanning）",
     "逐步掃描（step scanning）",
     "環狀掃描（circular scanning）",
-    "列－行掃描（row-column scanning）"
+    "列－行掃描（row-column scanning）"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：先逐列掃描、選定該列後再逐一掃描列內字母，稱為列－行掃描。\n❌ (A) 逆掃描為依相反順序自動掃描。\n❌ (B) 逐步掃描為使用者以開關逐步移動選項。\n❌ (C) 環狀掃描為依圓形路徑掃描。\n📚 出處：輔助科技電腦輸入掃描模式（row-column scanning）"

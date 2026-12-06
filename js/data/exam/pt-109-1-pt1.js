@@ -427,7 +427,7 @@ window.APP_EXAM_PAPERS['pt-109-1-pt1'] = {
    "type": "single",
    "q": "一次正常的吸氣與呼氣時，下列何者壓力為0 mmHg的次數最多？",
    "o": [
-    "肋膜間壓（intrapleural pressure）",
+    "肋膜間壓（intrapleural pressure）",
     "肺泡壓（alveolar pressure）",
     "跨肺壓（transpulmonary pressure）",
     "呼吸系統壓（respiratory system pressure）"

@@ -429,7 +429,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "o": [
     "中華肝吸蟲（Clonorchis sinensis）",
     "日本血吸蟲（Schistosoma japonicum）",
-    "伊羅棘口吸蟲（Echinostoma ilocanum）",
+    "伊羅棘口吸蟲（Echinostoma ilocanum）",
     "槍狀肝吸蟲（Dicrocoelium dendriticum）"
    ],
    "a": 1,
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "處理 2x2 列聯表數據之統計分析，若其中一個細格的期望值小於 5，此時應使用下列何種方法執行統計學檢 定較為恰當？",
+   "q": "處理 2x2 列聯表數據之統計分析，若其中一個細格的期望值小於 5，此時應使用下列何種方法執行統計學檢 定較為恰當？",
    "o": [
     "卡方檢定（Chi-square test）",
     "費雪恰當檢定（Fisher’s exact test）",

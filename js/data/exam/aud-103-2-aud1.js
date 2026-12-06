@@ -172,7 +172,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud1'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "控制耳咽管打開的肌肉是下列那一條？",
+   "q": "控制耳咽管打開的肌肉是下列那一條？",
    "o": [
     "鐙骨肌（stapedius muscle）",
     "鼓膜張肌（tensor tympani muscle）",

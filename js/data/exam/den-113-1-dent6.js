@@ -876,10 +876,10 @@ window.APP_EXAM_PAPERS['den-113-1-dent6'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "某一新型含氟牙膏是否能有效治療牙本質知覺敏感症（dentin hypersensitivity）的研究，利用視覺類比量表（visual analogue scale）分別測量50位實驗組及50位對照組在使用牙膏前後的敏感情形，某一研究對象的測量結果如下圖。兩組分別使用牙膏前後疼痛程度的改變量算出後，要比較實驗組與對照組改變量的是否有差別，應採用下列何種統計方法？",
+   "q": "某一新型含氟牙膏是否能有效治療牙本質知覺敏感症（dentin hypersensitivity）的研究，利用視覺類比量表（visual analogue scale）分別測量50位實驗組及50位對照組在使用牙膏前後的敏感情形，某一研究對象的測量結果如下圖。兩組分別使用牙膏前後疼痛程度的改變量算出後，要比較實驗組與對照組改變量的是否有差別，應採用下列何種統計方法？",
    "o": [
     "單一樣本 t 檢定（one sample t test）",
-    "兩組獨立樣本 t 檢定（independent-sample t test）",
+    "兩組獨立樣本 t 檢定（independent-sample t test）",
     "成對樣本 t 檢定（paired-sample t test）",
     "卡方檢定（Chi-square test）"
    ],

@@ -691,10 +691,10 @@ window.APP_EXAM_PAPERS['nut-114-2-nut1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列何種胺基酸不能做為酵素執行酸／鹼催化（acid/base catalysis）時的活性中心（activesite）？",
+   "q": "下列何種胺基酸不能做為酵素執行酸／鹼催化（acid/base catalysis）時的活性中心（activesite）？",
    "o": [
     "組胺酸（histidine）",
-    "甲硫胺酸（methionine）",
+    "甲硫胺酸（methionine）",
     "天門冬胺酸（aspartic acid）",
     "離胺酸（lysine）"
    ],

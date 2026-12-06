@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列何種寄生蟲感染，最有可能造成一種咽喉型的病症（halzoun），導致咽喉劇烈疼痛、出血及呼吸困難？",
+   "q": "下列何種寄生蟲感染，最有可能造成一種咽喉型的病症（halzoun），導致咽喉劇烈疼痛、出血及呼吸困難？",
    "o": [
     "牛羊肝吸蟲（Fasciola hepatica）",
     "貓肝吸蟲（Opisthorchis felineus）",

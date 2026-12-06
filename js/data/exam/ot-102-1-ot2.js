@@ -19,12 +19,12 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "職能治療師根據所能獲得的最佳證據，提供服務，以確保服務之品質，此稱為：",
+   "q": "職能治療師根據所能獲得的最佳證據，提供服務，以確保服務之品質，此稱為：",
    "o": [
-    "職能治療臨床路徑",
-    "以個案為中心之職能治療（client-centered practice）",
-    "以職能為中心之職能治療（occupation-centered practice）",
-    "實證職能治療（evidence-based practice）"
+    "職能治療臨床路徑",
+    "以個案為中心之職能治療（client-centered practice）",
+    "以職能為中心之職能治療（occupation-centered practice）",
+    "實證職能治療（evidence-based practice）"
    ],
    "a": 3,
    "exp": "✅ (D) 依據所能獲得的最佳證據提供服務以確保品質，即實證職能治療（evidence-based practice），主張整合最佳研究證據、治療師臨床專業判斷與個案的價值與偏好來做決策。\n❌ (A) 臨床路徑是針對特定診斷訂出標準化的處置項目與時程，是流程管理工具，不等於以最佳證據為決策依據的原則。\n❌ (B) 以個案為中心強調尊重個案的選擇、與個案共同設定目標，重點在誰主導決策，不在證據。\n❌ (C) 以職能為中心強調以職能活動同時作為治療媒介與治療目的，重點在治療內容的性質。\n📚 出處：實證實務（evidence-based practice）之定義與三要素"

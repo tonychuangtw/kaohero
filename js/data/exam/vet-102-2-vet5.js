@@ -117,11 +117,11 @@ window.APP_EXAM_PAPERS['vet-102-2-vet5'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列對Zearalenone毒素之敘述，何項錯誤？",
+   "q": "下列對Zearalenone毒素之敘述，何項錯誤？",
    "o": [
     "會造成雌性動物的假發情",
     "主要由Fusarium graminearum所產生",
-    "對雞造成產蛋率下降，輸卵管囊腫",
+    "對雞造成產蛋率下降，輸卵管囊腫",
     "主要引起肝病變"
    ],
    "a": 3,

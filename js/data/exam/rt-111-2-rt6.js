@@ -801,7 +801,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt6'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "有關慢性高山症（chronic mountain sickness）的敘述，下列何者錯誤？",
+   "q": "有關慢性高山症（chronic mountain sickness）的敘述，下列何者錯誤？",
    "o": [
     "可見於生長在高海拔或由低海拔遷移至高海拔超過一年之居民",
     "患者血球容積比（hematocrit）可高至60～70%",

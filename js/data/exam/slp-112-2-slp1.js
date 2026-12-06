@@ -244,7 +244,7 @@ window.APP_EXAM_PAPERS['slp-112-2-slp1'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "正常說話的發聲閾壓（phonation threshold pressure）大約為多少？",
+   "q": "正常說話的發聲閾壓（phonation threshold pressure）大約為多少？",
    "o": [
     "聲門內壓 3-5 cm H2O",
     "聲門下壓 3-5 cm H2O",

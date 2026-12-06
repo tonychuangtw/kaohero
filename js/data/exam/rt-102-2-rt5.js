@@ -419,12 +419,12 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "有關敗血性休克使用升壓劑治療時，下列敘述何者錯誤？",
+   "q": "有關敗血性休克使用升壓劑治療時，下列敘述何者錯誤？",
    "o": [
-    "Dopamine 可能造成腸內循環下降，組織代謝酸性物質增加",
-    "Vasopressin 建議使用濃度為 0.1～0.4 units per minute",
-    "Norepinephrine 使血管收縮，但不增加心輸出量",
-    "Dopamine 使用量低於 5 μg/kg/min 比較沒有升壓效果"
+    "Dopamine 可能造成腸內循環下降，組織代謝酸性物質增加",
+    "Vasopressin 建議使用濃度為 0.1～0.4 units per minute",
+    "Norepinephrine 使血管收縮，但不增加心輸出量",
+    "Dopamine 使用量低於 5 μg/kg/min 比較沒有升壓效果"
    ],
    "a": 1
   },
@@ -638,7 +638,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是成人高頻率振盪通氣（HFOV）脫離的時機？",
+   "q": "下列何者不是成人高頻率振盪通氣（HFOV）脫離的時機？",
    "o": [
     "氧氣濃度小於 50%",
     "平均氣道壓力 30 cm H2O",
@@ -651,11 +651,11 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不能增加氧合作用（oxygenation）？",
+   "q": "下列何者不能增加氧合作用（oxygenation）？",
    "o": [
     "俯臥姿勢（prone position）",
     "吸入一氧化氮（NO）治療",
-    "高頻率振盪通氣（HFOV）",
+    "高頻率振盪通氣（HFOV）",
     "氣管內灌氣（tracheal gas insufflations）"
    ],
    "a": 3,
@@ -777,10 +777,10 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "有關 Tracheal gas insufflation（TGI）之敘述，下列何者錯誤？",
+   "q": "有關 Tracheal gas insufflation（TGI）之敘述，下列何者錯誤？",
    "o": [
     "藉由持續或間接灌氣稀釋氣道近端死腔內 CO2，增加 CO2 排除",
-    "氣管內導管頂端位置越靠近主支氣管分歧處（carina），則 PaCO2 下降程度越少",
+    "氣管內導管頂端位置越靠近主支氣管分歧處（carina），則 PaCO2 下降程度越少",
     "此項技術可利用在 ARDS 病患，減少hypercapnia",
     "可能會造成 auto-PEEP 和 barotrauma 等合併症"
    ],

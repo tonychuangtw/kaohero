@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['aud-109-2-aud2'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "針對耳鳴患者常用來量化其耳鳴的參數，包括下列何者？①pitch matching ②loudness matching③minimal masking level ④maximum masking level",
+   "q": "針對耳鳴患者常用來量化其耳鳴的參數，包括下列何者？①pitch matching ②loudness matching③minimal masking level ④maximum masking level",
    "o": [
     "僅①②",
     "僅③④",
@@ -311,12 +311,12 @@ window.APP_EXAM_PAPERS['aud-109-2-aud2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "有關雙耳融合測驗（Binaural Fusion Test）的敘述，下列何者錯誤？",
+   "q": "有關雙耳融合測驗（Binaural Fusion Test）的敘述，下列何者錯誤？",
    "o": [
-    "雙耳同時聽取由不同頻帶的窄頻濾波器過濾後的語音",
+    "雙耳同時聽取由不同頻帶的窄頻濾波器過濾後的語音",
     "反應不佳時，常與腦幹異常有關",
     "必須運用由下而上的（buttom-up）語音處理過程",
-    "評量中樞聽覺神經系統整合來自兩耳不同部分的語音信號"
+    "評量中樞聽覺神經系統整合來自兩耳不同部分的語音信號"
    ],
    "a": 2
   },

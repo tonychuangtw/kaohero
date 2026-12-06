@@ -287,7 +287,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "type": "single",
    "q": "下列何者不是急性冠心症後可能造成的併發症（mechanical complication）？",
    "o": [
-    "急性主動脈瓣閉鎖不全（acute aortic regurgitation）",
+    "急性主動脈瓣閉鎖不全（acute aortic regurgitation）",
     "乳突肌斷裂合併二尖瓣逆流（papillary muscle rupture with mitral regurgitation）",
     "心室中隔缺損（ventricular septal defect）",
     "游離壁破裂（free wall rupture）"
@@ -1019,7 +1019,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "type": "single",
    "q": "75歲老人由療養院送來，主訴腹脹，腹部X光片如圖（A），下消化道鋇劑攝影如圖（B），則其最 可能的診斷為下列何者？",
    "o": [
-    "無力性腸阻塞（adynamic ileus）",
+    "無力性腸阻塞（adynamic ileus）",
     "上腸繫膜動脈症候群（superior mesenteric artery syndrome）",
     "乙狀結腸扭轉（sigmoid volvulus）",
     "近端腸環症候群（afferent loop syndrome）"

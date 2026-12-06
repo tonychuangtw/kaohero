@@ -453,12 +453,12 @@ window.APP_EXAM_PAPERS['nur-114-2-nur5'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "依據華倫（Warren）社區功能理論，辦理社區文康活動屬於下列何種社區功能？",
+   "q": "依據華倫（Warren）社區功能理論，辦理社區文康活動屬於下列何種社區功能？",
    "o": [
     "社會控制（social control）",
     "社會化（socialization）",
     "生產、分配和消費（production-distribution-consumption）",
-    "社會參與（social participation）"
+    "社會參與（social participation）"
    ],
    "a": 3,
    "exp": "✅ (D) 文康活動讓居民參與社區生活、建立互動網絡，屬社會參與功能。\n❌ (A) 社會控制指以規範與制度維持秩序。\n❌ (B) 社會化指價值與規範的傳遞學習。\n❌ (C) 生產分配消費指經濟性功能。\n📚 出處：華倫的社區五大功能"

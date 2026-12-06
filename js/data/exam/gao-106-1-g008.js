@@ -317,7 +317,7 @@ window.APP_EXAM_PAPERS['gao-106-1-g008'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "有關租稅輸出（tax exporting）之敘述，下列何者錯誤？",
+   "q": "有關租稅輸出（tax exporting）之敘述，下列何者錯誤？",
    "o": [
     "低估地方公共財的成本",
     "導致地方公共財生產過多",

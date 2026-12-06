@@ -499,7 +499,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent4'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "引起齒源性感染之兼性（facultative）厭氧菌中，下列何者最為少見？",
+   "q": "引起齒源性感染之兼性（facultative）厭氧菌中，下列何者最為少見？",
    "o": [
     "peptostreptococcusspecies",
     "prevotella species",
@@ -851,7 +851,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent4'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "觀察上顎大臼齒的根尖病變時，為了要避開顴骨（zygomatic bone），下列何者為最理想的牙科放射線檢查法？",
+   "q": "觀察上顎大臼齒的根尖病變時，為了要避開顴骨（zygomatic bone），下列何者為最理想的牙科放射線檢查法？",
    "o": [
     "分角線法",
     "咬翼片法",

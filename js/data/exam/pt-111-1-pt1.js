@@ -639,7 +639,7 @@ window.APP_EXAM_PAPERS['pt-111-1-pt1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列何者對於盂肱（glenohumeral）關節的穩定度最沒有幫助？",
+   "q": "下列何者對於盂肱（glenohumeral）關節的穩定度最沒有幫助？",
    "o": [
     "喙肱（coracohumeral）韌帶",
     "肱二頭肌（biceps brachii）長頭",

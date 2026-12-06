@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "酵素反應之催化作用遵循Michaelis-Menten動力學，若受質濃度[S]是2 mM，反應速率V為20 mM/min，而Km為13 mM，則該酵素在此反應中最大反應速率（Vmax）為多少mM/min？",
+   "q": "酵素反應之催化作用遵循Michaelis-Menten動力學，若受質濃度[S]是2 mM，反應速率V為20 mM/min，而Km為13 mM，則該酵素在此反應中最大反應速率（Vmax）為多少mM/min？",
    "o": [
     "50",
     "100",

@@ -318,7 +318,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent3'] = {
     "牙根穿孔的方式",
     "穿孔的位置",
     "修補前的感染期間",
-    "修復材料的封閉能力"
+    "修復材料的封閉能力"
    ],
    "a": 0,
    "exp": "✅ (A) 穿孔是用銼針戳破的還是被鑽針磨破的（穿孔的「方式」），對後續癒合的影響最小；真正決定成敗的是位置、有沒有被細菌污染以及封閉得好不好。\n❌ (B) 位置愈接近齒槽嵴頂、愈容易與牙齦溝相通，預後愈差。\n❌ (C) 從穿孔到修補之間拖得愈久，細菌污染與上皮長入愈嚴重。\n❌ (D) 材料能不能確實封閉，直接決定細菌會不會持續滲漏。\n📚 出處：Hargreaves & Berman, Cohen's Pathways of the Pulp, 12th ed.（Perforation repair prognosis）。"
@@ -341,9 +341,9 @@ window.APP_EXAM_PAPERS['den-112-1-dent3'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "患齒在牙齦溝（gingival crevice）有深且窄的骨缺損，並有沿著牙根面的竇管（sinus tract）開口，最不可能的診斷為何？",
+   "q": "患齒在牙齦溝（gingival crevice）有深且窄的骨缺損，並有沿著牙根面的竇管（sinus tract）開口，最不可能的診斷為何？",
    "o": [
-    "垂直牙根斷裂",
+    "垂直牙根斷裂",
     "牙根面有發育溝（developmental groove），腭齦溝（palatogingival groove）",
     "根管系統之感染",
     "咬合傷害（occlusal trauma）"

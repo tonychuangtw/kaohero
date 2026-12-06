@@ -786,12 +786,12 @@ window.APP_EXAM_PAPERS['rt-114-2-rt6'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "有關高海拔肺水腫（high-altitude pulmonary edema）的敘述，下列何者錯誤？",
+   "q": "有關高海拔肺水腫（high-altitude pulmonary edema）的敘述，下列何者錯誤？",
    "o": [
     "通常發生於 36 小時內升高到海拔 2,400 公尺以上",
     "發生率與高度及上升速度相關",
     "致死率不高，給予氧氣即能緩解症狀，不需立刻降低高度",
-    "症狀為頭痛、咳嗽、呼吸困難，嚴重時出現粉紅泡沫狀痰液"
+    "症狀為頭痛、咳嗽、呼吸困難，嚴重時出現粉紅泡沫狀痰液"
    ],
    "a": 2,
    "exp": "✅ (C) 高海拔肺水腫可迅速致命。應立即給氧、減少活動並儘速下降；只有輕症且具持續供氧與醫療監測條件者，才可能原地治療。\n❌ (A) 短時間快速上升至約 2,400～2,500 公尺以上，是典型暴露情境。\n❌ (B) 高度愈高、上升愈快，來不及適應的風險愈大。\n❌ (D) 咳嗽及呼吸困難可進展至粉紅泡沫痰，合併急性高山症時亦可頭痛。\n📚 出處：[CDC Yellow Book〈高海拔旅行與高海拔疾病〉](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html)"

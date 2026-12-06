@@ -430,7 +430,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med4'] = {
    "o": [
     "包含動作型、聲音型抽動（tics），症狀時間超過一年",
     "需注意有無合併注意力不足／過動症（attention-deficit/hyperactivity disorder）",
-    "大多數個案在進入成年期，症狀會越來越明顯",
+    "大多數個案在進入成年期，症狀會越來越明顯",
     "有些個案可能會合併有強迫症（obsessive-compulsive disorder）"
    ],
    "a": 2,
@@ -738,10 +738,10 @@ window.APP_EXAM_PAPERS['doc-112-2-med4'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "王小姐40歲，三年前開始出現不自主的動作如擠眉弄眼、扮鬼臉、聳肩、抬手或扭腰等等，在身體各部位出 現，且愈來愈頻繁。一年前她記憶力有衰退現象，常常打錯字，她的父親在48歲時也出現類似症狀，在55歲 時自殺死亡。她最可能的診斷是：",
+   "q": "王小姐40歲，三年前開始出現不自主的動作如擠眉弄眼、扮鬼臉、聳肩、抬手或扭腰等等，在身體各部位出 現，且愈來愈頻繁。一年前她記憶力有衰退現象，常常打錯字，她的父親在48歲時也出現類似症狀，在55歲 時自殺死亡。她最可能的診斷是：",
    "o": [
     "脊髓小腦共濟失調症（spinocerebellar ataxia）",
-    "巴金森氏病（Parkinson disease）",
+    "巴金森氏病（Parkinson disease）",
     "亨丁頓氏病（Huntington disease）",
     "肌萎縮性側索硬化（amyotrophic lateral sclerosis）"
    ],

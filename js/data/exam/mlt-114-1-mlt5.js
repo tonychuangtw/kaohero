@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt5'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列何種分析技術組合的串連，最適合用於進行整體蛋白質之分析？",
+   "q": "下列何種分析技術組合的串連，最適合用於進行整體蛋白質之分析？",
    "o": [
     "DNA 晶片和二維電泳（2-dimension electrophoresis）",
     "二維電泳和質譜儀（mass spectrometry）",

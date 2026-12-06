@@ -218,7 +218,8 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
     "18 18R C OH ＋H2 O R C OH ＋ H2OO O",
     "R C OH ＋H 18O R C O ＋ H2O"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105080_445_2007_14.webp"
   },
   {
    "n": 15,

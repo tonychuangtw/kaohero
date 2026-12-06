@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad4'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列何種攝影係用來拍攝因異常鈣化而壓迫正中神經（median nerve）？",
+   "q": "下列何種攝影係用來拍攝因異常鈣化而壓迫正中神經（median nerve）？",
    "o": [
     "腕隧道攝影（wrist tunnel）",
     "腰椎攝影（lumbar spine）",

@@ -688,10 +688,10 @@ window.APP_EXAM_PAPERS['rt-112-2-rt5'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "有關多重器官衰竭的敘述，下列何者錯誤？",
+   "q": "有關多重器官衰竭的敘述，下列何者錯誤？",
    "o": [
     "PaO2/FiO2＝380在SOFA（sequential organ failure assessment）呼吸系統的評分為0分",
-    "SOFA（sequential organ failure assessment）器官衰竭評估系統係針對心血管、呼吸、腎臟、肝、神經、血液（haematological system）等6個器官系統",
+    "SOFA（sequential organ failure assessment）器官衰竭評估系統係針對心血管、呼吸、腎臟、肝、神經、血液（haematological system）等6個器官系統",
     "MODS（multiple organ dysfunction score）與SOFA（sequential organ failure assessment）都是針對相同的6個器官系統",
     "SOFA（sequential organ failure assessment）對血液系統（haematological system）評分是針對血小板的數量分成四個等級由1分到4分"
    ],
@@ -870,7 +870,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt5'] = {
    "type": "single",
    "q": "58歲高血壓病人，因肺炎合併嚴重ARDS而使用葉克膜（ECMO）時，下列敘述何者最不恰當？",
    "o": [
-    "在肺復張（recruitment maneuver）或俯臥通氣等措施後，仍無法維持穩定狀態",
+    "在肺復張（recruitment maneuver）或俯臥通氣等措施後，仍無法維持穩定狀態",
     "應採取肺保護通氣策略，逐步降低潮氣容積到4 mL/kg，目標維持peak pressure＜35 cm H2O，plateau pressure＜30 cm H2O，driving pressure＞25 cm H2O",
     "當病人胸部X光與肺順應性逐步改善，但氧合反而下降時，應考慮是否併發肺動脈血栓",
     "氧合下降時，應確認葉克膜（ECMO）功能並及時更換"

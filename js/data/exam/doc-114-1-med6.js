@@ -820,7 +820,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med6'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為主要負責協調排尿時膀胱逼尿肌與尿道括約肌功能的中樞神經？",
+   "q": "下列何者為主要負責協調排尿時膀胱逼尿肌與尿道括約肌功能的中樞神經？",
    "o": [
     "大腦外側前額皮質（lateral prefrontal cortex）",
     "中腦導水管周圍灰質（periaqueductal gray）",
@@ -834,7 +834,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med6'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "下列何種症狀最不可能於單次左側中腦動脈（left middle cerebral artery）阻塞時出現？",
+   "q": "下列何種症狀最不可能於單次左側中腦動脈（left middle cerebral artery）阻塞時出現？",
    "o": [
     "共濟失調（ataxia）",
     "失語症（aphasia）",
@@ -848,7 +848,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med6'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是肌電圖及周邊神經傳導檢查最不可能達到的目的？",
+   "q": "下列何者是肌電圖及周邊神經傳導檢查最不可能達到的目的？",
    "o": [
     "定位神經損傷部位",
     "確診上運動神經元病變",

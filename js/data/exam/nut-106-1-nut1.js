@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['nut-106-1-nut1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "人類因缺乏下列何種酵素，因此無法合成 linoleic acid？",
+   "q": "人類因缺乏下列何種酵素，因此無法合成 linoleic acid？",
    "o": [
     "Δ5 desaturase",
     "Δ6 desaturase",

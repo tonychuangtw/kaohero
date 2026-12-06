@@ -931,7 +931,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt3'] = {
    "type": "single",
    "q": "下列何種腫瘤標誌不屬於癌胚胎抗原（Oncofetal antigen）？",
    "o": [
-    "人類絨毛膜性促素（Human chorionic gonadotropin, hCG）",
+    "人類絨毛膜性促素（Human chorionic gonadotropin, hCG）",
     "甲胎兒蛋白（α-Fetoprotein, AFP）",
     "鱗狀上皮細胞癌抗原（Squamous cell carcinoma antigen, SCCA）",
     "癌胚胎抗原（Carcinoembryonic antigen, CEA）"

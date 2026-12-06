@@ -426,7 +426,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "超音波轉換器（transducer）所使用之頻率，約在下列何者頻率（MHz）範圍？",
+   "q": "超音波轉換器（transducer）所使用之頻率，約在下列何者頻率（MHz）範圍？",
    "o": [
     "0.1～2",
     "1～20",

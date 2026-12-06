@@ -217,12 +217,12 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列有關懷孕期間可能發生的肝臟疾病（liver disease of pregnancy）之敘述，何者錯誤？",
+   "q": "下列有關懷孕期間可能發生的肝臟疾病（liver disease of pregnancy）之敘述，何者錯誤？",
    "o": [
-    "AFLP（acute fatty liver of pregnancy）主要發生在妊娠第三期（3rd trimester），其肝臟病理主要呈現為 microvesicular fat",
-    "HELLP（hemolysis, elevated liver enzymes, low platelets syndrome）發生時，立即生產是主要的治療方法",
+    "AFLP（acute fatty liver of pregnancy）主要發生在妊娠第三期（3rd trimester），其肝臟病理主要呈現為 microvesicular fat",
+    "HELLP（hemolysis, elevated liver enzymes, low platelets syndrome）發生時，立即生產是主要的治療方法",
     "懷孕期間，肝臟常見功能的變化包括血清 alkaline phosphatase，AST及ALT上升",
-    "懷孕會增加肝臟腺瘤（adenoma）破裂出血的機會"
+    "懷孕會增加肝臟腺瘤（adenoma）破裂出血的機會"
    ],
    "a": 2,
    "exp": "✅ (C) 這一句錯了：正常懷孕時因為胎盤製造鹼性磷酸酶，血清鹼性磷酸酶會明顯上升（可達 2～4 倍），但「AST 與 ALT 應維持正常」——轉胺酶上升一定是病理性的，必須進一步檢查。\n❌ (A) 這一句是對的：妊娠急性脂肪肝好發於第三孕期，病理是微囊泡型脂肪堆積。\n❌ (B) 這一句是對的：HELLP 症候群的根本治療就是終止妊娠。\n❌ (D) 這一句是對的：懷孕的荷爾蒙與血流變化增加肝腺瘤生長與破裂出血的風險。\n📚 出處：Williams Obstetrics, 26th ed., Ch.55 Hepatic Disorders；AASLD《Reproductive Health and Liver Disease Guidance》。"
@@ -231,12 +231,12 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列有關primary sclerosing cholangitis（PSC）及primary biliary cirrhosis（PBC）的敘述何者錯誤？",
+   "q": "下列有關primary sclerosing cholangitis（PSC）及primary biliary cirrhosis（PBC）的敘述何者錯誤？",
    "o": [
     "PSC常同時合併有ulcerative colitis（UC）",
     "PBC患者有較高的風險得到cholangiocarcinoma",
-    "針對末期PBC患者，除了換肝手術外，UDCA（ursodeoxycholic acid）並無法有效改善PBC的存活率",
-    "PBC的患者，女性占大多數"
+    "針對末期PBC患者，除了換肝手術外，UDCA（ursodeoxycholic acid）並無法有效改善PBC的存活率",
+    "PBC的患者，女性占大多數"
    ],
    "a": 1,
    "exp": "✅ (B) 這一句錯了：膽管癌的高風險族群是「原發性硬化性膽管炎」（終身風險約 10～15%）；原發性膽汁性膽管炎增加的是肝細胞癌的風險（在肝硬化期），不是膽管癌。\n❌ (A) 這一句是對的：約七至八成的原發性硬化性膽管炎合併發炎性腸道疾病，以潰瘍性結腸炎為主。\n❌ (C) 這一句是對的：末期病人只能靠肝臟移植；熊去氧膽酸在早期可延緩進展，末期則無法改善存活。\n❌ (D) 這一句是對的：原發性膽汁性膽管炎九成以上是女性，好發於中年。\n📚 出處：EASL《Clinical Practice Guidelines: The Diagnosis and Management of Patients with Primary Biliary Cholangitis》；AASLD《Primary Sclerosing Cholangitis Guidance》。"
@@ -245,12 +245,12 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列有關於化膿性肝膿瘍（pyogenic liver abscess）之敘述，何者錯誤？",
+   "q": "下列有關於化膿性肝膿瘍（pyogenic liver abscess）之敘述，何者錯誤？",
    "o": [
     "由血流散布到肝臟引起的肝膿瘍，多為單一微生物感染，以Staphylococcus aureus及Streptococcal species最常 見",
-    "原發性肝膿瘍（primary liver abscess）最常見為Escherichia coli所引起",
-    "糖尿病患發生Klebsiella pneumoniae肝膿瘍時，可能併發endophthalmitis",
-    "目前之標準處理方式為膿瘍引流（drainage）加上抗生素注射治療"
+    "原發性肝膿瘍（primary liver abscess）最常見為Escherichia coli所引起",
+    "糖尿病患發生Klebsiella pneumoniae肝膿瘍時，可能併發endophthalmitis",
+    "目前之標準處理方式為膿瘍引流（drainage）加上抗生素注射治療"
    ],
    "a": 1,
    "exp": "✅ (B) 這一句錯了：台灣（與整個東亞）原發性（隱源性）肝膿瘍最常見的病原是「克雷伯氏肺炎桿菌」（高黏液型 K1／K2 血清型），不是大腸桿菌——這是本地流行病學與西方教科書最大的差異之一。\n❌ (A) 這一句是對的：血行性播散的肝膿瘍多為單一菌種，以葡萄球菌與鏈球菌常見。\n❌ (C) 這一句是對的：糖尿病人的克雷伯氏菌肝膿瘍可併發轉移性感染，內眼炎與腦膿瘍最為典型。\n❌ (D) 這一句是對的：引流加上抗生素是標準處置。\n📚 出處：Mandell, Douglas, and Bennett's, 9th ed., Liver Abscess；Fang CT, et al. Klebsiella pneumoniae liver abscess and endophthalmitis syndrome. J Exp Med 2004。"

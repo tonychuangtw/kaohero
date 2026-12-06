@@ -973,10 +973,10 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt4'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列何種病毒顆粒最小？",
+   "q": "下列何種病毒顆粒最小？",
    "o": [
     "腸病毒（enterovirus）",
-    "流感病毒（influenza virus）",
+    "流感病毒（influenza virus）",
     "單純疱疹病毒（herpes simplex virus）",
     "輪狀病毒（rotavirus）"
    ],

@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['nut-104-1-nut2'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為前列腺素（prostaglandins）合成酵素之一，且其活性會受到 aspirin 或 acetaminophen 的抑制？",
+   "q": "下列何者為前列腺素（prostaglandins）合成酵素之一，且其活性會受到 aspirin 或 acetaminophen 的抑制？",
    "o": [
     "adenylate cyclase",
     "phospholipase A2",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['nut-104-1-nut2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列何種組合營養素可能可以改善乾眼症之不適？",
+   "q": "下列何種組合營養素可能可以改善乾眼症之不適？",
    "o": [
     "維生素 D＋鈣",
     "維生素 C＋鐵",

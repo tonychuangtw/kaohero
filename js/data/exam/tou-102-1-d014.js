@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "要請問一位剛認識的外國朋友他是那國人，我們應該怎麼問：",
+   "q": "要請問一位剛認識的外國朋友他是那國人，我們應該怎麼問：",
    "o": [
     "Anh là người nào ?",
     "Chị là người nào ?",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "如果想問「請問，妳需要我幫什麼忙嗎？」，我們該怎麼說：",
+   "q": "如果想問「請問，妳需要我幫什麼忙嗎？」，我們該怎麼說：",
    "o": [
     "Xin hỏi, chị cần giúp tôi không ?",
     "Xin hỏi, chị có cần tôi giúp gì không ?",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "導遊人員請遊客一個小時自由活動後再回到原處，他這樣說的：",
+   "q": "導遊人員請遊客一個小時自由活動後再回到原處，他這樣說的：",
    "o": [
     "Chúng ta có một giờ đồng hồ tự do đi lại, sau đó xin quý khách tập trung trở lại vị trí này.",
     "Chúng ta có một giờ đồng hồ tự do đi lại, sau đó xin quý khách tập trung trở lại.",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "導遊人員為遊客介紹這是此地最出名的風景區，他該怎麼說？",
+   "q": "導遊人員為遊客介紹這是此地最出名的風景區，他該怎麼說？",
    "o": [
     "Đây là khu du lịch nổi tiếng nhất ở đây.",
     "Đây là ở đây khu du lịch nổi tiếng nhất.",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "請他人注意人身安全時，我們該怎麼說？",
+   "q": "請他人注意人身安全時，我們該怎麼說？",
    "o": [
     "Xin chú ý bản thân !",
     "Hãy chú ý an toàn !",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "當導遊人員想要求遊客準時在飯店門口集合，他該怎麼說？",
+   "q": "當導遊人員想要求遊客準時在飯店門口集合，他該怎麼說？",
    "o": [
     "Xin quí khách tập trung đúng giờ trước cửa khách sạn !",
     "Xin trước cửa khách sạn quí khách tập trung đúng giờ !",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "導遊人員想提醒遊客下車之前請注意個人物品，他該怎麼說？",
+   "q": "導遊人員想提醒遊客下車之前請注意個人物品，他該怎麼說？",
    "o": [
     "Khi xuống xe, xin quí khách chú ý cá nhân !",
     "Trước khi xuống xe, khách chú ý vật dụng cá nhân !",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "當我們很客氣地請遊客稍等時，以下那一種說法是最有禮貌？",
+   "q": "當我們很客氣地請遊客稍等時，以下那一種說法是最有禮貌？",
    "o": [
     "Xin chờ trong giây lát !",
     "Xin quí khách vui lòng chờ trong giây lát !",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "當我們想說明『如果遊客有什麼需要請告知』時，我們應該怎麼說？",
+   "q": "當我們想說明『如果遊客有什麼需要請告知』時，我們應該怎麼說？",
    "o": [
     "Nếu quí khách cần gì, xin nói cho tôi biết.",
     "Nếu quí khách cần gì, xin tôi nói cho biết.",

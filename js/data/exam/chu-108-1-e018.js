@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['chu-108-1-e018'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "已知遞迴函數 F(0)=0, F(1)=1,當 n>1 時 F(n)=F(n-1)+2F(n-2)+4，則 F(5)是等於多少？",
+   "q": "已知遞迴函數 F(0)=0, F(1)=1,當 n>1 時 F(n)=F(n-1)+2F(n-2)+4，則 F(5)是等於多少？",
    "o": [
     "51",
     "67",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['chu-108-1-e018'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "網路分成完全連接（fully connected network）及部分連接（partial connected network），下列敘述何者正確？",
+   "q": "網路分成完全連接（fully connected network）及部分連接（partial connected network），下列敘述何者正確？",
    "o": [
     "前者連線少而後者代價低",
     "前者連線少而後者代價高",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['chu-108-1-e018'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "設有一個二維陣列（array）A 以行為主順序（column major order） 儲存資料，A[0,0] 為陣列第一個位址，若 A[2,3] 位址為 1652，A[4,7] 位址為 1678，則 A[3,5]位址為何？",
+   "q": "設有一個二維陣列（array）A 以行為主順序（column major order） 儲存資料，A[0,0] 為陣列第一個位址，若 A[2,3] 位址為 1652，A[4,7] 位址為 1678，則 A[3,5]位址為何？",
    "o": [
     "1665",
     "1668",
@@ -243,10 +243,10 @@ window.APP_EXAM_PAPERS['chu-108-1-e018'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "在圖形（graph）上做廣度優先式搜尋（Breadth First Search, BFS），下列何者為最適用的資料結構（datastructure）？",
+   "q": "在圖形（graph）上做廣度優先式搜尋（Breadth First Search, BFS），下列何者為最適用的資料結構（datastructure）？",
    "o": [
-    "佇列（queue）",
-    "連結串列（linked list）",
+    "佇列（queue）",
+    "連結串列（linked list）",
     "堆疊（stack）",
     "二元搜尋樹（binary search tree）"
    ],
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['chu-108-1-e018'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列那種常見技術是利用部分硬碟解決主記憶體空間不足的問題？",
+   "q": "下列那種常見技術是利用部分硬碟解決主記憶體空間不足的問題？",
    "o": [
     "同步記憶體（concurrent memory）",
     "快取記憶體（cache memory）",
@@ -316,9 +316,9 @@ window.APP_EXAM_PAPERS['chu-108-1-e018'] = {
    "q": "在 Excel 儲存格中的數字顯示出「#####」符號，其最有可能原因是：",
    "o": [
     "一種科學記號表示方式",
-    "顯示資料的儲存格寬度不足",
+    "顯示資料的儲存格寬度不足",
     "數字和文字的型態轉換錯誤",
-    "參照到無效的儲存格位址"
+    "參照到無效的儲存格位址"
    ],
    "a": 1,
    "exp": "✅ (B) Excel 中數值無法在現有欄寬內完整顯示時，會以「#####」表示，加寬欄位即可正常顯示。\n❌ (A) 科學記號顯示為 1.23E+10 形式，非井字號。\n❌ (C) 型態轉換錯誤會顯示 #VALUE! 等錯誤值。\n❌ (D) 參照無效儲存格會顯示 #REF!。\n📚 出處：Microsoft Excel 錯誤值與顯示格式說明"
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['chu-108-1-e018'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "(93.625)10 轉換為下列各種進位時，何者錯誤？",
+   "q": "(93.625)10 轉換為下列各種進位時，何者錯誤？",
    "o": [
     "(1011101.101)2",
     "(1131.11)4",

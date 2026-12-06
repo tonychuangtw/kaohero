@@ -609,7 +609,7 @@ window.APP_EXAM_PAPERS['aud-109-2-aud1'] = {
    "type": "single",
    "q": "有關聲波的物理屬性（physical attribute）及心理聲學屬性（psychoacoustic attribute）之對應，下列何者最不適當？",
    "o": [
-    "振幅（amplitude）等同於響度（loudness）",
+    "振幅（amplitude）等同於響度（loudness）",
     "頻寬（bandwidth）等同於節奏（rhythm）",
     "頻率（frequency）等同於音調（pitch）",
     "起始相位（starting phase）等同於感知位置（perceived location）"

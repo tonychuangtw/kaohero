@@ -380,7 +380,7 @@ window.APP_EXAM_PAPERS['aud-114-2-aud6'] = {
    "type": "single",
    "q": "有關聽力障礙診斷的方式，下列敘述何者最不適切？",
    "o": [
-    "聲導抗聽力檢查（immittance audiometry）是在測量內耳振動問題",
+    "聲導抗聽力檢查（immittance audiometry）是在測量內耳振動問題",
     "聲導抗（immittance）包含兩個概念是聲阻抗（impedance）加上聲導納（admittance）",
     "如果系統容易受到振動（vibration），則其聲導納（admittance）高、聲阻抗（impedance）低",
     "聲阻抗（impedance）指系統中如何阻抗能量，單位是ohms；聲導納（admittance）則指系統中如何傳導能量，單位是millimhos"
@@ -533,10 +533,10 @@ window.APP_EXAM_PAPERS['aud-114-2-aud6'] = {
    "type": "single",
    "q": "關於嬰兒導向式語言（infant-directed speech）的描述，下列何者最適切？",
    "o": [
-    "句子變長",
-    "減少重複句子",
+    "句子變長",
+    "減少重複句子",
     "增加音調變化",
-    "說話速度加快"
+    "說話速度加快"
    ],
    "a": 2,
    "exp": "✅ (C) 成人對嬰兒說話時，音高起伏通常更明顯，例如把關鍵詞拉高、拉長，有助吸引注意並突顯語句邊界。\n❌ (A) 嬰兒導向式語言通常使用較短、構造較簡單的句子。\n❌ (B) 成人常重複相同詞句，讓嬰兒有多次辨認聲音的機會。\n❌ (D) 語速通常較慢，停頓也較明顯，方便嬰兒跟隨。\n📚 出處：嬰兒導向式語言的韻律、重複與句法特徵。"

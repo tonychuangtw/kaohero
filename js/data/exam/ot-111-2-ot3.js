@@ -374,7 +374,7 @@ window.APP_EXAM_PAPERS['ot-111-2-ot3'] = {
     "用力吞嚥法（effortful）可以幫助提高舌根（base of tongue）的作用",
     "孟德爾森吞嚥操作手法（Mendelsohn maneuver）可以在吞嚥前及吞嚥時關閉聲帶，避免食物進入喉部",
     "上聲門吞嚥法（supraglottic swallow）可以增加喉部上抬程度與時間",
-    "超上聲門吞嚥法（super-supraglottic swallow）可以用來提升咽部期的吞嚥力量"
+    "超上聲門吞嚥法（super-supraglottic swallow）可以用來提升咽部期的吞嚥力量"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：用力吞嚥法（effortful swallow）可增加舌根後縮與咽部推進力量，敘述正確。\n❌ (B) 吞嚥前及吞嚥時關閉聲帶為上聲門／超上聲門吞嚥法，孟德爾森手法是延長喉上提時間。\n❌ (C) 增加喉部上抬程度與時間是孟德爾森吞嚥手法，上聲門吞嚥法重點在聲帶閉合。\n❌ (D) 提升咽部期吞嚥力量為用力吞嚥法，超上聲門吞嚥法主要加強聲帶與氣道閉合。\n📚 出處：代償性吞嚥手法（compensatory swallowing maneuvers）；吞嚥障礙治療教科書"

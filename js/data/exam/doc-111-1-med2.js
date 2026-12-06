@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "林先生之前到中國旅遊時吃了淡水魚的生魚片，不久後出現腹痛，回國後眼眶附近浮腫，很幸運的在浮腫部 位摘除將近4 mm大小的蟲體，林先生最有可能感染下列何種寄生蟲？",
+   "q": "林先生之前到中國旅遊時吃了淡水魚的生魚片，不久後出現腹痛，回國後眼眶附近浮腫，很幸運的在浮腫部 位摘除將近4 mm大小的蟲體，林先生最有可能感染下列何種寄生蟲？",
    "o": [
     "蟠尾絲蟲（Onchocerca volvulus）",
     "有棘頜口線蟲（Gnathostoma spinigerum）",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "下列抗心律不整藥物，何者不抑制Na+ channel作用？",
+   "q": "下列抗心律不整藥物，何者不抑制Na+ channel作用？",
    "o": [
     "adenosine",
     "amiodarone",

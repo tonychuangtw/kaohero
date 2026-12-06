@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['pt-111-2-pt1'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "當骨骼肌收縮時，下列構造的長度，何者不變？",
+   "q": "當骨骼肌收縮時，下列構造的長度，何者不變？",
    "o": [
     "肌絲（filament）",
     "肌節（sacromere）",

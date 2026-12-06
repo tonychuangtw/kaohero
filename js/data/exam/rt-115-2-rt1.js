@@ -702,7 +702,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "若血紅素和氧氣結合的飽合度低，則和二氧化碳的結合率（carbaminohemoglobin）會增加，此現象為下列何者效應？",
+   "q": "若血紅素和氧氣結合的飽合度低，則和二氧化碳的結合率（carbaminohemoglobin）會增加，此現象為下列何者效應？",
    "o": [
     "hamburger phenomenon",
     "Bohr effect",

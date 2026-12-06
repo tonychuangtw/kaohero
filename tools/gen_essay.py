@@ -20,6 +20,7 @@ ROOT = os.path.dirname(HERE)
 PDFS = os.path.expanduser('~/exam-pdfs')
 sys.path.insert(0, HERE)
 import gen_civil as C
+from clean_compat import fix as fix_compat
 
 SOURCES = [('gao', 'gao'), ('local', 'local'), ('pol', 'pol')]
 FILE = 'https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&code=%s&c=%s&s=%s&q=1'
@@ -203,7 +204,7 @@ def main():
               'window.APP_ESSAY_PAPERS = window.APP_ESSAY_PAPERS || {};\n'
               'window.APP_ESSAY_PAPERS[%s] = %s;\n') % (
             key, json.dumps(key, ensure_ascii=False), json.dumps(ps, ensure_ascii=False, separators=(',', ':')))
-        open(os.path.join(ROOT, 'js/data/essay', f + '.js'), 'w', encoding='utf-8').write(js)
+        open(os.path.join(ROOT, 'js/data/essay', f + '.js'), 'w', encoding='utf-8').write(fix_compat(js))
     idx = {k: dict(v, tracks=sorted(v['tracks']), years=sorted(v['years'], reverse=True)) for k, v in sorted(subj.items())}
     open(os.path.join(ROOT, 'js/data/essays.js'), 'w', encoding='utf-8').write(
         '/* 申論題科目索引（tools/gen_essay.py 產生，勿手改） */\nwindow.APP_ESSAY_SUBJ = '

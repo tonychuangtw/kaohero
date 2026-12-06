@@ -690,7 +690,7 @@ window.APP_EXAM_PAPERS['rad-114-2-rad1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "肺功能檢查結果顯示，潮氣容積（tidal volume）為 500 毫升、解剖無效腔（anatomic dead space）為 150毫升、每分鐘的呼吸頻率為 15 次，則每分鐘的肺泡通氣量（alveolar ventilation）為多少毫升？",
+   "q": "肺功能檢查結果顯示，潮氣容積（tidal volume）為 500 毫升、解剖無效腔（anatomic dead space）為 150毫升、每分鐘的呼吸頻率為 15 次，則每分鐘的肺泡通氣量（alveolar ventilation）為多少毫升？",
    "o": [
     "2250",
     "4200",

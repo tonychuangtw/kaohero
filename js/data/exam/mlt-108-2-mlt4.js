@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt4'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列何者皆具有T細胞接受器（T cell receptor）基因之胚原序列（germline sequence）？",
+   "q": "下列何者皆具有T細胞接受器（T cell receptor）基因之胚原序列（germline sequence）？",
    "o": [
     "B細胞與巨噬細胞（macrophage）",
     "活化之T細胞與NK細胞",

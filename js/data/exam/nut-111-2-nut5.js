@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['nut-111-2-nut5'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "色胺酸負荷試驗（Tryptophan load test）是用以評估下列那一種營養素狀況？",
+   "q": "色胺酸負荷試驗（Tryptophan load test）是用以評估下列那一種營養素狀況？",
    "o": [
     "維生素 B12",
     "維生素 B6",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['nut-111-2-nut5'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "迷你營養評估問卷（Mini Nutritional Assessment, MNA）不包括下列何項營養評估項目？",
+   "q": "迷你營養評估問卷（Mini Nutritional Assessment, MNA）不包括下列何項營養評估項目？",
    "o": [
     "行動能力",
     "飲食評估",

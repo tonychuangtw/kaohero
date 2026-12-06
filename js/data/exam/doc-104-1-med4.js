@@ -594,7 +594,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med4'] = {
    "o": [
     "惡性黑色素細胞瘤（malignant melanoma）",
     "日光性角化症（actinic keratosis）",
-    "鱗狀細胞癌（squamous cell carcinoma）",
+    "鱗狀細胞癌（squamous cell carcinoma）",
     "基底細胞癌（basal cell carcinoma）"
    ],
    "a": 3,
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med4'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "吳小妹是一位國小 6 年級學生，7 天前，右手突然發生不自主的亂動，她無法拿筷子吃飯。雙手平舉 時，整隻手臂一直舞動不停無法控制，但是右手力量無減弱，感覺也無異常，身體理學檢查顯示有 心雜音。紅血球沉降速率（ESR）升高。最有可能的臨床診斷是：",
+   "q": "吳小妹是一位國小 6 年級學生，7 天前，右手突然發生不自主的亂動，她無法拿筷子吃飯。雙手平舉 時，整隻手臂一直舞動不停無法控制，但是右手力量無減弱，感覺也無異常，身體理學檢查顯示有 心雜音。紅血球沉降速率（ESR）升高。最有可能的臨床診斷是：",
    "o": [
     "亨丁頓舞蹈症（Huntington chorea）",
     "席登罕氏舞蹈症（Sydenham chorea）",
@@ -1029,7 +1029,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med4'] = {
    "type": "single",
    "q": "有關吸食強力膠的敘述，下列何者正確？",
    "o": [
-    "若出現語無倫次與幻覺，可給予苯二氮平類（benzodiazepines）藥物控制症狀",
+    "若出現語無倫次與幻覺，可給予苯二氮平類（benzodiazepines）藥物控制症狀",
     "吸食強力膠有可能會產生耐受性（tolerance），但不常發生戒斷症狀",
     "長期使用會損及大腦與運動功能，但不影響智商",
     "大量使用也不致於有生命危險"

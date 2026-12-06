@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "一位五歲的小朋友血液中嗜伊紅性白血球（eosinophil）異常增加，同時檢查出肝臟腫大，他最有可能感染 下列何種寄生蟲？",
+   "q": "一位五歲的小朋友血液中嗜伊紅性白血球（eosinophil）異常增加，同時檢查出肝臟腫大，他最有可能感染 下列何種寄生蟲？",
    "o": [
     "旋毛蟲（Trichinella spiralis）",
     "蟯蟲（Enterobius vermicularis）",
@@ -1364,7 +1364,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med2'] = {
    "n": 97,
    "pt": 1,
    "type": "single",
-   "q": "62 歲女性，子宮頸抹片檢查後，接受子宮頸病理切片（如圖所示）。下列何者為最適合的診斷？",
+   "q": "62 歲女性，子宮頸抹片檢查後，接受子宮頸病理切片（如圖所示）。下列何者為最適合的診斷？",
    "o": [
     "高度鱗狀上皮內病灶（high-grade squamous intraepithelial lesion）",
     "鱗狀上皮癌（squamous cell carcinoma）",

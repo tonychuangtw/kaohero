@@ -539,7 +539,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "type": "single",
    "q": "關於深層靜脈栓塞（deep venous thrombosis, DVT），下列敘述何者錯誤？",
    "o": [
-    "臨床上可能有 Homan sign，但敏感性（sensitivity）與特異性（specificity）皆不高",
+    "臨床上可能有 Homan sign，但敏感性（sensitivity）與特異性（specificity）皆不高",
     "用檢測 D-dimer 作為唯一正確診斷之工具，但陰性預測值（negative predictive value）＜90％",
     "可使用超音波（duplex ultrasound）幫助診斷，可檢視血栓，或以壓迫（compression）方式進行測試",
     "靜脈攝影（venography）可做較精確的診斷，缺點是較侵入性，且須注射顯影劑"

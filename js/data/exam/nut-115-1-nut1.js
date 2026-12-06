@@ -453,9 +453,9 @@ window.APP_EXAM_PAPERS['nut-115-1-nut1'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列調控酵素活性的方式，何者為不可逆的（irreversible）？",
+   "q": "下列調控酵素活性的方式，何者為不可逆的（irreversible）？",
    "o": [
-    "異位調節（allosteric regulation）",
+    "異位調節（allosteric regulation）",
     "磷酸化修飾（phosphorylation modification）",
     "酶原（zymogen）的蛋白質裂解（proteolysis）",
     "不競爭型抑制劑（uncompetitive inhibitor）的結合"

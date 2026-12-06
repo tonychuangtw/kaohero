@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad3'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是用來量化X 光影像系統的解析度（resolution）？",
+   "q": "下列何者是用來量化X 光影像系統的解析度（resolution）？",
    "o": [
     "ROC Curve",
     "modulation transfer function",

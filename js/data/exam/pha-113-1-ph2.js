@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph2'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列何者非中華藥典中收載之水分測定法？",
+   "q": "下列何者非中華藥典中收載之水分測定法？",
    "o": [
     "Karl Fischer滴定法",
     "甲苯蒸餾法",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph2'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列何種核磁共振譜可辨識化合物中的三級碳訊號？",
+   "q": "下列何種核磁共振譜可辨識化合物中的三級碳訊號？",
    "o": [
     "COSY",
     "DEPT-90",
@@ -453,11 +453,11 @@ window.APP_EXAM_PAPERS['pha-113-1-ph2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "關於液／液相萃取法之敘述，下列何者錯誤？",
+   "q": "關於液／液相萃取法之敘述，下列何者錯誤？",
    "o": [
-    "利用分配（partition）原理",
+    "利用分配（partition）原理",
     "所用的溶劑體積一般比固相萃取法少",
-    "所用的溶劑須不互溶",
+    "所用的溶劑須不互溶",
     "可能會有乳化（emulsion）現象"
    ],
    "a": 1,
@@ -720,7 +720,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph2'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "下列揮發油與其主成分之配對，何者錯誤？",
+   "q": "下列揮發油與其主成分之配對，何者錯誤？",
    "o": [
     "clove oil－eugenol",
     "nutmeg oil－terpinene",
@@ -893,7 +893,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph2'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "有關古柯鹼（cocaine）的敘述，下列何者錯誤？",
+   "q": "有關古柯鹼（cocaine）的敘述，下列何者錯誤？",
    "o": [
     "其骨架屬於tropane類",
     "具有雙酯結構（diester）",

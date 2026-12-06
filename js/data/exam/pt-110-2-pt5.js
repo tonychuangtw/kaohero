@@ -1118,7 +1118,7 @@ window.APP_EXAM_PAPERS['pt-110-2-pt5'] = {
     "通常在截肢術後一週內開始出現",
     "上肢出現的機率較下肢高，且持續時間也較長",
     "在截肢前有經歷肢體疼痛的患者，其發生率會較高",
-    "術後立即硬式包紮（immediate postoperative rigid dressing），可以減少其發生率"
+    "術後立即硬式包紮（immediate postoperative rigid dressing），可以減少其發生率"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：立即術後硬式包紮（immediate postoperative rigid dressing）可減輕水腫、保護殘肢，有助減少水腫相關疼痛，但其對幻肢痛（phantom limb pain）的預防效果並未被證實，故敘述錯誤。\n❌ (A) 幻肢痛通常在截肢術後一週內開始出現，敘述正確。\n❌ (B) 上肢截肢後幻肢痛發生率較下肢高，且持續時間較長，敘述正確。\n❌ (C) 截肢前已有肢體疼痛者，術後幻肢痛發生率較高，敘述正確。\n📚 出處：骨科物理治療學「截肢」；phantom limb pain 之危險因子與處置。"
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['pt-110-2-pt5'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是膝上截肢（transfemoral amputation）患者於義肢側的步態擺盪期（swing phase）可能出現的異常問題？①碰撞聲（audible impact） ②環繞步態（circumduction gait） ③跳躍式步態（vaulting gait） ④軀幹傾向義肢側（trunk lean toward prosthetic side）",
+   "q": "下列那些是膝上截肢（transfemoral amputation）患者於義肢側的步態擺盪期（swing phase）可能出現的異常問題？①碰撞聲（audible impact） ②環繞步態（circumduction gait） ③跳躍式步態（vaulting gait） ④軀幹傾向義肢側（trunk lean toward prosthetic side）",
    "o": [
     "僅①②③",
     "僅②④",

@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent3'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "根管－牙周疾病（endo-perio combined lesion）的分類中，下列何種病變具有活性（vital）牙髓 ？",
+   "q": "根管－牙周疾病（endo-perio combined lesion）的分類中，下列何種病變具有活性（vital）牙髓 ？",
    "o": [
     "Primary endodontic lesion",
     "Primary endodontic lesion with secondary periodontal involvement",

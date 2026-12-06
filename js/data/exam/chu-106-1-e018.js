@@ -89,9 +89,9 @@ window.APP_EXAM_PAPERS['chu-106-1-e018'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不屬於無線個人網路（WPAN）？",
+   "q": "下列何者不屬於無線個人網路（WPAN）？",
    "o": [
-    "藍芽（Bluetooth）",
+    "藍芽（Bluetooth）",
     "超寬頻（Ultra Wide Band, UWB）",
     "Wi-Fi",
     "ZigBee"

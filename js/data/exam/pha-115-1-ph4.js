@@ -709,7 +709,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph4'] = {
    "o": [
     "應訂有符合規定之一般藥品及特殊藥品使用、管理標準與規定",
     "成員應以藥師為主，醫療單位為輔，管理部門則不須參與",
-    "應制訂藥物不良反應及異常情況之通報、監測、檢討改善及追蹤機制",
+    "應制訂藥物不良反應及異常情況之通報、監測、檢討改善及追蹤機制",
     "可依據藥品使用評估分析，做為醫院用藥檢討及改善之參考"
    ],
    "a": 1,
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph4'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "在 failure modes and effects analysis 中，風險優先指數（risk priority number）的計算公式不含下列何者？",
+   "q": "在 failure modes and effects analysis 中，風險優先指數（risk priority number）的計算公式不含下列何者？",
    "o": [
     "嚴重度（severity）",
     "傷害度（harm）",

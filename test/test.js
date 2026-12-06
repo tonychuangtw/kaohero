@@ -1,6 +1,7 @@
 /* 資料完整性測試：node test/test.js */
 const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..');
+const { lint } = require('./lint.js');
 global.window = {};
 require(path.join(ROOT, 'js/data/exams.js'));
 const { APP_CATS: CATS, APP_SUBJECTS: SUBJ, APP_EXAMS: EXAMS } = window;
@@ -90,6 +91,7 @@ EXAMS.forEach(e => {
     // psg＝題組短文（閱讀測驗、克漏字）：同一組的每一題都自帶一份
     if (q.psg != null && (typeof q.psg !== 'string' || q.psg.length < 12)) bad.push('#' + q.n + ' psg 型別或長度不對');
   });
+  lint(p).forEach(x => bad.push('#' + x.n + ' ' + x.how));
   // 題號必須連號 1..n（斷號代表解析漏題）
   const mx = Math.max(...nums);
   for (let i = 1; i <= mx; i++) if (!nums.has(i)) bad.push('缺第 ' + i + ' 題');

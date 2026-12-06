@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "關於骨質密度（bone mineral density, BMD）之測定，下列敘述何者錯誤？",
+   "q": "關於骨質密度（bone mineral density, BMD）之測定，下列敘述何者錯誤？",
    "o": [
     "雙能量X光吸收儀（DXA）為診斷骨質疏鬆症的主要依據",
     "定量電腦斷層（QCT）能提供3D的數據，分析骨小樑的骨質密度",
@@ -522,7 +522,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad4'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種CT（computed tomography）X光球管焦斑到偵測器的距離均相等？",
+   "q": "下列那一種CT（computed tomography）X光球管焦斑到偵測器的距離均相等？",
    "o": [
     "translate/rotate, fan beam",
     "rotate/stationary, fan beam",

@@ -578,7 +578,7 @@ window.APP_EXAM_PAPERS['dtt-105-2-dtt3'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下顎牙弓僅殘留左右兩側犬齒、左側第二大臼齒與右側第一小臼齒時，此種狀況屬於甘迺迪（Kennedy）活動局部義齒何種分類？",
+   "q": "下顎牙弓僅殘留左右兩側犬齒、左側第二大臼齒與右側第一小臼齒時，此種狀況屬於甘迺迪（Kennedy）活動局部義齒何種分類？",
    "o": [
     "Class I Modification 2",
     "Class II Modification 2",
@@ -592,7 +592,7 @@ window.APP_EXAM_PAPERS['dtt-105-2-dtt3'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "關於甘迺迪（Kennedy）活動局部義齒分類方法的說明，下列敘述何者錯誤？",
+   "q": "關於甘迺迪（Kennedy）活動局部義齒分類方法的說明，下列敘述何者錯誤？",
    "o": [
     "如果第三大臼齒缺失時，不需要將此牙齒納入分類的考量",
     "最後方的無牙區會決定屬於甘迺迪何種分類（classification）",
@@ -606,7 +606,7 @@ window.APP_EXAM_PAPERS['dtt-105-2-dtt3'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "附圖為上顎缺牙的狀況，依照甘迺迪（Kennedy）活動局部義齒分類方法，下列何者正確？A BC D",
+   "q": "附圖為上顎缺牙的狀況，依照甘迺迪（Kennedy）活動局部義齒分類方法，下列何者正確？A BC D",
    "o": [
     "圖 A 是 Kennedy Class II Modification 2",
     "圖 B 是 Kennedy Class II Modification 1",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['dtt-105-2-dtt3'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列那些甘迺迪（Kennedy）活動局部義齒分類中，印模時建議需要進行修正模型印模法（altered castimpression）？①下顎 Kennedy Class I Modification 1 ②下顎 Kennedy Class II Modification 2③下顎 Kennedy Class III Modification 2 ④上顎 Kennedy Class III Modification 3",
+   "q": "下列那些甘迺迪（Kennedy）活動局部義齒分類中，印模時建議需要進行修正模型印模法（altered castimpression）？①下顎 Kennedy Class I Modification 1 ②下顎 Kennedy Class II Modification 2③下顎 Kennedy Class III Modification 2 ④上顎 Kennedy Class III Modification 3",
    "o": [
     "僅①②",
     "僅②③",
@@ -890,7 +890,7 @@ window.APP_EXAM_PAPERS['dtt-105-2-dtt3'] = {
    "o": [
     "鍛製金屬線牙鈎附連於金屬支架上的位置應該儘量靠近鄰接板",
     "具有多方向性的彎曲特色，而且可以降低對支柱牙的傷害力量",
-    "最常使用的鍛製金屬線牙鈎的大小為 12~15 gauge",
+    "最常使用的鍛製金屬線牙鈎的大小為 12~15 gauge",
     "與支柱牙的齒面接觸面積相較於鑄造鈎來得大，因此容易引起蛀牙"
    ],
    "a": 1,

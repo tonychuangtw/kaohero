@@ -642,7 +642,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med4'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列何種磁振造影序列（sequences），對於偵測腦細胞在梗塞數分鐘後所產生細胞毒性水腫（cytotoxic edema）具有最高敏感度？",
+   "q": "下列何種磁振造影序列（sequences），對於偵測腦細胞在梗塞數分鐘後所產生細胞毒性水腫（cytotoxic edema）具有最高敏感度？",
    "o": [
     "T1-weighted imaging",
     "T2-weighted imaging",

@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt6'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "關於臨床上所使用之抗真菌藥物的敘述，下列何者錯誤？",
+   "q": "關於臨床上所使用之抗真菌藥物的敘述，下列何者錯誤？",
    "o": [
     "ketoconazole除對真菌外，對人類的cytochrome P450酵素亦具抑制作用",
     "amphotericin B，其作用機轉主要是與ergosterol結合，影響真菌細胞膜的選擇通透性（selective permeability）",

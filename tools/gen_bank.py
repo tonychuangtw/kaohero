@@ -13,6 +13,7 @@
 import os, re, json, sys, subprocess
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import parse as P
+from clean_compat import fix as fix_compat
 
 LAB = 'ABCD'
 CN = '一二三四五六'
@@ -324,7 +325,7 @@ def main():
               'window.APP_EXAM_PAPERS = window.APP_EXAM_PAPERS || {};\n'
               "window.APP_EXAM_PAPERS['%s'] = %s;\n") % (
               p['title'], len(p['qs']), p['id'], json.dumps(p, ensure_ascii=False, indent=1))
-        open(os.path.join('out', p['id'] + '.js'), 'w', encoding='utf-8').write(js)
+        open(os.path.join('out', p['id'] + '.js'), 'w', encoding='utf-8').write(fix_compat(js))
     json.dump(figs, open('figs.json', 'w'), ensure_ascii=False)
     print('卷 %d、題 %d、需裁圖 %d、送分 %d、多答案 %d' % (
         len(papers), sum(len(p['qs']) for p in papers), len(figs),

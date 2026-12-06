@@ -617,7 +617,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp6'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "臨床最普遍常用成人鼓室圖檢查（tympanometry）之測試使用頻率為多少？",
+   "q": "臨床最普遍常用成人鼓室圖檢查（tympanometry）之測試使用頻率為多少？",
    "o": [
     "1000 Hz",
     "678 Hz",
@@ -631,11 +631,11 @@ window.APP_EXAM_PAPERS['slp-103-2-slp6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "鐙骨底板（footplate）透過那一個連接結構，將聲音的振動傳入內耳耳蝸？",
+   "q": "鐙骨底板（footplate）透過那一個連接結構，將聲音的振動傳入內耳耳蝸？",
    "o": [
     "中階（scala media）",
     "鼓階（scala tympani）",
-    "卵圓窗（oval window）",
+    "卵圓窗（oval window）",
     "圓窗（round window）"
    ],
    "a": 2,
@@ -645,7 +645,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp6'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下列那一頻率之 0 dB HL，單位轉換為 dB SPL 後，其數值約在 7-9 dB SPL 之間？",
+   "q": "下列那一頻率之 0 dB HL，單位轉換為 dB SPL 後，其數值約在 7-9 dB SPL 之間？",
    "o": [
     "125 Hz",
     "500 Hz",
@@ -658,7 +658,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp6'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列那一項是聲音的心理屬性？",
+   "q": "下列那一項是聲音的心理屬性？",
    "o": [
     "Loudness",
     "Wave form",
@@ -672,11 +672,11 @@ window.APP_EXAM_PAPERS['slp-103-2-slp6'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "中耳積液（Otitis Media with Effusion）最常見的聽力損失形態為何？",
+   "q": "中耳積液（Otitis Media with Effusion）最常見的聽力損失形態為何？",
    "o": [
-    "感音性聽力損失",
-    "混合性聽力損失",
-    "傳導性聽力損失",
+    "感音性聽力損失",
+    "混合性聽力損失",
+    "傳導性聽力損失",
     "中樞神經性聽力損失"
    ],
    "a": 2,
@@ -686,7 +686,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp6'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "SISI 檢查（Short increment sensitivity index test）陽性時，病理（lesion）部位是下列那一項？",
+   "q": "SISI 檢查（Short increment sensitivity index test）陽性時，病理（lesion）部位是下列那一項？",
    "o": [
     "鼓膜（tympanic membrane）",
     "聽小骨鏈（ossicles）",
@@ -700,12 +700,12 @@ window.APP_EXAM_PAPERS['slp-103-2-slp6'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "語音檢查（speech audiometry）時，使用來尋找語音聽覺閾值的測試材料為下列何者？",
+   "q": "語音檢查（speech audiometry）時，使用來尋找語音聽覺閾值的測試材料為下列何者？",
    "o": [
     "單音節字",
     "無意義音節（nonsense syllable）",
     "雙音節詞",
-    "句子"
+    "句子"
    ],
    "a": 2,
    "exp": "✅ (C) 測語音接收閾值時，常用熟悉的雙音節詞，如英語雙音節等重音詞，找出約能正確複述一半詞項的最低強度。\n❌ (A) 單音節詞常用於閾上強度的詞語辨識率測驗。\n❌ (B) 無意義音節缺少熟悉詞彙線索，並非常規語音接收閾值材料。\n❌ (D) 句子含上下文線索，常用於評估句子理解或噪音中語音辨識。\n📚 出處：語音聽力檢查之語音接收閾值與詞語辨識率"
@@ -714,11 +714,11 @@ window.APP_EXAM_PAPERS['slp-103-2-slp6'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "梅尼爾氏症（Meniere’s disease）的症狀，那一項在臨床上較為不常見？",
+   "q": "梅尼爾氏症（Meniere’s disease）的症狀，那一項在臨床上較為不常見？",
    "o": [
     "耳朵流膿",
-    "暈眩",
-    "低頻變動型聽力損失",
+    "暈眩",
+    "低頻變動型聽力損失",
     "耳鳴"
    ],
    "a": 0,
@@ -728,9 +728,9 @@ window.APP_EXAM_PAPERS['slp-103-2-slp6'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "對聽性腦幹反應（auditory brainstem response, ABR）的敘述，下列何者不適當？",
+   "q": "對聽性腦幹反應（auditory brainstem response, ABR）的敘述，下列何者不適當？",
    "o": [
-    "不受睡眠深度影響",
+    "不受睡眠深度影響",
     "測試結果閾值與行為聽檢結果誤差趨近於 0",
     "第 V 波是最主要的反應波",
     "潛時(latency)是否延長，常被用來做為診斷指標之一"
@@ -784,7 +784,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp6'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "純音聽力檢查，結果為混合型聽力損失（mixed hearing loss），以下選項何者最正確？①氣導正常 ②氣導不正常 ③骨導正常 ④骨導不正常",
+   "q": "純音聽力檢查，結果為混合型聽力損失（mixed hearing loss），以下選項何者最正確？①氣導正常 ②氣導不正常 ③骨導正常 ④骨導不正常",
    "o": [
     "①③",
     "①④",
@@ -857,7 +857,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp6'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "噪音暴露造成永久性的聽力損失（permanent threshold shift）經常在聽力圖上形成一個特殊凹陷，其所在位置為：",
+   "q": "噪音暴露造成永久性的聽力損失（permanent threshold shift）經常在聽力圖上形成一個特殊凹陷，其所在位置為：",
    "o": [
     "1000 Hz",
     "2000 Hz",
@@ -871,7 +871,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp6'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "進行純音聽力檢查時，若需要對好耳進行遮蔽（masking），下列何者是最有效的遮蔽音（masking noise）？",
+   "q": "進行純音聽力檢查時，若需要對好耳進行遮蔽（masking），下列何者是最有效的遮蔽音（masking noise）？",
    "o": [
     "粉紅噪音（pink noise）",
     "白色噪音（white noise）",
@@ -885,10 +885,10 @@ window.APP_EXAM_PAPERS['slp-103-2-slp6'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "制 約 遊 戲 式 聽 力 檢 查 法 （ conditioned play audiometry, CPA ） 及 視 覺 回 饋 聽 力 檢 查 法 （ visualreinforcement audiometry），兩者比較，何者適用心理年齡較小孩童？",
+   "q": "制 約 遊 戲 式 聽 力 檢 查 法 （ conditioned play audiometry, CPA ） 及 視 覺 回 饋 聽 力 檢 查 法 （ visualreinforcement audiometry），兩者比較，何者適用心理年齡較小孩童？",
    "o": [
-    "制約遊戲式聽力檢查法（conditioned play audiometry, CPA）",
-    "視覺回饋聽力檢查法（visual reinforcement audiometry, VRA）",
+    "制約遊戲式聽力檢查法（conditioned play audiometry, CPA）",
+    "視覺回饋聽力檢查法（visual reinforcement audiometry, VRA）",
     "兩者適用年齡無差別",
     "兩者都僅適用於國小以上孩童"
    ],
@@ -899,7 +899,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp6'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "美國聽語學會（1997）建議，學齡兒童的聽力篩檢正常範圍應定義在：",
+   "q": "美國聽語學會（1997）建議，學齡兒童的聽力篩檢正常範圍應定義在：",
    "o": [
     "≤ 10 dB HL",
     "≤ 15 dB HL",
@@ -927,7 +927,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp6'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Martin 與 Clark（1996）的研究顯示正常聽力發展之嬰幼兒對於聲場的最小反應音量（minimumresponse level）在出生幾個月後，對於語音（speech）反應音量，低於噪音（noisemakers）與顫音（warble tones）至少 20 分貝？",
+   "q": "Martin 與 Clark（1996）的研究顯示正常聽力發展之嬰幼兒對於聲場的最小反應音量（minimumresponse level）在出生幾個月後，對於語音（speech）反應音量，低於噪音（noisemakers）與顫音（warble tones）至少 20 分貝？",
    "o": [
     "0 到 4 個月",
     "4 到 6 個月",
@@ -941,7 +941,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp6'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "協助身體保持平衡的內耳前庭系統，下列那個部分是負責協調頭部轉動角加速度的協調功能？",
+   "q": "協助身體保持平衡的內耳前庭系統，下列那個部分是負責協調頭部轉動角加速度的協調功能？",
    "o": [
     "半規管（semicircular canal）",
     "耳蝸管（cochlea duct）",
@@ -969,7 +969,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp6'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "與頻率 1000 Hz 相差一個「音程」（octave）是多少？",
+   "q": "與頻率 1000 Hz 相差一個「音程」（octave）是多少？",
    "o": [
     "100 Hz",
     "500 Hz",
@@ -983,12 +983,12 @@ window.APP_EXAM_PAPERS['slp-103-2-slp6'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "根據 ANSI-1996（American National Standard Institute）數據，誘發人類聽覺感受最低音量，可以結論出人耳對那些頻率範圍較敏感？",
+   "q": "根據 ANSI-1996（American National Standard Institute）數據，誘發人類聽覺感受最低音量，可以結論出人耳對那些頻率範圍較敏感？",
    "o": [
-    "低頻率（500 Hz 以下）",
-    "中低頻率（500 至 1000 Hz）",
-    "中高頻率（1000 至 4000 Hz）",
-    "高頻率（6000 Hz 以上）"
+    "低頻率（500 Hz 以下）",
+    "中低頻率（500 至 1000 Hz）",
+    "中高頻率（1000 至 4000 Hz）",
+    "高頻率（6000 Hz 以上）"
    ],
    "a": 2,
    "exp": "✅ (C) 比較正常聽閾所需的實際聲壓，人耳在數千赫茲附近所需聲壓較低，題列以 1,000～4,000 Hz 最符合。\n❌ (A) 低於 500 Hz 的低頻音通常需要較高聲壓才能察覺。\n❌ (B) 500～1,000 Hz 的敏感度一般不及數千赫茲附近。\n❌ (D) 進入更高頻端後，聽閾所需聲壓通常又會上升。\n📚 出處：正常純音聽閾曲線與頻率敏感度"
@@ -1067,9 +1067,9 @@ window.APP_EXAM_PAPERS['slp-103-2-slp6'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "根據 Blamey 和 Alcantara 在 1994 年提出的「聽覺訓練-Methods of Auditory Training」方法，若治療師使用「bi」和「bu」進行辨識訓練。請問這位治療師在進行下列那一類的訓練？",
+   "q": "根據 Blamey 和 Alcantara 在 1994 年提出的「聽覺訓練-Methods of Auditory Training」方法，若治療師使用「bi」和「bu」進行辨識訓練。請問這位治療師在進行下列那一類的訓練？",
    "o": [
-    "分析式訓練（analytic training）",
+    "分析式訓練（analytic training）",
     "合成式訓練（synthetic training）",
     "語用訓練（pragmatic training）",
     "折衷技巧訓練（eclectic training）"
@@ -1081,7 +1081,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp6'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "聽損者可用讀唇法（speechreading）來協助溝通，但是使用讀唇法時，大約只可以從嘴型的變化，辨識出 40%左右的語音。下列那一組語音無法從嘴型的變化辨識？",
+   "q": "聽損者可用讀唇法（speechreading）來協助溝通，但是使用讀唇法時，大約只可以從嘴型的變化，辨識出 40%左右的語音。下列那一組語音無法從嘴型的變化辨識？",
    "o": [
     "p,b",
     "m,w",
@@ -1099,7 +1099,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp6'] = {
     "聲音察覺（Sound awareness）",
     "聲音區分（Sound discrimination）",
     "聲音辨識（Sound identification）",
-    "聲音理解（Sound comprehension）"
+    "聲音理解（Sound comprehension）"
    ],
    "a": 0,
    "exp": "✅ (A) 幼童因聲音停下並轉頭，足以顯示察覺「有聲音」，但尚未表現出知道聲音來自爆竹。\n❌ (B) 聲音區分須顯示能判斷兩個聲音相同或不同。\n❌ (C) 聲音辨識須能指出、選出或命名聲源。\n❌ (D) 聲音理解須表現出掌握訊息意義，例如聽懂指令後採取對應行動。\n📚 出處：Erber 聽能層次之聲音察覺與辨識"
@@ -1108,11 +1108,11 @@ window.APP_EXAM_PAPERS['slp-103-2-slp6'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是雙側配戴助聽器的優點？",
+   "q": "下列何者不是雙側配戴助聽器的優點？",
    "o": [
-    "達成雙耳音量加總（loudness summation），與單側配戴相比個案助聽器音量增益（gain）可增加",
+    "達成雙耳音量加總（loudness summation），與單側配戴相比個案助聽器音量增益（gain）可增加",
     "改善個案噪音環境中的聽能表現",
-    "保留個案音源辨位（localization）能力",
+    "保留個案音源辨位（localization）能力",
     "抑制個案聽性腦幹反射刺激"
    ],
    "a": 3

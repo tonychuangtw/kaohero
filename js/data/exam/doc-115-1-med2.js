@@ -411,11 +411,11 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列何種寄生蟲感染人體後，其第三期幼蟲會在橫紋肌形成囊體，臨床上此時期亦為診斷期（diagnostic stage）？",
+   "q": "下列何種寄生蟲感染人體後，其第三期幼蟲會在橫紋肌形成囊體，臨床上此時期亦為診斷期（diagnostic stage）？",
    "o": [
     "犬蛔蟲（Toxocara canis）",
     "廣東住血線蟲（Angiostrongylus cantonensis）",
-    "菲律賓毛線蟲（Capillaria philippinensis）",
+    "菲律賓毛線蟲（Capillaria philippinensis）",
     "旋毛蟲（Trichinella spiralis）"
    ],
    "a": 3,
@@ -453,10 +453,10 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列有關陰道滴蟲症（vaginal trichomoniasis）之敘述，何者最不適當？",
+   "q": "下列有關陰道滴蟲症（vaginal trichomoniasis）之敘述，何者最不適當？",
    "o": [
     "主要經由性行為傳播",
-    "男性患者通常無明顯症狀，但有可能引起攝護腺炎",
+    "男性患者通常無明顯症狀，但有可能引起攝護腺炎",
     "metronidazole 為常用的有效治療藥物",
     "新生兒不會感染此症"
    ],
@@ -481,12 +481,12 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "李先生到非洲旅遊時遭到某種蠅類叮咬，不久叮咬處發生下疳（chancre），後來併有發燒、後頸淋巴結腫大 等症狀，晚期於腦脊髓液中檢出的寄生蟲數亦高，他最可能感染下列何種寄生蟲？",
+   "q": "李先生到非洲旅遊時遭到某種蠅類叮咬，不久叮咬處發生下疳（chancre），後來併有發燒、後頸淋巴結腫大 等症狀，晚期於腦脊髓液中檢出的寄生蟲數亦高，他最可能感染下列何種寄生蟲？",
    "o": [
     "杜氏利什曼原蟲（Leishmania donovani）",
     "枯西氏錐蟲（Trypanosoma cruzi）",
     "布氏岡比亞錐蟲（Trypanosoma brucei gambiense）",
-    "惡性瘧原蟲（Plasmodium falciparum）"
+    "惡性瘧原蟲（Plasmodium falciparum）"
    ],
    "a": 2,
    "exp": "✅ (C) 布氏岡比亞錐蟲：非洲采采蠅叮咬後，局部形成錐蟲下疳，接著進入血液淋巴期（發燒、後頸淋巴結腫大即 Winterbottom 徵象），最後侵入中樞神經而在腦脊髓液中查到蟲體，即昏睡症。岡比亞亞種病程慢性，符合「晚期」才侵犯中樞的敘述。\n❌ (A) 杜氏利什曼原蟲：由白蛉傳播，造成內臟利什曼原蟲症（黑熱病），表現為肝脾腫大與全血球減少。\n❌ (B) 枯西氏錐蟲：由錐鼻蟲（吸血獵蝽）傳播，流行於中南美洲，造成查加斯病（Romaña 徵象、心肌病變與巨食道巨結腸）。\n❌ (D) 惡性瘧原蟲：由瘧蚊傳播，表現為週期性發燒與嚴重貧血、腦瘧，無叮咬處下疳。\n📚 出處：Harrison《Principles of Internal Medicine》第 21 版，非洲錐蟲症章；WHO《Human African Trypanosomiasis》。"

@@ -88,7 +88,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "安寧療護病人，下列何項情境最合乎倫理原則？",
+   "q": "安寧療護病人，下列何項情境最合乎倫理原則？",
    "o": [
     "病人呼吸偏慢，但意識清醒，爲避免造成呼吸抑制，可不須再給與麻醉性止痛藥",
     "癌末病人意識不清，家屬已簽署不施行心肺復甦術（DNR）同意書，但後續家屬反悔，希望盡力救治病人，故醫療人員仍須為病人執行一切急救措施",
@@ -103,10 +103,10 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "type": "single",
    "q": "我國呼吸治療師法何年通過立法？並由何政府機關發給呼吸治療師證書？",
    "o": [
-    "民國 91 年；考試院核發",
-    "民國 91 年；行政院核發",
-    "民國 92 年；考試院核發",
-    "民國 92 年；行政院核發"
+    "民國 91 年；考試院核發",
+    "民國 91 年；行政院核發",
+    "民國 92 年；考試院核發",
+    "民國 92 年；行政院核發"
    ],
    "a": 1
   },
@@ -141,10 +141,10 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "判定腦死病人之敘述，下列何者錯誤？",
+   "q": "判定腦死病人之敘述，下列何者錯誤？",
    "o": [
     "病人昏迷原因，須確認無法醫治的腦部結構性損壞",
-    "腦死病人，雖給與最好的藥物治療，也是無法避免死亡",
+    "腦死病人，雖給與最好的藥物治療，也是無法避免死亡",
     "腦死判定前，須排除新陳代謝、藥物中毒及低溫造成昏迷之可能導因",
     "目前台灣執行腦死判定，主要是依靠腦血管攝影及腦幹誘發電位等檢查結果"
    ],
@@ -489,7 +489,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "一氧化氮吸入（NO inhalation），在嬰幼兒的臨床治療，可能會產生下列那些危險併發症？①急性肺水腫 ②產生 peroxynitrite ③易產生代謝性酸血症 ④破壞 surfactant 製造⑤methemoglobin 增加 ⑥回彈性肺高壓（rebound pulmonary hypertension）",
+   "q": "一氧化氮吸入（NO inhalation），在嬰幼兒的臨床治療，可能會產生下列那些危險併發症？①急性肺水腫 ②產生 peroxynitrite ③易產生代謝性酸血症 ④破壞 surfactant 製造⑤methemoglobin 增加 ⑥回彈性肺高壓（rebound pulmonary hypertension）",
    "o": [
     "僅①②③⑤⑥",
     "僅①②④⑤⑥",
@@ -627,11 +627,11 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "霧氣粒子（aerosol particle）在氣道內會以不同的方式運行，下列那種運行方式不需要靠氣流的推動？",
+   "q": "霧氣粒子（aerosol particle）在氣道內會以不同的方式運行，下列那種運行方式不需要靠氣流的推動？",
    "o": [
     "慣性撞擊（inertial impaction）",
-    "重力沉積（gravitation sedimentation）",
-    "布朗氏運動（Brownian movement）",
+    "重力沉積（gravitation sedimentation）",
+    "布朗氏運動（Brownian movement）",
     "動力活性（knetic activity）"
    ],
    "a": 2
@@ -640,7 +640,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "使用呼吸器病人，接受 metered-dose inhaler 吸入 albuterol，下列何者為正確的使用方式？①藥罐離 Y 型接管的距離為 46 cm ②puff間需間隔 15 秒 ③關閉加熱濕化器 ④puff 間須再搖晃藥罐混勻藥物 ⑤病人開始吸氣期給藥",
+   "q": "使用呼吸器病人，接受 metered-dose inhaler 吸入 albuterol，下列何者為正確的使用方式？①藥罐離 Y 型接管的距離為 46 cm ②puff間需間隔 15 秒 ③關閉加熱濕化器 ④puff 間須再搖晃藥罐混勻藥物 ⑤病人開始吸氣期給藥",
    "o": [
     "僅①②⑤",
     "僅②⑤",
@@ -852,7 +852,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "有關誘發性肺量計（incentive spirometer）之敘述，下列何者錯誤？",
+   "q": "有關誘發性肺量計（incentive spirometer）之敘述，下列何者錯誤？",
    "o": [
     "TriFlo II 為流速取向之誘發性肺量計",
     "Airlife 為容積取向之誘發性肺量計",
@@ -896,7 +896,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "type": "single",
    "q": "Guillain-Barré syndrome 對呼吸系統的影響，下列敘述何者錯誤？",
    "o": [
-    "症狀大多以自上肢開始的下行性肌肉無力、感覺異常及麻木開始",
+    "症狀大多以自上肢開始的下行性肌肉無力、感覺異常及麻木開始",
     "15-30% 病人發生呼吸衰竭需使用呼吸器",
     "可影響上呼吸道功能",
     "流感疫苗注射可能與此症有關"

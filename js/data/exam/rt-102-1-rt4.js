@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "病人使用容積控制型通氣（volume-controlled ventilation）時，潮氣容積設定從500 調高為600mL，而其他的設定不變，下列何種現象不會發生？",
+   "q": "病人使用容積控制型通氣（volume-controlled ventilation）時，潮氣容積設定從500 調高為600mL，而其他的設定不變，下列何種現象不會發生？",
    "o": [
     "transairway pressure變大",
     "transthoracic pressure變大",
@@ -804,7 +804,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "插管病人使用下列何種處置不會降低呼吸功？",
+   "q": "插管病人使用下列何種處置不會降低呼吸功？",
    "o": [
     "automatic tube compensation",
     "flow trigger",

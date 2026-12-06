@@ -400,7 +400,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "在分析確效（validation）中，回收率（recovery）與下列何者有關？",
+   "q": "在分析確效（validation）中，回收率（recovery）與下列何者有關？",
    "o": [
     "accuracy",
     "precision",
@@ -993,7 +993,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph2'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "有關中藥何首烏之敘述，下列何者錯誤？",
+   "q": "有關中藥何首烏之敘述，下列何者錯誤？",
    "o": [
     "基原為蓼科植物Polygonum multiflorum",
     "以塊莖入藥",

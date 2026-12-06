@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt6'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Trimethoprim可抑制下列何種酵素？",
+   "q": "Trimethoprim可抑制下列何種酵素？",
    "o": [
     "Dihydrofolate reductase",
     "DNA polymerase",
@@ -709,7 +709,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt6'] = {
    "o": [
     "培養基太厚",
     "藥物失效",
-    "接種菌量太多",
+    "接種菌量太多",
     "培養時間太短"
    ],
    "a": 3,
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt6'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是臨床上常用之結核桿菌藥敏試驗法？",
+   "q": "下列何者不是臨床上常用之結核桿菌藥敏試驗法？",
    "o": [
     "紙錠擴散法（disk diffusion method）",
     "絕對濃度法（absolute concentration method）",

@@ -314,7 +314,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad4'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列那一條動脈通常不是直接由 aortic arch 分出？",
+   "q": "下列那一條動脈通常不是直接由 aortic arch 分出？",
    "o": [
     "brachiocephalic artery",
     "left common carotid artery",
@@ -328,7 +328,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad4'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Celiac trunk 之開口通常位於下列那一個位置？",
+   "q": "Celiac trunk 之開口通常位於下列那一個位置？",
    "o": [
     "T12－L1",
     "L3－L4",
@@ -548,7 +548,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad4'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "第幾代 CT 是使用環狀偵檢器及扇形光束旋轉的電腦斷層？",
+   "q": "第幾代 CT 是使用環狀偵檢器及扇形光束旋轉的電腦斷層？",
    "o": [
     "第一代",
     "第二代",

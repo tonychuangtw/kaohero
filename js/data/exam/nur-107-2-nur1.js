@@ -1031,7 +1031,7 @@ window.APP_EXAM_PAPERS['nur-107-2-nur1'] = {
    "type": "single",
    "q": "下列何種細菌較容易引起抗生素相關腹瀉（antibiotic-associated diarrhea）？",
    "o": [
-    "空腸曲狀桿菌（Campylobacter jejuni）",
+    "空腸曲狀桿菌（Campylobacter jejuni）",
     "困難梭孢桿菌（Clostridium difficile）",
     "產氣梭孢桿菌（Clostridium perfringens）",
     "仙人掌桿菌（Bacillus cereus）"

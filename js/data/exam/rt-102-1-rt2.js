@@ -837,7 +837,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "使用 small volume nebulizer，配合下列何種呼吸形式，可增加氣霧粒子以 inertial impaction 方式在呼吸道內降沉？",
+   "q": "使用 small volume nebulizer，配合下列何種呼吸形式，可增加氣霧粒子以 inertial impaction 方式在呼吸道內降沉？",
    "o": [
     "深且慢的吸氣",
     "閉氣",
@@ -851,10 +851,10 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "使用 metered-dose inhaler 時，可達成最大氣霧沉降量的吸氣方法為何？",
+   "q": "使用 metered-dose inhaler 時，可達成最大氣霧沉降量的吸氣方法為何？",
    "o": [
-    "吸氣流量 ＞ 30 L/min",
-    "吸氣流量 ＞ 60 L/min",
+    "吸氣流量 ＞ 30 L/min",
+    "吸氣流量 ＞ 60 L/min",
     "吸氣吸飽至 total lung capacity",
     "吸氣吸飽至 inspiratory capacity"
    ],
@@ -865,7 +865,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "霧氣顆粒如果以 inertial impaction 方式在氣道內沉積，其沉積量受到下列那一個因素影響最大？",
+   "q": "霧氣顆粒如果以 inertial impaction 方式在氣道內沉積，其沉積量受到下列那一個因素影響最大？",
    "o": [
     "吸氣的時間長短",
     "霧氣顆粒移動的速率",

@@ -397,10 +397,10 @@ window.APP_EXAM_PAPERS['pha-114-1-ph2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列有關蒸發式光散射檢測器（evaporative light-scattering detector）之敘述，何者錯誤？",
+   "q": "下列有關蒸發式光散射檢測器（evaporative light-scattering detector）之敘述，何者錯誤？",
    "o": [
-    "與折射率檢測器（refractive index detector）相同，不適合梯度沖提",
-    "靈敏度比螢光檢測器（fluorescence detector）差",
+    "與折射率檢測器（refractive index detector）相同，不適合梯度沖提",
+    "靈敏度比螢光檢測器（fluorescence detector）差",
     "適合無顯著紫外光吸收之物質，如醣類與脂類的分析",
     "為通用型的高效液相層析檢測器"
    ],
@@ -931,7 +931,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph2'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列何種中藥可調脾暖胃，專治中宮之病？",
+   "q": "下列何種中藥可調脾暖胃，專治中宮之病？",
    "o": [
     "麥門冬",
     "當歸",

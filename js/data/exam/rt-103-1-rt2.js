@@ -408,7 +408,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "一氧化碳中毒病人，由救護車緊急送入急診室，下列何者為適當的優先處置？",
+   "q": "一氧化碳中毒病人，由救護車緊急送入急診室，下列何者為適當的優先處置？",
    "o": [
     "給與 non-rebreathing mask",
     "給與 venturi mask",
@@ -603,7 +603,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt2'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "吸入藥物治療 chronic bronchitis 患者，最理想的藥物氣霧粒子大小（MMAD）為：",
+   "q": "吸入藥物治療 chronic bronchitis 患者，最理想的藥物氣霧粒子大小（MMAD）為：",
    "o": [
     "＞ 5 μm",
     "2-5 μm",
@@ -854,7 +854,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt2'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是 intermittent positive pressure breathing（IPPB）治療的禁忌症？",
+   "q": "下列何者不是 intermittent positive pressure breathing（IPPB）治療的禁忌症？",
    "o": [
     "顱內壓 ＞15 mm Hg",
     "打嗝（hiccup）",
@@ -979,7 +979,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt2'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列何項不是選擇最佳動脈穿刺（arterial puncture）之位置的常用參考指標？",
+   "q": "下列何項不是選擇最佳動脈穿刺（arterial puncture）之位置的常用參考指標？",
    "o": [
     "血流足夠",
     "疼痛",

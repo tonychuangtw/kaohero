@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為治療花柳性淋巴肉芽腫（lymphogranuloma venereum）的首選藥物？",
+   "q": "下列何者為治療花柳性淋巴肉芽腫（lymphogranuloma venereum）的首選藥物？",
    "o": [
     "metronidazole",
     "penicillin",
@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "type": "single",
    "q": "下列何種寄生蟲重度感染幼童時，最有可能造成異位性移行（ectopic migration）寄生？",
    "o": [
-    "菲律賓毛線蟲（Capillaria philippinensis）",
+    "菲律賓毛線蟲（Capillaria philippinensis）",
     "蟯蟲（Enterobius vermicularis）",
     "蛔蟲（Ascaris lumbricoides）",
     "鞭蟲（Trichuris trichiura）"
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列抗心律不整藥物中，何者不具有抑制交感神經的作用？",
+   "q": "下列抗心律不整藥物中，何者不具有抑制交感神經的作用？",
    "o": [
     "amiodarone",
     "esmolol",

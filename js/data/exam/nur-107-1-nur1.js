@@ -988,7 +988,7 @@ window.APP_EXAM_PAPERS['nur-107-1-nur1'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是李斯特菌（Listeria monocytogenes）主要傳染途徑？",
+   "q": "下列何者是李斯特菌（Listeria monocytogenes）主要傳染途徑？",
    "o": [
     "血液或輸血",
     "吃生蠔",

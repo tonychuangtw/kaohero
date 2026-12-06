@@ -106,8 +106,8 @@ window.APP_EXAM_PAPERS['den-111-1-dent5'] = {
    "q": "近年來因社群軟體的發展，牙醫師常將其治療過程之症例照片上傳後，作為與同儕先進討論切磋之用，如未經患者同意，可能觸犯了倫理學的那一個原則？",
    "o": [
     "尊重自主原則",
-    "不傷害原則",
-    "行善原則",
+    "不傷害原則",
+    "行善原則",
     "正義原則"
    ],
    "a": 0,
@@ -883,7 +883,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent5'] = {
     "增加強度",
     "降低熔點",
     "增加表面金屬氧化層的厚度，以促進瓷與金屬之結合",
-    "增加金屬鑄造時的流動性"
+    "增加金屬鑄造時的流動性"
    ],
    "a": 2,
    "exp": "✅ (C) 鈹的作用是讓氧化層變得「薄而均勻」，過厚的氧化層反而會成為瓷金結合的弱點——說加鈹是為了增加氧化層厚度，把它的功能講反了。\n❌ (A) 它能細化晶粒而提高合金強度。\n❌ (B) 它明顯降低合金的熔點。\n❌ (D) 熔點降低後鑄造時的流動性隨之改善。\n📚 出處：Anusavice, Phillips' Science of Dental Materials, 13th ed.（Base metal alloys）。"
@@ -948,7 +948,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent5'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "關於顳顎關節（temporomandibular joint）的敘述，下列何者正確？",
+   "q": "關於顳顎關節（temporomandibular joint）的敘述，下列何者正確？",
    "o": [
     "部分翼外肌附著於顳顎關節之關節面（articular surface）",
     "莖突下顎韌帶（stylomandibular ligament）可於顎運動時穩定髁頭與關節突起",

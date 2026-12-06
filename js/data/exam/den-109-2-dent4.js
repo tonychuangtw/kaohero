@@ -891,12 +891,12 @@ window.APP_EXAM_PAPERS['den-109-2-dent4'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "關於牙科X光平行照射法優點之敘述，下列何者正確？",
+   "q": "關於牙科X光平行照射法優點之敘述，下列何者正確？",
    "o": [
     "影像比例不如以分角線法拍攝出來的好",
     "顴骨（zygomatic bone）較不會遮蓋臼齒區的根尖部",
-    "不適合觀察牙周骨高度（periodontal bone level）",
-    "不需使用輔助設備（positioned-indicating device）"
+    "不適合觀察牙周骨高度（periodontal bone level）",
+    "不需使用輔助設備（positioned-indicating device）"
    ],
    "a": 1,
    "exp": "✅ (B) 平行法使用長錐筒且射束較平行、由較遠處射入，顴突的影像會被投影到臼齒根尖的上方而不遮蓋根尖區。\n❌ (A) 平行法的影像比例失真最小，優於分角線法。\n❌ (C) 平行法能忠實呈現齒槽脊高度，正是觀察牙周骨高度的首選。\n❌ (D) 平行法必須使用持片定位器把底片與牙齒長軸平行放置，不可能不用輔助設備。\n📚 出處：White and Pharoah, Oral Radiology，平行攝影法章節"

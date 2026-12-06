@@ -864,7 +864,7 @@ window.APP_EXAM_PAPERS['pt-103-1-pt1'] = {
    "q": "下列何者並非提供軀幹活動時脊椎穩定的內在肌肉（intrinsic muscles）？",
    "o": [
     "豎棘肌（erector spinae）",
-    "多裂肌（multifidus）",
+    "多裂肌（multifidus）",
     "脊間肌（interspinal muscles）",
     "橫突間肌（intertransverse muscles）"
    ],
@@ -1062,7 +1062,7 @@ window.APP_EXAM_PAPERS['pt-103-1-pt1'] = {
    "o": [
     "肌肉長度",
     "皮脂厚度",
-    "收縮速度",
+    "收縮速度",
     "肌肉橫斷面積"
    ],
    "a": 1,

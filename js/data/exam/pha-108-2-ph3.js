@@ -596,7 +596,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph3'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是用來提供被動免疫力（passive immunity）？",
+   "q": "下列何者是用來提供被動免疫力（passive immunity）？",
    "o": [
     "卡介苗",
     "肉毒桿菌抗毒素",

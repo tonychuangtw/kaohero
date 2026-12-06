@@ -976,7 +976,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent6'] = {
    "type": "single",
    "q": "下列何者為社會學習理論（social learning model）中，關於「自我效能（self-efficacy）」的詮釋？",
    "o": [
-    "評估自己執行某項行為的信心程度",
+    "評估自己執行某項行為的信心程度",
     "相信自己執行完某項行為後會發生的預期結果",
     "透過目標管理來達成自己設定的健康行為",
     "觀察別人行為的結果來決定自己是否執行該行為"
@@ -993,7 +993,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent6'] = {
     "行為（behavior）",
     "主觀規範（subjective norm）",
     "行為意向（behavioral intention）",
-    "對行為的態度（attitude toward the behavior）"
+    "對行為的態度（attitude toward the behavior）"
    ],
    "a": 1,
    "exp": "✅ (B) 「周遭重要他人認為我應該戒菸」這種對社會壓力的知覺，正是理性行動理論中的主觀規範——由規範信念（別人怎麼想）與順從動機（我多在乎）共同構成。\n❌ (A) 行為指的是實際做出來的動作（真的戒菸），不是想法。\n❌ (C) 行為意向是「我打算戒菸」這個意圖，是主觀規範與態度共同影響的下游結果。\n❌ (D) 對行為的態度是個人自己對戒菸這件事的評價，與別人怎麼看無關。\n📚 出處：Fishbein & Ajzen, Theory of Reasoned Action。"

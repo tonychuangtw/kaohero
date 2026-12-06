@@ -621,12 +621,12 @@ window.APP_EXAM_PAPERS['nur-112-1-nur1'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列何種致病菌不是主要經由呼吸道感染人體？",
+   "q": "下列何種致病菌不是主要經由呼吸道感染人體？",
    "o": [
     "腦膜炎雙球菌（Neisseria meningitidis）",
     "肺炎雙球菌（Streptococcus pneumoniae）",
     "炭疽桿菌（Bacillus anthracis）",
-    "臘腸毒桿菌（Clostridium botulinum）"
+    "臘腸毒桿菌（Clostridium botulinum）"
    ],
    "a": 3,
    "exp": "✅ (D) 肉毒桿菌主要經食入受污染的食物中毒，不是呼吸道感染。\n❌ (A) 腦膜炎雙球菌經飛沫傳播。\n❌ (B) 肺炎鏈球菌由呼吸道侵入。\n❌ (C) 炭疽桿菌的吸入型經孢子吸入感染。\n📚 出處：微生物學（細菌的傳染途徑）"

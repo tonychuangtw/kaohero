@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp1'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "人類的肺活量一般而言大約在幾歲之後開始逐漸下降？",
+   "q": "人類的肺活量一般而言大約在幾歲之後開始逐漸下降？",
    "o": [
     "20 歲",
     "25 歲",
@@ -244,7 +244,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp1'] = {
    "type": "single",
    "q": "顳肌（temporalis muscle），外翼肌（lateral pterygoid muscle），頰肌（buccinator muscle）的共同功能是：",
    "o": [
-    "控制腭咽閥門（velopharyngeal port）",
+    "控制腭咽閥門（velopharyngeal port）",
     "協助聲道共振",
     "咀嚼食物",
     "吞嚥食物時把食物後送"
@@ -256,7 +256,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "那塊肌肉無力時會造成食物殘留在口腔內的側溝（lateral sulcus）？",
+   "q": "那塊肌肉無力時會造成食物殘留在口腔內的側溝（lateral sulcus）？",
    "o": [
     "頰肌（buccinator muscle）",
     "顳肌（temporalis muscle）",
@@ -270,7 +270,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp1'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為頦舌肌（genioglossus muscle）的拮抗肌？",
+   "q": "下列何者為頦舌肌（genioglossus muscle）的拮抗肌？",
    "o": [
     "顎舌肌（palatoglossus muscle）",
     "莖突舌肌（styloglossus muscle）",
@@ -311,10 +311,10 @@ window.APP_EXAM_PAPERS['slp-107-2-slp1'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "何處受損會直接影響舌部輪替運動（diadochokinesis）？",
+   "q": "何處受損會直接影響舌部輪替運動（diadochokinesis）？",
    "o": [
     "基底核（basal ganglia）",
-    "弓狀束（arcuate fasciculus）",
+    "弓狀束（arcuate fasciculus）",
     "小腦（cerebellum）",
     "中央前回（precentral gyrus）"
    ],
@@ -325,12 +325,12 @@ window.APP_EXAM_PAPERS['slp-107-2-slp1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "腭咽閥門（velopharyngeal port）的正常關閉須包含那些結構的肌肉的合作？",
+   "q": "腭咽閥門（velopharyngeal port）的正常關閉須包含那些結構的肌肉的合作？",
    "o": [
-    "軟腭、懸壅垂、咽的後壁",
-    "軟腭、懸壅垂、咽的兩側壁",
-    "軟腭、咽的後壁、咽的兩側壁",
-    "懸壅垂、咽的後壁、咽的兩側壁"
+    "軟腭、懸壅垂、咽的後壁",
+    "軟腭、懸壅垂、咽的兩側壁",
+    "軟腭、咽的後壁、咽的兩側壁",
+    "懸壅垂、咽的後壁、咽的兩側壁"
    ],
    "a": 2,
    "exp": "✅ (C) 腭咽閉合靠軟腭抬高後移，配合咽側壁向內及咽後壁不同程度的前移，使口咽與鼻咽分隔。\n❌ (A) 這組漏了左右咽側壁，兩側壁內移可縮小開口。\n❌ (B) 這組漏了咽後壁，軟腭抬起時可與後壁接觸。\n❌ (D) 懸壅垂位於軟腭中央，不能代替整個軟腭完成抬升與封閉。\n📚 出處：腭咽閉合機制：軟腭、咽側壁與咽後壁"
@@ -381,7 +381,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列結構何者不屬於中樞神經系統？",
+   "q": "下列結構何者不屬於中樞神經系統？",
    "o": [
     "丘腦（thalamus）",
     "延腦（medulla）",
@@ -395,12 +395,12 @@ window.APP_EXAM_PAPERS['slp-107-2-slp1'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "對於聲反射（acoustic reflex）的敘述下列何者錯誤？",
+   "q": "對於聲反射（acoustic reflex）的敘述下列何者錯誤？",
    "o": [
     "是保護鼓膜（tympanic membrane）的機制",
     "為鐙骨肌（stapedius）的反應",
     "為第 7 對腦神經所支配",
-    "單側施以刺激，雙側都會有反應"
+    "單側施以刺激，雙側都會有反應"
    ],
    "a": 0,
    "exp": "✅ (A) 聲反射使鐙骨肌收縮，增加中耳傳音系統的勁度，減少部分聲能傳入內耳。把鼓膜列為主要保護對象有誤。\n❌ (B) 人類臨床測得的聲反射主要是鐙骨肌的收縮反應。\n❌ (C) 反射的傳出路徑經第7對顏面神經到達鐙骨肌。\n❌ (D) 腦幹有雙側連結，因此單耳接受足夠強的聲音，正常時兩側都可出現反射。\n📚 出處：聽覺生理：鐙骨肌反射弧與中耳聲能傳遞"
@@ -468,7 +468,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp1'] = {
    "q": "何處受損會造成運動機能亢進（hyperkinesia），例如不隨意的動作「手足舞蹈徐動症」（Huntington’schorea）？",
    "o": [
     "前運動皮質（premotor cortex）",
-    "布洛卡區（Broca’s area）",
+    "布洛卡區（Broca’s area）",
     "小腦（cerebellum）",
     "基底核（basal ganglia）"
    ],

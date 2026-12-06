@@ -107,7 +107,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp2'] = {
    "q": "左側大腦中動脈下分支梗塞的病人最常出現下列何種失語症？",
    "o": [
     "渥尼克失語症（Wernicke’s aphasia）",
-    "布洛卡失語症（Broca’s aphasia）",
+    "布洛卡失語症（Broca’s aphasia）",
     "傳導型失語症（conduction aphasia）",
     "全失型失語症（global aphasia）"
    ],

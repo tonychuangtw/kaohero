@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "有關空間忽略症（spatial neglect）的敘述，下列何者正確？①主因是因偏盲（hemianopsia）所導致看不見患側邊的刺激 ②因空間忽略症狀複雜，無法單獨使用刪除任務（cancellation tasks）評估 ③使用稜鏡調適療法（prism adaptation）可代償忽略現象 ④視覺掃描訓練（visual scanning training）結合患者健側肢體動作訓練可改善忽略現象",
+   "q": "有關空間忽略症（spatial neglect）的敘述，下列何者正確？①主因是因偏盲（hemianopsia）所導致看不見患側邊的刺激 ②因空間忽略症狀複雜，無法單獨使用刪除任務（cancellation tasks）評估 ③使用稜鏡調適療法（prism adaptation）可代償忽略現象 ④視覺掃描訓練（visual scanning training）結合患者健側肢體動作訓練可改善忽略現象",
    "o": [
     "①②",
     "③④",

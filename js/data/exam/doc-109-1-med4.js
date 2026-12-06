@@ -246,7 +246,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "q": "6個月大男嬰因泌尿道感染合併敗血症，之後安排VCUG（Voiding cystourethrogram）檢查結果如附圖。下列 敘述何者錯誤？",
    "o": [
     "要進一步做鎝-99m-DMSA腎皮質掃描",
-    "要考慮是因膀胱異常導致的次發性（Secondary）膀胱輸尿管逆流",
+    "要考慮是因膀胱異常導致的次發性（Secondary）膀胱輸尿管逆流",
     "要立即接受手術矯正治療",
     "要排除病人是否有合併Sacral agenesis, occult spinal dysraphism"
    ],
@@ -655,7 +655,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "磁振造影（MRI）在臨床運用中，對於接近大腦皮質（cortical）或是腦室（ventricle）旁的腦部梗塞，下列何 種序列（sequences）可提供最高敏感度將病灶突顯出來？",
+   "q": "磁振造影（MRI）在臨床運用中，對於接近大腦皮質（cortical）或是腦室（ventricle）旁的腦部梗塞，下列何 種序列（sequences）可提供最高敏感度將病灶突顯出來？",
    "o": [
     "T1-weighted imaging",
     "T2-weighted imaging",

@@ -773,7 +773,7 @@ window.APP_EXAM_PAPERS['doc-103-2-med4'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列關於威爾遜氏病（Wilson disease）治療的敘述，何者正確？",
+   "q": "下列關於威爾遜氏病（Wilson disease）治療的敘述，何者正確？",
    "o": [
     "D-penicillamine 最常見副作用是會產生多發性神經病變（polyneuropathy）",
     "在整個療程中，飲食可以不必忌諱高含銅食物",

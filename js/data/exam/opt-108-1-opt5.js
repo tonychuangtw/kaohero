@@ -74,7 +74,7 @@ window.APP_EXAM_PAPERS['opt-108-1-opt5'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "根據國際健康功能與身心障礙分類系統（the International Classification of Functioning and Disability, ICF）的觀點：①身體功能 ②身體構造 ③活動參與 ④環境因素，來看低視力的臨床服務。驗光師面對低視力患者，可以處理部分包含下列何者？",
+   "q": "根據國際健康功能與身心障礙分類系統（the International Classification of Functioning and Disability, ICF）的觀點：①身體功能 ②身體構造 ③活動參與 ④環境因素，來看低視力的臨床服務。驗光師面對低視力患者，可以處理部分包含下列何者？",
    "o": [
     "僅①②",
     "僅③④",

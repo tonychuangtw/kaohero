@@ -106,7 +106,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt4'] = {
    "o": [
     "APRV 與PCIRV 相同，一般吸吐比（I：E）＞1：1",
     "APRV 比PCIRV 需要較少的鎮靜劑",
-    "在相同的氧合狀態下APRV 比PCIRV 需要較高的壓力",
+    "在相同的氧合狀態下APRV 比PCIRV 需要較高的壓力",
     "APRV 比PCIRV 對血壓降低的影響較少"
    ],
    "a": 2,
@@ -184,7 +184,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt4'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於呼吸器的氣流控制閥（flow control valve）？①proportional solenoid valves ②mushroom balloon valves ③stepper motors with valves④digital valves with on/off configurations",
+   "q": "下列何者屬於呼吸器的氣流控制閥（flow control valve）？①proportional solenoid valves ②mushroom balloon valves ③stepper motors with valves④digital valves with on/off configurations",
    "o": [
     "①②③④",
     "僅②③④",

@@ -32,7 +32,8 @@ Object.keys(byPid).forEach(pid => {
   byPid[pid].forEach(p => {
     const q = paper.qs.find(z => z.n === p.n);
     if (!q) { errs.push(`${pid} #${p.n}：題號不存在`); return; }
-    const e = String(p.exp || '');
+    // 相容區漢字換回一般漢字（同 tools/clean_compat.py），不然搜尋找不到
+    const e = String(p.exp || '').replace(/[\u2e80-\u2fdf\uf900-\ufaff]/g, c => ({ '\u2ed1': '長', '\u2ea0': '民', '\u2ec4': '西' })[c] || c.normalize('NFKC'));
     const first = e.split('\n')[0];
     const m = first.match(/^✅\s*\(([A-D])\)/);
     if (!m) { errs.push(`${pid} #${p.n}：第一行要是「✅ (X) …」`); return; }

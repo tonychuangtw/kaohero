@@ -19,10 +19,10 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "有關物質通過細胞膜方式的敘述，下列何者錯誤？",
+   "q": "有關物質通過細胞膜方式的敘述，下列何者錯誤？",
    "o": [
-    "主動運輸可以逆著擴散方向進行",
-    "擴散作用的方向是由高濃度往低濃度進行",
+    "主動運輸可以逆著擴散方向進行",
+    "擴散作用的方向是由高濃度往低濃度進行",
     "水、氧及二氧化碳等可以直接通過細胞膜",
     "脂溶性物質很難通過細胞膜"
    ],
@@ -47,12 +47,12 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "有關消化道的卡氏中介細胞（interstitial cells of Cajal）特性之敘述，下列何者正確？",
+   "q": "有關消化道的卡氏中介細胞（interstitial cells of Cajal）特性之敘述，下列何者正確？",
    "o": [
-    "能直接興奮平滑肌細胞，使其產生動作電位",
+    "能直接興奮平滑肌細胞，使其產生動作電位",
     "此種細胞之間是藉著緊密接合（tight junction）傳導動作電位",
     "為產生消化道蠕動慢波（slow wave）之起源細胞",
-    "只存在於環狀肌"
+    "只存在於環狀肌"
    ],
    "a": 2,
    "exp": "✅ (C) 卡氏中介細胞（interstitial cells of Cajal）存在於消化道肌肉層，具自發性節律電位，是產生慢波（slow wave）的節律點，與平滑肌細胞間以 gap junction 相連。\n❌ (A) 卡氏細胞本身不產生動作電位，而是產生慢波，慢波傳至平滑肌後由平滑肌產生動作電位，故非直接興奮平滑肌。\n❌ (B) 卡氏細胞與平滑肌間是利用間隙接合（gap junction）傳導電訊號，而非緊密接合。\n❌ (D) 卡氏細胞分布於環行肌與縱行肌層，不限於環行肌。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》胃腸道運動電生理章節。"
@@ -61,10 +61,10 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列何種激素與腸道的掃蕩排空運動（migrating myoelectric complex）最有關連？",
+   "q": "下列何種激素與腸道的掃蕩排空運動（migrating myoelectric complex）最有關連？",
    "o": [
     "活動素（motilin）",
-    "神經張力素（neurotensin）",
+    "神經張力素（neurotensin）",
     "物質 P（substance P）",
     "胃抑胜肽（gastric inhibitory peptide）"
    ],
@@ -75,12 +75,12 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "正常人的腎臟亨利氏環中，下列何種物質幾乎不存在？",
+   "q": "正常人的腎臟亨利氏環中，下列何種物質幾乎不存在？",
    "o": [
-    "碳酸氫根離子",
-    "尿素",
+    "碳酸氫根離子",
+    "尿素",
     "水",
-    "葡萄糖"
+    "葡萄糖"
    ],
    "a": 3,
    "exp": "✅ (D) 葡萄糖在腎絲球可自由濾過，但在近曲小管幾乎 100% 被主動再吸收；正常情況下亨利氏環中幾無葡萄糖存在，故不應出現於亨利氏環。\n❌ (A) 碳酸氫根離子在近曲小管大量再吸收後仍有部分留在腎小管中，且亨利氏環可分泌重吸收，故可能存在。\n❌ (B) 尿素為主要代謝廢物，在亨利氏環與集尿管之間參與濃度梯度循環，故必然存在。\n❌ (C) 水在亨利氏環可行被動再吸收，但管腔內仍持續有水存在。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》腎臟尿液形成與葡萄糖再吸收章節。"
@@ -89,12 +89,12 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "若某物質的清除率大於零，但小於腎絲球濾過率時，則此物質有何特性？",
+   "q": "若某物質的清除率大於零，但小於腎絲球濾過率時，則此物質有何特性？",
    "o": [
-    "不能過濾",
-    "可過濾，並且部分再吸收",
-    "可過濾，不能再吸收，但可分泌",
-    "可過濾，不能再吸收，也不能分泌"
+    "不能過濾",
+    "可過濾，並且部分再吸收",
+    "可過濾，不能再吸收，但可分泌",
+    "可過濾，不能再吸收，也不能分泌"
    ],
    "a": 1,
    "exp": "✅ (B) 清除率大於 0 表示該物質可被濾過；小於 GFR 表示濾過後部分被再吸收回血液，故淨排泄量少於濾過量。\n❌ (A) 若不能濾過，清除率應為 0；清除率大於 0 必可濾過。\n❌ (C) 可濾過、不能再吸收但可分秘，其清除率應大於 GFR（如 PAH），非小於 GFR。\n❌ (D) 可濾過且不再吸收、不分秘者，清除率等於 GFR（如菊糖）。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》清除率與腎小管功能章節。"
@@ -103,12 +103,12 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "腎絲球濾過率是評估腎功能好壞的重要指標，目前在臨床上較常使用的是：",
+   "q": "腎絲球濾過率是評估腎功能好壞的重要指標，目前在臨床上較常使用的是：",
    "o": [
-    "肌酸酐清除率",
-    "尿素清除率",
-    "菊糖清除率",
-    "葡萄糖清除率"
+    "肌酸酐清除率",
+    "尿素清除率",
+    "菊糖清除率",
+    "葡萄糖清除率"
    ],
    "a": 0,
    "exp": "✅ (A) 臨床上多以肌酸酐清除率（約 24 小時尿液收集或公式估算 eGFR）評估腎絲球濾過率，因其為內生性、肌肉代謝穩定產生，測定方便，雖略高估 GFR 但仍實用。\n❌ (B) 尿素清除率受尿量與飲食蛋白質影響大，準確度差，臨床少用。\n❌ (C) 菊糖清除率是測量 GFR 的黃金標準，但需靜脈輸注，臨床不實用。\n❌ (D) 葡萄糖清除率正常近於 0，無意義。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》GFR 測定章節；臨床腎功能評估。"
@@ -117,12 +117,12 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "如果懷孕母親飲食缺碘，其胎兒易罹患：",
+   "q": "如果懷孕母親飲食缺碘，其胎兒易罹患：",
    "o": [
     "侏儒症（dwarfism）",
-    "甲狀腺腫（goiter）",
+    "甲狀腺腫（goiter）",
     "呆小症（cretinism）",
-    "糖尿病（diabetes mellitus）"
+    "糖尿病（diabetes mellitus）"
    ],
    "a": 2,
    "exp": "✅ (C) 碘為合成甲狀腺素所必需，孕母缺碘使胎兒甲狀腺素不足，影響骨骼與中樞神經發育，導致呆小症（cretinism）。\n❌ (A) 侏儒症（dwarfism）為生長激素缺乏所致，與碘無直接關係。\n❌ (B) 甲狀腺腫（goiter）為甲狀腺素不足時 TSH 刺激甲狀腺增生所生，為母親本身可能之表現，胎兒主要為呆小症。\n❌ (D) 糖尿病（diabetes mellitus）為胰島素分泌或作用異常，與碘缺乏無關。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》甲狀腺激素與發育章節。"
@@ -131,11 +131,11 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "原發性副甲狀腺功能亢進（primary hyperparathyroidism）會伴隨何種症狀？",
+   "q": "原發性副甲狀腺功能亢進（primary hyperparathyroidism）會伴隨何種症狀？",
    "o": [
     "血鈣過低",
     "bone resorption 受抑制",
-    "磷酸尿（phosphaturia）",
+    "磷酸尿（phosphaturia）",
     "維生素 D 活性受抑制"
    ],
    "a": 2,
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "腎上腺皮質可體松（cortisol）分泌過少時，常引起腦垂腺分泌較多的腎上腺皮質刺激素（ACTH）。此現象稱為：",
+   "q": "腎上腺皮質可體松（cortisol）分泌過少時，常引起腦垂腺分泌較多的腎上腺皮質刺激素（ACTH）。此現象稱為：",
    "o": [
     "正向回饋（positive feedback）",
     "負向回饋（negative feedback）",
@@ -159,12 +159,12 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "有關血管的特性，下列敘述何者正確？",
+   "q": "有關血管的特性，下列敘述何者正確？",
    "o": [
-    "大動脈的血流流速（velocity）最大，小動脈的總截面積（total cross-sectional area）最大",
-    "小動脈的血流流速最大，大動脈的總截面積最大",
-    "微血管的血流流速最大，大動脈的總截面積最大",
-    "大動脈的血流流速最大，微血管的總截面積最大"
+    "大動脈的血流流速（velocity）最大，小動脈的總截面積（total cross-sectional area）最大",
+    "小動脈的血流流速最大，大動脈的總截面積最大",
+    "微血管的血流流速最大，大動脈的總截面積最大",
+    "大動脈的血流流速最大，微血管的總截面積最大"
    ],
    "a": 3,
    "exp": "✅ (D) 血流流速與血管總截面積成反比，大動脈總截面積最小故流速最大；微血管總截面積最大故流速最慢，利於物質交換。\n❌ (A) 小動脈總截面積並非最大，微血管的總截面積才是最大。\n❌ (B) 大動脈血流速最大而非小動脈，總截面積最大的也非大動脈。\n❌ (C) 微血管流速最慢而非最快，因截面積最大。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》血流動力學與血管截面積章節。"
@@ -173,12 +173,12 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "有關血流、血管壓力差及血管阻力的關係，下列敘述何者正確？",
+   "q": "有關血流、血管壓力差及血管阻力的關係，下列敘述何者正確？",
    "o": [
-    "血流與壓力差或阻力皆成反比",
-    "血流與壓力差或阻力皆成正比",
-    "血流與壓力差成反比，與阻力成正比",
-    "血流與壓力差成正比，與阻力成反比"
+    "血流與壓力差或阻力皆成反比",
+    "血流與壓力差或阻力皆成正比",
+    "血流與壓力差成反比，與阻力成正比",
+    "血流與壓力差成正比，與阻力成反比"
    ],
    "a": 3,
    "exp": "✅ (D) 依歐姆定律，血流（Q）與壓力差（ΔP）成正比、與血管阻力（R）成反比，即 Q = ΔP / R。\n❌ (A) 血流與壓力差為正比而非反比。\n❌ (B) 血流與阻力為反比而非正比。\n❌ (C) 血流與壓力差成正比的關係被寫反了，且與阻力的關係也寫反。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》血流與阻力之歐姆定律章節。"
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "一般而言，靠近小動脈端的微血管會有血漿濾過成組織間液，而靠近小靜脈端的微血管則會吸收組織間液成血漿，其主要原因為何？",
+   "q": "一般而言，靠近小動脈端的微血管會有血漿濾過成組織間液，而靠近小靜脈端的微血管則會吸收組織間液成血漿，其主要原因為何？",
    "o": [
     "微血管靜水壓（hydrostatic pressure）的改變",
     "血漿滲透壓（osmotic pressure）的改變",
@@ -201,12 +201,12 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "某 70 公斤健康大學生勉強 30 分鐘內捐血 1000 c.c.，有關其循環系統變化之敘述，下列何者錯誤？",
+   "q": "某 70 公斤健康大學生勉強 30 分鐘內捐血 1000 c.c.，有關其循環系統變化之敘述，下列何者錯誤？",
    "o": [
     "心臟前負荷減少",
     "心臟收縮增加",
     "心跳增快",
-    "微血管壓力增高"
+    "微血管壓力增高"
    ],
    "a": 3,
    "exp": "✅ (D) 大量失血使血液容積與靜脈回流減少，微血管靜水壓反而下降（有助組織間液回流補充血液），並非增高。\n❌ (A) 失血使靜脈回流量減少，心臟舒張末期容積（前負荷）下降，敘述正確。\n❌ (B) 交感神經代償使心跳加快、收縮力增強，敘述正確。\n❌ (C) 血壓下降觸發壓力感受器反射，心跳增快，敘述正確。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》出血與循環代償章節。"
@@ -215,11 +215,11 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "有關免疫系統抑制腫瘤（癌）細胞功能的敘述，下列何者錯誤？",
+   "q": "有關免疫系統抑制腫瘤（癌）細胞功能的敘述，下列何者錯誤？",
    "o": [
-    "自然殺手細胞與巨噬細胞會釋放穿孔素（perforins）攻擊癌細胞",
-    "自然殺手細胞不需先接觸過癌細胞就能辨識癌細胞",
-    "活化的毒殺性 T 細胞會分泌干擾素，抑制癌細胞增生",
+    "自然殺手細胞與巨噬細胞會釋放穿孔素（perforins）攻擊癌細胞",
+    "自然殺手細胞不需先接觸過癌細胞就能辨識癌細胞",
+    "活化的毒殺性 T 細胞會分泌干擾素，抑制癌細胞增生",
     "巨噬細胞會吞噬癌細胞"
    ],
    "a": 0,
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "神經元軸突末梢鈣離子通道的開啟，在神經傳導物質釋放過程中所扮演的主要角色為何？",
+   "q": "神經元軸突末梢鈣離子通道的開啟，在神經傳導物質釋放過程中所扮演的主要角色為何？",
    "o": [
     "引發動作電位",
     "終止動作電位",
@@ -245,7 +245,7 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "type": "single",
    "q": "瘦體素（leptin）會作用在那一腦區，抑制食慾？",
    "o": [
-    "大腦皮質前額葉（prefrontal cortex）",
+    "大腦皮質前額葉（prefrontal cortex）",
     "下視丘（hypothalamus）",
     "杏仁核（amygdala）",
     "延腦（medulla）"
@@ -257,10 +257,10 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "有關呼吸調節的敘述，下列何者正確？",
+   "q": "有關呼吸調節的敘述，下列何者正確？",
    "o": [
     "中樞化學感受器（central chemoreceptors）位於橋腦（pons）",
-    "中樞化學感受器對血液中氫離子濃度很敏感",
+    "中樞化學感受器對血液中氫離子濃度很敏感",
     "管控呼吸的神經元主要在延髓",
     "週邊化學感受器（peripheral chemoreceptors）只對血液中CO2的變化敏感"
    ],
@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "type": "single",
    "q": "促進產婦乳汁射出（milk ejection）的激素是：",
    "o": [
-    "泌乳激素（prolactin）",
+    "泌乳激素（prolactin）",
     "催產激素（oxytocin）",
     "黃體酮（progesterone）",
     "雌性素（estrogen）"
@@ -285,12 +285,12 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "有關黃體成長激素（LH）的敘述，下列何者正確？",
+   "q": "有關黃體成長激素（LH）的敘述，下列何者正確？",
    "o": [
     "LH 潮放（surge）發生於黃體期",
-    "LH 潮放大約在排卵前 18 小時達分泌高峰",
-    "排卵後立即引起 LH 潮放",
-    "月經週期中，LH 潮放與黃體酮（progesterone）的分泌同步"
+    "LH 潮放大約在排卵前 18 小時達分泌高峰",
+    "排卵後立即引起 LH 潮放",
+    "月經週期中，LH 潮放與黃體酮（progesterone）的分泌同步"
    ],
    "a": 1,
    "exp": "✅ (B) 月經週期中，LH 潮放（LH surge）於排卵前約 18 小時達到高峰，為卵泡破裂排卵的關鍵訊號。\n❌ (A) LH 潮放發生於卵泡期末（排卵前），而非黃體期。\n❌ (C) LH 潮放發生於排卵之前，是引發排卵的原因，而非排卵後才出現。\n❌ (D) LH 潮放與雌性素高峰同步；黃體酮主要由排卵後形成之黃體分泌，分泌高峰晚於 LH 潮放。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》女性生殖週期與排卵章節。"
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個反應不屬於 substrate level phosphorylation？",
+   "q": "下列那一個反應不屬於 substrate level phosphorylation？",
    "o": [
     "由 phosphoglycerate kinase 催化的反應所合成的 ATP",
     "由 succinyl-CoA synthetase 催化的反應所合成的 ATP",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "動物體中糖質新生作用（gluconeogenesis）的受質（substrate）種類多元，其中包括：",
+   "q": "動物體中糖質新生作用（gluconeogenesis）的受質（substrate）種類多元，其中包括：",
    "o": [
     "fatty acid",
     "lysine",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "醣蛋白（glycoprotein）的組成有 peptides 和 saccharides，彼此之間的連結可區分為 O-linked 和 N-linked，可作為 N-linked glycoproteins 中 peptides 之一的胺基酸是：",
+   "q": "醣蛋白（glycoprotein）的組成有 peptides 和 saccharides，彼此之間的連結可區分為 O-linked 和 N-linked，可作為 N-linked glycoproteins 中 peptides 之一的胺基酸是：",
    "o": [
     "serine",
     "lysine",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "在適宜的能量環境條件下，葡萄糖經葡萄糖激酶（glucokinase）或己糖激酶（hexokinase）催化形成的產物屬於：",
+   "q": "在適宜的能量環境條件下，葡萄糖經葡萄糖激酶（glucokinase）或己糖激酶（hexokinase）催化形成的產物屬於：",
    "o": [
     "amino sugars",
     "sugar esters",
@@ -355,11 +355,11 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "細胞膜中最常見的類固醇化合物為：",
+   "q": "細胞膜中最常見的類固醇化合物為：",
    "o": [
     "膽固醇（cholesterol）",
     "神經節配醣（ganglioside）",
-    "卵磷脂（lecithin）",
+    "卵磷脂（lecithin）",
     "磷脂膽鹼（phosphatidylcholine）"
    ],
    "a": 0,
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是生合成膽固醇的中間產物（intermediates）？",
+   "q": "下列何者不是生合成膽固醇的中間產物（intermediates）？",
    "o": [
     "3-甲基-3,5-羥基戊酸酯（mevalonate）",
     "鯊烯（squalene）",
@@ -397,12 +397,12 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "激烈運動時，骨骼肌細胞在下列那一種情況下可加速丙酮酸（pyruvate）還原為乳酸（lactate）？",
+   "q": "激烈運動時，骨骼肌細胞在下列那一種情況下可加速丙酮酸（pyruvate）還原為乳酸（lactate）？",
    "o": [
     "骨骼肌NAD+/NADH比值上升時",
     "肝臟NAD+/NADH比值上升時",
-    "骨骼肌NAD+/NADH比值下降時",
-    "肝臟NAD+/NADH比值下降時"
+    "骨骼肌NAD+/NADH比值下降時",
+    "肝臟NAD+/NADH比值下降時"
    ],
    "a": 2,
    "exp": "✅ (C) 激烈運動時骨骼肌處於缺氧，電子傳遞受阻使 NADH 累積、NAD+ 減少，NAD+/NADH 比值下降，此時乳酸脫氫酶（LDH）催化丙酮酸還原為乳酸，以再生 NAD+ 維持糖解進行。\n❌ (A) 骨骼肌 NAD+/NADH 比值上升表示氧化充足，傾向丙酮酸進入 TCA 循環而非還原為乳酸。\n❌ (B) 肝臟 NAD+/NADH 比值上升與骨骼肌局部丙酮酸還原無直接因果關係。\n❌ (D) 肝臟 NAD+/NADH 比值下降主要影響肝內代謝（如糖質新生），非骨骼肌丙酮酸還原的調控點。\n📚 出處：Lehninger《Principles of Biochemistry》糖解與乳酸發酵章節；Guyton & Hall 肌肉代謝單元。"
@@ -411,12 +411,12 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "對苯丙酮酸尿症（phenylketonuria）患者而言，下列敘述何者正確？",
+   "q": "對苯丙酮酸尿症（phenylketonuria）患者而言，下列敘述何者正確？",
    "o": [
-    "苯丙胺酸與酪胺酸皆為必需胺基酸",
-    "苯丙胺酸為必需胺基酸，酪胺酸為非必需胺基酸",
-    "苯丙胺酸為非必需胺基酸，酪胺酸為必需胺基酸",
-    "苯丙胺酸與酪胺酸皆為非必需胺基酸"
+    "苯丙胺酸與酪胺酸皆為必需胺基酸",
+    "苯丙胺酸為必需胺基酸，酪胺酸為非必需胺基酸",
+    "苯丙胺酸為非必需胺基酸，酪胺酸為必需胺基酸",
+    "苯丙胺酸與酪胺酸皆為非必需胺基酸"
    ],
    "a": 0,
    "exp": "✅ (A) 苯丙胺酸（phenylalanine）本身為必需胺基酸；PKU 患者缺乏 phenylalanine hydroxylase，無法將苯丙胺酸轉為酪胺酸，因此酪胺酸也必須由飲食供給，成為必需胺基酸。\n❌ (B) 正常人有 phenylalanine hydroxylase 可合成酪胺酸，故酪胺酸非必需；但 PKU 患者此酵素缺乏，酪胺酸變成必需，故此敘述對 PKU 患者而言不正確。\n❌ (C) 苯丙胺酸不論在正常人或在 PKU 患者皆為必需胺基酸，此敘述錯誤。\n❌ (D) 苯丙胺酸為必需胺基酸，此敘述錯誤。\n📚 出處：Lehninger《Principles of Biochemistry》胺基酸代謝章節；Harper's Biochemistry 苯丙胺酸與酪胺酸代謝單元。"
@@ -425,10 +425,10 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列有關芳香族胺基酸（aromatic amino acids）之敘述，何者正確？",
+   "q": "下列有關芳香族胺基酸（aromatic amino acids）之敘述，何者正確？",
    "o": [
-    "包括所有支鏈具有環狀結構者",
-    "均為不具極性",
+    "包括所有支鏈具有環狀結構者",
+    "均為不具極性",
     "對紫外光波長 280 nm 具有吸光性質",
     "其中的脯胺酸常出現在多胜肽鏈的轉折處"
    ],
@@ -439,12 +439,12 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "有關電子傳遞之敘述，下列何者正確？",
+   "q": "有關電子傳遞之敘述，下列何者正確？",
    "o": [
     "O2直接氧化cytochrome c",
     "succinate dehydrogenase 直接還原 cytochrome c",
-    "電子傳遞是從具較低標準還原電位（standard reduction potential）的化合物流向電位較高的化合物",
-    "carbon monoxide 可抑制電子傳遞，但不會抑制 ATP 合成"
+    "電子傳遞是從具較低標準還原電位（standard reduction potential）的化合物流向電位較高的化合物",
+    "carbon monoxide 可抑制電子傳遞，但不會抑制 ATP 合成"
    ],
    "a": 2,
    "exp": "✅ (C) 電子在電子傳遞鏈中由標準還原電位較低（較易失電子）的化合物流向標準還原電位較高（較易得電子）的化合物，最終傳給 O2。\n❌ (A) O2 並非直接氧化 cytochrome c，而是經由 cytochrome c oxidase（complex IV）將電子由 cytochrome c 傳給 O2。\n❌ (B) succinate dehydrogenase（complex II）將電子傳給 ubiquinone（Q），不直接還原 cytochrome c。\n❌ (D) 一氧化碳會抑制 cytochrome c oxidase，阻斷電子傳遞，連帶抑制氧化磷酸化與 ATP 合成。\n📚 出處：Lehninger《Principles of Biochemistry》氧化磷酸化章節；Guyton & Hall 能量代謝單元。"
@@ -453,11 +453,11 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列有關腎上腺素與正腎上腺素生合成之敘述，何者正確？",
+   "q": "下列有關腎上腺素與正腎上腺素生合成之敘述，何者正確？",
    "o": [
     "由色胺酸代謝產生",
-    "由腺苷甲硫胺酸提供甲基給正腎上腺素產生腎上腺素",
-    "由 5-甲基四氫葉酸提供甲基給腎上腺素產生正腎上腺素",
+    "由腺苷甲硫胺酸提供甲基給正腎上腺素產生腎上腺素",
+    "由 5-甲基四氫葉酸提供甲基給腎上腺素產生正腎上腺素",
     "組織胺是合成過程中的重要中間產物"
    ],
    "a": 1,
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "真核細胞的 RNA 於製造後，會再經一連串的再製及修飾過程稱為 RNA processing，下列何者不屬於 RNAprocessing？",
+   "q": "真核細胞的 RNA 於製造後，會再經一連串的再製及修飾過程稱為 RNA processing，下列何者不屬於 RNAprocessing？",
    "o": [
     "RNA splicing",
     "5’ capping",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "雙股 DNA 於水溶液中緩慢加熱，達特定溫度以上可使雙股 DNA 變性（denature）分離開來，此特定溫度稱為：",
+   "q": "雙股 DNA 於水溶液中緩慢加熱，達特定溫度以上可使雙股 DNA 變性（denature）分離開來，此特定溫度稱為：",
    "o": [
     "annealing temperature",
     "burning temperature",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "因紫外線照射造成的 DNA 突變－pyrimidine dimers，可藉由何種酵素進行修復？",
+   "q": "因紫外線照射造成的 DNA 突變－pyrimidine dimers，可藉由何種酵素進行修復？",
    "o": [
     "AP endonuclease",
     "DNA glycosylase",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "雙股 DNA 中的一股核苷組成比率分別為 A:24.5%, T:26.5%, C:25.8%, G:23.2%，與其互補的另一股核苷組成為何？",
+   "q": "雙股 DNA 中的一股核苷組成比率分別為 A:24.5%, T:26.5%, C:25.8%, G:23.2%，與其互補的另一股核苷組成為何？",
    "o": [
     "A:24.5%, T:26.5%, C:25.8%, G:23.2%",
     "A:26.5%, T:24.5%, C:23.2%, G:25.8%",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "丙酮酸鹽經氧化脫羧反應產生乙醯輔酶 A，其所需之輔酶與下列那組營養素無關？",
+   "q": "丙酮酸鹽經氧化脫羧反應產生乙醯輔酶 A，其所需之輔酶與下列那組營養素無關？",
    "o": [
     "lipoic acid & niacin",
     "vitamin B1 & vitamin B2",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列何種酵素可促使血液凝固？",
+   "q": "下列何種酵素可促使血液凝固？",
    "o": [
     "thrombin",
     "urokinase",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列那組酵素可作為臨床肝功能檢測之生化指標？",
+   "q": "下列那組酵素可作為臨床肝功能檢測之生化指標？",
    "o": [
     "alanine aminotransferase & aspartate aminotransferase",
     "glucose-6-phosphate dehydrogenase & transketolase",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "乙醛酸循環（glyoxylate cycle）中 acetyl-CoA 主要來自於：",
+   "q": "乙醛酸循環（glyoxylate cycle）中 acetyl-CoA 主要來自於：",
    "o": [
     "the glycolysis pathway",
     "amino acid transamination",

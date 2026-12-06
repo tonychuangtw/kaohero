@@ -664,7 +664,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad2'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列何種核種體內污染時，無法以全身計測儀（whole body counter）檢測？",
+   "q": "下列何種核種體內污染時，無法以全身計測儀（whole body counter）檢測？",
    "o": [
     "3H",
     "60Co",

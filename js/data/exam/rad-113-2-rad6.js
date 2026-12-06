@@ -435,7 +435,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "關於111In-pentetreotide掃描之敘述，下列何者錯誤？",
+   "q": "關於111In-pentetreotide掃描之敘述，下列何者錯誤？",
    "o": [
     "建議病人檢查前後多喝水",
     "建議製劑注射劑量20～25 mCi",
@@ -1055,7 +1055,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "在測量放射樣本計數（counts）時，至少需要測量多少計數，才能達到99%標準差信賴區間，且真實計數值（true value）是在測量值（measured value）的1%內？",
+   "q": "在測量放射樣本計數（counts）時，至少需要測量多少計數，才能達到99%標準差信賴區間，且真實計數值（true value）是在測量值（measured value）的1%內？",
    "o": [
     "90,000",
     "40,000",

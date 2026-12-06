@@ -394,7 +394,7 @@ window.APP_EXAM_PAPERS['aud-115-2-aud2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "以上升法（ascending method）及下降法（descending method）檢測純音聽閾時，當兩種方法所測得的閾值差異達到多少分貝以上時，應懷疑為非器質性聽損（nonorganic hearing loss）？",
+   "q": "以上升法（ascending method）及下降法（descending method）檢測純音聽閾時，當兩種方法所測得的閾值差異達到多少分貝以上時，應懷疑為非器質性聽損（nonorganic hearing loss）？",
    "o": [
     "2分貝",
     "5分貝",
@@ -663,9 +663,9 @@ window.APP_EXAM_PAPERS['aud-115-2-aud2'] = {
    "q": "36歲林小姐，主訴聽力損失且有眩暈現象，純音聽力檢查結果：右耳輕度至中度混合性聽力損失，左耳聽力正常；鼓室圖及聽反射檢查雙耳皆正常，此個案最可能的診斷為何？",
    "o": [
     "聽小骨硬化症（otosclerosis）",
-    "聽小骨斷裂（ossicular discontinuity）",
+    "聽小骨斷裂（ossicular discontinuity）",
     "中耳膽脂瘤（cholesteatoma）",
-    "上半規管裂隙症（superior canal dehiscence, SCD）"
+    "上半規管裂隙症（superior canal dehiscence, SCD）"
    ],
    "a": 3,
    "exp": "✅ (D) 上半規管裂隙形成內耳「第三窗」，可同時造成眩暈及低頻氣骨導差。中耳傳音機構仍能活動，因此鼓室圖與聽反射可正常。\n❌ (A) 耳硬化症若已造成明顯鐙骨固定，聽反射通常異常或消失。\n❌ (B) 聽小骨斷裂常造成鼓室圖順應性過高或聽反射異常。\n❌ (C) 中耳膽脂瘤可破壞鼓膜或聽小骨，通常還會有中耳病變的線索。\n📚 出處：[Bárány Society：上半規管裂隙症候群的第三窗生理與診斷標準](https://journals.sagepub.com/doi/full/10.3233/VES-200004)"

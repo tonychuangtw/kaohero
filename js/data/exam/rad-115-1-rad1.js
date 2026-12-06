@@ -716,7 +716,7 @@ window.APP_EXAM_PAPERS['rad-115-1-rad1'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "用肺量計測量結果顯示潮氣容積（tidal volume）為 500 毫升、吸氣容量（inspiratory capacity）為3,000 毫升、吸氣儲備容積（inspiratory reserve volume）為 2,500 毫升、呼氣儲備容積（expiratoryreserve volume）為 1,000 毫升，則肺活量（vital capacity）是多少毫升？",
+   "q": "用肺量計測量結果顯示潮氣容積（tidal volume）為 500 毫升、吸氣容量（inspiratory capacity）為3,000 毫升、吸氣儲備容積（inspiratory reserve volume）為 2,500 毫升、呼氣儲備容積（expiratoryreserve volume）為 1,000 毫升，則肺活量（vital capacity）是多少毫升？",
    "o": [
     "3,500",
     "4,000",

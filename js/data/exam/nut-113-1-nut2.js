@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['nut-113-1-nut2'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列何種維生素缺乏會造成乾眼症？",
+   "q": "下列何種維生素缺乏會造成乾眼症？",
    "o": [
     "維生素K1（phylloquinone）",
     "維生素B12（cobalamin）",
@@ -651,9 +651,9 @@ window.APP_EXAM_PAPERS['nut-113-1-nut2'] = {
    "type": "single",
    "q": "有關人體intrinsic factor的功能，下列何者正確？",
    "o": [
-    "幫助胃酸分泌",
+    "幫助胃酸分泌",
     "協助維生素B12吸收",
-    "幫助胰島素分泌",
+    "幫助胰島素分泌",
     "協助鐵吸收"
    ],
    "a": 1,

@@ -891,7 +891,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent4'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列何種X光攝影，最適合用來診斷顴骨弓骨折（zygomatic arch fracture）？",
+   "q": "下列何種X光攝影，最適合用來診斷顴骨弓骨折（zygomatic arch fracture）？",
    "o": [
     "transcranial projection",
     "reverse Towne's view",

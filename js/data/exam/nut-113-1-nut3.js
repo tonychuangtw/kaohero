@@ -106,7 +106,7 @@ window.APP_EXAM_PAPERS['nut-113-1-nut3'] = {
    "q": "下列有關灌食配方的敘述，何者錯誤？",
    "o": [
     "灌食配方的滲透壓由某些特定營養素分子的大小與數量決定，一般商業均衡聚合配方（1 kcal/mL）的滲透壓介於 300～500 mOsm/L 之間",
-    "單素配方（modular formula）不適合管灌病人單獨使用",
+    "單素配方（modular formula）不適合管灌病人單獨使用",
     "元素飲食（monomeric formula）由基本營養素分子所組成，易消化吸收，也可以靜脈注射方式供應",
     "灌食配方中氮：總熱量（nitrogen:total calorie）比例為 1：150，表示該配方的蛋白質占總熱量的比例為 16.7%"
    ],
@@ -245,7 +245,7 @@ window.APP_EXAM_PAPERS['nut-113-1-nut3'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "有關克隆氏症（Crohn's disease）的敘述，下列何者最不適當？",
+   "q": "有關克隆氏症（Crohn's disease）的敘述，下列何者最不適當？",
    "o": [
     "常見血便",
     "可以抗發炎藥物治療",

@@ -258,7 +258,7 @@ window.APP_EXAM_PAPERS['den-103-1-dent6'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列有關恆牙第一大臼齒early and late mesial shift的敘述，何者錯誤？",
+   "q": "下列有關恆牙第一大臼齒early and late mesial shift的敘述，何者錯誤？",
    "o": [
     "early mesial shift是為關閉primate space",
     "late mesial shift是為關閉leeway space",

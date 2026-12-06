@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['ot-112-2-ot4'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "關於素質－壓力模式（Diathesis-Stress Model），下列敘述何者錯誤？",
+   "q": "關於素質－壓力模式（Diathesis-Stress Model），下列敘述何者錯誤？",
    "o": [
     "心理疾病的產生，一定要有一個基因源成分和一個心理社會性成分",
     "當人們有一個潛在的脆弱因子，在壓力情境之下，可能會產生症狀",

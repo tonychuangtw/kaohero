@@ -241,7 +241,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad5'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "TG-21號報告中建議用10公分和20公分兩個深度的劑量比值來界定下列何者？",
+   "q": "TG-21號報告中建議用10公分和20公分兩個深度的劑量比值來界定下列何者？",
    "o": [
     "光子的射束品質",
     "處方劑量",
@@ -647,7 +647,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下列那些參數適用在多照野SAD設定的治療情況？①TMR ②TPR ③PDD",
+   "q": "下列那些參數適用在多照野SAD設定的治療情況？①TMR ②TPR ③PDD",
    "o": [
     "僅①②",
     "①②③",
@@ -789,12 +789,12 @@ window.APP_EXAM_PAPERS['rad-102-1-rad5'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "使用近接治療技術治療子宮體（uterine corpus）癌，大多採用何種方式進行？",
+   "q": "使用近接治療技術治療子宮體（uterine corpus）癌，大多採用何種方式進行？",
    "o": [
-    "腔內近接治療（intracavitary brachytherapy）",
-    "組織間近接治療（interstitial brachytherapy）",
-    "血管內近接治療（intravascular brachytherapy）",
-    "手術中放射治療（intra-operative radiation therapy）"
+    "腔內近接治療（intracavitary brachytherapy）",
+    "組織間近接治療（interstitial brachytherapy）",
+    "血管內近接治療（intravascular brachytherapy）",
+    "手術中放射治療（intra-operative radiation therapy）"
    ],
    "a": 0,
    "exp": "✅ (A) 子宮體具有可供放置裝療器的子宮腔，射源沿裝療器到達腔內，即可接近子宮內膜及鄰近靶組織。\n❌ (B) 組織間近接治療須將針或導管插入組織，常用於單靠腔內照射難以涵蓋的病灶。\n❌ (C) 血管內近接治療將射源送入血管腔，解剖位置不同。\n❌ (D) 術中放射治療指手術中照射暴露的靶區，與子宮腔裝療器的分類不同。\n📚 出處：婦科近接治療的子宮腔內裝療器"
@@ -888,7 +888,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad5'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "準直儀散射因子（Sc）的參考照野面積為多少（cm2）？",
+   "q": "準直儀散射因子（Sc）的參考照野面積為多少（cm2）？",
    "o": [
     "5×5",
     "10×10",
@@ -1100,7 +1100,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "依據輻射醫療曝露品質保證標準規定，下列那些是含放射性物質之遙控後荷式近接治療設備，換射源時應實施之校驗項目？①輻射源速率 ②輻射源強度 ③輻射源停留位置 ④輻射源停留時間 ⑤檢視裝療器及裝療管完整性",
+   "q": "依據輻射醫療曝露品質保證標準規定，下列那些是含放射性物質之遙控後荷式近接治療設備，換射源時應實施之校驗項目？①輻射源速率 ②輻射源強度 ③輻射源停留位置 ④輻射源停留時間 ⑤檢視裝療器及裝療管完整性",
    "o": [
     "①②③④⑤",
     "僅①②③④",

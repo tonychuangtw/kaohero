@@ -532,7 +532,7 @@ window.APP_EXAM_PAPERS['vet-111-2-vet2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列何者對於逆轉類鴉片藥物的呼吸抑制較無效果？",
+   "q": "下列何者對於逆轉類鴉片藥物的呼吸抑制較無效果？",
    "o": [
     "butorphanol",
     "buprenorphine",

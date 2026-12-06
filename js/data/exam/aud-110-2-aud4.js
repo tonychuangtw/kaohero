@@ -514,7 +514,7 @@ window.APP_EXAM_PAPERS['aud-110-2-aud4'] = {
    "o": [
     "擴大動態範圍",
     "增加高頻電極的刺激強度",
-    "降低刺激速率（stimulation rate）",
+    "降低刺激速率（stimulation rate）",
     "提高閾值級（T-level）的電流量"
    ],
    "a": 2,
@@ -551,12 +551,12 @@ window.APP_EXAM_PAPERS['aud-110-2-aud4'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "根據 Sharma 等（2005, 2009）的研究，植入人工耳蝸後，下列何項檢查可以驗證對於語音聽取的表現？",
+   "q": "根據 Sharma 等（2005, 2009）的研究，植入人工耳蝸後，下列何項檢查可以驗證對於語音聽取的表現？",
    "o": [
-    "電刺激誘發鐙骨肌反射（electrically evoked stapedial reflex thresholds）",
-    "電刺激誘發皮質電位（electrically evoked cortical responses）",
-    "電刺激誘發聽性腦幹反應（electrically evoked auditory brainstem response）",
-    "電刺激誘發複合動作電位（electrically evoked compound action potential）"
+    "電刺激誘發鐙骨肌反射（electrically evoked stapedial reflex thresholds）",
+    "電刺激誘發皮質電位（electrically evoked cortical responses）",
+    "電刺激誘發聽性腦幹反應（electrically evoked auditory brainstem response）",
+    "電刺激誘發複合動作電位（electrically evoked compound action potential）"
    ],
    "a": 1,
    "exp": "✅ (B) 經人工耳蝸傳入語音刺激後，可記錄皮質誘發電位。Sharma 等人利用 P1 潛時追蹤中樞聽覺成熟，作為語音刺激到達皮質的客觀證據；實際聽懂多少仍需行為測試。\n❌ (A) 電誘發鐙骨肌反射主要協助估算刺激的舒適上限。\n❌ (C) 電誘發聽性腦幹反應檢查傳導至腦幹的反應，未測到皮質。\n❌ (D) 電誘發複合動作電位記錄周邊聽神經同步放電，無法直接顯示皮質成熟度。\n📚 出處：[Sharma 等：人工耳蝸植入後的 P1 皮質電位與中樞聽覺發展](https://clerccenter.gallaudet.edu/national-resources/documents/clerc/ciec/sharma%20Dorman%282005%29.pdf)"

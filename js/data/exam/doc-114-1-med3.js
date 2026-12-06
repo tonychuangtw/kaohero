@@ -216,11 +216,11 @@ window.APP_EXAM_PAPERS['doc-114-1-med3'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "一位慢性 B 型肝炎帶原者因活動性肺結核併發燒而接受下列藥物治療：isoniazid、rifampin、ethambutol、 streptomycin。一個月後抽血檢查發現 aspartate aminotransferase（AST）/alanine aminotransferase （ALT）：120/140（U/L），total bilirubin：0.9（mg/dL），肝功能其他項目仍在正常範圍內。下列敘述 何者正確？",
+   "q": "一位慢性 B 型肝炎帶原者因活動性肺結核併發燒而接受下列藥物治療：isoniazid、rifampin、ethambutol、 streptomycin。一個月後抽血檢查發現 aspartate aminotransferase（AST）/alanine aminotransferase （ALT）：120/140（U/L），total bilirubin：0.9（mg/dL），肝功能其他項目仍在正常範圍內。下列敘述 何者正確？",
    "o": [
-    "應立即停止所有抗結核藥物",
-    "如同 acetaminophen，isoniazid 服用的劑量越大，肝的傷害也就越大",
-    "口服類固醇可降低肝臟發炎，改善肝指數異常情形",
+    "應立即停止所有抗結核藥物",
+    "如同 acetaminophen，isoniazid 服用的劑量越大，肝的傷害也就越大",
+    "口服類固醇可降低肝臟發炎，改善肝指數異常情形",
     "isoniazid 引起肝炎的風險較 ethambutol 為高"
    ],
    "a": 3,
@@ -230,7 +230,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med3'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "一位剛上大學的女性因流涎、肢體僵硬及震顫等運動性障礙，住進神經科病房。住院抽血發現肝功能異常會 診胃腸肝膽科醫師。病人血清檢查 HBsAg 及 anti-HCV 皆呈陰性。下列敘述何者最適當？①可能發生急性猛爆 性肝炎（fulminant hepatitis），血清及膽汁內的銅離子濃度減少 ②口服 zinc、trientine 不可用於懷孕 期 ③身體診察在病人的角膜上可見 Kayser-Fleischer ring ④肝臟病理切片呈現 hepato-lenticular degeneration",
+   "q": "一位剛上大學的女性因流涎、肢體僵硬及震顫等運動性障礙，住進神經科病房。住院抽血發現肝功能異常會 診胃腸肝膽科醫師。病人血清檢查 HBsAg 及 anti-HCV 皆呈陰性。下列敘述何者最適當？①可能發生急性猛爆 性肝炎（fulminant hepatitis），血清及膽汁內的銅離子濃度減少 ②口服 zinc、trientine 不可用於懷孕 期 ③身體診察在病人的角膜上可見 Kayser-Fleischer ring ④肝臟病理切片呈現 hepato-lenticular degeneration",
    "o": [
     "①④",
     "①③",
@@ -1014,7 +1014,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med3'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "陳醫師參與社區醫療群，執行全民健康保險初期慢性腎臟病醫療方案，有一個案 58 歲古先生糖尿病病史 12 年，常主訴肩頸痠痛，腎絲球過濾率（estimated glomerular filtration rate, eGFR）56 mL/min/1.73 2 m ，白蛋白尿（urine albumin/creatinine ratio, UACR）380 mg/g，有關慢性腎臟病，下列敘述何者錯 誤？",
+   "q": "陳醫師參與社區醫療群，執行全民健康保險初期慢性腎臟病醫療方案，有一個案 58 歲古先生糖尿病病史 12 年，常主訴肩頸痠痛，腎絲球過濾率（estimated glomerular filtration rate, eGFR）56 mL/min/1.73 2 m ，白蛋白尿（urine albumin/creatinine ratio, UACR）380 mg/g，有關慢性腎臟病，下列敘述何者錯 誤？",
    "o": [
     "演進成為末期腎臟病的風險高於 eGFR 40 mL/min/1.73 m2 且 UACR 28 mg/g 的病人",
     "屬於慢性腎臟病 stage 3a",

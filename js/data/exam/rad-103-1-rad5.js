@@ -820,7 +820,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad5'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Manchester system中有四個劑量參考點，治療計畫中最常採用那個參考點做為給予處方劑量（dose prescription）的位置？",
+   "q": "Manchester system中有四個劑量參考點，治療計畫中最常採用那個參考點做為給予處方劑量（dose prescription）的位置？",
    "o": [
     "A點（point A）",
     "B點（point B）",
@@ -1073,7 +1073,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad5'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "遙控後荷式近接治療設備每日品質保證作業，包含下列那些？①輻射安全系統確認 ②警示系統③視聽監測器系統 ④安全連鎖",
+   "q": "遙控後荷式近接治療設備每日品質保證作業，包含下列那些？①輻射安全系統確認 ②警示系統③視聽監測器系統 ④安全連鎖",
    "o": [
     "①②③④",
     "僅①②④",

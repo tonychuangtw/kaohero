@@ -797,7 +797,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt5'] = {
     "二維電泳分析（2D-PAGE）",
     "磁珠親和分離法（Beadbased affinity fractionation）",
     "螢光染劑標示二維凝膠電泳（fluorescent two dimensional difference in-gel electrophoresis,fluorescent 2D-DIGE）",
-    "膠體過濾層析法（gel filtration chromatography）"
+    "膠體過濾層析法（gel filtration chromatography）"
    ],
    "a": 2,
    "exp": "✅ (C) 2D-DIGE 以不同螢光染劑標示不同檢體，混合後在同一凝膠中電泳，可有效減少操作過程的誤差。\n❌ (A) 2D-PAGE 需分別跑膠再比對，膠間差異造成誤差較大。\n❌ (B) 磁珠親和分離法無法進行全蛋白質體比較分析。\n❌ (D) 膠體過濾層析解析度不足，不適合比較複雜蛋白質體差異。\n📚 出處：蛋白質體學技術（2D-DIGE 之原理與減少實驗誤差之優勢）"

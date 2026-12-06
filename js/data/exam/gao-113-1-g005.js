@@ -191,10 +191,10 @@ window.APP_EXAM_PAPERS['gao-113-1-g005'] = {
    "type": "single",
    "q": "梭羅模型（Solow model）假設生產函數具有規模報酬不變（constant return to scale）的性質。若Y、K、L 分別代表產出、資本與勞動，則下列生產函數何者不具有規模報酬不變的性質？",
    "o": [
-    "Y=K0.3L0.7",
-    "Y=KL",
-    "Y= KL",
-    "Y=K+L"
+    "Y＝K^0.3 L^0.7",
+    "Y＝KL",
+    "Y＝√(KL)",
+    "Y＝K＋L"
    ],
    "a": 1
   },

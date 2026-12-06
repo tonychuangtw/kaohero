@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt5'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是 PCR 增幅反應中所必須的材料？",
+   "q": "下列何者不是 PCR 增幅反應中所必須的材料？",
    "o": [
     "DNA template",
     "heat-stable DNA polymerase",

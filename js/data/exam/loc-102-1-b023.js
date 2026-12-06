@@ -19,12 +19,12 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列有關 CPU 中斷（interrupt）的敘述，何者正確？",
+   "q": "下列有關 CPU 中斷（interrupt）的敘述，何者正確？",
    "o": [
-    "當某周邊 I/O 設備需要 CPU 服務時，CPU 可對此 I/O 設備發出中斷訊號，然後執行相對應的 I/O 服務程式",
-    "中斷發生時，CPU 會將旗標（flag）狀態值存入一佇列（queue）中",
+    "當某周邊 I/O 設備需要 CPU 服務時，CPU 可對此 I/O 設備發出中斷訊號，然後執行相對應的 I/O 服務程式",
+    "中斷發生時，CPU 會將旗標（flag）狀態值存入一佇列（queue）中",
     "通常透過 interrupt vector 可以對應到中斷服務程式（interrupt service routine）的起始位址",
-    "中斷 A 發生後 CPU 去執行中斷 A 之服務程式時，若剛好又發生另一個中斷 B，CPU 不允許在中斷 A 的服務程式未結束前，就先跳去執行中斷 B 的服務程式"
+    "中斷 A 發生後 CPU 去執行中斷 A 之服務程式時，若剛好又發生另一個中斷 B，CPU 不允許在中斷 A 的服務程式未結束前，就先跳去執行中斷 B 的服務程式"
    ],
    "a": 2,
    "exp": "✅ (C) 中斷向量（interrupt vector）內存放各中斷服務程式的起始位址，CPU 依中斷編號查表後跳至對應的服務程式。\n❌ (A) 中斷訊號由 I/O 設備發給 CPU，方向相反。\n❌ (B) 中斷發生時將旗標與返回位址存入堆疊（stack）而非佇列。\n❌ (D) 具較高優先權的中斷可插斷正在執行的中斷服務程式，形成巢狀中斷。\n📚 出處：中斷機制與中斷向量"
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為視訊檔的格式？",
+   "q": "下列何者為視訊檔的格式？",
    "o": [
     "MP3",
     "WAV",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "6 顆一模一樣的硬碟構成 RAID（redundant array of inexpensive disks）磁碟陣列，下列那一種磁碟陣列組態的寫入效能最好？",
+   "q": "6 顆一模一樣的硬碟構成 RAID（redundant array of inexpensive disks）磁碟陣列，下列那一種磁碟陣列組態的寫入效能最好？",
    "o": [
     "RAID 0",
     "RAID 5",
@@ -77,10 +77,10 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "type": "single",
    "q": "計算機系統中，快取記憶體（cache）的功能為何？",
    "o": [
-    "加大記憶體容量",
+    "加大記憶體容量",
     "加大程式可定址的空間大小",
-    "加快處理器的時脈（clock）",
-    "加快資料存取的速度"
+    "加快處理器的時脈（clock）",
+    "加快資料存取的速度"
    ],
    "a": 3,
    "exp": "✅ (D) 快取記憶體利用區域性原理暫存常用資料，以縮短處理器存取資料的時間。\n❌ (A) 其目的不在擴增主記憶體的容量。\n❌ (B) 擴大可定址空間者為虛擬記憶體。\n❌ (C) 時脈由處理器設計決定，與快取無關。\n📚 出處：記憶體階層與快取"
@@ -89,12 +89,12 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列關於頁置換（page replacement）的敘述何者錯誤？",
+   "q": "下列關於頁置換（page replacement）的敘述何者錯誤？",
    "o": [
     "最久未被使用（least-recently-used）演算法的效能一般優於先進先出（first-in, first-out）演算法",
-    "有時候增加記憶體的容量反而會造成更多的頁錯失（page fault）",
-    "在實務上，最佳分頁置換演算法（optimal page replacement）是最多作業系統採行的演算法",
-    "最佳分頁置換法（optimal page replacement）的效能絕對不低於最久未被使用演算法的效能"
+    "有時候增加記憶體的容量反而會造成更多的頁錯失（page fault）",
+    "在實務上，最佳分頁置換演算法（optimal page replacement）是最多作業系統採行的演算法",
+    "最佳分頁置換法（optimal page replacement）的效能絕對不低於最久未被使用演算法的效能"
    ],
    "a": 2,
    "exp": "✅ (C) 最佳分頁置換法須預知未來的參考序列，實務上無法實作，僅作為效能比較的理論基準，故本項敘述錯誤。\n❌ (A) LRU 利用時間區域性，效能通常優於 FIFO。\n❌ (B) FIFO 可能發生 Belady 異常，增加頁框反而頁錯失增加。\n❌ (D) 最佳置換法的頁錯失次數為理論下限，不會高於 LRU。\n📚 出處：虛擬記憶體的頁置換演算法"
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於循序邏輯（sequential logic）電路？",
+   "q": "下列何者屬於循序邏輯（sequential logic）電路？",
    "o": [
     "subtractor",
     "multiplexer",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "在分時（time-sharing）作業系統中，如果程序（process）A 進行資料的輸出／輸入，則該程序將進入何種狀態？",
+   "q": "在分時（time-sharing）作業系統中，如果程序（process）A 進行資料的輸出／輸入，則該程序將進入何種狀態？",
    "o": [
     "waiting state",
     "ready state",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "將十進位數值 147 以五進位表示，應為下列何者？",
+   "q": "將十進位數值 147 以五進位表示，應為下列何者？",
    "o": [
     "1042",
     "1321",
@@ -145,12 +145,12 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "設以 G 表示一非多重圖形（multigraph）、無自身邊線（self edge）之無向圖形（undirected graph）結構，並以 |V| 表示 G 之節點（vertex）數，以 |E| 表示 G 之邊線（edge）數。若 G 為連結圖形（connected graph），則下列選項中有關 G 之敘述何者正確？",
+   "q": "設以 G 表示一非多重圖形（multigraph）、無自身邊線（self edge）之無向圖形（undirected graph）結構，並以 |V| 表示 G 之節點（vertex）數，以 |E| 表示 G 之邊線（edge）數。若 G 為連結圖形（connected graph），則下列選項中有關 G 之敘述何者正確？",
    "o": [
-    "G 中最長之簡單路徑（simple path）其長度（length）為 |E|",
+    "G 中最長之簡單路徑（simple path）其長度（length）為 |E|",
     "|V| ≤ |E| ≤ (|V|(|V|-1)/2)",
-    "G 中至少有一節點其分支度（degree）是 (|V|-1)",
-    "G 僅有一連結元件（connected component）"
+    "G 中至少有一節點其分支度（degree）是 (|V|-1)",
+    "G 僅有一連結元件（connected component）"
    ],
    "a": 3,
    "exp": "✅ (D) 連結圖形依定義任兩節點間均有路徑相通，故僅有一個連結元件。\n❌ (A) 簡單路徑的長度最多為 |V|−1，不會等於邊線數。\n❌ (B) 連結圖形的邊數下限為 |V|−1 而非 |V|。\n❌ (C) 連結圖形未必存在與所有其他節點相鄰的節點。\n📚 出處：圖形結構的基本性質"
@@ -159,12 +159,12 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "關於堆疊（stack）與佇列（queue）的實作方法，下列敘述何者錯誤？",
+   "q": "關於堆疊（stack）與佇列（queue）的實作方法，下列敘述何者錯誤？",
    "o": [
-    "堆疊可以用陣列（array）或是鏈結串列（linked list）來實作",
-    "佇列可以用陣列（array）或是鏈結串列（linked list）來實作",
-    "無論用何者來實作堆疊，實作時都是可以使用一個指標來協助堆疊裡元素的加入與刪除",
-    "無論用何者來實作佇列，實作時都是可以使用一個指標來協助佇列裡元素的加入與刪除"
+    "堆疊可以用陣列（array）或是鏈結串列（linked list）來實作",
+    "佇列可以用陣列（array）或是鏈結串列（linked list）來實作",
+    "無論用何者來實作堆疊，實作時都是可以使用一個指標來協助堆疊裡元素的加入與刪除",
+    "無論用何者來實作佇列，實作時都是可以使用一個指標來協助佇列裡元素的加入與刪除"
    ],
    "a": 3,
    "exp": "✅ (D) 佇列須同時維護前端（front）與後端（rear）兩個指標，僅用一個指標無法同時支援加入與刪除，故本項敘述錯誤。\n❌ (A) 堆疊可用陣列或鏈結串列實作。\n❌ (B) 佇列可用陣列或鏈結串列實作。\n❌ (C) 堆疊的加入與刪除均在同一端，一個 top 指標即足。\n📚 出處：堆疊與佇列的實作"
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為資料傳輸速度的單位？",
+   "q": "下列何者為資料傳輸速度的單位？",
    "o": [
     "dpi",
     "dB",
@@ -187,12 +187,12 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Java Virtual Machine（JVM）是一種直譯器（interpreter），可以執行 JAVA bytecodes。下列何者是 JVM 的最主要特色？",
+   "q": "Java Virtual Machine（JVM）是一種直譯器（interpreter），可以執行 JAVA bytecodes。下列何者是 JVM 的最主要特色？",
    "o": [
-    "讓使用者撰寫 JAVA 程式時不必在意系統平台的差異",
-    "讓使用者很容易撰寫功能複雜的 JAVA 程式",
-    "讓使用者可以很方便地偵測出程式中的邏輯錯誤",
-    "讓 JAVA 程式的執行速度加快"
+    "讓使用者撰寫 JAVA 程式時不必在意系統平台的差異",
+    "讓使用者很容易撰寫功能複雜的 JAVA 程式",
+    "讓使用者可以很方便地偵測出程式中的邏輯錯誤",
+    "讓 JAVA 程式的執行速度加快"
    ],
    "a": 0,
    "exp": "✅ (A) JVM 將 bytecode 於各平台上直譯執行，使同一程式碼可跨平台運作，即「一次撰寫、到處執行」。\n❌ (B) 程式的複雜度取決於語言與函式庫，非 JVM 的功能。\n❌ (C) 邏輯錯誤須靠測試與除錯工具發現。\n❌ (D) 直譯執行的速度通常慢於原生編譯的機器碼。\n📚 出處：Java 虛擬機器的跨平台特性"
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為十六進位數(24)16 與十六進位數(26)16 相加的結果？",
+   "q": "下列何者為十六進位數(24)16 與十六進位數(26)16 相加的結果？",
    "o": [
     "(50)16",
     "(74)16",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "自 n 筆資料中依據指定之鍵值（key value）尋找資料稱為資料搜尋（searching）或簡稱搜尋；若尋獲該指定鍵值之資料，則稱為資料搜尋成功；若未尋獲該指定鍵值之資料，則稱為資料搜尋失敗。下列為資料搜尋相關之敘述：①使用二分搜尋（binary search）法搜尋資料必須將資料依據鍵值排序（sort），並以鏈結串列（linked list）儲存②使用二分搜尋法搜尋資料結果成功之時間複雜度（time complexity）為 O(log2n)③使用二分搜尋法搜尋資料結果失敗之時間複雜度為 O(n)④將資料儲存為二元樹（binary tree）結構進行資料搜尋結果成功之時間複雜度為 O(log2n)⑤將資料儲存為二元樹結構進行資料搜尋結果失敗之時間複雜度為 O(n)請由下列選項中選出最適合者：",
+   "q": "自 n 筆資料中依據指定之鍵值（key value）尋找資料稱為資料搜尋（searching）或簡稱搜尋；若尋獲該指定鍵值之資料，則稱為資料搜尋成功；若未尋獲該指定鍵值之資料，則稱為資料搜尋失敗。下列為資料搜尋相關之敘述：①使用二分搜尋（binary search）法搜尋資料必須將資料依據鍵值排序（sort），並以鏈結串列（linked list）儲存②使用二分搜尋法搜尋資料結果成功之時間複雜度（time complexity）為 O(log2n)③使用二分搜尋法搜尋資料結果失敗之時間複雜度為 O(n)④將資料儲存為二元樹（binary tree）結構進行資料搜尋結果成功之時間複雜度為 O(log2n)⑤將資料儲存為二元樹結構進行資料搜尋結果失敗之時間複雜度為 O(n)請由下列選項中選出最適合者：",
    "o": [
     "②⑤正確；①④錯誤",
     "①②正確；③⑤錯誤",
@@ -229,9 +229,9 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不為 OSI 架構中之傳輸層（transport layer）的功能？",
+   "q": "下列何者不為 OSI 架構中之傳輸層（transport layer）的功能？",
    "o": [
-    "兩台主機之間傳輸資料",
+    "兩台主機之間傳輸資料",
     "確保封包發送與接收的順序相同",
     "封包遺失重送",
     "字碼轉換"
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是防毒軟體？",
+   "q": "下列何者不是防毒軟體？",
    "o": [
     "Avira AntiVir",
     "趨勢科技 PC-Cillin",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "在物件導向程式語言中，將資料及操作此資料之方法包裝成一個物件的概念稱之為：",
+   "q": "在物件導向程式語言中，將資料及操作此資料之方法包裝成一個物件的概念稱之為：",
    "o": [
     "抽象化（abstraction）",
     "多型（polymorphism）",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "在網際網路設備中，具有識別節點實體位址能力，而能將收到的封包快速轉送到目的節點者稱之為何？",
+   "q": "在網際網路設備中，具有識別節點實體位址能力，而能將收到的封包快速轉送到目的節點者稱之為何？",
    "o": [
     "橋接器（bridge）",
     "集線器（hub）",
@@ -285,11 +285,11 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列有關無線隨意（ad-hoc）網路的敘述，何者正確？",
+   "q": "下列有關無線隨意（ad-hoc）網路的敘述，何者正確？",
    "o": [
     "又稱 infrastructure network",
-    "網路中每台電腦需透過 AP（Access Point）傳遞資料",
-    "通常沒有固定路徑（fixed route）",
+    "網路中每台電腦需透過 AP（Access Point）傳遞資料",
+    "通常沒有固定路徑（fixed route）",
     "多採用 PCF（Point Coordination Function）的傳輸機制"
    ],
    "a": 2,
@@ -299,10 +299,10 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "在電腦網路連結中，下列何種功能措施可用以避免瞬間大量的資料湧入接收端，使得接收端負荷不了，造成資料遺失？",
+   "q": "在電腦網路連結中，下列何種功能措施可用以避免瞬間大量的資料湧入接收端，使得接收端負荷不了，造成資料遺失？",
    "o": [
-    "壅塞管制（congestion control）",
-    "流量管制（flow control）",
+    "壅塞管制（congestion control）",
+    "流量管制（flow control）",
     "錯誤管制（error control）",
     "繞徑管制（routing control）"
    ],
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為資訊所有者必須具備的專業倫理？",
+   "q": "下列何者為資訊所有者必須具備的專業倫理？",
    "o": [
     "做好電信傳輸安全措施",
     "勿干預資訊使用人之活動",
@@ -330,12 +330,12 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "延伸標記語言（Extensible Markup Language, XML）的主要目的為下列何者？",
+   "q": "延伸標記語言（Extensible Markup Language, XML）的主要目的為下列何者？",
    "o": [
-    "描述資料",
+    "描述資料",
     "播放聲音",
     "播放影片",
-    "邏輯運算"
+    "邏輯運算"
    ],
    "a": 0,
    "exp": "✅ (A) XML 以自訂標籤描述資料的結構與意義，著重資料的描述與交換。\n❌ (B) 播放聲音須藉音訊格式與播放器。\n❌ (C) 播放影片同樣非 XML 的功能。\n❌ (D) 邏輯運算由程式語言處理。\n📚 出處：XML 的設計目的"
@@ -344,7 +344,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "關於資訊安全的維護，下列何種性質，其所指的是資訊及相關的資訊資產，在授權人需要的時候是否可以立即獲得？",
+   "q": "關於資訊安全的維護，下列何種性質，其所指的是資訊及相關的資訊資產，在授權人需要的時候是否可以立即獲得？",
    "o": [
     "保密性（confidentiality）",
     "完整性（integrity）",
@@ -358,12 +358,12 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 語言的宣告，屬於何種型態？enum days {Mon, Tue, Wed, Thu, Fri, Sat, Sun};",
+   "q": "下列 C 語言的宣告，屬於何種型態？enum days {Mon, Tue, Wed, Thu, Fri, Sat, Sun};",
    "o": [
-    "列舉型態（enumerated type）",
-    "陣列型態（array type）",
+    "列舉型態（enumerated type）",
+    "陣列型態（array type）",
     "結構型態（structure type）",
-    "串列型態（list type）"
+    "串列型態（list type）"
    ],
    "a": 0,
    "exp": "✅ (A) enum 為 C 語言的列舉型態，以具名常數表示一組有限的整數值。\n❌ (B) 陣列型態以 [] 宣告。\n❌ (C) 結構型態以 struct 宣告。\n❌ (D) C 語言並無內建的串列型態。\n📚 出處：C 語言的資料型態"
@@ -392,8 +392,8 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "o": [
     "描述一種硬體規格",
     "設計網頁外觀及格式",
-    "存取資料庫內容",
-    "邏輯運算"
+    "存取資料庫內容",
+    "邏輯運算"
    ],
    "a": 1,
    "exp": "✅ (B) CSS 用以定義 HTML 文件的版面、字型、色彩等外觀與格式，達成內容與呈現分離。\n❌ (A) 其與硬體規格無關。\n❌ (C) 資料庫存取由伺服器端程式與 SQL 處理。\n❌ (D) 邏輯運算由程式語言（如 JavaScript）處理。\n📚 出處：層疊樣式表（CSS）"
@@ -402,7 +402,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "有關網路安全攻擊的敘述，下列何者錯誤？",
+   "q": "有關網路安全攻擊的敘述，下列何者錯誤？",
    "o": [
     "攻擊模式分為主動攻擊（active attacks）和被動攻擊（passive attacks）",
     "偽裝攻擊（masquerade）是屬於主動攻擊的一種手法",
@@ -416,10 +416,10 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "以下何種資料結構常用於描述後進先出（last in, first out）的資料序列？",
+   "q": "以下何種資料結構常用於描述後進先出（last in, first out）的資料序列？",
    "o": [
     "堆疊（stack）",
-    "佇列（queue）",
+    "佇列（queue）",
     "二元樹（binary tree）",
     "雜湊表（hash table）⎢n⎥"
    ],
@@ -430,7 +430,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "已知一個由 n 個節點（node）組成的單向串列（singly linked list）以及第一個節點的位置，則取得第 ⎢ ⎥ 個⎣2⎦節點需花費的時間為：",
+   "q": "已知一個由 n 個節點（node）組成的單向串列（singly linked list）以及第一個節點的位置，則取得第 ⎢ ⎥ 個⎣2⎦節點需花費的時間為：",
    "o": [
     "θ(l)",
     "θ(n)",
@@ -444,7 +444,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列為關於快速排序法（quick sort）的敘述，何者正確？①在最差情況下（worst case）的時間複雜度為 O(n )②在最差情況下（worst case）的時間複雜度為 O(n log n)③在最佳情況下（best case）的時間複雜度為 O(n log n)④基準值（pivot）的選擇與時間複雜度無關⑤使用分而治之（divide and conquer）法則",
+   "q": "下列為關於快速排序法（quick sort）的敘述，何者正確？①在最差情況下（worst case）的時間複雜度為 O(n )②在最差情況下（worst case）的時間複雜度為 O(n log n)③在最佳情況下（best case）的時間複雜度為 O(n log n)④基準值（pivot）的選擇與時間複雜度無關⑤使用分而治之（divide and conquer）法則",
    "o": [
     "①③④",
     "①③⑤",
@@ -458,12 +458,12 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "有關超純量（superscalar）CPU 的設計，何者錯誤？",
+   "q": "有關超純量（superscalar）CPU 的設計，何者錯誤？",
    "o": [
-    "CPU 內有多個功能單元（functional units）或一個 CPU 的機器週期內可處理多個運算的功能單元",
-    "通常可於一個 CPU 的機器週期擷取多道指令來執行",
-    "可以提升 CPU 每一機器週期內執行指令的數目",
-    "Superscalar CPU 不能加入 pipeline 的設計"
+    "CPU 內有多個功能單元（functional units）或一個 CPU 的機器週期內可處理多個運算的功能單元",
+    "通常可於一個 CPU 的機器週期擷取多道指令來執行",
+    "可以提升 CPU 每一機器週期內執行指令的數目",
+    "Superscalar CPU 不能加入 pipeline 的設計"
    ],
    "a": 3,
    "exp": "✅ (D) 超純量架構通常與管線化（pipeline）併用以進一步提升效能，稱不能加入管線設計並不正確。\n❌ (A) 其具備多個功能單元以平行處理運算。\n❌ (B) 其可於一個機器週期擷取並發射多道指令。\n❌ (C) 其目的即在提高每週期執行的指令數（IPC）。\n📚 出處：超純量與管線化架構"
@@ -472,7 +472,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "數學中的複數（complex number）以 a + bi（ i = − 1 ）的形式表示，且 a 與 b 為實數（real number）。使用 C 語言設計程式時，若變數 x 將儲存一複數，則下列選項中何者最適合用於宣告 x 的資料型態？",
+   "q": "數學中的複數（complex number）以 a + bi（ i = − 1 ）的形式表示，且 a 與 b 為實數（real number）。使用 C 語言設計程式時，若變數 x 將儲存一複數，則下列選項中何者最適合用於宣告 x 的資料型態？",
    "o": [
     "double",
     "enum",
@@ -486,12 +486,12 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "在程式執行時，程序呼叫所產生的啟動記錄（activation record）中，記錄的資訊包含下列何者？",
+   "q": "在程式執行時，程序呼叫所產生的啟動記錄（activation record）中，記錄的資訊包含下列何者？",
    "o": [
     "程式作者",
-    "程式的長度",
+    "程式的長度",
     "程序的啟動時間",
-    "程序的傳入參數"
+    "程序的傳入參數"
    ],
    "a": 3,
    "exp": "✅ (D) 啟動記錄（堆疊框架）包含傳入參數、區域變數、返回位址與前一框架指標等執行期資訊。\n❌ (A) 程式作者屬原始碼註解，不存在於執行期。\n❌ (B) 程式長度非啟動記錄的內容。\n❌ (C) 啟動時間非其記錄項目。\n📚 出處：程序呼叫與啟動記錄"
@@ -500,7 +500,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列何者並非電腦外接螢幕常用的傳輸線規格？",
+   "q": "下列何者並非電腦外接螢幕常用的傳輸線規格？",
    "o": [
     "HDMI",
     "DVI",
@@ -514,7 +514,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "有兩個布林函數（Boolean functions），其中F1(X, Y, Z) = XY' +（甲）+ X'Y，F2(X, Y, Z) = XY' +（乙）+ X'Y若 F1(X, Y, Z)恆等於 F2(X, Y, Z)，且（甲）不等於（乙），則下列何者錯誤？",
+   "q": "有兩個布林函數（Boolean functions），其中F1(X, Y, Z) = XY' +（甲）+ X'Y，F2(X, Y, Z) = XY' +（乙）+ X'Y若 F1(X, Y, Z)恆等於 F2(X, Y, Z)，且（甲）不等於（乙），則下列何者錯誤？",
    "o": [
     "（甲）= Y'Z （乙）= X'Z",
     "（甲）= YZ （乙）= XZ",
@@ -528,7 +528,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "在 Microsoft Windows 的檔案系統中，下列何者是正確的檔案路徑表示法？",
+   "q": "在 Microsoft Windows 的檔案系統中，下列何者是正確的檔案路徑表示法？",
    "o": [
     "/user1/test/hw1.doc",
     "D:\\test\\hw1.doc",
@@ -542,7 +542,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "給定數列[20, 0, 9, 7, 3, 10, 13, 15, 8, 12]，以氣泡排序法（bubble sort）來排序需要九個回合，下列何者為氣泡排序法執行過三個回合（three passes）後的結果？",
+   "q": "給定數列[20, 0, 9, 7, 3, 10, 13, 15, 8, 12]，以氣泡排序法（bubble sort）來排序需要九個回合，下列何者為氣泡排序法執行過三個回合（three passes）後的結果？",
    "o": [
     "[0, 9, 20, 7, 3, 10, 13, 15, 8, 12]",
     "[0, 3, 7, 9, 10, 8, 12, 13, 15, 20]",
@@ -558,10 +558,10 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "type": "single",
    "q": "下述遞迴函式的功能為何？int f(int n){return (n<=0) ? 0 : (n*n+f(n-1));}",
    "o": [
-    "若 n > 0，則 f(n) = 1 + 4 + 9 + 16 + …. + n*n；否則 f(n) = 0",
-    "若 n > 0，則 f(n) = 0 + 2 + 4 + 6 + …. + 2*n；否則 f(n) = 0",
-    "若 n > 0，則 f(n) = 1 + 2 + 3 + 4 + …. + n；否則 f(n) = 0",
-    "若 n > 0，則 f(n) = n!；否則 f(n) = 1"
+    "若 n > 0，則 f(n) = 1 + 4 + 9 + 16 + …. + n*n；否則 f(n) = 0",
+    "若 n > 0，則 f(n) = 0 + 2 + 4 + 6 + …. + 2*n；否則 f(n) = 0",
+    "若 n > 0，則 f(n) = 1 + 2 + 3 + 4 + …. + n；否則 f(n) = 0",
+    "若 n > 0，則 f(n) = n!；否則 f(n) = 1"
    ],
    "a": 0,
    "exp": "✅ (A) 該函式回傳 n²＋f(n−1)，展開後為 1²＋2²＋…＋n²，n≤0 時回傳 0。\n❌ (B) 偶數和的遞迴式應為 2n＋f(n−1)。\n❌ (C) 自然數和的遞迴式應為 n＋f(n−1)。\n❌ (D) 階乘的遞迴式應為 n×f(n−1) 且終止值為 1。\n📚 出處：遞迴函式的展開"
@@ -570,12 +570,12 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列以 C 語言撰寫的程式，執行後產生的輸出為何？#include <stdio.h>main(){ int m1 =49, m2=5;do { m1 /= m2++; } while(m1);printf(“%d\\n”, m2);}",
+   "q": "下列以 C 語言撰寫的程式，執行後產生的輸出為何？#include <stdio.h>main(){ int m1 =49, m2=5;do { m1 /= m2++; } while(m1);printf(“%d\\n”, m2);}",
    "o": [
     "7",
     "8",
-    "本程式編譯時，編譯器（Compiler）發生錯誤訊息，不能執行而無輸出結果產生",
-    "本程式執行時，發生錯誤，故無輸出結果產生"
+    "本程式編譯時，編譯器（Compiler）發生錯誤訊息，不能執行而無輸出結果產生",
+    "本程式執行時，發生錯誤，故無輸出結果產生"
    ],
    "a": 1,
    "exp": "✅ (B) m1＝49/5＝9（m2 變 6）、9/6＝1（m2 變 7）、1/7＝0（m2 變 8），迴圈結束後輸出 8。\n❌ (A) 7 為倒數第二次迭代後的 m2 值。\n❌ (C) 程式語法正確，可順利編譯。\n❌ (D) 整數除法不會產生執行期錯誤。\n📚 出處：C 語言的整數除法與 do-while 迴圈"

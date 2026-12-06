@@ -334,7 +334,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph2'] = {
    "o": [
     "放射光（emission radiation）較入射光（incident radiation）之波長為短",
     "結構必需具有延伸性助色團（extended auxochrome）與平面鋼性結構（rigid structure）",
-    "檢體濃度越高時，誤差越大",
+    "檢體濃度越高時，誤差越大",
     "溶媒性質不會影響螢光強度"
    ],
    "a": 2,
@@ -442,10 +442,10 @@ window.APP_EXAM_PAPERS['pha-115-1-ph2'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "有關高效液相層析（HPLC）使用的檢測器之敘述，下列何者錯誤？",
+   "q": "有關高效液相層析（HPLC）使用的檢測器之敘述，下列何者錯誤？",
    "o": [
     "紫外光檢測器（ultraviolet detector）線性範圍廣，靈敏度佳，屬於通用型檢測器",
-    "折射率檢測器（refractive index detector）對移動相組成相當敏感，不適合梯度沖提",
+    "折射率檢測器（refractive index detector）對移動相組成相當敏感，不適合梯度沖提",
     "螢光檢測器（fluorescence detector）通常使用氙氣燈管激發，靈敏度可達到 ng 等級",
     "電化學檢測器（electrochemical detector）選擇性與靈敏度都非常高，普遍使用於選擇性生物樣品分析"
    ],
@@ -556,9 +556,9 @@ window.APP_EXAM_PAPERS['pha-115-1-ph2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "有關氣相層析法之敘述，下列何者錯誤？",
+   "q": "有關氣相層析法之敘述，下列何者錯誤？",
    "o": [
-    "毛細管柱比填充管柱的樣品承載量低",
+    "毛細管柱比填充管柱的樣品承載量低",
     "聚乙二醇（carbowax）管柱適合分析極性檢品",
     "通常使用氬氣作為攜帶氣體",
     "可用前置衍生法分離光學異構物"

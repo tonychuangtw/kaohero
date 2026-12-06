@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt3'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "甘胺酸（glycine）具有兩個可以解離的基團，其 pKa 分別是 2.3 及 9.6，其 pI 大約是多少？",
+   "q": "甘胺酸（glycine）具有兩個可以解離的基團，其 pKa 分別是 2.3 及 9.6，其 pI 大約是多少？",
    "o": [
     "2.3",
     "6.0",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt3'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "有關腎元的對流倍增機制（countercurrent multiplication mechanism），當抗利尿激素（vasopressin, ADH）存在時，集尿管管腔的變化情況為何？",
+   "q": "有關腎元的對流倍增機制（countercurrent multiplication mechanism），當抗利尿激素（vasopressin, ADH）存在時，集尿管管腔的變化情況為何？",
    "o": [
     "變成低滲性（hyposmotic）",
     "由低滲性（hyposmotic）變成高滲性（hyperosmotic）",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt3'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "有關腦下腺（pituitary）分泌激素的敘述，下列何者最不適當？",
+   "q": "有關腦下腺（pituitary）分泌激素的敘述，下列何者最不適當？",
    "o": [
     "腎上腺皮質刺激素（ACTH）刺激皮質醇（cortisol）分泌",
     "濾泡刺激素（FSH）刺激雌性素（estrogen）分泌",

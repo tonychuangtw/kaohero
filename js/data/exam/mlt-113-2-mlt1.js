@@ -1065,7 +1065,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt1'] = {
    "o": [
     "致死性畸胎侏儒症（thanatophoric dysplasia）：蝕骨細胞（osteoclast）功能缺失",
     "骨質石化病（osteopetrosis）：第一型膠原蛋白（collagen）異常",
-    "骨發生不全（osteogenesis imperfecta）：軟骨內成骨作用（endochondral ossification）受到抑制",
+    "骨發生不全（osteogenesis imperfecta）：軟骨內成骨作用（endochondral ossification）受到抑制",
     "Paget disease初期：蝕骨細胞（osteoclast）活性過高"
    ],
    "a": 3,

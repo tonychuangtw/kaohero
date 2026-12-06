@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt6'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列何種菌的 urease 反應通常為陽性？",
+   "q": "下列何種菌的 urease 反應通常為陽性？",
    "o": [
     "Shigella sonnei",
     "Escherichia coli",

@@ -1052,7 +1052,7 @@ window.APP_EXAM_PAPERS['rad-111-2-rad4'] = {
    "type": "single",
    "q": "下列何者為電腦斷層輻射劑量（CTDI）測定時最常使用的輻射劑量計？",
    "o": [
-    "筆型游離腔（pencil ionization chamber）",
+    "筆型游離腔（pencil ionization chamber）",
     "限制性比例計數器（limited proportional counter）",
     "閃爍體偵檢器（scintillation detector）",
     "半導體偵檢器（semiconductor detector）"

@@ -458,7 +458,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "採用C18管柱分析betamethasone 時，下列移動相何者可使分析物的滯留時間最短？",
+   "q": "採用C18管柱分析betamethasone 時，下列移動相何者可使分析物的滯留時間最短？",
    "o": [
     "methanol-water（30：70）",
     "methanol-water（20：80）",
@@ -769,10 +769,10 @@ window.APP_EXAM_PAPERS['pha-110-1-ph2'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列有關類苯基丙烷（phenylpropanoid）之敘述，何者錯誤？",
+   "q": "下列有關類苯基丙烷（phenylpropanoid）之敘述，何者錯誤？",
    "o": [
     "phenylalanine和tyrosine是其主要前驅物（precursor）",
-    "生合成路徑為shikimic acid pathway",
+    "生合成路徑為shikimic acid pathway",
     "黃酮類（flavonoid）屬於 bisphenylpropanoid",
     "木脂素（lignan）屬於此成分分類"
    ],

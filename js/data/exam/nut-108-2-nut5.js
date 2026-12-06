@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['nut-108-2-nut5'] = {
    "type": "single",
    "q": "有關上臂肌肉面積（Arm Muscle Area, AMA）的敘述，下列何者錯誤？",
    "o": [
-    "上臂肌肉面積可由三頭肌皮下脂肪厚度（triceps skinfold measurement）和上臂圍（midarmcircumference）換算而得",
+    "上臂肌肉面積可由三頭肌皮下脂肪厚度（triceps skinfold measurement）和上臂圍（midarmcircumference）換算而得",
     "成人的上臂肌肉面積與全身肌肉組織（total body muscle mass）具有相關性",
     "對於肥胖者而言，計算出來的上臂肌肉面積往往會低估",
     "上臂肌肉面積比上臂圍是更敏感的營養指標"
@@ -285,12 +285,12 @@ window.APP_EXAM_PAPERS['nut-108-2-nut5'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列何者無法用來評估身體肌肉量（muscle mass）？",
+   "q": "下列何者無法用來評估身體肌肉量（muscle mass）？",
    "o": [
     "三甲基組胺酸（3-methylhistidine）",
     "尿液黃尿酸（urinary xanthurenic acid）",
-    "24 小時尿液肌酸酐（24-hour urine creatinine）",
-    "肌酸酐身高指數（creatinine height index）"
+    "24 小時尿液肌酸酐（24-hour urine creatinine）",
+    "肌酸酐身高指數（creatinine height index）"
    ],
    "a": 1,
    "exp": "✅ (B) 尿液黃尿酸（xanthurenic acid）為色胺酸負荷試驗之代謝物，用於評估維生素B6營養狀況，並非評估肌肉量。\n❌ (A) 三甲基組胺酸（3-methylhistidine）為肌纖維蛋白分解產物，可評估肌肉分解代謝。\n❌ (C) 24小時尿液肌酸酐與肌肉量成正比，可評估肌肉量。\n❌ (D) 肌酸酐身高指數為24小時尿肌酸酐與同身高標準值之比值，用於評估肌肉量。\n📚 出處：臨床營養評估（肌肉量之生化指標：3-methylhistidine、creatinine、CHI）"
@@ -341,12 +341,12 @@ window.APP_EXAM_PAPERS['nut-108-2-nut5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "關於溝通的敘述，下列何者錯誤？",
+   "q": "關於溝通的敘述，下列何者錯誤？",
    "o": [
     "語調屬於語言溝通",
     "個案不說話屬於非語言溝通",
     "諮商師與個案之間的身體距離屬於非語言溝通",
-    "語言溝通上，營養師應表達同理心，而非保持中立"
+    "語言溝通上，營養師應表達同理心，而非保持中立"
    ],
    "a": 0,
    "exp": "✅ (A) 語調（聲音高低、快慢、音量）屬於「副語言（paralanguage）」溝通，是非語言溝通的一部分，而非語言溝通，故本項敘述錯誤。\n❌ (B) 個案保持沉默本身即傳達訊息（抗拒、思考、不滿），屬非語言溝通，敘述正確。\n❌ (C) 身體距離（proxemics）屬非語言溝通的重要元素，敘述正確。\n❌ (D) 語言溝通中營養師宜表達同理心、站在個案立場回應，而非冷漠中立，敘述正確。\n📚 出處：公共衛生營養學／諮商技巧：語言與非語言溝通（含副語言、身體距離）之分類"
@@ -355,9 +355,9 @@ window.APP_EXAM_PAPERS['nut-108-2-nut5'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "某大專舉辦「少喝含糖飲料，多喝白開水」的宣導講座活動，透過講座讓同學了解含糖飲料對健康的危害，該活動經前後測發現，願意減少喝含糖飲料的同學增加 20%。請問此種營養教育運用了何種理論？",
+   "q": "某大專舉辦「少喝含糖飲料，多喝白開水」的宣導講座活動，透過講座讓同學了解含糖飲料對健康的危害，該活動經前後測發現，願意減少喝含糖飲料的同學增加 20%。請問此種營養教育運用了何種理論？",
    "o": [
-    "計畫行為理論（theory of planned behavior）的主觀規範（subjective norm）",
+    "計畫行為理論（theory of planned behavior）的主觀規範（subjective norm）",
     "社會認知理論（social cognitive theory）的集體效能（collective efficacy）",
     "健康信念模式（health beliefs model）的自覺威脅（perceived threat）",
     "PRECEDE-PROCEED 計畫模式的使能因素（enabling factor）"
@@ -430,7 +430,7 @@ window.APP_EXAM_PAPERS['nut-108-2-nut5'] = {
     "規劃工作項目",
     "組織的形象與指南",
     "設計不同的介入方案",
-    "可利用何種資源來達成目標"
+    "可利用何種資源來達成目標"
    ],
    "a": 1,
    "exp": "✅ (B) 策略規劃首要考慮組織的願景、使命與形象及指南，先確立方向與定位，才能據以規劃工作項目、設計方案與分配資源。\n❌ (A) 規劃工作項目屬策略確定後的執行細節，非首要考慮。\n❌ (C) 設計不同介入方案須在目標與策略確立後才進行。\n❌ (D) 可利用資源的評估雖重要，但仍須先確認組織方向與目標。\n📚 出處：公共衛生營養學：策略規劃流程（由組織使命／願景與指南出發）"

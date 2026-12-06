@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['nur-109-1-nur1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "Azole 類抗黴菌劑的作用機轉是：",
+   "q": "Azole 類抗黴菌劑的作用機轉是：",
    "o": [
     "抑制細胞膜生成",
     "抑制蛋白質合成",

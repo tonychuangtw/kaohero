@@ -301,7 +301,7 @@ window.APP_EXAM_PAPERS['aud-113-2-aud3'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "有關聽性腦幹反應（ABR）測試方法的敘述，下列何者最為適當？",
+   "q": "有關聽性腦幹反應（ABR）測試方法的敘述，下列何者最為適當？",
    "o": [
     "使用插入式耳機（insert earphones）可減少耳間衰減（inter-aural attenuation）量",
     "變頻音（chirp）利用時間代償減少行波由高頻至低頻區之時間差，可使反應振幅增強",

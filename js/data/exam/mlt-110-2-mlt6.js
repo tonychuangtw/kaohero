@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt6'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "欲染色觀察檢體中之mycobacteria，並與其他細菌作初步鑑別，下列何種染色法不適合？",
+   "q": "欲染色觀察檢體中之mycobacteria，並與其他細菌作初步鑑別，下列何種染色法不適合？",
    "o": [
     "Ziehl-Neelsen stain",
     "Acridine orange stain",

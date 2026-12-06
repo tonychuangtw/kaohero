@@ -874,7 +874,8 @@ window.APP_EXAM_PAPERS['pha-104-2-ph1'] = {
     "7"
    ],
    "a": 1,
-   "exp": "✅ (B) 噻嗪環上 N-2 的氫夾在磺醯基旁，酸性最強，與 NaOH 作用即在此位置成鈉鹽。\n❌ (A) 1 位是磺醯基的硫，無可解離的氫。\n❌ (C) 4 位的 NH 酸性遠弱於 2 位。\n❌ (D) 7 位是苯環上的取代位置。\n📚 出處：Foye's Principles of Medicinal Chemistry"
+   "exp": "✅ (B) 噻嗪環上 N-2 的氫夾在磺醯基旁，酸性最強，與 NaOH 作用即在此位置成鈉鹽。\n❌ (A) 1 位是磺醯基的硫，無可解離的氫。\n❌ (C) 4 位的 NH 酸性遠弱於 2 位。\n❌ (D) 7 位是苯環上的取代位置。\n📚 出處：Foye's Principles of Medicinal Chemistry",
+   "fig": "img/q/104090_305_11_61.webp"
   },
   {
    "n": 62,

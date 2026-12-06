@@ -676,7 +676,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp4'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "在螢光吞嚥攝影評估時，發現患者吞嚥後，在雙側梨狀竇有食物殘留，語言治療師做何種嘗試治療最恰當？",
+   "q": "在螢光吞嚥攝影評估時，發現患者吞嚥後，在雙側梨狀竇有食物殘留，語言治療師做何種嘗試治療最恰當？",
    "o": [
     "孟德森吞嚥手法",
     "上聲門吞嚥法",
@@ -1043,7 +1043,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp4'] = {
     "喉全切除術（total laryngectomy）",
     "喉半切除術（hemilaryngectomy）",
     "半側下頷骨切除術（hemimandibulectomy）",
-    "喉聲門上部分切除術（supraglottic laryngectomy）"
+    "喉聲門上部分切除術（supraglottic laryngectomy）"
    ],
    "a": 0,
    "exp": "✅ (A) 喉全切除後須重建咽部。舌根與新咽部交界可能形成突出的黏膜或疤痕皺襞，外觀稱為假會厭，可攔住食團而造成吞嚥困難。\n❌ (B) 喉半切除後較常關注兩側喉部不對稱及閉合不足。\n❌ (C) 半側下頷骨切除主要影響咬合、咀嚼及口腔運送。\n❌ (D) 聲門上切除後主要因喉入口保護構造減少而增加吸入風險。\n📚 出處：[愛荷華大學頭頸部臨床指引－喉全切除後的假會厭](https://iowaprotocols.medicine.uiowa.edu/protocols/management-swallowing-disorders)"

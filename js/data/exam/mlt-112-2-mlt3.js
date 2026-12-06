@@ -345,7 +345,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt3'] = {
    "o": [
     "無法以均質法（homogenous method）來偵測HDL-C",
     "以聚陰離子沉澱法反應離心後之上清液含有HDL-C",
-    "可以Friedewald equation來計算HDL-C之濃度",
+    "可以Friedewald equation來計算HDL-C之濃度",
     "可以抗apo B之抗體將HDL分離後再測之"
    ],
    "a": 1,
@@ -847,7 +847,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt3'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列何種賀爾蒙可做為甲狀腺髓質（medullary thyroid）的腫瘤標誌？",
+   "q": "下列何種賀爾蒙可做為甲狀腺髓質（medullary thyroid）的腫瘤標誌？",
    "o": [
     "TRH",
     "thyroglobulin",

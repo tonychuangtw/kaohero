@@ -329,7 +329,7 @@ window.APP_EXAM_PAPERS['opt-115-2-opt1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "有關眼循環系統之敘述，下列何者錯誤？",
+   "q": "有關眼循環系統之敘述，下列何者錯誤？",
    "o": [
     "頸動脈大致可分為頸部（cervical part）和顱部（cranial part）兩部分",
     "內頸動脈通過裂孔（foramen lacerum）進入顱腔",

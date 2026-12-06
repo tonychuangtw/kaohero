@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列何種蛋白質不參與鐵的運送或儲存？",
+   "q": "下列何種蛋白質不參與鐵的運送或儲存？",
    "o": [
     "transferrin",
     "transferring receptor",
@@ -75,12 +75,12 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列何種狀況血漿中的 erythropoietin 會上升？",
+   "q": "下列何種狀況血漿中的 erythropoietin 會上升？",
    "o": [
     "組織缺氧時",
     "renal failure",
     "polycythemia rubra vera",
-    "高壓氧治療"
+    "高壓氧治療"
    ],
    "a": 0,
    "exp": "✅ (A) 腎臟間質細胞感受到組織缺氧時，HIF 途徑穩定化而增加 erythropoietin（EPO）生成，藉以刺激骨髓紅血球生成，屬正常的負回饋調節（如高山、慢性肺病、發紺性心臟病）。\n❌ (B) 腎衰竭時產生 EPO 的腎組織受損，血中 EPO 反而下降，這正是腎性貧血的主因。\n❌ (C) 真性紅血球增多症是 JAK2 突變造成的自主性增生，不需 EPO 刺激，血中 EPO 因回饋抑制而降低（是與續發性紅血球增多症鑑別的重點）。\n❌ (D) 高壓氧治療使組織氧分壓升高，EPO 分泌被抑制而下降。\n📚 出處：erythropoietin 的生成與調節；原發性與續發性紅血球增多症鑑別。"
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "RBC 呈現形狀不一致時，稱為：",
+   "q": "RBC 呈現形狀不一致時，稱為：",
    "o": [
     "poikilocytosis",
     "anisocytosis",
@@ -103,11 +103,11 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "再生不良性貧血之骨髓的特性為：",
+   "q": "再生不良性貧血之骨髓的特性為：",
    "o": [
     "高細胞性 hypercellularity，紅血球系細胞減少、骨髓系及巨核球系等細胞增多",
     "正常細胞性 Normocellularity，紅血球系細胞增多、骨髓系及巨核球系等細胞減少",
-    "低細胞性 hypocellularity，紅血球系細胞減少、骨髓系及巨核球系等細胞不變",
+    "低細胞性 hypocellularity，紅血球系細胞減少、骨髓系及巨核球系等細胞不變",
     "低細胞性 hypocellularity，紅血球系、骨髓系及巨核球系等細胞減少"
    ],
    "a": 3,
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列有關 Pappenheimer body 的敘述，何者正確？",
+   "q": "下列有關 Pappenheimer body 的敘述，何者正確？",
    "o": [
     "是 RBC 內的 ferritin granules",
     "通常均勻分布於整個 RBC",
@@ -131,12 +131,12 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列有關 Hepcidin 之敘述，何者錯誤？",
+   "q": "下列有關 Hepcidin 之敘述，何者錯誤？",
    "o": [
     "為抑制吞噬細胞釋放鐵的蛋白質",
     "為發炎誘發之蛋白質",
-    "缺鐵時產量增加",
-    "Ineffective erythropoiesis 時產量下降"
+    "缺鐵時產量增加",
+    "Ineffective erythropoiesis 時產量下降"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤在此：缺鐵時 hepcidin 產量「下降」，使 ferroportin 不被降解，腸道鐵吸收增加、巨噬細胞釋鐵增加，以補充體內鐵；hepcidin 上升只出現在鐵過載與發炎。\n❌ (A) 正確：hepcidin 結合並使 ferroportin 內化降解，抑制巨噬細胞與腸細胞把鐵送入血中。\n❌ (B) 正確：hepcidin 屬急性期蛋白，IL-6 誘導其表現，是慢性病貧血（ACD）鐵被扣留的機轉。\n❌ (D) 正確：無效造血（如地中海型貧血）產生 erythroferrone 等紅血球系調節因子抑制 hepcidin，使鐵吸收過度而導致鐵過載。\n📚 出處：Hepcidin-ferroportin 軸；慢性病貧血與無效造血的鐵代謝。"
@@ -145,11 +145,11 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列何種因素可使血紅素對氧之親和力降低？",
+   "q": "下列何種因素可使血紅素對氧之親和力降低？",
    "o": [
-    "2,3-DPG濃度下降",
-    "H+濃度下降",
-    "CO2濃度下降",
+    "2,3-DPG濃度下降",
+    "H+濃度下降",
+    "CO2濃度下降",
     "HbS之存在"
    ],
    "a": 3,
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "ESR 實驗時以下列何種抗凝劑較佳？",
+   "q": "ESR 實驗時以下列何種抗凝劑較佳？",
    "o": [
     "Heparin",
     "Sodium citrate",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "一般市售「control blood」不應用於下列何情形？",
+   "q": "一般市售「control blood」不應用於下列何情形？",
    "o": [
     "實驗室內部品管，監控儀器穩定性",
     "實驗室間品管（外部品管），監控儀器正確性",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "血紅質（Haem）之合成始於 δ-aminolaevulinic acid（ALA）synthase 將 glycine 和琥珀醯基 CoA（succinyl CoA）凝縮，此反應需何 cofactor 參與？",
+   "q": "血紅質（Haem）之合成始於 δ-aminolaevulinic acid（ALA）synthase 將 glycine 和琥珀醯基 CoA（succinyl CoA）凝縮，此反應需何 cofactor 參與？",
    "o": [
     "Vit. B12",
     "Vit. B6",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列何細胞不具紅血球生成素接受器（Erythropoietin receptor）？",
+   "q": "下列何細胞不具紅血球生成素接受器（Erythropoietin receptor）？",
    "o": [
     "Early BFU-E",
     "Late BFU-E",
@@ -229,11 +229,11 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是自動化血液分析儀中“hydrodynamic focusing＂原件的用途？",
+   "q": "下列何者不是自動化血液分析儀中“hydrodynamic focusing＂原件的用途？",
    "o": [
-    "使細胞呈單列通過偵測區",
+    "使細胞呈單列通過偵測區",
     "使細胞由偵測電極孔中央通過",
-    "避免樣本回流",
+    "避免樣本回流",
     "稀釋血液樣本"
    ],
    "a": 3,
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列何種蛋白質與Vit. B12之吸收有關？",
+   "q": "下列何種蛋白質與Vit. B12之吸收有關？",
    "o": [
     "Transcobalamin",
     "Albumin",
@@ -257,12 +257,12 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "紅血球表面上的 zeta potential 使紅血球有下列何特性？",
+   "q": "紅血球表面上的 zeta potential 使紅血球有下列何特性？",
    "o": [
     "具有導電性",
-    "具變形能力",
+    "具變形能力",
     "互斥",
-    "形成緡錢狀"
+    "形成緡錢狀"
    ],
    "a": 2,
    "exp": "✅ (C) 紅血球膜表面唾液酸帶負電，在懸浮液中形成 zeta potential，使紅血球彼此靜電互斥而維持均勻懸浮、不自行聚集；血庫加入 LISS、PEG 或以酵素去除唾液酸即是降低 zeta potential 以促進凝集反應。\n❌ (A) 導電性來自電解質溶液，不是表面電位造成。\n❌ (B) 變形能力來自膜骨架蛋白（spectrin、ankyrin）與雙凹圓盤外形，與表面電荷無關。\n❌ (D) 緡錢狀（rouleaux）是血漿中大分子蛋白（fibrinogen、球蛋白）降低互斥力後才形成，正好是 zeta potential 作用被抵銷的結果。\n📚 出處：紅血球膜表面電荷（zeta potential）；血庫增強介質 LISS／PEG／酵素法原理。"
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列何抗凝血劑是抑制凝血酶之作用？",
+   "q": "下列何抗凝血劑是抑制凝血酶之作用？",
    "o": [
     "EDTA",
     "Oxalate",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列有關 Blackfan-Diamond 症候群之敘述，何者錯誤？",
+   "q": "下列有關 Blackfan-Diamond 症候群之敘述，何者錯誤？",
    "o": [
     "為無效造血疾病",
     "為全血球減少症",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "人類 α globin 基因座落於第幾號染色體？",
+   "q": "人類 α globin 基因座落於第幾號染色體？",
    "o": [
     "5",
     "11",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列何種狀況會造成自動化血液分析儀血小板計數發生偽性升高？",
+   "q": "下列何種狀況會造成自動化血液分析儀血小板計數發生偽性升高？",
    "o": [
     "giant platelet",
     "schistocytes",
@@ -327,10 +327,10 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列有關 ALL 的敘述，何者錯誤？",
+   "q": "下列有關 ALL 的敘述，何者錯誤？",
    "o": [
-    "為兒童常見的急性白血病",
-    "T-ALL 在男性的發生率較女性高",
+    "為兒童常見的急性白血病",
+    "T-ALL 在男性的發生率較女性高",
     "B-ALL 的預後一般較 T-ALL 差",
     "ALL L1 type 有較小的 blast cells"
    ],
@@ -356,7 +356,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "承上題，假設自一個混合均勻的 5 mL 白血球檢體中，取出 20 μL，經加入 180 μL 的 trypan blue 稀釋後，取出置於上述的 counting chamber 中，以計數白血球數目，技術員總共算了 8 個上述的 largesquare，合計有 210 個白血球。則原先的檢體中共約含有多少個白血球？",
+   "q": "承上題，假設自一個混合均勻的 5 mL 白血球檢體中，取出 20 μL，經加入 180 μL 的 trypan blue 稀釋後，取出置於上述的 counting chamber 中，以計數白血球數目，技術員總共算了 8 個上述的 largesquare，合計有 210 個白血球。則原先的檢體中共約含有多少個白血球？",
    "o": [
     "1.3 × 107",
     "1.8 × 108",
@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "圖中所示的白血球為下列何者？",
+   "q": "圖中所示的白血球為下列何者？",
    "o": [
     "Neutrophil",
     "Eosinophil",
@@ -386,7 +386,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "正常成人骨髓中，數目最多的細胞是下列何種細胞？",
+   "q": "正常成人骨髓中，數目最多的細胞是下列何種細胞？",
    "o": [
     "Erythroblasts",
     "Neutrophils and their precursors",
@@ -400,7 +400,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Faggot cells 常出現下列何種急性白血病？",
+   "q": "Faggot cells 常出現下列何種急性白血病？",
    "o": [
     "AML, M3",
     "AML, M4",
@@ -414,7 +414,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種淋巴瘤與 Epstein-Barr virus（EBV）有密切關係？",
+   "q": "下列那一種淋巴瘤與 Epstein-Barr virus（EBV）有密切關係？",
    "o": [
     "Intravascular lymphoma",
     "Primary effusion lymphoma",
@@ -428,7 +428,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種疾病不屬於 Myeloproliferative disorders？",
+   "q": "下列那一種疾病不屬於 Myeloproliferative disorders？",
    "o": [
     "Polycythemia rubra vera（PRV）",
     "Essential thrombocythemia（ET）",
@@ -442,12 +442,12 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "關於淋巴瘤的發生率，下列敘述何者最不恰當？",
+   "q": "關於淋巴瘤的發生率，下列敘述何者最不恰當？",
    "o": [
-    "Hodgkin’s lymphoma 比 non-Hodgkin’s lymphoma 發生率高",
-    "non-Hodgkin’s lymphoma 中，發生率最高的是 diffuse large B cell lymphoma",
-    "non-Hodgkin’s lymphoma 中，男性發生率比女性高",
-    "Follicular lymphoma 之發生率，西方已開發國家之發生率比開發中國家高"
+    "Hodgkin’s lymphoma 比 non-Hodgkin’s lymphoma 發生率高",
+    "non-Hodgkin’s lymphoma 中，發生率最高的是 diffuse large B cell lymphoma",
+    "non-Hodgkin’s lymphoma 中，男性發生率比女性高",
+    "Follicular lymphoma 之發生率，西方已開發國家之發生率比開發中國家高"
    ],
    "a": 0,
    "exp": "✅ (A) 最不恰當：非何杰金氏淋巴瘤（NHL）的發生率遠高於何杰金氏淋巴瘤（HL），約佔所有淋巴瘤的 85~90%，敘述正好顛倒。\n❌ (B) 正確：瀰漫性大 B 細胞淋巴瘤是 NHL 中最常見的亞型（約三成）。\n❌ (C) 正確：NHL 整體發生率男性高於女性。\n❌ (D) 正確：濾泡型淋巴瘤在歐美等西方已開發國家比率明顯較高，亞洲與開發中國家較低。\n📚 出處：淋巴瘤流行病學；NHL 亞型分布與地區差異。"
@@ -456,7 +456,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列何種疾病容易在周邊血液中看到雙葉的顆粒球（bilobed neutrophil）？",
+   "q": "下列何種疾病容易在周邊血液中看到雙葉的顆粒球（bilobed neutrophil）？",
    "o": [
     "Pelger-Huët anomaly",
     "May-Hegglin anomaly",
@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "成人 T 細胞白血病/淋巴瘤（Adult T-cell leukemia/lymphoma, ATLL），與下列何種病毒之感染有密切相關？",
+   "q": "成人 T 細胞白血病/淋巴瘤（Adult T-cell leukemia/lymphoma, ATLL），與下列何種病毒之感染有密切相關？",
    "o": [
     "HIV（human immunodeficiency virus）",
     "HTLV-I",
@@ -484,7 +484,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列有關 Waldenström’s macroglobulinemia 的敘述，何者正確？",
+   "q": "下列有關 Waldenström’s macroglobulinemia 的敘述，何者正確？",
    "o": [
     "會產生單源性的 IgM paraprotein",
     "會有 Hypoviscosity syndrome",
@@ -498,12 +498,12 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列有關骨髓異形成症候群（myelodysplastic syndrome）的特徵，何者正確？",
+   "q": "下列有關骨髓異形成症候群（myelodysplastic syndrome）的特徵，何者正確？",
    "o": [
-    "骨髓檢查呈現多細胞性的現象，周邊血液檢查呈現紅血球、白血球、血小板數目減少的現象",
-    "骨髓檢查呈現多細胞性的現象，周邊血液檢查呈現紅血球、白血球、血小板數目增加的現象",
-    "骨髓檢查呈現低細胞性的現象，周邊血液檢查呈現紅血球、白血球、血小板數目減少的現象",
-    "骨髓檢查呈現低細胞性的現象，周邊血液檢查呈現紅血球、白血球、血小板數目增加的現象"
+    "骨髓檢查呈現多細胞性的現象，周邊血液檢查呈現紅血球、白血球、血小板數目減少的現象",
+    "骨髓檢查呈現多細胞性的現象，周邊血液檢查呈現紅血球、白血球、血小板數目增加的現象",
+    "骨髓檢查呈現低細胞性的現象，周邊血液檢查呈現紅血球、白血球、血小板數目減少的現象",
+    "骨髓檢查呈現低細胞性的現象，周邊血液檢查呈現紅血球、白血球、血小板數目增加的現象"
    ],
    "a": 0,
    "exp": "✅ (A) 骨髓異形成症候群的典型矛盾現象：骨髓呈高（多）細胞性且有形態發育異常，但因無效造血使成熟血球在髓內凋亡，周邊血反而呈一系至三系血球減少。\n❌ (B) 周邊血球增加與 MDS 的血球減少定義不符，較像骨髓增生性腫瘤。\n❌ (C) 低細胞性者僅見於少數 hypoplastic MDS，不是典型表現，且易與再生不良性貧血混淆。\n❌ (D) 低細胞骨髓配上周邊血球增加，生理上自相矛盾。\n📚 出處：WHO MDS 診斷要點；無效造血（ineffective haematopoiesis）造成骨髓高細胞性但周邊血球減少。"
@@ -512,12 +512,12 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "下列有關 Chronic granulomatous disease（CGD）的敘述，何者最恰當？",
+   "q": "下列有關 Chronic granulomatous disease（CGD）的敘述，何者最恰當？",
    "o": [
-    "有正常的 superoxide 製造，但是有不正常的細胞吞噬功能",
+    "有正常的 superoxide 製造，但是有不正常的細胞吞噬功能",
     "有正常的細胞吞噬功能，但是 nitroblue tetrazolium（NBT）呈陰性反應",
-    "有正常的細胞吞噬功能，但是有不正常的 myeloperoxidase 製造",
-    "有不正常的細胞吞噬功能，也有不正常的 myeloperoxidase 製造"
+    "有正常的細胞吞噬功能，但是有不正常的 myeloperoxidase 製造",
+    "有不正常的細胞吞噬功能，也有不正常的 myeloperoxidase 製造"
    ],
    "a": 1,
    "exp": "✅ (B) 慢性肉芽腫病是 NADPH oxidase 次單元缺陷，吞噬作用本身正常，但無法產生 superoxide 等殺菌氧自由基，故 NBT 還原試驗呈陰性（正常人會出現藍黑色 formazan 沉積），臨床有反覆的過氧化氫酶陽性菌與黴菌感染。\n❌ (A) 缺陷在殺菌而非吞噬，且 superoxide 製造正是不正常之處，敘述完全顛倒。\n❌ (C) myeloperoxidase 缺乏是另一種獨立的疾病（MPO deficiency），NBT 仍為陽性。\n❌ (D) CGD 的吞噬功能與 MPO 皆正常。\n📚 出處：吞噬細胞功能缺陷；CGD 的 NADPH oxidase 缺陷與 NBT／DHR flow cytometry 檢測。"
@@ -526,7 +526,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "紅血球生長激素（erythropoietin），是紅血球生成末期的調節激素，其主要由下列何種器官合成分泌？",
+   "q": "紅血球生長激素（erythropoietin），是紅血球生成末期的調節激素，其主要由下列何種器官合成分泌？",
    "o": [
     "Kidney",
     "Liver",
@@ -540,7 +540,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "多發性骨髓瘤（multiple myeloma）的患者，其骨髓中何種細胞異常增生？",
+   "q": "多發性骨髓瘤（multiple myeloma）的患者，其骨髓中何種細胞異常增生？",
    "o": [
     "mast cell",
     "megakaryoblast",
@@ -554,7 +554,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列那一項名詞代表測量值與實際數值之接近的程度？",
+   "q": "下列那一項名詞代表測量值與實際數值之接近的程度？",
    "o": [
     "Accuracy",
     "Precision",
@@ -568,7 +568,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Hodgkin’s lymphoma 若只侵犯到橫膈膜上方的三個淋巴結，為臨床分期的那一期？",
+   "q": "Hodgkin’s lymphoma 若只侵犯到橫膈膜上方的三個淋巴結，為臨床分期的那一期？",
    "o": [
     "Stage I",
     "Stage II",
@@ -582,7 +582,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Follicular lymphoma 中，最常見的染色體變化是下列何者？",
+   "q": "Follicular lymphoma 中，最常見的染色體變化是下列何者？",
    "o": [
     "t(12;21)",
     "t(14;18)",
@@ -596,7 +596,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種檢查對肝素治療最為敏感？",
+   "q": "下列那一種檢查對肝素治療最為敏感？",
    "o": [
     "Activated partial thromboplastin time",
     "Prothrombin time",
@@ -610,7 +610,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下列那些檢查與血小板功能有關？①血液凝固時間（Clotting time） ②出血時間（Bleeding time ）③Prothrombin time ④Clot retraction test ⑤Aggregation test",
+   "q": "下列那些檢查與血小板功能有關？①血液凝固時間（Clotting time） ②出血時間（Bleeding time ）③Prothrombin time ④Clot retraction test ⑤Aggregation test",
    "o": [
     "①②③",
     "②④⑤",
@@ -624,7 +624,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "von Willebrand 因子活性試驗不包括：",
+   "q": "von Willebrand 因子活性試驗不包括：",
    "o": [
     "血小板凝集試驗",
     "von Willebrand 因子 Multimer 檢測",
@@ -638,7 +638,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "當血小板受到刺激時，何種 organelle 先進行釋放？",
+   "q": "當血小板受到刺激時，何種 organelle 先進行釋放？",
    "o": [
     "α-granule",
     "Dense granule",
@@ -652,7 +652,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "血小板無力症（Glanzmann’s disease）主要是因血小板表面缺乏下列何者所致？",
+   "q": "血小板無力症（Glanzmann’s disease）主要是因血小板表面缺乏下列何者所致？",
    "o": [
     "Glycoprotein Ib",
     "Glycoprotein IIb-IIIa complex",
@@ -680,11 +680,11 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是 von Willebrand 症常見之實驗室檢查表現？",
+   "q": "下列何者不是 von Willebrand 症常見之實驗室檢查表現？",
    "o": [
-    "第八凝血因子抗原量上升",
-    "von Willebrand 因子含量減少",
-    "血小板數正常",
+    "第八凝血因子抗原量上升",
+    "von Willebrand 因子含量減少",
+    "血小板數正常",
     "凝血酶原時間正常"
    ],
    "a": 0,
@@ -694,7 +694,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列有關 fibrinogen group 血液凝固因子之敘述，那些正確？①分子量常大於 250 KDa ②由 thrombin活化 ③為 serine protease ④穩定度高 ⑤被 plasmin 破壞",
+   "q": "下列有關 fibrinogen group 血液凝固因子之敘述，那些正確？①分子量常大於 250 KDa ②由 thrombin活化 ③為 serine protease ④穩定度高 ⑤被 plasmin 破壞",
    "o": [
     "①②③",
     "①③⑤",
@@ -708,12 +708,12 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下列有關壞血病（Scurvy）的敘述何者錯誤？",
+   "q": "下列有關壞血病（Scurvy）的敘述何者錯誤？",
    "o": [
     "維生素 C 缺乏引起",
     "Collagen 形成有缺陷",
-    "血液凝固檢查異常",
-    "微血管脆性檢查異常"
+    "血液凝固檢查異常",
+    "微血管脆性檢查異常"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤在此：壞血病的出血是血管（結締組織）性的，凝血因子與血小板皆正常，PT、aPTT、血小板數等凝血檢查都正常。\n❌ (A) 正確：壞血病由維生素 C（ascorbic acid）缺乏引起。\n❌ (B) 正確：維生素 C 是 prolyl／lysyl hydroxylase 的輔因子，缺乏使膠原蛋白羥化不足、結構脆弱。\n❌ (D) 正確：血管支持組織缺陷使微血管脆性增加，束臂試驗（tourniquet test）呈陽性，臨床可見毛囊周圍出血與牙齦出血。\n📚 出處：血管性紫斑（vascular purpura）；壞血病的膠原合成缺陷與正常凝血檢查。"
@@ -722,11 +722,11 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "下列有關出血時間（bleeding time）試驗之敘述，何者錯誤？",
+   "q": "下列有關出血時間（bleeding time）試驗之敘述，何者錯誤？",
    "o": [
-    "受到 protein C 濃度之影響",
-    "受到血小板數之影響",
-    "受到阿斯匹靈藥物影響",
+    "受到 protein C 濃度之影響",
+    "受到血小板數之影響",
+    "受到阿斯匹靈藥物影響",
     "受到操作技術之影響"
    ],
    "a": 0,
@@ -736,7 +736,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "有關凝血酶原時間（Prothrombin time）試驗對凝血因子活性減低之敏感度，下列敘述何者正確？",
+   "q": "有關凝血酶原時間（Prothrombin time）試驗對凝血因子活性減低之敏感度，下列敘述何者正確？",
    "o": [
     "當凝血因子活性減低至 10%以下才會延長凝血酶原時間",
     "當凝血因子活性減低至 5%以下才會延長凝血酶原時間",
@@ -750,7 +750,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是血液中之抗凝血蛋白？",
+   "q": "下列何者不是血液中之抗凝血蛋白？",
    "o": [
     "antithrombin III",
     "protein C",
@@ -792,7 +792,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列有關生理性凝固抑制因子的敘述，何者正確？",
+   "q": "下列有關生理性凝固抑制因子的敘述，何者正確？",
    "o": [
     "Antithrombin III 必須與 Thrombomodulin 結合才會被活化",
     "TFPI（Tissue factor pathway inhibitor）本身有抑制 Factor VIIa & Factor Xa 之作用",
@@ -806,10 +806,10 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "纖維蛋白裂解產物（fibrin degradation products）的影響不包括：",
+   "q": "纖維蛋白裂解產物（fibrin degradation products）的影響不包括：",
    "o": [
     "抗凝血酶活性",
-    "血管栓塞",
+    "血管栓塞",
     "干擾血小板活性",
     "干擾 fibrin monomer 聚合作用"
    ],
@@ -820,7 +820,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "下列何者尚未被證實是狼瘡性凝血抑制子（lupus anticoagulant）之作用對象？",
+   "q": "下列何者尚未被證實是狼瘡性凝血抑制子（lupus anticoagulant）之作用對象？",
    "o": [
     "凝血酶原（Prothrombin）",
     "β2-glycoprotein",
@@ -834,7 +834,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "以血漿凝固作為檢驗反應之終點（end point）是凝血酶原時間（Prothrombin time）常見之檢驗原理，下列那一種偵測血漿凝固反應終點法最容易受到嚴重黃疸檢體干擾？",
+   "q": "以血漿凝固作為檢驗反應之終點（end point）是凝血酶原時間（Prothrombin time）常見之檢驗原理，下列那一種偵測血漿凝固反應終點法最容易受到嚴重黃疸檢體干擾？",
    "o": [
     "試管傾斜法（Tilt tube method）",
     "電子機械法（Electromechanical method）",
@@ -848,7 +848,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "血液中含量（濃度）最低的凝血因子為：",
+   "q": "血液中含量（濃度）最低的凝血因子為：",
    "o": [
     "第一因子",
     "第二因子",
@@ -862,10 +862,10 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是血小板濃厚液的適應症？",
+   "q": "下列何者是血小板濃厚液的適應症？",
    "o": [
-    "肝臟疾病患者合併中度血小板減少症",
-    "化學治療引起血小板減少症",
+    "肝臟疾病患者合併中度血小板減少症",
+    "化學治療引起血小板減少症",
     "血栓性血小板減少症（Thrombotic thrombocytopenic purpura）",
     "原發性血小板減少症（Idiopathic thrombocytopenic purpura）"
    ],
@@ -890,12 +890,12 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "ABO 血型定型的結果：Anti-A(4+), Anti-B(-); A-cells (2+), B-cells (4+), O-cells (2+), auto-control (-)。則該病人應為下列何情形？",
+   "q": "ABO 血型定型的結果：Anti-A(4+), Anti-B(-); A-cells (2+), B-cells (4+), O-cells (2+), auto-control (-)。則該病人應為下列何情形？",
    "o": [
-    "A 型病人，有 ABO 的異體抗體",
-    "A 型病人，有非 ABO 以外的異體抗體",
-    "A 型病人，有緡錢狀反應",
-    "A 型病人，有自體冷抗體"
+    "A 型病人，有 ABO 的異體抗體",
+    "A 型病人，有非 ABO 以外的異體抗體",
+    "A 型病人，有緡錢狀反應",
+    "A 型病人，有自體冷抗體"
    ],
    "a": 1,
    "exp": "✅ (B) 正定型 Anti-A 4+、Anti-B 陰性為 A 型；反定型除 B cells 4+（預期反應）外，A cells 與 O cells 皆 2+，而自體對照陰性。O 型試劑紅血球不帶 A、B 抗原卻有反應，且自體對照陰性排除自體抗體，表示血漿中存在針對 ABO 以外抗原的異體抗體（試劑細胞剛好帶該抗原）。\n❌ (A) 若是 ABO 異體抗體（如 A 亞型產生 anti-A1），O cells 不會有反應。\n❌ (C) 緡錢狀反應通常對所有細胞（含自體對照）都呈假凝集，自體對照不會是陰性。\n❌ (D) 自體冷抗體會使 auto-control 陽性，與本結果不符。\n📚 出處：ABO 定型不一致（discrepancy）判讀；反定型多餘反應的鑑別流程。"
@@ -904,7 +904,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "在臺灣血庫最常被鑑定出來的前兩種抗體為：",
+   "q": "在臺灣血庫最常被鑑定出來的前兩種抗體為：",
    "o": [
     "Anti-c及Anti-E",
     "Anti-c及Anti-“Mia”",
@@ -918,7 +918,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "McLeod 表現型個人紅血球上沒有下列那一抗原？",
+   "q": "McLeod 表現型個人紅血球上沒有下列那一抗原？",
    "o": [
     "K或k抗原",
     "Kpa或Kpb抗原",
@@ -946,7 +946,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下列 P 相關抗原中，何者的生化結構不屬於 Globoside 系統？",
+   "q": "下列 P 相關抗原中，何者的生化結構不屬於 Globoside 系統？",
    "o": [
     "P",
     "P1",
@@ -960,7 +960,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "硫還原劑（Thio-reducing agents）如 DTT（Dithiothreitol）, AET（2-Aminoethylisothiouronium bromide）等會破壞的抗原為：",
+   "q": "硫還原劑（Thio-reducing agents）如 DTT（Dithiothreitol）, AET（2-Aminoethylisothiouronium bromide）等會破壞的抗原為：",
    "o": [
     "Duffy 抗原",
     "Kell 抗原",
@@ -974,7 +974,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "血小板濃厚液的品質管制，其中血小板數至少必須大於多少？",
+   "q": "血小板濃厚液的品質管制，其中血小板數至少必須大於多少？",
    "o": [
     "1 × 1010",
     "3 × 1010",
@@ -988,7 +988,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "國人最常見的米田堡血型系列（Miltenberger series）為下列何亞型？",
+   "q": "國人最常見的米田堡血型系列（Miltenberger series）為下列何亞型？",
    "o": [
     "Mi. II",
     "Mi. III",
@@ -1002,12 +1002,12 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列各情況與血液成分使用的配對中，何者錯誤？",
+   "q": "下列各情況與血液成分使用的配對中，何者錯誤？",
    "o": [
-    "低血量（Hypovolemia）--全血",
-    "von Willebrand disease--冷凍沉澱品",
-    "血友病（Hemophilia A）--冷凍沉澱品",
-    "IgA 缺乏併發 anti-IgA 抗體--新鮮冷凍血漿"
+    "低血量（Hypovolemia）--全血",
+    "von Willebrand disease--冷凍沉澱品",
+    "血友病（Hemophilia A）--冷凍沉澱品",
+    "IgA 缺乏併發 anti-IgA 抗體--新鮮冷凍血漿"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤配對：IgA 缺乏併有 anti-IgA 抗體者輸注含血漿的製劑（如 FFP）會引發過敏性休克，應改用洗滌紅血球或來自 IgA 缺乏捐血者的血品，絕不能給一般 FFP。\n❌ (A) 正確：急性大量失血造成的低血量可用全血（同時補充紅血球與血容量）。\n❌ (B) 正確：冷凍沉澱品富含 vWF，可用於 vWD（無 DDAVP 或 vWF 濃縮劑時）。\n❌ (C) 正確：冷凍沉澱品含 FVIII，歷史上用於 A 型血友病（現以因子濃縮劑為優先）。\n📚 出處：血液成分治療適應症；IgA 缺乏病人的輸血原則。"
@@ -1016,11 +1016,11 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "下列有關新生兒溶血症的敘述，何者正確？",
+   "q": "下列有關新生兒溶血症的敘述，何者正確？",
    "o": [
     "一般新生兒換血最常使用 O 型 FFP 與 AB 型 PRBC 所配置而成的合成血",
-    "國人常見引起新生兒溶血的抗體為 Anti-D",
-    "新生兒溶血症易發生在 A 型的媽媽與 O 型的嬰兒",
+    "國人常見引起新生兒溶血的抗體為 Anti-D",
+    "新生兒溶血症易發生在 A 型的媽媽與 O 型的嬰兒",
     "新生兒溶血症常常呈現 DAT 陽性的結果"
    ],
    "a": 3,
@@ -1030,7 +1030,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "下列那些移植病人使用含血球細胞的血液成分時，必須經照射？①骨髓或幹細胞 ②心臟 ③腎臟④肝臟",
+   "q": "下列那些移植病人使用含血球細胞的血液成分時，必須經照射？①骨髓或幹細胞 ②心臟 ③腎臟④肝臟",
    "o": [
     "①",
     "②③",
@@ -1058,7 +1058,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "在血液抹片觀察到很多淋巴球的核出現多重分葉像開花一樣，則此人很可能得到下列何種疾病？",
+   "q": "在血液抹片觀察到很多淋巴球的核出現多重分葉像開花一樣，則此人很可能得到下列何種疾病？",
    "o": [
     "Large granular lymphocytic leukemia",
     "Adult T-cell leukemia",
@@ -1072,12 +1072,12 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "下列各種產生 Lu(a-b-)的表現型、基因型與其遺傳屬性的配對中，何者錯誤？",
+   "q": "下列各種產生 Lu(a-b-)的表現型、基因型與其遺傳屬性的配對中，何者錯誤？",
    "o": [
     "抑制基因：In(Lu)--顯性遺傳",
     "Lu 基因座上 amorph 型：LuLu--隱性遺傳",
-    "X 性聯抑制基因--顯性遺傳",
-    "X 性聯抑制基因--隱性遺傳"
+    "X 性聯抑制基因--顯性遺傳",
+    "X 性聯抑制基因--隱性遺傳"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤配對：造成 Lu(a−b−) 的 X 性聯抑制基因屬「隱性」遺傳（XS2），不是顯性；此型的 Lutheran 抗原可能仍有微量表現。\n❌ (A) 正確：最常見的 In(Lu) 型由 KLF1 基因變異造成，屬顯性抑制基因，Lutheran 抗原極弱但吸附沖出仍測得到。\n❌ (B) 正確：Lutheran 基因座上的無效（amorph）型 LuLu 為隱性遺傳，紅血球完全缺乏 Lutheran 抗原，可產生 anti-Lu3。\n❌ (D) 正確：X 性聯抑制型即為隱性遺傳，與本題答案選項互為矛盾對照。\n📚 出處：Lutheran 血型系統；Lu(a−b−) 三種產生機轉（In(Lu) 顯性、隱性 amorph、X 性聯隱性）。"
@@ -1086,7 +1086,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是作用於活化型第五與第八凝血因子，以達到抑制血液凝固活化之機制？",
+   "q": "下列何者是作用於活化型第五與第八凝血因子，以達到抑制血液凝固活化之機制？",
    "o": [
     "thrombin",
     "activated protein C",
@@ -1100,7 +1100,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "抗癌藥 Rituximab（Mabthera）為 anti-CD20 的單株抗體，可破壞 B-cell lymphoma cells，下列何者不是其作用機制？",
+   "q": "抗癌藥 Rituximab（Mabthera）為 anti-CD20 的單株抗體，可破壞 B-cell lymphoma cells，下列何者不是其作用機制？",
    "o": [
     "Antibody dependent cell-mediated cytotoxicity",
     "Complement mediated lysis of tumour cells",
@@ -1114,7 +1114,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "下列有關多發性骨髓瘤（multiple myeloma）的敘述，那些正確？①骨頭的 X 光片會出現 punched-out的現象 ②血液中出現大量的 basophil ③會出現 M-protein ④會有骨頭疼痛的症狀",
+   "q": "下列有關多發性骨髓瘤（multiple myeloma）的敘述，那些正確？①骨頭的 X 光片會出現 punched-out的現象 ②血液中出現大量的 basophil ③會出現 M-protein ④會有骨頭疼痛的症狀",
    "o": [
     "①③④",
     "①②③",

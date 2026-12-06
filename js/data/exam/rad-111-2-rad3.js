@@ -118,7 +118,7 @@ window.APP_EXAM_PAPERS['rad-111-2-rad3'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "有一 CT 使用 4 行偵測器陣列，搭配 z-flying focal spot 技術，且 X 光管每轉一圈病床前進 6 mm。當 slice pitch 值設定為 1.3 時，X 光射束的照射寬度（beam width）約為何？",
+   "q": "有一 CT 使用 4 行偵測器陣列，搭配 z-flying focal spot 技術，且 X 光管每轉一圈病床前進 6 mm。當 slice pitch 值設定為 1.3 時，X 光射束的照射寬度（beam width）約為何？",
    "o": [
     "6 mm",
     "12 mm",
@@ -871,7 +871,7 @@ window.APP_EXAM_PAPERS['rad-111-2-rad3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "依據輻射醫療曝露品質保證標準，醫用直線加速器，由準直系統（MLC 或 jaw）所形成的光照野與輻射照野，兩者邊緣間之最大差異值，稱為光照野與輻射照野之：",
+   "q": "依據輻射醫療曝露品質保證標準，醫用直線加速器，由準直系統（MLC 或 jaw）所形成的光照野與輻射照野，兩者邊緣間之最大差異值，稱為光照野與輻射照野之：",
    "o": [
     "一致性",
     "平坦性",

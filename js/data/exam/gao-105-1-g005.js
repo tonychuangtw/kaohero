@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['gao-105-1-g005'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "根據貨幣數量說（quantity theory of money），下列何種情況會發生通貨緊縮（deflation）？",
+   "q": "根據貨幣數量說（quantity theory of money），下列何種情況會發生通貨緊縮（deflation）？",
    "o": [
     "貨幣供給小於實質 GDP",
     "貨幣供給大於實質 GDP",

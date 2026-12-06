@@ -826,7 +826,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp2'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "治療師以 Western Aphasia Battery（WAB）評估一位失語症個案，個案的表現（平均分數）摘要如下：①口語聽理解（auditory comprehension）=10 分；②自發性言語（spontaneous speech）=20 分；③閱讀與書寫（reading and writing）=15 分；④非口語能力（nonverbal skills）=20 分。根據 WAB 的評分標準，此個案的「失語症商數」（Aphasia Quotient, AQ）為幾分？25 分 30 分 45 分 65 分",
+   "q": "治療師以 Western Aphasia Battery（WAB）評估一位失語症個案，個案的表現（平均分數）摘要如下：①口語聽理解（auditory comprehension）=10 分；②自發性言語（spontaneous speech）=20 分；③閱讀與書寫（reading and writing）=15 分；④非口語能力（nonverbal skills）=20 分。根據 WAB 的評分標準，此個案的「失語症商數」（Aphasia Quotient, AQ）為幾分？25 分 30 分 45 分 65 分",
    "o": [
     "",
     "",

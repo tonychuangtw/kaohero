@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['chu-104-1-e018'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Microsoft Excel 儲存格中，若要直接顯示「0028」，則在資料編輯列中應輸入下列何者？",
+   "q": "Microsoft Excel 儲存格中，若要直接顯示「0028」，則在資料編輯列中應輸入下列何者？",
    "o": [
     "0028",
     "=0028",
@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['chu-104-1-e018'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列程式執行後，S 值為何？S=0:C=2Do While C<=5For I = 1 To CS=S+1Next IC=C+2LoopPrint S",
+   "q": "下列程式執行後，S 值為何？S=0:C=2Do While C<=5For I = 1 To CS=S+1Next IC=C+2LoopPrint S",
    "o": [
     "2",
     "6",

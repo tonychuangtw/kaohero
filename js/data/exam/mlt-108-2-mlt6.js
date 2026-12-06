@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列何種細菌之DNase為陽性？",
+   "q": "下列何種細菌之DNase為陽性？",
    "o": [
     "Neisseria lactamica",
     "Neisseria gonorrhoeae",

@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['rt-109-2-rt3'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為監控高壓滅菌效果的生物性指標？",
+   "q": "下列何者為監控高壓滅菌效果的生物性指標？",
    "o": [
     "Enterobacteriaceae",
     "Geobacillus stearothermophilus spores",

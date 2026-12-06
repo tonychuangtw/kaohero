@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['nur-106-1-nur4'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "霏霏，2 個月，罹患心房中膈缺損（ Atrial Septal Defect; ASD ），下列護理指導何者不恰當？",
+   "q": "霏霏，2 個月，罹患心房中膈缺損（ Atrial Septal Defect; ASD ），下列護理指導何者不恰當？",
    "o": [
     "一般不會出現發紺現象",
     "1 歲以內將近一半會自動閉合",

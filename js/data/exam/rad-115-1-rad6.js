@@ -542,7 +542,7 @@ window.APP_EXAM_PAPERS['rad-115-1-rad6'] = {
     "何杰金氏病（Hodgkin's disease）",
     "類癌（carcinoid）",
     "支氣管肺泡細胞肺癌（bronchoalveolar cell lung cancer）",
-    "黏膜相關淋巴組織淋巴瘤（mucosa-associated lymphoid tissue lymphoma; MALToma）"
+    "黏膜相關淋巴組織淋巴瘤（mucosa-associated lymphoid tissue lymphoma; MALToma）"
    ],
    "a": 0,
    "exp": "✅ (A) 典型霍奇金淋巴瘤多有明顯 FDG 攝取，PET 對其病灶偵測敏感，常用於分期與療效評估。\n❌ (B) 分化良好的類癌常生長緩慢，FDG 攝取可偏低。\n❌ (C) 呈貼壁生長或富含黏液的肺腺癌可有低 FDG 攝取，容易漏診。\n❌ (D) MALT 淋巴瘤多屬惰性淋巴瘤，FDG 攝取隨部位及病灶而異。\n📚 出處：腫瘤 PET「腫瘤組織型態與 FDG 偵測敏感度」"

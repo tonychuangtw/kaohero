@@ -818,7 +818,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "有關腦中風復健的布朗斯壯（Brunnstrom）分期，「開始有獨立動作，肌肉張力也開始下降」是屬於第幾個 分期（stage）？",
+   "q": "有關腦中風復健的布朗斯壯（Brunnstrom）分期，「開始有獨立動作，肌肉張力也開始下降」是屬於第幾個 分期（stage）？",
    "o": [
     "II",
     "III",

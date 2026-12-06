@@ -431,7 +431,7 @@ window.APP_EXAM_PAPERS['pt-110-2-pt4'] = {
     "美國國家衛生研究院腦中風評估表（NIHSS）主要評估整體復原程度",
     "巴氏量表（Barthel index）主要評估日常生活功能",
     "中風衝擊量表（Stroke Impact Scale）主要評估肢體動作功能",
-    "傅格－梅爾評估量表（Fugl-Meyer assessment scale）主要評估動作損傷"
+    "傅格－梅爾評估量表（Fugl-Meyer assessment scale）主要評估動作損傷"
    ],
    "a": 2,
    "exp": "✅ (C) 中風衝擊量表（SIS）為自評式量表，涵蓋肌力、記憶與思考、情緒、溝通、日常活動、行動能力、手功能、參與及整體健康等多面向，並非以「肢體動作功能」為主要評估面向，故最不適當。\n❌ (A) NIHSS 用於評估中風嚴重度與整體神經功能缺損程度，敘述可接受。\n❌ (B) 巴氏量表（Barthel index）評估進食、穿衣、行走、如廁等日常生活功能，正確。\n❌ (D) 傅格－梅爾量表主要評估動作損傷（動作控制與協同動作），正確。\n📚 出處：神經物理治療學－中風常用評估量表（NIHSS、Barthel index、SIS、Fugl-Meyer）之評估面向。"

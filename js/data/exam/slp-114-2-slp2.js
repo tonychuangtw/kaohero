@@ -74,10 +74,10 @@ window.APP_EXAM_PAPERS['slp-114-2-slp2'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "甲中風後，說話流暢但內容不連貫，無法理解他人的話語，頂多只能複誦一兩個字，也常常說錯字，或自創新詞。甲最有可能患有下列何種失語症？",
+   "q": "甲中風後，說話流暢但內容不連貫，無法理解他人的話語，頂多只能複誦一兩個字，也常常說錯字，或自創新詞。甲最有可能患有下列何種失語症？",
    "o": [
     "跨皮質感覺型失語症（transcortical sensory aphasia）",
-    "布洛卡失語症（Broca's aphasia）",
+    "布洛卡失語症（Broca's aphasia）",
     "傳導型失語症（conduction aphasia）",
     "渥尼克失語症（Wernicke's aphasia）"
    ],

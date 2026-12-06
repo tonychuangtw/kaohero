@@ -821,7 +821,7 @@ window.APP_EXAM_PAPERS['den-110-2-dent1'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "關於管間牙本質（intertubular dentin）中膠原纖維（collagen fibrils）的敘述，下列何者正確？",
+   "q": "關於管間牙本質（intertubular dentin）中膠原纖維（collagen fibrils）的敘述，下列何者正確？",
    "o": [
     "最主要由第三型所構成",
     "主要形成纖維直徑約為50～200 μm",

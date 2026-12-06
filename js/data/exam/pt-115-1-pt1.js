@@ -37,7 +37,7 @@ window.APP_EXAM_PAPERS['pt-115-1-pt1'] = {
    "o": [
     "小多角骨（trapezoid）",
     "楔狀骨（cuneiforms）",
-    "頭狀骨（capitate）",
+    "頭狀骨（capitate）",
     "三角骨（triquetrum）"
    ],
    "a": 1,
@@ -259,7 +259,7 @@ window.APP_EXAM_PAPERS['pt-115-1-pt1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是小腸（small intestine）與大腸（large intestine）同時具有的構造？",
+   "q": "下列何者是小腸（small intestine）與大腸（large intestine）同時具有的構造？",
    "o": [
     "絨毛（villi）",
     "腸腺（intestinal glands）",
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['pt-115-1-pt1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個情況下，肱三頭肌會被拉到最長？",
+   "q": "下列那一個情況下，肱三頭肌會被拉到最長？",
    "o": [
     "肩關節屈曲＋肘關節屈曲",
     "肩關節屈曲＋肘關節伸直",

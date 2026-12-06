@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "西元1994年歐洲與北美共識會議中，關於急性呼吸窘迫症候群（acute respiratory distresssyndrome）的定義，下列何者正確？①PaO2/FiO2＜200 ②胸部X光顯示兩側瀰漫性浸潤 ③急性發作病史 ④排除左心室衰竭 ⑤肺順應性降低",
+   "q": "西元1994年歐洲與北美共識會議中，關於急性呼吸窘迫症候群（acute respiratory distresssyndrome）的定義，下列何者正確？①PaO2/FiO2＜200 ②胸部X光顯示兩側瀰漫性浸潤 ③急性發作病史 ④排除左心室衰竭 ⑤肺順應性降低",
    "o": [
     "①②③④⑤",
     "僅①②③④",
@@ -982,7 +982,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "病人使用高頻率振盪通氣（ high frequency oscillatory ventilation）時，當 FiO2 < 0.7 其動脈血液氣體分析值 PaO2 = 100 mm Hg、PaCO2 = 25 mm Hg，應如何調整？",
+   "q": "病人使用高頻率振盪通氣（ high frequency oscillatory ventilation）時，當 FiO2 < 0.7 其動脈血液氣體分析值 PaO2 = 100 mm Hg、PaCO2 = 25 mm Hg，應如何調整？",
    "o": [
     "增加吸氣時間，降低氧氣濃度",
     "增加流速，增加吸氣時間",
@@ -996,7 +996,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "嚴重胎兒持續性肺高壓（PPHN）的嬰兒當尖峰吸氣壓超過多少 cm H2O 時，建議使用高頻率振盪（high frequency oscillatory ventilation）通氣？",
+   "q": "嚴重胎兒持續性肺高壓（PPHN）的嬰兒當尖峰吸氣壓超過多少 cm H2O 時，建議使用高頻率振盪（high frequency oscillatory ventilation）通氣？",
    "o": [
     "25",
     "35",

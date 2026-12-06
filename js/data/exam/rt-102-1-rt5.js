@@ -643,7 +643,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "有關成人高頻率振盪通氣（HFOV）換氣參數的設定，下列何者可能會造成 air trapping？",
+   "q": "有關成人高頻率振盪通氣（HFOV）換氣參數的設定，下列何者可能會造成 air trapping？",
    "o": [
     "bias flow 50 L/min",
     "bias flow 40 L/min",
@@ -656,7 +656,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt5'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "對於成人使用高頻率振盪通氣（HFOV）初始的設定，下列何者錯誤？",
+   "q": "對於成人使用高頻率振盪通氣（HFOV）初始的設定，下列何者錯誤？",
    "o": [
     "頻率 300 cycles/min",
     "bias flow 30 L/min",
@@ -684,7 +684,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt5'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "成人使用3100B高頻率振盪通氣（high frequency oscillation ventilation），須依照下列何者評估平均氣道壓力設定之適當性？",
+   "q": "成人使用3100B高頻率振盪通氣（high frequency oscillation ventilation），須依照下列何者評估平均氣道壓力設定之適當性？",
    "o": [
     "呼吸次數及 PaCO2",
     "PaCO2 及胸壁起伏",
@@ -726,7 +726,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt5'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "在 surviving sepsis campaign 指引手册中，治療敗血症引起的肺損傷及 ARDS 所使用的呼吸器設定，吸氣末 plateau pressure 應以多少 cm H2O為上限？",
+   "q": "在 surviving sepsis campaign 指引手册中，治療敗血症引起的肺損傷及 ARDS 所使用的呼吸器設定，吸氣末 plateau pressure 應以多少 cm H2O為上限？",
    "o": [
     "40",
     "35",

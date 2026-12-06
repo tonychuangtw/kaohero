@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['nur-111-2-nur4'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "有關兒童罹患後天免疫缺乏症候群（acquired immune deficiency syndrome）的敘述，下列何者不適當？",
+   "q": "有關兒童罹患後天免疫缺乏症候群（acquired immune deficiency syndrome）的敘述，下列何者不適當？",
    "o": [
     "病毒會侵犯輔助 T 細胞，造成兒童後天的免疫缺乏",
     "間質性肺炎是愛滋病兒童最常見的臨床症狀",

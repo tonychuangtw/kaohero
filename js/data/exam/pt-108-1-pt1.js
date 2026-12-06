@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不具有副⿐竇（paranasal sinus）？",
+   "q": "下列何者不具有副鼻竇（paranasal sinus）？",
    "o": [
     "蝶骨（sphenoid bone）",
     "上頜骨（maxillary bone）",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為構成⾜部內側縱⼸（medial longitudinal arch）之基⽯（keystone）？",
+   "q": "下列何者為構成足部內側縱弓（medial longitudinal arch）之基石（keystone）？",
    "o": [
     "跟骨（calcaneus）",
     "骰骨（cuboid）",
@@ -52,7 +52,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
     "位於眼眶內側壁",
     "具有淚窩（lacrimal fossa）",
     "淚腺（lacrimal gland）位於淚窩中",
-    "上⽅、前側及後側分別與額骨、上頜骨及篩骨相接"
+    "上方、前側及後側分別與額骨、上頜骨及篩骨相接"
    ],
    "a": 2,
    "exp": "✅ (C) 淚窩（lacrimal fossa）內含淚囊（lacrimal sac），並非淚腺；淚腺位於眼眶上外側的淚腺窩。\n❌ (A) 淚骨位於眼眶內側壁前部，正確。\n❌ (B) 淚骨具淚窩，容納淚囊，正確。\n❌ (D) 淚骨上方接額骨、前接上頜骨、後接篩骨，正確。\n📚 出處：Gray's Anatomy for Students，眼眶（orbit）與淚器（lacrimal apparatus）"
@@ -63,9 +63,9 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "type": "single",
    "q": "下列關於胸椎（thoracic vertebrae）的敘述，何者錯誤？",
    "o": [
-    "共有⼗⼆個胸椎",
+    "共有十二個胸椎",
     "椎孔（vertebral foramen）呈現圓形",
-    "具有肋骨關節⾯（costal facet）",
+    "具有肋骨關節面（costal facet）",
     "具有橫突孔（transverse foramen）"
    ],
    "a": 3,
@@ -75,11 +75,11 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀塊肌⾁是⼤腿主要的伸肌（major extensor of thigh）？",
+   "q": "下列那一塊肌肉是大腿主要的伸肌（major extensor of thigh）？",
    "o": [
-    "臀⼤肌（gluteus maximus）",
+    "臀大肌（gluteus maximus）",
     "臀中肌（gluteus medius）",
-    "股⽅肌（quadratus femoris）",
+    "股方肌（quadratus femoris）",
     "股直肌（rectus femoris）"
    ],
    "a": 0,
@@ -89,10 +89,10 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀塊肌⾁收縮時，可以使腳做⾜下彎曲（plantar flexion of foot）的動作？",
+   "q": "下列那一塊肌肉收縮時，可以使腳做足下彎曲（plantar flexion of foot）的動作？",
    "o": [
     "腓腸肌（gastrocnemius）",
-    "伸趾⻑肌（extensor digitorum longus）",
+    "伸趾長肌（extensor digitorum longus）",
     "腓第三肌（fibularis tertius）",
     "脛前肌（tibialis anterior）"
    ],
@@ -103,12 +103,12 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "肌⽪神經（musculocutaneous nerve）⽀配下列那⼀條肌⾁？",
+   "q": "肌皮神經（musculocutaneous nerve）支配下列那一條肌肉？",
    "o": [
     "肱肌（brachialis）",
     "橈側屈腕肌（flexor carpi radialis）",
     "旋前圓肌（pronator teres）",
-    "旋前⽅肌（pronator quadratus）"
+    "旋前方肌（pronator quadratus）"
    ],
    "a": 0,
    "exp": "✅ (A) 肌皮神經（musculocutaneous nerve）來自臂神經叢外側索，支配喙肱肌、肱二頭肌與肱肌（brachialis），續為前臂外側皮神經。\n❌ (B) 橈側屈腕肌由正中神經支配。\n❌ (C) 旋前圓肌由正中神經支配。\n❌ (D) 旋前方肌由正中神經骨間前支支配。\n📚 出處：Moore's Clinically Oriented Anatomy，臂神經叢分支與上肢肌肉神經支配"
@@ -117,12 +117,12 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列關於⾃主神經系統（autonomic nervous system）的敘述，何者錯誤？",
+   "q": "下列關於自主神經系統（autonomic nervous system）的敘述，何者錯誤？",
    "o": [
     "屬於臟器運動（visceral motor）神經系統，統合協調腺體分泌與平滑肌收縮等功能",
-    "需要節前與節後神經元（preganglionic and postganglionic neurons）參與，⽅能形成完整的神經傳遞路徑",
-    "所有腺體都有交感神經（sympathetic nerve）與副交感神經（parasympathetic nerve）的⽀配",
-    "分類上屬於周邊神經系統（peripheral nervous system）的⼀個次系統"
+    "需要節前與節後神經元（preganglionic and postganglionic neurons）參與，方能形成完整的神經傳遞路徑",
+    "所有腺體都有交感神經（sympathetic nerve）與副交感神經（parasympathetic nerve）的支配",
+    "分類上屬於周邊神經系統（peripheral nervous system）的一個次系統"
    ],
    "a": 2,
    "exp": "✅ (C) 並非所有腺體均受交感與副交感雙重支配，例如腎上腺髓質僅受交感節前纖維支配，汗腺僅受交感膽鹼性纖維支配。\n❌ (A) 自主神經屬臟器運動系統，調控腺體與平滑肌，正確。\n❌ (B) 由節前與節後神經元構成兩神經元路徑，正確。\n❌ (D) 屬周邊神經系統的一部分，正確。\n📚 出處：Guyton and Hall Textbook of Medical Physiology，自主神經系統"
@@ -131,10 +131,10 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀對腦神經（cranial nerve）受損時，會造成⿐腔黏膜腺體（nasal gland）無法分泌黏液？",
+   "q": "下列那一對腦神經（cranial nerve）受損時，會造成鼻腔黏膜腺體（nasal gland）無法分泌黏液？",
    "o": [
     "嗅神經（olfactory nerve）",
-    "顏⾯神經（facial nerve）",
+    "顏面神經（facial nerve）",
     "三叉神經（trigeminal nerve）",
     "舌咽神經（glossopharyngeal nerve）"
    ],
@@ -145,12 +145,12 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "⼿指碰觸到尖銳物品⽽立刻縮回，是屬於那⼀種反射弧（reflex arc）？",
+   "q": "手指碰觸到尖銳物品而立刻縮回，是屬於那一種反射弧（reflex arc）？",
    "o": [
     "單突觸反射（monosynaptic reflex）",
     "多突觸反射（polysynaptic reflex）",
     "交叉反射（crossed reflex）",
-    "⾃主反射（autonomic reflex）"
+    "自主反射（autonomic reflex）"
    ],
    "a": 1,
    "exp": "✅ (B) 縮手反射由痛覺傳入纖維經中間神經元，再活化屈肌運動神經元，涉及多個突觸，屬多突觸反射。\n❌ (A) 單突觸反射如膝跳反射，僅一個突觸。\n❌ (C) 交叉反射指對側肢體的反應，退縮反射不必然具此特徵。\n❌ (D) 自主反射涉及內臟，本反射屬體運動反射。\n📚 出處：Guyton and Hall Textbook of Medical Physiology，脊髓反射"
@@ -159,10 +159,10 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於連結左、右⼤腦半球（cerebral hemispheres）的神經纖維？",
+   "q": "下列何者屬於連結左、右大腦半球（cerebral hemispheres）的神經纖維？",
    "o": [
     "內囊（internal capsule）",
-    "⼤腦腳（cerebral peduncle）",
+    "大腦腳（cerebral peduncle）",
     "胼胝體（corpus callosum）",
     "放射冠（corona radiata）"
    ],
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列何者的管壁中層（tunica media）內含有⼤量散布在平滑肌之間的彈性蛋⽩（elastin）？",
+   "q": "下列何者的管壁中層（tunica media）內含有大量散布在平滑肌之間的彈性蛋白（elastin）？",
    "o": [
     "主動脈（aorta）",
     "股動脈（femoral artery）",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "肝臟（liver）的⾎液主要由下列何者的分⽀所供應？",
+   "q": "肝臟（liver）的血液主要由下列何者的分支所供應？",
    "o": [
     "腹腔動脈幹（celiac trunk）",
     "腸繫膜上動脈（superior mesenteric artery）",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "聲帶（vocal fold）的後端附著於下列那⼀塊軟骨？",
+   "q": "聲帶（vocal fold）的後端附著於下列那一塊軟骨？",
    "o": [
     "杓狀軟骨（arytenoid cartilage）",
     "環狀軟骨（cricoid cartilage）",
@@ -231,9 +231,9 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "type": "single",
    "q": "下列有關肺臟（lung）的敘述，何者錯誤？",
    "o": [
-    "左肺有⼆葉（lobe），右肺有三葉",
-    "肺⾨（hilum）位在肺臟的內側表⾯（medial surface）",
-    "左肺比右肺略⼤",
+    "左肺有二葉（lobe），右肺有三葉",
+    "肺門（hilum）位在肺臟的內側表面（medial surface）",
+    "左肺比右肺略大",
     "肺尖（apex）位於肺臟的上端"
    ],
    "a": 2,
@@ -243,10 +243,10 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀種腺體的外排泄管的開⼝（opening of excretory duct）數量最多？",
+   "q": "下列那一種腺體的外排泄管的開口（opening of excretory duct）數量最多？",
    "o": [
     "胰臟（pancreas）",
-    "⽿下腺（parotid gland）",
+    "耳下腺（parotid gland）",
     "下頜下腺（submandibular gland）",
     "舌下腺（sublingual gland）"
    ],
@@ -259,9 +259,9 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "type": "single",
    "q": "排便（defecation）時，需要下列何者的收縮（contraction）才能將糞便排出？",
    "o": [
-    "肛⾨外括約肌（external anal sphincter）",
-    "肛⾨內括約肌（internal anal sphincter）",
-    "直腸的肌⾁（musculature of rectum）",
+    "肛門外括約肌（external anal sphincter）",
+    "肛門內括約肌（internal anal sphincter）",
+    "直腸的肌肉（musculature of rectum）",
     "坐骨海綿體肌（ischiocavernosus）"
    ],
    "a": 2,
@@ -273,10 +273,10 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "type": "single",
    "q": "膀胱（urinary bladder）內的尿液由何處進入尿道（urethra）？",
    "o": [
-    "膀胱上⾓（superior angle of bladder）",
-    "膀胱下⾓（inferior angle of bladder）",
-    "膀胱後外側⾓（posterolateral angle of bladder）",
-    "膀胱前⾓（anterior angle of bladder）"
+    "膀胱上角（superior angle of bladder）",
+    "膀胱下角（inferior angle of bladder）",
+    "膀胱後外側角（posterolateral angle of bladder）",
+    "膀胱前角（anterior angle of bladder）"
    ],
    "a": 1,
    "exp": "✅ (B) 膀胱下角（inferior angle）為膀胱最下方，向尿道延伸並與尿道相接，尿液由此處進入尿道。\n❌ (A) 膀胱上角朝上，與臍尿管相接。\n❌ (C) 後外側角為輸尿管進入膀胱處。\n❌ (D) 膀胱前角朝前，鄰恥骨聯合後方。\n📚 出處：Gray's Anatomy for Students，膀胱解剖與尿道出口"
@@ -285,11 +285,11 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "紅⾎球⽣成素（erythropoietin）可由下列何者的細胞製造？",
+   "q": "紅血球生成素（erythropoietin）可由下列何者的細胞製造？",
    "o": [
-    "入球⼩動脈（afferent arteriole）",
-    "腎⼩管（renal tubule）",
-    "腎⼩管間質的結締組織（interstitial connective tissue between the renal tubules）",
+    "入球小動脈（afferent arteriole）",
+    "腎小管（renal tubule）",
+    "腎小管間質的結締組織（interstitial connective tissue between the renal tubules）",
     "集尿管（collecting duct）"
    ],
    "a": 2,
@@ -299,12 +299,12 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "神經傳遞物質⼄醯膽鹼在骨骼肌收縮上扮演的⾓⾊為何？",
+   "q": "神經傳遞物質乙醯膽鹼在骨骼肌收縮上扮演的角色為何？",
    "o": [
-    "打開骨骼肌細胞膜上的鈣離⼦通道，使鈣離⼦進入細胞",
+    "打開骨骼肌細胞膜上的鈣離子通道，使鈣離子進入細胞",
     "誘發骨骼肌的動作電位",
-    "與肌凝蛋⽩結合，⽔解三磷酸腺苷",
-    "與肌動蛋⽩結合，促使細肌絲的滑動"
+    "與肌凝蛋白結合，水解三磷酸腺苷",
+    "與肌動蛋白結合，促使細肌絲的滑動"
    ],
    "a": 1,
    "exp": "✅ (B) 乙醯膽鹼（ACh）由運動神經末梢釋放，與骨骼肌細胞膜（運動終板）上的尼古丁受體結合，使鈉離子內流、細胞膜去極化，進而誘發骨骼肌的動作電位。\n❌ (A) 乙醯膽鹼不直接打開細胞膜上的鈣離子通道；骨骼肌收縮所需的鈣是由肌漿網（sarcoplasmic reticulum）釋放，而非由細胞外經膜通道進入。\n❌ (C) 與肌凝蛋白（myosin）結合並水解 ATP 的是肌凝蛋白本身的 ATPase 活性，非乙醯膽鹼；這是橫橋循環的一部分。\n❌ (D) 與肌動蛋白（actin）結合、促使細肌絲滑動的是肌凝蛋白的橫橋，非乙醯膽鹼。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》神經肌肉接合與興奮－收縮耦合章節"
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "肘關節在屈曲（flexion）幾度時，肱⼆頭肌可產⽣最⼤的⼒量？",
+   "q": "肘關節在屈曲（flexion）幾度時，肱二頭肌可產生最大的力量？",
    "o": [
     "0度",
     "20度",
@@ -327,12 +327,12 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "阻⼒運動訓練中，神經與肌⾁的適應為何？",
+   "q": "阻力運動訓練中，神經與肌肉的適應為何？",
    "o": [
-    "訓練初期（前2週）肌⼒增加的主因是神經上的適應",
-    "訓練後期（6週後）肌⼒增加的主因是肌⾁上的適應",
-    "無論訓練初期或後期，神經與肌⾁的適應等量貢獻肌⼒的增加",
-    "肌⼒在阻⼒運動訓練6週後，達顛峰平原期，無法再增加"
+    "訓練初期（前2週）肌力增加的主因是神經上的適應",
+    "訓練後期（6週後）肌力增加的主因是肌肉上的適應",
+    "無論訓練初期或後期，神經與肌肉的適應等量貢獻肌力的增加",
+    "肌力在阻力運動訓練6週後，達顛峰平原期，無法再增加"
    ],
    "a": 0,
    "exp": "✅ (A) 阻力訓練初期（約前 2 週）肌力快速增加，此時肌肉橫截面積尚未明顯改變，主要來自神經適應，包括運動單位徵召增加、放電頻率提高、同步化及拮抗肌放鬆。\n❌ (B) 訓練後期肌力增加主要來自肌肉肥大（收縮蛋白增加、橫截面積變大），此敘述本身方向正確但題目問「適應」總論，依 ANS 應視為非最佳答案；且選項表述過於含糊不精確。\n❌ (C) 神經與肌肉適應並非在初、後期等量貢獻，初期以神經為主，後期才以肌肉為主。\n❌ (D) 6 週後並未達顛峰平原期，持續訓練肌力仍可再增加。\n📚 出處：運動生理學之阻力訓練的神經與肌肉適應（neural adaptation vs. hypertrophy）"
@@ -341,11 +341,11 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列何激素會促進骨骼肌蛋⽩質的分解？",
+   "q": "下列何激素會促進骨骼肌蛋白質的分解？",
    "o": [
-    "⽣⻑激素",
-    "類胰島素⽣⻑因⼦",
-    "⽪質醇",
+    "生長激素",
+    "類胰島素生長因子",
+    "皮質醇",
     "雌激素"
    ],
    "a": 2,
@@ -355,12 +355,12 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "當⼀條正常的神經軸突（axon）中段接受到刺激時，此動作電位的訊息會往軸突之何處傳遞？",
+   "q": "當一條正常的神經軸突（axon）中段接受到刺激時，此動作電位的訊息會往軸突之何處傳遞？",
    "o": [
-    "僅能往軸突末端（離⼼⽅向）傳送電訊號",
-    "僅能往細胞本體（向⼼⽅向）傳送電訊號",
-    "軸突的向⼼及離⼼⽅向皆會有動作電位之訊號傳送",
-    "軸突中段不可能受外來刺激⽽產⽣興奮，⼀定要從軸丘（axon hillock）才會產⽣動作電位"
+    "僅能往軸突末端（離心方向）傳送電訊號",
+    "僅能往細胞本體（向心方向）傳送電訊號",
+    "軸突的向心及離心方向皆會有動作電位之訊號傳送",
+    "軸突中段不可能受外來刺激而產生興奮，一定要從軸丘（axon hillock）才會產生動作電位"
    ],
    "a": 2,
    "exp": "✅ (C) 軸突中段受刺激時，產生的動作電位會自刺激點沿軸突向其兩側（向心即朝細胞本體、離心即朝軸突末端）雙向傳導，因去極化擴散不受方向限制。\n❌ (A) 不限於僅往軸突末端傳遞，向細胞本體方向同樣可傳導。\n❌ (B) 不限於僅往細胞本體傳遞，向軸突末端方向亦會傳導。\n❌ (D) 軸突中段可受外來刺激興奮，並非只能從軸丘產生動作電位；軸丘僅為生理上自然起始點。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》神經動作電位傳導章節"
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "有關髓鞘軸突的跳躍式傳導（saltatory conduction）具有下列那些特⾊？①增加神經傳導速度 ②放⼤神經訊號強度 ③為軸突保存能量 ④動作電位僅發⽣在蘭⽒結（nodes of Ranvier）",
+   "q": "有關髓鞘軸突的跳躍式傳導（saltatory conduction）具有下列那些特色？①增加神經傳導速度 ②放大神經訊號強度 ③為軸突保存能量 ④動作電位僅發生在蘭氏結（nodes of Ranvier）",
    "o": [
     "僅①②③",
     "僅①③④",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "⾃律神經的神經傳遞物質（neurotransmitters），主要由節後神經元（postganglionic neuron）的那個結構釋放出來？",
+   "q": "自律神經的神經傳遞物質（neurotransmitters），主要由節後神經元（postganglionic neuron）的那個結構釋放出來？",
    "o": [
     "終鈕（terminal buttons）",
     "軸突終末（axon terminals）",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下圖右邊中央的灰⾊菱形會感覺顏⾊較深，其實左右邊中央菱形的顏⾊是⼀樣的。此現象稱為：",
+   "q": "下圖右邊中央的灰色菱形會感覺顏色較深，其實左右邊中央菱形的顏色是一樣的。此現象稱為：",
    "o": [
     "側邊抑制（lateral inhibition）",
     "快速適應（rapidly adapting）",
@@ -412,7 +412,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "王⼩姐到醫院進⾏各項肺容積測量，測量結果顯⽰⽤⼒吸氣吸到不能吸氣時，肺內氣體的總量為5,800 mL；⽤⼒吐氣吐到無法吐氣時，肺內氣體的總量為1,000 mL；在正常吐氣後，肺內還剩1,800 mL；吸氣儲備容積（inspiratory reserve volume）為3,450 mL。王⼩姐正常吸氣開始到吸氣結束的潮氣容積為多少mL？",
+   "q": "王小姐到醫院進行各項肺容積測量，測量結果顯示用力吸氣吸到不能吸氣時，肺內氣體的總量為5,800 mL；用力吐氣吐到無法吐氣時，肺內氣體的總量為1,000 mL；在正常吐氣後，肺內還剩1,800 mL；吸氣儲備容積（inspiratory reserve volume）為3,450 mL。王小姐正常吸氣開始到吸氣結束的潮氣容積為多少mL？",
    "o": [
     "550",
     "500",
@@ -426,12 +426,12 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "張老太太是肺纖維化病⼈，其功能肺餘量（functional residual capacity）與正常⼈相比會如何變化？原因為何？",
+   "q": "張老太太是肺纖維化病人，其功能肺餘量（functional residual capacity）與正常人相比會如何變化？原因為何？",
    "o": [
-    "增加；肋膜間壓（intrapleural pressure）的壓⼒變⼩",
-    "增加；肋膜間壓（intrapleural pressure）的壓⼒變⼤",
-    "減少；肺泡壓（alveolar pressure）與肋膜間壓（intrapleural pressure）的壓⼒差變⼤",
-    "減少；肺泡壓（alveolar pressure）與肋膜間壓（intrapleural pressure）的壓⼒差變⼩"
+    "增加；肋膜間壓（intrapleural pressure）的壓力變小",
+    "增加；肋膜間壓（intrapleural pressure）的壓力變大",
+    "減少；肺泡壓（alveolar pressure）與肋膜間壓（intrapleural pressure）的壓力差變大",
+    "減少；肺泡壓（alveolar pressure）與肋膜間壓（intrapleural pressure）的壓力差變小"
    ],
    "a": 2,
    "exp": "✅ (C) 肺纖維化使肺順應性下降、彈性回縮增加，功能肺餘量（FRC＝ERV＋RV）減少；肺泡壓與肋膜間壓之壓力差（即肺回縮力量）變大，屬限制性肺病之特徵。\n❌ (A) FRC 不會增加，且肋膜間壓變小並非肺纖維化之變化方向。\n❌ (B) FRC 減少而非增加；肺纖維化時肺回縮力增大，肋膜間壓更負（更小），非變大。\n❌ (D) 壓力差是變大而非變小。\n📚 出處：呼吸生理學之限制性肺病肺容積變化；West《Respiratory Physiology》肺順應性章節"
@@ -440,10 +440,10 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為臨床上最常被⽤來測量肺部氣體擴散率（diffusion rate）的氣體？",
+   "q": "下列何者為臨床上最常被用來測量肺部氣體擴散率（diffusion rate）的氣體？",
    "o": [
-    "⼆氧化碳（CO2）",
-    "⼀氧化碳（CO）",
+    "二氧化碳（CO2）",
+    "一氧化碳（CO）",
     "笑氣（N2O）",
     "氮氣（N2）"
    ],
@@ -454,11 +454,11 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "氧氣的氧飽和度（oxygen saturation）主要是在觀察那⼀項⽣理指標？",
+   "q": "氧氣的氧飽和度（oxygen saturation）主要是在觀察那一項生理指標？",
    "o": [
-    "氧氣直接溶解於⾎漿中的量",
-    "氧氣與⾎紅素（hemoglobin）結合量",
-    "氧氣直接溶解於⾎漿及與⾎紅素結合的總量",
+    "氧氣直接溶解於血漿中的量",
+    "氧氣與血紅素（hemoglobin）結合量",
+    "氧氣直接溶解於血漿及與血紅素結合的總量",
     "氣體交換程度"
    ],
    "a": 1,
@@ -468,7 +468,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "迷⾛神經可控制⼼跳，藉末端釋放的⼄醯膽鹼⼤量增加傳導纖維膜對何種離⼦的通透性，使傳導纖維不容易興奮？",
+   "q": "迷走神經可控制心跳，藉末端釋放的乙醯膽鹼大量增加傳導纖維膜對何種離子的通透性，使傳導纖維不容易興奮？",
    "o": [
     "鈉",
     "鈣",
@@ -482,12 +482,12 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "如果把每⼀類型的⾎管分別排在⼀起，有關總截⾯積⼤⼩的排序，下列何者正確？",
+   "q": "如果把每一類型的血管分別排在一起，有關總截面積大小的排序，下列何者正確？",
    "o": [
-    "微靜脈（venules）＞微⾎管（capillaries）＞微動脈（arterioles）＞⼩的動脈（small arteries）",
-    "微動脈（arterioles）＞微⾎管（capillaries）＞微靜脈（venules）＞⼩的動脈（small arteries）",
-    "微⾎管（capillaries）＞微靜脈（venules）＞微動脈（arterioles）＞⼩的靜脈（small veins）",
-    "微⾎管（capillaries）＞微靜脈（venules）＞⼩的靜脈（small veins）＞微動脈（arterioles）"
+    "微靜脈（venules）＞微血管（capillaries）＞微動脈（arterioles）＞小的動脈（small arteries）",
+    "微動脈（arterioles）＞微血管（capillaries）＞微靜脈（venules）＞小的動脈（small arteries）",
+    "微血管（capillaries）＞微靜脈（venules）＞微動脈（arterioles）＞小的靜脈（small veins）",
+    "微血管（capillaries）＞微靜脈（venules）＞小的靜脈（small veins）＞微動脈（arterioles）"
    ],
    "a": 3,
    "exp": "✅ (D) 血管總截面積以微血管最大（因數目龐大且分支出許多微血管），其次為微靜脈、小靜脈，小的動脈總截面積最小，故排序為微血管＞微靜脈＞小靜脈＞微動脈。\n❌ (A) 微靜脈總截面積小於微血管，且排序起點錯誤。\n❌ (B) 微動脈之總截面積最小，不應排首位。\n❌ (C) 微血管＞微靜脈方向正確，但小靜脈總截面積大於微動脈，選項順序錯誤。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》血管順應性與截面積章節"
@@ -496,12 +496,12 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是維持⼈體⾎壓穩定的快速急性作⽤？",
+   "q": "下列何者不是維持人體血壓穩定的快速急性作用？",
    "o": [
-    "壓⼒感受器回饋機制",
-    "中樞神經系統缺⾎性機制",
+    "壓力感受器回饋機制",
+    "中樞神經系統缺血性機制",
     "化學感受器機制",
-    "腎素－⾎管收縮素－醛固酮系統"
+    "腎素－血管收縮素－醛固酮系統"
    ],
    "a": 3,
    "exp": "✅ (D) 腎素－血管收縮素－醛固酮系統（RAAS）屬較慢、需數小時至數日的長期血壓調控，不屬於快速急性作用。\n❌ (A) 壓力感受器回饋是數秒內作用的快速急性機制。\n❌ (B) 中樞神經系統缺血性機制為急性血壓調控，缺血時交感大量放電使血壓急升。\n❌ (C) 化學感受器機制亦屬快速急性之血壓調控。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》動脈壓調節之急性與長期機制章節"
@@ -510,7 +510,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "直接作⽤於⼼臟冠狀⾎流的神經傳導物質包括下列那幾項？①⼄醯膽鹼 ②多巴胺 ③腎上腺素④Gamma-胺基丁酸（GABA）",
+   "q": "直接作用於心臟冠狀血流的神經傳導物質包括下列那幾項？①乙醯膽鹼 ②多巴胺 ③腎上腺素④Gamma-胺基丁酸（GABA）",
    "o": [
     "僅①③",
     "僅①④",
@@ -524,11 +524,11 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "呆⼩症（cretins）形成的原因為何？",
+   "q": "呆小症（cretins）形成的原因為何？",
    "o": [
-    "幼年時期⽣⻑激素（growth hormone）分泌過少",
+    "幼年時期生長激素（growth hormone）分泌過少",
     "幼年時期甲狀腺激素（thyroid hormone）分泌過少",
-    "成年時期⽣⻑激素（growth hormone）分泌過少",
+    "成年時期生長激素（growth hormone）分泌過少",
     "成年時期甲狀腺激素（thyroid hormone）分泌過少"
    ],
    "a": 1,
@@ -540,10 +540,10 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "type": "single",
    "q": "有關恆定（homeostasis）與內在環境（internal environment）的穩定及維持，下列何者錯誤？",
    "o": [
-    "是由美國⽣理學家Walter Cannon所論述",
+    "是由美國生理學家Walter Cannon所論述",
     "此內在環境指的就是細胞內液（intracellular fluid）",
-    "⼤部分恆定控制靠負回饋（negative feedback），正回饋（positive feedback）有時會導致惡性循環與死亡",
-    "適應控制（adaptive control）是⼀種更複雜的恆定控制，其調節的校正甚⾄可以發⽣在下次的動作"
+    "大部分恆定控制靠負回饋（negative feedback），正回饋（positive feedback）有時會導致惡性循環與死亡",
+    "適應控制（adaptive control）是一種更複雜的恆定控制，其調節的校正甚至可以發生在下次的動作"
    ],
    "a": 1,
    "exp": "✅ (B) 內在環境（internal environment）指的是細胞外液（extracellular fluid），而非細胞內液，故本敘述錯誤。\n❌ (A) 恆定觀念由美國生理學家 Walter Cannon 所倡導，敘述正確。\n❌ (C) 大部分恆定控制靠負回饋，正回饋有時導致惡性循環與死亡，敘述正確。\n❌ (D) 適應控制（adaptive control）為較複雜之恆定控制，校正甚至可發生於下次動作，敘述正確。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》恆定與細胞外液章節"
@@ -552,7 +552,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列何種經細胞膜的運輸⽅式不需要能量，但需要有攜帶體蛋⽩質（carrier protein）？",
+   "q": "下列何種經細胞膜的運輸方式不需要能量，但需要有攜帶體蛋白質（carrier protein）？",
    "o": [
     "擴散（diffusion）",
     "促進擴散（facilitated diffusion）",
@@ -566,12 +566,12 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "有關禁食時維持⾎液葡萄糖濃度之敘述，下列何者錯誤？",
+   "q": "有關禁食時維持血液葡萄糖濃度之敘述，下列何者錯誤？",
    "o": [
-    "肝臟是禁食時維持⾎糖濃度的主要器官",
-    "禁食時會刺激腎上腺⽪質分泌⼤量的糖⽪質固醇（glucocorticoids）",
-    "是藉由醣質新⽣作⽤（glyconeogenesis），將儲存的肝醣分解成葡萄糖，以供腦部及紅⾎球使⽤",
-    "禁食時⾝體可由胺基酸及三酸⽢油脂來轉變合成葡萄糖"
+    "肝臟是禁食時維持血糖濃度的主要器官",
+    "禁食時會刺激腎上腺皮質分泌大量的糖皮質固醇（glucocorticoids）",
+    "是藉由醣質新生作用（glyconeogenesis），將儲存的肝醣分解成葡萄糖，以供腦部及紅血球使用",
+    "禁食時身體可由胺基酸及三酸甘油脂來轉變合成葡萄糖"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤在於醣質新生（glyconeogenesis）是指由非醣類前驅物（如胺基酸、甘油、乳酸）合成葡萄糖，而將儲存的肝醣分解成葡萄糖的過程稱為肝醣分解（glycogenolysis），非醣質新生。\n❌ (A) 肝臟是禁食時維持血糖的主要器官（肝醣分解與糖質新生），敘述正確。\n❌ (B) 禁食（尤其長期）會刺激腎上腺皮質分泌糖皮質固醇，促進糖質新生，敘述正確。\n❌ (D) 禁食時可由胺基酸及甘油（來自三酸甘油脂）轉變成葡萄糖，敘述正確。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》禁食代謝與糖質新生章節"
@@ -580,7 +580,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "簡單的⽣物⼒學分析中，要完整地描述⼀個向量，所需要的因⼦包含下列何者？①作⽤點 ②強度 ③⽅向 ④空間⽅位",
+   "q": "簡單的生物力學分析中，要完整地描述一個向量，所需要的因子包含下列何者？①作用點 ②強度 ③方向 ④空間方位",
    "o": [
     "僅①②",
     "僅②③",
@@ -594,7 +594,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列那些結締組織屬於肌⾁纖維中的被動並聯彈性成分（parallel elastic components）？①肌腱 ②肌外膜（epimysium） ③肌束膜（perimysium） ④肌內膜（endomysium）",
+   "q": "下列那些結締組織屬於肌肉纖維中的被動並聯彈性成分（parallel elastic components）？①肌腱 ②肌外膜（epimysium） ③肌束膜（perimysium） ④肌內膜（endomysium）",
    "o": [
     "僅①",
     "僅③④",
@@ -608,7 +608,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "韌帶依其應⼒－應變關係（stress-strain relationship），其應⼒由⼩到⼤的應變進程依序為何？",
+   "q": "韌帶依其應力－應變關係（stress-strain relationship），其應力由小到大的應變進程依序為何？",
    "o": [
     "彈性應變、最終破壞點、塑性應變、屈服點（yield point）",
     "彈性應變、塑性應變、屈服點（yield point）、最終破壞點",
@@ -622,7 +622,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "有關典型肌⾁的⻑度－張⼒關係之敘述，下列何者錯誤？①肌⾁⻑度從休息⻑度縮短時，被動張⼒不變 ②肌⾁⻑度從休息⻑度增⻑時，肌張⼒總和會先些微增加，然後再降低，爾後快速增加 ③當主動張⼒⼤於被動張⼒後，肌張⼒總和快速增加",
+   "q": "有關典型肌肉的長度－張力關係之敘述，下列何者錯誤？①肌肉長度從休息長度縮短時，被動張力不變 ②肌肉長度從休息長度增長時，肌張力總和會先些微增加，然後再降低，爾後快速增加 ③當主動張力大於被動張力後，肌張力總和快速增加",
    "o": [
     "僅①③",
     "僅②③",
@@ -636,7 +636,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "在額狀平⾯上肩部正常外展⾄180度時，肩胛胸廓關節（scapulothoracic joint）需要向上旋轉60度，其中胸鎖關節（sternoclavicular joint）與肩鎖關節（acromioclavicular joint）的貢獻⾓度分別為何？",
+   "q": "在額狀平面上肩部正常外展至180度時，肩胛胸廓關節（scapulothoracic joint）需要向上旋轉60度，其中胸鎖關節（sternoclavicular joint）與肩鎖關節（acromioclavicular joint）的貢獻角度分別為何？",
    "o": [
     "上舉10度、向上旋轉50度",
     "上舉50度、向上旋轉10度",
@@ -650,12 +650,12 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "有關三⾓纖維軟骨複合體（triangular fibrocartilage complex）功能的敘述，下列何者錯誤？",
+   "q": "有關三角纖維軟骨複合體（triangular fibrocartilage complex）功能的敘述，下列何者錯誤？",
    "o": [
     "遠橈尺關節（distal radio-ulnar joint）的主要穩定者",
-    "增強腕關節橈側⼒量",
-    "形成橈腕關節凹⾯部分的延伸",
-    "轉移從⼿部到前臂的部分壓⼒"
+    "增強腕關節橈側力量",
+    "形成橈腕關節凹面部分的延伸",
+    "轉移從手部到前臂的部分壓力"
    ],
    "a": 1,
    "exp": "✅ (B) 三角纖維軟骨複合體位於腕部尺側，主要功能是穩定遠橈尺關節、延伸橈腕關節凹面並分散傳遞至前臂的壓力，並無「增強腕關節橈側力量」的功能，故本項錯誤。\n❌ (A) TFCC 是遠橈尺關節的主要穩定構造，敘述正確。\n❌ (C) TFCC 構成橈腕關節凹面的尺側延伸，敘述正確。\n❌ (D) TFCC 可吸收並轉移手部傳來的部分壓力，敘述正確。\n📚 出處：手部生物力學，三角纖維軟骨複合體（TFCC）之解剖與功能"
@@ -664,7 +664,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "⼿部蚓狀肌（lumbricals）的主要功能為何？",
+   "q": "手部蚓狀肌（lumbricals）的主要功能為何？",
    "o": [
     "同時屈曲掌指關節和指間關節",
     "同時伸直掌指關節和指間關節",
@@ -678,11 +678,11 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "伏地挺⾝時，肘關節伸直後的加強動作（push-up plus）進⼀步將胸廓抬離地板，主要訓練到下列那個肌⾁？",
+   "q": "伏地挺身時，肘關節伸直後的加強動作（push-up plus）進一步將胸廓抬離地板，主要訓練到下列那個肌肉？",
    "o": [
     "前鋸肌",
-    "中斜⽅肌",
-    "下斜⽅肌",
+    "中斜方肌",
+    "下斜方肌",
     "菱形肌"
    ],
    "a": 0,
@@ -692,7 +692,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列有關肱橈肌之敘述，何者正確？①受橈神經⽀配 ②屬於雙關節肌⾁ ③能由表⾯直接觸摸 ④近端起源⾃肱骨外上髁嵴",
+   "q": "下列有關肱橈肌之敘述，何者正確？①受橈神經支配 ②屬於雙關節肌肉 ③能由表面直接觸摸 ④近端起源自肱骨外上髁嵴",
    "o": [
     "僅①③④",
     "僅②③④",
@@ -706,7 +706,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "⼿腕在下列那⼀個腕關節位置下，有最⼤抓握⼒？",
+   "q": "手腕在下列那一個腕關節位置下，有最大抓握力？",
    "o": [
     "屈曲60度",
     "屈曲0度",
@@ -720,12 +720,12 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "下列那些肌⾁與肩胛骨的下沉（depression）無關？",
+   "q": "下列那些肌肉與肩胛骨的下沉（depression）無關？",
    "o": [
-    "下斜⽅肌",
+    "下斜方肌",
     "闊背肌",
-    "胸⼩肌",
-    "腰⽅肌"
+    "胸小肌",
+    "腰方肌"
    ],
    "a": 3,
    "exp": "✅ (D) 腰方肌（quadratus lumborum）附著於髂骨與腰椎，主要作用為腰椎側屈與骨盆上提，並不直接參與肩胛骨下沉，與肩胛骨下沉無關。\n❌ (A) 下斜方肌是肩胛骨下沉的主要肌肉之一，與下沉直接相關。\n❌ (B) 闊背肌附著於肱骨並經由收縮使肩胛骨下壓、內收，參與肩胛骨下沉。\n❌ (C) 胸小肌收縮會使肩胛骨前傾與下壓，參與肩胛骨下沉機制。\n📚 出處：Kendall, Muscles: Testing and Function，肩胛骨運動與肌肉動作章節"
@@ -734,10 +734,10 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "那⼀條肌⾁收縮可以造成前臂的旋後動作?",
+   "q": "那一條肌肉收縮可以造成前臂的旋後動作?",
    "o": [
     "肱肌",
-    "肱⼆頭肌",
+    "肱二頭肌",
     "肱三頭肌",
     "肘後肌"
    ],
@@ -748,7 +748,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "髖關節被動外轉時，下列那些構造會被牽拉⾄緊繃？①下關節囊（inferior capsule） ②髂股韌帶（iliofemoral ligament） ③坐股韌帶（ischiofemoral ligament） ④恥骨韌帶（pubofemoral ligament）",
+   "q": "髖關節被動外轉時，下列那些構造會被牽拉至緊繃？①下關節囊（inferior capsule） ②髂股韌帶（iliofemoral ligament） ③坐股韌帶（ischiofemoral ligament） ④恥骨韌帶（pubofemoral ligament）",
    "o": [
     "僅②④",
     "僅①③",
@@ -776,12 +776,12 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "仰臥起坐時，下列肌⾁的作⽤敘述，何者錯誤？",
+   "q": "仰臥起坐時，下列肌肉的作用敘述，何者錯誤？",
    "o": [
-    "頸部屈肌及腹肌向⼼收縮啟動動作",
-    "直到肩膀離開床⾯之後，頸部屈肌及腹肌維持等⻑收縮",
-    "直到肩膀離開床⾯之後，腰⼤肌變成主要的動作肌",
-    "若是腹肌⼒氣夠強，腰⼤肌就會把腰椎過度伸展"
+    "頸部屈肌及腹肌向心收縮啟動動作",
+    "直到肩膀離開床面之後，頸部屈肌及腹肌維持等長收縮",
+    "直到肩膀離開床面之後，腰大肌變成主要的動作肌",
+    "若是腹肌力氣夠強，腰大肌就會把腰椎過度伸展"
    ],
    "a": 3,
    "exp": "✅ (D) 仰臥起坐中，腹肌力氣不足時腰大肌才會代償使腰椎過度前凸；若腹肌夠強會與腰大肌共同穩定腰椎，不會造成過度伸展，故此敘述錯誤。\n❌ (A) 起始階段頸部屈肌與腹肌確實以向心收縮啟動動作，敘述正確。\n❌ (B) 肩膀離床後腹肌等長收縮穩定軀幹，敘述正確。\n❌ (C) 肩離床後腰大肌逐漸成為主要動作肌以完成軀幹上抬，敘述正確。\n📚 出處：Kendall, Muscles: Testing and Function，腹部肌群與仰臥起坐動作分析章節"
@@ -793,9 +793,9 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "q": "下列何者與髕骨的穩定度最不相關？",
    "o": [
     "髕韌帶",
-    "外側⽀持帶",
+    "外側支持帶",
     "股內側肌",
-    "後⼗字韌帶"
+    "後十字韌帶"
    ],
    "a": 3,
    "exp": "✅ (D) 後十字韌帶主要限制脛骨後移，位於膝關節後方，對髕骨在股骨溝內的前後、內外穩定幾乎沒有直接貢獻，與髕骨穩定度最不相關。\n❌ (A) 髕韌帶連接髕骨下緣與脛骨粗隆，是維持髕骨位置的重要構造。\n❌ (B) 外側支持帶提供髕骨外側穩定，防止過度內移或外移。\n❌ (C) 股內側肌（尤其VMO）收縮時向內拉髕骨，是動態穩定髕骨的關鍵肌肉。\n📚 出處：Norkin & Levangie, Joint Structure and Function，膝關節（髕骨穩定構造）章節"
@@ -804,12 +804,12 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "膝關節可以⽤四連桿（four-bar linkage）的模型來解釋其在⽮狀⾯的關節⾯相對運動，此模型的建立是基於下列何種現象？",
+   "q": "膝關節可以用四連桿（four-bar linkage）的模型來解釋其在矢狀面的關節面相對運動，此模型的建立是基於下列何種現象？",
    "o": [
-    "膝關節有4條重要的韌帶共同引導關節⾯動作",
-    "前後⼗字韌帶會限制住脛骨產⽣過⼤的前後與內外位移",
-    "前後⼗字韌帶在膝關節動作過程中，⻑度變化不⼤",
-    "內外副韌帶會限制住脛骨相對股骨在冠狀⾯的動作"
+    "膝關節有4條重要的韌帶共同引導關節面動作",
+    "前後十字韌帶會限制住脛骨產生過大的前後與內外位移",
+    "前後十字韌帶在膝關節動作過程中，長度變化不大",
+    "內外副韌帶會限制住脛骨相對股骨在冠狀面的動作"
    ],
    "a": 2,
    "exp": "✅ (C) 膝關節四連桿（four-bar linkage）模型建立於前後十字韌帶在整個膝屈伸過程中長度變化不大（近似等長），使股骨與脛骨形成一連動系統，帶動關節面滾動與滑動。\n❌ (A) 四連桿不是因為有四條韌帶，而是由股骨、脛骨與前後十字韌帶所構成的連桿幾何。\n❌ (B) 限制前後與內外位移是十字韌帶的功能，但並非建立四連桿模型所依據的關鍵現象。\n❌ (D) 內外副韌帶限制冠狀面動作，與矢狀面四連桿模型的建立無直接關係。\n📚 出處：Norkin & Levangie, Joint Structure and Function，膝關節生物力學（四連桿模型）章節"
@@ -818,10 +818,10 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "當右⾜固定⽀撐於地⾯，以右腳為軸⼼腳，下列何者不是控制脛骨相對股骨過度外轉的肌⾁？",
+   "q": "當右足固定支撐於地面，以右腳為軸心腳，下列何者不是控制脛骨相對股骨過度外轉的肌肉？",
    "o": [
     "股薄肌",
-    "股⼆頭肌短頭",
+    "股二頭肌短頭",
     "縫匠肌",
     "膕肌"
    ],
@@ -834,10 +834,10 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "type": "single",
    "q": "有關黃韌帶的敘述，下列何者正確？",
    "o": [
-    "含有⼤量的淡黃⾊膠原蛋⽩",
-    "附著於相鄰上下節脊椎椎板（lamina）的後表⾯",
-    "可產⽣約35%的阻⼒，以限制軀幹過度往後伸展",
-    "對於骨突關節囊（apophyseal joint capsules）有保護作⽤"
+    "含有大量的淡黃色膠原蛋白",
+    "附著於相鄰上下節脊椎椎板（lamina）的後表面",
+    "可產生約35%的阻力，以限制軀幹過度往後伸展",
+    "對於骨突關節囊（apophyseal joint capsules）有保護作用"
    ],
    "a": 3,
    "exp": "✅ (D) 黃韌帶（ligamentum flavum）連結相鄰椎板，富含彈性纖維，可限制軀幹過度前彎並保護骨突關節囊（apophyseal joint capsules），故(D)正確。\n❌ (A) 黃韌帶主要成分為彈性蛋白而非淡黃色膠原蛋白，其黃色來自彈性纖維。\n❌ (B) 黃韌帶附著於相鄰椎板的後表面與前表面之間，正確描述應為連結上下椎板，而非僅止於後表面。\n❌ (C) 黃韌帶主要限制軀幹過度前彎（屈曲），而非往後伸展，且阻力比例敘述不符。\n📚 出處：Moore's Clinically Oriented Anatomy，脊椎韌帶（ligamentum flavum）章節"
@@ -846,7 +846,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列那些肌⾁附著於薦椎上，收縮時可以增加薦髂關節（sacroiliac joints）的穩定？①股⼆頭肌 ②梨狀肌③臀⼤肌 ④腰多裂肌",
+   "q": "下列那些肌肉附著於薦椎上，收縮時可以增加薦髂關節（sacroiliac joints）的穩定？①股二頭肌 ②梨狀肌③臀大肌 ④腰多裂肌",
    "o": [
     "僅①②③",
     "僅②③④",
@@ -860,12 +860,12 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀條肌⾁收縮可直接增加腹內壓？",
+   "q": "下列那一條肌肉收縮可直接增加腹內壓？",
    "o": [
     "多裂肌",
     "腹直肌",
-    "腰⽅肌",
-    "腰⼤肌"
+    "腰方肌",
+    "腰大肌"
    ],
    "a": 1,
    "exp": "✅ (B) 腹直肌位於腹壁前側，收縮時將胸廓與骨盆相互拉近、壓縮腹腔內容物，可直接增加腹內壓（如咳嗽、用力解便時）。\n❌ (A) 多裂肌屬脊椎深層穩定肌，主要負責節段間穩定與伸展，非直接增壓。\n❌ (C) 腰方肌主要在側彎與穩定腰椎，對腹內壓貢獻非直接。\n❌ (D) 腰大肌主要為髖屈曲與腰椎穩定，不直接增加腹內壓。\n📚 出處：Kisner & Colby, Therapeutic Exercise，軀幹穩定與腹內壓機轉章節；Netter's Atlas of Human Anatomy，腹壁肌肉功能"
@@ -874,12 +874,12 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "鞠躬動作過程中，有關抗重⼒肌⾁作⽤的敘述，下列何者正確？",
+   "q": "鞠躬動作過程中，有關抗重力肌肉作用的敘述，下列何者正確？",
    "o": [
-    "豎棘肌向⼼收縮，髖伸肌離⼼收縮",
-    "豎棘肌向⼼收縮，髖伸肌向⼼收縮",
-    "豎棘肌離⼼收縮，髖伸肌離⼼收縮",
-    "豎棘肌離⼼收縮，髖伸肌向⼼收縮"
+    "豎棘肌向心收縮，髖伸肌離心收縮",
+    "豎棘肌向心收縮，髖伸肌向心收縮",
+    "豎棘肌離心收縮，髖伸肌離心收縮",
+    "豎棘肌離心收縮，髖伸肌向心收縮"
    ],
    "a": 2,
    "exp": "✅ (C) 鞠躬是軀幹前彎的動作，豎棘肌等背伸肌群需離心收縮以控制身體前傾速度；髖伸肌（臀大肌、腿後肌）亦同時離心收縮，控制骨盆前傾與髖屈曲，故兩者皆為離心。\n❌ (A) 豎棘肌離心而非向心，髖伸肌亦為離心。\n❌ (B) 兩者皆非向心收縮。\n❌ (D) 髖伸肌實際為離心收縮以控制動作，非向心。\n📚 出處：Kisner & Colby, Therapeutic Exercise，離心收縮與功能性動作控制章節"
@@ -904,10 +904,10 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "type": "single",
    "q": "有關脊椎韌帶的功能敘述，下列何者錯誤？",
    "o": [
-    "前縱韌帶（anterior longitudinal ligament）：限制⾝體向後伸直",
-    "黃韌帶（ligament flavum）：⾝體向前彎曲時會放鬆",
-    "後縱韌帶（posterior longitudinal ligament）：⾝體向後伸直時放鬆",
-    "椎間韌帶（interspinous ligaments）：限制⾝體向前彎曲"
+    "前縱韌帶（anterior longitudinal ligament）：限制身體向後伸直",
+    "黃韌帶（ligament flavum）：身體向前彎曲時會放鬆",
+    "後縱韌帶（posterior longitudinal ligament）：身體向後伸直時放鬆",
+    "椎間韌帶（interspinous ligaments）：限制身體向前彎曲"
    ],
    "a": 1,
    "exp": "✅ (B) 黃韌帶位於椎板之間、富含彈性纖維，身體前彎（屈曲）時會被拉長而處於緊繃（張力增加）狀態，並非放鬆，故敘述錯誤。\n❌ (A) 前縱韌帶位於椎體前緣，後伸時被拉緊，可限制後伸，敘述正確。\n❌ (C) 後縱韌帶位於椎體後緣，後伸時相對放鬆，敘述正確。\n❌ (D) 棘間韌帶連接棘突之間，前彎時被拉緊而限制屈曲，敘述正確。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，脊椎韌帶功能章節"
@@ -916,7 +916,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "有關兒童乘坐安全座椅，受到安全氣囊傷害的敘述 ，下列何者正確？①坐前座，⾯向前最容易造成胸椎的傷害 ②坐前座，⾯向後最容易造成頭顱的傷害 ③低速撞擊時，坐前座的兒童亦可能受到安全氣囊傷害",
+   "q": "有關兒童乘坐安全座椅，受到安全氣囊傷害的敘述 ，下列何者正確？①坐前座，面向前最容易造成胸椎的傷害 ②坐前座，面向後最容易造成頭顱的傷害 ③低速撞擊時，坐前座的兒童亦可能受到安全氣囊傷害",
    "o": [
     "僅①②",
     "僅①③",
@@ -944,7 +944,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "王先⽣有右側臀中肌無⼒的情況，因此在觀察他的步態最容易出現那種情況？",
+   "q": "王先生有右側臀中肌無力的情況，因此在觀察他的步態最容易出現那種情況？",
    "o": [
     "在右側站立中期，左側骨盆與髖關節往下掉",
     "在左側站立中期，右側骨盆與髖關節往下掉",
@@ -958,7 +958,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "⾛路時⼤腿內收肌群較活躍的時期為下列那兩期？①初接觸期 ②站立中期 ③擺盪前期 ④初擺盪期",
+   "q": "走路時大腿內收肌群較活躍的時期為下列那兩期？①初接觸期 ②站立中期 ③擺盪前期 ④初擺盪期",
    "o": [
     "僅①④",
     "僅②③",
@@ -975,9 +975,9 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "q": "有關好的姿勢描述，下列何者錯誤？",
    "o": [
     "花最少能量維持的姿勢",
-    "關節⾯摩擦最⼩的狀態",
+    "關節面摩擦最小的狀態",
     "需要有好的協調性來維持",
-    "必須要有⾜夠的柔軟度才能達成"
+    "必須要有足夠的柔軟度才能達成"
    ],
    "a": 0,
    "exp": "✅ (A) 好的姿勢並非以最少能量維持為唯一標準，因姿勢受個體結構、習慣與環境影響，僅強調耗能最少是以偏概全，故此敘述錯誤。\n❌ (B) 良好姿勢確實使關節面受力均勻、摩擦最小，敘述正確。\n❌ (C) 需良好神經肌肉協調以維持，敘述正確。\n❌ (D) 需足夠柔軟度以達成理想排列，敘述正確。\n📚 出處：Kisner & Colby, Therapeutic Exercise，姿勢與排列評估章節"
@@ -986,12 +986,12 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "常⾒因膝關節問題⽽導致的步態異常，下列敘述何者錯誤？",
+   "q": "常見因膝關節問題而導致的步態異常，下列敘述何者錯誤？",
    "o": [
-    "股四頭肌肌⼒不⾜，會導致承重期過度膝屈曲",
+    "股四頭肌肌力不足，會導致承重期過度膝屈曲",
     "前側膝關節疼痛，會導致患側腳承重期時間縮短",
-    "膝關節⻑期無活動，會導致膝關節伸直攣縮，進⽽在擺盪期缺乏膝屈曲",
-    "股四頭肌肌⼒不⾜，會導致承重期軀幹前傾，將重⼒移近膝關節以減少股四頭肌負擔"
+    "膝關節長期無活動，會導致膝關節伸直攣縮，進而在擺盪期缺乏膝屈曲",
+    "股四頭肌肌力不足，會導致承重期軀幹前傾，將重力移近膝關節以減少股四頭肌負擔"
    ],
    "a": 0,
    "exp": "✅ (A) 股四頭肌無力時，承重期無法對抗膝屈曲力矩，但不會直接導致「過度膝屈曲」；反而是為避免膝屈曲而出現膝反屈或軀幹前傾等代償，故此敘述錯誤。\n❌ (B) 前側膝痛會使患者縮短患側承重期以減少疼痛，敘述正確。\n❌ (C) 長期不活動造成膝伸直攣縮，擺盪期缺乏膝屈曲，敘述正確。\n❌ (D) 股四頭肌無力時以軀幹前傾使重力線靠近膝關節、減少股四頭肌力矩需求，敘述正確。\n📚 出處：Perry & Burnfield, Gait Analysis，膝關節相關步態異常章節"
@@ -1000,12 +1000,12 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "相較於⾛路，有關跑步的敘述，下列何者錯誤？",
+   "q": "相較於走路，有關跑步的敘述，下列何者錯誤？",
    "o": [
-    "⾜部著地時，膝關節屈曲⾓度較⼤，有助於減少下肢承受的衝擊⼒",
-    "⽀撐⾯積較⼩，骨盆往⽀撐腳側移，造成功能性內翻",
-    "兩者皆有明顯的雙腳⽀撐期",
-    "在⽀撐期時肌⾁活動強度較⼤"
+    "足部著地時，膝關節屈曲角度較大，有助於減少下肢承受的衝擊力",
+    "支撐面積較小，骨盆往支撐腳側移，造成功能性內翻",
+    "兩者皆有明顯的雙腳支撐期",
+    "在支撐期時肌肉活動強度較大"
    ],
    "a": 2,
    "exp": "✅ (C) 跑步時並無雙腳支撐期，而是有雙腳騰空期（flight phase），與走路有明顯雙腳支撐期不同，故此敘述錯誤。\n❌ (A) 跑步著地時膝屈曲角度較大以吸收衝擊，敘述正確。\n❌ (B) 支撐面積小、骨盆向支撐腳偏移，產生功能性內翻，敘述正確。\n❌ (D) 跑步支撐期肌肉活動強度大於走路，敘述正確。\n📚 出處：Perry & Burnfield, Gait Analysis: Normal and Pathological Function，跑步步態章節"
@@ -1014,7 +1014,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "正常⾏⾛步態中的站立末期，脛股關節⾯上的內外接觸點連線為下圖中那⼀條？",
+   "q": "正常行走步態中的站立末期，脛股關節面上的內外接觸點連線為下圖中那一條？",
    "o": [
     "①",
     "②",
@@ -1029,7 +1029,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "⾏⾛與跑步時，站立前期中膝關節彎曲⾓度由⼩到⼤排列順序為何？①慢⾛ ②⾃然速度⾏⾛ ③快⾛④跑步",
+   "q": "行走與跑步時，站立前期中膝關節彎曲角度由小到大排列順序為何？①慢走 ②自然速度行走 ③快走④跑步",
    "o": [
     "①②③④",
     "④③②①",
@@ -1043,11 +1043,11 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下圖為網球正⼿拍的擊球動作過程，由準備期（preparation phase, 圖1→3）到加速期（acceleration phase,圖4→5）到隨勢期（follow-through phase, 圖6），下列敘述何者錯誤？",
+   "q": "下圖為網球正手拍的擊球動作過程，由準備期（preparation phase, 圖1→3）到加速期（acceleration phase,圖4→5）到隨勢期（follow-through phase, 圖6），下列敘述何者錯誤？",
    "o": [
-    "相較於加速期，準備期的肌⾁活動比較低",
-    "加速期的肩關節主要動作是⽔平內收，作⽤肌包括胸⼤肌和前鋸肌",
-    "在加速期，肱三頭肌必須等⻑收縮，以保持肘關節伸直的動作",
+    "相較於加速期，準備期的肌肉活動比較低",
+    "加速期的肩關節主要動作是水平內收，作用肌包括胸大肌和前鋸肌",
+    "在加速期，肱三頭肌必須等長收縮，以保持肘關節伸直的動作",
     "在隨勢期，棘下肌需活化"
    ],
    "a": 2,
@@ -1060,10 +1060,10 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "type": "single",
    "q": "組成骨骼的主要成分中，不包括下列何種物質？",
    "o": [
-    "⽔",
-    "蛋⽩多醣（proteoglycans）",
-    "彈⼒蛋⽩（elastin）",
-    "第⼀型膠原蛋⽩（Type I collagen）"
+    "水",
+    "蛋白多醣（proteoglycans）",
+    "彈力蛋白（elastin）",
+    "第一型膠原蛋白（Type I collagen）"
    ],
    "a": 2,
    "exp": "✅ (C) 骨骼有機成分主要為第一型膠原蛋白（約90%），另有少量蛋白多醣與水，彈力蛋白（elastin）並非骨骼主要成分。\n❌ (A) 水為骨骼重要成分，約占20～25%。\n❌ (B) 蛋白多醣為骨骼有機基質成分之一。\n❌ (D) 第一型膠原蛋白為骨骼最主要的有機成分。\n📚 出處：Nordic Textbook of Orthopaedics 或骨科生物力學教材，骨骼組成章節"
@@ -1072,7 +1072,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "下列那些結構內，⼤部分的膠原纖維排列⽅式是具有規則性？①肌腱 ②韌帶 ③關節軟骨的深層 ④關節軟骨的中間層",
+   "q": "下列那些結構內，大部分的膠原纖維排列方式是具有規則性？①肌腱 ②韌帶 ③關節軟骨的深層 ④關節軟骨的中間層",
    "o": [
     "僅①②",
     "僅③④",
@@ -1088,10 +1088,10 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "type": "single",
    "q": "有關肌腱與韌帶之敘述，下列何者錯誤？",
    "o": [
-    "老化會造成肌腱與韌帶之張⼒強度下降",
-    "類固醇使⽤會造成肌腱與韌帶所能承受的最⼤負荷下降",
-    "韌帶中膠原纖維排列較肌腱平⾏，以利承受較⾼的單⼀⽅向張⼒",
-    "肌腱與韌帶的黏彈特性，使其在增加受⼒速率時，得以增加強度與剛性"
+    "老化會造成肌腱與韌帶之張力強度下降",
+    "類固醇使用會造成肌腱與韌帶所能承受的最大負荷下降",
+    "韌帶中膠原纖維排列較肌腱平行，以利承受較高的單一方向張力",
+    "肌腱與韌帶的黏彈特性，使其在增加受力速率時，得以增加強度與剛性"
    ],
    "a": 2,
    "exp": "✅ (C) 韌帶的膠原纖維排列較肌腱不規則（較多交織），以承受多方向張力；肌腱排列較平行以承受單一方向張力，故此敘述錯誤。\n❌ (A) 老化使肌腱與韌帶張力強度下降，敘述正確。\n❌ (B) 類固醇會降低肌腱與韌帶最大負荷，敘述正確。\n❌ (D) 黏彈特性使受力速率增加時強度與剛性增加，敘述正確。\n📚 出處：Nordin & Frankel, Basic Biomechanics of the Musculoskeletal System，肌腱與韌帶生物力學章節"
@@ -1102,10 +1102,10 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "type": "single",
    "q": "有關髖關節的敘述，下列何者錯誤？",
    "o": [
-    "正常股骨頸傾斜⾓（angle of inclination）約為125度",
-    "股骨前傾⾓（anteversion）過⼤容易造成腳趾朝外",
-    "股骨頸傾斜⾓（angle of inclination）過⼤稱為髖外翻（coxa valga）",
-    "正常股骨前傾⾓（anteversion）約為15度"
+    "正常股骨頸傾斜角（angle of inclination）約為125度",
+    "股骨前傾角（anteversion）過大容易造成腳趾朝外",
+    "股骨頸傾斜角（angle of inclination）過大稱為髖外翻（coxa valga）",
+    "正常股骨前傾角（anteversion）約為15度"
    ],
    "a": 1,
    "exp": "✅ (B) 股骨前傾角過大代表股骨頸相對股骨髁過度向前扭轉，會造成腳趾朝內（toe-in），而非朝外，故此敘述錯誤。\n❌ (A) 正常股骨頸傾斜角約125度，敘述正確。\n❌ (C) 傾斜角過大稱髖外翻（coxa valga），敘述正確。\n❌ (D) 正常股骨前傾角約15度，敘述正確。\n📚 出處：Neumann, Kinesiology of the Musculoskeletal System，髖關節結構與股骨角度章節"
@@ -1114,11 +1114,11 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "膝關節彎曲⾓度60度時的旋轉穩定度測試結果如下圖，其中鬆弛度曲線所形成的迴圈被稱為甚麼？",
+   "q": "膝關節彎曲角度60度時的旋轉穩定度測試結果如下圖，其中鬆弛度曲線所形成的迴圈被稱為甚麼？",
    "o": [
     "潛變（creep）",
     "遲滯（hysteresis）",
-    "應⼒鬆弛（stress-relaxation）",
+    "應力鬆弛（stress-relaxation）",
     "塑性（plasticity）"
    ],
    "a": 1,
@@ -1129,7 +1129,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "承上題，該鬆弛度曲線代表周圍組織呈現何種⼒學特性？",
+   "q": "承上題，該鬆弛度曲線代表周圍組織呈現何種力學特性？",
    "o": [
     "彈性（elasticity）",
     "塑性（plasticity）",

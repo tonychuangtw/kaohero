@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt4'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列何種病毒最可能引發咽喉結膜熱（pharyngoconjunctival fever）？",
+   "q": "下列何種病毒最可能引發咽喉結膜熱（pharyngoconjunctival fever）？",
    "o": [
     "Human herpesvirus 7",
     "Epstein-Barr virus",
@@ -929,10 +929,10 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt4'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "有關經血液傳染的肝炎病毒之敘述，下列何者錯誤？",
+   "q": "有關經血液傳染的肝炎病毒之敘述，下列何者錯誤？",
    "o": [
     "HBV與HCV都是經血液傳染的肝炎病毒",
-    "目前都不易以細胞培養方式分離",
+    "目前都不易以細胞培養方式分離",
     "都可能會產生慢性感染",
     "HCV表面抗原（S antigen）陽性表示是帶原者"
    ],

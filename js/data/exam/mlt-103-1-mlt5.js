@@ -510,7 +510,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt5'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是新型隱球菌的檢查方法？",
+   "q": "下列何者是新型隱球菌的檢查方法？",
    "o": [
     "Pap染色法",
     "Cryptococcus抗原凝集法",

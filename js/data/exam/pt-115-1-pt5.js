@@ -1135,7 +1135,7 @@ window.APP_EXAM_PAPERS['pt-115-1-pt5'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "訓練一膝下截肢（transtibial amputation）患者使用義肢行走時，發現在義肢側的步態承重期（loadingresponse phase），其膝關節的動作不穩定，甚至會出現膝過度屈曲（excessive knee flexion）的現象，下列何者較不可能？",
+   "q": "訓練一膝下截肢（transtibial amputation）患者使用義肢行走時，發現在義肢側的步態承重期（loadingresponse phase），其膝關節的動作不穩定，甚至會出現膝過度屈曲（excessive knee flexion）的現象，下列何者較不可能？",
    "o": [
     "髖伸肌無力",
     "膝伸肌無力",

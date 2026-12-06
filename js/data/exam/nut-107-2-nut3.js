@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['nut-107-2-nut3'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "第 1 型糖尿病患若血糖控制不佳時，關於可能出現的併發症，下列何者錯誤？",
+   "q": "第 1 型糖尿病患若血糖控制不佳時，關於可能出現的併發症，下列何者錯誤？",
    "o": [
     "hyperglycemia",
     "DKA（diabetic ketoacidosis）",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['nut-107-2-nut3'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列何者無法刺激胰臟 β 細胞分泌胰島素？",
+   "q": "下列何者無法刺激胰臟 β 細胞分泌胰島素？",
    "o": [
     "biguanide",
     "glinides",

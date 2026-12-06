@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為Proteus mirabilis的⽣化試驗結果？",
+   "q": "下列何者為Proteus mirabilis的生化試驗結果？",
    "o": [
     "ONPG (＋)",
     "phenylalanine deaminase (＋)",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Urea breath test主要⽤於診斷下列何種細菌之感染？",
+   "q": "Urea breath test主要用於診斷下列何種細菌之感染？",
    "o": [
     "Campylobacter coli",
     "Helicobacter pylori",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列那個細菌天⽣具有⾃環境中獲取DNA的能⼒？",
+   "q": "下列那個細菌天生具有自環境中獲取DNA的能力？",
    "o": [
     "Escherichia coli",
     "Neisseria gonorrhoeae",
@@ -120,7 +120,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "可利⽤lactose的細菌，通常也可利⽤下列那⼀種醣類？",
+   "q": "可利用lactose的細菌，通常也可利用下列那一種醣類？",
    "o": [
     "glucose",
     "mannose",
@@ -134,7 +134,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Voges-Proskauer（VP）反應是⽤於偵測下列那⼀個細菌代謝產物？",
+   "q": "Voges-Proskauer（VP）反應是用於偵測下列那一個細菌代謝產物？",
    "o": [
     "lactic acid",
     "alcohol",
@@ -148,7 +148,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是⼈類⼝腔對抗致病菌的主要保護機制？",
+   "q": "下列何者不是人類口腔對抗致病菌的主要保護機制？",
    "o": [
     "IgG",
     "saliva",
@@ -162,7 +162,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可幫助抗酸染⾊（acid-fast stain）？①加熱 ②介⾯活性劑 ③強酸 ④強鹼",
+   "q": "下列何者可幫助抗酸染色（acid-fast stain）？①加熱 ②介面活性劑 ③強酸 ④強鹼",
    "o": [
     "①②",
     "①③",
@@ -176,7 +176,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "細菌抗藥基因可透過下列幾種⽅式傳播？①plasmid transformation ②plasmid conjugation ③transduction",
+   "q": "細菌抗藥基因可透過下列幾種方式傳播？①plasmid transformation ②plasmid conjugation ③transduction",
    "o": [
     "僅①②",
     "僅②③",
@@ -190,7 +190,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列何者⽤於衡量細菌的致病⼒？①致病所需菌量 ②⽣⻑速度 ③疾病嚴重程度 ④染⾊結果",
+   "q": "下列何者用於衡量細菌的致病力？①致病所需菌量 ②生長速度 ③疾病嚴重程度 ④染色結果",
    "o": [
     "①③",
     "①②③",
@@ -204,12 +204,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "關於實驗室⽣物安全分級的敘述，下列何者正確？",
+   "q": "關於實驗室生物安全分級的敘述，下列何者正確？",
    "o": [
-    "實驗室⽣物安全分級共分為三級",
-    "第⼀級⽣物安全實驗室適於操作最危險的微⽣物",
-    "Mycobacterium tuberculosis 的藥敏檢驗應於第⼆級⽣物安全實驗室操作",
-    "Coxiella burnetii的檢驗應於第三級⽣物安全實驗室操作"
+    "實驗室生物安全分級共分為三級",
+    "第一級生物安全實驗室適於操作最危險的微生物",
+    "Mycobacterium tuberculosis 的藥敏檢驗應於第二級生物安全實驗室操作",
+    "Coxiella burnetii的檢驗應於第三級生物安全實驗室操作"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：Coxiella burnetii 具高度傳染性，可經氣膠傳播引起 Q 熱，依規定其培養與檢驗須於第三級生物安全實驗室（BSL-3）操作。\n❌ (A) 生物安全分級依風險分為四級（BSL-1 至 BSL-4），並非三級。\n❌ (B) 第一級生物安全實驗室僅適於操作對人無致病性或極低風險之微生物，最危險者須 BSL-4。\n❌ (C) Mycobacterium tuberculosis 具氣膠傳播風險，其培養與藥敏試驗須於第三級（BSL-3）實驗室操作，非第二級。\n📚 出處：衛生福利部疾病管制署「實驗室生物安全規範」；Murray, Medical Microbiology「Laboratory Safety」章節。"
@@ -218,9 +218,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是細菌線⽑（fimbriae）的主要功能？",
+   "q": "下列何者是細菌線毛（fimbriae）的主要功能？",
    "o": [
-    "環境或宿主表⾯的附著",
+    "環境或宿主表面的附著",
     "運動性",
     "抗藥性",
     "遺傳物質的交換"
@@ -234,9 +234,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "type": "single",
    "q": "下列關於Bacillus cereus之敘述，何者正確？",
    "o": [
-    "在綿⽺⾎⾎液瓊脂培養基上通常呈現不溶⾎",
+    "在綿羊血血液瓊脂培養基上通常呈現不溶血",
     "沒有運動性",
-    "Medusa head常被⽤來形容其菌體型態",
+    "Medusa head常被用來形容其菌體型態",
     "卵磷脂酶（lecithinase）為陽性反應"
    ],
    "a": 3,
@@ -246,7 +246,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列何種⽅法可⽤以區別staphylococcus與streptococcus？",
+   "q": "下列何種方法可用以區別staphylococcus與streptococcus？",
    "o": [
     "catalase",
     "urease",
@@ -260,7 +260,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "已知某菌染⾊結果為⾰蘭⽒陽性球菌，⽽bile-esculin與6.5％NaCl試驗結果如圖，此菌較可能為：",
+   "q": "已知某菌染色結果為革蘭氏陽性球菌，而bile-esculin與6.5％NaCl試驗結果如圖，此菌較可能為：",
    "o": [
     "Streptococcus bovis",
     "Streptococcus pyogenes",
@@ -274,12 +274,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列何種特性可⽤以區別staphylococcus 與micrococcus？",
+   "q": "下列何種特性可用以區別staphylococcus 與micrococcus？",
    "o": [
     "catalase",
     "對lysostaphin之感受性",
     "運動性",
-    "產孢⼦與否"
+    "產孢子與否"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：Staphylococcus 對 lysostaphin 敏感（lysostaphin 可水解其細胞壁胜肽交聯），Micrococcus 則具抗性；此為兩屬革蘭氏陽性球菌區別之關鍵試驗。\n❌ (A) 兩屬皆為 catalase 陽性，無法藉此區別。\n❌ (C) 兩屬通常皆無運動性，不能作為區別依據。\n❌ (D) 兩屬皆不產孢子，無法藉產孢區別。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology「Lysostaphin Susceptibility」；革蘭氏陽性球菌鑑定流程。"
@@ -292,8 +292,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "o": [
     "細胞壁含有分枝酸（mycolic acid）",
     "對lysozyme通常有抗性",
-    "在厭氧環境比⼤氣環境中⽣⻑更好",
-    "在Sabouraud dextrose agar亦可以⽣⻑"
+    "在厭氧環境比大氣環境中生長更好",
+    "在Sabouraud dextrose agar亦可以生長"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：Nocardia 為需氧菌，於大氣環境（含 CO2）生長良好，在厭氧環境下生長不佳，故「厭氧環境比大氣環境生長更好」之敘述錯誤。\n❌ (A) Nocardia 細胞壁含分枝酸（mycolic acid），故具部分抗酸性，敘述正確。\n❌ (B) Nocardia 對 lysozyme 通常有抗性，敘述正確。\n❌ (D) Nocardia 可在 Sabouraud dextrose agar 生長，故實驗室須注意與黴菌區別，敘述正確。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology「Nocardia 屬」；Murray 課本 Nocardia 章節。"
@@ -302,9 +302,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是鏈球菌對quinolones產⽣抗藥性的原因？",
+   "q": "下列何者不是鏈球菌對quinolones產生抗藥性的原因？",
    "o": [
-    "產⽣⽔解酵素",
+    "產生水解酵素",
     "DNA gyrase突變",
     "efflux pump增加",
     "DNA topoisomerase突變"
@@ -331,7 +331,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可經產道造成新⽣兒感染？",
+   "q": "下列何者可經產道造成新生兒感染？",
    "o": [
     "group A streptococcus",
     "group B streptococcus",
@@ -347,8 +347,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "type": "single",
    "q": "有關凝固酶試驗之敘述，下列何者錯誤？",
    "o": [
-    "可⽤於鑑定Staphylococcus aureus",
-    "以試管法反應時間需2～4⼩時",
+    "可用於鑑定Staphylococcus aureus",
+    "以試管法反應時間需2～4小時",
     "乳膠凝集法可測free form之凝固酶",
     "乳膠凝集法反應時間只需2分鐘"
    ],
@@ -373,7 +373,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列何種⽣化反應可以區分Escherichia coli與Edwardsiella tarda？",
+   "q": "下列何種生化反應可以區分Escherichia coli與Edwardsiella tarda？",
    "o": [
     "indole test",
     "H2S",
@@ -429,10 +429,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列何種微⽣物 oxidase（氧化酶）反應與其他三者不同？",
+   "q": "下列何種微生物 oxidase（氧化酶）反應與其他三者不同？",
    "o": [
-    "鮑⽒不動桿菌（Acinetobacter baumannii）",
-    "親⽔性產氣單胞菌（Aeromonas hydrophila）",
+    "鮑氏不動桿菌（Acinetobacter baumannii）",
+    "親水性產氣單胞菌（Aeromonas hydrophila）",
     "類志賀鄰單胞菌（Plesiomonas shigelloides）",
     "空腸曲狀桿菌（Campylobacter jejuni）"
    ],
@@ -445,10 +445,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "type": "single",
    "q": "有關Neisseria meningitidis之敘述，下列何者正確？",
    "o": [
-    "無法在sheep blood agar上⽣⻑",
-    "⽬前臨床上較常⾒之⾎清型為A，B，C，Y，W-135等五型",
-    "無法利⽤maltose",
-    "無法利⽤glucose"
+    "無法在sheep blood agar上生長",
+    "目前臨床上較常見之血清型為A，B，C，Y，W-135等五型",
+    "無法利用maltose",
+    "無法利用glucose"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：Neisseria meningitidis 目前臨床上重要且常見的血清型包括 A、B、C、Y、W-135 等五型，疫苗亦針對這些血清型開發。\n❌ (A) N. meningitidis 可在 sheep blood agar（巧克力、含血培養基）上生長，並非無法生長。\n❌ (C) N. meningitidis 可利用 maltose 產酸，此為與 N. gonorrhoeae 區別的重要特徵。\n❌ (D) N. meningitidis 可利用 glucose 產酸，正確，並非無法利用。\n📚 出處：臨床微生物學「Neisseria meningitidis 血清型與醣類利用」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Neisseria 章節。"
@@ -457,12 +457,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Shigella dysenteriae可⽤下列何種碳⽔化合物的發酵與否與其他Shigella spp.區分？",
+   "q": "Shigella dysenteriae可用下列何種碳水化合物的發酵與否與其他Shigella spp.區分？",
    "o": [
     "葡萄糖（glucose）",
     "乳糖（lactose）",
-    "⽢露醇（mannitol）",
-    "⽊蜜糖（xylose）"
+    "甘露醇（mannitol）",
+    "木蜜糖（xylose）"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：Shigella dysenteriae 不發酵 mannitol（mannitol 陰性），而其他 Shigella spp.（如 S. flexneri、S. sonnei、S. boydii）多為 mannitol 陽性，故可利用 mannitol 發酵與否來區分 S. dysenteriae。\n❌ (A) 所有 Shigella 皆發酵 glucose（均為陽性），無法區分。\n❌ (B) Shigella 屬皆不發酵 lactose（乳糖陰性），無法區分。\n❌ (D) Shigella 屬皆不發酵 xylose，無法以此區分。\n📚 出處：臨床微生物學「Shigella 菌種生化鑑定：mannitol 區別 S. dysenteriae」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Shigella 章節。"
@@ -471,12 +471,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列何種細菌在TSI agar中會產⽣hydrogen sulfide（H2S）？",
+   "q": "下列何種細菌在TSI agar中會產生hydrogen sulfide（H2S）？",
    "o": [
-    "遲鈍愛德華⽒菌（Edwardsiella tarda）",
-    "宋內志賀⽒桿菌（Shigella sonnei）",
-    "摩根⽒桿菌（Morganella morganii）",
-    "柯⽒檸檬酸桿菌（Citrobacter koseri）"
+    "遲鈍愛德華氏菌（Edwardsiella tarda）",
+    "宋內志賀氏桿菌（Shigella sonnei）",
+    "摩根氏桿菌（Morganella morganii）",
+    "柯氏檸檬酸桿菌（Citrobacter koseri）"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：Edwardsiella tarda 在 TSI agar 中可產生 H2S，培養基中因 H2S 與鐵離子作用形成黑色硫化鐵沉澱，故呈 H2S 陽性。\n❌ (B) Shigella sonnei 不產 H2S，TSI 中不會有黑色沉澱。\n❌ (C) Morganella morganii 不產 H2S，TSI 呈斜面紅、底黃。\n❌ (D) Citrobacter koseri 雖偶可產少量 H2S，但並非典型陽性，且相對於 E. tarda 其 H2S 產生能力弱；一般腸內菌表格中 E. tarda 為明確 H2S 陽性菌。\n📚 出處：臨床微生物學「TSI agar H2S 反應：Edwardsiella tarda 為 H2S 陽性之腸內菌」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Enterobacteriaceae 章節。"
@@ -485,11 +485,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列何種⾰蘭⽒陰性菌在XLD培養基中呈現下圖之菌落型態？",
+   "q": "下列何種革蘭氏陰性菌在XLD培養基中呈現下圖之菌落型態？",
    "o": [
-    "傷寒沙⾨⽒桿菌（Salmonella Typhi）",
-    "沙雷⽒黏質桿菌（Serratia marcescens）",
-    "宋內志賀⽒桿菌（Shigella sonnei）",
+    "傷寒沙門氏桿菌（Salmonella Typhi）",
+    "沙雷氏黏質桿菌（Serratia marcescens）",
+    "宋內志賀氏桿菌（Shigella sonnei）",
     "奇異變形桿菌（Proteus mirabilis）"
    ],
    "a": 0,
@@ -500,12 +500,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列何種特性可以區別⼤腸桿菌（E. coli）與創傷弧菌（Vibrio vulnificus）？",
+   "q": "下列何種特性可以區別大腸桿菌（E. coli）與創傷弧菌（Vibrio vulnificus）？",
    "o": [
     "發酵乳糖",
     "氧化酶（oxidase）",
     "indole",
-    "⿃氨酸脫羧酶（ornithine decarboxylase）"
+    "鳥氨酸脫羧酶（ornithine decarboxylase）"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：E. coli 為氧化酶陰性，Vibrio vulnificus 為氧化酶陽性，故氧化酶試驗可區分兩者。\n❌ (A) 兩者皆可發酵乳糖（V. vulnificus 多數乳糖陽性），無法用以區分。\n❌ (C) 兩者 indole 皆為陽性，不能區分。\n❌ (D) 兩者 ornithine decarboxylase 通常皆為陽性，無法據以區分。\n📚 出處：臨床微生物學「氧化酶試驗區別 E. coli 與 Vibrio 屬」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Vibrio 章節。"
@@ -514,7 +514,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "下列何者培養基所含的指⽰劑與鑑定Neisseria spp.所⽤之CTA培養基的指⽰劑相同？",
+   "q": "下列何者培養基所含的指示劑與鑑定Neisseria spp.所用之CTA培養基的指示劑相同？",
    "o": [
     "ornithine decarboxylase medium",
     "Simmon’s citrate medium",
@@ -528,11 +528,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "感染奇異變形桿菌（Proteus mirabilis）容易造成患者腎結⽯，與該菌具有下列何者酵素有密切關係？",
+   "q": "感染奇異變形桿菌（Proteus mirabilis）容易造成患者腎結石，與該菌具有下列何者酵素有密切關係？",
    "o": [
     "卵磷脂酶（lecithinase）",
     "尿素酶（urease）",
-    "精胺酸雙⽔解酶（arginine dihydrolase）",
+    "精胺酸雙水解酶（arginine dihydrolase）",
     "離氨酸脫羧酶（lysine decarboxylase）"
    ],
    "a": 1,
@@ -544,9 +544,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "type": "single",
    "q": "下列何種細菌在36℃具運動性？",
    "o": [
-    "肺炎克雷伯⽒菌（Klebsiella pneumoniae）",
+    "肺炎克雷伯氏菌（Klebsiella pneumoniae）",
     "傷寒桿菌（Salmonella Typhi）",
-    "宋內志賀⽒桿菌（Shigella sonnei）",
+    "宋內志賀氏桿菌（Shigella sonnei）",
     "耶爾森結腸炎桿菌（Yersinia enterocolitica）"
    ],
    "a": 1,
@@ -556,12 +556,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列何種細菌可產⽣靈菌紅素（prodogiosin），且對於D-sorbitol具陽性反應？",
+   "q": "下列何種細菌可產生靈菌紅素（prodogiosin），且對於D-sorbitol具陽性反應？",
    "o": [
-    "克雷伯⽒肺炎桿菌（Klebsiella pneumoniae）",
+    "克雷伯氏肺炎桿菌（Klebsiella pneumoniae）",
     "綠膿桿菌（Pseudomonas aeruginosa）",
-    "⼤腸桿菌O157:H7（E. coli O157:H7）",
-    "沙雷⽒黏質桿菌（Serratia marcescens）"
+    "大腸桿菌O157:H7（E. coli O157:H7）",
+    "沙雷氏黏質桿菌（Serratia marcescens）"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：Serratia marcescens 可產生靈菌紅素（prodigiosin），呈紅色菌落，且對 D-sorbitol 具陽性反應，此為其鑑別特徵之一。\n❌ (A) Klebsiella pneumoniae 不產 prodigiosin，且 sorbitol 反應多為陽性但顏色非紅色。\n❌ (B) Pseudomonas aeruginosa 產生綠膿菌素（pyocyanin）而呈藍綠色，並非 prodigiosin。\n❌ (C) E. coli O157:H7 不發酵 sorbitol（sorbitol 陰性），亦不產 prodigiosin。\n📚 出處：臨床微生物學「Serratia marcescens 產生 prodigiosin」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Serratia 章節。"
@@ -588,7 +588,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "o": [
     "砂眼－由A、B、Ba、C亞型引起",
     "oculogenital infection－由L1、L2、L3亞型引起",
-    "花柳性淋巴⾁芽腫－由D、E、F、G、H、I、J、K八種亞型引起",
+    "花柳性淋巴肉芽腫－由D、E、F、G、H、I、J、K八種亞型引起",
     "鸚鵡熱－A、B、C亞型引起"
    ],
    "a": 0,
@@ -600,9 +600,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "type": "single",
    "q": "有關Chlymydophila pneumoniae的敘述，下列何者錯誤？",
    "o": [
-    "只有⼀種⾎清型TWAR",
+    "只有一種血清型TWAR",
     "其elementary body呈現梨形",
-    "與⼼⾎管疾病的發⽣可能有關",
+    "與心血管疾病的發生可能有關",
     "可引起鸚鵡熱"
    ],
    "a": 3,
@@ -626,7 +626,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "化療病患合併嚴重系統感染，較常⾒的厭氧菌感染為：",
+   "q": "化療病患合併嚴重系統感染，較常見的厭氧菌感染為：",
    "o": [
     "Fusobacterium nucleatum",
     "Clostridium difficile",
@@ -668,7 +668,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "以分⼦檢測法偵測糞便中的Clostridium difficile，主要是檢測下列何種毒性基因？",
+   "q": "以分子檢測法偵測糞便中的Clostridium difficile，主要是檢測下列何種毒性基因？",
    "o": [
     "GDH",
     "tcdB",
@@ -682,12 +682,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列何種⽅法不適合⽤來檢測螺旋菌？",
+   "q": "下列何種方法不適合用來檢測螺旋菌？",
    "o": [
     "暗視野顯微鏡",
-    "⾎清免疫法",
-    "分⼦檢測法",
-    "⾰蘭⽒染⾊法"
+    "血清免疫法",
+    "分子檢測法",
+    "革蘭氏染色法"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：螺旋菌（如 Treponema、Borrelia、Leptospira）菌體細長且不易被革蘭氏染色或一般染料著色，革蘭氏染色不適合用來檢測螺旋菌。\n❌ (A) 暗視野顯微鏡可直接觀察螺旋菌的形態與運動，適合檢測。\n❌ (B) 血清免疫法（如 RPR、TPHA、VDRL）為梅毒螺旋菌常用檢測方法。\n❌ (C) 分子檢測法（PCR）可用於偵測螺旋菌核酸，靈敏度佳。\n📚 出處：臨床微生物學「螺旋體（Spirochetes）」章節；Mahon & Lehman, Textbook of Diagnostic Microbiology, Spirochetes 章。"
@@ -698,7 +698,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "type": "single",
    "q": "下列何者為黴漿菌的關節液檢體傳送條件？",
    "o": [
-    "1⼩時內以4℃條件運送",
+    "1小時內以4℃條件運送",
     "加絕對酒精保存室溫運送",
     "加入penicillin類藥物的選擇性培養基",
     "加入L-cysteine及hemin的選擇性培養基"
@@ -710,7 +710,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "⾦黃⾊葡萄球菌（Staphylococcus aureus）可藉由獲得何種抗藥基因，對oxacillin產⽣抗藥性？",
+   "q": "金黃色葡萄球菌（Staphylococcus aureus）可藉由獲得何種抗藥基因，對oxacillin產生抗藥性？",
    "o": [
     "fosA",
     "ermA",
@@ -724,12 +724,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "培養真菌時使⽤Rice medium，有助於達到下列何種⽬的？",
+   "q": "培養真菌時使用Rice medium，有助於達到下列何種目的？",
    "o": [
     "可區別Microsporum canis及Microsporum audouinii",
     "含有polysorbate 80會抑制Candida albicans形成chlamydospore",
-    "營養豐富，所有真菌均可⽣⻑良好",
-    "適合進⾏真菌之藥物感受性試驗"
+    "營養豐富，所有真菌均可生長良好",
+    "適合進行真菌之藥物感受性試驗"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：Rice medium（米飯培養基）可用於觀察 Microsporum canis 與 Microsporum audouinii 的色素與孢子產生差異，有助於此二菌種的鑑別。\n❌ (B) 含有 polysorbate 80 的培養基為用於誘導白色念珠菌產生厚膜孢子（chlamydospore）的配方，非 Rice medium 之目的。\n❌ (C) Rice medium 為營養較簡單之培養基，並非所有真菌皆能生長良好。\n❌ (D) Rice medium 不用於藥物感受性試驗，抗真菌藥敏多用 RPMI 等培養基。\n📚 出處：臨床微生物學「真菌鑑定培養基」章節；Mahon & Lehman, Textbook of Diagnostic Microbiology, Mycology 章。"
@@ -738,7 +738,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列何種抗⽣素的作⽤機制為抑制topoisomerase II（DNA gyrase）的功能？",
+   "q": "下列何種抗生素的作用機制為抑制topoisomerase II（DNA gyrase）的功能？",
    "o": [
     "ciprofloxacin",
     "vancomycin",
@@ -752,10 +752,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "引起⽪膚真菌病（dermatophytosis）的Trichophyton、Microsporum及Epidermophyton菌屬具有下列何種共同特性？",
+   "q": "引起皮膚真菌病（dermatophytosis）的Trichophyton、Microsporum及Epidermophyton菌屬具有下列何種共同特性？",
    "o": [
-    "嗜⾼溫（thermophilic）",
-    "嗜⾓質素（keratinophilic）",
+    "嗜高溫（thermophilic）",
+    "嗜角質素（keratinophilic）",
     "雙形性（dimorphic）",
     "嗜脂性（lipophilic）"
    ],
@@ -766,7 +766,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "當兩種抗⽣素合併使⽤的效能⼤於分別使⽤，稱之為：",
+   "q": "當兩種抗生素合併使用的效能大於分別使用，稱之為：",
    "o": [
     "相加效應（additive effect）",
     "加乘效應（synergistic effect）",
@@ -780,7 +780,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "下列何種抗⽣素屬於抑制細菌⽣⻑的抑菌劑（bacteriostatic agent）？",
+   "q": "下列何種抗生素屬於抑制細菌生長的抑菌劑（bacteriostatic agent）？",
    "o": [
     "vancomycin",
     "daptomycin",
@@ -794,7 +794,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列何種抗⽣素不常⽤於治療肺結核桿菌（Mycobacterium tuberculosis）的感染？",
+   "q": "下列何種抗生素不常用於治療肺結核桿菌（Mycobacterium tuberculosis）的感染？",
    "o": [
     "streptomycin",
     "rifampin",
@@ -808,7 +808,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "下列何種抗⽣素的殺菌機制是透過破壞細菌的細胞膜？",
+   "q": "下列何種抗生素的殺菌機制是透過破壞細菌的細胞膜？",
    "o": [
     "vancomycin",
     "colistin",
@@ -824,7 +824,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "在紙錠擴散法（disk diffusion method）中，測定enterococci的何種抗⽣素需培養24⼩時？",
+   "q": "在紙錠擴散法（disk diffusion method）中，測定enterococci的何種抗生素需培養24小時？",
    "o": [
     "rifampin",
     "ciprofloxacin",
@@ -852,7 +852,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "厭氧菌對下列何種抗⽣素具有天然抗性（intrinsic resistance）？",
+   "q": "厭氧菌對下列何種抗生素具有天然抗性（intrinsic resistance）？",
    "o": [
     "kanamycin",
     "penicillin",
@@ -866,7 +866,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列何種⽅法可輔助判斷⼄型鏈球菌（group B streptococcus）是否具有誘導型clindamycin抗藥性？",
+   "q": "下列何種方法可輔助判斷乙型鏈球菌（group B streptococcus）是否具有誘導型clindamycin抗藥性？",
    "o": [
     "modified Hodge test",
     "Drigalski agar test",
@@ -880,11 +880,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "有關百⽇咳患者之檢體採集與培養，下列何者正確？",
+   "q": "有關百日咳患者之檢體採集與培養，下列何者正確？",
    "o": [
-    "使⽤棉棒拭⼦採集，因為內含的脂肪酸對菌體⽣⻑有益",
+    "使用棉棒拭子採集，因為內含的脂肪酸對菌體生長有益",
     "採集喉部檢體",
-    "採集⿐咽部檢體",
+    "採集鼻咽部檢體",
     "接種於MacConkey agar"
    ],
    "a": 2,
@@ -908,7 +908,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是幽⾨桿菌（Helicobacter pylori）之毒⼒（virulence）相關基因？",
+   "q": "下列何者不是幽門桿菌（Helicobacter pylori）之毒力（virulence）相關基因？",
    "o": [
     "vacA",
     "cagA",
@@ -922,7 +922,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列何菌最常引起孩童中⽿炎（otitis media）？",
+   "q": "下列何菌最常引起孩童中耳炎（otitis media）？",
    "o": [
     "Streptococcus pneumoniae",
     "Streptococcus agalactiae",
@@ -938,10 +938,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "type": "single",
    "q": "下列關於Propionibacterium acnes之敘述，何者錯誤？",
    "o": [
-    "⼈體⽪膚常在菌，常造成⾎液培養之污染",
-    "厭氧⾰蘭⽒陰性不產孢桿菌",
-    "可引起⽪膚的痤瘡（acne）",
-    "可引起亞急性⼼內膜炎（subacute bacterial endocarditis）"
+    "人體皮膚常在菌，常造成血液培養之污染",
+    "厭氧革蘭氏陰性不產孢桿菌",
+    "可引起皮膚的痤瘡（acne）",
+    "可引起亞急性心內膜炎（subacute bacterial endocarditis）"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：Propionibacterium acnes（現稱 Cutibacterium acnes）為革蘭氏陽性、厭氧、不產孢的棒狀桿菌，選項(B)誤寫成革蘭氏陰性。\n❌ (A) 其為人體皮膚與毛囊常在菌，血液培養或術後檢體極易因皮膚菌叢污染而長出，臨床上常視為污染菌。\n❌ (C) 與痤瘡（acne）相關，因毛囊阻塞時其脂解酵素與發炎反應造成病灶。\n❌ (D) 可附著於人工瓣膜或心內膜，引起亞急性細菌性心內膜炎，尤其在人工瓣膜置換術後。\n📚 出處：臨床微生物學「Propionibacterium／Cutibacterium acnes」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Anaerobic Gram-Positive Bacilli 節。"
@@ -950,7 +950,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下列何種孢⼦屬於黴菌之無性⽣殖？",
+   "q": "下列何種孢子屬於黴菌之無性生殖？",
    "o": [
     "ascospore",
     "sporangiospore",
@@ -964,7 +964,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "有關黴菌的vegetative reproduction，下列何種型態的conidia非直接來⾃vegetative mycelium？",
+   "q": "有關黴菌的vegetative reproduction，下列何種型態的conidia非直接來自vegetative mycelium？",
    "o": [
     "basidioconidia",
     "chlamydoconidia",
@@ -992,7 +992,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列何種黴菌所引起的真菌性菌⾜病（Eumycotic mycetoma），其組織有⿊⾊顆粒出現，孢⼦有多個細胞（以4個為主），中間的細胞較末端膨⼤⽽⿊，使整個孢⼦形狀彎曲？",
+   "q": "下列何種黴菌所引起的真菌性菌足病（Eumycotic mycetoma），其組織有黑色顆粒出現，孢子有多個細胞（以4個為主），中間的細胞較末端膨大而黑，使整個孢子形狀彎曲？",
    "o": [
     "Phialophora cyanescens",
     "Aspergillus nidulans",
@@ -1006,7 +1006,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列何種試驗可以區分⽩⾊念珠菌與新型隱球菌？",
+   "q": "下列何種試驗可以區分白色念珠菌與新型隱球菌？",
    "o": [
     "glucose assimilation test",
     "KNO3 utilization test",
@@ -1020,7 +1020,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "下列酵⺟菌中，何者urease呈陽性反應？",
+   "q": "下列酵母菌中，何者urease呈陽性反應？",
    "o": [
     "Candida tropicalis",
     "Cryptococcus neoformans",
@@ -1076,7 +1076,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "多重抗藥性肺結核桿菌是指對下列那兩種抗⽣素呈現抗藥性？",
+   "q": "多重抗藥性肺結核桿菌是指對下列那兩種抗生素呈現抗藥性？",
    "o": [
     "kanamycin及quinolone",
     "rifampin及kanamycin",
@@ -1090,7 +1090,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "70歲住院病患經⻑期使⽤抗⽣素後，開始持續發⽣連續腹瀉的病徵，最有可能是何種病原菌所引起？",
+   "q": "70歲住院病患經長期使用抗生素後，開始持續發生連續腹瀉的病徵，最有可能是何種病原菌所引起？",
    "o": [
     "Clostridium difficile",
     "Salmonella spp.",
@@ -1104,7 +1104,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "⾎液培養出厭氧菌，⾰蘭⽒染⾊為GPB，可選擇下列何種培養基進⾏菌種鑑定？",
+   "q": "血液培養出厭氧菌，革蘭氏染色為GPB，可選擇下列何種培養基進行菌種鑑定？",
    "o": [
     "LD presumpto agar",
     "KVLB agar",
@@ -1118,12 +1118,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "臺灣中部某⼩學數名學童先後在5⽇內發⽣下痢的事件，症狀包含腹瀉、發燒、嘔吐、裏急後重（tenesmus）。由病童的糞便中及該校洗⼿⽤的地下⽔中，分離出⼀株不會發酵乳糖、無運動性之腸內桿菌科（Enterobacteriaceae）細菌。衛⽣單位對病童施以居家隔離，學校環境進⾏消毒後，疫情幸未再擴⼤。下列菌屬中，何者最有可能是造成此次事件的元兇？",
+   "q": "臺灣中部某小學數名學童先後在5日內發生下痢的事件，症狀包含腹瀉、發燒、嘔吐、裏急後重（tenesmus）。由病童的糞便中及該校洗手用的地下水中，分離出一株不會發酵乳糖、無運動性之腸內桿菌科（Enterobacteriaceae）細菌。衛生單位對病童施以居家隔離，學校環境進行消毒後，疫情幸未再擴大。下列菌屬中，何者最有可能是造成此次事件的元兇？",
    "o": [
-    "埃希⽒菌屬（Escherichia）",
-    "沙⾨⽒菌屬（Salmonella）",
-    "志賀⽒菌屬（Shigella）",
-    "耶爾辛⽒菌屬（Yersinia）"
+    "埃希氏菌屬（Escherichia）",
+    "沙門氏菌屬（Salmonella）",
+    "志賀氏菌屬（Shigella）",
+    "耶爾辛氏菌屬（Yersinia）"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：病童出現腹瀉、發燒、嘔吐、裏急後重，且分離出乳糖不發酵、無運動性的腸內桿菌科細菌，最符合 Shigella（志賀氏菌），其典型為無運動性、不發酵乳糖，常經污染水源或食物傳播。\n❌ (A) Escherichia coli 多具運動性且多數發酵乳糖，形態不符。\n❌ (B) Salmonella 具運動性，且多數不發酵乳糖但會產 H2S，與題述無運動性不符。\n❌ (D) Yersinia 多為乳糖不發酵但具運動性（37℃ 除外），臨床表現亦不符合典型痢疾。\n📚 出處：臨床微生物學「Shigella 鑑別特徵」；Murray, Medical Microbiology, Enterobacteriaceae 章。"
@@ -1135,9 +1135,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "q": "承上題，下列有關此菌屬的敘述，何者錯誤？",
    "o": [
     "能造成吞噬細胞之凋亡（apoptosis）",
-    "⼈類是其唯⼀的儲主（reservoir）",
-    "易侵入病⼈⾎液，造成敗⾎症（sepsis）",
-    "常藉由污染的⽔源或食物散播"
+    "人類是其唯一的儲主（reservoir）",
+    "易侵入病人血液，造成敗血症（sepsis）",
+    "常藉由污染的水源或食物散播"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：Shigella 主要侵犯大腸黏膜造成痢疾，菌血症少見，選項(C)稱「易侵入血液造成敗血症」是錯誤敘述。\n❌ (A) Shigella 可誘發巨噬細胞凋亡，為其致病機轉之一。\n❌ (B) 人類是 Shigella 的唯一儲主，主要經糞口途徑傳播。\n❌ (D) 常經污染水源或食物散播，故學校地下水污染可造成群聚。\n📚 出處：臨床微生物學「Shigella 致病機轉與流行病學」；Murray, Medical Microbiology, Shigella 節。"

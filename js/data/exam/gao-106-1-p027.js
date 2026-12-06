@@ -258,14 +258,15 @@ window.APP_EXAM_PAPERS['gao-106-1-p027'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "A、B 各代表一個 bit，則布林運算式 AB + B =？",
+   "q": "A、B 各代表一個 bit，則布林運算式 AB + B̅ =？",
    "o": [
     "A",
-    "A +B",
-    "A+ B",
+    "A̅ + B",
+    "A + B̅",
     "B"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106090_441_1320_18.webp"
   },
   {
    "n": 19,
@@ -346,7 +347,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p027'] = {
     "優先等級（priority）排班法",
     "循環排班法（RR）",
     "先到先服務排班法（FCFS）",
-    "多重佇列回饋排程法（Multiple-Level Feedback Queue Scheduling）"
+    "多重佇列回饋排程法（Multiple-Level Feedback Queue Scheduling）"
    ],
    "a": 0,
    "exp": "✅ (A) 優先等級排班中低優先權行程可能一直被高優先權者插隊，導致無限期等待。\n❌ (B) 循環排班依時間量輪流執行，每個行程都能獲得處理器。\n❌ (C) 先到先服務依到達順序執行，不會有行程永遠得不到服務。\n❌ (D) 多層回饋佇列可藉老化機制避免飢餓。\n📚 出處：作業系統－飢餓與老化。"

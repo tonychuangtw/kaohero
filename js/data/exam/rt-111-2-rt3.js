@@ -1059,12 +1059,12 @@ window.APP_EXAM_PAPERS['rt-111-2-rt3'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "有關乙醇（ethyl alcohol）及異丙醇（isopropyl alcohol）消毒法之敘述，下列何者正確？",
+   "q": "有關乙醇（ethyl alcohol）及異丙醇（isopropyl alcohol）消毒法之敘述，下列何者正確？",
    "o": [
-    "無法殺死結核菌",
+    "無法殺死結核菌",
     "屬低等層次消毒法（low-level disinfection）",
     "70%乙醇最佳的消毒時間為15分鐘",
-    "濃度愈高，其消毒效果愈好"
+    "濃度愈高，其消毒效果愈好"
    ],
    "a": 2
   },

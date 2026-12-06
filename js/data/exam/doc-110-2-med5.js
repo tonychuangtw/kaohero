@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med5'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "對於人類白血球組織抗原（human leukocyte antigen, HLA）的描述，下列何者正確？①HLA antigens位在人類 第九對染色體的短臂上 ②HLA完全相同的腎臟移植可以得到比較好的預後 ③HLA-DP，HLA-DQ和HLA- DR是屬於第二型主要組織相容性複合體（major histocompatibility complex, MHC） ④第一型主要組織相容性 複合體（MHC Class I主要是表現在B淋巴球（lymphocytes），樹突細胞（dendritic cells），內皮細胞 （endothelial cells）和活化的（activated）T細胞 ⑤ HLA敏化作用（sensitization）會因為懷孕，輸血和曾經 接受過移植而產生",
+   "q": "對於人類白血球組織抗原（human leukocyte antigen, HLA）的描述，下列何者正確？①HLA antigens位在人類 第九對染色體的短臂上 ②HLA完全相同的腎臟移植可以得到比較好的預後 ③HLA-DP，HLA-DQ和HLA- DR是屬於第二型主要組織相容性複合體（major histocompatibility complex, MHC） ④第一型主要組織相容性 複合體（MHC Class I主要是表現在B淋巴球（lymphocytes），樹突細胞（dendritic cells），內皮細胞 （endothelial cells）和活化的（activated）T細胞 ⑤ HLA敏化作用（sensitization）會因為懷孕，輸血和曾經 接受過移植而產生",
    "o": [
     "②③④",
     "①③④",

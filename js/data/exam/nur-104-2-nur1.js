@@ -1027,10 +1027,10 @@ window.APP_EXAM_PAPERS['nur-104-2-nur1'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "關於肺炎鏈球菌（Streptococcus pneumoniae）的敘述，下列何者錯誤？",
+   "q": "關於肺炎鏈球菌（Streptococcus pneumoniae）的敘述，下列何者錯誤？",
    "o": [
     "健康成人上呼吸道可能有此菌之寄生",
-    "主要毒力因子是多醣體莢膜",
+    "主要毒力因子是多醣體莢膜",
     "疫苗尚未發展成功",
     "對 Penicillin 之抗藥性與 Penicillin-binding proteins 有關"
    ],
@@ -1113,7 +1113,7 @@ window.APP_EXAM_PAPERS['nur-104-2-nur1'] = {
    "type": "single",
    "q": "檢查新型隱球菌（Cryptococcus neoformans）感染，常用何種染色方法？",
    "o": [
-    "革蘭氏染色法（Gram staining）",
+    "革蘭氏染色法（Gram staining）",
     "抗酸染色法（acid-fast staining）",
     "鍍銀染色法（silver staining）",
     "墨汁染色法（india ink staining）"

@@ -222,7 +222,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt4'] = {
     "可用來偵測血清中的B型肝炎抗原",
     "將抗原固定於微量反應盤（microtitration plate）上",
     "檢測過程必須使用兩種抗體：可與抗原結合的抗體，以及有酵素標示的抗體",
-    "必須加入酵素特異性受質反應才能進行結果判讀"
+    "必須加入酵素特異性受質反應才能進行結果判讀"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：三明治 ELISA 是將「捕捉抗體」固定於反應盤，而非抗原；抗原由檢體加入後被捕捉，故 B 敘述錯誤（本題選錯誤者）。\n❌ (A) 三明治 ELISA 可偵測血清中的 HBsAg 等大分子抗原，敘述正確。\n❌ (C) 需捕捉抗體與酵素標示的偵測抗體兩種抗體，敘述正確。\n❌ (D) 加入酵素受質呈色後判讀結果，敘述正確。\n📚 出處：臨床血清免疫學─酵素免疫分析法（sandwich ELISA 原理）；Henry's Clinical Diagnosis and Management by Laboratory Methods。"
@@ -1129,12 +1129,12 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt4'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "下列人畜共通感染病毒中，何者與立百病毒（Nipah virus）屬同一病毒科？",
+   "q": "下列人畜共通感染病毒中，何者與立百病毒（Nipah virus）屬同一病毒科？",
    "o": [
-    "新型流感病毒H1N1",
-    "亨德拉病毒（Hendra virus）",
+    "新型流感病毒H1N1",
+    "亨德拉病毒（Hendra virus）",
     "馬堡病毒（Marburg virus）",
-    "西尼羅病毒（West Nile virus）"
+    "西尼羅病毒（West Nile virus）"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：Nipah virus 與 Hendra virus 同屬 Paramyxoviridae 的 Henipavirus 屬，皆為人畜共通病毒，故選 B。\n❌ (A) 新型流感 H1N1 屬 Orthomyxoviridae，與 Nipah 不同科。\n❌ (C) Marburg virus 屬 Filoviridae，與 Nipah 不同科。\n❌ (D) West Nile virus 屬 Flaviviridae，與 Nipah 不同科。\n📚 出處：Fields Virology〈Paramyxoviridae〉章節（Henipavirus 屬：Nipah 與 Hendra）；CDC Nipah Virus 指引。"

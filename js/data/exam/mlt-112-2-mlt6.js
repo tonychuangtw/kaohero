@@ -933,7 +933,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt6'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "目前對人類造成全身性感染之青黴菌屬（Penicillium），且具有Dimorphic現象之主要病原菌為何？",
+   "q": "目前對人類造成全身性感染之青黴菌屬（Penicillium），且具有Dimorphic現象之主要病原菌為何？",
    "o": [
     "P. chrysogenum",
     "P. claviformes",

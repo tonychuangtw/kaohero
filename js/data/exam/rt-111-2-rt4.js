@@ -200,7 +200,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt4'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "78 歲男病人，抽菸一天兩包抽了 40 年。因乾咳、呼吸困難和呼吸有喘鳴聲掛急診。來院時意識清楚，胸部 X光檢查顯示為肺氣腫，無明顯肺炎。動脈血液氣體（ABG）檢查：PaO2 = 52 mm Hg，PaCO2 = 60 mm Hg，Bicarbonate：30 mEq/L，pH = 7.24。Vital signs：BP 160/100 mm Hg，heart rate 124 次/min，respiratory rate 35 次/min，下列處置何者最適宜？",
+   "q": "78 歲男病人，抽菸一天兩包抽了 40 年。因乾咳、呼吸困難和呼吸有喘鳴聲掛急診。來院時意識清楚，胸部 X光檢查顯示為肺氣腫，無明顯肺炎。動脈血液氣體（ABG）檢查：PaO2 = 52 mm Hg，PaCO2 = 60 mm Hg，Bicarbonate：30 mEq/L，pH = 7.24。Vital signs：BP 160/100 mm Hg，heart rate 124 次/min，respiratory rate 35 次/min，下列處置何者最適宜？",
    "o": [
     "立刻使用濃度 100% oxygen mask",
     "立刻插管，使用侵襲性呼吸器治療",

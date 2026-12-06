@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "有關核醫製劑於肝臟積聚之機制及主要臨床檢查的組合，下列何者最適當？",
+   "q": "有關核醫製劑於肝臟積聚之機制及主要臨床檢查的組合，下列何者最適當？",
    "o": [
     "99mTc-disofenin：Kupffer細胞攝取，膽道閃爍攝影",
     "99mTc red blood cells：肝臟血池分布，肝臟動脈瘤掃描",

@@ -92,7 +92,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt6'] = {
    "q": "有關染色後觀察顯微鏡下菌體排列形狀的敘述，下列何者錯誤？",
    "o": [
     "Listeria spp. 呈人字型，柵狀排列",
-    "Neisseria spp. 為兩兩成對的球菌，類似腎臟或是咖啡豆形狀",
+    "Neisseria spp. 為兩兩成對的球菌，類似腎臟或是咖啡豆形狀",
     "Campylobacter spp. 呈S形或海鷗翅膀形狀（seagull-wing）",
     "Moraxella catarrhalis 常呈雙球狀排列"
    ],
@@ -1014,7 +1014,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt6'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "抗真菌藥物療黴舒（terbinafine）之作用機轉為抑制下列何者之生成？",
+   "q": "抗真菌藥物療黴舒（terbinafine）之作用機轉為抑制下列何者之生成？",
    "o": [
     "蛋白質",
     "核酸",

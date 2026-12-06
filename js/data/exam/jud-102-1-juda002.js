@@ -19,12 +19,12 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "依現行法律規定，考試院院長、副院長、考試委員之任期為幾年？",
+   "q": "依現行法律規定，考試院院長、副院長、考試委員之任期為幾年？",
    "o": [
     "無規定",
-    "3年",
-    "4年",
-    "6年"
+    "3年",
+    "4年",
+    "6年"
    ],
    "a": 3
   },
@@ -32,7 +32,7 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於司法院之職權範圍？",
+   "q": "下列何者屬於司法院之職權範圍？",
    "o": [
     "公務員彈劾事項",
     "公務員考績事項",
@@ -46,12 +46,12 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不隸屬於司法院？",
+   "q": "下列何者不隸屬於司法院？",
    "o": [
-    "臺北地方法院",
+    "臺北地方法院",
     "公務員懲戒委員會",
     "公務人員保障暨培訓委員會",
-    "最高行政法院"
+    "最高行政法院"
    ],
    "a": 2,
    "exp": "✅ (C) 公務人員保障暨培訓委員會設於考試院，負責公務人員權益保障與培訓。\n❌ (A) 臺灣臺北地方法院是司法院所屬的普通法院。\n❌ (B) 公務員懲戒委員會原隸屬司法院，民國109年改制為懲戒法院。\n❌ (D) 最高行政法院是司法院所屬的行政審判機關。\n📚 出處：[考試院組織法第6條](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0010063)、[司法院及法院組織建制紀要](https://www.judicial.gov.tw/tw/cp-2408-1290454-a0814-1.html)"
@@ -60,7 +60,7 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "依憲法增修條文規定，我國目前立法院之立法委員總人數為：",
+   "q": "依憲法增修條文規定，我國目前立法院之立法委員總人數為：",
    "o": [
     "225 人",
     "123 人",
@@ -74,10 +74,10 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "依現行法規定，下列何者之任命須經立法院同意？",
+   "q": "依現行法規定，下列何者之任命須經立法院同意？",
    "o": [
     "國家通訊傳播委員會委員",
-    "行政院院長",
+    "行政院院長",
     "財政部部長",
     "法務部部長"
    ],
@@ -88,7 +88,7 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "依憲法增修條文規定，立法院經總統解散後，應至遲於幾日內舉行立法委員選舉？",
+   "q": "依憲法增修條文規定，立法院經總統解散後，應至遲於幾日內舉行立法委員選舉？",
    "o": [
     "60 日",
     "50 日",
@@ -102,11 +102,11 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列何者得對於行政院院長提出不信任案？",
+   "q": "下列何者得對於行政院院長提出不信任案？",
    "o": [
     "總統",
     "監察院",
-    "立法院",
+    "立法院",
     "司法院"
    ],
    "a": 2,
@@ -116,7 +116,7 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "依國家賠償法之規定，公有公共設施因設置或管理有欠缺，致人民生命、身體或財產受損害者，國家應負損害賠償責任。此之責任係屬何種性質？",
+   "q": "依國家賠償法之規定，公有公共設施因設置或管理有欠缺，致人民生命、身體或財產受損害者，國家應負損害賠償責任。此之責任係屬何種性質？",
    "o": [
     "微過失責任",
     "輕過失責任",
@@ -130,7 +130,7 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "依憲法第 24 條規定，公務員違法侵害人民之自由或權利者，應負一定之責任。上開公務員應負之責任不包括：",
+   "q": "依憲法第 24 條規定，公務員違法侵害人民之自由或權利者，應負一定之責任。上開公務員應負之責任不包括：",
    "o": [
     "民事責任",
     "刑事責任",
@@ -144,7 +144,7 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "騎樓提供公眾通行使用是限制所有人何種基本權？",
+   "q": "騎樓提供公眾通行使用是限制所有人何種基本權？",
    "o": [
     "財產權",
     "居住自由",
@@ -158,12 +158,12 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不在宗教自由之保障範圍？",
+   "q": "下列何者不在宗教自由之保障範圍？",
    "o": [
     "宗教募款之自由",
     "宗教儀式之自由",
     "宗教教義形成及傳布之自由",
-    "請求國家給予適當之促進與獎勵"
+    "請求國家給予適當之促進與獎勵"
    ],
    "a": 3,
    "exp": "✅ (D) 國家應尊重宗教自由並保持中立。人民不能單憑信仰某宗教，就要求國家提供獎勵或資助。\n❌ (A) 宗教團體為推動宗教活動而募款，原則上受宗教活動及財務自主保障。\n❌ (B) 禮拜、祭祀等儀式是實踐信仰的行為，受宗教自由保障。\n❌ (C) 宗教團體自行形成教義、對外傳教，均與信仰自由直接相關。\n📚 出處：[憲法第13條](https://www.president.gov.tw/Page/94)、司法院釋字第490號、第573號解釋"
@@ -172,9 +172,9 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "法律對藥物廣告內容設限，主要係限制人民何項基本權？",
+   "q": "法律對藥物廣告內容設限，主要係限制人民何項基本權？",
    "o": [
-    "言論自由",
+    "言論自由",
     "藝術自由",
     "人格發展自由",
     "憲法第 22 條之概括自由"
@@ -186,12 +186,12 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "新聞自由為我國憲法所保障之何種自由權利之落實？",
+   "q": "新聞自由為我國憲法所保障之何種自由權利之落實？",
    "o": [
-    "言論自由",
+    "言論自由",
     "財產權",
     "生存權",
-    "參政權"
+    "參政權"
    ],
    "a": 0,
    "exp": "✅ (A) 新聞採訪與報導使資訊得以流通、讓公眾形成意見，是憲法第11條言論自由的具體實現。\n❌ (B) 財產權保障財產的使用與處分，無法說明採訪及報導為何受保障。\n❌ (C) 生存權保障基本生活，與傳播新聞的功能不同。\n❌ (D) 新聞有助於選民判斷，但採訪與報導本身並非行使選舉等參政權。\n📚 出處：憲法第11條、[司法院釋字第689號解釋](https://cons.judicial.gov.tw/docdata.aspx?fid=100&id=310870)"
@@ -204,7 +204,7 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "o": [
     "憲法法庭",
     "普通法院",
-    "行政法院",
+    "行政法院",
     "中央選舉委員會附設之選舉法庭"
    ],
    "a": 1,
@@ -214,12 +214,12 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列何種公職不受連選得連任一次之限制？",
+   "q": "下列何種公職不受連選得連任一次之限制？",
    "o": [
     "直轄市長",
     "縣市長",
     "鄉鎮市長",
-    "村里長"
+    "村里長"
    ],
    "a": 3,
    "exp": "✅ (D) 村、里長每任4年，法律規定連選得連任，未限制連任次數。\n❌ (A) 直轄市長每任4年，連選得連任一次。\n❌ (B) 縣、市長同受連任一次的限制，連任一屆後不得緊接著再任同一職位。\n❌ (C) 鄉、鎮、市長也屬依法僅得連任一次的地方行政首長。\n📚 出處：[地方制度法第55條至第57條、第59條](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0040003)"
@@ -228,12 +228,12 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "依地方制度法，有關自治條例之敘述，下列何者正確？",
+   "q": "依地方制度法，有關自治條例之敘述，下列何者正確？",
    "o": [
-    "係經地方立法機關通過，並由各該行政機關公布",
+    "係經地方立法機關通過，並由各該行政機關公布",
     "由地方議會決定是否冠以地方自治團體之名稱",
     "訂定罰鍰之處罰，最高以新臺幣 30 萬元為限",
-    "地方立法機關議決後立即生效，無須核定或備查"
+    "地方立法機關議決後立即生效，無須核定或備查"
    ],
    "a": 0,
    "exp": "✅ (A) 地方立法機關通過，再由該地方行政機關公布，是自治條例的法定制定程序。\n❌ (B) 條例名稱依法應冠上該地方自治團體名稱，議會無權自行省略。\n❌ (C) 依地方制度法，直轄市法規、縣市規章所定罰鍰上限為新臺幣10萬元。\n❌ (D) 議決後仍須公布。有罰則者應先報核定，其餘原則上於公布後報備查。\n📚 出處：[地方制度法第25條、第26條](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=A0040003)"
@@ -242,10 +242,10 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "中華民國憲法第 140 條規定「現役軍人不得兼任文官。」，請問使用何種法律解釋方法，可得「非現役軍人可兼任文官。」之解釋結果？",
+   "q": "中華民國憲法第 140 條規定「現役軍人不得兼任文官。」，請問使用何種法律解釋方法，可得「非現役軍人可兼任文官。」之解釋結果？",
    "o": [
     "反面解釋",
-    "歷史解釋",
+    "歷史解釋",
     "比較法解釋",
     "目的解釋"
    ],
@@ -256,11 +256,11 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "甲公司於公開招標須知中載明：「開標結果，以所投之標符合規定，並以標價達公告底價（含平底價）之最高標價為得標」，其法律性質為：",
+   "q": "甲公司於公開招標須知中載明：「開標結果，以所投之標符合規定，並以標價達公告底價（含平底價）之最高標價為得標」，其法律性質為：",
    "o": [
     "預約",
     "要約之引誘",
-    "承諾",
+    "承諾",
     "要約"
    ],
    "a": 3,
@@ -270,11 +270,11 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列關於信賴保護原則的說明，何者錯誤？",
+   "q": "下列關於信賴保護原則的說明，何者錯誤？",
    "o": [
-    "信賴保護之基礎可以是具體的行政行為，也可以是抽象的行政行為",
+    "信賴保護之基礎可以是具體的行政行為，也可以是抽象的行政行為",
     "對於人民的信賴，必須要完全的加以補償或保障",
-    "對於行政處分之作成，當事人提供不正確資料者，其信賴不值得保護",
+    "對於行政處分之作成，當事人提供不正確資料者，其信賴不值得保護",
     "法規制定過渡條款，亦屬對於民眾信賴的保護"
    ],
    "a": 1
@@ -283,11 +283,11 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "大法官的職權不包括下列何者？",
+   "q": "大法官的職權不包括下列何者？",
    "o": [
-    "審理公務員之彈劾案",
-    "統一解釋法令",
-    "審理政黨違憲之解散事項",
+    "審理公務員之彈劾案",
+    "統一解釋法令",
+    "審理政黨違憲之解散事項",
     "解釋憲法"
    ],
    "a": 0,
@@ -297,7 +297,7 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "甲向乙購買便當及飲料，甲交付百元鈔票一張於乙後，乙交給甲便當一個及飲料一杯。問甲乙間共作成幾個物權行為？",
+   "q": "甲向乙購買便當及飲料，甲交付百元鈔票一張於乙後，乙交給甲便當一個及飲料一杯。問甲乙間共作成幾個物權行為？",
    "o": [
     "一個",
     "二個",
@@ -311,11 +311,11 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "民法關於拋棄繼承之規定，下列敘述何者錯誤？",
+   "q": "民法關於拋棄繼承之規定，下列敘述何者錯誤？",
    "o": [
     "拋棄繼承應以書面表示之",
     "拋棄繼承應向法院表示之",
-    "拋棄繼承自拋棄繼承時起，發生拋棄之效力",
+    "拋棄繼承自拋棄繼承時起，發生拋棄之效力",
     "同一順序或同為繼承之繼承人均拋棄繼承時，由次順序之繼承人當然繼承"
    ],
    "a": 2
@@ -324,9 +324,9 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "以下何者，管理人可以請求無因管理的費用支出？",
+   "q": "以下何者，管理人可以請求無因管理的費用支出？",
    "o": [
-    "醫師救助路邊重傷民眾",
+    "醫師救助路邊重傷民眾",
     "海鷗救難隊救助海難漁民",
     "警察為受害人捉小偷",
     "119 勤務中心救助即將生產的孕婦"
@@ -338,11 +338,11 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列夫妻間之權利義務，何者無須經夫妻雙方特別約定？",
+   "q": "下列夫妻間之權利義務，何者無須經夫妻雙方特別約定？",
    "o": [
     "妻冠夫姓",
-    "自由處分金之給付",
-    "夫妻互為日常家務之代理人",
+    "自由處分金之給付",
+    "夫妻互為日常家務之代理人",
     "以夫之住所為夫妻之共同住所"
    ],
    "a": 2,
@@ -352,12 +352,12 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "甲為 13 歲之少年，某日在網咖偷竊鄰桌的手機而被捕，試問下列有關對甲科處刑責之敘述，何者正確？",
+   "q": "甲為 13 歲之少年，某日在網咖偷竊鄰桌的手機而被捕，試問下列有關對甲科處刑責之敘述，何者正確？",
    "o": [
-    "甲未滿 14 歲，其行為雖不罰，但得令入感化教育",
-    "甲未滿 14 歲，其行為雖不罰，但仍得令其入監服刑",
-    "甲未滿 14 歲，但仍可判甲竊盜罪有罪，並令其入監服刑",
-    "甲未滿 14 歲，但仍可判甲竊盜罪有罪，且得令其接受感化教育"
+    "甲未滿 14 歲，其行為雖不罰，但得令入感化教育",
+    "甲未滿 14 歲，其行為雖不罰，但仍得令其入監服刑",
+    "甲未滿 14 歲，但仍可判甲竊盜罪有罪，並令其入監服刑",
+    "甲未滿 14 歲，但仍可判甲竊盜罪有罪，且得令其接受感化教育"
    ],
    "a": 0,
    "exp": "✅ (A) 甲行為時13歲，未滿14歲，依法不罰。少年法院仍可依保護事件程序，視其情形裁定感化教育。\n❌ (B) 入監服刑須有刑罰可供執行，甲的行為依法不罰。\n❌ (C) 即使查明手機是甲竊取的，也不能因此對13歲的甲判罪科刑。\n❌ (D) 感化教育可作為少年保護處分，無須先判竊盜罪有罪。\n📚 出處：[刑法第18條、第86條](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001)、少年事件處理法第42條"
@@ -366,12 +366,12 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列關於不得科處死刑之敘述，何者正確？",
+   "q": "下列關於不得科處死刑之敘述，何者正確？",
    "o": [
-    "滿 75 歲人犯罪者，不得科處死刑",
-    "未滿 20 歲之人犯罪者，不得科處死刑",
-    "滿 80 歲人犯罪者，不得科處死刑",
-    "未滿 21 歲之人犯罪者，不得科處死刑"
+    "滿 75 歲人犯罪者，不得科處死刑",
+    "未滿 20 歲之人犯罪者，不得科處死刑",
+    "滿 80 歲人犯罪者，不得科處死刑",
+    "未滿 21 歲之人犯罪者，不得科處死刑"
    ],
    "a": 2,
    "exp": "✅ (C) 以犯罪時的年齡為準。未滿18歲或已滿80歲者，均不得處死刑或無期徒刑。\n❌ (A) 75至79歲尚未達到刑法規定的高齡門檻。\n❌ (B) 未滿20歲包括18、19歲，已超出該條對未滿18歲者的保障範圍。\n❌ (D) 未滿21歲還包括20歲者，刑法未將年齡限制放寬至此。\n📚 出處：[刑法第63條](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001)"
@@ -380,12 +380,12 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "公司法下規定有四種公司，但家數最多的為股份有限公司與有限公司。下列關於此二種公司之敘述，何者錯誤？",
+   "q": "公司法下規定有四種公司，但家數最多的為股份有限公司與有限公司。下列關於此二種公司之敘述，何者錯誤？",
    "o": [
-    "股份有限公司採取授權資本制，而有限公司則應於公司成立時即繳足章程所訂資本總額",
-    "股份有限公司一股一表決權，而有限公司原則上是一股東一表決權，除非章程訂定按出資比例分配表決權",
-    "公司法已經取消有限公司的最低實收資本額規定，但仍保留股份有限公司最低實收資本額之規定",
-    "股份有限公司股東會選出監察人為監督機關，有限公司則由不執行業務股東行使監察權"
+    "股份有限公司採取授權資本制，而有限公司則應於公司成立時即繳足章程所訂資本總額",
+    "股份有限公司一股一表決權，而有限公司原則上是一股東一表決權，除非章程訂定按出資比例分配表決權",
+    "公司法已經取消有限公司的最低實收資本額規定，但仍保留股份有限公司最低實收資本額之規定",
+    "股份有限公司股東會選出監察人為監督機關，有限公司則由不執行業務股東行使監察權"
    ],
    "a": 2
   },
@@ -393,12 +393,12 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列關於著作財產權授權之敘述，何者正確？",
+   "q": "下列關於著作財產權授權之敘述，何者正確？",
    "o": [
-    "被授權人於授權範圍內均得再授權第三人利用",
-    "專屬授權後，著作財產權人於授權範圍內不得再授權他人利用著作",
-    "專屬授權後，著作財產權人於授權範圍內仍得利用著作",
-    "如有侵害事件發生，無論為專屬授權或非專屬授權，均須由著作財產權人為訴訟上之行為"
+    "被授權人於授權範圍內均得再授權第三人利用",
+    "專屬授權後，著作財產權人於授權範圍內不得再授權他人利用著作",
+    "專屬授權後，著作財產權人於授權範圍內仍得利用著作",
+    "如有侵害事件發生，無論為專屬授權或非專屬授權，均須由著作財產權人為訴訟上之行為"
    ],
    "a": 1,
    "exp": "✅ (B) 專屬授權後，被授權人得在約定範圍內以著作財產權人的地位行使權利，原權利人不能再將同一利用權授予他人。\n❌ (A) 非專屬被授權人要再授權第三人，須取得著作財產權人同意。\n❌ (C) 原權利人在專屬授權範圍內，自己也不得行使該項權利。\n❌ (D) 專屬被授權人可在授權範圍內以自己名義起訴。\n📚 出處：[著作權法第37條第3項、第4項](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=J0070017)"
@@ -407,7 +407,7 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列有關全民健康保險性質之敘述，何者為正確？",
+   "q": "下列有關全民健康保險性質之敘述，何者為正確？",
    "o": [
     "為任意保險",
     "為商業保險",
@@ -421,12 +421,12 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "各縣市或直轄市之家庭暴力防治主管機關，依家庭暴力防治法應於下列何處設置家庭暴力事件服務處所，為家庭暴力之被害人提供各項諮詢或服務？",
+   "q": "各縣市或直轄市之家庭暴力防治主管機關，依家庭暴力防治法應於下列何處設置家庭暴力事件服務處所，為家庭暴力之被害人提供各項諮詢或服務？",
    "o": [
     "各地方法院",
     "各派出所",
     "各地方政府社會局",
-    "各民間婦女團體"
+    "各民間婦女團體"
    ],
    "a": 0,
    "exp": "✅ (A) 地方主管機關應在所在地地方法院自行或委託民間團體設置服務處所，讓被害人進入司法程序時能就近取得協助。\n❌ (B) 派出所可受理報案及提供保護，但不是本條指定設置服務處所的地點。\n❌ (C) 地方政府負責設置，服務處所的法定地點仍在法院。\n❌ (D) 婦女團體可受託辦理服務，並非每個團體都須在會址設處。\n📚 出處：[家庭暴力防治法第19條第2項](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=d0050071)"
@@ -685,7 +685,7 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 前句列出美國用玉米、巴西用甘蔗製造乙醇。「also」接著補充木材與草類也可當原料，延續整段主題。\n❌ (A) 農民因利潤而改種玉米，談的是種植決策，沒有補充原料種類。\n❌ (C) 玉米需求帶動各州農業經濟，焦點已轉為經濟效益。\n❌ (D) 玉米漲價波及國外，需要先有價格上漲的前文，此處尚未談到價格。\n📚 出處：本卷乙醇題組第二段，篇章結構之同類舉例與遞加",
-   "psg": "各題答案內容不重複 While the appeal of a renewable, home-grown alternative to foreign oil has put ethanol front and center in US energy policy discussions, the fuel still faces critics who question its feasibility as a replacement for oil and its impact on the environment. Ethanol is an alcohol-based fuel generally made from the starch or sugars in crops like corn, barley, sugar cane, and sugar beets. Almost all of the ethanol produced in the United States comes from corn, while Brazil—the second-largest producer of ethanol—uses sugar cane. 48 Ethanol use has increased in the past decade. It is now available at nearly 1,200 pumps in the States. 49 President Bush called in January 2007 for mandatory alternative fuel use to grow to 35 billion gallons by 2017. However, not all analysts think that ethanol is the answer to America’s energy needs, despite increased ethanol use. While proponents stress ethanol’s benefits for reducing dependence on fossil fuels, critics say that it takes a significant amount of “old” energy resources to produce it. Moreover, to support ethanol production, American government provides a 51-cent subsidy to refineries for every gallon of ethanol blended into gasoline. Critics say that government support has increased pressure on corn production, while driving up the cost of corn and diverting an increasing proportion of the corn crop for the fuel. 50 In Mexico, the price of tortillas, traditionally made with corn and a staple of the Mexican diet, tripled during the latter half of 2006, according to a recent Washington Post article. Another expert also expressed concern that the demand for sugar cane for ethanol could result in the destruction of the Amazon rainforest."
+   "psg": "各題答案內容不重複 While the appeal of a renewable, home-grown alternative to foreign oil has put ethanol front and center in US energy policy discussions, the fuel still faces critics who question its feasibility as a replacement for oil and its impact on the environment. Ethanol is an alcohol-based fuel generally made from the starch or sugars in crops like corn, barley, sugar cane, and sugar beets. Almost all of the ethanol produced in the United States comes from corn, while Brazil—the second-largest producer of ethanol—uses sugar cane. 48 Ethanol use has increased in the past decade. It is now available at nearly 1,200 pumps in the States. 49 President Bush called in January 2007 for mandatory alternative fuel use to grow to 35 billion gallons by 2017. However, not all analysts think that ethanol is the answer to America’s energy needs, despite increased ethanol use. While proponents stress ethanol’s benefits for reducing dependence on fossil fuels, critics say that it takes a significant amount of “old” energy resources to produce it. Moreover, to support ethanol production, American government provides a 51-cent subsidy to refineries for every gallon of ethanol blended into gasoline. Critics say that government support has increased pressure on corn production, while driving up the cost of corn and diverting an increasing proportion of the corn crop for the fuel. 50 In Mexico, the price of tortillas, traditionally made with corn and a staple of the Mexican diet, tripled during the latter half of 2006, according to a recent Washington Post article. Another expert also expressed concern that the demand for sugar cane for ethanol could result in the destruction of the Amazon rainforest."
   },
   {
    "n": 49,
@@ -700,7 +700,7 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    ],
    "a": 2,
    "exp": "✅ (C) 「That number」回指前句全美近1,200座供應乙醇的加油泵。「will likely grow」預測數量上升，接到下句擴大替代燃料使用的政策目標。\n❌ (A) 木材和草類是原料，屬於上一段的主題。\n❌ (B) 去年的產量雖與乙醇有關，卻從加油泵數量跳到另一項過去統計，銜接較弱。\n❌ (D) 前後句都在談美國乙醇使用情況，尚未討論玉米價格的跨國影響。\n📚 出處：本卷乙醇題組第三段，指示詞回指與時態銜接",
-   "psg": "各題答案內容不重複 While the appeal of a renewable, home-grown alternative to foreign oil has put ethanol front and center in US energy policy discussions, the fuel still faces critics who question its feasibility as a replacement for oil and its impact on the environment. Ethanol is an alcohol-based fuel generally made from the starch or sugars in crops like corn, barley, sugar cane, and sugar beets. Almost all of the ethanol produced in the United States comes from corn, while Brazil—the second-largest producer of ethanol—uses sugar cane. 48 Ethanol use has increased in the past decade. It is now available at nearly 1,200 pumps in the States. 49 President Bush called in January 2007 for mandatory alternative fuel use to grow to 35 billion gallons by 2017. However, not all analysts think that ethanol is the answer to America’s energy needs, despite increased ethanol use. While proponents stress ethanol’s benefits for reducing dependence on fossil fuels, critics say that it takes a significant amount of “old” energy resources to produce it. Moreover, to support ethanol production, American government provides a 51-cent subsidy to refineries for every gallon of ethanol blended into gasoline. Critics say that government support has increased pressure on corn production, while driving up the cost of corn and diverting an increasing proportion of the corn crop for the fuel. 50 In Mexico, the price of tortillas, traditionally made with corn and a staple of the Mexican diet, tripled during the latter half of 2006, according to a recent Washington Post article. Another expert also expressed concern that the demand for sugar cane for ethanol could result in the destruction of the Amazon rainforest."
+   "psg": "各題答案內容不重複 While the appeal of a renewable, home-grown alternative to foreign oil has put ethanol front and center in US energy policy discussions, the fuel still faces critics who question its feasibility as a replacement for oil and its impact on the environment. Ethanol is an alcohol-based fuel generally made from the starch or sugars in crops like corn, barley, sugar cane, and sugar beets. Almost all of the ethanol produced in the United States comes from corn, while Brazil—the second-largest producer of ethanol—uses sugar cane. 48 Ethanol use has increased in the past decade. It is now available at nearly 1,200 pumps in the States. 49 President Bush called in January 2007 for mandatory alternative fuel use to grow to 35 billion gallons by 2017. However, not all analysts think that ethanol is the answer to America’s energy needs, despite increased ethanol use. While proponents stress ethanol’s benefits for reducing dependence on fossil fuels, critics say that it takes a significant amount of “old” energy resources to produce it. Moreover, to support ethanol production, American government provides a 51-cent subsidy to refineries for every gallon of ethanol blended into gasoline. Critics say that government support has increased pressure on corn production, while driving up the cost of corn and diverting an increasing proportion of the corn crop for the fuel. 50 In Mexico, the price of tortillas, traditionally made with corn and a staple of the Mexican diet, tripled during the latter half of 2006, according to a recent Washington Post article. Another expert also expressed concern that the demand for sugar cane for ethanol could result in the destruction of the Amazon rainforest."
   },
   {
    "n": 50,
@@ -715,7 +715,7 @@ window.APP_EXAM_PAPERS['jud-102-1-juda002'] = {
    ],
    "a": 0,
    "exp": "✅ (A) 上段末提到美國玉米價格上升，下句舉墨西哥玉米餅價格漲至三倍為例。「beyond America’s borders」把美國的漲價問題接到國外的實例。\n❌ (B) 改談乙醇原料，無法帶出墨西哥食品價格的變化。\n❌ (C) 美國去年的乙醇產量無法點出下句要說明的跨國影響。\n❌ (D) 美國各州農業經濟受益，與下句墨西哥消費者面臨主食漲價的焦點不同。\n📚 出處：本卷乙醇題組第四、五段，跨段銜接與主題句",
-   "psg": "各題答案內容不重複 While the appeal of a renewable, home-grown alternative to foreign oil has put ethanol front and center in US energy policy discussions, the fuel still faces critics who question its feasibility as a replacement for oil and its impact on the environment. Ethanol is an alcohol-based fuel generally made from the starch or sugars in crops like corn, barley, sugar cane, and sugar beets. Almost all of the ethanol produced in the United States comes from corn, while Brazil—the second-largest producer of ethanol—uses sugar cane. 48 Ethanol use has increased in the past decade. It is now available at nearly 1,200 pumps in the States. 49 President Bush called in January 2007 for mandatory alternative fuel use to grow to 35 billion gallons by 2017. However, not all analysts think that ethanol is the answer to America’s energy needs, despite increased ethanol use. While proponents stress ethanol’s benefits for reducing dependence on fossil fuels, critics say that it takes a significant amount of “old” energy resources to produce it. Moreover, to support ethanol production, American government provides a 51-cent subsidy to refineries for every gallon of ethanol blended into gasoline. Critics say that government support has increased pressure on corn production, while driving up the cost of corn and diverting an increasing proportion of the corn crop for the fuel. 50 In Mexico, the price of tortillas, traditionally made with corn and a staple of the Mexican diet, tripled during the latter half of 2006, according to a recent Washington Post article. Another expert also expressed concern that the demand for sugar cane for ethanol could result in the destruction of the Amazon rainforest."
+   "psg": "各題答案內容不重複 While the appeal of a renewable, home-grown alternative to foreign oil has put ethanol front and center in US energy policy discussions, the fuel still faces critics who question its feasibility as a replacement for oil and its impact on the environment. Ethanol is an alcohol-based fuel generally made from the starch or sugars in crops like corn, barley, sugar cane, and sugar beets. Almost all of the ethanol produced in the United States comes from corn, while Brazil—the second-largest producer of ethanol—uses sugar cane. 48 Ethanol use has increased in the past decade. It is now available at nearly 1,200 pumps in the States. 49 President Bush called in January 2007 for mandatory alternative fuel use to grow to 35 billion gallons by 2017. However, not all analysts think that ethanol is the answer to America’s energy needs, despite increased ethanol use. While proponents stress ethanol’s benefits for reducing dependence on fossil fuels, critics say that it takes a significant amount of “old” energy resources to produce it. Moreover, to support ethanol production, American government provides a 51-cent subsidy to refineries for every gallon of ethanol blended into gasoline. Critics say that government support has increased pressure on corn production, while driving up the cost of corn and diverting an increasing proportion of the corn crop for the fuel. 50 In Mexico, the price of tortillas, traditionally made with corn and a staple of the Mexican diet, tripled during the latter half of 2006, according to a recent Washington Post article. Another expert also expressed concern that the demand for sugar cane for ethanol could result in the destruction of the Amazon rainforest."
   }
  ]
 };

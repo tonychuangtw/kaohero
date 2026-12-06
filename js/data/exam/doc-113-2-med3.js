@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med3'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "葡萄柚汁（grapefruit juice）會抑制代謝酵素cytochrome P450（CYP）3A的活性而使某些藥物的血中濃度 增高，下列何者主要的代謝途徑不是經由CYP3A？",
+   "q": "葡萄柚汁（grapefruit juice）會抑制代謝酵素cytochrome P450（CYP）3A的活性而使某些藥物的血中濃度 增高，下列何者主要的代謝途徑不是經由CYP3A？",
    "o": [
     "pravastatin",
     "lovastatin",

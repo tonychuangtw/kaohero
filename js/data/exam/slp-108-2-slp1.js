@@ -415,7 +415,7 @@ window.APP_EXAM_PAPERS['slp-108-2-slp1'] = {
    "type": "single",
    "q": "下列那一條肌肉和食物的咀嚼最不相關？",
    "o": [
-    "上咽縮肌（superior pharyngeal constrictor muscle）",
+    "上咽縮肌（superior pharyngeal constrictor muscle）",
     "頰肌（buccinator muscle）",
     "顳肌（temporalis muscle）",
     "外翼肌（lateral pterygoid muscle）"

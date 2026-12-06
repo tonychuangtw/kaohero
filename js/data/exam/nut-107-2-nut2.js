@@ -67,7 +67,7 @@ window.APP_EXAM_PAPERS['nut-107-2-nut2'] = {
    "o": [
     "雙醣類：麥芽糖",
     "五碳醣：核醣",
-    "寡醣類：水蘇四糖",
+    "寡醣類：水蘇四糖",
     "五碳醣：甘露糖"
    ],
    "a": 1,
@@ -441,12 +441,12 @@ window.APP_EXAM_PAPERS['nut-107-2-nut2'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "有關微量元素與生理功能關係之敘述，下列何者錯誤？",
+   "q": "有關微量元素與生理功能關係之敘述，下列何者錯誤？",
    "o": [
     "Se 是穀胱甘肽過氧化酶（glutathione peroxidase）的輔因子",
     "Cl-可以維持胃液的酸性",
     "Co 是 Lysyl oxidase 的輔因子",
-    "Cr 與葡萄糖耐受因子（glucose tolerance factor）有關"
+    "Cr 與葡萄糖耐受因子（glucose tolerance factor）有關"
    ],
    "a": 2,
    "exp": "✅ (C) Lysyl oxidase 的輔因子為銅（Cu），不是鈷（Co）；鈷為維生素 B12 的成分。\n❌ (A) 硒為穀胱甘肽過氧化酶的成分，敘述正確。\n❌ (B) 氯離子為胃酸（HCl）成分，可維持胃液酸性，正確。\n❌ (D) 鉻與葡萄糖耐受因子有關，敘述正確。\n📚 出處：微量元素生理功能；lysyl oxidase 含銅、glutathione peroxidase 含硒"

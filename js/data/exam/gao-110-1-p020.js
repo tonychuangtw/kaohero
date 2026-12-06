@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p020'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "聯合國每年公布「人類發展指數」 （Human Development Index, HDI），用以衡量各國社會經濟發展程度的標準。請問該指標納入的健康指標為何？",
+   "q": "聯合國每年公布「人類發展指數」 （Human Development Index, HDI），用以衡量各國社會經濟發展程度的標準。請問該指標納入的健康指標為何？",
    "o": [
     "自殺死亡率",
     "嬰幼兒死亡率",

@@ -426,7 +426,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "電子捕獲偵測器對下列何種化合物的靈敏度最低？",
+   "q": "電子捕獲偵測器對下列何種化合物的靈敏度最低？",
    "o": [
     "C6H5NO2",
     "CH3CH2CH2Br",
@@ -721,7 +721,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph2'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "下列有關北美聖草（eriodictyon）之敘述，何者錯誤？",
+   "q": "下列有關北美聖草（eriodictyon）之敘述，何者錯誤？",
    "o": [
     "藥用部位為葉部",
     "具祛痰作用",
@@ -777,7 +777,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph2'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "下列何者生藥成分對類風濕性關節炎（rheumatoid arthritis）之疼痛具緩解作用，且屬於abridgedphenylpropanoid類？",
+   "q": "下列何者生藥成分對類風濕性關節炎（rheumatoid arthritis）之疼痛具緩解作用，且屬於abridgedphenylpropanoid類？",
    "o": [
     "capsaicin",
     "rutin",

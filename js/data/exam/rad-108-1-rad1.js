@@ -19,10 +19,10 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "由中⼼體（centrosome）呈放射狀排列延伸到細胞質外圍區域的是：",
+   "q": "由中心體（centrosome）呈放射狀排列延伸到細胞質外圍區域的是：",
    "o": [
-    "肌動蛋⽩絲（actin filaments）",
-    "肌球蛋⽩絲（myosin filaments）",
+    "肌動蛋白絲（actin filaments）",
+    "肌球蛋白絲（myosin filaments）",
     "中間絲（intermediate filaments）",
     "微管（microtubules）"
    ],
@@ -33,12 +33,12 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是表⽪的棘層（stratum spinosum）最主要的細胞？",
+   "q": "下列何者是表皮的棘層（stratum spinosum）最主要的細胞？",
    "o": [
-    "⾓質細胞（keratinocyte）",
-    "⿊⾊素細胞（melanocyte）",
+    "角質細胞（keratinocyte）",
+    "黑色素細胞（melanocyte）",
     "樹突細胞（dendritic cell）",
-    "觸覺上⽪細胞（tactile epithelial cell）"
+    "觸覺上皮細胞（tactile epithelial cell）"
    ],
    "a": 0,
    "exp": "✅ (A) 棘層以角質細胞為主，相鄰細胞由橋粒相連，切片上可見棘狀的細胞間橋。\n❌ (B) 黑色素細胞的胞體主要位於基底層，負責製造黑色素。\n❌ (C) 棘層雖有負責抗原呈現的樹突細胞，數量遠少於角質細胞。\n❌ (D) 觸覺上皮細胞主要位於基底層，與感覺神經末梢相接。\n📚 出處：皮膚組織學的表皮分層與細胞種類"
@@ -47,12 +47,12 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "有關⽪膚的敘述，下列何者正確？",
+   "q": "有關皮膚的敘述，下列何者正確？",
    "o": [
-    "兩個主要的⽪膚層是表⽪層（epidermis）和⽪下層（subcutaneous layer）",
-    "⽪下組織也稱為深筋膜（deep fascia）",
-    "透明層（stratum lucidum）多出現在厚⽪膚",
-    "⽑球（hair bulb）出現在表⽪層"
+    "兩個主要的皮膚層是表皮層（epidermis）和皮下層（subcutaneous layer）",
+    "皮下組織也稱為深筋膜（deep fascia）",
+    "透明層（stratum lucidum）多出現在厚皮膚",
+    "毛球（hair bulb）出現在表皮層"
    ],
    "a": 2,
    "exp": "✅ (C) 手掌、腳底等厚皮膚具有明顯的透明層，位於顆粒層與角質層之間。\n❌ (A) 皮膚本身由表皮與真皮組成，皮下層位於兩者下方。\n❌ (B) 皮下組織又稱淺筋膜，深筋膜位於更深處並包覆肌肉。\n❌ (D) 毛球是毛囊底部膨大的部分，位於真皮深處或延伸至皮下層。\n📚 出處：皮膚的構造、厚皮膚與毛囊"
@@ -61,9 +61,9 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列何者在骨骼肌、⼼肌及平滑肌三種細胞都有？",
+   "q": "下列何者在骨骼肌、心肌及平滑肌三種細胞都有？",
    "o": [
-    "T⼩管（T tubule）",
+    "T小管（T tubule）",
     "肌原纖維（myofibril）",
     "肌節（sarcomere）",
     "肌絲（myofilament）"
@@ -75,12 +75,12 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "⽪下疏鬆結締組織層⼜稱為：",
+   "q": "皮下疏鬆結締組織層又稱為：",
    "o": [
     "淺筋膜（superficial fascia）",
-    "真⽪層（dermis）",
+    "真皮層（dermis）",
     "深筋膜（deep fascia）",
-    "表⽪層（epidermis）"
+    "表皮層（epidermis）"
    ],
    "a": 0,
    "exp": "✅ (A) 淺筋膜位於真皮下方，主要含疏鬆結締組織與脂肪，使皮膚可相對於深部組織移動。\n❌ (B) 真皮位於表皮與皮下組織之間，其網狀層以緻密結締組織為主。\n❌ (C) 深筋膜是包覆肌肉、形成肌間隔的緻密結締組織。\n❌ (D) 表皮是皮膚最外層的角化複層鱗狀上皮。\n📚 出處：體表解剖的皮下組織與筋膜"
@@ -89,11 +89,11 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列何者在半蹲時最能防⽌⼤腿骨往前移？",
+   "q": "下列何者在半蹲時最能防止大腿骨往前移？",
    "o": [
-    "前⼗字韌帶（anterior cruciate ligament）",
-    "後⼗字韌帶（posterior cruciate ligament）",
-    "三⾓韌帶（deltoid ligament）",
+    "前十字韌帶（anterior cruciate ligament）",
+    "後十字韌帶（posterior cruciate ligament）",
+    "三角韌帶（deltoid ligament）",
     "恥股韌帶（pubofemoral ligament）"
    ],
    "a": 1,
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列何者⽀配脛前肌（tibialis anterior muscle）？",
+   "q": "下列何者支配脛前肌（tibialis anterior muscle）？",
    "o": [
     "脛後神經（posterior tibial nerve）",
     "膕神經（popliteal nerve）",
@@ -119,10 +119,10 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "type": "single",
    "q": "下列關於軸椎（axis）的敘述，何者正確？",
    "o": [
-    "棘突（spinous process）⻑且朝下",
-    "椎體（vertebral body）⼤且厚",
+    "棘突（spinous process）長且朝下",
+    "椎體（vertebral body）大且厚",
     "椎體（vertebral body）上有齒狀突（dens）",
-    "為第⼀頸椎的別名"
+    "為第一頸椎的別名"
    ],
    "a": 2,
    "exp": "✅ (C) 軸椎是第二頸椎，椎體上方的齒狀突與寰椎前弓相接，成為頭部左右旋轉的樞紐。\n❌ (A) 長而明顯斜向下方的棘突是典型中胸椎的特徵，軸椎棘突通常分叉。\n❌ (B) 為了承受較大重量而具有大且厚椎體，是腰椎的典型特徵。\n❌ (D) 第一頸椎稱為寰椎。\n📚 出處：脊柱解剖的寰椎、軸椎與寰軸關節"
@@ -133,10 +133,10 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "type": "single",
    "q": "下列何者參與軀幹伸展（trunk extension）的動作？",
    "o": [
-    "⼤菱形肌（rhomboid major muscle）",
+    "大菱形肌（rhomboid major muscle）",
     "豎棘肌（erector spinae muscle）",
     "胸鎖乳突肌（sternocleidomastoid muscle）",
-    "前斜⾓肌（anterior scalene muscle）"
+    "前斜角肌（anterior scalene muscle）"
    ],
    "a": 1,
    "exp": "✅ (B) 豎棘肌沿脊柱後方縱向排列，雙側同時收縮可伸展脊柱，例如將前彎的軀幹挺直。\n❌ (A) 大菱形肌主要使肩胛骨後縮及下轉。\n❌ (C) 胸鎖乳突肌主要作用於頭頸部，單側收縮可使臉轉向對側。\n❌ (D) 前斜角肌可側屈頸部或抬高第一肋骨，協助吸氣。\n📚 出處：背部固有肌與脊柱運動"
@@ -150,7 +150,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
     "髂肌（iliacus muscle）",
     "股薄肌（gracilis muscle）",
     "恥骨肌（pectineus muscle）",
-    "腰⼤肌（psoas major muscle）"
+    "腰大肌（psoas major muscle）"
    ],
    "a": 1,
    "exp": "✅ (B) 股薄肌由恥骨向下跨過膝關節，與縫匠肌、半腱肌共同止於脛骨近端內側，形成鵝足。\n❌ (A) 髂肌與腰大肌共同止於股骨小轉子。\n❌ (C) 恥骨肌由恥骨上支連至股骨後方的恥骨肌線。\n❌ (D) 腰大肌自腰椎附近向下，經髖關節前方止於股骨小轉子。\n📚 出處：下肢肌肉的附著點與鵝足"
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "控制說話能⼒的布羅卡⽒區（Broca's area）是位在⼤腦的那⼀葉？",
+   "q": "控制說話能力的布羅卡氏區（Broca's area）是位在大腦的那一葉？",
    "o": [
     "額葉（frontal lobe）",
     "頂葉（parietal lobe）",
@@ -201,12 +201,12 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "中樞神經的那兩個部位，是衍⽣⾃胚胎的後腦（metencephalon）？",
+   "q": "中樞神經的那兩個部位，是衍生自胚胎的後腦（metencephalon）？",
    "o": [
     "橋腦（pons）、延腦（medulla oblongata）",
     "延腦（medulla oblongata）、脊髓（spinal cord）",
-    "橋腦（pons）、⼩腦（cerebellum)",
-    "⼩腦（cerebellum）、延腦（medulla oblongata）"
+    "橋腦（pons）、小腦（cerebellum)",
+    "小腦（cerebellum）、延腦（medulla oblongata）"
    ],
    "a": 2,
    "exp": "✅ (C) 次級腦泡中的後腦（metencephalon）發育成橋腦與小腦，兩者分別位於第四腦室的腹側與背側。\n❌ (A) 橋腦來源正確，延腦則來自末腦（myelencephalon）。\n❌ (B) 延腦來自末腦，脊髓來自腦泡以下的神經管。\n❌ (D) 小腦來自後腦，延腦來自另一個次級腦泡。\n📚 出處：神經胚胎學的次級腦泡及其衍生構造"
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "⾺尾（cauda equina）主要是由那些脊神經（spinal nerves）所構成？",
+   "q": "馬尾（cauda equina）主要是由那些脊神經（spinal nerves）所構成？",
    "o": [
     "頸神經（cervical spinal nerves）、胸神經（thoracic spinal nerves）",
     "胸神經（thoracic spinal nerves）、腰神經（lumbar spinal nerves）",
@@ -232,8 +232,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "q": "下列那兩對顱神經（cranial nerves），不直接與腦幹（brain stem）連結？",
    "o": [
     "嗅神經（olfactory nerve）、視神經（optic nerve）",
-    "滑⾞神經（trochlear nerve）、外展神經（abducens nerve）",
-    "迷⾛神經（vagus nerve）、副神經（accessory nerve）",
+    "滑車神經（trochlear nerve）、外展神經（abducens nerve）",
+    "迷走神經（vagus nerve）、副神經（accessory nerve）",
     "舌咽神經（glossopharyngeal nerve）、舌下神經（hypoglossal nerve）"
    ],
    "a": 0,
@@ -259,7 +259,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "type": "single",
    "q": "下列何者不含有內臟運動神經元（visceral motor neuron）？",
    "o": [
-    "⽿神經節（otic ganglion）",
+    "耳神經節（otic ganglion）",
     "背根神經節（dorsal root ganglion）",
     "頸上神經節（superior cervical ganglion）",
     "腹腔神經節（celiac ganglion）"
@@ -271,11 +271,11 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列何者⽀配縫匠肌（sartorius muscle）？",
+   "q": "下列何者支配縫匠肌（sartorius muscle）？",
    "o": [
     "閉孔神經（obturator nerve）",
     "坐骨神經（sciatic nerve）",
-    "⽣殖股神經（genitofemoral nerve）",
+    "生殖股神經（genitofemoral nerve）",
     "股神經（femoral nerve）"
    ],
    "a": 3,
@@ -287,9 +287,9 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "type": "single",
    "q": "下列何者不參與味覺訊息（gustatory sensation）的傳遞？",
    "o": [
-    "⾯神經（facial nerve）",
+    "面神經（facial nerve）",
     "舌咽神經（glossopharyngeal nerve）",
-    "迷⾛神經（vagus nerve）",
+    "迷走神經（vagus nerve）",
     "舌下神經（hypoglossal nerve）"
    ],
    "a": 3,
@@ -301,7 +301,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "type": "single",
    "q": "有關下視丘（hypothalamus）的敘述，下列何者正確？",
    "o": [
-    "不產⽣激素（hormone）",
+    "不產生激素（hormone）",
     "分泌釋放激素控制腦下垂體（pituitary gland）後葉的分泌",
     "可以調節腦下垂體（pituitary gland）前葉釋放甲狀腺刺激激素（thyroid-stimulating hormone）",
     "位於腦幹（brain stem）"
@@ -315,9 +315,9 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "type": "single",
    "q": "下列關於中央凹（fovea centralis）之敘述何者正確？",
    "o": [
-    "⼜稱視神經盤",
-    "具有最多⾊素細胞",
-    "含最⼤量錐細胞",
+    "又稱視神經盤",
+    "具有最多色素細胞",
+    "含最大量錐細胞",
     "是中央動脈與靜脈進出之處"
    ],
    "a": 2,
@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "q": "腎上腺所分泌的激素透過下列何者進入循環系統？",
    "o": [
     "脾靜脈",
-    "肝⾨靜脈",
+    "肝門靜脈",
     "奇靜脈",
     "腎上腺靜脈"
    ],
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列組織切片圖（圖1是低倍、圖2是⾼倍）是何結構？圖1 圖2",
+   "q": "下列組織切片圖（圖1是低倍、圖2是高倍）是何結構？圖1 圖2",
    "o": [
     "脾（spleen）",
     "闌尾（appendix）",
@@ -356,7 +356,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列何淋巴器官都具有⾨（hilum）的構造？",
+   "q": "下列何淋巴器官都具有門（hilum）的構造？",
    "o": [
     "脾（spleen）、淋巴結（lymph node）",
     "扁桃體（tonsil）、闌尾（appendix）",
@@ -370,12 +370,12 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是⼼臟骨架（cardiac skeleton）的功能？",
+   "q": "下列何者不是心臟骨架（cardiac skeleton）的功能？",
    "o": [
-    "⼼臟瓣膜附著",
-    "⼼臟肌⾁附著",
+    "心臟瓣膜附著",
+    "心臟肌肉附著",
     "傳導電流",
-    "防⽌瓣膜過度張開"
+    "防止瓣膜過度張開"
    ],
    "a": 2,
    "exp": "✅ (C) 心臟纖維骨架可隔絕心房與心室肌之間的直接電傳導。正常電訊號經房室束穿過骨架傳到心室。\n❌ (A) 纖維環是心臟瓣膜的附著處，可支撐瓣葉。\n❌ (B) 心房肌與心室肌皆有部分肌纖維附著於纖維骨架。\n❌ (D) 纖維環維持瓣口形狀與口徑，可防止瓣口過度擴張。\n📚 出處：心臟纖維骨架與房室電傳導"
@@ -384,7 +384,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "某病⼈因⾎糖過低導致昏迷，醫師經由頸外靜脈進⾏葡萄糖的點滴注射，其葡萄糖從注射部位最快到達腦部的路徑中，那⼀條⾎管不包括在內？",
+   "q": "某病人因血糖過低導致昏迷，醫師經由頸外靜脈進行葡萄糖的點滴注射，其葡萄糖從注射部位最快到達腦部的路徑中，那一條血管不包括在內？",
    "o": [
     "肺動脈",
     "肺靜脈",
@@ -398,7 +398,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "升結腸的⾎流，主要來⾃於下列何者？",
+   "q": "升結腸的血流，主要來自於下列何者？",
    "o": [
     "右腎動脈",
     "右髂總動脈",
@@ -414,10 +414,10 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "type": "single",
    "q": "胸腺位於下列何處？",
    "o": [
-    "胸骨後⽅",
-    "肺下⽅",
+    "胸骨後方",
+    "肺下方",
     "頸部",
-    "主動脈⼸後⽅"
+    "主動脈弓後方"
    ],
    "a": 0,
    "exp": "✅ (A) 胸腺主要位於胸骨柄後方的上縱膈，可向下延伸至前縱膈，位於心包及大血管之前。\n❌ (B) 肺下方緊鄰橫膈，胸腺位於兩肺之間的縱膈。\n❌ (C) 胸腺上端可延伸至頸根部，但主要部分位於胸腔。\n❌ (D) 胸腺與主動脈弓的典型相對位置為胸腺在前、主動脈弓在後。\n📚 出處：縱膈分區與胸腺的位置"
@@ -426,12 +426,12 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "如圖所⽰，左邊是肝臟⼩葉（lobule）的組織切片，右邊是⽰意圖。若（甲）代表中央靜脈（centralvein），則下列敘述何者錯誤？",
+   "q": "如圖所示，左邊是肝臟小葉（lobule）的組織切片，右邊是示意圖。若（甲）代表中央靜脈（centralvein），則下列敘述何者錯誤？",
    "o": [
-    "（⼄）會匯流到肝靜脈（hepatic vein）",
-    "（丙）區域含有⾨靜脈（portal vein）分枝",
-    "（丙）區域的⾎液經由⾎管竇（liver sinusoid）流向（甲）",
-    "（丙）區域的膽汁經由膽⼩管（bile canaliculi）流向（甲）"
+    "（乙）會匯流到肝靜脈（hepatic vein）",
+    "（丙）區域含有門靜脈（portal vein）分枝",
+    "（丙）區域的血液經由血管竇（liver sinusoid）流向（甲）",
+    "（丙）區域的膽汁經由膽小管（bile canaliculi）流向（甲）"
    ],
    "a": 3,
    "fig": "img/q/108030_309_11_30.webp",
@@ -445,8 +445,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "o": [
     "聲帶是由韌帶（ligament）構成",
     "聲帶連接著甲狀軟骨（thyroid cartilage）和杓狀軟骨（arytenoid cartilage）",
-    "發⾼⾳時，聲帶須拉緊（tense）",
-    "聲帶的⻑度越⻑，越容易發出⾼⾳"
+    "發高音時，聲帶須拉緊（tense）",
+    "聲帶的長度越長，越容易發出高音"
    ],
    "a": 3,
    "exp": "✅ (D) 在張力與單位長度質量相同時，振動部分越長，基頻越低。發高音時，主要靠提高聲帶張力與變薄來加快振動。\n❌ (A) 聲韌帶構成真聲帶的支架，完整聲襞還包括覆蓋的黏膜與聲帶肌。\n❌ (B) 聲韌帶前端附於甲狀軟骨，後端附於杓狀軟骨的聲帶突。\n❌ (C) 環甲肌收縮可拉緊聲帶、提高振動頻率，發出較高音。\n📚 出處：喉部解剖與聲帶振動的音高調節"
@@ -458,9 +458,9 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "q": "下列有關消化道的黏膜層（mucosa）的敘述，何者正確？",
    "o": [
     "腺體不分布於此層",
-    "具有抵抗微⽣物入侵的淋巴組織（mucosa-associated lymphoid tissue）",
-    "食道黏膜層的上⽪細胞屬於柱狀上⽪細胞（columnar epithelium）",
-    "肛⾨末段缺少黏膜的構造"
+    "具有抵抗微生物入侵的淋巴組織（mucosa-associated lymphoid tissue）",
+    "食道黏膜層的上皮細胞屬於柱狀上皮細胞（columnar epithelium）",
+    "肛門末段缺少黏膜的構造"
    ],
    "a": 1,
    "exp": "✅ (B) 消化道黏膜的固有層含淋巴細胞與淋巴小結，可辨認從腸腔進入的抗原，形成局部免疫防禦。\n❌ (A) 胃腺與腸腺都分布於黏膜層。\n❌ (C) 食道黏膜為非角化複層鱗狀上皮，可承受食團摩擦。\n❌ (D) 肛管仍有黏膜，上皮向末端逐漸轉為複層鱗狀上皮，再與肛門周圍皮膚相接。\n📚 出處：消化管壁的黏膜層與黏膜相關淋巴組織"
@@ -471,10 +471,10 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "type": "single",
    "q": "下列有關乳房（breast）構造的敘述，何者正確？",
    "o": [
-    "乳腺（mammary glands）的上⽪是由多層的扁平上⽪細胞（squamous epithelial cells）組成",
-    "青春期時乳房明顯增⼤，⼤部分是因為脂肪組織增加",
+    "乳腺（mammary glands）的上皮是由多層的扁平上皮細胞（squamous epithelial cells）組成",
+    "青春期時乳房明顯增大，大部分是因為脂肪組織增加",
     "乳房的淋巴液主要回流到乳糜池（cisterna chyli）",
-    "乳房的主要⾎液供應來⾃胸部主動脈的許多無名⼩分枝"
+    "乳房的主要血液供應來自胸部主動脈的許多無名小分枝"
    ],
    "a": 1,
    "exp": "✅ (B) 青春期乳房發育時，乳管增生、延長，脂肪組織也明顯增加。脂肪沉積是乳房體積增大的主要原因。\n❌ (A) 乳腺分泌部主要由單層立方至柱狀上皮構成，外側有肌上皮細胞。\n❌ (C) 乳房淋巴液主要流向腋淋巴結，部分流向胸骨旁淋巴結。\n❌ (D) 主要血源包括內胸動脈穿支及外側胸動脈等具名血管。\n📚 出處：乳房的青春期發育、血液供應與淋巴引流"
@@ -483,12 +483,12 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "女性的⼦宮、膀胱和直腸的位置，⾃⾝體前⾯到後⾯，依序排列下列何者正確？",
+   "q": "女性的子宮、膀胱和直腸的位置，自身體前面到後面，依序排列下列何者正確？",
    "o": [
-    "⼦宮－膀胱－直腸",
-    "膀胱－⼦宮－直腸",
-    "膀胱－直腸－⼦宮",
-    "⼦宮－直腸－膀胱"
+    "子宮－膀胱－直腸",
+    "膀胱－子宮－直腸",
+    "膀胱－直腸－子宮",
+    "子宮－直腸－膀胱"
    ],
    "a": 1,
    "exp": "✅ (B) 從女性骨盆正中矢狀面觀察，恥骨聯合後方先是膀胱，再是子宮，最後是靠近薦骨的直腸。\n❌ (A) 膀胱位於子宮前方，此排列顛倒了兩者。\n❌ (C) 直腸位於子宮後方，子宮介於膀胱與直腸之間。\n❌ (D) 膀胱在三者中最靠前，直腸最靠後。\n📚 出處：女性骨盆臟器的矢狀面位置關係"
@@ -497,12 +497,12 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列何者具有單層扁平上⽪？",
+   "q": "下列何者具有單層扁平上皮？",
    "o": [
-    "次級⽀氣管",
-    "三級⽀氣管",
+    "次級支氣管",
+    "三級支氣管",
     "肺泡",
-    "終末細⽀氣管"
+    "終末細支氣管"
    ],
    "a": 2,
    "exp": "✅ (C) 肺泡表面大部分由扁平的第一型肺泡細胞覆蓋，形成很薄的氣血屏障，有利氧與二氧化碳擴散。\n❌ (A) 次級支氣管主要由假複層纖毛柱狀上皮覆蓋，可運送黏液。\n❌ (B) 三級支氣管仍以纖毛上皮為主，負責傳導與清除吸入的顆粒。\n❌ (D) 終末細支氣管主要為單層立方上皮，含纖毛細胞與棒狀細胞。\n📚 出處：呼吸道上皮的變化與肺泡組織學"
@@ -514,8 +514,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "q": "下列有關輸尿管的敘述，何者錯誤？",
    "o": [
     "是腹膜後的構造",
-    "由膀胱後⽅以傾斜的⾓度穿越膀胱壁",
-    "在膀胱的兩側開⼝，各有⼀個括約肌",
+    "由膀胱後方以傾斜的角度穿越膀胱壁",
+    "在膀胱的兩側開口，各有一個括約肌",
     "管壁的平滑肌有內縱外環兩層"
    ],
    "a": 2,
@@ -525,12 +525,12 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列何者與真核細胞內蛋⽩質合成過程的調控作⽤無關？",
+   "q": "下列何者與真核細胞內蛋白質合成過程的調控作用無關？",
    "o": [
     "DNA轉錄到mRNA之速度",
-    "核糖體與起始蛋⽩的組合速度",
+    "核糖體與起始蛋白的組合速度",
     "mRNA在細胞質的降解速度",
-    "蛋⽩質的後修飾作⽤"
+    "蛋白質的後修飾作用"
    ],
    "a": 3,
    "exp": "✅ (D) 蛋白質後修飾作用於已合成的多胜肽，可改變其活性、位置或穩定性，在本題分類中屬蛋白質合成之後的調控。\n❌ (A) 轉錄速率會改變可供轉譯的mRNA數量。\n❌ (B) 核糖體與起始因子的組合速率，會影響轉譯啟動的頻率。\n❌ (C) mRNA降解越快，可被核糖體反覆轉譯的時間越短。\n📚 出處：真核基因表現的轉錄、轉譯與轉譯後調控"
@@ -539,12 +539,12 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列有關神經細胞的靜⽌膜電位敘述，何者正確？",
+   "q": "下列有關神經細胞的靜止膜電位敘述，何者正確？",
    "o": [
-    "與細胞膜對離⼦的通透度並無相關",
-    "與鈉鉀離⼦幫浦無關",
-    "接近鉀離⼦的平衡電位",
-    "接近鈉離⼦的平衡電位"
+    "與細胞膜對離子的通透度並無相關",
+    "與鈉鉀離子幫浦無關",
+    "接近鉀離子的平衡電位",
+    "接近鈉離子的平衡電位"
    ],
    "a": 2,
    "exp": "✅ (C) 神經元靜止時，膜對鉀離子的通透性比對鈉離子高，因此靜止膜電位較接近鉀離子的平衡電位。\n❌ (A) 各離子的濃度梯度及相對通透性共同決定膜電位。\n❌ (B) 鈉鉀幫浦維持膜兩側的鈉、鉀濃度差，也有少量直接的生電作用。\n❌ (D) 靜止時鈉通透性較低，膜電位與鈉的正值平衡電位相距較遠。\n📚 出處：神經元靜止膜電位與離子通透性"
@@ -558,7 +558,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
     "調節呼吸節律",
     "調節體溫",
     "控制飢餓與飽食反應",
-    "調節⼝渴反應"
+    "調節口渴反應"
    ],
    "a": 0,
    "exp": "✅ (A) 基本呼吸節律主要由延腦的神經網路產生，並受橋腦調節。下視丘可因情緒或體溫改變呼吸，但產生節律不是其主要功能。\n❌ (B) 下視丘整合溫度訊息，調節出汗、顫抖等反應。\n❌ (C) 下視丘整合能量儲存與進食訊號，影響飢餓感及飽足感。\n❌ (D) 下視丘相關網路感受滲透壓變化，可引起口渴並促進飲水。\n📚 出處：下視丘的恆定調節與腦幹呼吸中樞"
@@ -567,7 +567,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為多巴胺（dopamine）的作⽤機轉？",
+   "q": "下列何者為多巴胺（dopamine）的作用機轉？",
    "o": [
     "抑制交感（sympathetic）神經活性",
     "抑制副交感（parasympathetic）神經活性",
@@ -580,12 +580,12 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列何者主要負責將痛覺訊息從周邊組織傳送到⼤腦⽪質？",
+   "q": "下列何者主要負責將痛覺訊息從周邊組織傳送到大腦皮質？",
    "o": [
-    "⽪質脊髓徑路（corticospinal pathway）",
+    "皮質脊髓徑路（corticospinal pathway）",
     "背柱徑路（dorsal column pathway）",
     "脊髓視丘徑路（spinothalamic pathway）",
-    "脊髓⼩腦徑路（spinocerebellar pathway）"
+    "脊髓小腦徑路（spinocerebellar pathway）"
    ],
    "a": 2,
    "exp": "✅ (C) 身體的痛覺纖維進入脊髓後角後換元，第二級神經元跨至對側，沿脊髓視丘徑上行，再由視丘投射至體感覺皮質。\n❌ (A) 皮質脊髓徑是由大腦下行的隨意運動路徑。\n❌ (B) 背柱主要傳遞精細觸覺、振動覺與意識性本體覺。\n❌ (D) 脊髓小腦徑主要把非意識性本體覺傳至小腦，協助協調動作。\n📚 出處：體感覺上行路徑與前外側系統"
@@ -594,7 +594,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "神經細胞膜鉀離⼦通透性增加時，通常會造成：",
+   "q": "神經細胞膜鉀離子通透性增加時，通常會造成：",
    "o": [
     "去極化（depolarization）",
     "動作電位（action potential）",
@@ -608,12 +608,12 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "⼤偉是⼀百公尺短跑國⼿，⽽⼩傑是⾺拉松國⼿。與⼤偉相比，⼩傑的肌⾁可能有什麼不同？",
+   "q": "大偉是一百公尺短跑國手，而小傑是馬拉松國手。與大偉相比，小傑的肌肉可能有什麼不同？",
    "o": [
-    "更多肝醣（glycogen）被貯存在⼩傑的第IIb型骨骼肌纖維中",
-    "在⼩傑的第I型和第IIa型骨骼肌纖維中有更多的粒線體（mitochondria）",
-    "⼩傑的第I型骨骼肌纖維中有較少的肌紅蛋⽩（myoglobin）",
-    "在⼩傑肌⾁中，只有第IIb型骨骼肌纖維直徑變⼤"
+    "更多肝醣（glycogen）被貯存在小傑的第IIb型骨骼肌纖維中",
+    "在小傑的第I型和第IIa型骨骼肌纖維中有更多的粒線體（mitochondria）",
+    "小傑的第I型骨骼肌纖維中有較少的肌紅蛋白（myoglobin）",
+    "在小傑肌肉中，只有第IIb型骨骼肌纖維直徑變大"
    ],
    "a": 1,
    "exp": "✅ (B) 馬拉松仰賴長時間有氧供能。耐力訓練可增加第I型與第IIa型肌纖維的粒線體含量，提高氧化代謝能力。\n❌ (A) 第IIb型偏重快速糖解，其肝醣儲量增加不是區別耐力選手的典型特徵。\n❌ (C) 第I型纖維富含肌紅蛋白，有利氧的儲存與運送。\n❌ (D) 耐力訓練的典型適應包括氧化能力與微血管供應增加，並非只有快速纖維肥大。\n📚 出處：骨骼肌纖維類型與耐力訓練的適應"
@@ -624,8 +624,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "type": "single",
    "q": "下列有關食物經消化分解吸收後的葡萄糖（glucose）敘述，何者正確？",
    "o": [
-    "葡萄糖進入肌⾁被轉化成為胺基酸",
-    "此時只有⼤腦把葡萄糖做為能量主要來源",
+    "葡萄糖進入肌肉被轉化成為胺基酸",
+    "此時只有大腦把葡萄糖做為能量主要來源",
     "葡萄糖進入肝臟可被轉化成為脂肪",
     "此時葡萄糖無法像脂肪酸被脂肪組織吸收"
    ],
@@ -636,7 +636,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是影響⼼搏輸出量（stroke volume）的主要因素？",
+   "q": "下列何者不是影響心搏輸出量（stroke volume）的主要因素？",
    "o": [
     "前負荷（preload）",
     "後負荷（afterload）",
@@ -650,11 +650,11 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "⼼電圖的P波發⽣於⼼臟週期的那個階段？",
+   "q": "心電圖的P波發生於心臟週期的那個階段？",
    "o": [
     "快速充填期（ventricular filling）",
     "等體積收縮期（isovolumetric ventricular contraction）",
-    "射⾎期（ventricular ejection）",
+    "射血期（ventricular ejection）",
     "等體積舒張期（isovolumetric ventricular relaxation）"
    ],
    "a": 0
@@ -663,12 +663,12 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列何種離⼦通道不參與⼼室⼼肌細胞去極化、極化、再極化的過程？",
+   "q": "下列何種離子通道不參與心室心肌細胞去極化、極化、再極化的過程？",
    "o": [
-    "電壓依賴型鈉離⼦通道（voltage-gated Na+ channels）",
-    "T型鈣離⼦通道（T-type Ca2+ channels）",
-    "L型鈣離⼦通道（L-type Ca2+ channels）",
-    "鉀離⼦通道（K+ channels）"
+    "電壓依賴型鈉離子通道（voltage-gated Na+ channels）",
+    "T型鈣離子通道（T-type Ca2+ channels）",
+    "L型鈣離子通道（L-type Ca2+ channels）",
+    "鉀離子通道（K+ channels）"
    ],
    "a": 1,
    "exp": "✅ (B) 正常成人心室工作肌的典型動作電位不依賴T型鈣通道。這類通道較常見於節律細胞，參與舒張期去極化。\n❌ (A) 快速電壓依賴型鈉通道開啟，使鈉離子內流，形成第0期快速去極化。\n❌ (C) L型鈣通道使鈣離子持續內流，參與第2期平台並引發收縮。\n❌ (D) 鉀離子外流參與再極化，部分鉀通道也協助維持靜止膜電位。\n📚 出處：心室工作肌與節律細胞的動作電位"
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "凝⾎的內在路徑（intrinsic pathway）上的第⼀個凝⾎因⼦為何？",
+   "q": "凝血的內在路徑（intrinsic pathway）上的第一個凝血因子為何？",
    "o": [
     "V",
     "VII",
@@ -691,12 +691,12 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是使微⾎管內壓增加的主要原因？",
+   "q": "下列何者是使微血管內壓增加的主要原因？",
    "o": [
-    "靜脈端壓⼒增加",
-    "動脈端⾎管收縮",
-    "微⾎管內⽪細胞收縮",
-    "⾎漿內⽩蛋⽩含量下降"
+    "靜脈端壓力增加",
+    "動脈端血管收縮",
+    "微血管內皮細胞收縮",
+    "血漿內白蛋白含量下降"
    ],
    "a": 0,
    "exp": "✅ (A) 靜脈端壓力升高會妨礙微血管血液流出，使上游微血管的靜水壓上升，推動更多液體向組織濾出。\n❌ (B) 小動脈收縮會增加流入阻力，通常使下游微血管壓降低。\n❌ (C) 內皮細胞收縮主要使細胞間隙變大，增加血管通透性。\n❌ (D) 白蛋白下降主要降低血漿膠體滲透壓，與微血管靜水壓升高機轉不同。\n📚 出處：微循環的微血管靜水壓與液體交換"
@@ -705,12 +705,12 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下列何者在⾎液中的變化最能刺激中樞化學接受器（central chemoreceptors）⽽增加通氣量（ventilation）？",
+   "q": "下列何者在血液中的變化最能刺激中樞化學接受器（central chemoreceptors）而增加通氣量（ventilation）？",
    "o": [
-    "與⼆氧化碳無關的酸（non-CO2 acid）⽣成增加",
-    "動脈⾎氧分壓下降",
-    "動脈⾎氫離⼦濃度增加",
-    "動脈⾎⼆氧化碳分壓增加"
+    "與二氧化碳無關的酸（non-CO2 acid）生成增加",
+    "動脈血氧分壓下降",
+    "動脈血氫離子濃度增加",
+    "動脈血二氧化碳分壓增加"
    ],
    "a": 3,
    "exp": "✅ (D) 血中二氧化碳容易通過血腦障壁，在腦脊液中形成氫離子。局部酸化刺激延腦的中樞化學接受器，使通氣增加。\n❌ (A) 非揮發性酸造成的急性酸血症，主要經周邊化學接受器刺激呼吸。\n❌ (B) 動脈血氧分壓下降主要刺激頸動脈體等周邊化學接受器。\n❌ (C) 血中氫離子不易通過血腦障壁，對中樞接受器的急性直接作用較小。\n📚 出處：呼吸的中樞與周邊化學調節"
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "某⼈的肺活量（vital capacity）是4.8公升，潮氣容積（tidal volume）是0.5公升，吸氣儲備容積（inspiratory reserve volume）是3.3公升。則其呼氣儲備容積（expiratory reserve volume）是多少公升？",
+   "q": "某人的肺活量（vital capacity）是4.8公升，潮氣容積（tidal volume）是0.5公升，吸氣儲備容積（inspiratory reserve volume）是3.3公升。則其呼氣儲備容積（expiratory reserve volume）是多少公升？",
    "o": [
     "1.0",
     "1.5",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "腎⾎漿流量（renal plasma flow, RPF）是每單位時間到達腎臟的⾎漿體積，其計算依據的原理為何？",
+   "q": "腎血漿流量（renal plasma flow, RPF）是每單位時間到達腎臟的血漿體積，其計算依據的原理為何？",
    "o": [
     "伯努利原理（Bernoulli's principle）",
     "菲克原理（Fick principle）",
@@ -749,10 +749,10 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "type": "single",
    "q": "有關腎素（renin）之敘述，下列何者錯誤？",
    "o": [
-    "亦被稱為⾎管收縮素原酶（angiotensinogenase）",
-    "當⼤量失⾎或⾎壓下降時，這個系統會被啟動來協助調節體內的⾎壓與細胞外液量之平衡",
-    "腎素催化⾎管收縮素原（angiotensinogen）⽔解產⽣⾎管收縮素I（angiotensin I），即可提⾼⾎壓",
-    "腎素的主要功能是通過升⾼⾎壓來維持腎絲球濾過率 （glomerular filtration rate, GFR)"
+    "亦被稱為血管收縮素原酶（angiotensinogenase）",
+    "當大量失血或血壓下降時，這個系統會被啟動來協助調節體內的血壓與細胞外液量之平衡",
+    "腎素催化血管收縮素原（angiotensinogen）水解產生血管收縮素I（angiotensin I），即可提高血壓",
+    "腎素的主要功能是通過升高血壓來維持腎絲球濾過率 （glomerular filtration rate, GFR)"
    ],
    "a": 2,
    "exp": "✅ (C) 腎素確實能產生血管收縮素I，但其直接升壓效力很弱，主要須經轉換酶轉成血管收縮素II後才有明顯升壓作用。\n❌ (A) 腎素可切割血管收縮素原，故又稱血管收縮素原酶。\n❌ (B) 失血或腎灌流壓下降會促進腎素釋放，協助維持血壓與體液量。\n❌ (D) 此系統可支持動脈壓，血管收縮素II也可收縮出球小動脈，協助維持腎絲球濾過。\n📚 出處：腎素－血管收縮素－醛固酮系統"
@@ -765,7 +765,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "o": [
     "胃泌素會刺激胃酸的分泌",
     "組織胺會刺激胃酸的分泌",
-    "⼄醯膽鹼會抑制胃酸的分泌",
+    "乙醯膽鹼會抑制胃酸的分泌",
     "體抑素（somatostatin）會抑制胃酸的分泌"
    ],
    "a": 2,
@@ -775,12 +775,12 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為消化道內吸收⽔分最⼤量的主要位置？",
+   "q": "下列何者為消化道內吸收水分最大量的主要位置？",
    "o": [
     "胃",
     "膽囊",
-    "⼩腸",
-    "⼤腸"
+    "小腸",
+    "大腸"
    ],
    "a": 2,
    "exp": "✅ (C) 小腸接收飲食中的水分與大量消化液，水會隨溶質吸收產生的滲透梯度移動，因此每日吸水總量最大。\n❌ (A) 胃主要儲存與攪拌食物，吸收的水量有限。\n❌ (B) 膽囊可吸收水與電解質以濃縮膽汁，處理的水量較少。\n❌ (D) 大腸回收小腸尚未吸收的水分並濃縮糞便，正常吸水總量低於小腸。\n📚 出處：消化道的水分平衡與腸道吸收"
@@ -792,9 +792,9 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "q": "有關胎兒養分來源的敘述，下列何者正確？",
    "o": [
     "懷孕前5週囊胚養分由胎盤運輸",
-    "懷孕時⺟體與臍帶⾎管直接相通以運輸養分",
-    "懷孕4個⽉後胎兒養分來源仰賴滋養層（trophoblast）",
-    "懷孕前5週囊胚之養分由⼦宮內膜提供"
+    "懷孕時母體與臍帶血管直接相通以運輸養分",
+    "懷孕4個月後胎兒養分來源仰賴滋養層（trophoblast）",
+    "懷孕前5週囊胚之養分由子宮內膜提供"
    ],
    "a": 3,
    "exp": "✅ (D) 妊娠初期，母體子宮內膜腺的分泌物及蛻膜組織提供養分，支持著床後的早期胚胎發育。\n❌ (A) 胎盤在早期逐步形成，不能用成熟胎盤的血液交換概括最初數週的營養供應。\n❌ (B) 母血流經絨毛間腔，胎血流經絨毛內血管，兩者隔著胎盤屏障交換物質。\n❌ (C) 四個月後主要由母血經胎盤供應養分，滋養層此時構成交換界面的一部分。\n📚 出處：胚胎早期的組織營養與胎盤循環"
@@ -805,10 +805,10 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "type": "single",
    "q": "下列敘述何者為負回饋（negative feedback）調控？",
    "o": [
-    "低⾎漿葡萄糖對於⽣⻑激素（GH）的影響",
-    "排卵前兩天雌激素（estrogen）對黃體⽣成素（LH）的影響",
-    "⾼⾎鈣對副甲狀腺素（PTH）的影響",
-    "⾼⾎鉀對醛固酮（aldosterone）的影響"
+    "低血漿葡萄糖對於生長激素（GH）的影響",
+    "排卵前兩天雌激素（estrogen）對黃體生成素（LH）的影響",
+    "高血鈣對副甲狀腺素（PTH）的影響",
+    "高血鉀對醛固酮（aldosterone）的影響"
    ],
    "a": 2
   },
@@ -818,10 +818,10 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "type": "single",
    "q": "下列有關甲狀腺素合成之敘述，何者錯誤？",
    "o": [
-    "所需要的材料為碘及甲狀腺球蛋⽩（thyroglobulin）上之酪胺酸（tyrosine）",
-    "碘離⼦以擴散作⽤進入甲狀腺濾泡細胞中",
-    "在濾泡膠體（lumen of follicle）中之甲狀腺球蛋⽩上進⾏",
-    "碘化甲狀腺球蛋⽩儲存在濾泡膠體（lumen of follicle）中"
+    "所需要的材料為碘及甲狀腺球蛋白（thyroglobulin）上之酪胺酸（tyrosine）",
+    "碘離子以擴散作用進入甲狀腺濾泡細胞中",
+    "在濾泡膠體（lumen of follicle）中之甲狀腺球蛋白上進行",
+    "碘化甲狀腺球蛋白儲存在濾泡膠體（lumen of follicle）中"
    ],
    "a": 1,
    "exp": "✅ (B) 碘離子由濾泡細胞基底外側的鈉碘同向運輸體攝入，利用鈉離子梯度逆濃度梯度累積，屬次級主動運輸。\n❌ (A) 甲狀腺素的原料包括碘及甲狀腺球蛋白上的酪胺酸殘基。\n❌ (C) 酪胺酸的碘化與偶聯在濾泡腔側、甲狀腺球蛋白上進行。\n❌ (D) 碘化甲狀腺球蛋白可儲存在濾泡膠體內，待需要時再被細胞攝回。\n📚 出處：甲狀腺激素合成的碘攝取、碘化與儲存"
@@ -830,7 +830,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "胰臟蘭⽒⼩島中的α細胞分泌下列何種激素？",
+   "q": "胰臟蘭氏小島中的α細胞分泌下列何種激素？",
    "o": [
     "升糖素（glucagon）",
     "胰島素（insulin）",
@@ -847,9 +847,9 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "q": "有關免疫系統之敘述，下列何者正確？",
    "o": [
     "嗜中性球（neutrophil）、嗜鹼性球（basophil）、嗜酸性球（eosinophil）與單核球（monocyte）起源於骨髓",
-    "肥⼤細胞（mast cell）由單核球分化⽽來",
-    "⾃然殺⼿細胞（natural killer cell）能產⽣特殊抗體來殺死細菌或病毒",
-    "漿細胞（plasma cell）由T細胞分化⽽來"
+    "肥大細胞（mast cell）由單核球分化而來",
+    "自然殺手細胞（natural killer cell）能產生特殊抗體來殺死細菌或病毒",
+    "漿細胞（plasma cell）由T細胞分化而來"
    ],
    "a": 0,
    "exp": "✅ (A) 成人的嗜中性球、嗜鹼性球、嗜酸性球及單核球都源自骨髓造血幹細胞，經髓系分化形成。\n❌ (B) 肥大細胞由造血前驅細胞進入組織後成熟，單核球典型的分化產物是巨噬細胞。\n❌ (C) 自然殺手細胞藉細胞毒性作用清除異常細胞，抗體由漿細胞分泌。\n❌ (D) 漿細胞是活化的B細胞進一步分化形成的抗體分泌細胞。\n📚 出處：造血細胞分化與先天、適應性免疫細胞"
@@ -858,12 +858,12 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列何種分⼦最有可能造成嗜中性⽩⾎球滾動缺陷？",
+   "q": "下列何種分子最有可能造成嗜中性白血球滾動缺陷？",
    "o": [
     "NADPH氧化酶",
     "整合素（integrin）",
     "選擇素（selectin）",
-    "B4⽩三烯素（leukotriene）"
+    "B4白三烯素（leukotriene）"
    ],
    "a": 2,
    "exp": "✅ (C) 選擇素與白血球表面的醣類配體可反覆結合、解離，使嗜中性球沿血管內皮滾動。這類作用缺損會直接妨礙滾動。\n❌ (A) NADPH氧化酶參與吞噬後的呼吸爆發與殺菌。\n❌ (B) 整合素活化後主要促進牢固黏附，使已滾動的白血球停下來。\n❌ (D) 白三烯B4主要促進趨化，引導嗜中性球朝發炎處移動。\n📚 出處：急性發炎的白血球滾動、黏附與趨化"
@@ -872,12 +872,12 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "最常發⽣液化性壞死之器官為何？",
+   "q": "最常發生液化性壞死之器官為何？",
    "o": [
     "肝",
     "腦",
     "腎",
-    "⼼"
+    "心"
    ],
    "a": 1,
    "exp": "✅ (B) 腦組織缺血梗塞後，壞死組織會受酵素分解而軟化、液化，後期可留下囊腔，是液化性壞死的典型例子。\n❌ (A) 肝臟缺血造成肝細胞壞死時，通常呈凝固性壞死。\n❌ (C) 腎動脈分支阻塞造成的腎梗塞，典型為楔形凝固性壞死。\n❌ (D) 心肌梗塞的典型壞死型態也是凝固性壞死。\n📚 出處：細胞損傷的液化性壞死與凝固性壞死"
@@ -886,12 +886,12 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列有關家族性⾼膽固醇⾎症（familial hypercholesterolemia）的敘述何者錯誤？",
+   "q": "下列有關家族性高膽固醇血症（familial hypercholesterolemia）的敘述何者錯誤？",
    "o": [
     "多由LDL（low-density lipoprotein）接受器（receptor）基因突變引起",
-    "LDL（low-density lipoprotein）接受器在體內分布很廣，但約75%在脂肪及肌⾁組織，因此脂肪及肌⾁組織在LDL的代謝中扮演極重要的⾓⾊",
-    "異型接合⼦⾎中膽固醇濃度提⾼2⾄3倍",
-    "同型接合⼦⾎中膽固醇濃度提⾼⾄5倍"
+    "LDL（low-density lipoprotein）接受器在體內分布很廣，但約75%在脂肪及肌肉組織，因此脂肪及肌肉組織在LDL的代謝中扮演極重要的角色",
+    "異型接合子血中膽固醇濃度提高2至3倍",
+    "同型接合子血中膽固醇濃度提高至5倍"
    ],
    "a": 1,
    "exp": "✅ (B) 肝臟是藉LDL受體清除循環中LDL的主要器官。選項將主要清除部位歸於脂肪與肌肉，因而錯誤。\n❌ (A) 家族性高膽固醇血症最常見的病因是LDL受體基因的致病變異。\n❌ (C) 異型接合子仍有部分受體功能，血中膽固醇可升至正常的約2至3倍。\n❌ (D) 同型接合子的受體功能通常缺損更嚴重，未治療時膽固醇可達正常的約5倍甚至更高。\n📚 出處：家族性高膽固醇血症與LDL受體介導的清除"
@@ -900,7 +900,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "有關惡性腫瘤分級（grading）之主要依據，下列何者正確？①細胞之分化程度或退⾏性分化 ②有絲分裂之數量 ③淋巴結之⼤⼩ ④有無遠處轉移",
+   "q": "有關惡性腫瘤分級（grading）之主要依據，下列何者正確？①細胞之分化程度或退行性分化 ②有絲分裂之數量 ③淋巴結之大小 ④有無遠處轉移",
    "o": [
     "①②",
     "③④",
@@ -914,9 +914,9 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "肺癌有可能會出現庫欣⽒症候群 （Cushing syndrome）之原因，下列原因何者正確？",
+   "q": "肺癌有可能會出現庫欣氏症候群 （Cushing syndrome）之原因，下列原因何者正確？",
    "o": [
-    "腫瘤出⾎",
+    "腫瘤出血",
     "腫瘤分泌荷爾蒙",
     "腫瘤壞死",
     "腫瘤轉移"
@@ -928,7 +928,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "卡波⻄⽒⾁瘤（Kaposi sarcoma）的發⽣與下列何種病毒最有關？",
+   "q": "卡波西氏肉瘤（Kaposi sarcoma）的發生與下列何種病毒最有關？",
    "o": [
     "HHV-8（human herpes virus-8）",
     "EBV（Epstein-Barr virus）",
@@ -942,12 +942,12 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "⼼臟出現阿索夫⽒⼩體（Aschoff body）是下列何種⼼臟疾病之特徵？",
+   "q": "心臟出現阿索夫氏小體（Aschoff body）是下列何種心臟疾病之特徵？",
    "o": [
-    "⾼⾎壓性⼼臟病",
-    "⼼肌梗塞",
-    "細菌性⼼內膜炎",
-    "風濕性⼼臟病"
+    "高血壓性心臟病",
+    "心肌梗塞",
+    "細菌性心內膜炎",
+    "風濕性心臟病"
    ],
    "a": 3,
    "exp": "✅ (D) 阿索夫氏小體是風濕熱心臟炎的特徵性病灶，可見纖維素樣壞死，周圍聚集淋巴球及活化的巨噬細胞。\n❌ (A) 高血壓性心臟病的典型變化是左心室向心性肥厚。\n❌ (B) 心肌梗塞典型為缺血性凝固性壞死，後期形成瘢痕。\n❌ (C) 細菌性心內膜炎主要在瓣膜形成含微生物、纖維蛋白與血小板的贅生物。\n📚 出處：風濕熱與風濕性心臟病的組織病理"
@@ -956,7 +956,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "胸腔積⽔所造成的肺擴張不全（atelectasis）是屬於下列何種型態？",
+   "q": "胸腔積水所造成的肺擴張不全（atelectasis）是屬於下列何種型態？",
    "o": [
     "再吸收型（resorption）",
     "擠壓型（compression）",
@@ -970,11 +970,11 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Goodpasture syndrome除了在肺部可看到出⾎性間質性肺炎（hemorrhagic interstitial pneumonitis）外，常併發下列何者？",
+   "q": "Goodpasture syndrome除了在肺部可看到出血性間質性肺炎（hemorrhagic interstitial pneumonitis）外，常併發下列何者？",
    "o": [
     "腎絲球腎炎",
     "急性胰臟炎",
-    "急性⼼肌炎",
+    "急性心肌炎",
     "急性肝炎"
    ],
    "a": 0,
@@ -987,9 +987,9 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "q": "有關胃之戒環細胞癌（signet ring cell carcinoma）之敘述，下列何者正確？",
    "o": [
     "屬於分化良好的腺癌",
-    "因為細胞漿含有豐富脂肪⽽造成所謂戒環形態",
-    "當轉移⾄雙側卵巢時稱為Krukenberg tumor",
-    "與⽪⾰胃（linitis plastica）無關"
+    "因為細胞漿含有豐富脂肪而造成所謂戒環形態",
+    "當轉移至雙側卵巢時稱為Krukenberg tumor",
+    "與皮革胃（linitis plastica）無關"
    ],
    "a": 2,
    "exp": "✅ (C) 含戒環細胞的胃癌轉移至卵巢，形成的轉移性腫瘤稱為Krukenberg腫瘤，常累及雙側。\n❌ (A) 戒環細胞通常分散浸潤，缺乏良好的腺管形成，屬低黏附性癌。\n❌ (B) 戒環外觀來自胞質內黏液堆積，把細胞核擠至一側。\n❌ (D) 此型胃癌瀰漫浸潤胃壁，伴隨纖維化時可使胃壁僵硬增厚，形成皮革胃。\n📚 出處：胃低黏附性癌、皮革胃與Krukenberg腫瘤"
@@ -998,9 +998,9 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是造成嚴重食道靜脈曲張（esophageal varices）出⾎最常⾒的病因？",
+   "q": "下列何者是造成嚴重食道靜脈曲張（esophageal varices）出血最常見的病因？",
    "o": [
-    "⾼⾎壓",
+    "高血壓",
     "胃潰瘍",
     "胃食道逆流",
     "肝硬化"
@@ -1012,11 +1012,11 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "慢性消化性潰瘍（peptic ulcer）最常發⽣在下列何者？",
+   "q": "慢性消化性潰瘍（peptic ulcer）最常發生在下列何者？",
    "o": [
     "食道",
     "胃",
-    "⼗⼆指腸",
+    "十二指腸",
     "空腸"
    ],
    "a": 2,
@@ -1026,12 +1026,12 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "慢性B型肝炎的肝臟切片組織常⾒到⽑玻璃樣肝細胞（ground glass hepatocytes），這種特殊型態細胞是因下列何種物質堆積在肝細胞質內？",
+   "q": "慢性B型肝炎的肝臟切片組織常見到毛玻璃樣肝細胞（ground glass hepatocytes），這種特殊型態細胞是因下列何種物質堆積在肝細胞質內？",
    "o": [
-    "B型肝炎表⾯抗原（hepatitis B surface antigen, HBsAg）",
-    "B型肝炎核⼼抗原（hepatitis B core antigen, HBcAg）",
-    "抗B型肝炎表⾯抗原抗體（anti-hepatitis B surface antibody）",
-    "抗B型肝炎核⼼抗原抗體（anti-hepatitis B core antibody）"
+    "B型肝炎表面抗原（hepatitis B surface antigen, HBsAg）",
+    "B型肝炎核心抗原（hepatitis B core antigen, HBcAg）",
+    "抗B型肝炎表面抗原抗體（anti-hepatitis B surface antibody）",
+    "抗B型肝炎核心抗原抗體（anti-hepatitis B core antibody）"
    ],
    "a": 0,
    "exp": "✅ (A) 慢性B型肝炎時，表面抗原HBsAg可大量堆積於肝細胞內質網，使胞質呈均勻、細顆粒狀的毛玻璃外觀。\n❌ (B) 核心抗原HBcAg可在細胞核或胞質檢出，但毛玻璃樣變化對應的是表面抗原。\n❌ (C) 抗表面抗原抗體是宿主的免疫產物，並非此胞質堆積物。\n❌ (D) 抗核心抗原抗體是判讀感染史的血清指標，無法解釋此組織外觀。\n📚 出處：慢性B型肝炎的毛玻璃樣肝細胞"
@@ -1040,7 +1040,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "⼩結節性肝硬化（micronodular cirrhosis）是指其結節的直徑⼩於多少mm⽽⾔？",
+   "q": "小結節性肝硬化（micronodular cirrhosis）是指其結節的直徑小於多少mm而言？",
    "o": [
     "5",
     "10",
@@ -1054,12 +1054,12 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "⼀位22歲男性出現腹痛和深茶⾊尿，末梢⾎液有變形的紅⾎球，病⼈曾在兩天前吃多量蠶豆。此病⼈最可能罹患下列何種疾病？",
+   "q": "一位22歲男性出現腹痛和深茶色尿，末梢血液有變形的紅血球，病人曾在兩天前吃多量蠶豆。此病人最可能罹患下列何種疾病？",
    "o": [
-    "缺鐵性貧⾎（iron deficiency anemia）",
-    "陣發性夜間⾎紅素尿症（paroxysmal nocturnal hemoglobinuria）",
+    "缺鐵性貧血（iron deficiency anemia）",
+    "陣發性夜間血紅素尿症（paroxysmal nocturnal hemoglobinuria）",
     "葡萄糖-6-磷酸去氫酶缺乏症（glucose-6-phosphate dehydrogenase deficiency）",
-    "遺傳性球型⾎球症（hereditary spherocytosis）"
+    "遺傳性球型血球症（hereditary spherocytosis）"
    ],
    "a": 2,
    "exp": "✅ (C) 蠶豆造成氧化壓力。G6PD缺乏的紅血球難以維持還原型穀胱甘肽，容易急性溶血，出現深色尿，血片可見咬痕細胞。\n❌ (A) 缺鐵性貧血典型為小球性、低色素性貧血，通常沒有進食蠶豆後急性溶血的表現。\n❌ (B) 陣發性夜間血紅素尿症源於補體介導的溶血，缺乏蠶豆這項典型誘因。\n❌ (D) 遺傳性球形紅血球症源於紅血球膜骨架缺陷，血片以球形紅血球為主。\n📚 出處：G6PD缺乏症與氧化性溶血"
@@ -1068,12 +1068,12 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "下列危險因⼦何者與⼦宮內膜癌最不相關？",
+   "q": "下列危險因子何者與子宮內膜癌最不相關？",
    "o": [
     "肥胖",
-    "⾼⾎壓",
+    "高血壓",
     "糖尿病",
-    "⼈類乳突病毒"
+    "人類乳突病毒"
    ],
    "a": 3,
    "exp": "✅ (D) 高風險型人類乳突病毒與子宮頸癌密切相關，在這些選項中，與子宮內膜癌的關聯最弱。\n❌ (A) 脂肪組織可將雄性素轉為雌激素，肥胖可增加子宮內膜長期受到雌激素刺激的機會。\n❌ (B) 高血壓與子宮內膜癌風險在流行病學上相關，也常與肥胖並存。\n❌ (C) 糖尿病及胰島素阻抗與子宮內膜癌風險增加相關。\n📚 出處：子宮內膜癌的危險因子與子宮頸癌的病因"
@@ -1082,10 +1082,10 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為最常⾒的甲狀腺炎症疾病，與⾃體免疫性疾病有關，⾎中有⼤量抗甲狀腺抗體出現？",
+   "q": "下列何者為最常見的甲狀腺炎症疾病，與自體免疫性疾病有關，血中有大量抗甲狀腺抗體出現？",
    "o": [
-    "亞急性⾁芽腫性甲狀腺炎（subacute thyroiditis）",
-    "橋本⽒甲狀腺炎（Hashimoto thyroiditis）",
+    "亞急性肉芽腫性甲狀腺炎（subacute thyroiditis）",
+    "橋本氏甲狀腺炎（Hashimoto thyroiditis）",
     "亞急性淋巴性甲狀腺炎（subacute lymphocytic thyroiditis）",
     "Riedel甲狀腺炎（Riedel thyroiditis）"
    ],
@@ -1099,8 +1099,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "q": "存在腦下垂體後葉的是那兩種多胜肽激素？",
    "o": [
     "催產素（oxytocin）與抗利尿激素（antidiuretic hormone）",
-    "濾泡刺激素（follicle-stimulating hormone）與⽣⻑激素（growth hormone）",
-    "催產素（oxytocin）及腎上腺⽪質促進激素（adrenocorticotropic hormone）",
+    "濾泡刺激素（follicle-stimulating hormone）與生長激素（growth hormone）",
+    "催產素（oxytocin）及腎上腺皮質促進激素（adrenocorticotropic hormone）",
     "泌乳激素（prolactin）及濾泡刺激素（follicle-stimulating hormone）"
    ],
    "a": 0,
@@ -1110,12 +1110,12 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "下列有關腦部短暫缺⾎性發作（transient ischemic attack）的敘述，何者錯誤？",
+   "q": "下列有關腦部短暫缺血性發作（transient ischemic attack）的敘述，何者錯誤？",
    "o": [
-    "與腦梗塞的發⽣無關",
-    "5年內約1/3病⼈會發⽣腦梗塞",
+    "與腦梗塞的發生無關",
+    "5年內約1/3病人會發生腦梗塞",
     "與動脈粥狀硬化有關",
-    "1天之內，臨床症狀⾃動消失"
+    "1天之內，臨床症狀自動消失"
    ],
    "a": 0
   },
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "o": [
     "神經鞘瘤（schwannoma）",
     "顱咽管瘤（craniopharyngioma）",
-    "⾎管⺟細胞瘤（hemangioblastoma）",
+    "血管母細胞瘤（hemangioblastoma）",
     "腦下垂體腺瘤（pituitary adenoma）"
    ],
    "a": 0,

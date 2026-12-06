@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['gao-113-1-p027'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "藍牙（Bluetooth）是屬於下列那一方面的技術？",
+   "q": "藍牙（Bluetooth）是屬於下列那一方面的技術？",
    "o": [
     "資料壓縮",
     "無線通訊",

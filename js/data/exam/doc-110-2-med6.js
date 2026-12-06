@@ -1080,7 +1080,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med6'] = {
     "親密伴侶暴力的發生常有其週而復始的循環現象",
     "受暴者最危險的時期是在揭露受到暴力侵犯到試圖離開施暴者的時候",
     "接觸受暴者時應避免問及是否有自殺或殺人意圖",
-    "多處傷口且傷痕癒合狀況不一，應考慮親密伴侶暴力的可能性"
+    "多處傷口且傷痕癒合狀況不一，應考慮親密伴侶暴力的可能性"
    ],
    "a": 2,
    "exp": "✅ (C) 這一句最不適當：接觸受暴者時「必須」主動評估自殺與殺人意圖——受暴者的自殺風險顯著上升，施暴者的殺人風險也需納入致命性評估（lethality assessment），迴避不問等於放棄最重要的安全評估。\n❌ (A) 這一句是對的：親密伴侶暴力常呈現「緊張累積→暴力爆發→蜜月／懊悔」的循環，這也是受暴者難以離開的原因之一。\n❌ (B) 這一句是對的：揭露受暴到準備離開的這段期間致命風險最高，安全計畫必須在此時特別謹慎。\n❌ (D) 這一句是對的：多處傷口且新舊癒合程度不一，是反覆受暴的重要客觀線索。\n📚 出處：USPSTF《Screening for Intimate Partner Violence, Elder Abuse, and Abuse of Vulnerable Adults》(JAMA 2018)；WHO《Responding to intimate partner violence and sexual violence against women: WHO clinical and policy guidelines》。"

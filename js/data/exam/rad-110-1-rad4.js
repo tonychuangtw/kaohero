@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad4'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "進行靜脈注射泌尿道攝影（IVU）時，有一側腎臟在30分鐘仍然只看到的腫大的腎盂，下列何種處置最適當？",
+   "q": "進行靜脈注射泌尿道攝影（IVU）時，有一側腎臟在30分鐘仍然只看到的腫大的腎盂，下列何種處置最適當？",
    "o": [
     "再打多一點造影劑",
     "可以延遲攝影以確定輸尿管阻塞的位置",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad4'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於vascular interventional procedure？",
+   "q": "下列何者屬於vascular interventional procedure？",
    "o": [
     "PTCD（percutaneous transhepatic cholangiography and drainage）",
     "PCN（percutaneous nephrostomy）",
@@ -427,7 +427,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad4'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Temporal bone HRCT（high resolution computed tomography）檢查，通常影像切面厚度為下列那一項？",
+   "q": "Temporal bone HRCT（high resolution computed tomography）檢查，通常影像切面厚度為下列那一項？",
    "o": [
     "0.05～0.2 mm",
     "0.5～1 mm",
@@ -738,7 +738,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad4'] = {
    "q": "相對於contrast enhanced MR angiography，下列何者是time-of-flight MR angiography的優點？",
    "o": [
     "成像時間較短",
-    "可提供所有血流方向訊息",
+    "可提供所有血流方向訊息",
     "不容易受靜脈訊號污染",
     "可和亞急性血塊分辨"
    ],
@@ -749,7 +749,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad4'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "關於質子磁振頻譜之頻峰的敘述，下列何者錯誤？",
+   "q": "關於質子磁振頻譜之頻峰的敘述，下列何者錯誤？",
    "o": [
     "水分子的頻峰會在4.7 ppm",
     "頻峰寬度正比於T2長度",
@@ -792,7 +792,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad4'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列有關磁振造影中，使用造影劑Gd-DTPA作用的敘述，那一項最正確？",
+   "q": "下列有關磁振造影中，使用造影劑Gd-DTPA作用的敘述，那一項最正確？",
    "o": [
     "縮短T1使得在T1加權影像時訊號增強",
     "縮短T2使得在T2加權影像時訊號增強",

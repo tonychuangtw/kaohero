@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph5'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列何者最不影響電痙治療（electroconvulsive therapy, ECT）之療效？",
+   "q": "下列何者最不影響電痙治療（electroconvulsive therapy, ECT）之療效？",
    "o": [
     "carbamazepine",
     "lamotrigine",

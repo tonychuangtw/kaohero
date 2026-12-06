@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p023'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 語言的程式後，產生的輸出為何？#include <stdio.h>#include<iostream>int main() {int x=100, c=4;if (c <5) {if (c < 3) x++;}else x--;printf(\"%d\", x);}",
+   "q": "執行下列 C 語言的程式後，產生的輸出為何？#include <stdio.h>#include<iostream>int main() {int x=100, c=4;if (c <5) {if (c < 3) x++;}else x--;printf(\"%d\", x);}",
    "o": [
     "4",
     "99",

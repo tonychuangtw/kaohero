@@ -66,7 +66,7 @@ window.APP_EXAM_PAPERS['soc-113-2-s005'] = {
     "維持社會秩序的道德（social-order maintaining morality）",
     "社會契約取向（social-contract orientation）",
     "避罰服從取向（punishment-and-obedience orientation）",
-    "出自個人良知原則的道德（morality of individual principles of conscience）"
+    "出自個人良知原則的道德（morality of individual principles of conscience）"
    ],
    "a": 3,
    "exp": "✅ (D) 郭爾堡第六階段依個人良知與普遍倫理原則行事，當法律違反正義時寧可違法並接受制裁，公民不服從正是典型例子。\n❌ (A) 維持社會秩序（第四階段）強調守法、盡義務，不會主動違法抗議。\n❌ (B) 社會契約取向（第五階段）認為法律是可經民主程序修改的契約，重視以合法途徑改變，尚未到願以違法守護普遍原則的層次。\n❌ (C) 避罰服從（第一階段）只為避免懲罰而服從，與為理念抗爭相反。\n📚 出處：人類行為與社會環境－道德發展理論：郭爾堡三期六階段（後成規期）"

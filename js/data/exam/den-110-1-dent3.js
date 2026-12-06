@@ -373,12 +373,12 @@ window.APP_EXAM_PAPERS['den-110-1-dent3'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是鑑別診斷牙髓－牙周疾病（endodontic-periodontal combined lesions）之臨床檢查方法？",
+   "q": "下列何者不是鑑別診斷牙髓－牙周疾病（endodontic-periodontal combined lesions）之臨床檢查方法？",
    "o": [
     "牙髓活性測試（pulp vitality test）",
     "放射線攝影檢查（radiographic examination）",
     "牙周囊袋探測（probing）",
-    "牙齒搖動度（mobility）"
+    "牙齒搖動度（mobility）"
    ],
    "a": 3,
    "exp": "✅ (D) 牙齒搖動度在牙髓性與牙周性的病灶中都可能增加，它指不出病灶的來源——真正有鑑別力的是牙髓活性、囊袋型態與影像上的骨破壞型態。\n❌ (A) 牙髓活性是區分兩者最關鍵的檢查。\n❌ (B) 影像可顯示骨破壞是從根尖來還是從牙冠側往下。\n❌ (C) 囊袋是「單點窄深」還是「廣泛漸進」是重要線索。\n📚 出處：Hargreaves, Cohen's Pathways of the Pulp, 12th ed.。"

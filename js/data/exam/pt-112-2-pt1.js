@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['pt-112-2-pt1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "腎絲球（glomerulus）過濾物質至絲球囊腔（glomerular capsular space）時，須通過三層構造，包括：①足細胞（podocyte）的過濾縫隙（filtration slits）②基底膜（basement membrane）③內皮細胞（endothelial cells）孔隙。依濾液流動方向，下列順序何者正確？",
+   "q": "腎絲球（glomerulus）過濾物質至絲球囊腔（glomerular capsular space）時，須通過三層構造，包括：①足細胞（podocyte）的過濾縫隙（filtration slits）②基底膜（basement membrane）③內皮細胞（endothelial cells）孔隙。依濾液流動方向，下列順序何者正確？",
    "o": [
     "①③②",
     "③②①",
@@ -963,9 +963,9 @@ window.APP_EXAM_PAPERS['pt-112-2-pt1'] = {
    "q": "當一個人彎腰向前撿地上的東西時，主要控制動作穩定緩慢的肌肉收縮之型態為何？",
    "o": [
     "腹肌向心、臀大肌向心",
-    "腹肌向心、臀大肌離心",
-    "背肌離心、臀大肌向心",
-    "背肌離心、臀大肌離心"
+    "腹肌向心、臀大肌離心",
+    "背肌離心、臀大肌向心",
+    "背肌離心、臀大肌離心"
    ],
    "a": 3,
    "exp": "✅ (D) 彎腰前撿物時，背肌離心收縮控制軀幹前傾，臀大肌亦離心收縮控制髖屈曲，皆為離心型態。\n❌ (A) 腹肌與臀大肌並非向心收縮。\n❌ (B) 臀大肌為離心而非向心。\n❌ (C) 背肌為離心，臀大肌亦為離心而非向心。\n📚 出處：Neumann, Kinesiology，彎腰動作之離心控制（bending forward）"

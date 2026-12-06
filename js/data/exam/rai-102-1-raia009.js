@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raia009'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "一系統由 4 項獨立（independent）運作之組件構成，其組件正常運作之機率分別為 0.9，0.7，0.5 及 0.3，令隨機變數 X 為該系統中正常運作組件之數量，試求期望值 E ( X ) = ？",
+   "q": "一系統由 4 項獨立（independent）運作之組件構成，其組件正常運作之機率分別為 0.9，0.7，0.5 及 0.3，令隨機變數 X 為該系統中正常運作組件之數量，試求期望值 E ( X ) = ？",
    "o": [
     "0.6",
     "1.2",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raia009'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "設一隨機變數 X，其期望值（mean value） μ X = 8 ，變異數（variance） σ X2 = 9 ；試問機率 P (−4 < X < 20) 之值可能為何？",
+   "q": "設一隨機變數 X，其期望值（mean value） μ X = 8 ，變異數（variance） σ X2 = 9 ；試問機率 P (−4 < X < 20) 之值可能為何？",
    "o": [
     "0.3",
     "0.5",
@@ -92,7 +92,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raia009'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "已知複變數函數 f ( z ) = 的奇異點（singular point）是為一個極點（pole），試決定此極點的階數z (e − 1)z（order）M 及對應的留數（residue）B 分別為何？",
+   "q": "已知複變數函數 f ( z ) = 的奇異點（singular point）是為一個極點（pole），試決定此極點的階數z (e − 1)z（order）M 及對應的留數（residue）B 分別為何？",
    "o": [
     "",
     "",
@@ -108,12 +108,12 @@ window.APP_EXAM_PAPERS['rai-102-1-raia009'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "設 A 及 B 為任二 n × n 矩陣，則下列敘述何者錯誤？（答案選項中 det X 表矩陣 X 的行列式值）",
+   "q": "設 A 及 B 為任二 n × n 矩陣，則下列敘述何者錯誤？（答案選項中 det X 表矩陣 X 的行列式值）",
    "o": [
-    "det kA = k det A （其中 k 為一常數）",
+    "det kA = k det A （其中 k 為一常數）",
     "det( AB) = det(BA) = det A det B",
     "det A T = det A",
-    "若 det A ≠ 0 ，則 A −1 必存在⎡0 − 1⎤"
+    "若 det A ≠ 0 ，則 A −1 必存在⎡0 − 1⎤"
    ],
    "a": 0,
    "exp": "✅ (A) 將 n×n 矩陣乘以 k，每一列都乘上 k，因此 det(kA)＝kⁿ det(A)。題述的 k det(A) 對一般 n 不成立。\n❌ (B) 行列式具有乘法性，兩種乘積的行列式都等於 det(A)det(B)。\n❌ (C) 轉置交換矩陣的列與行，行列式值相同。\n❌ (D) 方陣的行列式非零是可逆的充要條件，因此 A⁻¹ 存在。\n📚 出處：線性代數「行列式的性質與可逆矩陣」"
@@ -136,7 +136,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raia009'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "若 S 為 [2 0 0] , [0 3 1] 所生成之子空間，求向量 w = [1 1 3] 在 S 上之正交投影：[",
+   "q": "若 S 為 [2 0 0] , [0 3 1] 所生成之子空間，求向量 w = [1 1 3] 在 S 上之正交投影：[",
    "o": [
     "2 18 / 10 6 / 10 ]",
     "[1 9 / 5 3 / 5][",
@@ -150,7 +150,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raia009'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "令 x = [1 3 2]T 、 y1 = [1 1 1]T 、 y 2 = [1 − 1 0]T 、 y 3 = [1 0 0]T 且定義 L 為 R 3 至 R 3 相對於基底（basis）[ y1 y2 y3 ] 之線性轉換（linear transformation）： L( ∑ c y ) = ( 2c + c ) y − ( 2c + c ) y + ( c + c + c ) y ，i =1 i i 1 3 1 2 3 2 1 2 3 3則 L( x ) = ？⎡7⎤ ⎡2⎤ ⎡ 4⎤ ⎡7 ⎤⎢ ⎥ ⎢ ⎥ ⎢ ⎥ ⎢ ⎥",
+   "q": "令 x = [1 3 2]T 、 y1 = [1 1 1]T 、 y 2 = [1 − 1 0]T 、 y 3 = [1 0 0]T 且定義 L 為 R 3 至 R 3 相對於基底（basis）[ y1 y2 y3 ] 之線性轉換（linear transformation）： L( ∑ c y ) = ( 2c + c ) y − ( 2c + c ) y + ( c + c + c ) y ，i =1 i i 1 3 1 2 3 2 1 2 3 3則 L( x ) = ？⎡7⎤ ⎡2⎤ ⎡ 4⎤ ⎡7 ⎤⎢ ⎥ ⎢ ⎥ ⎢ ⎥ ⎢ ⎥",
    "o": [
     "⎢ 6 ⎥",
     "⎢− 1⎥",
@@ -178,7 +178,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raia009'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "有一曲面 x 2 + y 2 + z 2 = 4 ，求經過點(1, 1, 1)且切於該曲面之平面方程式：",
+   "q": "有一曲面 x 2 + y 2 + z 2 = 4 ，求經過點(1, 1, 1)且切於該曲面之平面方程式：",
    "o": [
     "2x − y + z = 2",
     "x − y + z =1",
@@ -192,7 +192,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raia009'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "若 ϕ ( x, y, z ) = sin( xy ) − cos( yz ) + x 2 yz 3 ，則其在點 P = (−π , 0, π ) 最陡變化方向（ gradient）的旋度（ curl）為何？",
+   "q": "若 ϕ ( x, y, z ) = sin( xy ) − cos( yz ) + x 2 yz 3 ，則其在點 P = (−π , 0, π ) 最陡變化方向（ gradient）的旋度（ curl）為何？",
    "o": [
     "π 5 i − j + π 4k",
     "π 5 i + j − π 4k",
@@ -206,7 +206,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raia009'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "若將三維空間中之曲線 C 以參數表示法表示為 x = 2 cos(t ) , y = 2 sin(t ) , z = t ；且 0 ≤ t ≤ π ，則曲線 C 之長度為：5 2 3",
+   "q": "若將三維空間中之曲線 C 以參數表示法表示為 x = 2 cos(t ) , y = 2 sin(t ) , z = t ；且 0 ≤ t ≤ π ，則曲線 C 之長度為：5 2 3",
    "o": [
     "π",
     "π2",
@@ -237,7 +237,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raia009'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為 x 3dx + ( y + 1) 2 dy = 0 之解？（答案選項中之 c 為任意常數。）",
+   "q": "下列何者為 x 3dx + ( y + 1) 2 dy = 0 之解？（答案選項中之 c 為任意常數。）",
    "o": [
     "3x 3 + 4( y + 1) = c",
     "3x 4 + 4( y + 1) = c",
@@ -251,7 +251,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raia009'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不為 y′′ − y′ − 2 y = 0 之解？",
+   "q": "下列何者不為 y′′ − y′ − 2 y = 0 之解？",
    "o": [
     "y = e− x + e2 x",
     "y = e− x",
@@ -265,7 +265,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raia009'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是 f (t ) = 3t − 5 sin 2t 的拉氏轉換（Laplace Transform）？",
+   "q": "下列何者是 f (t ) = 3t − 5 sin 2t 的拉氏轉換（Laplace Transform）？",
    "o": [
     "",
     "",
@@ -281,7 +281,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raia009'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列何者錯誤？其中 u (t ) 為單位步階（unit step）函數， F(s) = ( f (t )) 為拉氏轉換（Laplace Transform）",
+   "q": "下列何者錯誤？其中 u (t ) 為單位步階（unit step）函數， F(s) = ( f (t )) 為拉氏轉換（Laplace Transform）",
    "o": [
     "{e at f (t )} = F ( s − a)",
     "{e at f (t )} = { f (t )}s → s − a−1 e 2πs",
@@ -295,10 +295,10 @@ window.APP_EXAM_PAPERS['rai-102-1-raia009'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "設 A 為一 n × n 矩陣，且已知 A 的反矩陣 A −1 存在，則下列敘述何者錯誤？",
+   "q": "設 A 為一 n × n 矩陣，且已知 A 的反矩陣 A −1 存在，則下列敘述何者錯誤？",
    "o": [
     "rank A = rank A −1 = n",
-    "det A ≠ 0 且 det A −1 ≠ 0 （其中 det A 表矩陣 A 的行列式值）",
+    "det A ≠ 0 且 det A −1 ≠ 0 （其中 det A 表矩陣 A 的行列式值）",
     "det A −1 = (det A)−1",
     "可能存在另一 n × n 矩陣 B，且 B ≠ A −1 ，使得 AB = I （其中 I 為單位矩陣(identity matrix)）"
    ],

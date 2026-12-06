@@ -255,7 +255,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raib006'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 Python 語言程式碼片段後，產生的輸出為何？a=40y=10if (a <50):if (a < 30):y = y+10else:y = y - 10print(y)",
+   "q": "執行下列 Python 語言程式碼片段後，產生的輸出為何？a=40y=10if (a <50):if (a < 30):y = y+10else:y = y - 10print(y)",
    "o": [
     "0",
     "10",

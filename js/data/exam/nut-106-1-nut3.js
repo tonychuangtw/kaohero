@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['nut-106-1-nut3'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "對於 BMI＞35 kg/m2 及年齡＜30 歲糖尿病前期個案，可以使用下列何種藥物來預防罹患第 2 型糖尿病？",
+   "q": "對於 BMI＞35 kg/m2 及年齡＜30 歲糖尿病前期個案，可以使用下列何種藥物來預防罹患第 2 型糖尿病？",
    "o": [
     "exenatide",
     "insulin lispro",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['nut-106-1-nut3'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列何者最易使第 2 型糖尿病患發生低血糖症狀？",
+   "q": "下列何者最易使第 2 型糖尿病患發生低血糖症狀？",
    "o": [
     "alpha glucosidase inhibitors",
     "biguanides",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['nut-106-1-nut3'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "有關 n-3 多元不飽和脂肪酸的敘述，下列何者正確？",
+   "q": "有關 n-3 多元不飽和脂肪酸的敘述，下列何者正確？",
    "o": [
     "可抑制 Leukotriene B5 之生成，以降低發炎反應",
     "可抑制 VLDL 及 apo B-100 合成",

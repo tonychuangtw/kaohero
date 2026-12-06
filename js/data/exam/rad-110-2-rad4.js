@@ -270,7 +270,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad4'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "關於子宮輸卵管攝影（hysterosalpingography）的敘述，下列何者正確？",
+   "q": "關於子宮輸卵管攝影（hysterosalpingography）的敘述，下列何者正確？",
    "o": [
     "骨盆腔發炎為適應症之一",
     "月經剛結束的病患最適宜安排檢查",

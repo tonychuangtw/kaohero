@@ -879,7 +879,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent4'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "環口放射線影像（panoramic radiograph）的前牙區影像呈現尖窄且不清楚，可能的原因為何？",
+   "q": "環口放射線影像（panoramic radiograph）的前牙區影像呈現尖窄且不清楚，可能的原因為何？",
    "o": [
     "病人下顎置放得太前",
     "病人下顎置放得太後",
@@ -1129,12 +1129,12 @@ window.APP_EXAM_PAPERS['den-102-1-dent4'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "有關數位放射線影像（digital radiography），下列敘述何者錯誤？",
+   "q": "有關數位放射線影像（digital radiography），下列敘述何者錯誤？",
    "o": [
     "口內CCD system的pixel size約20 μm",
     "PSP system解析度會受感應片的厚度影響",
-    "口內數位放射線影像可以提供超過20 lp/mm的解析度",
-    "Solid-state數位放射線影像，若有20 μm的pixel size，可以達到50 lp/mm的解析度"
+    "口內數位放射線影像可以提供超過20 lp/mm的解析度",
+    "Solid-state數位放射線影像，若有20 μm的pixel size，可以達到50 lp/mm的解析度"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤在此。解析度上限約為像素大小的倒數的一半，20 μm 的像素理論極限約 25 lp/mm，不可能達到 50 lp/mm。\n❌ (A) 正確。口內 CCD 感應器的像素約 20 至 40 μm。\n❌ (B) 正確。感光板的厚度會造成光散射而影響解析度。\n❌ (C) 正確。口內數位影像可達 20 lp/mm 以上的解析度。\n📚 出處：White and Pharoah, Oral Radiology，數位影像章節"
@@ -1146,7 +1146,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent4'] = {
    "q": "有關cone beam computerized tomography之敘述，下列何者錯誤？",
    "o": [
     "一次照射對患者輻射劑量介於52-1025 μSv",
-    "一次照射對患者輻射劑量是4-77張數位環口攝影術（digital panoramic radiography）的劑量",
+    "一次照射對患者輻射劑量是4-77張數位環口攝影術（digital panoramic radiography）的劑量",
     "一次照射其輻射劑量等於在美國地區200天日照輻射劑量",
     "其輻射劑量是傳統頭部CT輻射劑量的51%~96%"
    ],

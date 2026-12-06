@@ -997,7 +997,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent6'] = {
     "行為意向（behavioral intention）",
     "順從的動機（motivation to comply）",
     "主觀規範（subjective norm）",
-    "行為態度（attitude toward a behavior）"
+    "行為態度（attitude toward a behavior）"
    ],
    "a": 1,
    "exp": "✅ (B) 「很在乎媽媽怎麼看」描述的是個體願意去符合重要他人期待的傾向，在理性行動論中這正是順從的動機；它與規範信念相乘後才構成主觀規範。\n❌ (A) 行為意向指的是「我打算不打算去做這個行為」，是模式中最接近行為的變項。\n❌ (C) 主觀規範是規範信念與順從動機共同組成的整體構念，題目描述的只是其中的順從動機這一半。\n❌ (D) 行為態度指的是個體對「吸菸」這個行為本身的正負評價，與在乎誰的看法無關。\n📚 出處：Fishbein & Ajzen, Theory of Reasoned Action；健康行為理論教科書。"

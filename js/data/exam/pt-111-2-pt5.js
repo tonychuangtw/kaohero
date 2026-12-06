@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['pt-111-2-pt5'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "一單側膝上截肢（transfemoral amputation）患者使用義肢行走時，在步態站立期會出現義肢膝關節不穩定（instability of the prosthetic knee）的現象，與下列何者較無關？",
+   "q": "一單側膝上截肢（transfemoral amputation）患者使用義肢行走時，在步態站立期會出現義肢膝關節不穩定（instability of the prosthetic knee）的現象，與下列何者較無關？",
    "o": [
     "髖屈肌無力",
     "髖伸肌無力",

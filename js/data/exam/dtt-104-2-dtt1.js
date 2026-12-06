@@ -595,7 +595,7 @@ window.APP_EXAM_PAPERS['dtt-104-2-dtt1'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是圍繞恆齒上頷第一大臼齒牙冠咬合台面（occlusal table）境界（boundaries）的線狀突起？",
+   "q": "下列何者不是圍繞恆齒上頷第一大臼齒牙冠咬合台面（occlusal table）境界（boundaries）的線狀突起？",
    "o": [
     "近、遠心側牙阜（咬頭）的近、遠心側牙阜嵴（cusp ridge）",
     "斜嵴（oblique ridge）",

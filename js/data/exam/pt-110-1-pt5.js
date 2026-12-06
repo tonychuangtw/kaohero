@@ -1128,12 +1128,12 @@ window.APP_EXAM_PAPERS['pt-110-1-pt5'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "關於膝上截肢（transfemoral amputation）患者在行走時可能出現的異常步態及原因，下列敘述何者錯誤？",
+   "q": "關於膝上截肢（transfemoral amputation）患者在行走時可能出現的異常步態及原因，下列敘述何者錯誤？",
    "o": [
     "髖關節屈曲攣縮可能會造成後跟鞭步（heel whip）",
     "髖伸肌無力可能會造成過度腰椎前凸（excessive lumbar lordosis）",
     "殘肢肌力不足可能會造成義肢側的承重不足（insufficient weight bearing through prosthesis）",
-    "承筒的初始屈曲角度不足可能造成義肢膝關節不穩定（instability of the prosthetic knee）"
+    "承筒的初始屈曲角度不足可能造成義肢膝關節不穩定（instability of the prosthetic knee）"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：本題問錯誤者。後跟鞭步（heel whip）主要與義肢承筒對線、膝關節伸展受限或足部對線有關，非髖關節屈曲攣縮所造成，故為錯誤敘述。\n❌ (B) 髖伸肌無力造成過度腰椎前凸：為代償機制，正確。\n❌ (C) 殘肢肌力不足造成義肢側承重不足：正確。\n❌ (D) 承筒初始屈曲不足造成義肢膝不穩定：會使膝過度伸展或不穩，正確。\n📚 出處：骨科物理治療學「膝上截肢步態分析」；異常步態之成因判讀。"

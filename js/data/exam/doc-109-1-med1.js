@@ -358,7 +358,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med1'] = {
    "q": "下列何者不在幽門平面（transpyloric plane）上？",
    "o": [
     "十二指腸空腸曲（duodenojejunal flexure）",
-    "左右腎門（renal hilum）的連線",
+    "左右腎門（renal hilum）的連線",
     "L1椎體（vertebral body of L1）",
     "脾門（splenic hilum）"
    ],
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "肛直腸彎曲（anorectal flexure）之角度，主要由下列何者所牽引形成？",
+   "q": "肛直腸彎曲（anorectal flexure）之角度，主要由下列何者所牽引形成？",
    "o": [
     "恥直腸肌（puborectalis muscle）",
     "恥尾肌（pubococcygeal muscle）",

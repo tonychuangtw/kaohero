@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['nur-109-2-nur1'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列何種擬交感神經作用劑（sympathomimetics）可散瞳，用於眼底檢查？",
+   "q": "下列何種擬交感神經作用劑（sympathomimetics）可散瞳，用於眼底檢查？",
    "o": [
     "Phenylephrine",
     "Clonidine",
@@ -943,12 +943,12 @@ window.APP_EXAM_PAPERS['nur-109-2-nur1'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "臨床上以免疫學方法快速診斷隱球菌（Cryptococcus neoformans）引起之感染，通常是直接偵測下列何者？",
+   "q": "臨床上以免疫學方法快速診斷隱球菌（Cryptococcus neoformans）引起之感染，通常是直接偵測下列何者？",
    "o": [
     "腦脊髓液或血清中有無C. neoformans之細胞壁抗原",
     "腦脊髓液或血清中有無C. neoformans之細胞漿抗原",
     "腦脊髓液或血清中有無C. neoformans之莢膜多醣體抗原",
-    "血清中有無C. neoformans之特異性抗體"
+    "血清中有無C. neoformans之特異性抗體"
    ],
    "a": 2,
    "exp": "✅ (C) 以乳膠凝集或側流免疫法直接偵測腦脊髓液與血清中的莢膜多醣抗原，快速且敏感。\n❌ (A) 細胞壁抗原不是標準檢測標的。\n❌ (B) 細胞質抗原同樣不用於快速診斷。\n❌ (D) 免疫低下者抗體反應不足，不宜作為診斷依據。\n📚 出處：微生物學（隱球菌的診斷）"
@@ -1060,7 +1060,7 @@ window.APP_EXAM_PAPERS['nur-109-2-nur1'] = {
     "此細菌無細胞壁",
     "絕對細胞內寄生的細菌",
     "基體（elementary body）可以進行複製",
-    "網狀體（reticulate body）具有雙硫鍵交叉連接（disulfide cross-links）的穩定結構"
+    "網狀體（reticulate body）具有雙硫鍵交叉連接（disulfide cross-links）的穩定結構"
    ],
    "a": 1,
    "exp": "✅ (B) 披衣菌無法自行產生足夠的能量，必須寄生於宿主細胞內才能增殖。\n❌ (A) 它具有類似革蘭氏陰性菌的細胞壁，只是缺乏典型的肽聚醣。\n❌ (C) 能在細胞內複製的是網狀體。\n❌ (D) 具雙硫鍵交聯而穩定、負責感染的是基體。\n📚 出處：微生物學（披衣菌）"
@@ -1074,7 +1074,7 @@ window.APP_EXAM_PAPERS['nur-109-2-nur1'] = {
     "是人畜共通的致病菌，可由動物傳染給人",
     "細菌生長緩慢，可用人工培養基進行體外培養",
     "感染細菌之後可分為類結核型痲瘋（tuberculoid leprosy）和痲瘋瘤型痲瘋（lepromatous leprosy），前者皮膚病變通常較後者明顯",
-    "目前以多重藥物合併療法（multidrug therapy）治療痲瘋分枝桿菌之感染"
+    "目前以多重藥物合併療法（multidrug therapy）治療痲瘋分枝桿菌之感染"
    ],
    "a": 3,
    "exp": "✅ (D) 痲瘋病現行以 rifampicin、dapsone 與 clofazimine 的多重藥物合併療法治療。\n❌ (A) 主要是人與人之間長期密切接觸傳染。\n❌ (B) 目前仍無法以人工培養基培養。\n❌ (C) 痲瘋瘤型的皮膚病變遠比類結核型廣泛而明顯。\n📚 出處：微生物學（痲瘋分枝桿菌）"

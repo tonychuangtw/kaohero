@@ -200,7 +200,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp1'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "聽覺傳導路徑中，第一個接收來自雙耳聲音訊息的神經構造為下列何者？",
+   "q": "聽覺傳導路徑中，第一個接收來自雙耳聲音訊息的神經構造為下列何者？",
    "o": [
     "視丘（thalamus）",
     "耳蝸核（cochlear nucleus）",

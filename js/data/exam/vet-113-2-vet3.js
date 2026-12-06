@@ -1080,7 +1080,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet3'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "逆理性酸尿（paradoxical aciduria）過程中主要會喪失的離子不包含下列何者？",
+   "q": "逆理性酸尿（paradoxical aciduria）過程中主要會喪失的離子不包含下列何者？",
    "o": [
     "鉀",
     "氯",

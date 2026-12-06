@@ -443,7 +443,7 @@ window.APP_EXAM_PAPERS['den-108-2-dent6'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "關於Frankl行為評估量表（Frankl behavioral rating scale）的敘述，分類與臨床運用下列何者正確？①簡單分類 ②對不合作之行為具敘述性 ③可作為研究的工具 ④\"++\"代表definitely positive ⑤\"-\"代表 lessnegative",
+   "q": "關於Frankl行為評估量表（Frankl behavioral rating scale）的敘述，分類與臨床運用下列何者正確？①簡單分類 ②對不合作之行為具敘述性 ③可作為研究的工具 ④\"++\"代表definitely positive ⑤\"-\"代表 lessnegative",
    "o": [
     "①②③",
     "①③④",

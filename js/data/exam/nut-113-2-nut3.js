@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['nut-113-2-nut3'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "有關使用全靜脈營養（TPN）時醣類過量的併發症，下列何者最不常見？",
+   "q": "有關使用全靜脈營養（TPN）時醣類過量的併發症，下列何者最不常見？",
    "o": [
     "高血糖",
     "脂肪肝",
@@ -285,12 +285,12 @@ window.APP_EXAM_PAPERS['nut-113-2-nut3'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "關於降血糖藥物的主要作用機制，下列敘述何者正確？",
+   "q": "關於降血糖藥物的主要作用機制，下列敘述何者正確？",
    "o": [
-    "sulfonylureas類抑制腸道對葡萄糖的吸收",
-    "biguanides類刺激胰臟β-cell分泌胰島素",
-    "thiazolidinediones類減少周邊組織對葡萄糖的利用率",
-    "acarbose為α-glucosidase抑制劑，延緩醣類吸收"
+    "sulfonylureas類抑制腸道對葡萄糖的吸收",
+    "biguanides類刺激胰臟β-cell分泌胰島素",
+    "thiazolidinediones類減少周邊組織對葡萄糖的利用率",
+    "acarbose為α-glucosidase抑制劑，延緩醣類吸收"
    ],
    "a": 3,
    "exp": "✅ (D) 正確。acarbose 為 α-glucosidase 抑制劑，抑制小腸雙醣酶，延緩醣類分解與吸收，降低餐後血糖。\n❌ (A) 錯誤，sulfonylureas 刺激胰臟 β 細胞分泌胰島素，非抑制腸道吸收。\n❌ (B) 錯誤，biguanides（metformin）主要減少肝臟葡萄糖生成、增加周邊胰島素敏感性，非刺激胰島素分泌。\n❌ (C) 錯誤，thiazolidinediones 為胰島素增敏劑，是增加周邊組織對葡萄糖的利用，而非減少。\n📚 出處：膳食療養學「糖尿病藥物治療」章節：口服降血糖藥之作用機轉分類"
@@ -467,11 +467,11 @@ window.APP_EXAM_PAPERS['nut-113-2-nut3'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "單純飢餓與高生理壓力下之代謝比較，下列那一項最不常見？",
+   "q": "單純飢餓與高生理壓力下之代謝比較，下列那一項最不常見？",
    "o": [
     "壓力下呼吸商（respiratory quotient, RQ）較低",
     "飢餓下常會產生酮體（ketone body）",
-    "壓力下有較高的糖質新生作用及基礎能量消耗（BEE）",
+    "壓力下有較高的糖質新生作用及基礎能量消耗（BEE）",
     "壓力下有較高的骨骼肌蛋白質分解及負氮平衡"
    ],
    "a": 0,
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['nut-113-2-nut3'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "用於癌症病人之營養篩選或評估量表，下列何者包括「活動狀態」之評估？",
+   "q": "用於癌症病人之營養篩選或評估量表，下列何者包括「活動狀態」之評估？",
    "o": [
     "Patient-Generated Subjective Global Assessment（PG-SGA）",
     "Malnutrition Screening Tool（MST）",

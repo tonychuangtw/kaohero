@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['nut-109-2-nut1'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是屬於ω-3系列的必需脂肪酸？",
+   "q": "下列何者是屬於ω-3系列的必需脂肪酸？",
    "o": [
     "油酸（oleic acid）",
     "亞麻油酸（linoleic acid）",

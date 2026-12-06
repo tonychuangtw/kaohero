@@ -48,7 +48,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph1'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "病患因 Gram-negative bacteria 感染導致肺炎，且該病患對於 penicillins 藥物會引起全身性過敏反應，下列何者是治療此病人的首選藥物？",
+   "q": "病患因 Gram-negative bacteria 感染導致肺炎，且該病患對於 penicillins 藥物會引起全身性過敏反應，下列何者是治療此病人的首選藥物？",
    "o": [
     "ceftriaxone",
     "vancomycin",
@@ -1023,7 +1023,8 @@ window.APP_EXAM_PAPERS['pha-113-1-ph1'] = {
     "5-HT4 受體"
    ],
    "a": 2,
-   "exp": "✅ (C) alosetron 是強效的 5-HT3 受體拮抗劑，抑制腸道傳入神經的活性而減緩腸蠕動與內臟痛覺，用於嚴重腹瀉型腸躁症的女性病人。\n❌ (A) 5-HT1A 的促效劑是 buspirone，屬抗焦慮藥。\n❌ (B) 5-HT2A 的拮抗是非典型抗精神病藥的特徵。\n❌ (D) 5-HT4 的促效劑（如 prucalopride）反而用於便秘，作用方向相反。\n📚 出處：血清素受體亞型與藥物用途，藥物化學。"
+   "exp": "✅ (C) alosetron 是強效的 5-HT3 受體拮抗劑，抑制腸道傳入神經的活性而減緩腸蠕動與內臟痛覺，用於嚴重腹瀉型腸躁症的女性病人。\n❌ (A) 5-HT1A 的促效劑是 buspirone，屬抗焦慮藥。\n❌ (B) 5-HT2A 的拮抗是非典型抗精神病藥的特徵。\n❌ (D) 5-HT4 的促效劑（如 prucalopride）反而用於便秘，作用方向相反。\n📚 出處：血清素受體亞型與藥物用途，藥物化學。",
+   "fig": "img/q/113020_305_11_71.webp"
   },
   {
    "n": 72,

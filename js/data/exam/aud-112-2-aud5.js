@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['aud-112-2-aud5'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列關於內耳外淋巴瘻管（perilymphatic fistula）的敘述，何者錯誤？",
+   "q": "下列關於內耳外淋巴瘻管（perilymphatic fistula）的敘述，何者錯誤？",
    "o": [
     "可能伴隨突發性聽損",
     "75%臨床患者有耳鳴症狀",

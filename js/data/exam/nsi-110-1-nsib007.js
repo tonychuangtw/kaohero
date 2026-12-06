@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsib007'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是用來做為評估軟體品質（Software Quality）的依據？",
+   "q": "下列何者不是用來做為評估軟體品質（Software Quality）的依據？",
    "o": [
     "移轉性（Transferability）",
     "滲透性（Penetration）",

@@ -468,7 +468,7 @@ window.APP_EXAM_PAPERS['dtt-107-2-dtt3'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "遠伸性局部義齒（distal extension partial denture）的金屬支架（metal framework）製作時，在工作模型（working cast）上可以處理的事項為：①缺牙區金屬支架下的緩壓（relief） ②主連接體（major connector）邊緣的緣飾（beading） ③支柱牙鄰接面的封凹（blockout） ④支柱牙齒頸部的修整（trimming）",
+   "q": "遠伸性局部義齒（distal extension partial denture）的金屬支架（metal framework）製作時，在工作模型（working cast）上可以處理的事項為：①缺牙區金屬支架下的緩壓（relief） ②主連接體（major connector）邊緣的緣飾（beading） ③支柱牙鄰接面的封凹（blockout） ④支柱牙齒頸部的修整（trimming）",
    "o": [
     "①②③",
     "②③④",

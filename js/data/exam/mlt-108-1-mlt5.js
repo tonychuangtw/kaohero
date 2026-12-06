@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "100倍物鏡配合10倍⽬鏡可以達到的解析度約多少μm？",
+   "q": "100倍物鏡配合10倍目鏡可以達到的解析度約多少μm？",
    "o": [
     "1.10",
     "0.55",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "顯微鏡物鏡的刻度為Apo 40、160／0.17，⽬鏡的刻度為10×／FN20，則觀察時的視野深度（depth of field）為何？",
+   "q": "顯微鏡物鏡的刻度為Apo 40、160／0.17，目鏡的刻度為10×／FN20，則觀察時的視野深度（depth of field）為何？",
    "o": [
     "0.17 mm",
     "20÷(160×10) mm",
@@ -51,7 +51,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "o": [
     "硼酸",
     "氟化鈉",
-    "福⾺林",
+    "福馬林",
     "麝香草酚"
    ],
    "void": true,
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "尿液檢體未加防腐劑且在室溫下放置超過4⼩時，會有下列那些變化？",
+   "q": "尿液檢體未加防腐劑且在室溫下放置超過4小時，會有下列那些變化？",
    "o": [
     "bacteria減少、ketones減少、glucose減少、pH降低",
     "bacteria減少、ketones增加、glucose減少、pH上升",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "使⽤Clinitest測試下列何者會得到陰性反應？",
+   "q": "使用Clinitest測試下列何者會得到陰性反應？",
    "o": [
     "glucose",
     "fructose",
@@ -89,12 +89,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "關於膽道阻塞性黃疸與溶⾎性黃疸之敘述，下列何者正確？",
+   "q": "關於膽道阻塞性黃疸與溶血性黃疸之敘述，下列何者正確？",
    "o": [
-    "兩者之⾎液膽紅素都增⾼，僅前者之尿液膽紅素增⾼",
-    "兩者之尿液膽紅素都增⾼，僅後者之⾎液膽紅素增⾼",
-    "前者之尿液膽紅素增⾼，但後者之⾎液膽紅素增⾼",
-    "兩者之⾎液膽紅素與尿液膽紅素都增⾼"
+    "兩者之血液膽紅素都增高，僅前者之尿液膽紅素增高",
+    "兩者之尿液膽紅素都增高，僅後者之血液膽紅素增高",
+    "前者之尿液膽紅素增高，但後者之血液膽紅素增高",
+    "兩者之血液膽紅素與尿液膽紅素都增高"
    ],
    "a": 0,
    "exp": "✅ (A) 膽道阻塞與溶血性黃疸血液膽紅素皆升高，但膽紅素須經肝臟結合後才能由腎排出；阻塞性黃疸為結合型膽紅素升高，水溶性可濾入尿中使尿膽紅素陽性，溶血性黃疸以未結合型為主，不進入尿液。\n❌ (B) 溶血性黃疸尿膽紅素不升高（未結合型不溶於水），敘述相反。\n❌ (C) 此敘述僅描述單一項升高，未完整說明兩者血液膽紅素皆升高。\n❌ (D) 溶血性黃疸尿膽紅素不增高，故兩者尿液皆增高是錯的。\n📚 出處：臨床鏡檢學尿液膽紅素章節（結合型／未結合型膽紅素代謝）"
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列何者使尿液試紙之蛋⽩試驗呈偽陽性？",
+   "q": "下列何者使尿液試紙之蛋白試驗呈偽陽性？",
    "o": [
     "Bence-Jones protein",
     "放射照影劑",
@@ -117,11 +117,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "利⽤尿液試紙法檢測尿糖時，因含有下列何者，故特異性⾼？",
+   "q": "利用尿液試紙法檢測尿糖時，因含有下列何者，故特異性高？",
    "o": [
     "葡萄糖氧化酶",
     "過氧化酶",
-    "呈⾊劑",
+    "呈色劑",
     "緩衝劑"
    ],
    "a": 0,
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "尿液維⽣素C濃度多少mg/dL，可能會導致潛⾎反應呈偽陰性？",
+   "q": "尿液維生素C濃度多少mg/dL，可能會導致潛血反應呈偽陰性？",
    "o": [
     "5",
     "10",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "檢驗室⽤來配製尿品管液的去離⼦⽔，宜先檢測下列何者？①鈣 ②酸鹼值 ③純度 ④細菌",
+   "q": "檢驗室用來配製尿品管液的去離子水，宜先檢測下列何者？①鈣 ②酸鹼值 ③純度 ④細菌",
    "o": [
     "②③④",
     "①②③",
@@ -161,7 +161,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "type": "single",
    "q": "分析糞便的還原物質，可以輔助診斷下列何者？",
    "o": [
-    "碳⽔化合物不耐症",
+    "碳水化合物不耐症",
     "膽管阻塞",
     "脂肪痢",
     "兒童的囊腫纖維變性"
@@ -187,12 +187,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "關於糞便HemeSelect潛⾎試驗的敘述，下列何者正確？",
+   "q": "關於糞便HemeSelect潛血試驗的敘述，下列何者正確？",
    "o": [
-    "先將檢體內的⾎紅素轉變成紫質類",
-    "結果為觀察紅⾎球凝集現象",
-    "⾼敏感度，避免偽陽性需要飲食限制⾁類",
-    "利⽤較為專⼀的氧化試劑呈⾊"
+    "先將檢體內的血紅素轉變成紫質類",
+    "結果為觀察紅血球凝集現象",
+    "高敏感度，避免偽陽性需要飲食限制肉類",
+    "利用較為專一的氧化試劑呈色"
    ],
    "a": 1,
    "exp": "✅ (B) HemeSelect 為免疫法潛血試驗，利用抗人血紅素抗體與糞便檢體反應，結果以紅血球凝集現象判讀（凝集表示陽性）。\n❌ (A) 將血紅素轉變成紫質類的是 HemoQuant 等螢光定量法，非 HemeSelect。\n❌ (C) 免疫法對人血紅素專一，不需限制肉類飲食，且偽陽性主要來自檢體處理不當。\n❌ (D) 利用氧化試劑呈色是傳統化學法（如 Guaiac），非免疫法。\n📚 出處：臨床鏡檢學糞便潛血檢查章節（HemeSelect 免疫法原理）"
@@ -201,11 +201,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是痰液⾰蘭⽒染⾊法的媒染劑（mordant）？",
+   "q": "下列何者是痰液革蘭氏染色法的媒染劑（mordant）？",
    "o": [
     "結晶紫",
     "甲基藍",
-    "⽯炭酸複紅",
+    "石炭酸複紅",
     "碘液"
    ],
    "a": 3,
@@ -215,11 +215,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "衛⽒肺吸蟲（Paragonimus westermani）常出現於下列何種檢體？",
+   "q": "衛氏肺吸蟲（Paragonimus westermani）常出現於下列何種檢體？",
    "o": [
     "尿液",
     "痰液",
-    "腹⽔",
+    "腹水",
     "關節液"
    ],
    "a": 1,
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列何者最常⽤於檢驗痰液肺癌細胞的細胞學檢查？",
+   "q": "下列何者最常用於檢驗痰液肺癌細胞的細胞學檢查？",
    "o": [
     "Papanicolaou stain",
     "Wright-Giemsa stain",
@@ -243,12 +243,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "鱟溶解物試驗所使⽤的阿米巴樣細胞（amebocytes）為下列何種顏⾊？",
+   "q": "鱟溶解物試驗所使用的阿米巴樣細胞（amebocytes）為下列何種顏色？",
    "o": [
-    "紅⾊",
-    "黃⾊",
-    "綠⾊",
-    "藍⾊"
+    "紅色",
+    "黃色",
+    "綠色",
+    "藍色"
    ],
    "a": 3,
    "exp": "✅ (D) 鱟溶解物試驗（LAL）使用鱟血液中的阿米巴樣細胞，該細胞含藍色血藍素（hemocyanin），故呈藍色。\n❌ (A) 紅色是血紅素（hemoglobin）的特徵，鱟的呼吸色素非血紅素。\n❌ (B) 黃色並非鱟血球之色，與血藍素不符。\n❌ (C) 綠色非鱟阿米巴樣細胞所含色素的顏色。\n📚 出處：臨床鏡檢學微生物快速檢驗章節（鱟溶解物試驗與血藍素）"
@@ -257,12 +257,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "腦脊髓液檢查結果顯⽰有許多骨髓⺟細胞（myeloblast），下列敘述何者正確？",
+   "q": "腦脊髓液檢查結果顯示有許多骨髓母細胞（myeloblast），下列敘述何者正確？",
    "o": [
-    "腦脊髓液採檢時受⾎液污染",
-    "嚴重細菌感染之骨髓⺟細胞浸潤中樞神經系統",
-    "骨髓⺟細胞在中樞神經系統成熟分化",
-    "急性⽩⾎病之骨髓⺟細胞浸潤中樞神經系統"
+    "腦脊髓液採檢時受血液污染",
+    "嚴重細菌感染之骨髓母細胞浸潤中樞神經系統",
+    "骨髓母細胞在中樞神經系統成熟分化",
+    "急性白血病之骨髓母細胞浸潤中樞神經系統"
    ],
    "a": 3,
    "exp": "✅ (D) 腦脊髓液中出現骨髓母細胞（myeloblast）通常代表急性白血病（尤其中樞神經白血病）的腫瘤細胞浸潤，故為急性白血病之中樞神經侵犯。\n❌ (A) 血液污染主要會混入成熟紅血球與白血球，不會選擇性出現大量骨髓母細胞。\n❌ (B) 骨髓母細胞為白血病細胞，不是細菌感染引起的細胞。\n❌ (C) 骨髓母細胞不會在中樞神經系統自行成熟分化，此說法不成立。\n📚 出處：臨床鏡檢學腦脊髓液細胞學章節（骨髓母細胞與白血病中樞神經浸潤）"
@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "type": "single",
    "q": "檢查胸膜液（pleural fluid）之下列何者，可以協助診斷結核性胸膜炎（tuberculous pleuritis）？",
    "o": [
-    "⼲擾素-γ（interferon-gamma）",
+    "干擾素-γ（interferon-gamma）",
     "LE細胞",
     "CA 15-3抗原",
     "CEA抗原"
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列何種疾病引起的積⽔屬於濾出液（transudate）？",
+   "q": "下列何種疾病引起的積水屬於濾出液（transudate）？",
    "o": [
     "肝癌",
     "淋巴瘤",
@@ -299,12 +299,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "⼼包液⾎球比容與周邊⾎液相當，可能的原因為何？",
+   "q": "心包液血球比容與周邊血液相當，可能的原因為何？",
    "o": [
-    "出⾎性積⽔",
-    "⼼臟抽取到的⾎液",
-    "⼼包膜炎",
-    "⼼肌梗塞"
+    "出血性積水",
+    "心臟抽取到的血液",
+    "心包膜炎",
+    "心肌梗塞"
    ],
    "a": 1,
    "exp": "✅ (B) 心包液血球比容與周邊血液相當，表示檢體含大量新鮮血液，最可能是心臟穿刺時誤抽取心臟內血液所致。\n❌ (A) 出血性積水通常為積水與血液混合，血球比容不會與周邊血液完全相當。\n❌ (C) 心包膜炎為發炎性積液，血球比容遠低於周邊血液。\n❌ (D) 心肌梗塞不會使心包液血球比容與周邊血液相等。\n📚 出處：臨床鏡檢學體液檢查章節（心包液血球比容與穿刺汙染判讀）"
@@ -316,8 +316,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "q": "下列關於關節液Mucin clot test之敘述，何者錯誤？",
    "o": [
     "與關節液黏稠度相關",
-    "所使⽤試劑為5%醋酸",
-    "可檢測纖維蛋⽩濃度",
+    "所使用試劑為5%醋酸",
+    "可檢測纖維蛋白濃度",
     "可輔助診斷發炎性關節炎"
    ],
    "a": 2,
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可確認關節液⾎鐵質的存在？",
+   "q": "下列何者可確認關節液血鐵質的存在？",
    "o": [
     "Wright stain",
     "Gram stain",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Mixed agglutination reaction（MAR）試驗陰性結果，顯⽰附著到乳膠顆粒的可動性精蟲比例最多為多少%？",
+   "q": "Mixed agglutination reaction（MAR）試驗陰性結果，顯示附著到乳膠顆粒的可動性精蟲比例最多為多少%？",
    "o": [
     "10",
     "20",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "評估精蟲移動能⼒時，那⼀級顯⽰活動⼒最佳？",
+   "q": "評估精蟲移動能力時，那一級顯示活動力最佳？",
    "o": [
     "第1級",
     "第2級",
@@ -383,11 +383,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "有關懷孕婦女⾎液檢驗，下列何者不⽤於唐⽒症胎兒的篩檢？",
+   "q": "有關懷孕婦女血液檢驗，下列何者不用於唐氏症胎兒的篩檢？",
    "o": [
     "黃體酮（progesterone）",
-    "⼈類絨⽑膜性腺激素（hCG）",
-    "α-胎兒蛋⽩（alpha-fetoprotein）",
+    "人類絨毛膜性腺激素（hCG）",
+    "α-胎兒蛋白（alpha-fetoprotein）",
     "游離型雌脂三醇（unconjugated estriol）"
    ],
    "a": 0,
@@ -397,11 +397,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Rana pipiens frog test中，若青蛙尿液出現下列何者表⽰該婦女懷孕？",
+   "q": "Rana pipiens frog test中，若青蛙尿液出現下列何者表示該婦女懷孕？",
    "o": [
-    "嗜中性⽩⾎球",
-    "變性紅⾎球",
-    "精⼦",
+    "嗜中性白血球",
+    "變性紅血球",
+    "精子",
     "結晶"
    ],
    "a": 2,
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "疑似罹患班⽒絲蟲（Wuchereria bancrofti）的病患，適量服⽤下列何種藥物，將有助於在⽩天於週邊⾎液發現微絲蟲（microfilariae）？",
+   "q": "疑似罹患班氏絲蟲（Wuchereria bancrofti）的病患，適量服用下列何種藥物，將有助於在白天於週邊血液發現微絲蟲（microfilariae）？",
    "o": [
     "praziquantel",
     "mebendazole",
@@ -425,11 +425,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "錐⿐蟲（reduviid bug）是下列何者的病媒昆蟲？",
+   "q": "錐鼻蟲（reduviid bug）是下列何者的病媒昆蟲？",
    "o": [
-    "班⽒絲蟲（Wuchereria bancrofti）",
-    "⽝⼼絲蟲（Dirofilaria immitis）",
-    "枯⻄⽒錐蟲（Trypanosoma cruzi）",
+    "班氏絲蟲（Wuchereria bancrofti）",
+    "犬心絲蟲（Dirofilaria immitis）",
+    "枯西氏錐蟲（Trypanosoma cruzi）",
     "主要利什曼原蟲（Leishmania major）"
    ],
    "a": 2,
@@ -439,12 +439,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "感染下列何種絛蟲的病⼈，其糞便檢體無法檢查到蟲卵？",
+   "q": "感染下列何種絛蟲的病人，其糞便檢體無法檢查到蟲卵？",
    "o": [
     "廣節裂頭絛蟲（Diphyllobothrium latum）",
-    "短⼩包膜蟲（Hymenolepis nana）",
-    "包⽣絛蟲（Echinococcus granulosus）",
-    "縮⼩包膜絛蟲（Hymenolepis diminuta）"
+    "短小包膜蟲（Hymenolepis nana）",
+    "包生絛蟲（Echinococcus granulosus）",
+    "縮小包膜絛蟲（Hymenolepis diminuta）"
    ],
    "a": 2,
    "exp": "✅ (C) 包生絛蟲（Echinococcus granulosus）成蟲寄生於犬隻，人是中間宿主形成包囊，糞便中不會出現蟲卵，需以血清學或影像診斷。\n❌ (A) 廣節裂頭絛蟲蟲卵可隨糞便排出。\n❌ (B) 短小包膜蟲蟲卵可在糞便中檢出。\n❌ (D) 縮小包膜絛蟲蟲卵亦可見於糞便。\n📚 出處：臨床寄生蟲學絛蟲章節（包生絛蟲之診斷）"
@@ -455,10 +455,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "type": "single",
    "q": "下列何者不是薑片蟲（Fasciolopsis buski）成蟲的特徵？",
    "o": [
-    "成蟲⻑度⼤於2厘米（cm）",
+    "成蟲長度大於2厘米（cm）",
     "睪丸呈分枝狀且上下排列",
     "腸道呈網狀分枝狀",
-    "腹吸盤比⼝吸盤⼤"
+    "腹吸盤比口吸盤大"
    ],
    "a": 2,
    "exp": "✅ (C) 薑片蟲成蟲的腸道呈簡單分枝狀，並非網狀分枝；網狀分枝為牛羊肝吸蟲的特徵。\n❌ (A) 薑片蟲成蟲長度可大於2公分，敘述正確。\n❌ (B) 睪丸呈分枝狀且上下排列為薑片蟲特徵。\n❌ (D) 腹吸盤比口吸盤大為薑片蟲特徵。\n📚 出處：臨床寄生蟲學吸蟲章節（薑片蟲成蟲形態）"
@@ -467,11 +467,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列四者的蟲卵中何者最⼩？",
+   "q": "下列四者的蟲卵中何者最小？",
    "o": [
-    "衛⽒肺吸蟲 (Paragonimus westermani)",
-    "⽜⽺肝吸蟲（Fasciola hepatica）",
-    "伊羅棘⼝吸蟲（Echinostoma ilocanum）",
+    "衛氏肺吸蟲 (Paragonimus westermani)",
+    "牛羊肝吸蟲（Fasciola hepatica）",
+    "伊羅棘口吸蟲（Echinostoma ilocanum）",
     "薑片蟲（Fasciolopsis buski）"
    ],
    "a": 0,
@@ -481,11 +481,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列何種寄⽣蟲侵犯腦中樞神經系統後，病⼈逐漸顯現嗜睡最後昏迷的睡眠病（sleeping sickness）？",
+   "q": "下列何種寄生蟲侵犯腦中樞神經系統後，病人逐漸顯現嗜睡最後昏迷的睡眠病（sleeping sickness）？",
    "o": [
     "岡比亞錐蟲（Trypanosoma brucei gambiense）",
     "熱帶利什曼原蟲（Leishmania tropica）",
-    "枯⻄⽒錐蟲（Trypanosoma cruzi）",
+    "枯西氏錐蟲（Trypanosoma cruzi）",
     "主要利什曼原蟲（Leishmania major）"
    ],
    "a": 0,
@@ -495,11 +495,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "有關糞便潛⾎試驗之敘述，下列何者正確？",
+   "q": "有關糞便潛血試驗之敘述，下列何者正確？",
    "o": [
-    "傳統化學法較免疫分析法更能準確篩檢⼤腸癌",
+    "傳統化學法較免疫分析法更能準確篩檢大腸癌",
     "傳統化學法是定量分析",
-    "篩檢陽性需⼤腸鏡確認",
+    "篩檢陽性需大腸鏡確認",
     "免疫分析法較容易受飲食或藥物影響"
    ],
    "a": 2,
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "進⾏下列何種分析，其檢體取得最便利且不具侵襲性？",
+   "q": "進行下列何種分析，其檢體取得最便利且不具侵襲性？",
    "o": [
     "尿液懷孕試驗",
     "腦脊髓液分析",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不屬於腹⽔之檢查項⽬？",
+   "q": "下列何者不屬於腹水之檢查項目？",
    "o": [
     "amylase",
     "creatine kinase",
@@ -541,7 +541,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "o": [
     "膿尿",
     "黏稠痰液",
-    "黃⾊樣腦脊髓液",
+    "黃色樣腦脊髓液",
     "關節液"
    ],
    "a": 3,
@@ -566,7 +566,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "承上題，此病⼈尿液之pH值最有可能為下列何者？",
+   "q": "承上題，此病人尿液之pH值最有可能為下列何者？",
    "o": [
     "2.0",
     "6.0",
@@ -583,9 +583,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "q": "關於RNA editing之敘述，下列何者正確？",
    "o": [
     "RNA editing會改變mRNA，同時也會影響DNA",
-    "Guide RNA會使adenosine進⾏insertion的反應",
+    "Guide RNA會使adenosine進行insertion的反應",
     "Uracil deaminase會使U變成C",
-    "RNA editing可使同⼀個基因在不同細胞產⽣不同的蛋⽩"
+    "RNA editing可使同一個基因在不同細胞產生不同的蛋白"
    ],
    "a": 3,
    "exp": "✅ (D) RNA editing 可改變 mRNA 序列，使同一基因在不同細胞或不同條件下轉譯出不同蛋白質，增加基因表現的多樣性。\n❌ (A) RNA editing 只改變 RNA，不會影響 DNA 序列。\n❌ (B) Guide RNA 主要引導 uridine 的插入或刪除，並非 adenosine 的插入。\n❌ (C) Uracil deaminase 是將 cytosine（C）轉變為 uracil（U），方向相反。\n📚 出處：分子生物學 RNA 加工章節（RNA editing 機制）"
@@ -594,7 +594,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列何種elements最不可能同時出現於真核⽣物之RNA polymerase II core promoter？",
+   "q": "下列何種elements最不可能同時出現於真核生物之RNA polymerase II core promoter？",
    "o": [
     "TATA box和downstream core element",
     "Initiator element和downstream promoter element",
@@ -608,7 +608,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "利⽤細菌回復突變數⽬（Revertants）來分析化學物品可能具有致癌性的試驗，稱為：",
+   "q": "利用細菌回復突變數目（Revertants）來分析化學物品可能具有致癌性的試驗，稱為：",
    "o": [
     "Ames test",
     "Onc test",
@@ -622,10 +622,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "利⽤增幅阻礙突變系統（Amplification refractory mutation system）偵測single nucleotide polymorphism（SNP）時，需將欲分析之SNP設計於引⼦的何處？",
+   "q": "利用增幅阻礙突變系統（Amplification refractory mutation system）偵測single nucleotide polymorphism（SNP）時，需將欲分析之SNP設計於引子的何處？",
    "o": [
-    "5' 端第⼀個核苷酸",
-    "3' 端最後⼀個核苷酸",
+    "5' 端第一個核苷酸",
+    "3' 端最後一個核苷酸",
     "中間位置",
     "任意位置皆可"
    ],
@@ -641,7 +641,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
     "Sample需經restriction enzyme digestion",
     "Sample需經denaturation、renaturation等步驟",
     "Sample需經probe hybridization",
-    "⽤於偵測SNP時，其片段⼤⼩不能⼤於300 bp"
+    "用於偵測SNP時，其片段大小不能大於300 bp"
    ],
    "a": 1,
    "exp": "✅ (B) Heteroduplex migration analysis 需先將樣本加熱變性（denaturation）成單股，再緩慢降溫使之重新黏合（renaturation），形成同/異源雙股後進行電泳分析。\n❌ (A) 不需限制酶切割，切割與否並非此法的必要步驟。\n❌ (C) 不需探針雜交，此技術利用雙股構型差異而非雜交訊號。\n❌ (D) 片段大小並非限定 300 bp 以下，此說法不正確。\n📚 出處：分子檢驗技術（heteroduplex analysis／dHPLC 原理）"
@@ -650,7 +650,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "單股結構多型性（Single-strand conformation polymorphism, SSCP）需要進⾏下列何種電泳？",
+   "q": "單股結構多型性（Single-strand conformation polymorphism, SSCP）需要進行下列何種電泳？",
    "o": [
     "非變性聚丙烯醯胺凝膠電泳（Non-denatured PAGE）",
     "變性聚丙烯醯胺凝膠電泳（Denatured PAGE）",
@@ -664,12 +664,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列何種分⼦檢驗的⽅法不需要⽤到切割步驟？",
+   "q": "下列何種分子檢驗的方法不需要用到切割步驟？",
    "o": [
     "單股結構多型性（Single-strand conformation polymorphism, SSCP）",
     "增幅限制酶切位點（Amplified created restriction sites, ACRS）",
     "化學切割錯誤鹼基（Chemical cleavage of mismatch duplexes, CCM）",
-    "限制⻑度多型性（Restriction fragment length polymorphism, RFLP）"
+    "限制長度多型性（Restriction fragment length polymorphism, RFLP）"
    ],
    "a": 0,
    "exp": "✅ (A) SSCP 僅利用單股 DNA 構型差異進行電泳分離，不需限制酶切割步驟。\n❌ (B) ACRS 需先以限制酶切割 PCR 產物以判讀切位，需切割步驟。\n❌ (C) CCM 利用化學試劑切割錯配鹼基，需切割步驟。\n❌ (D) RFLP 以限制酶切割 DNA 產生不同長度片段，需切割步驟。\n📚 出處：分子檢驗技術（SSCP、ACRS、CCM、RFLP 方法比較）"
@@ -678,12 +678,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "若16S rRNA基因定序法不能鑑別不同種（species）的菌種時，可⽤下列何種⽅法區別？",
+   "q": "若16S rRNA基因定序法不能鑑別不同種（species）的菌種時，可用下列何種方法區別？",
    "o": [
     "定序家管基因（Housekeeping gene）",
-    "使⽤API kit、VITEK card商業套組",
+    "使用API kit、VITEK card商業套組",
     "萃取質體（Plasmid）DNA",
-    "⾎清學鑑定法"
+    "血清學鑑定法"
    ],
    "a": 0,
    "exp": "✅ (A) 當 16S rRNA 基因定序無法區分近緣菌種時，可針對家管基因（housekeeping gene，如 rpoB、gyrB、hsp65 等）定序，其變異度較高可區別種別。\n❌ (B) API kit、VITEK 為生化表現型鑑定，解析度不如基因定序。\n❌ (C) 質體 DNA 萃取主要用於質體分析，非菌種鑑別常規方法。\n❌ (D) 血清學鑑定屬免疫學方法，解析度與再現性不足以區分近緣菌種。\n📚 出處：臨床微生物分子診斷（16S rRNA 定序與輔助基因定序）"
@@ -692,12 +692,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "有關mef基因在Macrolide-Lincosamide-Streptogramin B抗藥的⾓⾊，下列敘述何者錯誤？",
+   "q": "有關mef基因在Macrolide-Lincosamide-Streptogramin B抗藥的角色，下列敘述何者錯誤？",
    "o": [
     "對macrolide具抗性，但對lincosamide和streptogramin B具感受性",
     "帶有mef基因的鏈球菌呈現M表現型",
     "主要由23S rRNA domain V甲基化所致",
-    "mefA與mefE序列相似度⾼達90%"
+    "mefA與mefE序列相似度高達90%"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤；mef 基因編碼外排幫浦（efflux pump），造成 macrolide 抗藥，並非由 23S rRNA domain V 甲基化所致（後者為 erm 基因機制）。\n❌ (A) mef 對 macrolide 具抗性，對 lincosamide 與 streptogramin B 仍具感受性，敘述正確。\n❌ (B) 帶 mef 基因的鏈球菌呈現 M 表現型，敘述正確。\n❌ (D) mefA 與 mefE 序列相似度高達約 90%，敘述正確。\n📚 出處：臨床微生物學（巨環類抗生素抗藥機制：mef 與 erm 基因）"
@@ -708,10 +708,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "type": "single",
    "q": "有關細菌ribotyping（核糖體基因分型）的敘述，下列何者錯誤？",
    "o": [
-    "屬於RFLP（Restriction fragment length polymorphism）分析應⽤之⼀種",
+    "屬於RFLP（Restriction fragment length polymorphism）分析應用之一種",
     "針對5S及16S rRNA，並不包括23S rRNA",
-    "細菌具有多套rRNA基因拷⾙數⽬，有利分型",
-    "需使⽤探針雜交"
+    "細菌具有多套rRNA基因拷貝數目，有利分型",
+    "需使用探針雜交"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤；ribotyping 以 16S、23S 及 5S rRNA 基因之限制酶圖譜進行分型，並非只針對 5S 及 16S，且包含 23S rRNA。\n❌ (A) ribotyping 屬 RFLP 分析之應用之一，敘述正確。\n❌ (C) 細菌具多套 rRNA 基因拷貝數，圖譜變異多有利分型，敘述正確。\n❌ (D) 需使用標記之 rRNA 探針進行雜交偵測，敘述正確。\n📚 出處：臨床微生物分子分型（ribotyping 原理）"
@@ -720,12 +720,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "為釐清病⼈近期是否感染parvovirus B19，下列何種檢測是最適當的？",
+   "q": "為釐清病人近期是否感染parvovirus B19，下列何種檢測是最適當的？",
    "o": [
-    "偵測⾎清中的IgG抗體",
-    "分離純化出⾎清中的病毒",
-    "⽤RT-PCR偵測⾎清中的病毒核酸RNA",
-    "⽤PCR偵測⾎清中的病毒核酸DNA"
+    "偵測血清中的IgG抗體",
+    "分離純化出血清中的病毒",
+    "用RT-PCR偵測血清中的病毒核酸RNA",
+    "用PCR偵測血清中的病毒核酸DNA"
    ],
    "a": 3,
    "exp": "✅ (D)  parvovirus B19 為 DNA 病毒，近期急性感染時血清中病毒量高，以 PCR 偵測血清病毒 DNA 最適當。\n❌ (A) IgG 抗體代表過去感染或免疫狀態，無法區分近期感染。\n❌ (B) parvovirus B19 難以常規細胞培養分離，非適當方法。\n❌ (C) parvovirus B19 為 DNA 病毒，非 RNA 病毒，用 RT-PCR 偵測 RNA 不適當。\n📚 出處：臨床病毒學（Parvovirus B19 分子診斷）"
@@ -734,12 +734,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "關於疱疹病毒科（Herpesviridae）感染的分⼦鑑定，下列敘述何者錯誤？",
+   "q": "關於疱疹病毒科（Herpesviridae）感染的分子鑑定，下列敘述何者錯誤？",
    "o": [
-    "有分⼦檢測法，可同時偵測、區分HSV-1與HSV-2",
-    "有分⼦檢測法，檢測VZV（Varicella-zoster virus）時，可以區分野⽣型與疫苗株",
-    "若檢測出⼈類疱疹病毒第六型（Human herpesvirus-6），即證實此病毒是引起病⼈病徵的病原，因為此病毒在⼀般⼈並不存在",
-    "若檢測出⼈類疱疹病毒第七型（Human herpesvirus-7），並無法證實此病毒是引起病⼈病徵的病原，因為此病毒在⼈群中廣泛存在"
+    "有分子檢測法，可同時偵測、區分HSV-1與HSV-2",
+    "有分子檢測法，檢測VZV（Varicella-zoster virus）時，可以區分野生型與疫苗株",
+    "若檢測出人類疱疹病毒第六型（Human herpesvirus-6），即證實此病毒是引起病人病徵的病原，因為此病毒在一般人並不存在",
+    "若檢測出人類疱疹病毒第七型（Human herpesvirus-7），並無法證實此病毒是引起病人病徵的病原，因為此病毒在人群中廣泛存在"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤；人類疱疹病毒第六型（HHV-6）在一般人群中普遍存在且可潛伏，單獨檢出不能證實即為此次病徵的病原。\n❌ (A) 分子檢測可同時偵測並區分 HSV-1 與 HSV-2，敘述正確。\n❌ (B) 分子檢測 VZV 可區分野生型與疫苗株，敘述正確。\n❌ (D) HHV-7 在人群中廣泛存在，檢出無法證實為致病病原，敘述正確。\n📚 出處：臨床病毒學（疱疹病毒科分子鑑定與潛伏感染）"
@@ -748,12 +748,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列關於唐⽒症之敘述，何者錯誤？",
+   "q": "下列關於唐氏症之敘述，何者錯誤？",
    "o": [
-    "通常在懷孕第14～20週進⾏唐⽒症產前⺟⾎篩檢",
-    "篩檢結果為⾼危險群的孕婦，可抽⽺⽔分析第21號染⾊體",
-    "檢測結果只有⼆條第21號染⾊體，就沒有罹患唐⽒症的疑慮",
-    "⽤STR標誌分析染⾊體個數時，可選⽤四核苷酸重複（tetranucleotide repeats）的STR markers"
+    "通常在懷孕第14～20週進行唐氏症產前母血篩檢",
+    "篩檢結果為高危險群的孕婦，可抽羊水分析第21號染色體",
+    "檢測結果只有二條第21號染色體，就沒有罹患唐氏症的疑慮",
+    "用STR標誌分析染色體個數時，可選用四核苷酸重複（tetranucleotide repeats）的STR markers"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤；唐氏症多數為第 21 號染色體三體，但若為轉位型（translocation）唐氏症，染色體數目可能仍為二條第 21 號（其中一條附著於其他染色體），故不能僅憑「二條」排除唐氏症。\n❌ (A) 母血篩檢常於懷孕 14～20 週進行，敘述正確。\n❌ (B) 高危險群孕婦可抽羊水分析第 21 號染色體，敘述正確。\n❌ (D) STR 分析可選用四核苷酸重複標誌，敘述正確。\n📚 出處：醫學遺傳學（唐氏症產前篩檢與染色體分析）"
@@ -762,12 +762,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是國⼈最常⾒的⼄型海洋性貧⾎基因缺失？",
+   "q": "下列何者是國人最常見的乙型海洋性貧血基因缺失？",
    "o": [
-    "⼤片段缺失（Large deletion）",
+    "大片段缺失（Large deletion）",
     "點突變（Point mutation）",
     "基因反轉（Inversion）",
-    "染⾊體三體（Trisomy）"
+    "染色體三體（Trisomy）"
    ],
    "a": 1,
    "exp": "✅ (B) 國人最常見的乙型海洋性貧血基因缺陷為點突變（point mutation），如 IVS-2 nt 654 C→T、41/42、17 等，而非大片段缺失。\n❌ (A) 大片段缺失在乙型海洋性貧血較少見，甲型海洋性貧血才以缺失為主。\n❌ (C) 基因反轉非乙型海洋性貧血常見機轉。\n❌ (D) 染色體三體與海洋性貧血無關。\n📚 出處：醫學遺傳學（乙型海洋性貧血基因突變型態）"
@@ -776,7 +776,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "重度甲型海洋性貧⾎的胎兒⾎液中，會出現下列何種特殊⾎⾊素？",
+   "q": "重度甲型海洋性貧血的胎兒血液中，會出現下列何種特殊血色素？",
    "o": [
     "Hb H",
     "Hb Barts",
@@ -790,7 +790,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是t(11; 14) ⾎液疾病的重要產物？",
+   "q": "下列何者是t(11; 14) 血液疾病的重要產物？",
    "o": [
     "Chromosome 11之CCND1基因與chromosome 14之IgH基因融合成CCND1-IgH fusion protein",
     "Chromosome 14之CCND1基因與chromosome 11之IgH基因融合成CCND1-IgH fusion protein",
@@ -804,12 +804,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "染⾊體5q-代表的意義為何？",
+   "q": "染色體5q-代表的意義為何？",
    "o": [
-    "第五號染⾊體整條缺失",
-    "第五號染⾊體⻑臂缺失",
-    "第五號染⾊體短臂缺失",
-    "第五號染⾊體centromere兩邊都是q"
+    "第五號染色體整條缺失",
+    "第五號染色體長臂缺失",
+    "第五號染色體短臂缺失",
+    "第五號染色體centromere兩邊都是q"
    ],
    "a": 1,
    "exp": "✅ (B) 5q- 表示第五號染色體長臂（q 臂）缺失，為骨髓增生不良症候群常見的染色體異常。\n❌ (A) 整條第五號染色體缺失應記為 -5 或 monosomy 5。\n❌ (C) 短臂缺失應記為 5p-。\n❌ (D) 此敘述非 5q- 的意義，屬錯誤描述。\n📚 出處：醫學遺傳學（染色體命名與缺失記號）"
@@ -818,7 +818,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "我國常⾒之⼄型海洋性貧⾎基因41/42型是屬於：",
+   "q": "我國常見之乙型海洋性貧血基因41/42型是屬於：",
    "o": [
     "Promoter mutation",
     "Nonsense mutation",
@@ -832,7 +832,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "下列何種⾎液疾病的基因變異是⼩片段嵌入的型式？",
+   "q": "下列何種血液疾病的基因變異是小片段嵌入的型式？",
    "o": [
     "FLT3-ITD與nucleophosmin（NPM）mutation",
     "nucleophosmin（NPM）mutation與JAK2 V617F",
@@ -846,7 +846,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "已知某癌症病患腫瘤組織座落在第17對染⾊體的TP53基因有⼤片段的缺失（deletion）；利⽤arraycomparative genomic hybridization分析第17對染⾊體的結果如圖⽰（正常組織DNA以綠⾊螢光標定，腫瘤組織DNA以紅⾊螢光標定）。圖中的區段何者最有可能是TP53基因的位置？",
+   "q": "已知某癌症病患腫瘤組織座落在第17對染色體的TP53基因有大片段的缺失（deletion）；利用arraycomparative genomic hybridization分析第17對染色體的結果如圖示（正常組織DNA以綠色螢光標定，腫瘤組織DNA以紅色螢光標定）。圖中的區段何者最有可能是TP53基因的位置？",
    "o": [
     "a",
     "b",
@@ -861,7 +861,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "CYP2D6基因多型性的分⼦檢驗可以做為下列何種癌症⽤藥的參考？",
+   "q": "CYP2D6基因多型性的分子檢驗可以做為下列何種癌症用藥的參考？",
    "o": [
     "Tamoxifen",
     "Trastuzumab",
@@ -875,12 +875,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列關於⼈類⽩⾎球抗原（HLA）混型難辨（Ambiguity）的敘述，何者錯誤？",
+   "q": "下列關於人類白血球抗原（HLA）混型難辨（Ambiguity）的敘述，何者錯誤？",
    "o": [
-    "常發現於同型合⼦（Homozygote）的等位基因",
-    "⾎清學實驗發現有交叉反應（Cross-reaction）",
-    "B*07:33/B*07:35表⽰這兩個基因型都可能",
-    "B*07:33-B*07:36表⽰中間四個基因型都可能"
+    "常發現於同型合子（Homozygote）的等位基因",
+    "血清學實驗發現有交叉反應（Cross-reaction）",
+    "B*07:33/B*07:35表示這兩個基因型都可能",
+    "B*07:33-B*07:36表示中間四個基因型都可能"
    ],
    "a": 0,
    "exp": "✅ (A) 錯誤：HLA 混型難辨最常出現於異型合子（heterozygote），因兩個等位基因組合可產生相同 SSOP 反應型態；同型合子反而因兩條染色體等位基因相同，較不易產生歧異。\n❌ (B) 血清學方法因抗體交叉反應，使不同抗原分型難以區分，為 ambiguity 常見原因。\n❌ (C) B*07:33/B*07:35 表示該檢體可能帶此二基因型之任一組合，屬 ambiguity 表示法。\n❌ (D) B*07:33-B*07:36 表示其間多個等位基因組合均可能，為 ambiguity 的另一種表示方式。\n📚 出處：HLA 分子分型原理（SSOP 分型 ambiguous 組合與 heterozygote 關係）"
@@ -889,12 +889,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "使⽤reverse dot blot SSOP（Sequence-specific oligonucleotide probe）的⽅法做HLA分型，下列何者被固定在膜上？",
+   "q": "使用reverse dot blot SSOP（Sequence-specific oligonucleotide probe）的方法做HLA分型，下列何者被固定在膜上？",
    "o": [
     "探針（Probe）",
     "PCR擴增產物",
-    "引⼦（Primer）",
-    "合成的HLA分⼦（Recombinant HLA）"
+    "引子（Primer）",
+    "合成的HLA分子（Recombinant HLA）"
    ],
    "a": 0,
    "exp": "✅ (A) Reverse dot blot SSOP 法將各種序列特異性寡核苷酸探針（probe）點固定於膜／條上，再與標記之 PCR 產物雜交呈色，故固定於膜上者為探針。\n❌ (B) PCR 擴增產物是溶液中的待測物，帶標記後與膜上探針雜交，並非固定在膜上。\n❌ (C) 引子用於 PCR 擴增，不會固定在雜交膜上。\n❌ (D) 合成 HLA 分子非此方法之固定成分，本法是核酸雜交而非蛋白質檢測。\n📚 出處：HLA 分子分型技術（reverse dot blot / SSOP 原理）"
@@ -903,7 +903,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "下列那些⼈類基因體變異是屬於⼤格局（Large-scale）變異？ ①Short tandem repeats（STR） ②Longterminal repeats（LTR） ③Short interspersed nuclear elements（SINE）",
+   "q": "下列那些人類基因體變異是屬於大格局（Large-scale）變異？ ①Short tandem repeats（STR） ②Longterminal repeats（LTR） ③Short interspersed nuclear elements（SINE）",
    "o": [
     "僅①②",
     "僅②③",
@@ -917,7 +917,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "分⼦檢驗作為臨床診斷之精確度（Accuracy）的計算為：（TP: true positive, TN: true negative, FP: falsepositive, FN: false negative）",
+   "q": "分子檢驗作為臨床診斷之精確度（Accuracy）的計算為：（TP: true positive, TN: true negative, FP: falsepositive, FN: false negative）",
    "o": [
     "［（TN＋TP）/（TN＋TP＋FN＋FP）］×100",
     "［（TN＋FN）/（TN＋TP＋FN＋FP）］×100",
@@ -931,7 +931,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列何種分枝桿菌分⼦分型法是利⽤spacer序列作為國際編碼的依據？",
+   "q": "下列何種分枝桿菌分子分型法是利用spacer序列作為國際編碼的依據？",
    "o": [
     "Ribotyping",
     "Amplified fragment length polymorphism",
@@ -945,7 +945,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "以核酸增幅法檢測病原菌，下列何種⽅法係採⽤恆溫（isothermal）進⾏？",
+   "q": "以核酸增幅法檢測病原菌，下列何種方法係採用恆溫（isothermal）進行？",
    "o": [
     "Ligase chain reaction（LCR）",
     "Strand displacement amplification（SDA）",
@@ -959,7 +959,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "⽬前應⽤於細菌分⼦診斷法中，下列何者不需運⽤PCR技術？",
+   "q": "目前應用於細菌分子診斷法中，下列何者不需運用PCR技術？",
    "o": [
     "Single strand conformation polymorphism（SSCP）",
     "Restriction fragment length polymorphism（RFLP）",
@@ -973,7 +973,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Abacavir可⽤於抑制⼈類免疫不全病毒反轉錄酶的活性，具有下列何種HLA基因型者易引發嚴重的⾼敏感反應？",
+   "q": "Abacavir可用於抑制人類免疫不全病毒反轉錄酶的活性，具有下列何種HLA基因型者易引發嚴重的高敏感反應？",
    "o": [
     "HLA-B*1502",
     "HLA-B*27",
@@ -987,7 +987,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "最常⽤來偵測早期⼤腸癌的分⼦檢驗標記是：",
+   "q": "最常用來偵測早期大腸癌的分子檢驗標記是：",
    "o": [
     "KRAS gene mutation",
     "APC gene mutation",
@@ -1004,7 +1004,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "關於癌症篩檢之腫瘤標記蛋⽩的敘述，下列何者正確？①胰臟癌是CA125 ②乳癌是CA15-3 ③肝癌是甲型胎兒蛋⽩（α-fetoprotein, AFP）",
+   "q": "關於癌症篩檢之腫瘤標記蛋白的敘述，下列何者正確？①胰臟癌是CA125 ②乳癌是CA15-3 ③肝癌是甲型胎兒蛋白（α-fetoprotein, AFP）",
    "o": [
     "僅①②",
     "僅①③",
@@ -1046,7 +1046,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "造成⼝腔癌之相關基因中，下列何者是常⾒的抑癌基因突變？",
+   "q": "造成口腔癌之相關基因中，下列何者是常見的抑癌基因突變？",
    "o": [
     "TP53",
     "EGFR",
@@ -1076,10 +1076,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "type": "single",
    "q": "關於認證實驗室之儀器設備維護與保養的規範，下列何者錯誤？",
    "o": [
-    "微量吸管（pipetman）需⾄少⼀年校正⼀次準確性及精準度",
-    "PCR儀器如有螢幕顯⽰溫度，⼆年校正⼀次即可",
-    "Real-time PCR儀器須定期校正螢光強度及每⼀個反應槽（well）的溫度",
-    "儀器的故障及檢修記錄，需包括問題及解決⽅法"
+    "微量吸管（pipetman）需至少一年校正一次準確性及精準度",
+    "PCR儀器如有螢幕顯示溫度，二年校正一次即可",
+    "Real-time PCR儀器須定期校正螢光強度及每一個反應槽（well）的溫度",
+    "儀器的故障及檢修記錄，需包括問題及解決方法"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤：PCR 儀器溫度準確性須定期（一般至少每年）校正，若螢幕顯示溫度仍應每年校正一次，不能因有顯示即改為兩年一次。\n❌ (A) 微量吸管應至少每年校正一次準確性與精準度，符合規範。\n❌ (C) Real-time PCR 須定期校正螢光強度及各反應槽溫度，正確。\n❌ (D) 儀器故障及檢修記錄須載明問題與解決方法，正確。\n📚 出處：認證實驗室儀器設備管理規範（分子檢驗品質保證／儀器校正與維護）"
@@ -1088,7 +1088,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "下列何種項⽬最不適合⽤於評估特定分⼦檢測法對某臨床檢驗項⽬的適⽤性？",
+   "q": "下列何種項目最不適合用於評估特定分子檢測法對某臨床檢驗項目的適用性？",
    "o": [
     "臨床敏感度",
     "臨床特異性",
@@ -1102,11 +1102,11 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "關於分⼦檢驗之定性試驗的控制組之敘述，下列何者錯誤？",
+   "q": "關於分子檢驗之定性試驗的控制組之敘述，下列何者錯誤？",
    "o": [
-    "如果基因變異有多種型別，可以將不同型別的positive control系統性的輪流使⽤",
-    "應有low positive control或稱sensitivity control，此sensitivity control套組需每半年確認其適⽤性",
-    "試劑套組批號改變時，只要以新套組內的sensitivity control來驗證臨界值的適⽤性即可",
+    "如果基因變異有多種型別，可以將不同型別的positive control系統性的輪流使用",
+    "應有low positive control或稱sensitivity control，此sensitivity control套組需每半年確認其適用性",
+    "試劑套組批號改變時，只要以新套組內的sensitivity control來驗證臨界值的適用性即可",
     "positive control及negative control的檢體最好與臨床檢體相似"
    ],
    "a": 2,
@@ -1116,7 +1116,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "關於檢測⾎漿中第⼀型⼈類免疫缺乏病毒（HIV-1）之核酸增幅試劑套組的操作步驟程序，何者最為適當？①添加裂解／結合緩衝液 (lysis/binding buffer) ②反轉錄 ③添加HIV-1定量標準RNA ④釋出磁珠結合的核酸 ⑤PCR增幅反應 ⑥測定核酸探針之螢光",
+   "q": "關於檢測血漿中第一型人類免疫缺乏病毒（HIV-1）之核酸增幅試劑套組的操作步驟程序，何者最為適當？①添加裂解／結合緩衝液 (lysis/binding buffer) ②反轉錄 ③添加HIV-1定量標準RNA ④釋出磁珠結合的核酸 ⑤PCR增幅反應 ⑥測定核酸探針之螢光",
    "o": [
     "①④②③⑤⑥",
     "①④③②⑥⑤",

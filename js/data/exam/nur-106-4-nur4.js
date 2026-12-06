@@ -876,7 +876,7 @@ window.APP_EXAM_PAPERS['nur-106-4-nur4'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "凱凱，2 歲，罹患法洛氏四重畸形（Tetralogy of Fallot, TOF），常出現有缺氧發作（blue spells），有關缺氧發作的護理措施，下列何者錯誤？",
+   "q": "凱凱，2 歲，罹患法洛氏四重畸形（Tetralogy of Fallot, TOF），常出現有缺氧發作（blue spells），有關缺氧發作的護理措施，下列何者錯誤？",
    "o": [
     "將病童擺曲膝蹲姿",
     "依醫囑給予氧氣",

@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b021'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "用於資源描述的都柏林核心集（Dublin Core Metadata Elements Set）包含幾個主要元素？",
+   "q": "用於資源描述的都柏林核心集（Dublin Core Metadata Elements Set）包含幾個主要元素？",
    "o": [
     "12",
     "13",

@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是維持體溫恆定（homeostasis）的最主要機制？",
+   "q": "下列何者是維持體溫恆定（homeostasis）的最主要機制？",
    "o": [
     "反射作用",
     "長期增強作用",
@@ -33,9 +33,9 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "王伯伯很久沒有喝牛乳，因為老朋友的邀約一起到牧場旅遊，該牧場提供免費新鮮的牛乳無限暢飲，王伯伯興奮的一口氣喝了兩大杯約 1000 c.c.的牛乳，之後又吃了一碗涼麵作為午餐；接著不到一小時，王伯伯開始腹瀉，則下列何者是最可能的原因？",
+   "q": "王伯伯很久沒有喝牛乳，因為老朋友的邀約一起到牧場旅遊，該牧場提供免費新鮮的牛乳無限暢飲，王伯伯興奮的一口氣喝了兩大杯約 1000 c.c.的牛乳，之後又吃了一碗涼麵作為午餐；接著不到一小時，王伯伯開始腹瀉，則下列何者是最可能的原因？",
    "o": [
-    "牛乳中所含的乳糖造成",
+    "牛乳中所含的乳糖造成",
     "牛乳受到大腸桿菌汙染造成",
     "涼麵中添加塑化劑造成",
     "牧場的牛有口蹄疫所造成"
@@ -47,12 +47,12 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "關於消化道運動的調節，下列敘述何者正確？",
+   "q": "關於消化道運動的調節，下列敘述何者正確？",
    "o": [
     "腸的高張內容物越多，胃的排空越強",
-    "腸的容量越多，胃的收縮力越強",
-    "胃的容量越多，胃的收縮力越強",
-    "胃泌素分泌越多，胃的排空越強"
+    "腸的容量越多，胃的收縮力越強",
+    "胃的容量越多，胃的收縮力越強",
+    "胃泌素分泌越多，胃的排空越強"
    ],
    "a": 2,
    "exp": "✅ (C) 胃內容物（容積）增多時，胃壁被撐開產生的機械刺激與胃泌素分泌增加，會增強胃的收縮力，加速胃排空，這是胃排空的正向調節。\n❌ (A) 腸內高張內容物會刺激腸道滲透壓感受器，經腸胃反射抑制胃排空，故敘述相反。\n❌ (B) 腸內容量增多會回饋抑制胃蠕動與排空，避免小腸超載，不是增強胃收縮。\n❌ (D) 胃泌素主要促進胃酸分泌及胃蠕動，其對胃排空的效應屬間接；且此選項不若 (C) 直接說明胃容量與收縮力的正向關係。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》胃腸道運動章節。"
@@ -61,9 +61,9 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "嘔吐發生時，伴隨著下列何種作用？",
+   "q": "嘔吐發生時，伴隨著下列何種作用？",
    "o": [
-    "小腸前段的強力收縮",
+    "小腸前段的強力收縮",
     "下食道括約肌的收縮",
     "腹腔肌肉的放鬆",
     "胸腔肌肉的放鬆"
@@ -75,12 +75,12 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列與排尿（micturition）有關的肌肉當中，何者可受意志控制？",
+   "q": "下列與排尿（micturition）有關的肌肉當中，何者可受意志控制？",
    "o": [
-    "逼尿肌（detrusor muscle）",
+    "逼尿肌（detrusor muscle）",
     "會陰肌（perineal muscle）",
-    "內尿道括約肌（internal urethral sphincter）",
-    "外尿道括約肌（external urethral sphincter）"
+    "內尿道括約肌（internal urethral sphincter）",
+    "外尿道括約肌（external urethral sphincter）"
    ],
    "a": 3,
    "exp": "✅ (D) 外尿道括約肌為骨骼肌，受體運動神經支配，可依意志收縮以忍住排尿，是排尿過程中唯一可隨意控制的肌肉。\n❌ (A) 逼尿肌為膀胱壁的平滑肌，受副交感神經支配，排尿時不自主收縮。\n❌ (B) 會陰肌主要支撐骨盆底，非排尿控制的主要括約肌。\n❌ (C) 內尿道括約肌為平滑肌，受交感神經（下腹神經）支配，屬不隨意控制。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》排尿（micturition）章節。"
@@ -89,11 +89,11 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "攝取高鉀食物後，可刺激下列何種激素的產生，進而增加鉀離子在腎小管的分泌？",
+   "q": "攝取高鉀食物後，可刺激下列何種激素的產生，進而增加鉀離子在腎小管的分泌？",
    "o": [
     "醛固酮（aldosterone）",
-    "抗利尿素（ADH）",
-    "副甲狀腺素（PTH）",
+    "抗利尿素（ADH）",
+    "副甲狀腺素（PTH）",
     "腎素（renin）"
    ],
    "a": 0,
@@ -103,11 +103,11 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "有關皮質腎元（cortical nephron）與近髓質腎元（juxtamedullary nephron）特性之比較，下列敘述何者錯誤？",
+   "q": "有關皮質腎元（cortical nephron）與近髓質腎元（juxtamedullary nephron）特性之比較，下列敘述何者錯誤？",
    "o": [
-    "皮質腎元之亨利氏環較短",
-    "皮質腎元的功能與重吸收及分泌較有關",
-    "近髓質腎元的數目遠多於皮質腎元之數目",
+    "皮質腎元之亨利氏環較短",
+    "皮質腎元的功能與重吸收及分泌較有關",
+    "近髓質腎元的數目遠多於皮質腎元之數目",
     "近髓質腎元的功能與髓質的高張性（hypertonicity）維持較有關"
    ],
    "a": 2,
@@ -117,12 +117,12 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列何種荷爾蒙是由膽固醇轉換合成？",
+   "q": "下列何種荷爾蒙是由膽固醇轉換合成？",
    "o": [
     "腎上腺素（epinephrine）",
     "雌激素（estrogen）",
     "生長激素（growth hormone）",
-    "甲狀腺素（thyroid hormones）"
+    "甲狀腺素（thyroid hormones）"
    ],
    "a": 1,
    "exp": "✅ (B) 雌激素屬類固醇荷爾蒙，由膽固醇經一連串酵素反應合成，主要在卵巢、腎上腺皮質及懷孕時胎盤製造。\n❌ (A) 腎上腺素由腎上腺髓質以酪胺酸為原料合成，屬兒茶酚胺類。\n❌ (C) 生長激素為腦下垂體前葉分泌的蛋白質（胜肽）荷爾蒙，非由膽固醇轉換。\n❌ (D) 甲狀腺素由甲狀腺以酪胺酸為原料合成，需與碘結合，非固醇類。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》內分泌章節；類固醇荷爾蒙生合成。"
@@ -131,12 +131,12 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "胰島素抑制胰臟的蘭氏小島（the islets of Langerhans）中 alpha cell 分泌升糖素（glucagon），是屬下列何種作用？",
+   "q": "胰島素抑制胰臟的蘭氏小島（the islets of Langerhans）中 alpha cell 分泌升糖素（glucagon），是屬下列何種作用？",
    "o": [
-    "自泌作用（autocrine）",
-    "內分泌作用（endocrine）",
-    "外分泌作用（exocrine）",
-    "旁泌作用（paracrine）"
+    "自泌作用（autocrine）",
+    "內分泌作用（endocrine）",
+    "外分泌作用（exocrine）",
+    "旁泌作用（paracrine）"
    ],
    "a": 3,
    "exp": "✅ (D) 胰島素由胰島β細胞分泌後，擴散至鄰近的α細胞並抑制其分泌升糖素，作用於鄰近不同細胞，屬旁泌作用（paracrine）。\n❌ (A) 自泌作用指細胞分泌的物質作用於自身，胰島素並非作用於β細胞本身。\n❌ (B) 內分泌作用指經血液循環送達遠端標的器官，α細胞為鄰近細胞，不經血液遠送。\n❌ (C) 外泌作用指分泌至體表或管腔（如消化酵素），與本題情境無關。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》胰臟內分泌章節；旁泌作用概念。"
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "小明和爸媽一起去百貨公司的第 20 樓層用餐，小明搭電梯，爸爸直接爬樓梯，媽媽搭電扶梯一樓一樓逛至餐廳，到達餐廳時，誰的生長激素（growth hormone）分泌增加最明顯？",
+   "q": "小明和爸媽一起去百貨公司的第 20 樓層用餐，小明搭電梯，爸爸直接爬樓梯，媽媽搭電扶梯一樓一樓逛至餐廳，到達餐廳時，誰的生長激素（growth hormone）分泌增加最明顯？",
    "o": [
     "小明",
     "媽媽",
@@ -159,9 +159,9 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "有關心房牽張反射（atrial stretch reflexes）的敘述，下列何者錯誤？",
+   "q": "有關心房牽張反射（atrial stretch reflexes）的敘述，下列何者錯誤？",
    "o": [
-    "可促進心房利鈉胜肽（ANP）的分泌",
+    "可促進心房利鈉胜肽（ANP）的分泌",
     "副交感神經興奮的結果",
     "與血壓的調控有關",
     "可促進反射性的心跳過速（reflex tachycardia）"
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為體內最主要心跳節律器（pacemaker）？",
+   "q": "下列何者為體內最主要心跳節律器（pacemaker）？",
    "o": [
     "房室結（AV node）",
     "竇房結（SA node）",
@@ -201,11 +201,11 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "表面抗原分化簇 8 受體（CD8）是下列何者之膜上標記？",
+   "q": "表面抗原分化簇 8 受體（CD8）是下列何者之膜上標記？",
    "o": [
-    "毒殺性 T 細胞（cytotoxic T cell）",
+    "毒殺性 T 細胞（cytotoxic T cell）",
     "輔助性 T 細胞（helper T cell）",
-    "自然殺手細胞（natural killer cell）",
+    "自然殺手細胞（natural killer cell）",
     "調節性 T 細胞（regulatory T cell）"
    ],
    "a": 0,
@@ -218,7 +218,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "q": "自體免疫疾病（autoimmune disease）是由體內何種細胞引起？",
    "o": [
     "B 細胞（B cell）",
-    "毒殺性 T 細胞（cytotoxic T cell）",
+    "毒殺性 T 細胞（cytotoxic T cell）",
     "輔助性 T 細胞（helper T cell）",
     "調節性 T 細胞（regulatory T cell）"
    ],
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列何種味覺接受器需透過 G 蛋白（G protein）的訊息傳遞？",
+   "q": "下列何種味覺接受器需透過 G 蛋白（G protein）的訊息傳遞？",
    "o": [
     "酸和鹹",
     "苦和甜",
@@ -243,10 +243,10 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是造成人死後數小時內肌肉會僵硬（rigor mortis）的主要原因？",
+   "q": "下列何者是造成人死後數小時內肌肉會僵硬（rigor mortis）的主要原因？",
    "o": [
-    "缺少鈣離子導致肌動蛋白與肌凝蛋白緊密接合",
-    "缺少鈣離子導致肌動蛋白與肌凝蛋白鬆開",
+    "缺少鈣離子導致肌動蛋白與肌凝蛋白緊密接合",
+    "缺少鈣離子導致肌動蛋白與肌凝蛋白鬆開",
     "缺少 ATP 導致肌動蛋白與肌凝蛋白緊密接合",
     "缺少 ATP 導致肌動蛋白與肌凝蛋白鬆開"
    ],
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "正常情況下，周邊組織的氧分壓（PO2）及二氧化碳分壓（PCO2）之值最接近下列何者？",
+   "q": "正常情況下，周邊組織的氧分壓（PO2）及二氧化碳分壓（PCO2）之值最接近下列何者？",
    "o": [
     "40 及 40 mmHg",
     "40 及 46 mmHg",
@@ -271,12 +271,12 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "有關婦女產後泌乳期體內激素的變化，下列敘述何者錯誤？",
+   "q": "有關婦女產後泌乳期體內激素的變化，下列敘述何者錯誤？",
    "o": [
-    "催產素（oxytocin）分泌增加",
+    "催產素（oxytocin）分泌增加",
     "月經週期會被抑制",
-    "泌乳激素（prolactin）分泌增加",
-    "雌激素（estrogen）分泌增加"
+    "泌乳激素（prolactin）分泌增加",
+    "雌激素（estrogen）分泌增加"
    ],
    "a": 3,
    "exp": "✅ (D) 此敘述錯誤：泌乳期高濃度的泌乳激素會抑制下視丘GnRH分泌，使促性腺激素下降，卵巢雌激素分泌減少，月經週期被抑制，故雌激素不會增加。\n❌ (A) 產後哺乳時嬰兒吸吮刺激催產素分泌增加，促進乳腺排乳，敘述正確。\n❌ (B) 哺乳期因泌乳激素抑制GnRH及促性腺激素，月經週期受抑制，敘述正確。\n❌ (C) 泌乳激素分泌增加以維持乳汁生成，敘述正確。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》生殖與泌乳章節；泌乳與月經抑制。"
@@ -285,12 +285,12 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "在炎熱的環境下，長時間工作過度會發生下列何種危險？",
+   "q": "在炎熱的環境下，長時間工作過度會發生下列何種危險？",
    "o": [
     "因熱衰竭低血壓而昏倒",
     "因熱衰竭高血壓而昏倒",
     "因熱休克低體溫而昏倒",
-    "因熱休克高血量而昏倒"
+    "因熱休克高血量而昏倒"
    ],
    "a": 0,
    "exp": "✅ (A) 炎熱環境下長時間工作大量出汗，若只補充水分而未補充鹽分，造成脫水與鈉流失，體液容積下降導致熱衰竭及低血壓，進而昏倒。\n❌ (B) 熱衰竭因體液流失與血管擴張造成血壓下降，並非高血壓。\n❌ (C) 熱休克（中暑）為體溫調節中樞失常致體溫上升（高體溫），並非低體溫。\n❌ (D) 中暑時因大量出汗與血管擴張致循環血量不足，並非血量過多。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》體溫調節章節；熱衰竭與中暑。"
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列何種酵素之活性會影響 NADPH 的形成以及 glutathione 的還原狀態？",
+   "q": "下列何種酵素之活性會影響 NADPH 的形成以及 glutathione 的還原狀態？",
    "o": [
     "pyruvate dehydrogenase",
     "lactate dehydrogenase",
@@ -313,11 +313,11 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "有關磷酸果糖激酶-1（phosphofructokinase-1, PFK-1）活性調節作用的敘述，下列何者錯誤？",
+   "q": "有關磷酸果糖激酶-1（phosphofructokinase-1, PFK-1）活性調節作用的敘述，下列何者錯誤？",
    "o": [
-    "檸檬酸（citrate）濃度增加時會對 PFK-1 產生抑制作用",
+    "檸檬酸（citrate）濃度增加時會對 PFK-1 產生抑制作用",
     "fructose-2,6-bisphosphate 對 PFK-1 是一活化劑（activator）",
-    "當血液中升糖素（glucagon）濃度增加會使 PFK-1 活性增加",
+    "當血液中升糖素（glucagon）濃度增加會使 PFK-1 活性增加",
     "AMP 是 PFK-1 之活化劑"
    ],
    "a": 2,
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "人體劇烈運動後，肌肉產生之乳酸會經由下列何種代謝路徑再進行葡萄糖之合成？",
+   "q": "人體劇烈運動後，肌肉產生之乳酸會經由下列何種代謝路徑再進行葡萄糖之合成？",
    "o": [
     "glucose-alanine cycle",
     "Calvin cycle",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Pyruvate carboxylase 可催化糖質新生作用（gluconeogenesis）之起始反應，下列何者可作為此酵素之異位活化劑（allosteric activator）？",
+   "q": "Pyruvate carboxylase 可催化糖質新生作用（gluconeogenesis）之起始反應，下列何者可作為此酵素之異位活化劑（allosteric activator）？",
    "o": [
     "acetyl-CoA",
     "fructose-2,6-bisphosphate",
@@ -355,11 +355,11 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "關於膽固醇的合成過程，下列敘述何者錯誤？",
+   "q": "關於膽固醇的合成過程，下列敘述何者錯誤？",
    "o": [
     "會消耗 3 個 ATP",
     "會需要 NADH 提供電子",
-    "需要乙醯乙酸（acetoacetate）參與",
+    "需要乙醯乙酸（acetoacetate）參與",
     "肝臟是合成膽固醇之主要器官"
    ],
    "a": 1,
@@ -369,11 +369,11 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "高膽固醇血症會增加動脈粥狀硬化之發生率，目前常使用史達汀（statins）藥物來治療高膽固醇血症，下列何者是史達汀的治療作用機制？",
+   "q": "高膽固醇血症會增加動脈粥狀硬化之發生率，目前常使用史達汀（statins）藥物來治療高膽固醇血症，下列何者是史達汀的治療作用機制？",
    "o": [
-    "其構造類似二羥甲基戊酸（mevalonate），可與 HMG-CoA reductase 產生競爭抑制作用",
-    "其構造類似維生素 E，具強力抗氧化因而可減少泡沫細胞（foam cell）之形成",
-    "其構造類似膽酸，可藉由增加膽酸之合成以促進膽固醇的排泄",
+    "其構造類似二羥甲基戊酸（mevalonate），可與 HMG-CoA reductase 產生競爭抑制作用",
+    "其構造類似維生素 E，具強力抗氧化因而可減少泡沫細胞（foam cell）之形成",
+    "其構造類似膽酸，可藉由增加膽酸之合成以促進膽固醇的排泄",
     "史達汀本身具有抗發炎效果，可以避免單核球分化成巨噬細胞"
    ],
    "a": 0,
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列何種脂肪酸之代謝中間產物，可調節脂肪酸進行氧化或合成反應？",
+   "q": "下列何種脂肪酸之代謝中間產物，可調節脂肪酸進行氧化或合成反應？",
    "o": [
     "乙醯輔酶 A（acetyl-CoA）",
     "丙二醯－輔酶 A（malonyl-CoA）",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是人體無法合成但是植物可以合成的脂肪酸？",
+   "q": "下列何者是人體無法合成但是植物可以合成的脂肪酸？",
    "o": [
     "棕櫚酸（palmitic acid）",
     "月桂酸（lauric acid）",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "蛋白質變性（denaturation）是破壞下列何種蛋白質之構造？",
+   "q": "蛋白質變性（denaturation）是破壞下列何種蛋白質之構造？",
    "o": [
     "primary, secondary, and tertiary structures",
     "primary, secondary, and quaternary structures",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可作為直接透過 transamination 生合成 aspartic acid 之前驅物？",
+   "q": "下列何者可作為直接透過 transamination 生合成 aspartic acid 之前驅物？",
    "o": [
     "alpha-ketoglutarate",
     "pyruvate",
@@ -439,11 +439,11 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是決定蛋白質三級結構（tertiary structure）的最主要因素？",
+   "q": "下列何者是決定蛋白質三級結構（tertiary structure）的最主要因素？",
    "o": [
-    "胺基酸序列",
+    "胺基酸序列",
     "蛋白質分子的總電價",
-    "蛋白質分子的 proline 殘基數目",
+    "蛋白質分子的 proline 殘基數目",
     "胺基酸的組成"
    ],
    "a": 0,
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列胺基酸何者含有 sulfur atom？",
+   "q": "下列胺基酸何者含有 sulfur atom？",
    "o": [
     "valine",
     "methionine",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Pseudogene 是指下列何種物質？",
+   "q": "Pseudogene 是指下列何種物質？",
    "o": [
     "編譯非功能性蛋白質（non-functional protein）的基因",
     "非表現的基因（nonexpressed gene）",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "在 E. coli RNA polymerase 進行基因轉錄作用時，由下列何者 subunit 負責與 DNA 序列結合？",
+   "q": "在 E. coli RNA polymerase 進行基因轉錄作用時，由下列何者 subunit 負責與 DNA 序列結合？",
    "o": [
     "α",
     "β",
@@ -495,12 +495,12 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "若 miRNA 與 mRNA 發生完全互補作用時，將會發生下列何種反應？",
+   "q": "若 miRNA 與 mRNA 發生完全互補作用時，將會發生下列何種反應？",
    "o": [
     "加速 mRNA 轉譯作用",
     "增加 mRNA 的穩定性",
-    "降低 mRNA 轉譯速率",
-    "促進 mRNA 降解作用"
+    "降低 mRNA 轉譯速率",
+    "促進 mRNA 降解作用"
    ],
    "a": 3,
    "exp": "✅ (D) 當 miRNA 與 mRNA 完全互補配對時，會引發 RISC 切割 mRNA，造成 mRNA 降解（degradation），故選 D。\n❌ (A) miRNA 不會加速轉譯作用，反而通常抑制。\n❌ (B) miRNA 結合會降低而非增加 mRNA 穩定性。\n❌ (C) 降低轉譯速率通常發生於不完全互補配對時，完全互補則直接降解 mRNA。\n📚 出處：Molecular Biology of the Gene 或 Lehninger《Principles of Biochemistry》RNA interference 章節。"
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "在人類基因的遺傳密碼中，下列何種胺基酸只有一組遺傳密碼子？",
+   "q": "在人類基因的遺傳密碼中，下列何種胺基酸只有一組遺傳密碼子？",
    "o": [
     "Trp",
     "Lys",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "根據化學滲透式偶聯模型（chemiosmotic coupling model），電子傳遞時所產生質子梯度的 H+，會利用下列那一個分子回到粒線體基質？",
+   "q": "根據化學滲透式偶聯模型（chemiosmotic coupling model），電子傳遞時所產生質子梯度的 H+，會利用下列那一個分子回到粒線體基質？",
    "o": [
     "complex II",
     "coenzyme Q",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "以氧濃度為橫座標、血紅素與氧鍵結飽和度為縱座標繪製曲線，曲線呈 sigmoidal curve 的原因，是因為血紅素與氧分子鍵結的特性為：",
+   "q": "以氧濃度為橫座標、血紅素與氧鍵結飽和度為縱座標繪製曲線，曲線呈 sigmoidal curve 的原因，是因為血紅素與氧分子鍵結的特性為：",
    "o": [
     "competitive",
     "cooperative",
@@ -551,12 +551,12 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "關於酵素 E 催化反應物 A 代謝為產物 B 之敘述，下列何者正確？",
+   "q": "關於酵素 E 催化反應物 A 代謝為產物 B 之敘述，下列何者正確？",
    "o": [
-    "E 可降低 A 的標準自由能",
+    "E 可降低 A 的標準自由能",
     "E 催化反應所需標準自由能較無酵素催化反應低",
-    "E 可降低 B 的標準自由能",
-    "E 催化反應時可降低反應平衡常數"
+    "E 可降低 B 的標準自由能",
+    "E 催化反應時可降低反應平衡常數"
    ],
    "a": 1,
    "exp": "✅ (B) 酵素能降低反應之活化能，使反應速率加快；反應前後之標準自由能變化（ΔG°）由反應物與產物本身的性質決定，酵素僅降低達到過渡態所需之能量，因此酵素催化反應的活化能較無酵素時低，選 B。\n❌ (A) 酵素不改變反應物 A 的標準自由能。\n❌ (C) 酵素不改變產物 B 的標準自由能。\n❌ (D) 酵素不改變反應平衡常數，僅加速達到平衡。\n📚 出處：Lehninger《Principles of Biochemistry》Enzymes 章節。"
@@ -565,11 +565,11 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "若人體攝取過多碳水化合物時，則會發生下列何種情形？",
+   "q": "若人體攝取過多碳水化合物時，則會發生下列何種情形？",
    "o": [
     "肝醣會轉化為糊精或 glucose-1-phosphate",
-    "粒線體內之檸檬酸會被送至細胞質分解為乙醯輔酶 A（acetyl-CoA）和草醯乙酸（oxaloacetate）",
-    "脂肪酸會和肉鹼（carnitine）結合送至粒線體",
+    "粒線體內之檸檬酸會被送至細胞質分解為乙醯輔酶 A（acetyl-CoA）和草醯乙酸（oxaloacetate）",
+    "脂肪酸會和肉鹼（carnitine）結合送至粒線體",
     "乙醯輔酶 A 會轉化為酮體（ketone bodies）"
    ],
    "a": 1,

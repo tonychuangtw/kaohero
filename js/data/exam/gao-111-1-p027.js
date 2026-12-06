@@ -271,15 +271,16 @@ window.APP_EXAM_PAPERS['gao-111-1-p027'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "布林函數 XY + XZ + YZ 可化簡為：",
+   "q": "布林函數 XY + X̅Z + YZ 可化簡為：",
    "o": [
     "XY + YZ",
-    "X Z + YZ",
-    "XY + X Z",
-    "X Y + YZ"
+    "X̅Z + YZ",
+    "XY + X̅Z",
+    "X̅Y + YZ"
    ],
    "a": 2,
-   "exp": "✅ (C) 依共識（consensus）定理，XY + X′Z + YZ = XY + X′Z，多餘的 YZ 項可以刪除。\n❌ (A) 保留了可被吸收的 YZ 項而刪去必要項。\n❌ (B) 缺少 XY 項。\n❌ (D) 項的組合與化簡結果不符。\n📚 出處：數位邏輯—共識定理。"
+   "exp": "✅ (C) 依共識（consensus）定理，XY + X′Z + YZ = XY + X′Z，多餘的 YZ 項可以刪除。\n❌ (A) 保留了可被吸收的 YZ 項而刪去必要項。\n❌ (B) 缺少 XY 項。\n❌ (D) 項的組合與化簡結果不符。\n📚 出處：數位邏輯—共識定理。",
+   "fig": "img/q/111090_446_2616_19.webp"
   },
   {
    "n": 20,

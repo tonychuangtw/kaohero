@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "關於亨特—許雷格帶（bands of Hunter and Schreger）之敘述，下列何者錯誤？",
+   "q": "關於亨特—許雷格帶（bands of Hunter and Schreger）之敘述，下列何者錯誤？",
    "o": [
     "為一光學上的現象",
     "由相鄰的釉柱群方向改變而形成",

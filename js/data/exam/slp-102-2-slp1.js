@@ -22,8 +22,8 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "q": "組成喉的軟骨中，位於最下方的軟骨為：",
    "o": [
     "會厭軟骨（epiglottis）",
-    "環狀軟骨（cricoid cartilage）",
-    "杓狀軟骨（arytenoid cartilages）",
+    "環狀軟骨（cricoid cartilage）",
+    "杓狀軟骨（arytenoid cartilages）",
     "楔形軟骨（cuneiform cartilages）"
    ],
    "a": 1,
@@ -38,7 +38,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
     "頦舌肌（genioglossus muscle）",
     "莖突舌骨肌（stylohyoid muscle）",
     "二腹肌前腹（anterior belly of digastric muscle）",
-    "甲狀舌骨肌（thyrohyoid muscle）"
+    "甲狀舌骨肌（thyrohyoid muscle）"
    ],
    "a": 3,
    "exp": "✅ (D) 甲狀舌骨肌使甲狀軟骨與舌骨靠近。喉固定時，它向下拉舌骨；舌骨固定時，它向上提喉。\n❌ (A) 頦舌肌有下部纖維附於舌骨，下顎固定時可協助抬升舌骨。\n❌ (B) 莖突舌骨肌由莖突牽引舌骨，使它向後上方移動。\n❌ (C) 下顎固定時，二腹肌前腹可將舌骨拉向前上方。\n📚 出處：舌骨升降與肌肉固定點、[UCLA 語音學研究資料〈舌外在肌〉](https://escholarship.org/content/qt9q2137pr/qt9q2137pr.pdf#page=80)"
@@ -47,12 +47,12 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為喉部內收肌（adductor）？",
+   "q": "下列何者為喉部內收肌（adductor）？",
    "o": [
     "橫杓肌（transverse arytenoid muscle）",
     "後環杓肌（posterior cricoarytenoid muscle）",
     "環甲肌（cricothyroid muscle）",
-    "甲狀舌骨肌（thyrohyoid muscle）"
+    "甲狀舌骨肌（thyrohyoid muscle）"
    ],
    "a": 0,
    "exp": "✅ (A) 橫杓肌橫跨左右杓狀軟骨，收縮時將兩者拉近，使聲門後部閉合。\n❌ (B) 後環杓肌使聲帶外展，吸氣時打開聲門。\n❌ (C) 環甲肌主要拉長並繃緊聲帶，調高音調。\n❌ (D) 甲狀舌骨肌改變喉與舌骨的相對位置，屬喉外肌。\n📚 出處：喉部生理學「聲帶內收、外展與張力調節」"
@@ -61,12 +61,12 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "對於人類肋骨的描述，下列何者錯誤？",
+   "q": "對於人類肋骨的描述，下列何者錯誤？",
    "o": [
-    "12 對肋骨中有 7 對真肋（true ribs）",
-    "假肋（false ribs）以軟骨（cartilage）與胸骨連接",
-    "浮肋（floating ribs）僅與胸骨連接",
-    "吸氣時肋骨上抬"
+    "12 對肋骨中有 7 對真肋（true ribs）",
+    "假肋（false ribs）以軟骨（cartilage）與胸骨連接",
+    "浮肋（floating ribs）僅與胸骨連接",
+    "吸氣時肋骨上抬"
    ],
    "a": 2,
    "exp": "✅ (C) 第 11、12 對浮肋後端與胸椎相接，前端游離，沒有連至胸骨。\n❌ (A) 第 1～7 對肋骨各以自己的肋軟骨連至胸骨，稱為真肋。\n❌ (B) 本題將浮肋另列，第 8～10 對假肋經上方的肋軟骨間接連至胸骨。\n❌ (D) 吸氣時肋骨上抬，使胸廓前後徑及橫徑增加。\n📚 出處：胸廓解剖學「肋骨分類與吸氣運動」"
@@ -77,10 +77,10 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "type": "single",
    "q": "右圖中，標的 A 是何構造？",
    "o": [
-    "甲狀軟骨（thyroid cartilage）",
+    "甲狀軟骨（thyroid cartilage）",
     "會厭軟骨（epiglottis）",
     "會厭谿（valleculae）",
-    "梨狀窩（pyriform sinus）"
+    "梨狀窩（pyriform sinus）"
    ],
    "a": 3,
    "fig": "img/q/102110_114_1001_5.webp",
@@ -110,7 +110,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
     "喉返神經（recurrent laryngeal nerve）",
     "喉上神經外支（superior laryngeal nerve ext. branch）",
     "喉上神經內支（superior laryngeal nerve int. branch）",
-    "舌咽神經（glossopharyngeal nerve）"
+    "舌咽神經（glossopharyngeal nerve）"
    ],
    "a": 0,
    "exp": "✅ (A) 上題的後環杓肌由喉返神經支配。喉返神經供應環甲肌以外的喉內肌，包含負責打開聲門的後環杓肌。\n❌ (B) 喉上神經外支支配環甲肌，主要調節聲帶張力。\n❌ (C) 喉上神經內支主要傳遞聲門以上喉黏膜的感覺。\n❌ (D) 舌咽神經的鰓弓運動纖維支配莖突咽肌。\n📚 出處：腦神經解剖學「迷走神經的喉支」",
@@ -135,7 +135,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "肺活量（vital capacity）是吸氣儲備容積（inspiratory reserve volume）以及那些肺容積的總和？",
+   "q": "肺活量（vital capacity）是吸氣儲備容積（inspiratory reserve volume）以及那些肺容積的總和？",
    "o": [
     "潮氣容積（tidal volume）與肺餘容積（residual volume）",
     "肺餘容積（residual volume）與呼氣儲備容積（expiratory reserve volume）",
@@ -164,7 +164,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列構造何者不屬於中樞神經系統（central nervous system）？",
+   "q": "下列構造何者不屬於中樞神經系統（central nervous system）？",
    "o": [
     "脊髓（spinal cord）",
     "交感神經（sympathetic nerve）",
@@ -178,7 +178,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "正常成年男子發母音 /ㄚ/ 時，其聲帶振動每秒約幾次？",
+   "q": "正常成年男子發母音 /ㄚ/ 時，其聲帶振動每秒約幾次？",
    "o": [
     "25 次",
     "125 次",
@@ -192,12 +192,12 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "當我們聳肩表示「不知道」時，主要收縮的肌肉為何？",
+   "q": "當我們聳肩表示「不知道」時，主要收縮的肌肉為何？",
    "o": [
     "胸大肌（pectoralis major muscle）",
     "斜方肌（trapezius muscle）",
     "提肩胛肌（levator scapulae muscle）",
-    "大菱形肌（rhomboids major muscle）"
+    "大菱形肌（rhomboids major muscle）"
    ],
    "a": 1,
    "exp": "✅ (B) 聳肩的主要動作是肩胛帶上提，兩側斜方肌上部纖維收縮可完成此動作。\n❌ (A) 胸大肌主要使上臂內收、內旋，作用位置在肩關節。\n❌ (C) 提肩胛肌也參與上提，並使肩胛骨下旋，是聳肩的協同肌。\n❌ (D) 大菱形肌主要將肩胛骨向脊柱拉近，產生後縮。\n📚 出處：肌動學「肩胛帶上提的主動肌與協同肌」"
@@ -206,12 +206,12 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "對於咽部構造的描述，下列何者正確？",
+   "q": "對於咽部構造的描述，下列何者正確？",
    "o": [
-    "腺樣體（adenoids）位於鼻咽（nasopharynx）前壁，屬淋巴組織",
-    "咽部上起顱底（base of skull）下至第二頸椎（C2）高度，長約 12 公分",
-    "喉咽（laryngopharynx）狀似倒置漏斗，上窄下寬",
-    "咽部與脊椎之間沒有肌肉連結"
+    "腺樣體（adenoids）位於鼻咽（nasopharynx）前壁，屬淋巴組織",
+    "咽部上起顱底（base of skull）下至第二頸椎（C2）高度，長約 12 公分",
+    "喉咽（laryngopharynx）狀似倒置漏斗，上窄下寬",
+    "咽部與脊椎之間沒有肌肉連結"
    ],
    "a": 3,
    "exp": "✅ (D) 咽後壁與脊柱前方之間隔著筋膜及咽後間隙，咽肌沒有直接附著於頸椎。\n❌ (A) 腺樣體即咽扁桃體，是位於鼻咽頂部及後壁的淋巴組織。\n❌ (B) 成人咽部由顱底延伸至約第六頸椎高度，再接食道。\n❌ (C) 喉咽向下匯入食道入口，下端較窄。\n📚 出處：頭頸解剖學「咽部界線、咽後間隙與咽扁桃體」"
@@ -220,7 +220,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "收縮那條肌肉時可以使舌側捲起讓舌背（dorsum）呈現淺凹狀態？",
+   "q": "收縮那條肌肉時可以使舌側捲起讓舌背（dorsum）呈現淺凹狀態？",
    "o": [
     "舌垂直肌（vertical lingualis）",
     "舌橫肌（transverse lingualis）",
@@ -234,7 +234,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "那條肌肉無力時會發生「吐舌時舌頭會偏左」的狀況？",
+   "q": "那條肌肉無力時會發生「吐舌時舌頭會偏左」的狀況？",
    "o": [
     "左側頦舌肌（genioglossus muscle）",
     "右側頦舌肌（genioglossus muscle）",
@@ -248,10 +248,10 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於喉內（intrinsic laryngeal）構造？",
+   "q": "下列何者屬於喉內（intrinsic laryngeal）構造？",
    "o": [
-    "環狀氣管膜（cricotracheal membrane）",
-    "甲狀舌骨膜（hyothyroid membrane）",
+    "環狀氣管膜（cricotracheal membrane）",
+    "甲狀舌骨膜（hyothyroid membrane）",
     "方形膜（quadrangular membrane）",
     "舌骨會厭韌帶（hyoepiglottic ligament）"
    ],
@@ -262,7 +262,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "那條肌肉收縮時可以將舌骨往下拉？",
+   "q": "那條肌肉收縮時可以將舌骨往下拉？",
    "o": [
     "莖突舌骨肌（stylohyoid muscle）",
     "舌骨舌肌（hyoglossus muscle）",
@@ -276,9 +276,9 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "有關橫膈膜（diaphragm muscle）收縮時的描述，下列何者正確？",
+   "q": "有關橫膈膜（diaphragm muscle）收縮時的描述，下列何者正確？",
    "o": [
-    "肋膜內壓（intrapleural pressure）增加",
+    "肋膜內壓（intrapleural pressure）增加",
     "肺泡壓（alveolar pressure）約高於大氣壓 3-5 cm 水柱",
     "肺部擴張",
     "空氣自肺部逸出"
@@ -290,12 +290,12 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "關於聲門（glottis）的描述，下列何者正確？",
+   "q": "關於聲門（glottis）的描述，下列何者正確？",
    "o": [
-    "前端為杓狀軟骨（arytenoid cartilage）延伸至後喉連合（posterior commissure）",
-    "形狀可由杓狀軟骨調整作改變",
-    "休息狀態下男性聲門約寬 3 cm，女性稍窄",
-    "軟骨部聲門（cartilaginous glottis）與膜部聲門（membranous glottis）長度比約為 5：3"
+    "前端為杓狀軟骨（arytenoid cartilage）延伸至後喉連合（posterior commissure）",
+    "形狀可由杓狀軟骨調整作改變",
+    "休息狀態下男性聲門約寬 3 cm，女性稍窄",
+    "軟骨部聲門（cartilaginous glottis）與膜部聲門（membranous glottis）長度比約為 5：3"
    ],
    "a": 1,
    "exp": "✅ (B) 杓狀軟骨在環杓關節轉動或滑動，可改變兩側聲帶的相對位置，使聲門裂變寬、變窄或閉合。\n❌ (A) 聲帶前端附於甲狀軟骨內面的前連合，杓狀軟骨在後方。\n❌ (C) 聲門裂寬度隨呼吸改變，成人靜息時遠小於 3 公分。\n❌ (D) 前方膜部通常長於後方軟骨部，所列比例顛倒了長短關係。\n📚 出處：喉部解剖學「聲門裂的膜部、軟骨部與環杓關節」"
@@ -309,7 +309,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
     "腭帆提肌（levator veli palatini muscle）",
     "腭帆張肌（tensor veli palatini muscle）",
     "腭舌肌（palatoglossus muscle）",
-    "腭咽肌（palatopharyngeus muscle）"
+    "腭咽肌（palatopharyngeus muscle）"
    ],
    "a": 0,
    "exp": "✅ (A) 兩側腭帆提肌在軟腭內形成肌肉吊帶，收縮時將軟腭往後上方抬起，協助關閉鼻咽通道。\n❌ (B) 腭帆張肌主要張緊軟腭，並協助打開耳咽管。\n❌ (C) 腭舌肌使軟腭與舌後部靠近，縮小口咽峽。\n❌ (D) 腭咽肌可抬升咽部並調整咽壁位置，並非抬高軟腭的主力。\n📚 出處：構音與吞嚥生理學「軟腭肌群與腭咽閉鎖」"
@@ -318,12 +318,12 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "聲門阻抗（glottal resistance）是有效聲門下壓與下列何者的比值？",
+   "q": "聲門阻抗（glottal resistance）是有效聲門下壓與下列何者的比值？",
    "o": [
-    "空氣流速",
+    "空氣流速",
     "時間差",
-    "聲帶長度",
-    "聲帶厚度"
+    "聲帶長度",
+    "聲帶厚度"
    ],
    "a": 0,
    "exp": "✅ (A) 聲門阻力＝（聲門下壓－聲門上壓）÷通過聲門的體積流率。相同壓差下，通過的氣量越少，阻力越大。\n❌ (B) 時間差可表示兩個事件的間隔，不能代替體積流率。\n❌ (C) 聲帶長度影響振動特性，並非此公式的分母。\n❌ (D) 聲帶厚度可影響聲門形狀，單靠厚度無法算出氣流阻力。\n📚 出處：嗓音空氣動力學「跨聲門壓差、體積流率與聲門阻力」"
@@ -332,10 +332,10 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是負責咀嚼功能的肌肉（muscle of mastication）？",
+   "q": "下列何者是負責咀嚼功能的肌肉（muscle of mastication）？",
    "o": [
     "腭舌肌（palatoglossus muscle）",
-    "上咽縮肌（superior pharyngeal constrictor）",
+    "上咽縮肌（superior pharyngeal constrictor）",
     "腭帆提肌（levator veli palatini muscle）",
     "內翼肌（medial pterygoid muscle）"
    ],
@@ -351,7 +351,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
     "是保護鼓膜（ear drum）的機制",
     "通常可由大於 85 dBSPL 的聲音引發",
     "為鐙骨肌（stapedius）與鼓膜張肌（tensor tympani muscle）的反應",
-    "單側施以刺激，兩側都會有反應"
+    "單側施以刺激，兩側都會有反應"
    ],
    "a": 0
   },
@@ -359,9 +359,9 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "何處受損會造成運動不能（akinesia），喪失起始運動的能力（loss of ability to initiate）？",
+   "q": "何處受損會造成運動不能（akinesia），喪失起始運動的能力（loss of ability to initiate）？",
    "o": [
-    "布洛卡區（Broca’s area）",
+    "布洛卡區（Broca’s area）",
     "前運動皮質（premotor cortex）",
     "小腦（cerebellum）",
     "基底核（basal ganglion）"
@@ -373,7 +373,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "一般而言，人類的肺活量約於幾歲之後開始逐漸下降？",
+   "q": "一般而言，人類的肺活量約於幾歲之後開始逐漸下降？",
    "o": [
     "18 歲",
     "25 歲",
@@ -389,10 +389,10 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "type": "single",
    "q": "左右大腦半球以何為分界？",
    "o": [
-    "前正中裂（anterior median fissure）",
-    "薛氏腦裂（Sylvian fissure）",
+    "前正中裂（anterior median fissure）",
+    "薛氏腦裂（Sylvian fissure）",
     "中央溝（central fissure）",
-    "上縱裂（superior longitudinal fissure）"
+    "上縱裂（superior longitudinal fissure）"
    ],
    "a": 3,
    "exp": "✅ (D) 大腦縱裂沿正中線分隔左右大腦半球，兩側半球的深部則有胼胝體等纖維相連。\n❌ (A) 前正中裂是脊髓前方正中線可見的縱向凹陷。\n❌ (B) 薛氏腦裂即外側溝，將顳葉與上方的額葉、頂葉分開。\n❌ (C) 中央溝位於各半球內，分隔額葉與頂葉。\n📚 出處：神經解剖學「大腦半球的主要溝裂」"
@@ -401,7 +401,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "那條肌肉的運動不受舌下神經（hypoglossal nerve）的支配？",
+   "q": "那條肌肉的運動不受舌下神經（hypoglossal nerve）的支配？",
    "o": [
     "腭舌肌（palatoglossus muscle）",
     "頦舌肌（genioglossus muscle）",
@@ -415,11 +415,11 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "深吸氣後，完全呼出的氣體量稱為：",
+   "q": "深吸氣後，完全呼出的氣體量稱為：",
    "o": [
     "呼氣儲備容積（expiratory reserve volume）",
-    "肺活量（vital capacity）",
-    "吸氣量（inspiratory capacity）",
+    "肺活量（vital capacity）",
+    "吸氣量（inspiratory capacity）",
     "吸氣儲備容積（inspiratory reserve volume）"
    ],
    "a": 1,
@@ -429,7 +429,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "關於氣管的描述，下列何者正確？",
+   "q": "關於氣管的描述，下列何者正確？",
    "o": [
     "氣體交換始於氣管",
     "氣管由 16~20 個軟骨環組成",
@@ -446,7 +446,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "q": "食道的痛覺是由那條神經傳導？",
    "o": [
     "迷走神經",
-    "舌咽神經",
+    "舌咽神經",
     "第三對頸椎神經",
     "第七對頸椎神經"
    ],
@@ -471,10 +471,10 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "何處受損會造成輪替運動障礙（dysdiadochokinesia）？",
+   "q": "何處受損會造成輪替運動障礙（dysdiadochokinesia）？",
    "o": [
     "基底核（basal ganglion）",
-    "弓狀束（arcuate fasciculus）",
+    "弓狀束（arcuate fasciculus）",
     "中央後回（postcentral gyrus）",
     "小腦（cerebellum）"
    ],
@@ -485,7 +485,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "何種神經傳導介質（neurotransmitter）可見於周邊神經系統（peripheral nervous system）？",
+   "q": "何種神經傳導介質（neurotransmitter）可見於周邊神經系統（peripheral nervous system）？",
    "o": [
     "乙醯膽鹼（acetylcholine）",
     "多巴胺（dopamine）",
@@ -498,11 +498,11 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "顏面肌肉（facial muscles）中活動最靈活的為：",
+   "q": "顏面肌肉（facial muscles）中活動最靈活的為：",
    "o": [
     "笑肌（risorius muscle）",
     "舌尖（tongue tip）",
-    "口輪匝肌（orbicularis oris muscle）",
+    "口輪匝肌（orbicularis oris muscle）",
     "頰肌（buccinators muscle）"
    ],
    "a": 2,
@@ -515,7 +515,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "q": "何者為喉部的緊繃肌（tensor），可造成聲帶的緊繃？",
    "o": [
     "環甲肌（cricothyroid muscle）",
-    "甲狀會厭肌（thyroepiglottic muscle）",
+    "甲狀會厭肌（thyroepiglottic muscle）",
     "側環杓肌（lateral cricoarytenoid muscle）",
     "斜杓肌（oblique arytenoid muscle）"
    ],
@@ -540,9 +540,9 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "對同一個人而言，那種姿勢狀態下呼吸效率最差？",
+   "q": "對同一個人而言，那種姿勢狀態下呼吸效率最差？",
    "o": [
-    "站立",
+    "站立",
     "坐著",
     "仰躺",
     "俯臥"
@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "當杓狀軟骨轉動使聲帶內收（adduction）時，其聲帶突（vocal process）轉動的方向為何？",
+   "q": "當杓狀軟骨轉動使聲帶內收（adduction）時，其聲帶突（vocal process）轉動的方向為何？",
    "o": [
     "向內向下",
     "向外向下",
@@ -567,7 +567,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "吸氣時，在聲帶打開的狀態下，比較口內壓（intraoral pressure）、聲門下壓（subglottal pressure）及肺泡壓（alveolar pressure）三種壓力大小為何？",
+   "q": "吸氣時，在聲帶打開的狀態下，比較口內壓（intraoral pressure）、聲門下壓（subglottal pressure）及肺泡壓（alveolar pressure）三種壓力大小為何？",
    "o": [
     "口內壓＝聲門下壓＝肺泡壓",
     "口內壓＞聲門下壓＞肺泡壓",
@@ -580,9 +580,9 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列構音部位（articulator）何者屬於不動（immobile）的構造？",
+   "q": "下列構音部位（articulator）何者屬於不動（immobile）的構造？",
    "o": [
-    "咽部",
+    "咽部",
     "下顎（mandible）",
     "牙齒",
     "軟腭（velum）"
@@ -594,10 +594,10 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "那條肌肉無力時會造成食物殘留在側溝（lateral sulcus）？",
+   "q": "那條肌肉無力時會造成食物殘留在側溝（lateral sulcus）？",
    "o": [
     "笑肌（risorius muscle）",
-    "口輪匝肌（orbicularis oris muscle）",
+    "口輪匝肌（orbicularis oris muscle）",
     "提嘴角肌（levator anguli oris muscle）",
     "頦肌（mentalis）"
    ],
@@ -607,12 +607,12 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是因為長期腺樣體肥大（adenoid hypertrophy）而造成的狀況？",
+   "q": "下列何者不是因為長期腺樣體肥大（adenoid hypertrophy）而造成的狀況？",
    "o": [
     "用口呼吸（mouth breathing）",
     "慢性中耳炎（chronic middle ear effusion）",
     "牙弓狹窄（narrow dental arch）",
-    "腭咽閉鎖不全（velopharyngeal insufficiency）"
+    "腭咽閉鎖不全（velopharyngeal insufficiency）"
    ],
    "a": 3,
    "exp": "✅ (D) 腭咽閉鎖不全指軟腭與咽壁無法充分閉合。肥大的腺樣體通常使鼻咽變窄，較典型的是鼻音不足。\n❌ (A) 鼻咽通氣受阻時，患者可能長期改用口呼吸。\n❌ (B) 腺樣體肥大可影響耳咽管通氣，增加中耳積液風險。\n❌ (C) 成長期長期口呼吸及舌位改變，可能伴隨上顎牙弓狹窄。\n📚 出處：腭咽功能與共鳴障礙「腺樣體肥大的影響」"
@@ -623,7 +623,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "type": "single",
    "q": "那條神經受損會造成舌尖的觸覺喪失？",
    "o": [
-    "舌咽神經",
+    "舌咽神經",
     "迷走神經",
     "顏面神經",
     "三叉神經"
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "平靜呼吸時，一般成人平均每分鐘的換氣量（minute volume）約為：",
+   "q": "平靜呼吸時，一般成人平均每分鐘的換氣量（minute volume）約為：",
    "o": [
     "500 cc",
     "1000 cc",
@@ -649,12 +649,12 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "當發出子音 /ㄋ/ 時，有關聲道（vocal tract）的變化描述，下列何者錯誤？",
+   "q": "當發出子音 /ㄋ/ 時，有關聲道（vocal tract）的變化描述，下列何者錯誤？",
    "o": [
     "聲帶會產生振動",
     "舌頭接觸齒槽骨",
-    "所有共振峰（formants）頻率增加",
-    "共振的幅度（amplitude of resonance）降低"
+    "所有共振峰（formants）頻率增加",
+    "共振的幅度（amplitude of resonance）降低"
    ],
    "a": 2,
    "exp": "✅ (C) 發「ㄋ」時，鼻腔與口腔側支共同影響共振，會出現鼻音共振峰與反共振，沒有所有共振峰頻率一律增加的規律。\n❌ (A) 「ㄋ」是有聲鼻音，通常伴隨聲帶週期振動。\n❌ (B) 舌尖或舌葉貼住上齒槽附近，形成口腔閉鎖。\n❌ (D) 鼻腔壁的吸收與反共振可削弱部分頻帶，使共振峰幅度降低。\n📚 出處：聲學語音學「鼻音的構音、共振與反共振」"
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列何種活動需要緊閉喉閥門（laryngeal valve）？",
+   "q": "下列何種活動需要緊閉喉閥門（laryngeal valve）？",
    "o": [
     "吹氣球",
     "舉重",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "過度用力收縮側環杓肌（lateral cricoarytenoid muscle）不會造成：",
+   "q": "過度用力收縮側環杓肌（lateral cricoarytenoid muscle）不會造成：",
    "o": [
     "接觸性的聲帶潰瘍（contact ulcer）",
     "喉炎（laryngitis）",
@@ -691,10 +691,10 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為喉部升肌（laryngeal elevator）？",
+   "q": "下列何者為喉部升肌（laryngeal elevator）？",
    "o": [
     "胸骨舌骨肌（sternohyoid muscle）",
-    "胸骨甲狀肌（sternothyroid muscle）",
+    "胸骨甲狀肌（sternothyroid muscle）",
     "肩胛舌骨肌（omohyoid muscle）",
     "頦舌骨肌（geniohyoid muscle）"
    ],
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "當我們打招呼說「嗨」時用到的起聲方式為：",
+   "q": "當我們打招呼說「嗨」時用到的起聲方式為：",
    "o": [
     "喉頭式起聲（glottal attack）",
     "同時性起聲（simultaneous attack）",
@@ -719,11 +719,11 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "說話時為維持一定聲門下壓，需要運用吸氣肌以限制氣流的能力稱為：",
+   "q": "說話時為維持一定聲門下壓，需要運用吸氣肌以限制氣流的能力稱為：",
    "o": [
     "阻止動作（checking action）",
     "選擇性增強（selective enhancement）",
-    "呼吸驅動力（drive）",
+    "呼吸驅動力（drive）",
     "暫停反應（pause response）"
    ],
    "a": 0,
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "在那個聲區，聲帶的振動頻率最高？",
+   "q": "在那個聲區，聲帶的振動頻率最高？",
    "o": [
     "嘎聲（vocal fry register）",
     "假聲（falsetto register）",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "通常我們發聲的音調範圍跨兩個八度音（octave），若基頻為 90 Hz，則最高頻率可以發到：",
+   "q": "通常我們發聲的音調範圍跨兩個八度音（octave），若基頻為 90 Hz，則最高頻率可以發到：",
    "o": [
     "108 Hz",
     "180 Hz",
@@ -761,12 +761,12 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "對於上咽縮肌（superior pharyngeal constrictor）的描述何者正確？",
+   "q": "對於上咽縮肌（superior pharyngeal constrictor）的描述何者正確？",
    "o": [
-    "收縮時可以幫助腭咽閉鎖功能（velopharyngeal closure）",
-    "是咽縮肌中最強的肌肉",
-    "形成鼻咽的前壁與側壁",
-    "收縮時將咽壁往後拉"
+    "收縮時可以幫助腭咽閉鎖功能（velopharyngeal closure）",
+    "是咽縮肌中最強的肌肉",
+    "形成鼻咽的前壁與側壁",
+    "收縮時將咽壁往後拉"
    ],
    "a": 0,
    "exp": "✅ (A) 上咽縮肌收縮可使上咽部側壁向內移，與抬高的軟腭共同縮小腭咽開口。\n❌ (B) 咽縮肌中通常以下咽縮肌最厚實有力。\n❌ (C) 上咽縮肌參與形成咽的側壁與後壁，鼻咽前方經後鼻孔通鼻腔。\n❌ (D) 收縮時咽腔縮窄，兩側咽壁向中線靠攏。\n📚 出處：吞嚥與構音生理學「上咽縮肌與腭咽閉鎖」"
@@ -775,9 +775,9 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是正弦波（sinusoidal wave）的參數？",
+   "q": "下列何者不是正弦波（sinusoidal wave）的參數？",
    "o": [
-    "頻率（frequency）",
+    "頻率（frequency）",
     "振幅（amplitude）",
     "相位（phase）",
     "時長（duration）"
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "一個基頻 250 Hz 的複雜波，其第一個諧波（first harmonic）為下列何者？",
+   "q": "一個基頻 250 Hz 的複雜波，其第一個諧波（first harmonic）為下列何者？",
    "o": [
     "0 Hz",
     "250 Hz",
@@ -803,12 +803,12 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "共鳴器（resonator）可以改變下列何者？",
+   "q": "共鳴器（resonator）可以改變下列何者？",
    "o": [
-    "聲波中的頻率成分比率",
-    "聲波中的頻率成分音強比率",
-    "聲波中的波長成分比率",
-    "聲波中的相位成分比率"
+    "聲波中的頻率成分比率",
+    "聲波中的頻率成分音強比率",
+    "聲波中的波長成分比率",
+    "聲波中的相位成分比率"
    ],
    "a": 1,
    "exp": "✅ (B) 共鳴器對各頻率的增益不同。聲源的諧波通過聲道後，靠近共振頻率者較突出，因此各成分的相對音強改變。\n❌ (A) 線性共鳴器保留輸入成分的頻率，各頻率之比維持原值。\n❌ (C) 同一介質中，波長由聲速與頻率決定，並非共鳴器選擇性增強的量。\n❌ (D) 共鳴器可造成相位移，但相位比無法表示哪些頻率成分較強。\n📚 出處：語音聲學「共鳴器的頻率響應與頻譜包絡」"
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "一個波的週期為 2 秒，其頻率為下列何者？",
+   "q": "一個波的週期為 2 秒，其頻率為下列何者？",
    "o": [
     "100 Hz",
     "50 Hz",
@@ -831,10 +831,10 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "音程（octave）和下列何者較有關？",
+   "q": "音程（octave）和下列何者較有關？",
    "o": [
-    "聲音的強度",
-    "聲音的頻率",
+    "聲音的強度",
+    "聲音的頻率",
     "聲音的振幅",
     "聲音的相位"
    ],
@@ -845,12 +845,12 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為將一個複雜的週期波分解為數個簡單波？",
+   "q": "下列何者為將一個複雜的週期波分解為數個簡單波？",
    "o": [
-    "體膜理論（cover-body theory）",
-    "聲源濾波理論（source-filter theory）",
+    "體膜理論（cover-body theory）",
+    "聲源濾波理論（source-filter theory）",
     "語音合成（speech synthesizer）",
-    "傅立葉分析（Fourier analysis）"
+    "傅立葉分析（Fourier analysis）"
    ],
    "a": 3,
    "exp": "✅ (D) 傅立葉分析可把複雜週期波表示為基頻與整數倍諧波的總和，並求得各成分的振幅和相位。\n❌ (A) 體膜理論描述聲帶深層與表層組織的振動。\n❌ (B) 聲源濾波理論解釋聲源如何經聲道塑造為語音。\n❌ (C) 語音合成是由參數或其他輸入產生語音，方向與題述分解相反。\n📚 出處：語音訊號分析「週期波的傅立葉級數」"
@@ -859,12 +859,12 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "頻譜圖（spectrum）的橫軸與縱軸為下列何者？",
+   "q": "頻譜圖（spectrum）的橫軸與縱軸為下列何者？",
    "o": [
     "時間與音強",
     "音強與時間",
-    "頻率與音強",
-    "音強與頻率"
+    "頻率與音強",
+    "音強與頻率"
    ],
    "a": 2,
    "exp": "✅ (C) 頻譜圖把一段訊號分解後，橫軸標示頻率，縱軸標示各頻率成分的強度或幅度，因此可看出能量集中在哪些頻帶。\n❌ (A) 以時間為橫軸呈現強度，是強度隨時間的變化圖。\n❌ (B) 橫軸用音強、縱軸用時間，無法直接讀出頻率成分。\n❌ (D) 所列兩個量相關，但把頻譜圖通常採用的軸向對調了。\n📚 出處：聲學語音學「頻譜圖的座標與讀法」"
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為具有所有頻率成分的非週期波？",
+   "q": "下列何者為具有所有頻率成分的非週期波？",
    "o": [
     "爆炸聲",
     "紅噪音",
@@ -886,12 +886,12 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "聲音會漸漸停止振動不再發出聲音，主要是下列何者？",
+   "q": "聲音會漸漸停止振動不再發出聲音，主要是下列何者？",
    "o": [
     "聲壓（acoustic pressure）",
     "聲學阻抗（acoustic impedance）",
-    "自然頻率（natural frequency）",
-    "可壓縮度（compressibility）"
+    "自然頻率（natural frequency）",
+    "可壓縮度（compressibility）"
    ],
    "a": 1,
    "exp": "✅ (B) 聲學阻抗中的阻性成分會耗散振動能量。外力停止後，阻尼使振幅逐週期減小，聲音便漸弱。\n❌ (A) 聲壓是介質壓力的波動，可用來量測衰減，不能解釋能量為何耗散。\n❌ (C) 自然頻率決定系統偏好以多快的速率振動。\n❌ (D) 可壓縮度影響儲能與回復力，單靠它不能解釋振動消失。\n📚 出處：物理聲學「聲學阻抗的阻性成分與阻尼」"
@@ -900,10 +900,10 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "把語音數位化的過程需要量化（quantization），主要是做下列何者之切割？",
+   "q": "把語音數位化的過程需要量化（quantization），主要是做下列何者之切割？",
    "o": [
     "時間",
-    "頻率",
+    "頻率",
     "相位",
     "振幅"
    ],
@@ -914,7 +914,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "要分析華語的擦音 /ㄒ/、/ㄙ/、/ㄕ/，下列何種取樣頻率（sampling rate）較不適當？",
+   "q": "要分析華語的擦音 /ㄒ/、/ㄙ/、/ㄕ/，下列何種取樣頻率（sampling rate）較不適當？",
    "o": [
     "8 kHz",
     "22 kHz",
@@ -928,7 +928,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是華語母音分類的向度？",
+   "q": "下列何者不是華語母音分類的向度？",
    "o": [
     "圓唇或展唇",
     "舌位高低",
@@ -942,7 +942,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "聲源濾波理論（source-filter theory）的聲源產生來自下列何者？",
+   "q": "聲源濾波理論（source-filter theory）的聲源產生來自下列何者？",
    "o": [
     "語音輸入",
     "語音輸出",
@@ -956,7 +956,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "聲源濾波理論（source-filter theory）主要在解釋下列何種聲音？",
+   "q": "聲源濾波理論（source-filter theory）主要在解釋下列何種聲音？",
    "o": [
     "母音",
     "送氣子音",
@@ -970,10 +970,10 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "當我們將聲道視為一個一端開放另一端閉合的管子，第一共振峰（F1）的反節點（antinode）在下列何處？",
+   "q": "當我們將聲道視為一個一端開放另一端閉合的管子，第一共振峰（F1）的反節點（antinode）在下列何處？",
    "o": [
     "喉頭",
-    "後咽",
+    "後咽",
     "齒槽",
     "唇部"
    ],
@@ -983,7 +983,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列那個母音的第一共振峰（F1）頻率最高？",
+   "q": "下列那個母音的第一共振峰（F1）頻率最高？",
    "o": [
     "/i/",
     "/a/",
@@ -997,7 +997,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "語言中母音 /a/ 的第一共振峰為 500 Hz，那母音 /o/ 的第一共振峰為下列何者？",
+   "q": "語言中母音 /a/ 的第一共振峰為 500 Hz，那母音 /o/ 的第一共振峰為下列何者？",
    "o": [
     "與母音 /a/ 一樣為 500 Hz",
     "比母音 /a/ 的共振峰高",
@@ -1011,7 +1011,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "根據 Peterson & Barney（1952）的研究，/a/、/i/、/u/ 的 F1, F2 相比，下列何者正確？",
+   "q": "根據 Peterson & Barney（1952）的研究，/a/、/i/、/u/ 的 F1, F2 相比，下列何者正確？",
    "o": [
     "/a/ 的 F1, F2 共振峰值差距最大",
     "/i/ 的 F1, F2 共振峰值差距最大",
@@ -1025,7 +1025,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "塞音與其他音的發音方式（manner of articulation），在聲譜圖上的聲學區辨特徵為下列何者？",
+   "q": "塞音與其他音的發音方式（manner of articulation），在聲譜圖上的聲學區辨特徵為下列何者？",
    "o": [
     "嗓音起始時間（VOT）",
     "共振峰轉折（formant transition）",
@@ -1039,7 +1039,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "呈現子音和母音之間的過渡聲學特徵為下列何者？",
+   "q": "呈現子音和母音之間的過渡聲學特徵為下列何者？",
    "o": [
     "嗓音起始時間（VOT）",
     "共振峰轉折（formant transition）",
@@ -1053,9 +1053,9 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "嗓音起始時間（VOT）的值為負，代表下列何者？",
+   "q": "嗓音起始時間（VOT）的值為負，代表下列何者？",
    "o": [
-    "零",
+    "零",
     "無聲帶振動",
     "聲帶振動在爆破之前",
     "聲帶振動在爆破之後"
@@ -1067,11 +1067,11 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "兒童把「兔子」說成「褲子」，透過下列那個聲學分析可以看出線索？",
+   "q": "兒童把「兔子」說成「褲子」，透過下列那個聲學分析可以看出線索？",
    "o": [
     "嗓音起始時間（VOT）",
-    "基本頻率（F0）",
-    "冲直條的噪音能量（release burst）",
+    "基本頻率（F0）",
+    "冲直條的噪音能量（release burst）",
     "第一共振峰的轉折（F1）"
    ],
    "a": 2,
@@ -1081,7 +1081,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "華語的有聲擦音是下列何者？",
+   "q": "華語的有聲擦音是下列何者？",
    "o": [
     "ㄓ",
     "ㄔ",
@@ -1095,7 +1095,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為華語擦音的平均噪音時長？",
+   "q": "下列何者為華語擦音的平均噪音時長？",
    "o": [
     "30 ms",
     "50 ms",
@@ -1109,7 +1109,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "兒童把「西瓜」說成「七瓜」，二者的聲學特徵差異為下列何者？①靜默音段 ②爆破 ③送氣噪音 ④母音轉折帶",
+   "q": "兒童把「西瓜」說成「七瓜」，二者的聲學特徵差異為下列何者？①靜默音段 ②爆破 ③送氣噪音 ④母音轉折帶",
    "o": [
     "①②④",
     "①③④",
@@ -1123,12 +1123,12 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "在說華語時，字正腔圓（clear speech）與一般對話的聲學特徵為下列何者？",
+   "q": "在說華語時，字正腔圓（clear speech）與一般對話的聲學特徵為下列何者？",
    "o": [
-    "塞音時間壓縮",
+    "塞音時間壓縮",
     "母音時間壓縮",
     "鼻音時間壓縮",
-    "聲隨韻母省略"
+    "聲隨韻母省略"
    ],
    "a": 1
   }

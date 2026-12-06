@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['nut-115-2-nut2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列評估蛋白質品質的方法中，何者以增加的體重作為評估依據？",
+   "q": "下列評估蛋白質品質的方法中，何者以增加的體重作為評估依據？",
    "o": [
     "biological value",
     "protein digestibility corrected amino acid score",

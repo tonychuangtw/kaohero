@@ -339,7 +339,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列疾病何者最不適合用18F-FDG PET 腦造影來輔助診斷？",
+   "q": "下列疾病何者最不適合用18F-FDG PET 腦造影來輔助診斷？",
    "o": [
     "阿茲海默氏病（Alzheimer’s disease）",
     "帕金森氏病（Parkinson’s disease）",

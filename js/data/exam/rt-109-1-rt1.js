@@ -1032,7 +1032,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物被核准使用於治療重複性日夜週期睡眠顛倒症狀？",
+   "q": "下列何種藥物被核准使用於治療重複性日夜週期睡眠顛倒症狀？",
    "o": [
     "triazolam",
     "eszopiclone",

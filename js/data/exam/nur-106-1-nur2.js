@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['nur-106-1-nur2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列何種情況符合醫療照護相關感染（healthcare-associated infection, HAI）之定義？",
+   "q": "下列何種情況符合醫療照護相關感染（healthcare-associated infection, HAI）之定義？",
    "o": [
     "肝癌病人接受動脈血管栓篩治療的隔日，出現體溫上升情形",
     "出生 48 小時被診斷感染德國麻疹的新生兒",

@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['chu-107-1-e014'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "有關林達爾模型（Lindahl model）的均衡，下列何者正確？",
+   "q": "有關林達爾模型（Lindahl model）的均衡，下列何者正確？",
    "o": [
     "此均衡具有循環多數決的特性",
     "此均衡為選票互助的結果",

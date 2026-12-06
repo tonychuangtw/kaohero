@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['dtt-115-2-dtt4'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "關於四環擴張裝置（Quad-helix）的敘述，下列何者錯誤？",
+   "q": "關於四環擴張裝置（Quad-helix）的敘述，下列何者錯誤？",
    "o": [
     "通常用於上顎的狹窄齒列",
     "可將齒列向側方擴張",
@@ -326,7 +326,7 @@ window.APP_EXAM_PAPERS['dtt-115-2-dtt4'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為目前臺灣臨床上最常使用的乳牙成形修復材料？",
+   "q": "下列何者為目前臺灣臨床上最常使用的乳牙成形修復材料？",
    "o": [
     "玻璃離子體黏合劑（glass ionomer cement）",
     "陶瓷嵌體（ceramic inlay）",

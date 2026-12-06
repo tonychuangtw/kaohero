@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列那些藥品貼片（patch），每天每片持續使⽤16⼩時後須移除？①estradiol ②glyceryl trinitrate③nicotine ④fentanyl",
+   "q": "下列那些藥品貼片（patch），每天每片持續使用16小時後須移除？①estradiol ②glyceryl trinitrate③nicotine ④fentanyl",
    "o": [
     "①②",
     "②③",
@@ -35,10 +35,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "type": "single",
    "q": "有關各種注射途徑之敘述，下列何者正確？",
    "o": [
-    "⽪下注射（subcutaneous injection）之體積不可超過0.1 mL",
-    "⽪內注射（intradermal injection）適⽤於過敏或免疫反應之診斷試驗",
-    "嬰幼兒肌⾁注射以上臂三⾓肌（deltoid muscle）為最適合且最常施打之部位",
-    "脊椎內注射（intraspinal injection）可使⽤油性溶液，體積不超過30 mL"
+    "皮下注射（subcutaneous injection）之體積不可超過0.1 mL",
+    "皮內注射（intradermal injection）適用於過敏或免疫反應之診斷試驗",
+    "嬰幼兒肌肉注射以上臂三角肌（deltoid muscle）為最適合且最常施打之部位",
+    "脊椎內注射（intraspinal injection）可使用油性溶液，體積不超過30 mL"
    ],
    "a": 1,
    "exp": "✅ (B) 皮內注射量極小（約 0.1 mL），可觀察局部反應，適用於過敏原試驗與結核菌素試驗。\n❌ (A) 皮下注射一般可達 1～2 mL，不是 0.1 mL。\n❌ (C) 嬰幼兒肌注首選為大腿外側股外側肌，不是三角肌。\n❌ (D) 脊椎內注射禁用油性溶液，且體積很小。\n📚 出處：Ansel's Pharmaceutical Dosage Forms—Parenterals"
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "⼀瓶225 mL之5% penicillin V糖漿中，含有多少penicillin V？",
+   "q": "一瓶225 mL之5% penicillin V糖漿中，含有多少penicillin V？",
    "o": [
     "11.25 mg",
     "1,125 mg",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "依據Henderson-Hasselbalch⽅程式計算某藥品（pKa=8）在pH=5的條件下，其未解離態與解離態之濃度比為若⼲？",
+   "q": "依據Henderson-Hasselbalch方程式計算某藥品（pKa=8）在pH=5的條件下，其未解離態與解離態之濃度比為若干？",
    "o": [
     "0.001",
     "0.1",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "測試層流操作台HEPA filter之功能，於室溫下使⽤何種氣體檢測最佳？",
+   "q": "測試層流操作台HEPA filter之功能，於室溫下使用何種氣體檢測最佳？",
    "o": [
     "dioctylphthalate",
     "dioctyl sulfosuccinate",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列何種化療藥品因⽔溶性較差，稀釋濃度超過建議值時易產⽣沉澱？",
+   "q": "下列何種化療藥品因水溶性較差，稀釋濃度超過建議值時易產生沉澱？",
    "o": [
     "etoposide",
     "5-fluorouracil",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "三合⼀TPN輸液中，下列何種離⼦的濃度增加時，最可能降低fat emulsion之安定性？",
+   "q": "三合一TPN輸液中，下列何種離子的濃度增加時，最可能降低fat emulsion之安定性？",
    "o": [
     "calcium",
     "sodium",
@@ -119,9 +119,9 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "type": "single",
    "q": "有關注射藥品單劑容器（single-dose container）的敘述，下列何者錯誤？",
    "o": [
-    "可於不同時間多次取⽤",
+    "可於不同時間多次取用",
     "通常不含防腐劑",
-    "容積可由1 mL⾄1,000 mL",
+    "容積可由1 mL至1,000 mL",
     "包裝產品可能為bottles、vials或ampoules"
    ],
    "a": 0,
@@ -131,12 +131,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "依據世界衛⽣組織的定義，下列何者不屬於type A藥品不良反應？",
+   "q": "依據世界衛生組織的定義，下列何者不屬於type A藥品不良反應？",
    "o": [
-    "服⽤albuterol導致⼼跳過快",
+    "服用albuterol導致心跳過快",
     "對naproxen過敏",
-    "⼝服glyburide造成低⾎糖",
-    "⼝服cefuroxime發⽣腹瀉"
+    "口服glyburide造成低血糖",
+    "口服cefuroxime發生腹瀉"
    ],
    "a": 1,
    "exp": "✅ (B) 藥物過敏屬免疫媒介、與劑量無關且不可預期，歸類為 type B（bizarre）不良反應。\n❌ (A) β2 促效劑造成心跳過快是藥理作用的延伸，屬 type A。\n❌ (C) 磺醯脲類造成低血糖是療效過強，屬 type A。\n❌ (D) 抗生素造成腹瀉與其藥理作用相關，屬 type A。\n📚 出處：WHO 藥品不良反應分類"
@@ -145,12 +145,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "有關非癌症慢性頑固性疼痛的病⼈，⻑期處⽅成癮性⿇醉藥品注意事項，下列何者錯誤？",
+   "q": "有關非癌症慢性頑固性疼痛的病人，長期處方成癮性麻醉藥品注意事項，下列何者錯誤？",
    "o": [
-    "係指其他藥品或治療仍無法緩解疼痛，必須使⽤⿇醉藥品⽌痛之病⼈",
-    "⻑期使⽤係指連續使⽤超過14⽇，或間歇使⽤於三個⽉內累計超過28⽇",
-    "成癮性⿇醉藥品包括morphine、codeine、opium、pethidine、fentanyl或propoxyphene等",
-    "使⽤藥品劑型以針劑為主，再依此順序轉換為貼片－舌下劑－⼝服劑型"
+    "係指其他藥品或治療仍無法緩解疼痛，必須使用麻醉藥品止痛之病人",
+    "長期使用係指連續使用超過14日，或間歇使用於三個月內累計超過28日",
+    "成癮性麻醉藥品包括morphine、codeine、opium、pethidine、fentanyl或propoxyphene等",
+    "使用藥品劑型以針劑為主，再依此順序轉換為貼片－舌下劑－口服劑型"
    ],
    "a": 3,
    "exp": "✅ (D) 本題選錯誤者。慢性非癌症疼痛的長期用藥應以口服劑型為主，針劑不是首選。\n❌ (A) 適用對象確為其他治療無效者。\n❌ (B) 長期使用的定義為連續超過 14 日或三個月內累計超過 28 日。\n❌ (C) 所列品項皆屬成癮性麻醉藥品。\n📚 出處：麻醉藥品使用於非癌症慢性頑固性疼痛之管理"
@@ -159,12 +159,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "藥師將Lamictal® 調配成Lamisil®，為避免類似的疏失，下列何者不是有效處理⽅式？",
+   "q": "藥師將Lamictal® 調配成Lamisil®，為避免類似的疏失，下列何者不是有效處理方式？",
    "o": [
-    "⼈為疏失應歸咎於個⼈並進⾏處分",
-    "藥名相似者區隔置放，電腦醫令系統設限或處⽅箋上加註警⽰",
+    "人為疏失應歸咎於個人並進行處分",
+    "藥名相似者區隔置放，電腦醫令系統設限或處方箋上加註警示",
     "檢討調配、審核與發藥三重覆核流程，並加強藥師教育訓練",
-    "制定開放式通報疏失機制，以⿎勵通報"
+    "制定開放式通報疏失機制，以鼓勵通報"
    ],
    "a": 0,
    "exp": "✅ (A) 把疏失歸咎個人並懲處會抑制通報，無法找出系統性原因，是無效且有害的處理方式。\n❌ (B) 區隔存放與電腦警示屬有效的系統性防範。\n❌ (C) 三重覆核與教育訓練是標準的流程改善。\n❌ (D) 開放式無責通報機制能蒐集風險資訊。\n📚 出處：病人安全—用藥疏失管理"
@@ -189,10 +189,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "type": "single",
    "q": "有關gemfibrozil與fenofibrate之敘述，下列何者正確？",
    "o": [
-    "兩者均不會產⽣膽結⽯之副作⽤",
-    "兩者在hepatic insufficiency病⼈均無須調整劑量",
-    "兩者在renal insufficiency病⼈均無須調整劑量",
-    "gemfibrozil與statin併⽤時較易產⽣橫紋肌溶解症"
+    "兩者均不會產生膽結石之副作用",
+    "兩者在hepatic insufficiency病人均無須調整劑量",
+    "兩者在renal insufficiency病人均無須調整劑量",
+    "gemfibrozil與statin併用時較易產生橫紋肌溶解症"
    ],
    "a": 3,
    "exp": "✅ (D) gemfibrozil 抑制 statin 的葡萄糖醛酸接合與 OATP 攝取，使 statin 濃度升高，橫紋肌溶解風險明顯高於 fenofibrate。\n❌ (A) fibrates 會增加膽汁膽固醇飽和度，提高膽結石風險。\n❌ (B) 肝功能不全者兩者皆須謹慎或減量。\n❌ (C) 腎功能不全者 fenofibrate 須依腎功能調整劑量。\n📚 出處：Katzung, Agents Used in Dyslipidemia"
@@ -201,12 +201,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "林⼩姐25歲，2個⽉前因為⽉經周期問題開始使⽤低劑量複⽅⼝服避孕藥。當時並不知道已懷孕，藥師應提供下列何種正確資訊給林⼩姐？",
+   "q": "林小姐25歲，2個月前因為月經周期問題開始使用低劑量複方口服避孕藥。當時並不知道已懷孕，藥師應提供下列何種正確資訊給林小姐？",
    "o": [
-    "美國FDA懷孕風險分級為D，應終⽌懷孕",
-    "美國FDA懷孕風險分級為X，屬絕對禁忌，應終⽌懷孕",
-    "美國FDA懷孕風險分級為D，但於懷孕初期（first trimester）對胎兒影響非常⼩",
-    "美國FDA懷孕風險分級為X，但於懷孕初期（first trimester）對胎兒影響非常⼩"
+    "美國FDA懷孕風險分級為D，應終止懷孕",
+    "美國FDA懷孕風險分級為X，屬絕對禁忌，應終止懷孕",
+    "美國FDA懷孕風險分級為D，但於懷孕初期（first trimester）對胎兒影響非常小",
+    "美國FDA懷孕風險分級為X，但於懷孕初期（first trimester）對胎兒影響非常小"
    ],
    "a": 3,
    "exp": "✅ (D) 複方口服避孕藥分級為 X，但流行病學資料顯示懷孕初期不慎服用對胎兒的致畸風險非常小，不構成終止妊娠的理由。\n❌ (A) 分級為 X 而非 D。\n❌ (B) 分級雖為 X，但不代表已受孕者須終止懷孕。\n❌ (C) 分級標示錯誤。\n📚 出處：Briggs, Drugs in Pregnancy and Lactation"
@@ -215,12 +215,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "65歲女性骨質疏鬆病⼈，醫師處⽅raloxifene 60 mg qd po與calcium carbonate 500 mg bid po。下列⽤藥指導何者正確？",
+   "q": "65歲女性骨質疏鬆病人，醫師處方raloxifene 60 mg qd po與calcium carbonate 500 mg bid po。下列用藥指導何者正確？",
    "o": [
-    "leg cramps是服⽤raloxifene的副作⽤之⼀",
-    "raloxifene應與calcium carbonate錯開服⽤",
+    "leg cramps是服用raloxifene的副作用之一",
+    "raloxifene應與calcium carbonate錯開服用",
     "raloxifene可顯著改善熱潮紅現象",
-    "腹瀉是服⽤calcium carbonate最常⾒之副作⽤"
+    "腹瀉是服用calcium carbonate最常見之副作用"
    ],
    "a": 0,
    "exp": "✅ (A) 腿部抽筋（leg cramps）是 raloxifene 常見副作用，另有熱潮紅與靜脈血栓風險。\n❌ (B) raloxifene 與鈣片之間無須刻意錯開。\n❌ (C) 它反而會加重熱潮紅。\n❌ (D) 碳酸鈣最常見的副作用是便秘而非腹瀉。\n📚 出處：Applied Therapeutics—Osteoporosis"
@@ -229,11 +229,11 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "8歲女童因⿐塞，其⺟親⾄藥局選購含pseudoephedrine 6 mg/mL和 triprolidine 0.25 mg/mL的糖漿劑。下列⽤藥指導何者錯誤？",
+   "q": "8歲女童因鼻塞，其母親至藥局選購含pseudoephedrine 6 mg/mL和 triprolidine 0.25 mg/mL的糖漿劑。下列用藥指導何者錯誤？",
    "o": [
-    "糖漿劑可⻑期服⽤，停⽤後不會造成反彈性⿐充⾎（rebound congestion）",
-    "pseudoephedrine為短效性藥品，可每6⼩時服⽤⼀次",
-    "服⽤此藥品，須留意可能有⼝乾、嗜睡等不適",
+    "糖漿劑可長期服用，停用後不會造成反彈性鼻充血（rebound congestion）",
+    "pseudoephedrine為短效性藥品，可每6小時服用一次",
+    "服用此藥品，須留意可能有口乾、嗜睡等不適",
     "當症狀緩解後，可以立即停藥"
    ],
    "a": 0,
@@ -243,12 +243,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "有關懷孕婦女妊娠噁⼼、嘔吐之治療，下列何者正確？",
+   "q": "有關懷孕婦女妊娠噁心、嘔吐之治療，下列何者正確？",
    "o": [
-    "僅可採⽤飲食型態的改變及適量維⽣素的補充，絕對不能⽤藥物治療",
-    "metoclopramide 可以⽤來治療妊娠引起的噁⼼及嘔吐",
-    "serotonin 5-HT3 antagonists 併⽤pyridoxine是⽬前的⾸選治療藥品",
-    "短期使⽤corticosteroids對妊娠噁⼼具有療效⼜安全"
+    "僅可採用飲食型態的改變及適量維生素的補充，絕對不能用藥物治療",
+    "metoclopramide 可以用來治療妊娠引起的噁心及嘔吐",
+    "serotonin 5-HT3 antagonists 併用pyridoxine是目前的首選治療藥品",
+    "短期使用corticosteroids對妊娠噁心具有療效又安全"
    ],
    "a": 1,
    "exp": "✅ (B) metoclopramide 在多項研究中未增加胎兒異常，可用於妊娠噁心嘔吐。\n❌ (A) 非藥物治療無效時，藥物治療是必要且可行的。\n❌ (C) 首選為 doxylamine 併用 pyridoxine，5-HT3 拮抗劑屬後線。\n❌ (D) 類固醇僅保留給難治性個案，且早期使用有唇顎裂疑慮。\n📚 出處：Applied Therapeutics—Nausea and Vomiting of Pregnancy"
@@ -257,11 +257,11 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Topical corticosteroid製劑使⽤在下列那⼀部位時，吸收率最⾼？",
+   "q": "Topical corticosteroid製劑使用在下列那一部位時，吸收率最高？",
    "o": [
-    "腳底表⾯",
+    "腳底表面",
     "前臂",
-    "頭⽪",
+    "頭皮",
     "臉頰"
    ],
    "a": 3,
@@ -271,11 +271,11 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "李太太非常憂慮的詢問藥師：「我的醫師說如果我吃這個藥仍然沒效，就要開⼑了！」，藥師如何回應最適當？",
+   "q": "李太太非常憂慮的詢問藥師：「我的醫師說如果我吃這個藥仍然沒效，就要開刀了！」，藥師如何回應最適當？",
    "o": [
-    "請放⼼，這個藥⼀定會有效",
-    "先不要擔⼼，說不定這個藥會有效呀",
-    "我們來看看如何⽤這個藥，讓它發揮最⼤的效果",
+    "請放心，這個藥一定會有效",
+    "先不要擔心，說不定這個藥會有效呀",
+    "我們來看看如何用這個藥，讓它發揮最大的效果",
     "你有問醫師這類藥品有其他剛上市的新藥嗎"
    ],
    "a": 2,
@@ -285,12 +285,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "病⼈須使⽤Vibramycin® 100 mg bid po，下列⽤藥指導何者錯誤？",
+   "q": "病人須使用Vibramycin® 100 mg bid po，下列用藥指導何者錯誤？",
    "o": [
-    "避免與含鐵之製劑同時使⽤",
+    "避免與含鐵之製劑同時使用",
     "宜防曬",
     "症狀緩解即可停藥",
-    "服藥時須以⼤量⽔吞服"
+    "服藥時須以大量水吞服"
    ],
    "a": 2,
    "exp": "✅ (C) 本題選錯誤者。Vibramycin（doxycycline）為抗生素，須完成整個療程，不可症狀緩解就自行停藥。\n❌ (A) 四環黴素類會與鐵、鈣等多價陽離子螯合而降低吸收。\n❌ (B) 可能引起光敏感，須防曬。\n❌ (D) 應以大量水吞服並保持直立，避免食道潰瘍。\n📚 出處：Applied Therapeutics—Antimicrobials"
@@ -299,12 +299,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "藥師與病⼈互動時，應避免下列何種姿勢？",
+   "q": "藥師與病人互動時，應避免下列何種姿勢？",
    "o": [
-    "⾝體微傾向病⼈",
-    "雙⼿交叉",
+    "身體微傾向病人",
+    "雙手交叉",
     "放輕鬆",
-    "⾯對病⼈"
+    "面對病人"
    ],
    "a": 1,
    "exp": "✅ (B) 雙手交叉屬防衛性肢體語言，會讓病人感到疏離與被拒絕，應避免。\n❌ (A) 身體微前傾表達專注與關心。\n❌ (C) 放鬆的姿態有助建立信任。\n❌ (D) 面對病人是良好溝通的基本姿勢。\n📚 出處：藥事照護—非語言溝通"
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Theophylline與下列何者併⽤時，較不會導致theophylline⾎中濃度上升？",
+   "q": "Theophylline與下列何者併用時，較不會導致theophylline血中濃度上升？",
    "o": [
     "clarithromycin",
     "telithromycin",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列何者與酒精併⽤可能會引起disulfiram-like reaction？",
+   "q": "下列何者與酒精併用可能會引起disulfiram-like reaction？",
    "o": [
     "phenobarbital",
     "isoniazid",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列何項藥品組合較不易發⽣藥品交互作⽤？",
+   "q": "下列何項藥品組合較不易發生藥品交互作用？",
    "o": [
     "valproate－phenytoin",
     "valproate－gabapentin",
@@ -355,12 +355,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "丁⼩姐33歲，菸癮極重，且有糖尿病及⼼⾎管疾病家族史。有關她使⽤⼝服避孕藥的敘述，下列何者最適當？",
+   "q": "丁小姐33歲，菸癮極重，且有糖尿病及心血管疾病家族史。有關她使用口服避孕藥的敘述，下列何者最適當？",
    "o": [
     "吸菸不影響避孕藥效果與安全性",
-    "⼝服避孕藥劑量宜調⾼",
+    "口服避孕藥劑量宜調高",
     "吸菸會導致避孕藥在體內蓄積",
-    "應特別留意⾎栓性栓塞（thromboembolism）的副作⽤"
+    "應特別留意血栓性栓塞（thromboembolism）的副作用"
    ],
    "a": 3,
    "exp": "✅ (D) 35 歲以下的重度吸菸者使用複方口服避孕藥，血栓栓塞與心血管事件風險顯著升高，須特別留意甚至改用其他方法。\n❌ (A) 吸菸明確增加避孕藥的心血管風險。\n❌ (B) 提高劑量只會增加風險。\n❌ (C) 吸菸誘導代謝，不會造成蓄積。\n📚 出處：Applied Therapeutics—Contraception"
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列臨床⽤藥，何者之劑型為粉劑？",
+   "q": "下列臨床用藥，何者之劑型為粉劑？",
    "o": [
     "gemfibrozil",
     "cholestyramine",
@@ -399,10 +399,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "type": "single",
    "q": "有關各類製劑安定性的敘述，何者錯誤？",
    "o": [
-    "⼀個穩定且在效期內的懸浮液，經適當震搖後，沉澱的顆粒應會重新均勻分布",
-    "室溫下穩定的乳劑也可以儲存於冰箱，使⽤前再回溫即可",
+    "一個穩定且在效期內的懸浮液，經適當震搖後，沉澱的顆粒應會重新均勻分布",
+    "室溫下穩定的乳劑也可以儲存於冰箱，使用前再回溫即可",
     "品質良好的瓶裝錠劑，瓶內底部不應沉積過多藥粉",
-    "軟膠囊殼可含適量防腐劑，以避免微⽣物污染"
+    "軟膠囊殼可含適量防腐劑，以避免微生物污染"
    ],
    "a": 1,
    "exp": "✅ (B) 本題選錯誤者。乳劑冷藏易造成分散相凝聚或破乳，回溫也無法復原，故室溫穩定的乳劑不應冷藏。\n❌ (A) 良好的懸浮液應可搖勻再分散。\n❌ (C) 瓶底大量藥粉代表錠劑磨損或崩壞，品質有疑慮。\n❌ (D) 軟膠囊殼含水，可加防腐劑抑制微生物生長。\n📚 出處：Ansel's Pharmaceutical Dosage Forms—Stability"
@@ -413,10 +413,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "type": "single",
    "q": "有關藥品對配戴隱形眼鏡的影響，下列敘述何者錯誤？",
    "o": [
-    "具anticholinergic作⽤的藥品會減少淚液的形成",
-    "⼝服避孕藥可能會引起⾓膜⽔腫",
-    "rifabutin會使眼淚及隱形眼鏡變綠⾊",
-    "aspirin會在淚液中產⽣少量的salicylic acid，吸附於軟式隱形眼鏡上，造成刺激感"
+    "具anticholinergic作用的藥品會減少淚液的形成",
+    "口服避孕藥可能會引起角膜水腫",
+    "rifabutin會使眼淚及隱形眼鏡變綠色",
+    "aspirin會在淚液中產生少量的salicylic acid，吸附於軟式隱形眼鏡上，造成刺激感"
    ],
    "a": 2,
    "exp": "✅ (C) 本題選錯誤者。rifabutin／rifampin 造成的是體液與隱形眼鏡染成「橘紅色」，不是綠色。\n❌ (A) 抗膽鹼藥減少淚液分泌，配戴隱形眼鏡易乾澀。\n❌ (B) 口服避孕藥可能造成角膜水腫與鏡片不適。\n❌ (D) 淚液中的水楊酸可吸附於軟式鏡片造成刺激。\n📚 出處：Handbook of Nonprescription Drugs—Contact Lens Care"
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "根據我國「藥品優良調劑作業準則」，藥局調劑處所應有多少平⽅公尺之作業⾯積？",
+   "q": "根據我國「藥品優良調劑作業準則」，藥局調劑處所應有多少平方公尺之作業面積？",
    "o": [
     "3",
     "6",
@@ -439,12 +439,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "某藥品於⽔及酒精中的溶解度分別以1 in 25（water）及1 in 50（alcohol）表⽰，下列敘述何者正確？",
+   "q": "某藥品於水及酒精中的溶解度分別以1 in 25（water）及1 in 50（alcohol）表示，下列敘述何者正確？",
    "o": [
-    "此藥於酒精有較⾼的溶解度",
+    "此藥於酒精有較高的溶解度",
     "此藥0.2 g可溶於5 mL酒精中",
-    "此藥5 g可溶於250 mL⽔中",
-    "此藥50 mg於1 mL的⽔及1 mL酒精皆可溶"
+    "此藥5 g可溶於250 mL水中",
+    "此藥50 mg於1 mL的水及1 mL酒精皆可溶"
    ],
    "a": 2,
    "exp": "✅ (C) 1 in 25（水）代表 1 g 需 25 mL 水，5 g 需 125 mL；給 250 mL 水更為充裕，故可溶。\n❌ (A) 1 in 25 比 1 in 50 更易溶，故水中溶解度較高。\n❌ (B) 0.2 g 需 10 mL 酒精，5 mL 不足。\n❌ (D) 50 mg 需 1.25 mL 水、2.5 mL 酒精，各 1 mL 皆不足。\n📚 出處：中華藥典—溶解度術語"
@@ -453,11 +453,11 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "有關使⽤玻璃做為藥品包材之敘述，下列何者錯誤？",
+   "q": "有關使用玻璃做為藥品包材之敘述，下列何者錯誤？",
    "o": [
-    "對於⼤部分的藥品它是惰性的",
+    "對於大部分的藥品它是惰性的",
     "有些玻璃會釋出酸，影響藥品",
-    "空氣與⽔分不能通透",
+    "空氣與水分不能通透",
     "容易清潔及加熱滅菌"
    ],
    "a": 1,
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Potassium chloride infusion 250 mL中含KCl 5.86 g，potassium濃度為多少mEq /L？（KCl分⼦量74.6）",
+   "q": "Potassium chloride infusion 250 mL中含KCl 5.86 g，potassium濃度為多少mEq /L？（KCl分子量74.6）",
    "o": [
     "39.3",
     "78.5",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為0.3% ofloxacin ophthalmic solution之適當⽤藥途徑？",
+   "q": "下列何者為0.3% ofloxacin ophthalmic solution之適當用藥途徑？",
    "o": [
     "a.d.",
     "pr",
@@ -509,12 +509,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "根據USP臨時調製之無菌製劑，若微⽣物污染屬high risk level，放置於controlled room temperature下之使⽤期限（beyond-use date）為何？",
+   "q": "根據USP臨時調製之無菌製劑，若微生物污染屬high risk level，放置於controlled room temperature下之使用期限（beyond-use date）為何？",
    "o": [
-    "6⼩時",
-    "12⼩時",
-    "24⼩時",
-    "48⼩時"
+    "6小時",
+    "12小時",
+    "24小時",
+    "48小時"
    ],
    "a": 2,
    "exp": "✅ (C) USP <797> 規定高污染風險等級的臨時調製無菌製劑，於控制室溫下的使用期限為 24 小時。\n❌ (A) 6 小時不是高風險等級在室溫的規定。\n❌ (B) 12 小時同樣不符規定。\n❌ (D) 48 小時已超過限值（冷藏才為 3 日）。\n📚 出處：USP <797> Beyond-Use Dating"
@@ -526,9 +526,9 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "q": "有關15% KCl injection之敘述，下列何者錯誤？",
    "o": [
     "15% KCl injection不可以直接靜脈注射",
-    "如果病⼈併有代謝性酸中毒，potassium acetate injection是較佳的選擇",
-    "依據病⼈之⾎鉀濃度與⼼電圖結果調整劑量",
-    "輸注速率應維持40～60 mEq/hr，以免輸注太快造成副作⽤"
+    "如果病人併有代謝性酸中毒，potassium acetate injection是較佳的選擇",
+    "依據病人之血鉀濃度與心電圖結果調整劑量",
+    "輸注速率應維持40～60 mEq/hr，以免輸注太快造成副作用"
    ],
    "a": 3,
    "exp": "✅ (D) 本題選錯誤者。鉀離子輸注速率一般不超過 10 mEq/hr（必要時加強監測下最多 20 mEq/hr），40～60 mEq/hr 會導致致命性心律不整。\n❌ (A) 15% KCl 為高張，必須稀釋後緩慢輸注。\n❌ (B) 併代謝性酸中毒時，醋酸鹽可轉為碳酸氫鹽，是較佳選擇。\n❌ (C) 應依血鉀值與心電圖調整。\n📚 出處：Applied Therapeutics—Electrolyte Disorders"
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列⽤於EA（epidural analgesia）之藥品，何者藥效開始時間（onset）最慢？",
+   "q": "下列用於EA（epidural analgesia）之藥品，何者藥效開始時間（onset）最慢？",
    "o": [
     "morphine sulfate",
     "fentanyl",
@@ -568,7 +568,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "q": "下列何種情況會增加TPN中calcium phosphate沉澱之機率？",
    "o": [
     "增加TPN的pH值",
-    "選擇calcium gluconate作為鈣離⼦來源",
+    "選擇calcium gluconate作為鈣離子來源",
     "增加amino acid添加量",
     "將TPN儲存於冰箱中"
    ],
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "有關⼀般成⼈TPN（total parenteral nutrition）成分之劑量範圍，下列何者不適當？",
+   "q": "有關一般成人TPN（total parenteral nutrition）成分之劑量範圍，下列何者不適當？",
    "o": [
     "phosphate 20～40 mmol/day",
     "amino acid 0.8～2 g/day",
@@ -595,10 +595,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "type": "single",
    "q": "有關amphotericin B deoxycholate之調製，下列敘述何者錯誤？",
    "o": [
-    "⽤sterile water for injection回溶",
+    "用sterile water for injection回溶",
     "以5% dextrose稀釋",
-    "回溶後應冷藏，於24⼩時內⽤完",
-    "避免使⽤含benzyl alcohol的稀釋液"
+    "回溶後應冷藏，於24小時內用完",
+    "避免使用含benzyl alcohol的稀釋液"
    ],
    "a": 2,
    "exp": "✅ (C) 本題選錯誤者。amphotericin B deoxycholate 回溶後於冷藏可保存約一週，並非必須 24 小時內用完。\n❌ (A) 應以滅菌注射用水回溶。\n❌ (B) 須以 5% 葡萄糖液稀釋（含電解質的生理食鹽水會使其析出）。\n❌ (D) 應避免含苯甲醇的稀釋液，以免影響膠體分散。\n📚 出處：藥品仿單；Applied Therapeutics—Antifungals"
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下列成⼈的⼝服藥處⽅，何者正確？",
+   "q": "下列成人的口服藥處方，何者正確？",
    "o": [
     "esomeprazole 40 mg tid",
     "zolpidem 5 mg hs",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列處⽅之診斷與藥品組合，何者適當？",
+   "q": "下列處方之診斷與藥品組合，何者適當？",
    "o": [
     "schizophrenia: haloperidol + fluphenazine",
     "depression: citalopram + fluoxetine",
@@ -635,12 +635,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "根據我國優良藥事執業作業規範（GPP: Good Pharmacy Practice），關於藥物處⽅集之制定，下列敘述何者錯誤？",
+   "q": "根據我國優良藥事執業作業規範（GPP: Good Pharmacy Practice），關於藥物處方集之制定，下列敘述何者錯誤？",
    "o": [
-    "應定期依藥物治療類別進⾏藥品檢討",
+    "應定期依藥物治療類別進行藥品檢討",
     "藥委會或藥局管理者應定期評估及選擇合適的藥物及藥物種類數量",
-    "處⽅集所收載的藥物名稱應以商品名為主，慣⽤學名為輔",
-    "建立藥物使⽤規範、新治療準則或修訂藥物處⽅集"
+    "處方集所收載的藥物名稱應以商品名為主，慣用學名為輔",
+    "建立藥物使用規範、新治療準則或修訂藥物處方集"
    ],
    "a": 2,
    "exp": "✅ (C) 本題選錯誤者。處方集所載藥物名稱應以「學名」為主、商品名為輔，以利跨品牌辨識與避免混淆。\n❌ (A) 應定期依治療類別檢討藥品。\n❌ (B) 藥委會應定期評估與選擇合適品項及數量。\n❌ (D) 建立用藥規範與修訂處方集屬其職責。\n📚 出處：優良藥事執業作業規範（GPP）"
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為過敏性⿐炎⽤藥？",
+   "q": "下列何者為過敏性鼻炎用藥？",
    "o": [
     "levocetirizine",
     "levetiracetam",
@@ -666,9 +666,9 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "q": "有關toxic epidermal necrolysis syndrome，下列敘述何者正確？",
    "o": [
     "沒有黏膜病變",
-    "＞30%體表⾯積有⽔疱（blisters）產⽣",
-    "沒有發燒現象，病程短，⾃癒性⾼",
-    "常與特殊之寄⽣蟲感染有關"
+    "＞30%體表面積有水疱（blisters）產生",
+    "沒有發燒現象，病程短，自癒性高",
+    "常與特殊之寄生蟲感染有關"
    ],
    "a": 1,
    "exp": "✅ (B) 毒性表皮壞死溶解症（TEN）的定義為表皮剝離／水疱面積超過體表 30%。\n❌ (A) 幾乎都合併嚴重的黏膜（口腔、眼、生殖器）病變。\n❌ (C) 常有高燒，病程重且死亡率高，非自癒性。\n❌ (D) 主要與藥物過敏有關，不是寄生蟲感染。\n📚 出處：Applied Therapeutics—Cutaneous Drug Reactions"
@@ -677,12 +677,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列何者最不可能增加doxorubicin相關⼼肌病變（cardiomyopathy）的機率？",
+   "q": "下列何者最不可能增加doxorubicin相關心肌病變（cardiomyopathy）的機率？",
    "o": [
     "累積劑量＞550 mg/m2",
     "糖尿病",
-    "⾼⾎壓",
-    "併⽤cyclophosphamide"
+    "高血壓",
+    "併用cyclophosphamide"
    ],
    "a": 1,
    "exp": "✅ (B) 糖尿病本身不是 anthracycline 心肌病變的主要危險因子。\n❌ (A) 累積劑量超過 550 mg/m² 是最重要的危險因子。\n❌ (C) 既有高血壓或心臟病會提高心毒性風險。\n❌ (D) 併用 cyclophosphamide、trastuzumab 等會加成心毒性。\n📚 出處：Applied Therapeutics—Cancer Chemotherapy Toxicity"
@@ -691,12 +691,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "程⼩姐因思覺失調症原有藥品控制不佳，須使⽤clozapine治療，應定期監測下列何者以及早偵測嚴重副作⽤？",
+   "q": "程小姐因思覺失調症原有藥品控制不佳，須使用clozapine治療，應定期監測下列何者以及早偵測嚴重副作用？",
    "o": [
     "肌酸酐",
-    "紅⾎球",
-    "⾎⼩板",
-    "⽩⾎球"
+    "紅血球",
+    "血小板",
+    "白血球"
    ],
    "a": 3,
    "exp": "✅ (D) clozapine 可致顆粒性白血球缺乏症，須依規定定期監測白血球與嗜中性白血球數。\n❌ (A) 肌酸酐不是其主要監測項目。\n❌ (B) 紅血球不是重點監測對象。\n❌ (C) 血小板亦非其特徵性毒性。\n📚 出處：Applied Therapeutics—Schizophrenia"
@@ -708,8 +708,8 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "q": "有關藥品引起之torsade de pointes，下列敘述何者正確？",
    "o": [
     "屬特異體質、不可預防之不良反應",
-    "ECG主要呈現⼼房顫動的特徵",
-    "危險因⼦包括腹瀉與低⾎鉀",
+    "ECG主要呈現心房顫動的特徵",
+    "危險因子包括腹瀉與低血鉀",
     "好發於會影響PR interval的藥品"
    ],
    "a": 2,
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "有關藥品有效性之問題，下列何種研究⽅法可以提供最具實證的解答？",
+   "q": "有關藥品有效性之問題，下列何種研究方法可以提供最具實證的解答？",
    "o": [
     "prospective cohort",
     "case-control study",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥品不良反應可藉由去敏感性治療（desensitization），讓有該不良反應病史的病⼈可以使⽤該藥？",
+   "q": "下列何種藥品不良反應可藉由去敏感性治療（desensitization），讓有該不良反應病史的病人可以使用該藥？",
    "o": [
     "hepatitis",
     "hemolytic anemia",
@@ -747,9 +747,9 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Naranjo score可⽤來評估藥品不良反應的何種特性？",
+   "q": "Naranjo score可用來評估藥品不良反應的何種特性？",
    "o": [
-    "發⽣率",
+    "發生率",
     "嚴重程度",
     "因果關係",
     "不良反應類型"
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "服⽤isoniazid可能引起peripheral neuropathy，於⼿腳出現⿇⽊刺痛感。可補充何種維⽣素予以改善？",
+   "q": "服用isoniazid可能引起peripheral neuropathy，於手腳出現麻木刺痛感。可補充何種維生素予以改善？",
    "o": [
     "cyanocobalamin",
     "folic acid",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "下列何者在老年⼈較無引起跌倒之風險？",
+   "q": "下列何者在老年人較無引起跌倒之風險？",
    "o": [
     "estazolam",
     "escitalopram",
@@ -789,12 +789,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "有關⼩兒靜脈營養（parenteral nutrition），下列建議何者正確？",
+   "q": "有關小兒靜脈營養（parenteral nutrition），下列建議何者正確？",
    "o": [
-    "對於極低體重早產兒應及早給予⺟奶，不考慮靜脈營養補充",
+    "對於極低體重早產兒應及早給予母奶，不考慮靜脈營養補充",
     "早產兒有呼吸窘迫症候群時，建議給予靜脈營養補充",
-    "先天性消化道異常的⼩兒病⼈，通常不需要靜脈營養補充",
-    "慢性腎衰竭的⼩兒病⼈，通常需要⻑期的靜脈營養補充"
+    "先天性消化道異常的小兒病人，通常不需要靜脈營養補充",
+    "慢性腎衰竭的小兒病人，通常需要長期的靜脈營養補充"
    ],
    "a": 1,
    "exp": "✅ (B) 早產兒合併呼吸窘迫症候群時無法安全建立足量腸道餵食，應給予靜脈營養支持。\n❌ (A) 極低體重早產兒常需及早併用靜脈營養。\n❌ (C) 先天性消化道異常者多半需要靜脈營養。\n❌ (D) 慢性腎衰竭兒童以調整口服／腸道營養為主，非長期靜脈營養。\n📚 出處：小兒靜脈營養指引"
@@ -803,12 +803,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "有關使⽤nonchlorofluorocarbon MDI之技巧，下列何者正確？",
+   "q": "有關使用nonchlorofluorocarbon MDI之技巧，下列何者正確？",
    "o": [
-    "closed-mouth是最佳的吸入⽅式",
-    "open-mouth是FDA核可的吸入⽅式",
-    "open-mouth給藥較易使⼤量的藥品進到肺中",
-    "closed-mouth是對成⼈最合適的給藥⽅式，但對兒童不適合"
+    "closed-mouth是最佳的吸入方式",
+    "open-mouth是FDA核可的吸入方式",
+    "open-mouth給藥較易使大量的藥品進到肺中",
+    "closed-mouth是對成人最合適的給藥方式，但對兒童不適合"
    ],
    "a": 0,
    "exp": "✅ (A) 現行非氟氯碳化物 MDI 建議以閉口法（含住吸嘴）吸入，可確保劑量進入呼吸道並減少浪費。\n❌ (B) 開口法並非核可的標準吸入方式。\n❌ (C) 開口法容易造成藥物沉積於口咽而非肺部。\n❌ (D) 閉口法對成人與兒童（可配合噴霧輔助器）皆適用。\n📚 出處：Applied Therapeutics—Inhaler Technique"
@@ -819,10 +819,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "type": "single",
    "q": "有關藥品資訊來源，下列敘述何者錯誤？",
    "o": [
-    "⼀級文獻指原始研究論文",
-    "⼆級文獻指查詢⼀級文獻的索引或摘要資料庫",
-    "教科書屬三級文獻，容易取⽤，且內容最新，最客觀⽽詳細",
-    "許多網路上的資料沒有經過驗證，使⽤者應⾃⾏評估及確認其可靠性"
+    "一級文獻指原始研究論文",
+    "二級文獻指查詢一級文獻的索引或摘要資料庫",
+    "教科書屬三級文獻，容易取用，且內容最新，最客觀而詳細",
+    "許多網路上的資料沒有經過驗證，使用者應自行評估及確認其可靠性"
    ],
    "a": 2,
    "exp": "✅ (C) 本題選錯誤者。教科書屬三級文獻，因編寫與出版耗時，內容常有時間落差，不能說最新。\n❌ (A) 一級文獻確指原始研究論文。\n❌ (B) 二級文獻為索引與摘要資料庫。\n❌ (D) 網路資料未必經同儕審查，使用者須自行評估。\n📚 出處：藥物資訊學—文獻分級"
@@ -831,10 +831,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "李⼩姐因糖尿病⻑期使⽤glipizide，現已懷孕，其⽤藥如何調整最適當？",
+   "q": "李小姐因糖尿病長期使用glipizide，現已懷孕，其用藥如何調整最適當？",
    "o": [
-    "改為⻑效的glimepiride",
-    "改為⻑效型glipizide",
+    "改為長效的glimepiride",
+    "改為長效型glipizide",
     "改為insulin",
     "無需改藥"
    ],
@@ -845,10 +845,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "有關胰島素針劑使⽤的衛教，下列何者正確？",
+   "q": "有關胰島素針劑使用的衛教，下列何者正確？",
    "o": [
     "注射在腹部的吸收最快，按摩也會增加吸收速率",
-    "為避免太多部位出現脂肪組織增⽣（lipohypertrophy），應每天更換注射部位",
+    "為避免太多部位出現脂肪組織增生（lipohypertrophy），應每天更換注射部位",
     "注射後浸泡溫泉不會影響藥效",
     "混濁狀的胰島素藥液吸收比較快"
    ],
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "王⼩姐出現產後憂鬱症，但仍希望哺餵⺟乳。下列那⼀個抗憂鬱劑較安全？",
+   "q": "王小姐出現產後憂鬱症，但仍希望哺餵母乳。下列那一個抗憂鬱劑較安全？",
    "o": [
     "sertraline",
     "paroxetine",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "服⽤valproic acid期間須定期監測下列項⽬，何者除外？",
+   "q": "服用valproic acid期間須定期監測下列項目，何者除外？",
    "o": [
     "complete blood count with differential",
     "platelet",
@@ -887,11 +887,11 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "王女⼠的處⽅如下：fenofibrate 100 mg qd；warfarin 5 mg qd；allopurinol 100 mg bid；meloxicam 7.5 mgqd。下列敘述何者正確？",
+   "q": "王女士的處方如下：fenofibrate 100 mg qd；warfarin 5 mg qd；allopurinol 100 mg bid；meloxicam 7.5 mgqd。下列敘述何者正確？",
    "o": [
     "fenofibrate會減少warfarin的吸收，降低warfarin的藥效",
-    "allopurinol會抑制warfarin的代謝，延⻑INR",
-    "meloxicam會增加抗凝⾎的作⽤，延⻑INR",
+    "allopurinol會抑制warfarin的代謝，延長INR",
+    "meloxicam會增加抗凝血的作用，延長INR",
     "warfarin會抑制allopurinol的代謝，降低尿酸"
    ],
    "a": 1,
@@ -901,11 +901,11 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "在bismuth subsalicylate、metronidazole、tetracycline治療組合中，會發⽣何種交互作⽤？",
+   "q": "在bismuth subsalicylate、metronidazole、tetracycline治療組合中，會發生何種交互作用？",
    "o": [
-    "複合作⽤（complexation）",
-    "發泡作⽤（evolution of gas）",
-    "⽔解作⽤（hydrolysis）",
+    "複合作用（complexation）",
+    "發泡作用（evolution of gas）",
+    "水解作用（hydrolysis）",
     "取代反應（displacement）"
    ],
    "a": 0,
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "進⾏療劑監測時，下列何者之⾎液檢體須使⽤含抗凝劑試管採集？",
+   "q": "進行療劑監測時，下列何者之血液檢體須使用含抗凝劑試管採集？",
    "o": [
     "digoxin",
     "cyclosporine",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Digoxin⽤於治療⼼臟衰竭，適當的⾎中濃度範圍為何？",
+   "q": "Digoxin用於治療心臟衰竭，適當的血中濃度範圍為何？",
    "o": [
     "0.2～0.8 μg/L",
     "0.5～1.0 ng/mL",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "王先⽣因⾎脂過⾼已服⽤atorvastatin三個⽉了，下列何者最不適合⽤來治療他的肺炎？",
+   "q": "王先生因血脂過高已服用atorvastatin三個月了，下列何者最不適合用來治療他的肺炎？",
    "o": [
     "levofloxacin",
     "erythromycin",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Cephalexin syrup仿單上說明：加入36 mL⽔可製成總體積60 mL之糖漿，濃度為25 mg/mL。若醫師處⽅每次5 mL，劑量為75 mg，則應製成總體積多少mL之糖漿？",
+   "q": "Cephalexin syrup仿單上說明：加入36 mL水可製成總體積60 mL之糖漿，濃度為25 mg/mL。若醫師處方每次5 mL，劑量為75 mg，則應製成總體積多少mL之糖漿？",
    "o": [
     "150",
     "100",
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "承上題，要配成該濃度，⼀瓶的粉末應加多少mL的⽔？",
+   "q": "承上題，要配成該濃度，一瓶的粉末應加多少mL的水？",
    "o": [
     "76",
     "40",
@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "⼀加護病房病⼈，每⽇蛋⽩質需求量為65 g。藥師在調製此病⼈之TPN時，須取20% amino acids多少mL？",
+   "q": "一加護病房病人，每日蛋白質需求量為65 g。藥師在調製此病人之TPN時，須取20% amino acids多少mL？",
    "o": [
     "32.5",
     "65",
@@ -1027,7 +1027,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "承上題，此病⼈每⽇可獲得的protein calories約為若⼲kcal？",
+   "q": "承上題，此病人每日可獲得的protein calories約為若干kcal？",
    "o": [
     "221",
     "260",
@@ -1055,12 +1055,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "承上題，上述解毒劑的正確使⽤⽅法為：",
+   "q": "承上題，上述解毒劑的正確使用方法為：",
    "o": [
     "10 mg稀釋於5 mL NS中，SC，由已存之靜脈導管或於外滲部位採多處環狀注射",
     "150 IU稀釋於5 mL NS中，SC，由已存之靜脈導管或於外滲部位採多處環狀注射",
     "1,000 mg/m2，IV，bid",
-    "共3劑：第⼀天：1,000 mg/m2，第⼆天：1,000 mg/m2，第三天：500 mg/m2，IV，qd"
+    "共3劑：第一天：1,000 mg/m2，第二天：1,000 mg/m2，第三天：500 mg/m2，IV，qd"
    ],
    "a": 3,
    "exp": "✅ (D) dexrazoxane 的外滲用法為連續三天靜脈輸注：第 1、2 天各 1,000 mg/m²，第 3 天 500 mg/m²，且須在外滲後 6 小時內開始。\n❌ (A) 此為局部皮下環狀注射的用法，非 dexrazoxane。\n❌ (B) 150 IU 皮下注射是 hyaluronidase 的用法。\n❌ (C) 每日兩次的給法不符其建議。\n📚 出處：藥品仿單；抗癌藥品外滲處理指引"
@@ -1069,7 +1069,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "謝先⽣40歲，因為感染住院，SCr 1.0 mg/dL，處⽅vancomycin 1,000 mg IV infusion over 60 minutesq12h。依序回答下列三題。Vancomycin最適當的⾕濃度為多少mg/L？",
+   "q": "謝先生40歲，因為感染住院，SCr 1.0 mg/dL，處方vancomycin 1,000 mg IV infusion over 60 minutesq12h。依序回答下列三題。Vancomycin最適當的谷濃度為多少mg/L？",
    "o": [
     "10～20",
     "5～9",
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "謝先⽣⾝⾼170 cm，體重100 kg，理想體重63 kg，預計30 mg/kg/day，每天分2次給，vancomycin每次劑量多少最為適當？",
+   "q": "謝先生身高170 cm，體重100 kg，理想體重63 kg，預計30 mg/kg/day，每天分2次給，vancomycin每次劑量多少最為適當？",
    "o": [
     "1,500 mg",
     "1,000 mg",
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不會影響謝先⽣vancomycin劑量的選擇？",
+   "q": "下列何者不會影響謝先生vancomycin劑量的選擇？",
    "o": [
     "SCr",
     "body weight",
@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "下列何者與鋰鹽併⽤時，易造成鋰鹽⾎中濃度降低？",
+   "q": "下列何者與鋰鹽併用時，易造成鋰鹽血中濃度降低？",
    "o": [
     "ibuprofen",
     "imidapril",
@@ -1125,12 +1125,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "承上題，前述藥品交互作⽤之主要機轉屬於：",
+   "q": "承上題，前述藥品交互作用之主要機轉屬於：",
    "o": [
-    "藥劑學交互作⽤",
-    "藥動學交互作⽤",
-    "藥效學交互作⽤",
-    "兩藥併⽤並無具臨床意義之交互作⽤問題"
+    "藥劑學交互作用",
+    "藥動學交互作用",
+    "藥效學交互作用",
+    "兩藥併用並無具臨床意義之交互作用問題"
    ],
    "a": 1,
    "exp": "✅ (B) 兩者的交互作用發生在腎小管的排除過程，改變的是鋰的體內濃度，屬藥動學交互作用。\n❌ (A) 藥劑學交互作用指配製時的物理化學不相容。\n❌ (C) 藥效學交互作用指作用部位的加成或拮抗，濃度不變。\n❌ (D) 此交互作用足以造成鋰療效不足，具臨床意義。\n📚 出處：Applied Therapeutics—Drug Interactions"

@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt6'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列何種菌在 MacConkey agar 生長時，呈現紅色菌落？",
+   "q": "下列何種菌在 MacConkey agar 生長時，呈現紅色菌落？",
    "o": [
     "Enterobacter cloacae",
     "Yersinia pestis",

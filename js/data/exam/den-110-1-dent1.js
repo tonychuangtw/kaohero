@@ -682,7 +682,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "有關柯佛氏纖維（von Korff's fibers）的敘述，下列何者正確？",
+   "q": "有關柯佛氏纖維（von Korff's fibers）的敘述，下列何者正確？",
    "o": [
     "形成牙本質的基質",
     "主要由type I膠原蛋白構成",

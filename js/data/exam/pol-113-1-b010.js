@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b010'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列有關犯罪恐懼感之論述，何者錯誤？",
+   "q": "下列有關犯罪恐懼感之論述，何者錯誤？",
    "o": [
     "物理環境的失序如環境髒亂、廢棄的建築等是影響犯罪被害恐懼感的因素之一",
     "「替代效應」如婦女或老人是犯罪被害恐懼感重要預測變項",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b010'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於完全的修復（fully restorative）司法？①和平圈 ②家族會議 ③被害人－加害人調解 ④社區會議",
+   "q": "下列何者屬於完全的修復（fully restorative）司法？①和平圈 ②家族會議 ③被害人－加害人調解 ④社區會議",
    "o": [
     "①②③④",
     "①②④",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b010'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "標籤理論對於政策面的影響，在美國即提出「4D 政策」，下列何者屬於此「4D 政策」？①延遲化（Delay） ②非機構化（Deinstitutionalization） ③轉向處分（Diversion） ④適正程序（Due Process）",
+   "q": "標籤理論對於政策面的影響，在美國即提出「4D 政策」，下列何者屬於此「4D 政策」？①延遲化（Delay） ②非機構化（Deinstitutionalization） ③轉向處分（Diversion） ④適正程序（Due Process）",
    "o": [
     "①②③④",
     "②③④",

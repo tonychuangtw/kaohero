@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['nut-108-2-nut2'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為禁食時，進行糖質新生作用（gluconeogenesis）之主要器官？",
+   "q": "下列何者為禁食時，進行糖質新生作用（gluconeogenesis）之主要器官？",
    "o": [
     "肝臟、腎臟",
     "肝臟、肌肉",

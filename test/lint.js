@@ -1,0 +1,45 @@
+/* 轉檔毛病檢查：test.js 每卷呼叫。每條都是站上真的出過的錯，訊息直接寫怎麼修。
+   單獨看全站（含待上架）：node test/lint.js [--all 列出每一筆] */
+// 看過原卷、確定沒錯的題：<pid>#<題號>
+const OK_SAME = new Set(('tou-104-1-d016#41 tou-103-1-d007#22 soc-107-2-s005#19 tou-103-1-l006#21 tou-109-1-l007#7 ' +
+  'phs-112-1-phs005#9 rai-108-1-raia011#2 loc-109-1-c023#20 tou-109-1-d007#49 mid-113-2-mid2#41 acc-106-1-k002#17 loc-113-1-b023#30').split(' '));
+const ns = s => (s || '').replace(/\s+/g, '');
+// 外語卷會拿「Sometimes／Some times」當選項，空格不能忽略
+const key = (s, id) => /^tou-|^\w+-\d+-1-[a-z]+00[26]#/.test(id) ? s.trim() : ns(s);
+const RULES = [
+  ['相容字', q => /[⺀-⿟豈-﫿]/.test(q.q + q.o.join('') + (q.psg || '') + (q.exp || '')),
+    '有相容區漢字，搜尋會找不到 → python3 tools/clean_compat.py --write'],
+  ['選項相同', (q, id) => !q.fig && !OK_SAME.has(id) && new Set(q.o.map(s => key(s, id))).size < q.o.length,
+    '兩個選項一模一樣 → 多半是符號或上標掉了，看原卷補字或裁圖掛 fig'],
+  ['圈號全同', q => !q.fig && /①[^②-⑳]*①[^②-⑳]*①/.test(q.q) && !/[②-⑳]/.test(q.q),
+    '圈號全變成① → PDF 字碼表壞了，用字形編號還原（CLAUDE.md「字形還原」）'],
+  ['題組引言黏選項', q => /(請依下文|請依據下文|依下文回答|回答第\s*\d+\s*題至第)/.test(q.o[q.o.length - 1] || ''),
+    '最後一個選項黏到下一題組的引言 → 切掉，文章掛到後面各題的 psg'],
+  ['頁首黏選項', q => /(代號：\s*\d{4,5}|頁次：\s*\d|全[一二三四]張)/.test(q.o.join('\n')),
+    '選項黏到頁首／頁次 → 切掉'],
+  ['如圖沒圖', q => !q.fig && /(如下圖|下圖所示|附圖所示|如附圖|如圖所示|下圖為)/.test(q.q),
+    '題幹說看圖卻沒有 fig → tools/figfill.py 從原卷裁'],
+  ['畫底線沒圖', q => !q.fig && /(밑줄 친|下線部|畫底線|劃底線|畫線部分|劃線部分)/.test(q.q) && !/[「‘㉠-㉤]|접촉|전염/.test(q.q),
+    '文字看不出底線畫在哪（題幹有引出那個詞的不算） → 裁原卷掛 fig'],
+  ['詳解提轉檔', q => /(轉檔(時[^的]|過程|毀損|受損|錯誤|瑕疵|造成|後的題)|以原卷為準|圈碼受損)/.test(q.exp || ''),
+    '詳解寫到轉檔瑕疵 → 修好題目、清掉這題 exp 重寫']
+];
+function lint(p) {
+  const out = [];
+  p.qs.forEach(q => {
+    if (!Array.isArray(q.o)) return;
+    RULES.forEach(([k, f, how]) => { if (!(q.needfig && k === '選項相同') && f(q, p.id + '#' + q.n)) out.push({ k, n: q.n, how, q }); });
+  });
+  return out;
+}
+module.exports = { lint };
+if (require.main === module) {
+  const fs = require('fs'), path = require('path'), D = path.resolve(__dirname, '../js/data/exam');
+  global.window = {};
+  fs.readdirSync(D).filter(f => f.endsWith('.js')).forEach(f => require(path.join(D, f)));
+  const c = {};
+  Object.values(window.APP_EXAM_PAPERS).forEach(p => lint(p).forEach(x => {
+    (c[x.k] = c[x.k] || []).push(p.id + '#' + x.n);
+  }));
+  Object.keys(c).forEach(k => console.log(k, c[k].length, process.argv.includes('--all') ? '\n  ' + c[k].join(' ') : c[k].slice(0, 5).join(' ')));
+}

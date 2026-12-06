@@ -23,8 +23,8 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "o": [
     "溫度",
     "溶劑",
-    "燈源波⻑",
-    "貯液管⻑度"
+    "燈源波長",
+    "貯液管長度"
    ],
    "a": 3,
    "exp": "✅ (D) 比旋光度的定義已把管長（dm）與濃度歸一化（[α]=α/(l·c)），因此貯液管長度改變不會改變比旋光度值。\n❌ (A) 溫度會影響分子構型與溶劑化，故比旋光度須註明測定溫度。\n❌ (B) 溶劑不同會改變比旋光度，須一併標示。\n❌ (C) 旋光度隨波長而變（旋光散射），故標示常用鈉 D 線。\n📚 出處：中華藥典—旋光度測定法"
@@ -33,10 +33,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "維⽣素A之含量測定中，應避免接觸者不包含下列何項？",
+   "q": "維生素A之含量測定中，應避免接觸者不包含下列何項？",
    "o": [
     "光",
-    "⽔",
+    "水",
     "空氣",
     "氧化劑"
    ],
@@ -52,7 +52,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
     "氣相層析法",
     "旋光度測定法",
     "紫外光光譜法",
-    "原⼦吸收光譜測定法"
+    "原子吸收光譜測定法"
    ],
    "a": 1,
    "exp": "✅ (B) 葡萄糖具旋光性且注射液中無其他干擾成分，藥典採旋光度測定法定量，快速又不需破壞樣品。\n❌ (A) 葡萄糖不揮發，需衍生化才能用氣相層析。\n❌ (C) 葡萄糖無明顯紫外吸收發色團。\n❌ (D) 原子吸收光譜用於金屬元素分析。\n📚 出處：中華藥典—葡萄糖注射液"
@@ -61,11 +61,11 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列液相層析－質譜（LC-MS）分析的離⼦化法中，何者最適⽤於蛋⽩質的測定？",
+   "q": "下列液相層析－質譜（LC-MS）分析的離子化法中，何者最適用於蛋白質的測定？",
    "o": [
-    "粒⼦束（particle beam）",
+    "粒子束（particle beam）",
     "熱噴灑（thermospray）",
-    "⾼速原⼦撞擊（FAB）",
+    "高速原子撞擊（FAB）",
     "電灑法（ESI）"
    ],
    "a": 3,
@@ -75,12 +75,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列藥物性質的測定中，何者不是紫外光光譜法的應⽤項⽬？",
+   "q": "下列藥物性質的測定中，何者不是紫外光光譜法的應用項目？",
    "o": [
     "pKa測定",
     "溶離速率測定",
-    "含⽔量測定",
-    "油⽔分配係數測定"
+    "含水量測定",
+    "油水分配係數測定"
    ],
    "a": 2,
    "exp": "✅ (C) 含水量測定使用卡爾費雪法或乾燥減重法，不是紫外光光譜法的應用。\n❌ (A) 由不同 pH 下吸收光譜的變化可求 pKa。\n❌ (B) 溶離度試驗常以 UV 測定溶出藥量。\n❌ (D) 兩相中藥物濃度可用 UV 測定以求分配係數。\n📚 出處：中華藥典—紫外光−可見光吸收光譜測定法"
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列何種芳香環類藥物可在鹼性環境（0.1 N NaOH）下產⽣增⾊效應（hyperchromic effect）？",
+   "q": "下列何種芳香環類藥物可在鹼性環境（0.1 N NaOH）下產生增色效應（hyperchromic effect）？",
    "o": [
     "ibuprofen",
     "amphetamine",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列各C－X（X非C）鍵結於紅外光光譜中之吸收強度由強⾄弱之排列為何？①C－O ②C－N ③C－C－H ④C－Cl",
+   "q": "下列各C－X（X非C）鍵結於紅外光光譜中之吸收強度由強至弱之排列為何？①C－O ②C－N ③C－C－H ④C－Cl",
    "o": [
     "③④②①",
     "②①④③",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "在波⻑248 nm下，hydrocortisone sodium phosphate之比吸光值A（1%, 1 cm）為333，在此波⻑下測得hydrocortisone sodium phosphate樣品溶液之吸光值為 0.666，則該溶液之濃度為何？",
+   "q": "在波長248 nm下，hydrocortisone sodium phosphate之比吸光值A（1%, 1 cm）為333，在此波長下測得hydrocortisone sodium phosphate樣品溶液之吸光值為 0.666，則該溶液之濃度為何？",
    "o": [
     "0.002 mg/1000 mL",
     "0.002 mg/100 mL",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "以⽑細管電泳法分析光學異構物pilocarpine和isopilocarpine時，下列何種背景電解質溶液可以提供最好的分離效果？",
+   "q": "以毛細管電泳法分析光學異構物pilocarpine和isopilocarpine時，下列何種背景電解質溶液可以提供最好的分離效果？",
    "o": [
     "0.1 M phosphate buffer",
     "0.1 M phosphate buffer containing 0.05 M SDS",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列何種溶劑組合最適合⽤於去除hydrocortisone軟膏之基質？",
+   "q": "下列何種溶劑組合最適合用於去除hydrocortisone軟膏之基質？",
    "o": [
     "water－chloroform",
     "water－n-butanol",
@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "type": "single",
    "q": "下列何種滴定法最適合作為chlorpromazine（MW= 318；pKa= 9.3；SolH2O= 2.55 mg/L）的定量分析法？",
    "o": [
-    "非⽔滴定法",
+    "非水滴定法",
     "沉澱滴定法",
     "酸滴定法",
     "鹼滴定法"
@@ -187,10 +187,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "有關卡爾費雪（Karl Fischer）⽔分測定法中，其試劑不包含下列何者？",
+   "q": "有關卡爾費雪（Karl Fischer）水分測定法中，其試劑不包含下列何者？",
    "o": [
     "碘化鉀",
-    "⼆氧化硫",
+    "二氧化硫",
     "吡啶",
     "甲醇"
    ],
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "在非⽔溶液滴定時，下列何者為標定過氯酸的常⽤試劑？",
+   "q": "在非水溶液滴定時，下列何者為標定過氯酸的常用試劑？",
    "o": [
     "NaOH",
     "C6H4(CO2K)CO2H",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為測定pKa值的主要⽅法？",
+   "q": "下列何者為測定pKa值的主要方法？",
    "o": [
     "沉澱滴定法",
     "錯合物滴定法",
@@ -229,10 +229,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是藥典中所使⽤之氧化劑？",
+   "q": "下列何者不是藥典中所使用之氧化劑？",
    "o": [
     "過錳酸鉀（potassium permanganate）",
-    "⼆甲亞碸（dimethyl sulfoxide）",
+    "二甲亞碸（dimethyl sulfoxide）",
     "硫酸鐵銨（ferric ammonium sulfate）",
     "硫酸鈰（ceric sulfate）"
    ],
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列何者的⽔溶液加入酚酞試劑後，溶液可轉成紅⾊？",
+   "q": "下列何者的水溶液加入酚酞試劑後，溶液可轉成紅色？",
    "o": [
     "phenobarbital",
     "lactic acid",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "易碳化物檢查法中所使⽤之比合液，係由下列那三種比⾊液所配製⽽成？①氯化亞鈷 ②氯化鐵 ③氯化亞鐵 ④氯化銅 ⑤硫酸銅",
+   "q": "易碳化物檢查法中所使用之比合液，係由下列那三種比色液所配製而成？①氯化亞鈷 ②氯化鐵 ③氯化亞鐵 ④氯化銅 ⑤硫酸銅",
    "o": [
     "①③⑤",
     "①②⑤",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "當揮發油之含量非常少時，⼀般使⽤下列何種試劑來測定醛含量？",
+   "q": "當揮發油之含量非常少時，一般使用下列何種試劑來測定醛含量？",
    "o": [
     "羥胺（hydroxylamine）",
     "氫氧化鉀",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "當進⾏chlorpromazine C17H19ClN2S（average MW = 318.9）的串聯質譜分析時，欲得到主要質譜峰位於m/z = 319，需使⽤下列何種離⼦化⽅法？",
+   "q": "當進行chlorpromazine C17H19ClN2S（average MW = 318.9）的串聯質譜分析時，欲得到主要質譜峰位於m/z = 319，需使用下列何種離子化方法？",
    "o": [
     "positive mode electrospray ionization",
     "electron impact ionization",
@@ -313,10 +313,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "核磁共振光譜學於藥物分析之應⽤，⼀般不包括下列何者？",
+   "q": "核磁共振光譜學於藥物分析之應用，一般不包括下列何者？",
    "o": [
-    "可⽤於混合物的指紋圖譜分析",
-    "可進⾏非破壞性的定量分析",
+    "可用於混合物的指紋圖譜分析",
+    "可進行非破壞性的定量分析",
     "可分辨組成異構物（constitutional isomers）之結構",
     "決定藥品之多形性"
    ],
@@ -327,10 +327,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列結構中被圈選原⼦之氫譜訊號的多重性（multiplicity）最可能為：",
+   "q": "下列結構中被圈選原子之氫譜訊號的多重性（multiplicity）最可能為：",
    "o": [
     "單峰（singlet）",
-    "⼆重峰（doublet）",
+    "二重峰（doublet）",
     "三重峰（triplet）",
     "四重峰（quartet）"
    ],
@@ -344,9 +344,9 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "q": "結構解析所需要的資訊中，下列何種最不易直接由氫核磁共振光譜中獲得？",
    "o": [
     "偶合常數",
-    "同樣環境的氫原⼦數⽬",
+    "同樣環境的氫原子數目",
     "化學位移",
-    "分⼦式"
+    "分子式"
    ],
    "a": 3,
    "exp": "✅ (D) 氫核磁共振只反映含氫環境，無法直接得知分子式（需質譜或元素分析）。\n❌ (A) 峰的裂分間距即偶合常數，可直接讀出。\n❌ (B) 積分面積比可得同環境氫的相對數目。\n❌ (C) 化學位移是氫譜最基本的直接資訊。\n📚 出處：Silverstein, Spectrometric Identification of Organic Compounds"
@@ -355,9 +355,9 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列儀器何者最適合⽤於直接分析檢品中濃度約為0.5～50 ng/mL的嗎啡代謝物？",
+   "q": "下列儀器何者最適合用於直接分析檢品中濃度約為0.5～50 ng/mL的嗎啡代謝物？",
    "o": [
-    "原⼦吸收光譜儀",
+    "原子吸收光譜儀",
     "紅外光光譜儀",
     "質譜儀",
     "紫外光光譜儀"
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "氫核磁共振光譜圖中有⼀質⼦之訊號以三重峰呈現。在 400 MHz 的磁場強度下，此三重峰的化學位移分別為 4.02、4.04 及 4.06 ppm。該質⼦旁鄰近的基團及該訊號之偶合常數為何？",
+   "q": "氫核磁共振光譜圖中有一質子之訊號以三重峰呈現。在 400 MHz 的磁場強度下，此三重峰的化學位移分別為 4.02、4.04 及 4.06 ppm。該質子旁鄰近的基團及該訊號之偶合常數為何？",
    "o": [
     "-CH3；0.02 Hz",
     "-CH2-；0.02 Hz",
@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "type": "single",
    "q": "下列有關拉曼光譜分析（Raman spectroscopy）之敘述，何者錯誤？",
    "o": [
-    "可⽤於具對稱性鍵結之結構分析",
+    "可用於具對稱性鍵結之結構分析",
     "單位為cm-1",
     "其光譜範圍相當於遠紅外光譜",
     "提供額外的指紋鑑別資訊，可互補紅外光譜"
@@ -397,12 +397,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列輻射光，其波⻑（nm）⻑短之比較，何者正確？",
+   "q": "下列輻射光，其波長（nm）長短之比較，何者正確？",
    "o": [
-    "紫外光＞紅外光＞可⾒光",
-    "可⾒光＞紫外光＞紅外光",
-    "紅外光＞可⾒光＞紫外光",
-    "紅外光＞紫外光＞可⾒光"
+    "紫外光＞紅外光＞可見光",
+    "可見光＞紫外光＞紅外光",
+    "紅外光＞可見光＞紫外光",
+    "紅外光＞紫外光＞可見光"
    ],
    "a": 2,
    "exp": "✅ (C) 波長由長到短為紅外光（>780 nm）＞可見光（400～780 nm）＞紫外光（<400 nm）。\n❌ (A) 紫外光波長最短，不可能最長。\n❌ (B) 可見光波長短於紅外光。\n❌ (D) 紫外光波長短於可見光。\n📚 出處：Skoog, Introduction to Spectrometric Methods"
@@ -411,12 +411,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "以薄層層析法進⾏橄欖油成分分析時，使⽤Keiselguhr G-liquid paraffin 為固定相，以⼄酸為展開液，下列成分何者Rf 最⼩？",
+   "q": "以薄層層析法進行橄欖油成分分析時，使用Keiselguhr G-liquid paraffin 為固定相，以乙酸為展開液，下列成分何者Rf 最小？",
    "o": [
     "油酸（C18H34O2）",
     "棕櫚酸（C16H32O2）",
     "硬脂酸（C18H36O2）",
-    "亞⿇酸（C18H30O2）"
+    "亞麻酸（C18H30O2）"
    ],
    "a": 2,
    "exp": "✅ (C) 以液態石蠟為固定相屬逆相系統，愈非極性、碳鏈飽和度愈高者保留愈強、Rf 愈小，硬脂酸（C18:0）最符合。\n❌ (A) 油酸有一個雙鍵，極性略高於硬脂酸，Rf 較大。\n❌ (B) 棕櫚酸碳鏈較短，Rf 較大。\n❌ (D) 亞麻酸有三個雙鍵，極性最高、Rf 最大。\n📚 出處：中華藥典—薄層層析法；逆相分配原理"
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "在氣相層析法中，下列局部⿇醉劑以OV-1（methylsilicone）管柱測得的I值（Kovats indices）何者最⼩？",
+   "q": "在氣相層析法中，下列局部麻醉劑以OV-1（methylsilicone）管柱測得的I值（Kovats indices）何者最小？",
    "o": [
     "benzocaine",
     "butacaine",
@@ -439,12 +439,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "固相萃取法的⼀般操作程序包括conditioning、sample loading、washing、eluting，下列敘述何者錯誤？",
+   "q": "固相萃取法的一般操作程序包括conditioning、sample loading、washing、eluting，下列敘述何者錯誤？",
    "o": [
     "conditioning為除去樣品雜質及調穩分析環境",
-    "sample loading為將樣品⽤適當溶劑溶解，並注入管柱",
-    "washing為去除⼲擾物",
-    "eluting為⽤適量體積的沖提液將待測物分離"
+    "sample loading為將樣品用適當溶劑溶解，並注入管柱",
+    "washing為去除干擾物",
+    "eluting為用適量體積的沖提液將待測物分離"
    ],
    "a": 0,
    "exp": "✅ (A) 本題選錯誤者。conditioning 的目的是潤濕、活化吸附劑並平衡管柱環境，不是去除樣品雜質（那是 washing 的工作）。\n❌ (B) sample loading 即將溶解後的樣品注入管柱，敘述正確。\n❌ (C) washing 用弱溶劑洗去干擾物。\n❌ (D) eluting 以適量沖提液把待測物洗下收集。\n📚 出處：Watson, Pharmaceutical Analysis—Solid Phase Extraction"
@@ -453,12 +453,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "相較於⼀般⾼效液相層析法（HPLC），下列何者非⽑細管電泳法（CE）的優點？",
+   "q": "相較於一般高效液相層析法（HPLC），下列何者非毛細管電泳法（CE）的優點？",
    "o": [
-    "理論板數⾼",
+    "理論板數高",
     "較環保",
     "再現性好",
-    "解析率（resolution）⾼"
+    "解析率（resolution）高"
    ],
    "a": 2,
    "exp": "✅ (C) 毛細管電泳的進樣量極小、易受管壁吸附與溫度影響，再現性通常不如 HPLC，是其缺點而非優點。\n❌ (A) 塞式流型使理論板數可達數十萬，是其優點。\n❌ (B) 溶劑用量極少，較環保。\n❌ (D) 高效率帶來高解析度。\n📚 出處：Skoog, Capillary Electrophoresis"
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "使⽤氣相層析法分析極性化合物（如醇類）時，下列何種管柱可以提供最好的選擇性？",
+   "q": "使用氣相層析法分析極性化合物（如醇類）時，下列何種管柱可以提供最好的選擇性？",
    "o": [
     "squalane",
     "Silicone OV-1",
@@ -483,10 +483,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "type": "single",
    "q": "下列何者不是超臨界流體萃取法的優點？",
    "o": [
-    "質量傳輸（mass transfer）快，萃取效率⾼",
-    "適⽤於熱不安定性化合物的萃取",
-    "可透過調整壓⼒改變萃取選擇性",
-    "適⽤的超臨界流體種類多"
+    "質量傳輸（mass transfer）快，萃取效率高",
+    "適用於熱不安定性化合物的萃取",
+    "可透過調整壓力改變萃取選擇性",
+    "適用的超臨界流體種類多"
    ],
    "a": 3,
    "exp": "✅ (D) 實用的超臨界流體種類其實很有限（以 CO2 為主，偶用 N2O、氨），這是限制而非優點。\n❌ (A) 低黏度高擴散性使質量傳輸快、萃取效率高。\n❌ (B) 臨界溫度低，適合熱不安定成分。\n❌ (C) 調整壓力（密度）即可改變溶解力與選擇性。\n📚 出處：Skoog, Supercritical Fluid Extraction"
@@ -495,12 +495,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列何離⼦最不常在電噴灑游離源（electrospray ionization）與分析物形成複合離⼦？",
+   "q": "下列何離子最不常在電噴灑游離源（electrospray ionization）與分析物形成複合離子？",
    "o": [
-    "鈣離⼦（Ca2+）",
-    "鈉離⼦（Na+)",
-    "氫離⼦（H+ ）",
-    "鉀離⼦（K+）"
+    "鈣離子（Ca2+）",
+    "鈉離子（Na+)",
+    "氫離子（H+ ）",
+    "鉀離子（K+）"
    ],
    "a": 0,
    "exp": "✅ (A) 電灑游離常見的加成離子是 H+、Na+、K+、NH4+ 等單價離子；二價的 Ca2+ 在一般 ESI 條件下最少形成複合離子。\n❌ (B) [M+Na]+ 是極常見的加成峰。\n❌ (C) [M+H]+ 是最主要的正離子。\n❌ (D) [M+K]+ 也常出現。\n📚 出處：Skoog, Mass Spectrometry—Electrospray Ionization"
@@ -509,12 +509,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "關於⾶⾏時間式質譜儀（time of flight mass analyzer）的敘述，下列何者錯誤？",
+   "q": "關於飛行時間式質譜儀（time of flight mass analyzer）的敘述，下列何者錯誤？",
    "o": [
-    "透過離⼦因 m/z 差異⽽有不同的⾶⾏時間，以分離不同 m/z 的離⼦",
-    "利⽤反射器（reflectron）增加質譜解析度",
-    "透過W型（W-configuration）可使質量解析度進⼀步增加",
-    "其分離原理為離⼦愈⼩移動愈慢"
+    "透過離子因 m/z 差異而有不同的飛行時間，以分離不同 m/z 的離子",
+    "利用反射器（reflectron）增加質譜解析度",
+    "透過W型（W-configuration）可使質量解析度進一步增加",
+    "其分離原理為離子愈小移動愈慢"
    ],
    "a": 3,
    "exp": "✅ (D) 本題選錯誤者。在相同動能下，質量小的離子速度快、飛行時間短，所以「離子愈小移動愈快」。\n❌ (A) TOF 正是依 m/z 造成的飛行時間差來分離離子。\n❌ (B) 反射器可補償初始動能分布，提高解析度。\n❌ (C) W 型飛行路徑延長飛行距離，可再提升解析度。\n📚 出處：Skoog, Mass Analyzers—Time of Flight"
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "將⽔溶液中的弱酸性物質以有機溶劑充分萃取時，應調整⽔溶液的酸鹼值（pH），該pH值與此酸性物質之pKa關係為何？",
+   "q": "將水溶液中的弱酸性物質以有機溶劑充分萃取時，應調整水溶液的酸鹼值（pH），該pH值與此酸性物質之pKa關係為何？",
    "o": [
     "＝pKa－2",
     "＝pKa＋2",
@@ -542,7 +542,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
     "降低分析物在靜相中的擴散係數",
     "降低分析時的溫度",
     "降低分析物在動相中的擴散係數",
-    "降低靜相粒⼦的⼤⼩"
+    "降低靜相粒子的大小"
    ],
    "a": 3,
    "exp": "✅ (D) 依 van Deemter 方程式，減小固定相粒徑可同時降低渦流擴散與質傳阻力，使板高變小、管柱效率提升。\n❌ (A) 分析物在靜相中的擴散係數降低會加大質傳阻力項。\n❌ (B) 降溫會減慢質量傳遞，效率下降。\n❌ (C) 動相中擴散係數降低同樣不利於質傳。\n📚 出處：Skoog, High-Performance Liquid Chromatography—van Deemter Equation"
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "於292 nm波⻑下測定固定濃度的 phenylephrine，在0.1 M NaOH及0.1 M HCl中所測得的吸光度值分別為1.5及0.4，在鹼性溶液中吸光度值之差異乃因下列何種現象產⽣？",
+   "q": "於292 nm波長下測定固定濃度的 phenylephrine，在0.1 M NaOH及0.1 M HCl中所測得的吸光度值分別為1.5及0.4，在鹼性溶液中吸光度值之差異乃因下列何種現象產生？",
    "o": [
     "hyperchromic shift",
     "hypsochromic shift",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "在基因治療的過程中，將細胞從病⼈⾝上取出，使其與基因物⼀同培養⽣⻑後再殖入⼈體的治療⽅式稱為：",
+   "q": "在基因治療的過程中，將細胞從病人身上取出，使其與基因物一同培養生長後再殖入人體的治療方式稱為：",
    "o": [
     "in-vivo",
     "ex-vivo",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列何種多醣具有抗酸⽔解之特性，並可作為懸浮劑、乳化劑及黏著劑？",
+   "q": "下列何種多醣具有抗酸水解之特性，並可作為懸浮劑、乳化劑及黏著劑？",
    "o": [
     "tragacanth",
     "acacia",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "梔⼦為清熱瀉火的中藥，其主成分geniposide是屬於何種配醣體？",
+   "q": "梔子為清熱瀉火的中藥，其主成分geniposide是屬於何種配醣體？",
    "o": [
     "單萜類",
     "倍半萜類",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列⽣藥，何者之主成分屬於C-glycoside類？",
+   "q": "下列生藥，何者之主成分屬於C-glycoside類？",
    "o": [
     "aloe",
     "frangula",
@@ -637,9 +637,9 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "type": "single",
    "q": "下列有關bufadienolides的敘述，何者錯誤？",
    "o": [
-    "分離⾃蟾蜍（toads）的內臟",
+    "分離自蟾蜍（toads）的內臟",
     "六員內酯環位在C-17上",
-    "屬於24個碳之強⼼配醣體",
+    "屬於24個碳之強心配醣體",
     "具固醇類架構"
    ],
    "a": 0,
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下列各⽣藥之⽣藥名、使⽤部位及其基原科別之配對，何者正確？",
+   "q": "下列各生藥之生藥名、使用部位及其基原科別之配對，何者正確？",
    "o": [
     "cascara sagrada－leaves－Rhamnaceae",
     "aloe－leaves－Labiatae",
@@ -663,10 +663,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀個中藥之使⽤部位為乾燥花序或果穗？",
+   "q": "下列那一個中藥之使用部位為乾燥花序或果穗？",
    "o": [
     "夏枯草",
-    "梔⼦",
+    "梔子",
     "敗醬草",
     "蒺藜"
    ],
@@ -691,11 +691,11 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Cardiac glycosides常⾒於下列何科別植物？",
+   "q": "Cardiac glycosides常見於下列何科別植物？",
    "o": [
     "菊科",
     "錦葵科",
-    "夾⽵桃科",
+    "夾竹桃科",
     "繖形科"
    ],
    "a": 2,
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Anthraquinone類成分於植物體內之⽣合成，係由下列何者頭－尾縮合（head-to-tail condensation）⽽成？",
+   "q": "Anthraquinone類成分於植物體內之生合成，係由下列何者頭－尾縮合（head-to-tail condensation）而成？",
    "o": [
     "HCOOH",
     "CH3COOH",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列何者係由myricyl alcohol與另⼀⻑鏈脂肪酸所形成之脂質？",
+   "q": "下列何者係由myricyl alcohol與另一長鏈脂肪酸所形成之脂質？",
    "o": [
     "spermaceti",
     "jojoba oil",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "下列何種天然物成分可來⾃動物性⽣藥？",
+   "q": "下列何種天然物成分可來自動物性生藥？",
    "o": [
     "bufadienolides",
     "citric acid",
@@ -789,12 +789,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列何種中藥歸類為活⾎化瘀藥且含有phthalide類成分？",
+   "q": "下列何種中藥歸類為活血化瘀藥且含有phthalide類成分？",
    "o": [
     "荊芥",
     "厚朴",
     "川芎",
-    "⽩朮"
+    "白朮"
    ],
    "a": 2,
    "exp": "✅ (C) 川芎屬活血化瘀藥，含 ligustilide、senkyunolide 等 phthalide（苯酞）類成分。\n❌ (A) 荊芥屬辛溫解表藥，主含揮發油單萜。\n❌ (B) 厚朴屬化濕藥，含厚朴酚等新木脂體。\n❌ (D) 白朮屬補氣藥，含蒼朮酮等倍半萜。\n📚 出處：中華中藥典—川芎"
@@ -803,11 +803,11 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "下列有關萜類⽣藥之敘述，何者錯誤？",
+   "q": "下列有關萜類生藥之敘述，何者錯誤？",
    "o": [
-    "洋⽢菊Matricaria recutita之使⽤部位為花",
-    "Tanacetum parthenium之使⽤部位為葉⼦",
-    "feverfew具解熱作⽤",
+    "洋甘菊Matricaria recutita之使用部位為花",
+    "Tanacetum parthenium之使用部位為葉子",
+    "feverfew具解熱作用",
     "parthenolide為雙萜類化合物"
    ],
    "a": 3,
@@ -819,9 +819,9 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "type": "single",
    "q": "下列有關黃耆之敘述，何者錯誤？",
    "o": [
-    "藥⽤部位為根部",
+    "藥用部位為根部",
     "為豆科植物",
-    "⽣藥名Astragali Radix",
+    "生藥名Astragali Radix",
     "蒙古黃耆之學名為 Astragalus membranaceus (Fisch.) Bge."
    ],
    "a": 3,
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "與Zingiberis Rhizoma屬於同⼀科之藥材為：",
+   "q": "與Zingiberis Rhizoma屬於同一科之藥材為：",
    "o": [
     "Zizyphus Fructus",
     "Turmeric",
@@ -847,10 +847,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "type": "single",
    "q": "下列單寧（tannin）之相關敘述，何者錯誤？",
    "o": [
-    "leucoanthocyanidins具抗氧化作⽤",
-    "沒食⼦⽣藥源⾃Quercus infectoria之蟲癭（gall）",
-    "五倍⼦為含有縮合型單寧類的收斂劑",
-    "⽔解型單寧經⽔解後可產⽣gallic acid或hexahydroxydiphenic acid"
+    "leucoanthocyanidins具抗氧化作用",
+    "沒食子生藥源自Quercus infectoria之蟲癭（gall）",
+    "五倍子為含有縮合型單寧類的收斂劑",
+    "水解型單寧經水解後可產生gallic acid或hexahydroxydiphenic acid"
    ],
    "a": 2,
    "exp": "✅ (C) 本題選錯誤者。五倍子含的是「水解型」單寧（沒食子單寧），不是縮合型。\n❌ (A) leucoanthocyanidins 屬原花青素類，具抗氧化作用。\n❌ (B) 沒食子生藥來自 Quercus infectoria 的蟲癭。\n❌ (D) 水解型單寧水解後產生沒食子酸或六羥基聯苯二甲酸。\n📚 出處：Trease and Evans' Pharmacognosy—Tannins"
@@ -859,12 +859,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "屬於使君⼦科並具斂肺澀腸、降火利咽及開⾳的藥物為：",
+   "q": "屬於使君子科並具斂肺澀腸、降火利咽及開音的藥物為：",
    "o": [
     "桔梗",
-    "覆盆⼦",
-    "五味⼦",
-    "訶⼦"
+    "覆盆子",
+    "五味子",
+    "訶子"
    ],
    "a": 3,
    "exp": "✅ (D) 訶子屬使君子科（Combretaceae），功能斂肺澀腸、降火利咽、開音。\n❌ (A) 桔梗屬桔梗科，宣肺祛痰排膿。\n❌ (B) 覆盆子屬薔薇科，益腎固精。\n❌ (C) 五味子屬五味子科，斂肺滋腎。\n📚 出處：中華中藥典—訶子"
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為杜仲之降⾎壓成分？",
+   "q": "下列何者為杜仲之降血壓成分？",
    "o": [
     "aucubin",
     "ulmoside",
@@ -903,10 +903,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "type": "single",
    "q": "下列有關芸香苷（rutin）之敘述，何者錯誤？",
    "o": [
-    "⽔解後產物之⼀為quercetin",
-    "⽔解後產物之⼀為rhamnose",
+    "水解後產物之一為quercetin",
+    "水解後產物之一為rhamnose",
     "有vitamin P之稱",
-    "⽔解後產物之⼀為galactose"
+    "水解後產物之一為galactose"
    ],
    "a": 3,
    "exp": "✅ (D) 本題選錯誤者。芸香苷水解得槲皮素與芸香糖（rutinose＝鼠李糖＋葡萄糖），不含半乳糖。\n❌ (A) 苷元為 quercetin，敘述正確。\n❌ (B) 糖部含鼠李糖，敘述正確。\n❌ (C) 因能降低微血管脆性而有維生素 P 之稱。\n📚 出處：Trease and Evans' Pharmacognosy—Flavonoids"
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "屬於bisphenylpropanoid衍⽣之化合物為：",
+   "q": "屬於bisphenylpropanoid衍生之化合物為：",
    "o": [
     "coumarins",
     "flavonoids",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "揮發油之芳香類化合物（aromatic compounds）是經由下列何種⽣合成路徑⽣成？",
+   "q": "揮發油之芳香類化合物（aromatic compounds）是經由下列何種生合成路徑生成？",
    "o": [
     "acetate-mevalonic acid pathway",
     "acetate-malonic acid pathway",
@@ -945,7 +945,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "type": "single",
    "q": "下列有關乳香（mastic）的敘述，何者正確？",
    "o": [
-    "是從Pistacia lentiscus L.的花穗萃取，乾燥⽽得",
+    "是從Pistacia lentiscus L.的花穗萃取，乾燥而得",
     "其主成分90%為精油",
     "其主成分之masticin可溶於酒精",
     "可作為補齲齒之填充劑"
@@ -971,12 +971,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列清熱瀉火的中藥，何者來⾃芸香科的藥材？",
+   "q": "下列清熱瀉火的中藥，何者來自芸香科的藥材？",
    "o": [
     "黃連",
     "黃柏",
-    "知⺟",
-    "梔⼦"
+    "知母",
+    "梔子"
    ],
    "a": 1,
    "exp": "✅ (B) 黃柏為芸香科黃檗屬植物的樹皮，屬清熱燥濕藥。\n❌ (A) 黃連屬毛茛科。\n❌ (C) 知母屬百合科。\n❌ (D) 梔子屬茜草科。\n📚 出處：中華中藥典—黃柏"
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為固醇類⽣物鹼？",
+   "q": "下列何者為固醇類生物鹼？",
    "o": [
     "cinchonidine",
     "caffeine",
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "麥⾓⽣物鹼成分中，下列何者屬非⽔溶性？",
+   "q": "麥角生物鹼成分中，下列何者屬非水溶性？",
    "o": [
     "ergometrine",
     "ergotamine",
@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "下列有關吳茱萸之基原科別、學名及⽣藥名之配對，何者正確？",
+   "q": "下列有關吳茱萸之基原科別、學名及生藥名之配對，何者正確？",
    "o": [
     "Sterculiaceae－Sterculia lychnophora－Sterculiae Semen",
     "Solanaceae－Lycium chinensis－Lycii Radicis Cortex",
@@ -1030,9 +1030,9 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "q": "下列有關tropane alkaloid之敘述，何者正確？",
    "o": [
     "具三環結構之化合物",
-    "由吡咯啶（pyrrolidine）與2分⼦⼄酸縮合⽽成",
+    "由吡咯啶（pyrrolidine）與2分子乙酸縮合而成",
     "主要分布於唇形科植物",
-    "其⽣合成前驅物（precursor）為⿃胺酸（ornithine）"
+    "其生合成前驅物（precursor）為鳥胺酸（ornithine）"
    ],
    "a": 3,
    "exp": "✅ (D) 莨菪烷類生物鹼由鳥胺酸（ornithine）經腐胺、N-甲基吡咯啶鎓離子途徑生合成。\n❌ (A) 莨菪烷為雙環（piperidine 與 pyrrolidine 稠合）而非三環。\n❌ (B) 縮合的是丙二酸／乙酸衍生的單位形成托品酮，敘述不精確。\n❌ (C) 主要分布於茄科（Solanaceae），不是唇形科。\n📚 出處：Trease and Evans' Pharmacognosy—Tropane Alkaloids"
@@ -1041,7 +1041,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "⽣藥calabar bean的植物基原為何？",
+   "q": "生藥calabar bean的植物基原為何？",
    "o": [
     "Strychnos ignatii",
     "Physostigma venenosum",
@@ -1055,7 +1055,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為isoquinoline類⽣物鹼？",
+   "q": "下列何者為isoquinoline類生物鹼？",
    "o": [
     "quinidine",
     "reserpine",
@@ -1069,7 +1069,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "下列何種⽣物鹼之氮原⼦不在環狀結構上？",
+   "q": "下列何種生物鹼之氮原子不在環狀結構上？",
    "o": [
     "arecoline",
     "yohimbine",
@@ -1088,7 +1088,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
     "川芎－Ligusticum chuanxiong Hort.",
     "北柴胡－Bupleurum chinense DC.",
     "黃精－Dioscorea bulbifera L.",
-    "天⿇－Gastrodia elata Bl."
+    "天麻－Gastrodia elata Bl."
    ],
    "a": 2,
    "exp": "✅ (C) 本題選錯誤者。黃精的基原為 Polygonatum sibiricum 等百合科植物；Dioscorea bulbifera 是黃藥子。\n❌ (A) 川芎基原為 Ligusticum chuanxiong，正確。\n❌ (B) 北柴胡基原為 Bupleurum chinense，正確。\n❌ (D) 天麻基原為 Gastrodia elata，正確。\n📚 出處：中華中藥典—黃精"
@@ -1115,7 +1115,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "o": [
     "敗醬草",
     "板藍根",
-    "⾦銀花",
+    "金銀花",
     "連翹"
    ],
    "a": 3,
@@ -1127,10 +1127,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "type": "single",
    "q": "下列敘述，何項錯誤？",
    "o": [
-    "毒扁豆為豆科植物，產於⻄非",
-    "毒扁豆鹼可⽤於散瞳",
-    "⾺錢⼦種⼦為盤狀",
-    "reserpine為蛇根⽊之重要成分"
+    "毒扁豆為豆科植物，產於西非",
+    "毒扁豆鹼可用於散瞳",
+    "馬錢子種子為盤狀",
+    "reserpine為蛇根木之重要成分"
    ],
    "a": 1,
    "exp": "✅ (B) 本題選錯誤者。毒扁豆鹼是膽鹼酯酶抑制劑，作用為「縮瞳」而非散瞳。\n❌ (A) 毒扁豆為豆科植物，產於西非，敘述正確。\n❌ (C) 馬錢子種子扁圓呈盤狀，敘述正確。\n❌ (D) reserpine 為蛇根木（Rauwolfia serpentina）的重要成分。\n📚 出處：Trease and Evans' Pharmacognosy—Physostigma；Rauwolfia"

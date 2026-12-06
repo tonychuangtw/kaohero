@@ -14,6 +14,7 @@
 import os, re, sys, json, hashlib, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import parse as P
+from clean_compat import fix as fix_compat
 import parse_gao as G
 
 LAB = 'ABCD'
@@ -168,7 +169,7 @@ def main():
                   'window.APP_EXAM_PAPERS = window.APP_EXAM_PAPERS || {};\n'
                   "window.APP_EXAM_PAPERS['%s'] = %s;\n") % (
                   paper['title'], len(qs), pid, json.dumps(paper, ensure_ascii=False, indent=1))
-            open(os.path.join('out', pid + '.js'), 'w', encoding='utf-8').write(js)
+            open(os.path.join('out', pid + '.js'), 'w', encoding='utf-8').write(fix_compat(js))
             done.append([pid, len(qs)])
     json.dump(reg, open(REG, 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True)
     idx = {'exam': 'teacher',

@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['soc-110-2-s001'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不屬於Skidmore, R.和Thackeray, M.歸納之社會工作的功能？",
+   "q": "下列何者不屬於Skidmore, R.和Thackeray, M.歸納之社會工作的功能？",
    "o": [
     "恢復",
     "預防",

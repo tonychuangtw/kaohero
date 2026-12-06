@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "一位 2 歲男童發燒 2 天後就診，發現有兩側急性中耳炎，給予 amoxicillin 40 mg/kg/day 治療 3 天之後， 仍然持續發燒，於是改用 amoxicillin 90 mg/kg/day，體溫隨即回復正常。下列四種細菌之中，那一種 最符合該男童中耳炎的治療反應？",
+   "q": "一位 2 歲男童發燒 2 天後就診，發現有兩側急性中耳炎，給予 amoxicillin 40 mg/kg/day 治療 3 天之後， 仍然持續發燒，於是改用 amoxicillin 90 mg/kg/day，體溫隨即回復正常。下列四種細菌之中，那一種 最符合該男童中耳炎的治療反應？",
    "o": [
     "Staphylococcus aureus",
     "Streptococcus pneumoniae",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "一位 12 歲男童因為發燒 7 天住院，血色素 11.2 g/dL，白血球 14,200/mm3，血小板 360,500/mm3，周 邊血液白血球有 37%均形似如圖所示的白血球。下列那一種感染最容易出現這種現象？",
+   "q": "一位 12 歲男童因為發燒 7 天住院，血色素 11.2 g/dL，白血球 14,200/mm3，血小板 360,500/mm3，周 邊血液白血球有 37%均形似如圖所示的白血球。下列那一種感染最容易出現這種現象？",
    "o": [
     "enterovirus",
     "Epstein-Barr virus",
@@ -48,7 +48,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "一位 4 歲男童因為發燒 4 天，前來就診，其舌頭如圖所示。下列那一種疾病最少出現這種變化？",
+   "q": "一位 4 歲男童因為發燒 4 天，前來就診，其舌頭如圖所示。下列那一種疾病最少出現這種變化？",
    "o": [
     "Kawasaki disease",
     "scarlet fever",
@@ -63,11 +63,11 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "一位 5 歲男童因為發燒 3 天、腹痛與嘔吐前來就診，就診時發現咽部稍微發紅，呼吸急促，腹部柔 軟但有廣泛性輕微壓痛。外科醫師認為可能有腹部急症而準備開刀，開刀前的例行胸部與腹部 X 光 檢查如圖所示。下列那一項是這位病童最可能的診斷？",
+   "q": "一位 5 歲男童因為發燒 3 天、腹痛與嘔吐前來就診，就診時發現咽部稍微發紅，呼吸急促，腹部柔 軟但有廣泛性輕微壓痛。外科醫師認為可能有腹部急症而準備開刀，開刀前的例行胸部與腹部 X 光 檢查如圖所示。下列那一項是這位病童最可能的診斷？",
    "o": [
-    "急性腸阻塞併發肺水腫",
+    "急性腸阻塞併發肺水腫",
     "支氣管性肺炎",
-    "腸道破裂併發全身發炎反應症候群",
+    "腸道破裂併發全身發炎反應症候群",
     "急性闌尾炎併發肺積水"
    ],
    "a": 1,
@@ -78,11 +78,11 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "一位 9 個月男嬰發燒、嘔吐、腹瀉 3 天，糞便帶有血絲與黏液，至急診所做的腹部 X 光檢查如圖所 示，下列那一項處置最不適當？",
+   "q": "一位 9 個月男嬰發燒、嘔吐、腹瀉 3 天，糞便帶有血絲與黏液，至急診所做的腹部 X 光檢查如圖所 示，下列那一項處置最不適當？",
    "o": [
     "下消化道鋇劑攝影檢查",
     "腹部超音波檢查",
-    "糞便細菌培養",
+    "糞便細菌培養",
     "可給 ceftriaxone、metronidazole、amikacin 等抗生素"
    ],
    "a": 0,
@@ -93,9 +93,9 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "如圖，此張放射線影像圖診斷為氣漏症候群之那一項？",
+   "q": "如圖，此張放射線影像圖診斷為氣漏症候群之那一項？",
    "o": [
-    "張力性氣胸（tension pneumothorax）",
+    "張力性氣胸（tension pneumothorax）",
     "心包膜積氣（pneumopericardium）",
     "中縱隔積氣（pneumomediastinum）",
     "腹膜積氣（pneumoperitonium）"
@@ -108,9 +108,9 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "一餵食母奶的足月新生兒，於 7 天大時回診，因黃疸，檢查血清膽紅素為 13 mg/dL，其出生體重 3,200 公克，現在為 3,250 公克，活力佳。下列那一項處理最適當？",
+   "q": "一餵食母奶的足月新生兒，於 7 天大時回診，因黃疸，檢查血清膽紅素為 13 mg/dL，其出生體重 3,200 公克，現在為 3,250 公克，活力佳。下列那一項處理最適當？",
    "o": [
-    "照光治療",
+    "照光治療",
     "停餵母奶",
     "繼續觀察",
     "住院檢查"
@@ -122,12 +122,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列有關陰囊水腫的敘述，何者錯誤？",
+   "q": "下列有關陰囊水腫的敘述，何者錯誤？",
    "o": [
-    "一般男嬰發生陰囊水腫的機率約為 1~2%",
+    "一般男嬰發生陰囊水腫的機率約為 1~2%",
     "新生兒陰囊水腫需要跟鼠蹊部疝氣做鑑別診斷",
-    "罹患陰囊水腫的男嬰，日後發生睪丸扭轉的機率較正常男嬰高",
-    "陰囊水腫常需要開刀治療"
+    "罹患陰囊水腫的男嬰，日後發生睪丸扭轉的機率較正常男嬰高",
+    "陰囊水腫常需要開刀治療"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤：嬰兒的「交通性陰囊水腫」大多在 1–2 歲前自行吸收，不需開刀——只有超過兩歲仍未消退、逐漸變大或合併疝氣時才手術。\n❌ (A) 正確：男嬰陰囊水腫的發生率約 1–2%。\n❌ (B) 正確：必須與腹股溝疝氣鑑別（透光試驗與能否推回）。\n❌ (C) 正確（就本題採用的說法）：鞘狀突未閉合者，睪丸固定較差，扭轉風險相對較高。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Hydrocele）。"
@@ -140,7 +140,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "o": [
     "胎頭腫塊（caput succedaneum）",
     "頭血腫（cephalohematoma）",
-    "帽狀腱膜下血腫（subgaleal hematoma）",
+    "帽狀腱膜下血腫（subgaleal hematoma）",
     "腦脊髓膜膨出（meningocele）"
    ],
    "a": 1,
@@ -150,9 +150,9 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "一位 1 個月大的男嬰被帶來門診，媽媽主訴男嬰這三天哺餵母乳後立即嘔吐，嘔吐物中無膽汁，過 去除了偶爾有輕微稀糊便外，並不曾這樣。下列何者為最適切的診斷？",
+   "q": "一位 1 個月大的男嬰被帶來門診，媽媽主訴男嬰這三天哺餵母乳後立即嘔吐，嘔吐物中無膽汁，過 去除了偶爾有輕微稀糊便外，並不曾這樣。下列何者為最適切的診斷？",
    "o": [
-    "乳糖不耐症（lactose intolerance）",
+    "乳糖不耐症（lactose intolerance）",
     "先天性巨大結腸症（Hirschsprung disease）",
     "肥厚性幽門狹窄症（hypertrophic pyloric stenosis）",
     "十二指腸閉鎖症（duodenal atresia）"
@@ -164,7 +164,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "承上題，上述男嬰之身體診查，最不可能出現的徵狀是：",
+   "q": "承上題，上述男嬰之身體診查，最不可能出現的徵狀是：",
    "o": [
     "黃疸",
     "脫水及代謝性酸中毒",
@@ -178,12 +178,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "有關添加副食品的做法，下列何者最不適切？",
+   "q": "有關添加副食品的做法，下列何者最不適切？",
    "o": [
-    "蜂蜜水可以給 1 歲以下之嬰兒補充水分及熱量",
+    "蜂蜜水可以給 1 歲以下之嬰兒補充水分及熱量",
     "嬰兒 4 至 6 個月時可添加副食品",
     "每次以只添加一種副食品為原則",
-    "米粉或麥粉可以開水或嬰兒配方奶調成糊狀，用茶匙餵食"
+    "米粉或麥粉可以開水或嬰兒配方奶調成糊狀，用茶匙餵食"
    ],
    "a": 0,
    "exp": "✅ (A) 最不適切：一歲以下嬰兒「絕對不可食用蜂蜜」——可能含肉毒桿菌孢子，嬰兒腸道菌叢未成熟，會在腸道發芽產生毒素造成嬰兒肉毒桿菌中毒。\n❌ (B) 適切：副食品建議在 4–6 個月大開始添加。\n❌ (C) 適切：一次只加一種，觀察 3–5 天以確認有無過敏。\n❌ (D) 適切：米麥粉調成糊狀以湯匙餵食，是標準的起始副食品。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Infant botulism; complementary feeding）。"
@@ -192,11 +192,11 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "一位 7 歲男孩因腹痛至急診，主訴 24 小時前出現右下腹痛，隨後發生嘔吐及輕微發燒，男孩完全無 胃口，亦無腹瀉，4 小時前腹痛擴展至全腹部且略為腫脹，身體診查發現男孩中度脫水、腸音消失、整 個腹部皆有反彈痛（rebound tenderness）。最應優先考慮的診斷為下列何者？",
+   "q": "一位 7 歲男孩因腹痛至急診，主訴 24 小時前出現右下腹痛，隨後發生嘔吐及輕微發燒，男孩完全無 胃口，亦無腹瀉，4 小時前腹痛擴展至全腹部且略為腫脹，身體診查發現男孩中度脫水、腸音消失、整 個腹部皆有反彈痛（rebound tenderness）。最應優先考慮的診斷為下列何者？",
    "o": [
     "急性腸胃炎（acute gastroenteritis）",
     "急性闌尾炎（acute appendicitis）",
-    "急性腸繫膜淋巴腺炎（acute mesenteric lymphadenitis）",
+    "急性腸繫膜淋巴腺炎（acute mesenteric lymphadenitis）",
     "急性腎盂腎炎（acute pyelonephritis）"
    ],
    "a": 1,
@@ -206,12 +206,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列有關乳糖（lactose）之消化吸收及代謝之敘述，何者正確？",
+   "q": "下列有關乳糖（lactose）之消化吸收及代謝之敘述，何者正確？",
    "o": [
-    "胰臟分泌乳糖酶（lactase）消化乳糖",
-    "成人之乳糖酶（lactase）會上升且與種族有關",
-    "乳糖不耐症會造成滲透性腹瀉（osmotic diarrhea）",
-    "半乳糖血症（galactosemia）是因攝食過量乳糖所致"
+    "胰臟分泌乳糖酶（lactase）消化乳糖",
+    "成人之乳糖酶（lactase）會上升且與種族有關",
+    "乳糖不耐症會造成滲透性腹瀉（osmotic diarrhea）",
+    "半乳糖血症（galactosemia）是因攝食過量乳糖所致"
    ],
    "a": 2,
    "exp": "✅ (C) 未被分解的乳糖留在腸腔內形成高滲透壓，把水分拉入腸道——造成「滲透性腹瀉」（禁食後即改善），同時被細菌發酵產氣而腹脹。\n❌ (A) 錯誤：乳糖酶由「小腸絨毛刷狀緣」分泌，不是胰臟。\n❌ (B) 錯誤：乳糖酶活性在斷奶後隨年齡「下降」（東亞成人的乳糖不耐比例極高），與種族有關沒錯但方向是下降。\n❌ (D) 錯誤：半乳糖血症是「先天酵素缺乏」（半乳糖-1-磷酸尿苷轉移酶）造成，不是吃太多乳糖。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Lactose intolerance; galactosemia）。"
@@ -220,12 +220,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "一位 4 歲男童最近隨母親回大陸省親，回國後他與母親均發生腹瀉及發燒現象，經醫師診斷為急性 腸胃炎。過去兩天母親注意到男童變得蒼白、疲倦，而且雙眼浮腫、尿液明顯變少。抽血檢驗發現 男童之血色素及血小板數皆降低，尿液常規檢查可見到血尿、蛋白尿。下列何者為最可能之診斷？",
+   "q": "一位 4 歲男童最近隨母親回大陸省親，回國後他與母親均發生腹瀉及發燒現象，經醫師診斷為急性 腸胃炎。過去兩天母親注意到男童變得蒼白、疲倦，而且雙眼浮腫、尿液明顯變少。抽血檢驗發現 男童之血色素及血小板數皆降低，尿液常規檢查可見到血尿、蛋白尿。下列何者為最可能之診斷？",
    "o": [
     "Henoch-Schönlein 紫斑症（Henoch-Schönlein purpura）",
     "IgA 腎炎（IgA nephropathy）",
     "鏈球菌感染後之急性腎炎（poststreptococcal glomerulonephritis）",
-    "溶血性尿毒症候群（hemolytic-uremic syndrome）"
+    "溶血性尿毒症候群（hemolytic-uremic syndrome）"
    ],
    "a": 3,
    "exp": "✅ (D) 腹瀉（可能是產志賀毒素大腸桿菌）之後出現「溶血性貧血＋血小板低下＋急性腎損傷」三聯徵——這是溶血性尿毒症候群，是兒童急性腎衰竭的重要原因。\n❌ (A) 亨-舒紫斑症會有下肢可觸摸性紫斑與關節痛，血小板正常。\n❌ (B) IgA 腎病變是上呼吸道感染同時出現的血尿，不會有溶血與血小板低下。\n❌ (C) 鏈球菌感染後腎炎在感染後 1–3 週發生，且不會有溶血性貧血與血小板低下。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Hemolytic-uremic syndrome）。"
@@ -234,12 +234,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "一位 5 歲的女童這兩週來有上眼皮浮腫、下肢水腫現象。女童過往無類似病史。尿液常規檢查發現 Protein >300 mg/dL；WBC 0-2/HPF；RBC 0-2/HPF。血清白蛋白值為 1.6 g/dL。下列相關處置或敘述，何 者錯誤？",
+   "q": "一位 5 歲的女童這兩週來有上眼皮浮腫、下肢水腫現象。女童過往無類似病史。尿液常規檢查發現 Protein >300 mg/dL；WBC 0-2/HPF；RBC 0-2/HPF。血清白蛋白值為 1.6 g/dL。下列相關處置或敘述，何 者錯誤？",
    "o": [
-    "不需先切片診斷，可直接使用類固醇治療",
-    "利尿劑有可能會增加血栓併發症（thromboemboli complication）的可能性",
-    "對類固醇抗藥性（steroid resistant）是指在使用全量類固醇 4 週後仍然無法達到緩解（remission）",
-    "對類固醇倚賴（steroid dependent）是指在類固醇改隔日劑量時或停用 28 日內復發"
+    "不需先切片診斷，可直接使用類固醇治療",
+    "利尿劑有可能會增加血栓併發症（thromboemboli complication）的可能性",
+    "對類固醇抗藥性（steroid resistant）是指在使用全量類固醇 4 週後仍然無法達到緩解（remission）",
+    "對類固醇倚賴（steroid dependent）是指在類固醇改隔日劑量時或停用 28 日內復發"
    ],
    "void": true,
    "a": 0,
@@ -249,12 +249,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "某嬰兒病房出現 4 名呼吸道細胞融合病毒（respiratory syncytial virus）的院內感染病例，下列那一項 是最有效的感染管制措施？",
+   "q": "某嬰兒病房出現 4 名呼吸道細胞融合病毒（respiratory syncytial virus）的院內感染病例，下列那一項 是最有效的感染管制措施？",
    "o": [
     "病房每天用紫外線照射一小時",
     "加強洗手",
     "所有住院嬰兒靜脈注射免疫球蛋白",
-    "嬰兒的呼吸道分泌物用漂白水消毒"
+    "嬰兒的呼吸道分泌物用漂白水消毒"
    ],
    "a": 1,
    "exp": "✅ (B) 呼吸道融合病毒主要靠「接觸傳染」（手與污染物表面）——因此「加強洗手」（並落實接觸隔離、環境清潔）是最有效也最基本的院內感染管制措施。\n❌ (A) 紫外線照射對已污染的物表與手部傳播鏈幫助有限。\n❌ (C) 免疫球蛋白（palivizumab）只用於特定高風險早產兒的預防，不會全病房施打。\n❌ (D) 消毒分泌物無法阻斷經手傳播的主要途徑。\n📚 出處：CDC Isolation Precautions；Nelson, 21st ed.（RSV: contact precautions）。"
@@ -263,12 +263,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "有關阻塞性睡眠呼吸中止症候群（obstructive sleep apnea syndrome；OSAS）之敘述，下列何者錯誤？",
+   "q": "有關阻塞性睡眠呼吸中止症候群（obstructive sleep apnea syndrome；OSAS）之敘述，下列何者錯誤？",
    "o": [
     "大部分合併打鼾（snoring）",
     "嚴重情況會導致肺高壓",
-    "清晨睡醒易有頭痛現象，乃因血中二氧化碳濃度降低所致",
-    "小孩常見主因為口腔扁桃腺及腺樣體（adenoids）肥大"
+    "清晨睡醒易有頭痛現象，乃因血中二氧化碳濃度降低所致",
+    "小孩常見主因為口腔扁桃腺及腺樣體（adenoids）肥大"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤：晨起頭痛是因為睡眠中反覆缺氧與二氧化碳「蓄積（濃度升高）」造成腦血管擴張——不是二氧化碳降低。\n❌ (A) 正確：打鼾是最常見的伴隨症狀。\n❌ (B) 正確：長期夜間低血氧造成肺血管收縮，可導致肺高壓與肺心症。\n❌ (D) 正確：兒童阻塞性睡眠呼吸中止最常見的原因是扁桃腺與腺樣體肥大（因此手術切除是主要治療）。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Obstructive sleep apnea in children）。"
@@ -277,11 +277,11 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "一位 5 歲無糖尿病病史的男孩，過去一年來反覆發生抽搐及意識不清而送來急診，每次測得血糖值皆低於 30 mg/dL。問診發現父親之朋友在每次男孩發病前均曾給予口服降血糖藥。其最適合的診斷為何？",
+   "q": "一位 5 歲無糖尿病病史的男孩，過去一年來反覆發生抽搐及意識不清而送來急診，每次測得血糖值皆低於 30 mg/dL。問診發現父親之朋友在每次男孩發病前均曾給予口服降血糖藥。其最適合的診斷為何？",
    "o": [
     "身體虐待（physical abuse）",
     "性虐待（sexual abuse）",
-    "代理孟喬森症候群（Munchausen syndrome by proxy）",
+    "代理孟喬森症候群（Munchausen syndrome by proxy）",
     "精神虐待（psychologic abuse）"
    ],
    "a": 2,
@@ -291,7 +291,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "早產兒最常見之腦出血為何？",
+   "q": "早產兒最常見之腦出血為何？",
    "o": [
     "腦室周圍原生質腦室內出血（germinal matrix intraventricular hemorrhage）",
     "腦實質出血（parenchymal hemorrhage）",
@@ -305,12 +305,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "一位 12 歲男童因為身材矮小就診，他出生時體重 3.5 公斤，最近一年身高增加 4 公分。他的父親身 高 160 公分，第二性徵發育始於 14 歲；母親身高 150 公分，初經年齡為 13 歲。此男童身體診查顯 示身高 131 公分（低於第三百分位），體重 27.5 公斤（第十百分位），左右睪丸均為 4 毫升，無陰 毛發育，此外未發現其他身體檢查異常。骨齡檢查結果為 11 歲 6 個月，血清 IGF-I 值為 200 ng/mL （正常值 140-400 ng/mL）。此男童最可能的診斷為：",
+   "q": "一位 12 歲男童因為身材矮小就診，他出生時體重 3.5 公斤，最近一年身高增加 4 公分。他的父親身 高 160 公分，第二性徵發育始於 14 歲；母親身高 150 公分，初經年齡為 13 歲。此男童身體診查顯 示身高 131 公分（低於第三百分位），體重 27.5 公斤（第十百分位），左右睪丸均為 4 毫升，無陰 毛發育，此外未發現其他身體檢查異常。骨齡檢查結果為 11 歲 6 個月，血清 IGF-I 值為 200 ng/mL （正常值 140-400 ng/mL）。此男童最可能的診斷為：",
    "o": [
     "家族性身材矮小（familial short stature）",
     "腦垂體低能症（hypopituitarism）",
     "體質性生長遲緩（constitutional growth delay）",
-    "營養不良（malnutrition）"
+    "營養不良（malnutrition）"
    ],
    "a": 0,
    "exp": "✅ (A) 父母身高都矮（父 160、母 150，中親身高偏低）、生長速率正常（一年 4 公分）、骨齡「與實際年齡相符」（11 歲半 vs 12 歲）、類胰島素生長因子正常——這是家族性身材矮小。\n❌ (B) 腦垂體低能症的生長速率會明顯減慢且類胰島素生長因子偏低。\n❌ (C) 體質性生長遲緩的關鍵特徵是「骨齡明顯落後於實際年齡」（本例只差半年），且父母常有晚發育史（本例父親 14 歲才發育，屬部分符合，但骨齡不落後是決定性的鑑別）。\n❌ (D) 營養不良會先影響體重再影響身高，且體重百分位會低於身高。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Familial short stature vs constitutional delay）。"
@@ -319,12 +319,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是 McCune-Albright syndrome 的疾病特徵？",
+   "q": "下列何者不是 McCune-Albright syndrome 的疾病特徵？",
    "o": [
     "皮膚有乳咖啡色斑（café-au-lait spot）",
-    "多骨的纖維性發育不良（polyostotic fibrous dysplasia）",
-    "GnRH 刺激試驗呈青春期反應（pubertal response）",
-    "再發性卵巢濾泡（recurrent ovarian cyst）"
+    "多骨的纖維性發育不良（polyostotic fibrous dysplasia）",
+    "GnRH 刺激試驗呈青春期反應（pubertal response）",
+    "再發性卵巢濾泡（recurrent ovarian cyst）"
    ],
    "a": 2,
    "exp": "✅ (C) 不是特徵：麥庫恩-奧布萊特症候群的性早熟屬「周邊型（非促性腺激素依賴）」——卵巢自主分泌雌激素，因此促性腺激素釋放素刺激試驗呈「前青春期反應」（不會被刺激起來）。\n❌ (A) 是特徵：邊緣不規則的咖啡牛奶斑。\n❌ (B) 是特徵：多骨性纖維性發育不良。\n❌ (D) 是特徵：反覆出現的自主性卵巢濾泡囊腫，是雌激素的來源。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（McCune-Albright syndrome）。"
@@ -333,10 +333,10 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "一位 15 歲女孩來到門診，主訴發燒 3 週、體重減輕、全身倦怠，身體診查發現雙側臉頰紅斑。在懷 疑 systemic lupus erythematosus 情形下，下列何種檢查結果符合美國風濕病學院（ACR）公布的十一 項診斷準則之一？",
+   "q": "一位 15 歲女孩來到門診，主訴發燒 3 週、體重減輕、全身倦怠，身體診查發現雙側臉頰紅斑。在懷 疑 systemic lupus erythematosus 情形下，下列何種檢查結果符合美國風濕病學院（ACR）公布的十一 項診斷準則之一？",
    "o": [
-    "淋巴球 2200/mm3",
-    "24 小時肌酐廓清率（creatinine clearance rate）45 ml/min/1.73 m2",
+    "淋巴球 2200/mm3",
+    "24 小時肌酐廓清率（creatinine clearance rate）45 ml/min/1.73 m2",
     "positive anticardiolipin IgG and IgM",
     "補體 C3：60 mg/dL, C4：9.87 mg/dL"
    ],
@@ -347,12 +347,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "有關全身性幼年型類風溼性關節炎（systemic-onset juvenile idiopathic arthritis）的臨床表現，何者最少見？",
+   "q": "有關全身性幼年型類風溼性關節炎（systemic-onset juvenile idiopathic arthritis）的臨床表現，何者最少見？",
    "o": [
     "通常會合併發燒",
     "出現鮭魚色（salmon-colored）的皮疹",
     "會有 Gottron 徵象",
-    "可能出現心包膜積水的症狀"
+    "可能出現心包膜積水的症狀"
    ],
    "a": 2,
    "exp": "✅ (C) 最少見：高特隆徵象（指關節背側的紫紅色丘疹）是「皮肌炎」的特徵性皮膚表現，不是全身型幼年特發性關節炎。\n❌ (A) 常見：每日弛張高燒是診斷的必要條件。\n❌ (B) 常見：發燒時出現、退燒即消的鮭魚色斑疹（Still 疹）。\n❌ (D) 常見：漿膜炎（心包膜積水、肋膜積水）是支持性特徵之一。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Systemic JIA）。"
@@ -361,12 +361,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "媽媽帶一位 6 歲小朋友至門診求診，主訴疲倦合併腹痛，身體診查發現下肢有紫紅色之皮疹，眼瞼 及陰囊水腫。下列敘述何者錯誤？",
+   "q": "媽媽帶一位 6 歲小朋友至門診求診，主訴疲倦合併腹痛，身體診查發現下肢有紫紅色之皮疹，眼瞼 及陰囊水腫。下列敘述何者錯誤？",
    "o": [
-    "皮疹可能持續數天至數週",
-    "部分病童會合併關節痛，以膝及踝關節最為常見",
-    "約 25%至 50%的病童會有血尿或蛋白尿，需定期追蹤尿液檢查",
-    "常見血小板低下及 IgA 升高"
+    "皮疹可能持續數天至數週",
+    "部分病童會合併關節痛，以膝及踝關節最為常見",
+    "約 25%至 50%的病童會有血尿或蛋白尿，需定期追蹤尿液檢查",
+    "常見血小板低下及 IgA 升高"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤：亨-舒紫斑症（IgA 血管炎）的血小板是「正常或上升」——這正是它與血小板低下性紫斑的關鍵鑑別（紫斑是血管炎造成，不是血小板不足）。血清 IgA 上升約見於半數病人，這部分敘述無誤。\n❌ (A) 正確：可觸摸性紫斑可持續數天至數週並反覆出現。\n❌ (B) 正確：關節痛以膝、踝關節最常見。\n❌ (C) 正確：約有 25–50% 出現腎臟侵犯，需長期追蹤尿液。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（IgA vasculitis / HSP）。"
@@ -375,7 +375,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "一位 7 歲大的男孩因近一個月來臉色蒼白、腹脹、活動力較差到門診求診，血液常規檢查結果如 下：WBC：20,000/mm3、segment 2%、lymphocyte 25%、blast cell 72%、RBC：2.30 × 106/mm3、 Hb：6.0 g/dL、血小板：10,000/mm3。身體診查發現肝臟及脾臟有腫大現象，骨髓 blast cell 檢查顯示 early pre-B cell 及 CD10 陽性(+)，CD33 及 CD13 陰性(-)，脊髓液及染色體檢查無特殊異常。依照目 前的治療結果，預期此男孩 5 年存活率約為：",
+   "q": "一位 7 歲大的男孩因近一個月來臉色蒼白、腹脹、活動力較差到門診求診，血液常規檢查結果如 下：WBC：20,000/mm3、segment 2%、lymphocyte 25%、blast cell 72%、RBC：2.30 × 106/mm3、 Hb：6.0 g/dL、血小板：10,000/mm3。身體診查發現肝臟及脾臟有腫大現象，骨髓 blast cell 檢查顯示 early pre-B cell 及 CD10 陽性(+)，CD33 及 CD13 陰性(-)，脊髓液及染色體檢查無特殊異常。依照目 前的治療結果，預期此男孩 5 年存活率約為：",
    "o": [
     "小於 30%",
     "40%~50%",
@@ -389,12 +389,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "一位 5 歲罹患重型β型海洋性貧血症（β-thalassemia major）的孩童，下列處置那一項較不適當？",
+   "q": "一位 5 歲罹患重型β型海洋性貧血症（β-thalassemia major）的孩童，下列處置那一項較不適當？",
    "o": [
     "使用減白血球之濃縮紅血球輸血",
     "最好在血色素為 9.5-10.5 g/dL 時，給予輸血",
-    "立即切除脾臟",
-    "需給予排鐵劑治療"
+    "立即切除脾臟",
+    "需給予排鐵劑治療"
    ],
    "a": 2,
    "exp": "✅ (C) 較不適當：脾臟切除只在「輸血需求明顯增加（每年超過每公斤 200–250 毫升）或有脾功能亢進」時才考慮，且應盡量延到 5 歲以後——不會一診斷就立即切除（切脾會大幅增加莢膜菌敗血症風險）。\n❌ (A) 適當：減除白血球的紅血球可減少輸血反應與同種免疫。\n❌ (B) 適當：維持血色素在 9.5–10.5 以上可抑制無效造血與骨骼變形。\n❌ (D) 適當：長期輸血必然造成鐵質沉積，需排鐵治療。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Thalassemia major: management）。"
@@ -403,12 +403,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列何者與兒童急性白血病的預後關係最小？",
+   "q": "下列何者與兒童急性白血病的預後關係最小？",
    "o": [
     "特殊染色體型",
     "有無肝臟及脾臟腫大",
     "有無侵犯中樞神經系統",
-    "對初步化療的反應"
+    "對初步化療的反應"
    ],
    "a": 1,
    "exp": "✅ (B) 關係最小：肝脾腫大只反映腫瘤負荷，對預後的預測力遠不如細胞遺傳學、中樞侵犯與治療反應。\n❌ (A) 關係大：特定染色體變異（如費城染色體、MLL 重組）是重要的預後分層依據。\n❌ (C) 關係大：中樞神經侵犯屬高風險。\n❌ (D) 關係大：誘導治療後的「微量殘存疾病」是目前最強的預後指標。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（ALL: prognostic factors）。"
@@ -417,7 +417,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "兒童心律不整病人如果需要用到連續 3 次電擊去顫術（defibrillation）時，建議之電擊量分別為多少 J/kg？",
+   "q": "兒童心律不整病人如果需要用到連續 3 次電擊去顫術（defibrillation）時，建議之電擊量分別為多少 J/kg？",
    "o": [
     "2, 2-4, 4",
     "2, 4, 8",
@@ -432,7 +432,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列何種先天性心臟病兒出生後，若開放性動脈導管閉鎖，就可能有致命的危險？ ①肺動脈閉鎖合併心室中隔缺損（pulmonary atresia with ventricular septal defect） ②主動脈弓截斷（interrupted aortic arch） ③左心發育不全症（hypoplastic left heart syndrome） ④心室中隔缺損（ventricular septal defect）",
+   "q": "下列何種先天性心臟病兒出生後，若開放性動脈導管閉鎖，就可能有致命的危險？ ①肺動脈閉鎖合併心室中隔缺損（pulmonary atresia with ventricular septal defect） ②主動脈弓截斷（interrupted aortic arch） ③左心發育不全症（hypoplastic left heart syndrome） ④心室中隔缺損（ventricular septal defect）",
    "o": [
     "①②③",
     "②③④",
@@ -446,7 +446,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "一位 3 個月大男嬰，媽媽主訴男嬰餵食不良（poor feeding）及蒼白（pallor）盜汗（cold sweating）， 身體診查發現心跳 260 次/分，血壓 76/40 mmHg，最可能診斷為何？",
+   "q": "一位 3 個月大男嬰，媽媽主訴男嬰餵食不良（poor feeding）及蒼白（pallor）盜汗（cold sweating）， 身體診查發現心跳 260 次/分，血壓 76/40 mmHg，最可能診斷為何？",
    "o": [
     "發高燒（high fever）",
     "敗血症（sepsis）",
@@ -460,11 +460,11 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "目前臺灣的新生兒篩檢已經全面性使用串聯質譜儀篩檢，分析胺基酸以及 acylcarnitines。後者包括長 鏈的脂肪酸 carnitine 複合物，以及短鏈的有機酸 carnitine 複合物。下列那一項疾病不在篩檢的範圍 內？",
+   "q": "目前臺灣的新生兒篩檢已經全面性使用串聯質譜儀篩檢，分析胺基酸以及 acylcarnitines。後者包括長 鏈的脂肪酸 carnitine 複合物，以及短鏈的有機酸 carnitine 複合物。下列那一項疾病不在篩檢的範圍 內？",
    "o": [
-    "苯酮尿症（phenylketonuria）",
-    "黑尿症（alkaptonuria）",
-    "楓糖尿症（maple syrup urine disease）",
+    "苯酮尿症（phenylketonuria）",
+    "黑尿症（alkaptonuria）",
+    "楓糖尿症（maple syrup urine disease）",
     "甲基丙二酸血症（methylmalonic acidemia）"
    ],
    "a": 1,
@@ -474,7 +474,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下 列 那 些 先 天 性 代 謝 疾 病 ， 病 人 身 體 及 尿 液 容 易 有 特 殊 的 味 道 產 生 ？ ① isovaleric acidemia ②galactosemia ③maple syrup urine disease ④methylmalonic acidemia",
+   "q": "下 列 那 些 先 天 性 代 謝 疾 病 ， 病 人 身 體 及 尿 液 容 易 有 特 殊 的 味 道 產 生 ？ ① isovaleric acidemia ②galactosemia ③maple syrup urine disease ④methylmalonic acidemia",
    "o": [
     "①②",
     "①③",
@@ -488,12 +488,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列關於蕁麻疹（urticaria）的敘述，何者錯誤？",
+   "q": "下列關於蕁麻疹（urticaria）的敘述，何者錯誤？",
    "o": [
     "個別病灶通常在 24 小時內會消失，但可能會有新的病灶產生",
-    "dermographism 是因機械刺激造成 mast cell degranulation 而產生皮膚浮腫",
-    "急性和慢性蕁麻疹的定義，臨床上以是否持續 6 個月當分界",
-    "陽光或冷熱刺激亦可能會造成蕁麻疹"
+    "dermographism 是因機械刺激造成 mast cell degranulation 而產生皮膚浮腫",
+    "急性和慢性蕁麻疹的定義，臨床上以是否持續 6 個月當分界",
+    "陽光或冷熱刺激亦可能會造成蕁麻疹"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤：急性與慢性蕁麻疹的分界是「6 週」，不是 6 個月。\n❌ (A) 正確：單一風疹塊在 24 小時內消退是蕁麻疹的定義特徵（超過 24 小時要懷疑蕁麻疹性血管炎）。\n❌ (B) 正確：皮膚劃紋症是機械刺激造成肥大細胞去顆粒。\n❌ (D) 正確：日光性、冷因性與膽鹼性（熱、運動）蕁麻疹都屬物理性蕁麻疹。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Urticaria: classification）。"
@@ -502,12 +502,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "一位 30 歲年輕女性被診斷患有鏈球菌（Streptococcus）咽喉炎，數日後在兩小腿脛前，出現數顆壓 痛的紅色結節，下列敘述何者錯誤？",
+   "q": "一位 30 歲年輕女性被診斷患有鏈球菌（Streptococcus）咽喉炎，數日後在兩小腿脛前，出現數顆壓 痛的紅色結節，下列敘述何者錯誤？",
    "o": [
     "依照病史，需考慮結節性紅斑（erythema nodosum）",
-    "皮膚病灶通常不會產生潰瘍",
+    "皮膚病灶通常不會產生潰瘍",
     "發炎細胞的浸潤主要發生在皮下脂肪組織，以 lobular panniculitis 為主",
-    "除治療咽喉炎外，應臥床休息並考慮使用 NSAIDs 治療"
+    "除治療咽喉炎外，應臥床休息並考慮使用 NSAIDs 治療"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤：結節性紅斑的病理是「間隔性脂膜炎」（發炎集中在脂肪小葉「之間」的結締組織間隔），不是小葉性脂膜炎。\n❌ (A) 正確：鏈球菌感染是結節性紅斑最常見的誘因之一。\n❌ (B) 正確：病灶是深部的壓痛紅色結節，「不會潰瘍」，癒後不留疤（會像瘀青般變色）。\n❌ (D) 正確：治療誘因並臥床休息、抬高下肢，加上非類固醇消炎藥。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Erythema nodosum: septal panniculitis）。"
@@ -516,7 +516,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "一位 35 歲的男性病人到皮膚科就診，主訴每年夏天身上都會出現白色與棕色皮疹（如圖），KOH 鏡檢發現“spaghetti and meatballs＂，則此病人最可能罹患：",
+   "q": "一位 35 歲的男性病人到皮膚科就診，主訴每年夏天身上都會出現白色與棕色皮疹（如圖），KOH 鏡檢發現“spaghetti and meatballs＂，則此病人最可能罹患：",
    "o": [
     "玫瑰糠疹（pityriasis rosea）",
     "變色糠疹（pityriasis versicolor）",
@@ -531,7 +531,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "一位 28 歲 AIDS 患者，主訴為大腿內側突然出現數顆 2-4 mm 的丘疹，其中心具有 umbilication 的現 象。其皮膚切片如圖示，最可能的診斷是：",
+   "q": "一位 28 歲 AIDS 患者，主訴為大腿內側突然出現數顆 2-4 mm 的丘疹，其中心具有 umbilication 的現 象。其皮膚切片如圖示，最可能的診斷是：",
    "o": [
     "尋常疣（verruca vulgaris）",
     "扁平疣（verruca plana）",
@@ -546,7 +546,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "一位 70 歲男性，因為淋巴瘤接受了三次的 CHOP 化學治療，最近二至三週在四肢陸續出現暗紅至暗 紫色的丘疹及斑塊，皮膚切片檢查如圖示，此病患最可能的診斷為何？",
+   "q": "一位 70 歲男性，因為淋巴瘤接受了三次的 CHOP 化學治療，最近二至三週在四肢陸續出現暗紅至暗 紫色的丘疹及斑塊，皮膚切片檢查如圖示，此病患最可能的診斷為何？",
    "o": [
     "化膿性肉芽腫（pyogenic granuloma）",
     "纖維肉瘤（fibrosarcoma）",
@@ -561,12 +561,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "承上題，那一種病毒的 DNA fragments 可以在上述切片檢體中發現？",
+   "q": "承上題，那一種病毒的 DNA fragments 可以在上述切片檢體中發現？",
    "o": [
-    "人類疱疹病毒第三型（human herpesvirus 3）",
-    "人類疱疹病毒第六型（human herpesvirus 6）",
-    "人類疱疹病毒第七型（human herpesvirus 7）",
-    "人類疱疹病毒第八型（human herpesvirus 8）"
+    "人類疱疹病毒第三型（human herpesvirus 3）",
+    "人類疱疹病毒第六型（human herpesvirus 6）",
+    "人類疱疹病毒第七型（human herpesvirus 7）",
+    "人類疱疹病毒第八型（human herpesvirus 8）"
    ],
    "a": 3,
    "exp": "✅ (D) 卡波西氏肉瘤的致病原是「第八型人類疱疹病毒」（又稱卡波西氏肉瘤相關疱疹病毒），可在病灶組織中偵測到其去氧核糖核酸。\n❌ (A) 第三型是水痘帶狀疱疹病毒。\n❌ (B) 第六型造成嬰兒玫瑰疹。\n❌ (C) 第七型同樣與玫瑰疹相關。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（HHV-8 and Kaposi sarcoma）。",
@@ -576,12 +576,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "有關圓禿（alopecia areata），下列敘述何者錯誤？",
+   "q": "有關圓禿（alopecia areata），下列敘述何者錯誤？",
    "o": [
-    "大多無其他症狀",
-    "可能導致所有的頭髮脫落，稱 alopecia totalis",
-    "可能導致全身所有的毛髮脫落，稱 alopecia universalis",
-    "圓禿多數預後差，掉髮無法復原"
+    "大多無其他症狀",
+    "可能導致所有的頭髮脫落，稱 alopecia totalis",
+    "可能導致全身所有的毛髮脫落，稱 alopecia universalis",
+    "圓禿多數預後差，掉髮無法復原"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤：圓禿的預後大多「良好」——單一、範圍小的病灶約有八成在一年內自行長回；只有廣泛型、全禿或早發、合併指甲變化者預後較差。\n❌ (A) 正確：病灶通常無痛無癢，多是無意間發現。\n❌ (B) 正確：整個頭皮的頭髮全掉稱為全頭禿。\n❌ (C) 正確：全身毛髮（含眉毛、睫毛、體毛）都掉稱為全身禿。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Alopecia areata: prognosis）。"
@@ -590,12 +590,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "有關全身性紅斑狼瘡（systemic lupus erythematosus），下列敘述何者錯誤？",
+   "q": "有關全身性紅斑狼瘡（systemic lupus erythematosus），下列敘述何者錯誤？",
    "o": [
-    "女性多於男性",
+    "女性多於男性",
     "臉上多有蝴蝶斑（butterfly rash）",
     "血清抗核抗體（antinuclear antibody）為陽性",
-    "應多曬太陽，以強化免疫力"
+    "應多曬太陽，以強化免疫力"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤：紅斑性狼瘡病人有「光敏感」——紫外線會誘發皮疹並使全身病情惡化，因此必須嚴格防曬（陽光不會強化免疫力，這個說法在自體免疫疾病上更是有害）。\n❌ (A) 正確：女男比約 9:1，好發於育齡女性。\n❌ (B) 正確：跨越鼻樑、不侵犯鼻唇溝的蝴蝶斑是典型表現。\n❌ (C) 正確：抗核抗體陽性率接近 100%，是篩檢的第一步。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（SLE: photosensitivity）。"
@@ -604,12 +604,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之皮疹，下列敘述何者正確？",
+   "q": "如圖所示之皮疹，下列敘述何者正確？",
    "o": [
     "通常先發生濕疹樣病變",
     "其發生與陽光照射、懷孕或口服避孕藥有關",
-    "通常伴有肝功能異常",
-    "紅寶石雷射治療是最佳處置"
+    "通常伴有肝功能異常",
+    "紅寶石雷射治療是最佳處置"
    ],
    "a": 1,
    "exp": "✅ (B) 圖中是雙頰對稱的褐色色素斑（肝斑／黑斑）——其發生與「紫外線曝曬、懷孕與口服避孕藥」（女性荷爾蒙）密切相關，因此又稱孕斑。\n❌ (A) 錯誤：它不會先出現濕疹樣病變（那是發炎後色素沉著的過程）。\n❌ (C) 錯誤：中文俗稱「肝斑」只是形容顏色像肝臟，與肝功能完全無關。\n❌ (D) 錯誤：治療首重防曬與外用退斑藥（對苯二酚、A 酸）；紅寶石雷射反而容易造成反黑而不建議。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Melasma）。",
@@ -619,12 +619,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "某一中年男性患者，口唇有多發性褐黑色斑點，且肛門周圍有類似之色素斑，其父親與女兒亦有類 似之病灶。以下敘述何者錯誤？",
+   "q": "某一中年男性患者，口唇有多發性褐黑色斑點，且肛門周圍有類似之色素斑，其父親與女兒亦有類 似之病灶。以下敘述何者錯誤？",
    "o": [
     "腸胃道內視鏡為必要之檢查",
     "此症患者較常合併腸胃道息肉（polyps）",
-    "若有合併腸胃道息肉，80%以上會轉變為惡性",
-    "此症唇部之色素病灶不易轉變為惡性腫瘤"
+    "若有合併腸胃道息肉，80%以上會轉變為惡性",
+    "此症唇部之色素病灶不易轉變為惡性腫瘤"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤：波茲-耶格症候群的息肉是「錯構瘤」，本身惡性變化率低——真正的問題是病人終身罹患各種癌症（大腸、胰臟、乳房、卵巢、睪丸）的風險升高（約 40–90%），不是那些息肉有八成會癌變。\n❌ (A) 正確：必須做上下消化道內視鏡追蹤息肉並處理出血與腸套疊。\n❌ (B) 正確：本症的定義就是黏膜皮膚色素斑合併腸胃道錯構瘤性息肉。\n❌ (D) 正確：唇部的色素斑是良性的，不會惡性化。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Peutz-Jeghers syndrome）。"
@@ -633,12 +633,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "一新生女嬰，因出生時全身被羊皮紙般的薄膜披覆（collodion membrane）而照會皮膚科。身體診查 除了眼瞼輕微外翻（ectropion）外，口腔黏膜、頭髮及指甲為正常。經二週的皮膚照護，薄膜逐漸脫 落，但患者開始在全身長出許多厚、粗、黑棕色的皮屑，伴隨手腳掌角化。經基因突變分析發現在 TGM1（transglutaminase 1）基因有一 compound heterozygous missense 的突變。此患者最可能罹患下 列何種疾病？",
+   "q": "一新生女嬰，因出生時全身被羊皮紙般的薄膜披覆（collodion membrane）而照會皮膚科。身體診查 除了眼瞼輕微外翻（ectropion）外，口腔黏膜、頭髮及指甲為正常。經二週的皮膚照護，薄膜逐漸脫 落，但患者開始在全身長出許多厚、粗、黑棕色的皮屑，伴隨手腳掌角化。經基因突變分析發現在 TGM1（transglutaminase 1）基因有一 compound heterozygous missense 的突變。此患者最可能罹患下 列何種疾病？",
    "o": [
-    "表皮溶解性過度角化症（epidermolytic hyperkeratosis）",
-    "旋線狀魚鱗癬（ichthyosis linearis circumflexa）",
-    "尋常性魚鱗癬（ichthyosis vulgaris）",
-    "體染色體隱性遺傳層狀魚鱗癬（autosomal recessive lamellar ichthyosis）"
+    "表皮溶解性過度角化症（epidermolytic hyperkeratosis）",
+    "旋線狀魚鱗癬（ichthyosis linearis circumflexa）",
+    "尋常性魚鱗癬（ichthyosis vulgaris）",
+    "體染色體隱性遺傳層狀魚鱗癬（autosomal recessive lamellar ichthyosis）"
    ],
    "a": 3,
    "exp": "✅ (D) 出生時的膠樣嬰兒膜、之後轉為大片深色板狀鱗屑並合併眼瞼外翻與掌蹠角化，加上「TGM1 基因」的複合異型合子突變——這是體染色體隱性遺傳的層狀魚鱗癬。\n❌ (A) 表皮溶解性過度角化症是 KRT1／KRT10 突變，出生時以水疱與糜爛表現。\n❌ (B) 旋線狀魚鱗癬屬內瑟頓症候群（SPINK5 突變），有竹節狀髮幹與過敏體質。\n❌ (C) 尋常性魚鱗癬（絲聚蛋白突變）通常出生時正常，之後出現細小白色鱗屑且屈側倖免。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Lamellar ichthyosis）。"
@@ -647,12 +647,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "一男性病患，自出生起，手掌及腳掌漸次全面角化，邊緣有紅色（如圖），不具癢感。其父也有同 樣的皮膚病變。皮屑 KOH 鏡檢為陰性，最可能的診斷是：",
+   "q": "一男性病患，自出生起，手掌及腳掌漸次全面角化，邊緣有紅色（如圖），不具癢感。其父也有同 樣的皮膚病變。皮屑 KOH 鏡檢為陰性，最可能的診斷是：",
    "o": [
     "足癬（tinea pedis）",
     "掌蹠角化症（palmoplantar keratodermas）",
     "汗疱疹（pompholyx）",
-    "異位性皮膚炎（atopic dermatitis）"
+    "異位性皮膚炎（atopic dermatitis）"
    ],
    "a": 1,
    "exp": "✅ (B) 自出生起、全掌與全蹠瀰漫性角化增厚且邊緣有紅暈、無癢感、父親也有相同表現、黴菌鏡檢陰性——這是遺傳性（體染色體顯性）掌蹠角化症。\n❌ (A) 足癬的氫氧化鉀鏡檢會看到菌絲，且不會自出生就有、也不會遺傳。\n❌ (C) 汗疱疹是反覆發作的深在性小水疱並伴劇癢。\n❌ (D) 異位性皮膚炎有劇癢與屈側濕疹，且不會是全掌均勻角化。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Palmoplantar keratoderma）。",
@@ -662,7 +662,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "一位 40 歲女性，突發頭痛、暈眩至急診，腦部磁振造影顯示有右側延腦外側梗塞（right lateral medullary infarction），病人會有下列那些症狀表現？ ① 右側肢體的痛感下降 ② 右側臉的痛感下 降 ③ 右側肢體失調（dysmetria） ④ 右側肢體無力",
+   "q": "一位 40 歲女性，突發頭痛、暈眩至急診，腦部磁振造影顯示有右側延腦外側梗塞（right lateral medullary infarction），病人會有下列那些症狀表現？ ① 右側肢體的痛感下降 ② 右側臉的痛感下 降 ③ 右側肢體失調（dysmetria） ④ 右側肢體無力",
    "o": [
     "①③",
     "②④",
@@ -676,7 +676,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "一位 78 歲老先生，二週前下車時，不慎頭部撞到車門，近日感覺右側肢體力量變差，最可能的診斷 為：",
+   "q": "一位 78 歲老先生，二週前下車時，不慎頭部撞到車門，近日感覺右側肢體力量變差，最可能的診斷 為：",
    "o": [
     "硬腦膜上腔出血（epidural hematoma）",
     "硬腦膜下腔出血（subdural hematoma）",
@@ -690,12 +690,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "腦內動脈二氧化碳（CO2）濃度上升時，腦內血管及血流變化為何？",
+   "q": "腦內動脈二氧化碳（CO2）濃度上升時，腦內血管及血流變化為何？",
    "o": [
-    "微動脈（arterioles）擴張，血流量不變",
-    "微動脈（arterioles）擴張，血流量上升",
-    "微動脈（arterioles）收縮，血流量下降",
-    "微動脈（arterioles）收縮，血流量不變"
+    "微動脈（arterioles）擴張，血流量不變",
+    "微動脈（arterioles）擴張，血流量上升",
+    "微動脈（arterioles）收縮，血流量下降",
+    "微動脈（arterioles）收縮，血流量不變"
    ],
    "a": 1,
    "exp": "✅ (B) 二氧化碳是最強的腦血管擴張因子——濃度上升使腦微動脈「擴張」、腦血流量「增加」（因此過度換氣降低二氧化碳可用來緊急降腦壓）。\n❌ (A) 血管擴張必然伴隨血流增加。\n❌ (C) 血管收縮是二氧化碳「下降」時的反應。\n❌ (D) 方向完全相反。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed.（Cerebral blood flow regulation）。"
@@ -704,7 +704,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "一位 20 歲就讀於大學 2 年級的學生，常常利用電腦上網玩遊戲，近 3 星期他覺得右手掌麻麻的，尤 其是大拇指及食指，而騎車時麻木感更加厲害，這兩天甚至拿筆寫字都覺得不靈活，因此他到門診 求助。你認為他最可能的診斷是什麼？",
+   "q": "一位 20 歲就讀於大學 2 年級的學生，常常利用電腦上網玩遊戲，近 3 星期他覺得右手掌麻麻的，尤 其是大拇指及食指，而騎車時麻木感更加厲害，這兩天甚至拿筆寫字都覺得不靈活，因此他到門診 求助。你認為他最可能的診斷是什麼？",
    "o": [
     "尺神經（ulnar nerve）病變",
     "橈神經（radial nerve）病變",
@@ -718,7 +718,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "一位神經學檢查均正常的 15 歲男孩，自小學起就因為上課時常打瞌睡而被老師處罰，開懷大笑時會 突然下巴下垂無力，他辯稱非自己所能控制。下列敘述何者錯誤？",
+   "q": "一位神經學檢查均正常的 15 歲男孩，自小學起就因為上課時常打瞌睡而被老師處罰，開懷大笑時會 突然下巴下垂無力，他辯稱非自己所能控制。下列敘述何者錯誤？",
    "o": [
     "最可能的診斷為 rapid eye movement（REM）sleep behavior disorder",
     "可伴有 hypnagogic hallucination 及 sleep paralysis",
@@ -732,12 +732,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "下列關於癲癇症病因的敘述，何者正確？",
+   "q": "下列關於癲癇症病因的敘述，何者正確？",
    "o": [
-    "小於 1 個月新生兒以腦部腫瘤最常見",
-    "嬰幼兒及少年（大於 1 個月，小於 12 歲）以基因異常或原發性（idiopathic）為主",
-    "青少年（12 至 18 歲）以腦血管疾病為主",
-    "青年與成人（18 至 35 歲）以神經退化性疾病為主"
+    "小於 1 個月新生兒以腦部腫瘤最常見",
+    "嬰幼兒及少年（大於 1 個月，小於 12 歲）以基因異常或原發性（idiopathic）為主",
+    "青少年（12 至 18 歲）以腦血管疾病為主",
+    "青年與成人（18 至 35 歲）以神經退化性疾病為主"
    ],
    "a": 1,
    "exp": "✅ (B) 正確：一個月以上到兒童期的癲癇，以「基因性（原發性）」與先天性腦部發育異常為主。\n❌ (A) 錯誤：新生兒期最常見的病因是「缺氧缺血性腦病變」、顱內出血、感染與代謝異常，不是腫瘤。\n❌ (C) 錯誤：青少年以原發性全面性癲癇（如青少年肌抽躍癲癇）與頭部外傷為主，腦血管疾病是老年人的主因。\n❌ (D) 錯誤：青壯年以外傷、腫瘤、酒精與感染為主；神經退化性疾病是老年族群。\n📚 出處：Adams and Victor's Principles of Neurology, 11th ed.（Etiology of seizures by age）。"
@@ -746,12 +746,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "關於慢性緊縮型頭痛（chronic tension-type headache）的敘述，下列何者錯誤？",
+   "q": "關於慢性緊縮型頭痛（chronic tension-type headache）的敘述，下列何者錯誤？",
    "o": [
-    "每個月頭痛天數超過 15 天以上",
-    "頭痛需要超過一年以上",
+    "每個月頭痛天數超過 15 天以上",
+    "頭痛需要超過一年以上",
     "建議使用預防性藥物",
-    "不是所有病人都會有肌肉壓痛"
+    "不是所有病人都會有肌肉壓痛"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤：慢性緊縮型頭痛的診斷要求是「每月頭痛 15 天以上、持續 3 個月以上」，不是一年。\n❌ (A) 正確：每月超過 15 天是「慢性」的定義。\n❌ (C) 正確：慢性型應使用預防性藥物（如低劑量三環抗鬱劑），並避免止痛藥過度使用。\n❌ (D) 正確：依有無顱周肌肉壓痛再分為兩個亞型，不是所有病人都有。\n📚 出處：ICHD-3（Chronic tension-type headache）。"
@@ -760,12 +760,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "一般而言，血管性失智症（vascular dementia）的病人，多具有下列何種特徵？",
+   "q": "一般而言，血管性失智症（vascular dementia）的病人，多具有下列何種特徵？",
    "o": [
     "多重血管危險因子",
     "動作遲緩，肢體僵硬，尤以上肢為最",
-    "很少出現憂鬱症狀",
-    "很久以後才會出現大小便失禁"
+    "很少出現憂鬱症狀",
+    "很久以後才會出現大小便失禁"
    ],
    "a": 0,
    "exp": "✅ (A) 血管性失智症病人幾乎都有「多重血管危險因子」（高血壓、糖尿病、高血脂、心房顫動、吸菸、中風病史）——這是它與阿茲海默症最重要的區別，也是可預防的關鍵。\n❌ (B) 動作遲緩與僵硬「以下肢為主」（步態障礙），上肢反而較輕。\n❌ (C) 錯誤：血管性失智「常」合併憂鬱與情緒失禁。\n❌ (D) 錯誤：尿失禁與步態障礙常「早期」就出現（相對於阿茲海默症的晚期才出現）。\n📚 出處：Adams and Victor's Principles of Neurology, 11th ed.（Vascular dementia）。"
@@ -774,11 +774,11 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "有關裘馨式肌肉失養症（Duchenne’s muscular dystrophy）之臨床表徵描述，下列何者錯誤？",
+   "q": "有關裘馨式肌肉失養症（Duchenne’s muscular dystrophy）之臨床表徵描述，下列何者錯誤？",
    "o": [
-    "為性聯隱性遺傳",
+    "為性聯隱性遺傳",
     "因缺乏 dystrophin 蛋白所造成",
-    "發病年齡通常在 20 歲以上",
+    "發病年齡通常在 20 歲以上",
     "肌肉酵素 CK 之上升通常大於正常值 10 倍以上"
    ],
    "a": 2,
@@ -788,7 +788,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "一位 70 歲的女性因為記憶力及認路能力日漸惡化，經過神經科專科醫師診斷，得了 Alzheimer’s disease，日前開始接受藥物治療，但卻出現食慾變差、嘔吐等症狀，這位病人使用的藥物主要是提 升何種神經傳導物質在腦中的濃度？",
+   "q": "一位 70 歲的女性因為記憶力及認路能力日漸惡化，經過神經科專科醫師診斷，得了 Alzheimer’s disease，日前開始接受藥物治療，但卻出現食慾變差、嘔吐等症狀，這位病人使用的藥物主要是提 升何種神經傳導物質在腦中的濃度？",
    "o": [
     "acetylcholine",
     "norepinephrine",
@@ -802,12 +802,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "一位 60 歲的女性被家人帶來看診，症狀為一年半以來，交談中常常找不出適當的字語，有時以替代 字充數，有時則大發脾氣，日常記憶力還好，生活功能也尚能自主。身體診查發現運動、感覺、平 衡、自主神經系統都正常。這位女性最有可能的情況為：",
+   "q": "一位 60 歲的女性被家人帶來看診，症狀為一年半以來，交談中常常找不出適當的字語，有時以替代 字充數，有時則大發脾氣，日常記憶力還好，生活功能也尚能自主。身體診查發現運動、感覺、平 衡、自主神經系統都正常。這位女性最有可能的情況為：",
    "o": [
-    "原發性漸行性失語症（primary progressive aphasia）",
-    "路易氏體失智症（dementia with Lewy bodies）",
-    "庫賈氏症（Creutzfeldt-Jakob disease）",
-    "急性左側中大腦動脈（middle cerebral artery）阻塞"
+    "原發性漸行性失語症（primary progressive aphasia）",
+    "路易氏體失智症（dementia with Lewy bodies）",
+    "庫賈氏症（Creutzfeldt-Jakob disease）",
+    "急性左側中大腦動脈（middle cerebral artery）阻塞"
    ],
    "a": 0,
    "exp": "✅ (A) 一年半來以「找不到適當字詞、以替代字充數」為主的漸進退化，但記憶力與日常生活功能仍相對保留——這是原發性漸進性失語症（額顳葉退化症的一種）。\n❌ (B) 路易體失智症以波動性認知、視幻覺與巴金森症狀為主。\n❌ (C) 庫賈氏症進展極快（數月）且有肌抽躍。\n❌ (D) 急性中大腦動脈阻塞是「突發」的失語合併肢體無力，不會是一年半的漸進病程。\n📚 出處：Adams and Victor's Principles of Neurology, 11th ed.（Primary progressive aphasia）。"
@@ -816,12 +816,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "關於神經肌肉突觸疾病之敘述，下列何者錯誤？",
+   "q": "關於神經肌肉突觸疾病之敘述，下列何者錯誤？",
    "o": [
     "肉毒桿菌素中毒為神經肌肉突觸前障礙疾病",
-    "重症肌無力症為神經肌肉突觸後障礙疾病",
+    "重症肌無力症為神經肌肉突觸後障礙疾病",
     "呼吸困難常是肉毒桿菌素中毒致命的主因",
-    "心肌侵犯常是重症肌無力症致命的主因"
+    "心肌侵犯常是重症肌無力症致命的主因"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤：重症肌無力的致命原因是「呼吸肌無力造成的肌無力危象」——它侵犯的是骨骼肌，「心肌不受影響」（心肌用的是不同的受體系統）。\n❌ (A) 正確：肉毒桿菌毒素阻斷突觸前乙醯膽鹼的釋放。\n❌ (B) 正確：重症肌無力是抗乙醯膽鹼受體抗體攻擊突觸「後」膜。\n❌ (C) 正確：肉毒桿菌中毒的主要死因是呼吸肌麻痺。\n📚 出處：Adams and Victor's Principles of Neurology, 11th ed.（Neuromuscular junction disorders）。"
@@ -830,7 +830,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "腦脊髓液檢查的結果，下列那一個組合對診斷多發性硬化症（multiple sclerosis）最有幫助？①蛋白 電泳分析出現寡株帶（oligoclonal bands） ②蛋白質降低 ③糖值降低 ④以淋巴球為主的白血球 數目增加 ⑤IgG 的合成指數（IgG synthesis index）增加",
+   "q": "腦脊髓液檢查的結果，下列那一個組合對診斷多發性硬化症（multiple sclerosis）最有幫助？①蛋白 電泳分析出現寡株帶（oligoclonal bands） ②蛋白質降低 ③糖值降低 ④以淋巴球為主的白血球 數目增加 ⑤IgG 的合成指數（IgG synthesis index）增加",
    "o": [
     "①②",
     "②④",
@@ -844,7 +844,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "下列何者和神經性梅毒（neurosyphilis）相互有關聯？",
+   "q": "下列何者和神經性梅毒（neurosyphilis）相互有關聯？",
    "o": [
     "Argyll-Robertson pupil",
     "Marcus-Gunn pupil",
@@ -858,7 +858,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是屬於體染色體顯性遺傳（autosomal dominant inheritance）？",
+   "q": "下列何者是屬於體染色體顯性遺傳（autosomal dominant inheritance）？",
    "o": [
     "威爾森氏症（Wilson’s disease）",
     "Friedreich 氏共濟失調（Friedreich’s ataxia）",
@@ -873,12 +873,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列對於情感性疾患（mood disorders）之敘述，何者錯誤？",
+   "q": "下列對於情感性疾患（mood disorders）之敘述，何者錯誤？",
    "o": [
-    "重度憂鬱症之盛行率，女性通常是男性的兩倍",
-    "第一型雙極性疾患（bipolar I disorder）之盛行率，男性與女性差不多，但女性比男性會有較多躁 症之發作",
-    "第一型雙極性疾患之發作年齡較重度憂鬱症早",
-    "重度憂鬱症之平均發作年齡約為 40 歲"
+    "重度憂鬱症之盛行率，女性通常是男性的兩倍",
+    "第一型雙極性疾患（bipolar I disorder）之盛行率，男性與女性差不多，但女性比男性會有較多躁 症之發作",
+    "第一型雙極性疾患之發作年齡較重度憂鬱症早",
+    "重度憂鬱症之平均發作年齡約為 40 歲"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤：第一型雙極性疾患的男女盛行率確實相當，但「男性」的躁症發作較多，女性則以鬱期與快速循環較多——本敘述把性別方向寫反了。\n❌ (A) 正確：重鬱症的女性盛行率約為男性的兩倍。\n❌ (C) 正確：雙極性疾患的平均發病年齡（約 20 歲）比重鬱症早。\n❌ (D) 正確：重鬱症的平均發病年齡約 40 歲。\n📚 出處：Kaplan & Sadock's Synopsis of Psychiatry, 12th ed.（Epidemiology of mood disorders）。"
@@ -887,11 +887,11 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "關於精神分裂症的敘述，下列何者錯誤？",
+   "q": "關於精神分裂症的敘述，下列何者錯誤？",
    "o": [
-    "終身盛行率約為百分之一",
-    "在兒童青少年期發病者預後較差",
-    "可能合併出現憂鬱或強迫症狀",
+    "終身盛行率約為百分之一",
+    "在兒童青少年期發病者預後較差",
+    "可能合併出現憂鬱或強迫症狀",
     "幻聽是必要診斷條件"
    ],
    "a": 3,
@@ -901,11 +901,11 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列有關情感性精神分裂症（schizoaffective disorder）的敘述，何者錯誤？",
+   "q": "下列有關情感性精神分裂症（schizoaffective disorder）的敘述，何者錯誤？",
    "o": [
-    "此症之預後與精神分裂症相同",
-    "此症患者的家屬比一般人更易得到精神分裂症",
-    "相較於主要症狀為 schizophrenic symptoms，主要症狀為 affective symptoms 的患者其預後較佳",
+    "此症之預後與精神分裂症相同",
+    "此症患者的家屬比一般人更易得到精神分裂症",
+    "相較於主要症狀為 schizophrenic symptoms，主要症狀為 affective symptoms 的患者其預後較佳",
     "此症之診斷，必須有一段時間同時存在 schizophrenic symptoms 與 affective symptoms"
    ],
    "a": 0,
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "下列何項抗憂鬱藥物不屬於選擇性血清素再回收抑制劑（selective serotonin reuptake inhibitors）？",
+   "q": "下列何項抗憂鬱藥物不屬於選擇性血清素再回收抑制劑（selective serotonin reuptake inhibitors）？",
    "o": [
     "fluoxetine",
     "paroxetine",
@@ -929,12 +929,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "一位 25 歲女性，由於小學六年級時曾被狗咬過，所以非常怕狗，她因而不敢獨自外出，更害怕到任 何有狗的地方，而出現人際退縮，也無法外出謀職。她了解到這些害怕是太過度了，但又苦惱於不 知如何改變。下列有關此個案的治療，何者錯誤？",
+   "q": "一位 25 歲女性，由於小學六年級時曾被狗咬過，所以非常怕狗，她因而不敢獨自外出，更害怕到任 何有狗的地方，而出現人際退縮，也無法外出謀職。她了解到這些害怕是太過度了，但又苦惱於不 知如何改變。下列有關此個案的治療，何者錯誤？",
    "o": [
-    "藥物治療效果最佳",
-    "心理治療能協助個案了解畏懼的原因，而鼓勵個案尋求進一步的治療",
-    "催眠、支持性治療與家庭治療或許也有助益",
-    "此類問題以行為治療為主，系統性減敏感法（systematic desensitization）為最常使用的方法"
+    "藥物治療效果最佳",
+    "心理治療能協助個案了解畏懼的原因，而鼓勵個案尋求進一步的治療",
+    "催眠、支持性治療與家庭治療或許也有助益",
+    "此類問題以行為治療為主，系統性減敏感法（systematic desensitization）為最常使用的方法"
    ],
    "a": 0,
    "exp": "✅ (A) 錯誤：特定畏懼症（如懼狗症）的首選治療是「行為治療」（暴露療法、系統減敏感法）——藥物只是輔助（用於情境前的焦慮緩解），效果遠不如行為治療。\n❌ (B) 正確：心理治療可協助病人理解畏懼的來源並提高治療動機。\n❌ (C) 正確：催眠、支持性與家庭治療可作為輔助。\n❌ (D) 正確：系統減敏感法是最常用也最有效的方法。\n📚 出處：Kaplan & Sadock's Synopsis of Psychiatry, 12th ed.（Specific phobia: treatment）。"
@@ -943,9 +943,9 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列四項診斷中，那一種個案首次發作時，最常自行前往急診就醫？",
+   "q": "下列四項診斷中，那一種個案首次發作時，最常自行前往急診就醫？",
    "o": [
-    "急性精神分裂症",
+    "急性精神分裂症",
     "恐慌症",
     "身體形象畏懼症（body dysmorphic disorder）",
     "慮病症（hypochondriasis）"
@@ -957,12 +957,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "強迫症（obsessive-compulsive disorder）患者最常見之共病精神疾患為下列何者？",
+   "q": "強迫症（obsessive-compulsive disorder）患者最常見之共病精神疾患為下列何者？",
    "o": [
     "抽搐症（tic disorder）",
     "妥瑞氏症候群（Tourette’s syndrome）",
-    "重度憂鬱症（major depressive disorder）",
-    "酒精濫用（alcohol abuse）"
+    "重度憂鬱症（major depressive disorder）",
+    "酒精濫用（alcohol abuse）"
    ],
    "a": 2,
    "exp": "✅ (C) 強迫症最常見的共病是「重鬱症」（終身共病率約三分之二）——長期的強迫思考與行為造成極大的痛苦與功能損害，繼發憂鬱。\n❌ (A) 抽動症在兒童期強迫症常見，但整體共病率不如憂鬱症。\n❌ (B) 妥瑞氏症候群的共病率更低。\n❌ (D) 酒精濫用是部分病人的次級問題，比例不高。\n📚 出處：Kaplan & Sadock's Synopsis of Psychiatry, 12th ed.（OCD comorbidity）。"
@@ -971,12 +971,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列有關睡眠衛生之敘述，何者錯誤？",
+   "q": "下列有關睡眠衛生之敘述，何者錯誤？",
    "o": [
     "準時起床",
-    "儘量臨睡前吃飽可助眠",
-    "不宜睡前一直看電視",
-    "一直睡不著宜暫時離開床鋪"
+    "儘量臨睡前吃飽可助眠",
+    "不宜睡前一直看電視",
+    "一直睡不著宜暫時離開床鋪"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤：睡前吃太飽會造成胃食道逆流與消化不適而妨礙入睡——睡眠衛生建議的是「睡前避免大餐」，只在飢餓時吃少量點心。\n❌ (A) 正確：固定的起床時間是穩定生理時鐘最重要的一環。\n❌ (C) 正確：睡前避免螢幕的藍光與刺激性內容。\n❌ (D) 正確：躺床超過 20 分鐘睡不著就該離開床鋪（刺激控制法），避免床與清醒產生連結。\n📚 出處：Kaplan & Sadock's Synopsis of Psychiatry, 12th ed.（Sleep hygiene）。"
@@ -985,12 +985,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "治療雙極性疾患（bipolar disorder）用的 lithium 及 valproic acid 的致畸胎性為：",
+   "q": "治療雙極性疾患（bipolar disorder）用的 lithium 及 valproic acid 的致畸胎性為：",
    "o": [
     "只有 lithium 會產生胎兒畸型",
     "只有 valproic acid 會產生胎兒畸型",
     "lithium 及 valproic acid 皆會產生胎兒畸型",
-    "lithium 及 valproic acid 皆不會產生胎兒畸型"
+    "lithium 及 valproic acid 皆不會產生胎兒畸型"
    ],
    "a": 2,
    "exp": "✅ (C) 兩者都有致畸性：鋰鹽與心臟的「艾伯斯坦畸形」相關；valproic acid 則造成神經管缺損（脊柱裂）與認知發展障礙，是孕期最應避免的抗癲癇／情緒穩定劑。\n❌ (A) 漏掉 valproic acid（它的致畸風險更高）。\n❌ (B) 漏掉鋰鹽。\n❌ (D) 兩者都有明確的致畸性。\n📚 出處：Kaplan & Sadock's Synopsis of Psychiatry, 12th ed.（Mood stabilizers in pregnancy）。"
@@ -999,12 +999,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列關於神經性梅毒（neurosyphilis）之敘述，何者錯誤？",
+   "q": "下列關於神經性梅毒（neurosyphilis）之敘述，何者錯誤？",
    "o": [
-    "在盤尼希林（penicillin）發明後，神經性梅毒較少發生，但自愛滋病出現以來，神經性梅毒再度受 到醫學界之重視",
-    "神經性梅毒對腦部之影響主要是顳葉，所以會產生類似精神分裂症患者之幻聽與妄想",
-    "其腦脊髓液有淋巴球增多（lymphocytosis）及較多之蛋白質",
-    "神經性梅毒通常在感染梅毒螺旋菌 10 至 15 年後發生"
+    "在盤尼希林（penicillin）發明後，神經性梅毒較少發生，但自愛滋病出現以來，神經性梅毒再度受 到醫學界之重視",
+    "神經性梅毒對腦部之影響主要是顳葉，所以會產生類似精神分裂症患者之幻聽與妄想",
+    "其腦脊髓液有淋巴球增多（lymphocytosis）及較多之蛋白質",
+    "神經性梅毒通常在感染梅毒螺旋菌 10 至 15 年後發生"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤：神經性梅毒（麻痺性癡呆）主要侵犯的是「額葉」——造成人格改變、判斷力下降、誇大妄想與失智，而不是顳葉造成的類思覺失調症幻聽。\n❌ (A) 正確：青黴素問世後大幅減少，愛滋病流行後又再度增加（且病程更快）。\n❌ (C) 正確：腦脊髓液呈淋巴球增多與蛋白質上升。\n❌ (D) 正確：實質性神經性梅毒多在感染後 10–20 年才發生。\n📚 出處：Adams and Victor's Principles of Neurology, 11th ed.（General paresis）。"
@@ -1013,12 +1013,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "一位 78 歲男性患者被送至精神科門診，就其太太描述：患者於 9 年前開始出現記憶力變差，想不起 原來要做的事，症狀持續約莫 2 年，之後患者逐漸變得沉默寡言，對人帶有強烈敵意，並有迷路、走失 之情形。患者身體健朗，從未有過任何內外科病史。此名患者最有可能之臨床診斷為下列何者？",
+   "q": "一位 78 歲男性患者被送至精神科門診，就其太太描述：患者於 9 年前開始出現記憶力變差，想不起 原來要做的事，症狀持續約莫 2 年，之後患者逐漸變得沉默寡言，對人帶有強烈敵意，並有迷路、走失 之情形。患者身體健朗，從未有過任何內外科病史。此名患者最有可能之臨床診斷為下列何者？",
    "o": [
     "血管性失智症（vascular dementia）",
-    "解離性失憶症（dissociative amnesia）",
+    "解離性失憶症（dissociative amnesia）",
     "阿茲海默症（Alzheimer’s disease）",
-    "巴金森氏症（Parkinson’s disease）"
+    "巴金森氏症（Parkinson’s disease）"
    ],
    "a": 2,
    "exp": "✅ (C) 從記憶力減退開始、歷經九年「緩慢而持續」的退化，接著出現語言減少、人格改變與迷路走失，且沒有任何內外科（血管）病史——這是阿茲海默症的典型病程。\n❌ (A) 血管性失智症是階梯式惡化並有血管危險因子與局部神經徵象。\n❌ (B) 解離性失憶是急性、與心理創傷相關且可逆。\n❌ (D) 巴金森氏症以動作症狀（顫抖、僵硬、動作遲緩）為主。\n📚 出處：Adams and Victor's Principles of Neurology, 11th ed.（Alzheimer disease: clinical course）。"
@@ -1027,11 +1027,11 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是安非他命的戒斷症狀？",
+   "q": "下列何者不是安非他命的戒斷症狀？",
    "o": [
     "嗜睡",
     "聽幻覺",
-    "情緒低落",
+    "情緒低落",
     "飢餓感"
    ],
    "a": 1,
@@ -1041,12 +1041,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "下列有關智能障礙之敘述，何者錯誤？",
+   "q": "下列有關智能障礙之敘述，何者錯誤？",
    "o": [
     "智能障礙指的是智商低於 70",
-    "智能障礙最常見的是中度智能不足",
+    "智能障礙最常見的是中度智能不足",
     "約 2/3 的智能障礙可找出可能成因",
-    "fragile X syndrome 是智能障礙常見的成因之一"
+    "fragile X syndrome 是智能障礙常見的成因之一"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤：智能障礙中最常見的是「輕度」（約占八成五），中度只占約一成。\n❌ (A) 正確：智商低於 70（且合併適應功能缺損）。\n❌ (C) 正確：約三分之二的個案可找到病因（染色體異常、代謝疾病、產前感染、缺氧等）。\n❌ (D) 正確：脆折 X 症候群是最常見的「遺傳性」智能障礙原因（唐氏症則是最常見的染色體原因）。\n📚 出處：DSM-5；Nelson Textbook of Pediatrics, 21st ed.（Intellectual disability）。"
@@ -1055,12 +1055,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "關於中樞神經興奮劑 methylphenidate 的敘述，下列何者錯誤？",
+   "q": "關於中樞神經興奮劑 methylphenidate 的敘述，下列何者錯誤？",
    "o": [
-    "可用於治療注意力不足過動症",
-    "常見的副作用有食慾不振，睡眠障礙，頭痛，不自主運動等",
+    "可用於治療注意力不足過動症",
+    "常見的副作用有食慾不振，睡眠障礙，頭痛，不自主運動等",
     "可減少中樞神經系統多巴胺（dopamine）的釋放",
-    "目前除了短效劑型中樞神經興奮劑，也有長效劑型可以選擇"
+    "目前除了短效劑型中樞神經興奮劑，也有長效劑型可以選擇"
    ],
    "void": true,
    "a": 0,
@@ -1070,7 +1070,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "將地磚的花紋看成是蟲在地上爬，以致於不敢下床走路，此症狀是：",
+   "q": "將地磚的花紋看成是蟲在地上爬，以致於不敢下床走路，此症狀是：",
    "o": [
     "幻覺（hallucination）",
     "錯覺（illusion）",
@@ -1084,7 +1084,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "33 歲男性，輕微智能不足，抽搐（seizure），根據此二張 CT 影像，最適當的診斷是：",
+   "q": "33 歲男性，輕微智能不足，抽搐（seizure），根據此二張 CT 影像，最適當的診斷是：",
    "o": [
     "gliomatosis",
     "multiple sclerosis（MS）",
@@ -1099,10 +1099,10 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "一位 85 歲男性，於兩天前發現左側額頭出現皮膚病灶（如圖），並有局部疼痛及眼睛不易打開的現 象，下列何者為最可能的診斷？",
+   "q": "一位 85 歲男性，於兩天前發現左側額頭出現皮膚病灶（如圖），並有局部疼痛及眼睛不易打開的現 象，下列何者為最可能的診斷？",
    "o": [
     "水痘（chicken pox）",
-    "帶狀疱疹（herpes zoster）",
+    "帶狀疱疹（herpes zoster）",
     "單純性疱疹（herpes simplex）",
     "接觸性皮膚炎（contact dermatitis）"
    ],
@@ -1114,7 +1114,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "承上題，下列敘述何者錯誤？",
+   "q": "承上題，下列敘述何者錯誤？",
    "o": [
     "必須會診眼科，因為可能侵犯眼角膜（corneal infection）",
     "侵犯的部位是第七對腦神經（facial nerve）所支配",
@@ -1129,12 +1129,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "慢性精神分裂症患者 S，個人衛生不佳，受聽幻覺干擾，脾氣暴躁，經常半夜大喊大叫，但是 S 不 認為自己患有精神疾病，且認為抗精神病藥物有副作用，拒絕就醫；S 之母不忍見 S 之病情惡化，自 費請曾診視 S 之精神科專科醫師 D 開立抗精神病藥物之口服滴劑，由 S 之母偷偷加入 S 之飲食中，D 出 於好意開立滴劑，S 於不知情之情況下服用後，病情確有改善，但經常抱怨手抖、肌肉僵硬及排尿不 順。此個案主要牽涉到那些倫理原則之衝突？",
+   "q": "慢性精神分裂症患者 S，個人衛生不佳，受聽幻覺干擾，脾氣暴躁，經常半夜大喊大叫，但是 S 不 認為自己患有精神疾病，且認為抗精神病藥物有副作用，拒絕就醫；S 之母不忍見 S 之病情惡化，自 費請曾診視 S 之精神科專科醫師 D 開立抗精神病藥物之口服滴劑，由 S 之母偷偷加入 S 之飲食中，D 出 於好意開立滴劑，S 於不知情之情況下服用後，病情確有改善，但經常抱怨手抖、肌肉僵硬及排尿不 順。此個案主要牽涉到那些倫理原則之衝突？",
    "o": [
-    "尊重自主原則、不傷害原則與正義原則",
-    "尊重自主原則、不傷害原則與行善原則",
-    "尊重自主原則、行善原則與正義原則",
-    "不傷害原則、行善原則與正義原則"
+    "尊重自主原則、不傷害原則與正義原則",
+    "尊重自主原則、不傷害原則與行善原則",
+    "尊重自主原則、行善原則與正義原則",
+    "不傷害原則、行善原則與正義原則"
    ],
    "a": 1,
    "exp": "✅ (B) 本案的核心衝突是：偷偷給藥違反「尊重自主」（未經同意的治療）、造成錐體外副作用違反「不傷害」，但動機與結果（病情改善）出於「行善」——三者相互拉扯。\n❌ (A) 正義原則涉及資源公平分配，本案不涉及。\n❌ (C) 漏掉不傷害原則（病人確實出現手抖、僵硬與排尿困難）。\n❌ (D) 漏掉最核心的尊重自主原則。\n📚 出處：Beauchamp & Childress, Principles of Biomedical Ethics（Covert medication）。"
@@ -1143,12 +1143,12 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "有位研究員想要利用幾個焦點團體發展「問題少女與父母間關係」的問卷。研究者規劃時應考慮受 試者權益的倫理議題不包括下列何者？",
+   "q": "有位研究員想要利用幾個焦點團體發展「問題少女與父母間關係」的問卷。研究者規劃時應考慮受 試者權益的倫理議題不包括下列何者？",
    "o": [
-    "所給補償費的金額大小，是否符合正義原則",
+    "所給補償費的金額大小，是否符合正義原則",
     "研究的樣本大小",
-    "何人參與焦點團體的保密措施",
-    "會談中敏感話題可能造成的情緒低落"
+    "何人參與焦點團體的保密措施",
+    "會談中敏感話題可能造成的情緒低落"
    ],
    "a": 1,
    "exp": "✅ (B) 樣本大小屬「研究方法學（統計效力）」的考量，不是受試者權益的倫理議題。\n❌ (A) 是倫理議題：補償金額過高會構成不當誘因（尤其對弱勢族群），過低則不符公平。\n❌ (C) 是倫理議題：焦點團體中「誰參加、說了什麼」的保密特別困難，必須事先規劃。\n❌ (D) 是倫理議題：討論敏感話題可能造成心理傷害，須準備轉介與支持機制。\n📚 出處：Belmont Report；人體研究倫理審查原則。"

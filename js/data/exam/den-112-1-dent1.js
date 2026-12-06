@@ -666,7 +666,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "關於牙本質涎蛋白（dentin sialoprotein）的敘述，下列何者正確？",
+   "q": "關於牙本質涎蛋白（dentin sialoprotein）的敘述，下列何者正確？",
    "o": [
     "為牙本質涎磷蛋白（dentin sialophosphoprotein）的C端（C-terminal）",
     "屬於一種膠原基質蛋白（collagen matrix protein）",

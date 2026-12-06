@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med4'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "8 個月大男嬰因發燒住院，實驗室檢查結果如下：WBC 18600/μL，Seg 89%，Lym 10%，Mono 1%，反應性蛋 5 白（CRP）8.6 mg/dL，urine routine WBC＞100/HPF，尿液培養長出 E. coli，colony count＞10 /mL，下列 處置何者最不適當？",
+   "q": "8 個月大男嬰因發燒住院，實驗室檢查結果如下：WBC 18600/μL，Seg 89%，Lym 10%，Mono 1%，反應性蛋 5 白（CRP）8.6 mg/dL，urine routine WBC＞100/HPF，尿液培養長出 E. coli，colony count＞10 /mL，下列 處置何者最不適當？",
    "o": [
     "抗生素治療要 7～14 天",
     "應安排腎臟超音波檢查",
@@ -752,9 +752,9 @@ window.APP_EXAM_PAPERS['doc-114-2-med4'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列會引起肌肉萎縮的疾病中，那一個會同時有肌腱反射上升的現象？",
+   "q": "下列會引起肌肉萎縮的疾病中，那一個會同時有肌腱反射上升的現象？",
    "o": [
-    "肌萎縮性側索硬化（amyotrophic lateral sclerosis）",
+    "肌萎縮性側索硬化（amyotrophic lateral sclerosis）",
     "小兒麻痺（poliomyelitis）",
     "重症肌無力（myasthenia gravis）",
     "多發性肌炎（polymyositis）"

@@ -786,7 +786,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent5'] = {
     "適用於四環素變色之前牙修復",
     "適用於牙釉質發育不全症（enamel hypoplasia）之前牙修復",
     "不適用於磨牙症（bruxism）之前牙修復",
-    "不適用於齲齒率高患者之前牙修復"
+    "不適用於齲齒率高患者之前牙修復"
    ],
    "a": 1,
    "exp": "✅ (B) 瓷貼片的固位完全仰賴酸蝕牙釉質後的樹脂黏著；牙釉質發育不全的牙齒缺乏正常結構的釉質，酸蝕後得不到足夠的黏著強度，屬於相對禁忌而非適應症，所以這句錯誤。\n❌ (A) 敘述正確：四環素造成的內因性變色是瓷貼片的典型適應症。\n❌ (C) 敘述正確：磨牙症的異常咬合力會使薄瓷片碎裂，屬禁忌。\n❌ (D) 敘述正確：齲齒率高的病人邊緣容易再發齲齒，不適合做貼片。\n📚 出處：Shillingburg, Fundamentals of Fixed Prosthodontics, 4th ed.（Porcelain laminate veneers：case selection）。"

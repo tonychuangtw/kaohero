@@ -19,12 +19,12 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是贅牙根（supernumerary roots）最常發⽣之牙齒？",
+   "q": "下列何者不是贅牙根（supernumerary roots）最常發生之牙齒？",
    "o": [
-    "上下顎⼤⾅齒",
-    "下顎⼩⾅齒",
-    "下顎⽝齒",
-    "上顎⾨齒"
+    "上下顎大臼齒",
+    "下顎小臼齒",
+    "下顎犬齒",
+    "上顎門齒"
    ],
    "a": 3,
    "exp": "✅ (D) 上顎門齒幾乎都是單一牙根，是最不會出現贅生牙根的牙齒。\n❌ (A) 上下顎大臼齒（尤其下顎第三大臼齒與上顎大臼齒）是贅生牙根最好發的位置。\n❌ (B) 下顎小臼齒常出現額外的分支牙根與根管。\n❌ (C) 下顎犬齒是前牙中最常見雙根的牙齒。\n📚 出處：Neville, Oral and Maxillofacial Pathology，牙根數目異常章節"
@@ -33,12 +33,12 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "好發於⿊種⼈雙側頰黏膜之皺摺狀⽩⾊病灶（圖A），以檢診器械可將之撐平（圖B），放開後⼜回復皺摺狀，如臨床及鏡檢（圖C）所⽰，則最可能之診斷為下列何者？",
+   "q": "好發於黑種人雙側頰黏膜之皺摺狀白色病灶（圖A），以檢診器械可將之撐平（圖B），放開後又回復皺摺狀，如臨床及鏡檢（圖C）所示，則最可能之診斷為下列何者？",
    "o": [
     "扁平苔癬（lichen planus）",
-    "⽩⽔腫（leukoedema）",
-    "⽩斑症（leukoplakia）",
-    "⽩⾊海綿狀痣（white sponge nevus）"
+    "白水腫（leukoedema）",
+    "白斑症（leukoplakia）",
+    "白色海綿狀痣（white sponge nevus）"
    ],
    "a": 1,
    "exp": "✅ (B) 白水腫好發於黑色人種，呈雙側頰黏膜灰白皺摺狀，把黏膜「撐平即消失、放鬆又出現」是它獨有的診斷性徵象，組織學上為棘細胞內水腫。\n❌ (A) 扁平苔癬呈白色網狀紋，撐平不會消失。\n❌ (C) 白斑症是無法擦除也無法撐平消失的白色斑塊。\n❌ (D) 白色海綿狀痣是遺傳性的厚白皺褶，同樣不會因撐平而消失。\n📚 出處：Neville, Oral and Maxillofacial Pathology，白色病變章節",
@@ -52,8 +52,8 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "o": [
     "紅斑性念珠菌病（erythematous candidiasis）",
     "正中菱形舌炎（median rhomboid glossitis）",
-    "⼿⾜⼝病（hand-foot-and-mouth disease）",
-    "義齒性⼝炎（denture stomatitis）"
+    "手足口病（hand-foot-and-mouth disease）",
+    "義齒性口炎（denture stomatitis）"
    ],
    "a": 2,
    "exp": "✅ (C) 手足口病由克沙奇病毒 A 群等腸病毒引起，屬「病毒」感染；其餘三者都是白色念珠菌造成的真菌感染。\n❌ (A) 紅斑性念珠菌病由念珠菌引起。\n❌ (B) 正中菱形舌炎現已被視為慢性念珠菌感染的表現。\n❌ (D) 義齒性口炎的主要致病因子同樣是念珠菌。\n📚 出處：Neville, Oral and Maxillofacial Pathology，感染性疾病章節"
@@ -62,9 +62,9 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "⼀位62歲戴全⼝假牙患者感覺牙床不舒服（圖⼀），求診時取下假牙，發現假牙基底部黏膜紅腫（如圖⼆所⽰），則應給予下列何種藥物治療？",
+   "q": "一位62歲戴全口假牙患者感覺牙床不舒服（圖一），求診時取下假牙，發現假牙基底部黏膜紅腫（如圖二所示），則應給予下列何種藥物治療？",
    "o": [
-    "抗⽣素（antibiotics）",
+    "抗生素（antibiotics）",
     "類固醇（steroids）",
     "非類固醇抗炎藥（NSAlDs）",
     "抗黴菌藥（antifungal drugs）"
@@ -77,7 +77,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "37歲男性患者下唇出現無痛潰瘍於⼀個⽉後痊癒，再隔⼀個半⽉下唇黏膜⼜出現⽩斑（white patch），隔兩週舌背⼜出現多個乳頭狀硬節（圖⼀），患者也同時出現無痛性頸部淋巴結腫⼤、發燒、喉嚨痛及肌⾁骨骼痠痛症狀，舌背活體組織切片呈現乳頭性上⽪增⽣、結締組織內重度漿細胞浸潤（圖⼆）、過氧化氫酶免疫染⾊上⽪層細胞間呈現絲狀的微⽣物（圖三），這種微⽣物最可能為下列何者？圖⼀ 圖⼆ 圖三",
+   "q": "37歲男性患者下唇出現無痛潰瘍於一個月後痊癒，再隔一個半月下唇黏膜又出現白斑（white patch），隔兩週舌背又出現多個乳頭狀硬節（圖一），患者也同時出現無痛性頸部淋巴結腫大、發燒、喉嚨痛及肌肉骨骼痠痛症狀，舌背活體組織切片呈現乳頭性上皮增生、結締組織內重度漿細胞浸潤（圖二）、過氧化氫酶免疫染色上皮層細胞間呈現絲狀的微生物（圖三），這種微生物最可能為下列何者？圖一 圖二 圖三",
    "o": [
     "Actinomyces israelii",
     "Bartonella henselae",
@@ -92,10 +92,10 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "病患曾在上顎⾅齒區做過根管治療，最近X光檢查，在上顎竇底部出現單側圓頂狀的輕微放射線不透過性病變（radiopaque lesion）。下列敘述何者正確？",
+   "q": "病患曾在上顎臼齒區做過根管治療，最近X光檢查，在上顎竇底部出現單側圓頂狀的輕微放射線不透過性病變（radiopaque lesion）。下列敘述何者正確？",
    "o": [
     "此病變為假性囊腫（pseudocyst）或是真正的黏液囊腫（mucocele）",
-    "此病變處常⾒到化膿現象（abscess）",
+    "此病變處常見到化膿現象（abscess）",
     "此病變治療以切除為主，無其他更適當療法",
     "此病變通常是鄰近牙齒之牙髓壞死引起"
    ],
@@ -106,12 +106,12 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列疾病何者會出現草莓狀齒齦炎（Strawberry gingivitis）之典型⼝腔症狀？",
+   "q": "下列疾病何者會出現草莓狀齒齦炎（Strawberry gingivitis）之典型口腔症狀？",
    "o": [
     "梅爾科森－羅森索症候群（Melkersson-Rosenthal syndrome）",
-    "魏格納⽒⾁芽腫症（Wegener granulomatosis）",
-    "⾙謝⽒症候群（Behçet syndrome）",
-    "謝格連⽒症候群（Sjögren syndrome）"
+    "魏格納氏肉芽腫症（Wegener granulomatosis）",
+    "貝謝氏症候群（Behçet syndrome）",
+    "謝格連氏症候群（Sjögren syndrome）"
    ],
    "a": 1,
    "exp": "✅ (B) 草莓狀齒齦炎（顆粒狀增生的紅色牙齦）是魏格納氏肉芽腫症（現稱肉芽腫性多血管炎）幾乎具診斷性的口腔表現。\n❌ (A) 梅爾科森－羅森索症候群的三聯症是顏面神經麻痺、唇部肉芽腫性腫脹與皺褶舌。\n❌ (C) 貝謝氏症候群以反覆的口腔、生殖器潰瘍與眼部病變為特徵。\n❌ (D) 謝格連氏症候群以口乾與眼乾為主。\n📚 出處：Neville, Oral and Maxillofacial Pathology，免疫相關疾病章節"
@@ -120,12 +120,12 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列何種檢查不是⽤來診斷類⾁瘤病（sarcoidosis）？",
+   "q": "下列何種檢查不是用來診斷類肉瘤病（sarcoidosis）？",
    "o": [
     "薛米爾試驗（Schirmer test）",
     "克溫試驗（Kveim test）",
-    "⼩唾液腺切片（minor salivary gland biopsy）",
-    "⾎液檢查"
+    "小唾液腺切片（minor salivary gland biopsy）",
+    "血液檢查"
    ],
    "a": 0,
    "exp": "✅ (A) 薛米爾試驗測量的是淚液分泌量，用於診斷乾眼與謝格連氏症候群，不是類肉瘤病的檢查。\n❌ (B) 克溫試驗是類肉瘤病的傳統診斷性試驗。\n❌ (C) 小唾液腺切片可見非乾酪化的肉芽腫，是重要診斷依據。\n❌ (D) 血液檢查（血鈣、血清 ACE 值）常用於評估類肉瘤病。\n📚 出處：Neville, Oral and Maxillofacial Pathology，類肉瘤病章節"
@@ -134,12 +134,12 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不歸類於⼝腔癌前病變（precancerous lesions）？",
+   "q": "下列何者不歸類於口腔癌前病變（precancerous lesions）？",
    "o": [
     "紅斑症（erythroplakia）",
-    "⽩斑症（leukoplakia）",
-    "⼝腔⽑狀⽩斑症（oral hairy leukoplakia）",
-    "紅⽩斑症（erythroleukoplakia）"
+    "白斑症（leukoplakia）",
+    "口腔毛狀白斑症（oral hairy leukoplakia）",
+    "紅白斑症（erythroleukoplakia）"
    ],
    "a": 2,
    "exp": "✅ (C) 口腔毛狀白斑是 EB 病毒造成的良性上皮增生，「不會」惡性轉變，因此不列為癌前病變（它是免疫功能低下的指標）。\n❌ (A) 紅斑症的惡性轉變率最高，是最重要的癌前病變。\n❌ (B) 白斑症是最常見的口腔潛在惡性病變。\n❌ (D) 紅白斑症的惡性風險介於紅斑與白斑之間，同屬癌前病變。\n📚 出處：Neville, Oral and Maxillofacial Pathology，口腔潛在惡性疾患章節"
@@ -148,7 +148,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "⼝腔紅斑病變（erythroplakia lesions）約有多少百分比呈現重度上⽪變異（severe epithelial dysplasia）、原位癌（carcinoma in situ）或表淺侵犯鱗狀細胞癌（squamous cell carcinoma）？",
+   "q": "口腔紅斑病變（erythroplakia lesions）約有多少百分比呈現重度上皮變異（severe epithelial dysplasia）、原位癌（carcinoma in situ）或表淺侵犯鱗狀細胞癌（squamous cell carcinoma）？",
    "o": [
     "90%",
     "70%",
@@ -162,12 +162,12 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列何種⼝腔⽩斑（leukoplakia）病變，於切片檢查時，最不常看到變異細胞（dysplastic cells）？",
+   "q": "下列何種口腔白斑（leukoplakia）病變，於切片檢查時，最不常看到變異細胞（dysplastic cells）？",
    "o": [
-    "粒狀⽩斑（granular leukoplakia）",
-    "結節狀⽩斑（nodular leukoplakia）",
-    "疣狀⽩斑（verruciform leukoplakia）",
-    "薄⽩斑（thin leukoplakia）"
+    "粒狀白斑（granular leukoplakia）",
+    "結節狀白斑（nodular leukoplakia）",
+    "疣狀白斑（verruciform leukoplakia）",
+    "薄白斑（thin leukoplakia）"
    ],
    "a": 3,
    "exp": "✅ (D) 薄白斑（thin/homogeneous leukoplakia）表面平坦均勻，切片多只見上皮過度角化與棘層肥厚，最不常見到細胞變異。\n❌ (A) 粒狀白斑表面不規則，出現變異的比例明顯較高。\n❌ (B) 結節狀白斑的變異與惡性比例高。\n❌ (C) 疣狀白斑（尤其增生性疣狀白斑）是惡性風險最高的型態之一。\n📚 出處：Neville, Oral and Maxillofacial Pathology，白斑症章節"
@@ -179,9 +179,9 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "q": "下列何者之組織病理檢查，最可能發現癌細胞呈篩狀排列（cribriform pattern）？",
    "o": [
     "鱗狀細胞癌（squamous cell carcinoma）",
-    "⿐咽癌（nasopharyngeal carcinoma）",
+    "鼻咽癌（nasopharyngeal carcinoma）",
     "疣狀癌（verrucous carcinoma）",
-    "麥克⽒細胞癌（Merkel cell carcinoma）"
+    "麥克氏細胞癌（Merkel cell carcinoma）"
    ],
    "a": 3,
    "exp": "✅ (D) 麥克氏細胞癌屬神經內分泌癌，腫瘤細胞可排列成小樑狀、巢狀甚至篩狀（cribriform）結構，並表現 CK20 的核旁點狀染色。\n❌ (A) 鱗狀細胞癌呈不規則的上皮巢與角化珠。\n❌ (B) 鼻咽癌呈未分化的合胞體細胞巢夾雜淋巴球。\n❌ (C) 疣狀癌呈寬鈍的推擠性上皮鈎突與大量角化。\n📚 出處：Neville, Oral and Maxillofacial Pathology，惡性腫瘤組織學章節"
@@ -190,12 +190,12 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "關於⼝腔纖維瘤之敘述，下列何者正確？",
+   "q": "關於口腔纖維瘤之敘述，下列何者正確？",
    "o": [
-    "最常發⽣於舌部",
-    "顏⾊通常為暗紅⾊",
+    "最常發生於舌部",
+    "顏色通常為暗紅色",
     "多數腫瘤為寬底（sessile）偶爾帶柄（pedunculated）",
-    "腫瘤⼤⼩多半⼤於1.5 cm"
+    "腫瘤大小多半大於1.5 cm"
    ],
    "a": 2,
    "exp": "✅ (C) 口腔纖維瘤（刺激性纖維瘤）多為寬基底（sessile）的圓形腫塊，偶爾呈帶柄狀，是反覆創傷造成的反應性增生。\n❌ (A) 最常發生於「頰黏膜」的咬合線上，不是舌部。\n❌ (B) 顏色與周圍黏膜相同（粉紅色），不是暗紅色。\n❌ (D) 大小多在 1.5 cm 以內，很少更大。\n📚 出處：Neville, Oral and Maxillofacial Pathology，反應性增生病變章節"
@@ -204,12 +204,12 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "65歲男性戴全⼝假牙已經有15年，最近感到很不舒服，且在硬腭處發現有許多⼩顆粒球狀不痛的紅⾊突出物，分布在兩側的硬腭黏膜。關於此病變的敘述，下列何者最適切？",
+   "q": "65歲男性戴全口假牙已經有15年，最近感到很不舒服，且在硬腭處發現有許多小顆粒球狀不痛的紅色突出物，分布在兩側的硬腭黏膜。關於此病變的敘述，下列何者最適切？",
    "o": [
-    "它是慢性刺激引發的早期增⽣性腫瘤的變化",
-    "鏡下常可⾒到病變處有明顯往下增⽣，且含發育異常（dysplastic）及惡性（malignant）的上⽪組織",
-    "病變處有明顯乳頭狀增⽣的良性上⽪及結締組織，且常伴有慢性發炎細胞侵入",
-    "⼿術切除是最優先選擇"
+    "它是慢性刺激引發的早期增生性腫瘤的變化",
+    "鏡下常可見到病變處有明顯往下增生，且含發育異常（dysplastic）及惡性（malignant）的上皮組織",
+    "病變處有明顯乳頭狀增生的良性上皮及結締組織，且常伴有慢性發炎細胞侵入",
+    "手術切除是最優先選擇"
    ],
    "a": 2,
    "exp": "✅ (C) 長期配戴義齒者硬腭出現的多發性紅色顆粒狀突起是「發炎性乳頭狀增生」：組織學上為良性的乳頭狀上皮與結締組織增生，並伴隨慢性發炎細胞浸潤。\n❌ (A) 它是反應性增生，不是腫瘤的早期變化。\n❌ (B) 病灶中沒有發育異常或惡性上皮。\n❌ (D) 首選處置是停戴義齒、治療念珠菌並重新製作義齒，範圍大且不消退時才考慮切除。\n📚 出處：Neville, Oral and Maxillofacial Pathology，義齒相關病變章節"
@@ -220,10 +220,10 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "type": "single",
    "q": "關於神經纖維瘤病（neurofibromatosis）的敘述，下列何者錯誤？",
    "o": [
-    "⽬前⾄少有8種型式，其中以第⼀型為最常⾒",
+    "目前至少有8種型式，其中以第一型為最常見",
     "鏡下最具病理診斷的變化是出現叢狀神經纖維瘤（plexiform neurofibroma）",
-    "⽪膚可出現暗褐⾊⽜奶咖啡（café-au-lait）斑塊，或腋下出現斑點（axillary freckling）",
-    "病患舌頭上常有絲狀乳頭（filiform papillae）變⼤且變多的現象"
+    "皮膚可出現暗褐色牛奶咖啡（café-au-lait）斑塊，或腋下出現斑點（axillary freckling）",
+    "病患舌頭上常有絲狀乳頭（filiform papillae）變大且變多的現象"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤在此。舌背絲狀乳頭增大增多是「毛狀舌」的表現；神經纖維瘤病在舌部出現的是神經纖維瘤造成的結節或巨舌，不是絲狀乳頭增生。\n❌ (A) 正確。神經纖維瘤病至少可分為八型，以第一型最常見。\n❌ (B) 正確。叢狀神經纖維瘤幾乎只見於此症，具診斷意義。\n❌ (C) 正確。咖啡牛奶斑與腋下雀斑是重要的診斷條件。\n📚 出處：Neville, Oral and Maxillofacial Pathology，神經纖維瘤病章節"
@@ -235,9 +235,9 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "q": "關於腺泡細胞癌（acinic cell carcinoma）的敘述，下列何者錯誤？",
    "o": [
     "腫瘤細胞呈現黏液腺泡之分化（mucous acinar differentiation）",
-    "可能發⽣於頰黏膜",
-    "約10%⾄20%病⼈於腫瘤切除後可能有局部復發",
-    "常發⽣於腮腺，為⽣⻑緩慢的腫瘤（slowly growing mass）"
+    "可能發生於頰黏膜",
+    "約10%至20%病人於腫瘤切除後可能有局部復發",
+    "常發生於腮腺，為生長緩慢的腫瘤（slowly growing mass）"
    ],
    "a": 0,
    "exp": "✅ (A) 錯誤在此。腺泡細胞癌的腫瘤細胞呈「漿液性（serous acinar）」分化，胞質內含 PAS 陽性的酶原顆粒，不是黏液性分化。\n❌ (B) 正確。雖然罕見，它仍可能發生在頰黏膜等小唾液腺。\n❌ (C) 正確。切除後約有 10% 至 20% 的局部復發率。\n❌ (D) 正確。它最常發生於腮腺，且呈緩慢生長的腫塊。\n📚 出處：Neville, Oral and Maxillofacial Pathology，唾液腺腫瘤章節"
@@ -246,12 +246,12 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "關於⼩唾液腺惡性腫瘤的敘述，下列何者錯誤？",
+   "q": "關於小唾液腺惡性腫瘤的敘述，下列何者錯誤？",
    "o": [
-    "下唇發⽣率比上唇⾼",
-    "發⽣於⼝底及舌者，⼤部分為惡性",
-    "發⽣於⾅齒後區（retromolar area）者，⼤部分是惡性",
-    "發⽣於腭部的比率最⾼"
+    "下唇發生率比上唇高",
+    "發生於口底及舌者，大部分為惡性",
+    "發生於臼齒後區（retromolar area）者，大部分是惡性",
+    "發生於腭部的比率最高"
    ],
    "a": 3,
    "exp": "✅ (D) 錯在「比率」：腭部是小唾液腺腫瘤「總數」最多的部位沒錯，但其中以多形性腺瘤等良性腫瘤居多，惡性所佔比率並非最高；惡性比率最高的是口底、舌與臼齒後區。\n❌ (A) 上唇的小唾液腺腫瘤總數雖較多，卻大多為良性；下唇者少見但惡性居多，故單就惡性腫瘤而言，下唇的發生率高於上唇。\n❌ (B) 口底與舌部的小唾液腺腫瘤約八成以上為惡性，以黏液表皮樣癌、腺樣囊性癌最常見。\n❌ (C) 臼齒後區同屬高惡性比率的部位，該處出現的小唾液腺腫瘤大多數為惡性。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed., Ch.11 Salivary Gland Pathology（Minor salivary gland tumors 的部位與惡性比率）。"
@@ -274,12 +274,12 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "伯奇特⽒淋巴瘤（Burkitt lymphoma）最常來⾃下列何種細胞？",
+   "q": "伯奇特氏淋巴瘤（Burkitt lymphoma）最常來自下列何種細胞？",
    "o": [
     "B淋巴球",
     "T淋巴球",
     "組織球",
-    "顆粒性⽩⾎球"
+    "顆粒性白血球"
    ],
    "a": 0,
    "exp": "✅ (A) 伯奇特氏淋巴瘤源自生發中心的「B 淋巴球」，帶有 MYC 基因易位（t(8;14)），非洲型與 EB 病毒密切相關並好發於顎骨。\n❌ (B) T 淋巴球來源的是 T 細胞淋巴瘤，型態與臨床都不同。\n❌ (C) 組織球來源的是組織球增生症與組織球肉瘤。\n❌ (D) 顆粒性白血球來源的是骨髓性肉瘤。\n📚 出處：Neville, Oral and Maxillofacial Pathology，淋巴瘤章節"
@@ -288,12 +288,12 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "關於顎骨骨⾁瘤（osteosarcoma）的敘述，下列何者正確？",
+   "q": "關於顎骨骨肉瘤（osteosarcoma）的敘述，下列何者正確？",
    "o": [
-    "⼤部分發⽣在五⼗歲以後",
+    "大部分發生在五十歲以後",
     "後期腫瘤在X光上常是放射線緻密（radiodense）的影像",
-    "是最常⾒的顎骨惡性腫瘤",
-    "放射線治療後（post-irradiation）骨⾁瘤的發⽣率與接受的放射線治療劑量無關"
+    "是最常見的顎骨惡性腫瘤",
+    "放射線治療後（post-irradiation）骨肉瘤的發生率與接受的放射線治療劑量無關"
    ],
    "a": 1,
    "exp": "✅ (B) 顎骨骨肉瘤後期因腫瘤性類骨質大量沉積，X 光上呈現不規則的緻密阻射影（有時伴日光放射狀骨膜反應）。\n❌ (A) 顎骨骨肉瘤好發於 30 至 40 歲，比長骨骨肉瘤晚約十年，但不是五十歲以後。\n❌ (C) 顎骨最常見的惡性腫瘤是「轉移癌」與鱗狀細胞癌的侵犯，不是骨肉瘤。\n❌ (D) 放射線治療後骨肉瘤的發生率與照射劑量明確相關（劑量愈高風險愈高）。\n📚 出處：Neville, Oral and Maxillofacial Pathology，骨肉瘤章節"
@@ -304,10 +304,10 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "type": "single",
    "q": "下列何組疾病之間的組織病理學變化極相似，難以區別？",
    "o": [
-    "骨之柏哲德⽒病（Paget disease of bone）與纖維性發育不良（fibrous dysplasia）",
-    "骨之柏哲德⽒病（Paget disease of bone）與骨⾁瘤（osteosarcoma）",
+    "骨之柏哲德氏病（Paget disease of bone）與纖維性發育不良（fibrous dysplasia）",
+    "骨之柏哲德氏病（Paget disease of bone）與骨肉瘤（osteosarcoma）",
     "纖維性發育不良（fibrous dysplasia）與骨瘤（osteoma）",
-    "天使病（cherubism）和巨細胞⾁芽腫（giant cell granuloma）"
+    "天使病（cherubism）和巨細胞肉芽腫（giant cell granuloma）"
    ],
    "a": 3,
    "exp": "✅ (D) 天使病與中心型巨細胞肉芽腫的組織學都是纖維基質中散布多核巨細胞與出血、含鐵血黃素沉積，兩者幾乎無法單靠切片區分，必須靠臨床（雙側對稱、家族史）與影像判斷。\n❌ (A) 柏哲德氏病的馬賽克狀黏合線與纖維性發育不良的中國字形骨小樑截然不同。\n❌ (B) 骨肉瘤有明確的惡性細胞與腫瘤性類骨質，與柏哲德氏病不同。\n❌ (C) 骨瘤是成熟的緻密骨或鬆質骨，與纖維性發育不良的纖維基質明顯不同。\n📚 出處：Neville, Oral and Maxillofacial Pathology，巨細胞病變章節"
@@ -316,7 +316,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "鎖骨顱骨發育不全（cleidocranial dysplasia）的病⼈，問題在於調控骨頭形成的基因有缺陷，該基因為下列何者？",
+   "q": "鎖骨顱骨發育不全（cleidocranial dysplasia）的病人，問題在於調控骨頭形成的基因有缺陷，該基因為下列何者？",
    "o": [
     "CBFA1",
     "CCD1",
@@ -346,10 +346,10 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "type": "single",
    "q": "對於齒源性囊腫（odontogenic cyst）在顎骨的好發部位，下列何者錯誤？",
    "o": [
-    "glandular odontogenic cyst雖然少⾒，但最常發現在下顎後齒區",
-    "lateral periodontal cyst最常發⽣在下顎的⼩⾅齒區",
+    "glandular odontogenic cyst雖然少見，但最常發現在下顎後齒區",
+    "lateral periodontal cyst最常發生在下顎的小臼齒區",
     "odontogenic keratocyst比較好發於下顎後齒區及上升枝",
-    "calcifying odontogenic cyst最常發⽣在上顎的前齒區"
+    "calcifying odontogenic cyst最常發生在上顎的前齒區"
    ],
    "a": 0,
    "exp": "✅ (A) 錯誤在此。腺性齒源性囊腫最常發生在下顎的「前牙區」（且常跨越中線），不是下顎後牙區。\n❌ (B) 正確。側位牙周囊腫最常見於下顎小臼齒與犬齒區。\n❌ (C) 正確。齒源性角化囊腫好發於下顎後牙區與下顎枝。\n❌ (D) 正確。鈣化齒源性囊腫最常發生在上顎前牙（門齒犬齒）區。\n📚 出處：Neville, Oral and Maxillofacial Pathology，齒源性囊腫章節"
@@ -358,11 +358,11 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀種囊腫基於其獨特組織學表徵，導致容易復發之傾向？",
+   "q": "下列那一種囊腫基於其獨特組織學表徵，導致容易復發之傾向？",
    "o": [
     "根尖囊腫（radicular cyst）",
     "史塔尼骨囊腫（Stafne bone cyst）",
-    "齒源性⾓化囊腫（odontogenic keratocyst）",
+    "齒源性角化囊腫（odontogenic keratocyst）",
     "萌牙囊腫（eruption cyst）"
    ],
    "a": 2,
@@ -372,12 +372,12 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "47歲的女性患者，除了有如圖的症狀，並且抱怨有⼝腔黏膜灼熱感，也有⼝⾓炎，⾎液檢查發現她有缺鐵性貧⾎，她最可能得到那⼀種惡性腫瘤？",
+   "q": "47歲的女性患者，除了有如圖的症狀，並且抱怨有口腔黏膜灼熱感，也有口角炎，血液檢查發現她有缺鐵性貧血，她最可能得到那一種惡性腫瘤？",
    "o": [
     "基底細胞癌（basal cell carcinoma）",
     "鱗狀細胞癌（squamous cell carcinoma）",
     "淋巴瘤（malignant lymphoma）",
-    "骨⾁瘤（osteosarcoma）"
+    "骨肉瘤（osteosarcoma）"
    ],
    "a": 1,
    "exp": "✅ (B) 中年女性合併缺鐵性貧血、口腔黏膜灼熱、萎縮性舌炎與口角炎，是卜拉蒙-文生氏症候群；此症明顯增加口腔與食道「鱗狀細胞癌」的風險。\n❌ (A) 基底細胞癌好發於日曬的皮膚，與缺鐵性貧血無關。\n❌ (C) 淋巴瘤與此症候群沒有已知的關聯。\n❌ (D) 骨肉瘤與缺鐵性貧血無關。\n📚 出處：Neville, Oral and Maxillofacial Pathology，血液疾病的口腔表徵章節",
@@ -387,7 +387,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "40歲女性患者感到昏睡及⽪膚乾且粗糙，舌變⼤（macroglossia），脖⼦腫⼤但無結節性腫塊，⾎中測得甲狀腺素（free thyroxine, T4）濃度下降。則下列何者最有可能？",
+   "q": "40歲女性患者感到昏睡及皮膚乾且粗糙，舌變大（macroglossia），脖子腫大但無結節性腫塊，血中測得甲狀腺素（free thyroxine, T4）濃度下降。則下列何者最有可能？",
    "o": [
     "Graves disease",
     "Hashimoto thyroiditis",
@@ -401,9 +401,9 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "38歲女性病患，主訴兩側的頰黏膜有粗糙的感覺，但是無疼痛感。在⼝內檢查時，可看到在雙側的頰黏膜有如下圖的病灶，⽤紗布無法擦掉⽩⾊的部分。則下列何者為最可能的診斷？",
+   "q": "38歲女性病患，主訴兩側的頰黏膜有粗糙的感覺，但是無疼痛感。在口內檢查時，可看到在雙側的頰黏膜有如下圖的病灶，用紗布無法擦掉白色的部分。則下列何者為最可能的診斷？",
    "o": [
-    "⽩⾊念珠菌病（candidiasis）",
+    "白色念珠菌病（candidiasis）",
     "扁平苔癬（lichen planus）",
     "尋常性天疱瘡（pemphigus vulgaris）",
     "地圖舌（geographic tongue）"
@@ -416,7 +416,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "依照⾦屬材料在⽔溶液中的電動勢序（electromotive series）⾼低，可判斷下列何種⾦屬的腐蝕傾向最低？",
+   "q": "依照金屬材料在水溶液中的電動勢序（electromotive series）高低，可判斷下列何種金屬的腐蝕傾向最低？",
    "o": [
     "鈉",
     "鎳",
@@ -432,7 +432,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "type": "single",
    "q": "印模材料在快速攪拌下流動性變得更好，這代表此材料具有何種流體特性？",
    "o": [
-    "⽜頓流體（Newtonian fluid）",
+    "牛頓流體（Newtonian fluid）",
     "膨脹性流體（dilatant fluid）",
     "偽塑性流體（pseudoplastic fluid）",
     "塑性流體（plastic fluid）"
@@ -444,7 +444,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列材料的熱膨脹係數由⾼到低的排列順序為何？①陶瓷（porcelain） ②第⼆類玻璃離⼦體（Type IIglass ionomer） ③汞⿑（amalgam） ④⼩窩裂溝封閉劑（pit and fissure sealant）",
+   "q": "下列材料的熱膨脹係數由高到低的排列順序為何？①陶瓷（porcelain） ②第二類玻璃離子體（Type IIglass ionomer） ③汞齊（amalgam） ④小窩裂溝封閉劑（pit and fissure sealant）",
    "o": [
     "①②③④",
     "①③④②",
@@ -458,12 +458,12 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "關於⽯膏製品（gypsum products）的硬化膨脹（setting expansion），下列敘述何者正確？",
+   "q": "關於石膏製品（gypsum products）的硬化膨脹（setting expansion），下列敘述何者正確？",
    "o": [
-    "⼀般⽽⾔，⽯膏（plaster）的硬化膨脹（setting expansion）在0.01～0.02%",
-    "機械調拌（mechanical mixing）較⼿動調拌（hand mixing）的硬化膨脹（setting expansion）⼩",
-    "增加⽔粉比（W/P ratio），硬化膨脹（setting expansion）也會增加",
-    "⽤含有濃度5%的食鹽⽔來調⽯膏，可以減少硬化膨脹（setting expansion）"
+    "一般而言，石膏（plaster）的硬化膨脹（setting expansion）在0.01～0.02%",
+    "機械調拌（mechanical mixing）較手動調拌（hand mixing）的硬化膨脹（setting expansion）小",
+    "增加水粉比（W/P ratio），硬化膨脹（setting expansion）也會增加",
+    "用含有濃度5%的食鹽水來調石膏，可以減少硬化膨脹（setting expansion）"
    ],
    "a": 1,
    "note": "⚠ 官方公布答案是 (B)，與牙科材料學教科書所載的規律相反。\n教科書指出調拌愈充分（機械調拌、提高調拌速度）硬化膨脹愈「大」，故 (B) 有誤；提高水粉比會使硬化膨脹減少，(C) 亦誤；plaster 的硬化膨脹約 0.2～0.3%，(A) 誤；而加入食鹽等化學修飾劑可抑制硬化膨脹，(D) 反而與教科書相符。\n本題答案有爭議，記住四項因素的增減方向即可。"
@@ -472,12 +472,12 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "關於牙科⽤⽯膏的敘述，下列何者正確？",
+   "q": "關於牙科用石膏的敘述，下列何者正確？",
    "o": [
-    "牙科⽤⽯膏的原料為無⽔⽯膏（calcium sulfate anhydrate）",
-    "⼆⽔⽯膏（calcium sulfate dihydrate）的鈣離⼦不參與藻膠（alginate）印模材的硬化反應",
-    "⽯膏的硬化時間（setting time）會受結晶成⻑率影響",
-    "⽯膏的種類不影響⽯膏強度"
+    "牙科用石膏的原料為無水石膏（calcium sulfate anhydrate）",
+    "二水石膏（calcium sulfate dihydrate）的鈣離子不參與藻膠（alginate）印模材的硬化反應",
+    "石膏的硬化時間（setting time）會受結晶成長率影響",
+    "石膏的種類不影響石膏強度"
    ],
    "a": 2,
    "exp": "✅ (C) 石膏的硬化時間取決於二水石膏晶核的形成與晶體生長速率，因此可用加速劑（硫酸鉀）或延遲劑（硼砂）加以調整。\n❌ (A) 牙科石膏的原料是天然石膏（二水硫酸鈣）煅燒而成的「半水硫酸鈣」，不是無水石膏。\n❌ (B) 石膏釋出的鈣離子會與藻膠反應形成藻膠酸鈣，因此藻膠印模接觸石膏時會影響表面品質。\n❌ (D) 石膏種類（模型用石膏、硬石膏、超硬石膏）的強度差異極大。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，石膏產品章節"
@@ -486,12 +486,12 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下⾯關於加成式矽化物印模材（addition silicone）的敘述，何者正確？",
+   "q": "下面關於加成式矽化物印模材（addition silicone）的敘述，何者正確？",
    "o": [
     "成分中含有鉑鹽類（platinum salt）物質",
     "透過酸鹼中和反應硬化",
-    "常發⽣脫⽔現象",
-    "塑性變形（plastic deformation）比較⼤"
+    "常發生脫水現象",
+    "塑性變形（plastic deformation）比較大"
    ],
    "a": 0,
    "exp": "✅ (A) 加成式矽膠以「鉑（platinum）鹽」為觸媒催化矽氫化的加成反應，這也是乳膠手套中的硫化物會使其中毒不固化的原因。\n❌ (B) 它是加成聚合反應，不是酸鹼中和。\n❌ (C) 它幾乎不釋出副產物，尺寸穩定，不會脫水收縮（那是縮合式的問題）。\n❌ (D) 它的彈性回復率最高（約 99.5%），塑性變形最小。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，彈性印模材料章節"
@@ -502,10 +502,10 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "type": "single",
    "q": "關於彈性印模材的敘述，下列何者正確？",
    "o": [
-    "從⼝內撤下印模時，快速撤下比慢速撤下的塑性變形（plastic deformation）⼤",
-    "聚⼄醚橡膠印模材（polyether）不適⽤於有明顯倒凹（undercut）的情形取印模",
-    "與藻膠印模材（alginate）相比，加成式矽化物印模材（addition silicone）的塑性變形⼤",
-    "與聚硫橡膠印模材（polysulfide）相比，加成式矽化物印模材（addition silicone）的可彎曲性（flexibility）⼤"
+    "從口內撤下印模時，快速撤下比慢速撤下的塑性變形（plastic deformation）大",
+    "聚乙醚橡膠印模材（polyether）不適用於有明顯倒凹（undercut）的情形取印模",
+    "與藻膠印模材（alginate）相比，加成式矽化物印模材（addition silicone）的塑性變形大",
+    "與聚硫橡膠印模材（polysulfide）相比，加成式矽化物印模材（addition silicone）的可彎曲性（flexibility）大"
    ],
    "a": 1,
    "exp": "✅ (B) 聚醚的剛性高、彈性回復雖好但撕裂與脫模阻力大，遇到明顯倒凹時不易取出且可能撕裂或使牙齒受力，因此不適用於嚴重倒凹的情形。\n❌ (A) 快速一次撤離可讓材料在彈性範圍內回復，塑性變形反而「較小」；慢速拉扯才會造成永久變形。\n❌ (C) 加成式矽膠的塑性變形是所有印模材中最小的。\n❌ (D) 加成式矽膠的可彎曲性低於聚硫化橡膠（後者較軟）。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，印模材性質比較章節"
@@ -514,9 +514,9 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "根據以下鈀－銀⼆元合⾦相圖，下列敘述何者錯誤？",
+   "q": "根據以下鈀－銀二元合金相圖，下列敘述何者錯誤？",
    "o": [
-    "鈀－銀合⾦可以完全固溶",
+    "鈀－銀合金可以完全固溶",
     "鈀的熔點低於銀的熔點",
     "在S點區域固體和液體同時存在",
     "由P點降溫到T點元素比例不會改變"
@@ -529,12 +529,12 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列牙科⽤燒瓷合⾦中，何者有最低的剛性（stiffness）？",
+   "q": "下列牙科用燒瓷合金中，何者有最低的剛性（stiffness）？",
    "o": [
     "商業級純鈦（CP Ti）",
-    "鎳鉻鈹合⾦（Ni-Cr-Be alloy）",
-    "⾼貴合⾦（high noble alloy）",
-    "鈷鉻合⾦（Co-Cr alloy）"
+    "鎳鉻鈹合金（Ni-Cr-Be alloy）",
+    "高貴合金（high noble alloy）",
+    "鈷鉻合金（Co-Cr alloy）"
    ],
    "a": 0,
    "alt": [
@@ -547,10 +547,10 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "type": "single",
    "q": "關於義齒床的軟底墊材（soft denture liners）的敘述，下列何者錯誤？",
    "o": [
-    "丙烯酸樹脂（acrylic resin）類軟底墊材，其彈性（flexibility）主要是來⾃⼤量塑化劑（plasticizer）",
+    "丙烯酸樹脂（acrylic resin）類軟底墊材，其彈性（flexibility）主要是來自大量塑化劑（plasticizer）",
     "丙烯酸樹脂（acrylic resin）類軟底墊材慢慢的會喪失彈性變硬，主要原因是所含的塑化劑（plasticizer）被溶出（leached out）所致",
     "矽膠類（silicon rubber）軟底墊材，通常和義齒床基底（denture base）結合不佳，故需要特別的黏著劑",
-    "⼀般軟底墊材都有孔洞（porosity）不易清潔，可以使⽤次氯酸類（hypochlorite type）的假牙清潔劑幫助清潔"
+    "一般軟底墊材都有孔洞（porosity）不易清潔，可以使用次氯酸類（hypochlorite type）的假牙清潔劑幫助清潔"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤在此。次氯酸類（漂白水類）清潔劑會使軟襯材料變硬、變色甚至剝離，是軟底墊「不可使用」的清潔劑。\n❌ (A) 正確。丙烯酸樹脂類軟襯的柔軟度來自大量添加的塑化劑。\n❌ (B) 正確。塑化劑逐漸溶出後材料就變硬失去彈性。\n❌ (C) 正確。矽膠類軟襯與樹脂基底的化學性質不同，需專用黏著劑。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，軟襯材料章節"
@@ -559,12 +559,12 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "關於樹脂義齒床聚合週期（curing cycle）完成，發⽣變形（distortion）的敘述，下列何者錯誤？",
+   "q": "關於樹脂義齒床聚合週期（curing cycle）完成，發生變形（distortion）的敘述，下列何者錯誤？",
    "o": [
     "急速加熱（rapid heating）會造成變形",
-    "變形是由於樹脂（resin）和包埋的⽯膏，兩者熱收縮（thermal contraction）速率不同所造成",
+    "變形是由於樹脂（resin）和包埋的石膏，兩者熱收縮（thermal contraction）速率不同所造成",
     "可以過夜（overnight）慢慢冷卻到室溫，以減少變形",
-    "為減少變形，取出置放於室溫冷卻（bench cooling）30分鐘後，再置於冷⽔中15分鐘"
+    "為減少變形，取出置放於室溫冷卻（bench cooling）30分鐘後，再置於冷水中15分鐘"
    ],
    "a": 0,
    "exp": "✅ (A) 錯誤在此。急速「加熱」造成的是單體沸騰形成的氣孔（porosity）；造成變形的是聚合後急速「冷卻」時樹脂與石膏收縮不一致所產生的應力。\n❌ (B) 正確。樹脂與包埋石膏的熱收縮率不同，是變形的根本原因。\n❌ (C) 正確。過夜緩慢冷卻到室溫可讓應力釋放，減少變形。\n❌ (D) 正確。先於室溫冷卻 30 分鐘再泡冷水 15 分鐘是實務上可接受的折衷做法。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，義齒基底樹脂章節"
@@ -573,12 +573,12 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "關於⼆極體光源（LED）和⿄素燈（quartz-tungsten-halogen）的光源比較，下列敘述何者錯誤？",
+   "q": "關於二極體光源（LED）和鹵素燈（quartz-tungsten-halogen）的光源比較，下列敘述何者錯誤？",
    "o": [
-    "⼆極體光源壽命較⻑",
-    "⼆極體光源產熱較少",
-    "⿄素燈輸出的波⻑範圍較LED窄",
-    "⼆者皆可激發camphorquinone"
+    "二極體光源壽命較長",
+    "二極體光源產熱較少",
+    "鹵素燈輸出的波長範圍較LED窄",
+    "二者皆可激發camphorquinone"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤在此。鹵素燈是寬頻光源，輸出波長範圍「較寬」（需濾光片限縮）；二極體光源的波長範圍反而窄而集中在藍光波段。\n❌ (A) 正確。二極體光源的壽命可達數千小時，遠長於鹵素燈泡。\n❌ (B) 正確。二極體的發光效率高、產熱少。\n❌ (D) 正確。兩者的輸出波長都涵蓋樟腦醌的吸收峰（約 468 nm）。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，光聚合裝置章節"
@@ -589,10 +589,10 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "type": "single",
    "q": "關於複合樹脂經過光聚合後的敘述，何者錯誤？",
    "o": [
-    "表⾯會產⽣⼀層氧化抑制層（air-inhibited layer），為未聚合單體（unpolymerized monomer）",
-    "氧化抑制層（air-inhibited layer）對於分層填補（incremental technique）有正⾯影響",
+    "表面會產生一層氧化抑制層（air-inhibited layer），為未聚合單體（unpolymerized monomer）",
+    "氧化抑制層（air-inhibited layer）對於分層填補（incremental technique）有正面影響",
     "約有25%未聚合單體（unpolymerized monomer）殘留",
-    "複合樹脂充填時表⾯貼以透明隔片，無法減少未聚合單體（unpolymerized monomer）"
+    "複合樹脂充填時表面貼以透明隔片，無法減少未聚合單體（unpolymerized monomer）"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤在此。以透明隔片（或甘油凝膠）貼覆表面可隔絕氧氣，「可以」明顯減少氧化抑制層與殘留單體。\n❌ (A) 正確。表層因氧氣抑制自由基聚合而留下一層未聚合的單體。\n❌ (B) 正確。此層可讓下一層樹脂與前層產生化學結合，對分層填補有正面幫助。\n❌ (C) 正確。複合樹脂的雙鍵轉化率約 55% 至 75%，約有四分之一的單體未反應。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，複合樹脂聚合章節"
@@ -601,12 +601,12 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "有關前牙複合樹脂填補比⾊的影響因素，下列敘述何者正確？",
+   "q": "有關前牙複合樹脂填補比色的影響因素，下列敘述何者正確？",
    "o": [
-    "可直接使⽤⼀⼩塊樹脂於填補的牙齒上比⾊",
-    "必須上橡⽪障後才可以比⾊",
-    "若樹脂內之HEMA含量減少，可降低比⾊時之誤差",
-    "Camphorquinone 光起始劑不會影響樹脂聚合前後⾊差"
+    "可直接使用一小塊樹脂於填補的牙齒上比色",
+    "必須上橡皮障後才可以比色",
+    "若樹脂內之HEMA含量減少，可降低比色時之誤差",
+    "Camphorquinone 光起始劑不會影響樹脂聚合前後色差"
    ],
    "a": 0,
    "exp": "✅ (A) 最可靠的比色方式是取一小塊同色號樹脂直接放在牙面上光聚合後比對（mock-up），可同時考慮聚合前後的色差與周圍牙齒的環境色。\n❌ (B) 上橡皮障後牙齒脫水變白且失去周圍色彩參考，反而不能比色。\n❌ (C) HEMA 主要影響親水性與吸水，與比色誤差無關。\n❌ (D) 樟腦醌本身呈黃色，聚合前後會造成明顯色差，是必須考慮的因素。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry，比色與美學章節"
@@ -615,12 +615,12 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "使⽤下列那⼀種⽅法可讓⽯膏結合包埋材獲得較⼤的吸⽔膨脹（hygroscope expansion）？",
+   "q": "使用下列那一種方法可讓石膏結合包埋材獲得較大的吸水膨脹（hygroscope expansion）？",
    "o": [
-    "增加⽔粉比（water / powder ratio）",
+    "增加水粉比（water / powder ratio）",
     "降低調拌時間",
-    "包埋材使⽤標準的⽔粉比，包埋蠟型後立即放入⽔中",
-    "包埋材使⽤標準的⽔粉比，包埋蠟型後在鑄型硬化2⼩時後放入⽔中"
+    "包埋材使用標準的水粉比，包埋蠟型後立即放入水中",
+    "包埋材使用標準的水粉比，包埋蠟型後在鑄型硬化2小時後放入水中"
    ],
    "a": 2,
    "exp": "✅ (C) 吸水膨脹的最大條件是「以標準水粉比調拌，並在包埋後立即（硬化前）浸入水中」，讓水在結晶生長期持續補充，膨脹量可達最大。\n❌ (A) 增加水粉比會稀釋反應物，吸水膨脹反而減少。\n❌ (B) 縮短調拌時間會使吸水膨脹變小。\n❌ (D) 硬化兩小時後才浸水，結晶生長已結束，幾乎沒有吸水膨脹效果。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，包埋材膨脹章節"
@@ -631,10 +631,10 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "type": "single",
    "q": "關於磷酸結合包埋材（phosphate-bonded investment）的特徵，下列何者正確？",
    "o": [
-    "包埋粉顆粒⼤⼩均勻",
-    "常利⽤減少液粉比（L/P ratio）來延⻑操作時間（working time）",
-    "強度比⽯膏包埋材（gypsum investment）⾼",
-    "耐熱性⾼，常⽤於鑄造鈦合⾦"
+    "包埋粉顆粒大小均勻",
+    "常利用減少液粉比（L/P ratio）來延長操作時間（working time）",
+    "強度比石膏包埋材（gypsum investment）高",
+    "耐熱性高，常用於鑄造鈦合金"
    ],
    "a": 2,
    "exp": "✅ (C) 磷酸鹽結合包埋材以磷酸銨鎂為結合劑，燒結後強度明顯高於石膏結合包埋材，可承受高熔點合金的鑄造壓力。\n❌ (A) 它的顆粒大小是刻意做成不均勻的級配，以取得緻密堆積。\n❌ (B) 延長操作時間的做法是降溫或減少特殊液的比例，不是「減少液粉比」（那反而使混合物變稠更難操作）。\n❌ (D) 鈦與二氧化矽在高溫下會反應，鈦合金鑄造需用氧化鎂或矽膠結合的特殊包埋材。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，包埋材章節"
@@ -643,12 +643,12 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "⼀般使⽤30～40%的磷酸酸蝕牙釉質約15秒，如果遇到氟斑齒（fluorosis），酸蝕⽅式應該如何調整較適合？",
+   "q": "一般使用30～40%的磷酸酸蝕牙釉質約15秒，如果遇到氟斑齒（fluorosis），酸蝕方式應該如何調整較適合？",
    "o": [
-    "加⻑酸蝕時間",
+    "加長酸蝕時間",
     "僅酸蝕5秒",
     "酸蝕時間不變",
-    "改⽤弱酸的⾃酸蝕系統"
+    "改用弱酸的自酸蝕系統"
    ],
    "a": 0,
    "exp": "✅ (A) 氟斑齒的釉質表層含氟量高、抗酸性強且結構緻密，需要「延長酸蝕時間」（甚至先磨除表層）才能得到足夠的粗糙面。\n❌ (B) 縮短為 5 秒完全無法產生足夠的微孔。\n❌ (C) 維持一般時間對抗酸性高的氟斑釉質不足。\n❌ (D) 自酸蝕系統的酸性更弱，對氟斑齒的效果更差。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，酸蝕與黏著章節"
@@ -657,7 +657,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀樹脂單體的親⽔性最⾼？",
+   "q": "下列那一樹脂單體的親水性最高？",
    "o": [
     "bis-GMA",
     "TEGDMA",
@@ -671,7 +671,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "牙科⽤⼆氧化鋯常會添加氧化釔（Y2O3）穩定劑（stabilizer），以提⾼其在室溫下使⽤的韌性，有關氧化釔穩定劑的添加量約為多少 （mol%）？",
+   "q": "牙科用二氧化鋯常會添加氧化釔（Y2O3）穩定劑（stabilizer），以提高其在室溫下使用的韌性，有關氧化釔穩定劑的添加量約為多少 （mol%）？",
    "o": [
     "0.3～0.5%",
     "3～5%",
@@ -685,9 +685,9 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "牙科陶瓷（ceramics）中以熱壓鑄造（heat press）的⼆矽酸鋰（lithium disilicate）不適合下列何種治療？",
+   "q": "牙科陶瓷（ceramics）中以熱壓鑄造（heat press）的二矽酸鋰（lithium disilicate）不適合下列何種治療？",
    "o": [
-    "前牙鑲⾯（anterior veneers）",
+    "前牙鑲面（anterior veneers）",
     "前牙牙冠（anterior crown）",
     "後牙牙冠（posterior crown）",
     "後牙牙橋（posterior bridge）"
@@ -699,12 +699,12 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列黏合劑何者在⽔中的溶解度最低？",
+   "q": "下列黏合劑何者在水中的溶解度最低？",
    "o": [
     "氫氧化鈣黏合劑",
     "磷酸鋅黏合劑",
     "樹脂黏合劑",
-    "玻璃離⼦黏合劑"
+    "玻璃離子黏合劑"
    ],
    "a": 2,
    "exp": "✅ (C) 樹脂黏合劑硬化後形成交聯的高分子網狀結構，幾乎不溶於水與口腔液體，溶解度是所有黏合劑中最低的。\n❌ (A) 氫氧化鈣黏合劑的溶解度最高，長期會被沖蝕。\n❌ (B) 磷酸鋅在口腔液體中會逐漸溶解。\n❌ (D) 玻璃離子體早期對水分敏感，長期溶解度仍高於樹脂。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，黏合劑章節"
@@ -713,12 +713,12 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "關於玻璃離⼦體黏合劑的敘述，下列何者正確？",
+   "q": "關於玻璃離子體黏合劑的敘述，下列何者正確？",
    "o": [
-    "對牙髓有鎮靜作⽤",
+    "對牙髓有鎮靜作用",
     "黏合劑內部沒有氣泡",
-    "抗壓強度與汞⿑合⾦相同",
-    "與⾼強度陶瓷鍵結困難"
+    "抗壓強度與汞齊合金相同",
+    "與高強度陶瓷鍵結困難"
    ],
    "a": 3,
    "exp": "✅ (D) 玻璃離子體靠聚丙烯酸與鈣離子鍵結，而氧化鋯、氧化鋁等高強度陶瓷表面沒有可反應的玻璃相與鈣，因此鍵結困難，需改用含 MDP 的樹脂黏合劑。\n❌ (A) 具鎮靜（安撫牙髓）作用的是氧化鋅丁香油黏合劑。\n❌ (B) 手動調拌時仍會捲入氣泡，並非沒有氣泡。\n❌ (C) 玻璃離子體的抗壓強度遠低於汞齊。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，玻璃離子體章節"
@@ -729,9 +729,9 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "type": "single",
    "q": "下列何者不是動物實驗的特點？",
    "o": [
-    "較貼近⽣物體內複雜的交互作⽤",
-    "涉及法律及道德層⾯的重⼤問題以及需要監督",
-    "花費時間較⻑",
+    "較貼近生物體內複雜的交互作用",
+    "涉及法律及道德層面的重大問題以及需要監督",
+    "花費時間較長",
     "實驗變數容易控制"
    ],
    "a": 3,
@@ -741,7 +741,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列標準何者為國際標準化組織（International Organization for Standardization, ISO）所制定的醫療器材⽣物性評估⽅法？",
+   "q": "下列標準何者為國際標準化組織（International Organization for Standardization, ISO）所制定的醫療器材生物性評估方法？",
    "o": [
     "ISO 6872",
     "ISO 13356",
@@ -759,8 +759,8 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "o": [
     "需要經過抗原呈現細胞的處理和呈現",
     "藉由結合MHC class II和TCR活化T細胞",
-    "T細胞被活化後產⽣⼤量細胞激素",
-    "被活化的T細胞可能因⽽死亡"
+    "T細胞被活化後產生大量細胞激素",
+    "被活化的T細胞可能因而死亡"
    ],
    "a": 0,
    "exp": "✅ (A) 錯誤在此。超級抗原「不需要」經過抗原呈現細胞的處理，它直接以完整分子橋接第二型 MHC 的外側與 T 細胞受體的 Vβ 區。\n❌ (B) 正確。它藉由同時結合 MHC II 與 TCR 而活化 T 細胞。\n❌ (C) 正確。可活化多達 20% 的 T 細胞並釋出大量細胞激素（造成毒性休克）。\n❌ (D) 正確。過度活化後的 T 細胞會走向凋亡或失能。\n📚 出處：Janeway's Immunobiology，超級抗原章節"
@@ -771,9 +771,9 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "type": "single",
    "q": "下列何者屬於免疫複合體媒介的過敏反應（immune complex-mediated hypersensitivity）？",
    "o": [
-    "全⾝性⾎清病",
-    "輸⾎反應",
-    "接觸性⽪膚炎",
+    "全身性血清病",
+    "輸血反應",
+    "接觸性皮膚炎",
     "過敏性休克"
    ],
    "a": 0,
@@ -785,10 +785,10 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "type": "single",
    "q": "下列何者不是無活性疫苗（inactivated vaccine）？",
    "o": [
-    "流⾏性感冒疫苗（influenza vaccine）",
-    "沙克⼩兒⿇痺疫苗（Salk polio vaccine）",
+    "流行性感冒疫苗（influenza vaccine）",
+    "沙克小兒麻痺疫苗（Salk polio vaccine）",
     "A型肝炎疫苗（hepatitis A vaccine）",
-    "⿇疹疫苗（measles vaccine）"
+    "麻疹疫苗（measles vaccine）"
    ],
    "a": 3,
    "exp": "✅ (D) 麻疹疫苗是「活性減毒」疫苗（MMR 三合一），不是不活化疫苗。\n❌ (A) 注射型流感疫苗是不活化（分裂病毒或次單位）疫苗。\n❌ (B) 沙克小兒麻痺疫苗是不活化的注射型疫苗（沙賓才是口服活性減毒）。\n❌ (C) A 型肝炎疫苗是不活化病毒疫苗。\n📚 出處：Medical Microbiology，疫苗分類章節"
@@ -799,9 +799,9 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "type": "single",
    "q": "關於內毒素（endotoxin）的敘述，下列何者錯誤？",
    "o": [
-    "常常造成宿主發燒，甚⾄休克",
+    "常常造成宿主發燒，甚至休克",
     "主要的毒性成分為脂質A（lipid A）",
-    "為⾰蘭⽒陽性菌的細胞壁的構成成分",
+    "為革蘭氏陽性菌的細胞壁的構成成分",
     "無法製成類毒素"
    ],
    "a": 2,
@@ -815,8 +815,8 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "o": [
     "通稱為耐鹼性桿菌",
     "經由呼吸道傳染",
-    "不易被⾰蘭⽒染⾊法所染⾊",
-    "細胞壁酯質含量⾼，致使抵抗⼒較強"
+    "不易被革蘭氏染色法所染色",
+    "細胞壁酯質含量高，致使抵抗力較強"
    ],
    "a": 0,
    "exp": "✅ (A) 錯誤在此。結核分枝桿菌通稱「耐酸性（抗酸性）桿菌」，因其細胞壁的分枝菌酸使染色後不易被酸性酒精脫色，不是耐鹼性。\n❌ (B) 正確。它主要經由飛沫與飛沫核由呼吸道傳染。\n❌ (C) 正確。厚實的脂質細胞壁使革蘭氏染色不易著色。\n❌ (D) 正確。高脂質含量使其對乾燥、酸鹼與許多消毒劑有抵抗力。\n📚 出處：Medical Microbiology，分枝桿菌章節"
@@ -825,7 +825,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "下列何種⼝內細菌為感染性⼼內膜炎最常⾒的細菌？",
+   "q": "下列何種口內細菌為感染性心內膜炎最常見的細菌？",
    "o": [
     "S. mutans",
     "P. gingivalis",
@@ -839,7 +839,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為⾰蘭⽒陽性厭氧性（anaerobic）細菌？",
+   "q": "下列何者為革蘭氏陽性厭氧性（anaerobic）細菌？",
    "o": [
     "Veillonella",
     "Fusobacterium",
@@ -853,7 +853,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "慢性牙周炎（Chronic periodontitis）的致病菌P. gingivalis，可以⽤下列何者黏附於宿主⼝內的表⽪細胞（epithelial cell）？①FimA fimbriae ②Hemagglutinins ③Autotransporter protein",
+   "q": "慢性牙周炎（Chronic periodontitis）的致病菌P. gingivalis，可以用下列何者黏附於宿主口內的表皮細胞（epithelial cell）？①FimA fimbriae ②Hemagglutinins ③Autotransporter protein",
    "o": [
     "僅①",
     "②③",
@@ -871,7 +871,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "o": [
     "由兩個IgA形成IgA dimer",
     "polymeric IgA的J chain是由epithelial cell分泌",
-    "抑制細菌附著於宿主⼝內細胞",
+    "抑制細菌附著於宿主口內細胞",
     "唾液中的抗菌物質"
    ],
    "a": 1,
@@ -895,7 +895,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列那⼀種物質可改變Streptococcus mutans的耐酸性？",
+   "q": "下列那一種物質可改變Streptococcus mutans的耐酸性？",
    "o": [
     "OH-",
     "F-",
@@ -911,10 +911,10 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "type": "single",
    "q": "下列消毒劑中，何者對結核桿菌無效？",
    "o": [
-    "氯⼰定（chlorhexidine）",
+    "氯己定（chlorhexidine）",
     "酒精（alcohol）",
-    "雙氧⽔（hydrogen peroxide）",
-    "含氯漂⽩⽔（chlorine）"
+    "雙氧水（hydrogen peroxide）",
+    "含氯漂白水（chlorine）"
    ],
    "a": 0,
    "exp": "✅ (A) chlorhexidine 對結核桿菌無效（分枝菌酸的脂質細胞壁使其無法穿透），也不具殺芽孢能力，屬低度消毒劑。\n❌ (B) 70% 至 90% 的酒精對結核桿菌有效。\n❌ (C) 高濃度雙氧水屬中高度消毒劑，對結核桿菌有效。\n❌ (D) 含氯漂白水是對結核桿菌有效的中度消毒劑。\n📚 出處：CDC Guidelines for Disinfection and Sterilization"
@@ -923,7 +923,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物有類似aspirin之⽌痛和退燒作⽤，但抗發炎作⽤相當差，過量時易造成肝毒性（hepatotoxicity）？",
+   "q": "下列何種藥物有類似aspirin之止痛和退燒作用，但抗發炎作用相當差，過量時易造成肝毒性（hepatotoxicity）？",
    "o": [
     "Ibuprofen",
     "Paracetamol",
@@ -937,7 +937,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Meperidine與下列何者同時使⽤，會造成嚴重的副作⽤？",
+   "q": "Meperidine與下列何者同時使用，會造成嚴重的副作用？",
    "o": [
     "Antihypoglycemics",
     "Antibiotics",
@@ -951,7 +951,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Gray baby syndrome與下列何種抗⽣素的使⽤有關？",
+   "q": "Gray baby syndrome與下列何種抗生素的使用有關？",
    "o": [
     "Tetracycline",
     "Erythromycin",
@@ -965,7 +965,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是治療潰瘍性⼤腸結腸炎sulfasalazine的主要成分？",
+   "q": "下列何者是治療潰瘍性大腸結腸炎sulfasalazine的主要成分？",
    "o": [
     "Sulphamethoxazole",
     "Sulphapyridine",
@@ -979,7 +979,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列何種靜脈注射⿇醉劑，因抑制脊髓背⾓（dorsal horn of spinal cord）神經元之NMDA受器，⽽產⽣解離性⿇醉和鎮痛作⽤（dissociative anesthesia and analgesia）？",
+   "q": "下列何種靜脈注射麻醉劑，因抑制脊髓背角（dorsal horn of spinal cord）神經元之NMDA受器，而產生解離性麻醉和鎮痛作用（dissociative anesthesia and analgesia）？",
    "o": [
     "Thiopental",
     "Ketamine",
@@ -993,7 +993,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Halothane、enflurane 及isoflurane均會降低全⾝性之動脈⾎壓，但何者對⼼臟輸出（cardiac output）之影響最⼩？",
+   "q": "Halothane、enflurane 及isoflurane均會降低全身性之動脈血壓，但何者對心臟輸出（cardiac output）之影響最小？",
    "o": [
     "Halothane",
     "Enflurane",
@@ -1007,11 +1007,11 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列何種巴比妥（barbiturates）類藥物，其藥物作⽤的產⽣（onset of effect）最慢？",
+   "q": "下列何種巴比妥（barbiturates）類藥物，其藥物作用的產生（onset of effect）最慢？",
    "o": [
-    "⼝服phenobarbital",
-    "⼝服pentobarbital",
-    "⼝服secobarbital",
+    "口服phenobarbital",
+    "口服pentobarbital",
+    "口服secobarbital",
     "靜脈注射thiopental"
    ],
    "a": 0,
@@ -1021,7 +1021,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "使⽤苯重氮基鹽（benzodiazepine）藥物最常⾒的副作⽤是：",
+   "q": "使用苯重氮基鹽（benzodiazepine）藥物最常見的副作用是：",
    "o": [
     "睡意",
     "腹瀉",
@@ -1035,7 +1035,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "罹患thrombocytopenia的患者，在拔牙前應給予下列何者，才能避免拔牙後流⾎不⽌？",
+   "q": "罹患thrombocytopenia的患者，在拔牙前應給予下列何者，才能避免拔牙後流血不止？",
    "o": [
     "Vitamin K",
     "Protamine",
@@ -1049,7 +1049,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下列何種抗凝⾎劑需先和Antithrombin III結合之後，才能達到抗凝⾎作⽤？",
+   "q": "下列何種抗凝血劑需先和Antithrombin III結合之後，才能達到抗凝血作用？",
    "o": [
     "Heparin",
     "Dicumarol",
@@ -1063,7 +1063,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "⽪質脂酮（corticosteroids）中，⽬前臨床無吸入型製劑者為：",
+   "q": "皮質脂酮（corticosteroids）中，目前臨床無吸入型製劑者為：",
    "o": [
     "Budesonide（Pulmicort）",
     "Beclomethasone（Beclovent）",
@@ -1077,12 +1077,12 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "在alkylating agents所產⽣之副作⽤中，下列何者較不常⾒？",
+   "q": "在alkylating agents所產生之副作用中，下列何者較不常見？",
    "o": [
-    "骨髓⽅⾯的毒性",
-    "黏膜⽅⾯的毒性",
-    "神經⽅⾯的毒性",
-    "⽪膚⽅⾯的毒性"
+    "骨髓方面的毒性",
+    "黏膜方面的毒性",
+    "神經方面的毒性",
+    "皮膚方面的毒性"
    ],
    "a": 3,
    "exp": "✅ (D) 皮膚毒性（手足症候群、嚴重皮疹）主要見於抗代謝藥與標靶治療，在烷化劑較不常見。\n❌ (A) 骨髓抑制是烷化劑最典型且劑量限制性的毒性。\n❌ (B) 黏膜炎（口腔潰瘍）同樣是常見副作用。\n❌ (C) 神經毒性（如 ifosfamide 的腦病變）在烷化劑並不罕見。\n📚 出處：Katzung, Basic and Clinical Pharmacology，抗癌藥物章節"
@@ -1105,12 +1105,12 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "關於氟化物的作⽤，下列敘述何者錯誤？",
+   "q": "關於氟化物的作用，下列敘述何者錯誤？",
    "o": [
-    "萌牙前氟化物只對⼩窩與裂溝有作⽤",
-    "萌牙前與萌牙後氟化物皆有預防齲齒的作⽤",
-    "萌牙前與萌牙後氟化物對鄰接⾯的齲齒預防有相似的作⽤",
-    "飲⽔加氟對萌牙前與萌牙後皆有預防齲齒的作⽤"
+    "萌牙前氟化物只對小窩與裂溝有作用",
+    "萌牙前與萌牙後氟化物皆有預防齲齒的作用",
+    "萌牙前與萌牙後氟化物對鄰接面的齲齒預防有相似的作用",
+    "飲水加氟對萌牙前與萌牙後皆有預防齲齒的作用"
    ],
    "a": 0,
    "exp": "✅ (A) 錯誤在此。萌牙「前」攝取的氟會嵌入整顆牙齒的氫氧基磷灰石中（形成氟磷灰石），對平滑面與鄰接面同樣有保護作用，並非只對小窩裂溝有效。\n❌ (B) 正確。萌牙前與萌牙後的氟都有防齲效果。\n❌ (C) 正確。兩者對鄰接面齲齒的預防效果相近。\n❌ (D) 正確。飲水加氟同時提供萌牙前的全身性與萌牙後的局部作用。\n📚 出處：牙醫公共衛生學，氟化物防齲機轉章節"
@@ -1121,10 +1121,10 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "type": "single",
    "q": "下列有關Chlorhexidine藥物特性之說明，何者錯誤？",
    "o": [
-    "⼿術前刷⼿常⽤的Chlorhexidine濃度為4%",
+    "手術前刷手常用的Chlorhexidine濃度為4%",
     "Chlorhexidine對Gram-positive bacteria與Gram-negative bacteria都有效",
-    "⼀般來說含有酒精的Chlorhexidine配⽅，其抗菌效果較⽔溶液的Chlorhexidine配⽅強",
-    "Chlorhexidine對微⽣物孢⼦之殺菌（sporicidal）效果佳"
+    "一般來說含有酒精的Chlorhexidine配方，其抗菌效果較水溶液的Chlorhexidine配方強",
+    "Chlorhexidine對微生物孢子之殺菌（sporicidal）效果佳"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤在此。chlorhexidine「不具殺芽孢能力」，對細菌芽孢與結核桿菌都無效，屬低度消毒劑。\n❌ (A) 正確。外科刷手常用的是 4% chlorhexidine 洗手液。\n❌ (B) 正確。它對革蘭氏陽性與陰性菌都有效（對陽性菌尤佳）。\n❌ (C) 正確。含酒精的配方因兩種機轉相加，抗菌效果強於水溶液配方。\n📚 出處：CDC Guidelines for Disinfection and Sterilization"
@@ -1133,7 +1133,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent2'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "把各種狀態下的所有微⽣物完全殺死為下列何者？",
+   "q": "把各種狀態下的所有微生物完全殺死為下列何者？",
    "o": [
     "Sterilization",
     "Disinfection",

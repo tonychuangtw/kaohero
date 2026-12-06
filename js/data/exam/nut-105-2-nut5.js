@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['nut-105-2-nut5'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "教導幼稚園兒童飲食相關遊戲，是屬於社會認知理論（social cognitive theory）的何種因子？",
+   "q": "教導幼稚園兒童飲食相關遊戲，是屬於社會認知理論（social cognitive theory）的何種因子？",
    "o": [
     "行為因子（behavioral factors）",
     "個人因子（personal factors）",
@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['nut-105-2-nut5'] = {
    "type": "single",
    "q": "規劃社區營養計畫時，依內容有不同層級，下列何種層級最高？",
    "o": [
-    "執行規劃（active planning）",
+    "執行規劃（active planning）",
     "操作規劃（operational planning）",
     "方案規劃（program planning）",
     "策略規劃（strategic planning）"
@@ -556,9 +556,9 @@ window.APP_EXAM_PAPERS['nut-105-2-nut5'] = {
    "q": "某研究計畫分析該年度全國大專院校健檢資料及飲食習慣問卷，以找出那些飲食習慣和癌症有關。該計畫屬於下列何種研究設計？",
    "o": [
     "世代研究（cohort study）",
-    "臨床研究（clinical trial）",
+    "臨床研究（clinical trial）",
     "橫斷式研究（cross-sectional study）",
-    "病例對照研究（case-control study）"
+    "病例對照研究（case-control study）"
    ],
    "a": 2,
    "exp": "✅ (C) 橫斷式研究同時調查某一時點族群的暴露（飲食習慣）與結果（癌症），適用於分析全國健檢資料及問卷資料中飲食習慣與癌症的相關性，故選 C。\n❌ (A) 世代研究需追蹤同一族群一段時間後比較發病情形，本研究無追蹤設計。\n❌ (B) 臨床試驗需對介入措施進行隨機分派，本研究未進行介入。\n❌ (D) 病例對照研究需先選出病例組與對照組再回溯過去暴露，本研究由健檢資料同時取得暴露與結果。\n📚 出處：流行病學研究方法——橫斷式研究（cross-sectional study）之設計特色"

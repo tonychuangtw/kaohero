@@ -244,7 +244,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med4'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "關於多囊性腎發育不全（multicystic dysplastic kidney），下列敘述何者最不適當？",
+   "q": "關於多囊性腎發育不全（multicystic dysplastic kidney），下列敘述何者最不適當？",
    "o": [
     "另一側腎臟可能會有膀胱輸尿管逆流（vesicoureteral reflux）",
     "通常是雙側腎臟異常",
@@ -426,7 +426,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med4'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "6 歲男童，上課時常常坐不住，愛四處亂跑，無法專心學習，對老師的勸誡皆不聽從，同學們也都因此排擠 他。醫師評估可能是注意力不足／過動症（attention-deficit/hyperactivity disorder, ADHD），有關此 病症，下列敘述何者最適當？",
+   "q": "6 歲男童，上課時常常坐不住，愛四處亂跑，無法專心學習，對老師的勸誡皆不聽從，同學們也都因此排擠 他。醫師評估可能是注意力不足／過動症（attention-deficit/hyperactivity disorder, ADHD），有關此 病症，下列敘述何者最適當？",
    "o": [
     "診斷必要的條件包含腦波檢查結果是正常",
     "學齡前的孩子還太小，所以不應該有 ADHD 診斷",

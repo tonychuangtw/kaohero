@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['nut-110-1-nut3'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "有關 Crohn's disease 的敘述，下列何者正確？",
+   "q": "有關 Crohn's disease 的敘述，下列何者正確？",
    "o": [
     "是對小麥麩質過敏之疾病",
     "常出現傾食症候群的症狀",

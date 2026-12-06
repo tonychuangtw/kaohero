@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['nut-108-2-nut1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是花生四烯酸（arachidonic acid）的代謝衍生物？",
+   "q": "下列何者不是花生四烯酸（arachidonic acid）的代謝衍生物？",
    "o": [
     "PGE 2",
     "TXA 2",
@@ -383,11 +383,11 @@ window.APP_EXAM_PAPERS['nut-108-2-nut1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "血漿中的游離脂肪酸（free fatty acid）通常與下列何者結合？",
+   "q": "血漿中的游離脂肪酸（free fatty acid）通常與下列何者結合？",
    "o": [
     "白蛋白（albumin）",
     "膽固醇（cholesterol）",
-    "葡萄糖（glucose）",
+    "葡萄糖（glucose）",
     "磷脂質（phospholipids）"
    ],
    "a": 0,

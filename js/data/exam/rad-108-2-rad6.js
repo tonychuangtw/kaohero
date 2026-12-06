@@ -381,7 +381,7 @@ window.APP_EXAM_PAPERS['rad-108-2-rad6'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "併用下列何種物質可以提高腦血流灌注SPECT診斷短暫性腦缺血發作（transient ischemic attack, TIA）的敏感度？",
+   "q": "併用下列何種物質可以提高腦血流灌注SPECT診斷短暫性腦缺血發作（transient ischemic attack, TIA）的敏感度？",
    "o": [
     "Persantine（dipyridamole）",
     "Lasix",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['rad-108-2-rad6'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "使用99mTc-DTPA氣霧化成小懸浮粒子（aerosol particles）進行肺通氣掃描時，實際上約有多少藥物進入肺部？",
+   "q": "使用99mTc-DTPA氣霧化成小懸浮粒子（aerosol particles）進行肺通氣掃描時，實際上約有多少藥物進入肺部？",
    "o": [
     "2％～5％",
     "10％～15％",

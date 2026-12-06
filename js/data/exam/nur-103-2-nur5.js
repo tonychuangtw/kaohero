@@ -689,7 +689,7 @@ window.APP_EXAM_PAPERS['nur-103-2-nur5'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列何種指標最適合做為國家社會、經濟和衛生政策的綜合指標？盛行率（prevalence rate） 粗死亡率（crude mortality rate）原因別死亡率（cause-specific mortality rate） 致死率（fatality rate）",
+   "q": "下列何種指標最適合做為國家社會、經濟和衛生政策的綜合指標？盛行率（prevalence rate） 粗死亡率（crude mortality rate）原因別死亡率（cause-specific mortality rate） 致死率（fatality rate）",
    "o": [
     "",
     "",
@@ -705,12 +705,12 @@ window.APP_EXAM_PAPERS['nur-103-2-nur5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "2009 年的 H1N1 新型流感被世界衛生組織列為何種流行？",
+   "q": "2009 年的 H1N1 新型流感被世界衛生組織列為何種流行？",
    "o": [
-    "散發性流行（sporadic）",
-    "連鎖傳染流行（progressive epidemic）",
+    "散發性流行（sporadic）",
+    "連鎖傳染流行（progressive epidemic）",
     "地方性流行（endemic）",
-    "大流行（pandemic）"
+    "大流行（pandemic）"
    ],
    "a": 3,
    "exp": "✅ (D) 二〇〇九年H1N1新型流感在多國多洲同時流行，世界衛生組織提升至第六級，即大流行。\n❌ (A) 散發性流行指零星、無地域關聯的個案。\n❌ (B) 連鎖傳染流行描述的是人傳人的漸進擴散型態，不是世衛的分級。\n❌ (C) 地方性流行指某疾病長期存在於特定地區且維持一定盛行率。\n📚 出處：社區衛生護理學．流行病學／流行的型態"
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['nur-103-2-nur5'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列何種研究設計，最適合探討揮發性有機物（Volatile Organic Compounds，VOCs）的暴露與人體癌症發生間之因果關係？臨床試驗研究（clinical trial）社區介入研究（community intervention）橫斷式研究（cross-sectional study）回溯性世代研究（retrospective cohort study）",
+   "q": "下列何種研究設計，最適合探討揮發性有機物（Volatile Organic Compounds，VOCs）的暴露與人體癌症發生間之因果關係？臨床試驗研究（clinical trial）社區介入研究（community intervention）橫斷式研究（cross-sectional study）回溯性世代研究（retrospective cohort study）",
    "o": [
     "",
     "",
@@ -779,7 +779,7 @@ window.APP_EXAM_PAPERS['nur-103-2-nur5'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "社區評估時要了解社區民眾的互動方式，下列何種方法最適當？",
+   "q": "社區評估時要了解社區民眾的互動方式，下列何種方法最適當？",
    "o": [
     "收集戶政資料",
     "收集醫院就診資料",

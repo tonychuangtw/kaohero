@@ -638,11 +638,11 @@ window.APP_EXAM_PAPERS['den-109-1-dent1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "關於亨特-許雷格帶（bands of Hunter and Schreger）之敘述，下列何者正確？",
+   "q": "關於亨特-許雷格帶（bands of Hunter and Schreger）之敘述，下列何者正確？",
    "o": [
     "使用透光顯微鏡（transmitted light microscope）最有利觀察",
-    "發育過程中因鈣化不全所造成",
-    "與相鄰牙釉柱（enamel rod）的不同排列方向有關",
+    "發育過程中因鈣化不全所造成",
+    "與相鄰牙釉柱（enamel rod）的不同排列方向有關",
     "為牙本質的生長線"
    ],
    "a": 2,
@@ -666,7 +666,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "有關牙髓纖維母細胞（fibroblasts）的敘述，下列何者正確？",
+   "q": "有關牙髓纖維母細胞（fibroblasts）的敘述，下列何者正確？",
    "o": [
     "於牙髓其數目僅次於造牙本質細胞",
     "其數目於牙冠部較牙根部為多",
