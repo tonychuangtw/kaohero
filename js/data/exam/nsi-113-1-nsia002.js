@@ -111,7 +111,8 @@ window.APP_EXAM_PAPERS['nsi-113-1-nsia002'] = {
     "evaluate"
    ],
    "a": 2,
-   "fig": "img/q/113060_351_0211_7.webp"
+   "fig": "img/q/113060_351_0211_7.webp",
+   "exp": "✅ (C) 「evacuate residents」指將居民疏散到安全地點。連日豪雨使水位上升，救援隊因此受派撤離受困居民。\n❌ (A) 「export」指將貨物出口到國外，無法表達救人脫困的意思。\n❌ (B) 「exclude」指將人排除在外，與協助居民離開災區的目的不符。\n❌ (D) 「evaluate」指評估。救援隊可以評估災情，但此處要表達的是疏散居民。\n📚 出處：英語動詞辨義與搭配用法「evacuate residents」"
   },
   {
    "n": 8,
@@ -153,7 +154,8 @@ window.APP_EXAM_PAPERS['nsi-113-1-nsia002'] = {
     "proficient"
    ],
    "a": 2,
-   "fig": "img/q/113060_351_0211_10.webp"
+   "fig": "img/q/113060_351_0211_10.webp",
+   "exp": "✅ (C) 「delinquent」形容青少年有違法行為。「delinquent youths」意為「有違法行為的青少年」，呼應題句提到的犯罪行為與父親的犯罪背景。\n❌ (A) 「muscular」指肌肉發達，描述的是體格。\n❌ (B) 「superficial」指膚淺、流於表面，無法表達青少年有違法行為。\n❌ (D) 「proficient」指精通某項技能，題句並未談到技能或熟練程度。\n📚 出處：英語形容詞辨義與搭配用法「delinquent youths」"
   },
   {
    "n": 11,
