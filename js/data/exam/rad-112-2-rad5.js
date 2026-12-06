@@ -887,7 +887,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad5'] = {
     "僅①③"
    ],
    "a": 0,
-   "fig": "img/q/112100_309_55_62.webp"
+   "fig": "img/q/112100_309_55_62.webp",
+   "exp": "✅ (A) ①②③皆正確。三維 CT 模擬定位需用 CT 掃描儀取得影像、用雷射系統標示病人位置，並用治療計畫軟體模擬照射。\n❌ (B) 漏了③。軟體可在 CT 影像上設定治療等中心及照射野。\n❌ (C) 漏了①。CT 掃描儀取得病人在治療姿勢下的斷層影像，供三維重建。\n❌ (D) 漏了②。雷射系統將定位參考點投射到體表，供標記及後續擺位對準。\n📚 出處：IAEA《Radiation Oncology Physics》[第 5.9.2 節〈Computed tomography simulator〉](https://www-pub.iaea.org/mtcd/publications/pdf/pub1196_web.pdf#page=196)"
   },
   {
    "n": 63,
