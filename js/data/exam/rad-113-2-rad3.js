@@ -602,7 +602,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad3'] = {
     "double-saddle線圈"
    ],
    "a": 3,
-   "fig": "img/q/113090_309_33_42.webp"
+   "fig": "img/q/113090_309_33_42.webp",
+   "exp": "✅ (D) 圖中導線沿圓筒表面折返，形成成對的馬鞍形迴路，這是雙鞍形（Golay）線圈的特徵，可使磁場強度沿 X 軸或 Y 軸線性變化。\n❌ (A) 主磁場線圈通常以同軸環形繞組產生均勻的靜磁場 B₀。\n❌ (B) Z 軸梯度線圈典型為一對同軸圓環，兩環電流方向相反，使磁場強度沿筒身長軸變化。\n❌ (C) 體線圈常採鳥籠式射頻結構，外觀是兩端圓環由多根縱向直導體相連。\n📚 出處：MRI 橫向梯度線圈與射頻線圈的構造。[《Functional MRI: Methods and Applications》第 2 章〈Principles of Magnetic Resonance Imaging〉](https://users.fmrib.ox.ac.uk/~stuart/thesis/chapter_2/section2_6.html)"
   },
   {
    "n": 43,
