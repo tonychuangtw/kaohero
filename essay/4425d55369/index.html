@@ -14,7 +14,7 @@
 <meta property="og:description" content="普通考試「資料處理概要」申論題，民國 102～115 年共 56 題原題，53 題附本站自撰的參考答題架構（破題、架構、關鍵字、作答提醒）。">
 <meta property="og:image" content="https://kaohero.com/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"考英雄","item":"https://kaohero.com/"},{"@type":"ListItem","position":2,"name":"申論題庫","item":"https://kaohero.com/essay/"},{"@type":"ListItem","position":3,"name":"資料處理概要（普通考試）"}]},{"@type":"WebPage","@id":"https://kaohero.com/essay/4425d55369/#webpage","url":"https://kaohero.com/essay/4425d55369/","name":"資料處理概要 申論題歷屆試題與參考架構（普通考試）｜考英雄","description":"普通考試「資料處理概要」申論題，民國 102～115 年共 56 題原題，53 題附本站自撰的參考答題架構（破題、架構、關鍵字、作答提醒）。","inLanguage":"zh-Hant","dateModified":"2026-11-05","isPartOf":{"@id":"https://kaohero.com/#website"},"publisher":{"@id":"https://kaohero.com/#org"}},{"@type":"WebSite","@id":"https://kaohero.com/#website","url":"https://kaohero.com/","name":"考英雄","inLanguage":"zh-Hant"},{"@type":"Organization","@id":"https://kaohero.com/#org","name":"考英雄","url":"https://kaohero.com/","logo":{"@type":"ImageObject","url":"https://kaohero.com/img/logo.png","width":512,"height":512}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"考英雄","item":"https://kaohero.com/"},{"@type":"ListItem","position":2,"name":"申論題庫","item":"https://kaohero.com/essay/"},{"@type":"ListItem","position":3,"name":"資料處理概要（普通考試）"}]},{"@type":"WebPage","@id":"https://kaohero.com/essay/4425d55369/#webpage","url":"https://kaohero.com/essay/4425d55369/","name":"資料處理概要 申論題歷屆試題與參考架構（普通考試）｜考英雄","description":"普通考試「資料處理概要」申論題，民國 102～115 年共 56 題原題，53 題附本站自撰的參考答題架構（破題、架構、關鍵字、作答提醒）。","inLanguage":"zh-Hant","dateModified":"2026-12-06","isPartOf":{"@id":"https://kaohero.com/#website"},"publisher":{"@id":"https://kaohero.com/#org"}},{"@type":"WebSite","@id":"https://kaohero.com/#website","url":"https://kaohero.com/","name":"考英雄","inLanguage":"zh-Hant"},{"@type":"Organization","@id":"https://kaohero.com/#org","name":"考英雄","url":"https://kaohero.com/","logo":{"@type":"ImageObject","url":"https://kaohero.com/img/logo.png","width":512,"height":512}}]}</script>
 <link rel="icon" href="/img/logo.png" type="image/png">
 <link rel="stylesheet" href="/css/paper.css?v=20261105c">
 <script>(function(r){try{var o=JSON.parse(localStorage.getItem("kaohero.prefs")||"{}");if(o.fs)r.setAttribute("data-fs",o.fs);if(o.theme&&o.theme!=="auto")r.setAttribute("data-theme",o.theme);}catch(e){}})(document.documentElement)</script>
@@ -58,7 +58,7 @@
 <li class="kq"><div class="kqt"><span class="kn">1</span><p>在關聯式資料庫中建立一個名為「圖書」資料表，其欄位結構與資料表內容如下表所示：圖書編號           圖書名稱           出版社       作者          售價    數量B01   Visual Basic 6手冊   A公司       Mary        350   5 B02      Excel 2023      A公司       David       499   1 B03      Access 2023     B公司       Mary        600   2 B04    Python訓練手冊        C公司       Kathy       355   3 B05    手把手Word 2023      A公司       Mary        400   2 B06    E世代網頁設計           B公司       Kim         555   5 B07   T-SQL 2023程式設計     A公司       Helen       699   2</p><p>（一）寫出 SQL 語法查詢圖書名稱包含字串”手”的圖書名稱、出版社、作者的查詢結果，如下表所示：  （10 分）圖書名稱           出版社      作者Visual Basic 6手冊   A公司      Mary Python訓練手冊        C公司      Kathy手把手Word 2023       A公司      Mary</p><p>（二）寫出 SQL 語法查詢作者為”Mary”且數量小於 3 的圖書名稱、作者、數量，且圖書名稱為遞減排序的查詢結果，如下表所示：（15 分）圖書名稱              作者             數量手把手Word 2023         Mary            2 Access 2023        Mary            2</p><p>（三）寫出 SQL 語法查詢新增一個欄位進價（內容為售價*數量）   ，其數值介於 1000 至 2000 的圖書名稱、售價、數量、進價的查詢結果，如下表所示：（15 分）圖書名稱           售價    數量   進價Visual Basic 6手冊   350    5   1750 Access 2023     600    2   1200 Python訓練手冊        355    3   1065 T-SQL 2023程式設計      699    2   1398</p><p class="kmut">（40 分）</p></div>
 <div class="kexp"><p class="ktag">參考架構・破題</p><p>本題考 SQL 的 SELECT 基本查詢：LIKE 模糊比對、AND 複合條件與 ORDER BY 排序、在 SELECT 中以運算式產生計算欄位並用 BETWEEN 篩選。三小題各寫一段完整可執行的 SQL，並對照題目給的結果表驗算。</p><p class="kexp-lock">完整答題架構與關鍵字：<a href="/#/essay/gao2-%E8%B3%87%E6%96%99%E8%99%95%E7%90%86%E6%A6%82%E8%A6%81">到站內看全文</a></p></div>
 </li>
-<li class="kq"><div class="kqt"><span class="kn">2</span><p>資料結構中的佇列（Queue）是一個有序串列（List）      ，請說明佇列在加入（Insertion）和擷取（Retrieve）資料的原則；分別寫下以佇列方式加入和擷取｛6,23,11,27,58｝數字串列的順序情形。  （20 分）</p><p class="kmut">（20 分）</p></div>
+<li class="kq"><div class="kqt"><span class="kn">2</span><p>資料結構中的佇列（Queue）是一個有序串列（List）      ，請說明佇列在加入（Insertion）和擷取（Retrieve）資料的原則；分別寫下以佇列方式加入和擷取｛6,23,11,27,58｝數字串列的順序情形。  （20 分）</p><p class="kmut">（20 分）</p></div>
 <div class="kexp"><p class="ktag">參考架構・破題</p><p>本題考驗基礎資料結構佇列（Queue）之操作原理與資料循序存取追蹤，答題重點在於闡明先進先出（FIFO）之存取限制與指標移動方式，並依序完整列出指定數值串列在加入與擷取階段之狀態變化。</p><p class="kexp-lock">完整答題架構與關鍵字：<a href="/#/essay/gao2-%E8%B3%87%E6%96%99%E8%99%95%E7%90%86%E6%A6%82%E8%A6%81">到站內看全文</a></p></div>
 </li>
 <li class="kq"><div class="kqt"><span class="kn">3</span><p>請描述電子通勤（E-commuting）對於員工、公司、社會的好處。（20 分）</p><p class="kmut">（20 分）</p></div>
@@ -131,13 +131,13 @@
 </li>
 </ol></section>
 <section class="krel"><h2>107 年（考試時間 90 分鐘）　<a href="https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&amp;code=107090&amp;c=415&amp;s=1503&amp;q=1" rel="noopener nofollow">原卷 PDF</a></h2><ol class="klist">
-<li class="kq"><div class="kqt"><span class="kn">1</span><p>通訊傳輸依同一時間傳輸的資料線數多寡，可分為並列傳輸（Parallel）與序列傳輸（Serial），請分別解釋兩種傳輸方式之差異。（25 分）</p><p class="kmut">（25 分）</p></div>
+<li class="kq"><div class="kqt"><span class="kn">1</span><p>通訊傳輸依同一時間傳輸的資料線數多寡，可分為並列傳輸（Parallel）與序列傳輸（Serial），請分別解釋兩種傳輸方式之差異。（25 分）</p><p class="kmut">（25 分）</p></div>
 <div class="kexp"><p class="ktag">參考架構・破題</p><p>並列傳輸一次用多條資料線同時傳送多個位元，序列傳輸則以單一資料線逐一傳送位元。作答先定義兩者並畫示意，再從速度、距離、成本、干擾、同步等面向比較，最後補充現況為何序列傳輸成為主流。</p><p class="kexp-lock">完整答題架構與關鍵字：<a href="/#/essay/gao2-%E8%B3%87%E6%96%99%E8%99%95%E7%90%86%E6%A6%82%E8%A6%81">到站內看全文</a></p></div>
 </li>
-<li class="kq"><div class="kqt"><span class="kn">2</span><p>試比較陣列（Array）與鏈結串列（Linked List）之差異？（25 分）</p><p class="kmut">（25 分）</p></div>
+<li class="kq"><div class="kqt"><span class="kn">2</span><p>試比較陣列（Array）與鏈結串列（Linked List）之差異？（25 分）</p><p class="kmut">（25 分）</p></div>
 <div class="kexp"><p class="ktag">參考架構・破題</p><p>陣列與鏈結串列都是線性資料結構，差別在記憶體配置方式：陣列使用連續記憶體、可隨機存取；鏈結串列以指標串接分散節點、插入刪除彈性。作答先定義並畫圖，再從多個面向列表比較，最後說明適用情境。</p><p class="kexp-lock">完整答題架構與關鍵字：<a href="/#/essay/gao2-%E8%B3%87%E6%96%99%E8%99%95%E7%90%86%E6%A6%82%E8%A6%81">到站內看全文</a></p></div>
 </li>
-<li class="kq"><div class="kqt"><span class="kn">3</span><p>序列傳輸若依資料是否同步可分為：同步傳輸（Synchronous Transmission）、非同步傳輸（Asynchronous Transmission），請解釋兩者差異。（25 分）</p><p class="kmut">（25 分）</p></div>
+<li class="kq"><div class="kqt"><span class="kn">3</span><p>序列傳輸若依資料是否同步可分為：同步傳輸（Synchronous Transmission）、非同步傳輸（Asynchronous Transmission），請解釋兩者差異。（25 分）</p><p class="kmut">（25 分）</p></div>
 <div class="kexp"><p class="ktag">參考架構・破題</p><p>同步與非同步傳輸的差異在於收發雙方如何取得位元時序的一致：非同步以字元為單位、靠起始位元與停止位元對齊；同步以區塊（訊框）為單位、靠共同時脈或同步字元對齊。作答先分別定義並畫格式圖，再列表比較。</p><p class="kexp-lock">完整答題架構與關鍵字：<a href="/#/essay/gao2-%E8%B3%87%E6%96%99%E8%99%95%E7%90%86%E6%A6%82%E8%A6%81">到站內看全文</a></p></div>
 </li>
 <li class="kq"><div class="kqt"><span class="kn">4</span><p>電腦軟體可區分為系統軟體及應用軟體，請解釋兩者之差異。（25 分）</p><p class="kmut">（25 分）</p></div>
@@ -145,7 +145,7 @@
 </li>
 </ol></section>
 <section class="krel"><h2>106 年（考試時間 90 分鐘）　<a href="https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&amp;code=106090&amp;c=414&amp;s=1317&amp;q=1" rel="noopener nofollow">原卷 PDF</a></h2><ol class="klist">
-<li class="kq"><div class="kqt"><span class="kn">1</span><p>在 TCP/IP 網路架構中，傳輸控制協定（Transmission Control Protocol，TCP）是一種連接導向且可靠的傳輸層通訊協定，請問 TCP 是採用怎樣的機制因而能夠提供可靠傳輸的功能？（10 分）此外，我們也知道資料傳輸的接收端可能會處於忙碌當中或者網際網路會發生壅塞，所以請問 TCP 是採用怎樣的機制進行流量控制（Flow（10 分）和壅塞控制（Congestion Control）？（10 分）Control）</p><p class="kmut">（30 分）</p></div>
+<li class="kq"><div class="kqt"><span class="kn">1</span><p>在 TCP/IP 網路架構中，傳輸控制協定（Transmission Control Protocol，TCP）是一種連接導向且可靠的傳輸層通訊協定，請問 TCP 是採用怎樣的機制因而能夠提供可靠傳輸的功能？（10 分）此外，我們也知道資料傳輸的接收端可能會處於忙碌當中或者網際網路會發生壅塞，所以請問 TCP 是採用怎樣的機制進行流量控制（Flow（10 分）和壅塞控制（Congestion Control）？（10 分）Control）</p><p class="kmut">（30 分）</p></div>
 <div class="kexp"><p class="ktag">參考架構・破題</p><p>TCP 是連接導向的傳輸層協定，透過三向交握建立連線，並以序號、確認、計時重傳、檢查碼提供可靠傳輸；以接收端通告的滑動視窗做流量控制；以壅塞視窗搭配慢啟動、壅塞避免等演算法做壅塞控制。依題目三小題分段作答。</p><p class="kexp-lock">完整答題架構與關鍵字：<a href="/#/essay/gao2-%E8%B3%87%E6%96%99%E8%99%95%E7%90%86%E6%A6%82%E8%A6%81">到站內看全文</a></p></div>
 </li>
 <li class="kq"><div class="kqt"><span class="kn">2</span><p>一個完善的資訊系統的安全防範措施，應包括：「預防」、「偵測」以及「復原」等三種層次的考量。請詳細說明此三種資訊安全防範措施。（20 分）G × (m1 + m2 )</p><p class="kmut">（20 分）</p></div>
@@ -203,23 +203,23 @@
 </li>
 </ol></section>
 <section class="krel"><h2>102 年（考試時間 90 分鐘）　<a href="https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?t=Q&amp;code=102090&amp;c=413&amp;s=1502&amp;q=1" rel="noopener nofollow">原卷 PDF</a></h2><ol class="klist">
-<li class="kq"><div class="kqt"><span class="kn">1</span><p>有一所學校的教務行政系統，以 SQL Server 建構資料庫；資料庫使用的離峰時段是星期日，每天離峰時段是晚上 10:00 下班後（因為有夜間部），因為資料庫的資料 量很大，只能一星期執行一次完整資料庫備份，但希望每天補強完整資料庫備份，交易記錄允許 3 小時的資料損失。請您為此學校教務行政系統資料庫規劃 SQL Server 的備份策略。（25 分）</p><p class="kmut">（25 分）</p></div>
+<li class="kq"><div class="kqt"><span class="kn">1</span><p>有一所學校的教務行政系統，以 SQL Server 建構資料庫；資料庫使用的離峰時段是星期日，每天離峰時段是晚上 10:00 下班後（因為有夜間部），因為資料庫的資料 量很大，只能一星期執行一次完整資料庫備份，但希望每天補強完整資料庫備份，交易記錄允許 3 小時的資料損失。請您為此學校教務行政系統資料庫規劃 SQL Server 的備份策略。（25 分）</p><p class="kmut">（25 分）</p></div>
 <div class="kexp"><p class="ktag">參考架構・破題</p><p>題目條件是「每週只能做一次完整備份、每天要補強、交易資料最多損失 3 小時」，對應 SQL Server 的三種備份：完整備份、差異備份、交易記錄備份，並須搭配完整復原模式。作答要給出排程表，再說明還原順序。</p><p class="kexp-lock">完整答題架構與關鍵字：<a href="/#/essay/gao2-%E8%B3%87%E6%96%99%E8%99%95%E7%90%86%E6%A6%82%E8%A6%81">到站內看全文</a></p></div>
 </li>
-<li class="kq"><div class="kqt"><span class="kn">2</span><p>請回答下列問題：</p><p>（一）說明子網路遮罩（Subnet Mask）的功能。（7 分）</p><p>（二）請以 Class C 的 IP 192.128.205.71 位址實例，使用預設子網路遮罩求得網路位址的步驟。（8 分）</p><p class="kmut">（15 分）</p></div>
+<li class="kq"><div class="kqt"><span class="kn">2</span><p>請回答下列問題：</p><p>（一）說明子網路遮罩（Subnet Mask）的功能。（7 分）</p><p>（二）請以 Class C 的 IP 192.128.205.71 位址實例，使用預設子網路遮罩求得網路位址的步驟。（8 分）</p><p class="kmut">（15 分）</p></div>
 <div class="kexp"><p class="ktag">參考架構・破題</p><p>子網路遮罩用來區分 IP 位址中的網路部分與主機部分。第二小題要把 IP 與預設遮罩化成二進位做 AND 運算，步驟要完整寫出。</p><p class="kexp-lock">完整答題架構與關鍵字：<a href="/#/essay/gao2-%E8%B3%87%E6%96%99%E8%99%95%E7%90%86%E6%A6%82%E8%A6%81">到站內看全文</a></p></div>
 </li>
-<li class="kq"><div class="kqt"><span class="kn">3</span><p>請闡述網路採購（Internet Procurement）的定義？（5 分）請闡述電子資料交換（Electronic Data Interchange, EDI）的定義？（5 分）為何延伸標記語言（Extensible Markup Language, XML）在網路採購中能夠做到以往 EDI 無法突破的限制？（5 分）</p><p class="kmut">（15 分）</p></div>
+<li class="kq"><div class="kqt"><span class="kn">3</span><p>請闡述網路採購（Internet Procurement）的定義？（5 分）請闡述電子資料交換（Electronic Data Interchange, EDI）的定義？（5 分）為何延伸標記語言（Extensible Markup Language, XML）在網路採購中能夠做到以往 EDI 無法突破的限制？（5 分）</p><p class="kmut">（15 分）</p></div>
 <div class="kexp"><p class="ktag">參考架構・破題</p><p>本題由定義到比較：先界定網路採購與 EDI，再說明 XML 如何以開放、可延伸、低成本的特性，突破傳統 EDI 成本高、格式僵化、只有大企業用得起的限制。</p><p class="kexp-lock">完整答題架構與關鍵字：<a href="/#/essay/gao2-%E8%B3%87%E6%96%99%E8%99%95%E7%90%86%E6%A6%82%E8%A6%81">到站內看全文</a></p></div>
 </li>
-<li class="kq"><div class="kqt"><span class="kn">4</span><p>請回答下列問題：</p><p>（一）何謂 TCP 協定滑動窗（Sliding Window）？（5 分）</p><p>（二）何謂常用埠（Well-Know Port）？（5 分）</p><p>（三）何謂中繼器（Repeater）？（5 分）</p><p class="kmut">（15 分）</p></div>
+<li class="kq"><div class="kqt"><span class="kn">4</span><p>請回答下列問題：</p><p>（一）何謂 TCP 協定滑動窗（Sliding Window）？（5 分）</p><p>（二）何謂常用埠（Well-Know Port）？（5 分）</p><p>（三）何謂中繼器（Repeater）？（5 分）</p><p class="kmut">（15 分）</p></div>
 <div class="kexp"><p class="ktag">參考架構・破題</p><p>三個名詞解釋分屬傳輸層流量控制、應用程式埠號、實體層設備。每小題 5 分，各寫定義、運作方式與一個例子即可。</p><p class="kexp-lock">完整答題架構與關鍵字：<a href="/#/essay/gao2-%E8%B3%87%E6%96%99%E8%99%95%E7%90%86%E6%A6%82%E8%A6%81">到站內看全文</a></p></div>
 </li>
-<li class="kq"><div class="kqt"><span class="kn">5</span><p>按不遞減排序後的資料如下：3, 5, 11, 25, 33, 38, 42, 53, 65, 72, 74，以下列三種搜尋法搜尋鍵值 65，各需比較幾次？並請寫下搜尋步驟。（每小題 5 分，共 15 分）</p><p>（一）循序搜尋法（Sequential Search）</p><p>（二）二元搜尋法（Binary Search）</p><p>（三）內插搜尋法（Interpolation Search）六、請比較下列鏈結串列敘述的差異：（每小題 5 分，共 15 分）</p><p>（一）鏈結串列與陣列的差異為何？</p><p>（二）LinkedBag 與 ArrayBag 類別之間有何共通點？</p><p>（三）雙向鏈結串與單向鏈結串之間有何不同？</p><p class="kmut">（15 分）</p></div>
+<li class="kq"><div class="kqt"><span class="kn">5</span><p>按不遞減排序後的資料如下：3, 5, 11, 25, 33, 38, 42, 53, 65, 72, 74，以下列三種搜尋法搜尋鍵值 65，各需比較幾次？並請寫下搜尋步驟。（每小題 5 分，共 15 分）</p><p>（一）循序搜尋法（Sequential Search）</p><p>（二）二元搜尋法（Binary Search）</p><p>（三）內插搜尋法（Interpolation Search）六、請比較下列鏈結串列敘述的差異：（每小題 5 分，共 15 分）</p><p>（一）鏈結串列與陣列的差異為何？</p><p>（二）LinkedBag 與 ArrayBag 類別之間有何共通點？</p><p>（三）雙向鏈結串與單向鏈結串之間有何不同？</p><p class="kmut">（15 分）</p></div>
 <div class="kexp"><p class="ktag">參考架構・破題</p><p>本題為搜尋法實作題（題目文字後段併入了第六題鏈結串列比較）。資料共 11 筆，65 位於第 9 筆，三種方法比較次數分別為 9、2、1 次，關鍵在寫出索引、公式與每一步比較。</p><p class="kexp-lock">完整答題架構與關鍵字：<a href="/#/essay/gao2-%E8%B3%87%E6%96%99%E8%99%95%E7%90%86%E6%A6%82%E8%A6%81">到站內看全文</a></p></div>
 </li>
 </ol></section>
-<p class="kfine">題目來源：<a href="https://wwwq.moex.gov.tw/exam/wFrmExamQandA.aspx" rel="noopener">考選部考畢試題查詢平臺</a>（政府資訊公開資料）；參考架構為本站自撰，僅供準備方向參考，非官方標準答案。最後更新：<time datetime="2026-11-05">2026-11-05</time>。</p>
+<p class="kfine">題目來源：<a href="https://wwwq.moex.gov.tw/exam/wFrmExamQandA.aspx" rel="noopener">考選部考畢試題查詢平臺</a>（政府資訊公開資料）；參考架構為本站自撰，僅供準備方向參考，非官方標準答案。最後更新：<time datetime="2026-12-06">2026-12-06</time>。</p>
 </main>
 <footer class="kft"><a href="/">考英雄首頁</a>　·　<a href="/essay/">申論題庫總覽</a>　·　<a href="/exam/">選擇題考古題總覽</a></footer>
 </body></html>
