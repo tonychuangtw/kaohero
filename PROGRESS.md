@@ -1,10 +1,23 @@
 STATUS: in-progress
-OBJECTIVE: 依 Tony 12/06 22:17 TG 1791「繼續開發下去，開 3 線同時做，我沒說停之前不要停」，exp-worker codex 3 條續寫剩餘醫事類詳解（12/06 起剩 139 卷 8,362 題：aud、dtt 等）。
-NEXT_ACTION: worker 自己跑；喚醒時看 tail ~/.claude/exp-worker.log 最後一行時間與 exp-worker.failed，寫完後繼續找下一批可做的（Tony 沒說停）。
-VALIDATION: node tools/exp-next.js 剩 0 卷；log「全部收工」。
+OBJECTIVE: 依 Tony 12/06 22:17 TG 1791「繼續開發下去，開 3 線同時做，我沒說停之前不要停」：exp-worker codex 3 條續寫詳解（12/07 06:45 剩 992 卷 11,640 題，含新批 298 卷與修好後放回的零星題），同時修題庫轉檔毛病、找下一批可收的考試。
+NEXT_ACTION: ① worker 自己跑，喚醒時看 ~/.claude/exp-worker.log 最後一行時間與 exp-worker.failed；② 做下方「12/07 題庫修補」的未完清單；③ 盤點關務特考（與身心障礙特考同場，111、112 年代碼 111050、112050）。
+VALIDATION: node tools/exp-next.js 剩 0 卷；node test/lint.js 沒有輸出；node test/test.js 全過。
 BLOCKERS: 無（codex 週額度到 98% 會被 codex-limit-alert 暫停，屆時改 blocked 等重置）。
 PATHS: med5 工作目錄 ~/exam-pdfs/med5（inv-full.json 原始、inv.json 已剔除「相當高考」類科與 106111／106060；fixes.json 手修題幹；tools/figfix.py 補圖）；gen_bank.py 新 spec rad／rt／vet／mid／opt／slp／aud／dtt；消防 ~/exam-pdfs/fire；社工師 ~/exam-pdfs/sw；企劃頁 https://tony-plans.pages.dev/kaohero/daily-update ；tools/daily-release.sh、release-queue.json、release-next.js、moex-watch.py
-UPDATED: 2026-12-06 22:20（台北）
+UPDATED: 2026-12-07 06:46（台北）
+
+## 2026-12-07 題庫修補（ff33272b9、72b0a2938 與之後的 commit）
+
+- 上一批 139 卷 12/07 03:05 寫完：7,568 題、跳 794、失敗 0。
+- 最後三輪：新掛原卷圖 3,039＋1,131＋17 題、承上題共用圖 324＋66 題、韓語導遊 105 年整卷還原、相容區漢字換回一般漢字 183,809 字（考卷 2,079 檔、申論 995 檔）。考卷、模考、申論靜態頁已全量重產。
+- 8 種轉檔毛病做成 test/lint.js，併進 test.js（只測已上架卷）；單獨跑 node test/lint.js 連待上架卷一起看，目前 0 筆。
+- 未完清單（都要對原卷，不急）：
+  - [ ] 可能仍缺文章（外語）：chu-102-e006、chu-103-e002、chu-103-e006、chu-105-e006 各 #46～50；jud-102-judb002、judc002 #47～50；jud-111-judc002 #46～50；pol-102-b006 #57～60；rai-103-raic006 #41～45；tou-103-l004、tou-104-d004、tou-107-d010、tou-108-d006、tou-110-d006、tou-111-l008 #76～80；loc-102-a002 #36～39；loc-105-c006 #41～45；tou-107-d016、tou-109-d004 #71～75
+  - [ ] 可能仍缺文章（中文）：gao-103-g001、gao-105-p001 #9～10；jud-102-juda001、judb001 #6；loc-102-b001、loc-103-b001、pol-103-c001 #10；pol-102-c001 #8～9；rai-105-raib001 #9；tou-112-d009 #14
+  - [ ] 選項是圖、可改 needfig：gao-106-p024 #18、gao-108-p024 #1、gao-106-p027 #11、loc-112-a008 #4、nsi-114-nsib008 #30、rai-102-raic014 #3、rai-109-raia011 #14
+  - [ ] 題幹換行處誤插「＿＿＿」，要比對 PDF 行尾；外文換行少空格
+  - [ ] 舊圖片題題幹尾黏著四個選項文字（nut-103-2、slp-103-2、nur-103～105 等）
+  - [ ] loc-107-1-a008 #7 有 alt:[3]，詳解卻寫 D 錯
 
 ## 2026-12-04 語言治療師完成，暫停詳解
 
@@ -618,7 +631,7 @@ DeepSeek 跑批次、圖片題最後用 claude 補，等他決定要不要接成
 Gemini 週限 09/23 10:26 才重置，在那之前只有 claude 可用。已把 A（繼續跑）／B（停到 09/23）／C（只補日語卷）問 Tony，等他回。
 
 <!-- exp-worker:start -->
-（自動更新，勿手改）詳解批次由 tools/exp-worker.sh 逐卷開新 session 執行（範圍 .，引擎 codex/default（訂閱））。最後一卷：rad-110-2-rad2 110 年第二次　醫學物理學與輻射安全，寫 3 題、跳過 0 題，12/07 06:46 台北。跳過的題記在 tools/exp-skips.json；失敗的卷在 ~/.claude/exp-worker.failed；每卷紀錄 ~/.claude/exp-worker.log。
+（自動更新，勿手改）詳解批次由 tools/exp-worker.sh 逐卷開新 session 執行（範圍 .，引擎 codex/default（訂閱））。最後一卷：rad-110-1-rad3 110 年第一次　放射線器材學，寫 1 題、跳過 0 題，12/07 06:46 台北。跳過的題記在 tools/exp-skips.json；失敗的卷在 ~/.claude/exp-worker.failed；每卷紀錄 ~/.claude/exp-worker.log。
 <!-- exp-worker:end -->
 
 ## DeepSeek 的法條條號不可信（2026-09-18 Tony 要求抽查後發現）
