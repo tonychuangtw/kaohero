@@ -584,7 +584,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b002'] = {
     "Thanks to the effort of the secretary, the introverted writer can concentrate on his work and thus becomehighly praised.",
     "The inner life of the writer remains secret. Only his secretary knows why he focuses on his writing.",
     "The tedious routine life is too much for the writer to bear, so he needs a secretary to help him.",
-    "The writer becomes even more concentrated because everything in life has been taken care of by hissecretary.請回答第 42 題至第 46 題：In the summer of 1964, the well-known writer and editor Norman Cousins became very ill. He consulted his"
+    "The writer becomes even more concentrated because everything in life has been taken care of by hissecretary."
    ],
    "a": 3,
    "exp": "✅ (D) 原句指出秘書打理生活瑣事使作家能更專注於內心世界，選項 (D)「因生活中一切均由秘書照料妥當，作家得以更加專注」能完整對應文意。\n❌ (A) 該選項多出了「因此備受讚譽（become highly praised）」之內容，原文並未提及。\n❌ (B) 該選項將 inwardness 誤解為「內心生活保持秘密（remains secret）」，扭曲字詞意義。\n❌ (C) 該選項稱瑣碎日常令作家無法承受，偏離原句強調日常生活負擔卸除後促進內心專注之因果關聯。\n📚 出處：英文句意理解與同義改寫"

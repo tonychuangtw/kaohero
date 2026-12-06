@@ -500,7 +500,7 @@ window.APP_EXAM_PAPERS['loc-107-1-c002'] = {
     "交易成本過高",
     "資訊不對稱",
     "切割碎裂的財產權",
-    "各逐其利引發的資源耗竭請依下文回答第 36 題至第 39 題：Many organizations are trying to find a solution to the problem of world hunger, and CARE is one of them. It"
+    "各逐其利引發的資源耗竭"
    ],
    "a": 1,
    "exp": "✅ (B) 賣方知道魚種真相而買方無從辨識，形成買賣雙方掌握資訊的落差，導致消費者受騙，正是資訊不對稱。\n❌ (A) 交易成本指搜尋、協商與履約的耗費。\n❌ (C) 財產權切割是共有資源的問題。\n❌ (D) 資源耗竭是共有財悲歌的結果，本例的核心是混充詐欺。\n📚 出處：經濟學（資訊不對稱與逆選擇）"

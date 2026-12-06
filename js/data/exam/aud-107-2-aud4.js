@@ -65,7 +65,7 @@ window.APP_EXAM_PAPERS['aud-107-2-aud4'] = {
     "雙耳方向性同步",
     "透過雙耳同步壓縮功能，保留雙耳間音強差（interaural intensity difference, IID）線索",
     "雙耳選配不同外型的助聽器，透過不同音質給予佩戴者更多聲源線索",
-    "雙耳選配程式同步請依下列圖①至圖⑤回答第 5 題至第 9 題："
+    "雙耳選配程式同步"
    ],
    "a": 2,
    "exp": "✅ (C) 左右耳使用不同外型，可能因麥克風位置不同而改變兩耳原有的音量差與頻譜差。這種人為差異無法穩定指示聲源方位。\n❌ (A) 同步切換方向性模式，可減少左右耳收音模式不一致造成的偏差。\n❌ (B) 同步壓縮有助保留雙耳間音強差，供左右定位使用。\n❌ (D) 同步切換聆聽程式，可避免只有一耳改變增益或收音模式。\n📚 出處：雙耳助聽器的同步處理與聲源定位線索"
@@ -81,7 +81,8 @@ window.APP_EXAM_PAPERS['aud-107-2-aud4'] = {
     "動態範圍（dynamic range, DR）",
     "長期平均語音頻譜（long-term average speech spectrum, LTASS）"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107110_110_0904_5.webp"
   },
   {
    "n": 6,
@@ -94,7 +95,8 @@ window.APP_EXAM_PAPERS['aud-107-2-aud4'] = {
     "功能型聽力損失",
     "資訊不足，無從判斷"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107110_110_0904_5.webp"
   },
   {
    "n": 7,
@@ -107,7 +109,8 @@ window.APP_EXAM_PAPERS['aud-107-2-aud4'] = {
     "NAL-NL2",
     "NAL-RP"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/107110_110_0904_5.webp"
   },
   {
    "n": 8,
@@ -120,7 +123,8 @@ window.APP_EXAM_PAPERS['aud-107-2-aud4'] = {
     "採用新的選配公式",
     "開啟助聽器的自適性方向性麥克風功能"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107110_110_0904_5.webp"
   },
   {
    "n": 9,
@@ -133,7 +137,8 @@ window.APP_EXAM_PAPERS['aud-107-2-aud4'] = {
     "中樞聽覺處理障礙（central auditory processing disorder）",
     "功能性聽力損失（functional hearing loss）"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107110_110_0904_5.webp"
   },
   {
    "n": 10,

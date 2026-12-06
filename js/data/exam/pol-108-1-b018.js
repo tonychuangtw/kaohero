@@ -795,7 +795,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b018'] = {
     "paramedics",
     "cookers",
     "pharmacist",
-    "helper請依下文回答第 57 題至第 60 題There is perhaps no single substance so vital to life yet so often taken for granted in modern times"
+    "helper"
    ],
    "a": 0,
    "exp": "✅ (A) paramedics 意為「緊急救護人員」，為複數名詞，文意符合急救時持續加壓止血直到專業醫護人員抵達，且文法吻合複數動詞 arrive。\n❌ (B) cookers 意為廚具、炊具，與傷口急救無關。\n❌ (C) pharmacist 意為藥劑師，為單數名詞，與後方複數動詞 arrive 之主謂一致性不符。\n❌ (D) helper 意為助手、幫手，為單數名詞，文法上無法搭配複數動詞 arrive。\n📚 出處：緊急醫療救護英文；paramedics（急救救護人員）。"

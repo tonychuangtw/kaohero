@@ -136,7 +136,7 @@ window.APP_EXAM_PAPERS['gao-106-1-g003'] = {
     "支出移轉（redirection）",
     "節流分享（gain-sharing）",
     "標竿學習（benchmark learning）",
-    "總額控制（spending celling）20140－20340 全一張22240 （背面）"
+    "總額控制（spending celling）"
    ],
    "a": 1,
    "exp": "✅ (B) 容許機關保留部分因創新而節省的經費自行運用，稱節流分享（gain-sharing）。\n❌ (A) 支出移轉指經費在用途間的移用。\n❌ (C) 標竿學習係向最佳實務看齊。\n❌ (D) 總額控制係就支出上限加以管制。\n📚 出處：新公共管理－預算彈性化。"

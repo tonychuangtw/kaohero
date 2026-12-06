@@ -122,7 +122,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b003'] = {
     "自主性（autonomy）",
     "技能一致性（skill unity）",
     "任務重要性（task identity）",
-    "任務完整性（task significance）13330、13730"
+    "任務完整性（task significance）"
    ],
    "a": 1,
    "exp": "✅ (B) 赫克曼與奧德罕（Hackman & Oldham）的工作特性模式（JCM）包含五項核心維度，其中為「技能多樣性（skill variety）」，而非「技能一致性（skill unity）」，故非該模式主要因素。\n❌ (A) 自主性（autonomy）為五大核心維度之一，能使員工感受到對工作成果的責任感，有效提高工作滿足感與績效。\n❌ (C) 任務重要性（task significance）／同一性（task identity）為核心維度，能讓員工了解工作對他人與組織的貢獻，強化心理意義感。\n❌ (D) 任務完整性（task identity）為核心維度，指從頭到尾完成一份有明確成果之完整工作，能顯著提升員工對工作的認同感。\n📚 出處：行政學－工作特性模式（Job Characteristics Model, JCM）。"

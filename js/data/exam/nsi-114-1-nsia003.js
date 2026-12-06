@@ -639,7 +639,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsia003'] = {
     "assertive",
     "accurate",
     "essential",
-    "excessive請依下文回答第 46 題至第 50 題Mark Bertram, 46, lost the tips of two fingers at work in 2018 when his hand became trapped in a fan belt."
+    "excessive"
    ],
    "a": 2,
    "exp": "✅ (C) essential 意為「不可或缺的、必要的」。句子說來台灣一定要逛夜市，因為夜市是在地體驗中不可或缺的一環，語意完全吻合 must visit 的強調。\n❌ (A) assertive 是「果斷自信的」，用於形容人的態度。\n❌ (B) accurate 是「準確的」，用於資訊或測量，不能說體驗的一部分很準確。\n❌ (D) excessive 是「過度的」，帶負面意味，與推薦造訪的語氣相反。\n📚 出處：字彙辨析 essential／assertive／accurate／excessive"

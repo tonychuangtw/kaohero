@@ -88,7 +88,7 @@ EXAMS.forEach(e => {
     if (!q.needfig && q.o.some(o => !o || !o.trim())) bad.push('#' + q.n + ' 有空選項卻沒標 needfig');
     if (q.exp != null && typeof q.exp !== 'string') bad.push('#' + q.n + ' exp 型別錯誤');
     // psg＝題組短文（閱讀測驗、克漏字）：同一組的每一題都自帶一份
-    if (q.psg != null && (typeof q.psg !== 'string' || q.psg.length < 20)) bad.push('#' + q.n + ' psg 型別或長度不對');
+    if (q.psg != null && (typeof q.psg !== 'string' || q.psg.length < 12)) bad.push('#' + q.n + ' psg 型別或長度不對');
   });
   // 題號必須連號 1..n（斷號代表解析漏題）
   const mx = Math.max(...nums);

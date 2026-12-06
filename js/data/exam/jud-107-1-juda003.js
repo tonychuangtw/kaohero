@@ -38,7 +38,7 @@ window.APP_EXAM_PAPERS['jud-107-1-juda003'] = {
     "nutshell",
     "moment",
     "meantime",
-    "notion60440、6064061040、61140"
+    "notion"
    ],
    "a": 2,
    "exp": "✅ (C) in the meantime 意為「在此期間、同時」：我會告知主席的意見，在這段期間也會詢問其他人的看法，語意通順。\n❌ (A) in a nutshell 是「簡而言之」的固定用法，且 in the nutshell 不合慣用語，語意也不符。\n❌ (B) in the moment 指「當下、沉浸於當下」，無法表達「等待主席回覆的這段期間」。\n❌ (D) notion 是「概念、想法」，in the notion 並非慣用片語。\n📚 出處：英文片語—時間副詞片語（in the meantime 同時、在此期間）"
@@ -373,7 +373,7 @@ window.APP_EXAM_PAPERS['jud-107-1-juda003'] = {
     "We increase the value of the money when we share it.",
     "Being generous is a key to running a successful business.",
     "When we are poor we need to find out the reason for it.",
-    "A rich man deserves respect for his frugality.60440、6064061040、61140請依下文回答第 26 題至第 30 題：We lived on Waverly Place, in a warm, clean, two-bedroom flat that sat above a small Chinese"
+    "A rich man deserves respect for his frugality."
    ],
    "psg": "Money is an important part of life, and one should learn to manage it wisely. However, it isn’t everything. In a barren desert, a bottle of water is more valuable than a bag of gold, which is actually a burden because of its weight. On a date, a scooter can be more valuable than a BMW because a girl holding tightly to her date on the back of a scooter can have a closer bonding experience than a girl sitting in the passenger seat of a car. Most of the time, the necessity of money has been greatly exaggerated by the society. The value of money depends on the situation. It can be totally useless in one case and incomparably influential in another. The only unchangeable truth is that its utility increases when we share it—life is generous to us when we are generous to others. We can all become masters of money if we put ourselves in the right frame of mind. When we are poor, we shall ask ourselves, “Why?” There must be a reason. When we see the rich, we should become inspired: What can we learn from them? When we are with the rich, our hearts should be at peace. Be happy for them, and be thankful for your own blessings. When we are rich, a frugal yet generous life is the true sign of good character. Some pinch pennies because they have to, but a wealthy person who wastes nothing and lives a frugal life is truly someone to be admired.",
    "a": 1,
@@ -448,7 +448,7 @@ window.APP_EXAM_PAPERS['jud-107-1-juda003'] = {
     "Bakery.",
     "Pharmacy.",
     "Cafeteria.",
-    "Printing.60440、6064061040、61140"
+    "Printing."
    ],
    "psg": "We lived on Waverly Place, in a warm, clean, two-bedroom flat that sat above a small Chinese bakery specializing in steamed pastries and dim sum. In the early morning, when the alley was still quiet, I could smell fragrant red beans as they were cooked down to a pasty sweetness. By daybreak, our flat was heavy with the odor of fried sesame balls and sweet curdled chicken crescents. From my bed, I would listen as my father got ready for work, then locked the door behind him, one-two-three clicks. At the end of our two-block alley was a small sandlot playground with swings and slides well-shined down the middle with use. The play area was bordered by wood-slat benches where old-country people sat cracking roasted watermelon seeds with their golden teeth and scattering the husks to an impatient gathering of gurgling pigeons. The best playground, however, was the dark alley itself. It was crammed with daily mysteries and adventures. My brothers and I would peer into the medicinal herb-shop, watching old Li dole out onto a stiff sheet of white paper the right amount of insect shells, saffron-colored seeds, and pungent leaves for his ailing customers. It was said that he once cured a woman dying of an ancestral curse that had eluded the best of American doctors. Next to the pharmacy was a printer who specialized in gold-embossed wedding invitations and festive red banners. Farther down the street was Ping Yuen Fish Market. The front window displayed a tank crowded with doomed fish and turtles struggling to gain footing on the slimy green-tiled sides. Inside, the butchers with their bloodstained white smocks deftly gutted the fish while customers cried out their orders and shouted, “Give me your freshest,” to which the butchers always protested, “All are freshest.”",
    "a": 2,

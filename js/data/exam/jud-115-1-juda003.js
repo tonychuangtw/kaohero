@@ -514,7 +514,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda003'] = {
     "People should avoid short-video platforms completely.",
     "Short videos are always harmful to society.",
     "Traditional media should replace online media.",
-    "People should watch short videos critically and responsibly.請依下文回答第 36 題至第 40 題Modern recommender algorithms are changing how individuals discover new culture online. Historically,"
+    "People should watch short videos critically and responsibly."
    ],
    "psg": "Short-video platforms have become increasingly popular in recent years. Many people spend a significant amount of time watching brief videos on topics ranging from entertainment to education. Because these videos are short and easy to access, they can quickly attract viewers' attention. Supporters argue that short videos provide an efficient way to learn new information. Educational creators can explain complex topics in a simple and engaging manner. As a result, some students use short videos to supplement classroom learning. However, critics believe that excessive reliance on short videos may reduce people's attention spans. Since information is often presented in a highly simplified form, viewers may not always receive a complete understanding of an issue. In addition, algorithms tend to recommend content that matches users' interests, which may limit exposure to different viewpoints. Experts suggest that people should use short-video platforms responsibly and seek information from a variety of sources. By combining convenience with critical thinking, individuals can make better-informed decisions.",
    "a": 3,

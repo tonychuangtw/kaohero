@@ -780,7 +780,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b018'] = {
     "triaged",
     "triangulated",
     "trialated",
-    "triggered請依下文回答第 56 題至第 60 題：Members of jury have found former Minneapolis police officer guilty for the death of an African"
+    "triggered"
    ],
    "a": 3,
    "exp": "✅ (D) triggered 意為「觸發、引起」，在登檢制度中，達到特定作業天數即可「觸發」啟動對授權船隻實施檢查的機制，符合語意。\n❌ (A) triaged 意為「檢傷分類、依急迫性排序」，非指達成條件而觸發檢查機制。\n❌ (B) triangulated 意為「進行三角測量、多方比對」，與檢查啟動門檻無關。\n❌ (C) trialated 為非標準拼寫之臆造字，不存在此海事專業術語。\n📚 出處：水上警察專業英文：海事登檢觸發機制（Trigger mechanism）。"

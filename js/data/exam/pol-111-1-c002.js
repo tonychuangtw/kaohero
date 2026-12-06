@@ -515,7 +515,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c002'] = {
     "gospel",
     "pledge",
     "shrine",
-    "throne請依下文回答第 36 題至第 40 題："
+    "throne"
    ],
    "a": 3,
    "exp": "✅ (D) throne 是「王位」，be on the throne 即「在位」；伊莉莎白二世在位超過六十年，是英國在位最久的君主。\n❌ (A) gospel 是「福音」，指教義或被視為絕對真理的事。\n❌ (B) pledge 是「誓言、保證」，on the pledge 不成詞。\n❌ (C) shrine 是「神龕、聖地」，屬地點名詞，與在位無關。\n📚 出處：英文字彙；be on the throne 在位。"

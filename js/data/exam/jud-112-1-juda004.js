@@ -640,7 +640,7 @@ window.APP_EXAM_PAPERS['jud-112-1-juda004'] = {
     "detoured",
     "dismantled",
     "diminished",
-    "descended請依下文回答第 46 題至第 50 題：When he moved from South Africa to New York City, Norman Rosenthal, a psychiatrist, noticed he felt more"
+    "descended"
    ],
    "a": 1,
    "exp": "✅ (B) 「dismantle」意為拆解、拆卸。題意：退役飛機將被拆解，部分零件可再用於其他飛機，零件再利用的前提就是拆解。\n❌ (A) 「detour」意為繞道，與零件再利用無關。\n❌ (C) 「diminish」意為減少、縮小，飛機被減少語意不通。\n❌ (D) 「descend」意為下降，且多為不及物動詞，不用被動式，也與零件再利用無關。\n📚 出處：英文字彙－動詞辨義（dismantle）"

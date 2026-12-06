@@ -640,7 +640,7 @@ window.APP_EXAM_PAPERS['chu-115-1-e002'] = {
     "debts",
     "costs",
     "funds",
-    "heights請依下文回答第 46 題至第 50 題：Two hundred years ago, people usually lived to about 40 years old. But now, kids born after the year 2000 can"
+    "heights"
    ],
    "a": 2,
    "exp": "✅ (C) 因缺乏「資金」而必須限制採購，funds 指款項。\n❌ (A) debts 是債務，缺乏債務不會限制消費。\n❌ (B) costs 是成本費用。\n❌ (D) heights 是高度，語意不通。\n📚 出處：英文．字彙"

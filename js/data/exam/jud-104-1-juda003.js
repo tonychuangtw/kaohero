@@ -373,7 +373,7 @@ window.APP_EXAM_PAPERS['jud-104-1-juda003'] = {
     "Tennis players tried to bring some tasty food to the sport.",
     "Tennis players were naturally rebellious.",
     "The all-in-white dress code made the players look ugly.",
-    "Tennis players tried to grab attention by wearing eye-catching accessories.30140-3034030640-30840"
+    "Tennis players tried to grab attention by wearing eye-catching accessories."
    ],
    "a": 3,
    "exp": "✅ (D) 「spice up their look」指為造型增添亮點，選手在全白服裝規定下仍戴頭帶、腕帶等配件，就是想用醒目的配件吸引目光。\n❌ (A) spice up 在此是比喻「增添趣味」，不是真的把美味食物帶進比賽。\n❌ (B) 原文只描述選手用配件增色，未說選手天性叛逆。\n❌ (C) 原文說白色規定是為了減少汗漬，並未說全白讓選手變醜。\n📚 出處：英文閱讀—句意理解（spice up 增添趣味）"
@@ -498,7 +498,7 @@ window.APP_EXAM_PAPERS['jud-104-1-juda003'] = {
     "Females are more prone to Alzheimer’s than men.",
     "Male researchers are encouraged to study Alzheimer’s.",
     "Gender-specific studies are now dominated by female researchers.",
-    "Females make significant contribution to gender-specific research on Alzheimer’s.30140-3034030640-30840"
+    "Females make significant contribution to gender-specific research on Alzheimer’s."
    ],
    "psg": "Years ago, many scientists assumed that a woman’s heart worked pretty much the same as a man’s. But as more women entered the male-dominated field of cardiology, many such assumptions vanished, opening the way for new approaches to research and treatment. A similar shift is underway in the study of Alzheimer’s disease. It has long been known that more women than men get the deadly neurodegenerative disease, and an emerging body of research is challenging the common wisdom as to why. Although the question is by no means settled, recent findings suggest that biological, genetic and even cultural influences may play heavy roles. Of the more than 5 million people in the United States who have been diagnosed with Alzheimer’s, the leading cause of dementia, two-thirds are women. Because advancing age is considered the biggest risk factor for the disease, researchers largely have attributed that disparity to women’s longer life spans. The average life expectancy for women is 81 years, compared with 76 for men. And even after taking age into account, women are more at risk. With the number of Alzheimer’s cases in the United States expected to more than triple by 2050, there is a greater need to understand the underlying reasons women are more prone to the disease and to develop gender-specific treatments. The area of inquiry has been growing in part because of a push by female Alzheimer’s researchers, who have formed a group to advocate for a larger leadership role in the field and more gender-specific research.",
    "a": 3,

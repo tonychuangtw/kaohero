@@ -150,7 +150,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p005'] = {
     "政治社群（political community）",
     "典則（regimes）",
     "權威當局（political authorities）",
-    "宗教教派（religious denomination）40220 ＿＿＿ （背面）"
+    "宗教教派（religious denomination）"
    ],
    "a": 3,
    "exp": "✅ (D) 伊斯頓所指的政治支持標的為政治社群、典則與權威當局，不含宗教教派。\n❌ (A) 政治社群為標的之一。\n❌ (B) 典則（政治體制）為標的之一。\n❌ (C) 權威當局為標的之一。\n📚 出處：Easton 政治支持理論。"

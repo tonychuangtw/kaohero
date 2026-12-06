@@ -659,7 +659,7 @@ window.APP_EXAM_PAPERS['gao-102-1-g002'] = {
     "Great horror movies catch our eyes by showing us our fears in an irresistibly beautiful way on the screen.",
     "Great horror movies force us to examine our fears through frightening but beautiful scenes on the screen.",
     "Great horror movies amaze us by showing us frightening scenes about our beauty on the screen.",
-    "Great horror movies allow us to transform our fears in an irresistible way into beautiful scenes on the screen.請依下文回答第 47 題至第 50 題：In 1349 it resumed in Paris, spread to Picardy, Flanders, and the Low Countries, and from England to Scotland and"
+    "Great horror movies allow us to transform our fears in an irresistible way into beautiful scenes on the screen."
    ],
    "a": 0,
    "exp": "✅ (A) 原句說出色的恐怖片把我們的恐懼呈現得如此美，以致我們無法把眼睛從螢幕上移開，A 完整對應「以令人無法抗拒的美呈現恐懼而吸引目光」。\n❌ (B) 原句是「移不開視線」，不是「迫使我們檢視恐懼」。\n❌ (C) 恐怖片呈現的是我們的恐懼，不是關於我們的美。\n❌ (D) 是把恐懼「呈現得美」，不是讓我們自己把恐懼轉化成美景。\n📚 出處：本題英文原句語意"

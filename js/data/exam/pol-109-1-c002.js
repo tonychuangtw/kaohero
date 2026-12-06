@@ -599,7 +599,7 @@ window.APP_EXAM_PAPERS['pol-109-1-c002'] = {
     "passive",
     "prompt",
     "partial",
-    "portable請依下文回答第 42 題至第 46 題：Because we are living longer than ever, more psychologists and social workers have begun to study ways of"
+    "portable"
    ],
    "a": 3,
    "exp": "✅ (D) portable 為形容詞「便攜的、手提的」，可在不同房間移動使用的投影機即為可攜式投影機（portable projector）。\n❌ (A) passive 為「被動的、消極的」，用來形容人的態度或文法語態，不能形容電器設備便於攜帶。\n❌ (B) prompt 為「迅速的、即時的」，指回應迅速，無法說明設備可以在不同房間輪流使用。\n❌ (C) partial 為「部分的、偏袒的」，指不完整或偏心，與投影機的便利移動特性毫無關聯。\n📚 出處：基礎英語字彙；科技產品特性與日常生活形容詞。"

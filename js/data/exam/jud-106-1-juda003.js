@@ -80,7 +80,7 @@ window.APP_EXAM_PAPERS['jud-106-1-juda003'] = {
     "declined",
     "excluded",
     "issued",
-    "moaned60340、6054060740－60940"
+    "moaned"
    ],
    "a": 2,
    "exp": "✅ (C) issued 指「發布、頒布」，「guidelines issued by China's top media regulator」即由主管機關發布的新規範，為過去分詞修飾前面名詞。\n❌ (A) declined 是「拒絕、下降」，「被主管機關拒絕的規範」與後文「禁止節目」矛盾。\n❌ (B) excluded 是「排除」，被排除的規範不可能產生禁令效力。\n❌ (D) moaned 是「呻吟、抱怨」，不能用於規範的發布。\n📚 出處：英文字彙—動詞辨析（issue guidelines 發布規範）；分詞片語修飾名詞"
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['jud-106-1-juda003'] = {
     "Famous commentators regard microblogs an insignificant place for them to make sharp social criticism andextend social media reach.",
     "Microblogs provide leading commentators with a platform where they can express powerful opinions and,possibly, make big money.",
     "It is due to the rise of microblogs that some commentators get an opportunity to perform on stage.",
-    "The development of microblogs causes outstanding commentators to realize the significant roles they play onthe platform.請依下文回答第 31 題至第 35 題：Some people may turn their noses up at natural remedies, but there is one in particular that is attracting the"
+    "The development of microblogs causes outstanding commentators to realize the significant roles they play onthe platform."
    ],
    "a": 1,
    "exp": "✅ (B) 原句意為微網誌興起提供知名評論家強大且可能獲利豐厚的平台；B 以 leading 對應 prominent、express powerful opinions 對應 powerful、make big money 對應 potentially lucrative，意思最接近。\n❌ (A) 說評論家認為微網誌「不重要」，與原句「強大的平台」相反。\n❌ (C) 「上台表演」並非原句意思，platform 在此指發聲平台。\n❌ (D) 說評論家「意識到自己的角色」，原句未提及，也漏掉 lucrative 的獲利意涵。\n📚 出處：英文句意理解—同義改寫（prominent 著名的、lucrative 獲利豐厚的）"
@@ -468,7 +468,7 @@ window.APP_EXAM_PAPERS['jud-106-1-juda003'] = {
     "A bottle of cream that treats wounds.",
     "A cleaning spray that removes dirt.",
     "A medicine that makes trees grow taller.",
-    "A gel that fights against certain skin problems.60340、6054060740－60940"
+    "A gel that fights against certain skin problems."
    ],
    "psg": "Some people may turn their noses up at natural remedies, but there is one in particular that is attracting the attention of the scientific and medical fields. Tea tree oil, derived mainly from the leaves of Melaleuca alternifolia, has become a popular commodity. As you may have noticed, it has become a popular ingredient in many shampoos, soaps, and cleaning products. But it is the tea tree’s healing properties that have been sparking interest of late. Although tea tree oil, or melaleuca oil, may strike you as a relatively new item on shelves, it has actually been used for thousands of years. Melaleuca alternifolia is a native to New South Wales, Australia, where the aboriginal people used the crushed leaves of the tree to treat cuts and burns. In the 18th century, Captain Cook saw native Australians making tea with the leaves and came up with the name “tea tree.” In the 1920s, Australian doctors discovered that the oil of the tea tree was an effective antiseptic. It soon became a household remedy, and during WWII, all Australian soldiers were issued tea tree oil in their first-aid kits. Following the war, the substance fell out of favor as new medical discoveries were made. However, since the 1980s, interest in tea tree’s properties has grown again. New studies suggest tea tree oil might effectively treat acne, bacterial and fungal infection, dandruff and mites. If the research holds up, perhaps even more products will contain tea tree oil in the near future.",
    "a": 2,
@@ -513,7 +513,7 @@ window.APP_EXAM_PAPERS['jud-106-1-juda003'] = {
     "Artificial Remedies",
     "A New Kind of Tea",
     "The Power of Tea Tree Oil",
-    "The Journey of Captain Cook請依下文回答第 36 題至第 40 題：When Saray Cambray Alvarez, a 13-year-old in North Carolina, and several other teenagers get to the fields at"
+    "The Journey of Captain Cook"
    ],
    "psg": "Some people may turn their noses up at natural remedies, but there is one in particular that is attracting the attention of the scientific and medical fields. Tea tree oil, derived mainly from the leaves of Melaleuca alternifolia, has become a popular commodity. As you may have noticed, it has become a popular ingredient in many shampoos, soaps, and cleaning products. But it is the tea tree’s healing properties that have been sparking interest of late. Although tea tree oil, or melaleuca oil, may strike you as a relatively new item on shelves, it has actually been used for thousands of years. Melaleuca alternifolia is a native to New South Wales, Australia, where the aboriginal people used the crushed leaves of the tree to treat cuts and burns. In the 18th century, Captain Cook saw native Australians making tea with the leaves and came up with the name “tea tree.” In the 1920s, Australian doctors discovered that the oil of the tea tree was an effective antiseptic. It soon became a household remedy, and during WWII, all Australian soldiers were issued tea tree oil in their first-aid kits. Following the war, the substance fell out of favor as new medical discoveries were made. However, since the 1980s, interest in tea tree’s properties has grown again. New studies suggest tea tree oil might effectively treat acne, bacterial and fungal infection, dandruff and mites. If the research holds up, perhaps even more products will contain tea tree oil in the near future.",
    "a": 2,

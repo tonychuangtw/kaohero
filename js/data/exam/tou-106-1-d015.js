@@ -990,7 +990,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
     "ada manisannya",
     "kurang manis",
     "terlalu manis",
-    "tidak begitu manis（請閱讀以下短文，並根據內容之理解回答 71―75 題）"
+    "tidak begitu manis"
    ],
    "a": 2,
    "exp": "✅ (C) ke-an 形式用在形容詞上表示「過度」，manis（甜）→ kemanisan 即「太甜」，如 kepanasan（太熱）、kebesaran（太大）。\n❌ (A) 「有蜜餞」是 ada manisannya，manisan 與 kemanisan 是不同的詞。\n❌ (B) 「不夠甜」是 kurang manis，語意相反。\n❌ (D) 「不太甜」是 tidak begitu manis，同樣與「過度」相反。\n📚 出處：印尼語 ke-an 表過度（kemanisan／kebesaran）"
@@ -1064,7 +1064,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
     "bebek",
     "kelinci",
     "kuda poni",
-    "buaya（請閱讀以下短文，並根據內容之理解回答 76―80 題）"
+    "buaya"
    ],
    "a": 3,
    "exp": "✅ (D) 文中列舉的動物是 kuda poni（小馬）、kelinci（兔子）、ayam（雞）、bebek（鴨），並未出現 buaya（鱷魚），故選 D。\n❌ (A) bebek（鴨）文中明白寫到孩子可以餵食。\n❌ (B) kelinci（兔子）也在可餵食的動物之列。\n❌ (C) kuda poni（小馬）可供騎乘，文中有提到。\n📚 出處：短文〈Edukasi Jendela Alam〉第二段末句",

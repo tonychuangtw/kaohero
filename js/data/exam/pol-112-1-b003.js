@@ -66,7 +66,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b003'] = {
     "英國的續階計畫（Next Step Program）",
     "美國的新政（The New Deal）",
     "我國的「四化」政策",
-    "紐西蘭的行政文化重塑運動（Reshaping Administrative Culture）13550、13750"
+    "紐西蘭的行政文化重塑運動（Reshaping Administrative Culture）"
    ],
    "a": 1,
    "exp": "✅ (B) 美國新政是 1930 年代羅斯福總統為因應經濟大恐慌推動的擴大政府干預政策，屬於「大政府」的建立，時間與精神都與 1990 年代主張縮減、鬆綁、市場化的政府再造運動無關。\n❌ (A) 英國續階計畫（Next Steps）於 1988 年推動，將部會執行業務分離為執行機構，是政府再造的代表案例。\n❌ (C) 我國「四化」（法制化、民營化、企業化、資訊化）是 1990 年代政府再造工程的推動主軸。\n❌ (D) 紐西蘭的行政文化重塑運動是 1980 末至 1990 年代新公共管理式改革的典型。\n📚 出處：行政學－政府再造運動（Osborne & Gaebler, Reinventing Government）。"

@@ -645,7 +645,7 @@ window.APP_EXAM_PAPERS['jud-104-1-juda002'] = {
     "break",
     "resistance",
     "shift",
-    "modesty請依下文回答第 46 題至第 50 題：Next time you watch a digital ad in a mall, be aware that the ad could be watching you! Small cameras and special"
+    "modesty"
    ],
    "a": 2,
    "exp": "✅ (C) 「shift」意思是轉變。「population shift」意思是人口結構的轉變。句意：外籍新娘帶來自1949年大移民潮以來臺灣最大的人口轉變。\n❌ (A) 「break」意思是中斷、休息，不跟 population 搭配。\n❌ (B) 「resistance」意思是抵抗，語意不通。\n❌ (D) 「modesty」意思是謙虛，與人口變化無關。\n📚 出處：英文字彙—名詞（shift 轉變；population shift 人口結構變化）"

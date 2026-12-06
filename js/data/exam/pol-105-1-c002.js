@@ -627,7 +627,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c002'] = {
     "Finding the ways to get rid of parasites",
     "Discovering the sources of food supply",
     "Inventing new kinds of farming",
-    "Reducing the risks of climate change請依下文回答第 44 題至第 47 題："
+    "Reducing the risks of climate change"
    ],
    "psg": "In recent years, the sudden disappearance of bees has concerned scientists. When many bees are absent from the earth, this will have a great impact on people’s life because many kinds of food such as fruits, vegetables, meats, milk, and eggs will be gone with bees. As a result, many scientists have already found out the reasons why many bees are vanishing from the earth. Some of these causes include climate change and serious food shortages for bees. But a major risk is the use of pesticides that can make bees become puzzled, bring less pollen home, and even unable to find their way home. In some of the worst cases, pesticides can harm bees’ immune systems and make them endangered by the threats of parasites. In order to save the bees and protect our environment, some people have already gone organic by not using pesticides when planting flowers, vegetables, and fruits. And to our great delight, scientists have also discovered the way to kill those parasites that are deadly to bees. Despite these great efforts made to save the bees, it is still the increasing awareness of environmental protection that can eventually protect our bees from disappearing.",
    "a": 0,
@@ -687,7 +687,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c002'] = {
     "expectation",
     "compassion",
     "concession",
-    "exploration請依下文回答第 48 題至第 50 題："
+    "exploration"
    ],
    "psg": "I was convinced that the only thing I wanted to do, ever, was to write novels. However, my parents, both of whom came from impoverished backgrounds and neither of whom had been to college, took the view that my overactive imagination was an amusing personal quirk that would never pay a mortgage, or secure a pension. I know that the irony strikes with the force of a cartoon anvil, now. They hoped that I would take a vocational degree, but I wanted to study English literature. A compromise was reached that in retrospect satisfied nobody, and I went up to study Modern Languages. Hardly had my parents’ car rounded the corner at the end of the road than I ditched German and scuttled off down the Classics corridor. I cannot remember telling my parents that I was studying Classics; they might well have found out for the first time on graduation day. Of all the subjects on this planet, I think they would have been hard put to name one less useful than Greek mythology when it came to securing the keys to an executive bathroom.",
    "a": 2,

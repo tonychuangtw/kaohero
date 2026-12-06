@@ -486,7 +486,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
     "pH 3.5",
     "pH 4.5",
     "pH 5.5",
-    "pH 6.5Klebsiella pneumoniae 與Klebsiella oxytoca 的indole試驗結果通常為下列何者？"
+    "pH 6.5"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：decarboxylase 於酸性環境活化，最佳 pH 約 5.5；培養基中少量葡萄糖先被分解產酸，維持酸性以活化酵素。\n❌ (A) pH 3.5 過酸，會抑制細菌生長與酵素活性。\n❌ (B) pH 4.5 亦偏低，非最佳。\n❌ (D) pH 6.5 接近中性，酵素活性不足。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Decarboxylation test 原理；臨床微生物學「胺基酸脫羧酶試驗」。"
@@ -495,15 +495,13 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "Klebsiella pneumoniae 與 Klebsiella oxytoca 的 indole 試驗結果通常為下列何者？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Klebsiella pneumoniae（＋），Klebsiella oxytoca（＋）",
+    "Klebsiella pneumoniae（＋），Klebsiella oxytoca（－）",
+    "Klebsiella pneumoniae（－），Klebsiella oxytoca（＋）",
+    "Klebsiella pneumoniae（－），Klebsiella oxytoca（－）"
    ],
-   "needfig": true,
-   "fig": "img/q/113090_308_44_35.webp",
    "a": 2,
    "exp": "✅ (C) 說明：indole 試驗測的是細菌能否以 tryptophanase 把色胺酸分解成 indole。Klebsiella pneumoniae 不具 tryptophanase，結果為陰性（−）；Klebsiella oxytoca 則為陽性（+），這正是臨床上區分這兩種 Klebsiella 最常用的生化試驗，故選 K. pneumoniae (−)、K. oxytoca (+)。\n❌ (A) 兩者皆陽性不成立：K. pneumoniae indole 為陰性，若兩者都 (+) 就無法用此試驗區分兩菌。\n❌ (B) 正好把兩菌的結果對調；K. oxytoca 的菌種特徵即為 indole 陽性。\n❌ (D) 兩者皆陰性亦不成立：K. oxytoca 為 indole 陽性，這是它與 K. pneumoniae 的主要鑑別點。\n📚 出處：臨床微生物學「腸內菌科 IMViC 生化鑑定」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Enterobacteriaceae 章節（Klebsiella 屬鑑別表）。"
   },

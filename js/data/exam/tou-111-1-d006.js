@@ -990,7 +990,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d006'] = {
     "aigres-doux",
     "légers",
     "lourds",
-    "traditionnelsLyonLyon est une ville du sud-est de la France. Pour la trouver sur une carte, on peut suivre"
+    "traditionnels"
    ],
    "a": 1,
    "exp": "✅ (B) 「manger sain」（健康飲食）的核心原則為多攝取負擔較低、清淡少油少鹽的菜餚「plats légers」。\n❌ (A) 「aigres-doux」指糖醋、酸甜風味，為特定烹調調味風格，與健康飲食無直接關聯。\n❌ (C) 「lourds」指油膩沉重、難以消化的食物，與健康飲食背道而馳。\n❌ (D) 「traditionnels」指傳統菜餚，傳統料理油脂與鹽分不一定符合健康標準。\n📚 出處：法語生活飲食與健康詞彙（manger sain / plats légers）"

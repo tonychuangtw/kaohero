@@ -633,7 +633,7 @@ window.APP_EXAM_PAPERS['rai-111-1-raic002'] = {
     "candidate",
     "applicant",
     "tenant",
-    "employee請依下文回答第 46 題至第 50 題：There is much debate about whether homeschooling has an impact on the social skills of children. People who"
+    "employee"
    ],
    "a": 2,
    "exp": "✅ (C) 「tenant」是房客。句中的「landlord」是房東，「rent」是租金，能據此判斷請求降租者的身分。\n❌ (A) 「candidate」指候選人，強調參選或被考慮擔任某職位。\n❌ (B) 「applicant」是申請人，未表明與房東之間有租賃關係。\n❌ (D) 「employee」指受僱者，其相對人是雇主，無法由此解釋房租關係。\n📚 出處：英語詞彙「租賃關係中的 tenant、landlord 與 rent」"

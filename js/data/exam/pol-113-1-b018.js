@@ -780,7 +780,7 @@ window.APP_EXAM_PAPERS['pol-113-1-b018'] = {
     "downgrades",
     "centigrade",
     "degrades",
-    "retrogrades請依下文回答第 56 題至第 60 題Motoring across the calm waters of the South China Sea, Taiwanese captain Lu Wen-shiung recalls the"
+    "retrogrades"
    ],
    "a": 2,
    "exp": "✅ (C) degrade 意為「（物質）降解、分解」。句意指海洋塑膠經日曬與波浪作用碎裂成微塑膠並進入食物鏈，當它最終降解時，過程會釋出化學物質，進一步污染海洋。\n❌ (A) downgrade 意為「降級、調降評等」，用於職位或評價，非物質分解。\n❌ (B) centigrade 意為「攝氏（溫度）」，詞性與語意均不符。\n❌ (D) retrograde 意為「倒退的、逆行的」，多用於天文或情勢倒退。\n📚 出處：字義辨析 degrade（降解）；microplastics（微塑膠）。"

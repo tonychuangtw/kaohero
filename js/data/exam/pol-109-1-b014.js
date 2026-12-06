@@ -782,7 +782,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b014'] = {
     "coordinated",
     "compartmentalized",
     "conjectured",
-    "collapsed請依下文回答第 56 題至第 60 題：Stop, drop and roll is a simple fire safety technique taught to children, emergency services personnel"
+    "collapsed"
    ],
    "a": 0,
    "exp": "✅ (A) coordinated 為形容詞/過去分詞，意為「協調一致的」，火場戰術中通風排煙必須與進攻滅火密切協調（coordinated），才能達到最有效之排煙降溫效果。\n❌ (B) compartmentalized 意為「劃分的、區隔孤立的」，排煙與滅火各行其是將導致火勢擴大危及人員。\n❌ (C) conjectured 意為「推測的、憑空猜測的」，戰術執行不應基於無根據的猜測。\n❌ (D) collapsed 意為「崩塌的、瓦解的」，排煙與進攻若瓦解則無法提供有效煙氣流動。\n📚 出處：消防戰術與排煙作業專業英文（Coordinated ventilation and fire attack）。"

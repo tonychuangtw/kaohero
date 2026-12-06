@@ -648,7 +648,7 @@ window.APP_EXAM_PAPERS['gao-102-1-p002'] = {
     "You value this relationship greatly.",
     "You do not have financial security.",
     "You are not sociable.",
-    "You do not understand your emotions.請依下文回答第 46 題至第 50 題：A young woman went to her mother and told her how life was so hard for her. She did not know how she was going"
+    "You do not understand your emotions."
    ],
    "psg": "Many people feel jealous from time to time. Jealousy is easy to deal with, once you understand what it’s teaching you. Here are some pointers on working through your feelings of jealousy. First of all, you should understand your emotions. Jealousy is a combination of fear and anger; a fear of losing something, and anger that someone is “moving in on” something that you feel belongs only to you. When you start feeling jealous, ask yourself: is it more fear based, or more anger based? If you feel a dropping or clutching sensation in your stomach, it’s probably fear. If you feel a burning, tight sensation in your shoulders and jaw, then you’re likely feeling anger. You might also feel a combination of those sensations. Secondly, understand that jealousy can alert you to what you want, and what is important to you. If you’re jealous of someone talking to a friend of yours, personal relationships may be important to you. If you’re jealous about money, you may have an underlying need for security. When you begin to understand what makes you jealous, you can begin to take positive steps to maintain those things, without the cloud of negative emotion that accompanies jealousy.",
    "a": 0,

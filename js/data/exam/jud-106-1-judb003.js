@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['jud-106-1-judb003'] = {
     "oriented",
     "originated",
     "organized",
-    "ordered請依下文回答第 41 題至第 45 題："
+    "ordered"
    ],
    "a": 1,
    "exp": "✅ (B) 「originate」意為「起源、發源」。句意：搖滾樂「起源於」1950年代，貓王是最早期著名的搖滾歌手之一。\n❌ (A) 「orient」是「使適應、定位」，語意不合。\n❌ (C) 「organize」是「組織、籌辦」，語意不合。\n❌ (D) 「order」是「命令、訂購」，語意不合。\n📚 出處：英文字彙—動詞辨析（字首 or- 形近字）"

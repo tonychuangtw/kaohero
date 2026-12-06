@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsia002'] = {
     "Excessive",
     "Extreme",
     "Exceptional",
-    "Expressive35640-35740"
+    "Expressive"
    ],
    "a": 0
   },
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsia002'] = {
     "Buying Real Estate for Speculation in New England",
     "The Development of New York City as a Business Center",
     "New Patterns of Transportation in the Middle Atlantic States",
-    "The Building Construction Industry during the American Civil War35640-35740"
+    "The Building Construction Industry during the American Civil War"
    ],
    "a": 1,
    "exp": "✅ (B) 文章從工業擴張、金融中心轉移及海陸交通優勢，說明紐約如何成為商業中心，並交代這些條件如何促成高樓興建。\n❌ (A) 房地產投機只是文中的一項現象，文章重點也在紐約。\n❌ (C) 陸運只占部分篇幅，不能涵蓋金融與產業發展。\n❌ (D) 文章談到南北戰爭後的發展，範圍也超出建築業。\n📚 出處：英語閱讀理解「主旨與最佳標題」",

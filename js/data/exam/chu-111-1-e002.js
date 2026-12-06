@@ -640,7 +640,7 @@ window.APP_EXAM_PAPERS['chu-111-1-e002'] = {
     "progression",
     "patron",
     "prevention",
-    "patent請依下文回答第 46 題至第 50 題Look at the following information and answer the questions.Reservation Completed!"
+    "patent"
    ],
    "a": 3,
    "exp": "✅ (D) patent 意為專利，與新發明取得授予的語境相符。\n❌ (A) progression 意為進展。\n❌ (B) patron 意為贊助者或顧客。\n❌ (C) prevention 意為預防。\n📚 出處：英文——名詞字義辨析"

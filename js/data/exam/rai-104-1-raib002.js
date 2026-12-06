@@ -539,7 +539,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raib002'] = {
     "Thinking to",
     "Thought to",
     "It is thinking to",
-    "Having thinking to請依下文回答第 39 題至第 43 題：The Viking age lasted from AD 790 to 1100. The Vikings were mainly from Norway, Denmark, and Sweden, and"
+    "Having thinking to"
    ],
    "a": 1,
    "exp": "✅ (B) 「Thought to stimulate our appetite」指紅色「被認為能刺激食慾」。紅色是被人評價的對象，句首用過去分詞「thought」修飾主詞。\n❌ (A) 「Thinking」表示主動思考，會變成紅色自己在思考。\n❌ (C) 「It is thinking to」採主動語態，又使兩個完整子句僅用逗號相連。\n❌ (D) 完成分詞的形式是「having＋過去分詞」，「having thinking」形式錯誤。\n📚 出處：英語文法「被動分詞構句」與「be thought to＋原形動詞」"

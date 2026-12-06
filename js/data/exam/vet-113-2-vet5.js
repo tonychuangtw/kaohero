@@ -264,7 +264,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet5'] = {
     "豬離乳後多系統消耗症",
     "豬生殖與呼吸綜合症",
     "豬假性狂犬病",
-    "豬小病毒感染Lawsonia intracellularis是一個在細胞內才能生長的細菌，下列何者與此病原造成的疾病最無相關性？"
+    "豬小病毒感染"
    ],
    "a": 2
   },
@@ -272,15 +272,13 @@ window.APP_EXAM_PAPERS['vet-113-2-vet5'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "Lawsonia intracellularis 是一個在細胞內才能生長的細菌，下列何者與此病原造成的疾病最無相關性？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "regional ileitis",
+    "proliferative intestinal adenomatosis",
+    "polyserositis",
+    "necrotic enteritis"
    ],
-   "needfig": true,
-   "fig": "img/q/113090_314_55_19.webp",
    "a": 2,
    "exp": "✅ (C) 多發性漿膜炎（polyserositis）侵犯胸膜、心包膜或腹膜，與 Lawsonia intracellularis 引起的增生性腸病關聯最低。\n❌ (A) 局部性迴腸炎可見於慢性病例，患部腸壁明顯增厚。\n❌ (B) 增生性腸腺瘤病以腸隱窩上皮增生為特徵，是本病的典型病型。\n❌ (D) 增生的腸黏膜可併發壞死，形成壞死性腸炎。\n📚 出處：豬病學，Lawsonia intracellularis 感染的病理型態。"
   },

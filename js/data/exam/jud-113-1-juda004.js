@@ -640,7 +640,7 @@ window.APP_EXAM_PAPERS['jud-113-1-juda004'] = {
     "candid",
     "finite",
     "timid",
-    "static請依下文回答第 46 題至第 50 題"
+    "static"
    ],
    "a": 0,
    "exp": "✅ (A) 「candid」意為「坦率的」，與前面的 honest 並列，描述兩人願意坦誠討論婚姻危機。\n❌ (B) 「finite」是「有限的」，語意不合。\n❌ (C) 「timid」是「膽怯的」，與願意坦誠面對相反。\n❌ (D) 「static」是「靜態的、停滯的」，語意不合。\n📚 出處：英文字彙－形容詞辨析（candid）"

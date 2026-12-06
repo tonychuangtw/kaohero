@@ -640,7 +640,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p002'] = {
     "generous",
     "innocent",
     "parallel",
-    "tolerant請依下文回答第46題至第50題：Honey is usually described as a sweet food substance. Corbezzolo honey, however, is surprisingly bitter, with notes"
+    "tolerant"
    ],
    "a": 2,
    "exp": "✅ (C) parallel 指「平行的」；同一平面上的兩條平行線彼此等距且永不相交，正好對應句中 at equal distance from each other and will never meet 的敘述。\n❌ (A) generous 指「慷慨的、大方的」，形容人的性格。\n❌ (B) innocent 指「無辜的、天真的」，形容人的處境或性情。\n❌ (D) tolerant 指「寬容的、能容忍的」，同樣是形容人，不能描述直線的位置關係。\n📚 出處：劍橋詞典（Cambridge Dictionary）\"parallel\" 詞條：parallel lines；歐氏幾何平行線定義"

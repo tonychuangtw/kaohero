@@ -640,7 +640,7 @@ window.APP_EXAM_PAPERS['pol-105-1-c008'] = {
     "running",
     "escaped",
     "missing",
-    "wanted請依下文回答第 46 題至第 50 題：On April 17, 2011, Helen Lander was found dead in her home. The medical examiner Dr. Robertson originally"
+    "wanted"
    ],
    "a": 3,
    "exp": "✅ (D) wanted person 為執法機關指稱「通緝犯」之正式專門用語，符合陳由豪涉案潛逃國外遭台灣司法機關通緝之情境。\n❌ (A) running 意為「奔跑的」，無法直接修飾 person 指稱通緝犯。\n❌ (B) escaped 意為「逃脫的、逃獄的」（如 escaped prisoner 逃犯），非官方發布通緝之專用稱呼。\n❌ (C) missing 意為「失蹤的」，missing person 係指「失蹤人口」，與涉犯經濟犯罪之通緝犯完全不同。\n📚 出處：警察專業英文——刑事通緝專門詞彙（wanted person 通緝犯）。"

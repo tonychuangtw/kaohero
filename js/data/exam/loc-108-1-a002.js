@@ -645,7 +645,7 @@ window.APP_EXAM_PAPERS['loc-108-1-a002'] = {
     "Austin Jia is a victim of his racial background.",
     "Duke, though not one of the Ivy League colleges, is one of the top universities in the US.",
     "Austin Jia is rejected owing to his unimpressive academic performance.",
-    "Because of cases like Mr. Jia’s, Harvard is being accused of racial discrimination.請依下文回答第 46 題至第 50 題Throughout its long history, Earth has warmed and cooled time and again. Climate has changed when the planet"
+    "Because of cases like Mr. Jia’s, Harvard is being accused of racial discrimination."
    ],
    "psg": "By most standards, Austin Jia holds an enviable position. A rising sophomore at Duke, Mr. Jia attends one of the top universities in the country, setting him up for success. With his high G.P.A., nearly perfect SAT score and activities — debate team, tennis captain and state orchestra — Mr. Jia believes he should have had a fair shot at Harvard, Princeton, Columbia and the University of Pennsylvania. However, those Ivy League colleges rejected him after he applied in the fall of 2015. It was particularly disturbing, Mr. Jia said, when classmates with lower scores than his — but who were not Asian-American, like him — were admitted to those Ivy League institutions. “My gut reaction was that I was super disillusioned by how the whole system was set up,” Mr. Jia, said. Students like Mr. Jia are now the subject of a lawsuit accusing Harvard of discriminating against Asian-Americans in admissions by imposing a penalty for their high achievement and giving preferences to other racial minorities.",
    "a": 2,

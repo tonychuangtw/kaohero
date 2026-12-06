@@ -641,7 +641,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic006'] = {
     "everybody",
     "anybody",
     "somebody",
-    "nobody請依下文回答第 46 題至第 50 題：A man and his son were traveling through the icy Arctic wasteland. They tried their best to gather food and fuelfor winter. The boy made friends with a little brown bird.When winter set in, the boy and his father settled into their igloo. One night they heard a polar bear outside. The"
+    "nobody"
    ],
    "a": 1,
    "exp": "✅ (B) 「hardly anybody」意為「幾乎沒有人」。全班幾乎無人及格，呼應前句所說考試結果很慘。\n❌ (A) 「everybody」指每個人，即使否定全員及格，也無法表達幾乎無人及格。\n❌ (C) 「somebody」通常表示某個人，不能在此搭出所需的近乎否定語意。\n❌ (D) 「nobody」本身已是否定詞，標準英語在此用「hardly anybody」。\n📚 出處：英語近否定副詞「hardly」與不定代名詞"

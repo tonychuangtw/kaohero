@@ -669,7 +669,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med5'] = {
     "血鈣濃度",
     "血中鹼性磷酸酶（alkaline phosphatase）濃度",
     "血中副甲狀腺素（iPTH）濃度",
-    "血中三酸甘油脂（triglyceride）濃度 情況：一週大的早產兒出現腹脹、嘔吐且大便潛血呈陽性。依此回答下列第 48 題至第 50 題："
+    "血中三酸甘油脂（triglyceride）濃度"
    ],
    "a": 3,
    "exp": "✅ (D) 較無診斷價值：三酸甘油酯與本例的臨床拼圖（腎結石、消化性潰瘍、肌肉無力、倦怠）無關。此病人要懷疑的是「原發性副甲狀腺亢進」造成的高血鈣（結石、骨痛、腹痛、精神症狀）。\n❌ (A) 有價值：血鈣是診斷的核心。\n❌ (B) 有價值：鹼性磷酸酶反映骨骼代謝週轉增加。\n❌ (C) 有價值：高血鈣時副甲狀腺素仍不當地升高，即可確診。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Primary hyperparathyroidism）。"
@@ -686,7 +686,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med5'] = {
     "安排腹部 X 光攝影"
    ],
    "a": 0,
-   "exp": "✅ (A) 最不適當：早產兒腹脹、嘔吐加上血便，高度懷疑壞死性腸炎——此時必須「完全禁食」讓腸道休息，而不是減半餵食（任何腸道餵食都可能加速腸壁壞死）。\n❌ (B) 適當：放胃管持續引流減壓。\n❌ (C) 適當：立即給予靜脈廣效抗生素。\n❌ (D) 適當：腹部 X 光尋找腸壁積氣、門靜脈積氣或游離空氣。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Necrotizing enterocolitis: management）。"
+   "exp": "✅ (A) 最不適當：早產兒腹脹、嘔吐加上血便，高度懷疑壞死性腸炎——此時必須「完全禁食」讓腸道休息，而不是減半餵食（任何腸道餵食都可能加速腸壁壞死）。\n❌ (B) 適當：放胃管持續引流減壓。\n❌ (C) 適當：立即給予靜脈廣效抗生素。\n❌ (D) 適當：腹部 X 光尋找腸壁積氣、門靜脈積氣或游離空氣。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Necrotizing enterocolitis: management）。",
+   "psg": "一週大的早產兒出現腹脹、嘔吐且大便潛血呈陽性。"
   },
   {
    "n": 49,
@@ -700,7 +701,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med5'] = {
     "hepatoportal venous gas"
    ],
    "a": 1,
-   "exp": "✅ (B) 腸壁積氣是壞死性腸炎的「診斷」影像（貝爾分期第二期），本身不是手術適應症——絕大多數可靠內科治療康復。\n❌ (A) 是適應症：腹腔游離空氣代表腸穿孔，是唯一的絕對適應症。\n❌ (C) 是適應症：輸液復甦後仍持續惡化的頑固性酸中毒，代表腸道已壞死。\n❌ (D) 是適應症：門靜脈積氣代表病情嚴重、腸道大量壞死。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.；Sabiston, 21st ed.（Indications for surgery in NEC）。"
+   "exp": "✅ (B) 腸壁積氣是壞死性腸炎的「診斷」影像（貝爾分期第二期），本身不是手術適應症——絕大多數可靠內科治療康復。\n❌ (A) 是適應症：腹腔游離空氣代表腸穿孔，是唯一的絕對適應症。\n❌ (C) 是適應症：輸液復甦後仍持續惡化的頑固性酸中毒，代表腸道已壞死。\n❌ (D) 是適應症：門靜脈積氣代表病情嚴重、腸道大量壞死。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.；Sabiston, 21st ed.（Indications for surgery in NEC）。",
+   "psg": "一週大的早產兒出現腹脹、嘔吐且大便潛血呈陽性。"
   },
   {
    "n": 50,
@@ -715,7 +717,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med5'] = {
    ],
    "void": true,
    "a": 0,
-   "exp": "✅ (A)（本題經考選部公布送分，四個選項均給分）床邊局部麻醉下放置腹腔引流管，其實是「極低體重早產兒」壞死性腸炎穿孔時公認的處置選項之一（可作為穩定病情或最終治療），因此把它列為「不是常用外科手術」有爭議，故送分。\n❌ (B) 是常用做法：二次探查手術評估腸道存活情形。\n❌ (C) 是常用做法：切除壞死腸段並做腸造口（最標準的術式）。\n❌ (D) 是常用做法：病況穩定、污染輕微時可切除後一期吻合。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Surgical management of NEC: peritoneal drainage vs laparotomy）；考選部公告本題送分。"
+   "exp": "✅ (A)（本題經考選部公布送分，四個選項均給分）床邊局部麻醉下放置腹腔引流管，其實是「極低體重早產兒」壞死性腸炎穿孔時公認的處置選項之一（可作為穩定病情或最終治療），因此把它列為「不是常用外科手術」有爭議，故送分。\n❌ (B) 是常用做法：二次探查手術評估腸道存活情形。\n❌ (C) 是常用做法：切除壞死腸段並做腸造口（最標準的術式）。\n❌ (D) 是常用做法：病況穩定、污染輕微時可切除後一期吻合。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Surgical management of NEC: peritoneal drainage vs laparotomy）；考選部公告本題送分。",
+   "psg": "一週大的早產兒出現腹脹、嘔吐且大便潛血呈陽性。"
   },
   {
    "n": 51,

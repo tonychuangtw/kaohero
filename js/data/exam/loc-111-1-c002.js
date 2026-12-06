@@ -587,7 +587,7 @@ window.APP_EXAM_PAPERS['loc-111-1-c002'] = {
     "post office",
     "newspaper",
     "calendar",
-    "householder請依下文回答第 42 題至第 46 題：When I was 17, I read a quote that went something like: \"If you live each day as if it was your last, someday"
+    "householder"
    ],
    "a": 2,
    "exp": "✅ (C) 在 calendar（行事曆）上標記日期才能避免忘記下個月的約會。\n❌ (A) post office 為郵局。\n❌ (B) newspaper 為報紙。\n❌ (D) householder 為戶長。\n📚 出處：英文；字彙。"

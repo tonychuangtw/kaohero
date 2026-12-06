@@ -38,7 +38,7 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
     "ambience",
     "grudge",
     "poisoning",
-    "trauma30140-3034030740-30940"
+    "trauma"
    ],
    "a": 3,
    "exp": "✅ (D) 「psychological trauma」指心理創傷。「suffer」提示這是動物遭圈養時承受的傷害，也說明動物園為何停止展出。\n❌ (A) 「ambience」指場所的氣氛，無法說明動物受到何種傷害。\n❌ (B) 「grudge」指對人或事懷有的怨恨，通常搭配「hold」。\n❌ (C) 「poisoning」指中毒，文中沒有接觸毒物的線索。\n📚 出處：英語名詞搭配「suffer psychological trauma」"

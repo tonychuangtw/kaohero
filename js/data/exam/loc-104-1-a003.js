@@ -164,7 +164,7 @@ window.APP_EXAM_PAPERS['loc-104-1-a003'] = {
     "效率（efficiency）",
     "公平（equity）",
     "適當（appropriateness）",
-    "回應（responsiveness）30140、30240 全一張"
+    "回應（responsiveness）"
    ],
    "a": 3,
    "exp": "✅ (D) 回應（responsiveness）評估的是政策產出能否滿足標的團體的偏好、價值與需求，正符題意。\n❌ (A) 效率衡量的是投入與產出的比值。\n❌ (B) 公平衡量成本與利益在不同群體間的分配是否合理。\n❌ (C) 適當性追問政策目標本身是否值得追求。\n📚 出處：W. Dunn, Public Policy Analysis（政策評估標準）"

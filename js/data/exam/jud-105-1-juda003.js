@@ -451,7 +451,7 @@ window.APP_EXAM_PAPERS['jud-105-1-juda003'] = {
     "The only daughter of General “Stonewall” Jackson.",
     "A little-known girl who sold her father’s papers to Robert Spring.",
     "Robert Spring’s daughter",
-    "An imaginary person created by Spring請依下文回答第 31 題至第 33 題："
+    "An imaginary person created by Spring"
    ],
    "psg": "Robert Spring, a 19th century forger, was so good at his profession that he was able to make his living for 15 years by selling false signatures of famous Americans. Spring was born in England in 1813 and arrived in Philadelphia in 1858 to open a bookstore. At first he prospered by selling his small but genuine collection of early U.S. autographs. Discovering his ability at copying handwriting, he began imitating signatures of George Washington and Ben Franklin and writing them on the title pages of old books. To lessen the chance of detection, he sent his forgeries to England and Canada for sale and circulation. Forgers have a hard time selling their products. A forger can’t approach a respectable buyer but must deal with people who don’t have much knowledge in the field. Forgers have many ways to make their work look real. For example, they buy old books to use the aged paper of the title page, and they can treat paper and ink with chemicals. In Spring’s time, right after the Civil War, Britain was still fond of the Southern states, so Spring invented a respectable maiden lady known as Miss Fanny Jackson, the only daughter of General “Stonewall” Jackson. For several years Miss Fanny’s financial problems forced her to sell a great number of letters and manuscripts belonging to her famous father. Spring had to work very hard to satisfy the demand. All this activity did not prevent Spring from dying in poverty, leaving sharp-eyed experts the difficult task of separating his forgeries from the originals.",
    "a": 3,
@@ -496,7 +496,7 @@ window.APP_EXAM_PAPERS['jud-105-1-juda003'] = {
     "If Asperger Syndrome is treated as a difference, rather than a disability, it will be cured in the near future.",
     "Because the exact cause of Asperger Syndrome is unknown, it is considered as a disability.",
     "Because people with Asperger Syndrome have difficulties in social interaction, they are significantly different.",
-    "As questions about the causes of the disorder remain, Asperger Syndrome should be seen as a difference.請依下文回答第 34 題至第 36 題："
+    "As questions about the causes of the disorder remain, Asperger Syndrome should be seen as a difference."
    ],
    "psg": "Known as Asperger Disorder, Asperger Syndrome (AS) is an autism spectrum disorder that is characterized by difficulties in social interaction and nonverbal communication, alongside restricted and repetitive patterns of interests/behavior. The exact cause of Asperger Syndrome is unknown. Although researches suggest the likelihood of a genetic basis, there is no known genetic cause to be identified with. What we can do is to learn how to help people with Asperger Syndrome interact with the world. People with Asperger Syndrome generally seem more normal than other autistic people. They learn well, speak normally, and are usually very smart. They may not understand small talk, but may ramble on about a particular interest whether their listeners care or not. How to move can also be a problem for them. They may not use normal eye contact, or they might require more space than other people. They may not seem emotional or affectionate; they demonstrate limited empathy with their peers. People with Asperger Syndrome do feel. They just show it differently. They think differently from most of the people, but they often think deeply. Accordingly, some researchers have advocated a shift in attitudes toward the view that it is a difference, rather than a disability that must be treated or cured. 60140‒60340 60740‒60940",
    "a": 3,
@@ -541,7 +541,7 @@ window.APP_EXAM_PAPERS['jud-105-1-juda003'] = {
     "Sociability is an indicator of high intelligence.",
     "Spiders imitate human behavior.",
     "Personality is purely innate.",
-    "The spider community mirrors the human society.請依下文回答第 37 題至第 40 題："
+    "The spider community mirrors the human society."
    ],
    "psg": "The majority of spiders are loners. But about 25 of them have adopted a more sociable strategy. Recent researches show that personality is influenced by the other spiders in the group and that spider communities gain strength through a division of labor, which is dictated by predilection: those in charge of defending the colony score high on tests of aggression, while those caring for the young are more docile. The result of these studies resonates with our own experience.",
    "a": 3,

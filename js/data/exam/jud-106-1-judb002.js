@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['jud-106-1-judb002'] = {
     "oriented",
     "originated",
     "organized",
-    "ordered請依下文回答第 41 題至第 45 題："
+    "ordered"
    ],
    "a": 1,
    "exp": "✅ (B) 「originate」是「起源於」。搖滾樂起源於 1950 年代，貓王是最早的知名搖滾歌手之一。\n❌ (A) 「orient」是「使適應；定方向」，不合語意。\n❌ (C) 「organize」是「組織、籌辦」，及物動詞，不合語意。\n❌ (D) 「order」是「命令；訂購」，不合語意。\n📚 出處：英文字彙（originate：起源）"

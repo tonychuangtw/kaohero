@@ -164,7 +164,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt6'] = {
     "Hemolysin",
     "Emetic toxin",
     "Endotoxin",
-    "NeurotoxinCorynebacterium diphtheriae白喉毒素（Diphtheria toxin）之基因通常位於以下何種基因序列中？"
+    "Neurotoxin"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：Bacillus cereus 之 cereulide 為 cyclic peptide 毒素，對熱穩定（耐 121°C），作用於胃腸道上皮之 5-HT3 受器，引發嘔吐型食物中毒，故屬 emetic toxin。\n❌ (A) Hemolysin（如 cereolysin）為溶血毒素，與食物中毒之嘔吐症狀無關。\n❌ (C) Endotoxin 為革蘭氏陰性菌 LPS，B. cereus 為革蘭氏陽性菌，不含 LPS。\n❌ (D) Neurotoxin 見於 Clostridium botulinum（肉毒桿菌毒素），非 B. cereus 毒素。\n📚 出處：Jawetz Medical Microbiology, Bacillus 章節；臨床微生物學「Bacillus cereus 食物中毒機轉」。"
@@ -173,15 +173,13 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt6'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "Corynebacterium diphtheriae 白喉毒素（Diphtheria toxin）之基因通常位於以下何種基因序列中？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Chromosome",
+    "Plasmid",
+    "Bacteriophage",
+    "Insertion sequence"
    ],
-   "needfig": true,
-   "fig": "img/q/113020_308_44_12.webp",
    "a": 2,
    "exp": "✅ (C) 白喉毒素的結構基因 tox 位於溶原性噬菌體（β-corynephage）的基因體上，並非細菌本身所有。只有被此噬菌體感染而成為溶原菌（lysogen）的 Corynebacterium diphtheriae 才會產生白喉毒素，這種現象稱為溶原性轉換（lysogenic conversion）。\n❌ (A) Chromosome：白喉桿菌染色體上沒有 tox 基因；染色體只提供調控蛋白 DtxR（以鐵為輔因子抑制毒素表現），非毒素基因本身。\n❌ (B) Plasmid：白喉毒素基因不是質體攜帶；質體媒介毒素的典型例子是炭疽桿菌的 pXO1、ETEC 的腸毒素等。\n❌ (D) Insertion sequence：插入序列僅是可移動的短片段，本身只帶轉位酶基因，不編碼外毒素。\n📚 出處：Murray, Medical Microbiology, Corynebacterium 章節；白喉毒素 tox 基因與 β-corynephage 溶原性轉換。"
   },

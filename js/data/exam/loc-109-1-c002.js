@@ -573,7 +573,7 @@ window.APP_EXAM_PAPERS['loc-109-1-c002'] = {
     "typically",
     "commonly",
     "habitually",
-    "scarcely請依下文回答第41題至第45題：If you spend most of your days sitting at school, work, at a computer or stretched out on a couch at home, you may"
+    "scarcely"
    ],
    "a": 3,
    "exp": "✅ (D) scarcely 意為「幾乎不」，Mary 車禍後視力極差，幾乎無法好好閱讀。\n❌ (A) typically 是典型地。\n❌ (B) commonly 是普遍地。\n❌ (C) habitually 是習慣性地，三者都與 very poor eyesight 的結果矛盾。\n📚 出處：英文字彙（scarcely 的用法）"

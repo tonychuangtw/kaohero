@@ -660,7 +660,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c002'] = {
     "To update the recent information.",
     "To upgrade the usage of the material.",
     "To uphold the education for children.",
-    "To upload a cyclist's picture to a website.請依下文回答第 46 題至第 50 題London is one of the top travel destinations in the world, but for a first time visitor, navigating this large city can be"
+    "To upload a cyclist's picture to a website."
    ],
    "psg": "Do you DIY, upcycle or craft? If so, come get free materials from the Spokane City Center this Saturday on April 22. Let's celebrate the Earth Day by saving things from going to the dump! If your sewing machine never gets tucked away, your toolbox, glue and scissors are always ready for the next project, or you're just looking for some creative inspiration, we have you all covered. We have collected expired and unwanted material samples for reuse and creative upcycling by educators, artists, DIY-ers, and crafters. Some of the things you might find include fabric, carpet, wall covering, wood, tile, stone, glass, rubber, and much more. Crafting with children is always fun, so there will be free activities for the kids too, such as bead crafts, clay modeling, collage, etc. Come join us! The event goes from 9 am to 2 pm at FloForm, 5320 E. Sprague Ave., Spokane, WA. NOTE: If you want first dibs, you've got to register by 5 pm this Wednesday to get in the door 30 minutes early. It's free, so what are you waiting for? Don't forget, the event is also BYOB — bring your own bag or box to carry your finds home.",
    "a": 1,

@@ -614,7 +614,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c008'] = {
     "Exertion",
     "Extortion",
     "Exploration",
-    "Expectation請依下文回答第 44 題至第 48 題：Aviation Police BureauAbout us: DivisionsSafeguard – This division is tasked with emergency operations and non-emergency responses in safeguarding at"
+    "Expectation"
    ],
    "a": 1,
    "exp": "✅ (B) Extortion 意為「勒索罪、敲詐勒索」；指藉由強迫或脅迫手段（coercion）獲取他人金錢、財物或利益之犯罪。\n❌ (A) Exertion 意為「努力發揮、用力」，非犯罪名稱。\n❌ (C) Exploration 意為「探索、探勘」，非犯罪行為。\n❌ (D) Expectation 意為「期望、預期」，非犯罪名稱。\n📚 出處：警察專業英文——刑法罪名定義（extortion 勒索罪）。"

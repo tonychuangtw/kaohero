@@ -80,7 +80,7 @@ window.APP_EXAM_PAPERS['jud-109-1-juda003'] = {
     "unparalleled",
     "unpredictable",
     "unprecedented",
-    "unproblematic60140-60340"
+    "unproblematic"
    ],
    "a": 1,
    "exp": "✅ (B) unpredictable 意為「無法預測的」，天氣難以預料，所以出門前不查氣象預報是不明智的，前後因果一致。\n❌ (A) unparalleled 是「無與倫比的」，與需要查預報的理由無關。\n❌ (C) unprecedented 是「史無前例的」，用來形容天氣本質不合邏輯。\n❌ (D) unproblematic 是「沒有問題的」，若天氣沒問題就不需查預報，與後句矛盾。\n📚 出處：英文字彙—un- 字首形容詞辨析（unpredictable 不可預測的）"
@@ -469,7 +469,7 @@ window.APP_EXAM_PAPERS['jud-109-1-juda003'] = {
     "It may aid industry to submit their own technological solutions for immigration.",
     "It may lead to massive human-rights implications in government computer systems.",
     "It may reduce the need to perform costly and time-consuming legal research.",
-    "It may replace human work with algorithms and pose potential human-rights concerns.60140-60340"
+    "It may replace human work with algorithms and pose potential human-rights concerns."
    ],
    "a": 2,
    "exp": "✅ (C) 文中指出渥太華打算用這項新興科技「減少政府律師自行做法律研究的需要，因為那是昂貴又耗時的程序」，即使用的理由。\n❌ (A) 請業界提交技術方案是推動試辦的方式，不是使用 AI 的理由。\n❌ (B) 大規模人權影響是外界的疑慮，不是政府使用的原因。\n❌ (D) 以演算法取代人力帶來人權疑慮是批評者的看法，並非政府採用動機。\n📚 出處：英文閱讀測驗—細節題（原因）",

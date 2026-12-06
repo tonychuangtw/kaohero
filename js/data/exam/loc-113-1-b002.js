@@ -500,7 +500,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b002'] = {
     "glance",
     "care",
     "guilt",
-    "concern請依下文回答第 36 題至第 40 題：Whether it was the breakup of a romantic relationship, betrayal by a person you believed to be a good friend,"
+    "concern"
    ],
    "a": 2,
    "exp": "✅ (C) guilt 意為「罪行、有罪」，檢察官已蒐集到證明嫌犯有罪的確鑿證據。\n❌ (A) glance 是一瞥。\n❌ (B) care 是照顧、關心。\n❌ (D) concern 是關切。\n📚 出處：英文字彙（proof of guilt）"
@@ -574,7 +574,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b002'] = {
     "Being alone for a couple of days is not bad.",
     "Forgiveness is a long and challenging journey.",
     "The author once experienced broken heart syndromes.",
-    "More women than men died of broken heart syndromes.請依下文回答第 41 題至第 45 題：Most people consider decision-making a means to an end. The decision process typically follows one of two"
+    "More women than men died of broken heart syndromes."
    ],
    "psg": "Whether it was the breakup of a romantic relationship, betrayal by a person you believed to be a good friend, or a traumatic experience that rocked the ground underneath you, everyone has experienced the sick and sinking feeling a broken heart can trigger. Emotional and psychological distress can trigger the same part of the brain that responds to physical harm. That is, emotional pain is felt physically. Depending on the person, being “sick at heart” can be coupled with digestive upsets such as stomachaches and nausea. It may affect cognitive processes, leading to memory problems or difficulty expressing oneself verbally. It can affect the respiratory system and leave us struggling to catch our breath or hold our breath. The nervous system may be affected, leaving us weak in our knees or numb. Our blood pressure may rise and our heart might pound, and in some cases, a broken heart can be fatal. Both women and men may experience broken heart syndromes, but more women are diagnosed with it than men. However, women fare better than men and have a lower mortality rate than men. It’s probably because men tend to have more complications or a critical underlying issue. There is no easy path to healing a broken heart. Bed rest and a healthy diet are recommended. What also helps us is being in the company of family and friends who accept us and love us for who we are. Self-pity isn’t good, so don’t waste too much time wallowing. Don’t retreat from the world. Cocooning for a week isn’t harmful; stepping out of life for a month suggests symptoms of depression that may need to be addressed with the help of a counselor. Don’t waste a moment thinking about revenge. Remind yourself that living well is the best revenge, and commit yourself to moving forward without the negative energy.",
    "a": 0,
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b002'] = {
     "By considering all options thoroughly.",
     "By following their “gut feelings.”",
     "By collecting many options.",
-    "By asking a mentor for advice.請依下文回答第 46 題至第 50 題：The history of windmills, from ancient grain grinders to modern wind turbines, illustrates a long journey of"
+    "By asking a mentor for advice."
    ],
    "psg": "Most people consider decision-making a means to an end. The decision process typically follows one of two approaches. On the one hand, people may use a quick approach that involves reacting instinctively and simply going with what feels right. This is often referred to as “System 1,” “intuitive” or “gut” decision-making. On the other hand, people may use a slow, deliberate approach that includes careful consideration of all options. This is often called “System 2, ” “analytical” or “head” decision-making. No matter which approach people follow, the decision- making process helps to get them where they want to be. It is a necessity, ideally resulting in a pleasant outcome. Recent research, however, produces several surprising results. Firstly, people’s happiness ratings increased after they made a choice. It thus appeared that decision-making improved people’s moods. Additionally, the findings showed some interesting differences in the effects of intuitive gut choices and analytical head choices. The emotional boost of decision-making was greater if research participants had made their choice quickly using their gut. Also, follow-up decision records showed that people were more likely to implement a decision if they had used an intuitive approach. This led the researchers to conclude that making fast, instinctive choices was beneficial to people’s well-being. Simply put, the act of making a choice may be intrinsically pleasurable and could increase people’s well-being.",
    "a": 1,

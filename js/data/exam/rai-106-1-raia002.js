@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raia002'] = {
     "An office party is a great idea! Count me in!",
     "I don't have extra money for this social event.",
     "Let's rearrange chairs and tables in the reception area.",
-    "How about having a potluck party as well?請依下文回答第 46 題至第 50 題：California on Wednesday suspended its mandatory statewide 25 percent reduction in urban water use, telling"
+    "How about having a potluck party as well?"
    ],
    "a": 1,
    "exp": "✅ (B) 信中已載明公司今年將贊助支持該項活動（company is going to support an event），同仁無需自付額外費用，故 B「我沒有多餘的錢參加」非預期之回覆。\n❌ (A) 讚許辦公室派對點子並表示報名參加，屬合情合理的正面回覆。\n❌ (C) 提議調整接待區桌椅以解決活動場地問題，符合信中提出在接待區舉辦的討論。\n❌ (D) 建議以一人帶一菜（potluck）增加派對豐富度，亦屬正常之建議回覆。\n📚 出處：英文閱讀理解－情境推論與細節理解（company support / anticipated reply）"

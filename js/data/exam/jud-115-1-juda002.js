@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['jud-115-1-juda002'] = {
     "inhale",
     "collaborate",
     "incorporate",
-    "subordinate請依下文回答第 41 題至第 45 題：In the modern era, traveling has become significantly more accessible, primarily due to technological advancements and"
+    "subordinate"
    ],
    "a": 2,
    "exp": "✅ (C) 「incorporate A into B」意思是把A融入B。句意：老師鼓勵學生把更具說服力的語言「融入」寫作中，以有效說服讀者。\n❌ (A) 「inhale」意思是吸入，與寫作無關。\n❌ (B) 「collaborate」意思是合作，是不及物動詞，不能接受詞再接into。\n❌ (D) 「subordinate」意思是使從屬，語意不合。\n📚 出處：英文字彙：動詞片語（incorporate A into B）"

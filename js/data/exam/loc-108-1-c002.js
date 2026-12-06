@@ -643,7 +643,7 @@ window.APP_EXAM_PAPERS['loc-108-1-c002'] = {
     "in fact",
     "in all",
     "at last",
-    "at rest請依下文回答第 46 題至第 50 題：Taxicab drivers in Edinburgh, Scotland, are upset about a strict new dress code that says they must wear flanneltrousers, a shirt, and shoes.Cabbies say the code is too restrictive. Furthermore, they complain that it takes away freedom to wear the national"
+    "at rest"
    ],
    "a": 0,
    "exp": "✅ (A) in fact 與前句的 in theory 相對，理論上聽起來容易，事實上對某些人卻很困難。\n❌ (B) in all 是總計。\n❌ (C) at last 是最後、終於。\n❌ (D) at rest 是靜止、安息。\n📚 出處：英文片語（in theory... in fact...）"

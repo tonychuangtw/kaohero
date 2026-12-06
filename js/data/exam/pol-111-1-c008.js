@@ -472,7 +472,7 @@ window.APP_EXAM_PAPERS['pol-111-1-c008'] = {
     "miscellaneous",
     "advertisement",
     "advancement",
-    "misdemeanor請依下文回答第 34 題至第 36 題："
+    "misdemeanor"
    ],
    "a": 3,
    "exp": "✅ (D) misdemeanor 指「輕罪」。句意為：抗議者被警告，若不停止阻擋政府大樓入口，將被以輕罪起訴。be charged with 之後須接罪名名詞。\n❌ (A) miscellaneous 是形容詞，意為各式各樣的、雜項的，不能作罪名。\n❌ (B) advertisement 指廣告，並非罪名。\n❌ (C) advancement 指進步、晉升。\n📚 出處：法律英文字彙 misdemeanor（輕罪）；片語 be charged with（被控以…罪）。"
