@@ -586,7 +586,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raib002'] = {
     "should have had"
    ],
    "a": 3,
-   "psg": "That, more or less, is how the story would run, I think, if a woman in Shakespeare's day had had Shakespeare's genius. But for my part, I agree with the deceased bishop, if such he was— it is unthinkable that any woman in Shakespeare's day 41 Shakespeare's genius. For genius like Shakespeare's is not born among 42 , uneducated, servile people. It was not born in England among the Saxons and the Britons. It is not born today among the working classes. How, then, could it have been born among women whose work began, 43 Professor Trevelyan, almost before they were out of the nursery, who were 44 to it by their parents and heed to it by all the power of law and custom? Yet genius of a sort must have existed among women 45 it must have existed among the working classes."
+   "psg": "That, more or less, is how the story would run, I think, if a woman in Shakespeare's day had had Shakespeare's genius. But for my part, I agree with the deceased bishop, if such he was— it is unthinkable that any woman in Shakespeare's day 41 Shakespeare's genius. For genius like Shakespeare's is not born among 42 , uneducated, servile people. It was not born in England among the Saxons and the Britons. It is not born today among the working classes. How, then, could it have been born among women whose work began, 43 Professor Trevelyan, almost before they were out of the nursery, who were 44 to it by their parents and heed to it by all the power of law and custom? Yet genius of a sort must have existed among women 45 it must have existed among the working classes.",
+   "exp": "✅ (D) 「should have had」意為「當時竟會擁有」。此處「should」呼應「unthinkable」的評價語氣，「have had」表示擁有天賦是過去的事。\n❌ (A) 「had」可用於陳述過去的情況，但較難表達此處「竟會」的語氣。\n❌ (B) 「have had」與單數主詞「any woman」不一致，現在完成式也不合此處明確的過去時間。\n❌ (C) 「should have」中的「have」是原形動詞，缺少完成式所表達的回顧意味。\n📚 出處：英文文法「表達主觀評價的 should 與完成式不定詞」"
   },
   {
    "n": 42,
