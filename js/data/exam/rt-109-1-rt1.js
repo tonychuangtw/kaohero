@@ -422,7 +422,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "有關血氧解離曲線（oxyhemoglobin dissociation curve）左移時，P50值的變化，下列敘述何者正確？",
+   "q": "有關血氧解離曲線（oxyhemoglobin dissociation curve）左移時，P₅₀值的變化，下列敘述何者正確？",
    "o": [
     "下降",
     "上升",
@@ -450,7 +450,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt1'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "正常成年人吸入純氧時，肺泡－動脈氧壓差（alveolar-arterial O2 gradient），大約為多少mm Hg？",
+   "q": "正常成年人吸入純氧時，肺泡－動脈氧壓差（alveolar-arterial O₂ gradient），大約為多少mm Hg？",
    "o": [
     "10",
     "20",
@@ -504,7 +504,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt1'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "下列動脈血氣體分析值pH＝7.52、PaCO2＝38 mm Hg，屬於何種問題？",
+   "q": "下列動脈血氣體分析值pH＝7.52、PaCO₂＝38 mm Hg，屬於何種問題？",
    "o": [
     "代謝性鹼血症",
     "呼吸性鹼血症",
@@ -602,7 +602,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt1'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下圖為single breath nitrogen washout test，A面積為10 cm2，B面積為40 cm2，總吐出的容積（total expiredvolume）為500 mL，無效腔容積（dead space volume）為多少mL？",
+   "q": "下圖為single breath nitrogen washout test，A面積為10 cm²，B面積為40 cm²，總吐出的容積（total expiredvolume）為500 mL，無效腔容積（dead space volume）為多少mL？",
    "o": [
     "100",
     "150",
@@ -633,9 +633,9 @@ window.APP_EXAM_PAPERS['rt-109-1-rt1'] = {
    "type": "single",
    "q": "有關呼吸氣體擴散梯度的敘述，下列何者錯誤？",
    "o": [
-    "傳導氣道（conducting airway）較空氣中的氧氣分壓（PIO2）低",
-    "肺泡（PAO2）較空氣中的氧氣分壓（PIO2）高",
-    "潮濕空氣（humidified PIO2）較乾燥空氣中的氧氣分壓（PIO2）低",
+    "傳導氣道（conducting airway）較空氣中的氧氣分壓（PIO₂）低",
+    "肺泡（PAO₂）較空氣中的氧氣分壓（PIO₂）高",
+    "潮濕空氣（humidified PIO₂）較乾燥空氣中的氧氣分壓（PIO₂）低",
     "肺泡氣體和混合靜脈血間，氧氣較二氧化碳擴散梯度高"
    ],
    "a": 1,
@@ -713,12 +713,12 @@ window.APP_EXAM_PAPERS['rt-109-1-rt1'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "CO2主要以下列何種型式在血液中運行？",
+   "q": "CO₂主要以下列何種型式在血液中運行？",
    "o": [
-    "dissolved CO2（in plasma）",
+    "dissolved CO₂（in plasma）",
     "carbonic acid（in RBC）",
     "carbamino compounds",
-    "bicarbonate（HCO3-）"
+    "bicarbonate（HCO₃⁻）"
    ],
    "a": 3,
    "exp": "✅ (D) 大部分 CO₂ 進入紅血球後，在碳酸酐酶催化下與水反應，轉為碳酸氫根（HCO₃⁻），再由血液運往肺部。\n❌ (A) 直接溶於血漿的 CO₂ 只占少數。\n❌ (B) 碳酸是反應中間產物，會迅速解離成氫離子與碳酸氫根。\n❌ (C) 部分 CO₂ 與蛋白質胺基結合，形成胺基甲酸化合物，運量低於碳酸氫根。\n📚 出處：呼吸生理學「二氧化碳的血中運輸與氯離子轉移」"
@@ -852,7 +852,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "在高山環境中人體呼吸系統對於低氧分壓要能更適應變化（acclimatization to low PO2）的要素，下列何者錯誤？",
+   "q": "在高山環境中人體呼吸系統對於低氧分壓要能更適應變化（acclimatization to low PO₂）的要素，下列何者錯誤？",
    "o": [
     "大量增加肺部換氣量",
     "增加白血球",
@@ -883,9 +883,9 @@ window.APP_EXAM_PAPERS['rt-109-1-rt1'] = {
    "q": "有關人體酸鹼平衡的敘述，下列何者錯誤？",
    "o": [
     "肺和腎臟是人體主要控制酸鹼平衡和排除氫離子的器官",
-    "肺臟是藉由排除CO2來降低體內氫離子含量",
+    "肺臟是藉由排除CO₂來降低體內氫離子含量",
     "腎臟排除氫離子至體外的效率，較肺臟快上許多",
-    "成人每天經由肺部移除的CO2約有24,000 mmol/L"
+    "成人每天經由肺部移除的CO₂約有24,000 mmol/L"
    ],
    "a": 2
   },
@@ -893,7 +893,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt1'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "人體血液的酸鹼平衡，會遵循下方所列之Henderson-Hasselbalch equation。有一呼吸衰竭病人接受機械通氣，潮氣容積為400 mL，呼吸次數為20次/分，病人之動脈血氣體分析呈現PaCO2 = 55 mm Hg，pH = 7.3，[HCO3-]= 26 mEq。若欲將此病人動脈血液的pH值矯正至7.35，在[HCO3-]濃度不變之下，需將此病人的每分鐘換氣量維持在大約多少L/min？（ log 26 = 1.41；log 0.03 = -1.52；log 48 =1.68；log 34 = 1.53）",
+   "q": "人體血液的酸鹼平衡，會遵循下方所列之Henderson-Hasselbalch equation。有一呼吸衰竭病人接受機械通氣，潮氣容積為400 mL，呼吸次數為20次/分，病人之動脈血氣體分析呈現PaCO₂ = 55 mm Hg，pH = 7.3，[HCO₃⁻]= 26 mEq。若欲將此病人動脈血液的pH值矯正至7.35，在[HCO₃⁻]濃度不變之下，需將此病人的每分鐘換氣量維持在大約多少L/min？（ log 26 = 1.41；log 0.03 = -1.52；log 48 =1.68；log 34 = 1.53）",
    "o": [
     "9",
     "11",
@@ -921,7 +921,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列血管舒張劑何種是α1-adrenergic receptors拮抗劑？",
+   "q": "下列血管舒張劑何種是α₁-adrenergic receptors拮抗劑？",
    "o": [
     "captopril",
     "losartan",
@@ -1018,7 +1018,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt1'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "下列氣喘治療藥物中，何者屬於CysLT1（cysteinyl leukotriene receptor subtype 1）antagonist？",
+   "q": "下列氣喘治療藥物中，何者屬於CysLT₁（cysteinyl leukotriene receptor subtype 1）antagonist？",
    "o": [
     "cromolyn",
     "omalizumab",

@@ -318,7 +318,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt6'] = {
    "o": [
     "Cytochrome oxidase",
     "Urease",
-    "H2S",
+    "H₂S",
     "ONPG"
    ],
    "a": 1,
@@ -373,7 +373,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt6'] = {
    "q": "下列何種試驗可區別Helicobacter pylori及Helicobacter cinaedi？",
    "o": [
     "Urease test",
-    "H2S production",
+    "H₂S production",
     "Hippurate hydrolysis",
     "Catalase test"
    ],
@@ -555,7 +555,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt6'] = {
    "q": "下列何種試驗可以區分Campylobacter jejuni 和Helicobacter pylori？",
    "o": [
     "catalase",
-    "TSI上H2S之產生",
+    "TSI上H₂S之產生",
     "端鞭毛數目",
     "對氧氣之需求"
    ],
@@ -625,7 +625,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt6'] = {
    "q": "下列何種試驗不適合區分Bacteroides fragilis和Bilophila wadsworthia？",
    "o": [
     "發酵glucose",
-    "H2S",
+    "H₂S",
     "Nitrate reduction",
     "Indole"
    ],
@@ -764,10 +764,10 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt6'] = {
    "type": "single",
    "q": "病人在住院期間出現發燒的症狀，且尿液培養每毫升菌落數大於或等於多少CFU，同時培養出的微生物不超過兩種，則可視為院內泌尿道感染？",
    "o": [
-    "102",
-    "103",
-    "104",
-    "105"
+    "10²",
+    "10³",
+    "10⁴",
+    "10⁵"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：依院內感染定義，住院期間發生泌尿道感染，尿液培養菌落數 ≥ 10⁵ CFU/mL，且培養出的微生物不超過兩種，即可判定為院內泌尿道感染。\n❌ (A) 10² CFU/mL 過低，通常表示污染或非顯著菌尿。\n❌ (B) 10³ CFU/mL 未達院內泌尿道感染判定標準。\n❌ (C) 10⁴ CFU/mL 亦未達標準，僅在特定症狀性泌尿道感染時可能有意義。\n📚 出處：院內感染定義（CDC/NHSN 或台灣院內感染監視系統）；臨床微生物學「尿液培養判讀」章節。"
@@ -778,10 +778,10 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt6'] = {
    "type": "single",
    "q": "細菌培養液達到濁度McFarland 0.5時，此時細菌之濃度約為多少CFU／mL？",
    "o": [
-    "104",
-    "106",
-    "108",
-    "1010"
+    "10⁴",
+    "10⁶",
+    "10⁸",
+    "10¹⁰"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：McFarland 0.5 濁度標準約相當於 1.5 × 10⁸ CFU/mL（即約 10⁸ CFU/mL），常用於藥敏試驗接種菌液的配製。\n❌ (A) 10⁴ CFU/mL 遠低於 0.5 濁度。\n❌ (B) 10⁶ CFU/mL 亦不足，約相當於 McFarland 0.5 的百分之一。\n❌ (D) 10¹⁰ CFU/mL 遠高於 0.5 濁度。\n📚 出處：臨床微生物學「McFarland 濁度標準」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Antimicrobial Susceptibility Testing 章節。"
@@ -793,8 +793,8 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt6'] = {
    "q": "以瓊脂稀釋法（agar dilution method）測定MIC時，下列敘述何者錯誤？",
    "o": [
     "一般好氧性細菌使用Mueller-Hinton agar，挑剔性細菌可添加5%綿羊血或其他營養添加物",
-    "細菌以點狀（spot）的方式點在瓊脂上，每一點含1.5 × 108 CFU細菌",
-    "一般不使用CO2培養箱，但測試淋病雙球菌或鏈球菌則需在含5%之CO2培養箱",
+    "細菌以點狀（spot）的方式點在瓊脂上，每一點含1.5 × 10⁸ CFU細菌",
+    "一般不使用CO₂培養箱，但測試淋病雙球菌或鏈球菌則需在含5%之CO₂培養箱",
     "接種後將培養皿倒置於35℃培養18至24小時"
    ],
    "a": 1,
@@ -834,10 +834,10 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt6'] = {
    "type": "single",
    "q": "Clinical and Laboratory Standards Institute（CLSI）所定的酵母菌液體稀釋藥敏試驗法，最終接種菌量的濃度為多少CFU/ml？",
    "o": [
-    "2.5 × 103",
-    "5 × 104",
-    "2.5 × 105",
-    "5 × 106"
+    "2.5 × 10³",
+    "5 × 10⁴",
+    "2.5 × 10⁵",
+    "5 × 10⁶"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：依 CLSI 酵母菌液體稀釋藥敏試驗法（M27），最終接種菌量濃度為 2.5 × 10³ CFU/mL（0.5～2.5 × 10³ CFU/mL），於 35℃ 培養 24～48 小時判讀。\n❌ (B) 5 × 10⁴ CFU/mL 過高，非 CLSI 酵母菌藥敏接種標準。\n❌ (C) 2.5 × 10⁵ CFU/mL 過高，非標準接種量。\n❌ (D) 5 × 10⁶ CFU/mL 太高，適用於其他試驗，非酵母菌液體稀釋法。\n📚 出處：CLSI M27 指引「Yeast broth microdilution」；臨床微生物學「真菌藥敏試驗」章節。"

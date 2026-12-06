@@ -76,8 +76,8 @@ window.APP_EXAM_PAPERS['rt-108-2-rt6'] = {
    "type": "single",
    "q": "有關於氣喘診斷時，可變異的呼氣氣流受阻（variable expiratory airflow limitation），下列何者錯誤？",
    "o": [
-    "診斷過程中至少需有一次第一秒用力吐氣容積（FEV1）降低且一秒率（FEV1/FVC）＜75%",
-    "肺功能顯示吸入支氣管擴張後第一秒用力吐氣容積（FEV1）增加幅度＞10%，且增加數值超過200 mL",
+    "診斷過程中至少需有一次第一秒用力吐氣容積（FEV₁）降低且一秒率（FEV₁/FVC）＜75%",
+    "肺功能顯示吸入支氣管擴張後第一秒用力吐氣容積（FEV₁）增加幅度＞10%，且增加數值超過200 mL",
     "每天日間尖峰吐氣流速（PEF）的變化幅度＞10%",
     "肺功能變異程度愈大或是頻率愈高，愈能確認診斷為氣喘"
    ],
@@ -115,7 +115,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt6'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "動脈血液氣體分析（arterial blood gas analysis）是判別人體內酸鹼狀態的重要工具。若有一名病人動脈血液的pH = 7.38，PaCO2 = 56 mm Hg。請問此病人最有可能處於下列何種酸鹼失衡狀態？",
+   "q": "動脈血液氣體分析（arterial blood gas analysis）是判別人體內酸鹼狀態的重要工具。若有一名病人動脈血液的pH = 7.38，PaCO₂ = 56 mm Hg。請問此病人最有可能處於下列何種酸鹼失衡狀態？",
    "o": [
     "呼吸性鹼中毒",
     "代謝性酸中毒",
@@ -172,7 +172,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt6'] = {
    "type": "single",
    "q": "根據2017 GOLD（Global Inititative for Chronic Obstructive Lung Disease）準則，何者不是評估ABCD 分群的參數？",
    "o": [
-    "第1秒用力吐氣容積（FEV1 ）",
+    "第1秒用力吐氣容積（FEV₁）",
     "mMRC（modified British Medical Research Council）",
     "CAT（COPD Assessment Test）",
     "COPD急性惡化次數與住院與否"
@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt6'] = {
     "當COPD病患於運動時出現缺氧（hypoxemia）需接受肺復原",
     "活動力（physical activity）跟死亡率無關",
     "當COPD病患曾經因高二氧化碳血症（hypercapnia）住院需接受肺復原",
-    "當診斷COPD肺功能即使FEV1 80%以上，只要有症狀就需接受肺復原"
+    "當診斷COPD肺功能即使FEV₁ 80%以上，只要有症狀就需接受肺復原"
    ],
    "a": 1,
    "exp": "✅ (B) COPD 病人日常身體活動量愈低，死亡風險通常愈高，因此活動量具有預後意義。\n❌ (A) 運動時低血氧者可接受肺復原，訓練時應監測血氧並評估氧氣需求。\n❌ (C) 曾因高碳酸血症住院者，病況穩定後適合評估肺復原。\n❌ (D) 即使 FEV₁ 達預測值 80% 以上，有呼吸困難或活動受限者仍可受益。\n📚 出處：COPD 肺復原的適應對象與身體活動量的預後意義"
@@ -214,10 +214,10 @@ window.APP_EXAM_PAPERS['rt-108-2-rt6'] = {
    "type": "single",
    "q": "氣喘（asthma）的診斷需要確認吐氣流速限制是否有變異，下列何種檢測可作為診斷參考？",
    "o": [
-    "支氣管擴張試驗（bronchodilator test），第1秒用力吐氣容積（FEV1）從基礎值增加12%或絕對值增加200mL",
+    "支氣管擴張試驗（bronchodilator test），第1秒用力吐氣容積（FEV₁）從基礎值增加12%或絕對值增加200mL",
     "成人平均每日早晚尖峰吐氣量（peak expiratory flow，PEF）變異大於10%達兩週以上",
-    "支氣管激發試驗（methacholine bronchial provocation test），第1秒用力吐氣容積（FEV1）從基礎值下降12%或絕對值200 mL",
-    "每次門診測得的第1秒用力吐氣容積（FEV1）差異100 mL以上"
+    "支氣管激發試驗（methacholine bronchial provocation test），第1秒用力吐氣容積（FEV₁）從基礎值下降12%或絕對值200 mL",
+    "每次門診測得的第1秒用力吐氣容積（FEV₁）差異100 mL以上"
    ],
    "a": 1,
    "exp": "✅ (B) 成人連續兩週早晚量 PEF，每日以「最高值與最低值之差÷兩者平均值」計算。各日變異率的平均值大於 10%，支持氣流具有變異性。\n❌ (A) 成人傳統擴張反應須同時符合 FEV₁ 增加逾 12% 與逾 200 mL。\n❌ (C) 甲膽鹼激發試驗的判讀指標是 FEV₁ 較基準值下降至少 20%。\n❌ (D) 門診間 FEV₁ 僅相差 100 mL，不足以確認過度變異。\n📚 出處：[GINA 氣喘指引「可變性呼氣氣流受限的診斷證據」](https://ginasthma.org/wp-content/uploads/2019/06/GINA-2019-main-report-June-2019-wms.pdf)"
@@ -271,8 +271,8 @@ window.APP_EXAM_PAPERS['rt-108-2-rt6'] = {
    "q": "下列何者檢測最能代表呼吸道阻塞有可逆性（reversibility）？",
    "o": [
     "尖峰吐氣流速（peak expiratory flow rate，PEFR）的自然變異度＞15%",
-    "使用支氣管擴張劑後，第一秒用力吐氣容積（forced expiratory volume in one second，FEV1）增加120 mL以上",
-    "吐氣NO2上升20%",
+    "使用支氣管擴張劑後，第一秒用力吐氣容積（forced expiratory volume in one second，FEV₁）增加120 mL以上",
+    "吐氣NO₂上升20%",
     "痰液中嗜鹼性白血球＞3%"
    ],
    "a": 0,
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt6'] = {
    "q": "有關慢性阻塞性肺病（COPD）的藥物治療，下列敘述何者錯誤？",
    "o": [
     "若合併有心血管疾病，使用β-blocker是禁忌症會增加急性惡化機會",
-    "若支氣管擴張試驗沒有達到FEV1增加12%，仍可嘗試使用支氣管擴張劑治療",
+    "若支氣管擴張試驗沒有達到FEV₁增加12%，仍可嘗試使用支氣管擴張劑治療",
     "使用長效乙二型交感神經刺激劑（LABA）不會增加死亡率",
     "長效性抗膽鹼藥物（LAMA）主要結合在M3受體，產生支氣管擴張作用"
    ],
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt6'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "關於慢性阻塞性肺病（COPD）與肺纖維化病人之第一秒用力吐氣容積（FEV1）之敘述，下列何者正確？",
+   "q": "關於慢性阻塞性肺病（COPD）與肺纖維化病人之第一秒用力吐氣容積（FEV₁）之敘述，下列何者正確？",
    "o": [
     "在COPD病人會增加，肺纖維化病人則會減少",
     "在COPD病人會減少，肺纖維化病人則會增加",
@@ -499,7 +499,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt6'] = {
    "o": [
     "時間短於一星期內的急性發作",
     "胸部X光呈現雙側陰影，且無法用積液、肺塌陷解釋",
-    "依據PaO2/FiO2值，分別以300 mm Hg、200 mm Hg、100 mm Hg三個切點，把ARDS分為輕度、中度及重度",
+    "依據PaO₂/FiO₂值，分別以300 mm Hg、200 mm Hg、100 mm Hg三個切點，把ARDS分為輕度、中度及重度",
     "肺動脈楔壓 ≤ 18 mm Hg，且無左心房高壓"
    ],
    "a": 3,
@@ -692,7 +692,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt6'] = {
    "o": [
     "全肺量（total lung capacity，TLC）減少",
     "殘餘容積（residual volume，RV）減少",
-    "一秒率（FEV1/FVC）不受影響",
+    "一秒率（FEV₁/FVC）不受影響",
     "呼吸系統順應性（compliance）下降"
    ],
    "a": 1,
@@ -921,7 +921,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt6'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下圖為3分鐘睡眠記錄所顯示之呼吸事件為何者？（圖中頻道由上往下依序為E2-M2，E1- M2：眼動圖；F4-M1，C4-M1，O2- M1：腦電圖；ECG：心電圖；CHIN：頦下肌電圖；RLEG，LLEG：前脛骨肌電圖；SNOR：鼾聲；THER：口鼻溫度呼吸氣流；PRES：鼻腔壓力呼吸氣流；THO：胸部呼吸動作；ABD：腹部呼吸動作；SaO2：血氧飽和度。）",
+   "q": "下圖為3分鐘睡眠記錄所顯示之呼吸事件為何者？（圖中頻道由上往下依序為E2-M2，E1- M2：眼動圖；F4-M1，C4-M1，O2- M1：腦電圖；ECG：心電圖；CHIN：頦下肌電圖；RLEG，LLEG：前脛骨肌電圖；SNOR：鼾聲；THER：口鼻溫度呼吸氣流；PRES：鼻腔壓力呼吸氣流；THO：胸部呼吸動作；ABD：腹部呼吸動作；SaO₂：血氧飽和度。）",
    "o": [
     "中樞型呼吸中止",
     "阻塞型呼吸中止",

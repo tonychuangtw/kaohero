@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph5'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "李太太28歲，懷孕第24週，連續二次尿液檢查中均出現E. coli（＞105 organisms/mL），但李太太沒有任何尿道感染之症狀。則下列何者錯誤？",
+   "q": "李太太28歲，懷孕第24週，連續二次尿液檢查中均出現E. coli（＞10⁵ organisms/mL），但李太太沒有任何尿道感染之症狀。則下列何者錯誤？",
    "o": [
     "符合asymptomatic bacteriuria的定義",
     "懷孕婦人容易發生上述現象",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "吳先生28歲，因多日發燒、頭痛、意識不清、嗜睡而住院治療。WBC 4500 / mm3，seg 89%，Hgb 8.0 g/dL，Hct 24.2%，platelet 110×103 / mm3，glucose 94 mg/dL；電解質、肝功能、腎功能均在正常範圍。由於懷疑有腦膜炎，腰椎穿刺檢驗的結果顯示WBC=130 / mm3，lymphocyte為主，protein 130 mg/dL，glucose 30 mg/dL，革蘭氏染色陰性、抗酸染色（acidfast stain）陰性、india ink陽性，培養結果尚未報告。請依序回答下列三題。下列何者為最有可能的致病菌？",
+   "q": "吳先生28歲，因多日發燒、頭痛、意識不清、嗜睡而住院治療。WBC 4500 / mm³，seg 89%，Hgb 8.0 g/dL，Hct 24.2%，platelet 110×10³ / mm³，glucose 94 mg/dL；電解質、肝功能、腎功能均在正常範圍。由於懷疑有腦膜炎，腰椎穿刺檢驗的結果顯示WBC=130 / mm³，lymphocyte為主，protein 130 mg/dL，glucose 30 mg/dL，革蘭氏染色陰性、抗酸染色（acidfast stain）陰性、india ink陽性，培養結果尚未報告。請依序回答下列三題。下列何者為最有可能的致病菌？",
    "o": [
     "隱球菌（Cryptococcus neoformans）",
     "結核菌（Mycobacterium tuberculosis）",
@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph5'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "李女士45歲，主述體重增加、怕冷、月經量增多等症狀，經診斷為Hashimoto’s thyroiditis，目前服用levothyroxine 150 μg qd。另有高脂血症及貧血，分別以cholestyramine 4 g qid及FeSO4325 mg bid治療。最近為預防骨質疏鬆症，增加服用calcium carbonate 1 g bid及raloxifene 60mg qd，但其甲狀腺機能檢驗呈現低下，TSH 21 mIU/L（正常值 0.5~4.7），FT4 0.6 ng/dL（正常值0.7~1.9），且cholesterol 250 mg/dL（正常值＜200）。李女士甲狀腺功能低下治療不佳最可能的原因為：",
+   "q": "李女士45歲，主述體重增加、怕冷、月經量增多等症狀，經診斷為Hashimoto’s thyroiditis，目前服用levothyroxine 150 μg qd。另有高脂血症及貧血，分別以cholestyramine 4 g qid及FeSO₄ 325 mg bid治療。最近為預防骨質疏鬆症，增加服用calcium carbonate 1 g bid及raloxifene 60mg qd，但其甲狀腺機能檢驗呈現低下，TSH 21 mIU/L（正常值 0.5~4.7），FT₄ 0.6 ng/dL（正常值0.7~1.9），且cholesterol 250 mg/dL（正常值＜200）。李女士甲狀腺功能低下治療不佳最可能的原因為：",
    "o": [
     "藥品交互作用",
     "服藥順從性不佳",

@@ -119,10 +119,10 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt3'] = {
    "type": "single",
    "q": "下列關於血紅素（hemoglobin）之敘述，何者錯誤？",
    "o": [
-    "含血質基（heme group），與CO結合能力比O2強",
-    "含Fe3+離子，負責與O2結合",
+    "含血質基（heme group），與CO結合能力比O₂強",
+    "含Fe³⁺離子，負責與O₂結合",
     "具功能的血紅素含4個次單元（subunits）",
-    "與O2結合會有結構改變"
+    "與O₂結合會有結構改變"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤。血紅素中的鐵為 Fe2+（亞鐵），才能可逆結合 O2；氧化成 Fe3+ 成變性血紅素（methemoglobin）即失去攜氧能力。\n❌ (A) 血質基中 Fe2+ 與 CO 親和力約為 O2 的 200 倍，故 CO 中毒危險。\n❌ (C) 功能性血紅素為 α2β2 四聚體，含 4 個 heme。\n❌ (D) O2 結合引發 T 態轉 R 態的構形改變，呈協同性結合。\n📚 出處：Lehninger 生物化學「血紅素結構與氧結合」章節"
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt3'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列關於脂肪酸18:1(△9)cis-9-octadecenoic acid的敘述，何者錯誤？",
+   "q": "下列關於脂肪酸18:1(△⁹)cis-9-octadecenoic acid的敘述，何者錯誤？",
    "o": [
     "有18個碳",
     "為次亞麻酸（linolenic acid）",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt3'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "催化反應 S P，其平衡常數（Keq）＝2 × 10-2，k2＝0.01，則 k1為多少？",
+   "q": "催化反應 S P，其平衡常數（Keq）＝2 × 10⁻²，k₂＝0.01，則 k₁為多少？",
    "o": [
     "2",
     "0.02",
@@ -288,7 +288,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt3'] = {
    "q": "下列有關維生素的敘述，何者錯誤？",
    "o": [
     "缺乏葉酸（folic acid）會造成胎兒神經管缺陷（neural tube defect）",
-    "缺乏維生素B1會造成腳氣病（beriberi）",
+    "缺乏維生素B₁會造成腳氣病（beriberi）",
     "缺乏維生素C會造成壞血症（scurvy）",
     "缺乏泛酸（pantothenic acid）會造成糙皮症（pellagra）"
    ],
@@ -512,8 +512,8 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt3'] = {
    "q": "下列何種血清蛋白質的濃度在病人接受雌激素治療時會減少？",
    "o": [
     "albumin",
-    "α1-antitrypsin",
-    "α2-macroglobulin",
+    "α₁-antitrypsin",
+    "α₂-macroglobulin",
     "haptoglobin"
    ],
    "a": 3,
@@ -623,9 +623,9 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt3'] = {
    "type": "single",
    "q": "下列何種試劑無法用來沉澱非高密度脂蛋白？",
    "o": [
-    "dextran sulfate – MgCl2",
+    "dextran sulfate – MgCl₂",
     "heparin sulfate – NaCl",
-    "phosphotungstate – MgCl2",
+    "phosphotungstate – MgCl₂",
     "polyethylene glycol"
    ],
    "a": 1,
@@ -959,10 +959,10 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt3'] = {
    "type": "single",
    "q": "在採取靜脈血的過程中，若止血帶綁太久，則容易造成下列何種檢驗誤差？",
    "o": [
-    "PO2值下降，pH值下降",
-    "PO2值上升，pH值下降",
-    "PO2值下降，pH值上升",
-    "PO2值上升，pH值上升"
+    "PO₂值下降，pH值下降",
+    "PO₂值上升，pH值下降",
+    "PO₂值下降，pH值上升",
+    "PO₂值上升，pH值上升"
    ],
    "a": 0,
    "exp": "✅ (A) 止血帶綁太久造成局部血液滯留與組織缺氧，無氧代謝產生乳酸與氫離子，故 PO2 下降、pH 下降。\n❌ (B) 缺氧會使 PO2 下降而非上升。\n❌ (C) 乳酸堆積使 pH 下降而非上升。\n❌ (D) PO2 與 pH 方向皆相反。\n📚 出處：臨床生化學檢體採集章節「止血帶時間對血液氣體分析之影響」"

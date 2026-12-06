@@ -177,7 +177,7 @@ window.APP_EXAM_PAPERS['vet-110-2-vet1'] = {
    "q": "下列何者與肺臟IgE-mediated過敏反應及後續炎症反應無關？",
    "o": [
     "mast cell釋放histamine",
-    "因為與eosinophil細胞膜上的α2β8 Integrin受體結合而大量釋放serotonin",
+    "因為與eosinophil細胞膜上的α₂β₈ Integrin受體結合而大量釋放serotonin",
     "肺臟血管通透性增加",
     "肺臟血管內血小板浸潤聚集"
    ],
@@ -218,9 +218,9 @@ window.APP_EXAM_PAPERS['vet-110-2-vet1'] = {
    "type": "single",
    "q": "在急性炎症反應中，下列何者不是mast cell經活化後所產生之炎症介質？",
    "o": [
-    "leukotriene C4",
+    "leukotriene C₄",
     "platelet activating factor",
-    "prostaglandin D2",
+    "prostaglandin D₂",
     "complement C3a及C5a"
    ],
    "a": 3,

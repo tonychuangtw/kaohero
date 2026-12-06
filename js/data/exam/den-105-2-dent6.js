@@ -868,8 +868,8 @@ window.APP_EXAM_PAPERS['den-105-2-dent6'] = {
    "type": "single",
    "q": "下列何者對於假設檢定之敘述是錯誤的？",
    "o": [
-    "H1稱為虛無假設",
-    "H0稱為虛無假設",
+    "H₁稱為虛無假設",
+    "H₀稱為虛無假設",
     "通常設定第一類型的錯誤（type I error）為0.05",
     "1－β通常又稱為檢力（power of the test）"
    ],

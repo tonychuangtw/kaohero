@@ -949,10 +949,10 @@ window.APP_EXAM_PAPERS['vet-102-1-vet3'] = {
    "type": "single",
    "q": "肺泡間氣體交換之指標為下列何者？",
    "o": [
-    "PaCO2",
-    "PaO2",
-    "TCO2",
-    "HCO3-"
+    "PaCO₂",
+    "PaO₂",
+    "TCO₂",
+    "HCO₃⁻"
    ],
    "a": 0,
    "alt": [

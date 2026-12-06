@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med3'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "有位55歲男性接受一般健檢時被意外發現 hemoglobin 6.0 g/dL（正常值13～17），MCV = 70 fL（正常值77～102），RBC count = 200×104/mm3（正常值400～552×104）。仔細詢問病史，他並沒有明顯的活動性氣促（dyspnea on exertion, DOE），但最近確實感到較無力，爬樓梯不能一口氣爬上四樓。他食慾如常，大便習慣並未改變，顏色也與平常差不多。下列 各項敘述，何者錯誤？",
+   "q": "有位55歲男性接受一般健檢時被意外發現 hemoglobin 6.0 g/dL（正常值13～17），MCV = 70 fL（正常值77～102），RBC count = 200×10⁴/mm³（正常值400～552×10⁴）。仔細詢問病史，他並沒有明顯的活動性氣促（dyspnea on exertion, DOE），但最近確實感到較無力，爬樓梯不能一口氣爬上四樓。他食慾如常，大便習慣並未改變，顏色也與平常差不多。下列 各項敘述，何者錯誤？",
    "o": [
     "他的貧血病因應該不是thalassemia",
     "hemoglobin electrophoresis應非需要優先安排檢查之項目",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med3'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "56歲的男性，腎病症候群病史，最近2天嘔吐因此沒有吃利尿劑。身體診察有中度的全身水腫，動脈血氣體pH 7.48，PaCO2 47 mmHg，HCO3- 34 mEq/L，血液osmolality 255 mOsmol/kg H2O，BUN 30 mg/dL，肌酸酐1.5 mg/dL，Na 120 mmol/L。 尿液Na+ 30 mmol/L，尿液Cl- 8 mmol/L。下列敘述何者錯誤？",
+   "q": "56歲的男性，腎病症候群病史，最近2天嘔吐因此沒有吃利尿劑。身體診察有中度的全身水腫，動脈血氣體pH 7.48，PaCO₂ 47 mmHg，HCO₃⁻ 34 mEq/L，血液osmolality 255 mOsmol/kg H₂O，BUN 30 mg/dL，肌酸酐1.5 mg/dL，Na 120 mmol/L。 尿液Na⁺ 30 mmol/L，尿液Cl⁻ 8 mmol/L。下列敘述何者錯誤？",
    "o": [
     "病人的細胞外液量增加",
     "病人的細胞內液量增加",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med3'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "26歲女性病人，最近一週有多喝和多尿。體重50公斤，血液osmolality 290 mOsmol/kg H2O，Na 140 mmol/L，K 3.8 mmol/L。尿液osmolality 200 mOsmol/kg H2O，限水試驗2小時之體重47公斤，尿液osmolality 290 mOsmol/kg H2O，給予 ADH（DDAVP）後2小時內最高的尿液osmolality 320 mOsmol/kg H2O。下列敘述何者最正確？",
+   "q": "26歲女性病人，最近一週有多喝和多尿。體重50公斤，血液osmolality 290 mOsmol/kg H₂O，Na 140 mmol/L，K 3.8 mmol/L。尿液osmolality 200 mOsmol/kg H₂O，限水試驗2小時之體重47公斤，尿液osmolality 290 mOsmol/kg H₂O，給予 ADH（DDAVP）後2小時內最高的尿液osmolality 320 mOsmol/kg H₂O。下列敘述何者最正確？",
    "o": [
     "最可能的診斷是原發性多飲症（primary polydipsia）",
     "治療使用限水",
@@ -333,7 +333,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med3'] = {
    "type": "single",
    "q": "有關單獨二尖瓣狹窄（isolated mitral stenosis）之敘述，何者正確？",
    "o": [
-    "大多數病患狹窄愈嚴重，第一心音（S1）愈弱",
+    "大多數病患狹窄愈嚴重，第一心音（S₁）愈弱",
     "opening snap如果聽得見，是在心收縮期",
     "感染性心內膜炎在單獨二尖瓣狹窄病患的機率與合併二尖瓣閉鎖不全病患相同",
     "臨床症狀除運動時呼吸困難外，有時會出現咳血、肺栓塞或肺炎等"
@@ -431,7 +431,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med3'] = {
    "type": "single",
    "q": "下列有關消化性潰瘍治療藥物之敘述，何者錯誤？",
    "o": [
-    "制酸劑（antacid）宜與第二型組織胺拮抗劑（H2 receptor antagonist）併用以增加療效",
+    "制酸劑（antacid）宜與第二型組織胺拮抗劑（H₂ receptor antagonist）併用以增加療效",
     "長期服用第二型組織胺拮抗劑可能有陽痿、男性女乳症、月經失調等藥物不良反應",
     "長期服用質子幫浦抑制劑（proton pump inhibitor）可能會增加骨質疏鬆與髖骨骨折之機會",
     "制酸劑會抑制四環素（tetracycline）在胃腸道之吸收"
@@ -614,7 +614,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med3'] = {
    "q": "下列何種營養素的缺乏是酗酒病人貧血最常見的原因？",
    "o": [
     "folic acid",
-    "vitamin B12",
+    "vitamin B₁₂",
     "iron",
     "zinc"
    ],
@@ -655,10 +655,10 @@ window.APP_EXAM_PAPERS['doc-106-1-med3'] = {
    "type": "single",
    "q": "COPD患者休息狀態時，動脈血已出現缺氧現象，該病患較不可能因COPD而出現下列那一項呼吸生理的障礙？",
    "o": [
-    "第一秒吐氣量（FEV1）低於預期值的50%",
+    "第一秒吐氣量（FEV₁）低於預期值的50%",
     "分流（shunt）增加",
     "換氣／灌流失衡（ventilation/perfusion mismatching）",
-    "第一秒吐氣量（FEV1）低於預期值的25%時，可能同時伴有動脈血中二氧化碳升高（PaCO2）"
+    "第一秒吐氣量（FEV₁）低於預期值的25%時，可能同時伴有動脈血中二氧化碳升高（PaCO₂）"
    ],
    "a": 1,
    "exp": "✅ (B) 較不可能：慢性阻塞性肺病造成低血氧的機轉是「換氣—灌流比失衡」，肺泡仍有部分通氣；真正的分流（完全無通氣卻有灌流，給純氧也無法矯正）是肺塌陷、肺炎實質化或肺內動靜脈畸形的特徵。\n❌ (A) 已達休息時低血氧的病人，第一秒吐氣量通常早已低於預測值一半。\n❌ (C) 這正是慢性阻塞性肺病低血氧的主要機轉。\n❌ (D) 當第一秒吐氣量降到預測值 25% 以下，換氣量不足會使二氧化碳滯留。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Chronic Obstructive Pulmonary Disease；Ch. Disturbances of Respiratory Function。"
@@ -740,7 +740,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med3'] = {
    "q": "維生素D可調控鈣質吸收及肌肉力度的強弱，抽血檢驗何種項目可以測知體內維生素D含量不足？",
    "o": [
     "25 (OH) D",
-    "1,25 (OH)2 D",
+    "1,25 (OH)₂ D",
     "副甲狀腺素（PTH）",
     "血中游離鈣的濃度"
    ],
@@ -837,7 +837,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med3'] = {
    "type": "single",
    "q": "關於bacterial meningitis的敘述，下列何者錯誤？",
    "o": [
-    "CSF opening pressure常大於180 mmH2O",
+    "CSF opening pressure常大於180 mmH₂O",
     "CSF/serum glucose ratio大於0.4",
     "CSF protein上升，常大於45 mg/dL",
     "CSF Gram stain細菌染色之陽性率>50%"
@@ -905,7 +905,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med3'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "一位55歲男性這兩天意識變化被送至急診處。病人一個月前診斷為肺癌，但他拒絕任何進一步治療。家人敘述病人這個月情緒 低落，但進食情況尚可，無嘔吐或發燒。身體檢查：體溫36.8℃，血壓130/78 mmHg，脈搏每分80次，呼吸每分19次。病人 對時空有錯亂情形，以及嗜睡；其他神經學檢查無異常；右上鎖骨窩有一拇指大的淋巴結，下肢無水腫。初步檢查血比容 42%，白血球8,300/mm3，血小板240,000/mm3；尿液檢查正常；尿素氮15 mg/dL，ALT 30 U/L，血糖156 mg/dL。血清電解 質，Na+ 122，K+ 5.5，Cl- 86（電解質單位mmol/L）。有關此病人的可能診斷，下列那一個最適當？",
+   "q": "一位55歲男性這兩天意識變化被送至急診處。病人一個月前診斷為肺癌，但他拒絕任何進一步治療。家人敘述病人這個月情緒 低落，但進食情況尚可，無嘔吐或發燒。身體檢查：體溫36.8℃，血壓130/78 mmHg，脈搏每分80次，呼吸每分19次。病人 對時空有錯亂情形，以及嗜睡；其他神經學檢查無異常；右上鎖骨窩有一拇指大的淋巴結，下肢無水腫。初步檢查血比容 42%，白血球8,300/mm³，血小板240,000/mm³；尿液檢查正常；尿素氮15 mg/dL，ALT 30 U/L，血糖156 mg/dL。血清電解 質，Na⁺ 122，K⁺ 5.5，Cl⁻ 86（電解質單位mmol/L）。有關此病人的可能診斷，下列那一個最適當？",
    "o": [
     "肺癌併發阻塞性肺炎",
     "肺癌併發腦部轉移",
@@ -947,7 +947,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med3'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "63歲張女士，3個月前成人健檢報告顯示總膽固醇264 mg/dL，三酸甘油酯145 mg/dL，高密度脂蛋白膽固醇59 mg/dL，其它 正常。張女士不抽菸，無其他疾病史，父親有糖尿病。複查結果低密度脂蛋白膽固醇150 mg/dL，血壓126/72 mmHg，身體質 量指數（BMI）30.1 kg/m2，下列敘述何者最適當？",
+   "q": "63歲張女士，3個月前成人健檢報告顯示總膽固醇264 mg/dL，三酸甘油酯145 mg/dL，高密度脂蛋白膽固醇59 mg/dL，其它 正常。張女士不抽菸，無其他疾病史，父親有糖尿病。複查結果低密度脂蛋白膽固醇150 mg/dL，血壓126/72 mmHg，身體質 量指數（BMI）30.1 kg/m²，下列敘述何者最適當？",
    "o": [
     "張女士屬於心血管疾病中度風險者（moderate risk）",
     "張女士之低密度脂蛋白膽固醇高於目標值",

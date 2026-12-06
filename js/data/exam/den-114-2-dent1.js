@@ -975,10 +975,10 @@ window.APP_EXAM_PAPERS['den-114-2-dent1'] = {
    "type": "single",
    "q": "關於酵素動力學參數的敘述，下列何者正確？",
    "o": [
-    "從酵素反應的雙倒數圖（Lineweaver-Burk plot）中，所求得斜率表示1/K m",
-    "催化常數k cat等於初速度（V 0）除以全部酵素濃度（[E t]）",
-    "以k cat／K m表示酵素對受質的特異性及催化效率",
-    "對於Michaelis-Menten kinetics，當初速度（V 0）等於 V max 時，受質濃度（[S]）等於 K m"
+    "從酵素反應的雙倒數圖（Lineweaver-Burk plot）中，所求得斜率表示1/Km",
+    "催化常數kcat等於初速度（V₀）除以全部酵素濃度（[Et]）",
+    "以kcat/Km表示酵素對受質的特異性及催化效率",
+    "對於Michaelis-Menten kinetics，當初速度（V₀）等於 Vmax 時，受質濃度（[S]）等於 Km"
    ],
    "a": 2,
    "exp": "✅ (C) kcat／Km 稱為特異性常數，同時把催化速率與受質結合能力納入，是比較同一酵素對不同受質、或不同酵素催化效率的標準指標。\n❌ (A) 雙倒數圖的斜率是 Km／Vmax，不是 1／Km；1／Vmax 才是 y 軸截距。\n❌ (B) kcat 的定義是 Vmax 除以總酵素濃度，用初速度 V0 代入是錯的。\n❌ (D) 初速度等於「二分之一」Vmax 時受質濃度才等於 Km；等於 Vmax 時受質已達飽和。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch.6（Enzyme kinetics：kcat/Km）。"
@@ -1029,12 +1029,12 @@ window.APP_EXAM_PAPERS['den-114-2-dent1'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "磷脂酶 C（phospholipase C）水解磷脂酸肌醇4,5-雙磷酸（phosphatidylinositol 4,5-bisphosphate, PIP 2）後會產生那種第二訊息傳遞物（second messenger）？",
+   "q": "磷脂酶 C（phospholipase C）水解磷脂酸肌醇4,5-雙磷酸（phosphatidylinositol 4,5-bisphosphate, PIP₂）後會產生那種第二訊息傳遞物（second messenger）？",
    "o": [
     "二酸甘油酯（diacylglycerol, DAG）",
     "磷脂酸肌醇（phosphatidylinositol, PI）",
-    "磷脂酸肌醇1,4,5-三磷酸（phosphatidylinositol 1,4,5-triphosphate, PIP 3）",
-    "磷酸肌醇（inositol 4,5-bisphosphate, IP 2）"
+    "磷脂酸肌醇1,4,5-三磷酸（phosphatidylinositol 1,4,5-triphosphate, PIP₃）",
+    "磷酸肌醇（inositol 4,5-bisphosphate, IP₂）"
    ],
    "a": 0,
    "exp": "✅ (A) 磷脂酶 C 把 PIP₂ 切成兩個第二訊息傳遞物：留在膜上的二酸甘油酯（DAG）與擴散到細胞質的三磷酸肌醇（IP₃）；四個選項中只有 DAG 是這個反應真正的產物。\n❌ (B) 磷脂酸肌醇是 PIP₂ 的前驅物，不是水解後的訊息分子。\n❌ (C) PIP₃ 是 PI3K 磷酸化 PIP₂ 得到的產物，不是磷脂酶 C 水解的結果。\n❌ (D) 磷脂酶 C 產生的是 1,4,5-三磷酸肌醇（IP₃），不是雙磷酸的 IP₂。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch.12（Phosphoinositide signaling）。"

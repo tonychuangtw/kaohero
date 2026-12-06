@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "病人使用容積控制型通氣模式，潮氣容積為600 mL，吸氣流速為60 L/min，吐氣末陽壓為5 cm H2O，尖峰氣道壓為35 cm H2O，高原壓為25 cm H2O，其靜態順應性為多少mL/cm H2O？",
+   "q": "病人使用容積控制型通氣模式，潮氣容積為600 mL，吸氣流速為60 L/min，吐氣末陽壓為5 cm H₂O，尖峰氣道壓為35 cm H₂O，高原壓為25 cm H₂O，其靜態順應性為多少mL/cm H₂O？",
    "o": [
     "60",
     "30",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "ARDS病人呼吸器潮氣容積的設定原則，下列敘述何者正確？ ①以6 mL/kg開始 ②以實際體重計算 ③避免高原壓＞30 cm H2O ④當高原壓＞30 cm H2O，需使用肌肉鬆弛劑處理",
+   "q": "ARDS病人呼吸器潮氣容積的設定原則，下列敘述何者正確？ ①以6 mL/kg開始 ②以實際體重計算 ③避免高原壓＞30 cm H₂O ④當高原壓＞30 cm H₂O，需使用肌肉鬆弛劑處理",
    "o": [
     "①②③④",
     "僅①②③",
@@ -164,7 +164,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
     "正常約0.05 kg-m/L或0.5 joules/L",
     "病人的 Ppeak，Pplat 通常是在容積控制型通氣且病人被動通氣下，以下降氣流波形測得",
     "預估的計算公式為（Ppeak－0.5 × Pplat）/ 100 × VT (L)",
-    "若Ppeak = 30 cm H2O，Pplat = 20 cm H2O，VT = 0.5L，則吸氣功為0.10 kg-m/L (joules/L)"
+    "若Ppeak = 30 cm H₂O，Pplat = 20 cm H₂O，VT = 0.5L，則吸氣功為0.10 kg-m/L (joules/L)"
    ],
    "a": 1
   },
@@ -186,7 +186,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "使用非侵襲性陽壓通氣時，在下列何種情況必須改為侵襲性陽壓通氣？ ①呼吸停止 ②呼吸次數＜35 bpm③高碳酸血症（PaCO2＞60 mm Hg） ④氣壓損傷（barotrauma）",
+   "q": "使用非侵襲性陽壓通氣時，在下列何種情況必須改為侵襲性陽壓通氣？ ①呼吸停止 ②呼吸次數＜35 bpm③高碳酸血症（PaCO₂＞60 mm Hg） ④氣壓損傷（barotrauma）",
    "o": [
     "①②③④",
     "僅①②③",
@@ -213,12 +213,12 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "一位昏迷且無自主呼吸的病人，因封閉性腦損傷正接受機械輔助通氣及降顱內壓的藥物治療，病人體重70kg，呼吸器設定為VT = 700 mL，模式為VC-CMV，RR = 12 bpm，動脈血液氣體分析值為PaCO2 = 30 mmHg，pH = 7.45，PaO2 = 80 mm Hg，FiO2為0.25。下列何項處置最適當？",
+   "q": "一位昏迷且無自主呼吸的病人，因封閉性腦損傷正接受機械輔助通氣及降顱內壓的藥物治療，病人體重70kg，呼吸器設定為VT = 700 mL，模式為VC-CMV，RR = 12 bpm，動脈血液氣體分析值為PaCO₂ = 30 mmHg，pH = 7.45，PaO₂ = 80 mm Hg，FiO₂為0.25。下列何項處置最適當？",
    "o": [
     "不做任何改變",
     "將VT增加至900 mL",
     "將VC-CMV改為VC-SIMV",
-    "將FiO2提高到0.30讓 PaO2 > 100 mm Hg"
+    "將FiO₂提高到0.30讓 PaO₂ > 100 mm Hg"
    ],
    "a": 0,
    "exp": "✅ (A) 若正因急性顱內壓危象短暫採取過度換氣，四項中以暫維持設定並重評顱內壓最合適。PaCO₂ 30 並非常規長期目標。\n❌ (B) 再增大 VT 會進一步降低 PaCO₂，腦血管收縮可使腦灌流惡化。\n❌ (C) 病人沒有自主呼吸，改為 SIMV 無法利用自主呼吸增加通氣。\n❌ (D) FiO₂ 0.25 時 PaO₂ 已有 80 mmHg，題中沒有必須追求超過 100 的依據。\n📚 出處：創傷性腦損傷的氧合與短暫過度換氣。[Brain Trauma Foundation 指引，通氣管理](https://www.itlspr.org/resources/Prehospital-Guidelines-for-the-Management-of-Traumatic-Brain-Injury---3rd-Edition.pdf#page=19)"
@@ -412,7 +412,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "o": [
     "影響血流動力功能最小",
     "肺臟的順應性（compliance）最佳",
-    "最佳的氧氣運送（O2 delivery）",
+    "最佳的氧氣運送（O₂ delivery）",
     "最佳的血氧飽和度"
    ],
    "a": 2,
@@ -422,7 +422,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "病人使用呼吸器，其動脈血液氣體分析值顯示PaCO2＝60 mm Hg，pH＝7.31，VT設定500 mL，在情況許可下，要將PaCO2降至40 mm Hg，則VT要設定為多少mL？",
+   "q": "病人使用呼吸器，其動脈血液氣體分析值顯示PaCO₂＝60 mm Hg，pH＝7.31，VT設定500 mL，在情況許可下，要將PaCO₂降至40 mm Hg，則VT要設定為多少mL？",
    "o": [
     "600",
     "700",
@@ -436,7 +436,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "依據呼吸器參數：最高吸氣壓（PIP）：55 cm H2O；靜態壓力（static pressure）＝35 cm H2O；呼吸器設定吸氣流量＝50 L/min；病患吸氣流量為30 L/min則該給予病人壓力支持通氣（PSV）時壓力設定為多少cmH2O？",
+   "q": "依據呼吸器參數：最高吸氣壓（PIP）：55 cm H₂O；靜態壓力（static pressure）＝35 cm H₂O；呼吸器設定吸氣流量＝50 L/min；病患吸氣流量為30 L/min則該給予病人壓力支持通氣（PSV）時壓力設定為多少cmH₂O？",
    "o": [
     "6",
     "9",
@@ -450,7 +450,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "使用持續性呼吸道正壓（CPAP），PEEP設定為5 cm H2O，吸氣最高壓力為15 cm H2O，則病人實際接受的壓力輔助為多少cm H2O？",
+   "q": "使用持續性呼吸道正壓（CPAP），PEEP設定為5 cm H₂O，吸氣最高壓力為15 cm H₂O，則病人實際接受的壓力輔助為多少cm H₂O？",
    "o": [
     "5",
     "10",
@@ -466,7 +466,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Puritan Bennett 7200ae於PCV mode，其設定值為：壓力：20 cm H2O；Ti = constant 1.0 second；rate =10 bpm；mode = CMV；若將rate降到6 bpm，病人未啟動呼吸器的狀況下，I：E ratio會有何變化？",
+   "q": "Puritan Bennett 7200ae於PCV mode，其設定值為：壓力：20 cm H₂O；Ti = constant 1.0 second；rate =10 bpm；mode = CMV；若將rate降到6 bpm，病人未啟動呼吸器的狀況下，I：E ratio會有何變化？",
    "o": [
     "1：5",
     "1：6",
@@ -512,7 +512,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "o": [
     "血壓",
     "心跳次數",
-    "PaO2",
+    "PaO₂",
     "肺動脈壓"
    ],
    "a": 0,
@@ -549,7 +549,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "使用呼吸器病人之設定潮氣容積為 700 mL，PEEP 為 5 cm H2O，其 peak airway pressure 為 20 cmH2O，plateau pressure為 15 cm H2O，而病人突然發生呼吸困難，測量後發現：peak airway pressure為 35 cm H2O，plateau pressure 為 30 cm H2O，請問該病人最有可能的變化為：",
+   "q": "使用呼吸器病人之設定潮氣容積為 700 mL，PEEP 為 5 cm H₂O，其 peak airway pressure 為 20 cmH₂O，plateau pressure為 15 cm H₂O，而病人突然發生呼吸困難，測量後發現：peak airway pressure為 35 cm H₂O，plateau pressure 為 30 cm H₂O，請問該病人最有可能的變化為：",
    "o": [
     "痰量增加",
     "氣管內管阻塞",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "type": "single",
    "q": "下列需使用呼吸器的生理參數，何者最不可能出現？",
    "o": [
-    "Pimax < -40 cm H2O",
+    "Pimax < -40 cm H₂O",
     "VE > 10 L/min",
     "RR > 35/min",
     "VT < 5 mL/Kg BW"
@@ -577,7 +577,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "病人使用 Respironics Esprit 呼吸器 VCV-SIMV 模式時，呼吸次數設定為 4 bpm，潮氣容積設定為700 mL，同時使用 PSV，壓力設定為 10 cm H2O。警示訊息〝I-TIME TOO LONG〞出現，其原因為何？",
+   "q": "病人使用 Respironics Esprit 呼吸器 VCV-SIMV 模式時，呼吸次數設定為 4 bpm，潮氣容積設定為700 mL，同時使用 PSV，壓力設定為 10 cm H₂O。警示訊息〝I-TIME TOO LONG〞出現，其原因為何？",
    "o": [
     "系統有漏氣",
     "PSV壓力設定太高",
@@ -690,7 +690,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "病人使用持續性氣道陽壓（CPAP）治療，壓力為 10 cm H2O，病人發生呼吸困難，醫師發現病人吸氣時壓力掉至 -1 cm H2O，吐氣時為 10 cm H2O，下列何者是造成此現象的原因？",
+   "q": "病人使用持續性氣道陽壓（CPAP）治療，壓力為 10 cm H₂O，病人發生呼吸困難，醫師發現病人吸氣時壓力掉至 -1 cm H₂O，吐氣時為 10 cm H₂O，下列何者是造成此現象的原因？",
    "o": [
     "管路有漏氣",
     "CPAP 壓力設定太高",
@@ -884,7 +884,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "在嬰幼兒使用機械通氣時，其血氧飽和度（SpO2）最少應維持多少％？",
+   "q": "在嬰幼兒使用機械通氣時，其血氧飽和度（SpO₂）最少應維持多少％？",
    "o": [
     "85～88",
     "88～92",
@@ -954,7 +954,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "q": "下列有關 Ohmeda INOvent system 的敘述，何者錯誤？",
    "o": [
     "可監測 NO 濃度",
-    "可監測 NO2 濃度",
+    "可監測 NO₂ 濃度",
     "利用 electrochemical cell 監測氣體濃度",
     "可監測吸入氣體的溫度"
    ],
@@ -1064,7 +1064,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "q": "下列有關脊柱側彎病人使用非侵襲性呼吸器的敘述，何者錯誤？",
    "o": [
     "控制型通氣模式的效果優於自發型通氣模式",
-    "為了獲得較好的療效，常需要將吸氣陽壓調高至 25 cm H2O 以上",
+    "為了獲得較好的療效，常需要將吸氣陽壓調高至 25 cm H₂O 以上",
     "當壓力型通氣模式效果不佳時，可考慮使用容積型通氣模式",
     "白天使用的效果明顯的低於夜間使用"
    ],

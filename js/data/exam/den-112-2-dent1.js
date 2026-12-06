@@ -950,7 +950,7 @@ window.APP_EXAM_PAPERS['den-112-2-dent1'] = {
    "q": "關於酶催化反應動力學參數的敘述，下列何者錯誤？",
    "o": [
     "從酶反應的雙倒數圖（Lineweaver-Burk plot）中，所求得與y軸的截距表示Km/Vmax",
-    "對於Michaelis-Menten kinetics，當初速度（V0）等於（1/2）Vmax 時，受質濃度（[S]）等於Km",
+    "對於Michaelis-Menten kinetics，當初速度（V₀）等於（1/2）Vmax 時，受質濃度（[S]）等於Km",
     "催化常數kcat等於Vmax除以全部酶濃度（[Et]）",
     "酶對受質的特異性常數（specificity constant）常以kcat/Km表示"
    ],
@@ -975,7 +975,7 @@ window.APP_EXAM_PAPERS['den-112-2-dent1'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Tyrosine的等電點（isoelectric point, pI）為何？（pK1 = 2.2; pK2 =9.11; pKR = 10.07）",
+   "q": "Tyrosine的等電點（isoelectric point, pI）為何？（pK₁ = 2.2; pK₂ =9.11; pKR = 10.07）",
    "o": [
     "5.66",
     "6.45",
@@ -1005,10 +1005,10 @@ window.APP_EXAM_PAPERS['den-112-2-dent1'] = {
    "type": "single",
    "q": "粒線體電子傳遞鏈中，電子傳遞由前至後的順序下列何者正確？",
    "o": [
-    "NADH→ubiquinone→cytochrome c→cytochrome c1→cytochrome b→cytochrome a→cytochrome a3→O2",
-    "NADH→ubiquinone→cytochrome b→cytochrome c1→cytochrome c→cytochrome a→cytochrome a3→O2",
-    "NADH→ubiquinone→cytochrome a→cytochrome b→cytochrome c1→cytochrome c→cytochrome a3→O2",
-    "NADH→ubiquinone→cytochrome a→cytochrome a3→cytochrome b→cytochrome c→cytochrome c1→O2"
+    "NADH→ubiquinone→cytochrome c→cytochrome c₁→cytochrome b→cytochrome a→cytochrome a₃→O₂",
+    "NADH→ubiquinone→cytochrome b→cytochrome c₁→cytochrome c→cytochrome a→cytochrome a₃→O₂",
+    "NADH→ubiquinone→cytochrome a→cytochrome b→cytochrome c₁→cytochrome c→cytochrome a₃→O₂",
+    "NADH→ubiquinone→cytochrome a→cytochrome a₃→cytochrome b→cytochrome c→cytochrome c₁→O₂"
    ],
    "a": 1,
    "exp": "✅ (B) 電子的正確路徑是 NADH →（複合體 I）→ 泛醌 →（複合體 III 內：細胞色素 b → c1）→ 細胞色素 c →（複合體 IV：細胞色素 a → a3）→ 氧氣。\n❌ (A) 把細胞色素 c 排到 c1 之前，複合體 III 內部順序錯誤。\n❌ (C) 細胞色素 a 屬複合體 IV，不可能排在 b 之前。\n❌ (D) 整條鏈的順序幾乎完全打亂。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch.19（Electron transport chain）。"
@@ -1089,9 +1089,9 @@ window.APP_EXAM_PAPERS['den-112-2-dent1'] = {
    "type": "single",
    "q": "去氧核糖核酸連接酶（DNA ligase）進行連接組合去氧核糖核酸複製作用（DNA replication）所產生的岡崎片段（Okazaki fragments）時，需要利用三磷酸腺苷（ATP）或者下列那個分子，以進行接合啟動作用？",
    "o": [
-    "氧化態菸鹼醯胺腺嘌呤二核苷酸（NAD+）",
+    "氧化態菸鹼醯胺腺嘌呤二核苷酸（NAD⁺）",
     "還原態菸鹼醯胺腺嘌呤二核苷酸（NADH）",
-    "氧化態菸鹼醯胺腺嘌呤二核苷酸磷酸（NADP+）",
+    "氧化態菸鹼醯胺腺嘌呤二核苷酸磷酸（NADP⁺）",
     "還原態菸鹼醯胺腺嘌呤二核苷酸磷酸（NADPH）"
    ],
    "a": 0,

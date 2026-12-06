@@ -49,8 +49,8 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt1'] = {
    "type": "single",
    "q": "急性下壁心肌梗塞會在下列那個電極導出現上升的ST段、不正常的Q波和倒置的T波？",
    "o": [
-    "V2",
-    "V1",
+    "V₂",
+    "V₁",
     "aVL",
     "aVF"
    ],
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt1'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "正常人靜脈血之CO2分壓比動脈血為何？",
+   "q": "正常人靜脈血之CO₂分壓比動脈血為何？",
    "o": [
     "一樣",
     "低",
@@ -371,8 +371,8 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt1'] = {
    "type": "single",
    "q": "二氧化碳在紅血球內的命運，下列何者錯誤？",
    "o": [
-    "經水化作用（hydration）形成H2CO3，與HCO3-、H+平衡，其中約70%HCO3-會進入血液",
-    "使氯離子（Cl-）自紅血球釋出，使血液的滲透壓減少",
+    "經水化作用（hydration）形成H₂CO₃，與HCO₃⁻、H⁺平衡，其中約70%HCO₃⁻會進入血液",
+    "使氯離子（Cl⁻）自紅血球釋出，使血液的滲透壓減少",
     "部分形成carbamino-Hb",
     "部分被溶解"
    ],
@@ -555,8 +555,8 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt1'] = {
    "o": [
     "可以使用M-mode超音波方式，測量相對心室壁厚度（relative wall thickness）",
     "胸前導極最高R值加上胸前導極最低S值＞45 mm",
-    "心電圖V6的R波+V1的S波＞35 mm",
-    "心電圖V1的R波／S波大於1，V6可見深S波"
+    "心電圖V₆的R波+V₁的S波＞35 mm",
+    "心電圖V₁的R波／S波大於1，V₆可見深S波"
    ],
    "a": 3,
    "exp": "✅ (D) V1 的 R/S 大於 1 且 V6 可見深 S 波，是右心室肥大的特徵（V1 高 R、V6 深 S），並非左心室肥大。\n❌ (A) M-mode 超音波可測量相對心室壁厚度（relative wall thickness），評估左心室肥厚型態。\n❌ (B) 胸前導極最高 R 值加最低 S 值 >45 mm，為左心室肥大心電圖標準之一。\n❌ (C) V6 的 R 波加 V1 的 S 波 >35 mm，也是左心室肥大之電壓標準。\n📚 出處：臨床生理學－心臟超音波與心電圖，左心室肥大之電壓標準與右心室肥大之區別"
@@ -905,7 +905,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt1'] = {
    "type": "single",
    "q": "與支氣管擴張（bronchiectasis）有關的類澱粉沉積症（amyloidosis），最主要是由下列何種物質的不正常沉積而成？",
    "o": [
-    "β2微球蛋白（β2-microglobulin）",
+    "β₂微球蛋白（β₂-microglobulin）",
     "肝醣（glycogen）",
     "類澱粉免疫球蛋白輕鏈蛋白（amyloid light chain protein）",
     "血清類澱粉關聯性蛋白（serum amyloid-associated protein）"
@@ -947,7 +947,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt1'] = {
    "type": "single",
    "q": "下列何者與巨胚紅血球貧血（megaloblastic anemia）最有關？",
    "o": [
-    "缺乏維生素B12",
+    "缺乏維生素B₁₂",
     "缺乏葡萄糖6-磷酸去氫酶（glucose-6-phosphate dehydrogenase）",
     "缺乏碘",
     "缺乏鐵"

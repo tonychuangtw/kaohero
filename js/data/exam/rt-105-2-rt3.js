@@ -177,7 +177,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt3'] = {
     "具提供生命支持能力，在正常氣壓及溫度下，無臭、無味",
     "因共用電子的關係，使其產生順磁性，可測量樣品氣體的氧氣壓力",
     "低於其臨界溫度 -118.6 ℃，以 731.4 psig 的壓力加壓，皆可液化氧氣",
-    "在 1 atm下，氧的密度為 1. 329 ㎏/m3 ＞ air ＞ CO2"
+    "在 1 atm下，氧的密度為 1. 329 ㎏/m³ ＞ air ＞ CO₂"
    ],
    "a": 3
   },
@@ -297,7 +297,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt3'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "在 37℃，pH 為 7.4，PCO2 為 40 毫米汞柱時，人類血液的 P50 之氧氣的分壓約為︰",
+   "q": "在 37℃，pH 為 7.4，PCO₂ 為 40 毫米汞柱時，人類血液的 P₅₀ 之氧氣的分壓約為︰",
    "o": [
     "27 mm Hg",
     "40 mm Hg",
@@ -315,7 +315,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt3'] = {
    "o": [
     "當檢體有氣泡時，會造成 pH 檢測值降低",
     "當抽動脈血時混合靜脈血，會造成 pH 檢測值升高",
-    "當檢體含有太多抗凝劑時 ，會造成 PCO2 檢測值下降",
+    "當檢體含有太多抗凝劑時，會造成 PCO₂ 檢測值下降",
     "當檢體取得至受檢時間太久時，會造成 pH 檢測值升高"
    ],
    "a": 2,
@@ -325,12 +325,12 @@ window.APP_EXAM_PAPERS['rt-105-2-rt3'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列有關血液氣體分析檢查 PCO2電極的敘述，何者正確？",
+   "q": "下列有關血液氣體分析檢查 PCO₂電極的敘述，何者正確？",
    "o": [
-    "PCO2 電極又稱 Sanz 電極",
+    "PCO₂ 電極又稱 Sanz 電極",
     "pH玻璃電極和鐵氟龍（或 silastic）膜之間有磷酸鹽緩衝液（phosphate buffer solution）。如果鐵氟龍（或 silastic）膜和 pH玻璃電極之間缺乏磷酸鹽緩衝液，就會造成數據的誤差",
-    "血液中的二氧化碳會擴散並穿過鐵弗龍（或 silicone）半透膜，和水反應產生碳酸，再分解為氫離子和重碳酸鹽。H+ 離子擴散至玻璃電極，利用測量溶液的 pH 值，而測量得到 PCO2 值",
-    "PCO2 測量取決於磷酸鹽溶液內的 pH 值變化（即磷酸鹽每增加 5 mm Hg，pH 便改變 0.1 個單位）"
+    "血液中的二氧化碳會擴散並穿過鐵弗龍（或 silicone）半透膜，和水反應產生碳酸，再分解為氫離子和重碳酸鹽。H⁺ 離子擴散至玻璃電極，利用測量溶液的 pH 值，而測量得到 PCO₂ 值",
+    "PCO₂ 測量取決於磷酸鹽溶液內的 pH 值變化（即磷酸鹽每增加 5 mm Hg，pH 便改變 0.1 個單位）"
    ],
    "a": 2,
    "exp": "✅ (C) CO₂ 穿過透氣膜後，在電解液中形成碳酸並解離出 H⁺。玻璃電極感測 pH 變化，分析儀據以換算血液 PCO₂。\n❌ (A) 血氣分析的 PCO₂ 電極稱為 Severinghaus 電極。\n❌ (B) 膜與玻璃電極間使用含重碳酸鹽的電解液。\n❌ (D) pH 與 PCO₂ 的對數相關，也不能用 mmHg 表示磷酸鹽濃度。\n📚 出處：Severinghaus 二氧化碳電極的膜擴散與 pH 感測原理"
@@ -367,7 +367,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt3'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "人工鼻（artificial nose）種類及廠牌繁多，理想的人工鼻應符合那些條件？①完全回收吐氣之濕氣 ②moisture output 至少為28 mg H2O/L ③dead space ＜ 100 mL ④resistance ＜ 2.5 cm H2O/L/s",
+   "q": "人工鼻（artificial nose）種類及廠牌繁多，理想的人工鼻應符合那些條件？①完全回收吐氣之濕氣 ②moisture output 至少為28 mg H₂O/L ③dead space ＜ 100 mL ④resistance ＜ 2.5 cm H₂O/L/s",
    "o": [
     "僅①②",
     "僅②③",
@@ -645,7 +645,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt3'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "利用小容積噴霧器執行霧氣治療時，如果驅動氣體由氧氣換成相同流量的氦氧混合氣體（heliox，O2：He = 21％：79％），下列敘述何者錯誤？",
+   "q": "利用小容積噴霧器執行霧氣治療時，如果驅動氣體由氧氣換成相同流量的氦氧混合氣體（heliox，O₂：He = 21％：79％），下列敘述何者錯誤？",
    "o": [
     "可使霧氣的肺沉積比率增加",
     "可使霧氣粒子變小",
@@ -675,7 +675,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt3'] = {
    "type": "single",
    "q": "Pulse oximeter 測量的是：",
    "o": [
-    "動脈血氧分壓（PaO2）",
+    "動脈血氧分壓（PaO₂）",
     "氧飽和度（oxygen saturation）",
     "氧氣含量（oxygen content）",
     "血液酸鹼度"
@@ -760,7 +760,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt3'] = {
     "為測量二氧化碳對紅光之吸收",
     "儀器之精準度應在 ± 3％",
     "須用 5％ 的二氧化碳混合氣體校正",
-    "水和 N2O 不會造成干擾"
+    "水和 N₂O 不會造成干擾"
    ],
    "a": 2,
    "exp": "✅ (C) 需要標準氣體校驗的機型可使用已知 5% CO₂ 混合氣，將儀器讀值與標準值比對。實際校正程序依機型規格。\n❌ (A) 常用的二氧化碳監測器量測紅外線吸收，並非可見紅光。\n❌ (B) 容許誤差依濃度區間與儀器規格而定，無統一的 ±3% 規則。\n❌ (D) 水氣及 N₂O 可影響紅外線測量，因此部分儀器設有補償機制。\n📚 出處：[Globe-Trotter GT5400 操作手冊〈CO₂ Calibration Check〉](https://www.draeger.com/Content/Documents/Products/IfU_Globe_Trotter_GT5400_Portable_Bedside_Capnograph_010678A.pdf#page=59)"
@@ -771,9 +771,9 @@ window.APP_EXAM_PAPERS['rt-105-2-rt3'] = {
    "type": "single",
    "q": "有關化學發光監測器（chemiluminescence monitoring）之敘述，下列何者錯誤？",
    "o": [
-    "NO2 是間接測量",
-    "NH2 和NO2 會造成測量不正確",
-    "大部分 NO 會轉換成帶有激發態電子之 NO2*",
+    "NO₂ 是間接測量",
+    "NH₂ 和NO₂ 會造成測量不正確",
+    "大部分 NO 會轉換成帶有激發態電子之 NO₂*",
     "藉由刺激光電發射，來測量氣體之濃度"
    ],
    "a": 2
@@ -786,7 +786,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt3'] = {
    "o": [
     "帶氧之血紅素為鮮紅色",
     "去氧之血紅素為暗紫色",
-    "帶氧與去氧血紅素皆帶二價鐵（Fe++）",
+    "帶氧與去氧血紅素皆帶二價鐵（Fe⁺⁺）",
     "methemoglobin 可與氧氣結合"
    ],
    "a": 3,
@@ -826,7 +826,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt3'] = {
    "type": "single",
    "q": "電性氧氣分析儀（electrical oxygen analyzer）是依據何原理？",
    "o": [
-    "氧氣之化學反應形成 OH-",
+    "氧氣之化學反應形成 OH⁻",
     "氧氣之順磁性（paramagnetism）",
     "熱傳導性（thermoconductivity）",
     "紅外線吸收（infrared absorption）"
@@ -841,7 +841,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt3'] = {
    "q": "依照美國與歐洲胸腔學會（ATS/ERS）的規定，標準的肺功能檢查，應該符合下列何要求？",
    "o": [
     "FVC的三次測量，誤差皆要小於10%",
-    "FEV1的三次測量，誤差皆要小於10%",
+    "FEV₁的三次測量，誤差皆要小於10%",
     "外插法所得的容積（volume of extrapolation）要大於FVC的5%",
     "吐氣時間至少要6秒以上"
    ],
@@ -894,7 +894,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt3'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "一位 30 歲的健康人，當在室內呼吸空氣時，其 P(A-a)O2 為多少？",
+   "q": "一位 30 歲的健康人，當在室內呼吸空氣時，其 P(A-a)O₂ 為多少？",
    "o": [
     "0 到 5 mm Hg",
     "5 至 15 mm Hg",

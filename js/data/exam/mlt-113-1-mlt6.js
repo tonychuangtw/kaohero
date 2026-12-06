@@ -331,7 +331,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt6'] = {
    "o": [
     "是該屬（Genus）中最重要的人類病原菌",
     "無法生長於42℃環境中",
-    "適於5% O2、10% CO2與85% N2大氣環境培養",
+    "適於5% O₂、10% CO₂與85% N₂大氣環境培養",
     "可用Membrane filtration technique將它從檢體中分離培養"
    ],
    "a": 1,
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt6'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "偵測H2S的培養基中，提供「硫」的來源最常使用的成分為何？",
+   "q": "偵測H₂S的培養基中，提供「硫」的來源最常使用的成分為何？",
    "o": [
     "Sodium thiosulfate",
     "peptones",
@@ -684,7 +684,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt6'] = {
     "lipase 陽性菌落呈紅色",
     "可用於Nagler test之測試",
     "protease陽性菌落產生opaque zone",
-    "可試驗H2S產生"
+    "可試驗H₂S產生"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：egg-yolk agar 含卵黃，可用於 Nagler test，觀察 lecithinase 分解卵黃產生乳白沉澱，為 Clostridium perfringens 鑑定之重要方法。\n❌ (A) lipase 陽性菌落產生不透明之珍珠光澤區，非紅色。\n❌ (C) protease 陽性菌落產生透明區而非 opaque zone。\n❌ (D) egg-yolk agar 主用於 lecithinase 與 lipase 試驗，非直接測試 H2S 產生。\n📚 出處：臨床微生物學「egg-yolk agar 與 Nagler test 原理」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Anaerobic Bacteria 章節。"

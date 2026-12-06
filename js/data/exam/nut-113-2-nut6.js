@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['nut-113-2-nut6'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "通常使用半致死劑量（50% lethal dose, LD50）來衡量動物實驗中樣品的急性毒性強弱，當LD50為下列何者時，在毒性分級上可被歸類為實際上無毒（practically nontoxic）？",
+   "q": "通常使用半致死劑量（50% lethal dose, LD₅₀）來衡量動物實驗中樣品的急性毒性強弱，當LD₅₀為下列何者時，在毒性分級上可被歸類為實際上無毒（practically nontoxic）？",
    "o": [
     "50～500 mg/kg",
     "500～1,000 mg/kg",

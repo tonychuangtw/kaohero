@@ -302,7 +302,7 @@ window.APP_EXAM_PAPERS['doc-105-1-med4'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "一位1歲男童體重有7公斤、身高68公分，母親說，孩童打完卡介苗後其注射位置直到目前尚 無法癒合。男童自從2個月大開始，便有反覆性腹瀉、肺炎，一般CBC/DC檢查，一直都是 lymphopenia 980/mm3，lymphocyte subsets顯示CD3+ 2%、CD4+ 1%、CD8+ 1%、 CD19+ 85%、CD16+ CD56+(NK cell) 5%；immunoglobulin(Ig) level顯示IgG 86 mg/dL、 IgA 5 mg/dL、IgM undetectable、IgE < 5 IU/mL。對此男童的治療原則是：",
+   "q": "一位1歲男童體重有7公斤、身高68公分，母親說，孩童打完卡介苗後其注射位置直到目前尚 無法癒合。男童自從2個月大開始，便有反覆性腹瀉、肺炎，一般CBC/DC檢查，一直都是 lymphopenia 980/mm³，lymphocyte subsets顯示CD3+ 2%、CD4+ 1%、CD8+ 1%、 CD19+ 85%、CD16+ CD56+(NK cell) 5%；immunoglobulin(Ig) level顯示IgG 86 mg/dL、 IgA 5 mg/dL、IgM undetectable、IgE < 5 IU/mL。對此男童的治療原則是：",
    "o": [
     "積極使用治療性抗生素及預防性抗生素，終身規則性IVIG，即可有高生活品質，毋需考慮 stem cell transplantation",
     "在治療控制穩當後，積極執行stem cell transplantation",
@@ -344,7 +344,7 @@ window.APP_EXAM_PAPERS['doc-105-1-med4'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "一位4歲男孩，在一次上呼吸道感染後，父母發現男孩臉色較蒼白，而到門診就診。血液檢 查結果如下：WBC：4,200/mm3、segment 45%、lymphocyte 50%、RBC： 3.2×106/mm3、Hb：7.2 g/dL、Hct：28%、MCV：83 fL、MCH：31 pg、MCHC： 37.4g/dL、血小板：250,000/mm3、reticulocyte 3.2%。身體診察發現有脾臟腫大現象，他 的下列那項檢查結果最可能有異常？",
+   "q": "一位4歲男孩，在一次上呼吸道感染後，父母發現男孩臉色較蒼白，而到門診就診。血液檢 查結果如下：WBC：4,200/mm³、segment 45%、lymphocyte 50%、RBC： 3.2×10⁶/mm³、Hb：7.2 g/dL、Hct：28%、MCV：83 fL、MCH：31 pg、MCHC： 37.4g/dL、血小板：250,000/mm³、reticulocyte 3.2%。身體診察發現有脾臟腫大現象，他 的下列那項檢查結果最可能有異常？",
    "o": [
     "血色素電泳（Hb electrophoresis）",
     "鐵蛋白（ferritin）",
@@ -506,7 +506,7 @@ window.APP_EXAM_PAPERS['doc-105-1-med4'] = {
     "外用局部皮質類固醇藥劑",
     "紫外線光照治療",
     "使用潤膚劑",
-    "外用維生素D3及其衍生物"
+    "外用維生素D₃及其衍生物"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤：外用維生素 D3 衍生物（calcipotriol）是治療「乾癬」的藥物——它抑制角質細胞過度增生；異位性皮膚炎的問題在屏障缺損與發炎，用它沒有幫助還可能刺激皮膚。\n❌ (A) 正確：外用類固醇是急性期的第一線藥物。\n❌ (B) 正確：光照治療用於中重度或難治型病人。\n❌ (C) 正確：保濕潤膚是異位性皮膚炎照護的基石。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Atopic Dermatitis；Fitzpatrick's Dermatology。"

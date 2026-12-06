@@ -907,10 +907,10 @@ window.APP_EXAM_PAPERS['vet-106-2-vet6'] = {
    "type": "single",
    "q": "以下那一個特性不適合用來評估病原的感染力？50）",
    "o": [
-    "50％致死劑量（LD",
+    "50％致死劑量（LD₅₀",
     "二次侵襲率（secondary attack rate）",
     "50％胚胎感染劑量（EID ）50）",
-    "50％細胞培養感染劑量（TCID"
+    "50％細胞培養感染劑量（TCID₅₀"
    ],
    "a": 0,
    "fig": "img/q/106100_314_66_65.webp"

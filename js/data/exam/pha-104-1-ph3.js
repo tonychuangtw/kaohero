@@ -19,12 +19,12 @@ window.APP_EXAM_PAPERS['pha-104-1-ph3'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "在一單質子弱酸溶液（濃度0.2 M，Ka=2×10-5）中之氫離子濃度為何（M）？",
+   "q": "在一單質子弱酸溶液（濃度0.2 M，Ka=2×10⁻⁵）中之氫離子濃度為何（M）？",
    "o": [
-    "2×10-3",
-    "4×10-3",
-    "1×10-4",
-    "4×10-6"
+    "2×10⁻³",
+    "4×10⁻³",
+    "1×10⁻⁴",
+    "4×10⁻⁶"
    ],
    "a": 0,
    "exp": "✅ (A) 弱酸的[H⁺]≒√(Ka×C)＝√(2×10⁻⁵×0.2)＝√(4×10⁻⁶)＝2×10⁻³ M。\n❌ (B) 4×10⁻³ 是未開根號前的數量級誤判。\n❌ (C) 1×10⁻⁴ 過低。\n❌ (D) 4×10⁻⁶ 是 Ka×C 的值而非其平方根。\n📚 出處：Martin's Physical Pharmacy—Ionic Equilibria"
@@ -49,10 +49,10 @@ window.APP_EXAM_PAPERS['pha-104-1-ph3'] = {
    "type": "single",
    "q": "對於一個單質子弱酸（HA）之解離而言，下列何者為Ka（酸解離常數，acid dissociationconstant）之定義？",
    "o": [
-    "Ka= [HA]/[A-][H+]",
-    "Ka= [H+][HA]/[A-]",
-    "Ka= [HA][A-]/[H+]",
-    "Ka= [H+][A-]/[HA]"
+    "Ka= [HA]/[A⁻][H⁺]",
+    "Ka= [H⁺][HA]/[A⁻]",
+    "Ka= [HA][A⁻]/[H⁺]",
+    "Ka= [H⁺][A⁻]/[HA]"
    ],
    "a": 3,
    "exp": "✅ (D) 依定義 Ka＝[H⁺][A⁻]/[HA]，即產物濃度積除以未解離酸的濃度。\n❌ (A) 這是解離常數的倒數形式。\n❌ (B) 分子分母的物種放錯。\n❌ (C) 同樣不符定義。\n📚 出處：Martin's Physical Pharmacy—Ionic Equilibria"
@@ -162,9 +162,9 @@ window.APP_EXAM_PAPERS['pha-104-1-ph3'] = {
    "q": "下列何種鹽類造成金溶媒系統顏色改變之所需濃度為最小？",
    "o": [
     "NaCl",
-    "K2SO4",
-    "CaCl2",
-    "Al2(SO4)3"
+    "K₂SO₄",
+    "CaCl₂",
+    "Al₂(SO₄)₃"
    ],
    "a": 3,
    "exp": "✅ (D) 依 Schulze-Hardy 規則，凝聚能力隨反離子價數急遽增加，三價的鋁離子所需濃度最低。\n❌ (A) 鈉為一價，凝聚力最弱。\n❌ (B) 鉀亦為一價。\n❌ (C) 鈣為二價，仍不如三價鋁。\n📚 出處：Martin's Physical Pharmacy—Colloids"
@@ -187,12 +187,12 @@ window.APP_EXAM_PAPERS['pha-104-1-ph3'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "一球型粉末當其平均粒子直徑為5 µm時，根據Stokes'公式所求得之沉降速率為4×10-4cm/second，若其餘條件都不變，僅有粒子直徑減為0.25 µm時，此時的沉降速率為：",
+   "q": "一球型粉末當其平均粒子直徑為5 µm時，根據Stokes'公式所求得之沉降速率為4×10⁻⁴ cm/second，若其餘條件都不變，僅有粒子直徑減為0.25 µm時，此時的沉降速率為：",
    "o": [
-    "1×10-6 cm/second",
-    "2×10-5 cm/second",
-    "8×10-3 cm/second",
-    "1.6×10-1 cm/second"
+    "1×10⁻⁶ cm/second",
+    "2×10⁻⁵ cm/second",
+    "8×10⁻³ cm/second",
+    "1.6×10⁻¹ cm/second"
    ],
    "a": 0,
    "exp": "✅ (A) 沉降速率與粒徑平方成正比：(0.25/5)²＝1/400；4×10⁻⁴×1/400＝1×10⁻⁶ cm/s。\n❌ (B) 2×10⁻⁵ 只除以 20（誤用一次方）。\n❌ (C) 8×10⁻³ 方向相反。\n❌ (D) 1.6×10⁻¹ 更是把關係倒過來。\n📚 出處：Martin's Physical Pharmacy—Coarse Dispersions"
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph3'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "某藥以2 mg/h的恆速靜脈輸注給予，該藥的排除速率常數（k）為0.1 h-1，若要須達到2µg/mL的目標濃度，則應給予多少mg的速效劑量（loading dose）？",
+   "q": "某藥以2 mg/h的恆速靜脈輸注給予，該藥的排除速率常數（k）為0.1 h⁻¹，若要須達到2µg/mL的目標濃度，則應給予多少mg的速效劑量（loading dose）？",
    "o": [
     "5",
     "10",
@@ -825,9 +825,9 @@ window.APP_EXAM_PAPERS['pha-104-1-ph3'] = {
    "q": "一藥物經靜脈注射（IV bolus）給藥後，可以用一室動力學模式（one-compartment model）來描述其在體內之性質，且其排除速率是依一階次過程（first-order process），下列對於該藥之動力學相關方程式敘述何者正確？（k：排除速率常數；C：血中藥物濃度）",
    "o": [
     "dC/dt = kC",
-    "C = C0 -kt",
-    "log C = log C0-kt",
-    "ln C = ln C0-kt"
+    "C = C₀ -kt",
+    "log C = log C₀-kt",
+    "ln C = ln C₀-kt"
    ],
    "a": 3,
    "exp": "✅ (D) 一階次排除的積分式為 ln C＝ln C₀−kt。\n❌ (A) 應為 dC/dt＝−kC（負號代表濃度下降）。\n❌ (B) C＝C₀−kt 是零階次的形式。\n❌ (C) 以常用對數表示時應為 log C＝log C₀−kt/2.303。\n📚 出處：Shargel, One-Compartment Model"
@@ -1063,7 +1063,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph3'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "某藥物在體內之動態依循一室分室模式，其一階次排除速率常數為0.116 h-1，擬似分佈體積為20 L，當該藥物以500 mg經靜脈注射投予病人，經過12小時後其血中濃度為若干µg/mL？",
+   "q": "某藥物在體內之動態依循一室分室模式，其一階次排除速率常數為0.116 h⁻¹，擬似分佈體積為20 L，當該藥物以500 mg經靜脈注射投予病人，經過12小時後其血中濃度為若干µg/mL？",
    "o": [
     "6.25",
     "12.5",

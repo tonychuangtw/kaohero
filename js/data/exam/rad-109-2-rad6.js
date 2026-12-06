@@ -21,7 +21,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "type": "single",
    "q": "有關123I-IMP的敘述，下列何者錯誤？",
    "o": [
-    "臨床用途與99mTc-ECD相似",
+    "臨床用途與⁹⁹ᵐTc-ECD相似",
     "為無載體（carrier-free）製劑",
     "能通過血腦屏障（blood-brain barrier）",
     "標誌時不須使用氧化劑"
@@ -77,8 +77,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "type": "single",
    "q": "比較99mTc-HMPAO與99mTc-ECD，下列敘述何者正確？",
    "o": [
-    "龍膽酸（gentisic acid）可以改善99mTc-HMPAO放射化學不穩定性",
-    "人腦內的酵素可以將99mTc-ECD轉變成極性分子",
+    "龍膽酸（gentisic acid）可以改善⁹⁹ᵐTc-HMPAO放射化學不穩定性",
+    "人腦內的酵素可以將⁹⁹ᵐTc-ECD轉變成極性分子",
     "兩者製備都需要在沸水中加熱",
     "兩者滯留腦內的機制相同"
    ],
@@ -88,7 +88,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列有關123I-MIBG之敘述，何者錯誤？",
+   "q": "下列有關¹²³I-MIBG之敘述，何者錯誤？",
    "o": [
     "能用於腎上腺皮質（adrenal cortex）造影檢查",
     "組織內貯存機制與正腎上腺素（norepinephrine）相同",
@@ -116,11 +116,11 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列有關99mTc-MDP的敘述，何者正確？",
+   "q": "下列有關⁹⁹ᵐTc-MDP的敘述，何者正確？",
    "o": [
     "Tc的氧化態（oxidation state）為+5價",
-    "血液中的安定性優於99mTc-pyrophosphate",
-    "血漿蛋白結合程度高於99mTc-pyrophosphate",
+    "血液中的安定性優於⁹⁹ᵐTc-pyrophosphate",
+    "血漿蛋白結合程度高於⁹⁹ᵐTc-pyrophosphate",
     "注射後30分鐘即可造影"
    ],
    "a": 1,
@@ -130,7 +130,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列何器官於131I-NP-59腎上腺皮質掃描靜脈注射藥劑後，吸收劑量最高？",
+   "q": "下列何器官於¹³¹I-NP-59腎上腺皮質掃描靜脈注射藥劑後，吸收劑量最高？",
    "o": [
     "肝臟",
     "腎臟",
@@ -148,7 +148,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
     "131I-MIBG",
     "32P-orthophosphate",
     "153Sm-EDTMP",
-    "89Sr-SrCl"
+    "89Sr-SrCl₂"
    ],
    "a": 0,
    "fig": "img/q/109100_309_66_10.webp"
@@ -157,7 +157,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列有關18F-FLT的敘述，何者錯誤？",
+   "q": "下列有關¹⁸F-FLT的敘述，何者錯誤？",
    "o": [
     "以親核取代（nucleophilic substitution）反應合成",
     "為thymidine分子中五碳醣第3碳鍵結的OH被氟取代",
@@ -185,7 +185,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "鉈-201-氯化亞鉈（201Tl-TlCl ）被心肌攝取的機制與下列何種放射藥物相似？",
+   "q": "鉈-201-氯化亞鉈（²⁰¹Tl-TlCl）被心肌攝取的機制與下列何種放射藥物相似？",
    "o": [
     "99mTc-sestamibi",
     "99mTc-tetrofosmin",
@@ -199,7 +199,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列何者會比99mTc-IDA衍生物更容易鍵結在肝細胞的接受器，因此導致99m Tc-IDA衍生物的攝取量降低？",
+   "q": "下列何者會比⁹⁹ᵐTc-IDA衍生物更容易鍵結在肝細胞的接受器，因此導致⁹⁹ᵐ Tc-IDA衍生物的攝取量降低？",
    "o": [
     "運鐵蛋白（transferrin）",
     "葡萄糖（glucose）",
@@ -213,9 +213,9 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "有關鉬-99/鎝-99m孳生器（99Mo/99mTc generator）的敘述何者錯誤？",
+   "q": "有關鉬-99/鎝-99m孳生器（⁹⁹Mo/⁹⁹ᵐTc generator）的敘述何者錯誤？",
    "o": [
-    "以三氧化二鋁（Al2O3）為吸附劑",
+    "以三氧化二鋁（Al₂O₃）為吸附劑",
     "每一次淘洗（milking）後需要經過約4個鎝-99m的半衰期才能達到最大的鎝-99m放射活度",
     "平衡時鎝-99m與鉬-99的放射活度比值為1.1",
     "鎝-99m-鎝酸鹽要用生理食鹽水自孳生器中洗出"
@@ -227,7 +227,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "目前利用小型迴旋加速器（cyclotron）製造13N，可透過加速何種粒子撞擊16O的靶？",
+   "q": "目前利用小型迴旋加速器（cyclotron）製造¹³N，可透過加速何種粒子撞擊¹⁶O的靶？",
    "o": [
     "中子",
     "質子",
@@ -314,10 +314,10 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "type": "single",
    "q": "有關雙同位素心肌灌注掃描的敘述，下列何者錯誤？",
    "o": [
-    "可以採用201Tl-TlCl和 99mTc-sestamibi 進行此檢查",
+    "可以採用²⁰¹Tl-TlCl和 ⁹⁹ᵐTc-sestamibi 進行此檢查",
     "目前一般乃藉由設定兩種不同的能窗，而在一次造影中同時獲得兩種不同同位素的影像",
-    "與僅採用 99mTc 標誌的藥物進行心肌灌注掃描做比較，雙同位素心肌灌注掃描可縮短完成全部檢查所需的時間",
-    "目前一般是藉201Tl-TlCl進行休息相造影"
+    "與僅採用 ⁹⁹ᵐTc 標誌的藥物進行心肌灌注掃描做比較，雙同位素心肌灌注掃描可縮短完成全部檢查所需的時間",
+    "目前一般是藉²⁰¹Tl-TlCl進行休息相造影"
    ],
    "a": 1,
    "exp": "✅ (B) 傳統雙同位素流程先取得休息相，再取得負荷相。兩核種能窗間有散射串擾，因此一般流程分次取像。\n❌ (A) ²⁰¹Tl 氯化亞鉈與 ⁹⁹ᵐTc-sestamibi 是經典配對。\n❌ (C) 相較單日兩次使用 ⁹⁹ᵐTc 的流程，雙核種安排可縮短兩階段間的等待時間。\n❌ (D) 傳統配對先以 ²⁰¹Tl 取得休息相，再以 ⁹⁹ᵐTc 製劑取得負荷相。\n📚 出處：心肌灌注 SPECT 的休息鉈／負荷鎝雙同位素流程。"
@@ -340,7 +340,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列疾病何者最不適合用18F-FDG PET 腦造影來輔助診斷？",
+   "q": "下列疾病何者最不適合用¹⁸F-FDG PET 腦造影來輔助診斷？",
    "o": [
     "阿茲海默氏病（Alzheimer’s disease）",
     "帕金森氏病（Parkinson’s disease）",
@@ -368,7 +368,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "典型的早期帕金森氏病（Parkinson’s disease），可以在99mTc-TRODAT-1或是18F-FDOPA影像看到下列何種情況？",
+   "q": "典型的早期帕金森氏病（Parkinson’s disease），可以在⁹⁹ᵐTc-TRODAT-1或是¹⁸F-FDOPA影像看到下列何種情況？",
    "o": [
     "單側殼核（putamen）放射活度減少",
     "雙側尾核（caudate）對稱性放射活度減少",
@@ -382,7 +382,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "某病患在接受靜脈注射123I-IBZM與99mTc-TRODAT-1之後，以雙同位素造影（simultaneous dual-isotopeimaging）方式，同時取得123I-IBZM與99mTc-TRODAT-1的單光子電腦斷層掃描（SPECT）影像。與一般的SPECT取像比較，此種同時間的雙同位素造影方式，需要額外應用到下列何種技術？",
+   "q": "某病患在接受靜脈注射¹²³I-IBZM與⁹⁹ᵐTc-TRODAT-1之後，以雙同位素造影（simultaneous dual-isotopeimaging）方式，同時取得¹²³I-IBZM與⁹⁹ᵐTc-TRODAT-1的單光子電腦斷層掃描（SPECT）影像。與一般的SPECT取像比較，此種同時間的雙同位素造影方式，需要額外應用到下列何種技術？",
    "o": [
     "雙能窗減影技術（dual window scatter subtraction technique）",
     "衰減校正（attenuation correction）",
@@ -396,7 +396,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是造成99mTc-MDP攝取增加主要原因？",
+   "q": "下列何者是造成⁹⁹ᵐTc-MDP攝取增加主要原因？",
    "o": [
     "形成骨囊腫",
     "蝕骨細胞（osteoclast）",
@@ -410,12 +410,12 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "有關乳房組織18F-FDG的攝取，下列何者錯誤？",
+   "q": "有關乳房組織¹⁸F-FDG的攝取，下列何者錯誤？",
    "o": [
-    "正常乳房腺體組織呈現輕度到中度18F-FDG攝取，偶爾出現不均勻的情形",
-    "乳房的良性病變是不會出現18F-FDG的攝取",
+    "正常乳房腺體組織呈現輕度到中度¹⁸F-FDG攝取，偶爾出現不均勻的情形",
+    "乳房的良性病變是不會出現¹⁸F-FDG的攝取",
     "乳頭18F-FDG的攝取較乳房腺體為高，呈對稱性",
-    "對於正在泌乳的授乳者，乳房可呈現高度均勻18F-FDG的攝取，也可能有局部較高18F-FDG不均勻的攝取"
+    "對於正在泌乳的授乳者，乳房可呈現高度均勻¹⁸F-FDG的攝取，也可能有局部較高¹⁸F-FDG不均勻的攝取"
    ],
    "a": 1,
    "exp": "✅ (B) FDG 反映葡萄糖代謝，乳腺炎及部分纖維腺瘤等良性病變也可攝取，因此不能單憑高攝取判定惡性。\n❌ (A) 正常腺體可呈輕至中度攝取，分布會隨腺體密度與荷爾蒙狀態改變。\n❌ (C) 兩側乳頭可呈對稱性生理攝取，強度可高於周圍腺體。\n❌ (D) 泌乳使乳腺代謝增加，攝取可瀰漫升高，也可因哺乳情況呈不均勻分布。\n📚 出處：乳房 FDG-PET 的生理攝取、泌乳與良性病變。"
@@ -457,8 +457,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "o": [
     "病灶的體積太小",
     "病灶局部壞死",
-    "黏液性腺癌（mucinous adenocarcinoma）的細胞密度較低，18F-FDG PET對其之偵測敏感度遠低於偵測非黏液性腺癌（nonmucinous adenocarcinoma）的敏感度",
-    "肉芽組織（granulomatous tissue）不會吸收18F-FDG"
+    "黏液性腺癌（mucinous adenocarcinoma）的細胞密度較低，¹⁸F-FDG PET對其之偵測敏感度遠低於偵測非黏液性腺癌（nonmucinous adenocarcinoma）的敏感度",
+    "肉芽組織（granulomatous tissue）不會吸收¹⁸F-FDG"
    ],
    "a": 3,
    "exp": "✅ (D) 肉芽腫中的活化巨噬細胞可大量攝取 FDG，可能被誤判為腫瘤，造成偽陽性。\n❌ (A) 小病灶受部分容積效應影響，量得的攝取值偏低，可能漏診。\n❌ (B) 壞死區缺乏活細胞；若殘存活腫瘤很少，其訊號可能低於偵測能力。\n❌ (C) 黏液性腺癌含大量黏液，每單位體積的活腫瘤細胞較少，因此較容易漏診。\n📚 出處：腫瘤 FDG-PET 的部分容積效應、低細胞密度與發炎偽陽性。"
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "骨骼掃描使用99mTc-磷酸鹽錯化物（99mTc-phosphonate）的攝取機制為何？",
+   "q": "骨骼掃描使用⁹⁹ᵐTc-磷酸鹽錯化物（⁹⁹ᵐTc-phosphonate）的攝取機制為何？",
    "o": [
     "會定位在骨骼上的氫氧磷灰石（hydroxyapatite）成分上",
     "會定位在骨髓上",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "臨床上葡萄糖正子腫瘤造影（18F-FDG PET），應在注射後多久進行？",
+   "q": "臨床上葡萄糖正子腫瘤造影（¹⁸F-FDG PET），應在注射後多久進行？",
    "o": [
     "立刻",
     "20～30分鐘",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "大劑量131I治療的暴露率為80 mR/h，需要多厚的鉛屏蔽才可使暴露率降低至1 mR/h？（131I的HVL為0.21mm）",
+   "q": "大劑量¹³¹I治療的暴露率為80 mR/h，需要多厚的鉛屏蔽才可使暴露率降低至1 mR/h？（¹³¹I的HVL為0.21mm）",
    "o": [
     "1.0 mm",
     "1.3 mm",
@@ -550,7 +550,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下圖a、b、c、d為123I甲狀腺影像，圖a是正常甲狀腺影像，圖b可能為下列何種診斷？",
+   "q": "下圖a、b、c、d為¹²³I甲狀腺影像，圖a是正常甲狀腺影像，圖b可能為下列何種診斷？",
    "o": [
     "自主性高功能甲狀腺結節（autonomous hyperfunctioning thyroid nodule）",
     "格雷夫氏症（Graves’ disease）",
@@ -649,9 +649,9 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "於Schilling test中，為何需在給予放射藥物2小時後再次給予約1 mg的維生素B12？",
+   "q": "於Schilling test中，為何需在給予放射藥物2小時後再次給予約1 mg的維生素B₁₂？",
    "o": [
-    "飽和血漿內原有的維生素B12結合位置",
+    "飽和血漿內原有的維生素B₁₂結合位置",
     "抑制原有攝取量",
     "降低排除速率",
     "調整結合環境的pH值"
@@ -693,8 +693,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "type": "single",
    "q": "下列何者不適宜製成氣霧化懸浮粒子（aerosol particles）進行肺換氣造影（ventilation imaging）？",
    "o": [
-    "99mTc-diethylenetriamine pentaacetic acid（99mTc-DTPA）",
-    "99mTcO -",
+    "99mTc-diethylenetriamine pentaacetic acid（⁹⁹ᵐTc-DTPA）",
+    "99mTcO₄⁻",
     "99mTc-sulfur colloid",
     "99mTc-MAA"
    ],
@@ -749,7 +749,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "type": "single",
    "q": "下列有關胃排空檢查的敘述，何者錯誤？",
    "o": [
-    "雞蛋加入99mTc-SC後煎熟，製成三明治當作固態造影製劑",
+    "雞蛋加入⁹⁹ᵐTc-SC後煎熟，製成三明治當作固態造影製劑",
     "111In-DTPA加入果汁中當作液態造影製劑",
     "固、液態製劑可同時造影",
     "吃下製劑後15分鐘，病人採坐姿於攝影機前，以動態攝影至30分鐘檢查結束"
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "進行肺灌注造影靜脈注射99mTc-MAA時，病人必須仰臥的主要原因是：",
+   "q": "進行肺灌注造影靜脈注射⁹⁹ᵐTc-MAA時，病人必須仰臥的主要原因是：",
    "o": [
     "注意病患安全，避免藥物過敏導致暈倒",
     "注意病患安全，避免藥物作用引發姿勢性低血壓",
@@ -858,7 +858,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "99mTc是核醫影像檢查的理想核種。下列有關99mTc的敘述何者錯誤？",
+   "q": "99mTc是核醫影像檢查的理想核種。下列有關⁹⁹ᵐTc的敘述何者錯誤？",
    "o": [
     "為純γ射線核種，因此病人接受的劑量相較粒子輻射核種低",
     "物理半衰期只有6小時，適合大多數的核醫學檢查",
@@ -898,11 +898,11 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "99Mo-99mTc產生器有濕式及乾式兩種（如下圖）。下列敘述何者錯誤？",
+   "q": "99Mo-⁹⁹ᵐTc產生器有濕式及乾式兩種（如下圖）。下列敘述何者錯誤？",
    "o": [
-    "濕式的過鎝酸鹽（99mTcO -）產率較乾式高",
+    "濕式的過鎝酸鹽（⁹⁹ᵐTcO₄⁻）產率較乾式高",
     "左圖為濕式，右圖為乾式",
-    "真空小瓶可吸出生理食鹽水以移除99mTcO -",
+    "真空小瓶可吸出生理食鹽水以移除⁹⁹ᵐTcO₄⁻",
     "氧化鋁管柱內含有陰離子鉬酸鹽"
    ],
    "a": 0,
@@ -913,7 +913,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "治療一甲狀腺病人需使用100 mCi（3.7 GBq）的131I-NaI，若運送131I-NaI需花費2天時間，則裝運131I時，需多少mCi的131I-NaI？",
+   "q": "治療一甲狀腺病人需使用100 mCi（3.7 GBq）的¹³¹I-NaI，若運送¹³¹I-NaI需花費2天時間，則裝運¹³¹I時，需多少mCi的¹³¹I-NaI？",
    "o": [
     "130",
     "119",
@@ -957,9 +957,9 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "q": "碘化鈉晶體閃爍造影機之系統解析度（system resolution, Rs）、準直儀之解析度（collimator resolution, Rc）與內在解析度（intrinsic resolution, Ri）有關，三者之間的關係為何？",
    "o": [
     "Rs=Ri+Rc/Ri*Rc",
-    "Rs=Ri2+Rc2/(Ri*Rc)2",
-    "Rs= (Ri+Rc)1/2",
-    "Rs=(Ri2+Rc2)1/2"
+    "Rs=Ri²+Rc²/(Ri*Rc)²",
+    "Rs= (Ri+Rc)^(1/2)",
+    "Rs=(Ri²+Rc²)^(1/2)"
    ],
    "a": 3
   },
@@ -995,7 +995,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-MAA在肺部的生物半衰期為3小時，物理半衰期為6小時，99mTc-MAA的有效半衰期為多少小時？",
+   "q": "99mTc-MAA在肺部的生物半衰期為3小時，物理半衰期為6小時，⁹⁹ᵐTc-MAA的有效半衰期為多少小時？",
    "o": [
     "6",
     "2",
@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "o": [
     "舌下腫塊可能是異位性的甲狀腺組織（ectopic thyroid tissue）",
     "該檢查進行前無需停止服用甲狀腺素",
-    "影像結果看來可能使用99mTc-pertechnetate為示蹤劑",
+    "影像結果看來可能使用⁹⁹ᵐTc-pertechnetate為示蹤劑",
     "該檢查可見對稱性唾液腺之吸收"
    ],
    "a": 1,

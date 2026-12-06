@@ -981,7 +981,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent1'] = {
    "q": "胺基酸代謝轉胺作用（transamination）中，轉胺酶所需要的輔酶為下列何者？",
    "o": [
     "thiamine pyrophosphate",
-    "nicotinamide adenine dinucleotide phosphate（NADP+）",
+    "nicotinamide adenine dinucleotide phosphate（NADP⁺）",
     "pyridoxal phosphate",
     "biotin phosphate"
    ],

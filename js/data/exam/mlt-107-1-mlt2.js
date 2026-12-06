@@ -21,10 +21,10 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
    "type": "single",
    "q": "下列檢測結果中，何者為輕度乙型海洋性貧血的特徵？",
    "o": [
-    "Hb A2大於正常值，MCV大於正常值",
-    "Hb A2小於正常值，MCV小於正常值",
-    "Hb A2小於正常值，MCV介於正常值",
-    "Hb A2大於正常值，MCV小於正常值"
+    "Hb A₂大於正常值，MCV大於正常值",
+    "Hb A₂小於正常值，MCV小於正常值",
+    "Hb A₂小於正常值，MCV介於正常值",
+    "Hb A₂大於正常值，MCV小於正常值"
    ],
    "a": 3,
    "exp": "✅ (D) 輕度乙型海洋性貧血（β-thalassemia trait）因β鏈合成減少，過多的α鏈與δ鏈結合成Hb A2，使Hb A2比例升高（>3.5%）；同時紅血球體積變小，MCV下降（<80 fL）。故特徵為Hb A2上升、MCV下降。\n❌ (A) Hb A2上升正確，但輕度乙型海洋性貧血為小球性，MCV應下降而非大於正常值。\n❌ (B) Hb A2在乙型海洋性貧血帶因者為上升而非下降，MCV下降正確。\n❌ (C) Hb A2不應下降，MCV也非正常；此組合不符合乙型海洋性貧血。\n📚 出處：Hoffman Hematology: Basic Principles and Practice，Thalassemia 章節；β-thalassemia minor 之 Hb A2 上升與小球性貧血特徵。"
@@ -37,7 +37,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
    "o": [
     "四個α-globin基因缺失",
     "抹片顯示顯著的低色素性小紅血球，伴有target cells和poikilocytosis",
-    "具有β4分子結構的血色素",
+    "具有β₄分子結構的血色素",
     "brilliant cresyl blue染色顯示golf ball cells"
    ],
    "a": 0,
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "成人血液中的正常血紅素為Hb A、Hb F和Hb A2，其比例應為何？",
+   "q": "成人血液中的正常血紅素為Hb A、Hb F和Hb A₂，其比例應為何？",
    "o": [
     "1.5～3.2％，<0.8％，96～98％",
     "<0.8％，96～98％，1.5～3.2％",
@@ -148,7 +148,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
    "q": "關於人體對鐵的吸收，下列敘述何者正確？",
    "o": [
     "正常人每天約吸收1 g的鐵",
-    "一個transferrin最多可以攜帶4個Fe2+",
+    "一個transferrin最多可以攜帶4個Fe²⁺",
     "鐵經由transferrin送至骨髓紅血球芽細胞合成血色素",
     "大部分transferrin所攜帶的鐵來自於飲食所攝取的鐵"
    ],
@@ -161,9 +161,9 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
    "type": "single",
    "q": "測定紅血球的壽命，可用下列何種同位素？",
    "o": [
-    "51Cr",
-    "57Co",
-    "59Fe",
+    "⁵¹Cr",
+    "⁵⁷Co",
+    "⁵⁹Fe",
     "125I"
    ],
    "a": 0,
@@ -582,7 +582,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "一位46歲的男性病患，因脾臟腫大與不明原因的出血症狀來醫院檢查，CBC檢查發現RBC=4.7×1012/L、WBC=15×109/L、Platelet=650×109/L；血液抹片如圖①（thrombocytosis with anisocytosis）；骨髓抹片如圖②（低倍顯微鏡，megakaryocytes增生現象）、圖③（高倍顯微鏡，megakaryocytes廣泛分葉現象），則此病患最可能是下列何種疾病？圖① 圖② 圖③",
+   "q": "一位46歲的男性病患，因脾臟腫大與不明原因的出血症狀來醫院檢查，CBC檢查發現RBC=4.7×10¹²/L、WBC=15×10⁹/L、Platelet=650×10⁹/L；血液抹片如圖①（thrombocytosis with anisocytosis）；骨髓抹片如圖②（低倍顯微鏡，megakaryocytes增生現象）、圖③（高倍顯微鏡，megakaryocytes廣泛分葉現象），則此病患最可能是下列何種疾病？圖① 圖② 圖③",
    "o": [
     "hairy cell leukemia",
     "acute monoblastic leukemia",
@@ -964,10 +964,10 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
    "type": "single",
    "q": "A血型病友患有腸道阻塞及腸內菌感染，血型檢驗時發生ABO discrepancy之情形，疑有後天性B血型（acquired B），則其血型檢驗結果最可能為下列何者？",
    "o": [
-    "血球定型anti-A（4＋）、anti-B（＋）； 血清定型A1 cells（0）、B cells（4＋）、O cells（0）",
-    "血球定型anti-A（4＋）、anti-B（4＋）； 血清定型A1 cells（4＋）、B cells（4＋）、O cells（4＋）",
-    "血球定型anti-A（0）、anti-B（4＋）； 血清定型A1 cells（4＋）、B cells（0）、O cells（0）",
-    "血球定型anti-A（4＋）、anti-B（＋）； 血清定型A1 cells（0）、B cells（0）、O cells（＋）"
+    "血球定型anti-A（4＋）、anti-B（＋）； 血清定型A₁ cells（0）、B cells（4＋）、O cells（0）",
+    "血球定型anti-A（4＋）、anti-B（4＋）； 血清定型A₁ cells（4＋）、B cells（4＋）、O cells（4＋）",
+    "血球定型anti-A（0）、anti-B（4＋）； 血清定型A₁ cells（4＋）、B cells（0）、O cells（0）",
+    "血球定型anti-A（4＋）、anti-B（＋）； 血清定型A₁ cells（0）、B cells（0）、O cells（＋）"
    ],
    "a": 0,
    "exp": "✅ (A) Acquired B 是 A 型病人因腸道菌去乙醯化作用使 A 抗原修飾出類 B 抗原，血球定型 anti-A 呈強陽性（4＋）、anti-B 呈弱陽性（＋）；血清中因仍為 A 型，anti-B 抗體存在，故 B cells 呈陽性（4＋）、A1 cells 與 O cells 陰性。\n❌ (B) 血球與血清兩側皆呈陽性代表自體/全凝集，非 acquired B 之型態。\n❌ (C) anti-A 陰性、anti-B 強陽性為真正 B 型，血清中不會有 anti-B 反應。\n❌ (D) 血清定型 B cells 陰性、O cells 陽性代表血清中有 anti-O（自體抗體或 extra antibody），與 acquired B 典型表現不符。\n📚 出處：AABB Technical Manual，ABO discrepancy 之 acquired B 現象。"
@@ -978,10 +978,10 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
    "type": "single",
    "q": "國人最常見的ABO血型亞型，其實驗室血型結果最可能為下列何者？",
    "o": [
-    "細胞定型anti-A（3＋mf）、anti-B（0）；血清定型A1 cell（0）、B cell（4＋）",
-    "細胞定型anti-A（2＋mf）、anti-B（2＋mf）；血清定型A1 cell（0）、B cell（0）",
-    "細胞定型anti-A（0）、anti-B（0）；血清定型A1 cell（4＋）、B cell（4＋）",
-    "細胞定型anti-A（0）、anti-B（3＋mf）；血清定型A1 cell（4＋）、B cell（0）"
+    "細胞定型anti-A（3＋mf）、anti-B（0）；血清定型A₁ cell（0）、B cell（4＋）",
+    "細胞定型anti-A（2＋mf）、anti-B（2＋mf）；血清定型A₁ cell（0）、B cell（0）",
+    "細胞定型anti-A（0）、anti-B（0）；血清定型A₁ cell（4＋）、B cell（4＋）",
+    "細胞定型anti-A（0）、anti-B（3＋mf）；血清定型A₁ cell（4＋）、B cell（0）"
    ],
    "a": 3,
    "exp": "✅ (D) 國人最常見的 ABO 亞型為 B 亞型（如 B3），特徵為 anti-B 呈混合視野（mf）弱凝集，且血清中含有 anti-B 抗體，故血清定型 A1 cell 強陽性（4＋）、B cell 陰性。\n❌ (A) anti-A 呈 mf、anti-B 陰性、血清 B cell 陽性，描述的是 A 亞型（如 A3），國人不如 B 亞型常見。\n❌ (B) anti-A 與 anti-B 皆弱凝集且血清無抗體，不是典型亞型表現。\n❌ (C) 血球定型兩者皆陰性為 O 型，並非亞型。\n📚 出處：AABB Technical Manual，ABO 亞型；台灣地區 B 亞型盛行率較高之敘述。"
@@ -1004,7 +1004,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "R2r與rr之後代，為RhD陰性之機率為多少%？",
+   "q": "R²r與rr之後代，為RhD陰性之機率為多少%？",
    "o": [
     "0",
     "25",
@@ -1022,7 +1022,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
    "o": [
     "anti-Lea",
     "anti-M",
-    "anti-P1",
+    "anti-P₁",
     "anti-IH"
    ],
    "a": 0,
@@ -1076,8 +1076,8 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
    "type": "single",
    "q": "全血於citrate-phosphate-dextrose（CPD）保存21天後，不會有下列何種變化？",
    "o": [
-    "Na+上升",
-    "K+下降",
+    "Na⁺上升",
+    "K⁺下降",
     "紅血球2,3-DPG下降",
     "pH值下降"
    ],
@@ -1130,7 +1130,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "國人血型抗原之分佈與白種人有很多相異處，下列敘述那些正確？①國人A2亞型罕見 ②國人出現Dia的比例比白種人多 ③國人有較高之Le（a＋b－）的比例 ④國人的P1血型比例較白種人多",
+   "q": "國人血型抗原之分佈與白種人有很多相異處，下列敘述那些正確？①國人A₂亞型罕見 ②國人出現Dia的比例比白種人多 ③國人有較高之Le（a＋b－）的比例 ④國人的P₁血型比例較白種人多",
    "o": [
     "①②",
     "③④",

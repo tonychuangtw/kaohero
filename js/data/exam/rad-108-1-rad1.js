@@ -665,10 +665,10 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "type": "single",
    "q": "下列何種離子通道不參與心室心肌細胞去極化、極化、再極化的過程？",
    "o": [
-    "電壓依賴型鈉離子通道（voltage-gated Na+ channels）",
-    "T型鈣離子通道（T-type Ca2+ channels）",
-    "L型鈣離子通道（L-type Ca2+ channels）",
-    "鉀離子通道（K+ channels）"
+    "電壓依賴型鈉離子通道（voltage-gated Na⁺ channels）",
+    "T型鈣離子通道（T-type Ca²⁺ channels）",
+    "L型鈣離子通道（L-type Ca²⁺ channels）",
+    "鉀離子通道（K⁺ channels）"
    ],
    "a": 1,
    "exp": "✅ (B) 正常成人心室工作肌的典型動作電位不依賴T型鈣通道。這類通道較常見於節律細胞，參與舒張期去極化。\n❌ (A) 快速電壓依賴型鈉通道開啟，使鈉離子內流，形成第0期快速去極化。\n❌ (C) L型鈣通道使鈣離子持續內流，參與第2期平台並引發收縮。\n❌ (D) 鉀離子外流參與再極化，部分鉀通道也協助維持靜止膜電位。\n📚 出處：心室工作肌與節律細胞的動作電位"
@@ -707,7 +707,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad1'] = {
    "type": "single",
    "q": "下列何者在血液中的變化最能刺激中樞化學接受器（central chemoreceptors）而增加通氣量（ventilation）？",
    "o": [
-    "與二氧化碳無關的酸（non-CO2 acid）生成增加",
+    "與二氧化碳無關的酸（non-CO₂ acid）生成增加",
     "動脈血氧分壓下降",
     "動脈血氫離子濃度增加",
     "動脈血二氧化碳分壓增加"

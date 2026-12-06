@@ -819,7 +819,7 @@ window.APP_EXAM_PAPERS['pt-111-1-pt2'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "臨床上代表心肺功能的測量值VO2max是屬於那一種測量尺度（scale）？",
+   "q": "臨床上代表心肺功能的測量值VO₂max是屬於那一種測量尺度（scale）？",
    "o": [
     "名義",
     "序位",
@@ -963,7 +963,7 @@ window.APP_EXAM_PAPERS['pt-111-1-pt2'] = {
    "o": [
     "鈣質在十二指腸的吸收方式，是經由 calcium-binding protein 的 active transportation 達成",
     "鈣質在空腸的吸收方式，是利用 passive transportation 的作用",
-    "1,25-dihydroxy vitamin D3 是在肝臟製成",
+    "1,25-dihydroxy vitamin D₃ 是在肝臟製成",
     "estrogen level 的降低，會增加骨質的流失速率"
    ],
    "a": 2,

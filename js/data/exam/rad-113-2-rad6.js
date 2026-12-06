@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列有關201Tl-thallous chloride的敘述，何者正確？",
+   "q": "下列有關²⁰¹Tl-thallous chloride的敘述，何者正確？",
    "o": [
     "201Tl為加速器製造核種，半衰期68小時",
     "在體內行為類似鈉離子",
@@ -60,12 +60,12 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "以迴旋加速器生產68Ge之核反應，下列何者錯誤？",
+   "q": "以迴旋加速器生產⁶⁸Ge之核反應，下列何者錯誤？",
    "o": [
-    "66Zn（α, 2n）68Ge",
-    "68Ga（p, n）68Ge",
-    "69Ga（p, 2n） 68Ge",
-    "71Ga（p, 4n）68Ge"
+    "66Zn（α, 2n）⁶⁸Ge",
+    "68Ga（p, n）⁶⁸Ge",
+    "69Ga（p, 2n） ⁶⁸Ge",
+    "71Ga（p, 4n）⁶⁸Ge"
    ],
    "a": 1,
    "exp": "✅ (B) ⁶⁸Ga(p,n)⁶⁸Ge 雖符合質量數與電荷守恆，但 ⁶⁸Ga 半衰期僅約 68 分鐘，不是實務上生產 ⁶⁸Ge 的靶材。\n❌ (A) 穩定的 ⁶⁶Zn 接受 α 粒子並放出兩個中子，產物質量數為 66＋4－2＝68。\n❌ (C) ⁶⁹Ga(p,2n)⁶⁸Ge 是常用生產途徑，質量數為 69＋1－2＝68。\n❌ (D) 穩定的 ⁷¹Ga 接受質子並放出四個中子，亦可生成 ⁶⁸Ge。\n📚 出處：[IAEA－⁶⁸Ge 的迴旋加速器生產途徑與靶材](https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1579_web.pdf#page=83)"
@@ -74,7 +74,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "有關迴旋加速器所產生之核種，下列何者衰變模式非100% β+ decay？",
+   "q": "有關迴旋加速器所產生之核種，下列何者衰變模式非100% β⁺ decay？",
    "o": [
     "11C",
     "13N",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "type": "single",
    "q": "有關放射性DOTATATE藥物，下列敘述何者錯誤？",
    "o": [
-    "68Ga-DOTATATE 其TATE為Tyr3-octreotate",
+    "68Ga-DOTATATE 其TATE為Tyr³-octreotate",
     "TATE為somatostatin之類似物",
     "將68Ga-DOTATATE換為177Lu-DOTATATE，可治療神經內分泌瘤",
     "177Lu可用作治療核種，是因可放出α粒子"
@@ -119,7 +119,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "o": [
     "18F-FDG",
     "99mTc-sestamibi",
-    "13N-NH",
+    "13N-NH₃",
     "99mTc-phytate"
    ],
    "a": 3,
@@ -129,10 +129,10 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "關於放射性188W的敘述，下列何者錯誤？",
+   "q": "關於放射性¹⁸⁸W的敘述，下列何者錯誤？",
    "o": [
     "188W半衰期為69.8天",
-    "於原子爐進行[186W（n,γ）187W, 187W（n, γ）188W]獲得",
+    "於原子爐進行[¹⁸⁶W（n,γ）¹⁸⁷W, ¹⁸⁷W（n, γ）¹⁸⁸W]獲得",
     "為188Re孳生器之母核種",
     "188W-188Re孳生器中，母核與子核活性關係為暫態平衡"
    ],
@@ -171,7 +171,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列心肌造影核醫藥物，何者作用機制相同？ ①201Tl-TlCl ②82Rb-RbCl ③123I-MIBG ④99mTc-sestamibi",
+   "q": "下列心肌造影核醫藥物，何者作用機制相同？ ①²⁰¹Tl-TlCl ②⁸²Rb-RbCl ③¹²³I-MIBG ④⁹⁹ᵐTc-sestamibi",
    "o": [
     "①②",
     "②③",
@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
     "神經內分泌腫瘤常發生於肺部、腸胃道及胰臟",
     "octreotide為體抑素（somatostatin）之類似物",
     "此體抑素受體（somatostatin receptor）全身掃描可偵測腫瘤位置與對藥物吸收情形",
-    "111In-octreotide與腫瘤細胞體抑素受體結合後會產生解離作用（111In與octreotide 脫離而排出細胞外）"
+    "111In-octreotide與腫瘤細胞體抑素受體結合後會產生解離作用（¹¹¹In與octreotide 脫離而排出細胞外）"
    ],
    "a": 3,
    "exp": "✅ (D) 標幟的胜肽與體抑素受體結合後可隨受體內化，使放射活性滯留於細胞。題稱銦立即脫離並排出，機制有誤。\n❌ (A) 肺與胃腸胰系統都是神經內分泌瘤常見的原發部位。\n❌ (B) Octreotide 是合成體抑素類似物，可辨識部分體抑素受體。\n❌ (C) 全身掃描可顯示受體陽性病灶的位置及其對標幟胜肽的攝取程度。\n📚 出處：體抑素受體造影－¹¹¹In-pentetreotide 的受體結合與內化"
@@ -422,7 +422,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "乳癌病人在注射99mTc-MDP後約8小時進行骨頭掃描發現超級影像（superscan），下列何者是最不可能的診斷？",
+   "q": "乳癌病人在注射⁹⁹ᵐTc-MDP後約8小時進行骨頭掃描發現超級影像（superscan），下列何者是最不可能的診斷？",
    "o": [
     "瀰漫性骨轉移",
     "腎性骨失養症（renal osteodystrophy）",
@@ -566,9 +566,9 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "q": "有關甲狀腺造影的敘述，下列何者錯誤？",
    "o": [
     "給與99mTc-pertechnetate後20分鐘進行影像擷取",
-    "給與200～400 μCi的123I-NaI或2～10 mCi的99mTc-pertechnetate",
+    "給與200～400 μCi的¹²³I-NaI或2～10 mCi的⁹⁹ᵐTc-pertechnetate",
     "給與123I-NaI後4小時或24小時進行影像擷取",
-    "123I-NaI及99mTc-pertechnetate均以口服方式給與"
+    "123I-NaI及⁹⁹ᵐTc-pertechnetate均以口服方式給與"
    ],
    "a": 3,
    "exp": "✅ (D) 甲狀腺閃爍造影通常口服 ¹²³I-NaI，而 ⁹⁹ᵐTc-pertechnetate 通常由靜脈注射，兩者常規給藥途徑不同。\n❌ (A) 過鎝酸鹽很快被甲狀腺捕捉，注射後約 20 分鐘可攝影。\n❌ (B) ¹²³I 以數百 μCi、⁹⁹ᵐTc 以數 mCi 給藥，符合兩者診斷用活度的量級。\n❌ (C) 放射碘可被甲狀腺捕捉並有機化，約 4 或 24 小時都可依目的取像。\n📚 出處：甲狀腺閃爍造影－碘化鈉與過鎝酸鹽的給藥、活度及取像時點"
@@ -579,10 +579,10 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "type": "single",
    "q": "以123I-NaI或99mTc-pertechnetate進行甲狀腺閃爍造影時，能窗的中心能量應分別設在多少keV？",
    "o": [
-    "123I-NaI：140 keV，99mTc-pertechnetate：364 keV",
-    "123I-NaI：364 keV，99mTc-pertechnetate：159 keV",
-    "123I-NaI：159 keV，99mTc-pertechnetate：364 keV",
-    "123I-NaI：159 keV，99mTc-pertechnetate：140 keV"
+    "123I-NaI：140 keV，⁹⁹ᵐTc-pertechnetate：364 keV",
+    "123I-NaI：364 keV，⁹⁹ᵐTc-pertechnetate：159 keV",
+    "¹²³I-NaI：159 keV，⁹⁹ᵐTc-pertechnetate：364 keV",
+    "123I-NaI：159 keV，⁹⁹ᵐTc-pertechnetate：140 keV"
    ],
    "a": 3,
    "exp": "✅ (D) 能窗中心對準主要光峰。¹²³I 的主要光子能量約 159 keV，⁹⁹ᵐTc 的主要光子能量約 140 keV。\n❌ (A) 140 keV 屬於 ⁹⁹ᵐTc，364 keV 則是 ¹³¹I 的主要光峰。\n❌ (B) 此組把 ¹³¹I 的 364 keV 指給 ¹²³I，又把 ¹²³I 的 159 keV 指給 ⁹⁹ᵐTc。\n❌ (C) ¹²³I 的數值正確，但 ⁹⁹ᵐTc 應設在 140 keV 附近。\n📚 出處：加馬攝影能譜－¹²³I、⁹⁹ᵐTc 與 ¹³¹I 的光峰能量"
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "神經內分泌腫瘤（neuroendocrine tumor, NET）患者的68Ga-DOTATOC及18F-FDG PET/CT造影影像如下圖所示，下列診斷何者最為可能？",
+   "q": "神經內分泌腫瘤（neuroendocrine tumor, NET）患者的⁶⁸Ga-DOTATOC及¹⁸F-FDG PET/CT造影影像如下圖所示，下列診斷何者最為可能？",
    "o": [
     "患處68Ga-DOTATOC PET/CT及18F-FDG PET/CT均未呈現放射活性增加，不建議使用peptide receptorradionuclide therapy",
     "患處68Ga-DOTATOC PET/CT及18F-FDG PET/CT均呈現放射活性增加，可以使用peptide receptorradionuclide therapy",
@@ -636,7 +636,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-sestamibi 及123I-NaI頸部閃爍造影結果如下圖，下列那種狀況最為可能？",
+   "q": "99mTc-sestamibi 及¹²³I-NaI頸部閃爍造影結果如下圖，下列那種狀況最為可能？",
    "o": [
     "異位性甲狀腺腺瘤",
     "正常甲狀腺組織",
@@ -651,7 +651,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "甲狀腺碘攝取率檢查中，服用300 μCi 123I-NaI 24小時後，測得甲狀腺計數為80,123 cpm且大腿計數為5,324 cpm，300 μCi 123I-NaI膠囊計數為345,890 cpm，背景計數為111 cpm，123I的半衰期為13小時，計算甲狀腺24小時的攝取量約為多少%？",
+   "q": "甲狀腺碘攝取率檢查中，服用300 μCi ¹²³I-NaI 24小時後，測得甲狀腺計數為80,123 cpm且大腿計數為5,324 cpm，300 μCi ¹²³I-NaI膠囊計數為345,890 cpm，背景計數為111 cpm，¹²³I的半衰期為13小時，計算甲狀腺24小時的攝取量約為多少%？",
    "o": [
     "20",
     "38",
@@ -695,7 +695,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "type": "single",
    "q": "關於食道穿流（esophageal transit study）的敘述，下列何者錯誤？",
    "o": [
-    "使用的放射藥品為99mTc-pertechnetate或99mTc-sulfur colloid",
+    "使用的放射藥品為⁹⁹ᵐTc-pertechnetate或⁹⁹ᵐTc-sulfur colloid",
     "檢查前禁食約3小時",
     "攝影前給病人口服維他命C",
     "讓受檢者平躺或坐在椅子上"
@@ -791,7 +791,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列何種細胞會選擇性攝取99mTc-IDA？",
+   "q": "下列何種細胞會選擇性攝取⁹⁹ᵐTc-IDA？",
    "o": [
     "肝細胞（hepatocytes）",
     "庫弗氏細胞（Kupffer's cells）",
@@ -805,7 +805,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "將含有200,000 cpm無載體（carrier-free）24Na的等張溶液注射到人體內，接著藉由靜脈採血取得1.0 mL血液樣品，計測放射活度為100.0 cpm。該受檢者的總血液體積為多少mL？",
+   "q": "將含有200,000 cpm無載體（carrier-free）²⁴Na的等張溶液注射到人體內，接著藉由靜脈採血取得1.0 mL血液樣品，計測放射活度為100.0 cpm。該受檢者的總血液體積為多少mL？",
    "o": [
     "500",
     "1,000",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "惡性腫瘤骨轉移病患進行223Ra治療時，以偵檢器進行1公尺體外曝露率測量得數值0.1 μSv/hr，針對此病患下列建議何者正確？",
+   "q": "惡性腫瘤骨轉移病患進行²²³Ra治療時，以偵檢器進行1公尺體外曝露率測量得數值0.1 μSv/hr，針對此病患下列建議何者正確？",
    "o": [
     "為避免病患影響他人，故須接受鉛屏蔽隔離至少 2～3 天",
     "應避免病患糞便尿液排泄物對他人汙染（例如如廁方式採坐式馬桶）",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "甲狀腺濾泡癌病患在術後欲進行131I治療，下列何者不是131I治療前做小劑量131I全身掃描之目的或意義？",
+   "q": "甲狀腺濾泡癌病患在術後欲進行¹³¹I治療，下列何者不是¹³¹I治療前做小劑量¹³¹I全身掃描之目的或意義？",
    "o": [
     "偵測其甲狀腺殘餘之多寡",
     "有助於腫瘤分期判定",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "有關核醫89Sr骨轉移標靶同位素治療的敘述，下列何者錯誤？",
+   "q": "有關核醫⁸⁹Sr骨轉移標靶同位素治療的敘述，下列何者錯誤？",
    "o": [
     "屬於β射線治療",
     "需標化雙磷酸鹽藥物，故能以骨轉移病灶為標靶",
@@ -974,9 +974,9 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "q": "哺乳中的母親在下列何種情形時，應被告知完全停止授乳？",
    "o": [
     "接受任一種核醫藥物",
-    "接受4 mCi 67Ga-citrate注射",
-    "接受37 MBq 99mTc-MAA注射",
-    "服用370 MBq 131I-NaI"
+    "接受4 mCi ⁶⁷Ga-citrate注射",
+    "接受37 MBq ⁹⁹ᵐTc-MAA注射",
+    "服用370 MBq ¹³¹I-NaI"
    ],
    "a": 3,
    "exp": "✅ (D) ¹³¹I 會進入乳汁並集中於嬰兒甲狀腺。服用 370 MBq ¹³¹I-NaI 後，應終止對目前這名嬰兒的授乳。\n❌ (A) 各製劑進入乳汁的比例及衰變時間不同，授乳處置須分別判斷。\n❌ (B) 4 mCi ⁶⁷Ga-citrate 可依指引暫停授乳約一個月，與必須終止本次哺乳不同。\n❌ (C) ⁹⁹ᵐTc-MAA 通常只需依活度及指引暫停授乳一段時間。\n📚 出處：[美國保健物理學會－核醫製劑與授乳中斷時間表](https://hps.org/physicians/nuclear_medicine_pregnant_patient_qa/)"

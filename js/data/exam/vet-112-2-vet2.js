@@ -21,8 +21,8 @@ window.APP_EXAM_PAPERS['vet-112-2-vet2'] = {
    "type": "single",
    "q": "下列何者為抗微生物製劑（antimicrobials）最常使用的藥效學（PD）變數？",
    "o": [
-    "median effective concentration（EC50）",
-    "median effective dose（ED50）",
+    "median effective concentration（EC₅₀）",
+    "median effective dose（ED₅₀）",
     "minimum inhibitory concentration（MIC）",
     "post-antibiotic effect（PAE）"
    ],
@@ -415,7 +415,7 @@ window.APP_EXAM_PAPERS['vet-112-2-vet2'] = {
    "o": [
     "enrofloxacin－G protein",
     "nifedipine－tyrosine kinase",
-    "barbiturate－Cl- channel",
+    "barbiturate－Cl⁻ channel",
     "omeprazole－nuclear receptors"
    ],
    "a": 2,
@@ -734,7 +734,7 @@ window.APP_EXAM_PAPERS['vet-112-2-vet2'] = {
    "o": [
     "Aspirin作用於血小板COX具不可逆性",
     "血管內皮細胞COX受其抑制後，不具再生作用",
-    "主要抑制血小板thromboxane A2之生成",
+    "主要抑制血小板thromboxane A₂之生成",
     "高劑量下會導致內皮細胞prostacyclin形成減少"
    ],
    "a": 1,
@@ -855,7 +855,7 @@ window.APP_EXAM_PAPERS['vet-112-2-vet2'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列藥物何者為5-HT3受體拮抗劑，可用於止吐？",
+   "q": "下列藥物何者為5-HT₃受體拮抗劑，可用於止吐？",
    "o": [
     "scopolamine",
     "acepromazine",
@@ -897,7 +897,7 @@ window.APP_EXAM_PAPERS['vet-112-2-vet2'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為噴霧投予，且具有超過12小時以上作用時間之選擇性β2-致效劑（β2-selective agonist）？",
+   "q": "下列何者為噴霧投予，且具有超過12小時以上作用時間之選擇性β₂-致效劑（β₂-selective agonist）？",
    "o": [
     "metaproterenol",
     "salmeterol",
@@ -955,10 +955,10 @@ window.APP_EXAM_PAPERS['vet-112-2-vet2'] = {
    "type": "single",
    "q": "Phenylephrine作為鼻充血解除劑時，以下列何項腎上腺素性的藥理作用最強？",
    "o": [
-    "α1-致效劑",
-    "α1-拮抗劑",
-    "α2-致效劑",
-    "β2-致效劑"
+    "α₁-致效劑",
+    "α₁-拮抗劑",
+    "α₂-致效劑",
+    "β₂-致效劑"
    ],
    "a": 0,
    "exp": "✅ (A) Phenylephrine 主要活化 α₁ 受體，使鼻黏膜血管收縮，降低黏膜充血與腫脹。\n❌ (B) 阻斷 α₁ 受體會減少血管收縮，方向與解除鼻充血相反。\n❌ (C) α₂ 受體可調節正腎上腺素釋放，但不是此藥的主要標的。\n❌ (D) β₂ 致效劑主要鬆弛支氣管平滑肌，與鼻黏膜血管收縮不同。\n📚 出處：腎上腺素性致效劑－α₁ 受體與鼻黏膜血管收縮"
@@ -1037,10 +1037,10 @@ window.APP_EXAM_PAPERS['vet-112-2-vet2'] = {
    "type": "single",
    "q": "下列何者是抗高血壓藥物losartan藥理作用的機轉？",
    "o": [
-    "活化AT1受體",
-    "拮抗AT1受體",
-    "活化AT2受體",
-    "拮抗AT2受體"
+    "活化AT₁受體",
+    "拮抗AT₁受體",
+    "活化AT₂受體",
+    "拮抗AT₂受體"
    ],
    "a": 1,
    "exp": "✅ (B) Losartan 阻斷血管張力素 II 的 AT₁ 受體，減弱血管收縮與醛固酮分泌，使血壓下降。\n❌ (A) 活化 AT₁ 會促進血管收縮與鈉滯留，使血壓上升。\n❌ (C) 阻斷 AT₁ 後仍可保留 AT₂ 相關訊號，但 losartan 本身並非 AT₂ 致效劑。\n❌ (D) AT₂ 並非 losartan 的主要阻斷標的。\n📚 出處：腎素－血管張力素－醛固酮系統與 AT₁ 受體阻斷劑"
@@ -1063,7 +1063,7 @@ window.APP_EXAM_PAPERS['vet-112-2-vet2'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "下列何者之作用機制為抑制T3與T4之合成？",
+   "q": "下列何者之作用機制為抑制T₃與T₄之合成？",
    "o": [
     "methimazole",
     "metformin",

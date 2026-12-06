@@ -35,8 +35,8 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt3'] = {
    "type": "single",
    "q": "以電泳執行血清蛋白的分離，抗體最主要會出現在那個區域？",
    "o": [
-    "α1-globulin",
-    "α2-globulin",
+    "α₁-globulin",
+    "α₂-globulin",
     "β-globulin",
     "γ-globulin"
    ],
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt3'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "有一男性的估測腎絲球過濾速率（eGFR）= 50 mL/min/1.73 m2，尿中白蛋白對肌酸酐比率（ACR）=150 mg/g則此男性腎功能最有可能為何？",
+   "q": "有一男性的估測腎絲球過濾速率（eGFR）= 50 mL/min/1.73 m²，尿中白蛋白對肌酸酐比率（ACR）=150 mg/g則此男性腎功能最有可能為何？",
    "o": [
     "正常",
     "重度慢性腎功能損傷",
@@ -178,7 +178,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt3'] = {
     "使用酵素為 glutamate peroxidase",
     "使用酵素為 glutamate synthetase",
     "檢測波長 340 nm 吸光度的減少",
-    "產物有 CO2"
+    "產物有 CO₂"
    ],
    "a": 2,
    "exp": "✅ (C) 酵素法以 glutamate dehydrogenase 催化：NH3 + α-ketoglutarate + NADPH → glutamate + NADP+ + H2O。反應中 NADPH 被消耗，故以 340 nm 吸光值的「減少」速率換算血氨濃度。\n❌ (A) 使用的酵素是 glutamate dehydrogenase，不是 peroxidase；此反應不涉及過氧化氫呈色。\n❌ (B) Glutamine synthetase 是把 glutamate 與 NH3 合成 glutamine，產物為 glutamine 而非 glutamate。\n❌ (D) 反應產物只有 glutamate、NADP+ 與水，不產生 CO2。\n📚 出處：臨床生化血氨（ammonia）測定之 GLDH 酵素法"
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt3'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "抗胰蛋白酶（α1-antitrypsin, AAT）主要抑制下列那一類的蛋白酶（proteases）？",
+   "q": "抗胰蛋白酶（α₁-antitrypsin, AAT）主要抑制下列那一類的蛋白酶（proteases）？",
    "o": [
     "serine proteases",
     "cysteinyl proteases",
@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt3'] = {
    "type": "single",
    "q": "下列何者不是胺基酸α-carbon鍵結的基本結構？",
    "o": [
-    "amino group (-NH2)",
+    "amino group (-NH₂)",
     "hydroxyl group (-OH)",
     "carboxyl group (-COOH)",
     "hydrogen (-H)"
@@ -316,8 +316,8 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt3'] = {
    "q": "關於慢性肝病的血漿蛋白表現量，最可能發生下列那一種情形？",
    "o": [
     "α-胎兒蛋白（α-fetoprotein, AFP）含量減少",
-    "抗胰蛋白酶（α1-antitrypsin）含量增加",
-    "酸性醣蛋白（α1-acid glycoprotein）含量增加",
+    "抗胰蛋白酶（α₁-antitrypsin）含量增加",
+    "酸性醣蛋白（α₁-acid glycoprotein）含量增加",
     "白蛋白（albumin）含量減少"
    ],
    "a": 3,
@@ -623,7 +623,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt3'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種血液酸鹼異常，是由過多cHCO -所造成，並會以提高pCO 進行代償？3 2",
+   "q": "下列那一種血液酸鹼異常，是由過多cHCO₃⁻所造成，並會以提高pCO₂進行代償？",
    "o": [
     "呼吸性酸中毒（respiratory acidosis）",
     "呼吸性鹼中毒（respiratory alkalosis）",
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt3'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "陰離子間隙（anion gap, AG）為血漿中未測的陰離子總和，可依公式 AG (mmol/L) = [ X –（ Cl- + HCO -）]推算，公式中的X是那種電解質？",
+   "q": "陰離子間隙（anion gap, AG）為血漿中未測的陰離子總和，可依公式 AG (mmol/L) = [ X –（ Cl⁻ + HCO₃⁻）]推算，公式中的X是那種電解質？",
    "o": [
     "Na+",
     "K+",
@@ -921,7 +921,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt3'] = {
    "o": [
     "progesterone 排卵前即增加",
     "LH 的增加導致排卵的發生",
-    "E2 僅在黃體期會大量增加",
+    "E₂ 僅在黃體期會大量增加",
     "progesterone 導致 LH 增加"
    ],
    "a": 1,
@@ -1032,8 +1032,8 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt3'] = {
    "q": "有關鈷（Co）的敘述，下列何者正確？",
    "o": [
     "構成葉酸（folic acid）正常功能的重要成分",
-    "構成維生素B12正常功能的重要成分",
-    "構成維生素B6正常功能的重要成分",
+    "構成維生素B₁₂正常功能的重要成分",
+    "構成維生素B₆正常功能的重要成分",
     "缺乏鈷不會影響紅血球造血功能"
    ],
    "a": 1,

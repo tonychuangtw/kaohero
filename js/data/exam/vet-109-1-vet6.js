@@ -1111,9 +1111,9 @@ window.APP_EXAM_PAPERS['vet-109-1-vet6'] = {
    "q": "某傳染病於某年7月爆發流行，流行曲線如圖所示。假設此疫情為連續傳播所造成，下列敘述何者錯誤？",
    "o": [
     "易感受性宿主的多寡影響此流行曲線型態",
-    "17日之前，基本再生數（basic reproduction number, R0）應小於1",
+    "17日之前，基本再生數（basic reproduction number, R₀）應小於1",
     "因疫情持續不到1週，顯示此傳染病潛伏期很短",
-    "17日之後，基本再生數（basic reproduction number, R0）應小於1"
+    "17日之後，基本再生數（basic reproduction number, R₀）應小於1"
    ],
    "a": 1,
    "fig": "img/q/109020_314_66_79.webp"

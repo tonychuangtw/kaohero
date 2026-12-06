@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph4'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "吳先生，80歲，有慢性腎病（eGFR: 40 mL/min/1.73m 2），因COVID 19血氧濃度下降須使用氧氣而入院治療，下列治療何者最適當？",
+   "q": "吳先生，80歲，有慢性腎病（eGFR: 40 mL/min/1.73m²），因COVID 19血氧濃度下降須使用氧氣而入院治療，下列治療何者最適當？",
    "o": [
     "molnupiravir 800 mg Q12H PO for 5 days",
     "nirmatrelvir 300 mg Q12H PO＋ritonavir 100 mg Q12H PO for 5 days",

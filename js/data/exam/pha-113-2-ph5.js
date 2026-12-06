@@ -187,12 +187,12 @@ window.APP_EXAM_PAPERS['pha-113-2-ph5'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "7歲男童，有氣喘病史，近日每天都有咳嗽，夜間每週中斷睡眠1至2次，第1秒用力呼氣量（FEV1）量測到75%，第1秒用力呼氣量／用力呼氣肺活量（FEV1/FVC）的比值為77%。其慢性氣喘控制之選擇，下列何者錯誤？",
+   "q": "7歲男童，有氣喘病史，近日每天都有咳嗽，夜間每週中斷睡眠1至2次，第1秒用力呼氣量（FEV₁）量測到75%，第1秒用力呼氣量／用力呼氣肺活量（FEV₁/FVC）的比值為77%。其慢性氣喘控制之選擇，下列何者錯誤？",
    "o": [
     "low-dose inhaled corticorsteroid＋leukotriene receptor antagonist",
     "low-dose inhaled corticorsteroid＋theophylline",
     "medium-dose inhaled corticorsteroid",
-    "long-acting β2-agonist＋long-acting muscarinic antagonist"
+    "long-acting β₂-agonist＋long-acting muscarinic antagonist"
    ],
    "a": 3,
    "exp": "✅ (D) 選擇錯誤：長效乙型作用劑併用長效抗膽鹼藥是慢性阻塞性肺病的組合；氣喘絕不可在沒有吸入型類固醇的情況下單用支氣管擴張劑，這會掩蓋發炎而增加死亡風險。\n❌ (A) 正確：低劑量吸入型類固醇加上白三烯受體拮抗劑是兒童中度持續性氣喘的可行組合。\n❌ (B) 正確：低劑量吸入型類固醇加上茶鹼也是替代選擇之一。\n❌ (C) 正確：直接把吸入型類固醇提高到中劑量同樣是標準的升階方式。\n📚 出處：兒童氣喘的階梯式治療，臨床藥物治療學。"
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph5'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "陳太太有COPD，FEV1/FVC < 0.7，FEV1=55% of predicted，近1年內有1次因呼吸道急性惡化而使用短效型支氣管擴張劑；modified Medical Research Council Dyspnea Questionnaire（mMRC）問卷評量的分數為2分；下列何者為首選治療藥品？",
+   "q": "陳太太有COPD，FEV₁/FVC < 0.7，FEV₁=55% of predicted，近1年內有1次因呼吸道急性惡化而使用短效型支氣管擴張劑；modified Medical Research Council Dyspnea Questionnaire（mMRC）問卷評量的分數為2分；下列何者為首選治療藥品？",
    "o": [
     "aclidinium",
     "albuterol",
@@ -386,10 +386,10 @@ window.APP_EXAM_PAPERS['pha-113-2-ph5'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "有關於P2Y12抑制劑用於急性冠心症的敘述，下列何者錯誤？",
+   "q": "有關於P2Y₁₂抑制劑用於急性冠心症的敘述，下列何者錯誤？",
    "o": [
     "clopidogrel的藥效作用較prasugrel快",
-    "只有ticagrelor為可逆性地抑制血小板P2Y12 receptor",
+    "只有ticagrelor為可逆性地抑制血小板P2Y₁₂ receptor",
     "ticagrelor本身即為活性藥品，不需要經由肝臟代謝成活性物",
     "ticagrelor不得使用於曾有顱內出血病史的病人"
    ],
@@ -557,7 +557,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph5'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "60歲詹小姐，163 cm、50 kg，因septic shock而入住加護病房，動脈血氣體（ABG）分析如下：pH 7.30、PaCO2 32 mmHg、PaO2 60 mmHg、HCO3- 16 mEq/L，應給與多少mEq NaHCO3，才能使其HCO3-上升至20mEq/L？",
+   "q": "60歲詹小姐，163 cm、50 kg，因septic shock而入住加護病房，動脈血氣體（ABG）分析如下：pH 7.30、PaCO₂ 32 mmHg、PaO₂ 60 mmHg、HCO₃⁻ 16 mEq/L，應給與多少mEq NaHCO₃，才能使其HCO₃⁻上升至20mEq/L？",
    "o": [
     "50",
     "100",
@@ -879,7 +879,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph5'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "58歲李女士，去年曾發生AMI，因type 2 DM使用metformin 1000 mg PO BID，目前HbA1C 7.8%，BMI 33kg/m2，CLCr 90 mL/min。可優先增加下列何項藥品，以進一步控制血糖？",
+   "q": "58歲李女士，去年曾發生AMI，因type 2 DM使用metformin 1000 mg PO BID，目前HbA1C 7.8%，BMI 33kg/m²，CLCr 90 mL/min。可優先增加下列何項藥品，以進一步控制血糖？",
    "o": [
     "sitagliptin",
     "insulin glargine",
@@ -1103,7 +1103,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "陳女士，目前multiple myeloma（MM）控制良好，住院欲收集自體幹細胞保存，以便未來進行自體幹細胞移植。選定cyclophosphamide 2000 mg/m2 ＋filgrastim 4 μg/kg/day做為幹細胞收集使用處方，針對幹細胞收集，下列敘述何者錯誤？",
+   "q": "陳女士，目前multiple myeloma（MM）控制良好，住院欲收集自體幹細胞保存，以便未來進行自體幹細胞移植。選定cyclophosphamide 2000 mg/m² ＋filgrastim 4 μg/kg/day做為幹細胞收集使用處方，針對幹細胞收集，下列敘述何者錯誤？",
    "o": [
     "MM為血液惡性疾病，故應進行異體幹細胞移植，不建議收集自體幹細胞並進行自體幹細胞移植",
     "自體幹細胞收集完成後須以-120℃冷凍保存，但為了避免幹細胞受損，通常會使用dimethylsulfoxide（DMSO）做為抗凍劑",
@@ -1117,7 +1117,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "廖女士，22歲，診斷有Philadelphia chromosome-positive（Ph+）AML，入院接受骨髓淨除性植前調適治療（myeloablative conditioning therapy）與血液幹細胞移植。目前為移植後第14天，骨髓已植入（engraftment）成功。然而病人的前胸、手掌、雙上臂出現大片皮膚紅疹，沒有腹瀉，亦沒有肝功能異常。懷疑為cefepime造成之皮膚紅疹，將其改為meropenem，但皮膚紅疹持續惡化。下列敘述何者正確？[註：植體抗宿主反應（graft-versus-host disease，GVHD）]",
+   "q": "廖女士，22歲，診斷有Philadelphia chromosome-positive（Ph⁺）AML，入院接受骨髓淨除性植前調適治療（myeloablative conditioning therapy）與血液幹細胞移植。目前為移植後第14天，骨髓已植入（engraftment）成功。然而病人的前胸、手掌、雙上臂出現大片皮膚紅疹，沒有腹瀉，亦沒有肝功能異常。懷疑為cefepime造成之皮膚紅疹，將其改為meropenem，但皮膚紅疹持續惡化。下列敘述何者正確？[註：植體抗宿主反應（graft-versus-host disease，GVHD）]",
    "o": [
     "此皮膚紅疹為常見慢性GVHD，可給與類固醇治療",
     "通常移植後100天內較常見急性GVHD，常見症狀包含皮膚紅疹、乾眼畏光、黃疸與吞嚥困難",

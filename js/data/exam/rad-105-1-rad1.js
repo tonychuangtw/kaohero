@@ -563,10 +563,10 @@ window.APP_EXAM_PAPERS['rad-105-1-rad1'] = {
    "type": "single",
    "q": "神經細胞的靜止膜電位（resting membrane potential）主要是由下列何者所造成？",
    "o": [
-    "鈉離子（Na+）經由漏流的離子通道（leak ion channel）移動到細胞內",
-    "鈉離子（Na+）經由電位感知性離子通道（voltage-gated ion channel）移動到細胞內",
-    "鉀離子（K+）經由漏流的離子通道（leak ion channel）移動到細胞外",
-    "鉀離子（K+）經由電位感知性離子通道（voltage-gated ion channel）移動到細胞外"
+    "鈉離子（Na⁺）經由漏流的離子通道（leak ion channel）移動到細胞內",
+    "鈉離子（Na⁺）經由電位感知性離子通道（voltage-gated ion channel）移動到細胞內",
+    "鉀離子（K⁺）經由漏流的離子通道（leak ion channel）移動到細胞外",
+    "鉀離子（K⁺）經由電位感知性離子通道（voltage-gated ion channel）移動到細胞外"
    ],
    "a": 2,
    "exp": "✅ (C) 靜止時細胞膜對鉀離子的通透性較高。鉀離子沿濃度梯度經漏通道外流，使膜內相對帶負電。\n❌ (A) 少量鈉離子會經漏通道內流，使膜電位稍微變正，影響小於鉀離子。\n❌ (B) 電壓控制鈉通道主要在動作電位去極化時開啟。\n❌ (D) 電壓控制鉀通道主要參與動作電位的再極化。\n📚 出處：神經生理學〈鉀離子漏通道與靜止膜電位〉"
@@ -727,7 +727,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "可幫助維他命B12在迴腸吸收的內在因子（intrinsic factor）是由下列何種細胞所分泌？",
+   "q": "可幫助維他命B₁₂在迴腸吸收的內在因子（intrinsic factor）是由下列何種細胞所分泌？",
    "o": [
     "肝細胞（hepatocytes）",
     "胃頸黏液細胞（mucous neck cells）",

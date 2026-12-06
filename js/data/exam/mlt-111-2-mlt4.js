@@ -134,7 +134,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt4'] = {
    "q": "下列有關慢性肉芽腫疾病（chronic granulomatous disease, CGD）之敘述，何者正確？",
    "o": [
     "病人的吞噬細胞無法吞噬病原體也無法殺死病原體",
-    "慢性肉芽腫疾病的發生，常見為cytochrome b558之突變",
+    "慢性肉芽腫疾病的發生，常見為cytochrome b₅₅₈之突變",
     "體染色體隱性遺傳CGD主要是因為NADPH oxidase complex中gp91 subunit缺失所造成",
     "X性染色體遺傳CGD主要是因為NADPH oxidase complex中p47 phox subunit缺失所造成"
    ],

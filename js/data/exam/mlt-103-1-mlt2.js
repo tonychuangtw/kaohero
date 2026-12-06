@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt2'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "血色素生成過程中，heme與α2β2 tetramer於下列何處結合成hemoglobin？",
+   "q": "血色素生成過程中，heme與α₂β₂ tetramer於下列何處結合成hemoglobin？",
    "o": [
     "細胞質（cytoplasm）",
     "內質網（endoplasmic reticulum）",
@@ -49,10 +49,10 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt2'] = {
    "type": "single",
    "q": "下列Hb的分子結構，何者錯誤？",
    "o": [
-    "Hb A：α2β2",
-    "Hb Portland：ζ2γ2",
-    "Hb F：α2γ2",
-    "Hb Gower I：ζ2β2"
+    "Hb A：α₂β₂",
+    "Hb Portland：ζ₂γ₂",
+    "Hb F：α₂γ₂",
+    "Hb Gower I：ζ₂β₂"
    ],
    "a": 3,
    "exp": "✅ (D) Hb Gower I的結構應為ζ2ε2（胚胎期血紅素），而非ζ2β2；ζ2β2並非正常存在之血紅素組合，故錯誤。\n❌ (A) Hb A為α2β2，為成人最主要血紅素，敘述正確。\n❌ (B) Hb Portland為ζ2γ2，屬胚胎期血紅素，敘述正確。\n❌ (C) Hb F為α2γ2，為胎兒主要血紅素，敘述正確。\n📚 出處：Hoffbrand《Essential Haematology》血紅素種類與發育期轉換；Hb Gower I = ζ2ε2。"
@@ -79,7 +79,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt2'] = {
    "o": [
     "hereditary spherocytosis",
     "paroxysmal nocturnal hemoglobinuria",
-    "vitamin B12 deficiency",
+    "vitamin B₁₂ deficiency",
     "folate deficiency"
    ],
    "a": 2,
@@ -511,7 +511,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "某69歲男性，因員工健康檢查發現有貧血但沒有其他臨床症狀，經轉介至血液科門診複診。理學檢查發現結膜微蒼白，沒有肝脾腫大。血液報告RBC=3.2×106/μL、Hb=9.6 g/dL、MCV=102fL、reticulocyte 1.5%、WBC=6,500/μL；WBC 分類正常（segmented neutrophil 62%、lymphocyte 30%）；血小板=240,000/μL；血液抹片觀察到neutrophil hypogranulation與pseudoPelger-Huët cells；vitamin B12、folic acid及ferritin濃度皆正常，同時病患沒有服用任何中藥或西藥；骨髓檢查結果：moderately hypercellularity、blast占2.4%，出現明顯dyserythropoiesis變化；則推測最可能罹患下列何種疾病？",
+   "q": "某69歲男性，因員工健康檢查發現有貧血但沒有其他臨床症狀，經轉介至血液科門診複診。理學檢查發現結膜微蒼白，沒有肝脾腫大。血液報告RBC=3.2×10⁶/μL、Hb=9.6 g/dL、MCV=102fL、reticulocyte 1.5%、WBC=6,500/μL；WBC 分類正常（segmented neutrophil 62%、lymphocyte 30%）；血小板=240,000/μL；血液抹片觀察到neutrophil hypogranulation與pseudoPelger-Huët cells；vitamin B₁₂、folic acid及ferritin濃度皆正常，同時病患沒有服用任何中藥或西藥；骨髓檢查結果：moderately hypercellularity、blast占2.4%，出現明顯dyserythropoiesis變化；則推測最可能罹患下列何種疾病？",
    "o": [
     "aplastic anemia",
     "paroxysmal nocturnal hemoglbinuria",
@@ -1002,7 +1002,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt2'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "產後兩天新生兒ABO血型檢查結果：anti-A（－）、anti-B（－）、A1 cells（＋）、B cells（－）；其血型為：",
+   "q": "產後兩天新生兒ABO血型檢查結果：anti-A（－）、anti-B（－）、A₁ cells（＋）、B cells（－）；其血型為：",
    "o": [
     "A型",
     "B型",
@@ -1030,10 +1030,10 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt2'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "病人血型檢查結果：anti-A（2＋）、anti-B（4＋）、A1 cells（4＋）、B cells（2＋）；病人IgG檢驗結果10 g/dL（參考值2.3～3.5 g/dL），用下列何種方法解決血型定型問題最合理有效？",
+   "q": "病人血型檢查結果：anti-A（2＋）、anti-B（4＋）、A₁ cells（4＋）、B cells（2＋）；病人IgG檢驗結果10 g/dL（參考值2.3～3.5 g/dL），用下列何種方法解決血型定型問題最合理有效？",
    "o": [
     "以生理食鹽水取代（saline replacement）法測試",
-    "加測anti-A1 lectin之反應",
+    "加測anti-A₁ lectin之反應",
     "檢測是否有多重凝集現象（polyagglutination）",
     "吸附與沖出試驗"
    ],
@@ -1086,7 +1086,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt2'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "某患者Hb=10.5 g/dL，Hct=42%，RBC= 5.25 × 106/μL，則 mean corpuscular hemoglobinconcentration（MCHC）為多少g/dL？",
+   "q": "某患者Hb=10.5 g/dL，Hct=42%，RBC= 5.25 × 10⁶/μL，則 mean corpuscular hemoglobinconcentration（MCHC）為多少g/dL？",
    "o": [
     "20",
     "25",

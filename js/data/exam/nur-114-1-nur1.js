@@ -497,7 +497,7 @@ window.APP_EXAM_PAPERS['nur-114-1-nur1'] = {
    "type": "single",
    "q": "毛地黃中毒時，因心跳過慢導致心律不整，下列何者為正確且安全的治療策略?",
    "o": [
-    "直接給與高劑量鎂與毛地黃競爭Na +-K + pump 的結合位",
+    "直接給與高劑量鎂與毛地黃競爭Na⁺-K⁺ pump 的結合位",
     "血鉀過低時宜補充鉀，並以atropine治療房室阻斷",
     "可以抗心律不整藥物amiodarone來治療",
     "不宜給與毛地黃抗體，以免加重傳導阻斷"
@@ -514,7 +514,7 @@ window.APP_EXAM_PAPERS['nur-114-1-nur1'] = {
     "cyclic nucleotide phosphodiesterase抑制劑",
     "GP IIb/IIIa 抑制劑",
     "cyclooxygenase I 抑制劑",
-    "P2Y 12 ADP receptor 拮抗劑"
+    "P2Y₁₂ ADP receptor 拮抗劑"
    ],
    "a": 1,
    "exp": "✅ (B) Abciximab 為 GP IIb/IIIa 受體拮抗劑，阻斷血小板聚集的最終共同途徑。\n❌ (A) 磷酸二酯酶抑制劑如 cilostazol。\n❌ (C) 環氧合酶抑制劑為阿斯匹靈。\n❌ (D) P2Y12 拮抗劑如 clopidogrel。\n📚 出處：藥理學（抗血小板藥物）"

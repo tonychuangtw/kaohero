@@ -820,7 +820,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot1'] = {
    "q": "當細胞內下列訊息傳遞物質增加後，有關將其回復到原濃度以維持細胞生理反應恆定的方式，下列敘述何者正確？",
    "o": [
     "cAMP：protein kinase A",
-    "Ca2+：calcium pump",
+    "Ca²⁺：calcium pump",
     "diacylglycerol：protein kinase C",
     "prostaglandin：lipoxygenase"
    ],
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "利用氦氣於肺活量計（spirometer）浮筒內的濃度變化，可用於測量功能肺餘量（functionalresidual capacity）。若肺活量計（spirometer）的體積為3.5公升，某人在未打開活塞前，氦氣濃度（C1）為6%。打開活塞後，氦氣濃度（C2）為3.5%。此人的功能肺餘量（functionalresidual capacity）為多少公升？",
+   "q": "利用氦氣於肺活量計（spirometer）浮筒內的濃度變化，可用於測量功能肺餘量（functionalresidual capacity）。若肺活量計（spirometer）的體積為3.5公升，某人在未打開活塞前，氦氣濃度（C₁）為6%。打開活塞後，氦氣濃度（C₂）為3.5%。此人的功能肺餘量（functionalresidual capacity）為多少公升？",
    "o": [
     "5",
     "3",
@@ -1018,7 +1018,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot1'] = {
     "肺氣腫病人肺的順應性（compliance）增加",
     "肺氣腫病人的肺泡壁被破壞，所以呼吸時所作的功（work）減少",
     "肺氣腫病人的氣管阻力增加",
-    "肺氣腫病人的一秒內強迫呼出體積（FEV1）減少"
+    "肺氣腫病人的一秒內強迫呼出體積（FEV₁）減少"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：肺氣腫時肺泡壁破壞使肺順應性增加，但氣道塌陷與阻力上升，病人呼吸時需作更多的功而非減少，故 B 錯誤。\n❌ (A) 肺泡壁破壞使肺回彈力下降，順應性增加。\n❌ (C) 小氣道失去彈性支撐而塌陷，氣管阻力增加。\n❌ (D) 氣道阻塞使 FEV1 明顯減少。\n📚 出處：Guyton《Textbook of Medical Physiology》阻塞性肺疾病章節。"
@@ -1057,8 +1057,8 @@ window.APP_EXAM_PAPERS['ot-103-1-ot1'] = {
    "type": "single",
    "q": "瘦肉精可作用於β-腎上腺素性受體（beta-adrenergic receptors）而促進脂肪細胞分解，則其細胞內的機制應為：",
    "o": [
-    "增加IP3",
-    "減少IP3",
+    "增加IP₃",
+    "減少IP₃",
     "增加cyclic AMP",
     "減少cyclic AMP"
    ],

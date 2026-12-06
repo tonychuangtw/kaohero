@@ -305,7 +305,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent3'] = {
    "type": "single",
    "q": "當根管發生穿孔時，下列何者較不適合當止血劑的材料？",
    "o": [
-    "Ca(OH)2",
+    "Ca(OH)₂",
     "calcium sulfate",
     "ferric sulfate",
     "collagen（Colla-Cote）"

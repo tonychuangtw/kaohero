@@ -1038,7 +1038,7 @@ window.APP_EXAM_PAPERS['den-106-2-dent1'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "以同位素14C標記脂肪酸14CH (CH ) COOH去培養細胞，三十分鐘以後標記14C將會出現在下列那一種化合3 2 13物上？",
+   "q": "以同位素¹⁴C標記脂肪酸¹⁴CH₃ (CH₂)₁₃COOH去培養細胞，三十分鐘以後標記¹⁴C將會出現在下列那一種化合物上？",
    "o": [
     "只有乙醯輔酶A（acetyl-CoA）",
     "只有丙醯輔酶A（propionyl-CoA）",

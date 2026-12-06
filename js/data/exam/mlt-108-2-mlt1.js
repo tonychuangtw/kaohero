@@ -33,11 +33,11 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt1'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "心電圖V3導位於胸前的：",
+   "q": "心電圖V₃導位於胸前的：",
    "o": [
     "左側第四肋間和胸骨左緣的交接處",
     "左鎖骨中線和左第四肋間的交接處",
-    "V2和V4的中點",
+    "V₂和V₄的中點",
     "腋下前緣和左第五肋間的交接處"
    ],
    "a": 2,
@@ -49,7 +49,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt1'] = {
    "type": "single",
    "q": "在正常情況下，下列心電圖測量的電極導中，最容易見到正向、較高、較清楚P波的是：",
    "o": [
-    "V1導",
+    "V₁導",
     "第II導",
     "aVR導",
     "aVL導"
@@ -305,8 +305,8 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt1'] = {
    "o": [
     "sodium citrate",
     "heparin",
-    "Na2EDTA",
-    "K2EDTA"
+    "Na₂EDTA",
+    "K₂EDTA"
    ],
    "a": 1,
    "exp": "✅ (B) 血液氣體分析採動脈血時使用heparin（肝素）作抗凝劑，因其不影響pH與血中氣體數值，且為液態可平衡電解質。\n❌ (A) sodium citrate用於凝血功能檢查（如PT、aPTT），會稀釋血液且影響鈣離子。\n❌ (C) Na2EDTA主要用於血液學檢查，會與鈣螯合，不適用血液氣體分析。\n❌ (D) K2EDTA同樣用於血液學檢查，會影響鉀離子與氣體數值。\n📚 出處：臨床生理學與病理學－血液氣體分析，動脈血採集之抗凝劑選擇（heparin）"
@@ -315,7 +315,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt1'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "正常人血液［HCO3-］/［H2CO3］之比值為何？",
+   "q": "正常人血液［HCO₃⁻］/［H₂CO₃］之比值為何？",
    "o": [
     "20",
     "30",
@@ -681,7 +681,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "有關胰蛋白酶抑制素（α1-antitrypsin）缺乏之遺傳疾病的敘述，下列何者錯誤？",
+   "q": "有關胰蛋白酶抑制素（α₁-antitrypsin）缺乏之遺傳疾病的敘述，下列何者錯誤？",
    "o": [
     "為自體隱性遺傳",
     "病理學上可見包涵體（inclusion body）在肝細胞中",

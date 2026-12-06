@@ -37,7 +37,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
    "o": [
     "病人的transcobalamin II（TC-II）減少",
     "是一種慢性疾病",
-    "Vitamin B12缺乏",
+    "Vitamin B₁₂缺乏",
     "病人的IF（intrinsic factor）減少"
    ],
    "a": 0,
@@ -61,11 +61,11 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "有關維生素B12之敘述，下列何者正確？",
+   "q": "有關維生素B₁₂之敘述，下列何者正確？",
    "o": [
     "其結構中帶有鉻原子",
     "攝取食物無法獲得",
-    "維生素B12過多可能引發巨母紅血球性貧血（megaloblastic anemia）",
+    "維生素B₁₂過多可能引發巨母紅血球性貧血（megaloblastic anemia）",
     "為細胞內合成蛋胺酸（methionine）所必需"
    ],
    "a": 3,
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Bohr effect是指下列那個條件會影響Hb與O2的結合能力？",
+   "q": "Bohr effect是指下列那個條件會影響Hb與O₂的結合能力？",
    "o": [
     "pH值",
     "2,3-DPG濃度",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "有關單個hemoglobin A分子的組成單元，排序為α chain／β chain／protoporphyrin／Fe2+，其對應的數目下列何者正確？",
+   "q": "有關單個hemoglobin A分子的組成單元，排序為α chain／β chain／protoporphyrin／Fe²⁺，其對應的數目下列何者正確？",
    "o": [
     "2／2／4／4",
     "2／2／2／2",
@@ -260,7 +260,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
    "q": "Urinary formiminoglutamic acid 分析可用來檢測何種貧血？",
    "o": [
     "再生不良性貧血",
-    "Vitamin B12缺乏引起的貧血",
+    "Vitamin B₁₂缺乏引起的貧血",
     "Intrinsic factor缺乏引起的貧血",
     "服用抗folic acid藥物引起的貧血"
    ],
@@ -316,10 +316,10 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
    "type": "single",
    "q": "原發性血小板增多症（essential thrombocythemia, ET）是慢性骨髓增生性疾患的一種。根據WHO對此病診斷的要件，關於病患血中血小板數目至少要持續超過多少以上？",
    "o": [
-    "250×109/L",
-    "350×109/L",
-    "450×109/L",
-    "550×109/L"
+    "250×10⁹/L",
+    "350×10⁹/L",
+    "450×10⁹/L",
+    "550×10⁹/L"
    ],
    "a": 2,
    "exp": "✅ (C) 依 WHO 診斷要件，原發性血小板增多症（ET）需血小板數持續 >450×10⁹/L（即 450×10⁹/L 以上），且需排除其他續發性原因。\n❌ (A) 250×10⁹/L 僅為一般血小板正常上限，不足以作為 ET 診斷門檻。\n❌ (B) 350×10⁹/L 未達 WHO 所訂之 450×10⁹/L 標準。\n❌ (D) 550×10⁹/L 數值過高，非 WHO 診斷要件所訂之下限。\n📚 出處：WHO Classification of Tumours of Haematopoietic and Lymphoid Tissues，Essential thrombocythemia 診斷標準（血小板 ≥450×10⁹/L）。"
@@ -332,7 +332,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
    "o": [
     "具有CD16, CD56, CD94 markers",
     "形態上屬於large granular lymphocyte",
-    "為T-cell receptor (+) 及 CD8-的細胞",
+    "為T-cell receptor (+) 及 CD8⁻的細胞",
     "具有ADCC（antibody-dependent cell-mediated cytotoxicity）功能"
    ],
    "a": 2,
@@ -441,7 +441,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "某20歲女性因貧血發燒就診，CBC檢驗：WBC count 9.8×109/L，WBC classification發現69% blast，圖A為骨髓細胞分類96% blast，圖B為MPO染色(-)，流式細胞分析immunophenotyping：CD34/CD19/CD10/CD22/CD79a為98%(+)，CD13為35%(+)，TdT為37%(+)，CD15為27%(+)，cyt-MPO(-)。則此病例診斷為何？",
+   "q": "某20歲女性因貧血發燒就診，CBC檢驗：WBC count 9.8×10⁹/L，WBC classification發現69% blast，圖A為骨髓細胞分類96% blast，圖B為MPO染色(-)，流式細胞分析immunophenotyping：CD34/CD19/CD10/CD22/CD79a為98%(+)，CD13為35%(+)，TdT為37%(+)，CD15為27%(+)，cyt-MPO(-)。則此病例診斷為何？",
    "o": [
     "Acute myeloblastic leukemia with minimal maturation",
     "Acute myelomonocytic leukemia",
@@ -670,9 +670,9 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
    "type": "single",
    "q": "血管內皮細胞損傷時，血小板黏附在血管壁上主要是依賴下列何種蛋白質之間的交互作用？",
    "o": [
-    "血小板膜上的GPIb/V/IX 與內皮細胞層下（subendothelial）的αIIbβ3",
+    "血小板膜上的GPIb/V/IX 與內皮細胞層下（subendothelial）的αIIbβ₃",
     "血小板膜上的GPIb/V/IX 與內皮細胞層下（subendothelial）的VWF",
-    "血小板膜上的collagen 與內皮細胞層下（subendothelial）的α2β1",
+    "血小板膜上的collagen 與內皮細胞層下（subendothelial）的α₂β₁",
     "血小板膜上的fibrinogen與內皮細胞層下（subendothelial）的VWF"
    ],
    "a": 1,
@@ -727,7 +727,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
    "type": "single",
    "q": "下列何者不是抗磷脂症候群（antiphospholipid syndrome）相關之抗體檢驗？",
    "o": [
-    "Anti-β2-glycoprotein I IgG and IgM",
+    "Anti-β₂-glycoprotein I IgG and IgM",
     "Dilute Russell viper venom test",
     "Anti-factor VIII antibody assay",
     "Lupus anticoagulant test"
@@ -1050,10 +1050,10 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
    "type": "single",
    "q": "有關血品品管作業：①每袋分離術血小板（apheresis platelets）數目 ②每單位冷凍沉澱品是由多少全血製備 ③第八凝血因子含量應在多少單位以上，下列數據何者正確？",
    "o": [
-    "①約3×1011 ；②500 mL；③80單位",
-    "①約3×1011 ；②250 mL；③40單位",
-    "①約3×1010 ；②500 mL；③40單位",
-    "①約3×1010 ；②250 mL；③80單位"
+    "①約3×10¹¹；②500 mL；③80單位",
+    "①約3×10¹¹；②250 mL；③40單位",
+    "①約3×10¹⁰；②500 mL；③40單位",
+    "①約3×10¹⁰；②250 mL；③80單位"
    ],
    "a": 1,
    "exp": "✅ (B) 每袋分離術血小板數目至少約 3×10^11；每單位冷凍沉澱品由約 250 mL 全血（或等量血漿）製備；每單位第八凝血因子含量須在 40 單位以上，故選 B。\n❌ (A) 冷凍沉澱品來源標示 500 mL 全血不正確。\n❌ (C) 血小板數目 3×10^10 過低，且來源標示 500 mL 不正確。\n❌ (D) 血小板數目 3×10^10 過低，第八凝血因子門檻亦不符。\n📚 出處：AABB Technical Manual 血液成分品管章節；apheresis platelet、cryoprecipitate 之品管標準。"

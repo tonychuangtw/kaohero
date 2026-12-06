@@ -108,7 +108,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt4'] = {
     "Naive T：CCR7",
     "Activated T：L-selectin",
     "Activated T：CCR9",
-    "Activated T：α4：β7 integrin"
+    "Activated T：α₄：β₇ integrin"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：L-selectin（CD62L）是 naive T 細胞進入周邊淋巴結高內皮微血管（HEV）的歸巢受體；活化 T 細胞轉為表現 CCR9、α4β7 等腸道歸巢分子，L-selectin 下調，故配對錯誤。\n❌ (A) Naive T 細胞表現 CCR7，可與 HEV 上的 CCL19/CCL21 結合進行歸巢，配對正確。\n❌ (C) Activated T 細胞表現 CCR9，與腸道 CCL25 結合，導向小腸相關淋巴組織，配對正確。\n❌ (D) Activated T 細胞表現 α4β7 integrin，與 MAdCAM-1 結合以進入腸道黏膜，配對正確。\n📚 出處：Janeway's Immunobiology 淋巴球歸巢與黏膜免疫章節。"
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt4'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "慢性肉芽腫病（chronic granulomatous disease）最常發生在X染色體cytochrome b558中何種次單元基因的突變？",
+   "q": "慢性肉芽腫病（chronic granulomatous disease）最常發生在X染色體cytochrome b₅₅₈中何種次單元基因的突變？",
    "o": [
     "gp91",
     "p40",
@@ -710,7 +710,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt4'] = {
    "o": [
     "37°C",
     "5～15% fetal bovine serum",
-    "0.5% CO2",
+    "0.5% CO₂",
     "葡萄糖（glucose）為能量來源"
    ],
    "a": 2,

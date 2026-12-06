@@ -980,10 +980,10 @@ window.APP_EXAM_PAPERS['den-104-1-dent1'] = {
    "type": "single",
    "q": "檸檬酸循環（TCA cycle）中，每一循環的產物，何者正確？",
    "o": [
-    "1NADH、3FADH2、1GTP",
-    "2NADH、2FADH2、1GTP",
-    "2NADH、2FADH2、2GTP",
-    "3NADH、1FADH2、1GTP"
+    "1NADH、3FADH₂、1GTP",
+    "2NADH、2FADH₂、1GTP",
+    "2NADH、2FADH₂、2GTP",
+    "3NADH、1FADH₂、1GTP"
    ],
    "a": 3,
    "exp": "✅ (D) 檸檬酸循環每轉一圈產生 3 個 NADH、1 個 FADH₂、1 個 GTP（或 ATP）與 2 個二氧化碳。\n❌ (A) NADH 與 FADH₂ 的數目顛倒。\n❌ (B) NADH 應為 3 個。\n❌ (C) GTP 只有 1 個。\n📚 出處：Lehninger Principles of Biochemistry，檸檬酸循環章節"

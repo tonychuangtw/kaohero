@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med2'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "膀胱過度活動症（overactive bladder）的病人，可以使用下列何種藥物來治療，其作用機轉是透過β3 adrenoceptor？",
+   "q": "膀胱過度活動症（overactive bladder）的病人，可以使用下列何種藥物來治療，其作用機轉是透過β₃ adrenoceptor？",
    "o": [
     "sibutramine",
     "lorcaserin",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物是屬於5-HT4 agonist，可用於治療胃食道逆流（gastroesophageal reflux）？",
+   "q": "下列何種藥物是屬於5-HT₄ agonist，可用於治療胃食道逆流（gastroesophageal reflux）？",
    "o": [
     "tegaserod",
     "cisapride",

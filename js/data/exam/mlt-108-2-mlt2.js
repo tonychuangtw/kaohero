@@ -19,11 +19,11 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt2'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "某病人具有15%之β4分子結構的血色素，則其基因型應為下列何者？",
+   "q": "某病人具有15%之β₄分子結構的血色素，則其基因型應為下列何者？",
    "o": [
     "（α－/ αα）",
     "（β° / β°）",
-    "（β+ / β+）",
+    "（β⁺ / β⁺）",
     "（α－/－－）"
    ],
    "a": 3,
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt2'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是vitamin B12缺乏者的血液或骨髓抹片特徵？",
+   "q": "下列何者不是vitamin B₁₂缺乏者的血液或骨髓抹片特徵？",
    "o": [
     "Macrocytic RBC",
     "Hypersegmented neutrophils",
@@ -639,7 +639,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "出生兩天之嬰兒發生新生兒溶血症，其血型相關檢驗結果如下：anti-A（0）、anti-B（4＋）、A1 cells（2＋）、B cells（1＋），母親抗體篩檢陰性，則嬰兒與母親血型最可能為何？",
+   "q": "出生兩天之嬰兒發生新生兒溶血症，其血型相關檢驗結果如下：anti-A（0）、anti-B（4＋）、A₁ cells（2＋）、B cells（1＋），母親抗體篩檢陰性，則嬰兒與母親血型最可能為何？",
    "o": [
     "嬰兒為A型，母親為O型",
     "嬰兒為A型，母親為AB型",
@@ -851,7 +851,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt2'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列有關vitamin B12之敘述，何者錯誤？",
+   "q": "下列有關vitamin B₁₂之敘述，何者錯誤？",
    "o": [
     "存在於動物性製品，而不存在於蔬菜、穀物或水果中",
     "在小腸迴腸段吸收，且需要intrinsic factor之輔助",

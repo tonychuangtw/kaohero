@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt2'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "以醋酸纖維素作為介質的血色素電泳，下列何種血色素會與Hb A2分不開？",
+   "q": "以醋酸纖維素作為介質的血色素電泳，下列何種血色素會與Hb A₂分不開？",
    "o": [
     "Hb E",
     "Hb G",
@@ -64,7 +64,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt2'] = {
    "q": "胃切除後的病患，長期可能會引發下列何種疾病？",
    "o": [
     "Pyruvate kinase deficiency",
-    "Vitamin B12 deficiency",
+    "Vitamin B₁₂ deficiency",
     "Cold autoimmune hemolytic anemia",
     "Paroxysmal nocturnal hemoglobinuria"
    ],
@@ -686,7 +686,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt2'] = {
     "與PNH（paroxysmal nocturnal hemoglobinuria）有關",
     "屬於globoside",
     "與parvovirus B19感染有關",
-    "缺乏P抗原者，可能產生anti-PP Pk"
+    "缺乏P抗原者，可能產生anti-PP₁Pk"
    ],
    "a": 0,
    "exp": "✅ (A) P 抗原與 PNH 無關。PNH 是 GPI 錨定蛋白（如 CD55、CD59）缺乏造成，屬後天紅血球膜缺陷，與 P 血型抗原無因果關係，故此敘述錯誤。\n❌ (B) P（P1、Pk、P）抗原屬 globoside 醣脂類，敘述正確。\n❌ (C) P 抗原為 parvovirus B19 的受體，感染與 P 抗原有關，正確。\n❌ (D) 缺乏 P 抗原者可能產生 anti-PP1Pk（anti-Tja），正確。\n📚 出處：P 血型系統；P 抗原為 parvovirus B19 受體、anti-PP1Pk（AABB Technical Manual）。"
@@ -795,10 +795,10 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt2'] = {
    "type": "single",
    "q": "有關胎兒血色素（Hb F）之敘述，下列何者錯誤？",
    "o": [
-    "Hb F之蛋白鏈結構為α2γ2",
+    "Hb F之蛋白鏈結構為α₂γ₂",
     "β-輕型海洋性貧血病人的Hb F比例下降",
     "Hb F可促使血紅素-氧氣解離曲線往左移",
-    "Hb F比Hb A對O2的親和力更高"
+    "Hb F比Hb A對O₂的親和力更高"
    ],
    "a": 1,
    "exp": "✅ (B) β-輕型海洋性貧血病人因 β 鏈合成減少，γ 鏈相對增加，Hb F（α2γ2）比例通常上升，並非下降，故此敘述錯誤。\n❌ (A) Hb F 蛋白鏈結構為 α2γ2，正確。\n❌ (C) Hb F 使血紅素-氧氣解離曲線左移（親和力高），正確。\n❌ (D) Hb F 比 Hb A 對 O2 親和力更高，正確。\n📚 出處：胎兒血色素 Hb F；β-thalassemia Hb F 上升（Wintrobe's Clinical Hematology 血色素章節）。"
@@ -863,7 +863,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt2'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是vitamin B12缺乏的原因？",
+   "q": "下列何者不是vitamin B₁₂缺乏的原因？",
    "o": [
     "全素食者",
     "溶血性貧血",

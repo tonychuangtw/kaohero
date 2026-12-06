@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph5'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "25歲男性，60 kg，癌症化學治療後因下列主訴就診：發燒、肌肉痛、嘔吐、咳嗽、呼吸急促、頭疼。目前用藥包括sulfamethoxazole/trimethoprim tablet。體溫38.6℃、呼吸22次/分、心跳104次/分、血壓98/64 mmHg、PO2 93% on room air。經中央靜脈人工血管抽血檢驗值如下：WBC 1110 cells/μL、Hb 7.1 g/dL、platelet 170 ×103/μL、segs 20%、bands 15%。病人febrile neutropenia的危險程度為：",
+   "q": "25歲男性，60 kg，癌症化學治療後因下列主訴就診：發燒、肌肉痛、嘔吐、咳嗽、呼吸急促、頭疼。目前用藥包括sulfamethoxazole/trimethoprim tablet。體溫38.6℃、呼吸22次/分、心跳104次/分、血壓98/64 mmHg、PO₂ 93% on room air。經中央靜脈人工血管抽血檢驗值如下：WBC 1110 cells/μL、Hb 7.1 g/dL、platelet 170 ×10³/μL、segs 20%、bands 15%。病人febrile neutropenia的危險程度為：",
    "o": [
     "低風險，病人的WBC 1110 cells/μL",
     "低風險，病人的絕對嗜中性白血球數（ANC）＞500 cells/μL",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "60歲男性，有心房纖維顫動（atrial fibrillation）、高血壓與缺血性中風病史，肝腎功能正常。病人的CHA2DS2-VASc值為：",
+   "q": "60歲男性，有心房纖維顫動（atrial fibrillation）、高血壓與缺血性中風病史，肝腎功能正常。病人的CHA₂DS₂-VASc值為：",
    "o": [
     "3",
     "4",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph5'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "有關口服P2Y12 inhibitors之敘述，下列何者正確？",
+   "q": "有關口服P2Y₁₂ inhibitors之敘述，下列何者正確？",
    "o": [
     "clopidogrel的onset of action最快",
     "ticagrelor的作用duration最長",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph5'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "王先生因酮酸血症（ketoacidosis）住院，入院時抽血檢查，Na+ 128 mmol/L，glucose 800 mg/dL，BUN 50mg/dL，其低血鈉屬於下列何種型態？",
+   "q": "王先生因酮酸血症（ketoacidosis）住院，入院時抽血檢查，Na⁺ 128 mmol/L，glucose 800 mg/dL，BUN 50mg/dL，其低血鈉屬於下列何種型態？",
    "o": [
     "等張性（isotonic）",
     "高張性（hypertonic）",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph5'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "70歲男性，因高血壓及慢性腎臟病（CKD）長期使用furosemide、valsartan與amlodipine，腎功能穩定。今發現血中K+ 5.6 mmol/L（參考值3.5～5.0），但無任何不適，心電圖正常。下列何者與其血鉀異常的關連性最低？①furosemide ②valsartan ③amlodipine ④CKD ⑤病人表示最近攝取較多水果與果汁",
+   "q": "70歲男性，因高血壓及慢性腎臟病（CKD）長期使用furosemide、valsartan與amlodipine，腎功能穩定。今發現血中K⁺ 5.6 mmol/L（參考值3.5～5.0），但無任何不適，心電圖正常。下列何者與其血鉀異常的關連性最低？①furosemide ②valsartan ③amlodipine ④CKD ⑤病人表示最近攝取較多水果與果汁",
    "o": [
     "①③",
     "④⑤",
@@ -1069,12 +1069,12 @@ window.APP_EXAM_PAPERS['pha-111-2-ph5'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "病人因軟組織肉瘤（soft tissue sarcoma）接受doxorubicin 25 mg/m2/day IV D1-D3、ifosfamide 2000 mg/m2/dayIV D1-D3治療；醫師同時處方mesna。有關mesna的劑量與用途，下列何者正確？",
+   "q": "病人因軟組織肉瘤（soft tissue sarcoma）接受doxorubicin 25 mg/m²/day IV D1-D3、ifosfamide 2000 mg/m²/dayIV D1-D3治療；醫師同時處方mesna。有關mesna的劑量與用途，下列何者正確？",
    "o": [
-    "12 mg/m2/day，以預防doxorubicin之心臟毒性",
-    "1200 mg/m2/day，以預防ifosfamide之出血性膀胱炎",
-    "1200 mg/m2/day，以預防ifosfamide之中樞神經毒性",
-    "250 mg/m2/day，以預防doxorubicin之肝毒性"
+    "12 mg/m²/day，以預防doxorubicin之心臟毒性",
+    "1200 mg/m²/day，以預防ifosfamide之出血性膀胱炎",
+    "1200 mg/m²/day，以預防ifosfamide之中樞神經毒性",
+    "250 mg/m²/day，以預防doxorubicin之肝毒性"
    ],
    "a": 1,
    "exp": "✅ (B) mesna 的硫醇基可在膀胱中與具毒性的丙烯醛結合而使其失活，用量約為 ifosfamide 的六成，正是預防出血性膀胱炎的標準做法。\n❌ (A) 預防蒽環類心臟毒性的是 dexrazoxane，且劑量遠高於此。\n❌ (C) 中樞神經毒性靠的是補充亞甲藍與充足水化，mesna 無法預防。\n❌ (D) 劑量不足且用途也不正確。\n📚 出處：化療的支持性用藥，腫瘤藥學。"
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "李女士56歲，155公分，48公斤，BSA 1.44 m2；serum creatinine 0.8 mg/dL；血球計數、肝功能指數都正常且無肝臟病史。今因晚期卵巢癌，預計每21天為一療程，IV注射paclitaxel + carboplatin；下列療程，何者最適當？[註：Calvert formula for carboplatin clearance (mL/min)＝GFR (mL/min) + 25; total carboplatin dose (mg)=AUC×carboplatin clearance]",
+   "q": "李女士56歲，155公分，48公斤，BSA 1.44 m²；serum creatinine 0.8 mg/dL；血球計數、肝功能指數都正常且無肝臟病史。今因晚期卵巢癌，預計每21天為一療程，IV注射paclitaxel + carboplatin；下列療程，何者最適當？[註：Calvert formula for carboplatin clearance (mL/min)＝GFR (mL/min) + 25; total carboplatin dose (mg)=AUC×carboplatin clearance]",
    "o": [
     "paclitaxel 115 mg IV D1，carboplatin 170 mg IV D1，8，15",
     "paclitaxel 115 mg IV D1，8，15，carboplatin 425 mg IV D1，8，15",

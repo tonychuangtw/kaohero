@@ -639,8 +639,8 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt4'] = {
    "q": "下列何者是用來表示以細胞量測病毒感染力的單位？",
    "o": [
     "PFU/mL",
-    "LD50",
-    "ID50",
+    "LD₅₀",
+    "ID₅₀",
     "colony/mL"
    ],
    "a": 0,

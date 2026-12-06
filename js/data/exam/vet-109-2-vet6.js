@@ -204,8 +204,8 @@ window.APP_EXAM_PAPERS['vet-109-2-vet6'] = {
    "o": [
     "族群中免疫的個體數量越多，族群免疫力越佳",
     "限界族群密度（critical population density）越高，疾病越易發生流行",
-    "基礎複製數（basic reproductive number；R0）越大，疾病越難從一地區撲滅",
-    "族群密度增高時，基礎複製數（basic reproductive number；R0）隨之升高"
+    "基礎複製數（basic reproductive number；R₀）越大，疾病越難從一地區撲滅",
+    "族群密度增高時，基礎複製數（basic reproductive number；R₀）隨之升高"
    ],
    "a": 1,
    "exp": "✅ (B) 限界族群密度是足以維持傳播的最低密度。在實際密度相同時，門檻愈高，愈難達到流行條件。\n❌ (A) 在同一族群中，具免疫力的個體比例增加，感染者可接觸的易感個體就減少。\n❌ (C) R₀愈大，阻斷持續傳播所需的免疫比例通常愈高。\n❌ (D) 在密度依賴型傳播下，族群愈密，能造成傳播的接觸增加，R₀可隨之上升。\n📚 出處：群體免疫、基本再生數與臨界族群密度"

@@ -35,7 +35,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
    "type": "single",
    "q": "以醋酸纖維素作為介質的血色素電泳結果，下列何種血色素離陽極最近？",
    "o": [
-    "Hb A2",
+    "Hb A₂",
     "Hb S",
     "Hb F",
     "Hb H"
@@ -61,11 +61,11 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "正常的Hb A在尚未結合O2時，會暫時與下列何者結合，使O2 與血色素之結合力下降?",
+   "q": "正常的Hb A在尚未結合O₂時，會暫時與下列何者結合，使O₂ 與血色素之結合力下降?",
    "o": [
     "2,3-DPG",
     "H+",
-    "CO2",
+    "CO₂",
     "CO"
    ],
    "a": 0,
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列何種情況不會造成hemoglobin oxygen dissociation curve的P50下降？",
+   "q": "下列何種情況不會造成hemoglobin oxygen dissociation curve的P₅₀下降？",
    "o": [
     "H+濃度增加",
     "2,3-DPG濃度減少",
@@ -415,7 +415,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "某位63歲女性病患有頭痛、耳鳴、胸痛與高血壓等症狀，其皮膚呈紫紅色發紺，CBC檢查結果發現RBC6.9×1012/L、Hb 18.2 g/dL等異常結果，則此病人最可能罹患下列何種疾病？",
+   "q": "某位63歲女性病患有頭痛、耳鳴、胸痛與高血壓等症狀，其皮膚呈紫紅色發紺，CBC檢查結果發現RBC6.9×10¹²/L、Hb 18.2 g/dL等異常結果，則此病人最可能罹患下列何種疾病？",
    "o": [
     "Myelodysplastic syndromes",
     "Refractory anemia",
@@ -717,7 +717,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
     "Anti-S",
     "Anti-Lea",
     "Anti-E",
-    "Anti-P1"
+    "Anti-P₁"
    ],
    "a": 0,
    "exp": "✅ (A) Anti-S 屬 MNS 系統，多為 IgG，可造成新生兒溶血，且其對應抗原 S 會被無花果蛋白酵素（ficin）破壞，完全符合題幹三項條件。\n❌ (B) Anti-Lea 多為 IgM，且 Lewis 抗原為組織性抗原，通常不造成新生兒溶血；與題幹 IgG、新生兒溶血不符。\n❌ (C) Anti-E 為 IgG、可致新生兒溶血，但 E 抗原屬 Rh 系統，不會被 ficin 破壞（Rh 抗原對酵素具抗性），不符。\n❌ (D) Anti-P1 多為 IgM，幾乎不造成新生兒溶血，且 P1 抗原為酵素敏感性但抗體類型不符。\n📚 出處：AABB Technical Manual；MNS 系統抗體特性與酵素處理對抗原的影響。"
@@ -784,7 +784,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
    "type": "single",
    "q": "檢測ABO血型時，下列何種情形不會出現混合凝集反應（mixed field reaction）？",
    "o": [
-    "A3亞型",
+    "A₃亞型",
     "Am亞型",
     "Aend亞型",
     "接受不同血型幹細胞移植"
@@ -894,7 +894,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "某男性貧血患者的血液檢體以毛細管離心後，量得紅血球沉積占全血總高度25%，其紅血球計數為2.2×106/mm3、血色素8.5g/dL，則其最可能為下列何種貧血？",
+   "q": "某男性貧血患者的血液檢體以毛細管離心後，量得紅血球沉積占全血總高度25%，其紅血球計數為2.2×10⁶/mm³、血色素8.5g/dL，則其最可能為下列何種貧血？",
    "o": [
     "Megaloblastic anemia",
     "Iron deficiency anemia",
@@ -924,8 +924,8 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
    "type": "single",
    "q": "人類的免疫球蛋白（immunoglobulin）在血清蛋白質電泳分析（serum protein electrophoresis）中，會出現在那一區？",
    "o": [
-    "alpha1-globulin",
-    "alpha2-globulin",
+    "alpha₁-globulin",
+    "alpha₂-globulin",
     "beta-globulin",
     "gamma-globulin"
    ],
@@ -954,7 +954,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
    "o": [
     "與寄生蟲感染相關",
     "與氣喘疾病相關",
-    "嗜酸性球增多的定義是周邊血液中，其絕對計數需 > 1000/mm3",
+    "嗜酸性球增多的定義是周邊血液中，其絕對計數需 > 1000/mm³",
     "慢性骨髓性白血病（chronic myeloid leukemia, CML）可合併嗜酸性球增多"
    ],
    "a": 2,

@@ -52,7 +52,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med6'] = {
     "epinephrine可延長lidocaine麻醉的作用時間",
     "epinephrine可增強lidocaine神經阻斷的作用",
     "epinephrine可減低lidocaine藥物全身性的吸收",
-    "epinephrine因作用於α2-adrenergic receptor，有直接止痛效果"
+    "epinephrine因作用於α₂-adrenergic receptor，有直接止痛效果"
    ],
    "a": 3,
    "exp": "✅ (D) 錯的是這一項：腎上腺素在周邊神經叢阻斷中的作用是「局部血管收縮」（α1 為主），藉此延長作用時間並減少全身吸收；α2 媒介的直接脊髓止痛效果是 clonidine 這類藥物在「椎管內」給藥時的機轉，不是腎上腺素加在臂神經叢的作用原理。\n❌ (A) 血管收縮使局部麻醉藥停留更久，作用時間延長，敘述正確。\n❌ (B) 減少沖走使神經周圍的藥物濃度提高，阻斷更完全，敘述正確。\n❌ (C) 減少全身吸收可降低局部麻醉藥全身毒性（抽搐、心律不整）的風險，也是加腎上腺素的重要目的。\n📚 出處：Miller's Anesthesia, 9th ed., Ch. Local Anesthetics；Katzung Basic & Clinical Pharmacology, 15th ed.。"
@@ -403,7 +403,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med6'] = {
    "q": "與一般均衡飲食的孕婦相較，全素（strict vegetarians）的妊娠婦女，最可能缺乏下列何種維生素？",
    "o": [
     "維生素A",
-    "維生素B12",
+    "維生素B₁₂",
     "維生素C",
     "維生素K"
    ],
@@ -414,12 +414,12 @@ window.APP_EXAM_PAPERS['doc-108-2-med6'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "以真空吸引娩出胎兒，較適合的壓力大約是多少kg/cm2？",
+   "q": "以真空吸引娩出胎兒，較適合的壓力大約是多少kg/cm²？",
    "o": [
-    "0.2 kg/cm2",
-    "0.6 kg/cm2",
-    "1.0 kg/cm2",
-    "2.0 kg/cm2"
+    "0.2 kg/cm²",
+    "0.6 kg/cm²",
+    "1.0 kg/cm²",
+    "2.0 kg/cm²"
    ],
    "a": 1,
    "exp": "✅ (B) 真空吸引的負壓一般設在 500～600 mmHg（約 0.6～0.8 kg/cm²）；壓力太低吸不住、太高則增加胎兒頭皮血腫、帽狀腱膜下出血與顱內出血的風險，並應限制牽引次數與總時間。\n❌ (A) 0.2 kg/cm² 的吸力不足以牽引胎頭。\n❌ (C) 1.0 kg/cm² 已超過建議上限。\n❌ (D) 2.0 kg/cm² 遠高於安全範圍，胎兒頭皮與顱內出血風險大增。\n📚 出處：Williams Obstetrics, 25th ed., Ch. 29 Operative Vaginal Delivery；ACOG Practice Bulletin No. 154。"
@@ -912,7 +912,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med6'] = {
    "o": [
     "黏蛋白凝固（mucin clot）佳",
     "多形核白血球之比率＜25%",
-    "白血球數目高於2000/mm3",
+    "白血球數目高於2000/mm³",
     "黏綢度（viscosity）高"
    ],
    "a": 2,

@@ -261,10 +261,10 @@ window.APP_EXAM_PAPERS['den-106-2-dent2'] = {
    "type": "single",
    "q": "當成年人之嗜中性白血球（neutrophil）數目，低於下列何者時，稱為嗜中性白血球減少症（neutropenia）？",
    "o": [
-    "4500/mm3",
-    "3500/mm3",
-    "2500/mm3",
-    "1500/mm3"
+    "4500/mm³",
+    "3500/mm³",
+    "2500/mm³",
+    "1500/mm³"
    ],
    "a": 3,
    "exp": "✅ (D) 成人的嗜中性球絕對數低於 1500/mm³ 即定義為嗜中性白血球減少症，低於 500 則為重度而有嚴重感染風險。\n❌ (A) 4500/mm³ 仍在正常範圍內。\n❌ (B) 3500/mm³ 屬正常低值。\n❌ (C) 2500/mm³ 尚未達到診斷標準。\n📚 出處：Little and Falace's Dental Management of the Medically Compromised Patient，白血球疾病章節"
@@ -684,10 +684,10 @@ window.APP_EXAM_PAPERS['den-106-2-dent2'] = {
    "type": "single",
    "q": "經由機械修磨（machined）製程而來的各種牙科陶瓷，其撓屈強度（flexural strength）大小順序，下列何者正確？",
    "o": [
-    "氧化鋯（ZrO ）＞氧化鋁（Al O ）＞長石（KAlSi O ）＞白榴石（KAlSi O ）2 2 3 3 8 2 6",
-    "氧化鋯（ZrO ）＞氧化鋁（Al O ）＞白榴石 (KAlSi O ）＞長石（KAlSi O ）2 2 3 2 6 3 8",
-    "氧化鋁（Al O ）＞氧化鋯（ZrO ）＞白榴石（KAlSi O ）＞長石（KAlSi O ）2 3 2 2 6 3 8",
-    "氧化鋁（Al O ）＞氧化鋯（ZrO ）＞長石（KAlSi O ）＞白榴石（KAlSi O ）2 3 2 3 8 2 6"
+    "氧化鋯（ZrO₂）＞氧化鋁（Al₂O₃）＞長石（KAlSi₃O₈）＞白榴石（KAlSi₂O₆）",
+    "氧化鋯（ZrO₂）＞氧化鋁（Al₂O₃）＞白榴石 (KAlSi₂O₆）＞長石（KAlSi₃O₈）",
+    "氧化鋁（Al₂O₃）＞氧化鋯（ZrO₂）＞白榴石（KAlSi₂O₆）＞長石（KAlSi₃O₈）",
+    "氧化鋁（Al₂O₃）＞氧化鋯（ZrO₂）＞長石（KAlSi₃O₈）＞白榴石（KAlSi₂O₆）"
    ],
    "a": 1,
    "exp": "✅ (B) 撓屈強度由高到低為氧化鋯（約 900 至 1200 MPa）＞氧化鋁（約 500 MPa）＞白榴石強化瓷（約 120 至 180 MPa）＞長石瓷（約 60 至 70 MPa）。\n❌ (A) 把白榴石排在長石之後，順序顛倒。\n❌ (C) 氧化鋁的強度低於氧化鋯。\n❌ (D) 同時把氧化鋁與長石的順序寫錯。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，牙科陶瓷章節"
@@ -836,7 +836,7 @@ window.APP_EXAM_PAPERS['den-106-2-dent2'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "唾液中lactoperoxidase分解H O 產生OSCN，下列何者為OSCN抑制細菌的原理？2 2",
+   "q": "唾液中lactoperoxidase分解H₂O₂產生OSCN，下列何者為OSCN抑制細菌的原理？",
    "o": [
     "抑制細胞壁合成",
     "殺死細菌",
@@ -880,8 +880,8 @@ window.APP_EXAM_PAPERS['den-106-2-dent2'] = {
    "type": "single",
    "q": "Contact dermatitis與下列何種細胞的活化有關？",
    "o": [
-    "CD4+ T-helper cell",
-    "CD8+ T-suppressor cell",
+    "CD4⁺ T-helper cell",
+    "CD8⁺ T-suppressor cell",
     "B cell",
     "plasma cell"
    ],
@@ -937,9 +937,9 @@ window.APP_EXAM_PAPERS['den-106-2-dent2'] = {
    "q": "Aspirin的退燒作用，主要是抑制下列何者之合成？",
    "o": [
     "Prostaglandin A（PGA）",
-    "Prostaglandin E （PGE ）1 1",
-    "Prostaglandin E （PGE ）2 2",
-    "Prostaglandin I （PGI ）2 2"
+    "Prostaglandin E₁（PGE₁）",
+    "Prostaglandin E₂（PGE₂）",
+    "Prostaglandin I₂（PGI₂）"
    ],
    "a": 2,
    "exp": "✅ (C) 阿斯匹靈抑制環氧化酶而阻斷下視丘前列腺素 E2 的合成，使體溫調節中樞的設定點回復正常而退燒。\n❌ (A) 前列腺素 A 不是發燒的媒介物。\n❌ (B) 前列腺素 E1 主要與血管擴張及維持動脈導管有關。\n❌ (D) 前列環素主要作用在血管與血小板。\n📚 出處：Katzung, Basic and Clinical Pharmacology，非固醇類消炎藥章節"

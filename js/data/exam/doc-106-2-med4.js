@@ -375,7 +375,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med4'] = {
     "蕁麻疹急性發作時，類固醇是首選藥物",
     "重複暴露特定過敏原引起的反覆急性蕁麻疹（recurrent acute urticaria with repeated exposures to a specific agent）亦屬慢性蕁麻疹",
     "慢性蕁麻疹的病人大部分可以用抽血來找到過敏原",
-    "慢性蕁麻疹病人的治療藥物以H1 antihistamines為主，如病人反應效果不好，可以在該藥品許可範圍內加大 劑量"
+    "慢性蕁麻疹病人的治療藥物以H₁ antihistamines為主，如病人反應效果不好，可以在該藥品許可範圍內加大 劑量"
    ],
    "a": 3,
    "exp": "✅ (D) 慢性蕁麻疹的第一線用藥是第二代非鎮靜性 H1 抗組織胺；若標準劑量效果不佳，指引允許在許可範圍內「加大到最高四倍劑量」再考慮其他藥物。\n❌ (A) 急性蕁麻疹的首選仍是抗組織胺，類固醇只在嚴重或伴血管性水腫時短期使用。\n❌ (B) 反覆暴露特定過敏原造成的間歇性發作屬「反覆急性」蕁麻疹，不算慢性（慢性的定義是症狀幾乎每天出現、持續超過六週）。\n❌ (C) 慢性蕁麻疹絕大多數找不到外來過敏原（多為自發性或自體免疫），常規抽血過敏原檢測價值極低。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Urticaria and Angioedema；EAACI/GA²LEN Urticaria Guideline。"
@@ -740,7 +740,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med4'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列何者與APOE基因的ε4多型性 （Polymorphism）關係最為密切？",
+   "q": "下列何者與APOE基因的ε₄多型性 （Polymorphism）關係最為密切？",
    "o": [
     "巴金森失智症（Parkinson disease dementia）",
     "額顳葉失智症（frontotemporal dementia）",

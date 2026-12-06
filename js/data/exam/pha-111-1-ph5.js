@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph5'] = {
    "type": "single",
    "q": "有關抗腫瘤藥品不良反應處置之敘述，下列何者錯誤？",
    "o": [
-    "paclitaxel治療前使用antihistamine、H2 antagonist、corticosteroid仍有過敏，可考慮等劑量替換為albumin-bound paclitaxel",
+    "paclitaxel治療前使用antihistamine、H₂ antagonist、corticosteroid仍有過敏，可考慮等劑量替換為albumin-bound paclitaxel",
     "cetuximab給藥前應以diphenhydramine預防過敏與輸注反應，且第一次治療應緩慢給藥",
     "可用atropine預防irinotecan造成急性腹瀉",
     "olanzapine可用於化療止吐"
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph5'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "65歲王太太有慢性腎臟疾病，門診檢驗數值：serum creatinine 4.2 mg/dL、albumin 4.0 g/dL、AST 40 U/L、ALT 39 U/L、WBC 6300 cells/mm3 with segs 50%、RBC 3.1×105 cells/mm3、Hgb 7.2 g/dL、Hct 24%、MCV 91fL、platelet 280,000 cells/mm3、ferritin 330 ng/mL。王太太的情況最符合下列何者？",
+   "q": "65歲王太太有慢性腎臟疾病，門診檢驗數值：serum creatinine 4.2 mg/dL、albumin 4.0 g/dL、AST 40 U/L、ALT 39 U/L、WBC 6300 cells/mm³ with segs 50%、RBC 3.1×10⁵ cells/mm³、Hgb 7.2 g/dL、Hct 24%、MCV 91fL、platelet 280,000 cells/mm³、ferritin 330 ng/mL。王太太的情況最符合下列何者？",
    "o": [
     "anemia",
     "neutropenia",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph5'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "25歲氣喘病人未使用控制型氣喘藥品，每週約有3天的日間症狀，每月約有4次夜間因氣喘醒來；每週使用約3次緩解型藥品，每次只需1個劑量，氣喘對病人日常生活影響不大。肺功能測試結果：用力呼氣一秒量（FEV1）85%；用力呼氣一秒率（FEV1/FVC）83%。其氣喘嚴重度為何？",
+   "q": "25歲氣喘病人未使用控制型氣喘藥品，每週約有3天的日間症狀，每月約有4次夜間因氣喘醒來；每週使用約3次緩解型藥品，每次只需1個劑量，氣喘對病人日常生活影響不大。肺功能測試結果：用力呼氣一秒量（FEV₁）85%；用力呼氣一秒率（FEV₁/FVC）83%。其氣喘嚴重度為何？",
    "o": [
     "間歇型",
     "輕度持續型",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph5'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "承上題，如要開始吸入劑治療，下列何者正確？[註：short-acting β2-agonist（SABA）; long-acting β2-agonist（LABA）; inhaled corticosteroid（ICS）]",
+   "q": "承上題，如要開始吸入劑治療，下列何者正確？[註：short-acting β₂-agonist（SABA）; long-acting β₂-agonist（LABA）; inhaled corticosteroid（ICS）]",
    "o": [
     "僅在需要時使用SABA",
     "固定使用低劑量ICS及需要時使用SABA或低劑量ICS/formoterol",
@@ -497,7 +497,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph5'] = {
    "type": "single",
    "q": "針對高血壓病人的諮詢，下列建議何者最不適當？",
    "o": [
-    "超重者應將BMI控制在＜25 kg/m2",
+    "超重者應將BMI控制在＜25 kg/m²",
     "感冒時可服用普拿疼伏冒加強錠®，因為不含NSAIDs，比較安全",
     "每日NaCl攝取量應＜3.8 g",
     "應採DASH-type飲食"
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph5'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "代謝性酸中毒，當HCO -＝14 mEq/L時，其血中代償的PaCO 最可能為下列何者？3 2",
+   "q": "代謝性酸中毒，當HCO₃⁻＝14 mEq/L時，其血中代償的PaCO₂最可能為下列何者？",
    "o": [
     "14 mmHg",
     "21 mmHg",
@@ -695,7 +695,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph5'] = {
    "o": [
     "可給與insulin來促進血鉀的再分布，以降低血鉀濃度",
     "可給與含鈣溶液來降低血鉀濃度",
-    "若為酸血症導致的高血鉀，可使用NaHCO3",
+    "若為酸血症導致的高血鉀，可使用NaHCO₃",
     "若有高血鉀導致的心律不整，應立即進行血液透析"
    ],
    "a": 1,

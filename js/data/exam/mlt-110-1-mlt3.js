@@ -35,10 +35,10 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt3'] = {
    "type": "single",
    "q": "兩個胺基酸結合形成一個雙肽過程中將脫去一個什麼分子？",
    "o": [
-    "CO2",
-    "NH3",
+    "CO₂",
+    "NH₃",
     "CO",
-    "H2O"
+    "H₂O"
    ],
    "a": 3,
    "exp": "✅ (D) 雙肽形成時，一個胺基酸的α-羧基與另一個的α-胺基脫水縮合成肽鍵，同時脫去一分子水（H2O）。\n❌ (A) CO2 並非肽鍵形成時的脫去物，而是脫羧反應的產物。\n❌ (B) NH3 是胺基酸氧化脫胺或脫醯胺反應的產物，非肽鍵生成所釋放。\n❌ (C) CO 為一氧化碳，胜肽合成不會產生。\n📚 出處：Lehninger《Principles of Biochemistry》胺基酸與胜肽「肽鍵形成（脫水縮合）」"
@@ -189,10 +189,10 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt3'] = {
    "type": "single",
    "q": "下列那一種甲狀腺激素具有最高的生理活性？",
    "o": [
-    "游離型三碘甲狀腺素（FT3）",
+    "游離型三碘甲狀腺素（FT₃）",
     "二碘酪胺酸（Diiodotyrosine）",
-    "反三碘甲狀腺素（rT3）",
-    "游離型甲狀腺素（FT4）"
+    "反三碘甲狀腺素（rT₃）",
+    "游離型甲狀腺素（FT₄）"
    ],
    "a": 0,
    "exp": "✅ (A) 游離型三碘甲狀腺素（FT3）為未與蛋白結合、可進入細胞與核受體作用的形式，其對受體的親和力及代謝效力約為 T4 的數倍，生理活性最高。\n❌ (B) 二碘酪胺酸（DIT）為甲狀腺素合成之中間產物，本身不具明顯激素活性。\n❌ (C) 反三碘甲狀腺素（rT3）為 T4 的失活代謝物，生理活性極低。\n❌ (D) FT4 雖為主要分泌形式，需在周邊轉成 T3 才發揮最大活性，本身活性低於 T3。\n📚 出處：臨床生化學內分泌章節「甲狀腺激素活性比較（T3＞T4，rT3 無活性）」"
@@ -231,7 +231,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt3'] = {
    "type": "single",
    "q": "下列何種維生素是flavin mononucleotide（FMN）及flavin adenine dinucleotide（FAD）的主要成分？",
    "o": [
-    "Vitamin B2",
+    "Vitamin B₂",
     "Vitamin B1",
     "Vitamin B3",
     "Vitamin B6"
@@ -401,7 +401,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt3'] = {
    "o": [
     "Cystatin C",
     "Albumin",
-    "β2-Microglobulin",
+    "β₂-Microglobulin",
     "Myoglobin"
    ],
    "a": 0,
@@ -429,7 +429,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt3'] = {
    "o": [
     "Ceruloplasmin",
     "Transthyretin",
-    "α1-Acid glycoprotein",
+    "α₁-Acid glycoprotein",
     "Haptoglobin"
    ],
    "a": 1,
@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt3'] = {
    "type": "single",
    "q": "下列何種酵素來自Neutrophils，且可作為心血管風險指標？",
    "o": [
-    "Phospholipase A2（PLA2）",
+    "Phospholipase A₂（PLA₂）",
     "Glycogen phosphorylase BB（GP-BB）",
     "Soluble CD40 ligand（sCD40L）",
     "Myeloperoxidase（MPO）"
@@ -766,7 +766,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt3'] = {
     "Creatine kinase-BB (CK-BB)",
     "Cardiac troponins T (cTnT)",
     "High-sensitivity C-reactive protein (hsCRP)",
-    "Lipoprotein-associated Phospholipase A2 (Lp-PLA2)"
+    "Lipoprotein-associated Phospholipase A2 (Lp-PLA₂)"
    ],
    "a": 0,
    "exp": "✅ (A) CK-BB主要存在腦組織，心肌含量極少，對心肌損傷不具特異性，不適合作為心肌傷害標誌。\n❌ (B) cTnT對心肌損傷具高特異性與敏感性，為首選標誌。\n❌ (C) hsCRP反映發炎與心血管風險，可輔助評估。\n❌ (D) Lp-PLA2為血管發炎與心血管風險指標。\n📚 出處：臨床生化學「心肌損傷生物標誌」章節（cTn為首選，CK-BB不適用）"
@@ -777,9 +777,9 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt3'] = {
    "type": "single",
    "q": "下列何種分子製造時，不以酪胺酸（Tyrosine）為前驅物（Precursor）？",
    "o": [
-    "Thyroxine（T4）",
+    "Thyroxine（T₄）",
     "Epinephrine",
-    "Reverse triiodothyronine（rT3）",
+    "Reverse triiodothyronine（rT₃）",
     "Melatonin"
    ],
    "a": 3,
@@ -820,9 +820,9 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt3'] = {
    "q": "甲狀腺分泌的激素中，不包括下列何者？",
    "o": [
     "Parathyroid hormone（PTH）",
-    "Thyroxine（T4）",
+    "Thyroxine（T₄）",
     "抑鈣素（Calcitonin）",
-    "Triiodothyronine（T3）"
+    "Triiodothyronine（T₃）"
    ],
    "a": 0,
    "exp": "✅ (A) Parathyroid hormone由副甲狀腺分泌，並非甲狀腺所分泌。\n❌ (B) T4由甲狀腺濾泡細胞合成並分泌。\n❌ (C) Calcitonin由甲狀腺濾泡旁C細胞分泌。\n❌ (D) T3亦由甲狀腺分泌（部分由T4周邊轉換而來）。\n📚 出處：臨床生化學「甲狀腺荷爾蒙與副甲狀腺荷爾蒙」章節"
@@ -847,10 +847,10 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt3'] = {
    "type": "single",
    "q": "下列何者數據最可能為原發性甲狀腺功能亢進症（Primary hyperthyroidism）？",
    "o": [
-    "TSH上升，T3下降，T4下降",
-    "TSH上升，T3上升，T4上升",
-    "TSH下降，T3上升，T4上升",
-    "TSH下降，T3下降，T4上升"
+    "TSH上升，T₃下降，T₄下降",
+    "TSH上升，T₃上升，T₄上升",
+    "TSH下降，T₃上升，T₄上升",
+    "TSH下降，T₃下降，T₄上升"
    ],
    "a": 2,
    "exp": "✅ (C) 原發性甲狀腺功能亢進時甲狀腺素T3、T4過多，經負回饋抑制腦下垂體，使TSH下降，故呈TSH低、T3/T4高的典型組合。\n❌ (A) TSH上升、T3下降、T4下降為原發性甲狀腺功能低下的表現。\n❌ (B) TSH與T3、T4同時上升見於TSH腺瘤或甲狀腺激素抵抗症，非原發性亢進。\n❌ (D) TSH下降而T3下降、T4上升組合不一致，不符典型原發性亢進。\n📚 出處：臨床生化學「甲狀腺功能檢查與疾病判讀」章節"
@@ -891,8 +891,8 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt3'] = {
    "o": [
     "自由型PSA",
     "自由型及複合型PSA",
-    "PSA complexed with α1-antichymotrypsin",
-    "PSA complexed with α2-macroglobulin"
+    "PSA complexed with α₁-antichymotrypsin",
+    "PSA complexed with α₂-macroglobulin"
    ],
    "a": 1,
    "exp": "✅ (B) Hybritech PSA 免疫測定法同時測定自由型 PSA 與與 α1-antichymotrypsin 結合之複合型 PSA（即 total PSA），臨床上以 total PSA 評估攝護腺癌。\n❌ (A) 自由型 PSA 只佔 total PSA 一部分，單測自由型無法完整反映。\n❌ (C) 複合型 PSA 只是 total PSA 的一部分，並非本法的主要測定對象。\n❌ (D) PSA 與 α2-macroglobulin 結合後抗原決定位被遮蔽，免疫法測不到。\n📚 出處：臨床生化學「腫瘤標記 PSA」章節"
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt3'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "血液氣體分析儀中，PO2 electrode 是測定下列何者之變化？",
+   "q": "血液氣體分析儀中，PO₂ electrode 是測定下列何者之變化？",
    "o": [
     "電流",
     "滲透壓",
@@ -945,10 +945,10 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt3'] = {
    "type": "single",
    "q": "何種形式之Vitamin D對腸道吸收鈣質之功能最顯著？",
    "o": [
-    "Vitamin D3",
-    "25-Hydroxyvitamin D3 [25(OH)D3]",
-    "24,25-Dihydroxyvitamin D3 [24,25(OH)2D3]",
-    "1,25-Dihydroxyvitamin D3 [1,25(OH)2D3]"
+    "Vitamin D₃",
+    "25-Hydroxyvitamin D₃ [25(OH)D₃]",
+    "24,25-Dihydroxyvitamin D₃ [24,25(OH)₂D₃]",
+    "1,25-Dihydroxyvitamin D₃ [1,25(OH)₂D₃]"
    ],
    "a": 3,
    "exp": "✅ (D) 1,25-Dihydroxyvitamin D3 為活性型式，可促進腸道吸收鈣質及骨骼礦化，功能最顯著。\n❌ (A) Vitamin D3 為未活化前驅物，須經肝、腎羥化才具活性。\n❌ (B) 25(OH)D3 是體內主要儲存型式，活性遠低於 1,25(OH)2D3。\n❌ (C) 24,25(OH)2D3 活性低，多與鈣恆定調節的失活途徑有關。\n📚 出處：臨床生化學「維生素與礦物質代謝」章節"
@@ -1015,10 +1015,10 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt3'] = {
    "type": "single",
    "q": "代謝性酸中毒的代償作用，會產生下列何種狀況？",
    "o": [
-    "呼吸急促，使PCO2下降",
-    "呼吸急促，使PCO2上升",
-    "呼吸緩慢，使PCO2上升",
-    "呼吸緩慢，使PCO2下降"
+    "呼吸急促，使PCO₂下降",
+    "呼吸急促，使PCO₂上升",
+    "呼吸緩慢，使PCO₂上升",
+    "呼吸緩慢，使PCO₂下降"
    ],
    "a": 0,
    "exp": "✅ (A) 代謝性酸中毒時，呼吸中樞受刺激使呼吸加快加深（Kussmaul 呼吸），排出 CO2 使 PCO2 下降以代償。\n❌ (B) 代償方向為排出 CO2，PCO2 應下降而非上升。\n❌ (C) 呼吸緩慢使 CO2 滯留，會加重酸中毒，非代償。\n❌ (D) 呼吸緩慢不會使 PCO2 下降，邏輯矛盾。\n📚 出處：臨床生化學「酸鹼平衡」章節，代謝性酸中毒呼吸代償"
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt3'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "不同形態汞（Hg）的毒性大小，由高至低排列：①一價汞（Hg+） ②雙甲基汞（(CH3)2Hg） ③還原汞（Hg0）",
+   "q": "不同形態汞（Hg）的毒性大小，由高至低排列：①一價汞（Hg⁺） ②雙甲基汞（(CH₃)₂Hg） ③還原汞（Hg⁰）",
    "o": [
     "①②③",
     "②①③",

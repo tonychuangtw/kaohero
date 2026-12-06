@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['vet-104-2-vet1'] = {
    "type": "single",
    "q": "下列何者不是血管內皮細胞所分泌之抗止血作用因子？",
    "o": [
-    "prostacyclin（PGI2）",
+    "prostacyclin（PGI₂）",
     "tissue factor pathway inhibitor（TFPI）",
     "von Willebrand’s factor",
     "tissue plasminogen activator（tPA）"
@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['vet-104-2-vet1'] = {
    "q": "缺乏下列何種維生素會導致豬之心肌壞死？",
    "o": [
     "維生素E",
-    "維生素B2",
+    "維生素B₂",
     "維生素A",
     "維生素C"
    ],

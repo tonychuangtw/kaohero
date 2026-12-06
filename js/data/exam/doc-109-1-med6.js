@@ -33,12 +33,12 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Pulse oximetry（SpO2）為最普遍的生理監測，關於pulse oximetry的敘述，下列何者正確？",
+   "q": "Pulse oximetry（SpO₂）為最普遍的生理監測，關於pulse oximetry的敘述，下列何者正確？",
    "o": [
-    "SpO2可以提供一個連續性、非侵入性的監測，且不受指甲顏色的影響",
-    "SpO2主要靠oxyhemoglobin（O2Hb）和deoxyhemoglobin（deO2Hb）在紅光（波長660nm）與遠紅外線 infrared（波長940nm）的吸收不同而區分",
-    "一氧化碳中毒時Carboxyhemoglobin（COHb）會使SpO2的數值低於SaO2，造成誤判",
-    "SpO2是預測SaO2的方法，SpO2大於90%時，代表組織一定無缺氧狀況"
+    "SpO₂可以提供一個連續性、非侵入性的監測，且不受指甲顏色的影響",
+    "SpO₂主要靠oxyhemoglobin（O₂Hb）和deoxyhemoglobin（deO₂Hb）在紅光（波長660nm）與遠紅外線 infrared（波長940nm）的吸收不同而區分",
+    "一氧化碳中毒時Carboxyhemoglobin（COHb）會使SpO₂的數值低於SaO₂，造成誤判",
+    "SpO₂是預測SaO₂的方法，SpO₂大於90%時，代表組織一定無缺氧狀況"
    ],
    "a": 1,
    "exp": "✅ (B) 脈搏血氧監測的原理就是氧合血紅素與去氧血紅素對「660 nm 紅光」與「940 nm 紅外光」的吸收比不同，再取搏動性（動脈）成分計算飽和度。\n❌ (A) 指甲油（尤其藍、綠、黑）、指甲染色、色素沉著與人工指甲都會干擾讀值。\n❌ (C) 一氧化碳中毒時碳氧血紅素對 660 nm 的吸收與氧合血紅素相近，儀器會把它「當成」氧合血紅素，使 SpO₂ 假性「偏高」而不是偏低，這正是它危險的地方。\n❌ (D) SpO₂ 只反映動脈血的血氧飽和度；貧血、低心輸出量或組織灌流不良時，SpO₂ 正常仍可能組織缺氧。\n📚 出處：Miller's Anesthesia, 9th ed., Ch. Monitoring（Pulse oximetry）。"
@@ -135,8 +135,8 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "o": [
     "潮氣容積（tidal volume）＞5 mL/kg，肺活量（vital capacity）＞10 mL/kg",
     "淺快呼吸指標（rapid shallow breathing index）＞105",
-    "最大吸氣壓力（maximal inspiratory pressure）＜-25 cmH2O",
-    "給與FiO2 40～50%且吐氣末正壓（positive end expiratory pressure）＜5 cmH2O時，測得動脈血氧飽和度 （SaO2）＞90%"
+    "最大吸氣壓力（maximal inspiratory pressure）＜-25 cmH₂O",
+    "給與FiO₂ 40～50%且吐氣末正壓（positive end expiratory pressure）＜5 cmH₂O時，測得動脈血氧飽和度 （SaO₂）＞90%"
    ],
    "a": 1,
    "exp": "✅ (B) 淺快呼吸指標（呼吸次數÷潮氣容積，以公升計）大於 105 代表呼吸淺而快、呼吸肌無法負荷，是脫離失敗最強的預測因子；小於 105 才適合嘗試拔管。\n❌ (A) 潮氣容積＞5 mL/kg 且肺活量＞10 mL/kg，屬於支持拔管的數據。\n❌ (C) 最大吸氣壓力比 −25 cmH₂O 更負（例如 −30），代表吸氣肌力足夠，是有利條件。\n❌ (D) 在 FiO₂ 40～50%、吐氣末正壓小於 5 cmH₂O 的低支持條件下仍維持血氧飽和度大於 90%，代表氧合良好。\n📚 出處：Yang KL, Tobin MJ. A prospective study of indexes predicting the outcome of trials of weaning from mechanical ventilation, N Engl J Med, 1991；Miller's Anesthesia, 9th ed.。"
@@ -952,10 +952,10 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "type": "single",
    "q": "婦女懷孕時補充攝取以下那一種維生素，已被証實可有效降低生下的小孩罹患神經管缺損（neural tube defects）之機率？",
    "o": [
-    "維生素 B1（thiamine）",
-    "維生素 B6（pyridoxine）",
-    "維生素 B9（folic acid）",
-    "維生素 B12（cobalamin）"
+    "維生素 B₁（thiamine）",
+    "維生素 B₆（pyridoxine）",
+    "維生素 B₉（folic acid）",
+    "維生素 B₁₂（cobalamin）"
    ],
    "a": 2,
    "exp": "✅ (C) 葉酸（維生素 B9）是唯一經隨機試驗證實能降低神經管缺損的營養補充：建議所有育齡女性每日補充 0.4 mg，曾生育神經管缺損胎兒者提高到 4 mg，且必須在「受孕前」就開始（神經管在受孕後第 28 天即閉合）。\n❌ (A) 維生素 B1 缺乏造成腳氣病與 Wernicke 腦病變，與神經管缺損無關。\n❌ (B) 維生素 B6 用於孕吐治療，不預防神經管缺損。\n❌ (D) 維生素 B12 缺乏雖與葉酸代謝相關且可能增加風險，但預防效果的實證來自葉酸。\n📚 出處：Williams Obstetrics, 25th ed., Ch. 9 Prenatal Care；USPSTF Recommendation Statement, Folic Acid Supplementation to Prevent Neural Tube Defects（2017）。"

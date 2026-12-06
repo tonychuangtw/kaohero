@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['nut-115-2-nut2'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "長期每日攝取超過200毫克的維生素B 6，可能會發生下列何種問題？",
+   "q": "長期每日攝取超過200毫克的維生素B₆，可能會發生下列何種問題？",
    "o": [
     "腕隧道症候群（carpal tunnel syndrome）",
     "高同半胱胺酸血症（hyperhomocysteinemia）",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['nut-115-2-nut2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "40歲健康女性攝取360毫克的色胺酸以及10毫克的維生素B 3，相當於攝取多少菸鹼素當量（niacinequivalent）？此攝取量是否符合最新版「國人膳食營養素參考攝取量」該年齡層膳食維生素B 3的建議攝取量？",
+   "q": "40歲健康女性攝取360毫克的色胺酸以及10毫克的維生素B₃，相當於攝取多少菸鹼素當量（niacinequivalent）？此攝取量是否符合最新版「國人膳食營養素參考攝取量」該年齡層膳食維生素B₃的建議攝取量？",
    "o": [
     "70毫克、符合",
     "70毫克、不符合",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['nut-115-2-nut2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "有關維生素B 12的敘述，下列何者錯誤？",
+   "q": "有關維生素B₁₂的敘述，下列何者錯誤？",
    "o": [
     "分子結構中含有四個吡咯環以及鈷",
     "需與intrinsic factor結合才能被吸收",
@@ -481,12 +481,12 @@ window.APP_EXAM_PAPERS['nut-115-2-nut2'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "維生素B 6在肝臟代謝形成磷酸吡哆醛的過程中，需要何種維生素以輔酶型式參與？",
+   "q": "維生素B₆在肝臟代謝形成磷酸吡哆醛的過程中，需要何種維生素以輔酶型式參與？",
    "o": [
-    "維生素B 1、硫胺單磷酸（TMP）",
-    "維生素B 2、核黃素單核苷酸（FMN）",
-    "維生素B 3、菸鹼醯胺腺嘌呤雙核苷酸（NAD）",
-    "維生素B 9、四氫葉酸（THF）"
+    "維生素B₁、硫胺單磷酸（TMP）",
+    "維生素B₂、核黃素單核苷酸（FMN）",
+    "維生素B₃、菸鹼醯胺腺嘌呤雙核苷酸（NAD）",
+    "維生素B₉、四氫葉酸（THF）"
    ],
    "a": 1,
    "exp": "✅ (B) 吡哆醇在肝臟由吡哆醇激酶磷酸化後，需以 FMN（維生素B2衍生的輔酶）作為輔因子氧化成磷酸吡哆醛（PLP）。\n❌ (A) TMP 為維生素B1衍生物，不參與此氧化步驟。\n❌ (C) NAD 雖為氧化還原輔酶，但吡哆醇氧化成 PLP 主要依賴 FMN。\n❌ (D) THF 為葉酸輔酶，與維生素B6代謝無關。\n📚 出處：維生素B6代謝──FMN 依賴之吡哆醇氧化為 PLP 步驟。"
@@ -639,7 +639,7 @@ window.APP_EXAM_PAPERS['nut-115-2-nut2'] = {
    "o": [
     "制酸劑會影響鈣及鐵的吸收",
     "利尿劑會增加鈉、鎂及鉀從尿液流失",
-    "isoniazid會抑制vitamin B 6的活性",
+    "isoniazid會抑制vitamin B₆的活性",
     "服用warfarin時，要增加vitamin K之攝取量"
    ],
    "a": 3,
@@ -651,10 +651,10 @@ window.APP_EXAM_PAPERS['nut-115-2-nut2'] = {
    "type": "single",
    "q": "Atrophic gastritis是導致那一種營養素缺乏的重要原因？",
    "o": [
-    "vitamin B 2",
-    "vitamin B 6",
-    "vitamin B 9",
-    "vitamin B 12"
+    "vitamin B₂",
+    "vitamin B₆",
+    "vitamin B₉",
+    "vitamin B₁₂"
    ],
    "a": 3,
    "exp": "✅ (D) 萎縮性胃炎使胃壁細胞受損、內在因子分泌減少，vitamin B12無法被吸收而缺乏，故選D。\n❌ (A) vitamin B2吸收主要在小腸，且有多重轉運機制，非萎縮性胃炎的主要缺乏原因。\n❌ (B) vitamin B6為水溶性，吸收不依賴內在因子。\n❌ (C) vitamin B9（folate）吸收於小腸，與內在因子無關。\n📚 出處：Mahan《Krause's Food and the Nutrition Care Process》維生素B12吸收與萎缩性胃炎章節。"

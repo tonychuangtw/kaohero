@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad3'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "CTDIvol為18.0 mGy，劑量長度的乘積（dose-length product）為60 mGy-cm，有效劑量（effective dose）為0.186 mSv，則有效劑量轉換因子為多少mSv．mGy-1．cm-1？",
+   "q": "CTDIvol為18.0 mGy，劑量長度的乘積（dose-length product）為60 mGy-cm，有效劑量（effective dose）為0.186 mSv，則有效劑量轉換因子為多少mSv．mGy⁻¹．cm⁻¹？",
    "o": [
     "0.0103",
     "0.0031",
@@ -867,7 +867,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad3'] = {
     "intrinsic uniformity的值恆等於extrinsic uniformity",
     "執行intrinsic uniformity品管程序時，須掛上collimator方可測定",
     "執行intrinsic uniformity品管程序時，點射源強度沒有限制",
-    "intrinsic uniformity品管程序執行時，點射源大多採用99mTc"
+    "intrinsic uniformity品管程序執行時，點射源大多採用⁹⁹ᵐTc"
    ],
    "a": 3,
    "exp": "✅ (D) 加馬攝影機固有均勻度測試常用鎝-99m點射源，將其放在足夠遠處，使裸露晶體表面近似受到均勻照射。\n❌ (A) 系統均勻度另含準直儀的影響，數值未必等於固有均勻度。\n❌ (B) 測固有均勻度須卸下準直儀，以單獨評估偵檢器。\n❌ (C) 射源強度要使計數率落在測試規範範圍，避免死時間等效應干擾。\n📚 出處：加馬攝影機固有與系統泛源均勻度測試"

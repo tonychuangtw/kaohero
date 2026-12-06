@@ -649,9 +649,9 @@ window.APP_EXAM_PAPERS['aud-115-2-aud1'] = {
    "type": "single",
    "q": "下列關於耳蝸非線性的敘述，何者正確？",
    "o": [
-    "summation tone（f 1＋f 2）音量較小，不易被察覺",
-    "根據Plomp於1995年的研究，difference tone（f 1－f 2）需要primary tones大於15～20 dB SL，才能被察覺",
-    "cubic difference tone（2f 1－f 2）需要primary tones大於50 dB SL，才能被察覺",
+    "summation tone（f₁＋f₂）音量較小，不易被察覺",
+    "根據Plomp於1995年的研究，difference tone（f₁－f₂）需要primary tones大於15～20 dB SL，才能被察覺",
+    "cubic difference tone（2f₁－f₂）需要primary tones大於50 dB SL，才能被察覺",
     "TEOAE與DPOAE的測量皆和cubic difference tone相關"
    ],
    "a": 0,
@@ -705,8 +705,8 @@ window.APP_EXAM_PAPERS['aud-115-2-aud1'] = {
    "type": "single",
    "q": "有關變頻耳聲傳射（distortion product otoacoustic emission, DPOAE）之特點，何者錯誤？",
    "o": [
-    "其使用之兩個刺激音（f 1 and f 2）為純音",
-    "臨床上常用之DPOAE，其頻率係2f 2－f 1",
+    "其使用之兩個刺激音（f₁ and f₂）為純音",
+    "臨床上常用之DPOAE，其頻率係2f₂－f₁",
     "可應用於嬰幼兒之聽力篩檢",
     "具有頻率專一性"
    ],

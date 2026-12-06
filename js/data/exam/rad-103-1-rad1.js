@@ -686,7 +686,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "一個血紅蛋白（hemoglobin）分子，具有幾個亞鐵離子（Fe2+）？",
+   "q": "一個血紅蛋白（hemoglobin）分子，具有幾個亞鐵離子（Fe²⁺）？",
    "o": [
     "1",
     "2",

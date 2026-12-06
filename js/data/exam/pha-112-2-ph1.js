@@ -192,7 +192,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph1'] = {
     "抑制免疫反應（immunosuppression）",
     "增加糖質新生（gluconeogenesis）",
     "降低肝醣合成（glycogen synthesis）",
-    "增加鈉離子再吸收（Na+ reabsorption）"
+    "增加鈉離子再吸收（Na⁺ reabsorption）"
    ],
    "a": 2,
    "exp": "✅ (C) 糖皮質素的代謝作用是提高血糖並促進肝臟把葡萄糖轉存為肝醣，因此肝醣合成是「增加」而非降低。\n❌ (A) 抑制免疫與發炎反應是其最主要的藥理作用。\n❌ (B) 促進糖質新生正是它使血糖上升的機轉之一。\n❌ (D) 即使 dexamethasone 的礦物皮質素活性極低，類固醇整體仍具增加鈉再吸收的作用傾向。\n📚 出處：糖皮質素的藥理作用，藥理學。"
@@ -287,10 +287,10 @@ window.APP_EXAM_PAPERS['pha-112-2-ph1'] = {
    "type": "single",
    "q": "有關保鉀型利尿劑amiloride於腎小管中之作用機制，下列敘述何者正確？",
    "o": [
-    "抑制遠曲小管（distal convoluted tubule）中Na+/Cl- cotransporter",
+    "抑制遠曲小管（distal convoluted tubule）中Na⁺/Cl⁻ cotransporter",
     "抑制近曲小管（proximal convoluted tubule）中aldosterone receptor",
-    "抑制集尿管（collecting duct）中Na+ channel",
-    "抑制亨利氏環（loop of Henle）中Na+/K+/2Cl- cotransporter"
+    "抑制集尿管（collecting duct）中Na⁺ channel",
+    "抑制亨利氏環（loop of Henle）中Na⁺/K⁺/2Cl⁻ cotransporter"
    ],
    "a": 2,
    "exp": "✅ (C) amiloride 直接阻斷集尿管主細胞管腔側的上皮鈉離子通道，鈉不再被再吸收，管腔內負電位消失而使鉀的分泌減少，因此屬留鉀利尿劑。\n❌ (A) 抑制遠曲小管鈉氯共同運輸體的是 thiazide 類。\n❌ (B) 醛固酮受體位於集尿管細胞內，且拮抗它的是 spironolactone。\n❌ (D) 抑制亨利氏環鈉鉀二氯共同運輸體的是 furosemide 這類藥物。\n📚 出處：留鉀利尿劑的作用位置，藥理學。"
@@ -429,7 +429,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph1'] = {
    "o": [
     "benztropine因拮抗muscarinic受體，可以治療帕金森氏症（Parkinson disease）",
     "tetrabenazine因減少dopamine濃度，可以治療亨汀頓氏舞蹈症（Huntington disease）",
-    "metoprolol是β1 adrenergic antagonist，可以治療顫抖（tremor）",
+    "metoprolol是β₁ adrenergic antagonist，可以治療顫抖（tremor）",
     "donepezil抑制cholinesterase，可以治療阿茲海默症（Alzheimer disease）"
    ],
    "a": 2,
@@ -680,7 +680,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph1'] = {
    "q": "下列有關tizanidine之敘述，何者錯誤？",
    "o": [
     "具2-aminoimidazoline之結構",
-    "為中樞性之α2受體致效劑",
+    "為中樞性之α₂受體致效劑",
     "其pKa約為7.4，於正常生理pH值下，其解離度約為50%",
     "臨床上用於治療高血壓"
    ],
@@ -726,7 +726,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph1'] = {
     "GABAA受體",
     "nicotinic乙醯膽鹼受體",
     "MAOB受體",
-    "5-HT3受體"
+    "5-HT₃受體"
    ],
    "a": 0,
    "exp": "✅ (A) 鹵烷類吸入性麻醉劑主要正向調節 GABA-A 受體，增強氯離子內流而使神經元過極化，這是其產生全身麻醉的主要分子基礎。\n❌ (B) 尼古丁性乙醯膽鹼受體反而是被它們抑制，且不是主要標的。\n❌ (C) 單胺氧化酶 B 是酵素而非受體，與麻醉作用無關。\n❌ (D) 5-HT3 受體與止吐有關，不是麻醉劑的作用標的。\n📚 出處：吸入性麻醉劑的分子標的，藥物化學。"
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph1'] = {
     "C4位的苯環與1,4-DHP環互成垂直為佳",
     "1,4-DHP在體內代謝成pyridine結構後，才具鈣離子阻斷活性",
     "X取代基通常位在苯環的C4'位置",
-    "R2與R3須為相同的烷基"
+    "R₂與R₃須為相同的烷基"
    ],
    "a": 0,
    "exp": "✅ (A) 1,4-二氫吡啶類的活性構形要求 C4 位的芳香環與二氫吡啶環近乎垂直，這個立體排列才能同時嵌入通道上的兩個結合區。\n❌ (B) 恰好相反：二氫吡啶環一旦被氧化成吡啶環即失去阻斷活性，這也是這類藥物怕光的原因。\n❌ (C) 苯環上的取代基以鄰位或間位活性最佳，對位取代反而使活性明顯下降。\n❌ (D) 兩個酯基取代不同時分子產生手性中心，兩鏡像體活性有別，並非必須相同。\n📚 出處：二氫吡啶類鈣離子通道阻斷劑的構效關係，藥物化學。",

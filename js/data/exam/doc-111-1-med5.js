@@ -165,7 +165,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med5'] = {
     "colonic microflora可幫助維持epithelial integrity及nutritive function",
     "Bacteroides species約占大腸細菌的三分之二",
     "colonic microflora幫助人體行urea recycling，有助於liver failure之病人",
-    "大腸吸收面積約900 cm2，可幫忙再吸收大量水分"
+    "大腸吸收面積約900 cm²，可幫忙再吸收大量水分"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤：腸道細菌把尿素分解成「氨」，氨經門靜脈進入肝臟；肝衰竭病人無法代謝氨，血氨上升即造成肝性腦病變——因此這個過程對肝衰竭病人是有害的，臨床上才用乳果糖與 rifaximin 去抑制它。\n❌ (A) 正確：腸道菌叢產生短鏈脂肪酸供給大腸上皮營養並維持屏障完整。\n❌ (B) 正確：類桿菌屬是大腸中占比最高的厭氧菌。\n❌ (D) 正確：大腸每日再吸收大量水分與電解質。\n📚 出處：Sabiston《Textbook of Surgery》第 21 版，大腸生理章；Harrison 第 21 版肝性腦病變章。"
@@ -428,7 +428,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med5'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "對剛出生之新生兒，下列何種病情無法用前列腺素E1（prostaglandin E1）暫時緩解臨床血氧下降 （desaturation）及發紺（cyanosis）之危況，必須立即手術？",
+   "q": "對剛出生之新生兒，下列何種病情無法用前列腺素E₁（prostaglandin E₁）暫時緩解臨床血氧下降 （desaturation）及發紺（cyanosis）之危況，必須立即手術？",
    "o": [
     "左心室發育不全症候群（hypoplastic left heart syndrome）",
     "嚴重發紺之法洛氏四重症（cyanotic episode in tetralogy of Fallot）",

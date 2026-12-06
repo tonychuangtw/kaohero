@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph1'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種藥物是作用於Dopamine D1 receptor，使動脈擴張，而用於治療急性高血壓？",
+   "q": "下列那一種藥物是作用於Dopamine D₁ receptor，使動脈擴張，而用於治療急性高血壓？",
    "o": [
     "Diltiazem",
     "Fenoldopam",
@@ -327,10 +327,10 @@ window.APP_EXAM_PAPERS['pha-102-2-ph1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "活化muscarinic M3受體會：",
+   "q": "活化muscarinic M₃受體會：",
    "o": [
     "抑制cyclic AMP之產生",
-    "促進IP3和diacylglycerol之產生",
+    "促進IP₃和diacylglycerol之產生",
     "打開鉀離子通道",
     "促進cyclic GMP之產生"
    ],
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph1'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "β2 -交感神經致效劑治療孩童氣喘 ， 經由下列何種途徑給藥治療最佳？",
+   "q": "β₂ -交感神經致效劑治療孩童氣喘， 經由下列何種途徑給藥治療最佳？",
    "o": [
     "口服錠劑",
     "栓劑",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph1'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "磺胺類（ RSO2NH2）屬於酸性化合物，其pKa值介於：",
+   "q": "磺胺類（ RSO₂NH₂）屬於酸性化合物，其pKa值介於：",
    "o": [
     "5-6",
     "7-8",
@@ -698,7 +698,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph1'] = {
    "q": "下列有關cevimeline之敘述，何者正確？",
    "o": [
     "具有quinuclidine結構",
-    "主要作用於蕈毒鹼（muscarinic）M2受體",
+    "主要作用於蕈毒鹼（muscarinic）M₂受體",
     "可減少唾液分泌",
     "Cevimeline N-oxide為活性代謝物"
    ],
@@ -890,7 +890,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列三種強心配醣體：①Lanatoside C ②Digoxin ③Digitoxin之分配係數（partitioncoefficient；CHCl3/16% aqueous MeOH）分別為16.2；81.5；96.5。請問三者在體內停留的時間長短順序為何？",
+   "q": "下列三種強心配醣體：①Lanatoside C ②Digoxin ③Digitoxin之分配係數（partitioncoefficient；CHCl₃/16% aqueous MeOH）分別為16.2；81.5；96.5。請問三者在體內停留的時間長短順序為何？",
    "o": [
     "①＝②＝③",
     "①＞②＞③",

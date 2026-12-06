@@ -80,7 +80,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt5'] = {
     "改善動脈血氧",
     "可以幫助排除呼吸道分泌物",
     "可調高呼吸器的潮氣容積（tidal volume）並調降吐氣末正壓（PEEP）",
-    "可用於重度（PaO2/FiO2 ratio＜100）的急性呼吸窘迫症候群病人"
+    "可用於重度（PaO₂/FiO₂ ratio＜100）的急性呼吸窘迫症候群病人"
    ],
    "a": 2,
    "exp": "✅ (C) 俯臥後仍須維持低潮氣容積。即使血氧改善，也應依肺部力學與循環反應個別調整 PEEP。\n❌ (A) 俯臥可改善背側肺區通氣，使通氣與灌流分布更匹配，動脈血氧常隨之上升。\n❌ (B) 改變姿勢可促進部分呼吸道分泌物引流。\n❌ (D) 嚴重低氧的 ARDS 是俯臥通氣的重要適用情境。\n📚 出處：ARDS 俯臥通氣的適應症與肺保護策略"
@@ -146,10 +146,10 @@ window.APP_EXAM_PAPERS['rt-112-2-rt5'] = {
    "type": "single",
    "q": "急性呼吸窘迫症候群病人在設定呼吸器吐氣末正壓以維持血中氧氣濃度，下列何者較不合適？",
    "o": [
-    "肺部順從性低轉折點（lower inflection point）往上加2 cm H2O的數值",
-    "在使用肺泡再擴張術（recruit maneuver）之後逐步調降吐氣末正壓，直到病人血氧濃度下降2%後，往上再提升2 cm H2O的數值",
-    "依照FiO2的值做調整，FiO2越高吐氣末正壓設得越高",
-    "對於PaO2/FiO2小於100的病人儘量使用較低的吐氣末正壓"
+    "肺部順從性低轉折點（lower inflection point）往上加2 cm H₂O的數值",
+    "在使用肺泡再擴張術（recruit maneuver）之後逐步調降吐氣末正壓，直到病人血氧濃度下降2%後，往上再提升2 cm H₂O的數值",
+    "依照FiO₂的值做調整，FiO₂越高吐氣末正壓設得越高",
+    "對於PaO₂/FiO₂小於100的病人儘量使用較低的吐氣末正壓"
    ],
    "a": 3,
    "exp": "✅ (D) PaO₂/FiO₂＜100 代表嚴重氧合障礙。一律壓低 PEEP 可能使更多肺泡塌陷，應評估較高 PEEP 能否改善肺泡開放並維持血壓。\n❌ (A) 下轉折點上方約 2 cmH₂O 是傳統壓力－容積曲線設定法之一。\n❌ (B) 逐步降壓找出血氧開始下降的位置再回升，是傳統遞減滴定法；目前不建議常規進行長時間高壓復張。\n❌ (C) PEEP／FiO₂ 對照表會隨氧氣需求增加而分級提高 PEEP。\n📚 出處：[ATS 成人 ARDS 指引，PEEP 與肺復張](https://pmc.ncbi.nlm.nih.gov/articles/PMC10870893/)"
@@ -356,8 +356,8 @@ window.APP_EXAM_PAPERS['rt-112-2-rt5'] = {
    "q": "有關支氣管氣喘的肺功能測試，下列何者最不可能？",
    "o": [
     "尖峰吐氣流速（PEFR）會下降",
-    "FEV1/FVC比值會下降",
-    "使用氣管擴張劑可使FEV1改善少於12%",
+    "FEV₁/FVC比值會下降",
+    "使用氣管擴張劑可使FEV₁改善少於12%",
     "氣道阻力會大幅增加"
    ],
    "a": 2,
@@ -384,7 +384,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt5'] = {
    "q": "25歲女性病人燒炭自殺，到急診室時，動脈血氧98 mm Hg，但仍有組織缺氧的現象，下列何者最可能？",
    "o": [
     "組織需要的氧量大幅增加",
-    "功能性的HbO2相對減少",
+    "功能性的HbO₂相對減少",
     "肺內產生分流",
     "心輸出量下降"
    ],
@@ -400,7 +400,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt5'] = {
     "聽到喘鳴聲（wheezing），即可確定氣喘的診斷",
     "抽血若可發現過敏原，即可確定氣喘的診斷",
     "若懷疑氣喘的病人，可以安排支氣管激發試驗（broncho-provocation test）或支氣管擴張試驗",
-    "支氣管激發試驗（broncho-provocation test）後FEV1上升20%，即可判斷罹患氣喘"
+    "支氣管激發試驗（broncho-provocation test）後FEV₁上升20%，即可判斷罹患氣喘"
    ],
    "a": 2,
    "exp": "✅ (C) 疑似氣喘可做支氣管擴張試驗，觀察氣流受限能否逆轉。若基礎肺功能正常而仍懷疑氣喘，可用激發試驗評估氣道過度反應。\n❌ (A) 喘鳴也可見於 COPD 或其他氣道狹窄，無法單憑聽診確診。\n❌ (B) 過敏原檢測陽性表示致敏，仍須結合症狀與肺功能證據。\n❌ (D) 以甲膽鹼激發時，觀察的是 FEV₁ 是否下降達 20%，選項把方向寫反。\n📚 出處：氣喘的支氣管擴張試驗與甲膽鹼激發試驗"
@@ -646,7 +646,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "65歲男性因泌尿道感染引發敗血症，插管並使用呼吸器，追蹤動脈血氣體分析顯示pH：7.25，PaCO2：65 mmHg，HCO3-：26 mEq/L時，下列何者最不適當？",
+   "q": "65歲男性因泌尿道感染引發敗血症，插管並使用呼吸器，追蹤動脈血氣體分析顯示pH：7.25，PaCO₂：65 mmHg，HCO₃⁻：26 mEq/L時，下列何者最不適當？",
    "o": [
     "病人處於呼吸性酸中毒狀態",
     "在不造成肺部傷害的前提下，可增加潮氣容積",
@@ -690,7 +690,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt5'] = {
    "type": "single",
    "q": "有關多重器官衰竭的敘述，下列何者錯誤？",
    "o": [
-    "PaO2/FiO2＝380在SOFA（sequential organ failure assessment）呼吸系統的評分為0分",
+    "PaO₂/FiO₂＝380在SOFA（sequential organ failure assessment）呼吸系統的評分為0分",
     "SOFA（sequential organ failure assessment）器官衰竭評估系統係針對心血管、呼吸、腎臟、肝、神經、血液（haematological system）等6個器官系統",
     "MODS（multiple organ dysfunction score）與SOFA（sequential organ failure assessment）都是針對相同的6個器官系統",
     "SOFA（sequential organ failure assessment）對血液系統（haematological system）評分是針對血小板的數量分成四個等級由1分到4分"
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt5'] = {
    "q": "有關新生兒氧氣治療的敘述，何者錯誤？",
    "o": [
     "早產兒使用高濃度氧氣治療需小心，因為導致早產兒視網膜病變的風險較高",
-    "對於有新生兒持續性肺高壓症（persistent pulmonary hypertension of the newborn, PPHN）的足月兒來說，SpO2的目標值也和早產兒一樣設定在88%～94%就好",
+    "對於有新生兒持續性肺高壓症（persistent pulmonary hypertension of the newborn, PPHN）的足月兒來說，SpO₂的目標值也和早產兒一樣設定在88%～94%就好",
     "某些先天性心臟病需要讓動脈導管（ductus arteriosus）維持開放才能存活（如：左心發育不全症候群，hypoplastic left heart syndrome, HLHS），對於這些病童可以利用前列腺素E1（PGE1）維持動脈導管打開",
     "在需要動脈導管維持開放的先天性心臟病病嬰，高的血氧濃度可能會促使動脈導管關閉"
    ],
@@ -871,7 +871,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt5'] = {
    "q": "58歲高血壓病人，因肺炎合併嚴重ARDS而使用葉克膜（ECMO）時，下列敘述何者最不恰當？",
    "o": [
     "在肺復張（recruitment maneuver）或俯臥通氣等措施後，仍無法維持穩定狀態",
-    "應採取肺保護通氣策略，逐步降低潮氣容積到4 mL/kg，目標維持peak pressure＜35 cm H2O，plateau pressure＜30 cm H2O，driving pressure＞25 cm H2O",
+    "應採取肺保護通氣策略，逐步降低潮氣容積到4 mL/kg，目標維持peak pressure＜35 cm H₂O，plateau pressure＜30 cm H₂O，driving pressure＞25 cm H₂O",
     "當病人胸部X光與肺順應性逐步改善，但氧合反而下降時，應考慮是否併發肺動脈血栓",
     "氧合下降時，應確認葉克膜（ECMO）功能並及時更換"
    ],
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt5'] = {
     "靜脈靜脈型體外膜性氧合機（VV-ECMO）",
     "連續性靜脈靜脈血液過濾（continuous venovenous hemofiltration, CVVH）",
     "吸入性一氧化氮",
-    "體外膜性二氧化碳移除機（extracorporeal carbon dioxide removal, ECCO2R）"
+    "體外膜性二氧化碳移除機（extracorporeal carbon dioxide removal, ECCO₂R）"
    ],
    "a": 3,
    "exp": "✅ (D) 依設備功能判斷，血氧飽和度 95%、血壓尚可，突出異常是 PaCO₂ 80 mmHg 合併嚴重酸血症。ECCO₂R 專門移除 CO₂；實際選用仍須評估通氣設定與酸中毒的其他成因。\n❌ (A) VV-ECMO 可兼顧氧合與排碳，支持範圍比單純移除 CO₂ 更廣。\n❌ (B) CVVH 主要調節水分、電解質與代謝性酸鹼異常，無法有效矯正 CO₂ 滯留。\n❌ (C) 吸入 NO 主要改善肺血流分布與氧合，無法直接增加 CO₂ 清除。\n📚 出處：體外二氧化碳移除與靜脈－靜脈膜肺氧合的功能差異"
@@ -1022,10 +1022,10 @@ window.APP_EXAM_PAPERS['rt-112-2-rt5'] = {
    "type": "single",
    "q": "下列何者不是pulse co-oximeters可測量的數值？",
    "o": [
-    "HbO2",
+    "HbO₂",
     "metHb",
     "HbCO",
-    "HbCO2"
+    "HbCO₂"
    ],
    "a": 3,
    "exp": "✅ (D) HbCO₂ 指 CO₂ 結合於珠蛋白所形成的胺基甲酸血紅素，不是多波長脈搏血氧分析儀的常規測量項目。\n❌ (A) 氧合血紅素具特定吸光光譜，可用來估算氧飽和度。\n❌ (B) 具相應功能的多波長儀器可區分高鐵血紅素，估算其比例。\n❌ (C) 一氧化碳血紅素（COHb）也有可辨識光譜，支援此功能的機型可估算其比例。\n📚 出處：多波長脈搏血氧分析與異常血紅素"
@@ -1036,10 +1036,10 @@ window.APP_EXAM_PAPERS['rt-112-2-rt5'] = {
    "type": "single",
    "q": "下列何者不是組織氧氣不足的指標？",
    "o": [
-    "VO2＜200 mL/min",
-    "SvO2≦50%",
+    "VO₂＜200 mL/min",
+    "SvO₂≦50%",
     "serum lactate＞2 mmol/L",
-    "SaO2－SvO2＜50%"
+    "SaO₂－SvO₂＜50%"
    ],
    "a": 3,
    "exp": "✅ (D) 正常成人的 SaO₂ 與 SvO₂ 常相差約 20～30 個百分點，已符合「小於 50」。此條件涵蓋正常情況，無法單獨提示組織缺氧。\n❌ (A) 成人全身耗氧量 VO₂ 偏低，可能反映供氧已限制氧利用，須考慮體型與代謝需求。\n❌ (B) SvO₂≤50% 顯示組織取氧偏高或氧輸送偏低，是供需失衡的警訊。\n❌ (C) 乳酸高於 2 mmol/L 可提示灌流異常，仍須排除其他乳酸升高原因。\n📚 出處：氧輸送、全身耗氧量與混合靜脈血氧飽和度"
@@ -1092,7 +1092,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt5'] = {
    "type": "single",
    "q": "你值班時有一位呼吸器病人呈現呼吸窘迫，且呼吸器出現持續性警報聲，你無法立刻辨識出可能的問題，此時應優先進行何種處理？",
    "o": [
-    "提高FiO2",
+    "提高FiO₂",
     "增加鎮靜劑劑量",
     "調高呼吸次數設定",
     "使用甦醒球進行手動通氣"

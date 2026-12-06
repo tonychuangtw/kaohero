@@ -754,7 +754,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt4'] = {
     "可觀察到20 nm的病毒顆粒",
     "早期可用來區分poxvirus及VZV",
     "使用negative staining可以呈現病毒顆粒形狀",
-    "因為靈敏，只須準備102 particles/mL的病毒濃度即可觀察"
+    "因為靈敏，只須準備10² particles/mL的病毒濃度即可觀察"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：電子顯微鏡觀察病毒需高濃度檢體，一般需約 10⁶ particles/mL 以上才易看到，10² particles/mL 過低無法觀察，敘述錯誤。\n❌ (A) EM 解析度可達 1–2 nm，能觀察 20 nm 病毒顆粒，敘述正確。\n❌ (B) 早期以 EM 形態區分 poxvirus（磚形）與 VZV（疱疹形）。\n❌ (C) negative staining 可呈現病毒顆粒外形與表面結構，敘述正確。\n📚 出處：臨床病毒學電子顯微鏡檢驗章節；EM 病毒偵測靈敏度限制。"
@@ -847,7 +847,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt4'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "張先生18歲，其血液檢查結果：HBsAg（+）、HBeAg（+）、ALT正常、HBV DNA=108copies/mL（高量），請問最相關的情況為下列何者？",
+   "q": "張先生18歲，其血液檢查結果：HBsAg（+）、HBeAg（+）、ALT正常、HBV DNA=10⁸ copies/mL（高量），請問最相關的情況為下列何者？",
    "o": [
     "慢性B型肝炎，急性發作期",
     "慢性B型肝炎，免疫清除期",

@@ -678,12 +678,12 @@ window.APP_EXAM_PAPERS['ot-103-2-ot1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "在聲門張開的情況下，甲先生吸氣前的肋膜內壓（intrapleural pressure）為-5.0 cmH2O，而吸入一口0.5 L（公升）後之肋膜內壓變為-7.5 cmH2O。甲先生的肺順應性（lungcompliance）是：",
+   "q": "在聲門張開的情況下，甲先生吸氣前的肋膜內壓（intrapleural pressure）為-5.0 cmH₂O，而吸入一口0.5 L（公升）後之肋膜內壓變為-7.5 cmH₂O。甲先生的肺順應性（lungcompliance）是：",
    "o": [
-    "0.1 L/cmH2O",
-    "0.2 L/cmH2O",
-    "0.3 L/cmH2O",
-    "0.4 L/cmH2O"
+    "0.1 L/cmH₂O",
+    "0.2 L/cmH₂O",
+    "0.3 L/cmH₂O",
+    "0.4 L/cmH₂O"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：肺順應性＝容積變化／壓力變化＝0.5 L／(7.5－5.0 cmH2O)＝0.5／2.5＝0.2 L/cmH2O。\n❌ (A) 0.1 L/cmH2O 對應壓力差5 cmH2O，數值不符。\n❌ (C) 0.3 L/cmH2O 對應的壓力差並非2.5 cmH2O。\n❌ (D) 0.4 L/cmH2O 同樣與計算結果不符。\n📚 出處：Guyton《Textbook of Medical Physiology》呼吸力學與順應性章節。"
@@ -808,7 +808,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot1'] = {
    "o": [
     "cAMP",
     "diacylglycerol（DAG）",
-    "inositol triphosphate（IP3）",
+    "inositol triphosphate（IP₃）",
     "arachidonic acid"
    ],
    "a": 2,
@@ -1042,10 +1042,10 @@ window.APP_EXAM_PAPERS['ot-103-2-ot1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "腎小管可分泌過多的氫離子將所有過濾出的碳酸氫根（HCO3-）再吸收。若氫離子沒有與碳酸氫根反應，則主要會與下列何種分子結合？",
+   "q": "腎小管可分泌過多的氫離子將所有過濾出的碳酸氫根（HCO₃⁻）再吸收。若氫離子沒有與碳酸氫根反應，則主要會與下列何種分子結合？",
    "o": [
-    "磷酸氫根離子（HPO42-）",
-    "銨離子（NH4+）",
+    "磷酸氫根離子（HPO₄²⁻）",
+    "銨離子（NH₄⁺）",
     "血紅素（Hb）",
     "細胞內的蛋白（intracellular proteins）"
    ],

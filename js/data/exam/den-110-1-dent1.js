@@ -962,7 +962,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent1'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "以氧氣分壓（pO2）為橫軸，對結合於肌紅蛋白（myoglobin）或血紅蛋白（hemoglobin） 的飽和百分比（縱軸）來製作圖形，分別可以得到下列何項曲線圖？",
+   "q": "以氧氣分壓（pO₂）為橫軸，對結合於肌紅蛋白（myoglobin）或血紅蛋白（hemoglobin） 的飽和百分比（縱軸）來製作圖形，分別可以得到下列何項曲線圖？",
    "o": [
     "sigmoidal； hypobolic",
     "sigmoidal；hyperbolic",
@@ -981,7 +981,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent1'] = {
     "Asp102參與親核性催化（nucleophilic catalysis），形成tetrahedral intermediate",
     "催化過程中會產生acyl-enzyme intermediate",
     "His57參與催化機制為一般酸鹼催化（general acid-base catalysis）",
-    "參與催化之catalytic triad為Ser195、His57及Asp102"
+    "參與催化之catalytic triad為Ser¹⁹⁵、His⁵⁷及Asp¹⁰²"
    ],
    "a": 0,
    "exp": "✅ (A) 進行親核攻擊、形成四面體中間產物的是「絲胺酸 195」的氧原子；天門冬胺酸 102 的角色是穩定組胺酸 57 的質子化狀態——它並不直接參與親核攻擊，所以這句弄錯了分工。\n❌ (B) 敘述正確：催化過程中會形成醯基酵素中間產物。\n❌ (C) 敘述正確：組胺酸 57 擔任一般酸鹼催化。\n❌ (D) 敘述正確：三者組成著名的催化三聯體。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed.（Chymotrypsin mechanism）。"

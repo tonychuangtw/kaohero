@@ -475,7 +475,7 @@ window.APP_EXAM_PAPERS['vet-107-2-vet3'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列關於鉀離子（K+）的生理敘述何者正確？①是ECF中主要的陽離子 ②會在遠端彎曲腎小管及亨利氏管被重吸收 ③與H+在近端彎曲腎小管中與Na+交換 ④胃液中含高量鉀離子 ⑤血清鉀離子的濃度維持在狹窄的範圍中 ⑥受aldosterone的調控",
+   "q": "下列關於鉀離子（K⁺）的生理敘述何者正確？①是ECF中主要的陽離子 ②會在遠端彎曲腎小管及亨利氏管被重吸收 ③與H⁺在近端彎曲腎小管中與Na⁺交換 ④胃液中含高量鉀離子 ⑤血清鉀離子的濃度維持在狹窄的範圍中 ⑥受aldosterone的調控",
    "o": [
     "①②③⑤",
     "②③④",
@@ -614,7 +614,7 @@ window.APP_EXAM_PAPERS['vet-107-2-vet3'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為Vitamin B12及葉酸缺乏在骨髓細胞的影響？①可見大型後骨髓球 ②可見高度分葉之嗜中性球③可見大於正常之前紅血細胞 ④造成小紅血球",
+   "q": "下列何者為Vitamin B₁₂及葉酸缺乏在骨髓細胞的影響？①可見大型後骨髓球 ②可見高度分葉之嗜中性球③可見大於正常之前紅血細胞 ④造成小紅血球",
    "o": [
     "①②③",
     "②③④",
@@ -990,7 +990,7 @@ window.APP_EXAM_PAPERS['vet-107-2-vet3'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "小狗被車撞，胸部呈現廣泛擦傷，體溫39.4℃、呼吸速率62次/分、心跳140 bpm，其動脈血液氣體分析結果如下：pH 7.48、PaO2 63 mmHg、PaCO2 26 mmHg、HCO3- 18.8 mEq/L， 此犬之Alveolar-arterial (A-a)oxygen gradient（肺泡－動脈氧氣壓力差）為何？註：arterial blood gas results（FiO2=21%）",
+   "q": "小狗被車撞，胸部呈現廣泛擦傷，體溫39.4℃、呼吸速率62次/分、心跳140 bpm，其動脈血液氣體分析結果如下：pH 7.48、PaO₂ 63 mmHg、PaCO₂ 26 mmHg、HCO₃⁻ 18.8 mEq/L， 此犬之Alveolar-arterial (A-a)oxygen gradient（肺泡－動脈氧氣壓力差）為何？註：arterial blood gas results（FiO₂=21%）",
    "o": [
     "63",
     "54.5",

@@ -202,7 +202,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt2'] = {
    "q": "對於慢性阻塞性肺疾患者，肺功能檢查典型表現不包括：",
    "o": [
     "RV上升",
-    "FEV1/FVC下降",
+    "FEV₁/FVC下降",
     "TLC正常或下降",
     "VC下降"
    ],
@@ -232,7 +232,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt2'] = {
     "血中一氧化碳上升，親和力下降",
     "2,3-DPG下降，親和力上升",
     "胎兒血紅素增加，親和力下降",
-    "血中CO2上升，親和力上升"
+    "血中CO₂上升，親和力上升"
    ],
    "a": 1,
    "exp": "✅ (B) 2,3-DPG可穩定去氧血紅素。其濃度下降時，血紅素更容易結合氧，氧解離曲線左移。\n❌ (A) 一氧化碳占據部分結合位，並提高其餘結合位對氧的親和力，使氧更難釋放。\n❌ (C) 胎兒血紅素與2,3-DPG結合較弱，對氧的親和力高於成人血紅素。\n❌ (D) CO₂上升會促進血紅素釋氧，使曲線右移、親和力下降。\n📚 出處：呼吸生理－氧合血紅素解離曲線與波爾效應"
@@ -254,7 +254,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt2'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "為了維持體內酸鹼度平衡，人體內有許多緩衝液存在，重碳酸（HCO3-）主要存在於：①血漿②紅血球 ③白血球 ④白蛋白",
+   "q": "為了維持體內酸鹼度平衡，人體內有許多緩衝液存在，重碳酸（HCO₃⁻）主要存在於：①血漿②紅血球 ③白血球 ④白蛋白",
    "o": [
     "僅①②③",
     "僅①②",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt2'] = {
    "q": "週邊的化學接受器（chemoreceptor），最主要是針對下列那一因子的變化產生反應？",
    "o": [
     "低的 pH",
-    "高的 CO2",
+    "高的 CO₂",
     "氧分壓下降",
     "高的鉀離子"
    ],
@@ -339,7 +339,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt2'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "使用nasal cannula時，呼吸型態的變化會影響吸入氧濃度（FiO2），下列那些狀況會造成FiO2增加？①mouth-open breathing ②high inspiratory flow ③fast rate of breathing ④small minuteventilation ⑤long inspiratory time ⑥high I：E ratio",
+   "q": "使用nasal cannula時，呼吸型態的變化會影響吸入氧濃度（FiO₂），下列那些狀況會造成FiO₂增加？①mouth-open breathing ②high inspiratory flow ③fast rate of breathing ④small minuteventilation ⑤long inspiratory time ⑥high I：E ratio",
    "o": [
     "僅②③⑥",
     "僅④⑤⑥",
@@ -367,7 +367,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "9個月大男嬰，因上呼吸道發炎入院治療，活動力大，呼吸平穩；PaO2 = 55 torr、SpO2：88%，適合此男嬰之氧氣治療設備為：",
+   "q": "9個月大男嬰，因上呼吸道發炎入院治療，活動力大，呼吸平穩；PaO₂ = 55 torr、SpO₂：88%，適合此男嬰之氧氣治療設備為：",
    "o": [
     "Incubator",
     "Oxyhood",
@@ -383,10 +383,10 @@ window.APP_EXAM_PAPERS['rt-103-1-rt2'] = {
    "type": "single",
    "q": "使用氧氣治療之臨床安全須知，下列何者正確？",
    "o": [
-    "FiO2 ≥ 60 mm Hg，易造成肺塌陷或氧毒性傷害",
+    "FiO₂ ≥ 60 mm Hg，易造成肺塌陷或氧毒性傷害",
     "巴拉圭（Paraquant）中毒患者，吸入氧濃度越低，肺損傷程度會越嚴重",
     "接受laser therapy時，為避免氣道內灼傷，應避免吸入高濃度氧氣",
-    "早產兒PaO2 ≥ 60 mm Hg，易造成視網膜病變"
+    "早產兒PaO₂ ≥ 60 mm Hg，易造成視網膜病變"
    ],
    "a": 2,
    "exp": "✅ (C) 氣道雷射操作時，雷射是點火源，高濃度氧會助燃，應在維持病人氧合的前提下降低吸入氧濃度。\n❌ (A) FiO₂是分率，可寫成0.60或60%。mmHg是分壓單位，不能用來表示FiO₂。\n❌ (B) 巴拉刈中毒時，過高氧暴露可能加重氧化性肺損傷，選項把方向說反。\n❌ (D) 早產兒視網膜病變風險與胎齡及氧暴露等有關，不能以PaO₂達60 mmHg單獨判定。\n📚 出處：氧氣治療安全－氣道雷射防火、氧毒性與早產兒氧暴露"
@@ -422,10 +422,10 @@ window.APP_EXAM_PAPERS['rt-103-1-rt2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "病患呼吸次數為 20 bpm，tidal volume = 700 mL；下列何種氧療裝置可以提供患者穩定的FiO2？",
+   "q": "病患呼吸次數為 20 bpm，tidal volume = 700 mL；下列何種氧療裝置可以提供患者穩定的FiO₂？",
    "o": [
-    "air-entrainment mask，FiO2 = 50％，oxygen flow = 12 L/min",
-    "air-entrainment mask，FiO2 = 35％，oxygen flow = 9 L/min",
+    "air-entrainment mask，FiO₂ = 50％，oxygen flow = 12 L/min",
+    "air-entrainment mask，FiO₂ = 35％，oxygen flow = 9 L/min",
     "non-rebreathing mask，oxygen flow = 15 L/min",
     "partial rebreathing mask，oxygen flow = 10 L/min"
    ],
@@ -631,7 +631,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "初被診斷為 asthma 患者，如欲評估其 levalbuterol 吸入藥物的治療效應，可監測下列那些檢驗項目？①FEV1 ②inspiratory capacity（IC） ③EtCO2 ④PEFR ⑤residual volume（RV）⑥FVC",
+   "q": "初被診斷為 asthma 患者，如欲評估其 levalbuterol 吸入藥物的治療效應，可監測下列那些檢驗項目？①FEV₁ ②inspiratory capacity（IC） ③EtCO₂ ④PEFR ⑤residual volume（RV）⑥FVC",
    "o": [
     "僅①③④",
     "僅①④⑥",
@@ -658,7 +658,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt2'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "若要使用明確固定的氧氣濃度，且FiO2要＜0.35，此時應選擇：",
+   "q": "若要使用明確固定的氧氣濃度，且FiO₂要＜0.35，此時應選擇：",
    "o": [
     "氧氣鼻套管（nasal cannula）",
     "簡單型面罩（simple mask）",
@@ -672,11 +672,11 @@ window.APP_EXAM_PAPERS['rt-103-1-rt2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "氣管內管氣囊充氣後，理學檢查確認無漏氣現象，此時氣囊壓力為 20 cm H2O，下列敘述何者最適當？",
+   "q": "氣管內管氣囊充氣後，理學檢查確認無漏氣現象，此時氣囊壓力為 20 cm H₂O，下列敘述何者最適當？",
    "o": [
-    "氣囊壓力再充氣至25 cm H2O",
+    "氣囊壓力再充氣至25 cm H₂O",
     "氣囊壓力再充氣至25 mm Hg",
-    "維持氣囊壓力20 cm H2O即可",
+    "維持氣囊壓力20 cm H₂O即可",
     "依據氣囊的特性及材質決定氣囊壓力"
    ],
    "a": 2,
@@ -912,7 +912,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt2'] = {
    "q": "自發性呼吸測試（SBT）是協助病人脫離呼吸器的方法，下列有關此方法的步驟敘述，何者錯誤？",
    "o": [
     "先予病人心理建設及說明方法",
-    "將給氧分率（FiO2）增加 10％，但不可與原呼吸器的 FiO2 相同",
+    "將給氧分率（FiO₂）增加 10％，但不可與原呼吸器的 FiO₂ 相同",
     "移除機器接上 T 型連接管",
     "監測病人呼吸狀況，呼吸次數、心跳、血氧飽和度、血壓及心律不整的狀況"
    ],
@@ -939,10 +939,10 @@ window.APP_EXAM_PAPERS['rt-103-1-rt2'] = {
    "type": "single",
    "q": "非侵襲性正壓通氣（noninvasive positive pressure ventilation，NPPV）與連續性氣道正壓（continuous positive airway pressure，CPAP）常被應用在可自發呼吸的病患，下列那種設定在同一病患可獲得最大潮氣容積（tidal volume）？",
    "o": [
-    "CPAP 5 cm H2O",
-    "NPPV 中進氣正壓（IPAP）值設定 10 cm H2O 且吐氣正壓（EPAP）值設定 5 cm H2O",
-    "NPPV 中進氣正壓（IPAP）值設定 15 cm H2O 且吐氣正壓（EPAP）值設定 5 cm H2O",
-    "NPPV 中進氣正壓（IPAP）值設定 15 cm H2O 且吐氣正壓（EPAP）值設定 10 cm H2O"
+    "CPAP 5 cm H₂O",
+    "NPPV 中進氣正壓（IPAP）值設定 10 cm H₂O 且吐氣正壓（EPAP）值設定 5 cm H₂O",
+    "NPPV 中進氣正壓（IPAP）值設定 15 cm H₂O 且吐氣正壓（EPAP）值設定 5 cm H₂O",
+    "NPPV 中進氣正壓（IPAP）值設定 15 cm H₂O 且吐氣正壓（EPAP）值設定 10 cm H₂O"
    ],
    "a": 2,
    "exp": "✅ (C) 在呼吸努力、漏氣與呼吸系統力學相近時，吸氣壓力支持＝IPAP−EPAP。15−5＝10 cmH₂O，四組中最大，預期潮氣量最大。\n❌ (A) CPAP全程維持5 cmH₂O，吸吐氣之間沒有壓力支持差。\n❌ (B) 10−5＝5 cmH₂O，僅為C的一半。\n❌ (D) 雖然IPAP也是15，但EPAP提高到10，壓力支持只剩5 cmH₂O。\n📚 出處：非侵襲性通氣－雙相氣道正壓與吸氣壓力支持"
@@ -951,7 +951,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt2'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "在正壓呼吸器加入吐氣末正壓（PEEP）時，會增加肋膜內壓差（pleural pressure gradient，△Ppl），PEEP 對 △Ppl 的影響會受到胸廓順應性（chest wall compliance，Ccw）、肺順應性（lung compliance，CL）影響，若某病人的 Ccw ＝150，CL ＝50而 PEEP 由 0 提升到 16 cmH2O ，則 △Ppl 為多少 cm H2O？",
+   "q": "在正壓呼吸器加入吐氣末正壓（PEEP）時，會增加肋膜內壓差（pleural pressure gradient，△Ppl），PEEP 對 △Ppl 的影響會受到胸廓順應性（chest wall compliance，Ccw）、肺順應性（lung compliance，CL）影響，若某病人的 Ccw ＝150，CL ＝50而 PEEP 由 0 提升到 16 cmH₂O，則 △Ppl 為多少 cm H₂O？",
    "o": [
     "4",
     "16",
@@ -993,7 +993,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt2'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "青藏鐵路的全封閉式的車廂採用瀰散式供氧以提高車內氧氣含量至 23.5％，在海拔高度 5,072 公尺之唐古拉山口，當地氣壓約為 416 mm Hg。設若健康成人乘客通氣情況（RQ = 0.8，PaCO2= 24 mm Hg）下，動脈血氧分壓約為多少 mm Hg ？",
+   "q": "青藏鐵路的全封閉式的車廂採用瀰散式供氧以提高車內氧氣含量至 23.5％，在海拔高度 5,072 公尺之唐古拉山口，當地氣壓約為 416 mm Hg。設若健康成人乘客通氣情況（RQ = 0.8，PaCO₂ = 24 mm Hg）下，動脈血氧分壓約為多少 mm Hg？",
    "o": [
     "55",
     "61",
@@ -1021,7 +1021,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt2'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "下列狀況何者出現動脈血氧分壓（PaO2）降低？",
+   "q": "下列狀況何者出現動脈血氧分壓（PaO₂）降低？",
    "o": [
     "貧血",
     "一氧化碳中毒",
@@ -1122,7 +1122,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt2'] = {
    "o": [
     "請求直昇機接送至醫學中心接受高壓氧治療",
     "請求快速艇接送至醫學中心接受高壓氧治療",
-    "給與純氧吸入和靜脈輸注升壓劑後，放置氣管內管進行正壓機械通氣，FiO2 = 100％、PEEP：10 cm H2O、pressure-targeted ventilation with tidal volume = 10 mL/kg",
+    "給與純氧吸入和靜脈輸注升壓劑後，放置氣管內管進行正壓機械通氣，FiO₂ = 100％、PEEP：10 cm H₂O、pressure-targeted ventilation with tidal volume = 10 mL/kg",
     "患側肋膜腔引流"
    ],
    "a": 3,

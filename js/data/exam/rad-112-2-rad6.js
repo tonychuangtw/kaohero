@@ -24,7 +24,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
     "相當不穩定，必須在製備後60分鐘內使用",
     "標幟效率＞70%為品質合格標準",
     "加入磷酸鹽緩衝液（phosphate buffer）及甲烯藍（methylene blue）有助於改善其安定性",
-    "降解產物以99mTc-pertechnetate為主"
+    "降解產物以⁹⁹ᵐTc-pertechnetate為主"
    ],
    "a": 2,
    "exp": "✅ (C) 甲烯藍搭配磷酸鹽緩衝液，可使較多 99mTc-HMPAO 維持能通過血腦屏障的親脂型態。\n❌ (A) 使用時限取決於配方，經上述方式穩定化後可達數小時，並非一律限於 60 分鐘。\n❌ (B) 此穩定化配方要求放射化學純度至少 80%，僅略高於 70% 仍可能不合格。\n❌ (D) 主要變化是親脂性初級錯合物轉成親水性次級錯合物，游離過鎝酸根只是可能的雜質之一。\n📚 出處：[Exametazime HMPAO 仿單「穩定劑與品質管制」](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6ea1fd48-c649-4e05-856e-bb123ce40a3f)"
@@ -35,8 +35,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
    "type": "single",
    "q": "有關99mTc-ECD的敘述，下列何者正確？",
    "o": [
-    "99mTc-l, l-ECD在人腦中不會被酵素催化代謝成極性分子，所以化學穩定性優於99mTc-HMPAO",
-    "核心結構為Tc=ONS3之中性分子",
+    "99mTc-l, l-ECD在人腦中不會被酵素催化代謝成極性分子，所以化學穩定性優於⁹⁹ᵐTc-HMPAO",
+    "核心結構為Tc=ONS₃之中性分子",
     "適用於腦血流造影",
     "在腦與血中活度清除速率都快"
    ],
@@ -62,8 +62,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
    "type": "single",
    "q": "有關99mTc-DMSA的敘述，下列何者正確？",
    "o": [
-    "酸性下製備的99mTc+3 DMSA會被腎臟髓質攝取",
-    "鹼性下製備的99mTc+5 DMSA用於甲狀腺髓質癌（medullary thyroid cancer）檢查",
+    "酸性下製備的⁹⁹ᵐTc⁺³ DMSA會被腎臟髓質攝取",
+    "鹼性下製備的⁹⁹ᵐTc⁺⁵ DMSA用於甲狀腺髓質癌（medullary thyroid cancer）檢查",
     "DMSA kit不須避光儲存",
     "99mTc+5 DMSA為電中性分子"
    ],
@@ -77,8 +77,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
    "q": "有關99mTc標幟紅血球之敘述，下列何者最適當？",
    "o": [
     "可用於血池造影（blood pool imaging）",
-    "檢查腸胃道出血的靈敏度優於99mTc標幟硫膠體",
-    "製備只能使用99mTc-pyrophosphate（PYP）進行體外標幟紅血球",
+    "檢查腸胃道出血的靈敏度優於⁹⁹ᵐTc標幟硫膠體",
+    "製備只能使用⁹⁹ᵐTc-pyrophosphate（PYP）進行體外標幟紅血球",
     "不適用於脾臟造影"
    ],
    "a": 0
@@ -89,10 +89,10 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
    "type": "single",
    "q": "有關131I-sodium iodide治療甲狀腺癌的敘述，下列何者最適當？",
    "o": [
-    "甲狀腺髓質癌可以使用131I-sodium iodide治療",
+    "甲狀腺髓質癌可以使用¹³¹I-sodium iodide治療",
     "使用131I-sodium iodide治療甲狀腺癌前，讓病人服用碳酸鋰可以抑制甲狀腺癌釋出碘離子",
     "使用131I-sodium iodide治療甲狀腺癌不會發生骨髓抑制副作用",
-    "過氯酸鈉會促進甲狀腺癌攝取131I-sodium iodide"
+    "過氯酸鈉會促進甲狀腺癌攝取¹³¹I-sodium iodide"
    ],
    "a": 1,
    "exp": "✅ (B) 鋰可抑制攝入的放射碘自甲狀腺組織釋出，延長碘在能攝碘病灶內的滯留時間。\n❌ (A) 髓質癌源自濾泡旁 C 細胞，通常缺乏足以進行碘治療的攝碘能力。\n❌ (C) 高活度或累積多次碘治療可能造成骨髓抑制。\n❌ (D) 過氯酸根會競爭鈉碘同向轉運體，降低碘離子攝取。\n📚 出處：分化型甲狀腺癌放射碘治療的攝取、滯留與毒性"
@@ -103,10 +103,10 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
    "type": "single",
    "q": "有關188Re的敘述，下列何者最適當？",
    "o": [
-    "188Re化學性質類似99mTc",
-    "以迴旋加速器生產188W做成孳生器提供188Re",
+    "188Re化學性質類似⁹⁹ᵐTc",
+    "以迴旋加速器生產¹⁸⁸W做成孳生器提供¹⁸⁸Re",
     "188Re衰變時只放出貝他粒子，無加馬光子釋出",
-    "188Re貝他粒子能量低於32P"
+    "188Re貝他粒子能量低於³²P"
    ],
    "a": 0,
    "exp": "✅ (A) 錸與鎝同屬週期表第 7 族，具有相似的氧化態及配位化學性質。\n❌ (B) 孳生器的母核種 188W 主要在高通量反應爐中，經鎢連續捕獲中子製得。\n❌ (C) 188Re 除放出 β⁻ 粒子，也會放出約 155 keV 的 γ 光子，可供造影。\n❌ (D) 比較 β⁻ 最大能量，188Re 約 2.12 MeV，高於 32P 的 1.71 MeV。\n📚 出處：188W／188Re 孳生器與治療核種的衰變特性"
@@ -133,7 +133,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
    "o": [
     "186Re-HEDP",
     "153Sm-EDTMP",
-    "89SrCl",
+    "89SrCl₂",
     "177Lu-DOTATOC"
    ],
    "a": 3,
@@ -157,7 +157,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下圖為何種99mTc標幟之核醫藥物？",
+   "q": "下圖為何種⁹⁹ᵐTc標幟之核醫藥物？",
    "o": [
     "99mTc-ECD",
     "99mTc-MDP",
@@ -174,7 +174,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
    "type": "single",
    "q": "關於DOTATATE標幟核醫藥物之描述，下列何者錯誤？",
    "o": [
-    "68Ga-DOTATATE與177Lu-DOTATATE可分別用於神經內分泌腫瘤之個人化診療使用",
+    "68Ga-DOTATATE與¹⁷⁷Lu-DOTATATE可分別用於神經內分泌腫瘤之個人化診療使用",
     "此藥物可作為胜肽受體放射性核種治療（PRRT）",
     "其為天然體抑素（somatotatin）之合成類似物，因此可與體抑素受體（SSTR）結合",
     "111In-capromab pendetide 與此藥物有相同作用機制，亦可作為神經內分泌腫瘤造影使用"
@@ -190,8 +190,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
    "o": [
     "11C-choline",
     "18F-FDOPA",
-    "13N-NH",
-    "15O-H O"
+    "13N-NH₃",
+    "15O-H₂O"
    ],
    "a": 0,
    "fig": "img/q/112100_309_66_13.webp"
@@ -256,7 +256,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列那些疾病可能會造成99mTc-TRODAT-1在紋狀體（striatum）的攝取降低？①阿茲海默氏症 ②進行性核上麻痺 ③巴金森氏病 ④多發性神經系統萎縮症",
+   "q": "下列那些疾病可能會造成⁹⁹ᵐTc-TRODAT-1在紋狀體（striatum）的攝取降低？①阿茲海默氏症 ②進行性核上麻痺 ③巴金森氏病 ④多發性神經系統萎縮症",
    "o": [
     "①②③",
     "①②④",
@@ -300,10 +300,10 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
    "type": "single",
    "q": "201Tl-TlCl 是心臟灌流造影常用的藥物之一，其衰變模式為何？",
    "o": [
-    "正子衰變（β+ decay）",
+    "正子衰變（β⁺ decay）",
     "電子捕獲（electron capture）",
     "異構過渡（isomeric transition）",
-    "貝他衰變（β- decay）"
+    "貝他衰變（β⁻ decay）"
    ],
    "a": 1,
    "exp": "✅ (B) 201Tl 捕獲內層軌域電子，使核內一個質子變成中子，形成質量數相同的 201Hg。\n❌ (A) β⁺ 衰變會放出正子，201Tl 的實際衰變途徑是電子捕獲。\n❌ (C) 異構過渡只改變核能階，無法解釋鉈變成汞。\n❌ (D) β⁻ 衰變會使原子序增加一，與鉈衰變成原子序較小的汞相反。\n📚 出處：201Tl 的電子捕獲與子核特性 X 射線"
@@ -401,7 +401,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
    "o": [
     "正腎上腺素轉運體（noradrenaline transporter）",
     "鈉碘轉運體（sodium iodide symporter）",
-    "鈉鉀幫浦（Na+/K+ pump）",
+    "鈉鉀幫浦（Na⁺/K⁺ pump）",
     "鈣離子通道（calcium channel）"
    ],
    "a": 0,
@@ -430,7 +430,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
     "大約有50%注射劑量被骨頭攝取，其餘由腎臟排除",
     "大約在注射後1小時骨頭攝取達最高峰",
     "大約在注射後6～24小時骨頭－背景攝取比例（taget-to-background）達最高峰",
-    "考量背景活性的影響及99mTc半衰期，通常建議於注射後 6小時實施掃描"
+    "考量背景活性的影響及⁹⁹ᵐTc半衰期，通常建議於注射後 6小時實施掃描"
    ],
    "a": 3,
    "exp": "✅ (D) 常規成人延遲骨掃描通常在注射後約 2～4 小時進行，此時背景已下降，也保有足夠計數，無須例行等到第 6 小時。\n❌ (A) 約半數注射活度沉積於骨骼，未結合部分主要經腎臟排出。\n❌ (B) 骨攝取約在 1 小時達高峰，此時軟組織仍有背景活度。\n❌ (C) 背景持續清除，6～24 小時可有很高的骨／背景比，但等待也會使總計數因衰變而下降。\n📚 出處：[《Nuclear Medicine: The Requisites》第 7 章「Skeletal Scintigraphy」](https://www.osumcradiology.org/resources/The-Requisites/The-Requisites--Nuclear-Medicine.pdf#page=112)"
@@ -496,7 +496,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "針對甲狀腺髓質瘤及腦瘤患者，分別建議使用99mTc-sestamibi注射後幾分鐘收取影像？",
+   "q": "針對甲狀腺髓質瘤及腦瘤患者，分別建議使用⁹⁹ᵐTc-sestamibi注射後幾分鐘收取影像？",
    "o": [
     "甲狀腺髓質瘤：20～30分鐘，腦瘤：5～60分鐘",
     "甲狀腺髓質瘤：5～60分鐘，腦瘤：20～30分鐘",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列何種情況比較不會造成18F-FDG肌肉攝取增加？",
+   "q": "下列何種情況比較不會造成¹⁸F-FDG肌肉攝取增加？",
    "o": [
     "劇烈運動後",
     "檢查前有吃了高血壓藥",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-pertechnetate甲狀腺掃描，當甲狀腺攝取99mTc-pertechnetate後，會因為無法進行那一過程而被甲狀腺濾泡細胞排出？",
+   "q": "99mTc-pertechnetate甲狀腺掃描，當甲狀腺攝取⁹⁹ᵐTc-pertechnetate後，會因為無法進行那一過程而被甲狀腺濾泡細胞排出？",
    "o": [
     "氧化",
     "有機化",
@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
    "o": [
     "經由腎絲球過濾及腎小管分泌作用排出血漿",
     "蛋白質的結合率約為5～10%",
-    "用於腎功能不佳的患者時，99mTc-DTPA影像品質較99mTc-MAG3差",
+    "用於腎功能不佳的患者時，⁹⁹ᵐTc-DTPA影像品質較⁹⁹ᵐTc-MAG3差",
     "注射後24小時，約有90%以上的藥劑被排泄到尿液中"
    ],
    "a": 0,
@@ -623,10 +623,10 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
    "type": "single",
    "q": "人的兩側腎約有170～240萬個腎元，每個腎元包括絲球體（glomerulus）、鮑氏囊（Bowman's capsule）、近端和遠端腎小管（proximal and distal tubules）。有關腎臟核醫藥物的功能，下列敘述何者正確？",
    "o": [
-    "99m Tc-DTPA用於腎絲球過濾率；99mTc-MAG3用於腎小管分泌；99mTc-DMSA用於腎皮質結合（corticalbinding）",
-    "99mTc-DMSA用於腎絲球過濾率；99mTc-MAG3用於腎小管分泌；99m Tc-DTPA用於腎皮質結合（corticalbinding）",
-    "131I-OIH用於腎絲球過濾率；99mTc-MAG3用於腎小管分泌；99mTc-DMSA用於腎皮質結合（corticalbinding）",
-    "99mTc-DTPA用於腎絲球過濾率；99mTc-DMSA用於腎小管分泌；131I-OIH用於腎皮質結合（corticalbinding）"
+    "99m Tc-DTPA用於腎絲球過濾率；⁹⁹ᵐTc-MAG3用於腎小管分泌；⁹⁹ᵐTc-DMSA用於腎皮質結合（corticalbinding）",
+    "99mTc-DMSA用於腎絲球過濾率；⁹⁹ᵐTc-MAG3用於腎小管分泌；⁹⁹ᵐ Tc-DTPA用於腎皮質結合（corticalbinding）",
+    "131I-OIH用於腎絲球過濾率；⁹⁹ᵐTc-MAG3用於腎小管分泌；⁹⁹ᵐTc-DMSA用於腎皮質結合（corticalbinding）",
+    "99mTc-DTPA用於腎絲球過濾率；⁹⁹ᵐTc-DMSA用於腎小管分泌；¹³¹I-OIH用於腎皮質結合（corticalbinding）"
    ],
    "a": 0,
    "exp": "✅ (A) DTPA 經腎絲球過濾，可估算 GFR。MAG3 主要由近端腎小管分泌。DMSA 滯留於腎皮質，可顯示皮質缺損。\n❌ (B) 此項把 DTPA 的過濾功能與 DMSA 的皮質滯留對調。\n❌ (C) OIH 的清除以腎小管分泌為主，不能當作單純的腎絲球過濾指標。\n❌ (D) DMSA 是皮質造影劑，OIH 是以腎小管分泌為主的動態造影劑，兩者用途對調。\n📚 出處：腎臟核醫藥物的腎絲球過濾、腎小管分泌與皮質滯留"
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "施行診斷性131I-NaI全身掃描時，通常於口服131I-NaI多久後開始掃描？",
+   "q": "施行診斷性¹³¹I-NaI全身掃描時，通常於口服¹³¹I-NaI多久後開始掃描？",
    "o": [
     "3～4小時",
     "24小時",
@@ -835,7 +835,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "放射免疫分析的試劑中，我們常將125I標幟於抗原的那個胺基酸上？",
+   "q": "放射免疫分析的試劑中，我們常將¹²⁵I標幟於抗原的那個胺基酸上？",
    "o": [
     "lysine",
     "methionine",
@@ -921,7 +921,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
    "type": "single",
    "q": "進行90Y微球體肝臟腫瘤放射栓塞（radioembolization）治療前，如發現肺分流（pulmonary shunt）偏高，通常會採取下列何種措施？",
    "o": [
-    "減少藥物劑量（放射活度）或停止90Y微球體治療",
+    "減少藥物劑量（放射活度）或停止⁹⁰Y微球體治療",
     "施藥時降低注射速率",
     "給與患者預防性抗生素",
     "給與患者抗凝血劑"
@@ -947,7 +947,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "承上題，核醫專家依據該公式估算人體注射99mTc雙磷酸鹽藥物後，產生吸收劑量較高的器官除骨骼外，還有下列何者？",
+   "q": "承上題，核醫專家依據該公式估算人體注射⁹⁹ᵐTc雙磷酸鹽藥物後，產生吸收劑量較高的器官除骨骼外，還有下列何者？",
    "o": [
     "大腸",
     "腎臟",
@@ -966,7 +966,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
     "原子序小於20的穩定元素，其n/p約等於1",
     "當n/p太低導致原子核不穩定時，原子核可經由電子捕獲衰變趨於穩定",
     "當元素質量數愈重時，其n/p會從1降低至約0.7",
-    "當n/p太高導致原子核不穩定時，原子核可經由β- 衰變趨於穩定"
+    "當n/p太高導致原子核不穩定時，原子核可經由β⁻ 衰變趨於穩定"
    ],
    "a": 2,
    "exp": "✅ (C) 穩定核種愈重，通常需要相對更多中子來維持穩定，故 n/p 由接近 1 逐漸上升，可接近 1.5。約 0.7 對應的是倒數 p/n。\n❌ (A) 多數輕穩定核種的中子數與質子數相近，故 n/p 約為 1。\n❌ (B) 電子捕獲使一個質子變為中子，可提高過低的 n/p。\n❌ (D) β⁻ 衰變使一個中子變為質子，可降低過高的 n/p。\n📚 出處：核種穩定帶與電子捕獲、β⁻ 衰變"
@@ -1063,7 +1063,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
    "o": [
     "可用於環境污染偵測",
     "須使用長半衰期核種執行一致性（constancy）校正",
-    "常使用57Co執行線性度（linearity）評估",
+    "常使用⁵⁷Co執行線性度（linearity）評估",
     "因與造影無關，無須進行幾何（geometry）校正"
    ],
    "a": 1,
@@ -1087,12 +1087,12 @@ window.APP_EXAM_PAPERS['rad-112-2-rad6'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "5 mCi的131I約具有多少個原子？（t =8天）1/2",
+   "q": "5 mCi的¹³¹I約具有多少個原子？（t1/2=8天）",
    "o": [
-    "1.85 ×1011",
-    "1.85 ×1012",
-    "1.85 ×1013",
-    "1.85 ×1014"
+    "1.85 ×10¹¹",
+    "1.85 ×10¹²",
+    "1.85 ×10¹³",
+    "1.85 ×10¹⁴"
    ],
    "a": 3,
    "exp": "✅ (D) A＝5×3.7×10⁷＝1.85×10⁸ Bq。由 A＝λN，得 N＝A×T½÷ln2＝1.85×10⁸×(8×86,400)÷0.693≈1.85×10¹⁴ 個。\n❌ (A) 10¹¹ 的答案小了 1,000 倍，相當於把 mCi 當成 μCi。\n❌ (B) 10¹² 的答案小了 100 倍，代回 A＝λN 僅約 0.05 mCi。\n❌ (C) 10¹³ 的答案小了 10 倍，代回僅約 0.5 mCi。\n📚 出處：活度、原子數與半衰期的關係 A＝(ln2／T½)N"

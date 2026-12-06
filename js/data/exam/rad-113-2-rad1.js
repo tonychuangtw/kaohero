@@ -801,10 +801,10 @@ window.APP_EXAM_PAPERS['rad-113-2-rad1'] = {
    "type": "single",
    "q": "治療甲狀腺機能亢進的藥物，主要是透過抑制下列何者的氧化作用而減少甲狀腺素合成？",
    "o": [
-    "碘離子（I-）",
+    "碘離子（I⁻）",
     "甲促素（TSH）",
     "雙碘酪胺酸（DIT）",
-    "三碘甲狀腺素（T3）"
+    "三碘甲狀腺素（T₃）"
    ],
    "a": 0,
    "exp": "✅ (A) 硫醯胺類抗甲狀腺藥抑制甲狀腺過氧化酶，使碘離子不易被氧化，也妨礙後續碘化與偶聯，因而減少激素合成。\n❌ (B) TSH是刺激甲狀腺的腦下垂體激素，並非碘化反應的受氧化原料。\n❌ (C) DIT是酪胺酸碘化後的產物，可參與後續偶聯。\n❌ (D) T3是已合成的甲狀腺激素，作用位置在上述反應的下游。\n📚 出處：內分泌藥理學「甲狀腺過氧化酶與硫醯胺類藥物」"
@@ -816,7 +816,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad1'] = {
    "q": "下列何種激素與刺激生長最不相關？",
    "o": [
     "血管加壓素（ADH）",
-    "甲狀腺素（T4）",
+    "甲狀腺素（T₄）",
     "胰島素（insulin）",
     "睪固酮（testosterone）"
    ],
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad1'] = {
    "o": [
     "骨髓產生，大量累積在周邊血",
     "具吞噬作用",
-    "可呈現抗原給CD4+ T細胞",
+    "可呈現抗原給CD4⁺ T細胞",
     "可分泌細胞激素"
    ],
    "a": 0,
@@ -995,10 +995,10 @@ window.APP_EXAM_PAPERS['rad-113-2-rad1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "關於α1-抗胰蛋白酶缺乏症（α1-antitrypsin deficiency）之敘述，下列何者錯誤？",
+   "q": "關於α₁-抗胰蛋白酶缺乏症（α₁-antitrypsin deficiency）之敘述，下列何者錯誤？",
    "o": [
-    "肝細胞中misfolded α1-antitrypsin減少",
-    "PiZZ homozygotes的血中，α1-antitrypsin明顯降低",
+    "肝細胞中misfolded α₁-antitrypsin減少",
+    "PiZZ homozygotes的血中，α₁-antitrypsin明顯降低",
     "可能以新生兒肝炎來表現",
     "與肺小葉氣腫相關"
    ],

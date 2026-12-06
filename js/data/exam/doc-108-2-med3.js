@@ -314,7 +314,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med3'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "56歲男性糖尿病人因胸部不適至急診，初步檢查血中creatinine 2.0 mg/dL、K+ 5.8 mEq/L、Na+ 139 mEq/L、 Cl- 116 mEq/L、HCO3- 18 mEq/L、osmolality 290 mOsm/kg‧H2O、尿中creatinine 12 mg/dL、K 9.6 mEq/dL、 osmolality 580 mOsm/kg‧H2O，病人最可能的診斷是：",
+   "q": "56歲男性糖尿病人因胸部不適至急診，初步檢查血中creatinine 2.0 mg/dL、K⁺ 5.8 mEq/L、Na⁺ 139 mEq/L、 Cl⁻ 116 mEq/L、HCO₃⁻ 18 mEq/L、osmolality 290 mOsm/kg‧H₂O、尿中creatinine 12 mg/dL、K 9.6 mEq/dL、 osmolality 580 mOsm/kg‧H₂O，病人最可能的診斷是：",
    "o": [
     "第二型腎小管酸血症（type 2 renal tubular acidosis）",
     "metformin引發酸血症（metformin related acidosis）",
@@ -342,7 +342,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med3'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "一名40歲男性糖尿病患者，定期接受降血糖（metformin）和血壓藥物（amlodipine）治療，其居家血壓維持 138/86 mmHg，最近HbA1c為6.8%，血紅素10.7 g/dL，尿蛋白1.5 g/day，estimated GFR 59 mL/min per 1.73 m2，下列治療策略何者正確？",
+   "q": "一名40歲男性糖尿病患者，定期接受降血糖（metformin）和血壓藥物（amlodipine）治療，其居家血壓維持 138/86 mmHg，最近HbA1c為6.8%，血紅素10.7 g/dL，尿蛋白1.5 g/day，estimated GFR 59 mL/min per 1.73 m²，下列治療策略何者正確？",
    "o": [
     "輔以低劑量長效型胰島素",
     "使用紅血球生成素減緩腎功能惡化",
@@ -539,12 +539,12 @@ window.APP_EXAM_PAPERS['doc-108-2-med3'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "維生素B12是造血的重要元素之一，以下對維生素B12的敘述何者錯誤？",
+   "q": "維生素B₁₂是造血的重要元素之一，以下對維生素B₁₂的敘述何者錯誤？",
    "o": [
-    "人體每日所需維生素B12的量相當少（約1～3微克）",
-    "在完全無法經由飲食吸收維生素B12的狀況下，如果沒有另外補充，通常需要3～4年才能消耗完身體中的儲 存量",
-    "哺乳中的婦女若有維生素B12缺乏容易造成嬰兒生長發育遲滯",
-    "蔬果類食物含有豐富的維生素B12"
+    "人體每日所需維生素B₁₂的量相當少（約1～3微克）",
+    "在完全無法經由飲食吸收維生素B₁₂的狀況下，如果沒有另外補充，通常需要3～4年才能消耗完身體中的儲 存量",
+    "哺乳中的婦女若有維生素B₁₂缺乏容易造成嬰兒生長發育遲滯",
+    "蔬果類食物含有豐富的維生素B₁₂"
    ],
    "a": 3,
    "exp": "✅ (D) 錯的是這一項：維生素 B12 只由微生物合成，天然來源集中在「動物性食品」（肉、蛋、奶、內臟）；蔬果類幾乎不含，這正是全素者容易缺乏而需額外補充的原因。\n❌ (A) 每日需求量僅約 1～3 微克，是需求量最小的維生素之一，敘述正確。\n❌ (B) 肝臟儲存約 2～5 毫克，即使完全不吸收也要 3～5 年才耗盡，因此惡性貧血的症狀是緩慢出現的，敘述正確。\n❌ (C) 母親缺乏會使母乳中含量不足，嬰兒可出現生長遲滯、發育退化與神經學異常，敘述正確。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Megaloblastic Anemias。"
@@ -668,8 +668,8 @@ window.APP_EXAM_PAPERS['doc-108-2-med3'] = {
    "type": "single",
    "q": "甲狀腺癌的病患接受手術切除，並完成高劑量之放射碘-131同位素治療後，臨床上，下列何者為血液中追蹤 甲狀腺癌是否復發之生化指標？",
    "o": [
-    "四碘甲狀腺素（T4）",
-    "三碘甲狀腺素（T3）",
+    "四碘甲狀腺素（T₄）",
+    "三碘甲狀腺素（T₃）",
     "甲狀腺球蛋白（thyroglobulin）",
     "甲促素（TSH）"
    ],

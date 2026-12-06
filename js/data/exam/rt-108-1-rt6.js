@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt6'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "經評估需要使用長時間氧氣治療（long-term O2 therapy）的慢性阻塞性肺病（COPD）病人，若要能延長生命，建議氧氣治療時間是：",
+   "q": "經評估需要使用長時間氧氣治療（long-term O₂ therapy）的慢性阻塞性肺病（COPD）病人，若要能延長生命，建議氧氣治療時間是：",
    "o": [
     "睡覺時間使用",
     "活動時使用",
@@ -275,7 +275,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt6'] = {
    "o": [
     "肺功能正常，即可排除氣喘",
     "氣管激發試驗（provocation test）無助於氣喘之診斷",
-    "氣喘發作時，若PaCO2正常，表示輕度發作，無需太注意",
+    "氣喘發作時，若PaCO₂正常，表示輕度發作，無需太注意",
     "劇烈情緒變化亦會引發氣喘發作"
    ],
    "a": 3,
@@ -288,7 +288,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt6'] = {
    "q": "有關嚴重慢性阻塞性肺病（severe COPD）的肺功能檢查，下列敘述何者錯誤？",
    "o": [
     "確診是阻塞性通氣不良，必須以吸入支氣管擴張劑後之結果為準",
-    "1秒率（forced expiratory volume in 1 second/forced vital capacity，FEV1/FVC）必須小於70%",
+    "1秒率（forced expiratory volume in 1 second/forced vital capacity，FEV₁/FVC）必須小於70%",
     "若是肺氣腫為主的COPD，瀰散量檢查（diffusing capacity）會比預測值小",
     "若呈現過度充氣現象（dynamic hyperinflation），殘餘容積／全肺量（residual volume/total lungcapacity，RV/TLC）比值會小於預測值"
    ],
@@ -316,7 +316,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt6'] = {
    "q": "依據GOLD 2017 guideline的建議，組合式評估慢性阻塞性肺病（COPD）患者的方法，不包括下列何者？",
    "o": [
     "急性發作的頻率",
-    "第一秒用力吐氣容積（FEV1）",
+    "第一秒用力吐氣容積（FEV₁）",
     "瀰散量檢查（diffusion capacity）",
     "症狀嚴重度"
    ],
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt6'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "慢性阻塞性肺病（COPD）病人，走路時跟不上和他同年紀的朋友，甚至需要停下來喘口氣，定期回診一年來，醫師未曾因急性惡化給予特別治療。這次肺功能檢查（post-bronchodilator test）顯示FEV1/FVC：60%，FEV1為正常預測值的60%，這位病人所屬之mMRC grade？",
+   "q": "慢性阻塞性肺病（COPD）病人，走路時跟不上和他同年紀的朋友，甚至需要停下來喘口氣，定期回診一年來，醫師未曾因急性惡化給予特別治療。這次肺功能檢查（post-bronchodilator test）顯示FEV₁/FVC：60%，FEV₁為正常預測值的60%，這位病人所屬之mMRC grade？",
    "o": [
     "1",
     "2",
@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt6'] = {
    "o": [
     "6分鐘行走距離",
     "急性惡化數",
-    "第一秒用力吐氣容積（FEV1）",
+    "第一秒用力吐氣容積（FEV₁）",
     "體質量數（body mass index）"
    ],
    "a": 1,
@@ -494,7 +494,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt6'] = {
    "type": "single",
    "q": "關於急性呼吸窘迫症候群（ARDS）的敘述，下列何者錯誤？",
    "o": [
-    "急性呼吸窘迫症的臨床定義為PaO2/FiO2≦300",
+    "急性呼吸窘迫症的臨床定義為PaO₂/FiO₂≦300",
     "呼吸器所產生的氧氣傷害、氣壓傷害以及呼吸器的不當設定，皆會誘發呼吸器導致的肺損傷（ventilator-induced lung injury，VILI），加重急性呼吸窘迫症候群之傷害程度",
     "對於急性呼吸窘迫症的病人治療上，目前呼吸器的設定建議為高潮氣容積（high tidal volume）",
     "對於急性呼吸窘迫症的病人治療上，目前呼吸器的設定建議為高吐氣末正壓（high positive end expiratorypressure，PEEP）"
@@ -535,9 +535,9 @@ window.APP_EXAM_PAPERS['rt-108-1-rt6'] = {
    "type": "single",
    "q": "關於肺動脈栓塞的敘述，下列何者正確？",
    "o": [
-    "PaO2大於80 mm Hg可排除此病",
-    "若肺泡動脈血氧梯度（alveolar-arterial O2 gradient）正常，可排除此病",
-    "慢性阻塞性肺病（COPD）病人，若PaO2下降，可考慮此病",
+    "PaO₂大於80 mm Hg可排除此病",
+    "若肺泡動脈血氧梯度（alveolar-arterial O₂ gradient）正常，可排除此病",
+    "慢性阻塞性肺病（COPD）病人，若PaO₂下降，可考慮此病",
     "不會造成低血壓"
    ],
    "a": 2,
@@ -918,7 +918,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt6'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下圖3分鐘睡眠紀錄所顯示之呼吸事件為何者？（圖中頻道由上往下依序為E1-M2，E2- M2：眼動圖；F4-M1，C4-M1，O2- M1：腦電圖; CHIN：頦下肌電圖；ECG：心電圖；RLEG，LLEG：前脛骨肌電圖；SNOR：鼾聲；THER：口鼻溫度呼吸氣流；PRES：鼻腔壓力呼吸氣流；THO：胸部呼吸動作；ABD：腹部呼吸動作；SaO2：血氧飽和度）",
+   "q": "下圖3分鐘睡眠紀錄所顯示之呼吸事件為何者？（圖中頻道由上往下依序為E1-M2，E2- M2：眼動圖；F4-M1，C4-M1，O2- M1：腦電圖; CHIN：頦下肌電圖；ECG：心電圖；RLEG，LLEG：前脛骨肌電圖；SNOR：鼾聲；THER：口鼻溫度呼吸氣流；PRES：鼻腔壓力呼吸氣流；THO：胸部呼吸動作；ABD：腹部呼吸動作；SaO₂：血氧飽和度）",
    "o": [
     "中樞型呼吸中止",
     "阻塞型呼吸中止",

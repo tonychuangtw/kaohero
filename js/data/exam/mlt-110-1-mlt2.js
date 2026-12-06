@@ -22,7 +22,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt2'] = {
    "q": "下列何種血色素在鹼性環境下最不容易變性（denatured）？",
    "o": [
     "Hb A",
-    "Hb A2",
+    "Hb A₂",
     "Hb F",
     "Hb S"
    ],
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt2'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "某病人40歲，衰弱，無力；其CBC數據：MCV 67 fL，Hb 11.8 g/dL，Hct 34%，RBC 5.8 ×1012/L，Hb A4.8%。以鐵劑治療三星期無改善，則最有可能罹患下列何種疾病？",
+   "q": "某病人40歲，衰弱，無力；其CBC數據：MCV 67 fL，Hb 11.8 g/dL，Hct 34%，RBC 5.8 ×10¹²/L，Hb A₂ 4.8%。以鐵劑治療三星期無改善，則最有可能罹患下列何種疾病？",
    "o": [
     "Iron deficiency anemia",
     "β-thalassemia trait",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt2'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "正常成人的血液中Hb A2含量為：",
+   "q": "正常成人的血液中Hb A₂含量為：",
    "o": [
     "＜0.5%",
     "0.6～1.2%",
@@ -92,7 +92,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt2'] = {
    "q": "下列何者為惡性貧血（pernicious anemia）的致病原因？",
    "o": [
     "飲食長期缺乏維生素C",
-    "飲食長期缺乏維生素B12",
+    "飲食長期缺乏維生素B₁₂",
     "胃壁細胞無法分泌intrinsic factor",
     "飲食長期缺乏鐵"
    ],
@@ -108,7 +108,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt2'] = {
     "女性發生率多於男性",
     "周邊血液抹片特徵為RBC內涵體Howell-Jolly body",
     "周邊血液抹片RBC有Heinz bodies",
-    "G6PD的活性檢驗是以OD340偵測G6P"
+    "G6PD的活性檢驗是以OD₃₄₀偵測G6P"
    ],
    "a": 2,
    "exp": "✅ (C) G6PD 缺乏時紅血球抗氧化能力不足，氧化壓力下血色素變性形成 Heinz bodies，附著於細胞膜造成膜損傷與溶血，周邊血抹片可見 Heinz bodies（結晶紫染色）。\n❌ (A) G6PD 缺乏為 X 連鎖隱性遺傳，男性發生率多於女性。\n❌ (B) Howell-Jolly body 為核殘留，見於脾切除或巨球性貧血，非 G6PD 缺乏特徵。\n❌ (D) G6PD 活性檢驗以 OD340 偵測 NADPH 生成，而非 G6P。\n📚 出處：G6PD 缺乏症實驗室診斷；Heinz body 形成與 X 連鎖遺傳特性。"
@@ -879,7 +879,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt2'] = {
    "o": [
     "含有2條alpha globin胜肽",
     "有四個heme groups",
-    "heme中心的鐵為 Fe3+",
+    "heme中心的鐵為 Fe³⁺",
     "Hb F比Hb A不易釋出結合的氧分子"
    ],
    "a": 2,

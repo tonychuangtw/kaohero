@@ -49,10 +49,10 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt6'] = {
    "type": "single",
    "q": "中段尿液培養時，下列何種情況需要進行細菌鑑定與抗生素敏感性試驗？",
    "o": [
-    "≧102 CFU/mL",
-    "≧103 CFU/mL",
-    "≧104 CFU/mL",
-    "≧105 CFU/mL"
+    "≧10² CFU/mL",
+    "≧10³ CFU/mL",
+    "≧10⁴ CFU/mL",
+    "≧10⁵ CFU/mL"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：中段尿液培養菌量達 ≧10^5 CFU/mL 通常代表真正泌尿道感染，需進一步做菌種鑑定與抗生素敏感性試驗以指導治療。\n❌ (A) ≧10^2 CFU/mL 多見於污染或低菌量檢體，一般不進行完整鑑定。\n❌ (B) ≧10^3 CFU/mL 臨床意義不足，通常不作為鑑定與藥敏的門檻。\n❌ (C) ≧10^4 CFU/mL 仍低於傳統顯著菌尿症標準，多不須完整鑑定。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Urine culture 章節；Kass 顯著菌尿症標準 ≧10^5 CFU/mL。"
@@ -485,7 +485,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt6'] = {
    "o": [
     "Tetramethyl-p-phenylenediamine",
     "Sulfanilic acid",
-    "10% FeCl3",
+    "10% FeCl₃",
     "α-naphthol"
    ],
    "a": 0,
@@ -651,7 +651,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt6'] = {
    "type": "single",
    "q": "厭氧菌在Bacteroides bile esculin（BBE）agar上生長，使培養基呈黑色，其原因為何？",
    "o": [
-    "產生H2S",
+    "產生H₂S",
     "水解esculin",
     "Bile之氧化產物",
     "和bile形成化合物"
@@ -751,10 +751,10 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt6'] = {
    "type": "single",
    "q": "以瓊脂稀釋法（agar dilution method）測定MIC，最後接種菌量應達每一小點（spot）多少CFU？",
    "o": [
-    "1.5 × 108",
-    "1 × 109",
-    "1 × 106",
-    "1 × 104"
+    "1.5 × 10⁸",
+    "1 × 10⁹",
+    "1 × 10⁶",
+    "1 × 10⁴"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：agar dilution 測定 MIC 時，以多點接種器（replicator）將標準化菌液點種於含不同抗生素濃度之瓊脂，每小點接種菌量約 1 × 10^4 CFU，以確保判讀再現性。\n❌ (A) 1.5 × 10^8：為 0.5 McFarland 標準菌液之菌量，用於製備接種液，非最終每點菌量。\n❌ (B) 1 × 10^9：過高，非標準。\n❌ (C) 1 × 10^6：非 agar dilution 之標準接種量。\n📚 出處：CLSI M07-A 方法；臨床微生物學「Agar dilution MIC 測定」。"
@@ -793,8 +793,8 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt6'] = {
    "type": "single",
    "q": "住院病人若發燒高於38℃，按其恥骨有痛感，且連續兩次尿液培養出相同的單一致病菌，當菌落數至少為多少CFU/mL以上，可視為泌尿道感染？",
    "o": [
-    "103",
-    "104",
+    "10³",
+    "10⁴",
     "105",
     "106"
    ],

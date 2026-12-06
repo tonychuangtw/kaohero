@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph1'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列藥物在血中，何者主要會與α1-acid glycoprotein結合？",
+   "q": "下列藥物在血中，何者主要會與α₁-acid glycoprotein結合？",
    "o": [
     "amphotericin B",
     "barbiturates",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph1'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "NH4Cl可以加速下列各藥物之腎臟清除率，惟何者除外？",
+   "q": "NH₄Cl可以加速下列各藥物之腎臟清除率，惟何者除外？",
    "o": [
     "Phenobarbital",
     "Amphetamine",
@@ -80,7 +80,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph1'] = {
     "Esterase",
     "Cytochrome P450 protein",
     "NADH or NADPH cofactors",
-    "O2"
+    "O₂"
    ],
    "a": 0,
    "exp": "✅ (A) 酯酶催化的是水解反應，與氧化反應無關。\n❌ (B) 細胞色素 P450 是氧化反應的主要酵素。\n❌ (C) NADPH 提供氧化所需的電子。\n❌ (D) 分子氧是單氧酶反應的必要受質。\n📚 出處：Katzung, Drug Biotransformation"
@@ -252,7 +252,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph1'] = {
    "q": "患者服用下列何種藥物常有直立性低血壓的副作用？",
    "o": [
     "抗組織胺作用劑",
-    "β1-受體拮抗劑",
+    "β₁-受體拮抗劑",
     "α-受體拮抗劑",
     "ACE抑制劑"
    ],
@@ -305,7 +305,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph1'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列何藥物主要會抑制圖中位置7之H2O再吸收？",
+   "q": "下列何藥物主要會抑制圖中位置7之H₂O再吸收？",
    "o": [
     "Spironolactone",
     "ADH（antidiuretic hormone）antagonist",
@@ -505,8 +505,8 @@ window.APP_EXAM_PAPERS['pha-107-2-ph1'] = {
    "q": "長期使用phenytoin時會產生軟骨症（Osteomalacia），此係由於下列那一種維生素代謝異常所造成的？",
    "o": [
     "Vitamin D",
-    "Vitamin B6",
-    "Vitamin B12",
+    "Vitamin B₆",
+    "Vitamin B₁₂",
     "Vitamin E"
    ],
    "a": 0,
@@ -546,8 +546,8 @@ window.APP_EXAM_PAPERS['pha-107-2-ph1'] = {
    "type": "single",
    "q": "下列那一種維生素會增加週邊組織對於Levodopa的代謝作用？",
    "o": [
-    "Vitamin B6",
-    "Vitamin B12",
+    "Vitamin B₆",
+    "Vitamin B₁₂",
     "Vitamin D",
     "Vitamin E"
    ],
@@ -630,10 +630,10 @@ window.APP_EXAM_PAPERS['pha-107-2-ph1'] = {
    "type": "single",
    "q": "Dantrolene的毒性與抑制下列那一種離子之釋出有關？",
    "o": [
-    "Ca2+",
-    "Na+",
-    "K+",
-    "Zn2+"
+    "Ca²⁺",
+    "Na⁺",
+    "K⁺",
+    "Zn²⁺"
    ],
    "a": 0,
    "exp": "✅ (A) dantrolene 阻斷肌漿網 ryanodine 受體，抑制鈣離子釋出而使骨骼肌鬆弛；其肝毒性與此類作用背景相關。\n❌ (B) 它不影響鈉離子釋出。\n❌ (C) 與鉀離子通道無關。\n❌ (D) 鋅離子與其作用無關。\n📚 出處：Katzung, Skeletal Muscle Relaxants"
@@ -658,10 +658,10 @@ window.APP_EXAM_PAPERS['pha-107-2-ph1'] = {
    "type": "single",
    "q": "下圖是digitoxigenin的基本結構，那一個取代基是OH基？",
    "o": [
-    "R1",
-    "R2",
-    "R3",
-    "R4"
+    "R₁",
+    "R₂",
+    "R₃",
+    "R₄"
    ],
    "a": 3,
    "fig": "img/q/107100_305_11_46.webp",
@@ -699,7 +699,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為質子泵（proton pump）H+/K+-ATPase抑制劑？",
+   "q": "下列何者為質子泵（proton pump）H⁺/K⁺-ATPase抑制劑？",
    "o": [
     "nizatidine",
     "aripiprazole",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph1'] = {
    "q": "下列有關cevimeline之敘述，何者錯誤？",
    "o": [
     "含quinuclidine之結構",
-    "可作用於中樞及上皮組織之M1受體",
+    "可作用於中樞及上皮組織之M₁受體",
     "其sulfoxide之代謝物不具活性",
     "可治療Sjögren徵候群所產生之口乾症"
    ],
@@ -959,10 +959,10 @@ window.APP_EXAM_PAPERS['pha-107-2-ph1'] = {
    "type": "single",
    "q": "下列全身麻醉劑中，何者在體內代謝的百分比最高？",
    "o": [
-    "CHCl2CF2OCH3",
-    "CF3CHClOCHF2",
-    "CF3CHFOCHF2",
-    "CF3CHBrCl"
+    "CHCl₂CF₂OCH₃",
+    "CF₃CHClOCHF₂",
+    "CF₃CHFOCHF₂",
+    "CF₃CHBrCl"
    ],
    "a": 0,
    "exp": "✅ (A) CHCl₂CF₂OCH₃ 為 methoxyflurane，含可被代謝的甲基與氯原子，體內代謝率高達約 50%，也因此有氟離子腎毒性。\n❌ (B) CF₃CHClOCHF₂ 為 isoflurane，代謝率不到 1%。\n❌ (C) CF₃CHFOCHF₂ 為 desflurane，代謝率最低。\n❌ (D) CF₃CHBrCl 為 halothane，代謝率約 20%，仍低於 methoxyflurane。\n📚 出處：Katzung, General Anesthetics"
@@ -976,7 +976,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph1'] = {
     "在末端的氮上加入一個甲基可增加amphetamine-like作用",
     "S-(+)-異構物的amphetamine-like作用比R-(−)-異構物強",
     "1號位置的取代基由甲基改為丙基時，amphetamine-like作用減弱",
-    "將2號位置的-CH2-改為-CO-時，amphetamine-like作用減弱"
+    "將2號位置的-CH₂-改為-CO-時，amphetamine-like作用減弱"
    ],
    "a": 3,
    "exp": "✅ (D) 將 2 號位置的 -CH2- 改為 -CO-，得到的是 cathinone 型結構（cathinone、methcathinone 等）。這類化合物的中樞興奮與 amphetamine-like 作用並未減弱，反而與 amphetamine 相當甚至更強，故本敘述錯誤。\n❌ (A) 末端氮上加一個甲基即由 amphetamine 變成 methamphetamine，脂溶性提高、更易進入中樞，作用增強，敘述正確。\n❌ (B) amphetamine 的 S-(+)-異構物（dextroamphetamine）中樞作用約為 R-(−)-體的 3～4 倍，敘述正確。\n❌ (C) α 碳（1 號位置）取代基由甲基加大為丙基後，與單胺轉運體的立體適配變差、釋放兒茶酚胺的能力下降，敘述正確。\n📚 出處：Phenylethylamine 類中樞興奮劑之構效關係，Foye's Principles of Medicinal Chemistry 擬交感神經藥物章。"
@@ -1085,10 +1085,10 @@ window.APP_EXAM_PAPERS['pha-107-2-ph1'] = {
    "type": "single",
    "q": "下列有關hydrocortisone的結構修飾，何者不會顯著提高其glucocorticoid之活性？",
    "o": [
-    "修飾成∆1-cortisone",
+    "修飾成∆¹-cortisone",
     "導入11α-OH",
     "導入9α-F",
-    "導入16α-CH3"
+    "導入16α-CH₃"
    ],
    "a": 1,
    "exp": "✅ (B) 醣皮質素活性需要 11β-OH；改成 11α-OH 會失去與受體的關鍵氫鍵，活性不增反減。\n❌ (A) C1–C2 導入雙鍵（Δ1）使活性約增四倍。\n❌ (C) 9α-F 顯著提高醣皮質素活性。\n❌ (D) 16α-甲基提高活性並降低鈉滯留。\n📚 出處：Foye's Principles of Medicinal Chemistry—Steroid SAR"

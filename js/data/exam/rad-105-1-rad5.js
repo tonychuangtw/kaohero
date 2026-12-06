@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad5'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "在一60Co光子射束照野為15×15 cm2，SSD為80 cm，水下8 cm之百分深度劑量為66.5，則在SSD為100 cm時，相同照野相同深度下之百分深度劑量為何？",
+   "q": "在一⁶⁰Co光子射束照野為15×15 cm²，SSD為80 cm，水下8 cm之百分深度劑量為66.5，則在SSD為100 cm時，相同照野相同深度下之百分深度劑量為何？",
    "o": [
     "68.8",
     "60.9",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad5'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "使用60Co治療機，SSD=80 cm，治療照野10×10 cm2，在深度7公分處給予150 cGy，其百分深度劑量（PDD）為65，劑量率在dmax深度為100 cGy/min，試問治療時間應為多少分鐘？",
+   "q": "使用⁶⁰Co治療機，SSD=80 cm，治療照野10×10 cm²，在深度7公分處給予150 cGy，其百分深度劑量（PDD）為65，劑量率在dmax深度為100 cGy/min，試問治療時間應為多少分鐘？",
    "o": [
     "0.65",
     "1.25",
@@ -384,7 +384,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad5'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "以60Co來治療病人，已知SSD=80 cm 與照野10×10 cm2時，距射源80.5 cm處的空氣劑量率是150 cGy/min。在此設定下，其BSF=1.036，深度10 cm處的PDD=64.1。若想深度10 cm處劑量達250 cGy，需治療多少分鐘？",
+   "q": "以⁶⁰Co來治療病人，已知SSD=80 cm 與照野10×10 cm²時，距射源80.5 cm處的空氣劑量率是150 cGy/min。在此設定下，其BSF=1.036，深度10 cm處的PDD=64.1。若想深度10 cm處劑量達250 cGy，需治療多少分鐘？",
    "o": [
     "1.67",
     "2.51",
@@ -398,7 +398,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad5'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "以10×10 cm2照野，SSD=80 cm，6 MV的平行對照（parallel opposed）治療，已知病人的身體厚度為20 cm，中心點的百分深度劑量(PDD)=61.2；d=18.5 cm，PDD=31.5，若每照野在dmax處的照射劑量均為100 cGy，則深度10 cm處總劑量為多少cGy？",
+   "q": "以10×10 cm²照野，SSD=80 cm，6 MV的平行對照（parallel opposed）治療，已知病人的身體厚度為20 cm，中心點的百分深度劑量(PDD)=61.2；d=18.5 cm，PDD=31.5，若每照野在dmax處的照射劑量均為100 cGy，則深度10 cm處總劑量為多少cGy？",
    "o": [
     "122.4",
     "131.5",
@@ -566,7 +566,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad5'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "一個患者含有60 mg鐳當量的137Cs，患者吸收了30%的輻射，請問距離4公尺處的曝露率約為多少mR/hr？（曝露率常數：226Ra=8.25 R•cm2/mg•hr；137Cs=3.26 R•cm2/mCi•hr）",
+   "q": "一個患者含有60 mg鐳當量的¹³⁷Cs，患者吸收了30%的輻射，請問距離4公尺處的曝露率約為多少mR/hr？（曝露率常數：²²⁶Ra=8.25 R•cm²/mg•hr；¹³⁷Cs=3.26 R•cm²/mCi•hr）",
    "o": [
     "2.2",
     "3.5",
@@ -595,7 +595,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad5'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "有一高劑量率192Ir射源，其空氣克馬強度為4.5×104 µGym2h-1，若射源距屏蔽外計算位置1.5 m，且劑量限值為2 mrem/h，則所需屏蔽牆的厚度為多少公分？（屏蔽牆的TVL=15cm）",
+   "q": "有一高劑量率¹⁹²Ir射源，其空氣克馬強度為4.5×10⁴ µGym²h⁻¹，若射源距屏蔽外計算位置1.5 m，且劑量限值為2 mrem/h，則所需屏蔽牆的厚度為多少公分？（屏蔽牆的TVL=15cm）",
    "o": [
     "15",
     "30",
@@ -678,7 +678,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad5'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下圖那一條曲線是60Co在水中所造成的深度劑量？",
+   "q": "下圖那一條曲線是⁶⁰Co在水中所造成的深度劑量？",
    "o": [
     "b",
     "c",
@@ -1032,7 +1032,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad5'] = {
    "q": "請問下圖最可能是那一種偵檢器？",
    "o": [
     "G-M counter",
-    "BF3 counter",
+    "BF₃ counter",
     "Ionization chamber",
     "Amorphous silicon photodiodes"
    ],

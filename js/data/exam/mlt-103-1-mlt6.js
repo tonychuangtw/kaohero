@@ -176,7 +176,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt6'] = {
    "q": "要以單一劑量vancomycin篩檢抗萬古黴素腸球菌（VRE）時，下列何種作法錯誤？",
    "o": [
     "使用含1 mg/mL vancomycin之Mueller-Hinton agar",
-    "接種原菌量為105-6 CFU/spot",
+    "接種原菌量為10⁵⁻⁶ CFU/spot",
     "35℃培養24小時後判讀",
     "判讀時產生多於一個以上的菌落，即視為VRE"
    ],
@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt6'] = {
    "q": "下列何種生化試驗可以區分Escherichia coli與Edwardsiella tarda？",
    "o": [
     "urease試驗",
-    "H2S試驗",
+    "H₂S試驗",
     "oxidase試驗",
     "VP試驗"
    ],
@@ -763,8 +763,8 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt6'] = {
    "type": "single",
    "q": "自動化儀器利用生物冷光法（Bioluminescence）分析細菌的活性，係在偵測細菌產生的︰",
    "o": [
-    "CO2",
-    "H2O",
+    "CO₂",
+    "H₂O",
     "ATP",
     "pH change"
    ],
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt6'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列何種尿液檢體之培養，是以＞l05 CFU/mL的菌落數作為判讀陽性之標準？",
+   "q": "下列何種尿液檢體之培養，是以＞l0⁵ CFU/mL的菌落數作為判讀陽性之標準？",
    "o": [
     "服用抗生素之病患",
     "膀胱穿刺",

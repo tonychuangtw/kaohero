@@ -152,7 +152,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt4'] = {
    "o": [
     "應設定較大的潮氣容積，12～15 mL/kg",
     "應設定較高的尖峰吸氣流速，大於60 L/min",
-    "可使用PEEP 5～10 cm H2O",
+    "可使用PEEP 5～10 cm H₂O",
     "使用完全支持型通氣（full support ventilation）模式"
    ],
    "a": 0,
@@ -261,7 +261,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "病人使用容積控制型通氣（volume-controlled ventilation），其潮氣容積為600 mL，吸氣流速為60 L/min，吐氣末陽壓為5 cm H2O。測得尖峰氣道壓為35 cm H2O，吸氣高原壓為25cm H2O，使用的呼吸器管路其彈性係數為5 mL/cm H2O。則靜態順應性（staticcompliance）值為多少mL/cm H2O？",
+   "q": "病人使用容積控制型通氣（volume-controlled ventilation），其潮氣容積為600 mL，吸氣流速為60 L/min，吐氣末陽壓為5 cm H₂O。測得尖峰氣道壓為35 cm H₂O，吸氣高原壓為25cm H₂O，使用的呼吸器管路其彈性係數為5 mL/cm H₂O。則靜態順應性（staticcompliance）值為多少mL/cm H₂O？",
    "o": [
     "30",
     "25",
@@ -376,9 +376,9 @@ window.APP_EXAM_PAPERS['rt-103-2-rt4'] = {
    "type": "single",
    "q": "下列有關急性呼吸衰竭（acute respiratory failure）的定義何者正確？",
    "o": [
-    "動脈血氧分壓（PaO2）突然下降至50 mm Hg以下",
-    "動脈血氧飽和度（SaO2）突然下降至90%以下",
-    "動脈血二氧化碳分壓（PaCO2）上升至60 mm Hg以上",
+    "動脈血氧分壓（PaO₂）突然下降至50 mm Hg以下",
+    "動脈血氧飽和度（SaO₂）突然下降至90%以下",
+    "動脈血二氧化碳分壓（PaCO₂）上升至60 mm Hg以上",
     "動脈血酸鹼值小於7.35"
    ],
    "void": true,
@@ -388,7 +388,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt4'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "一位急性心因性肺水腫病人因嚴重低血氧而使用呼吸器，下列有關此類病人呼吸器的初始設定原則那些正確？①呼吸次數＝10-15 bpm ②潮氣容積＝8-10 mL/kg ③PEEP＝5-10 cmH2O ④氧氣濃度＝0.5",
+   "q": "一位急性心因性肺水腫病人因嚴重低血氧而使用呼吸器，下列有關此類病人呼吸器的初始設定原則那些正確？①呼吸次數＝10-15 bpm ②潮氣容積＝8-10 mL/kg ③PEEP＝5-10 cmH₂O ④氧氣濃度＝0.5",
    "o": [
     "僅①②③",
     "僅①②④",
@@ -401,7 +401,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt4'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "一位病人有支氣管肋膜瘻管且使用呼吸器，下列有關此類病人呼吸器的初始設定那些正確？①呼吸次數＝6-20 bpm ②潮氣容積＝8-10 mL/kg ③PEEP＝5 cm H2O ④FiO2＝1.0",
+   "q": "一位病人有支氣管肋膜瘻管且使用呼吸器，下列有關此類病人呼吸器的初始設定那些正確？①呼吸次數＝6-20 bpm ②潮氣容積＝8-10 mL/kg ③PEEP＝5 cm H₂O ④FiO₂＝1.0",
    "o": [
     "①③",
     "②④",
@@ -497,7 +497,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt4'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "病人使用 Puritan Bennett 840 呼吸器，接受 BiLevel Ventilation 模式，PEEPH 設定為 20cm H2O，PEEPL 為 5 cm H2O，最高的氣道壓為多少 cm H2O？",
+   "q": "病人使用 Puritan Bennett 840 呼吸器，接受 BiLevel Ventilation 模式，PEEPH 設定為 20cm H₂O，PEEPL 為 5 cm H₂O，最高的氣道壓為多少 cm H₂O？",
    "o": [
     "10",
     "15",
@@ -685,7 +685,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt4'] = {
    "o": [
     "過低會導致呼吸性鹼中毒",
     "過高會導致呼吸性酸中毒",
-    "過低會導致氧合血紅素解離曲線（HbO2 dissociation curve）向左移",
+    "過低會導致氧合血紅素解離曲線（HbO₂ dissociation curve）向左移",
     "過低會導致Haldane effect，使氧氣不易由外界進入肺部"
    ],
    "a": 3
@@ -777,7 +777,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt4'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "ARDS病人使用機械通氣治療時，採肺保護性策略（lung protective strategy）之原則為何？①low tidal volume 6 mL/kg ②plateau pressure < 30 cm H2O ③permissive hypercapnia④維持適當的 PEEP ⑤維持 SaO2 ≧ 92%",
+   "q": "ARDS病人使用機械通氣治療時，採肺保護性策略（lung protective strategy）之原則為何？①low tidal volume 6 mL/kg ②plateau pressure < 30 cm H₂O ③permissive hypercapnia④維持適當的 PEEP ⑤維持 SaO₂ ≧ 92%",
    "o": [
     "①②③④",
     "①②③⑤",
@@ -833,7 +833,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt4'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "當使用呼吸器病人的吐氣末陽壓（PEEP）設定由 10 增加到 15 cm H2O 時，下列何種情況不可能發生？",
+   "q": "當使用呼吸器病人的吐氣末陽壓（PEEP）設定由 10 增加到 15 cm H₂O 時，下列何種情況不可能發生？",
    "o": [
     "動脈血氧分壓增加",
     "血壓上升",
@@ -874,7 +874,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt4'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "3 公斤的足月兒使用高頻噴射通氣（HFJV）治療，呼吸器的設定為：PIP=22 cm H2O，PEEP=11 cm H2O，frequency= 420次／分，噴射供氣時間= 0.02秒，氧氣濃度= 40%，動脈血氣體分析為：pH=7.3，PaCO2=55 mm Hg，PaO2=90 mm Hg，根據以上資料下列那項處置較為適當？",
+   "q": "3 公斤的足月兒使用高頻噴射通氣（HFJV）治療，呼吸器的設定為：PIP=22 cm H₂O，PEEP=11 cm H₂O，frequency= 420次／分，噴射供氣時間= 0.02秒，氧氣濃度= 40%，動脈血氣體分析為：pH=7.3，PaCO₂=55 mm Hg，PaO₂=90 mm Hg，根據以上資料下列那項處置較為適當？",
    "o": [
     "PEEP降低",
     "呼吸次數減少",
@@ -1003,10 +1003,10 @@ window.APP_EXAM_PAPERS['rt-103-2-rt4'] = {
    "type": "single",
    "q": "關於非侵襲性陽壓呼吸器的調整，當呼吸次數固定時，下列敘述何者正確？",
    "o": [
-    "只升高吸氣氣道陽壓（IPAP），動脈血中二氧化碳分壓（PaCO2）會升高",
-    "只升高吐氣氣道陽壓（EPAP），動脈血中二氧化碳分壓（PaCO2）會升高",
+    "只升高吸氣氣道陽壓（IPAP），動脈血中二氧化碳分壓（PaCO₂）會升高",
+    "只升高吐氣氣道陽壓（EPAP），動脈血中二氧化碳分壓（PaCO₂）會升高",
     "只降低吸氣氣道陽壓（IPAP），每分鐘通氣量（minute ventilation）會升高",
-    "只升高吐氣氣道陽壓（EPAP），動脈血氧分壓（PaO2）會降低"
+    "只升高吐氣氣道陽壓（EPAP），動脈血氧分壓（PaO₂）會降低"
    ],
    "a": 1,
    "exp": "✅ (B) 壓力支持＝IPAP－EPAP。固定IPAP而只升高EPAP，支持壓差變小；若呼吸次數及其他條件不變，潮氣容積與肺泡通氣量可下降，使PaCO₂升高。\n❌ (A) 單獨升高IPAP會增加支持壓差，PaCO₂通常下降。\n❌ (C) 單獨降低IPAP會減少支持壓差，每分鐘通氣量通常下降。\n❌ (D) 適度升高EPAP可維持肺泡或上呼吸道開放，PaO₂未必下降。\n📚 出處：雙相陽壓通氣的壓力支持差、肺泡通氣與氧合。"
@@ -1029,12 +1029,12 @@ window.APP_EXAM_PAPERS['rt-103-2-rt4'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "某病人使用非侵襲性陽壓呼吸器的 spontaneous/timed 通氣模式，原始設定 IPAP 15 cmH2O、EPAP 5 cm H2O，呼吸器設定次數 14 bpm，病人呼吸次數小於 14 bpm。因為病人血氧降低，更改設定為 IPAP 15 cm H2O、EPAP 8 cm H2O，呼吸器設定次數 14 bpm，病人呼吸次數 18 bpm。關於上述變動，下列敘述何者正確？",
+   "q": "某病人使用非侵襲性陽壓呼吸器的 spontaneous/timed 通氣模式，原始設定 IPAP 15 cmH₂O、EPAP 5 cm H₂O，呼吸器設定次數 14 bpm，病人呼吸次數小於 14 bpm。因為病人血氧降低，更改設定為 IPAP 15 cm H₂O、EPAP 8 cm H₂O，呼吸器設定次數 14 bpm，病人呼吸次數 18 bpm。關於上述變動，下列敘述何者正確？",
    "o": [
-    "原始設定病人每分鐘獲得 14 次 10 cm H2O 的壓力支持",
-    "原始設定病人每分鐘獲得 14 次 15 cm H2O 的壓力控制",
-    "更改後病人每分鐘獲得 14 次 15 cm H2O 的壓力支持",
-    "更改後病人每分鐘獲得 18 次 7 cm H2O 的壓力支持"
+    "原始設定病人每分鐘獲得 14 次 10 cm H₂O 的壓力支持",
+    "原始設定病人每分鐘獲得 14 次 15 cm H₂O 的壓力控制",
+    "更改後病人每分鐘獲得 14 次 15 cm H₂O 的壓力支持",
+    "更改後病人每分鐘獲得 18 次 7 cm H₂O 的壓力支持"
    ],
    "a": 3,
    "exp": "✅ (D) 調整後病人每分鐘自發呼吸18次，高於備援頻率14次；每次成功觸發所得的壓力支持＝15－8＝7 cmH₂O。\n❌ (A) 原設定壓差雖為10，但自發頻率不足，14次中包含機器定時補送的呼吸。\n❌ (B) 15是IPAP，原設定高於EPAP的壓差為10，也不能把14次全算成定時呼吸。\n❌ (C) 調整後的14次是備援頻率，15則是IPAP，兩者都不是實際自發支持的數值。\n📚 出處：雙相陽壓S/T模式的自發觸發、備援頻率與支持壓差。"
@@ -1117,7 +1117,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt4'] = {
    "o": [
     "sensitivity",
     "tidal volume",
-    "FiO2",
+    "FiO₂",
     "rate"
    ],
    "a": 0,

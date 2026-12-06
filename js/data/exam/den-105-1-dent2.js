@@ -493,7 +493,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent2'] = {
     "用冰水來調拌，凝固膨脹變大",
     "加快調拌速度，凝固膨脹變小",
     "降低水粉（W/P）比，凝固膨脹變大",
-    "用含1% K2SO4水調拌，凝固膨脹變大"
+    "用含1% K₂SO₄水調拌，凝固膨脹變大"
    ],
    "a": 2,
    "exp": "✅ (C) 降低水粉比使晶體成長時互相推擠的機會增加，凝固膨脹隨之變大（強度也提高）。\n❌ (A) 冰水延長凝固時間，膨脹量反而減少。\n❌ (B) 加快調拌會打斷晶體並使膨脹「增加」，不是減少。\n❌ (D) 硫酸鉀是加速劑，它縮短凝固時間並降低膨脹量。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，石膏產品章節"
@@ -924,7 +924,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent2'] = {
    "type": "single",
    "q": "Aspirin之止痛、解熱和抗發炎作用的機轉，和抑制下列何種酶之活性有關？",
    "o": [
-    "Phospholipase A2",
+    "Phospholipase A₂",
     "Lipoxygenase",
     "Cyclooxygenase",
     "Phospholipase C"
@@ -1062,7 +1062,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent2'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "屬於選擇性β2-adrenergic agonists者為：",
+   "q": "屬於選擇性β₂-adrenergic agonists者為：",
    "o": [
     "Metaproterenol（Alupent）",
     "Epinephrine（Adrenalin）",

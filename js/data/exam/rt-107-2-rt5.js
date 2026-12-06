@@ -162,7 +162,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt5'] = {
    "q": "68歲抽菸男性初次懷疑 idiopathic pulmonary fibrosis（IPF），下列敘述何者正確？",
    "o": [
     "若抗核抗體ANA（anti-nuclear antibody）檢驗結果為陽性，極可能是紅斑性狼瘡引起肺纖維化",
-    "肺功能若FEV1/FVC＜0.7，應考慮合併慢性阻塞性肺病的可能",
+    "肺功能若FEV₁/FVC＜0.7，應考慮合併慢性阻塞性肺病的可能",
     "類固醇是目前治療的主流",
     "電腦斷層以毛玻璃樣的變化（ground glass opacity）為主"
    ],
@@ -175,10 +175,10 @@ window.APP_EXAM_PAPERS['rt-107-2-rt5'] = {
    "type": "single",
    "q": "病人因肺炎合併呼吸衰竭，下列情況何者符合2012年新版柏林定義（Berlin definition）的嚴重（severe）急性呼吸窘迫症候群？",
    "o": [
-    "PaO2/FiO2= 80，PCV mode，PEEP 14 cm H2O",
-    "PaO2/FiO2= 50，PCV mode，PEEP 4 cm H2O",
-    "PaO2/FiO2=130，使用 non-rebreathing mask，O2 flow =15 L/min",
-    "PaO2/FiO2=210，CPAP mode，PEEP 6 cm H2O"
+    "PaO₂/FiO₂= 80，PCV mode，PEEP 14 cm H₂O",
+    "PaO₂/FiO₂= 50，PCV mode，PEEP 4 cm H₂O",
+    "PaO₂/FiO₂=130，使用 non-rebreathing mask，O₂ flow =15 L/min",
+    "PaO₂/FiO₂=210，CPAP mode，PEEP 6 cm H₂O"
    ],
    "a": 0,
    "exp": "✅ (A) 柏林定義的重度氧合條件為 PaO₂/FiO₂≤100 mmHg，且 PEEP≥5 cmH₂O。比值 80、PEEP 14 同時符合。\n❌ (B) 比值雖僅 50，但 PEEP 4 未達分級要求。\n❌ (C) 比值 130 高於重度門檻，非再吸入面罩也未提供規定的 PEEP。\n❌ (D) 比值 210、CPAP 6 符合輕度的氧合條件。\n📚 出處：[2012 年 ARDS 柏林定義〈低氧血症與嚴重度分級〉](https://pubmed.ncbi.nlm.nih.gov/22926653/)"
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt5'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "一60歲女性，因肺部纖維化慢性呼吸衰竭，長期使用呼吸器。設定為：pressure control mode，FiO2：0.5，IP：24 cm H2O，RR：28次／分，I time：0.7秒，潮氣容積平時均可維持在200mL左右。一日病人突然呼吸急促，且在同樣設定下潮氣容積掉到只剩下100mL。胸部X光顯示如下，接下來的處置何者最為合適？",
+   "q": "一60歲女性，因肺部纖維化慢性呼吸衰竭，長期使用呼吸器。設定為：pressure control mode，FiO₂：0.5，IP：24 cm H₂O，RR：28次／分，I time：0.7秒，潮氣容積平時均可維持在200mL左右。一日病人突然呼吸急促，且在同樣設定下潮氣容積掉到只剩下100mL。胸部X光顯示如下，接下來的處置何者最為合適？",
    "o": [
     "緊急置放胸管",
     "調高呼吸器的吐氣末正壓",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt5'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "一位16歲女性病人，無抽菸史，因上呼吸道感染併發氣喘急性發作被家人送至急診。病人呈急性呼吸窘迫狀況，呼吸輔助肌使用，呼吸次數每分鐘16次，聽診發現兩肺瀰漫性喘鳴音（wheezing），動脈血氣體分析結果，PaCO2：45 mm Hg，代表何種狀況？",
+   "q": "一位16歲女性病人，無抽菸史，因上呼吸道感染併發氣喘急性發作被家人送至急診。病人呈急性呼吸窘迫狀況，呼吸輔助肌使用，呼吸次數每分鐘16次，聽診發現兩肺瀰漫性喘鳴音（wheezing），動脈血氣體分析結果，PaCO₂：45 mm Hg，代表何種狀況？",
    "o": [
     "無任何臨床意義",
     "病人之病情已經改善",
@@ -261,7 +261,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt5'] = {
    "o": [
     "可能出現Cheyne-Stokes呼吸型態",
     "可能出現Biot呼吸型態",
-    "降低PaCO2可以使顱內壓下降",
+    "降低PaCO₂可以使顱內壓下降",
     "呼吸器高換氣量的設定常可使顱內壓降低的效果持續3天以上"
    ],
    "a": 3,
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt5'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "40歲，150公分，120 公斤因為手術而臥床插管已3週的李小姐，end-tidal PCO2突然下降，可能發生了何種狀況？",
+   "q": "40歲，150公分，120 公斤因為手術而臥床插管已3週的李小姐，end-tidal PCO₂突然下降，可能發生了何種狀況？",
    "o": [
     "急性肺栓塞",
     "肺部萎縮",
@@ -647,7 +647,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "關於使用體外膜性二氧化碳移除機（extracorporeal carbon dioxide removal，ECCO2R）病人的呼吸器調整及監測，下列何者錯誤？",
+   "q": "關於使用體外膜性二氧化碳移除機（extracorporeal carbon dioxide removal，ECCO₂R）病人的呼吸器調整及監測，下列何者錯誤？",
    "o": [
     "潮氣容積可調小",
     "呼吸次數可調降",
@@ -702,9 +702,9 @@ window.APP_EXAM_PAPERS['rt-107-2-rt5'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "急性呼吸窘迫症候群使用呼吸反比（IRV）呼吸器的病人，動脈血氣體分析顯示PaO2：200 mm Hg，FiO2：0.8，SaO2：100%時，下列的判讀與處置最不正確？",
+   "q": "急性呼吸窘迫症候群使用呼吸反比（IRV）呼吸器的病人，動脈血氣體分析顯示PaO₂：200 mm Hg，FiO₂：0.8，SaO₂：100%時，下列的判讀與處置最不正確？",
    "o": [
-    "降低FiO2",
+    "降低FiO₂",
     "增加PEEP",
     "停止IRV",
     "此時病人處於氧合過量的狀態"
@@ -758,7 +758,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt5'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列有關血氧計（oximeter）與血氧飽和度（SpO2）的敘述，何者正確？",
+   "q": "下列有關血氧計（oximeter）與血氧飽和度（SpO₂）的敘述，何者正確？",
    "o": [
     "一氧化碳中毒者可用一般血氧計估計血氧狀態",
     "血氧計的血氧飽和度讀數受血紅素濃度影響很大，輕度貧血就會產生嚴重誤差",
@@ -772,7 +772,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt5'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "敗血性休克病人的中心靜脈血氧飽和度（central venous O2 saturation）為55%，血壓95/65 mm Hg，動脈血氧飽和度為96%，血紅素為6.0 gm/dL。若要改善中心靜脈血氧飽和度，下列何者處置最適當？",
+   "q": "敗血性休克病人的中心靜脈血氧飽和度（central venous O₂ saturation）為55%，血壓95/65 mm Hg，動脈血氧飽和度為96%，血紅素為6.0 gm/dL。若要改善中心靜脈血氧飽和度，下列何者處置最適當？",
    "o": [
     "提高吸入氧氣分壓",
     "給予升壓劑",
@@ -788,7 +788,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt5'] = {
    "type": "single",
    "q": "Surviving Sepsis Campaign對於敗血症及敗血性休克監測的建議，下列何者正確？",
    "o": [
-    "需測central venous O2（SVO2）瞭解組織灌流情形",
+    "需測central venous O₂（SVO₂）瞭解組織灌流情形",
     "可用passive leg rise偵測輸液反應",
     "對於敗血性休克病患，應常規以中央靜脈壓指引輸液給予",
     "對於敗血症引起的急性呼吸窘迫症候群，應常規用肺動脈導管監測"
@@ -828,7 +828,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt5'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "一位高血壓病人因肺炎引起呼吸衰竭使用呼吸器，抽測動脈血氣體分析數值如下pH：7.5，PaO2：108 mmHg，PaCO2：23 mm Hg，血壓為150/80 mm Hg，下列處置何者最適當？",
+   "q": "一位高血壓病人因肺炎引起呼吸衰竭使用呼吸器，抽測動脈血氣體分析數值如下pH：7.5，PaO₂：108 mmHg，PaCO₂：23 mm Hg，血壓為150/80 mm Hg，下列處置何者最適當？",
    "o": [
     "降低潮氣容積",
     "增加呼吸次數",
@@ -900,8 +900,8 @@ window.APP_EXAM_PAPERS['rt-107-2-rt5'] = {
    "type": "single",
    "q": "有關呼吸器相關肺炎之診斷，檢體之定量培養收集方法，下列何者錯誤？",
    "o": [
-    "氣管抽吸法之細菌培養診斷閾值為105 CFU/mL",
-    "肺泡灌洗術之細菌培養診斷閾值為103 CFU/mL",
+    "氣管抽吸法之細菌培養診斷閾值為10⁵ CFU/mL",
+    "肺泡灌洗術之細菌培養診斷閾值為10³ CFU/mL",
     "氣管抽吸法之敏感度優於肺泡灌洗術",
     "肺泡灌洗術之準確度優於氣管抽吸法"
    ],
@@ -943,9 +943,9 @@ window.APP_EXAM_PAPERS['rt-107-2-rt5'] = {
    "q": "下列有關肺部保護性通氣（lung protective ventilation）策略的敘述，何者正確？",
    "o": [
     "潮氣容積開始可以設10～12 mL/kg，之後慢慢調至6～8 mL/kg",
-    "高原壓力不要超過40 cm H2O，以免肺泡破裂",
-    "最小吐氣末正壓需維持10 cm H2O，避免肺泡塌陷",
-    "只要pH不低於7.30，PaCO2可以允許上升，高於正常值沒關係"
+    "高原壓力不要超過40 cm H₂O，以免肺泡破裂",
+    "最小吐氣末正壓需維持10 cm H₂O，避免肺泡塌陷",
+    "只要pH不低於7.30，PaCO₂可以允許上升，高於正常值沒關係"
    ],
    "a": 3,
    "exp": "✅ (D) 為限制肺泡過度伸展，可接受 PaCO₂ 高於正常值。pH 仍達 7.30 且無禁忌時，不必為使 PaCO₂ 正常而增加傷肺的通氣量。\n❌ (A) ARDS 通常從預測體重約 6 mL/kg 的低潮氣容積開始。\n❌ (B) 高原壓通常以不超過約 30 cmH₂O 為目標，40 過高。\n❌ (C) PEEP 依氧合、肺可復張性及循環反應調整，沒有人人至少 10 的要求。\n📚 出處：[ATS 成人 ARDS 指引〈低潮氣容積與吸氣壓力限制〉](https://doi.org/10.1164/rccm.202311-2011ST)"
@@ -1120,7 +1120,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt5'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "承上題，病人血壓之後又惡化，在高劑量升壓劑（norepinephrine 20 mcg/min）及持續給予輸液後仍只有85/45 mm Hg，且開始呈現呼吸急促及心跳加快現象。動脈血氣體顯示為，pH：7.15，PaCO2：22 mmHg，PaO2：78 mm Hg，HCO3-：10 mEq/L。下列治療，何者較不適當？",
+   "q": "承上題，病人血壓之後又惡化，在高劑量升壓劑（norepinephrine 20 mcg/min）及持續給予輸液後仍只有85/45 mm Hg，且開始呈現呼吸急促及心跳加快現象。動脈血氣體顯示為，pH：7.15，PaCO₂：22 mmHg，PaO₂：78 mm Hg，HCO₃⁻：10 mEq/L。下列治療，何者較不適當？",
    "o": [
     "考慮給予氣管內插管跟機械通氣治療",
     "給予第二種升壓劑，而dopamine的順位擺在vasopressin之前",

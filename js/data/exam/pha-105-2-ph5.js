@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph5'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "陳先生以spirometry檢測肺功能，數據如下：FEV1/FVC：63%；FEV1：40%。依據2013 GOLD guidelines分級標準，其慢性阻塞性肺疾（COPD）嚴重度為：",
+   "q": "陳先生以spirometry檢測肺功能，數據如下：FEV₁/FVC：63%；FEV₁：40%。依據2013 GOLD guidelines分級標準，其慢性阻塞性肺疾（COPD）嚴重度為：",
    "o": [
     "stageⅠ：mild",
     "stageⅡ：moderate",
@@ -274,7 +274,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph5'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "成人經驗性使用短效吸入型β2-agonists緩解氣喘急性發作，第一小時內應間隔多久再給下一個劑量？",
+   "q": "成人經驗性使用短效吸入型β₂-agonists緩解氣喘急性發作，第一小時內應間隔多久再給下一個劑量？",
    "o": [
     "1分鐘",
     "3分鐘",
@@ -458,8 +458,8 @@ window.APP_EXAM_PAPERS['pha-105-2-ph5'] = {
    "type": "single",
    "q": "有關慢性腎臟病（chronic kidney disease, CKD）的敘述，下列何者錯誤？",
    "o": [
-    "effective glomerular filtration rate（eGFR）是CKD分期的主要指標，其中eGFR 30～59 mL/min/1.73 m2者屬於stage 3 CKD",
-    "eGFR＜15 mL/min/1.73 m2者屬於 stage 5 CKD，即end-stage renal disease（ESRD），且需要透析",
+    "effective glomerular filtration rate（eGFR）是CKD分期的主要指標，其中eGFR 30～59 mL/min/1.73 m²者屬於stage 3 CKD",
+    "eGFR＜15 mL/min/1.73 m²者屬於 stage 5 CKD，即end-stage renal disease（ESRD），且需要透析",
     "糖尿病、高血壓及腎絲球腎炎是最常見CKD的起始因子（initiation factors）",
     "除了糖尿病、高血壓及蛋白尿之外，吸菸及肥胖也是CKD的進展因子（progression factors）"
    ],
@@ -669,7 +669,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph5'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "王小姐45歲，2年前診斷有hypothyroidism，以levothyroxine（L-thyroxine）150 µg PO qd控制良好。近來因膽固醇過高、貧血及十二指腸潰瘍，併用①lovastatin、②ferrous sulfate、③sucralfate。最近抽血檢查free T4 0.5 ng/dL (normal, 0.7～1.9)，TSH 22 microunits/mL (normal, 0.4～4.0)，那些併用藥品會造成上述檢查數值的異常？",
+   "q": "王小姐45歲，2年前診斷有hypothyroidism，以levothyroxine（L-thyroxine）150 µg PO qd控制良好。近來因膽固醇過高、貧血及十二指腸潰瘍，併用①lovastatin、②ferrous sulfate、③sucralfate。最近抽血檢查free T₄ 0.5 ng/dL (normal, 0.7～1.9)，TSH 22 microunits/mL (normal, 0.4～4.0)，那些併用藥品會造成上述檢查數值的異常？",
    "o": [
     "①②③",
     "僅②③",

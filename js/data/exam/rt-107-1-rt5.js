@@ -61,10 +61,10 @@ window.APP_EXAM_PAPERS['rt-107-1-rt5'] = {
    "type": "single",
    "q": "急性呼吸窘迫症候群病人呼吸器設定的初始目標是：",
    "o": [
-    "維持SpO2 88～95%，並且控制PaCO2＜40 mm Hg",
-    "維持SpO2 88～95%，PaCO2之數值非首要目標",
-    "維持PaCO2＜40 mm Hg，SpO2之數值非首要目標",
-    "SpO2及PaCO2之數值均非呼吸器設定之目標"
+    "維持SpO₂ 88～95%，並且控制PaCO₂＜40 mm Hg",
+    "維持SpO₂ 88～95%，PaCO₂之數值非首要目標",
+    "維持PaCO₂＜40 mm Hg，SpO₂之數值非首要目標",
+    "SpO₂及PaCO₂之數值均非呼吸器設定之目標"
    ],
    "a": 1,
    "exp": "✅ (B) 依 ARDSNet 肺保護通氣策略，SpO₂ 目標為 88～95%。若酸鹼狀態可接受，可容許 PaCO₂ 上升，以免為增加通氣而過度拉伸肺泡。\n❌ (A) 不必把 PaCO₂ 壓到 40 mmHg 以下。\n❌ (C) 優先維持可接受的氧合，仍須監測 SpO₂。\n❌ (D) SpO₂ 可用來調整吸入氧濃度及吐氣末正壓。\n📚 出處：[ARDSNet 肺保護通氣與氧合目標](https://biolincc.nhlbi.nih.gov/media/studies/alta/Protocol.pdf)"
@@ -158,7 +158,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt5'] = {
    "type": "single",
    "q": "根據2017年新版的慢性阻塞性肺病指引（GOLD guideline），主要以下列何者區分為group ABCD？",
    "o": [
-    "主要以氣流限制和FEV1的嚴重度來決定",
+    "主要以氣流限制和FEV₁的嚴重度來決定",
     "加入綜合病人的症狀及發作頻率來決定",
     "以病人過去抽菸的量來評估",
     "以病人目前使用的藥物劑量來分組"
@@ -172,9 +172,9 @@ window.APP_EXAM_PAPERS['rt-107-1-rt5'] = {
    "type": "single",
    "q": "關於氣喘及慢性阻塞性肺病的肺功能檢查，下列敘述何者正確？",
    "o": [
-    "慢性阻塞性肺病病人常有第一秒用力吐氣容積（FEV1）下降",
+    "慢性阻塞性肺病病人常有第一秒用力吐氣容積（FEV₁）下降",
     "氣喘病人常有用力吐氣容積（FVC）下降",
-    "慢性阻塞性肺病病人FEV1/FVC 多為正常",
+    "慢性阻塞性肺病病人FEV₁/FVC 多為正常",
     "氣喘病人的一氧化碳瀰散量（DLco）多會下降"
    ],
    "a": 0,
@@ -294,7 +294,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt5'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "一位85歲男性，因呼吸困難至急診求治，意識清楚、體溫39℃、心跳110次/分、呼吸速率22次/分、血壓128/90 mm Hg，血氧SpO2 98%、胸部Ｘ光呈現右下浸潤、WBC：Count 9,800/mm3、platelets：100 x103/mm3，病患過去無血液疾病之病史。有關其治療及診斷，何者為適當？",
+   "q": "一位85歲男性，因呼吸困難至急診求治，意識清楚、體溫39℃、心跳110次/分、呼吸速率22次/分、血壓128/90 mm Hg，血氧SpO₂ 98%、胸部Ｘ光呈現右下浸潤、WBC：Count 9,800/mm³、platelets：100 x10³/mm³，病患過去無血液疾病之病史。有關其治療及診斷，何者為適當？",
    "o": [
     "生命跡象穩定，若無臨床出血現象，可給予藥物治療，急診出院回門診追蹤",
     "有出血之風險，須立即給予藥物治療及血小板補充後，始可急診出院回門診追蹤",
@@ -378,7 +378,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt5'] = {
    "q": "Surviving Sepsis Campaign對於敗血症引起的急性呼吸窘迫症候群呼吸器設定的建議，下列何者錯誤？",
    "o": [
     "潮氣容積目標為6 mL/kg",
-    "plateau pressure上限為30 cm H2O",
+    "plateau pressure上限為30 cm H₂O",
     "high PEEP比low PEEP更容易造成肺損傷",
     "在severe 急性呼吸窘迫症候群仍可做recruitment maneuver"
    ],
@@ -391,10 +391,10 @@ window.APP_EXAM_PAPERS['rt-107-1-rt5'] = {
    "type": "single",
    "q": "Surviving Sepsis Campaign對於敗血症引起急性呼吸窘迫症候群呼吸器設定的建議，下列何者錯誤？",
    "o": [
-    "對於PaO2/FiO2＜150，建議使用prone position",
+    "對於PaO₂/FiO₂＜150，建議使用prone position",
     "建議使用高頻振盪呼吸器（HFOV）",
     "對於非侵襲性正壓呼吸器並不推薦",
-    "對於PaO2/FiO2＜150，建議使用短於48小時的neuromuscular blocking agent"
+    "對於PaO₂/FiO₂＜150，建議使用短於48小時的neuromuscular blocking agent"
    ],
    "a": 1
   },
@@ -402,7 +402,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt5'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "男性65歲患者因發燒、咳嗽有膿痰來到急診，意識清楚、體溫38.6°C 、白血球數 16,500/mm3、胸部X光片顯示右下肺葉浸潤、痰液抹片顯示大量革蘭氏陽性球菌，下列有關抗生素使用之敘述，何者錯誤？",
+   "q": "男性65歲患者因發燒、咳嗽有膿痰來到急診，意識清楚、體溫38.6°C、白血球數 16,500/mm³、胸部X光片顯示右下肺葉浸潤、痰液抹片顯示大量革蘭氏陽性球菌，下列有關抗生素使用之敘述，何者錯誤？",
    "o": [
     "最好1小時內給予注射型抗生素治療",
     "給予抗生素越強越好",
@@ -442,12 +442,12 @@ window.APP_EXAM_PAPERS['rt-107-1-rt5'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "65 歲理想體重 70 公斤的男性因為肺炎併呼吸衰竭、插管使用呼吸器並予以鎮靜。生命微象為血壓 92/45mm Hg，心跳 130次/分，呼吸速率為 42次/分，體溫 39.8℃。插管前動脈血氣體分析為 pH：7.32，PaCO2：28 mm Hg，PaO2：44 mm Hg，HCO3-：16 mEq/L。下列何者為適當的呼吸器初始設定？",
+   "q": "65 歲理想體重 70 公斤的男性因為肺炎併呼吸衰竭、插管使用呼吸器並予以鎮靜。生命微象為血壓 92/45mm Hg，心跳 130次/分，呼吸速率為 42次/分，體溫 39.8℃。插管前動脈血氣體分析為 pH：7.32，PaCO₂：28 mm Hg，PaO₂：44 mm Hg，HCO₃⁻：16 mEq/L。下列何者為適當的呼吸器初始設定？",
    "o": [
-    "Mode A/C，FiO2：1.0，rate：12/min，tidal volume：750 mL，PEEP：5 cm H2O，pressure support：無",
-    "Mode A/C，FiO2：1.0，rate：24/min，tidal volume：420 mL，PEEP：12 cm H2O，pressure support：無",
-    "Mode PS，FiO2：1.0，rate：無，tidal volume：無，PEEP：5 cm H2O，pressure support：15 cm H2O",
-    "Mode SIMV，FiO2：1.0，rate：24/min，tidal volume：700 mL，PEEP：15 cm H2O，pressuresupport：5 cm H2O"
+    "Mode A/C，FiO₂：1.0，rate：12/min，tidal volume：750 mL，PEEP：5 cm H₂O，pressure support：無",
+    "Mode A/C，FiO₂：1.0，rate：24/min，tidal volume：420 mL，PEEP：12 cm H₂O，pressure support：無",
+    "Mode PS，FiO₂：1.0，rate：無，tidal volume：無，PEEP：5 cm H₂O，pressure support：15 cm H₂O",
+    "Mode SIMV，FiO₂：1.0，rate：24/min，tidal volume：700 mL，PEEP：15 cm H₂O，pressuresupport：5 cm H₂O"
    ],
    "a": 1,
    "exp": "✅ (B) 依題給體重，低潮氣容積為 70×6＝420 mL。A/C 模式配合每分鐘 24 次可支持通氣，高 FiO₂ 與 PEEP 有助矯正嚴重低氧，仍須密切監測血壓。\n❌ (A) 750÷70 約為 10.7 mL/kg，容積偏大，設定頻率也偏低。\n❌ (C) 單純壓力支持仰賴病人觸發，鎮靜後無法保證最低通氣頻率。\n❌ (D) 700÷70＝10 mL/kg，增加肺泡過度擴張風險。\n📚 出處：急性低氧性呼吸衰竭的初始設定與肺保護通氣"
@@ -666,8 +666,8 @@ window.APP_EXAM_PAPERS['rt-107-1-rt5'] = {
    "type": "single",
    "q": "下列何者增加氧氣供應效果最好？",
    "o": [
-    "提高PaO2由100 mm Hg 至150 mm Hg",
-    "提高SaO2 由96%至100%",
+    "提高PaO₂由100 mm Hg 至150 mm Hg",
+    "提高SaO₂ 由96%至100%",
     "提高Hb由7 g/dL至10 g/dL",
     "提高心輸量由4.5 L/min至5.0 L/min"
    ],
@@ -748,7 +748,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt5'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "成人使用高頻振盪通氣，FiO2：0.4，PaCO2：28 mm Hg，應調整下列何項設定值？",
+   "q": "成人使用高頻振盪通氣，FiO₂：0.4，PaCO₂：28 mm Hg，應調整下列何項設定值？",
    "o": [
     "調高吸氣時間",
     "調高振盪頻率",
@@ -762,7 +762,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt5'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "使用機械通氣的病人，管路上連結二氧化碳監測儀（capnometer）的吐氣末二氧化碳分壓（PETCO2）讀數突然下降，同時呼吸器的低潮氣容積與低氣道壓力警示作響，此時病人的血壓心跳無明顯改變。下列何者為最可能的情況？",
+   "q": "使用機械通氣的病人，管路上連結二氧化碳監測儀（capnometer）的吐氣末二氧化碳分壓（PETCO₂）讀數突然下降，同時呼吸器的低潮氣容積與低氣道壓力警示作響，此時病人的血壓心跳無明顯改變。下列何者為最可能的情況？",
    "o": [
     "嚴重肺栓塞",
     "氣管內管滑脫",
@@ -806,9 +806,9 @@ window.APP_EXAM_PAPERS['rt-107-1-rt5'] = {
    "q": "下列常見動脈血氣體分析數值中，那一個項目是不正常的？",
    "o": [
     "pH：7.35～7.45",
-    "PaCO2：15～25 mm Hg",
-    "SaO2：93～100%",
-    "HCO3- ：22～26 mEq/L"
+    "PaCO₂：15～25 mm Hg",
+    "SaO₂：93～100%",
+    "HCO₃⁻：22～26 mEq/L"
    ],
    "a": 1,
    "exp": "✅ (B) 成人動脈 PaCO₂ 通常為 35～45 mmHg。15～25 mmHg 明顯偏低，表示肺泡通氣相對於 CO₂ 生成量過多。\n❌ (A) pH 7.35～7.45 為常用成人動脈血參考區間。\n❌ (C) SaO₂ 通常接近滿飽和；正常下限會受年齡、海拔與採用的參考區間影響。\n❌ (D) HCO₃⁻ 約 22～26 mEq/L 為常用參考範圍。\n📚 出處：成人動脈血氣分析的正常值與低碳酸血症"
@@ -860,7 +860,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt5'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Venturi mask設定FiO2為0.28，氧氣流速為4 L/min，該venturi mask總流速約為多少L/min？",
+   "q": "Venturi mask設定FiO₂為0.28，氧氣流速為4 L/min，該venturi mask總流速約為多少L/min？",
    "o": [
     "24",
     "14",
@@ -1089,7 +1089,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt5'] = {
     "氧氣會使它收縮",
     "血液酸化會使它擴張",
     "迷走神經刺激作用不明",
-    "PGE1會使它收縮"
+    "PGE₁會使它收縮"
    ],
    "a": 3,
    "exp": "✅ (D) 前列腺素 E₁（PGE₁）可舒張動脈導管，臨床用於維持導管依賴型先天性心臟病患兒的導管通暢。\n❌ (A) 出生後氧分壓上升會促進導管平滑肌收縮。\n❌ (B) 血液酸化可減弱導管的收縮反應，有利於維持開放。\n❌ (C) 迷走神經刺激對導管張力的作用未有明確定論，臨床主要考慮氧分壓及前列腺素。\n📚 出處：出生後動脈導管的功能性閉合與前列腺素作用"
@@ -1117,7 +1117,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt5'] = {
    "o": [
     "在溫度升高時，氧氣比平時更不容易從血液中轉移到組織中進行利用",
     "當組織內二氧化碳分壓增加，氧與血紅素結合力會減弱，讓組織更容易應用氧氣",
-    "曲線的變化代表在相同的氧氣支持下，SaO2會上升",
+    "曲線的變化代表在相同的氧氣支持下，SaO₂會上升",
     "在酸性的環境中，血紅素與氧氣的結合力比在鹼性環境中強"
    ],
    "a": 1,

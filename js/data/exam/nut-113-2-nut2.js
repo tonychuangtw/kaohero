@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['nut-113-2-nut2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "有關vitamin B12缺乏的臨床症狀，下列何者錯誤？",
+   "q": "有關vitamin B₁₂缺乏的臨床症狀，下列何者錯誤？",
    "o": [
     "巨球性貧血",
     "惡性貧血",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['nut-113-2-nut2'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列何者有助於體內碳酸（H2CO3）的生成？",
+   "q": "下列何者有助於體內碳酸（H₂CO₃）的生成？",
    "o": [
     "angiotensinogen",
     "angiotensin",
@@ -595,10 +595,10 @@ window.APP_EXAM_PAPERS['nut-113-2-nut2'] = {
    "type": "single",
    "q": "Cobalt與下列何種營養素有關？",
    "o": [
-    "vitamin B12",
-    "vitamin B2",
-    "vitamin B1",
-    "vitamin B6"
+    "vitamin B₁₂",
+    "vitamin B₂",
+    "vitamin B₁",
+    "vitamin B₆"
    ],
    "a": 0,
    "exp": "✅ (A) 鈷（cobalt）是維生素B12（cobalamin）結構中的核心原子，位於corrin環中心的鈷原子為B12活性所必需。\n❌ (B) 維生素B2（核黃素）不含鈷，其結構為isoalloxazine環加核糖醇。\n❌ (C) 維生素B1（硫胺素）由嘧啶環與噻唑環組成，不含鈷。\n❌ (D) 維生素B6（吡哆醇等）為吡啶衍生物，與鈷無關。\n📚 出處：營養學教科書「維生素B12」章節；cobalamin 含鈷（cobalt）之化學結構"
@@ -623,10 +623,10 @@ window.APP_EXAM_PAPERS['nut-113-2-nut2'] = {
    "type": "single",
    "q": "有關年長者欲降低血液中homocysteine時，所需補充的營養素，下列何者錯誤？",
    "o": [
-    "維生素B6",
-    "維生素B1",
+    "維生素B₆",
+    "維生素B₁",
     "葉酸",
-    "維生素B12"
+    "維生素B₁₂"
    ],
    "a": 1,
    "exp": "✅ (B) 同半胱胺酸（homocysteine）代謝再甲基化需葉酸與B12，轉硫途徑需B6，與維生素B1無關，故補充B1錯誤。\n❌ (A) 維生素B6為cystathionine β-synthase輔酶，參與homocysteine轉硫化，可降低其濃度。\n❌ (C) 葉酸提供甲基，參與homocysteine再甲基化為methionine。\n❌ (D) 維生素B12為methionine synthase輔酶，缺乏會使homocysteine上升。\n📚 出處：營養學教科書「同半胱胺酸代謝與B群維生素（B6、葉酸、B12）」"

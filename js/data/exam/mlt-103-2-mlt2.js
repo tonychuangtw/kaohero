@@ -22,7 +22,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt2'] = {
    "q": "下列何者為β-thalassemia major病患的主要血色素？",
    "o": [
     "Hb A",
-    "Hb A2",
+    "Hb A₂",
     "Hb F",
     "Hb H"
    ],
@@ -35,10 +35,10 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt2'] = {
    "type": "single",
    "q": "血色素Hb Barts的globin組成為：",
    "o": [
-    "β4",
-    "α2γ2",
-    "γ4",
-    "α2ε2"
+    "β₄",
+    "α₂γ₂",
+    "γ₄",
+    "α₂ε₂"
    ],
    "a": 2,
    "exp": "✅ (C) Hb Barts 由四個 γ 鏈組成（γ4），見於 α-thalassemia 胎兒因 α 鏈完全缺失、γ 鏈無法配對時。\n❌ (A) β4 為 Hb H，見於較大兒童或成人的 α-thalassemia。\n❌ (B) α2γ2 即 Hb F（胎兒血紅素），非 Hb Barts。\n❌ (D) α2ε2 為胚胎期 Hb Gower 2，非 Hb Barts。\n📚 出處：Hoffbrand, Essential Haematology 血紅素結構章節；Hb Barts = γ4。"
@@ -47,12 +47,12 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt2'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "成人血液的正常血紅素為Hb A、Hb F和Hb A2，其組成結構各為何？",
+   "q": "成人血液的正常血紅素為Hb A、Hb F和Hb A₂，其組成結構各為何？",
    "o": [
-    "α2δ2，α2γ2，α2β2",
-    "α2β2，α2γ2，α2δ2",
-    "α2γ2，α2β2，α2δ2",
-    "α2δ2，α2β2，α2γ2"
+    "α₂δ₂，α₂γ₂，α₂β₂",
+    "α₂β₂，α₂γ₂，α₂δ₂",
+    "α₂γ₂，α₂β₂，α₂δ₂",
+    "α₂δ₂，α₂β₂，α₂γ₂"
    ],
    "a": 1,
    "exp": "✅ (B) 成人血液中以 Hb A（α2β2）為主（約 96～98%），其次為 Hb A2（α2δ2，約 2～3%）與微量 Hb F（α2γ2，<1%）。故依序為 α2β2、α2γ2、α2δ2。\n❌ (A) 順序與選項本身重複交錯，並把 Hb A2（α2δ2）與 Hb F（α2γ2）的位置對調，非成人主要血紅素的排列。\n❌ (C) 以 Hb F（α2γ2）為首，但成人含量極少，且 Hb A2 與 Hb A 順序亦錯。\n❌ (D) 以 Hb A2（α2δ2）為首，與成人以 Hb A 為主的事實不符。\n📚 出處：Hoffman Hematology: Basic Principles and Practice 血紅素結構章節；成人血紅素組成 Hb A α2β2、Hb A2 α2δ2、Hb F α2γ2。"
@@ -61,12 +61,12 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt2'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列何種情況會造成hemoglobin oxygen dissociation curve的P50下降？",
+   "q": "下列何種情況會造成hemoglobin oxygen dissociation curve的P₅₀下降？",
    "o": [
-    "2,3-DPG濃度增加，H+濃度下降",
-    "2,3-DPG濃度增加，H+濃度增加",
-    "2,3-DPG濃度下降，H+濃度下降",
-    "2,3-DPG濃度下降，H+濃度增加"
+    "2,3-DPG濃度增加，H⁺濃度下降",
+    "2,3-DPG濃度增加，H⁺濃度增加",
+    "2,3-DPG濃度下降，H⁺濃度下降",
+    "2,3-DPG濃度下降，H⁺濃度增加"
    ],
    "a": 2,
    "exp": "✅ (C) 氧解離曲線左移（P50 下降）代表血紅素親和力增加，發生於 2,3-DPG 下降、H+ 濃度下降（鹼中毒）、CO2 下降、低體溫等情況；兩者同時下降使曲線左移最明顯。\n❌ (A) 2,3-DPG 增加會使曲線右移（P50 上升），方向錯誤。\n❌ (B) 2,3-DPG 與 H+ 皆增加會使曲線右移。\n❌ (D) 2,3-DPG 下降但 H+ 增加，兩效應互相抵消，不一定使 P50 下降。\n📚 出處：Hoffbrand, Essential Haematology 氧運輸章節；Bohr effect 與 2,3-DPG 對氧親和力之影響。"
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt2'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列何種glycoprotein是維生素B12在小腸吸收時所必須？",
+   "q": "下列何種glycoprotein是維生素B₁₂在小腸吸收時所必須？",
    "o": [
     "albumin",
     "transcobalamin II",
@@ -272,7 +272,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "當表面標記為CD34+／CD38-，應為下列何種類型的血球細胞？",
+   "q": "當表面標記為CD34⁺／CD38⁻，應為下列何種類型的血球細胞？",
    "o": [
     "hematopoietic stem cells",
     "mature lymphocytes",
@@ -584,8 +584,8 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt2'] = {
    "q": "下列敘述，何者錯誤？",
    "o": [
     "骨髓增生性腫瘤（myeloproliferative neoplasm）會出現嗜鹼性白血球增多（basophilia）",
-    "嗜鹼性白血球（basophil）在正常成人週邊血液中的量應該為0.01～0.1×109/L",
-    "單核球（monocyte）在正常成人週邊血液中的量應該為0.2～0.8×108/L",
+    "嗜鹼性白血球（basophil）在正常成人週邊血液中的量應該為0.01～0.1×10⁹/L",
+    "單核球（monocyte）在正常成人週邊血液中的量應該為0.2～0.8×10⁸/L",
     "慢性的細菌感染、使用GM-CSF或M-CSF治療會出現單核球增多症（monocytosis）"
    ],
    "a": 2,
@@ -595,11 +595,11 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt2'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列有關β2-glycoprotein I（β2-GPI）及其抗體之敘述，下列何者錯誤？",
+   "q": "下列有關β₂-glycoprotein I（β₂-GPI）及其抗體之敘述，下列何者錯誤？",
    "o": [
     "此抗體是一種antiphospholipid antibody",
     "此抗體與antiphospholipid syndrome有關",
-    "多數anticardiolipin antibody可作用於β2-GPI",
+    "多數anticardiolipin antibody可作用於β₂-GPI",
     "可用APTT 混合試驗檢測此抗體"
    ],
    "a": 3,
@@ -948,11 +948,11 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt2'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "當ABO血型檢驗時得到如下結果：病人血球和各種抗血清反應為anti-A（4＋）、anti-B（2＋）、anti-A,B（4＋），病人血清和不同血球反應為A1 cells（－）、B cells（4＋）、O cells（－），則病人最可能是下列何種情形？",
+   "q": "當ABO血型檢驗時得到如下結果：病人血球和各種抗血清反應為anti-A（4＋）、anti-B（2＋）、anti-A,B（4＋），病人血清和不同血球反應為A₁ cells（－）、B cells（4＋）、O cells（－），則病人最可能是下列何種情形？",
    "o": [
-    "具有acquired B抗原的A1血型",
-    "A1B血型",
-    "A2B血型",
+    "具有acquired B抗原的A₁血型",
+    "A₁B血型",
+    "A₂B血型",
     "血清中之蛋白質增加"
    ],
    "a": 0,
@@ -1006,10 +1006,10 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt2'] = {
    "type": "single",
    "q": "表現型為D＋C＋E＋c＋e＋，在台灣最常見之基因型為：",
    "o": [
-    "R1R2",
-    "R2r",
-    "R1r’",
-    "R2r”"
+    "R¹R²",
+    "R²r",
+    "R¹r’",
+    "R²r”"
    ],
    "a": 0,
    "exp": "✅ (A) D＋C＋E＋c＋e＋ 最常見的基因型為 R1R2（DCe／DcE），在台灣此型別比例最高，故選 A。\n❌ (B) R2r 為 DcE／ce，表現型應為 D＋C－c＋E＋e＋，與題目 C＋不符。\n❌ (C) R1r’ 為 DCe／dCe，E 抗原陰性，不符。\n❌ (D) R2r” 為 DcE／dcE，C 抗原陰性，不符。\n📚 出處：AABB Technical Manual Rh 血型系統章節；Rh 表現型與基因型對照。"
@@ -1116,7 +1116,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt2'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "一位55歲男性患者有輕微貧血與肝脾腫大的症狀，其全血計數發現紅血球 4.1 × 1012/L、白血球 65 × 109/L、血小板 600 × 109/L；血液抹片發現約有3% blast cells；則下列何種細胞化學染色可幫助區分此病患白血球增加的原因，是類白血病反應還是慢性骨髓性白血病？",
+   "q": "一位55歲男性患者有輕微貧血與肝脾腫大的症狀，其全血計數發現紅血球 4.1 × 10¹²/L、白血球 65 × 10⁹/L、血小板 600 × 10⁹/L；血液抹片發現約有3% blast cells；則下列何種細胞化學染色可幫助區分此病患白血球增加的原因，是類白血病反應還是慢性骨髓性白血病？",
    "o": [
     "白血球鹼性磷酸酶染色（leukocyte alkaline phosphatase stain）",
     "過氧化酶染色（myeloperoxidase stain）",
@@ -1133,7 +1133,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt2'] = {
    "q": "承上題，檢驗若出現下列何種結果就可診斷為慢性骨髓性白血病？",
    "o": [
     "Reed-Sternberg cells",
-    "Hb A2＝4.9%",
+    "Hb A₂＝4.9%",
     "Faggot cells",
     "費城染色體（Philadelphia chromosome）"
    ],

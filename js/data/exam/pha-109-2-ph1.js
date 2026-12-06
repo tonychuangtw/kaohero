@@ -189,7 +189,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph1'] = {
    "type": "single",
    "q": "下列關於glucocorticoids之敘述，何者錯誤？",
    "o": [
-    "可抑制phospholipase A2活性而減少花生四烯酸（arachidonic acid）生成",
+    "可抑制phospholipase A₂活性而減少花生四烯酸（arachidonic acid）生成",
     "可抑制cyclooxygenase 2蛋白生成而減少前列腺素（prostaglandins）生成",
     "可抑制腦下垂體釋放促腎上腺皮質激素（adrenocorticotropin）",
     "可以使胎兒肺臟表面張力活性素（surfactant）生成減少"
@@ -301,8 +301,8 @@ window.APP_EXAM_PAPERS['pha-109-2-ph1'] = {
    "type": "single",
    "q": "Methyldopa可用於治療妊娠高血壓，其藥物作用機轉為何？",
    "o": [
-    "可直接活化α2-adrenergic receptors產生降壓作用",
-    "代謝物α-methylnorepinephrine可活化α2-adrenergic receptors產生降壓作用",
+    "可直接活化α₂-adrenergic receptors產生降壓作用",
+    "代謝物α-methylnorepinephrine可活化α₂-adrenergic receptors產生降壓作用",
     "代謝物α-methylnorepinephrine可抑制DOPA decarboxylase減少norepinephrine生成，產生降壓作用",
     "可直接活化dopamine β-hydroxylase，減少norepinephrine生成，產生降壓作用"
    ],
@@ -315,7 +315,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph1'] = {
    "type": "single",
    "q": "服用過量抗凝劑導致出血時，下列抗凝劑與其解毒劑組合何者正確？",
    "o": [
-    "warfarin—vitamin K1",
+    "warfarin—vitamin K₁",
     "dabigatran—ibritumomab",
     "clopidogrel—protamine sulfate",
     "abciximab—idarucizumab"
@@ -373,8 +373,8 @@ window.APP_EXAM_PAPERS['pha-109-2-ph1'] = {
    "o": [
     "活化肝臟beta受體，可減少cAMP生成，導致glycogen phosphorylase活化",
     "活化心臟beta受體，可增加cAMP生成，促使鈣離子流入心肌細胞內",
-    "alpha1受體主要存在於突觸後細胞膜上",
-    "alpha2受體主要存在於突觸前交感神經末梢細胞膜上"
+    "alpha₁受體主要存在於突觸後細胞膜上",
+    "alpha₂受體主要存在於突觸前交感神經末梢細胞膜上"
    ],
    "a": 0,
    "exp": "✅ (A) 本題選錯誤者。β 受體與 Gs 偶合，活化後是「增加」cAMP，經 PKA 活化肝醣磷解酶而分解肝醣，不是減少 cAMP。\n❌ (B) 心臟 β1 受體活化增加 cAMP，促進鈣離子內流與收縮力，敘述正確。\n❌ (C) α1 受體主要位於突觸後細胞膜（效應器），敘述正確。\n❌ (D) α2 受體主要位於突觸前末梢，作負回饋調節，敘述正確。\n📚 出處：Katzung，自主神經藥理學"
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph1'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可以作用在phospholipase A2，具有抗發炎及免疫抑制效用？",
+   "q": "下列何者可以作用在phospholipase A₂，具有抗發炎及免疫抑制效用？",
    "o": [
     "prednisolone",
     "interferon",
@@ -499,7 +499,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph1'] = {
    "o": [
     "pimozide－dopamine receptor antagonist",
     "haloperidol－dopamine receptor antagonist",
-    "guanfacine－β2 agonist",
+    "guanfacine－β₂ agonist",
     "botulinum toxin A－神經肌肉阻斷"
    ],
    "a": 2,
@@ -527,7 +527,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph1'] = {
    "o": [
     "需在空腹服用，以免levodopa和食物競爭R-amino acid transporter，減少進入中樞神經系統的藥量",
     "可以和entacapone併用，會抑制decarboxylase作用，以增加藥效",
-    "levodopa可以和vitamin B6及carbidopa併用",
+    "levodopa可以和vitamin B₆及carbidopa併用",
     "可以和selegiline併用，經抑制catechol-O-methyl transferase（COMT），以增加藥效"
    ],
    "a": 2,
@@ -815,7 +815,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph1'] = {
    "type": "single",
    "q": "下列有關methoxamine之敘述，何者錯誤？",
    "o": [
-    "作用於α1受體",
+    "作用於α₁受體",
     "結構中含4',5'-dimethoxylphenyl 基團",
     "代謝為5'-phenolic活性代謝物",
     "高劑量具有β-blocking活性"
@@ -888,7 +888,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph1'] = {
    "q": "下列何者為prazosin之主要作用機制？",
    "o": [
     "androgen antagonism",
-    "α1-antagonism",
+    "α₁-antagonism",
     "aromatase inhibition",
     "5α-reductase inhibition"
    ],
@@ -1002,10 +1002,10 @@ window.APP_EXAM_PAPERS['pha-109-2-ph1'] = {
    "type": "single",
    "q": "下列何者不屬於cysteinyl leukotrienes？",
    "o": [
-    "LTB4",
-    "LTC4",
-    "LTD4",
-    "LTE4"
+    "LTB₄",
+    "LTC₄",
+    "LTD₄",
+    "LTE₄"
    ],
    "a": 0,
    "exp": "✅ (A) LTB4 不含半胱胺酸，是強力的白血球趨化因子；半胱胺醯白三烯（cysteinyl leukotrienes）指的是 LTC4、LTD4、LTE4。\n❌ (B) LTC4 由 LTA4 與麩胱甘肽結合而成，屬半胱胺醯白三烯。\n❌ (C) LTD4 是 LTC4 的代謝物，為支氣管收縮的主要介質。\n❌ (D) LTE4 同屬此類，可於尿中偵測作為指標。\n📚 出處：Katzung，Eicosanoids 章"
@@ -1032,10 +1032,10 @@ window.APP_EXAM_PAPERS['pha-109-2-ph1'] = {
    "type": "single",
    "q": "Misoprostol為下列何者之半合成衍生物？",
    "o": [
-    "PGE1",
-    "PGE2",
-    "PGJ2",
-    "PGD2"
+    "PGE₁",
+    "PGE₂",
+    "PGJ₂",
+    "PGD₂"
    ],
    "a": 0,
    "exp": "✅ (A) misoprostol 是 PGE1 的甲酯化半合成類似物（15-deoxy-16-hydroxy-16-methyl PGE1），口服安定性佳，用於預防 NSAID 潰瘍與產科用途。\n❌ (B) PGE2 的對應製劑是 dinoprostone。\n❌ (C) PGJ2 為前列腺素 D2 的代謝產物，無此類上市藥。\n❌ (D) PGD2 主要與過敏反應相關，非 misoprostol 的母體。\n📚 出處：Katzung，Eicosanoids 與消化性潰瘍用藥"
@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph1'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "Carbapenems類抗生素結構通式如下圖，何者之R2位置不具甲基，而易被腎臟dehydropeptidase-1（DHP-1）水解？",
+   "q": "Carbapenems類抗生素結構通式如下圖，何者之R₂位置不具甲基，而易被腎臟dehydropeptidase-1（DHP-1）水解？",
    "o": [
     "imipenem",
     "meropenem",

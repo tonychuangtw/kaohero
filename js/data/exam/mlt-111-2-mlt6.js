@@ -63,10 +63,10 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt6'] = {
    "type": "single",
    "q": "有關尿液檢體培養之菌落數的判讀標準，下列敘述何者最不適當？",
    "o": [
-    "自然排出之中段尿，當菌落數大於106 CFU/mL時，才需進行菌種鑑定和藥物感受性試驗",
-    "自然排出之中段尿，若菌落數介於104～105 CFU/mL，且所分離之菌種超過兩種時，要慎重評估其臨床意義",
-    "若導尿檢體菌落數為102 CFU/mL，且為腸內桿菌感染時，仍有臨床意義",
-    "若為膀胱穿刺尿液檢體，菌落數＜102 CFU/mL，仍有臨床意義，須做染色及鑑定"
+    "自然排出之中段尿，當菌落數大於10⁶ CFU/mL時，才需進行菌種鑑定和藥物感受性試驗",
+    "自然排出之中段尿，若菌落數介於10⁴～10⁵ CFU/mL，且所分離之菌種超過兩種時，要慎重評估其臨床意義",
+    "若導尿檢體菌落數為10² CFU/mL，且為腸內桿菌感染時，仍有臨床意義",
+    "若為膀胱穿刺尿液檢體，菌落數＜10² CFU/mL，仍有臨床意義，須做染色及鑑定"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：自然排出中段尿若菌落數 ≥10⁵ CFU/mL 且為單一或優勢菌，或菌落數較低但有症狀時，即應進行菌種鑑定與藥敏試驗。≥10⁶ CFU/mL 才需鑑定之說法過嚴，是錯誤的判讀標準。\n❌ (B) 菌落數介於 10⁴～10⁵ CFU/mL 且分離出超過兩種以上細菌時，可能為汙染，須慎重評估臨床意義，敘述正確。\n❌ (C) 導尿檢體菌落數 10² CFU/mL 且為腸內桿菌，仍具臨床意義，敘述正確。\n❌ (D) 膀胱穿刺為無菌檢體，即使菌落數＜10² CFU/mL 仍具臨床意義，敘述正確。\n📚 出處：臨床微生物學尿液檢體培養判讀標準；Mahon & Lehman, Textbook of Diagnostic Microbiology, Urinary Tract Infections 章節。"
@@ -176,7 +176,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt6'] = {
    "q": "有關Erysipelothrix rhusiopathiae的敘述，下列何者錯誤？",
    "o": [
     "人類感染通常與職業有關，如肉販、魚販",
-    "革蘭氏陽性菌，在TSI培養基不產生H2S",
+    "革蘭氏陽性菌，在TSI培養基不產生H₂S",
     "病灶一般可在2～4星期內自然痊癒",
     "可引起敗血症及心內膜炎併發症"
    ],
@@ -456,8 +456,8 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt6'] = {
    "q": "Cholera toxin中那個subunit 會與腸道上皮細胞受體結合？",
    "o": [
     "A",
-    "A1",
-    "A2",
+    "A₁",
+    "A₂",
     "B"
    ],
    "a": 3,
@@ -819,8 +819,8 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt6'] = {
    "type": "single",
    "q": "腦膜炎奈瑟菌（Neisseria meningitidis）採用瓊脂稀釋法（Agar dilution method）測定抗生素藥敏試驗時，接種菌量（CFU/spot）為何？",
    "o": [
-    "1 × 103",
-    "1 × 104",
+    "1 × 10³",
+    "1 × 10⁴",
     "1 × 105",
     "1 × 106"
    ],
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt6'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "某菌的生化試驗結果如下：BAP，swarming菌落；EMB，colorless菌落；oxidase陰性；indole陰性；TSI，K/A，H2S陽性。最可能判讀為下列何種細菌？",
+   "q": "某菌的生化試驗結果如下：BAP，swarming菌落；EMB，colorless菌落；oxidase陰性；indole陰性；TSI，K/A，H₂S陽性。最可能判讀為下列何種細菌？",
    "o": [
     "Proteus vulgaris",
     "Proteus mirabilis",

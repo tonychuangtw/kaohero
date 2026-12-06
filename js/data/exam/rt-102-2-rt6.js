@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt6'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "當吐氣末二氧化碳分壓（PETCO2）監測的數值突然降低時，下列何種病況較不可能為鑑別診斷之一？",
+   "q": "當吐氣末二氧化碳分壓（PETCO₂）監測的數值突然降低時，下列何種病況較不可能為鑑別診斷之一？",
    "o": [
     "突發性過度通氣",
     "突然增加心輸出量",
@@ -173,12 +173,12 @@ window.APP_EXAM_PAPERS['rt-102-2-rt6'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "有關血氧飽和監視器（pulse oximeter）之數據判讀（%HbO2），下列敘述何者錯誤？",
+   "q": "有關血氧飽和監視器（pulse oximeter）之數據判讀（%HbO₂），下列敘述何者錯誤？",
    "o": [
-    "當血中 HbCO 過高時，會引起 %HbO2 假性上升",
-    "嚴重貧血時，會引起 %HbO2 假性降低",
-    "血中膽紅素（bilirubin）過高時，會引起 %HbO2 假性降低",
-    "深色皮膚會引起 %HbO2 假性上升"
+    "當血中 HbCO 過高時，會引起 %HbO₂ 假性上升",
+    "嚴重貧血時，會引起 %HbO₂ 假性降低",
+    "血中膽紅素（bilirubin）過高時，會引起 %HbO₂ 假性降低",
+    "深色皮膚會引起 %HbO₂ 假性上升"
    ],
    "a": 2
   },
@@ -244,7 +244,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt6'] = {
    "type": "single",
    "q": "下列氣喘藥物中，何者氣管擴張作用產生最快？",
    "o": [
-    "吸入短效 β2-agonist",
+    "吸入短效 β₂-agonist",
     "吸入短效副交感神經拮抗劑（ipratropium bromide）",
     "口服緩釋型茶鹼（theophylline）",
     "吸入長效乙二型交感神經興奮劑 salmeterol"
@@ -663,8 +663,8 @@ window.APP_EXAM_PAPERS['rt-102-2-rt6'] = {
    "o": [
     "一系列的肺活量（VC）測量",
     "一系列的全肺容量（TLC）測量",
-    "一系列的第一秒用力吐氣容積（FEV1）測量",
-    "一系列的 FEV1/FVC ratio 測量"
+    "一系列的第一秒用力吐氣容積（FEV₁）測量",
+    "一系列的 FEV₁/FVC ratio 測量"
    ],
    "a": 0,
    "exp": "✅ (A) 連續測量肺活量可在床邊追蹤呼吸肌無力的進展。即使血氣尚可，肺活量快速下降也提示可能需要通氣支持。\n❌ (B) 全肺容量較難頻繁在床邊測量，不利於即時追蹤。\n❌ (C) FEV₁ 受用力與氣流影響，並非此處優先追蹤的指標。\n❌ (D) 神經肌肉無力時 FEV₁ 與 FVC 可一起下降，比值仍接近正常。\n📚 出處：格林－巴利症候群的呼吸肌監測與連續肺活量"
@@ -675,10 +675,10 @@ window.APP_EXAM_PAPERS['rt-102-2-rt6'] = {
    "type": "single",
    "q": "有關神經肌肉疾病患者的肺功能檢查結果，下列敘述何者正確？",
    "o": [
-    "FEV1/FVC比率增加，FVC增加，MVV（maximum voluntary ventilation）增加",
-    "FEV1/FVC比率增加，FVC增加，MVV（maximum voluntary ventilation）減少",
-    "FEV1/FVC比率減少，FVC減少，MVV（maximum voluntary ventilation）減少",
-    "FEV1/FVC比率增加，FVC減少，MVV（maximum voluntary ventilation）減少"
+    "FEV₁/FVC比率增加，FVC增加，MVV（maximum voluntary ventilation）增加",
+    "FEV₁/FVC比率增加，FVC增加，MVV（maximum voluntary ventilation）減少",
+    "FEV₁/FVC比率減少，FVC減少，MVV（maximum voluntary ventilation）減少",
+    "FEV₁/FVC比率增加，FVC減少，MVV（maximum voluntary ventilation）減少"
    ],
    "a": 3,
    "exp": "✅ (D) 呼吸肌無力使可吸入、呼出的容量變小，FVC 與最大自主通氣量（MVV）均下降。FEV₁/FVC 通常正常或偏高。\n❌ (A) 肌力下降時，FVC 與 MVV 通常不會同時增加。\n❌ (B) MVV 下降合理，但 FVC 也應下降。\n❌ (C) 前兩項容積可下降，但比值明顯降低較提示合併阻塞性病變。\n📚 出處：神經肌肉疾病的限制型肺功能表現"
@@ -701,7 +701,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt6'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "右上肺葉肺癌的病人預計接受肺葉切除手術，術前肺通氣／灌流量檢查發現右上肺葉占 20% 灌流量，則這位病人術前的 FEV1 至少應該多少以上，才能比較安全地接受手術？",
+   "q": "右上肺葉肺癌的病人預計接受肺葉切除手術，術前肺通氣／灌流量檢查發現右上肺葉占 20% 灌流量，則這位病人術前的 FEV₁ 至少應該多少以上，才能比較安全地接受手術？",
    "o": [
     "0.8 公升",
     "1 公升",
@@ -969,7 +969,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt6'] = {
    "q": "下列何種情形不考慮脫離呼吸器？",
    "o": [
     "動脈氣血分析 pH 值為 7.1",
-    "PEEP ≦ 10 cm H2O",
+    "PEEP ≦ 10 cm H₂O",
     "病人心血管系統功能穩定，不須使用升壓藥",
     "內在病因已控制穩定"
    ],

@@ -63,7 +63,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph5'] = {
    "type": "single",
    "q": "可能發生febrile neutropenia的病人，有關預防性抗感染藥品的敘述，下列何者正確？",
    "o": [
-    "預防性antibacterial antibiotics可用於預期absolute neutrophil count＜500/mm3持續5天",
+    "預防性antibacterial antibiotics可用於預期absolute neutrophil count＜500/mm³持續5天",
     "預防性使用fluoroquinolone在solid tumor的病人是必要的",
     "使用fluconazole預防黴菌感染，可能引起 Candida glabrata的感染",
     "entacavir可以預防herpes simplex virus的再活化感染"
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph5'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "24歲男性，有active hepatitis B與胃食道逆流（GERD）病史，腎功能正常。目前用藥為Al(OH)3 324 mgTID及esomeprazole 40 mg HS，CD4為570 cells/mm3，HIV RNA病毒量為138,000 copies/mL。欲開始antiretroviral治療，下列何種單錠藥品處方，是最適當且服藥較方便之選擇？",
+   "q": "24歲男性，有active hepatitis B與胃食道逆流（GERD）病史，腎功能正常。目前用藥為Al(OH)₃ 324 mgTID及esomeprazole 40 mg HS，CD4為570 cells/mm³，HIV RNA病毒量為138,000 copies/mL。欲開始antiretroviral治療，下列何種單錠藥品處方，是最適當且服藥較方便之選擇？",
    "o": [
     "tenofovir alafenamide fumarate / emtricitabine / rilpivirine",
     "abacavir / lamivudine / dolutegravir",
@@ -189,7 +189,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph5'] = {
    "type": "single",
    "q": "關於急性氣喘發作，使用systemic corticosteroid的敘述，下列何者錯誤？",
    "o": [
-    "corticosteroid抗發炎的效果通常會延遲1～2小時，但第1秒用力呼氣量（FEV1）的改善，須等到4～6小時後",
+    "corticosteroid抗發炎的效果通常會延遲1～2小時，但第1秒用力呼氣量（FEV₁）的改善，須等到4～6小時後",
     "methylprednisolone 125 mg IV Q6H並未優於methylprednisolone 40 mg IV Q6H",
     "methylprednisolone injection優於hydrocortisone injection之處是有較少mineralocorticoid作用",
     "氣喘急性發作時所使用之corticosteroid，症狀緩解後，可直接停用或逐漸調降劑量"
@@ -260,7 +260,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph5'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "COPD病人，其spirometry檢查值：FEV1/FVC＜70%、FEV1＝85% of predicted，其呼氣氣流受阻（airflowobstruction）程度為何？",
+   "q": "COPD病人，其spirometry檢查值：FEV₁/FVC＜70%、FEV₁＝85% of predicted，其呼氣氣流受阻（airflowobstruction）程度為何？",
    "o": [
     "輕度",
     "中度",
@@ -344,7 +344,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "68歲陳女士，有hypertension、DM、dyslipidemia病史，初診斷有stable ischemic heart disease。目前BP 148/86 mmHg、BW 65 kg、BMI 28 kg/m2、LDL cholesterol 137 mg/dL、HbA1C 8.5%。下列風險因素控制目標，何者最適當？",
+   "q": "68歲陳女士，有hypertension、DM、dyslipidemia病史，初診斷有stable ischemic heart disease。目前BP 148/86 mmHg、BW 65 kg、BMI 28 kg/m²、LDL cholesterol 137 mg/dL、HbA1C 8.5%。下列風險因素控制目標，何者最適當？",
    "o": [
     "BW 60 kg",
     "LDL cholesterol 120 mg/dL",
@@ -386,11 +386,11 @@ window.APP_EXAM_PAPERS['pha-113-1-ph5'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "有關P2Y12 inhibitors治療ST-segment elevation myocardial infarction（STEMI）的敘述，下列何者錯誤？",
+   "q": "有關P2Y₁₂ inhibitors治療ST-segment elevation myocardial infarction（STEMI）的敘述，下列何者錯誤？",
    "o": [
     "clopidogrel建議速效劑量為600 mg",
     "prasugrel建議速效劑量60 mg",
-    "STEMI 30天內已規律使用P2Y12 inhibitor，若須更換另一種P2Y12 inhibitor，均不須再投與速效劑量",
+    "STEMI 30天內已規律使用P2Y₁₂ inhibitor，若須更換另一種P2Y₁₂ inhibitor，均不須再投與速效劑量",
     "如因發生出血事件而須降階antiplatelet的使用，大多不須再投與速效劑量"
    ],
    "a": 2,
@@ -598,8 +598,8 @@ window.APP_EXAM_PAPERS['pha-113-1-ph5'] = {
    "type": "single",
    "q": "有關呼吸性鹼中毒，下列何者最正確？",
    "o": [
-    "ABG呈現CO 及HCO -同時上升2 3",
-    "ABG呈現CO 上升及HCO -下降2 3",
+    "ABG呈現CO₂及HCO₃⁻同時上升",
+    "ABG呈現CO₂上升及HCO₃⁻下降",
     "易發生於氣喘惡化",
     "易發生於過度換氣"
    ],
@@ -610,7 +610,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph5'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "60歲林先生，ESRD接受血液透析，最近一次檢驗值：Ca 12 mg/dL（8.8-10.2）、P 7 mg/dL、pH 7.30、PaCO2 35 mmHg、HCO3- 18 mEq/L，下列那個phosphate binder最適合？",
+   "q": "60歲林先生，ESRD接受血液透析，最近一次檢驗值：Ca 12 mg/dL（8.8-10.2）、P 7 mg/dL、pH 7.30、PaCO₂ 35 mmHg、HCO₃⁻ 18 mEq/L，下列那個phosphate binder最適合？",
    "o": [
     "aluminum hydroxide",
     "calcium acetate",
@@ -876,7 +876,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph5'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "林爺爺BMI 21 kg/m2，有高血壓及慢性腎臟病（eGFR=20 mL/min/1.73m2），可優先選擇下列何者治療type 2DM？",
+   "q": "林爺爺BMI 21 kg/m²，有高血壓及慢性腎臟病（eGFR=20 mL/min/1.73m²），可優先選擇下列何者治療type 2DM？",
    "o": [
     "dapagliflozin",
     "linagliptin",
@@ -1091,7 +1091,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph5'] = {
     "此病人為腫瘤溶解症候群（tumor lysis syndrome）輕度風險者，只須鹼化尿液，以預防尿酸累積",
     "AML病人為侵襲性黴菌感染的高風險族群，應給與voriconazole做為第一線預防用藥",
     "rasburicase可使尿酸分解為allantoin，增加水溶性以加速尿酸排除，G6PD deficiency病人禁用",
-    "化療處方屬高致吐藥品組合，止吐處方應合併使用5-HT3 antagonist及aprepitant"
+    "化療處方屬高致吐藥品組合，止吐處方應合併使用5-HT₃ antagonist及aprepitant"
    ],
    "a": 2,
    "exp": "✅ (C) rasburicase 是重組尿酸氧化酶，把尿酸分解為水溶性更高的尿囊素而迅速降低尿酸；但反應會產生過氧化氫，葡萄糖六磷酸脫氫酶缺乏者會因此溶血並產生變性血紅素血症，屬禁忌。\n❌ (A) 白血球超過七萬且芽細胞比例高，屬腫瘤溶解症候群的「高」風險，需積極水化並考慮 rasburicase；現行指引也已不建議常規鹼化尿液。\n❌ (B) 急性骨髓性白血病的抗黴菌預防首選是 posaconazole，voriconazole 並非第一線。\n❌ (D) 該化療組合屬中致吐性，以 5-HT3 拮抗劑加類固醇即可，不需常規加上 NK1 拮抗劑。\n📚 出處：急性白血病的支持性治療，腫瘤藥物治療學。"

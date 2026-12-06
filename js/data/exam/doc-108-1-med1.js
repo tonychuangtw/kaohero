@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列①至④項中那些物質運輸方向是由高濃度到低濃度？ ①鈣離子經由幫浦（Ca2+ ATPase） 回收至肌漿網（sarcoplasmic reticulum） ②鈉離子經由鈉-葡萄糖共同轉運蛋白（sodium-glucose cotransporter）進入小腸表皮細胞內 ③近端腎小管氫離子經由鈉-氫逆向運輸（Na+-H+ countertransport）分泌至管腔 ④鉀離子經由滲漏性鉀離子通道（leak K+ channels）流出細胞",
+   "q": "下列①至④項中那些物質運輸方向是由高濃度到低濃度？ ①鈣離子經由幫浦（Ca²⁺ ATPase） 回收至肌漿網（sarcoplasmic reticulum） ②鈉離子經由鈉-葡萄糖共同轉運蛋白（sodium-glucose cotransporter）進入小腸表皮細胞內 ③近端腎小管氫離子經由鈉-氫逆向運輸（Na⁺-H⁺ countertransport）分泌至管腔 ④鉀離子經由滲漏性鉀離子通道（leak K⁺ channels）流出細胞",
    "o": [
     "①③",
     "②③",
@@ -735,7 +735,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "type": "single",
    "q": "骨骼肌收縮時tropomyosin發生結構變化，會導致下列何種反應？",
    "o": [
-    "Ca2+離開troponin後啟動骨骼肌收縮",
+    "Ca²⁺離開troponin後啟動骨骼肌收縮",
     "暴露出actin上的myosin結合位置，使骨骼肌收縮",
     "分解ATP產生能量使actin與myosin結合，並產生滑動",
     "tropomyosin與myosin接合，啟動骨骼肌收縮"
@@ -791,10 +791,10 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "type": "single",
    "q": "下列何者最可能增加心肌細胞的收縮力（contractility）？",
    "o": [
-    "促進肌漿網（sarcoplasmic reticulum）上的鈣離子幫浦（Ca2+ ATPase）的活性",
+    "促進肌漿網（sarcoplasmic reticulum）上的鈣離子幫浦（Ca²⁺ ATPase）的活性",
     "抑制肌漿網（sarcoplasmic reticulum）上ryanodine receptors的作用",
-    "抑制細胞膜上鈉－鉀幫浦（Na+-K+ ATPase）的作用",
-    "增加細胞膜上鈉－鈣交換蛋白（Na+-Ca2+ exchanger）的活性"
+    "抑制細胞膜上鈉－鉀幫浦（Na⁺-K⁺ ATPase）的作用",
+    "增加細胞膜上鈉－鈣交換蛋白（Na⁺-Ca²⁺ exchanger）的活性"
    ],
    "a": 2,
    "exp": "✅ (C) 抑制鈉鉀幫浦（毛地黃的機轉）使細胞內鈉上升，鈉鈣交換蛋白排鈣的驅動力減弱，細胞內與肌漿網儲存的鈣因而增加，收縮力隨之上升。\n❌ (A) 促進肌漿網鈣幫浦會加速把鈣收回儲存池，反而縮短收縮並降低收縮期的細胞質鈣濃度（不過它確實加速「舒張」）。\n❌ (B) 抑制 ryanodine 受體會減少鈣的釋放，收縮力下降。\n❌ (D) 增加鈉鈣交換蛋白活性等於加速把鈣排出細胞，收縮力下降。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. Heart Muscle；Katzung Basic & Clinical Pharmacology, 15th ed.（Digitalis）。"
@@ -931,10 +931,10 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "type": "single",
    "q": "下列何者最不常作為腎小管之管腔內氫離子的酸鹼緩衝物質？",
    "o": [
-    "HCO3-",
+    "HCO₃⁻",
     "HPO42-",
     "NH3",
-    "C3H7COO-"
+    "C₃H₇COO⁻"
    ],
    "a": 3,
    "exp": "✅ (D) 丁酸根是短鏈脂肪酸，不是腎小管管腔內的主要緩衝系統；腎臟排酸靠的是碳酸氫根的再吸收，加上磷酸鹽（可滴定酸）與氨這兩大緩衝物。\n❌ (A) 碳酸氫根在近曲小管幾乎被完全再吸收，是最主要的緩衝與保鹼機制。\n❌ (B) 磷酸氫根接受氫離子成為 H2PO4⁻，是「可滴定酸」的主體。\n❌ (C) 氨（由麩醯胺酸代謝而來）接受氫離子成為銨離子排出，是慢性酸中毒時可大幅增加的排酸途徑。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. Regulation of Acid-Base Balance。"
@@ -1087,8 +1087,8 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "o": [
     "vitamin K",
     "vitamin E",
-    "vitamin B6",
-    "vitamin B12"
+    "vitamin B₆",
+    "vitamin B₁₂"
    ],
    "a": 3,
    "exp": "✅ (D) 維生素 B12（鈷胺素）的核心是咕啉環中央螯合的「鈷離子」，也是唯一含金屬的維生素；其活性形式為甲基鈷胺與 5'-去氧腺苷鈷胺。\n❌ (A) 維生素 K 是萘醌衍生物，不含金屬。\n❌ (B) 維生素 E 是生育醇與生育三烯醇，不含金屬。\n❌ (C) 維生素 B6 的活性型是磷酸吡哆醛，含磷但不含鈷。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed.；Harper's Illustrated Biochemistry, 32nd ed.（Micronutrients）。"
@@ -1237,7 +1237,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 88,
    "pt": 1,
    "type": "single",
-   "q": "缺乏維生素B1（thiamine）而引起的代謝性乳酸中毒（lactic acidosis）與下列那個酵素的功能異常有關？",
+   "q": "缺乏維生素B₁（thiamine）而引起的代謝性乳酸中毒（lactic acidosis）與下列那個酵素的功能異常有關？",
    "o": [
     "異檸檬酸脫氫酶（isocitrate dehydrogenase）",
     "乳酸脫氫酶（lactate dehydrogenase）",
@@ -1351,7 +1351,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "type": "single",
    "q": "下列關於電子傳遞鏈的敘述，何者錯誤？",
    "o": [
-    "氧分子（O2）為電子最終的接受者",
+    "氧分子（O₂）為電子最終的接受者",
     "NADH的氧化發生於complex I",
     "Coenzyme Q（CoQ）可協助將電子由complex I傳遞至complex II",
     "Cytochrome c（Cyt c）可協助將電子由complex III傳遞至complex IV"
@@ -1410,7 +1410,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
     "低電壓電泳法（low-voltage electrophoresis）將質體牽引入細菌中",
     "帶有質體的噬菌體轉染法（transfection）",
     "微注射法（micro-injection）將質體注入細菌中",
-    "CaCl2處理細菌後再以熱休克法（heat shock）將質體送入細菌中"
+    "CaCl₂處理細菌後再以熱休克法（heat shock）將質體送入細菌中"
    ],
    "a": 3,
    "exp": "✅ (D) 最常用的細菌轉形法是「化學勝任細胞」：以冰冷的氯化鈣處理細菌（中和 DNA 與細胞膜的負電並改變膜通透性），再短暫 42°C 熱休克讓質體進入，最後回冰上並復甦培養。\n❌ (A) 電泳是分離核酸的技術；用電把 DNA 送進細胞的是「電穿孔」（高壓短脈衝），不是低電壓電泳。\n❌ (B) 噬菌體轉染屬於另一種基因導入方式（transduction／transfection），不是質體轉形的常用法。\n❌ (C) 顯微注射用於動物細胞與受精卵，細菌太小無法操作。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. DNA-Based Information Technologies（Cloning and transformation）。"

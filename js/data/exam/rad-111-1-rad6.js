@@ -89,12 +89,12 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "223Ra-radium chloride 用於臨床治療前列腺癌骨轉移之劑量為下列何者？",
+   "q": "²²³Ra-radium chloride 用於臨床治療前列腺癌骨轉移之劑量為下列何者？",
    "o": [
     "0.49 μCi/kg",
     "1.49 μCi/kg",
     "3.49 μCi/kg",
-    "5.49 μCi/kg90 90"
+    "5.49 μCi/kg"
    ],
    "a": 1,
    "exp": "✅ (B) ²²³Ra 二氯化鐳的每次建議活度為 55 kBq/kg。因 1 μCi＝37 kBq，55÷37 約為 1.49 μCi/kg。\n❌ (A) 0.49×37 約為 18 kBq/kg，低於建議活度。\n❌ (C) 3.49×37 約為 129 kBq/kg，高於建議活度。\n❌ (D) 5.49×37 約為 203 kBq/kg，高於建議活度。\n📚 出處：[Xofigo 仿單，第 2.1 節「建議劑量」](https://www.xofigo-us.com/sites/g/files/vrxlpx3306/files/2020-09/Xofigo_PI.pdf)"

@@ -1021,7 +1021,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent1'] = {
    "q": "下列有關oxidative phosphorylation之敘述，何者錯誤？",
    "o": [
     "其為high-energy phosphate主要來源",
-    "matrix的H+負責能量的傳遞",
+    "matrix的H⁺負責能量的傳遞",
     "oligomycin抑制Fo",
     "電子傳遞鏈以proton pump方式釋放能量"
    ],
@@ -1088,12 +1088,12 @@ window.APP_EXAM_PAPERS['den-102-1-dent1'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是四氫葉酸（tetrahydrofolate）之N5或N10位置所攜帶的單碳基（one-carbongroup）構造？",
+   "q": "下列何者不是四氫葉酸（tetrahydrofolate）之N⁵或N¹⁰位置所攜帶的單碳基（one-carbongroup）構造？",
    "o": [
-    "—COO-（carboxyl）",
-    "—CH2—（methylene）",
+    "—COO⁻（carboxyl）",
+    "—CH₂—（methylene）",
     "—CHO（formyl）",
-    "—CH3（methyl）"
+    "—CH₃（methyl）"
    ],
    "a": 0,
    "exp": "✅ (A) 四氫葉酸攜帶的是甲基、亞甲基、甲醯基、甲炔基與甲醯亞胺基等單碳單位；羧基（—COO⁻）是由生物素攜帶的二氧化碳形式。\n❌ (B) 亞甲基是它攜帶的形式之一。\n❌ (C) 甲醯基同樣是。\n❌ (D) 甲基也是（用於甲硫胺酸的再生）。\n📚 出處：Lehninger Principles of Biochemistry，單碳代謝章節"

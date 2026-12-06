@@ -504,7 +504,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent2'] = {
    "type": "single",
    "q": "關於不鏽鋼材料的敘述，何者有誤？",
    "o": [
-    "不鏽鋼材質的抗蝕性質是因為表面形成Cr2O3",
+    "不鏽鋼材質的抗蝕性質是因為表面形成Cr₂O₃",
     "肥粒鐵系（ferritic）不鏽鋼無法經過熱處理硬化或是加工硬化",
     "麻田散鐵系（martensitic）不鏽鋼具有高硬度，常做為切削用工具（cutting instrument）",
     "沃斯田鐵系（austenitic）不銹鋼用途最廣泛，但無法做為矯正線（arch wire）的材料"
@@ -656,7 +656,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent2'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "牙科用二氧化鋯常會添加穩定劑三氧化二釔（Y2O3），主要目的是希望在室溫時能增加那種晶相的穩定性？",
+   "q": "牙科用二氧化鋯常會添加穩定劑三氧化二釔（Y₂O₃），主要目的是希望在室溫時能增加那種晶相的穩定性？",
    "o": [
     "單斜晶相（monoclinic phase）",
     "四方晶相（tetragonal phase）",
@@ -672,10 +672,10 @@ window.APP_EXAM_PAPERS['den-109-1-dent2'] = {
    "type": "single",
    "q": "長石陶瓷（feldspathic porcelain）高溫熔融後經冷卻會形成何種結晶相？",
    "o": [
-    "石英（quartz, SiO2）",
-    "白榴石（leucite, KAlSi2O6）",
+    "石英（quartz, SiO₂）",
+    "白榴石（leucite, KAlSi₂O₆）",
     "二矽酸鋰（lithium disilicate）",
-    "尖晶石（spinal, MgAl2O4）"
+    "尖晶石（spinal, MgAl₂O₄）"
    ],
    "a": 1,
    "exp": "✅ (B) 長石在高溫熔融後冷卻時會析出白榴石（leucite）結晶，它同時提高瓷的熱膨脹係數（使其與金屬相容）並具有阻擋裂縫的強化作用。\n❌ (A) 石英是原料中的填料成分，不是熔融後析出的結晶相。\n❌ (C) 二矽酸鋰是玻璃陶瓷（如 IPS e.max）經控制結晶產生的相，不是長石瓷。\n❌ (D) 尖晶石是滲透陶瓷（In-Ceram Spinell）的成分。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，牙科陶瓷章節"
@@ -770,10 +770,10 @@ window.APP_EXAM_PAPERS['den-109-1-dent2'] = {
    "type": "single",
    "q": "因Rh血型不合而引起的新生兒溶血症，最容易發生於下列何者？",
    "o": [
-    "母親Rh+, 胎兒Rh-",
-    "母親Rh-, 胎兒Rh-",
-    "母親Rh-, 胎兒Rh+",
-    "母親Rh+, 胎兒Rh+"
+    "母親Rh⁺, 胎兒Rh⁻",
+    "母親Rh⁻, 胎兒Rh⁻",
+    "母親Rh⁻, 胎兒Rh⁺",
+    "母親Rh⁺, 胎兒Rh⁺"
    ],
    "a": 2,
    "exp": "✅ (C) Rh 陰性的母親懷了 Rh 陽性胎兒時，母體會被致敏產生抗 D 抗體（IgG），該抗體可通過胎盤攻擊胎兒紅血球，造成新生兒溶血症（第二胎風險最高）。\n❌ (A) 母親已是 Rh 陽性，不會對 D 抗原產生抗體。\n❌ (B) 母子皆為 Rh 陰性，沒有 D 抗原可引發免疫反應。\n❌ (D) 母親為 Rh 陽性，同樣不會致敏。\n📚 出處：Janeway's Immunobiology，第二型過敏反應章節"
@@ -786,7 +786,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent2'] = {
    "o": [
     "T 淋巴細胞可促進細胞性免疫反應",
     "CD2、CD3、CD4為其表面標誌",
-    "輔助性T細胞具CD4+分子，可分泌細胞激素",
+    "輔助性T細胞具CD4⁺分子，可分泌細胞激素",
     "主要存在於骨髓及其他淋巴組織"
    ],
    "a": 3,
@@ -838,7 +838,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent2'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "氟化氫（HF）進入Streptococcus mutans細胞質後解離成氟離子（F-），可抑制糖解作用中的何者？",
+   "q": "氟化氫（HF）進入Streptococcus mutans細胞質後解離成氟離子（F⁻），可抑制糖解作用中的何者？",
    "o": [
     "Hexase kinase",
     "Phosphofructose kinase",
@@ -1123,10 +1123,10 @@ window.APP_EXAM_PAPERS['den-109-1-dent2'] = {
    "type": "single",
    "q": "關於前列腺素（prostaglandins）於血小板的作用，下列敘述何者錯誤？",
    "o": [
-    "前列環素（prostacyclin, PGI2）能有效的抑制血小板凝集",
-    "血栓素A2（thromboxane A2, TXA2）能強力促進血小板凝集",
-    "aspirin 可以抑制血小板活化及凝集時TXA2的生成",
-    "高濃度PGE2會促進血小板凝集，低濃度PGE2會抑制血小板凝集"
+    "前列環素（prostacyclin, PGI₂）能有效的抑制血小板凝集",
+    "血栓素A₂（thromboxane A₂, TXA₂）能強力促進血小板凝集",
+    "aspirin 可以抑制血小板活化及凝集時TXA₂的生成",
+    "高濃度PGE₂會促進血小板凝集，低濃度PGE₂會抑制血小板凝集"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤在此。PGE2 對血小板的作用恰好相反：低濃度時促進凝集，高濃度時反而抑制凝集。\n❌ (A) 正確。血管內皮產生的前列環素是強力的血小板凝集抑制劑與血管擴張劑。\n❌ (B) 正確。血小板產生的血栓素 A2 促進凝集與血管收縮。\n❌ (C) 正確。aspirin 不可逆抑制血小板的 COX-1，阻斷 TXA2 生成。\n📚 出處：Katzung, Basic and Clinical Pharmacology，類花生酸章節"

@@ -219,7 +219,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent3'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "關於根管內用藥氫氧化鈣Ca(OH)2 ，下列敘述何者錯誤？",
+   "q": "關於根管內用藥氫氧化鈣Ca(OH)₂，下列敘述何者錯誤？",
    "o": [
     "可水解細胞壁上的內毒素（lipopolysaccharides, LPS），使細菌的生物活性降低",
     "可輔助溶解根管內殘餘壞死組織",

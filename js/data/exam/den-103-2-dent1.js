@@ -1026,7 +1026,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent1'] = {
    "o": [
     "acyl-CoA很容易穿透粒線體膜，而脂肪酸不易穿過",
     "脂肪酸必須以acyl-carnitine的形式存在才能被氧化",
-    "把NAD+氧化成NADH需要carnitine的存在",
+    "把NAD⁺氧化成NADH需要carnitine的存在",
     "acyl-carnitine容易穿透過粒線體內膜，而acyl-CoA不易穿過粒線體內膜"
    ],
    "a": 3,

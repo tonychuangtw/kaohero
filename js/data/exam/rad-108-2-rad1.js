@@ -540,7 +540,7 @@ window.APP_EXAM_PAPERS['rad-108-2-rad1'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "參與胃酸分泌的氫－鉀離子幫浦（H+-K+ pump），是執行下列何種運輸方式？",
+   "q": "參與胃酸分泌的氫－鉀離子幫浦（H⁺-K⁺ pump），是執行下列何種運輸方式？",
    "o": [
     "簡單擴散（simple diffusion）",
     "被動運輸（passive transport）",
@@ -655,7 +655,7 @@ window.APP_EXAM_PAPERS['rad-108-2-rad1'] = {
    "q": "下列何類藥物不適合用於治療心臟衰竭（heart failure）？",
    "o": [
     "利尿劑",
-    "鈣離子通道阻斷劑（Ca2+ channel blockers）",
+    "鈣離子通道阻斷劑（Ca²⁺ channel blockers）",
     "血管舒張劑（vasodilator）",
     "β-腎上腺素受體（β-adrenergic receptor）阻斷劑"
    ],

@@ -697,9 +697,9 @@ window.APP_EXAM_PAPERS['den-113-2-dent5'] = {
    "type": "single",
    "q": "下列何者不是排齦時常用的止血劑之主要成分？",
    "o": [
-    "AlCl3",
+    "AlCl₃",
     "Racemic epinephrine HCl",
-    "Fe2(SO4)3",
+    "Fe₂(SO₄)₃",
     "25% Polyacrylic acid"
    ],
    "a": 3,

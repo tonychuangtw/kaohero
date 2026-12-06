@@ -641,8 +641,8 @@ window.APP_EXAM_PAPERS['den-103-1-dent2'] = {
    "q": "何項耐火材最不適合用於純鈦金屬（pure titanium）鑄造使用？",
    "o": [
     "MgO",
-    "SiO2",
-    "Al2O3",
+    "SiO₂",
+    "Al₂O₃",
     "CaO"
    ],
    "a": 1,
@@ -668,10 +668,10 @@ window.APP_EXAM_PAPERS['den-103-1-dent2'] = {
    "type": "single",
    "q": "在金屬內襯的瓷牙（ceramic-metal restoration），有關其瓷粉之組成，下列敘述何者正確？",
    "o": [
-    "使用在不透明層（opaque layer）或是牙本質本體層（dentin layer），二氧化矽（SiO2）的含量都是最高的，且可能高於50%",
-    "加入二氧化鈰（CeO2）是為了更匹配牙齒外觀的表現，因為具不透明性質",
-    "通常會添加一些氧化鉀化合物（如：KAlSiO2），主要是為了提升瓷牙的抗磨耗係數",
-    "鈉、鉀氧化物（如：Na2O等）通常可用來降低瓷粉的熱膨脹係數"
+    "使用在不透明層（opaque layer）或是牙本質本體層（dentin layer），二氧化矽（SiO₂）的含量都是最高的，且可能高於50%",
+    "加入二氧化鈰（CeO₂）是為了更匹配牙齒外觀的表現，因為具不透明性質",
+    "通常會添加一些氧化鉀化合物（如：KAlSiO₂），主要是為了提升瓷牙的抗磨耗係數",
+    "鈉、鉀氧化物（如：Na₂O等）通常可用來降低瓷粉的熱膨脹係數"
    ],
    "a": 0,
    "exp": "✅ (A) 不論不透明層或牙本質層，長石質瓷的主體都是二氧化矽，含量可超過 50%，構成玻璃相的網狀骨架。\n❌ (B) 加入二氧化鈰是為了螢光性以模擬天然牙，遮色靠的是二氧化鈦、氧化錫等乳濁劑。\n❌ (C) 加入鉀鋁矽化合物是為了形成白榴石以「提高熱膨脹係數」與金屬匹配。\n❌ (D) 鈉、鉀氧化物是助熔劑，會「提高」熱膨脹係數。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，牙科陶瓷章節"
@@ -918,7 +918,7 @@ window.APP_EXAM_PAPERS['den-103-1-dent2'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列那些為rofecoxib（屬於COX-2 selective inhibitors）被下市之因素？①抑制PGI2合成 ②促進TXA2合成 ③病人易發生肺毒性 ④病人易發生心血管血栓",
+   "q": "下列那些為rofecoxib（屬於COX-2 selective inhibitors）被下市之因素？①抑制PGI₂合成 ②促進TXA₂合成 ③病人易發生肺毒性 ④病人易發生心血管血栓",
    "o": [
     "①②",
     "②③",

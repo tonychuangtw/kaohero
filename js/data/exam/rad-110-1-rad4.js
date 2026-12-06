@@ -670,7 +670,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad4'] = {
    "q": "下列有關磁振造影訊號產生的敘述，何者正確？",
    "o": [
     "人體中所有的元素都可以產生訊號",
-    "人體組織中碳元素（12C）可以產生訊號",
+    "人體組織中碳元素（¹²C）可以產生訊號",
     "在3T的磁場中，其旋進頻率（Larmor frequency）為接近128 MHz",
     "偶極—偶極力（dipole-dipole interaction）會存在兩分子之間"
    ],
@@ -723,7 +723,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad4'] = {
    "type": "single",
    "q": "磁振造影測量擴散係數（apparent diffusion coefficient）時，常使用的b-value 或b-factor的單位是下列何者？",
    "o": [
-    "sec/mm2",
+    "sec/mm²",
     "mT/m",
     "mm/sec",
     "%"

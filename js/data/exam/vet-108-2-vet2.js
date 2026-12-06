@@ -298,7 +298,7 @@ window.APP_EXAM_PAPERS['vet-108-2-vet2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列何種腎上腺素性致效劑可活化α1、α2、β1及β2受體？",
+   "q": "下列何種腎上腺素性致效劑可活化α₁、α₂、β₁及β₂受體？",
    "o": [
     "dobutamine",
     "phenylephrine",
@@ -590,7 +590,7 @@ window.APP_EXAM_PAPERS['vet-108-2-vet2'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列何者之作用機制為D2受體之拮抗劑，可用於治療低乳量或無乳症？",
+   "q": "下列何者之作用機制為D₂受體之拮抗劑，可用於治療低乳量或無乳症？",
    "o": [
     "domperidone",
     "melengestrol",
@@ -632,7 +632,7 @@ window.APP_EXAM_PAPERS['vet-108-2-vet2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是維生素B12的成分？",
+   "q": "下列何者是維生素B₁₂的成分？",
    "o": [
     "鈷",
     "鎂",

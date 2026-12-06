@@ -382,7 +382,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "正常成人在平靜吐氣末，雙側肺靜態順應性（static compliance）約為多少L/cm H2O？",
+   "q": "正常成人在平靜吐氣末，雙側肺靜態順應性（static compliance）約為多少L/cm H₂O？",
    "o": [
     "0.01",
     "0.03～0.05",
@@ -426,8 +426,8 @@ window.APP_EXAM_PAPERS['rt-103-2-rt1'] = {
    "type": "single",
    "q": "以肺功能檢查診斷慢性阻塞性肺疾時，需符合下列何項條件？",
    "o": [
-    "FEV1＜80%預測值",
-    "FEV1/FVC＜70%",
+    "FEV₁＜80%預測值",
+    "FEV₁/FVC＜70%",
     "Peak expiratory flow＜80%預測值",
     "RV/TLC＜30%"
    ],
@@ -513,7 +513,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt1'] = {
    "o": [
     "固定體溫下，氣體溶解量（content）與其分壓成正比",
     "二氧化碳溶解度（solubiltity）較氧低",
-    "二氧化碳溶解度（solubiltity）為 0.592 mL/mL H2O",
+    "二氧化碳溶解度（solubiltity）為 0.592 mL/mL H₂O",
     "此溶解度（solubiltity）不同造成二者對肺泡微血管膜瀰散量的差異"
    ],
    "a": 1,
@@ -555,7 +555,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt1'] = {
    "o": [
     "擴張",
     "血流量增加",
-    "PaCO2 增加",
+    "PaCO₂ 增加",
     "阻抗降低"
    ],
    "a": 2,
@@ -583,7 +583,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt1'] = {
    "o": [
     "大多數氧與紅血球的血紅素結合後運送",
     "小部分氧溶解於血漿中運送",
-    "血中氧攜帶量主要由血紅素及其血氧飽和度（SaO2）決定",
+    "血中氧攜帶量主要由血紅素及其血氧飽和度（SaO₂）決定",
     "當一氧化碳與血紅素結合時，會降低氧與血紅素的親和力"
    ],
    "a": 3,
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt1'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列有關胎兒血紅素（HbF）與成人血紅素（HbA）特性的比較，何者正確？①胎兒血紅素正常值較成人血紅素高 ②胎兒血紅素對氧氣親和力較成人血紅素高 ③胎兒血紅素的P50較成人血紅素的P50高",
+   "q": "下列有關胎兒血紅素（HbF）與成人血紅素（HbA）特性的比較，何者正確？①胎兒血紅素正常值較成人血紅素高 ②胎兒血紅素對氧氣親和力較成人血紅素高 ③胎兒血紅素的P₅₀ 較成人血紅素的P₅₀高",
    "o": [
     "僅①②",
     "僅①③",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "四肢癱瘓的35歲病人因單側肺炎而需使用呼吸器，FiO2＝0.55，左側臥1小時後，動脈血 pH＝7.43、PaO2＝68 mm Hg、PaCO2＝40 mm Hg、SaO2＝0.92；右側臥1小時後，動脈血pH＝7.42、PaO2＝110 mm Hg、PaCO2＝40 mm Hg、SaO2＝0.99，下列何者正確？①左側肺炎較嚴重 ②右側肺炎較嚴重 ③低血氧主因為通氣－灌流搭配不良 ④低血氧主因為通氣不足",
+   "q": "四肢癱瘓的35歲病人因單側肺炎而需使用呼吸器，FiO₂＝0.55，左側臥1小時後，動脈血 pH＝7.43、PaO₂＝68 mm Hg、PaCO₂＝40 mm Hg、SaO₂＝0.92；右側臥1小時後，動脈血pH＝7.42、PaO₂＝110 mm Hg、PaCO₂＝40 mm Hg、SaO₂＝0.99，下列何者正確？①左側肺炎較嚴重 ②右側肺炎較嚴重 ③低血氧主因為通氣－灌流搭配不良 ④低血氧主因為通氣不足",
    "o": [
     "僅①③",
     "僅②④",
@@ -749,7 +749,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt1'] = {
    "o": [
     "主要依賴肺臟與腎臟排除體內的酸",
     "嚴重的代謝性酸中毒只需靜脈注射重碳酸鈉即可有效緩解，其呼吸換氣量不變",
-    "Henderson-Hasselbalch公式可協助臨床人員驗證動脈血氣體分析中PaCO2、HCO3-與pH的值是否相容",
+    "Henderson-Hasselbalch公式可協助臨床人員驗證動脈血氣體分析中PaCO₂、HCO₃⁻與pH的值是否相容",
     "通常動脈血pH值偏低（酸血症）會抑制神經的興奮性，而高pH值（鹼血症）則增加興奮性"
    ],
    "a": 1,
@@ -918,7 +918,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt1'] = {
     "ICI 204,219",
     "zafirlukast",
     "4-(5-cyclopentyloxy-carbonylamino-1-methyl-indol-3ylmethyl)-3-methoxy-N-o-tolylsulfonylbenzamide",
-    "C31H33N3O6S"
+    "C₃₁H₃₃N₃O₆S"
    ],
    "a": 2,
    "exp": "✅ (C) 此名稱逐一描述分子中的官能基及其連接位置，屬於化學名。Accolate是該藥的商品名。\n❌ (A) ICI 204,219是藥物研發期間使用的研究代號。\n❌ (B) Zafirlukast是學名，可用來指稱相同有效成分。\n❌ (D) C₃₁H₃₃N₃O₆S是分子式，只表示各種原子的數目，無法完整表達鍵結結構。\n📚 出處：藥理學總論「研究代號、化學名、學名、商品名與分子式」"
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt1'] = {
    "q": "鑰匙孔理論（the keyhole theory）是指兒茶酚胺（catecholamine）側鏈越長，則：",
    "o": [
     "產生藥效越長",
-    "β2 接受體專一性越好",
+    "β₂ 接受體專一性越好",
     "更容易被兒茶酚甲基轉移酶（catechol O-methyltransferase）分解，藥效越短",
     "更容易被肝臟代謝"
    ],
@@ -987,7 +987,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt1'] = {
     "抑制 DNA polymerase",
     "抑制 DNA-dependent RNA polymerase",
     "抑制 lipoxygenase",
-    "抑制 phospholipase A2"
+    "抑制 phospholipase A₂"
    ],
    "a": 1,
    "exp": "✅ (B) Rifampin結合細菌依賴DNA的RNA聚合酶，抑制轉錄，使細菌無法正常合成RNA。\n❌ (A) DNA聚合酶負責複製DNA，與轉錄使用的酵素不同。\n❌ (C) 脂氧合酶參與白三烯合成，並非rifampin的抗菌標的。\n❌ (D) 磷脂酶A₂可從膜磷脂釋出花生四烯酸，與此藥阻斷細菌轉錄的作用不同。\n📚 出處：抗菌藥理學「抗結核藥物與利福黴素類」"
@@ -1080,7 +1080,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt1'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為留鉀利尿劑（K+-sparing diuretics）？",
+   "q": "下列何者為留鉀利尿劑（K⁺-sparing diuretics）？",
    "o": [
     "acetazolamide",
     "furosemide",

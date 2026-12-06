@@ -248,7 +248,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "o": [
     "銣雅鉻雷射（Nd:YAG laser）",
     "脈衝式染料雷射（pulsed dye laser）",
-    "分段式二氧化碳雷射（fractional CO2 laser）",
+    "分段式二氧化碳雷射（fractional CO₂ laser）",
     "紅寶石雷射（ruby laser）"
    ],
    "a": 2,
@@ -556,7 +556,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "o": [
     "定期檢驗血中鈣、磷、副甲狀腺素以排除原發性副甲狀腺亢進",
     "定時檢驗血中CEA及calcitonin以排除甲狀腺髓質癌再復發",
-    "假使CEA及calcitonin有增高，應安排全身放射碘檢查（131I whole body scan）以定位甲狀腺髓質癌再復發位 置",
+    "假使CEA及calcitonin有增高，應安排全身放射碘檢查（¹³¹I whole body scan）以定位甲狀腺髓質癌再復發位 置",
     "定時檢驗尿中VMA及腹部電腦斷層以排除腎上腺嗜鉻細胞瘤再復發"
    ],
    "a": 2,
@@ -708,7 +708,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "74歲楊女士這一星期來左下腹疼痛越來越厲害到急診求診，其過去病史有糖尿病、高血壓病及大腸憩室炎； 急診的生命徵象穩定，但體溫為38.5℃；其他的臨床症狀包括食慾變差（anorexia）、噁心（nausea）及有腹 瀉（diarrhea）的情況。理學檢查發現左下腹疑似有摸到硬塊且有壓痛合併局部性的腹膜炎（localized peritonitis）之情形，抽血檢查發現WBC：19,310/mm3，neutrophil：86.1%，CRP：196 mg/L，腹部的電腦斷 層如附圖，則最可能的診斷為何？",
+   "q": "74歲楊女士這一星期來左下腹疼痛越來越厲害到急診求診，其過去病史有糖尿病、高血壓病及大腸憩室炎； 急診的生命徵象穩定，但體溫為38.5℃；其他的臨床症狀包括食慾變差（anorexia）、噁心（nausea）及有腹 瀉（diarrhea）的情況。理學檢查發現左下腹疑似有摸到硬塊且有壓痛合併局部性的腹膜炎（localized peritonitis）之情形，抽血檢查發現WBC：19,310/mm³，neutrophil：86.1%，CRP：196 mg/L，腹部的電腦斷 層如附圖，則最可能的診斷為何？",
    "o": [
     "缺血性腸壞死（ischemic bowel）",
     "乙狀結腸腸扭轉（volvulus）",
@@ -753,7 +753,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "type": "single",
    "q": "根據目前的治療指引，關於減肥手術的適應症，下列何者錯誤？",
    "o": [
-    "患者BMI＞40 kg/m2或BMI＞35 kg/m2並有肥胖相關的合併症",
+    "患者BMI＞40 kg/m²或BMI＞35 kg/m²並有肥胖相關的合併症",
     "患者飲食療法失敗",
     "患者家庭會議決定",
     "患者精神穩定，無酒精依賴或非法使用毒品"

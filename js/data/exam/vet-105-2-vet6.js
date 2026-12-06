@@ -576,7 +576,7 @@ window.APP_EXAM_PAPERS['vet-105-2-vet6'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列何種細菌，當於食品中增殖達107 cfu/g菌量後，才會引起食物中毒？",
+   "q": "下列何種細菌，當於食品中增殖達10⁷ cfu/g菌量後，才會引起食物中毒？",
    "o": [
     "魏氏桿菌（Clostridium perfrigens）",
     "仙人掌菌（Bacillus cereus）",

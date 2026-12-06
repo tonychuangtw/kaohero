@@ -22,7 +22,7 @@ window.APP_EXAM_PAPERS['psy-114-1-psya005'] = {
    "q": "關於阿茲海默病（Alzheimer’s disease）之病理，下列何者錯誤？",
    "o": [
     "阿茲海默病病理與基因無關",
-    "澱粉樣斑塊（amyloid plaques）為澱粉樣蛋白beta-42（amyloid β-42，Aβ 42）異常累積造成",
+    "澱粉樣斑塊（amyloid plaques）為澱粉樣蛋白beta-42（amyloid β-42，Aβ₄₂）異常累積造成",
     "tau蛋白質的過度磷酸化常與神經纖維糾結的出現有關",
     "患者腦中beta分泌酵素（β-secretase）過高"
    ],

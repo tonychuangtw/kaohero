@@ -1113,10 +1113,10 @@ window.APP_EXAM_PAPERS['pha-105-1-ph4'] = {
    "type": "single",
    "q": "下列何者為extended dosing gentamicin處方？",
    "o": [
-    "ClCr 90 mL/min/1.73 m2，使用350 mg qd",
-    "ClCr 40 mL/min/1.73 m2，使用160 mg qd",
-    "ClCr 30 mL/min/1.73 m2，使用140 mg qd",
-    "ClCr 20 mL/min/1.73 m2，使用120 mg qd"
+    "ClCr 90 mL/min/1.73 m²，使用350 mg qd",
+    "ClCr 40 mL/min/1.73 m²，使用160 mg qd",
+    "ClCr 30 mL/min/1.73 m²，使用140 mg qd",
+    "ClCr 20 mL/min/1.73 m²，使用120 mg qd"
    ],
    "a": 0,
    "exp": "✅ (A) 延長間隔給藥法適用於腎功能正常者（ClCr≥60），劑量約 5～7 mg/kg 每日一次，350 mg qd 正符合。\n❌ (B) ClCr 40 已需延長間隔或改用傳統給藥，且劑量偏低。\n❌ (C) ClCr 30 不適用每日一次給藥。\n❌ (D) ClCr 20 更不適合，須大幅延長間隔。\n📚 出處：Applied Therapeutics—Aminoglycosides"

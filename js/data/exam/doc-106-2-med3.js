@@ -216,7 +216,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med3'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "有一位22歲女性因發燒及頭痛一週就醫，最近兩天全身有淡淡紅疹。病患自訴兩週前曾至蘭嶼旅遊三天。理 學檢查在膕窩部位（popliteal area）有一黑色結痂病灶，無觸痛（如圖）。血液檢驗：白血球9,800/mm3 （Band 16％，Seg 35％，Mono9％，Lymph 40％），血紅素13.2 g/dL，血小板195,000/mm3； GOT/GPT：154/180 IU/L；胸部X光、腹部超音波肝脾、尿液檢驗，皆無異常。此病人最可能之診斷？",
+   "q": "有一位22歲女性因發燒及頭痛一週就醫，最近兩天全身有淡淡紅疹。病患自訴兩週前曾至蘭嶼旅遊三天。理 學檢查在膕窩部位（popliteal area）有一黑色結痂病灶，無觸痛（如圖）。血液檢驗：白血球9,800/mm³ （Band 16％，Seg 35％，Mono9％，Lymph 40％），血紅素13.2 g/dL，血小板195,000/mm³； GOT/GPT：154/180 IU/L；胸部X光、腹部超音波肝脾、尿液檢驗，皆無異常。此病人最可能之診斷？",
    "o": [
     "scrub typhus",
     "drug allergy",
@@ -289,7 +289,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med3'] = {
    "type": "single",
    "q": "下列有關風濕性心臟病合併僧帽瓣狹窄的敍述，何者錯誤？",
    "o": [
-    "正常僧帽瓣的開口大小為 4～6 cm2，若<1 cm2為重度狹窄",
+    "正常僧帽瓣的開口大小為 4～6 cm²，若<1 cm²為重度狹窄",
     "常合併心房纖維顫動",
     "常合併次發性肺高壓",
     "聽診常發現高音舒張期雜音（high pitched early diastolic murmur）"
@@ -414,7 +414,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med3'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "一位42歲女性，主訴漸進性茶色尿、皮膚變黑且癢、無飲酒史、無長期中西藥服用史，身體診察顯示有黃 疸、無腹部壓痛。初步血液檢查顯示：WBC：3800/mm3、Hb：11.8 g/dL、血小板：98000/mm3、ALT （GPT）：48 U/L、AST（GOT）：62 U/L、bilirubin（total/direct）：5.8/3.9 mg/dL、鹼性磷酸酶（alkaline phosphatase）：586 U/L（正常值＜100 U/L）、HBsAg：陰性、anti-HCV：陰性。下列何者不是適宜之檢 查：",
+   "q": "一位42歲女性，主訴漸進性茶色尿、皮膚變黑且癢、無飲酒史、無長期中西藥服用史，身體診察顯示有黃 疸、無腹部壓痛。初步血液檢查顯示：WBC：3800/mm³、Hb：11.8 g/dL、血小板：98000/mm³、ALT （GPT）：48 U/L、AST（GOT）：62 U/L、bilirubin（total/direct）：5.8/3.9 mg/dL、鹼性磷酸酶（alkaline phosphatase）：586 U/L（正常值＜100 U/L）、HBsAg：陰性、anti-HCV：陰性。下列何者不是適宜之檢 查：",
    "o": [
     "腹部超音波檢查",
     "anti-mitochondrial antibody",
@@ -456,7 +456,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med3'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "一名35歲女性因夜尿（nocturia）就診，身體檢查：血壓150/94 mmHg，脈搏78/min，其它檢查無異常。實驗 室檢驗：blood urea nitrogen 15 mg/dL，creatinine 1.0 mg/dL，空腹血糖97 mg/dL，血鈉142 mmol/L，血鉀 2.8 mmol/L，血氯90 mmol/L，尿沉渣正常，尿鉀排泄量50 mmol/day，動脈氣體pH 7.45，[HCO3-] 30 mmol/L，PaCO2 44 mmHg，則本病人最可能罹患？",
+   "q": "一名35歲女性因夜尿（nocturia）就診，身體檢查：血壓150/94 mmHg，脈搏78/min，其它檢查無異常。實驗 室檢驗：blood urea nitrogen 15 mg/dL，creatinine 1.0 mg/dL，空腹血糖97 mg/dL，血鈉142 mmol/L，血鉀 2.8 mmol/L，血氯90 mmol/L，尿沉渣正常，尿鉀排泄量50 mmol/day，動脈氣體pH 7.45，[HCO₃⁻] 30 mmol/L，PaCO₂ 44 mmHg，則本病人最可能罹患？",
    "o": [
     "腎小管酸血症（renal tubular acidosis）",
     "巴特氏症候群（Bartter’s syndrome）",
@@ -671,7 +671,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med3'] = {
    "q": "使用成人呼吸器 \"volume-cycled\" 通氣模式時，降低吸氣流量（flow rate）之設定，而維持其他設定，會產生 下列何種現象？",
    "o": [
     "延長吸氣時間（Ti）",
-    "增加潮氣容積（V ） T",
+    "增加潮氣容積（VT）",
     "增加尖峰吸氣壓（PIP）",
     "增加呼吸次數（RR）"
    ],
@@ -682,9 +682,9 @@ window.APP_EXAM_PAPERS['doc-106-2-med3'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "50歲男性，體重60公斤。因燒燙傷合併急性呼吸窘迫症候群接受呼吸器治療，三天後其動脈血液氣體分析 為：pH = 7.50；PaCO2 = 22 mmHg；PaO2 = 78 mmHg。其呼吸器設定吸入氧氣濃度（FiO2）= 0.5，呼吸 次數 = 14次/min，潮氣容積（tidal volume）= 660 mL，吐氣末正壓值（PEEP）= 10 cmH2O，吸氣最大流量 （peak inspiratory flow）= 60 L/min。則應調整那個參數值最為妥當？",
+   "q": "50歲男性，體重60公斤。因燒燙傷合併急性呼吸窘迫症候群接受呼吸器治療，三天後其動脈血液氣體分析 為：pH = 7.50；PaCO₂ = 22 mmHg；PaO₂ = 78 mmHg。其呼吸器設定吸入氧氣濃度（FiO₂）= 0.5，呼吸 次數 = 14次/min，潮氣容積（tidal volume）= 660 mL，吐氣末正壓值（PEEP）= 10 cmH₂O，吸氣最大流量 （peak inspiratory flow）= 60 L/min。則應調整那個參數值最為妥當？",
    "o": [
-    "增加吸入氧氣濃度（FiO ） 2",
+    "增加吸入氧氣濃度（FiO₂）",
     "增加吐氣末正壓值（PEEP）",
     "減少潮氣容積（tidal volume）",
     "增加吸氣最大流量（peak inspiratory flow）"

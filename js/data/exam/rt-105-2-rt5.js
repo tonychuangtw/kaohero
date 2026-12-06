@@ -118,9 +118,9 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
    "q": "有關急性呼吸窘迫症候群（acute respiratory distress syndrome）之低潮氣容積通氣〝low tidal volume ventilation〞治療目標，下列敘述何者錯誤？",
    "o": [
     "潮氣容積 tidal volume = 6 mL/kg",
-    "平均高原壓力 mean plateau pressure（Ppl）< 30 cm H2O",
+    "平均高原壓力 mean plateau pressure（Ppl）< 30 cm H₂O",
     "動脈血液分析 pH = 7.30 ~ 7.45",
-    "動脈血液分析 PCO2 < 40 mm Hg"
+    "動脈血液分析 PCO₂ < 40 mm Hg"
    ],
    "a": 3,
    "exp": "✅ (D) 為保護肺泡，可在可接受的 pH 範圍內容許 PaCO₂ 上升，無須把它壓到 40 mmHg 以下。\n❌ (A) 低潮氣容積的典型目標為每公斤預測體重 6 mL。\n❌ (B) 高原壓反映吸氣末靜態壓力，方案目標為不超過 30 cmH₂O。\n❌ (C) ARDSNet 的動脈血 pH 目標為 7.30～7.45，可依酸鹼狀態調整呼吸頻率。\n📚 出處：[ARDSNet 呼吸器方案〈動脈血 pH 與高原壓目標〉](https://biolincc.nhlbi.nih.gov/media/studies/factt/Protocol.pdf)"
@@ -134,7 +134,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
     "病史詢問與理學檢查",
     "胸腔X光",
     "肺微血管楔壓（pulmonary capillary wedge pressure, PCWP）",
-    "PaO2/FiO2"
+    "PaO₂/FiO₂"
    ],
    "a": 0,
    "exp": "✅ (A) 肺炎、敗血症等病史提示 ARDS；心臟病史、頸靜脈怒張及容量過多則支持心因性肺水腫。床邊評估可決定下一步是否需心臟超音波。\n❌ (B) 兩者都可見雙側肺部陰影，胸片單獨鑑別能力有限。\n❌ (C) 楔壓有助估計左心充盈壓，但具侵入性，且心因性與通透性水腫可並存。\n❌ (D) PaO₂/FiO₂ 可量化氧合障礙，無法判定水腫的成因。\n📚 出處：靜水壓性與通透性肺水腫的臨床鑑別"
@@ -171,7 +171,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "使用Heliox（氦氧混合物）治療，常見之氦氣（He）與氧氣（O2）之比率為：",
+   "q": "使用Heliox（氦氧混合物）治療，常見之氦氣（He）與氧氣（O₂）之比率為：",
    "o": [
     "氦20%、氧80%",
     "氦40%、氧60%",
@@ -184,7 +184,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "20歲氣喘女生，因呼吸急促至急診就醫，pH:7.47、PaCO2:33 mm Hg、PaO2:72 mm Hg、HCO3-:23 mEq/L、RR:28、HR:115、PEFR:200 L/min，ABG表示：",
+   "q": "20歲氣喘女生，因呼吸急促至急診就醫，pH:7.47、PaCO₂:33 mm Hg、PaO₂:72 mm Hg、HCO₃⁻:23 mEq/L、RR:28、HR:115、PEFR:200 L/min，ABG表示：",
    "o": [
     "Acute respiratory alkalosis",
     "Acute metabolic alkalosis",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
    "q": "關於氣喘，下列敘述何者錯誤？",
    "o": [
     "病史在診斷氣喘時，有非常重要的角色",
-    "氣喘之pre-及post-bronchodilator、FEV1及FVC常有12%之差距，FEV1也常有200 mL之差距",
+    "氣喘之pre-及post-bronchodilator、FEV₁及FVC常有12%之差距，FEV₁也常有200 mL之差距",
     "腫瘤、異物吸入、氣管狹窄，可能造成嘯鳴聲（wheezing），有時常誤診為氣喘",
     "激發試驗（Provocation test）除methacholine等藥物激發外，不可用cold air or hypertonic saline激發"
    ],
@@ -214,7 +214,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "對於慢性高碳酸血症呼吸衰竭（chronic hypercapnic respiratory failure）之COPD病患，呼吸器的治療原則，下列何者正確？①呼吸器的設定儘量讓病患PaCO2接近正常值（PaCO2 :40 mm Hg） ②即使使用呼吸器，應儘量讓病患作四肢運動訓練③脫離呼吸器的訓練，T-piece較pressure support，更容易脫離呼吸器 ④如果病患出現低血鉀（hypokalemia），排除各種因素後，應將呼吸器的PEEP設定提高",
+   "q": "對於慢性高碳酸血症呼吸衰竭（chronic hypercapnic respiratory failure）之COPD病患，呼吸器的治療原則，下列何者正確？①呼吸器的設定儘量讓病患PaCO₂接近正常值（PaCO₂ :40 mm Hg） ②即使使用呼吸器，應儘量讓病患作四肢運動訓練③脫離呼吸器的訓練，T-piece較pressure support，更容易脫離呼吸器 ④如果病患出現低血鉀（hypokalemia），排除各種因素後，應將呼吸器的PEEP設定提高",
    "o": [
     "僅①②",
     "②③④",
@@ -227,9 +227,9 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "79歲 COPD 男病人，因喘入院，room air blood gas如下：pH:7.52、PaCO2:45 mm Hg、PaO2:50 mm Hg、HCO3-:36mEq/L，下列何項處置最適宜？",
+   "q": "79歲 COPD 男病人，因喘入院，room air blood gas如下：pH:7.52、PaCO₂:45 mm Hg、PaO₂:50 mm Hg、HCO₃⁻:36mEq/L，下列何項處置最適宜？",
    "o": [
-    "CPAP FiO2:24%",
+    "CPAP FiO₂:24%",
     "28% air entrainment mask",
     "Nasal cannula 5L/min",
     "Simple mask 8L/min"
@@ -245,7 +245,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
    "o": [
     "FVC",
     "PEFR",
-    "FEV1",
+    "FEV₁",
     "FEF 200～1200 or FEF 25%"
    ],
    "a": 0,
@@ -282,7 +282,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "78歲溫女士因高血壓重症在加護病房接受nitroprusside的治療，住院第三天，護士發現病人的氧氣飽和度只有81%，要求呼吸治療師所抽的blood gas其PaO2＝98 mm Hg；下列處理何者較為正確？",
+   "q": "78歲溫女士因高血壓重症在加護病房接受nitroprusside的治療，住院第三天，護士發現病人的氧氣飽和度只有81%，要求呼吸治療師所抽的blood gas其PaO₂＝98 mm Hg；下列處理何者較為正確？",
    "o": [
     "因病人常翻身，所以氧氣飽和度的感測器應該是壓壞了，換一個新的就好",
     "再抽一次blood gas，同時測量methemoglobin的含量",
@@ -310,12 +310,12 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "李小弟是個肌肉萎縮症的病患，過年前陸續因反覆感染而住院，一個月前出院後仍覺得呼吸困難，昨晚看護中心將他送到急診，當時體溫為 36.2 °C 呼吸淺快 22/min，在使用 2 L/min 的 O2 cannula 下其 PaO2 為 62 mm Hg、PaCO2 為 50 mm Hg ，下列處理何者最正確？",
+   "q": "李小弟是個肌肉萎縮症的病患，過年前陸續因反覆感染而住院，一個月前出院後仍覺得呼吸困難，昨晚看護中心將他送到急診，當時體溫為 36.2 °C 呼吸淺快 22/min，在使用 2 L/min 的 O₂ cannula 下其 PaO₂ 為 62 mm Hg、PaCO₂ 為 50 mm Hg，下列處理何者最正確？",
    "o": [
     "應立刻抽血做細菌培養並用上抗生素",
-    "將 O2 調高到 4 L/min 後半小時再做一次 blood gas 的分析",
+    "將 O₂ 調高到 4 L/min 後半小時再做一次 blood gas 的分析",
     "立刻幫病人進行 percussion therapy 或 postural drainage",
-    "給病人試戴 BiPAP 面罩或鼻罩，並將 O2 濃度調高"
+    "給病人試戴 BiPAP 面罩或鼻罩，並將 O₂ 濃度調高"
    ],
    "a": 3,
    "exp": "✅ (D) 肌肉萎縮、淺快呼吸及 PaCO₂ 50 mmHg 提示肺泡低通氣。能保護呼吸道者可試用雙相正壓，利用吸吐壓差增加潮氣量，並依低血氧程度調整給氧。\n❌ (A) 既往感染史不足以確定此次感染，且抗生素無法立即改善低通氣。\n❌ (B) 單獨提高氧流量可改善血氧，卻無法協助排出 CO₂。\n❌ (C) 拍痰與姿位引流有助移除分泌物，但不能取代通氣支持。\n📚 出處：神經肌肉疾病所致肺泡低通氣與非侵入性通氣"
@@ -337,7 +337,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "對於 ARDS 的病患，根據 ARDSnet 的建議，採取 low tidal volume 跟 high PEEP，下列何者是希望達成的目標？①mean airway pressure < 40～45 cm H2O ②peak airway pressure < 40～45 cm H2O ③plateau pressure < 35 cm H2O④plateau pressure < 30 cm H2O ⑤若 SaO2 可以維持在 90% 以上，盡快調降 FiO2 < 70% ⑥若 SaO2 可以維持在 90% 以上，盡快調降FiO2 < 60% ⑦若 SaO2 可以維持在 90% 以上，盡快調降 FiO2 < 50%",
+   "q": "對於 ARDS 的病患，根據 ARDSnet 的建議，採取 low tidal volume 跟 high PEEP，下列何者是希望達成的目標？①mean airway pressure < 40～45 cm H₂O ②peak airway pressure < 40～45 cm H₂O ③plateau pressure < 35 cm H₂O④plateau pressure < 30 cm H₂O ⑤若 SaO₂ 可以維持在 90% 以上，盡快調降 FiO₂ < 70% ⑥若 SaO₂ 可以維持在 90% 以上，盡快調降FiO₂ < 60% ⑦若 SaO₂ 可以維持在 90% 以上，盡快調降 FiO₂ < 50%",
    "o": [
     "①④⑥",
     "②③⑦",
@@ -364,7 +364,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "一位 70 歲男性，有 COPD 病史，此次因為發燒、呼吸喘促到醫院求診，CXR 顯示 LLL pneumonia，因血氧濃度過低，直接接受氣管內管置入並轉入加護病房繼續治療，在加護病房，呼吸器設定為 tidal volume 360cc，Rate 20/min，PEEP 12 cmH2O，FiO2 70%，Blood gas : pH 7.31，PaO2 75 mm Hg，PCO2 45 mm Hg，HCO3- 18 mEq/dL；CBC : WBC 12000/µL，Hb 9.5/µL，PLT 50000/µL；Bilirubin-Total 1.2 mg/dL、Bilirubin-Direct 0.5 mg/dL；BUN 50 mg/dL；Creatinine 1.8 mg/dL；Blood pressure 90/50 mm Hg under dopamine use (6 µg/kg/min)；GCS：E2VTM4，請問患者的 SOFA score 是幾分？",
+   "q": "一位 70 歲男性，有 COPD 病史，此次因為發燒、呼吸喘促到醫院求診，CXR 顯示 LLL pneumonia，因血氧濃度過低，直接接受氣管內管置入並轉入加護病房繼續治療，在加護病房，呼吸器設定為 tidal volume 360cc，Rate 20/min，PEEP 12 cmH₂O，FiO₂ 70%，Blood gas : pH 7.31，PaO₂ 75 mm Hg，PCO₂ 45 mm Hg，HCO₃⁻ 18 mEq/dL；CBC : WBC 12000/µL，Hb 9.5/µL，PLT 50000/µL；Bilirubin-Total 1.2 mg/dL、Bilirubin-Direct 0.5 mg/dL；BUN 50 mg/dL；Creatinine 1.8 mg/dL；Blood pressure 90/50 mm Hg under dopamine use (6 µg/kg/min)；GCS：E2VTM4，請問患者的 SOFA score 是幾分？",
    "o": [
     "8",
     "10",
@@ -419,7 +419,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "男性30歲患者因車禍外傷來到急診，意識清楚、體溫 37.5℃、心跳 102 次／分、呼吸速率 24次／分、血壓 108/70 mm Hg、白血球數目 12500/mm3、胸部 X 光片無異常發現，但有右大腿骨骨折、肝腎功能與血液氣體分析正常，請問此狀況較符合下列何項定義？",
+   "q": "男性30歲患者因車禍外傷來到急診，意識清楚、體溫 37.5℃、心跳 102 次／分、呼吸速率 24次／分、血壓 108/70 mm Hg、白血球數目 12500/mm³、胸部 X 光片無異常發現，但有右大腿骨骨折、肝腎功能與血液氣體分析正常，請問此狀況較符合下列何項定義？",
    "o": [
     "全身性發炎症候群（systemic inflammatory response syndrome）",
     "敗血症（sepsis）",
@@ -461,7 +461,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "男性 65 歲患者因發燒、咳嗽有膿痰來到急診，意識清楚、體溫 38.8℃、心跳 102 次／分、呼吸速率 24 次／分、血壓 108/70mm Hg、白血球數目 12500/mm3、胸部 X 光片顯示右上肺肺炎、腎功能Cr 1.7 mg/mL、痰液抹片顯示大量革藍氏陽性球菌，對於抗生素使用之敘述，下列何者錯誤？",
+   "q": "男性 65 歲患者因發燒、咳嗽有膿痰來到急診，意識清楚、體溫 38.8℃、心跳 102 次／分、呼吸速率 24 次／分、血壓 108/70mm Hg、白血球數目 12500/mm³、胸部 X 光片顯示右上肺肺炎、腎功能Cr 1.7 mg/mL、痰液抹片顯示大量革藍氏陽性球菌，對於抗生素使用之敘述，下列何者錯誤？",
    "o": [
     "在發現嚴重敗血症後，1小時內給予抗生素治療",
     "需使用注射型抗生素",
@@ -519,7 +519,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
    "type": "single",
    "q": "如由右心室心肌梗塞導致之休克，應優先給予下列何種處置？",
    "o": [
-    "輸液灌注（hydration）（於PCWP<15 mm Hg或RVEDV<140 mL/m2 情況下）",
+    "輸液灌注（hydration）（於PCWP<15 mm Hg或RVEDV<140 mL/m² 情況下）",
     "硝化甘油（nitroglycerin）",
     "多巴酚丁胺（dobutamine）",
     "多巴胺（dopamine）"
@@ -800,7 +800,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
     "腦壓高的病人，不可使用permissive hypercapnia",
     "sodium bicarbonate可使用於PH＜2.5的病人以提升其PH值",
     "不應使用鎮定劑",
-    "為避免進一步的肺傷害，可讓病人PaCO2維持在正常範圍以上"
+    "為避免進一步的肺傷害，可讓病人PaCO₂維持在正常範圍以上"
    ],
    "a": 1,
    "alt": [
@@ -924,9 +924,9 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
    "type": "single",
    "q": "有關高頻振動通氣（high frequency oscillatory ventilation，HFOV）的敘述，下列何者正確？",
    "o": [
-    "一個急性呼吸窘迫症候群的2歲兒童，傳統呼吸器參數為平均呼吸道壓力MAP 20 cm H2O, FiO2 0.8，PIP 35 cm H2O此時應考慮使用HFOV",
+    "一個急性呼吸窘迫症候群的2歲兒童，傳統呼吸器參數為平均呼吸道壓力MAP 20 cm H₂O, FiO₂ 0.8，PIP 35 cm H₂O此時應考慮使用HFOV",
     "振動頻率與病人大小有關，約10公斤的兒童，大約需要15 Hz",
-    "所需要的平均呼吸道壓力MAP大約是傳統呼吸器的MAP減0~5 cm H2O",
+    "所需要的平均呼吸道壓力MAP大約是傳統呼吸器的MAP減0~5 cm H₂O",
     "因為需要HFOV的病人多半有低血氧症，所以初步設定Inspiratory/expiratory ratio應為1：1或1.5：1"
    ],
    "a": 0,
@@ -965,7 +965,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "一個25週早產兒使用呼吸器時能容忍的最高吸氣壓力（PIP）為多少cm H2O？",
+   "q": "一個25週早產兒使用呼吸器時能容忍的最高吸氣壓力（PIP）為多少cm H₂O？",
    "o": [
     "20",
     "25",

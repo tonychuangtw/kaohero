@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "在三羧酸循環（TCA cycle）中，唯一不以NAD+為輔酶的去氫酶（Dehydrogenase）為下列何者？",
+   "q": "在三羧酸循環（TCA cycle）中，唯一不以NAD⁺為輔酶的去氫酶（Dehydrogenase）為下列何者？",
    "o": [
     "蘋果酸去氫酶（Malate dehydrogenase）",
     "琥珀酸去氫酶（Succinate dehydrogenase）",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "在甲狀腺素的生合成中，Thyroglobulin最後經何種反應而釋出T3和T4？",
+   "q": "在甲狀腺素的生合成中，Thyroglobulin最後經何種反應而釋出T₃和T₄？",
    "o": [
     "Iodination",
     "Proteolysis",
@@ -245,10 +245,10 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
    "type": "single",
    "q": "下列何種維生素D的型式，對促進腸道吸收鈣離子的活性最大？",
    "o": [
-    "Vitamin D3",
-    "25-Hydroxyvitamin D3",
-    "1,25-Dihydroxyvitamin D3",
-    "24,25-Dihydroxyvitamin D3"
+    "Vitamin D₃",
+    "25-Hydroxyvitamin D₃",
+    "1,25-Dihydroxyvitamin D₃",
+    "24,25-Dihydroxyvitamin D₃"
    ],
    "a": 2,
    "exp": "✅ (C) 1,25-Dihydroxyvitamin D3（calcitriol）是活性最強的維生素 D 形式，由腎臟 1α-羥化酶生成，可促進腸道吸收鈣與磷。\n❌ (A) Vitamin D3 須經肝、腎兩次羥化才具活性。\n❌ (B) 25-Hydroxyvitamin D3 為肝臟生成的中間產物，活性遠低於 calcitriol。\n❌ (D) 24,25-Dihydroxyvitamin D3 為較不具活性的代謝產物。\n📚 出處：內分泌學「維生素 D 代謝與活化」章節"
@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
     "維生素A",
     "維生素C",
     "維生素K",
-    "維生素B6"
+    "維生素B₆"
    ],
    "a": 1,
    "exp": "✅ (B) 維生素 C（抗壞血酸）具還原力，可將食物中的鐵離子由 Fe3+ 還原為較易吸收的 Fe2+，並參與膠原蛋白的脯胺酸／離胺酸羥化；缺乏時膠原合成不良，引起壞血病。\n❌ (A) 維生素 A 與視覺、上皮及免疫有關，缺乏引起夜盲症。\n❌ (C) 維生素 K 與凝血因子 γ-羧化有關，缺乏引起出血傾向。\n❌ (D) 維生素 B6 參與胺基酸代謝與血紅素合成，缺乏引起周邊神經炎、貧血。\n📚 出處：生物化學「維生素 C 功能與壞血病」章節"
@@ -315,10 +315,10 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
    "type": "single",
    "q": "血液氣體分析，若採血後密閉放置室溫超過1小時，則會有下列何種影響？",
    "o": [
-    "pH上升，PCO2上升",
-    "pH下降，PO2上升",
-    "pH上升，PO2下降",
-    "pH下降，PCO2上升"
+    "pH上升，PCO₂上升",
+    "pH下降，PO₂上升",
+    "pH上升，PO₂下降",
+    "pH下降，PCO₂上升"
    ],
    "a": 3,
    "exp": "✅ (D) 採血後密閉放置室溫過久，血球持續進行無氧糖解產生乳酸與CO2，且CO2無法逸散，故pH下降、PCO2上升，選D。\n❌ (A) pH應下降而非上升，兩項方向均錯誤。\n❌ (B) 密閉下CO2累積使pH下降，但PO2因血球耗氧而下降而非上升，故錯。\n❌ (C) PO2下降正確，但pH應下降而非上升，故錯。\n📚 出處：臨床生化學「血液氣體分析檢體處理與干擾」章節"
@@ -427,7 +427,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
    "type": "single",
    "q": "有關Ceruloplasmin的敘述，何者正確？",
    "o": [
-    "可參與Fe2+氧化成Fe3+",
+    "可參與Fe²⁺氧化成Fe³⁺",
     "Cu缺乏會使血清中此蛋白質增加",
     "血漿蛋白電泳圖出現位置和CRP同區域",
     "Wilson disease是因為飲食缺乏Cu所造成"
@@ -443,7 +443,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
    "o": [
     "可能是Tyrosine代謝異常",
     "代表葉酸缺乏的可能",
-    "代表維生素B12缺乏的可能",
+    "代表維生素B₁₂缺乏的可能",
     "可能是Methionine代謝異常"
    ],
    "a": 0,
@@ -485,7 +485,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
    "o": [
     "白蛋白（Albumin）",
     "抗胰蛋白酶（AAT）",
-    "α2-巨球蛋白（AMG）",
+    "α₂-巨球蛋白（AMG）",
     "C反應蛋白（CRP）"
    ],
    "a": 2,
@@ -679,9 +679,9 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
    "type": "single",
    "q": "以Inosine-5'-phosphate（IMP）測5'-Nucleotidase（NTP）之活性時，若搭配Purine-nucleoside phosphorylase及Xanthine oxidase，則會有下列何種中間產物？",
    "o": [
-    "NH3",
+    "NH₃",
     "Phosphate",
-    "H2O2",
+    "H₂O₂",
     "Guanosine"
    ],
    "a": 2,
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "在pH 7.4可以將丙酮酸（Pyruvate）＋NADH催化成乳酸（Lactate）＋NAD+ 的酵素為：",
+   "q": "在pH 7.4可以將丙酮酸（Pyruvate）＋NADH催化成乳酸（Lactate）＋NAD⁺ 的酵素為：",
    "o": [
     "酒精脫氫酶（Alcohol dehydrogenase）",
     "乳酸脫氫酶（Lactate dehydrogenase）",
@@ -889,10 +889,10 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
    "type": "single",
    "q": "次發性甲狀腺功能不足（Secondary hypothyroidism）時，血液檢驗的結果可能為下列何者？",
    "o": [
-    "TSH濃度上升，FT4濃度下降",
-    "TSH濃度下降，FT4濃度下降",
-    "TSH濃度上升，FT4濃度正常",
-    "TSH濃度上升，FT4濃度上升"
+    "TSH濃度上升，FT₄濃度下降",
+    "TSH濃度下降，FT₄濃度下降",
+    "TSH濃度上升，FT₄濃度正常",
+    "TSH濃度上升，FT₄濃度上升"
    ],
    "a": 1,
    "exp": "✅ (B) 次發性甲狀腺功能不足源於腦下垂體或下視丘病變，TSH 分泌不足使甲狀腺刺激減少，故 TSH 下降且 FT4 下降。\n❌ (A) TSH 上升合併 FT4 下降是原發性（甲狀腺本身）甲狀腺功能低下的典型表現。\n❌ (C) TSH 上升、FT4 正常多見於亞臨床甲狀腺功能低下。\n❌ (D) TSH 與 FT4 同時上升見於 TSH 分泌腫瘤或甲狀腺激素阻抗，非次發性低下。\n📚 出處：臨床生化學「甲狀腺功能試驗：原發性與次發性低下之判讀」"
@@ -999,12 +999,12 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "細胞外K+ 離子增加時，會導致下列何種狀況？",
+   "q": "細胞外K⁺ 離子增加時，會導致下列何種狀況？",
    "o": [
-    "K+ 離子易往細胞外移動",
+    "K⁺ 離子易往細胞外移動",
     "肌細胞之休息膜電位（絕對值）升高",
     "肌肉不易受刺激而導致無力",
-    "腎臟排出K+離子的能力變差"
+    "腎臟排出K⁺離子的能力變差"
    ],
    "a": 2,
    "exp": "✅ (C) 細胞外 K⁺ 增加使靜止膜電位絕對值變小（去極化），起初肌肉易興奮，但持續去極化使鈉通道不活化，肌肉反而難以受刺激而呈現無力。\n❌ (A) 細胞外 K⁺ 增加時 K⁺ 濃度梯度減小，K⁺ 傾向留在細胞外，不易往細胞外移動，描述相反。\n❌ (B) 細胞外 K⁺ 上升使膜電位絕對值下降（去極化），而非升高。\n❌ (D) 高血鉀時腎臟排鉀能力通常增加（醛固酮作用），並非變差。\n📚 出處：臨床生化學「鉀離子平衡與高血鉀對肌肉電生理之影響」"
@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "測定Total CO2時，若先將檢體鹼化後，則各種CO2成分將轉變成某單一型式產物，該產物可用下列何種方法測定？",
+   "q": "測定Total CO₂時，若先將檢體鹼化後，則各種CO₂成分將轉變成某單一型式產物，該產物可用下列何種方法測定？",
    "o": [
     "免疫分析法（Immunoassay）",
     "酵素法（Enzymatic method）",
@@ -1027,7 +1027,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "下列那兩種緩衝系統參與肺部排放 CO2 之過程？",
+   "q": "下列那兩種緩衝系統參與肺部排放 CO₂ 之過程？",
    "o": [
     "碳酸－重碳酸鹽及血紅素",
     "血紅素及血清蛋白",
@@ -1055,7 +1055,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "病患血液氣體分析結果 pH 7.1、PCO2 80 mmHg，則血中重碳酸鹽（Bicarbonate）濃度約為多少mEq/L ？",
+   "q": "病患血液氣體分析結果 pH 7.1、PCO₂ 80 mmHg，則血中重碳酸鹽（Bicarbonate）濃度約為多少mEq/L？",
    "o": [
     "10",
     "16",
@@ -1075,7 +1075,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
     "TSH",
     "FSH",
     "hCG",
-    "Free T4"
+    "Free T₄"
    ],
    "a": 2,
    "exp": "✅ (C) hCG（人類絨毛膜促性腺激素）由滋養層細胞分泌，受精後約 6～10 天（懷孕約一週）血中濃度即明顯上升，為最早且最可靠的懷孕指標。\n❌ (A) TSH 與懷孕無特異性關聯，不會作為懷孕測試。\n❌ (B) FSH 為腦下垂體促性腺激素，不受懷孕影響而上升。\n❌ (D) Free T4 於懷孕期間可能變化，但不具懷孕測試特異性。\n📚 出處：臨床生化學「hCG 與懷孕診斷」"
@@ -1086,10 +1086,10 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
    "type": "single",
    "q": "有關CO中毒的敘述，下列何者正確？",
    "o": [
-    "CO和Hb的親和力大約是O2的25倍",
-    "CO和Hb結合後會讓O2-Hb dissociation curve右移",
-    "血液中PO2幾乎不受影響",
-    "在組織中釋放O2的能力幾乎不受影響"
+    "CO和Hb的親和力大約是O₂的25倍",
+    "CO和Hb結合後會讓O₂-Hb dissociation curve右移",
+    "血液中PO₂幾乎不受影響",
+    "在組織中釋放O₂的能力幾乎不受影響"
    ],
    "a": 2,
    "exp": "✅ (C) CO 中毒時，血液中溶解的 O₂ 分壓（PO₂）幾乎不受影響，因 CO 主要與 Hb 結合而非影響血漿中溶解氧；故脈衝血氧與 PO₂ 可能正常，需測 COHb 才能診斷。\n❌ (A) CO 與 Hb 親和力約為 O₂ 的 200～250 倍，非 25 倍。\n❌ (B) COHb 形成使 O₂-Hb 解離曲線左移（非右移），組織釋氧更困難。\n❌ (D) CO 使曲線左移，組織釋放 O₂ 能力明顯受影響，選項描述錯誤。\n📚 出處：臨床生化學「一氧化碳中毒與血紅素氧解離曲線」"
@@ -1116,8 +1116,8 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt3'] = {
    "o": [
     "0.03%",
     "0.015%",
-    "7×10-9%",
-    "1.5×10-8%"
+    "7×10⁻⁹%",
+    "1.5×10⁻⁸%"
    ],
    "a": 0,
    "exp": "✅ (A) 呼氣酒精 0.15 mg/L × 2000 = 300 mg/L 全血 = 300 mg/dL = 0.3 g/dL = 0.3%，需除以 10 換算百分比：0.3 g/100 mL = 0.3%？更正：300 mg/dL = 0.3 g/dL = 0.3%，但標準換算 0.15 mg/L 對應血中約 0.03%。算法：0.15 mg/L × 2000 = 300 mg/L = 0.3 mg/mL = 0.03 g/100 mL = 0.03%。\n❌ (B) 0.015% 為計算少十倍。\n❌ (C) 7×10⁻⁹% 單位換算錯誤。\n❌ (D) 1.5×10⁻⁸% 亦為單位換算錯誤。\n📚 出處：臨床生化學「酒精濃度換算：呼氣與血液之關係」"

@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt1'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "心電圖V1導位於胸前的：",
+   "q": "心電圖V₁導位於胸前的：",
    "o": [
     "左側第四肋間和胸骨左緣的交接處",
     "右側第四肋間和胸骨右緣的交接處",
@@ -594,7 +594,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt1'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "前列環素（ prostacyclin, PGI2）最主要的作用為：",
+   "q": "前列環素（ prostacyclin, PGI₂）最主要的作用為：",
    "o": [
     "血管收縮（vasoconstriction）",
     "血管擴張（vasodilation）",

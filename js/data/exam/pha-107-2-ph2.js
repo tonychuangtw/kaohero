@@ -150,7 +150,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph2'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列何者會造成1H-NMR中電磁波頻率的改變？",
+   "q": "下列何者會造成¹H-NMR中電磁波頻率的改變？",
    "o": [
     "Ho（或Bo）",
     "µ",
@@ -389,12 +389,12 @@ window.APP_EXAM_PAPERS['pha-107-2-ph2'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "某化合物的分子式為C12H22FClO2，其EI-質譜圖中可觀測到M+、[M+1]+與[M+2]+的離子訊號。若M+為分子離子，則下列何者是[M+1]+離子訊號的主要來源？",
+   "q": "某化合物的分子式為C₁₂H₂₂FClO₂，其EI-質譜圖中可觀測到M⁺、[M+1]⁺與[M+2]⁺的離子訊號。若M⁺為分子離子，則下列何者是[M+1]⁺離子訊號的主要來源？",
    "o": [
-    "[C12H23FClO2]+",
-    "[C12H21DFClO2]+",
-    "[C1113CH22FClO2]+",
-    "[C12H22F37ClO2]+"
+    "[C₁₂H₂₃FClO₂]⁺",
+    "[C₁₂H₂₁DFClO₂]⁺",
+    "[C₁₁¹³CH₂₂FClO₂]⁺",
+    "[C₁₂H₂₂F³⁷ClO₂]⁺"
    ],
    "a": 2,
    "exp": "✅ (C) [M+1]⁺ 主要來自天然存在約 1.1% 的 ¹³C 同位素；分子含 12 個碳時該訊號相對強度約 13%。\n❌ (A) 多一個氫的加成物不是 EI 的主要來源。\n❌ (B) 氘的天然豐度極低，貢獻可忽略。\n❌ (D) ³⁷Cl 造成的是 [M+2]⁺，不是 [M+1]⁺。\n📚 出處：Silverstein, Mass Spectrometry—Isotope Patterns"
@@ -419,10 +419,10 @@ window.APP_EXAM_PAPERS['pha-107-2-ph2'] = {
    "type": "single",
    "q": "下列何者在紫外光譜之檢測波長具有最大A（1%, 1 cm）值？",
    "o": [
-    "benzene（C6H6）",
-    "benzoic acid（C6H5COOH）",
-    "cinnamic acid（C6H5CH=CHCOOH）",
-    "phenol（C6H5OH）"
+    "benzene（C₆H₆）",
+    "benzoic acid（C₆H₅COOH）",
+    "cinnamic acid（C₆H₅CH=CHCOOH）",
+    "phenol（C₆H₅OH）"
    ],
    "a": 2,
    "exp": "✅ (C) 肉桂酸的苯環與 C=C 及羧基形成最長的共軛系統，莫耳吸光係數最大，比吸光值最高。\n❌ (A) 苯的共軛最短，吸光係數低。\n❌ (B) 苯甲酸的共軛短於肉桂酸。\n❌ (D) 酚僅有助色團而無延伸共軛。\n📚 出處：Watson, Pharmaceutical Analysis—UV Spectrophotometry"
@@ -460,12 +460,12 @@ window.APP_EXAM_PAPERS['pha-107-2-ph2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "以離子對－逆相層析法（ion-pairing chromatography）進行苯乙酸（C6H5CH2COOH）之分析定量時，動相加入下列何者可使待測物之滯留時間最久？",
+   "q": "以離子對－逆相層析法（ion-pairing chromatography）進行苯乙酸（C₆H₅CH₂COOH）之分析定量時，動相加入下列何者可使待測物之滯留時間最久？",
    "o": [
-    "C7H15SO3Na",
-    "(CH3)4NCl",
-    "(C4H9)4NCl",
-    "C5H11SO3Na"
+    "C₇H₁₅SO₃Na",
+    "(CH₃)₄NCl",
+    "(C₄H₉)₄NCl",
+    "C₅H₁₁SO₃Na"
    ],
    "a": 2,
    "exp": "✅ (C) 苯乙酸在動相中解離為陰離子，需加入陽離子型離子對試劑；四丁基銨的烷基鏈最長、疏水性最強，形成的離子對滯留最久。\n❌ (A) 磺酸鈉為陰離子型試劑，與陰離子分析物不配對。\n❌ (B) 四甲基銨的烷基鏈太短，疏水性不足。\n❌ (D) 戊基磺酸鈉同為陰離子型試劑。\n📚 出處：Skoog, Ion-Pair Chromatography"

@@ -722,10 +722,10 @@ window.APP_EXAM_PAPERS['den-109-1-dent6'] = {
    "type": "single",
    "q": "白血球計數（ANC）至少需在多少以上，才能接受一般之牙科處置？",
    "o": [
-    "500/mm3",
-    "1500/mm3",
-    "2500/mm3",
-    "5000/mm3"
+    "500/mm³",
+    "1500/mm³",
+    "2500/mm³",
+    "5000/mm³"
    ],
    "a": 1,
    "exp": "✅ (B) 絕對嗜中性球數（ANC）需在 1,500/mm³ 以上才可安全接受一般牙科處置；低於 1,000 時應延後治療並考慮預防性抗生素。\n❌ (A) 500/mm³ 屬嚴重嗜中性球低下，感染風險極高。\n❌ (C) 2,500/mm³ 雖然安全，但不是最低門檻。\n❌ (D) 5,000/mm³ 遠高於必要的標準。\n📚 出處：Little and Falace's Dental Management of the Medically Compromised Patient，白血球疾病章節"

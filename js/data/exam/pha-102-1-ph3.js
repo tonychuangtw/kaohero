@@ -117,12 +117,12 @@ window.APP_EXAM_PAPERS['pha-102-1-ph3'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列有關CH3(CH2)11O(CH2CH2O)8H界面活性劑之描述，何者正確？",
+   "q": "下列有關CH₃(CH₂)₁₁O(CH₂CH₂O)₈H界面活性劑之描述，何者正確？",
    "o": [
-    "增加(CH2)基團，而(CH2CH2O)基團不變，其曇點（cloud point）上升",
-    "減少(CH2)基團，而(CH2CH2O)基團不變，其曇點（cloud point）下降",
-    "增加(CH2CH2O)基團，而(CH2)基團減少，其曇點（cloud point）下降",
-    "減少(CH2CH2O)基團，而(CH2)基團增加，其曇點（cloud point）上升"
+    "增加(CH₂)基團，而(CH₂CH₂O)基團不變，其曇點（cloud point）上升",
+    "減少(CH₂)基團，而(CH₂CH₂O)基團不變，其曇點（cloud point）下降",
+    "增加(CH₂CH₂O)基團，而(CH₂)基團減少，其曇點（cloud point）下降",
+    "減少(CH₂CH₂O)基團，而(CH₂)基團增加，其曇點（cloud point）上升"
    ],
    "void": true,
    "a": 0
@@ -890,9 +890,9 @@ window.APP_EXAM_PAPERS['pha-102-1-ph3'] = {
    "q": "一藥物經靜脈注射（IV bolus）給藥後，可以用一室動力學（one-compartment model）模式來描述其在體內之性質，且其排除速率是依一階次過程（first-order process），下列對於該藥之動力學相關方程式敘述何者正確？（k：排除速率常數；C：血中藥物濃度）",
    "o": [
     "dC/dt = - k",
-    "C = C0 - ekt",
-    "log C = log C0 – (kt/2.3)",
-    "ln C = ln C0 – (kt/2.3)"
+    "C = C₀ - ekt",
+    "log C = log C₀ – (kt/2.3)",
+    "ln C = ln C₀ – (kt/2.3)"
    ],
    "a": 2,
    "exp": "✅ (C) 一階排除的積分式為 ln C＝ln C₀−kt，換成常用對數即 log C＝log C₀−kt/2.303。\n❌ (A) dC/dt＝−kC 才是一階，−k 屬零階。\n❌ (B) 式子形式錯誤，應為 C＝C₀·e^(−kt)。\n❌ (D) 自然對數式不應再除以 2.3。\n📚 出處：Shargel, One-Compartment Model"
@@ -1070,7 +1070,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph3'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "張小姐接受抗生素250 mg q6h之療程，已知該藥品之擬似分佈體積為40 L，排除速率常數為0.116 hr-1，經過一星期的靜脈注射後，其波峰與波谷濃度之比值為多少？",
+   "q": "張小姐接受抗生素250 mg q6h之療程，已知該藥品之擬似分佈體積為40 L，排除速率常數為0.116 hr⁻¹，經過一星期的靜脈注射後，其波峰與波谷濃度之比值為多少？",
    "o": [
     "1.5",
     "2.0",
@@ -1104,7 +1104,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph3'] = {
     "ke + kb",
     "ke + kb + km",
     "ke + kb + km+ kU",
-    "ke + kb + km + k12 - k21"
+    "ke + kb + km + k₁₂ - k₂₁"
    ],
    "a": 1,
    "exp": "✅ (B) 中央室的藥物同時經腎排泄、膽汁排泄與代謝離開，整體排除速率常數為 ke＋kb＋km。\n❌ (A) 漏掉代謝途徑。\n❌ (C) kU 是代謝產物由尿排出的常數，不屬原藥的排除。\n❌ (D) 分室間的轉移常數不計入整體排除。\n📚 出處：Shargel, Compartment Models",

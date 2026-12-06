@@ -602,7 +602,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med4'] = {
    "o": [
     "愛迪生氏病（Addison disease）",
     "遲發性皮膚紫質症（porphyria cutanea tarda）",
-    "維他命B12缺乏症（vitamin B12 deficiency）",
+    "維他命B₁₂缺乏症（vitamin B₁₂ deficiency）",
     "Waardenburg症候群（Waardenburg syndrome）"
    ],
    "a": 3,

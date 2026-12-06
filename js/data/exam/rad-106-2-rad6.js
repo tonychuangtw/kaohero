@@ -66,7 +66,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
     "產物為無載體（carrier-free）",
     "產物為低比放射活度",
     "使用迴旋加速器生產",
-    "從14N生成14C屬之"
+    "從¹⁴N生成¹⁴C屬之"
    ],
    "a": 1,
    "exp": "✅ (B) 靶核捕獲中子並放出 γ 光子後，原子序不變。生成的放射性原子混在大量同元素靶材中，使每單位質量的活度通常較低。\n❌ (A) 未反應的同元素靶材即為載體，通常難以用化學法分離。\n❌ (C) 此類中子活化通常利用反應爐的中子通量。\n❌ (D) ¹⁴N 變成 ¹⁴C 時原子序減一，反應為 ¹⁴N(n,p)¹⁴C。\n📚 出處：醫用核種製備・中子捕獲與比活度"
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列關於99mTc-DTPA的敘述，何者錯誤？",
+   "q": "下列關於⁹⁹ᵐTc-DTPA的敘述，何者錯誤？",
    "o": [
     "蛋白質結合率（protein binding）50～75%",
     "萃取分率（extraction ratio）20%",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列有關99mTc-HMPAO的敘述，何者錯誤？",
+   "q": "下列有關⁹⁹ᵐTc-HMPAO的敘述，何者錯誤？",
    "o": [
     "為d,l-立體異構物",
     "化合物相當安定",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "以99mTc-ECD進行腦血流灌注檢查，在下列何時間點開始造影取像，可獲得最佳影像品質？",
+   "q": "以⁹⁹ᵐTc-ECD進行腦血流灌注檢查，在下列何時間點開始造影取像，可獲得最佳影像品質？",
    "o": [
     "注射後1分鐘",
     "注射後5分鐘",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "以正子造影來評估心肌存活，通常會經由比較13N-NH 的灌注影像與18F-FDG的代謝影像來進行判斷，下列那些情況若選擇接受血流重建治療（revascularization，例如PTCA或CABG）會比只接受藥物治療有較佳的存活率？ ①灌注嚴重下降／代謝嚴重下降 ②灌注輕微下降／代謝輕微下降 ③灌注嚴重下降／代謝正常 ④灌注輕微下降／代謝正常",
+   "q": "以正子造影來評估心肌存活，通常會經由比較¹³N-NH₃的灌注影像與¹⁸F-FDG的代謝影像來進行判斷，下列那些情況若選擇接受血流重建治療（revascularization，例如PTCA或CABG）會比只接受藥物治療有較佳的存活率？ ①灌注嚴重下降／代謝嚴重下降 ②灌注輕微下降／代謝輕微下降 ③灌注嚴重下降／代謝正常 ④灌注輕微下降／代謝正常",
    "o": [
     "①②",
     "①③",
@@ -340,7 +340,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "阿茲海默氏病（Alzheimer disease）患者的18F-FDG PET造影最常在那個腦區出現葡萄糖代謝低下病灶？",
+   "q": "阿茲海默氏病（Alzheimer disease）患者的¹⁸F-FDG PET造影最常在那個腦區出現葡萄糖代謝低下病灶？",
    "o": [
     "丘腦（thalamus）",
     "紋狀體（striatum）",
@@ -354,7 +354,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列有關腦血流灌注造影放射藥物99mTc-HMPAO與99mTc-ECD的敘述，何者錯誤？",
+   "q": "下列有關腦血流灌注造影放射藥物⁹⁹ᵐTc-HMPAO與⁹⁹ᵐTc-ECD的敘述，何者錯誤？",
    "o": [
     "二者都是親水性（hydrophilic），經主動運輸原理通過血腦障壁",
     "99mTc-HMPAO在頭皮及臉部軟組織的非特異性吸收較99mTc-ECD明顯",
@@ -368,7 +368,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物可作為201Tl-TlCl心肌灌注造影的壓力試驗（stress test）？",
+   "q": "下列何種藥物可作為²⁰¹Tl-TlCl心肌灌注造影的壓力試驗（stress test）？",
    "o": [
     "dipyridamole",
     "furosemide",
@@ -396,7 +396,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "有關骨骼造影劑99mTc-MDP敘述，下列何者錯誤？",
+   "q": "有關骨骼造影劑⁹⁹ᵐTc-MDP敘述，下列何者錯誤？",
    "o": [
     "小孩出現生長板攝取增加",
     "女性偶而可見乳房軟組織攝取",
@@ -410,7 +410,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可用13II-NP-59（131I-6β-iodomethyl-19-norcholesterol）來診斷？",
+   "q": "下列何者可用13II-NP-59（¹³¹I-6β-iodomethyl-19-norcholesterol）來診斷？",
    "o": [
     "原發性多醛酮症（primary aldosteronism）",
     "嗜鉻細胞瘤（pheochromocytoma）",
@@ -438,7 +438,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "有關18F-FDG PET/CT之敘述，下列何者錯誤？",
+   "q": "有關¹⁸F-FDG PET/CT之敘述，下列何者錯誤？",
    "o": [
     "PET/CT較單獨使用PET或CT會增加偽陽性與偽陰性率",
     "電腦斷層（computed tomography, CT）能提供腫瘤原發處與其區域性轉移之解剖結構性資訊",
@@ -482,7 +482,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "type": "single",
    "q": "下列何者是針對雌激素受體（estrogen receptor）的腫瘤造影劑？",
    "o": [
-    "16β-18F-fluoro-5α-dihydrotestosterone (18F-FDHT)",
+    "16β-¹⁸F-fluoro-5α-dihydrotestosterone (¹⁸F-FDHT)",
     "16α-17β-18F-fluoroestradiol (18F-FES)",
     "18F-FLT",
     "18F-FDOPA"
@@ -494,12 +494,12 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列有關67Ga-citrate腫瘤掃描的敘述，何者正確？",
+   "q": "下列有關⁶⁷Ga-citrate腫瘤掃描的敘述，何者正確？",
    "o": [
     "對於偵測何杰金氏淋巴瘤（Hodgkin’s lymphoma）的敏感度高於偵測大腸癌的敏感度",
     "攝影時應使用低能量準直儀（low energy collimator）",
     "67Ga-citrate 注射入人體後的前12小時，主要是經由腸胃道排泄出去",
-    "一般在67Ga-citrate 注射2小時後進行攝影"
+    "一般在⁶⁷Ga-citrate 注射2小時後進行攝影"
    ],
    "a": 0,
    "exp": "✅ (A) 典型何杰金氏淋巴瘤常有明顯 ⁶⁷Ga 攝取。大腸癌的攝取較不一致，且生理性腸道活性會干擾判讀。\n❌ (B) ⁶⁷Ga 有多個能量較高的光峰，通常使用中能量準直儀以減少隔板穿透。\n❌ (C) 早期排泄以泌尿道為主，之後腸道排泄較明顯。\n❌ (D) 腫瘤掃描通常延至注射後約 48～72 小時，讓血液背景下降。\n📚 出處：鎵腫瘤閃爍攝影・適應症、準直儀與延遲取像"
@@ -536,7 +536,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "如圖為注射99mTc-MAG3後5分鐘的前位相腹部及骨盆腔動態影像（每張影像1分鐘），箭頭處所指為何？",
+   "q": "如圖為注射⁹⁹ᵐTc-MAG3後5分鐘的前位相腹部及骨盆腔動態影像（每張影像1分鐘），箭頭處所指為何？",
    "o": [
     "移植腎",
     "大腸腸氣",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "進行131I治療時，於病床邊測得病患的輻射劑量率（dose rate）為10 mrem/h，探視者坐在床邊每小時不得超過多久時間？",
+   "q": "進行¹³¹I治療時，於病床邊測得病患的輻射劑量率（dose rate）為10 mrem/h，探視者坐在床邊每小時不得超過多久時間？",
    "o": [
     "8分鐘",
     "12分鐘",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下圖a、b、c、d均為123I甲狀腺影像，圖a為正常甲狀腺影像，圖c可能為下列何種診斷？",
+   "q": "下圖a、b、c、d均為¹²³I甲狀腺影像，圖a為正常甲狀腺影像，圖c可能為下列何種診斷？",
    "o": [
     "格雷夫氏症（Graves disease）",
     "甲狀腺機能低下（hypothyroidism）",
@@ -636,7 +636,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "如圖為99mTc-MAG3腎靜態造影影像，箭頭所指處為泌尿道那一部分？",
+   "q": "如圖為⁹⁹ᵐTc-MAG3腎靜態造影影像，箭頭所指處為泌尿道那一部分？",
    "o": [
     "右邊腎盂",
     "左邊腎盂",
@@ -651,7 +651,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "成人睪丸核醫造影檢查，需注射99mTc-pertechnetate多少mCi？",
+   "q": "成人睪丸核醫造影檢查，需注射⁹⁹ᵐTc-pertechnetate多少mCi？",
    "o": [
     "1～2",
     "30～40",
@@ -693,12 +693,12 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "有關133Xe肺臟造影檢查的敘述，下列何者錯誤？",
+   "q": "有關¹³³Xe肺臟造影檢查的敘述，下列何者錯誤？",
    "o": [
-    "一般建議以坐姿由靜脈注射入5～20 mCi的133Xe",
+    "一般建議以坐姿由靜脈注射入5～20 mCi的¹³³Xe",
     "造影時檢查者採坐姿或仰躺皆可",
     "多採用後位（posterior）攝影",
-    "需配戴呼吸面罩以收集受檢者肺內的133Xe"
+    "需配戴呼吸面罩以收集受檢者肺內的¹³³Xe"
    ],
    "a": 0,
    "exp": "✅ (A) 常規 ¹³³Xe 肺通氣造影讓受檢者經呼吸裝置吸入氙氣，觀察吸入、平衡與洗出各相。選項把常規給藥途徑寫成靜脈注射。\n❌ (B) 可依受檢者狀況採坐姿或仰臥，體位會影響通氣分布。\n❌ (C) 後位可涵蓋較多肺組織，是傳統氙氣通氣造影常用投影。\n❌ (D) 密合面罩可連接呼吸迴路，供應示蹤氣體並收集呼出氣體。\n📚 出處：肺通氣閃爍攝影・¹³³Xe 吸入、平衡與洗出"
@@ -721,7 +721,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "應用99mTc標定紅血球（99mTc-labeled red blood cells）造影檢查偵測腸胃道出血，可偵測到最低出血量與出血速率分別約為多少？",
+   "q": "應用⁹⁹ᵐTc標定紅血球（⁹⁹ᵐTc-labeled red blood cells）造影檢查偵測腸胃道出血，可偵測到最低出血量與出血速率分別約為多少？",
    "o": [
     "2～3 ml、0.05～0.1 ml/min",
     "5～10 ml、1～5 ml/min",
@@ -735,7 +735,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "靜脈給予99mTc-pertechnetate後，在食道遠端（distal esophagus）發現不正常的活性積聚，最可能的原因為下列何者？",
+   "q": "靜脈給予⁹⁹ᵐTc-pertechnetate後，在食道遠端（distal esophagus）發現不正常的活性積聚，最可能的原因為下列何者？",
    "o": [
     "梅克爾憩室（Meckel diverticulum）",
     "胃食道逆流（gastroesophageal reflux）",
@@ -752,7 +752,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "q": "有關梅克爾憩室（Meckel diverticulum）造影檢查，下列敘述何者錯誤？",
    "o": [
     "造影前必須禁食至少4小時",
-    "口服99mTc-pertechnetate後進行動態腹部造影",
+    "口服⁹⁹ᵐTc-pertechnetate後進行動態腹部造影",
     "造影檢查前3天若曾接受放射線鋇劑造影，可能會導致偽陰性結果",
     "連續造影結束後，再收錄解尿後腹部靜態造影一張"
    ],
@@ -762,7 +762,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "以99mTc-labeled red blood cells 進行腸胃道出血閃爍攝影檢查，下列那個器官部位所接受的輻射劑量最高？",
+   "q": "以⁹⁹ᵐTc-labeled red blood cells 進行腸胃道出血閃爍攝影檢查，下列那個器官部位所接受的輻射劑量最高？",
    "o": [
     "胃壁",
     "心壁",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "有關核醫胃食道逆流掃描的敘述何者正確？①病人接受檢查前不需禁食 ②將300 µCi的99mTc-sulfur colloid加入300 ml的稀釋柳橙汁內給病人飲用 ③在病人的腹部綁上可充氣的加壓帶 ④以平躺的姿勢進行攝影",
+   "q": "有關核醫胃食道逆流掃描的敘述何者正確？①病人接受檢查前不需禁食 ②將300 µCi的⁹⁹ᵐTc-sulfur colloid加入300 ml的稀釋柳橙汁內給病人飲用 ③在病人的腹部綁上可充氣的加壓帶 ④以平躺的姿勢進行攝影",
    "o": [
     "①②③",
     "②③④",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "以質子撞擊124Te，要產生純124I，則質子能量應為多少MeV？",
+   "q": "以質子撞擊¹²⁴Te，要產生純¹²⁴I，則質子能量應為多少MeV？",
    "o": [
     "＞30",
     "21～30",
@@ -930,7 +930,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "90Y-microsphere經由肝動脈注入而滯留在肝癌細胞以達到局部核種治療，利用的是：",
+   "q": "⁹⁰Y-microsphere經由肝動脈注入而滯留在肝癌細胞以達到局部核種治療，利用的是：",
    "o": [
     "gamma射線",
     "χ射線",
@@ -944,7 +944,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "甲狀腺功能亢進經131I治療可能之副作用或後遺症不包括下列何者？",
+   "q": "甲狀腺功能亢進經¹³¹I治療可能之副作用或後遺症不包括下列何者？",
    "o": [
     "口咽或吞嚥不適",
     "眼球或眼窩腫脹",
@@ -958,7 +958,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列何種病最適合以131I-MIBG治療？",
+   "q": "下列何種病最適合以¹³¹I-MIBG治療？",
    "o": [
     "前列腺癌的骨骼轉移導致的骨骼疼痛",
     "神經母細胞瘤（neuroblastoma）",
@@ -972,7 +972,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "100 mCi的99mTc，大約放置多久會剩下100 µCi？",
+   "q": "100 mCi的⁹⁹ᵐTc，大約放置多久會剩下100 µCi？",
    "o": [
     "1天",
     "2.5天",
@@ -1098,12 +1098,12 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "無載體（carrier-free）的111In，其比活度（specific activity）為何？（t ＝67小時）1/2",
+   "q": "無載體（carrier-free）的¹¹¹In，其比活度（specific activity）為何？（t1/2＝67小時）",
    "o": [
-    "42.11×10 mCi/mg",
-    "2.11×105 mCi/mg",
-    "4.22×104 mCi/mg",
-    "4.22×105 mCi/mg"
+    "2.11×10⁴ mCi/mg",
+    "2.11×10⁵ mCi/mg",
+    "4.22×10⁴ mCi/mg",
+    "4.22×10⁵ mCi/mg"
    ],
    "a": 3
   },

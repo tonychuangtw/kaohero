@@ -708,10 +708,10 @@ window.APP_EXAM_PAPERS['den-113-1-dent5'] = {
    "type": "single",
    "q": "下列何者不是市售排齦線（gingival cord）中常用的收斂劑（astringent）？",
    "o": [
-    "Al2K(SO4)2",
-    "AlCl3",
-    "Fe2(SO4)3",
-    "FeK(SO4)2"
+    "Al₂K(SO₄)₂",
+    "AlCl₃",
+    "Fe₂(SO₄)₃",
+    "FeK(SO₄)₂"
    ],
    "a": 3,
    "exp": "✅ (D) 硫酸鐵鉀並不是市售排齦線常用的收斂劑；臨床上使用的是硫酸鋁鉀（明礬）、氯化鋁與硫酸鐵這三類。\n❌ (A) 硫酸鋁鉀（明礬）是溫和且常用的收斂劑。\n❌ (B) 氯化鋁是最常見的排齦線浸潤劑，止血效果好且對組織刺激小。\n❌ (C) 硫酸鐵靠凝集血液蛋白止血，也是常見成分（缺點是會暫時染色）。\n📚 出處：Shillingburg, Fundamentals of Fixed Prosthodontics, 4th ed.（Gingival retraction agents）。"

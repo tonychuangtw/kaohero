@@ -146,12 +146,12 @@ window.APP_EXAM_PAPERS['rt-104-1-rt6'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "某氣喘病人最近一年無日間氣喘症狀，夜間症狀平均每三個月一次。第一秒用力吐氣容積（FEV1）為預測值之 80％，尖峰吐氣流量值（PEFR）每日變異度為 5～10%，則依據氣喘診療指引，應使用何種藥物治療？",
+   "q": "某氣喘病人最近一年無日間氣喘症狀，夜間症狀平均每三個月一次。第一秒用力吐氣容積（FEV₁）為預測值之 80％，尖峰吐氣流量值（PEFR）每日變異度為 5～10%，則依據氣喘診療指引，應使用何種藥物治療？",
    "o": [
-    "吸入型短效 β2-agonist",
+    "吸入型短效 β₂-agonist",
     "吸入型類固醇",
     "口服類固醇",
-    "吸入型長效 β2-agonist"
+    "吸入型長效 β₂-agonist"
    ],
    "a": 0
   },
@@ -161,7 +161,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt6'] = {
    "type": "single",
    "q": "在氣喘藥物中，下列何種支氣管擴張作用產生最慢？",
    "o": [
-    "吸入短效 β2-agonist",
+    "吸入短效 β₂-agonist",
     "吸入短效副交感神經拮抗劑（ipratropium bromide）",
     "口服緩釋型茶鹼（theophylline）",
     "吸入長效乙二型交感神經興奮劑（formoterol）"
@@ -200,7 +200,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt6'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列有關吸入型短效乙二型交感神經刺激劑（short-acting inhaled β2-agonist），用於氣喘病人之敘述何者錯誤？",
+   "q": "下列有關吸入型短效乙二型交感神經刺激劑（short-acting inhaled β₂-agonist），用於氣喘病人之敘述何者錯誤？",
    "o": [
     "其主要作用為氣道擴張，以緩解病人之不適",
     "最常用於氣喘控制的藥物",
@@ -216,7 +216,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt6'] = {
    "type": "single",
    "q": "下列何項指標顯示氣喘控制非常不良（very-poorly controlled）？",
    "o": [
-    "肺功能的 FEV1 為預測值的 65％",
+    "肺功能的 FEV₁ 為預測值的 65％",
     "氣喘症狀每週出現 3 天",
     "緩解劑（rescue inhaler）每週使用 5 天",
     "氣喘控制測驗分數（ACT score）：15"
@@ -231,8 +231,8 @@ window.APP_EXAM_PAPERS['rt-104-1-rt6'] = {
    "q": "關於氣喘病患肺功能之敘述，下列何者錯誤？",
    "o": [
     "支氣管擴張試驗陽性為診斷之必要條件",
-    "FEV1/FVC 可以大於 75％",
-    "FEF25-75％ 大多會下降",
+    "FEV₁/FVC 可以大於 75％",
+    "FEF25-75% 大多會下降",
     "diffusing capacity 大多正常或上升"
    ],
    "a": 0,
@@ -270,7 +270,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt6'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "COPD 病患使用 long-term oxygen therapy 之主要條件為休息時 PaO2 小於：",
+   "q": "COPD 病患使用 long-term oxygen therapy 之主要條件為休息時 PaO₂ 小於：",
    "o": [
     "60 mm Hg",
     "55 mm Hg",
@@ -356,7 +356,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt6'] = {
    "q": "關於急性呼吸窘迫症候群（ARDS）的定義，下列何者錯誤？",
    "o": [
     "必須是急性發作（acute onset）",
-    "PaO2/FiO2 ≦ 300 mm Hg",
+    "PaO₂/FiO₂ ≦ 300 mm Hg",
     "X 光為兩側浸潤",
     "肺動脈楔壓 ≦ 18 mm Hg"
    ],
@@ -629,9 +629,9 @@ window.APP_EXAM_PAPERS['rt-104-1-rt6'] = {
    "type": "single",
    "q": "一位病人無肺病病史，發生單側大量肋膜腔積水，同時嚴重呼吸困難，放掉一半積水後，呼吸改善，此時做肺功能檢查，下列何項最有可能？",
    "o": [
-    "FEV1/FVC = 60%",
+    "FEV₁/FVC = 60%",
     "尖峰流量（peak flow）在呼氣期比吸氣期小",
-    "FEV1為預測值的100％",
+    "FEV₁為預測值的100％",
     "TLC 為預測值的70%"
    ],
    "a": 3,

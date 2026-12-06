@@ -50,7 +50,7 @@ window.APP_EXAM_PAPERS['doc-104-2-med6'] = {
    "q": "Dexmedetomidine可提供鎮靜、安眠及止痛作用，其作用機轉為何？",
    "o": [
     "γ-amino-butyric acid inhibition",
-    "α2-adrenergic agonist",
+    "α₂-adrenergic agonist",
     "µ receptor agonist",
     "N-methyl-D-aspartate receptor inhibition"
    ],
@@ -1079,7 +1079,7 @@ window.APP_EXAM_PAPERS['doc-104-2-med6'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "25歲頭部外傷男性病人，至急診時昏迷指數（Glasgow Coma Scale, GCS）3分，實施心肺 復甦術並放置氣管內管之後，此時使用潮氣末二氧化碳偵測器（End-tidal CO2 detector）， 下列敘述何者最不適當？",
+   "q": "25歲頭部外傷男性病人，至急診時昏迷指數（Glasgow Coma Scale, GCS）3分，實施心肺 復甦術並放置氣管內管之後，此時使用潮氣末二氧化碳偵測器（End-tidal CO₂ detector）， 下列敘述何者最不適當？",
    "o": [
     "潮氣末二氧化碳偵測器可用來監測心肺復甦術品質",
     "潮氣末二氧化碳偵測器可用來確認氣管內管位置",

@@ -66,7 +66,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
     "NT-Pro-BNP：2500 pg/mL",
     "Albumin：1.8 g/dL",
     "TSH：9.0 μIU/mL",
-    "Free T4：2.8 ng/dL"
+    "Free T₄：2.8 ng/dL"
    ],
    "a": 1,
    "exp": "✅ (B) 白蛋白 1.8 g/dL：眼瞼與顏面在晨起最腫、活動後改善，屬低白蛋白造成的膠體滲透壓下降型水腫（重力使夜間平躺時液體積於顏面）；且病人無端坐呼吸與夜間陣發性呼吸困難，可排除心因性。\n❌ (A) NT-proBNP 2500 pg/mL：代表心衰竭，但心因性水腫以下肢為主並伴端坐呼吸，與病史不符。\n❌ (C) 促甲狀腺素 9.0 μIU/mL：甲狀腺功能低下造成的是非凹陷性黏液水腫，且此輕度上升不足以解釋全身水腫。\n❌ (D) 游離甲狀腺素 2.8 ng/dL：屬甲狀腺功能亢進，不造成水腫。\n📚 出處：Harrison《Principles of Internal Medicine》第 21 版，水腫的鑑別診斷章。"
@@ -248,8 +248,8 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "q": "病人因胃潰瘍需要接受藥物治療，關於胃藥之機轉與使用下列何者錯誤？",
    "o": [
     "制酸劑（antacid）透過酸鹼中和之方法提高胃部酸鹼值",
-    "第二型組織胺受體阻斷劑（H2 receptor antagonist）透過抑制胃部chief cell上之histamine receptor達 到阻斷胃酸之功能",
-    "氫離子幫浦抑制劑（proton pump inhibitor）以共價鍵結方式不可逆的結合於受體H+/K+-ATPase上",
+    "第二型組織胺受體阻斷劑（H₂ receptor antagonist）透過抑制胃部chief cell上之histamine receptor達 到阻斷胃酸之功能",
+    "氫離子幫浦抑制劑（proton pump inhibitor）以共價鍵結方式不可逆的結合於受體H⁺/K⁺-ATPase上",
     "病人由於胃食道逆流使用氫離子幫浦抑制劑（proton pump inhibitor）停藥後可能產生反彈性胃酸過度分 泌"
    ],
    "a": 1,
@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "73歲男性，患有糖尿病、高血壓、慢性腎病，無呼吸困難、噁心、嘔吐、水腫之症狀，抽血檢驗發現血中 creatinine 9.8 mg/dL、腎絲球過濾率（eGFR）6 mL/min/1.73 m2、K+ 4.2 mEq/L、血色素10.8 g/dL，病人 計畫接受長期血液透析治療，預先建立血液透析血管通路（hemodialysis vascular access），下列何種為 優先選擇？",
+   "q": "73歲男性，患有糖尿病、高血壓、慢性腎病，無呼吸困難、噁心、嘔吐、水腫之症狀，抽血檢驗發現血中 creatinine 9.8 mg/dL、腎絲球過濾率（eGFR）6 mL/min/1.73 m²、K⁺ 4.2 mEq/L、血色素10.8 g/dL，病人 計畫接受長期血液透析治療，預先建立血液透析血管通路（hemodialysis vascular access），下列何種為 優先選擇？",
    "o": [
     "動靜脈瘻管（arteriovenous fistula）",
     "動靜脈植入型搭橋瘻管（arteriovenous graft）",
@@ -497,7 +497,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "22歲蔡小姐，因為反覆發燒，多處關節腫痛以及下肢水腫約一個月而入院治療。初步抽血檢驗顯示 WBC=3,200/mm3，Hb=10 g/dL，platelet=56,000/mm3，urine protein/creatinine ratio=3,800 mg/g，胸部 X光發現兩側肋膜皆有少量積水。下列何項處置對疾病確診最無幫助？",
+   "q": "22歲蔡小姐，因為反覆發燒，多處關節腫痛以及下肢水腫約一個月而入院治療。初步抽血檢驗顯示 WBC=3,200/mm³，Hb=10 g/dL，platelet=56,000/mm³，urine protein/creatinine ratio=3,800 mg/g，胸部 X光發現兩側肋膜皆有少量積水。下列何項處置對疾病確診最無幫助？",
    "o": [
     "檢驗血中抗核抗體（antinuclear antibodies, ANA）",
     "檢驗血中抗磷脂質抗體（anti-phospholipid antibodies）",
@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "18歲男性，過去身體健康良好。此次因發燒及咳嗽數天到門診就醫，其胸部X光檢查呈現雙下肺野的肺炎， 血液白血球數目為7.91 × 103/μL。下列何者是最可能的致病菌？",
+   "q": "18歲男性，過去身體健康良好。此次因發燒及咳嗽數天到門診就醫，其胸部X光檢查呈現雙下肺野的肺炎， 血液白血球數目為7.91 × 10³/μL。下列何者是最可能的致病菌？",
    "o": [
     "金黃色葡萄球菌（ Staphylococcus aureus）",
     "黴漿菌（Mycoplasma pneumoniae）",
@@ -988,7 +988,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "一位身體質量指數達到33.2 kg/m2的35歲已婚女性，由先生陪同來到體重管理門診諮詢，下列敘述何者最正 確？",
+   "q": "一位身體質量指數達到33.2 kg/m²的35歲已婚女性，由先生陪同來到體重管理門診諮詢，下列敘述何者最正 確？",
    "o": [
     "此個案目前對於改變體重應該已經進入跨理論模式（transtheoretical model）之認知期 （contemplation）",
     "此個案應可開始給予認知行為治療（cognitive behavior therapy）並配合飲食與運動的介入",

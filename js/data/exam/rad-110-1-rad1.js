@@ -665,10 +665,10 @@ window.APP_EXAM_PAPERS['rad-110-1-rad1'] = {
    "type": "single",
    "q": "下列何種離子通道不參與心室心肌細胞動作電位（action potential）的產生？",
    "o": [
-    "電壓依賴型鈉離子通道（voltage-gated Na+ channels）",
-    "F型鈉離子通道（F-type Na+ channels）",
-    "L型鈣離子通道（L-type Ca2+ channels）",
-    "鉀離子通道（K+ channels）"
+    "電壓依賴型鈉離子通道（voltage-gated Na⁺ channels）",
+    "F型鈉離子通道（F-type Na⁺ channels）",
+    "L型鈣離子通道（L-type Ca²⁺ channels）",
+    "鉀離子通道（K⁺ channels）"
    ],
    "a": 1,
    "exp": "✅ (B) F 型通道產生的起搏電流主要參與竇房結等起搏細胞的自發去極化，一般心室工作肌的動作電位不靠此電流產生。\n❌ (A) 快速電壓門控鈉通道開啟，造成第 0 期的快速去極化。\n❌ (C) L 型鈣通道使鈣離子內流，是維持第 2 期平台的重要因素。\n❌ (D) 鉀離子外流促進再極化，鉀通道也參與維持靜止膜電位。\n📚 出處：心血管生理學「心室工作肌與起搏細胞的動作電位」"

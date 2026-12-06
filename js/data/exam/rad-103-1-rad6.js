@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "有關鎵-67檸檬酸鎵（67Ga-citrate）的敘述，何者錯誤？",
+   "q": "有關鎵-67檸檬酸鎵（⁶⁷Ga-citrate）的敘述，何者錯誤？",
    "o": [
     "衰變模式為電子捕獲（electron capture）",
     "可用於淋巴瘤（lymphomas）的核醫檢查",
@@ -60,7 +60,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "使用99mTc-MAA進行肺臟灌注造影（lung perfusion imaging），由於部分較大顆粒栓塞可能引起肺動脈血壓升高，通常對肺部高血壓患者每次注射劑量建議不超過多少MAA粒子數？",
+   "q": "使用⁹⁹ᵐTc-MAA進行肺臟灌注造影（lung perfusion imaging），由於部分較大顆粒栓塞可能引起肺動脈血壓升高，通常對肺部高血壓患者每次注射劑量建議不超過多少MAA粒子數？",
    "o": [
     "10萬",
     "20萬",
@@ -73,7 +73,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "67Ga-citrate在腫瘤的積聚與下列何者有關？",
+   "q": "⁶⁷Ga-citrate在腫瘤的積聚與下列何者有關？",
    "o": [
     "體抑素（somatostatin）",
     "運鐵蛋白（transferrin）",
@@ -87,9 +87,9 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列關於應用201Tl-TlCl作為心肌灌注造影劑的敘述何者錯誤？",
+   "q": "下列關於應用²⁰¹Tl-TlCl作為心肌灌注造影劑的敘述何者錯誤？",
    "o": [
-    "201Tl-TlCl是鉀離子的類似物",
+    "²⁰¹Tl-TlCl是鉀離子的類似物",
     "是由迴旋加速器產生",
     "大部分由腸胃道排出",
     "可應用於評估心肌的存活"
@@ -102,10 +102,10 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "type": "single",
    "q": "下列何種放射製劑不適用於心肌灌注掃描？",
    "o": [
-    "201Tl-TlCl",
-    "99mTc-sestamibi",
-    "99mTc-pyrophosphate",
-    "99mTc-tetrofosmin"
+    "²⁰¹Tl-TlCl",
+    "⁹⁹ᵐTc-sestamibi",
+    "⁹⁹ᵐTc-pyrophosphate",
+    "⁹⁹ᵐTc-tetrofosmin"
    ],
    "a": 2,
    "exp": "✅ (C) 鎝-99m 焦磷酸鹽可在急性壞死心肌的鈣沉積處形成熱區，無法據此描繪正常心肌的血流分布。\n❌ (A) 鉈-201 是鉀離子類似物，初期心肌分布反映局部灌流。\n❌ (B) 鎝-99m sestamibi 隨血流送達心肌，主要滯留於粒線體。\n❌ (D) 鎝-99m tetrofosmin 可用於比較負荷與靜息時的心肌灌流。\n📚 出處：心肌灌注造影劑與梗塞親和性造影劑"
@@ -114,7 +114,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "正常成年人24小時之131I甲狀腺攝取值（131I thyroid uptake）為多少？",
+   "q": "正常成年人24小時之¹³¹I甲狀腺攝取值（¹³¹I thyroid uptake）為多少？",
    "o": [
     "1～5%",
     "10～35%",
@@ -128,12 +128,12 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "活性為30 mCi（1110 MBq）的99mTc（半衰期6小時），其原子數應為多少？",
+   "q": "活性為30 mCi（1110 MBq）的⁹⁹ᵐTc（半衰期6小時），其原子數應為多少？",
    "o": [
-    "1.73×1013",
-    "3.46×1013",
-    "2.85×109",
-    "1.43×109"
+    "1.73×10¹³",
+    "3.46×10¹³",
+    "2.85×10⁹",
+    "1.43×10⁹"
    ],
    "a": 1,
    "exp": "✅ (B) 由 A＝λN、λ＝ln2／T 得 N＝AT／ln2。代入 A＝1.110×10⁹ s⁻¹、T＝21600 s，得 3.46×10¹³ 個原子。\n❌ (A) 1.73×10¹³ 個原子在相同半衰期下只對應約 15 mCi。\n❌ (C) 2.85×10⁹ 個原子代回 A＝λN，活度僅約 0.091 MBq。\n❌ (D) 1.43×10⁹ 個原子對應約 0.046 MBq，遠低於 1110 MBq。\n📚 出處：放射活度、衰變常數與原子數的關係"
@@ -155,12 +155,12 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "早期帕金森氏症（Parkinson’s disease）患者進行123I-IBZM SPECT與99mTc-TRODAT-1SPECT，患者在紋狀體（striatum）處何種表現最常見？",
+   "q": "早期帕金森氏症（Parkinson’s disease）患者進行¹²³I-IBZM SPECT與⁹⁹ᵐTc-TRODAT-1SPECT，患者在紋狀體（striatum）處何種表現最常見？",
    "o": [
-    "123I-IBZM與99mTc-TRODAT-1皆呈聚集增加",
-    "123I-IBZM與99mTc-TRODAT-1皆呈聚集減少",
-    "123I-IBZM聚集增加或正常，99mTc-TRODAT-1聚集減少",
-    "123I-IBZM聚集減少或正常，99mTc-TRODAT-1聚集增加"
+    "¹²³I-IBZM與⁹⁹ᵐTc-TRODAT-1皆呈聚集增加",
+    "¹²³I-IBZM與⁹⁹ᵐTc-TRODAT-1皆呈聚集減少",
+    "¹²³I-IBZM聚集增加或正常，⁹⁹ᵐTc-TRODAT-1聚集減少",
+    "¹²³I-IBZM聚集減少或正常，⁹⁹ᵐTc-TRODAT-1聚集增加"
    ],
    "a": 2,
    "exp": "✅ (C) 早期帕金森氏症以突觸前神經末梢退化為主，TRODAT-1 結合減少；突觸後 D₂ 受體多仍保留，IBZM 結合可正常或代償性增加。\n❌ (A) 多巴胺神經末梢流失會使 TRODAT-1 攝取下降。\n❌ (B) 早期通常仍保有突觸後受體，因此兩者同步下降並不典型。\n❌ (D) 此組合把突觸前多巴胺轉運體的變化方向寫反。\n📚 出處：帕金森氏症的突觸前轉運體與突觸後受體造影"
@@ -171,10 +171,10 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "type": "single",
    "q": "關於核醫偵測急性心肌梗塞的方法，下列何者錯誤？",
    "o": [
-    "99mTc-pyrophosphate心肌檢查偵測急性心肌梗塞的範圍及活性強度與其預後有關",
-    "99mTc-pyrophosphate心肌檢查可偵測右心室急性心肌梗塞",
-    "99mTc-pyrophosphate心肌檢查可偵測陳舊性心肌梗塞",
-    "201Tl-TlCl心肌灌注斷層檢查可在急性心肌梗塞發生時儘早進行檢查"
+    "⁹⁹ᵐTc-pyrophosphate心肌檢查偵測急性心肌梗塞的範圍及活性強度與其預後有關",
+    "⁹⁹ᵐTc-pyrophosphate心肌檢查可偵測右心室急性心肌梗塞",
+    "⁹⁹ᵐTc-pyrophosphate心肌檢查可偵測陳舊性心肌梗塞",
+    "²⁰¹Tl-TlCl心肌灌注斷層檢查可在急性心肌梗塞發生時儘早進行檢查"
    ],
    "a": 2,
    "exp": "✅ (C) 焦磷酸鹽可在近期壞死心肌的鈣沉積處聚積。陳舊梗塞形成纖維瘢痕後，通常已失去這種特徵性攝取。\n❌ (A) 急性期熱區的範圍與強度可反映心肌損傷程度，與預後有關。\n❌ (B) 右心室心肌發生急性壞死時也可出現焦點攝取。\n❌ (D) 鉈-201 可在血流減少時即呈現灌注缺損，毋須等壞死組織形成鈣沉積。\n📚 出處：急性心肌梗塞的壞死造影與灌注造影"
@@ -185,10 +185,10 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "type": "single",
    "q": "下列何種放射藥物可用於神經母細胞瘤（neuroblastoma）與神經內分泌瘤（neuroendocrinetumor）之治療？",
    "o": [
-    "131I-MIBG",
+    "¹³¹I-MIBG",
     "131I",
-    "89Sr-strontium chlorde",
-    "18F-FDG"
+    "⁸⁹Sr-strontium chlorde",
+    "¹⁸F-FDG"
    ],
    "a": 0,
    "exp": "✅ (A) MIBG 可經正腎上腺素轉運體進入神經母細胞瘤及部分神經內分泌瘤。病灶具有攝取能力時，可利用碘-131 的 β⁻ 輻射治療。\n❌ (B) 游離碘離子主要由具有攝碘功能的甲狀腺組織攝取。\n❌ (C) 氯化鍶-89 集中於骨形成活躍處，主要用於緩解骨轉移疼痛。\n❌ (D) 氟-18 FDG 用於葡萄糖代謝造影，屬診斷藥物。\n📚 出處：碘-131 MIBG 標靶核種治療"
@@ -199,9 +199,9 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "type": "single",
    "q": "評估癲癇病灶位置最理想的核醫檢查為：",
    "o": [
-    "99mTc-pertechnetate腦部造影",
-    "18F-FDG正子斷層造影",
-    "123I-IBZM腦部造影",
+    "⁹⁹ᵐTc-pertechnetate腦部造影",
+    "¹⁸F-FDG正子斷層造影",
+    "¹²³I-IBZM腦部造影",
     "放射核種血管攝影術"
    ],
    "a": 1,
@@ -213,10 +213,10 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "type": "single",
    "q": "下列何者可以通過正常血腦障壁（blood brain barrier）？",
    "o": [
-    "18F-FDG（fluorodeoxyglucose）",
-    "123I-NaI",
-    "99mTc-sodium pertechnetate（NaTcO4）",
-    "99mTc-DTPA"
+    "¹⁸F-FDG（fluorodeoxyglucose）",
+    "¹²³I-NaI",
+    "⁹⁹ᵐTc-sodium pertechnetate（NaTcO₄）",
+    "⁹⁹ᵐTc-DTPA"
    ],
    "a": 0,
    "exp": "✅ (A) FDG 是葡萄糖類似物，可經腦微血管內皮的 GLUT1 穿過正常血腦障壁，因此正常腦灰質也有明顯攝取。\n❌ (B) 碘離子在完整血腦障壁下進入腦實質的量很少。\n❌ (C) 過鎝酸鹽主要在血腦障壁破損時進入病灶，脈絡叢顯影不等於進入正常腦實質。\n❌ (D) DTPA 是親水性胞外示蹤劑，完整血腦障壁會限制其通過。\n📚 出處：血腦障壁與葡萄糖示蹤劑運輸"
@@ -225,7 +225,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "67Ga射出最高比率的光子百分比約為：",
+   "q": "⁶⁷Ga射出最高比率的光子百分比約為：",
    "o": [
     "80%",
     "60%",
@@ -239,7 +239,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "67Ga-citrate 靜脈注射進入身體後，下列何種器官吸收劑量最大？",
+   "q": "⁶⁷Ga-citrate 靜脈注射進入身體後，下列何種器官吸收劑量最大？",
    "o": [
     "骨髓",
     "大腸",
@@ -253,7 +253,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列何者會造成99mTc-MDP骨骼造影的局部冷病灶 （localized cold lesions）？",
+   "q": "下列何者會造成⁹⁹ᵐTc-MDP骨骼造影的局部冷病灶 （localized cold lesions）？",
    "o": [
     "老化",
     "放射治療",
@@ -267,7 +267,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "骨骼對於99mTc-MDP聚積多寡與下列何者並不直接相關？",
+   "q": "骨骼對於⁹⁹ᵐTc-MDP聚積多寡與下列何者並不直接相關？",
    "o": [
     "血管性（vascularity）",
     "成骨活性（osteoblastic activity）",
@@ -310,10 +310,10 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "type": "single",
    "q": "下列何者骨骼造影的藥劑在肝臟的積聚最多？",
    "o": [
-    "99mTc-methylene diphosphonate",
-    "99mTc-pyrophosphate",
-    "99mTc-polyphosphate",
-    "99mTc-hydroxymethylene diphosphonate"
+    "⁹⁹ᵐTc-methylene diphosphonate",
+    "⁹⁹ᵐTc-pyrophosphate",
+    "⁹⁹ᵐTc-polyphosphate",
+    "⁹⁹ᵐTc-hydroxymethylene diphosphonate"
    ],
    "a": 2,
    "exp": "✅ (C) 早期使用的鎝-99m 多磷酸鹽，肝臟背景較明顯。在題列四種骨造影劑中，以其肝臟聚積最多。\n❌ (A) MDP 為雙磷酸鹽，會結合骨礦物，未結合部分主要經尿液排出。\n❌ (B) 焦磷酸鹽也能在骨組織聚積，通常沒有多磷酸鹽明顯的肝背景。\n❌ (D) HMDP 也屬親骨性雙磷酸鹽，正常分布以骨骼及泌尿系統為主。\n📚 出處：鎝標記磷酸鹽與雙磷酸鹽骨造影劑的生物分布"
@@ -322,7 +322,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "以下何種疾病於99mTc-MDP骨骼造影時，較不會出現瀰漫性之腎臟皮質活度增加？",
+   "q": "以下何種疾病於⁹⁹ᵐTc-MDP骨骼造影時，較不會出現瀰漫性之腎臟皮質活度增加？",
    "o": [
     "澱粉樣變性病（amyloidosis）",
     "類肉瘤病（sarcoidosis）",
@@ -338,10 +338,10 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "type": "single",
    "q": "下列何種藥劑無法偵測到骨骼的病灶？",
    "o": [
-    "18F-FDG",
-    "18F-sodium fluoride",
-    "99mTc-MDP",
-    "11C- raclopride"
+    "¹⁸F-FDG",
+    "¹⁸F-sodium fluoride",
+    "⁹⁹ᵐTc-MDP",
+    "¹¹C- raclopride"
    ],
    "a": 3,
    "exp": "✅ (D) 碳-11 raclopride 結合多巴胺 D₂／D₃ 受體，主要用於腦部受體造影，缺乏偵測一般骨病灶的標的。\n❌ (A) FDG 可顯示葡萄糖代謝旺盛的骨腫瘤或骨轉移。\n❌ (B) 氟化鈉可進入骨礦物晶體，顯示骨重塑活躍處。\n❌ (C) MDP 吸附於羥磷灰石表面，可偵測伴隨成骨反應的病灶。\n📚 出處：骨病灶的代謝造影、骨礦物造影與受體造影"
@@ -378,12 +378,12 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "腫瘤病患進行18F-FDG PET時，若病患血糖過高會導致下列何種結果？",
+   "q": "腫瘤病患進行¹⁸F-FDG PET時，若病患血糖過高會導致下列何種結果？",
    "o": [
-    "18F-FDG在骨頭、淋巴結的攝取會增加",
-    "18F-FDG被腫瘤攝取的量會降低",
+    "¹⁸F-FDG在骨頭、淋巴結的攝取會增加",
+    "¹⁸F-FDG被腫瘤攝取的量會降低",
     "腫瘤的標準攝取值（standard uptake value, SUV）會被高估",
-    "18F-FDG會滯留在血液內，而使影像只呈現血管"
+    "¹⁸F-FDG會滯留在血液內，而使影像只呈現血管"
    ],
    "a": 1,
    "exp": "✅ (B) FDG 與葡萄糖共用轉運與磷酸化途徑。血糖過高時，葡萄糖的競爭會使部分腫瘤攝取的 FDG 減少，病灶較難辨認。\n❌ (A) 高血糖不會選擇性提高骨頭與淋巴結的 FDG 攝取。\n❌ (C) 競爭使病灶攝取下降時，其量得的 SUV 也可能偏低。\n❌ (D) 各組織仍能攝取 FDG，影像不會因此只剩血管。\n📚 出處：腫瘤 FDG PET 的血糖效應與標準攝取值"
@@ -409,7 +409,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "q": "有關前哨淋巴結閃爍攝影（sentinel lymph node scintigraphy）敘述，下列何者正確？",
    "o": [
     "核醫藥物經由靜脈注射入受檢者",
-    "可採用99mTc-sulfur colloid做檢查",
+    "可採用⁹⁹ᵐTc-sulfur colloid做檢查",
     "有明顯核醫藥物聚集的淋巴結代表發生了癌症轉移的淋巴結",
     "檢查前受檢者必須先靜躺一小時"
    ],
@@ -420,12 +420,12 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列有關18F-FDG PET腫瘤掃描，病人檢查前的注意事項，何者錯誤？",
+   "q": "下列有關¹⁸F-FDG PET腫瘤掃描，病人檢查前的注意事項，何者錯誤？",
    "o": [
     "檢查前必須要禁食",
     "可以建議受檢者要多喝水",
-    "18F-FDG注射後，受檢者要靜躺休息",
-    "血糖過高者，可以施予胰島素（insulin），當血糖降至可接受範圍內時，要馬上注射18F-FDG"
+    "¹⁸F-FDG注射後，受檢者要靜躺休息",
+    "血糖過高者，可以施予胰島素（insulin），當血糖降至可接受範圍內時，要馬上注射¹⁸F-FDG"
    ],
    "a": 3,
    "exp": "✅ (D) 即使血糖已降至可接受範圍，胰島素仍可能促進骨骼肌攝取 FDG，降低腫瘤對比。注射時機須考量胰島素的作用時間。\n❌ (A) 禁食可降低餐後血糖與胰島素對 FDG 分布的影響。\n❌ (B) 無限水禁忌時可飲用白開水，促進泌尿道清除示蹤劑。\n❌ (C) 注射後安靜休息可減少活動肌肉的非預期攝取。\n📚 出處：腫瘤 FDG PET 的禁食、胰島素與攝取期準備"
@@ -434,7 +434,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "67Ga-citrate對下列何種癌病偵測率最高？",
+   "q": "⁶⁷Ga-citrate對下列何種癌病偵測率最高？",
    "o": [
     "lymphoma",
     "ovarian cancer",
@@ -464,10 +464,10 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "type": "single",
    "q": "下列何者不適用於甲狀腺掃描？",
    "o": [
-    "123I-NaI",
-    "124I-NaI",
-    "125I-NaI",
-    "131I-NaI"
+    "¹²³I-NaI",
+    "¹²⁴I-NaI",
+    "¹²⁵I-NaI",
+    "¹³¹I-NaI"
    ],
    "a": 2,
    "exp": "✅ (C) 碘-125 雖可被甲狀腺攝取，但其光子能量低、組織衰減明顯，且半衰期長，不適合作常規體外甲狀腺掃描。\n❌ (A) 碘-123 的主要 γ 光子約 159 keV，適合以閃爍攝影機取像。\n❌ (B) 碘-124 可發射正子，可用於碘代謝 PET 造影及劑量評估。\n❌ (D) 碘-131 發射可供取像的 γ 光子，可用於分化型甲狀腺癌全身掃描。\n📚 出處：放射碘同位素的衰變特性與甲狀腺造影"
@@ -478,10 +478,10 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "type": "single",
    "q": "雙相式（dual phase）副甲狀腺掃描所使用之放射核種主要為下列何者？",
    "o": [
-    "18F-FDG",
-    "99mTc-MDP",
-    "99mTc-sestamibi",
-    "123I-MIBG"
+    "¹⁸F-FDG",
+    "⁹⁹ᵐTc-MDP",
+    "⁹⁹ᵐTc-sestamibi",
+    "¹²³I-MIBG"
    ],
    "a": 2,
    "exp": "✅ (C) 雙相法在注射鎝-99m sestamibi 後分早期與延遲期取像。副甲狀腺腺瘤常比正常甲狀腺清除慢，延遲影像可見局部殘留。\n❌ (A) FDG 顯示葡萄糖代謝，並非常規雙相副甲狀腺造影劑。\n❌ (B) MDP 主要結合骨礦物，適用於骨掃描。\n❌ (D) MIBG 用於交感神經來源組織與相關腫瘤造影。\n📚 出處：副甲狀腺 sestamibi 雙相清除造影"
@@ -490,7 +490,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "核醫131I造影檢查前需停止使用下列藥品以避免結果受影響？",
+   "q": "核醫¹³¹I造影檢查前需停止使用下列藥品以避免結果受影響？",
    "o": [
     "含碘製劑",
     "鋰鹽",
@@ -506,10 +506,10 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "type": "single",
    "q": "診斷馬蹄腎或異位腎，以下列何種放射製劑造影最佳？",
    "o": [
-    "99mTc-DMSA",
-    "99mTc-DTPA",
-    "131I-hippuran",
-    "99mTc-DISIDA"
+    "⁹⁹ᵐTc-DMSA",
+    "⁹⁹ᵐTc-DTPA",
+    "¹³¹I-hippuran",
+    "⁹⁹ᵐTc-DISIDA"
    ],
    "a": 0,
    "exp": "✅ (A) DMSA 長時間保留於有功能的腎皮質，可清楚描繪腎臟位置、外形及有功能的融合峽部，適合評估異位腎與馬蹄腎。\n❌ (B) DTPA 經腎絲球過濾，較適合動態評估灌流、過濾與排泄。\n❌ (C) Hippuran 主要由腎小管分泌，重點在腎功能及引流。\n❌ (D) DISIDA 由肝細胞攝取並排入膽汁，用於肝膽造影。\n📚 出處：靜態腎皮質掃描與先天性腎臟位置異常"
@@ -520,7 +520,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "type": "single",
    "q": "有關胸骨後甲狀腺腫（retrosternal goiter）的核醫造影，下列敘述何者錯誤？",
    "o": [
-    "放射碘造影比99mTc造影理想",
+    "放射碘造影比⁹⁹ᵐTc造影理想",
     "放射碘造影必須以SPECT成像",
     "縱隔腔腫瘤以放射碘造影可呈現假陽性結果",
     "核醫檢查前不宜進行contrast-enhanced CT"
@@ -546,7 +546,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "利用99mTc-sestamibi及123I-NaI減除法進行副甲狀腺檢查時，下列何者為必要的檢查前準備工作？",
+   "q": "利用⁹⁹ᵐTc-sestamibi及¹²³I-NaI減除法進行副甲狀腺檢查時，下列何者為必要的檢查前準備工作？",
    "o": [
     "空腹4～6小時",
     "停止服用影響甲狀腺攝取碘的藥物",
@@ -560,12 +560,12 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "分化型甲狀腺癌術後，當131I全身掃描為陰性，但血液中甲狀腺球蛋白升高時，最好的造影檢查方法為：",
+   "q": "分化型甲狀腺癌術後，當¹³¹I全身掃描為陰性，但血液中甲狀腺球蛋白升高時，最好的造影檢查方法為：",
    "o": [
-    "99mTc-MIBI",
-    "201Tl-TlC1",
-    "18F-FDG",
-    "123I-NaI"
+    "⁹⁹ᵐTc-MIBI",
+    "²⁰¹Tl-TlC1",
+    "¹⁸F-FDG",
+    "¹²³I-NaI"
    ],
    "a": 2,
    "exp": "✅ (C) 術後甲狀腺球蛋白升高提示可能仍有腫瘤組織。失去攝碘能力的病灶可保有旺盛的葡萄糖代謝，因此首選 FDG PET/CT 定位。\n❌ (A) MIBI 可在部分病灶滯留，但此情境以 FDG PET/CT 較適當。\n❌ (B) 鉈-201 也可能被腫瘤攝取，對此情境的用途較有限。\n❌ (D) 碘-123 同樣依賴攝碘機轉，難以克服病灶已失去攝碘能力的問題。\n📚 出處：分化型甲狀腺癌的甲狀腺球蛋白陽性、碘掃描陰性評估"
@@ -587,7 +587,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "副甲狀腺腺瘤進行99mTc-sestamibi檢查時，在10分鐘及2小時影像的典型表現分別為何？",
+   "q": "副甲狀腺腺瘤進行⁹⁹ᵐTc-sestamibi檢查時，在10分鐘及2小時影像的典型表現分別為何？",
    "o": [
     "呈現冷區；與週邊組織呈現相對熱區",
     "呈現冷區；呈現冷區",
@@ -646,7 +646,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "q": "下列關於核醫食道通過時間（esophageal transit time）檢查的敘述何者錯？",
    "o": [
     "病人應至少禁食2小時",
-    "將300µCi的99mTc-sulfur colloid混合於15mL的飲水中讓病人一口吞下",
+    "將300µCi的⁹⁹ᵐTc-sulfur colloid混合於15mL的飲水中讓病人一口吞下",
     "病人以平躺姿勢於造影儀之前方以攝取胸部的後位影像（posterior view）",
     "採用低能全功能準直儀（low-energy, all-purpose collimator）進行攝影"
    ],
@@ -699,10 +699,10 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "利用99mTc-pertechnetate 偵測梅克爾氏憩室（Meckel’s diverticulum）時，有些醫院會在檢查前給與受檢者口服cimetidine（每六小時一次），其主要作用是：",
+   "q": "利用⁹⁹ᵐTc-pertechnetate 偵測梅克爾氏憩室（Meckel’s diverticulum）時，有些醫院會在檢查前給與受檢者口服cimetidine（每六小時一次），其主要作用是：",
    "o": [
     "減少胃黏膜之胃酸分泌",
-    "加強99mTc-pertechnetate在胃聚集",
+    "加強⁹⁹ᵐTc-pertechnetate在胃聚集",
     "減少腸道蠕動",
     "抑制腸道出血"
    ],
@@ -754,7 +754,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "有關90Y-CD20抗體與131I-CD20抗體用於非何杰金氏淋巴瘤（non-Hodgkin’s lymphoma）治療的比較，下列敘述何者正確？",
+   "q": "有關⁹⁰Y-CD20抗體與¹³¹I-CD20抗體用於非何杰金氏淋巴瘤（non-Hodgkin’s lymphoma）治療的比較，下列敘述何者正確？",
    "o": [
     "前者為混合gamma射線與beta射線之放射核種藥物",
     "後者可釋放gamma射線與beta射線",
@@ -768,7 +768,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為大劑量131I治療甲狀腺癌後，在數天內最可能發生的副作用？",
+   "q": "下列何者為大劑量¹³¹I治療甲狀腺癌後，在數天內最可能發生的副作用？",
    "o": [
     "唾液腺炎（sialadenitis）",
     "骨髓再生不全（bone marrow aplasia）",
@@ -782,10 +782,10 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列何項檢查是評估89Sr-SrCl2用以緩解癌症併骨轉移的骨痛，最需要做的檢查？",
+   "q": "下列何項檢查是評估⁸⁹Sr-SrCl₂用以緩解癌症併骨轉移的骨痛，最需要做的檢查？",
    "o": [
     "磁振造影檢查",
-    "18F-FDG PET正子掃描",
+    "¹⁸F-FDG PET正子掃描",
     "X光電腦斷層掃描",
     "骨骼掃描"
    ],
@@ -796,11 +796,11 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "有關131I於甲狀腺癌診療可能出現甲狀腺細胞之「擊昏」效應（stunning effect）的敘述何者正確？",
+   "q": "有關¹³¹I於甲狀腺癌診療可能出現甲狀腺細胞之「擊昏」效應（stunning effect）的敘述何者正確？",
    "o": [
-    "主因為甲狀腺之鈉碘共載體（Na+/I- symporter）吸收大量131I而產生去分化（de-differentiation）",
-    "使用123I可以降低或避免甲狀腺細胞之「擊昏」效應",
-    "甲狀腺細胞之「擊昏」效應意指甲狀腺因大量131I攝取而導致影像結果無法判讀",
+    "主因為甲狀腺之鈉碘共載體（Na+/I- symporter）吸收大量¹³¹I而產生去分化（de-differentiation）",
+    "使用¹²³I可以降低或避免甲狀腺細胞之「擊昏」效應",
+    "甲狀腺細胞之「擊昏」效應意指甲狀腺因大量¹³¹I攝取而導致影像結果無法判讀",
     "使用人工合成之甲促素（recombinant human TSH）最容易導致甲狀腺細胞之「擊昏」效應"
    ],
    "a": 1,
@@ -814,8 +814,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "o": [
     "131I",
     "32P",
-    "153Sm",
-    "111In"
+    "¹⁵³Sm",
+    "¹¹¹In"
    ],
    "a": 1,
    "exp": "✅ (B) 磷-32 主要以 β⁻ 衰變至穩定的硫-32，幾乎沒有伴隨的特性 X 光或 γ 光子。β 粒子在物質中產生的制動輻射須另行區分。\n❌ (A) 碘-131 除發射 β⁻ 粒子外，還有約 364 keV 的主要 γ 光子。\n❌ (C) 釤-153 可發出約 103 keV 的 γ 光子供造影。\n❌ (D) 銦-111 經電子捕獲衰變，伴隨特性 X 光與多個 γ 能峰。\n📚 出處：治療與造影核種的衰變綱圖及光子產額"
@@ -824,7 +824,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "89Sr物理半衰期為：",
+   "q": "⁸⁹Sr物理半衰期為：",
    "o": [
     "13小時",
     "8.1天",
@@ -840,10 +840,10 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "type": "single",
    "q": "下列何者為治療真性紅血球增多症（polycythemia vera）的首選放射製藥？",
    "o": [
-    "32P-sodium orthophosphate",
-    "32P-chromic phosphate colloid",
-    "89Sr-SrCl2",
-    "153Sm-EDTMP"
+    "³²P-sodium orthophosphate",
+    "³²P-chromic phosphate colloid",
+    "⁸⁹Sr-SrCl₂",
+    "¹⁵³Sm-EDTMP"
    ],
    "a": 0,
    "exp": "✅ (A) 在題列放射藥品中，可溶性磷-32 正磷酸鈉可進入磷酸鹽代謝，在增殖活躍的造血組織提供 β⁻ 照射，抑制過多的血球生成。\n❌ (B) 膠體型磷酸鉻傾向滯留於給藥部位，分布與可溶性磷酸鹽不同。\n❌ (C) 氯化鍶-89 主要定位於成骨活躍區，用於緩解骨轉移疼痛。\n❌ (D) 釤-153 EDTMP 也是親骨性止痛放射藥品。\n📚 出處：可溶性磷-32 正磷酸鹽與骨髓增殖性疾病的核種治療"
@@ -855,7 +855,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "q": "關於閃爍攝影機（gamma camera）品管校正，下列何者錯誤？",
    "o": [
     "利用四象限假體（quadrant bar phantom）進行解析度及線性度的測試",
-    "利用68Ge射源進行能窗的調整及校正",
+    "利用⁶⁸Ge射源進行能窗的調整及校正",
     "準直儀的測試（collimator integrity）觀察鉛隔是否扭曲",
     "以intrinsic法來調整系統內的影像均勻度"
    ],
@@ -866,12 +866,12 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "病人接受99mTc-MDP造影時不慎在造影床上排尿，經清除後需使用下列何者輻射偵檢器（radiation monitor）偵測剩餘的輻射？",
+   "q": "病人接受⁹⁹ᵐTc-MDP造影時不慎在造影床上排尿，經清除後需使用下列何者輻射偵檢器（radiation monitor）偵測剩餘的輻射？",
    "o": [
     "蓋革計數器（Geiger-Mueller counter）",
     "攜帶式游離腔（portable ionization chamber）",
     "袖珍型劑量計（pocket dosimeter）",
-    "BF3比例計數器"
+    "BF₃比例計數器"
    ],
    "a": 0,
    "exp": "✅ (A) 床面除污後須檢查是否仍有局部放射性殘留。配備適當探頭的蓋革計數器可量測表面附近的計數率，並與背景比較。\n❌ (B) 攜帶式游離腔適合量測輻射場劑量率，對少量表面污染通常較不靈敏。\n❌ (C) 袖珍型劑量計記錄佩戴者接受的劑量，無法定位床面污染。\n❌ (D) BF₃ 比例計數器主要用於中子偵測。\n📚 出處：核醫工作場所表面污染偵測與巡測儀選擇"
@@ -880,7 +880,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "對於使用活度150 mCi 131I進行治療的病人，下列何種輻射偵檢器（radiation monitor）最適合用來偵測其輻射強度？",
+   "q": "對於使用活度150 mCi ¹³¹I進行治療的病人，下列何種輻射偵檢器（radiation monitor）最適合用來偵測其輻射強度？",
    "o": [
     "袖珍型劑量計（pocket dosimeter）",
     "攜帶式游離腔（portable ionization chamber）",
@@ -992,7 +992,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "正子斷層造影儀中，使用密封射源68Ge的主要功能為何？",
+   "q": "正子斷層造影儀中，使用密封射源⁶⁸Ge的主要功能為何？",
    "o": [
     "作為替代性造影核種",
     "縮短造影時間",
@@ -1008,9 +1008,9 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "type": "single",
    "q": "下列何種放射核種的物理半衰期最短？",
    "o": [
-    "67Ga",
-    "99Mo",
-    "201Tl",
+    "⁶⁷Ga",
+    "⁹⁹Mo",
+    "²⁰¹Tl",
     "123I"
    ],
    "a": 3,
@@ -1034,7 +1034,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "某日早上11點測得99mTc的放射活性為9 mCi，試問同日早上8點99mTc的放射活性為何？（99mTc半衰期＝6小時）",
+   "q": "某日早上11點測得⁹⁹ᵐTc的放射活性為9 mCi，試問同日早上8點⁹⁹ᵐTc的放射活性為何？（⁹⁹ᵐTc半衰期＝6小時）",
    "o": [
     "9.7 mCi",
     "10.7 mCi",
@@ -1121,10 +1121,10 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "type": "single",
    "q": "承上題，該正子斷層影像檢查所使用正子藥物為：",
    "o": [
-    "18F-fluorodeoxyglucose（FDG）",
-    "124I-NaI",
-    "18F-NaF",
-    "11C-methionine"
+    "¹⁸F-fluorodeoxyglucose（FDG）",
+    "¹²⁴I-NaI",
+    "¹⁸F-NaF",
+    "¹¹C-methionine"
    ],
    "a": 0,
    "fig": "img/q/103020_308_66_79.webp",

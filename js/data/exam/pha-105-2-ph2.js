@@ -201,12 +201,12 @@ window.APP_EXAM_PAPERS['pha-105-2-ph2'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "層析圖中相鄰二波峰之滯留時間分別為t1及t2，波峰底部寬分別為W1及W2，二波峰之容積因子分別為k'1及k'2，則此二波峰之分離解析度（Rs）為下列何者？",
+   "q": "層析圖中相鄰二波峰之滯留時間分別為t₁及t₂，波峰底部寬分別為W₁及W₂，二波峰之容積因子分別為k'₁及k'₂，則此二波峰之分離解析度（Rs）為下列何者？",
    "o": [
-    "Rs＝2(t2 - t1) / (W2 + W1)",
-    "Rs＝(t2 - t1) / 2 (W2 + W1)",
-    "Rs＝2(W2 - W1) / (k'2 - k'1)",
-    "Rs＝(W2 - W1) / 2(t2 - t1)"
+    "Rs＝2(t₂ - t₁) / (W₂ + W₁)",
+    "Rs＝(t₂ - t₁) / 2 (W₂ + W₁)",
+    "Rs＝2(W₂ - W₁) / (k'₂ - k'₁)",
+    "Rs＝(W₂ - W₁) / 2(t₂ - t₁)"
    ],
    "a": 0,
    "exp": "✅ (A) 解析度定義為兩峰滯留時間差除以平均峰寬，即 Rs＝2(t₂−t₁)／(W₁＋W₂)。\n❌ (B) 分母與係數的位置錯誤。\n❌ (C) 解析度不以峰寬差對容量因子差計算。\n❌ (D) 公式完全倒置。\n📚 出處：Skoog, Chromatographic Resolution"
@@ -261,7 +261,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph2'] = {
    "o": [
     "酸的Ka值與其共軛鹼的Kb值相減等於Kw",
     "水溶液的pKw = pH＋pOH",
-    "乙酸緩衝液在[CH3COOH] = [CH3COO-]時，緩衝作用最小",
+    "乙酸緩衝液在[CH₃COOH] = [CH₃COO⁻]時，緩衝作用最小",
     "藥物之pKa值愈小，酸性愈強"
    ],
    "a": 0,
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "若在質譜圖中觀察到[M+Na]+的離子訊號，則其採用的離子化方法最不可能是下列何者？",
+   "q": "若在質譜圖中觀察到[M+Na]⁺的離子訊號，則其採用的離子化方法最不可能是下列何者？",
    "o": [
     "MALDI（positive mode）",
     "ESI（positive mode）",
@@ -681,7 +681,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph2'] = {
    "o": [
     "timosaponin A-I",
     "asiaticoside",
-    "ginsenoside Rg1",
+    "ginsenoside Rg₁",
     "glycyrrhizin"
    ],
    "a": 3,

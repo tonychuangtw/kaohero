@@ -91,10 +91,10 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt6'] = {
    "type": "single",
    "q": "0.5 McFarland標準濁度近似下列何種菌落數？",
    "o": [
-    "1.5 × 105 CFU/mL",
-    "1.5 × 106 CFU/mL",
-    "1.5 × 107 CFU/mL",
-    "1.5 × 108 CFU/mL"
+    "1.5 × 10⁵ CFU/mL",
+    "1.5 × 10⁶ CFU/mL",
+    "1.5 × 10⁷ CFU/mL",
+    "1.5 × 10⁸ CFU/mL"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：0.5 McFarland 標準濁度相當於 1.5 × 10⁸ CFU/mL，常用於細菌藥物感受性試驗之接種菌液製備。\n❌ (A) 1.5 × 10⁵ CFU/mL 濁度太低，遠低於 0.5 McFarland。\n❌ (B) 1.5 × 10⁶ CFU/mL 亦非 0.5 McFarland 之標準菌量。\n❌ (C) 1.5 × 10⁷ CFU/mL 亦與 0.5 McFarland 標準不符。\n📚 出處：臨床微生物學「McFarland 濁度標準」；CLSI M07 藥物感受性試驗接種菌液製備。"
@@ -315,7 +315,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt6'] = {
    "type": "single",
    "q": "下列何種生化試驗可以區別Escherichia coli與Salmonella spp.？",
    "o": [
-    "H2S反應",
+    "H₂S反應",
     "運動性",
     "尿素酶",
     "細胞色素氧化酶"
@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt6'] = {
     "台口酸（teichoic acid）",
     "線毛（fimbriae or pili）",
     "外膜蛋白質（PorI-PorA/PorB）",
-    "IgA1蛋白酶（protease）"
+    "IgA₁蛋白酶（protease）"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：台口酸（teichoic acid）為革蘭氏陽性菌細胞壁成分，Neisseria gonorrhoeae 為革蘭氏陰性雙球菌，不具台口酸，故非其毒力因子。\n❌ (B) 線毛（pili）幫助附著於泌尿生殖道上皮，為重要毒力因子。\n❌ (C) 外膜蛋白 Por（PorA/PorB）與 Opa 等參與附著與入侵，是毒力因子。\n❌ (D) IgA1 protease 可分解黏膜 IgA，有助於逃避免疫，是毒力因子。\n📚 出處：臨床微生物學「Neisseria gonorrhoeae 毒力因子」；Murray, Medical Microbiology, Neisseria 章節。"
@@ -849,10 +849,10 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt6'] = {
    "type": "single",
    "q": "有關尿液培養之敘述，下列何者錯誤？",
    "o": [
-    "由中段尿培養出來的菌落數，要大於105 CFU/mL才有意義",
-    "臨床上強烈懷疑泌尿道感染，在女性菌落數只要大於103 CFU/mL即有意義",
-    "由恥骨上方將針頭直接插入膀胱吸取尿液作培養，菌落數要大於103 CFU/mL即有意義",
-    "由中段尿培養出來的菌落數，若小於105 CFU/mL也不能完全排除沒有泌尿道感染"
+    "由中段尿培養出來的菌落數，要大於10⁵ CFU/mL才有意義",
+    "臨床上強烈懷疑泌尿道感染，在女性菌落數只要大於10³ CFU/mL即有意義",
+    "由恥骨上方將針頭直接插入膀胱吸取尿液作培養，菌落數要大於10³ CFU/mL即有意義",
+    "由中段尿培養出來的菌落數，若小於10⁵ CFU/mL也不能完全排除沒有泌尿道感染"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：由恥骨上方直接穿刺膀胱（suprapubic aspiration）取得之尿液，屬無菌檢體，任何菌落數（甚至 ≥10² CFU/mL）皆有意義，而非僅大於 10³ CFU/mL，故敘述錯誤。\n❌ (A) 中段尿菌落數大於 10⁵ CFU/mL 才有意義：正確，為傳統尿道感染判定標準。\n❌ (B) 女性若強烈懷疑泌尿道感染，菌落數大於 10³ CFU/mL 即有意義：正確，符合急性症狀之判斷。\n❌ (D) 中段尿小於 10⁵ CFU/mL 不能完全排除感染：正確，可能為低菌量感染或已使用抗生素。\n📚 出處：臨床微生物學「尿液培養菌落數判讀」；CLSI M47 尿液培養指引。"
@@ -1099,7 +1099,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt6'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "下列何種細菌在紙錠擴散法（disk diffusion method）中，須給與5%～7% CO2？",
+   "q": "下列何種細菌在紙錠擴散法（disk diffusion method）中，須給與5%～7% CO₂？",
    "o": [
     "Pseudomonas aeruginosa",
     "Staphylococcus aureus",
@@ -1132,7 +1132,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt6'] = {
     "CAMP test",
     "hippurate hydrolysis",
     "catalase",
-    "H2S"
+    "H₂S"
    ],
    "a": 0,
    "alt": [

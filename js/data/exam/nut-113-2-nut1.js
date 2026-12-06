@@ -19,12 +19,12 @@ window.APP_EXAM_PAPERS['nut-113-2-nut1'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "關於氫離子ATP水解酶（H+-ATPase）的敘述，下列何者正確？",
+   "q": "關於氫離子ATP水解酶（H⁺-ATPase）的敘述，下列何者正確？",
    "o": [
-    "位於粒線體的內膜上，可維持基質（matrix）的高H+ 濃度",
-    "位於溶酶體的膜上，可增加此胞器內部的H+ 濃度",
-    "位於細胞膜上，可視細胞內外H+ 濃度，決定運輸方向",
-    "位於細胞膜上，除了H+ 以外，亦可共同運輸HCO -，達到電位中和"
+    "位於粒線體的內膜上，可維持基質（matrix）的高H⁺ 濃度",
+    "位於溶酶體的膜上，可增加此胞器內部的H⁺ 濃度",
+    "位於細胞膜上，可視細胞內外H⁺ 濃度，決定運輸方向",
+    "位於細胞膜上，除了H⁺ 以外，亦可共同運輸HCO₃⁻，達到電位中和"
    ],
    "a": 1,
    "exp": "✅ (B) 溶酶體膜上的氫離子幫浦（H+-ATPase）利用ATP水解能量將細胞質H+打進溶酶體內，使內部維持酸性（約pH 4.5～5.0），有利水解酶作用，敘述正確。\n❌ (A) 粒線體內膜上的H+幫浦為電子傳遞鏈複合體，將H+由基質打入膜間隙，使基質H+濃度低而非高。\n❌ (C) 細胞膜上的H+-ATPase屬主動運輸，方向固定為由細胞內往外送H+，並非依內外濃度決定方向（依濃度者為被動運輸）。\n❌ (D) 細胞膜上與HCO3-共同運輸的是鈉－碳酸氫根共同轉運蛋白（NBC）等次級運輸蛋白，非H+-ATPase。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》細胞膜運輸與溶酶體章節。"
@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['nut-113-2-nut1'] = {
     "降血鈣素（calcitonin）",
     "生長激素（growth hormone）",
     "副甲狀腺素（parathyroid hormone）",
-    "骨化三醇（1, 25-dihydroxyvitamin D3）"
+    "骨化三醇（1, 25-dihydroxyvitamin D₃）"
    ],
    "a": 2,
    "exp": "✅ (C) 副甲狀腺素（PTH）作用於骨骼促進骨蝕作用（bone resorption）使骨鈣釋放，並增加腎小管鈣再吸收與活化維生素D，使血鈣上升，故選副甲狀腺素。\n❌ (A) 降血鈣素（calcitonin）作用相反，抑制骨蝕作用並降低血鈣。\n❌ (B) 生長激素主要促進生長與骨骼縱向發育，不直接促進骨蝕與血鈣增加。\n❌ (D) 骨化三醇（1,25-(OH)2D3）促進腸道鈣吸收與骨礦化，雖可協助骨骼代謝，但其對骨蝕作用與血鈣影響不如PTH直接且為促骨質生成為主。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》鈣磷代謝與副甲狀腺素章節。"
@@ -469,7 +469,7 @@ window.APP_EXAM_PAPERS['nut-113-2-nut1'] = {
    "type": "single",
    "q": "下列何者不參與維生素E氧化還原循環（redox cycle）？",
    "o": [
-    "維生素B1",
+    "維生素B₁",
     "維生素C",
     "穀胱甘肽（glutathione）",
     "硒（selenium）"
@@ -483,8 +483,8 @@ window.APP_EXAM_PAPERS['nut-113-2-nut1'] = {
    "type": "single",
    "q": "關於維生素參與代謝的敘述，下列何者錯誤？",
    "o": [
-    "Transketolase的活性可以用於評估維生素B1之營養狀況",
-    "維生素B2參與glutathione peroxidase與glutathione reductase的反應，故對紅血球有抗氧化及保護之作用",
+    "Transketolase的活性可以用於評估維生素B₁之營養狀況",
+    "維生素B₂參與glutathione peroxidase與glutathione reductase的反應，故對紅血球有抗氧化及保護之作用",
     "Pyruvate carboxylase需要biotin作為輔因子",
     "Niacin缺乏與乳酸症的發生有關"
    ],
@@ -665,8 +665,8 @@ window.APP_EXAM_PAPERS['nut-113-2-nut1'] = {
    "type": "single",
    "q": "若哺乳動物DNA損傷時，不完整之DNA複製（replication）會發生在細胞週期（cell cycle）之那一期？",
    "o": [
-    "G1期",
-    "G2期",
+    "G₁期",
+    "G₂期",
     "M期",
     "S期"
    ],
@@ -691,12 +691,12 @@ window.APP_EXAM_PAPERS['nut-113-2-nut1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "酵素動力學利用K -1cat/Km來評估酵素的催化效率（catalytic efficiency）；Kcat的單位是 s ，Km的單位是mol/L，Kcat/Km的單位為下列何者？",
+   "q": "酵素動力學利用Kcat/Km來評估酵素的催化效率（catalytic efficiency）；Kcat的單位是 s⁻¹，Km的單位是mol/L，Kcat/Km的單位為下列何者？",
    "o": [
     "係數沒有單位",
     "含量單位（mole）",
     "時間單位（sec）",
-    "速率單位（M-1s-1）"
+    "速率單位（M⁻¹s⁻¹）"
    ],
    "a": 3,
    "exp": "✅ (D) Kcat單位為s⁻¹，Km單位為mol/L（M），故Kcat/Km單位為s⁻¹/M⁻¹＝M⁻¹s⁻¹，即為反應速率常數單位。\n❌ (A) 因Kcat與Km皆有單位，相除後不可能為無單位係數。\n❌ (B) 含量單位（mole）與Kcat/Km的單位不符。\n❌ (C) Kcat/Km為二級速率常數，單位非單純時間單位（sec）。\n📚 出處：生物化學酵素動力學章節；Michaelis-Menten動力學與催化效率Kcat/Km。"

@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent6'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "對小孩做N2O-O2 sedation時，N2O濃度應避免超過多少？",
+   "q": "對小孩做N₂O-O₂ sedation時，N₂O濃度應避免超過多少？",
    "o": [
     "50%",
     "55%",
@@ -721,7 +721,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent6'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "罹患白血病的七歲女童，抽血檢查結果顯示：嗜中性球2000 cells/mm3，血小板30000 cells/mm3，血球容積比（hematocrit）10 g/dL，下列何種處置必需於乳齒拔牙前進行？",
+   "q": "罹患白血病的七歲女童，抽血檢查結果顯示：嗜中性球2000 cells/mm³，血小板30000 cells/mm³，血球容積比（hematocrit）10 g/dL，下列何種處置必需於乳齒拔牙前進行？",
    "o": [
     "給予預防性抗生素",
     "輸血小板",
@@ -739,7 +739,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent6'] = {
    "o": [
     "NaF",
     "chlorhexidine",
-    "H2O2",
+    "H₂O₂",
     "Listerine"
    ],
    "a": 0,

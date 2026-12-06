@@ -247,7 +247,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "o": [
     "僅可採用飲食型態的改變及適量維生素的補充，絕對不能用藥物治療",
     "metoclopramide 可以用來治療妊娠引起的噁心及嘔吐",
-    "serotonin 5-HT3 antagonists 併用pyridoxine是目前的首選治療藥品",
+    "serotonin 5-HT₃ antagonists 併用pyridoxine是目前的首選治療藥品",
     "短期使用corticosteroids對妊娠噁心具有療效又安全"
    ],
    "a": 1,
@@ -679,7 +679,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "type": "single",
    "q": "下列何者最不可能增加doxorubicin相關心肌病變（cardiomyopathy）的機率？",
    "o": [
-    "累積劑量＞550 mg/m2",
+    "累積劑量＞550 mg/m²",
     "糖尿病",
     "高血壓",
     "併用cyclophosphamide"
@@ -947,7 +947,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "o": [
     "metoclopramide",
     "antacid",
-    "CaCO3",
+    "CaCO₃",
     "pramipexole"
    ],
    "a": 0,
@@ -1059,8 +1059,8 @@ window.APP_EXAM_PAPERS['pha-108-1-ph4'] = {
    "o": [
     "10 mg稀釋於5 mL NS中，SC，由已存之靜脈導管或於外滲部位採多處環狀注射",
     "150 IU稀釋於5 mL NS中，SC，由已存之靜脈導管或於外滲部位採多處環狀注射",
-    "1,000 mg/m2，IV，bid",
-    "共3劑：第一天：1,000 mg/m2，第二天：1,000 mg/m2，第三天：500 mg/m2，IV，qd"
+    "1,000 mg/m²，IV，bid",
+    "共3劑：第一天：1,000 mg/m²，第二天：1,000 mg/m²，第三天：500 mg/m²，IV，qd"
    ],
    "a": 3,
    "exp": "✅ (D) dexrazoxane 的外滲用法為連續三天靜脈輸注：第 1、2 天各 1,000 mg/m²，第 3 天 500 mg/m²，且須在外滲後 6 小時內開始。\n❌ (A) 此為局部皮下環狀注射的用法，非 dexrazoxane。\n❌ (B) 150 IU 皮下注射是 hyaluronidase 的用法。\n❌ (C) 每日兩次的給法不符其建議。\n📚 出處：藥品仿單；抗癌藥品外滲處理指引"

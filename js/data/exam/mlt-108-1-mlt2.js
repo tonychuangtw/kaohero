@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "某病患的血液檢驗報告如下：RBC 6×106/μL、Hb 12 g/dL、Hct 35%、MCV 55 fL，血清ferritin、血清鐵和TIBC均正常，Hb A2 6%；則推測其最可能罹患下列何種貧血？",
+   "q": "某病患的血液檢驗報告如下：RBC 6×10⁶/μL、Hb 12 g/dL、Hct 35%、MCV 55 fL，血清ferritin、血清鐵和TIBC均正常，Hb A₂ 6%；則推測其最可能罹患下列何種貧血？",
    "o": [
     "α-thalassemia minor",
     "Hb E disease",
@@ -472,9 +472,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "q": "A2血型病人體內形成anti-A1，其血型檢驗結果，最可能為：",
    "o": [
     "細胞定型anti-A（＋）、anti-B（0）；血清定型A1 cell（＋）、B cell（＋）",
-    "細胞定型anti-A（＋）、anti-B（＋）；血清定型A1 cell（＋）、B cell（＋）",
-    "細胞定型anti-A（＋）、anti-B（0）；血清定型A1 cell（0）、B cell（＋）",
-    "細胞定型anti-A（0）、anti-B（0）；血清定型A1 cell（＋）、B cell（＋）"
+    "細胞定型anti-A（＋）、anti-B（＋）；血清定型A₁ cell（＋）、B cell（＋）",
+    "細胞定型anti-A（＋）、anti-B（0）；血清定型A₁ cell（0）、B cell（＋）",
+    "細胞定型anti-A（0）、anti-B（0）；血清定型A₁ cell（＋）、B cell（＋）"
    ],
    "a": 0,
    "exp": "✅ (A) A2 亞型病人血清中可能產生 anti-A1，與 A1 細胞呈陽性。細胞定型 anti-A 陽性、anti-B 陰性（A 型）；血清定型因 anti-A1 存在，A1 cell（＋）、B cell（＋）。故選項 A 最符合。\n❌ (B) 細胞定型 anti-A 及 anti-B 皆陽性為 AB 型，與 A2 血型不符。\n❌ (C) 血清定型 A1 cell（0）表示無 anti-A1，與 A2 病人常伴 anti-A1 的特徵不符。\n❌ (D) 細胞定型 anti-A（0）、anti-B（0）為 O 型，與 A2 不符。\n📚 出處：AABB Technical Manual ABO 亞型章節；A2 與 anti-A1。"
@@ -483,7 +483,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "輸血前檢驗結果如下：anti-A（4＋）、anti-B（0）、A1 cell（1＋）、B cell（4＋），抗體篩檢陰性，疑為ABO亞血型，則用下列何種試劑加做檢驗最合理？",
+   "q": "輸血前檢驗結果如下：anti-A（4＋）、anti-B（0）、A₁ cell（1＋）、B cell（4＋），抗體篩檢陰性，疑為ABO亞血型，則用下列何種試劑加做檢驗最合理？",
    "o": [
     "Ulex europaeus",
     "Dolichos biflorus",
@@ -626,8 +626,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "type": "single",
    "q": "有關造血的敘述，下列何者錯誤？",
    "o": [
-    "缺乏Vit.B12或葉酸時，骨髓檢查只會發現紅血球生成異常",
-    "紅血球生成需要鐵質、Vit.B12及葉酸",
+    "缺乏Vit.B₁₂或葉酸時，骨髓檢查只會發現紅血球生成異常",
+    "紅血球生成需要鐵質、Vit.B₁₂及葉酸",
     "當病人出現無效性紅血球生成時，腸道鐵質之吸收會增加",
     "血紅素的合成需要δ-aminolevulinic acid synthase"
    ],
@@ -712,8 +712,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "o": [
     "是一種醣蛋白",
     "由腸壁細胞合成",
-    "IF的type II抗體會阻斷IF與Vit.B12的結合",
-    "IF的type I抗體會阻斷IF-Vit.B12複合體與腸壁結合"
+    "IF的type II抗體會阻斷IF與Vit.B₁₂的結合",
+    "IF的type I抗體會阻斷IF-Vit.B₁₂複合體與腸壁結合"
    ],
    "a": 0,
    "exp": "✅ (A) Intrinsic factor（IF）為胃壁細胞（parietal cell）分泌之醣蛋白，能與 Vit.B12 結合並協助其在迴腸末端吸收；故「是一種醣蛋白」正確。\n❌ (B) IF 由胃壁細胞（parietal cell）合成，而非腸壁細胞。\n❌ (C) Type II 抗體主要阻斷 IF-Vit.B12 複合體與迴腸接受體結合，非阻斷 IF 與 B12 之結合。\n❌ (D) Type I 抗體才是阻斷 IF 與 Vit.B12 結合；選項將兩型抗體作用顛倒。\n📚 出處：Wintrobe's Clinical Hematology；Vit.B12 吸收與 IF、抗體分型。"
@@ -722,7 +722,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "某女性受檢者之血液檢體測得紅血球佔血液體積33%，紅血球數目3.3×106/μL，血色素11g/dL，下列敘述何者錯誤？",
+   "q": "某女性受檢者之血液檢體測得紅血球佔血液體積33%，紅血球數目3.3×10⁶/μL，血色素11g/dL，下列敘述何者錯誤？",
    "o": [
     "MCV=100fL",
     "MCHC=33.3%",
@@ -993,8 +993,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "o": [
     "NO",
     "ADPase",
-    "PGI2",
-    "Thromboxane A2"
+    "PGI₂",
+    "Thromboxane A₂"
    ],
    "a": 3,
    "exp": "✅ (D) Thromboxane A2（TXA2）由血小板製造（經cyclooxygenase及thromboxane synthase），是促進血小板凝集與血管收縮的物質，並非內皮細胞製造的抗凝集物質。故錯誤。\n❌ (A) NO由內皮細胞製造，可抑制血小板凝集並舒張血管。\n❌ (B) ADPase由內皮細胞表現，分解ADP而抑制血小板凝集。\n❌ (C) PGI2（prostacyclin）由內皮細胞製造，為強效血小板凝集抑制劑。\n📚 出處：Robbins Basic Pathology 止血與血栓章節；內皮細胞抗血栓物質與血小板TXA2的角色。"
@@ -1005,9 +1005,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "type": "single",
    "q": "在血小板內進行以下反應，下列有關此反應之敘述，何者正確？",
    "o": [
-    "終產物為 thromboxane A2；cAMP濃度上升",
-    "終產物為 prostacyclin ；cAMP濃度上升",
-    "終產物為 thromboxane A2；cAMP濃度下降",
+    "終產物為 thromboxane A₂；cAMP濃度上升",
+    "終產物為 prostacyclin；cAMP濃度上升",
+    "終產物為 thromboxane A₂；cAMP濃度下降",
     "終產物為 prostacyclin；cAMP濃度下降"
    ],
    "a": 2,
@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "35歲男性因腹脹就醫，CBC檢驗結果為WBC 65.6×109/L、RBC 3.05×1012/L、Hb 9.1g/dL、PLT280×109/L，周邊血液抹片如圖，箭頭所指為下列何種細胞？",
+   "q": "35歲男性因腹脹就醫，CBC檢驗結果為WBC 65.6×10⁹/L、RBC 3.05×10¹²/L、Hb 9.1g/dL、PLT280×10⁹/L，周邊血液抹片如圖，箭頭所指為下列何種細胞？",
    "o": [
     "Blast",
     "Promyelocyte",

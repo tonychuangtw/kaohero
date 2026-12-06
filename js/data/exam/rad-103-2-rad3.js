@@ -107,7 +107,7 @@ window.APP_EXAM_PAPERS['rad-103-2-rad3'] = {
    "o": [
     "碘化鈉（NaI）",
     "硫化鋅鎘（ZnCdS）",
-    "硫酸鋇（BaSO4）",
+    "硫酸鋇（BaSO₄）",
     "碘化銫（CsI）"
    ],
    "a": 3,
@@ -133,8 +133,8 @@ window.APP_EXAM_PAPERS['rad-103-2-rad3'] = {
    "type": "single",
    "q": "下列何者並非影像增強屏（radiographic intensifying screen）所使用之稀土族之磷光物質（phosphor）？",
    "o": [
-    "Gd2O2S：Tb",
-    "Y2O2S：Tb",
+    "Gd₂O₂S：Tb",
+    "Y₂O₂S：Tb",
     "LaOBr",
     "CsI"
    ],
@@ -241,7 +241,7 @@ window.APP_EXAM_PAPERS['rad-103-2-rad3'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "已知一旋轉陽極X光管，陽極靶直徑為10 cm，環狀實際靶區寬度為4 mm，旋轉陽極總靶區為多少mm2？",
+   "q": "已知一旋轉陽極X光管，陽極靶直徑為10 cm，環狀實際靶區寬度為4 mm，旋轉陽極總靶區為多少mm²？",
    "o": [
     "2512",
     "1256",
@@ -652,7 +652,7 @@ window.APP_EXAM_PAPERS['rad-103-2-rad3'] = {
     "回聲來自於兩個RF所產生的受激回聲（stimulated echo）",
     "磁化假影（susceptibility artifact）較SPGR（spoiled gradient echo）梯度回聲大",
     "有效回聲時間（TEeff）大於重覆時間（TR）",
-    "呈現T2對比"
+    "呈現T₂對比"
    ],
    "a": 1
   },
@@ -660,7 +660,7 @@ window.APP_EXAM_PAPERS['rad-103-2-rad3'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "若主磁場強度B ＝(1T) ，線性磁場梯度大小Gx＝1 G/cm，Gy＝1 G/cm，Gz＝1 G/cm，則在（1.0, 0.0, -1.0）處的總磁場大小為：",
+   "q": "若主磁場強度B₀＝(1T)，線性磁場梯度大小Gx＝1 G/cm，Gy＝1 G/cm，Gz＝1 G/cm，則在（1.0, 0.0, -1.0）處的總磁場大小為：",
    "o": [
     "(1.0001T) ＋(1.0000 T) －(1.0001T)",
     "(1.0001T) ＋0 －(1.0001T)",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['rad-103-2-rad3'] = {
    "type": "single",
    "q": "有關電子弧形治療（arc therapy），下列敘述何者錯誤？",
    "o": [
-    "宜使用大照野，它可以使整個射束垂直打到表面,可以簡化劑量計算",
+    "宜使用大照野，它可以使整個射束垂直打到表面，可以簡化劑量計算",
     "旋轉中心應該位於與治療表面等距離之處",
     "旋轉中心的深度，應該大於電子的最大射程，劑量才不會累加",
     "它較適用於彎曲體表的表淺腫瘤之治療"

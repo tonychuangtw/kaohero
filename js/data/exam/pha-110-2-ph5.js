@@ -217,10 +217,10 @@ window.APP_EXAM_PAPERS['pha-110-2-ph5'] = {
    "type": "single",
    "q": "依據GOLD指引，Group B之慢性阻塞性肺疾病（COPD）病人，下列治療何者最適當？",
    "o": [
-    "需要時使用吸入型短效β2-agonist",
-    "固定使用吸入型短效β2-agonist",
-    "固定使用吸入型類固醇及長效β2-agonist複方製劑",
-    "固定使用吸入型長效β2-agonist"
+    "需要時使用吸入型短效β₂-agonist",
+    "固定使用吸入型短效β₂-agonist",
+    "固定使用吸入型類固醇及長效β₂-agonist複方製劑",
+    "固定使用吸入型長效β₂-agonist"
    ],
    "a": 3,
    "exp": "✅ (D) GOLD 的 Group B（症狀多、急性惡化少）建議以長效支氣管擴張劑（LABA 或 LAMA）作為固定維持治療。\n❌ (A) 只在需要時使用短效乙型作用劑是 Group A 的最低限度處置，對症狀多的 B 群不足。\n❌ (B) 短效乙型作用劑不作固定排程使用，應保留為緩解用藥。\n❌ (C) 吸入型類固醇加 LABA 用於反覆急性惡化或嗜酸性球偏高者（E 群），不是 Group B 的起始選擇。\n📚 出處：GOLD Global Strategy for COPD"
@@ -709,7 +709,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph5'] = {
     "須先給與iodide，至少一小時後再使用thioamides",
     "須使用高劑量注射劑型的thioamides",
     "類固醇會惡化甲狀腺風暴，應避免使用",
-    "使用propranolol可改善心跳過快，抑制周邊的T4轉為T3"
+    "使用propranolol可改善心跳過快，抑制周邊的T₄轉為T₃"
    ],
    "a": 3,
    "exp": "✅ (D) propranolol 除控制心搏過速、震顫等交感症狀外，高劑量還能抑制周邊 5'-deiodinase，減少 T4 轉為活性較強的 T3，是甲狀腺風暴的重要用藥。\n❌ (A) 順序相反：必須先給 thioamides（PTU／methimazole）阻斷合成，至少一小時後才給碘劑，否則碘會成為合成原料使病情惡化。\n❌ (B) thioamides 在台灣並無注射劑型，臨床以口服或經鼻胃管、直腸給藥。\n❌ (C) 類固醇可抑制 T4 轉 T3 並處理可能的相對腎上腺功能不足，是標準治療的一環，不應避免。\n📚 出處：ATA Hyperthyroidism Guidelines；Applied Therapeutics，Thyroid Disorders 章"
@@ -1114,11 +1114,11 @@ window.APP_EXAM_PAPERS['pha-110-2-ph5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "許先生67歲，近日常情緒不穩、虛弱、雙腳刺麻感、舌頭疼痛；Hgb 8.4 g/dL、Hct 26%、reticulocyte 0.4%、MCV 115 μm3、MCH 38 pg、serum iron 90 μg/dL、TIBC 350 g/dL、serum ferritin 140 ng/mL，若要確定其貧血之原因，還需要下列檢查結果，但何者除外？",
+   "q": "許先生67歲，近日常情緒不穩、虛弱、雙腳刺麻感、舌頭疼痛；Hgb 8.4 g/dL、Hct 26%、reticulocyte 0.4%、MCV 115 μm³、MCH 38 pg、serum iron 90 μg/dL、TIBC 350 g/dL、serum ferritin 140 ng/mL，若要確定其貧血之原因，還需要下列檢查結果，但何者除外？",
    "o": [
     "Coombs test",
     "RBC folate",
-    "serum vitamin B12",
+    "serum vitamin B₁₂",
     "intrinsic factor antibody"
    ],
    "a": 0,

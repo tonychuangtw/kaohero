@@ -206,7 +206,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt5'] = {
    "o": [
     "糞便脂肪染色：脂肪顆粒球減少",
     "血清類胡蘿蔔素濃度減少",
-    "呼吸試驗：呼出的14CO2氣體減少",
+    "呼吸試驗：呼出的¹⁴CO₂氣體減少",
     "脂肪保留係數（coefficient of fat retention）減少"
    ],
    "a": 0,
@@ -806,7 +806,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt5'] = {
    "type": "single",
    "q": "有關原位螢光雜交法（Fluorescent in situ hybridization; FISH）鑑定細菌菌種之敘述，下列何者錯誤？",
    "o": [
-    "檢測敏感度約在105 CFU/ml",
+    "檢測敏感度約在10⁵ CFU/ml",
     "可直接用於檢測檢體",
     "可檢測檢體中的DNA或RNA",
     "雜交反應是使用有標幟螢光的雙股DNA探針"

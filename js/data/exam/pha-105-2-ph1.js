@@ -47,10 +47,10 @@ window.APP_EXAM_PAPERS['pha-105-2-ph1'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Acetylcholine作用於M1和M3受體會導致下列何種二級訊息因子的增加？",
+   "q": "Acetylcholine作用於M₁和M₃受體會導致下列何種二級訊息因子的增加？",
    "o": [
     "Arachidonic acid",
-    "IP3",
+    "IP₃",
     "cAMP",
     "cGMP"
    ],
@@ -332,7 +332,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph1'] = {
    "type": "single",
    "q": "下列有關Nitrite類藥物藥理作用之敘述，何者錯誤？",
    "o": [
-    "可作為氰化物（CN-）解毒之補助劑",
+    "可作為氰化物（CN⁻）解毒之補助劑",
     "會使Cyclic GMP增加",
     "Nitrite會與血紅素作用而使其變為Methemoglobin",
     "對靜脈之放鬆效果比動脈差"
@@ -358,7 +358,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列何藥物主要會抑制圖中位置4之Na+/K+/2Cl- cotransport？",
+   "q": "下列何藥物主要會抑制圖中位置4之Na⁺/K⁺/2Cl⁻ cotransport？",
    "o": [
     "Furosemide",
     "Spironolactone",
@@ -475,8 +475,8 @@ window.APP_EXAM_PAPERS['pha-105-2-ph1'] = {
    "o": [
     "甲型-腎上腺素性受體（α-adrenergic receptors）",
     "乙型-腎上腺素性受體（β-adrenergic receptors）",
-    "第二型多巴胺受體（D2 dopaminergic receptors）",
-    "第一型血清素受體（5-HT1 receptors）"
+    "第二型多巴胺受體（D₂ dopaminergic receptors）",
+    "第一型血清素受體（5-HT₁ receptors）"
    ],
    "a": 2,
    "exp": "✅ (C) 阻斷黑質紋狀體路徑的 D2 受體會造成錐體外症狀，包括急性肌張力不全、類帕金森症與靜坐不能。\n❌ (A) α 受體阻斷造成姿勢性低血壓。\n❌ (B) β 受體阻斷與錐體外症狀無關。\n❌ (D) 5-HT1 受體不涉及此副作用。\n📚 出處：Katzung, Antipsychotic Agents"
@@ -671,7 +671,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "前列腺素類藥物PGE2之臨床治療用途為：",
+   "q": "前列腺素類藥物PGE₂之臨床治療用途為：",
    "o": [
     "抗炎",
     "解熱",
@@ -826,7 +826,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph1'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "下列那個GnRH superagonist與leuprolide類似，均以NH-Et置換結構中的C-terminal glycine 10-NH2？",
+   "q": "下列那個GnRH superagonist與leuprolide類似，均以NH-Et置換結構中的C-terminal glycine 10-NH₂？",
    "o": [
     "goserelin",
     "histrelin",
@@ -924,7 +924,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph1'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "在下列那個位置加入CF3取代基，最能增加下圖化合物的抗精神病活性？",
+   "q": "在下列那個位置加入CF₃取代基，最能增加下圖化合物的抗精神病活性？",
    "o": [
     "1",
     "2",
@@ -940,10 +940,10 @@ window.APP_EXAM_PAPERS['pha-105-2-ph1'] = {
    "type": "single",
    "q": "Minimum alveolar concentration（MAC）是評估全身麻醉劑效力的重要參數，下列何者的MAC值最小？",
    "o": [
-    "CHCl2CF2OCH3",
-    "CF3CHBrCl",
-    "CHClFCF2OCHF2",
-    "CF3CHClOCHF2"
+    "CHCl₂CF₂OCH₃",
+    "CF₃CHBrCl",
+    "CHClFCF₂OCHF₂",
+    "CF₃CHClOCHF₂"
    ],
    "a": 0,
    "exp": "✅ (A) CHCl₂CF₂OCH₃ 是 methoxyflurane，MAC 僅約 0.16%，是效力最強（MAC 最小）的吸入麻醉劑。\n❌ (B) CF₃CHBrCl 是 halothane，MAC 約 0.75%。\n❌ (C) CHClFCF₂OCHF₂ 是 enflurane，MAC 約 1.7%。\n❌ (D) CF₃CHClOCHF₂ 是 isoflurane，MAC 約 1.2%。\n📚 出處：Katzung, General Anesthetics"
@@ -954,10 +954,10 @@ window.APP_EXAM_PAPERS['pha-105-2-ph1'] = {
    "type": "single",
    "q": "下列全身麻醉劑中，何者在體內代謝之百分比最低？",
    "o": [
-    "CF3CHBrCl",
-    "CHClFCF2OCHF2",
-    "CHCl2CF2OCH3",
-    "CF3CHFOCHF2"
+    "CF₃CHBrCl",
+    "CHClFCF₂OCHF₂",
+    "CHCl₂CF₂OCH₃",
+    "CF₃CHFOCHF₂"
    ],
    "a": 3,
    "exp": "✅ (D) CF₃CHFOCHF₂ 是 desflurane，代謝率僅約 0.02%，是所有吸入麻醉劑中最低者。\n❌ (A) halothane 的代謝率約 20%。\n❌ (B) enflurane 約 2～3%。\n❌ (C) methoxyflurane 高達 50%。\n📚 出處：Katzung, General Anesthetics"
@@ -1021,7 +1021,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph1'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "下列何者具有histamine H1 antagonist作用，為phenothiazine衍生物，可治療Parkinson disease？",
+   "q": "下列何者具有histamine H₁ antagonist作用，為phenothiazine衍生物，可治療Parkinson disease？",
    "o": [
     "diphenhydramine",
     "imipramine",
@@ -1081,7 +1081,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph1'] = {
    "o": [
     "liothyronine之藥效可維持2～3週",
     "levothyroxine之血漿蛋白結合率可達99%",
-    "liotrix是T4與T3之鈉鹽以4：1之比例混合而成",
+    "liotrix是T₄與T₃之鈉鹽以4：1之比例混合而成",
     "dextrothyroxine可用於降低血脂"
    ],
    "a": 0,
@@ -1121,7 +1121,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph1'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不具有抑制T4周邊去碘化（peripheral deiodination）的作用？",
+   "q": "下列何者不具有抑制T₄周邊去碘化（peripheral deiodination）的作用？",
    "o": [
     "amiodarone",
     "methimazole",

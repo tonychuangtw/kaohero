@@ -442,10 +442,10 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "type": "single",
    "q": "下列何者為臨床上最常被用來測量肺部氣體擴散率（diffusion rate）的氣體？",
    "o": [
-    "二氧化碳（CO2）",
+    "二氧化碳（CO₂）",
     "一氧化碳（CO）",
-    "笑氣（N2O）",
-    "氮氣（N2）"
+    "笑氣（N₂O）",
+    "氮氣（N₂）"
    ],
    "a": 1,
    "exp": "✅ (B) 一氧化碳（CO）為臨床最常用測量肺氣體擴散率（DLCO）的氣體：CO 與血紅素親和力極高、在血中濃度近乎維持為零，且微量即可測，可反映肺泡－微血管膜之擴散能力。\n❌ (A) 二氧化碳（CO2）擴散極快，血液中濃度變動亦複雜，不適合用於測量擴散率。\n❌ (C) 笑氣（N2O）可用於測量肺血流量等，但臨床上不作為標準 DLCO 測定氣體。\n❌ (D) 氮氣（N2）不與血紅素結合、溶解度低，多用於肺容積測定，非擴散率標準氣體。\n📚 出處：West《Respiratory Physiology》氣體擴散與 DLCO 測定章節"
@@ -1043,7 +1043,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下圖為網球正手拍的擊球動作過程，由準備期（preparation phase, 圖1→3）到加速期（acceleration phase,圖4→5）到隨勢期（follow-through phase, 圖6），下列敘述何者錯誤？",
+   "q": "下圖為網球正手拍的擊球動作過程，由準備期（preparation phase, 圖1→3）到加速期（acceleration phase，圖4→5）到隨勢期（follow-through phase, 圖6），下列敘述何者錯誤？",
    "o": [
     "相較於加速期，準備期的肌肉活動比較低",
     "加速期的肩關節主要動作是水平內收，作用肌包括胸大肌和前鋸肌",

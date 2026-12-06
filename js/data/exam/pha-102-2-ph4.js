@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph4'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥品之吸入劑對病人而言是屬於long acting β2 agonist？",
+   "q": "下列何種藥品之吸入劑對病人而言是屬於long acting β₂ agonist？",
    "o": [
     "salmeterol",
     "beclometasone",

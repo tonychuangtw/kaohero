@@ -1099,7 +1099,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "因為核酸溶液中的 pH值會影響OD260 / OD280 ratio，所以建議測定核酸品質時的pH值為：",
+   "q": "因為核酸溶液中的 pH值會影響OD₂₆₀ / OD₂₈₀ ratio，所以建議測定核酸品質時的pH值為：",
    "o": [
     "5.5",
     "6.5",

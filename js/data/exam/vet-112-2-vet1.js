@@ -162,7 +162,7 @@ window.APP_EXAM_PAPERS['vet-112-2-vet1'] = {
    "q": "急性炎症反應中，血管內皮細胞的胞移作用（transcytosis）增加，主要是由下列何者誘發？",
    "o": [
     "vascular endothelial growth factor",
-    "β2 integrins",
+    "β₂ integrins",
     "L-selectin",
     "complement factor C5b"
    ],
@@ -191,7 +191,7 @@ window.APP_EXAM_PAPERS['vet-112-2-vet1'] = {
    "o": [
     "須有特異性抗原誘發T lymphocytes的再活化",
     "病灶區因持續產生多量IgM或IgG抗體，所導致的慢性與持續性過敏反應",
-    "藉由CD4+ lymphocytes的活化，誘發CD8+ lymphocytes與macrophages移入而導致的炎症反應",
+    "藉由CD4⁺ lymphocytes的活化，誘發CD8⁺ lymphocytes與macrophages移入而導致的炎症反應",
     "會導致granulomatous inflammation"
    ],
    "a": 1,
@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['vet-112-2-vet1'] = {
    "type": "single",
    "q": "貓過敏性支氣管炎導致支氣管黏膜產生漿液性炎症反應的主要機制，何者錯誤？",
    "o": [
-    "常因上呼吸道血管內皮細胞的histamine H1-receptor過度活化",
+    "常因上呼吸道血管內皮細胞的histamine H₁-receptor過度活化",
     "黏膜層血管內皮細胞間隙擴張，導致血管通透性增加",
     "黏膜層eosinophils聚集，伴隨分泌過量的histaminase",
     "黏膜層微血管hydrostatic pressure增加，周圍蓄積transudate"
@@ -230,10 +230,10 @@ window.APP_EXAM_PAPERS['vet-112-2-vet1'] = {
    "type": "single",
    "q": "下列何者對嗜中性球及巨噬細胞具有強趨化作用？",
    "o": [
-    "leukotriene B4",
-    "leukotriene C4",
-    "leukotriene D4",
-    "leukotriene E4"
+    "leukotriene B₄",
+    "leukotriene C₄",
+    "leukotriene D₄",
+    "leukotriene E₄"
    ],
    "a": 0,
    "exp": "✅ (A) 白三烯B₄是強效趨化因子，可吸引嗜中性球及單核球／巨噬細胞朝炎症部位移動。\n❌ (B) 白三烯C₄屬半胱胺醯白三烯，代表作用包括支氣管收縮與血管通透性增加。\n❌ (C) 白三烯D₄對氣道平滑肌有強烈收縮作用。\n❌ (D) 白三烯E₄也屬半胱胺醯白三烯，主要參與氣道與過敏反應。\n📚 出處：炎症病理學「花生四烯酸代謝物與白三烯趨化作用」"
@@ -297,7 +297,7 @@ window.APP_EXAM_PAPERS['vet-112-2-vet1'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可能會導致犬不發育性貧血（aplastic anemia）？①動情素過高 ②艾利希氏體症（ehrlichiosis）③aflatoxin B1中毒 ④鐵缺乏",
+   "q": "下列何者可能會導致犬不發育性貧血（aplastic anemia）？①動情素過高 ②艾利希氏體症（ehrlichiosis）③aflatoxin B₁中毒 ④鐵缺乏",
    "o": [
     "①②③",
     "①②④",
@@ -774,7 +774,7 @@ window.APP_EXAM_PAPERS['vet-112-2-vet1'] = {
    "type": "single",
    "q": "羔羊出生後即出現共濟失調、步履不穩、無法行走，但卻能正常吸乳，最可能的病名及病因為何？",
    "o": [
-    "腦軟化症（encephalomalacia）；母羊飼料缺乏維生素B1",
+    "腦軟化症（encephalomalacia）；母羊飼料缺乏維生素B₁",
     "彎凹背病（sway back）；母羊飼料缺乏維生素A",
     "先天性髓鞘脫失症（congenital demyelinating disease）；母羊飼料缺乏銅",
     "倒斃病（falling disease）；母羊飼料缺乏鋅"
@@ -848,7 +848,7 @@ window.APP_EXAM_PAPERS['vet-112-2-vet1'] = {
     "狂犬病",
     "馬吃發黴玉米所引起的腦軟化病",
     "豬鐵縣病",
-    "牛羊因維生素B1缺乏所引起的腦軟化病"
+    "牛羊因維生素B₁缺乏所引起的腦軟化病"
    ],
    "a": 1,
    "exp": "✅ (B) 馬攝食含伏馬毒素的發黴玉米，可發生大腦白質液化壞死，稱為馬白質腦軟化症。\n❌ (A) 狂犬病主要侵犯神經元，常呈非化膿性灰質腦炎。\n❌ (C) 豬鐵縣病可造成腦脊髓灰質炎，脊髓運動神經元可受損。\n❌ (D) 牛羊缺乏維生素B₁主要造成大腦皮質灰質的層狀壞死。\n📚 出處：獸醫神經病理學「白質與灰質腦軟化的鑑別」；[獸醫研究所〈豬鐵士古病毒感染症〉](https://vettech.nvri.gov.tw/view.php?id=848&print=Y&subtheme=&theme=web_structure)"

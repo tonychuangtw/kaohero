@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt2'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "血色素電泳中僅見到Hb A2（6.5%）及Hb F（＞90%）時，則下列敘述何者正確？",
+   "q": "血色素電泳中僅見到Hb A₂（6.5%）及Hb F（＞90%）時，則下列敘述何者正確？",
    "o": [
     "檢體處理不完全，未完全溶血（hemolysate）",
     "應立即檢查電泳槽的電極是否反置",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt2'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "某十二歲少女的血液檢驗報告：WBC = 9.0 × 109/L ，Hb = 9.0 g/dL， Hct = 27%， MCV =62 fL， MCHC = 30.2 g/dL；週邊血液抹片顯示有不少的target cells、microcytes、hypochromia和一些RBC fragments；血色素電泳結果顯示：Hb A=82%，Hb A2=3.2%，HbH=14.8%；serum ferritin: 80µg/L；此病人診斷為下列何種疾病？",
+   "q": "某十二歲少女的血液檢驗報告：WBC = 9.0 × 10⁹/L，Hb = 9.0 g/dL， Hct = 27%， MCV =62 fL， MCHC = 30.2 g/dL；週邊血液抹片顯示有不少的target cells、microcytes、hypochromia和一些RBC fragments；血色素電泳結果顯示：Hb A=82%，Hb A₂=3.2%，HbH=14.8%；serum ferritin: 80µg/L；此病人診斷為下列何種疾病？",
    "o": [
     "IDA",
     "α-thalassemia intermedia",
@@ -119,10 +119,10 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt2'] = {
    "type": "single",
    "q": "在 ferritin 和 hemosiderin內的鐵質分別為下列何種形式？",
    "o": [
-    "Fe2+；Fe2+",
-    "Fe3+；Fe2+",
-    "Fe2+；Fe3+",
-    "Fe3+；Fe3+"
+    "Fe²⁺；Fe²⁺",
+    "Fe³⁺；Fe²⁺",
+    "Fe²⁺；Fe³⁺",
+    "Fe³⁺；Fe³⁺"
    ],
    "a": 3,
    "exp": "✅ (D) 鐵的儲存形式一律為三價：ferritin 由 apoferritin 外殼包覆氫氧化磷酸鐵（Fe3+）核心；hemosiderin 為 ferritin 部分降解、去蛋白後的聚集物，內含鐵同樣是 Fe3+，故兩者皆為 Fe3+。\n❌ (A) 二價鐵（Fe2+）是腸道吸收與進出細胞時的運送形式，不是儲存形式，兩者皆寫 Fe2+ 錯誤。\n❌ (B) ferritin 內為 Fe3+ 無誤，但 hemosiderin 並非 Fe2+，其鐵仍為三價。\n❌ (C) 兩項均寫反：ferritin 儲存的不是 Fe2+，hemosiderin 也非由 Fe3+ 與 Fe2+ 交替存在。\n📚 出處：鐵代謝；ferritin 與 hemosiderin 之鐵儲存化學形式。"
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt2'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "某病患出現紫斑，實驗室檢查發現其Hb=6.5 g/dL，WBC count = 1.5×109/L，platelet count= 15×109/L，骨髓抹片檢查結果：< 10% cellularity，此病患最可能得到下列何種疾病？",
+   "q": "某病患出現紫斑，實驗室檢查發現其Hb=6.5 g/dL，WBC count = 1.5×10⁹/L，platelet count= 15×10⁹/L，骨髓抹片檢查結果：< 10% cellularity，此病患最可能得到下列何種疾病？",
    "o": [
     "iron deficiency anemia",
     "aplastic anemia",
@@ -301,7 +301,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "一個血色素分子最多可以攜帶多少數量的O2？",
+   "q": "一個血色素分子最多可以攜帶多少數量的O₂？",
    "o": [
     "1 個",
     "2 個",
@@ -765,7 +765,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt2'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "34歲女性，因出血問題就診，實驗室檢驗如下：血色素11.6 g/dL、血小板180,000/mm3、PT 13.8秒（參考值11.3～14.6秒）、PTT 99秒（參考值25～34秒）、出血時間正常、PTTmixing test 70秒、dRVVT檢查78秒（參考值29.6～42.9秒）、第八因子78%（參考值50～158%），則最可能之診斷為何？",
+   "q": "34歲女性，因出血問題就診，實驗室檢驗如下：血色素11.6 g/dL、血小板180,000/mm³、PT 13.8秒（參考值11.3～14.6秒）、PTT 99秒（參考值25～34秒）、出血時間正常、PTTmixing test 70秒、dRVVT檢查78秒（參考值29.6～42.9秒）、第八因子78%（參考值50～158%），則最可能之診斷為何？",
    "o": [
     "後天A型血友病",
     "A型血友病",
@@ -934,7 +934,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt2'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "當ABO定型時得到以下的結果：病人血球和各種抗血清反應為anti-A（－）、anti-B（－）、anti-A,B（－）；病人血清和不同血球反應為A1 cells（4＋）、B cells（3＋）、O cells（＋/－），則病人最可能是下列何種亞型？",
+   "q": "當ABO定型時得到以下的結果：病人血球和各種抗血清反應為anti-A（－）、anti-B（－）、anti-A,B（－）；病人血清和不同血球反應為A₁ cells（4＋）、B cells（3＋）、O cells（＋/－），則病人最可能是下列何種亞型？",
    "o": [
     "Para-Bombay",
     "B3",
@@ -1020,8 +1020,8 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt2'] = {
    "type": "single",
    "q": "本地抗體篩檢，anti-E＋anti-c是最常見的組合抗體，檢出抗體之病人Rh血型最可能為：",
    "o": [
-    "R1R1",
-    "R2R2",
+    "R¹R¹",
+    "R²R²",
     "r’r’",
     "r”r”"
    ],

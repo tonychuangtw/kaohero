@@ -496,7 +496,7 @@ window.APP_EXAM_PAPERS['mid-104-2-mid1'] = {
    "o": [
     "prostaglandin I",
     "prostaglandin E",
-    "thromboxane A2",
+    "thromboxane A₂",
     "leukotrienes"
    ],
    "a": 2,
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['mid-104-2-mid1'] = {
    "o": [
     "減少血管張力素 II（angiotensin II）的產生",
     "阻斷血管張力素 II（angiotensin II）受體",
-    "活化中樞神經 α2-腎上腺素受體",
+    "活化中樞神經 α₂-腎上腺素受體",
     "阻斷鈣離子通道"
    ],
    "a": 1,

@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph4'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "9歲陳小弟body surface area（BSA）0.6 m2，須使用A藥，該藥成人劑量是200 mg。依BSA method計算，其劑量約為多少mg？",
+   "q": "9歲陳小弟body surface area（BSA）0.6 m²，須使用A藥，該藥成人劑量是200 mg。依BSA method計算，其劑量約為多少mg？",
    "o": [
     "70",
     "140",
@@ -780,7 +780,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph4'] = {
     "APACHE score",
     "Naranjo score",
     "SOFA score",
-    "CHADS2 score"
+    "CHADS₂ score"
    ],
    "a": 1,
    "exp": "✅ (B) Naranjo 量表以一系列問題評分，判定藥品與不良反應之間的因果相關程度。\n❌ (A) APACHE 評估重症病人的疾病嚴重度。\n❌ (C) SOFA 評估器官衰竭程度。\n❌ (D) CHADS2 評估心房顫動的中風風險。\n📚 出處：藥物不良反應評估"

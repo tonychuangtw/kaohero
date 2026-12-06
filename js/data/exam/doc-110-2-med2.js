@@ -595,9 +595,9 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "type": "single",
    "q": "夏日時，世界上大多數主要城市常深受光化煙霧（photochemical smog）之害。下列那一項污染物常被認為是 其主要原因？",
    "o": [
-    "SO2",
+    "SO₂",
     "PM2.5",
-    "O3",
+    "O₃",
     "Pb"
    ],
    "a": 2,
@@ -778,7 +778,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "q": "有關抗代謝（antimetabolites）抗癌藥物之敘述，下列何者錯誤？",
    "o": [
     "methotrexate應避免與非類固醇消炎藥物合用，以免影響methotrexate的吸收",
-    "pemetrexed主要作用是抑制胸苷酸合成酶（thymidylate synthase），並可使用vitamin B12以減輕毒性",
+    "pemetrexed主要作用是抑制胸苷酸合成酶（thymidylate synthase），並可使用vitamin B₁₂以減輕毒性",
     "cytarabine（ara-C）主要作用是抑制DNA聚合酶α（DNA polymerase-α）與DNA聚合酶β（DNA polymerase- β），不適用於治療實質固態瘤（solid tumor）",
     "allopurinol會經由抑制黃嘌呤氧化酶（xanthine oxidase）而導致6-mercaptopurine過多毒性（excessive toxicity）產生，因此選用6-thioguanine可避免上述問題"
    ],
@@ -791,10 +791,10 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "type": "single",
    "q": "2019年底爆發的新型冠狀病毒感染，患者為逃避發燒篩檢隔離而服用ibuprofen。此藥物主要作用於腦部減少 何種自泌素（autacoids）的生成？",
    "o": [
-    "PGD2",
-    "PGF2",
-    "PGE2",
-    "PGI2"
+    "PGD₂",
+    "PGF₂",
+    "PGE₂",
+    "PGI₂"
    ],
    "a": 2,
    "exp": "✅ (C) 前列腺素 E2：發燒的機轉是內生性致熱原刺激下視丘視前區合成前列腺素 E2、把體溫定位點調高；非類固醇消炎藥抑制環氧合酶而減少其生成，體溫定位點才降回來。\n❌ (A) 前列腺素 D2：主要由肥大細胞釋放，與過敏及睡眠調節有關。\n❌ (B) 前列腺素 F2α：使子宮與支氣管平滑肌收縮。\n❌ (D) 前列環素：由血管內皮產生，抑制血小板聚集並舒張血管。\n📚 出處：Katzung《Basic & Clinical Pharmacology》第 15 版，非類固醇消炎藥章。"
@@ -959,7 +959,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "type": "single",
    "q": "下列有關misoprostol藥理性質之敘述，何者正確？",
    "o": [
-    "是prostaglandin I2的結構類似物",
+    "是prostaglandin I₂的結構類似物",
     "口服可被迅速吸收，其代謝產物具有藥理活性",
     "血中半衰期（half-life）長達20小時",
     "只能抑制胃酸分泌，沒有胃黏膜保護作用"
@@ -1183,10 +1183,10 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "type": "single",
    "q": "下列何種維生素缺乏，最可能導致巨母紅血球性貧血（megaloblastic anemia）？",
    "o": [
-    "維生素B1",
-    "維生素B2",
-    "維生素B6",
-    "維生素B12"
+    "維生素B₁",
+    "維生素B₂",
+    "維生素B₆",
+    "維生素B₁₂"
    ],
    "a": 3,
    "exp": "✅ (D) 維生素 B12：與葉酸同為去氧核糖核酸合成所需，缺乏時細胞核成熟落後於細胞質，形成巨母紅血球，並可合併亞急性合併退化的神經症狀。\n❌ (A) 維生素 B1：缺乏造成腳氣病與韋尼克腦病變。\n❌ (B) 維生素 B2：缺乏造成口角炎與舌炎。\n❌ (C) 維生素 B6：缺乏造成的是「小球性」的鐵芽球性貧血與周邊神經病變。\n📚 出處：Robbins《Basic Pathology》第 10 版，貧血章。"
@@ -1195,7 +1195,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "n": 85,
    "pt": 1,
    "type": "single",
-   "q": "40歲女性在懷孕末期時出現血小板數目低下（24×109/L，參考值156-369×109/L）的情形。病人在輸完血小板 後立即接受剖腹生產，生產後有輕微溶血性貧血。病人於是接受血漿置換術，但情況並無改善。流式細胞儀 分析（flow cytometry）顯示病人紅血球偵測不到CD55與CD59。下列何種基因異常最可能導致此病人的情 況？",
+   "q": "40歲女性在懷孕末期時出現血小板數目低下（24×10⁹/L，參考值156-369×10⁹/L）的情形。病人在輸完血小板 後立即接受剖腹生產，生產後有輕微溶血性貧血。病人於是接受血漿置換術，但情況並無改善。流式細胞儀 分析（flow cytometry）顯示病人紅血球偵測不到CD55與CD59。下列何種基因異常最可能導致此病人的情 況？",
    "o": [
     "c-KIT",
     "PIGA",

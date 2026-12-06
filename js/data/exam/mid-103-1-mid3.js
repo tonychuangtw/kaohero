@@ -406,7 +406,7 @@ window.APP_EXAM_PAPERS['mid-103-1-mid3'] = {
    "type": "single",
    "q": "下列何者不是新生兒敗血症之診斷標準？",
    "o": [
-    "白血球計數＞5000 /mm3",
+    "白血球計數＞5000 /mm³",
     "不成熟白血球與嗜中性白血球比（I/TN）≧0.2",
     "C反應性蛋白質（CRP）＞5 mm",
     "肝蛋白（hepatoglobin）＞200 mg/dL"

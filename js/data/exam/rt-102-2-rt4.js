@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "一位肺氣腫病人的呼吸系統順應性為80 mL/cm H2O，氣道阻力為6 cm H2O/L/sec，當給他正壓呼吸器的壓力控制通氣模式使用時，吐氣時間至少須設定多少秒，方不致於會產生自發性吐氣末陽壓（auto-PEEP）？",
+   "q": "一位肺氣腫病人的呼吸系統順應性為80 mL/cm H₂O，氣道阻力為6 cm H₂O/L/sec，當給他正壓呼吸器的壓力控制通氣模式使用時，吐氣時間至少須設定多少秒，方不致於會產生自發性吐氣末陽壓（auto-PEEP）？",
    "o": [
     "1.92",
     "1.36",
@@ -80,8 +80,8 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
    "o": [
     "在吸氣結束時，肋膜內壓（intrapleural pressure）低於大氣壓",
     "在吸氣末期時，肺泡壓（alveolar pressure）低於大氣壓",
-    "吸氣末期，經呼吸系統壓（transrespiratory pressure）為0 cm H2O",
-    "吐氣初期，經呼吸系統壓（transrespiratory pressure）為0 cm H2O"
+    "吸氣末期，經呼吸系統壓（transrespiratory pressure）為0 cm H₂O",
+    "吐氣初期，經呼吸系統壓（transrespiratory pressure）為0 cm H₂O"
    ],
    "a": 1,
    "exp": "✅ (B) 正常自然呼吸在吸氣結束瞬間流速為零，肺泡壓已回到大氣壓。肺泡壓低於大氣壓出現在空氣仍流入時。\n❌ (A) 吸氣結束時肋膜內壓仍為負值，使肺保持擴張。\n❌ (C) 經呼吸系統壓＝氣道開口壓－體表壓。自然呼吸時兩處均為大氣壓，吸氣末壓差為零。\n❌ (D) 吐氣初期兩處仍通大氣，壓差為零，吐氣流由肺的彈性回縮驅動。\n📚 出處：呼吸生理－肺泡壓、肋膜內壓與經呼吸系統壓。"
@@ -90,7 +90,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列有關順應性之敘述，何者正確？①正常人呼吸系統的順應性為100 mL/cm H2O ②正常人肺順應性為200 mL/cm H2O ③吐氣時呼吸系統的順應性較吸氣時為高 ④吸氣時呼吸系統的順應性較吐氣時為高",
+   "q": "下列有關順應性之敘述，何者正確？①正常人呼吸系統的順應性為100 mL/cm H₂O ②正常人肺順應性為200 mL/cm H₂O ③吐氣時呼吸系統的順應性較吸氣時為高 ④吸氣時呼吸系統的順應性較吐氣時為高",
    "o": [
     "僅①③",
     "僅①②④",
@@ -104,7 +104,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "病人使用容積控制型通氣模式，潮氣容積為600 mL，吸氣流速為60 L/min，吐氣末陽壓為5 cmH2O，尖峰氣道壓為35 cm H2O，高原壓為25 cm H2O，其動態順應性為多少mL/cm H2O？",
+   "q": "病人使用容積控制型通氣模式，潮氣容積為600 mL，吸氣流速為60 L/min，吐氣末陽壓為5 cmH₂O，尖峰氣道壓為35 cm H₂O，高原壓為25 cm H₂O，其動態順應性為多少mL/cm H₂O？",
    "o": [
     "60",
     "30",
@@ -190,7 +190,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
    "q": "下列有關 Galileo 呼吸器適應支持型通氣（ASV）之敘述，何者錯誤？",
    "o": [
     "設計根據理論為 Otis´s equation",
-    "設定時必須輸入 FiO2、PEEP 及預期之每分鐘通氣量",
+    "設定時必須輸入 FiO₂、PEEP 及預期之每分鐘通氣量",
     "為 pressure-targeted 與 closed loop 通氣模式",
     "目的乃以最低之呼吸功達成預期之每分鐘通氣量"
    ],
@@ -426,7 +426,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列那一項是吐氣末二氧化碳分壓（end-tidal PCO2）下降的原因?",
+   "q": "下列那一項是吐氣末二氧化碳分壓（end-tidal PCO₂）下降的原因?",
    "o": [
     "手術後傷口疼痛",
     "病人呼吸淺而快",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列何種因素不會影響血氧含量（O2 content）？",
+   "q": "下列何種因素不會影響血氧含量（O₂ content）？",
    "o": [
     "血色素",
     "心輸出量（cardiac output）",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "一位病人因車禍致連枷胸但無肺挫傷而使用呼吸器，下列有關此病人呼吸器的初始設定那些是正確？①呼吸次數＝10-20次/分鐘 ②潮氣容積＝8-10 mL/kg ③PEEP＝5 cm H2O ④FiO2＝1.0",
+   "q": "一位病人因車禍致連枷胸但無肺挫傷而使用呼吸器，下列有關此病人呼吸器的初始設定那些是正確？①呼吸次數＝10-20次/分鐘 ②潮氣容積＝8-10 mL/kg ③PEEP＝5 cm H₂O ④FiO₂＝1.0",
    "o": [
     "①②③④",
     "僅①②④",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "西元1994年歐洲與北美共識會議中，關於急性呼吸窘迫症候群（acute respiratory distresssyndrome）的定義，下列何者正確？①PaO2/FiO2＜200 ②胸部X光顯示兩側瀰漫性浸潤 ③急性發作病史 ④排除左心室衰竭 ⑤肺順應性降低",
+   "q": "西元1994年歐洲與北美共識會議中，關於急性呼吸窘迫症候群（acute respiratory distresssyndrome）的定義，下列何者正確？①PaO₂/FiO₂＜200 ②胸部X光顯示兩側瀰漫性浸潤 ③急性發作病史 ④排除左心室衰竭 ⑤肺順應性降低",
    "o": [
     "①②③④⑤",
     "僅①②③④",
@@ -611,7 +611,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
     "尋找是否有呼吸管道堵塞或紐結",
     "觀察吐氣閥是否堵塞或故障",
     "觀察吐氣系統是否有問題",
-    "監測的基本壓力比設定的吐氣末陽壓高 3 cm H2O"
+    "監測的基本壓力比設定的吐氣末陽壓高 3 cm H₂O"
    ],
    "a": 3,
    "exp": "✅ (D) 此警報指基線壓比設定 PEEP／CPAP 高至少 8 cmH₂O，且成人持續超過 10 秒、兒科或嬰兒超過 6 秒。題列的 3 cmH₂O 有誤。\n❌ (A) 管路堵塞或紐結可阻礙呼氣，使基線壓持續偏高。\n❌ (B) 吐氣閥阻塞或故障會妨礙氣體排出，是應檢查的位置。\n❌ (C) 壓力在吐氣期仍降不下來，應檢查整段吐氣路徑。\n📚 出處：[Newport e500 操作手冊第 2、7 節「不可調警報與啟動條件」](https://pt.scribd.com/document/460694318/E-500-OPERACIONAL-pdf)。"
@@ -872,11 +872,11 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "使用呼吸器的嬰兒病患其血液氣體分析顯示PaCO2為48 mm Hg，而之前的數值是 43 mm Hg，依據此數據的變化，下列那一項是比較正確的呼吸器調整？",
+   "q": "使用呼吸器的嬰兒病患其血液氣體分析顯示PaCO₂為48 mm Hg，而之前的數值是 43 mm Hg，依據此數據的變化，下列那一項是比較正確的呼吸器調整？",
    "o": [
-    "降低呼吸次數5次或尖峰吸氣壓3 cm H2O",
-    "增加呼吸次數5次或尖峰吸氣壓2 cm H2O",
-    "增加呼吸次數10次或尖峰吸氣壓5 cm H2O",
+    "降低呼吸次數5次或尖峰吸氣壓3 cm H₂O",
+    "增加呼吸次數5次或尖峰吸氣壓2 cm H₂O",
+    "增加呼吸次數10次或尖峰吸氣壓5 cm H₂O",
     "增加吸氣時間及流量"
    ],
    "a": 1,
@@ -900,7 +900,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "以直昇機轉送新生兒病患時，轉送前的PaO2是 75 mm Hg，當其在天上飛行時，PaO2將有何變化？",
+   "q": "以直昇機轉送新生兒病患時，轉送前的PaO₂是 75 mm Hg，當其在天上飛行時，PaO₂將有何變化？",
    "o": [
     "先降低，然後回到正常",
     "增加",
@@ -982,7 +982,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "病人使用高頻率振盪通氣（ high frequency oscillatory ventilation）時，當 FiO2 < 0.7 其動脈血液氣體分析值 PaO2 = 100 mm Hg、PaCO2 = 25 mm Hg，應如何調整？",
+   "q": "病人使用高頻率振盪通氣（ high frequency oscillatory ventilation）時，當 FiO₂ < 0.7 其動脈血液氣體分析值 PaO₂ = 100 mm Hg、PaCO₂ = 25 mm Hg，應如何調整？",
    "o": [
     "增加吸氣時間，降低氧氣濃度",
     "增加流速，增加吸氣時間",
@@ -996,7 +996,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "嚴重胎兒持續性肺高壓（PPHN）的嬰兒當尖峰吸氣壓超過多少 cm H2O 時，建議使用高頻率振盪（high frequency oscillatory ventilation）通氣？",
+   "q": "嚴重胎兒持續性肺高壓（PPHN）的嬰兒當尖峰吸氣壓超過多少 cm H₂O 時，建議使用高頻率振盪（high frequency oscillatory ventilation）通氣？",
    "o": [
     "25",
     "35",
@@ -1107,7 +1107,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "當病人使用 Newport e500 呼吸器，並接受 volume-targeted pressure control 模式，呼吸器設定如下：Plimit = 35 cm H2O，f = 10 bpm，Ti = 1 second，VT = 500 mL，PEEP = 10 cm H2O，FiO2 = 0.4。請問第一次呼吸器給予的壓力為多少 cm H2O？",
+   "q": "當病人使用 Newport e500 呼吸器，並接受 volume-targeted pressure control 模式，呼吸器設定如下：Plimit = 35 cm H₂O，f = 10 bpm，Ti = 1 second，VT = 500 mL，PEEP = 10 cm H₂O，FiO₂ = 0.4。請問第一次呼吸器給予的壓力為多少 cm H₂O？",
    "o": [
     "12",
     "13",
@@ -1121,7 +1121,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "承上題，經三次呼吸後，尖峰氣道壓達到 35 cm H2O，VT = 460 mL，下列何項是正確的呼吸器反應？",
+   "q": "承上題，經三次呼吸後，尖峰氣道壓達到 35 cm H₂O，VT = 460 mL，下列何項是正確的呼吸器反應？",
    "o": [
     "HIGH PRESSURE ALARM",
     "LOW TIDAL VOLUME ALARM",

@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt3'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "三種典型的中央供應系統中，有關鋼瓶供應系統的描述，何者正確？ ①可提供多種氣體如O2、air等 ②是屬於無儲存功能的，但能交替供應的系統 ③方便使用",
+   "q": "三種典型的中央供應系統中，有關鋼瓶供應系統的描述，何者正確？ ①可提供多種氣體如O₂、air等 ②是屬於無儲存功能的，但能交替供應的系統 ③方便使用",
    "o": [
     "僅①②",
     "僅②③",
@@ -192,7 +192,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt3'] = {
     "NO 在人體及醫療用途是血管舒張神經控制的重要介質，是內皮細胞衍生的鬆弛因子（endothelial-derived relaxing factor，EDRF）",
     "在體內其半衰期很短，約 3～5 秒，易與血紅素內的鐵作用而失去活性",
     "5～20 ppm，即可出現典型的效果",
-    "美國的職業健康安全管理部門（OSHA）限定暴露 NO2 之濃度應小於 2 ppm"
+    "美國的職業健康安全管理部門（OSHA）限定暴露 NO₂ 之濃度應小於 2 ppm"
    ],
    "a": 3,
    "exp": "✅ (D) 美國聯邦 OSHA 對二氧化氮（NO₂）的職業暴露上限為 5 ppm，屬任何時間均不得超過的上限值。題列 2 ppm 有誤。\n❌ (A) 血管內皮產生的 NO 能使鄰近血管平滑肌鬆弛。\n❌ (B) NO 進入血液後會迅速與血紅素反應，生物活性僅維持數秒。\n❌ (C) 吸入低濃度 NO 即可產生選擇性肺血管擴張，5～20 ppm 可見反應。\n📚 出處：[美國 OSHA 29 CFR 1910.1000 表 Z-1，Nitrogen dioxide](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1000TABLEZ1)"
@@ -342,7 +342,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt3'] = {
    "type": "single",
    "q": "關於 CO-oximeter 的敘述，何者錯誤？",
    "o": [
-    "一般 CO-oximeter 可測得 oxyhemoglobin（HbO2），carboxyhemoglobin（COHb），及methemoglobin（MetHb）",
+    "一般 CO-oximeter 可測得 oxyhemoglobin（HbO₂），carboxyhemoglobin（COHb），及methemoglobin（MetHb）",
     "膽紅素（bilirubin）偏高，會使所測 oxyhemoglobin 值偏高",
     "主要應用原理為 spectrophotometry，不同 Hb 擁有各自吸收光譜",
     "血液標本需加熱到 37 ℃，並造成溶血成半透明狀（translucent solution）"
@@ -370,10 +370,10 @@ window.APP_EXAM_PAPERS['rt-103-2-rt3'] = {
    "type": "single",
    "q": "關於 pH 與氫離子濃度的敘述，何者錯誤？",
    "o": [
-    "pH = -log10〔H+〕，代表溶液中氫離子活性",
-    "pH = 7.0 代表氫離子濃度為 1x 10-7 nmol/L",
+    "pH = -log₁₀〔H⁺〕，代表溶液中氫離子活性",
+    "pH = 7.0 代表氫離子濃度為 1x 10⁻⁷ nmol/L",
     "pH 值降低代表氫離子濃度增加",
-    "pH = 7.40 代表〔H+〕為 40 nmol/L"
+    "pH = 7.40 代表〔H⁺〕為 40 nmol/L"
    ],
    "a": 1,
    "exp": "✅ (B) pH 7.0 對應的氫離子濃度約為 10⁻⁷ mol/L。因 1 mol＝10⁹ nmol，換算為 100 nmol/L，題列單位錯誤。\n❌ (A) pH 定義為氫離子活性的負常用對數，稀溶液可用濃度近似。\n❌ (C) 氫離子濃度越高，取負對數後 pH 越低。\n❌ (D) 10⁻⁷·⁴ mol/L 約為 39.8 nmol/L，四捨五入為 40 nmol/L。\n📚 出處：酸鹼平衡之 pH 定義與氫離子濃度換算"
@@ -410,7 +410,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt3'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "加熱型潮濕器在呼吸器吸氣管路中產生積水，將產生下列甚麼問題？①中斷或阻塞管路中的氣體流量 ②改變 FiO2 ③改變呼吸器功能 ④病人吸入管路中的水",
+   "q": "加熱型潮濕器在呼吸器吸氣管路中產生積水，將產生下列甚麼問題？①中斷或阻塞管路中的氣體流量 ②改變 FiO₂ ③改變呼吸器功能 ④病人吸入管路中的水",
    "o": [
     "僅①③",
     "僅①④",
@@ -675,7 +675,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt3'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列何者會自病人氣道取部分呼氣量，以測量 CO2 濃度？①mainstream ②sidestream③proximal diverting",
+   "q": "下列何者會自病人氣道取部分呼氣量，以測量 CO₂ 濃度？①mainstream ②sidestream③proximal diverting",
    "o": [
     "僅①②",
     "僅①",
@@ -689,9 +689,9 @@ window.APP_EXAM_PAPERS['rt-103-2-rt3'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "測量吐氣末二氧化碳分壓（PetCO2）時，下列敘述何者正確？",
+   "q": "測量吐氣末二氧化碳分壓（PetCO₂）時，下列敘述何者正確？",
    "o": [
-    "使用 infrared spectroscopy 測量時，PetCO2 的讀值受影響最大的是有 N2O 氣體的存在",
+    "使用 infrared spectroscopy 測量時，PetCO₂ 的讀值受影響最大的是有 N₂O 氣體的存在",
     "使用 infrared spectroscopy 測量時，有無水蒸氣皆不會影響其測量值",
     "於呼吸器以側流型吐氣末二氧化碳分析儀採樣檢測時，應將感應器放在 Y 接頭與吐氣管間",
     "於呼吸器以主流型吐氣末二氧化碳分析儀採樣檢測時，應將感應器放在 Y 接頭與吐氣管間"
@@ -716,7 +716,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt3'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是造成吐氣末二氧碳分壓（PetCO 2）降低的原因？",
+   "q": "下列何者不是造成吐氣末二氧碳分壓（PetCO₂）降低的原因？",
    "o": [
     "氣管內管阻塞",
     "低體溫",
@@ -730,7 +730,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt3'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列何種異常之血紅素血症，監測 SpO2 值低於實際 SpO2 的值？",
+   "q": "下列何種異常之血紅素血症，監測 SpO₂ 值低於實際 SpO₂ 的值？",
    "o": [
     "一氧化碳中毒",
     "有變性血紅素存在",
@@ -802,9 +802,9 @@ window.APP_EXAM_PAPERS['rt-103-2-rt3'] = {
    "type": "single",
    "q": "有關最大吸氣壓（MIP）和最大吐氣壓（MEP）之說明何者錯誤？",
    "o": [
-    "MIP正常值-60～-100 cmH2O",
-    "MEP正常值+80～+100 cmH2O",
-    "MIP正常值-20～-60 cmH2O",
+    "MIP正常值-60～-100 cmH₂O",
+    "MEP正常值+80～+100 cmH₂O",
+    "MIP正常值-20～-60 cmH₂O",
     "尖峰吸氣壓受氣體流量之影響"
    ],
    "a": 2,
@@ -828,7 +828,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt3'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "下列那項不會導致吐氣末二 氧化碳分壓（end-tidal PCO2）的增加？",
+   "q": "下列那項不會導致吐氣末二 氧化碳分壓（end-tidal PCO₂）的增加？",
    "o": [
     "有效通氣的減少",
     "新陳代謝率的增加",
@@ -1118,7 +1118,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt3'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "承上題，如果呼吸器設定為：PEEP = 15 cmH2O，FiO2 = 100％，ABG：PaO2 = 60 mmHg，就呼吸治療專業而言，此時最適當之處置為：",
+   "q": "承上題，如果呼吸器設定為：PEEP = 15 cmH₂O，FiO₂ = 100％，ABG：PaO₂ = 60 mmHg，就呼吸治療專業而言，此時最適當之處置為：",
    "o": [
     "經鼻重新放置氣管內管",
     "採用 extracorporeal membrane oxygenation（ECMO）",

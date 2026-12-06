@@ -885,7 +885,7 @@ window.APP_EXAM_PAPERS['doc-104-2-med5'] = {
     "骨骼系統儲存體內99%的鈣，血鈣則佔略少於1%",
     "鈣質的來源主要為飲食攝取，大多於十二指腸（duodenum）及空腸（jejunum）吸收",
     "98%的鈣會被腎臟再吸收，主要是在遠端腎小管",
-    "1,25-(OH)2 vitamin D可增加腸道的鈣結合蛋白（calcium binding protein）來增進鈣質吸 收"
+    "1,25-(OH)₂ vitamin D可增加腸道的鈣結合蛋白（calcium binding protein）來增進鈣質吸 收"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤：腎小管過濾的鈣約有 98% 被再吸收，但主要發生在「近端腎小管」（約 65%）與亨利氏環升支粗段（約 25%）；遠端腎小管只負責約 10%，卻是副甲狀腺素調節的關鍵部位。\n❌ (A) 正確：99% 的鈣儲存在骨骼，血中鈣不到 1%。\n❌ (B) 正確：飲食鈣主要在十二指腸與空腸以主動運輸吸收。\n❌ (D) 正確：活性維生素 D 誘導腸黏膜合成鈣結合蛋白，促進鈣吸收。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed.（Calcium homeostasis）。"

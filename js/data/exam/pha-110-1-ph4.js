@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph4'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "某水溶液中含anhydrous Na2SO4 568 mg，則此溶液所含之鈉離子為若干mEq？（Na2SO4分子量142）",
+   "q": "某水溶液中含anhydrous Na₂SO₄ 568 mg，則此溶液所含之鈉離子為若干mEq？（Na₂SO₄分子量142）",
    "o": [
     "4",
     "8",

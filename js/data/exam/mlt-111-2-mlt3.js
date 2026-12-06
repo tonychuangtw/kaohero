@@ -175,11 +175,11 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt3'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "有關 β2-transferrin 的敘述，下列何者正確？",
+   "q": "有關 β₂-transferrin 的敘述，下列何者正確？",
    "o": [
-    "主要功能是在血漿中運送 Fe3+",
-    "主要功能是在血漿中運送 Fe2+",
-    "電泳後比 β1-transferrin 更接近正極",
+    "主要功能是在血漿中運送 Fe³⁺",
+    "主要功能是在血漿中運送 Fe²⁺",
+    "電泳後比 β₁-transferrin 更接近正極",
     "可用於檢測腦脊髓液鼻漏（CSF rhinorrhea）"
    ],
    "a": 3,
@@ -287,7 +287,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt3'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "楓糖尿症（maple syrup urine disease, MSUD）病患的飲食治療方法為提供高劑量維生素B1，以及限制何種胺基酸的攝取？",
+   "q": "楓糖尿症（maple syrup urine disease, MSUD）病患的飲食治療方法為提供高劑量維生素B₁，以及限制何種胺基酸的攝取？",
    "o": [
     "酸性胺基酸，如 aspartic acid, glutamic acid",
     "含硫胺基酸，如 methionine, cysteine",
@@ -639,7 +639,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt3'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "已知緩衝液含有45.0 mmol/L NaHC2O4及4.5 mmol/L H2C2O4，其pKa=1.25，則此緩衝液的pH值為多少？【公式：pH=pKa+log([salt]/[acid])】",
+   "q": "已知緩衝液含有45.0 mmol/L NaHC₂O₄及4.5 mmol/L H₂C₂O₄，其pKa=1.25，則此緩衝液的pH值為多少？【公式：pH=pKa+log([salt]/[acid])】",
    "o": [
     "11.25",
     "6.25",
@@ -723,7 +723,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt3'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "下列何種酵素反應需要 Mg2+ 參與？",
+   "q": "下列何種酵素反應需要 Mg²⁺ 參與？",
    "o": [
     "aspartate aminotransferase（AST）",
     "creatine kinase（CK）",
@@ -810,8 +810,8 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt3'] = {
    "q": "有關乳酸脫氫酶（lactate dehydrogenase, LDH）之敘述，下列何者錯誤？",
    "o": [
     "LDH 是由 H 與 M 兩種次單元所組成的四聚體（tetramer）",
-    "正常人血清中以 H3M1 同功酶活性最高",
-    "M4 同功酶活性異常升高與肝臟和骨骼肌疾病有關",
+    "正常人血清中以 H₃M₁ 同功酶活性最高",
+    "M₄ 同功酶活性異常升高與肝臟和骨骼肌疾病有關",
     "LDH 逆反應的酸鹼值（pH value）為 8.8～9.8"
    ],
    "a": 3,
@@ -908,7 +908,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt3'] = {
    "q": "關於女性懷孕時雌激素（estrogen）的分泌與製造，下列敘述何者較適當？",
    "o": [
     "主要由卵巢製造與分泌",
-    "主要是 estradiol（E2）",
+    "主要是 estradiol（E₂）",
     "以血漿硫酸去氫表雄固酮（DHEA-S）為合成原料",
     "不適用於唐氏症的偵測"
    ],
@@ -993,8 +993,8 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt3'] = {
    "o": [
     "24(OH) vitamin D",
     "25(OH) vitamin D",
-    "1,25(OH)2 vitamin D",
-    "24,25(OH)2 vitamin D"
+    "1,25(OH)₂ vitamin D",
+    "24,25(OH)₂ vitamin D"
    ],
    "a": 2,
    "exp": "✅ (C) 1-α-羥化酶缺乏者無法將 25(OH)D 轉為活性型，故須直接給予活性型 1,25(OH)2 vitamin D（calcitriol）治療，選 C。\n❌ (A) 24(OH) vitamin D 為不活性代謝產物，無治療活性。\n❌ (B) 25(OH) vitamin D 需經腎臟 1-α-羥化才具活性，對酶缺乏者效果不佳。\n❌ (D) 24,25(OH)2 vitamin D 亦為不活性代謝物，臨床不用。\n📚 出處：臨床生化學維生素D代謝章節「活性型維生素D與佝僂症」"
@@ -1034,7 +1034,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt3'] = {
    "q": "下列關於 Graves disease 的敘述，何者正確？",
    "o": [
     "男性發生率高於女性",
-    "出現T3和T4分泌量下降",
+    "出現T₃和T₄分泌量下降",
     "出現TSH分泌量下降",
     "常因腦下垂體腫瘤引起"
    ],

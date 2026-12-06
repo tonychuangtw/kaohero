@@ -784,7 +784,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt4'] = {
     "5～15% fetal bovine serum",
     "glucose為能量來源",
     "neutral red 為指示劑（indicator）",
-    "37℃；5% CO2"
+    "37℃；5% CO₂"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：neutral red 並非一般細胞培養的酸鹼指示劑；細胞培養常用 phenol red 作 pH 指示劑，故中性紅非一般使用條件。\n❌ (A) 細胞培養基常添加 5～15% 胎牛血清以提供生長因子。\n❌ (B) glucose 為細胞培養的主要能量來源。\n❌ (D) 37℃、5% CO2 為一般哺乳類細胞培養的標準條件。\n📚 出處：細胞培養技術手冊（Culture of Animal Cells）培養基組成章節。"

@@ -47,12 +47,12 @@ window.APP_EXAM_PAPERS['rt-108-1-rt5'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "68歲急性呼吸窘迫症候群病人，血壓120/50 mm Hg，呼吸器設定為pressure control ventilation，FiO2：0.55，PEEP：5 cm H2O，inspiratory pressure（IP）：30 cm H2O，抽血檢查發現乳酸（lactic acid）5.67mmol/L，動脈血氧分析pH：7.31，PaO2：53 mm Hg，PaCO2：48 mm Hg，HCO3-：19 mEq/L，下列敘述何者正確？",
+   "q": "68歲急性呼吸窘迫症候群病人，血壓120/50 mm Hg，呼吸器設定為pressure control ventilation，FiO₂：0.55，PEEP：5 cm H₂O，inspiratory pressure（IP）：30 cm H₂O，抽血檢查發現乳酸（lactic acid）5.67mmol/L，動脈血氧分析pH：7.31，PaO₂：53 mm Hg，PaCO₂：48 mm Hg，HCO₃⁻：19 mEq/L，下列敘述何者正確？",
    "o": [
     "應嘗試調升PEEP至optimal PEEP，以改善低血氧症",
-    "應增加inspiratory pressure來降低PaCO2",
-    "優先增加FiO2以改善組織缺氧",
-    "應給予病人NaHCO3以改善酸血症"
+    "應增加inspiratory pressure來降低PaCO₂",
+    "優先增加FiO₂以改善組織缺氧",
+    "應給予病人NaHCO₃以改善酸血症"
    ],
    "a": 0,
    "exp": "✅ (A) PaO₂/FiO₂＝53/0.55≈96 mm Hg，顯示嚴重氧合障礙。可逐步調高 PEEP，使可復張肺泡保持開放，並監測血壓與過度擴張。\n❌ (B) PaCO₂ 僅輕度升高，再提高吸氣壓可能增加潮氣量及肺損傷。\n❌ (C) 調高 FiO₂ 可暫時改善低血氧，但肺泡塌陷造成的分流也須處理；乳酸升高另須評估灌流。\n❌ (D) pH 7.31 本身不足以支持給予碳酸氫鈉，應處理酸血症的成因。\n📚 出處：ARDS 肺保護通氣、PEEP 調整與肺內分流"
@@ -119,7 +119,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt5'] = {
    "q": "65歲男性，目前仍有抽菸，一天2包，平日慢性咳嗽有痰，最近這2～3個月活動時呼吸會喘，關於慢性阻塞性肺病的敘述，何者錯誤？",
    "o": [
     "平地上每走大約100公尺或幾分鐘之後就必須停下來喘口氣，是屬於mMRC 3",
-    "肺功能post-bronchodilator FEV1：1.67 L，45%預測值，FEV1/FVC：65%，是屬於GOLD分期3",
+    "肺功能post-bronchodilator FEV₁：1.67 L，45%預測值，FEV₁/FVC：65%，是屬於GOLD分期3",
     "若出現下肢水腫，應考慮肺心症（cor pulmonale）",
     "復健運動會增加呼吸負擔，不宜進行"
    ],
@@ -130,7 +130,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt5'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "70歲男性，自18歲起長期抽菸一天1包，慢性咳嗽有痰約5年，肺功能FEV1：56%預測值，FEV1/FVC：65%，mMRC 2 ，過去一年曾因急性惡化住院1次，下列何者正確？",
+   "q": "70歲男性，自18歲起長期抽菸一天1包，慢性咳嗽有痰約5年，肺功能FEV₁：56%預測值，FEV₁/FVC：65%，mMRC 2，過去一年曾因急性惡化住院1次，下列何者正確？",
    "o": [
     "依2017年GOLD治療準則病人屬於GOLD 2 Group D",
     "可鼓勵病人做肺部運動復健",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt5'] = {
    "q": "下列關於非侵襲性正壓機械通氣（NIV）用於氣喘急性惡化之敘述，何者正確？",
    "o": [
     "已有非常充分的實證醫學證據證實其效果",
-    "使用BiPAP建議IPAP設定20 cm H2O以上，EPAP則設為5 cm H2O",
+    "使用BiPAP建議IPAP設定20 cm H₂O以上，EPAP則設為5 cm H₂O",
     "使用NIV可能減少吸氣時間（inspiratory time）而使得動態過度充氣（dynamic hyperinflation）更形惡化",
     "NIV可能造成低血壓、氣胸等副作用"
    ],
@@ -217,7 +217,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt5'] = {
     "使用呼吸輔助肌（accessory muscle）",
     "意識模糊",
     "PH≦7.35",
-    "PaCO2≧45 mm Hg"
+    "PaCO₂≧45 mm Hg"
    ],
    "a": 1,
    "exp": "✅ (B) 意識惡化是四項中最危急的徵象。若病人已無法保護氣道或配合通氣，應立即插管。\n❌ (A) 使用輔助肌表示呼吸功增加，意識及氣道保護能力良好時仍可試用非侵襲性通氣。\n❌ (C) pH≤7.35 提示酸血症，不能單憑此值決定立即插管。\n❌ (D) COPD 病人可能長期留有 CO₂，須合併 pH、意識及呼吸狀態判斷。\n📚 出處：[GOLD－COPD 急性惡化的侵襲性通氣適應症](https://goldcopd.org/wp-content/uploads/2025/12/GOLD-REPORT-2026-v1.3-8Dec2025_WMV.pdf#page=119)"
@@ -272,7 +272,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt5'] = {
    "o": [
     "潮氣容積5～8 mL/Kg",
     "呼吸次數15～20次/分",
-    "PEEP 0～5 cm H2O",
+    "PEEP 0～5 cm H₂O",
     "吸氣流速小於40 L/min，以減少氣道壓力"
    ],
    "a": 3,
@@ -314,7 +314,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt5'] = {
     "須輸血將血紅素維持到10g/L",
     "貧血病人除輸血外，需同時給予紅血球生成素（erythropoietin）",
     "病人若有凝血因子缺乏造成國際標準化比值（INR）不正常，儘管沒有出血也需要給新鮮冷凍血漿來校正",
-    "當血小板小於10,000/mm3 時，需預防性輸血小板避免出血"
+    "當血小板小於10,000/mm³ 時，需預防性輸血小板避免出血"
    ],
    "a": 3,
    "exp": "✅ (D) 成人消耗性血小板低下即使尚無大出血，血小板低於 10,000/mm³ 時，仍建議預防性輸注血小板。\n❌ (A) 10 g/L 僅等於 1 g/dL。無活動性出血等例外時，常用限制性紅血球輸注門檻約為 7 g/dL。\n❌ (B) 紅血球生成素無法迅速矯正急性貧血，敗血症不需常規併用。\n❌ (C) 無出血且未預定侵入性處置時，單憑 INR 異常通常不需輸血漿。\n📚 出處：[AABB／ICTMG 血小板輸注指引－成人消耗性血小板低下](https://pubmed.ncbi.nlm.nih.gov/40440268/)"
@@ -408,7 +408,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt5'] = {
    "o": [
     "評估項目包含呼吸、血液凝固、肝、腎、心血管及中樞神經六大項目",
     "SOFA score分數愈高，病人之存活機率愈高",
-    "呼吸項目以病患之呼吸速率是否大於每分鐘22次及PaO2 / FiO2 作為評估",
+    "呼吸項目以病患之呼吸速率是否大於每分鐘22次及PaO₂ / FiO₂ 作為評估",
     "心血管項目以病患之收縮壓 ≤ 100 mm Hg及是否需要升壓劑作為評估"
    ],
    "a": 0,
@@ -446,7 +446,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt5'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "75歲慢性阻塞性肺病的男性患者，因敗血症合併呼吸窘迫從他院轉入，途中使用BiPAP。轉入後病患意識不清，動脈血氧分析為pH：7.21，PaCO2：58 mm Hg，PaO2：59 mm Hg，SpO2：90%，HCO3-：23mEq/L。下列何者為適當處置？",
+   "q": "75歲慢性阻塞性肺病的男性患者，因敗血症合併呼吸窘迫從他院轉入，途中使用BiPAP。轉入後病患意識不清，動脈血氧分析為pH：7.21，PaCO₂：58 mm Hg，PaO₂：59 mm Hg，SpO₂：90%，HCO₃⁻：23mEq/L。下列何者為適當處置？",
    "o": [
     "增加氧氣濃度",
     "詢問病人是否對BiPAP感到不適",
@@ -671,7 +671,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt5'] = {
    "q": "在肺臟移植中，下列何者非器官捐贈者之必要條件？",
    "o": [
     "正常的胸部X光影像",
-    "FiO2 100%，PEEP 5 cmH2O條件下PaO2＞350 mm Hg",
+    "FiO₂ 100%，PEEP 5 cmH₂O條件下PaO₂＞350 mm Hg",
     "HLA（Human leucocyte antigen）人類白血球抗原符合",
     "沒有全身性或肺部感染"
    ],
@@ -728,7 +728,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt5'] = {
     "動脈靜脈型體外膜性氧合機（VA-ECMO）",
     "靜脈靜脈型體外膜性氧合機（VV-ECMO）",
     "同時裝置動脈靜脈型（VA-ECMO）和靜脈靜脈型體外膜性氧合機（VV-ECMO）",
-    "體外膜性二氧化碳移除機（extracorporeal carbon dioxide removal，ECCO2R）"
+    "體外膜性二氧化碳移除機（extracorporeal carbon dioxide removal，ECCO₂R）"
    ],
    "a": 1,
    "exp": "✅ (B) PaO₂/FiO₂＝50/1.0＝50 mm Hg，顯示嚴重低血氧，血壓仍穩定。若最佳化通氣後仍無法改善，可用 VV-ECMO 支持氣體交換。\n❌ (A) VA-ECMO 可額外提供循環支持，題中缺乏心臟泵血衰竭的證據。\n❌ (C) 單純嚴重肺衰竭通常由 VV 模式即可支持，無須同時裝置兩套系統。\n❌ (D) ECCO₂R 主要移除 CO₂，氧合能力不足以處理本例的重度低血氧。\n📚 出處：成人嚴重 ARDS 的體外支持模式選擇與氧合指標"
@@ -737,7 +737,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt5'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "一位使用呼吸器的病人，動脈血氣體分析顯示pH：7.55，PaCO2：25 mm Hg，HCO3-：20 mEq/L時，下列的判讀與處置，何者正確？",
+   "q": "一位使用呼吸器的病人，動脈血氣體分析顯示pH：7.55，PaCO₂：25 mm Hg，HCO₃⁻：20 mEq/L時，下列的判讀與處置，何者正確？",
    "o": [
     "病人處於呼吸性酸中毒狀態",
     "可以試著增加潮氣容積",
@@ -753,8 +753,8 @@ window.APP_EXAM_PAPERS['rt-108-1-rt5'] = {
    "type": "single",
    "q": "成人使用venoarterial extracorporeal life support（ECLS）後，下列敘述何者錯誤？",
    "o": [
-    "SaO2只需維持＞85%",
-    "SvO2只需維持70～80%",
+    "SaO₂只需維持＞85%",
+    "SvO₂只需維持70～80%",
     "適用於myocardial infarction之病患",
     "適用於cardiac surgery之病患"
    ],
@@ -808,7 +808,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt5'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "一位使用呼吸器病人抽測動脈血氣體分析數值如下：pH = 7.2，PaO2 = 120 mm Hg，PaCO2 = 60 mm Hg，下列處置何者最適當？",
+   "q": "一位使用呼吸器病人抽測動脈血氣體分析數值如下：pH = 7.2，PaO₂ = 120 mm Hg，PaCO₂ = 60 mm Hg，下列處置何者最適當？",
    "o": [
     "降低潮氣容積",
     "增加呼吸次數",
@@ -867,7 +867,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt5'] = {
    "q": "呼吸器相關肺炎（ventilator associated pneumonia，VAP）之病患，保護性套管刷洗（protected sheathbrushing，PSB）的使用，何者錯誤？",
    "o": [
     "不適用瀰漫性肺損傷（diffuse lung injury）",
-    "使用保護性套管刷洗的菌落＞103 CFU/mL才有意義",
+    "使用保護性套管刷洗的菌落＞10³ CFU/mL才有意義",
     "呼吸器相關肺炎病患之早期最常見的菌種為Pseudomonas aeruginosa",
     "呼吸器相關肺炎之定義為氣管內插管使用呼吸器2天後發生的肺炎"
    ],
@@ -920,9 +920,9 @@ window.APP_EXAM_PAPERS['rt-108-1-rt5'] = {
    "type": "single",
    "q": "當插管使用機械通氣的病人在加護病房嘗試脫離呼吸器時，下列何者最有可能脫離成功？",
    "o": [
-    "壓力支持模式將預設壓力下調5 cm H2O後，5分鐘後呼吸速率為35下，血壓180/100 mm Hg",
+    "壓力支持模式將預設壓力下調5 cm H₂O後，5分鐘後呼吸速率為35下，血壓180/100 mm Hg",
     "嘗試使用CPAP半小時後，心跳150下/分鐘，潮氣容積200 ml",
-    "壓力支持模式將壓力下調5 cm H2O後4小時，呼吸速率20～25下/分鐘，動脈氧氣飽和度98%",
+    "壓力支持模式將壓力下調5 cm H₂O後4小時，呼吸速率20～25下/分鐘，動脈氧氣飽和度98%",
     "嘗試使用CPAP半小時後，出現盜汗，動脈血氧飽和度從98%變成92%"
    ],
    "a": 2,

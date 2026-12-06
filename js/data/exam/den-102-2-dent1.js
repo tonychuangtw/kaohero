@@ -966,7 +966,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent1'] = {
    "o": [
     "ethanol",
     "lactate",
-    "CO2",
+    "CO₂",
     "ribose 5-phosphate"
    ],
    "a": 2,
@@ -978,10 +978,10 @@ window.APP_EXAM_PAPERS['den-102-2-dent1'] = {
    "type": "single",
    "q": "人體無法自行合成亞麻油酸（linoleate），是因為缺乏何種酵素？",
    "o": [
-    "△9 desaturase",
-    "△11 desaturase",
-    "△12 desaturase",
-    "△15 desaturase"
+    "△⁹ desaturase",
+    "△¹¹ desaturase",
+    "△¹² desaturase",
+    "△¹⁵ desaturase"
    ],
    "a": 2,
    "exp": "✅ (C) 哺乳類缺乏 Δ12 去飽和酶，無法在第 9 個碳之外再引入雙鍵，因此亞麻油酸必須由飲食攝取。\n❌ (A) Δ9 去飽和酶人體具備，可合成油酸。\n❌ (B) Δ11 去飽和酶不是關鍵酵素。\n❌ (D) Δ15 去飽和酶的缺乏影響的是 α 次亞麻油酸，但本題問的是亞麻油酸。\n📚 出處：Lehninger Principles of Biochemistry，脂肪酸合成章節"
@@ -1050,7 +1050,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent1'] = {
    "o": [
     "需要CTP synthetase參與",
     "UTP為反應之受質",
-    "在真核生物由glutamine提供NH2",
+    "在真核生物由glutamine提供NH₂",
     "需要tetrahydrofolate直接參與反應"
    ],
    "a": 3,
@@ -1077,9 +1077,9 @@ window.APP_EXAM_PAPERS['den-102-2-dent1'] = {
    "q": "胺基酸代謝中轉氨作用（transamination）之輔酶（coenzyme）為下列那一種維生素之活化型？",
    "o": [
     "維生素C",
-    "維生素B6",
+    "維生素B₆",
     "維生素A",
-    "維生素B2"
+    "維生素B₂"
    ],
    "a": 1,
    "exp": "✅ (B) 轉氨酶的輔酶是磷酸吡哆醛（PLP），也就是維生素 B6 的活化型。\n❌ (A) 維生素 C 是膠原羥化反應的輔因子。\n❌ (C) 維生素 A 與視覺及上皮分化有關。\n❌ (D) 維生素 B2 的活化型是 FAD 與 FMN。\n📚 出處：Lehninger Principles of Biochemistry，胺基酸代謝章節"

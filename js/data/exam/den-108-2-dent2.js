@@ -889,10 +889,10 @@ window.APP_EXAM_PAPERS['den-108-2-dent2'] = {
    "type": "single",
    "q": "細胞外的抗原（extracellular antigen）是經由下列何方式呈現給T細胞？",
    "o": [
-    "由 Class I MHC 分子呈現給 CD4+ T lymphocyte",
-    "由 Class I MHC 分子呈現給 CD8+ T lymphocyte",
-    "由 Class II MHC 分子呈現給 CD4+ T lymphocyte",
-    "由 Class II MHC 分子呈現給 CD8+ T lymphocyte"
+    "由 Class I MHC 分子呈現給 CD4⁺ T lymphocyte",
+    "由 Class I MHC 分子呈現給 CD8⁺ T lymphocyte",
+    "由 Class II MHC 分子呈現給 CD4⁺ T lymphocyte",
+    "由 Class II MHC 分子呈現給 CD8⁺ T lymphocyte"
    ],
    "a": 2,
    "exp": "✅ (C) 細胞外抗原被抗原呈現細胞吞噬後在囊泡中處理，與第二型 MHC 結合並呈現給 CD4 陽性的輔助型 T 細胞。\n❌ (A) 第一型 MHC 呈現的對象是 CD8 T 細胞，不是 CD4。\n❌ (B) 第一型 MHC 呈現的是「細胞內」合成的內生性抗原。\n❌ (D) 第二型 MHC 的辨識對象是 CD4 而非 CD8 T 細胞。\n📚 出處：Janeway's Immunobiology，抗原呈現章節"
@@ -931,10 +931,10 @@ window.APP_EXAM_PAPERS['den-108-2-dent2'] = {
    "type": "single",
    "q": "Aspirin可抑制下列何種prostanoids的形成，而預防增加血栓之形成？",
    "o": [
-    "PGI2",
-    "TXA2",
-    "PGD2",
-    "PGE2"
+    "PGI₂",
+    "TXA₂",
+    "PGD₂",
+    "PGE₂"
    ],
    "a": 1,
    "exp": "✅ (B) aspirin 不可逆抑制血小板的環氧合酶 1，阻斷血栓素 A2（TXA2）的生成，因而抑制血小板凝集與血管收縮。\n❌ (A) 前列環素（PGI2）由血管內皮產生，作用與 TXA2 相反（抑制凝集），不是要預防的對象。\n❌ (C) PGD2 主要由肥大細胞產生，與過敏反應有關。\n❌ (D) PGE2 主要參與發炎、發燒與疼痛。\n📚 出處：Katzung, Basic and Clinical Pharmacology，類花生酸章節"

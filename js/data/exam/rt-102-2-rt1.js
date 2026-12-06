@@ -392,7 +392,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt1'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "若一位病人在穩定情形下的二氧化碳生產量（CO2 production）為230 mL/min，動脈血液二氧化碳分壓（PaCO2）為40 mmHg，則其肺泡通氣量（alveolar ventilation）約為多少L/min：",
+   "q": "若一位病人在穩定情形下的二氧化碳生產量（CO₂ production）為230 mL/min，動脈血液二氧化碳分壓（PaCO₂）為40 mmHg，則其肺泡通氣量（alveolar ventilation）約為多少L/min：",
    "o": [
     "3",
     "4",
@@ -406,7 +406,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt1'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "在穩定情形下的動脈血液二氧化碳分壓（PaCO2）為50 mmHg，而吐氣末之二氧化碳分壓（end-tidal CO2，PETCO2）為40 mmHg，且呼出氣體的平均二氧化碳分壓（mean expired CO2pressure, PĒCO2）為30 mmHg，則其生理性無效腔占潮氣容積的比例為：",
+   "q": "在穩定情形下的動脈血液二氧化碳分壓（PaCO₂）為50 mmHg，而吐氣末之二氧化碳分壓（end-tidal CO₂，PETCO₂）為40 mmHg，且呼出氣體的平均二氧化碳分壓（mean expired CO₂ pressure, PĒCO₂）為30 mmHg，則其生理性無效腔占潮氣容積的比例為：",
    "o": [
     "20%",
     "40%",
@@ -475,10 +475,10 @@ window.APP_EXAM_PAPERS['rt-102-2-rt1'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "關於肺功能檢查FEV1之敘述，何者錯誤？",
+   "q": "關於肺功能檢查FEV₁之敘述，何者錯誤？",
    "o": [
     "為用力吐氣過程中第一秒所能吐出之肺容積",
-    "FEV1之可重複性比FEF25%-75%佳",
+    "FEV₁之可重複性比FEF25%-75%佳",
     "可用來正確分辨阻塞性與侷限性肺疾病",
     "為forced expiratory volume in 1 second之縮寫"
    ],
@@ -573,7 +573,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列何種情形會導致氧解離曲線（O2 dissociation curve）向左移？",
+   "q": "下列何種情形會導致氧解離曲線（O₂ dissociation curve）向左移？",
    "o": [
     "血紅素的親和力下降",
     "體溫上升",
@@ -600,7 +600,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt1'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "在血氧解離曲線圖上，臨床將血紅素達50%飽和度點稱為P50，下列對P50的敘述，何者正確？①臨床血中酸鹼度，體溫高低不會影響P50 ②當解離曲線向左移時，血紅素與氧氣親和力上升③當曲線向左移時，P50減少",
+   "q": "在血氧解離曲線圖上，臨床將血紅素達50%飽和度點稱為P₅₀，下列對P₅₀的敘述，何者正確？①臨床血中酸鹼度，體溫高低不會影響P₅₀ ②當解離曲線向左移時，血紅素與氧氣親和力上升③當曲線向左移時，P₅₀減少",
    "o": [
     "①②③",
     "僅①②",
@@ -614,12 +614,12 @@ window.APP_EXAM_PAPERS['rt-102-2-rt1'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "在計算肺內分流intrapulmonary shunting（ ）時要根據以下那個公式？（CcO2：肺微血管氧氣含量，CaO2：動脈血氧氣含量， ：混合靜脈血氧氣含量）",
+   "q": "在計算肺內分流intrapulmonary shunting（）時要根據以下那個公式？（CcO₂：肺微血管氧氣含量，CaO₂：動脈血氧氣含量，：混合靜脈血氧氣含量）",
    "o": [
-    "CcO2-CaO2／CcO2-",
-    "CaO2-CcO2／CaO2-",
-    "-CcO2／ -CaO2",
-    "CcO2-CaO2／CaO2-"
+    "CcO₂-CaO₂／CcO₂-",
+    "CaO₂-CcO₂／CaO₂-",
+    "-CcO₂／ -CaO₂",
+    "CcO₂-CaO₂／CaO₂-"
    ],
    "a": 0,
    "fig": "img/q/102100_306_11_44.webp"
@@ -630,9 +630,9 @@ window.APP_EXAM_PAPERS['rt-102-2-rt1'] = {
    "type": "single",
    "q": "下列氣體中，何者在血液裡與血紅素化學結合的親和力（affinity）最強？",
    "o": [
-    "O2",
+    "O₂",
     "CO",
-    "CO2",
+    "CO₂",
     "NO"
    ],
    "a": 1
@@ -641,7 +641,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt1'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下列何種狀況不會增加氧氣抽出率（O2 extraction ratio）？",
+   "q": "下列何種狀況不會增加氧氣抽出率（O₂ extraction ratio）？",
    "o": [
     "貧血",
     "心輸出量上升",
@@ -655,7 +655,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "有關通氣灌流比值（ventilation/perfusion, ）下降的敘述，下列何者正確？①此時部分肺部灌流區可能無通氣 ②此時肺泡氧氣分壓PO2會上升 ③此時肺泡二氧化碳分壓PCO2會上升",
+   "q": "有關通氣灌流比值（ventilation/perfusion,）下降的敘述，下列何者正確？①此時部分肺部灌流區可能無通氣 ②此時肺泡氧氣分壓PO₂會上升 ③此時肺泡二氧化碳分壓PCO₂會上升",
    "o": [
     "僅①②",
     "①②③",
@@ -670,7 +670,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "血管的阻力可由平均血壓除以心輸出量（cardiac output）來求出，肺部血管的阻力在下列何種狀況下會增加？①增加氧氣分壓PO2 ②增加二氧化碳分壓PCO2 ③增加pH值",
+   "q": "血管的阻力可由平均血壓除以心輸出量（cardiac output）來求出，肺部血管的阻力在下列何種狀況下會增加？①增加氧氣分壓PO₂ ②增加二氧化碳分壓PCO₂ ③增加pH值",
    "o": [
     "①②",
     "僅②",
@@ -796,8 +796,8 @@ window.APP_EXAM_PAPERS['rt-102-2-rt1'] = {
    "type": "single",
    "q": "腎臟在調節體內之酸鹼值的過程之敘述，下列何者錯誤？",
    "o": [
-    "以HPO42-結合氫離子從尿液排除",
-    "以NH3結合氫離子從尿液排除",
+    "以HPO₄²⁻結合氫離子從尿液排除",
+    "以NH₃結合氫離子從尿液排除",
     "從腎小管液中再吸收氯離子以交換排除氫離子",
     "某些腎小管可從腎小管液中再吸收氯離子以交換排除碳酸氫根離子"
    ],
@@ -826,7 +826,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt1'] = {
    "q": "閉氣潛水至2絕對大氣壓（atmosphere absolute, ATA）環境時，氣管內壓力約為：",
    "o": [
     "1 ATA",
-    "1 ATA＋30 cmH2O",
+    "1 ATA＋30 cmH₂O",
     "2 ATA",
     "3 ATA"
    ],
@@ -853,8 +853,8 @@ window.APP_EXAM_PAPERS['rt-102-2-rt1'] = {
    "type": "single",
    "q": "下列有關正常血漿與尿毒症血漿成分之比較，何者較為正確？",
    "o": [
-    "正常血漿[HCO3-]＞尿毒症血漿[HCO3-]",
-    "正常血漿[HCO3-]＜尿毒症血漿[HCO3-]",
+    "正常血漿[HCO₃⁻]＞尿毒症血漿[HCO₃⁻]",
+    "正常血漿[HCO₃⁻]＜尿毒症血漿[HCO₃⁻]",
     "正常血漿乳酸濃度＞尿毒症血漿乳酸濃度",
     "正常血漿乳酸濃度＜尿毒症血漿乳酸濃度"
    ],
@@ -1058,7 +1058,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt1'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "關於交感神經α1、α2接受體之敘述，何者正確？",
+   "q": "關於交感神經α₁、α₂接受體之敘述，何者正確？",
    "o": [
     "α 1位於突觸前，屬興奮作用，其阻斷劑會引起血壓上升",
     "α 1位於突觸後，屬興奮作用，其阻斷劑會引起血壓下降",

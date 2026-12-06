@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列何者用於緊急性高血壓（Hypertensive emergencies）及手術後高血壓（postoperative hypertension）之藥物為dopamine D1受體致效劑？",
+   "q": "下列何者用於緊急性高血壓（Hypertensive emergencies）及手術後高血壓（postoperative hypertension）之藥物為dopamine D₁受體致效劑？",
    "o": [
     "diazoxide",
     "fenoldopam",
@@ -345,7 +345,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph1'] = {
    "o": [
     "與Quinidine併用有增加Torsade de Pointes等心室心律過快之危險",
     "與Corticosteroid併用使血鉀降低作用增強",
-    "可增加鋰（Li+）之排出而減少鋰鹽之毒性",
+    "可增加鋰（Li⁺）之排出而減少鋰鹽之毒性",
     "會增加Digoxin毒性"
    ],
    "a": 2,
@@ -383,12 +383,12 @@ window.APP_EXAM_PAPERS['pha-106-1-ph1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "β1選擇性致效劑較非選擇性β致效劑不易產生反射性心跳過速，原因為何？",
+   "q": "β₁選擇性致效劑較非選擇性β致效劑不易產生反射性心跳過速，原因為何？",
    "o": [
     "非選擇性β致效劑能抑制迷走神經的傳導",
     "非選擇性β致效劑能直接收縮血管",
-    "β1選擇性致效劑不作用在心肌",
-    "β1選擇性致效劑不活化舒張血管的β2受體"
+    "β₁選擇性致效劑不作用在心肌",
+    "β₁選擇性致效劑不活化舒張血管的β₂受體"
    ],
    "a": 3,
    "exp": "✅ (D) 非選擇性 β 促效劑會活化血管的 β2 受體造成舒張與血壓下降，反射性引起心搏過速；β1 選擇性藥物不活化 β2，故較少此反射。\n❌ (A) 它們不直接抑制迷走神經傳導。\n❌ (B) β 促效劑是舒張而非收縮血管。\n❌ (C) β1 選擇性藥物正是作用於心肌。\n📚 出處：Katzung, Adrenoceptor Agonists"
@@ -526,7 +526,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph1'] = {
    "q": "下列何者對於開發治療癲癇（Epilepsy）藥物的策略而言，是錯誤的？",
    "o": [
     "阻斷麩胺酸（Glutamate）受體（Receptor）",
-    "抑制丘腦（Thalamic）的T-型鈣離子管道（Ca2+ channel）",
+    "抑制丘腦（Thalamic）的T-型鈣離子管道（Ca²⁺ channel）",
     "減少興奮性麩胺酸（Glutamate）的神經傳遞作用",
     "增加GABA的代謝"
    ],
@@ -641,10 +641,10 @@ window.APP_EXAM_PAPERS['pha-106-1-ph1'] = {
    "type": "single",
    "q": "下列何者為全身麻醉劑isoflurane的代謝物？",
    "o": [
-    "CH3CH2COOH",
-    "CHCl2COOH",
-    "CF3COOH",
-    "HOCH2COOH"
+    "CH₃CH₂COOH",
+    "CHCl₂COOH",
+    "CF₃COOH",
+    "HOCH₂COOH"
    ],
    "a": 2,
    "exp": "✅ (C) isoflurane 少量經 CYP2E1 代謝，主要產物為三氟乙酸（CF₃COOH），與偶發的肝損傷有關。\n❌ (A) 丙酸不是其代謝物。\n❌ (B) 二氯乙酸不是含氟麻醉劑的代謝產物。\n❌ (D) 羥乙酸與其無關。\n📚 出處：Katzung, General Anesthetics"
@@ -870,7 +870,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph1'] = {
    "q": "下列有關esmolol之敘述，何者錯誤？",
    "o": [
     "結構之骨架為aryloxypropanolamine",
-    "選擇性作用於β1受體",
+    "選擇性作用於β₁受體",
     "屬於長效性作用藥物",
     "適用於上心室心搏過速（supraventricular tachycardia）之患者"
    ],
@@ -941,10 +941,10 @@ window.APP_EXAM_PAPERS['pha-106-1-ph1'] = {
    "type": "single",
    "q": "為增加下圖化合物的抗精神病活性，第二位置處加入下列何種取代基最適合？",
    "o": [
-    "CH3",
-    "CF3",
-    "OCH3",
-    "NHCH3"
+    "CH₃",
+    "CF₃",
+    "OCH₃",
+    "NHCH₃"
    ],
    "a": 1,
    "exp": "✅ (B) phenothiazine 的 2 位取代基以吸電子能力強的三氟甲基（CF₃）活性最高，如 fluphenazine、trifluoperazine。\n❌ (A) 甲基為推電子基，活性不佳。\n❌ (C) 甲氧基（如 methotrimeprazine）活性弱於 CF₃。\n❌ (D) 甲胺基不是有效的 2 位取代基。\n📚 出處：Foye's Principles of Medicinal Chemistry—Antipsychotics"
@@ -1053,10 +1053,10 @@ window.APP_EXAM_PAPERS['pha-106-1-ph1'] = {
    "type": "single",
    "q": "下列有關放射碘之敘述，何者錯誤？",
    "o": [
-    "131I半衰期為60天",
-    "125I可藉由電子補獲（electronic capture）衰變為125Te",
-    "131I與 125I衰變時皆會產生γ射線",
-    "131I可治療甲狀腺癌"
+    "¹³¹I半衰期為60天",
+    "¹²⁵I可藉由電子補獲（electronic capture）衰變為¹²⁵Te",
+    "¹³¹I與 ¹²⁵I衰變時皆會產生γ射線",
+    "¹³¹I可治療甲狀腺癌"
    ],
    "a": 0,
    "exp": "✅ (A) 本題選錯誤者。¹³¹I 的半衰期約 8 天，不是 60 天（60 天是 ¹²⁵I 的半衰期）。\n❌ (B) ¹²⁵I 經電子捕獲衰變為 ¹²⁵Te。\n❌ (C) 兩者衰變過程皆伴隨 γ 射線。\n❌ (D) ¹³¹I 用於甲狀腺亢進與甲狀腺癌的治療。\n📚 出處：放射性藥品學"

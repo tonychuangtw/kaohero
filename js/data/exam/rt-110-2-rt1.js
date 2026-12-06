@@ -355,12 +355,12 @@ window.APP_EXAM_PAPERS['rt-110-2-rt1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "在正常情況下，下列何者與吐氣末二氧化碳分壓（end-tidal CO2）最接近？",
+   "q": "在正常情況下，下列何者與吐氣末二氧化碳分壓（end-tidal CO₂）最接近？",
    "o": [
-    "動脈血二氧化碳分壓（PaCO2）",
-    "肺泡二氧化碳分壓（PACO2）",
-    "吐氣混合二氧化碳平均分壓（PĒCO2）",
-    "靜脈血二氧化碳分壓（P CO2）"
+    "動脈血二氧化碳分壓（PaCO₂）",
+    "肺泡二氧化碳分壓（PACO₂）",
+    "吐氣混合二氧化碳平均分壓（PĒCO₂）",
+    "靜脈血二氧化碳分壓（P CO₂）"
    ],
    "a": 1,
    "exp": "✅ (B) 正常呼氣時，最先排出的是傳導氣道的氣體，末段排出的主要是肺泡氣，因此吐氣末二氧化碳分壓最接近肺泡值。\n❌ (A) 動脈值也很接近，但正常時通常略高於吐氣末值。\n❌ (C) 混合呼出氣包含低二氧化碳的無效腔氣體，平均分壓較低。\n❌ (D) 混合靜脈血帶回組織產生的二氧化碳，分壓通常較高。\n📚 出處：呼吸生理－呼氣二氧化碳曲線與無效腔"
@@ -385,9 +385,9 @@ window.APP_EXAM_PAPERS['rt-110-2-rt1'] = {
    "q": "有關呼吸交換比（respiratory exchange ratio）成為0.7的敘述，下列何者正確？",
    "o": [
     "肺泡容積縮小",
-    "肺泡內氮氣（N2）濃渡下降",
+    "肺泡內氮氣（N₂）濃渡下降",
     "肺泡內氣體總壓力下降",
-    "結果導致PaCO2上升"
+    "結果導致PaCO₂上升"
    ],
    "a": 0,
    "exp": "✅ (A) 呼吸交換比＝排出CO₂量／攝取O₂量。比值0.7表示肺泡每失去100 mL氧氣，只獲得約70 mL二氧化碳，未補入新氣體前，容積有淨減少趨勢。\n❌ (B) 氮氣量近乎不變，總氣量減少時其所占比例反而上升。\n❌ (C) 氣道開放時，肺泡總壓會與大氣壓趨於平衡。\n❌ (D) 動脈CO₂分壓取決於CO₂產生量與肺泡通氣量，單憑交換比無法推定上升。\n📚 出處：呼吸生理－呼吸交換比與肺泡氣體收支"
@@ -480,12 +480,12 @@ window.APP_EXAM_PAPERS['rt-110-2-rt1'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "血液氣體分析值的pH、PCO 、HCO -，何者非以電極直接測定？2 3",
+   "q": "血液氣體分析值的pH、PCO₂、HCO₃⁻，何者非以電極直接測定？",
    "o": [
-    "僅HCO -",
-    "僅PCO2",
-    "pH與PCO2",
-    "PCO 與HCO -2 3"
+    "僅HCO₃⁻",
+    "僅PCO₂",
+    "pH與PCO₂",
+    "PCO₂與HCO₃⁻"
    ],
    "a": 0,
    "fig": "img/q/110100_313_11_34.webp"
@@ -508,7 +508,7 @@ window.APP_EXAM_PAPERS['rt-110-2-rt1'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "若潮氣容積600 mL，無效腔（dead space）容積100 mL，每分鐘呼吸次數10下，二氧化碳產生量約200mL/min，則肺泡內二氧化碳分壓（PACO2）約為多少mm Hg？",
+   "q": "若潮氣容積600 mL，無效腔（dead space）容積100 mL，每分鐘呼吸次數10下，二氧化碳產生量約200mL/min，則肺泡內二氧化碳分壓（PACO₂）約為多少mm Hg？",
    "o": [
     "24.81",
     "34.52",
@@ -592,7 +592,7 @@ window.APP_EXAM_PAPERS['rt-110-2-rt1'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "為確保第一秒用力吐氣容積（forced expiratory volume, FEV1）測量的正確性，應重複測量至少幾次？",
+   "q": "為確保第一秒用力吐氣容積（forced expiratory volume, FEV₁）測量的正確性，應重複測量至少幾次？",
    "o": [
     "2",
     "3",
@@ -634,7 +634,7 @@ window.APP_EXAM_PAPERS['rt-110-2-rt1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "病人在呼吸空氣時，所測之動脈血氣體分析如下：pH＝7.32，PaO2＝80 mm Hg，PaCO2＝30 mm Hg，則其P（A-a）O2約為多少mm Hg？",
+   "q": "病人在呼吸空氣時，所測之動脈血氣體分析如下：pH＝7.32，PaO₂＝80 mm Hg，PaCO₂＝30 mm Hg，則其P（A-a）O₂約為多少mm Hg？",
    "o": [
     "10",
     "25",
@@ -648,7 +648,7 @@ window.APP_EXAM_PAPERS['rt-110-2-rt1'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "ABG檢驗值中，SaO2為跟血紅素結合之O2（Hb-O2），其在 arterial O2 content 的比例為多少%？",
+   "q": "ABG檢驗值中，SaO₂為跟血紅素結合之O₂（Hb-O₂），其在 arterial O₂ content 的比例為多少%？",
    "o": [
     "2",
     "98",
@@ -704,7 +704,7 @@ window.APP_EXAM_PAPERS['rt-110-2-rt1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "29週早產男嬰出生數小時後，出現鼻翼煽動（nasal flaring）、吐氣時呻吟聲（expiratory grunting）、肋間凹陷（intercostal retraction），使用FiO2 60%的氧氣罩治療，動脈血氣體分析如下：pH=7.26，PaO2=40 mmHg，PaCO2=50 mm Hg。此時除了使用機械通氣幫助呼吸外，最好的治療為何？",
+   "q": "29週早產男嬰出生數小時後，出現鼻翼煽動（nasal flaring）、吐氣時呻吟聲（expiratory grunting）、肋間凹陷（intercostal retraction），使用FiO₂ 60%的氧氣罩治療，動脈血氣體分析如下：pH=7.26，PaO₂=40 mmHg，PaCO₂=50 mm Hg。此時除了使用機械通氣幫助呼吸外，最好的治療為何？",
    "o": [
     "醣皮質類固醇（glucocorticosteroid）",
     "抗生素",
@@ -818,8 +818,8 @@ window.APP_EXAM_PAPERS['rt-110-2-rt1'] = {
    "type": "single",
    "q": "假設在水下10公尺（33英尺）呼吸一般空氣，且潮氣容積及每分鐘通氣量不變時，下列有關體內氣體變化之敘述，何者錯誤？",
    "o": [
-    "血中氧氣含量（O2 content）增加",
-    "肺泡二氧化碳分壓（PACO2）增加",
+    "血中氧氣含量（O₂ content）增加",
+    "肺泡二氧化碳分壓（PACO₂）增加",
     "體液中氮氣溶解量增加一倍",
     "體液中氣體分壓總和增加"
    ],
@@ -872,7 +872,7 @@ window.APP_EXAM_PAPERS['rt-110-2-rt1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "在急性呼吸性酸中毒時，動脈二氧化碳分壓PaCO 每上升10 mm Hg，[HCO -]會變動多少？2 3",
+   "q": "在急性呼吸性酸中毒時，動脈二氧化碳分壓PaCO₂每上升10 mm Hg，[HCO₃⁻]會變動多少？",
    "o": [
     "上升1 mEq/L",
     "上升5 mEq/L",
@@ -900,7 +900,7 @@ window.APP_EXAM_PAPERS['rt-110-2-rt1'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "當腎小球濾過率（glomerular filtration rate）下降至20 mL/min/1.73 m2以下時，病人身體理學檢查的典型表現，除下肢水腫外，最可能是下列何者？",
+   "q": "當腎小球濾過率（glomerular filtration rate）下降至20 mL/min/1.73 m²以下時，病人身體理學檢查的典型表現，除下肢水腫外，最可能是下列何者？",
    "o": [
     "血壓低，呼吸次數增加",
     "血壓高，呼吸次數降低",
@@ -961,7 +961,7 @@ window.APP_EXAM_PAPERS['rt-110-2-rt1'] = {
     "midodrine為一口服之inactive prodrug，須被轉換為有效成分desglymidodrine",
     "midodrine會引發心搏減慢作用",
     "midodrine會產生血壓上升",
-    "midodrine和其代謝物desglymidodrine均為α1 agonist"
+    "midodrine和其代謝物desglymidodrine均為α₁ agonist"
    ],
    "a": 3,
    "exp": "✅ (D) Midodrine是前驅藥，主要由活性代謝物desglymidodrine刺激周邊α₁受體。把母藥與代謝物都列為活性致效劑有誤。\n❌ (A) 口服後經去甘胺酸作用形成活性代謝物，敘述正確。\n❌ (B) 血壓上升可經壓力感受器反射使心率減慢。\n❌ (C) 周邊動脈及靜脈收縮，可使站立時的血壓上升。\n📚 出處：自主神經藥理學－Midodrine與周邊α₁受體作用"
@@ -989,7 +989,7 @@ window.APP_EXAM_PAPERS['rt-110-2-rt1'] = {
     "類固醇會增加β receptor在細胞膜上的表現",
     "類固醇會增加β receptor的high-affinity binding state",
     "類固醇會抑制發炎物質的釋放和作用",
-    "類固醇會增加PLA2，cytokines，PAF的表現，強化氣管擴張的效益"
+    "類固醇會增加PLA₂，cytokines，PAF的表現，強化氣管擴張的效益"
    ],
    "a": 3,
    "exp": "✅ (D) 糖皮質類固醇抑制磷脂酶A₂相關發炎途徑，也降低多種細胞激素與血小板活化因子的生成或作用。選項將抗發炎作用方向顛倒。\n❌ (A) 糖皮質類固醇可增加細胞表面β₂受體的表現。\n❌ (B) 可改善β₂受體與訊號蛋白的耦合，維持對致效劑的高親和力反應。\n❌ (C) 抑制發炎介質的產生、釋放與作用是其治療氣喘的重要機轉。\n📚 出處：呼吸藥理學－糖皮質類固醇與β₂受體反應性"

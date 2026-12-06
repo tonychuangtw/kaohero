@@ -611,7 +611,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "o": [
     "劑量反應假設具有閾值存在",
     "使用斜率因子進行風險計算",
-    "量化結果一般與10-6比較，以判定風險是否可接受",
+    "量化結果一般與10⁻⁶比較，以判定風險是否可接受",
     "不適合進行不確定性分析"
    ],
    "a": 0,
@@ -819,10 +819,10 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "type": "single",
    "q": "活化下列何種自主神經傳遞物質作用的受體，通常會抑制 adenylyl cyclase 的活性？",
    "o": [
-    "muscarinic M2 cholinoceptor",
-    "muscarinic M3 cholinoceptor",
+    "muscarinic M₂ cholinoceptor",
+    "muscarinic M₃ cholinoceptor",
     "β1 adrenoceptor",
-    "β3 adrenoceptor"
+    "β₃ adrenoceptor"
    ],
    "a": 0,
    "exp": "✅ (A) 蕈毒鹼 M2 受體（主要在心臟）與 Gi 蛋白偶聯，活化後「抑制」腺苷酸環化酶使 cAMP 下降，同時經 βγ 次單元開啟鉀通道——這就是迷走神經減慢心跳的分子機轉。\n❌ (B) M3 受體與 Gq 偶聯，活化磷脂酶 C 產生 IP3 與二醯甘油。\n❌ (C) β1 受體與 Gs 偶聯，「活化」腺苷酸環化酶而增加 cAMP。\n❌ (D) β3 受體同樣與 Gs 偶聯（作用於脂肪分解與膀胱逼尿肌鬆弛）。\n📚 出處：Katzung Basic & Clinical Pharmacology, 15th ed., Ch. Introduction to Autonomic Pharmacology。"
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "下列藥物何者為PGI2致效劑，可用於治療肺高壓（pulmonary hypertension）？",
+   "q": "下列藥物何者為PGI₂致效劑，可用於治療肺高壓（pulmonary hypertension）？",
    "o": [
     "treprostinil",
     "alprostadil",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物是作用於dopaminergic D2 receptor用於治療帕金森氏症（Parkinsonism）？",
+   "q": "下列何種藥物是作用於dopaminergic D₂ receptor用於治療帕金森氏症（Parkinsonism）？",
    "o": [
     "pramipexole",
     "bromocriptine",
@@ -892,7 +892,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
     "口服 ferrous fumarate",
     "注射 iron dextran",
     "注射 deferoxamine",
-    "補充維生素B12及葉酸（folic acid）"
+    "補充維生素B₁₂及葉酸（folic acid）"
    ],
    "a": 2,
    "exp": "✅ (C) deferoxamine 是「鐵螫合劑」——它把體內過多的鐵螫合後排出，用於急性鐵中毒與地中海貧血的鐵過載；給貧血病人用它只會讓造血原料更少，完全無助於改善貧血。\n❌ (A) 口服富馬酸亞鐵是缺鐵性貧血的第一線補充劑。\n❌ (B) 注射型鐵劑用於無法口服吸收或需求量大者（如透析病人）。\n❌ (D) 補充維生素 B12 與葉酸可治療巨球性貧血。\n📚 出處：Katzung Basic & Clinical Pharmacology, 15th ed., Ch. Agents Used in Cytopenias／Heavy Metal Intoxication & Chelators。"
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "病人做化療（chemotherapy）或手術後所引起的噁心、嘔吐症狀，可以預先使用下列何種藥物來緩解，其作 用機轉是透過拮抗neurokinin（NK1）的受體？",
+   "q": "病人做化療（chemotherapy）或手術後所引起的噁心、嘔吐症狀，可以預先使用下列何種藥物來緩解，其作 用機轉是透過拮抗neurokinin（NK₁）的受體？",
    "o": [
     "riociguat",
     "fasudil",
@@ -1016,7 +1016,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "q": "關於levetiracetam為部分癲癇發作（partial seizure）治療藥物，下列敘述何者錯誤？",
    "o": [
     "可經由口服給藥",
-    "選擇性的結合突觸小泡蛋白SV2A",
+    "選擇性的結合突觸小泡蛋白SV₂A",
     "影響神經傳遞物質如glutamate和GABA的釋放",
     "主要經由肝臟代謝"
    ],
@@ -1041,7 +1041,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下列何種思覺失調症（schizophrenia）的治療藥物，與serotonin (5-HT2) receptor有高的親和力，較不會引 起錐體外症候群（extrapyramidal symptoms），但有QT延長（QT prolongation）的風險？",
+   "q": "下列何種思覺失調症（schizophrenia）的治療藥物，與serotonin (5-HT₂) receptor有高的親和力，較不會引 起錐體外症候群（extrapyramidal symptoms），但有QT延長（QT prolongation）的風險？",
    "o": [
     "ziprasidone",
     "clozapine",
@@ -1055,7 +1055,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可用於治療放射性銫（radioactive cesium，137Cs）污染或鉈鹽（thallium salts）中毒？",
+   "q": "下列何者可用於治療放射性銫（radioactive cesium，¹³⁷Cs）污染或鉈鹽（thallium salts）中毒？",
    "o": [
     "EDTA",
     "unithiol",
@@ -1409,9 +1409,9 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "q": "50歲男性，患胃炎且常嘔吐，亦有記憶衰退及虛談（confabulation），病理解剖發現腦部乳頭體 （mamillary bodies）及第三及第四腦室壁出血及壞死，其腦部病變與下列何種維生素（vitamin）缺乏有 關？",
    "o": [
     "A",
-    "B1",
-    "B6",
-    "B12"
+    "B₁",
+    "B₆",
+    "B₁₂"
    ],
    "a": 1,
    "exp": "✅ (B) 長期嘔吐、進食不良造成硫胺（維生素 B1）缺乏，引起韋尼克-柯沙可夫症候群；病理上正是乳頭體與第三、第四腦室周圍出血與壞死，臨床表現為眼球運動障礙、共濟失調、意識混亂，慢性期則出現記憶缺損與虛談。\n❌ (A) 維生素 A 缺乏造成夜盲與角膜乾燥軟化。\n❌ (C) 維生素 B6 缺乏造成周邊神經病變與抽搐（如服用 isoniazid 時），不侵犯乳頭體。\n❌ (D) 維生素 B12 缺乏造成脊髓後索與側索的亞急性合併退化及巨球性貧血。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch. The Central Nervous System（Wernicke encephalopathy）；Harrison's Principles of Internal Medicine, 21st ed.。"

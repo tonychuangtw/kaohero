@@ -587,7 +587,7 @@ window.APP_EXAM_PAPERS['den-106-2-dent4'] = {
     "chloride在CSF裡面濃度較serum為高",
     "osmolarity在CSF裡面濃度較serum為高",
     "sodium在CSF裡面濃度較 serum為低",
-    "β -transferrin在CSF裡面濃度較serum為低"
+    "β₂-transferrin在CSF裡面濃度較serum為低"
    ],
    "a": 0,
    "exp": "✅ (A) 腦脊髓液的氯離子濃度（約 120 至 130 mEq/L）高於血清，這是脈絡叢主動分泌的結果，也是實驗室鑑別漏液是否為腦脊髓液的參考之一。\n❌ (B) 兩者的滲透壓幾乎相同（等張）。\n❌ (C) 鈉離子濃度兩者相近，腦脊髓液並不明顯偏低。\n❌ (D) β-transferrin 只存在於腦脊髓液中，濃度遠「高於」血清，正是鑑別漏液的專一標記。\n📚 出處：Peterson's Contemporary Oral and Maxillofacial Surgery，顏面外傷章節"

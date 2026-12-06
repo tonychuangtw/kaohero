@@ -360,7 +360,7 @@ window.APP_EXAM_PAPERS['pt-111-1-pt1'] = {
     "高原環境使通氣量（ventilation）明顯減少",
     "血液中的二氧化碳濃度下降，血液pH值升高，導致呼吸性鹼中毒",
     "高原環境使最大攝氧量明顯增加",
-    "高原環境造成之血液酸鹼值變化，因腎臟排出碳酸氫根離子（HCO -）得以緩衝"
+    "高原環境造成之血液酸鹼值變化，因腎臟排出碳酸氫根離子（HCO₃⁻）得以緩衝"
    ],
    "a": 1,
    "exp": "✅ (B) 高原低氧使換氣過度，CO2排出增加致血中CO2下降、pH上升，形成呼吸性鹼中毒。\n❌ (A) 低氧刺激周邊化學受器，換氣量反而明顯增加。\n❌ (C) 動脈氧分壓下降，最大攝氧量會下降而非增加。\n❌ (D) 鹼中毒時腎臟是排出碳酸氫根以代償，但題目問急性生理反應，鹼中毒本身敘述才正確。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》高原生理與酸鹼平衡章節"
@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['pt-111-1-pt1'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "林先生做身體檢查，從血液中測得下列數值：[HCO -]＝20 mEq/L；PCO ＝30 mmHg；pH＝7.4。他最可能發3 2生什麼問題才導致如此數值？",
+   "q": "林先生做身體檢查，從血液中測得下列數值：[HCO₃⁻]＝20 mEq/L；PCO₂＝30 mmHg；pH＝7.4。他最可能發生什麼問題才導致如此數值？",
    "o": [
     "代謝性酸中毒（metabolic acidosis）及呼吸性鹼中毒（respiratory alkalosis）",
     "代謝性鹼中毒（metabolic alkalosis）及呼吸性酸中毒（respiratory acidosis）",

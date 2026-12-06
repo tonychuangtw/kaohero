@@ -346,7 +346,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt6'] = {
     "Tyrosine hydrolysis 陰性",
     "Oxidase 陰性",
     "Ornithine decarboxylase 陰性",
-    "H2S 陰性"
+    "H₂S 陰性"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：Citrobacter freundii 與 Morganella morganii 均屬腸內菌科（Enterobacteriaceae），此科共同特徵為氧化酶（oxidase）陰性，可與氧化酶陽性的非發酵菌區別。\n❌ (A) Morganella morganii 具 tyrosine hydrolysis 陽性（可用於與 Proteus 區別），故非共同陰性。\n❌ (C) Citrobacter freundii 之 ornithine decarboxylase 為陽性（部分菌株），並非兩者共同陰性。\n❌ (D) Citrobacter freundii 為 H2S 陽性（可產生少量 H2S），不是兩菌共同陰性。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology；臨床微生物學「Enterobacteriaceae 生化鑑定表」。"
@@ -374,7 +374,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt6'] = {
     "氧化酶（oxidase）",
     "觸酶（catalase）",
     "尿素酶（urease）",
-    "硫化氫（H2S）"
+    "硫化氫（H₂S）"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：Helicobacter pylori 具強力 urease（尿素酶），可迅速分解尿素為氨，是快速尿素酶試驗的基礎；而 H. fennelliae 與 H. cinaedi 尿素酶陰性，可資區別。\n❌ (A) 多數 Helicobacter 菌種（含 H. fennelliae、H. cinaedi）氧化酶皆為陽性，無法區別。\n❌ (B) 三者觸酶皆陽性，無法區別。\n❌ (D) H2S 並非 Helicobacter 鑑定之主要區分試驗，且無法有效區分 H. pylori。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology「Helicobacter」章節；臨床微生物學「Helicobacter pylori urease 快速試驗」。"
@@ -512,7 +512,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt6'] = {
    "q": "下列何種生化反應可以區分Escherichia coli與Salmonella spp.？",
    "o": [
     "urease",
-    "H2S",
+    "H₂S",
     "oxidase",
     "motility"
    ],

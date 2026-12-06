@@ -922,7 +922,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt5'] = {
     "是一種連續恆溫（isothermal）的核酸擴增技術",
     "必須使用到三種酵素，包含reverse transcriptase、RNase H與T7 RNA polymerase",
     "必須使用到去氧核糖核苷酸（deoxynucleotide triphosphate, dNTP）與核苷酸（nucleotide triphosphate, NTP）",
-    "可用於DNA或RNA的放大及偵測，大約2小時可將目標擴增107倍"
+    "可用於DNA或RNA的放大及偵測，大約2小時可將目標擴增10⁷倍"
    ],
    "a": 3,
    "exp": "✅ (D) NASBA 為 RNA 標的之恆溫擴增技術，主要用於 RNA 放大與偵測，不適用於 DNA 放大，故敘述最不適當。\n❌ (A) NASBA 屬連續恆溫核酸擴增技術，正確。\n❌ (B) 需用反轉錄酶、RNase H 與 T7 RNA 聚合酶三種酵素，正確。\n❌ (C) 反應中同時需要 dNTP 與 NTP 參與，正確。\n📚 出處：分子診斷學核酸擴增技術章節（NASBA 恆溫擴增原理與酵素組成）"
@@ -1029,7 +1029,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt5'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "關於 UGT1A1基因變異[(TA)7TAA]，下列敘述何者最不適當？",
+   "q": "關於 UGT1A1基因變異[(TA)₇TAA]，下列敘述何者最不適當？",
    "o": [
     "使得UGT1A1酵素活性降低",
     "此基因變異發生於UGT1A1基因的啟動子區域",

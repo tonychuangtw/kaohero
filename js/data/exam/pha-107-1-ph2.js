@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph2'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "有一Ka＝10-5的酸性指示劑，其未解離型（HIn）為紅色，而解離型為黃色，當溶液之pH＝8時，呈現何種顏色？",
+   "q": "有一Ka＝10⁻⁵的酸性指示劑，其未解離型（HIn）為紅色，而解離型為黃色，當溶液之pH＝8時，呈現何種顏色？",
    "o": [
     "黃色",
     "無色",
@@ -91,7 +91,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph2'] = {
    "type": "single",
    "q": "下列何者的自旋量子數（spin quantum number）為1/2？",
    "o": [
-    "1H",
+    "¹H",
     "12C",
     "14N",
     "16O"
@@ -135,7 +135,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph2'] = {
    "type": "single",
    "q": "有關普朗克常數（Planck's constant, h）之敘述，下列何者正確？",
    "o": [
-    "h＝6.62 × 1027 erg‧s-1",
+    "h＝6.62 × 10²⁷ erg‧s⁻¹",
     "隨波長而改變",
     "與輻射（radiation）光子能量關係式為E = hv",
     "與波長及頻率之關係式為h = vλ"
@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "依下列反應式：5Na2C2O4 + 2KMnO4 + 8H2SO4→2MnSO4 + 5Na2SO4 + K2SO4 + 10CO2 + 8H2O，若0.134 g Na2C2O4（分子量 134）於分析中需消耗 20 mL KMnO4 試劑，則此KMnO4 試劑之當量濃度為何？",
+   "q": "依下列反應式：5Na₂C₂O₄ + 2KMnO₄ + 8H₂SO₄→2MnSO₄ + 5Na₂SO₄ + K₂SO₄ + 10CO₂ + 8H₂O，若0.134 g Na₂C₂O₄（分子量 134）於分析中需消耗 20 mL KMnO₄ 試劑，則此KMnO₄ 試劑之當量濃度為何？",
    "o": [
     "0.02 N",
     "0.05 N",
@@ -292,7 +292,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph2'] = {
     "維生素A",
     "維生素D",
     "維生素E",
-    "維生素B1"
+    "維生素B₁"
    ],
    "a": 0,
    "exp": "✅ (A) 中華藥典的維生素 A 含量測定中，以鈀為催化劑進行催化性氫化以區別並校正干擾成分。\n❌ (B) 維生素 D 採層析法測定。\n❌ (C) 維生素 E 以氣相層析或滴定法測定。\n❌ (D) 維生素 B1 以螢光法（硫色素法）測定。\n📚 出處：中華藥典第七版—維生素 A 含量測定法"
@@ -416,9 +416,9 @@ window.APP_EXAM_PAPERS['pha-107-1-ph2'] = {
    "type": "single",
    "q": "下列那個苯環上取代基團屬助色團（auxochrome）？",
    "o": [
-    "-CO2C2H5",
+    "-CO₂C₂H₅",
     "-CHO",
-    "-CO2H",
+    "-CO₂H",
     "-OH"
    ],
    "a": 3,
@@ -428,9 +428,9 @@ window.APP_EXAM_PAPERS['pha-107-1-ph2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "有關procaine [H2N-C6H4-COOCH2CH2N(C2H5)2] 之吸光敘述，下列何者錯誤？",
+   "q": "有關procaine [H₂N-C₆H₄-COOCH₂CH₂N(C₂H₅)₂] 之吸光敘述，下列何者錯誤？",
    "o": [
-    "胺基（NH2）為發色團（chromophore）",
+    "胺基（NH₂）為發色團（chromophore）",
     "溶於0.1M HCl之εmax小於溶於0.1 M NaOH之εmax",
     "溶於0.1M HCl之λmax小於溶於0.1 M NaOH之λmax",
     "εmax主要與π→π*電子遷移有關"
@@ -442,7 +442,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph2'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列苯環上取代基那些會有增強螢光效果？①OH ②NH2 ③NH3+ ④COOH ⑤NO2 ⑥NHMe ⑦Br",
+   "q": "下列苯環上取代基那些會有增強螢光效果？①OH ②NH₂ ③NH₃⁺ ④COOH ⑤NO₂ ⑥NHMe ⑦Br",
    "o": [
     "①④⑥",
     "①②⑥",
@@ -501,7 +501,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph2'] = {
    "q": "下列有關層析分離技術之敘述，何者錯誤？",
    "o": [
     "K' 為capacity factor，一般為1～10較適當",
-    "α為selectivity factor，可定義為K2'/ K1'",
+    "α為selectivity factor，可定義為K₂'/ K₁'",
     "Rs為resolution解析度，Rs＝1.0表示完全分離",
     "N表示理論板數"
    ],
@@ -554,12 +554,12 @@ window.APP_EXAM_PAPERS['pha-107-1-ph2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "以高效液相層析法分析生物檢體中的乳酸（CH3CH(OH)COOH）濃度時，下列何種化合物為最適當之內部標準品？",
+   "q": "以高效液相層析法分析生物檢體中的乳酸（CH₃CH(OH)COOH）濃度時，下列何種化合物為最適當之內部標準品？",
    "o": [
-    "丙醛（C2H5CHO）",
-    "丙酸（C2H5COOH）",
-    "丁酸（C3H7COOH）",
-    "甲基乙二醛（CH3COCHO）"
+    "丙醛（C₂H₅CHO）",
+    "丙酸（C₂H₅COOH）",
+    "丁酸（C₃H₇COOH）",
+    "甲基乙二醛（CH₃COCHO）"
    ],
    "a": 1,
    "exp": "✅ (B) 丙酸與乳酸同為短鏈羧酸、性質與滯留行為相近，且不存在於檢體中，是理想的內部標準品。\n❌ (A) 丙醛的官能基與化學性質差異大。\n❌ (C) 丁酸雖為羧酸但碳鏈較長，滯留差距較大，本題以丙酸為最適當。\n❌ (D) 甲基乙二醛為二羰基化合物，性質不同且反應性高。\n📚 出處：Skoog, Quantitative Chromatography"
@@ -778,7 +778,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph2'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Ginsenoside Rg1之苷元，其四個羥基分別在第幾個碳位？",
+   "q": "Ginsenoside Rg₁之苷元，其四個羥基分別在第幾個碳位？",
    "o": [
     "2－9－12－18",
     "3－6－12－18",
@@ -952,7 +952,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph2'] = {
     "主架構含18個碳原子",
     "podophyllotoxin是一種lignan",
     "僅存於木本植物",
-    "係由兩個phenylpropene衍生物於C3 side chain之β-carbon聚合而得"
+    "係由兩個phenylpropene衍生物於C₃ side chain之β-carbon聚合而得"
    ],
    "a": 2,
    "exp": "✅ (C) 本題選錯誤者。木脂體廣泛分布於草本與木本植物（如亞麻、芝麻、五味子），不限於木本。\n❌ (A) 由兩個 C6-C3 單位組成，共 18 個碳。\n❌ (B) podophyllotoxin 是典型的木脂體。\n❌ (D) 由兩分子苯丙烯衍生物在側鏈 β 碳處鍵結而成。\n📚 出處：Trease and Evans' Pharmacognosy—Lignans"

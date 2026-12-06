@@ -959,7 +959,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet4'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列何者非造成此capnography圖形趨勢的原因？（X軸為時間，Y軸為PCO2量）",
+   "q": "下列何者非造成此capnography圖形趨勢的原因？（X軸為時間，Y軸為PCO₂量）",
    "o": [
     "麻醉過深",
     "組織灌流不足",

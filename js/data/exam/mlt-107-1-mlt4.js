@@ -277,7 +277,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt4'] = {
    "q": "惡性貧血（pernicious anemia）病患的抗內因性因子抗體（anti-intrinsic factor）主要抑制下列何種維生素的吸收？",
    "o": [
     "維生素A",
-    "維生素B12",
+    "維生素B₁₂",
     "維生素C",
     "維生素D"
    ],

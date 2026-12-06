@@ -320,7 +320,7 @@ window.APP_EXAM_PAPERS['rad-115-2-rad2'] = {
     "壓克力",
     "鋁",
     "銅",
-    "錫192 11"
+    "錫"
    ],
    "a": 3,
    "exp": "✅ (D) 經典電子濾片實驗比較相同面密度的材料時，錫（原子序 50）能有效減少到達皮膚的污染電子，表面劑量最低。\n❌ (A) 壓克力托盤本身可產生次級電子，使表面劑量增加。\n❌ (B) 鋁的原子序為 13，在此比較下，降低表面劑量的效果不及錫。\n❌ (C) 銅的原子序為 29，也能減少電子污染，但未達錫的效果。\n📚 出處：[Khan《The Physics of Radiation Therapy》第 13 章，Skin Dose 與電子濾片](https://medicalphys.wordpress.com/wp-content/uploads/2010/12/faiz-khans-02.pdf#page=127)"

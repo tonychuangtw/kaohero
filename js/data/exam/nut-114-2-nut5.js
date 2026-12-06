@@ -259,8 +259,8 @@ window.APP_EXAM_PAPERS['nut-114-2-nut5'] = {
    "type": "single",
    "q": "關於Histidine loading test係用以評估下列何種維生素之狀況？",
    "o": [
-    "Vitamin B 6",
-    "Vitamin B 12",
+    "Vitamin B₆",
+    "Vitamin B₁₂",
     "Folacin",
     "Biotin"
    ],
@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['nut-114-2-nut5'] = {
    "type": "single",
    "q": "Beriberi與下列何種營養素缺乏有關？",
    "o": [
-    "Vitamin B 1",
+    "Vitamin B₁",
     "Vitamin B 2",
     "Vitamin B 3",
     "Vitamin B 12"
@@ -537,10 +537,10 @@ window.APP_EXAM_PAPERS['nut-114-2-nut5'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "依據民國102～105年國民營養健康狀況變遷調查調查結果顯示，以血清濃度判別兩性19歲以上者之維生素A、D、E、B 6、B 12與葉酸缺乏盛行率，下列敘述何者正確？",
+   "q": "依據民國102～105年國民營養健康狀況變遷調查調查結果顯示，以血清濃度判別兩性19歲以上者之維生素A、D、E、B₆、B₁₂與葉酸缺乏盛行率，下列敘述何者正確？",
    "o": [
-    "六項維生素缺乏盛行率以維生素B 12最高",
-    "葉酸缺乏盛行率高於維生素B 6",
+    "六項維生素缺乏盛行率以維生素B₁₂最高",
+    "葉酸缺乏盛行率高於維生素B₆",
     "三項脂溶性維生素缺乏盛行率以維生素E最高",
     "維生素A缺乏盛行率高於維生素D"
    ],

@@ -49,7 +49,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med4'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "1歲8 個月大的男童發燒、嘔吐和嗜睡3天住到病房，身體診察時發現皮膚出現出血點和紫斑現象如圖所示，血液檢 查發現：血紅素為9.5gm/dL、血比容為28.5%、白血球為14000/mm3，以中性球占85%、其中不成熟白血球有 20%、血小板為34000/mm3，發炎指數CRP: 20 mg/dL；詢問病史發現家中沒人有相同症狀且並無旅遊史，下列那 一項是最可能的診斷？",
+   "q": "1歲8 個月大的男童發燒、嘔吐和嗜睡3天住到病房，身體診察時發現皮膚出現出血點和紫斑現象如圖所示，血液檢 查發現：血紅素為9.5gm/dL、血比容為28.5%、白血球為14000/mm³，以中性球占85%、其中不成熟白血球有 20%、血小板為34000/mm³，發炎指數CRP: 20 mg/dL；詢問病史發現家中沒人有相同症狀且並無旅遊史，下列那 一項是最可能的診斷？",
    "o": [
     "過敏性紫斑症",
     "特發性血小板低下紫斑症",
@@ -134,7 +134,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med4'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "6週大之嬰兒，媽媽主訴昨天開始發燒，活力變差，剛剛突然發生抽搐，持續5分鐘，住院醫師認為病嬰疑似感染腦膜炎，進行 脊椎穿刺檢查，脊髓液呈現leukocytes: 5000/mm3，protein: 300 mg/dL，glucose: 20 mg/dL。最可能的診斷是？",
+   "q": "6週大之嬰兒，媽媽主訴昨天開始發燒，活力變差，剛剛突然發生抽搐，持續5分鐘，住院醫師認為病嬰疑似感染腦膜炎，進行 脊椎穿刺檢查，脊髓液呈現leukocytes: 5000/mm³，protein: 300 mg/dL，glucose: 20 mg/dL。最可能的診斷是？",
    "o": [
     "細菌性腦膜炎",
     "病毒性腦膜炎",
@@ -346,9 +346,9 @@ window.APP_EXAM_PAPERS['doc-105-2-med4'] = {
    "type": "single",
    "q": "10 歲大的女孩，診斷為急性白血病的同時被檢查出有t(15,17)之染色體轉位。下列何者是最可能的診斷？",
    "o": [
-    "AML M7 type",
+    "AML M₇ type",
     "early pre-B ALL",
-    "AML M3 type",
+    "AML M₃ type",
     "mature B-cell ALL"
    ],
    "a": 2,
@@ -358,7 +358,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med4'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "15歲女病患，有家族性易出血現象，她易流鼻血、月經量多、貧血。血液檢驗結果顯示：bleeding time超過30分鐘，PT 10 秒 （control 11秒），aPTT 48秒（control 30秒），Hb 5.0g/dL， platelet count 480×103/mm3。最可能的診斷為：",
+   "q": "15歲女病患，有家族性易出血現象，她易流鼻血、月經量多、貧血。血液檢驗結果顯示：bleeding time超過30分鐘，PT 10 秒 （control 11秒），aPTT 48秒（control 30秒），Hb 5.0g/dL， platelet count 480×10³/mm³。最可能的診斷為：",
    "o": [
     "hemophilia A",
     "hemophilia B",
@@ -472,7 +472,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med4'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "承上題，抽血檢查結果[Na+]136 mmol/L；[K+]4.2 mmol/L，請算出男嬰接下來24小時最適合的水分總需要量？",
+   "q": "承上題，抽血檢查結果[Na⁺]136 mmol/L；[K⁺]4.2 mmol/L，請算出男嬰接下來24小時最適合的水分總需要量？",
    "o": [
     "前2個小時先給200 mL生理食鹽水，後24小時再給1600 mL輸液",
     "前2個小時先給200 mL生理食鹽水，後24小時再給1000 mL輸液",
@@ -1102,7 +1102,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med4'] = {
     "可能是過敏反應，首要評估有無呼吸道的問題",
     "可給予抗組織胺（antihistamine）注射",
     "可考慮給予口服類固醇",
-    "H2接受器抑制劑（H2 receptor blocker），如ranitidine是沒有治療效果"
+    "H₂接受器抑制劑（H₂ receptor blocker），如ranitidine是沒有治療效果"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤：H2 受體阻斷劑（ranitidine、famotidine）在急性蕁麻疹「確實有輔助效果」——皮膚血管上約有 15% 的組織胺受體屬 H2 型，與 H1 抗組織胺併用可提高療效。\n❌ (A) 正確：食物引起的急性過敏反應，首要評估氣道是否受影響（喉頭水腫）。\n❌ (B) 正確：注射抗組織胺可快速緩解。\n❌ (C) 正確：嚴重或廣泛的急性蕁麻疹可短期給予口服類固醇。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Allergies, Anaphylaxis（Urticaria treatment）。",

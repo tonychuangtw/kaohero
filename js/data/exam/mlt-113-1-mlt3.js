@@ -163,7 +163,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt3'] = {
    "q": "使用 urease 檢測尿素（urea）濃度，下列敘述何者錯誤？",
    "o": [
     "urease 酵素的系統分類屬於水解酶類（hydrolases）",
-    "可搭配 urease/glutamine synthetase/pyruvate oxidase，偵測H2O2變化",
+    "可搭配 urease/glutamine synthetase/pyruvate oxidase，偵測H₂O₂變化",
     "可搭配離子選擇性電極，偵測銨離子生成速率",
     "可搭配 glutamate dehydrogenase，偵測 NADH 增加速率"
    ],
@@ -191,7 +191,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt3'] = {
    "q": "下列何種血漿蛋白在急性期反應（acute phase response）的濃度會上升，且時間點最慢？",
    "o": [
     "C-反應蛋白（CRP）",
-    "抗胰蛋白酶（α1-antitrypsin）",
+    "抗胰蛋白酶（α₁-antitrypsin）",
     "纖維蛋白原（fibrinogen）",
     "運鐵蛋白（transferrin）"
    ],
@@ -316,8 +316,8 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt3'] = {
    "type": "single",
    "q": "當pH遠低於pI時，胺基酸的官能基主要呈現下列何種解離型態？",
    "o": [
-    "-NH 及 -COO-",
-    "-NH2 及 -COOH",
+    "-NH₂ 及 -COO⁻",
+    "-NH₂ 及 -COOH",
     "-NH + 及 -COOH",
     "-NH + 及 -COO-"
    ],
@@ -711,7 +711,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt3'] = {
     "O2上升， CO2下降，pH下降",
     "pO2上升，pCO2上升，pH上升p p",
     "O2下降， CO2下降，pH上升",
-    "pO2下降，pCO2上升，pH下降"
+    "pO₂下降，pCO₂上升，pH下降"
    ],
    "a": 3,
    "exp": "✅ (D) 密封血液檢體置室溫過久，血球持續耗氧使 pO2 下降，CO2 由代謝產生累積使 pCO2 上升，同時乳酸與 CO2 增加使 pH 下降。\n❌ (A) pO2 不會上升，且 pH 下降方向正確但 pCO2 不應下降。\n❌ (B) pO2 與 pH 變化方向均錯誤。\n❌ (C) pH 上升與實際相反，pCO2 亦應上升。\n📚 出處：Tietz 臨床化學「血液氣體檢體採集與儲存干擾」"
@@ -725,7 +725,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt3'] = {
     "oxidized LDL",
     "ALT",
     "myeloperoxidase（MPO）",
-    "Lp-PLA2"
+    "Lp-PLA₂"
    ],
    "a": 1,
    "exp": "✅ (B) ALT 為肝細胞損傷指標，與急性冠狀動脈症候群無關；ACS 相關標誌包括心肌 troponin、CK-MB、MPO 等。\n❌ (A) oxidized LDL 反映動脈粥狀硬化氧化壓力，與 ACS 風險相關。\n❌ (C) MPO 由嗜中性球釋放，與斑塊不穩定及 ACS 相關。\n❌ (D) Lp-PLA2 為血管發炎標誌，與 ACS 風險相關。\n📚 出處：Tietz 臨床化學「心血管疾病風險與急性冠心症生物標誌」"
@@ -806,10 +806,10 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt3'] = {
    "type": "single",
    "q": "血液中何種氣體可用於檢測重症慢性肝病病人？",
    "o": [
-    "氧（O2）",
-    "氮（N2）",
-    "氨（NH3）",
-    "二氧化碳（CO2）"
+    "氧（O₂）",
+    "氮（N₂）",
+    "氨（NH₃）",
+    "二氧化碳（CO₂）"
    ],
    "a": 2,
    "exp": "✅ (C) 慢性肝病病人肝臟尿素循環功能下降，血氨無法有效代謝而上升，血氨測定可評估肝性腦病變與重症肝病嚴重度。\n❌ (A) 動脈血氧用於評估呼吸功能，非肝病特異指標。\n❌ (B) 氮氣為惰性氣體，臨床不作為肝病檢測。\n❌ (D) CO2 主要反映酸鹼與呼吸狀態，非肝病指標。\n📚 出處：Tietz 臨床化學「肝功能試驗：血氨與肝性腦病變」"
@@ -906,7 +906,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt3'] = {
    "o": [
     "無法當作女性的腫瘤標誌",
     "對於攝護腺癌的診斷率較prostatic acid phosphatase（PAP）為差",
-    "在血液循環中大部分會與α1-antichymotrypsin結合",
+    "在血液循環中大部分會與α₁-antichymotrypsin結合",
     "具有蛋白水解酶活性"
    ],
    "a": 1,
@@ -972,7 +972,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt3'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "維生素B1可以下列何種酵素分析檢測？",
+   "q": "維生素B₁可以下列何種酵素分析檢測？",
    "o": [
     "transketolase",
     "FAD synthetase",

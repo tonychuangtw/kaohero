@@ -162,7 +162,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt3'] = {
    "q": "下列有關輔酶（Coenzyme）的敘述，何者正確？",
    "o": [
     "全酶（Holoenzyme）是指不含輔酶的酵素",
-    "生物素（Biotin）參與CO2的轉移",
+    "生物素（Biotin）參與CO₂的轉移",
     "輔酶A（Coenzyme A）參與甲基（Methyl groups）轉移",
     "輔酶均為金屬離子"
    ],
@@ -247,7 +247,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt3'] = {
    "o": [
     "維生素K",
     "維生素D",
-    "維生素B12",
+    "維生素B₁₂",
     "維生素A"
    ],
    "a": 0,
@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt3'] = {
    "type": "single",
    "q": "下列何種血清蛋白質在急性反應不會上升？",
    "o": [
-    "α1-Acid glycoprotein",
+    "α₁-Acid glycoprotein",
     "Albumin",
     "Serum amyloid A",
     "C-reactive protein"
@@ -470,9 +470,9 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt3'] = {
    "q": "下列何者不是以Uricase methods檢測Uric acid的產物？",
    "o": [
     "Allantoin",
-    "H2O2",
-    "H2O",
-    "CO2"
+    "H₂O₂",
+    "H₂O",
+    "CO₂"
    ],
    "a": 2,
    "exp": "✅ (C) Uricase 催化 uric acid + O₂ + H₂O 生成 allantoin + H₂O₂ + CO₂，H₂O 為反應物（被消耗）而非產物。\n❌ (A) Allantoin 是 uricase 反應的產物之一。\n❌ (B) H₂O₂ 是產物，可再以 peroxidase 偶聯呈色定量。\n❌ (D) CO₂ 是反應產物之一。\n📚 出處：臨床生化學「尿酸測定：uricase 法」章節"
@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt3'] = {
    "type": "single",
    "q": "有關α-Hydroxybutyrate之敘述，下列何者錯誤？",
    "o": [
-    "比Lactate多一個-CH3",
+    "比Lactate多一個-CH₃",
     "可被LDH氧化成α-Ketobutyrate",
     "LDH的M subunit比H subunit對α-Hydroxybutyrate有較高親和力",
     "在所有LDH同功酶中LDH-1對α-Hydroxybutyrate的作用最好"
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt3'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "葡萄糖六磷酸脫氫酶Glucose-6-phosphate dehydrogenase可將NADP+ 轉變為NADPH ，因此屬於：",
+   "q": "葡萄糖六磷酸脫氫酶Glucose-6-phosphate dehydrogenase可將NADP⁺ 轉變為NADPH，因此屬於：",
    "o": [
     "氧化還原酶（Oxidoreductase）",
     "轉移酶（Transferase）",
@@ -763,10 +763,10 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt3'] = {
    "type": "single",
    "q": "酵素的單位有二種，即International unit（U）及Katal（kat），他們之間的關係為1U相當於多少kat？",
    "o": [
-    "1.67×10-8",
-    "1.67×10-9",
-    "1.67×10-10",
-    "1.67×10-11"
+    "1.67×10⁻⁸",
+    "1.67×10⁻⁹",
+    "1.67×10⁻¹⁰",
+    "1.67×10⁻¹¹"
    ],
    "a": 0,
    "exp": "✅ (A) 1 U 定義為每分鐘催化 1 μmol 受質；1 kat 定義為每秒催化 1 mol 受質。1 U = 1 μmol/min = 10^-6 mol / 60 s ≈ 1.67×10^-8 mol/s = 1.67×10^-8 kat。\n❌ (B) 1.67×10^-9 相差一個數量級，推算錯誤。\n❌ (C) 1.67×10^-10 數量級不符。\n❌ (D) 1.67×10^-11 數量級不符。\n📚 出處：臨床生化學「酵素活性單位」章節，U 與 katal 之換算"
@@ -985,11 +985,11 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt3'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "有關使用血液PCO2的選擇性離子電極（ISE）之測定步驟或原理，下列何者錯誤？",
+   "q": "有關使用血液PCO₂的選擇性離子電極（ISE）之測定步驟或原理，下列何者錯誤？",
    "o": [
-    "檢體酸化處理，使所有不同型式之CO2轉成氣態CO2",
-    "CO2氣體經由半通透性膜（Semipermeable membrane）擴散入電極液",
-    "CO 轉變成碳酸並解離成H+及HCO -2 3",
+    "檢體酸化處理，使所有不同型式之CO₂轉成氣態CO₂",
+    "CO₂氣體經由半通透性膜（Semipermeable membrane）擴散入電極液",
+    "CO₂轉變成碳酸並解離成H⁺及HCO₃⁻",
     "所量測之指標為pH值之改變"
    ],
    "a": 0,
@@ -1055,7 +1055,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt3'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "維生素B12是人體重要的輔酶之一，其環狀結構有下列何種元素結合？",
+   "q": "維生素B₁₂是人體重要的輔酶之一，其環狀結構有下列何種元素結合？",
    "o": [
     "鉻",
     "鈷",
@@ -1113,10 +1113,10 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt3'] = {
    "type": "single",
    "q": "進行氣體分析時，血液除了避免與空氣接觸外，應避免置於室溫過久而產生下列何種影響？",
    "o": [
-    "pH值上升，PCO2上升",
-    "pH值下降，PCO2上升",
-    "pH值上升，PCO2下降",
-    "pH值下降，PCO2下降"
+    "pH值上升，PCO₂上升",
+    "pH值下降，PCO₂上升",
+    "pH值上升，PCO₂下降",
+    "pH值下降，PCO₂下降"
    ],
    "a": 1,
    "exp": "✅ (B) 血液置室溫過久，細胞持續代謝產生 CO2 與乳酸，使 PCO2 上升、pH 下降，故選 B。\n❌ (A) pH 因酸累積而下降，非上升。\n❌ (C) pH 下降而非上升，且 PCO2 上升。\n❌ (D) PCO2 因代謝產生而上升，不是下降。\n📚 出處：臨床生化學「血液氣體檢體處理與儲存」章節"

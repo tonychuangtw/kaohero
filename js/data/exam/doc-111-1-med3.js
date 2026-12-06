@@ -150,7 +150,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med3'] = {
     "心房顫動為女性多於男性",
     "心房顫動風險因子（risk factor）包括甲狀腺亢進、高血壓、糖尿病及肥胖等",
     "心房顫動可能會造成心衰竭",
-    "心房顫動之缺血性中風風險評估可用 CHA2DS2-VASc score"
+    "心房顫動之缺血性中風風險評估可用 CHA₂DS₂-VASc score"
    ],
    "a": 0,
    "exp": "✅ (A) 錯誤：心房顫動的發生率是「男性高於女性」（女性因平均壽命較長，絕對人數可能接近，但年齡校正後仍是男性較高）。\n❌ (B) 正確：甲狀腺亢進、高血壓、糖尿病、肥胖與睡眠呼吸中止都是危險因子。\n❌ (C) 正確：心房收縮功能喪失與快速心室率可誘發心搏過速性心肌病與心衰竭。\n❌ (D) 正確：中風風險分層採用該評分系統。\n📚 出處：歐洲心臟學會《心房顫動診療指引》2020。"
@@ -259,7 +259,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med3'] = {
    "type": "single",
    "q": "關於胃酸的分泌，下列何者錯誤？",
    "o": [
-    "主管胃酸分泌之parietal cells其細胞膜上分泌胃酸的主要幫浦為H+/K+- ATPase",
+    "主管胃酸分泌之parietal cells其細胞膜上分泌胃酸的主要幫浦為H⁺/K⁺- ATPase",
     "parietal cells 因靠離子濃度差異進行胃酸分泌，因此其中粒腺體（mitochondria）之數目很少",
     "parietal cells之胃酸分泌受到胃泌素受體（gastrin receptor）、乙醯膽鹼受體（acetylcholine receptor）以及組 織胺受體（histamine receptor）所調控",
     "parietal cell之尖端細胞膜（apical membrane）型態會因在休息狀態（resting）或受刺激狀態（stimulated）有 所改變"
@@ -415,7 +415,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med3'] = {
    "q": "在皮質集尿管（cortical collecting duct）有三種上皮細胞，下列敘述何者正確？",
    "o": [
     "主細胞（principal cells）是負責鉀離子的再吸收細胞",
-    "作用在主細胞（principal cells）包括：醛固酮，K+-sparing利尿劑及醛固酮拮抗劑",
+    "作用在主細胞（principal cells）包括：醛固酮，K⁺-sparing利尿劑及醛固酮拮抗劑",
     "A型間細胞（type A intercalated cells）控制酸的再吸收與重碳酸根分泌",
     "B型間細胞（type B intercalated cells）控制酸的分泌與重碳酸根再吸收"
    ],
@@ -557,7 +557,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med3'] = {
     "上腔靜脈症候群（superior vena cava syndrome）",
     "同側肺門淋巴結轉移（ipsilateral hilar lymph node metastasis）",
     "穩定性心絞痛（stable angina pectoris）",
-    "肺功能檢查FEV1大於1公升"
+    "肺功能檢查FEV₁大於1公升"
    ],
    "a": 0,
    "exp": "✅ (A) 上腔靜脈症候群：代表腫瘤已侵犯縱膈大血管（屬 T4 或廣泛縱膈侵犯），無法達到完整切除，是根治性手術的禁忌。\n❌ (B) 同側肺門淋巴結轉移：屬 N1，仍在可手術範圍內。\n❌ (C) 穩定型心絞痛：屬可評估與控制的手術風險，不是絕對禁忌。\n❌ (D) 第一秒用力呼氣量大於 1 公升：一般認為是可承受肺葉切除的下限之一，不構成禁忌。\n📚 出處：美國國家癌症資訊網非小細胞肺癌指引；美國胸腔醫師學會肺癌手術評估指引。"
@@ -596,10 +596,10 @@ window.APP_EXAM_PAPERS['doc-111-1-med3'] = {
    "type": "single",
    "q": "下列那一種人類的hemoglobin在胎兒10～11週時，是主要的hemoglobin？",
    "o": [
-    "Hb Portland（ζ2γ2）",
-    "Hb Gower I（ζ2ε2）",
-    "Hb Gower II（α2ε2）",
-    "HbF（α2γ2）"
+    "Hb Portland（ζ₂γ₂）",
+    "Hb Gower I（ζ₂ε₂）",
+    "Hb Gower II（α₂ε₂）",
+    "HbF（α₂γ₂）"
    ],
    "a": 3,
    "exp": "✅ (D) 胎兒血紅素：胚胎期（前八週）以 Gower 與 Portland 為主，約第八至十週起由胎兒血紅素取而代之並成為整個胎兒期的主要血紅素，出生後才逐漸被成人血紅素取代。\n❌ (A) 波特蘭血紅素：屬胚胎期血紅素，第十週時已大幅減少。\n❌ (B) Gower I：最早期的胚胎血紅素。\n❌ (C) Gower II：同屬胚胎期，第十週前後已被取代。\n📚 出處：Harrison《Principles of Internal Medicine》第 21 版，血紅素基因與發育章。"
@@ -678,7 +678,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med3'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "70歲男性病人因運動時呼吸困難前來就診，其肺功能檢查顯示：TLC為70%預測值，FEV1為65%預測值， FEV1/FVC 78%，DLco為55%預測值，最有可能的診斷為何？",
+   "q": "70歲男性病人因運動時呼吸困難前來就診，其肺功能檢查顯示：TLC為70%預測值，FEV₁為65%預測值， FEV₁/FVC 78%，DLco為55%預測值，最有可能的診斷為何？",
    "o": [
     "胸廓畸形",
     "右側氣胸",
@@ -725,7 +725,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med3'] = {
     "血壓60/40 mmHg",
     "昏迷指數3分",
     "每20分鐘需要抽痰一次",
-    "PaCO2 70 mmHg"
+    "PaCO₂ 70 mmHg"
    ],
    "a": 3,
    "exp": "✅ (D) 二氧化碳分壓 70 毫米汞柱（不是禁忌）：高碳酸血症性呼吸衰竭（如慢性阻塞性肺病急性惡化）正是非侵襲性正壓通氣的最佳適應症，實證明確可降低插管率與死亡率。\n❌ (A) 是禁忌：血行動力學不穩定（休克）者不適用。\n❌ (B) 是禁忌：昏迷指數 3 分無法保護呼吸道，有吸入風險。\n❌ (C) 是禁忌：分泌物過多無法自清者，面罩通氣會妨礙抽痰並增加吸入風險。\n📚 出處：歐洲呼吸學會／美國胸腔學會非侵襲性通氣臨床指引。"
@@ -804,7 +804,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med3'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "一位42歲有白斑的女性到門診就醫，主訴這半年來感覺疲倦、怕冷、變胖、抽筋。抽血檢查發現free T4為0.4 ng/dL（正常參考值為0.6～1.75 ng/dL），TSH為25 μIU/mL（正常參考值為0.1～4.5 μIU/mL），有關其病因的 鑑別診斷，下列何種診療最不需要？",
+   "q": "一位42歲有白斑的女性到門診就醫，主訴這半年來感覺疲倦、怕冷、變胖、抽筋。抽血檢查發現free T₄為0.4 ng/dL（正常參考值為0.6～1.75 ng/dL），TSH為25 μIU/mL（正常參考值為0.1～4.5 μIU/mL），有關其病因的 鑑別診斷，下列何種診療最不需要？",
    "o": [
     "甲狀腺觸診和詢問甲狀腺疾病相關家族史",
     "甲狀腺超音波檢查",
@@ -1101,9 +1101,9 @@ window.APP_EXAM_PAPERS['doc-111-1-med3'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "42歲男性患有鼻咽癌且正接受放射治療，近數日食慾不振且全身倦怠，抽血檢查Ca++ 16.0 mg/dL，Albumin 2.9 g/dL。下列敘述何者最不適當？",
+   "q": "42歲男性患有鼻咽癌且正接受放射治療，近數日食慾不振且全身倦怠，抽血檢查Ca⁺⁺ 16.0 mg/dL，Albumin 2.9 g/dL。下列敘述何者最不適當？",
    "o": [
-    "校正後Ca++應為16.88 mg/dL",
+    "校正後Ca⁺⁺應為16.88 mg/dL",
     "心電圖可能出現QT段縮短",
     "血液透析對於高血鈣治療效果有限",
     "calcitonin的治療效果比bisphosphonates快"

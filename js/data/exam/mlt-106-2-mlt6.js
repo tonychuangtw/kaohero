@@ -456,7 +456,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt6'] = {
    "q": "下列何種試驗可以用來區分Salmonella Typhi與Proteus vulgaris？",
    "o": [
     "ornithine decarboxylase",
-    "H S",
+    "H₂S",
     "motility",
     "phenylalanine deaminase"
    ],
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt6'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列何種微生物同時具有水解尿素（urea）、在TSI培養基產生hydrogen sulfide（H S）以及對Simmon’scitrate（檸檬酸）有陽性反應？",
+   "q": "下列何種微生物同時具有水解尿素（urea）、在TSI培養基產生hydrogen sulfide（H₂S）以及對Simmon’scitrate（檸檬酸）有陽性反應？",
    "o": [
     "腸炎沙門氏桿菌（Salmonella enteritidis）",
     "產酸克雷伯氏桿菌（Klebsiella oxytoca）",
@@ -861,10 +861,10 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt6'] = {
    "type": "single",
    "q": "在厭氧菌的抗生素藥敏試驗中，微量培養液稀釋法（broth microdilution method）需要接種多少的菌量？",
    "o": [
-    "5 × 104 CFU/ml",
-    "5 × 105 CFU/ml",
-    "1 × 106 CFU/ml",
-    "1 × 107 CFU/ml"
+    "5 × 10⁴ CFU/ml",
+    "5 × 10⁵ CFU/ml",
+    "1 × 10⁶ CFU/ml",
+    "1 × 10⁷ CFU/ml"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：厭氧菌 broth microdilution 藥敏試驗的標準接種菌量為 1 × 10^6 CFU/ml，以確保結果可重複性。\n❌ (A) 5 × 10^4 CFU/ml 菌量過低，不適用。\n❌ (B) 5 × 10^5 CFU/ml 為一般需氧菌藥敏標準，非厭氧菌。\n❌ (D) 1 × 10^7 CFU/ml 菌量過高，會影響判讀。\n📚 出處：CLSI M11 指引；臨床微生物學課本「厭氧菌藥敏試驗接種菌量」。"

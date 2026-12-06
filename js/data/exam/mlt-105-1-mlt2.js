@@ -66,7 +66,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
     "Hb H",
     "Hb S",
     "Hb F",
-    "Hb A2"
+    "Hb A₂"
    ],
    "a": 3,
    "exp": "✅ (D) 在 pH 8.4 醋酸纖維素電泳中，蛋白質帶負電並向陽極移動，帶正電較多者較靠近陰極。Hb A2（α2δ2）在此條件下電荷最偏正電性，遷移最慢，故最靠近陰極。\n❌ (A) Hb H（β4）帶負電多，遷移最快，最靠近陽極。\n❌ (B) Hb S 因 β 鏈第 6 位 glutamic acid 被 valine 取代，電荷較 Hb A 偏正，遷移比 Hb A 慢，但比 Hb A2 快。\n❌ (C) Hb F（α2γ2）遷移位置介於 Hb A 與 Hb S 之間，較 Hb A2 靠近陽極。\n📚 出處：Harmening, Clinical Hematology 血紅素電泳章節；pH 8.4 醋酸纖維素電泳遷移順序（陽極至陰極：H > A > F > S > A2 > C）。"
@@ -103,11 +103,11 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列何種情況會造成 hemoglobin oxygen dissociation curve之P50上升？",
+   "q": "下列何種情況會造成 hemoglobin oxygen dissociation curve之P₅₀上升？",
    "o": [
-    "H+濃度下降",
+    "H⁺濃度下降",
     "2,3-DPG濃度下降",
-    "CO2濃度下降",
+    "CO₂濃度下降",
     "出現Hb S"
    ],
    "a": 3,
@@ -215,11 +215,11 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "當維生素B12缺乏時，下列何種同位素可用以區別其缺乏原因是吸收障礙或長期吃素？",
+   "q": "當維生素B₁₂缺乏時，下列何種同位素可用以區別其缺乏原因是吸收障礙或長期吃素？",
    "o": [
-    "51Cr",
-    "57Co",
-    "59Fe",
+    "⁵¹Cr",
+    "⁵⁷Co",
+    "⁵⁹Fe",
     "125I"
    ],
    "a": 1,
@@ -398,12 +398,12 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "某新生兒的白血球計數為45.0 ×109/L，而其白血球的分類計數結果如下：neutrophil=35.0×109/L、lymphocyte=2.0×109/L、monocyte=8× 109/L、nucleated RBCs=25/100 WBC，則正確的WBC count應為：",
+   "q": "某新生兒的白血球計數為45.0 ×10⁹/L，而其白血球的分類計數結果如下：neutrophil=35.0×10⁹/L、lymphocyte=2.0×10⁹/L、monocyte=8× 10⁹/L、nucleated RBCs=25/100 WBC，則正確的WBC count應為：",
    "o": [
-    "11.3 × 109/L",
-    "22.3 × 109/L",
-    "33.8 × 109/L",
-    "36.0 × 109/L"
+    "11.3 × 10⁹/L",
+    "22.3 × 10⁹/L",
+    "33.8 × 10⁹/L",
+    "36.0 × 10⁹/L"
    ],
    "a": 3,
    "exp": "✅ (D) 有核紅血球（nRBC）不被計數儀算為 WBC，但會使血紅素或溶血後仍被誤計，故需校正：校正後 WBC＝儀器 WBC × 100/(100＋nRBC)。此題 nRBC＝25/100 WBC，校正後＝45.0 × 100/125＝36.0 ×10⁹/L。\n❌ (A) 11.3 ×10⁹/L 非依 25/100 WBC 換算所得。\n❌ (B) 22.3 ×10⁹/L 亦與正確校正公式結果不符。\n❌ (C) 33.8 ×10⁹/L 為錯誤計算，未依 100/(100＋25) 校正。\n📚 出處：CLSI H20 血液學檢驗；nucleated RBC 校正白血球計數公式。"
@@ -698,7 +698,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
     "ADP",
     "Thrombin",
     "Collagen",
-    "CaCl2"
+    "CaCl₂"
    ],
    "a": 3,
    "exp": "✅ (D) CaCl2為提供凝集反應所需鈣離子之添加物，本身並非血小板致凝劑（agonist）。\n❌ (A) ADP為經典血小板致凝劑，經P2Y12受器引起凝集。\n❌ (B) Thrombin是強力致凝劑，活化PAR受器。\n❌ (C) Collagen經GP Ia/IIa及GP VI引起凝集。\n📚 出處：AABB Technical Manual, Platelet aggregation 章節。"
@@ -948,8 +948,8 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
    "type": "single",
    "q": "下列有關P血型的敘述，何者錯誤？",
    "o": [
-    "anti-P1臨床意義較少",
-    "anti-P+P1+Pk主要是輸血引起",
+    "anti-P₁臨床意義較少",
+    "anti-P+P₁+Pk主要是輸血引起",
     "P之相關抗原常是細菌或病毒的受體",
     "陣發性冷凝血色素尿（paroxysmal cold hemoglobinuria, PCH）病人含有auto-anti-P"
    ],
@@ -991,9 +991,9 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
    "q": "輸入大量庫存紅血球，病患血液的何種測定會偏低？",
    "o": [
     "glucose",
-    "Na+",
-    "K+",
-    "Ca2+"
+    "Na⁺",
+    "K⁺",
+    "Ca²⁺"
    ],
    "a": 3,
    "exp": "✅ (D) 大量輸入庫存紅血球時，含檸檬酸抗凝劑會螯合鈣離子，使病患血中 Ca2+ 偏低（檸檬酸中毒），故 Ca2+ 降低。\n❌ (A) 庫存血含葡萄糖，輸入後血糖可能偏高而非偏低。\n❌ (B) 庫存血鈉離子可能偏高，不會偏低。\n❌ (C) 庫存血因儲存紅血球鉀漏出，血鉀偏高而非偏低。\n📚 出處：AABB Technical Manual 大量輸血併發症章節；檸檬酸中毒。"
@@ -1048,7 +1048,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
    "q": "孕婦體內檢驗出下列何種抗體時，須特別注意新生兒溶血之可能？",
    "o": [
     "anti-Lea",
-    "anti-P1",
+    "anti-P₁",
     "anti-IH",
     "anti-c"
    ],

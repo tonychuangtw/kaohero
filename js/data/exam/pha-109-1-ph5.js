@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph5'] = {
    "type": "single",
    "q": "有關ST elevation急性心肌梗塞（STEMI）治療之敘述，下列何者正確？",
    "o": [
-    "除非有禁忌症，所有病人皆應接受aspirin及P2Y12 inhibitor的合併治療",
+    "除非有禁忌症，所有病人皆應接受aspirin及P2Y₁₂ inhibitor的合併治療",
     "為避免顱內出血，給與血栓溶解藥品時應避免給與heparin",
     "若要進行經皮冠狀動脈血管介入治療（PCI），除heparin外，應術前給與abxicimab及術後給與bivalirudin",
     "fondaparinux導致出血機率較高，最好避免使用"
@@ -667,7 +667,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph5'] = {
    "o": [
     "prolactin血中濃度升高時，病人臨床上未必出現相關症狀",
     "prolactin釋出過多可能造成性功能障礙、月經週期異常",
-    "aripiprazole為potent D2-blocker，容易造成hyperprolactinemia",
+    "aripiprazole為potent D₂-blocker，容易造成hyperprolactinemia",
     "出現症狀時，建議先降低劑量，或換成其他較不會影響prolactin分泌的藥品"
    ],
    "a": 2,
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph5'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "陳先生BMI值約33 kg/m2，醫師處方orlistat並配合生活型態改變控制肥胖，下列敘述何者正確？",
+   "q": "陳先生BMI值約33 kg/m²，醫師處方orlistat並配合生活型態改變控制肥胖，下列敘述何者正確？",
    "o": [
     "此藥品會活化glucagon-like peptide-1受體，產生飽足感進而降低食物的攝取",
     "該藥品應空腹或與主餐間隔1小時以上服用",
@@ -820,7 +820,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph5'] = {
    "q": "下列何者不會增加metformin引起lactic acidosis的風險？",
    "o": [
     "alcohol",
-    "vitamin B12",
+    "vitamin B₁₂",
     "topiramate",
     "parenteral contrast media"
    ],

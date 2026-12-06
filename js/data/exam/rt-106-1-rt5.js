@@ -76,10 +76,10 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
    "type": "single",
    "q": "有關呼吸器相關肺損傷 （ventilator associated lung injury，VALI），下列呼吸器設定，何者會導致最高之發炎介質釋放？",
    "o": [
-    "潮氣容積：7 mL/kg、呼吸末正壓（PEEP）：3 cm H2O",
-    "潮氣容積：15 mL/kg、呼吸末正壓（PEEP）：0 cm H2O",
-    "潮氣容積：15 mL/kg、呼吸末正壓（PEEP）：10 cm H2O",
-    "潮氣容積：40 mL/kg、呼吸末正壓（PEEP）：0 cm H2O"
+    "潮氣容積：7 mL/kg、呼吸末正壓（PEEP）：3 cm H₂O",
+    "潮氣容積：15 mL/kg、呼吸末正壓（PEEP）：0 cm H₂O",
+    "潮氣容積：15 mL/kg、呼吸末正壓（PEEP）：10 cm H₂O",
+    "潮氣容積：40 mL/kg、呼吸末正壓（PEEP）：0 cm H₂O"
    ],
    "a": 3,
    "exp": "✅ (D) 原始離體肺實驗中，40 mL/kg 使肺泡過度伸展，零 PEEP 又容許肺泡塌陷後反覆張開，兩種傷害併存，發炎介質釋放最多。\n❌ (A) 7 mL/kg 搭配低度 PEEP 是實驗對照組，肺泡承受的伸展較小。\n❌ (B) 同為零 PEEP，但 15 mL/kg 造成的伸展小於 40 mL/kg。\n❌ (C) 15 mL/kg 仍可能過度伸展，但 PEEP 10 cmH₂O 有助減少肺泡反覆開合。\n📚 出處：[Tremblay 等人的通氣設定與細胞激素釋放實驗](https://www.jci.org/articles/view/119259)。"
@@ -88,7 +88,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "一位 70 歲男性，體重 60 公斤，無肺部疾病病史，因車禍導致右側髖關節骨折，緊急開刀後予以氣管內管插管，並給予呼吸器支持；入住加護病房觀察，護士突然發現病患呼吸急促、發紺（cyanosis）、呼吸器設定 FiO2: 80%下，PaO2 為 50 mm Hg，以下為醫師應考慮之最可能狀況為何？",
+   "q": "一位 70 歲男性，體重 60 公斤，無肺部疾病病史，因車禍導致右側髖關節骨折，緊急開刀後予以氣管內管插管，並給予呼吸器支持；入住加護病房觀察，護士突然發現病患呼吸急促、發紺（cyanosis）、呼吸器設定 FiO₂: 80%下，PaO₂ 為 50 mm Hg，以下為醫師應考慮之最可能狀況為何？",
    "o": [
     "敗血症（sepsis）",
     "肺出血（pulmonary hemorrhage）",
@@ -118,7 +118,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
    "type": "single",
    "q": "急性呼吸窘迫症候群（acute respiratory distress syndrome, ARDS）之診斷，下列何者錯誤？",
    "o": [
-    "PaO2/FiO2 低於 200 mm Hg",
+    "PaO₂/FiO₂ 低於 200 mm Hg",
     "胸腔X光顯示兩側肺浸潤（pulmonary infiltrates）",
     "肺微血管楔壓（pulmonary capillary wedge pressure, PCWP）大於18 mm Hg",
     "支氣管肺泡灌洗液（bronchoalveolar lavage fluid）充滿發炎細胞與蛋白物質"
@@ -146,7 +146,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
    "q": "有關氣喘的敘述，下列何者錯誤？",
    "o": [
     "Methacholine provocation test陽性一定是氣喘病人",
-    "氣喘病人經使用支氣管擴張劑測試第一秒吐氣容積（FEV1）反應超過12%且大於200 mL",
+    "氣喘病人經使用支氣管擴張劑測試第一秒吐氣容積（FEV₁）反應超過12%且大於200 mL",
     "氣喘病人早晚尖峰吐氣流速差異超過30%，代表氣喘控制不穩定",
     "氣喘病人早晚尖峰吐氣流速差異低於6%，代表氣喘控制穩定"
    ],
@@ -211,7 +211,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "成人慢性阻塞性肺疾患者，急性喘，給予氧氣治療後，PaCO2明顯上升，那些因素需列入考慮？①氧氣治療改善因換氣不良肺部缺氧造成之肺動脈血管收縮，加重V/Q mismatching ②氧氣治療降低hypoxic recptor刺激，因通氣不足（hypoventilation）造成 ③引起此現象之COPD患者，大部分是非常嚴重的COPD患者 ④治療成人慢性阻塞性肺疾患者急性發作，一定要先考慮改善低血氧（hypoxia），再考慮給予氧氣治療後，PaCO2明顯上升之問題",
+   "q": "成人慢性阻塞性肺疾患者，急性喘，給予氧氣治療後，PaCO₂明顯上升，那些因素需列入考慮？①氧氣治療改善因換氣不良肺部缺氧造成之肺動脈血管收縮，加重V/Q mismatching ②氧氣治療降低hypoxic recptor刺激，因通氣不足（hypoventilation）造成 ③引起此現象之COPD患者，大部分是非常嚴重的COPD患者 ④治療成人慢性阻塞性肺疾患者急性發作，一定要先考慮改善低血氧（hypoxia），再考慮給予氧氣治療後，PaCO₂明顯上升之問題",
    "o": [
     "①②③④",
     "僅②③④",
@@ -239,7 +239,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "六分鐘走路檢查（6 minute walking test），可以應用於運動性喘的評估，進一步鑑別診斷疾病。如果病人接受六分鐘走路檢查時，運動後肺功能之 Tidal volume loop 向左移動，O2 Saturation 一開始是 94%，走路約 5 分鐘後才轉變為 84%，運動後約休息 3 分鐘又恢復至94%，運動後心跳加速，走路距離比正常稍為降低，請問此病患可能是那種病人？",
+   "q": "六分鐘走路檢查（6 minute walking test），可以應用於運動性喘的評估，進一步鑑別診斷疾病。如果病人接受六分鐘走路檢查時，運動後肺功能之 Tidal volume loop 向左移動，O₂ Saturation 一開始是 94%，走路約 5 分鐘後才轉變為 84%，運動後約休息 3 分鐘又恢復至94%，運動後心跳加速，走路距離比正常稍為降低，請問此病患可能是那種病人？",
    "o": [
     "阻塞性呼吸道疾病（Obstructive airway disease）",
     "肺間質疾病（Interstitial lung disease）",
@@ -253,7 +253,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "氣喘患者急性呼吸衰竭，使用呼吸器，生理檢查時呼吸聲幾乎聽不到，已經給予類固醇與吸入性氣管擴張劑，但是呼吸道plateau pressure = 40 cm H2O，下列處置何者正確？ ①呼吸器 PEEP 增加至 12 cm H2O ②使用 IV theophylline ③可使用吸入性麻醉藥 halothane ④可給予吸入性N-acetylcysteine",
+   "q": "氣喘患者急性呼吸衰竭，使用呼吸器，生理檢查時呼吸聲幾乎聽不到，已經給予類固醇與吸入性氣管擴張劑，但是呼吸道plateau pressure = 40 cm H₂O，下列處置何者正確？ ①呼吸器 PEEP 增加至 12 cm H₂O ②使用 IV theophylline ③可使用吸入性麻醉藥 halothane ④可給予吸入性N-acetylcysteine",
    "o": [
     "①②",
     "①③",
@@ -363,7 +363,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
    "type": "single",
    "q": "下列何者不是敗血性休克（septic shock）治療的合理目標？",
    "o": [
-    "中心靜脈壓（central venous pressure）8～12 cm H2O",
+    "中心靜脈壓（central venous pressure）8～12 cm H₂O",
     "尿輸出速率（urine output rate）＞1毫升/公斤體重/小時",
     "肺微血管楔壓（pulmonary capillary wedge pressure）12～16 mm Hg",
     "平均動脈血壓（mean arterial blood pressure）＞65 mm Hg"
@@ -457,7 +457,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "50 歲男性因敗血症合併急性呼吸窘迫症候群予以插管，呼吸器的設定為 FiO2：0.9，呼吸頻率（f）：10/min，潮氣量（tidalvolume）：550 mL，吐氣末陽壓（PEEP）：5 cm H2O；追蹤的動脈血分析為pH：7.38，PaCO2：42 mm Hg，PaO2：55mm Hg，可首先調整下列那一參數以改善氧合狀態（oxygenation）？",
+   "q": "50 歲男性因敗血症合併急性呼吸窘迫症候群予以插管，呼吸器的設定為 FiO₂：0.9，呼吸頻率（f）：10/min，潮氣量（tidalvolume）：550 mL，吐氣末陽壓（PEEP）：5 cm H₂O；追蹤的動脈血分析為pH：7.38，PaCO₂：42 mm Hg，PaO₂：55mm Hg，可首先調整下列那一參數以改善氧合狀態（oxygenation）？",
    "o": [
     "潮氣量",
     "呼吸頻率",
@@ -476,7 +476,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
     "Bilirubin",
     "Albumin",
     "GCS score",
-    "PaO2 / FiO2 ratio"
+    "PaO₂ / FiO₂ ratio"
    ],
    "a": 1,
    "exp": "✅ (B) 原始 SOFA 評估六個器官系統。肝臟項目使用膽紅素，白蛋白濃度不計分。\n❌ (A) 膽紅素是評估肝功能障礙的指標。\n❌ (C) Glasgow 昏迷指數用於評估中樞神經系統功能。\n❌ (D) PaO₂/FiO₂ 用於評估呼吸系統氧合障礙的嚴重度。\n📚 出處：原始序列器官衰竭評估（SOFA）的六項器官指標。"
@@ -542,7 +542,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
    "type": "single",
    "q": "下列有關 dysoxia 之敘述，何者錯誤？",
    "o": [
-    "為細胞組織利用 O2 不正常的下降",
+    "為細胞組織利用 O₂ 不正常的下降",
     "cyanide poisoning 是典型的 dysoxia",
     "tissue oxygen consumption 與 oxygen delivery 不平衡也是一種 dysoxia",
     "ARDS 或 septic shock 不會造成 dysoxia"
@@ -695,10 +695,10 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
    "type": "single",
    "q": "以下pressure control ventilation（PCV）的流速（flow）和呼吸道壓力（airway pressure）圖形，氣道高原壓（plateauairway pressure）為多少？",
    "o": [
-    "10 cm H2O",
-    "15 cm H2O",
-    "21.01 cm H2O",
-    "23.1 cm H2O"
+    "10 cm H₂O",
+    "15 cm H₂O",
+    "21.01 cm H₂O",
+    "23.1 cm H₂O"
    ],
    "a": 3,
    "fig": "img/q/106020_313_55_50.webp",
@@ -708,12 +708,12 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "胸腔手術後第一天使用mask CPAP 15 cm H2O、FiO2 50%，其呼吸次數26次/min、SpO2 90%，應建議醫師作何種處置？",
+   "q": "胸腔手術後第一天使用mask CPAP 15 cm H₂O、FiO₂ 50%，其呼吸次數26次/min、SpO₂ 90%，應建議醫師作何種處置？",
    "o": [
     "增加止痛劑劑量",
     "插管併呼吸器使用",
-    "FiO2調高到80%",
-    "CPAP調高到20 cm H2O"
+    "FiO₂調高到80%",
+    "CPAP調高到20 cm H₂O"
    ],
    "a": 1,
    "exp": "✅ (B) 面罩 CPAP 已達 15 cmH₂O，吸入氧濃度 50% 下仍呼吸急促、SpO₂ 僅 90%。若支持後仍無改善，應辨識非侵襲性支持失敗並準備插管通氣。\n❌ (A) 應評估疼痛，但單憑低血氧增加止痛劑，可能忽略呼吸衰竭。\n❌ (C) 提高 FiO₂ 可暫時支持氧合，卻無法充分協助呼吸肌或處理持續惡化。\n❌ (D) 再提高 CPAP 可能增加漏氣、肺過度膨脹及循環負擔。\n📚 出處：術後低血氧性呼吸衰竭與非侵襲性呼吸支持失敗的辨識。"
@@ -736,7 +736,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列何種狀況二氧化碳濃度監測儀 （capnography） 之吐氣末二氧化碳 （end-tidal CO2） 值會上升 ？",
+   "q": "下列何種狀況二氧化碳濃度監測儀 （capnography） 之吐氣末二氧化碳 （end-tidal CO₂） 值會上升？",
    "o": [
     "突然換氣過度（hyperventilation）",
     "大量肺動脈栓塞（massive pulmonary arterial embolism）",
@@ -851,8 +851,8 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
    "q": "使用呼吸器病患之甲狀腺問題，下列敘述何者錯誤？",
    "o": [
     "甲狀腺功能低下會導致呼吸器脫離失敗",
-    "血液中三碘甲狀腺素（T3）與四碘甲狀腺素（T4）過低，甲狀腺激素（TSH）過高的病患即為原發性甲狀腺功能低下（primary hypothyroidism）",
-    "血液中T3 與T4過低，游離甲狀腺素 T4（free T4）與 TSH 正常的病患為甲狀腺正能病症（sick euthyroid syndrome）",
+    "血液中三碘甲狀腺素（T₃）與四碘甲狀腺素（T₄）過低，甲狀腺激素（TSH）過高的病患即為原發性甲狀腺功能低下（primary hypothyroidism）",
+    "血液中T₃ 與T₄過低，游離甲狀腺素 T₄（free T₄）與 TSH 正常的病患為甲狀腺正能病症（sick euthyroid syndrome）",
     "甲狀腺正能病症之患者仍應補充甲狀腺素"
    ],
    "a": 3,
@@ -946,8 +946,8 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
    "type": "single",
    "q": "初生兒呼吸窘迫症的最初呼吸器設定參數中，下列何者最不適當？",
    "o": [
-    "最高吸氣壓力（peak inspiratory pressure）20 cmH2O",
-    "吐氣末陽壓（positive end expiratory pressure）5 cmH2O",
+    "最高吸氣壓力（peak inspiratory pressure）20 cmH₂O",
+    "吐氣末陽壓（positive end expiratory pressure）5 cmH₂O",
     "進氣溫度約36℃",
     "呼吸次數60次/每分鐘"
    ],
@@ -1001,10 +1001,10 @@ window.APP_EXAM_PAPERS['rt-106-1-rt5'] = {
    "type": "single",
    "q": "關於大動脈轉位症的治療，應使用下列何種藥物？",
    "o": [
-    "PGE1（Prostaglandin E1）",
-    "PGE2（Prostaglandin E2）",
-    "PGI1（Prostaglandin I1）",
-    "PGI2（Prostaglandin I2）"
+    "PGE₁（Prostaglandin E₁）",
+    "PGE₂（Prostaglandin E₂）",
+    "PGI₁（Prostaglandin I₁）",
+    "PGI₂（Prostaglandin I₂）"
    ],
    "a": 0,
    "exp": "✅ (A) 完全性大動脈轉位時，肺循環與體循環平行。PGE₁（alprostadil）可維持動脈導管開放，促進兩套循環的血液混合，作為矯正前的橋接治療。\n❌ (B) PGE₂ 並非此情境維持新生兒動脈導管開放的標準用藥。\n❌ (C) PGI₁ 不是大動脈轉位維持導管開放的常用前列腺素。\n❌ (D) PGI₂ 主要用於擴張肺血管，不能取代此處 PGE₁ 的角色。\n📚 出處：大動脈轉位的平行循環與前列腺素 E₁ 治療。"

@@ -220,7 +220,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt4'] = {
     "提供兩種持續氣道陽壓（CPAP），允許病人在此兩種壓力下做自發性呼吸",
     "當病人無自發性呼吸時，高壓與低壓皆為時間啟動（time triggered），與時間循環（timecycled）",
     "當病人無自發性呼吸時，APRV和PCIRV的壓力－時間曲線相同",
-    "與容積控制型通氣（VC-CMV）相比，每分鐘通氣量較高，更能輕易將CO2自肺部排出"
+    "與容積控制型通氣（VC-CMV）相比，每分鐘通氣量較高，更能輕易將CO₂自肺部排出"
    ],
    "a": 3,
    "exp": "✅ (D) APRV 的二氧化碳排除量取決於壓力釋放時排出的容積、釋放頻率及自發通氣量，無法保證比 VC-CMV 有更高的每分鐘通氣量。\n❌ (A) APRV 在兩個氣道正壓間切換，病人可在兩個壓力階段自發呼吸。\n❌ (B) 無自發呼吸時，高、低壓階段依預設時間交替。\n❌ (C) 無自發呼吸且壓力與時序相同時，可呈現與壓力控制反比通氣相同的壓力波形。\n📚 出處：氣道壓力釋放通氣－壓力釋放、時間切換與肺泡通氣"
@@ -302,10 +302,10 @@ window.APP_EXAM_PAPERS['rt-104-2-rt4'] = {
    "type": "single",
    "q": "下列有關可允許高二氧化碳血症（permissive hypercapnia）的敘述，何者錯誤？",
    "o": [
-    "正常人都可承受PaCO2高到50～150 mm Hg，pH 低到7.10～7.30",
+    "正常人都可承受PaCO₂高到50～150 mm Hg，pH 低到7.10～7.30",
     "沒有心臟疾病或腎臟衰竭病人可以承受pH低到7.20～7.25",
     "低通氣量造成的高二氧化碳血症，不會影響氧合功能",
-    "只要維持正常氧合功能，極端的高二氧化碳血症（PaCO2：375 mm Hg）個案仍能存活"
+    "只要維持正常氧合功能，極端的高二氧化碳血症（PaCO₂：375 mm Hg）個案仍能存活"
    ],
    "a": 2
   },
@@ -340,12 +340,12 @@ window.APP_EXAM_PAPERS['rt-104-2-rt4'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "一名體重60公斤ARDS病人，設定條件為VT：360 mL，RR：20 bpm，PEEP：18 cmH2O，Pplat（高原壓）：30 cm H2O，FiO2：0.85時，其ABG pH：7.25，PaO2：56 mmHg，PaCO2：66 mm Hg，SaO2：89%，血壓為120/80 mm Hg，心跳96 bpm。下列處置何者最為恰當？",
+   "q": "一名體重60公斤ARDS病人，設定條件為VT：360 mL，RR：20 bpm，PEEP：18 cmH₂O，Pplat（高原壓）：30 cm H₂O，FiO₂：0.85時，其ABG pH：7.25，PaO₂：56 mmHg，PaCO₂：66 mm Hg，SaO₂：89%，血壓為120/80 mm Hg，心跳96 bpm。下列處置何者最為恰當？",
    "o": [
-    "將VT增加為450 mL以改善pH及PaCO2",
-    "將FiO2增加為95 %讓PaO2≧60 mm Hg或SaO2≧90%",
-    "將RR增加為30 bpm以改善pH及PaCO2",
-    "將PEEP增加為24 cm H2O讓PaO2≧60 mm Hg或SaO2≧90%"
+    "將VT增加為450 mL以改善pH及PaCO₂",
+    "將FiO₂增加為95 %讓PaO₂≧60 mm Hg或SaO₂≧90%",
+    "將RR增加為30 bpm以改善pH及PaCO₂",
+    "將PEEP增加為24 cm H₂O讓PaO₂≧60 mm Hg或SaO₂≧90%"
    ],
    "a": 2,
    "exp": "✅ (C) PaO₂ 56 已達 ARDSNet 氧合目標，pH 7.25、PaCO₂ 66 則顯示呼吸性酸血症。維持 VT，將頻率由 20 增至 30 次/分，可增加肺泡通氣以排出 CO₂。\n❌ (A) 高原壓已達 30 cmH₂O，增加 VT 可能使其超過肺保護目標。\n❌ (B) 提高 FiO₂ 主要改善氧合，無法矯正 CO₂ 滯留。\n❌ (D) 氧合已達標，大幅提高 PEEP 可能增加肺過度擴張及循環負荷。\n📚 出處：[ARDSNet 機械通氣流程，氧合、高原壓與酸血症處置](https://icu.smhs.gwu.edu/sites/g/files/zaskib1161/files/2025-01/ardsnet_protocol_card.pdf)"
@@ -370,9 +370,9 @@ window.APP_EXAM_PAPERS['rt-104-2-rt4'] = {
    "type": "single",
    "q": "下列何者為評估氧合效率最正確與可靠的檢查方式？",
    "o": [
-    "肺泡與動脈血氧分壓差（alveolar-arterial oxygen tension difference，A-aDO2）",
-    "動脈與肺泡血氧分壓比（arterial-alveolar oxygen tension ratio，PaO2/PAO2）",
-    "動脈血氧分壓與吸入氧濃度比（arterial oxygen tension-fraction of inspired oxygen ratio，PaO2/FiO2）",
+    "肺泡與動脈血氧分壓差（alveolar-arterial oxygen tension difference，A-aDO₂）",
+    "動脈與肺泡血氧分壓比（arterial-alveolar oxygen tension ratio，PaO₂/PAO₂）",
+    "動脈血氧分壓與吸入氧濃度比（arterial oxygen tension-fraction of inspired oxygen ratio，PaO₂/FiO₂）",
     "分流（shunt）"
    ],
    "a": 3,
@@ -438,7 +438,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt4'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "一個理想體重60 Kg的心因性肺水腫病人，pH：7.30；PaCO2：55 mm Hg; PaO2：48 mmHg（使用氧氣鼻管2 L/min）；HR：120/min；BP：90/40 mm Hg；spontaneous RR：30/min。初始呼吸器設定何者合理？",
+   "q": "一個理想體重60 Kg的心因性肺水腫病人，pH：7.30；PaCO₂：55 mm Hg; PaO₂：48 mmHg（使用氧氣鼻管2 L/min）；HR：120/min；BP：90/40 mm Hg；spontaneous RR：30/min。初始呼吸器設定何者合理？",
    "o": [
     "①設定",
     "②設定",
@@ -608,10 +608,10 @@ window.APP_EXAM_PAPERS['rt-104-2-rt4'] = {
    "type": "single",
    "q": "下列何項指標不能預測呼吸器脫離會成功？",
    "o": [
-    "FiO2 < 35% 時，PaO2 > 60 mm Hg",
+    "FiO₂ < 35% 時，PaO₂ > 60 mm Hg",
     "每分鐘通氣量（minute ventilation）< 10 L/min",
-    "最大吸氣壓（Pimax）< -30 cm H2O",
-    "尖峰氣道壓（peak airway pressure）< 35 cm H2O"
+    "最大吸氣壓（Pimax）< -30 cm H₂O",
+    "尖峰氣道壓（peak airway pressure）< 35 cm H₂O"
    ],
    "a": 3,
    "exp": "✅ (D) 尖峰氣道壓受吸氣流速、氣管內管阻力與肺胸壁順應性影響。即使低於 35 cmH₂O，也無法據此判定病人能否維持自發通氣。\n❌ (A) 在低 FiO₂ 下仍有足夠 PaO₂，是氧合可支持脫離評估的線索。\n❌ (B) 合理血氣下，每分鐘通氣量低於 10 L/min 提示通氣需求較可負擔。\n❌ (C) 最大吸氣壓可比 −30 cmH₂O 更負，表示有一定吸氣肌力。這些指標仍須配合自發呼吸試驗。\n📚 出處：呼吸器脫離－氧合、通氣需求與最大吸氣壓"
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt4'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下圖是病人使用壓力控制型通氣（PCV）模式下的壓力－時間和流量－時間曲線，此時病人的氣道高原壓為多少 cm H2O？",
+   "q": "下圖是病人使用壓力控制型通氣（PCV）模式下的壓力－時間和流量－時間曲線，此時病人的氣道高原壓為多少 cm H₂O？",
    "o": [
     "PCV 模式下由此圖形無法測得",
     "25",
@@ -725,7 +725,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt4'] = {
    "o": [
     "發炎是在終末細支氣管（terminal bronchiole）以下的部位",
     "時常更換呼吸器管路可以減少呼吸器相關肺炎的發生",
-    "使用H2拮抗劑抑制胃酸分泌，可能增加呼吸器相關性肺炎的發生",
+    "使用H₂拮抗劑抑制胃酸分泌，可能增加呼吸器相關性肺炎的發生",
     "退伍軍人症是一種細菌性肺炎"
    ],
    "a": 1,
@@ -818,7 +818,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt4'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "80 公斤病人使用呼吸器，潮氣容積設定為 800 mL 時，PaCO2 = 30 mm Hg，如果想要使病人的 PaCO2 升高為 40 mm Hg，則潮氣容積應設定為多少 mL？",
+   "q": "80 公斤病人使用呼吸器，潮氣容積設定為 800 mL 時，PaCO₂ = 30 mm Hg，如果想要使病人的 PaCO₂ 升高為 40 mm Hg，則潮氣容積應設定為多少 mL？",
    "o": [
     "750",
     "700",
@@ -835,8 +835,8 @@ window.APP_EXAM_PAPERS['rt-104-2-rt4'] = {
    "q": "小兒呼吸器中壓力支持型（pressure support）通氣模式最主要的目的為何？",
    "o": [
     "降低病人自發呼吸的呼吸功",
-    "增加病人的PaO2",
-    "降低病人的PaCO2",
+    "增加病人的PaO₂",
+    "降低病人的PaCO₂",
     "降低病人的肺順應性"
    ],
    "a": 0,
@@ -902,7 +902,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt4'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "體重 28 公斤的12 歲肺炎病童使用呼吸器，設定如下：VT = 300 mL，PIP = 25 cm H2O，PEEP = 5 cm H2O，呼吸器管路的 compressible factor 為 2 mL/cm H2O，則有效潮氣容積（effective VT）是多少 mL/kg？",
+   "q": "體重 28 公斤的12 歲肺炎病童使用呼吸器，設定如下：VT = 300 mL，PIP = 25 cm H₂O，PEEP = 5 cm H₂O，呼吸器管路的 compressible factor 為 2 mL/cm H₂O，則有效潮氣容積（effective VT）是多少 mL/kg？",
    "o": [
     "9.3",
     "8.9",
@@ -992,7 +992,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt4'] = {
     "充氣於氣帶，壓迫腹部，使橫膈朝向頭部",
     "吸氣靠病人自己的啟動",
     "增加功能肺餘量（FRC）",
-    "充氣氣囊（inflatable bladder）設定壓力為30-50 cm H2O"
+    "充氣氣囊（inflatable bladder）設定壓力為30-50 cm H₂O"
    ],
    "a": 2
   },
@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt4'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "一位病人的動脈血二氧化碳分壓（PaCO2）為50 mm Hg，HCO3-為24 mEq/L，此病人的氫離子[H+]為多少nM/L？",
+   "q": "一位病人的動脈血二氧化碳分壓（PaCO₂）為50 mm Hg，HCO₃⁻為24 mEq/L，此病人的氫離子[H⁺]為多少nM/L？",
    "o": [
     "30",
     "40",

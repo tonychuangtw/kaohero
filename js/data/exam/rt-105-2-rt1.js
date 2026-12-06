@@ -145,10 +145,10 @@ window.APP_EXAM_PAPERS['rt-105-2-rt1'] = {
    "type": "single",
    "q": "膈神經（phrenic nerve）主要來自下列那組脊神經？",
    "o": [
-    "C1～C3",
-    "C3～C5",
-    "C5～C7",
-    "C7～T1"
+    "C₁～C₃",
+    "C₃～C₅",
+    "C₅～C₇",
+    "C₇～T₁"
    ],
    "a": 1,
    "exp": "✅ (B) 膈神經由 C3～C5 脊神經前支形成，以 C4 為主，支配同側橫膈收縮。\n❌ (A) C1～C3 漏掉主要來源 C4，也未包含 C5。\n❌ (C) C5 雖有參與，但此組漏掉 C3、C4，並多列 C6、C7。\n❌ (D) C7～T1 參與臂神經叢的形成，節段低於膈神經的起源。\n📚 出處：頸神經叢與膈神經的節段來源"
@@ -314,7 +314,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt1'] = {
     "心肌纖維比骨骼肌纖維長和厚",
     "心肌纖維是多細胞核，骨骼肌纖維則是單核",
     "心肌纖維的粒線體比骨骼肌纖維多",
-    "心肌纖維細胞內鈣離子（Ca2+）量比骨骼肌纖維高"
+    "心肌纖維細胞內鈣離子（Ca²⁺）量比骨骼肌纖維高"
    ],
    "a": 2,
    "exp": "✅ (C) 心肌持續收縮，主要依賴有氧代謝，粒線體占細胞體積的比例通常高於一般骨骼肌纖維。\n❌ (A) 心肌細胞較短且常分支，骨骼肌纖維可長達數公分。\n❌ (B) 心肌細胞通常有一個中央核，骨骼肌纖維則有多個周邊核。\n❌ (D) 心肌收縮較依賴細胞外鈣流入，不能據此推論細胞內鈣含量較高。\n📚 出處：心肌與骨骼肌的細胞構造及鈣調控"
@@ -435,7 +435,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt1'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列那些物質與呼吸中樞的刺激有關？①CO2 ②O2 ③H+ ④HCO3-",
+   "q": "下列那些物質與呼吸中樞的刺激有關？①CO₂ ②O₂ ③H⁺ ④HCO₃⁻",
    "o": [
     "僅②",
     "僅①④",
@@ -454,7 +454,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt1'] = {
     "由高海拔至低海拔後，大氣中的氧分壓上升可使個案血液中的氧分壓也上升",
     "體內氧分壓上升是造成周邊化學接受器刺激減少的原因",
     "大氣中氧分壓增加是造成中樞化學接受器刺激增加的主要因素",
-    "最後由於 HCO3- 通過血腦障壁（blood-brain barrier），導致體內的 pH 值維持至正常範圍"
+    "最後由於 HCO₃⁻ 通過血腦障壁（blood-brain barrier），導致體內的 pH 值維持至正常範圍"
    ],
    "a": 2
   },
@@ -560,7 +560,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt1'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "病人的動脈血氧飽和度（SaO2）為 99％，但仍然缺氧而呼吸急促，下列何者是其最可能的檢驗數據？",
+   "q": "病人的動脈血氧飽和度（SaO₂）為 99％，但仍然缺氧而呼吸急促，下列何者是其最可能的檢驗數據？",
    "o": [
     "動脈氧分壓：100 mm Hg、血紅素：12 g/dL",
     "動脈氧分壓：100 mm Hg、血紅素：6 g/dL",
@@ -591,8 +591,8 @@ window.APP_EXAM_PAPERS['rt-105-2-rt1'] = {
    "q": "直立健康的個體，由肺尖到肺底的通氣－灌流值及肺泡中氧和二氧化碳的敘述，何者錯誤？",
    "o": [
     "通氣在肺尖最高",
-    "PO2 在肺尖最高",
-    "PCO2 在肺尖最低",
+    "PO₂ 在肺尖最高",
+    "PCO₂ 在肺尖最低",
     "灌流在肺尖最低"
    ],
    "a": 0,
@@ -687,10 +687,10 @@ window.APP_EXAM_PAPERS['rt-105-2-rt1'] = {
    "type": "single",
    "q": "呼吸對酸鹼平衡的調節作用中，下列那一種條件下最容易刺激呼吸？",
    "o": [
-    "pH 增加，PaCO2 增加",
-    "pH 下降，PaCO2 下降",
-    "pH 下降，PaCO2 增加",
-    "pH 增加，PaCO2 下降"
+    "pH 增加，PaCO₂ 增加",
+    "pH 下降，PaCO₂ 下降",
+    "pH 下降，PaCO₂ 增加",
+    "pH 增加，PaCO₂ 下降"
    ],
    "a": 2,
    "exp": "✅ (C) pH 下降刺激周邊化學受器，PaCO₂ 上升又使腦脊髓液酸化，兩者都促進通氣，刺激方向一致。\n❌ (A) PaCO₂ 上升會促進通氣，但血液 pH 上升會減弱酸刺激。\n❌ (B) pH 下降可促進通氣，PaCO₂ 下降則會減弱中樞呼吸驅動。\n❌ (D) pH 上升與 PaCO₂ 下降都會減弱化學受器對通氣的刺激。\n📚 出處：動脈酸鹼度與二氧化碳對通氣的調節"
@@ -699,7 +699,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "病人服用麻醉性藥品後意識不清，其動脈血氣體分析值為 pH = 7.28，PaCO2 = 55 mm Hg，HCO3- = 25 mEq/L，此屬於何種狀況？",
+   "q": "病人服用麻醉性藥品後意識不清，其動脈血氣體分析值為 pH = 7.28，PaCO₂ = 55 mm Hg，HCO₃⁻ = 25 mEq/L，此屬於何種狀況？",
    "o": [
     "急性（未代償）代謝性酸中毒",
     "急性（未代償）呼吸性酸中毒",
@@ -878,7 +878,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt1'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "36歲雙側肺炎病人PaO2 = 40 mm Hg，插管使用FiO2 = 1.0後，動脈血PaO2 = 145 mm Hg、PaCO2 = 42 mm Hg、pH =7.39、SaO2 = 100%、Hb = 13 g/dL、P O2 = 34 mm Hg、S O2 = 0.63，經計算CćO2 = 19.43 mL/dL、CaO2 = 17.86mL/dL、C O2 = 11.08 mL/dL，下列何者為分流估計值？［CćO2：end-capillary oxygen content］",
+   "q": "36歲雙側肺炎病人PaO₂ = 40 mm Hg，插管使用FiO₂ = 1.0後，動脈血PaO₂ = 145 mm Hg、PaCO₂ = 42 mm Hg、pH =7.39、SaO₂ = 100%、Hb = 13 g/dL、P O₂ = 34 mm Hg、S O₂ = 0.63，經計算CćO₂ = 19.43 mL/dL、CaO₂ = 17.86mL/dL、C O₂ = 11.08 mL/dL，下列何者為分流估計值？［CćO₂：end-capillary oxygen content］",
    "o": [
     "5 %",
     "10 %",
@@ -892,10 +892,10 @@ window.APP_EXAM_PAPERS['rt-105-2-rt1'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "承上題，此時如果心輸出量由 6 L/min 下降為 3.0 L/min，預期 PaO2 的變化為：",
+   "q": "承上題，此時如果心輸出量由 6 L/min 下降為 3.0 L/min，預期 PaO₂ 的變化為：",
    "o": [
-    "不變，因呼吸器及 FiO2 未改變",
-    "不變，只會造成無效腔（dead space），PaCO2 上升",
+    "不變，因呼吸器及 FiO₂ 未改變",
+    "不變，只會造成無效腔（dead space），PaCO₂ 上升",
     "上升，因分流會減少",
     "下降，因分流會增加"
    ],
@@ -937,7 +937,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt1'] = {
    "o": [
     "增加氣道壓力（airway pressure）",
     "減低通氣體積（ventilation volume）",
-    "氧氣濃度（FiO2）會變動",
+    "氧氣濃度（FiO₂）會變動",
     "影響到吸氣驅動敏感度（trigger sensitivity）"
    ],
    "a": 1,
@@ -963,10 +963,10 @@ window.APP_EXAM_PAPERS['rt-105-2-rt1'] = {
    "type": "single",
    "q": "對於蕈鹼接受器（muscarinic receptor）的敘述，何者正確？",
    "o": [
-    "M1接受器位於節後神經（postganglion），抑制乙醯膽鹼（acetylcholine）釋放",
-    "M2接受器位於節後神經（postganglion），抑制乙醯膽鹼（acetylcholine）釋放",
-    "M3接受器位於節後神經（postganglion），促進乙醯膽鹼（acetylcholine）釋放",
-    "M1接受器位於呼吸道平滑肌及分泌腺體，會造成支氣管收縮"
+    "M₁接受器位於節後神經（postganglion），抑制乙醯膽鹼（acetylcholine）釋放",
+    "M₂接受器位於節後神經（postganglion），抑制乙醯膽鹼（acetylcholine）釋放",
+    "M₃接受器位於節後神經（postganglion），促進乙醯膽鹼（acetylcholine）釋放",
+    "M₁接受器位於呼吸道平滑肌及分泌腺體，會造成支氣管收縮"
    ],
    "a": 1,
    "exp": "✅ (B) 氣道副交感節後神經末梢有 M₂ 自體受體，受乙醯膽鹼刺激後會抑制後續釋放，形成負回饋。\n❌ (A) 氣道神經節的 M₁ 主要促進神經傳遞，題述抑制功能屬 M₂。\n❌ (C) M₃ 的主要氣道效應是平滑肌收縮與腺體分泌。\n❌ (D) 氣道平滑肌及腺體的上述效應主要由 M₃ 介導。\n📚 出處：氣道蕈鹼受體 M₁、M₂ 與 M₃ 的分布及作用"
@@ -1032,10 +1032,10 @@ window.APP_EXAM_PAPERS['rt-105-2-rt1'] = {
    "type": "single",
    "q": "下列何者是良好的支氣管擴張劑？",
    "o": [
-    "β1-adrenergic agonists",
-    "β2-adrenergic agonists",
-    "α1-adrenergic agonists",
-    "α2-adrenergic agonists"
+    "β₁-adrenergic agonists",
+    "β₂-adrenergic agonists",
+    "α₁-adrenergic agonists",
+    "α₂-adrenergic agonists"
    ],
    "a": 1,
    "exp": "✅ (B) β₂ 受體致效劑提高氣道平滑肌內的 cAMP，使平滑肌舒張，氣道管徑增大。\n❌ (A) β₁ 刺激主要增加心率與心肌收縮力。\n❌ (C) α₁ 刺激主要造成血管平滑肌收縮，可減輕黏膜充血。\n❌ (D) α₂ 刺激可抑制交感神經末梢釋放正腎上腺素，沒有典型的直接支氣管擴張效果。\n📚 出處：腎上腺素受體亞型與支氣管擴張"

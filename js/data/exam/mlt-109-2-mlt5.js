@@ -878,10 +878,10 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt5'] = {
    "type": "single",
    "q": "對於Hb Constant Spring（Hb CS）的相關敘述，下列何者錯誤？",
    "o": [
-    "α2 globin基因發生嵌入突變（insertion mutation）",
-    "α2 globin基因突變導致TAA變成CAA",
+    "α₂ globin基因發生嵌入突變（insertion mutation）",
+    "α₂ globin基因突變導致TAA變成CAA",
     "Hb CS血色素比正常之alpha-globin多出31個胺基酸",
-    "α2 globin基因中第142個codon發生點突變"
+    "α₂ globin基因中第142個codon發生點突變"
    ],
    "a": 0,
    "exp": "✅ (A) Hb Constant Spring 是 α2 globin 基因第142個 codon 的 TAA→CAA 點突變（stop codon 變 glutamine），使終止密碼子消失、轉譯延長，並非嵌入突變。\n❌ (B) 此突變確實使終止密碼 TAA 變成 CAA，敘述正確。\n❌ (C) 因終止訊號消失，α-globin 延長 31 個胺基酸，敘述正確。\n❌ (D) 突變位置正是 α2 globin 基因第 142 個 codon，敘述正確。\n📚 出處：血紅素病變分子診斷（Hb Constant Spring 為 α2 globin 第142 codon TAA→CAA 終止密碼突變）"

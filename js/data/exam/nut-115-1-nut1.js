@@ -245,9 +245,9 @@ window.APP_EXAM_PAPERS['nut-115-1-nut1'] = {
    "type": "single",
    "q": "關於腎臟對電解質及酸鹼平衡的敘述，下列何者錯誤？",
    "o": [
-    "腎臟可調節血液中的Na +、K +、HCO -及H +等離子之濃度",
+    "腎臟可調節血液中的Na⁺、K⁺、HCO₃⁻及H⁺等離子之濃度",
     "高血鉀會刺激腎素－血管收縮素系統，造成腎上腺髓質分泌醛固酮（aldosterone）來調節血鉀",
-    "近90％被過濾的Na +和K +可在到達遠曲小管前被再吸收，而不需受激素調節",
+    "近90％被過濾的Na⁺和K⁺可在到達遠曲小管前被再吸收，而不需受激素調節",
     "低血鈣會刺激副甲狀腺素（parathyroid hormone）分泌，而作用於腎臟以調節血鈣"
    ],
    "a": 1,
@@ -469,10 +469,10 @@ window.APP_EXAM_PAPERS['nut-115-1-nut1'] = {
    "type": "single",
    "q": "葡萄糖藉由山梨糖醇（sorbitol）轉變為果糖（fructose）的途徑，下列敘述何者正確？",
    "o": [
-    "葡萄糖藉醛糖還原酶（aldose reductase）催化形成山梨糖醇，伴隨FADH 2還原",
+    "葡萄糖藉醛糖還原酶（aldose reductase）催化形成山梨糖醇，伴隨FADH₂還原",
     "葡萄糖藉醛糖還原酶（aldose reductase）催化形成山梨糖醇，伴隨NADH氧化",
-    "山梨糖醇經山梨糖醇去氫酶（sorbitol dehydrogenase）催化形成果糖，伴隨NAD +還原",
-    "山梨糖醇經山梨糖醇去氫酶（sorbitol dehydrogenase）催化形成果糖，伴隨NADP +氧化"
+    "山梨糖醇經山梨糖醇去氫酶（sorbitol dehydrogenase）催化形成果糖，伴隨NAD⁺還原",
+    "山梨糖醇經山梨糖醇去氫酶（sorbitol dehydrogenase）催化形成果糖，伴隨NADP⁺氧化"
    ],
    "a": 2,
    "exp": "✅ (C) 山梨糖醇經山梨糖醇去氫酶（sorbitol dehydrogenase）催化轉為果糖，此步驟以NAD+為輔酶，伴隨NAD+還原為NADH，敘述正確。\n❌ (A) 醛糖還原酶催化葡萄糖形成山梨糖醇時，輔酶為NADPH而非FADH2。\n❌ (B) 醛糖還原酶反應伴隨NADPH氧化為NADP+，非NADH氧化。\n❌ (D) 山梨糖醇去氫酶使用NAD+，非NADP+。\n📚 出處：Lehninger《Principles of Biochemistry》多元醇代謝途徑；糖尿病併發症與醛糖還原酶單元。"
@@ -554,9 +554,9 @@ window.APP_EXAM_PAPERS['nut-115-1-nut1'] = {
    "q": "有關葉酸參與胺基酸代謝之敘述，下列何者正確？",
    "o": [
     "葉酸之輔酶結構上帶有多個麩醯胺酸（glutamine）單元，可與酵素緊密結合催化單碳分子轉移",
-    "5-甲基四氫葉酸（5-methyltetrahydrofolate）需要維生素B 12，輔助甲硫胺酸（methionine）合成",
-    "維生素B 12缺乏會影響四氫葉酸攜帶單碳原子，阻礙絲胺酸（serine）合成甘胺酸（glycine）之反應進行",
-    "過多的維生素B 2、葉酸、維生素B 12易導致同半胱胺酸（homocysteine）累積，影響心血管健康狀態"
+    "5-甲基四氫葉酸（5-methyltetrahydrofolate）需要維生素B₁₂，輔助甲硫胺酸（methionine）合成",
+    "維生素B₁₂缺乏會影響四氫葉酸攜帶單碳原子，阻礙絲胺酸（serine）合成甘胺酸（glycine）之反應進行",
+    "過多的維生素B₂、葉酸、維生素B₁₂易導致同半胱胺酸（homocysteine）累積，影響心血管健康狀態"
    ],
    "a": 1,
    "exp": "✅ (B) 5-甲基四氫葉酸（5-methyl-THF）在甲硫胺酸合成酶催化下，需維生素B12作為輔酶，將甲基轉移給同半胱胺酸以合成甲硫胺酸，敘述正確。\n❌ (A) 葉酸輔酶結構帶的是多個麩胺酸（glutamate）單元，而非麩醯胺酸（glutamine）。\n❌ (C) 維生素B12缺乏會造成methyl trap，使葉酸滯留於5-methyl-THF形式，反而影響甘胺酸合成絲胺酸等反應，但原敘述「阻礙絲胺酸合成甘胺酸」方向有誤。\n❌ (D) 維生素B2、葉酸、B12充足有助於同半胱胺酸代謝，缺乏才會導致其累積。\n📚 出處：Lehninger《Principles of Biochemistry》維生素與胺基酸代謝章節；單碳轉移與B12功能。"
@@ -680,8 +680,8 @@ window.APP_EXAM_PAPERS['nut-115-1-nut1'] = {
    "q": "在電子傳遞鏈中，下列那一個分子是電子的最後接受者？",
    "o": [
     "NADH",
-    "O 2",
-    "H 2O",
+    "O₂",
+    "H₂O",
     "CoQ"
    ],
    "a": 1,

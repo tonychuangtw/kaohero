@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med3'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "一位70歲男性糖尿病患，長期服用glimepiride、metformin、acarbose、pioglitazone控制血糖。接受血管攝影4天 後，因意識不清被送至急診。抽動脈血液檢驗結果顯示代謝性酸中毒（pH 6.8、Pco2 39.3 mmHg、HCO3- 6.2 mEq/L）、BUN 86 mg/dL、creatinine 6.8 mg/dL、Na+ 135 mEq/L、K+ 6.0 mEq/L、Cl- 90 mEq/L、glucose 131 mg/dL、lactic acid 26.6 mmol/L（參考值 0.5～2.2 mmol/L）、ketone body（negative）。其所服用的藥物中，何 者與此急性病變最具相關性？",
+   "q": "一位70歲男性糖尿病患，長期服用glimepiride、metformin、acarbose、pioglitazone控制血糖。接受血管攝影4天 後，因意識不清被送至急診。抽動脈血液檢驗結果顯示代謝性酸中毒（pH 6.8、Pco₂ 39.3 mmHg、HCO₃⁻ 6.2 mEq/L）、BUN 86 mg/dL、creatinine 6.8 mg/dL、Na⁺ 135 mEq/L、K⁺ 6.0 mEq/L、Cl⁻ 90 mEq/L、glucose 131 mg/dL、lactic acid 26.6 mmol/L（參考值 0.5～2.2 mmol/L）、ketone body（negative）。其所服用的藥物中，何 者與此急性病變最具相關性？",
    "o": [
     "glimepiride",
     "metformin",
@@ -316,7 +316,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med3'] = {
    "type": "single",
    "q": "關於急性胰臟炎的嚴重度評估，可包括三大類，如risk factors for severity、markers of severity at admission or within 24 hours及markers of severity during hospitalization，下列敘述何者正確？",
    "o": [
-    "與嚴重程度相關的因子（risk factors for severity）包括有年齡＞60 歲、BMI＜30 kg/m2、具有comorbid diseases",
+    "與嚴重程度相關的因子（risk factors for severity）包括有年齡＞60 歲、BMI＜30 kg/m²、具有comorbid diseases",
     "markers of severity at admission or within 24 hours之中包括有hemodilution（hematocrit＜40%）",
     "markers of severity at admission or within 24 hours之中包括有core temperature＜36度或＞38度、heart rate＞90 beats/min",
     "markers of severity during hospitalization包括有elevated C-reactive protein（CRP）及elevated blood sugar"
@@ -384,7 +384,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med3'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列4類無症狀性大腸桿菌菌尿症（＞105colony forming units/mL）病人，何者最需要接受抗生素治療？",
+   "q": "下列4類無症狀性大腸桿菌菌尿症（＞10⁵colony forming units/mL）病人，何者最需要接受抗生素治療？",
    "o": [
     "24歲性活躍女性",
     "30歲懷孕12週女性",
@@ -426,7 +426,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med3'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "28歲女性近2年來，下肢偶會有隆起性的紫斑，並有3次急性氣喘發作。經服用類固醇30 mg/day 3天之後，氣 喘及紫斑均很快消失。抽血檢查發現WBC 9600/μL，platelet count 287×103/μL，但eosinophil高達27%。血清學 檢查發現：ANA 1：80，ESR 17 mm/1h，CRP 0.81 mg/dL。下列何種檢查陽性對疾病的診斷最有幫助？",
+   "q": "28歲女性近2年來，下肢偶會有隆起性的紫斑，並有3次急性氣喘發作。經服用類固醇30 mg/day 3天之後，氣 喘及紫斑均很快消失。抽血檢查發現WBC 9600/μL，platelet count 287×10³/μL，但eosinophil高達27%。血清學 檢查發現：ANA 1：80，ESR 17 mm/1h，CRP 0.81 mg/dL。下列何種檢查陽性對疾病的診斷最有幫助？",
    "o": [
     "antineutrophil cytoplasmic antibodies",
     "IgE",
@@ -596,8 +596,8 @@ window.APP_EXAM_PAPERS['doc-110-2-med3'] = {
    "type": "single",
    "q": "陳先生每天抽一包菸已40年，最近一年來，走路爬坡出現呼吸困難現象，門診的胸部Ｘ光檢查顯現兩側肺野 皆透亮較黑，若要安排肺功能檢查，下列項目何者最適當？",
    "o": [
-    "篩檢肺功能（screening spirometry），包括FVC, FEV1, FEV1/FVC",
-    "標準肺功能（standard spirometry），包括FVC, FEV1, FEV1/FVC及肺容積",
+    "篩檢肺功能（screening spirometry），包括FVC, FEV₁, FEV₁/FVC",
+    "標準肺功能（standard spirometry），包括FVC, FEV₁, FEV₁/FVC及肺容積",
     "一氧化碳肺瀰散量檢查（CO diffusing capacity test）",
     "支氣管激發試驗（bronchoprovocation test）"
    ],
@@ -764,10 +764,10 @@ window.APP_EXAM_PAPERS['doc-110-2-med3'] = {
    "type": "single",
    "q": "有關甲狀腺之敘述，下列何者錯誤？",
    "o": [
-    "甲狀腺是內分泌腺體，主要分泌的荷爾蒙是三碘甲狀腺素（Triiodothyronine, T3）及四碘甲狀腺素 （Thyroxine, T4）",
-    "甲促素（Thyroid-stimulating hormone, TSH）是由腦下垂體分泌的荷爾蒙，TSH與T3、T4之間具有回饋控制 的現象",
-    "在碘攝取缺乏之地區，人體內甲狀腺荷爾蒙T3比T4多，但是T4對身體組織的作用活性比T3強",
-    "正常之生理常態下，當T3及T4上升，則TSH下降；反之，當T3及T4下降，則TSH就升高"
+    "甲狀腺是內分泌腺體，主要分泌的荷爾蒙是三碘甲狀腺素（Triiodothyronine, T₃）及四碘甲狀腺素 （Thyroxine, T₄）",
+    "甲促素（Thyroid-stimulating hormone, TSH）是由腦下垂體分泌的荷爾蒙，TSH與T₃、T₄之間具有回饋控制 的現象",
+    "在碘攝取缺乏之地區，人體內甲狀腺荷爾蒙T₃比T₄多，但是T₄對身體組織的作用活性比T₃強",
+    "正常之生理常態下，當T₃及T₄上升，則TSH下降；反之，當T₃及T₄下降，則TSH就升高"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤：兩處都反了——缺碘時甲狀腺會優先合成「省碘」的三碘甲狀腺素沒錯，但活性較強的是「三碘」甲狀腺素而非四碘（後者是前驅激素，活性約只有前者的十分之一）。\n❌ (A) 正確：甲狀腺主要分泌這兩種激素（以四碘為大宗）。\n❌ (B) 正確：促甲狀腺素由腦下垂體分泌並受負回饋調控。\n❌ (D) 正確：這正是負回饋的表現，也是臨床上以促甲狀腺素判讀甲狀腺功能的基礎。\n📚 出處：Guyton《Textbook of Medical Physiology》第 14 版，甲狀腺激素章。"
@@ -875,11 +875,11 @@ window.APP_EXAM_PAPERS['doc-110-2-med3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "一位55歲男性兩天來嘔吐不止送至急診處。病人過去有十二指腸潰瘍，兩天前開始噁心嘔吐，但無腹痛或發 燒。身體診察，脈搏每分鐘118，血壓88/50 mmHg，無貧血或黃疸；胸腔和心臟正常，上腹部稍有壓痛但無 反彈疼痛，腸動聲稍減，血清電解質（mmol/L）：Na+ 136，K+ 2.9，Cl- 89。動脈氣體分析如下：pH 7.49， PaCO2 45 mmHg，PaO2 98 mmHg，HCO3- 32 mEq/L。下列有關對此病人的敘述何者最為正確？",
+   "q": "一位55歲男性兩天來嘔吐不止送至急診處。病人過去有十二指腸潰瘍，兩天前開始噁心嘔吐，但無腹痛或發 燒。身體診察，脈搏每分鐘118，血壓88/50 mmHg，無貧血或黃疸；胸腔和心臟正常，上腹部稍有壓痛但無 反彈疼痛，腸動聲稍減，血清電解質（mmol/L）：Na⁺ 136，K⁺ 2.9，Cl⁻ 89。動脈氣體分析如下：pH 7.49， PaCO₂ 45 mmHg，PaO₂ 98 mmHg，HCO₃⁻ 32 mEq/L。下列有關對此病人的敘述何者最為正確？",
    "o": [
     "尿液的氯離子應該<20 mmol/L",
-    "尿液的滲透壓應該<300 mOsmol/kg H2O",
-    "血液的滲透壓應該<270 mOsmol/kg H2O",
+    "尿液的滲透壓應該<300 mOsmol/kg H₂O",
+    "血液的滲透壓應該<270 mOsmol/kg H₂O",
     "尿液的鉀離子應該<10 mmol/L"
    ],
    "a": 0,
@@ -917,12 +917,12 @@ window.APP_EXAM_PAPERS['doc-110-2-med3'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "承上題，醫師安排張先生接受肺功能之支氣管擴張試驗（bronchodilator test) ，下列檢查結果何者最為可能？",
+   "q": "承上題，醫師安排張先生接受肺功能之支氣管擴張試驗（bronchodilator test)，下列檢查結果何者最為可能？",
    "o": [
-    "吸入支氣管擴張劑後一秒量（FEV1）較吸入前增加50ml且＞3%",
-    "吸入支氣管擴張劑後一秒量（FEV1）較吸入前增加100ml且＞7%",
-    "吸入支氣管擴張劑後一秒量（FEV1）較吸入前增加150ml且＞10%",
-    "吸入支氣管擴張劑後一秒量（FEV1）較吸入前增加200ml且＞12%"
+    "吸入支氣管擴張劑後一秒量（FEV₁）較吸入前增加50ml且＞3%",
+    "吸入支氣管擴張劑後一秒量（FEV₁）較吸入前增加100ml且＞7%",
+    "吸入支氣管擴張劑後一秒量（FEV₁）較吸入前增加150ml且＞10%",
+    "吸入支氣管擴張劑後一秒量（FEV₁）較吸入前增加200ml且＞12%"
    ],
    "a": 3,
    "exp": "✅ (D) 增加 200 毫升且大於 12%：支氣管擴張試驗陽性的標準就是第一秒用力呼氣量較用藥前增加 12% 「且」絕對值增加 200 毫升以上，兩個條件必須同時成立。\n❌ (A) 50 毫升、3%：遠低於標準，屬測量誤差範圍。\n❌ (B) 100 毫升、7%：兩項都未達標。\n❌ (C) 150 毫升、10%：仍未達 200 毫升與 12% 的門檻。\n📚 出處：美國胸腔學會／歐洲呼吸學會肺功能判讀標準；全球氣喘倡議組織指引。"

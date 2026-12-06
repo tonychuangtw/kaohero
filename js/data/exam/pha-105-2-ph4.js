@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph4'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "有關Advair Diskus®（Seretide™ Accuhaler™）吸入劑之用藥指導，下列敘述何者錯誤？",
+   "q": "有關Advair Diskus®（SeretideTM AccuhalerTM）吸入劑之用藥指導，下列敘述何者錯誤？",
    "o": [
     "應告知病人，使用前須搖晃藥瓶",
     "使用前輕呼一口氣，但不可朝著吸嘴吹氣",
@@ -1015,9 +1015,9 @@ window.APP_EXAM_PAPERS['pha-105-2-ph4'] = {
    "type": "single",
    "q": "張先生罹患大腸癌，醫師處方cetuximab + FOLFIRI（5-FU、leucovorin、irinotecan），依序回答下列三題。Premedication不須包含下列何者？",
    "o": [
-    "H2 blocker",
-    "H1 blocker",
-    "5-HT3 blocker",
+    "H₂ blocker",
+    "H₁ blocker",
+    "5-HT₃ blocker",
     "atropine"
    ],
    "a": 0,

@@ -162,7 +162,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt6'] = {
    "q": "關於慢性阻塞性肺病（COPD）的診斷與評估，下列敘述何者錯誤？",
    "o": [
     "任何人有呼吸困難、慢性咳嗽、咳痰等症狀，及有暴露於危險因子之病史，均須懷疑是否為COPD",
-    "肺量計檢查是臨床診斷COPD的必要工具，post bronchodilator FEV1/FVC的比值須小於0.7",
+    "肺量計檢查是臨床診斷COPD的必要工具，post bronchodilator FEV₁/FVC的比值須小於0.7",
     "理學檢查對於COPD的診斷之敏感度極高",
     "COPD評估的目的在決定疾病的嚴重性、呼氣氣流受阻的嚴重度、對病人健康的影響以及未來的風險（如急性惡化、入院或死亡），以協助治療處置"
    ],
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt6'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "判斷為嚴重慢性阻塞性肺病（severe COPD），其支氣管擴張試驗（bronchoilator test）後之肺功能檢測數值，除FEV1/FVC ＜ 0.7以外，FEV1是預測值的多少百分比（%）？",
+   "q": "判斷為嚴重慢性阻塞性肺病（severe COPD），其支氣管擴張試驗（bronchoilator test）後之肺功能檢測數值，除FEV₁/FVC ＜ 0.7以外，FEV₁是預測值的多少百分比（%）？",
    "o": [
     "50～69",
     "40～59",
@@ -245,10 +245,10 @@ window.APP_EXAM_PAPERS['rt-107-2-rt6'] = {
    "type": "single",
    "q": "氣喘病人安排支氣管擴張試驗，下列檢查結果何者代表是可逆性的氣道阻塞陽性反應？",
    "o": [
-    "FEV1增加10%且增加150 mL",
-    "FEV1增加10%且增加200 mL",
-    "FEV1增加15%且增加150 mL",
-    "FEV1增加12%且增加200 mL"
+    "FEV₁增加10%且增加150 mL",
+    "FEV₁增加10%且增加200 mL",
+    "FEV₁增加15%且增加150 mL",
+    "FEV₁增加12%且增加200 mL"
    ],
    "a": 3,
    "exp": "✅ (D) 成人氣喘診斷使用的擴張反應判準之一，是 FEV₁ 較用藥前增加至少 12%，且絕對增加量至少 200 mL。兩項均達標。\n❌ (A) 增加 10% 與 150 mL，百分比及容積都不足。\n❌ (B) 200 mL 達標，但 10% 未達百分比門檻。\n❌ (C) 15% 達標，但 150 mL 未達容積門檻。\n📚 出處：[GINA 氣喘指引－成人可變性呼氣氣流受限的診斷標準](https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf#page=29)"
@@ -304,7 +304,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt6'] = {
     "給予短效支氣管擴張劑，隨時評估治療反應",
     "症狀改善後，離院時開立口服類固醇40 mg prednisolone 5天",
     "症狀改善後，離院時開立口服抗生素7天",
-    "經治療後，動脈血液氣體分析呈現PaCO2 ＜ 40 mm Hg時，需安排住院"
+    "經治療後，動脈血液氣體分析呈現PaCO₂ ＜ 40 mm Hg時，需安排住院"
    ],
    "a": 3
   },
@@ -355,9 +355,9 @@ window.APP_EXAM_PAPERS['rt-107-2-rt6'] = {
    "q": "下列對methacholine支氣管激發試驗之敘述，何者正確？",
    "o": [
     "此試驗診斷氣喘病之特異性（specificity）很高",
-    "病人持續吸入 methacholine，氣道阻力增加至 20％ 時，此時的藥物濃度稱為 PC20",
-    "Methacholine PC20 值越高代表氣道高反應性越高",
-    "目前美國胸腔學會把 methacholine PC20 > 16 mg/mL 定義為不具有氣道高反應性"
+    "病人持續吸入 methacholine，氣道阻力增加至 20％ 時，此時的藥物濃度稱為 PC₂₀",
+    "Methacholine PC₂₀ 值越高代表氣道高反應性越高",
+    "目前美國胸腔學會把 methacholine PC₂₀ > 16 mg/mL 定義為不具有氣道高反應性"
    ],
    "a": 3,
    "exp": "✅ (D) 依傳統濃度法判讀，methacholine PC₂₀＞16 mg/mL 屬正常反應範圍，表示此次試驗未顯示氣道高反應性。\n❌ (A) 此試驗較敏感，但其他氣道疾病也可能呈陽性，對氣喘的特異性有限。\n❌ (B) PC₂₀ 是使 FEV₁ 較基準值下降 20% 的濃度，判準用的是 FEV₁。\n❌ (C) 越低濃度就能誘發同樣降幅，代表氣道反應性越高。\n📚 出處：[ERS 支氣管激發試驗技術標準－methacholine PC₂₀ 分級](https://publications.ersnet.org/content/erj/49/5/1601526)"
@@ -370,7 +370,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt6'] = {
    "o": [
     "疾病的評估包含病人之肺功能、急性發作次數及身體健康狀態",
     "modified British Medical Research Council（mMRC）問卷，分數愈高死亡風險愈高",
-    "病人第一秒用力吐氣容積（FEV1）與臨床症狀及生活品質有絕對的相關性",
+    "病人第一秒用力吐氣容積（FEV₁）與臨床症狀及生活品質有絕對的相關性",
     "經常急性發作的病人會導致病人肺功能下降速率增快"
    ],
    "a": 2,
@@ -618,7 +618,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt6'] = {
    "q": "關於脊柱後側彎（kyphoscoliosis）的敘述，下列何者錯誤？",
    "o": [
     "結核侵犯脊椎是原因之一",
-    "嚴重的病患FEV1/FVC ratio會明顯下降",
+    "嚴重的病患FEV₁/FVC ratio會明顯下降",
     "嚴重的病患，會出現高二氧化碳血症（hypercapnia）",
     "胸壁順應性（chest wall compliance）和肺部順應性（lung compliance）都會下降"
    ],
@@ -741,8 +741,8 @@ window.APP_EXAM_PAPERS['rt-107-2-rt6'] = {
    "q": "急性多發性神經炎，或稱格林－巴利症候群（Guillain-Barré syndrome），是一種急性的周邊神經病變，常會引發呼吸衰竭，下列那些指標是呼吸衰竭的危險因子？",
    "o": [
     "肺活量小於10 mL/kg",
-    "最大吸氣壓（PImax）低於-20 cm H2O",
-    "最大吐氣壓（PEmax）小於40 cm H2O",
+    "最大吸氣壓（PImax）低於-20 cm H₂O",
+    "最大吐氣壓（PEmax）小於40 cm H₂O",
     "顏面神經麻痺"
    ],
    "a": 2
@@ -767,7 +767,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt6'] = {
    "type": "single",
    "q": "神經肌肉疾病會影響呼吸功能，其肺功能變化為何？",
    "o": [
-    "一秒率（FEV1/FVC）下降",
+    "一秒率（FEV₁/FVC）下降",
     "肺活量（VC）下降",
     "全肺量（TLC）上升",
     "殘餘容積（RV）上升"
@@ -1101,7 +1101,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt6'] = {
    "q": "當教導病人使用用力呼氣技術（forced expiratory technique），在用力吐氣後接著進行橫膈呼吸（diaphragmatic breathing），其目的是：",
    "o": [
     "降低空氣滯積（air-trapping）",
-    "恢復病人的組織氧氣飽和度（StO2）",
+    "恢復病人的組織氧氣飽和度（StO₂）",
     "恢復肺容量（lung volume），避免疲倦",
     "讓病人有說話的時間"
    ],

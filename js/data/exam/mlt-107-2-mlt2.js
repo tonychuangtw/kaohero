@@ -751,7 +751,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt2'] = {
    "q": "下列何種檢驗不常用於macrocytic anemia的診斷？",
    "o": [
     "Complete blood count",
-    "Serum Vit.B12 level",
+    "Serum Vit.B₁₂ level",
     "Supravital stain",
     "RBC morphology"
    ],
@@ -762,7 +762,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt2'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "食物中的維生素B12經過胃形成複合體，再與迴腸中的那個表面接受體結合後，才能被人體吸收？",
+   "q": "食物中的維生素B₁₂經過胃形成複合體，再與迴腸中的那個表面接受體結合後，才能被人體吸收？",
    "o": [
     "Cubulin",
     "Intrinsic factor",
@@ -778,7 +778,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt2'] = {
    "type": "single",
    "q": "下列何者在周邊血液抹片中較易發現hypersegmented neutrophils？",
    "o": [
-    "Vit.B12 缺乏性貧血",
+    "Vit.B₁₂ 缺乏性貧血",
     "再生不良性貧血",
     "缺鐵性貧血",
     "海洋性貧血"
@@ -1056,7 +1056,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt2'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為血小板 P2Y12 receptor拮抗劑主要的作用機制？",
+   "q": "下列何者為血小板 P2Y₁₂ receptor拮抗劑主要的作用機制？",
    "o": [
     "抑制ADP作用，此抑制機制與阿斯匹靈相同",
     "抑制ADP作用，此抑制機制與阿斯匹靈不同",

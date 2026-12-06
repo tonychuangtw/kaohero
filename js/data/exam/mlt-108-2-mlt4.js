@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt4'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "檢測淋巴球或殺手細胞的細胞毒殺作用時，必須將放射性51Cr標示於下列何者？",
+   "q": "檢測淋巴球或殺手細胞的細胞毒殺作用時，必須將放射性⁵¹Cr標示於下列何者？",
    "o": [
     "作用細胞（effector cell）",
     "目標細胞（target cell）",
@@ -189,10 +189,10 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt4'] = {
    "type": "single",
    "q": "下圖是利用anti-CD19和anti-CD33與不同螢光標示的結合物所做的流式細胞儀（flow cytometry）分析結果，請問第4區中的細胞帶有何種CD標誌？",
    "o": [
-    "CD19-CD33-",
-    "CD19-CD33+",
-    "CD19+CD33-",
-    "CD19+CD33+"
+    "CD19⁻CD33⁻",
+    "CD19⁻CD33⁺",
+    "CD19⁺CD33⁻",
+    "CD19⁺CD33⁺"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：流式細胞儀以 anti-CD19（B 細胞標記）與 anti-CD33（髓系標記）雙染分析，第 4 區通常為 CD19 陽性、CD33 陰性之族群（即 B 細胞），對應 CD19+CD33−。\n❌ (A) CD19−CD33− 為不表現任何標記者（如部分淋巴或裸細胞群）。\n❌ (B) CD19−CD33+ 為髓系細胞（如單核球），非第 4 區。\n❌ (D) CD19+CD33+ 為雙陽性異常表現，罕見且非典型第 4 區。\n📚 出處：臨床流式細胞儀免疫表型分析（dual-parameter flow cytometry quadrant analysis）。",
@@ -246,10 +246,10 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt4'] = {
    "type": "single",
    "q": "下列敘述何者正確？",
    "o": [
-    "MHC class I呈獻內生性抗原給CD8+ T細胞",
-    "MHC class I呈獻外來抗原給CD4+ T細胞",
-    "MHC class II呈獻內生性抗原給CD4+ T細胞",
-    "MHC class II呈獻外來抗原給CD8+ T細胞"
+    "MHC class I呈獻內生性抗原給CD8⁺ T細胞",
+    "MHC class I呈獻外來抗原給CD4⁺ T細胞",
+    "MHC class II呈獻內生性抗原給CD4⁺ T細胞",
+    "MHC class II呈獻外來抗原給CD8⁺ T細胞"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：MHC class I 分子表現於所有有核細胞，將內生性（胞內合成）抗原片段呈獻給 CD8+ T 細胞，並活化毒殺作用。\n❌ (B) class I 呈獻給 CD8+ T 細胞，非 CD4+。\n❌ (C) class II 呈獻外來（exogenous）抗原給 CD4+ T 細胞，而非內生性。\n❌ (D) class II 呈獻給 CD4+ 而非 CD8+ T 細胞，方向均錯。\n📚 出處：Janeway's Immunobiology 抗原處理與呈獻章節（MHC I→CD8+、MHC II→CD4+）。"
@@ -626,9 +626,9 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt4'] = {
    "q": "欲使用電子顯微鏡檢測病毒，其所需之病毒濃度至少每mL要達到多少顆病毒顆粒？",
    "o": [
     "10",
-    "102～103",
-    "104～105",
-    "106～107"
+    "10²～10³",
+    "10⁴～10⁵",
+    "10⁶～10⁷"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：電子顯微鏡直接觀察病毒顆粒需要高濃度，一般檢體病毒量須達每mL約10⁶～10⁷顆以上才足以在視野中尋得病毒，故選D。\n❌ (A) 每mL僅10顆遠低於電鏡偵測極限。\n❌ (B) 10²～10³仍太低，不足以直接觀察。\n❌ (C) 10⁴～10⁵仍低於電鏡所需濃度，無法可靠偵測。\n📚 出處：Murray《Medical Microbiology》病毒診斷章（電子顯微鏡偵測極限約10⁶ virions/mL）；Fields Virology 診斷技術章。"
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt4'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "以103pfu的病毒感染105顆細胞，則MOI（multiplicity of infection）是多少？",
+   "q": "以10³pfu的病毒感染10⁵顆細胞，則MOI（multiplicity of infection）是多少？",
    "o": [
     "0.01",
     "1",
@@ -763,7 +763,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt4'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "陳先生40歲，其血液檢查結果：HBsAg（+）、HBeAg（+）、ALT升高、HBV DNA=5×106 copies/mL（高量），請問最相關的情況為下列何者？",
+   "q": "陳先生40歲，其血液檢查結果：HBsAg（+）、HBeAg（+）、ALT升高、HBV DNA=5×10⁶ copies/mL（高量），請問最相關的情況為下列何者？",
    "o": [
     "免疫清除期之慢性B型肝炎",
     "免疫容忍期之慢性B型肝炎",

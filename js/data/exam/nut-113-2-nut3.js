@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['nut-113-2-nut3'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "王小姐畢業後出國工作一直沒有追蹤腎功能，十年後返臺進行全身健康檢查發現glomerular filtrationrate為42 mL/min/1.73m2 、三個月後再追蹤仍為40 mL/min/1.73m2，王小姐目前為chronic kidney disease的第幾期？",
+   "q": "王小姐畢業後出國工作一直沒有追蹤腎功能，十年後返臺進行全身健康檢查發現glomerular filtrationrate為42 mL/min/1.73m²、三個月後再追蹤仍為40 mL/min/1.73m²，王小姐目前為chronic kidney disease的第幾期？",
    "o": [
     "G2",
     "G3a",
@@ -385,9 +385,9 @@ window.APP_EXAM_PAPERS['nut-113-2-nut3'] = {
    "type": "single",
    "q": "有關心臟衰竭（heart failure）病人的營養狀況和飲食治療策略，下列何者錯誤？",
    "o": [
-    "補充維生素B12（500微克／天）可以改善左心室血液射出率和症狀",
+    "補充維生素B₁₂（500微克／天）可以改善左心室血液射出率和症狀",
     "必須謹慎使用鈣補充劑，以免惡化病人心律不整",
-    "環形利尿劑治療可能增加病人維生素B1缺乏的風險",
+    "環形利尿劑治療可能增加病人維生素B₁缺乏的風險",
     "鎂缺乏與預後較差有關，應測量病人血鎂濃度"
    ],
    "a": 0,

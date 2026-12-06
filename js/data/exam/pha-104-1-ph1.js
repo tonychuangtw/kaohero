@@ -263,7 +263,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph1'] = {
    "type": "single",
    "q": "下列有關Loop diuretics藥理作用之敘述，何者錯誤？",
    "o": [
-    "會抑制Na+-K+-2Cl- symport",
+    "會抑制Na⁺-K⁺-2Cl⁻ symport",
     "使體內缺水時，尿液濃縮功能受抑制",
     "在過量喝水時，排出低濃度尿液之現象受抑制",
     "其利尿作用受非類固醇抗發炎藥物（NSAIDs）加強"
@@ -401,7 +401,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph1'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列消化性潰瘍治療藥物，何種是抑制H+, K+-ATPase？",
+   "q": "下列消化性潰瘍治療藥物，何種是抑制H⁺, K⁺-ATPase？",
    "o": [
     "Sucralfate",
     "Lansoprazole",
@@ -475,7 +475,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph1'] = {
    "o": [
     "可抑制心臟傳導",
     "會抑制glycogen synthase kinase-3（GSK-3）",
-    "可阻斷IP turnover，減少細胞內之IP3及DAG之合成",
+    "可阻斷IP turnover，減少細胞內之IP₃及DAG之合成",
     "可加強某些受體與G蛋白結合（coupling），如TSH受體"
    ],
    "a": 3,
@@ -548,7 +548,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph1'] = {
    "o": [
     "會縮短動作電位不反應期（Inactivation phase）的時間",
     "會抑制神經元連續性動作電位（Repetitive firing）的發生",
-    "為一種鈉離子管道阻斷劑（Na+ channel blocker）",
+    "為一種鈉離子管道阻斷劑（Na⁺ channel blocker）",
     "失神性小發作（Absence seizures）病人不適合使用Phenytoin"
    ],
    "a": 0,
@@ -586,12 +586,12 @@ window.APP_EXAM_PAPERS['pha-104-1-ph1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為C6H5-(CH2)11-COOH經β-oxidation之氧化裂解（oxidative cleavage）的最終代謝產物？",
+   "q": "下列何者為C₆H₅-(CH₂)₁₁-COOH經β-oxidation之氧化裂解（oxidative cleavage）的最終代謝產物？",
    "o": [
-    "C6H5-CH2-COOH",
-    "C6H5-(CH2)2-COOH",
-    "C6H5-(CH2)3-COOH",
-    "C6H5-COOH"
+    "C₆H₅-CH₂-COOH",
+    "C₆H₅-(CH₂)₂-COOH",
+    "C₆H₅-(CH₂)₃-COOH",
+    "C₆H₅-COOH"
    ],
    "a": 0,
    "exp": "✅ (A) 該酸的醯基鏈共 12 個碳（偶數），β-氧化每次移去兩個碳，最終停在苯環旁的苯乙酸。\n❌ (B) 3-苯丙酸是偶數鏈時不會出現的殘餘物。\n❌ (C) 4-苯丁酸是中間產物，會繼續被氧化。\n❌ (D) 苯甲酸是奇數碳鏈才會得到的終產物。\n📚 出處：Foye's Principles of Medicinal Chemistry"
@@ -658,10 +658,10 @@ window.APP_EXAM_PAPERS['pha-104-1-ph1'] = {
    "type": "single",
    "q": "下列何者的氧化產物為酮？",
    "o": [
-    "CH3CH(CH3)OH",
-    "(CH3)3COH",
-    "HOCH2CH2OH",
-    "CH3CH2OH"
+    "CH₃CH(CH₃)OH",
+    "(CH₃)₃COH",
+    "HOCH₂CH₂OH",
+    "CH₃CH₂OH"
    ],
    "a": 0,
    "exp": "✅ (A) 異丙醇屬二級醇，氧化後生成酮（丙酮）。\n❌ (B) 三級丁醇的羥基碳上沒有氫，不能被氧化。\n❌ (C) 乙二醇屬一級醇，氧化得醛與羧酸。\n❌ (D) 乙醇是一級醇，氧化得乙醛與醋酸。\n📚 出處：有機化學—醇類氧化"
@@ -670,7 +670,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列何種α1-adrenergic antagonist不具有quinazoline之結構？",
+   "q": "下列何種α₁-adrenergic antagonist不具有quinazoline之結構？",
    "o": [
     "Alfuzosin",
     "Prazosin",
@@ -700,7 +700,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph1'] = {
    "type": "single",
    "q": "下列有關trazodone之敘述，何者正確？",
    "o": [
-    "作用機轉為5-HT2 agonist",
+    "作用機轉為5-HT₂ agonist",
     "其結構與fluoxetine類似",
     "具有triazolopyridine之結構",
     "代謝為不具活性之m-chlorophenylpiperazine"
@@ -904,7 +904,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph1'] = {
    "o": [
     "Cinacalcet",
     "Raloxifene",
-    "Vitamin D3",
+    "Vitamin D₃",
     "Zoledronic acid"
    ],
    "a": 3,
@@ -1049,7 +1049,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph1'] = {
    "q": "下列有關nitrogen mustards的敘述，何者正確？",
    "o": [
     "是 bis(α-haloalkyl)amines",
-    "通式是Cl-CH2-CH2-NR-CH2-CH2-Cl",
+    "通式是Cl-CH₂-CH₂-NR-CH₂-CH₂-Cl",
     "此兩個氯原子會提高化學安定性",
     "會形成親電子性的carbonium ion"
    ],

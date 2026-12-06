@@ -566,7 +566,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad4'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "FOV為40 cm，matrix size為512×512，slice thickness為5 mm，則voxel size約為多少mm3？",
+   "q": "FOV為40 cm，matrix size為512×512，slice thickness為5 mm，則voxel size約為多少mm³？",
    "o": [
     "1",
     "2",

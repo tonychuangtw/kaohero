@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['rt-109-2-rt1'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "當血紅素氧飽和度（O2 saturation）為50%時，氧分壓約多少mm Hg？",
+   "q": "當血紅素氧飽和度（O₂ saturation）為50%時，氧分壓約多少mm Hg？",
    "o": [
     "17",
     "27",
@@ -457,8 +457,8 @@ window.APP_EXAM_PAPERS['rt-109-2-rt1'] = {
    "type": "single",
    "q": "正常心臟指數（cardiac index）為何？",
    "o": [
-    "3.5～5.0 L/min/m2",
-    "2.5～4.0 L/min/m2",
+    "3.5～5.0 L/min/m²",
+    "2.5～4.0 L/min/m²",
     "3.5～5.0 L/min",
     "2.5～4.0 L/min"
    ],
@@ -469,12 +469,12 @@ window.APP_EXAM_PAPERS['rt-109-2-rt1'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "呼吸性酸中毒時，其動脈血的pH值下降，而血漿重碳酸鹽濃度及PaCO2表現為何？",
+   "q": "呼吸性酸中毒時，其動脈血的pH值下降，而血漿重碳酸鹽濃度及PaCO₂表現為何？",
    "o": [
     "兩者皆下降",
-    "血漿重碳酸鹽濃度增加及PaCO2下降",
+    "血漿重碳酸鹽濃度增加及PaCO₂下降",
     "兩者皆上升",
-    "血漿重碳酸鹽濃度下降及PaCO2上升"
+    "血漿重碳酸鹽濃度下降及PaCO₂上升"
    ],
    "a": 2,
    "exp": "✅ (C) 單純呼吸性酸中毒源於肺泡通氣不足，PaCO₂上升、pH下降。急性緩衝使HCO₃⁻略升，慢性腎代償使其進一步上升。\n❌ (A) PaCO₂下降不符合二氧化碳滯留。\n❌ (B) HCO₃⁻雖可增加，但PaCO₂應上升。\n❌ (D) 若PaCO₂升高且HCO₃⁻降低，須考慮合併代謝性酸中毒。\n📚 出處：酸鹼生理學「呼吸性酸中毒的急性緩衝與腎代償」"
@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['rt-109-2-rt1'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "40歲使用呼吸器的男性病人，測量其潮氣容積為600 mL，呼吸次數為每分鐘10下，吐氣末（end-tidal）CO2為30 mm Hg，動脈血氣體分析為：pH = 7.35、PaCO2 = 50 mm Hg、HCO3- = 26 mmol/L、PaO2= 80 mm Hg，該病人的肺泡通氣量（alveolar ventilation）為多少mL/min？",
+   "q": "40歲使用呼吸器的男性病人，測量其潮氣容積為600 mL，呼吸次數為每分鐘10下，吐氣末（end-tidal）CO₂為30 mm Hg，動脈血氣體分析為：pH = 7.35、PaCO₂ = 50 mm Hg、HCO3⁻ = 26 mmol/L、PaO₂= 80 mm Hg，該病人的肺泡通氣量（alveolar ventilation）為多少mL/min？",
    "o": [
     "3130",
     "4832",
@@ -566,12 +566,12 @@ window.APP_EXAM_PAPERS['rt-109-2-rt1'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "二氧化碳產生量（carbon dioxide production rates）若從200 mL/min增加為300 mL/min，則肺泡通氣量（alveolar ventilation）與PaCO2的曲線圖，會如何改變？",
+   "q": "二氧化碳產生量（carbon dioxide production rates）若從200 mL/min增加為300 mL/min，則肺泡通氣量（alveolar ventilation）與PaCO₂的曲線圖，會如何改變？",
    "o": [
     "曲線會向右偏移",
     "曲線會向左偏移",
     "曲線並不會改變",
-    "曲線上，在相同肺泡通氣量（alveolar ventilation）下，二氧化碳產生量越多，則PaCO2越低"
+    "曲線上，在相同肺泡通氣量（alveolar ventilation）下，二氧化碳產生量越多，則PaCO₂越低"
    ],
    "a": 0,
    "exp": "✅ (A) PaCO₂與「二氧化碳產生量÷肺泡通氣量」成正比。產生量由200升至300 mL/min，要維持同一PaCO₂，通氣量須增至1.5倍，曲線向右移。\n❌ (B) 左移表示同一PaCO₂所需通氣量減少。\n❌ (C) 產生量是方程式的變數，改變後曲線也會改變。\n❌ (D) 通氣量固定時，產生量越多，PaCO₂越高。\n📚 出處：呼吸生理學「肺泡通氣方程式」"
@@ -608,7 +608,7 @@ window.APP_EXAM_PAPERS['rt-109-2-rt1'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "肺泡中CO2分壓（PACO2）與mean carbon dioxide pressure of mixed-expired gas（PĒCO2）之間的差值，與下列何者成正比？",
+   "q": "肺泡中CO₂分壓（PACO₂）與mean carbon dioxide pressure of mixed-expired gas（PĒCO₂）之間的差值，與下列何者成正比？",
    "o": [
     "每分鐘通氣量（minute ventilation）",
     "解剖性無效腔容積（anatomical dead space volume）",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['rt-109-2-rt1'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "容積不變的密閉容器內，氣體壓力為50 cm H2O，當溫度由攝氏10度上升至攝氏28度時，其壓力約為多少cmH2O？",
+   "q": "容積不變的密閉容器內，氣體壓力為50 cm H₂O，當溫度由攝氏10度上升至攝氏28度時，其壓力約為多少cmH₂O？",
    "o": [
     "47",
     "50",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['rt-109-2-rt1'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "在成人的肺動脈中混合靜脈血的氧分壓（partial pressure of oxygen in mixed venous blood, P O2）平均值（mmHg）為何？",
+   "q": "在成人的肺動脈中混合靜脈血的氧分壓（partial pressure of oxygen in mixed venous blood, P O₂）平均值（mmHg）為何？",
    "o": [
     "40",
     "46",
@@ -677,12 +677,12 @@ window.APP_EXAM_PAPERS['rt-109-2-rt1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "關於第一秒用力吐氣容積（forced expiratory volume, FEV1）和用力肺活量（forced vital capacity, FVC）的比值（FEV1/FVC），下列敘述何者正確？",
+   "q": "關於第一秒用力吐氣容積（forced expiratory volume, FEV₁）和用力肺活量（forced vital capacity, FVC）的比值（FEV₁/FVC），下列敘述何者正確？",
    "o": [
-    "不論是阻塞性肺病或侷限性肺病，FEV1/FVC皆下降",
-    "於阻塞性肺病，FEV1/FVC下降",
-    "於侷限性肺病，FEV1/FVC下降",
-    "於阻塞性肺病，FEV1/FVC上升"
+    "不論是阻塞性肺病或侷限性肺病，FEV₁/FVC皆下降",
+    "於阻塞性肺病，FEV₁/FVC下降",
+    "於侷限性肺病，FEV₁/FVC下降",
+    "於阻塞性肺病，FEV₁/FVC上升"
    ],
    "a": 1,
    "exp": "✅ (B) 阻塞性肺病使呼氣流速受限，第一秒吐出的容積比總用力肺活量減少得更多，因此FEV₁/FVC下降。\n❌ (A) 單純侷限性肺病通常保留正常或偏高的比值。\n❌ (C) 侷限性肺病主要是肺容積減少，FEV₁可隨FVC成比例下降。\n❌ (D) 阻塞時第一秒難以快速排氣，比值應下降。\n📚 出處：肺功能檢查「阻塞型與侷限型通氣障礙」"
@@ -877,9 +877,9 @@ window.APP_EXAM_PAPERS['rt-109-2-rt1'] = {
    "q": "代謝性酸中毒（metabolic acidosis）時的動脈血氣體分析結果，下列何者最不合理？",
    "o": [
     "pH = 7.3",
-    "[HCO -] = 30 mEq/L",
-    "PaCO2 = 20 mm Hg",
-    "PaO2 = 80 mm Hg"
+    "[HCO₃⁻] = 30 mEq/L",
+    "PaCO₂ = 20 mm Hg",
+    "PaO₂ = 80 mm Hg"
    ],
    "a": 1,
    "exp": "✅ (B) 單純代謝性酸中毒的原發變化是HCO₃⁻下降。30 mEq/L高於一般約22～26 mEq/L的範圍，最不符合。\n❌ (A) pH 7.3低於7.35，符合酸血症。\n❌ (C) 代償性過度通氣可使PaCO₂下降，嚴重時可達20 mmHg。\n❌ (D) PaO₂反映氧合狀態，80 mmHg可與代謝性酸中毒並存。\n📚 出處：動脈血氣判讀「代謝性酸中毒與呼吸代償」"
@@ -989,7 +989,7 @@ window.APP_EXAM_PAPERS['rt-109-2-rt1'] = {
    "q": "下列何種藥物併用容易產生hyperglycemia，hyperlipidemia及hyperuricemia副作用？",
    "o": [
     "β blockers與thiazide diuretics",
-    "ACEI與K+-sparing diuretics",
+    "ACEI與K⁺-sparing diuretics",
     "digoxin與thiazide與loop diuretics",
     "carbamazepine與thiazide diuretics"
    ],
@@ -1046,7 +1046,7 @@ window.APP_EXAM_PAPERS['rt-109-2-rt1'] = {
    "o": [
     "吸入劑型（inhaled）corticosteroids常用於治療急性氣喘發作",
     "glucocorticoid的療效主要導因於抗發炎作用（anti-inflammatory effects）",
-    "合併corticosteroid和β2-agonist兩種藥物之劑型，如advair常用於治療氣喘",
+    "合併corticosteroid和β₂-agonist兩種藥物之劑型，如advair常用於治療氣喘",
     "glucocorticoid可能造成失眠（insomnia）的副作用"
    ],
    "a": 0,

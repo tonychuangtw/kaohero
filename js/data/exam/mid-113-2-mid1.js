@@ -260,10 +260,10 @@ window.APP_EXAM_PAPERS['mid-113-2-mid1'] = {
    "type": "single",
    "q": "身體發生代謝性酸中毒（metabolic acidosis）時，下列敘述何者正確？",
    "o": [
-    "血液中氫離子上升，重碳酸根（HCO -）下降",
-    "血液中氫離子下降，重碳酸根（HCO -）上升",
-    "血液中氫離子上升，重碳酸根（HCO -）上升",
-    "血液中氫離子下降，重碳酸根（HCO -）下降"
+    "血液中氫離子上升，重碳酸根（HCO₃⁻）下降",
+    "血液中氫離子下降，重碳酸根（HCO₃⁻）上升",
+    "血液中氫離子上升，重碳酸根（HCO₃⁻）上升",
+    "血液中氫離子下降，重碳酸根（HCO₃⁻）下降"
    ],
    "a": 0,
    "fig": "img/q/113090_310_11_18.webp"
@@ -526,7 +526,7 @@ window.APP_EXAM_PAPERS['mid-113-2-mid1'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列何者會與胃壁細胞上的氫離子幫浦（H+/K+-ATPase proton pump）結合而抑制胃酸分泌？",
+   "q": "下列何者會與胃壁細胞上的氫離子幫浦（H⁺/K⁺-ATPase proton pump）結合而抑制胃酸分泌？",
    "o": [
     "famotidine",
     "omeprazole",

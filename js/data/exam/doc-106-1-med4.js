@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med4'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "2個月大女嬰，咳嗽已有3個星期之久，近幾天甚至偶爾咳至唇色發紫，這陣子並無發燒現象。血液檢查WBC為 26,500/mm3，neutrophil為25%，lymphocyte為70%，鼻咽檢體的RSV（respiratory syncytial virus）antigen檢查 結果為陰性反應，其最有可能之致病菌為何？",
+   "q": "2個月大女嬰，咳嗽已有3個星期之久，近幾天甚至偶爾咳至唇色發紫，這陣子並無發燒現象。血液檢查WBC為 26,500/mm³，neutrophil為25%，lymphocyte為70%，鼻咽檢體的RSV（respiratory syncytial virus）antigen檢查 結果為陰性反應，其最有可能之致病菌為何？",
    "o": [
     "adenovirus",
     "Bordetella pertussis",
@@ -145,10 +145,10 @@ window.APP_EXAM_PAPERS['doc-106-1-med4'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "8歲氣喘男童，最近3個月內，於白天出現氣喘症狀的次數平均一星期少於1次，一個月內半夜因咳嗽而醒來也少於2次，其 FEV1＞80%的預測值，給與下列何種藥物最適當？",
+   "q": "8歲氣喘男童，最近3個月內，於白天出現氣喘症狀的次數平均一星期少於1次，一個月內半夜因咳嗽而醒來也少於2次，其 FEV₁＞80%的預測值，給與下列何種藥物最適當？",
    "o": [
-    "吸入型短效支氣管擴張劑（inhaled short-acting β2 agonist）",
-    "吸入型長效支氣管擴張劑（inhaled long-acting β2 agonist）",
+    "吸入型短效支氣管擴張劑（inhaled short-acting β₂ agonist）",
+    "吸入型長效支氣管擴張劑（inhaled long-acting β₂ agonist）",
     "吸入型類固醇（inhaled corticosteroid）",
     "吸入型類固醇倂用口服白三烯素受體結抗劑（inhaled corticosteroid + oral leukotriene receptor antagonist）"
    ],
@@ -315,7 +315,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med4'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "5歲男童因為腹瀉3天，有脫水現象被送到急診。抽血檢查發現，血清鈉離子：142 mEq/L，鉀離子：3.6 mEq/L，氯離子：115 mEq/L，肌酐酸（creatinine）：1.1 mg/dL。動脈血液氣體分析為pH=7.12，PCO2=50 mmHg，HCO3-=14 mmol/L。下列何者 正確？",
+   "q": "5歲男童因為腹瀉3天，有脫水現象被送到急診。抽血檢查發現，血清鈉離子：142 mEq/L，鉀離子：3.6 mEq/L，氯離子：115 mEq/L，肌酐酸（creatinine）：1.1 mg/dL。動脈血液氣體分析為pH=7.12，PCO₂=50 mmHg，HCO₃⁻=14 mmol/L。下列何者 正確？",
    "o": [
     "normal anion gap metabolic acidosis with respiratory acidosis",
     "high anion gap metabolic acidosis with respiratory acidosis",
@@ -980,7 +980,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med4'] = {
     "抑制酒精代謝過程中的aldehyde dehydrogenase",
     "抑制酒精代謝過程中的alcohol dehydrogenase",
     "抑制GABA type A receptors（GABAA）在alcohol ion channel activity的作用",
-    "抑制serotonin 5-HT3 receptors在alcohol ion channel activity的作用"
+    "抑制serotonin 5-HT₃ receptors在alcohol ion channel activity的作用"
    ],
    "a": 0,
    "exp": "✅ (A) disulfiram 抑制乙醛脫氫酶，使乙醇代謝停在「乙醛」而大量堆積，喝酒後立刻臉紅、心悸、噁心嘔吐與頭痛——靠這種嫌惡反應嚇阻飲酒。\n❌ (B) 抑制乙醇脫氫酶的是 fomepizole，用於甲醇與乙二醇中毒。\n❌ (C) 作用於 GABA-A 的是苯二氮平類與 acamprosate（後者主要調節麩胺酸系統）。\n❌ (D) 血清素 5-HT3 拮抗劑（ondansetron）曾被研究用於酒癮，但不是 disulfiram 的機轉。\n📚 出處：Katzung Basic & Clinical Pharmacology, 15th ed., Ch. The Alcohols。"

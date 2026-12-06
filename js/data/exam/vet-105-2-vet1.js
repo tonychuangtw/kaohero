@@ -80,7 +80,7 @@ window.APP_EXAM_PAPERS['vet-105-2-vet1'] = {
     "endothelin 1",
     "von Willebrand's factor",
     "E-selectin",
-    "prostacyclin（PGI2）"
+    "prostacyclin（PGI₂）"
    ],
    "a": 0,
    "exp": "✅ (A) 內皮素一由血管內皮釋放，作用於血管平滑肌，使細胞內鈣離子上升，促使血管收縮。\n❌ (B) von Willebrand 因子協助血小板黏附於受損血管壁。\n❌ (C) E-selectin 促使白血球在活化的內皮表面滾動。\n❌ (D) 前列環素可舒張血管，並抑制血小板聚集。\n📚 出處：血管生理學「內皮衍生血管活性物質」"
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['vet-105-2-vet1'] = {
    "type": "single",
    "q": "下列有關大腦皮質部薄層狀壞死（cortical laminar necrosis），何者錯誤？",
    "o": [
-    "發生在維生素B1缺乏的牛羊",
+    "發生在維生素B₁缺乏的牛羊",
     "發生在豬食鹽中毒",
     "發生在一氧化碳中毒",
     "發生在家禽腦軟化症"
@@ -493,7 +493,7 @@ window.APP_EXAM_PAPERS['vet-105-2-vet1'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列有關動物發生diffuse hyperplastic goiter後，因碘的供應恢復正常或因年紀老化需求下降所引致的退化期或後期之colloidgoiter的描述，何者正確？①廣泛性細胞增生 ②endocytosis的作用降低 ③TSH濃度升高 ④T3及T4濃度正常",
+   "q": "下列有關動物發生diffuse hyperplastic goiter後，因碘的供應恢復正常或因年紀老化需求下降所引致的退化期或後期之colloidgoiter的描述，何者正確？①廣泛性細胞增生 ②endocytosis的作用降低 ③TSH濃度升高 ④T₃及T₄濃度正常",
    "o": [
     "①②③",
     "①②④",

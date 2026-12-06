@@ -218,10 +218,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt4'] = {
    "type": "single",
    "q": "下列敘述何者正確？",
    "o": [
-    "MHC class I呈獻內生性抗原給CD4+ T細胞",
-    "MHC class I呈獻外來抗原給CD4+ T細胞",
-    "MHC class II呈獻內生性抗原給CD4+ T細胞",
-    "MHC class II呈獻外來抗原給CD4+ T細胞"
+    "MHC class I呈獻內生性抗原給CD4⁺ T細胞",
+    "MHC class I呈獻外來抗原給CD4⁺ T細胞",
+    "MHC class II呈獻內生性抗原給CD4⁺ T細胞",
+    "MHC class II呈獻外來抗原給CD4⁺ T細胞"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：MHC class II 分子表現於抗原呈現細胞，將經內吞處理的外源性（exogenous）抗原片段呈獻給 CD4+ 輔助 T 細胞，故選 D。\n❌ (A) MHC class I 呈獻內生性抗原，但對象是 CD8+ 毒殺 T 細胞，非 CD4+。\n❌ (B) MHC class I 呈獻的是內生性（細胞內）抗原，不是外來抗原，配對對象亦為 CD8+。\n❌ (C) MHC class II 呈獻的是外源性抗原，非內生性抗原。\n📚 出處：Janeway's Immunobiology 第 5 章 Antigen Recognition by T Lymphocytes（MHC class I 呈獻內生性抗原給 CD8+ T 細胞、class II 呈獻外源性抗原給 CD4+ T 細胞）。"

@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "當給一位急性呼吸窘迫症候群（ARDS）的病人壓力控制型（pressure-controlled）通氣模式，已知他的呼吸系統順應性為25mL/cm H2O，氣道阻力為10 cm H2O/L/sec，則其吸氣時間至少須設定多少秒，方可使欲給與之潮氣容積完全送入病人的呼吸系統內？",
+   "q": "當給一位急性呼吸窘迫症候群（ARDS）的病人壓力控制型（pressure-controlled）通氣模式，已知他的呼吸系統順應性為25mL/cm H₂O，氣道阻力為10 cm H₂O/L/sec，則其吸氣時間至少須設定多少秒，方可使欲給與之潮氣容積完全送入病人的呼吸系統內？",
    "o": [
     "0.3",
     "0.7",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列有關胸甲與鐵肺的比較，何者正確？ ①均屬於負壓呼吸器 ②在吸氣末期氣道壓均為0 cm H2O ③吸氣期胸廓外壓皆下降 ④鐵肺的使用較胸甲更容易產生心輸出量下降",
+   "q": "下列有關胸甲與鐵肺的比較，何者正確？ ①均屬於負壓呼吸器 ②在吸氣末期氣道壓均為0 cm H₂O ③吸氣期胸廓外壓皆下降 ④鐵肺的使用較胸甲更容易產生心輸出量下降",
    "o": [
     "僅①②④",
     "僅①③④",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "病人肺順應性為200 mL/cm H2O，胸廓順應性為200 mL/cm H2O，則呼吸系統的順應性為多少mL/cm H2O？",
+   "q": "病人肺順應性為200 mL/cm H₂O，胸廓順應性為200 mL/cm H₂O，則呼吸系統的順應性為多少mL/cm H₂O？",
    "o": [
     "100",
     "200",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "病人使用壓力控制型通氣模式，吐氣末陽壓為5 cm H2O，吸氣壓力為PEEP之上15 cm H2O，其吸氣末期的肺泡壓、尖峰氣道壓、經胸廓壓各為多少cm H2O？",
+   "q": "病人使用壓力控制型通氣模式，吐氣末陽壓為5 cm H₂O，吸氣壓力為PEEP之上15 cm H₂O，其吸氣末期的肺泡壓、尖峰氣道壓、經胸廓壓各為多少cm H₂O？",
    "o": [
     "20，20，20",
     "15，20，15",
@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "type": "single",
    "q": "下列有關高頻陽壓通氣（HFPPV）之敘述，何者錯誤？",
    "o": [
-    "在 low rate，可增進 CO2 排除",
+    "在 low rate，可增進 CO₂ 排除",
     "在 high rate，可改善氧合",
     "在自呼時可開啟 demand valve",
     "大部分是 pressure cycle"
@@ -229,11 +229,11 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "病人使用CPAP 10 cm H2O、FiO2 0.5時，呼吸次數為36次／分、pH 7.25、PaCO2 54 mm Hg、PaO2 65 mm Hg，此時該如何處置？",
+   "q": "病人使用CPAP 10 cm H₂O、FiO₂ 0.5時，呼吸次數為36次／分、pH 7.25、PaCO₂ 54 mm Hg、PaO₂ 65 mm Hg，此時該如何處置？",
    "o": [
-    "將CPAP 提高至15 cm H2O",
-    "將FiO2 提高至0.6",
-    "將CPAP 降低至5 cm H2O",
+    "將CPAP 提高至15 cm H₂O",
+    "將FiO₂ 提高至0.6",
+    "將CPAP 降低至5 cm H₂O",
     "立即使用呼吸器輔助通氣"
    ],
    "a": 3,
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "病人使用PB 840的壓力支持型通氣（PSV）模式，當設定支持壓力為18 cm H2O，吐氣末陽壓6 cm H2O時，病人表示呼吸不順，此時呼吸器顯示呼吸次數為22 bpm，潮氣容積650 mL，波型呈現air trapping，下列何者可以改善這種狀況？ ①降低支持壓力 ②調高支持壓力 ③調高吐氣敏感度（expiratory sensitivity） ④調高吐氣末陽壓",
+   "q": "病人使用PB 840的壓力支持型通氣（PSV）模式，當設定支持壓力為18 cm H₂O，吐氣末陽壓6 cm H₂O時，病人表示呼吸不順，此時呼吸器顯示呼吸次數為22 bpm，潮氣容積650 mL，波型呈現air trapping，下列何者可以改善這種狀況？ ①降低支持壓力 ②調高支持壓力 ③調高吐氣敏感度（expiratory sensitivity） ④調高吐氣末陽壓",
    "o": [
     "僅①③",
     "僅②③",
@@ -317,9 +317,9 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "q": "有關Maquet Servo 300壓力調節容積控制型（pressure-regulated volume control, PRVC）通氣模式之敘述，下列何者錯誤？",
    "o": [
     "兼具壓力和容積控制型通氣的優點，尖峰氣道壓如一般設限",
-    "第一次呼吸先給予高於PEEP 5（或10）cm H2O的通氣壓力，並測量病人壓力和容積關係",
+    "第一次呼吸先給予高於PEEP 5（或10）cm H₂O的通氣壓力，並測量病人壓力和容積關係",
     "每2～4次呼吸可調整吸氣壓力至潮氣容積的75% 給氣",
-    "潮氣容積不足時呼吸器自動上調壓力，潮氣容積太大時下調壓力，每次以±3 cm H2O為限"
+    "潮氣容積不足時呼吸器自動上調壓力，潮氣容積太大時下調壓力，每次以±3 cm H₂O為限"
    ],
    "a": 0
   },
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "一名體重70公斤ARDS病人，呼吸器設定條件何者適當？ ①VT：420 mL，維持高原壓（Pplat）低於30 cm H2O ②FiO2：100%，維持SaO2≧95% ③PEEP：20 cm H2O，維持SaO2≧90% ④VT：500 mL，維持PaCO2≦40 mm Hg",
+   "q": "一名體重70公斤ARDS病人，呼吸器設定條件何者適當？ ①VT：420 mL，維持高原壓（Pplat）低於30 cm H₂O ②FiO₂：100%，維持SaO₂≧95% ③PEEP：20 cm H₂O，維持SaO₂≧90% ④VT：500 mL，維持PaCO₂≦40 mm Hg",
    "o": [
     "僅①②③",
     "僅②③④",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "病人呼吸次數：15 bpm，潮氣容積：600 mL，PaCO2：40 mm Hg，P CO2（吐出氣體CO2平均分壓）：28 mm Hg，則其全部無效腔（total deadspace）約為多少mL？",
+   "q": "病人呼吸次數：15 bpm，潮氣容積：600 mL，PaCO₂：40 mm Hg，P CO₂（吐出氣體CO₂平均分壓）：28 mm Hg，則其全部無效腔（total deadspace）約為多少mL？",
    "o": [
     "60",
     "167",
@@ -455,8 +455,8 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "type": "single",
    "q": "下列何者不是使用PEEP的適應症？",
    "o": [
-    "Toxic FiO2",
-    "PaCO2高於60 mm Hg",
+    "Toxic FiO₂",
+    "PaCO₂高於60 mm Hg",
     "Flail chest",
     "Intrapulmonary shunt"
    ],
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "理想體重70公斤的男病人，因兩側病毒性肺炎使用呼吸器的VC-CMV模式，因使用鎮定劑無自主呼吸。其呼吸器設定如下：VT= 600 mL，f = 12 bpm，PEEP = 5 cm H2O，FiO2 = 0.6，peak flow = 60 L/min。其 peak airway pressure = 40 cm H2O，Pplat = 34 cm H2O。動脈血液氣體分析：pH = 7.50，PaCO2 = 35 mm Hg，PaO2 = 60 mm Hg。下列有關呼吸器設定的調整，何者正確？ ①降低 VT = 420 mL ②增加 f = 18/min ③調升 PEEP ④增加 peak flow = 80 L/min",
+   "q": "理想體重70公斤的男病人，因兩側病毒性肺炎使用呼吸器的VC-CMV模式，因使用鎮定劑無自主呼吸。其呼吸器設定如下：VT = 600 mL，f = 12 bpm，PEEP = 5 cm H₂O，FiO₂ = 0.6，peak flow = 60 L/min。其 peak airway pressure = 40 cm H₂O，Pplat = 34 cm H₂O。動脈血液氣體分析：pH = 7.50，PaCO₂ = 35 mm Hg，PaO₂ = 60 mm Hg。下列有關呼吸器設定的調整，何者正確？ ①降低 VT = 420 mL ②增加 f = 18/min ③調升 PEEP ④增加 peak flow = 80 L/min",
    "o": [
     "僅①③",
     "僅①②③",
@@ -567,7 +567,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "type": "single",
    "q": "下列何者不屬於自主呼吸測試（spontaneous breathing trial）？",
    "o": [
-    "壓力支持通氣5～7 cm H2O加上吐氣末陽壓（PEEP）5 cm H2O",
+    "壓力支持通氣5～7 cm H₂O加上吐氣末陽壓（PEEP）5 cm H₂O",
     "適應支持型通氣（adaptive support ventilation, ASV）",
     "連續氣道陽壓（continuous positive airway pressure, CPAP）",
     "T型管（T-piece）呼吸"
@@ -592,7 +592,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "病人在使用輔助控制型通氣（ACMV）模式時，下列那些設定會影響他的PaCO2？ ①呼吸次數 ②吐氣末陽壓 ③吸入氧濃度 ④潮氣容積 ⑤最大吸氣流速",
+   "q": "病人在使用輔助控制型通氣（ACMV）模式時，下列那些設定會影響他的PaCO₂？ ①呼吸次數 ②吐氣末陽壓 ③吸入氧濃度 ④潮氣容積 ⑤最大吸氣流速",
    "o": [
     "僅①②",
     "僅②③",
@@ -610,7 +610,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "o": [
     "男性每分鐘通氣量等於4倍體表面積",
     "體溫＞37℃時，每增加1℃，每分鐘通氣量增加13%",
-    "維持肺泡壓力小於30 cm H2O",
+    "維持肺泡壓力小於30 cm H₂O",
     "呼吸次數＝每分鐘通氣量／潮氣容積"
    ],
    "a": 1,
@@ -636,10 +636,10 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "type": "single",
    "q": "急性呼吸窘迫症候群（ARDS）病人接受正壓通氣時，下列那種情況造成肺部損傷機率最低？",
    "o": [
-    "peak airway pressure 45 cm H2O，PEEP 2 cm H2O",
-    "VT 15 mL/kg，PEEP 20 cm H2O",
-    "VT 5 mL/kg，PEEP 15 cm H2O",
-    "peak airway pressure 40 cm H2O，PEEP 15 cm H2O"
+    "peak airway pressure 45 cm H₂O，PEEP 2 cm H₂O",
+    "VT 15 mL/kg，PEEP 20 cm H₂O",
+    "VT 5 mL/kg，PEEP 15 cm H₂O",
+    "peak airway pressure 40 cm H₂O，PEEP 15 cm H₂O"
    ],
    "a": 2,
    "exp": "✅ (C) 每公斤預測體重 5 mL 落在肺保護範圍。若病人能耐受，適當 PEEP 可維持肺泡開放，減少反覆塌陷與再開啟。\n❌ (A) 尖峰壓高且 PEEP 僅 2，未兼顧壓力負荷與吐氣末肺泡塌陷。\n❌ (B) VT 15 mL/kg 過大，即使提高 PEEP，仍可能造成過度伸展。\n❌ (D) 單有尖峰壓與 PEEP，無法確認潮氣容積及高原壓在安全範圍。\n📚 出處：[ATS／ESICM／SCCM 成人 ARDS 指引－潮氣容積與吸氣壓限制](https://www.thoracic.org/statements/resources/cc/ards-guidelines.pdf)"
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "假設肺泡的撐開壓（open pressure）是20 cm H2O，則尖峰吸氣壓（PIP）和吐氣末正壓（PEEP）分別為多少cm H2O，才可以撐開肺泡？",
+   "q": "假設肺泡的撐開壓（open pressure）是20 cm H₂O，則尖峰吸氣壓（PIP）和吐氣末正壓（PEEP）分別為多少cm H₂O，才可以撐開肺泡？",
    "o": [
     "25，5",
     "20，5",
@@ -1010,7 +1010,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "侷限性胸廓疾病（restrictive thoracic disorders）患者，當穩定時候的動脈血中二氧化碳分壓（PaCO2）最大超過多少mm Hg時，就應考慮長期使用非侵襲性陽壓呼吸器？",
+   "q": "侷限性胸廓疾病（restrictive thoracic disorders）患者，當穩定時候的動脈血中二氧化碳分壓（PaCO₂）最大超過多少mm Hg時，就應考慮長期使用非侵襲性陽壓呼吸器？",
    "o": [
     "40",
     "45",
@@ -1038,7 +1038,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "某病人使用非侵襲性陽壓呼吸器的spontaneous/timed通氣模式，原始設定IPAP 15 cm H2O、EPAP 5 cm H2O，呼吸器設定次數14 bpm，病人呼吸次數小於14 bpm。因為病人血氧降低，更改設定為IPAP 15 cm H2O、EPAP 8 cm H2O，呼吸器設定次數14 bpm，病人呼吸次數18 bpm。關於上述變動，下列敘述何者錯誤？",
+   "q": "某病人使用非侵襲性陽壓呼吸器的spontaneous/timed通氣模式，原始設定IPAP 15 cm H₂O、EPAP 5 cm H₂O，呼吸器設定次數14 bpm，病人呼吸次數小於14 bpm。因為病人血氧降低，更改設定為IPAP 15 cm H₂O、EPAP 8 cm H₂O，呼吸器設定次數14 bpm，病人呼吸次數18 bpm。關於上述變動，下列敘述何者錯誤？",
    "o": [
     "此設定之更動應可改善血氧",
     "原先設定時，病人主要接受壓力控制型通氣模式",
@@ -1071,7 +1071,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
     "為了改善病人與呼吸器的不同步（patient-ventilator asynchrony），應儘量讓病人啟動（trigger）呼吸器",
     "為了降低血中的二氧化碳分壓，容積型通氣模式應列為優先選項",
     "為了讓呼吸肌肉得到足夠的休息，備用（back-up）呼吸次數最好超過15~20 bpm",
-    "為了避免病人胃脹氣，吸氣氣道陽壓不宜超過15 cm H2O"
+    "為了避免病人胃脹氣，吸氣氣道陽壓不宜超過15 cm H₂O"
    ],
    "a": 2
   },
@@ -1095,9 +1095,9 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "type": "single",
    "q": "病人有下列何項情況時，不適合長期居家使用呼吸器？",
    "o": [
-    "FiO2 < 0.4",
+    "FiO₂ < 0.4",
     "剛做完氣管切開手術",
-    "PEEP < 10 cm H2O",
+    "PEEP < 10 cm H₂O",
     "不需要持續侵入性監測"
    ],
    "a": 1,

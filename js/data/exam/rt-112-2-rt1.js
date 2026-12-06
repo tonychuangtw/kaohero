@@ -367,10 +367,10 @@ window.APP_EXAM_PAPERS['rt-112-2-rt1'] = {
    "type": "single",
    "q": "在功能肺餘量下，吸氣流量為0.5 L/sec時，正常成人的呼吸道阻力為：",
    "o": [
-    "0.5～1.5 cm H2O/L/sec",
-    "2.0～2.5 L/cm H2O/sec",
-    "0.5～1.5 L/cm H2O/sec",
-    "2.0～2.5 cm H2O/L/sec"
+    "0.5～1.5 cm H₂O/L/sec",
+    "2.0～2.5 L/cm H₂O/sec",
+    "0.5～1.5 L/cm H₂O/sec",
+    "2.0～2.5 cm H₂O/L/sec"
    ],
    "a": 0,
    "exp": "✅ (A) 呼吸道阻力等於壓差除以流量。在功能肺餘量、吸氣流量0.5 L/s時，成人參考值約為0.5～1.5 cmH₂O／(L/s)。\n❌ (B) L／(cmH₂O·s)是流量除以壓差，表示氣道傳導度。\n❌ (C) 數字雖相同，單位卻是阻力的倒數。\n❌ (D) 2.0～2.5高於題定測量條件下的參考範圍。\n📚 出處：功能肺餘量下的氣道阻力與氣道傳導度。"
@@ -451,9 +451,9 @@ window.APP_EXAM_PAPERS['rt-112-2-rt1'] = {
    "type": "single",
    "q": "下列有關呼吸性酸中毒治療的敘述，何者錯誤？",
    "o": [
-    "應儘速矯正回正常，使PaCO2≤40 mm Hg",
+    "應儘速矯正回正常，使PaCO₂≤40 mm Hg",
     "Naloxone可用於opiate造成之呼吸性酸中毒",
-    "用NaHCO3矯正pH值是不對的",
+    "用NaHCO₃矯正pH值是不對的",
     "Aminophylline可用來刺激呼吸，但要監測其濃度"
    ],
    "a": 0,
@@ -465,10 +465,10 @@ window.APP_EXAM_PAPERS['rt-112-2-rt1'] = {
    "type": "single",
    "q": "當閉氣潛入水中（breath-hold diving）及上浮至海平面時，體內二氧化碳及氧氣經肺泡及肺毛細血管（capillary blood）間產生變化對人體影響為何？",
    "o": [
-    "上浮至海平面時，體內組織缺氧立即改善稱之為 O2 paradox",
+    "上浮至海平面時，體內組織缺氧立即改善稱之為 O₂ paradox",
     "上浮至海平面時，體內組織相對性缺氧稱之為 hypoxia of ascent",
     "潛入水中前故意通氣過度（hyperventilation），容易造成潛水中意識昏迷",
-    "潛入水中前故意通氣過度（hyperventilation），容易造成潛水中二氧化碳堆積稱之為 CO2 paradox"
+    "潛入水中前故意通氣過度（hyperventilation），容易造成潛水中二氧化碳堆積稱之為 CO₂ paradox"
    ],
    "a": 1
   },
@@ -548,9 +548,9 @@ window.APP_EXAM_PAPERS['rt-112-2-rt1'] = {
    "q": "關於使用single breath nitrogen elimination測量解剖性無效腔（anatomical dead space）的敘述，下列何者錯誤？",
    "o": [
     "需先吐氣吐到residual volume後，再吸入100%的氧氣至total lung capacity，然後再吐氣吐到residual volume",
-    "利用O2來洗出（washout）肺內的N2，再偵測吐氣時N2的濃度",
+    "利用O₂來洗出（washout）肺內的N₂，再偵測吐氣時N₂的濃度",
     "吐氣時，部分肺泡內的氣體會與解剖性無效腔（anatomical dead space）內的氣體混和",
-    "吐氣時偵測N2的濃度，若增加越多表示解剖性無效腔（anatomical dead space）越大"
+    "吐氣時偵測N₂的濃度，若增加越多表示解剖性無效腔（anatomical dead space）越大"
    ],
    "a": 3,
    "exp": "✅ (D) Fowler法以呼出氮濃度對呼出容積作圖，利用第二相的等面積分界讀出無效腔容積，不能只看氮濃度升高多少。\n❌ (A) 從殘餘容積吸純氧至全肺量，再緩慢吐至殘餘容積，可取得單次呼吸氮曲線。\n❌ (B) 純氧使傳導氣道內的氮被洗出，呼氣時可用氮濃度辨認氣體來源。\n❌ (C) 第二相濃度逐漸升高，反映氣道氣體與肺泡氣混合。\n📚 出處：Fowler單次呼吸氮洗出法與等面積法。"
@@ -573,7 +573,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "在一大氣壓下，接受40%氧氣面罩治療，當PaCO2為50 mm Hg時，其PAO2約為多少mm Hg？",
+   "q": "在一大氣壓下，接受40%氧氣面罩治療，當PaCO₂為50 mm Hg時，其PAO₂約為多少mm Hg？",
    "o": [
     "223",
     "235",
@@ -685,7 +685,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "心臟加護病房CHF患者，使用氧氣non-rebreathing mask 12 Lpm，其PaO2=100 mm Hg、SaO2=98%、Hb=15g/dL、cardiac output為3.0 L/min，其氧氣每分鐘輸送量為多少mL/min？",
+   "q": "心臟加護病房CHF患者，使用氧氣non-rebreathing mask 12 Lpm，其PaO₂=100 mm Hg、SaO₂=98%、Hb=15g/dL、cardiac output為3.0 L/min，其氧氣每分鐘輸送量為多少mL/min？",
    "o": [
     "400",
     "500",
@@ -786,7 +786,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt1'] = {
    "q": "有關成人血液動力學的檢查資料，下列何者在正常範圍？",
    "o": [
     "心輸出量（CO）爲3.2 L/min",
-    "心輸出指數（CI）爲1.8 L/min/m2",
+    "心輸出指數（CI）爲1.8 L/min/m²",
     "中心靜脈壓（CVP）爲16 mm Hg",
     "肺動脈壓力（PAP）：收縮壓20〜35 mm Hg，舒張壓5〜15 mm Hg"
    ],
@@ -866,7 +866,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "有一病人的血液檢查及動脈血氣體分析如下：pH = 7.3，PaCO = 34 mm Hg，[HCO -] = 18 mEq，[Na+] = 1442 3mmol/L，[K+] = 3.2 mmol/L，[Cl-] = 116 mmol/L，此病人最可能罹患下列何種疾病？",
+   "q": "有一病人的血液檢查及動脈血氣體分析如下：pH = 7.3，PaCO₂= 34 mm Hg，[HCO₃⁻] = 18 mEq，[Na⁺] = 144 mmol/L，[K⁺] = 3.2 mmol/L，[Cl⁻] = 116 mmol/L，此病人最可能罹患下列何種疾病？",
    "o": [
     "乳酸中毒（lactic acidosis）",
     "慢性腎衰竭（chronic renal failure）",
@@ -880,12 +880,12 @@ window.APP_EXAM_PAPERS['rt-112-2-rt1'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種情況，會促使腎小管（renal tubules）細胞增加排出H+及再吸收HCO -？",
+   "q": "下列那一種情況，會促使腎小管（renal tubules）細胞增加排出H⁺及再吸收HCO₃⁻？",
    "o": [
     "醛固酮（aldosterone）下降",
     "血管收縮素（angiotensin II）下降",
     "細胞外體液容積（extracellular fluid volume）上升",
-    "血液中CO2分壓上升"
+    "血液中CO₂分壓上升"
    ],
    "a": 3,
    "fig": "img/q/112100_313_11_63.webp"
@@ -922,7 +922,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物在治療氣喘時，因能選擇性地作用於β2受體，在治療劑量下投與時對心臟刺激作用最少？",
+   "q": "下列何種藥物在治療氣喘時，因能選擇性地作用於β₂受體，在治療劑量下投與時對心臟刺激作用最少？",
    "o": [
     "epinephrine",
     "isoproterenol",
@@ -1021,9 +1021,9 @@ window.APP_EXAM_PAPERS['rt-112-2-rt1'] = {
    "q": "最常使用的clonidine經皮吸收系統，主要是經由何種方式產生降壓作用？",
    "o": [
     "同時阻斷α及β腎上腺性受體（α and β adrenergic receptor）",
-    "阻斷血管α1腎上腺性受體（α1 adrenergic receptor）",
-    "作用中樞性α2腎上腺性受體（α2 adrenergic receptor）",
-    "全身性阻斷β1腎上腺性受體（β1 adrenergic receptor）"
+    "阻斷血管α₁腎上腺性受體（α₁ adrenergic receptor）",
+    "作用中樞性α₂腎上腺性受體（α₂ adrenergic receptor）",
+    "全身性阻斷β₁腎上腺性受體（β₁ adrenergic receptor）"
    ],
    "a": 2,
    "exp": "✅ (C) Clonidine刺激腦幹的α₂腎上腺性受體，減少交感神經輸出，使血壓下降。經皮貼片改變的是給藥途徑。\n❌ (A) 兼具α與β阻斷作用的是labetalol等藥物。\n❌ (B) 阻斷周邊血管α₁受體是prazosin等藥物的機轉。\n❌ (D) 選擇性阻斷β₁受體是metoprolol等藥物的機轉。\n📚 出處：中樞性α₂致效劑的降血壓機轉。"
@@ -1115,12 +1115,12 @@ window.APP_EXAM_PAPERS['rt-112-2-rt1'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "依照ED50（50% effective dose）及LD50（50% lethal dose）判斷，下列那個藥物最有可能從治療效果轉變為毒性效應？",
+   "q": "依照ED₅₀（50% effective dose）及LD₅₀（50% lethal dose）判斷，下列那個藥物最有可能從治療效果轉變為毒性效應？",
    "o": [
-    "LD50：ED50 = 150 mg：50 mg",
-    "LD50：ED50 = 20 mg：10 mg",
-    "LD50：ED50 = 5 mg：1 mg",
-    "LD50：ED50 = 15 mg：1 mg"
+    "LD₅₀：ED₅₀ = 150 mg：50 mg",
+    "LD₅₀：ED₅₀ = 20 mg：10 mg",
+    "LD₅₀：ED₅₀ = 5 mg：1 mg",
+    "LD₅₀：ED₅₀ = 15 mg：1 mg"
    ],
    "a": 1,
    "exp": "✅ (B) 依題給資料比較治療指數TI＝LD₅₀／ED₅₀。B為20／10＝2，是四者最小值，表示半數有效劑量與半數致死劑量按比例最接近。\n❌ (A) 150／50＝3，大於B的2。\n❌ (C) 5／1＝5；單看致死劑量的毫克數無法判斷安全範圍。\n❌ (D) 15／1＝15，為四者最大，兩種劑量的比例差距最寬。\n📚 出處：藥物量效關係與治療指數。"

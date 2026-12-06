@@ -259,10 +259,10 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt6'] = {
    "type": "single",
    "q": "有些鏈球菌具有capnophilic特性，培養這些菌應增加環境中的何種成分？",
    "o": [
-    "CO2",
-    "H2",
-    "N2",
-    "O2"
+    "CO₂",
+    "H₂",
+    "N₂",
+    "O₂"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：Capnophilic（嗜二氧化碳）細菌需在含 5～10% CO2 環境中生長，例如 Streptococcus pneumoniae、Neisseria 及 Haemophilus 等，故培養時須增加 CO2。\n❌ (B) H2 並非 capnophilic 菌所需氣體，且對部分菌可能有毒性。\n❌ (C) N2 為厭氧培養常用氣體，非 capnophilic 菌所需。\n❌ (D) O2 為需氧菌所需，並非「增加 CO2」的意義。\n📚 出處：臨床微生物學「Capnophilic 細菌與 CO2 培養環境」；Mahon & Lehman, Textbook of Diagnostic Microbiology, 培養環境章節。"
@@ -693,10 +693,10 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt6'] = {
    "type": "single",
    "q": "Sulfamethoxazole-Trimethoprim 會抑制何種物質之合成？",
    "o": [
-    "vitamin B12",
+    "vitamin B₁₂",
     "folic acid",
     "tRNA",
-    "vitamin B6"
+    "vitamin B₆"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：Sulfamethoxazole 抑制二氫葉酸合成、Trimethoprim 抑制二氫葉酸還原酶，兩者皆阻斷細菌葉酸（folic acid）合成路徑，具協同作用。\n❌ (A) vitamin B12 之合成非此抗生素標的。\n❌ (C) tRNA 合成並非磺胺類及 trimethoprim 之作用機轉。\n❌ (D) vitamin B6 之合成亦非其抑制標的。\n📚 出處：藥理學／微生物學課本「磺胺類與 Trimethoprim 之葉酸拮抗作用」；Mahon & Lehman, Antimicrobial Agents 章節。"

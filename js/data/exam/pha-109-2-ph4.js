@@ -359,7 +359,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph4'] = {
    "q": "下列敘述何者正確？",
    "o": [
     "regular insulin可加在靜脈營養輸液中，惟insulin可能被塑膠容器與管路吸附",
-    "lactated Ringer's solution中含有Ca2+、HCO ﹣",
+    "lactated Ringer's solution中含有Ca²⁺、HCO₃⁻",
     "regular insulin合併使用dextrose injection可治療hypokalemia",
     "calcium gluconate可治療hypokalemia造成的心律不整"
    ],
@@ -748,7 +748,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph4'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列藥品會干擾放射性藥品123I而影響其成像結果，何者應於檢查前停藥7～10天？",
+   "q": "下列藥品會干擾放射性藥品¹²³I而影響其成像結果，何者應於檢查前停藥7～10天？",
    "o": [
     "tramadol",
     "amlodipine",
@@ -902,7 +902,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph4'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "18歲男性，osteosarcoma手術後接受high dose methotrexate。Methotrexate 20 g（12 g/m2）in NS 500 mL IVinfusion 4 hrs，leucovorin 15 mg IV Q6H beginning at hour 24。Methotrexate血中濃度於第4、48及72小時，分別為1,300、4.5及1.2 µM；目前腎功能未發生明顯變化。下列敘述何者正確？",
+   "q": "18歲男性，osteosarcoma手術後接受high dose methotrexate。Methotrexate 20 g（12 g/m²）in NS 500 mL IVinfusion 4 hrs，leucovorin 15 mg IV Q6H beginning at hour 24。Methotrexate血中濃度於第4、48及72小時，分別為1,300、4.5及1.2 µM；目前腎功能未發生明顯變化。下列敘述何者正確？",
    "o": [
     "methotrexate排除延遲，應增加leucovorin劑量以減輕毒性",
     "methotrexate排除延遲，應增加leucovorin劑量以促進methotrexate排除",

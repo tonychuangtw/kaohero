@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "一位76歲女性，最近稍微走路就會喘，到醫院檢查發現已患有高血壓和糖尿病，心電圖呈現心房顫動，但心室 收縮功能正常且無瓣膜性心臟病，也無中風或其他心血管病史，評估病人使用抗凝血劑預防中風的CHA2DS2- VASc Score分數是多少？",
+   "q": "一位76歲女性，最近稍微走路就會喘，到醫院檢查發現已患有高血壓和糖尿病，心電圖呈現心房顫動，但心室 收縮功能正常且無瓣膜性心臟病，也無中風或其他心血管病史，評估病人使用抗凝血劑預防中風的CHA₂DS₂- VASc Score分數是多少？",
    "o": [
     "4",
     "5",
@@ -376,7 +376,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "o": [
     "anti-proteinase-3 antibodies and granulomatosis with polyangiitis",
     "anti-hyaluronidase antibodies and poststreptococcal glomerulonephritis",
-    "anti-phospholipase A2 receptor antibodies and primary membranous glomerulonephritis",
+    "anti-phospholipase A₂ receptor antibodies and primary membranous glomerulonephritis",
     "anti-α5 NC1 domain of collagen IV antibodies and Goodpasture syndrome"
    ],
    "a": 3,
@@ -386,7 +386,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "某70歲女性患者近2週嘔吐、腹痛漸增而至急診；過去病史：糖尿病10多年，一個月前腎功能正常，目前使用 之藥物包括metformin 1.5 g daily，losartan 50 mg daily，以及simvastatin 20 mg daily。實驗室檢查發現：Na+ 139 mmol/L，K+ 4.9 mmol/L，Cl- 103 mmol/L，glucose 216 mg/dL，cholesterol 220 mg/dL，Ca2+ 8 mg/dL，Cr 6.5 mg/dL；動脈血氣體pH 7.0，HCO3- 4.0 mEq/L，PCO2 14 mmHg，尿液無異常。下列何者為最可能之診 斷？",
+   "q": "某70歲女性患者近2週嘔吐、腹痛漸增而至急診；過去病史：糖尿病10多年，一個月前腎功能正常，目前使用 之藥物包括metformin 1.5 g daily，losartan 50 mg daily，以及simvastatin 20 mg daily。實驗室檢查發現：Na⁺ 139 mmol/L，K⁺ 4.9 mmol/L，Cl⁻ 103 mmol/L，glucose 216 mg/dL，cholesterol 220 mg/dL，Ca²⁺ 8 mg/dL，Cr 6.5 mg/dL；動脈血氣體pH 7.0，HCO₃⁻ 4.0 mEq/L，PCO₂ 14 mmHg，尿液無異常。下列何者為最可能之診 斷？",
    "o": [
     "diabetic ketoacidosis",
     "rhabdomyolysis",
@@ -666,7 +666,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "76歲男性病人，長期抽菸已有40年，近3年來有漸進性呼吸困難現象，肺功能檢查顯示FEV1/FVC 78%，FEV1 1.73 L（66% predicted），FVC 2.21 L（65% predicted），TLC 3.54 L（66% predicted），DLco 8.6 mL/mmHg·min （40% predicted），此病人最可能罹患下列何種疾病？",
+   "q": "76歲男性病人，長期抽菸已有40年，近3年來有漸進性呼吸困難現象，肺功能檢查顯示FEV₁/FVC 78%，FEV₁ 1.73 L（66% predicted），FVC 2.21 L（65% predicted），TLC 3.54 L（66% predicted），DLco 8.6 mL/mmHg·min （40% predicted），此病人最可能罹患下列何種疾病？",
    "o": [
     "慢性阻塞性肺病（COPD）",
     "胸廓畸形（chest wall deformity）",
@@ -752,7 +752,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "type": "single",
    "q": "依據衛生福利部國民健康署之代謝症候群（metabolic syndrome）判定標準，下列敘述何者正確？",
    "o": [
-    "男女身體質量指數（BMI）都要超過24 kg/m2",
+    "男女身體質量指數（BMI）都要超過24 kg/m²",
     "低密度脂蛋白膽固醇（LDL-C）大於100 mg/dL",
     "男女之高密度脂蛋白膽固醇（HDL-C）小於50 mg/dL",
     "女性之腰圍大於80公分"
@@ -764,12 +764,12 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "一位26歲患者，外觀正常，身體質量指數（BMI）為20 kg/m2，無不適。健檢發現高血壓、低血鉀、心跳正 常。為了探討次發性高血壓的可能，此病患宜安排下列何種檢查最合適？",
+   "q": "一位26歲患者，外觀正常，身體質量指數（BMI）為20 kg/m²，無不適。健檢發現高血壓、低血鉀、心跳正 常。為了探討次發性高血壓的可能，此病患宜安排下列何種檢查最合適？",
    "o": [
     "抽血檢驗aldosterone和plasma renin activity",
     "抽血檢驗ACTH和cortisol",
     "測量24小時尿液的VMA和catecholamines",
-    "抽血檢驗fT4（free thyroxine）和TSH"
+    "抽血檢驗fT₄（free thyroxine）和TSH"
    ],
    "a": 0,
    "exp": "✅ (A) 年輕（26 歲）、體型正常卻有高血壓合併「低血鉀」，最需要優先排除的是原發性醛固酮增多症；篩檢方式就是同時抽血測醛固酮與腎素活性，計算兩者比值（ARR）。\n❌ (B) 庫欣氏症候群的病人多有中心性肥胖、紫紋與月亮臉，本例外觀正常。\n❌ (C) 嗜鉻細胞瘤的典型是陣發性頭痛、心悸、盜汗與心搏過速；本例心跳正常且無症狀。\n❌ (D) 甲狀腺亢進造成的是收縮壓上升與心搏過速，不會造成低血鉀為主的表現（除非是週期性麻痺發作）。\n📚 出處：Endocrine Society《Management of Primary Aldosteronism: Case Detection, Diagnosis, and Treatment》(2016)；Williams Textbook of Endocrinology, 14th ed.。"

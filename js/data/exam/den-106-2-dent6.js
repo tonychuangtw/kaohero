@@ -543,7 +543,7 @@ window.APP_EXAM_PAPERS['den-106-2-dent6'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "根據Arya, Savara,及 Thomas 還有 Carlsen 及 Meredith之研究，兒童12歲時恆牙上下顎第一大臼齒，可以分成一級、二級及三級等三種咬合關係，依其出現頻率高低比較，下列何者正確？",
+   "q": "根據Arya, Savara，及 Thomas 還有 Carlsen 及 Meredith之研究，兒童12歲時恆牙上下顎第一大臼齒，可以分成一級、二級及三級等三種咬合關係，依其出現頻率高低比較，下列何者正確？",
    "o": [
     "一級＞二級＞三級",
     "一級＞三級＞二級",
@@ -784,10 +784,10 @@ window.APP_EXAM_PAPERS['den-106-2-dent6'] = {
    "type": "single",
    "q": "白血球範圍在下列何種情況時，患者容易有感染之風險，不適合接受一般牙科治療？",
    "o": [
-    "500~1000 cells/mm3",
-    "2000~3000 cells/mm3",
-    "5000~6000 cells/mm3",
-    "10000~20000 cells/mm3"
+    "500~1000 cells/mm³",
+    "2000~3000 cells/mm³",
+    "5000~6000 cells/mm³",
+    "10000~20000 cells/mm³"
    ],
    "a": 0,
    "exp": "✅ (A) 白血球總數在 500 至 1000 cells/mm³ 時，嗜中性球嚴重不足，任何侵入性處置都可能引發致命感染，應延後一般牙科治療。\n❌ (B) 2000 至 3000 屬偏低但通常仍可進行常規治療。\n❌ (C) 5000 至 6000 是正常範圍。\n❌ (D) 10000 至 20000 是白血球增多，代表感染或發炎而非免疫低下。\n📚 出處：Little and Falace's Dental Management of the Medically Compromised Patient，白血球疾病章節"
@@ -857,7 +857,7 @@ window.APP_EXAM_PAPERS['den-106-2-dent6'] = {
    "o": [
     "使用含氟漱口水",
     "使用抗生素，如penicillin",
-    "使用稀釋的H O 漱口水2 2",
+    "使用稀釋的H₂O₂漱口水",
     "使用chlorhexidine漱口水"
    ],
    "a": 0,

@@ -402,10 +402,10 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt4'] = {
    "type": "single",
    "q": "HIV-1感染之患者在下列何種情況下易發生伺機性感染？",
    "o": [
-    "血液中HIV-1 RNA增加，CD4 T細胞數目下降（＜200 cells/mm3）",
-    "血液中HIV-1 RNA（－），CD4 T細胞數目下降（＜200 cells/mm3）",
+    "血液中HIV-1 RNA增加，CD4 T細胞數目下降（＜200 cells/mm³）",
+    "血液中HIV-1 RNA（－），CD4 T細胞數目下降（＜200 cells/mm³）",
     "血液中HIV-1 RNA增加，CD4 T細胞數目正常",
-    "血液中HIV-1 RNA（－），CD8 T細胞數目下降（＜200 cells/mm3）"
+    "血液中HIV-1 RNA（－），CD8 T細胞數目下降（＜200 cells/mm³）"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：HIV 感染後病毒量（HIV-1 RNA）上升代表病毒複製活躍，CD4 T 細胞降至 200 cells/mm³ 以下即進入 AIDS 期，免疫力嚴重低下，最易發生伺機性感染。\n❌ (B) 病毒量陰性但 CD4 低下，通常見於有效抗病毒治療後，伺機性感染風險相對較低。\n❌ (C) CD4 數目正常時，即使病毒量上升，短期內伺機性感染風險不高。\n❌ (D) CD8 數目下降並非伺機性感染的關鍵指標，應以 CD4 為準。\n📚 出處：CDC HIV/AIDS 分類與伺機性感染定義（CD4 <200 cells/mm³）；微生物免疫學 HIV 致病機轉章節。"

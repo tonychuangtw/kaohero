@@ -65,8 +65,8 @@ window.APP_EXAM_PAPERS['vet-107-2-vet2'] = {
    "o": [
     "alkaloids與tannic acid",
     "lincomycin與spectinomycin",
-    "tetracycline與Mg++",
-    "dimercaprol與Hg++"
+    "tetracycline與Mg⁺⁺",
+    "dimercaprol與Hg⁺⁺"
    ],
    "a": 1
   },
@@ -283,7 +283,7 @@ window.APP_EXAM_PAPERS['vet-107-2-vet2'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列何者最適合用於治療鬱血性心衰竭，且為選擇性β1-腎上腺素性藥物？",
+   "q": "下列何者最適合用於治療鬱血性心衰竭，且為選擇性β₁-腎上腺素性藥物？",
    "o": [
     "dobutamine",
     "norepinephrine",
@@ -297,7 +297,7 @@ window.APP_EXAM_PAPERS['vet-107-2-vet2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "屬於選擇性α1-adrenergic antagonist，且能使血管舒張的藥物何？",
+   "q": "屬於選擇性α₁-adrenergic antagonist，且能使血管舒張的藥物何？",
    "o": [
     "hydralazine",
     "nitroprusside",
@@ -314,9 +314,9 @@ window.APP_EXAM_PAPERS['vet-107-2-vet2'] = {
    "q": "Pimobendan具有增強心肌收縮力之作用，其作用機制為何？",
    "o": [
     "興奮交感神經的活性",
-    "興奮Na＋-K＋ATPase的活性",
+    "興奮Na⁺-K⁺ATPase的活性",
     "抑制phosphodiesterase的活性",
-    "抑制Na＋-K＋ATPase的活性"
+    "抑制Na⁺-K⁺ATPase的活性"
    ],
    "a": 2,
    "exp": "✅ (C) Pimobendan 抑制第三型磷酸二酯酶（PDE3），減少 cAMP 分解。它也提高心肌收縮蛋白對鈣的敏感性，增強收縮力。\n❌ (A) 它可直接作用於心肌，無須先提高交感神經活性。\n❌ (B) 刺激鈉鉀幫浦並非 pimobendan 的作用機制。\n❌ (D) 抑制鈉鉀幫浦以提高心肌細胞內鈣濃度，是 digoxin 的作用。\n📚 出處：Pimobendan 的 PDE3 抑制與鈣增敏作用"
@@ -465,7 +465,7 @@ window.APP_EXAM_PAPERS['vet-107-2-vet2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為作用於histamine-receptor (H1) 之解充血劑（decongestant）？",
+   "q": "下列何者為作用於histamine-receptor (H₁) 之解充血劑（decongestant）？",
    "o": [
     "phenylephrine",
     "dimenhydrinate",
@@ -520,7 +520,7 @@ window.APP_EXAM_PAPERS['vet-107-2-vet2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "第二代H1-抗組織胺對中樞系統影響甚輕或甚至無影響，其原因為何？",
+   "q": "第二代H₁-抗組織胺對中樞系統影響甚輕或甚至無影響，其原因為何？",
    "o": [
     "口服吸收差，作用時間短",
     "受P-醣蛋白質之排出作用",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['vet-107-2-vet2'] = {
     "calcium gluconate",
     "MgO",
     "methionine",
-    "CuSO4"
+    "CuSO₄"
    ],
    "a": 0,
    "exp": "✅ (A) 乳牛產後麻痺又稱乳熱，常因泌乳開始後血鈣急降所致。葡萄糖酸鈣可直接補充缺少的鈣，恢復神經肌肉功能。\n❌ (B) 氧化鎂補充的是鎂，適用於鎂不足，不能直接矯正低血鈣。\n❌ (C) Methionine 是含硫胺基酸，無法迅速補充血鈣。\n❌ (D) 硫酸銅補充的是銅，與典型乳熱的病因無關。\n📚 出處：乳牛分娩期低血鈣症與鈣劑治療"
@@ -772,10 +772,10 @@ window.APP_EXAM_PAPERS['vet-107-2-vet2'] = {
    "type": "single",
    "q": "Tilmicosin造成心血管毒性之原因，與下列何者於心肌細胞內濃度改變有關？",
    "o": [
-    "Ca2+",
-    "Mg2+",
-    "Na+",
-    "K+"
+    "Ca²⁺",
+    "Mg²⁺",
+    "Na⁺",
+    "K⁺"
    ],
    "a": 0,
    "exp": "✅ (A) Tilmicosin 的心臟毒性與心肌鈣離子調控異常有關。收縮可利用的鈣減少時，心肌收縮力會下降。\n❌ (B) 鎂參與多種酵素反應，但鎂濃度改變並非此藥負性肌力作用的典型解釋。\n❌ (C) 鈉主要參與心肌細胞快速去極化，未直接指出此處的收縮障礙。\n❌ (D) 鉀主要影響靜止膜電位與再極化，並非本題所指的離子。\n📚 出處：Tilmicosin 的心臟毒性與鈣依賴性心肌收縮。[獸藥產品資料](https://www.vmd.defra.gov.uk/productinformationdatabase/files/SPC_Documents/SPC_312006.PDF)"

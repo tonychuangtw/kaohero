@@ -311,8 +311,8 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "type": "single",
    "q": "周邊化學接受體（peripheral chemoreceptors）可經由以下何種情況誘發？",
    "o": [
-    "PaO2下降",
-    "PaCO2上升",
+    "PaO₂下降",
+    "PaCO₂上升",
     "pH上升",
     "一氧化碳中毒"
    ],
@@ -336,7 +336,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "一位長期咳嗽的患者接受支氣管擴張劑測驗（bronchodilator test）獲得數值如下：吸藥前FEV1 為 3.5 公升；吸藥後 FEV1 為 3.78 公升，下列何者正確？",
+   "q": "一位長期咳嗽的患者接受支氣管擴張劑測驗（bronchodilator test）獲得數值如下：吸藥前FEV₁ 為 3.5 公升；吸藥後 FEV₁ 為 3.78 公升，下列何者正確？",
    "o": [
     "支氣管擴張劑測驗（bronchodilator test）為陽性反應",
     "支氣管擴張劑測驗 (bronchodilator test）為陰性反應",
@@ -349,7 +349,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列那些肺功能數值在限制性肺疾病（restrictive lung disease）會減少？①殘餘容積（RV）②吸氣量（IC） ③尖峰吐氣流速值（PEFR） ④一秒率（FEV1/FVC）",
+   "q": "下列那些肺功能數值在限制性肺疾病（restrictive lung disease）會減少？①殘餘容積（RV）②吸氣量（IC） ③尖峰吐氣流速值（PEFR） ④一秒率（FEV₁/FVC）",
    "o": [
     "①②③④",
     "僅①②",
@@ -447,7 +447,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "一位早產的新生兒，使用氧氣導致 PaO2 ＞ 80 mm Hg，其可能會有下列何種危險？",
+   "q": "一位早產的新生兒，使用氧氣導致 PaO₂ ＞ 80 mm Hg，其可能會有下列何種危險？",
    "o": [
     "開放性動脈導管",
     "循環障礙",
@@ -461,12 +461,12 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "6個月大 pneumonia 病患，PaO2 = 68 mm Hg，呼吸平穩但痰液多且黏稠，下列何種氧療設備最適合此患者？",
+   "q": "6個月大 pneumonia 病患，PaO₂ = 68 mm Hg，呼吸平穩但痰液多且黏稠，下列何種氧療設備最適合此患者？",
    "o": [
-    "pneumatic jet nebulizer，FiO2 = 40％",
-    "incubator，FiO2 = 40％",
-    "oxyhood，FiO2 = 40％",
-    "oxygen tent，FiO2 = 40％"
+    "pneumatic jet nebulizer，FiO₂ = 40％",
+    "incubator，FiO₂ = 40％",
+    "oxyhood，FiO₂ = 40％",
+    "oxygen tent，FiO₂ = 40％"
    ],
    "a": 2,
    "exp": "✅ (C) 6個月嬰兒可使用氧氣頭罩，在不需密合面罩下接受可監測濃度的濕化氧氣。供氣流量須足以排出罩內二氧化碳。\n❌ (A) 噴射霧化器主要產生氣膠，單憑霧化器無法確保嬰兒吸入指定氧濃度。\n❌ (B) 保溫箱主要用於新生兒體溫管理，本題未提示保溫需求。\n❌ (D) 氧氣帳開啟或漏氣時，帳內氧濃度較易波動。\n📚 出處：嬰兒氧氣治療「氧氣頭罩、保溫箱與氧氣帳」"
@@ -682,7 +682,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "若病人呼吸器設定無改變，根據下列呼吸道壓力變化情況，病人的狀況可能為何？Time Plateau pressure（cm H2O） Peak pressure（cm H2O）09:30 20 2810:30 18 3011:00 21 45",
+   "q": "若病人呼吸器設定無改變，根據下列呼吸道壓力變化情況，病人的狀況可能為何？Time Plateau pressure（cm H₂O） Peak pressure（cm H₂O）09:30 20 2810:30 18 3011:00 21 45",
    "o": [
     "Static compliance變好",
     "呼吸道阻力變小",
@@ -881,7 +881,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "type": "single",
    "q": "下列何項可視為心肺耐力的最佳單一指標？",
    "o": [
-    "最大耗氧量（ O2 max）",
+    "最大耗氧量（ O₂ max）",
     "無氧閾（anaerobic threshold）",
     "最大自願通氣量（MVV）",
     "最大經膈壓（Pdi max）"
@@ -1021,10 +1021,10 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "type": "single",
    "q": "使用壓力支持通氣（pressure support ventilation，PSV）模式，協助病人脫離呼吸器時，病患若能在何等壓力支持多久而不產生呼吸急促徵象時，可考慮拔管？",
    "o": [
-    "PSV 5-8 cm H2O 達 30 分鐘",
-    "PSV 5-8 cm H2O 達 2 小時",
-    "PSV 8-12 cm H2O 達 30 分鐘",
-    "PSV 8-12 cm H2O 達 2 小時"
+    "PSV 5-8 cm H₂O 達 30 分鐘",
+    "PSV 5-8 cm H₂O 達 2 小時",
+    "PSV 8-12 cm H₂O 達 30 分鐘",
+    "PSV 8-12 cm H₂O 達 2 小時"
    ],
    "a": 1
   },
@@ -1102,7 +1102,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "一位 18 歲肺炎男性，健康狀況良好，因發燒痰多呼吸困難被家人送到急診，未給與氧氣下，急診醫師初步抽驗動脈氣體分析結果如下：pH = 7.35，PaCO2 = 33 mm Hg，PaO2 = 66 mmHg，HCO3- = 18 mEq/L，SpO2：92％；Na：150 mEq/L；K：3.8 mEq/L，Cl：112 mEq/L，此時你的診斷與處置何者正確？①高陰離子間隙的酸中毒 ②正常陰離子間隙的酸中毒 ③給與抗生素 ④給與 NaHCO3",
+   "q": "一位 18 歲肺炎男性，健康狀況良好，因發燒痰多呼吸困難被家人送到急診，未給與氧氣下，急診醫師初步抽驗動脈氣體分析結果如下：pH = 7.35，PaCO₂ = 33 mm Hg，PaO₂ = 66 mmHg，HCO₃⁻ = 18 mEq/L，SpO₂：92％；Na：150 mEq/L；K：3.8 mEq/L，Cl：112 mEq/L，此時你的診斷與處置何者正確？①高陰離子間隙的酸中毒 ②正常陰離子間隙的酸中毒 ③給與抗生素 ④給與 NaHCO₃",
    "o": [
     "僅①③④",
     "僅②③④",
@@ -1116,7 +1116,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "承上題，胸部 X 光檢查為兩側肺部浸潤，因肺炎住院，隔天病人病情未見好轉，使用不重複吸入面罩（non-rebreathing mask）15 L/min情形下抽驗動脈氣體分析結果如下：pH = 7.26，PaCO2= 32 mm Hg，PaO2 = 65 mm Hg，HCO3- =14 mEq/L，SpO2：91％ 。下列敘述何者正確？①代謝性酸中毒合併呼吸代償良好 ②代謝性酸中毒合併呼吸代償不佳 ③需給與 NaHCO3 ④符合急性呼吸窘迫症候群（ARDS）診斷",
+   "q": "承上題，胸部 X 光檢查為兩側肺部浸潤，因肺炎住院，隔天病人病情未見好轉，使用不重複吸入面罩（non-rebreathing mask）15 L/min情形下抽驗動脈氣體分析結果如下：pH = 7.26，PaCO₂ = 32 mm Hg，PaO₂ = 65 mm Hg，HCO₃⁻ =14 mEq/L，SpO₂：91％。下列敘述何者正確？①代謝性酸中毒合併呼吸代償良好 ②代謝性酸中毒合併呼吸代償不佳 ③需給與 NaHCO₃ ④符合急性呼吸窘迫症候群（ARDS）診斷",
    "o": [
     "僅①③④",
     "僅②③④",

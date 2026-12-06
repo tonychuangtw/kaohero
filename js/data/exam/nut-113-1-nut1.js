@@ -22,7 +22,7 @@ window.APP_EXAM_PAPERS['nut-113-1-nut1'] = {
    "q": "關於含鐵食物的消化吸收，下列敘述何者錯誤？",
    "o": [
     "紅肉的血基質（heme）可直接被吸收入小腸上皮細胞",
-    "植物類食物中的Fe2+較Fe3+難吸收",
+    "植物類食物中的Fe²⁺較Fe³⁺難吸收",
     "小腸上皮細胞吸收的鐵會經由運鐵蛋白（transferrin）運送至骨髓造血",
     "小腸上皮細胞內的鐵與鐵蛋白（ferritin）結合後，會隨細胞脫落到糞便中"
    ],
@@ -206,7 +206,7 @@ window.APP_EXAM_PAPERS['nut-113-1-nut1'] = {
     "可能因糖尿病（diabetes mellitus）造成腎臟受損所致",
     "常會造成鹽及水分滯留而產生高血壓（hypertension）",
     "常會造成血漿氨（ammonia）濃度升高導致尿毒症（uremia）",
-    "常會造成血漿氫離子（H+）濃度升高導致酸中毒（acidosis）"
+    "常會造成血漿氫離子（H⁺）濃度升高導致酸中毒（acidosis）"
    ],
    "a": 2,
    "exp": "✅ (C) 腎功能不足時尿素（urea）等含氮廢物堆積造成尿毒症，堆積的主要是尿素而非氨（ammonia）；氨在肝臟已轉換為尿素，故血漿「氨」升高之敘述錯誤。\n❌ (A) 糖尿病腎病變是造成腎功能不足的常見原因，敘述正確。\n❌ (B) 腎臟排水排鈉能力下降導致鹽水滯留、容積擴張而引發高血壓，敘述正確。\n❌ (D) 腎臟排氫及產製重碳酸根能力下降，氫離子堆積造成代謝性酸中毒，敘述正確。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》腎功能不全章節；Harrison內科學慢性腎臟病單元。"
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['nut-113-1-nut1'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "副甲狀腺素（parathyroid hormone）作用在腎臟活化羥化酶（hydroxylase）製造出鈣三醇（1,25-dihydroxyvitamin D3），此一過程屬於下列何種作用？",
+   "q": "副甲狀腺素（parathyroid hormone）作用在腎臟活化羥化酶（hydroxylase）製造出鈣三醇（1,25-dihydroxyvitamin D₃），此一過程屬於下列何種作用？",
    "o": [
     "拮抗作用（antagonistic effect）",
     "允許作用（permissive effect）",
@@ -678,7 +678,7 @@ window.APP_EXAM_PAPERS['nut-113-1-nut1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "參與粒線體電子傳遞鏈反應的NADH或FADH2來自於下列何者？①檸檬酸循環 ②糖解作用 ③脂肪酸β氧化作用",
+   "q": "參與粒線體電子傳遞鏈反應的NADH或FADH₂來自於下列何者？①檸檬酸循環 ②糖解作用 ③脂肪酸β氧化作用",
    "o": [
     "僅①②",
     "僅①③",

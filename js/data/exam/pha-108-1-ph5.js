@@ -24,7 +24,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph5'] = {
     "病情較輕的病人可以併用口服fluoroquinolones及amoxicillin-clavulanate來治療",
     "高風險病人退燒24小時後，即可把抗生素由注射改為口服",
     "病情較輕病人使用cefixime仍需較多實證",
-    "抗生素的治療應持續至absolute neutrophil count＞500/mm3"
+    "抗生素的治療應持續至absolute neutrophil count＞500/mm³"
    ],
    "a": 1,
    "exp": "✅ (B) 本題選錯誤者。高風險發熱性嗜中性球缺乏症病人須持續靜脈抗生素，不能僅因退燒 24 小時就改口服。\n❌ (A) 低風險病人可用口服 fluoroquinolone 併 amoxicillin-clavulanate。\n❌ (C) cefixime 用於此適應症的實證仍不足。\n❌ (D) 療程一般持續到嗜中性球絕對數回升超過 500/mm³。\n📚 出處：IDSA Febrile Neutropenia Guideline"
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph5'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "若連續二次尿液檢查中均出現E. coli（＞105 organisms/mL），但沒有任何尿道感染之症狀，下列何種病人須考慮給與抗生素治療？",
+   "q": "若連續二次尿液檢查中均出現E. coli（＞10⁵ organisms/mL），但沒有任何尿道感染之症狀，下列何種病人須考慮給與抗生素治療？",
    "o": [
     "3歲小孩",
     "30歲健康壯年",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph5'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是長效的β2-adrenergic agonist？",
+   "q": "下列何者是長效的β₂-adrenergic agonist？",
    "o": [
     "albuterol",
     "formoterol",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph5'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列H2-receptor antagonists中，何者產生藥品交互作用的機率最高？",
+   "q": "下列H₂-receptor antagonists中，何者產生藥品交互作用的機率最高？",
    "o": [
     "cimetidine",
     "famotidine",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph5'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "男性流浪漢51歲，九年前車禍致下半身癱瘓，依賴輪椅行動，酗酒，每日抽菸一包；因發燒、寒顫、右臀部傷口潰爛、嗜睡、精神狀況不佳，被送到急診室；WBC 14,700/mm3、bands 8%、尿液分析皆正常。傷口組織呈現G(+)球菌成對聚集、G(–)桿菌。X光檢查發現有骨髓炎（osteomyelitis）。此病人骨髓炎的分類型態最有可能為下列何者？",
+   "q": "男性流浪漢51歲，九年前車禍致下半身癱瘓，依賴輪椅行動，酗酒，每日抽菸一包；因發燒、寒顫、右臀部傷口潰爛、嗜睡、精神狀況不佳，被送到急診室；WBC 14,700/mm³、bands 8%、尿液分析皆正常。傷口組織呈現G(+)球菌成對聚集、G(–)桿菌。X光檢查發現有骨髓炎（osteomyelitis）。此病人骨髓炎的分類型態最有可能為下列何者？",
    "o": [
     "血源性（hematogenous）",
     "血管機能不全（vascular insufficiency）",
@@ -929,10 +929,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph5'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "王女士60歲，身高160公分，體重75公斤，有骨質疏鬆及糖尿病（HbA1c 10%），血壓150/94 mmHg，SCr0.9 mg/dL。依序回答下列三題。有關對王女士健康狀況的建議，下列敘述何者正確？",
+   "q": "王女士60歲，身高160公分，體重75公斤，有骨質疏鬆及糖尿病（HbA1c 10%），血壓150/94 mmHg，SCr 0.9 mg/dL。依序回答下列三題。有關對王女士健康狀況的建議，下列敘述何者正確？",
    "o": [
     "為降低心血管疾病的發生，宜將血壓控制於120/70 mmHg以下",
-    "雖然 BMI=24 kg/m2，仍應經常運動保持體重",
+    "雖然 BMI=24 kg/m²，仍應經常運動保持體重",
     "HbA1c應控制在7%以下",
     "LDL-cholesterol應控制在200 mg/dL以下"
    ],
@@ -971,9 +971,9 @@ window.APP_EXAM_PAPERS['pha-108-1-ph5'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "李老太太80歲，serum creatinine突然由1.2 mg/dL升至3.5 mg/dL。她服用之藥品有降血壓之thiazidediuretics，退化性關節炎使用之ibuprofen及胃酸過多時使用之Mg(OH)2。下列處置何者正確？",
+   "q": "李老太太80歲，serum creatinine突然由1.2 mg/dL升至3.5 mg/dL。她服用之藥品有降血壓之thiazidediuretics，退化性關節炎使用之ibuprofen及胃酸過多時使用之Mg(OH)₂。下列處置何者正確？",
    "o": [
-    "增加Mg(OH)2之劑量為兩倍",
+    "增加Mg(OH)₂之劑量為兩倍",
     "停用ibuprofen",
     "停用thiazide diuretics改為spironolactone",
     "加上candesartan"

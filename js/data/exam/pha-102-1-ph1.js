@@ -181,7 +181,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph1'] = {
    "q": "有關Desmopressin之敘述，下列何者最正確？",
    "o": [
     "主要用於治療腎因性尿崩症（nephrogenic diabetes insipidus）",
-    "作用於Vasopressin V1受體可以產生抗利尿作用",
+    "作用於Vasopressin V₁受體可以產生抗利尿作用",
     "屬於類固醇結構之製劑",
     "可以促進第八凝血因子的釋放"
    ],
@@ -276,7 +276,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph1'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列何藥物主要會抑制圖中位置3之H2O之吸收？",
+   "q": "下列何藥物主要會抑制圖中位置3之H₂O之吸收？",
    "o": [
     "Thiazide",
     "Spironolactone",
@@ -347,7 +347,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph1'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物不屬於選擇性的 β1-adrenergic antagonist？",
+   "q": "下列何種藥物不屬於選擇性的 β₁-adrenergic antagonist？",
    "o": [
     "Atenolol",
     "Betaxolol",
@@ -1133,7 +1133,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph1'] = {
    "type": "single",
    "q": "下列有關anthracyclines類抗癌藥之敘述，何者錯誤？",
    "o": [
-    "Fe2+可螯合在anthracyclinone上之OH及＝O間",
+    "Fe²⁺可螯合在anthracyclinone上之OH及＝O間",
     "Anthracyclinone部分可以嵌入DNA中",
     "受NADPH/CYP450 reductase作用，產生 anthracycline hydroquinone",
     "C-7接有D-daunosamine醣基"

@@ -23,7 +23,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "o": [
     "可以改善低血氧，但對於高二氧化碳則無幫忙",
     "效果不定，大約有30～50%的病人會有血氧的提升",
-    "藉由改善血氧可以降低PEEP與FiO2的設定",
+    "藉由改善血氧可以降低PEEP與FiO₂的設定",
     "對於合併氣胸的ARDS病人有明顯的幫忙"
    ],
    "a": 2,
@@ -33,10 +33,10 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "某位ARDS病患使用呼吸器第5天，呼吸器設定為PCV，FiO2＝0.5，f＝10，PIP＝40 cm H2O（VT約在375～400 mL左右，體重75kg），PEEP＝15 cm H2O，I：E＝1：2。動脈血氣體分析為pH 7.37，PaCO2 65 mm Hg，PaO2 80 mm Hg。下列設定何者較合理？",
+   "q": "某位ARDS病患使用呼吸器第5天，呼吸器設定為PCV，FiO₂＝0.5，f＝10，PIP＝40 cm H₂O（VT約在375～400 mL左右，體重75kg），PEEP＝15 cm H₂O，I：E＝1：2。動脈血氣體分析為pH 7.37，PaCO₂ 65 mm Hg，PaO₂ 80 mm Hg。下列設定何者較合理？",
    "o": [
     "調高f到16",
-    "調低PIP到35 cm H2O",
+    "調低PIP到35 cm H₂O",
     "不用調整",
     "改成IRV"
    ],
@@ -76,10 +76,10 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "type": "single",
    "q": "一位 65 歲男性，體重 60 公斤，因急性呼吸窘迫症候群（acute respiratory distresssyndrome），予以氣管內管插管，並給予呼吸器支持；醫師考慮 permissive hypercapniaventilation，呼吸器調整之依據為何？",
    "o": [
-    "維持動脈血 PaCO2：50~60 mm Hg；pH：7.25~7.35",
-    "維持動脈血 PaCO2：60~70 mm Hg；pH：7.20~7.25",
-    "維持動脈血 PaCO2：70~80 mm Hg；pH：7.15~7.20",
-    "維持動脈血 PaCO2：80~90 mm Hg；pH：7.10~7.15"
+    "維持動脈血 PaCO₂：50~60 mm Hg；pH：7.25~7.35",
+    "維持動脈血 PaCO₂：60~70 mm Hg；pH：7.20~7.25",
+    "維持動脈血 PaCO₂：70~80 mm Hg；pH：7.15~7.20",
+    "維持動脈血 PaCO₂：80~90 mm Hg；pH：7.10~7.15"
    ],
    "a": 1
   },
@@ -227,9 +227,9 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "type": "single",
    "q": "有關慢性阻塞性肺病（COPD）患者當呼吸衰竭使用呼吸器時，下列敘述何者正確？",
    "o": [
-    "常使用吐氣末陽壓（PEEP）來改善患者的動脈血氧分壓（PaO2）",
-    "只要plateau pressure不超過35 cm H2O，即不會引起肺過度充氣引起的傷害（overdistensioninjury）",
-    "患者常用高的氧氣濃度（high FiO2）才能維持足夠的氧合作用SaO2＞88%",
+    "常使用吐氣末陽壓（PEEP）來改善患者的動脈血氧分壓（PaO₂）",
+    "只要plateau pressure不超過35 cm H₂O，即不會引起肺過度充氣引起的傷害（overdistensioninjury）",
+    "患者常用高的氧氣濃度（high FiO₂）才能維持足夠的氧合作用SaO₂＞88%",
     "必要時儘量減少潮氣容積（tidal volume）並允許高動脈血二氧化碳分壓（permissivehypercapnia）甚至pH達7.10～7.20"
    ],
    "a": 3
@@ -266,12 +266,12 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "60 歲男性病人，從 16 歲時開始抽菸，一天一包，主訴平常慢性咳嗽、有黃濃痰，因發燒、喘住院，ABG：pH：7.35、PaCO2：50 mm Hg、PaO2：57 mm Hg，理學檢查：下肢浮腫、頸動脈變粗，下列敍述何者錯誤？",
+   "q": "60 歲男性病人，從 16 歲時開始抽菸，一天一包，主訴平常慢性咳嗽、有黃濃痰，因發燒、喘住院，ABG：pH：7.35、PaCO₂：50 mm Hg、PaO₂：57 mm Hg，理學檢查：下肢浮腫、頸動脈變粗，下列敍述何者錯誤？",
    "o": [
     "Chronic bronchitis",
     "做痰液 Gram stain 及培養",
     "氧氣治療",
-    "利尿劑使用以增加 PaO2"
+    "利尿劑使用以增加 PaO₂"
    ],
    "a": 3,
    "exp": "✅ (D) 利尿劑可用來緩解體液過多及水腫，直接提高 PaO₂ 並非其治療目的。\n❌ (A) 約 44 包年的吸菸史，合併長期咳嗽與咳痰，支持慢性支氣管炎表現。\n❌ (B) 因發燒、膿痰而住院，可依感染嚴重度採痰作革蘭氏染色與培養。\n❌ (C) PaO₂ 僅 57 mmHg，可給予控制性氧療，並追蹤血氣。\n📚 出處：COPD 急性惡化的氧療、感染評估與體液處置"
@@ -280,10 +280,10 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "65 歲 COPD 男病人因喘加劇至急診就醫，其 ABG 在 room air 如下：pH:7.26、PaCO2:70 mmHg、PaO2:50 mm Hg、HCO3-:32 mEq/L，下列敘述何者錯誤？",
+   "q": "65 歲 COPD 男病人因喘加劇至急診就醫，其 ABG 在 room air 如下：pH:7.26、PaCO₂:70 mmHg、PaO₂:50 mm Hg、HCO₃⁻:32 mEq/L，下列敘述何者錯誤？",
    "o": [
     "Partially compensated respiratory acidosis with hypoxemia",
-    "A-a gradient D(A-a) O2 12 mm Hg",
+    "A-a gradient D(A-a) O₂ 12 mm Hg",
     "Hypercapnic respiratory failure 可能是 acute on chronic respiratory failure",
     "應立即給予插管"
    ],
@@ -308,7 +308,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "某病患使用FiO2＝60%氧氣治療時之動脈血液氣體分析為PaO2＝200 mm Hg，PaCO2＝38 mmHg，pH＝7.39，actual bicarbonate＝24 mEq/L。假設所有生理參數都沒變化之理想狀況下，將FiO2設在多少可達PaO2＝100 mm Hg？",
+   "q": "某病患使用FiO₂＝60%氧氣治療時之動脈血液氣體分析為PaO₂＝200 mm Hg，PaCO₂＝38 mmHg，pH＝7.39，actual bicarbonate＝24 mEq/L。假設所有生理參數都沒變化之理想狀況下，將FiO₂設在多少可達PaO₂＝100 mm Hg？",
    "o": [
     "20%",
     "30%",
@@ -326,7 +326,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "o": [
     "病人最有可能是頸椎受傷，因此不可以插管（endotracheal intubation）",
     "病人呼吸費力有可能是胸部頓挫傷導致肺傷害的表現",
-    "病人的動脈氣體分析（artery blood gas）有可能會是pH＝7.34，PaCO2＝32 mm Hg，PaO2＝102 mm Hg",
+    "病人的動脈氣體分析（artery blood gas）有可能會是pH＝7.34，PaCO₂＝32 mm Hg，PaO₂ ＝102 mm Hg",
     "病人的反應變得遲鈍且呼吸費力，有可能是失血過多所致，單單使用氧氣治療是不足以維持氧氣輸送的"
    ],
    "a": 0,
@@ -445,7 +445,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "58 歲的蔡女士因雙側肺炎併急性呼吸窘迫症候群呼吸衰竭住進加護病房，下列何項處置及敘述是適當的？①不需常規置放肺動脈導管來監測血行動力學狀況 ②APACHE II 35分，且有多器官衰竭，可以使用人類合成活性蛋白質 C（Activated protein C） ③動脈血酸鹼值 7.18，可以給予sodium bicarbonate 來改善血行動力學及減少升壓劑的需求 ④治療後，發燒已退，FiO2 0.40，VT:550 mL，MV： 9 L/min，呼吸速率15～17/分鐘，血氧飽和度 95～98％，可以考慮spontaneous breathing trial",
+   "q": "58 歲的蔡女士因雙側肺炎併急性呼吸窘迫症候群呼吸衰竭住進加護病房，下列何項處置及敘述是適當的？①不需常規置放肺動脈導管來監測血行動力學狀況 ②APACHE II 35分，且有多器官衰竭，可以使用人類合成活性蛋白質 C（Activated protein C） ③動脈血酸鹼值 7.18，可以給予sodium bicarbonate 來改善血行動力學及減少升壓劑的需求 ④治療後，發燒已退，FiO₂ 0.40，VT:550 mL，MV： 9 L/min，呼吸速率15～17/分鐘，血氧飽和度 95～98％，可以考慮spontaneous breathing trial",
    "o": [
     "僅①②③",
     "僅①③④",
@@ -473,12 +473,12 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "70 歲男性病患身高 165 公分，體重 80 Kg，因肺炎合併敗血症及急性呼吸窘迫症候群住進加護病房，呼吸器的設定為 FiO2：0.8，VT：600 mL，PEEP：5 cm H2O，呼吸速率：12/min；動脈血分析為 pH：7.38，PaCO2：48 mm Hg，PaO2：62 mm Hg，初步該如何調整呼吸器？",
+   "q": "70 歲男性病患身高 165 公分，體重 80 Kg，因肺炎合併敗血症及急性呼吸窘迫症候群住進加護病房，呼吸器的設定為 FiO₂：0.8，VT：600 mL，PEEP：5 cm H₂O，呼吸速率：12/min；動脈血分析為 pH：7.38，PaCO₂：48 mm Hg，PaO₂：62 mm Hg，初步該如何調整呼吸器？",
    "o": [
     "考慮使用葉克膜 （extracorporeal membrane oxygenation）",
-    "VT：800 mL，PEEP：10 cm H2O，FiO2：1.0",
-    "PC-IRV：（2:1），PEEP：15 cm H2O",
-    "VT：400 mL，PEEP：10 cm H2O，Pplat：< 35 cm H2O"
+    "VT：800 mL，PEEP：10 cm H₂O，FiO₂：1.0",
+    "PC-IRV：（2:1），PEEP：15 cm H₂O",
+    "VT：400 mL，PEEP：10 cm H₂O，Pplat：< 35 cm H₂O"
    ],
    "a": 3
   },
@@ -530,10 +530,10 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "type": "single",
    "q": "下列有關代謝性酸中毒之敘述，何者錯誤？",
    "o": [
-    "[H+] 會中和 [HCO3-] 造成 Anion Gap 增加",
+    "[H⁺] 會中和 [HCO₃⁻] 造成 Anion Gap 增加",
     "High Anion Gap 多數由 lactic acid or ketoacid 造成",
     "Renal failure 通常不影響 pH",
-    "[HCO3-] 下降通常會由 [Cl-] 上升代償，所以 Anion Gap 正常"
+    "[HCO₃⁻] 下降通常會由 [Cl⁻] 上升代償，所以 Anion Gap 正常"
    ],
    "a": 2
   },
@@ -600,7 +600,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "o": [
     "一般而言，四肢與腦神經的手術比較不需要常規性的術前肺功能評估",
     "年紀大於 60 歲、吸菸且接受開胸手術的人，會有較高產生手術後肺炎的比例",
-    "開胸手術的病人，術前 FEV1 < 0.8 L/sec 或 < 30 % predicted 會有較高的風險產生術後肺部併發症",
+    "開胸手術的病人，術前 FEV₁ < 0.8 L/sec 或 < 30 % predicted 會有較高的風險產生術後肺部併發症",
     "對術後可能有高風險產生併發症的病人，應該於兩個月前就停止使用支氣管擴張劑、化痰藥及抗生素"
    ],
    "a": 3,
@@ -641,8 +641,8 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "q": "下列何者不是成人高頻率振盪通氣（HFOV）脫離的時機？",
    "o": [
     "氧氣濃度小於 50%",
-    "平均氣道壓力 30 cm H2O",
-    "SpO2 大於 88%",
+    "平均氣道壓力 30 cm H₂O",
+    "SpO₂ 大於 88%",
     "吸氣時間 33%"
    ],
    "a": 1
@@ -668,8 +668,8 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "q": "下列何者不是新生兒出現低血氧性呼吸衰竭合併一氧化氮吸入治療時，應持續觀察之項目？",
    "o": [
     "nitric oxide（NO）",
-    "nitrogen dioxide（NO2）",
-    "carbon dioxide（CO2）",
+    "nitrogen dioxide（NO₂）",
+    "carbon dioxide（CO₂）",
     "methemoglobin（metHb）"
    ],
    "a": 2,
@@ -695,9 +695,9 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "type": "single",
    "q": "下列那種情況適合居家長期使用呼吸器？",
    "o": [
-    "有氣切管、FiO2＜30%",
-    "PaCO2＞55 mm Hg、pH＜7.3",
-    "PEEP＞8 cm H2O",
+    "有氣切管、FiO₂＜30%",
+    "PaCO₂＞55 mm Hg、pH＜7.3",
+    "PEEP＞8 cm H₂O",
     "需監測24小時生命徵象變化"
    ],
    "a": 0,
@@ -721,7 +721,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列何者最不會影響SpO2監測之準確性？",
+   "q": "下列何者最不會影響SpO₂監測之準確性？",
    "o": [
     "周邊血液灌流情形",
     "環境溫度",
@@ -754,7 +754,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
     "吐氣一氧化氮測量儀",
     "胃二氧化碳測量儀（gastric tonometry）",
     "動脈血氧分壓",
-    "混合靜脈血氧分壓（PO2 of mixed venous blood）"
+    "混合靜脈血氧分壓（PO₂ of mixed venous blood）"
    ],
    "a": 0,
    "exp": "✅ (A) 吐氣一氧化氮主要反映氣道第二型發炎，尤其與嗜酸性球發炎有關，和組織氧供需的關聯最小。\n❌ (B) 胃黏膜 CO₂ 可在局部低灌流時蓄積，間接反映內臟灌流。\n❌ (C) PaO₂ 反映動脈氧合，是評估血液向組織供氧的一部分。\n❌ (D) 混合靜脈血氧分壓受全身氧輸送與組織耗氧的平衡影響。\n📚 出處：吐氣一氧化氮、胃黏膜灌流與全身氧供需監測"
@@ -779,8 +779,8 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "type": "single",
    "q": "有關 Tracheal gas insufflation（TGI）之敘述，下列何者錯誤？",
    "o": [
-    "藉由持續或間接灌氣稀釋氣道近端死腔內 CO2，增加 CO2 排除",
-    "氣管內導管頂端位置越靠近主支氣管分歧處（carina），則 PaCO2 下降程度越少",
+    "藉由持續或間接灌氣稀釋氣道近端死腔內 CO₂，增加 CO₂ 排除",
+    "氣管內導管頂端位置越靠近主支氣管分歧處（carina），則 PaCO₂ 下降程度越少",
     "此項技術可利用在 ARDS 病患，減少hypercapnia",
     "可能會造成 auto-PEEP 和 barotrauma 等合併症"
    ],
@@ -876,7 +876,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "type": "single",
    "q": "使用呼吸器病人發生張力性氣胸（tension pneumothorax）時，下列何種處置最不適當？",
    "o": [
-    "給予 100% O2",
+    "給予 100% O₂",
     "呼吸器潮氣容積設定為 10 mL/Kg",
     "使用甦醒器（resuscitator），給予低潮氣容積",
     "胸管引流"
@@ -956,7 +956,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt5'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "8個月大男嬰因為發燒、咳嗽3天來診，過去有白血球過低病史，本次檢查，白血球計數7,200/mm3，胸部X光如附圖，理學檢查心音較遙遠小聲，肝臟腫大，生命徵象為：心搏每分鐘174次、呼吸每分鐘28次、血壓65/45毫米汞柱、體溫39.1°C。下列敘述何者正確？",
+   "q": "8個月大男嬰因為發燒、咳嗽3天來診，過去有白血球過低病史，本次檢查，白血球計數7,200/mm³，胸部X光如附圖，理學檢查心音較遙遠小聲，肝臟腫大，生命徵象為：心搏每分鐘174次、呼吸每分鐘28次、血壓65/45毫米汞柱、體溫39.1°C。下列敘述何者正確？",
    "o": [
     "應該作心臟超音波診斷是否心包膜積水",
     "急性肝炎",

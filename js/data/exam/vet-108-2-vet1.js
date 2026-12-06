@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['vet-108-2-vet1'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列有關leukotrienes（LTC4、LTD4 及LTE4 ）的敘述，何者為正確？",
+   "q": "下列有關leukotrienes（LTC₄、LTD₄ 及LTE₄）的敘述，何者為正確？",
    "o": [
     "它們是fast-reacting substances of anaphylaxis（FRS-A）",
     "會導致血管通透性的下降",
@@ -147,8 +147,8 @@ window.APP_EXAM_PAPERS['vet-108-2-vet1'] = {
    "type": "single",
    "q": "下列何者與殺滅腫瘤細胞無直接關係？",
    "o": [
-    "CD8+ lymphocyte",
-    "CD4+ lymphocyte",
+    "CD8⁺ lymphocyte",
+    "CD4⁺ lymphocyte",
     "natural killer cell",
     "antibody-dependent cellular cytotoxicity reaction"
    ],
@@ -1015,7 +1015,7 @@ window.APP_EXAM_PAPERS['vet-108-2-vet1'] = {
    "o": [
     "羊痘",
     "山羊關節炎腦炎",
-    "維生素B1缺乏症",
+    "維生素B₁缺乏症",
     "李斯特氏菌症"
    ],
    "a": 3,

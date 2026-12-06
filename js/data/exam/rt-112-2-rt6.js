@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt6'] = {
    "q": "關於居家液態氧氣供應系統（liquid oxygen systems），下列何者錯誤？",
    "o": [
     "低壓力系統（20～25 psi）",
-    "能搭配使用節氧裝置（O2-conserving devices）",
+    "能搭配使用節氧裝置（O₂-conserving devices）",
     "溫度低，須避免凍傷",
     "無法做為隨身攜帶型氧氣設備"
    ],
@@ -286,7 +286,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt6'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "一位47歲女性，住院中發生呼吸急促，反覆使用血氧偵測儀（pulse oximeter）測得血氧飽和度（SpO2）均為98%，同時動脈血氣體分析結果為pH：7.469，PaCO2：30，PaO2：55，HCO3-：23，有關動脈血氣體分析結果中動脈氧分壓（PaO2）測量結果與SpO2不一致的理由，下列何者錯誤？",
+   "q": "一位47歲女性，住院中發生呼吸急促，反覆使用血氧偵測儀（pulse oximeter）測得血氧飽和度（SpO₂）均為98%，同時動脈血氣體分析結果為pH：7.469，PaCO₂：30，PaO₂：55，HCO₃⁻：23，有關動脈血氣體分析結果中動脈氧分壓（PaO₂）測量結果與SpO₂不一致的理由，下列何者錯誤？",
    "o": [
     "動脈血氣體分析檢體有混到空氣",
     "動脈血氣體分析檢體有混到過量抗凝血劑",
@@ -479,7 +479,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt6'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "氣喘病人急性發作時，動脈血氣體分析的變化，那一組病人最危急？病人組別 PaO2 PaCO2 pH① Decreased Increased Decreased② Decreased Normal Normal③ Decreased Decreased Increased④ Normal Decreased Increased",
+   "q": "氣喘病人急性發作時，動脈血氣體分析的變化，那一組病人最危急？病人組別 PaO₂ PaCO₂ pH① Decreased Increased Decreased② Decreased Normal Normal③ Decreased Decreased Increased④ Normal Decreased Increased",
    "o": [
     "①",
     "②",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt6'] = {
    "type": "single",
    "q": "25歲氣喘病人白天有時發生氣喘症狀，每月有2到3次夜間因氣喘醒來，治療藥物之選用原則，下列何者除外？",
    "o": [
-    "規則單用短效乙二型交感神經刺激劑（short-acting beta2-agonist, SABA）",
+    "規則單用短效乙二型交感神經刺激劑（short-acting beta₂-agonist, SABA）",
     "需要有吸入型類固醇（ICS）降低氣道發炎反應",
     "若病人不願使用吸入型類固醇（ICS），可考慮以抗白三烯素（leukotriene antagonist）先替代",
     "不建議常規使用茶鹼類藥物（theophylline）"
@@ -594,7 +594,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt6'] = {
    "q": "關於預防呼吸器相關肺炎的產生，下列何者正確？",
    "o": [
     "儘量經由口腔而非鼻腔置入氣管內管",
-    "對於高風險族群，應將氣管內管的氣囊壓力打至高於30 cm H2O來避免吸入性肺炎",
+    "對於高風險族群，應將氣管內管的氣囊壓力打至高於30 cm H₂O來避免吸入性肺炎",
     "儘量調整鎮靜劑來讓病人達有效的深度鎮靜，以避免病人因為對抗呼吸器而產生肺炎",
     "應常規針對每位病人進行連續聲門下氣道分泌物抽吸來避免肺炎的發生及有效降低死亡率"
    ],
@@ -756,7 +756,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt6'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "BMI（body mass index）大於40 kg/m2稱為severe obesity；關於肥胖（obesity）之胸部外傷患者，需額外注意之生理異常，下列何者錯誤？",
+   "q": "BMI（body mass index）大於40 kg/m²稱為severe obesity；關於肥胖（obesity）之胸部外傷患者，需額外注意之生理異常，下列何者錯誤？",
    "o": [
     "cardiovascular disease",
     "venous thrombosis and pulmonary embolism",
@@ -911,7 +911,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt6'] = {
    "type": "single",
    "q": "何者是格林－巴利症候群（Guillain-Barré syndrome）造成呼吸衰竭需要使用呼吸器的指標？",
    "o": [
-    "PaO2＞65mm Hg",
+    "PaO₂＞65mm Hg",
     "maximum expiratory pressure（MEP）＞50 mm Hg",
     "maximum inspiratory pressure（MIP）＜30 mm Hg",
     "FVC＞15 mL/kg"
@@ -924,7 +924,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt6'] = {
    "type": "single",
    "q": "下列何者是重症肌無力最敏感的指標？",
    "o": [
-    "forced expiratory volume in the first second（FEV1）",
+    "forced expiratory volume in the first second（FEV₁）",
     "maximal expiratory pressure（PEmax）",
     "vital capacity（VC）",
     "total lung capacity（TLC）"
@@ -1114,7 +1114,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt6'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "在睡眠時，對於低血氧症（hypoxemia）和高碳酸血症（hypercapnia）反應的敘述，下列何者正確？①睡眠時相較於清醒時，需要更低的SaO2，才能造成通氣（ventilation）的增加 ②對於SaO2下降所造成通氣增加的影響，睡眠時較清醒時輕微 ③睡眠時相較於清醒時，需要更高的PaCO2，才能造成通氣的增加 ④對於PaCO2上升造成通氣增加的影響，睡眠時較清醒時輕微",
+   "q": "在睡眠時，對於低血氧症（hypoxemia）和高碳酸血症（hypercapnia）反應的敘述，下列何者正確？①睡眠時相較於清醒時，需要更低的SaO₂，才能造成通氣（ventilation）的增加 ②對於SaO₂下降所造成通氣增加的影響，睡眠時較清醒時輕微 ③睡眠時相較於清醒時，需要更高的PaCO₂，才能造成通氣的增加 ④對於PaCO₂上升造成通氣增加的影響，睡眠時較清醒時輕微",
    "o": [
     "僅①②",
     "僅③④",

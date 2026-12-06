@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet1'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "關於四氯化碳（CCL4）誘發肝毒性致病機制，何者正確？①造成細胞膜損傷 ②在肝細胞內粗內質網轉變成- -三氯化碳甲基自由基（CCL3-） ③CCL3 誘發胞器膜脂質過氧化 ④CCL3 最終傷害細胞膜，引起大量鈣離子流入細胞內造成肝毒性",
+   "q": "關於四氯化碳（CCL₄）誘發肝毒性致病機制，何者正確？①造成細胞膜損傷 ②在肝細胞內粗內質網轉變成三氯化碳甲基自由基（CCL₃⁻） ③CCL₃⁻ 誘發胞器膜脂質過氧化 ④CCL₃⁻ 最終傷害細胞膜，引起大量鈣離子流入細胞內造成肝毒性",
    "o": [
     "①②③",
     "①②④",
@@ -179,7 +179,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet1'] = {
     "血小板被活化而導致其細胞形態改變",
     "藉由von Willebrand's factor附著於subendothelial extracellular matrix",
     "釋出antithrombin Ⅲ inhibitor",
-    "釋出adenosine diphosphate與thromboxane A2"
+    "釋出adenosine diphosphate與thromboxane A₂"
    ],
    "a": 2,
    "exp": "✅ (C) 血小板啟動止血的典型步驟是黏附、活化與聚集，其中沒有「釋出抗凝血酶 III 抑制物」這一步。\n❌ (A) 血小板活化後會伸出突起，增加與受損處及其他血小板的接觸。\n❌ (B) von Willebrand 因子連接受損處暴露的膠原與血小板的 GPIb 受體。\n❌ (D) 血小板釋出 ADP，並合成、釋放血栓素 A₂，可募集更多血小板。\n📚 出處：初級止血：血小板黏附、活化與聚集"
@@ -233,7 +233,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet1'] = {
    "type": "single",
    "q": "白血球由血液中移行至血管外時，需藉由何種分子與血管內皮細胞上的ICAM1結合，形成穩定黏附（stableadhesion）？",
    "o": [
-    "β2 integrins（CD11/CD18）",
+    "β₂ integrins（CD11/CD18）",
     "P-selectin",
     "CD31",
     "Sialyl Lewis X"

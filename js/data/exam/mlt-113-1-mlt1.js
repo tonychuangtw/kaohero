@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "一位急性病患的血液氣體分析結果如下：pH 7.19、 ：20.7 mmHg、 ：88 mmHg、HCO3-：8.8mmol/L，判讀結果最可能是下列何者？",
+   "q": "一位急性病患的血液氣體分析結果如下：pH 7.19、：20.7 mmHg、：88 mmHg、HCO₃⁻：8.8mmol/L，判讀結果最可能是下列何者？",
    "o": [
     "呼吸性酸中毒",
     "代謝性鹼中毒",
@@ -373,9 +373,9 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt1'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "關於一秒用力呼氣容積（FEV1）的敘述，下列何者錯誤？",
+   "q": "關於一秒用力呼氣容積（FEV₁）的敘述，下列何者錯誤？",
    "o": [
-    "FEV1之最後數字「1」是代表「1秒」",
+    "FEV₁之最後數字「1」是代表「1秒」",
     "與疾病嚴重度相關",
     "在阻塞型肺部疾病會下降",
     "在重度侷限型肺部疾病不會下降"
@@ -460,7 +460,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt1'] = {
    "q": "下列何種肺功能數值最能用來評估換氣機能障礙？",
    "o": [
     "用力肺活量（forced vital capacity, FVC）",
-    "第一秒呼氣率（FEV1/FVC）",
+    "第一秒呼氣率（FEV₁/FVC）",
     "總肺量（total lung capacity, TLC）",
     "一氧化碳擴散能力（DLCO）"
    ],
@@ -714,7 +714,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt1'] = {
     "可由呼吸排出",
     "主要代謝器官是肝臟",
     "經cytochrome P-450 作用後，就沒有毒性",
-    "維生素B1缺乏"
+    "維生素B₁缺乏"
    ],
    "a": 2,
    "exp": "✅ (C) 酒精經cytochrome P-450 2E1（CYP2E1）氧化會產生乙醛與活性氧等有毒代謝物，反而增加肝毒性與氧化壓力，故「就沒有毒性」錯誤。\n❌ (A) 部分酒精（約2～5%）未經代謝可由呼吸與尿液排出。\n❌ (B) 酒精主要在肝臟代謝，先由ADH或CYP2E1轉為乙醛。\n❌ (D) 慢性酒精濫用常因攝取不足與吸收障礙導致維生素B1（thiamine）缺乏，引起Wernicke症候群。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease，酒精代謝與器官毒性"

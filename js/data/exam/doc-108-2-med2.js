@@ -762,7 +762,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "那一種利尿劑會抑制遠端彎曲小管（distal convoluted tubule）Na+/Cl - transporter而產生利尿作用？",
+   "q": "那一種利尿劑會抑制遠端彎曲小管（distal convoluted tubule）Na⁺/Cl⁻ transporter而產生利尿作用？",
    "o": [
     "acetazolamide",
     "triamterene",
@@ -1283,7 +1283,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "q": "關於自身免疫性胃炎（autoimmune gastritis）何者錯誤？",
    "o": [
     "針對壁細胞和內在因子的自體抗體（antibodies to parietal cells & intrinsic factor）可在血清及胃液中測得",
-    "維生素B12缺乏（vitamin B12 deficiency）",
+    "維生素B₁₂缺乏（vitamin B₁₂ deficiency）",
     "胃酸分泌不足，胃泌素（gastrin）分泌增加",
     "胃竇（antrum）內分泌細胞減少"
    ],

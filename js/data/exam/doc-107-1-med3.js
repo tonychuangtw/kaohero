@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med3'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "30歲的婦女，產前7天的血壓正常，血液肌酸酐 0.6 mg/dL。產後當天有出血、高血壓、少尿、水腫。理學檢 查皮膚沒有紅斑或紫斑，血液Hb 8.0 g/dL，血小板70,000/mm3，血液抹片有fragmented RBCs， haptoglobin下降，BUN 100 mg/dL，肌酸酐3.6 mg/dL，尿液osmolality 400 mOsmol/kg H2O，尿液Na+ 10 mmol/L，尿液紅血球20～30/HPF，尿液蛋白質trace。最可能的診斷是：",
+   "q": "30歲的婦女，產前7天的血壓正常，血液肌酸酐 0.6 mg/dL。產後當天有出血、高血壓、少尿、水腫。理學檢 查皮膚沒有紅斑或紫斑，血液Hb 8.0 g/dL，血小板70,000/mm³，血液抹片有fragmented RBCs， haptoglobin下降，BUN 100 mg/dL，肌酸酐3.6 mg/dL，尿液osmolality 400 mOsmol/kg H₂O，尿液Na⁺ 10 mmol/L，尿液紅血球20～30/HPF，尿液蛋白質trace。最可能的診斷是：",
    "o": [
     "急性腎小管壞死（acute tubular necrosis）",
     "溶血性尿毒症候群（hemolytic uremic syndrome）",
@@ -261,7 +261,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med3'] = {
    "o": [
     "blood urea nitrogen /plasma creatinine（BUN/PCr）ratio< 10:1",
     "urine sodium（UNa）>40 meq/L",
-    "urine osmolality <350 mOsmol/kg H2O",
+    "urine osmolality <350 mOsmol/kg H₂O",
     "urine creatinine/plasma creatinine（UCr/PCr）>40"
    ],
    "a": 3,
@@ -317,7 +317,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med3'] = {
    "o": [
     "第一心音為房室瓣關閉（二尖瓣及三尖瓣）",
     "第二心音為主動脈瓣及肺動脈瓣關閉",
-    "通常在正常吸氣時第二心音會產生生理性分裂（physiological splitting of S2）",
+    "通常在正常吸氣時第二心音會產生生理性分裂（physiological splitting of S₂）",
     "第四心音的產生通常與左心的血流量增加有關，如合併二尖瓣閉鎖不全"
    ],
    "a": 3,
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med3'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "一位45歲女教師，主訴半年內逐漸發生運動時氣促，倦怠，胸悶以及昏厥的症狀。身體診察發現頸靜脈壓力 上升，可摸到右心室搏動，且在右側聽到S4的心音，胸部X光發現肺動脈膨大，下列敘述何者最適當？",
+   "q": "一位45歲女教師，主訴半年內逐漸發生運動時氣促，倦怠，胸悶以及昏厥的症狀。身體診察發現頸靜脈壓力 上升，可摸到右心室搏動，且在右側聽到S₄的心音，胸部X光發現肺動脈膨大，下列敘述何者最適當？",
    "o": [
     "應檢測protein C，protein S，antithrombin III等是否異常",
     "心電圖通常可以發現心軸向左偏轉及左心室肥大",
@@ -441,7 +441,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med3'] = {
    "type": "single",
    "q": "39歲女性經診斷有十二指腸潰瘍及幽門螺旋桿菌感染，接受第一線殺菌藥物治療後，評估是否殺菌成功，下 列何種檢查最簡便正確？",
    "o": [
-    "C13-urea breath test",
+    "C¹³-urea breath test",
     "血清幽門螺旋桿菌抗體檢查",
     "經胃鏡切片組織學檢查",
     "尿液幽門螺旋桿菌抗體檢查"
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med3'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個病例最不符合所列之動脈血氣體分析和血清電解質的檢查結果［pH：7.49，PaO2：90 mmHg， PaCO2：43 mmHg，HCO3-：28；Na+ 139，K+ 3.0，Cl- 89（電解質的單位是mmol/L）］？",
+   "q": "下列那一個病例最不符合所列之動脈血氣體分析和血清電解質的檢查結果［pH：7.49，PaO₂：90 mmHg， PaCO₂：43 mmHg，HCO₃⁻：28；Na⁺ 139，K⁺ 3.0，Cl⁻ 89（電解質的單位是mmol/L）］？",
    "o": [
     "長期使用利尿劑",
     "急性腹瀉三天",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med3'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "一位47歲男性最近一個月胃口不佳、比較累且有噁心感。血液生化檢查：BUN 35 mg/dL，creatinine 1.6 mg/dL，Na+ 145 mmol/L，K+ 3.2 mmol/L，Cl- 92 mmol/L，free Ca 3.00 mmol/L。在詢問病史時，下列何 者對於鑑別診斷上較無幫助？",
+   "q": "一位47歲男性最近一個月胃口不佳、比較累且有噁心感。血液生化檢查：BUN 35 mg/dL，creatinine 1.6 mg/dL，Na⁺ 145 mmol/L，K⁺ 3.2 mmol/L，Cl⁻ 92 mmol/L，free Ca 3.00 mmol/L。在詢問病史時，下列何 者對於鑑別診斷上較無幫助？",
    "o": [
     "有無使用vitamin D",
     "有無嚼檳榔（含石灰佐料）習慣",
@@ -638,7 +638,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med3'] = {
    "q": "一位67歲退休農夫近5年來逐漸感到運動時呼吸困難，經高解析度電腦斷層（HRCT）檢查，診斷出間質性肺 纖維化（interstitial lung fibrosis）。下列敘述何者錯誤？",
    "o": [
     "自體免疫性或類肉瘤（sarcoidosis）所引起的病變機率較小",
-    "肺功能的異常包括：FVC, FEV1降低，FEV1/FVC接近正常，而TLC降低",
+    "肺功能的異常包括：FVC, FEV₁降低，FEV₁/FVC接近正常，而TLC降低",
     "運動肺功能的變化可作為預後的預測",
     "一氧化碳瀰散量（CO diffusing capacity, DLCO）通常會降低，但DLCO/VA（alveolar ventilation）是正常"
    ],
@@ -708,9 +708,9 @@ window.APP_EXAM_PAPERS['doc-107-1-med3'] = {
    "q": "下列關於慢性阻塞性肺疾（chronic obstructive pulmonary disease, COPD）的敘述，何者錯誤？",
    "o": [
     "抽菸是最主要的危險因子",
-    "肺功能檢查中的「一秒量（FEV1）」是單一最好評估嚴重度的指標",
+    "肺功能檢查中的「一秒量（FEV₁）」是單一最好評估嚴重度的指標",
     "不會呈現陽性之支氣管激發試驗（bronchial provocation test）",
-    "經支氣管擴張試驗（bronchodilator test）後之「一秒量（FEV1）」小於0.7"
+    "經支氣管擴張試驗（bronchodilator test）後之「一秒量（FEV₁）」小於0.7"
    ],
    "a": 2,
    "exp": "✅ (C) 錯的是這一項：慢性阻塞性肺病病人也常有氣道過度反應，支氣管激發試驗「可能呈陽性」——這正是它與氣喘在臨床上不易截然二分（甚至有重疊症候群）的原因。\n❌ (A) 吸菸是最主要且可預防的危險因子。\n❌ (B) 一秒量是評估氣流阻塞嚴重度、分級與追蹤病程的單一最佳指標。\n❌ (D) 支氣管擴張劑後的一秒量／用力肺活量比值仍小於 0.7，是診斷持續性氣流受限的必要條件。\n📚 出處：GOLD Report（Global Strategy for the Diagnosis, Management, and Prevention of COPD）。"
@@ -723,7 +723,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med3'] = {
    "o": [
     "痰之嗜伊紅性白血球細胞數",
     "免疫球蛋白E（IgE）之檢查",
-    "FEV1/FVC",
+    "FEV₁/FVC",
     "自行使用尖峰呼氣流速（PEFR）之檢查"
    ],
    "a": 3,
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med3'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "60歲男性，有長期菸癮習慣，過去病史已知有40年慢性B型肝炎及8年慢性支氣管炎。本次因食慾不佳及黃疸 就醫住院，診斷為慢性B型肝炎急性惡化。入院15天後突發性高燒39°C ，輕微腹瀉，及呼吸困難，血液白血 球為26,700/mm3，低血鈉（130 mg/dL），室內空氣下（room air）血氧飽和度下降，並立即插置氣管內管 接用人工呼吸器，胸部X光呈右側下肺葉葉性肺炎。氣管內管抽出黃白色痰液，在痰抹片革蘭氏染色下呈眾 多多核性白血球（PMN），但無可見之鱗狀上皮細胞、細菌、或其它微生物；抗酸性染色（acid-fast stain） 為陰性。下列何種抗生素為最適當之治療選擇？",
+   "q": "60歲男性，有長期菸癮習慣，過去病史已知有40年慢性B型肝炎及8年慢性支氣管炎。本次因食慾不佳及黃疸 就醫住院，診斷為慢性B型肝炎急性惡化。入院15天後突發性高燒39°C，輕微腹瀉，及呼吸困難，血液白血 球為26,700/mm³，低血鈉（130 mg/dL），室內空氣下（room air）血氧飽和度下降，並立即插置氣管內管 接用人工呼吸器，胸部X光呈右側下肺葉葉性肺炎。氣管內管抽出黃白色痰液，在痰抹片革蘭氏染色下呈眾 多多核性白血球（PMN），但無可見之鱗狀上皮細胞、細菌、或其它微生物；抗酸性染色（acid-fast stain） 為陰性。下列何種抗生素為最適當之治療選擇？",
    "o": [
     "ciprofloxacin",
     "fluconazole",
@@ -946,9 +946,9 @@ window.APP_EXAM_PAPERS['doc-107-1-med3'] = {
    "q": "一位55歲男性，因慢性咳嗽已十幾年而至門診就醫，最近咳嗽症狀加劇，且咳嗽有黏稠、甚至膿痰。他抽菸 已35年，每天約需兩包菸，一年前已戒菸。理學檢查發現血壓為160/86 mmHg，脈搏96次/分，身體質量指 數（body mass index）為31，說話時有哮鳴聲，胸部X光發現支氣管壁增厚，兩側肺野肺紋增加。下列那一 項肺功能檢查結果，與這位病人無關？",
    "o": [
     "殘餘容積（residual volume）減少",
-    "第一秒用力吐氣量（forced expiratory volume in one second, FEV1）減少",
-    "第一秒用力吐氣量與肺活量（forced vital capacity, FVC）比值（FEV1/FVC）降低",
-    "肺活量中間50%的用力吐氣流速（FEF25-75）降低"
+    "第一秒用力吐氣量（forced expiratory volume in one second, FEV₁）減少",
+    "第一秒用力吐氣量與肺活量（forced vital capacity, FVC）比值（FEV₁/FVC）降低",
+    "肺活量中間50%的用力吐氣流速（FEF₂₅₋₇₅）降低"
    ],
    "a": 0,
    "exp": "✅ (A) 與這位病人無關：慢性阻塞性肺病因氣體滯留與過度充氣，殘餘容積是「增加」而非減少（同時全肺量增加、吸氣容量減少）。\n❌ (B) 一秒量下降是氣流阻塞的核心表現。\n❌ (C) 一秒量與用力肺活量比值降低，是診斷阻塞型障礙的必要條件。\n❌ (D) 中段用力吐氣流速降低反映小氣道病變，往往是最早出現的異常。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Chronic Obstructive Pulmonary Disease；Ch. Disturbances of Respiratory Function。"

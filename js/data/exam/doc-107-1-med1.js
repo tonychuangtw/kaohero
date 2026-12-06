@@ -764,9 +764,9 @@ window.APP_EXAM_PAPERS['doc-107-1-med1'] = {
    "q": "下列何種鈣離子通道（calcium channel）是所有肌細胞皆具有的，並負責釋出鈣離子啟動收縮？",
    "o": [
     "肌漿網膜上ryanodine receptor",
-    "肌細胞膜上ligand-gated Ca2+ channel",
+    "肌細胞膜上ligand-gated Ca²⁺ channel",
     "肌漿網膜上dihydropyridine receptor",
-    "肌細胞膜上L-type Ca2+ channel"
+    "肌細胞膜上L-type Ca²⁺ channel"
    ],
    "a": 0,
    "exp": "✅ (A) 三種肌肉（骨骼肌、心肌、平滑肌）都靠肌漿網膜上的「ryanodine 受體」把儲存的鈣釋放到胞質中，讓鈣與旋轉蛋白（或鈣調素）結合而啟動收縮——差別只在觸發它的方式（骨骼肌靠機械偶聯、心肌與平滑肌靠鈣誘發鈣釋放）。\n❌ (B) 配體閘控鈣通道並非所有肌細胞收縮的共通機轉。\n❌ (C) dihydropyridine 受體位在「橫小管的細胞膜」上（是電壓感受器），不在肌漿網膜上。\n❌ (D) L 型鈣通道位於細胞膜，心肌與平滑肌需要它，但骨骼肌的收縮不需要細胞外鈣內流。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. Excitation-Contraction Coupling。"
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med1'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "林小姐因出現頭昏、噁心、嘔吐被送至急診室，當時呼吸頻率為13次／分，體循環動脈血液分析數值分別 為：PaO2＝98 mmHg，PaCO2＝38 mmHg，SaO2＝70%，Hb＝14 g/100 mL。根據上述的結果，推測可 能為下列何種病患之特徵？",
+   "q": "林小姐因出現頭昏、噁心、嘔吐被送至急診室，當時呼吸頻率為13次／分，體循環動脈血液分析數值分別 為：PaO₂＝98 mmHg，PaCO₂＝38 mmHg，SaO₂＝70%，Hb＝14 g/100 mL。根據上述的結果，推測可 能為下列何種病患之特徵？",
    "o": [
     "一氧化碳中毒",
     "大量失血",
@@ -847,10 +847,10 @@ window.APP_EXAM_PAPERS['doc-107-1-med1'] = {
    "type": "single",
    "q": "有關血液中二氧化碳之運輸，下列敘述何者正確？",
    "o": [
-    "在肺泡微血管（alveolar capillary）中，碳酸氫根離子（HCO3-）自紅血球流出（efflux）",
-    "在周邊微血管（peripheral capillary）中，碳酸氫根離子（HCO3-）自紅血球流出（efflux）",
-    "主要依賴氯-碳酸氫根共同轉運蛋白（Cl-- HCO3- cotransporter）之協助",
-    "血液中二氧化碳主要以碳酸根離子（CO32-）之形式存在"
+    "在肺泡微血管（alveolar capillary）中，碳酸氫根離子（HCO₃⁻）自紅血球流出（efflux）",
+    "在周邊微血管（peripheral capillary）中，碳酸氫根離子（HCO₃⁻）自紅血球流出（efflux）",
+    "主要依賴氯-碳酸氫根共同轉運蛋白（Cl⁻- HCO₃⁻ cotransporter）之協助",
+    "血液中二氧化碳主要以碳酸根離子（CO₃²⁻）之形式存在"
    ],
    "a": 1,
    "exp": "✅ (B) 在周邊組織的微血管，二氧化碳進入紅血球被碳酸酐酶轉成碳酸氫根，濃度上升後「流出」紅血球到血漿，同時氯離子進入紅血球以維持電中性——這就是氯移位（chloride shift）。\n❌ (A) 在肺泡微血管反應方向逆轉，碳酸氫根是「流入」紅血球再變回二氧化碳呼出。\n❌ (C) 負責交換的是 Cl⁻/HCO₃⁻「反向轉運蛋白」（band 3 陰離子交換器），不是同向共同轉運蛋白。\n❌ (D) 血液中的二氧化碳約七成以「碳酸氫根」形式運送，其餘為溶解態與胺甲醯血紅素；碳酸根不是主要形式。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. Transport of Oxygen and Carbon Dioxide in Blood。"
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "一位36歲女性，因近來常覺頭痛，測其血壓為180/110 mmHg，但身體其他部位並未發現明顯異常現象，腹 部電腦斷層掃描發現她右側腎上腺有一個2 cm的腫瘤，而血液中發現K+異常的低。下列何者在其血液中的濃 度最可能偏高？",
+   "q": "一位36歲女性，因近來常覺頭痛，測其血壓為180/110 mmHg，但身體其他部位並未發現明顯異常現象，腹 部電腦斷層掃描發現她右側腎上腺有一個2 cm的腫瘤，而血液中發現K⁺異常的低。下列何者在其血液中的濃 度最可能偏高？",
    "o": [
     "ACTH",
     "aldosterone",
@@ -1087,8 +1087,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med1'] = {
    "o": [
     "葉酸參與核苷酸deoxythymidine 5'-monophosphate（dTMP）的合成",
     "葉酸為構成輔酶A（coenzyme A）的基本元素之一",
-    "四氫葉酸（H4 folate）為一種具有生物活性的葉酸型式",
-    "四氫葉酸（H4 folate）是由6-methylpterin、p-aminobenzoate與glutamate所組成"
+    "四氫葉酸（H₄ folate）為一種具有生物活性的葉酸型式",
+    "四氫葉酸（H₄ folate）是由6-methylpterin、p-aminobenzoate與glutamate所組成"
    ],
    "a": 1,
    "exp": "✅ (B) 錯的是這一項：構成輔酶 A 的維生素是「泛酸（維生素 B5）」，不是葉酸。\n❌ (A) 葉酸衍生的 N5,N10-亞甲基四氫葉酸提供甲基給 dUMP 合成 dTMP，這也是葉酸缺乏造成巨球性貧血、以及化療藥 methotrexate 作用的關鍵點。\n❌ (C) 四氫葉酸是葉酸經二氫葉酸還原酶還原後的活性形式。\n❌ (D) 葉酸分子由蝶呤（pterin）、對胺基苯甲酸與麩胺酸三部分組成。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. Amino Acid Oxidation；Ch. Nucleotide Biosynthesis。"
@@ -1227,7 +1227,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med1'] = {
    "o": [
     "ATP和pyruvate",
     "ATP和lactate",
-    "NAD+和ethanol",
+    "NAD⁺和ethanol",
     "ATP和acetyl-CoA"
    ],
    "a": 1,
@@ -1335,7 +1335,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med1'] = {
    "n": 95,
    "pt": 1,
    "type": "single",
-   "q": "粒線體氧化磷酸化的過程所產生H2O2，可由下列那一種酵素去除？",
+   "q": "粒線體氧化磷酸化的過程所產生H₂O₂，可由下列那一種酵素去除？",
    "o": [
     "glutathione reductase",
     "glutathione peroxidase",

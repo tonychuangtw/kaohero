@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt6'] = {
    "q": "關於氧氣濃縮機（oxygen concentrators），下列何者錯誤？",
    "o": [
     "可使用電池供電，攜帶使用",
-    "通常使用分子篩（molecular sieve）移除N2及水氣",
+    "通常使用分子篩（molecular sieve）移除N₂及水氣",
     "分子篩（molecular sieve）可再生使用，永久有效不需更換",
     "無法提供濃度＞99%的氧氣"
    ],
@@ -300,7 +300,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt6'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "氣管插管病人使用二氧化碳偵測儀（capnometry），發現其PETCO2為零，可能是發生下列何種情況？",
+   "q": "氣管插管病人使用二氧化碳偵測儀（capnometry），發現其PETCO₂為零，可能是發生下列何種情況？",
    "o": [
     "心跳停止",
     "大量肺栓塞",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt6'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "根據GOLD guideline，在評估COPD病人疾病嚴重度與分級需包含：①FEV1值 ②急性發作次數 ③症狀評估（CAT or mMRC score） ④comorbidity",
+   "q": "根據GOLD guideline，在評估COPD病人疾病嚴重度與分級需包含：①FEV₁值 ②急性發作次數 ③症狀評估（CAT or mMRC score） ④comorbidity",
    "o": [
     "僅①②",
     "僅①②③",
@@ -385,10 +385,10 @@ window.APP_EXAM_PAPERS['rt-111-2-rt6'] = {
    "type": "single",
    "q": "在診斷慢性阻塞性肺病做肺功能檢查時，氣流阻塞的定義是：",
    "o": [
-    "Pre-bronchodilator FEV1/FVC＜0.75",
-    "Post-bronchodilator FEV1/FVC＜0.75",
-    "Pre-bronchodilator FEV1/FVC＜0.70",
-    "Post-bronchodilator FEV1/FVC＜0.70"
+    "Pre-bronchodilator FEV₁/FVC＜0.75",
+    "Post-bronchodilator FEV₁/FVC＜0.75",
+    "Pre-bronchodilator FEV₁/FVC＜0.70",
+    "Post-bronchodilator FEV₁/FVC＜0.70"
    ],
    "a": 3,
    "exp": "✅ (D) GOLD 的固定比值標準為支氣管擴張後 FEV₁/FVC＜0.70，表示第一秒能呼出的氣量占用力肺活量的比例仍偏低。\n❌ (A) 測量時點應在擴張後，界值也應為 0.70。\n❌ (B) 測量時點正確，但 0.75 高於 GOLD 的診斷界值。\n❌ (C) 擴張前比值偏低可用於篩檢，仍須用擴張後數值確認。\n📚 出處：[GOLD〈肺量計確認持續性氣流阻塞〉](https://goldcopd.org/wp-content/uploads/2026/01/GOLD-Pocket-Guide-2026-v1.1-20Nov2025_WMV2.pdf)"
@@ -482,10 +482,10 @@ window.APP_EXAM_PAPERS['rt-111-2-rt6'] = {
    "type": "single",
    "q": "根據2021年出版的GINA治療準則，成人氣喘病人會有氣道吐氣流速限制與變異，下列現象何者除外？",
    "o": [
-    "運動後肺功能檢查下降FEV1＞10%且＞200 mL",
-    "抗發炎藥物治療4週後，肺功能檢查上升FEV1＞12%且＞200 mL",
-    "兩次看診所做肺功能檢查差異達FEV1＞12%且＞200 mL",
-    "吸入標準劑量methacholine後從基礎值上升FEV1＞20%"
+    "運動後肺功能檢查下降FEV₁＞10%且＞200 mL",
+    "抗發炎藥物治療4週後，肺功能檢查上升FEV₁＞12%且＞200 mL",
+    "兩次看診所做肺功能檢查差異達FEV₁＞12%且＞200 mL",
+    "吸入標準劑量methacholine後從基礎值上升FEV₁＞20%"
    ],
    "a": 3,
    "exp": "✅ (D) Methacholine 會誘發支氣管收縮。陽性標準是 FEV₁ 較基礎值下降至少 20%，選項把方向寫成上升。\n❌ (A) 成人運動激發後 FEV₁ 下降＞10% 且＞200 mL，支持運動誘發氣流受限。\n❌ (B) 抗發炎治療四週後 FEV₁ 增加＞12% 且＞200 mL，支持可變性。\n❌ (C) 無呼吸道感染時，兩次看診間 FEV₁ 變動＞12% 且＞200 mL，也可作為證據。\n📚 出處：[GINA 2021〈氣喘診斷：可變性呼氣氣流受限的判準〉](https://www.ginasthma.org/wp-content/uploads/2021/04/GINA-2021-Main-Report_FINAL_21_04_28-WMS.pdf#page=24)"
@@ -510,10 +510,10 @@ window.APP_EXAM_PAPERS['rt-111-2-rt6'] = {
    "type": "single",
    "q": "下列何種檢測可以佐證氣喘病人呼吸道吐氣流速之變異？",
    "o": [
-    "bronchial challenge test FEV1增加大於12% 且改變量大於200 mL",
+    "bronchial challenge test FEV₁增加大於12% 且改變量大於200 mL",
     "連續測量兩週，每天早晚平均peak expiratory flow rate的變異量大於10%",
-    "運動時FEV1增加大於12%且改變量大於200 mL",
-    "4週的長效乙型擴張劑治療後，肺功能改善達FEV1增加大於12%且改變量大於200 mL"
+    "運動時FEV₁增加大於12%且改變量大於200 mL",
+    "4週的長效乙型擴張劑治療後，肺功能改善達FEV₁增加大於12%且改變量大於200 mL"
    ],
    "a": 1,
    "exp": "✅ (B) 成人每天早晚測尖峰呼氣流速，將每日「最高值減最低值」除以兩者平均值。連測兩週，日內變異率的平均＞10%，支持氣流具有變異性。\n❌ (A) 支氣管激發陽性時 FEV₁ 下降；上升是舒張試驗的方向。\n❌ (C) 運動激發試驗觀察運動後 FEV₁ 是否下降。\n❌ (D) 四週治療後評估改善的標準採用含吸入性類固醇的抗發炎治療，不能用長效乙二型作用劑單方代替。\n📚 出處：[GINA 2021〈尖峰呼氣流速變異與氣喘診斷〉](https://ginasthma.org/wp-content/uploads/2021/05/GINA-Pocket-Guide-2021-V2-WMS.pdf#page=12)"
@@ -902,7 +902,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt6'] = {
    "q": "下列何者為格林－巴利症候群（Guillain-Barré syndrome）住院病人須插管使用呼吸器之指標？",
    "o": [
     "FVC大於1000 mL",
-    "maximum inspiratory pressure（MIP）大於30 cm H2O",
+    "maximum inspiratory pressure（MIP）大於30 cm H₂O",
     "FVC下降超過50%",
     "FVC大於15 mL/kg"
    ],

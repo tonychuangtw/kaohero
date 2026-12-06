@@ -217,10 +217,10 @@ window.APP_EXAM_PAPERS['vet-105-1-vet2'] = {
    "type": "single",
    "q": "在benzodiazepines的中樞抑制作用機制中，神經細胞內增加下列何種離子流入而導致興奮性降低？",
    "o": [
-    "K+",
-    "Na+",
-    "Cl-",
-    "Ca++"
+    "K⁺",
+    "Na⁺",
+    "Cl⁻",
+    "Ca⁺⁺"
    ],
    "a": 2,
    "exp": "✅ (C) Benzodiazepines 增強 GABA 對 GABA_A 受體的作用，使氯離子通道開啟頻率增加。成熟神經元通常因 Cl⁻ 內流而較難產生動作電位。\n❌ (A) K⁺ 外流也可抑制神經元，但這類藥物調節的是氯通道。\n❌ (B) Na⁺ 內流通常造成去極化，提高興奮性。\n❌ (D) Ca²⁺ 內流可促進神經傳遞物質釋放。\n📚 出處：中樞神經藥理「GABA_A 受體與苯二氮平類」"
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['vet-105-1-vet2'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "可競爭性阻斷α1腎上腺素性受體而使血管擴張的藥物是：",
+   "q": "可競爭性阻斷α₁腎上腺素性受體而使血管擴張的藥物是：",
    "o": [
     "clonidine",
     "prazosin",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['vet-105-1-vet2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列何者的藥理活性透過H2-受體？",
+   "q": "下列何者的藥理活性透過H₂-受體？",
    "o": [
     "sucralfate",
     "famotidine",
@@ -535,7 +535,7 @@ window.APP_EXAM_PAPERS['vet-105-1-vet2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是prostaglandin E1的衍生物，具有保護腸胃黏膜的作用？",
+   "q": "下列何者是prostaglandin E₁的衍生物，具有保護腸胃黏膜的作用？",
    "o": [
     "sucralfate",
     "kaolin-pectin",
@@ -595,8 +595,8 @@ window.APP_EXAM_PAPERS['vet-105-1-vet2'] = {
    "o": [
     "和glucocorticoid受體結合",
     "增加lipocortin基因的表現",
-    "抑制phospholipase A2的活性",
-    "增加Na+ pump的活性"
+    "抑制phospholipase A₂的活性",
+    "增加Na⁺ pump的活性"
    ],
    "a": 3
   },
@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['vet-105-1-vet2'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為腎上腺素性β2受體致效劑？",
+   "q": "下列何者為腎上腺素性β₂受體致效劑？",
    "o": [
     "aminophylline",
     "prazosin",

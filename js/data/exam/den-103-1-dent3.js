@@ -22,7 +22,7 @@ window.APP_EXAM_PAPERS['den-103-1-dent3'] = {
    "q": "有關牙本質發育之敘述，下列何者錯誤？",
    "o": [
     "完全發育的牙本質內含70％的無機物質（inorganic material）和10％水分",
-    "完全發育的牙本質內含的無機物質（inorganic material）主要成分是Ca10(PO4)6(OH)2",
+    "完全發育的牙本質內含的無機物質（inorganic material）主要成分是Ca₁₀(PO₄)₆(OH)₂",
     "完全發育的牙本質內含的有機物質約91％為膠原蛋白（collagen）",
     "完全發育的牙本質內含的膠原蛋白（collagen）大部分屬於第四類（type IV）"
    ],
@@ -681,7 +681,7 @@ window.APP_EXAM_PAPERS['den-103-1-dent3'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "以過氧化氫（H2O2）做診間漂白（in-office bleach）的敘述，下列何者錯誤？",
+   "q": "以過氧化氫（H₂O₂）做診間漂白（in-office bleach）的敘述，下列何者錯誤？",
    "o": [
     "當漂白的溫度增加10oC時，化學反應的速率會加倍",
     "活牙漂白時通常不需要上麻醉，以避免降低牙齒對溫度過熱的感受性",

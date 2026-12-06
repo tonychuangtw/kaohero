@@ -232,7 +232,7 @@ window.APP_EXAM_PAPERS['den-107-1-dent3'] = {
    "q": "臨床上消毒馬來膠針（gutta-percha），下列何者最適宜？",
    "o": [
     "蒸餾水1分鐘",
-    "3%雙氧水（H2O2）1分鐘",
+    "3%雙氧水（H₂O₂）1分鐘",
     "生理食鹽水溶液（normal saline）1分鐘",
     "5%次氯酸鈉溶液（NaOCl）1分鐘"
    ],

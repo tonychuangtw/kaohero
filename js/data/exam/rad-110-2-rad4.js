@@ -803,12 +803,12 @@ window.APP_EXAM_PAPERS['rad-110-2-rad4'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "有關T1與 T2弛緩時間（relaxation time）的敘述，下列何者正確？",
+   "q": "有關T₁與 T₂弛緩時間（relaxation time）的敘述，下列何者正確？",
    "o": [
-    "T2弛緩又稱為spin-spin relaxation",
-    "相較於T2弛緩時間，T1弛緩時間短上許多",
-    "T2弛緩時間和T1弛緩時間之間的關係是線性的",
-    "T1弛緩時間與磁場強度無關"
+    "T₂弛緩又稱為spin-spin relaxation",
+    "相較於T₂弛緩時間，T₁弛緩時間短上許多",
+    "T₂弛緩時間和T₁弛緩時間之間的關係是線性的",
+    "T₁弛緩時間與磁場強度無關"
    ],
    "a": 0,
    "exp": "✅ (A) T2 弛緩又稱自旋－自旋弛緩，描述自旋逐漸失去相位一致性，使橫向磁化衰減的過程。\n❌ (B) 臨床 MRI 中，多數組織的 T1 長於 T2。\n❌ (C) T1 描述縱向恢復，T2 描述橫向衰減，兩者沒有固定線性換算關係。\n❌ (D) T1 會隨磁場強度改變，多數組織在較高場強下 T1 較長。\n📚 出處：MRI 弛緩機制／T1 縱向恢復與 T2 橫向衰減"
@@ -819,7 +819,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad4'] = {
    "type": "single",
    "q": "下列有關磁振造影視野（field of view, FOV）的敘述，何者錯誤？",
    "o": [
-    "FOV與B0強度成正比",
+    "FOV與B₀強度成正比",
     "隨著梯度磁場強度越強，FOV越來越小",
     "隨著接受頻寬（receiver bandwidth）越小，FOV越來越小",
     "FOV與旋磁比（gyromagnetic ratio）有關"

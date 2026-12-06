@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt6'] = {
    "type": "single",
    "q": "下列何者不符合Gardnerella vaginalis之生化特性？",
    "o": [
-    "在TSI agar呈現硫化氫（H2S）試驗陽性",
+    "在TSI agar呈現硫化氫（H₂S）試驗陽性",
     "觸酶陰性",
     "會水解hippurate",
     "氧化酶陰性"
@@ -751,7 +751,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt6'] = {
    "o": [
     "培養基質使用Brucella agar",
     "培養基質再加上hemin、vitamin K及laked sheep blood",
-    "接種菌量為 105 CFU/spot",
+    "接種菌量為 10⁵ CFU/spot",
     "厭氧培養24小時"
    ],
    "a": 3,

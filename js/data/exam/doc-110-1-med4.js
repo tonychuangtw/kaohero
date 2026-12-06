@@ -231,7 +231,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med4'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "5歲女童接受化學藥物治療後，發現有輕微蛋白尿與尿糖現象，抽血檢查顯示血中鉀離子2.8 mmol/L，鈉離子 146 mmol/L，氯離子115 mmol/L。血液pH值7.2，重碳酸根離子（HCO3-）18 mmol/L，BE：-4.5 mmol/L，女 童Serum anion gap數值為何？",
+   "q": "5歲女童接受化學藥物治療後，發現有輕微蛋白尿與尿糖現象，抽血檢查顯示血中鉀離子2.8 mmol/L，鈉離子 146 mmol/L，氯離子115 mmol/L。血液pH值7.2，重碳酸根離子（HCO3⁻）18 mmol/L，BE：-4.5 mmol/L，女 童Serum anion gap數值為何？",
    "o": [
     "13",
     "29",
@@ -741,10 +741,10 @@ window.APP_EXAM_PAPERS['doc-110-1-med4'] = {
    "type": "single",
    "q": "有關早期阿茲海默症病人的腦脊髓液分析，下列何者最有可能？",
    "o": [
-    "Aβ42上升、phosphorylated tau protein上升",
-    "Aβ42上升、phosphorylated tau protein下降",
-    "Aβ42下降、phosphorylated tau protein上升",
-    "Aβ42下降、phosphorylated tau protein下降"
+    "Aβ₄₂上升、phosphorylated tau protein上升",
+    "Aβ₄₂上升、phosphorylated tau protein下降",
+    "Aβ₄₂下降、phosphorylated tau protein上升",
+    "Aβ₄₂下降、phosphorylated tau protein下降"
    ],
    "a": 2,
    "exp": "✅ (C) 阿茲海默症的腦脊髓液標記組合是「Aβ42 下降」（因為類澱粉沉積在腦內斑塊中，游離到脊髓液的量減少）加上「總 tau 與磷酸化 tau 上升」（神經元損傷與糾結形成），這個組合的診斷準確度相當高。\n❌ (A) Aβ42 上升與病理機轉相反。\n❌ (B) 兩項都與實際變化相反。\n❌ (D) 磷酸化 tau 下降不符合神經纖維糾結的病理。\n📚 出處：NIA-AA《Research Framework: Toward a Biological Definition of Alzheimer's Disease》(2018)（A/T/N 分類）；Continuum: Dementia。"

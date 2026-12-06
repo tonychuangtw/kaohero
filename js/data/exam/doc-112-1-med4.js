@@ -120,7 +120,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "type": "single",
    "q": "有關法洛氏四重症（tetralogy of Fallot）病童發生缺氧性發作（blue spell or hypoxic spell）時，下列處置何者最 不適當？",
    "o": [
-    "給與O2 supplement",
+    "給與O₂ supplement",
     "保持病童在knee-chest position",
     "給與鎮靜藥物，減少病童哭鬧",
     "給與支氣管擴張劑（β2 agonist）"
@@ -247,8 +247,8 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "q": "氣喘急性發作時的肺功能檢查數值，下列何者最不可能降低？",
    "o": [
     "尖峰呼氣流速值（peak expiratory flow, PEF）",
-    "第一秒用力呼氣量（forced expiratory volume in 1 second, FEV1）",
-    "第一秒流速容積比（FEV1/FVC, forced vital capacity）",
+    "第一秒用力呼氣量（forced expiratory volume in 1 second, FEV₁）",
+    "第一秒流速容積比（FEV₁/FVC, forced vital capacity）",
     "肺總容量（total lung capacity, TLC）"
    ],
    "a": 3,

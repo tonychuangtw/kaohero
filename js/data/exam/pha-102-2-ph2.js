@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph2'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "稀磷酸（ H3PO4, MW = 98.00）之含量測定，以1 N氫氧化鈉直接滴定達thymolphthalein終點（end point）時，其效價為多少毫克？（thymolphthalein變色範圍為pH 8.6-10.0）",
+   "q": "稀磷酸（ H₃PO₄, MW = 98.00）之含量測定，以1 N氫氧化鈉直接滴定達thymolphthalein終點（end point）時，其效價為多少毫克？（thymolphthalein變色範圍為pH 8.6-10.0）",
    "o": [
     "3.267",
     "32.67",
@@ -232,8 +232,8 @@ window.APP_EXAM_PAPERS['pha-102-2-ph2'] = {
    "type": "single",
    "q": "原子吸收光譜法中，下列何種試劑可將檢品中磷酸離子的干擾降至最低？",
    "o": [
-    "LaCl3",
-    "PbCl2",
+    "LaCl₃",
+    "PbCl₂",
     "LiCl",
     "AgCl"
    ],
@@ -358,7 +358,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph2'] = {
    "type": "single",
    "q": "下列關於亞硝酸戊酯（amyl nitrite）之定量敘述，何者錯誤？",
    "o": [
-    "以氮測定法（nitrometry）定量時係測定反應生成的N2氣體容積，再推算含量",
+    "以氮測定法（nitrometry）定量時係測定反應生成的N₂氣體容積，再推算含量",
     "以核磁共振儀作含量測定，係積分水解後之戊醇上的亞甲基氫核訊號",
     "以核磁共振儀作含量測定，係積分亞硝酸戊酯上的亞甲基氫核訊號",
     "以核磁共振儀作含量測定時係以benzyl benzoate做內部標準品"
@@ -400,10 +400,10 @@ window.APP_EXAM_PAPERS['pha-102-2-ph2'] = {
    "type": "single",
    "q": "在相同濃度下，下列化合物何者之吸光度A（absorbance, 1%, 1 cm）最高？",
    "o": [
-    "CH3CH2CH2CH3",
-    "CH3CH=CHCH3",
-    "CH3(CH=CH)2CH3",
-    "CH3(CH=CH)4CH3"
+    "CH₃CH₂CH₂CH₃",
+    "CH₃CH=CHCH₃",
+    "CH₃(CH=CH)₂CH₃",
+    "CH₃(CH=CH)₄CH₃"
    ],
    "a": 3,
    "exp": "✅ (D) 共軛雙鍵愈多，π→π* 躍遷的吸收愈強且紅位移，四個共軛雙鍵的吸光度最高。\n❌ (A) 飽和烷類在紫外區幾無吸收。\n❌ (B) 單一雙鍵的吸收很弱。\n❌ (C) 兩個共軛雙鍵的吸收低於四個。\n📚 出處：藥物分析—紫外光譜法"
@@ -468,12 +468,12 @@ window.APP_EXAM_PAPERS['pha-102-2-ph2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "C6H5CH2NH2適合以離子對－逆相液相層析進行分析定量，在酸性移動相中加入下列何者其滯留時間最長？",
+   "q": "C₆H₅CH₂NH₂適合以離子對－逆相液相層析進行分析定量，在酸性移動相中加入下列何者其滯留時間最長？",
    "o": [
-    "(C4H9)4NCl",
-    "(C3H7)4NCl",
-    "C8H17SO3Na",
-    "C6H13SO3Na"
+    "(C₄H₉)₄NCl",
+    "(C₃H₇)₄NCl",
+    "C₈H₁₇SO₃Na",
+    "C₆H₁₃SO₃Na"
    ],
    "a": 2,
    "exp": "✅ (C) 苄胺在酸性移動相中帶正電，須用陰離子型的配對試劑；烷基鏈愈長（C8＞C6）形成的離子對愈親脂，滯留愈久。\n❌ (A) 四級銨鹽是陽離子型，與陽離子分析物互斥。\n❌ (B) 同樣是陽離子型配對試劑。\n❌ (D) C6 磺酸鹽的鏈長較短，滯留時間較短。\n📚 出處：藥物分析—離子對層析"

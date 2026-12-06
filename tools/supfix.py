@@ -32,6 +32,12 @@ def nz(c):
 
 
 def stream(pdf):
+    """下標通常是本文字級的 0.65；106 年第二次醫事卷是 0.83，一個都沒找到時放寬再找一次。"""
+    r = scan(pdf, .8)
+    return r if r[1] else scan(pdf, .87)
+
+
+def scan(pdf, ratio):
     """→ base（本文字串）, runs[(位置, 文字, 'sup'/'sub', 左間距, 右間距)]，間距以字級為單位"""
     base, runs = [], []
     for page in pymupdf.open(pdf):
@@ -47,8 +53,8 @@ def stream(pdf):
         if not cs:
             continue
         main = Counter(round(c[3]) for c in cs).most_common(1)[0][0]
-        big = sorted(c for c in cs if c[3] >= main * .8)
-        small = [c for c in cs if c[3] < main * .8]
+        big = sorted(c for c in cs if c[3] >= main * ratio)
+        small = [c for c in cs if c[3] < main * ratio]
         lines = []
         for c in big:
             if lines and c[0] - lines[-1][0] < 2.6:
@@ -80,7 +86,9 @@ def stream(pdf):
                 t = ''.join(nz(x[4]) for x in L[i:j + 1])
                 lg = (L[i][1] - L[i - 1][2]) / main if i else 9
                 rg = (L[j + 1][1] - L[j][2]) / main if j + 1 < len(L) else 9
-                if t:
+                if ratio > .8 and re.fullmatch(r'(\d{1,3}|[A-D])\.', t):   # 這種卷的題號、選項標記也是小字
+                    base += [(x, ) for x in t]
+                elif t:
                     runs.append((len(base), t, L[i][5], lg, rg))
                 i = j + 1
     return ''.join(x[0] for x in base), runs
@@ -193,7 +201,17 @@ def rebuild(txt, r, runs, G):
     s = re.sub(r'(?<=[分米尺秒A-Za-z0-9]) +(?=[⁰¹²³⁴-⁹⁺⁻]+(?![⁰¹²³⁴-⁹⁺⁻ᵐA-Za-z]| [A-Z]))', '', s)   # 公尺 ² → 公尺²
     s = re.sub(r'(^|(?<=[\s，、（]))([¹²³⁴-⁹][⁰¹²³⁴-⁹]*) (?=[A-Z])', r'\1\2', s)                    # ¹²³ I → ¹²³I
     s = re.sub(r' +(?=[，。、；：？！）」])', '', s)
-    return re.sub(r' {2,}', ' ', s).strip()
+    s = re.sub(r' {2,}', ' ', s).strip()
+    if '～' in txt:
+        s = s.replace('~', '～') if '~' not in txt else s
+    # 行尾殘字剛好等於下一題題號（支配1 3｜13.）會被當成本文留下來：跟剛放回去的上下標一樣就拿掉
+    m = re.search(r'(?<=[\u4e00-\u9fff）])[0-9](?: [0-9])*$', s)
+    if m and m[0].replace(' ', '') == ''.join(nz(c) for c in s[:m.start()] if c in BACK and nz(c).isdigit()):
+        s = s[:m.start()]
+    for m in re.finditer(r'([\u4e00-\u9fff]) ([\u4e00-\u9fff])', s):      # 拿掉殘字後留下的空格
+        if m[0] not in txt:
+            s = s.replace(m[0], m[1] + m[2])
+    return s
 
 
 SB, SP = '₀-₉₊₋', '⁰¹²³⁴-⁹⁺⁻'
@@ -219,6 +237,8 @@ def odd(x, z):
         return '多一般數字'
     if re.search(r'₌|₋⁺|e⁻ \d', z) or re.search(r'([A-Z])\1[₀-₉]|([₀-₉])B\b(?=[^a-zA-Z]|$)', z) and 'BB' in z + x:
         return '算式'
+    if re.search(r'(?<![0-9.,])10[0-9]{1,2}(?= ?[～~、，-])', z) and re.search(r'10[⁰¹²³⁴-⁹⁻]', z):
+        return '只還原一半'
     for m in re.finditer(rf'([₀-₉])\1', z):
         if nz(m[1]) * 2 not in x:
             return '疊字'
@@ -290,6 +310,8 @@ def paper(a):
                 st['字母數不合'] += 1
                 z = x
             w = odd(x, z) if z != x else ''
+            if re.fullmatch(r'[A-Za-z]+[0-9]+', x) and flat(x) - flat(z):      # 選項就是「A1」，不會是殘字
+                w = '少字'
             if w:
                 st[w] += 1
                 z = x
@@ -299,7 +321,7 @@ def paper(a):
         gain = sum((flat(z) - flat(x) for x, z in zip(old, new)), Counter())
         for j, (x, z) in enumerate(zip(old, new)):
             lost = flat(x) - flat(z)
-            if lost - gain and not (j == len(o) and re.fullmatch(re.escape(z) + r'[-+0-9. ]+', x) and re.search(r'[\u4e00-\u9fff）]$', z)):
+            if lost - gain and not (j == len(o) and re.fullmatch(re.escape(z) + r'(?:[-+0-9. ]|(?<=99)m|TM)+', x) and re.search(r'[\u4e00-\u9fff）]$', z)):
                 st['少字'] += 1
                 new[j] = x
         if any(flat(x) != flat(z) for x, z in zip(old, new)):

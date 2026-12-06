@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt6'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列何種細菌在TSIA中最有可能出現K／A、H2S陰性？",
+   "q": "下列何種細菌在TSIA中最有可能出現K／A、H₂S陰性？",
    "o": [
     "Escherichia coli",
     "Shigella flexneri",
@@ -737,10 +737,10 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt6'] = {
    "type": "single",
    "q": "以試管稀釋法（broth macrodilution test）測定MIC時，最後接種濃度應達多少CFU/ml？",
    "o": [
-    "1.5 × 108",
-    "1 × 109",
-    "5 × 105",
-    "1 × 104"
+    "1.5 × 10⁸",
+    "1 × 10⁹",
+    "5 × 10⁵",
+    "1 × 10⁴"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：Broth macrodilution test 測定 MIC 時，最終接種菌量應調整為 5 × 10⁵ CFU/ml，以確保結果標準化與再現性。\n❌ (A) 1.5 × 10⁸ 為 0.5 McFarland 標準濁度菌液濃度，為接種前原液，非最終接種濃度。\n❌ (B) 1 × 10⁹ 菌量過高，會使 MIC 判讀偏高且不標準。\n❌ (D) 1 × 10⁴ 菌量過低，可能導致假性敏感結果。\n📚 出處：CLSI M07 需氧菌稀釋法藥敏試驗標準；Mahon & Lehman, Textbook of Diagnostic Microbiology, MIC Determination 節。"

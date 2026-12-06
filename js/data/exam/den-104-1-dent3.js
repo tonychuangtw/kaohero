@@ -635,12 +635,12 @@ window.APP_EXAM_PAPERS['den-104-1-dent3'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Ag2Hg3是汞齊反應後的主要組成相，亦為：",
+   "q": "Ag₂Hg₃是汞齊反應後的主要組成相，亦為：",
    "o": [
     "β相",
     "η相",
-    "γ1相",
-    "γ2相"
+    "γ₁相",
+    "γ₂相"
    ],
    "a": 2,
    "exp": "✅ (C) Ag₂Hg₃ 是 γ1 相，硬化汞齊的主要基質相，把未反應的合金顆粒黏結在一起。\n❌ (A) β 相不是汞齊反應的產物名稱。\n❌ (B) η 相是高銅汞齊中的 Cu₆Sn₅。\n❌ (D) γ2 相是 Sn₇₋₈Hg，最弱且最易腐蝕。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，汞齊章節"

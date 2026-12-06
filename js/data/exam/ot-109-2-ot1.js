@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['ot-109-2-ot1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "記錄單一吐氣的氮氣濃度曲線（single-breath N2 curve）並分析該氣體的濃度，可用來測量：",
+   "q": "記錄單一吐氣的氮氣濃度曲線（single-breath N₂ curve）並分析該氣體的濃度，可用來測量：",
    "o": [
     "生理性死腔（physiologic dead space）",
     "解剖性死腔（anatomic dead space）",
@@ -1057,9 +1057,9 @@ window.APP_EXAM_PAPERS['ot-109-2-ot1'] = {
    "type": "single",
    "q": "腎小管對下列何種物質再吸收的比例會低於90%？",
    "o": [
-    "水（H2O）",
-    "鈉離子（Na+）",
-    "碳酸氫根離子（HCO -）",
+    "水（H₂O）",
+    "鈉離子（Na⁺）",
+    "碳酸氫根離子（HCO₃⁻）",
     "尿素（urea）"
    ],
    "a": 3,

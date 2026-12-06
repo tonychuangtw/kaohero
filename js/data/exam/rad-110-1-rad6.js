@@ -36,7 +36,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "q": "有關迴旋加速器製造放射性核種的敘述，下列何者最適當？",
    "o": [
     "迴旋加速器可以加速質子、氘粒子或α粒子",
-    "111In、124I、133Xe都是迴旋加速器製造核種",
+    "111In、¹²⁴I、¹³³Xe都是迴旋加速器製造核種",
     "迴旋加速器製造核種通常都是中子不足，行β‒、EC衰變",
     "以迴旋加速器製造核種的核子反應不會釋出中子"
    ],
@@ -47,12 +47,12 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "製造放射性124I之核反應，下列何者正確？",
+   "q": "製造放射性¹²⁴I之核反應，下列何者正確？",
    "o": [
-    "121Sb（α, 2n）124I",
-    "122Te（d, 2n）124I",
-    "124Te（p, n）124I",
-    "123Te（d, n）124I"
+    "121Sb（α, 2n）¹²⁴I",
+    "122Te（d, 2n）¹²⁴I",
+    "124Te（p, n）¹²⁴I",
+    "123Te（d, n）¹²⁴I"
    ],
    "a": 2
   },
@@ -60,7 +60,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "腎功能造影時所使用之99mTc-MAG3製劑，其中G3代表之結構為何？",
+   "q": "腎功能造影時所使用之⁹⁹ᵐTc-MAG3製劑，其中G3代表之結構為何？",
    "o": [
     "3個glucose",
     "3個glycine",
@@ -74,7 +74,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "關於放射性133Xe的敘述，下列何者錯誤？",
+   "q": "關於放射性¹³³Xe的敘述，下列何者錯誤？",
    "o": [
     "半衰期為3.5天",
     "加馬射線之能量為81 keV",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "type": "single",
    "q": "下列孳生器中何者子核半衰期最長？",
    "o": [
-    "99Mo-99mTc",
+    "99Mo-⁹⁹ᵐTc",
     "62Zn-62Cu",
     "81Rb-81mKr",
     "82Sr-82Rb"
@@ -101,7 +101,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "11C-choline為11C-methyl iodide與下列何者進行反應而得？",
+   "q": "11C-choline為¹¹C-methyl iodide與下列何者進行反應而得？",
    "o": [
     "2-(dimethylamino)-ethanol",
     "2-(dimethylamino)-methanol",
@@ -117,9 +117,9 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "type": "single",
    "q": "關於99mTc還原標幟之核醫藥物，下列敘述何者錯誤？",
    "o": [
-    "標幟時氧氣的存在不利於99mTc還原的進行，可利用氮氣填充減低氧氣含量",
+    "標幟時氧氣的存在不利於⁹⁹ᵐTc還原的進行，可利用氮氣填充減低氧氣含量",
     "可先用弱配位基如酒石酸等形成配位後，再與第二個配位基行螯合轉換形成穩定錯合物",
-    "還原時由99mTcO - (+7)還原成99mTcO (+4)後再與配位基形成錯合物4 2",
+    "還原時由⁹⁹ᵐTcO₄⁻ (+7)還原成⁹⁹ᵐTcO₂ (+4)後再與配位基形成錯合物",
     "使用的還原劑可為氯化亞錫、酒石酸亞錫、四氫硼化鈉或硫酸亞鐵等"
    ],
    "a": 2,
@@ -143,7 +143,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "68Ge 與68Ga在68Ge/ 68Ga孳生器中，達到何種平衡狀態？",
+   "q": "68Ge 與⁶⁸Ga在⁶⁸Ge/ ⁶⁸Ga孳生器中，達到何種平衡狀態？",
    "o": [
     "暫態平衡",
     "永久平衡",
@@ -188,9 +188,9 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "q": "有關18F-FDG的生物代謝敘述，何者錯誤？",
    "o": [
     "進入細胞的機制與葡萄糖相同",
-    "受細胞內的六碳醣激酶（hexokinase）催化轉變成18F-FDG-6-phosphate",
-    "磷酸化的18F-FDG在心肌細胞內不會被進一步代謝",
-    "缺血心肌（ischemic myocardium）對18F-FDG的攝取較正常心肌低"
+    "受細胞內的六碳醣激酶（hexokinase）催化轉變成¹⁸F-FDG-6-phosphate",
+    "磷酸化的¹⁸F-FDG在心肌細胞內不會被進一步代謝",
+    "缺血心肌（ischemic myocardium）對¹⁸F-FDG的攝取較正常心肌低"
    ],
    "a": 3,
    "exp": "✅ (D) 仍具活性的缺血心肌會增加對葡萄糖的依賴，典型表現是灌注下降而 FDG 攝取保留或相對增加。\n❌ (A) FDG 是葡萄糖類似物，可經葡萄糖轉運體進入心肌細胞。\n❌ (B) 己糖激酶會將 FDG 磷酸化，形成 FDG-6-phosphate。\n❌ (C) 磷酸化後難以繼續一般糖解途徑，多數在造影期間滯留於心肌細胞。\n📚 出處：心肌存活性造影－灌注與葡萄糖代謝不匹配"
@@ -201,10 +201,10 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "type": "single",
    "q": "有關99mTc-MAG3的敘述，下列何者錯誤？",
    "o": [
-    "臨床用途與123I-hippuran相同",
+    "臨床用途與¹²³I-hippuran相同",
     "用於評估腎絲球過濾率（GFR）",
     "需要加熱製備",
-    "給利尿劑會促進正常腎臟排除99mTc-MAG3"
+    "給利尿劑會促進正常腎臟排除⁹⁹ᵐTc-MAG3"
    ],
    "a": 1,
    "exp": "✅ (B) MAG3 主要由近端腎小管分泌，清除率反映腎小管功能。以腎絲球過濾測量 GFR 常用 ⁹⁹ᵐTc-DTPA。\n❌ (A) MAG3 與 ¹²³I-hippuran 均可用於動態腎造影，評估雙腎功能及排泄。\n❌ (C) 傳統 MAG3 套組需加熱，使還原後的鎝與配位基形成穩定錯合物。\n❌ (D) 利尿劑增加尿流，使正常集尿系統中的 MAG3 加速排入膀胱。\n📚 出處：動態腎造影－腎小管分泌型與腎絲球過濾型示蹤劑"
@@ -213,7 +213,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列何種試劑常作為雙官能基螯合劑，將99mTc標幟於單株抗體上？",
+   "q": "下列何種試劑常作為雙官能基螯合劑，將⁹⁹ᵐTc標幟於單株抗體上？",
    "o": [
     "DTPA（diethylenetriaminepentaacetic acid）",
     "DMSA（dimercaptosuccinic acid）",
@@ -243,10 +243,10 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "type": "single",
    "q": "發生急性心肌梗塞24～72小時之間，利用核醫心臟檢查預期的結果為：",
    "o": [
-    "99mTc-pyrophosphate心肌檢查病灶處呈現熱區，201Tl心肌血流檢查病灶處呈現冷區",
-    "99mTc-pyrophosphate心肌檢查病灶處呈現熱區，201Tl心肌血流檢查病灶處呈現熱區",
-    "99mTc-pyrophosphate心肌檢查病灶處呈現冷區，201Tl心肌血流檢查病灶處呈現熱區",
-    "99mTc-pyrophosphate心肌檢查病灶處呈現冷區，201Tl心肌血流檢查病灶處呈現冷區"
+    "99mTc-pyrophosphate心肌檢查病灶處呈現熱區，²⁰¹Tl心肌血流檢查病灶處呈現冷區",
+    "99mTc-pyrophosphate心肌檢查病灶處呈現熱區，²⁰¹Tl心肌血流檢查病灶處呈現熱區",
+    "99mTc-pyrophosphate心肌檢查病灶處呈現冷區，²⁰¹Tl心肌血流檢查病灶處呈現熱區",
+    "99mTc-pyrophosphate心肌檢查病灶處呈現冷區，²⁰¹Tl心肌血流檢查病灶處呈現冷區"
    ],
    "a": 0,
    "exp": "✅ (A) 梗塞後 24～72 小時，⁹⁹ᵐTc-PYP 可聚集於壞死心肌的鈣沉積處而呈熱區。梗塞區血流及活細胞攝鉈能力下降，²⁰¹Tl 呈冷區。\n❌ (B) 梗塞區攝鉈下降，將鉈影像判為熱區有誤。\n❌ (C) 此時 PYP 可顯示壞死區，鉈則顯示灌注缺損，兩項判讀均顛倒。\n❌ (D) 鉈冷區符合梗塞，但 PYP 在此時段通常呈局部濃聚。\n📚 出處：心臟核醫學－急性心肌梗塞的壞死與灌注造影"
@@ -325,7 +325,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "關於早期巴金森氏病患者99mTc-TRODAT-1 SPECT之影像，下列敘述何者正確？",
+   "q": "關於早期巴金森氏病患者⁹⁹ᵐTc-TRODAT-1 SPECT之影像，下列敘述何者正確？",
    "o": [
     "尾核（caudate nucleus）的退化較殼核（putamen）明顯",
     "左右基底核呈現對稱的退化",
@@ -437,7 +437,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是201Tl-thallous chloride檢查之用途？",
+   "q": "下列何者不是²⁰¹Tl-thallous chloride檢查之用途？",
    "o": [
     "心肌灌注造影",
     "心肌梗塞",
@@ -479,7 +479,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "核醫骨骼掃描目前最常使用的藥物是99mTc-MDP，下列敘述何者錯誤？",
+   "q": "核醫骨骼掃描目前最常使用的藥物是⁹⁹ᵐTc-MDP，下列敘述何者錯誤？",
    "o": [
     "其結構為diphosphonate，包含P-O-P鍵",
     "在注射藥劑後2～3小時造影，約有50～60%的同位素活性存在骨頭，其餘藥物已經由腎臟排出",
@@ -507,7 +507,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "18F-FDG正子造影常用standard uptake value（SUV）來做定量，下列有關18F-FDG PET檢查的SUV描述，何者錯誤？",
+   "q": "18F-FDG正子造影常用standard uptake value（SUV）來做定量，下列有關¹⁸F-FDG PET檢查的SUV描述，何者錯誤？",
    "o": [
     "身體組成會有差異",
     "檢查時血糖值會影響",
@@ -521,7 +521,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "生理性18F-FDG攝取不常見於下列那個器官？",
+   "q": "生理性¹⁸F-FDG攝取不常見於下列那個器官？",
    "o": [
     "唾液腺",
     "聲帶",
@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "o": [
     "主要是經由腎絲球過濾排出血漿",
     "進行99mTc-MAG3腎臟影像時，膀胱壁的暴露劑量低於腎臟",
-    "99mTc-MAG3的腎萃取分率（extraction fraction）大於99mTc-DTPA",
+    "99mTc-MAG3的腎萃取分率（extraction fraction）大於⁹⁹ᵐTc-DTPA",
     "適合用於評估腎絲球過濾率（GFR）"
    ],
    "a": 2,
@@ -593,10 +593,10 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "type": "single",
    "q": "有關副甲狀腺雙同位素製劑相減影像法的敘述，下列何者正確？",
    "o": [
-    "123I-NaI影像扣除99mTc-pertechnetate影像",
-    "99mTc-pertechnetate影像扣除99mTc-MIBI影像",
-    "99mTc-MIBI影像扣除123I-NaI影像",
-    "99mTc-pertechnetate影像扣除131I-NaI影像"
+    "123I-NaI影像扣除⁹⁹ᵐTc-pertechnetate影像",
+    "99mTc-pertechnetate影像扣除⁹⁹ᵐTc-MIBI影像",
+    "99mTc-MIBI影像扣除¹²³I-NaI影像",
+    "99mTc-pertechnetate影像扣除¹³¹I-NaI影像"
    ],
    "a": 2,
    "exp": "✅ (C) MIBI 可顯示甲狀腺及功能亢進的副甲狀腺。扣除主要代表甲狀腺的 ¹²³I 影像後，殘留的局部攝取有助定位副甲狀腺病灶。\n❌ (A) 放射碘與過鎝酸根均主要顯示甲狀腺，缺少副甲狀腺病灶訊號。\n❌ (B) 相減方向顛倒，應從 MIBI 影像扣除甲狀腺影像。\n❌ (D) 過鎝酸根與 ¹³¹I 均為甲狀腺示蹤劑，兩者相減無法達到此目的。\n📚 出處：副甲狀腺定位－雙示蹤劑影像相減原理"
@@ -605,7 +605,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "使用利尿劑的99mTc-MAG3核醫腎臟造影檢查（如下圖），下列何者正確？",
+   "q": "使用利尿劑的⁹⁹ᵐTc-MAG3核醫腎臟造影檢查（如下圖），下列何者正確？",
    "o": [
     "正常的腎臟血流量，通暢的尿液排出",
     "正常的腎臟血流量，阻塞的尿液排出",
@@ -653,10 +653,10 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "type": "single",
    "q": "前列腺特定膜抗原（prostate-specific membrane antigen, PSMA）是一種前列腺癌細胞跨膜蛋白，有關 PSMA之核醫診療敘述，下列何者最可能？",
    "o": [
-    "PSMA PET/CT 所採用的核種為177Lu；而PSMA-based radioligand therapy 所採用的核種為68Ga",
-    "PSMA PET/CT 所採用的核種為177Lu；而PSMA-based radioligand therapy 所採用的核種為18F",
-    "PSMA PET/CT 所採用的核種為90Y；而PSMA-based radioligand therapy 所採用的核種為18F",
-    "PSMA PET/CT 所採用的核種為68Ga或 18F；而PSMA-based radioligand therapy 所採用的核種為177Lu"
+    "PSMA PET/CT 所採用的核種為¹⁷⁷Lu；而PSMA-based radioligand therapy 所採用的核種為⁶⁸Ga",
+    "PSMA PET/CT 所採用的核種為¹⁷⁷Lu；而PSMA-based radioligand therapy 所採用的核種為¹⁸F",
+    "PSMA PET/CT 所採用的核種為⁹⁰Y；而PSMA-based radioligand therapy 所採用的核種為¹⁸F",
+    "PSMA PET/CT 所採用的核種為⁶⁸Ga或 ¹⁸F；而PSMA-based radioligand therapy 所採用的核種為¹⁷⁷Lu"
    ],
    "a": 3,
    "exp": "✅ (D) ⁶⁸Ga 或 ¹⁸F 標記的 PSMA 配體可供 PET 定位病灶。¹⁷⁷Lu 標記的配體則以 β⁻ 粒子將輻射劑量送至攝取病灶。\n❌ (A) 將 ¹⁷⁷Lu 的治療用途與 ⁶⁸Ga 的 PET 造影用途顛倒。\n❌ (B) ¹⁷⁷Lu 並非常規 PET 核種，¹⁸F 則是正子造影核種。\n❌ (C) ⁹⁰Y 主要放出治療用 β⁻ 粒子，¹⁸F 的主要用途為 PET 造影。\n📚 出處：攝護腺癌診療－PSMA 配體的正子造影與放射配體治療"
@@ -679,7 +679,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "靜脈注射111In-oxine 標幟WBC於人體內，會出現生理性器官分布，下列何者生理性分布最少？",
+   "q": "靜脈注射¹¹¹In-oxine 標幟WBC於人體內，會出現生理性器官分布，下列何者生理性分布最少？",
    "o": [
     "肝臟",
     "腸道",
@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列造影藥物何者可輔助99mTc-MDP骨頭掃描來診斷骨髓炎？",
+   "q": "下列造影藥物何者可輔助⁹⁹ᵐTc-MDP骨頭掃描來診斷骨髓炎？",
    "o": [
     "99mTc-MAA",
     "67Ga-citrate",
@@ -739,7 +739,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
     "每位病患須經過穿透式掃描（transmission scan）和射出式掃描（emission scan）程序",
     "每日掃描病患前須進行空白掃描（blank scan）以作為衰減校正之均勻度參考",
     "空白掃描（blank scan）須放置射源假體進行掃描，以評估系統靈敏度",
-    "PET掃描儀通常利用桿狀射源（68Ge）進行穿透式掃描（transmission scan）"
+    "PET掃描儀通常利用桿狀射源（⁶⁸Ge）進行穿透式掃描（transmission scan）"
    ],
    "a": 2,
    "exp": "✅ (C) 題述傳統 PET 的空白掃描使用儀器的穿透射源，視野內不放病人或另置假體。量測系統靈敏度是另一項測試。\n❌ (A) 在此外部射源程序中，射出掃描測病人分布，穿透掃描提供個別衰減資料。\n❌ (B) 空白掃描取得沒有受檢者衰減時的參考計數，供與穿透掃描比較。\n❌ (D) ⁶⁸Ge/⁶⁸Ga 桿狀射源是傳統 PET 穿透掃描的常見設計。\n📚 出處：傳統 PET 衰減校正－空白、穿透與射出掃描"
@@ -776,12 +776,12 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "使用密閉式重複呼吸裝置進行133Xe肺通氣掃描，下列敘述何者正確？",
+   "q": "使用密閉式重複呼吸裝置進行¹³³Xe肺通氣掃描，下列敘述何者正確？",
    "o": [
     "133Xe經活性碳濾器吸附後可重複使用",
     "須更換裝置內的二氧化碳吸附劑與乾燥劑",
     "攝影室必須維持在正壓環境",
-    "工作人員須配戴呼吸面罩，以防止吸入133Xe"
+    "工作人員須配戴呼吸面罩，以防止吸入¹³³Xe"
    ],
    "a": 1,
    "exp": "✅ (B) 重複呼吸時，呼出氣會將二氧化碳及水氣帶入迴路。吸附劑與乾燥劑會逐漸耗竭，因此需要更換。\n❌ (A) 活性碳濾器用於捕集排出的放射性氙，使其留置衰變。\n❌ (C) 使用放射性氣體的空間應控制排氣，避免氣體向相鄰區域外逸，正壓會使氣流向外。\n❌ (D) 正常操作主要靠密閉迴路、捕集及通風控制，普通面罩無法濾除惰性氣體氙。\n📚 出處：肺通氣造影－¹³³Xe 再呼吸迴路與氣體捕集"
@@ -804,7 +804,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是67Ga-citrate血漿清除（plasma clearance）較慢的主因？",
+   "q": "下列何者是⁶⁷Ga-citrate血漿清除（plasma clearance）較慢的主因？",
    "o": [
     "67Ga在體內發生transchelation",
     "67Ga物理半衰期較長",
@@ -948,7 +948,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
     "90Y-Zevalin",
     "131I-MIBG",
     "32P-sodium orthophosphate",
-    "89Sr-SrCl"
+    "89Sr-SrCl₂"
    ],
    "a": 0,
    "exp": "✅ (A) ⁹⁰Y-Zevalin 是標記釔的抗 CD20 單株抗體，可將 β⁻ 輻射帶至表現 CD20 的 B 細胞非何杰金氏淋巴瘤。\n❌ (B) ¹³¹I-MIBG 利用正腎上腺素轉運機制，適用於可攝取 MIBG 的腫瘤，如神經母細胞瘤。\n❌ (C) ³²P-正磷酸鹽可用於部分骨髓增生性疾病，沒有 CD20 標靶作用。\n❌ (D) ⁸⁹Sr 類似鈣，聚集於骨生成活躍處，主要用於骨轉移疼痛緩解。\n📚 出處：放射免疫治療－抗 CD20 放射標記抗體與淋巴瘤"
@@ -1012,7 +1012,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "停經後婦女接受18F-FDG PET造影出現卵巢的活性攝取增加，最可能的原因為下列何者？",
+   "q": "停經後婦女接受¹⁸F-FDG PET造影出現卵巢的活性攝取增加，最可能的原因為下列何者？",
    "o": [
     "a normal finding",
     "malignancy",
@@ -1082,7 +1082,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "某甲狀腺功能亢進病患接受131I治療，其接受了0.5 mGy的β-ray 及0.01 mGy的γ-ray，已知甲狀腺的組織加權因數為0.03，試求其甲狀腺之有效劑量為多少？",
+   "q": "某甲狀腺功能亢進病患接受¹³¹I治療，其接受了0.5 mGy的β-ray 及0.01 mGy的γ-ray，已知甲狀腺的組織加權因數為0.03，試求其甲狀腺之有效劑量為多少？",
    "o": [
     "15.3 μSv",
     "15.3 mSv",
@@ -1096,12 +1096,12 @@ window.APP_EXAM_PAPERS['rad-110-1-rad6'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "10 mCi的99mTc經60小時後，其總衰變次數約為多少？",
+   "q": "10 mCi的⁹⁹ᵐTc經60小時後，其總衰變次數約為多少？",
    "o": [
-    "3.7×108",
-    "8.0×1012",
-    "1.2×1013",
-    "8.0×1013"
+    "3.7×10⁸",
+    "8.0×10¹²",
+    "1.2×10¹³",
+    "8.0×10¹³"
    ],
    "a": 2,
    "exp": "✅ (C) 初始活度 A₀＝3.7×10⁸ Bq，半衰期為 21,600 秒。60 小時經過 10 個半衰期，總衰變數＝A₀×21,600÷ln2×(1−2⁻¹⁰)≈1.15×10¹³，最接近 1.2×10¹³。\n❌ (A) 3.7×10⁸ 是初始每秒衰變數，尚未對時間積分。\n❌ (B) 8.0×10¹² 約為初始活度乘半衰期，漏算 1/ln2。\n❌ (D) 8.0×10¹³ 約為初始活度乘 60 小時，忽略活度逐漸下降。\n📚 出處：指數衰變－活度的時間積分與累積衰變數"

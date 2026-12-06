@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pt-110-1-pt6'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "某患者之動脈血氣體分析數值呈現pH=7.6，PaO = 98 mmHg，SaO = 96%，PaCO = 20 mmHg，HCO -= 252 2 2 3mEq/L，代表此患者目前為：",
+   "q": "某患者之動脈血氣體分析數值呈現pH=7.6，PaO₂ = 98 mmHg，SaO₂ = 96%，PaCO₂= 20 mmHg，HCO₃⁻= 25 mEq/L，代表此患者目前為：",
    "o": [
     "呼吸性酸中毒（respiratory acidosis）",
     "呼吸性鹼中毒（respiratory alkalosis）",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['pt-110-1-pt6'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "造成動脈血氧分壓（PaO2）低於正常值的原因，下列何者錯誤？",
+   "q": "造成動脈血氧分壓（PaO₂）低於正常值的原因，下列何者錯誤？",
    "o": [
     "肺泡換氣與血液灌流比例不均（ventilation-perfusion mismatching）",
     "過度換氣（hyperventilation）",
@@ -314,7 +314,7 @@ window.APP_EXAM_PAPERS['pt-110-1-pt6'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "判讀以下的心電圖，下列選項何者正確？（特徵說明：V1和V2的R波高度大於S波）",
+   "q": "判讀以下的心電圖，下列選項何者正確？（特徵說明：V₁和V₂的R波高度大於S波）",
    "o": [
     "右心室肥厚（right ventricular hypertrophy）",
     "左心室肥厚（left ventricular hypertrophy）",
@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['pt-110-1-pt6'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "王先生今年42歲，體重70公斤，執行運動測試得到最大攝氧量為 2 L/min，治療師想請他執行60% VO2R強度的運動提升心肺適能，請問應設定在多少攝氧量？",
+   "q": "王先生今年42歲，體重70公斤，執行運動測試得到最大攝氧量為 2 L/min，治療師想請他執行60% VO₂R強度的運動提升心肺適能，請問應設定在多少攝氧量？",
    "o": [
     "12.2 ml/kg/min",
     "15.1 ml/kg/min",
@@ -498,7 +498,7 @@ window.APP_EXAM_PAPERS['pt-110-1-pt6'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "25歲孕婦目前懷孕20週，BMI為26 kg/m2，休息心率為 86次／分鐘，目前沒有任何運動禁忌症，根據美國運動醫學會（ACSM）建議，此時如果要執行運動訓練，下列注意事項何者正確？",
+   "q": "25歲孕婦目前懷孕20週，BMI為26 kg/m²，休息心率為 86次／分鐘，目前沒有任何運動禁忌症，根據美國運動醫學會（ACSM）建議，此時如果要執行運動訓練，下列注意事項何者正確？",
    "o": [
     "建議進行輕度運動即可",
     "儘量避免做阻力型運動",
@@ -528,9 +528,9 @@ window.APP_EXAM_PAPERS['pt-110-1-pt6'] = {
    "type": "single",
    "q": "下列那一位癌症患者的狀況，不建議運動？",
    "o": [
-    "王爺爺白血球5000 /mm3",
+    "王爺爺白血球5000 /mm³",
     "李奶奶血色素10.2 g/dL",
-    "張伯伯血小板5000 /mm3",
+    "張伯伯血小板5000 /mm³",
     "陳阿姨白蛋白3.8 g/dL"
    ],
    "a": 2,

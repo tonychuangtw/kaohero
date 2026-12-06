@@ -1058,9 +1058,9 @@ window.APP_EXAM_PAPERS['pt-108-1-pt2'] = {
    "type": "single",
    "q": "下列何項參數不屬於術前常用肺功能評估項目？",
    "o": [
-    "FEV1 / FVC",
+    "FEV₁ / FVC",
     "VO2max",
-    "PaO2 & PaCO2",
+    "PaO₂ & PaCO₂",
     "Pulmonary artery wedge pressure"
    ],
    "a": 3,

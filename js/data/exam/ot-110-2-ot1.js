@@ -595,10 +595,10 @@ window.APP_EXAM_PAPERS['ot-110-2-ot1'] = {
    "type": "single",
    "q": "有關心肌放鬆的機制，下列敘述何者正確？",
    "o": [
-    "鈣幫浦（Ca2 + pump）將鈣離子打回細胞核",
-    "鈉鉀幫浦（Na+/K+ pump）將鈉離子移回細胞質，也將鉀離子移回橫小管（transverse tubule）內",
-    "鈣幫浦（Ca2 + pump）將鈣離子打回肌漿網（sarcoplasmic reticulum）",
-    "鈉鉀幫浦（Na+/K+ pump）同時將鈉離子與鉀離子移到細胞外"
+    "鈣幫浦（Ca²⁺ pump）將鈣離子打回細胞核",
+    "鈉鉀幫浦（Na⁺/K⁺ pump）將鈉離子移回細胞質，也將鉀離子移回橫小管（transverse tubule）內",
+    "鈣幫浦（Ca²⁺ pump）將鈣離子打回肌漿網（sarcoplasmic reticulum）",
+    "鈉鉀幫浦（Na⁺/K⁺ pump）同時將鈉離子與鉀離子移到細胞外"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：心肌收縮後，胞內鈣離子需被 SERCA 鈣幫浦打回肌漿網（sarcoplasmic reticulum）儲存，胞內鈣濃度下降，橫橋解除、心肌舒張。\n❌ (A) 鈣離子儲存於肌漿網，不是細胞核，打回細胞核無助於放鬆。\n❌ (B) 鈉鉀幫浦位於細胞膜，負責將鈉打出細胞、鉀打回細胞質，不涉及橫小管方向。\n❌ (D) 鈉鉀幫浦運送方向相反：3 個鈉離子移出細胞、2 個鉀離子移入細胞。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》心肌興奮收縮耦合與鈣離子再回收機制。"

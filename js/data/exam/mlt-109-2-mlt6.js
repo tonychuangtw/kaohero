@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt6'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列何種細菌的TSIA生化反應為K/A、H2S (＋)，及citrate (＋)？",
+   "q": "下列何種細菌的TSIA生化反應為K/A、H₂S (＋)，及citrate (＋)？",
    "o": [
     "Escherichia spp.",
     "Klebsiella spp.",
@@ -847,7 +847,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt6'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列何種細菌在瓊脂稀釋法（agar dilution method）中，須給與5%～7% CO2？",
+   "q": "下列何種細菌在瓊脂稀釋法（agar dilution method）中，須給與5%～7% CO₂？",
    "o": [
     "Neisseria meningitidis",
     "Staphylococcus aureus",
@@ -863,10 +863,10 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt6'] = {
    "type": "single",
    "q": "一般需氧菌以培養液稀釋法（broth dilution test）進行抗生素藥敏試驗時，接種菌量為何？",
    "o": [
-    "5 × 104 CFU/mL",
-    "5 × 105 CFU/mL",
-    "5 × 106 CFU/mL",
-    "5 × 107 CFU/mL"
+    "5 × 10⁴ CFU/mL",
+    "5 × 10⁵ CFU/mL",
+    "5 × 10⁶ CFU/mL",
+    "5 × 10⁷ CFU/mL"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：一般需氧菌以培養液稀釋法（broth dilution）進行抗生素藥敏試驗時，標準接種菌量為 5 × 10⁵ CFU/mL（約 0.5 McFarland 稀釋後之最終濃度）。\n❌ (A) 5 × 10⁴ CFU/mL 菌量過低，會導致 MIC 判讀偏高。\n❌ (C) 5 × 10⁶ CFU/mL 菌量過高，會導致 MIC 判讀偏低。\n❌ (D) 5 × 10⁷ CFU/mL 菌量更高，明顯不符標準接種量。\n📚 出處：臨床微生物學「稀釋法藥敏試驗接種菌量」；CLSI M07 broth dilution 規範。"

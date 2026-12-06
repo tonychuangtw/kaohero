@@ -384,9 +384,9 @@ window.APP_EXAM_PAPERS['rad-104-2-rad3'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "一4 MHz超音波探頭在皮膚表面之聲壓強度（intensity）為50 mW/cm2，則在深度1.5 cm軟組織之強度為多少？",
+   "q": "一4 MHz超音波探頭在皮膚表面之聲壓強度（intensity）為50 mW/cm²，則在深度1.5 cm軟組織之強度為多少？",
    "o": [
-    "5 mW/cm2",
+    "5 mW/cm²",
     "7.5 mW/cm2",
     "12.5 mW/cm2",
     "25 mW/cm2"
@@ -508,11 +508,11 @@ window.APP_EXAM_PAPERS['rad-104-2-rad3'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "磁振造影主磁場B0增加時，下列敘述何者錯誤？",
+   "q": "磁振造影主磁場B₀增加時，下列敘述何者錯誤？",
    "o": [
     "在所有其它掃描參數都相同的情況下，氫磁振訊雜比（SNR）增加",
     "氫原子核平行（spin-up）磁偶矩和反平行（spin-down）磁偶矩的能量差增加",
-    "碳-12原子核的T1（longitudinal relaxation time）增加",
+    "碳-12原子核的T₁（longitudinal relaxation time）增加",
     "磷-31能譜的解析度增加"
    ],
    "a": 2,
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad3'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "一 60Co治療機在旋轉中心平面（SSD＝80 cm）會產生1.17公分寬的幾何半影，若射源至準直儀末端的距離為45公分，則射源大小為多少公分？",
+   "q": "一 ⁶⁰Co治療機在旋轉中心平面（SSD＝80 cm）會產生1.17公分寬的幾何半影，若射源至準直儀末端的距離為45公分，則射源大小為多少公分？",
    "o": [
     "0.51",
     "0.66",
@@ -919,8 +919,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad3'] = {
    "type": "single",
    "q": "下列四種熱發光劑量計的有效原子序，何者和人體組織較接近？",
    "o": [
-    "CaF2",
-    "CaSO4",
+    "CaF₂",
+    "CaSO₄",
     "LiF",
     "NaI"
    ],
@@ -950,7 +950,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad3'] = {
     "BGO",
     "LSO",
     "GSO",
-    "BaF2"
+    "BaF₂"
    ],
    "a": 3,
    "fig": "img/q/104090_309_33_67.webp",

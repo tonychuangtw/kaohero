@@ -426,7 +426,7 @@ window.APP_EXAM_PAPERS['nut-114-1-nut5'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "小朱身體質量指數為28 kg/m 2，醫師建議他減重。小朱回說：「我上週已報名有氧課程」，其狀況屬於跨理論模式（Transtheoretical Model）的那個時期？",
+   "q": "小朱身體質量指數為28 kg/m²，醫師建議他減重。小朱回說：「我上週已報名有氧課程」，其狀況屬於跨理論模式（Transtheoretical Model）的那個時期？",
    "o": [
     "沉思前期",
     "沉思期",

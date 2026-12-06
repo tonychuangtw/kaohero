@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['vet-105-1-vet1'] = {
    "type": "single",
    "q": "母畜懷孕期間缺乏何種維生素易導致仔畜水腦症？",
    "o": [
-    "維生素B1",
+    "維生素B₁",
     "維生素A",
     "維生素C",
     "維生素E"
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['vet-105-1-vet1'] = {
    "o": [
     "plasminogen activator inhibitor-1（PAI-1）",
     "tissue factor pathway inhibitor-1（TFPI-1）",
-    "prostacyclin（PGI2）",
+    "prostacyclin（PGI₂）",
     "thrombomodulin"
    ],
    "a": 0,
@@ -748,7 +748,7 @@ window.APP_EXAM_PAPERS['vet-105-1-vet1'] = {
    "type": "single",
    "q": "下列何者不參與免疫監控與殺滅腫瘤細胞的機制？",
    "o": [
-    "靠CD8+ T淋巴球辨識腫瘤抗原",
+    "靠CD8⁺ T淋巴球辨識腫瘤抗原",
     "巨噬細胞分泌TNF",
     "B淋巴球產生IgE溶解腫瘤細胞",
     "靠自然殺手細胞辨識"
@@ -1075,7 +1075,7 @@ window.APP_EXAM_PAPERS['vet-105-1-vet1'] = {
     "腺體內須同時伴隨炎症反應",
     "是一種良性甲狀腺腫瘤",
     "與硒缺乏有關",
-    "患畜血液中T3和T4的濃度下降"
+    "患畜血液中T₃和T₄的濃度下降"
    ],
    "a": 3
   },

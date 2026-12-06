@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "詹先生近年來因愛好生態攝影而經常前往北歐之瑞典及芬蘭等國旅遊，期間曾多次品嚐當地之醃魚特產，日 前因腹部不適及出現貧血病症而就醫，經醫院檢查發現有嚴重維他命B12缺乏，並於其空腸（jejunum）近端 發現有帶狀蟲體寄生。依據以上敘述，詹先生最可能感染何種寄生蟲？",
+   "q": "詹先生近年來因愛好生態攝影而經常前往北歐之瑞典及芬蘭等國旅遊，期間曾多次品嚐當地之醃魚特產，日 前因腹部不適及出現貧血病症而就醫，經醫院檢查發現有嚴重維他命B₁₂缺乏，並於其空腸（jejunum）近端 發現有帶狀蟲體寄生。依據以上敘述，詹先生最可能感染何種寄生蟲？",
    "o": [
     "中華肝吸蟲（Clonorchis sinensis）",
     "橫川吸蟲（Metagonimus yokogawai）",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "下列藥物何者為H1拮抗劑，也適合用於緩解藥物引起的錐體外症狀（extrapyramidal symptoms）？",
+   "q": "下列藥物何者為H₁拮抗劑，也適合用於緩解藥物引起的錐體外症狀（extrapyramidal symptoms）？",
    "o": [
     "famotidine",
     "haloperidol",
@@ -877,7 +877,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "o": [
     "拮抗糖皮質激素受體的作用，進而使得受孕無法維持",
     "抑制雌激素的分泌作用，進而使懷孕中止",
-    "是PGI2的拮抗劑，造成子宮早期收縮",
+    "是PGI₂的拮抗劑，造成子宮早期收縮",
     "拮抗黃體素（progesterone）的作用，進而使得受孕無法維持"
    ],
    "a": 3,
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "下列抗心律不整藥物，何者不抑制Na+ channel作用？",
+   "q": "下列抗心律不整藥物，何者不抑制Na⁺ channel作用？",
    "o": [
     "adenosine",
     "amiodarone",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列何種抗噁心嘔吐藥物最適合用於懷孕的婦女，其作用機轉是透過拮抗H1 receptor？",
+   "q": "下列何種抗噁心嘔吐藥物最適合用於懷孕的婦女，其作用機轉是透過拮抗H₁ receptor？",
    "o": [
     "ondansetron",
     "ranitidine",
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "患者罹患低血鈉症（hyponatremia），可以使用下列何種藥物來治療，該藥物是一選擇性V2 antagonist？",
+   "q": "患者罹患低血鈉症（hyponatremia），可以使用下列何種藥物來治療，該藥物是一選擇性V₂ antagonist？",
    "o": [
     "selepressin",
     "terlipressin",

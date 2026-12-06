@@ -35,8 +35,8 @@ window.APP_EXAM_PAPERS['doc-113-2-med3'] = {
    "type": "single",
    "q": "關於懷孕期甲狀腺功能變化的敘述，下列何者最不適當？",
    "o": [
-    "懷孕期因雌激素（estrogen）刺激甲狀腺素結合蛋白（thyroxine-binding globulin）製造，導致血中 total T3、total T4上升",
-    "第一孕程（first trimester）的中後段，因高濃度人類絨毛膜促性腺激素（human chorionic gonadotropin, hCG）刺激甲狀腺，造成free T3、free T4上升",
+    "懷孕期因雌激素（estrogen）刺激甲狀腺素結合蛋白（thyroxine-binding globulin）製造，導致血中 total T₃、total T₄上升",
+    "第一孕程（first trimester）的中後段，因高濃度人類絨毛膜促性腺激素（human chorionic gonadotropin, hCG）刺激甲狀腺，造成free T₃、free T₄上升",
     "對於甲狀腺功能亢進（hyperthyroidism）的患者，在第一孕程（first trimester）使用methimazole可能 與胚胎疾病相關聯",
     "懷孕期以甲狀腺素（thyroxine）治療甲狀腺功能低下（hypothyroidism），目標是維持TSH在正常範圍， 常需比懷孕前使用更低的劑量"
    ],
@@ -601,7 +601,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med3'] = {
    "q": "有關巨球母細胞性貧血（megaloblastic anemia）的敘述，下列何者錯誤？",
    "o": [
     "可以和葉酸缺乏有關",
-    "可以和維生素B12缺乏有關",
+    "可以和維生素B₁₂缺乏有關",
     "其基本形成的原因是DNA轉錄到mRNA的過程受到阻斷",
     "其血液學的表現可以是全血球低下（pancytopenia）"
    ],
@@ -824,9 +824,9 @@ window.APP_EXAM_PAPERS['doc-113-2-med3'] = {
    "type": "single",
    "q": "下列檢查，那一項是診斷「疾病甲狀腺正能症（sick euthyroid syndrome）」最關鍵的指標？",
    "o": [
-    "三碘甲狀腺素（T3）",
-    "四碘甲狀腺素（T4）",
-    "逆位三碘甲狀腺素（reverse T3）",
+    "三碘甲狀腺素（T₃）",
+    "四碘甲狀腺素（T₄）",
+    "逆位三碘甲狀腺素（reverse T₃）",
     "甲狀腺超音波"
    ],
    "a": 2,
@@ -897,7 +897,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med3'] = {
     "此時以第四代合併抗原與抗體的HIV檢測，對這位病人，100%可以確診HIV感染",
     "此時這位感染HIV的病人，儘快進行西方墨點（Western blot），因為它是最敏感而且確認HIV感染的檢測",
     "HIV核酸檢測（nucleic-acid amplification test）是診斷這位急性HIV感染病人最敏感和特異性 （specificity）最高的檢測方式",
-    "這位病人急性HIV感染病症會自然改善，並不急著給與抗病毒治療。根據國內外治療指引，等到他血液中的 CD4數值降低到350 cells/mm3以下，或者出現愛滋病（AIDS）相關病症再開始治療即可"
+    "這位病人急性HIV感染病症會自然改善，並不急著給與抗病毒治療。根據國內外治療指引，等到他血液中的 CD4數值降低到350 cells/mm³以下，或者出現愛滋病（AIDS）相關病症再開始治療即可"
    ],
    "a": 2,
    "exp": "✅ (C) 核酸檢測是診斷急性感染最敏感且特異性最高的方式：正確，暴露後約 10 天即可測得病毒 RNA，遠早於抗體產生——在這位 14 天前暴露、正處於「空窗期」的病人身上是關鍵檢查。\n❌ (A) 第四代抗原抗體合併檢測可 100% 確診：抗原雖能提早偵測，但仍有空窗期，且沒有任何檢驗能達到百分之百。\n❌ (B) 西方墨點法最敏感：它是舊式的「確認」試驗，在急性期抗體尚未成熟時常呈陰性或不確定，現行演算法也已改用抗體分型免疫分析。\n❌ (D) 等 CD4 降到 350 以下再治療：現行指引主張「一旦確診即刻開始」抗病毒治療，不論 CD4 數值——既改善個人預後，也降低傳染他人的風險。\n📚 出處：美國衛生及公共服務部人類免疫缺乏病毒治療指引；臺灣疾病管制署愛滋病診療指引。"

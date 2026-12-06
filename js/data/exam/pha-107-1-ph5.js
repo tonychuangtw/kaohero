@@ -91,7 +91,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph5'] = {
    "type": "single",
    "q": "下列何種腦脊髓液（CSF）的檢查結果，符合細菌性腦膜炎的臨床表徵？",
    "o": [
-    "white blood cells＞500/mm3",
+    "white blood cells＞500/mm³",
     "glucose濃度高",
     "protein濃度下降",
     "外觀澄明"
@@ -373,7 +373,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph5'] = {
    "o": [
     "bleomycin",
     "cetuximab",
-    "cisplatin >50 mg/m2",
+    "cisplatin >50 mg/m²",
     "etoposide"
    ],
    "a": 2,
@@ -442,9 +442,9 @@ window.APP_EXAM_PAPERS['pha-107-1-ph5'] = {
    "q": "美國National Kidney Foundation將慢性腎臟病分為五期，是根據下列何種數值及單位加以分期？",
    "o": [
     "肌酸酐廓清率（creatinine clearance）；mL/min",
-    "肌酸酐廓清率（creatinine clearance）；mL/min/1.73 m2",
+    "肌酸酐廓清率（creatinine clearance）；mL/min/1.73 m²",
     "腎絲球過濾速率（effective glomerular filtration rate）；mL/min",
-    "腎絲球過濾速率（effective glomerular filtration rate）；mL/min/1.73 m2"
+    "腎絲球過濾速率（effective glomerular filtration rate）；mL/min/1.73 m²"
    ],
    "a": 3,
    "exp": "✅ (D) NKF 的慢性腎臟病分期依據估算腎絲球過濾率，單位為 mL/min/1.73 m²（依體表面積標準化）。\n❌ (A) 肌酸酐廓清率不是分期依據，且未標準化。\n❌ (B) 單位雖標準化，但指標應為 GFR。\n❌ (C) 缺少體表面積標準化。\n📚 出處：NKF KDOQI CKD 分期"
@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph5'] = {
    "type": "single",
    "q": "有關腹膜透析導致之bacterial peritonitis，下列敘述何者正確？",
    "o": [
-    "診斷之依據為腹膜透析液中WBC＞500 /mm3且neutrophils＞50%",
+    "診斷之依據為腹膜透析液中WBC＞500 /mm³且neutrophils＞50%",
     "經驗性抗生素首選為ceftazidime單一治療",
     "經驗性抗生素首選為vancomycin單一治療",
     "以intraperitoneal給藥比intravenous給藥更適當"
@@ -526,7 +526,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph5'] = {
    "q": "有關L-dopa/benserazide的用藥指導，下列何者正確？",
    "o": [
     "phenothiazine會延長L-dopa的藥效，有效改善wearing-off的副作用",
-    "避免與vitamin B12併服，以免抑制benserazide的作用，增加“on-off ”的發生",
+    "避免與vitamin B₁₂併服，以免抑制benserazide的作用，增加“on-off ”的發生",
     "ferrous sulfate會減少L-dopa的吸收，應避免併用",
     "metoclopramide會減少L-dopa腸胃副作用，可於L-dopa服藥前使用"
    ],
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph5'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "王先生有慢性阻塞性肺疾（COPD），FEV1/FVC 68%，FEV1為60%。他的疾病狀態處於那一期？",
+   "q": "王先生有慢性阻塞性肺疾（COPD），FEV₁/FVC 68%，FEV₁為60%。他的疾病狀態處於那一期？",
    "o": [
     "stageⅠ（mild）",
     "stageⅡ（moderate）",
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "王太太46歲，BMI 37 kg/m2，且有冠狀動脈疾病，經飲食、運動等控制，仍無法有效降低體重，決定接受藥物治療。下列何者可降低脂肪的吸收？",
+   "q": "王太太46歲，BMI 37 kg/m²，且有冠狀動脈疾病，經飲食、運動等控制，仍無法有效降低體重，決定接受藥物治療。下列何者可降低脂肪的吸收？",
    "o": [
     "dextroamphetamine",
     "orlistat",
@@ -1099,7 +1099,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph5'] = {
    "type": "single",
    "q": "承上題，王太太在服用此藥品期間，應每天服用綜合維生素，以預防何種維生素缺乏？",
    "o": [
-    "vitamin B1",
+    "vitamin B₁",
     "vitamin C",
     "vitamin A",
     "folic acid"

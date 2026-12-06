@@ -172,7 +172,7 @@ window.APP_EXAM_PAPERS['vet-102-2-vet2'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "以下那一藥物最不適合使用於拮抗α2-腎上腺素性致效劑所引起之心搏舒緩作用？",
+   "q": "以下那一藥物最不適合使用於拮抗α₂-腎上腺素性致效劑所引起之心搏舒緩作用？",
    "o": [
     "tolazoline",
     "atipamazole",
@@ -186,7 +186,7 @@ window.APP_EXAM_PAPERS['vet-102-2-vet2'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "α2-腎上腺素性致效劑對以下那一種動物胰島素分泌之抑制作用最為顯著？",
+   "q": "α₂-腎上腺素性致效劑對以下那一種動物胰島素分泌之抑制作用最為顯著？",
    "o": [
     "大鼠",
     "貓",
@@ -342,9 +342,9 @@ window.APP_EXAM_PAPERS['vet-102-2-vet2'] = {
    "type": "single",
    "q": "Dobutamine對下列何種受體的興奮作用最強？",
    "o": [
-    "β2-adrenoceptors",
+    "β₂-adrenoceptors",
     "α-adrenoceptors",
-    "β1-adrenoceptors",
+    "β₁-adrenoceptors",
     "dopaminergic receptors"
    ],
    "a": 2,
@@ -396,7 +396,7 @@ window.APP_EXAM_PAPERS['vet-102-2-vet2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列何種利尿劑和aldosterone競爭受體，因而減少Na+- K+交換？",
+   "q": "下列何種利尿劑和aldosterone競爭受體，因而減少Na⁺- K⁺交換？",
    "o": [
     "furosemide",
     "mannitol",
@@ -440,10 +440,10 @@ window.APP_EXAM_PAPERS['vet-102-2-vet2'] = {
    "type": "single",
    "q": "下列何者是ondansetron止吐作用的機制？",
    "o": [
-    "拮抗H1受體",
-    "活化H1受體",
-    "拮抗5-HT3受體",
-    "活化5-HT3受體"
+    "拮抗H₁受體",
+    "活化H₁受體",
+    "拮抗5-HT₃受體",
+    "活化5-HT₃受體"
    ],
    "a": 2,
    "exp": "✅ (C) Ondansetron 阻斷 5-HT₃ 受體，抑制腸道迷走神經傳入與腦幹嘔吐路徑的血清素訊號，因而止吐。\n❌ (A) H₁ 拮抗劑主要用於阻斷前庭相關的嘔吐訊號。\n❌ (B) 活化 H₁ 受體無法解釋本藥的止吐作用。\n❌ (D) 活化 5-HT₃ 受體可促進嘔吐反射，與本藥作用相反。\n📚 出處：血清素 5-HT₃ 受體拮抗劑與止吐"
@@ -480,7 +480,7 @@ window.APP_EXAM_PAPERS['vet-102-2-vet2'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列藥物均是β2-selective bronchodilators，何者並無噴霧吸入型之製劑？",
+   "q": "下列藥物均是β₂-selective bronchodilators，何者並無噴霧吸入型之製劑？",
    "o": [
     "albuterol",
     "terbutaline",
@@ -635,9 +635,9 @@ window.APP_EXAM_PAPERS['vet-102-2-vet2'] = {
    "type": "single",
    "q": "下列何者在獸醫臨床上常被用於催產？",
    "o": [
-    "PGE2",
-    "PGI2",
-    "PGD2",
+    "PGE₂",
+    "PGI₂",
+    "PGD₂",
     "PGF2α"
    ],
    "a": 3,
@@ -1094,7 +1094,7 @@ window.APP_EXAM_PAPERS['vet-102-2-vet2'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "動物磷化鋅（ Zn3P2）中毒原因是因吸收了下列何者物質所致？",
+   "q": "動物磷化鋅（ Zn₃P₂）中毒原因是因吸收了下列何者物質所致？",
    "o": [
     "鋅",
     "磷",

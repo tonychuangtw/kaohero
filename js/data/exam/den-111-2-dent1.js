@@ -948,7 +948,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent1'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "如果細胞內無法合成或得到N5-methyl H folate，下列何項胺基酸的生合成會缺乏？",
+   "q": "如果細胞內無法合成或得到N⁵-methyl H₄ folate，下列何項胺基酸的生合成會缺乏？",
    "o": [
     "lysine",
     "methionine",

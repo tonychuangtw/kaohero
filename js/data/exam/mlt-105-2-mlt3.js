@@ -63,10 +63,10 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt3'] = {
    "type": "single",
    "q": "血氨在下列何種情況容易通過血腦屏障（blood-brain barrier）侵犯中樞神經系統？",
    "o": [
-    "血液pH值上升，增加NH3形式擴散",
-    "血液pH值下降，增加NH4+形式擴散",
-    "血液pH值上升，促進NH3主動運輸",
-    "血液pH值下降，促進NH4+主動運輸"
+    "血液pH值上升，增加NH₃形式擴散",
+    "血液pH值下降，增加NH₄⁺形式擴散",
+    "血液pH值上升，促進NH₃主動運輸",
+    "血液pH值下降，促進NH₄⁺主動運輸"
    ],
    "a": 0,
    "exp": "✅ (A) 血氨以NH3（未解離態）與NH4+（解離態）共存，NH3脂溶性高可自由擴散通過血腦屏障。當血液pH上升（偏鹼）時，NH4+⇌NH3+H+平衡偏向NH3，未解離態增加，故易擴散入腦造成神經毒性。\n❌ (B) pH下降時平衡偏向NH4+，帶電的NH4+不易通過血腦屏障，故不易侵犯中樞。\n❌ (C) NH3進入腦是靠被動擴散而非主動運輸，且pH上升確實增加NH3，但作用機制非主動運輸。\n❌ (D) pH下降時NH4+增加但NH4+不進行主動運輸，且此方向不易入腦，敘述錯誤。\n📚 出處：臨床生化學「氨代謝與肝性腦病變」"
@@ -203,10 +203,10 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt3'] = {
    "type": "single",
    "q": "下列有關鐵離子的敘述，何者錯誤？",
    "o": [
-    "Fe3+還原成Fe2+才較易被腸黏膜細胞吸收",
-    "Fe2+被ferritin ferroxidase氧化進入攜鐵蛋白（ferritin）儲存",
-    "由攜鐵蛋白（ferritin）釋出的鐵經由運鐵蛋白（transferrin）將Fe2+轉變成Fe3+",
-    "血紅素內的鐵必須為Fe2+才具備有攜帶氧氣的功能"
+    "Fe³⁺還原成Fe²⁺才較易被腸黏膜細胞吸收",
+    "Fe²⁺被ferritin ferroxidase氧化進入攜鐵蛋白（ferritin）儲存",
+    "由攜鐵蛋白（ferritin）釋出的鐵經由運鐵蛋白（transferrin）將Fe²⁺轉變成Fe³⁺",
+    "血紅素內的鐵必須為Fe²⁺才具備有攜帶氧氣的功能"
    ],
    "a": 2,
    "exp": "✅ (C) 運鐵蛋白（transferrin）運送的是Fe3+，腸道吸收及由儲存釋出的鐵均以Fe3+與transferrin結合運送。選項稱「將Fe2+轉變成Fe3+」敘述方向錯誤，由ferritin釋出時鐵已為Fe3+形式。\n❌ (A) 食物中Fe3+須先還原成Fe2+才能經腸黏膜吸收，敘述正確。\n❌ (B) Fe2+進入腸黏膜後由ferritin的ferroxidase活性氧化成Fe3+儲存於ferritin，敘述正確。\n❌ (D) 血紅素中的鐵須為Fe2+才能可逆結合氧氣，敘述正確。\n📚 出處：臨床生化學「鐵代謝：吸收、運送與儲存」"
@@ -276,7 +276,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt3'] = {
     "維生素A",
     "葉酸（folate）",
     "維生素E",
-    "維生素B12"
+    "維生素B₁₂"
    ],
    "a": 2,
    "exp": "✅ (C) 維生素E為脂溶性抗氧化劑，可保護紅血球細胞膜上的不飽和脂肪酸免於氧化破壞。早產兒體內維生素E儲量不足且吸收差，紅血球膜易受氧化而溶血，造成溶血性貧血。\n❌ (A) 維生素A缺乏主要造成夜盲症與乾眼症，非溶血性貧血。\n❌ (B) 葉酸缺乏引起巨球性貧血，與膜氧化溶血機轉不同。\n❌ (D) 維生素B12缺乏引起巨球性貧血及神經症狀，非早產兒溶血主因。\n📚 出處：臨床生化學「維生素E功能與早產兒溶血性貧血」"
@@ -318,7 +318,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt3'] = {
     "促進甲狀腺吸收碘",
     "促進甲狀腺素（thyroxine）的合成",
     "加速甲狀腺球蛋白（thyroglobulin）釋出甲狀腺素（thyroxine）",
-    "促進T4脫碘轉化為T3"
+    "促進T₄脫碘轉化為T₃"
    ],
    "a": 3,
    "exp": "✅ (D) T4 於周邊組織（肝、腎）由 5'-脫碘酶轉為 T3，此為周邊轉換，非 TSH 直接作用，故錯誤。\n❌ (A) TSH 作用於甲狀腺細胞，促進碘攝取（碘幫浦活性上升），敘述正確。\n❌ (B) TSH 促進甲狀腺球蛋白合成與甲狀腺素的合成，敘述正確。\n❌ (C) TSH 促使甲狀腺球蛋白經胞吞、水解後釋出 T4、T3 至血液，敘述正確。\n📚 出處：臨床生化學「甲狀腺功能調控」：TSH 促碘攝取、荷爾蒙合成與釋放；T4→T3 為周邊組織脫碘酶作用。"
@@ -455,10 +455,10 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt3'] = {
    "type": "single",
    "q": "下列有關relative centrifugal force（RCF）的計算，何者正確？",
    "o": [
-    "1.118 × 10-5 × r × rpm",
-    "1.118 × 10-5 × r × rpm2",
-    "1.118 × 10-5 × r2 × rpm",
-    "1.118 × 10-5 × r2 × rpm2"
+    "1.118 × 10⁻⁵ × r × rpm",
+    "1.118 × 10⁻⁵ × r × rpm²",
+    "1.118 × 10⁻⁵ × r² × rpm",
+    "1.118 × 10⁻⁵ × r² × rpm²"
    ],
    "a": 1,
    "exp": "✅ (B) RCF（g）= 1.118 × 10⁻⁵ × r（cm）× rpm²，轉速以平方項出現，故正確。\n❌ (A) 僅乘 rpm 一次，單位與物理意義錯誤。\n❌ (C) 半徑應為一次方而非平方。\n❌ (D) 半徑與轉速同時平方不正確。\n📚 出處：臨床生化學「離心原理」：RCF = 1.118×10⁻⁵ × r × (rpm)²。"
@@ -527,7 +527,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt3'] = {
    "o": [
     "mercury arc lamp",
     "argon fluoride",
-    "CrAlO3",
+    "CrAlO₃",
     "helium-cadmium"
    ],
    "a": 0,
@@ -540,7 +540,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt3'] = {
    "q": "下列何種蛋白質濃度在腎絲球功能正常，但腎小管病變患者的尿液中會異常升高？",
    "o": [
     "albumin",
-    "α1-microglobulin",
+    "α₁-microglobulin",
     "immunoglobulin G",
     "myoglobin"
    ],
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt3'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "以酵素法creatininase-H2O2測定肌酸酐，除creatininase及peroxidase以外，還需下列何者參與？",
+   "q": "以酵素法creatininase-H₂O₂測定肌酸酐，除creatininase及peroxidase以外，還需下列何者參與？",
    "o": [
     "creatine kinase",
     "glucose-6-phosphate dehydrogenase",
@@ -735,9 +735,9 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt3'] = {
    "type": "single",
    "q": "下列何種apolipoprotein（apo）E isoform與肝細胞之apo B/E remnant receptors的親和力最低？",
    "o": [
-    "apo E2",
-    "apo E3",
-    "apo E4",
+    "apo E₂",
+    "apo E₃",
+    "apo E₄",
     "apo E isoforms不會影響親和力"
    ],
    "a": 0,
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt3'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列有關Lp-PLA2的敘述，何者錯誤？",
+   "q": "下列有關Lp-PLA₂的敘述，何者錯誤？",
    "o": [
     "可促進LDLs的氧化",
     "主要是由內皮細胞產生",
@@ -931,9 +931,9 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt3'] = {
    "type": "single",
    "q": "下列何者是評估甲狀腺功能是否異常時的最佳初步血清指標？",
    "o": [
-    "free T4",
-    "total T4",
-    "T3",
+    "free T₄",
+    "total T₄",
+    "T₃",
     "TSH"
    ],
    "a": 3,
@@ -960,9 +960,9 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt3'] = {
    "q": "下列有關blood gas檢測的敘述，何者錯誤？",
    "o": [
     "用全血檢測",
-    "動脈與靜脈血檢測值差異最大為PCO2",
+    "動脈與靜脈血檢測值差異最大為PCO₂",
     "使用塑膠材質針筒，血液容易與外界空氣交換",
-    "若受到大氣影響，檢體內所測得的PCO2會較低"
+    "若受到大氣影響，檢體內所測得的PCO₂會較低"
    ],
    "a": 1,
    "exp": "✅ (B) 動脈與靜脈血差異最大者為PO2（氧分壓），而非PCO2，故本敘述錯誤；PCO2動靜脈差相對較小。\n❌ (A) 血液氣體分析確實使用全血檢測，為正確敘述。\n❌ (C) 塑膠針筒氣體通透性較高，血液易與外界空氣交換，為正確敘述。\n❌ (D) 若受大氣影響（空氣PCO2近0），檢體PCO2會偏低，為正確敘述。\n📚 出處：臨床生化學血液氣體分析章節「檢體採集與干擾因素」"
@@ -1114,7 +1114,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt3'] = {
    "q": "下列有關氰化物之敘述，何者正確？",
    "o": [
     "需利用全血檢測",
-    "氰化物會與Fe2+接合",
+    "氰化物會與Fe²⁺接合",
     "thiosulfate無助於氰化物的排除",
     "氰化物會與氧氣結合而造成組織缺氧"
    ],

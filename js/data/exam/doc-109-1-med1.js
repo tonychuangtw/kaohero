@@ -960,9 +960,9 @@ window.APP_EXAM_PAPERS['doc-109-1-med1'] = {
    "q": "下列有關甲狀腺素（thyroid hormone）的敘述，何者正確？",
    "o": [
     "甲狀腺之follicle中的colloid是一種脂肪分子",
-    "thyroxine（T4）藉pendrin轉變為triiodothyronine（T3）",
-    "在iodide trapping步驟中，有Na+/I- symporter及 Na+/K+ ATPase參與其中",
-    "MIT（monoiodotyrosine）和DIT（diiodotyrosine）能結合（coupling）而產生thyroxine（T4）分子"
+    "thyroxine（T₄）藉pendrin轉變為triiodothyronine（T₃）",
+    "在iodide trapping步驟中，有Na⁺/I⁻ symporter及 Na⁺/K⁺ ATPase參與其中",
+    "MIT（monoiodotyrosine）和DIT（diiodotyrosine）能結合（coupling）而產生thyroxine（T₄）分子"
    ],
    "a": 2,
    "exp": "✅ (C) 碘捕捉是次級主動運輸：基底側的 Na⁺/K⁺-ATPase 先建立鈉離子的向內梯度，鈉碘同向運輸體（NIS）再利用這個梯度把碘離子逆濃度梯度送進濾泡細胞，因此兩者缺一不可。\n❌ (A) 濾泡腔中的膠質主要成分是甲狀腺球蛋白，是一種大型醣蛋白，不是脂肪分子。\n❌ (B) pendrin 負責把碘離子送出頂端膜進入濾泡腔；把 T4 轉成 T3 的是去碘酶（deiodinase）。\n❌ (D) T4 是由兩個 DIT 結合而成；MIT 與 DIT 結合產生的是 T3。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. Thyroid Metabolic Hormones；Boron & Boulpaep Medical Physiology, 3rd ed.。"
@@ -1279,7 +1279,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med1'] = {
    "n": 91,
    "pt": 1,
    "type": "single",
-   "q": "關於鈉-鉀離子唧筒（Na+-K+pump）的機制，下列敘述何者錯誤？",
+   "q": "關於鈉-鉀離子唧筒（Na⁺-K⁺pump）的機制，下列敘述何者錯誤？",
    "o": [
     "每運送三莫耳（moles）鈉離子至細胞外需水解一莫耳ATP",
     "與鈉離子結合後會導致鈉-鉀離子唧筒的磷酸化",
@@ -1381,7 +1381,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med1'] = {
    "o": [
     "guanylyl cyclase主要功能是使cyclic GMP（cGMP）轉變為5'-GMP",
     "guanylyl cyclase是細胞膜上的受體（receptor），皆為穿透性蛋白質（integral protein）",
-    "guanylin可結合在小腸上之guanylyl cyclase receptor，進而調控小腸內Cl-離子分泌",
+    "guanylin可結合在小腸上之guanylyl cyclase receptor，進而調控小腸內Cl⁻離子分泌",
     "用來治療陽痿之藍色藥丸Viagra其主要藥物作用是促進cyclic GMP（cGMP）的產生"
    ],
    "a": 2,

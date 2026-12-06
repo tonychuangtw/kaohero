@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med5'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "人類因為感染或外傷可引發全身性發炎反應症候群（systemic inflammatory response syndrome, SIRS），其臨床 表現含：①體溫＞38°C，或 ≤ 36°C ②心率 ≥ 90／分 ③呼吸速率 ≥ 20／分，或 PaCO2 ≤ 32毫米汞柱，或需 要機械式通氣（mechanical ventilation） ④白血球 ≥ 12,000／微升(μL)，或 ≤ 4,000／微升(μL)，或band forms ≥ 10%。若病患要被診斷為全身性發炎反應症候群，至少須合乎上列幾種條件？",
+   "q": "人類因為感染或外傷可引發全身性發炎反應症候群（systemic inflammatory response syndrome, SIRS），其臨床 表現含：①體溫＞38°C，或 ≤ 36°C ②心率 ≥ 90／分 ③呼吸速率 ≥ 20／分，或 PaCO₂ ≤ 32毫米汞柱，或需 要機械式通氣（mechanical ventilation） ④白血球 ≥ 12,000／微升(μL)，或 ≤ 4,000／微升(μL)，或band forms ≥ 10%。若病患要被診斷為全身性發炎反應症候群，至少須合乎上列幾種條件？",
    "o": [
     "一種",
     "二種",
@@ -65,7 +65,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med5'] = {
    "o": [
     "最常見的原因是傷口感染",
     "放射線的暴露會造成內皮細胞（endothelial cell）的傷害和endarteritis，導致組織萎縮，纖維化和癒合延緩",
-    "Vitamin B12缺乏會妨礙單核細胞的活化和fibronectin沉積，然後影響細胞的黏著和妨礙TGF-β receptors",
+    "Vitamin B₁₂缺乏會妨礙單核細胞的活化和fibronectin沉積，然後影響細胞的黏著和妨礙TGF-β receptors",
     "糖尿病會影響傷口癒合的每一個步驟"
    ],
    "a": 2,
@@ -247,8 +247,8 @@ window.APP_EXAM_PAPERS['doc-108-2-med5'] = {
    "o": [
     "頭皮可分為皮膚、皮下組織（subcutaneous tissue）、腱膜（galea aponeurotica）、疏鬆蜂窩組織（loose areolar tissue）和顱骨膜（pericranium）五層",
     "若病患於急診留觀期間，傷口持續出血不止，最好的方法為加壓止血合併輸血治療",
-    "若有頭皮缺損範圍較大（4～8 cm2），無法直接縫合者，除了局部皮瓣外，可以考慮使用組織擴張器 （tissue expander）",
-    "若有頭皮缺損範圍較大（8～10 cm2），考慮使用游離皮瓣顯微重建手術治療"
+    "若有頭皮缺損範圍較大（4～8 cm²），無法直接縫合者，除了局部皮瓣外，可以考慮使用組織擴張器 （tissue expander）",
+    "若有頭皮缺損範圍較大（8～10 cm²），考慮使用游離皮瓣顯微重建手術治療"
    ],
    "a": 1,
    "exp": "✅ (B) 錯的是這一項：頭皮血流極豐富且血管被緻密結締組織固定住無法自行收縮，光靠加壓與輸血止不住；正確做法是把傷口「縫合或以 Raney 夾夾住帽狀腱膜層」達成確定性止血——輸血只是支持，不是止血方法。\n❌ (A) 頭皮的五層構造（SCALP）敘述正確。\n❌ (C) 中等大小的缺損可用局部皮瓣或組織擴張器分次擴張後覆蓋，敘述正確。\n❌ (D) 更大的缺損（尤其合併顱骨外露）需游離皮瓣顯微重建，敘述正確。\n📚 出處：Grabb and Smith's Plastic Surgery, 8th ed., Ch. Scalp and Calvarial Reconstruction；ATLS Student Course Manual, 10th ed.。"

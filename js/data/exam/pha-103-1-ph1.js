@@ -37,7 +37,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph1'] = {
    "o": [
     "cGMP",
     "cAMP",
-    "IP3",
+    "IP₃",
     "Diacylglycerol"
    ],
    "a": 0,
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph1'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列心律不整治療藥物中，何者會阻斷周邊甲狀腺素thyroxine T4轉換成triiodothyronine T3？",
+   "q": "下列心律不整治療藥物中，何者會阻斷周邊甲狀腺素thyroxine T₄轉換成triiodothyronine T₃？",
    "o": [
     "amiodarone",
     "dronedarone",
@@ -387,7 +387,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph1'] = {
    "o": [
     "Esmolol的半衰期超過十小時",
     "Propranolol可干擾睡眠並導致倦怠",
-    "Atenolol選擇性阻斷β2受體",
+    "Atenolol選擇性阻斷β₂受體",
     "Carvedilol不具α受體的阻斷作用"
    ],
    "a": 1,
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph1'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於tetrahydroisoquinoline衍生物，並歸類為selective M3 antagonist？",
+   "q": "下列何者屬於tetrahydroisoquinoline衍生物，並歸類為selective M₃ antagonist？",
    "o": [
     "Darifenacin",
     "Propantheline",
@@ -1093,8 +1093,8 @@ window.APP_EXAM_PAPERS['pha-103-1-ph1'] = {
    "type": "single",
    "q": "Doxorubicin與daunorubicin之結構差異在於前者比後者：",
    "o": [
-    "多一個NH2",
-    "少一個NH2",
+    "多一個NH₂",
+    "少一個NH₂",
     "多一個OH",
     "少一個OH"
    ],

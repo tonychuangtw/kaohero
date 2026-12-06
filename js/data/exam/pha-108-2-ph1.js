@@ -190,7 +190,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph1'] = {
    "q": "下列關於desmopressin之敘述，何者錯誤？",
    "o": [
     "具有升血壓作用",
-    "作用於vasopressin type 1（V1）受體可以促進腎臟集尿管再吸收水分子",
+    "作用於vasopressin type 1（V₁）受體可以促進腎臟集尿管再吸收水分子",
     "可以治療垂體性尿崩症（pituitary diabetes insipidus）",
     "可以治療von Willebrand disease"
    ],
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物不屬於選擇性的α1-adrenergic antagonist？",
+   "q": "下列何種藥物不屬於選擇性的α₁-adrenergic antagonist？",
    "o": [
     "prazosin",
     "doxazosin",
@@ -511,10 +511,10 @@ window.APP_EXAM_PAPERS['pha-108-2-ph1'] = {
    "type": "single",
    "q": "下列有關局部麻醉劑（local anesthetics）的藥理作用機制，何者正確？",
    "o": [
-    "抑制神經傳導時所需的voltage-dependent K+通道",
-    "抑制神經傳導時所需的voltage-dependent Na+通道",
-    "抑制神經傳導時所需的ligand-dependent K+通道",
-    "抑制神經傳導時所需的ligand-dependent Na+通道"
+    "抑制神經傳導時所需的voltage-dependent K⁺通道",
+    "抑制神經傳導時所需的voltage-dependent Na⁺通道",
+    "抑制神經傳導時所需的ligand-dependent K⁺通道",
+    "抑制神經傳導時所需的ligand-dependent Na⁺通道"
    ],
    "a": 1,
    "exp": "✅ (B) 局部麻醉劑由細胞內側阻斷電位依賴性鈉離子通道，阻止動作電位的產生與傳導。\n❌ (A) 它們不以鉀通道為主要作用標的。\n❌ (C) 神經傳導的鉀通道並非配體依賴型。\n❌ (D) 動作電位所依賴的是電位依賴性而非配體依賴性鈉通道。\n📚 出處：Katzung，局部麻醉劑章"
@@ -539,8 +539,8 @@ window.APP_EXAM_PAPERS['pha-108-2-ph1'] = {
    "type": "single",
    "q": "抗精神病藥物副作用：遲發性運動困難之成因為何？",
    "o": [
-    "藥物阻斷多巴胺D2受體，造成多巴胺mesolimbic pathway活性過低",
-    "藥物阻斷多巴胺D2受體，造成多巴胺nigrostriatal pathway活性過低",
+    "藥物阻斷多巴胺D₂受體，造成多巴胺mesolimbic pathway活性過低",
+    "藥物阻斷多巴胺D₂受體，造成多巴胺nigrostriatal pathway活性過低",
     "caudate putamen中之多巴胺受體被致敏化",
     "caudate putamen中之多巴胺受體被去敏化"
    ],
@@ -680,7 +680,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph1'] = {
    "type": "single",
    "q": "下列有關ondansetron之敘述，何者正確？",
    "o": [
-    "屬於5-HT3 agonist",
+    "屬於5-HT₃ agonist",
     "具有carbazolone之結構",
     "主要用於治療懷孕時的噁心、嘔吐",
     "半衰期比palonosetron長"
@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列有關pertechnetate（99mTcO4−）之敘述，何者錯誤？",
+   "q": "下列有關pertechnetate（⁹⁹ᵐTcO₄⁻）之敘述，何者錯誤？",
    "o": [
     "由molybdenum-99製備而來",
     "主要用於甲狀腺之診斷",

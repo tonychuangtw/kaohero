@@ -381,7 +381,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "肺胸廓系統靜態順應性為 0.1 L/cm H2O，當肺靜態順應性（static compliance）為 0.2 L/cmH2O，胸廓靜態之順應性為多少 L/cm H2O？",
+   "q": "肺胸廓系統靜態順應性為 0.1 L/cm H₂O，當肺靜態順應性（static compliance）為 0.2 L/cmH₂O，胸廓靜態之順應性為多少 L/cm H₂O？",
    "o": [
     "0.2",
     "0.4",
@@ -395,7 +395,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt1'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "開始吸氣時，肋膜壓（pleural pressure）約為多少cm H2O？",
+   "q": "開始吸氣時，肋膜壓（pleural pressure）約為多少cm H₂O？",
    "o": [
     "5",
     "-5",
@@ -437,7 +437,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt1'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列何種肺泡壓與肋膜壓（單位為：cm H2O）的組合，最可能出現吐氣時「與用力無關（effort-independent）」的現象？",
+   "q": "下列何種肺泡壓與肋膜壓（單位為：cm H₂O）的組合，最可能出現吐氣時「與用力無關（effort-independent）」的現象？",
    "o": [
     "60、50",
     "55、40",
@@ -507,7 +507,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt1'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "根據Henry's law及Graham's law所述，二氧化碳及氧在肺泡微血管膜的擴散能力受氣體分子量及溶解度影響，下列何者正確？①氣體溶解度CO2：O2＝24.3：1 ②分子量CO2較O2高③CO2擴散力為O2的 1/20 ④肺泡、微血管膜受損時，O2較CO2的擴散力先受影響",
+   "q": "根據Henry's law及Graham's law所述，二氧化碳及氧在肺泡微血管膜的擴散能力受氣體分子量及溶解度影響，下列何者正確？①氣體溶解度CO₂：O₂＝24.3：1 ②分子量CO₂較O₂高③CO₂擴散力為O₂的 1/20 ④肺泡、微血管膜受損時，O₂較CO₂的擴散力先受影響",
    "o": [
     "僅①②",
     "僅①②③",
@@ -549,7 +549,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt1'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列有關成人血紅素的敘述，何者正確？ ①血紅素含兩個α及兩個β多肽鏈 ②血紅素100%與氧結合時，可結合2個氧分子 ③動脈血氧飽和度（SaO2）和血漿中氧分壓（PaO2）高低無關",
+   "q": "下列有關成人血紅素的敘述，何者正確？ ①血紅素含兩個α及兩個β多肽鏈 ②血紅素100%與氧結合時，可結合2個氧分子 ③動脈血氧飽和度（SaO₂）和血漿中氧分壓（PaO₂）高低無關",
    "o": [
     "僅①",
     "僅①②",
@@ -563,7 +563,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt1'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列血氧解離曲線上P50的敘述，何者正確？①正常值為27 mm Hg ②當曲線右移時，P50增加 ③當曲線左移時，P50增加",
+   "q": "下列血氧解離曲線上P₅₀的敘述，何者正確？①正常值為27 mm Hg ②當曲線右移時，P₅₀ 增加 ③當曲線左移時，P₅₀增加",
    "o": [
     "①②③",
     "僅②③",
@@ -605,7 +605,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt1'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下列有關通氣、灌流及通氣－灌流值（ ）對於肺泡中二氧化碳分壓（PACO2）影響的敘述，何者正確？ ①通氣下降PACO2會下降 ②大氣中二氧化碳分壓很低，PACO2多由混合靜脈血中二氧化碳分壓（ ）決定 ③當 比值下降時，PACO2會上升",
+   "q": "下列有關通氣、灌流及通氣－灌流值（）對於肺泡中二氧化碳分壓（PACO₂）影響的敘述，何者正確？ ①通氣下降PACO₂會下降 ②大氣中二氧化碳分壓很低，PACO₂多由混合靜脈血中二氧化碳分壓（）決定 ③當 比值下降時，PACO₂會上升",
    "o": [
     "僅①②",
     "僅①③",
@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt1'] = {
    "o": [
     "Angiotensin",
     "Prostaglandin E",
-    "Prostaglandin F2α",
+    "Prostaglandin F₂α",
     "Serotonin"
    ],
    "a": 1,
@@ -758,7 +758,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt1'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是高壓環境暴露時容易造成體內二氧化碳蓄積（CO2 retention）的主要原因？",
+   "q": "下列何者不是高壓環境暴露時容易造成體內二氧化碳蓄積（CO₂ retention）的主要原因？",
    "o": [
     "環境及裝備常有通氣無效腔存在",
     "氮麻醉（nitrogen narcosis）造成中樞呼吸抑制",
@@ -856,7 +856,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "住院的年輕女性糖尿病人，意識清楚但高血糖與呼吸深且快，動脈血氣體分析值為pH＝7.17，PaCO2＝25 mm Hg，[HCO3-]＝9 mEq/L，[Cl-]＝106 mEq/L，[Na+]＝144 mEq/L，她屬於何種酸鹼不平衡？",
+   "q": "住院的年輕女性糖尿病人，意識清楚但高血糖與呼吸深且快，動脈血氣體分析值為pH＝7.17，PaCO₂＝25 mm Hg，[HCO₃⁻]＝9 mEq/L，[Cl⁻]＝106 mEq/L，[Na⁺]＝144 mEq/L，她屬於何種酸鹼不平衡？",
    "o": [
     "部分代償代謝性酸中毒",
     "部分代償呼吸性酸中毒",
@@ -1026,9 +1026,9 @@ window.APP_EXAM_PAPERS['rt-104-1-rt1'] = {
    "q": "下列何者被用來預防 isoniazid 治療肺結核時所引起的周邊神經病變的副作用？",
    "o": [
     "維生素 A",
-    "維生素 B2",
+    "維生素 B₂",
     "維生素 C",
-    "維生素 B6"
+    "維生素 B₆"
    ],
    "a": 3,
    "exp": "✅ (D) Isoniazid 會干擾維生素 B6 的利用，影響周邊神經功能。補充吡哆醇可預防相關神經病變。\n❌ (A) 維生素 A 主要參與視覺及上皮維持。\n❌ (B) 維生素 B2 參與氧化還原反應，無法補足此藥造成的 B6 缺乏。\n❌ (C) 維生素 C 參與膠原蛋白合成，無此特定預防作用。\n📚 出處：[美國 CDC〈結核病治療〉：isoniazid 與維生素 B6](https://www.cdc.gov/tb/treatment/index.html)"
@@ -1081,10 +1081,10 @@ window.APP_EXAM_PAPERS['rt-104-1-rt1'] = {
    "type": "single",
    "q": "下列升壓劑可藉由刺激不同接受體（receptor）來達到調節血壓的效果，下列的組合何者錯誤？",
    "o": [
-    "dopamine（α，β1，β2）",
-    "norepinephrine（α，β1，β2）",
-    "epinephrine（α，β1，β2）",
-    "phenylephrine（α，β1）"
+    "dopamine（α，β₁，β₂）",
+    "norepinephrine（α，β₁，β₂）",
+    "epinephrine（α，β₁，β₂）",
+    "phenylephrine（α，β₁）"
    ],
    "a": 3
   },

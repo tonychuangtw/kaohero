@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph5'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "高女士72歲，由護理之家入院，入院前兩天出現發燒、食慾不佳、噁心、嘔吐、與腰部兩側疼痛。過去兩週因排尿困難開始使用導尿管。入院體溫39℃，WBC 18,000 / mm3，bands 10%，尿液分析：＞20bacteria /HPF（high power field）、＞15 leukocytes/HPF，creatinine clearance 30 mL/min。依序回答下列三題。下列選項何者不是判斷此病人尿道感染的signs與symptoms？",
+   "q": "高女士72歲，由護理之家入院，入院前兩天出現發燒、食慾不佳、噁心、嘔吐、與腰部兩側疼痛。過去兩週因排尿困難開始使用導尿管。入院體溫39℃，WBC 18,000 / mm³，bands 10%，尿液分析：＞20bacteria /HPF（high power field）、＞15 leukocytes/HPF，creatinine clearance 30 mL/min。依序回答下列三題。下列選項何者不是判斷此病人尿道感染的signs與symptoms？",
    "o": [
     "發燒",
     "使用導尿管",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph5'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "王爺爺74歲，因不穩定型心絞痛入院治療後又出現深層靜脈栓塞，檢驗數據Hct 36%，INR 1.02，aPTT23.6 seconds，platelet count 260,000/mm3。如欲開始heparin治療，下列何者可作為療效評估指標？",
+   "q": "王爺爺74歲，因不穩定型心絞痛入院治療後又出現深層靜脈栓塞，檢驗數據Hct 36%，INR 1.02，aPTT23.6 seconds，platelet count 260,000/mm³。如欲開始heparin治療，下列何者可作為療效評估指標？",
    "o": [
     "Hct",
     "INR",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph5'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "李小姐為腹膜透析病人，無藥品過敏史。今有發燒現象，透析液中白血球上升至330 /mm3，neutrophils62%。依序回答下列三題。李小姐發燒最可能的原因為何？",
+   "q": "李小姐為腹膜透析病人，無藥品過敏史。今有發燒現象，透析液中白血球上升至330 /mm³，neutrophils62%。依序回答下列三題。李小姐發燒最可能的原因為何？",
    "o": [
     "透析液過敏",
     "產生自體免疫抗體",
@@ -1071,9 +1071,9 @@ window.APP_EXAM_PAPERS['pha-107-2-ph5'] = {
    "type": "single",
    "q": "王先生因小細胞肺癌（small cell lung cancer）使用cisplatin及etoposide，依序回答下列三題。Etoposide作用於那一個細胞週期？",
    "o": [
-    "G0",
-    "G1",
-    "G2",
+    "G₀",
+    "G₁",
+    "G₂",
     "整個細胞週期"
    ],
    "a": 2,

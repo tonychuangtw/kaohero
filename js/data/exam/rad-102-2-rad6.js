@@ -19,11 +19,11 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "有關目前常用的18F-FDG之製備敘述，何者錯誤？",
+   "q": "有關目前常用的¹⁸F-FDG之製備敘述，何者錯誤？",
    "o": [
     "屬於親電子取代 （electrophilic substitution） 反應",
-    "使用氧-18-水（18O-H2O）為靶物質進行照射產生18F離子",
-    "氟化反應前18F離子必須脫水",
+    "使用氧-18-水（¹⁸O-H₂O）為靶物質進行照射產生¹⁸F離子",
+    "氟化反應前¹⁸F離子必須脫水",
     "葡萄糖分子第2個碳鍵結的OH被F取代"
    ],
    "a": 0,
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列有關腦部灌注造影劑99mTc-ECD之敘述，何者正確？",
+   "q": "下列有關腦部灌注造影劑⁹⁹ᵐTc-ECD之敘述，何者正確？",
    "o": [
     "以d, d-ECD作為前驅物",
     "其中心結構Tc之配位數為4",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列何種18F-FDOPA的異構物才能作為造影劑？",
+   "q": "下列何種¹⁸F-FDOPA的異構物才能作為造影劑？",
    "o": [
     "d-form",
     "l-form",
@@ -77,10 +77,10 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "type": "single",
    "q": "下列何種核醫藥物，在腦部細胞中，有較明顯再分布現象（redistribution）？",
    "o": [
-    "123I-iodoamphetamine（IMP）",
-    "99mTc-hexamethylpropylene amine oxime（HMPAO）",
-    "99mTc-ethyl cysteinate dimer（ECD）",
-    "99mTc-diethylene triamine pentaacetic acid（DTPA）"
+    "¹²³I-iodoamphetamine（IMP）",
+    "⁹⁹ᵐTc-hexamethylpropylene amine oxime（HMPAO）",
+    "⁹⁹ᵐTc-ethyl cysteinate dimer（ECD）",
+    "⁹⁹ᵐTc-diethylene triamine pentaacetic acid（DTPA）"
    ],
    "a": 0,
    "exp": "✅ (A) ¹²³I-IMP 在早期反映腦灌流，延遲影像可見原先低攝取區部分回填，呈現再分布。\n❌ (B) HMPAO 進入腦細胞後轉為較親水的形式，分布相對固定。\n❌ (C) ECD 經細胞內酯酶水解後滯留，再分布不明顯。\n❌ (D) DTPA 通常無法穿過完整的血腦障壁，並非腦細胞灌流示蹤劑。\n📚 出處：腦灌流示蹤劑的細胞滯留與延遲再分布"
@@ -105,10 +105,10 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "type": "single",
    "q": "下列何種治療用放射藥物可以同步用於全身造影？",
    "o": [
-    "90Y-ibritumomab tiuxetan（Zevaline）",
-    "32P-chromic phosphate colloid",
-    "89Sr-SrCl2",
-    "153Sm-EDTMP"
+    "⁹⁰Y-ibritumomab tiuxetan（Zevaline）",
+    "³²P-chromic phosphate colloid",
+    "⁸⁹Sr-SrCl₂",
+    "¹⁵³Sm-EDTMP"
    ],
    "a": 3,
    "exp": "✅ (D) ¹⁵³Sm-EDTMP 以 β⁻ 粒子治療骨轉移疼痛，也放出約103 keV 的加馬光子，可用加馬攝影機觀察全身分布。\n❌ (A) ⁹⁰Y 主要放出 β⁻ 粒子，特殊造影須利用制動輻射或極少量正子訊號。\n❌ (B) ³²P 為純 β⁻ 放射核種，缺少適合常規全身造影的加馬光峰。\n❌ (C) ⁸⁹Sr 主要放出 β⁻ 粒子，可供直接造影的光子產率很低。\n📚 出處：治療核種的衰變特性與釤-153治療後造影"
@@ -133,10 +133,10 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "type": "single",
    "q": "下列何種放射性製劑可用於腎上腺皮質造影檢查？",
    "o": [
-    "131I-NP-59",
-    "123I-MIBG",
-    "99mTc-sestamibi",
-    "111In-octreotide"
+    "¹³¹I-NP-59",
+    "¹²³I-MIBG",
+    "⁹⁹ᵐTc-sestamibi",
+    "¹¹¹In-octreotide"
    ],
    "a": 0,
    "exp": "✅ (A) ¹³¹I-NP-59 是膽固醇類似物，可被製造類固醇激素的腎上腺皮質攝取。\n❌ (B) ¹²³I-MIBG 反映兒茶酚胺攝取與儲存，主要用於腎上腺髓質病灶。\n❌ (C) Sestamibi 的攝取與粒線體膜電位相關，無法專一反映皮質類固醇合成。\n❌ (D) ¹¹¹In-octreotide 顯示體抑素受體陽性的組織。\n📚 出處：腎上腺皮質膽固醇造影與髓質 MIBG 造影"
@@ -145,12 +145,12 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "以99mTc標幟紅血球，效率最高的方法是：",
+   "q": "以⁹⁹ᵐTc標幟紅血球，效率最高的方法是：",
    "o": [
-    "抽血經分離出紅血球與亞錫離子混合孵育（incubation），再與99mTcO4-孵育",
-    "直接注射焦磷酸錫劑（Sn-PYP），再注射適量99mTcO4-於體內",
-    "先注入體內焦磷酸錫劑（Sn-PYP），約20分鐘，再抽血與99mTcO4-混合",
-    "將亞錫離子與99mTcO4-混合20分鐘後，再注入體內"
+    "抽血經分離出紅血球與亞錫離子混合孵育（incubation），再與⁹⁹ᵐTcO₄⁻孵育",
+    "直接注射焦磷酸錫劑（Sn-PYP），再注射適量⁹⁹ᵐTcO₄⁻於體內",
+    "先注入體內焦磷酸錫劑（Sn-PYP），約20分鐘，再抽血與⁹⁹ᵐTcO₄⁻混合",
+    "將亞錫離子與⁹⁹ᵐTcO₄⁻混合20分鐘後，再注入體內"
    ],
    "a": 0,
    "exp": "✅ (A) 體外法可先讓亞錫離子進入紅血球，再控制過鎝酸根與紅血球的接觸，使鎝在細胞內還原並結合，標幟效率最高。\n❌ (B) 此為體內法，部分過鎝酸根會分布至其他組織。\n❌ (C) 此為改良體內法，效率通常介於體內法與完整體外法之間。\n❌ (D) 先在細胞外混合會使鎝提早被還原，降低其進入紅血球的能力。\n📚 出處：⁹⁹ᵐTc 紅血球的體內、改良體內與體外標幟法"
@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "q": "下列有關Schilling test之敘述，何者錯誤？",
    "o": [
     "用於惡性貧血診斷",
-    "使用57Co或58Co標幟cyanocobalamin",
+    "使用⁵⁷Co或⁵⁸Co標幟cyanocobalamin",
     "放射藥物以靜脈注射給藥",
     "須收集給藥後24小時內之尿樣"
    ],
@@ -191,7 +191,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
     "電子捕獲（electron capture）",
     "阿伐放射（α emission）",
     "內轉換（internal conversion）",
-    "貝他放射（β- emission）"
+    "貝他放射（β⁻ emission）"
    ],
    "a": 0,
    "exp": "✅ (A) 迴旋加速器常製得質子相對過多的核種。電子捕獲可將質子轉為中子，是所列選項中常見的衰變方式。\n❌ (B) α 衰變較常見於重核種。\n❌ (C) 內轉換使激發態原子核釋放能量，質子數與中子數均不變。\n❌ (D) β⁻ 衰變將中子轉為質子，常見於中子相對過多的核種。\n📚 出處：人工放射核種的核穩定性與衰變模式"
@@ -228,7 +228,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "關於核醫201Tl-TlCl心肌灌注斷層檢查偵測心肌存活的方法，下列何者錯誤？",
+   "q": "關於核醫²⁰¹Tl-TlCl心肌灌注斷層檢查偵測心肌存活的方法，下列何者錯誤？",
    "o": [
     "可逆性缺損（reversible defect）表示心肌存活",
     "非可逆性缺損（irreversible defect）表示心肌壞死",
@@ -244,10 +244,10 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "type": "single",
    "q": "下列心肌灌注斷層掃描，何種檢查僅需注射一次同位素？",
    "o": [
-    "13N-ammonia",
-    "82Rb-RbCl",
-    "201Tl-TlCl",
-    "99mTc-sestamibi"
+    "¹³N-ammonia",
+    "⁸²Rb-RbCl",
+    "²⁰¹Tl-TlCl",
+    "⁹⁹ᵐTc-sestamibi"
    ],
    "a": 2,
    "exp": "✅ (C) 壓力時注射 ²⁰¹Tl 後可先拍壓力影像，再利用數小時後的再分布拍攝延遲影像，一次注射即可完成此流程。\n❌ (A) ¹³N-ammonia 半衰期約10分鐘，休息與壓力灌流通常分別注射。\n❌ (B) ⁸²Rb 半衰期約75秒，兩階段須各自給藥。\n❌ (D) ⁹⁹ᵐTc-sestamibi 的心肌再分布很少，兩種血流狀態需分別標記。\n📚 出處：心肌灌流的單次注射再分布法與雙次注射法"
@@ -258,10 +258,10 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "type": "single",
    "q": "下列心肌灌注斷層檢查，以何種同位素檢查對病人接受輻射劑量最高？",
    "o": [
-    "13N-ammonia",
-    "82Rb-RbCl",
-    "201Tl-TlCl",
-    "99mTc-sestamibi"
+    "¹³N-ammonia",
+    "⁸²Rb-RbCl",
+    "²⁰¹Tl-TlCl",
+    "⁹⁹ᵐTc-sestamibi"
    ],
    "a": 2,
    "exp": "✅ (C) 以常規心肌灌流流程比較，²⁰¹Tl 的物理半衰期約73小時，每單位注射活度造成的有效劑量較高，典型檢查劑量居四者之首。\n❌ (A) ¹³N 的半衰期約10分鐘，體內活度很快衰減。\n❌ (B) ⁸²Rb 半衰期約75秒，即使注射活度較大，照射時間仍很短。\n❌ (D) ⁹⁹ᵐTc 半衰期約6小時，常規 sestamibi 流程的有效劑量通常低於鉈-201。\n📚 出處：心肌灌流放射藥物的有效劑量比較"
@@ -272,10 +272,10 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "type": "single",
    "q": "何種放射藥劑所獲得的神經影像，係屬於突觸後神經（post-synaptic）評估？",
    "o": [
-    "99mTc-DTPA",
-    "123I-IBZM",
-    "99mTc-TRODAT-1",
-    "123I-ADAM"
+    "⁹⁹ᵐTc-DTPA",
+    "¹²³I-IBZM",
+    "⁹⁹ᵐTc-TRODAT-1",
+    "¹²³I-ADAM"
    ],
    "a": 1,
    "exp": "✅ (B) ¹²³I-IBZM 與紋狀體多巴胺 D₂ 類受體結合，可評估突觸後受體的可用性。\n❌ (A) DTPA 屬細胞外液示蹤劑，沒有多巴胺受體專一性。\n❌ (C) TRODAT-1 結合多巴胺轉運體，反映突觸前神經末梢功能。\n❌ (D) ADAM 結合血清素轉運體，主要評估突觸前血清素神經末梢。\n📚 出處：神經受體造影與突觸前轉運體造影"
@@ -298,12 +298,12 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "以99mTc-sestamibi（MIBI）進行靜態／運動施壓（rest ∕ stress）心肌造影，須分別注射MIBI之原因為何？",
+   "q": "以⁹⁹ᵐTc-sestamibi（MIBI）進行靜態／運動施壓（rest ∕ stress）心肌造影，須分別注射MIBI之原因為何？",
    "o": [
-    "99mTc-MIBI藥物製備後須立即使用",
+    "⁹⁹ᵐTc-MIBI藥物製備後須立即使用",
     "MIBI可快速由心肌中沖洗掉",
     "MIBI在心肌中不會再分布",
-    "99mTc半衰期相對201Tl而言太短"
+    "⁹⁹ᵐTc半衰期相對²⁰¹Tl而言太短"
    ],
    "a": 2,
    "exp": "✅ (C) MIBI 進入心肌後滯留於粒線體，臨床造影時段內再分布很少。要記錄休息與壓力兩種灌流狀態，須在各狀態分別注射。\n❌ (A) 製劑的可使用期限與是否需要分別記錄兩種血流狀態無關。\n❌ (B) MIBI 在心肌滯留夠久，可於注射後再取像。\n❌ (D) 核種半衰期影響排程，但兩次注射的主因是藥物缺乏明顯再分布。\n📚 出處：⁹⁹ᵐTc-sestamibi 的心肌滯留與休息／壓力造影"
@@ -342,10 +342,10 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "type": "single",
    "q": "下列何者是PET的心臟代謝製劑？",
    "o": [
-    "13N-NH3",
-    "82Rb-RbCl",
-    "15O-H2O",
-    "18F-FDG"
+    "¹³N-NH₃",
+    "⁸²Rb-RbCl",
+    "¹⁵O-H₂O",
+    "¹⁸F-FDG"
    ],
    "a": 3,
    "exp": "✅ (D) ¹⁸F-FDG 是葡萄糖類似物，可顯示心肌葡萄糖利用。灌流降低但 FDG 攝取保留，是存活心肌的典型表現。\n❌ (A) ¹³N-NH₃ 雖會在細胞內代謝，臨床心臟 PET 主要用它測量心肌灌流。\n❌ (B) ⁸²Rb 是鉀離子類似物，心肌攝取主要用於評估灌流。\n❌ (C) ¹⁵O-H₂O 可自由擴散，常用於定量心肌血流。\n📚 出處：心臟 PET 的灌流與葡萄糖代謝示蹤劑"
@@ -354,9 +354,9 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列有關進行18F-FDG PET腫瘤掃描時的敘述，何者錯誤？",
+   "q": "下列有關進行¹⁸F-FDG PET腫瘤掃描時的敘述，何者錯誤？",
    "o": [
-    "18F-FDG注射前必須先測量血糖濃度",
+    "¹⁸F-FDG注射前必須先測量血糖濃度",
     "若受檢者有使用乙型阻斷劑（beta blockers），則須先停用24小時",
     "須測量受檢者體重",
     "在進行攝影前，要請受檢者去解尿"
@@ -368,7 +368,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "以下有關於銦-111體抑素胜肽（111In-octreotide）掃描的敘述，何者正確？",
+   "q": "以下有關於銦-111體抑素胜肽（¹¹¹In-octreotide）掃描的敘述，何者正確？",
    "o": [
     "檢查前病人需禁水",
     "一般在核醫藥物注射二十分鐘後，開始攝影",
@@ -382,12 +382,12 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "有關67Ga的核反應產生方式，下列何者正確？",
+   "q": "有關⁶⁷Ga的核反應產生方式，下列何者正確？",
    "o": [
-    "67Zn(d, n)67Ga",
-    "68Zn(p, 2n)67Ga",
-    "67Zn(d, 2n)67Ga",
-    "68Zn(d, 2n)67Ga"
+    "⁶⁷Zn(d, n)⁶⁷Ga",
+    "⁶⁸Zn(p, 2n)⁶⁷Ga",
+    "⁶⁷Zn(d, 2n)⁶⁷Ga",
+    "⁶⁸Zn(d, 2n)⁶⁷Ga"
    ],
    "a": 1
   },
@@ -397,10 +397,10 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "type": "single",
    "q": "最常被用來標幟紅血球測定紅血球容積（red blood cell volume）的放射性同位素為何？",
    "o": [
-    "67Ga",
-    "51Cr",
+    "⁶⁷Ga",
+    "⁵¹Cr",
     "11C",
-    "201Tl"
+    "²⁰¹Tl"
    ],
    "a": 1,
    "exp": "✅ (B) ⁵¹Cr 標幟紅血球後回注，待其在血管內混合，再以已知注入活度除以單位紅血球容積的活度，即可求得紅血球總容積。\n❌ (A) ⁶⁷Ga 常用於發炎或腫瘤造影，無法穩定標記循環紅血球。\n❌ (C) ¹¹C 半衰期約20分鐘，並非常規紅血球容積測定的標記核種。\n❌ (D) ²⁰¹Tl 是鉀離子類似物，主要用於心肌灌流評估。\n📚 出處：鉻-51紅血球標幟與指示劑稀釋法"
@@ -409,7 +409,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列何種準直儀最不適合用在99mTc-MDP骨骼造影？",
+   "q": "下列何種準直儀最不適合用在⁹⁹ᵐTc-MDP骨骼造影？",
    "o": [
     "high-resolution collimator",
     "high-sensitivity collimator",
@@ -439,10 +439,10 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "type": "single",
    "q": "下列何種骨骼造影藥劑造影時的訊雜比（S/N ratio）最佳？",
    "o": [
-    "87mSr",
-    "99mTc-pyrophosphate",
-    "99mTc-polyphosphate",
-    "99mTc-hydroxymethylene diphosphonate"
+    "⁸⁷ᵐSr",
+    "⁹⁹ᵐTc-pyrophosphate",
+    "⁹⁹ᵐTc-polyphosphate",
+    "⁹⁹ᵐTc-hydroxymethylene diphosphonate"
    ],
    "a": 3,
    "exp": "✅ (D) ⁹⁹ᵐTc-HDP 對骨礦物親和力高，未結合部分又能迅速清除，因此骨骼訊號強、軟組織背景低。\n❌ (A) ⁸⁷ᵐSr 的光子能量較高，不利於以常規加馬攝影機取得精細骨影像。\n❌ (B) 焦磷酸鹽的軟組織背景通常高於二膦酸鹽，骨骼對比較差。\n❌ (C) 多磷酸鹽的體內穩定性及骨對軟組織對比不如 HDP。\n📚 出處：骨骼造影藥物的骨攝取、血液清除與影像對比"
@@ -465,7 +465,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列那個器官在正常的99mTc-MDP骨掃描不應該出現？",
+   "q": "下列那個器官在正常的⁹⁹ᵐTc-MDP骨掃描不應該出現？",
    "o": [
     "肝臟",
     "腎臟",
@@ -521,7 +521,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "有關99mTc-過鎝酸鹽甲狀腺掃描於甲狀腺癌患者檢查，下列何者正確？",
+   "q": "有關⁹⁹ᵐTc-過鎝酸鹽甲狀腺掃描於甲狀腺癌患者檢查，下列何者正確？",
    "o": [
     "常用於甲狀腺癌轉移病灶之偵測",
     "可用於甲狀腺癌手術後殘餘甲狀腺組織之檢測",
@@ -549,7 +549,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "進行99mTc-DTPA評估腎絲球功能造影前，受檢者應作下列何種準備？",
+   "q": "進行⁹⁹ᵐTc-DTPA評估腎絲球功能造影前，受檢者應作下列何種準備？",
    "o": [
     "造影前30～60分鐘應補充水分",
     "應隔夜禁食至少6小時",
@@ -579,10 +579,10 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "type": "single",
    "q": "下列核醫腎臟造影製劑中，何者最適於測量患者之腎絲球過濾率（GFR）？",
    "o": [
-    "99mTc-DTPA",
-    "99mTc-MAG3",
-    "99mTc-DMSA",
-    "131I-OIH"
+    "⁹⁹ᵐTc-DTPA",
+    "⁹⁹ᵐTc-MAG3",
+    "⁹⁹ᵐTc-DMSA",
+    "¹³¹I-OIH"
    ],
    "a": 0,
    "exp": "✅ (A) ⁹⁹ᵐTc-DTPA 主要經腎絲球過濾，幾乎沒有腎小管分泌或再吸收，因此其清除率可估算 GFR。\n❌ (B) MAG3 主要由近端腎小管分泌，反映腎小管清除功能。\n❌ (C) DMSA 滯留於腎皮質，適合評估皮質缺損與分腎功能。\n❌ (D) OIH 主要經腎小管分泌，常用於估算有效腎血漿流量。\n📚 出處：腎臟示蹤劑的腎絲球過濾、腎小管分泌與皮質滯留"
@@ -591,12 +591,12 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "進行133Xe肺通氣掃描（ventilation scan）時，下列敘述何者錯誤？",
+   "q": "進行¹³³Xe肺通氣掃描（ventilation scan）時，下列敘述何者錯誤？",
    "o": [
     "採用前位 （anterior view）攝影為主",
     "受檢者須配戴呼吸面罩（respiratory mask）",
-    "在注入133Xe的同時，受檢者須進行深呼吸",
-    "掃描結束前，必須先清除受檢者肺內的133Xe"
+    "在注入¹³³Xe的同時，受檢者須進行深呼吸",
+    "掃描結束前，必須先清除受檢者肺內的¹³³Xe"
    ],
    "a": 0,
    "exp": "✅ (A) 傳統 ¹³³Xe 通氣掃描以後位取像為主，因較多肺組織位於胸腔後方，單一視野可涵蓋較多肺實質。\n❌ (B) 可用密合面罩連接呼吸迴路，以控制吸入及回收呼出氣體。\n❌ (C) 單次吸氣相配合深吸含氙氣體，以顯示初次通氣分布。\n❌ (D) 結束前改吸不含氙的氣體並記錄洗出，可觀察肺內氣體滯留。\n📚 出處：氙-133肺通氣掃描的取像方向與洗出相"
@@ -605,11 +605,11 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "進行133Xe肺通氣掃描（ventilation scan）時，活性碳濾器（charcoal filter）裝置的主要目的？",
+   "q": "進行¹³³Xe肺通氣掃描（ventilation scan）時，活性碳濾器（charcoal filter）裝置的主要目的？",
    "o": [
     "吸附受檢者呼出的二氧化碳",
     "吸附受檢者呼出的水氣，以保持乾燥",
-    "吸附133Xe",
+    "吸附¹³³Xe",
     "提供足夠的氧氣"
    ],
    "a": 2,
@@ -619,7 +619,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "進行133Xe肺通氣掃描（ventilation scan）時，例行的攝影步驟與施行順序為何？",
+   "q": "進行¹³³Xe肺通氣掃描（ventilation scan）時，例行的攝影步驟與施行順序為何？",
    "o": [
     "單一次深吸氣（single deep breath）、連續吸進 （wash-in）、再連續呼出（washout）",
     "連續吸進、單一次深吸氣、連續呼出",
@@ -633,7 +633,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "使用99mTc-DTPA氣霧化成小懸浮粒子（aerosol particles）進行肺通氣掃描時，例行應使用多大的氣體流量和吸入時間？",
+   "q": "使用⁹⁹ᵐTc-DTPA氣霧化成小懸浮粒子（aerosol particles）進行肺通氣掃描時，例行應使用多大的氣體流量和吸入時間？",
    "o": [
     "氣體流量 9～10 L/min，吸入約3～5分鐘",
     "氣體流量 3～4 L/min，吸入約8～10分鐘",
@@ -647,12 +647,12 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "執行99mTc-MAA肺灌注掃描（perfusion scan），下列敘述何者錯誤？",
+   "q": "執行⁹⁹ᵐTc-MAA肺灌注掃描（perfusion scan），下列敘述何者錯誤？",
    "o": [
-    "使用三向式注射閥（3-way stop cock），避免血液進入針筒與99mTc-MAA混合",
-    "靜脈注射1～4 mCi的99mTc-MAA中，含有20～70萬個MAA粒子",
-    "靜脈注射99mTc-MAA同時收錄後位（posterior view）的連續動態攝影",
-    "靜脈注射99mTc-MAA時應仰躺，以減少上下肺葉的分佈差異"
+    "使用三向式注射閥（3-way stop cock），避免血液進入針筒與⁹⁹ᵐTc-MAA混合",
+    "靜脈注射1～4 mCi的⁹⁹ᵐTc-MAA中，含有20～70萬個MAA粒子",
+    "靜脈注射⁹⁹ᵐTc-MAA同時收錄後位（posterior view）的連續動態攝影",
+    "靜脈注射⁹⁹ᵐTc-MAA時應仰躺，以減少上下肺葉的分佈差異"
    ],
    "a": 2,
    "exp": "✅ (C) MAA 粒子依肺血流分布後暫留於肺微血管，例行檢查在注射後取得多角度靜態影像或 SPECT，無須在注射時連續拍攝後位影像。\n❌ (A) 避免血液回流至針筒，可防止粒子聚集造成局部熱點。\n❌ (B) 一般成人使用約20～70萬個粒子，特殊病況則須減量。\n❌ (D) 仰臥注射可減少重力造成的肺尖與肺底灌流差異。\n📚 出處：⁹⁹ᵐTc-MAA 肺灌流攝影的粒子數與給藥。[SNMMI 肺通氣灌流攝影規範](https://captions.snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2026/Ventilation-Perfusion%20Pulmonary%20Scintigraphy%20%28Online%20format%29%20FINAL.pdf)"
@@ -680,8 +680,8 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "o": [
     "靜脈注射造影製劑並放置膀胱導管",
     "放置膀胱導管以注入鋇劑造影與靜脈注射利尿劑",
-    "靜脈注射99mTc-DTPA與利尿劑",
-    "放置膀胱導管並注入99mTc-DTPA與生理食鹽水"
+    "靜脈注射⁹⁹ᵐTc-DTPA與利尿劑",
+    "放置膀胱導管並注入⁹⁹ᵐTc-DTPA與生理食鹽水"
    ],
    "a": 3,
    "exp": "✅ (D) 直接法經導尿管將示蹤劑與生理食鹽水灌入膀胱，在充盈與解尿過程觀察是否逆流至輸尿管或腎盂。\n❌ (A) 只經靜脈注射，示蹤劑須先經腎臟排泄，屬間接法的途徑。\n❌ (B) 鋇劑無法提供核醫攝影所需的放射性訊號，檢查也無須例行注射利尿劑。\n❌ (C) 靜脈給予 DTPA 與利尿劑主要用於利尿腎圖。\n📚 出處：直接與間接核醫膀胱造影的示蹤劑給予途徑"
@@ -703,7 +703,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "以99mTc-sulfur colloid或99mTc-RBCs評估消化道出血，何者不是99mTc-RBCs的優點？",
+   "q": "以⁹⁹ᵐTc-sulfur colloid或⁹⁹ᵐTc-RBCs評估消化道出血，何者不是⁹⁹ᵐTc-RBCs的優點？",
    "o": [
     "體內的半衰期較長，可持續重複攝影達注射藥物後36小時之久",
     "背景活性較低、影像對比度較佳",
@@ -717,7 +717,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "下列有關18F-FDG正子造影前，病患注意事項何者錯誤？",
+   "q": "下列有關¹⁸F-FDG正子造影前，病患注意事項何者錯誤？",
    "o": [
     "檢查前需禁食4～6小時",
     "檢查前需禁飲水4～6小時",
@@ -730,11 +730,11 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列有關比較68Ge和CT進行衰減校正（attenuation correction）的敘述，何者正確？",
+   "q": "下列有關比較⁶⁸Ge和CT進行衰減校正（attenuation correction）的敘述，何者正確？",
    "o": [
-    "使用68Ge進行衰減校正可獲得較高解析度的影像",
+    "使用⁶⁸Ge進行衰減校正可獲得較高解析度的影像",
     "使用CT進行衰減校正需花費較長的掃描時間",
-    "使用68Ge進行衰減校正會使病人接受較高的輻射劑量",
+    "使用⁶⁸Ge進行衰減校正會使病人接受較高的輻射劑量",
     "使用CT進行衰減校正所獲得的衰減係數須進行能量轉換"
    ],
    "a": 3,
@@ -758,7 +758,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "使用雙偵測頭的加馬攝影機進行20～30分鐘99mTc腦部掃描時，每3°取像一次，共360°的SPECT造影，其每張投射影像造影時間一般宜設定為多久？",
+   "q": "使用雙偵測頭的加馬攝影機進行20～30分鐘⁹⁹ᵐTc腦部掃描時，每3°取像一次，共360°的SPECT造影，其每張投射影像造影時間一般宜設定為多久？",
    "o": [
     "5～10秒",
     "20～30秒",
@@ -772,7 +772,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "進行99mTc標幟亞氨二醋酸（IDA）肝膽造影前病患準備工作不包括：",
+   "q": "進行⁹⁹ᵐTc標幟亞氨二醋酸（IDA）肝膽造影前病患準備工作不包括：",
    "o": [
     "儘量避免於受檢前接受大腸鋇劑檢查",
     "檢查前不宜使用morphine或demerol",
@@ -884,12 +884,12 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "對於非何杰金氏淋巴瘤（non-Hodgkin’s lymphoma）於進行90Y-ibritumomab tiuxetan（Zevalin）治療前常以下列那一核種替換90Y以標幟該抗體進行影像評估？",
+   "q": "對於非何杰金氏淋巴瘤（non-Hodgkin’s lymphoma）於進行⁹⁰Y-ibritumomab tiuxetan（Zevalin）治療前常以下列那一核種替換⁹⁰Y以標幟該抗體進行影像評估？",
    "o": [
-    "111In",
+    "¹¹¹In",
     "131I",
-    "67Ga",
-    "201Tl"
+    "⁶⁷Ga",
+    "²⁰¹Tl"
    ],
    "a": 0,
    "exp": "✅ (A) 傳統 Zevalin 流程以 ¹¹¹In 標幟同一抗 CD20 抗體，利用其加馬光子觀察生物分布，再以 ⁹⁰Y 標幟抗體治療。\n❌ (B) ¹³¹I 可用於其他放射免疫治療製劑，並非此配對的造影核種。\n❌ (C) ⁶⁷Ga-citrate 曾用於淋巴瘤造影，但該檢查不顯示此抗體的分布。\n❌ (D) ²⁰¹Tl 是鉀離子類似物，並非此抗體的配對標記。\n📚 出處：抗 CD20 放射免疫治療的銦-111／釔-90造影治療配對"
@@ -898,7 +898,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是131I治療甲狀腺功能亢進（hyperthyroidism）後最常發生的後果？",
+   "q": "下列何者是¹³¹I治療甲狀腺功能亢進（hyperthyroidism）後最常發生的後果？",
    "o": [
     "貧血",
     "白血病",
@@ -912,12 +912,12 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列有關以131I治療甲狀腺功能亢進（hyperthyroidism）的敘述，何者正確？",
+   "q": "下列有關以¹³¹I治療甲狀腺功能亢進（hyperthyroidism）的敘述，何者正確？",
    "o": [
-    "懷孕婦女適宜進行131I治療",
-    "一般以靜脈注射131I的方式給藥",
+    "懷孕婦女適宜進行¹³¹I治療",
+    "一般以靜脈注射¹³¹I的方式給藥",
     "一般而言，病患不需住院治療",
-    "一般給予的131I劑量範圍約在3.7～7.4 GBq （100～200 mCi ）之間"
+    "一般給予的¹³¹I劑量範圍約在3.7～7.4 GBq （100～200 mCi）之間"
    ],
    "a": 2,
    "exp": "✅ (C) 甲亢治療所需活度通常較低，符合輻射防護與返家條件者，多可接受門診治療。\n❌ (A) 放射碘可通過胎盤並照射胎兒，懷孕是治療禁忌。\n❌ (B) 常規以口服碘化鈉膠囊或溶液給藥。\n❌ (D) 100～200 mCi 屬較高活度，較常見於特定甲狀腺癌治療情境，遠高於一般甲亢用量。\n📚 出處：良性甲狀腺疾病的放射碘給藥途徑、禁忌與門診治療"
@@ -926,12 +926,12 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列放射製劑中，何者不是純β-發射體（pure β- emitter）？",
+   "q": "下列放射製劑中，何者不是純β⁻發射體（pure β⁻ emitter）？",
    "o": [
-    "32P-phosphate",
-    "89Sr-SrCl2",
-    "90Y-DTPA",
-    "188Re(Sn)-HEDP"
+    "³²P-phosphate",
+    "⁸⁹Sr-SrCl₂",
+    "⁹⁰Y-DTPA",
+    "¹⁸⁸Re(Sn)-HEDP"
    ],
    "a": 2,
    "alt": [
@@ -942,7 +942,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下列有關131I治療甲狀腺癌之敘述，何者錯誤？",
+   "q": "下列有關¹³¹I治療甲狀腺癌之敘述，何者錯誤？",
    "o": [
     "可見短暫性骨髓抑制，但程度多較輕微",
     "少數病人有噁心、嘔吐、口乾、腹瀉等併發症",
@@ -956,7 +956,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "以活度大於10 μCi的密封性核種226Ra或活度200 μCi的137Cs對劑量校正器（dose calibrator）進行檢測，藉以判斷劑量校正器是否故障，此稱為：",
+   "q": "以活度大於10 μCi的密封性核種²²⁶Ra或活度200 μCi的¹³⁷Cs對劑量校正器（dose calibrator）進行檢測，藉以判斷劑量校正器是否故障，此稱為：",
    "o": [
     "恆定性（constancy）測試",
     "準確性（accuracy）測試",
@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "o": [
     "0.58",
     "0.058",
-    "5.8×10-6",
+    "5.8×10⁻⁶",
     "5.8"
    ],
    "a": 2,

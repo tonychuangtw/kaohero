@@ -22,7 +22,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph1'] = {
    "q": "下列關於藥物的吸收或代謝之敘述，何者正確？",
    "o": [
     "酸性藥物較鹼性藥物不易在胃部吸收",
-    "酸性藥物中毒時可以使用NH4Cl",
+    "酸性藥物中毒時可以使用NH₄Cl",
     "鹼性藥物的酸解離常數（acid dissociation constant）小於酸性藥物",
     "脂溶性藥物較水溶性藥物易由乳汁分泌"
    ],
@@ -260,7 +260,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph1'] = {
    "q": "腎自泌素（renal autacoids）為腎臟內細胞局部釋放之內生性活性成分，具有調節腎功能，也能影響利尿劑之作用。下列何者非上述腎自泌素？",
    "o": [
     "adenosine",
-    "PGE2",
+    "PGE₂",
     "urodilatin",
     "renin"
    ],
@@ -287,7 +287,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph1'] = {
    "type": "single",
    "q": "Abciximab可用於治療及預防不穩定型心絞痛發生，並可有效減少非致死性心肌梗塞後病人的死亡率，其作用機制為何？",
    "o": [
-    "ADP P2Y12 receptor blocker",
+    "ADP P2Y₁₂ receptor blocker",
     "antibody against factor Xa",
     "glycoprotein IIb/IIIa receptor blocker",
     "thrombin inhibitor"
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph1'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Angiotensin II receptor（AT1 receptor）inhibitors的降血壓機制，不包括下列何者？",
+   "q": "Angiotensin II receptor（AT₁ receptor）inhibitors的降血壓機制，不包括下列何者？",
    "o": [
     "抑制bradykinin代謝",
     "減少前負荷（preload）",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列那一項抗精神病類藥物（antipsychotics）具備較高度多巴胺D2受體親和力？",
+   "q": "下列那一項抗精神病類藥物（antipsychotics）具備較高度多巴胺D₂受體親和力？",
    "o": [
     "thiothixene",
     "clozapine",
@@ -694,10 +694,10 @@ window.APP_EXAM_PAPERS['pha-112-1-ph1'] = {
    "type": "single",
    "q": "下列有關benzodiazepine類抗癲癇藥（基本結構如下圖）的構效關係，何者錯誤？",
    "o": [
-    "R1為H時，不具活性，若以短鏈烷基取代，則活性增加",
-    "R7導入拉電子基團則活性更佳",
+    "R₁為H時，不具活性，若以短鏈烷基取代，則活性增加",
+    "R₇導入拉電子基團則活性更佳",
     "通常第4、5位具imine鍵結",
-    "R2' 導入鹵素，可增強鎮靜作用"
+    "R₂' 導入鹵素，可增強鎮靜作用"
    ],
    "a": 0,
    "exp": "✅ (A) 敘述錯誤：第一位為氫時仍具活性，nordazepam 與 oxazepam 都是這種未取代的型式且是臨床使用的活性藥物；短鏈烷基取代只是改變藥動性質而非活性的先決條件。\n❌ (B) 正確：第七位導入氯或硝基等拉電子基可明顯增強活性。\n❌ (C) 正確：第四、五位之間的碳氮雙鍵是此類骨架的共同特徵。\n❌ (D) 正確：在鄰位苯環引入鹵素可增強中樞抑制作用。\n📚 出處：苯二氮平類的構效關係，藥物化學。",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列何種中樞降血壓藥，可選擇地結合I1受體，但對α2受體親合力低？",
+   "q": "下列何種中樞降血壓藥，可選擇地結合I₁受體，但對α₂受體親合力低？",
    "o": [
     "clonidine",
     "rilmenidine",
@@ -933,8 +933,8 @@ window.APP_EXAM_PAPERS['pha-112-1-ph1'] = {
    "o": [
     "monoiodo-L-tyrosine（MIT）",
     "diiodo-L-tyrosine（DIT）",
-    "L-triiodothyronine（T3）",
-    "L-thyroxine（T4）"
+    "L-triiodothyronine（T₃）",
+    "L-thyroxine（T₄）"
    ],
    "a": 3,
    "exp": "✅ (D) 甲狀腺分泌的荷爾蒙中約有九成是四碘甲狀腺素，三碘甲狀腺素只占少數，其餘大部分的三碘型是在周邊組織由四碘型脫碘轉換而來。\n❌ (A) 單碘酪胺酸是合成過程中的中間物，不會分泌到血中。\n❌ (B) 雙碘酪胺酸同樣是偶合前的中間物。\n❌ (C) 三碘甲狀腺素雖活性較強，但直接由甲狀腺分泌的量遠少於四碘型。\n📚 出處：甲狀腺荷爾蒙的生合成與分泌，藥物化學。"

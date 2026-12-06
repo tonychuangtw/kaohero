@@ -608,7 +608,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph4'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "張先生有心血管疾病，長期服用下列藥品。最近3個月容易疲倦且體重增加，檢查發現T3、T4與TSH異常。若為藥品不良反應，最可能是何項藥品所造成？",
+   "q": "張先生有心血管疾病，長期服用下列藥品。最近3個月容易疲倦且體重增加，檢查發現T₃、T₄與TSH異常。若為藥品不良反應，最可能是何項藥品所造成？",
    "o": [
     "valsartan 80 mg QD",
     "felodipine 5 mg QD",
@@ -692,7 +692,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph4'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "有關SABAs（short-acting β2 agonists）的用藥指導，下列何者最不適當？",
+   "q": "有關SABAs（short-acting β₂ agonists）的用藥指導，下列何者最不適當？",
    "o": [
     "除了教導吸入劑的使用方式外，也須進行氣喘的介紹",
     "SABAs只能做為reliever inhaler，不建議用於預防exercise-induced asthma",
@@ -711,7 +711,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph4'] = {
     "服用口服避孕藥且年齡>35歲的婦女",
     "HDL過低",
     "血壓過低",
-    "正在服用PPIs或H2 blockers"
+    "正在服用PPIs或H₂ blockers"
    ],
    "a": 2,
    "exp": "✅ (C) 血壓過低與吸菸沒有因果關係；吸菸造成的是血管收縮與血壓「上升」，因此低血壓不構成勸戒的切入點。\n❌ (A) 35 歲以上又吸菸的口服避孕藥使用者，血栓與心肌梗塞風險大幅升高，是最需要勸戒的族群。\n❌ (B) 吸菸會降低高密度脂蛋白，戒菸可使其回升，是很好的衛教切入點。\n❌ (D) 吸菸會延緩潰瘍癒合並增加復發，正在治療消化性潰瘍時是勸戒的好時機。\n📚 出處：戒菸衛教的時機，臨床藥學。"
@@ -748,7 +748,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph4'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "方小姐35歲，有橋本氏甲狀腺炎（Hashimoto’s thyroiditis），TT4 5.7 μg/dL（正常值 4.8～10.4），FT4 0.7 ng/dL（正常值 0.8～1.4），5個多月前醫師處方L-thyroxine 0.1 mg QD。目前懷孕8週，則其L-thyroxine每日劑量初步調整為多少mg最適當？",
+   "q": "方小姐35歲，有橋本氏甲狀腺炎（Hashimoto’s thyroiditis），TT₄ 5.7 μg/dL（正常值 4.8～10.4），FT₄ 0.7 ng/dL（正常值 0.8～1.4），5個多月前醫師處方L-thyroxine 0.1 mg QD。目前懷孕8週，則其L-thyroxine每日劑量初步調整為多少mg最適當？",
    "o": [
     "0.05",
     "0.1",

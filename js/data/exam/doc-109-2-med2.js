@@ -848,7 +848,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "q": "下列何種藥物比較不適合在高血鈣時使用？",
    "o": [
     "pamidronate",
-    "vitamin D3",
+    "vitamin D₃",
     "calcitonin",
     "prednisolone"
    ],
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Glucocorticoids可抑制發炎物質的合成，且具有誘發抗發炎蛋白的作用，而該抗發炎蛋白具有抑制 phospholipase A2的作用，此抗發炎蛋白是：",
+   "q": "Glucocorticoids可抑制發炎物質的合成，且具有誘發抗發炎蛋白的作用，而該抗發炎蛋白具有抑制 phospholipase A₂的作用，此抗發炎蛋白是：",
    "o": [
     "trypsin",
     "leptin",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "當病人罹患發作性睡病（narcolepsy）時，使用下列何種藥物可以減低其睡意，而該藥物是一種inverse H3 agonist？",
+   "q": "當病人罹患發作性睡病（narcolepsy）時，使用下列何種藥物可以減低其睡意，而該藥物是一種inverse H₃ agonist？",
    "o": [
     "triprolidine",
     "tiotidine",
@@ -1017,8 +1017,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "o": [
     "活化GABAB受體",
     "抑制GABAB受體",
-    "活化α2-腎上腺素受體",
-    "抑制α2-腎上腺素受體"
+    "活化α₂-腎上腺素受體",
+    "抑制α₂-腎上腺素受體"
    ],
    "a": 0,
    "exp": "✅ (A) Baclofen 是 GABA-B 受體的致效劑，作用在脊髓的突觸前與突觸後，經由 Gi 蛋白減少鈣流入、增加鉀外流，抑制單突觸與多突觸反射而降低痙攣。\n❌ (B) 抑制 GABA-B 受體只會增加興奮性，方向相反。\n❌ (C) 活化 α2 受體的中樞肌肉鬆弛劑是 tizanidine，不是 baclofen。\n❌ (D) 抑制 α2 受體不是任何肌肉鬆弛劑的機轉。\n📚 出處：Katzung's Basic and Clinical Pharmacology, 15th ed., Ch.27 Skeletal Muscle Relaxants；Braddom's Physical Medicine and Rehabilitation, 6th ed., Spasticity。"

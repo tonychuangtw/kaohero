@@ -610,7 +610,7 @@ window.APP_EXAM_PAPERS['ot-107-2-ot1'] = {
    "type": "single",
    "q": "下列有關腎臟排泄氫離子的敍述，何者正確？",
    "o": [
-    "NH3在腎小管內可結合氫離子，因此增加氫離子的排泄",
+    "NH₃在腎小管內可結合氫離子，因此增加氫離子的排泄",
     "碳酸酐酵素（carbonic anhydrase）可減少氫離子的排除",
     "遠曲小管分泌氫離子是一種次級主動運輸（secondary active transport）",
     "腎小管中pH值可低至1.0"
@@ -1014,7 +1014,7 @@ window.APP_EXAM_PAPERS['ot-107-2-ot1'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "胃被切除後，維生素B12（vitamin B12）吸收大幅下降是因為缺乏下列何者所致？",
+   "q": "胃被切除後，維生素B₁₂（vitamin B₁₂）吸收大幅下降是因為缺乏下列何者所致？",
    "o": [
     "胃酸（gastric acid）",
     "內在因子（intrinsic factor）",
@@ -1072,7 +1072,7 @@ window.APP_EXAM_PAPERS['ot-107-2-ot1'] = {
    "type": "single",
    "q": "住在高海拔處一段期間後，血紅素之氧解離曲線（oxygen-hemoglobin dissociation curve）向右移動的原因可能是：",
    "o": [
-    "H+濃度降低",
+    "H⁺濃度降低",
     "2,3-diphosphoglycerate濃度增加",
     "血紅素分子部分解離",
     "溫度下降"
@@ -1100,8 +1100,8 @@ window.APP_EXAM_PAPERS['ot-107-2-ot1'] = {
    "type": "single",
    "q": "下列何者可經由腎小管細胞分泌入腎小管中？",
    "o": [
-    "碳酸氫根（HCO3-）",
-    "磷酸一氫（HPO42-）",
+    "碳酸氫根（HCO₃⁻）",
+    "磷酸一氫（HPO₄²⁻）",
     "氯離子",
     "氨"
    ],

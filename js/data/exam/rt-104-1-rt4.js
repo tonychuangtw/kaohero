@@ -199,7 +199,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Pressure trigger呼吸器最常設定之壓力為多少cm H2O？",
+   "q": "Pressure trigger呼吸器最常設定之壓力為多少cm H₂O？",
    "o": [
     "-3～-5",
     "-1～-3",
@@ -325,7 +325,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "經皮二氧化碳分壓測量儀的電極（transcutaneous PCO2 electrode）檢測時，必須加溫至多少℃較適合?",
+   "q": "經皮二氧化碳分壓測量儀的電極（transcutaneous PCO₂ electrode）檢測時，必須加溫至多少℃較適合?",
    "o": [
     "34~37",
     "38~41",
@@ -369,10 +369,10 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "type": "single",
    "q": "ARDS病人使用呼吸器時，PEEP最好設在：",
    "o": [
-    "下轉折點（lower inflection point）以下2 cm H2O",
-    "下轉折點（lower inflection point）以上2 cm H2O",
-    "上轉折點（upper inflection point）以下2 cm H2O",
-    "上轉折點（upper inflection point）以上2 cm H2O"
+    "下轉折點（lower inflection point）以下2 cm H₂O",
+    "下轉折點（lower inflection point）以上2 cm H₂O",
+    "上轉折點（upper inflection point）以下2 cm H₂O",
+    "上轉折點（upper inflection point）以上2 cm H₂O"
    ],
    "a": 1,
    "exp": "✅ (B) 依本題所考的傳統靜態壓力－容積曲線策略，PEEP 設在吸氣支下轉折點以上約 2 cmH₂O，目的是維持已開啟肺單位。此為特定策略，並非所有 ARDS 病人的固定處方。\n❌ (A) 設在下轉折點以下，維持肺泡開放的效果可能不足。\n❌ (C) 上轉折點反映高容積區順應性下降，不是這套方法的 PEEP 基準。\n❌ (D) 超過上轉折點更可能使已張開的肺單位過度擴張。\n📚 出處：[保護性通氣的壓力－容積曲線與 PEEP 選擇](https://pubs.asahq.org/anesthesiology/article-pdf/97/3/682/336754/0000542-200209000-00023.pdf)"
@@ -463,10 +463,10 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "歲胸廓壓傷和脛骨骨折病人，給予 80 % 濃度的氧氣治療時，PaO2 為 59 mm Hg 且呼吸次數至 31～35 bpm，下列何者是最適當的呼吸治療處置？",
+   "q": "歲胸廓壓傷和脛骨骨折病人，給予 80 % 濃度的氧氣治療時，PaO₂ 為 59 mm Hg 且呼吸次數至 31～35 bpm，下列何者是最適當的呼吸治療處置？",
    "o": [
-    "氧氣治療，FiO2 = 100 %",
-    "CPAP 治療，FiO2 = 100 %",
+    "氧氣治療，FiO₂ = 100 %",
+    "CPAP 治療，FiO₂ = 100 %",
     "侵襲性陽壓通氣",
     "非侵襲性陽壓通氣"
    ],
@@ -534,7 +534,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "type": "single",
    "q": "下列何者不是流感重症病人使用呼吸器的原則？",
    "o": [
-    "絕對適應症：PaO2/FiO2<100",
+    "絕對適應症：PaO₂/FiO₂<100",
     "儘量使用非侵襲性呼吸器（如 BiPAP、CPAP 等）",
     "若病情一旦惡化，建議儘早氣管內管插管照護",
     "PaO2/FiO2<200 且 PaCO2>50 mm Hg 及血流動力狀態不穩定"
@@ -589,7 +589,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "慢性阻塞性肺疾病人使用呼吸器時，設定由 assist-control mode 、 VT = 600 mL 、 RR =12 bpm 、 PEEP = 5 cm H2O 改為 SIMV mode 、 VT=600 mL、RR = 8 bpm、PEEP =5 cm H2O、pressure support = 20 cm H2O，發現病人在自主呼吸時，吸氣期尚未結束即用力吐氣，此病人與呼吸器不同步的原因為何？",
+   "q": "慢性阻塞性肺疾病人使用呼吸器時，設定由 assist-control mode、 VT = 600 mL、 RR =12 bpm、 PEEP = 5 cm H₂O 改為 SIMV mode、 VT=600 mL、RR = 8 bpm、PEEP =5 cm H₂O、pressure support = 20 cm H₂O，發現病人在自主呼吸時，吸氣期尚未結束即用力吐氣，此病人與呼吸器不同步的原因為何？",
    "o": [
     "發生自發性吐氣末陽壓（auto-PEEP）",
     "設定的呼吸器敏感度（trigger sensitivity）不適當",
@@ -605,8 +605,8 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "type": "single",
    "q": "病人使用陽壓呼吸器，當吸入氧氣濃度不變時，下列何者無法監測是否有適當的通氣？",
    "o": [
-    "PaCO2",
-    "PaO2",
+    "PaCO₂",
+    "PaO₂",
     "呼吸頻率",
     "潮氣容積"
    ],
@@ -661,7 +661,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "type": "single",
    "q": "下列有關用面罩（face mask）連結病人與陽壓呼吸器所造成胃飽脹之敘述，何者錯誤？",
    "o": [
-    "面罩壓力（mask pressure）＞20 cm H2O時會發生",
+    "面罩壓力（mask pressure）＞20 cm H₂O時會發生",
     "不可能有結腸破裂（cecal perforation）的併發症",
     "常有腸子脹氣（colonic ileus或distention）的併發症",
     "病人吞入氣體所致"
@@ -686,7 +686,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列有關使用呼吸器病人的敘述，何者正確？①平均氣道壓與動脈血氧分壓（PaO2）呈正相關 ②平均氣道壓與功能肺餘量（functional residual capacity，FRC）呈負相關 ③FRC與PaO2呈正相關",
+   "q": "下列有關使用呼吸器病人的敘述，何者正確？①平均氣道壓與動脈血氧分壓（PaO₂）呈正相關 ②平均氣道壓與功能肺餘量（functional residual capacity，FRC）呈負相關 ③FRC與PaO₂呈正相關",
    "o": [
     "僅①②",
     "僅①③",
@@ -727,12 +727,12 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "當病人由壓力控制型通氣模式，調整為反比例壓力控制型通氣（PC-IRV）模式時，PaO2 有明顯改善但周邊組織氧合降低，最可能的原因為何？",
+   "q": "當病人由壓力控制型通氣模式，調整為反比例壓力控制型通氣（PC-IRV）模式時，PaO₂ 有明顯改善但周邊組織氧合降低，最可能的原因為何？",
    "o": [
     "PC-IRV 造成內因性吐氣末陽壓（intrinsic PEEP），壓迫微血管，形成無效腔（deadspace）",
     "PC-IRV 造成內因性吐氣末陽壓及肺泡回復（alveolar recruitment）",
     "PC-IRV 造成平均氣道壓（mean airway pressure）增加，減少心輸出量",
-    "PC-IRV 造成 PaCO2 過高，周邊血管舒張"
+    "PC-IRV 造成 PaCO₂ 過高，周邊血管舒張"
    ],
    "a": 2,
    "exp": "✅ (C) PC-IRV 延長吸氣，使平均氣道壓上升，可能減少靜脈回流與心輸出量。組織氧輸送量＝心輸出量×動脈血氧含量，因此 PaO₂ 改善時，氧輸送仍可能下降。\n❌ (A) 無效腔主要代表無效通氣增加，不能直接解釋全身氧輸送下降。\n❌ (B) 肺泡招募可解釋 PaO₂ 上升，但未說明組織血流為何減少。\n❌ (D) 題目沒有高 PaCO₂ 的證據，周邊血管擴張也不是首要機轉。\n📚 出處：反比例通氣、平均氣道壓與全身氧輸送"
@@ -788,7 +788,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
     "因肺泡過度擴張（alveolar overdistension）造成",
     "因肺泡反覆開合（alveolar re-opening）造成",
     "非多重器官衰竭原因之一",
-    "預防策略，應使氣道高原壓維持在 30 cm H2O 以下"
+    "預防策略，應使氣道高原壓維持在 30 cm H₂O 以下"
    ],
    "a": 2,
    "exp": "✅ (C) VILI 可促使發炎介質進入全身循環，造成肺外器官損傷，因此可能參與多重器官衰竭。\n❌ (A) 肺泡過度擴張可造成容積傷害。\n❌ (B) 不穩定肺單位反覆塌陷與重開可造成擴張不全傷害。\n❌ (D) 成人 ARDS 肺保護策略通常以高原壓不超過 30 cmH₂O 為目標，限制過度擴張。\n📚 出處：VILI 的生物性傷害與 [ARDS Network 肺保護通氣試驗](https://doi.org/10.1056/NEJM200005043421801)"
@@ -853,7 +853,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "640公克的早產兒使用高頻震盪通氣（HFOV）治療，呼吸器的設定為： =19 cmH2O，氧氣濃度=28%，頻率=15 Hz，振幅（amplitude）=34 cm H2O，動脈血氣體分析為：pH=7.56，PaCO2=23 mm Hg，PaO2=85 mm Hg，根據以上資料下列那項處置比較適當？",
+   "q": "640公克的早產兒使用高頻震盪通氣（HFOV）治療，呼吸器的設定為： =19 cmH₂O，氧氣濃度=28%，頻率=15 Hz，振幅（amplitude）=34 cm H₂O，動脈血氣體分析為：pH=7.56，PaCO₂=23 mm Hg，PaO₂=85 mm Hg，根據以上資料下列那項處置比較適當？",
    "o": [
     "降低振幅",
     "降低呼吸次數",
@@ -951,7 +951,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "使用持續氣道陽壓（continuous positive airway pressure）於心因性肺水腫病人時，最佳的起始設定是多少cm H2O？",
+   "q": "使用持續氣道陽壓（continuous positive airway pressure）於心因性肺水腫病人時，最佳的起始設定是多少cm H₂O？",
    "o": [
     "2",
     "4",
@@ -1047,7 +1047,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "使用雨衣式負壓呼吸器，發現壓力一直無法到達設定的 -30 cm H2O，下列何者為最可能的原因？",
+   "q": "使用雨衣式負壓呼吸器，發現壓力一直無法到達設定的 -30 cm H₂O，下列何者為最可能的原因？",
    "o": [
     "呼吸器基本設計達不到此設定的壓力",
     "系統漏氣",
@@ -1074,7 +1074,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "病人接受容積控制型（volume-controlled）通氣模式時，容積設定為 600 mL，流量設定為40 L/min，吐氣末陽壓設定為 8 cm H2O；給氣時，病人的尖峰氣道壓為 31 cm H2O，高原壓為 26 cm H2O，已知管路的順應性為 3 mL/cm H2O，請問病人吸氣時得到的氣體容積為多少 mL？",
+   "q": "病人接受容積控制型（volume-controlled）通氣模式時，容積設定為 600 mL，流量設定為40 L/min，吐氣末陽壓設定為 8 cm H₂O；給氣時，病人的尖峰氣道壓為 31 cm H₂O，高原壓為 26 cm H₂O，已知管路的順應性為 3 mL/cm H₂O，請問病人吸氣時得到的氣體容積為多少 mL？",
    "o": [
     "546",
     "531",
@@ -1088,7 +1088,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt4'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "承上題，病人呼吸系統的靜態順應性為多少 mL/cm H2O？",
+   "q": "承上題，病人呼吸系統的靜態順應性為多少 mL/cm H₂O？",
    "o": [
     "23.1",
     "26.1",

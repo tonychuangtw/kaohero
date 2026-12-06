@@ -49,9 +49,9 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt2'] = {
    "type": "single",
    "q": "關於正常人體內的鐵，下列敘述何者正確？",
    "o": [
-    "血色素中的鐵為Fe2+",
-    "血漿中的transferrin-bound iron為Fe2+",
-    "Macrophage內的ferritin為Fe3+，可經由Prussian blue stain染出，在顯微鏡下鏡檢觀察",
+    "血色素中的鐵為Fe²⁺",
+    "血漿中的transferrin-bound iron為Fe²⁺",
+    "Macrophage內的ferritin為Fe³⁺，可經由Prussian blue stain染出，在顯微鏡下鏡檢觀察",
     "Macrophage內的儲存鐵最主要的來源是由日常飲食攝取的鐵直接吸收"
    ],
    "a": 0,
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt2'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "維他命B12含有下列那一個金屬離子？",
+   "q": "維他命B₁₂含有下列那一個金屬離子？",
    "o": [
     "Manganese",
     "Magnesium",
@@ -245,10 +245,10 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt2'] = {
    "type": "single",
    "q": "正常成人血液中的血色素種類，依其含量由高至低排列，下列何者正確？",
    "o": [
-    "Hb A＞Hb A2＞Hb F",
-    "Hb A＞Hb F＞Hb A2",
-    "Hb A2＞Hb A＞Hb F",
-    "Hb F＞Hb A＞Hb A2"
+    "Hb A＞Hb A₂＞Hb F",
+    "Hb A＞Hb F＞Hb A₂",
+    "Hb A₂＞Hb A＞Hb F",
+    "Hb F＞Hb A＞Hb A₂"
    ],
    "a": 0,
    "exp": "✅ (A) 正常成人血色素以 Hb A（α2β2）含量最高（約 95–98%），其次 Hb A2（α2δ2，約 2–3%），Hb F（α2γ2）最少（<1%），故排序為 Hb A＞Hb A2＞Hb F。\n❌ (B) Hb F 在成人含量最低，非第二高。\n❌ (C) Hb A2 含量遠低於 Hb A。\n❌ (D) Hb F 為成人含量最低者。\n📚 出處：Rodak's Hematology 血色素章節；正常成人 Hb 組成比例。"
@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt2'] = {
    "type": "single",
    "q": "下列何者不參與在phagocytes中形成reactive oxygen species（ROS）的生化反應？",
    "o": [
-    "O2",
+    "O₂",
     "Peroxidase",
     "NADPH",
     "NADPH oxidase"
@@ -554,7 +554,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "小俊半年來體力變差，臉色蒼白，體育課沒跑幾下就氣喘如牛，且常抱著肚子走路，醫師檢查原來是脾臟腫大。抽血發現白血球數為50×109/L，血小板數也高達800×109/L，白血球分類可見不成熟細胞，但以成熟細胞居多，且嗜鹼性白血球高達10％。小俊並沒有發燒或其它感染的症狀。下列那些檢查最可以確定診斷小俊的疾病？",
+   "q": "小俊半年來體力變差，臉色蒼白，體育課沒跑幾下就氣喘如牛，且常抱著肚子走路，醫師檢查原來是脾臟腫大。抽血發現白血球數為50×10⁹/L，血小板數也高達800×10⁹/L，白血球分類可見不成熟細胞，但以成熟細胞居多，且嗜鹼性白血球高達10％。小俊並沒有發燒或其它感染的症狀。下列那些檢查最可以確定診斷小俊的疾病？",
    "o": [
     "核磁共振檢查",
     "超音波定位合併脾臟切片",
@@ -572,8 +572,8 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt2'] = {
    "o": [
     "ALL：SBB(+)；AML：MPO(+)",
     "ALL：NSE(+)；AML：ACE(+)",
-    "ALL：CD14+；AML：CD45+",
-    "ALL：TdT+；AML：CD117+"
+    "ALL：CD14⁺；AML：CD45⁺",
+    "ALL：TdT⁺；AML：CD117⁺"
    ],
    "a": 3,
    "exp": "✅ (D) ALL 為淋巴系芽細胞，常表現 TdT（不成熟淋巴細胞標記）；AML 為髓系芽細胞，常表現 CD117（c-KIT）與 CD13/CD33。以 TdT 對 CD117 最能區分兩者。\n❌ (A) SBB 在 AML 陽性、ALL 陰性，選項方向相反；MPO 亦為 AML 陽性。\n❌ (B) NSE 與 ACE 並非區分 ALL 與 AML 的代表性標記。\n❌ (C) CD14 為單核球標記、CD45 為白血球共同抗原，不能有效區分兩型白血病。\n📚 出處：Williams Hematology, Immunophenotyping of acute leukemia；TdT 與 CD117 的角色。"
@@ -952,8 +952,8 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt2'] = {
    "o": [
     "A2",
     "B",
-    "A1",
-    "A1B"
+    "A₁",
+    "A₁B"
    ],
    "a": 0,
    "exp": "✅ (A) A2 亞型紅血球之 A 抗原量最少、分支結構最不完整，相對其表面未經修飾的 H 物質含量最多；A1、A1B 因 A 抗原大量修飾消耗 H 前驅物，H 含量較少。\n❌ (B) B 型紅血球之 H 抗原會被 B 抗原取代而減少。\n❌ (C) A1 有較多 A 抗原修飾，H 抗原少於 A2。\n❌ (D) A1B 同時受 A、B 基因修飾，H 抗原最少。\n📚 出處：AABB Technical Manual，ABO 亞型與 H 抗原含量比較（A2 > B > A1 > A1B）。"

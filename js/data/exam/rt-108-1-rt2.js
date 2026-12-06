@@ -345,7 +345,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt2'] = {
     "可於吸氣期出現",
     "出現表示有呼吸道阻塞",
     "出現時之呼吸道阻塞是在胸腔外（extrathoracic）的位置",
-    "出現時，肺功能檢查之流量容積曲線表現出FEF50（forced expiratory flow at 50% vital capacity）降低"
+    "出現時，肺功能檢查之流量容積曲線表現出FEF₅₀（forced expiratory flow at 50% vital capacity）降低"
    ],
    "a": 3,
    "exp": "✅ (D) 拔管後喉部水腫可造成可變性胸腔外阻塞，典型曲線為吸氣支變平、FIF₅₀ 降低。選項把受影響的吸氣流速寫成呼氣流速 FEF₅₀。\n❌ (A) 吸氣時胸腔外氣道更容易變窄，可出現高音調喉鳴。\n❌ (B) 喉鳴來自氣流穿過狹窄氣道形成的擾流，是阻塞警訊。\n❌ (C) 拔管後典型的阻塞部位是喉部，位於胸腔外。\n📚 出處：拔管後喉鳴、可變性胸腔外阻塞的流量容積曲線"
@@ -354,7 +354,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "一位年輕人因摩托車車禍送進急診室，剛開始的評估發現該名患者臉色蒼白，脈搏微弱，此時你無法獲得穩定的脈衝式血氧飽和度測定儀（pulse oximeter）之測量，下列何者為最可能的原因？①低周邊灌流量（lowperfusion state） ②一氧化碳血紅素（carboxyhemoglobin）增加 ③低動脈血氧（low PaO2） ④貧血（anemia）",
+   "q": "一位年輕人因摩托車車禍送進急診室，剛開始的評估發現該名患者臉色蒼白，脈搏微弱，此時你無法獲得穩定的脈衝式血氧飽和度測定儀（pulse oximeter）之測量，下列何者為最可能的原因？①低周邊灌流量（lowperfusion state） ②一氧化碳血紅素（carboxyhemoglobin）增加 ③低動脈血氧（low PaO₂） ④貧血（anemia）",
    "o": [
     "僅①",
     "僅①②",
@@ -496,8 +496,8 @@ window.APP_EXAM_PAPERS['rt-108-1-rt2'] = {
    "o": [
     "病人之潮氣容積或呼吸次數不會影響吸入的氧氣濃度",
     "空氣引入口（air-entrainment port）部分阻塞造成吸入的氧氣濃度下降",
-    "設定為FiO2=35%，當氧氣流速下降，會造成輸出氣體，總流速下降，氧氣濃度不變",
-    "設定為FiO2=40%，氧氣流速為8 L/min，理論上輸出氣體總流速為32 L/min"
+    "設定為FiO₂=35%，當氧氣流速下降，會造成輸出氣體，總流速下降，氧氣濃度不變",
+    "設定為FiO₂=40%，氧氣流速為8 L/min，理論上輸出氣體總流速為32 L/min"
    ],
    "a": 1,
    "exp": "✅ (B) 空氣引入口受阻時，混入的室內空氣變少，面罩輸出氣體的氧濃度會上升，總流量則下降。若流量不足，病人實際吸入濃度還會受面罩周圍空氣影響。\n❌ (A) 總流量足以滿足尖峰吸氣需求時，呼吸型態對實際 FiO₂ 的影響小。\n❌ (C) 在噴嘴正常工作範圍內，調低氧流量會使總流量降低，引入比例大致維持。\n❌ (D) 40% 設定的空氣與氧氣約為 3：1，總流量約為 8×(3＋1)＝32 L/min。\n📚 出處：文丘里面罩的空氣引入比、輸出氧濃度與總流量"
@@ -523,8 +523,8 @@ window.APP_EXAM_PAPERS['rt-108-1-rt2'] = {
    "q": "有關嬰幼兒氧氣治療裝置概念之敘述，下列何者錯誤？",
    "o": [
     "嬰幼兒有鼻塞情形應避免用鼻管",
-    "氧氣罩（oxygen hood）可提供精確的氧分率（FiO2）及良好的溫濕度",
-    "保溫箱（incubator）可提供精確的氧分率（FiO2）從21到100%",
+    "氧氣罩（oxygen hood）可提供精確的氧分率（FiO₂）及良好的溫濕度",
+    "保溫箱（incubator）可提供精確的氧分率（FiO₂）從21到100%",
     "高流速（high flow）鼻管有可能產生吐氣末正壓（PEEP）"
    ],
    "a": 2,
@@ -562,7 +562,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列何種因素會影響病人使用低流量給氧系統（low-flow oxygen systems）之FiO2？ ①吸氣流速 ②吸氣時間 ③潮氣容積 ④吸入氧氣濕度 ⑤呼吸次數",
+   "q": "下列何種因素會影響病人使用低流量給氧系統（low-flow oxygen systems）之FiO₂？ ①吸氣流速 ②吸氣時間 ③潮氣容積 ④吸入氧氣濕度 ⑤呼吸次數",
    "o": [
     "僅①②③⑤",
     "僅①②③④",
@@ -604,7 +604,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt2'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "潮濕器（humidifier）須能承受多少cm H2O以上之通氣壓力（ventilation pressure）？",
+   "q": "潮濕器（humidifier）須能承受多少cm H₂O以上之通氣壓力（ventilation pressure）？",
    "o": [
     "40",
     "60",
@@ -661,7 +661,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt2'] = {
    "type": "single",
    "q": "如使用hygroscopic heat and moisture exchanger（HHME），呼吸器設定對輸出濕氣（moisture output）的影響，下列敘述何者正確？",
    "o": [
-    "高FiO2，moisture output會下降",
+    "高FiO₂，moisture output會下降",
     "吸氣流速（inspiratory flow）越高，moisture output越多",
     "呼吸次數變慢，moisture output會變多",
     "通氣量越多，moisture output越多"
@@ -941,7 +941,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt2'] = {
    "type": "single",
    "q": "下列何者不是居家使用侵襲性呼吸器（invasive mechanical ventilation）的適應症？",
    "o": [
-    "PaCO2≧50 mm Hg，無適當腎臟代償",
+    "PaCO₂≧50 mm Hg，無適當腎臟代償",
     "病人有吞嚥問題造成慢性吸入性肺炎",
     "病人有過多氣道分泌物",
     "病人有夜間通氣不足（hypoventilation）現象"
@@ -956,7 +956,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt2'] = {
    "o": [
     "運動時直接將氧氣流速增加2 L/min",
     "最好在睡眠時也作oxymeter紀錄來調整睡眠時應用的氧氣流速",
-    "用間歇流量給氧系統（intermittent-flow O2 delivery devices）應做夜間氧氣飽和度測定（overnightoximetry）以測試設備是否在睡眠時可以正常運作",
+    "用間歇流量給氧系統（intermittent-flow O₂ delivery devices）應做夜間氧氣飽和度測定（overnightoximetry）以測試設備是否在睡眠時可以正常運作",
     "供氧設備在高海拔處仍可提供一樣的氧氣流速"
    ],
    "a": 0
@@ -967,10 +967,10 @@ window.APP_EXAM_PAPERS['rt-108-1-rt2'] = {
    "type": "single",
    "q": "有關穩定狀態之慢性阻塞性肺病，長期使用氧氣（LTOT）的適應症，下列敘述何者錯誤？",
    "o": [
-    "在一般大氣下，PaO2≦55 mm Hg",
-    "在一般大氣下，PaO2 56～59 mm Hg，且Hct＞56％",
-    "在一般大氣下，PaO2 56～59 mm Hg，且有左心衰竭",
-    "在一般大氣下，PaO2 56～59 mm Hg，且有肺動脈高壓"
+    "在一般大氣下，PaO₂≦55 mm Hg",
+    "在一般大氣下，PaO₂ 56～59 mm Hg，且Hct＞56％",
+    "在一般大氣下，PaO₂ 56～59 mm Hg，且有左心衰竭",
+    "在一般大氣下，PaO₂ 56～59 mm Hg，且有肺動脈高壓"
    ],
    "a": 2,
    "exp": "✅ (C) 穩定 COPD 病人在室內空氣下 PaO₂ 為 56～59 mmHg 時，肺高壓、肺心症相關表現或繼發性紅血球增多可支持長期氧療。單有左心衰竭不是題列的獨立條件。\n❌ (A) 穩定時 PaO₂ ≤55 mmHg，已達嚴重慢性靜息低血氧門檻。\n❌ (B) 此血氧範圍合併 Hct＞56%，已符合明顯紅血球增多的條件。\n❌ (D) 肺動脈高壓是慢性缺氧的心肺併發症，可支持長期氧療。\n📚 出處：[英國胸腔學會成人居家氧療指引，COPD 的長期氧療適應症](https://doi.org/10.1136/THORAXJNL-2015-206865)"
@@ -1075,7 +1075,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt2'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "一位 64 歲慢性阻塞性肺病（COPD）男性，因感冒引發呼吸困難被家人送到急診，意識清醒，給與氧氣：2L/min，急診醫師初步抽驗動脈血氣體分析結果如下：pH = 7.36，PaCO2 = 58 mm Hg，PaO2 =78 mmHg，HCO3- = 32 mEq/L，SpO2：98％，下列敘述何者錯誤？①急性呼吸性酸中毒 ②慢性呼吸性酸中毒③應使用非侵入型正壓呼吸器 ④需接受胸部X光檢查",
+   "q": "一位 64 歲慢性阻塞性肺病（COPD）男性，因感冒引發呼吸困難被家人送到急診，意識清醒，給與氧氣：2L/min，急診醫師初步抽驗動脈血氣體分析結果如下：pH = 7.36，PaCO₂ = 58 mm Hg，PaO₂ =78 mmHg，HCO₃⁻ = 32 mEq/L，SpO₂：98％，下列敘述何者錯誤？①急性呼吸性酸中毒 ②慢性呼吸性酸中毒③應使用非侵入型正壓呼吸器 ④需接受胸部X光檢查",
    "o": [
     "僅①②④",
     "僅②③④",
@@ -1089,7 +1089,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt2'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "承上題，住院治療病情仍未改善且血壓持續下降，緊急抽驗動脈血氣體分析結果如下：pH = 7.20，PaCO2 =64 mm Hg，PaO2 = 66 mm Hg，HCO3- = 24 mEq/L，SpO2：92％（FiO2：100％），下列敘述何者正確？①急性呼吸性酸中毒 ②慢性呼吸性酸中毒 ③代謝性酸中毒 ④無代謝中毒問題",
+   "q": "承上題，住院治療病情仍未改善且血壓持續下降，緊急抽驗動脈血氣體分析結果如下：pH = 7.20，PaCO₂ =64 mm Hg，PaO₂ = 66 mm Hg，HCO₃⁻ = 24 mEq/L，SpO₂：92％（FiO₂：100％），下列敘述何者正確？①急性呼吸性酸中毒 ②慢性呼吸性酸中毒 ③代謝性酸中毒 ④無代謝中毒問題",
    "o": [
     "僅①③",
     "僅①④",

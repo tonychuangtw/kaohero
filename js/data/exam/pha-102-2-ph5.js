@@ -178,7 +178,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph5'] = {
    "type": "single",
    "q": "氣喘自我管理計畫中，主要以何種肺功能數值將疾病予以分級？",
    "o": [
-    "Forced expiratory volume in 1 second（FEV1）",
+    "Forced expiratory volume in 1 second（FEV₁）",
     "Peak expiratory flow（PEF）",
     "Residual volume（RV）",
     "Total lung capacity（TLC）"
@@ -246,7 +246,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph5'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "張先生有慢性阻塞性肺疾（COPD），肺功能檢查呈現FEV1/FVC＜70%；FEV1＜50%，且有慢性呼吸衰竭與右心衰竭 ，其疾病嚴重度屬於那一期（stage）？",
+   "q": "張先生有慢性阻塞性肺疾（COPD），肺功能檢查呈現FEV₁/FVC＜70%；FEV₁＜50%，且有慢性呼吸衰竭與右心衰竭，其疾病嚴重度屬於那一期（stage）？",
    "o": [
     "第一期：輕微",
     "第二期：中度",
@@ -405,7 +405,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph5'] = {
    "type": "single",
    "q": "有關doxazosin的敘述，下列何者錯誤？",
    "o": [
-    "屬於選擇性α1-receptor blocker",
+    "屬於選擇性α₁-receptor blocker",
     "會引起“ first-dose” phenomenon，出現血壓增高、心跳變緩等症狀",
     "可用於良性攝護腺增生症（benign prostate hyperplasia）之症狀改善",
     "可能引起性功能障礙"
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph5'] = {
    "o": [
     "所有PPIs藥品，對於一般消化性潰瘍的療效皆類似",
     "PPIs藥品應該於餐前30~60分鐘使用，療效最佳",
-    "PPIs藥品與H+/K+ATPase（the proton pump）形成離子鍵之可逆性結合",
+    "PPIs藥品與H⁺/K⁺ATPase（the proton pump）形成離子鍵之可逆性結合",
     "PPIs藥品於十二指腸中釋出而吸收"
    ],
    "a": 2,
@@ -1107,7 +1107,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "王先生32歲，有15年type 1 DM病史，因嚴重噁心、嘔吐被家人送到急診，檢驗數據顯示：bloodglucose 700 mg/dL；Na 148 mEq/L；K 5.2 mEq/L；Cl 106 mEq/L；P 0.8 mg/dL；ketonespresent in blood and urine。動脈血液氣體（ABG）數據：pH 7.1；Pco2 20 mmHg；Po2 120mmHg。請依序回答下列三題。王先生此次到急診最可能的問題為何？",
+   "q": "王先生32歲，有15年type 1 DM病史，因嚴重噁心、嘔吐被家人送到急診，檢驗數據顯示：bloodglucose 700 mg/dL；Na 148 mEq/L；K 5.2 mEq/L；Cl 106 mEq/L；P 0.8 mg/dL；ketonespresent in blood and urine。動脈血液氣體（ABG）數據：pH 7.1；Pco₂ 20 mmHg；Po₂ 120mmHg。請依序回答下列三題。王先生此次到急診最可能的問題為何？",
    "o": [
     "Diabetic ketoacidosis",
     "Diabetic non-ketoacidosis",

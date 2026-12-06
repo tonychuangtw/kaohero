@@ -106,7 +106,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt1'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "心電圖（EKG）左右手肢導（lead）錯置造成技術性右位心臟（technical dextrocardia），心電圖變化為：①I →-I；II → III；III →II ②aVR→ aVL； aVL→ aVR ③aVF→ aVR ④V1～V6不變",
+   "q": "心電圖（EKG）左右手肢導（lead）錯置造成技術性右位心臟（technical dextrocardia），心電圖變化為：①I →-I；II → III；III →II ②aVR→ aVL； aVL→ aVR ③aVF→ aVR ④V₁～V₆不變",
    "o": [
     "①③④",
     "②③④",
@@ -247,7 +247,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt1'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "血液氣體分析測定時，所測定的 total CO2比較接近下列何項數值？",
+   "q": "血液氣體分析測定時，所測定的 total CO₂比較接近下列何項數值？",
    "o": [
     "PCO₂",
     "［HCO₃⁻］",
@@ -518,7 +518,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt1'] = {
    "o": [
     "體動脈 上升",
     "體靜脈 下降",
-    "體動脈血中 H+ 濃度上升",
+    "體動脈血中 H⁺ 濃度上升",
     "血漿中鉀離子濃度上升"
    ],
    "a": 0,

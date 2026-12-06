@@ -1168,7 +1168,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med1'] = {
    "n": 83,
    "pt": 1,
    "type": "single",
-   "q": "維生素B5是泛酸（pantothenic acid），用於合成輔酶A（CoA），下列有關輔酶A的敘述，何者錯誤？",
+   "q": "維生素B₅是泛酸（pantothenic acid），用於合成輔酶A（CoA），下列有關輔酶A的敘述，何者錯誤？",
    "o": [
     "輔酶A的結構含泛酸、ADP衍生物和cysteine之結合",
     "輔酶A結構中之硫原子可與acyl group結合",
@@ -1383,7 +1383,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med1'] = {
     "支鏈胺基酸包括白胺酸（leucine）、異白胺酸（isoleucine）與離胺酸（lysine）",
     "肌肉組織中BCAA aminotransferase活性較肝臟組織高",
     "楓糖尿症（maple syrup urine disease）導因於粒線體中branched-chain α-keto acid dehydrogenase complex功能 缺失",
-    "支鏈胺基酸代謝過程會產生NADH與FADH2"
+    "支鏈胺基酸代謝過程會產生NADH與FADH₂"
    ],
    "a": 0,
    "exp": "✅ (A) 錯誤：支鏈胺基酸是白胺酸、異白胺酸與「纈胺酸」；離胺酸雖是必需胺基酸，但側鏈不分支，不屬此類。\n❌ (B) 正確：支鏈胺基酸主要在肌肉起始代謝，該轉胺酶在肌肉的活性遠高於肝臟。\n❌ (C) 正確：楓糖尿症正是支鏈 α-酮酸去氫酶複合體缺陷，酮酸堆積使尿液帶楓糖漿味。\n❌ (D) 正確：其降解過程會產生還原當量進入電子傳遞鏈。\n📚 出處：Lehninger《Principles of Biochemistry》第 8 版，胺基酸降解章。"
@@ -1406,7 +1406,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med1'] = {
    "n": 100,
    "pt": 1,
    "type": "single",
-   "q": "粒線體的膜電位差對於ATP synthase（complex V）所催化的ATP合成是必需的，當一對電子從NADH藉由電 子傳遞鏈轉移到氧分子（O2）的過程中，下列敘述何者正確？",
+   "q": "粒線體的膜電位差對於ATP synthase（complex V）所催化的ATP合成是必需的，當一對電子從NADH藉由電 子傳遞鏈轉移到氧分子（O₂）的過程中，下列敘述何者正確？",
    "o": [
     "Complex I會將4個氫離子移轉到細胞質",
     "Complex II會將2個氫離子移轉到粒線體內外膜間隙（intermembrane space）",

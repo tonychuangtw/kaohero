@@ -423,12 +423,12 @@ window.APP_EXAM_PAPERS['rt-113-2-rt1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "正常人休息狀態下，肺循環的缺氧血（P ）經肺泡、微血管間擴散作用後形成充氧血（Pa），此二者血中氣體分壓各有不同，下列何者錯誤？",
+   "q": "正常人休息狀態下，肺循環的缺氧血（P）經肺泡、微血管間擴散作用後形成充氧血（Pa），此二者血中氣體分壓各有不同，下列何者錯誤？",
    "o": [
-    "P O2為40 mm Hg",
-    "P O2為60 mm Hg",
-    "PaO2為100 mm Hg",
-    "PaCO2為40 mm Hg"
+    "P O₂為40 mm Hg",
+    "P O₂為60 mm Hg",
+    "PaO₂為100 mm Hg",
+    "PaCO₂為40 mm Hg"
    ],
    "a": 1
   },
@@ -450,7 +450,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt1'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "當血中pH值為7.1的血流通過肺泡微血管膜時，肺泡氧分壓60 mm Hg，此時血氧飽和度（SaO2）值約為多少%？",
+   "q": "當血中pH值為7.1的血流通過肺泡微血管膜時，肺泡氧分壓60 mm Hg，此時血氧飽和度（SaO₂）值約為多少%？",
    "o": [
     "90",
     "75",
@@ -496,7 +496,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt1'] = {
    "o": [
     "代謝性鹼中毒",
     "二氧化碳減少",
-    "組織中氫離子（H+）減少",
+    "組織中氫離子（H⁺）減少",
     "乳酸增加"
    ],
    "a": 3,
@@ -536,10 +536,10 @@ window.APP_EXAM_PAPERS['rt-113-2-rt1'] = {
    "type": "single",
    "q": "在海平面時，正常吸氣末之解剖性無效腔（anatomical dead space）氣體分壓的組成，較可能為下列何者？",
    "o": [
-    "PN2 = 573 mm Hg、PO2 = 100 mm Hg、PCO2 = 40 mm Hg、PH2O =47 mm Hg",
-    "PN2 = 564 mm Hg、PO2 = 149 mm Hg、PCO2 = 0 mm Hg、PH2O =47 mm Hg",
-    "PN2 = 592 mm Hg、PO2 = 159 mm Hg、PCO2 = 0.1 mm Hg、PH2O =7.4 mm Hg",
-    "PN2 = 573 mm Hg、PO2 = 149 mm Hg、PCO2 = 0.2 mm Hg、PH2O = 0 mm Hg"
+    "PN₂ = 573 mm Hg、PO₂ = 100 mm Hg、PCO₂ = 40 mm Hg、PH₂O =47 mm Hg",
+    "PN₂ = 564 mm Hg、PO₂ = 149 mm Hg、PCO₂ = 0 mm Hg、PH₂O =47 mm Hg",
+    "PN₂ = 592 mm Hg、PO₂ = 159 mm Hg、PCO₂ = 0.1 mm Hg、PH₂O =7.4 mm Hg",
+    "PN₂ = 573 mm Hg、PO₂ = 149 mm Hg、PCO₂ = 0.2 mm Hg、PH₂O = 0 mm Hg"
    ],
    "a": 1,
    "exp": "✅ (B) 吸氣末的傳導氣道主要含已加溫、加濕的新鮮空氣。37°C時水蒸氣壓為47 mmHg，PO₂約為（760－47）×0.21＝150 mmHg，PCO₂近零。\n❌ (A) PO₂約100、PCO₂約40 mmHg是肺泡氣的典型組成。\n❌ (C) 水蒸氣壓僅7.4 mmHg，較接近未充分加濕的環境空氣。\n❌ (D) 水蒸氣壓列為零，與氣道內經加濕的吸入氣不符。\n📚 出處：呼吸生理學－吸入氣加濕與解剖性無效腔氣體組成"
@@ -593,8 +593,8 @@ window.APP_EXAM_PAPERS['rt-113-2-rt1'] = {
    "q": "侷限性肺病（restrictive lung disease）常見的肺功能變化為何？",
    "o": [
     "全肺量（total lung capacity）下降",
-    "第一秒用力吐氣容積（forced expiratory volume, FEV1）上升",
-    "第一秒用力吐氣容積（forced expiratory volume, FEV1）和用力肺活量（forced vital capacity, FVC）的比值（FEV1/FVC）下降",
+    "第一秒用力吐氣容積（forced expiratory volume, FEV₁）上升",
+    "第一秒用力吐氣容積（forced expiratory volume, FEV₁）和用力肺活量（forced vital capacity, FVC）的比值（FEV₁/FVC）下降",
     "用力肺活量（forced vital capacity, FVC）上升"
    ],
    "a": 0,
@@ -608,8 +608,8 @@ window.APP_EXAM_PAPERS['rt-113-2-rt1'] = {
    "o": [
     "決定Hb顏色的是globin",
     "一顆Hb可攜帶4顆氧分子，但只攜帶3顆氧分子的比例較多",
-    "Ferrous iron ion（Fe++）位於 heme 結構中",
-    "Hb-CO2稱為deoxyhemoglobin"
+    "Ferrous iron ion（Fe⁺⁺）位於 heme 結構中",
+    "Hb-CO₂稱為deoxyhemoglobin"
    ],
    "a": 2,
    "exp": "✅ (C) 每個血基質（heme）中央含一個二價鐵離子（Fe²⁺），可逆地結合一個氧分子。\n❌ (A) 血紅素的顏色主要來自血基質，其色澤也隨氧合狀態改變。\n❌ (B) 每個血紅素最多結合四個氧分子，實際占有率取決於氧分壓，沒有普遍以三個為多的規則。\n❌ (D) 二氧化碳與珠蛋白結合形成氨基甲醯血紅素，去氧血紅素則指未與氧結合的血紅素。\n📚 出處：血液生理學－血紅素構造、氧合與二氧化碳運輸"
@@ -618,12 +618,12 @@ window.APP_EXAM_PAPERS['rt-113-2-rt1'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Hb與O2的結合力增加，會造成下列那些生理變化？",
+   "q": "Hb與O₂的結合力增加，會造成下列那些生理變化？",
    "o": [
-    "增加血漿中的PO2",
+    "增加血漿中的PO₂",
     "增加肺泡到血液的氧氣擴散分壓差",
     "組織細胞攝氧量降低",
-    "Hb與CO2的結合力會降低"
+    "Hb與CO₂的結合力會降低"
    ],
    "a": 1
   },
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt1'] = {
    "q": "下列何種物質流經肺循環時被活化？",
    "o": [
     "腎上腺素（epinephrine）",
-    "前列腺素 I2（prostaglandin I2 , PGI2）",
+    "前列腺素 I₂（prostaglandin I₂ , PGI₂）",
     "血管張力素 I（angiotension I）",
     "組織胺（histamine）"
    ],
@@ -777,7 +777,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt1'] = {
     "肺動脈楔壓（PAWP）10 mm Hg",
     "平均肺動脈壓（MPAP）30 mm Hg",
     "平均動脈壓85 mm Hg",
-    "心輸出指數（cardiac index）3.0 L/min/m2"
+    "心輸出指數（cardiac index）3.0 L/min/m²"
    ],
    "a": 1,
    "exp": "✅ (B) 靜息平均肺動脈壓通常約14 mmHg，超過20 mmHg已屬升高，因此30 mmHg異常。\n❌ (A) 肺動脈楔壓10 mmHg落在常用靜息參考範圍約6～12 mmHg內。\n❌ (C) 平均體動脈壓85 mmHg屬成人常見值，須與壓力較低的肺循環區分。\n❌ (D) 心指數3.0 L/min/m²落在常見參考範圍約2.5～4.0 L/min/m²內。\n📚 出處：心肺血液動力學－靜息肺動脈壓、楔壓與心指數"
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt1'] = {
     "可分為急性呼吸性酸中毒及慢性呼吸性酸中毒",
     "[HCO -] 下降",
     "pH < 7.4",
-    "PaCO2 上升"
+    "PaCO₂ 上升"
    ],
    "a": 1,
    "fig": "img/q/113090_313_11_60.webp"
@@ -854,7 +854,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "人體血液中的酸鹼平衡，會遵循下方所列之「亨德森-哈塞爾巴爾赫方程式」（Henderson-Hasselbalchequation）。若血液pH = 7.4，PaCO2 = 40 mm Hg時，[HCO3-]應為多少mEq/L？",
+   "q": "人體血液中的酸鹼平衡，會遵循下方所列之「亨德森-哈塞爾巴爾赫方程式」（Henderson-Hasselbalchequation）。若血液pH = 7.4，PaCO₂ = 40 mm Hg時，[HCO₃⁻]應為多少mEq/L？",
    "o": [
     "16",
     "20",
@@ -868,12 +868,12 @@ window.APP_EXAM_PAPERS['rt-113-2-rt1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "呼吸性鹼中毒（respiratory alkalosis）時，血液中的PaCO 及[HCO -]會如何變化？2 3",
+   "q": "呼吸性鹼中毒（respiratory alkalosis）時，血液中的PaCO₂及[HCO₃⁻]會如何變化？",
    "o": [
-    "PaCO 上升，[HCO -]上升2 3",
-    "PaCO 下降，[HCO -]上升2 3",
-    "PaCO 上升，[HCO -]下降2 3",
-    "PaCO 下降，[HCO -]下降2 3"
+    "PaCO₂上升，[HCO₃⁻]上升",
+    "PaCO₂下降，[HCO₃⁻]上升",
+    "PaCO₂上升，[HCO₃⁻]下降",
+    "PaCO₂下降，[HCO₃⁻]下降"
    ],
    "a": 3,
    "fig": "img/q/113090_313_11_62.webp"
@@ -896,7 +896,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt1'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "一位因肺炎而接受機械通氣的慢性腎衰竭病人，正處在預備脫離呼吸器的階段。病人氧合狀況已改善，但呼吸略顯急促，每分鐘換氣量約為11 L/min，病人之預測體重為60公斤，動脈血氣體分析呈現：pH = 7.35，PaO2 = 85 mm Hg，PaCO2= 30 mm Hg，[HCO3-] = 16 mEq，為了使呼吸器脫離順利，下列何種處置最為合理？",
+   "q": "一位因肺炎而接受機械通氣的慢性腎衰竭病人，正處在預備脫離呼吸器的階段。病人氧合狀況已改善，但呼吸略顯急促，每分鐘換氣量約為11 L/min，病人之預測體重為60公斤，動脈血氣體分析呈現：pH = 7.35，PaO₂ = 85 mm Hg，PaCO₂= 30 mm Hg，[HCO₃⁻] = 16 mEq，為了使呼吸器脫離順利，下列何種處置最為合理？",
    "o": [
     "給與碳酸氫鈉（sodium bicarbonate）",
     "給與嗎啡",
@@ -979,7 +979,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt1'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是使用β2腎上腺性受體作用劑，作為氣管擴張劑常出現之副作用？",
+   "q": "下列何者是使用β₂腎上腺性受體作用劑，作為氣管擴張劑常出現之副作用？",
    "o": [
     "肌肉震顫（muscle tremor）",
     "高血鉀（hyperkalemia）",

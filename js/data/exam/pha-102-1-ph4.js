@@ -539,8 +539,8 @@ window.APP_EXAM_PAPERS['pha-102-1-ph4'] = {
    "type": "single",
    "q": "Tiotropium用於慢性阻塞性肺疾病（COPD）之治療上所扮演的角色為：",
    "o": [
-    "short-acting β2-agonist",
-    "long-acting β2-agonist",
+    "short-acting β₂-agonist",
+    "long-acting β₂-agonist",
     "short-acting anticholinergic",
     "long-acting anticholinergic"
    ],

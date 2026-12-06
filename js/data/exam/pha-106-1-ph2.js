@@ -122,7 +122,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph2'] = {
     "-COO-基團會降低苯環發色團之最大吸收波長",
     "-COO-基團會增加苯環發色團之吸光強度",
     "在酸性溶液下會降低其吸光強度",
-    "NH2基團為助色團（auxochrome）"
+    "NH₂基團為助色團（auxochrome）"
    ],
    "a": 0,
    "exp": "✅ (A) 本題選錯誤者。酯羰基與苯環共軛會使最大吸收波長「紅移（增加）」，不是降低。\n❌ (B) 共軛延伸同時提高吸光強度。\n❌ (C) 酸性下芳香胺質子化，共振中斷使吸光下降。\n❌ (D) 胺基提供未共用電子對，屬助色團。\n📚 出處：Watson, Pharmaceutical Analysis—UV Spectrophotometry",
@@ -135,7 +135,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph2'] = {
    "q": "以毛細管電泳法分析R及S form的mepivacaine時，於背景電解質溶液0.1 M phosphate buffer（pH 3.0）中添加下列何者可獲得最好的分離效果？",
    "o": [
     "10 mM SDS",
-    "10 mM NaClO4",
+    "10 mM NaClO₄",
     "10 mM dimethyl β-cyclodextrin",
     "10 mM tetrabutylammonium chloride"
    ],
@@ -207,8 +207,8 @@ window.APP_EXAM_PAPERS['pha-106-1-ph2'] = {
    "o": [
     "NaOH",
     "KOH",
-    "CH3ONa",
-    "NH3"
+    "CH₃ONa",
+    "NH₃"
    ],
    "a": 2,
    "exp": "✅ (C) 甲醇鈉（CH₃ONa）是非水滴定弱酸時最常用的標準鹼液，通常溶於苯−甲醇中。\n❌ (A) 氫氧化鈉是水溶液系統的鹼。\n❌ (B) 氫氧化鉀同樣屬水溶液系統。\n❌ (D) 氨的鹼性不足且不易配製標準液。\n📚 出處：中華藥典—非水滴定法"
@@ -219,10 +219,10 @@ window.APP_EXAM_PAPERS['pha-106-1-ph2'] = {
    "type": "single",
    "q": "下列半反應在25℃時，何者的還原電位（Eo）最高？",
    "o": [
-    "Zn2+ + 2e- → Zn",
-    "Fe2+ + 2e- → Fe",
-    "Fe3+ + e- → Fe2+",
-    "MnO4- + 8H+ + 5e- → Mn2+ + 4H2O"
+    "Zn²⁺ + 2e⁻ → Zn",
+    "Fe²⁺ + 2e⁻ → Fe",
+    "Fe³⁺ + e⁻ → Fe²⁺",
+    "MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O"
    ],
    "a": 3,
    "exp": "✅ (D) 過錳酸根在酸性條件下的標準還原電位約 +1.51 V，是四者中最高、氧化力最強者。\n❌ (A) Zn²⁺/Zn 為 −0.76 V。\n❌ (B) Fe²⁺/Fe 為 −0.44 V。\n❌ (C) Fe³⁺/Fe²⁺ 為 +0.77 V。\n📚 出處：分析化學—標準還原電位表"
@@ -333,10 +333,10 @@ window.APP_EXAM_PAPERS['pha-106-1-ph2'] = {
    "type": "single",
    "q": "在紅外光光譜中，H－O化學鍵的吸收訊號常出現在下列何種範圍？",
    "o": [
-    "900～1300 cm-1",
-    "1600～1800 cm-1",
-    "2000～2500 cm-1",
-    "3200～3500 cm-1"
+    "900～1300 cm⁻¹",
+    "1600～1800 cm⁻¹",
+    "2000～2500 cm⁻¹",
+    "3200～3500 cm⁻¹"
    ],
    "a": 3,
    "exp": "✅ (D) O−H 伸縮振動出現在 3200～3600 cm⁻¹，且因氫鍵而呈現寬廣的吸收帶。\n❌ (A) 900～1300 cm⁻¹ 屬 C−O 與指紋區。\n❌ (B) 1600～1800 cm⁻¹ 屬 C=O 與 C=C。\n❌ (C) 2000～2500 cm⁻¹ 屬三鍵與累積雙鍵。\n📚 出處：Silverstein, Infrared Spectrometry"
@@ -347,10 +347,10 @@ window.APP_EXAM_PAPERS['pha-106-1-ph2'] = {
    "type": "single",
    "q": "在氫核磁共振光譜中，下列何者的甲基以雙峰（doublet）呈現？",
    "o": [
-    "CH3F",
-    "CH3OH",
-    "CH3NH2",
-    "CH3CH2OH"
+    "CH₃F",
+    "CH₃OH",
+    "CH₃NH₂",
+    "CH₃CH₂OH"
    ],
    "a": 0,
    "exp": "✅ (A) ¹⁹F 的自旋量子數為 1/2，會與甲基氫偶合，使 CH₃F 的甲基訊號裂分為雙峰。\n❌ (B) 甲醇的甲基與羥基氫之間常因快速交換而不裂分，呈單峰。\n❌ (C) 甲胺的甲基同樣多呈單峰。\n❌ (D) 乙醇的甲基與相鄰 CH₂ 偶合，呈「三重峰」。\n📚 出處：Silverstein, NMR—Spin-Spin Coupling"
@@ -387,7 +387,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph2'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "波數40,000 ㎝-1落於下列那個輻射區域？",
+   "q": "波數40,000 ㎝⁻¹落於下列那個輻射區域？",
    "o": [
     "χ-ray",
     "紫外光",
@@ -866,9 +866,9 @@ window.APP_EXAM_PAPERS['pha-106-1-ph2'] = {
    "q": "下列關於大麻之敘述，何者錯誤？",
    "o": [
     "基原植物Cannabis sativa屬桑科",
-    "雄性大麻不含△9-tetrahydrocannabinol",
+    "雄性大麻不含△⁹-tetrahydrocannabinol",
     "Indian cannabis樹脂含量較Wisconsin hemp高",
-    "大麻與△9-tetrahydrocannabinol均可促進食慾"
+    "大麻與△⁹-tetrahydrocannabinol均可促進食慾"
    ],
    "a": 1,
    "exp": "✅ (B) 本題選錯誤者。雄株大麻同樣含有 Δ⁹-四氫大麻酚，只是含量較雌株低。\n❌ (A) 大麻屬桑科（現多歸大麻科）。\n❌ (C) 印度大麻的樹脂含量高於纖維用大麻。\n❌ (D) 兩者皆有促進食慾的作用（dronabinol 即用於此）。\n📚 出處：Trease and Evans' Pharmacognosy—Cannabis"

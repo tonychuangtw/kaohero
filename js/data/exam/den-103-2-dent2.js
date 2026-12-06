@@ -472,7 +472,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "有關反應式2CaSO4‧1/2H2O＋3H2O→2CaSO4‧2H2O＋heat之敘述，下列何者錯誤？",
+   "q": "有關反應式2CaSO₄‧¹/₂H₂O＋3H₂O→2CaSO₄‧2H₂O＋heat之敘述，下列何者錯誤？",
    "o": [
     "此式為牙科硬石膏之凝固作用（setting reaction）",
     "此式表示石膏模型遇水溶解之反應",
@@ -502,10 +502,10 @@ window.APP_EXAM_PAPERS['den-103-2-dent2'] = {
    "type": "single",
    "q": "Polysulfide印模材調拌作用後會產生何種副產品（by-product）？",
    "o": [
-    "氫氣（H2）",
+    "氫氣（H₂）",
     "乙醇（ethyl alcohol）",
-    "水（H2O）",
-    "氧氣（O2）"
+    "水（H₂O）",
+    "氧氣（O₂）"
    ],
    "a": 2,
    "exp": "✅ (C) 多硫化物的硬化屬縮合聚合，反應時會產生「水」作為副產物，水分蒸發正是它持續收縮的原因。\n❌ (A) 釋出氫氣的是部分加成型矽膠。\n❌ (B) 釋出乙醇的是縮合型矽膠。\n❌ (D) 反應不產生氧氣。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，印模材章節"
@@ -559,10 +559,10 @@ window.APP_EXAM_PAPERS['den-103-2-dent2'] = {
    "type": "single",
    "q": "不鏽鋼材質的抗蝕性質，是因為表面形成下列何種物質阻止了氧的擴散（oxygendiffusion）？",
    "o": [
-    "Cr2O3",
-    "(CrFe)4C",
-    "Fe2O3",
-    "Cr23C6"
+    "Cr₂O₃",
+    "(CrFe)₄C",
+    "Fe₂O₃",
+    "Cr₂₃C₆"
    ],
    "a": 0,
    "exp": "✅ (A) 不銹鋼的抗蝕性來自表面自然形成的緻密氧化鉻（Cr₂O₃）鈍化膜，阻止氧與腐蝕介質繼續向內擴散。\n❌ (B) 鉻鐵碳化物是敏化時在晶界析出的有害相。\n❌ (C) 氧化鐵就是鏽，不具保護性。\n❌ (D) Cr₂₃C₆ 的析出反而使晶界貧鉻而降低抗蝕性。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，不銹鋼章節"
@@ -1120,7 +1120,7 @@ window.APP_EXAM_PAPERS['den-103-2-dent2'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "通常用來做antiseptic用途的H2O2濃度約為多少？",
+   "q": "通常用來做antiseptic用途的H₂O₂濃度約為多少？",
    "o": [
     "30%",
     "10%",

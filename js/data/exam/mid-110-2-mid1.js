@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['mid-110-2-mid1'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "組織胺 H1 接受體拮抗劑（H1-antihistamines）最適合用於治療下列何種症狀？",
+   "q": "組織胺 H₁ 接受體拮抗劑（H₁-antihistamines）最適合用於治療下列何種症狀？",
    "o": [
     "動暈症",
     "便秘",

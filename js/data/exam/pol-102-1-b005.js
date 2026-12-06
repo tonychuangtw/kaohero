@@ -136,7 +136,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b005'] = {
     "數位世代（digital generation）",
     "數位社會（digital society）",
     "數位學習障礙（digital learning obstacle）",
-    "數位落差（digital divide）102年公務人員特種考試警察人員考試、"
+    "數位落差（digital divide）"
    ],
    "a": 3,
    "exp": "✅ (D) 數位落差（digital divide）指不同性別、社經地位、城鄉或族群群體，在近用資訊科技與網路資源的機會及能力上產生之不平等差距。\n❌ (A) 數位世代指在數位科技普及環境中出生長大的群體（如數位原住民），非指群體間的資源落差。\n❌ (B) 數位社會指廣泛以資訊通訊科技作為社會運作與人際互動媒介的現代社會形態。\n❌ (C) 數位學習障礙指個人在操作數位工具學習時所面臨的認知或技術阻礙，非結構性的社會不平等現象。\n📚 出處：資訊社會學—數位落差（Digital Divide）與資訊不平等。"

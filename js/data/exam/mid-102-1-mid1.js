@@ -227,7 +227,7 @@ window.APP_EXAM_PAPERS['mid-102-1-mid1'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "當動脈血中之 pH = 7.2、[HCO3-] = 28 mEq/L、Pco2 = 75 mmHg 時，最可能之情況為何？",
+   "q": "當動脈血中之 pH = 7.2、[HCO₃⁻] = 28 mEq/L、Pco₂ = 75 mmHg 時，最可能之情況為何？",
    "o": [
     "呼吸性酸中毒",
     "呼吸性鹼中毒",

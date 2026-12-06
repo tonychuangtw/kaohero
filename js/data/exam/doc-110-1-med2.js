@@ -553,8 +553,8 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "type": "single",
    "q": "關於全球暖化，下列敘述何者最不恰當？",
    "o": [
-    "在各種溫室氣體中，除水蒸氣外以二氧化碳（CO2）為最重要",
-    "懸浮微粒對氣溫的影響與CO2對氣溫的影響一致，並有相互加成作用",
+    "在各種溫室氣體中，除水蒸氣外以二氧化碳（CO₂）為最重要",
+    "懸浮微粒對氣溫的影響與CO₂對氣溫的影響一致，並有相互加成作用",
     "全球暖化對健康的威脅是全球環境變遷的重要議題",
     "京都議定書（Kyoto Protocol）主要宗旨為削減溫室氣體排放量"
    ],
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為D1-dopamine receptor agonist，可以做為降血壓藥物？",
+   "q": "下列何者為D₁-dopamine receptor agonist，可以做為降血壓藥物？",
    "o": [
     "clonidine",
     "diazoxide",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列H2受體拮抗劑（H2-receptor antagonist）間的作用強度（potency）差異可達50倍，其中何者抑制胃酸分泌 的作用強度最強？",
+   "q": "下列H₂受體拮抗劑（H₂-receptor antagonist）間的作用強度（potency）差異可達50倍，其中何者抑制胃酸分泌 的作用強度最強？",
    "o": [
     "cimetidine",
     "ranitidine",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "睡眠失調的病人，可以使用下列何種藥物來治療，該藥物是MT1和MT2的致效劑（agonist）？",
+   "q": "睡眠失調的病人，可以使用下列何種藥物來治療，該藥物是MT₁和MT₂的致效劑（agonist）？",
    "o": [
     "tasimelteon",
     "sumatriptan",

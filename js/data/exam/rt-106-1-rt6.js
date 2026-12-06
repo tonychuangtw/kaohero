@@ -91,10 +91,10 @@ window.APP_EXAM_PAPERS['rt-106-1-rt6'] = {
    "type": "single",
    "q": "請比較下列病人的血液氣體分析資料，研判何者之肺泡通氣量（alveolar ventilation）最低？",
    "o": [
-    "PaO2 = 70 mm Hg，PaCO2 = 44 mm Hg，pH = 7.410，（FiO2 = 0.21）",
-    "PaO2 = 150 mm Hg，PaCO2 = 66 mm Hg，pH = 7.350，（FiO2 = 0.50）",
-    "PaO2 = 84 mm Hg，PaCO2 = 40 mm Hg，pH = 7.390，（FiO2 = 0.42）",
-    "PaO2 = 160 mm Hg，PaCO2 = 43 mm Hg，pH = 7.394，（FiO2 = 0.60）"
+    "PaO₂ = 70 mm Hg，PaCO₂ = 44 mm Hg，pH = 7.410，（FiO₂ = 0.21）",
+    "PaO₂ = 150 mm Hg，PaCO₂ = 66 mm Hg，pH = 7.350，（FiO₂ = 0.50）",
+    "PaO₂ = 84 mm Hg，PaCO₂ = 40 mm Hg，pH = 7.390，（FiO₂ = 0.42）",
+    "PaO₂ = 160 mm Hg，PaCO₂ = 43 mm Hg，pH = 7.394，（FiO₂ = 0.60）"
    ],
    "a": 1,
    "exp": "✅ (B) 依肺泡通氣方程式，肺泡通氣量＝常數 × 二氧化碳產生量 ÷ PaCO₂。假設各人產生量相近，PaCO₂ 最高的 66 mmHg 對應最低通氣量。\n❌ (A) PaCO₂ 為 44，通氣量約為 B 的 66 ÷ 44＝1.5 倍。\n❌ (C) PaCO₂ 為 40，是四人最低，推估通氣量最高。\n❌ (D) PaCO₂ 為 43，低於 B；較高的吸入氧濃度主要影響氧合。\n📚 出處：肺泡通氣方程式"
@@ -147,7 +147,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt6'] = {
    "type": "single",
    "q": "吸入型類固醇，對氣喘病人氣道的作用，下列何者錯誤？",
    "o": [
-    "降低乙型受體（β2 receptor）之表現",
+    "降低乙型受體（β₂ receptor）之表現",
     "促進發炎細胞凋零（apoptosis）",
     "減少上皮細胞脫落",
     "減少氣道過度敏感（airway hyperresponsiveness）"
@@ -161,10 +161,10 @@ window.APP_EXAM_PAPERS['rt-106-1-rt6'] = {
    "type": "single",
    "q": "某66歲男性為慢性氣喘病人。其肺功能檢查結果最有可能是下列何者？",
    "o": [
-    "FVC 為預測值之 66%，FEV1 為 79%，剩餘體積（RV）為預測值之 101%",
-    "FVC 為預測值之 80%，FEV1 為 75%，剩餘體積（RV）為預測值之 124%",
-    "FVC 為預測值之 50%，FEV1 為 34%，剩餘體積（RV）為預測值之 40%",
-    "FVC 為預測值之 120%，FEV1 為 65%，剩餘體積（RV）為預測值之 78%"
+    "FVC 為預測值之 66%，FEV₁ 為 79%，剩餘體積（RV）為預測值之 101%",
+    "FVC 為預測值之 80%，FEV₁ 為 75%，剩餘體積（RV）為預測值之 124%",
+    "FVC 為預測值之 50%，FEV₁ 為 34%，剩餘體積（RV）為預測值之 40%",
+    "FVC 為預測值之 120%，FEV₁ 為 65%，剩餘體積（RV）為預測值之 78%"
    ],
    "a": 1,
    "exp": "✅ (B) 氣喘可使呼氣受阻、空氣滯留。FEV₁ 降至預測值的 75%，RV 升至 124%，最符合這組變化。\n❌ (A) FVC 比 FEV₁ 降得更多，RV 又接近預測值，較不支持呼氣受阻伴空氣滯留。\n❌ (C) RV 僅為預測值的 40%，與空氣排不乾淨時 RV 上升的方向相反。\n❌ (D) FEV₁ 雖低，但 RV 也偏低，整體表現較不典型。\n📚 出處：阻塞性通氣障礙與空氣滯留的肺功能判讀"
@@ -189,7 +189,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt6'] = {
    "q": "下列關於氣道過度反應性（airway hyperresponsiveness）的敘述，何者錯誤？",
    "o": [
     "可使用 methacholine 做為測試刺激劑",
-    "氣道過度反應性定義為 PC20 大於 25 mg/mL",
+    "氣道過度反應性定義為 PC₂₀ 大於 25 mg/mL",
     "COPD 也可有此現象",
     "可反應氣喘的嚴重性"
    ],
@@ -219,7 +219,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt6'] = {
     "Derforia",
     "Granzyme",
     "Matrix metalloprotease",
-    "TGF-β1"
+    "TGF-β₁"
    ],
    "a": 2,
    "fig": "img/q/106020_313_66_15.webp"
@@ -228,12 +228,12 @@ window.APP_EXAM_PAPERS['rt-106-1-rt6'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "一位 75 歲長期抽菸男性，其肺功能檢查為 FEV1/FVC = 0.35，FEV1 為 45％ 預測值，去年有兩次急性發作，COPDassessment test（CAT）為 15 分，病人走路時需要停下來休息，其治療藥物之選擇，根據 2011 年版 GOLD 指引，應以下列何者為首選？",
+   "q": "一位 75 歲長期抽菸男性，其肺功能檢查為 FEV₁/FVC = 0.35，FEV₁ 為 45％ 預測值，去年有兩次急性發作，COPDassessment test（CAT）為 15 分，病人走路時需要停下來休息，其治療藥物之選擇，根據 2011 年版 GOLD 指引，應以下列何者為首選？",
    "o": [
     "需要時使用短效吸入型支氣管擴張劑",
-    "每日使用長效吸入型乙二型交感神經刺激劑（ß2-agonist）",
+    "每日使用長效吸入型乙二型交感神經刺激劑（ß₂-agonist）",
     "每日使用吸入型類固醇",
-    "每日使用吸入型類固醇合併長效乙二型交感神經刺激劑（ß2-agonist）"
+    "每日使用吸入型類固醇合併長效乙二型交感神經刺激劑（ß₂-agonist）"
    ],
    "a": 3,
    "exp": "✅ (D) 依 GOLD 2011，FEV₁ 為預測值的 45%、過去一年惡化兩次，屬高風險；CAT 15 分屬症狀多，因此為 D 組。題列首選是吸入型類固醇合併長效 β₂ 致效劑。\n❌ (A) 按需用短效藥可緩解一時症狀，不足以作為 D 組維持治療。\n❌ (B) 單用長效 β₂ 致效劑是當年 B 組的首選之一。\n❌ (C) 單用吸入型類固醇缺少長效支氣管擴張作用。\n📚 出處：GOLD 2011「穩定期 COPD 的分組藥物治療」。[分組治療表](https://onlinelibrary.wiley.com/doi/10.1111/crj.12002)"
@@ -260,8 +260,8 @@ window.APP_EXAM_PAPERS['rt-106-1-rt6'] = {
    "o": [
     "inhaled corticosteroids",
     "leukotriene modifiers",
-    "β2-agonist inhaler as needed",
-    "Theophylline plus β2-agonist"
+    "β₂-agonist inhaler as needed",
+    "Theophylline plus β₂-agonist"
    ],
    "a": 0,
    "exp": "✅ (A) 輕度持續性氣喘的核心治療含低劑量吸入型類固醇，可控制氣道發炎並降低急性惡化風險。\n❌ (B) 白三烯調節劑可作替代選擇，但預防惡化的效果通常較弱。\n❌ (C) 單靠按需使用的 β₂ 致效劑只能暫時擴張氣道，缺少抗發炎治療。\n❌ (D) 茶鹼的治療範圍窄，合併 β₂ 致效劑也不能取代首選的吸入抗發炎治療。\n📚 出處：氣喘分階治療與含吸入型類固醇的控制藥物"
@@ -315,7 +315,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt6'] = {
    "q": "下列那一種肺功能指標，最能代表肺氣腫嚴重程度？",
    "o": [
     "PEFR",
-    "FEV1 / FVC",
+    "FEV₁ / FVC",
     "TLC",
     "DLco"
    ],
@@ -840,10 +840,10 @@ window.APP_EXAM_PAPERS['rt-106-1-rt6'] = {
    "type": "single",
    "q": "下列關於 sleep related hypoventilation 的敘述，何者錯誤？",
    "o": [
-    "睡眠時 PaCO2 比起清醒平躺時上升 10 mm Hg",
+    "睡眠時 PaCO₂ 比起清醒平躺時上升 10 mm Hg",
     "好發於 BMI ＞ 35、kyphoscoliosis、COPD 以及 hyperthyroidism",
     "可能會出現 cor pulmonale 或 pulmonary hypertension",
-    "清醒時的 PaCO2 可能高於 45 mm Hg"
+    "清醒時的 PaCO₂ 可能高於 45 mm Hg"
    ],
    "a": 1,
    "exp": "✅ (B) 與低通氣相關的是甲狀腺機能低下；選項誤寫為亢進。重度肥胖、胸廓畸形及 COPD 均可能造成睡眠低通氣。\n❌ (A) 成人判準之一是較清醒平躺時上升至少 10 mmHg，且升至超過 50 mmHg 並持續至少 10 分鐘。\n❌ (C) 長期低氧可造成肺高壓，進而導致肺心症。\n❌ (D) 低通氣若延續至白天，清醒 PaCO₂ 也可能超過 45 mmHg。\n📚 出處：成人睡眠相關低通氣的判讀。[AASM 呼吸事件評分規則](https://pmc.ncbi.nlm.nih.gov/articles/PMC3459210/)"
@@ -856,8 +856,8 @@ window.APP_EXAM_PAPERS['rt-106-1-rt6'] = {
    "o": [
     "90％ OHS 病人合併有 obstructive sleep apnea",
     "可能的機制包括 mechanical load 增加、alteration of ventilatory control 及 leptin 分泌減少",
-    "在 BMI ＞ 30 的 obstructive sleep apnea 病人中若 HCO3- ＞ 27 mEq/L，則有很高比例有 OHS",
-    "清醒及睡眠時的 PaCO2 差異值 ＞ 10 mm Hg 可協助確診"
+    "在 BMI ＞ 30 的 obstructive sleep apnea 病人中若 HCO₃⁻ ＞ 27 mEq/L，則有很高比例有 OHS",
+    "清醒及睡眠時的 PaCO₂ 差異值 ＞ 10 mm Hg 可協助確診"
    ],
    "a": 1
   },
@@ -980,7 +980,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt6'] = {
     "在未插管病童給予小容積霧化器（small volume nebulizer，SVN）時，應儘量刺激病童大哭，產生高的吸氣流量，以增加aerosol 沈積量",
     "治療時不可給予奶嘴安撫",
     "使用 metered dose inhaler（MDI）時，宜加貯藥腔（holding chamber）或延伸管（spacer）",
-    "插管之呼吸器病人，以甦醒器給予 MDI 時，應給予和原呼吸器設定一樣的壓力、呼吸速度和氧分壓（FiO2）"
+    "插管之呼吸器病人，以甦醒器給予 MDI 時，應給予和原呼吸器設定一樣的壓力、呼吸速度和氧分壓（FiO₂）"
    ],
    "a": 0
   },
@@ -1002,7 +1002,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt6'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "照顧先天性心臟病之呼吸器兒童時，如果吐氣末二氧化碳分壓（PETCO2）和血液中 PaCO2 的數值差異增大，通常代表：",
+   "q": "照顧先天性心臟病之呼吸器兒童時，如果吐氣末二氧化碳分壓（PETCO₂）和血液中 PaCO₂ 的數值差異增大，通常代表：",
    "o": [
     "低血壓",
     "呼吸和血液灌流的不平衡",

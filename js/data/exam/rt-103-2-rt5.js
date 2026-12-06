@@ -35,10 +35,10 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "type": "single",
    "q": "有關急性肺損傷（acute lung injury）和急性呼吸窘迫症候群（ARDS）之定義，下列敘述何者正確？",
    "o": [
-    "急性肺損傷：PaO /FiO 100 mm Hg；急性呼吸窘迫症候群：PaO2/FiO2 200 mm Hg2 2",
-    "急性肺損傷：PaO /FiO 300 mm Hg；急性呼吸窘迫症候群：PaO2/FiO2 200 mm Hg2 2",
+    "急性肺損傷：PaO₂/FiO₂ 100 mm Hg；急性呼吸窘迫症候群：PaO₂/FiO₂ 200 mm Hg",
+    "急性肺損傷：PaO₂/FiO₂ 300 mm Hg；急性呼吸窘迫症候群：PaO₂/FiO₂ 200 mm Hg",
     "急性肺損傷：PaO /FiO 200 mm Hg；急性呼吸窘迫症候群：PaO2/FiO2 300 mm Hg2 2",
-    "急性肺損傷：PaO /FiO 300 mm Hg；急性呼吸窘迫症候群：PaO2/FiO2 300 mm Hg2 2"
+    "急性肺損傷：PaO₂/FiO₂ 300 mm Hg；急性呼吸窘迫症候群：PaO₂/FiO₂ 300 mm Hg"
    ],
    "a": 1,
    "fig": "img/q/103090_306_55_2.webp"
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "一位 60 歲男性，體重 50 公斤，因急性呼吸窘迫症候群（acute respiratory distresssyndrome），予以氣管內管插管，並給予呼吸器支持；在加護病房之胸部 X 光顯示兩側下肺葉浸潤，呼吸器設定 FiO2: 60%下，PaO2 為 90 mm Hg，吐氣末陽壓（PEEP）：12 cm H2O，肺順應性（compliance）：35 mL/cm H2O，根據 murray ARDS scoring system，病患是屬於：",
+   "q": "一位 60 歲男性，體重 50 公斤，因急性呼吸窘迫症候群（acute respiratory distresssyndrome），予以氣管內管插管，並給予呼吸器支持；在加護病房之胸部 X 光顯示兩側下肺葉浸潤，呼吸器設定 FiO₂: 60%下，PaO₂ 為 90 mm Hg，吐氣末陽壓（PEEP）：12 cm H₂O，肺順應性（compliance）：35 mL/cm H₂O，根據 murray ARDS scoring system，病患是屬於：",
    "o": [
     "無肺損傷",
     "輕度肺損傷",
@@ -119,8 +119,8 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "q": "治療急性呼吸窘迫症候群（acute respiratory distress syndrome, ARDS）時，關於吐氣末陽壓（positive end-expiratory pressure, PEEP）的敘述，下列何者正確？",
    "o": [
     "可以打開塌陷的肺泡，而且不會影響心輸出量（cardiac output, CO）",
-    "可以改善氧合（oxygenation）並降低shunt fraction（FiO2/PaO2 ratio）",
-    "PEEP越高DO2（oxygen delivery）就越好",
+    "可以改善氧合（oxygenation）並降低shunt fraction（FiO₂/PaO₂ ratio）",
+    "PEEP越高DO₂（oxygen delivery）就越好",
     "PEEP使用越高表示肺順應性（compliance）越好"
    ],
    "a": 1
@@ -157,7 +157,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "鄭先生65歲，抽菸一天二包40年，5年前開始運動時喘，當時FEV1:45% predicted value，FEV1/FVC: 50%，最近這一星期病患突然覺得蹲下時特別喘，走路時比以前更喘，稍微吃點東西，即覺得腹脹吃不下，肺功能檢查 FEV1: 42% predicted value，FEV1/FVC: 44%，下列何項檢查對疾病相關診斷較無幫助？",
+   "q": "鄭先生65歲，抽菸一天二包40年，5年前開始運動時喘，當時FEV₁:45% predicted value，FEV₁/FVC: 50%，最近這一星期病患突然覺得蹲下時特別喘，走路時比以前更喘，稍微吃點東西，即覺得腹脹吃不下，肺功能檢查 FEV₁: 42% predicted value，FEV₁/FVC: 44%，下列何項檢查對疾病相關診斷較無幫助？",
    "o": [
     "心臟超音波檢查",
     "電腦斷層血管造影 （CT angiography）",
@@ -282,10 +282,10 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "type": "single",
    "q": "目前對於嚴重敗血症和敗血性休克之治療，建議採取早期目標引導治療法（early goal-directedtherapy，EGDT），主要是於早期讓一些臨床指標控制在正常範圍，其所包括之臨床指標為何？",
    "o": [
-    "Pulmonary capillary wedge pressure + mean arterial pressure + urine output + SvO2",
-    "Central venous pressure + mean arterial pressure + cardiac output + SvO2",
-    "Central venous pressure + mean arterial pressure + urine output + SvO2",
-    "Central venous pressure + mean arterial pressure + urine output + PaO2"
+    "Pulmonary capillary wedge pressure + mean arterial pressure + urine output + SvO₂",
+    "Central venous pressure + mean arterial pressure + cardiac output + SvO₂",
+    "Central venous pressure + mean arterial pressure + urine output + SvO₂",
+    "Central venous pressure + mean arterial pressure + urine output + PaO₂"
    ],
    "a": 2,
    "exp": "✅ (C) 本題考傳統 EGDT 的四項目標：中心靜脈壓、平均動脈壓、尿量及靜脈血氧飽和度。須區分中心靜脈 ScvO₂ 與混合靜脈 SvO₂，兩者目標值不同。\n❌ (A) 傳統流程使用中心靜脈壓，未以肺毛細血管楔壓為目標。\n❌ (B) 尿量是觀察器官灌流的目標，不能用心輸出量取代。\n❌ (D) PaO₂ 反映動脈氧合，無法取代靜脈血氧對供氧與耗氧平衡的評估。\n📚 出處：[2012 年敗血症指引：初始復甦目標](https://doi.org/10.1007/s00134-012-2769-8)"
@@ -429,7 +429,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "75 歲的王女士因兩肺肺炎併成人呼吸窘迫症候群，呼吸衰竭住進加護病房，下列敘述何者正確？①使用機械通氣，潮氣容積的目標是 6 mL/kg ②要測量 plateau pressure，plateaupressure 的 upper limit 要 ≦ 30 cm H2O，而且要把胸壁的順應性考慮在內 ③要設定 PEEP來避免吐氣末肺泡的塌陷 ④病床床頭搖高 50～60 度來避免吸入風險及呼吸器相關肺炎（ventilator-associated pneumonia）",
+   "q": "75 歲的王女士因兩肺肺炎併成人呼吸窘迫症候群，呼吸衰竭住進加護病房，下列敘述何者正確？①使用機械通氣，潮氣容積的目標是 6 mL/kg ②要測量 plateau pressure，plateaupressure 的 upper limit 要 ≦ 30 cm H₂O，而且要把胸壁的順應性考慮在內 ③要設定 PEEP來避免吐氣末肺泡的塌陷 ④病床床頭搖高 50～60 度來避免吸入風險及呼吸器相關肺炎（ventilator-associated pneumonia）",
    "o": [
     "①②③",
     "①③④",
@@ -443,7 +443,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "男性70歲患者，因急性腹痛到急診，意識清楚、體溫 38.5℃、心跳 110 次／分、呼吸速率 30次／分、血壓 140/82 mm Hg、白血球數目 12500/mm3、血清澱粉酵素（amylase）明顯昇高，診斷為急性胰臟炎、病情惡化造成腎衰竭與呼吸衰竭而插管，則此狀況較符合下列何項定義？",
+   "q": "男性70歲患者，因急性腹痛到急診，意識清楚、體溫 38.5℃、心跳 110 次／分、呼吸速率 30次／分、血壓 140/82 mm Hg、白血球數目 12500/mm³、血清澱粉酵素（amylase）明顯昇高，診斷為急性胰臟炎、病情惡化造成腎衰竭與呼吸衰竭而插管，則此狀況較符合下列何項定義？",
    "o": [
     "全身性發炎症候群（systemic inflammatory response syndrome）",
     "敗血症（sepsis）",
@@ -552,12 +552,12 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "使用高頻呼吸器時，下列何種措施有助於CO2之排除？",
+   "q": "使用高頻呼吸器時，下列何種措施有助於CO₂之排除？",
    "o": [
     "將氣管內管之氣囊（cuff）充飽氣",
     "放掉氣管內管氣囊（cuff）內之空氣",
     "降低高頻呼吸器之頻率",
-    "降低FiO2"
+    "降低FiO₂"
    ],
    "a": 1,
    "alt": [
@@ -609,7 +609,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "體外膜性二氧化碳移除機（ECCO2R）之敘述，下列何者錯誤？",
+   "q": "體外膜性二氧化碳移除機（ECCO₂R）之敘述，下列何者錯誤？",
    "o": [
     "它較體外膜性氧合機所需血流量大",
     "它可用於急性呼吸窘迫症候群患者",
@@ -626,9 +626,9 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "q": "病人發生下列何種情形，不考慮使用體外膜性氧合機（ECMO）？",
    "o": [
     "急性呼吸窘迫症候群oxygenation index＜10",
-    "胎便吸入症候群A-aDO2＞500四個小時以上",
+    "胎便吸入症候群A-aDO₂＞500四個小時以上",
     "創傷後嚴重tension pneumothorax以致心肺衰竭",
-    "PaO2／FiO2 ＜100，合併metabolic acidosis"
+    "PaO₂／FiO₂ ＜100，合併metabolic acidosis"
    ],
    "a": 0,
    "exp": "✅ (A) 氧合指數 OI＝FiO₂×平均氣道壓×100÷PaO₂。數值越高代表氧合障礙越嚴重，OI＜10 本身不足以支持使用 ECMO。\n❌ (B) 胎便吸入後肺泡－動脈氧分壓差長時間極高，提示嚴重氧合障礙，可評估體外支持。\n❌ (C) 張力性氣胸須立即減壓。矯正後若仍有難治性心肺衰竭，才可能考慮 ECMO。\n❌ (D) 氧合比低於 100 合併酸中毒應評估嚴重低氧及低灌流，若最佳治療無效可考慮 ECMO。\n📚 出處：氧合指數與可逆性難治性心肺衰竭的體外支持評估"
@@ -639,9 +639,9 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "type": "single",
    "q": "下列有關氦氧混合氣（heliox）之敘述，何者錯誤？",
    "o": [
-    "最佳之He：O2比例為20%O2 ，80% He",
+    "最佳之He：O₂比例為20%O₂，80% He",
     "He是鈍性氣體",
-    "相對於空氣或 O2，He之密度最高",
+    "相對於空氣或 O₂，He之密度最高",
     "He不易溶於體液中"
    ],
    "a": 2,
@@ -670,7 +670,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
     "降低 peak inspiratory pressure",
     "降低吸氣時間",
     "降低呼吸次數",
-    "PEEP 維持 4～10 cm H2O"
+    "PEEP 維持 4～10 cm H₂O"
    ],
    "a": 1,
    "exp": "✅ (B) 新生兒接受 VA-ECLS 後通常採肺休息設定。吸氣時間可保留約 0.5～1 秒，以較低壓力維持肺泡充氣，無須一律縮短。\n❌ (A) 降低吸氣峰壓可減少肺泡過度擴張。\n❌ (C) 膜肺分擔氣體交換後，可降低機械通氣頻率。\n❌ (D) 保留適量 PEEP 可避免肺泡塌陷，常用約 5～10 cmH₂O，另依氣漏等情況調整。\n📚 出處：[ELSO 新生兒呼吸支持指引：ECMO 期間的肺休息設定](https://www.biomedsimulation.com/wp-content/uploads/2025/04/ELSO_Guidelines_for_Neonatal_Respiratory_Support_2020.pdf#page=5)"
@@ -692,7 +692,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下列非侵襲性陽壓呼吸器之使用情況，何者比較不會造成二氧化碳再吸入（rebreathing ofCO2）？",
+   "q": "下列非侵襲性陽壓呼吸器之使用情況，何者比較不會造成二氧化碳再吸入（rebreathing ofCO₂）？",
    "o": [
     "全面罩非侵襲性陽壓呼吸器（use of a full face mask）",
     "低吐氣呼吸道陽壓（low EPAP)",
@@ -724,7 +724,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
     "吸入氧氣濃度小於0.4至0.5（inspiratory oxygen fraction＜0.4～0.5）",
     "潮氣容積大於5 mL/Kg",
     "無效腔容積和潮氣容積比值大於0.6（dead space volume/tidal volume＞0.6）",
-    "吸氣第0.1秒的壓力（P0.1）小於6 cm H2O"
+    "吸氣第0.1秒的壓力（P0.1）小於6 cm H₂O"
    ],
    "a": 2,
    "exp": "✅ (C) VD/VT＞0.6 表示每次呼吸超過六成是無效腔通氣，要維持相同肺泡通氣量，病人必須付出更多通氣功，對脫離不利。\n❌ (A) 只需較低 FiO₂ 即能維持氧合，是可評估自主呼吸的條件之一。\n❌ (B) 自主潮氣量大於約 5 mL/kg，符合傳統脫離評估的參考方向。\n❌ (D) P0.1 的壓力變化幅度未明顯升高，可作呼吸驅力的輔助指標，仍須結合自主呼吸測試。\n📚 出處：呼吸器脫離評估的無效腔比例與呼吸驅力"
@@ -748,7 +748,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "某20歲男性自火災現場被急救到醫院。呼吸治療師所測的SpO 2為95%，但是ABG的機器測得的SaO2為75%，則下列何者為最可能的解釋？",
+   "q": "某20歲男性自火災現場被急救到醫院。呼吸治療師所測的SpO₂為95%，但是ABG的機器測得的SaO₂為75%，則下列何者為最可能的解釋？",
    "o": [
     "血氧監測儀故障",
     "動脈血氣體分析儀的氧氣電極可能要更新",
@@ -762,7 +762,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "高小姐自高處摔落地面，造成數根肋骨骨折，吸入氧氣面罩濃度50%，其呼吸次數26次/min、SpO2 90%，下列敘述何者錯誤？",
+   "q": "高小姐自高處摔落地面，造成數根肋骨骨折，吸入氧氣面罩濃度50%，其呼吸次數26次/min、SpO₂ 90%，下列敘述何者錯誤？",
    "o": [
     "以Mask CPAP改善氧合能力",
     "blunt chest trauma會造成肺部水腫",
@@ -825,7 +825,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
     "Vital Capacity（VC）> 10 mL/kg",
     "Minute ventilation（MV）< 10 L /min",
     "Rapid shallow breathing index（RSBI）< 100 breaths/min/L",
-    "Maximum negative inspiratory pressure（MIP）≧ -10 cm H2O"
+    "Maximum negative inspiratory pressure（MIP）≧ -10 cm H₂O"
    ],
    "a": 3,
    "exp": "✅ (D) MIP 以負壓表示時，越負代表吸氣肌力越強。傳統參考值約為 −20 至 −30 cmH₂O 或更負，≥−10 反而可能表示肌力不足。\n❌ (A) 肺活量大於約 10 mL/kg，表示有一定的通氣儲備。\n❌ (B) 能以低於約 10 L/min 的分鐘通氣量維持血氣，是較有利的傳統指標。\n❌ (C) RSBI＝呼吸頻率÷潮氣量（L），小於 100 符合較少淺快呼吸的方向。\n📚 出處：傳統呼吸器脫離指標的最大吸氣負壓與淺快呼吸指數"
@@ -989,8 +989,8 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "q": "下列有關於左心發育不全症候群的呼吸器治療目標採用「四十原則」，那項情況不符合這個原則？",
    "o": [
     "pH > 7.40",
-    "PaO2 = 40 mm Hg",
-    "PaCO2 = 40 mm Hg",
+    "PaO₂ = 40 mm Hg",
+    "PaCO₂ = 40 mm Hg",
     "pH < 7.40"
    ],
    "a": 3
@@ -1017,7 +1017,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "o": [
     "Nitroglycerin 在劑量低於 1 µg/kg/min 時，其藥理作用是使冠狀動脈放鬆",
     "iNO 在低濃度（< 5 ppm）可以放鬆肺循環血管，高濃度（> 10 ppm）放鬆體循環血管",
-    "prostaglandin E1 可以選擇性放鬆肺循環的血管阻力，劑量從 0.1 µg/kg/min 開始",
+    "prostaglandin E₁ 可以選擇性放鬆肺循環的血管阻力，劑量從 0.1 µg/kg/min 開始",
     "phenoxybenzamine 抑制 alpha-adrenergic receptor，同時有極短的半衰期"
    ],
    "a": 0,
@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "q": "有關高頻振盪通氣（HFOV）的優點，下列何者錯誤？",
    "o": [
     "在整個呼吸過程中，氣道壓力及胸腔內壓均保持正值",
-    "可有效的提高 PaO2 及排出 CO2",
+    "可有效的提高 PaO₂ 及排出 CO₂",
     "干擾病人的自主呼吸，不易為病人接受",
     "可使用間歇正壓呼吸器作為脫離呼吸器（weaning）時的過渡方法"
    ],
@@ -1068,7 +1068,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "30歲男性，自訴氣喘病史6年，最近因上呼吸道感染，氣喘急性發作，每天使用氣管擴張劑6～8次，已經10天，因呼吸困難，至急診就醫，給予IV類固醇治療，二十分鐘內給予吸入性擴張劑二次，病患仍然覺得呼吸不順暢，其呼吸速率為14次／分，輕微使用呼吸輔助肌，動脈血氣體分析（ABG）: pH=7.301，PaO2=70 mm Hg，PaCO2=43 mm Hg，HCO3-=19 mEq/L，下列何項處置最適當？",
+   "q": "30歲男性，自訴氣喘病史6年，最近因上呼吸道感染，氣喘急性發作，每天使用氣管擴張劑6～8次，已經10天，因呼吸困難，至急診就醫，給予IV類固醇治療，二十分鐘內給予吸入性擴張劑二次，病患仍然覺得呼吸不順暢，其呼吸速率為14次／分，輕微使用呼吸輔助肌，動脈血氣體分析（ABG）: pH=7.301，PaO₂=70 mm Hg，PaCO₂=43 mm Hg，HCO₃⁻=19 mEq/L，下列何項處置最適當？",
    "o": [
     "再給予IV類固醇（劑量0.5 mg/Kg）",
     "馬上給經鼻陽壓呼吸器（nasal CPAP）防止呼吸衰竭",
@@ -1082,7 +1082,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "承上題，給予病患上述治療後，病患仍然覺得呼吸困難，使用呼吸輔助肌，動脈血氣體分析（ABG）：pH=7.205，PaO2=60 mm Hg，PaCO2=50 mm Hg，HCO3-=4 mEq/L，下列何項治療對病人最恰當？",
+   "q": "承上題，給予病患上述治療後，病患仍然覺得呼吸困難，使用呼吸輔助肌，動脈血氣體分析（ABG）：pH=7.205，PaO₂=60 mm Hg，PaCO₂=50 mm Hg，HCO₃⁻=4 mEq/L，下列何項治療對病人最恰當？",
    "o": [
     "給予氣管插管，使用呼吸器治療",
     "再使用經鼻陽壓呼吸器（Nasal CPAP），減少病人插管不適",
@@ -1095,7 +1095,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "陳先生72歲，診斷成人慢性阻塞性肺疾5年，因呼吸困難至急診室就醫，意識仍清楚，仍可以配合檢查，呼吸速率每分鐘26次，理學檢查發現兩側吐氣期喘鳴聲，呼吸時需要用呼吸輔助肌，未給氧氣之動脈血pH:7.24，PaCO2:65 mm Hg，PaO2:62 mm Hg，這是屬於何種型態之呼吸衰竭？",
+   "q": "陳先生72歲，診斷成人慢性阻塞性肺疾5年，因呼吸困難至急診室就醫，意識仍清楚，仍可以配合檢查，呼吸速率每分鐘26次，理學檢查發現兩側吐氣期喘鳴聲，呼吸時需要用呼吸輔助肌，未給氧氣之動脈血pH:7.24，PaCO₂:65 mm Hg，PaO₂:62 mm Hg，這是屬於何種型態之呼吸衰竭？",
    "o": [
     "急性呼吸酸中毒（Acute respiratory acidosis）",
     "代償性急性呼吸酸中毒（Compensated acute respiratory acidosis）",

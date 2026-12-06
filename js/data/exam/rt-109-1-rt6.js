@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt6'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "在門診有一位55歲男性，主訴最近半年來有運動性呼吸困難，無特殊過去病史。經肺功能檢查後發現FEV1＝2.8 L（92%）、FVC＝3.4 L（94%）、DLco＝10.2 mL/min/mm Hg（45%）。下列那一項最有可能是此病人呼吸困難的病因？",
+   "q": "在門診有一位55歲男性，主訴最近半年來有運動性呼吸困難，無特殊過去病史。經肺功能檢查後發現FEV₁ ＝2.8 L（92%）、FVC＝3.4 L（94%）、DLco＝10.2 mL/min/mm Hg（45%）。下列那一項最有可能是此病人呼吸困難的病因？",
    "o": [
     "阻塞型肺疾病（obstructive pulmonary disease）",
     "限制型肺疾病（restrictive pulmonary disease）",
@@ -171,7 +171,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt6'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "一位慢性阻塞性肺病患者因急性發作經急診處理48小時後住院治療，病情改善後回家，一個月後回到門診，他的肺功能FEV1/FVC＜70%， FEV1 52% predicted，白天走路大概100公尺就需要休息，依2017年GOLD版本的分級是：",
+   "q": "一位慢性阻塞性肺病患者因急性發作經急診處理48小時後住院治療，病情改善後回家，一個月後回到門診，他的肺功能FEV₁/FVC＜70%， FEV₁ 52% predicted，白天走路大概100公尺就需要休息，依2017年GOLD版本的分級是：",
    "o": [
     "GOLD II，Group D",
     "GOLD III，Group B",
@@ -216,8 +216,8 @@ window.APP_EXAM_PAPERS['rt-109-1-rt6'] = {
    "q": "某病人因氣喘急性發作至急診室就診，下列敘述何者錯誤？",
    "o": [
     "可給予連續吸入霧化（nebulized）短效型支氣管擴張劑",
-    "可考慮給予靜脈注射硫酸鎂（MgSO4）",
-    "動脈血氧氣體分析PaCO2呈現正常值，代表病人呼吸功能呈現穩定狀況",
+    "可考慮給予靜脈注射硫酸鎂（MgSO₄）",
+    "動脈血氧氣體分析PaCO₂呈現正常值，代表病人呼吸功能呈現穩定狀況",
     "給予短效型支氣管擴張劑後仍呼吸困難併尖峰流速低於基準值70%，需安排住院治療"
    ],
    "a": 2
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt6'] = {
    "q": "慢性阻塞性肺病（COPD）病人，經醫師評估需使用長期氧氣治療，下列敘述何者錯誤？",
    "o": [
     "臨床試驗證實使用長期氧氣治療可減少死亡率",
-    "病人平時休息狀況不使用氧氣下，SpO2 < 88% 可建議使用",
+    "病人平時休息狀況不使用氧氣下，SpO₂ < 88% 可建議使用",
     "建議連續使用，每日至少需達12小時",
     "病人因急性惡化，血氧狀況符合使用條件，1到2個月後應再評估一次使用適應症"
    ],
@@ -298,8 +298,8 @@ window.APP_EXAM_PAPERS['rt-109-1-rt6'] = {
    "type": "single",
    "q": "從GOLD 2001年guideline開始，建議採用下列何項肺功能檢查結果，作為慢性阻塞性肺病（COPD）嚴重度分類的依據？",
    "o": [
-    "第一秒用力吐氣容積（forced expiratory volume in one second，FEV1）",
-    "一秒率（FEV1/FVC）",
+    "第一秒用力吐氣容積（forced expiratory volume in one second，FEV₁）",
+    "一秒率（FEV₁/FVC）",
     "肺瀰散量（diffusing capacity）",
     "全肺容積（total lung capacity，TLC）"
    ],
@@ -338,7 +338,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt6'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "慢性阻塞性肺病（COPD）病人， 走路時跟不上和他同年紀的朋友，甚至需要停下來喘口氣，定期回診一年來，醫師未曾因急性惡化給予特別治療。這次肺功能檢查（post-bronchodilator test）顯示FEV1/FVC：60%，FEV1為正常預測值的60%， 下列何種治療藥物最不適宜？",
+   "q": "慢性阻塞性肺病（COPD）病人， 走路時跟不上和他同年紀的朋友，甚至需要停下來喘口氣，定期回診一年來，醫師未曾因急性惡化給予特別治療。這次肺功能檢查（post-bronchodilator test）顯示FEV₁/FVC：60%，FEV₁為正常預測值的60%， 下列何種治療藥物最不適宜？",
    "o": [
     "Vilanterol/Umeclidinium",
     "Tiotropium",
@@ -594,7 +594,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt6'] = {
     "胸部X光攝影往往呈現大片肺葉或全肺塌陷",
     "動脈血氣體分析通常為正常",
     "病人常有突發之呼吸困難及胸痛",
-    "動脈血氣體分析常見PaCO2太高"
+    "動脈血氣體分析常見PaCO₂太高"
    ],
    "a": 2,
    "exp": "✅ (C) 急性肺栓塞常突然氣促；周邊肺梗塞刺激肋膜時，可出現吸氣加劇的胸痛。\n❌ (A) 胸片可正常或僅有非特異性變化，大片肺葉或全肺塌陷並非典型表現。\n❌ (B) 血氣可能正常，但常見低血氧及肺泡－動脈氧分壓差增大。\n❌ (D) 急性期常因過度通氣使PaCO₂下降，明顯升高較少見。\n📚 出處：急性肺栓塞－臨床表現、胸部影像與動脈血氣"
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt6'] = {
     "肺活量小於預測值的60%",
     "夜間出現低血氧",
     "活動時出現呼吸困難",
-    "最大用力鼻吸氣壓力（maximal sniff nasal inspiratory pressure）大於-50 cm H2O"
+    "最大用力鼻吸氣壓力（maximal sniff nasal inspiratory pressure）大於-50 cm H₂O"
    ],
    "a": 1
   },
@@ -911,7 +911,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt6'] = {
    "q": "Level 1的睡眠檢查不包括：",
    "o": [
     "腦波（EEG）、眼震圖（EOG）、肌電圖（EMG）",
-    "呼吸氣流（airflow）、脈動式血氧分析（SpO2）",
+    "呼吸氣流（airflow）、脈動式血氧分析（SpO₂）",
     "須在醫療機構（facility based）進行檢查",
     "鼾聲記錄麥克風"
    ],
@@ -1058,7 +1058,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt6'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "在二氧化碳測量儀（capnography）測得之end-tidal CO2和動脈血液二氧化碳分壓相差過大時，下列何者情況最不可能出現？",
+   "q": "在二氧化碳測量儀（capnography）測得之end-tidal CO₂和動脈血液二氧化碳分壓相差過大時，下列何者情況最不可能出現？",
    "o": [
     "心輸出量減少",
     "嚴重呼吸道阻塞",

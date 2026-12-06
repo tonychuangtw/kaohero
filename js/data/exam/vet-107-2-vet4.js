@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['vet-107-2-vet4'] = {
    "type": "single",
    "q": "牛大腦皮質壞死症與下列何種維生素缺乏有關？",
    "o": [
-    "B2",
+    "B₂",
     "B1",
     "B6",
     "B12"

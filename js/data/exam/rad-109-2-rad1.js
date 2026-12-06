@@ -636,7 +636,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad1'] = {
    "type": "single",
    "q": "下列有關交感神經系統活化對心肌細胞收縮影響的敘述，何者錯誤？",
    "o": [
-    "細胞膜上鈣離子通道（Ca2+ channels）通透性增加",
+    "細胞膜上鈣離子通道（Ca²⁺ channels）通透性增加",
     "細胞內鈣離子濃度增加",
     "收縮力增加",
     "收縮週期增長"
@@ -664,10 +664,10 @@ window.APP_EXAM_PAPERS['rad-109-2-rad1'] = {
    "type": "single",
    "q": "下列何者並未參與竇房結（SA node）自發性產生動作電位（action potential）的過程？",
    "o": [
-    "電壓依賴型鈉離子通道（voltage-gated Na+ channels）",
-    "F型鈉離子通道（F-type Na+ channels）",
-    "L型鈣離子通道（L-type Ca2+ channels）",
-    "鉀離子通道（K+ channels）"
+    "電壓依賴型鈉離子通道（voltage-gated Na⁺ channels）",
+    "F型鈉離子通道（F-type Na⁺ channels）",
+    "L型鈣離子通道（L-type Ca²⁺ channels）",
+    "鉀離子通道（K⁺ channels）"
    ],
    "a": 0,
    "exp": "✅ (A) 典型竇房結中央起搏細胞的動作電位上升支由鈣離子內流形成，一般工作心肌使用的快速電壓依賴型鈉通道不負責此上升支。\n❌ (B) F 型起搏通道在超極化時開啟，產生淨內向電流，促進自發去極化。\n❌ (C) L 型鈣通道開啟，形成動作電位上升支。\n❌ (D) 鉀通道開啟使鉀外流，促進再極化。\n📚 出處：心血管生理學「竇房結起搏電位與離子電流」"
@@ -679,7 +679,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad1'] = {
    "q": "下列何者是快速緩解冠狀動脈栓塞引發急性心絞痛最有效的方法？",
    "o": [
     "活化副交感神經，使冠狀動脈擴張增加血流",
-    "降低花生四烯酸（arachidonic acid）之代謝產物PGI2產生",
+    "降低花生四烯酸（arachidonic acid）之代謝產物PGI₂產生",
     "促進內皮細胞分泌組織因子（tissue factor），減緩血液凝固",
     "服用nitroglycerin藥物"
    ],

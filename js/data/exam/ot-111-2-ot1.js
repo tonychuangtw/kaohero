@@ -623,8 +623,8 @@ window.APP_EXAM_PAPERS['ot-111-2-ot1'] = {
    "type": "single",
    "q": "在骨骼肌收縮過程中，有關ATP功能的敘述，下列何者正確？",
    "o": [
-    "鈉鉀幫浦（Na+/K+ pump）利用ATP水解產生動作電位，促進骨骼肌收縮",
-    "鈣幫浦（Ca2+ pump）利用ATP水解回收鈣離子到肌漿網（sarcoplasmic reticulum），使骨骼肌放鬆",
+    "鈉鉀幫浦（Na⁺/K⁺ pump）利用ATP水解產生動作電位，促進骨骼肌收縮",
+    "鈣幫浦（Ca²⁺ pump）利用ATP水解回收鈣離子到肌漿網（sarcoplasmic reticulum），使骨骼肌放鬆",
     "肌凝蛋白（myosin）利用ATP水解產生高能狀態的橫橋（cross-bridge），進而與肌動蛋白（actin）分離",
     "大量ATP在骨骼肌內堆積，造成肌凝蛋白（myosin）與肌動蛋白（actin）結合，產生屍殭（rigor mortis）現象"
    ],
@@ -879,7 +879,7 @@ window.APP_EXAM_PAPERS['ot-111-2-ot1'] = {
    "o": [
     "靜止膜電位的計算，必須考慮到細胞膜對於不同離子具有不同的通透性",
     "細胞內的氯離子濃度低於細胞外的氯離子濃度",
-    "鈉鉀幫浦（Na+/K+ ATPase）的存在，造成鈉離子和鉀離子在細胞內外濃度不同",
+    "鈉鉀幫浦（Na⁺/K⁺ ATPase）的存在，造成鈉離子和鉀離子在細胞內外濃度不同",
     "細胞的靜止膜電位最接近於鈉離子的平衡電位（equilibrium potential）"
    ],
    "a": 3,

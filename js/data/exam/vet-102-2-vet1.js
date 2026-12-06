@@ -118,7 +118,7 @@ window.APP_EXAM_PAPERS['vet-102-2-vet1'] = {
    "type": "single",
    "q": "下列何者不是血管壁止血小栓（hemostatic plug）形成後期所誘發的抗凝血因子？",
    "o": [
-    "thromboxane A2",
+    "thromboxane A₂",
     "thrombomodulin",
     "tissue plasminogen activator",
     "tissue factor pathway inhibitor"
@@ -650,7 +650,7 @@ window.APP_EXAM_PAPERS['vet-102-2-vet1'] = {
    "type": "single",
    "q": "母豬因食入何種黴菌毒素常會引起外陰戶紅腫？",
    "o": [
-    "黃麴毒素（aflatoxin B1)",
+    "黃麴毒素（aflatoxin B₁)",
     "褚麴毒素（ochratoxin A）",
     "伏馬鐮孢毒素（fumonisins）",
     "玉米赤黴烯酮（zearalenone）"

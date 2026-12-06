@@ -36,7 +36,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt6'] = {
    "q": "嚴重慢性阻塞性肺病（COPD）其肺功能表現，下列何者錯誤？",
    "o": [
     "一氧化碳瀰散（DLco）上升",
-    "一秒率（FEV1/FVC）下降",
+    "一秒率（FEV₁/FVC）下降",
     "吸氣容量（IC）下降",
     "殘餘容積（RV）上升"
    ],
@@ -104,10 +104,10 @@ window.APP_EXAM_PAPERS['rt-107-1-rt6'] = {
    "type": "single",
    "q": "臨床上經常使用經皮非侵襲性血氧和二氧化碳監測，下列何者錯誤？",
    "o": [
-    "影響經皮非侵襲性血氧監測值PtcO2除以動脈血氧PaO2比值（PtcO2/ PaO2）最重要的因素為年紀與膚色",
-    "經皮非侵襲性血氧監測值 PtcO2除以動脈血氧 PaO2 比值（PtcO2/ PaO2），年紀越大越低",
-    "因為經皮非侵襲性血氧監測的數字會受到周邊組織灌流的影響，所以在休克或脫水的病人，因為周邊血管收縮，微血管血流不足，因此經皮血氧監測值 PtcO2可能比較低",
-    "相較於經皮血氧監測，經皮二氧化碳監測值（PtcCO2）與血中二氧化碳（PaCO2）值反而一致性更高"
+    "影響經皮非侵襲性血氧監測值PtcO₂除以動脈血氧PaO₂比值（PtcO₂/ PaO₂）最重要的因素為年紀與膚色",
+    "經皮非侵襲性血氧監測值 PtcO₂除以動脈血氧 PaO2 比值（PtcO₂/ PaO₂），年紀越大越低",
+    "因為經皮非侵襲性血氧監測的數字會受到周邊組織灌流的影響，所以在休克或脫水的病人，因為周邊血管收縮，微血管血流不足，因此經皮血氧監測值 PtcO₂可能比較低",
+    "相較於經皮血氧監測，經皮二氧化碳監測值（PtcCO₂）與血中二氧化碳（PaCO₂）值反而一致性更高"
    ],
    "a": 0,
    "exp": "✅ (A) 經皮氧分壓受皮膚厚度、局部灌流與電極溫度影響。此法以電極測量透過皮膚的氧，膚色並非該比值的主要決定因素。\n❌ (B) 隨年齡增加，氧透過皮膚的條件改變，比值通常下降。\n❌ (C) 休克或嚴重脫水會減少皮膚灌流，使經皮氧分壓偏低。\n❌ (D) 二氧化碳較易擴散，經皮值通常較能反映動脈二氧化碳的變化。\n📚 出處：經皮氧分壓與二氧化碳分壓監測原理"
@@ -144,7 +144,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt6'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "氣喘急性發作（acute asthma attack），病情惡化，動脈血氣體分析狀況如下表，何者最危急？血氧分析狀況 PaO2 PaCO2 pHI normal decreased increasedII decreased decreased increasedIII decreased normal normal",
+   "q": "氣喘急性發作（acute asthma attack），病情惡化，動脈血氣體分析狀況如下表，何者最危急？血氧分析狀況 PaO₂ PaCO₂ pHI normal decreased increasedII decreased decreased increasedIII decreased normal normal",
    "o": [
     "I",
     "II",
@@ -161,7 +161,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt6'] = {
    "type": "single",
    "q": "有關呼吸道治療藥物作用機轉的敘述，下列何者錯誤？",
    "o": [
-    "formoterol：short acting β2 agonist（SABA）",
+    "formoterol：short acting β₂ agonist（SABA）",
     "ipratropium：short acting anti-muscarinics（SAMA）",
     "roflumilast：phosphodiesterase-4 inhibitors",
     "theophylline：non-selective phophodiesterase"
@@ -175,10 +175,10 @@ window.APP_EXAM_PAPERS['rt-107-1-rt6'] = {
    "type": "single",
    "q": "支氣管擴張試驗（bronchodilator test）陽性反應的常用定義為：經吸入支氣管擴張劑後，肺功能呈現下列何種變化？",
    "o": [
-    "第一秒用力吐氣容積（FEV1）增加12%及200 mL以上",
-    "一秒率（FEV1/FVC）增加12%或200 mL以上",
-    "第一秒用力吐氣容積（FEV1）增加20%及120 mL以上",
-    "一秒率（FEV1/FVC）增加20%或120 mL以上"
+    "第一秒用力吐氣容積（FEV₁）增加12%及200 mL以上",
+    "一秒率（FEV₁/FVC）增加12%或200 mL以上",
+    "第一秒用力吐氣容積（FEV₁）增加20%及120 mL以上",
+    "一秒率（FEV₁/FVC）增加20%或120 mL以上"
    ],
    "a": 0,
    "exp": "✅ (A) 依本題採用的傳統成人標準，FEV1 較用藥前增加至少 12%，且絕對增加至少 200 mL，即符合陽性反應。\n❌ (B) FEV1/FVC 是比值，無法用 mL 表示其增量。\n❌ (C) 120 mL 未達傳統標準的絕對增量門檻。\n❌ (D) 此處應比較 FEV1 或 FVC 的變化，且傳統兩項門檻須同時達到。\n📚 出處：[ERS／ATS 肺功能判讀標準：支氣管擴張反應與新舊判準](https://publications.ersnet.org/highwire_display/entity_view/node/590225/full)"
@@ -232,7 +232,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt6'] = {
    "o": [
     "可以由支氣管擴張試驗，來評估氣道阻塞的可逆性",
     "可以由FEF25-75%來評估小氣道的阻塞程度",
-    "可以由FEV5來取代FVC的測量，以減少用力吐氣產生昏厥的風險",
+    "可以由FEV₅來取代FVC的測量，以減少用力吐氣產生昏厥的風險",
     "一般氣喘病人DLco可以是正常或增加"
    ],
    "a": 2,
@@ -272,8 +272,8 @@ window.APP_EXAM_PAPERS['rt-107-1-rt6'] = {
    "type": "single",
    "q": "關於氣喘（asthma）急性發作，下列敘述何者正確？",
    "o": [
-    "PaCO2常因過度換氣，較為降低",
-    "常因呼吸道阻塞，而引起HCO3-上升",
+    "PaCO₂常因過度換氣，較為降低",
+    "常因呼吸道阻塞，而引起HCO₃⁻上升",
     "因為換氣阻礙，pH一定會下降",
     "為避免呼吸抑制，不應給予氧氣"
    ],
@@ -300,10 +300,10 @@ window.APP_EXAM_PAPERS['rt-107-1-rt6'] = {
    "type": "single",
    "q": "關於慢性阻塞性肺病（COPD）的肺功能，何者錯誤？",
    "o": [
-    "持續戒菸者，第一秒用力吐氣容積（forced expiratory volume in one second，FEV1）每年下降速度減緩",
+    "持續戒菸者，第一秒用力吐氣容積（forced expiratory volume in one second，FEV₁）每年下降速度減緩",
     "慢性支氣管炎（chronic bronchitis）患者容易呈現氣體擴散能力下降（diffusion capacity impairment）",
     "肺氣腫（emphysema）患者容易呈現的肺順應性（compliance）增加",
-    "慢性支氣管炎及肺氣腫患者的用力呼氣一秒率（FEV1/FVC）皆會下降"
+    "慢性支氣管炎及肺氣腫患者的用力呼氣一秒率（FEV₁/FVC）皆會下降"
    ],
    "a": 1,
    "exp": "✅ (B) 單純慢性支氣管炎主要侵犯氣道，肺泡交換面積較能保留，DLCO 通常正常。明顯下降時應考慮合併肺氣腫等病變。\n❌ (A) 持續戒菸可減緩 FEV1 每年下降的速度。\n❌ (C) 肺氣腫破壞彈性組織，肺回縮力減弱，靜態肺順應性增加。\n❌ (D) 在已符合 COPD 診斷的病人，兩種表現都可有持續性呼氣阻塞，FEV1/FVC 下降。\n📚 出處：慢性支氣管炎與肺氣腫的肺功能差異"
@@ -329,7 +329,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt6'] = {
    "q": "在慢性阻塞性肺病（COPD）患者，合併使用吸入型類固醇及長效乙二型支氣管擴張劑，下列敘述何者正確？",
    "o": [
     "能降低患者急性惡化發生率",
-    "能降低患者急性惡化發生率及減緩第一秒用力吐氣容積（forced expiratory volume in one second，FEV1）每年下降的速度",
+    "能降低患者急性惡化發生率及減緩第一秒用力吐氣容積（forced expiratory volume in one second，FEV₁）每年下降的速度",
     "能改善患者存活率",
     "能降低患者急性惡化發生率並改善患者存活率"
    ],
@@ -339,7 +339,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt6'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "慢性阻塞性肺病（COPD）病人，走路時跟不上和他同年紀的朋友，甚至需要停下來喘口氣，定期回診一年來，醫師未曾因急性惡化給予特別治療。這次肺功能檢查（post-bronchodilator test）顯示FEV1/FVC：60%，FEV1為正常預測值的60%，這位病人屬於COPD 的何種分群？",
+   "q": "慢性阻塞性肺病（COPD）病人，走路時跟不上和他同年紀的朋友，甚至需要停下來喘口氣，定期回診一年來，醫師未曾因急性惡化給予特別治療。這次肺功能檢查（post-bronchodilator test）顯示FEV₁/FVC：60%，FEV₁為正常預測值的60%，這位病人屬於COPD 的何種分群？",
    "o": [
     "A",
     "B",
@@ -537,8 +537,8 @@ window.APP_EXAM_PAPERS['rt-107-1-rt6'] = {
    "q": "有關特發性肺纖維化（IPF）的肺功能敘述，下列何者錯誤？",
    "o": [
     "侷限性通氣障礙",
-    "一秒率（FEV1/FVC）正常（preserved）",
-    "第一秒用力吐氣容積（FEV1）下降",
+    "一秒率（FEV₁/FVC）正常（preserved）",
+    "第一秒用力吐氣容積（FEV₁）下降",
     "一氧化碳瀰散（DLco）的變化對於疾病進展的預測最不敏感"
    ],
    "a": 3,
@@ -908,7 +908,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt6'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "一位慢性阻塞性肺病（COPD）患者因為夜間打鼾，白天嗜睡，接受睡眠生理檢查，其睡眠結構圖（hypnogram）結果如下，AHI：78.4/hr，lowest SpO2：43%，saturation < 90%：48.3%。下列治療建議何者最為適當？",
+   "q": "一位慢性阻塞性肺病（COPD）患者因為夜間打鼾，白天嗜睡，接受睡眠生理檢查，其睡眠結構圖（hypnogram）結果如下，AHI：78.4/hr，lowest SpO₂：43%，saturation < 90%：48.3%。下列治療建議何者最為適當？",
    "o": [
     "為重度睡眠呼吸中止症，安排Auto-CPAP以決定適當治療壓力",
     "疑似有換氣低下狀況，安排晨間動脈氣體檢查以及經皮二氧化碳測試之CPAP調整測試，以決定適當治療壓力",
@@ -1081,7 +1081,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt6'] = {
     "體重增加",
     "孕婦戒菸，可避免胎兒出生體重過低",
     "降低肺癌、心肌梗塞發生機率",
-    "抽菸引起第一秒用力吐氣容積（FEV1）下降，戒菸後會恢復"
+    "抽菸引起第一秒用力吐氣容積（FEV₁）下降，戒菸後會恢復"
    ],
    "a": 3,
    "exp": "✅ (D) 戒菸可減緩日後 FEV1 下降，早期也可能小幅回升，但已形成的肺泡破壞與固定性氣流阻塞通常無法完全恢復。\n❌ (A) 戒菸後食慾及代謝可改變，部分人會增加體重。\n❌ (B) 孕期戒菸可降低胎兒生長受限及低出生體重的風險，越早戒菸效益越大。\n❌ (C) 戒菸可降低後續罹患肺癌及心肌梗塞的風險。\n📚 出處：戒菸對肺功能下降、妊娠結果及心血管風險的影響"

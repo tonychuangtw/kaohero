@@ -116,7 +116,7 @@ window.APP_EXAM_PAPERS['vet-107-2-vet6'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "某疾病能在感染族群中維持或者散播，代表其基礎複製數（basic reproductive number，R0）至少大於多少數值？",
+   "q": "某疾病能在感染族群中維持或者散播，代表其基礎複製數（basic reproductive number，R₀）至少大於多少數值？",
    "o": [
     "100",
     "10",
@@ -147,8 +147,8 @@ window.APP_EXAM_PAPERS['vet-107-2-vet6'] = {
    "q": "下列有關疾病的發生和分布的敘述，何者錯誤？",
    "o": [
     "感受性動物密度愈高，流行病曲線之發展期（progressive stage）愈陡峭",
-    "潛伏期短的流行病曲線呈右傾（negatively skewed ）",
-    "當基本複製數R0＜1時，表示此疾病的流行便會中止",
+    "潛伏期短的流行病曲線呈右傾（negatively skewed）",
+    "當基本複製數R₀＜1時，表示此疾病的流行便會中止",
     "要判定某疾病在一族群中是否為流行性（epidemic），必須先知道其地方性流行程度"
    ],
    "a": 1,

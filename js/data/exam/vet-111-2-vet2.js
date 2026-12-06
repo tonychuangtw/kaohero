@@ -22,9 +22,9 @@ window.APP_EXAM_PAPERS['vet-111-2-vet2'] = {
    "q": "下列何者最適合用來描述tobramycin 於治療 G (-) 好氧性細菌感染時之藥物動力學與藥效學（PK/PD）間的關係？",
    "o": [
     "T＞MIC",
-    "LD50/ED50",
+    "LD₅₀/ED₅₀",
     "Cmax/MIC",
-    "AUC24/ED50"
+    "AUC₂₄/ED₅₀"
    ],
    "a": 2,
    "exp": "✅ (C) Tobramycin 屬胺基醣苷類，具有濃度依賴性殺菌作用。藥物峰值濃度相對於最低抑菌濃度愈高，通常殺菌效果愈強。\n❌ (A) T＞MIC 衡量濃度高於 MIC 的時間，較適合描述 β-內醯胺類。\n❌ (B) LD50／ED50 是治療指數，用來比較致死劑量與有效劑量。\n❌ (D) 衡量抗菌藥總暴露量時常用 AUC24／MIC，分母應反映菌株敏感性。\n📚 出處：抗菌藥物動力學與藥效學－濃度依賴性殺菌"
@@ -198,7 +198,7 @@ window.APP_EXAM_PAPERS['vet-111-2-vet2'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列那種藥物最可能與α1-酸性醣蛋白（α1-acid glycoprotein）結合？",
+   "q": "下列那種藥物最可能與α₁-酸性醣蛋白（α₁-acid glycoprotein）結合？",
    "o": [
     "cephalosporins",
     "furosemide",
@@ -409,10 +409,10 @@ window.APP_EXAM_PAPERS['vet-111-2-vet2'] = {
    "type": "single",
    "q": "下列何者與ionophore antibiotics造成離子變化而導致細胞死亡產生中毒症狀有關？",
    "o": [
-    "增加細胞內的K+和細胞外的Na+",
-    "減少細胞內的Na+和增加細胞外的K+",
-    "增加細胞內的Ca2+和細胞外的K+",
-    "增加細胞內的Ca2+和減少細胞外的K+"
+    "增加細胞內的K⁺和細胞外的Na⁺",
+    "減少細胞內的Na⁺和增加細胞外的K⁺",
+    "增加細胞內的Ca²⁺和細胞外的K⁺",
+    "增加細胞內的Ca²⁺和減少細胞外的K⁺"
    ],
    "a": 2,
    "exp": "✅ (C) 離子載體破壞跨膜離子梯度，典型變化包括鉀離子外流及細胞內鈣超載。鈣超載會損害粒線體，心肌與骨骼肌尤其易受傷。\n❌ (A) 鉀外流使細胞內鉀下降，並非增加。\n❌ (B) 以 monensin 為例，鈉進入細胞，使細胞內鈉上升。\n❌ (D) 細胞內鈣增加的方向正確，但鉀外流會使細胞外鉀增加。\n📚 出處：獸醫毒理學－離子載體抗生素引起的肌肉毒性"
@@ -574,7 +574,7 @@ window.APP_EXAM_PAPERS['vet-111-2-vet2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為競爭性α2-腎上腺素性受體拮抗劑，且投予過量會造成動物之高血壓？",
+   "q": "下列何者為競爭性α₂-腎上腺素性受體拮抗劑，且投予過量會造成動物之高血壓？",
    "o": [
     "propranolol",
     "phenoxybenzamine",
@@ -674,7 +674,7 @@ window.APP_EXAM_PAPERS['vet-111-2-vet2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列藥物何者是選擇性β2腎上腺素性－致效劑（β2 adrenergic-agonist）？",
+   "q": "下列藥物何者是選擇性β₂腎上腺素性－致效劑（β₂ adrenergic-agonist）？",
    "o": [
     "epinephrine",
     "terbutaline",
@@ -692,7 +692,7 @@ window.APP_EXAM_PAPERS['vet-111-2-vet2'] = {
    "o": [
     "會造成反射性心跳加速",
     "可用於降低犬貓尿道括約肌的緊張度",
-    "為專一性α1受體致效劑",
+    "為專一性α₁受體致效劑",
     "可用於處理馬之蹄葉炎"
    ],
    "a": 2,
@@ -787,7 +787,7 @@ window.APP_EXAM_PAPERS['vet-111-2-vet2'] = {
    "type": "single",
    "q": "Clopidogrel抗血小板凝集之作用機制為何？",
    "o": [
-    "阻斷血小板P2Y12受體與ADP之作用",
+    "阻斷血小板P2Y₁₂受體與ADP之作用",
     "抑制thromboxane受體與arachidonic acid之作用",
     "抑制phosphodiesterase III之作用",
     "阻斷GpIIb-IIIa受體與fibrinogen結合"
@@ -829,7 +829,7 @@ window.APP_EXAM_PAPERS['vet-111-2-vet2'] = {
    "type": "single",
    "q": "有關misoprostol的敘述，下列何者錯誤？",
    "o": [
-    "prostaglandin E1 (PGE1) 衍生物",
+    "prostaglandin E₁ (PGE₁) 衍生物",
     "抑制壁細胞胃酸的分泌",
     "可用於預防流產",
     "可能引起下痢、腹痛等不良反應"
@@ -858,8 +858,8 @@ window.APP_EXAM_PAPERS['vet-111-2-vet2'] = {
    "q": "Neostigmine可作為胃腸促動劑，其作用機制為何？",
    "o": [
     "抑制acetylcholinesterase",
-    "5-HT4 受體致效劑",
-    "dopamine-2 受體拮抗劑",
+    "5-HT₄ 受體致效劑",
+    "dopamine-₂ 受體拮抗劑",
     "cholinergic受體致效劑"
    ],
    "a": 0,
@@ -997,8 +997,8 @@ window.APP_EXAM_PAPERS['vet-111-2-vet2'] = {
    "o": [
     "阻斷α-腎上腺素性受體",
     "阻斷多巴胺（dopamine）組織胺受體",
-    "阻斷5-HT1-組織胺受體",
-    "阻斷5-HT3-組織胺受體"
+    "阻斷5-HT₁-組織胺受體",
+    "阻斷5-HT₃-組織胺受體"
    ],
    "a": 0
   },

@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph5'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "有關β2-agonists支氣管擴張劑之敘述，下列何者正確？",
+   "q": "有關β₂-agonists支氣管擴張劑之敘述，下列何者正確？",
    "o": [
     "albuterol為長效型",
     "salbutamol為長效型",
@@ -287,10 +287,10 @@ window.APP_EXAM_PAPERS['pha-105-1-ph5'] = {
    "type": "single",
    "q": "有關氣喘之治療，下列敘述何者最適當？",
    "o": [
-    "無論氣喘嚴重度，皆應選擇長效吸入型β2-agonists做為緩解藥品",
+    "無論氣喘嚴重度，皆應選擇長效吸入型β₂-agonists做為緩解藥品",
     "氣喘控制良好3週後，可考慮降階治療",
     "低劑量吸入型類固醇為氣喘第2階治療的首選控制藥品",
-    "低劑量吸入型類固醇合併短效吸入型β2-agonists為氣喘第3階治療的首選控制藥品"
+    "低劑量吸入型類固醇合併短效吸入型β₂-agonists為氣喘第3階治療的首選控制藥品"
    ],
    "a": 2,
    "exp": "✅ (C) 第 2 階治療的首選控制藥品是低劑量吸入型類固醇。\n❌ (A) 長效 β2 促效劑不可作為緩解藥（且不可單獨使用）。\n❌ (B) 應在控制良好維持 3 個月後才考慮降階。\n❌ (D) 第 3 階的首選是低劑量吸入型類固醇「加長效」β2 促效劑，短效者只作緩解用。\n📚 出處：GINA Guideline"
@@ -724,7 +724,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph5'] = {
     "methimazole及PTU均有agranulocytosis副作用，高劑量methimazole較任何劑量之PTU容易發生",
     "methimazole效果良好，且可每日服用一次，若無用藥禁忌，為首選藥品",
     "methimazole為thyroid storm的首選藥品",
-    "二者均可抑制T4的產生，PTU同時具有抑制T4轉變成T3的作用"
+    "二者均可抑制T₄的產生，PTU同時具有抑制T₄轉變成T₃的作用"
    ],
    "a": 2,
    "exp": "✅ (C) 本題選錯誤者。甲狀腺風暴的首選是 PTU，因為它同時抑制周邊 T4 轉為 T3。\n❌ (A) 顆粒性白血球缺乏在高劑量 methimazole 的風險確實較高。\n❌ (B) methimazole 半衰期長可每日一次，一般情況為首選。\n❌ (D) 兩者都抑制甲狀腺過氧化酶，PTU 另具抑制周邊轉換的作用。\n📚 出處：Applied Therapeutics—Thyroid Disorders"
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph5'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "病人準備接受第3次的化療，檢驗值：WBC 1,500 cells/mm3；RBC 4,000 cells/mm3；platelet 10,000 cells/mm3，下列何種處置最適當？",
+   "q": "病人準備接受第3次的化療，檢驗值：WBC 1,500 cells/mm³；RBC 4,000 cells/mm³；platelet 10,000 cells/mm³，下列何種處置最適當？",
    "o": [
     "給與G-CSF即可繼續化療",
     "輸血小板後即可繼續化療",
@@ -917,9 +917,9 @@ window.APP_EXAM_PAPERS['pha-105-1-ph5'] = {
    "type": "single",
    "q": "Doxorubicin終身累積劑量超過多少，心臟毒性發生率會明顯升高？",
    "o": [
-    "＞350～450 mg/m2",
+    "＞350～450 mg/m²",
     "＞350～450 mg/kg",
-    "＞450～550 mg/m2",
+    "＞450～550 mg/m²",
     "＞450～550 mg"
    ],
    "a": 2,
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph5'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "某指示藥品錠劑，成分包括：NaHCO3 87 mg、lipase 12 mg、biodiastase 11 mg、Scopolia extract 15 mg、hydrotalcite 108 mg。此藥最可能用於緩解下列何種症狀？",
+   "q": "某指示藥品錠劑，成分包括：NaHCO₃ 87 mg、lipase 12 mg、biodiastase 11 mg、Scopolia extract 15 mg、hydrotalcite 108 mg。此藥最可能用於緩解下列何種症狀？",
    "o": [
     "dyskinesia",
     "dysmenorrhea",

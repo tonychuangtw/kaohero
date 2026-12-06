@@ -270,7 +270,7 @@ window.APP_EXAM_PAPERS['vet-110-2-vet2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列何者主要活化β2-腎上腺素性受體，藉此舒張支氣管？",
+   "q": "下列何者主要活化β₂-腎上腺素性受體，藉此舒張支氣管？",
    "o": [
     "dobutamine",
     "hyoscyamine",
@@ -284,7 +284,7 @@ window.APP_EXAM_PAPERS['vet-110-2-vet2'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為選擇性β1-腎上腺素性受體拮抗劑？",
+   "q": "下列何者為選擇性β₁-腎上腺素性受體拮抗劑？",
    "o": [
     "albuterol",
     "metaraminol",
@@ -298,7 +298,7 @@ window.APP_EXAM_PAPERS['vet-110-2-vet2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是選擇性的α1-腎上腺素性受體致效劑？",
+   "q": "下列何者是選擇性的α₁-腎上腺素性受體致效劑？",
    "o": [
     "bretylium",
     "phenoxybenzamine",
@@ -328,10 +328,10 @@ window.APP_EXAM_PAPERS['vet-110-2-vet2'] = {
    "type": "single",
    "q": "長期使用利尿劑後，常發生低血壓性反射作用而引起心律不整，可併用何種藥物改善？",
    "o": [
-    "α1 blocker",
-    "α2 blocker",
-    "β1 blocker",
-    "β2 blocker"
+    "α₁ blocker",
+    "α₂ blocker",
+    "β₁ blocker",
+    "β₂ blocker"
    ],
    "a": 2,
    "exp": "✅ (C) 題述低血壓會經壓力受器反射提高交感活性。阻斷心臟 β₁ 受體可抑制反射性心搏過速，減少交感刺激誘發的快速心律不整。\n❌ (A) 阻斷 α₁ 會使血管擴張，可能加重低血壓。\n❌ (B) 阻斷突觸前 α₂ 會削弱負回饋，使正腎上腺素釋放增加。\n❌ (D) β₂ 主要調節支氣管及部分血管平滑肌，並非控制心率的主要受體。\n📚 出處：壓力受器反射與 β₁ 阻斷劑的抗心律不整作用"
@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['vet-110-2-vet2'] = {
    "q": "下列何者為使用lidocaine抗心律不整之主要作用機制？",
    "o": [
     "縮短心肌動作電位期間",
-    "阻斷Ca++離子通道",
+    "阻斷Ca⁺⁺離子通道",
     "縮短動作電位之不反應期",
     "增加迷走神經之張力"
    ],
@@ -510,7 +510,7 @@ window.APP_EXAM_PAPERS['vet-110-2-vet2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "下列解充血劑（decongestants），何者不屬於histamine-receptor（H1）antagonists？",
+   "q": "下列解充血劑（decongestants），何者不屬於histamine-receptor（H₁）antagonists？",
    "o": [
     "phenylephrine",
     "dimenhydrinate",
@@ -554,10 +554,10 @@ window.APP_EXAM_PAPERS['vet-110-2-vet2'] = {
    "type": "single",
    "q": "下列何者在獸醫臨床上常被用於催產？",
    "o": [
-    "PGD2",
-    "PGE2",
+    "PGD₂",
+    "PGE₂",
     "PGF2α",
-    "PGI2"
+    "PGI₂"
    ],
    "a": 2,
    "exp": "✅ (C) PGF₂α 可使有反應的黃體退化、降低黃體素，並促進子宮收縮，可用於牛、豬等動物在適當妊娠階段誘導分娩。\n❌ (A) PGD₂ 主要參與過敏與發炎反應。\n❌ (B) PGE₂ 可促進子宮頸成熟，但常用於牛、豬誘產的黃體溶解劑屬 PGF₂α 類。\n❌ (D) PGI₂ 主要使血管舒張並抑制血小板凝集。\n📚 出處：前列腺素、黃體溶解與家畜誘導分娩"
@@ -683,7 +683,7 @@ window.APP_EXAM_PAPERS['vet-110-2-vet2'] = {
     "ferric sulfate",
     "vitamin K",
     "erythropoietin",
-    "vitamin B12"
+    "vitamin B₁₂"
    ],
    "a": 2,
    "exp": "✅ (C) 末期腎病使腎臟製造紅血球生成素的能力下降，導致非再生性貧血。補充 erythropoietin 可刺激骨髓紅血球前驅細胞。\n❌ (A) 鐵鹽可補充造血原料，單獨補鐵無法矯正主要的激素缺失。\n❌ (B) 維生素 K 參與凝血因子活化，主要用於特定凝血異常。\n❌ (D) 維生素 B₁₂ 可矯正其缺乏引起的造血障礙。\n📚 出處：腎性貧血與紅血球生成素"
@@ -1099,9 +1099,9 @@ window.APP_EXAM_PAPERS['vet-110-2-vet2'] = {
    "type": "single",
    "q": "畜舍中散發出「腐敗的雞蛋味」的氣體，對呼吸道黏膜具強烈刺激性，其成分為：",
    "o": [
-    "H2S",
-    "CH4",
-    "NH3",
+    "H₂S",
+    "CH₄",
+    "NH₃",
     "HCN"
    ],
    "a": 0,

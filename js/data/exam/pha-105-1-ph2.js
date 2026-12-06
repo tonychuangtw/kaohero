@@ -21,10 +21,10 @@ window.APP_EXAM_PAPERS['pha-105-1-ph2'] = {
    "type": "single",
    "q": "下列酸在非水溶劑中的酸性強度順序，何者正確？",
    "o": [
-    "H2SO4>HClO4>HCl",
-    "HClO4>HCl>HNO3",
-    "H2SO4>HCl>HBr",
-    "HClO4>HNO3>H2SO4"
+    "H₂SO₄>HClO₄>HCl",
+    "HClO₄>HCl>HNO₃",
+    "H₂SO₄>HCl>HBr",
+    "HClO₄>HNO₃>H₂SO₄"
    ],
    "a": 1,
    "exp": "✅ (B) 在非水（如冰醋酸）系統中，酸性強度為 HClO₄＞HCl＞HNO₃＞H₂SO₄，過氯酸最強，故非水滴定以它為標準酸。\n❌ (A) 硫酸的酸性弱於過氯酸。\n❌ (C) 氫溴酸的酸性強於鹽酸，順序寫反。\n❌ (D) 硫酸不會強過鹽酸與硝酸以外的排序需求，且過氯酸雖最強但硝酸不強於硫酸之外的比較有誤。\n📚 出處：藥物分析—非水滴定"
@@ -276,9 +276,9 @@ window.APP_EXAM_PAPERS['pha-105-1-ph2'] = {
    "type": "single",
    "q": "在 的氫核磁共振光譜中，X為下列何者時，其對位氫核的化學位移最大？",
    "o": [
-    "CH3",
+    "CH₃",
     "Cl",
-    "NO2",
+    "NO₂",
     "OH"
    ],
    "a": 2,
@@ -387,9 +387,9 @@ window.APP_EXAM_PAPERS['pha-105-1-ph2'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列有關C6H5NH2之敘述，何者錯誤？",
+   "q": "下列有關C₆H₅NH₂之敘述，何者錯誤？",
    "o": [
-    "NH2基團為發色團（chromophore）",
+    "NH₂基團為發色團（chromophore）",
     "與苯相比其紫外光最大吸收波長（λmax）移至波長較長處（bathochromic shift）",
     "與苯相比其紫外光最大吸光度A（1%, 1 cm）強度增加",
     "與苯相比其極性增加"
@@ -556,7 +556,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "某化合物的分子式為C10H18BrClO3，下列何者為該化合物的不飽和度？",
+   "q": "某化合物的分子式為C₁₀H₁₈BrClO₃，下列何者為該化合物的不飽和度？",
    "o": [
     "1",
     "2",
@@ -644,7 +644,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph2'] = {
    "o": [
     "為茄科植物",
     "主成分ginsenosides為四環三萜類",
-    "主成分之一為ginsenoside Rg1",
+    "主成分之一為ginsenoside Rg₁",
     "具有adaptogen之功效"
    ],
    "a": 0,

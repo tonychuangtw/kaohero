@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "某位使用呼吸器的ARDS病患，呼吸器設定為FiO2＝1.0，f＝10，VT＝800 mL，PEEP＝5cm H2O。動脈血氣體分析為pH 7.4，PaCO2 40 mm Hg，PaO2 55 mm Hg。則如何改善病人的氧合狀態最為適當？",
+   "q": "某位使用呼吸器的ARDS病患，呼吸器設定為FiO₂＝1.0，f＝10，VT＝800 mL，PEEP＝5cm H₂O。動脈血氣體分析為pH 7.4，PaCO₂ 40 mm Hg，PaO₂ 55 mm Hg。則如何改善病人的氧合狀態最為適當？",
    "o": [
     "增加VT",
     "增加f",
@@ -46,7 +46,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "ARDS病人使用permissive hypercapnia，血中CO2濃度增加會產生下列那種作用？",
+   "q": "ARDS病人使用permissive hypercapnia，血中CO₂濃度增加會產生下列那種作用？",
    "o": [
     "腦內壓因血管擴張而下降",
     "副交感神經興奮度增加",
@@ -59,12 +59,12 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "一位65 歲男性，體重 50 公斤，因急性呼吸衰竭，予以氣管內管插管，並給予呼吸器支持；在加護病房之胸部 X 光顯示兩側肺部浸潤，呼吸器設定 FiO2: 80%下，PaO2 為 60 mm Hg，平均呼吸道壓力（mean airway pressure）：45 cm H2O，下列為醫師可考慮之呼吸器調整方案中，何者錯誤？",
+   "q": "一位65 歲男性，體重 50 公斤，因急性呼吸衰竭，予以氣管內管插管，並給予呼吸器支持；在加護病房之胸部 X 光顯示兩側肺部浸潤，呼吸器設定 FiO₂: 80%下，PaO₂ 為 60 mm Hg，平均呼吸道壓力（mean airway pressure）：45 cm H₂O，下列為醫師可考慮之呼吸器調整方案中，何者錯誤？",
    "o": [
     "降低潮氣容積",
     "適當的吐氣末陽壓（PEEP）",
-    "降低 FiO2 至 60% 以下",
-    "維持平均呼吸道壓力（mean airway pressure）在 40 cm H2O"
+    "降低 FiO₂ 至 60% 以下",
+    "維持平均呼吸道壓力（mean airway pressure）在 40 cm H₂O"
    ],
    "a": 3,
    "exp": "✅ (D) 將平均氣道壓固定維持在 40 cmH₂O 缺乏依據，持續高胸內壓還可能減少靜脈回流。肺保護通氣常用的壓力限制是吸氣末平原壓約 30 cmH₂O。\n❌ (A) 依預測體重設定低潮氣容積，可減少肺泡過度擴張。\n❌ (B) 適度 PEEP 可維持肺泡開放，改善氧合。\n❌ (C) 氧合能維持時可逐步調低 FiO₂，以減少高濃度氧暴露。\n📚 出處：[ATS／ESICM／SCCM 成人 ARDS 機械通氣指引〈潮氣容積與吸氣壓力〉](https://www.thoracic.org/statements/resources/cc/ards-guidelines.pdf)"
@@ -87,7 +87,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列敘述為急性呼吸窘迫症候群（acute respiratory distress syndrome）診斷依據，何者可用來區分急性呼吸窘迫症候群與心臟衰竭導致之肺水腫（pulmonary edema）？①急性發作 ②正面胸部 X 光顯示兩側肺部浸潤 ③PaO2 / FiO2 < 200 mm Hg ④肺微血管楔壓（pulmonary capillary wedge pressure, PCWP）≤ 18 mm Hg",
+   "q": "下列敘述為急性呼吸窘迫症候群（acute respiratory distress syndrome）診斷依據，何者可用來區分急性呼吸窘迫症候群與心臟衰竭導致之肺水腫（pulmonary edema）？①急性發作 ②正面胸部 X 光顯示兩側肺部浸潤 ③PaO₂ / FiO₂ < 200 mm Hg ④肺微血管楔壓（pulmonary capillary wedge pressure, PCWP）≤ 18 mm Hg",
    "o": [
     "僅①②",
     "僅③④",
@@ -100,12 +100,12 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "治療急性呼吸窘迫症候群（acute respiratory distress syndrome, ARDS）患者時，需維持足夠的DO2（systemic oxygen delivery），請問 DO2 與下列何者無關？",
+   "q": "治療急性呼吸窘迫症候群（acute respiratory distress syndrome, ARDS）患者時，需維持足夠的DO₂（systemic oxygen delivery），請問 DO₂ 與下列何者無關？",
    "o": [
     "心輸出量（cardiac output）",
     "血紅素濃度（blood hemoglobin concentration, Hb）",
-    "動脈血氧飽和度（arterial oxyhemoglobin saturation, SaO2）",
-    "動脈血二氧化碳濃度（PaCO2）"
+    "動脈血氧飽和度（arterial oxyhemoglobin saturation, SaO₂）",
+    "動脈血二氧化碳濃度（PaCO₂）"
    ],
    "a": 3,
    "exp": "✅ (D) 全身氧輸送量 DO₂＝心輸出量 × 動脈血氧含量 × 10，式中沒有 PaCO₂。\n❌ (A) 心輸出量決定每分鐘能將多少含氧血液送到組織。\n❌ (B) 血紅素負責攜帶大部分氧氣，相同飽和度下，貧血仍會降低血氧含量。\n❌ (C) SaO₂ 是血紅素結合氧的比例，直接影響動脈血氧含量。\n📚 出處：氧輸送生理學〈動脈血氧含量與全身氧輸送量〉"
@@ -172,7 +172,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
     "氣喘的病理機轉與嗜伊紅性白血球及T輔助淋巴球-2型有關",
     "與成人慢性阻塞性肺病有關之發炎細胞是肺泡吞噬細胞與中性白血球",
     "CD8-T淋巴球於成人慢性阻塞性肺病病理機轉扮演重要角色",
-    "成人慢性阻塞性肺病病患給與支氣管擴張劑後，大部分病患的FEV1增加大於15%且大於200 mL"
+    "成人慢性阻塞性肺病病患給與支氣管擴張劑後，大部分病患的FEV₁增加大於15%且大於200 mL"
    ],
    "a": 3,
    "exp": "✅ (D) COPD 的特徵是持續氣流阻塞。部分病人吸藥後 FEV₁ 會明顯增加，但不能概括為多數都增加逾 15% 且逾 200 mL。\n❌ (A) 嗜伊紅性球與第二型輔助 T 細胞參與典型第二型發炎氣喘。\n❌ (B) 肺泡巨噬細胞及嗜中性球是 COPD 常見的發炎細胞。\n❌ (C) CD8⁺ T 細胞會參與 COPD 的小氣道及肺實質損傷。\n📚 出處：氣喘與 COPD 的氣道發炎細胞及支氣管擴張反應"
@@ -222,7 +222,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "六分鐘走路檢查（6 minute walking test），可以應用於運動性喘的評估，進一步鑑別診斷疾病。如果病人接受六分鐘走路檢查時，運動後肺功能無Tidal volume loop向左移動現象，O2Saturation運動後並無下降，運動後心跳明顯加速，走路距離大慨是正常人三分之一，無使用呼吸輔助肌肉呼吸，請問此病患可能是那類患者？",
+   "q": "六分鐘走路檢查（6 minute walking test），可以應用於運動性喘的評估，進一步鑑別診斷疾病。如果病人接受六分鐘走路檢查時，運動後肺功能無Tidal volume loop向左移動現象，O₂ Saturation運動後並無下降，運動後心跳明顯加速，走路距離大慨是正常人三分之一，無使用呼吸輔助肌肉呼吸，請問此病患可能是那類患者？",
    "o": [
     "阻塞性呼吸道疾病（Obstructive airway disease）",
     "肺間質疾病（Interstitial lung disease）",
@@ -240,7 +240,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "o": [
     "Provocation test激發試驗可以幫助診斷",
     "吸入型類固醇可以預防發作",
-    "吸入型β2 agonist可以預防發作",
+    "吸入型β₂ agonist可以預防發作",
     "Cromolyn可以預防發作"
    ],
    "a": 1
@@ -249,7 +249,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "40歲女病人胸悶，spirometry 如下：下列敘述何者錯誤？test Actual Predicted %predictedFVC 3.2L 4L 80%FEV1 1.6L 3.2L 50%FEV1／FVC 50% 70%",
+   "q": "40歲女病人胸悶，spirometry 如下：下列敘述何者錯誤？test Actual Predicted %predictedFVC 3.2L 4L 80%FEV₁ 1.6L 3.2L 50%FEV₁／FVC 50% 70%",
    "o": [
     "應問病史，來診斷是否氣喘",
     "Obstructive lung disease",
@@ -389,7 +389,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "q": "多重器官衰竭症候群（MODS）的治療中，對於肺部衰竭的支持下列何者錯誤？",
    "o": [
     "為了達到可接受的血氧濃度，病人時常都需要氣管插管（endotracheal intubation）",
-    "使用氧氣治療時只要將PaO2控制在60 mm Hg以下，氧氣毒性就不易發生",
+    "使用氧氣治療時只要將PaO₂控制在60 mm Hg以下，氧氣毒性就不易發生",
     "部分病人在使用氣管插管（endotracheal intubation）超過14～21天時，應考慮接受氣切（tracheostomy）",
     "使用陽壓呼吸器可以改善左心室的功能"
    ],
@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "根據 NIH ARDS network 的 Low PEEP/FiO2 Table 所建議，當 FiO2 為 0.8 時，PEEP 最好應設定至少在多少cm H2O？",
+   "q": "根據 NIH ARDS network 的 Low PEEP/FiO₂ Table 所建議，當 FiO₂ 為 0.8 時，PEEP 最好應設定至少在多少cm H₂O？",
    "o": [
     "8",
     "10",
@@ -459,7 +459,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
     "敗血性休克會降低組織氧合狀態",
     "嚴重敗血症會造成細胞氧氣利用的缺陷",
     "嚴重敗血症時，仍可發現組織氧氣濃度增加的現象",
-    "在敗血性休克時，要積極增加 FiO2 來改善組織氧合狀態"
+    "在敗血性休克時，要積極增加 FiO₂ 來改善組織氧合狀態"
    ],
    "a": 3,
    "exp": "✅ (D) FiO₂ 應依動脈氧合調整。若血紅素已充分飽和，單純提高 FiO₂ 無法矯正微循環灌流不均或細胞用氧障礙。\n❌ (A) 敗血性休克可使部分組織灌流不足，造成局部缺氧。\n❌ (B) 嚴重敗血症可損害粒線體功能，使細胞利用氧的能力下降。\n❌ (C) 組織若無法有效攝取或利用氧，局部氧分壓仍可能偏高。\n📚 出處：敗血性休克的微循環、組織氧萃取與粒線體功能"
@@ -495,12 +495,12 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Arterial blood gas 顯示 pH 7.36，PaCO2 64 mm Hg，HCO3- 35 mEq/L，下列敘述何者正確？",
+   "q": "Arterial blood gas 顯示 pH 7.36，PaCO₂ 64 mm Hg，HCO₃⁻ 35 mEq/L，下列敘述何者正確？",
    "o": [
     "Acute respiratory acidosis without compensation",
     "Chronic respiratory acidosis without compensation",
     "Metabolic acidosis without compensation",
-    "Compensatory response by the kidneys about 5 mEq/L for each 10 mm Hg PaCO2"
+    "Compensatory response by the kidneys about 5 mEq/L for each 10 mm Hg PaCO₂"
    ],
    "a": 3,
    "exp": "✅ (D) 以 PaCO₂ 40、HCO₃⁻ 24 為基準，(35－24)÷(64－40)×10≈4.6。即 PaCO₂ 每升 10 mmHg，HCO₃⁻ 約升 5 mEq/L，符合慢性腎代償。\n❌ (A) 急性呼吸性酸中毒的 HCO₃⁻ 上升較少，pH 通常更低。\n❌ (B) HCO₃⁻ 已明顯升高，顯示已有代償。\n❌ (C) 原發性代謝性酸中毒的 HCO₃⁻ 應下降。\n📚 出處：[慢性呼吸性酸中毒的穩態腎代償研究](https://pubmed.ncbi.nlm.nih.gov/30197983/)"
@@ -527,7 +527,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "o": [
     "尿鈉大於 40 mmol/L",
     "尿Cr /血Cr小於 20",
-    "尿滲透壓小於 350 mosm/kg H2O",
+    "尿滲透壓小於 350 mosm/kg H₂O",
     "尿鈉排泄分率小於 1%"
    ],
    "a": 3,
@@ -541,7 +541,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "o": [
     "改善左心室射出量（left ventricle ejection）",
     "增加心輸出量（cardiac output）",
-    "增加心肌氧需求量（myocardial O2 demand）",
+    "增加心肌氧需求量（myocardial O₂ demand）",
     "增加胸內壓（intrathoracic pressure）"
    ],
    "a": 2,
@@ -598,7 +598,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
     "呼吸器使用超過 48 小時會有比較多的機會產生肺炎",
     "手術後只要病人開始從麻醉中甦醒就可以嘗試 weaning",
     "對於短時間無法 weaning 的病人，使用 lung protective strategy 的設定，可以預防 ARDS的發生",
-    "對於術後產生 ARDS 的病人，呼吸器設定 Plateau pressure 不大於 30 cm H2O，一般認為不太會影響心臟功能"
+    "對於術後產生 ARDS 的病人，呼吸器設定 Plateau pressure 不大於 30 cm H₂O，一般認為不太會影響心臟功能"
    ],
    "a": 2
   },
@@ -608,7 +608,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "type": "single",
    "q": "對於接受肺移植手術的病人，下列敘述何者錯誤？",
    "o": [
-    "肺氣腫的病人如果接受單側肺移植，應以 PEEP 5～15 cm H2O 維持兩側肺通氣的平衡",
+    "肺氣腫的病人如果接受單側肺移植，應以 PEEP 5～15 cm H₂O 維持兩側肺通氣的平衡",
     "移植過來的肺是“去神經”狀態，其咳嗽反應是有缺損的，因此術後復健特別的重要",
     "一般病患每一個移植的肺都會插兩隻胸管，後側是引流血水而前側則是引流氣體",
     "單側移植來的肺與病人原來肺的 compliance 不同，呼吸器有時會過度擴張肺氣腫的肺"
@@ -624,7 +624,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "o": [
     "潮氣容積",
     "呼吸次數",
-    "FiO2",
+    "FiO₂",
     "PEEP"
    ],
    "a": 1,
@@ -705,9 +705,9 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "有關新生兒加護病房使用transcutaneous PO2，下列敘述何者錯誤？",
+   "q": "有關新生兒加護病房使用transcutaneous PO₂，下列敘述何者錯誤？",
    "o": [
-    "當血液灌流不足（hypoperfusion）時會低估PaO2",
+    "當血液灌流不足（hypoperfusion）時會低估PaO₂",
     "有燙傷（thermal injury）之危險性",
     "校正容易",
     "容易脫落"
@@ -890,7 +890,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
     "氣胸",
     "支氣管痙攣",
     "腹脹",
-    "FiO2太高"
+    "FiO₂太高"
    ],
    "a": 3,
    "exp": "✅ (D) 題目指呼吸器病人突發窘迫。單純提高 FiO₂ 通常不會立即增加呼吸阻力或壓迫肺臟，高氧毒性則與暴露時間有關。\n❌ (A) 氣胸可使肺塌陷，迅速造成低血氧與呼吸窘迫。\n❌ (B) 支氣管痙攣使氣道阻力上升、呼氣困難。\n❌ (C) 腹脹會推高橫膈、降低呼吸系統順應性，使通氣更費力。\n📚 出處：機械通氣中突發呼吸窘迫的鑑別診斷"
@@ -916,7 +916,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "q": "足月初生兒體重3.5公斤，有明顯胎便吸入現象，且需要清除其氣管內的胎便，下列何者為錯誤動作？",
    "o": [
     "使用10 French的軟抽吸管",
-    "抽吸的負壓為100公分水柱（cmH2O）",
+    "抽吸的負壓為100公分水柱（cmH₂O）",
     "可灌生理鹽水入氣管內稀釋胎便，再抽吸",
     "寶寶狀況允許時，可執行多次抽吸動作"
    ],
@@ -941,7 +941,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt5'] = {
    "type": "single",
    "q": "有關初生兒胎便吸入症（meconium aspiration syndrome, MAS）的動脈氣體分析，下列敘述何者錯誤？",
    "o": [
-    "輕微者會有PaCO2上升現象",
+    "輕微者會有PaCO₂上升現象",
     "輕微者其pH可為正常範圍",
     "嚴重者會有代謝性酸中毒現象",
     "嚴重者會有呼吸性酸中毒現象"

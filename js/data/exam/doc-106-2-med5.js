@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med5'] = {
    "type": "single",
    "q": "當你接收到一位嚴重創傷已插有氣管內管插管（endotracheal tube）的轉診病人時，於下列所有情況都需懷 疑有氣管插管誤入食道（esophageal intubation），那項除外？",
    "o": [
-    "end-tidal CO2值近乎零",
+    "end-tidal CO₂值近乎零",
     "擠甦醒球(bag-valve-mask)時聽不到呼吸聲",
     "聽得見胃有雜聲（borborygmus）",
     "可見到氣管內管內有霧氣進出"

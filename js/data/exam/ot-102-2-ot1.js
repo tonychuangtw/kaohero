@@ -973,10 +973,10 @@ window.APP_EXAM_PAPERS['ot-102-2-ot1'] = {
    "type": "single",
    "q": "氫離子在近曲小管（proximal tubule）的分泌主要是與下列何者有關？",
    "o": [
-    "鉀離子（K+）的分泌",
-    "鈉離子（Na+）的分泌",
-    "鈣離子（Ca2+）的再吸收",
-    "碳酸氫根（HCO3-）的再吸收"
+    "鉀離子（K⁺）的分泌",
+    "鈉離子（Na⁺）的分泌",
+    "鈣離子（Ca²⁺）的再吸收",
+    "碳酸氫根（HCO₃⁻）的再吸收"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：近曲小管的氫離子分泌主要與碳酸氫根再吸收偶聯。碳酸酐酶在管腔膜與細胞內產生H+與HCO3-，H+經鈉氫交換器分泌入管腔，HCO3-則被再吸收回血。\n❌ (A) 鉀離子分泌主要發生在遠曲小管與集尿管，且與H+分泌呈競爭關係。\n❌ (B) 鈉離子為再吸收而非分泌。\n❌ (C) 鈣離子再吸收與H+分泌無直接偶聯關係。\n📚 出處：Guyton《Textbook of Medical Physiology》腎小管酸鹼調節章節。"
@@ -1029,10 +1029,10 @@ window.APP_EXAM_PAPERS['ot-102-2-ot1'] = {
    "type": "single",
    "q": "亨利氏環上升枝的厚段（thick ascending limb of Henle's loop）主要利用下列何者以建立腎髓質的高滲透度梯度？",
    "o": [
-    "鈉鉀幫浦（Na+-K+ pump）",
-    "鈉氫交換器（Na+-H+exchanger）",
-    "鈉鉀氯共同輸送器（Na+-K+-2Cl- co-transporter）",
-    "鈉鈣交換器（Na+-Ca2+exchanger）"
+    "鈉鉀幫浦（Na⁺-K⁺ pump）",
+    "鈉氫交換器（Na⁺-H⁺exchanger）",
+    "鈉鉀氯共同輸送器（Na⁺-K⁺-2Cl⁻ co-transporter）",
+    "鈉鈣交換器（Na⁺-Ca²⁺exchanger）"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：亨利氏環上升枝厚段管腔膜上的鈉鉀氯共同輸送器（Na+-K+-2Cl- co-transporter，即 NKCC2）可將管腔中的 1 個 Na+、1 個 K+ 與 2 個 Cl− 一起再吸收進入細胞，此段對水不通透，因此溶質被移出而水留於管腔，使腎髓質間質滲透度升高、管腔液逐漸稀釋，是建立腎髓質高滲透度梯度（逆流倍增機制）的關鍵步驟；此轉運為次要主動運輸，能量由底側膜 Na+-K+ 幫浦維持的鈉梯度提供。\n❌ (A) 鈉鉀幫浦位於腎小管細胞底側膜，負責將 Na+ 打出細胞、K+ 打入細胞以維持低細胞內鈉濃度，屬「支持」角色，並非上升枝厚段管腔側建立髓質梯度的主要轉運器。\n❌ (B) 鈉氫交換器（NHE3）主要見於近曲小管，用於 Na+ 再吸收與 H+ 分泌、參與酸鹼調節，不是上升枝厚段建立髓質高滲透梯度的主要機制。\n❌ (D) 鈉鈣交換器主要見於近曲小管的底側膜（及心肌等組織），負責 Ca2+ 再吸收／排出，與亨利氏環上升枝厚段的濃縮機制無關。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》腎臟濃縮與稀釋尿液章（countercurrent multiplier 逆流倍增機制）；Moore 生理學腎臟章節，亨利氏環上升枝厚段 NKCC2 轉運器。"
@@ -1125,7 +1125,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot1'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "下列何種消化道荷爾蒙可以加強膽囊收縮素（cholecystokinin）並促進胰臟碳酸氫根（HCO3- ）的分泌？",
+   "q": "下列何種消化道荷爾蒙可以加強膽囊收縮素（cholecystokinin）並促進胰臟碳酸氫根（HCO₃⁻）的分泌？",
    "o": [
     "胃泌素（gastrin）",
     "胰泌素（secretin）",

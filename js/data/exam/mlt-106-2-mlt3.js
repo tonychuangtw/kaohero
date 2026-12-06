@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt3'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列何種因子可以幫助vitamin B12在小腸內被人體吸收？",
+   "q": "下列何種因子可以幫助vitamin B₁₂在小腸內被人體吸收？",
    "o": [
     "intrinsic factor",
     "niacin",
@@ -344,8 +344,8 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt3'] = {
    "q": "下列有關維生素和其生物作用的敘述，何者錯誤？",
    "o": [
     "維他命A和生長及發育功能有關",
-    "維他命B 和胺基酸代謝有關",
-    "維他命B 和肝醣代謝有關",
+    "維他命B₁和胺基酸代謝有關",
+    "維他命B₆和肝醣代謝有關",
     "維他命E和神經及生殖功能有關"
    ],
    "void": true,
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt3'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列何種檢驗方法可以使用O 的消耗量來測定其受質濃度？",
+   "q": "下列何種檢驗方法可以使用O₂的消耗量來測定其受質濃度？",
    "o": [
     "uricase",
     "urease",
@@ -764,9 +764,9 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt3'] = {
    "q": "下列有關測定血清肌酸激酶活性的敘述，何者錯誤？",
    "o": [
     "反應試劑加入N-acetylcysteine可以維持酵素催化活性",
-    "Ca2+與ATP／ADP形成複合體為CK催化反應的必要步驟，故應於試劑加入CaCl",
+    "Ca²⁺與ATP／ADP形成複合體為CK催化反應的必要步驟，故應於試劑加入CaCl₂",
     "輕度溶血的血清檢體仍可用於CK活性的測定",
-    "經carboxypeptidases作用所產生的CK-MM 在鹼性電泳時會比CK-MM 更靠近陽極1 3"
+    "經carboxypeptidases作用所產生的CK-MM₁在鹼性電泳時會比CK-MM₃更靠近陽極"
    ],
    "a": 1,
    "exp": "✅ (B) CK 催化需 Mg2+ 而非 Ca2+，試劑中應加 MgCl2，不是 CaCl2，故此敘述錯誤。\n❌ (A) N-乙醯半胱氨酸（NAC）可還原酵素活性中心之硫氫基，維持活性。\n❌ (C) 輕度溶血對 CK 測定影響不大，敘述正確。\n❌ (D) 羧基肽酶作用切除 CK-MM 之 C 端鹼性胺基酸，使其電泳位置更靠陽極，敘述正確。\n📚 出處：Tietz Textbook of Clinical Chemistry「CK 測定與干擾」章節；IFCC 建議"
@@ -791,10 +791,10 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt3'] = {
    "type": "single",
    "q": "以鹼性電泳分析血清LDH同功酶，下列何者往陽極跑得最快？",
    "o": [
-    "H",
-    "H M",
-    "H M2 2",
-    "M"
+    "H₄",
+    "H₃M",
+    "H₂M₂",
+    "M₄"
    ],
    "a": 0,
    "exp": "✅ (A) LDH 同功酶 H4（LDH1）含四個 H 次單元，電荷最負，在鹼性電泳中往陽極跑最快；心肌來源以此為主。\n❌ (B) H3M1（LDH2）陽極移動次於 H4。\n❌ (C) H2M2（LDH3）往陽極移動較慢。\n❌ (D) M4（LDH5）含四個 M 次單元，電荷最正，最靠陰極。\n📚 出處：Tietz Textbook of Clinical Chemistry「乳酸脫氫酶同功酶」章節"
@@ -821,7 +821,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt3'] = {
    "o": [
     "ADP",
     "ATP",
-    "NAD+",
+    "NAD⁺",
     "NADH"
    ],
    "a": 2,
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt3'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "一血液檢體pH為7.5、PCO 為20 mmHg、bicarbonate濃度為15 mmol/L，則此病人有下列何種狀況？",
+   "q": "一血液檢體pH為7.5、PCO₂為20 mmHg、bicarbonate濃度為15 mmol/L，則此病人有下列何種狀況？",
    "o": [
     "已有部分代償作用之呼吸性鹼中毒",
     "已有部分代償作用之呼吸性酸中毒",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt3'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下列何種狀況，其血中1,25(OH)2 vitamin D會上升？",
+   "q": "下列何種狀況，其血中1,25(OH)₂ vitamin D會上升？",
    "o": [
     "osteomalacia",
     "hyperparathyroidism",
@@ -1043,7 +1043,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt3'] = {
    "type": "single",
    "q": "下列關於haptoglobin（Hp）的敘述，何者正確？",
    "o": [
-    "是α -球蛋白之一",
+    "是α₁-球蛋白之一",
     "體內溶血時，血清中Hp大量增加",
     "血清中Hp的減少常伴隨LDH增加",
     "亞洲人較非洲人多先天性Hp缺乏症"

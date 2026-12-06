@@ -785,7 +785,7 @@ window.APP_EXAM_PAPERS['vet-104-1-vet4'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "貓出現S 3奔馬音（gallop rhythm）的最主要原因為下列何項？",
+   "q": "貓出現S₃奔馬音（gallop rhythm）的最主要原因為下列何項？",
    "o": [
     "限制性心肌病（restrictive cardiomyopathy）",
     "擴張性心肌病（dilated cardiomyopathy）",
@@ -1079,7 +1079,7 @@ window.APP_EXAM_PAPERS['vet-104-1-vet4'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "手術中常使用α2作用劑作為止痛藥物，下列何項藥物對於α2接受器具有最高的專一性？",
+   "q": "手術中常使用α₂作用劑作為止痛藥物，下列何項藥物對於α₂接受器具有最高的專一性？",
    "o": [
     "xylazine",
     "romifidine",

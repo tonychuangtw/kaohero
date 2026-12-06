@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "過錳酸鉀溶液於酸性環境下還原產生亞錳離子（Mn2+）的反應中，每1當量之過錳酸鉀相當於幾克重？（KMnO4分子量=158.03）",
+   "q": "過錳酸鉀溶液於酸性環境下還原產生亞錳離子（Mn²⁺）的反應中，每1當量之過錳酸鉀相當於幾克重？（KMnO₄分子量=158.03）",
    "o": [
     "22.58",
     "31.61",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph2'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "試求含3.7×10-2 M氯化銨和7.4×10-2 M氨溶液之pH值。（氨之pKb=4.74）",
+   "q": "試求含3.7×10⁻² M氯化銨和7.4×10⁻² M氨溶液之pH值。（氨之pKb=4.74）",
    "o": [
     "5.04",
     "4.34",
@@ -244,7 +244,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph2'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為使用 dimethyl sulfoxide-d6為溶劑所測得之氫核磁共振光譜中，其溶劑殘餘訊號型態？",
+   "q": "下列何者為使用 dimethyl sulfoxide-d₆為溶劑所測得之氫核磁共振光譜中，其溶劑殘餘訊號型態？",
    "o": [
     "singlet",
     "quartet",
@@ -398,7 +398,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Dexamethasone之紅外光光譜主要吸收帶（band）為A: 3140-3600 cm-1；B: 2750-3122 cm-1；C: 1705 cm-1；D: 1655 cm-1；則A吸收帶係下列何基團之吸收？",
+   "q": "Dexamethasone之紅外光光譜主要吸收帶（band）為A: 3140-3600 cm⁻¹；B: 2750-3122 cm⁻¹；C: 1705 cm⁻¹；D: 1655 cm⁻¹；則A吸收帶係下列何基團之吸收？",
    "o": [
     "O–H bending",
     "O–H stretching",
@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列那些可作為發色團（chromophore）？①OH ②Cl ③NO2 ④COOH",
+   "q": "下列那些可作為發色團（chromophore）？①OH ②Cl ③NO₂ ④COOH",
    "o": [
     "①②",
     "①③",
@@ -485,9 +485,9 @@ window.APP_EXAM_PAPERS['pha-103-1-ph2'] = {
    "type": "single",
    "q": "超臨界流體層析法中最常用之溶媒為何？",
    "o": [
-    "N2O",
-    "CO2",
-    "NH3",
+    "N₂O",
+    "CO₂",
+    "NH₃",
     "n-Butane"
    ],
    "a": 1,
@@ -680,7 +680,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Vitamin D2 係由固醇骨架上那個碳鍵斷裂，開環而得？",
+   "q": "Vitamin D₂ 係由固醇骨架上那個碳鍵斷裂，開環而得？",
    "o": [
     "C7－C8",
     "C8－C9",

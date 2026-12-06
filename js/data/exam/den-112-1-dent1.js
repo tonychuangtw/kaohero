@@ -952,8 +952,8 @@ window.APP_EXAM_PAPERS['den-112-1-dent1'] = {
    "o": [
     "血紅蛋白與氧協同結合，使得R狀態穩定",
     "血紅蛋白與2,3-雙磷酸甘油酸（2,3-bisphosphoglycerate）的結合，轉變為R狀態",
-    "血紅蛋白與H+結合，穩定T狀態",
-    "CO2和血紅蛋白的胺基末端結合，形成胺基甲酸酯（carbamate）的形式，穩定T狀態"
+    "血紅蛋白與H⁺結合，穩定T狀態",
+    "CO₂和血紅蛋白的胺基末端結合，形成胺基甲酸酯（carbamate）的形式，穩定T狀態"
    ],
    "a": 1,
    "exp": "✅ (B) 2,3-雙磷酸甘油酸嵌進去氧血紅素中央的空腔並以離子鍵把四個次單元拉住，穩定的是低親和力的「T 狀態」——這正是它能促進組織釋氧的機制，所以這句講反了。\n❌ (A) 敘述正確：氧的協同結合使高親和力的 R 狀態趨於穩定。\n❌ (C) 敘述正確：質子結合（波爾效應）穩定 T 狀態。\n❌ (D) 敘述正確：二氧化碳與 N 端胺基形成胺甲酸，同樣穩定 T 狀態。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch.5（Hemoglobin allostery）。"
@@ -1050,7 +1050,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent1'] = {
    "o": [
     "β-adrenergic receptor主要是經由cGMP進行訊息傳遞",
     "一氧化氮（nitric oxide, NO）是經由膜型guanylyl cyclase（membrane form guanylyl cyclase）進行訊息傳遞",
-    "細胞內的鈉離子濃度是經由inositol triphosphate（IP3）進行調控",
+    "細胞內的鈉離子濃度是經由inositol triphosphate（IP₃）進行調控",
     "cyclic AMP（cAMP）可藉由活化protein kinase A（PKA）進行訊息傳遞"
    ],
    "a": 3,
@@ -1118,7 +1118,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent1'] = {
    "type": "single",
    "q": "第二信使（second messenger）是細胞內的訊號分子，在細胞接受到胞外（extracellular）的訊號分子刺激時會被產生。下列何種分子最不可能是第二信使？",
    "o": [
-    "肌醇三磷酸（inositol trisphosphate,IP3）",
+    "肌醇三磷酸（inositol trisphosphate,IP₃）",
     "環磷酸鳥苷（cGMP）",
     "一氧化氮（NO）",
     "正腎上腺素（norepinephrine）"

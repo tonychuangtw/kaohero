@@ -505,7 +505,7 @@ window.APP_EXAM_PAPERS['mid-107-2-mid1'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "下列治療過敏性鼻炎的藥物，何者是屬於 α1 受體致效劑？",
+   "q": "下列治療過敏性鼻炎的藥物，何者是屬於 α₁ 受體致效劑？",
    "o": [
     "cromolyn",
     "diphenhydramine",

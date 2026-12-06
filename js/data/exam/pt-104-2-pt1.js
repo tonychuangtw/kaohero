@@ -428,10 +428,10 @@ window.APP_EXAM_PAPERS['pt-104-2-pt1'] = {
    "type": "single",
    "q": "那種離子與其通道可以引發突觸前神經元的神經傳導物質的外吐作用（exocytosis）？",
    "o": [
-    "鈉離子（Na+），電位控制型鈉離子通道（Voltage-gated Na+ channel）",
-    "鈣離子（Ca+2），電位控制型鈣離子通道（Voltage-gated Ca+2 channel）",
-    "鉀離子（K+），電位控制型鉀離子通道（Voltage-gated K+ channel）",
-    "氯離子（Cl-），電位控制型氯離子通道（Voltage-gated Cl- channel）"
+    "鈉離子（Na⁺），電位控制型鈉離子通道（Voltage-gated Na⁺ channel）",
+    "鈣離子（Ca⁺²），電位控制型鈣離子通道（Voltage-gated Ca⁺² channel）",
+    "鉀離子（K⁺），電位控制型鉀離子通道（Voltage-gated K⁺ channel）",
+    "氯離子（Cl⁻），電位控制型氯離子通道（Voltage-gated Cl⁻ channel）"
    ],
    "a": 1,
    "exp": "✅ (B) 動作電位傳到突觸前末梢時，電位控制型鈣離子通道打開，Ca²⁺ 流入，促使含神經傳導物質的囊泡與細胞膜融合而進行外吐作用。\n❌ (A) Na⁺ 內流造成去極化，但不直接引發囊泡外吐。\n❌ (C) K⁺ 外流參與再極化，與傳導物質釋放無關。\n❌ (D) Cl⁻ 通道多造成抑制性電位，不引起外吐。\n📚 出處：Guyton & Hall, Textbook of Medical Physiology，突觸傳遞與鈣離子角色"

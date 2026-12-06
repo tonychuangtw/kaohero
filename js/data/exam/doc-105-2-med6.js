@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med6'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "潮氣末二氧化碳分壓（End-tidal CO2, PETCO2）測量儀可以偵測病患吐氣末端氣體中二氧化碳分壓來進行呼吸監測。下列何者 最不可能是手術麻醉期間突發性潮氣末二氧化碳分壓銳減的病因？",
+   "q": "潮氣末二氧化碳分壓（End-tidal CO₂, PETCO2）測量儀可以偵測病患吐氣末端氣體中二氧化碳分壓來進行呼吸監測。下列何者 最不可能是手術麻醉期間突發性潮氣末二氧化碳分壓銳減的病因？",
    "o": [
     "呼吸管脫落（circuit disconnection）",
     "過度換氣（hyperventilation）",
@@ -357,10 +357,10 @@ window.APP_EXAM_PAPERS['doc-105-2-med6'] = {
    "type": "single",
    "q": "對於接受抗癲癎藥物治療的癲癎婦女患者，可建議在受孕期前後（periconceptional period）補充下列何種維生素，來降低胎 兒發育異常（如：唇顎裂、神經管缺損、先天性心臟缺損等）的發生機會？",
    "o": [
-    "維生素B6",
+    "維生素B₆",
     "維生素C",
     "葉酸（folic acid）",
-    "維生素B1"
+    "維生素B₁"
    ],
    "a": 2,
    "exp": "✅ (C) 服用抗癲癇藥的育齡婦女，應在「受孕前就開始」補充葉酸（一般建議每日 4–5 mg 的高劑量）——多種抗癲癇藥會干擾葉酸代謝，補充可降低神經管缺損等畸形的風險。\n❌ (A) 維生素 B6 用於孕吐，與畸形預防無關。\n❌ (B) 維生素 C 不具此作用。\n❌ (D) 維生素 B1 缺乏造成的是腳氣病與韋尼克腦病變。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Neurologic Disorders（Epilepsy in pregnancy）；ACOG 建議。"

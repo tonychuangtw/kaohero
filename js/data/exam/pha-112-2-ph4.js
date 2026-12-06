@@ -288,7 +288,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph4'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "銅離子（Cu2+）最可能經由催化下列何種機制降低penicillin solution之安定性？",
+   "q": "銅離子（Cu²⁺）最可能經由催化下列何種機制降低penicillin solution之安定性？",
    "o": [
     "decarboxylation",
     "epimerization",
@@ -319,7 +319,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph4'] = {
    "q": "調製化療藥品前，所有藥品外包裝都要以下列何者清潔，再置入清淨室（clean room）？",
    "o": [
     "70% ethanol",
-    "3% H2O2",
+    "3% H₂O₂",
     "water for injection",
     "0.1% NaClO"
    ],
@@ -680,7 +680,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph4'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "承上題，每日所須補充之輸液及電解質，下列處置何者最適當？①IV fluid 1,250 mL ②Na+ 30～60 mg③K+ 15～45 mg ④IV fluid 1,250 mL＋fluid loss ⑤Na+ 30～60 mEq ⑥K+ 15～45 mEq",
+   "q": "承上題，每日所須補充之輸液及電解質，下列處置何者最適當？①IV fluid 1,250 mL ②Na⁺ 30～60 mg③K⁺ 15～45 mg ④IV fluid 1,250 mL＋fluid loss ⑤Na⁺ 30～60 mEq ⑥K⁺ 15～45 mEq",
    "o": [
     "①②③",
     "④⑤⑥",

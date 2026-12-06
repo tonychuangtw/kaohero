@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b018'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "An Italian aid ship has been declared ＿＿＿ for rescue operations at sea, because it did not meetrescue operation standards.",
+   "q": "An Italian aid ship has been declared ＿＿＿ for rescue operations at sea, because it did not meet rescue operation standards.",
    "o": [
     "unfit",
     "qualified",

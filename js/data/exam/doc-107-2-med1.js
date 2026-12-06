@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "在平滑肌收縮過程中，Ca2+與下列何者結合後才能促使cross-bridge cycling進行，並啟動收縮？",
+   "q": "在平滑肌收縮過程中，Ca²⁺與下列何者結合後才能促使cross-bridge cycling進行，並啟動收縮？",
    "o": [
     "actin",
     "myosin",
@@ -794,7 +794,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
     "thrombin使fibrinogen→fibrin",
     "plasminogen→plasmin",
     "tissue factor活化factor XII",
-    "Ca2+和factor IXa活化factor V"
+    "Ca²⁺和factor IXa活化factor V"
    ],
    "a": 0,
    "exp": "✅ (A) 凝血瀑布的最後共同步驟就是凝血酶把可溶的纖維蛋白原切成纖維蛋白單體並聚合成網，這是血塊「直接」形成的那一步（再由第 XIII 因子交聯穩固）。\n❌ (B) 纖溶酶原轉為纖溶酶是「分解」血塊的纖溶系統，作用相反。\n❌ (C) 組織因子活化的是第 VII 因子（外在路徑）；活化第 XII 因子的是帶負電表面（內在路徑）。\n❌ (D) 鈣與第 IXa 因子（加上第 VIIIa 因子）活化的是第 X 因子，不是第 V 因子。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. Hemostasis and Blood Coagulation。"
@@ -819,7 +819,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
    "type": "single",
    "q": "下列何者最有可能引起血壓下降？",
    "o": [
-    "活化小動脈血管平滑肌β1 腎上腺素型受器（β1 adrenergic receptors）",
+    "活化小動脈血管平滑肌β₁ 腎上腺素型受器（β₁ adrenergic receptors）",
     "開啟小動脈血管平滑肌細胞上鈣離子通道（calcium channel）",
     "增加小動脈一氧化氮（NO）的量",
     "活化血管張力素轉換酶（angiotensin-converting enzyme）"
@@ -850,7 +850,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
     "肺活量（vital capacity）減少",
     "功能性肺餘容量（functional residual capacity）增加",
     "運動時，常呈現淺快呼吸型態（rapid shallow breathing）",
-    "第一秒用力呼氣容積（FEV1）通常會減少"
+    "第一秒用力呼氣容積（FEV₁）通常會減少"
    ],
    "a": 1,
    "exp": "✅ (B) 錯的是這一項：肺纖維化使肺順應性下降、彈性回縮力增強，所有肺容積（含功能性肺餘容量與全肺量）都「減少」，這正是限制型肺疾病的定義。\n❌ (A) 肺活量下降是限制型障礙的核心表現。\n❌ (C) 為了在僵硬的肺上省力，病人採用淺而快的呼吸型態，運動時尤其明顯。\n❌ (D) 一秒量隨肺活量按比例下降（但一秒量與用力肺活量的「比值」正常或偏高）。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. Pulmonary Ventilation；Harrison's Principles of Internal Medicine, 21st ed.（Restrictive lung disease）。"
@@ -918,9 +918,9 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
    "q": "某病患主訴最近常覺得口渴，身體檢查時發現其呼吸有acetone的果香味、空腹血糖值高達380 mg/dL。相對 於正常人，該病患尿液不會有下列何者變化？",
    "o": [
     "尿液的pH值較正常人低",
-    "尿液之NH4+排出量較正常人多",
+    "尿液之NH₄⁺排出量較正常人多",
     "24小時之尿液排出量較正常人多",
-    "尿液之HCO3- 排出量較正常人多"
+    "尿液之HCO₃⁻ 排出量較正常人多"
    ],
    "a": 3,
    "exp": "✅ (D) 這是糖尿病酮酸血症：身體處於代謝性酸中毒，腎臟會拚命「保留」碳酸氫根（幾乎完全再吸收）並增加酸的排出，因此尿中碳酸氫根排出量是「減少」而非增多。\n❌ (A) 為了排酸，尿液酸化、pH 值降低。\n❌ (B) 腎小管增加氨的生成以緩衝並排出氫離子，尿中銨離子明顯增多。\n❌ (C) 高血糖超過腎閾值造成滲透性利尿，尿量大增（這也是病人口渴的原因）。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. Regulation of Acid-Base Balance；Harrison's Principles of Internal Medicine, 21st ed.（Diabetic ketoacidosis）。"
@@ -946,7 +946,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
    "q": "下列何者是用來判斷病人是否罹患甲狀腺功能低下（hypothyroidism）的最佳指標？",
    "o": [
     "血漿中甲狀腺素結合球蛋白（thyroxine-binding globulin）濃度降低",
-    "血漿中甲狀腺素總量（total plasma T4，T3，RT3）降低",
+    "血漿中甲狀腺素總量（total plasma T₄，T₃，RT₃）降低",
     "血漿中游離態甲狀腺素濃度降低",
     "血漿中甲狀腺刺激素（thyroid stimulating hormone）濃度降低"
    ],
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "人體內，vitamin D3轉為25-hydroxycholecalciferol主要是在下列何種器官中進行？",
+   "q": "人體內，vitamin D₃轉為25-hydroxycholecalciferol主要是在下列何種器官中進行？",
    "o": [
     "skin",
     "kidney",
@@ -1172,7 +1172,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
     "鳥嘌呤核苷（guanine nucleoside）或鳥嘌呤核苷酸（guanine nucleotide）",
     "接合酶（ligase）",
     "小核RNAs（small nuclear RNAs）和接合酶（ligase）",
-    "ATP、NAD+和小核RNAs（small nuclear RNAs）"
+    "ATP、NAD⁺和小核RNAs（small nuclear RNAs）"
    ],
    "a": 0,
    "exp": "✅ (A) 第一型內含子是自我剪接的核酶，它需要一個「游離的鳥苷或鳥苷酸」作為外來親核基團，攻擊 5′ 剪接位起始第一次酯基轉移反應——全程不需要蛋白質酵素或 ATP。\n❌ (B) 它自己就是催化者，不需要外來的接合酶。\n❌ (C) 需要小核 RNA 與剪接體的是真核細胞核內的 mRNA 前驅物（第二類的核內內含子）。\n❌ (D) 自我剪接不消耗 ATP，也不需要 NAD+。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. RNA Metabolism（Self-splicing introns）。"
@@ -1226,7 +1226,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
    "q": "將一莫耳（mole）葡萄糖經由糖解作用（glycolysis）產生兩莫耳丙酮酸（pyruvate）的過程中，淨需要：",
    "o": [
     "四莫耳ATP",
-    "一莫耳NAD+",
+    "一莫耳NAD⁺",
     "一莫耳磷酸根（inorganic phosphate）",
     "兩莫耳ADP"
    ],
@@ -1307,7 +1307,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
    "n": 93,
    "pt": 1,
    "type": "single",
-   "q": "在哺乳類細胞中，N5-甲基四氫葉酸（N5-methyl tetrahydrofolate；N5-methyl H4 folate）直接參與下列那一 種胺基酸的生合成？",
+   "q": "在哺乳類細胞中，N⁵-甲基四氫葉酸（N⁵-methyl tetrahydrofolate；N⁵-methyl H₄ folate）直接參與下列那一 種胺基酸的生合成？",
    "o": [
     "isoleucine",
     "leucine",
@@ -1335,7 +1335,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
    "n": 95,
    "pt": 1,
    "type": "single",
-   "q": "在粒線體中，NADH經由電子傳遞鏈（electron transport chain）進行氧化時，氫離子（H+）如何移轉？",
+   "q": "在粒線體中，NADH經由電子傳遞鏈（electron transport chain）進行氧化時，氫離子（H⁺）如何移轉？",
    "o": [
     "由粒線體內外膜間的間隙運送至細胞質",
     "由細胞質運送至粒線體內外膜間的間隙",
@@ -1349,10 +1349,10 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
    "n": 96,
    "pt": 1,
    "type": "single",
-   "q": "在電子傳遞鏈中，下列何種物質會將其所攜帶的電子直接傳遞給氧分子（O2）？",
+   "q": "在電子傳遞鏈中，下列何種物質會將其所攜帶的電子直接傳遞給氧分子（O₂）？",
    "o": [
     "NADH",
-    "FADH2",
+    "FADH₂",
     "Coenzyme Q",
     "Cytochrome C"
    ],

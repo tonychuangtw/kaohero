@@ -137,7 +137,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "o": [
     "hydroxyurea",
     "anagrelide",
-    "radioactive phosphorus 32P",
+    "radioactive phosphorus³²P",
     "phlebotomy"
    ],
    "a": 3,
@@ -263,7 +263,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "o": [
     "如果血漿滲透壓（osmolality）偏低，應考慮是否有高血糖",
     "心臟衰竭可能造成細胞外體液（extracellular fluid）增加及低血鈉",
-    "低血鈉及細胞外體液減少的病人，若尿液鈉離子濃度低於10 mmol/L，代表有Na+ wasting nephropathy",
+    "低血鈉及細胞外體液減少的病人，若尿液鈉離子濃度低於10 mmol/L，代表有Na⁺ wasting nephropathy",
     "抗利尿激素不適當分泌（SIADH）的病人通常血漿滲透壓正常，但細胞外體液減少"
    ],
    "a": 1,
@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "q": "下列有關肥厚性心肌病變（hypertrophic cardiomyopathy）的敍述，何者錯誤？",
    "o": [
     "有一半的病人可能有家族史及基因變異",
-    "聽診時常出現第四心音（S4）",
+    "聽診時常出現第四心音（S₄）",
     "最常見的死因為猝死（sudden cardiac death）",
     "若病人臨床上出現氣促（dyspnea）及胸痛（chest pain），則以利尿劑（diuretics）及硝酸鹽（nitrate）為首選藥物"
    ],
@@ -504,7 +504,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "q": "下列有關治療urticaria/angioedma的描述中，何者最為正確？",
    "o": [
     "topical glucocorticoids ointment對於acute urticaria最有效",
-    "H2 antihistamine對止癢最有效果",
+    "H₂ antihistamine對止癢最有效果",
     "systemic glucocorticoids對chronic urticaria最有效",
     "persistent vasculitic urticaria可以使用hydroxychloroquine作為輔助治療"
    ],
@@ -641,7 +641,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "一位病人被診斷為多發性骨髓瘤，抽血檢查發現其白蛋白為2.5 gm/dL，β2-microglobulin為5.7 mg/L。依照國際分類系統 （international staging system），此病人是屬於第幾期？",
+   "q": "一位病人被診斷為多發性骨髓瘤，抽血檢查發現其白蛋白為2.5 gm/dL，β₂-microglobulin為5.7 mg/L。依照國際分類系統 （international staging system），此病人是屬於第幾期？",
    "o": [
     "0",
     "I",
@@ -657,7 +657,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "type": "single",
    "q": "下列有關慢性淋巴性白血病（CLL）的敘述，何者錯誤？",
    "o": [
-    "周邊血淋巴芽細胞數量超過5×109/L",
+    "周邊血淋巴芽細胞數量超過5×10⁹/L",
     "免疫細胞染色展現白血病細胞上T-細胞抗原CD5和B-細胞抗原CD23均為陽性",
     "西方國家成人最常見白血病",
     "常見於老年人"
@@ -741,10 +741,10 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "type": "single",
    "q": "有關氣喘病患呼吸道過度反應性（airway hyperresponsiveness）之敘述，下列何者錯誤？",
    "o": [
-    "常以支氣管激發試驗中使FEV1下降20%之methacholine濃度（PC20）或劑量（PD20）來表示",
+    "常以支氣管激發試驗中使FEV₁下降20%之methacholine濃度（PC₂₀）或劑量（PD₂₀）來表示",
     "如果某病患methacholine劑量-反應曲線在高劑量時未出現平原（plateau）現象也代表呼吸道高反應性之存在",
-    "某病患methacholine PC20<8 mg/mL即可診斷為氣喘",
-    "methacholine PC20值越低代表呼吸道高反應性越高"
+    "某病患methacholine PC₂₀<8 mg/mL即可診斷為氣喘",
+    "methacholine PC₂₀值越低代表呼吸道高反應性越高"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤：氣道高反應性「不等於氣喘」——慢性阻塞性肺病、過敏性鼻炎、抽菸者甚至部分正常人也可能陽性。它的價值在於「陰性可有力排除氣喘」，陽性則需配合臨床症狀判斷。\n❌ (A) 正確：以使第一秒吐氣量下降 20% 所需的甲基膽鹼濃度或劑量來量化。\n❌ (B) 正確：正常人在高劑量時反應會出現平原期，氣喘病人則持續下降而無平原，這也是高反應性的表現。\n❌ (D) 正確：所需濃度愈低，代表氣道愈敏感。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Asthma（Bronchoprovocation testing）。"
@@ -907,7 +907,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個病例不符合所列之動脈血氣體分析和血清電解質的檢查結果［pH 7.49，PaO2 90 mmHg，PaCO2 43 mmHg， HCO3- 28；Na+ 139，K+ 3.0，Cl- 89（電解質的單位是mmol/L）］？",
+   "q": "下列那一個病例不符合所列之動脈血氣體分析和血清電解質的檢查結果［pH 7.49，PaO₂ 90 mmHg，PaCO₂ 43 mmHg， HCO₃⁻ 28；Na⁺ 139，K⁺ 3.0，Cl⁻ 89（電解質的單位是mmol/L）］？",
    "o": [
     "甲：40歲女病人，最近半年發現高血壓；病人有時會下肢無力，血漿皮質醛固酮濃度為38 ng/dL（正常為10～25）",
     "乙：37歲女病人，患有Sjögren's syndrome，腎臟超音波發現兩側腎臟的腎盂有鈣化跡象",

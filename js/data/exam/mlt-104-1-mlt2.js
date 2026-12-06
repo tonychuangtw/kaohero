@@ -22,7 +22,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
    "q": "Acid elution stain是為了檢查下列何種Hb？",
    "o": [
     "Hb A",
-    "Hb A2",
+    "Hb A₂",
     "Hb H",
     "Hb F"
    ],
@@ -49,7 +49,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
    "type": "single",
    "q": "在體內調控血色素與氧氣親和力的物質為：",
    "o": [
-    "Fe2+",
+    "Fe²⁺",
     "heme",
     "protoporphyrin",
     "2,3-DPG"
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "當維生素B12被腸道吸收進入靜脈時，最先進入的靜脈為下列何者？且維生素B12和下列何種蛋白結合後被運送至骨髓？",
+   "q": "當維生素B₁₂被腸道吸收進入靜脈時，最先進入的靜脈為下列何者？且維生素B₁₂和下列何種蛋白結合後被運送至骨髓？",
    "o": [
     "下腔靜脈；transcobalamin I",
     "肝門靜脈；transcobalamin II",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "飲食中的維生素B12與intrinsic factor結合後在下列何處被吸收？",
+   "q": "飲食中的維生素B₁₂與intrinsic factor結合後在下列何處被吸收？",
    "o": [
     "ileum",
     "jejunum",
@@ -555,7 +555,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列有關essential thrombocythemia的敘述，那些正確？①platelet count＞400×109/L ②常伴隨骨髓內megakaryocyte數目增加 ③大部分會出現Philadelphia chromosome ④約一半的患者有MAPK mutation",
+   "q": "下列有關essential thrombocythemia的敘述，那些正確？①platelet count＞400×10⁹/L ②常伴隨骨髓內megakaryocyte數目增加 ③大部分會出現Philadelphia chromosome ④約一半的患者有MAPK mutation",
    "o": [
     "①③",
     "①②",
@@ -807,7 +807,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "凝血試驗中使用的CaCl2濃度為︰",
+   "q": "凝血試驗中使用的CaCl₂濃度為︰",
    "o": [
     "0.025 M",
     "0.25 M",
@@ -893,7 +893,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
    "type": "single",
    "q": "病人抗體篩檢結果如下表，最不可能為下列何種抗體？",
    "o": [
-    "anti-P1",
+    "anti-P₁",
     "anti-Jka",
     "anti-E",
     "anti-Dia"
@@ -922,10 +922,10 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
    "type": "single",
    "q": "病人ABO血型檢驗結果為血球定型anti-A（0）、anti-B（2＋mf）。下列有關此檢驗結果的敘述，何者錯誤？（mf：mixed field）",
    "o": [
-    "病人可能為B3血型",
+    "病人可能為B₃血型",
     "病人最近輸過不同血型之紅血球",
     "病人接受過不同血型移植",
-    "病人可能為A2亞型，有anti-A1"
+    "病人可能為A₂亞型，有anti-A₁"
    ],
    "a": 3,
    "exp": "✅ (D) A2 亞型合併 anti-A1 時，血球定型會呈 anti-A 陽性（可能變弱）而非「0」，且不會出現 anti-B 之 mixed field（2＋mf）；anti-A1 是病人血清中的抗體，不影響血球與 anti-B 試劑的反應，故此敘述錯誤。\n❌ (A) B3 亞型因 B 抗原表現不均，與 anti-B 試劑反應呈 mixed field，可能呈 2＋mf。\n❌ (B) 近期輸過不同血型紅血球可造成混合族群，出現 mixed field。\n❌ (C) 接受過不同血型之造血幹細胞移植亦可造成混合族群。\n📚 出處：血庫學 ABO 亞型與 mixed field 判讀；B3、A2 亞型特性。"
@@ -1066,7 +1066,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "RhD陽性紅血球的LW抗原較RhD陰性紅血球的強",
     "用DTT處理紅血球後，LW抗原會被破壞",
     "Rhnull者測不到LW抗原",
-    "R2R2紅血球與anti-LW不反應，可作為鑑定之用"
+    "R²R²紅血球與anti-LW不反應，可作為鑑定之用"
    ],
    "a": 3,
    "exp": "✅ (D) R2R2 紅血球（D 陽性）仍帶有 LW 抗原，會與 anti-LW 反應，故「R2R2 紅血球與 anti-LW 不反應」錯誤；鑑定 anti-LW 時應使用 LW 陰性（如 Rhnull）紅血球。\n❌ (A) RhD 陽性紅血球之 LW 抗原表現較 RhD 陰性者強，敘述正確。\n❌ (B) DTT 處理會破壞 LW 抗原，敘述正確。\n❌ (C) Rhnull 個體測不到 LW 抗原，敘述正確。\n📚 出處：血庫學 Landsteiner-Wiener 血型系統章節；LW 抗原與 Rh 之關聯。"
@@ -1089,7 +1089,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "一位46歲女性病患因皮膚起疹發癢、肝脾腫大與淋巴結腫大來醫院檢查，CBC檢查發現RBC=3.9 × 1012/L、WBC=25 × 109/L、Platelet=120 × 109/L；血液抹片發現許多細胞膜有不規則突起（如毛髮狀）的異常單核細胞（如圖），則此病患最可能是下列何種疾病？",
+   "q": "一位46歲女性病患因皮膚起疹發癢、肝脾腫大與淋巴結腫大來醫院檢查，CBC檢查發現RBC=3.9 × 10¹²/L、WBC=25 × 10⁹/L、Platelet=120 × 10⁹/L；血液抹片發現許多細胞膜有不規則突起（如毛髮狀）的異常單核細胞（如圖），則此病患最可能是下列何種疾病？",
    "o": [
     "multiple myeloma",
     "Hodgkin lymphoma",

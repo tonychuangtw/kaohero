@@ -539,7 +539,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad1'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "心肌細胞膜上的鈣離子幫浦（Ca2+ pump）執行下列何種運輸方式？",
+   "q": "心肌細胞膜上的鈣離子幫浦（Ca²⁺ pump）執行下列何種運輸方式？",
    "o": [
     "簡單擴散（simple diffusion）",
     "被動運輸（passive transport）",

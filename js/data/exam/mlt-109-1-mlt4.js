@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt4'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "人類周邊血液中CD4+ T細胞及CD8+ T細胞之比例為何？",
+   "q": "人類周邊血液中CD4⁺ T細胞及CD8⁺ T細胞之比例為何？",
    "o": [
     "1：1",
     "2：1",
@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt4'] = {
    "type": "single",
    "q": "下列何種同位素可以用於混合淋巴球反應（mixed lymphocyte reaction）中偵測活化細胞的DNA合成？",
    "o": [
-    "3H",
+    "³H",
     "32P",
     "35S",
     "125I"
@@ -274,8 +274,8 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt4'] = {
    "q": "一般多變性免疫缺陷症（common variable immunodeficiency disorders）會造成低濃度的血清免疫球蛋白，係因下列何種免疫細胞之成熟缺失所致？",
    "o": [
     "B細胞",
-    "CD4+ T細胞",
-    "CD8+ T細胞",
+    "CD4⁺ T細胞",
+    "CD8⁺ T細胞",
     "NK細胞"
    ],
    "a": 0,
@@ -694,7 +694,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt4'] = {
    "type": "single",
    "q": "有關檢驗病毒感染之敘述，下列何者錯誤？",
    "o": [
-    "利用中和試驗（neutralization test）分析檢體中有無某病毒的中和抗體，已知病毒量要用100 TCID50",
+    "利用中和試驗（neutralization test）分析檢體中有無某病毒的中和抗體，已知病毒量要用100 TCID₅₀",
     "細胞被病毒感染後，會被lyse，通常可做病毒之plaque assay",
     "有套膜（enveloped viruses）的病毒，才能做病毒hemagglutination inhibition（HI）test",
     "補體固定試驗（complement fixation assay），可用來分析檢體中有無某病毒的抗體"
@@ -948,7 +948,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt4'] = {
    "o": [
     "對於ether具有抗性",
     "屬於Lentivirus Genus",
-    "只會感染CD4+的T細胞",
+    "只會感染CD4⁺的T細胞",
     "含有一條正股RNA基因體"
    ],
    "a": 1,

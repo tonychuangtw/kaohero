@@ -511,10 +511,10 @@ window.APP_EXAM_PAPERS['pt-110-2-pt1'] = {
    "type": "single",
    "q": "下列何生理事件與增加次級傳遞訊息（secondary messenger）cAMP無關？",
    "o": [
-    "組織胺（histamine）作用於胃壁細胞H2受器，促進胃酸分泌",
+    "組織胺（histamine）作用於胃壁細胞H₂受器，促進胃酸分泌",
     "胃泌素（gastrin）作用於胃壁細胞CCK-B受器，促進胃酸分泌",
-    "腸促胰泌素（secretin）促使胰臟分泌重碳酸氫根（HCO -）",
-    "血管加壓素（vasopressin）作用於腎小管V2受器，幫助水再吸收"
+    "腸促胰泌素（secretin）促使胰臟分泌重碳酸氫根（HCO₃⁻）",
+    "血管加壓素（vasopressin）作用於腎小管V₂受器，幫助水再吸收"
    ],
    "a": 1,
    "exp": "✅ (B) 胃泌素作用於CCK-B受器主要經由鈣與IP3等訊息路徑，並非以cAMP為次級傳訊者，故與cAMP無關。\n❌ (A) 組織胺作用於H2受器會增加cAMP，促進胃酸分泌。\n❌ (C) 腸促胰泌素使胰臟分泌HCO3-，經cAMP路徑。\n❌ (D) 血管加壓素作用於V2受器經cAMP促進水再吸收。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》細胞訊息傳遞與腸胃激素章節"
@@ -1117,7 +1117,7 @@ window.APP_EXAM_PAPERS['pt-110-2-pt1'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "自行車踩踏週期中，踏板由最高點踩下以產生推進力量，呈現如下圖位置的瞬間，髕腱（patellar tendon）與脛骨粗隆連結處距離膝關節旋轉中心5公分，與此連接線夾角30度，小腿與腳的轉動慣量（moment ofinertia）為0.25 kg·m2，膝關節角加速度為10 rad/s2，則此時的髕腱張力為何？",
+   "q": "自行車踩踏週期中，踏板由最高點踩下以產生推進力量，呈現如下圖位置的瞬間，髕腱（patellar tendon）與脛骨粗隆連結處距離膝關節旋轉中心5公分，與此連接線夾角30度，小腿與腳的轉動慣量（moment ofinertia）為0.25 kg·m²，膝關節角加速度為10 rad/s²，則此時的髕腱張力為何？",
    "o": [
     "50牛頓",
     "100牛頓",

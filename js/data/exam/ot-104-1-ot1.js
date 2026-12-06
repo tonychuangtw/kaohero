@@ -781,7 +781,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot1'] = {
    "o": [
     "protein kinase A",
     "protein kinase C",
-    "phospholipase A2",
+    "phospholipase A₂",
     "phospholipase C"
    ],
    "a": 0,
@@ -1046,10 +1046,10 @@ window.APP_EXAM_PAPERS['ot-104-1-ot1'] = {
    "type": "single",
    "q": "調控下列何種分子的作用可增加胃酸的分泌？",
    "o": [
-    "氯／碳酸氫根交換器（Cl-／HCO3- exchanger）",
-    "鈉鉀幫浦（Na+／K+ ATPase）",
-    "鈉鈣交換器（Na+／Ca+ exchanger）",
-    "氫鉀幫浦（H+／K+ ATPase）"
+    "氯／碳酸氫根交換器（Cl⁻／HCO₃⁻ exchanger）",
+    "鈉鉀幫浦（Na⁺／K⁺ ATPase）",
+    "鈉鈣交換器（Na⁺／Ca⁺ exchanger）",
+    "氫鉀幫浦（H⁺／K⁺ ATPase）"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：胃壁細胞的氫鉀幫浦（H+/K+ ATPase）將氫離子分泌至胃腔，為胃酸分泌的最終步驟，抑制此幫浦（如質子幫浦抑制劑）可減少胃酸。\n❌ (A) 氯／碳酸氫根交換器位在胃壁細胞的基底側，與細胞內酸鹼平衡有關，非直接分泌胃酸。\n❌ (B) 鈉鉀幫浦維持一般細胞膜電位，非胃酸分泌的關鍵分子。\n❌ (C) 鈉鈣交換器與鈣離子恆定有關，與胃酸分泌無直接關係。\n📚 出處：Guyton《Textbook of Medical Physiology》胃腸生理章節，胃酸分泌機制與壁細胞。"
@@ -1058,7 +1058,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot1'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "鈉鈣交換子（Na+/Ca2+ exchanger）透過下列何種機制調節細胞內的鈣離子？",
+   "q": "鈉鈣交換子（Na⁺/Ca²⁺ exchanger）透過下列何種機制調節細胞內的鈣離子？",
    "o": [
     "擴散",
     "輔助擴散（facilitated diffusion）",

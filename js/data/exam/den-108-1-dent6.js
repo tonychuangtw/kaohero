@@ -848,7 +848,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent6'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列那一類的兒童患者適合接受笑氣鎮靜術（N2O - O2 sedation）？",
+   "q": "下列那一類的兒童患者適合接受笑氣鎮靜術（N₂O - O₂ sedation）？",
    "o": [
     "鐮刀型貧血（sickle cell anemia）",
     "H1N1流感",

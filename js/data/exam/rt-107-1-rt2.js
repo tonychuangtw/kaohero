@@ -322,7 +322,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "乙醯甲膽鹼挑戰試驗（methacholine challenge test）的陽性反應是指在 methacoline 刺激下，FEV1 下降超過多少 ％？",
+   "q": "乙醯甲膽鹼挑戰試驗（methacholine challenge test）的陽性反應是指在 methacoline 刺激下，FEV₁ 下降超過多少 ％？",
    "o": [
     "12",
     "15",
@@ -338,10 +338,10 @@ window.APP_EXAM_PAPERS['rt-107-1-rt2'] = {
    "type": "single",
    "q": "施行動脈血氣體分析（arterial blood gas analysis）時，若是抽血注射器內含有過多heparin時，其對檢驗值的影響何者錯誤？",
    "o": [
-    "Lower PCO2",
+    "Lower PCO₂",
     "Lower pH",
-    "Raise low PO2",
-    "Lower high PO2"
+    "Raise low PO₂",
+    "Lower high PO₂"
    ],
    "a": 1,
    "exp": "✅ (B) 過量液態肝素會稀釋檢體，但血液有緩衝作用，pH 通常變化小，不能概括為一定下降。\n❌ (A) 稀釋可使測得的 PCO₂ 偏低，敘述成立。\n❌ (C) 若肝素液與空氣平衡，其氧分壓高於低氧血，可使偏低的 PO₂ 上升。\n❌ (D) 若血液原有很高的 PO₂，混入氧分壓較低的肝素液可使讀值下降。\n📚 出處：動脈血氣分析的液態肝素稀釋誤差。[肝素對動脈血氣的研究](https://journal.chestnet.org/article/S0012-3692%2816%2938695-0/fulltext)"
@@ -434,7 +434,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt2'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "氧氣的毒性傷害（O2 toxicity），主要是由於下列何者的產量過多？",
+   "q": "氧氣的毒性傷害（O₂ toxicity），主要是由於下列何者的產量過多？",
    "o": [
     "氧自由基（oxygen free radical）",
     "超氧物的歧化酶（superoxide dismutase）",
@@ -518,12 +518,12 @@ window.APP_EXAM_PAPERS['rt-107-1-rt2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "醫囑預給與一位急性氣喘發作病人吸入 70:30 He/O2 的混合氣體以降低病人的呼吸功，請問下列何者是最適當的方式？",
+   "q": "醫囑預給與一位急性氣喘發作病人吸入 70:30 He/O₂ 的混合氣體以降低病人的呼吸功，請問下列何者是最適當的方式？",
    "o": [
-    "adult O2 tent, O2 15 L/min",
-    "aerosol mask, O2 12 L/min",
-    "nasal cannula, O2 6 L/min",
-    "nonrebreathing mask, O2 10 L/min"
+    "adult O₂ tent, O₂ 15 L/min",
+    "aerosol mask, O₂ 12 L/min",
+    "nasal cannula, O₂ 6 L/min",
+    "nonrebreathing mask, O₂ 10 L/min"
    ],
    "a": 3,
    "exp": "✅ (D) 依題幹使用70：30氦氧預混氣時，密合的非再吸入面罩可藉儲氣袋與單向閥減少室氣稀釋。供氣須足以維持袋內儲量，單接純氧無法供應氦氣。\n❌ (A) 氧氣帳容積大且易漏氣，病人吸入的氦濃度難以維持。\n❌ (B) 噴霧面罩有較大的開口，吸氣時容易混入室氣。\n❌ (C) 一般鼻導管供氣量低於急喘病人的吸氣需求，氦氣易被稀釋。\n📚 出處：氦氧混合氣的面罩選擇。[氦氧輸送介面比較研究](https://pubmed.ncbi.nlm.nih.gov/2721256/)"
@@ -532,7 +532,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列有關 reservoir nasal cannulas 之敘述，何者正確？①當流量增加時，吸入氧濃度就會增加 ②節省氧氣使用的費用 ③能提供精確的 FiO2 ④能節省氣體流量",
+   "q": "下列有關 reservoir nasal cannulas 之敘述，何者正確？①當流量增加時，吸入氧濃度就會增加 ②節省氧氣使用的費用 ③能提供精確的 FiO₂ ④能節省氣體流量",
    "o": [
     "僅①③",
     "僅②④",
@@ -861,7 +861,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt2'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "以咳痰機執行 insufflation-exsufflation 時，下列何者會發生在 exsufflation phase？①氣道壓力突然下降到 -30～-50 cm H2O ②氣道是負壓且維持 2 至 3 秒 ③尖峰吐氣「咳嗽」的流量達到接近正常值",
+   "q": "以咳痰機執行 insufflation-exsufflation 時，下列何者會發生在 exsufflation phase？①氣道壓力突然下降到 -30～-50 cm H₂O ②氣道是負壓且維持 2 至 3 秒 ③尖峰吐氣「咳嗽」的流量達到接近正常值",
    "o": [
     "僅①②",
     "僅②③",
@@ -1016,7 +1016,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt2'] = {
    "type": "single",
    "q": "壓力支持型通氣（pressure support ventilation，PSV）時，病人每次呼吸的潮氣容積（tidal volume）非由下列何者決定？",
    "o": [
-    "設定的給氧分率（FiO2）",
+    "設定的給氧分率（FiO₂）",
     "設定的 PSV 支持壓力",
     "病人吸氣的用力（patient effort）",
     "病人的氣道阻力與肺彈性"
@@ -1069,7 +1069,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt2'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "一位 64 歲慢性阻塞性肺疾（COPD）男性，因痰多呼吸困難被家人送到急診，給與氧氣下（3 L/min），急診醫師初步抽驗動脈氣體分析（ABG）結果如下：pH = 7.22，PaCO2 = 70 mm Hg，PaO2 = 66 mm Hg，HCO3- = 28 mEq/L，SpO2：89％，下列敘述何者錯誤？①此 ABG 數值不正確，因為 PaO2：66 mm Hg，SpO2 應該大於 90％ ②急性呼吸性酸中毒 ③慢性呼吸性酸中毒 ④需再提高氧氣濃度來改善呼吸困難",
+   "q": "一位 64 歲慢性阻塞性肺疾（COPD）男性，因痰多呼吸困難被家人送到急診，給與氧氣下（3 L/min），急診醫師初步抽驗動脈氣體分析（ABG）結果如下：pH = 7.22，PaCO₂ = 70 mm Hg，PaO₂ = 66 mm Hg，HCO₃⁻ = 28 mEq/L，SpO₂：89％，下列敘述何者錯誤？①此 ABG 數值不正確，因為 PaO₂：66 mm Hg，SpO₂ 應該大於 90％ ②急性呼吸性酸中毒 ③慢性呼吸性酸中毒 ④需再提高氧氣濃度來改善呼吸困難",
    "o": [
     "僅①③",
     "僅①③④",
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt2'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "承上題，經住院治療 3 天後，ABG：pH = 7.313，PaCO2 = 55 mm Hg，PaO2 = 82 mm Hg，HCO3- = 27mEq/L，SpO2：96％（FiO2：35％），下列敘述何者錯誤？①急性呼吸性酸中毒 ②慢性呼吸性酸中毒③須使用侵入性正壓呼吸器（IPPV）來降低 PaCO2 ④補充 NaHCO3 來矯正 pH 值",
+   "q": "承上題，經住院治療 3 天後，ABG：pH = 7.313，PaCO₂ = 55 mm Hg，PaO₂ = 82 mm Hg，HCO₃⁻ = 27mEq/L，SpO₂：96％（FiO₂：35％），下列敘述何者錯誤？①急性呼吸性酸中毒 ②慢性呼吸性酸中毒③須使用侵入性正壓呼吸器（IPPV）來降低 PaCO₂ ④補充 NaHCO₃ 來矯正 pH 值",
    "o": [
     "僅①③④",
     "僅②③④",
@@ -1112,10 +1112,10 @@ window.APP_EXAM_PAPERS['rt-107-1-rt2'] = {
    "type": "single",
    "q": "承上題，請問其全身血管阻力（systemic vascular resistance）為多少？",
    "o": [
-    "22 dyne sec/cm5",
-    "13 dyne sec/cm5",
-    "1760 dyne sec/cm5",
-    "1040 dyne sec/cm5"
+    "22 dyne sec/cm⁵",
+    "13 dyne sec/cm⁵",
+    "1760 dyne sec/cm⁵",
+    "1040 dyne sec/cm⁵"
    ],
    "a": 2,
    "exp": "✅ (C) 全身血管阻力＝（平均主動脈壓－右心房壓）÷心輸出量＝（90－24）÷3＝22 Wood units。換算為題列單位須乘80，得1760 dyn·s/cm⁵。\n❌ (A) 22是尚未換算的 Wood units 數值，不能直接標成 dyn·s/cm⁵。\n❌ (B) 13是上題肺血管阻力的 Wood units 數值。\n❌ (D) 1040＝13×80，換算的是肺血管阻力，使用了不同循環的壓差。\n📚 出處：血流動力學的全身血管阻力與單位換算"

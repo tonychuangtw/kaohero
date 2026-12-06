@@ -231,10 +231,10 @@ window.APP_EXAM_PAPERS['pha-113-2-ph4'] = {
    "type": "single",
    "q": "依據「美國食品藥物管理局工業指引」（US-FDA Guidance for industry），有關clean room的分級，下列敘述何者錯誤？",
    "o": [
-    "Class 100 每m3中≧0.5 μm粒子的最大數為3,520",
-    "Class 100 每m3中≧5 μm粒子的最大數為＜1",
-    "Class 10,000每m3中≧0.5 μm粒子的最大數為352,000",
-    "Class 10,000每m3中≧5 μm粒子的最大數為2,900"
+    "Class 100 每m³中≧0.5 μm粒子的最大數為3,520",
+    "Class 100 每m³中≧5 μm粒子的最大數為＜1",
+    "Class 10,000每m³中≧0.5 μm粒子的最大數為352,000",
+    "Class 10,000每m³中≧5 μm粒子的最大數為2,900"
    ],
    "a": 1,
    "alt": [
@@ -316,7 +316,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph4'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "一支7％ 20 mL NaHCO3 injection，含有多少mEq的碳酸氫根？〔NaHCO3分子量為 84〕",
+   "q": "一支7％ 20 mL NaHCO₃ injection，含有多少mEq的碳酸氫根？〔NaHCO₃分子量為 84〕",
    "o": [
     "33.33",
     "8.33",
@@ -460,7 +460,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph4'] = {
    "o": [
     "70％酒精消毒接觸到的皮膚",
     "水和肥皂澈底清洗接觸到的皮膚",
-    "H2O2清洗接觸到的皮膚",
+    "H₂O₂清洗接觸到的皮膚",
     "紗布覆蓋接觸到的皮膚"
    ],
    "a": 1,
@@ -769,7 +769,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph4'] = {
     "我國健保對fomepizole之給付條件－Lexicomp",
     "我國對furosemide injection不純物限量之標準－中華藥典，9th edition（2021）",
     "vancomycin血中濃度監測方式－Applied Clinical Pharmacokinetics, 3rd edition（2014）",
-    "oral antiplatelets P2Y12 receptor inhibitors療效之network meta-analysis－The Cochrane Library"
+    "oral antiplatelets P2Y₁₂ receptor inhibitors療效之network meta-analysis－The Cochrane Library"
    ],
    "a": 0,
    "exp": "✅ (A) 配對錯誤：我國的健保給付條件屬本國的行政規範，應查中央健康保險署公告的藥品給付規定，國外的藥品資料庫並不收載我國健保的給付條件。\n❌ (B) 配對正確：我國藥品的不純物限量標準以中華藥典為準。\n❌ (C) 配對正確：抗生素的血中濃度監測方法可查臨床藥物動力學的專書。\n❌ (D) 配對正確：系統性回顧與統合分析是 Cochrane 資料庫的核心內容。\n📚 出處：藥物資訊來源的選擇，臨床藥學。"

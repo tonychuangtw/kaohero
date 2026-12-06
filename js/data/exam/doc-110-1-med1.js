@@ -665,10 +665,10 @@ window.APP_EXAM_PAPERS['doc-110-1-med1'] = {
    "type": "single",
    "q": "下列何種狀況，細胞的平滑內質網（smooth endoplasmic reticulum）可釋出鈣離子？",
    "o": [
-    "平滑內質網的鈣離子幫浦（Ca2+ ATPase）活化時",
-    "平滑內質網的IP3受器（inositol phosphate receptor）與IP3結合時",
+    "平滑內質網的鈣離子幫浦（Ca²⁺ ATPase）活化時",
+    "平滑內質網的IP₃受器（inositol phosphate receptor）與IP₃結合時",
     "細胞膜電位過極化（hyperpolarization）時",
-    "細胞膜store-operated Ca2+ channel開啟時"
+    "細胞膜store-operated Ca²⁺ channel開啟時"
    ],
    "a": 1,
    "exp": "✅ (B) IP3 由膜上 PLC 分解 PIP2 而生成，擴散到平滑內質網上與 IP3 受器（本身就是鈣離子通道）結合後開啟，把儲存的鈣離子釋放到細胞質——這是 Gq 蛋白偶合受體訊息傳遞的核心步驟。\n❌ (A) 鈣幫浦（SERCA）活化是把鈣「打回」內質網儲存，方向相反。\n❌ (C) 細胞膜過極化會關閉電位控制的鈣通道，反而減少鈣進入。\n❌ (D) 儲存操作型鈣通道位在「細胞膜」上，它開啟是讓細胞外鈣流入以補充庫存，不是內質網釋鈣。\n📚 出處：Boron & Boulpaep, Medical Physiology, 3rd ed., Ch.3 Signal Transduction（IP3 receptor）；Guyton and Hall Textbook of Medical Physiology, 14th ed.。"
@@ -805,10 +805,10 @@ window.APP_EXAM_PAPERS['doc-110-1-med1'] = {
    "type": "single",
    "q": "下列有關母體與胎兒的紅血球與氧氣結合的敘述，何者正確？",
    "o": [
-    "胎兒與母體的血紅素皆為 α2-β2 chain，因此氧氣量相同",
-    "母體的血紅素為α2-β2 chain，胎兒的血紅素為 ε2-ζ2 chain，因此母體血紅素較易接合氧氣",
-    "母體的血紅素為 α2-β2chain，胎兒的血紅素為 α4 chain，因此胎兒血紅素較易接合氧氣",
-    "母體的血紅素為 α2-β2chain，胎兒的血紅素為 α2-γ2 chain，因此胎兒血紅素較易接合氧氣"
+    "胎兒與母體的血紅素皆為 α₂-β₂ chain，因此氧氣量相同",
+    "母體的血紅素為α₂-β₂ chain，胎兒的血紅素為 ε₂-ζ₂ chain，因此母體血紅素較易接合氧氣",
+    "母體的血紅素為 α₂-β₂chain，胎兒的血紅素為 α₄ chain，因此胎兒血紅素較易接合氧氣",
+    "母體的血紅素為 α₂-β₂chain，胎兒的血紅素為 α₂-γ₂ chain，因此胎兒血紅素較易接合氧氣"
    ],
    "a": 3,
    "exp": "✅ (D) 成人血紅素是 α2β2（HbA），胎兒是 α2γ2（HbF）；γ 鏈與 2,3-DPG 的結合力低，使 HbF 的氧解離曲線左移、對氧親和力較高，胎兒才能在胎盤把氧從母體血中「搶」過來。\n❌ (A) 兩者結構不同（HbA 對 HbF），也因此攜氧特性不同。\n❌ (B) ε2ζ2 是胚胎早期（Gower 1）的血紅素，不是足月胎兒的主要型態；且結論方向也相反。\n❌ (C) 沒有「α4」這種正常血紅素；α4 只出現在病理狀態（甲型地中海貧血的 Hb Bart's 其實是 γ4）。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch.84 Fetal and Neonatal Physiology；Williams Obstetrics, 26th ed., Ch.7（HbF 與 2,3-DPG）。"
@@ -1087,7 +1087,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med1'] = {
    "q": "脂溶性vitamin A具有多種型式及功能，下列敘述何者錯誤？",
    "o": [
     "Retinoic acid作為hormone，可與細胞核內receptor proteins結合",
-    "β-carotene具有多個isoprene units，是vitamin A1的前驅物",
+    "β-carotene具有多個isoprene units，是vitamin A₁的前驅物",
     "all-trans-retinal與rhodopsin結合，經由可見光的激發，形成11-cis-retinal",
     "11-cis-retinal與opsin上的lysine形成共價鍵結"
    ],
@@ -1100,7 +1100,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med1'] = {
    "type": "single",
    "q": "葡萄糖代謝產生之丙酮酸（pyruvate）可經由乳酸去氫酶（lactate dehydrogenase）轉換成乳酸，下列何者是此 反應所需的輔酶？",
    "o": [
-    "FADH2",
+    "FADH₂",
     "tetrahydrofolate",
     "NADH",
     "ascorbic acid"

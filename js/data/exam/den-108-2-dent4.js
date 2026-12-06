@@ -766,10 +766,10 @@ window.APP_EXAM_PAPERS['den-108-2-dent4'] = {
    "type": "single",
    "q": "承上題，這位病患經電腦斷層攝影檢查發現腫瘤為5.5×4×3 cm，且侵犯到舌外屬肌肉群（extrinsic muscle），左側level II淋巴結有一顆2 cm LAP（lymphadenopathy）且有central necrosis，其餘檢查均無遠處轉移。根據AJCC臨床分期為下列何者？",
    "o": [
-    "T3N1M0，Stage III",
-    "T3N2aM0，Stage IV",
-    "T4N1M0，Stage IV",
-    "T4N1M0，Stage III"
+    "T₃N₁M₀，Stage III",
+    "T₃N2aM₀，Stage IV",
+    "T₄N₁M₀，Stage IV",
+    "T₄N₁M₀，Stage III"
    ],
    "a": 0,
    "alt": [

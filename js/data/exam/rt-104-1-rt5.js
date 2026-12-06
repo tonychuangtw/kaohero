@@ -19,10 +19,10 @@ window.APP_EXAM_PAPERS['rt-104-1-rt5'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "使用呼吸器的ARDS病患，呼吸器設定為ACMV，FiO2＝1.0，f=16/min，VT＝600 mL（體重為75公斤），PEEP＝5 cm H2O。動脈血氣體分析為pH 7.42，PaCO2 35 mm Hg，PaO2 58mm Hg。pressure-volume的圖形如下，則下列設定何者較為合理？",
+   "q": "使用呼吸器的ARDS病患，呼吸器設定為ACMV，FiO₂＝1.0，f=16/min，VT＝600 mL（體重為75公斤），PEEP＝5 cm H₂O。動脈血氣體分析為pH 7.42，PaCO₂ 35 mm Hg，PaO₂ 58mm Hg。pressure-volume的圖形如下，則下列設定何者較為合理？",
    "o": [
-    "調高PEEP到12 cm H2O",
-    "調高PEEP到25 cm H2O",
+    "調高PEEP到12 cm H₂O",
+    "調高PEEP到25 cm H₂O",
     "調為IRV（inverse ratio ventilation）",
     "調高f為24/min"
    ],
@@ -36,10 +36,10 @@ window.APP_EXAM_PAPERS['rt-104-1-rt5'] = {
    "type": "single",
    "q": "急性呼吸窘迫症候群（ARDS）會導致肺塌陷，當產生較嚴重之再吸收性肺塌陷（reabsorption atelectasis）時，需多少之transmural pressure 才足以將塌陷之肺泡打開？",
    "o": [
-    "15～20 cm H2O",
-    "20～25 cm H2O",
-    "25～30 cm H2O",
-    "30～35 cm H2O"
+    "15～20 cm H₂O",
+    "20～25 cm H₂O",
+    "25～30 cm H₂O",
+    "30～35 cm H₂O"
    ],
    "a": 3,
    "exp": "✅ (D) 嚴重再吸收性肺塌陷時，肺泡內氣體被吸收，貼合的濕潤表面須克服表面張力才能分開。經典估計的再開放跨壁壓約為 30～35 cm H₂O，此數值不能直接當作 PEEP 設定。\n❌ (A) 15～20 cm H₂O 較接近單純壓迫性塌陷的開放壓。\n❌ (B) 20～25 cm H₂O 仍低於題述嚴重塌陷的典型範圍。\n❌ (C) 25～30 cm H₂O 僅上限碰到典型範圍的起點。\n📚 出處：肺泡再開放的跨壁壓與表面張力。[肺泡反覆開閉的力學研究](https://journals.physiology.org/doi/full/10.1152/japplphysiol.00112.2015)"
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt5'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "一位65 歲男性，因急性呼吸衰竭，予以氣管內管插管，並給予呼吸器支持；在加護病房之胸部 X 光顯示兩側肺部浸潤，呼吸器設定FiO2: 60%下，PaO2為 60 mm Hg，支氣管鏡檢查之支氣管肺泡沖洗液（bronchoalveolar lavage）檢驗顯示：嗜中性白血球（neutrophils）佔所有細胞之80%，蛋白質比值（支氣管肺泡沖洗液/血清）> 0.7，以下為醫師可考慮之治療，何者錯誤？",
+   "q": "一位65 歲男性，因急性呼吸衰竭，予以氣管內管插管，並給予呼吸器支持；在加護病房之胸部 X 光顯示兩側肺部浸潤，呼吸器設定FiO₂: 60%下，PaO₂為 60 mm Hg，支氣管鏡檢查之支氣管肺泡沖洗液（bronchoalveolar lavage）檢驗顯示：嗜中性白血球（neutrophils）佔所有細胞之80%，蛋白質比值（支氣管肺泡沖洗液/血清）> 0.7，以下為醫師可考慮之治療，何者錯誤？",
    "o": [
     "輸液補充（colloids/crystalloids）",
     "呼吸器設定以低潮氣容積，提高吐氣末陽壓「positive end-expiratory pressure（PEEP）」為主",
@@ -120,8 +120,8 @@ window.APP_EXAM_PAPERS['rt-104-1-rt5'] = {
    "q": "急性呼吸窘迫症候群（acute respiratory distress syndrome）之臨床診斷，下列敘述何者錯誤？",
    "o": [
     "正面胸部 X 光顯示四分之三以上之肺部有實質病變",
-    "PaO2 / FiO2 < 200 mm Hg",
-    "肺順應性（lung compliance）> 40 mL/cm H2O",
+    "PaO₂ / FiO₂ < 200 mm Hg",
+    "肺順應性（lung compliance）> 40 mL/cm H₂O",
     "肺微血管楔壓（pulmonary capillary wedge pressure, PCWP）≤18 mm Hg"
    ],
    "a": 2
@@ -160,10 +160,10 @@ window.APP_EXAM_PAPERS['rt-104-1-rt5'] = {
    "type": "single",
    "q": "欲防止氣喘病人auto PEEP之產生，應調整呼吸器之PEEP在何種範圍？",
    "o": [
-    "＞20 cm H2O",
-    "10～20 cm H2O",
-    "5～10 cm H2O",
-    "0 cm H2O"
+    "＞20 cm H₂O",
+    "10～20 cm H₂O",
+    "5～10 cm H₂O",
+    "0 cm H₂O"
    ],
    "a": 2
   },
@@ -240,7 +240,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt5'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "成人慢性阻塞性肺疾（COPD）患者，有些患者往往PaCO2升高，此表現與成人慢性阻塞性肺疾的病理與生理變化息息相關，下列那些敘述正確？①動脈血PaCO2高的病人，其alveolar ventilation較差 ②PaCO2高的患者往往因ventilation/perfusion mismatching造成③Panlobular emphysema患者比較容易發展為高PaCO2 ④PaCO2與患者breathing work成反比",
+   "q": "成人慢性阻塞性肺疾（COPD）患者，有些患者往往PaCO₂升高，此表現與成人慢性阻塞性肺疾的病理與生理變化息息相關，下列那些敘述正確？①動脈血PaCO₂高的病人，其alveolar ventilation較差 ②PaCO₂高的患者往往因ventilation/perfusion mismatching造成③Panlobular emphysema患者比較容易發展為高PaCO₂ ④PaCO₂與患者breathing work成反比",
    "o": [
     "①②③④",
     "僅①②③",
@@ -599,12 +599,12 @@ window.APP_EXAM_PAPERS['rt-104-1-rt5'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下列何種非侵襲性陽壓呼吸器設定，最可能造成二氧化碳再吸入（rebreathing of CO2）？",
+   "q": "下列何種非侵襲性陽壓呼吸器設定，最可能造成二氧化碳再吸入（rebreathing of CO₂）？",
    "o": [
-    "吐氣呼吸道陽壓大於6 cm H2O",
-    "吐氣呼吸道陽壓小於4 cm H2O",
-    "吸氣呼吸道陽壓大於6 cm H2O",
-    "持續性呼吸道陽壓大於6 cm H2O"
+    "吐氣呼吸道陽壓大於6 cm H₂O",
+    "吐氣呼吸道陽壓小於4 cm H₂O",
+    "吸氣呼吸道陽壓大於6 cm H₂O",
+    "持續性呼吸道陽壓大於6 cm H₂O"
    ],
    "a": 1,
    "exp": "✅ (B) 使用有漏氣排氣孔的單管路呼吸器時，需維持足夠的吐氣沖洗流量。EPAP 低於 4 cm H₂O 時，呼出的 CO₂ 較可能殘留在面罩與管路內。\n❌ (A) 較高 EPAP 通常能增加排氣孔流量，有助排除 CO₂。\n❌ (C) IPAP 影響吸氣支持，單憑其高於 6 無法判斷吐氣沖洗不足。\n❌ (D) CPAP 持續維持正壓，正常排氣孔在吐氣期仍有沖洗流量。\n📚 出處：非侵襲性通氣單管路排氣系統與二氧化碳再吸入。"
@@ -697,7 +697,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt5'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "全身麻醉且使用呼吸器病人（定流速且容積控制型呼吸器模式 constant flow and volumecontrol ventilation, pressure trigger -4 cm H2O）接受支氣管鏡檢查時，您預期呼吸器最可能出現何種警告信號（alarm）？",
+   "q": "全身麻醉且使用呼吸器病人（定流速且容積控制型呼吸器模式 constant flow and volumecontrol ventilation, pressure trigger -4 cm H₂O）接受支氣管鏡檢查時，您預期呼吸器最可能出現何種警告信號（alarm）？",
    "o": [
     "高每分鐘換氣量警告信號（High minute ventilation alarm）",
     "高潮氣量警告信號（High tidal volume alarm）",
@@ -905,7 +905,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt5'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "一青少年因車禍送至急診，插管後，心搏每分鐘160次、呼吸24次、血壓95/60毫米汞柱，FiO2 100%時，其血液氧氣飽和度為100%，血比容29%。聽診時左側呼吸音較小聲，胸部X光如圖，請問立即措施為：",
+   "q": "一青少年因車禍送至急診，插管後，心搏每分鐘160次、呼吸24次、血壓95/60毫米汞柱，FiO₂ 100%時，其血液氧氣飽和度為100%，血比容29%。聽診時左側呼吸音較小聲，胸部X光如圖，請問立即措施為：",
    "o": [
     "立刻放置左側胸管引流",
     "立即輸血紅血球濃縮液（Packed RBC）",
@@ -920,11 +920,11 @@ window.APP_EXAM_PAPERS['rt-104-1-rt5'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "10歲大的兒童因車禍大量出血導致心跳停止，經心肺復甦術後恢復生命徵象，但隨後在加護病房發生ARDS，呼吸器參數設定為潮氣容積＝6 mL/kg，FiO2=0.60，PIP＝30 cm H2O，PEEP＝6 cm H2O，RR＝20 bpm，IT＝1 second，ABG：pH 7.40，PCO2 45 mm Hg，PO2 50 mm Hg，下列何措施最能提高病人的PaO2？",
+   "q": "10歲大的兒童因車禍大量出血導致心跳停止，經心肺復甦術後恢復生命徵象，但隨後在加護病房發生ARDS，呼吸器參數設定為潮氣容積＝6 mL/kg，FiO₂=0.60，PIP＝30 cm H₂O，PEEP＝6 cm H₂O，RR＝20 bpm，IT＝1 second，ABG：pH 7.40，PCO₂ 45 mm Hg，PO₂ 50 mm Hg，下列何措施最能提高病人的PaO₂？",
    "o": [
     "提高ventilator rate to 25",
-    "提高FiO2 to 0.80",
-    "提高PEEP to 8 cm H2O",
+    "提高FiO₂ to 0.80",
+    "提高PEEP to 8 cm H₂O",
     "提高VT to 10 mL/kg"
    ],
    "a": 2
@@ -1060,7 +1060,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt5'] = {
    "q": "欲減少機械性呼吸器治療造成的氣胸，下列何者錯誤？",
    "o": [
     "增加吸氣時間（inspiratory time）",
-    "容許較高的 PaCO2",
+    "容許較高的 PaCO₂",
     "及早使用非侵襲性呼吸治療",
     "適當的溼度及溫度"
    ],

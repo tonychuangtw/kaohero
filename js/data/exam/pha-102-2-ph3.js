@@ -332,7 +332,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph3'] = {
    "o": [
     "μg",
     "mg",
-    "mg/cm3",
+    "mg/cm³",
     "g"
    ],
    "a": 1,
@@ -344,10 +344,10 @@ window.APP_EXAM_PAPERS['pha-102-2-ph3'] = {
    "type": "single",
    "q": "下列何者之臨界微膠體濃度值最高？",
    "o": [
-    "n-C10H21N(CH3)3Br",
-    "n-C12H25N(CH3)3Br",
-    "n-C14H29N(CH3)3Br",
-    "n-C14H29N(CH3)3Cl"
+    "n-C₁₀H₂₁N(CH₃)₃Br",
+    "n-C₁₂H₂₅N(CH₃)₃Br",
+    "n-C₁₄H₂₉N(CH₃)₃Br",
+    "n-C₁₄H₂₉N(CH₃)₃Cl"
    ],
    "a": 0,
    "exp": "✅ (A) 疏水碳鏈愈短愈不易形成微胞，臨界微胞濃度愈高；C10 是四者中最短的。\n❌ (B) C12 的 CMC 低於 C10。\n❌ (C) C14 更低。\n❌ (D) 同為 C14，僅反離子不同，CMC 仍遠低於 C10。\n📚 出處：Martin's Physical Pharmacy—Micelles"
@@ -1073,7 +1073,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph3'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "體內phenobarbital可經由血液透析（hemodialysis）的方式去除。有一病患在未使用血液透析前，其體內phenobarbital的半衰期為115小時，在使用血液透析期間，其體內phenobarbital的半衰期為8小時。在4小時的透析期間內所去除phenobarbital的比例（fraction of drug lost）為何？（e-0.0866= 0.92；e-0.006 = 0.99；e-0.3465 = 0.7；e-0.024= 0.97）",
+   "q": "體內phenobarbital可經由血液透析（hemodialysis）的方式去除。有一病患在未使用血液透析前，其體內phenobarbital的半衰期為115小時，在使用血液透析期間，其體內phenobarbital的半衰期為8小時。在4小時的透析期間內所去除phenobarbital的比例（fraction of drug lost）為何？（e^(-0.0866)= 0.92；e^(-0.006) = 0.99；e^(-0.3465) = 0.7；e^(-0.024)= 0.97）",
    "o": [
     "0.5",
     "0.3",

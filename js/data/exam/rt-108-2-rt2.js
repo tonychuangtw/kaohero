@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt2'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "病人使用壓力支持通氣（PSV）時，其吸氣壓力降至-5 cm H2O，此時最為正確之措施為：",
+   "q": "病人使用壓力支持通氣（PSV）時，其吸氣壓力降至-5 cm H₂O，此時最為正確之措施為：",
    "o": [
     "提高呼吸器的敏感度（sensitivity）",
     "提高吸氣流速",
@@ -287,8 +287,8 @@ window.APP_EXAM_PAPERS['rt-108-2-rt2'] = {
    "type": "single",
    "q": "有關肺量計（spirometry）報告為偽限制型之敘述，下列何者錯誤？",
    "o": [
-    "FEV1/FVC＜正常值",
-    "FVC＜正常值且FEV1＜正常值",
+    "FEV₁/FVC＜正常值",
+    "FVC＜正常值且FEV₁＜正常值",
     "FVC未達高原期即停止吹氣動作",
     "通常為阻塞型"
    ],
@@ -332,7 +332,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt2'] = {
     "脈衝式血氧飽和度測定儀（pulse oximeter）",
     "動脈血氣體分析儀（arterial blood gas analyzer）",
     "一氧化碳–血氧飽和度測定儀 （CO-oximeter）",
-    "經皮氧氣壓力測定儀（transcutaneous PtcO2）"
+    "經皮氧氣壓力測定儀（transcutaneous PtcO₂）"
    ],
    "a": 2,
    "exp": "✅ (C) CO-oximeter以多種波長區分不同型態的血紅素，可直接測出變性血紅素（MetHb）的比例。\n❌ (A) 一般雙波長脈搏血氧計無法分辨並定量MetHb。\n❌ (B) 傳統血氣分析測PaO₂等數值，須另具多波長血氧分析模組才能測MetHb。\n❌ (D) 經皮氧監測估計組織下方血液的氧分壓，無法區分血紅素型態。\n📚 出處：多波長血氧分析與異常血紅素的辨識。"
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "一位20歲男性服用安眠藥過量，因意識昏迷被家人送到急診，未給與氧氣下，急診醫師初步抽驗動脈血氣體分析結果如下：pH = 7.29，PaCO2 = 50 mm Hg，PaO2 = 78 mm Hg，HCO3- = 23 mEq/L，SpO2：96％，下列敘述何者正確？①急性呼吸性酸中毒 ②慢性呼吸性酸中毒 ③低血氧的原因是因通氣量不足 ④補充NaHCO3來矯正 pH 值",
+   "q": "一位20歲男性服用安眠藥過量，因意識昏迷被家人送到急診，未給與氧氣下，急診醫師初步抽驗動脈血氣體分析結果如下：pH = 7.29，PaCO₂ = 50 mm Hg，PaO₂ = 78 mm Hg，HCO₃⁻ = 23 mEq/L，SpO₂：96％，下列敘述何者正確？①急性呼吸性酸中毒 ②慢性呼吸性酸中毒 ③低血氧的原因是因通氣量不足 ④補充NaHCO₃來矯正 pH 值",
    "o": [
     "僅①④",
     "僅②④",
@@ -466,7 +466,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列有關低流速氧氣供應系統之敘述何者正確？①理論上鼻管（nasal cannula）在1/4〜6 L/min可提供22～40% FiO2 ②簡單型面罩（simple mask）在5～10 L/min時可提供35～50% FiO2 ③部分再吸入面罩（partialrebreathing mask）大於10 L/min時可提供40%〜70% FiO2",
+   "q": "下列有關低流速氧氣供應系統之敘述何者正確？①理論上鼻管（nasal cannula）在1/4〜6 L/min可提供22～40% FiO₂ ②簡單型面罩（simple mask）在5～10 L/min時可提供35～50% FiO₂ ③部分再吸入面罩（partialrebreathing mask）大於10 L/min時可提供40%〜70% FiO₂",
    "o": [
     "①②③",
     "僅①②",
@@ -493,7 +493,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt2'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "患者正在接受設定的FiO2 35％空氣引入面罩（air-entrainment mask）治療。氧氣流速8 L/min，呼吸治療師想將FiO2增加至40％。為了保持相同的總氣流速，則氧氣流速必須增加到多少L/min？",
+   "q": "患者正在接受設定的FiO₂ 35％空氣引入面罩（air-entrainment mask）治療。氧氣流速8 L/min，呼吸治療師想將FiO₂增加至40％。為了保持相同的總氣流速，則氧氣流速必須增加到多少L/min？",
    "o": [
     "10",
     "12",
@@ -535,7 +535,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "28週放置在保溫箱的早產兒，transcutaneous PtcO2，一小時前監測值55 torr，但現在為105 torr，供氧濃度不變下，造成此狀況的最可能因素為何？",
+   "q": "28週放置在保溫箱的早產兒，transcutaneous PtcO₂，一小時前監測值55 torr，但現在為105 torr，供氧濃度不變下，造成此狀況的最可能因素為何？",
    "o": [
     "保溫箱的溫度上升",
     "病患的心肺功能改善",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt2'] = {
    "type": "single",
    "q": "高壓氧對於免疫功能的影響，下列敘述何者錯誤？",
    "o": [
-    "高壓氧增加體內氧氣獲得，增加殺菌代謝（如H2O2、OH-）",
+    "高壓氧增加體內氧氣獲得，增加殺菌代謝（如H₂O₂、OH⁻）",
     "高壓氧治療增強白血球（leukocyte）功能",
     "高壓氧治療可抑制細菌生長，特別是厭氧菌",
     "高壓氧治療可降低白血球數目，避免過度發炎反應"
@@ -819,8 +819,8 @@ window.APP_EXAM_PAPERS['rt-108-2-rt2'] = {
    "q": "使用有cuff的endotracheal tube時，cuff的壓力應維持小於多少以避免氣管缺血？",
    "o": [
     "25 mm Hg",
-    "25 cm H2O",
-    "20 cm H2O",
+    "25 cm H₂O",
+    "20 cm H₂O",
     "20 mm Hg"
    ],
    "a": 0,
@@ -955,7 +955,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt2'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "使用氧氣治療，1公升100%氧氣與3公升大氣混合，則會產生多少氧分率（FiO2）？",
+   "q": "使用氧氣治療，1公升100%氧氣與3公升大氣混合，則會產生多少氧分率（FiO₂）？",
    "o": [
     "0.6",
     "0.5",
@@ -988,8 +988,8 @@ window.APP_EXAM_PAPERS['rt-108-2-rt2'] = {
    "o": [
     "加壓氧氣（compressed oxygen）",
     "液態氧（liquid oxygen）",
-    "氧氣濃縮機（O2 concentrator）",
-    "有需求氣流氧氣（demand-flow oxygen）裝置的氧氣濃縮機（O2 concentrator）"
+    "氧氣濃縮機（O₂ concentrator）",
+    "有需求氣流氧氣（demand-flow oxygen）裝置的氧氣濃縮機（O₂ concentrator）"
    ],
    "a": 2,
    "exp": "✅ (C) 固定式氧氣濃縮機以電力從室內空氣濃縮氧氣，適合居家長時間連續低流量使用，可減少反覆配送氧源的費用。\n❌ (A) 壓縮氧氣鋼瓶容量有限，長期連續使用需頻繁更換。\n❌ (B) 液態氧便於攜帶，但需定期補充，另有自然蒸發損耗。\n❌ (D) 需求式供氧須偵測吸氣才送氧，題目指定持續低流量，無須為此增加裝置。\n📚 出處：長期居家氧療的氧氣來源與連續流量供氧。"
@@ -1029,8 +1029,8 @@ window.APP_EXAM_PAPERS['rt-108-2-rt2'] = {
    "q": "針對限制型胸腔疾病（restrictive thoracic disorders），需長期使用非侵襲性正壓呼吸器（NIV），下列敘述何者錯誤？",
    "o": [
     "適用於chest wall deformities，kyphoscoliosis",
-    "PaCO2≧45 mm Hg，夜間血氧會下降低於88％",
-    "最大吸氣壓力（maximal inspiratory pressure）不足60 cm H2O",
+    "PaCO₂≧45 mm Hg，夜間血氧會下降低於88％",
+    "最大吸氣壓力（maximal inspiratory pressure）不足60 cm H₂O",
     "適用於用力肺活量（forced vital capacity）＞50%預測值的病人"
    ],
    "a": 3,
@@ -1087,7 +1087,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt2'] = {
     "運動達到無氧閾值時，表示能量供給主要為無氧呼吸",
     "利用氣體代謝測定法者亦稱為通氣閾值（ventilatory threshold）",
     "利用血乳酸測定法者亦稱為乳酸閾值（lactate threshold）",
-    "無氧閾值約為最大耗氧量（ O2 max）的85%"
+    "無氧閾值約為最大耗氧量（ O₂ max）的85%"
    ],
    "a": 3,
    "fig": "img/q/108100_313_22_77.webp"
@@ -1110,7 +1110,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt2'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "55 歲男性，因新流感併發肺炎及急性呼吸窘迫，插上氣管內管使用呼吸器並服用克流感（oseltamivir）治療。呼吸器設定為FiO2 = 60%，PCV pressure level = 18 cm H2O，PEEP = 12 cm H2O。今日突然變得很激動，全身冒汗，呼吸每分鐘40次，心跳每分鐘130次，血壓110/80 mm Hg。理學檢查發現呼吸時左側起伏變小，左側接觸震顫增加，呼吸音降低，叩診呈濁音，其最有可能的診斷是：",
+   "q": "55 歲男性，因新流感併發肺炎及急性呼吸窘迫，插上氣管內管使用呼吸器並服用克流感（oseltamivir）治療。呼吸器設定為FiO₂ = 60%，PCV pressure level = 18 cm H₂O，PEEP = 12 cm H₂O。今日突然變得很激動，全身冒汗，呼吸每分鐘40次，心跳每分鐘130次，血壓110/80 mm Hg。理學檢查發現呼吸時左側起伏變小，左側接觸震顫增加，呼吸音降低，叩診呈濁音，其最有可能的診斷是：",
    "o": [
     "肺炎",
     "肋膜積水",

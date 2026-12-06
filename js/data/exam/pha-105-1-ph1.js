@@ -192,7 +192,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
     "拮抗黃體素（progesterone）受體",
     "拮抗糖皮質激素（glucocorticoid）受體",
     "口服的生體可用率（bioavailability）佳",
-    "與PGI2衍生物併用可用於懷孕前七週中止妊娠"
+    "與PGI₂衍生物併用可用於懷孕前七週中止妊娠"
    ],
    "a": 3,
    "exp": "✅ (D) 本題選錯誤者。臨床上合併使用的是前列腺素 E1 衍生物 misoprostol，不是 PGI2 衍生物。\n❌ (A) 它是黃體素受體拮抗劑。\n❌ (B) 高劑量時也拮抗糖皮質素受體（曾用於庫欣氏症）。\n❌ (C) 口服吸收良好，生體可用率佳。\n📚 出處：Katzung, Gonadal Hormones"
@@ -220,7 +220,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
     "投予Propylthiouracil",
     "投予Liotrix",
     "手術切除法",
-    "131I放射線療法"
+    "¹³¹I放射線療法"
    ],
    "a": 0,
    "exp": "✅ (A) 懷孕前三個月首選 propylthiouracil，因 methimazole 在此期有致畸胎風險。\n❌ (B) liotrix 是甲狀腺素製劑，適用於功能低下。\n❌ (C) 手術通常延至第二孕期，非首選。\n❌ (D) 放射性碘會破壞胎兒甲狀腺，孕期絕對禁用。\n📚 出處：Katzung, Thyroid Drugs"
@@ -443,7 +443,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
    "type": "single",
    "q": "有關抗癲癇藥物及其主要之作用機轉，下列何者錯誤？",
    "o": [
-    "Ethosuximide抑制丘腦（thalamic）的T-型鈣離子通道（Ca2+ channel）",
+    "Ethosuximide抑制丘腦（thalamic）的T-型鈣離子通道（Ca²⁺ channel）",
     "Carbamazepine阻斷鈉離子通道而降低細胞興奮性",
     "Tiagabine選擇性阻斷GAT-1（GABA transporter isoform 1）而阻斷GABA在突觸前（presynaptic）的再吸收",
     "Gabapentin不可逆性抑制GABA轉胺酶（GABA transaminase）"
@@ -640,7 +640,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "假設CH3(CH2)4CH2OH之logP為2.0，試問CH3(CH2)9CH2OH之logP為多少？",
+   "q": "假設CH₃(CH₂)₄CH₂OH之logP為2.0，試問CH₃(CH₂)₉CH₂OH之logP為多少？",
    "o": [
     "4.0",
     "4.5",
@@ -671,7 +671,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
    "q": "下列有關tacrine之敘述，何者正確？",
    "o": [
     "具有nitroacridine之結構，用於治療阿茲海默症（Alzheimer's disease）",
-    "主要作用於蕈毒鹼（muscarinic）M2 受體",
+    "主要作用於蕈毒鹼（muscarinic）M₂ 受體",
     "因具腎毒性而使其用途受限",
     "1-Hydroxy-tacrine為活性代謝物"
    ],
@@ -788,10 +788,10 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
    "type": "single",
    "q": "下圖losartan結構中之取代基分別為：",
    "o": [
-    "R1＝tetrazole，R2＝R3＝H",
-    "R2＝tetrazole，R1＝R3＝H",
-    "R1＝R2＝H，R3＝tetrazole",
-    "R1＝H，R2＝R3＝tetrazole"
+    "R₁＝tetrazole，R₂＝R₃＝H",
+    "R₂＝tetrazole，R₁＝R₃＝H",
+    "R₁＝R₂＝H，R₃＝tetrazole",
+    "R₁＝H，R₂＝R₃＝tetrazole"
    ],
    "a": 0,
    "fig": "img/q/105020_305_11_55.webp",
@@ -835,7 +835,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
    "q": "Enalapril通常做成何種鹽類？",
    "o": [
     "HCl",
-    "H3PO4",
+    "H₃PO₄",
     "Maleate",
     "Oxalate"
    ],
@@ -874,7 +874,7 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "甲狀腺藥物L-thyroxine（T4，pKa = 6.7）於生理 pH值中，約有多少百分比為離子態（ionized）？",
+   "q": "甲狀腺藥物L-thyroxine（T₄，pKa = 6.7）於生理 pH值中，約有多少百分比為離子態（ionized）？",
    "o": [
     "1%",
     "10%",

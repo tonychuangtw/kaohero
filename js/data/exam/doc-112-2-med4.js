@@ -644,7 +644,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med4'] = {
     "症狀性顱內中大腦動脈70%狹窄，應優先考慮使用抗凝血劑（anticoagulant）預防中風",
     "症狀性顱外內頸動脈70%狹窄，可考慮頸動脈支架置放術（carotid artery stenting）預防中風",
     "來源不明之栓塞型中風（embolic stroke of undetermined source），可使用抗血小板藥物預防中風",
-    "CHA2DS2-VASc分數為0分之非瓣膜性心房顫動（atrial fibrillation），暫不使用抗血栓藥物"
+    "CHA₂DS₂-VASc分數為0分之非瓣膜性心房顫動（atrial fibrillation），暫不使用抗血栓藥物"
    ],
    "a": 0,
    "exp": "✅ (A) 症狀性顱內中大腦動脈 70% 狹窄應優先使用抗凝血劑（最不恰當）：WASID 試驗已證實 warfarin 相較阿斯匹靈不但沒有較好，出血與死亡反而更多；此類病人應採積極的內科治療——雙重抗血小板加上強效他汀與危險因子控制。\n❌ (B) 症狀性顱外內頸動脈 70% 狹窄可考慮頸動脈支架置放：正確，與內膜切除術同為選項。\n❌ (C) 來源不明的栓塞型中風可使用抗血小板藥物：正確，NAVIGATE-ESUS 與 RE-SPECT ESUS 試驗顯示抗凝血劑並未優於阿斯匹靈。\n❌ (D) CHA₂DS₂-VASc 為 0 分的非瓣膜性心房顫動暫不使用抗血栓藥物：正確。\n📚 出處：Chimowitz 等，《New England Journal of Medicine》2005（WASID）；美國心臟學會／中風學會中風二級預防指引。"

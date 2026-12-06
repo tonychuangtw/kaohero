@@ -580,7 +580,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "鈣幫浦（Ca2+-ATPase）透過下列何種機制調節細胞內的鈣離子？",
+   "q": "鈣幫浦（Ca²⁺-ATPase）透過下列何種機制調節細胞內的鈣離子？",
    "o": [
     "簡單擴散（simple diffusion）",
     "促進性擴散（facilitated diffusion）",
@@ -668,7 +668,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot1'] = {
    "o": [
     "增加蝕骨細胞（osteoclast）分解骨質",
     "減少腎臟對鈣的再吸收（reabsorption）",
-    "促進維生素D3的活化，增加腸道對鈣的吸收",
+    "促進維生素D₃的活化，增加腸道對鈣的吸收",
     "導致血漿鈣離子濃度增加"
    ],
    "a": 1,
@@ -804,7 +804,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot1'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "健康的成年人在劇烈運動且通氣量配合增加的狀態下，動脈血氧分壓（PaO2）和動脈血二氧化碳分壓（PaCO2）的變化為何？",
+   "q": "健康的成年人在劇烈運動且通氣量配合增加的狀態下，動脈血氧分壓（PaO₂）和動脈血二氧化碳分壓（PaCO₂）的變化為何？",
    "o": [
     "兩者皆顯著下降",
     "兩者皆顯著上升",
@@ -818,12 +818,12 @@ window.APP_EXAM_PAPERS['ot-113-2-ot1'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "關於過度換氣（hyperventilation）對肺泡氧分壓（PO2）與二氧化碳分壓（PCO2）的影響，下列何者正確？",
+   "q": "關於過度換氣（hyperventilation）對肺泡氧分壓（PO₂）與二氧化碳分壓（PCO₂）的影響，下列何者正確？",
    "o": [
-    "PO2減少；PCO2增加",
-    "PO2增加；PCO2增加",
-    "PO2增加；PCO2減少",
-    "PO2減少；PCO2減少"
+    "PO₂減少；PCO₂增加",
+    "PO₂增加；PCO₂增加",
+    "PO₂增加；PCO₂減少",
+    "PO₂減少；PCO₂減少"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：過度換氣增加肺泡通氣量，使肺泡PO2上升、PCO2下降（排出較多CO2）。\n❌ (A) PO2減少、PCO2增加為通氣不足（hypoventilation）的變化。\n❌ (B) PCO2增加不符，過度換氣會使PCO2下降。\n❌ (D) PO2減少不符，過度換氣使PO2上升。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》呼吸調控章節；肺泡氣體分壓與通氣量關係。"
@@ -850,7 +850,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot1'] = {
    "o": [
     "可避免生理狀況下動作電位在軸突產生倒傳（back propagation）的現象",
     "漸進電位（graded potential）具有不反應期",
-    "不反應期乃因為電壓依賴性鈣離子通道（voltage-gated Ca2+ channel）尚未關閉之故",
+    "不反應期乃因為電壓依賴性鈣離子通道（voltage-gated Ca²⁺ channel）尚未關閉之故",
     "在絕對不反應期（absolute refractory period）給予刺激可以產生動作電位"
    ],
    "a": 0,
@@ -1014,7 +1014,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot1'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "亨耳氏環（loop of Henle）上的鈉鉀幫浦（Na+/K+ pump），最主要位於下列何處？",
+   "q": "亨耳氏環（loop of Henle）上的鈉鉀幫浦（Na⁺/K⁺ pump），最主要位於下列何處？",
    "o": [
     "下降枝粗段（thick segment of descending limb）",
     "上升枝粗段（thick segment of ascending limb）",
@@ -1042,7 +1042,7 @@ window.APP_EXAM_PAPERS['ot-113-2-ot1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "近曲小管（proximal convoluted tubule）管壁上皮細胞（tubular epithelial cell）的鈉／氫交換子（Na+/H+ exchanger）具有下列何種功能？",
+   "q": "近曲小管（proximal convoluted tubule）管壁上皮細胞（tubular epithelial cell）的鈉／氫交換子（Na⁺/H⁺ exchanger）具有下列何種功能？",
    "o": [
     "再吸收（reabsorb）氫離子、分泌（secrete）鈉離子",
     "再吸收（reabsorb）鈉離子、分泌（secrete）氫離子",
@@ -1072,10 +1072,10 @@ window.APP_EXAM_PAPERS['ot-113-2-ot1'] = {
    "type": "single",
    "q": "有關飢餓（starvation）過程中血漿內不同型態甲狀腺激素的濃度變化，下列何者最適當？",
    "o": [
-    "血漿中T3濃度隨時間逐漸上升",
-    "血漿中reverse T3濃度隨時間逐漸下降",
-    "血漿中T4濃度無顯著變化",
-    "不會影響血漿中T3、T4和reverse T3的濃度"
+    "血漿中T₃濃度隨時間逐漸上升",
+    "血漿中reverse T₃濃度隨時間逐漸下降",
+    "血漿中T₄濃度無顯著變化",
+    "不會影響血漿中T₃、T₄和reverse T₃的濃度"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：飢餓時T4濃度大致無顯著變化，而T3下降、reverse T3上升，為身體降低代謝率的適應。\n❌ (A) 飢餓時T3下降，不會逐漸上升。\n❌ (B) reverse T3在飢餓時上升，而非下降。\n❌ (D) 飢餓確實會影響T3與rT3濃度。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》甲狀腺激素代謝與能量平衡章節。"

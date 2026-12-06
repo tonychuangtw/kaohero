@@ -204,9 +204,9 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "q": "在非水溶液滴定時，下列何者為標定過氯酸的常用試劑？",
    "o": [
     "NaOH",
-    "C6H4(CO2K)CO2H",
+    "C₆H₄(CO₂K)CO₂H",
     "KOH",
-    "CH3ONa"
+    "CH₃ONa"
    ],
    "a": 1,
    "exp": "✅ (B) 鄰苯二甲酸氫鉀（KHP，C6H4(CO2K)CO2H）是非水滴定中標定過氯酸標準液的一級標準品。\n❌ (A) 氫氧化鈉是水溶液系統的鹼標準液。\n❌ (C) 氫氧化鉀同樣不用於標定過氯酸。\n❌ (D) 甲醇鈉是非水鹼滴定的滴定液，不是標定過氯酸的基準物。\n📚 出處：中華藥典—非水滴定法"
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "當進行chlorpromazine C17H19ClN2S（average MW = 318.9）的串聯質譜分析時，欲得到主要質譜峰位於m/z = 319，需使用下列何種離子化方法？",
+   "q": "當進行chlorpromazine C₁₇H₁₉ClN₂S（average MW = 318.9）的串聯質譜分析時，欲得到主要質譜峰位於m/z = 319，需使用下列何種離子化方法？",
    "o": [
     "positive mode electrospray ionization",
     "electron impact ionization",
@@ -371,10 +371,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "type": "single",
    "q": "氫核磁共振光譜圖中有一質子之訊號以三重峰呈現。在 400 MHz 的磁場強度下，此三重峰的化學位移分別為 4.02、4.04 及 4.06 ppm。該質子旁鄰近的基團及該訊號之偶合常數為何？",
    "o": [
-    "-CH3；0.02 Hz",
-    "-CH2-；0.02 Hz",
-    "-CH2-；8 Hz",
-    "-CH3；8 Hz"
+    "-CH₃；0.02 Hz",
+    "-CH₂-；0.02 Hz",
+    "-CH₂-；8 Hz",
+    "-CH₃；8 Hz"
    ],
    "a": 2,
    "exp": "✅ (C) 相鄰峰間隔 0.02 ppm × 400 MHz = 8 Hz；三重峰依 n+1 法則表示鄰近有 2 個等價質子，即 −CH2−。\n❌ (A) −CH3 會裂分成四重峰，且偶合常數單位換算錯誤。\n❌ (B) 鄰近基團正確但偶合常數未由 ppm 換算成 Hz。\n❌ (D) 三重峰不對應 −CH3。\n📚 出處：Silverstein, NMR—Spin-Spin Coupling"
@@ -386,7 +386,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "q": "下列有關拉曼光譜分析（Raman spectroscopy）之敘述，何者錯誤？",
    "o": [
     "可用於具對稱性鍵結之結構分析",
-    "單位為cm-1",
+    "單位為cm⁻¹",
     "其光譜範圍相當於遠紅外光譜",
     "提供額外的指紋鑑別資訊，可互補紅外光譜"
    ],
@@ -413,10 +413,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "type": "single",
    "q": "以薄層層析法進行橄欖油成分分析時，使用Keiselguhr G-liquid paraffin 為固定相，以乙酸為展開液，下列成分何者Rf 最小？",
    "o": [
-    "油酸（C18H34O2）",
-    "棕櫚酸（C16H32O2）",
-    "硬脂酸（C18H36O2）",
-    "亞麻酸（C18H30O2）"
+    "油酸（C₁₈H₃₄O₂）",
+    "棕櫚酸（C₁₆H₃₂O₂）",
+    "硬脂酸（C₁₈H₃₆O₂）",
+    "亞麻酸（C₁₈H₃₀O₂）"
    ],
    "a": 2,
    "exp": "✅ (C) 以液態石蠟為固定相屬逆相系統，愈非極性、碳鏈飽和度愈高者保留愈強、Rf 愈小，硬脂酸（C18:0）最符合。\n❌ (A) 油酸有一個雙鍵，極性略高於硬脂酸，Rf 較大。\n❌ (B) 棕櫚酸碳鏈較短，Rf 較大。\n❌ (D) 亞麻酸有三個雙鍵，極性最高、Rf 最大。\n📚 出處：中華藥典—薄層層析法；逆相分配原理"
@@ -497,10 +497,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "type": "single",
    "q": "下列何離子最不常在電噴灑游離源（electrospray ionization）與分析物形成複合離子？",
    "o": [
-    "鈣離子（Ca2+）",
-    "鈉離子（Na+)",
-    "氫離子（H+ ）",
-    "鉀離子（K+）"
+    "鈣離子（Ca²⁺）",
+    "鈉離子（Na⁺)",
+    "氫離子（H⁺）",
+    "鉀離子（K⁺）"
    ],
    "a": 0,
    "exp": "✅ (A) 電灑游離常見的加成離子是 H+、Na+、K+、NH4+ 等單價離子；二價的 Ca2+ 在一般 ESI 條件下最少形成複合離子。\n❌ (B) [M+Na]+ 是極常見的加成峰。\n❌ (C) [M+H]+ 是最主要的正離子。\n❌ (D) [M+K]+ 也常出現。\n📚 出處：Skoog, Mass Spectrometry—Electrospray Ionization"
@@ -722,9 +722,9 @@ window.APP_EXAM_PAPERS['pha-108-1-ph2'] = {
    "q": "Anthraquinone類成分於植物體內之生合成，係由下列何者頭－尾縮合（head-to-tail condensation）而成？",
    "o": [
     "HCOOH",
-    "CH3COOH",
-    "CH3CH2COOH",
-    "CH3CH2CH2COOH"
+    "CH₃COOH",
+    "CH₃CH₂COOH",
+    "CH₃CH₂CH₂COOH"
    ],
    "a": 1,
    "exp": "✅ (B) 蒽醌類經乙酸−丙二酸（polyketide）路徑生成，以乙酸為建構單位進行頭−尾縮合。\n❌ (A) 甲酸不是聚酮路徑的建構單位。\n❌ (C) 丙酸是部分大環內酯的建構單位，不是蒽醌。\n❌ (D) 丁酸同樣不是。\n📚 出處：Trease and Evans' Pharmacognosy—Biosynthetic Pathways"

@@ -1086,7 +1086,7 @@ window.APP_EXAM_PAPERS['vet-109-1-vet4'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "承上題，病犬以propofol靜脈注射導入麻醉，插管後，以自主呼吸的方式吸入isoflurane維持麻醉，接上生理監視器監控各項生理數值，發現ETCO2的描述圖如下（ETCO2：42，FiCO2: 0, RR: 21），其原因為下列何者？",
+   "q": "承上題，病犬以propofol靜脈注射導入麻醉，插管後，以自主呼吸的方式吸入isoflurane維持麻醉，接上生理監視器監控各項生理數值，發現ETCO₂的描述圖如下（ETCO₂：42，FiCO₂: 0, RR: 21），其原因為下列何者？",
    "o": [
     "isoflurane引起的呼吸抑制",
     "心臟跳動衝擊呼吸道",

@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph4'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "李女士，因乾癬性關節炎而使用methotrexate。有關methotrexate的用藥指導，下列選項何者錯誤？①同時補充維他命B6，可減少副作用的發生 ②常見副作用為肝功能異常、黏膜炎等 ③與NSAIDs有藥品交互作用，不可自行併用 ④使用劑量為25 mg QD PO",
+   "q": "李女士，因乾癬性關節炎而使用methotrexate。有關methotrexate的用藥指導，下列選項何者錯誤？①同時補充維他命B₆，可減少副作用的發生 ②常見副作用為肝功能異常、黏膜炎等 ③與NSAIDs有藥品交互作用，不可自行併用 ④使用劑量為25 mg QD PO",
    "o": [
     "①②",
     "①④",
@@ -848,7 +848,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph4'] = {
    "q": "承上題，有關陳女士的藥品評估，下列何者最適當？",
    "o": [
     "頭暈也有可能是valsartan, carvedilol以及furosemide造成低血壓所導致，因此應監測血壓，必要時調整藥品",
-    "atenolol是較單純的β1-blocker，比起carvedilol更適合陳女士，可改用atenolol 100 mg",
+    "atenolol是較單純的β₁-blocker，比起carvedilol更適合陳女士，可改用atenolol 100 mg",
     "digoxin血中濃度在合理的範圍內",
     "valsartan可以換成captopril比較容易調整"
    ],
@@ -987,7 +987,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph4'] = {
    "type": "single",
    "q": "下列敘述何者正確？",
    "o": [
-    "tetracycline與CaCO3併用，會影響tetracycline的生體可用率",
+    "tetracycline與CaCO₃併用，會影響tetracycline的生體可用率",
     "ranitidine會影響ketoconazole之腎臟排泄",
     "phenytoin與valproic acid會競爭抑制CYP450 enzyme",
     "digoxin與verapamil因改變腸道菌落產生交互作用"

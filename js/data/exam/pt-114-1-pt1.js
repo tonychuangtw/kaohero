@@ -328,11 +328,11 @@ window.APP_EXAM_PAPERS['pt-114-1-pt1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "有關最大攝氧量（VO 2 max）之敘述，下列何者正確？",
+   "q": "有關最大攝氧量（VO₂ max）之敘述，下列何者正確？",
    "o": [
     "被認為是代表心肺耐力或有氧適能（aerobic fitness）的最佳參數",
-    "最大攝氧量又稱攝氧量峰值（VO 2peak）",
-    "以每克體重每分鐘消耗的氧氣毫升（ml．g -1．min -1）為單位",
+    "最大攝氧量又稱攝氧量峰值（VO2peak）",
+    "以每克體重每分鐘消耗的氧氣毫升（ml．g⁻¹．min⁻¹）為單位",
     "一般而言，成年女性較成年男性具有較高的最大攝氧量值"
    ],
    "a": 0,
@@ -454,11 +454,11 @@ window.APP_EXAM_PAPERS['pt-114-1-pt1'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "正常肺泡的通氣灌流比（ventilation-perfusion ratio, ）約為1左右，若檢查發現一個人有很多通氣灌流比在0.3～0.5的肺泡，下列那個變化最可能發生？",
+   "q": "正常肺泡的通氣灌流比（ventilation-perfusion ratio,）約為1左右，若檢查發現一個人有很多通氣灌流比在0.3～0.5的肺泡，下列那個變化最可能發生？",
    "o": [
     "分流比減少（decreased shunt fraction）",
     "氧跨越肺泡－微血管擴散速率降低",
-    "肺泡與動脈間的氧差異擴大（alveolar-arterial O 2 difference）",
+    "肺泡與動脈間的氧差異擴大（alveolar-arterial O₂ difference）",
     "動脈氧分壓上升"
    ],
    "a": 2,
@@ -471,10 +471,10 @@ window.APP_EXAM_PAPERS['pt-114-1-pt1'] = {
    "type": "single",
    "q": "下列何種指標可判定肺部為通氣不足（hypoventilation）或過度通氣（hyperventilation）？",
    "o": [
-    "PaCO 2上升表通氣不足，PaCO 2下降表過度通氣",
-    "PaCO 2下降表通氣不足，PaCO 2上升表過度通氣",
-    "PaO 2上升表通氣不足，PaCO 2下降表過度通氣",
-    "PaCO 2下降表通氣不足，PaO 2上升表過度通氣"
+    "PaCO₂上升表通氣不足，PaCO₂下降表過度通氣",
+    "PaCO₂下降表通氣不足，PaCO₂上升表過度通氣",
+    "PaO₂上升表通氣不足，PaCO₂下降表過度通氣",
+    "PaCO₂下降表通氣不足，PaO₂上升表過度通氣"
    ],
    "a": 0,
    "exp": "✅ (A) 通氣不足時二氧化碳排出減少，動脈血 PaCO2 上升；過度通氣時二氧化碳排出過多，PaCO2 下降，故 PaCO2 為判定通氣狀態的關鍵指標。\n❌ (B) 方向顛倒，PaCO2 下降代表過度通氣而非通氣不足。\n❌ (C) PaO2 上升不代表通氣不足，此組合無臨床邏輯。\n❌ (D) PaCO2 下降為過度通氣，且 PaO2 上升與通氣不足無關。\n📚 出處：West's Respiratory Physiology，動脈血氣分析章節（PaCO2 與肺泡通氣）"

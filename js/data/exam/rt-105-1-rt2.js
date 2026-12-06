@@ -242,9 +242,9 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
    "q": "主動脈弓及頸動脈竇上的周邊化學接受器（peripheral chemoreceptors），在下列何種狀況受到最大刺激？",
    "o": [
     "低酸鹼度（low pH）",
-    "二氧化碳分壓上升（increased CO2 levels）",
-    "氧氣分壓下降（decreased O2 tensions）",
-    "碳酸氫離子下降（decreased HCO3-）"
+    "二氧化碳分壓上升（increased CO₂ levels）",
+    "氧氣分壓下降（decreased O₂ tensions）",
+    "碳酸氫離子下降（decreased HCO₃⁻）"
    ],
    "a": 2,
    "exp": "✅ (C) 頸動脈體與主動脈體直接感受動脈血氧分壓。PaO₂ 降到約 60 mmHg 以下時，低氧引起的通氣反應明顯增強。\n❌ (A) 酸血症也會刺激頸動脈體，但本題所考的典型強刺激是低氧分壓。\n❌ (B) CO₂ 上升可刺激周邊受器，其通氣反應主要由中樞化學受器介導。\n❌ (D) 碳酸氫根下降主要透過 pH 改變影響通氣。\n📚 出處：呼吸生理學的周邊化學受器與低氧通氣反應"
@@ -299,9 +299,9 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
    "type": "single",
    "q": "慢性阻塞性肺疾（COPD）患者的肺功能檢查，那一項結果會比正常值高？",
    "o": [
-    "第一秒用力吐氣容積（FEV1）",
+    "第一秒用力吐氣容積（FEV₁）",
     "殘餘容積（RV）",
-    "FEV1/FVC比值",
+    "FEV₁/FVC比值",
     "尖峰吐氣流量（PEFR）"
    ],
    "a": 1,
@@ -314,7 +314,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
    "q": "肺功能檢查中，那一項參數是為病人手術後產生呼吸系統併發症機率的最佳指標？",
    "o": [
     "殘餘容積（residual volume）",
-    "第1秒用力吐氣容積（forced expiratory volume in one second, FEV1）",
+    "第1秒用力吐氣容積（forced expiratory volume in one second, FEV₁）",
     "肺活量（vital capacity）",
     "潮氣容積（tidal volume）"
    ],
@@ -367,7 +367,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "插管使用呼吸器後，給與 100％ 氧氣條件下，1 小時後抽驗動脈氣體分析結果如下：pH =7.38，PaCO2 = 24 mm Hg，PaO2 = 45 mm Hg，HCO3- =14 mEq/L，SpO2：86％，此時的低血氧可能因下列那個主要問題所導致？",
+   "q": "插管使用呼吸器後，給與 100％ 氧氣條件下，1 小時後抽驗動脈氣體分析結果如下：pH =7.38，PaCO₂ = 24 mm Hg，PaO₂ = 45 mm Hg，HCO₃⁻ =14 mEq/L，SpO₂：86％，此時的低血氧可能因下列那個主要問題所導致？",
    "o": [
     "換氣／血流不平衡（ / mismatch）",
     "分流（shunting）",
@@ -381,7 +381,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "一位 50 歲女性因肺炎引發呼吸困難入住加護病房，目前使用的氧氣濃度為 80％，動脈血液氣體分析如下：PaO2 = 50 mm Hg；PaCO2 = 50 mm Hg，請計算 PO2（A-a gradient）？",
+   "q": "一位 50 歲女性因肺炎引發呼吸困難入住加護病房，目前使用的氧氣濃度為 80％，動脈血液氣體分析如下：PaO₂ = 50 mm Hg；PaCO₂ = 50 mm Hg，請計算 PO₂（A-a gradient）？",
    "o": [
     "507 mm Hg",
     "470 mm Hg",
@@ -463,7 +463,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "女性病人50歲，血液氣體分析值在FiO2 = 0.6時，為pH 7.25，PaO2 50 mm Hg，PaCO2 64mm Hg，HCO3- 22 mEq/L，其P（A-a）O2為何？",
+   "q": "女性病人50歲，血液氣體分析值在FiO₂ = 0.6時，為pH 7.25，PaO₂ 50 mm Hg，PaCO₂ 64mm Hg，HCO₃⁻ 22 mEq/L，其P（A-a）O₂為何？",
    "o": [
     "198 mm Hg",
     "298 mm Hg",
@@ -510,7 +510,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
     "常用於長期氧氣治療之病人",
     "可減少吸氣期氧氣的浪費",
     "一般可儲存20-40 mL的氧氣量",
-    "當病人需求量增加時，可以增加吸氣初期FiO2傳送"
+    "當病人需求量增加時，可以增加吸氣初期FiO₂傳送"
    ],
    "a": 1,
    "exp": "✅ (B) 儲氧鼻導管在吐氣時收集原本會流失的氧，下一次吸氣開始時再釋出。選項將節省氧氣的時相寫反。\n❌ (A) 節省氧氣供應量有利於需要長期氧療的病人。\n❌ (C) 常見鼻下型與墜飾型的儲氧量分別約為 20 與 40 mL。\n❌ (D) 儲存的氧在吸氣初期送出，可提高該時段的吸入氧濃度。\n📚 出處：[Oxymizer 原廠資料〈儲氧容量與吸氣初期供氧原理〉](https://www.drivemedical.com/hubfs/Drive%20Medical/Brochures%20and%20Catalogs/REF%20OXYMIZER.pdf)"
@@ -601,7 +601,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "有一肺炎病患使用 air-entrainment mask，設定為 FiO2 = 35％，氧氣流量 10 L/min，醫師將醫囑更改為氧氣流量 8 L/min，會造成輸出氣體有何種變化？",
+   "q": "有一肺炎病患使用 air-entrainment mask，設定為 FiO₂ = 35％，氧氣流量 10 L/min，醫師將醫囑更改為氧氣流量 8 L/min，會造成輸出氣體有何種變化？",
    "o": [
     "總流量下降，氧濃度增加",
     "總流量下降，氧濃度不變",
@@ -648,7 +648,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
     "Pneumothorax",
     "Air embolism",
     "Tympanic membrane rupture",
-    "Pulmonary O2 toxicity"
+    "Pulmonary O₂ toxicity"
    ],
    "a": 1,
    "exp": "✅ (B) 高壓氧可縮小血管內氣泡，治療氣體栓塞；若減壓時發生肺氣壓傷，氣體也可能進入動脈造成栓塞。\n❌ (A) 未處理的氣胸是高壓氧治療禁忌，減壓時胸膜腔氣體可能膨脹。\n❌ (C) 鼓膜破裂可能源自中耳壓差，本身不是高壓氧適應症。\n❌ (D) 肺氧毒性是高氧暴露的併發症，持續高氧可能加重損傷。\n📚 出處：高壓氧治療的氣體栓塞適應症與肺氣壓傷"
@@ -687,10 +687,10 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
    "type": "single",
    "q": "加熱型的large volume jet nebulizer提供的絕對濕度範圍為何？",
    "o": [
-    "20-35 mg H2O/L",
-    "35-55 mg H2O/L",
-    "55-65 mg H2O/L",
-    "65-75 mg H2O/L"
+    "20-35 mg H₂O/L",
+    "35-55 mg H₂O/L",
+    "55-65 mg H₂O/L",
+    "65-75 mg H₂O/L"
    ],
    "a": 1,
    "exp": "✅ (B) 加熱可提高氣體容納水蒸氣的能力。教科書列出加熱型大容量噴射霧化器的典型含水輸出約為 35～55 mg H₂O/L。\n❌ (A) 此範圍偏低，較接近未加熱型的輸出。\n❌ (C) 55 mg/L 已在典型範圍上緣，不能作為一般下限。\n❌ (D) 65～75 mg/L 整段高於此型設備的典型範圍。\n📚 出處：[《Egan’s Fundamentals of Respiratory Care》〈Humidity and Bland Aerosol Therapy〉大型噴射霧化器](https://studyres.com/doc/8711539/egan-ch-35-humidity-and-bland-aerosol-therapy)"
@@ -838,7 +838,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "有一病人呼吸器設定如下：潮氣容積＝750 mL，呼吸次數＝20次/分，吐氣末正壓（PEEP）＝5 cm H2O，吸氣時間＝0.5 sec，FiO2＝0.25。動脈血氣體分析數值如下：PaCO2＝60mm Hg，pH＝7.19，PaO2＝89 mm Hg。血壓為80/40 mm Hg。呼吸器應作何調整？",
+   "q": "有一病人呼吸器設定如下：潮氣容積＝750 mL，呼吸次數＝20次/分，吐氣末正壓（PEEP）＝5 cm H₂O，吸氣時間＝0.5 sec，FiO₂＝0.25。動脈血氣體分析數值如下：PaCO₂＝60mm Hg，pH＝7.19，PaO₂＝89 mm Hg。血壓為80/40 mm Hg。呼吸器應作何調整？",
    "o": [
     "降低壓力的設定",
     "增加氧氣濃度",
@@ -870,7 +870,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
     "心跳停止",
     "過度換氣",
     "氣管內管插入右主支氣管",
-    "使用高 FiO2"
+    "使用高 FiO₂"
    ],
    "a": 0,
    "exp": "✅ (A) 心跳停止時肺血流大幅下降，即使導管位於氣管，送到肺泡的 CO₂ 也可能太少，造成呼氣 CO₂ 極低或比色器不變色。\n❌ (B) 過度換氣可降低 CO₂，但有有效循環時通常仍能測到呼氣波形。\n❌ (C) 插入右主支氣管仍會通氣右肺，通常仍測得到 CO₂。\n❌ (D) 提高 FiO₂ 不會使代謝產生的 CO₂ 消失。\n📚 出處：以呼氣末二氧化碳確認插管位置及低肺灌流的偽陰性"

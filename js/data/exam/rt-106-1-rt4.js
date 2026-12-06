@@ -19,12 +19,12 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "病人使用陽壓呼吸器時，其 pressure-time 圖形如下，潮氣容積 = 600 mL，吸氣流速 = 60 L/min，尖峰氣道壓 = 38 cm H2O，其靜態順應性（static compliance）及經氣道壓（transairway pressure）依序為何？",
+   "q": "病人使用陽壓呼吸器時，其 pressure-time 圖形如下，潮氣容積 = 600 mL，吸氣流速 = 60 L/min，尖峰氣道壓 = 38 cm H₂O，其靜態順應性（static compliance）及經氣道壓（transairway pressure）依序為何？",
    "o": [
-    "20 mL/cm H2O，20 cm H2O",
-    "30 mL/cm H2O，20 cm H2O",
-    "20 mL/cm H2O，10 cm H2O",
-    "30 mL/cm H2O，10 cm H2O"
+    "20 mL/cm H₂O，20 cm H₂O",
+    "30 mL/cm H₂O，20 cm H₂O",
+    "20 mL/cm H₂O，10 cm H₂O",
+    "30 mL/cm H₂O，10 cm H₂O"
    ],
    "a": 3,
    "fig": "img/q/106020_313_44_1.webp",
@@ -34,7 +34,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "慢性阻塞性肺疾病的病人，氣道阻力（resistance）為10 cm H2O/L/s，肺順應性（compliance）為50 mL/cm H2O，為了避免空氣滯留，呼氣時間至少需多少秒才能將95%的潮氣容積排出？",
+   "q": "慢性阻塞性肺疾病的病人，氣道阻力（resistance）為10 cm H₂O/L/s，肺順應性（compliance）為50 mL/cm H₂O，為了避免空氣滯留，呼氣時間至少需多少秒才能將95%的潮氣容積排出？",
    "o": [
     "0.5",
     "1.0",
@@ -314,7 +314,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "呼吸器脫離時可接受的吐氣末二氧化碳分壓（end-tidal PCO2）是多少%?",
+   "q": "呼吸器脫離時可接受的吐氣末二氧化碳分壓（end-tidal PCO₂）是多少%?",
    "o": [
     "2.4~3.4",
     "3.5~4.5",
@@ -328,7 +328,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "當病人接受支氣管鏡檢查前，以噴霧器給予病人吸入benzocaine時，病人出現發紺但並無呼吸窘迫現象，以脈搏式血氧飽和監測儀（pulse oximeter）測手指的血氧飽和度為85%，吸空氣下的動脈血液氣體分析值顯示pH：7.36、PaCO2：42 mm Hg、PaO2：86 mm Hg。則下列那一項是最正確的處置方法？",
+   "q": "當病人接受支氣管鏡檢查前，以噴霧器給予病人吸入benzocaine時，病人出現發紺但並無呼吸窘迫現象，以脈搏式血氧飽和監測儀（pulse oximeter）測手指的血氧飽和度為85%，吸空氣下的動脈血液氣體分析值顯示pH：7.36、PaCO₂：42 mm Hg、PaO₂：86 mm Hg。則下列那一項是最正確的處置方法？",
    "o": [
     "給予氧氣面罩",
     "插入氣管內管並接上呼吸器",
@@ -410,7 +410,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "病人使用同步間歇強制通氣時，呼吸器設定如下：VT：800 mL，呼吸次數：6 bpm，PIP：45 cm H2O，Pplat：25 cm H2O，流速：60 L/min，病人自行呼吸每分鐘12次，自發性吸氣最大流速為45 L/min，欲減少氣道阻力時其壓力支持需多少cmH2O？",
+   "q": "病人使用同步間歇強制通氣時，呼吸器設定如下：VT：800 mL，呼吸次數：6 bpm，PIP：45 cm H₂O，Pplat：25 cm H₂O，流速：60 L/min，病人自行呼吸每分鐘12次，自發性吸氣最大流速為45 L/min，欲減少氣道阻力時其壓力支持需多少cmH₂O？",
    "o": [
     "5",
     "10",
@@ -438,7 +438,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "使用呼吸器的病人，其PIP：30 cm H2O，Pplateau：20 cm H2O，Flow rate：30 L/min，則經呼吸道壓（transairwaypressure）為多少cm H2O？",
+   "q": "使用呼吸器的病人，其PIP：30 cm H₂O，Pplateau：20 cm H₂O，Flow rate：30 L/min，則經呼吸道壓（transairwaypressure）為多少cm H₂O？",
    "o": [
     "1",
     "0.33",
@@ -507,7 +507,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "在神經肌肉疾病病人，下列何者常用來做為評估呼吸肌肉功能的指標？ ①FEV1 ②Pimax ③VC ④PEFR",
+   "q": "在神經肌肉疾病病人，下列何者常用來做為評估呼吸肌肉功能的指標？ ①FEV₁ ②Pimax ③VC ④PEFR",
    "o": [
     "僅①②",
     "僅②③",
@@ -526,7 +526,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
     "急性通氣衰竭（acute ventilatory failure）",
     "瀕臨通氣衰竭（impending ventilatory failure）",
     "氧合衰竭（oxygenation failure）且對氧氣治療效果不佳",
-    "PaO2/FiO2 > 200"
+    "PaO₂/FiO₂ > 200"
    ],
    "a": 3,
    "exp": "✅ (D) 單憑 PaO₂/FiO₂＞200 無法判定需要呼吸器。還要評估換氣、呼吸功、氣道保護能力與氧氣治療反應。\n❌ (A) 急性通氣衰竭時，機械通氣可增加肺泡換氣並協助排出 CO₂。\n❌ (B) 病人即將發生通氣衰竭時，可在呼吸肌完全疲乏前提供支持。\n❌ (C) 補氧後仍有嚴重氧合衰竭，可考慮陽壓通氣及 PEEP 改善氧合。\n📚 出處：機械通氣適應症與氧合、通氣衰竭評估"
@@ -535,7 +535,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "一位意識不清的病人被送至急診室時，其動脈血氣體分析值如下 pH = 7.12，PaCO2 = 87 mm Hg，PaO2 = 38 mm Hg，HCO3- = 29 mEq/L。下列何者是最適當的呼吸治療處置？",
+   "q": "一位意識不清的病人被送至急診室時，其動脈血氣體分析值如下 pH = 7.12，PaCO₂ = 87 mm Hg，PaO₂ = 38 mm Hg，HCO₃⁻ = 29 mEq/L。下列何者是最適當的呼吸治療處置？",
    "o": [
     "以不可重吸入型氧氣面罩給予氧氣治療",
     "以面罩給予非侵襲性陽壓呼吸器使用",
@@ -563,7 +563,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "急性呼吸窘迫症候群（ARDS）病人使用呼吸器的設定為 FiO2：0.8，呼吸速率 28 bpm，潮氣容積：500 mL，PEEP：5 cmH2O，所測得之動脈血氣體分析值為 pH = 7.38，PaCO2 = 42 mm Hg，PaO2 = 55 mm Hg，則調整下列何種參數，最可能改善病人的血氧狀態？",
+   "q": "急性呼吸窘迫症候群（ARDS）病人使用呼吸器的設定為 FiO₂：0.8，呼吸速率 28 bpm，潮氣容積：500 mL，PEEP：5 cmH₂O，所測得之動脈血氣體分析值為 pH = 7.38，PaCO₂ = 42 mm Hg，PaO₂ = 55 mm Hg，則調整下列何種參數，最可能改善病人的血氧狀態？",
    "o": [
     "潮氣容積",
     "呼吸速率",
@@ -620,10 +620,10 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "某慢性阻塞性肺疾病人接受陽壓通氣，呼吸治療師將原先呼吸器的呼吸次數設定由 8 bpm 增加為 16 bpm，此時 PIP 由 24 cmH2O 增至 35 cm H2O，Pplat 由 20 cm H2O 增至 32 cm H2O，血壓由 120/70 mm Hg 成為 110/60 mm Hg，其呼吸器圖形如下，此時應如何調整？",
+   "q": "某慢性阻塞性肺疾病人接受陽壓通氣，呼吸治療師將原先呼吸器的呼吸次數設定由 8 bpm 增加為 16 bpm，此時 PIP 由 24 cmH₂O 增至 35 cm H₂O，Pplat 由 20 cm H₂O 增至 32 cm H₂O，血壓由 120/70 mm Hg 成為 110/60 mm Hg，其呼吸器圖形如下，此時應如何調整？",
    "o": [
     "降低 PEEP",
-    "降低 FiO2",
+    "降低 FiO₂",
     "降低呼吸次數",
     "延長 TI"
    ],
@@ -775,10 +775,10 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
    "type": "single",
    "q": "下列有關可允許性高二氧化碳血症（permissive hypercapnia）治療策略的敘述，何者錯誤？",
    "o": [
-    "PaCO2 增加會影響血中的 pH 值，pH 值應儘量維持在 7.25~7.35 間",
+    "PaCO₂ 增加會影響血中的 pH 值，pH 值應儘量維持在 7.25~7.35 間",
     "可使用於氣喘病人合併急性呼吸衰竭",
     "可使用於頭部外傷、顱內出血及右心室衰竭的病人",
-    "病人的 PaCO2 可慢慢增加"
+    "病人的 PaCO₂ 可慢慢增加"
    ],
    "a": 2,
    "exp": "✅ (C) 高 PaCO₂ 可使腦血管擴張、顱內壓升高，也可增加肺血管阻力及右心負荷。把顱內出血、顱壓風險或右心衰竭概列為適用情況有誤。\n❌ (A) 容許 PaCO₂ 上升時仍須追蹤 pH；題列範圍反映避免嚴重酸血症的目的，實際下限須個別判斷。\n❌ (B) 嚴重氣喘可藉降低分鐘通氣需求，保留吐氣時間並減少過度充氣。\n❌ (D) 此策略容許 PaCO₂ 漸進上升，同時監測酸鹼與循環反應。\n📚 出處：容許性高碳酸血症的生理效應與使用限制"
@@ -801,7 +801,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "肺順應性係數為 3.6 mL/cm H2O 且呼吸道阻力為 42 cm H2O/L/sec，則適宜的吐氣時間為多少秒？",
+   "q": "肺順應性係數為 3.6 mL/cm H₂O 且呼吸道阻力為 42 cm H₂O/L/sec，則適宜的吐氣時間為多少秒？",
    "o": [
     "0.16",
     "0.28",
@@ -842,7 +842,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "足月的新生兒出生後 6 小時出現肋間凹陷、鼻翼煽動和吐氣呻吟聲，心跳 180 bpm、呼吸頻率 70 bpm 且規律、SpO2 =90%；ABG 顯示 pH = 7.34、PaCO2 = 28 mm Hg、PaO2 = 58 mm Hg，下列何種處置最適當？",
+   "q": "足月的新生兒出生後 6 小時出現肋間凹陷、鼻翼煽動和吐氣呻吟聲，心跳 180 bpm、呼吸頻率 70 bpm 且規律、SpO₂ =90%；ABG 顯示 pH = 7.34、PaCO₂ = 28 mm Hg、PaO₂ = 58 mm Hg，下列何種處置最適當？",
    "o": [
     "插管連接陽壓呼吸器",
     "插管使用持續氣道陽壓治療",
@@ -870,12 +870,12 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "18 個月體重 15 公斤的 RDS 病童，使用 5 天陽壓呼吸器的 PCV mode，設定為 PIP = 37 cm H2O、PEEP = 8 cm H2O、FiO2= 100%，Ti = 0.9 sec、Rate = 40 bpm；他的 = 16.4 cm H2O、ABG：pH = 7.29、PaCO2 = 53 mm Hg、PaO2 = 46mm Hg、VTexh = 75 - 85mL、 = 2.92 L/min，下列處置何者最適當？",
+   "q": "18 個月體重 15 公斤的 RDS 病童，使用 5 天陽壓呼吸器的 PCV mode，設定為 PIP = 37 cm H₂O、PEEP = 8 cm H₂O、FiO₂ = 100%，Ti = 0.9 sec、Rate = 40 bpm；他的 = 16.4 cm H₂O、ABG：pH = 7.29、PaCO₂ = 53 mm Hg、PaO₂ = 46mm Hg、VTexh = 75 - 85mL、 = 2.92 L/min，下列處置何者最適當？",
    "o": [
-    "補充 NaHCO3 維持正常 pH值",
+    "補充 NaHCO₃ 維持正常 pH值",
     "調整為高潮氣容積／低呼吸速率的通氣策略",
     "更換成高頻振盪通氣（HFOV）",
-    "增加 PEEP，維持 PIP 不變，補充 NaHCO3 至正常 pH 值"
+    "增加 PEEP，維持 PIP 不變，補充 NaHCO₃ 至正常 pH 值"
    ],
    "a": 2,
    "fig": "img/q/106020_313_44_62.webp"
@@ -1011,7 +1011,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
    "o": [
     "當延髓功能受損（bulbar impairment）嚴重的病人使用效果較差",
     "說話及吞嚥功能較好的病人使用效果較佳",
-    "PaCO2 大於 45 mm Hg 時，不應使用此類呼吸器",
+    "PaCO₂ 大於 45 mm Hg 時，不應使用此類呼吸器",
     "應同時瞭解病人對維生設施的使用意願"
    ],
    "a": 2,
@@ -1021,7 +1021,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "神經肌肉疾病病人當呼吸肌肉力量慢慢降低時，其口腔尖峰吸氣壓（maximal inspiratory mouth pressure）至多低於多少cmH2O時，則需考慮長期使用呼吸器？",
+   "q": "神經肌肉疾病病人當呼吸肌肉力量慢慢降低時，其口腔尖峰吸氣壓（maximal inspiratory mouth pressure）至多低於多少cmH₂O時，則需考慮長期使用呼吸器？",
    "o": [
     "15",
     "25",
@@ -1064,8 +1064,8 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
    "type": "single",
    "q": "根據美國呼吸照護協會指引，下列何者不是居家使用呼吸器之禁忌症？",
    "o": [
-    "FiO2 > 40%",
-    "PEEP < 10 cm H2O",
+    "FiO₂ > 40%",
+    "PEEP < 10 cm H₂O",
     "最近剛完成的氣管切開術",
     "人力物力不足"
    ],
@@ -1076,7 +1076,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "病人使用容積控制型通氣模式，設定潮氣容積為 600 mL，呼吸頻率為 20 bpm，測得病人PaCO2：50 mm Hg，PĒCO2：30mm Hg，其生理無效腔為多少mL？",
+   "q": "病人使用容積控制型通氣模式，設定潮氣容積為 600 mL，呼吸頻率為 20 bpm，測得病人PaCO₂：50 mm Hg，PĒCO₂：30mm Hg，其生理無效腔為多少mL？",
    "o": [
     "120",
     "144",

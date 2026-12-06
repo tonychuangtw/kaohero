@@ -174,7 +174,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt6'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "BAP長出革蘭氏陽性多形性桿菌，TSI呈A/A、H2S陽性反應，室溫 gelatin stab culture呈試管刷樣之生長特徵，此菌最可能為：",
+   "q": "BAP長出革蘭氏陽性多形性桿菌，TSI呈A/A、H₂S陽性反應，室溫 gelatin stab culture呈試管刷樣之生長特徵，此菌最可能為：",
    "o": [
     "Arcanobacterium haemolyticum",
     "Bacillus cereus",
@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt6'] = {
    "type": "single",
    "q": "下列何者不是Escherichia coli的生化反應特性？",
    "o": [
-    "H2S (－)",
+    "H₂S (－)",
     "indole (＋)",
     "citrate (＋)",
     "VP (－)"
@@ -370,7 +370,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt6'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列何種腸內菌的TSIA反應不是K/A，且不產生H2S？",
+   "q": "下列何種腸內菌的TSIA反應不是K/A，且不產生H₂S？",
    "o": [
     "Edwardsiella tarda",
     "Proteus mirabilis",
@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt6'] = {
    "type": "single",
    "q": "下列何種生化試驗無法區分Escherichia coli 與Proteus vulgaris？",
    "o": [
-    "H2S",
+    "H₂S",
     "運動性",
     "urease活性",
     "phenylalanine deaminase活性"
@@ -487,7 +487,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt6'] = {
     "phenylalanine deaminase (＋)",
     "ornithine decarboxylase (－)",
     "citrate (＋)",
-    "H2S (＋)"
+    "H₂S (＋)"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：Morganella morganii 主要生化特性為 phenylalanine deaminase 陽性、urease 陽性、ornithine decarboxylase 陽性、citrate 陰性、H2S 陰性。\n❌ (B) M. morganii 的 ornithine decarboxylase 為陽性，非陰性。\n❌ (C) citrate 試驗為陰性，不能利用 citrate 為碳源。\n❌ (D) H2S 為陰性，不產硫化氫。\n📚 出處：臨床微生物學課本「Morganella morganii 生化特性」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Enterobacteriaceae 章節。"
@@ -696,7 +696,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt6'] = {
    "o": [
     "兼性厭氧菌",
     "革蘭氏陽性菌",
-    "H2S(－)",
+    "H₂S(－)",
     "可耐20% bile salts"
    ],
    "a": 3,
@@ -865,7 +865,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt6'] = {
     "培養液使用RPMI 1640",
     "適用於測試Candida spp.與Cryptococcus neoformans",
     "接種後於35℃培養18～24小時觀察",
-    "接種量一般為5.0 × 102 至 2.5×103CFU/mL"
+    "接種量一般為5.0 × 10² 至 2.5×10³CFU/mL"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：酵母菌試管稀釋法（broth dilution）抗黴菌感受性試驗依 CLSI M27 建議，接種後須於 35℃ 培養 24～48 小時（Candida 約 24 小時、Cryptococcus 需 48～72 小時）才判讀，只寫 18～24 小時錯誤。\n❌ (A) 酵母菌微量／試管稀釋法使用 RPMI 1640（含 MOPS、pH 7.0、無碳酸氫鈉）為培養液，敘述正確。\n❌ (B) 此法適用於 Candida spp. 與 Cryptococcus neoformans 等酵母菌，敘述正確。\n❌ (D) 標準接種菌量為 0.5×10³～2.5×10³ CFU/mL，敘述正確。\n📚 出處：CLSI M27 酵母菌抗黴菌藥物感受性試驗指引；Mahon & Lehman, Textbook of Diagnostic Microbiology, Antifungal Susceptibility Testing 章節。"
@@ -876,7 +876,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt6'] = {
    "type": "single",
    "q": "泌尿生殖道拭子（urogenital swab），若以棉花為材料，應以下列何種方式處理以吸收其毒性，才不致影響致病菌的分離？",
    "o": [
-    "H2O2",
+    "H₂O₂",
     "charcoal",
     "alcohol",
     "phenol"
@@ -907,7 +907,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt6'] = {
     "Sabouraud dextrose agar產生孢子，在brain heart infusion培養基產生菌絲",
     "37℃以上培養產生無性孢子，25℃以下形成有性孢子",
     "在25℃為菌絲狀菌形態，在37℃則為酵母菌形態",
-    "大孢子及小孢子之比率隨CO2濃度而改變"
+    "大孢子及小孢子之比率隨CO₂濃度而改變"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：黴菌雙形性指同一菌種隨溫度改變形態，典型為在 25℃（室溫）呈菌絲（黴菌型）、在 37℃（人體）呈酵母菌型，如 Histoplasma、Blastomyces、Sporothrix 等致病真菌。\n❌ (A) 雙形性與培養基種類（SDA 或 BHI）無關，關鍵是溫度而非培養基。\n❌ (B) 雙形性講的是菌絲型與酵母型的互換，並非有性孢子與無性孢子之差異。\n❌ (D) 大、小孢子比率改變與 CO2 有關為 Coccidioides 等孢子形成的現象，並非 dimorphism 之定義。\n📚 出處：臨床微生物學「真菌雙形性（thermal dimorphism）」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Dimorphic Fungi 章節。"

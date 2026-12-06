@@ -53,7 +53,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt5'] = {
     "①為肺容量（lung capacity）之變化",
     "②為分流比（shunt fraction）之變化",
     "③為氧氣交換（oxygen delivery）之變化",
-    "④為氧氣分壓（PaO2）之變化"
+    "④為氧氣分壓（PaO₂）之變化"
    ],
    "a": 0,
    "fig": "img/q/104090_313_55_3.webp",
@@ -79,9 +79,9 @@ window.APP_EXAM_PAPERS['rt-104-2-rt5'] = {
    "type": "single",
    "q": "有關急性呼吸窘迫症候群（acute respiratory distress syndrome）之適當的吐氣末陽壓「optimal positive end-expiratory pressure（PEEP）」治療，何者錯誤？",
    "o": [
-    "提供適當的氧合，降低 FiO2",
+    "提供適當的氧合，降低 FiO₂",
     "適當的吐氣末陽壓「optimal positive end-expiratory pressure（PEEP）」應大於 lowerinflection point（LIP）",
-    "平均呼吸道壓力（mean airway pressure）應維持在 45 cm H2O 以下",
+    "平均呼吸道壓力（mean airway pressure）應維持在 45 cm H₂O 以下",
     "防止肺泡塌陷，提供適當的組織氧合"
    ],
    "a": 2,
@@ -188,9 +188,9 @@ window.APP_EXAM_PAPERS['rt-104-2-rt5'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "急性呼吸衰竭病患使用陽壓呼吸器時，下列何種方法無法提昇病患的PaO2（動脈血氧分壓）？",
+   "q": "急性呼吸衰竭病患使用陽壓呼吸器時，下列何種方法無法提昇病患的PaO₂（動脈血氧分壓）？",
    "o": [
-    "提昇吸入氧濃度（FiO2）",
+    "提昇吸入氧濃度（FiO₂）",
     "提高平均氣道壓（mean Paw）",
     "降低吸、吐時間比值（I/E ratio）",
     "增加吐氣末陽壓（PEEP）設定"
@@ -216,7 +216,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt5'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "評估一接受呼吸器治療病患的呼吸系統參數時發現：static compliance由70 mL/cm H2O降至45 mL/cm H2O，peak inspiratory pressure由12 cm H2O升至20 cm H2O，PaCO2由39 mmHg升至45 mm Hg。此病人最可能的問題為何？",
+   "q": "評估一接受呼吸器治療病患的呼吸系統參數時發現：static compliance由70 mL/cm H₂O降至45 mL/cm H₂O，peak inspiratory pressure由12 cm H₂O升至20 cm H₂O，PaCO₂由39 mmHg升至45 mm Hg。此病人最可能的問題為何？",
    "o": [
     "無效腔通氣增加",
     "肺分流增加",
@@ -257,10 +257,10 @@ window.APP_EXAM_PAPERS['rt-104-2-rt5'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "一位病患抱怨運動性喘，理學檢查正常，肺功能檢查發現 FVC 與FEV1正常，肺一氧化碳擴散檢查（DLCO）為 40% predicted value，DLCO /VA正常，下列敘述何者錯誤？",
+   "q": "一位病患抱怨運動性喘，理學檢查正常，肺功能檢查發現 FVC 與FEV₁正常，肺一氧化碳擴散檢查（DLCO）為 40% predicted value，DLCO /VA正常，下列敘述何者錯誤？",
    "o": [
     "肺灌注掃描 （Lung perfusion scan）有助於鑑別診斷",
-    "運動肺功能檢查時，開始不久其血氧飽和度（O2 saturation）明顯下降",
+    "運動肺功能檢查時，開始不久其血氧飽和度（O₂ saturation）明顯下降",
     "病患可能罹患心臟衰竭（heart failure）",
     "病患有可能罹患愛滋病（AIDS）"
    ],
@@ -270,7 +270,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt5'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "成人阻塞性肺疾（COPD）患者，其肌肉易發生之變化，下列何者錯誤？①FEV1功能越差者，其肌肉 type 1 fibers 表現愈多 ②body mass index（BMI）低下的患者，其肌肉細胞凋零的比例增加 ③氧基壓力（oxidative stress）可能是造成肌肉無力重要的原因 ④bodymass index（BMI）比較高或正常的患者，其血清 C-reactive protein（CRP）量比較高",
+   "q": "成人阻塞性肺疾（COPD）患者，其肌肉易發生之變化，下列何者錯誤？①FEV₁功能越差者，其肌肉 type 1 fibers 表現愈多 ②body mass index（BMI）低下的患者，其肌肉細胞凋零的比例增加 ③氧基壓力（oxidative stress）可能是造成肌肉無力重要的原因 ④bodymass index（BMI）比較高或正常的患者，其血清 C-reactive protein（CRP）量比較高",
    "o": [
     "僅①②③",
     "僅②③",
@@ -297,7 +297,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt5'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "一位36歲前一天剛做完流產手術的女性，因呼吸不順在急診所做的blood gas為：pH＝7.46、PaCO2＝26 mm Hg、PaO2＝96 mm Hg；下列那一種情況最不可能？",
+   "q": "一位36歲前一天剛做完流產手術的女性，因呼吸不順在急診所做的blood gas為：pH＝7.46、PaCO₂＝26 mm Hg、PaO₂＝96 mm Hg；下列那一種情況最不可能？",
    "o": [
     "麻醉藥所產生的呼吸抑制效果",
     "疼痛所造成的換氣過度",
@@ -356,8 +356,8 @@ window.APP_EXAM_PAPERS['rt-104-2-rt5'] = {
    "o": [
     "Temperature＞39℃ or ＜35℃",
     "Heart rate＞90 beats/min",
-    "Respiration＞20 breaths/min or PaCO2＜32 mm Hg",
-    "Leukocyte count＞12,000/mm3，＜4,000/mm3 or ＞10% immature（band）cells"
+    "Respiration＞20 breaths/min or PaCO₂＜32 mm Hg",
+    "Leukocyte count＞12,000/mm³，＜4,000/mm³ or ＞10% immature（band）cells"
    ],
    "a": 0,
    "alt": [
@@ -421,10 +421,10 @@ window.APP_EXAM_PAPERS['rt-104-2-rt5'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "40 歲女性因肺炎合併敗血症及急性呼吸窘迫症候群，呼吸器的設定為 PEEP：15 cm H2O和FiO2：0.9。但 PaO2 只有 54 mm Hg，下列何者可改善病人的氧合狀態？",
+   "q": "40 歲女性因肺炎合併敗血症及急性呼吸窘迫症候群，呼吸器的設定為 PEEP：15 cm H₂O和FiO₂：0.9。但 PaO₂ 只有 54 mm Hg，下列何者可改善病人的氧合狀態？",
    "o": [
-    "將 FiO2 設定為 0.5",
-    "將 PEEP 設定為 10 cm H2O",
+    "將 FiO₂ 設定為 0.5",
+    "將 PEEP 設定為 10 cm H₂O",
     "將病患改成俯臥姿勢（prone position）",
     "增加每分鐘通氣量（minute ventilation）"
    ],
@@ -494,7 +494,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt5'] = {
    "o": [
     "維持平均動脈壓 ≧ 65 mm Hg",
     "維持心跳 ≦ 100跳/分鐘",
-    "維持中心靜脈血氧飽和度（ScvO2）≧ 70％",
+    "維持中心靜脈血氧飽和度（ScvO₂）≧ 70％",
     "維持尿輸出量 ≧ 0.5 mL/公斤/小時"
    ],
    "a": 1
@@ -562,7 +562,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt5'] = {
    "q": "對偏遠地區需要藉由空中救護運送的外傷病人，下列敘述何者最正確？",
    "o": [
     "王先生在外島車禍造成穿透性胸部外傷，經手術兩天後搭救護直升機回台北",
-    "救護直升機一般沒有加壓艙，所以空中運送時病人使用的 FiO2 應上調 10%",
+    "救護直升機一般沒有加壓艙，所以空中運送時病人使用的 FiO₂ 應上調 10%",
     "林太太在金門因流感導致呼吸衰竭，家屬雇請救護直升機將使用呼吸器的病人運送到台北",
     "周同學到台東潛水造成潛水症，經初步治療後家屬立刻雇請救護直升機回台北"
    ],
@@ -659,7 +659,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt5'] = {
    "o": [
     "用來測量呼吸道二氧化碳分壓",
     "可用來協助判定病人是否插管成功",
-    "可用來取代動脈血二氧化碳分壓（PaCO2）之測量",
+    "可用來取代動脈血二氧化碳分壓（PaCO₂）之測量",
     "可以用來測定無效腔容積（dead space volume）"
    ],
    "a": 2,
@@ -686,8 +686,8 @@ window.APP_EXAM_PAPERS['rt-104-2-rt5'] = {
    "type": "single",
    "q": "合理的氣管內管或氣切管的氣囊（cuff）壓力介於多少？",
    "o": [
-    "10～15 cm H2O",
-    "20～25 cm H2O",
+    "10～15 cm H₂O",
+    "20～25 cm H₂O",
     "20～25 mm Hg",
     "30～35 mm Hg"
    ],
@@ -825,10 +825,10 @@ window.APP_EXAM_PAPERS['rt-104-2-rt5'] = {
    "type": "single",
    "q": "下列何者會導致呼吸器病人產生氧氣毒性（oxygen toxicity）？",
    "o": [
-    "FiO2 30%，PEEP 10 cm H2O，120 hours",
-    "FiO2 40%，PEEP 5 cm H2O，120 hours",
-    "FiO2 40%，PEEP 10 cm H2O，120 hours",
-    "FiO2 60%，PEEP 5 cm H2O，48 hours"
+    "FiO₂ 30%，PEEP 10 cm H₂O，120 hours",
+    "FiO₂ 40%，PEEP 5 cm H₂O，120 hours",
+    "FiO₂ 40%，PEEP 10 cm H₂O，120 hours",
+    "FiO₂ 60%，PEEP 5 cm H₂O，48 hours"
    ],
    "a": 3,
    "exp": "✅ (D) 肺氧毒性風險取決於吸入氧濃度與暴露時間。持續吸入 60% 氧氣達 48 小時，是選項中最需留意的組合，並非達此數值就必然受傷。\n❌ (A) FiO₂ 30% 較低，PEEP 10 cmH₂O 本身不代表高氧暴露。\n❌ (B) 即使使用較久，FiO₂ 40% 仍低於本題典型高氧風險組合。\n❌ (C) PEEP 由 5 增至 10 cmH₂O 並未提高吸入氧濃度。\n📚 出處：長時間高濃度氧暴露與肺氧毒性"
@@ -855,7 +855,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt5'] = {
    "o": [
     "病人呼吸驅動力不足",
     "呼吸器管路漏氣",
-    "呼吸器 FiO2 設定過低",
+    "呼吸器 FiO₂ 設定過低",
     "病人與呼吸器不同步"
    ],
    "a": 0
@@ -939,8 +939,8 @@ window.APP_EXAM_PAPERS['rt-104-2-rt5'] = {
    "o": [
     "通常以FVC（Forced Vital Capacity）增加作為診斷依據",
     "為確定診斷，每個人都應接受Methacholine刺激檢查",
-    "使用支氣管擴張劑前後，第一秒用力吐氣容積（FEV1）增加12%以上，可能認定病人有氣喘",
-    "第一秒用力吐氣容積／用力肺活量（FEV1／FVC）小於0.8就是氣喘"
+    "使用支氣管擴張劑前後，第一秒用力吐氣容積（FEV₁）增加12%以上，可能認定病人有氣喘",
+    "第一秒用力吐氣容積／用力肺活量（FEV₁／FVC）小於0.8就是氣喘"
    ],
    "a": 2,
    "exp": "✅ (C) 有典型症狀的學齡兒童，吸入支氣管擴張劑後 FEV₁ 顯著增加，支持氣喘。兒童的 GINA 判準是增加量達 FEV₁ 預測值的 12% 以上。\n❌ (A) 單看 FVC 增加，無法充分證明可變性呼氣氣流受限。\n❌ (B) 症狀與肺量計已有明確證據時，無須人人再做 methacholine 刺激試驗。\n❌ (D) FEV₁/FVC 偏低提示阻塞，仍須依年齡參考值、症狀及變異性判斷。\n📚 出處：[GINA 氣喘策略報告，兒童氣喘的診斷與支氣管擴張反應](https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf)"
@@ -1075,7 +1075,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "一位 56 歲女性，過去病史有糖尿病，此次因發燒 39 度，呼吸喘促（RR > 26/mins），被送至急診，血氧飽和濃度在使用non-rebreathing mask O2 15 L/min情況下為 90%，bloodgas：pH 7.28，PaO2 82 mm Hg，PaCO2 65 mm Hg，HCO3- 為 16 mEq/L，血壓為 80/60mm Hg，身高為 150 cm，體重為 65 kg，CXR 顯示雙側肺葉浸潤，白血球為 16000/mm3，Hb 10.5 gm%，PLT 45000/mm3，Band form 10%，CRP 22.3，BUN 68 mg/dL，Creatinine 1.8 mg/dL，Glucose 220 mg/dL，下列處置何者正確？①立即置放氣管內管並使用呼吸器 ② 先使用非侵襲性陽壓性呼吸器 ③立即補充HCO3- ④應立即使用升壓劑⑤先給予輸液補充，並同時使用升壓劑 ⑥符合 acute lung injury ⑦ 符合 acuterespiratory distress syndrome ⑧符合 sepsis ⑨符合 severe sepsis ⑩符合 septic shock",
+   "q": "一位 56 歲女性，過去病史有糖尿病，此次因發燒 39 度，呼吸喘促（RR > 26/mins），被送至急診，血氧飽和濃度在使用non-rebreathing mask O₂ 15 L/min情況下為 90%，bloodgas：pH 7.28，PaO₂ 82 mm Hg，PaCO₂ 65 mm Hg，HCO₃⁻ 為 16 mEq/L，血壓為 80/60mm Hg，身高為 150 cm，體重為 65 kg，CXR 顯示雙側肺葉浸潤，白血球為 16000/mm³，Hb 10.5 gm%，PLT 45000/mm³，Band form 10%，CRP 22.3，BUN 68 mg/dL，Creatinine 1.8 mg/dL，Glucose 220 mg/dL，下列處置何者正確？①立即置放氣管內管並使用呼吸器 ② 先使用非侵襲性陽壓性呼吸器 ③立即補充HCO₃⁻ ④應立即使用升壓劑⑤先給予輸液補充，並同時使用升壓劑 ⑥符合 acute lung injury ⑦ 符合 acuterespiratory distress syndrome ⑧符合 sepsis ⑨符合 severe sepsis ⑩符合 septic shock",
    "o": [
     "①③⑥⑧",
     "②③⑦⑨",
@@ -1090,10 +1090,10 @@ window.APP_EXAM_PAPERS['rt-104-2-rt5'] = {
    "type": "single",
    "q": "承上題，病患接受氣管內管置入，並使用呼吸器，根據 ARDS Net 所設定的 protocol，呼吸器設定，下列何者較為建議使用？",
    "o": [
-    "tidal volume：600 mL，Rate：12/min，PEEP：5 cm H2O，FiO2：60%",
-    "tidal volume：390 mL，Rate：20/mis，PEEP：10 cm H2O，FiO2：60%",
-    "tidal volume：300 mL，Rate：22/min，PEEP：14 cm H2O，FiO2：70%",
-    "target plateau pressure < 40 cm H2O 即可"
+    "tidal volume：600 mL，Rate：12/min，PEEP：5 cm H₂O，FiO₂：60%",
+    "tidal volume：390 mL，Rate：20/mis，PEEP：10 cm H₂O，FiO₂：60%",
+    "tidal volume：300 mL，Rate：22/min，PEEP：14 cm H₂O，FiO₂：70%",
+    "target plateau pressure < 40 cm H₂O 即可"
    ],
    "a": 2,
    "exp": "✅ (C) 女性預測體重＝45.5＋0.91×（150－152.4）≈43.3 kg。以 6 mL/kg 算約 260 mL，選項中 300 mL 最接近，且 FiO₂ 0.7 與 PEEP 14 是表列組合。\n❌ (A) 600 mL 約為 13.9 mL/kg，過度擴張風險高。\n❌ (B) 390 mL 是用實重 65 kg 乘 6；按預測體重算約 9 mL/kg，偏高。\n❌ (D) ARDSNet 平台壓目標為 ≤30 cmH₂O，僅控制在 40 以下過於寬鬆。\n📚 出處：[ARDSNet 機械通氣流程，預測體重、潮氣量及 PEEP／FiO₂ 對照表](https://icu.smhs.gwu.edu/sites/g/files/zaskib1161/files/2025-01/ardsnet_protocol_card.pdf)"
@@ -1102,7 +1102,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "承上題， 病患使用呼吸器後，血氧濃度 SaO2 為 92%，Blood Gas：pH 7.30，PaO2：65mm Hg，PaCO2：46 mm Hg，HCO3-：18.8 mEq/L，BE：-6 mEq/L， 呼吸器的設定為FiO2：90%，AC mode，tidal volume 320 mL，RR：22次/min，PEEP：18 cm H2O；對於病人的情況，下列敘述何者正確？",
+   "q": "承上題， 病患使用呼吸器後，血氧濃度 SaO₂ 為 92%，Blood Gas：pH 7.30，PaO₂：65mm Hg，PaCO₂：46 mm Hg，HCO₃⁻：18.8 mEq/L，BE：-6 mEq/L， 呼吸器的設定為FiO₂：90%，AC mode，tidal volume 320 mL，RR：22次/min，PEEP：18 cm H₂O；對於病人的情況，下列敘述何者正確？",
    "o": [
     "盡快使用 ECMO V-A mode",
     "改用 HFV（3100A型呼吸器）",

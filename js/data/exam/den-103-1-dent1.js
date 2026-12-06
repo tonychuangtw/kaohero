@@ -1067,7 +1067,7 @@ window.APP_EXAM_PAPERS['den-103-1-dent1'] = {
    "o": [
     "包括spermine和spermidine",
     "穩定真核細胞DNA的結構",
-    "在polyamines合成時，S-adenosylmethionine的主要作用是提供甲基（－CH3）",
+    "在polyamines合成時，S-adenosylmethionine的主要作用是提供甲基（－CH₃）",
     "其合成反應需要將 ornithine進行脫羧基反應（decarboxylation）"
    ],
    "a": 2,

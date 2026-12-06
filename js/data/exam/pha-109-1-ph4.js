@@ -344,7 +344,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph4'] = {
    "q": "下列何種方法可破壞無菌製劑之熱原（pyrogen）？",
    "o": [
     "高壓蒸氣滅菌法（steam sterilization）120℃持續15分鐘",
-    "紫外線消毒法（ultraviolet germicidal irradiation），照射強度＞70 mw/cm2",
+    "紫外線消毒法（ultraviolet germicidal irradiation），照射強度＞70 mw/cm²",
     "濕熱法（moist heat）180℉持續60分鐘",
     "乾熱法（dry heat）250℃持續45分鐘"
    ],
@@ -1055,7 +1055,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph4'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "尹先生患有心臟衰竭，其肝、腎功能正常。目前服用digoxin 0.125 mg QD、spironolactone 25 mg QD、ramipril5 mg QD；測得serum digoxin 0.8 ng/mL、serum K+ 3.7 mEq/L，下列敘述何者最適當？",
+   "q": "尹先生患有心臟衰竭，其肝、腎功能正常。目前服用digoxin 0.125 mg QD、spironolactone 25 mg QD、ramipril5 mg QD；測得serum digoxin 0.8 ng/mL、serum K⁺ 3.7 mEq/L，下列敘述何者最適當？",
    "o": [
     "digoxin劑量不足",
     "spironolactone不應與ramipril併用",
@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph4'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "陳先生55歲，有type 2 DM（使用oral hypoglycemics）、睡眠呼吸中止症病史。未曾使用opioid analgesics。eGFR 50 mL/min/1.73 m2。腹部手術後醫師開給PCA，hydromorphone每次0.2 mg， lockout 10分鐘，下列敘述何者正確？",
+   "q": "陳先生55歲，有type 2 DM（使用oral hypoglycemics）、睡眠呼吸中止症病史。未曾使用opioid analgesics。eGFR 50 mL/min/1.73 m²。腹部手術後醫師開給PCA，hydromorphone每次0.2 mg， lockout 10分鐘，下列敘述何者正確？",
    "o": [
     "應該有around-the-clock的止痛，因此應加上持續的basal rate infusion",
     "腎功能不全與睡眠呼吸中止症病史都是發生opioid呼吸抑制的危險因子",

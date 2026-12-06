@@ -465,7 +465,7 @@ window.APP_EXAM_PAPERS['soc-102-2-s003'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Kaplan 與 Norton（1992）所謂平衡計分卡（Balanced Scorecard）」係建構了一套那幾個方面的平衡？",
+   "q": "Kaplan 與 Norton（1992）所謂「平衡計分卡（Balanced Scorecard）」係建構了一套那幾個方面的平衡？",
    "o": [
     "短期與長期財務之間的平衡",
     "落後目標與領先目標的平衡",

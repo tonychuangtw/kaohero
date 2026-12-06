@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "急性呼吸窘迫症候群（ARDS）病患，臨床上有替代肺保護治療方式（alternative lung protectivestrategies）來幫助二氧化碳（CO2）排除，下列敘述何者錯誤？",
+   "q": "急性呼吸窘迫症候群（ARDS）病患，臨床上有替代肺保護治療方式（alternative lung protectivestrategies）來幫助二氧化碳（CO₂）排除，下列敘述何者錯誤？",
    "o": [
     "降低發燒、避免過度灌食（overfeeding）",
     "可考慮使用體外二氧化碳移除機（extracorporeal carbon dioxide removal）",
@@ -76,10 +76,10 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
    "type": "single",
    "q": "有關急性呼吸窘迫症候群（acute respiratory distress syndrome）之適當的吐氣末陽壓「optimalpositive end-expiratory pressure（PEEP）」治療，呼吸器設定之 PEEP、建議為何？",
    "o": [
-    "5 ~ 8 cm H2O",
-    "8 ~ 15 cm H2O",
-    "15 ~ 20 cm H2O",
-    "20 ~ 25 cm H2O"
+    "5 ~ 8 cm H₂O",
+    "8 ~ 15 cm H₂O",
+    "15 ~ 20 cm H₂O",
+    "20 ~ 25 cm H₂O"
    ],
    "a": 1
   },
@@ -100,7 +100,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "一位65 歲男性，因呼吸困難現象來診，於急診之生命跡象：心跳140下／分鐘，收縮血壓 50 mmHg，在急性呼吸衰竭下，予以氣管內管插管，並給予呼吸器支持；胸部 X 光顯示兩側肺部浸潤，但心臟無擴大現象，呼吸器設定 FiO2：80% 下，PaO2 為 60 mm Hg，此時、急診醫師應考慮之診斷為何？",
+   "q": "一位65 歲男性，因呼吸困難現象來診，於急診之生命跡象：心跳140下／分鐘，收縮血壓 50 mmHg，在急性呼吸衰竭下，予以氣管內管插管，並給予呼吸器支持；胸部 X 光顯示兩側肺部浸潤，但心臟無擴大現象，呼吸器設定 FiO₂：80% 下，PaO₂ 為 60 mm Hg，此時、急診醫師應考慮之診斷為何？",
    "o": [
     "肺炎（pneumonia）",
     "急性肺損傷（acute lung injury）",
@@ -160,7 +160,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
    "q": "徒手過度換氣法（manual hyperinflation）可使用於加護病房或住院病人，其應用與機轉，下列敘述何者錯誤？",
    "o": [
     "可以配合 Ambu-bag 或 Waters bag circuit 使用",
-    "可接 manometer 瞭解呼吸道壓力，一般建議壓力不要超過 45 cm H2O",
+    "可接 manometer 瞭解呼吸道壓力，一般建議壓力不要超過 45 cm H₂O",
     "可以幫忙有效清除呼吸道痰液",
     "可以改善肺部順應性（Lung compliance）"
    ],
@@ -283,8 +283,8 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
    "q": "對於多重器官衰竭病人使用呼吸器時，所採用的護肺策略（lung protective strategy），下列敘述何者錯誤？",
    "o": [
     "應使用低潮氣容積（4～6 mL/kg）",
-    "應將Pplateau控制在30 cm H2O之下",
-    "使用壓力控制模式時（pressure control ventilation），應將動脈血中之PaCO2維持在35 mmHg",
+    "應將Pplateau控制在30 cm H₂O之下",
+    "使用壓力控制模式時（pressure control ventilation），應將動脈血中之PaCO₂維持在35 mmHg",
     "必要時，可以允許血中二氧化碳升高成為容許性高碳酸血症（permissive hypercapnia）"
    ],
    "a": 2,
@@ -338,7 +338,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
     "使用較小的潮氣容積（VT）設定，通常是 4～6 mL/kg",
     "高頻振盪式呼吸器（high-frequency oscillatory ventilator）可以安全的在成人病患身上使用",
     "讓病人採俯臥姿（prone position）可有效的改善血氧飽和度但無改善存活率",
-    "為了改善病患的血氧飽合度，PEEP（positive end-expiratory pressure）的使用越大越好，以達到肺復張（lung recruitment）的效果，通常高原壓力（plateau pressure）需在 30 cm H2O以上"
+    "為了改善病患的血氧飽合度，PEEP（positive end-expiratory pressure）的使用越大越好，以達到肺復張（lung recruitment）的效果，通常高原壓力（plateau pressure）需在 30 cm H₂O以上"
    ],
    "a": 3
   },
@@ -346,12 +346,12 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "ARDS 病患建議 combined PEEP and FiO2 來維持適當的 oxygenation，下列何者是 PaO2 或SpO2 的 goal ？",
+   "q": "ARDS 病患建議 combined PEEP and FiO₂ 來維持適當的 oxygenation，下列何者是 PaO₂ 或SpO₂ 的 goal？",
    "o": [
-    "PaO2 = 90～100 mm Hg 或 SpO2 = 98～99%",
-    "PaO2 = 80～90 mm Hg 或 SpO2 = 95～98%",
-    "PaO2 = 70～80 mm Hg 或 SpO2 = 93～95%",
-    "PaO2 = 55～80 mm Hg 或 SpO2 = 88～95%"
+    "PaO₂ = 90～100 mm Hg 或 SpO₂ = 98～99%",
+    "PaO₂ = 80～90 mm Hg 或 SpO₂ = 95～98%",
+    "PaO₂ = 70～80 mm Hg 或 SpO₂ = 93～95%",
+    "PaO₂ = 55～80 mm Hg 或 SpO₂ = 88～95%"
    ],
    "a": 3,
    "exp": "✅ (D) ARDSNet 調整 PEEP 與 FiO₂ 的完整氧合目標為 PaO₂ 55～80 mmHg 或 SpO₂ 88～95%，以兼顧氧合與肺保護。\n❌ (A) 追求接近 100% 的飽和度，可能使病人承受不必要的高氧濃度或氣道壓力。\n❌ (B) 此組範圍大多超過方案上限，不能作為完整目標。\n❌ (C) 兩段數值雖落在容許範圍內，卻漏掉方案可接受的較低區間。\n📚 出處：[ARDSNet 呼吸器方案：氧合目標與 PEEP／FiO₂ 配對](https://icu.smhs.gwu.edu/sites/g/files/zaskib1161/files/2025-01/ardsnet_protocol_card.pdf)"
@@ -374,10 +374,10 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "對於 sepsis 的病人，其心血管系統產生的變化主要是 O2 consumption 的增加與 O2 supply 的減少，下列敘述何者正確？",
+   "q": "對於 sepsis 的病人，其心血管系統產生的變化主要是 O₂ consumption 的增加與 O₂ supply 的減少，下列敘述何者正確？",
    "o": [
-    "因為 preload 的增加，導致 O2 delivery 的下降",
-    "因為 preload 的減少，導致 O2 delivery 的下降",
+    "因為 preload 的增加，導致 O₂ delivery 的下降",
+    "因為 preload 的減少，導致 O₂ delivery 的下降",
     "組織血流的重新分布主要是血壓降低所導致",
     "microthrombi 的形成主要是 C-reactive protein 藉由 intrinsic pathway 導致 tissue factor 活化所導致，進一步造成局部組織血流的下降"
    ],
@@ -388,7 +388,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "76 歲的李先生，65 公斤，罹患嚴重社區型肺炎（community acquired pneumonia）併膿胸及急性呼吸窘迫症候群，因呼吸衰竭使用呼吸器，下列敘述何者是最適當的？①置放引流管引流膿胸②若引流不適當，需胸腔鏡手術清創及胸管引流 ③因嚴重感染，所以給予抗生素與抗黴菌藥物治療 ④設定呼吸器潮氣容積給予 390 mL，PEEP 10 cm H2O，這時 plateau pressure 28 cmH2O",
+   "q": "76 歲的李先生，65 公斤，罹患嚴重社區型肺炎（community acquired pneumonia）併膿胸及急性呼吸窘迫症候群，因呼吸衰竭使用呼吸器，下列敘述何者是最適當的？①置放引流管引流膿胸②若引流不適當，需胸腔鏡手術清創及胸管引流 ③因嚴重感染，所以給予抗生素與抗黴菌藥物治療 ④設定呼吸器潮氣容積給予 390 mL，PEEP 10 cm H₂O，這時 plateau pressure 28 cmH₂O",
    "o": [
     "僅①②③",
     "僅②③④",
@@ -407,7 +407,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
     "應常規置放肺動脈導管來監測血行動力學狀況",
     "APACHE II 35分，且有多器官衰竭，可以使用人類合成活性蛋白質 C（Activated protein C）",
     "動脈血酸鹼值 7.18，可以給予 sodium bicarbonate 來改善血行動力學及減少升壓劑的需求",
-    "治療後，發燒已退，FiO2 0.40，VT: 550 mL，MV： 9 L/min，呼吸速率15～17/分鐘，血氧飽和度 95～98％，可以考慮 spontaneous breathing trial"
+    "治療後，發燒已退，FiO₂ 0.40，VT: 550 mL，MV： 9 L/min，呼吸速率15～17/分鐘，血氧飽和度 95～98％，可以考慮 spontaneous breathing trial"
    ],
    "a": 3,
    "exp": "✅ (D) 肺炎改善、FiO₂ 0.40 時血氧充足，且呼吸速率穩定。確認循環穩定、能自主吸氣且 PEEP 需求不高後，可考慮自主呼吸測試。\n❌ (A) 肺動脈導管有侵入性，雙側肺炎合併 ARDS 並非例行置放的適應症。\n❌ (B) APACHE II 高分代表重症風險，不能作為使用已撤市活性蛋白 C 的依據。\n❌ (C) 僅憑 pH 7.18 無法判斷酸中毒原因，也不能預期碳酸氫鈉會改善循環或減少升壓劑。\n📚 出處：自主呼吸測試的準備條件、敗血症輔助治療"
@@ -458,12 +458,12 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列有關 imbalance（low ）與 shunt 之敘述，何者錯誤？",
+   "q": "下列有關 imbalance（low）與 shunt 之敘述，何者錯誤？",
    "o": [
     "shunt：有 perfusion 但無 ventilation",
-    "shunt：增加 PAO2 可以改善低血氧（hypoxemia）",
+    "shunt：增加 PAO₂ 可以改善低血氧（hypoxemia）",
     "imbalance：Ventilation減少的效應相對大於 perfusion 的減少",
-    "imbalance可以增加 PAO2 而改善 hypoxemia"
+    "imbalance可以增加 PAO₂ 而改善 hypoxemia"
    ],
    "a": 1,
    "fig": "img/q/103020_306_55_33.webp"
@@ -532,7 +532,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
     "比非慢性阻塞性肺病病人機率高",
     "開刀前，最好能控制到無喘鳴（wheeze）及無活動性感染",
     "穩定氣喘的病患，發生術後肺部併發症的機率比慢性阻塞性肺病病人高",
-    "若術前第一秒用力吐氣容積（FEV1）少於800 mL，則不建議作肺切除（pulmonaryresection）"
+    "若術前第一秒用力吐氣容積（FEV₁）少於800 mL，則不建議作肺切除（pulmonaryresection）"
    ],
    "a": 2
   },
@@ -587,7 +587,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
     "此為靜脈靜脈（venovenous）ECMO裝置",
     "此裝置可以用以治療因成人 ARDS 而導致嚴重呼吸衰竭的病人",
     "此裝置治療因成人 ARDS 導致之嚴重呼吸衰竭的機制是直接改善肺部換氣功能.",
-    "此裝置的機制是讓 ECMO 作大部份的血液氣體交換，以降低呼吸器的 FiO2 及 Mean airwaypressure 之設定"
+    "此裝置的機制是讓 ECMO 作大部份的血液氣體交換，以降低呼吸器的 FiO₂ 及 Mean airwaypressure 之設定"
    ],
    "a": 2,
    "fig": "img/q/103020_306_55_42.webp",
@@ -626,7 +626,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
    "type": "single",
    "q": "下列何者為使用 transtracheal gas insufflations（TGI）的適應症？",
    "o": [
-    "PaCO2太高",
+    "PaCO₂太高",
     "auto-PEEP太高",
     "平均氣道壓力太高",
     "呼吸作功太大"
@@ -638,7 +638,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "一個男性因多器官衰竭接受呼吸器治療，下列的評估代表了什麼意義？1：00時VT＝650 mL，PIP＝36 cm H2O，Pplateau＝33 cm H2O；5：00時VT＝650 mL，PIP＝39 cm H2O，Pplateau＝32 cm H2O；10：00時VT＝650 mL，PIP＝45 cm H2O，Pplateau＝32 cm H2O",
+   "q": "一個男性因多器官衰竭接受呼吸器治療，下列的評估代表了什麼意義？1：00時VT＝650 mL，PIP＝36 cm H₂O，Pplateau＝33 cm H₂O；5：00時VT＝650 mL，PIP＝39 cm H₂O，Pplateau＝32 cm H₂O；10：00時VT＝650 mL，PIP＝45 cm H₂O，Pplateau＝32 cm H₂O",
    "o": [
     "肺順應性（CL）正在惡化中",
     "呼吸道阻力（Raw）正在惡化中",
@@ -681,7 +681,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "病人接受定流速，容積控制型呼吸器模式（constant flow and volume control ventilation），處於完全放鬆狀態，沒有自己驅動呼吸器。定流速為 40 L/min，潮氣量（tidal volume）為600 mL，最高呼吸道吸氣壓（peak inspiratory pressure, PIP）為 20 cm H2O，平原壓（plateaupressure）為12 cm H2O，吐氣末陽壓為0 cm H2O。則病人的呼吸系統的吸氣時間常數（inspiratory time constant of the respiratory system）為多少？",
+   "q": "病人接受定流速，容積控制型呼吸器模式（constant flow and volume control ventilation），處於完全放鬆狀態，沒有自己驅動呼吸器。定流速為 40 L/min，潮氣量（tidal volume）為600 mL，最高呼吸道吸氣壓（peak inspiratory pressure, PIP）為 20 cm H₂O，平原壓（plateaupressure）為12 cm H₂O，吐氣末陽壓為0 cm H₂O。則病人的呼吸系統的吸氣時間常數（inspiratory time constant of the respiratory system）為多少？",
    "o": [
     "0.6 seconds",
     "0.8 seconds",
@@ -695,7 +695,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "試計算 FiO2 為 0.4 時，空氣和氧氣容積比為多少？",
+   "q": "試計算 FiO₂ 為 0.4 時，空氣和氧氣容積比為多少？",
    "o": [
     "2：1",
     "3：1",
@@ -754,7 +754,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
    "q": "下列脫離呼吸器的標準呼吸參數中，何者錯誤？",
    "o": [
     "潮氣量＞5 mL/kg",
-    "＜-25 cmH2O",
+    "＜-25 cmH₂O",
     "Vital capacity＞10 mL/kg",
     "VD/VT＞0.6"
    ],
@@ -767,10 +767,10 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
    "type": "single",
    "q": "為了防止發生呼吸器引起的肺傷害，下列何項敘述最正確？",
    "o": [
-    "呼吸器之尖峰呼吸道壓力（peak airway pressure）勿超過30 cmH2O",
-    "Plateau pressure勿超過35 cmH2O",
-    "呼吸器之尖峰呼吸道壓力勿超過20 cmH2O",
-    "Plateau pressure勿超過20 cmH2O"
+    "呼吸器之尖峰呼吸道壓力（peak airway pressure）勿超過30 cmH₂O",
+    "Plateau pressure勿超過35 cmH₂O",
+    "呼吸器之尖峰呼吸道壓力勿超過20 cmH₂O",
+    "Plateau pressure勿超過20 cmH₂O"
    ],
    "a": 1
   },
@@ -778,7 +778,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "某位60kg病患因肺炎呼吸衰竭住進加護病房，其血液中三碘甲狀腺素（T3）為 0.3 ng/mL（正常值0.45～1.37 ng/mL），四碘甲狀腺素（T4）為2.9 μg/dL（正常值4.5～12 μg/dL），甲狀腺激素（TSH）為1.2 μU/mL（正常值0.49～4.67 μU/mL），游離甲狀腺素 T4（free T4） 為1.3ng/dL（正常值0.8～1.9 ng/dL），下列敘述何者錯誤？",
+   "q": "某位60kg病患因肺炎呼吸衰竭住進加護病房，其血液中三碘甲狀腺素（T₃）為 0.3 ng/mL（正常值0.45～1.37 ng/mL），四碘甲狀腺素（T₄）為2.9 μg/dL（正常值4.5～12 μg/dL），甲狀腺激素（TSH）為1.2 μU/mL（正常值0.49～4.67 μU/mL），游離甲狀腺素 T₄（free T₄） 為1.3ng/dL（正常值0.8～1.9 ng/dL），下列敘述何者錯誤？",
    "o": [
     "此病患為甲狀腺正能病症（sick euthyroid syndrome）",
     "應給予補充甲狀腺素",
@@ -999,12 +999,12 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "單一心室的先天性心臟病術後，常需計算肺循環血流量與體循環血流量的比值 Qp：Qs，其計算公式為下列何者？（註：SaO2：動脈血液氧氣飽和度，SmvO2：混和靜脈血液氧氣飽和度，SpvO2：肺靜脈氧氣飽和度）",
+   "q": "單一心室的先天性心臟病術後，常需計算肺循環血流量與體循環血流量的比值 Qp：Qs，其計算公式為下列何者？（註：SaO₂：動脈血液氧氣飽和度，SmvO₂：混和靜脈血液氧氣飽和度，SpvO₂：肺靜脈氧氣飽和度）",
    "o": [
-    "（SaO2 − SmvO2）/（SpvO2 − SaO2）",
-    "（SaO2 − SpvO2）/（SmvO2 − SaO2）",
-    "（SaO2 − SmvO2）/（SaO2 − SpvO2）",
-    "（SmvO2 − SaO2）/（SpvO2 − SaO2）"
+    "（SaO₂ − SmvO₂）/（SpvO₂ − SaO₂）",
+    "（SaO₂ − SpvO₂）/（SmvO₂ − SaO₂）",
+    "（SaO₂ − SmvO₂）/（SaO₂ − SpvO₂）",
+    "（SmvO₂ − SaO₂）/（SpvO₂ − SaO₂）"
    ],
    "a": 0,
    "exp": "✅ (A) 依 Fick 原理，Qp/Qs＝體循環動靜脈氧差÷肺循環靜動脈氧差。單一心室血液完全混合時，肺動脈飽和度近似 SaO₂，故得 (SaO₂－SmvO₂)/(SpvO₂－SaO₂)。\n❌ (B) 分子、分母互換，相當於計算 Qs/Qp。\n❌ (C) 肺循環氧差的順序顛倒，會算出負值。\n❌ (D) 體循環氧差應為動脈減混合靜脈，選項把分子順序顛倒。\n📚 出處：Fick 原理與完全混合型單一心室的肺體血流比"

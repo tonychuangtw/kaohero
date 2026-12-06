@@ -441,7 +441,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent6'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "在門診中實施N2O-O2 sedation時，較常見的副作用為何？",
+   "q": "在門診中實施N₂O-O₂ sedation時，較常見的副作用為何？",
    "o": [
     "噁心，嘔吐",
     "支氣管過敏",
@@ -793,7 +793,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent6'] = {
    "type": "single",
    "q": "在牙科診所中，鎮痛方式很多種，下列何者最不適合於血友病的小孩？",
    "o": [
-    "N2O-O2 sedation",
+    "N₂O-O₂ sedation",
     "口服acetaminophen",
     "口服codeine",
     "Demerol肌肉注射"

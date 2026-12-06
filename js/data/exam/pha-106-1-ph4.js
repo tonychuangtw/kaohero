@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph4'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "病人body surface area為1.57 m2，欲給與cisplatin 60 mg/m2 時，其劑量應為若干？",
+   "q": "病人body surface area為1.57 m²，欲給與cisplatin 60 mg/m² 時，其劑量應為若干？",
    "o": [
     "94.2 mg",
     "94.2 µg",
@@ -301,10 +301,10 @@ window.APP_EXAM_PAPERS['pha-106-1-ph4'] = {
    "type": "single",
    "q": "下列藥品及其適應症之配對何者正確？",
    "o": [
-    "7% NaHCO3：鹼中毒",
+    "7% NaHCO₃：鹼中毒",
     "3% NaCl：酸中毒",
     "15% KCl：低血糖昏迷",
-    "10% MgSO4：子癇"
+    "10% MgSO₄：子癇"
    ],
    "a": 3,
    "exp": "✅ (D) 硫酸鎂靜脈注射是子癇前症與子癇抽搐的標準預防與治療用藥。\n❌ (A) 碳酸氫鈉用於「酸」中毒，不是鹼中毒。\n❌ (B) 高張食鹽水用於嚴重低血鈉，不是酸中毒。\n❌ (C) 氯化鉀用於低血鉀，不是低血糖昏迷（後者用葡萄糖）。\n📚 出處：Applied Therapeutics—Preeclampsia"
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph4'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "陳先生曾於運動時氣喘發作，若要使用短效β2-agonist吸入劑預防慢跑半小時可能引發之氣喘，應於運動前多久使用？",
+   "q": "陳先生曾於運動時氣喘發作，若要使用短效β₂-agonist吸入劑預防慢跑半小時可能引發之氣喘，應於運動前多久使用？",
    "o": [
     "5～15分鐘",
     "30分鐘",

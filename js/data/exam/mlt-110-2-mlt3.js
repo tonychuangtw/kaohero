@@ -22,7 +22,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt3'] = {
    "q": "下列何者不是急性期反應蛋白質（Acute-phase protein）？",
    "o": [
     "C-反應蛋白（C-reactive protein）",
-    "α1-抗胰蛋白酶（α1- Antitrypsin）",
+    "α₁-抗胰蛋白酶（α₁- Antitrypsin）",
     "甲型胎兒球蛋白（α-Fetoprotein）",
     "α1-酸性糖蛋白質（α1-Acid glycoprotein）"
    ],
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt3'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列金屬元素何者為Vitamin B12的重要成分？",
+   "q": "下列金屬元素何者為Vitamin B₁₂的重要成分？",
    "o": [
     "鎳",
     "鋅",
@@ -1001,7 +1001,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt3'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列何者會造成血清中Cl-上升？",
+   "q": "下列何者會造成血清中Cl⁻上升？",
    "o": [
     "Aldosterone降低",
     "HCO - 降低",
@@ -1015,7 +1015,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt3'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "下列何種情況不會同時造成血清中Na+下降及尿中Na+上升？",
+   "q": "下列何種情況不會同時造成血清中Na⁺下降及尿中Na⁺上升？",
    "o": [
     "Aldosterone下降",
     "服用Diuretics（Thiazides）",

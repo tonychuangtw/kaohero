@@ -116,7 +116,7 @@ window.APP_EXAM_PAPERS['mid-106-2-mid2'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "醫囑開立「Ativan 1＃ P.O. h.s.」時，其給藥時間為何？",
+   "q": "醫囑開立「Ativan 1# P.O. h.s.」時，其給藥時間為何？",
    "o": [
     "飯前30到60分鐘給與",
     "飯後30分鐘內給與",
@@ -158,7 +158,7 @@ window.APP_EXAM_PAPERS['mid-106-2-mid2'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "小華，5歲，住院期間發燒到39.5℃，醫囑為Acetaminophen 1/2＃ supp st.，下列給藥措施何者錯誤？",
+   "q": "小華，5歲，住院期間發燒到39.5℃，醫囑為Acetaminophen 1/2# supp st.，下列給藥措施何者錯誤？",
    "o": [
     "協助採左側臥",
     "若腸道有糞團，應先執行小量灌腸將之清除",

@@ -162,9 +162,9 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt6'] = {
    "q": "下列何者無法使鏈球菌之streptolysin O在sheep blood agar（BAP）上發揮明顯的溶血作用？",
    "o": [
     "在BAP表面接種後，放厭氧環境培養",
-    "將菌與blood agar混合後倒入平板（Pour plate），凝固後放CO2培養箱",
+    "將菌與blood agar混合後倒入平板（Pour plate），凝固後放CO₂培養箱",
     "在BAP表面接種後，再於表面劃線接種S. aureus ATCC 25923菌株",
-    "在BAP表面接種後，穿刺數下，放CO2培養箱"
+    "在BAP表面接種後，穿刺數下，放CO₂培養箱"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：S. aureus 產生 β-溶血素，與鏈球菌 streptolysin O 作用產生 CAMP-like 協同溶血，並非使溶血消失；欲觀察明顯溶血不需此接種，故此操作無法「使…發揮明顯溶血」的比較下最不符。實務上為測試 S. aureus 與 streptolysin O 之交互作用（如 CAMP test）。(C) 為標準 CAMP test 陽性表現，非「無法發揮」。\n❌ (A) streptolysin O 為氧敏感，厭氧培養可增進溶血。\n❌ (B) 混合倒入 pour plate 可減少氧氣接觸，利於溶血表現。\n❌ (D) 穿刺接種可深入培養基低氧處，增強溶血。\n📚 出處：臨床微生物學「Streptolysin O 為氧不穩定；CAMP test 原理」。"
@@ -190,7 +190,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt6'] = {
    "q": "有關viridans streptococci之敘述，下列何者錯誤？",
    "o": [
     "在sheep BAP上為不溶血或β-溶血的菌種",
-    "部分菌株需CO2才能生長",
+    "部分菌株需CO₂才能生長",
     "是人類上呼吸道、腸胃道、女性生殖道之正常菌群",
     "某些具有A、C、G群特異性抗原之菌種含有M protein，與致病力有關"
    ],
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt6'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列何種細菌在TSIA出現K／A、H2S陽性，及urease陽性？",
+   "q": "下列何種細菌在TSIA出現K／A、H₂S陽性，及urease陽性？",
    "o": [
     "Escherichia coli",
     "Klebsiella pneumoniae",
@@ -847,10 +847,10 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt6'] = {
    "type": "single",
    "q": "以agar dilution法進行厭氧菌藥敏試驗時，接種菌量為多少CFU/spot？",
    "o": [
-    "102",
-    "103",
-    "104",
-    "105"
+    "10²",
+    "10³",
+    "10⁴",
+    "10⁵"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：以 agar dilution 法進行厭氧菌藥敏試驗時，標準接種菌量為 10^5 CFU/spot，接種於含抗生素系列稀釋之瓊脂表面。\n❌ (A) 10^2 CFU/spot 菌量過少，無法可靠判讀。\n❌ (B) 10^3 CFU/spot 非 CLSI 建議之標準接種量。\n❌ (C) 10^4 CFU/spot 亦非標準，標準為 10^5。\n📚 出處：CLSI M11 厭氧菌藥敏試驗指引；Mahon & Lehman, Textbook of Diagnostic Microbiology, Anaerobic antimicrobial susceptibility testing 章節。"

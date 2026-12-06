@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b006'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "is the act of a person who, on more than one occasion, follows, pursues or harasses another person,causing the victim to feel endangered or distressed.",
+   "q": "＿＿＿ is the act of a person who, on more than one occasion, follows, pursues or harasses another person, causing the victim to feel endangered or distressed.",
    "o": [
     "Stalking",
     "Striking",

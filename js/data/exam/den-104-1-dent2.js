@@ -560,7 +560,7 @@ window.APP_EXAM_PAPERS['den-104-1-dent2'] = {
     "低銅汞齊含銅的成分＜5%",
     "依成分，可分成Ag-Sn、Ag-Cu兩種合金顆粒混合（dispersant or admix）及單一成分Ag-Cu-Sn合金顆粒（single composition）兩種",
     "高銅成分會使汞齊合金在操作不當被水氣汙染時，產生延遲膨脹（delayed expansion）的現象",
-    "高銅汞齊反應後的γ2（Sn7-8Hg）相比低銅汞齊中的更少，因此抗腐蝕性質較低銅汞齊佳"
+    "高銅汞齊反應後的γ₂（Sn₇₋₈Hg）相比低銅汞齊中的更少，因此抗腐蝕性質較低銅汞齊佳"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤在此。延遲膨脹是「低銅」含鋅汞齊被水分污染後，鋅與水反應產生氫氣所致，與高銅成分無關。\n❌ (A) 正確。低銅汞齊的含銅量低於 6%（常寫作 <5%）。\n❌ (B) 正確。高銅汞齊分為混合型與單一成分型。\n❌ (D) 正確。高銅汞齊幾乎不含 γ2 相，抗腐蝕性與強度都較佳。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，汞齊章節"
@@ -569,12 +569,12 @@ window.APP_EXAM_PAPERS['den-104-1-dent2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "汞齊合金反應後的γ 1相化學式為何？",
+   "q": "汞齊合金反應後的γ₁相化學式為何？",
    "o": [
-    "Ag3Sn",
-    "Ag2Hg3",
-    "Sn7-8Hg",
-    "Cu6Sn5"
+    "Ag₃Sn",
+    "Ag₂Hg₃",
+    "Sn₇₋₈Hg",
+    "Cu₆Sn₅"
    ],
    "a": 1,
    "exp": "✅ (B) γ1 相是 Ag₂Hg₃，是硬化後汞齊的主要基質相，佔比最高。\n❌ (A) Ag₃Sn 是未反應的原始合金 γ 相。\n❌ (C) Sn₇₋₈Hg 是最弱且最易腐蝕的 γ2 相。\n❌ (D) Cu₆Sn₅ 是高銅汞齊中取代 γ2 的 η′ 相。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，汞齊章節"
@@ -937,10 +937,10 @@ window.APP_EXAM_PAPERS['den-104-1-dent2'] = {
    "type": "single",
    "q": "下列那種發炎介質會使神經末梢（free nerve ending）對組織胺與bradykinin的反應變敏銳，因而較易產生疼痛感？",
    "o": [
-    "Prostaglandin H2",
-    "Prostaglandin D2",
-    "Prostaglandin E2",
-    "Prostaglandin I2"
+    "Prostaglandin H₂",
+    "Prostaglandin D₂",
+    "Prostaglandin E₂",
+    "Prostaglandin I₂"
    ],
    "a": 2,
    "exp": "✅ (C) 前列腺素 E2 本身痛感微弱，但會使游離神經末梢對組織胺與緩激肽的閾值下降（痛覺過敏化），因而更容易產生疼痛。\n❌ (A) PGH2 是各種前列腺素的共同前驅物。\n❌ (B) PGD2 主要由肥大細胞產生，與支氣管收縮和睡眠有關。\n❌ (D) PGI2（前列環素）主要作用是血管擴張與抑制血小板凝集。\n📚 出處：Katzung, Basic and Clinical Pharmacology，發炎介質章節"

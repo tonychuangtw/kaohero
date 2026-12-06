@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "一位插管使用容積控制型（volume-controlled）通氣模式的病人，其潮氣容積為 600 mL，尖峰氣道壓（peakairway pressure）為 32 cm H2O，吸氣高原壓（plateau pressure）為26 cm H2O，吐氣末陽壓（PEEP）為5 cm H2O，吸氣流速為 46 L/min，而管路的彈性係數為 4 mL/cm H2O，則其氣道阻力（airway resistance）為多少 cm H2O/L/sec？",
+   "q": "一位插管使用容積控制型（volume-controlled）通氣模式的病人，其潮氣容積為 600 mL，尖峰氣道壓（peakairway pressure）為 32 cm H₂O，吸氣高原壓（plateau pressure）為26 cm H₂O，吐氣末陽壓（PEEP）為5 cm H₂O，吸氣流速為 46 L/min，而管路的彈性係數為 4 mL/cm H₂O，則其氣道阻力（airway resistance）為多少 cm H₂O/L/sec？",
    "o": [
     "35.22",
     "27.39",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "灌入等容積的氣體於下列三種肺泡系統，那一種肺泡系統可在最短時間將此氣體全部排出？ ① Cst＝0.1L/cm H2O , Raw＝6 cm H2O/L/sec ② Cst＝0.1 L/cm H2O , Raw＝10 cm H2O/L/sec ③Cst＝0.05 L/cmH2O , Raw＝6 cm H2O/L/sec",
+   "q": "灌入等容積的氣體於下列三種肺泡系統，那一種肺泡系統可在最短時間將此氣體全部排出？ ① Cst＝0.1L/cm H₂O , Raw＝6 cm H₂O/L/sec ② Cst＝0.1 L/cm H₂O , Raw＝10 cm H₂O/L/sec ③Cst＝0.05 L/cmH₂O , Raw＝6 cm H₂O/L/sec",
    "o": [
     "①",
     "②",
@@ -174,7 +174,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "病人使用呼吸器時，其基準壓力（baseline pressure）為15 cm H2O，當trigger sensitivity設定為 -1 cm H2O時，在多少cm H2O的壓力時，呼吸器會感應病人吸氣動作並開始給氣？",
+   "q": "病人使用呼吸器時，其基準壓力（baseline pressure）為15 cm H₂O，當trigger sensitivity設定為 -1 cm H₂O時，在多少cm H₂O的壓力時，呼吸器會感應病人吸氣動作並開始給氣？",
    "o": [
     "15",
     "16",
@@ -232,7 +232,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "type": "single",
    "q": "有關ARDS病人接受呼吸器輔助通氣，根據一般呼吸器設定指引，下列敘述何者錯誤？",
    "o": [
-    "避免造成呼吸器引起的二度急性肺損傷，應設定低潮氣容積，以高原壓低於30 cm H2O為原則",
+    "避免造成呼吸器引起的二度急性肺損傷，應設定低潮氣容積，以高原壓低於30 cm H₂O為原則",
     "低潮氣容積以理想體重6 mL/kg為設定原則，必要時可再降低",
     "低潮氣容積會造成高碳酸血症，可經由逐步調高呼吸次數來減少傷害",
     "當低潮氣容積造成酸血症時（pH < 7.25），可調回較高的潮氣容積"
@@ -417,7 +417,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "o": [
     "以10 mm Hg/小時速度增加為原則",
     "速度最高不超過80 mm Hg/天",
-    "若允許性高二氧化碳血症使用小於24小時，且病人PaCO2＞80 mm Hg，則遞減速度為10-20 mm Hg/小時",
+    "若允許性高二氧化碳血症使用小於24小時，且病人PaCO₂＞80 mm Hg，則遞減速度為10-20 mm Hg/小時",
     "越接近正常二氧化碳值遞減速度越快"
    ],
    "a": 3,
@@ -441,7 +441,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "一位肺部正常病人因十二指腸穿孔致腹膜炎接受手術後使用呼吸器，下列有關此類病人呼吸器的初始設定那些正確？①呼吸次數＝10-15 bpm ②潮氣容積＝6-8 mL/kg ③PEEP＝5 cm H2O ④FiO2＝1.0",
+   "q": "一位肺部正常病人因十二指腸穿孔致腹膜炎接受手術後使用呼吸器，下列有關此類病人呼吸器的初始設定那些正確？①呼吸次數＝10-15 bpm ②潮氣容積＝6-8 mL/kg ③PEEP＝5 cm H₂O ④FiO₂＝1.0",
    "o": [
     "①②③④",
     "僅①②④",
@@ -468,7 +468,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "在急性呼吸窘迫症候群病人以不同的吐氣末正壓（PEEP）測試下，得到下列資料，則此時最好的PEEP為多少cm H2O？",
+   "q": "在急性呼吸窘迫症候群病人以不同的吐氣末正壓（PEEP）測試下，得到下列資料，則此時最好的PEEP為多少cm H₂O？",
    "o": [
     "5",
     "10",
@@ -484,7 +484,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "type": "single",
    "q": "下列何者較不屬於常用呼吸器脫離指標？",
    "o": [
-    "氧合指數（PaO2/FiO2）",
+    "氧合指數（PaO₂/FiO₂）",
     "吐氣末正壓（PEEP）",
     "淺快呼吸指標（rapid shallow breathing index）",
     "血液白蛋白值（albumin）"
@@ -510,11 +510,11 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "ARDS病人使用呼吸器 FiO2 = 100%，PEEP = 10 cm H2O，潮氣容積 6 mL/kg，此時高原壓（plateaupressure）26 cm H2O，SaO2 = 85%，則下一步驟何者較適當？",
+   "q": "ARDS病人使用呼吸器 FiO₂ = 100%，PEEP = 10 cm H₂O，潮氣容積 6 mL/kg，此時高原壓（plateaupressure）26 cm H₂O，SaO₂ = 85%，則下一步驟何者較適當？",
    "o": [
     "調高PEEP",
     "增加潮氣容積",
-    "調高FiO2",
+    "調高FiO₂",
     "使用反比例通氣（IRV）"
    ],
    "a": 0,
@@ -524,7 +524,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "一位男性 ARDS 病人的身高為 182.4 cm，體重為 90 kg，體表面積為 2.16 m2。男性的理想體重 = 50 kg +0.9（身高 cm - 152.4 cm）。根據 ARDSnetwork 的建議，此病人潮氣容積的初始設定為多少 mL？",
+   "q": "一位男性 ARDS 病人的身高為 182.4 cm，體重為 90 kg，體表面積為 2.16 m²。男性的理想體重 = 50 kg +0.9（身高 cm - 152.4 cm）。根據 ARDSnetwork 的建議，此病人潮氣容積的初始設定為多少 mL？",
    "o": [
     "460",
     "310",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "45 歲病人呼吸急促，心跳過速，呼吸音顯示兩側有爆裂音（crackles），使用不可重吸入型氧氣面罩（non-rebreathing mask）給氧後，其動脈血液氣體分析值為 PaO2= 48 mm Hg，PaCO2 = 34 mm Hg，pH =7.48，HCO3- = 25 mEq/L。下列何者為最適合的初期治療？",
+   "q": "45 歲病人呼吸急促，心跳過速，呼吸音顯示兩側有爆裂音（crackles），使用不可重吸入型氧氣面罩（non-rebreathing mask）給氧後，其動脈血液氣體分析值為 PaO₂= 48 mm Hg，PaCO₂ = 34 mm Hg，pH =7.48，HCO₃⁻ = 25 mEq/L。下列何者為最適合的初期治療？",
    "o": [
     "改用鼻套管",
     "給予面罩式 CPAP 治療",
@@ -579,10 +579,10 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "62 歲病人疑似心肌梗塞入急診時，其動脈血液氣體分析值如下：PaO2 = 58 mm Hg，PaCO2 = 32 mmHg，pH = 7.47，HCO3- = 24 mEq/L。下列何者是最適合的初步呼吸治療處置？",
+   "q": "62 歲病人疑似心肌梗塞入急診時，其動脈血液氣體分析值如下：PaO₂ = 58 mm Hg，PaCO₂ = 32 mmHg，pH = 7.47，HCO₃⁻ = 24 mEq/L。下列何者是最適合的初步呼吸治療處置？",
    "o": [
     "氧氣治療",
-    "5 % CO2 + 95 % O2 吸入治療",
+    "5 % CO₂ + 95 % O₂ 吸入治療",
     "面罩式 CPAP 治療",
     "非侵襲性機械通氣輔助"
    ],
@@ -832,7 +832,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "新生兒使用連續氣道陽壓（CPAP）治療時，下列那些徵兆顯示治療將要失敗？ ①FiO2＞80% 且 CPAP 值為 10 到 12 cm H2O 時，PaO2＜50 mm Hg ②PaCO2＞55 mm Hg ③明顯地胸部內縮（retraction） ④常發生呼吸暫停",
+   "q": "新生兒使用連續氣道陽壓（CPAP）治療時，下列那些徵兆顯示治療將要失敗？ ①FiO₂＞80% 且 CPAP 值為 10 到 12 cm H₂O 時，PaO₂＜50 mm Hg ②PaCO₂＞55 mm Hg ③明顯地胸部內縮（retraction） ④常發生呼吸暫停",
    "o": [
     "僅①②③",
     "僅②③④",
@@ -1112,7 +1112,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "一位女性病人的身高為 162.4 cm，體重為 60 kg，體表面積為 1.76 m2。女性的理想體重 = 45 kg + 0.9（身高 cm - 152.4 cm）。此女性病人的理想體重為多少公斤？",
+   "q": "一位女性病人的身高為 162.4 cm，體重為 60 kg，體表面積為 1.76 m²。女性的理想體重 = 45 kg + 0.9（身高 cm - 152.4 cm）。此女性病人的理想體重為多少公斤？",
    "o": [
     "50",
     "52",

@@ -501,10 +501,10 @@ window.APP_EXAM_PAPERS['den-110-2-dent2'] = {
    "type": "single",
    "q": "藻膠（alginate）中的guluronan部分，進行化學反應時主要與下列那個成分鍵結？",
    "o": [
-    "硫酸根SO 2-",
-    "焦磷酸根P O 4-2 7",
-    "鈣離子Ca2+",
-    "鋁離子Al3+"
+    "硫酸根SO₄²⁻",
+    "焦磷酸根P₂O₇⁴⁻",
+    "鈣離子Ca²⁺",
+    "鋁離子Al³⁺"
    ],
    "a": 2,
    "exp": "✅ (C) 藻膠的古洛糖醛酸區段會與鈣離子形成「蛋盒式」的交聯，把可溶的藻膠鈉轉變成不溶的藻膠鈣凝膠——這正是藻膠印模材硬化的化學本質。\n❌ (A) 硫酸根不參與這個交聯。\n❌ (B) 焦磷酸根是用來延緩硬化的緩凝劑。\n❌ (D) 鋁離子不是這個反應的參與者。\n📚 出處：Anusavice, Phillips' Science of Dental Materials, 13th ed.（Alginate）。"
@@ -684,8 +684,8 @@ window.APP_EXAM_PAPERS['den-110-2-dent2'] = {
    "q": "傳統牙科用瓷（porcelain）中添加鉀離子或鈉離子會造成玻璃質基質（glassy matrix）何種影響？",
    "o": [
     "降低熱膨脹係數",
-    "破壞SiO4結構",
-    "阻止白榴石（leucite, KAlSi2O6）結晶",
+    "破壞SiO₄結構",
+    "阻止白榴石（leucite, KAlSi₂O₆）結晶",
     "熔點溫度提高"
    ],
    "a": 1,
@@ -742,7 +742,7 @@ window.APP_EXAM_PAPERS['den-110-2-dent2'] = {
    "type": "single",
    "q": "ICX 的數值常被用於表示抑制X%細胞生長時此物質的濃度（mol/L）。請問下列何者為常用的ICX值？",
    "o": [
-    "IC40",
+    "IC₄₀",
     "IC50",
     "IC60",
     "IC70"
@@ -757,7 +757,7 @@ window.APP_EXAM_PAPERS['den-110-2-dent2'] = {
    "q": "厭氧菌代謝葡萄糖，經糖解作用產生NADH，請問NADH會變成下列何者？",
    "o": [
     "NAD+",
-    "NADP+",
+    "NADP⁺",
     "NADPH",
     "仍然是NADH"
    ],
@@ -785,9 +785,9 @@ window.APP_EXAM_PAPERS['den-110-2-dent2'] = {
    "q": "關於T細胞免疫（T-cell immunity），下列敘述何者錯誤？",
    "o": [
     "會促進抗體及炎性反應",
-    "殺死感染細胞，主要由CD8+ T細胞來執行",
-    "對於控制病毒感染（尤其套膜病毒），CD4+ TH2反應比TH1反應來得重要",
-    "毒殺性T細胞（CD8+ killer T cell）會促進感染細胞的凋亡（apoptosis）"
+    "殺死感染細胞，主要由CD8⁺ T細胞來執行",
+    "對於控制病毒感染（尤其套膜病毒），CD4⁺ TH2反應比TH1反應來得重要",
+    "毒殺性T細胞（CD8⁺ killer T cell）會促進感染細胞的凋亡（apoptosis）"
    ],
    "a": 2,
    "exp": "✅ (C) 對抗病毒感染（尤其細胞內的病毒）靠的是第一型輔助 T 細胞主導的細胞性免疫——干擾素-γ 活化巨噬細胞與毒殺性 T 細胞；第二型反應主導的是抗體，重要性遠不如第一型，所以這句寫反了。\n❌ (A) 敘述正確：T 細胞同時促進抗體生成與發炎反應。\n❌ (B) 敘述正確：殺死受感染細胞由 CD8 陽性 T 細胞執行。\n❌ (D) 敘述正確：毒殺性 T 細胞經穿孔素與顆粒酶誘導細胞凋亡。\n📚 出處：Abbas, Cellular and Molecular Immunology, 10th ed.。"
@@ -871,7 +871,7 @@ window.APP_EXAM_PAPERS['den-110-2-dent2'] = {
    "o": [
     "IL-4",
     "IL-8",
-    "PGE2",
+    "PGE₂",
     "IL-6"
    ],
    "a": 2,

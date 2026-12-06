@@ -22,9 +22,9 @@ window.APP_EXAM_PAPERS['doc-107-2-med3'] = {
    "q": "血陰離子隙（blood anion gap）是反應下列何項離子的多寡？",
    "o": [
     "未測量之陽離子（unmeasured cations）",
-    "鈉離子+鉀離子（Na++ K+）",
+    "鈉離子+鉀離子（Na⁺+ K⁺）",
     "未測量之陰離子（unmeasured anions）",
-    "重碳酸離子+氯離子（HCO3-+ Cl-）"
+    "重碳酸離子+氯離子（HCO₃⁻+ Cl⁻）"
    ],
    "a": 2,
    "exp": "✅ (C) 陰離子間隙＝鈉離子 −（氯離子＋碳酸氫根），算出來的差額代表血中「未被測量的陰離子」（白蛋白、磷酸、硫酸與有機酸）；它升高就表示體內多了乳酸、酮酸或毒物代謝物等酸性陰離子。\n❌ (A) 未測量的陽離子（鈣、鎂、鉀）在公式中是被減去的方向，不是間隙所代表的內容。\n❌ (B) 鈉鉀是「已測量」的陽離子，是公式的被減數。\n❌ (D) 碳酸氫根與氯是已測量的陰離子，被拿來扣除。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Acidosis and Alkalosis（Anion gap）。"
@@ -61,11 +61,11 @@ window.APP_EXAM_PAPERS['doc-107-2-med3'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "65歲男性因嘔吐不止兩天至急診處。病人過去有十二指腸潰瘍。身體診察，脈搏每分124次，血壓85/50 mmHg，無貧血或黃疸。血清電解質（mmol/L）：Na+ 132，K+ 2.9，Cl- 85。動脈氣體分析如下：pH： 7.49，PaCO2：47mmHg，PaO2：90 mmHg，HCO3-：32 mmol/L。下列有關對此病人的敘述何者最為正 確？",
+   "q": "65歲男性因嘔吐不止兩天至急診處。病人過去有十二指腸潰瘍。身體診察，脈搏每分124次，血壓85/50 mmHg，無貧血或黃疸。血清電解質（mmol/L）：Na⁺ 132，K⁺ 2.9，Cl⁻ 85。動脈氣體分析如下：pH： 7.49，PaCO₂：47mmHg，PaO₂：90 mmHg，HCO₃⁻：32 mmol/L。下列有關對此病人的敘述何者最為正 確？",
    "o": [
-    "血清滲透壓應該>310 mOsmol/kg H2O",
+    "血清滲透壓應該>310 mOsmol/kg H₂O",
     "尿液的鉀離子應該<10 mmol/L",
-    "尿液的滲透壓應該>500 mOsmol/kg H2O",
+    "尿液的滲透壓應該>500 mOsmol/kg H₂O",
     "尿液氯離子應該>20 mmol/L"
    ],
    "a": 2,
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med3'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個病例較符合所列之動脈血氣體分析和血清電解質的檢查結果［pH：7.32，PaO2：110 mmHg， PaCO2：33 mmHg，HCO3-：18；Na+ 138，K+ 3.0，Cl- 109（電解質的單位是mmol/L）］？",
+   "q": "下列那一個病例較符合所列之動脈血氣體分析和血清電解質的檢查結果［pH：7.32，PaO₂：110 mmHg， PaCO₂：33 mmHg，HCO₃⁻：18；Na⁺ 138，K⁺ 3.0，Cl⁻ 109（電解質的單位是mmol/L）］？",
    "o": [
     "19歲女學生為第一型糖尿病，因期末考熬夜兩天，忘記注射胰島素",
     "39歲女性經理服用作用於遠端腎小管之利尿劑減重",
@@ -387,7 +387,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med3'] = {
    "q": "Helicobacter pylori infection業已證實為消化性潰瘍的主因，關於此細菌的特性，下列敘述何者正確？",
    "o": [
     "Helicobacter pylori infection會造成10～15%的感染者產生慢性胃炎，這些患者少數會發生消化性潰瘍或胃 癌",
-    "Helicobacter pylori會分泌catalase，會產生NH3來中和胃酸，因此細菌得以於胃酸中存活",
+    "Helicobacter pylori會分泌catalase，會產生NH₃來中和胃酸，因此細菌得以於胃酸中存活",
     "不同strain的Helicobacter pylori可能帶有不同的毒性因子，如pathogenicity island（cag-PAI）會encode毒 性因子Cag A，它們會造成人體宿主較強的黏膜發炎反應",
     "Helicobacter pylori infection的outcome除了bacterial virulent factor之外，也與host factor有關，若兩者交互 作用造成antrum-predominant胃炎，感染者的胃萎縮及胃癌的風險關聯性較大；若造成corpus-predominant 胃炎，感染者的十二指腸潰瘍的風險較大，而與胃癌的風險關聯性較小"
    ],
@@ -651,7 +651,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med3'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "24歲女性患者，因意識不清被送來急診處。在吸入室內空氣時，其動脈血液氣體分析顯示pH 7.12，PaCO2 80 mmHg，PaO2 45 mmHg，HCO3- 28 mEq/L，BE(ECF) 0 mEq/L。其低血氧症最可能之原因為何？",
+   "q": "24歲女性患者，因意識不清被送來急診處。在吸入室內空氣時，其動脈血液氣體分析顯示pH 7.12，PaCO₂ 80 mmHg，PaO₂ 45 mmHg，HCO₃⁻ 28 mEq/L，BE(ECF) 0 mEq/L。其低血氧症最可能之原因為何？",
    "o": [
     "急性氣喘發作",
     "慢性阻塞性肺疾併急性發作",
@@ -1001,7 +1001,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med3'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "35歲王小姐，餐廳服務員，主訴雙膝痠痛已三個月。她的身體質量指數（BMI）為32 Kg/m2，最近她了解膝 痛與體重有關，覺得現在是該減重的時候了，準備在一個月內採取行動。根據跨越理論模式 （transtheoretical model），王小姐是處於行為改變的那一階段？",
+   "q": "35歲王小姐，餐廳服務員，主訴雙膝痠痛已三個月。她的身體質量指數（BMI）為32 Kg/m²，最近她了解膝 痛與體重有關，覺得現在是該減重的時候了，準備在一個月內採取行動。根據跨越理論模式 （transtheoretical model），王小姐是處於行為改變的那一階段？",
    "o": [
     "未考慮階段（precontemplation）",
     "考慮階段（contemplation）",
@@ -1086,7 +1086,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med3'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "一位56歲女性，由美國紐約返回臺北的飛機途中發生暈厥（syncope），下了飛機後因呼吸不順至急診就 診，她以前不曾發生類似狀況，平常亦無特殊疾病，身體檢查發現血壓120/70 mmHg，心跳126次/分，呼吸 28次/分，體溫37.2℃，呼吸音及心音皆正常，四肢活動自如，無腫脹現象，在給予40％氧氣五分鐘後，動脈 氣體分析為pH=7.48，PaO2 =70mmHg，PaCO2 =28mmHg，O2 saturation=92%，此時應安排下列那一項 檢查最適當？",
+   "q": "一位56歲女性，由美國紐約返回臺北的飛機途中發生暈厥（syncope），下了飛機後因呼吸不順至急診就 診，她以前不曾發生類似狀況，平常亦無特殊疾病，身體檢查發現血壓120/70 mmHg，心跳126次/分，呼吸 28次/分，體溫37.2℃，呼吸音及心音皆正常，四肢活動自如，無腫脹現象，在給予40％氧氣五分鐘後，動脈 氣體分析為pH=7.48，PaO₂ =70mmHg，PaCO₂ =28mmHg，O₂ saturation=92%，此時應安排下列那一項 檢查最適當？",
    "o": [
     "心臟超音波檢查",
     "靜脈杜卜勒超音波檢查",

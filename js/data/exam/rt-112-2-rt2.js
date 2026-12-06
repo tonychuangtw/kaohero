@@ -22,7 +22,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt2'] = {
    "q": "關於high-flow oxygen delivery systems，下列敘述何者錯誤？",
    "o": [
     "能提供穩定的呼吸道正壓",
-    "若病人的吸氣流速大於裝置所提供的流量，FiO2將會下降",
+    "若病人的吸氣流速大於裝置所提供的流量，FiO₂將會下降",
     "適用於拔管後",
     "適用於臨終安寧使用"
    ],
@@ -49,8 +49,8 @@ window.APP_EXAM_PAPERS['rt-112-2-rt2'] = {
    "type": "single",
    "q": "有關large-volume air-entrainment nebulizers的敘述，下列何者錯誤？",
    "o": [
-    "能夠調整FiO2",
-    "噴嘴（jet）的開口越大所提供的FiO2越低",
+    "能夠調整FiO₂",
+    "噴嘴（jet）的開口越大所提供的FiO₂越低",
     "能夠同時進行nebulizer",
     "須注意aerosol deposition"
    ],
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt2'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "有關節氧裝置（O2-conserving devices）的敘述，下列何者正確？",
+   "q": "有關節氧裝置（O₂-conserving devices）的敘述，下列何者正確？",
    "o": [
     "無法搭配液態氧氣供應系統",
     "無法搭配氧氣濃縮機使用",
@@ -360,7 +360,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt2'] = {
     "僅供短期使用，無法進行長期機械通氣之用",
     "無法在LMA已經使用下進行氣管內管插管，需要先移除後再進行氣管內管插管",
     "無法避免外物或消化道內容物吸入（aspiration）的發生",
-    "無法適用於使用呼吸器時進氣壓力需要較高（例如高於20 cm H2O）的狀況"
+    "無法適用於使用呼吸器時進氣壓力需要較高（例如高於20 cm H₂O）的狀況"
    ],
    "a": 1,
    "exp": "✅ (B) 可插管型喉罩能作為導引通道，讓氣管內管穿過喉罩進入氣管，無須一律先移除喉罩。\n❌ (A) 喉罩主要用於短期氣道維持，長期侵襲性通氣通常需更可靠的氣道。\n❌ (C) 喉罩位於聲門上方，無法完全隔離消化道逆流物。\n❌ (D) 傳統喉罩密封壓有限，所需吸氣壓較高時容易漏氣；上限隨型號而異。\n📚 出處：聲門上氣道、喉罩密封壓與可插管型喉罩"
@@ -427,7 +427,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt2'] = {
    "type": "single",
    "q": "有關病人進行姿位引流（postural drainage）治療的併發症，下列處置何者錯誤？",
    "o": [
-    "發生缺氧SpO2下降到87%，介入措施：給予較高的FiO2，立即停止治療，恢復原本休息姿勢，請醫師前來處理",
+    "發生缺氧SpO₂下降到87%，介入措施：給予較高的FiO₂，立即停止治療，恢復原本休息姿勢，請醫師前來處理",
     "發生肺出血，介入措施：立即停止治療，恢復原本休息姿勢，維持呼吸道暢通，給予氧氣，立即請醫師前來處理",
     "發生心律不整，介入措施：立即停止治療，恢復原本休息姿勢，給予氧氣及聯絡醫師",
     "發生支氣管痙攣（bronchospasm），介入措施：使用支氣管擴張劑治療，持續姿位引流，並且知會醫師"
@@ -625,7 +625,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt2'] = {
    "o": [
     "重度上呼吸道功能不全（severe upper airway dysfunction）",
     "呼吸道分泌物過多，無法以咳嗽有效清除",
-    "氧氣濃度（FiO2）需求超過40%",
+    "氧氣濃度（FiO₂）需求超過40%",
     "咳嗽的尖峰吐氣流速大於3L/sec"
    ],
    "a": 3,
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt2'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "有關慢性阻塞性肺病（chronic obstructive pulmonary disease）的肺功能測試結果，下列敘述何者錯誤？①全肺量（total lung capacity, TLC）降低 ②功能肺餘量（functional residual capacity, FRC）增加 ③肺活量（vitalcapacity, VC） 增加 ④第一秒用力吐氣容積（forced expiratory volume in 1 second, FEV1）降低 ⑤第一秒用力吐氣容積與肺活量比率（FEV1/VC）降低 ⑥吐氣中期氣流速度（forced expiratory flow from 25% to 75%）降低",
+   "q": "有關慢性阻塞性肺病（chronic obstructive pulmonary disease）的肺功能測試結果，下列敘述何者錯誤？①全肺量（total lung capacity, TLC）降低 ②功能肺餘量（functional residual capacity, FRC）增加 ③肺活量（vitalcapacity, VC） 增加 ④第一秒用力吐氣容積（forced expiratory volume in 1 second, FEV₁）降低 ⑤第一秒用力吐氣容積與肺活量比率（FEV₁/VC）降低 ⑥吐氣中期氣流速度（forced expiratory flow from 25% to 75%）降低",
    "o": [
     "①②",
     "⑤⑥",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt2'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "當pH、PaCO2、血紅素值正常時，SpO2 70%，PaO2約為多少mm Hg？",
+   "q": "當pH、PaCO₂、血紅素值正常時，SpO₂ 70%，PaO₂約為多少mm Hg？",
    "o": [
     "30",
     "40",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt2'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "pH 7.24、PaCO2 32 mm Hg、PaO2 60 mm Hg、SaO2 90%、FiO2 0.7、Cardiac output 6 L/min、血紅素8 g/dL、氧氣消耗量200 mL/min，氧氣萃取率（extraction ratio）為多少%？",
+   "q": "pH 7.24、PaCO₂ 32 mm Hg、PaO₂ 60 mm Hg、SaO₂ 90%、FiO₂ 0.7、Cardiac output 6 L/min、血紅素8 g/dL、氧氣消耗量200 mL/min，氧氣萃取率（extraction ratio）為多少%？",
    "o": [
     "22",
     "33",
@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt2'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "一位加護病房患者抽血得知代謝性酸中毒，其Na+：136 mEq/L，K+：5.0 mEq/L，Cl-：105 mEq/L，HCO3-：20 mEq/L，則anion gap為：",
+   "q": "一位加護病房患者抽血得知代謝性酸中毒，其Na⁺：136 mEq/L，K⁺：5.0 mEq/L，Cl⁻：105 mEq/L，HCO3⁻：20 mEq/L，則anion gap為：",
    "o": [
     "21",
     "16",
@@ -1102,7 +1102,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt2'] = {
     "一般治療＞34週缺氧性呼吸衰竭合併有肺高壓之新生兒",
     "可降低成年病人罹患急性呼吸窘迫症候群之死亡率",
     "新生兒治療劑量2～20 ppm",
-    "使用時會產生二氧化氮（NO2），美國職業安全及健康管理局（OSHA）規定空氣中之NO2應小於5 ppm"
+    "使用時會產生二氧化氮（NO₂），美國職業安全及健康管理局（OSHA）規定空氣中之NO₂應小於5 ppm"
    ],
    "a": 1,
    "exp": "✅ (B) 吸入一氧化氮可暫時改善部分成人急性呼吸窘迫症候群病人的氧合，但未證實能降低死亡率。\n❌ (A) 足月或近足月、缺氧性呼吸衰竭合併肺高壓的新生兒為典型適用族群。\n❌ (C) 新生兒常以 20 ppm 起始，改善後逐步降至較低濃度，2 ppm 可見於減量過程。\n❌ (D) NO 遇氧可生成 NO₂；OSHA 對工作環境 NO₂ 的容許暴露上限為 5 ppm。\n📚 出處：[美國 FDA 吸入一氧化氮審查資料之適應症、劑量與職業暴露](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/207141Orig1s000.pdf#page=196)"
@@ -1125,7 +1125,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt2'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "下列有關氧氣輸送設備的敘述，何者正確？①高流速設備僅能提供吸入氧分率（FiO2）大於0.5 ②低流速裝置僅提供FiO2小於0.5 ③air-entrainment masks是高流速設備 ④低流速和高流速設備可以提供不同的FiO2",
+   "q": "下列有關氧氣輸送設備的敘述，何者正確？①高流速設備僅能提供吸入氧分率（FiO₂）大於0.5 ②低流速裝置僅提供FiO₂小於0.5 ③air-entrainment masks是高流速設備 ④低流速和高流速設備可以提供不同的FiO₂",
    "o": [
     "①②",
     "②③④",

@@ -401,8 +401,8 @@ window.APP_EXAM_PAPERS['pt-105-1-pt1'] = {
    "o": [
     "蕈毒型膽鹼性",
     "尼古丁型膽鹼性",
-    "α1 腎上腺素性",
-    "β1腎上腺素性"
+    "α₁ 腎上腺素性",
+    "β₁腎上腺素性"
    ],
    "a": 1,
    "exp": "✅ (B) 尼古丁型膽鹼性接受器本身即為配體控制離子通道，接受乙醯膽鹼後直接開啟通道，不需透過G蛋白。\n❌ (A) 蕈毒型膽鹼性接受器（M型）屬G蛋白耦合接受器。\n❌ (C) α1腎上腺素性接受器為G蛋白耦合接受器（Gq）。\n❌ (D) β1腎上腺素性接受器為G蛋白耦合接受器（Gs）。\n📚 出處：Guyton & Hall, Textbook of Medical Physiology，接受器分類（G蛋白耦合 vs. 離子通道型）"
@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt1'] = {
    "type": "single",
    "q": "重肌無力症（MyastheniaGravis）是一種免疫系統紊亂造成的疾病，主要發病原因跟下列那一種接受器受到破壞有直接的關係？",
    "o": [
-    "血清素接受器（5-HT1 receptor）",
+    "血清素接受器（5-HT₁ receptor）",
     "γ-氨基丁酸接受器（GABAA receptor）",
     "正腎上腺素α接受器（α receptor）",
     "菸鹼酸的乙醯膽鹼接受器（nicotinic cholinergic receptor）"

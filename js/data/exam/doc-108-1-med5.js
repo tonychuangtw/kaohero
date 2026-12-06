@@ -52,7 +52,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med5'] = {
     "bedside surgical procedure可針對選擇性的critically ill patients進行手術處理，優點為降低運輸危急病患至 手術室的危險，手術排程安排較有彈性，並可降低醫療費用",
     "bedside laparotomy通常應用於abdominal compartment syndrome，尤其當intra-abdominal pressure達到 grade Ⅲ以上（21mmHg）時，可考慮做此項手術，以減低腹內壓",
     "percutaneous dilatational tracheostomy (PDT)對於critically ill patients with prolonged mechanical intubation，是簡單安全的手術，其peri-procedure mortality rate <0.1%",
-    "percutaneous endoscopic gastrostomy (PEG) 是針對high risk aspiration, inability to swallow, gastric outlet obstruction的critically ill patients,可提供安全快速的腸道管路路徑，灌食營養品"
+    "percutaneous endoscopic gastrostomy (PEG) 是針對high risk aspiration, inability to swallow, gastric outlet obstruction的critically ill patients，可提供安全快速的腸道管路路徑，灌食營養品"
    ],
    "a": 3,
    "exp": "✅ (D) 錯的是這一項：胃出口阻塞與高吸入風險其實是「經皮內視鏡胃造廔」的相對禁忌——這類病人餵到胃裡照樣會逆流嘔吐甚至吸入，應改做空腸造廔或空腸管灌食，不能說是安全快速的選擇。\n❌ (A) 床邊手術省去轉送重症病人的風險、排程彈性且成本較低，是它的公認優點。\n❌ (B) 腹腔間隔室症候群第三級以上（腹內壓 >21 mmHg）合併器官功能惡化時，床邊剖腹減壓是救命處置。\n❌ (C) 經皮擴張氣管造口術在有經驗的團隊執行下併發症低，圍手術期死亡率不到千分之一。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Surgical Critical Care；ASGE Guideline on Enteral Access。"
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med5'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "一位50歲女性病人，無重大病史，因為過去12小時有發高燒、畏寒及腰痛，因此到急診就診，腎臟超音波顯 示腎臟並無結石或水腫，尿液中白血球為>100/HPF，但無紅血球（<2/HPF），血中白血球達18,000/mm3， 病人在兩週前曾有頻尿及排尿灼熱感，但排尿症狀已經消失，下列何者錯誤？",
+   "q": "一位50歲女性病人，無重大病史，因為過去12小時有發高燒、畏寒及腰痛，因此到急診就診，腎臟超音波顯 示腎臟並無結石或水腫，尿液中白血球為>100/HPF，但無紅血球（<2/HPF），血中白血球達18,000/mm³， 病人在兩週前曾有頻尿及排尿灼熱感，但排尿症狀已經消失，下列何者錯誤？",
    "o": [
     "大腸桿菌（E. coli）是最常見的致病菌",
     "理學檢查可能發現肋骨脊柱三角（costo-vertebral angle）有敲痛感（knocking pain）",

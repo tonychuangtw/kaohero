@@ -581,10 +581,10 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "type": "single",
    "q": "下列那一項不屬於溫室效應氣體（green house gases）？",
    "o": [
-    "N2O",
-    "CO2",
-    "CH4",
-    "NH3"
+    "N₂O",
+    "CO₂",
+    "CH₄",
+    "NH₃"
    ],
    "a": 3,
    "exp": "✅ (D) 氨（NH₃）不是溫室氣體：它在大氣中停留時間短、對紅外線的吸收也不具氣候意義，主要造成的是空氣中細懸浮微粒（與酸性氣體反應成銨鹽）與水體優養化的問題。\n❌ (A) 一氧化二氮是京都議定書列管的溫室氣體，全球暖化潛勢約為二氧化碳的 273 倍，主要來自施肥與畜牧。\n❌ (B) 二氧化碳是最主要的人為溫室氣體，也是暖化潛勢的比較基準。\n❌ (C) 甲烷同樣列管，暖化潛勢約為二氧化碳的 28～30 倍，來自反芻動物、稻田與化石燃料逸散。\n📚 出處：IPCC Sixth Assessment Report, Working Group I（2021）；聯合國氣候變化綱要公約京都議定書列管溫室氣體清單。"
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "酸性藥物中毒時，給與NaHCO3的主要原因為何？",
+   "q": "酸性藥物中毒時，給與NaHCO₃的主要原因為何？",
    "o": [
     "增加酸性藥物在肝臟代謝的速率",
     "改變酸性藥物在血液中的穩定度",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於M3蕈毒鹼受體（M3 muscarinic receptor）拮抗劑，臨床上用於治療膀胱過動症（overactive bladder）？",
+   "q": "下列何者屬於M₃蕈毒鹼受體（M₃ muscarinic receptor）拮抗劑，臨床上用於治療膀胱過動症（overactive bladder）？",
    "o": [
     "pirenzepine",
     "trihexyphenidyl",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列藥物中，何者是屬於serotonin（5-HT3）的拮抗劑，用於預防因做化療（chemotherapy）時或手術後所引 起的噁心、嘔吐？",
+   "q": "下列藥物中，何者是屬於serotonin（5-HT₃）的拮抗劑，用於預防因做化療（chemotherapy）時或手術後所引 起的噁心、嘔吐？",
    "o": [
     "methysergide",
     "ketanserin",
@@ -1017,8 +1017,8 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "o": [
     "olanzapine活化α-adrenergic receptor",
     "olanzapine抑制突觸前dopamine釋放",
-    "olanzapine與D2 dopamine receptor的親和力較低",
-    "olanzapine對D1 dopamine receptor的親和力較高"
+    "olanzapine與D₂ dopamine receptor的親和力較低",
+    "olanzapine對D₁ dopamine receptor的親和力較高"
    ],
    "a": 2,
    "exp": "✅ (C) 錐體外症狀來自紋狀體 D2 受體被過度阻斷；olanzapine 這類非典型藥物對 D2 的親和力與占據率較 haloperidol 低（且從受體解離較快），同時強力阻斷 5-HT2A 而間接增加紋狀體多巴胺釋放，因此錐體外副作用明顯較少。\n❌ (A) olanzapine 是阻斷而非活化 α 腎上腺素受體，而且 α 受體與錐體外症狀無關（它造成的是姿位性低血壓）。\n❌ (B) 抑制突觸前多巴胺釋放只會讓錐體外症狀更嚴重，方向相反。\n❌ (D) 對 D1 親和力高並非非典型藥物的定義特徵，也不能解釋錐體外副作用的減少。\n📚 出處：Katzung Basic & Clinical Pharmacology, 15th ed., Ch. Antipsychotic Agents & Lithium。"

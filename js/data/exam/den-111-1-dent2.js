@@ -587,7 +587,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent2'] = {
    "type": "single",
    "q": "下列何者無法造成鑄造金屬的強化？",
    "o": [
-    "加入微量的鐵在金-鉑（gold-platinum）合金中形成FePt3析出物",
+    "加入微量的鐵在金-鉑（gold-platinum）合金中形成FePt₃析出物",
     "純金中添加不同的元素形成金合金",
     "金合金中添加不同元素使晶粒變大",
     "Type III或Type IV金合金進行時效熱處理"
@@ -630,10 +630,10 @@ window.APP_EXAM_PAPERS['den-111-1-dent2'] = {
    "type": "single",
    "q": "一般來說，厚度2 mm的複合樹脂〔不含整塊填補型樹脂（bulk fill composite）〕要能適當的聚合至少需要多少的光照量（radiant exposure=light intensity x time）？",
    "o": [
-    "1000 mW˙s/cm2",
-    "2000 mW˙s/cm2",
-    "4000 mW˙s/cm2",
-    "8000 mW˙s/cm2"
+    "1000 mW˙s/cm²",
+    "2000 mW˙s/cm²",
+    "4000 mW˙s/cm²",
+    "8000 mW˙s/cm²"
    ],
    "a": 3,
    "exp": "✅ (D) 2 mm 厚的傳統複合樹脂要充分聚合，累積光照量至少需要 8,000 mW·s/cm²（也就是 8 焦耳／平方公分）——換算成常見的機器就是 400 mW/cm² 照 20 秒。\n❌ (A) 1,000 只有需求量的八分之一。\n❌ (B) 2,000 同樣遠遠不足。\n❌ (C) 4,000 只有一半。\n📚 出處：Anusavice, Phillips' Science of Dental Materials, 13th ed.（Light curing）。"
@@ -1079,7 +1079,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent2'] = {
    "q": "關於臨床上使用之免疫調節劑和抗發炎單株抗體及蛋白質藥物的敘述，下列何者錯誤？",
    "o": [
     "adalimumab可用來中和發炎激素TNF-α",
-    "abatacept為包含CTLA-4胞外區域和IgG1 Fc區的重組蛋白",
+    "abatacept為包含CTLA-4胞外區域和IgG₁ Fc區的重組蛋白",
     "ixekizumab可用來中和發炎激素IL-1",
     "tocilizumab可與發炎激素IL-6的受體結合"
    ],

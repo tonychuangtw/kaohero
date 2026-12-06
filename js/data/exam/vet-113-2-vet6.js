@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet6'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "關於疾病基本複製數（basic reproductive number, R0）的敘述，下列何者正確？",
+   "q": "關於疾病基本複製數（basic reproductive number, R₀）的敘述，下列何者正確？",
    "o": [
     "所有疾病都有一基本複製數",
     "基本複製數越大表示疾病傳染力越小",

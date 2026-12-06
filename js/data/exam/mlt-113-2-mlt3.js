@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt3'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "受檢者缺乏 α1-antitrypsin 的活性，未來最有可能發展成何種疾病？",
+   "q": "受檢者缺乏 α₁-antitrypsin 的活性，未來最有可能發展成何種疾病？",
    "o": [
     "庫欣氏症（Cushing's syndrome）",
     "多發性骨髓瘤（multiple myeloma）",
@@ -275,7 +275,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt3'] = {
    "o": [
     "transferrin於急性感染時會上升",
     "ceruloplasmin於威爾森氏症會下降",
-    "β2-microglobulin於腎小管功能不全時會上升",
+    "β₂-microglobulin於腎小管功能不全時會上升",
     "haptoglobin於血管內溶血時會下降"
    ],
    "a": 0,
@@ -553,10 +553,10 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt3'] = {
    "type": "single",
    "q": "維生素 D 活性與調控血漿鈣及磷的濃度息息相關，下列何者最具維生素 D 的生物活性？",
    "o": [
-    "1,25(OH)2D2",
-    "25(OH)D2",
-    "24,25(OH)2D2",
-    "vitamin D2"
+    "1,25(OH)₂D₂",
+    "25(OH)D₂",
+    "24,25(OH)₂D₂",
+    "vitamin D₂"
    ],
    "a": 0,
    "exp": "✅ (A) 1,25(OH)2D（含 D2 與 D3 型）是維生素 D 的活性形式，由腎臟 1α-羥化酶生成，可促進腸道鈣磷吸收、動員骨骼鈣，並調控血漿鈣磷濃度，生物活性最強。\n❌ (B) 25(OH)D 為肝臟生成的主要循環儲存形式，活性遠低於 1,25(OH)2D。\n❌ (C) 24,25(OH)2D 為代謝降解路徑產物，活性極低。\n❌ (D) Vitamin D2 為未經活化的前驅形式，須經肝、腎兩次羥化才有活性。\n📚 出處：Tietz Fundamentals of Clinical Chemistry 維生素 D 代謝章節"
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt3'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "嚴重外傷（major trauma）後觀察到低三碘甲狀腺素症（low T3 syndrome），可能與下列何種微量元素相關？",
+   "q": "嚴重外傷（major trauma）後觀察到低三碘甲狀腺素症（low T₃ syndrome），可能與下列何種微量元素相關？",
    "o": [
     "鋅（Zn）",
     "銅（Cu）",
@@ -666,7 +666,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt3'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "血中的 T3 與下列那一種蛋白的親和力最高？",
+   "q": "血中的 T₃ 與下列那一種蛋白的親和力最高？",
    "o": [
     "甲狀腺素結合球蛋白",
     "甲狀腺素結合前白蛋白",
@@ -696,7 +696,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt3'] = {
    "type": "single",
    "q": "下列那一個蛋白主要由肝臟製造，是血漿中含量最多的蛋白？",
    "o": [
-    "α1-antitrypsin",
+    "α₁-antitrypsin",
     "immunoglobulin",
     "α-fetoprotein",
     "albumin"
@@ -712,7 +712,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt3'] = {
    "o": [
     "酒精（酗酒）",
     "脂肪肝疾病",
-    "AAT（α1-antitrypsin）缺損",
+    "AAT（α₁-antitrypsin）缺損",
     "A型肝炎病毒（hepatitis A virus）感染"
    ],
    "a": 3,
@@ -877,11 +877,11 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列何者與維生素B12、維生素B6、維生素B2共同參與了單碳代謝（one-carbon metabolism）及甲硫胺酸（methionine）的形成？",
+   "q": "下列何者與維生素B₁₂、維生素B₆、維生素B₂共同參與了單碳代謝（one-carbon metabolism）及甲硫胺酸（methionine）的形成？",
    "o": [
     "生物素（biotin）",
     "葉酸（folate）",
-    "維生素 B1（thiamine）",
+    "維生素 B₁（thiamine）",
     "維生素 C（ascorbic acid）"
    ],
    "a": 1,
@@ -907,7 +907,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt3'] = {
    "type": "single",
    "q": "下列賀爾蒙中，何者在血液中的游離態比例最高？",
    "o": [
-    "甲狀腺素（thyroxine, T4）",
+    "甲狀腺素（thyroxine, T₄）",
     "腎上腺皮質促素（ACTH）",
     "皮質醇（cortisol）",
     "睪固酮（testosterone）"
@@ -950,7 +950,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt3'] = {
    "q": "腎上腺合成的類固醇賀爾蒙中，糖皮質素（glucocorticoids，如 cortisol）與礦皮質素（mineralocorticoids，如aldosterone）的相異點為何？",
    "o": [
     "糖皮質素在碳17加羧基（17-COOH）",
-    "糖皮質素在碳17加甲基（17-CH3）",
+    "糖皮質素在碳17加甲基（17-CH₃）",
     "糖皮質素在碳17加酮基（17=O）",
     "糖皮質素在碳17加羥基（17-OH）"
    ],
@@ -980,7 +980,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt3'] = {
     "維生素 A 會上升",
     "維生素 C 會下降",
     "維生素 D 會上升",
-    "維生素 B6 沒有影響"
+    "維生素 B₆ 沒有影響"
    ],
    "a": 1,
    "exp": "✅ (B) 系統性發炎反應時，發炎細胞激素促使氧化壓力增加、肝臟合成急性期蛋白改變，血中維生素 C 濃度會明顯下降，為發炎時常見的負急性期反應物。\n❌ (A) 維生素 A（視黃醇）在發炎時通常下降而非上升。\n❌ (C) 維生素 D 在急性發炎時多呈下降，不會上升。\n❌ (D) 維生素 B6 在發炎時也會下降，並非完全沒有影響。\n📚 出處：Tietz 臨床化學「急性期反應與維生素營養評估」章節"

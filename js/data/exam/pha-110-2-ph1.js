@@ -23,7 +23,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph1'] = {
    "o": [
     "Kd（equilibrium dissociation constant）",
     "intrinsic activity",
-    "EC50",
+    "EC₅₀",
     "efficacy"
    ],
    "a": 2,
@@ -167,7 +167,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph1'] = {
     "拮抗vitamin K代謝",
     "抑制factor Xa活性",
     "抑制thrombin活性",
-    "抑制PGI2活性"
+    "抑制PGI₂活性"
    ],
    "a": 3,
    "exp": "✅ (D) 前列環素本身是抑制血小板聚集並擴張血管的物質，抑制它反而促進血栓形成，不可能是抗凝血藥的分類。\n❌ (A) 維生素 K 拮抗劑是最經典的口服抗凝血劑。\n❌ (B) 第十因子 a 抑制劑是新型口服抗凝血劑的一大類。\n❌ (C) 直接凝血酶抑制劑同樣是重要的一類。\n📚 出處：抗凝血藥的分類，藥理學。"
@@ -347,7 +347,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph1'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列何藥物主要會抑制圖中位置1之NaHCO3之再吸收？",
+   "q": "下列何藥物主要會抑制圖中位置1之NaHCO₃之再吸收？",
    "o": [
     "ADH（antidiuretic hormone）antagonists",
     "acetazolamide",
@@ -392,9 +392,9 @@ window.APP_EXAM_PAPERS['pha-110-2-ph1'] = {
    "type": "single",
    "q": "下列有關擬交感神經作用劑產生之反應，何者錯誤？",
    "o": [
-    "phenylephrine可活化廣泛存在血管壁上alpha1受體，形成血管收縮，血壓上升現象",
-    "clonidine可活化中樞和周邊神經系統之alpha2受體，產生抑制交感神經張力（sympathetic tone），血壓下降現象",
-    "phenylephrine可活化心臟alpha1受體，增加心收縮力",
+    "phenylephrine可活化廣泛存在血管壁上alpha₁受體，形成血管收縮，血壓上升現象",
+    "clonidine可活化中樞和周邊神經系統之alpha₂受體，產生抑制交感神經張力（sympathetic tone），血壓下降現象",
+    "phenylephrine可活化心臟alpha₁受體，增加心收縮力",
     "isoproterenol非選擇性活化心臟上beta受體，增加心收縮力、心臟輸出及心跳速率"
    ],
    "a": 1,
@@ -418,7 +418,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph1'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列H2-receptor antagonist中，何者會抑制雄激素受體而產生性無能？",
+   "q": "下列H₂-receptor antagonist中，何者會抑制雄激素受體而產生性無能？",
    "o": [
     "cimetidine",
     "famotidine",
@@ -602,9 +602,9 @@ window.APP_EXAM_PAPERS['pha-110-2-ph1'] = {
    "type": "single",
    "q": "Pegloticase代謝尿酸後，同時會產生何種物質，易導致變性血紅素血症（methemoglobinemia）？",
    "o": [
-    "CO2",
-    "H2O2",
-    "NH3",
+    "CO₂",
+    "H₂O₂",
+    "NH₃",
     "allantoin"
    ],
    "a": 1,
@@ -671,7 +671,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "選擇性5-HT3拮抗劑bemesetron的核心結構，源自下列何者？",
+   "q": "選擇性5-HT₃拮抗劑bemesetron的核心結構，源自下列何者？",
    "o": [
     "cocaine",
     "aspirin",

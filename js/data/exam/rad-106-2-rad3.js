@@ -192,10 +192,10 @@ window.APP_EXAM_PAPERS['rad-106-2-rad3'] = {
    "type": "single",
    "q": "螢光（fluorescence）物質與磷光（phosphorescence）物質之區分為吸收能量後射出光線延遲時間之長短，此時間劃分點為何？",
    "o": [
-    "10-4秒",
-    "10-6秒",
-    "10-8秒",
-    "10-9秒"
+    "10⁻⁴秒",
+    "10⁻⁶秒",
+    "10⁻⁸秒",
+    "10⁻⁹秒"
    ],
    "a": 2,
    "exp": "✅ (C) 放射攝影教材慣以約 10⁻⁸ 秒（10 奈秒）區分快速螢光與持續較久的磷光餘輝。\n❌ (A) 10⁻⁴ 秒為 100 微秒，比題問的分界長一萬倍。\n❌ (B) 10⁻⁶ 秒為 1 微秒，比該分界長一百倍。\n❌ (D) 10⁻⁹ 秒為 1 奈秒，仍短於該分界。\n📚 出處：[《Principles of Radiological Physics》§31.3「Luminescence, Fluorescence and Phosphorescence」](https://dspace.mchs.mw/api/core/bitstreams/9e606d01-c6c2-4c33-9fe9-3fe9/content)"
@@ -490,10 +490,10 @@ window.APP_EXAM_PAPERS['rad-106-2-rad3'] = {
    "type": "single",
    "q": "若梯度振幅（gradient amplitude）為20 mT/m，上升時間（rise time）為0.2 s，則扭轉速率（slew rate）為：",
    "o": [
-    "0.8（mT．s2）/ m",
+    "0.8（mT．s²）/ m",
     "4（mT．s）/ m",
     "100 mT /（m．s）",
-    "500 mT /（m．s2)"
+    "500 mT /（m．s²)"
    ],
    "a": 2,
    "exp": "✅ (C) 梯度切換速率＝梯度振幅變化量÷上升時間＝20÷0.2＝100 mT/(m·s)。\n❌ (A) 單位含時間平方且在分子，無法表示每秒的梯度變化。\n❌ (B) 4 是將 20 乘以 0.2 的結果，算得的是梯度與時間的乘積。\n❌ (D) 500 是將 20 除以上升時間的平方，與切換速率的定義不符。\n📚 出處：MRI 梯度系統的振幅、上升時間與切換速率"
@@ -516,7 +516,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad3'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "磁振造影主磁場B 增加時，下列敘述何者正確？",
+   "q": "磁振造影主磁場B₀增加時，下列敘述何者正確？",
    "o": [
     "在所有其它掃描參數都相同的情況下，訊雜比（SNR）減少",
     "氫原子核平行（spin-up）磁偶矩和反平行（spin-down）磁偶矩的能量差增加",
@@ -754,7 +754,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad3'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "用於後荷式近接治療的192Ir射源種粒，射源長度與直徑大小約為：",
+   "q": "用於後荷式近接治療的¹⁹²Ir射源種粒，射源長度與直徑大小約為：",
    "o": [
     "0.3 mm × 0.5 mm",
     "3 mm × 0.5 mm",
@@ -948,7 +948,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad3'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "放射核種衰變可以Bernoulli process視之，若發生機率 << 1，N （放射核種起始粒子數目）是很大數值，則會呈現下列何種分布？",
+   "q": "放射核種衰變可以Bernoulli process視之，若發生機率 << 1，N₀（放射核種起始粒子數目）是很大數值，則會呈現下列何種分布？",
    "o": [
     "Poisson distribution",
     "Gaussian distribution",

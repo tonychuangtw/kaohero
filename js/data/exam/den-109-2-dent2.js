@@ -123,7 +123,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent2'] = {
    "o": [
     "mast cell degranulation",
     "increased tumor necrosis factor-α",
-    "decreased ratio of CD4+ to CD8+ T lymphocytes",
+    "decreased ratio of CD4⁺ to CD8⁺ T lymphocytes",
     "Langerhans cell rupture"
    ],
    "a": 0,
@@ -656,7 +656,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent2'] = {
    "q": "關於全瓷牙用氧化鋯的敘述，下列何者正確？",
    "o": [
     "四方晶系的氧化鋯在室溫是最穩定相",
-    "添加氧化釔（Y2O3）使單斜晶體（monoclinic）析出造成強化",
+    "添加氧化釔（Y₂O₃）使單斜晶體（monoclinic）析出造成強化",
     "應力會使四方晶系的氧化鋯轉變為單斜晶體（monoclinic）",
     "氧化鋯是全瓷材料中強度最低的"
    ],
@@ -981,7 +981,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent2'] = {
    "q": "關於bleomycin抗癌藥劑的敘述，下列何者錯誤？",
    "o": [
     "屬於鏈黴菌屬（streptomyces）的生成物",
-    "主要作用在細胞週期的G2 -M phase",
+    "主要作用在細胞週期的G₂ -M phase",
     "可能產生低血壓的副作用",
     "不會抑制DNA與蛋白質的形成"
    ],

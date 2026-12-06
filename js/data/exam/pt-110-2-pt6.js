@@ -218,7 +218,7 @@ window.APP_EXAM_PAPERS['pt-110-2-pt6'] = {
    "type": "single",
    "q": "有關運動生理參數的敘述，下列何者正確？",
    "o": [
-    "呼吸交換率（respiratory exchange rate）是VO2/VCO2",
+    "呼吸交換率（respiratory exchange rate）是VO₂/VCO₂",
     "如果周圍組織擷取氧的能力正常，氧脈（oxygen pulse）可代表個案換氣的能力",
     "1個代謝當量（metabolic equivalent unit）代表一個人在日常生活中平均消耗的氧量",
     "耗氧量（oxygen consumption）是指單位時間內身體利用的氧量"
@@ -484,7 +484,7 @@ window.APP_EXAM_PAPERS['pt-110-2-pt6'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "陳先生今年43歲，BMI為22 kg/m2，最近一次量測休息血壓值為135/85 mmHg，LDL為140 mg/dL，空腹血糖110 mg/dL，其他沒有已知的心血管危險因子。關於陳先生執行運動計畫時，下列敘述何者正確？",
+   "q": "陳先生今年43歲，BMI為22 kg/m²，最近一次量測休息血壓值為135/85 mmHg，LDL為140 mg/dL，空腹血糖110 mg/dL，其他沒有已知的心血管危險因子。關於陳先生執行運動計畫時，下列敘述何者正確？",
    "o": [
     "符合運動相對禁忌症，不宜直接開始運動",
     "執行55%HRR（心率儲備量）的運動強度是較安全的",

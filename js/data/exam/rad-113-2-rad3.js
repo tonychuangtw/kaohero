@@ -177,7 +177,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad3'] = {
    "q": "Dose length product（DLP）與computed tomography dose index（CTDI）是目前臨床常使用於估算病人做CT掃描所接受到的輻射劑量，helical CT（or spiral CT）會使用體積（volume）的概念估算輻射劑量，這個物理量是volume CTDI或是CTDIvol。如果helical CT 在z-axis掃描長度是 L，則DLP與CTDIvol 與L的數學關係，下列何者正確？",
    "o": [
     "DLP = CTDIvol + L",
-    "DLP = CTDIvol ｰ L",
+    "DLP = CTDIvol ー L",
     "DLP = CTDIvol × L",
     "DLP = CTDIvol ÷ L"
    ],
@@ -191,8 +191,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad3'] = {
    "q": "一般以增感屏–底片（screen-film）進行診斷用X光機成像時，下列何者為增感屏最常使用的磷光體（phosphor）？",
    "o": [
     "a-Se",
-    "CaWO4",
-    "Gd2O2S:Tb",
+    "CaWO₄",
+    "Gd₂O₂S:Tb",
     "BaFBr:Eu"
    ],
    "a": 2,
@@ -528,7 +528,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad3'] = {
    "o": [
     "最高梯度的強度",
     "扭轉速率（slew rate）",
-    "B1磁場不均勻度",
+    "B₁磁場不均勻度",
     "梯度磁場線性程度"
    ],
    "a": 2,
@@ -1000,7 +1000,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad3'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "使用鉛屏蔽的輻射防護設計下，18F核種的鉛半值層（HVL）的厚度約為多少cm？",
+   "q": "使用鉛屏蔽的輻射防護設計下，¹⁸F核種的鉛半值層（HVL）的厚度約為多少cm？",
    "o": [
     "0.03",
     "0.12",
@@ -1088,7 +1088,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad3'] = {
    "type": "single",
    "q": "PET/CT為目前核子醫學的主要設備儀器，下列敘述何者錯誤？",
    "o": [
-    "電腦斷層（CT）取代傳統68Ge射源做衰減校正",
+    "電腦斷層（CT）取代傳統⁶⁸Ge射源做衰減校正",
     "使用低劑量電腦斷層（CT）做衰減校正，主要是降低管電流（mAs）或管電壓（kVp）",
     "電腦斷層（CT）管電流（mAs）越低，組織的衰減係數值也越低，輻射劑量也降低",
     "PET/CT掃描時，一般是從電腦斷層（CT）開始掃描完成後，再進行PET掃描"
@@ -1128,7 +1128,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad3'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "針對以下的偵檢器閃爍晶體NaI、LSO、BGO、GSO，其密度（g/cm3）大小排列順序為何？",
+   "q": "針對以下的偵檢器閃爍晶體NaI、LSO、BGO、GSO，其密度（g/cm³）大小排列順序為何？",
    "o": [
     "NaI＞LSO＞GSO＞BGO",
     "GSO＞BGO＞NaI＞LSO",

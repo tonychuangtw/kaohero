@@ -160,7 +160,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt3'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "70 歲之慢性阻塞性肺病病患，出院前給予氧濃度為 40％ 下，動脈血氧分析結果為酸鹼值（pH）：7.344，動脈二氧化碳分壓（PaCO2）：56 毫米汞柱，動脈氧氣分壓（PaO2）： 60毫米汞柱。經醫師建議居家使用氧氣治療，下列何者正確？①需使用可提供流量為 1～10 L/min之機種 ②適合使用輕便攜帶型之液態氧，為給氣來源 ③建議氧氣濃縮機具備有多重電源供應系統 ④需另備小量氧氣鋼瓶，以備病人需轉送時使用",
+   "q": "70 歲之慢性阻塞性肺病病患，出院前給予氧濃度為 40％ 下，動脈血氧分析結果為酸鹼值（pH）：7.344，動脈二氧化碳分壓（PaCO₂）：56 毫米汞柱，動脈氧氣分壓（PaO₂）： 60毫米汞柱。經醫師建議居家使用氧氣治療，下列何者正確？①需使用可提供流量為 1～10 L/min之機種 ②適合使用輕便攜帶型之液態氧，為給氣來源 ③建議氧氣濃縮機具備有多重電源供應系統 ④需另備小量氧氣鋼瓶，以備病人需轉送時使用",
    "o": [
     "僅①③④",
     "僅②③④",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt3'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "一位 COPD 病人，使用 venturi mask FiO2：28％，O2 flow：6 L/min，若使用鋼瓶為 H 型，其tank factors 為 3.14 L/psi，鋼瓶壓力為 2100 psig，試算此鋼瓶約可使用幾分鐘？",
+   "q": "一位 COPD 病人，使用 venturi mask FiO₂：28％，O₂ flow：6 L/min，若使用鋼瓶為 H 型，其tank factors 為 3.14 L/psi，鋼瓶壓力為 2100 psig，試算此鋼瓶約可使用幾分鐘？",
    "o": [
     "900 分鐘",
     "1100 分鐘",
@@ -216,7 +216,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt3'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "二氧化碳（CO2）在何種條件下，固態／液態／氣態同時存在？",
+   "q": "二氧化碳（CO₂）在何種條件下，固態／液態／氣態同時存在？",
    "o": [
     "-56.6℃ 及 60.4 psig",
     "31.1℃ 及 60.4 psig",
@@ -275,8 +275,8 @@ window.APP_EXAM_PAPERS['rt-102-2-rt3'] = {
    "q": "關於血液氣體分析儀器的敘述，何者錯誤？",
    "o": [
     "pH 的測定是應用 Nernst equation",
-    "PCO2 electrode 又稱 Stowe-Severinghaus electrode",
-    "PCO2 的測定是決定於電極中 HCO3- solution 中 pH 值的變化",
+    "PCO₂ electrode 又稱 Stowe-Severinghaus electrode",
+    "PCO₂ 的測定是決定於電極中 HCO₃⁻ solution 中 pH 值的變化",
     "pH electrode 又稱 Clark electrode"
    ],
    "a": 3,
@@ -286,7 +286,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt3'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "正常人在呼吸 room air 時，抽動脈血做氣體分析，但抽血針筒（syringe）內有明顯大氣泡（airbubble），對結果有何影響？①PCO2偏高 ②PCO2偏低 ③PO2偏高 ④PO2偏低",
+   "q": "正常人在呼吸 room air 時，抽動脈血做氣體分析，但抽血針筒（syringe）內有明顯大氣泡（airbubble），對結果有何影響？①PCO₂偏高 ②PCO₂偏低 ③PO₂偏高 ④PO₂偏低",
    "o": [
     "僅①③",
     "僅①④",
@@ -317,9 +317,9 @@ window.APP_EXAM_PAPERS['rt-102-2-rt3'] = {
    "q": "下列有關血液氣體分析檢查 pH 電極的敘述，何者錯誤？",
    "o": [
     "pH 電極又通稱 Sanz 電極（Sanz electrode）",
-    "pH 電極偵測半電池（measurement half-cell），具有特殊玻璃膜（glass membrane）可讓氫離子（H+）自由穿透。偵測電極（measuring electrode）的材質是氯化亞汞（Hg/Hg2Cl2[calomel]），浸泡在 pH 為 7.00 的飽和 KCl 溶液中。另一個半電池是參考半電池（referencehalf-cell），由銀－氯化銀電極（Ag/AgCl）組成，浸泡在磷酸鹽緩衝液（phosphate buffersolution）中",
-    "pH 電極根據能斯特方程式（Nernst equation），當 H+ 離子通過玻璃膜時會產生電壓，依照電壓的改變而測得溶液的 pH 值",
-    "pH 電極可因電極損耗或破裂、蛋白質沉澱，而影響 H+ 離子透過玻璃膜造成干擾，並會造成數據的誤差"
+    "pH 電極偵測半電池（measurement half-cell），具有特殊玻璃膜（glass membrane）可讓氫離子（H⁺）自由穿透。偵測電極（measuring electrode）的材質是氯化亞汞（Hg/Hg₂Cl₂ [calomel]），浸泡在 pH 為 7.00 的飽和 KCl 溶液中。另一個半電池是參考半電池（referencehalf-cell），由銀－氯化銀電極（Ag/AgCl）組成，浸泡在磷酸鹽緩衝液（phosphate buffersolution）中",
+    "pH 電極根據能斯特方程式（Nernst equation），當 H⁺ 離子通過玻璃膜時會產生電壓，依照電壓的改變而測得溶液的 pH 值",
+    "pH 電極可因電極損耗或破裂、蛋白質沉澱，而影響 H⁺ 離子透過玻璃膜造成干擾，並會造成數據的誤差"
    ],
    "a": 1
   },
@@ -331,7 +331,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt3'] = {
    "o": [
     "血氧計（oximeter）是用來測量動脈、靜脈、混合靜脈，或組織的血氧分壓的裝置",
     "常用的血氧計有三種：CO-血氧計（CO-oximeter），脈衝式血氧計（pulse oximeter）和經皮血液氣體測定儀（transcutaneous blood gas monitoring）",
-    "以全血為檢體時，脈衝式血氧機可以同時測定各種不同的血紅素氣體分壓，包括：氧合血紅素（HbO2）、一氧化碳血紅素（HbCO）、變性血紅素（metHb）等",
+    "以全血為檢體時，脈衝式血氧機可以同時測定各種不同的血紅素氣體分壓，包括：氧合血紅素（HbO₂）、一氧化碳血紅素（HbCO）、變性血紅素（metHb）等",
     "血氧計的運作是以光譜分析法（spectrophotometry），偵測物質對光譜的相對傳送和吸收有所不同的原理"
    ],
    "a": 3,
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt3'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列對於絕對濕度（absolute humidity）的敘述，何者正確？①指某氣體在已知體積下的實際含水量 ②單位為每立方公尺的水公克重量（g/m3） ③飽和氣體在溫度 37℃時，絕對濕度為30.4 mg/L ④絕對濕度受溫度與壓力的影響",
+   "q": "下列對於絕對濕度（absolute humidity）的敘述，何者正確？①指某氣體在已知體積下的實際含水量 ②單位為每立方公尺的水公克重量（g/m³） ③飽和氣體在溫度 37℃時，絕對濕度為30.4 mg/L ④絕對濕度受溫度與壓力的影響",
    "o": [
     "僅②③④",
     "僅③④",
@@ -675,7 +675,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt3'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "吐氣末二氧化碳分壓偵測圖（capnography）中，持續出現極低之 CO2 濃度最可能之原因為何？",
+   "q": "吐氣末二氧化碳分壓偵測圖（capnography）中，持續出現極低之 CO₂ 濃度最可能之原因為何？",
    "o": [
     "esophageal intubation",
     "hyperventilation",
@@ -689,12 +689,12 @@ window.APP_EXAM_PAPERS['rt-102-2-rt3'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "血液氣體分析儀中 PCO2 分析主要是直接測量下列何項？",
+   "q": "血液氣體分析儀中 PCO₂ 分析主要是直接測量下列何項？",
    "o": [
-    "PCO2",
-    "[OH-]",
-    "[HCO3-]",
-    "[H+]"
+    "PCO₂",
+    "[OH⁻]",
+    "[HCO₃⁻]",
+    "[H⁺]"
    ],
    "a": 3,
    "exp": "✅ (D) CO₂ 穿過選擇性膜後，使內部緩衝液的氫離子活度改變。玻璃電極實際感測 pH，再由校正關係換算 PCO₂。\n❌ (A) PCO₂ 是儀器換算後報告的結果。\n❌ (B) 此電極沒有直接量測氫氧根離子的感測元件。\n❌ (C) 碳酸氫根參與緩衝反應，電極直接感測的量仍是氫離子活度。\n📚 出處：Severinghaus 二氧化碳電極的緩衝液與 pH 轉換原理"
@@ -765,7 +765,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt3'] = {
     "肺活量（VC）",
     "尖峰吐氣流量（PEFR）",
     "全肺量（TLC）",
-    "第一秒用力吐氣容積（FEV1）"
+    "第一秒用力吐氣容積（FEV₁）"
    ],
    "a": 2,
    "exp": "✅ (C) 全肺量 TLC＝肺活量＋殘氣量。最大吐氣後仍留在肺內的氣體未經肺量計，所以單純肺量測定無法取得 TLC。\n❌ (A) 最大吸氣與最大吐氣間可移動的氣量就是肺活量。\n❌ (B) 用力吐氣時的最大瞬間流量可由流量－容積曲線取得。\n❌ (D) 從用力吐氣開始算起，第一秒累積的吐出量就是 FEV₁。\n📚 出處：肺量測定可測項目與殘氣量的限制"
@@ -847,7 +847,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt3'] = {
     "PR-1 及 PR-2 呼吸器是屬於電力動能（electrically powered）的 intermittent positive pressurebreathing（IPPB）機器",
     "PR-1 及 PR-2 呼吸器是屬於流量循環型（flow cycled）和壓力限制型（pressure limited）",
     "PR-1 及 PR-2 呼吸器可以設定時間循環（time cycled），當成控制型短期的呼吸器使用",
-    "PR-1 及 PR-2 呼吸器可以提供100％及混合氣體濃度的 FiO2"
+    "PR-1 及 PR-2 呼吸器可以提供100％及混合氣體濃度的 FiO₂"
    ],
    "a": 0,
    "exp": "✅ (A) PR-1 與 PR-2 以壓縮氣體驅動 Bennett 閥並供氣，把動力來源寫成電力是錯的。\n❌ (B) 這兩型可限制吸氣壓，吸氣流量下降至終止值時轉入吐氣。\n❌ (C) 利用計時控制可讓機器自動進行呼吸週期，供短期控制通氣使用。\n❌ (D) 使用氧氣源時，可選擇純氧供氣或捲入空氣後輸送混合氣。\n📚 出處：Bennett PR 系列間歇正壓呼吸器的氣動閥、循環與混氣"

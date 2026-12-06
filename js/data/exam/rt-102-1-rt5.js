@@ -49,10 +49,10 @@ window.APP_EXAM_PAPERS['rt-102-1-rt5'] = {
    "type": "single",
    "q": "有關急性呼吸窘迫症候群（acute respiratory distress syndrome），預防呼吸壓力高於upper inflection point（UIP）會導致肺部過度擴張（overdistension），呼吸器設定之建議為何？",
    "o": [
-    "潮氣容積 < 10 mL/kg、平均呼吸道壓力（mean airway pressure）< 40 cm H2O",
-    "潮氣容積 < 10 mL/kg、平均呼吸道壓力（mean airway pressure）< 35 cm H2O",
-    "潮氣容積 < 15 mL/kg、平均呼吸道壓力（mean airway pressure）< 40 cm H2O",
-    "潮氣容積 < 15 mL/kg、平均呼吸道壓力（mean airway pressure）< 35 cm H2O"
+    "潮氣容積 < 10 mL/kg、平均呼吸道壓力（mean airway pressure）< 40 cm H₂O",
+    "潮氣容積 < 10 mL/kg、平均呼吸道壓力（mean airway pressure）< 35 cm H₂O",
+    "潮氣容積 < 15 mL/kg、平均呼吸道壓力（mean airway pressure）< 40 cm H₂O",
+    "潮氣容積 < 15 mL/kg、平均呼吸道壓力（mean airway pressure）< 35 cm H₂O"
    ],
    "a": 1
   },
@@ -233,7 +233,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt5'] = {
     "研究顯示吸入型類固醇在輕度 COPD 較有好處",
     "吸入型類固醇可能增加肺炎的發生",
     "有氣喘成分的 COPD 可能較有效果",
-    "吸入型類固醇不會改變 FEV1 decline 之速度"
+    "吸入型類固醇不會改變 FEV₁ decline 之速度"
    ],
    "a": 0
   },
@@ -241,7 +241,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt5'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列判讀何者正確？test Actual Predicted %predictedFVC 3.9L 4.8L 81%FEV1 3.1L 4.1L 76%FEV1／FVC 79% 70%",
+   "q": "下列判讀何者正確？test Actual Predicted %predictedFVC 3.9L 4.8L 81%FEV₁ 3.1L 4.1L 76%FEV₁／FVC 79% 70%",
    "o": [
     "Mild diffusion defect",
     "在正常範圍之內",
@@ -295,10 +295,10 @@ window.APP_EXAM_PAPERS['rt-102-1-rt5'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "65歲女性病患（體重60公斤）因尿路感染導致敗血性休克（septic shock），目前已接受廣效型抗生素與1500毫升生理食鹽水輸液治療，血壓為74/43（收縮壓/舒張壓）mm Hg，中心靜脈壓（central venous pressure）為12 cm H2O，前4小時尿量為72毫升，下列何者是治療的最優先步驟？",
+   "q": "65歲女性病患（體重60公斤）因尿路感染導致敗血性休克（septic shock），目前已接受廣效型抗生素與1500毫升生理食鹽水輸液治療，血壓為74/43（收縮壓/舒張壓）mm Hg，中心靜脈壓（central venous pressure）為12 cm H₂O，前4小時尿量為72毫升，下列何者是治療的最優先步驟？",
    "o": [
     "給與高劑量的升壓劑如norepinephrine，以提升平均動脈壓至高於65 mm Hg",
-    "給與利尿劑，以維持中心靜脈壓於8～10 cm H2O",
+    "給與利尿劑，以維持中心靜脈壓於8～10 cm H₂O",
     "給與抗黴菌的藥物",
     "給與鎮定劑"
    ],
@@ -309,7 +309,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt5'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "一位因炮竹爆炸產生70%燙傷及呼吸道灼傷的病人，病情於短時間內發展成多重器官衰竭，因而於加護病房接受呼吸器及大量的輸液治療，然而病人的peak airway pressure卻越來越高到60 cmH2O，下列何者處置是不恰當的？",
+   "q": "一位因炮竹爆炸產生70%燙傷及呼吸道灼傷的病人，病情於短時間內發展成多重器官衰竭，因而於加護病房接受呼吸器及大量的輸液治療，然而病人的peak airway pressure卻越來越高到60 cmH₂O，下列何者處置是不恰當的？",
    "o": [
     "應立刻量測評估病人的peak-to-plateau airway pressure",
     "可以試著以支氣管擴張劑做吸入治療",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt5'] = {
     "使用吸入性一氧化氮（inhaled nitric oxide）",
     "增加 PEEP",
     "讓病人採取俯臥姿接受呼吸器輔助",
-    "持續使用高濃度氧氣（FiO2 > 80%）"
+    "持續使用高濃度氧氣（FiO₂ > 80%）"
    ],
    "a": 3,
    "exp": "✅ (D) 嚴重低血氧時可先給高濃度氧，但持續使用 FiO₂＞0.80 會增加氧毒性與吸收性肺不張風險，應依氧合反應下調。\n❌ (A) 吸入性一氧化氮可短暫改善通氣肺區的灌流，作為特定病例的救援措施。\n❌ (B) 適當提高 PEEP 可維持肺泡開放、減少分流。\n❌ (C) 俯臥可改善背側肺區通氣，減輕通氣灌流失衡。\n📚 出處：低血氧性呼吸衰竭的肺泡招募、俯臥通氣與氧毒性"
@@ -408,7 +408,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt5'] = {
    "type": "single",
    "q": "用來評估 sepsis organ failure 的 sequential organ failure assessment score（SOFA score），下列何者不在score 選項裡面？",
    "o": [
-    "PaO2/FiO2",
+    "PaO₂/FiO₂",
     "hemoglobin",
     "platelet",
     "blood pressure"
@@ -590,7 +590,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt5'] = {
    "type": "single",
    "q": "陳先生因車禍產生右側氣血胸，經緊急手術後轉至加護病房，下列敘述何者最不適當？",
    "o": [
-    "為了維持胸管引流筒 5 cm H2O 的負壓，可以將 one-bottle chest drainage system 的出口端，接到牆上的中央 suction system 上並將壓力閥設定在 5 cm H2O",
+    "為了維持胸管引流筒 5 cm H₂O 的負壓，可以將 one-bottle chest drainage system 的出口端，接到牆上的中央 suction system 上並將壓力閥設定在 5 cm H₂O",
     "使用 3-bottle chest drainage system 時，接在胸管的第一個 bottle 主要是用來引流肋膜液或血水的",
     "使用 3-bottle chest drainage system 時，從第一個 bottle來的管子接到中間 bottle 時，一般以2 cm高的水封住其入口",
     "如果每天引流出來的液體少於 150 mL，而且已經沒有 air leak 時，則可以考慮拔管"
@@ -619,9 +619,9 @@ window.APP_EXAM_PAPERS['rt-102-1-rt5'] = {
    "q": "有關體外膜性氧合機（ECMO）之敘述，下列何者正確？",
    "o": [
     "敗血症患者因有出血傾向，不應使用ECMO",
-    "嚴重敗血症患者雖已使用activated protein C ，仍可使用ECMO",
+    "嚴重敗血症患者雖已使用activated protein C，仍可使用ECMO",
     "ECMO已經證實，可改善ARDS患者之存活率",
-    "使用ECMO患者呼吸器之設定，需使用高FiO2"
+    "使用ECMO患者呼吸器之設定，需使用高FiO₂"
    ],
    "a": 1
   },
@@ -660,7 +660,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt5'] = {
    "o": [
     "頻率 300 cycles/min",
     "bias flow 30 L/min",
-    "振幅（△P）8～9 cm H2O",
+    "振幅（△P）8～9 cm H₂O",
     "吸氣時間百分比 33%"
    ],
    "a": 2,
@@ -686,8 +686,8 @@ window.APP_EXAM_PAPERS['rt-102-1-rt5'] = {
    "type": "single",
    "q": "成人使用3100B高頻率振盪通氣（high frequency oscillation ventilation），須依照下列何者評估平均氣道壓力設定之適當性？",
    "o": [
-    "呼吸次數及 PaCO2",
-    "PaCO2 及胸壁起伏",
+    "呼吸次數及 PaCO₂",
+    "PaCO₂ 及胸壁起伏",
     "pH 及吸氣時間之設定",
     "氧合（oxygenation）及胸部 CXR"
    ],
@@ -712,7 +712,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt5'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "肺泡氧氣分壓（PAO2）比大氣氧氣分壓低的主要原因為：",
+   "q": "肺泡氧氣分壓（PAO₂）比大氣氧氣分壓低的主要原因為：",
    "o": [
     "肺泡二氧化碳分壓較高",
     "氧氣在氣道分歧處碰撞沉積",
@@ -726,7 +726,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt5'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "在 surviving sepsis campaign 指引手册中，治療敗血症引起的肺損傷及 ARDS 所使用的呼吸器設定，吸氣末 plateau pressure 應以多少 cm H2O為上限？",
+   "q": "在 surviving sepsis campaign 指引手册中，治療敗血症引起的肺損傷及 ARDS 所使用的呼吸器設定，吸氣末 plateau pressure 應以多少 cm H₂O為上限？",
    "o": [
     "40",
     "35",
@@ -769,12 +769,12 @@ window.APP_EXAM_PAPERS['rt-102-1-rt5'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "一位70歲男性身高168 cm，體重70 kg，在加護病房插管使用呼吸器，呼吸器設定模式：CMV，FiO2：40%，VT：700 mL，f：12 bpm，PEEP：5 cm H2O，動脈血氧分析pH：7.4，PaCO2：40 mm Hg，PaO2：50 mm Hg，HCO3-：24 mEq/L，BE：+1 mEq/L，下列敘述何者錯誤？",
+   "q": "一位70歲男性身高168 cm，體重70 kg，在加護病房插管使用呼吸器，呼吸器設定模式：CMV，FiO₂：40%，VT：700 mL，f：12 bpm，PEEP：5 cm H₂O，動脈血氧分析pH：7.4，PaCO₂：40 mm Hg，PaO₂：50 mm Hg，HCO₃⁻：24 mEq/L，BE：+1 mEq/L，下列敘述何者錯誤？",
    "o": [
-    "若要使氧氣濃度可上升到60 mm Hg，可將 FiO2 提高到48%",
-    "PaO2 ／PAO2= 0.21",
+    "若要使氧氣濃度可上升到60 mm Hg，可將 FiO₂ 提高到48%",
+    "PaO₂ ／PAO₂= 0.21",
     "計算該病患的 predicted body weight = (168-80)×0.7 = 61.6 kg",
-    "以年齡推估該病患於 room air 之 PaO2 正常值約為77 mm Hg"
+    "以年齡推估該病患於 room air 之 PaO₂ 正常值約為77 mm Hg"
    ],
    "a": 2,
    "exp": "✅ (C) 男性預測體重＝50＋0.91×（身高 cm－152.4）。代入 168 cm 得 64.2 kg，題列 61.6 kg 並非此公式的結果。\n❌ (A) 假設氧合效率不變，所需 FiO₂ 粗估為 0.40×60÷50＝0.48。\n❌ (B) 以海平面、R＝0.8 估算，PAO₂≈0.40×(760－47)－40÷0.8＝235，故 50÷235≈0.21。\n❌ (D) 以室內空氣下的年齡簡估式 100－年齡÷3 計算，70 歲約為 77 mmHg。\n📚 出處：ARDSNet 預測體重、肺泡氣體方程式與年齡校正氧分壓"
@@ -853,7 +853,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt5'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "一病患的呼吸器設定及其測量數值如下：SIMV rate：20/min；PCV mode，PIP：36 cmH2O，PEEP：12 cmH2O，TI：1.5 sec，FiO2：0.55；inhaled tidal volume：528 mL，exhaled tidalvolume：480 mL；auto-PEEP：16 cmH2O。病患之static compliance為多少mL/cmH2O？",
+   "q": "一病患的呼吸器設定及其測量數值如下：SIMV rate：20/min；PCV mode，PIP：36 cmH₂O，PEEP：12 cmH₂O，TI：1.5 sec，FiO₂：0.55；inhaled tidal volume：528 mL，exhaled tidalvolume：480 mL；auto-PEEP：16 cmH₂O。病患之static compliance為多少mL/cmH₂O？",
    "o": [
     "22",
     "20",
@@ -1086,7 +1086,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "69歲COPD病人呼吸衰竭至急診，表示不插氣管內管，其ABG room air如下：pH:7.25、PaCO2:66 mm Hg、PaO2:50 mm Hg：此時如何處置病人最適宜？",
+   "q": "69歲COPD病人呼吸衰竭至急診，表示不插氣管內管，其ABG room air如下：pH:7.25、PaCO₂:66 mm Hg、PaO₂:50 mm Hg：此時如何處置病人最適宜？",
    "o": [
     "Nasal cannula 6L/min",
     "Non-rebreathing mask 10L/min",
@@ -1100,7 +1100,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "承上題，NIPPV在spontaneous mode時IPAP 8 cm H2O, EPAP 4 cm H2O, 其 ABG 如下：pH:7.29、PaCO2:58 mm Hg、PaO2:52 mm Hg、HCO3-:30 mEq/L，呼吸治療師如何處置才能改變CO2 level：",
+   "q": "承上題，NIPPV在spontaneous mode時IPAP 8 cm H₂O, EPAP 4 cm H₂O, 其 ABG 如下：pH:7.29、PaCO₂:58 mm Hg、PaO₂:52 mm Hg、HCO₃⁻:30 mEq/L，呼吸治療師如何處置才能改變CO₂ level：",
    "o": [
     "增加設定的呼吸rate",
     "增加VT setting",

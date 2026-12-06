@@ -692,7 +692,7 @@ window.APP_EXAM_PAPERS['den-110-2-dent5'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "使用含有Al2(SO4)3或Fe2(SO4)3的排齦線進行排齦，可能會影響那一種印模材的精確度？",
+   "q": "使用含有Al₂(SO₄)₃或Fe₂(SO₄)₃的排齦線進行排齦，可能會影響那一種印模材的精確度？",
    "o": [
     "多硫聚合物（polysulfide）",
     "加成性矽膠（addition silicone）",

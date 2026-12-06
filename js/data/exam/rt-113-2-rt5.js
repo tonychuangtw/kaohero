@@ -33,11 +33,11 @@ window.APP_EXAM_PAPERS['rt-113-2-rt5'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "75歲男性，身高170公分，體重90公斤，因肺炎併發急性呼吸窘迫症候群。住院時，呼吸器的設定如下：吸入氧氣的濃度（FiO2）60%，潮氣容積（tidal volume）600毫升，吐氣末正壓（PEEP）12公分水柱。兩個小時之後，患者呼吸速率為每分鐘28次，血氧飽和度（SpO2）為87%。呼吸器顯示：尖峰吸氣壓力（PIP）為28公分水柱，氣道高原壓力（Pplat）為24公分水柱。下列處置何者最不適當？",
+   "q": "75歲男性，身高170公分，體重90公斤，因肺炎併發急性呼吸窘迫症候群。住院時，呼吸器的設定如下：吸入氧氣的濃度（FiO₂）60%，潮氣容積（tidal volume）600毫升，吐氣末正壓（PEEP）12公分水柱。兩個小時之後，患者呼吸速率為每分鐘28次，血氧飽和度（SpO₂）為87%。呼吸器顯示：尖峰吸氣壓力（PIP）為28公分水柱，氣道高原壓力（Pplat）為24公分水柱。下列處置何者最不適當？",
    "o": [
     "調降tidal volume",
     "調降PEEP",
-    "調高FiO2",
+    "調高FiO₂",
     "建議醫師給患者加一點鎮靜劑"
    ],
    "a": 1,
@@ -93,7 +93,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt5'] = {
     "靜脈-動脈型體外膜性氧合機（VA-ECMO）",
     "靜脈-靜脈型體外膜性氧合機（VV-ECMO）",
     "同時裝置靜脈-動脈型（VA-ECMO）和靜脈-靜脈型體外膜性氧合機（VV-ECMO）",
-    "體外膜性二氧化碳移除機（extracorporeal carbon dioxide removal, ECCO2R）"
+    "體外膜性二氧化碳移除機（extracorporeal carbon dioxide removal, ECCO₂R）"
    ],
    "a": 0,
    "exp": "✅ (A) FiO₂ 已達 1.0，PaO₂ 仍僅 55 mmHg，又需高劑量升壓劑。VA-ECMO 將氧合血送回體動脈，可同時支持氣體交換與全身灌流。\n❌ (B) VV-ECMO 將血送回靜脈，全身灌流仍依賴病人的心輸出量。\n❌ (C) VA-ECMO 已能提供兩種支持，題中沒有同時裝設兩套迴路的依據。\n❌ (D) ECCO₂R 主要移除 CO₂，無法提供本例所需的循環支持及充分氧合。\n📚 出處：體外生命支持之 VA-ECMO、VV-ECMO 與 ECCO₂R 功能",
@@ -146,10 +146,10 @@ window.APP_EXAM_PAPERS['rt-113-2-rt5'] = {
    "type": "single",
    "q": "有關2012年急性呼吸窘迫症候群柏林定義（Berlin definition）的敘述，下列何者正確？",
    "o": [
-    "在PEEP≧5 cm H2O 之情況下，P/F ratio（PaO2/ FiO2比值）≦300",
-    "未使用PEEP前之P/F ratio（PaO2/ FiO2比值）≦300",
-    "P/F ratio（PaO2/ FiO2比值）≦200 稱為急性肺損傷（acute lung injury, ALI）",
-    "PEEP≧5 cm H2O，PaO2/FiO2（PaO2/ FiO2比值）≦200，定義為重度ARDS"
+    "在PEEP≧5 cm H₂O 之情況下，P/F ratio（PaO₂/ FiO₂比值）≦300",
+    "未使用PEEP前之P/F ratio（PaO₂/ FiO₂比值）≦300",
+    "P/F ratio（PaO₂/ FiO₂比值）≦200 稱為急性肺損傷（acute lung injury, ALI）",
+    "PEEP≧5 cm H₂O，PaO₂/FiO₂（PaO₂/ FiO₂比值）≦200，定義為重度ARDS"
    ],
    "a": 0,
    "exp": "✅ (A) 柏林定義以至少 5 cmH₂O 的呼氣末正壓評估氧合，PaO₂/FiO₂ ≤300 mmHg 即符合氧合異常條件，診斷還須符合時序、影像與肺水腫來源等條件。\n❌ (B) 未施加規定的正壓，無法直接依柏林定義分級。\n❌ (C) 柏林定義將 ARDS 分為輕、中、重度，已取消 ALI 的獨立分類。\n❌ (D) 100＜PaO₂/FiO₂≤200 為中度，≤100 才屬重度。\n📚 出處：2012 年 ARDS 柏林定義之氧合條件與嚴重度分級"
@@ -245,7 +245,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt5'] = {
    "q": "提高吐氣末正壓對心臟功能影響的敘述，下列何者正確？",
    "o": [
     "增加靜脈血的回流量",
-    "吐氣末期正壓＞15 cm H2O時對右心室的後負荷沒有影響",
+    "吐氣末期正壓＞15 cm H₂O時對右心室的後負荷沒有影響",
     "對有心房缺損的病人，不會增加分流",
     "減少心輸出量"
    ],
@@ -312,7 +312,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt5'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "COPD病人出院前抽了動脈血氣體分析如下：FiO2：room air，pH：7.45，PaO2：155 mm Hg，PaCO2：35 mmHg，HCO3-：24 mEq/ L。下列何者處置最合適？",
+   "q": "COPD病人出院前抽了動脈血氣體分析如下：FiO₂：room air，pH：7.45，PaO₂：155 mm Hg，PaCO₂：35 mmHg，HCO₃⁻：24 mEq/ L。下列何者處置最合適？",
    "o": [
     "資料有誤，應該重新執行動脈血氣體分析",
     "病人有過度換氣",
@@ -382,7 +382,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt5'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列何種疾病，FEV1/FVC ratio不會小於70%？",
+   "q": "下列何種疾病，FEV₁/FVC ratio不會小於70%？",
    "o": [
     "氣喘",
     "肺氣腫",
@@ -426,7 +426,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt5'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "58 歲30年老菸槍，已戒菸 5 年，戒菸後活動性喘有改善，最近一年住院3次，痰液明顯增加，FEV1＝45%predicted value，使用氣管擴張劑FEV1改善 6%，FEV1/FVC＝52%，下列那些處置是適當？①只給予吸入性抗乙醯膽鹼治療喘 ②應改給予吸入性類固醇＋吸入性β2 agonists＋吸入性抗乙醯膽鹼 ③急性發作時，須給予抗生素合併肺復原 ④病人呼吸困難增加，應給予負壓治療",
+   "q": "58 歲30年老菸槍，已戒菸 5 年，戒菸後活動性喘有改善，最近一年住院3次，痰液明顯增加，FEV₁＝45%predicted value，使用氣管擴張劑FEV₁改善 6%，FEV₁/FVC＝52%，下列那些處置是適當？①只給予吸入性抗乙醯膽鹼治療喘 ②應改給予吸入性類固醇＋吸入性β₂ agonists＋吸入性抗乙醯膽鹼 ③急性發作時，須給予抗生素合併肺復原 ④病人呼吸困難增加，應給予負壓治療",
    "o": [
     "①②",
     "①④",
@@ -471,7 +471,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt5'] = {
     "年紀大於70歲、有抽菸、氣喘、慢性阻塞性肺病病史者易產生手術後肺病",
     "心臟病、肥胖症、營養不良者易產生手術後肺病",
     "手術前營養不良者給予全靜脈營養（TPN）比消化道營養優，有助於手術後肺病復原",
-    "慢性阻塞性肺病病人術前的FEV1偏低，RV偏高，DLCO偏低會增加手術後肺病風險"
+    "慢性阻塞性肺病病人術前的FEV₁偏低，RV偏高，DLCO偏低會增加手術後肺病風險"
    ],
    "a": 2,
    "exp": "✅ (C) 腸胃道可使用時，通常優先經口或腸道補充營養。全靜脈營養另有導管感染與代謝併發症，不能概稱較有利於肺部復原。\n❌ (A) 高齡、吸菸與既有氣道疾病會減少手術及麻醉時的呼吸儲備。\n❌ (B) 心臟病、肥胖相關低通氣及營養不良都可能增加術後呼吸照護風險。\n❌ (D) FEV₁ 低、殘氣量高及 DLCO 低，分別提示氣流阻塞、氣體滯留及擴散能力受損。\n📚 出處：圍手術期營養途徑選擇與術後肺部併發症風險評估"
@@ -622,7 +622,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt5'] = {
    "o": [
     "腸穿孔或膽管滲漏可解釋這些症狀",
     "併發敗血症",
-    "應立即測量乳酸及ScvO2",
+    "應立即測量乳酸及ScvO₂",
     "dopamine有助於避免急性腎衰竭"
    ],
    "a": 3
@@ -645,7 +645,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "50歲男性因肺炎導致敗血性休克，接受侵入性呼吸器治療，在FiO2 0.6供給下，動脈血PaO2 72 mm Hg，其sequential organ failure assessment（SOFA）score在呼吸項目的分數為何？",
+   "q": "50歲男性因肺炎導致敗血性休克，接受侵入性呼吸器治療，在FiO₂ 0.6供給下，動脈血PaO₂ 72 mm Hg，其sequential organ failure assessment（SOFA）score在呼吸項目的分數為何？",
    "o": [
     "1",
     "2",
@@ -728,10 +728,10 @@ window.APP_EXAM_PAPERS['rt-113-2-rt5'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "新生兒加護病房內有一位26週的早產兒插管治療，FiO2需要60%才能維持右上肢SpO2：88%，下列處理何者正確？",
+   "q": "新生兒加護病房內有一位26週的早產兒插管治療，FiO₂需要60%才能維持右上肢SpO₂：88%，下列處理何者正確？",
    "o": [
-    "早產兒使用高濃度氧氣治療不會有任何併發症，要趕快將FiO2再往上調使早產兒SpO2達到98～100%",
-    "X光顯示air bronchogram，氣管內管位置適當，因為需要的FiO2仍高，可以考慮由氣管內管給予表面張力素",
+    "早產兒使用高濃度氧氣治療不會有任何併發症，要趕快將FiO₂再往上調使早產兒SpO₂達到98～100%",
+    "X光顯示air bronchogram，氣管內管位置適當，因為需要的FiO₂仍高，可以考慮由氣管內管給予表面張力素",
     "如果給予表面張力素6小時以上仍有嚴重RDS症狀，不可以再給一劑表面張力素",
     "給予完表面張力素，就不用再時常調整呼吸器的設定，因為肺部狀況不會再有很大的變化"
    ],
@@ -746,7 +746,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt5'] = {
    "o": [
     "過了1小時，追蹤肺部X光及臨床狀況顯現改善，要考慮調降呼吸器設定，以避免肺部過度擴張產生氣胸或間質性肺氣腫（pulmonary interstitial emphysema, PIE）等狀況",
     "使用過surfactant的早產兒要注意在呼吸過程急遽改善的過程中可能併發肺出血",
-    "對早產兒的呼吸器設定，如果狀況沒有改善，最好優先提高PIP（peak inspiratory pressure），大於30cm H2O也不會發生任何併發症",
+    "對早產兒的呼吸器設定，如果狀況沒有改善，最好優先提高PIP（peak inspiratory pressure），大於30cm H₂O也不會發生任何併發症",
     "早產兒的呼吸器治療，可能併發肺部氣漏現象（air leak syndrome）、早產兒視網膜病變、早產兒慢性肺疾病"
    ],
    "a": 2,
@@ -879,7 +879,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt5'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "58歲特發性肺纖維化（idiopathic pulmonary fibrosis）病人，已列入肺移植等待名單，因急性惡化導致ARDS，合併嚴重低血氧而置入葉克膜（V-V mode ECMO）維生。你值夜班時因為以下的數據被呼叫，ABG：pH7.18，PaO2 78，PaCO2 65，HCO3-48，而呼吸器設定為PCV 20，Ti 0.9 sec，RR 28，PEEP 12；床邊檢視呼吸器數據如下：peak pressure 34 cm H2O，tidal volume 6 mL/kg，RR 28，MV 10.1 L/min；I/E ratio1：1.2，flow time curve顯示吸氣flow在0.75秒左右已歸零；葉克膜（ECMO）設定為流速2500轉，氧氣100%，gas flow 3.5 L/min，cardiac index 顯示為3.4 L/min/m2。下列何種處置最為適當？",
+   "q": "58歲特發性肺纖維化（idiopathic pulmonary fibrosis）病人，已列入肺移植等待名單，因急性惡化導致ARDS，合併嚴重低血氧而置入葉克膜（V-V mode ECMO）維生。你值夜班時因為以下的數據被呼叫，ABG：pH7.18，PaO₂ 78，PaCO₂ 65，HCO₃⁻48，而呼吸器設定為PCV 20，Ti 0.9 sec，RR 28，PEEP 12；床邊檢視呼吸器數據如下：peak pressure 34 cm H₂O，tidal volume 6 mL/kg，RR 28，MV 10.1 L/min；I/E ratio1：1.2，flow time curve顯示吸氣flow在0.75秒左右已歸零；葉克膜（ECMO）設定為流速2500轉，氧氣100%，gas flow 3.5 L/min，cardiac index 顯示為3.4 L/min/m²。下列何種處置最為適當？",
    "o": [
     "提高pressure control的壓力",
     "增加吸氣時間",
@@ -892,7 +892,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt5'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "有關體外膜性二氧化碳移除機（extracorporeal carbon dioxide removal, ECCO2R）的敘述，下列何者正確？",
+   "q": "有關體外膜性二氧化碳移除機（extracorporeal carbon dioxide removal, ECCO₂R）的敘述，下列何者正確？",
    "o": [
     "機器所需壓力較體外膜性氧合機大",
     "機器所需血流量較體外膜性氧合機小",
@@ -952,8 +952,8 @@ window.APP_EXAM_PAPERS['rt-113-2-rt5'] = {
    "o": [
     "cardiac output",
     "hemoglobin",
-    "binding O2（SaO2）",
-    "dissolved O2（PaO2）"
+    "binding O₂（SaO₂）",
+    "dissolved O₂（PaO₂）"
    ],
    "a": 3,
    "exp": "✅ (D) 動脈血氧含量 CaO₂≈1.34×Hb×SaO₂＋0.003×PaO₂。SaO₂ 以小數代入；一般情況下，最後一項溶解氧所占比例最小。\n❌ (A) 全身氧輸送量 DO₂＝心輸出量×CaO₂×10，心輸出量直接影響每分鐘送氧量。\n❌ (B) 血紅素負責攜帶絕大多數氧氣，貧血會降低氧含量。\n❌ (C) SaO₂ 代表血紅素攜氧位置被占用的比例，直接影響結合氧量。\n📚 出處：動脈血氧含量與全身氧輸送量方程式"
@@ -980,7 +980,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt5'] = {
    "q": "Murray lung injury score不包含下列何種參數？",
    "o": [
     "胸部X光片發現",
-    "PaO2/FiO2 ratio",
+    "PaO₂/FiO₂ ratio",
     "PEEP設定",
     "每分鐘換氣量"
    ],
@@ -1065,8 +1065,8 @@ window.APP_EXAM_PAPERS['rt-113-2-rt5'] = {
    "o": [
     "與呼吸器設定的壓力與氣流不適當有關",
     "肺部會出現血管通透性增加與肺水腫情形",
-    "為減少VILI，高原壓力（plateau pressure）建議設定＜28 cm H2O",
-    "為減少VILI，驅動壓力（driving pressure）建議設定＜15 cm H2O"
+    "為減少VILI，高原壓力（plateau pressure）建議設定＜28 cm H₂O",
+    "為減少VILI，驅動壓力（driving pressure）建議設定＜15 cm H₂O"
    ],
    "a": 0
   },
@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt5'] = {
    "q": "下列何者可預防胃腸黏膜損傷但不影響胃酸鹼值？",
    "o": [
     "proton-pump inhibitors",
-    "H2-receptor antagonists",
+    "H₂-receptor antagonists",
     "antacids",
     "cytoprotective agents"
    ],

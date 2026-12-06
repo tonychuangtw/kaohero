@@ -996,8 +996,8 @@ window.APP_EXAM_PAPERS['den-104-2-dent1'] = {
    "q": "對於易暴露於氧自由基傷害的細胞，五碳醣磷酸鹽路徑（pentose phosphate pathway）可提供何種物質來降低其氧化傷害？",
    "o": [
     "reduced form of nicotinamide adenine dinucleotide phosphate（NADPH）",
-    "oxidized form of nicotinamide adenine dinucleotide phosphate（NADP+）",
-    "oxidized form of nicotinamide adenine dinucleotide（NAD+）",
+    "oxidized form of nicotinamide adenine dinucleotide phosphate（NADP⁺）",
+    "oxidized form of nicotinamide adenine dinucleotide（NAD⁺）",
     "reduced form of nicotinamide adenine dinucleotide（NADH）"
    ],
    "a": 0,
@@ -1023,10 +1023,10 @@ window.APP_EXAM_PAPERS['den-104-2-dent1'] = {
    "type": "single",
    "q": "脂肪酸的氧化（β-oxidation），每經過一循環產生1分子的acetyl-CoA，並形成下列何種物質？",
    "o": [
-    "1FADH2及1NADH",
-    "2FADH2及2NADH",
-    "1FADH2及1NADPH",
-    "2FADH2及3NADH"
+    "1FADH₂及1NADH",
+    "2FADH₂及2NADH",
+    "1FADH₂及1NADPH",
+    "2FADH₂及3NADH"
    ],
    "a": 0,
    "exp": "✅ (A) β 氧化每一循環的四個步驟依序產生 1 分子 FADH₂、1 分子 NADH，並切下 1 分子乙醯輔酶 A。\n❌ (B) 一個循環只各產生一分子。\n❌ (C) β 氧化不產生 NADPH。\n❌ (D) 數量明顯高估。\n📚 出處：Lehninger Principles of Biochemistry，脂肪酸氧化章節"
@@ -1051,8 +1051,8 @@ window.APP_EXAM_PAPERS['den-104-2-dent1'] = {
    "type": "single",
    "q": "下列何者是Lesch-Nyhan syndrome 的主要病因？",
    "o": [
-    "缺乏Vit. B12",
-    "缺乏Vit. B6",
+    "缺乏Vit. B₁₂",
+    "缺乏Vit. B₆",
     "缺乏HGPRT",
     "缺乏tetrahydrofolate"
    ],

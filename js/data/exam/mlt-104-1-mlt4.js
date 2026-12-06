@@ -190,7 +190,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt4'] = {
    "q": "下列有關利用avidin-biotin-peroxidase complex（ABC）技術之免疫組織化學染色（immunohistochemical staining）的敘述，何者錯誤？",
    "o": [
     "一個avidin有四個biotin結合位",
-    "使用H2O2為受質，diaminobenzidine為呈色劑",
+    "使用H₂O₂為受質，diaminobenzidine為呈色劑",
     "可將結果的訊號放大同時也提高試驗的敏感度",
     "須以螢光顯微鏡觀察實驗結果"
    ],

@@ -162,8 +162,8 @@ window.APP_EXAM_PAPERS['vet-105-1-vet4'] = {
    "q": "牛發生營養性肌病（nutritional myopathy）時，應懷疑最缺乏下列何項維生素？",
    "o": [
     "維生素A",
-    "維生素B12",
-    "維生素B1",
+    "維生素B₁₂",
+    "維生素B₁",
     "維生素E"
    ],
    "a": 3,
@@ -398,7 +398,7 @@ window.APP_EXAM_PAPERS['vet-105-1-vet4'] = {
    "type": "single",
    "q": "公羊的尿道結石可在飼料中用何種方法，降低其發生率？",
    "o": [
-    "添加NH4Cl",
+    "添加NH₄Cl",
     "添加tetracycline",
     "降低鹽的含量",
     "增加磷的比例"

@@ -302,7 +302,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
    "q": "下列何種試驗最適合用以區別 Citrobacter freundii 與Edwardsiella tarda？",
    "o": [
     "lysine decarboxylation",
-    "H2S production",
+    "H₂S production",
     "methyl red test",
     "Voges-proskauer test"
    ],
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列何種細菌培養環境最佳條件為5％ O2、10％ CO2、85％ N2以及42℃、培養48小時？",
+   "q": "下列何種細菌培養環境最佳條件為5％ O₂、10％ CO₂、85％ N₂以及42℃、培養48小時？",
    "o": [
     "Haemophilus influenzae",
     "Neisseria gonorrhoeae",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "偵測H2S的指示劑之中，何者的敏感度最高？",
+   "q": "偵測H₂S的指示劑之中，何者的敏感度最高？",
    "o": [
     "lead acetate",
     "ferrous sulfate",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列何種菌屬的主要特徵是H2S(－)、citrate(－)、ornithine(＋)？",
+   "q": "下列何種菌屬的主要特徵是H₂S(－)、citrate(－)、ornithine(＋)？",
    "o": [
     "Klebsiella spp.",
     "Proteus spp.",
@@ -581,7 +581,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
    "type": "single",
    "q": "厭氧菌在Bacteroides bile esculin（BBE）agar上生長，菌落呈黑色，其主要原因為何？",
    "o": [
-    "產生H2S",
+    "產生H₂S",
     "水解esculin之產物",
     "和bile形成化合物",
     "和esculin形成化合物"

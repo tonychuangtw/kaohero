@@ -616,7 +616,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent1'] = {
    "o": [
     "咬耗",
     "磨耗",
-    "曾使用Ca（OH）2作為覆髓",
+    "曾使用Ca（OH）₂作為覆髓",
     "牙髓壞死"
    ],
    "a": 3,
@@ -768,12 +768,12 @@ window.APP_EXAM_PAPERS['den-109-2-dent1'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "一般而言，關於分泌至口腔內唾液中Na+離子濃度的敘述，下列何者正確？",
+   "q": "一般而言，關於分泌至口腔內唾液中Na⁺離子濃度的敘述，下列何者正確？",
    "o": [
-    "唾液中Na+離子濃度比血液中Na+離子濃度高",
-    "唾液中Na+離子濃度比血液中Na+離子濃度低",
-    "唾液中Na+離子濃度與血液中Na+離子濃度一樣",
-    "唾液中Na+離子濃度與唾液流速無關"
+    "唾液中Na⁺離子濃度比血液中Na⁺離子濃度高",
+    "唾液中Na⁺離子濃度比血液中Na⁺離子濃度低",
+    "唾液中Na⁺離子濃度與血液中Na⁺離子濃度一樣",
+    "唾液中Na⁺離子濃度與唾液流速無關"
    ],
    "a": 1,
    "exp": "✅ (B) 唾液在通過紋狀導管時，導管細胞會把鈉離子再吸收回去，因此分泌到口腔的唾液是低張的，鈉離子濃度低於血漿。\n❌ (A) 唾液鈉濃度低於血漿，不是較高。\n❌ (C) 兩者濃度不同，唾液經導管修飾後已明顯改變。\n❌ (D) 流速愈快，導管再吸收的時間愈短，鈉濃度就愈接近血漿，兩者明顯相關。\n📚 出處：Ten Cate's Oral Histology，唾液分泌生理章節"
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "電子傳遞鏈上的複合體何者無法將氫離子（H+）自粒線體基質（matrix）送至粒線體的內、外膜之間？",
+   "q": "電子傳遞鏈上的複合體何者無法將氫離子（H⁺）自粒線體基質（matrix）送至粒線體的內、外膜之間？",
    "o": [
     "複合體Ⅰ（ComplexⅠ）",
     "複合體Ⅱ（Complex Ⅱ）",
@@ -1025,8 +1025,8 @@ window.APP_EXAM_PAPERS['den-109-2-dent1'] = {
    "o": [
     "sphingomyelin",
     "phosphatidylcholine",
-    "ganglioside M2",
-    "ganglioside M1"
+    "ganglioside M₂",
+    "ganglioside M₁"
    ],
    "a": 2,
    "exp": "✅ (C) Tay-Sachs 症是 hexosaminidase A 缺乏，導致神經節苷脂 GM2 無法分解而堆積在腦部神經元，典型表現為櫻桃紅斑與神經退化。\n❌ (A) 鞘髓磷脂堆積的是 Niemann-Pick 症。\n❌ (B) 磷脂醯膽鹼是細胞膜的正常成分，不會因單一酵素缺乏而病理性堆積。\n❌ (D) GM1 堆積的是 GM1 神經節苷脂貯積症，屬另一種疾病。\n📚 出處：Lehninger Principles of Biochemistry，脂質貯積症章節"
@@ -1038,9 +1038,9 @@ window.APP_EXAM_PAPERS['den-109-2-dent1'] = {
    "q": "下列何者為參與奇數脂肪酸（odd-numbered fatty acid）代謝的輔酶？",
    "o": [
     "vitamin A",
-    "vitamin B6",
+    "vitamin B₆",
     "vitamin E",
-    "vitamin B12"
+    "vitamin B₁₂"
    ],
    "a": 3,
    "exp": "✅ (D) 奇數碳脂肪酸 β 氧化最後產生 propionyl-CoA，須經甲基丙二醯輔酶 A 變位酶轉為 succinyl-CoA，該酵素以維生素 B12 為輔酶。\n❌ (A) 維生素 A 參與視覺循環與上皮分化。\n❌ (B) 維生素 B6 是轉胺反應的輔酶。\n❌ (C) 維生素 E 是脂溶性抗氧化劑。\n📚 出處：Lehninger Principles of Biochemistry，脂肪酸氧化章節"

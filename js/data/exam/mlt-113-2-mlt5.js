@@ -1077,7 +1077,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt5'] = {
    "type": "single",
    "q": "採用液態活檢游離DNA（cell-free DNA, cfDNA）作為抗癌藥物伴隨式診斷（companion diagnostics）的檢體，下列敘述何者最不適當？",
    "o": [
-    "可使用cfDNA專用採血管，cfDNA保存效果較K2EDTA試管佳",
+    "可使用cfDNA專用採血管，cfDNA保存效果較K₂EDTA試管佳",
     "使用cfDNA專用採血管時，採完後必須儘速於4°C冷藏儲存或運送，避免cfDNA降解",
     "cfDNA核酸萃取後還需要濃縮處理",
     "cfDNA可適用於腫瘤多處轉移而不確定應取何處之檢體時"

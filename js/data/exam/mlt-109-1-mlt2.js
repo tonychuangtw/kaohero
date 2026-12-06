@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt2'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列何種血色素之化學結構為γ4？",
+   "q": "下列何種血色素之化學結構為γ₄？",
    "o": [
     "Hb Barts",
     "Hb Gower",
@@ -176,7 +176,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt2'] = {
    "type": "single",
    "q": "下列何項實驗室檢查並非慢性骨髓性白血病（CML）病患之結果？",
    "o": [
-    "白血球增多（leukocytosis）（＞200×109/L）",
+    "白血球增多（leukocytosis）（＞200×10⁹/L）",
     "周邊血液中的lymphocyte增加",
     "可以在周邊血液抹片檢查中發現各種不同階段的骨髓性細胞",
     "LAP score = 30"
@@ -709,7 +709,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt2'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "成人健檢時發現血小板高達1500×109/L，腹部超音波顯示脾臟腫大。醫師懷疑是真性血小板增多症（essential thrombocythemia），下列何種基因異常較不常見？",
+   "q": "成人健檢時發現血小板高達1500×10⁹/L，腹部超音波顯示脾臟腫大。醫師懷疑是真性血小板增多症（essential thrombocythemia），下列何種基因異常較不常見？",
    "o": [
     "JAK2 (Janus-associated kinase 2) gene mutation",
     "MPL (thrombopoietin receptor) gene mutation",
@@ -723,7 +723,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt2'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "食物中的三價鐵(Fe3+)進入血液成為transferrin三價鐵複合物的過程中，下列蛋白質參與作用的順序何者正確？①ferrioxidase ②ferrireductase ③ferroportin ④DMT(divalent metal transporter)-1",
+   "q": "食物中的三價鐵(Fe³⁺)進入血液成為transferrin三價鐵複合物的過程中，下列蛋白質參與作用的順序何者正確？①ferrioxidase ②ferrireductase ③ferroportin ④DMT(divalent metal transporter)-1",
    "o": [
     "④③②①",
     "②④③①",
@@ -824,9 +824,9 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt2'] = {
    "q": "下列何種情況下，氧合血色素較易釋出氧分子？",
    "o": [
     "2,3-DPG增加",
-    "CO2下降",
+    "CO₂下降",
     "Hb F增加",
-    "H+下降"
+    "H⁺下降"
    ],
    "a": 0,
    "exp": "✅ (A) 2,3-DPG 增加時，與去氧血紅素結合，穩定 T-state（去氧構型），使氧合血紅素較易釋出氧分子，曲線右移。\n❌ (B) CO2 下降使 Bohr 效應減弱，曲線左移，氧親和力增加，不利釋氧。\n❌ (C) Hb F 對 2,3-DPG 親和力低，氧親和力高，曲線左移。\n❌ (D) H+ 下降使 pH 上升，曲線左移，氧親和力增加。\n📚 出處：Harper's Biochemistry，氧合血紅素與 2,3-DPG、Bohr 效應。"
@@ -975,7 +975,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種血液凝固因子最常與銅離子（Cu2+ ）結合？",
+   "q": "下列那一種血液凝固因子最常與銅離子（Cu²⁺）結合？",
    "o": [
     "Factor XI",
     "Factor X",

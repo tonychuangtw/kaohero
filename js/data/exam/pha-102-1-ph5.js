@@ -164,7 +164,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph5'] = {
     "是一種四級銨anticholinergic藥品，口服吸收差，幾乎無全身性作用",
     "能阻斷由過敏原誘發的氣喘，可減少支氣管過度反應",
     "使用噴霧器投予時，不小心噴到眼睛會引起瞳孔擴張",
-    "吸入後達到最大支氣管擴張作用所需時間，較短效β2-agonists 吸入劑長"
+    "吸入後達到最大支氣管擴張作用所需時間，較短效β₂-agonists 吸入劑長"
    ],
    "a": 1,
    "exp": "✅ (B) 本題選錯誤者。抗膽鹼藥無法阻斷過敏原引發的早期與晚期反應，也不降低氣道過度反應。\n❌ (A) 四級銨結構口服吸收差，全身作用少。\n❌ (C) 噴到眼睛會阻斷瞳孔括約肌而散瞳。\n❌ (D) 其起效較短效 β2 促效劑慢。\n📚 出處：Katzung, Drugs Used in Asthma"
@@ -175,10 +175,10 @@ window.APP_EXAM_PAPERS['pha-102-1-ph5'] = {
    "type": "single",
    "q": "若依據2006 GOLD guidelines分級標準，stage III severe的慢性阻塞性肺疾病（COPD）的肺活量（spirometry）數據的診斷標準為何？",
    "o": [
-    "FEV1/FVC＜70%；50%＜FEV1＜80%",
-    "FEV1/FVC＞70%；50%＜FEV1＜80%",
-    "FEV1/FVC＜70%；30%＜FEV1＜50%",
-    "FEV1/FVC＞70%；30%＜FEV1＜50%"
+    "FEV₁/FVC＜70%；50%＜FEV₁＜80%",
+    "FEV₁/FVC＞70%；50%＜FEV₁＜80%",
+    "FEV₁/FVC＜70%；30%＜FEV₁＜50%",
+    "FEV₁/FVC＞70%；30%＜FEV₁＜50%"
    ],
    "a": 2,
    "exp": "✅ (C) 第三期（嚴重）的標準為 FEV1/FVC＜70% 且 FEV1 介於 30～50% 預測值。\n❌ (A) 這是第二期（中度）的標準。\n❌ (B) 比值大於 70% 即不符合阻塞性通氣障礙的定義。\n❌ (D) 比值方向錯誤。\n📚 出處：GOLD COPD Guidelines (2006)"
@@ -935,7 +935,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph5'] = {
     "適合單一藥物治療，或合併膽酸清除劑，用於治療原發性高膽固醇血症（primaryhypercholesterolemia）",
     "可作為治療高三酸甘油脂血症或糖尿病性血脂異常（diabetic dyslipidemia）之首選藥品",
     "常會引起臉紅與皮膚癢的不良反應，可於使用前服用325 mg aspirin以減輕不良反應",
-    "與 laropiprant（一種 prostaglandin D2 拮抗劑）併服，會顯著增強臉紅與皮膚癢的不良反應"
+    "與 laropiprant（一種 prostaglandin D₂ 拮抗劑）併服，會顯著增強臉紅與皮膚癢的不良反應"
    ],
    "a": 1,
    "alt": [

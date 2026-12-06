@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt6'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "張先生肺功能的吸氣儲備容積（inspiratory reserve volume）2,000毫升，潮氣容積（tidal volume）500毫升，功能肺餘容積（function residual capacity）2,500毫升，肺餘容積（residual volume）1,000毫升，第一秒用力吐氣量（FEV1）等於80%的肺活量。張先生最可能的肺總量（TLC）為多少毫升？",
+   "q": "張先生肺功能的吸氣儲備容積（inspiratory reserve volume）2,000毫升，潮氣容積（tidal volume）500毫升，功能肺餘容積（function residual capacity）2,500毫升，肺餘容積（residual volume）1,000毫升，第一秒用力吐氣量（FEV₁）等於80%的肺活量。張先生最可能的肺總量（TLC）為多少毫升？",
    "o": [
     "4,000",
     "4,800",
@@ -391,7 +391,7 @@ window.APP_EXAM_PAPERS['pt-108-1-pt6'] = {
    "o": [
     "對於體能減退（deconditioned）的個案只要執行輕度到中度的運動就可以獲得效益",
     "坐式生活的人即使每次運動少於20分鐘仍可得到益處",
-    "建議每週運動總量目標可設定在300～400 MET-min·day-1",
+    "建議每週運動總量目標可設定在300～400 MET-min·day⁻¹",
     "建議中度運動每次達30～60分鐘，每週3～5次為佳"
    ],
    "a": 2,

@@ -556,9 +556,9 @@ window.APP_EXAM_PAPERS['pha-104-2-ph1'] = {
    "type": "single",
    "q": "長期使用phenytoin時會產生軟骨症（Osteomalacia），係由於下列那一種維生素代謝異常所造成的？",
    "o": [
-    "Vitamin B12",
+    "Vitamin B₁₂",
     "Vitamin D",
-    "Vitamin B6",
+    "Vitamin B₆",
     "Vitamin E"
    ],
    "a": 1,
@@ -638,12 +638,12 @@ window.APP_EXAM_PAPERS['pha-104-2-ph1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可視為CH2N2之等價異構物？",
+   "q": "下列何者可視為CH₂N₂之等價異構物？",
    "o": [
-    "CH3OH",
-    "CH2CO",
-    "CH2CH2",
-    "CH2NOH"
+    "CH₃OH",
+    "CH₂CO",
+    "CH₂CH₂",
+    "CH₂NOH"
    ],
    "a": 1,
    "exp": "✅ (B) 重氮甲烷（CH₂N₂）與烯酮（CH₂CO）的價電子數與線性結構相同，屬等排（isostere）關係。\n❌ (A) 甲醇的骨架與電子分布不同。\n❌ (C) 乙烯的價電子數不符。\n❌ (D) CH₂NOH 的原子數與電子分布均不同。\n📚 出處：Foye's Principles of Medicinal Chemistry—Isosterism"
@@ -1136,7 +1136,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph1'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "下列抗生素中，何者含有7α-OCH3 的官能基？",
+   "q": "下列抗生素中，何者含有7α-OCH₃ 的官能基？",
    "o": [
     "Cefoxitin",
     "Cefuroxime",

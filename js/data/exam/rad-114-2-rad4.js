@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['rad-114-2-rad4'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "在電腦斷層檢查時，若設定影像照野field of view（FOV）長寬各為256 mm，影像矩陣為 512 ×512，切片厚度為 1 mm，則體素（voxel）大小為多少mm 3？",
+   "q": "在電腦斷層檢查時，若設定影像照野field of view（FOV）長寬各為256 mm，影像矩陣為 512 ×512，切片厚度為 1 mm，則體素（voxel）大小為多少mm³？",
    "o": [
     "5×5×0.5",
     "1×1×1",

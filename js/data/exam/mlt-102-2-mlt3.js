@@ -21,7 +21,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt3'] = {
    "type": "single",
    "q": "生成尿酸（uric acid）的反應會消耗下列何種氣體分子？",
    "o": [
-    "CO2",
+    "CO₂",
     "O2",
     "NH3",
     "NO"
@@ -94,7 +94,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt3'] = {
     "抗生物素蛋白（avidin）和生物素（biotin）",
     "胰島素接受器（insulin receptor）和胰島素（insulin）",
     "抗體（anibody）和抗原（antigen）",
-    "攜鈣素（calmodulin）和鈣離子（Ca2+）"
+    "攜鈣素（calmodulin）和鈣離子（Ca²⁺）"
    ],
    "a": 0,
    "exp": "✅ (A) 解離常數越小代表親和力越高。avidin 與 biotin 之 Kd 約 10^-15 M，是已知最強的非共價結合之一，故其解離常數最小。\n❌ (B) 胰島素與接受器 Kd 約 10^-9～10^-10 M，親和力低於 avidin-biotin。\n❌ (C) 抗體與抗原 Kd 約 10^-7～10^-10 M，亦遠大於 avidin-biotin。\n❌ (D) 攜鈣素與 Ca2+ Kd 約 10^-6 M，親和力較低。\n📚 出處：臨床生化學「生物素-抗生物素蛋白系統與親和力常數」"
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt3'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "以P／O比值（P/O ratio）為2.5（NADH）與1.5（FADH2）計算，1分子葡萄糖完全氧化可合成幾個ATP？",
+   "q": "以P／O比值（P/O ratio）為2.5（NADH）與1.5（FADH₂）計算，1分子葡萄糖完全氧化可合成幾個ATP？",
    "o": [
     "32",
     "34",
@@ -163,7 +163,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt3'] = {
    "o": [
     "ATP、戊糖磷酸（pentose phosphate）及二氧化碳（carbon dioxide）",
     "NADH及戊糖磷酸（pentose phosphate）",
-    "NAD+及丙酮酸（pyruvate）",
+    "NAD⁺及丙酮酸（pyruvate）",
     "NADPH 及二氧化碳（carbon dioxide）"
    ],
    "a": 3,
@@ -189,7 +189,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt3'] = {
    "type": "single",
    "q": "血液中二氧化碳主要以下列何種形式存在？",
    "o": [
-    "溶解的二氧化碳（dissolved CO2）",
+    "溶解的二氧化碳（dissolved CO₂）",
     "碳酸鹽（carbonate）",
     "重碳酸鹽（bicarbonate）",
     "碳酸（carbonic acid）"
@@ -289,7 +289,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt3'] = {
    "o": [
     "維生素C",
     "維生素D",
-    "維生素B12",
+    "維生素B₁₂",
     "維生素A"
    ],
    "a": 0,
@@ -835,8 +835,8 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt3'] = {
    "o": [
     "macro-CK type I",
     "macro-CK type II",
-    "CK-MM3",
-    "CK-MM2"
+    "CK-MM₃",
+    "CK-MM₂"
    ],
    "a": 0,
    "exp": "✅ (A) Macro-CK type I為CK與免疫球蛋白複合物，電泳時位於陽極側最靠近陽極，故在鹼性緩衝液中遷移最遠。\n❌ (B) Macro-CK type II為粒線體CK，電泳位置靠近陰極，遷移慢。\n❌ (C) CK-MM3為CK-MM亞型中較偏陰極者，不若macro-CK type I靠近陽極。\n❌ (D) CK-MM2遷移位置亦較macro-CK type I偏陰極。\n📚 出處：臨床生化學酵素章節「CK同功酶與macro-CK電泳位置」"
@@ -987,8 +987,8 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt3'] = {
    "type": "single",
    "q": "下列與砷有關的代謝物中，何者毒性最強？",
    "o": [
-    "As3+",
-    "As5+",
+    "As³⁺",
+    "As⁵⁺",
     "monomethyl arsine（MMA）",
     "dimethyl arsine（DMA）"
    ],

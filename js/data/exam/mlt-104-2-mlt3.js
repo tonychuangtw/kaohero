@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt3'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列何種酵素不需要鎂離子（Mg2+）作為輔因子（cofactor）來協助催化反應的進行？",
+   "q": "下列何種酵素不需要鎂離子（Mg²⁺）作為輔因子（cofactor）來協助催化反應的進行？",
    "o": [
     "葡萄糖 6-磷酸酶（glucose 6-phosphatase）",
     "己糖激酶（hexokinase）",
@@ -567,10 +567,10 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt3'] = {
    "type": "single",
    "q": "下列何者不是血清中之急性反應蛋白？",
    "o": [
-    "α1-antitrypsin",
-    "α1-acid glycoprotein",
+    "α₁-antitrypsin",
+    "α₁-acid glycoprotein",
     "C-reactive protein",
-    "β2-microglobulin"
+    "β₂-microglobulin"
    ],
    "a": 3,
    "exp": "✅ (D) β2-microglobulin 是細胞膜 HLA class I 分子的輕鏈，為細胞表面抗原成分，非急性反應蛋白；雖在腎功能與某些腫瘤會上升，但不歸類為急性期蛋白。\n❌ (A) α1-antitrypsin 為急性期蛋白，發炎時上升。\n❌ (B) α1-acid glycoprotein 亦為急性期蛋白。\n❌ (C) C-reactive protein 是最典型的急性期蛋白，發炎時明顯上升。\n📚 出處：臨床生化學「急性反應蛋白」；Tietz 臨床化學蛋白質章節"
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt3'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "有關HDL3的化學組成，下列何者正確？",
+   "q": "有關HDL₃的化學組成，下列何者正確？",
    "o": [
     "triglyceride 75%，cholesterol 7%，protein 5%",
     "triglyceride 50%，cholesterol 20%，protein 15%",
@@ -791,10 +791,10 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt3'] = {
    "type": "single",
    "q": "下列何種lactate dehydrogenase isoenzyme在正常成人血清中的活性最高？",
    "o": [
-    "H4",
-    "H3M",
-    "HM3",
-    "M4"
+    "H₄",
+    "H₃M",
+    "HM₃",
+    "M₄"
    ],
    "a": 1,
    "exp": "✅ (B) 正常成人血清 LDH 以 LDH2（H3M）活性最高，呈 LDH2 > LDH1 > LDH3 > LDH4 > LDH5 的分布。\n❌ (A) H4 即 LDH1，正常血清中略低於 LDH2，心肌梗塞時才躍居最高。\n❌ (C) HM3 即 LDH4，活性低於 LDH2。\n❌ (D) M4 即 LDH5，主要見於肝臟與骨骼肌，正常血清中最低。\n📚 出處：臨床生化學 LDH 同功酶章節；Tietz Lactate Dehydrogenase 節"
@@ -819,7 +819,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt3'] = {
    "type": "single",
    "q": "下列有關alkaline phosphatase的敘述，何者錯誤？",
    "o": [
-    "Mg2+為activator",
+    "Mg²⁺為activator",
     "phosphate為inhibitor",
     "Nagao isoenzyme來自germ cell",
     "Paget disease的病人血清活性會下降"

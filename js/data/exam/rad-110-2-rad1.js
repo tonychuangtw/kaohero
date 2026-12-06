@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "在人體中約60%被過濾的鈉離子（Na+）主要會在下列何處被再吸收回來？",
+   "q": "在人體中約60%被過濾的鈉離子（Na⁺）主要會在下列何處被再吸收回來？",
    "o": [
     "亨耳氏環（loop of Henle）",
     "近曲小管（proximal convoluted tubule）",

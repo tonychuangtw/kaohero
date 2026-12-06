@@ -93,8 +93,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "o": [
     "心跳每分鐘大於90下",
     "收縮壓小於90 mmHg",
-    "在正常呼吸下呼吸速率每分鐘大於20下或是血液中二氧化碳分壓（PaCO2）小於32 mmHg",
-    "白血球大於12,000 cells/mm3或小於4000 cells/mm3或在周邊血液抹片有大於10% immature（Band）cells"
+    "在正常呼吸下呼吸速率每分鐘大於20下或是血液中二氧化碳分壓（PaCO₂）小於32 mmHg",
+    "白血球大於12,000 cells/mm³或小於4000 cells/mm³或在周邊血液抹片有大於10% immature（Band）cells"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤：收縮壓低於 90 mmHg 是「敗血性休克」的定義，不在全身性發炎反應症候群的四項準則內。\n❌ (A) 是準則：心跳每分鐘大於 90 下。\n❌ (C) 是準則：呼吸每分鐘大於 20 次或二氧化碳分壓低於 32 mmHg。\n❌ (D) 是準則：白血球大於 12,000、小於 4,000，或未成熟型超過 10%（另一項是體溫大於 38℃ 或小於 36℃）。\n📚 出處：ACCP/SCCM Consensus Conference Definitions；Schwartz's, 11th ed., Ch. Surgical Infections。"
@@ -232,7 +232,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "q": "下列有關腦部偽腫瘤（pseudotumor cerebri）的敘述，何者錯誤？",
    "o": [
     "常伴隨腦室變大",
-    "腦壓增高，作腰椎穿刺壓力往往超過200 mmH2O",
+    "腦壓增高，作腰椎穿刺壓力往往超過200 mmH₂O",
     "會有視乳突水腫（papilledema）",
     "內科治療以類固醇及利尿劑為主"
    ],
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "50歲劉先生因胃癌，1個半月前接受根除性次全胃切除手術（radical subtotal gastrectomy & Billroth-II gastrojejunostomy, ante-colic，病理檢查為T2b N1M0。恢復過程順利，術後10天出院。兩天前腹部不適，3小時前開始腹痛加劇及嘔吐，急診時 生命徵象穩定，但冒冷汗。身體檢查上腹部有明顯壓痛，疑似觸摸到腹部腫塊，腸蠕動增加，除serum amylase 867 U/L， WBC 16290 /mm3外，血液檢查正常。放入鼻胃管後只有少量胃液回流，此時最可能的診斷為何？",
+   "q": "50歲劉先生因胃癌，1個半月前接受根除性次全胃切除手術（radical subtotal gastrectomy & Billroth-II gastrojejunostomy, ante-colic，病理檢查為T2b N1M0。恢復過程順利，術後10天出院。兩天前腹部不適，3小時前開始腹痛加劇及嘔吐，急診時 生命徵象穩定，但冒冷汗。身體檢查上腹部有明顯壓痛，疑似觸摸到腹部腫塊，腸蠕動增加，除serum amylase 867 U/L， WBC 16290 /mm³外，血液檢查正常。放入鼻胃管後只有少量胃液回流，此時最可能的診斷為何？",
    "o": [
     "gastric cancer recurrence",
     "anastomotic leakage",
@@ -749,7 +749,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "type": "single",
    "q": "針對肛門灰形溼疣（condyloma acuminatum），目前最廣用且有效的治療方式為下列那一項？",
    "o": [
-    "CO2雷射",
+    "CO₂雷射",
     "interferon-β的局部注射",
     "podophyllin或dichloroacetic acid的局部腐蝕",
     "局部切除加上電燒灼"
@@ -892,7 +892,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "o": [
     "成人骨髓炎最常見的原因是血行性感染（hematogenous infection）",
     "當細菌在骨內形成菌落繁殖會破壞骨組織的血液循環，產生壞死，稱為包殼骨（involucrum）",
-    "慢性骨髓炎的病人，其血中白血球大多會超過 12000/mm3",
+    "慢性骨髓炎的病人，其血中白血球大多會超過 12000/mm³",
     "對於靜脈注射毒癮者感染骨髓炎，優先考慮的致病菌種分別為金黃色葡萄球菌（Staphylococcus aureus），綠膿桿菌 （Pseudomonas aeruginosa）和格蘭氏陰性菌（gram-negative organisms）"
    ],
    "a": 3,

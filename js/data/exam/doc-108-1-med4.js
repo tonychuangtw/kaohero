@@ -231,7 +231,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med4'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "3歲的女童因全身水腫，體重增加2公斤就診。體表面積Body surface area （BSA）為0.5m2，實驗檢查發現 蛋白尿4+，24小時蛋白尿為3.3gm，單次尿液檢查：尿蛋白（Urine protein） 250 mg/dL，尿肌酸酐（Urine creatinine）50 mg/dL，血中白蛋白為1.5 gm/dL，膽固醇：420 mg/dL，三酸甘油脂：248 mg/dL，下列相關 敘述何者錯誤？",
+   "q": "3歲的女童因全身水腫，體重增加2公斤就診。體表面積Body surface area （BSA）為0.5m²，實驗檢查發現 蛋白尿4+，24小時蛋白尿為3.3gm，單次尿液檢查：尿蛋白（Urine protein） 250 mg/dL，尿肌酸酐（Urine creatinine）50 mg/dL，血中白蛋白為1.5 gm/dL，膽固醇：420 mg/dL，三酸甘油脂：248 mg/dL，下列相關 敘述何者錯誤？",
    "o": [
     "應立即以Statin類降血脂藥物治療高血脂",
     "一般是原發性，不用腎臟切片，可先用類固醇治療",

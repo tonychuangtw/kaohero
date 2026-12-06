@@ -23,7 +23,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "o": [
     "測血中白蛋白（albumin）及磷（phosphorus）濃度",
     "測血中副甲狀腺素（PTH）濃度",
-    "測血中1,25(OH)2D濃度",
+    "測血中1,25(OH)₂D濃度",
     "測血中鎂（magnesium）濃度"
    ],
    "a": 2,
@@ -38,7 +38,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
     "注射胰島素",
     "鎂（magnesium）缺乏",
     "使用非類固醇抗發炎藥物（non-steroidal anti-inflammatory drugs）",
-    "使用β2-adrenergic agonists支氣管擴張劑"
+    "使用β₂-adrenergic agonists支氣管擴張劑"
    ],
    "a": 2,
    "exp": "✅ (C) 使用非類固醇抗發炎藥物：抑制前列腺素會減少腎素分泌，形成低腎素低醛固酮狀態而使腎臟排鉀能力下降；同時腎絲球過濾率下降也加重鉀滯留。\n❌ (A) 注射胰島素：促使鉀離子進入細胞內，是治療高血鉀的手段。\n❌ (B) 鎂缺乏：低血鎂會解除對腎外髓質鉀通道的抑制，反而造成「低」血鉀。\n❌ (D) 使用 β2 致效劑支氣管擴張劑：同樣把鉀推進細胞內，造成低血鉀。\n📚 出處：Harrison《Principles of Internal Medicine》第 21 版，鉀代謝異常章。"
@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "一位78歲男性病患因心房顫動就診，該心律不整病史已有1年以上。過去有高血壓及糖尿病史，最近有呼吸困 難與腳部水腫；心臟超音波左心射出分率29%。無心肌梗塞、中風或周邊血管阻塞疾病病史。估算其 CHA2DS2-VASc score，該病患之分數為：",
+   "q": "一位78歲男性病患因心房顫動就診，該心律不整病史已有1年以上。過去有高血壓及糖尿病史，最近有呼吸困 難與腳部水腫；心臟超音波左心射出分率29%。無心肌梗塞、中風或周邊血管阻塞疾病病史。估算其 CHA₂DS₂-VASc score，該病患之分數為：",
    "o": [
     "2",
     "3",
@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "58歲男性，高血壓已10年，無噁心、嘔吐，走路及一般日常生活不喘，下肢無水腫，腎臟功能持續惡化，腎 絲球過濾率（eGFR）降至11 mL/min/1.73 m2、血色素11.3 g/dL、血壓128/80 mmHg，使用兩種降壓藥，血 HCO3- 22 mEq/L、血P 3.5 mg/dL、血K+ 4.5 mEq/L，現階段下列何種治療或策略對病人日後的存活率最沒有 助益？",
+   "q": "58歲男性，高血壓已10年，無噁心、嘔吐，走路及一般日常生活不喘，下肢無水腫，腎臟功能持續惡化，腎 絲球過濾率（eGFR）降至11 mL/min/1.73 m²、血色素11.3 g/dL、血壓128/80 mmHg，使用兩種降壓藥，血 HCO₃⁻ 22 mEq/L、血P 3.5 mg/dL、血K⁺ 4.5 mEq/L，現階段下列何種治療或策略對病人日後的存活率最沒有 助益？",
    "o": [
     "維持目前血色素濃度",
     "持續控制血壓",
@@ -611,7 +611,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "type": "single",
    "q": "下列有關造血幹細胞移植（hematopoietic stem cell transplantation）的敘述，何者最不恰當？",
    "o": [
-    "一位病人若有n個同父同母的兄弟姊妹，則可以找到至少一位HLA全合的兄弟姊妹的機率是1-(0.75)n",
+    "一位病人若有n個同父同母的兄弟姊妹，則可以找到至少一位HLA全合的兄弟姊妹的機率是1-(0.75)^n",
     "進行異體造血幹細胞移植（allogeneic hematopoietic stem cell transplantation），若是ABO血型不相合，通常 在移植前的免疫抑制劑的劑量必須增加或是進行recipient之脾臟切除",
     "自體造血幹細胞移植（autologous hematopoietic stem cell transplantation）並無graft-versus-host disease（GVHD）或是graft rejection的風險",
     "周邊血液中，在施打granulocyte colony-stimulating factor（G-CSF）數天之後，也可能收集到足夠的造血幹細 胞進行移植。若是收集的數量不足，施打plerixafor（一種CXCR4的拮抗劑），可以幫助收集到更多的造血 幹細胞"
@@ -651,7 +651,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "COPD病人接受長效型支氣管擴張劑治療3個月後症狀仍不穩定，抽血檢查發現WBC：9,500/mm3； neutrophil：70%；eosinophil：5%；C-reactive protein：1.5 mg/dL，下列治療何者最為恰當？",
+   "q": "COPD病人接受長效型支氣管擴張劑治療3個月後症狀仍不穩定，抽血檢查發現WBC：9,500/mm³； neutrophil：70%；eosinophil：5%；C-reactive protein：1.5 mg/dL，下列治療何者最為恰當？",
    "o": [
     "add-on theophylline",
     "add-on macrolide",
@@ -679,7 +679,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "63歲男性病人，因運動時呼吸困難前來就診，肺功能檢查顯示TLC 70%預測值，FEV1/FVC 80%，最大吸氣壓 力（maximal inspiratory pressure）55%預測值，下列何者為最有可能之診斷？",
+   "q": "63歲男性病人，因運動時呼吸困難前來就診，肺功能檢查顯示TLC 70%預測值，FEV₁/FVC 80%，最大吸氣壓 力（maximal inspiratory pressure）55%預測值，下列何者為最有可能之診斷？",
    "o": [
     "慢性阻塞性肺病",
     "肥胖症",

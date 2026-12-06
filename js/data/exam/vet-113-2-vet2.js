@@ -22,9 +22,9 @@ window.APP_EXAM_PAPERS['vet-113-2-vet2'] = {
    "q": "下列何者最適合用來描述 danofloxacin 於治療 Mannheimia haemolytica 感染時之藥物動力學和藥效學（PK/PD）間的關係？",
    "o": [
     "PAE＞MIC",
-    "LD1/ED99",
-    "AUC24 /MIC",
-    "EC50/MIC50"
+    "LD₁/ED₉₉",
+    "AUC₂₄ /MIC",
+    "EC₅₀/MIC₅₀"
    ],
    "a": 2,
    "exp": "✅ (C) AUC₂₄ 是 24 小時內的藥物總暴露量，除以病原菌的最低抑菌濃度 MIC，可預測 danofloxacin 對此菌的抗菌效果。\n❌ (A) PAE 是抗生素後效應的持續時間，與濃度 MIC 的單位不同，不能直接比較大小。\n❌ (B) LD₁／ED₉₉ 衡量致死劑量與有效劑量之間的安全邊際。\n❌ (D) EC₅₀／MIC₅₀ 未納入動物體內隨時間變化的藥物暴露量。\n📚 出處：氟喹諾酮類的 PK／PD 指標。[小牛 danofloxacin 藥效研究](https://pubmed.ncbi.nlm.nih.gov/12865390/)"
@@ -555,7 +555,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet2'] = {
    "o": [
     "不具有鎮靜作用的抗焦慮劑",
     "相較benzodiazepine類藥物之成癮性較低",
-    "作用機制與活化伽瑪-胺基丁酸調控氯離子通道（GABA-gated Cl- channels） 有關",
+    "作用機制與活化伽瑪-胺基丁酸調控氯離子通道（GABA-gated Cl⁻ channels） 有關",
     "經口投予後，可從腸胃吸收"
    ],
    "a": 2,
@@ -625,8 +625,8 @@ window.APP_EXAM_PAPERS['vet-113-2-vet2'] = {
    "o": [
     "可抑制交感神經活性",
     "可降低副交感神經釋放乙醯膽鹼",
-    "為選擇性α1-腎上腺素性受體致效劑",
-    "為選擇性α2-腎上腺素性受體拮抗劑"
+    "為選擇性α₁-腎上腺素性受體致效劑",
+    "為選擇性α₂-腎上腺素性受體拮抗劑"
    ],
    "a": 3,
    "exp": "✅ (D) Yohimbine 是 α₂ 腎上腺素性受體拮抗劑，可逆轉 xylazine 等 α₂ 致效劑的部分作用。\n❌ (A) 阻斷突觸前 α₂ 受體會解除負回饋，通常使正腎上腺素釋放增加。\n❌ (B) 抑制副交感神經釋放乙醯膽鹼並非其主要機制。\n❌ (C) 選擇性刺激 α₁ 受體的代表藥為 phenylephrine。\n📚 出處：突觸前 α₂ 受體的負回饋與拮抗劑"
@@ -668,7 +668,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet2'] = {
     "臨床用途為治療氣喘與慢性阻塞性肺病",
     "副作用為口乾",
     "常用吸入方式給藥",
-    "為β2 受體致效劑"
+    "為β₂ 受體致效劑"
    ],
    "a": 3,
    "exp": "✅ (D) Ipratropium 是毒蕈鹼受體拮抗劑，藉阻斷迷走神經引起的支氣管收縮來擴張氣道。β₂ 受體致效劑的代表藥是 terbutaline。\n❌ (A) 其支氣管擴張作用可用於慢性阻塞性肺病，也可輔助治療氣喘。\n❌ (B) 抑制膽鹼性分泌可引起口乾。\n❌ (C) 臨床常用吸入途徑，使藥物直接作用於氣道。\n📚 出處：吸入型抗毒蕈鹼支氣管擴張劑"
@@ -847,7 +847,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet2'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列止吐劑中，何者為NK1受體拮抗劑？",
+   "q": "下列止吐劑中，何者為NK₁受體拮抗劑？",
    "o": [
     "promethazine",
     "metoclopramide",
@@ -1014,7 +1014,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet2'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "下列何者抑制leukotriene B4（LB4）生成的作用最顯著？",
+   "q": "下列何者抑制leukotriene B₄（LB₄）生成的作用最顯著？",
    "o": [
     "meloxicam",
     "montelukast",

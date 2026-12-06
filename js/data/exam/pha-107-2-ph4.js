@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph4'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Magnesium sulfate 10% injection 20 mL，含有多少mEq 的鎂離子？（MgSO4．7H2O MW = 246）",
+   "q": "Magnesium sulfate 10% injection 20 mL，含有多少mEq 的鎂離子？（MgSO₄．7H₂O MW = 246）",
    "o": [
     "4.1",
     "8.2",
@@ -820,7 +820,7 @@ window.APP_EXAM_PAPERS['pha-107-2-ph4'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "當氣喘病人“需要時使用”之inhaled short acting β2-agonist的次數一旦高於下列何者，醫師須重新評估氣喘治療之適當性？",
+   "q": "當氣喘病人“需要時使用”之inhaled short acting β₂-agonist的次數一旦高於下列何者，醫師須重新評估氣喘治療之適當性？",
    "o": [
     "每週2～3次",
     "每日2～3次",

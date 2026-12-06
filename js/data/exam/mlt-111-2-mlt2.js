@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt2'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Vitamin B12 在血液中主要是以下列何種形式運送？",
+   "q": "Vitamin B₁₂ 在血液中主要是以下列何種形式運送？",
    "o": [
     "Methyl-cobalamin",
     "Intrinsic factor-cobalamin complex",
@@ -131,12 +131,12 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt2'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "有關血液中Hb F及Hb A2的敘述，下列何者錯誤？",
+   "q": "有關血液中Hb F及Hb A₂的敘述，下列何者錯誤？",
    "o": [
-    "在血色素中的比例，出生前Hb F＞Hb A2，出生後二個月時Hb F＜Hb A2",
-    "在（pH 8.6）cellulose acetate電泳的移動速度，Hb F＞Hb A2",
-    "發育過程中，Hb F比Hb A2早出現",
-    "在酸性（pH 3.3）環境下的變性程度，Hb A2＞Hb F"
+    "在血色素中的比例，出生前Hb F＞Hb A₂，出生後二個月時Hb F＜Hb A₂",
+    "在（pH 8.6）cellulose acetate電泳的移動速度，Hb F＞Hb A₂",
+    "發育過程中，Hb F比Hb A₂早出現",
+    "在酸性（pH 3.3）環境下的變性程度，Hb A₂＞Hb F"
    ],
    "a": 0,
    "exp": "✅ (A) 出生後 Hb F 持續下降、Hb A2 上升，約在出生後 6 個月 Hb F 仍高於 Hb A2，因此「出生後二個月時 Hb F＜Hb A2」敘述錯誤。\n❌ (B) cellulose acetate 鹼性電泳（pH 8.6）下，Hb F 移動速度比 Hb A2 快，敘述正確。\n❌ (C) 發育過程 Hb F（γ 鏈）較 Hb A2（δ 鏈）早出現，敘述正確。\n❌ (D) 酸性（pH 3.3）條件下 Hb A2 較 Hb F 容易變性沉澱，敘述正確。\n📚 出處：Rodak's Hematology 血色素電泳章節；Hb F、Hb A2 於鹼性與酸性電泳之行為。"
@@ -232,7 +232,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt2'] = {
    "q": "下列有關紅血球之敘述，何者錯誤？",
    "o": [
     "網狀紅血球在超活體染色下呈藍色的主要原因是因富含粒線體",
-    "Hb H紅血球因富含β4血色素，故在超活體染色下呈藍色",
+    "Hb H紅血球因富含β₄血色素，故在超活體染色下呈藍色",
     "紅血球內的Howell-Jolly body是DNA殘留物",
     "瘧疾病人紅血球內之瘧原蟲環狀體，可用血液抹片染色觀察"
    ],
@@ -247,7 +247,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt2'] = {
    "o": [
     "Methotrexate",
     "Polyglutamate",
-    "Vitamin B12",
+    "Vitamin B₁₂",
     "Thymidylate"
    ],
    "a": 2,
@@ -273,10 +273,10 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt2'] = {
    "type": "single",
    "q": "下列何種血色素幾乎不存在於健康成人血液中？",
    "o": [
-    "α2β2",
-    "α2γ2",
-    "α2δ2",
-    "α2ε2"
+    "α₂β₂",
+    "α₂γ₂",
+    "α₂δ₂",
+    "α₂ε₂"
    ],
    "a": 3,
    "exp": "✅ (D) α2ε2（Hb Gower 2）為胚胎期血色素，出生後幾乎完全消失，健康成人血液中不存在。\n❌ (A) α2β2 即 Hb A，為成人血色素主要成分（約 96–98%），存在於健康成人。\n❌ (B) α2γ2 即 Hb F，成人少量存在（<2%）。\n❌ (C) α2δ2 即 Hb A2，成人約占 2–3%。\n📚 出處：Rodak's Hematology 血色素發育章節；embryonic（Gower 1、Gower 2、Portland）、fetal 與 adult hemoglobin 之組成。"
@@ -443,8 +443,8 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt2'] = {
    "type": "single",
    "q": "關於chronic myelomonocytic leukemia的檢驗數據，下列敘述何者錯誤？",
    "o": [
-    "周邊血中有持續性monocytosis，超過1.0 × 109/L，且骨髓中blast cells > 20%",
-    "周邊血中WBC 數目偏高，甚至可能超過100 × 109/L",
+    "周邊血中有持續性monocytosis，超過1.0 × 10⁹/L，且骨髓中blast cells > 20%",
+    "周邊血中WBC 數目偏高，甚至可能超過100 × 10⁹/L",
     "沒有發生BCR-ABL1 translocation",
     "常見TET2, ASXL1 基因異常"
    ],
@@ -483,7 +483,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt2'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "張先生一年前被診斷貧血，但沒有繼續追蹤。最近食慾變差，人臉消瘦。抽血檢驗結果除貧血惡化外，出現白血球增多。周邊血液抹片如圖，很多為具有細胞漿質外突（cytoplasma projections）的怪細胞，且這些怪細胞有BRAF基因突變。其細胞標記為CD5-/CD23-，下列何者是最有可能的診斷？",
+   "q": "張先生一年前被診斷貧血，但沒有繼續追蹤。最近食慾變差，人臉消瘦。抽血檢驗結果除貧血惡化外，出現白血球增多。周邊血液抹片如圖，很多為具有細胞漿質外突（cytoplasma projections）的怪細胞，且這些怪細胞有BRAF基因突變。其細胞標記為CD5⁻/CD23⁻，下列何者是最有可能的診斷？",
    "o": [
     "Chronic lymphocytic leukemia (CLL)",
     "Mantle cell lymphoma (MCL)",
@@ -646,7 +646,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt2'] = {
     "ATP：抑制aggregation",
     "Arachidonic acid：抑制aggregation",
     "cAMP：促進aggregation",
-    "TxA2：促進aggregation"
+    "TxA₂：促進aggregation"
    ],
    "a": 3,
    "exp": "✅ (D) Thromboxane A2（TxA2）由血小板活化後經COX-1及thromboxane synthase生成，可促進血管收縮及血小板凝集，為正向回饋促進凝集之物質。\n❌ (A) ATP本身並非抑制凝集，血小板致密顆粒釋放的ADP才是促進凝集物；選項敘述錯誤。\n❌ (B) Arachidonic acid 是TxA2前驅物，可促進而非抑制凝集。\n❌ (C) cAMP為抑制血小板活化的第二傳訊者，升高cAMP會抑制凝集。\n📚 出處：Hoffman Hematology；血小板活化路徑：arachidonic acid→TxA2促進凝集、cAMP抑制凝集。"
@@ -1077,7 +1077,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt2'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "下列何種檢測方式無法鑑別國人B3表現型之所有已知基因型？",
+   "q": "下列何種檢測方式無法鑑別國人B₃表現型之所有已知基因型？",
    "o": [
     "Allele-specific oligonucleotide hybridization",
     "Allele-specific PCR",

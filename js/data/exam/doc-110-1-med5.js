@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med5'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "39歲男性，有本態性高血壓、高脂血症、糖尿病及肝功能異常等病史並接受藥物控制，因病態性肥胖接受腹腔 鏡袖狀胃切除手術（sleeve gastrectomy）。術前病人體重130公斤，身體質量指數（body mass index）為42 .4kg/m2，血壓146/70 mmHg，心跳72次/分，呼吸16次/分。術後4小時病人主訴呼吸困難，意識呈焦慮狀態，當 時血壓120/95 mmHg、心跳117次/分、呼吸26次/分，給與氧氣3公升/分，使用後，動脈血氧飽和度可達100%。 此時病人最有可能的診斷為何？",
+   "q": "39歲男性，有本態性高血壓、高脂血症、糖尿病及肝功能異常等病史並接受藥物控制，因病態性肥胖接受腹腔 鏡袖狀胃切除手術（sleeve gastrectomy）。術前病人體重130公斤，身體質量指數（body mass index）為42 .4kg/m²，血壓146/70 mmHg，心跳72次/分，呼吸16次/分。術後4小時病人主訴呼吸困難，意識呈焦慮狀態，當 時血壓120/95 mmHg、心跳117次/分、呼吸26次/分，給與氧氣3公升/分，使用後，動脈血氧飽和度可達100%。 此時病人最有可能的診斷為何？",
    "o": [
     "急性肺栓塞（acute pulmonary embolism）",
     "急性心肌梗塞（acute myocardial infarction）",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med5'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "68歲農婦因右手輕微無力伴隨下肢輕微水腫來診，經診斷為二尖瓣狹窄（mitral stenosis），超音波顯示為心 房顫動（atrial fibrillation）且瓣膜開口為1.35 cm2，過去有右側膿胸且經開胸治療之病史，下列敘述或處置何 者正確？①中風之故，不應給與抗凝血劑，如warfarin ②應建議進行心導管檢查 ③進行瓣膜手術，且可同 時進行迷宮手術（Cox-Maze procedure） ④可選擇胸腔鏡或小傷口內視鏡進行手術",
+   "q": "68歲農婦因右手輕微無力伴隨下肢輕微水腫來診，經診斷為二尖瓣狹窄（mitral stenosis），超音波顯示為心 房顫動（atrial fibrillation）且瓣膜開口為1.35 cm²，過去有右側膿胸且經開胸治療之病史，下列敘述或處置何 者正確？①中風之故，不應給與抗凝血劑，如warfarin ②應建議進行心導管檢查 ③進行瓣膜手術，且可同 時進行迷宮手術（Cox-Maze procedure） ④可選擇胸腔鏡或小傷口內視鏡進行手術",
    "o": [
     "僅①④",
     "②③④",
@@ -960,10 +960,10 @@ window.APP_EXAM_PAPERS['doc-110-1-med5'] = {
    "type": "single",
    "q": "分布在人類膀胱逼尿肌（detrusor muscle）的蕈毒素受體亞型（muscarinic receptor subtype）主要是：",
    "o": [
-    "M1 and M2",
-    "M2 and M3",
-    "M1 and M3",
-    "M1 and M4"
+    "M₁ and M₂",
+    "M₂ and M₃",
+    "M₁ and M₃",
+    "M₁ and M₄"
    ],
    "a": 1,
    "exp": "✅ (B) 人類膀胱逼尿肌上的蕈毒鹼受體以 M2 佔多數（約 70～80%），但真正負責收縮的是數量較少的 M3；這也是抗蕈毒鹼藥物（如 solifenacin）治療膀胱過動症時以 M3 選擇性為訴求的原因。\n❌ (A) M1 主要分布在中樞神經與自主神經節，不是逼尿肌的主要亞型。\n❌ (C) 少了佔多數的 M2。\n❌ (D) M4 主要分布在中樞神經，與膀胱收縮無關。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed., Pharmacologic Management of Lower Urinary Tract Storage and Emptying Failure；Katzung's Basic and Clinical Pharmacology, 15th ed., Ch.8。"

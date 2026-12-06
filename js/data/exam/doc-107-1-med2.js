@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "有關不同CD4+ T細胞亞群（subset）的功能，下列敘述何者錯誤？",
+   "q": "有關不同CD4⁺ T細胞亞群（subset）的功能，下列敘述何者錯誤？",
    "o": [
     "第一型輔助性T細胞（TH1）不會幫助巨噬細胞活化，及抗體之產生",
     "第二型輔助性T細胞（TH2）主要幫助B細胞產生抗體，以及幫助寄生蟲之清除",
@@ -609,10 +609,10 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
    "type": "single",
    "q": "水中那一個物質的存在最能代表最近剛受到糞便的污染？",
    "o": [
-    "NH3-N",
-    "NO2--N",
-    "NO3--N",
-    "N2O5-N"
+    "NH₃-N",
+    "NO₂⁻-N",
+    "NO₃⁻-N",
+    "N₂O₅-N"
    ],
    "a": 0,
    "exp": "✅ (A) 含氮有機物污染後的分解順序是「氨氮 → 亞硝酸鹽氮 → 硝酸鹽氮」；因此測到高濃度的「氨氮」代表污染剛發生不久，尚未被硝化。\n❌ (B) 亞硝酸鹽氮代表污染已進行一段時間，正在硝化過程中。\n❌ (C) 硝酸鹽氮是硝化完成的最終產物，代表污染發生已久。\n❌ (D) N2O5 不是水中氮的常見存在形式。\n📚 出處：環境工程學（水質指標與氮循環）；行政院環境保護署飲用水水質標準說明。"
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物具有作用在melatonin（MT1）和MT2的受體，但不具有成癮性，可以用來治療失眠的病人？",
+   "q": "下列何種藥物具有作用在melatonin（MT₁）和MT₂的受體，但不具有成癮性，可以用來治療失眠的病人？",
    "o": [
     "ketanserin",
     "lorcaserin",
@@ -1088,7 +1088,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
     "主要來源是白血球（leukocytes）及內皮（endothelium）",
     "可經由創傷、冷或熱等損傷釋放",
     "引起微血管（capillaries）擴張及增加其滲透性",
-    "與血管內皮之H2受體（H2 receptors）結合導致血管擴大"
+    "與血管內皮之H₂受體（H₂ receptors）結合導致血管擴大"
    ],
    "a": 1,
    "exp": "✅ (B) 組織胺可由創傷、冷、熱等物理性刺激直接使肥大細胞去顆粒而釋放（其他觸發因素還有免疫反應、補體 C3a／C5a 與細胞激素）。\n❌ (A) 主要來源是「肥大細胞」（其次為嗜鹼性球與血小板），不是白血球與內皮細胞。\n❌ (C) 它造成的是「小動脈擴張」與「小靜脈」通透性增加；微血管本身不是主要作用位置。\n❌ (D) 血管擴張與通透性增加主要經內皮上的「H1」受體媒介（H2 受體的代表作用是胃酸分泌）。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch. Inflammation and Repair（Vasoactive amines）。"
@@ -1154,7 +1154,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
    "n": 82,
    "pt": 1,
    "type": "single",
-   "q": "下列何者與細胞週期G1 phase進到S phase的調控關係（modulation）最少？",
+   "q": "下列何者與細胞週期G₁ phase進到S phase的調控關係（modulation）最少？",
    "o": [
     "cyclin D/cdk 4",
     "cyclin E/cdk 2",

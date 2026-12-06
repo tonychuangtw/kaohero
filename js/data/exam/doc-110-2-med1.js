@@ -863,7 +863,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "o": [
     "甲、乙兩試管內血液之氧氣總含量（total oxygen content）相同",
     "甲試管內血漿（plasma）含有的氧氣量比乙試管更多",
-    "乙試管內血液的血氧飽和度（blood O2 saturation or hemoglobin saturation）比甲試管更少",
+    "乙試管內血液的血氧飽和度（blood O₂ saturation or hemoglobin saturation）比甲試管更少",
     "乙試管內血液pH值比甲試管更高"
    ],
    "a": 2,
@@ -903,10 +903,10 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "type": "single",
    "q": "在distal convoluted tubule的靠管腔（tubular lumen）側的細胞膜上，對鈉再吸收的同向運輸子（cotransporter） 的運轉，最有賴於在靠組織間液（interstitial fluid）側的細胞膜上何種通道之搭配？",
    "o": [
-    "鉀離子通道（K+ channel）",
-    "氯離子通道（Cl- channel）",
-    "鈉離子通道（Na+ channel）",
-    "水通道（H2O channel）"
+    "鉀離子通道（K⁺ channel）",
+    "氯離子通道（Cl⁻ channel）",
+    "鈉離子通道（Na⁺ channel）",
+    "水通道（H₂O channel）"
    ],
    "a": 1,
    "exp": "✅ (B) 氯離子通道：遠曲小管管腔側的同向運輸子是「鈉氯共同輸送器」，它一次把鈉與氯一起帶進細胞。鈉可以靠基底側的鈉鉀幫浦送出去，氯則必須靠基底側的氯離子通道（ClC-Kb）離開；氯若排不掉就會在細胞內堆積、梯度消失，運輸子隨即停擺——這也是巴特氏症候群第三型的致病機轉。\n❌ (A) 鉀離子通道：基底側的鉀通道讓鉀漏回組織液以維持鈉鉀幫浦運轉，但它不處理這個運輸子帶進來的氯。\n❌ (C) 鈉離子通道：基底側若有鈉通道，鈉會倒流回細胞，反而破壞梯度。\n❌ (D) 水通道：遠曲小管對水相對不通透，與鈉氯再吸收的機制無關。\n📚 出處：Guyton《Textbook of Medical Physiology》第 14 版，腎小管運輸章。"
@@ -1001,10 +1001,10 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "type": "single",
    "q": "正常的甲狀腺分泌最多的荷爾蒙為何？",
    "o": [
-    "tetraiodothyronine（T4）",
-    "reverse triiodothyronine（RT3）",
+    "tetraiodothyronine（T₄）",
+    "reverse triiodothyronine（RT₃）",
     "diiodotyrosine（DIT）",
-    "triiodothyronine（T3）"
+    "triiodothyronine（T₃）"
    ],
    "a": 0,
    "exp": "✅ (A) 四碘甲狀腺素：甲狀腺分泌的九成以上是它，但它其實是「前驅激素」，必須在周邊組織經去碘酶轉成三碘甲狀腺素才有主要活性。\n❌ (B) 逆三碘甲狀腺素：是周邊去碘的無活性產物，甲狀腺本身分泌極少。\n❌ (C) 二碘酪胺酸：是合成過程中的中間產物，留在甲狀腺球蛋白上被回收，不分泌到血中。\n❌ (D) 三碘甲狀腺素：活性最強，但甲狀腺直接分泌的量只占一小部分（約兩成以下）。\n📚 出處：Guyton《Textbook of Medical Physiology》第 14 版，甲狀腺激素章。"
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "下列何種輔酶（coenzyme）於羧化反應（carboxylation）中用以攜帶CO2？",
+   "q": "下列何種輔酶（coenzyme）於羧化反應（carboxylation）中用以攜帶CO₂？",
    "o": [
     "biotin",
     "NAD+",
@@ -1239,10 +1239,10 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "type": "single",
    "q": "Pyruvate dehydrogenase（PDH）催化pyruvate轉化為acetyl-CoA的過程中會依序釋放出：",
    "o": [
-    "acetyl-CoA, CO2, NADH",
-    "acetyl-CoA, CO2, FADH2",
-    "CO2, FADH2, acetyl-CoA",
-    "CO2, acetyl-CoA, NADH"
+    "acetyl-CoA, CO₂, NADH",
+    "acetyl-CoA, CO₂, FADH₂",
+    "CO₂, FADH₂, acetyl-CoA",
+    "CO₂, acetyl-CoA, NADH"
    ],
    "a": 3,
    "exp": "✅ (D) 二氧化碳 → 乙醯輔酶 A → 還原態菸鹼醯胺腺嘌呤二核苷酸：丙酮酸去氫酶複合體先由 E1 脫羧放出二氧化碳，接著 E2 把乙醯基轉給輔酶 A 形成乙醯輔酶 A，最後 E3 把還原的硫辛醯胺再氧化並產生還原態菸鹼醯胺腺嘌呤二核苷酸。\n❌ (A) 把乙醯輔酶 A 放在最前面，順序錯誤——脫羧一定發生在最前。\n❌ (B) 除了順序錯誤，此複合體最後產生的也不是黃素腺嘌呤二核苷酸的還原態（它留在 E3 上循環使用）。\n❌ (C) 第二個產物寫成黃素腺嘌呤二核苷酸的還原態，同樣不正確。\n📚 出處：Lehninger《Principles of Biochemistry》第 8 版，丙酮酸氧化章。"
@@ -1283,7 +1283,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "o": [
     "COX-1/COX-2",
     "leukotriene receptor",
-    "PGH2",
+    "PGH₂",
     "phospholipase A2"
    ],
    "a": 1,

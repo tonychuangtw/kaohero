@@ -189,7 +189,7 @@ window.APP_EXAM_PAPERS['rad-114-1-rad4'] = {
    "q": "關於BMD的敘述，下列何者正確？",
    "o": [
     "T-score為同年齡層同性別的比較結果",
-    "DXA測量BMD的值為g/cm 2",
+    "DXA測量BMD的值為g/cm²",
     "根據WHO對osteoporosis的定義為T-score＞-1 SD",
     "準確度（accuracy）的評估必須由同一個病人進行重複量測"
    ],

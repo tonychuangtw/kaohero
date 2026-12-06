@@ -477,7 +477,7 @@ window.APP_EXAM_PAPERS['rad-108-2-rad3'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "使用3 T的磁振造影對碳（13C, γ/2π＝10.7 MHz/T）做造影，射頻線圈（RF coil）發射的射頻頻率約為多少MHz？",
+   "q": "使用3 T的磁振造影對碳（¹³C, γ/2π＝10.7 MHz/T）做造影，射頻線圈（RF coil）發射的射頻頻率約為多少MHz？",
    "o": [
     "10.7",
     "32.1",
@@ -867,7 +867,7 @@ window.APP_EXAM_PAPERS['rad-108-2-rad3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列何組射源之exposure rate constant相似（相差 2.0 Rcm2/mCi-h 以內）？①60Co ②226Ra ③125I④103Pd",
+   "q": "下列何組射源之exposure rate constant相似（相差 2.0 Rcm²/mCi-h 以內）？①⁶⁰Co ②²²⁶Ra ③¹²⁵I④¹⁰³Pd",
    "o": [
     "①②",
     "③④",
@@ -1036,12 +1036,12 @@ window.APP_EXAM_PAPERS['rad-108-2-rad3'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下列正子（PET）放射性核種中，何者的衰變模式（decay mode）100%是β+衰變？",
+   "q": "下列正子（PET）放射性核種中，何者的衰變模式（decay mode）100%是β⁺衰變？",
    "o": [
     "18F",
     "13N",
     "124I",
-    "64Cu"
+    "⁶⁴Cu"
    ],
    "a": 1
   },
@@ -1082,9 +1082,9 @@ window.APP_EXAM_PAPERS['rad-108-2-rad3'] = {
    "q": "必須利用迴旋加速器製造的放射性同位素為：",
    "o": [
     "226Ra",
-    "60Co",
+    "⁶⁰Co",
     "18F",
-    "137Cs"
+    "¹³⁷Cs"
    ],
    "a": 2
   },

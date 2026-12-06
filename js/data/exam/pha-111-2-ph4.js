@@ -174,7 +174,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph4'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "張女士BSA 1.57 m2，本次治療預計給與劑量135 mg/m2，藥品濃度為300 mg/50 mL，應抽取多少mL進行調配？",
+   "q": "張女士BSA 1.57 m²，本次治療預計給與劑量135 mg/m²，藥品濃度為300 mg/50 mL，應抽取多少mL進行調配？",
    "o": [
     "7",
     "14",
@@ -384,7 +384,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph4'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "周先生70歲，BMI 22 kg/m2，eGFR 30 mL/min，罹患腎細胞癌第四期肝轉移，長期服用oxycodone extendedrelease tablet 40 mg Q12H。今入院治療gastric ulcer，醫師希望可轉換為morphine IV PCA，依序回答下列3題。下列PCA處方之basal rate 為若干mg/hour最適當？（已知on demand dose=1 mg，lockout interval=10 minutes；oral oxycodone 15～20 mg=oral morphine 30 mg=IV morphine 10 mg）",
+   "q": "周先生70歲，BMI 22 kg/m²，eGFR 30 mL/min，罹患腎細胞癌第四期肝轉移，長期服用oxycodone extendedrelease tablet 40 mg Q12H。今入院治療gastric ulcer，醫師希望可轉換為morphine IV PCA，依序回答下列3題。下列PCA處方之basal rate 為若干mg/hour最適當？（已知on demand dose=1 mg，lockout interval=10 minutes；oral oxycodone 15～20 mg=oral morphine 30 mg=IV morphine 10 mg）",
    "o": [
     "不須使用basal",
     "1",

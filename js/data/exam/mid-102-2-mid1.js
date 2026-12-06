@@ -64,8 +64,8 @@ window.APP_EXAM_PAPERS['mid-102-2-mid1'] = {
    "q": "下列細胞周期（cell cycle）中，那一個時期細胞含有 46 個單套染色體（即未複製）？",
    "o": [
     "S 期",
-    "G1 期",
-    "G2 期",
+    "G₁ 期",
+    "G₂ 期",
     "M 期前期"
    ],
    "a": 1,
@@ -328,7 +328,7 @@ window.APP_EXAM_PAPERS['mid-102-2-mid1'] = {
    "q": "下列有關維生素缺乏（vitamin deficiencies）與所導致疾病的配對，何者正確？",
    "o": [
     "維生素 A：乾眼症（xerophthalmia）",
-    "維生素 B1：巨母細胞惡性貧血（megaloblastic pernicious anemia）",
+    "維生素 B₁：巨母細胞惡性貧血（megaloblastic pernicious anemia）",
     "維生素 C：佝僂症（rickets）",
     "維生素 D：癩皮病（pellagra）"
    ],
@@ -562,7 +562,7 @@ window.APP_EXAM_PAPERS['mid-102-2-mid1'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列 H2 receptor blocker 類的抗消化性潰瘍藥物，何者具有抑制細胞色素 P-450（cytochromeP-450）酵素作用？",
+   "q": "下列 H₂ receptor blocker 類的抗消化性潰瘍藥物，何者具有抑制細胞色素 P-450（cytochromeP-450）酵素作用？",
    "o": [
     "ranitidine",
     "cimetidine",

@@ -737,7 +737,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad4'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "在MRI中，相對於B0磁場， B1磁場的方向為何？",
+   "q": "在MRI中，相對於B₀磁場， B₁磁場的方向為何？",
    "o": [
     "平行",
     "反平行",

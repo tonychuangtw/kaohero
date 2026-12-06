@@ -35,10 +35,10 @@ window.APP_EXAM_PAPERS['nut-114-1-nut1'] = {
    "type": "single",
    "q": "關於次級訊息傳遞物（second messengers）之作用效應配對，下列何者錯誤？",
    "o": [
-    "鈣離子（Ca 2+）－活化蛋白激酶C（protein kinase C）",
+    "鈣離子（Ca²⁺）－活化蛋白激酶C（protein kinase C）",
     "環磷酸鳥苷（cGMP）－活化蛋白激酶A（protein kinase A）",
     "二醯甘油酯（DAG）－活化蛋白激酶C（protein kinase C）",
-    "三磷酸肌醇（IP 3）－釋出內質網（ER）的鈣離子至細胞質"
+    "三磷酸肌醇（IP₃）－釋出內質網（ER）的鈣離子至細胞質"
    ],
    "a": 1,
    "exp": "✅ (B) cGMP 的目標酵素是蛋白激酶 G（protein kinase G, PKG），並非蛋白激酶 A；PKG 常見於血管平滑肌舒張等訊息路徑。\n❌ (A) Ca2+ 可與 DAG 共同活化蛋白激酶 C（PKC），配對正確。\n❌ (C) DAG 留在細胞膜上與 Ca2+ 協同活化 PKC，配對正確。\n❌ (D) IP3 作用於內質網上的 IP3 受體，促使 ER 釋出 Ca2+ 至細胞質，配對正確。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》細胞訊息傳遞與 second messenger 章節。"
@@ -388,8 +388,8 @@ window.APP_EXAM_PAPERS['nut-114-1-nut1'] = {
    "o": [
     "malic enzyme催化之反應是此途徑關鍵調節點",
     "受調節之關鍵酵素表現於粒線體內",
-    "[NADP +]／[NADPH] 比值上升時，會異位活化其關鍵調節酵素",
-    "當[NAD +]下降時，會使五碳糖磷酸途徑的反應速率下降"
+    "[NADP⁺]／[NADPH] 比值上升時，會異位活化其關鍵調節酵素",
+    "當[NAD⁺]下降時，會使五碳糖磷酸途徑的反應速率下降"
    ],
    "a": 2,
    "exp": "✅ (C) 五碳糖磷酸途徑的關鍵調節酵素為葡萄糖-6-磷酸去氫酶（G6PD），[NADP+]/[NADPH]比值上升（即NADPH被消耗）時，會異位活化G6PD，促進途徑進行以補充NADPH。\n❌ (A) malic enzyme並非此途徑之關鍵調節酵素；關鍵調節點為G6PD催化之反應。\n❌ (B) 五碳糖磷酸途徑之氧化階段發生於細胞質，關鍵酵素G6PD位於細胞質，非粒線體。\n❌ (D) 五碳糖磷酸途徑主要依賴NADP+而非NAD+，[NAD+]變化並非其主要調節因子。\n📚 出處：Lehninger《Principles of Biochemistry》五碳糖磷酸途徑章節；G6PD之異位調節。"
@@ -694,8 +694,8 @@ window.APP_EXAM_PAPERS['nut-114-1-nut1'] = {
    "type": "single",
    "q": "Propionyl-CoA carboxylase需要何種維生素作為輔酶？",
    "o": [
-    "vitamin B 1",
-    "vitamin B 2",
+    "vitamin B₁",
+    "vitamin B₂",
     "lipoic acid",
     "biotin"
    ],

@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt3'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "O2 flow rate 為 8 L/min，air：O2 = 4.3：1，則吸入的氧氣濃度為多少 ％？",
+   "q": "O₂ flow rate 為 8 L/min，air：O₂ = 4.3：1，則吸入的氧氣濃度為多少 ％？",
    "o": [
     "28",
     "31",
@@ -102,7 +102,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt3'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "根據 AARC 「Oxygen Therapy」 guideline，下列那些符合出生大於 28 天之嬰兒氧氣治療之適應症？①PaO2= 56～59 mm Hg ②PaO2 ≦ 55 mm Hg ③SpO2 ≦ 88％ ④SpO2 ＜ 90％",
+   "q": "根據 AARC 「Oxygen Therapy」 guideline，下列那些符合出生大於 28 天之嬰兒氧氣治療之適應症？①PaO₂ = 56～59 mm Hg ②PaO₂ ≦ 55 mm Hg ③SpO₂ ≦ 88％ ④SpO₂ ＜ 90％",
    "o": [
     "僅①②",
     "僅①④",
@@ -161,7 +161,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt3'] = {
    "q": "下列何者是採用蒸餾分離法 （fractional distillation）製造？",
    "o": [
     "液態二氧化碳",
-    "二氧化碳氧氣混合氣體（CO2/O2）",
+    "二氧化碳氧氣混合氣體（CO₂/O₂）",
     "液態氧",
     "一氧化氮"
    ],
@@ -186,7 +186,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt3'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "依照 Henderson-Hasselbalch 公式，PCO2 每上升 10 mm Hg，pH 會改變多少？",
+   "q": "依照 Henderson-Hasselbalch 公式，PCO₂ 每上升 10 mm Hg，pH 會改變多少？",
    "o": [
     "0.05",
     "0.10",
@@ -216,7 +216,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt3'] = {
    "q": "血液氣體分析中，對於酸鹼平衡（acid-base equilibrium）的敘述，何者錯誤？",
    "o": [
     "buffer base 代表 sum of all anion buffers in blood，正常約 44～48 mmol/L",
-    "HCO3- 濃度是由實際血液樣本測得，正常約 22～26 mmol/L",
+    "HCO₃⁻ 濃度是由實際血液樣本測得，正常約 22～26 mmol/L",
     "base excess 是要把血液滴定到 pH 7.4 所需的強酸量，正常約 ±2 mEq/L",
     "一般狀況下 buffer base 與 base excess 不受呼吸功能影響"
    ],
@@ -230,9 +230,9 @@ window.APP_EXAM_PAPERS['rt-107-1-rt3'] = {
    "q": "下述有關經皮血液氣體監測檢查的敘述，何者正確？",
    "o": [
     "經皮血液氣體監測與脈衝式血氧飽和度測量原理相同，二者皆須依賴光譜分析法",
-    "經皮血液氣體監測 PO2 電極會被加熱到 45℃～50℃，目的是使電極下方的皮膚微血管擴張",
+    "經皮血液氣體監測 PO₂ 電極會被加熱到 45℃～50℃，目的是使電極下方的皮膚微血管擴張",
     "經皮血液氣體監測檢查已證明適用於新生兒，且可使用於急重症病人時相當可靠",
-    "標準的經皮二氧化碳（PtcCO2）電極改良自 Stowe-Severinghaus 血液氣體電極，由 Ag/AgCl 電極所組成"
+    "標準的經皮二氧化碳（PtcCO₂）電極改良自 Stowe-Severinghaus 血液氣體電極，由 Ag/AgCl 電極所組成"
    ],
    "a": 3,
    "exp": "✅ (D) 經皮 CO₂ 電極沿用 Severinghaus 原理。CO₂ 透膜後改變電解液 pH，由 pH 感測電極配合 Ag/AgCl 參考電極讀取。\n❌ (A) 傳統經皮血氣電極採電化學法，脈衝血氧計才利用不同波長的吸光差。\n❌ (B) 加熱確可擴張微血管，但常用溫度約 42～44°C，50°C 會增加熱傷害。\n❌ (C) 休克或末梢灌流不良時，經皮讀值可能明顯偏離動脈值。\n📚 出處：經皮血氣監測的 Severinghaus 電極與局部動脈化"
@@ -592,7 +592,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt3'] = {
    "q": "當脈衝式血氧測量儀（pulse oximeter）安裝不正確時，下列何種情況不會發生？",
    "o": [
     "出現半影效應（penumbra effect）",
-    "SpO2 讀數誤差",
+    "SpO₂ 讀數誤差",
     "皮膚灼傷",
     "光源從 LED 到光探測器（photodetector）間出現光學分流"
    ],
@@ -603,7 +603,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt3'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為長時間使用經皮血氧分壓監測（PtcO2）最常見的併發症？",
+   "q": "下列何者為長時間使用經皮血氧分壓監測（PtcO₂）最常見的併發症？",
    "o": [
     "局部皮膚燙傷",
     "造成血管收縮，局部循環變差",
@@ -644,12 +644,12 @@ window.APP_EXAM_PAPERS['rt-107-1-rt3'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Raw 10 cmH2O/L/sec，flow rate 由 30 L/min 增加到 60 L/min，則氣道阻力壓力會如何改變？",
+   "q": "Raw 10 cmH₂O/L/sec，flow rate 由 30 L/min 增加到 60 L/min，則氣道阻力壓力會如何改變？",
    "o": [
-    "由 5 增加到 10 cmH2O",
-    "由 10 增加到 20 cmH2O",
-    "由 15 增加到 30 cmH2O",
-    "由 20 增加到 40 cmH2O"
+    "由 5 增加到 10 cmH₂O",
+    "由 10 增加到 20 cmH₂O",
+    "由 15 增加到 30 cmH₂O",
+    "由 20 增加到 40 cmH₂O"
    ],
    "a": 0,
    "exp": "✅ (A) 阻力壓＝氣道阻力×流量。30、60 L/min 分別為 0.5、1 L/s，故壓力由 10×0.5＝5 增至 10×1＝10 cmH₂O。\n❌ (B) 10→20 對應的是 1→2 L/s，為題設流量的兩倍。\n❌ (C) 15→30 須有 1.5→3 L/s 的流量。\n❌ (D) 20→40 須有 2→4 L/s 的流量。\n📚 出處：呼吸力學的阻力壓公式與流量單位換算"
@@ -742,12 +742,12 @@ window.APP_EXAM_PAPERS['rt-107-1-rt3'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "病人使用神經肌肉阻斷劑使之完全麻痺依靠呼吸器換氣，當呼吸器設定一穩定不變的吸氣流速為每分鐘60公升（每秒 1 公升）；每次吸氣時間設定為0.5秒，吐氣末肺泡壓力為 0 cmH2O。在吸氣期0.3秒時，靠近病人氣管內管端測得壓力為 42 cmH2O與食道壓為 0 cmH2O；在吸氣期0.5秒時，停止吸氣，同時關閉吐氣閥門，此時測得靠近病人的氣管內管端的壓力為10 cmH2O，請問此病人肺的順應性（compliance）是多少？",
+   "q": "病人使用神經肌肉阻斷劑使之完全麻痺依靠呼吸器換氣，當呼吸器設定一穩定不變的吸氣流速為每分鐘60公升（每秒 1 公升）；每次吸氣時間設定為0.5秒，吐氣末肺泡壓力為 0 cmH₂O。在吸氣期0.3秒時，靠近病人氣管內管端測得壓力為 42 cmH₂O與食道壓為 0 cmH₂O；在吸氣期0.5秒時，停止吸氣，同時關閉吐氣閥門，此時測得靠近病人的氣管內管端的壓力為10 cmH₂O，請問此病人肺的順應性（compliance）是多少？",
    "o": [
-    "50 mL/cmH2O",
-    "40 mL/cmH2O",
-    "30 mL/cmH2O",
-    "20 mL/cmH2O"
+    "50 mL/cmH₂O",
+    "40 mL/cmH₂O",
+    "30 mL/cmH₂O",
+    "20 mL/cmH₂O"
    ],
    "a": 0
   },
@@ -838,7 +838,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt3'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "關於採用呼吸道正壓治療（positive airway pressure therapy）進行肺部擴張治療的敘述，下列那些正確？①使用 continuous positive airway pressure（CPAP）治療時，須要在吸氣時提供一個氣流（gas flow） ②使用 continuous positive airway pressure（CPAP）治療時，呼吸道的壓力須要持續維持在 10 cmH2O 以下以避免氣胸的發生 ③使用positive expiratory pressure（PEP）治療時，不需要一個加壓的外在氣流（pressurized external gas source）",
+   "q": "關於採用呼吸道正壓治療（positive airway pressure therapy）進行肺部擴張治療的敘述，下列那些正確？①使用 continuous positive airway pressure（CPAP）治療時，須要在吸氣時提供一個氣流（gas flow） ②使用 continuous positive airway pressure（CPAP）治療時，呼吸道的壓力須要持續維持在 10 cmH₂O 以下以避免氣胸的發生 ③使用positive expiratory pressure（PEP）治療時，不需要一個加壓的外在氣流（pressurized external gas source）",
    "o": [
     "僅①②",
     "僅①③",
@@ -854,7 +854,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt3'] = {
    "type": "single",
    "q": "使用 Bird IPPB （intermittent positive pressure breathing）呼吸器治療病人時，初始設定值，下列何者錯誤？",
    "o": [
-    "設定壓力（pressure）在 10 到 20 cmH2O",
+    "設定壓力（pressure）在 10 到 20 cmH₂O",
     "設定氣流（flow）在 15",
     "設定敏感度（sensitivity）在 10",
     "開啟吐氣時間控制鈕"
@@ -898,7 +898,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt3'] = {
     "改善吸入型藥物進入呼吸道",
     "改善咳嗽和咳痰的功能",
     "促進肺擴散能力（diffusing capacity）",
-    "降低上昇的動脈血二氧化碳（PaCO2）"
+    "降低上昇的動脈血二氧化碳（PaCO₂）"
    ],
    "a": 2,
    "exp": "✅ (C) IPPB 主要增加吸氣量與肺泡通氣，無法直接改善肺泡微血管膜本身的氣體擴散能力。\n❌ (A) 對無力有效吸藥者，IPPB 可配合噴霧器協助吸入給藥。\n❌ (B) 咳嗽前吸入較多氣體，可增加咳嗽時可用的呼氣量。\n❌ (D) 若高 PaCO₂ 源自低通氣，有效增加肺泡通氣可促進 CO₂ 排出。\n📚 出處：[AARC《間歇性正壓呼吸》治療目標與成效評估](https://www.aarc.org/wp-content/uploads/2014/08/05.03.0540.pdf)"

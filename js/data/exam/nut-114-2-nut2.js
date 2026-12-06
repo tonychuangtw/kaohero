@@ -355,12 +355,12 @@ window.APP_EXAM_PAPERS['nut-114-2-nut2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列有關維生素B 6之敘述，何者正確？",
+   "q": "下列有關維生素B₆之敘述，何者正確？",
    "o": [
-    "維生素B 6營養狀況的直接評估方法是測量血漿天門冬胺酸轉胺酶（aspartic aminotransferase）活性",
-    "維生素B 6嚴重缺乏時可能會導致peripheral neuropathy及microcytic hypochromic anemia",
-    "維生素B 6以磷酸吡哆醇（pyridoxine phosphate）型式擔任輔酶參與許多身體內的代謝反應",
-    "維生素B 6代謝後主要會以吡哆酸（4-pyridoxic acid）型式儲存在體內"
+    "維生素B₆營養狀況的直接評估方法是測量血漿天門冬胺酸轉胺酶（aspartic aminotransferase）活性",
+    "維生素B₆嚴重缺乏時可能會導致peripheral neuropathy及microcytic hypochromic anemia",
+    "維生素B₆以磷酸吡哆醇（pyridoxine phosphate）型式擔任輔酶參與許多身體內的代謝反應",
+    "維生素B₆代謝後主要會以吡哆酸（4-pyridoxic acid）型式儲存在體內"
    ],
    "a": 1,
    "exp": "✅ (B) 維生素B6嚴重缺乏可致周邊神經病變（peripheral neuropathy）及小球低色素性貧血（microcytic hypochromic anemia）。\n❌ (A) 直接評估B6狀況應測血漿PLP（pyridoxal phosphate），而非天門冬胺酸轉胺酶活性。\n❌ (C) 輔酶型式為磷酸吡哆醛（pyridoxal phosphate, PLP），而非吡哆醇磷酸。\n❌ (D) 4-pyridoxic acid 為主要代謝排泄物，經尿排出，並非儲存型式。\n📚 出處：維生素B6生化與缺乏症（PLP輔酶、sideroblastic/microcytic anemia）"
@@ -372,9 +372,9 @@ window.APP_EXAM_PAPERS['nut-114-2-nut2'] = {
    "q": "若甲硫胺酸（methionine）濃度已足夠人體需求時，甲硫胺酸會促使同半胱胺酸（homocysteine）進行轉硫作用形成半胱胺酸（cysteine），此過程中需要下列何種維生素擔任輔酶？",
    "o": [
     "葉酸",
-    "維生素B 12",
-    "維生素B 6",
-    "維生素B 2"
+    "維生素B₁₂",
+    "維生素B₆",
+    "維生素B₂"
    ],
    "a": 2,
    "exp": "✅ (C) 同半胱胺酸經轉硫作用（transsulfuration）形成半胱胺酸，此路徑由胱硫醚β-合成酶催化，需維生素B6（PLP）為輔酶。\n❌ (A) 葉酸參與同半胱胺酸再甲基化為甲硫胺酸，非轉硫作用。\n❌ (B) 維生素B12同樣參與再甲基化路徑，非轉硫作用輔酶。\n❌ (D) 維生素B2參與FAD相關反應，與轉硫作用無直接關係。\n📚 出處：含硫胺基酸代謝，methionine-homocysteine 代謝路徑（B6依賴之transsulfuration）"
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['nut-114-2-nut2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "以下何種食物的Vitamin B 12含量最高？",
+   "q": "以下何種食物的Vitamin B₁₂含量最高？",
    "o": [
     "3盎司烤牛肉",
     "1杯牛奶",
@@ -582,7 +582,7 @@ window.APP_EXAM_PAPERS['nut-114-2-nut2'] = {
    "q": "下列有關磷的敘述，何者正確？",
    "o": [
     "成人對膳食磷的吸收率約有20％",
-    "活化的1,25(OH) 2維生素D會降低磷的吸收",
+    "活化的1,25(OH)₂維生素D會降低磷的吸收",
     "人體內約有20％的磷是以 的形式存在於細胞及細胞外液中",
     "穀類與豆類中的磷主要是以植酸的形式存在，人體很容易吸收"
    ],
@@ -639,9 +639,9 @@ window.APP_EXAM_PAPERS['nut-114-2-nut2'] = {
    "q": "有關青少年長期吃全素最易缺乏的維生素，下列何者正確？",
    "o": [
     "葉酸",
-    "維生素B 2",
-    "維生素B 6",
-    "維生素B 12"
+    "維生素B₂",
+    "維生素B₆",
+    "維生素B₁₂"
    ],
    "a": 3,
    "exp": "✅ (D) 維生素B12天然來源幾乎全為動物性食物，全素者長期不攝取動物性食品最易缺乏，可致巨球性貧血及神經病變。\n❌ (A) 葉酸廣存於深綠色蔬菜、豆類，全素飲食通常充足。\n❌ (B) 維生素B2存在於蔬菜、全穀及豆類，全素者不易缺乏。\n❌ (C) 維生素B6廣布於植物性食物，全素者供應尚可。\n📚 出處：營養學教科書「素食者營養缺乏」；維生素B12來源與全素飲食"
@@ -683,7 +683,7 @@ window.APP_EXAM_PAPERS['nut-114-2-nut2'] = {
     "蛋白質、鈣",
     "維生素D、磷",
     "維生素A、鐵",
-    "維生素B 1、鎂"
+    "維生素B₁、鎂"
    ],
    "a": 2,
    "exp": "✅ (C) 懷孕第三期因胎兒快速成長與母體血容量增加，維生素A與鐵的需求明顯上升，第一期及第二期不建議額外增加。\n❌ (A) 蛋白質自第一孕期即需增加，鈣全程需求與非孕婦相近，非第三期才增。\n❌ (B) 維生素D與磷並非第三期才特別建議增加者。\n❌ (D) 維生素B1、鎂於孕期各期需求差異不顯著，非第三期特有。\n📚 出處：衛生福利部「國人膳食營養素參考攝取量」第八版，孕期維生素A與鐵建議量"

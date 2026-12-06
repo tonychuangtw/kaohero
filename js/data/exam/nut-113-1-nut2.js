@@ -77,8 +77,8 @@ window.APP_EXAM_PAPERS['nut-113-1-nut2'] = {
    "type": "single",
    "q": "下列何種維生素缺乏會造成乾眼症？",
    "o": [
-    "維生素K1（phylloquinone）",
-    "維生素B12（cobalamin）",
+    "維生素K₁（phylloquinone）",
+    "維生素B₁₂（cobalamin）",
     "維生素E（tocopherol）",
     "維生素A（retinol）"
    ],
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['nut-113-1-nut2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "穀胱甘肽（glutathione）代謝過程中需要維生素B2以何種型式擔任何種酵素的輔酶？",
+   "q": "穀胱甘肽（glutathione）代謝過程中需要維生素B₂以何種型式擔任何種酵素的輔酶？",
    "o": [
     "核黃素腺嘌呤雙核苷酸（FAD），穀胱甘肽過氧化酶（glutathione peroxidase）",
     "核黃素腺嘌呤雙核苷酸（FAD），穀胱甘肽還原酶（glutathione reductase）",
@@ -343,10 +343,10 @@ window.APP_EXAM_PAPERS['nut-113-1-nut2'] = {
    "type": "single",
    "q": "生的魚類因含有何種酵素，可能會影響下列何種營養素的吸收？",
    "o": [
-    "鹼性磷酸酶（alkaline phosphatase），維生素B6",
-    "色胺酸雙加氧酶（tryptophan dioxygenase），維生素B3",
-    "核黃素激酶（flavokinase），維生素B2",
-    "硫胺酶（thiaminase），維生素B1"
+    "鹼性磷酸酶（alkaline phosphatase），維生素B₆",
+    "色胺酸雙加氧酶（tryptophan dioxygenase），維生素B₃",
+    "核黃素激酶（flavokinase），維生素B₂",
+    "硫胺酶（thiaminase），維生素B₁"
    ],
    "a": 3,
    "exp": "✅ (D) 生魚（如鯉魚、鯡魚等）含硫胺酶（thiaminase），會分解維生素B1（硫胺素），長期大量生食可能導致B1缺乏。\n❌ (A) 鹼性磷酸酶與維生素B6吸收無直接關聯。\n❌ (B) 色胺酸雙加氧酶涉及菸鹼素代謝，非生魚影響B3吸收之機制。\n❌ (C) 核黃素激酶為B2代謝酵素，非生魚中影響吸收的成分。\n📚 出處：營養學，生魚含thiaminase破壞維生素B1"
@@ -358,7 +358,7 @@ window.APP_EXAM_PAPERS['nut-113-1-nut2'] = {
    "q": "服用營養補充劑後，尿液若呈現亮橙黃色，可能是因為補充劑中含有高劑量的何種營養素所致？",
    "o": [
     "胡蘿蔔素",
-    "維生素B6",
+    "維生素B₆",
     "維生素B2",
     "維生素B1"
    ],
@@ -369,9 +369,9 @@ window.APP_EXAM_PAPERS['nut-113-1-nut2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "維生素B12缺乏誘導貧血指標，與下列那項營養素缺乏之臨床症狀相同？",
+   "q": "維生素B₁₂缺乏誘導貧血指標，與下列那項營養素缺乏之臨床症狀相同？",
    "o": [
-    "維生素B6，小球性貧血",
+    "維生素B₆，小球性貧血",
     "維生素E，溶血性貧血",
     "鐵質，惡性貧血",
     "葉酸，巨球性貧血"
@@ -483,7 +483,7 @@ window.APP_EXAM_PAPERS['nut-113-1-nut2'] = {
    "type": "single",
    "q": "下列那一種荷爾蒙可以促進磷的吸收？",
    "o": [
-    "1,25(OH)2 vitamin D3",
+    "1,25(OH)₂ vitamin D₃",
     "parathyroid hormone",
     "aldosterone",
     "thyroid hormone"
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['nut-113-1-nut2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "維生素B1輔酶功能需要與下列何種礦物質結合？",
+   "q": "維生素B₁輔酶功能需要與下列何種礦物質結合？",
    "o": [
     "鈉",
     "鎂",
@@ -652,7 +652,7 @@ window.APP_EXAM_PAPERS['nut-113-1-nut2'] = {
    "q": "有關人體intrinsic factor的功能，下列何者正確？",
    "o": [
     "幫助胃酸分泌",
-    "協助維生素B12吸收",
+    "協助維生素B₁₂吸收",
     "幫助胰島素分泌",
     "協助鐵吸收"
    ],
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['nut-113-1-nut2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個臟器負責將vitamin D轉換成為25(OH)D3？",
+   "q": "下列那一個臟器負責將vitamin D轉換成為25(OH)D₃？",
    "o": [
     "肝",
     "腎",

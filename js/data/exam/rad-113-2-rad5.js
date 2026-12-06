@@ -19,11 +19,11 @@ window.APP_EXAM_PAPERS['rad-113-2-rad5'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "關於腫瘤治癒（TCD50）測定法的敘述，下列何者正確？",
+   "q": "關於腫瘤治癒（TCD₅₀）測定法的敘述，下列何者正確？",
    "o": [
     "針對非實體腫瘤細胞對某處理方式的反應之評估方法",
     "即是指稀釋測定技術",
-    "TCD50指產生50%腫瘤控制率的劑量",
+    "TCD₅₀指產生50%腫瘤控制率的劑量",
     "該方法應用在近親交配動物中的結果不具高度重複性"
    ],
    "a": 2,
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad5'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "細胞週期的進行受到週期素（cyclin）的調控，細胞週期各時期合成週期素的敘述，下列何者正確？①cyclin D在G1和S期 ②cyclin A在S和G2期 ③cyclin B在G2和M期",
+   "q": "細胞週期的進行受到週期素（cyclin）的調控，細胞週期各時期合成週期素的敘述，下列何者正確？①cyclin D在G₁和S期 ②cyclin A在S和G₂期 ③cyclin B在G₂和M期",
    "o": [
     "①②③",
     "僅①②",
@@ -78,8 +78,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad5'] = {
    "type": "single",
    "q": "染色體變異分析所觀察到的雙中心節染色體，該細胞被游離輻射照射瞬間的細胞週期及遺傳物質，最可能分別為何？",
    "o": [
-    "G1，染色體（chromosome）",
-    "G1，染色分體（chromatid）",
+    "G₁，染色體（chromosome）",
+    "G₁，染色分體（chromatid）",
     "M，染色體（chromosome）",
     "M，染色分體（chromatid）"
    ],
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad5'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "已知 6 MV的 X 光照射，照野為10 × 10 cm2、SSD為100 cm的條件下，則10 cm深處的 PDD為 65.0。若在相同條件下，SSD改成 80 cm，以梅納F因子（Mayneord F factor）計算，則10 cm深處的PDD為何？",
+   "q": "已知 6 MV的 X 光照射，照野為10 × 10 cm²、SSD為100 cm的條件下，則10 cm深處的 PDD為 65.0。若在相同條件下，SSD改成 80 cm，以梅納F因子（Mayneord F factor）計算，則10 cm深處的PDD為何？",
    "o": [
     "61.8",
     "62.6",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad5'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "使用 6 MV射束照射水假體，以 TAR（d,0）代表極窄射束照野（0×0 cm）在深度（d 公分）的組織空氣比（TAR），已知水對 6 MV的平均線性衰減係數為 0.0412 cm-1，計算深度10公分處的TAR（10,0）為何？",
+   "q": "使用 6 MV射束照射水假體，以 TAR（d,0）代表極窄射束照野（0×0 cm）在深度（d 公分）的組織空氣比（TAR），已知水對 6 MV的平均線性衰減係數為 0.0412 cm⁻¹，計算深度10公分處的TAR（10,0）為何？",
    "o": [
     "0.662",
     "0.705",
@@ -525,7 +525,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad5'] = {
    "type": "single",
    "q": "目前美國醫學物理師協會（AAPM）建議近接治療射源使用的標定強度單位為何？",
    "o": [
-    "air kerma strength（mGy-m2/h）",
+    "air kerma strength（mGy-m²/h）",
     "equivalent mass of radium（mg）",
     "exposure rate at a specified distance（R）",
     "activity（mCi）"
@@ -556,7 +556,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad5'] = {
     "裝療器的 tandem 需置放於子宮腔內",
     "裝療器的 ovoid 需置放於陰道的頂端",
     "治療計畫需評估膀胱劑量",
-    "常使用的射源為60Co"
+    "常使用的射源為⁶⁰Co"
    ],
    "a": 3,
    "exp": "✅ (D) 子宮頸癌高劑量率近接治療最常用銥-192，傳統低劑量率治療常用銫-137。鈷-60 可用於部分設備，但非本題所指的典型常用射源。\n❌ (A) 縱列管沿子宮頸管置入子宮腔，提供中央射源通道。\n❌ (B) 卵形管置於子宮頸兩側的陰道穹窿，屬陰道頂端。\n❌ (C) 膀胱緊鄰子宮頸，是治療計畫必須評估劑量的危急器官。\n📚 出處：子宮頸癌腔內近接治療之射源選擇、裝療器與危急器官"
@@ -598,7 +598,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad5'] = {
    "q": "有關血管內近接治療（IVBT），所使用之導管形式（catheter-based）射源的能量要求，下列敘述何者正確？",
    "o": [
     "光子射源能量應大於500 keV",
-    "光子射源能量應介於60Co和6 MV之間",
+    "光子射源能量應介於⁶⁰Co和6 MV之間",
     "貝他射源能量應介於4 MeV～18 MeV 之間",
     "貝他射源最大能量須大於1 MeV"
    ],
@@ -651,7 +651,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "在放射治療計畫中，達2 cm2以上之熱點（hot spots）所指為何？",
+   "q": "在放射治療計畫中，達2 cm²以上之熱點（hot spots）所指為何？",
    "o": [
     "在腫瘤區域外，所接受之劑量高於處方劑量",
     "在腫瘤區域外，所接受之劑量低於處方劑量",
@@ -679,7 +679,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad5'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是192Ir用於近接放射治療的的優點？",
+   "q": "下列何者不是¹⁹²Ir用於近接放射治療的的優點？",
    "o": [
     "高比活度",
     "相較60Co射源，其能量較低容易屏蔽",
@@ -723,7 +723,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad5'] = {
    "type": "single",
    "q": "關於Leksell Gamma Knife® PerfexionTM加馬刀硬體構造的敘述，下列何者錯誤？",
    "o": [
-    "共有192顆60Co射源",
+    "共有192顆⁶⁰Co射源",
     "有直徑4 mm、8 mm及12 mm三種尺寸的準直儀可供選擇",
     "準直儀由12 cm厚的鎢合金所組成",
     "可將病患頭部鎖定在三個可能的方向，分別為讓下巴抬高、平放或收縮"
@@ -778,10 +778,10 @@ window.APP_EXAM_PAPERS['rad-113-2-rad5'] = {
    "type": "single",
    "q": "關於靶區內的最大劑量的評估及敘述，下列何者正確？",
    "o": [
-    "劑量體積需要至少大於2 cm3",
-    "劑量面積需要至少大於2 cm2",
-    "劑量面積需要至少大於1 cm2",
-    "劑量體積需要至少大於1 cm3"
+    "劑量體積需要至少大於2 cm³",
+    "劑量面積需要至少大於2 cm²",
+    "劑量面積需要至少大於1 cm²",
+    "劑量體積需要至少大於1 cm³"
    ],
    "a": 1,
    "exp": "✅ (B) 依 ICRU 29 的傳統平面評估，一般以涵蓋至少 2 cm² 的最高等劑量線報告最大靶劑量，以免單一計算點代表整個高劑量區。\n❌ (A) 2 cm³ 是體積，與此處的截面積判準不同。\n❌ (C) 1 cm² 是整個靶區截面小於 4 cm² 時採用的例外門檻。\n❌ (D) 1 cm³ 同樣是體積，不能取代此平面定義。\n📚 出處：[ICRU Report 29 第 2.2.2 節〈Maximum Target Absorbed Dose〉](https://www.scribd.com/document/478503636/ICRU-29-Dose-Specification-for-Reporting-External-Beam-Therapy-with-Photons-and-Electrons-pdf)"
@@ -837,7 +837,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad5'] = {
     "冷區（cold spots）是指治療靶體積區域外之低劑量點",
     "平均靶劑量（mean target dose）是指治療靶體積外的吸收劑量的平均值",
     "眾值靶劑量（modal target dose）是指在治療靶體積－劑量頻率分布曲線圖中對應到曲線中間高度之位置",
-    "最大靶劑量（maximum target dose）是指治療靶體積內的最高劑量範圍至少要有2 cm2"
+    "最大靶劑量（maximum target dose）是指治療靶體積內的最高劑量範圍至少要有2 cm²"
    ],
    "a": 3,
    "fig": "img/q/113090_309_55_59.webp",
@@ -1072,7 +1072,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad5'] = {
    "type": "single",
    "q": "對遠端遙控後荷機內低劑量率（LDR）射源作活度校正，下列何者為最適合的測量工具？",
    "o": [
-    "BF3 偵檢器",
+    "BF₃ 偵檢器",
     "膠片",
     "井型游離腔",
     "蓋格計數器"

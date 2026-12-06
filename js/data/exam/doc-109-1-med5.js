@@ -162,7 +162,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med5'] = {
    "q": "下列何種處置不建議用來降低腦壓（intracranial pressure）？",
    "o": [
     "頭抬高30度",
-    "過度換氣（hyperventilation）使二氧化碳分壓（PaCO2）降低到20 mmHg",
+    "過度換氣（hyperventilation）使二氧化碳分壓（PaCO₂）降低到20 mmHg",
     "低溫（hypothermia）治療",
     "腦室引流腦脊髓液（ventricular CSF drainage）"
    ],

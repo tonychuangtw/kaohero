@@ -736,7 +736,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt5'] = {
    "type": "single",
    "q": "用PCR方法偵測骨髓內的leukemic cells，其靈敏度可達：",
    "o": [
-    "10-2",
+    "10⁻²",
     "10-5",
     "10-8",
     "10-11"
@@ -750,7 +750,7 @@ window.APP_EXAM_PAPERS['mlt-108-2-mlt5'] = {
    "type": "single",
    "q": "基因甲基化常導致抑癌基因的表現下降，下列有關甲基化分子檢驗的敘述，何者錯誤？",
    "o": [
-    "核酸內切酶Hpa II只會切割CCGG序列而不會切割C5mCGG",
+    "核酸內切酶Hpa II只會切割CCGG序列而不會切割C⁵ᵐCGG",
     "可以結合real-time PCR與high-resolution melting analysis分析基因的甲基化",
     "Bisulfite可以使未甲基化的胞嘧啶轉變為腺嘌呤",
     "GSTP1基因甲基化的程度可做為攝護腺癌分子檢驗的指標"

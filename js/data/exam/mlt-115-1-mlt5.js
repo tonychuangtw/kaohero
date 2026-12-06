@@ -1020,7 +1020,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt5'] = {
     "translocation",
     "amplification",
     "deletion",
-    "insertion0 9"
+    "insertion"
    ],
    "a": 0,
    "exp": "✅ (A) break-apart 探針在正常時紅綠訊號緊鄰融合，若發生基因易位（translocation）使兩端分離，紅綠訊號分開，圖示即為典型分離訊號。\n❌ (B) amplification 表現為同一探針訊號數目增多。\n❌ (C) deletion 表現為部分訊號缺失，非紅綠分離。\n❌ (D) insertion 不會造成探針兩端分開，須靠其他方法判定。\n📚 出處：螢光原位雜交法（break-apart probe 判讀基因易位）",

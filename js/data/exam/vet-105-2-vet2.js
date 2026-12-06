@@ -189,7 +189,7 @@ window.APP_EXAM_PAPERS['vet-105-2-vet2'] = {
    "type": "single",
    "q": "Morphine 對犬造成嘔吐之作用機制主要為透過活化何種受體所引起？",
    "o": [
-    "多巴胺D2受體",
+    "多巴胺D₂受體",
     "µ受體",
     "δ受體",
     "κ受體"
@@ -258,10 +258,10 @@ window.APP_EXAM_PAPERS['vet-105-2-vet2'] = {
    "type": "single",
    "q": "下列何者為強心配醣體digoxin之主要作用機轉？",
    "o": [
-    "增加心肌纖維對Ca++之敏感性",
+    "增加心肌纖維對Ca⁺⁺之敏感性",
     "抑制phosphodiesterase而增加cAMP之含量",
-    "抑制對ATP敏感之K+通道",
-    "抑制心肌細胞之Na+, K+-ATPase"
+    "抑制對ATP敏感之K⁺通道",
+    "抑制心肌細胞之Na⁺, K⁺-ATPase"
    ],
    "a": 3,
    "exp": "✅ (D) Digoxin 抑制 Na⁺/K⁺-ATPase，使細胞內鈉升高，鈉鈣交換排出的鈣減少，心肌收縮時可利用的鈣因而增加。\n❌ (A) 提高肌絲對鈣的敏感性是 pimobendan 的作用之一。\n❌ (B) 抑制磷酸二酯酶、提高 cAMP 是 amrinone 等藥的機轉。\n❌ (C) 關閉 ATP 敏感性鉀通道並非強心配醣體的作用機轉。\n📚 出處：強心配醣體對鈉鉀幫浦及鈉鈣交換的影響"
@@ -326,7 +326,7 @@ window.APP_EXAM_PAPERS['vet-105-2-vet2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為Ca++阻斷劑，且其抑制心肌收縮作用最強？",
+   "q": "下列何者為Ca⁺⁺阻斷劑，且其抑制心肌收縮作用最強？",
    "o": [
     "amlodipine",
     "verapamil",
@@ -408,7 +408,7 @@ window.APP_EXAM_PAPERS['vet-105-2-vet2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可阻斷serotonin及H1-histamine的受體？",
+   "q": "下列何者可阻斷serotonin及H₁-histamine的受體？",
    "o": [
     "diphenhydramine",
     "hydroxyzine",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['vet-105-2-vet2'] = {
    "o": [
     "serotonin",
     "histamine",
-    "PGI2",
+    "PGI₂",
     "dopamine"
    ],
    "a": 1,
@@ -535,8 +535,8 @@ window.APP_EXAM_PAPERS['vet-105-2-vet2'] = {
    "type": "single",
    "q": "Xylazine用於貓靜脈或肌肉注射可誘導催吐，其作用於下列何種受體？",
    "o": [
-    "α1",
-    "α2",
+    "α₁",
+    "α₂",
     "µ",
     "κ"
    ],
@@ -589,7 +589,7 @@ window.APP_EXAM_PAPERS['vet-105-2-vet2'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為H2-組織胺受體的阻斷劑？",
+   "q": "下列何者為H₂-組織胺受體的阻斷劑？",
    "o": [
     "histidine",
     "cyproheptadine",
@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['vet-105-2-vet2'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為中樞神經系統之dopaminergic D2受體活化後所產生之主要藥理作用？",
+   "q": "下列何者為中樞神經系統之dopaminergic D₂受體活化後所產生之主要藥理作用？",
    "o": [
     "血管擴張造成血壓下降",
     "抑制神經內分泌之釋放",

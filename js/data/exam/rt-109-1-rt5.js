@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt5'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "保護肺的呼吸器調整的目標是：①維持PaO2＞100 mm Hg ②提供6 mL/kg潮氣容積 ③避免正常肺泡過度膨脹",
+   "q": "保護肺的呼吸器調整的目標是：①維持PaO₂＞100 mm Hg ②提供6 mL/kg潮氣容積 ③避免正常肺泡過度膨脹",
    "o": [
     "僅①②",
     "僅①③",
@@ -117,11 +117,11 @@ window.APP_EXAM_PAPERS['rt-109-1-rt5'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "79歲男性，本身有心衰竭病史，因肺炎及肺水腫導致急性缺氧性呼吸衰竭，病人使用nasal mask的非侵襲正壓呼吸器，常張口呼吸，呼吸器設定：吸氣壓力（IPAP）為12 cm H2O，吐氣壓力（EPAP）為5 cm H2O，氧氣流速是 5L/min，病人仍呼吸次數28/分，心跳130/分，SpO2：88%，pH：7.40，PaCO2：33 mm Hg，PaO2：55mm Hg，HCO3-：22.3 mEq/L，下列何者呼吸器調整不適宜？",
+   "q": "79歲男性，本身有心衰竭病史，因肺炎及肺水腫導致急性缺氧性呼吸衰竭，病人使用nasal mask的非侵襲正壓呼吸器，常張口呼吸，呼吸器設定：吸氣壓力（IPAP）為12 cm H₂O，吐氣壓力（EPAP）為5 cm H₂O，氧氣流速是 5L/min，病人仍呼吸次數28/分，心跳130/分，SpO₂：88%，pH：7.40，PaCO₂：33 mm Hg，PaO₂：55mm Hg，HCO₃⁻：22.3 mEq/L，下列何者呼吸器調整不適宜？",
    "o": [
     "改為full mask",
-    "調升IPAP為18 cm H2O",
-    "調升EPAP為8 cm H2O",
+    "調升IPAP為18 cm H₂O",
+    "調升EPAP為8 cm H₂O",
     "增加氧氣流速是8 L/min"
    ],
    "a": 1,
@@ -150,7 +150,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt5'] = {
     "應優先考慮使用侵襲性呼吸器",
     "使用去顫術（cardioversion）來控制心律",
     "使用醛固酮（aldosterone）拮抗劑，可有助於心衰竭治療",
-    "一般呼吸器起始設定tidal volume 4～6 mL/kg，PEEP：5 cm H2O"
+    "一般呼吸器起始設定tidal volume 4～6 mL/kg，PEEP：5 cm H₂O"
    ],
    "a": 2,
    "exp": "✅ (C) LVEF 20% 屬射出分率降低型心衰竭。若血鉀及腎功能許可，醛固酮受體拮抗劑可改善長期預後。\n❌ (A) 血壓穩定且能保護氣道時，心因性肺水腫可先試非侵襲性正壓通氣。\n❌ (B) 慢性心房顫動且血壓穩定，無須僅因心律不整就緊急電復律。\n❌ (D) 一般常從預測體重約 6～8 mL/kg 評估，PEEP 依氧合及血壓調整，無固定組合。\n📚 出處：心衰竭治療－射出分率降低型心衰竭與急性心因性肺水腫"
@@ -177,8 +177,8 @@ window.APP_EXAM_PAPERS['rt-109-1-rt5'] = {
    "o": [
     "潮氣容積應從6 mL/kg開始",
     "起始潮氣容積之體重計算應使用病人實際體重",
-    "PaO2/FiO2＜100 mm Hg的病人，可以考慮使用較高的吐氣末正壓",
-    "調整呼吸器的過程中，應維持呼吸道高原壓力（plateau pressure）≦30 cm H2O"
+    "PaO₂/FiO₂＜100 mm Hg的病人，可以考慮使用較高的吐氣末正壓",
+    "調整呼吸器的過程中，應維持呼吸道高原壓力（plateau pressure）≦30 cm H₂O"
    ],
    "a": 1,
    "exp": "✅ (B) 肺大小與身高及性別較相關，應以兩者推算預測體重。依肥胖病人的實際體重設定會使潮氣容積過大。\n❌ (A) 約 6 mL/kg 預測體重是常用的起始目標。\n❌ (C) 重度低氧血症可考慮較高 PEEP，並監測血壓及過度膨脹。\n❌ (D) 高原壓反映無氣流時的呼吸系統壓力，通常以不超過 30 cmH₂O 為目標。\n📚 出處：[ARDSNet 肺保護通氣－預測體重、潮氣容積與高原壓](https://biolincc.nhlbi.nih.gov/media/studies/alta/Protocol.pdf)"
@@ -203,10 +203,10 @@ window.APP_EXAM_PAPERS['rt-109-1-rt5'] = {
    "type": "single",
    "q": "嚴重之成人慢性阻塞性肺病病人，伴隨慢性呼吸衰竭，未急性發作，其動脈血氣體分析可能出現的變化，下列何者正確？",
    "o": [
-    "pH：7.40，PaO2：58 mm Hg；PaCO2：56 mm Hg，HCO3-：30 mEq/L",
-    "pH：7.25，PaO2：58 mm Hg；PaCO2：65 mm Hg，HCO3-：12 mEq/L",
-    "pH：7.65，PaO2：60 mm Hg；PaCO2：56 mm Hg，HCO3-：20 mEq/L",
-    "pH：7.45，PaO2：58 mm Hg；PaCO2：35 mm Hg，HCO3-：30 mEq/L"
+    "pH：7.40，PaO₂：58 mm Hg；PaCO₂：56 mm Hg，HCO₃⁻：30 mEq/L",
+    "pH：7.25，PaO₂：58 mm Hg；PaCO₂：65 mm Hg，HCO₃⁻：12 mEq/L",
+    "pH：7.65，PaO₂：60 mm Hg；PaCO₂：56 mm Hg，HCO₃⁻：20 mEq/L",
+    "pH：7.45，PaO₂：58 mm Hg；PaCO₂：35 mm Hg，HCO₃⁻：30 mEq/L"
    ],
    "a": 0
   },
@@ -214,7 +214,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt5'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "58歲李先生因為慢性阻塞性肺病急性惡化，插管使用呼吸器，呼吸器的PEEP設定為5 cm H2O，但測得的內生性PEEP為10 cm H2O，此時可能不會造成：",
+   "q": "58歲李先生因為慢性阻塞性肺病急性惡化，插管使用呼吸器，呼吸器的PEEP設定為5 cm H₂O，但測得的內生性PEEP為10 cm H₂O，此時可能不會造成：",
    "o": [
     "靜脈回流不足",
     "心輸出量下降",
@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt5'] = {
    "o": [
     "二者皆可以是急性發作",
     "二者胸部Ｘ光表現皆為肺部兩側浸潤",
-    "二者缺氧的表現皆可以用PaO2/FiO2評估",
+    "二者缺氧的表現皆可以用PaO₂/FiO₂評估",
     "wedge pressure小於18 mm Hg才能診斷為鬱血性心臟衰竭"
    ],
    "a": 3,
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt5'] = {
    "type": "single",
    "q": "有關Sequential Organ Failure Assessment（SOFA）score各個重要器官之評估，下列何者錯誤？",
    "o": [
-    "呼吸項目為PaO2 / FiO2",
+    "呼吸項目為PaO₂ / FiO₂",
     "血液項目為白血球及血小板數目",
     "心血管項目為平均動脈壓",
     "中樞神經項目為Glasgow Coma Scale"
@@ -395,7 +395,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt5'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "一位45歲的男性病患，有HIV病史但無心臟病史，因發燒及呼吸急促來急診求診。到院時X光顯示如下圖，為雙側肺浸潤及毛玻璃狀變化。在non-breathing mask之下病人的動脈血氣體分析結果為：pH：7.44，PCO2：30.1 mm Hg，PO2：55 mm Hg，HCO3-：19.9 mEq/L。病人意識仍清醒，血壓為70/48 mm Hg，血氧濃度為87%。下列處置，何者較不適當？",
+   "q": "一位45歲的男性病患，有HIV病史但無心臟病史，因發燒及呼吸急促來急診求診。到院時X光顯示如下圖，為雙側肺浸潤及毛玻璃狀變化。在non-breathing mask之下病人的動脈血氣體分析結果為：pH：7.44，PCO₂：30.1 mm Hg，PO₂：55 mm Hg，HCO₃⁻：19.9 mEq/L。病人意識仍清醒，血壓為70/48 mm Hg，血氧濃度為87%。下列處置，何者較不適當？",
    "o": [
     "除給予一般針對細菌的抗生素外，也需給予針對肺囊蟲（pneumocystis jirovecci）的抗生素",
     "病人處於呼吸衰竭，宜避免給予點滴輸液使呼吸衰竭加重",
@@ -483,7 +483,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt5'] = {
     "Mean arterial pressure（MAP）≧80 mm Hg",
     "Urine output ≧0.5 mL/kg/hr",
     "Central venous pressure（CVP）：8～12 mm Hg",
-    "ScvO2 ≧70%或 SvO2 ≧65%"
+    "ScvO₂ ≧70%或 SvO₂ ≧65%"
    ],
    "a": 0,
    "exp": "✅ (A) 依本題採用的傳統早期目標導向治療，初始 MAP 目標為 ≥65 mmHg，並未要求所有病人達 80 mmHg。\n❌ (B) 尿量 ≥0.5 mL/kg/hr 是傳統評估腎臟灌流的目標之一。\n❌ (C) CVP 8～12 mmHg 屬傳統流程的充填壓目標，現行復甦更重視動態輸液反應。\n❌ (D) ScvO₂ ≥70% 或 SvO₂ ≥65% 是傳統流程評估全身氧供需的目標。\n📚 出處：敗血性休克－傳統 EGDT 復甦目標與現行 MAP 目標"
@@ -492,7 +492,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt5'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "有一位住在神經科病房70公斤重症肌無力的病人，使用呼吸器，床邊偵測到下列數據：自主潮氣容積（spontaneous tidal volume）250 ml，每分鐘通氣量：7.5 L/min，vital capacity：700 mL，maximal inspiratorypressure：-28 cm H2O。根據上述測量結果，你的建議為何？",
+   "q": "有一位住在神經科病房70公斤重症肌無力的病人，使用呼吸器，床邊偵測到下列數據：自主潮氣容積（spontaneous tidal volume）250 ml，每分鐘通氣量：7.5 L/min，vital capacity：700 mL，maximal inspiratorypressure：-28 cm H₂O。根據上述測量結果，你的建議為何？",
    "o": [
     "開始T piece Trial",
     "使用pressure support protocol準備weaning",
@@ -671,7 +671,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt5'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "急性呼吸窘迫症候群呼吸器使用採取的低潮氣容積通氣策略，階段性目標及成效由先到後排列應為：①監控呼吸性酸中毒 ②潮氣容積調整至6 mL/kg ③控制高原壓Pplat＜30 cm H2O ④ delivery O2增加 ⑤SvO2增加",
+   "q": "急性呼吸窘迫症候群呼吸器使用採取的低潮氣容積通氣策略，階段性目標及成效由先到後排列應為：①監控呼吸性酸中毒 ②潮氣容積調整至6 mL/kg ③控制高原壓Pplat＜30 cm H₂O ④ delivery O₂增加 ⑤SvO₂ 增加",
    "o": [
     "②③①④⑤",
     "①②③④⑤",
@@ -781,11 +781,11 @@ window.APP_EXAM_PAPERS['rt-109-1-rt5'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "關於肺動脈導管測量參數對各項休克的敘述，何者錯誤？（CVP= central venous pressure；CO=cardiacoutput；SVR=systemic vascular resistance；PAWP=pulmonary artery wedge pressure；VO2=oxygen uptake）",
+   "q": "關於肺動脈導管測量參數對各項休克的敘述，何者錯誤？（CVP= central venous pressure；CO=cardiacoutput；SVR=systemic vascular resistance；PAWP=pulmonary artery wedge pressure；VO₂=oxygen uptake）",
    "o": [
     "low CVP，low CO，high SVR可能為hypovolemic shock",
     "low PAWP，low SVR，high CO可能為septic shock",
-    "low CVP，low CO，high SVR，normal VO2可能為cardiogenic shock",
+    "low CVP，low CO，high SVR，normal VO₂可能為cardiogenic shock",
     "low CVP，high CO，low SVR可能為vasogenic shock"
    ],
    "a": 2,
@@ -809,7 +809,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt5'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "下圖為病人插管使用呼吸器之流速，氣道壓力，食道壓力（Pes）圖，呼吸器設定為容積控制，恆定流速模式，吸氣驅動敏感設定為 -2 cm H2O，出現如圖形之原因為何？",
+   "q": "下圖為病人插管使用呼吸器之流速，氣道壓力，食道壓力（Pes）圖，呼吸器設定為容積控制，恆定流速模式，吸氣驅動敏感設定為 -2 cm H₂O，出現如圖形之原因為何？",
    "o": [
     "咳嗽",
     "病人吸氣較用力且吸氣時間較呼吸器給的吸氣時間長，所以帶動兩次給氣",
@@ -879,7 +879,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt5'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "一位55歲女性，肺炎合併急性呼吸窘迫症候群插管後接呼吸器，PEEP 18 cm H2O，突然血氧降低，呼吸器管路沒有問題，理學檢查發現左肺聽不到呼吸音以及頸靜脈怒張，下列何者處置最為適當？",
+   "q": "一位55歲女性，肺炎合併急性呼吸窘迫症候群插管後接呼吸器，PEEP 18 cm H₂O，突然血氧降低，呼吸器管路沒有問題，理學檢查發現左肺聽不到呼吸音以及頸靜脈怒張，下列何者處置最為適當？",
    "o": [
     "儘快給予抗生素治療",
     "放置胸管引流",
@@ -909,7 +909,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt5'] = {
    "q": "關於一氧化碳中毒，下列處置何者錯誤？",
    "o": [
     "發現一氧化碳中毒者，應立即將病人移至通風處，並迅速送醫急救",
-    "病患送醫院後得馬上檢測一氧化碳血紅素濃度，治療上一般氧氣即可，不可給予100% O2，容易造成氧氣中毒，加深肺臟傷害",
+    "病患送醫院後得馬上檢測一氧化碳血紅素濃度，治療上一般氧氣即可，不可給予100% O₂，容易造成氧氣中毒，加深肺臟傷害",
     "HbCO＞25%，或有心臟血管疾患且 HbCO＞15%，或懷孕婦女且HbCO＞10%以上須住院",
     "一氧化碳血紅素濃度如高於40%以上，病人意識則呈昏迷狀態，此時最好使用高壓氧治療"
    ],
@@ -951,7 +951,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt5'] = {
    "q": "有關兒童急性呼吸窘迫症候群（pediatric acute respiratory distress syndrome，PARDS）的敘述，下列何者正確？",
    "o": [
     "為幫助氣體排出應儘量降低PEEP",
-    "依Pediatric Acute Lung Injury Consensus Conference（PALICC）的定義，病人已插管使用呼吸器FiO2為0.6，平均氣道壓力（mean airway pressure，MAP）為12 mm Hg，PaO2 60 mm Hg 為moderate PARDS",
+    "依Pediatric Acute Lung Injury Consensus Conference（PALICC）的定義，病人已插管使用呼吸器FiO₂為0.6，平均氣道壓力（mean airway pressure，MAP）為12 mm Hg，PaO₂ 60 mm Hg 為moderate PARDS",
     "PARDS的患者肺部順應性會增加",
     "因遺傳問題導致表面張力素蛋白合成不足的患者較不容易得到PARDS"
    ],
@@ -1047,7 +1047,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt5'] = {
    "type": "single",
    "q": "腦部血流的自主調節指的是腦部血流會根據下列何項生理參數而作反應？",
    "o": [
-    "PaCO2",
+    "PaCO₂",
     "Metabolic needs",
     "Cerebral perfusion pressure",
     "CSF glucose"
@@ -1072,10 +1072,10 @@ window.APP_EXAM_PAPERS['rt-109-1-rt5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "一位74歲男性病人因慢性阻塞性肺病急性惡化至急診室就醫，病人意識清晰，呼吸次數每分鐘28次，使用鼻管給予3 L/min之氧氣後動脈血氣體分析顯示，pH：7.39， PaO2：65 mm Hg，PaCO2：44 mm Hg，此時除藥物以外，最適當的呼吸治療處置是：",
+   "q": "一位74歲男性病人因慢性阻塞性肺病急性惡化至急診室就醫，病人意識清晰，呼吸次數每分鐘28次，使用鼻管給予3 L/min之氧氣後動脈血氣體分析顯示，pH：7.39， PaO₂：65 mm Hg，PaCO₂：44 mm Hg，此時除藥物以外，最適當的呼吸治療處置是：",
    "o": [
     "維持目前之處置，繼續使用鼻管給予3 L/min之氧氣",
-    "改用venturi mask，FiO2：40%",
+    "改用venturi mask，FiO₂：40%",
     "使用非侵襲性正壓機械通氣",
     "立即插氣管內管，使用侵襲性呼吸器"
    ],
@@ -1086,10 +1086,10 @@ window.APP_EXAM_PAPERS['rt-109-1-rt5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "承上題，病人由急診室入院後當天晚上症狀轉劇，但意識尚清醒，呼吸次數每分鐘34次，呼吸輔助肌（accessory muscle）使用，動脈血氣體分析顯示，pH：7.34，PaO2：60 mm Hg，PaCO2：65 mm Hg，此時最適當的處置是：",
+   "q": "承上題，病人由急診室入院後當天晚上症狀轉劇，但意識尚清醒，呼吸次數每分鐘34次，呼吸輔助肌（accessory muscle）使用，動脈血氣體分析顯示，pH：7.34，PaO₂：60 mm Hg，PaCO₂：65 mm Hg，此時最適當的處置是：",
    "o": [
     "維持目前治療",
-    "使用venturi mask，FiO2：60%",
+    "使用venturi mask，FiO₂：60%",
     "使用非侵襲性正壓機械通氣",
     "立即插氣管內管，使用侵襲性呼吸器"
    ],
@@ -1100,7 +1100,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "66歲女性，有慢性帶痰咳嗽好幾年。因為嚴重呼吸困難、意識不清，nasal cannula 3 L/min 動脈血氣體分析數值如下，pH：7.24，PaCO2：92 mm Hg，PaO2：99 mm Hg，HCO3-：39.4 mEq/L，BE：8.7 mEq/L。你的判讀為何？",
+   "q": "66歲女性，有慢性帶痰咳嗽好幾年。因為嚴重呼吸困難、意識不清，nasal cannula 3 L/min 動脈血氣體分析數值如下，pH：7.24，PaCO₂：92 mm Hg，PaO₂：99 mm Hg，HCO₃⁻：39.4 mEq/L，BE：8.7 mEq/L。你的判讀為何？",
    "o": [
     "急性代謝性酸中毒",
     "急性呼吸性酸中毒",
@@ -1114,7 +1114,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt5'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "承上題，2天後病人情況改善，使用壓力支持模式。呼吸器參數如下：pressure support：16 cm H2O、PEEP：8cm H2O、FiO2：30%。潮氣容積顯示為450 mL，SpO2 為95%。但是病人顯示呼吸困難、腹肌用力。呼吸器螢幕上波形如附圖，下列何者處置最為恰當？",
+   "q": "承上題，2天後病人情況改善，使用壓力支持模式。呼吸器參數如下：pressure support：16 cm H₂O、PEEP：8cm H₂O、FiO₂：30%。潮氣容積顯示為450 mL，SpO₂ 為95%。但是病人顯示呼吸困難、腹肌用力。呼吸器螢幕上波形如附圖，下列何者處置最為恰當？",
    "o": [
     "提高吸氣終止流速的百分比",
     "提高吐氣末正壓",

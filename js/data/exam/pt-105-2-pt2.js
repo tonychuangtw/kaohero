@@ -749,7 +749,7 @@ window.APP_EXAM_PAPERS['pt-105-2-pt2'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "一段病歷寫到：Pulsed US to L't shoulder，0.5 W/cm2 for 5min，有關病歷內容之判斷，下列敘述何者錯誤？",
+   "q": "一段病歷寫到：Pulsed US to L't shoulder，0.5 W/cm² for 5min，有關病歷內容之判斷，下列敘述何者錯誤？",
    "o": [
     "使用間歇性超音波治療",
     "治療部位是左肩",

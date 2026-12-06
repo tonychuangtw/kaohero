@@ -721,7 +721,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med5'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "梅克耳憩室（Meckel's diverticulum）所造成的下消化道出血，可利用下列何者做診斷？①99mTc-pertechnetate放射線同位素 檢查 ②腹部超音波檢查 ③腹腔鏡探查 ④下消化道鋇劑攝影 ⑤大腸鏡檢查",
+   "q": "梅克耳憩室（Meckel's diverticulum）所造成的下消化道出血，可利用下列何者做診斷？①⁹⁹ᵐTc-pertechnetate放射線同位素 檢查 ②腹部超音波檢查 ③腹腔鏡探查 ④下消化道鋇劑攝影 ⑤大腸鏡檢查",
    "o": [
     "①③",
     "②⑤",

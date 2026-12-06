@@ -21,7 +21,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph5'] = {
    "type": "single",
    "q": "有關isoniazid（INH）造成周邊神經病變（peripheral neuropathy）的敘述，下列何者錯誤？",
    "o": [
-    "機轉為干擾 vitamin B6代謝所致",
+    "機轉為干擾 vitamin B₆代謝所致",
     "與使用劑量無關",
     "併有糖尿病病人服用INH時較常發生",
     "可同時補充pyridoxine來預防"
@@ -736,7 +736,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph5'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列何者之β 2-receptor selectivity最差？",
+   "q": "下列何者之β₂-receptor selectivity最差？",
    "o": [
     "formoterol",
     "isoproterenol",
@@ -921,7 +921,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph5'] = {
    "q": "王先生使用calcitriol治療。有關calcitriol之敘述，下列何者正確？",
    "o": [
     "只有注射針劑",
-    "是activated vitamin D2",
+    "是activated vitamin D₂",
     "可降低iPTH",
     "可降低血鈣的腎臟廓清率"
    ],

@@ -35,10 +35,10 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt2'] = {
    "type": "single",
    "q": "血紅素生成過程中，一個protoporphyrin與下列何者結合成一個heme？",
    "o": [
-    "1個Fe2+",
-    "1個Fe3+",
-    "4個Fe2+",
-    "4個Fe3+"
+    "1個Fe²⁺",
+    "1個Fe³⁺",
+    "4個Fe²⁺",
+    "4個Fe³⁺"
    ],
    "a": 0,
    "exp": "✅ (A) 血紅素合成最後一步：亞鐵離子 Fe2+ 嵌入 protoporphyrin IX 環中央，由 ferrochelatase 催化，形成 heme。血紅素中的鐵必須為二價亞鐵狀態才能可逆結合氧氣。\n❌ (B) Fe3+（高鐵）無法正常結合氧，形成 methemoglobin 而非正常 heme。\n❌ (C) 每個 heme 只含 1 個鐵原子，非 4 個。\n❌ (D) 同理，鐵只有 1 個且為二價，非三價。\n📚 出處：Heme 合成路徑最終步驟；ferrochelatase 催化 Fe2+ 與 protoporphyrin IX 結合。"
@@ -175,10 +175,10 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt2'] = {
    "type": "single",
    "q": "Mean cell volume（MCV, fL）為：",
    "o": [
-    "[Hb(g/dL)／RBC(106/μL)]× 10",
-    "[Hct(%)／RBC(106/μL)]× 10",
+    "[Hb(g/dL)／RBC(10⁶/μL)]× 10",
+    "[Hct(%)／RBC(10⁶/μL)]× 10",
     "[Hct(%)／Hb(g/dL)]× 100",
-    "[Hb(g/dL)／RBC(106/μL)]× 100"
+    "[Hb(g/dL)／RBC(10⁶/μL)]× 100"
    ],
    "a": 1,
    "exp": "✅ (B) MCV = Hct(%)／RBC(×10^6/μL) × 10，單位為 fL，是平均紅血球體積的標準公式。\n❌ (A) 此組合為 MCH 的錯誤計算型式，混用了 Hb 與 RBC 且係數錯誤。\n❌ (C) Hct／Hb × 100 並非 MCV 公式。\n❌ (D) Hb／RBC × 100 亦非任何標準血球指數公式。\n📚 出處：血液學血液指數計算；MCV＝Hct(%)／RBC(10^6/μL)×10 fL。"
@@ -203,10 +203,10 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt2'] = {
    "type": "single",
    "q": "一個血球幹細胞經過20次分裂後，一般可以產生約多少顆成熟血球？",
    "o": [
-    "102",
-    "104",
-    "106",
-    "108"
+    "10²",
+    "10⁴",
+    "10⁶",
+    "10⁸"
    ],
    "a": 2,
    "exp": "✅ (C) 造血幹細胞每次分裂約可倍增，經 20 次分裂理論上可產生約 2^20 ≈ 10^6 顆成熟血球。\n❌ (A) 10^2 太少，僅相當約 7 次分裂的產量。\n❌ (B) 10^4 約為 13～14 次分裂的產量。\n❌ (D) 10^8 需約 27 次分裂，超過 20 次之理論值。\n📚 出處：造血細胞增殖動力學；2^20 ≈ 10^6 之數量級估算。"
@@ -653,7 +653,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt2'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下列何者會抑制血小板凝集？ ①fibrinogen ②ATP ③prostaglandin I2 ④nitric oxide",
+   "q": "下列何者會抑制血小板凝集？ ①fibrinogen ②ATP ③prostaglandin I₂ ④nitric oxide",
    "o": [
     "②④",
     "③④",
@@ -838,7 +838,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt2'] = {
    "q": "下列何者為血小板表面thrombin受器？",
    "o": [
     "Protease-activated receptor 1（PAR1）",
-    "P2Y1",
+    "P2Y₁",
     "GPVI",
     "Thromboxane receptor"
    ],
@@ -851,7 +851,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt2'] = {
    "type": "single",
    "q": "下列何者是adenosine diphosphate（ADP）誘導血小板活化之受器（receptor）？",
    "o": [
-    "P2Y12",
+    "P2Y₁₂",
     "Protease activator receptors",
     "Glycoprotein IV",
     "Glycoprotein Ia/IIa"
@@ -907,10 +907,10 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt2'] = {
    "type": "single",
    "q": "下列何者是維生素K拮抗劑作用的目標？",
    "o": [
-    "Vitamin K3",
+    "Vitamin K₃",
     "Vitamin K epoxide reductase（VKOR）complex 1",
     "Vitamin K carboxylase",
-    "Vitamin K1"
+    "Vitamin K₁"
    ],
    "a": 1,
    "exp": "✅ (B) 維生素 K 拮抗劑（如 warfarin）抑制 vitamin K epoxide reductase（VKOR）complex 1，使 vitamin K 無法還原成 reduced form，進而阻斷 vitamin K 依賴凝血因子（II、VII、IX、X）之 γ-羧化。VKORC1 基因多型性亦影響 warfarin 劑量。\n❌ (A) Vitamin K3（menadione）為合成維生素 K，是補充品而非拮抗劑作用目標。\n❌ (C) Vitamin K carboxylase（γ-glutamyl carboxylase）是執行羧化反應的酵素，並非 warfarin 直接抑制的目標。\n❌ (D) Vitamin K1（phylloquinone）為天然維生素 K，是 VKOR 的受質，非拮抗劑目標。\n📚 出處：Goodman & Gilman's Pharmacological Basis of Therapeutics，Anticoagulants 章節；VKORC1 抑制機轉。"
@@ -989,7 +989,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt2'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "R1R1病友，輸血形成之Rh血型系統抗體最常見者為：",
+   "q": "R¹R¹病友，輸血形成之Rh血型系統抗體最常見者為：",
    "o": [
     "anti-D",
     "anti-e",

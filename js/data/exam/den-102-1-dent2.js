@@ -433,7 +433,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent2'] = {
    "type": "single",
    "q": "有關石膏（plaster）的敘述，何者正確？",
    "o": [
-    "其化學成分為CaSO4‧2H2O",
+    "其化學成分為CaSO₄‧2H₂O",
     "加水調拌之反應為吸熱",
     "根據熱圖（thermograms）分析，生石膏（gypsum）在110~130℃處有明顯吸熱反應，轉變成石膏（plaster）",
     "水粉（W/P）比增加，壓縮（compression）強度增加"
@@ -533,8 +533,8 @@ window.APP_EXAM_PAPERS['den-102-1-dent2'] = {
    "o": [
     "β",
     "γ",
-    "γ2",
-    "γ1"
+    "γ₂",
+    "γ₁"
    ],
    "a": 2,
    "exp": "✅ (C) γ2 相（Sn8Hg）強度最低、最易腐蝕，是傳統低銅汞齊邊緣崩壞的元凶；高銅汞齊藉消除 γ2 相而大幅改善邊緣完整性。\n❌ (A) β 相不是決定邊緣崩壞的關鍵相。\n❌ (B) γ 相是未反應的銀錫合金顆粒，強度高。\n❌ (D) γ1 相是基質相，性質相對安定。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，汞齊章節"
@@ -701,9 +701,9 @@ window.APP_EXAM_PAPERS['den-102-1-dent2'] = {
    "type": "single",
    "q": "下列何種成分不是牙科陶瓷（dental porcelain）之主要組成？",
    "o": [
-    "Al2O3",
-    "SiO2",
-    "K2O",
+    "Al₂O₃",
+    "SiO₂",
+    "K₂O",
     "CaO"
    ],
    "a": 3,
@@ -883,10 +883,10 @@ window.APP_EXAM_PAPERS['den-102-1-dent2'] = {
    "type": "single",
    "q": "細胞內的抗原（intracellular antigen）是經由下列何方式呈獻給T細胞？",
    "o": [
-    "由Class I MHC分子呈獻給CD4+ T lymphocyte",
-    "由Class I MHC分子呈獻給CD8+ T lymphocyte",
-    "由Class II MHC分子呈獻給CD4+ T lymphocyte",
-    "由Class II MHC分子呈獻給CD8+ T lymphocyte"
+    "由Class I MHC分子呈獻給CD4⁺ T lymphocyte",
+    "由Class I MHC分子呈獻給CD8⁺ T lymphocyte",
+    "由Class II MHC分子呈獻給CD4⁺ T lymphocyte",
+    "由Class II MHC分子呈獻給CD8⁺ T lymphocyte"
    ],
    "a": 1,
    "exp": "✅ (B) 細胞內合成的抗原（病毒蛋白、腫瘤抗原）經蛋白酶體降解後由第一類 MHC 呈獻給 CD8 陽性的細胞毒性 T 細胞。\n❌ (A) 第一類 MHC 不呈獻給 CD4 陽性細胞。\n❌ (C) 第二類 MHC 呈獻的是吞噬而來的外源性抗原。\n❌ (D) 第二類 MHC 對應的是 CD4 而非 CD8。\n📚 出處：Murray, Medical Microbiology，抗原呈獻章節"
@@ -995,7 +995,7 @@ window.APP_EXAM_PAPERS['den-102-1-dent2'] = {
    "type": "single",
    "q": "有關diazepam的敘述，下列何者錯誤？",
    "o": [
-    "會增加GABAＡ-Cl離子通道打開之頻率",
+    "會增加GABAA-Cl離子通道打開之頻率",
     "和barbitureates比較，有較大的therapeutic index",
     "不可用來治療因中樞系統引起之骨骼肌之痙攣",
     "每次給藥不可超過4個月"

@@ -583,7 +583,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph4'] = {
    "type": "single",
    "q": "有關對高血壓病人提供諮詢時，可建議病人調整生活飲食型態之敘述，下列何者錯誤？",
    "o": [
-    "維持BMI於18.5~24.9 kg/m2",
+    "維持BMI於18.5~24.9 kg/m²",
     "低脂乳品每天2~3份，減少飽合脂肪攝取量",
     "鈉攝取量不超過3.8 g/day",
     "鉀攝取量為4.7 g/day"
@@ -948,7 +948,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph4'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "張小弟3歲，因病接受治療，醫師開立mercaptopurine 75 mg/m2/day，製備為口服散劑，用藥指示為1包with breakfast and supper，若張小弟體表面積為0.67 m2，則應如何給藥？",
+   "q": "張小弟3歲，因病接受治療，醫師開立mercaptopurine 75 mg/m²/day，製備為口服散劑，用藥指示為1包with breakfast and supper，若張小弟體表面積為0.67 m²，則應如何給藥？",
    "o": [
     "每次約6.25 mg， 早晚各一次",
     "每次約12.5 mg， 一天一次",

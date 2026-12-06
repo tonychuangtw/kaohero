@@ -347,7 +347,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt1'] = {
    "type": "single",
    "q": "下列有關血紅素－氧解離曲線（hemoglobin-oxygen dissociation curve）右移之敘述，何者正確？",
    "o": [
-    "P50下降",
+    "P₅₀下降",
     "對氧的親和力增加",
     "使血紅素更易將氧釋入組織",
     "易發生在細胞低代謝率時"
@@ -388,7 +388,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "一位67歲男性患者，接受肺功能檢查發現，FEV1/FVC比值是正常，但FVC和總肺容量（total lung capacity,TLC）都低於預測值的80%，最有可能是何種疾病？（FEV1：一秒用力呼氣容積；FVC：用力肺活量）",
+   "q": "一位67歲男性患者，接受肺功能檢查發現，FEV₁/FVC比值是正常，但FVC和總肺容量（total lung capacity,TLC）都低於預測值的80%，最有可能是何種疾病？（FEV₁：一秒用力呼氣容積；FVC：用力肺活量）",
    "o": [
     "氣喘（asthma）",
     "慢性阻塞性肺病（chronic obstructive pulmonary diseases）",
@@ -402,12 +402,12 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt1'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "以肺量計測量阻塞性肺部疾病患者之肺功能之尖峰呼氣流速（PEFR）與一秒用力呼氣容積（FEV1），最可能發生下列何種狀況？",
+   "q": "以肺量計測量阻塞性肺部疾病患者之肺功能之尖峰呼氣流速（PEFR）與一秒用力呼氣容積（FEV₁），最可能發生下列何種狀況？",
    "o": [
-    "PEFR與FEV1皆低於預測值的80%",
-    "PEFR接近正常值，但FEV1低於預測值的80%",
-    "PEFR低於預測值的80%，但FEV1正常",
-    "PEFR與FEV1皆接近正常值"
+    "PEFR與FEV₁皆低於預測值的80%",
+    "PEFR接近正常值，但FEV₁低於預測值的80%",
+    "PEFR低於預測值的80%，但FEV₁正常",
+    "PEFR與FEV₁皆接近正常值"
    ],
    "a": 0,
    "exp": "✅ (A) 阻塞性肺病患者因氣道阻力增加、呼氣氣流受限，尖峰呼氣流速（PEFR）與一秒用力呼氣容積（FEV1）都會低於預測值的 80%。\n❌ (B) 阻塞性肺病 PEFR 也會下降，不會接近正常而只有 FEV1 低。\n❌ (C) 反之，PEFR 與 FEV1 通常同步下降，不會出現 PEFR 低而 FEV1 正常。\n❌ (D) 兩者皆接近正常值表示肺功能正常，與「阻塞性肺病」定義矛盾。\n📚 出處：臨床生理學與病理學－肺功能檢查，阻塞型障礙之 PEFR、FEV1 判讀"
@@ -420,7 +420,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt1'] = {
    "o": [
     "在阻塞性肺部疾病會下降",
     "受檢者以最快速深呼吸60秒而測得",
-    "MVV一般約等於40倍的FEV1",
+    "MVV一般約等於40倍的FEV₁",
     "年輕人之MVV常大於100 L/min"
    ],
    "a": 1,

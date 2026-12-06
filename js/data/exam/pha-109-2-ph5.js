@@ -203,10 +203,10 @@ window.APP_EXAM_PAPERS['pha-109-2-ph5'] = {
    "type": "single",
    "q": "下列何種急性失代償性（decompensated）心衰竭的病人，適合長期給與口服藥，而不須使用注射性藥品？[註：cardiac index（CI）；pulmonary capillary wedge pressure（PCWP）]",
    "o": [
-    "CI＜2.2 L/min/m2且 PCWP＜18 mmHg",
-    "CI＜2.2 L/min/m2且 PCWP＞18 mmHg",
-    "CI＞2.2 L/min/m2且 PCWP＜18 mmHg",
-    "CI＞2.2 L/min/m2且 PCWP＞18 mmHg"
+    "CI＜2.2 L/min/m²且 PCWP＜18 mmHg",
+    "CI＜2.2 L/min/m²且 PCWP＞18 mmHg",
+    "CI＞2.2 L/min/m²且 PCWP＜18 mmHg",
+    "CI＞2.2 L/min/m²且 PCWP＞18 mmHg"
    ],
    "a": 2,
    "exp": "✅ (C) 心指數正常（＞2.2）且肺微血管楔壓正常（＜18 mmHg）者屬「暖而乾」的分型，血行動力學穩定，可用口服藥物維持治療，不需靜脈強心或利尿劑。\n❌ (A) 心指數低而楔壓不高屬「冷而乾」，需補充容積或強心支持。\n❌ (B) 心指數低且楔壓高屬「冷而濕」，最需靜脈用藥。\n❌ (D) 心指數正常但楔壓高屬「暖而濕」，需靜脈利尿或血管擴張劑。\n📚 出處：Applied Therapeutics，Acute Decompensated Heart Failure"
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph5'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列何種H2-receptor antagonists之potency最強？",
+   "q": "下列何種H₂-receptor antagonists之potency最強？",
    "o": [
     "cimetidine",
     "ranitidine",
@@ -457,7 +457,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph5'] = {
    "o": [
     "erythropoietin生成不足",
     "缺乏iron",
-    "缺乏folic acid及vitamin B12",
+    "缺乏folic acid及vitamin B₁₂",
     "hyperphosphatemia"
    ],
    "a": 3,
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph5'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "李先生胃潰瘍治癒後，若欲服用H2-receptor antagonists預防其復發，下列何者是最適當的選擇？",
+   "q": "李先生胃潰瘍治癒後，若欲服用H₂-receptor antagonists預防其復發，下列何者是最適當的選擇？",
    "o": [
     "cimetidine",
     "famotidine",
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "王先生60歲，接受cisplatin 60 mg/m2與 paclitaxel治療。依序回答下列三題。王先生最可能發生那些副作用？①骨髓抑制 ②過敏反應 ③心臟衰竭 ④感覺神經病變 ⑤出血性膀胱炎",
+   "q": "王先生60歲，接受cisplatin 60 mg/m²與 paclitaxel治療。依序回答下列三題。王先生最可能發生那些副作用？①骨髓抑制 ②過敏反應 ③心臟衰竭 ④感覺神經病變 ⑤出血性膀胱炎",
    "o": [
     "①④⑤",
     "②③④",

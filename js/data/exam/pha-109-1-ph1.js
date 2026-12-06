@@ -206,8 +206,8 @@ window.APP_EXAM_PAPERS['pha-109-1-ph1'] = {
    "type": "single",
    "q": "下列有關抗甲狀腺藥物iodides之敘述，何者正確？",
    "o": [
-    "可以抑制甲狀腺釋放T3及T4",
-    "可加強131I破壞甲狀腺",
+    "可以抑制甲狀腺釋放T₃及T₄",
+    "可加強¹³¹I破壞甲狀腺",
     "常於甲狀腺切除手術後使用",
     "不適用於治療甲狀腺風暴（thyroid storm）"
    ],
@@ -260,7 +260,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列何種利尿劑主要具有抑制腎小管回收NaHCO3之作用？",
+   "q": "下列何種利尿劑主要具有抑制腎小管回收NaHCO₃之作用？",
    "o": [
     "ethacrynic acid",
     "acetazolamide",
@@ -276,10 +276,10 @@ window.APP_EXAM_PAPERS['pha-109-1-ph1'] = {
    "type": "single",
    "q": "利尿劑hydrochlorothiazide主要作用在腎小管之遠曲小管，為下列何種回收鈉離子機制？",
    "o": [
-    "Na+/Cl- cotransporter",
-    "Na+/K+/2Cl- cotransporter",
-    "Na+/H+ exchanger",
-    "Na+ channel"
+    "Na⁺/Cl⁻ cotransporter",
+    "Na⁺/K⁺/2Cl⁻ cotransporter",
+    "Na⁺/H⁺ exchanger",
+    "Na⁺ channel"
    ],
    "a": 0,
    "exp": "✅ (A) thiazide 類利尿劑抑制遠曲小管管腔膜的 Na⁺-Cl⁻ 共同轉運蛋白（NCC），減少鈉氯再吸收。\n❌ (B) Na⁺-K⁺-2Cl⁻ 共同轉運蛋白位於亨利氏環上行支，是 loop 利尿劑的標的。\n❌ (C) Na⁺/H⁺ 交換體位於近曲小管，與碳酸酐酶功能相關。\n❌ (D) 上皮鈉通道位於集尿管，是 amiloride 的作用位置。\n📚 出處：Katzung，利尿劑章"
@@ -305,7 +305,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph1'] = {
    "q": "Cilostazol為一新型具有血管擴張作用的抗血小板藥，可用於治療間歇性跛行（intermittent claudication），其作用機制為何？",
    "o": [
     "phosphodiesterase inhibitor",
-    "thromboxane A2 receptor inhibitor",
+    "thromboxane A₂ receptor inhibitor",
     "NO donor",
     "calcium channel blocker"
    ],
@@ -318,10 +318,10 @@ window.APP_EXAM_PAPERS['pha-109-1-ph1'] = {
    "type": "single",
    "q": "Clopidogrel常與aspirin合用於治療不穩定型心絞痛，clopidogrel的藥理機制和藥物動力學下列何者正確？",
    "o": [
-    "P2Y12 receptor inhibitor，為prodrug，需被CYP2C19代謝成活性成分",
+    "P2Y₁₂ receptor inhibitor，為prodrug，需被CYP2C19代謝成活性成分",
     "P2Y ADP receptor inhibitor，為prodrug，需被CYP2C9代謝成活性成分",
     "P2X ATP receptor inhibitor，非prodrug，藥物作用程度也不會有個體差異",
-    "P2Y1 receptor inhibitor，非prodrug，但藥物作用程度會有個體差異"
+    "P2Y₁ receptor inhibitor，非prodrug，但藥物作用程度會有個體差異"
    ],
    "a": 0,
    "exp": "✅ (A) clopidogrel 是前驅藥，須經 CYP2C19（及其他 CYP）活化為活性硫醇代謝物，不可逆阻斷血小板 P2Y12 受體。\n❌ (B) 主要活化酵素是 CYP2C19，不是 CYP2C9。\n❌ (C) 它作用於 P2Y12（ADP 受體）且是前驅藥，療效有明顯的基因型個體差異。\n❌ (D) 阻斷的是 P2Y12 而非 P2Y1，且它確實是前驅藥。\n📚 出處：clopidogrel 仿單；CPIC 指引"
@@ -374,10 +374,10 @@ window.APP_EXAM_PAPERS['pha-109-1-ph1'] = {
    "type": "single",
    "q": "下列有關擬交感神經致效劑，何者錯誤？",
    "o": [
-    "選擇性beta2受體致效劑可用於治療氣喘",
+    "選擇性beta₂受體致效劑可用於治療氣喘",
     "選擇性beta受體拮抗劑可用於治療青光眼",
-    "選擇性alpha1受體致效劑可產生散瞳",
-    "選擇性alpha1受體拮抗劑可產生尿液滯留"
+    "選擇性alpha₁受體致效劑可產生散瞳",
+    "選擇性alpha₁受體拮抗劑可產生尿液滯留"
    ],
    "a": 3,
    "exp": "✅ (D) 本題選錯誤者。α1 受體拮抗劑（如 tamsulosin）鬆弛攝護腺與膀胱頸平滑肌，是「改善」排尿困難的藥，不會造成尿液滯留。\n❌ (A) 選擇性 β2 促效劑擴張支氣管，是氣喘的緩解用藥。\n❌ (B) β 阻斷劑（timolol）減少房水生成，用於青光眼。\n❌ (C) α1 促效劑（phenylephrine）收縮虹膜輻射肌造成散瞳。\n📚 出處：Katzung，自主神經藥物章"
@@ -386,7 +386,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列藥物對β2-adrenoceptor作用的選擇性強弱排列，何者正確？",
+   "q": "下列藥物對β₂-adrenoceptor作用的選擇性強弱排列，何者正確？",
    "o": [
     "isoproterenol＞epinephrine＞＞norepinephrine",
     "norepinephrine＞＞isoproterenol＞epinephrine",
@@ -442,7 +442,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph1'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列藥物何者為PGE1同類物，具有平滑肌鬆弛效用？",
+   "q": "下列藥物何者為PGE₁同類物，具有平滑肌鬆弛效用？",
    "o": [
     "alprostadil",
     "dinoprostone",

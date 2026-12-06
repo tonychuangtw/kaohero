@@ -253,7 +253,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt2'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "依據下圖，下列敘述何者正確？（橫軸為transmural pressure, cm H2O）",
+   "q": "依據下圖，下列敘述何者正確？（橫軸為transmural pressure, cm H₂O）",
    "o": [
     "A曲線為lung之pressure-volume curve",
     "B曲線為chest wall之pressure-volume curve",
@@ -312,9 +312,9 @@ window.APP_EXAM_PAPERS['rt-104-1-rt2'] = {
    "q": "動脈血之氣體分析與靜脈血之氣體分析，下列那一個項目在兩者之間差異性不大？",
    "o": [
     "pH",
-    "PO2",
-    "PCO2",
-    "HCO3-"
+    "PO₂",
+    "PCO₂",
+    "HCO₃⁻"
    ],
    "a": 3
   },
@@ -322,7 +322,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "一位因心衰竭而呼吸衰竭使用呼吸器患者，抽驗動脈氣體分析結果如下：pH = 7.47，PaCO2 = 42 mm Hg，PaO2 = 75 mm Hg，HCO3- = 30 mEq/L，SpO2：96％，FiO2，40％，下列診斷與敘述何者正確？①代謝性鹼中毒 ②呼吸性鹼中毒 ③需增大通氣量來降低 PaCO2 ④可能跟利尿劑使用有關",
+   "q": "一位因心衰竭而呼吸衰竭使用呼吸器患者，抽驗動脈氣體分析結果如下：pH = 7.47，PaCO₂ = 42 mm Hg，PaO₂ = 75 mm Hg，HCO₃⁻ = 30 mEq/L，SpO₂：96％，FiO₂，40％，下列診斷與敘述何者正確？①代謝性鹼中毒 ②呼吸性鹼中毒 ③需增大通氣量來降低 PaCO₂ ④可能跟利尿劑使用有關",
    "o": [
     "①②③④",
     "僅①③④",
@@ -336,12 +336,12 @@ window.APP_EXAM_PAPERS['rt-104-1-rt2'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "動脈血若置於室溫下超過 5 分鐘，做氣體分析時會影響到 PaO2 及 PaCO2 的正確性，下列何者是其變化？",
+   "q": "動脈血若置於室溫下超過 5 分鐘，做氣體分析時會影響到 PaO₂ 及 PaCO₂ 的正確性，下列何者是其變化？",
    "o": [
-    "PaO2↑，PaCO2↑",
-    "PaO2↑，PaCO2↓",
-    "PaO2↓，PaCO2↑",
-    "PaO2↓，PaCO2↓"
+    "PaO₂↑，PaCO₂↑",
+    "PaO₂↑，PaCO₂↓",
+    "PaO₂↓，PaCO₂↑",
+    "PaO₂↓，PaCO₂↓"
    ],
    "a": 2,
    "exp": "✅ (C) 在密閉、無氣泡的血樣中，血球採出後仍持續代謝，消耗氧並產生二氧化碳。室溫放置造成的典型變化是PaO₂下降、PaCO₂上升。\n❌ (A) 二氧化碳可增加，但氧會被消耗。\n❌ (B) 兩種氣體的變化方向都與血球代謝相反。\n❌ (D) 氧會下降，但二氧化碳會逐漸累積。\n📚 出處：血液氣體分析的分析前誤差與檢體代謝"
@@ -350,7 +350,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "為了維持體內酸鹼度平衡，人體內有許多緩衝液存在，除了重碳酸（HCO3-）之外，仍有許多物質具有緩衝液的效果，下列何者占主要的角色？",
+   "q": "為了維持體內酸鹼度平衡，人體內有許多緩衝液存在，除了重碳酸（HCO₃⁻）之外，仍有許多物質具有緩衝液的效果，下列何者占主要的角色？",
    "o": [
     "血紅素",
     "血漿中的蛋白質",
@@ -451,9 +451,9 @@ window.APP_EXAM_PAPERS['rt-104-1-rt2'] = {
    "q": "正常之全身血管阻力約為多少？",
    "o": [
     "900～1500 mm Hg/L/min",
-    "900～1500 dyne sec/cm5",
+    "900～1500 dyne sec/cm⁵",
     "100～250 mm Hg/L/min",
-    "100～250 dyne sec/cm5"
+    "100～250 dyne sec/cm⁵"
    ],
    "a": 1,
    "exp": "✅ (B) 全身血管阻力SVR＝80×（平均動脈壓－右心房壓）÷心輸出量。例如壓差75 mmHg、心輸出量5 L/min，得1200 dyn·s/cm⁵，落在B的範圍。\n❌ (A) 若使用mmHg/(L/min)，同一例為75÷5＝15，無須乘80。\n❌ (C) 100～250 mmHg/(L/min)遠高於正常全身阻力。\n❌ (D) 此單位正確，但數值較接近低阻力的肺循環。\n📚 出處：血流動力學中的全身血管阻力及單位換算"
@@ -503,7 +503,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "一位慢性阻塞性肺疾併肺心症患者，因低血氧血症（PaO2 = 56 mm Hg），經醫師建議，須長期經鼻管使用氧氣，白天流量為 1 L/min，夜間睡眠八小時需增加流量 1 L/min。今家屬打算準備氧氣鋼瓶以供居家長期使用，建議準備下列何種氧氣鋼瓶較適當且方便，約多久須再裝填？",
+   "q": "一位慢性阻塞性肺疾併肺心症患者，因低血氧血症（PaO₂ = 56 mm Hg），經醫師建議，須長期經鼻管使用氧氣，白天流量為 1 L/min，夜間睡眠八小時需增加流量 1 L/min。今家屬打算準備氧氣鋼瓶以供居家長期使用，建議準備下列何種氧氣鋼瓶較適當且方便，約多久須再裝填？",
    "o": [
     "H 鋼瓶 2000 psig，3.3天",
     "H 鋼瓶 2000 psig，4.4天",
@@ -517,7 +517,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "有關暴露於FiO2：100% 之氧氣下的生理變化，下列何者正確？",
+   "q": "有關暴露於FiO₂：100% 之氧氣下的生理變化，下列何者正確？",
    "o": [
     "暴露12-24小時，肺功能仍正常",
     "暴露25-30小時，肺順應性（compliance）降低",
@@ -599,7 +599,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt2'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "週早產兒，為預防 hyperoxia，須採用下列那一種監測方法？",
+   "q": "30 週早產兒，為預防 hyperoxia，須採用下列那一種監測方法？",
    "o": [
     "PtcO2（transcutaneous）",
     "PtcCO2（transcutaneous）",
@@ -700,9 +700,9 @@ window.APP_EXAM_PAPERS['rt-104-1-rt2'] = {
    "q": "下列那一位病人最需要濕氣治療？",
    "o": [
     "70歲，emphysema，使用nasal cannula 2 Lpm",
-    "50歲，chronic bronchitis，使用venturi-mask FiO2：50%",
-    "20歲，asthma，使用venturi-mask FiO2：28%",
-    "60歲，bronchiectasis，使用呼吸器FiO2：35%"
+    "50歲，chronic bronchitis，使用venturi-mask FiO₂：50%",
+    "20歲，asthma，使用venturi-mask FiO₂：28%",
+    "60歲，bronchiectasis，使用呼吸器FiO₂：35%"
    ],
    "a": 3,
    "exp": "✅ (D) 支氣管擴張患者常有分泌物清除困難。若經人工氣道接受呼吸器治療，鼻咽加濕功能又被繞過，最需要持續提供適當濕化。\n❌ (A) 鼻套管2 L/min仍保留上呼吸道加濕，通常不因這個流量而需要額外濕化。\n❌ (B) 文丘里面罩保留自然氣道，FiO₂ 50%本身不足以判定最需濕化。\n❌ (C) 氣喘及使用28%文丘里面罩本身均非最強適應條件。\n📚 出處：[AARC〈機械通氣期間的濕化〉第3節](https://www.aarc.org/wp-content/uploads/2014/08/12.05.0782.pdf)"
@@ -725,7 +725,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt2'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "Chronic bronchitis 病患，因痰分泌物黏稠，醫師囑：給與 bland aerosol 及 O2 therapy；病患之 BP：125/90 mm Hg、RR：28 bpm、SpO2：92％、口溫：35.5 ℃，下列何種設備適合此病患？",
+   "q": "Chronic bronchitis 病患，因痰分泌物黏稠，醫師囑：給與 bland aerosol 及 O₂ therapy；病患之 BP：125/90 mm Hg、RR：28 bpm、SpO₂：92％、口溫：35.5 ℃，下列何種設備適合此病患？",
    "o": [
     "nasal cannula + low flow humidifier",
     "venturi mask",
@@ -739,7 +739,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt2'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "在室溫 28 ℃ 下，使用 large volume nebulizer FiO2：40％，flow rate：8 Lpm，水溫隨使用時間產生變化，在下列何種溫度下，濕化效應較差？",
+   "q": "在室溫 28 ℃ 下，使用 large volume nebulizer FiO₂：40％，flow rate：8 Lpm，水溫隨使用時間產生變化，在下列何種溫度下，濕化效應較差？",
    "o": [
     "40 ℃",
     "28 ℃",
@@ -986,11 +986,11 @@ window.APP_EXAM_PAPERS['rt-104-1-rt2'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "穩定狀況之慢性阻塞性肺疾病人，為評估出國探親及航空旅行是否可行，徵詢您的意見。病人幾天前於門診執行的動脈血氣體分析（於room air下）結果顯示：pH = 7.39，PaCO2 =69 mm Hg，PaO2 = 75 mm Hg，SaO2 = 95% ；下列敘述何者正確？",
+   "q": "穩定狀況之慢性阻塞性肺疾病人，為評估出國探親及航空旅行是否可行，徵詢您的意見。病人幾天前於門診執行的動脈血氣體分析（於room air下）結果顯示：pH = 7.39，PaCO₂ =69 mm Hg，PaO₂ = 75 mm Hg，SaO₂ = 95%；下列敘述何者正確？",
    "o": [
-    "PaO2 > 70 mm Hg，航空旅行時可以不使用氧氣",
-    "PaO2< 80 mm Hg，航空旅行時應使用氧氣",
-    "PaCO2 > 60 mm Hg，航空旅行時應使用氧氣",
+    "PaO₂ > 70 mm Hg，航空旅行時可以不使用氧氣",
+    "PaO₂< 80 mm Hg，航空旅行時應使用氧氣",
+    "PaCO₂ > 60 mm Hg，航空旅行時應使用氧氣",
     "氣體分析結果錯誤，無法判讀"
    ],
    "a": 3,
@@ -1031,7 +1031,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt2'] = {
    "o": [
     "病人自己驅動進氣，臨床操作者需預設進氣的壓力",
     "PSV 可以流量或壓力作為驅動的敏感值（trigger sensitivity）",
-    "當進氣流量降到一預設值（平時在 15 L/min 或 50％ 的最高進氣流量）時或PSV超出原設定進氣壓 1 到 5 cm H2O 時，PSV 會轉換到吐氣循環",
+    "當進氣流量降到一預設值（平時在 15 L/min 或 50％ 的最高進氣流量）時或PSV超出原設定進氣壓 1 到 5 cm H₂O 時，PSV 會轉換到吐氣循環",
     "在 PSV 模式下，病人自己決定呼吸次數與吸氣時間"
    ],
    "a": 2,
@@ -1041,7 +1041,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt2'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "依據美國AARC氧氣治療「臨床照護指引」，PaO2 大於多少 mm Hg 將會抑制慢性高二氧化碳血症病患之呼吸換氣功能？",
+   "q": "依據美國AARC氧氣治療「臨床照護指引」，PaO₂ 大於多少 mm Hg 將會抑制慢性高二氧化碳血症病患之呼吸換氣功能？",
    "o": [
     "60",
     "70",
@@ -1058,8 +1058,8 @@ window.APP_EXAM_PAPERS['rt-104-1-rt2'] = {
    "q": "非侵襲性正壓通氣（noninvasive positive pressure ventilation，NPPV）在穩定重度慢性阻塞性肺疾（COPD）的應用仍有爭議；對這些合併有夜間通氣不足的病患，下列何者不適用NPPV？",
    "o": [
     "動脈血中 pH 值小於 7.30 者",
-    "動脈血中二氧化碳分壓（PaCO2）大或等於 55 mm Hg 者",
-    "動脈血中二氧化碳分壓（PaCO2）50-54 mm Hg 且夜間有缺氧現象者",
+    "動脈血中二氧化碳分壓（PaCO₂）大或等於 55 mm Hg 者",
+    "動脈血中二氧化碳分壓（PaCO₂）50-54 mm Hg 且夜間有缺氧現象者",
     "曾因血中二氧化碳滯積造成呼吸衰竭住院兩次者"
    ],
    "a": 0,
@@ -1101,7 +1101,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt2'] = {
    "o": [
     "氣囊充氣的壓力不宜超過氣管黏膜的微血管壓",
     "一般原則下氣囊內壓力以 20-25 mm Hg為 可接受範圍",
-    "當低於 25-30 cm H2O 已可密封氣道時，仍應將氣囊內壓升到 25-30 cm H2O",
+    "當低於 25-30 cm H₂O 已可密封氣道時，仍應將氣囊內壓升到 25-30 cm H₂O",
     "當人工氣道選用內徑太小或氣道內壓力過大時，常造成氣囊充氣壓力過高"
    ],
    "a": 2

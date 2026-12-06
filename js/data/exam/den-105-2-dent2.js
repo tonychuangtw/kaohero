@@ -881,8 +881,8 @@ window.APP_EXAM_PAPERS['den-105-2-dent2'] = {
    "q": "Class II major histocompatibility complex（MHC）分子呈獻抗原給下列何種細胞？",
    "o": [
     "B Cell",
-    "CD4+ T lymphocyte",
-    "CD8+ T lymphocyte",
+    "CD4⁺ T lymphocyte",
+    "CD8⁺ T lymphocyte",
     "Endothelial cell"
    ],
    "a": 1,
@@ -1137,7 +1137,7 @@ window.APP_EXAM_PAPERS['den-105-2-dent2'] = {
     "Iodine與chlorhexidine",
     "Iodine與phenol",
     "Phenol與chlorhexidine",
-    "Chlorhexidine與H2O2"
+    "Chlorhexidine與H₂O₂"
    ],
    "a": 0,
    "exp": "✅ (A) 碘製劑會使黏膜與牙面暫時染成黃褐色，chlorhexidine 長期使用則造成牙齒、舌背與贋復物的褐色染色，兩者都以染色著稱。\n❌ (B) 酚類不以染色為主要副作用。\n❌ (C) 酚類同上，配對不完整。\n❌ (D) 過氧化氫用於漂白，不會造成染色。\n📚 出處：Katzung, Basic and Clinical Pharmacology，消毒防腐劑章節"

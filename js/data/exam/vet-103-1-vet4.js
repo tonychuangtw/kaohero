@@ -849,7 +849,7 @@ window.APP_EXAM_PAPERS['vet-103-1-vet4'] = {
    "o": [
     "止吐劑metoclopramide",
     "輸液療法Lactated Ringer's solution",
-    "維生素B12",
+    "維生素B₁₂",
     "抗氧化劑S-adenosylmethionine"
    ],
    "a": 1,

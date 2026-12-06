@@ -190,7 +190,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt3'] = {
    "q": "在血清中鈣濃度的調節不受到下列何者影響？",
    "o": [
     "Parathyroid hormone",
-    "1,25(OH)2-vitamin D3",
+    "1,25(OH)₂-vitamin D₃",
     "Angiotensin",
     "Calcitonin"
    ],
@@ -218,7 +218,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt3'] = {
    "q": "下列何種維生素在過度服用的情形下最容易發生中毒症狀？",
    "o": [
     "維生素A",
-    "維生素B2",
+    "維生素B₂",
     "維生素C",
     "生物素（Biotin）"
    ],
@@ -288,8 +288,8 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt3'] = {
    "q": "電流法（Amperometry）最常被用於測量下列何者？",
    "o": [
     "pH",
-    "PCO2",
-    "PO2",
+    "PCO₂",
+    "PO₂",
     "Potassium"
    ],
    "a": 2,
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt3'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "有關α1-Antitrypsin（AAT）的敘述，下列何者正確？",
+   "q": "有關α₁-Antitrypsin（AAT）的敘述，下列何者正確？",
    "o": [
     "血漿蛋白電泳圖會出現在alpha 2區域",
     "在Acute-phase reaction（APR）時濃度會下降",
@@ -455,10 +455,10 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt3'] = {
    "type": "single",
    "q": "一分子的尿素（Urea）在水溶液中經尿素酶（Urease）分解產生下列何者？",
    "o": [
-    "一分子NH4+及一分子CO32-",
-    "二分子NH4+及一分子CO32-",
-    "一分子NH4+及二分子CO32-",
-    "二分子NH4+及二分子CO32-"
+    "一分子NH₄⁺及一分子CO₃²⁻",
+    "二分子NH₄⁺及一分子CO₃²⁻",
+    "一分子NH₄⁺及二分子CO₃²⁻",
+    "二分子NH₄⁺及二分子CO₃²⁻"
    ],
    "a": 1,
    "exp": "✅ (B) 尿素酶催化尿素水解：CO(NH2)2 + H2O → 2 NH4⁺ + CO3²⁻，產生二分子銨離子與一分子碳酸根。\n❌ (A) 銨離子數目錯誤，應為二分子。\n❌ (C) 碳酸根數目錯誤，應為一分子。\n❌ (D) 銨與碳酸根數目皆錯誤。\n📚 出處：臨床生化學「尿素酶法測定 BUN」"
@@ -554,9 +554,9 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt3'] = {
    "q": "糖尿病患須長期監控自身血糖，以避免相關併發症發生。下列何者是臨床上常用來監控血糖治療成效的生化指標？參考值為何？",
    "o": [
     "HbA1C，＜7%",
-    "HbA2，＜2%",
+    "HbA₂，＜2%",
     "HbA1C，＜3%",
-    "HbA2，＜1%"
+    "HbA₂，＜1%"
    ],
    "a": 0,
    "exp": "✅ (A) HbA1c 反映過去 2–3 個月平均血糖，是監控糖尿病治療成效的指標，一般控制目標為 <7%。\n❌ (B) HbA2 用於診斷 β-海洋性貧血帶因，非血糖指標。\n❌ (C) HbA1c <3% 並非合理控制目標。\n❌ (D) HbA2 <1% 無血糖監控意義。\n📚 出處：糖尿病照護指引「糖化血色素 HbA1c 監控」"
@@ -623,9 +623,9 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt3'] = {
    "type": "single",
    "q": "測定血糖時，下列何者為Glucose經由Glucose oxidase反應後產生？",
    "o": [
-    "O2",
-    "H2O2",
-    "H2O",
+    "O₂",
+    "H₂O₂",
+    "H₂O",
     "NADH"
    ],
    "a": 1,
@@ -763,8 +763,8 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt3'] = {
    "type": "single",
    "q": "在一血清酵素活性測試中，取10 μl之檢體加入240 μl之試劑，所測得之反應速率（△A/second）為0.02，將其換算成酵素活性（kat/L）後應為多少？【呈色物之莫耳吸光係數（Molar absorptivity）為0.5】",
    "o": [
-    "1×106",
-    "0.5×106",
+    "1×10⁶",
+    "0.5×10⁶",
     "1",
     "0.5"
    ],
@@ -861,9 +861,9 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt3'] = {
    "type": "single",
    "q": "關於甲狀腺激素（Thyroid hormone）製造與分泌的敘述，下列何者錯誤？",
    "o": [
-    "大部分的T3由甲狀腺製造與分泌",
-    "大部分的T4由甲狀腺製造與分泌",
-    "大部分的reverse T3（rT3）由T4轉變而來",
+    "大部分的T₃由甲狀腺製造與分泌",
+    "大部分的T₄由甲狀腺製造與分泌",
+    "大部分的reverse T₃（rT₃）由T₄轉變而來",
     "甲狀腺的製造與分泌受TSH調控"
    ],
    "a": 0,
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt3'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列何種情況不會造成血清K+ 離子降低？",
+   "q": "下列何種情況不會造成血清K⁺ 離子降低？",
    "o": [
     "Aldosterone降低",
     "腎小管酸中毒（Renal tubular acidosis）",
@@ -999,12 +999,12 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt3'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "有關鎂離子（Mg2+）的測試，下列何者錯誤？",
+   "q": "有關鎂離子（Mg²⁺）的測試，下列何者錯誤？",
    "o": [
     "檢體避免溶血",
     "檢體以Sodium citrate為抗凝劑",
     "可與Calmagite反應形成紅紫色產物",
-    "原子吸收光譜（AAS）為Mg2+測試之參考方法（Reference method）"
+    "原子吸收光譜（AAS）為Mg²⁺測試之參考方法（Reference method）"
    ],
    "a": 1,
    "exp": "✅ (B) 測定鎂一般使用血清或肝素抗凝血漿；sodium citrate 會與鎂螯合且稀釋檢體，不適合作為鎂測定的抗凝劑，故錯誤。\n❌ (A) 紅血球內鎂濃度遠高於血清，溶血會使結果偏高，應避免，敘述正確。\n❌ (C) Calmagite 與鎂形成紅紫色複合物，為常用呈色法，敘述正確。\n❌ (D) 原子吸收光譜法為鎂測定的參考方法，敘述正確。\n📚 出處：臨床生化學「鎂離子測定」章節，檢體處理與呈色法。"

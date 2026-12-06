@@ -1075,7 +1075,7 @@ window.APP_EXAM_PAPERS['den-105-2-dent1'] = {
    "type": "single",
    "q": "有關RNA轉錄（transcription）之敘述，何者正確？",
    "o": [
-    "RNA聚合酶（polymerase）以Mg2+離子為輔因子，其活性中心富含鹼性胺基酸，如Lys、Arg等",
+    "RNA聚合酶（polymerase）以Mg²⁺離子為輔因子，其活性中心富含鹼性胺基酸，如Lys、Arg等",
     "RNA產物（RNA transcript）之序列與模板股（template strand）DNA之序列相同",
     "transcription bubble僅存在於RNA聚合酶與DNA結合部位，在此處，RNA與DNA可形成雜交（hybrid）",
     "啟動子（promoter）是一段RNA，通常是RNA轉錄的起始點"
@@ -1129,7 +1129,7 @@ window.APP_EXAM_PAPERS['den-105-2-dent1'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種分子影像試劑（molecular-imaging agent）可以用來監測Ca2+的濃度變化？",
+   "q": "下列那一種分子影像試劑（molecular-imaging agent）可以用來監測Ca²⁺的濃度變化？",
    "o": [
     "rhodamine",
     "Fura-2",

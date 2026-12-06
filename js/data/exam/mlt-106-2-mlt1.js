@@ -35,7 +35,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt1'] = {
    "type": "single",
    "q": "下列何者屬於心電圖的雙極導（bipolar lead）？",
    "o": [
-    "V",
+    "V₄",
     "lead II",
     "aVF",
     "aVR"
@@ -165,10 +165,10 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt1'] = {
    "type": "single",
    "q": "此張心電圖的過渡帶（transitional zone）最接近：",
    "o": [
-    "V2",
-    "V3",
-    "V4",
-    "V5"
+    "V₂",
+    "V₃",
+    "V₄",
+    "V₅"
    ],
    "a": 1,
    "fig": "img/q/106100_308_11_11.webp"
@@ -191,7 +191,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt1'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "腦波記錄之標準10－20電極配置法，電極的名稱如F 、F 、C 、T 等，是指位於下列何處之電極？4 8 4 6",
+   "q": "腦波記錄之標準10－20電極配置法，電極的名稱如F₄、F₈、C₄、T₆等，是指位於下列何處之電極？",
    "o": [
     "大腦右半側",
     "大腦左半側",
@@ -572,7 +572,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt1'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "60歲男性病患有抽菸習慣且出現慢性咳嗽，其動脈血液氣體分析報告於室內空氣下，檢驗結果為pH=7.3、=39 mmHg、 =82 mmHg、HCO3- =40 mEq/L或增加，而且肺功能檢查 FEV1 和 FEV1/FVC 都明顯下降， 且一氧化碳擴散能力（DLco）下降， 此病患的判讀為：",
+   "q": "60歲男性病患有抽菸習慣且出現慢性咳嗽，其動脈血液氣體分析報告於室內空氣下，檢驗結果為pH=7.3、=39 mmHg、 =82 mmHg、HCO₃⁻ =40 mEq/L或增加，而且肺功能檢查 FEV1 和 FEV1/FVC 都明顯下降， 且一氧化碳擴散能力（DLco）下降， 此病患的判讀為：",
    "o": [
     "呼吸性酸中毒",
     "代謝性酸中毒",
@@ -1121,7 +1121,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt1'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "2歲女童發燒至39℃伴隨右膝關節腫脹，抽血檢查顯示WBC count 15,000 /mm3（60% 為嗜中性白血球），ESR 100 mm/hr，CRP 20 mg/dL。此女童最可能罹患下列何疾病？",
+   "q": "2歲女童發燒至39℃伴隨右膝關節腫脹，抽血檢查顯示WBC count 15,000 /mm³（60% 為嗜中性白血球），ESR 100 mm/hr，CRP 20 mg/dL。此女童最可能罹患下列何疾病？",
    "o": [
     "萊姆氏病（Lyme disease）",
     "嗜血流行感冒桿菌性關節炎（Haemophilus influenza arthritis）",

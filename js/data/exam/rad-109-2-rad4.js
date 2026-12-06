@@ -581,10 +581,10 @@ window.APP_EXAM_PAPERS['rad-109-2-rad4'] = {
    "type": "single",
    "q": "電腦斷層掃描時使用掃描視野（field of view，FOV）＝20 cm，512 × 512 matrix，切片厚度為5 mm，此檢查的體素（voxel）最接近下列何者？",
    "o": [
-    "14.5 mm3",
+    "14.5 mm³",
     "5 mm3",
-    "0.8 mm3",
-    "0.1 mm3"
+    "0.8 mm³",
+    "0.1 mm³"
    ],
    "a": 2,
    "exp": "✅ (C) 20 cm＝200 mm，像素邊長為 200÷512≈0.391 mm。體素體積＝0.391²×5≈0.763 mm³，最接近 0.8 mm³。\n❌ (A) 14.5 mm³ 對應的切面面積為 2.9 mm²，遠大於本題的 0.153 mm²。\n❌ (B) 5 mm 是切片厚度，仍須乘以切面內像素面積。\n❌ (D) 0.1 mm³ 過小，未反映 5 mm 的切片厚度。\n📚 出處：CT 取樣幾何「像素尺寸與體素體積」"
@@ -653,7 +653,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad4'] = {
    "o": [
     "longitudinal magnetization的訊號曲線與時間呈負相關",
     "transverse magnetization的訊號會逐漸增加",
-    "longitudinal magnetization的訊號不受T2的影響",
+    "longitudinal magnetization的訊號不受T₂的影響",
     "longitudinal magnetization與時間無關"
    ],
    "a": 2,

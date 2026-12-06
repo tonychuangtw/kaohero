@@ -176,7 +176,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "q": "頭部外傷病人，昏迷指數13分，額葉腦出血10 c.c.，下列處置何者最不適當？",
    "o": [
     "預防性投與抗癲癇藥物",
-    "血中二氧化碳濃度（PCO2）維持在35～40 mmHg",
+    "血中二氧化碳濃度（PCO₂）維持在35～40 mmHg",
     "開顱手術移除血塊，以降腦壓",
     "維持收縮壓在100 mmHg 以上"
    ],
@@ -288,7 +288,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "q": "使用雙側內乳動脈（internal mammary artery）做冠狀動脈繞道手術已被證實可以增加存活率，但某些病 人可能不適合，下列那一個病人最適合使用雙側內乳動脈進行繞道手術？",
    "o": [
     "60歲，高血壓，慢性肺阻塞疾病（COPD）使用吸入型支氣管擴張劑",
-    "70歲，糖化血色素（HbA1c）為6.0%，Body Mass Index（BMI）=35，eGFR=60 mL/min/1.73m2",
+    "70歲，糖化血色素（HbA1c）為6.0%，Body Mass Index（BMI）=35，eGFR=60 mL/min/1.73m²",
     "70歲，末期腎病變，雙手血壓收縮壓相差50 mmHg",
     "90歲，糖化血色素（HbA1c）為8.0%，總膽固醇=200 mg/dL，低密度膽固醇=100 mg/dL"
    ],
@@ -542,7 +542,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
     "Billroth I比II手術方式更易發生傾食症侯群（dumping syndrome）",
     "Billroth I比II手術方式更易發生鹼性逆流胃炎（alkaline reflux gastritis）",
     "輸出環症候群（efferent loop syndrome）比輸入環症候群（afferent loop syndrome）更易造成膽汁嘔 吐物或高胰澱粉酶現象",
-    "全胃切除需要補充維生素B12"
+    "全胃切除需要補充維生素B₁₂"
    ],
    "a": 3,
    "exp": "✅ (D) 全胃切除需要補充維生素 B12：正確，切除胃壁細胞後失去內在因子，維生素 B12 無法在迴腸末端吸收，必須終生注射補充。\n❌ (A) 畢氏一式比二式更易發生傾食症候群：恰好相反，畢氏「二式」因食物直接進入空腸、繞過十二指腸，傾食症候群更常見。\n❌ (B) 畢氏一式比二式更易發生鹼性逆流胃炎：同樣相反，二式的膽汁更容易逆流入殘胃。\n❌ (C) 輸出環症候群比輸入環症候群更易造成膽汁嘔吐與高胰澱粉酶：那是「輸入環」症候群的特徵——膽胰液滯留在輸入環，餐後脹痛後噴射性吐出大量膽汁而症狀緩解。\n📚 出處：Sabiston《Textbook of Surgery》第 21 版，胃手術後併發症章。"
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "83歲女性病患這兩年來經常在早晨餐前暈倒，進食後症狀可獲緩解。這次暈倒在路旁後被送至急診室檢查結 果：Na+ 136 mEq/L，K+ 2.9 mEq/L，Ca2+ 8.6 mg/dL，blood sugar 34 mg/dL，insulin: 16.4 μIU/mL， C-peptide: 3.29 ng/mL，free T4: 1.19 ng/dL，cortisol: 13.77 μg/dL，ACTH: 19.4 pg/dL，下列敘述 何者最不適當？",
+   "q": "83歲女性病患這兩年來經常在早晨餐前暈倒，進食後症狀可獲緩解。這次暈倒在路旁後被送至急診室檢查結 果：Na⁺ 136 mEq/L，K⁺ 2.9 mEq/L，Ca²⁺ 8.6 mg/dL，blood sugar 34 mg/dL，insulin: 16.4 μIU/mL， C-peptide: 3.29 ng/mL，free T4: 1.19 ng/dL，cortisol: 13.77 μg/dL，ACTH: 19.4 pg/dL，下列敘述 何者最不適當？",
    "o": [
     "應儘速輸注50 mL 50% glucose",
     "病患甦醒後應安排contrast-enhanced abdominal CT以確定腫瘤位置",

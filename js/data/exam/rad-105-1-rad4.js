@@ -1063,7 +1063,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad4'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "燭光／平方公尺（cd/m2）是那一種物理量的單位？",
+   "q": "燭光／平方公尺（cd/m²）是那一種物理量的單位？",
    "o": [
     "光通量（luminous flux）",
     "照度（illuminance）",

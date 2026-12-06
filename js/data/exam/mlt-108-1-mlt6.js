@@ -37,7 +37,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "o": [
     "ONPG (＋)",
     "phenylalanine deaminase (＋)",
-    "H2S (－)",
+    "H₂S (－)",
     "urease (－)"
    ],
    "a": 1,
@@ -376,7 +376,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "q": "下列何種生化反應可以區分Escherichia coli與Edwardsiella tarda？",
    "o": [
     "indole test",
-    "H2S",
+    "H₂S",
     "motility",
     "Voges-Proskauer test"
    ],
@@ -471,7 +471,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列何種細菌在TSI agar中會產生hydrogen sulfide（H2S）？",
+   "q": "下列何種細菌在TSI agar中會產生hydrogen sulfide（H₂S）？",
    "o": [
     "遲鈍愛德華氏菌（Edwardsiella tarda）",
     "宋內志賀氏桿菌（Shigella sonnei）",
@@ -841,9 +841,9 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "q": "在培養液稀釋法（broth dilution susceptibility test）中，偵測methicillin-resistant staphylococci需於Mueller-Hinton培養基中額外添加何物？",
    "o": [
     "2% NaCl",
-    "2% MgCl2",
+    "2% MgCl₂",
     "5% NaCl",
-    "5% MgCl2"
+    "5% MgCl₂"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：偵測 MRSA 等 methicillin-resistant staphylococci 時，Mueller-Hinton 培養基需額外添加 2% NaCl，以誘導 mecA 基因表現並正確判讀 oxacillin 抗藥性。\n❌ (B) 添加 2% MgCl2 並非用於葡萄球菌抗藥性偵測。\n❌ (C) 5% NaCl 濃度過高，會抑制細菌生長，非標準添加量。\n❌ (D) 5% MgCl2 非標準用法，與葡萄球菌抗藥性試驗無關。\n📚 出處：CLSI M100 手冊「Staphylococcus spp. 感受性試驗」節；臨床微生物學課本抗藥性試驗章。"
@@ -1009,7 +1009,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
    "q": "下列何種試驗可以區分白色念珠菌與新型隱球菌？",
    "o": [
     "glucose assimilation test",
-    "KNO3 utilization test",
+    "KNO₃ utilization test",
     "lactose fermentation test",
     "inositol assimilation test"
    ],

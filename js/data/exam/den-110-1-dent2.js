@@ -1126,7 +1126,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent2'] = {
     "dental fluorosis可算是一種慢性氟中毒",
     "ameloblasts較 odontoblasts對氟毒性敏感",
     "急性氟中毒，可產生 nausea、vomiting及diarrhea等症狀",
-    "氟中毒時，以含Na+之輸液洗胃可有效預防氟被系統吸收"
+    "氟中毒時，以含Na⁺之輸液洗胃可有效預防氟被系統吸收"
    ],
    "a": 3,
    "exp": "✅ (D) 急性氟中毒的急救是給予「含鈣」的物質（牛奶、氫氧化鈣或葡萄糖酸鈣）——鈣離子與氟結合成不溶的氟化鈣而阻止吸收；含鈉的溶液沒有這個結合能力，所以這句選錯了對象。\n❌ (A) 敘述正確：氟斑齒是發育期慢性氟過量的表現。\n❌ (B) 敘述正確：造釉細胞對氟的敏感度高於造牙本質細胞。\n❌ (C) 敘述正確：急性中毒以噁心、嘔吐與腹瀉為初期表現。\n📚 出處：Yagiela, Pharmacology and Therapeutics for Dentistry, 7th ed.（Fluoride toxicity）。"

@@ -763,10 +763,10 @@ window.APP_EXAM_PAPERS['doc-108-2-med1'] = {
    "type": "single",
    "q": "有關骨骼肌細胞的dihydropyridine receptors之敘述，下列何者正確？",
    "o": [
-    "為位於橫管膜（T tubule membrane）上的ligand-gated 鈣離子管道（Ca2+ channel）",
-    "為位於肌漿網（sarcoplasmic reticulum）上的voltage-gated鈣離子管道（Ca2+ channel）",
-    "為位於橫管膜（T tubule membrane）上的voltage-gated鈣離子管道（Ca2+ channel）",
-    "為位於肌漿網（sarcoplasmic reticulum）上的ligand-gated鈣離子管道（Ca2+ channel）"
+    "為位於橫管膜（T tubule membrane）上的ligand-gated 鈣離子管道（Ca²⁺ channel）",
+    "為位於肌漿網（sarcoplasmic reticulum）上的voltage-gated鈣離子管道（Ca²⁺ channel）",
+    "為位於橫管膜（T tubule membrane）上的voltage-gated鈣離子管道（Ca²⁺ channel）",
+    "為位於肌漿網（sarcoplasmic reticulum）上的ligand-gated鈣離子管道（Ca²⁺ channel）"
    ],
    "a": 2,
    "exp": "✅ (C) 二氫吡啶受體位於「橫小管膜」上，是電壓依賴性的 L 型鈣通道；在骨骼肌中它主要作為「電壓感應器」，去極化時構型改變直接以機械方式打開肌漿網上的 ryanodine 受體釋放鈣，不需要細胞外鈣內流。\n❌ (A) 位置對但性質錯：它是電壓依賴性而非配體依賴性。\n❌ (B) 位置錯：肌漿網上的是 ryanodine 受體。\n❌ (D) 位置與性質都錯。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. Excitation-Contraction Coupling；Boron & Boulpaep Medical Physiology, 3rd ed.。"
@@ -819,9 +819,9 @@ window.APP_EXAM_PAPERS['doc-108-2-med1'] = {
    "type": "single",
    "q": "下列有關副交感神經對心血管系統調控的敘述，何者正確？",
    "o": [
-    "刺激竇房結（SA node）上F型鈉離子通道（F-type Na+ channels），使細胞膜去極化",
+    "刺激竇房結（SA node）上F型鈉離子通道（F-type Na⁺ channels），使細胞膜去極化",
     "直接抑制cAMP 作用，延緩心室肌細胞收縮與放鬆的速率",
-    "活化β2 腎上腺素受體（β2 adrenergic receptors），造成血管舒張",
+    "活化β₂ 腎上腺素受體（β₂ adrenergic receptors），造成血管舒張",
     "增加竇房結（SA node）上鉀離子通透性，使細胞膜過極化"
    ],
    "a": 3,
@@ -918,8 +918,8 @@ window.APP_EXAM_PAPERS['doc-108-2-med1'] = {
    "q": "下列有關腎臟的逆流機制（countercurrent mechanism）的敘述，何者錯誤？",
    "o": [
     "主要是為了形成並維持腎臟髓質垂直性的滲透壓梯度",
-    "所需要的能量由亨氏管上升段粗枝（thick ascending limb of loop of Henle）的鈉-鉀腺苷三磷酸酶（Na+-K+ ATPase）提供",
-    "亨氏管上升段粗枝會利用鈉-氯協同運輸蛋白（Na+-Cl+ cotransporter）將鈉、氯離子分泌至腎小管管腔",
+    "所需要的能量由亨氏管上升段粗枝（thick ascending limb of loop of Henle）的鈉-鉀腺苷三磷酸酶（Na⁺-K⁺ ATPase）提供",
+    "亨氏管上升段粗枝會利用鈉-氯協同運輸蛋白（Na⁺-Cl⁺ cotransporter）將鈉、氯離子分泌至腎小管管腔",
     "直管（vasa recta）利用逆流交換（countercurrent exchange）的作用維持腎臟髓質垂直性的滲透壓梯度"
    ],
    "a": 2,
@@ -929,12 +929,12 @@ window.APP_EXAM_PAPERS['doc-108-2-med1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列有關腎小管對於鈉離子（Na+）再吸收的敘述，何者錯誤？",
+   "q": "下列有關腎小管對於鈉離子（Na⁺）再吸收的敘述，何者錯誤？",
    "o": [
     "近端腎小管主要由鈉－葡萄糖共同轉運蛋白（sodium-glucose cotransporter）負責",
-    "亨利氏環的上升段粗枝（thick ascending limb of loop of Henle）由鈉－鉀－氯協同轉運蛋白（Na+-K+-2Cl- cotransporter）負責",
+    "亨利氏環的上升段粗枝（thick ascending limb of loop of Henle）由鈉－鉀－氯協同轉運蛋白（Na⁺-K⁺-2Cl⁻ cotransporter）負責",
     "亨利氏環的上升段細枝（thin ascending limb of loop of Henle）由上皮鈉通道（epithelial sodium channel）負責",
-    "遠曲小管（distal convoluted tubule）由鈉－氯協同轉運蛋白（Na+-Cl- cotransporter）負責"
+    "遠曲小管（distal convoluted tubule）由鈉－氯協同轉運蛋白（Na⁺-Cl⁻ cotransporter）負責"
    ],
    "a": 2,
    "exp": "✅ (C) 錯的是這一項：亨利氏環上升段「細」枝對水不通透、對氯化鈉通透，鈉是靠濃度差被動擴散出去；上皮鈉通道（ENaC）位於集尿管的主細胞，受醛固酮調控（也是 amiloride 的作用位置）。\n❌ (A) 近端腎小管管腔面藉 SGLT2／SGLT1 把鈉與葡萄糖一起帶入，是鈉再吸收的重要途徑之一。\n❌ (B) 上升段粗枝以 NKCC2 再吸收鈉、鉀與氯，敘述正確。\n❌ (D) 遠曲小管以鈉氯共同運輸體（NCC）再吸收，thiazide 利尿劑即作用於此。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. Tubular Reabsorption and Secretion。"
@@ -1071,10 +1071,10 @@ window.APP_EXAM_PAPERS['doc-108-2-med1'] = {
    "type": "single",
    "q": "以NaOH強鹼滴定含有甘胺酸（glycine）的溶液，在pH＝12時，完成滴定過程，此時甘胺酸的主要化學式為 何？",
    "o": [
-    "NH3+—CH2—COOH",
-    "NH2—CH2—COO-",
-    "NH2—CH3+—COO-",
-    "NH3+—CH2—COO-"
+    "NH₃⁺—CH₂—COOH",
+    "NH₂—CH₂—COO⁻",
+    "NH₂—CH₃⁺—COO⁻",
+    "NH₃⁺—CH₂—COO⁻"
    ],
    "a": 1,
    "exp": "✅ (B) 甘胺酸有兩個可解離基團：羧基的 pKa 約 2.3、胺基的 pKa 約 9.6。pH 12 遠高於兩者，兩個基團都已去質子化，因此主要型態是胺基呈中性（—NH₂）、羧基帶負電（—COO⁻）。\n❌ (A) 這是強酸環境（pH 遠低於 2.3）下的完全質子化型態。\n❌ (C) 把質子畫在 α 碳上不符合化學結構。\n❌ (D) 這是兩性離子（zwitterion），存在於等電點附近（pH 約 6.0），不是 pH 12 的主要型態。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. Amino Acids, Peptides, and Proteins（Titration curves of amino acids）。"

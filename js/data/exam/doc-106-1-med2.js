@@ -302,7 +302,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med2'] = {
    "q": "有關細胞激素的功能，下列敘述何者錯誤？",
    "o": [
     "調節性T細胞（regulatory T cell）可以分泌TGF-β來抑制效應性T細胞（effector T cell）之功能",
-    "IL-6與TGF-β可以幫助CD4+ T細胞分化變成第十七型輔助性T細胞（T 17） H",
+    "IL-6與TGF-β可以幫助CD4⁺ T細胞分化變成第十七型輔助性T細胞（TH17）",
     "IL-17主要的功能為吸引嗜酸性白血球",
     "IL-4與IL-5主要由第二型輔助性T細胞（T 2）分泌而來，可以一起幫助B細胞產生IgE抗體 H"
    ],
@@ -327,12 +327,12 @@ window.APP_EXAM_PAPERS['doc-106-1-med2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "最近新上市一種抗氣喘藥物，您發現氣喘病人治療幾個月後，不僅相關臨床症狀消失，檢測血液中抗原特異 性IgE抗體效價也降低，而且也偵測不到抗原特異性CD4+ T細胞分泌的IL-4、IL-5及IL-13，這種抗氣喘藥物可 能具有調節免疫反應的功能，下列那種細胞最不可能與這種治療效果有關？",
+   "q": "最近新上市一種抗氣喘藥物，您發現氣喘病人治療幾個月後，不僅相關臨床症狀消失，檢測血液中抗原特異 性IgE抗體效價也降低，而且也偵測不到抗原特異性CD4⁺ T細胞分泌的IL-4、IL-5及IL-13，這種抗氣喘藥物可 能具有調節免疫反應的功能，下列那種細胞最不可能與這種治療效果有關？",
    "o": [
-    "第一型輔助性T細胞（T 1） H",
+    "第一型輔助性T細胞（TH1）",
     "T 1細胞 R",
-    "第十七型輔助性T細胞（T 17） H",
-    "CD4+ CD25+ T細胞"
+    "第十七型輔助性T細胞（TH17）",
+    "CD4⁺ CD25⁺ T細胞"
    ],
    "a": 2,
    "exp": "✅ (C) 最不可能：這個藥物的效果是壓下「第二型（Th2）」免疫反應（IgE 與 IL-4、IL-5、IL-13 全面下降）；Th17 主導的是嗜中性球性發炎（與重度、類固醇抗性氣喘有關），與此療效機轉的關聯最小。\n❌ (A) Th1 分泌的干擾素 γ 可抑制 Th2 分化，是可能的機轉。\n❌ (B) 第一型調節性 T 細胞分泌 IL-10，能壓抑過敏反應。\n❌ (D) CD4+CD25+（FOXP3+）調節性 T 細胞是誘導過敏原耐受性的核心（減敏治療即靠它）。\n📚 出處：Janeway's Immunobiology, 10th ed., Ch. Allergy and Allergic Diseases。"
@@ -751,8 +751,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med2'] = {
    "o": [
     "阻斷甲狀腺攝取碘離子（thyroidal uptake of iodide）的作用",
     "抑制甲狀腺過氧化物酶催化反應（thyroid peroxidase-catalytic reaction）",
-    "其促進周邊將triiodothyronine（T ）及 tetraiodothyronine（T ）進行脫碘化作用（deiodination） 3 4",
-    "其具有抑制碘有機化（iodine organification）及減少triiodothyronine（T ）及 tetraiodothyronine（T ）釋放 3 4 的作用"
+    "其促進周邊將triiodothyronine（T₃）及 tetraiodothyronine（T₄）進行脫碘化作用（deiodination）",
+    "其具有抑制碘有機化（iodine organification）及減少triiodothyronine（T₃）及 tetraiodothyronine（T₄）釋放的作用"
    ],
    "a": 0,
    "exp": "✅ (A) 過氯酸鹽（perchlorate）是碘的競爭性抑制劑——它阻斷甲狀腺濾泡細胞基底膜上的鈉碘同向運輸體（NIS），使甲狀腺無法攝取碘（臨床上也用於 amiodarone 引起的甲狀腺毒症）。\n❌ (B) 抑制甲狀腺過氧化酶的是 propylthiouracil 與 methimazole。\n❌ (C) 抑制周邊 T4 轉 T3 的是 propylthiouracil、高劑量乙型阻斷劑與類固醇。\n❌ (D) 抑制碘有機化與荷爾蒙釋放的是大劑量碘（Wolff-Chaikoff 效應）。\n📚 出處：Katzung Basic & Clinical Pharmacology, 15th ed., Ch. Thyroid and Antithyroid Drugs。"
@@ -973,8 +973,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med2'] = {
    "type": "single",
    "q": "Ranolazine為一新穎抗心絞痛藥物，其作用機轉為何？",
    "o": [
-    "抑制late component of the Na+ current",
-    "活化rapid component of the delayed rectifier K+ current",
+    "抑制late component of the Na⁺ current",
+    "活化rapid component of the delayed rectifier K⁺ current",
     "nitric oxide donor",
     "alpha-1 adrenergic receptor blocker"
    ],
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med2'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物屬於長效型β -adrenergic agonist，不得用於急性氣喘發作？ 2",
+   "q": "下列何種藥物屬於長效型β₂-adrenergic agonist，不得用於急性氣喘發作？",
    "o": [
     "salbutamol",
     "salmeterol",
@@ -1139,7 +1139,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med2'] = {
    "n": 81,
    "pt": 1,
    "type": "single",
-   "q": "培養正常的纖維母細胞，經過放射線照射後，再測其細胞週期的變化，經分析後發現80％的細胞週期停留在 G1 phase。細胞週期的變化與下列何者關係最少？",
+   "q": "培養正常的纖維母細胞，經過放射線照射後，再測其細胞週期的變化，經分析後發現80％的細胞週期停留在 G₁ phase。細胞週期的變化與下列何者關係最少？",
    "o": [
     "細胞的DNA破壞",
     "p21的活化",
@@ -1181,7 +1181,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med2'] = {
    "n": 84,
    "pt": 1,
    "type": "single",
-   "q": "60歲男性因喉嚨疼痛與潰瘍在就醫時被發現血中白血球增加（50×103/µL；參考區間為4.8-10.8×103/µL）， 紅血球、血小板數目減少。骨髓切片顯示骨髓中細胞佔70-80%，大部分都是中等大小原始細胞（blast cells），細胞質中有非常多火紅顆粒及針狀小體。染色體檢查發現有t（15;17）的染色體轉位。下列何者為最 可能的診斷？",
+   "q": "60歲男性因喉嚨疼痛與潰瘍在就醫時被發現血中白血球增加（50×10³/µL；參考區間為4.8-10.8×10³/µL）， 紅血球、血小板數目減少。骨髓切片顯示骨髓中細胞佔70-80%，大部分都是中等大小原始細胞（blast cells），細胞質中有非常多火紅顆粒及針狀小體。染色體檢查發現有t（15;17）的染色體轉位。下列何者為最 可能的診斷？",
    "o": [
     "骨髓化生不良症候群（myelodysplastic syndrome）",
     "蘭格罕組織球增生症（Langerhans cell histiocytosis）",

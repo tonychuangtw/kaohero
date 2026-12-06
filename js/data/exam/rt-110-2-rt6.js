@@ -35,9 +35,9 @@ window.APP_EXAM_PAPERS['rt-110-2-rt6'] = {
    "type": "single",
    "q": "使用呼吸器治療的病人若病情好轉，往往可以脫離機械通氣。下列是拔管（extubation）前的重要呼吸參數，何者錯誤？",
    "o": [
-    "血氧飽和度（oxygen saturation，SpO2）＞85%",
+    "血氧飽和度（oxygen saturation，SpO₂）＞85%",
     "淺快呼吸指標（rapid shallow breathing index，RSBI）＜105 breaths/min/L",
-    "最大吸氣負壓（maximum negative inspiratory pressure，PImax）＜-20～-30 cm H2O",
+    "最大吸氣負壓（maximum negative inspiratory pressure，PImax）＜-20～-30 cm H₂O",
     "自發性潮氣容積（spontaneous tidal volume）＞5 mL/kg （理想體重下）"
    ],
    "a": 0,
@@ -61,12 +61,12 @@ window.APP_EXAM_PAPERS['rt-110-2-rt6'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "當PaCO2急性改變時，可預測的動脈pH值的變化，下列何者正確？",
+   "q": "當PaCO₂急性改變時，可預測的動脈pH值的變化，下列何者正確？",
    "o": [
-    "當PaCO2為50時，pH＝7.3",
-    "當PaCO2為30時，pH＝7.5",
-    "當PaCO2為55時，pH＝7.35",
-    "當PaCO2為25時，pH＝7.6"
+    "當PaCO₂為50時，pH＝7.3",
+    "當PaCO₂為30時，pH＝7.5",
+    "當PaCO₂為55時，pH＝7.35",
+    "當PaCO₂為25時，pH＝7.6"
    ],
    "a": 1,
    "exp": "✅ (B) 以 pH 7.40、PaCO₂ 40 mmHg 為基準，PaCO₂ 急降至 30 時，若 HCO₃⁻ 約為 22，則 pH＝6.1＋log₁₀[22÷(0.03×30)]≈7.49，符合約 7.5。\n❌ (A) 急升至 50 時，以 HCO₃⁻ 約 25 估算，pH 約 7.32，典型估值高於 7.30。\n❌ (C) 急升至 55 時，預期 pH 約 7.29，酸化幅度較選項明顯。\n❌ (D) 急降至 25 時，預期 pH 約 7.55，未達 7.60。\n📚 出處：酸鹼平衡概念「Henderson–Hasselbalch 方程式與急性呼吸性酸鹼變化」"
@@ -262,7 +262,7 @@ window.APP_EXAM_PAPERS['rt-110-2-rt6'] = {
    "o": [
     "都可見到血液中的嗜酸性白血球（eosinophil）數目上升",
     "血液中的免疫球蛋白E（IgE）濃度可能會上升",
-    "動脈血液氣體分析可能呈現二氧化碳分壓（PaCO2）下降",
+    "動脈血液氣體分析可能呈現二氧化碳分壓（PaCO₂）下降",
     "支氣管激發試驗（provocation test）可能出現偽陰性"
    ],
    "a": 0,
@@ -302,8 +302,8 @@ window.APP_EXAM_PAPERS['rt-110-2-rt6'] = {
    "type": "single",
    "q": "一位78歲男性病人，為嚴重慢性阻塞性肺病（Group D COPD）病人，若病況需要考慮長期使用非侵襲性陽壓呼吸器及長期使用鼻管氧氣治療，下列檢驗結果何者最不可能為治療前判斷的依據？",
    "o": [
-    "動脈血液氣體分析HCO - = 28（正常值23～25）",
-    "動脈血液氣體分析PaCO = 42（正常值42～45 mm Hg）",
+    "動脈血液氣體分析HCO₃⁻ = 28（正常值23～25）",
+    "動脈血液氣體分析PaCO₂ = 42（正常值42～45 mm Hg）",
     "胸部X光呈現過度充氣現象",
     "血紅素（Hb）= 17 g/dL（男性正常值13～15 g/dL）"
    ],
@@ -314,7 +314,7 @@ window.APP_EXAM_PAPERS['rt-110-2-rt6'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "在慢性阻塞性肺病（chronic obstructive pulmonary disease，COPD）患者，當第一秒用力吐氣容積（forcedexpiratory volume in one second，FEV1）下降到多少時，容易出現血液二氧化碳分壓（PaCO2）過高的現象？",
+   "q": "在慢性阻塞性肺病（chronic obstructive pulmonary disease，COPD）患者，當第一秒用力吐氣容積（forcedexpiratory volume in one second，FEV₁）下降到多少時，容易出現血液二氧化碳分壓（PaCO₂）過高的現象？",
    "o": [
     "< 2.5 L",
     "< 2.5 L/min",
@@ -332,7 +332,7 @@ window.APP_EXAM_PAPERS['rt-110-2-rt6'] = {
    "o": [
     "因呼吸道阻塞呈現不可逆性，患者不應使用短效支氣管擴張劑",
     "長效型支氣管擴張劑有助於降低急性惡化的發生率",
-    "吸入型類固醇，能夠減緩第一秒用力吐氣容積（forced expiratory volume in one second，FEV1）每年下降的速度",
+    "吸入型類固醇，能夠減緩第一秒用力吐氣容積（forced expiratory volume in one second，FEV₁）每年下降的速度",
     "吸入型類固醇有助於降低急性惡化及肺部感染的發生率"
    ],
    "a": 1
@@ -341,11 +341,11 @@ window.APP_EXAM_PAPERS['rt-110-2-rt6'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "慢性阻塞性肺病（COPD）病人，走路時跟不上和他同年紀的朋友，甚至需要停下來喘口氣，定期回診一年來，醫師未曾因急性惡化給予特別治療。這次肺功能檢查（post-bronchodilator test）顯示FEV1/FVC：60%，FEV1為正常預測值的60%，下列何種治療藥物最不適宜？",
+   "q": "慢性阻塞性肺病（COPD）病人，走路時跟不上和他同年紀的朋友，甚至需要停下來喘口氣，定期回診一年來，醫師未曾因急性惡化給予特別治療。這次肺功能檢查（post-bronchodilator test）顯示FEV₁/FVC：60%，FEV₁為正常預測值的60%，下列何種治療藥物最不適宜？",
    "o": [
-    "長效乙二型交感神經刺激劑（long-acting β2 agonist，LABA）",
+    "長效乙二型交感神經刺激劑（long-acting β₂ agonist，LABA）",
     "長效抗膽鹼藥物（long acting anti-muscarinics，LAMA）",
-    "長效乙二型交感神經刺激劑（long-acting β2 agonist，LABA）合併長效抗膽鹼藥物（long acting anti-muscarinics，LAMA）",
+    "長效乙二型交感神經刺激劑（long-acting β₂ agonist，LABA）合併長效抗膽鹼藥物（long acting anti-muscarinics，LAMA）",
     "吸入型類固醇（inhaled corticosteroid）"
    ],
    "a": 3,
@@ -355,12 +355,12 @@ window.APP_EXAM_PAPERS['rt-110-2-rt6'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "慢性阻塞性肺病（COPD）病人使用乙二型交感神經刺激劑（ß2-agonist）之副作用，下列何者錯誤？",
+   "q": "慢性阻塞性肺病（COPD）病人使用乙二型交感神經刺激劑（ß₂-agonist）之副作用，下列何者錯誤？",
    "o": [
     "心跳變快",
     "手抖",
     "高血鉀",
-    "暫時性動脈血氧分壓（PaO2）下降"
+    "暫時性動脈血氧分壓（PaO₂）下降"
    ],
    "a": 2,
    "exp": "✅ (C) β₂ 刺激劑促使鉀離子由血液移入細胞，可能引起低血鉀，選項把變化方向寫反了。\n❌ (A) 劑量較高時可出現心悸或心跳加快。\n❌ (B) 骨骼肌的 β₂ 受體受刺激，可出現細微手抖。\n❌ (D) 肺血流重新分布可使通氣與灌流暫時失衡，造成 PaO₂ 短暫下降。\n📚 出處：支氣管擴張劑藥理概念「β₂ 刺激劑的不良反應」"
@@ -937,7 +937,7 @@ window.APP_EXAM_PAPERS['rt-110-2-rt6'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下圖5分鐘睡眠紀錄顯示之呼吸事件為何者？（圖中頻道由上往下依序為C3-A2，C4-A1，O1- A2：腦電圖；LEOG，REOG：眼動圖；EMG：頦下肌電圖；LEMG：前脛骨肌電圖；ECG：心電圖；RR:心搏速率；THO：胸部呼吸動作；ABD：腹部呼吸動作；FLOW：口鼻溫度呼吸氣流；MicL：鼾聲；SaO2：血氧飽和度；Body：睡眠體位。）",
+   "q": "下圖5分鐘睡眠紀錄顯示之呼吸事件為何者？（圖中頻道由上往下依序為C3-A2，C4-A1，O1- A2：腦電圖；LEOG，REOG：眼動圖；EMG：頦下肌電圖；LEMG：前脛骨肌電圖；ECG：心電圖；RR:心搏速率；THO：胸部呼吸動作；ABD：腹部呼吸動作；FLOW：口鼻溫度呼吸氣流；MicL：鼾聲；SaO₂：血氧飽和度；Body：睡眠體位。）",
    "o": [
     "陳氏呼吸",
     "混合型呼吸中止",

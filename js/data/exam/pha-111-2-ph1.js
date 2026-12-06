@@ -206,7 +206,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph1'] = {
     "可拮抗子宮之progesterone受體",
     "可當作性行為後避孕藥",
     "只能在懷孕七週內產生墮胎效果",
-    "常和PGI2製劑合併使用以增強墮胎效果"
+    "常和PGI₂製劑合併使用以增強墮胎效果"
    ],
    "a": 3,
    "exp": "✅ (D) 敘述錯誤：搭配使用以增強子宮收縮的是前列腺素 E1 類似物 misoprostol，不是前列環素製劑。\n❌ (A) 正確：它是黃體素受體的拮抗劑。\n❌ (B) 正確：高劑量單次給藥可作為事後避孕。\n❌ (C) 正確：其終止妊娠的適應症限於懷孕早期。\n📚 出處：mifepristone 的臨床應用，藥理學。"
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph1'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列何種利尿劑為肝硬化（cirrhosis）之禁用藥物，可能導致尿液鹼化而減少尿NH +排出，而造成高血氨（hyperammonemia）及肝腦病變（hepatic encephalopathy）併發症？",
+   "q": "下列何種利尿劑為肝硬化（cirrhosis）之禁用藥物，可能導致尿液鹼化而減少尿NH₄⁺排出，而造成高血氨（hyperammonemia）及肝腦病變（hepatic encephalopathy）併發症？",
    "o": [
     "furosemide",
     "acetazolamide",
@@ -259,8 +259,8 @@ window.APP_EXAM_PAPERS['pha-111-2-ph1'] = {
    "type": "single",
    "q": "NSAIDs類藥物（例如indomethacin）可能會影響nephrotic syndrome或hepatic cirrhosis病人服用furosemide的利尿作用，其影響的機制為何？",
    "o": [
-    "抑制PGE2生成",
-    "抑制Na+/K+/2Cl- transporter",
+    "抑制PGE₂生成",
+    "抑制Na⁺/K⁺/2Cl⁻ transporter",
     "抑制COX-1",
     "抑制尿酸排除"
    ],
@@ -499,7 +499,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph1'] = {
    "o": [
     "levodopa和carbidopa凝膠劑型，經由持久的胃造瘻給藥，以治療患帕金森氏症的重症病人",
     "Rytary是一長效劑型，減少藥物血中濃度之變動（fluctuation）",
-    "selegiline的藥理機制是抑制dopamine D2受體",
+    "selegiline的藥理機制是抑制dopamine D₂受體",
     "levodopa和carbidopa合併使用是為了減少周邊levodopa轉變成dopamine"
    ],
    "a": 2,
@@ -796,10 +796,10 @@ window.APP_EXAM_PAPERS['pha-111-2-ph1'] = {
    "type": "single",
    "q": "下圖化合物的X為何種取代基時，其鎮靜安眠藥效最強？",
    "o": [
-    "OCH3",
-    "NH2",
+    "OCH₃",
+    "NH₂",
     "Cl",
-    "CH3"
+    "CH₃"
    ],
    "a": 2,
    "exp": "✅ (C) 苯二氮平母核第七位需要吸電子基才有最佳活性，氯原子兼具適當的吸電子能力與體積，是這一系列鎮靜安眠藥中活性最強的取代基。\n❌ (A) 甲氧基是推電子基，會使活性下降。\n❌ (B) 胺基同樣推電子，且極性過高不利進入中樞。\n❌ (D) 甲基既不吸電子也無助於受體結合。\n📚 出處：苯二氮平類的構效關係，藥物化學。",

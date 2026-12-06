@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt4'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列何者最主要誘導naïve CD4+ T細胞分化成為Th1細胞並分泌IFN-γ？",
+   "q": "下列何者最主要誘導naïve CD4⁺ T細胞分化成為Th1細胞並分泌IFN-γ？",
    "o": [
     "IL-2",
     "IL-4",

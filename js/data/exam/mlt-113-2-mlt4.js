@@ -21,7 +21,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt4'] = {
    "type": "single",
    "q": "下列有關主要組織相容性複合體（major histocompatibility complex, MHC）的敘述，何者錯誤？",
    "o": [
-    "MHC class I由一條α chain和一條β2-microglobulin組合而成",
+    "MHC class I由一條α chain和一條β₂-microglobulin組合而成",
     "MHC class II由一條α chain和一條β chain組合而成",
     "MHC class I可結合8～10個胺基酸組成的胜肽抗原",
     "MHC class II可結合2～5個胺基酸組成的胜肽抗原"
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt4'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "小腸上皮內淋巴球（intraepithelial lymphocytes）表現的αＥ：β7 integrin分子，又稱為下列何者？",
+   "q": "小腸上皮內淋巴球（intraepithelial lymphocytes）表現的αE：β₇ integrin分子，又稱為下列何者？",
    "o": [
     "CD11",
     "CD18",

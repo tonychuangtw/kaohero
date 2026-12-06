@@ -52,7 +52,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt3'] = {
     "ATP和乙醯輔酶A（acetyl-CoA）",
     "ATP和磷酸烯醇丙酮酸（phosphoenolpyruvate）",
     "ATP和乳酸（lactate）",
-    "NAD+和乳酸（lactate）"
+    "NAD⁺和乳酸（lactate）"
    ],
    "a": 2,
    "exp": "✅ (C) 無氧糖解（醣解作用）中葡萄糖經10個步驟淨產生2個ATP與2個NADH；因缺氧無法進行氧化磷酸化，NADH由乳酸脫氫酶氧化回NAD+，同時丙酮酸還原成乳酸，故淨產物為ATP和乳酸。\n❌ (A) 乙醯輔酶A由丙酮酸去氫酶在有氧下生成，並非無氧糖解產物。\n❌ (B) 磷酸烯醇丙酮酸是醣解中間產物，會被進一步轉成丙酮酸，不累積為最終產物。\n❌ (D) NAD+是反應中循環再生的輔酶，並非淨生成的最終產物。\n📚 出處：Lippincott's 生物化學「醣解作用與乳酸發酵」"
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt3'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列何種胺基酸可作為人體合成NAD+的原料？",
+   "q": "下列何種胺基酸可作為人體合成NAD⁺的原料？",
    "o": [
     "苯丙胺酸（phenylalanine）",
     "甲硫胺酸（methionine）",
@@ -161,10 +161,10 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt3'] = {
    "type": "single",
    "q": "利用biuret method定量蛋白質時，需要下列那一種離子？",
    "o": [
-    "Ca2+",
-    "Cu2+",
-    "Mg2+",
-    "Zn2+"
+    "Ca²⁺",
+    "Cu²⁺",
+    "Mg²⁺",
+    "Zn²⁺"
    ],
    "a": 1,
    "exp": "✅ (B) Biuret法在鹼性環境下，銅離子（Cu2+）與蛋白質胜肽鍵形成紫藍色錯合物，於540 nm測定吸光值定量蛋白質，故需銅離子。\n❌ (A) 鈣離子不與胜肽鍵產生顏色反應，非此定量法所需。\n❌ (C) 鎂離子與蛋白質定量無關，常用於酵素反應活化。\n❌ (D) 鋅離子在部分酵素測定中使用，但非biuret反應關鍵離子。\n📚 出處：臨床化學「蛋白質定量法：Biuret method」"
@@ -206,7 +206,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt3'] = {
     "ceruloplasmin",
     "haptoglobin",
     "immunoglobulin",
-    "α2-macroglobulin"
+    "α₂-macroglobulin"
    ],
    "a": 0,
    "exp": "✅ (A) Wilson disease為銅代謝異常（ATP7B基因缺陷），導致銅沉積於肝、腦等器官，血中ceruloplasmin（藍胞漿素）濃度通常偏低，為評估此病的主要指標。\n❌ (B) Haptoglobin主要用於評估溶血性貧血。\n❌ (C) 免疫球蛋白用於評估免疫狀態或感染。\n❌ (D) α2-macroglobulin為蛋白酶抑制劑，與Wilson disease無關。\n📚 出處：Tietz 臨床化學「微量元素與Wilson disease」"
@@ -245,10 +245,10 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt3'] = {
    "type": "single",
    "q": "血漿中的滲透壓主要由何者貢獻？",
    "o": [
-    "Na+",
-    "Mg2+",
-    "K+",
-    "Fe2+"
+    "Na⁺",
+    "Mg²⁺",
+    "K⁺",
+    "Fe²⁺"
    ],
    "a": 0,
    "exp": "✅ (A) 血漿滲透壓主要由電解質貢獻，其中鈉離子（Na+）為細胞外液含量最豐富的陽離子，貢獻約占滲透壓的一半，臨床上常用2×[Na+]估算血漿滲透壓。\n❌ (B) 鎂離子在血中濃度低，對滲透壓貢獻極小。\n❌ (C) 鉀主要存在細胞內，血漿濃度遠低於鈉，貢獻較小。\n❌ (D) 鐵在血中含量甚微，幾乎不影響滲透壓。\n📚 出處：臨床化學「滲透壓與電解質」章節"
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt3'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "血液氣體分析PCO2為80 mmHg，HCO3-為24 mmol/L時，血液之pH約為下列何者？（公式：pH＝pKa＋log【bicarbonate／pCO2 × 0.03】）",
+   "q": "血液氣體分析PCO₂為80 mmHg，HCO₃⁻為24 mmol/L時，血液之pH約為下列何者？（公式：pH＝pKa＋log【bicarbonate／pCO2 × 0.03】）",
    "o": [
     "6.1",
     "6.8",
@@ -303,7 +303,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt3'] = {
    "o": [
     "前列腺素（prostaglandin）、血栓素（thromboxanes）和白三烯（leukotriene）皆屬於其衍生物",
     "大多預先形成並貯存於細胞內靠近細胞膜的液泡中",
-    "其生合成所需之原料主要來自細胞膜由phospholipase A2的酵素水解而產生",
+    "其生合成所需之原料主要來自細胞膜由phospholipase A₂的酵素水解而產生",
     "其中血栓素（thromboxanes）與止血功能有關"
    ],
    "a": 1,
@@ -345,7 +345,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt3'] = {
    "o": [
     "生合成的過程中需要碘的參與",
     "在肝臟合成，但主要作用於甲狀腺",
-    "在縮合的生成過程中會產生T3及T4，二者皆具有活性",
+    "在縮合的生成過程中會產生T₃及T₄，二者皆具有活性",
     "藉由與其特定的細胞核受體結合而影響能量相關基因的表達"
    ],
    "a": 1,
@@ -415,8 +415,8 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt3'] = {
    "o": [
     "osmolality下降",
     "pH 上升",
-    "PCO2上升",
-    "PO2下降"
+    "PCO₂上升",
+    "PO₂下降"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：血液離心後若不加栓蓋，CO2 會逸散至空氣，碳酸減少使 H+ 下降，故 pH 上升；同時 PCO2 下降。\n❌ (A) CO2 逸散使溶質略減，但對 osmolality 影響極小，且非主要變化。\n❌ (C) CO2 逸散會使 PCO2 下降而非上升。\n❌ (D) 逸散氣體為 CO2，PO2 主要受限於空氣接觸，並非典型變化。\n📚 出處：臨床生化學「血液氣體分析與檢體處理」；Tietz 血液氣體章節"
@@ -497,7 +497,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt3'] = {
    "type": "single",
    "q": "下列那種蛋白質在急性發炎期其血清濃度會上升？",
    "o": [
-    "α1-酸性糖蛋白",
+    "α₁-酸性糖蛋白",
     "前白蛋白",
     "白蛋白",
     "運鐵蛋白質"
@@ -582,7 +582,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt3'] = {
    "q": "三酸甘油酯可用許多種酵素法來測量，下列何者是第一個酵素反應最先形成之產物？",
    "o": [
     "ADP",
-    "H2O2",
+    "H₂O₂",
     "glycerol",
     "NADH"
    ],
@@ -651,8 +651,8 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt3'] = {
    "type": "single",
    "q": "下列關於乳酸測量之敘述，何者錯誤？",
    "o": [
-    "可用乳酸氧化酶與NAD+來測量",
-    "可用乳酸脫氫酶與NAD+來測量",
+    "可用乳酸氧化酶與NAD⁺來測量",
+    "可用乳酸脫氫酶與NAD⁺來測量",
     "hydrazine可促進反應",
     "能產生過氧化氫來氧化呈色劑"
    ],
@@ -804,7 +804,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt3'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "下列何種酵素可催化反應產生H2O2？",
+   "q": "下列何種酵素可催化反應產生H₂O₂？",
    "o": [
     "urease",
     "uricase",
@@ -848,7 +848,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt3'] = {
    "type": "single",
    "q": "下列有關甲狀腺素的敘述，何者正確？",
    "o": [
-    "T4生理活性比T3大",
+    "T₄生理活性比T₃大",
     "合成甲狀腺素的原料是碘及酪胺酸",
     "血中甲狀腺素大部分是游離狀態",
     "甲狀腺素的分泌不受下視丘控制"

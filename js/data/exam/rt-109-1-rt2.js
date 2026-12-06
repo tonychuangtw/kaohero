@@ -204,7 +204,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt2'] = {
     "例行性生理食鹽水沖洗後再抽",
     "調整適當的負壓",
     "抽痰不超過15秒",
-    "使用較高的FiO2及PEEP，使用密閉式抽痰技術（closed suction technique），避免與呼吸器斷開連結"
+    "使用較高的FiO₂及PEEP，使用密閉式抽痰技術（closed suction technique），避免與呼吸器斷開連結"
    ],
    "a": 0,
    "exp": "✅ (A) 抽痰前例行灌入生理食鹽水無法維持肺泡張開，還可能使血氧下降。\n❌ (B) 避免過強負壓，可減少肺內氣體被一併抽出的量。\n❌ (C) 每次施加負壓不超過15秒，可限制肺容積流失。\n❌ (D) 對仰賴較高PEEP的病人，密閉式抽痰可避免斷開管路時壓力驟降。\n📚 出處：[AARC《人工氣道抽吸臨床指引》](https://www.aarc.org/wp-content/uploads/2022/10/cpg-artificial-airway-suctioning.pdf)"
@@ -270,8 +270,8 @@ window.APP_EXAM_PAPERS['rt-109-1-rt2'] = {
    "o": [
     "改善運動時之呼吸困難症狀",
     "改善運動時之脈搏速率增加",
-    "減少運動時的CO2產量",
-    "增加病人的FEV1"
+    "減少運動時的CO₂產量",
+    "增加病人的FEV₁"
    ],
    "a": 3,
    "exp": "✅ (D) 肺復健能改善肌肉效率及活動耐力，但通常無法逆轉COPD的持續氣流阻塞，故不能預期FEV₁增加。\n❌ (A) 完成相同活動時，訓練後的呼吸困難可減輕。\n❌ (B) 在相同次最大工作量下，訓練後心率的升幅可變小。\n❌ (C) 肌肉較晚進入無氧代謝，可減少同一工作量下因緩衝乳酸而額外產生的CO₂。\n📚 出處：COPD肺復健之運動訓練效應與肺功能限制"
@@ -312,7 +312,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt2'] = {
     "FEF 50 （forced expiratory flow at 50% VC）",
     "FIF 50 （forced inspiratory flow at 50% VC）",
     "FEF 25-75 （forced expiratory flow between 25%~75% VC）",
-    "FEF50/FIF ratio"
+    "FEF₅₀/FIF ratio"
    ],
    "a": 2,
    "exp": "✅ (C) FEF₂₅–₇₅是用力呼氣中段的平均流量，沒有吸氣資料，難以鑑別阻塞主要出現在吸氣或吐氣時。\n❌ (A) FEF₅₀可呈現胸腔內可變性阻塞造成的呼氣流量下降。\n❌ (B) FIF₅₀可呈現胸腔外可變性阻塞造成的吸氣流量下降。\n❌ (D) 比較同一肺容積下的呼、吸流量比，可協助辨別阻塞型態。\n📚 出處：[歐洲呼吸學會肺功能判讀：流量－容積環與中央氣道阻塞](https://channel.ersnet.org/media-113710-interpretation)"
@@ -376,7 +376,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt2'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "一位糖尿病患者，因發燒呼吸困難被家人送到急診，未給與氧氣下，急診醫師初步抽驗動脈血氣體分析結果如下：pH = 7.29，PaCO2 = 30 mm Hg，PaO2 = 66 mm Hg，HCO3- = 14 mEq/L，SpO2：92％，Na+：145mEq/L，K+：5.0 mEq/L，Cl-：112 mEq/L，血糖值：400 mg/dL，此時你的診斷與處置何者正確？①高陰離子間隙的酸中毒 ②正常陰離子間隙的酸中毒 ③需要檢測酮酸輔助診斷 ④病人常會有淺快呼吸型態稱之為Kussmaul respiration",
+   "q": "一位糖尿病患者，因發燒呼吸困難被家人送到急診，未給與氧氣下，急診醫師初步抽驗動脈血氣體分析結果如下：pH = 7.29，PaCO₂ = 30 mm Hg，PaO₂ = 66 mm Hg，HCO₃⁻ = 14 mEq/L，SpO₂：92％，Na⁺：145mEq/L，K⁺：5.0 mEq/L，Cl⁻：112 mEq/L，血糖值：400 mg/dL，此時你的診斷與處置何者正確？①高陰離子間隙的酸中毒 ②正常陰離子間隙的酸中毒 ③需要檢測酮酸輔助診斷 ④病人常會有淺快呼吸型態稱之為Kussmaul respiration",
    "o": [
     "僅①③④",
     "僅②④",
@@ -435,7 +435,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt2'] = {
     "心臟大小",
     "血液中白血球數目的高低（WBC count）",
     "肺動脈楔壓（pulmonary artery wedge pressure，PAWP）",
-    "動脈血氧分壓／氧分率（PaO2/FiO2）"
+    "動脈血氧分壓／氧分率（PaO₂/FiO₂）"
    ],
    "a": 2,
    "exp": "✅ (C) 肺動脈楔壓可估計左心房壓。心因性肺水腫常伴楔壓升高；單純ARDS主要因肺微血管通透性增加，楔壓可正常。\n❌ (A) 急性心因性肺水腫也可能沒有心影擴大。\n❌ (B) 白血球數會受感染與壓力反應影響，缺乏鑑別力。\n❌ (D) 兩者均可因肺泡積液而使PaO₂/FiO₂下降。\n📚 出處：肺水腫的靜水壓與通透性機制及肺動脈楔壓"
@@ -500,7 +500,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "一位34歲壯年男性，因慢性腎衰竭未規律洗腎導致代謝性酸中毒，於加護病房使用大容量霧化器（largevolume nebulizer，LVN）FiO2 100%，氧氣流速12 L/min，目前洗腎中且無使用呼吸輔助肌，觀察蛇行管有煙霧排出但吸氣末面罩孔無煙霧飄出，假設已知病患所需之流量為36 L，而病患之血液氣體分析pH 7.25，PaCO2 26 mm Hg，PaO2 120 mm Hg，HCO3- 12 mEq/L，BE -8 mEq/L，若想提供病患足夠流量，以一位呼吸治療師的角色，何種處理較為適當？",
+   "q": "一位34歲壯年男性，因慢性腎衰竭未規律洗腎導致代謝性酸中毒，於加護病房使用大容量霧化器（largevolume nebulizer，LVN）FiO₂ 100%，氧氣流速12 L/min，目前洗腎中且無使用呼吸輔助肌，觀察蛇行管有煙霧排出但吸氣末面罩孔無煙霧飄出，假設已知病患所需之流量為36 L，而病患之血液氣體分析pH 7.25，PaCO₂ 26 mm Hg，PaO₂ 120 mm Hg，HCO₃⁻ 12 mEq/L，BE -8 mEq/L，若想提供病患足夠流量，以一位呼吸治療師的角色，何種處理較為適當？",
    "o": [
     "建議醫師儘速插管",
     "將流量調整至15 L",
@@ -531,7 +531,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt2'] = {
    "q": "鼻連續氣道正壓（nasal continuous positive airway pressure，NCPAP）的敘述，下列何者錯誤？",
    "o": [
     "嬰兒有呼嚕聲（grunting）或潛在性低肺容積（low lung volumes）及缺氧可使用NCPAP",
-    "CPAP由6到10公分水柱（cm H2O）開始，監測後再逐漸調整",
+    "CPAP由6到10公分水柱（cm H₂O）開始，監測後再逐漸調整",
     "鼻導管（prongs）太大鼻翼皮膚會受傷，太小CPAP會維持不住",
     "NCPAP治療同時建議放口胃管以避免氣體留置在腸胃道"
    ],
@@ -542,7 +542,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "有一肺炎病患使用air-entrainment mask，設定為FiO2 = 40％，氧氣流速10 L/min，總輸出流速（total outputflow rate）為多少L/min？",
+   "q": "有一肺炎病患使用air-entrainment mask，設定為FiO₂ = 40％，氧氣流速10 L/min，總輸出流速（total outputflow rate）為多少L/min？",
    "o": [
     "80",
     "60",
@@ -584,10 +584,10 @@ window.APP_EXAM_PAPERS['rt-109-1-rt2'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "高壓氧治療的生理原理中，亨利定律（Henry's law） 可以合理解釋動脈血中氧分壓（PaO2）每上升1毫米汞柱，溶於血中氧氣增加0.003%（vol%），下列敘述何者錯誤？",
+   "q": "高壓氧治療的生理原理中，亨利定律（Henry's law） 可以合理解釋動脈血中氧分壓（PaO₂）每上升1毫米汞柱，溶於血中氧氣增加0.003%（vol%），下列敘述何者錯誤？",
    "o": [
-    "如果在一大氣壓（1 atm），PaO2為100毫米汞柱，溶於血中氧氣增加0.3%（vol%）",
-    "如果加壓至二大氣壓（2 atm），PaO2為259毫米汞柱，溶於血中氧氣增加到0.78%（vol%）",
+    "如果在一大氣壓（1 atm），PaO₂為100毫米汞柱，溶於血中氧氣增加0.3%（vol%）",
+    "如果加壓至二大氣壓（2 atm），PaO₂為259毫米汞柱，溶於血中氧氣增加到0.78%（vol%）",
     "亨利定律可以合理解釋一氧化碳中毒可藉由高壓氧治療增加氧氣與血紅素結合能力",
     "亨利定律可以合理解釋一氧化碳中毒可藉由高壓氧治療增加氧氣溶於血中運送"
    ],
@@ -601,9 +601,9 @@ window.APP_EXAM_PAPERS['rt-109-1-rt2'] = {
    "q": "有關一氧化碳中毒患者使用高壓氧治療原理，下列敘述何者錯誤？",
    "o": [
     "高壓氧治療可增加氧氣溶解於血液及身體各組織，改善身體各組織缺氧",
-    "高壓氧提高血中氧分壓（PaO2），與一氧化碳競爭血紅素的結合，縮短HbCO半衰期",
+    "高壓氧提高血中氧分壓（PaO₂），與一氧化碳競爭血紅素的結合，縮短HbCO半衰期",
     "尚未開始高壓氧治療前先用百分百濃度氧氣治療",
-    "一氧化碳中毒患者使用脈衝式血氧飽和度測定儀監測SpO2可有效評估身體缺氧情形"
+    "一氧化碳中毒患者使用脈衝式血氧飽和度測定儀監測SpO₂可有效評估身體缺氧情形"
    ],
    "a": 3,
    "exp": "✅ (D) 一般雙波長血氧計無法可靠區分氧合血紅素與碳氧血紅素，SpO₂可能看似正常；可用多波長血液共氧測定評估COHb。\n❌ (A) 高壓氧可提高血漿溶解氧，增加組織可取得的氧。\n❌ (B) 高氧分壓促進一氧化碳與血紅素解離，縮短COHb半衰期。\n❌ (C) 疑似中毒時應儘早給予高濃度氧，等待高壓氧評估期間亦同。\n📚 出處：一氧化碳中毒的碳氧血紅素測定與氧氣治療"
@@ -954,11 +954,11 @@ window.APP_EXAM_PAPERS['rt-109-1-rt2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "有關氧氣治療裝置所能提供氧分率（FiO2）或流速，下列敘述何者錯誤？",
+   "q": "有關氧氣治療裝置所能提供氧分率（FiO₂）或流速，下列敘述何者錯誤？",
    "o": [
-    "nasal cannula提供0.24～0.5 FiO2",
+    "nasal cannula提供0.24～0.5 FiO₂",
     "high flow nasal cannula可提供氣流40 L/min",
-    "non-rebreathing mask可提供0.6～0.9 FiO2",
+    "non-rebreathing mask可提供0.6～0.9 FiO₂",
     "氧分率會受到病人呼吸頻率及是否張口呼吸影響"
    ],
    "a": 0,
@@ -997,7 +997,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt2'] = {
    "type": "single",
    "q": "當長期使用氧氣的病患需要到高海拔地區時，常用的氧氣調整方式為：",
    "o": [
-    "改用省氧設備（O2 conserving device）",
+    "改用省氧設備（O₂ conserving device）",
     "將原來的設定加倍",
     "原來用鼻管流速為2～3 L/min的要改為氧氣面罩",
     "如果原有的設定已經接近該設備的上限，則將設定調到上限值"
@@ -1023,7 +1023,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt2'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "當病人使用居家非侵襲性正壓呼吸器（NIV），若希望給予病人pressure support 6 cm H2O，下列有關inspiratory positive airway pressure（IPAP）（cm H2O）及expiratory positive airway pressure（EPAP）（cmH2O）的設定何者正確？",
+   "q": "當病人使用居家非侵襲性正壓呼吸器（NIV），若希望給予病人pressure support 6 cm H₂O，下列有關inspiratory positive airway pressure（IPAP）（cm H₂O）及expiratory positive airway pressure（EPAP）（cmH₂O）的設定何者正確？",
    "o": [
     "IPAP：6，EPAP：12",
     "IPAP：12，EPAP：12",
@@ -1037,7 +1037,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt2'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "病人使用鼻管（nasal cannula）作氧氣治療，若希望達到氧分率（FiO2）約0.24，需要給予多少氧氣流速（L/min）？",
+   "q": "病人使用鼻管（nasal cannula）作氧氣治療，若希望達到氧分率（FiO₂）約0.24，需要給予多少氧氣流速（L/min）？",
    "o": [
     "1",
     "2",

@@ -188,9 +188,9 @@ window.APP_EXAM_PAPERS['rt-104-2-rt3'] = {
    "q": "下列對於氣體二氧化碳的敘述，何者正確？",
    "o": [
     "在攝氏 31 度以下，二氧化碳會以氣態液態並存於氣體鋼瓶內",
-    "二氧化碳做為醫療用途時需與氧氣混合，通常有 5％、10％ O2 配合 95％、90％ CO2 二種規格",
-    "依照國際標準規定二氧化碳氧氣混合氣體（CO2/O2）氣體的純度需為 97％",
-    "依照國際標準規定二氧化碳氧氣混合氣體（CO2/O2）鋼瓶的顏色為棕色"
+    "二氧化碳做為醫療用途時需與氧氣混合，通常有 5％、10％ O₂ 配合 95％、90％ CO₂ 二種規格",
+    "依照國際標準規定二氧化碳氧氣混合氣體（CO₂/O₂）氣體的純度需為 97％",
+    "依照國際標準規定二氧化碳氧氣混合氣體（CO₂/O₂）鋼瓶的顏色為棕色"
    ],
    "a": 0,
    "exp": "✅ (A) 二氧化碳的臨界溫度約 31°C。正常充填的鋼瓶在室溫下壓力足夠，液態二氧化碳可與其上方的蒸氣共存。\n❌ (B) 常見配方為 5% CO₂ 加 95% O₂，選項把主成分寫反。\n❌ (C) 混合氣須標示各成分比例，不能用單一「純度 97%」描述各種配方。\n❌ (D) 棕色不是此混合氣的指定色，已有白、灰瓶肩標示的配方。\n📚 出處：[NIST 二氧化碳相變資料](https://webbook.nist.gov/cgi/cbook.cgi?ID=C124389&Mask=D&Units=CAL)、[Linde 醫療混合氣體 Carbogen 規格](https://www.linde-gase.de/produkte/down/Spezialgasekatalog_Englisch_1200.pdf)"
@@ -199,7 +199,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt3'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "關於一氧化氮（nitric oxide，NO）之醫療效用，下列何者正確？①NO 可減輕因急性呼吸窘迫症候群引起之肺動脈高壓 ②臨床治療劑量為 2～20 ppm，通常以 5 ppm 作為起始劑量③使用 NO 時，臨床目標為周遭 NO2 濃度必需低於 2 ppm ④使用高濃度 NO 時，需監測變性血紅素濃度、環境中 NO 及 NO2 濃度",
+   "q": "關於一氧化氮（nitric oxide，NO）之醫療效用，下列何者正確？①NO 可減輕因急性呼吸窘迫症候群引起之肺動脈高壓 ②臨床治療劑量為 2～20 ppm，通常以 5 ppm 作為起始劑量③使用 NO 時，臨床目標為周遭 NO₂ 濃度必需低於 2 ppm ④使用高濃度 NO 時，需監測變性血紅素濃度、環境中 NO 及 NO₂ 濃度",
    "o": [
     "僅①②④",
     "僅①③④",
@@ -271,9 +271,9 @@ window.APP_EXAM_PAPERS['rt-104-2-rt3'] = {
    "type": "single",
    "q": "關於脈衝式血氧測定儀（pulse oximeter）的敘述，何者錯誤？",
    "o": [
-    "做心導管時打 dyes（methylene blue），會使 SpO2 假性降低",
-    "休克、低體溫與使用 ECMO 均會降低 SpO2 讀數",
-    "COHb 升高會低估 SpO2",
+    "做心導管時打 dyes（methylene blue），會使 SpO₂ 假性降低",
+    "休克、低體溫與使用 ECMO 均會降低 SpO₂ 讀數",
+    "COHb 升高會低估 SpO₂",
     "高膽紅素血症（hyperbilirubinemia）造成皮膚發黃，不影響 pulse oximeter的判讀"
    ],
    "a": 2
@@ -282,12 +282,12 @@ window.APP_EXAM_PAPERS['rt-104-2-rt3'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "剛從火災現場救出的患者送到急診室，在 room air 下所測之動脈氣體分析結果為 SpO2：98％、pH：7.38、PaCO2：35 mm Hg、PaO2：95 mm Hg、SaO2：97％，關於此患者血氧飽和度的敘述，何者正確 ？",
+   "q": "剛從火災現場救出的患者送到急診室，在 room air 下所測之動脈氣體分析結果為 SpO₂：98％、pH：7.38、PaCO₂：35 mm Hg、PaO₂：95 mm Hg、SaO₂：97％，關於此患者血氧飽和度的敘述，何者正確？",
    "o": [
-    "SpO2 可反應真實血氧飽和度",
-    "SaO2 可反應真實血氧飽和度",
-    "PaO2 可反應真實血氧飽和度",
-    "SpO2 與 SaO2 均無法反應真實血氧飽和度"
+    "SpO₂ 可反應真實血氧飽和度",
+    "SaO₂ 可反應真實血氧飽和度",
+    "PaO₂ 可反應真實血氧飽和度",
+    "SpO₂ 與 SaO₂ 均無法反應真實血氧飽和度"
    ],
    "a": 3,
    "exp": "✅ (D) 火災暴露須考慮 CO 中毒。若 SaO₂ 是一般血氣儀依 PaO₂ 推算，則它與雙波長 SpO₂ 都可能看似正常；須以多波長血氧分析直接區分 O₂Hb 與 COHb。\n❌ (A) 一般脈衝血氧計無法可靠區分 COHb 與 O₂Hb。\n❌ (B) 依 PaO₂ 推算的 SaO₂ 未計入 COHb 所占比例。\n❌ (C) PaO₂ 反映血漿溶氧分壓，無法呈現有多少血紅素被 CO 占據。\n📚 出處：[CDC 一氧化碳中毒臨床指引「實驗室檢查」](https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/)"
@@ -310,7 +310,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt3'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "60歲男性患者動脈血氧氣體分析檢查的結果為︰PaO2＝50 mm Hg，pH＝7.2，PaCO2＝100 mm Hg，HCO3-＝35 mmol/L，FiO2＝0.30，Hb＝18 g/dL，下列敘述何者最為正確？",
+   "q": "60歲男性患者動脈血氧氣體分析檢查的結果為︰PaO₂＝50 mm Hg，pH＝7.2，PaCO₂＝100 mm Hg，HCO₃⁻＝35 mmol/L，FiO₂＝0.30，Hb＝18 g/dL，下列敘述何者最為正確？",
    "o": [
     "慢性呼吸性酸中毒急性發作（acute on chronic respiratory acidosis）",
     "慢性病情穩定呼吸性酸中毒完全代謝性代償（completly compensated chronic stablerespiratory acidosis）",
@@ -324,11 +324,11 @@ window.APP_EXAM_PAPERS['rt-104-2-rt3'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "當患者顯現 SaO2＝90％，PO2＝70 mm Hg 時，以氧氣解離曲線（O2 dissociation curve）判讀，下列那種情形最有可能？",
+   "q": "當患者顯現 SaO₂＝90％，PO₂＝70 mm Hg 時，以氧氣解離曲線（O₂ dissociation curve）判讀，下列那種情形最有可能？",
    "o": [
-    "低動脈血 PO2 值",
+    "低動脈血 PO₂ 值",
     "低體溫",
-    "高動脈血 PCO2 值",
+    "高動脈血 PCO₂ 值",
     "高動脈血 pH 值"
    ],
    "a": 2,
@@ -629,7 +629,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt3'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "當病人罹患變性血紅素血症時，脈衝式氧氣測定儀（pulse oximeter）測量的 SpO2 數值會有下列何種變化？",
+   "q": "當病人罹患變性血紅素血症時，脈衝式氧氣測定儀（pulse oximeter）測量的 SpO₂ 數值會有下列何種變化？",
    "o": [
     "變高",
     "不變",
@@ -657,7 +657,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt3'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "56 歲病人使用氧氣面罩，氧氣濃度 35％，其脈衝式飽和氧氣值為 80％，病人無發紺現象，四肢暖和，動脈血液氣體分析顯示 PaO2：90 mm Hg、SaO2：95％、metHb：1％，造成脈衝式血氧值偏低之原因，最不可能為何？",
+   "q": "56 歲病人使用氧氣面罩，氧氣濃度 35％，其脈衝式飽和氧氣值為 80％，病人無發紺現象，四肢暖和，動脈血液氣體分析顯示 PaO₂：90 mm Hg、SaO₂：95％、metHb：1％，造成脈衝式血氧值偏低之原因，最不可能為何？",
    "o": [
     "人為移動",
     "感應器放置不良",
@@ -676,7 +676,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt3'] = {
     "capnography 指對吐氣末二氧化碳濃度之測量",
     "capnometry 指二氧化碳濃度對時間之圖形顯示",
     "主要利用二氧化碳對紅外線特殊波長之吸收程度來測量",
-    "CO 及 N2O 之吸收光譜與 CO2 不同，不會干擾偵測結果"
+    "CO 及 N₂O 之吸收光譜與 CO₂ 不同，不會干擾偵測結果"
    ],
    "a": 2,
    "fig": "img/q/104090_313_33_48.webp",
@@ -701,7 +701,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt3'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是造成吐氣末二氧化碳分壓（PETCO2）增加的原因？",
+   "q": "下列何者不是造成吐氣末二氧化碳分壓（PETCO₂）增加的原因？",
    "o": [
     "心博出量增加",
     "疼痛",
@@ -777,7 +777,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt3'] = {
     "檢測自發性吐氣末正壓（auto-PEEP）",
     "評估支氣管擴張劑的效果",
     "確定病人與呼吸器的同步性",
-    "確定最佳的吸入氧氣濃度（FiO2）"
+    "確定最佳的吸入氧氣濃度（FiO₂）"
    ],
    "a": 3,
    "fig": "img/q/104090_313_33_55.webp",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt3'] = {
    "type": "single",
    "q": "依據美國胸腔學會的標準，標準肺功能檢查，要符合下列那一項條件？",
    "o": [
-    "至少要用力吹 5 次，才能採用 FVC 或 FEV1",
+    "至少要用力吹 5 次，才能採用 FVC 或 FEV₁",
     "測量時需求得理想與實際的零點（extrapolated volume），其值應小於 FVC 的 5％，或小於 0.15公升",
     "用力吹氣 4 到 6 秒",
     "在盡全力吹氣不停，最末有 1 秒是完全無氣吹出的狀態"

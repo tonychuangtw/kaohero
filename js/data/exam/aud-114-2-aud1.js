@@ -522,10 +522,10 @@ window.APP_EXAM_PAPERS['aud-114-2-aud1'] = {
    "type": "single",
    "q": "聲壓單位之μPa（micro Pascal），其中Pascal之具體單位為何？",
    "o": [
-    "dynes/cm 2",
-    "dynes/m 2",
-    "newtons/cm 2",
-    "newtons/m 2"
+    "dynes/cm²",
+    "dynes/m²",
+    "newtons/cm²",
+    "newtons/m²"
    ],
    "a": 3,
    "exp": "✅ (D) 壓力＝垂直作用力÷面積。國際單位制中，力用牛頓、面積用平方公尺，故 1 Pa＝1 N/m²。μPa 是百萬分之一 Pa。\n❌ (A) 1 dyn/cm²＝0.1 Pa，數值相差十倍。\n❌ (B) 1 dyn＝10⁻⁵ N，故 1 dyn/m²＝10⁻⁵ Pa。\n❌ (C) 1 cm²＝10⁻⁴ m²，故 1 N/cm²＝10⁴ Pa。\n📚 出處：物理聲學「聲壓的 SI 單位與力、面積換算」"
@@ -689,8 +689,8 @@ window.APP_EXAM_PAPERS['aud-114-2-aud1'] = {
    "type": "single",
    "q": "依據ANSI S3.39（1987, R2012）的規範，下列聽阻儀器（acoustic immittance instruments）的校準容積量（calibration volumes）何者錯誤？",
    "o": [
-    "0.5 cm 3",
-    "10 cm 3",
+    "0.5 cm³",
+    "10 cm³",
     "2 cm 3",
     "5 cm 3"
    ],

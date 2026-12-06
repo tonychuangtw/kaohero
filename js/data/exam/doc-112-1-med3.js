@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med3'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "一位80歲獨居老人，多日未外出，經里長發現意識不清、皮膚乾癟、眼眶深陷，血壓80/55 mmHg。緊急送醫 發現頸靜脈低陷，胸部X光肺野清晰、心電圖為竇性頻脈、血中白血球7000/mm3、BUN 45 mg/dL、creatinine 1.4 mg/dL、Na+ 155 mEq/L。此病人最有可能的診斷為：",
+   "q": "一位80歲獨居老人，多日未外出，經里長發現意識不清、皮膚乾癟、眼眶深陷，血壓80/55 mmHg。緊急送醫 發現頸靜脈低陷，胸部X光肺野清晰、心電圖為竇性頻脈、血中白血球7000/mm³、BUN 45 mg/dL、creatinine 1.4 mg/dL、Na⁺ 155 mEq/L。此病人最有可能的診斷為：",
    "o": [
     "急性心肌梗塞引起心因性休克（cardiogenic shock）",
     "嚴重性過敏反應（anaphylaxis）",
@@ -177,7 +177,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med3'] = {
    "o": [
     "新的抗血小板藥物ticagrelor比過去clopidogrel抑制adenosine diphosphate（ADP）受體半衰期更長，作用時間 更久",
     "相較於clopidogrel，ticagrelor與prasugrel兩種藥物對STEMI病患在心臟死亡事件及心肌梗塞與中風的機會均 有意義下降",
-    "aspirin抑制血小板活性，主要是抑制cyclooxygenase，使arachidonic acid無法變成thromboxane A2",
+    "aspirin抑制血小板活性，主要是抑制cyclooxygenase，使arachidonic acid無法變成thromboxane A₂",
     "長期口服glycoprotein IIb/IIIa antagonist被證實可以有效地降低心肌梗塞發作及死亡率"
    ],
    "a": 2,
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med3'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "一位58歲男性病人，因腹痛、發燒、畏寒，至急診室求診。身體診察發現病人有黃疸且腹部鼓脹，且有 shifting dullness與反彈痛（rebound pain），手部有palmar erythema與flapping tremor。經抽腹水檢查，發現腹 水WBC：1,250/mm3，neutrophil 85%，lymphocyte 15%、RBC：40/mm3。下列何者為最可能之診斷？",
+   "q": "一位58歲男性病人，因腹痛、發燒、畏寒，至急診室求診。身體診察發現病人有黃疸且腹部鼓脹，且有 shifting dullness與反彈痛（rebound pain），手部有palmar erythema與flapping tremor。經抽腹水檢查，發現腹 水WBC：1,250/mm³，neutrophil 85%，lymphocyte 15%、RBC：40/mm³。下列何者為最可能之診斷？",
    "o": [
     "自發性細菌性腹膜炎",
     "十二指腸潰瘍合併穿孔",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med3'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "一位45歲男性因肝功能異常來門診，沒有肥胖（BMI 23 kg/m2），喝酒史：每星期五次，每次兩罐啤酒（500 毫升，5% alcohol），長達15年，抽血檢查發現AST/ALT：85/52 U/L（reference value：≦40/40）、HBsAg陰 性反應、anti-HCV Ab陽性反應，腹部超音波檢查時發現有中度脂肪肝。下列評估與敘述，何者較不適當？",
+   "q": "一位45歲男性因肝功能異常來門診，沒有肥胖（BMI 23 kg/m²），喝酒史：每星期五次，每次兩罐啤酒（500 毫升，5% alcohol），長達15年，抽血檢查發現AST/ALT：85/52 U/L（reference value：≦40/40）、HBsAg陰 性反應、anti-HCV Ab陽性反應，腹部超音波檢查時發現有中度脂肪肝。下列評估與敘述，何者較不適當？",
    "o": [
     "患者可能已經發生酒精性脂肪肝疾病（alcoholic fatty liver disease）",
     "酒精性脂肪肝疾病之發生與肥胖以及胰島素抗性（insulin resistance）有密切相關",
@@ -344,7 +344,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med3'] = {
    "q": "一位40歲女病人，因意識障礙送入醫院，身體診察無明顯水腫，抽血檢查血鈉（Na）為115 mmol/L，血中蛋 白質、血糖、三酸甘油脂皆在正常範圍內，病人未施打mannitol，下列敘述何者錯誤？",
    "o": [
     "抽血檢查血滲透壓（osmolality），其數值應較正常低",
-    "尿中滲透壓為250 mOsm/kg H2O，限水對此病人的治療無益",
+    "尿中滲透壓為250 mOsm/kg H₂O，限水對此病人的治療無益",
     "可考慮使用高張溶液，如3%食鹽水（saline）",
     "不宜在24小時內將血鈉矯正至135 mmol/L"
    ],
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med3'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "一位57歲男性病人因神智不清被送至急診處。身體診察無發燒、血壓134/89 mmHg、脈搏90/min；頸部可摸 到一個兩公分大小之淋巴結，心臟無雜音，肺部呼吸聲正常，腹部無特殊發現。神經學檢查無局部性缺損， 神智呈現錯亂、譫妄（delirium）。生化檢查結果：BUN 88 mg/dL，肌酸酐2.8 mg/dL，血糖90 mg/dL；電解 質（單位 mmol/L）：Na+ 143，K+ 4.0，Cl- 90，Ca2+ 3.45。有關此病人的進一步處置，下列何者正確？",
+   "q": "一位57歲男性病人因神智不清被送至急診處。身體診察無發燒、血壓134/89 mmHg、脈搏90/min；頸部可摸 到一個兩公分大小之淋巴結，心臟無雜音，肺部呼吸聲正常，腹部無特殊發現。神經學檢查無局部性缺損， 神智呈現錯亂、譫妄（delirium）。生化檢查結果：BUN 88 mg/dL，肌酸酐2.8 mg/dL，血糖90 mg/dL；電解 質（單位 mmol/L）：Na⁺ 143，K⁺ 4.0，Cl⁻ 90，Ca²⁺ 3.45。有關此病人的進一步處置，下列何者正確？",
    "o": [
     "給與1000 mL的生理食鹽水，並給與利尿劑",
     "緊急血液透析",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med3'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "35歲女性病人，上呼吸道感染後全身乏力、無腹瀉，肌酸酐由0.8 mg/dL上升至6.2 mg/dL，血色素由12.0 g/dL 下降至8.6 g/dL，血小板80 × 103/μL，血液抹片呈微小血管溶血性貧血（microangiopathic hemolytic anemia），ADAMTS13＞15%，下列何種治療最為適當？",
+   "q": "35歲女性病人，上呼吸道感染後全身乏力、無腹瀉，肌酸酐由0.8 mg/dL上升至6.2 mg/dL，血色素由12.0 g/dL 下降至8.6 g/dL，血小板80 × 10³/μL，血液抹片呈微小血管溶血性貧血（microangiopathic hemolytic anemia），ADAMTS13＞15%，下列何種治療最為適當？",
    "o": [
     "bortezomib",
     "rituximab",
@@ -430,7 +430,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med3'] = {
     "經藥物治療無效的高血鉀症",
     "急性肺水腫且合併對利尿劑無反應的寡尿",
     "碳酸氫鈉無法矯正的代謝性酸血症",
-    "腎絲球過濾率6 mL/min/1.73 m2之慢性腎臟病患者，不論有無尿毒症狀"
+    "腎絲球過濾率6 mL/min/1.73 m²之慢性腎臟病患者，不論有無尿毒症狀"
    ],
    "a": 3,
    "exp": "✅ (D) 腎絲球過濾率 6 的慢性腎臟病患者，不論有無尿毒症狀（最不適當）：現行共識是「依症狀而非數字」決定開始透析的時機；IDEAL 試驗顯示提早透析並不改善存活，無症狀者可在密切監測下繼續保守治療。\n❌ (A) 藥物治療無效的高血鉀：正確，屬緊急適應症。\n❌ (B) 急性肺水腫合併利尿劑無反應的寡尿：正確。\n❌ (C) 碳酸氫鈉無法矯正的代謝性酸血症：正確。\n📚 出處：《KDIGO CKD Guideline》；Cooper 等，《New England Journal of Medicine》2010。"
@@ -710,7 +710,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med3'] = {
    "type": "single",
    "q": "下列關於矽肺症（silicosis）的敘述，何者錯誤？",
    "o": [
-    "主要是因吸入free silica（SiO2）造成",
+    "主要是因吸入free silica（SiO₂）造成",
     "持續暴露於高濃度矽粉塵數年後，產生急性、亞急性矽肺症，只要離開污染源，疾病即不再惡化",
     "胸腔影像呈現上肺野小結節陰影、肺門淋巴腺腫大、鈣化或進行性大量纖維化（progressive massive fibrosis）",
     "容易合併肺結核（pulmonary tuberculosis）、肺癌或自體免疫疾病如類風濕性關節炎（rheumatoid arthritis） 等"
@@ -764,9 +764,9 @@ window.APP_EXAM_PAPERS['doc-112-1-med3'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "一位50歲男性病人因倦怠、體重減輕來診。患者10年前曾接受鼻咽癌放射線治療，2個月前回診無復發情形。 身體診察發現血壓110/70 mmHg，脈搏96次/min，除了乳暈稍有褪色、腋毛及恥毛稍減外並無異常。抽血檢查 Na+ 131 mmol/L、K+ 4.0 mmol/L、glucose 90 mg/dL（空腹）。下列那一項檢查對診斷及治療最有幫助？",
+   "q": "一位50歲男性病人因倦怠、體重減輕來診。患者10年前曾接受鼻咽癌放射線治療，2個月前回診無復發情形。 身體診察發現血壓110/70 mmHg，脈搏96次/min，除了乳暈稍有褪色、腋毛及恥毛稍減外並無異常。抽血檢查 Na⁺ 131 mmol/L、K⁺ 4.0 mmol/L、glucose 90 mg/dL（空腹）。下列那一項檢查對診斷及治療最有幫助？",
    "o": [
-    "free T4、TSH",
+    "free T₄、TSH",
     "ACTH、cortisol",
     "tumor marker",
     "FSH、LH、testosterone"
@@ -1090,7 +1090,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med3'] = {
    "o": [
     "低血鉀症的心電圖常呈現QTc延長",
     "嚴重低血鉀症可能導致心房顫動（atrial fibrillation）及torsades de pointes等心律不整",
-    "hyperaldosteronism所導致的低血鉀症，transtubular K+ gradient（TTKG）通常低於5 mEq/L",
+    "hyperaldosteronism所導致的低血鉀症，transtubular K⁺ gradient（TTKG）通常低於5 mEq/L",
     "低血鉀症病人的尿液鈣磷比（calcium/phosphate ratio），若小於1.6，可以作為甲狀腺亢進週期性癱瘓 （thyrotoxic periodic paralysis）的診斷佐證"
    ],
    "a": 3,

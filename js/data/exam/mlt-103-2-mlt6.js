@@ -119,7 +119,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt6'] = {
    "type": "single",
    "q": "有關Erysipelothrix rhusiopathiae 特性之敘述，下列何者錯誤？",
    "o": [
-    "TSI呈A/A，H2S陽性反應",
+    "TSI呈A/A，H₂S陽性反應",
     "室溫培養之gelatin stab culture呈試管刷樣生長",
     "sheep BAP隔夜培養形成β-溶血型菌落",
     "不能水解Esculin，也沒有運動性"
@@ -287,10 +287,10 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt6'] = {
    "type": "single",
    "q": "BACTEC MGIT 960系統檢測原理為偵測培養管內下列何種物質之變化？",
    "o": [
-    "O2消耗",
-    "CO2產生",
+    "O₂消耗",
+    "CO₂產生",
     "glucose消耗",
-    "N2產生"
+    "N₂產生"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：BACTEC MGIT 960 系統以螢光感測器偵測培養管內 O2 消耗情形，分枝桿菌生長消耗 O2 使螢光減少，藉此判讀陽性。\n❌ (B) CO2 產生為 BACTEC 460 等放射測量系統之原理。\n❌ (C) Glucose 消耗非 MGIT 系統之檢測標的。\n❌ (D) N2 產生與分枝桿菌培養偵測無關。\n📚 出處：臨床微生物學「BACTEC MGIT 960 分枝桿菌培養系統」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Mycobacterium 章節。"
@@ -373,7 +373,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt6'] = {
    "o": [
     "只生長於攝氏25度",
     "需microaerophilic及capnophilic環境",
-    "最佳氣體組合為3% N2及 5% CO2",
+    "最佳氣體組合為3% N₂及 5% CO₂",
     "Absolute anaerobic環境相當適合"
    ],
    "a": 1,
@@ -441,7 +441,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt6'] = {
    "type": "single",
    "q": "下列何種試劑成分是用於indole試驗？",
    "o": [
-    "10% FeCl3",
+    "10% FeCl₃",
     "p-dimethylaminobenzaldehyde",
     "α-naphthol",
     "鋅粉"
@@ -598,7 +598,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt6'] = {
     "indole",
     "esculin",
     "catalase",
-    "H2S"
+    "H₂S"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：P. intermedia indole 試驗陽性，P. melaninogenica indole 陰性，故 indole 可區分兩者。\n❌ (B) 兩者對 esculin 水解結果相同（皆陰性），無法區分。\n❌ (C) 兩者皆為 catalase 陰性，不具區分力。\n❌ (D) H2S 兩者表現相近（皆陰性），無法作為區分依據。\n📚 出處：臨床微生物學「Prevotella 菌種鑑別表」；Koneman's Color Atlas and Textbook of Diagnostic Microbiology, Anaerobic Bacteria 章節。"
@@ -735,10 +735,10 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt6'] = {
    "type": "single",
    "q": "住院期間病人無發燒、頻尿、小便困難等症狀，但過去一週內曾置入導尿管，尿液培養出微生物種類不超過兩種，而每毫升菌落數大於或等於多少CFU，此時可以視為院內泌尿道感染並以「無症狀菌尿症」收案？",
    "o": [
-    "102",
-    "103",
-    "104",
-    "105"
+    "10²",
+    "10³",
+    "10⁴",
+    "10⁵"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：依院內感染收案標準，無症狀菌尿症為病人無泌尿道症狀、尿液培養微生物 ≤2 種且 CFU ≥10⁵/mL，故答案為 10⁵。\n❌ (A) 10² 為一般清潔中段尿之污染或低菌量門檻，非無症狀菌尿症標準。\n❌ (B) 10³ 常見於有症狀泌尿道感染或導尿管病人之較低閾值，非此定義。\n❌ (C) 10⁴ 為部分研究採用的閾值，但非院內感染無症狀菌尿症收案標準。\n📚 出處：衛生署疾病管制局「院內感染定義及收案標準」；CDC/NHSN Surveillance Definitions for Urinary Tract Infection。"
@@ -779,7 +779,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt6'] = {
    "o": [
     "M27-A方法亦適用於測試絲狀真菌",
     "M27-A方法亦適用於二型性（dimorphic）真菌",
-    "接種量一般為5.0 × 104 CFU/ml",
+    "接種量一般為5.0 × 10⁴ CFU/ml",
     "對azole類藥物及Flucytosine，其MIC之判讀是以80%之抑制為標準"
    ],
    "a": 3,
@@ -859,10 +859,10 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt6'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "利用放射性C14標幟之自動化儀器偵測細菌生長情形，其原理係在檢測細菌代謝產生的︰",
+   "q": "利用放射性C¹⁴標幟之自動化儀器偵測細菌生長情形，其原理係在檢測細菌代謝產生的︰",
    "o": [
-    "CO2",
-    "H2O",
+    "CO₂",
+    "H₂O",
     "ATP",
     "pH change"
    ],

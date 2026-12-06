@@ -47,12 +47,12 @@ window.APP_EXAM_PAPERS['rt-108-2-rt5'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "急性呼吸窘迫症候群病人使用高階呼吸器，螢幕上顯示之壓力容積（pressure-volume curve）圖形 ，下列敘述何者正確？",
+   "q": "急性呼吸窘迫症候群病人使用高階呼吸器，螢幕上顯示之壓力容積（pressure-volume curve）圖形，下列敘述何者正確？",
    "o": [
     "圖形的最上方是尖峰吐氣壓（peak expiratory pressure）",
     "圖形往左偏移（left shift）代表肺順應性（compliance）減少",
     "於UIP（upper inflection point）時，即使增加壓力，能增加的肺容積有限",
-    "PEEP須設於LIP（lower inflection point）之上5～10 cm H2O，以防止肺塌陷"
+    "PEEP須設於LIP（lower inflection point）之上5～10 cm H₂O，以防止肺塌陷"
    ],
    "a": 2,
    "fig": "img/q/108100_313_55_3.webp",
@@ -90,12 +90,12 @@ window.APP_EXAM_PAPERS['rt-108-2-rt5'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "急性呼吸窘迫症候群患者的 DO2（systemic oxygen delivery），下列敘述何者錯誤？",
+   "q": "急性呼吸窘迫症候群患者的 DO₂（systemic oxygen delivery），下列敘述何者錯誤？",
    "o": [
-    "急性呼吸窘迫症候群患者的氧消耗（O2 consumption，VO2）正常",
-    "DO2 =動脈氧氣含量（CaO2）×心輸量（CO）",
-    "每個急性呼吸窘迫症候群患者的最佳DO2 都不一樣",
-    "高乳酸血症的病人，需有較高的DO2"
+    "急性呼吸窘迫症候群患者的氧消耗（O₂ consumption，VO₂）正常",
+    "DO₂ =動脈氧氣含量（CaO₂）×心輸量（CO）",
+    "每個急性呼吸窘迫症候群患者的最佳DO₂ 都不一樣",
+    "高乳酸血症的病人，需有較高的DO₂"
    ],
    "a": 0
   },
@@ -121,7 +121,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt5'] = {
    "o": [
     "慢性支氣管炎及肺氣腫兩者是獨立的亞型，不會有重疊之處",
     "長期控制不佳的氣喘是引起慢性阻塞性肺病的可能原因之一",
-    "慢性阻塞性肺病的典型肺功能是FEV1/FVC＞0.7",
+    "慢性阻塞性肺病的典型肺功能是FEV₁/FVC＞0.7",
     "肺氣腫主要是肺泡受到破壞，細支氣管仍然正常，所以無支氣管狹窄的問題"
    ],
    "a": 1,
@@ -131,12 +131,12 @@ window.APP_EXAM_PAPERS['rt-108-2-rt5'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "24歲女性病人，長期為氣喘病人，但是平日未規則用藥，因嚴重氣喘急性發作，而來到急診室就醫，動脈血氧分析為pH：7.27，PaCO2：61 mm Hg，PaO2：61 mm Hg，HCO3-：22.3 mEq/L，下列何者錯誤？",
+   "q": "24歲女性病人，長期為氣喘病人，但是平日未規則用藥，因嚴重氣喘急性發作，而來到急診室就醫，動脈血氧分析為pH：7.27，PaCO₂：61 mm Hg，PaO₂：61 mm Hg，HCO₃⁻：22.3 mEq/L，下列何者錯誤？",
    "o": [
     "可以立刻用非侵襲呼吸器（non-invasive ventilation）來治療",
     "可以連續吸乙二型刺激支氣管擴張劑",
     "儘快給予全身性類固醇",
-    "可以給予硫酸鎂（MgSO4）注射做為輔助治療"
+    "可以給予硫酸鎂（MgSO₄）注射做為輔助治療"
    ],
    "a": 0
   },
@@ -158,9 +158,9 @@ window.APP_EXAM_PAPERS['rt-108-2-rt5'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "一個病人發生嚴重肺炎合併急性呼吸窘迫症候群，且經由氣管內插管及呼吸器支持治療後，PEEP：10cm H2O，PaO2/FiO2 仍只有70 mm Hg。接下來的處置，何者較不合理？",
+   "q": "一個病人發生嚴重肺炎合併急性呼吸窘迫症候群，且經由氣管內插管及呼吸器支持治療後，PEEP：10cm H₂O，PaO₂/FiO₂ 仍只有70 mm Hg。接下來的處置，何者較不合理？",
    "o": [
-    "如病人的血行動力學穩定，可調低呼吸器的吐氣末正壓（PEEP）至5 cm H2O",
+    "如病人的血行動力學穩定，可調低呼吸器的吐氣末正壓（PEEP）至5 cm H₂O",
     "如病人的血行動力學穩定，可採用俯臥通氣（prone position ventilation）",
     "可使用鎮靜劑及神經阻斷藥物使病人得以配合呼吸器",
     "可使用體外膜性氧合機（ECMO）"
@@ -188,7 +188,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt5'] = {
    "type": "single",
    "q": "關於慢性阻塞性肺病的確認診斷，下列敘述何者正確？",
    "o": [
-    "使用支氣管擴張劑後，肺功能顯示為FEV1/FVC＜0.7",
+    "使用支氣管擴張劑後，肺功能顯示為FEV₁/FVC＜0.7",
     "病人要有吸菸的病史",
     "病人過去一年要有急性發作的病史",
     "病人日常生活有咳嗽及呼吸困難等症狀"
@@ -216,10 +216,10 @@ window.APP_EXAM_PAPERS['rt-108-2-rt5'] = {
    "type": "single",
    "q": "一位18歲女性病人，因氣喘發作至急診室就醫，胸部X光無異常變化，聽診發現病人兩肺有瀰漫性喘鳴音（diffuse wheezing）。在未給予氧氣治療前，動脈血氣體分析最可能出現何種結果？",
    "o": [
-    "pH：7.48，PaCO2：30 mm Hg，HCO3-：24 mEq/L",
-    "pH：7.34，PaCO2：37 mm Hg，HCO3-：18 mEq/L",
-    "pH：7.42，PaCO2：48 mm Hg，HCO3-：35 mEq/L",
-    "pH：7.47，PaCO2：35 mm Hg，HCO3-：35 mEq/L"
+    "pH：7.48，PaCO₂：30 mm Hg，HCO₃⁻：24 mEq/L",
+    "pH：7.34，PaCO₂：37 mm Hg，HCO₃⁻：18 mEq/L",
+    "pH：7.42，PaCO₂：48 mm Hg，HCO₃⁻：35 mEq/L",
+    "pH：7.47，PaCO₂：35 mm Hg，HCO₃⁻：35 mEq/L"
    ],
    "a": 0
   },
@@ -227,7 +227,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt5'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "成人慢性阻塞性肺病急性發作，使用非侵襲性正壓呼吸器治療，具有那些好處？①降低呼吸作功 ②增加PaCO2 ③減少氣管插管 ④降低死亡率 ⑤痰液量增加",
+   "q": "成人慢性阻塞性肺病急性發作，使用非侵襲性正壓呼吸器治療，具有那些好處？①降低呼吸作功 ②增加PaCO₂ ③減少氣管插管 ④降低死亡率 ⑤痰液量增加",
    "o": [
     "僅①②③",
     "僅②③④",
@@ -358,8 +358,8 @@ window.APP_EXAM_PAPERS['rt-108-2-rt5'] = {
    "q": "關於敗血症敘述，下列何者正確？",
    "o": [
     "敗血症引起的ARDS，呼吸器潮氣容積目標6 mL/predictied body weight",
-    "最大吸氣壓目標≦30 cm H2O",
-    "需測量central venous O2（SVO2）了解組織灌流情形",
+    "最大吸氣壓目標≦30 cm H₂O",
+    "需測量central venous O₂（SVO₂）了解組織灌流情形",
     "需測量central venous pressure（CVP）決定是否需要再輸液"
    ],
    "a": 0
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt5'] = {
    "o": [
     "敗血症之定義包含SOFA score ≥ 2",
     "SOFA score ≥ 2之病人，其在院死亡率 ≥ 10%",
-    "SOFA score評估項目，包含血液中白血球數目（WBC count）＞12,000/mm3或＜4,000/ mm3",
+    "SOFA score評估項目，包含血液中白血球數目（WBC count）＞12,000/mm³或＜4,000/ mm³",
     "SOFA score評估項目，包含膽紅素（Bilirubin）評估肝臟功能"
    ],
    "a": 2,
@@ -440,7 +440,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt5'] = {
     "GCS level",
     "BUN",
     "Creatinine",
-    "PaO2/FiO2"
+    "PaO₂/FiO₂"
    ],
    "a": 1,
    "exp": "✅ (B) 原版SOFA的腎臟分項採用血清肌酸酐或尿量，沒有把血中尿素氮（BUN）列入計分。\n❌ (A) 格拉斯哥昏迷指數（GCS）用來評估中樞神經功能。\n❌ (C) 肌酸酐升高可使腎臟分項得分增加。\n❌ (D) PaO₂/FiO₂是呼吸分項的氧合指標，嚴重分級另考慮是否接受呼吸支持。\n📚 出處：[Sepsis-3共識－SOFA六大器官系統評分表](https://jamanetwork.com/journals/jama/fullarticle/2492881)。"
@@ -452,7 +452,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt5'] = {
    "q": "75歲的王女士因雙側肺炎合併急性呼吸窘迫症候群，呼吸衰竭住進加護病房，下列相關敘述，何者錯誤？",
    "o": [
     "使用機械通氣，潮氣容積的目標是6 mL/kg",
-    "要測量plateau pressure，其upper limit 要≦30 cm H2O，而且要把胸壁的順應性考慮在內",
+    "要測量plateau pressure，其upper limit 要≦30 cm H₂O，而且要把胸壁的順應性考慮在內",
     "要設定PEEP來避免吐氣末肺泡的塌陷",
     "較保守的輸液策略，不增加病人的體重，可以減少腎臟衰竭及死亡率"
    ],
@@ -536,7 +536,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt5'] = {
    "q": "一位55歲男性，因發燒（38℃）喘，至急診就診，心跳135下／分鐘，呼吸22次／分，收縮血壓70 mm Hg，但脈搏很強，理學檢查四肢末梢是溫暖的，最近並無大量失血現象，胸部X光心臟無擴大現象，給予2,000 mL輸液治療，但病患之收縮血壓仍只有60 mm Hg，開始有意識模糊現象，此時可考慮何種治療？",
    "o": [
     "使用BIPAP",
-    "插管使用呼吸器 PCV + PEEP 5 H2O",
+    "插管使用呼吸器 PCV + PEEP 5 H₂O",
     "給予norepinephrine",
     "給予nitroprusside"
    ],
@@ -815,12 +815,12 @@ window.APP_EXAM_PAPERS['rt-108-2-rt5'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "關於oxygen transport parameters，下列敘述何者錯誤？（DO2=oxygen delivery；SaO2/SvO2=oxyhemoglobinsaturation in arterial/mixed venous blood；CI=cardiac index；CaO2/CvO2=oxygen concentration in arterial/venousblood；VO2=oxygen uptake；O2 ER=oxygen extraction ratio）",
+   "q": "關於oxygen transport parameters，下列敘述何者錯誤？（DO₂=oxygen delivery；SaO₂/SvO₂=oxyhemoglobinsaturation in arterial/mixed venous blood；CI=cardiac index；CaO₂/CvO₂=oxygen concentration in arterial/venousblood；VO₂=oxygen uptake；O₂ ER=oxygen extraction ratio）",
    "o": [
-    "DO2=CI×（1.3×Hb×SaO2）",
-    "VO2=CI×1.3×Hb×（SaO2﹣SvO2）",
-    "O2 ER=DO2/VO2×100",
-    "CaO2=1.3×Hb×SaO2"
+    "DO₂=CI×（1.3×Hb×SaO₂）",
+    "VO₂=CI×1.3×Hb×（SaO₂﹣SvO₂）",
+    "O₂ ER=DO₂/VO₂×100",
+    "CaO₂=1.3×Hb×SaO₂"
    ],
    "void": true,
    "a": 0
@@ -848,7 +848,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt5'] = {
     "當心臟輸出量明顯下降時，所測值更準確",
     "無法分辨methemoglobin與oxyhemoglobin",
     "其測值不受是否使用血管收縮劑之影響",
-    "血中PaO2與所測SpO2成線性正相關"
+    "血中PaO₂與所測SpO₂成線性正相關"
    ],
    "a": 1,
    "exp": "✅ (B) 一般雙波長脈搏血氧儀無法分別定量變性血紅素與氧合血紅素。變性血紅素明顯升高時，SpO₂讀值常趨近85%。\n❌ (A) 心輸出量過低會使末梢脈動訊號變弱，降低可靠度。\n❌ (C) 血管收縮劑可能減少末梢灌流，影響訊號品質。\n❌ (D) PaO₂與血氧飽和度的關係呈S形氧合血紅素解離曲線，高分壓處有平台。\n📚 出處：血氧監測－雙波長脈搏血氧儀、異常血紅素與氧解離曲線。"
@@ -903,7 +903,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt5'] = {
     "經氣管內管抽吸為常見之做法，其敏感度優於肺泡灌洗術",
     "痰液抹片分析於低倍之鏡檢下小於10個上皮細胞，及大於25個嗜中性球所得之結果較可信",
     "以肺泡灌洗術收集檢體較經氣管抽吸法所得結果準確度較高",
-    "以肺泡灌洗術收集檢體，其培養陽性閾值為大於105 CFU/mL"
+    "以肺泡灌洗術收集檢體，其培養陽性閾值為大於10⁵ CFU/mL"
    ],
    "a": 3,
    "fig": "img/q/108100_313_55_64.webp"
@@ -912,7 +912,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt5'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "一位70歲老菸槍伯伯，曾因慢性阻塞性肺病在近10年內多次住院，這次因為3天來呼吸窘迫逐漸加重送來急診。發現病人嗜睡並叫不太醒。理學檢查發現沒有發燒，肺部囉音並不明顯但吐氣末期有高頻連續音。未使用氧氣時，動脈血氣體分析 pH：7.28，PaCO2：70 mm Hg，PaO2 : 55 mm Hg，首先要做什麼處置最恰當？",
+   "q": "一位70歲老菸槍伯伯，曾因慢性阻塞性肺病在近10年內多次住院，這次因為3天來呼吸窘迫逐漸加重送來急診。發現病人嗜睡並叫不太醒。理學檢查發現沒有發燒，肺部囉音並不明顯但吐氣末期有高頻連續音。未使用氧氣時，動脈血氣體分析 pH：7.28，PaCO₂：70 mm Hg，PaO₂ : 55 mm Hg，首先要做什麼處置最恰當？",
    "o": [
     "用鼻管給予氧氣，流速3 L/min，帶著氧氣去放射科做胸部X光檢查",
     "立即放置氣管內管接上呼吸器",
@@ -1039,8 +1039,8 @@ window.APP_EXAM_PAPERS['rt-108-2-rt5'] = {
    "o": [
     "降低動脈血pH值",
     "增加鼻翼煽動",
-    "FiO2使用超過0.5，但PaO2仍然小於60 mm Hg",
-    "連續性氣道正壓（CPAP）壓力超過12 cm H2O"
+    "FiO₂使用超過0.5，但PaO₂仍然小於60 mm Hg",
+    "連續性氣道正壓（CPAP）壓力超過12 cm H₂O"
    ],
    "a": 2
   },
@@ -1118,7 +1118,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt5'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "承上題，此時呼吸器設定為壓力控制模式，吸氣壓力25 cm H2O，呼吸頻率每分鐘25次，吐氣末正壓（PEEP）5 cm H2O，I:E: 1:2，吸入氧氣濃度為30％（SpO2 96 ％），氣流驅動（flow-trigger）1 L/min。下列調整何者無法改善病人問題？",
+   "q": "承上題，此時呼吸器設定為壓力控制模式，吸氣壓力25 cm H₂O，呼吸頻率每分鐘25次，吐氣末正壓（PEEP）5 cm H₂O，I:E: 1:2，吸入氧氣濃度為30％（SpO₂ 96 ％），氣流驅動（flow-trigger）1 L/min。下列調整何者無法改善病人問題？",
    "o": [
     "給予吸入性支氣管擴張劑",
     "降低呼吸次數",

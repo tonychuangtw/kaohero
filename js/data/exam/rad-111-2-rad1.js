@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['rad-111-2-rad1'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是O2和CO2通過微血管壁的方式？",
+   "q": "下列何者是O₂和CO₂通過微血管壁的方式？",
    "o": [
     "簡單擴散（simple diffusion）",
     "協助型擴散（facilitated diffusion）",

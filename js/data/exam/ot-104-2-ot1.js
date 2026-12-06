@@ -1074,7 +1074,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot1'] = {
    "type": "single",
    "q": "抗利尿激素（antidiuretic hormone）除了可以增加集尿管（collecting duct）對水的通透外，亦可增加下列何種物質在集尿管的通透度？",
    "o": [
-    "氫離子（H+）",
+    "氫離子（H⁺）",
     "氨離子（ammonium）",
     "鉀離子（K+）",
     "尿素（urea）"

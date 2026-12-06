@@ -216,7 +216,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med3'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "一位48歲男性，因5個月來出現餐後腹痛、腹脹及嘔吐等症狀而就醫。他在5年前曾因胃穿孔而開刀（subtotal gastric resection+Billroth II anastomosis）。病人之body mass index是19 kg/m2、血清 albumin：3.1（normal：4.3 ～5.4）g/dL、Hb：9.6（normal：13～17）g/dL、MCV（mean corpuscular volume）：106（normal：80～ 100）fL，下列何者是最可能的診斷？",
+   "q": "一位48歲男性，因5個月來出現餐後腹痛、腹脹及嘔吐等症狀而就醫。他在5年前曾因胃穿孔而開刀（subtotal gastric resection+Billroth II anastomosis）。病人之body mass index是19 kg/m²、血清 albumin：3.1（normal：4.3 ～5.4）g/dL、Hb：9.6（normal：13～17）g/dL、MCV（mean corpuscular volume）：106（normal：80～ 100）fL，下列何者是最可能的診斷？",
    "o": [
     "irritable bowel syndrome",
     "bile reflux gastropathy",
@@ -258,7 +258,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med3'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "一位53歲女性病人主訴食慾不振與茶色尿有10天。身體診察顯示無發燒、無腹部壓痛，但有黃疸。血液檢查 顯示：bilirubin（total/direct）：8.2/5.8 mg/dL、ALT：148 U/L、WBC：5600 /mm3。下列進一步之檢查何者對 診斷沒有幫助？",
+   "q": "一位53歲女性病人主訴食慾不振與茶色尿有10天。身體診察顯示無發燒、無腹部壓痛，但有黃疸。血液檢查 顯示：bilirubin（total/direct）：8.2/5.8 mg/dL、ALT：148 U/L、WBC：5600 /mm³。下列進一步之檢查何者對 診斷沒有幫助？",
    "o": [
     "reticulocyte count",
     "alkaline phosphatase",
@@ -356,7 +356,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med3'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "56歲男性病人因意識不清至急診，身體診察發現呼吸22次/分鐘且深沉，初步血液檢查K+ 4.6 mEq/L、Na+ 138 mEq/L、Cl- 99 mEq/L、HCO3- 10 mEq/L，動脈血氣分析呈現pH 7.20、pCO2 22 mmHg，此病人最不可能的診 斷為：",
+   "q": "56歲男性病人因意識不清至急診，身體診察發現呼吸22次/分鐘且深沉，初步血液檢查K⁺ 4.6 mEq/L、Na⁺ 138 mEq/L、Cl⁻ 99 mEq/L、HCO₃⁻ 10 mEq/L，動脈血氣分析呈現pH 7.20、pCO₂ 22 mmHg，此病人最不可能的診 斷為：",
    "o": [
     "乳酸酸血症（lactic acidosis）",
     "酮酸血症（ketoacidosis）",
@@ -370,7 +370,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med3'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "65歲女性病人糖尿病已15年，1個月前血中肌酸酐（creatinine）為1.1 mg/dL，3天前開始咳嗽有痰、發燒、呼 吸困難、急促，今日意識不清、發燒持續，送至急診，血壓130/70 mmHg，身體診察右下胸有濁音，胸部X光 呈現右下肺浸潤病灶，血中白血球16,580 /μL、血中肌酸酐8.5 mg/dL、血中鉀離子6.5 mEq/L、HCO3- 12 mEq/L，則病人此時最不適合接受何種治療？",
+   "q": "65歲女性病人糖尿病已15年，1個月前血中肌酸酐（creatinine）為1.1 mg/dL，3天前開始咳嗽有痰、發燒、呼 吸困難、急促，今日意識不清、發燒持續，送至急診，血壓130/70 mmHg，身體診察右下胸有濁音，胸部X光 呈現右下肺浸潤病灶，血中白血球16,580 /μL、血中肌酸酐8.5 mg/dL、血中鉀離子6.5 mEq/L、HCO₃⁻ 12 mEq/L，則病人此時最不適合接受何種治療？",
    "o": [
     "連續性靜脈血液過濾術（continuous venovenous hemofiltration）",
     "間歇性血液透析術（hemodialysis）",
@@ -429,7 +429,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med3'] = {
    "q": "63歲女士因背痛服用diclofenac持續半年，因下肢水腫至門診求診，最近無噁心、嘔吐及腹瀉。身體診察查： 血壓126/66 mmHg，心跳每分鐘74下，雙側下肢水腫程度1+。血液檢查：白血球7,900/μL，血色素10.9 g/dL， 血小板282,000/μL，球蛋白3.9 g/dL，白蛋白3.0 g/dL，尿素氮12 mg/dL，肌酸酐0.63 mg/dL，血糖84 mg/dL， 乳酸去氫酶（LDH）288 U/L（正常值131～250 U/L），尿酸9.7 mg/dL，鈉離子136 mEq/L，鉀離子4.2 mEq/L，膽固醇260 mg/dL，三酸甘油脂80 mg/dL，低密度膽固醇175 mg/dL。尿液試紙檢查：尿蛋白陰性，尿 比重1.015，尿液沉渣無紅血球或白血球。尿液總蛋白質與肌酸酐比值為4.907克/克肌酸酐。下列有關此位病 患之敘述，何者正確？",
    "o": [
     "病患蛋白尿的原因可能是非類固醇抗發炎藥（NSAID）造成",
-    "檢anti-phospholipase A2 receptor 抗體有助診斷病因",
+    "檢anti-phospholipase A₂ receptor 抗體有助診斷病因",
     "檢測血清免疫電泳（immunoelectrophoresis）有助診斷病因",
     "此病患首選治療為低劑量血管張力素II型受體拮抗劑"
    ],
@@ -629,7 +629,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med3'] = {
     "最常見的症狀是咳嗽、痰和喘鳴（wheezing）",
     "在病程最早期身體診察（physical examination）幾乎正常",
     "氣道的阻力（resistance）增加主要在中型氣道（medium-size airways）",
-    "只要FEV1下降到預期的50％（predicted FEV1），PaO2幾乎都偏低"
+    "只要FEV₁下降到預期的50％（predicted FEV₁），PaO₂幾乎都偏低"
    ],
    "a": 1,
    "exp": "✅ (B) 慢性阻塞性肺病早期的病變集中在小氣道，肺功能已開始下降但代償良好，理學檢查（叩診、聽診）幾乎完全正常——這也是為什麼要靠肺功能檢查而非聽診來早期診斷。\n❌ (A) 最常見的三大症狀是慢性咳嗽、咳痰與「呼吸困難」；喘鳴不是主要症狀（那較偏向氣喘）。\n❌ (C) 阻力增加的主要位置在直徑小於 2 毫米的「小氣道」，這也是它被稱為「沉默區」的原因。\n❌ (D) FEV1 降到預測值 50% 時，許多病人的動脈血氧仍可維持正常；明顯低血氧多出現在更嚴重的階段。\n📚 出處：GOLD《Global Strategy for the Diagnosis, Management, and Prevention of COPD》(2023)；Harrison's Principles of Internal Medicine, 21st ed.。"
@@ -638,7 +638,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med3'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "45歲男性重症肌無力病人，因為上呼吸道感染後肌無力症狀惡化，且意識紊亂，由家人送至急診處。動脈血 氧氣體分析（room air）結果如下：PaCO2 70mmHg，PaO2 55 mmHg，HCO3- 26 mEq/L。下列敘述何者錯 誤？",
+   "q": "45歲男性重症肌無力病人，因為上呼吸道感染後肌無力症狀惡化，且意識紊亂，由家人送至急診處。動脈血 氧氣體分析（room air）結果如下：PaCO₂ 70mmHg，PaO₂ 55 mmHg，HCO₃⁻ 26 mEq/L。下列敘述何者錯 誤？",
    "o": [
     "屬於急性缺氧性呼吸衰竭",
     "主要是因為呼吸系統發生唧筒衰竭（pump failure）",
@@ -671,7 +671,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med3'] = {
     "明顯氣道阻塞現象（airflow limitation）",
     "全肺活量（total lung capacity）正常或減少",
     "一氧化碳瀰散量（CO diffusing capacity, DLco）降低",
-    "動脈血氧分壓（PaO2）容易下降"
+    "動脈血氧分壓（PaO₂）容易下降"
    ],
    "a": 0,
    "exp": "✅ (A) 這一句錯了：間質性肺疾屬於「限制型」通氣障礙，FEV1 與 FVC 同步下降、比值正常甚至升高，沒有明顯的氣流阻塞。\n❌ (B) 這一句是對的：肺順應性下降使全肺活量減少，是限制型的核心特徵。\n❌ (C) 這一句是對的：肺泡–微血管界面增厚與血管床減少，使一氧化碳瀰散量下降，常是最早出現的異常。\n❌ (D) 這一句是對的：通氣灌流不均與瀰散障礙使動脈血氧下降，運動時尤其明顯。\n📚 出處：ATS/ERS《Idiopathic Pulmonary Fibrosis: Diagnosis and Management Clinical Practice Guideline》；Murray & Nadel's Textbook of Respiratory Medicine, 7th ed.。"
@@ -755,7 +755,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med3'] = {
     "副甲狀腺素（parathyroid hormone）",
     "噬骨細胞活化因子（osteoclast activating factor, OAF）",
     "副甲狀腺素相關胜肽（parathyroid hormone-related peptide, PTHrP）",
-    "1,25(OH)2 D"
+    "1,25(OH)₂ D"
    ],
    "a": 2,
    "exp": "✅ (C) 惡性腫瘤引起的高血鈣中，約八成屬於「體液性高血鈣」，由腫瘤（尤其鱗狀細胞癌、腎細胞癌、乳癌）分泌副甲狀腺素相關胜肽，作用在同一個 PTH 受體上而促進骨吸收與腎小管鈣再吸收。\n❌ (A) 腫瘤異位分泌真正的副甲狀腺素極為罕見；實驗室上惡性高血鈣的 PTH 是「被抑制」的。\n❌ (B) 噬骨細胞活化因子（IL-1、TNF、RANKL 等）主要見於多發性骨髓瘤與骨轉移的局部溶骨機制。\n❌ (D) 分泌 1,25(OH)2D 造成的高血鈣主要見於淋巴瘤與肉芽腫疾病（如結節病）。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Hypercalcemia of Malignancy；Williams Textbook of Endocrinology, 14th ed.。"
@@ -797,7 +797,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med3'] = {
     "南亞或華人男性之腹部肥胖，其定義為腰圍≧85公分",
     "瘦素（leptin）由脂肪細胞分泌，為控制食慾的荷爾蒙",
     "一般而言，肥胖的人血中瘦素濃度比瘦的人高",
-    "體重90公斤，身高170公分的人，其身體質量指數約為31.1 kg/m2"
+    "體重90公斤，身高170公分的人，其身體質量指數約為31.1 kg/m²"
    ],
    "a": 0,
    "exp": "✅ (A) 這一句錯了：依國際糖尿病聯盟針對南亞與華人族群的標準，男性腹部肥胖是腰圍 ≧ 90 公分（女性 ≧ 80 公分）；我國國民健康署採用的也是男性 90、女性 80 公分。\n❌ (B) 這一句是對的：瘦素由脂肪細胞分泌，作用在下視丘抑制食慾、增加能量消耗。\n❌ (C) 這一句是對的：肥胖者脂肪量多、瘦素濃度反而高，呈現「瘦素阻抗」。\n❌ (D) 這一句是對的：90 ÷ 1.7² ＝ 31.1 kg/m²，計算正確。\n📚 出處：IDF《The IDF Consensus Worldwide Definition of the Metabolic Syndrome》（族群別腰圍切點）；衛生福利部國民健康署《成人肥胖防治指引》。"
@@ -820,7 +820,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med3'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "77歲病患有糖尿病和高血壓10年，持續接受藥物（metformin、amlodipine、aspirin）穩定控制外，身體健康， 並維持規律運動。家人描述病患在最近結束郵輪旅遊4天後，出現漸進性發燒、寒顫、乾咳和腹瀉，來院前意 識不清。病人就醫時，檢查發現病患對於環境、時間、和人定位感喪失，體溫39.5℃，血壓96/58 mmHg，脈 搏每分鐘128下，呼吸急促，每分鐘36次。肺部聽診左右雙側都有囉音（rales）。血液相發現白血球 17400/mm3，血鈉125 mmol/L。其餘生化檢查正常。血氧飽和度在使用面罩給予每分鐘10L氧氣（濃度60%） 下，血氧飽和度是89%。痰液革蘭氏染色（Gram's stain）低倍顯微鏡檢僅發現50～60顆白血球，無可見微生 物。緊急胸部X光如圖。此病患最有可能的診斷為何？",
+   "q": "77歲病患有糖尿病和高血壓10年，持續接受藥物（metformin、amlodipine、aspirin）穩定控制外，身體健康， 並維持規律運動。家人描述病患在最近結束郵輪旅遊4天後，出現漸進性發燒、寒顫、乾咳和腹瀉，來院前意 識不清。病人就醫時，檢查發現病患對於環境、時間、和人定位感喪失，體溫39.5℃，血壓96/58 mmHg，脈 搏每分鐘128下，呼吸急促，每分鐘36次。肺部聽診左右雙側都有囉音（rales）。血液相發現白血球 17400/mm³，血鈉125 mmol/L。其餘生化檢查正常。血氧飽和度在使用面罩給予每分鐘10L氧氣（濃度60%） 下，血氧飽和度是89%。痰液革蘭氏染色（Gram's stain）低倍顯微鏡檢僅發現50～60顆白血球，無可見微生 物。緊急胸部X光如圖。此病患最有可能的診斷為何？",
    "o": [
     "急性心肌梗塞",
     "急性肺栓塞",
@@ -922,8 +922,8 @@ window.APP_EXAM_PAPERS['doc-110-1-med3'] = {
    "q": "承上題，此病人的最佳藥物使用，應建議如何調整？",
    "o": [
     "無須調整，維持正常運動量",
-    "增加必要時（as needed）吸入型短效乙二型支氣管擴張劑（short-acting β2 agonist）的使用",
-    "增加規則性（regular）吸入型長效乙二型支氣管擴張劑（long-acting β2 agonist）的使用",
+    "增加必要時（as needed）吸入型短效乙二型支氣管擴張劑（short-acting β₂ agonist）的使用",
+    "增加規則性（regular）吸入型長效乙二型支氣管擴張劑（long-acting β₂ agonist）的使用",
     "增加必要時（as needed）口服類固醇的使用"
    ],
    "a": 2,

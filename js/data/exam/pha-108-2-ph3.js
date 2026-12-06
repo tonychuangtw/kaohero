@@ -35,10 +35,10 @@ window.APP_EXAM_PAPERS['pha-108-2-ph3'] = {
    "type": "single",
    "q": "25℃水的密度最接近下列何者？",
    "o": [
-    "0.04 lb/in3",
-    "0.9 oz/in3",
+    "0.04 lb/in³",
+    "0.9 oz/in³",
     "1 g/L",
-    "500 kg/m3"
+    "500 kg/m³"
    ],
    "a": 0,
    "exp": "✅ (A) 水的密度 1 g/cm³ 換算為英制約 0.0361 lb/in³，最接近 0.04 lb/in³。\n❌ (B) 0.9 oz/in³ 約等於 1.56 g/cm³，明顯偏高。\n❌ (C) 1 g/L 只有水密度的千分之一。\n❌ (D) 水為 1,000 kg/m³，500 kg/m³ 僅一半。\n📚 出處：Ansel's Pharmaceutical Calculations，度量衡換算"
@@ -837,7 +837,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph3'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "口服某藥後得到藥動方程式為Cp（mg/L）= 38(e-0.12t- e-1.45t)，t單位為小時，當服用若干小時後可達最高血中濃度？",
+   "q": "口服某藥後得到藥動方程式為Cp（mg/L）= 38(e^(-0.12t)- e^(-1.45t))，t單位為小時，當服用若干小時後可達最高血中濃度？",
    "o": [
     "1.9",
     "3.2",
@@ -991,7 +991,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph3'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "某藥品其藥物動力學參數如下表，下列敘述何者正確？effectiveoral availability urinary bound in volume ofclearance concentration(%) excretion (%) plasma (%) distribution (L)range (mg/L)Vmax=45090± 3 2 90± 20 mg/day 50 10-20KM=5 mg/L①重複持續給藥下，達穩定狀態的時間可用約5個半衰期估算②重複持續給藥下，加倍日劑量時，新穩定狀態平均濃度（Css）傾向大於原劑量之兩倍③加倍單次靜脈注射劑量，血漿濃度―時間曲線下面積（AUC）將大於原劑量之兩倍；但初始血漿濃度（Cp0）則仍為原劑量之兩倍",
+   "q": "某藥品其藥物動力學參數如下表，下列敘述何者正確？effectiveoral availability urinary bound in volume ofclearance concentration(%) excretion (%) plasma (%) distribution (L)range (mg/L)Vmax=45090± 3 2 90± 20 mg/day 50 10-20KM=5 mg/L①重複持續給藥下，達穩定狀態的時間可用約5個半衰期估算②重複持續給藥下，加倍日劑量時，新穩定狀態平均濃度（Css）傾向大於原劑量之兩倍③加倍單次靜脈注射劑量，血漿濃度―時間曲線下面積（AUC）將大於原劑量之兩倍；但初始血漿濃度（Cp⁰）則仍為原劑量之兩倍",
    "o": [
     "僅①②",
     "僅①③",
@@ -1048,7 +1048,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph3'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "某病人（65歲，80公斤）以靜脈注射每6小時投與某藥300 mg，若其分布體積為0.5 L/kg，排除速率常數為1.034 h-1，則一週後其最高血中濃度為若干μg/mL？",
+   "q": "某病人（65歲，80公斤）以靜脈注射每6小時投與某藥300 mg，若其分布體積為0.5 L/kg，排除速率常數為1.034 h⁻¹，則一週後其最高血中濃度為若干μg/mL？",
    "o": [
     "1.88",
     "3.76",
@@ -1062,7 +1062,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph3'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "張先生因感染入院治療，接受口服clindamycin 200 mg每8小時給藥一次，已知其口服吸收完全，擬似分布體積為15 L，排除速率常數為0.25 h-1，則達穩定狀態之平均濃度為若干mg/L？",
+   "q": "張先生因感染入院治療，接受口服clindamycin 200 mg每8小時給藥一次，已知其口服吸收完全，擬似分布體積為15 L，排除速率常數為0.25 h⁻¹，則達穩定狀態之平均濃度為若干mg/L？",
    "o": [
     "2.33",
     "4.55",

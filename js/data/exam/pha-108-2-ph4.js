@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph4'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "每一300 mg ferrous sulfate（FeSO4．7H2O）capsule中含有多少mEq的iron？（Fe=55.9, S=32）",
+   "q": "每一300 mg ferrous sulfate（FeSO₄．7H₂O）capsule中含有多少mEq的iron？（Fe=55.9, S=32）",
    "o": [
     "1.1",
     "2.2",

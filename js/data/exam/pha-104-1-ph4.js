@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph4'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "已知100 mL的水溶液含18 g的Na2HPO4．7H2O，此溶液30 mL中有多少mEq的Na+？（Na2HPO4．7H2O分子量268）",
+   "q": "已知100 mL的水溶液含18 g的Na₂HPO₄．7H₂O，此溶液30 mL中有多少mEq的Na⁺？（Na₂HPO₄．7H₂O分子量268）",
    "o": [
     "20.1",
     "38.0",

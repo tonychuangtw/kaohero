@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph5'] = {
    "q": "有關antiplatelets用於acute coronary syndrome（ACS）的敘述，下列何者錯誤？",
    "o": [
     "於ACS發生時新使用ticagrelor，須給與速效劑量180 mg",
-    "prasugrel須轉換為active metabolites後，方可結合至platelets之P2Y12 ADP受體，抑制platelet aggregation",
+    "prasugrel須轉換為active metabolites後，方可結合至platelets之P2Y₁₂ ADP受體，抑制platelet aggregation",
     "給與aspirin速效劑量時，腸溶錠和膜衣錠的作用速度相當",
     "與clopidogrel相比，prasugrel和ticagrelor的antiplatelet作用較強"
    ],
@@ -596,7 +596,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph5'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "吳先生長期使用利尿劑，因發燒及呼吸喘而住院。其ABG分析為pH/PaCO /HCO -＝7.50/30/30，下列判斷何2 3者正確？",
+   "q": "吳先生長期使用利尿劑，因發燒及呼吸喘而住院。其ABG分析為pH/PaCO₂/HCO₃⁻＝7.50/30/30，下列判斷何者正確？",
    "o": [
     "僅呼吸性鹼中毒",
     "僅代謝性鹼中毒",
@@ -1072,7 +1072,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph5'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "26歲吳先生，診斷有費城染色體陽性之急性淋巴性白血病（Ph+ ALL），目前疾病完全緩解。住院接受骨髓淨除性移植前調適治療（MAC）與異體幹細胞移植。今日開始MAC，醫師欲開始使用預防性投藥，下列建議何者最不適當？",
+   "q": "26歲吳先生，診斷有費城染色體陽性之急性淋巴性白血病（Ph⁺ ALL），目前疾病完全緩解。住院接受骨髓淨除性移植前調適治療（MAC）與異體幹細胞移植。今日開始MAC，醫師欲開始使用預防性投藥，下列建議何者最不適當？",
    "o": [
     "levofloxacin 750 mg PO QD AC",
     "micafungin 50 mg IV QD",

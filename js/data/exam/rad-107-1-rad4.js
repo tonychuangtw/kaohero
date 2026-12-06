@@ -627,7 +627,7 @@ window.APP_EXAM_PAPERS['rad-107-1-rad4'] = {
     "A為TR，B為TE",
     "A為T1，B為T2",
     "A為TR，B為TI",
-    "A為TE1，B為TE2"
+    "A為TE₁，B為TE₂"
    ],
    "a": 0,
    "fig": "img/q/107020_309_44_44.webp",

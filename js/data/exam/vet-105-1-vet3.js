@@ -366,10 +366,10 @@ window.APP_EXAM_PAPERS['vet-105-1-vet3'] = {
    "type": "single",
    "q": "臨床上測定電解質之陰離子差計算法時，若陰離子差假性上升，是因檢體處理不當喪失何者所致？",
    "o": [
-    "HCO3-",
-    "H2CO3",
-    "SO42-",
-    "HPO42-"
+    "HCO₃⁻",
+    "H₂CO₃",
+    "SO₄²⁻",
+    "HPO₄²⁻"
    ],
    "a": 0,
    "exp": "✅ (A) 陰離子差常算作（Na⁺＋K⁺）－（Cl⁻＋HCO₃⁻）。檢體暴露空氣可逸失CO₂，使測得的總CO₂偏低，代入後陰離子差便假性升高。\n❌ (B) H₂CO₃是碳酸，並非公式中直接扣除的項目。\n❌ (C) 硫酸根屬未測陰離子，未直接代入公式。\n❌ (D) 磷酸氫根也屬未測陰離子，與此處檢體逸散CO₂的誤差不同。\n📚 出處：陰離子差公式與總二氧化碳的檢體保存誤差"
@@ -535,7 +535,7 @@ window.APP_EXAM_PAPERS['vet-105-1-vet3'] = {
    "type": "single",
    "q": "下列何種狀況下平均紅血球容積（MCV）會變小？",
    "o": [
-    "vitamin B12缺乏",
+    "vitamin B₁₂缺乏",
     "鐵缺乏",
     "葉酸缺乏",
     "血液樣本放置過久（>24小時）"
@@ -703,7 +703,7 @@ window.APP_EXAM_PAPERS['vet-105-1-vet3'] = {
    "type": "single",
    "q": "有關血紅素之球素（globin）合成，下列何者正確？",
    "o": [
-    "α2β2出現於BFU-E（burst forming unit-E）",
+    "α₂β₂出現於BFU-E（burst forming unit-E）",
     "球素與血紅質之合成呈平衡，一種之增減會使另一種隨之增減",
     "血紅素之球素鏈依胺基酸排列次序之不同可分成α、β二型",
     "貓常發生球素或血紅素合成之異常"
@@ -856,7 +856,7 @@ window.APP_EXAM_PAPERS['vet-105-1-vet3'] = {
    "type": "single",
    "q": "藉由檢測糞便中何種物質可診斷患畜是否罹有蛋白質流失性腸病？",
    "o": [
-    "α1-proteinase inhibitor（α1-PI）",
+    "α₁-proteinase inhibitor（α₁-PI）",
     "α-globulin",
     "trypsin",
     "incretin"
@@ -882,7 +882,7 @@ window.APP_EXAM_PAPERS['vet-105-1-vet3'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "血清葉酸鹽（folate）及維生素B12（cobalamin）濃度，前者呈現低值而後者則為正常時，可能是罹患下列何種疾病？",
+   "q": "血清葉酸鹽（folate）及維生素B₁₂（cobalamin）濃度，前者呈現低值而後者則為正常時，可能是罹患下列何種疾病？",
    "o": [
     "小腸前段疾病",
     "小腸後段疾病",
@@ -994,7 +994,7 @@ window.APP_EXAM_PAPERS['vet-105-1-vet3'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "Blood gas檢查結果為血液pH值上升、PCO2正常、HCO3-上升、HCO3-/H2CO3比上升，應診斷為：",
+   "q": "Blood gas檢查結果為血液pH值上升、PCO₂正常、HCO₃⁻上升、HCO₃⁻/H₂CO₃比上升，應診斷為：",
    "o": [
     "代謝性酸中毒",
     "呼吸性酸中毒",
@@ -1025,9 +1025,9 @@ window.APP_EXAM_PAPERS['vet-105-1-vet3'] = {
    "q": "血液氣體和電解質測定時，Henderson-Hasselbach之計算公式，下列何者不包含在內？",
    "o": [
     "pH",
-    "PaCO2",
-    "HCO3-",
-    "PaO2"
+    "PaCO₂",
+    "HCO₃⁻",
+    "PaO₂"
    ],
    "a": 3,
    "exp": "✅ (D) PaO₂描述動脈血氧分壓，不在碳酸氫鹽緩衝公式內。37°C時，pH約等於6.1＋log₁₀［HCO₃⁻／（0.03×PaCO₂）］，氣體分壓以mmHg計。\n❌ (A) pH是公式左側用來表示酸鹼程度的數值。\n❌ (B) PaCO₂乘以溶解係數後，構成分母的溶解CO₂濃度。\n❌ (C) HCO₃⁻是分子的鹼性成分，濃度以mmol/L計。\n📚 出處：碳酸氫鹽緩衝系統的Henderson–Hasselbalch方程式"

@@ -241,7 +241,7 @@ window.APP_EXAM_PAPERS['vet-106-2-vet3'] = {
    "type": "single",
    "q": "缺乏下列何種物質時，因血紅素量不易上升至一定程度，因此會增加細胞分裂次數，進而出現小球性貧血（microcytic anemia）？",
    "o": [
-    "vitamin B",
+    "vitamin B₁₂",
     "vitamin C",
     "folic acid",
     "iron"
@@ -622,7 +622,7 @@ window.APP_EXAM_PAPERS['vet-106-2-vet3'] = {
     "輸血不當",
     "Anaplasma spp.感染",
     "慢性腎病",
-    "vitamin B 缺乏"
+    "vitamin B₁₂缺乏"
    ],
    "a": 0
   },
@@ -814,10 +814,10 @@ window.APP_EXAM_PAPERS['vet-106-2-vet3'] = {
    "type": "single",
    "q": "一般而言，犬罹患exocrine pancreatic insufficiency時，最常出現的血檢變化為何？",
    "o": [
-    "folate↓，vitamin B ↓，TLI↓",
-    "folate↑，vitamin B ↓，TLI↓",
-    "folate↑，vitamin B ↓，TLI↑",
-    "folate↓，vitamin B ↓，TLI↑"
+    "folate↓，vitamin B₁₂↓，TLI↓",
+    "folate↑，vitamin B₁₂↓，TLI↓",
+    "folate↑，vitamin B₁₂↓，TLI↑",
+    "folate↓，vitamin B₁₂↓，TLI↑"
    ],
    "a": 1,
    "fig": "img/q/106100_314_33_58.webp"
@@ -896,7 +896,7 @@ window.APP_EXAM_PAPERS['vet-106-2-vet3'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "活性型維生素D 主要於何處產生？",
+   "q": "活性型維生素D₃主要於何處產生？",
    "o": [
     "腎臟",
     "肝臟",
@@ -1008,7 +1008,7 @@ window.APP_EXAM_PAPERS['vet-106-2-vet3'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "健康犬之HCO -/H CO 比約為：3 2 3",
+   "q": "健康犬之HCO₃⁻/H₂CO₃比約為：",
    "o": [
     "10：1",
     "20：1",
@@ -1022,7 +1022,7 @@ window.APP_EXAM_PAPERS['vet-106-2-vet3'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "馬經過激烈運動後，出現乳酸性酸中毒的現象，則其實驗室檢查結果可能包括：①高血鈉症 ②高血鉀症③血清氯離子（Cl-）增加 ④血漿重碳酸基（HCO3-）減少 ⑤pH＜7.36 ⑥陰離子差（AG）增大",
+   "q": "馬經過激烈運動後，出現乳酸性酸中毒的現象，則其實驗室檢查結果可能包括：①高血鈉症 ②高血鉀症③血清氯離子（Cl⁻）增加 ④血漿重碳酸基（HCO₃⁻）減少 ⑤pH＜7.36 ⑥陰離子差（AG）增大",
    "o": [
     "①②⑤⑥",
     "①③④⑥",

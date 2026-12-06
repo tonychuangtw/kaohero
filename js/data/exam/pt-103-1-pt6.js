@@ -64,10 +64,10 @@ window.APP_EXAM_PAPERS['pt-103-1-pt6'] = {
    "type": "single",
    "q": "健康成年男性最大吸氣壓約為多少？",
    "o": [
-    "-50 cmH2O",
-    "-100 cmH2O",
-    "-150 cmH2O",
-    "-200 cmH2O"
+    "-50 cmH₂O",
+    "-100 cmH₂O",
+    "-150 cmH₂O",
+    "-200 cmH₂O"
    ],
    "a": 1,
    "exp": "✅ (B) 健康成年男性最大吸氣壓（MIP）約為 -100 cmH2O（常用參考值 -80～-120），可用以評估吸氣肌肌力；女性略低。\n❌ (A) -50 cmH2O 偏低，接近老年或肌力較弱者之值，非成年男性正常值。\n❌ (C) -150 cmH2O 高於一般成年男性測得之最大吸氣壓。\n❌ (D) -200 cmH2O 過高，非一般成年人可達到之數值。\n📚 出處：呼吸肌力評估（maximal inspiratory pressure, MIP）參考值。"
@@ -177,7 +177,7 @@ window.APP_EXAM_PAPERS['pt-103-1-pt6'] = {
    "q": "下列那一種肺功能測試，不屬於肺容量或流量之測試？",
    "o": [
     "用力吐氣肺活量（FVC）",
-    "第一秒用力吐氣量／用力吐氣肺活量（FEV1 / FVC）",
+    "第一秒用力吐氣量／用力吐氣肺活量（FEV₁ / FVC）",
     "最大吸氣壓（maximal inspiratory pressure, MIP）",
     "身體體積描記法（body plethysmography）測量肺餘量（RV）"
    ],

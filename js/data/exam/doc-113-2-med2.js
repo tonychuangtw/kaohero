@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med2'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "碘-131（131I）常用於治療甲狀腺毒症（thyrotoxicosis），下列關於此藥之敘述，何者錯誤？",
+   "q": "碘-131（¹³¹I）常用於治療甲狀腺毒症（thyrotoxicosis），下列關於此藥之敘述，何者錯誤？",
    "o": [
     "釋放β射線，破壞甲狀腺組織",
     "孕婦禁用",
@@ -931,10 +931,10 @@ window.APP_EXAM_PAPERS['doc-113-2-med2'] = {
    "type": "single",
    "q": "使用dopamine靜脈輸注時，最不會產生下列何種作用？",
    "o": [
-    "活化D1 receptor達到利鈉（natriuresis）效果",
-    "活化D2 receptor加快腸蠕動",
-    "活化β1 adrenergic receptor加快心跳",
-    "活化α1 adrenergic receptor提升血壓"
+    "活化D₁ receptor達到利鈉（natriuresis）效果",
+    "活化D₂ receptor加快腸蠕動",
+    "活化β₁ adrenergic receptor加快心跳",
+    "活化α₁ adrenergic receptor提升血壓"
    ],
    "a": 1,
    "exp": "✅ (B) 活化 D2 受體加快腸蠕動（最不會產生）：多巴胺活化胃腸道的 D2 受體會「抑制」乙醯膽鹼釋放而減慢蠕動——這也是為什麼止吐與促腸蠕動藥物（metoclopramide、domperidone）採用的是 D2 「拮抗」劑。\n❌ (A) 低劑量活化 D1 受體達到利鈉效果：正確，擴張腎血管並促進鈉排出。\n❌ (C) 中劑量活化 β1 受體加快心跳：正確。\n❌ (D) 高劑量活化 α1 受體提升血壓：正確，是劑量依賴性的多重受體作用。\n📚 出處：Katzung《Basic & Clinical Pharmacology》第 15 版，擬交感神經藥物章。"

@@ -807,10 +807,10 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt6'] = {
    "type": "single",
    "q": "抗微生物製劑感受性試驗所配製的細菌濁度0.5 McFarland standard，其濃度為何？",
    "o": [
-    "1.5 × 107 CFU/mL",
-    "1.5 × 108 CFU/mL",
-    "1.5 × 109 CFU/mL",
-    "1.5 × 1010 CFU/mL"
+    "1.5 × 10⁷ CFU/mL",
+    "1.5 × 10⁸ CFU/mL",
+    "1.5 × 10⁹ CFU/mL",
+    "1.5 × 10¹⁰ CFU/mL"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：0.5 McFarland standard 相當於 1.5 × 10^8 CFU/mL 的細菌濁度，為抗微生物製劑感受性試驗調整接種菌液濃度的標準。\n❌ (A) 1.5 × 10^7 CFU/mL 濁度過低，非 0.5 McFarland 標準。\n❌ (C) 1.5 × 10^9 CFU/mL 濁度過高，非 0.5 McFarland 標準。\n❌ (D) 1.5 × 10^10 CFU/mL 濁度更高，明顯不符。\n📚 出處：CLSI M07 需氧菌稀釋法藥敏試驗指引；臨床微生物學「0.5 McFarland standard = 1.5 × 10^8 CFU/mL」。"
@@ -849,10 +849,10 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt6'] = {
    "type": "single",
    "q": "一般需氧菌以瓊脂稀釋法（agar dilution method）進行抗微生物製劑感受性試驗時，每個spot會接種的菌量為何？",
    "o": [
-    "1 × 103 CFU",
-    "1 × 104 CFU",
-    "1 × 105 CFU",
-    "1 × 106 CFU"
+    "1 × 10³ CFU",
+    "1 × 10⁴ CFU",
+    "1 × 10⁵ CFU",
+    "1 × 10⁶ CFU"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：需氧菌瓊脂稀釋法每個 spot 接種菌量為 1 × 10^4 CFU，以確保可判讀且不過度擁擠。\n❌ (A) 1 × 10^3 CFU 接種量過少，可能無法呈現足夠生長。\n❌ (C) 1 × 10^5 CFU 接種量過多，易造成生長過密。\n❌ (D) 1 × 10^6 CFU 接種量更高，不符合標準。\n📚 出處：CLSI M07 稀釋法藥敏試驗指引；臨床微生物學「Agar dilution 每 spot 接種 1 × 10^4 CFU」。"

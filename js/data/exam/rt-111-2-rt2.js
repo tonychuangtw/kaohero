@@ -21,10 +21,10 @@ window.APP_EXAM_PAPERS['rt-111-2-rt2'] = {
    "type": "single",
    "q": "有關pulse oximetry的敘述，下列何者錯誤？",
    "o": [
-    "能連續監測SpO2",
+    "能連續監測SpO₂",
     "深色皮膚會影響其正確性",
     "可能會延誤發現高碳酸性呼吸衰竭",
-    "能正確監測PaO2"
+    "能正確監測PaO₂"
    ],
    "a": 3,
    "exp": "✅ (D) 脈搏血氧計估測的是血紅素氧飽和度。要知道動脈血氧分壓（PaO₂），須做動脈血氣分析。\n❌ (A) 探頭可隨動脈搏動連續更新 SpO₂，供觀察氧合趨勢。\n❌ (B) 皮膚色素可能影響光學估測，深色皮膚者的低血氧有時會被低估。\n❌ (C) 血氧計不測二氧化碳。病人吸氧時即使通氣不足，SpO₂ 也可能暫時維持正常。\n📚 出處：脈搏血氧測定的原理與限制"
@@ -37,7 +37,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt2'] = {
    "o": [
     "液態氧在一大氣壓時，約可以產生100倍體積的氣態氧",
     "家用液態氧需要保存於壓力高於100 psi的環境中",
-    "居家用液態氧供氧系統無法搭配節氧裝置（O2-conserving devices）",
+    "居家用液態氧供氧系統無法搭配節氧裝置（O₂-conserving devices）",
     "使用時應注意避免凍傷"
    ],
    "a": 3,
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt2'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "有關節氧裝置（O2-conserving devices）的敘述，下列何者正確？",
+   "q": "有關節氧裝置（O₂-conserving devices）的敘述，下列何者正確？",
    "o": [
     "於吸氣前期（25%）供氧",
     "於吸氣後期（75%）供氧",
@@ -315,7 +315,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt2'] = {
    "type": "single",
    "q": "使用呼吸器的病人接受支氣管擴張劑治療時，有關評估治療反應的敘述，下列何者最不適當？",
    "o": [
-    "用力吐氣值（forced expiratory values）像尖峰吐氣流速值（PEFR）、用力肺活量（FVC）、第一秒用力吐氣容積（FEV1）無法測得",
+    "用力吐氣值（forced expiratory values）像尖峰吐氣流速值（PEFR）、用力肺活量（FVC）、第一秒用力吐氣容積（FEV₁）無法測得",
     "可測量最高（peak）氣道壓力與高原期（plateau）壓力的相差值",
     "可測量自發性吐氣末正壓值（automatic positive end expiratory pressure levels）",
     "無自主呼吸的病人，每口呼吸間的變異讓測量變得很不可靠"
@@ -525,7 +525,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt2'] = {
    "type": "single",
    "q": "有關使用持續氣道正壓（CPAP）治療肺塌陷的敘述，下列何者錯誤？",
    "o": [
-    "透過閾值阻力器（threshold resistor）產生約5～20 cm H2O的管路壓力",
+    "透過閾值阻力器（threshold resistor）產生約5～20 cm H₂O的管路壓力",
     "治療結束20分鐘後仍可以維持功能肺餘容量（FRC）的最大改善效果",
     "透過面罩式CPAP也可以治療心因性肺水腫（cardiogenic pulmonary edema）",
     "未經治療的氣胸或是顱內壓增加皆是使用CPAP的禁忌症"
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列的肺功能參數，何者符合美國呼吸照護學會（AARC）臨床準則中，需要使用間歇正壓通氣（intermittentpositive airway pressure breathing）的標準？①FEV1＜75% predicted ②FVC＜70% predicted ③MVV＜65%predicted ④VC＜10 mL/kg",
+   "q": "下列的肺功能參數，何者符合美國呼吸照護學會（AARC）臨床準則中，需要使用間歇正壓通氣（intermittentpositive airway pressure breathing）的標準？①FEV₁＜75% predicted ②FVC＜70% predicted ③MVV＜65%predicted ④VC＜10 mL/kg",
    "o": [
     "②③④",
     "①③④",
@@ -610,8 +610,8 @@ window.APP_EXAM_PAPERS['rt-111-2-rt2'] = {
    "q": "COPD病人接受運動評估時，下列何項監測指標，在鑑別心因性與通氣性限制時，數據呈現相反之變化？",
    "o": [
     "最大心律（maximum heart rate）",
-    "PaO2",
-    "PaCO2",
+    "PaO₂",
+    "PaCO₂",
     "換氣閾值（ventilatory threshold）"
    ],
    "a": 2,
@@ -648,7 +648,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt2'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "病人使用長期氧氣治療，一般來說氧分率（FiO2）高於多少以上就容易產生氧毒性（O2 toxicity）？",
+   "q": "病人使用長期氧氣治療，一般來說氧分率（FiO₂）高於多少以上就容易產生氧毒性（O₂ toxicity）？",
    "o": [
     "0.5",
     "0.6",
@@ -662,7 +662,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt2'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "在選擇長期氧氣系統（long-term O2 system）時主要須考慮下列那幾個P？①價格（price） ②病患特殊需求（patient） ③設備之功能（performance） ④使用之目的（purpose）",
+   "q": "在選擇長期氧氣系統（long-term O₂ system）時主要須考慮下列那幾個P？①價格（price） ②病患特殊需求（patient） ③設備之功能（performance） ④使用之目的（purpose）",
    "o": [
     "①③④",
     "②③④",
@@ -818,10 +818,10 @@ window.APP_EXAM_PAPERS['rt-111-2-rt2'] = {
    "type": "single",
    "q": "有關呼吸器脫離成功指標的範圍，下列何者最正確？",
    "o": [
-    "FiO2＜0.6",
-    "PaCO2＜50 mm Hg",
-    "Static compliance＞2.5 mL/cm H2O",
-    "P（A-a）O2＜500 mm Hg"
+    "FiO₂＜0.6",
+    "PaCO₂＜50 mm Hg",
+    "Static compliance＞2.5 mL/cm H₂O",
+    "P（A-a）O₂＜500 mm Hg"
    ],
    "a": 1,
    "exp": "✅ (B) 在所列傳統篩選值中，PaCO₂＜50 mmHg 最合理。慢性高碳酸血症者須參照平時基準、pH 及自主呼吸試驗表現。\n❌ (A) FiO₂＜0.6 過於寬鬆，常用的氧合準備條件約為 FiO₂≤0.4～0.5 且血氧足夠。\n❌ (C) 成人靜態順應性僅略高於 2.5 mL/cmH₂O，仍可代表肺部極難擴張。\n❌ (D) 肺泡－動脈氧分壓差即使低於 500 mmHg，仍可能有嚴重氧合障礙。\n📚 出處：[國際共識〈機械通氣脫離〉準備條件與自主呼吸試驗](https://publications.ersnet.org/content/erj/29/5/1033)"
@@ -874,10 +874,10 @@ window.APP_EXAM_PAPERS['rt-111-2-rt2'] = {
    "type": "single",
    "q": "下列何項檢查較能評估一氧化碳中毒病人的氧合作用？",
    "o": [
-    "經皮氧氣分壓（transcutaneous PO2）",
-    "動脈血氣體分析之氧氣分壓（ABG's PO2）",
-    "脈衝式血氧飽和度測定儀之氧氣飽和度（pulse oximetry之SpO2）",
-    "一氧化碳測定儀測得之氧氣飽和度（CO oximetry之SaO2）"
+    "經皮氧氣分壓（transcutaneous PO₂）",
+    "動脈血氣體分析之氧氣分壓（ABG's PO₂）",
+    "脈衝式血氧飽和度測定儀之氧氣飽和度（pulse oximetry之SpO₂）",
+    "一氧化碳測定儀測得之氧氣飽和度（CO oximetry之SaO₂）"
    ],
    "a": 3,
    "exp": "✅ (D) 血液多波長共氧測定可分辨氧合血紅素與一氧化碳血紅素（COHb），直接評估各自占比，較能反映中毒時可用的血紅素攜氧能力。\n❌ (A) 經皮氧分壓不能分辨血紅素是否已被一氧化碳占據。\n❌ (B) PaO₂ 反映溶解於血漿的氧，即使 COHb 很高仍可能正常。\n❌ (C) 傳統雙波長脈搏血氧計不能可靠區分 COHb，讀值可能看似正常。\n📚 出處：[美國 CDC〈一氧化碳中毒臨床指引〉檢驗與共氧測定](https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html)"
@@ -941,11 +941,11 @@ window.APP_EXAM_PAPERS['rt-111-2-rt2'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "有關HeO2適應症與原理的敘述，下列何者錯誤？",
+   "q": "有關HeO₂適應症與原理的敘述，下列何者錯誤？",
    "o": [
     "上（大）氣道阻塞",
     "小氣道阻塞",
-    "He與O2 比20：80為合適",
+    "He與O₂ 比20：80為合適",
     "小氣道氣流為層流（laminar flow）"
    ],
    "a": 2
@@ -954,7 +954,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt2'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "吸入FiO2 70%、PaO2 50 mm Hg、PaCO2 40 mm Hg，肺泡－動脈氧分壓差與P/F比值分別為多少mm Hg？",
+   "q": "吸入FiO₂ 70%、PaO₂ 50 mm Hg、PaCO₂ 40 mm Hg，肺泡－動脈氧分壓差與P/F比值分別為多少mm Hg？",
    "o": [
     "399，71.4",
     "299，51.4",
@@ -982,7 +982,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt2'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "動脈血氣體分析pH 7.36、PCO2 24 mm Hg、碳酸根 13 meq/L、鹼過量值-11 meq/L，下列判讀何者正確？",
+   "q": "動脈血氣體分析pH 7.36、PCO₂ 24 mm Hg、碳酸根 13 meq/L、鹼過量值-11 meq/L，下列判讀何者正確？",
    "o": [
     "呼吸性鹼中毒完全代償",
     "呼吸性酸中毒不完全代償",
@@ -997,7 +997,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt2'] = {
    "type": "single",
    "q": "有關動脈血氣體分析的校正，下列敘述何者正確？",
    "o": [
-    "校正介質（calibration media）含pH、PO2、SaO2",
+    "校正介質（calibration media）含pH、PO₂、SaO₂",
     "無需作歸零與斜率（slope或gain）校正",
     "CLIA（clinical laboratory improvement amendments）作外部校正，正常pH誤差範圍為±0.04",
     "隨機誤差（random error）＝偏差（bias）＝儀器全部誤差（total instrument error）"
@@ -1082,7 +1082,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt2'] = {
    "o": [
     "是壓縮氣體鋼瓶（compressed-gas cylinders）的替代方式",
     "分子篩式（molecular sieve）是用壓力變換吸附法（pressure swing absorption, PSA）的運作原理濃縮出較高濃度之氧氣",
-    "半透塑膠模式（semipermeable membranes）是根據大氣中的氣體以不同的擴散速率通過膜片的方式濃縮氧氣，其中N2擴散速率最快",
+    "半透塑膠模式（semipermeable membranes）是根據大氣中的氣體以不同的擴散速率通過膜片的方式濃縮氧氣，其中N₂擴散速率最快",
     "分子篩式（molecular sieve）在設定流量＜6升／分鐘時，可產生約93%的氧氣濃度"
    ],
    "a": 2,

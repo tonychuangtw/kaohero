@@ -262,8 +262,8 @@ window.APP_EXAM_PAPERS['den-102-2-dent2'] = {
    "type": "single",
    "q": "在病患罹患謝格連氏症候群（Sjögren syndrome）時，那種細胞是最主要侵入唾液腺體的發炎細胞？",
    "o": [
-    "CD8+ T cell",
-    "CD4+ T cell",
+    "CD8⁺ T cell",
+    "CD4⁺ T cell",
     "B cell",
     "macrophage"
    ],
@@ -419,7 +419,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent2'] = {
     "第1到4等級純鈦（commercially pure titanium，CP Ti）之彈性模數（modulus of elasticity）差異約2%以內",
     "鈷（cobalt）的作用，使得鈷鉻鉬（cobalt-chromium-molybdenum）合金具備抗腐蝕能力",
     "鈦六鋁四釩（Ti-6Al-4V）的彈性模數與降伏強度（yield strength），比純鈦（commerciallypure titanium，CP Ti）高",
-    "陶瓷型人工植體之基準參考的標準（gold standard）材料是氧化鋁（Al2O3）"
+    "陶瓷型人工植體之基準參考的標準（gold standard）材料是氧化鋁（Al₂O₃）"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤在此。使鈷鉻鉬合金具備抗腐蝕能力的是「鉻」，它在表面形成緻密的氧化鉻鈍化層。\n❌ (A) 正確。第 1 至 4 級純鈦的彈性模數幾乎相同，差異在氧與鐵含量造成的強度。\n❌ (C) 正確。Ti-6Al-4V 的彈性模數與降伏強度都高於純鈦。\n❌ (D) 正確。氧化鋁是陶瓷植體最早也最具代表性的參考材料。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，植體材料章節"
@@ -486,9 +486,9 @@ window.APP_EXAM_PAPERS['den-102-2-dent2'] = {
    "type": "single",
    "q": "下列何者可以加速石膏硬化？",
    "o": [
-    "增加半水硫酸鈣（CaSO4‧1/2H2O）的溶解度",
-    "促使半水硫酸鈣（CaSO4‧1/2H2O）表面產生薄膜",
-    "減少二水硫酸鈣（CaSO4‧2H2O）的生成",
+    "增加半水硫酸鈣（CaSO₄‧¹/₂H₂O）的溶解度",
+    "促使半水硫酸鈣（CaSO₄‧¹/₂H₂O）表面產生薄膜",
+    "減少二水硫酸鈣（CaSO₄‧2H₂O）的生成",
     "減少結晶作用的核種數量"
    ],
    "a": 0,
@@ -879,8 +879,8 @@ window.APP_EXAM_PAPERS['den-102-2-dent2'] = {
    "q": "Class I major histocompatibility complex（MHC）分子呈獻抗原給下列何細胞？",
    "o": [
     "B Cell",
-    "CD4+ T lymphocyte",
-    "CD8+ T lymphocyte",
+    "CD4⁺ T lymphocyte",
+    "CD8⁺ T lymphocyte",
     "Endothelial cell"
    ],
    "a": 2,

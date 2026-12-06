@@ -400,7 +400,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt4'] = {
    "type": "single",
    "q": "下列敘述何者正確？",
    "o": [
-    "慢性肉芽腫（chronic granulomatous disease）是負責氧化路徑的細胞色素（cyt b558）及吞噬小體氧化酶（phox）缺陷所致",
+    "慢性肉芽腫（chronic granulomatous disease）是負責氧化路徑的細胞色素（cyt b₅₅₈）及吞噬小體氧化酶（phox）缺陷所致",
     "X連鎖型無伽瑪球蛋白血症（X-linked agammaglobulinemia）合併有T及B細胞缺陷的疾病",
     "嚴重合併性免疫缺乏（severe combined immunodeficiency）小鼠缺乏NK細胞",
     "注射IL-2可以用來治療無伽瑪球蛋白血症病人"

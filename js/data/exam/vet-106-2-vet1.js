@@ -493,7 +493,7 @@ window.APP_EXAM_PAPERS['vet-106-2-vet1'] = {
    "q": "下列配對，何者正確？",
    "o": [
     "purpura hemorrhagica：與發黴玉米有關",
-    "athiaminosis：維生素B 缺乏症",
+    "athiaminosis：維生素B₆缺乏症",
     "Chastek paralysis：腦凝固壞死造成麻痺",
     "myasthenia gravis：由維生素K缺乏引起"
    ],
@@ -632,10 +632,10 @@ window.APP_EXAM_PAPERS['vet-106-2-vet1'] = {
    "type": "single",
    "q": "在局部缺氧所造成的細胞壞死，死亡前有一連串的離子進出細胞，下列何者正確？",
    "o": [
-    "Ca2+出、Na+出、K+出",
-    "Ca2+出、Na+進、K+出",
-    "Ca2+進、Na+進、K+出",
-    "Ca2+進、Na+出、K+進"
+    "Ca²⁺出、Na⁺出、K⁺出",
+    "Ca²⁺出、Na⁺進、K⁺出",
+    "Ca²⁺進、Na⁺進、K⁺出",
+    "Ca²⁺進、Na⁺出、K⁺進"
    ],
    "a": 2,
    "exp": "✅ (C) 缺氧使 ATP 減少，離子幫浦失效，細胞膜受損後，Na⁺、Ca²⁺沿梯度進入細胞，K⁺則由細胞內流出。\n❌ (A) K⁺外流正確，但 Na⁺與 Ca²⁺的淨移動方向都寫反了。\n❌ (B) Na⁺進、K⁺出正確，但受傷細胞的細胞質 Ca²⁺會升高。\n❌ (D) Ca²⁺進入正確，但 Na⁺會進入、K⁺會流出。\n📚 出處：獸醫普通病理學／缺氧、ATP 耗竭與離子恆定失衡"

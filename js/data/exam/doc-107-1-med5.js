@@ -64,7 +64,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med5'] = {
    "q": "下列何者不是脫離呼吸器（weaning from ventilator）的條件？",
    "o": [
     "呼吸速率 < 25 / minute",
-    "動脈血氧氣分壓（ PaO2）> 70 mmHg（FiO2 40%）",
+    "動脈血氧氣分壓（ PaO₂）> 70 mmHg（FiO₂ 40%）",
     "潮氣量（tidal volume）5～6 mL/kg",
     "每分鐘通氣量（minute ventilation）> 9 L / minute"
    ],
@@ -377,7 +377,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med5'] = {
    "o": [
     "total lung capacity",
     "vital capacity",
-    "forced expiratory volume in 1 second（FEV1）",
+    "forced expiratory volume in 1 second（FEV₁）",
     "expiratory reserve volume"
    ],
    "a": 2,
@@ -709,7 +709,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med5'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "一位55歲男性，因上腹劇痛被家人送到急診治療，病患2年前曾因胃癌接受胃次全切除（subtotal gastrectomy and B II anastomosis），理學檢查發現上腹有壓痛情形，但沒有muscle guarding and rebounding pain，抽血檢查發現：WBC：12,000 / mm3，Alk-P：95 U / L，rGT：75 U/L，total Bilirubin： 3.5 mg/dL，Amylase：1,054 U/L ，Lipase：7,000 U/L，電腦斷層如下，則可能的診斷為何？",
+   "q": "一位55歲男性，因上腹劇痛被家人送到急診治療，病患2年前曾因胃癌接受胃次全切除（subtotal gastrectomy and B II anastomosis），理學檢查發現上腹有壓痛情形，但沒有muscle guarding and rebounding pain，抽血檢查發現：WBC：12,000 / mm³，Alk-P：95 U / L，rGT：75 U/L，total Bilirubin： 3.5 mg/dL，Amylase：1,054 U/L，Lipase：7,000 U/L，電腦斷層如下，則可能的診斷為何？",
    "o": [
     "胰臟炎（pancreatitis）",
     "腸阻塞（intestinal obstruction）",
@@ -739,7 +739,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med5'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "60歲肥胖男性病患，曾接受闌尾切除，體檢時曾得知膽結石，但無明顯症狀，有喝酒習慣。5天前因聚餐 後，突發整個上腹部有壓痛，發燒（39°C ）、血中白血球18,000 / mm3，N/L= 83%/16%；黃疸值（total bilirubin 5.6 mg/dL），則應做那項進一步的處置？",
+   "q": "60歲肥胖男性病患，曾接受闌尾切除，體檢時曾得知膽結石，但無明顯症狀，有喝酒習慣。5天前因聚餐 後，突發整個上腹部有壓痛，發燒（39°C）、血中白血球18,000 / mm³，N/L= 83%/16%；黃疸值（total bilirubin 5.6 mg/dL），則應做那項進一步的處置？",
    "o": [
     "備血、輸血",
     "安排緊急腹部剖腹手術",

@@ -106,7 +106,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent3'] = {
    "q": "內毒素（endotoxin）的敘述，下列何者錯誤？",
    "o": [
     "在細菌死亡分解時會釋放出來",
-    "會被Ca(OH)2水解掉",
+    "會被Ca(OH)₂水解掉",
     "與人體內內皮細胞及巨噬細胞產生交互作用而致病",
     "屬於intracellular vesicles"
    ],
@@ -147,7 +147,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent3'] = {
    "type": "single",
    "q": "下列何者不是根尖病灶參與骨吸收介質之一？",
    "o": [
-    "前列腺素E2（prostaglandin E2，PGE2）",
+    "前列腺素E₂（prostaglandin E₂，PGE₂）",
     "第一型白細胞介素（interleukin-1，IL-1）",
     "P物質（substance P）",
     "腫瘤壞死因子（tumor necrosis factor，TNF）"
@@ -249,7 +249,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent3'] = {
     "0.5％次氯酸鈉（NaOCl）",
     "0.5％chlorhexidine",
     "2％ iodine／4％potassium iodide",
-    "氫氧化鈣（Ca(OH)2）"
+    "氫氧化鈣（Ca(OH)₂）"
    ],
    "a": 3,
    "exp": "✅ (D) 白色念珠菌能耐高鹼並在氫氧化鈣環境中存活，這也是它成為根管治療失敗與再感染常見菌種的原因。\n❌ (A) 次氯酸鈉對念珠菌有良好的殺滅效果。\n❌ (B) 洗必泰對念珠菌的效果佳。\n❌ (C) 碘化物製劑同樣有效。\n📚 出處：Cohen's Pathways of the Pulp，根管沖洗與封藥章節"
@@ -640,7 +640,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent3'] = {
    "o": [
     "3%的過氧化氫與10～15%的carbamide peroxide對牙齦組織皆不安全",
     "35%的過氧化氫比10～15%的carbamide peroxide對牙齦組織的傷害更嚴重",
-    "牙齦組織短暫的接觸35%的過氧化氫（H2O2）後，即時以抑菌軟膏（antiseptic ointment）塗抹可促進早期復原",
+    "牙齦組織短暫的接觸35%的過氧化氫（H₂O₂）後，即時以抑菌軟膏（antiseptic ointment）塗抹可促進早期復原",
     "Carbamide peroxide可用於新生兒的念珠菌感染（candidiasis）的治療"
    ],
    "a": 0,

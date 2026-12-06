@@ -230,10 +230,10 @@ window.APP_EXAM_PAPERS['mid-105-2-mid1'] = {
    "type": "single",
    "q": "下列何者可以同時被再吸收及分泌，並與醛固酮的作用有關？",
    "o": [
-    "Na+",
-    "K+",
-    "HCO3-",
-    "Cl-"
+    "Na⁺",
+    "K⁺",
+    "HCO₃⁻",
+    "Cl⁻"
    ],
    "a": 1
   },
@@ -477,7 +477,7 @@ window.APP_EXAM_PAPERS['mid-105-2-mid1'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列何種抗嘔吐藥物是屬於血清素 5-HT3 接受體拮抗劑？",
+   "q": "下列何種抗嘔吐藥物是屬於血清素 5-HT₃ 接受體拮抗劑？",
    "o": [
     "ondansetron",
     "metoclopramide",

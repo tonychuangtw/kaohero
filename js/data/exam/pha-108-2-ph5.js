@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph5'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "王先生因發燒39℃達3天，意識不清被送至急診。到院時血壓80/60 mmHg，呼吸25次/分，胸部X光發現肺部浸潤，血液WBC 13,800 cells/mm3，segs 87%，C-reactive protein 356 mg/L，醫師處方cefepime 2 g stat and Q12H，下列敘述何者最不適當？",
+   "q": "王先生因發燒39℃達3天，意識不清被送至急診。到院時血壓80/60 mmHg，呼吸25次/分，胸部X光發現肺部浸潤，血液WBC 13,800 cells/mm³，segs 87%，C-reactive protein 356 mg/L，醫師處方cefepime 2 g stat and Q12H，下列敘述何者最不適當？",
    "o": [
     "先投與抗生素stat劑量後再抽取血液培養檢體",
     "同時採取之痰液檢體的epithelial cell 25 cells/low power field，WBC 5 cells/low power field，染色為G(-)桿菌，為品質不佳的檢體",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph5'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "70歲王女士因心臟功能不佳入院。尿液檢查：＞105 bacteria/mL，無尿道感染症狀。下列敘述何者錯誤？",
+   "q": "70歲王女士因心臟功能不佳入院。尿液檢查：＞10⁵ bacteria/mL，無尿道感染症狀。下列敘述何者錯誤？",
    "o": [
     "王女士目前為無症狀菌尿症（asymptomatic bacteriuria）",
     "因王女士發展為感染症及其他併發症的機率極高，應立即開始抗生素治療",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph5'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "68歲男士至急診室時，體溫36.5℃，心跳100次/分鐘，呼吸25次/分鐘，SaO2 87%。給與6次吸入型abuterol及ipratropium與 IV corticosteroid後反應仍不佳，除插管使用呼吸器外，下列何種靜脈輸注治療最適當？",
+   "q": "68歲男士至急診室時，體溫36.5℃，心跳100次/分鐘，呼吸25次/分鐘，SaO₂ 87%。給與6次吸入型abuterol及ipratropium與 IV corticosteroid後反應仍不佳，除插管使用呼吸器外，下列何種靜脈輸注治療最適當？",
    "o": [
     "sodium chloride 3% 250 mL",
     "sodium chloride 9% 250 mL",
@@ -175,8 +175,8 @@ window.APP_EXAM_PAPERS['pha-108-2-ph5'] = {
    "type": "single",
    "q": "有關吸入劑用於氣喘治療的敘述，下列何者錯誤？",
    "o": [
-    "SABA（short-acting β2-agonists）可做為quick-relief medication",
-    "LABA（long-acting β2-agonists）為氣喘病人長期控制首選",
+    "SABA（short-acting β₂-agonists）可做為quick-relief medication",
+    "LABA（long-acting β₂-agonists）為氣喘病人長期控制首選",
     "corticosteroids為12歲以上氣喘病人長期控制首選",
     "corticosteroids應從低劑量開始使用"
    ],
@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph5'] = {
    "type": "single",
    "q": "有關消化性潰瘍治療藥品之敘述，下列何者正確？",
    "o": [
-    "rabeprazole t1/2約1～2小時，但因與H+/K+-ATPase非可逆性結合，可以QD服藥",
+    "rabeprazole t1/2約1～2小時，但因與H⁺/K⁺-ATPase非可逆性結合，可以QD服藥",
     "hydrotalcite飯前30分鐘服用，可以將作用時間延長到3小時",
     "dexlansoprazole modified release 必須飯前30～60分鐘服用，以確保能轉換成活性代謝物",
     "famotidine注射劑較口服劑型不易造成耐受性（tolerance）"
@@ -526,8 +526,8 @@ window.APP_EXAM_PAPERS['pha-108-2-ph5'] = {
    "q": "下列何者最適合用來評估小分子（＜500 Da）在透析時的清除率？",
    "o": [
     "albumin",
-    "β2-microglobulin",
-    "vitamin B12",
+    "β₂-microglobulin",
+    "vitamin B₁₂",
     "urea"
    ],
    "a": 3,
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph5'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "28歲女性，懷孕8週，新診斷出甲狀腺功能亢進，有關治療的建議，下列敘述何者正確？〔註：實驗室檢查：free T4 2.9 ng/dL（參考值0.89～1.76）、TSH＜0.3 microunits/mL（參考值0.4～4）、TPOAb 35 WHO unit/mL（參考值＜5.61）〕",
+   "q": "28歲女性，懷孕8週，新診斷出甲狀腺功能亢進，有關治療的建議，下列敘述何者正確？〔註：實驗室檢查：free T₄ 2.9 ng/dL（參考值0.89～1.76）、TSH＜0.3 microunits/mL（參考值0.4～4）、TPOAb 35 WHO unit/mL（參考值＜5.61）〕",
    "o": [
     "懷孕初期應選擇methimazole，之後應該選擇PTU",
     "懷孕初期應選擇PTU，之後建議改為methimazole",
@@ -974,7 +974,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph5'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "第四期肺腺癌（metastatic or advanced NSCLC）若以cisplatin 75 mg/m2 加上pemetrexed 500 mg/m2 IV注射治療，每21天為一療程；下列輔助藥品組合，何者最適當？①palonosetron ②fosaprepitant ③dexamethasone④metoclopramide ⑤folic acid ⑥vitamin B12 ⑦leucovorin ⑧furosemide",
+   "q": "第四期肺腺癌（metastatic or advanced NSCLC）若以cisplatin 75 mg/m² 加上pemetrexed 500 mg/m² IV注射治療，每21天為一療程；下列輔助藥品組合，何者最適當？①palonosetron ②fosaprepitant ③dexamethasone④metoclopramide ⑤folic acid ⑥vitamin B₁₂ ⑦leucovorin ⑧furosemide",
    "o": [
     "①②③④⑧",
     "①②③⑤⑥",

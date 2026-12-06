@@ -248,7 +248,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph5'] = {
     "吸入性cromolyn",
     "吸入性corticosteroid",
     "口服緩釋劑型theophylline",
-    "吸入性長效β2-agonist"
+    "吸入性長效β₂-agonist"
    ],
    "a": 1,
    "exp": "✅ (B) 輕度持續性氣喘的首選長期控制藥是低劑量吸入型類固醇。\n❌ (A) cromolyn 的效果不如吸入型類固醇。\n❌ (C) theophylline 屬替代方案且治療指數窄。\n❌ (D) 長效 β2 促效劑不可單方使用於氣喘。\n📚 出處：GINA Guideline"
@@ -429,7 +429,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph5'] = {
    "o": [
     "含鋁的antacid在腎衰竭病人容易造成腹瀉與中樞神經毒性，須謹慎使用",
     "omeprazole為CYP2C19抑制劑，可能增加clopidogrel的血中濃度，而增加血小板抑制造成的出血風險",
-    "H2 blocker可降低胃酸，因而增加ketoconazole的吸收",
+    "H₂ blocker可降低胃酸，因而增加ketoconazole的吸收",
     "與含鈣、鎂、鋁的antacid併服時，ciprofloxacin之吸收可能因chelating reaction降低50%以上"
    ],
    "a": 3,
@@ -483,7 +483,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph5'] = {
    "type": "single",
    "q": "有關慢性腎臟病（CKD）病人之用藥，下列敘述何者正確？",
    "o": [
-    "metformin可安心使用於CKD病人，惟病人GFR＜10 mL/min/1.73 m2時，須減量使用，以避免低血糖",
+    "metformin可安心使用於CKD病人，惟病人GFR＜10 mL/min/1.73 m²時，須減量使用，以避免低血糖",
     "在CKD病人，digoxin的分布體積會明顯上升，其劑量須高於腎功能正常者",
     "接受透析之末期腎臟病（ESRD）病人，藥品劑量與腎功能正常的人相同，不須調整",
     "CKD病人為NSAIDs引發急性腎損傷之高危險群，使用時應採最低有效劑量，並定期監測腎功能"
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph5'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "70歲男性，有慢性阻塞性肺疾（COPD），因急性呼吸衰竭送至急診。其動脈血檢查結果如下，病人有何種酸鹼異常？pH：7.32（7.35～7.45）； ：69 mmHg（80～100 mmHg）； ：78%（100%）； ：65 mmHg（35～45mmHg）；HCO3-：20 mEq/L（22～26 mEq/L）。註：（）內為正常值。",
+   "q": "70歲男性，有慢性阻塞性肺疾（COPD），因急性呼吸衰竭送至急診。其動脈血檢查結果如下，病人有何種酸鹼異常？pH：7.32（7.35～7.45）；：69 mmHg（80～100 mmHg）；：78%（100%）；：65 mmHg（35～45mmHg）；HCO₃⁻：20 mEq/L（22～26 mEq/L）。註：（）內為正常值。",
    "o": [
     "代謝性酸中毒",
     "代謝性鹼中毒",
@@ -1019,7 +1019,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph5'] = {
     "該療法為PPI加上amoxicillin與clarithromycin",
     "在penicillin過敏的病人，可用metronidazole取代amoxicillin",
     "此療法的最佳治療期間為7天",
-    "此療法不會另加H2 blocker"
+    "此療法不會另加H₂ blocker"
    ],
    "a": 2,
    "exp": "✅ (C) 本題選錯誤者。現行建議的三合一療法為 10～14 天，7 天的根除率已明顯不足。\n❌ (A) 標準組合為 PPI 加 amoxicillin 與 clarithromycin。\n❌ (B) 青黴素過敏者以 metronidazole 取代 amoxicillin。\n❌ (D) 已使用 PPI 就不需再加 H2 阻斷劑。\n📚 出處：Applied Therapeutics—H. pylori Eradication"
@@ -1030,7 +1030,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph5'] = {
    "type": "single",
    "q": "詹先生已經連續服用diclofenac 50 mg tid兩週，有關NSAIDs與胃潰瘍之敘述，下列何者錯誤？",
    "o": [
-    "治療NSAIDs造成的胃潰瘍，PPI對於患部癒合與症狀緩解之效果優於H2 blocker",
+    "治療NSAIDs造成的胃潰瘍，PPI對於患部癒合與症狀緩解之效果優於H₂ blocker",
     "詹先生如暫停使用diclofenac或改用腸溶微粒劑型的NSAIDs就不會造成胃潰瘍",
     "misoprostol可預防NSAIDs造成的消化道潰瘍，但孕婦不可使用",
     "使用COX-2 selective NSAIDs可以降低發生胃潰瘍的機率"
@@ -1089,7 +1089,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph5'] = {
     "iron concentration",
     "complete blood count",
     "calcium concentration",
-    "vitamin B12 concentration"
+    "vitamin B₁₂ concentration"
    ],
    "a": 1,
    "exp": "✅ (B) methimazole 可造成顆粒性白血球缺乏症，須監測全血球計數（尤其出現發燒喉嚨痛時）。\n❌ (A) 鐵濃度不是監測項目。\n❌ (C) 血鈣與其無關。\n❌ (D) 維生素 B12 亦非監測重點。\n📚 出處：Katzung, Antithyroid Drugs"

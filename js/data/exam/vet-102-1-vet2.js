@@ -104,9 +104,9 @@ window.APP_EXAM_PAPERS['vet-102-1-vet2'] = {
    "type": "single",
    "q": "下列何者與藥物的治療指數（therapeutic index）有關？",
    "o": [
-    "半有效劑量（ED50）、半致死劑量（LD50）",
-    "半有效劑量（ED50）、藥物的效價（potency）",
-    "半致死劑量（LD50）、藥物的效價（potency）",
+    "半有效劑量（ED₅₀）、半致死劑量（LD₅₀）",
+    "半有效劑量（ED₅₀）、藥物的效價（potency）",
+    "半致死劑量（LD₅₀）、藥物的效價（potency）",
     "藥物的效價（potency）、藥物的最大效應（maximum effect）"
    ],
    "a": 0,
@@ -298,8 +298,8 @@ window.APP_EXAM_PAPERS['vet-102-1-vet2'] = {
    "type": "single",
    "q": "Pimobendan具有增強心肌收縮力之作用，其作用機制是：",
    "o": [
-    "抑制Na+-K+ATPase的活性",
-    "增加Na+-K+ATPase的活性",
+    "抑制Na⁺-K⁺ATPase的活性",
+    "增加Na⁺-K⁺ATPase的活性",
     "抑制phosphodiesterase的活性",
     "增加phosphodiesterase的活性"
    ],
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['vet-102-1-vet2'] = {
    "q": "Enalapril是屬於何類藥物？",
    "o": [
     "angiotensin antagonist",
-    "α1-adrenergic antagonist",
+    "α₁-adrenergic antagonist",
     "phosphodiesterase inhibitor",
     "angiotensin-converting enzyme inhibitor"
    ],
@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['vet-102-1-vet2'] = {
     "cAMP",
     "cGMP",
     "ATP",
-    "Na+"
+    "Na⁺"
    ],
    "a": 0,
    "exp": "✅ (A) 組織胺活化胃壁細胞的H₂受體，經Gs蛋白刺激腺苷酸環化酶，使cAMP上升，進而活化胃酸分泌機制。\n❌ (B) cGMP由鳥苷酸環化酶生成，並非H₂受體的主要第二傳訊者。\n❌ (C) ATP是合成cAMP的原料，亦為質子幫浦供能，作用層次不同。\n❌ (D) H₂受體傳遞此訊號不以細胞內鈉離子上升為主要步驟。\n📚 出處：胃腸生理學「胃壁細胞H₂受體與cAMP訊息傳遞」"
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['vet-102-1-vet2'] = {
    "o": [
     "於貓當做食慾促進劑",
     "處理貓科動物的氣喘或搔癢症",
-    "因具有H2-抗組織胺活性，故可用於處理蕁麻疹",
+    "因具有H₂-抗組織胺活性，故可用於處理蕁麻疹",
     "於馬，用於處理與光有關的搖頭（photic head shaking）"
    ],
    "a": 2,

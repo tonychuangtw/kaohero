@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['pha-103-1-ph4'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是加重doxorubicin造成心肌病變（cardiomyopathy）的危險因子？ ①doxorubicin累積劑量達 550 mg/m2以上 ②腦部放射線治療 ③高血壓 ④併用cyclophosphamide",
+   "q": "下列何者是加重doxorubicin造成心肌病變（cardiomyopathy）的危險因子？ ①doxorubicin累積劑量達 550 mg/m²以上 ②腦部放射線治療 ③高血壓 ④併用cyclophosphamide",
    "o": [
     "僅①②",
     "僅②④",

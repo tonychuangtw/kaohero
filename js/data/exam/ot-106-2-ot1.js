@@ -863,10 +863,10 @@ window.APP_EXAM_PAPERS['ot-106-2-ot1'] = {
    "type": "single",
    "q": "維持靜止膜電位的穩定，主要需賴下列何種膜運輸蛋白？",
    "o": [
-    "Na+-Ca2+ exchanger",
-    "Na+-K+ ATPase",
-    "Na+ channel",
-    "Ca2+channel"
+    "Na⁺-Ca²⁺ exchanger",
+    "Na⁺-K⁺ ATPase",
+    "Na⁺ channel",
+    "Ca²⁺channel"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：Na+-K+ ATPase（鈉鉀幫浦）每次水解ATP將3個Na+打出細胞、2個K+送入細胞，造成膜內外離子濃度差，是維持靜止膜電位（約-70 mV）的主要機制。\n❌ (A) Na+-Ca2+ exchanger主要調節細胞內Ca2+濃度，非維持靜止膜電位的主力。\n❌ (C) Na+ channel在動作電位去極化時大量開放，反而使膜電位改變，靜止時多為關閉。\n❌ (D) Ca2+ channel主要參與肌肉收縮與分泌等訊息傳遞，不負責維持靜止膜電位。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》膜電位章節；生理學細胞膜運輸與靜止膜電位。"
@@ -892,7 +892,7 @@ window.APP_EXAM_PAPERS['ot-106-2-ot1'] = {
    "q": "人類細胞在正常狀態下，下列離子在細胞外與細胞內的濃度差異，何者正確？",
    "o": [
     "磷酸根離子（Pi）：胞外＞胞內",
-    "碳酸氫根離子（HCO -）：胞外＞胞內",
+    "碳酸氫根離子（HCO₃⁻）：胞外＞胞內",
     "氯離子：胞外＜胞內",
     "鈣離子：胞外＜胞內"
    ],
@@ -922,7 +922,7 @@ window.APP_EXAM_PAPERS['ot-106-2-ot1'] = {
     "開啓電壓型（voltage-gated）鈉離子通道，對膜電位產生負回饋（negative feedback）影響",
     "不反應期（refractory period）可以確保動作電位以單一方向傳導",
     "動作電位之峰值（peak）電位最接近鉀離子的平衡電位",
-    "鈉鉀幫浦（Na+-K+ pump）的活性和動作電位的頻率成反比"
+    "鈉鉀幫浦（Na⁺-K⁺ pump）的活性和動作電位的頻率成反比"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：動作電位傳導時，後方膜處於不反應期（Na+通道已不活化），無法再被刺激，使衝動只能單向向前傳導。\n❌ (A) 開啟電壓型Na+通道造成去極化，對膜電位是正回饋而非負回饋。\n❌ (C) 動作電位峰值主要接近Na+平衡電位（約+60 mV），非K+平衡電位。\n❌ (D) 鈉鉀幫浦活性隨動作電位頻率上升而增加，以恢復離子梯度，兩者成正相關。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》動作電位與不反應期章節。"
@@ -1090,8 +1090,8 @@ window.APP_EXAM_PAPERS['ot-106-2-ot1'] = {
    "o": [
     "麩胺醯胺（glutamine）",
     "尿素（urea）",
-    "銨根離子（NH +）",
-    "碳酸氫根（HCO -）"
+    "銨根離子（NH₄⁺）",
+    "碳酸氫根（HCO₃⁻）"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：尿素在腎髓質透過尿素再循環（urea recycling）於集尿管與亨利氏環間循環，與NaCl共同建立並維持髓質高滲透梯度，利於尿液濃縮。\n❌ (A) 麩胺醯胺主要參與腎臟氨的生成與酸鹼調節，不形成髓質滲透梯度。\n❌ (C) 銨根離子為酸排泄形式，與髓質滲透梯度無關。\n❌ (D) 碳酸氫根為酸鹼緩衝物質，不參與髓質滲透梯度建立。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》尿液濃縮與逆流機制章節。"

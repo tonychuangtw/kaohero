@@ -106,7 +106,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph4'] = {
    "q": "何者為監測呼吸道阻塞最簡便的方法？",
    "o": [
     "使用尖峰流速器（peak flow meter）",
-    "監測一秒鐘用力呼氣量（forced expiratory volume in one second，FEV1）",
+    "監測一秒鐘用力呼氣量（forced expiratory volume in one second，FEV₁）",
     "監測最大用力肺容量（forced vital capacity，FVC）",
     "進行過敏原測試"
    ],

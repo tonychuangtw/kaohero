@@ -294,11 +294,11 @@ window.APP_EXAM_PAPERS['rt-105-2-rt2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "做肺功能檢查時，若發現FEV1與FVC皆低於正常值，如何區分阻塞型與侷限型？",
+   "q": "做肺功能檢查時，若發現FEV₁與FVC皆低於正常值，如何區分阻塞型與侷限型？",
    "o": [
     "只有阻塞型會導致尖峰吐氣流量（PEF）低",
     "侷限型會出現全肺量上升的情形",
-    "觀察FEV1/FVC值，在侷限型時，仍可高於70%",
+    "觀察FEV₁/FVC值，在侷限型時，仍可高於70%",
     "阻塞型全肺量會明顯低於正常"
    ],
    "a": 2,
@@ -448,7 +448,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "一位慢性阻塞性肺疾病之病患因急性發作住院，使用 Venturi-mask，FiO2：35％，氧氣流量：10 L/min，準備 E 鋼瓶轉送至影像醫學科接受胸部X光檢查，壓力表顯示為 1500 psig，請問此鋼瓶約可持續使用幾分鐘？",
+   "q": "一位慢性阻塞性肺疾病之病患因急性發作住院，使用 Venturi-mask，FiO₂：35％，氧氣流量：10 L/min，準備 E 鋼瓶轉送至影像醫學科接受胸部X光檢查，壓力表顯示為 1500 psig，請問此鋼瓶約可持續使用幾分鐘？",
    "o": [
     "12 分鐘",
     "42 分鐘",
@@ -546,11 +546,11 @@ window.APP_EXAM_PAPERS['rt-105-2-rt2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "一個病人以 air-entrainment mask 方式接受氧氣治療，吸入氧氣濃度是 35％，流量為 6 L/min，病人呼吸變喘，同時你也注意到 SpO2 由 91％ 降至 87％，此情況最適合的處理方式為何？",
+   "q": "一個病人以 air-entrainment mask 方式接受氧氣治療，吸入氧氣濃度是 35％，流量為 6 L/min，病人呼吸變喘，同時你也注意到 SpO₂ 由 91％ 降至 87％，此情況最適合的處理方式為何？",
    "o": [
-    "將 FiO2 調至 40％",
+    "將 FiO₂ 調至 40％",
     "將此裝置的流量調至 10 L/min",
-    "將 FiO2 調至 28％",
+    "將 FiO₂ 調至 28％",
     "將此裝置的流量調至 4 L/min"
    ],
    "a": 1,
@@ -573,7 +573,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "一個呼吸衰竭的病人使用 FiO2 50％ 的氧氣治療，為避免氧氣的毒性，您會建議醫師必須在多久的時間內將 FiO2 調降？",
+   "q": "一個呼吸衰竭的病人使用 FiO₂ 50％ 的氧氣治療，為避免氧氣的毒性，您會建議醫師必須在多久的時間內將 FiO₂ 調降？",
    "o": [
     "8 小時內",
     "24 小時內",
@@ -617,10 +617,10 @@ window.APP_EXAM_PAPERS['rt-105-2-rt2'] = {
    "type": "single",
    "q": "血管內空氣栓塞症（air embolism）使用高壓氧艙治療時，理想之壓縮壓力處方為：",
    "o": [
-    "6 ATA for 30～60 minutes, then 3 ATA with O2 treatment for 6 hrs",
+    "6 ATA for 30～60 minutes, then 3 ATA with O₂ treatment for 6 hrs",
     "6 ATA for 15～30 minutes, then 2.8 ATA with prolonged oxygen treatment",
     "6 ATA for 30～60 minutes, then 2.8 ATA with prolonged oxygen treatment",
-    "6 ATA for 15～30 minutes, then 2.8 ATA with O2 treatment for 3 hrs"
+    "6 ATA for 15～30 minutes, then 2.8 ATA with O₂ treatment for 3 hrs"
    ],
    "a": 1
   },
@@ -823,7 +823,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt2'] = {
    "q": "在人工通氣時，如果面罩無法維持足夠的密合，將導致：",
    "o": [
     "胃脹氣",
-    "壓力超過 40 cm H2O",
+    "壓力超過 40 cm H₂O",
     "給與的潮氣量較低",
     "給與的潮氣量會大於 800 毫升"
    ],
@@ -936,8 +936,8 @@ window.APP_EXAM_PAPERS['rt-105-2-rt2'] = {
    "o": [
     "配備有內電池",
     "目前不再生產",
-    "可選擇接用50 psi O2 inlet 或外接 low flow O2",
-    "外接 low flow O2 以提升 FiO2 時，潮氣容積亦增加"
+    "可選擇接用50 psi O₂ inlet 或外接 low flow O₂",
+    "外接 low flow O₂ 以提升 FiO₂ 時，潮氣容積亦增加"
    ],
    "a": 2,
    "exp": "✅ (C) 錯在把 50 psi 氧源與機身專用高壓氧入口混為一談。PLV-100 以低流量氧接入呼吸管路；高壓氧源須先經流量計調節。\n❌ (A) PLV-100 配有內部電池，可在外部電源中斷時供電。\n❌ (B) PLV-100 屬已停產的舊型居家呼吸器。\n❌ (D) 原廠手冊指出，額外送入管路的氧流可使病人實得潮氣量增加。\n📚 出處：[《Respironics PLV-100 臨床手冊》第 9 節〈補充氧氣與容積調整〉](https://manualzz.com/doc/6452172/respironics-plv-100-volume-ventilator-clinical-manual)"
@@ -978,8 +978,8 @@ window.APP_EXAM_PAPERS['rt-105-2-rt2'] = {
    "o": [
     "在急性肺傷害、呼吸窘迫症病患予以潮氣容積 5-7 mL/kg 實際體重",
     "在正常肺或神經肌肉疾病的病患予以潮氣容積 10-12 mL/kg 實際體重",
-    "監測其進氣高原壓（plateau pressure）不得超過 30 cm H2O",
-    "監測其尖峰氣道壓（peak inspiratory pressure）最高不得超過 40 cm H2O"
+    "監測其進氣高原壓（plateau pressure）不得超過 30 cm H₂O",
+    "監測其尖峰氣道壓（peak inspiratory pressure）最高不得超過 40 cm H₂O"
    ],
    "a": 2,
    "exp": "✅ (C) 吸氣末暫停、氣流為零且病人未出力時，高原壓可估計肺泡壓。肺保護通氣常以高原壓 ≤30 cmH₂O 為目標。\n❌ (A) ARDS 的潮氣量應依預測體重計算，常以約 6 mL/kg 起始。\n❌ (B) 按實際體重給 10～12 mL/kg，可能使肺過度擴張。\n❌ (D) 尖峰壓包含氣道阻力壓，固定 40 cmH₂O 不能取代高原壓評估。\n📚 出處：[ARDS Network 通氣方案〈潮氣量與高原壓目標〉](https://biolincc.nhlbi.nih.gov/media/studies/factt/Protocol.pdf#page=45)"
@@ -1018,7 +1018,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt2'] = {
    "q": "下列有關呼吸器引發的肺傷害（ventilator induced lung injury，VILI）敘述，何者錯誤？",
    "o": [
     "當肺泡進氣量過高時會引發 VILI",
-    "當肺泡壓不超過 30 cm H2O 時，可避免產生 VILI",
+    "當肺泡壓不超過 30 cm H₂O 時，可避免產生 VILI",
     "當呼吸器使用時可監測吐氣末中止流量的氣壓，得知肺泡壓",
     "在急性呼吸窘迫症（ARDS）患者設定低潮氣容積（例如小於 6 mL/kg）可減少肺泡過度進氣，降低 VILI 的機會"
    ],
@@ -1031,7 +1031,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt2'] = {
    "q": "下列有關呼吸器脫離失敗的認定，何者錯誤？",
    "o": [
     "呼吸次數大過每分鐘 30 次",
-    "血氧飽和度 SpO2 低於 90％",
+    "血氧飽和度 SpO₂ 低於 90％",
     "心跳次數高過每分鐘 110 次",
     "收縮壓大於 180 mm Hg 或小於 90 mm Hg"
    ],
@@ -1100,7 +1100,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt2'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "一位 32 歲女性氣喘發作呼吸困難被家人送到急診，未給與氧氣下，急診醫師初步抽驗動脈氣體分析結果如下：pH = 7.56，PaCO2 = 28 mm Hg，PaO2 =74 mm Hg，HCO3- = 24 mEq/L，下列診斷與處置何者正確？①代謝性鹼中毒 ②呼吸性鹼中毒③給與支氣管擴張劑噴霧治療 ④安排胸部 X 光檢查",
+   "q": "一位 32 歲女性氣喘發作呼吸困難被家人送到急診，未給與氧氣下，急診醫師初步抽驗動脈氣體分析結果如下：pH = 7.56，PaCO₂ = 28 mm Hg，PaO₂ =74 mm Hg，HCO₃⁻ = 24 mEq/L，下列診斷與處置何者正確？①代謝性鹼中毒 ②呼吸性鹼中毒③給與支氣管擴張劑噴霧治療 ④安排胸部 X 光檢查",
    "o": [
     "①②③④",
     "僅②③④",
@@ -1113,7 +1113,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt2'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "承上題，治療後 2 小時（給與鼻導管 2 L/min）抽驗動脈氣體分析結果如下：pH = 7.34，PaCO2 = 46 mm Hg，PaO2 = 70mm Hg，HCO3- = 24 mEq/L 下列診斷與處置何者正確？①呼吸性酸中毒 ②呼吸性鹼中毒 ③通氣量減少 ④血液中氧氣分壓下降主要原因是因為給與氧氣濃度不足",
+   "q": "承上題，治療後 2 小時（給與鼻導管 2 L/min）抽驗動脈氣體分析結果如下：pH = 7.34，PaCO₂ = 46 mm Hg，PaO₂ = 70mm Hg，HCO₃⁻ = 24 mEq/L 下列診斷與處置何者正確？①呼吸性酸中毒 ②呼吸性鹼中毒 ③通氣量減少 ④血液中氧氣分壓下降主要原因是因為給與氧氣濃度不足",
    "o": [
     "僅①③④",
     "僅②③④",

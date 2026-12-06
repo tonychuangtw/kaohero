@@ -106,7 +106,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med5'] = {
    "q": "關於盲環症候群（blind loop syndrome）的病人，下列敘述何者最不恰當？",
    "o": [
     "容易發生脂肪瀉（steatorrhea）",
-    "應補充維他命B12",
+    "應補充維他命B₁₂",
     "腸胃道中細菌過度孳生所致",
     "容易發生小紅血球貧血（microcytic anemia）"
    ],
@@ -277,7 +277,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med5'] = {
    "q": "關於心臟手術中使用的體外循環（cardiopulmonary bypass），下列敘述何者錯誤？",
    "o": [
     "常見的動脈管路置放位置包含升主動脈、無名動脈、腋動脈或股動脈",
-    "當體溫下降至20℃時，體外循環機需提供至少2.4 L/min/m2的流量",
+    "當體溫下降至20℃時，體外循環機需提供至少2.4 L/min/m²的流量",
     "可能產生的負面影響包含全身性發炎反應、栓塞、凝血路徑影響、周邊器官功能不足（end-organ dysfunction）等",
     "當心臟停跳，血液循環完全依靠體外循環時，呼吸器即可完全暫停"
    ],
@@ -582,7 +582,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med5'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "一位64歲女性病患有二十年高血壓病史，定期服用calcium channel blocker及ACE inhibitor，最近血壓164/96 mmHg，urine VMA 4.2 mg/24 hours，Na+ 135 mEq/L，K+ 2.2 mEq/L，BUN 14 mg/dL，creatinine 0.8 mg/dL， 經停藥4週，給與三天高鹽飲食，血清aldosterone 32.2 ng/dL及plasma renin activity 0.20 ng/mL/hour，電腦斷層 掃描結果發現右腎上腺有一個1.5×1.2×1.0 cm3腫塊，左腎上腺無明顯腫瘤。下列相關之敘述何者最不適當？",
+   "q": "一位64歲女性病患有二十年高血壓病史，定期服用calcium channel blocker及ACE inhibitor，最近血壓164/96 mmHg，urine VMA 4.2 mg/24 hours，Na⁺ 135 mEq/L，K⁺ 2.2 mEq/L，BUN 14 mg/dL，creatinine 0.8 mg/dL， 經停藥4週，給與三天高鹽飲食，血清aldosterone 32.2 ng/dL及plasma renin activity 0.20 ng/mL/hour，電腦斷層 掃描結果發現右腎上腺有一個1.5×1.2×1.0 cm³腫塊，左腎上腺無明顯腫瘤。下列相關之敘述何者最不適當？",
    "o": [
     "安排經腹腔進行腹腔鏡右腎上腺切除術",
     "安排經後腹腔進行腹腔鏡右腎上腺切除術",
@@ -630,7 +630,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med5'] = {
     "紫杉醇類（taxane）藥物具心毒性，使用前應安排檢查評估心臟功能",
     "使用小紅莓類（anthracycline）藥物可能造成白血球低下，平均白血球在使用此化療後的第10～14天降至最 低，之後逐漸回升",
     "小美在化療期間抱怨手腳刺麻泛紅及下肢水腫，這些副作用較有可能是小紅莓所造成",
-    "若小美接受紫杉醇後第10天測得嗜中性白血球（absolute neutrophil count, ANC）降至900/mm3，即使無症狀 仍建議施打白血球生長素（granulocyte colony stimulating factor, G-CSF）"
+    "若小美接受紫杉醇後第10天測得嗜中性白血球（absolute neutrophil count, ANC）降至900/mm³，即使無症狀 仍建議施打白血球生長素（granulocyte colony stimulating factor, G-CSF）"
    ],
    "a": 1,
    "exp": "✅ (B) 使用小紅莓類可能造成白血球低下，平均在化療後第 10～14 天降至最低，之後逐漸回升：正確，這正是骨髓抑制的典型時序（最低點約在第 10 至 14 天）。\n❌ (A) 紫杉醇類具心毒性，使用前應評估心臟功能：具心毒性並需先評估左心室射出分率的是「小紅莓類」。\n❌ (C) 手腳刺麻泛紅及下肢水腫較可能是小紅莓造成：手足麻木（周邊神經病變）與體液滯留是「紫杉醇類」的典型副作用（docetaxel 尤其造成水腫）。\n❌ (D) 嗜中性白血球降至 900 且無症狀仍建議施打白血球生長素：無發燒的中度低下不需治療性給藥；生長素用於預防（高風險療程）或發燒性嗜中性球低下。\n📚 出處：美國臨床腫瘤學會（ASCO）白血球生長因子使用指引；Katzung《Basic & Clinical Pharmacology》第 15 版。"

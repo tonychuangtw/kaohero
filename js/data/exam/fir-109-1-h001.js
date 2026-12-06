@@ -24,7 +24,7 @@ window.APP_EXAM_PAPERS['fir-109-1-h001'] = {
     "1,750 kcal/mol",
     "1,200 kcal/mol",
     "950 kcal/mol",
-    "750 kcal/mol2 2 2"
+    "750 kcal/mol"
    ],
    "a": 1,
    "exp": "✅ (B) Burgess–Wheeler 定理指出，燃燒下限與莫耳燃燒熱之乘積約為1,100；故燃燒熱約1,100÷0.92＝1,196 kcal/mol。\n❌ (A) 1,750與0.92之乘積約1,610，偏高。\n❌ (C) 950與0.92之乘積為874，偏低。\n❌ (D) 750與0.92之乘積為690，偏低。\n📚 出處：燃燒學—Burgess–Wheeler 定理與燃燒界限。"

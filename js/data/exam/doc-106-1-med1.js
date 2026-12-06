@@ -584,7 +584,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
     "具有胞內小管系統（intracellular canaliculi）和微絨毛（microvilli）",
     "不存在於賁門（cardiac region）",
     "可在胞質內合成鹽酸（HCl）",
-    "可分泌鹽酸（HCl）和內在因子（intrinsic factor），幫助維生素B 12吸收"
+    "可分泌鹽酸（HCl）和內在因子（intrinsic factor），幫助維生素B₁₂吸收"
    ],
    "a": 2,
    "exp": "✅ (C) 錯的是這一項：鹽酸並非在細胞質內「合成」——壁細胞把氫離子（由碳酸酐酶產生）經頂膜的氫鉀 ATP 酶泵入胞內小管，氯離子也另行運入，兩者「在小管腔內」才結合成鹽酸（否則細胞自己會被消化）。\n❌ (A) 胞內小管系統與豐富的微絨毛是它的形態特徵，泌酸時表面積大增。\n❌ (B) 賁門腺以黏液細胞為主，壁細胞極少。\n❌ (D) 它同時分泌鹽酸與內在因子（後者是維生素 B12 在迴腸吸收的必要條件）。\n📚 出處：Junqueira's Basic Histology, 16th ed., Ch. The Digestive Tract（Parietal cells）。"
@@ -779,8 +779,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
    "o": [
     "造成myosin light-chain的磷酸化，促使cross-bridge cycling進行",
     "造成myosin light-chain的去磷酸化，抑制cross-bridge cycling進行",
-    "與Ca2+結合，促使cross-bridge cycling進行",
-    "抑制Ca2+釋放至細胞質，抑制cross-bridge cycling進行"
+    "與Ca²⁺結合，促使cross-bridge cycling進行",
+    "抑制Ca²⁺釋放至細胞質，抑制cross-bridge cycling進行"
    ],
    "a": 1,
    "exp": "✅ (B) 肌凝蛋白輕鏈磷酸酶把已磷酸化的肌凝蛋白輕鏈「去磷酸化」，使橫橋循環停止、平滑肌放鬆——它與肌凝蛋白輕鏈激酶的作用方向相反（一氧化氮與環磷酸鳥苷即透過活化它造成血管舒張）。\n❌ (A) 造成磷酸化的是肌凝蛋白輕鏈「激酶」。\n❌ (C) 與鈣結合的是鈣調素。\n❌ (D) 它不直接影響鈣的釋放。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. Contraction and Excitation of Smooth Muscle。"
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列各種氣體在肺泡（alveolus）與肺泡微血管（alveolar capillary）內血液之間進行氣體交換（gas exchange）時，何者屬於擴散限制性（diffusion-limited）過程？①一氧化二氮（N2O）在正常人體內 ②二 氧化碳（CO2）在正常人體內 ③一氧化碳（CO）在正常人體內 ④氧氣（O2）在正常人體內 ⑤氧氣 （O2）在肺水腫患者（pulmonary edema）體內",
+   "q": "下列各種氣體在肺泡（alveolus）與肺泡微血管（alveolar capillary）內血液之間進行氣體交換（gas exchange）時，何者屬於擴散限制性（diffusion-limited）過程？①一氧化二氮（N₂O）在正常人體內 ②二 氧化碳（CO₂）在正常人體內 ③一氧化碳（CO）在正常人體內 ④氧氣（O₂）在正常人體內 ⑤氧氣 （O₂）在肺水腫患者（pulmonary edema）體內",
    "o": [
     "僅①②⑤",
     "僅①②④",
@@ -1085,10 +1085,10 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
    "type": "single",
    "q": "丙酮酸脫氫酶複合物（pyruvate dehydrogenase complex）含有下列那些輔酶參與其催化反應？",
    "o": [
-    "thiamine pyrophosphate（TPP）、NAD+及硫辛酸（lipoic acid）",
-    "FAD、NAD+及生物素（biotin）",
+    "thiamine pyrophosphate（TPP）、NAD⁺及硫辛酸（lipoic acid）",
+    "FAD、NAD⁺及生物素（biotin）",
     "thiamine pyrophosphate（TPP）、FAD及輔酶Q（coenzyme Q）",
-    "thiamine pyrophosphate（TPP）、NAD+及生物素（biotin）"
+    "thiamine pyrophosphate（TPP）、NAD⁺及生物素（biotin）"
    ],
    "a": 0,
    "exp": "✅ (A) 丙酮酸脫氫酶複合體需要五種輔因子：硫胺焦磷酸（B1）、硫辛酸、輔酶 A（B5）、黃素腺嘌呤二核苷酸（B2）與菸鹼醯胺腺嘌呤二核苷酸（B3）——選項中的三者都在其列（這也是腳氣病與 Wernicke 腦病變會出現乳酸堆積的原因）。\n❌ (B) 生物素是羧化酶（如丙酮酸羧化酶）的輔酶，不是此複合體的成分。\n❌ (C) 輔酶 Q 屬電子傳遞鏈的成分。\n❌ (D) 同樣誤把生物素列入。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. The Citric Acid Cycle（Pyruvate dehydrogenase complex）。"
@@ -1296,10 +1296,10 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
    "type": "single",
    "q": "下列何種ATPase負責維持哺乳類動物體中最大的離子濃度梯度（gradient）？",
    "o": [
-    "鈉離子-鉀離子三磷酸腺苷酶（Na+-K+ ATPase）",
+    "鈉離子-鉀離子三磷酸腺苷酶（Na⁺-K⁺ ATPase）",
     "紅血球陰離子運輸器（anion transporter）",
-    "氫離子-鉀離子三磷酸腺苷酶（H+-K+ ATPase）",
-    "鈣離子三磷酸腺苷酶（Ca2+ATPase）"
+    "氫離子-鉀離子三磷酸腺苷酶（H⁺-K⁺ ATPase）",
+    "鈣離子三磷酸腺苷酶（Ca²⁺ATPase）"
    ],
    "a": 2,
    "exp": "✅ (C) 胃壁細胞的氫鉀 ATP 酶把胃液的 pH 打到 1 左右，而胞內為 7.4——這是「百萬倍（10⁶）」的氫離子濃度梯度，是哺乳類體內最大的離子梯度。\n❌ (A) 鈉鉀幫浦造成的梯度約十幾倍到三十倍。\n❌ (B) 紅血球的陰離子交換器是被動的交換蛋白，不消耗 ATP。\n❌ (D) 鈣幫浦造成的胞內外鈣梯度雖達萬倍，仍小於胃酸的百萬倍。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. Biological Membranes and Transport（Active transport）。"

@@ -35,10 +35,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "type": "single",
    "q": "Clonidine容易產生withdrawal hypertensive crisis，此作用的主要原因為何？",
    "o": [
-    "降低alpha2-adrenoceptor表現量",
-    "增加alpha1-adrenoceptor表現量",
-    "降低alpha2-adrenoceptor的intrinsic activity",
-    "增加alpha1-adrenoceptor的intrinsic activity"
+    "降低alpha₂-adrenoceptor表現量",
+    "增加alpha₁-adrenoceptor表現量",
+    "降低alpha₂-adrenoceptor的intrinsic activity",
+    "增加alpha₁-adrenoceptor的intrinsic activity"
    ],
    "a": 0,
    "exp": "✅ (A) 長期使用 clonidine 持續刺激 α2 受體，會使受體表現量下降（down-regulation）；突然停藥時交感傳出反彈性大增，造成戒斷性高血壓危象。\n❌ (B) 反彈現象源自 α2 受體適應，不是 α1 受體數量增加。\n❌ (C) 內在活性是配體的性質，不會因長期用藥而改變。\n❌ (D) 同理，α1 受體的內在活性也不是機制。\n📚 出處：Katzung, Basic & Clinical Pharmacology, Antihypertensive Agents"
@@ -205,7 +205,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "o": [
     "5'-deiodinase",
     "thyroid peroxidase",
-    "Na+/ I- symporter",
+    "Na⁺/ I⁻ symporter",
     "5α-reductase"
    ],
    "a": 1,
@@ -233,7 +233,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "o": [
     "farnesyl pyrophosphate synthase",
     "HMG-CoA reductase",
-    "Ca2+-sensing receptor",
+    "Ca²⁺-sensing receptor",
     "ATP-dependent potassium channels"
    ],
    "a": 0,
@@ -246,9 +246,9 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "q": "針對抗利尿激素ADH受體拮抗藥物tolvaptan具有利尿作用，其主要作用在collecting tubule以干擾下列何種管道（channel）？",
    "o": [
     "aquaporin",
-    "Na+",
-    "K+",
-    "Cl-"
+    "Na⁺",
+    "K⁺",
+    "Cl⁻"
    ],
    "a": 0,
    "exp": "✅ (A) tolvaptan 阻斷集尿管的 V2 受體，使 aquaporin-2 水通道無法嵌入頂端膜，水再吸收減少而排出低張尿（利水）。\n❌ (B) 鈉通道（ENaC）是 amiloride 的作用點。\n❌ (C) 鉀通道不是 ADH 的效應標的。\n❌ (D) 氯離子通道亦非其作用機制。\n📚 出處：Katzung, Diuretic Agents—ADH Antagonists"
@@ -388,7 +388,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
     "活化眼睛虹膜輻射狀肌alpha受體，產生散瞳",
     "活化眼睛虹膜環狀肌毒蕈鹼受體，產生縮瞳",
     "活化眼睛睫狀上皮細胞beta受體，減少眼房液產生，減少眼內壓",
-    "活化眼睛alpha2受體，減少眼房液生成，減少眼內壓"
+    "活化眼睛alpha₂受體，減少眼房液生成，減少眼內壓"
    ],
    "a": 2,
    "exp": "✅ (C) 本題選錯誤者。睫狀上皮的 β 受體被「活化」會增加房水生成、升高眼壓；減少房水生成的是 β 阻斷劑。\n❌ (A) 虹膜輻射狀肌的 α1 受體活化造成散瞳，敘述正確。\n❌ (B) 虹膜環狀肌的毒蕈鹼受體活化造成縮瞳，敘述正確。\n❌ (D) α2 受體活化（如 brimonidine）減少房水生成並促進葡萄膜鞏膜外流，降眼壓。\n📚 出處：Katzung, Cholinoceptor-Activating Drugs；Adrenoceptor Agonists"
@@ -514,7 +514,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "type": "single",
    "q": "下列關於melatonin之敘述，何者為正確？",
    "o": [
-    "ramelteon的作用機制只影響melatonin的MT1受體（receptor）",
+    "ramelteon的作用機制只影響melatonin的MT₁受體（receptor）",
     "melatonin是由腦下垂體（pituitary gland）分泌",
     "ramelteon常和fluvoxamine合用，用於治療憂鬱症",
     "ramelteon的副作用為疲勞、頭暈和影響內分泌"
@@ -828,10 +828,10 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "type": "single",
    "q": "下列血清胺（serotonin）受體中，何者屬於離子通道（ion channel）型？",
    "o": [
-    "5-HT1",
-    "5-HT2",
-    "5-HT3",
-    "5-HT4"
+    "5-HT₁",
+    "5-HT₂",
+    "5-HT₃",
+    "5-HT₄"
    ],
    "a": 2,
    "exp": "✅ (C) 5-HT3 是唯一的配體門控離子通道型血清素受體，其餘皆為 G 蛋白偶合受體。\n❌ (A) 5-HT1 偶合 Gi，抑制腺苷酸環化酶。\n❌ (B) 5-HT2 偶合 Gq，活化磷脂酶 C。\n❌ (D) 5-HT4 偶合 Gs，增加 cAMP。\n📚 出處：Katzung, Histamine, Serotonin, & the Ergot Alkaloids"
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列中樞降血壓劑中，何者可選擇性結合I1受體，對α2受體結合力低，不會產生鎮靜作用？",
+   "q": "下列中樞降血壓劑中，何者可選擇性結合I₁受體，對α₂受體結合力低，不會產生鎮靜作用？",
    "o": [
     "agmatine",
     "clonidine",

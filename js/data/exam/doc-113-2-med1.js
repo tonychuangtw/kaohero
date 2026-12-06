@@ -667,7 +667,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "o": [
     "氯離子為細胞外液之主要陰離子",
     "鉀離子為細胞外液之主要陽離子",
-    "造成細胞內外液之主要陽離子分布不同，須賴位於細胞膜上Na+/K+ ATPase之作用",
+    "造成細胞內外液之主要陽離子分布不同，須賴位於細胞膜上Na⁺/K⁺ ATPase之作用",
     "一位體重70公斤的成年男性，其細胞外液量約為14公升"
    ],
    "a": 1,
@@ -905,7 +905,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "o": [
     "膽囊收縮素（cholecystokinin, CCK）主要促進胃排空（gastric emptying），並可促進胃結腸反射 （gastrocolic reflex）",
     "膽囊收縮素（cholecystokinin, CCK）可因感受腸道酸鹼值（pH）下降而分泌，主要促進奧迪氏括約肌 （sphincter of Oddi）收縮",
-    "胰泌素（secretin）主要促進胰臟碳酸根離子（HCO -）釋放，並抑制胃部氫離子（H+）分泌 3",
+    "胰泌素（secretin）主要促進胰臟碳酸根離子（HCO₃⁻）釋放，並抑制胃部氫離子（H⁺）分泌",
     "胰泌素（secretin）可因感受腸道中之酸鹼值（pH）上升而分泌，主要促進胰臟製造消化酵素"
    ],
    "a": 2,
@@ -929,11 +929,11 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是身體得到H+的來源或狀況？",
+   "q": "下列何者不是身體得到H⁺的來源或狀況？",
    "o": [
     "腹瀉而造成流失碳酸鹽（bicarbonate）",
     "換氣不足（hypoventilation）",
-    "腎臟排除銨離子（NH +） 4",
+    "腎臟排除銨離子（NH₄⁺）",
     "由蛋白質及其他有機物在代謝過程中產生非揮發性酸（nonvolatile acid）"
    ],
    "a": 2,
@@ -1099,10 +1099,10 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "type": "single",
    "q": "下列有關不同脂溶性vitamin性質與功能之敘述，何者錯誤？",
    "o": [
-    "vitamin D3作為類固醇激素，經代謝後可調節鈣和磷的體內平衡",
-    "vitamin D3可經由陽光照射皮膚中的7-dehydrocholesterol來生成",
+    "vitamin D₃作為類固醇激素，經代謝後可調節鈣和磷的體內平衡",
+    "vitamin D₃可經由陽光照射皮膚中的7-dehydrocholesterol來生成",
     "vitamin E具有抗氧化功能",
-    "vitamin K參與血液凝結及K+結合"
+    "vitamin K參與血液凝結及K⁺結合"
    ],
    "a": 3,
    "exp": "✅ (D) 維生素 K 參與血液凝結及「鉀離子」結合（錯誤）：維生素 K 的 K 源自德文 Koagulation（凝血），與鉀離子毫無關係；它的功能是作為 γ-穀胺醯羧化酶的輔因子，使凝血因子第二、七、九、十的穀胺酸羧化以便結合「鈣」離子。\n❌ (A) 維生素 D3 作為類固醇激素調節鈣磷平衡：正確。\n❌ (B) 可由陽光照射皮膚中的 7-脫氫膽固醇生成：正確。\n❌ (C) 維生素 E 具抗氧化功能：正確，保護細胞膜的多元不飽和脂肪酸。\n📚 出處：Lehninger《Principles of Biochemistry》第 8 版，維生素與輔酶章。"
@@ -1170,7 +1170,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "q": "光裂合酶（DNA photolyase）修復嘧啶二聚體（pyrimidine dimer）需要下列何種輔助因子（cofactor）？",
    "o": [
     "輔酶A（coenzyme A）",
-    "還原型黃素腺嘌呤二核苷酸（FADH–）",
+    "還原型黃素腺嘌呤二核苷酸（FADH⁻）",
     "磷酸吡哆醛（pyridoxal phosphate, PLP）",
     "輔酶Q（coenzyme Q）"
    ],
@@ -1321,7 +1321,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "n": 94,
    "pt": 1,
    "type": "single",
-   "q": "下列何種胺基酸可代謝產生丙酮酸（pyruvate）及硫化氫（hydrogen sulfide, H2S）？",
+   "q": "下列何種胺基酸可代謝產生丙酮酸（pyruvate）及硫化氫（hydrogen sulfide, H₂S）？",
    "o": [
     "甲硫胺酸（methionine）",
     "半胱胺酸（cysteine）",
@@ -1352,9 +1352,9 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "q": "人類棕色脂肪組織（brown adipose tissue）中，thermogenin利用下列何種物質在粒線體內膜兩側的濃度 差，做為產熱的能量來源？",
    "o": [
     "ATP",
-    "氫離子（H+）",
-    "鈣離子（Ca2+）",
-    "鈉離子（Na+）"
+    "氫離子（H⁺）",
+    "鈣離子（Ca²⁺）",
+    "鈉離子（Na⁺）"
    ],
    "a": 1,
    "exp": "✅ (B) 氫離子：解偶蛋白 1（thermogenin）在粒線體內膜上提供質子回流的旁路，讓質子驅動力不經 ATP 合成酶而直接以熱能釋放——這正是棕色脂肪組織產熱（非顫抖性產熱）的機制。\n❌ (A) ATP：它是解偶後「無法生成」的產物，不是能量來源。\n❌ (C) 鈣離子：肌漿網鈣循環在骨骼肌產熱有其角色，但不是解偶蛋白的機制。\n❌ (D) 鈉離子：粒線體內膜不以鈉梯度儲存能量。\n📚 出處：Lehninger《Principles of Biochemistry》第 8 版，氧化磷酸化與產熱章。"
@@ -1391,7 +1391,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "n": 99,
    "pt": 1,
    "type": "single",
-   "q": "磷脂酶C（phospholipase C）水解phosphatidylinositol 4,5-bisphosphate（PIP2），直接產生的次級訊 息傳遞者（second messenger）包括下列何者？",
+   "q": "磷脂酶C（phospholipase C）水解phosphatidylinositol 4,5-bisphosphate（PIP₂），直接產生的次級訊 息傳遞者（second messenger）包括下列何者？",
    "o": [
     "二醯基甘油（diacylglycerol）",
     "磷脂醯肌醇（phosphatidylinositol）",

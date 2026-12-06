@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph5'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "王先生58歲，有高血壓、高脂血、胃食道逆流及慢性阻塞性肺疾（COPD）。肺功能檢查顯示FEV1是2.1 L（64% of predicted），FVC是3.44 L（83%），FEV1/FVC是0.62。依COPD的診療指引（GOLD），除了albuterol吸入劑需要時使用外，應常規使用下列何種吸入劑？",
+   "q": "王先生58歲，有高血壓、高脂血、胃食道逆流及慢性阻塞性肺疾（COPD）。肺功能檢查顯示FEV₁是2.1 L（64% of predicted），FVC是3.44 L（83%），FEV₁/FVC是0.62。依COPD的診療指引（GOLD），除了albuterol吸入劑需要時使用外，應常規使用下列何種吸入劑？",
    "o": [
     "Formoterol",
     "Ipratropium",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph5'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "孫先生54歲，有糖尿病、高血壓、心衰竭及心律不整，長期服用metformin 750 mg qd、enalapril 5 mg qd、furosemide 20 mg qd、amiodarone 200 mg qd。最近發現free T4過高，TSH濃度過低；則何種藥品最可能引起此現象？",
+   "q": "孫先生54歲，有糖尿病、高血壓、心衰竭及心律不整，長期服用metformin 750 mg qd、enalapril 5 mg qd、furosemide 20 mg qd、amiodarone 200 mg qd。最近發現free T₄過高，TSH濃度過低；則何種藥品最可能引起此現象？",
    "o": [
     "Metformin",
     "Enalapril",
@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "林小姐在第一次化學治療後第五天，體溫39℃，白血球（WBC）1100 cells / mm3，polymorphonuclear leukocytes（seg）9%，bands 1%，lymphocytes 60%。則林小姐的絕對嗜中性球數（absolute neutrophil count）為多少（cells / mm3）？",
+   "q": "林小姐在第一次化學治療後第五天，體溫39℃，白血球（WBC）1100 cells / mm³，polymorphonuclear leukocytes（seg）9%，bands 1%，lymphocytes 60%。則林小姐的絕對嗜中性球數（absolute neutrophil count）為多少（cells / mm³）？",
    "o": [
     "110",
     "99",

@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Phenoxybezamine與α1 受體的結合可被視為：",
+   "q": "Phenoxybezamine與α₁ 受體的結合可被視為：",
    "o": [
     "全致效劑（full agonist）",
     "部分致效劑（partial agonist）",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是α2-受體的致效劑？",
+   "q": "下列何者不是α₂-受體的致效劑？",
    "o": [
     "xylazine",
     "ranitidine",
@@ -275,7 +275,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "o": [
     "為長效型藥物",
     "可治療因motion sickness引起的嘔吐",
-    "主要作用為拮抗α2-受體",
+    "主要作用為拮抗α₂-受體",
     "最常用於貓"
    ],
    "a": 1,
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為β1-腎上腺素性受體活化後之主要藥理作用？",
+   "q": "下列何者為β₁-腎上腺素性受體活化後之主要藥理作用？",
    "o": [
     "散瞳",
     "抑制唾液分泌",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列治療高血壓的藥物，何者之作用機制為刺激腦幹神經細胞α2接受器，因而降低交感神經活性？",
+   "q": "下列治療高血壓的藥物，何者之作用機制為刺激腦幹神經細胞α₂接受器，因而降低交感神經活性？",
    "o": [
     "reserpine",
     "prazosin",
@@ -521,7 +521,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是β2-selective氣管擴張劑？",
+   "q": "下列何者是β₂-selective氣管擴張劑？",
    "o": [
     "epinephrine",
     "terbutaline",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet2'] = {
     "併用同類藥",
     "供給充分水分",
     "降低尿液的pH值",
-    "併用NaHCO3"
+    "併用NaHCO₃"
    ],
    "a": 2,
    "exp": "✅ (C) 多數磺胺劑是弱酸。降低尿液 pH 會增加較難溶的非離子型比例，使藥物更易析出結晶。\n❌ (A) 傳統複方在相同總劑量下分用數種磺胺劑，可降低各成分超過自身溶解度的機會。\n❌ (B) 充分供水可增加尿量、降低尿中藥物濃度。\n❌ (D) 碳酸氫鈉可使尿液鹼化，提高弱酸性磺胺劑的離子化比例與溶解度。\n📚 出處：獸醫抗菌藥理學－磺胺劑結晶尿與尿液酸鹼度"

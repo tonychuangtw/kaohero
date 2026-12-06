@@ -77,9 +77,9 @@ window.APP_EXAM_PAPERS['pha-102-1-ph2'] = {
    "type": "single",
    "q": "以酸滴定分析法測定六次甲四胺（hexamine, methenamine）的含量時，加入酸標準溶液，煮沸可產生何種氣體？",
    "o": [
-    "CO2",
-    "N2",
-    "N2O",
+    "CO₂",
+    "N₂",
+    "N₂O",
     "HCHO"
    ],
    "a": 3,
@@ -272,7 +272,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "利用CDCl3作為溶劑所測得之13C-核磁共振光譜中，其溶劑吸收峰數目為何？",
+   "q": "利用CDCl₃作為溶劑所測得之¹³C-核磁共振光譜中，其溶劑吸收峰數目為何？",
    "o": [
     "0",
     "1",
@@ -344,8 +344,8 @@ window.APP_EXAM_PAPERS['pha-102-1-ph2'] = {
    "type": "single",
    "q": "在氫核磁共振光譜中，下列何者的化學位移最大？",
    "o": [
-    "CH4",
-    "CH3Cl",
+    "CH₄",
+    "CH₃Cl",
     "CH2Cl2",
     "CHCl3"
    ],
@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph2'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "ClCH2CH2CH2Cl在1H-NMR圖譜中，劃底線之氫訊號理論上會出現幾重峰（multiplicity），又其相對峰面積為何？",
+   "q": "ClCH₂CH₂CH₂Cl在¹H-NMR圖譜中，劃底線之氫訊號理論上會出現幾重峰（multiplicity），又其相對峰面積為何？",
    "o": [
     "2, 1:1",
     "3, 1:2:1",
@@ -963,7 +963,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph2'] = {
    "q": "可促進愛滋病人食慾之成分為：",
    "o": [
     "Morphine",
-    "Δ9-THC",
+    "Δ⁹-THC",
     "Papaverine",
     "Catechin"
    ],

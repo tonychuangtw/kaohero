@@ -188,10 +188,10 @@ window.APP_EXAM_PAPERS['rt-111-2-rt3'] = {
    "type": "single",
    "q": "下列何項屬於四類氧氣治療設備中的低流量系統？",
    "o": [
-    "nasal cannula，O2 flow rate：3 L/min",
-    "partial-rebreathing mask，O2 flow rate：10 L/min",
-    "simple mask，O2 flow rate：6 L/min",
-    "O2 tent，O2 flow rate：15 L/min"
+    "nasal cannula，O₂ flow rate：3 L/min",
+    "partial-rebreathing mask，O₂ flow rate：10 L/min",
+    "simple mask，O₂ flow rate：6 L/min",
+    "O₂ tent，O₂ flow rate：15 L/min"
    ],
    "a": 0,
    "exp": "✅ (A) 在題目採用的四類設備分類中，一般鼻導管屬低流量系統。3 L/min不足以供應全部吸氣流量，病人會同時吸入室內空氣。\n❌ (B) 部分再吸入面罩利用儲氣袋保存氣體，歸入儲氣系統。\n❌ (C) 簡單面罩利用罩內空間儲氧，在此四分法中也歸入儲氣系統。\n❌ (D) 氧氣帳包圍病人周圍空間，屬氧氣罩帳系統。\n📚 出處：氧療設備的低流量、儲氣、高流量與罩帳四分法"
@@ -217,7 +217,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt3'] = {
    "q": "有關一氧化氮的敘述，下列何者錯誤？",
    "o": [
     "為環境中之污染氣體",
-    "在空氣中易轉變成N2O",
+    "在空氣中易轉變成N₂O",
     "為生物體內一種重要的血管張力控制介質",
     "經由選擇性肺血管擴張影響通氣／灌注比"
    ],
@@ -246,8 +246,8 @@ window.APP_EXAM_PAPERS['rt-111-2-rt3'] = {
    "o": [
     "單點校正每半小時執行一次，雙點校正是8小時一次",
     "pH單點校正是使用弱酸性溶液，雙點校正是弱鹼性溶液",
-    "PCO2 校正單點或雙點的濃度都是小於20%",
-    "PO2 單點校正濃度是0"
+    "PCO₂ 校正單點或雙點的濃度都是小於20%",
+    "PO₂ 單點校正濃度是0"
    ],
    "a": 1
   },
@@ -283,7 +283,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt3'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "78歲男病人有高血壓、糖尿病及冠心症的病史，路倒被送至急診室，無意識、心跳及呼吸停止，動脈血液氣體分析結果為：pH= 7.10，PCO2=80 mm Hg， HCO3-= 10 mmol/L，PO2= 40 mm Hg，下列判讀何者正確？",
+   "q": "78歲男病人有高血壓、糖尿病及冠心症的病史，路倒被送至急診室，無意識、心跳及呼吸停止，動脈血液氣體分析結果為：pH= 7.10，PCO₂=80 mm Hg， HCO₃⁻= 10 mmol/L，PO₂= 40 mm Hg，下列判讀何者正確？",
    "o": [
     "急性代謝性酸中毒",
     "代謝性酸中毒部分呼吸代償",
@@ -311,7 +311,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt3'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "根據ASTM對手壓式甦醒器建議最低的氧氣流量（L/min）及FiO2分別為何？",
+   "q": "根據ASTM對手壓式甦醒器建議最低的氧氣流量（L/min）及FiO₂分別為何？",
    "o": [
     "10，0.7",
     "15，0.85",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt3'] = {
    "q": "有關紅外線吐氣末二氧化碳偵測儀主流或側流二種方式之敘述，下列何者錯誤？",
    "o": [
     "主流的反應時間較快",
-    "主流可測量N2O",
+    "主流可測量N₂O",
     "側流可能會減少潮氣容積",
     "側流可使用於非插管的病人"
    ],
@@ -620,7 +620,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt3'] = {
    "type": "single",
    "q": "影響開放迴路間接測熱法（open-circuit indirect calorimetry）於使用呼吸器病人測量的因素，下列何者錯誤？",
    "o": [
-    "吸入氧分率（FiO2）大於60％不會影響",
+    "吸入氧分率（FiO₂）大於60％不會影響",
     "有時無法有效分隔吸氣及吐氣氣體，造成測量值錯誤",
     "病人發燒不建議測量",
     "呼吸管路漏氣會影響測量值"
@@ -645,7 +645,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt3'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "當紅外線吐氣末二氧化碳分壓（PETCO2）和血液二氧化碳分壓（PaCO2）差距增大時，較不可能的情況是：",
+   "q": "當紅外線吐氣末二氧化碳分壓（PETCO₂）和血液二氧化碳分壓（PaCO₂）差距增大時，較不可能的情況是：",
    "o": [
     "心跳停止",
     "使用吐氣末正壓（PEEP）",
@@ -661,10 +661,10 @@ window.APP_EXAM_PAPERS['rt-111-2-rt3'] = {
    "type": "single",
    "q": "會影響脈衝式血氧飽和度偵測儀準確度的因素，下列何者錯誤？",
    "o": [
-    "塗黑色指甲油的SpO2比實際高",
-    "血壓過低時的SpO2是不準確的",
-    "在太陽光照射下的SpO2比實際高",
-    "電燒時的SpO2比實際高"
+    "塗黑色指甲油的SpO₂比實際高",
+    "血壓過低時的SpO₂是不準確的",
+    "在太陽光照射下的SpO₂比實際高",
+    "電燒時的SpO₂比實際高"
    ],
    "a": 3
   },
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt3'] = {
     "在呼吸道的接頭較主流式輕",
     "分泌物不會阻塞取樣管路",
     "不須時常校正",
-    "對CO2改變的反應時間較主流式快"
+    "對CO₂改變的反應時間較主流式快"
    ],
    "a": 0,
    "exp": "✅ (A) 側流式以細管將氣體抽至主機分析，病人端只需取樣接頭，因此通常比裝有感測器的主流式接頭輕。\n❌ (B) 分泌物或冷凝水可堵塞細取樣管，造成波形失真或消失。\n❌ (C) 側流取樣本身無法免除校正需求，校零與校正頻率依機型而定。\n❌ (D) 樣氣須先通過取樣管，反應通常比主流式慢。\n📚 出處：側流式二氧化碳分析儀的取樣延遲、阻塞與校正"
@@ -732,7 +732,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt3'] = {
    "o": [
     "血液灌流不足",
     "carboxyhemoglobin增加",
-    "PaO2 70 mm Hg",
+    "PaO₂ 70 mm Hg",
     "貧血（血紅素小於10）"
    ],
    "a": 0,
@@ -951,7 +951,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt3'] = {
    "q": "63歲病人，心臟手術後肺塌陷，且無法進行肺活量（vital capacity）及吸氣容積（inspiratory capacity）測試，咳嗽沒有痰音。下列何種肺擴張治療最適宜？",
    "o": [
     "間歇性正壓呼吸器（intermittent positive pressure breathing），每分鐘6～8次",
-    "持續正壓呼吸（continuous positive airway pressure），壓力為12 cm H2O",
+    "持續正壓呼吸（continuous positive airway pressure），壓力為12 cm H₂O",
     "吐氣末正壓治療（positive end-expiratory pressure therapy）、支氣管擴張劑吸入及氣道清潔治療",
     "誘發性肺量計（incentive spirometer）每小時10次，起始目標為600～800 mL"
    ],

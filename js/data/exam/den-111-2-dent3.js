@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent3'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "根據ISO所規範之手動根管器械，其D0變化比例最大者為：",
+   "q": "根據ISO所規範之手動根管器械，其D₀變化比例最大者為：",
    "o": [
     "8號→10號",
     "10號→15號",
@@ -849,7 +849,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent3'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "關於CO2及Nd-YAG雷射在牙周病治療的使用，下列敘述何者錯誤？",
+   "q": "關於CO₂及Nd-YAG雷射在牙周病治療的使用，下列敘述何者錯誤？",
    "o": [
     "有極佳的止血效果",
     "對軟組織有極佳的切除作用（ablation）",
@@ -937,7 +937,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent3'] = {
    "o": [
     "IL-6, IL-8",
     "MMP-1, MMP-8",
-    "PGE2, TNF-α",
+    "PGE₂, TNF-α",
     "IL-6, MMP-2"
    ],
    "a": 2,

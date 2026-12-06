@@ -672,9 +672,9 @@ window.APP_EXAM_PAPERS['doc-107-1-med4'] = {
    "q": "目前偵測早期腦梗塞，最敏銳的影像檢查是：",
    "o": [
     "diffusion-weighted magnetic resonance image",
-    "T2-weighted magnetic resonance image",
+    "T₂-weighted magnetic resonance image",
     "computed tomography",
-    "T1-weighted magnetic resonance image"
+    "T₁-weighted magnetic resonance image"
    ],
    "a": 0,
    "exp": "✅ (A) 擴散加權磁振造影在缺血發生後「數分鐘內」即可因細胞毒性水腫造成水分子擴散受限而顯示高訊號，是偵測超早期梗塞最敏感的工具（敏感度九成以上）。\n❌ (B) T2 加權影像要等血管性水腫形成，通常需 6 小時以上才看得到。\n❌ (C) 電腦斷層在發病 6–12 小時內常完全正常，它的角色主要是快速排除出血。\n❌ (D) T1 加權影像的變化出現得更晚。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Cerebrovascular Diseases（Imaging in acute stroke）。"

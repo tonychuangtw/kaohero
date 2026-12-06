@@ -37,7 +37,7 @@ window.APP_EXAM_PAPERS['nut-114-2-nut1'] = {
    "o": [
     "以鈣誘發性鈣釋放（calcium-induced calcium release）機制來活化細肌絲",
     "雷恩諾鹼接受器（ryanodine receptors）活化可回收鈣離子",
-    "L型鈣離子通道（L-type Ca 2+ channels）為電位感受器（voltage sensor）",
+    "L型鈣離子通道（L-type Ca²⁺ channels）為電位感受器（voltage sensor）",
     "流入細胞質的鈣離子會促使肌漿網（sarcoplasmic reticulum）釋放出更大量的鈣離子"
    ],
    "a": 1,
@@ -484,9 +484,9 @@ window.APP_EXAM_PAPERS['nut-114-2-nut1'] = {
    "q": "參與脂質代謝途徑的維生素，下列敘述何者正確？",
    "o": [
     "泛酸以coenzyme A之輔酶型式參與，於細胞質中大量使用於脂肪酸氫化反應途徑",
-    "維生素B 12以methylcobalamin之輔酶型式，參與奇數碳脂肪酸代謝成succinyl-CoA",
+    "維生素B₁₂以methylcobalamin之輔酶型式，參與奇數碳脂肪酸代謝成succinyl-CoA",
     "propionyl-CoA carboxylase帶有生物素的酵素，參與奇數碳脂肪酸代謝途徑",
-    "acyl-CoA dehydrogenase需維生素B 2以FMN型式，參與脂肪酸之氧化作用"
+    "acyl-CoA dehydrogenase需維生素B₂以FMN型式，參與脂肪酸之氧化作用"
    ],
    "a": 2,
    "exp": "✅ (C) Propionyl-CoA carboxylase為含生物素之酵素，將propionyl-CoA羧化為methylmalonyl-CoA，參與奇數碳脂肪酸及支鏈胺基酸代謝，敘述正確。\n❌ (A) CoA由泛酸構成，但脂肪酸合成中之還原（氫化）反應使用NADPH，非泛酸直接參與氫化。\n❌ (B) 維生素B12以adenosylcobalamin形式參與methylmalonyl-CoA mutase將methylmalonyl-CoA轉為succinyl-CoA，非methylcobalamin。\n❌ (D) Acyl-CoA dehydrogenase以FAD（非FMN）為輔酶，參與脂肪酸β-氧化第一步脫氫。\n📚 出處：Lehninger《Principles of Biochemistry》脂質與輔酶章節；biotin與B12依賴酵素。"
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['nut-114-2-nut1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列何種酵素可用來評估vitamin B 1的營養狀況？",
+   "q": "下列何種酵素可用來評估vitamin B₁的營養狀況？",
    "o": [
     "kynureninase",
     "formiminotransferase",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['nut-114-2-nut1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下列那些維生素參與丙酮酸去氫酶（pyruvate dehydrogenase）催化的反應？①B 1 ②B 2③niacin ④folate ⑤pantothenate ⑥B 6 ⑦lipoic acid",
+   "q": "下列那些維生素參與丙酮酸去氫酶（pyruvate dehydrogenase）催化的反應？①B₁ ②B₂ ③niacin ④folate ⑤pantothenate ⑥B₆ ⑦lipoic acid",
    "o": [
     "①③④⑤⑥",
     "②③⑤⑥⑦",

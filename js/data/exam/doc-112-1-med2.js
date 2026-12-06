@@ -63,10 +63,10 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "type": "single",
    "q": "一位上班族抱怨左上腹疼痛，醫生開立呼氣測試，主要目的是測試病人是否感染下列何種細菌？該菌具有何種 酵素的活性？應偵測何種氣體？",
    "o": [
-    "傷寒沙門氏菌（Salmonella Typhi），蛋白酶（protease）， 氧氣（O2）",
-    "空腸彎曲桿菌（Campylobacter jejuni），尿素酶（urease），二氧化碳（CO2）",
-    "胃幽門桿菌（Helicobacter pylori），尿素酶（urease），二氧化碳（CO2）",
-    "大腸桿菌（Escherichia coli），蛋白酶（protease），氧氣（O2）"
+    "傷寒沙門氏菌（Salmonella Typhi），蛋白酶（protease）， 氧氣（O₂）",
+    "空腸彎曲桿菌（Campylobacter jejuni），尿素酶（urease），二氧化碳（CO₂）",
+    "胃幽門桿菌（Helicobacter pylori），尿素酶（urease），二氧化碳（CO₂）",
+    "大腸桿菌（Escherichia coli），蛋白酶（protease），氧氣（O₂）"
    ],
    "a": 2,
    "exp": "✅ (C) 胃幽門桿菌、尿素酶、二氧化碳：此菌分泌大量尿素酶以中和胃酸；碳同位素標記的尿素被分解後產生標記的二氧化碳由呼氣排出，即為尿素呼氣試驗的原理。\n❌ (A) 傷寒沙門氏菌、蛋白酶、氧氣：三項皆與此檢驗無關。\n❌ (B) 空腸彎曲桿菌、尿素酶、二氧化碳：此菌尿素酶「陰性」，且造成的是腸炎而非上腹痛。\n❌ (D) 大腸桿菌、蛋白酶、氧氣：檢測原理與菌種皆不符。\n📚 出處：美國胃腸病學會《Treatment of Helicobacter pylori Infection》臨床指引。"
@@ -346,7 +346,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
     "每一個人體內不同部位的菌種都是一致的",
     "這些菌種很特別，對抗生素具有抗藥性",
     "體內免疫系統完全不會對這些共生菌有免疫反應",
-    "可以協助產出維生素K1與短鏈脂肪酸"
+    "可以協助產出維生素K₁與短鏈脂肪酸"
    ],
    "a": 3,
    "exp": "✅ (D) 可以協助產出維生素 K1 與短鏈脂肪酸：正確，腸道菌叢發酵膳食纖維產生丁酸等短鏈脂肪酸供腸細胞使用，並合成維生素 K 與部分 B 群。\n❌ (A) 每個人體內不同部位的菌種都是一致的：菌相有高度的個體差異與部位差異（口腔、腸道、皮膚各不相同）。\n❌ (B) 這些菌種對抗生素具有抗藥性：共生菌同樣會被抗生素殺死，這正是抗生素相關腹瀉與困難梭狀桿菌感染的成因。\n❌ (C) 免疫系統完全不會對共生菌有免疫反應：免疫系統其實持續與菌叢互動——分泌免疫球蛋白 A、維持黏液屏障並誘導調節性 T 細胞，只是採取「耐受」而非攻擊。\n📚 出處：Abbas《Cellular and Molecular Immunology》第 10 版，黏膜免疫與微生物相章。"
@@ -805,9 +805,9 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "type": "single",
    "q": "下列關於可刺激子宮肌肉收縮（oxytocic action）自泌素及其相關藥物之敘述，何者錯誤？",
    "o": [
-    "PGE2及 PGF2α具強效收縮作用",
+    "PGE₂及 PGF2α具強效收縮作用",
     "misoprostol具類似PGF2α之作用",
-    "dinoprostone具類似PGE2之作用",
+    "dinoprostone具類似PGE₂之作用",
     "carboprost具類似PGF2α之作用"
    ],
    "a": 1,

@@ -878,8 +878,8 @@ window.APP_EXAM_PAPERS['ot-108-1-ot1'] = {
    "q": "關於血液中酸鹼不平衡產生的原因，下列敘述何者錯誤？",
    "o": [
     "酸中毒（acidosis）指血液中的pH小於7.4",
-    "代謝性鹼中毒（metabolic alkalosis）為腎臟碳酸氫根（HCO3-）分泌過量所造成",
-    "呼吸性酸中毒（respiratory acidosis）常以腎臟增加碳酸氫根（HCO3-）再吸收來代償",
+    "代謝性鹼中毒（metabolic alkalosis）為腎臟碳酸氫根（HCO₃⁻）分泌過量所造成",
+    "呼吸性酸中毒（respiratory acidosis）常以腎臟增加碳酸氫根（HCO₃⁻）再吸收來代償",
     "呼吸性鹼中毒（respiratory alkalosis）為過度換氣使動脈 下降所造成"
    ],
    "a": 1,
@@ -1046,7 +1046,7 @@ window.APP_EXAM_PAPERS['ot-108-1-ot1'] = {
    "q": "下列有關膽汁的敘述，何者正確？",
    "o": [
     "膽道的上皮細胞可分泌膽鹽（bile salt）",
-    "肝細胞主要負責膽汁中碳酸氫根（HCO3-）的分泌",
+    "肝細胞主要負責膽汁中碳酸氫根（HCO₃⁻）的分泌",
     "膽囊收縮素（CCK）可關閉歐迪氏括約肌（sphincter of Oddi），使得膽囊排空",
     "胰泌素（secretin）可刺激膽鹽（bile salt）的分泌"
    ],

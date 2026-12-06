@@ -207,7 +207,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent3'] = {
     "切開引流（I & D）",
     "給與抗生素",
     "根管開擴後，冠部不封閉（keep open）",
-    "使用氫氧化鈣[Ca(OH)2]當根管內用藥"
+    "使用氫氧化鈣[Ca(OH)₂]當根管內用藥"
    ],
    "a": 2,
    "exp": "✅ (C) 不適當。根管開放（keep open）會讓口腔的細菌與食物殘渣持續進入根管造成再污染，現行原則是引流後即封閉冠部。\n❌ (A) 適當。有明顯波動性腫脹時應切開引流。\n❌ (B) 適當。合併全身症狀或蜂窩性組織炎時須給予抗生素。\n❌ (D) 適當。氫氧化鈣是根管內用藥的首選。\n📚 出處：Cohen's Pathways of the Pulp，急症處理章節"
@@ -515,7 +515,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent3'] = {
    "q": "下列那一種根管內沖洗液不會影響牙根的牙本質（root dentin）硬度？",
    "o": [
     "次氯酸鈉溶液（NaOCl）",
-    "雙氧水（H2O2）",
+    "雙氧水（H₂O₂）",
     "EDTA",
     "chlorhexidine gluconate"
    ],
@@ -855,7 +855,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent3'] = {
     "牙周炎是一種多因素的（multifactorial）疾病",
     "牙周炎是由多項基因多型性變化和多項環境因素交互作用",
     "罹患aggressive periodontitis者，有家族群聚（familial aggregation）的現象",
-    "台灣華人牙周炎的嚴重度與IL-1+3954的genotype有明顯關係"
+    "台灣華人牙周炎的嚴重度與IL-1⁺³⁹⁵⁴的genotype有明顯關係"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤在此。IL-1 基因多型性與牙周炎嚴重度的關聯是在北歐白人族群中發現的，在台灣及其他華人族群的研究並未證實此關聯。\n❌ (A) 正確。牙周炎是基因、微生物與環境共同作用的多因素疾病。\n❌ (B) 正確。多個基因多型性與吸菸、糖尿病等環境因素交互影響。\n❌ (C) 正確。侵襲性牙周炎具明顯的家族群聚現象。\n📚 出處：Newman and Carranza's Clinical Periodontology，牙周病的遺傳因素章節"
@@ -908,8 +908,8 @@ window.APP_EXAM_PAPERS['den-107-2-dent3'] = {
    "type": "single",
    "q": "下列有關呼吸異味（breath malodor）之敘述，何者錯誤？",
    "o": [
-    "研究指出Porphyromonas gingivalis, Prevotella intermedia可以製造H2S和methylmercaptan",
-    "當有深度囊袋存在時，呼吸異味與methylmercaptan／H2S的關係會增加",
+    "研究指出Porphyromonas gingivalis, Prevotella intermedia可以製造H₂S和methylmercaptan",
+    "當有深度囊袋存在時，呼吸異味與methylmercaptan／H₂S的關係會增加",
     "舌頭背面覆蓋物於牙周病患者為正常人的6倍",
     "口乾症的病人較不易有口臭"
    ],

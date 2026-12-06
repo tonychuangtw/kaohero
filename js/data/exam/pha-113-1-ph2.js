@@ -35,10 +35,10 @@ window.APP_EXAM_PAPERS['pha-113-1-ph2'] = {
    "type": "single",
    "q": "關於pH值之定義，下列何者正確？",
    "o": [
-    "pH = log [H+]",
-    "pH = ln [A-]/[HA]",
-    "pH = -log [H+]",
-    "pH = log [A-]/[HA]"
+    "pH = log [H⁺]",
+    "pH = ln [A⁻]/[HA]",
+    "pH = -log [H⁺]",
+    "pH = log [A⁻]/[HA]"
    ],
    "a": 2,
    "exp": "✅ (C) pH 的定義就是氫離子活度（實務上以濃度近似）取常用對數後再加負號，因此濃度愈高 pH 值愈小。\n❌ (A) 少了負號，會使酸性溶液得到負值而與定義相反。\n❌ (B) 這是以自然對數表示的共軛鹼與酸的比值，屬 Henderson-Hasselbalch 式的一部分而非 pH 定義。\n❌ (D) 同樣是緩衝比值的對數，還缺少 pKa 項。\n📚 出處：pH 的定義，藥物分析。"
@@ -105,8 +105,8 @@ window.APP_EXAM_PAPERS['pha-113-1-ph2'] = {
    "type": "single",
    "q": "下列何者是電化學電池的電位差計算公式？E",
    "o": [
-    "cell = E0 – log[(Ecathode + Eanode)/2]",
-    "Ecell = E0 + log[(Ecathode + Eanode)/Eanode]",
+    "cell = E₀ – log[(Ecathode + Eanode)/2]",
+    "Ecell = E₀ + log[(Ecathode + Eanode)/Eanode]",
     "Ecell = Eanode – Ecathode",
     "Ecell = Ecathode – Eanode"
    ],
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph2'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "在270 MHz 的1H-核磁共振譜中，有一質子之訊號為四重峰（quartet），分別位於4.13、4.11、4.09及4.07ppm，該質子之化學位移與偶合常數分別為何？",
+   "q": "在270 MHz 的¹H-核磁共振譜中，有一質子之訊號為四重峰（quartet），分別位於4.13、4.11、4.09及4.07ppm，該質子之化學位移與偶合常數分別為何？",
    "o": [
     "4.12 ppm；16.2 Hz",
     "4.08 ppm；10.8 Hz",
@@ -201,12 +201,12 @@ window.APP_EXAM_PAPERS['pha-113-1-ph2'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "關於選項化合物之1H-NMR圖譜中氫訊號的敘述，下列何者錯誤？",
+   "q": "關於選項化合物之¹H-NMR圖譜中氫訊號的敘述，下列何者錯誤？",
    "o": [
-    "CH3-C(=O)-CH3的兩組甲基氫之屬性為enantiotopic",
-    "CH3Br的三個氫之屬性為homotopic",
-    "CH3-CH2-CHBr(C1)的-CH2-上兩個氫之屬性為diastereotopic",
-    "CH3-CH2-CHBr(C1)的-CH3上三個氫之屬性為homotopic"
+    "CH₃-C(=O)-CH₃的兩組甲基氫之屬性為enantiotopic",
+    "CH₃Br的三個氫之屬性為homotopic",
+    "CH₃-CH₂-CHBr(C1)的-CH₂-上兩個氫之屬性為diastereotopic",
+    "CH₃-CH₂-CHBr(C1)的-CH₃上三個氫之屬性為homotopic"
    ],
    "a": 0,
    "exp": "✅ (A) 敘述錯誤：丙酮分子具有二重旋轉對稱軸，兩個甲基可經旋轉互換，屬「homotopic」而非鏡像關係的 enantiotopic。\n❌ (B) 正確：溴甲烷的三個氫可藉繞碳溴鍵旋轉互換，屬 homotopic。\n❌ (C) 正確：分子中已有一個手性中心，亞甲基上的兩個氫互換後成為非鏡像關係，屬 diastereotopic。\n❌ (D) 正確：甲基上的三個氫可自由旋轉互換，仍屬 homotopic。\n📚 出處：核磁共振中氫的拓樸關係，藥物分析。"
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "在紅外光光譜中，下列何種官能基的吸收訊號約出現在3200～3500 cm-1的範圍？",
+   "q": "在紅外光光譜中，下列何種官能基的吸收訊號約出現在3200～3500 cm⁻¹的範圍？",
    "o": [
     "H－O",
     "C=O",
@@ -485,9 +485,9 @@ window.APP_EXAM_PAPERS['pha-113-1-ph2'] = {
    "q": "下列方程式何者用於計算液相層析圖中二波峰之分離解析度（resolution, Rs）? （t、W、W(0.5)分別代表：滯留時間、波峰底部寬、波峰半高寬）R=",
    "o": [
     "s 2（t2－t1）/（W2－W1）",
-    "Rs= 2（t2＋t1）/（W2－W1）",
-    "Rs=1.18（t2＋t1）/（W2(0.5)＋W1(0.5)）",
-    "Rs=1.18（t2－t1）/（W2(0.5)＋W1(0.5)）"
+    "Rs= 2（t₂＋t₁）/（W₂－W₁）",
+    "Rs=1.18（t₂＋t₁）/（W2(0.5)＋W1(0.5)）",
+    "Rs=1.18（t₂－t₁）/（W2(0.5)＋W1(0.5)）"
    ],
    "a": 3,
    "exp": "✅ (D) 以半高寬計算解析度時，兩峰滯留時間之「差」除以兩半高寬之「和」，再乘以係數 1.18（即 2 乘以 2 倍根號 2 自然對數的換算常數）。\n❌ (A) 分母寫成兩峰底寬相「減」，兩峰寬度接近時分母趨近於零而得到荒謬的數值。\n❌ (B) 分子誤用滯留時間相加，分母又誤用相減，兩處都錯。\n❌ (C) 分子應為滯留時間之差而非和，用和則不論兩峰是否分開都得到大數值。\n📚 出處：層析解析度的計算式，藥物分析。"
@@ -527,9 +527,9 @@ window.APP_EXAM_PAPERS['pha-113-1-ph2'] = {
    "q": "以陽離子交換樹脂萃取管進行樣品前處理時，下列何種水溶液最適合做為注入樣品前的沖洗液？",
    "o": [
     "NaCl",
-    "CaCl2",
-    "MgBr2",
-    "CuSO4"
+    "CaCl₂",
+    "MgBr₂",
+    "CuSO₄"
    ],
    "a": 0,
    "exp": "✅ (A) 陽離子交換管在上樣前應以低濃度的單價鹽（如氯化鈉）調理，使交換位置上帶的是容易被待測陽離子置換的鈉離子，回收率最佳。\n❌ (B) 鈣是二價陽離子，與樹脂的結合力遠強於單價離子，會佔住交換位置。\n❌ (C) 鎂同樣是二價陽離子，問題與鈣相同。\n❌ (D) 銅離子除了是二價外還易與待測物形成錯合物，干擾更大。\n📚 出處：離子交換固相萃取的調理，藥物分析。"
@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不適合以離子對－層析分離法（ion-pairing chromatography）進行分析定量？①CH3CH2CH2CH2NH2 ②CH3CH2CH2COOH ③CH3CH2CH2CH2OH ④(CH3CH2)4N+Br－",
+   "q": "下列何者不適合以離子對－層析分離法（ion-pairing chromatography）進行分析定量？①CH₃CH₂CH₂CH₂NH₂ ②CH₃CH₂CH₂COOH ③CH₃CH₂CH₂CH₂OH ④(CH₃CH₂)₄N⁺Br⁻",
    "o": [
     "①",
     "②",
@@ -796,7 +796,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph2'] = {
    "o": [
     "具有反式內酯環",
     "含有酚基",
-    "由二個C6-C3單元組成",
+    "由二個C₆-C₃單元組成",
     "含有鼠李糖基S"
    ],
    "a": 3,

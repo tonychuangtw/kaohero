@@ -172,7 +172,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt6'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "一位 60 歲曾經長期抽菸女性，其肺功能檢查為 FEV1/FVC = 0.60，FEV1 = 55％ 預測值，去年曾有一次急性發作，COPD assessment test（CAT）為 20 分，走路時比同年紀的人還慢，其治療藥物之選擇，應以下列何者為首選？",
+   "q": "一位 60 歲曾經長期抽菸女性，其肺功能檢查為 FEV₁/FVC = 0.60，FEV₁ = 55％ 預測值，去年曾有一次急性發作，COPD assessment test（CAT）為 20 分，走路時比同年紀的人還慢，其治療藥物之選擇，應以下列何者為首選？",
    "o": [
     "短效吸入型支氣管擴張劑，需要時使用",
     "每日使用長效吸入型支氣管擴張劑",
@@ -190,7 +190,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt6'] = {
    "o": [
     "The modified British Medical Research Council（mMRC）與 COPD assessment test（CAT）分數",
     "病患每年急性發作次數",
-    "肺功能阻塞程度（FEV1）",
+    "肺功能阻塞程度（FEV₁）",
     "體重增減"
    ],
    "a": 3,
@@ -216,7 +216,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt6'] = {
    "type": "single",
    "q": "Selective phosphodiesterase inhibitors（Roflumilast）治療 COPD 之敘述，下列何者錯誤？",
    "o": [
-    "增加 FEV1",
+    "增加 FEV₁",
     "增加細胞內 cyclic AMP",
     "可併用長效型支氣管擴張劑改善肺功能",
     "可併用 Theophylline 增加抗發炎效果"
@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt6'] = {
    "q": "慢性阻塞性肺病（COPD）吐氣氣流受阻的最佳測量指標為：",
    "o": [
     "用力吐氣肺容積（FVC）",
-    "FEV1/FVC",
+    "FEV₁/FVC",
     "尖峰吐氣流量（PEFR）",
     "殘餘容積（residual volume）"
    ],
@@ -495,9 +495,9 @@ window.APP_EXAM_PAPERS['rt-102-1-rt6'] = {
    "q": "有關胸腔穿刺傷引起的全身性動脈空氣栓塞（systemic arterial air emboli）之治療，下列敘述何者正確？",
    "o": [
     "立即施行開胸手術（thoracotomy），可成功救活約 60% 之病人",
-    "如需使用正壓呼吸器，尖峰氣道壓應調至 50 cm H2O",
+    "如需使用正壓呼吸器，尖峰氣道壓應調至 50 cm H₂O",
     "需避免低血容量（hypovolemia）發生",
-    "呼吸器吐氣末正壓應設定大於 15 cm H2O"
+    "呼吸器吐氣末正壓應設定大於 15 cm H₂O"
    ],
    "a": 2,
    "exp": "✅ (C) 應矯正低血容量以維持循環灌流。肺靜脈壓過低時，受傷處的壓力差也較有利於空氣進入血流。\n❌ (A) 是否緊急開胸取決於傷勢及循環狀況，無法概括為可救活約六成。\n❌ (B) 過高的尖峰氣道壓可能加重空氣進入肺靜脈，不應固定調到 50 cmH₂O。\n❌ (D) 同理，應避免不必要的高氣道壓，沒有一律採用 PEEP 大於 15 cmH₂O 的依據。\n📚 出處：胸部創傷併全身性動脈空氣栓塞的復甦原則"
@@ -687,7 +687,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt6'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "在非小細胞肺癌，手術風險群評估中，一般手術後第 1 秒用力吐氣容積（FEV1）低於多少以下，即視為高危險群？",
+   "q": "在非小細胞肺癌，手術風險群評估中，一般手術後第 1 秒用力吐氣容積（FEV₁）低於多少以下，即視為高危險群？",
    "o": [
     "1500 mL",
     "1250 mL",
@@ -881,7 +881,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt6'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "一位八歲女童因發燒三天來就診，體溫最高達 41 ℃，身體檢查發現肺部有細囉音（finecracles），並有呻吟聲（grunting），血氧飽和度為 97％，血液白血球計數為 21000/mm3，上面那一個症狀強烈暗示，她可能有化膿性肺炎而不是非典型肺炎？",
+   "q": "一位八歲女童因發燒三天來就診，體溫最高達 41 ℃，身體檢查發現肺部有細囉音（finecracles），並有呻吟聲（grunting），血氧飽和度為 97％，血液白血球計數為 21000/mm³，上面那一個症狀強烈暗示，她可能有化膿性肺炎而不是非典型肺炎？",
    "o": [
     "最高體溫",
     "呻吟聲",
@@ -896,7 +896,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt6'] = {
    "type": "single",
    "q": "關於急性呼吸窘迫症候群（acute respiratory distress syndrome，ARDS），下列何者錯誤？",
    "o": [
-    "PaO2／FiO2 的比率＜ 200",
+    "PaO₂／FiO₂ 的比率＜ 200",
     "胸部 X 光造影可看到兩側均有浸潤",
     "要先排除肺高壓",
     "治療時可允許高二氧化碳血症"
@@ -912,7 +912,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt6'] = {
     "可使用表面張力素（surfactant）來治療",
     "通常 CPAP 治療的效果都不好",
     "可使用氧氣治療以維持動脈血氧介於 50～80 mm Hg",
-    "使用呼吸器治療時，PEEP 一般可設定 3～6 cm H2O"
+    "使用呼吸器治療時，PEEP 一般可設定 3～6 cm H₂O"
    ],
    "a": 1,
    "exp": "✅ (B) 能自行呼吸的早產兒可優先使用 CPAP。持續正壓能維持肺泡張開、改善氧合，並可降低插管需求。\n❌ (A) 外源性表面張力素可補充早產肺的不足。\n❌ (C) 題列 50～80 mmHg 指動脈氧分壓，補氧時須同時避免低氧與高氧。\n❌ (D) 侵襲性通氣可用 PEEP 維持肺容積，實際壓力須依氧合、肺擴張與循環反應調整。\n📚 出處：早產兒 RDS 的持續性呼吸道正壓、表面張力素與氧療"
@@ -978,7 +978,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt6'] = {
    "q": "根據美國氣喘教育綱要（National Asthma Education Program）的指引建議，中度至重度氣喘病人，必須教導其每日居家測量下列那項呼吸功能，以早期發現呼吸道阻塞程度的改變？",
    "o": [
     "用力肺活量（forced vital capacity，FVC）",
-    "第一秒用力吐氣容積（forced expiratory volume in 1 sec，FEV1）",
+    "第一秒用力吐氣容積（forced expiratory volume in 1 sec，FEV₁）",
     "尖峰吸氣流量（peak inspiratory flow rate，PIFR）",
     "尖峰吐氣流量（peak expiratory flow rate，PEFR）"
    ],
@@ -1017,7 +1017,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt6'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "若一位慢性阻塞性肺疾病人，其第一秒用力吐氣容積（FEV1）67% 預期值，請問衛教內容一般不含那一部分？",
+   "q": "若一位慢性阻塞性肺疾病人，其第一秒用力吐氣容積（FEV₁）67% 預期值，請問衛教內容一般不含那一部分？",
    "o": [
     "活動中，控制呼吸可緩解氣促",
     "增加四肢肌力",

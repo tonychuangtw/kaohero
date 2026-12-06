@@ -64,7 +64,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "q": "下列各項有關瓣膜性心臟病的敘述，何者正確？",
    "o": [
     "二尖瓣狹窄最常見的原因是風濕性（rheumatic）慢性發炎造成，常見在四、五十歲女性，臺灣近年病例數 有減少趨勢",
-    "馬凡氏症候群（Marfan's syndrome）是主動脈瓣逆流的原因之一，聽診時病人胸前有舒張期雜音，且第二 心音（S2）變大聲",
+    "馬凡氏症候群（Marfan's syndrome）是主動脈瓣逆流的原因之一，聽診時病人胸前有舒張期雜音，且第二 心音（S₂）變大聲",
     "主動脈瓣或二尖瓣急性逆流達中度以上、且伴有心衰竭症狀時，不應使用血管擴張劑，並應及早開刀治療",
     "單純主動脈瓣狹窄或單純二尖瓣狹窄病患，心導管均顯示左心室舒張末壓（LVEDP）升高"
    ],
@@ -120,7 +120,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "一位28歲女性因運動性呼吸困難大約半年至心臟科門診求診。病患否認有胸悶，端坐呼吸或陣發性夜間呼吸 困難情形，大約在1週前突發性心悸不適狀況。身體診察發現有隨呼吸固定第二心音分裂（fixed splitting S2） 以及輕微收縮期心雜音。心電圖顯示心軸右偏（right axis deviation）及V1 rSR’。胸部X光顯示右心房及肺動 脈擴大。該病患最可能診斷為何？",
+   "q": "一位28歲女性因運動性呼吸困難大約半年至心臟科門診求診。病患否認有胸悶，端坐呼吸或陣發性夜間呼吸 困難情形，大約在1週前突發性心悸不適狀況。身體診察發現有隨呼吸固定第二心音分裂（fixed splitting S₂） 以及輕微收縮期心雜音。心電圖顯示心軸右偏（right axis deviation）及V1 rSR’。胸部X光顯示右心房及肺動 脈擴大。該病患最可能診斷為何？",
    "o": [
     "心房中膈缺損（atrial septal defect）",
     "心室中膈缺損（ventricular septal defect）",
@@ -318,10 +318,10 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "type": "single",
    "q": "72歲男性為慢性腎病病人，血中肌酸酐（creatinine）6.3 mg/dL，下列何種酸鹼電解質狀態最少發生在此病 人？",
    "o": [
-    "鈉（Na+）148 mEq/L",
-    "鉀（K+）5.6 mEq/L",
-    "磷（PO43-）5.5 mg/dL",
-    "鈣（Ca++）8.0 mg/dL"
+    "鈉（Na⁺）148 mEq/L",
+    "鉀（K⁺）5.6 mEq/L",
+    "磷（PO₄³⁻）5.5 mg/dL",
+    "鈣（Ca⁺⁺）8.0 mg/dL"
    ],
    "a": 0,
    "exp": "✅ (A) 高血鈉最不可能：慢性腎病病人的問題是水分「排不掉」而非缺水，加上口渴機轉正常，血鈉通常正常或偏低（稀釋性低血鈉），148 mEq/L 的高血鈉並非此病的典型表現。\n❌ (B) 腎絲球過濾率下降後排鉀能力受限，高血鉀是慢性腎病常見且危險的併發症。\n❌ (C) 磷排除減少造成高血磷，是慢性腎病礦物質骨病變的起點。\n❌ (D) 活性維生素 D 生成不足加上高血磷結合，造成低血鈣與續發性副甲狀腺亢進。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Chronic Kidney Disease。"
@@ -330,10 +330,10 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "65歲女性病人因長期糖尿病腎病變，接受規則血液透析治療已5年，透析前血中磷（PO43-）6.8 mg/dL、鈣 （Ca++）10.8 mg/dL、副甲狀腺賀爾蒙（PTH）88 pg/mL。對此病人，下列何者為最適當治療？",
+   "q": "65歲女性病人因長期糖尿病腎病變，接受規則血液透析治療已5年，透析前血中磷（PO₄³⁻）6.8 mg/dL、鈣 （Ca⁺⁺）10.8 mg/dL、副甲狀腺賀爾蒙（PTH）88 pg/mL。對此病人，下列何者為最適當治療？",
    "o": [
     "使用磷結合劑（phosphate binder）",
-    "使用維他命D3（vitamin D3）",
+    "使用維他命D₃（vitamin D₃）",
     "使用擬鈣劑（calcimimetic）",
     "使用鈣濃度3.0 mEq/L透析液"
    ],
@@ -602,7 +602,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "o": [
     "此疾病預後不佳，平均存活期小於2年",
     "首次治療以手術，接續併用化學治療（temozolomide）及放射治療為主要治療方式",
-    "O6-methylguanine-DNA methyltransferase（MGMT）有表現的腫瘤，對於temozolomide的治療較有療效",
+    "O⁶-methylguanine-DNA methyltransferase（MGMT）有表現的腫瘤，對於temozolomide的治療較有療效",
     "bevacizumab可用於復發後的病人，此藥物可以減少腫瘤周邊的水腫，也可延長progression-free survival"
    ],
    "a": 2,
@@ -906,7 +906,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "40歲病人因劇烈頭痛發燒來到急診，之前沒有用過抗生素，腦脊髓液檢查發現腦壓（opening pressure） 300 mmH2O，白血球100/mL（Lymphocyte：Neutrophil＝90：10），Protein level：45 mg/dL，最不可能 的致病菌為何？",
+   "q": "40歲病人因劇烈頭痛發燒來到急診，之前沒有用過抗生素，腦脊髓液檢查發現腦壓（opening pressure） 300 mmH₂O，白血球100/mL（Lymphocyte：Neutrophil＝90：10），Protein level：45 mg/dL，最不可能 的致病菌為何？",
    "o": [
     "herpes simplex virus",
     "Mycobacterium tuberculosis",
@@ -950,7 +950,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "type": "single",
    "q": "21歲王小姐，主訴在運動時會有哮鳴及呼吸急促之現象。要預防在此情況下誘發氣喘，下列那一藥物是最佳 選擇？",
    "o": [
-    "短效吸入型乙二型擬交感神經劑（β2-agonist）",
+    "短效吸入型乙二型擬交感神經劑（β₂-agonist）",
     "口服aminophylline",
     "吸入型抗膽鹼劑（anticholinergics）",
     "吸入型sodium cromoglycate（cromolyn）"
@@ -1089,7 +1089,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "一位66歲糖尿病合併腎病變病人，有胸悶、咳嗽無痰、呼吸急促、意識昏睡，生命徵象顯示血壓 80/40 mmHg，心跳每分鐘40下，呼吸每分鐘26次，體溫36℃。經抽血檢查發現鉀離子7.7 mmol/L、血糖300 mg/dL、動脈血：pH=7.20，HCO3- =12 mEq/L，BE= -12 mEq/L。下列何者治療不適當？",
+   "q": "一位66歲糖尿病合併腎病變病人，有胸悶、咳嗽無痰、呼吸急促、意識昏睡，生命徵象顯示血壓 80/40 mmHg，心跳每分鐘40下，呼吸每分鐘26次，體溫36℃。經抽血檢查發現鉀離子7.7 mmol/L、血糖300 mg/dL、動脈血：pH=7.20，HCO₃⁻ =12 mEq/L，BE= -12 mEq/L。下列何者治療不適當？",
    "o": [
     "經靜脈給予碳酸氫鈉，可將鉀離子由細胞外移入細胞內",
     "經靜脈給予葡萄糖水及胰島素，可將鉀離子由細胞外移入細胞內",

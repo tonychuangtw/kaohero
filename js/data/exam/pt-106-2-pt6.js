@@ -63,10 +63,10 @@ window.APP_EXAM_PAPERS['pt-106-2-pt6'] = {
    "type": "single",
    "q": "發生換氣不足（hypoventilation）與過度換氣（hyperventilation）時，初期的指標分別為何？",
    "o": [
-    "PaO 下降、PaO 上升2 2",
-    "PaCO 上升、PaCO 下降2 2",
-    "PaCO 上升、PaO 下降2 2",
-    "PaO 下降、PaCO 上升2 2"
+    "PaO₂下降、PaO₂上升",
+    "PaCO₂上升、PaCO₂下降",
+    "PaCO₂上升、PaO₂下降",
+    "PaO₂下降、PaCO₂上升"
    ],
    "a": 1,
    "exp": "✅ (B) 換氣不足時肺泡通氣量下降，二氧化碳滯留，PaCO2最先上升；過度換氣時二氧化碳排出過多，PaCO2最先下降。故初期指標為PaCO2上升與下降。\n❌ (A) PaO2變化較慢且受多因素影響，非初期最敏感指標，且選項排列不符題意。\n❌ (C) 換氣不足PaCO2上升正確，但過度換氣應為PaCO2下降而非PaO2下降。\n❌ (D) 選項方向與題意（換氣不足→上升、過度換氣→下降）相反。\n📚 出處：呼吸生理學／肺泡通氣與血氣分析；PaCO2反映通氣狀態。"
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['pt-106-2-pt6'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "判讀以下的心電圖，下列選項何者正確？（特徵說明：V 的R波高度以及V 的S波深度大於35 mm）5 1",
+   "q": "判讀以下的心電圖，下列選項何者正確？（特徵說明：V₅的R波高度以及V₁的S波深度大於35 mm）",
    "o": [
     "右心室肥厚（right ventricular hypertrophy）",
     "左心室肥厚（left ventricular hypertrophy）",

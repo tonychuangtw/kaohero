@@ -440,7 +440,7 @@ window.APP_EXAM_PAPERS['pt-110-1-pt1'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "某患者去醫院做肺功能檢查，測得下列數值：動脈二氧化碳分壓（PaCO2）＝40 mmHg；吐出氣體的二氧化碳分壓（mixed expired end-tidal,PCO2）＝30 mmHg。根據波耳方程式（Bohr equation），計算該患者的死腔（dead space）與潮氣量（tidal volume）的比值為何（dead space / tidal volume）？",
+   "q": "某患者去醫院做肺功能檢查，測得下列數值：動脈二氧化碳分壓（PaCO₂）＝40 mmHg；吐出氣體的二氧化碳分壓（mixed expired end-tidal,PCO₂）＝30 mmHg。根據波耳方程式（Bohr equation），計算該患者的死腔（dead space）與潮氣量（tidal volume）的比值為何（dead space / tidal volume）？",
    "o": [
     "0.15",
     "0.25",
@@ -1134,7 +1134,7 @@ window.APP_EXAM_PAPERS['pt-110-1-pt1'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "承上題，若忽略空氣阻力，該跳水選手在重新伸展身體潛入10公尺下的水面之前，最多可以旋轉幾圈？（重力加速度g設為10 m/s2）",
+   "q": "承上題，若忽略空氣阻力，該跳水選手在重新伸展身體潛入10公尺下的水面之前，最多可以旋轉幾圈？（重力加速度g設為10 m/s²）",
    "o": [
     "1.5",
     "2.5",

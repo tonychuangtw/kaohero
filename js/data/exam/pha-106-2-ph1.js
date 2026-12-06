@@ -163,7 +163,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph1'] = {
    "o": [
     "不可逆地抑制血小板cyclooxygenase-1活性",
     "抑制cyclooxygenase主要來自其水解產物salicylate之作用",
-    "抑制血小板凝集與抑制thromboxane A 之形成有關",
+    "抑制血小板凝集與抑制thromboxane A₂之形成有關",
     "可用於預防心肌梗塞"
    ],
    "a": 1,
@@ -178,7 +178,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph1'] = {
     "抑制碘離子的吸收",
     "抑制甲狀腺素的合成",
     "抑制甲狀腺球蛋白的合成",
-    "抑制T 的去碘化作用"
+    "抑制T₃的去碘化作用"
    ],
    "a": 1,
    "exp": "✅ (B) 硫醯胺類（thioamides）抑制甲狀腺過氧化酶，阻斷碘的有機化與偶合，減少甲狀腺素合成。\n❌ (A) 抑制碘吸收是過氯酸鹽的作用。\n❌ (C) 它們不影響甲狀腺球蛋白的合成。\n❌ (D) 抑制周邊去碘作用是 propylthiouracil 的額外效果，不是主要機轉。\n📚 出處：Katzung, Thyroid & Antithyroid Drugs"
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph1'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為Dopamine D 受體致效劑，可用來治療高泌乳素血症（Hyperprolactinemia）？",
+   "q": "下列何者為Dopamine D₂受體致效劑，可用來治療高泌乳素血症（Hyperprolactinemia）？",
    "o": [
     "Cabergoline",
     "Dobutamine",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列何種α -blockers在產生降壓作用時會引起最明顯的反射性心跳頻率增加？",
+   "q": "下列何種α₁-blockers在產生降壓作用時會引起最明顯的反射性心跳頻率增加？",
    "o": [
     "Terazosin",
     "Prazosin",
@@ -540,10 +540,10 @@ window.APP_EXAM_PAPERS['pha-106-2-ph1'] = {
    "type": "single",
    "q": "Chlorpromazine與D ，D ，α 及5-HT 等4種受體結合的能力，若依由強至弱排序，其正確順序為何？1 2 1 2A",
    "o": [
-    "D2 > D1 > α1 > 5-HT2A",
-    "α = 5-HT1 2A > D2 > D1",
-    "D1 > α1 > 5-HT2A = D2",
-    "D2 = D1 = α1 > 5-HT2A"
+    "D₂ > D₁ > α₁ > 5-HT2A",
+    "α₁ = 5-HT2A > D₂ > D₁",
+    "D₁ > α₁ > 5-HT2A = D₂",
+    "D₂ = D₁ = α₁ > 5-HT2A"
    ],
    "void": true,
    "a": 0,
@@ -712,12 +712,12 @@ window.APP_EXAM_PAPERS['pha-106-2-ph1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下圖中R 與R 為下列何種取代基時，即為metronidazole之結構？1 2",
+   "q": "下圖中R₁與R₂為下列何種取代基時，即為metronidazole之結構？",
    "o": [
-    "R ＝NO ，R ＝CH1 2 2 3",
-    "R ＝CH ，R ＝NH1 3 2 2",
-    "R ＝NH ，R ＝NO1 2 2 2",
-    "R ＝NO ，R ＝NH1 2 2 2"
+    "R₁＝NO₂，R₂＝CH₃",
+    "R₁＝CH₃，R₂＝NH₂",
+    "R₁＝NH₂，R₂＝NO₂",
+    "R₁＝NO₂，R₂＝NH₂"
    ],
    "a": 0,
    "exp": "✅ (A) metronidazole 為 2-甲基-5-硝基咪唑，即硝基與甲基分別在對應位置（R1＝NO₂、R2＝CH₃）。\n❌ (B) 以胺基取代硝基就失去被還原成自由基的抗菌活性。\n❌ (C) 兩個取代基位置顛倒。\n❌ (D) 含兩個氮取代基的組合不是 metronidazole。\n📚 出處：Foye's Principles of Medicinal Chemistry—Antiprotozoal Agents",
@@ -1017,7 +1017,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列何者會影響thyroxine（T ）的去碘作用（deiodination）？",
+   "q": "下列何者會影響thyroxine（T₄）的去碘作用（deiodination）？",
    "o": [
     "acetazolamide",
     "amiodarone",
@@ -1103,7 +1103,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph1'] = {
    "type": "single",
    "q": "下列有關ebastine的敘述，何者錯誤？",
    "o": [
-    "為選擇性H 抗組織胺藥",
+    "為選擇性H₁抗組織胺藥",
     "具piperidine結構",
     "其代謝物為bilastine",
     "其活性代謝物具較長半衰期"

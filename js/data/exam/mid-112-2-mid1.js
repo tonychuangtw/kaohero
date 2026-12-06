@@ -79,7 +79,7 @@ window.APP_EXAM_PAPERS['mid-112-2-mid1'] = {
     "Na+",
     "H+",
     "HCO -",
-    "H2CO3"
+    "H₂CO₃"
    ],
    "a": 1,
    "fig": "img/q/112100_310_11_5.webp"

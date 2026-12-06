@@ -177,7 +177,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent5'] = {
    "o": [
     "舌尖不會觸及上顎門牙之舌側",
     "溝隙空間的大小及形狀會影響“s” 的發音",
-    "溝隙空間斷面（cross-section）的大小約為 10 mm2",
+    "溝隙空間斷面（cross-section）的大小約為 10 mm²",
     "若溝隙太大時，會發成類似口哨音（whistles）"
    ],
    "a": 3,

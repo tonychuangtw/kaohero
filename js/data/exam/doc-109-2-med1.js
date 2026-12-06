@@ -862,8 +862,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
    "q": "居住於平地的居民，登上3000公尺的高山並待了七天，下列何種生理變化最不可能發生？",
    "o": [
     "血比容（hematocrit）增加",
-    "動脈氧分壓（PaO2）下降",
-    "動脈二氧化碳分壓（PaCO2） 增加",
+    "動脈氧分壓（PaO₂）下降",
+    "動脈二氧化碳分壓（PaCO₂） 增加",
     "肺泡通氣量（alveolar ventilation）增加"
    ],
    "a": 2,
@@ -961,7 +961,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
    "o": [
     "thyroxine",
     "insulin-like growth factor-1（IGF-1）",
-    "prostaglandin E2",
+    "prostaglandin E₂",
     "thyroid stimulating hormone（TSH）"
    ],
    "a": 3,
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "下列何種生物能自行合成cobalamin（vitamin B12）？",
+   "q": "下列何種生物能自行合成cobalamin（vitamin B₁₂）？",
    "o": [
     "脊椎動物",
     "昆蟲",
@@ -1226,9 +1226,9 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
    "q": "下列有關葡萄糖氧化的五碳糖磷酸途徑（pentose phosphate pathway）功能之敘述，何者正確？",
    "o": [
     "負責催化每莫耳葡萄糖產生36莫耳ATP",
-    "負責催化每莫耳葡萄糖產生5莫耳CO2",
+    "負責催化每莫耳葡萄糖產生5莫耳CO₂",
     "供應合成核苷酸（nucleotide）所需要之核糖（ribose）的來源",
-    "主要功能是產生NADH及FADH2進入呼吸鏈氧化產生能量"
+    "主要功能是產生NADH及FADH₂進入呼吸鏈氧化產生能量"
    ],
    "a": 2,
    "exp": "✅ (C) 五碳糖磷酸途徑的兩大功能是：產生 NADPH（供脂肪酸合成與抗氧化）與提供核糖-5-磷酸作為核苷酸與核酸合成的原料。\n❌ (A) 產生 36 莫耳 ATP 的是葡萄糖的完全氧化（糖解加克氏循環加氧化磷酸化），不是此途徑。\n❌ (B) 此途徑的氧化階段每莫耳葡萄糖-6-磷酸只釋出 1 莫耳二氧化碳。\n❌ (D) 它產生的是「NADPH」（用於合成與還原反應），不是進入呼吸鏈的 NADH 與 FADH2。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch.14 Glycolysis, Gluconeogenesis, and the Pentose Phosphate Pathway。"
@@ -1363,7 +1363,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
    "n": 97,
    "pt": 1,
    "type": "single",
-   "q": "在phosphatidylinositol 3-kinase（PI-3K）訊息傳遞路徑中，下列何者可經由與PIP3（3,4,5-phosphatidylinositol trisphosphate）的結合而被活化？",
+   "q": "在phosphatidylinositol 3-kinase（PI-3K）訊息傳遞路徑中，下列何者可經由與PIP₃（3,4,5-phosphatidylinositol trisphosphate）的結合而被活化？",
    "o": [
     "cGMP",
     "protein kinase B",

@@ -21,10 +21,10 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "type": "single",
    "q": "下列何種核醫藥物不是用來測量腎絲球過濾率（GFR）？",
    "o": [
-    "131I-iododiatrizate",
-    "51Cr-EDTA",
-    "99mTc-DMSA",
-    "99mTc-DTPA"
+    "¹³¹I-iododiatrizate",
+    "⁵¹Cr-EDTA",
+    "⁹⁹ᵐTc-DMSA",
+    "⁹⁹ᵐTc-DTPA"
    ],
    "a": 2,
    "exp": "✅ (C) ⁹⁹ᵐTc-DMSA 滯留於腎皮質，適合評估皮質缺損及兩腎相對功能，無法用其清除率直接測量 GFR。\n❌ (A) ¹³¹I 標記的 diatrizoate 主要經腎絲球過濾，可由血漿清除率估算 GFR。\n❌ (B) ⁵¹Cr-EDTA 可自由通過腎絲球，是測量 GFR 的示蹤劑。\n❌ (D) ⁹⁹ᵐTc-DTPA 主要經腎絲球過濾，可用於 GFR 測量及動態腎圖。\n📚 出處：腎絲球過濾示蹤劑與腎皮質造影；[¹³¹I-diatrizoate 清除率研究](https://pubmed.ncbi.nlm.nih.gov/4720433/)"
@@ -93,8 +93,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "o": [
     "32P",
     "90Y",
-    "89Sr",
-    "153Sm"
+    "⁸⁹Sr",
+    "¹⁵³Sm"
    ],
    "a": 3
   },
@@ -102,10 +102,10 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是鎝-99m-過鎝酸鹽（99mTc-pertechnetate）核醫造影用途？",
+   "q": "下列何者不是鎝-99m-過鎝酸鹽（⁹⁹ᵐTc-pertechnetate）核醫造影用途？",
    "o": [
     "唾液腺檢查",
-    "梅克爾憩室（Meckel’s diverticulum）檢查",
+    "梅克爾憩室（Meckel's diverticulum）檢查",
     "甲狀腺檢查",
     "肝膽功能檢查"
    ],
@@ -130,12 +130,12 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列何種核反應，常應用在迴旋加速器（cyclotron）生產放射性15O？",
+   "q": "下列何種核反應，常應用在迴旋加速器（cyclotron）生產放射性¹⁵O？",
    "o": [
-    "14N(p, α)",
-    "14N(d, 2n)",
-    "14N(d, α)",
-    "14N(d, n)"
+    "¹⁴N(p, α)",
+    "¹⁴N(d, 2n)",
+    "¹⁴N(d, α)",
+    "¹⁴N(d, n)"
    ],
    "a": 3,
    "exp": "✅ (D) ¹⁴N 加入氘核再放出一個中子，產物質量數為 14＋2－1＝15，原子序為 7＋1＝8，故得 ¹⁵O。\n❌ (A) 加入質子、放出 α 粒子，產物為 ¹¹C。\n❌ (B) 加入氘核、放出兩個中子，產物為 ¹⁴O。\n❌ (C) 加入氘核、放出 α 粒子，產物為 ¹²C。\n📚 出處：迴旋加速器核反應的質量數與電荷守恆"
@@ -144,7 +144,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "以Schilling試驗用於臨床鑑別診斷惡性貧血，病患在接受57Co標幟及未標幟之維生素B12後，須採集下列何種檢體？",
+   "q": "以Schilling試驗用於臨床鑑別診斷惡性貧血，病患在接受⁵⁷Co標幟及未標幟之維生素B₁₂後，須採集下列何種檢體？",
    "o": [
     "紅血球",
     "全血",
@@ -174,10 +174,10 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "type": "single",
    "q": "下列何者主要用於評估帕金森氏病（Parkinson’s disease）？",
    "o": [
-    "99mTc-1,1-ECD",
-    "123I-IMP",
-    "18F-FDG",
-    "18F-FDOPA"
+    "⁹⁹ᵐTc-1,1-ECD",
+    "¹²³I-IMP",
+    "¹⁸F-FDG",
+    "¹⁸F-FDOPA"
    ],
    "a": 3,
    "exp": "✅ (D) ¹⁸F-FDOPA 可在多巴胺神經末梢被脫羧並儲存，紋狀體攝取下降可反映黑質紋狀體路徑功能受損。\n❌ (A) ⁹⁹ᵐTc-ECD 主要反映局部腦血流。\n❌ (B) ¹²³I-IMP 主要用於腦血流灌注造影。\n❌ (C) ¹⁸F-FDG 反映葡萄糖代謝，可輔助巴金森症候群鑑別，但未直接測量突觸前多巴胺功能。\n📚 出處：巴金森病的突觸前多巴胺功能造影"
@@ -201,10 +201,10 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "type": "single",
    "q": "下列關於腦部血流灌注攝影的放射性藥物敘述，何者錯誤？",
    "o": [
-    "在體外，99mTc-ECD穩定性較99mTc-HMPAO差",
-    "99mTc-HMPAO是一種親脂性（lipophilic）藥物，因此容易穿過血腦障壁（blood-brain barrier）",
-    "99mTc-ECD大都經由泌尿系統排出體外",
-    "99mTc-HMPAO在腦部最大攝取值約為4%左右"
+    "在體外，⁹⁹ᵐTc-ECD穩定性較⁹⁹ᵐTc-HMPAO差",
+    "⁹⁹ᵐTc-HMPAO是一種親脂性（lipophilic）藥物，因此容易穿過血腦障壁（blood-brain barrier）",
+    "⁹⁹ᵐTc-ECD大都經由泌尿系統排出體外",
+    "⁹⁹ᵐTc-HMPAO在腦部最大攝取值約為4%左右"
    ],
    "a": 0,
    "exp": "✅ (A) 穩定性的比較顛倒了。標記後的 ⁹⁹ᵐTc-ECD 在體外通常比傳統未加穩定劑的 HMPAO 穩定。\n❌ (B) HMPAO 的親脂性使其能在注射後迅速通過血腦障壁。\n❌ (C) ECD 的放射性主要經尿液排出。\n❌ (D) HMPAO 的腦攝取高峰約占注射量的 3.5～7%，約 4% 落在此範圍。\n📚 出處：腦灌注製劑的安定性與排泄；[Ceretec 仿單第 12.3 節](https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/019829s034lbl.pdf)"
@@ -258,7 +258,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "q": "下列有關逆相高效能液體色層分析法（reverse-phase high performance liquid chromatography）之敘述，何者正確？",
    "o": [
     "管柱充填材料的極性通常大於使用的移動相（mobile phase）",
-    "C8或C18為最常用的分離管柱（column）充填材料",
+    "C₈或C₁₈為最常用的分離管柱（column）充填材料",
     "常用正六烷（n-hexane）等有機溶劑作為移動相",
     "不能使用含水溶液作為移動相"
    ],
@@ -269,7 +269,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "臨床18F-FDG之放射化學純度與放射核種純度測試，多久實行一次？",
+   "q": "臨床¹⁸F-FDG之放射化學純度與放射核種純度測試，多久實行一次？",
    "o": [
     "每天",
     "每週",
@@ -326,10 +326,10 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "type": "single",
    "q": "下列何種腦核醫檢查從給藥到造影，病患等待的時間最長？",
    "o": [
-    "123I-IMP",
-    "99mTc-HMPAO",
-    "18F-FDG",
-    "99mTc-TRODAT-1"
+    "¹²³I-IMP",
+    "⁹⁹ᵐTc-HMPAO",
+    "¹⁸F-FDG",
+    "⁹⁹ᵐTc-TRODAT-1"
    ],
    "a": 3,
    "exp": "✅ (D) ⁹⁹ᵐTc-TRODAT-1 通常等約 3～4 小時，待非特異性背景降低，再觀察紋狀體的轉運體結合。\n❌ (A) ¹²³I-IMP 的常規早期腦灌注影像可於注射後數十分鐘內取得。\n❌ (B) ⁹⁹ᵐTc-HMPAO 很快進入腦部，常規灌注造影毋須等數小時。\n❌ (C) ¹⁸F-FDG 腦造影的攝取期通常約半小時至一小時。\n📚 出處：腦灌注、葡萄糖代謝與多巴胺轉運體造影的取像時機"
@@ -338,7 +338,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "以99mTc-ECD偵測癲癇病灶的典型表現為何？",
+   "q": "以⁹⁹ᵐTc-ECD偵測癲癇病灶的典型表現為何？",
    "o": [
     "癲癇發作時（ictal period）呈高血流",
     "癲癇未發作時（interictal period）呈高血流",
@@ -368,10 +368,10 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "type": "single",
    "q": "下列何種核醫藥物可以用來評估心臟神經系統分布（cardiac innervation）之情形？",
    "o": [
-    "201Tl-TlCl",
-    "99mTc-MIBI",
-    "123I-MIBG",
-    "99mTc-HMPAO"
+    "²⁰¹Tl-TlCl",
+    "⁹⁹ᵐTc-MIBI",
+    "¹²³I-MIBG",
+    "⁹⁹ᵐTc-HMPAO"
    ],
    "a": 2,
    "exp": "✅ (C) ¹²³I-MIBG 是正腎上腺素類似物，可由心臟交感神經末梢攝取並儲存，用於評估交感神經支配。\n❌ (A) ²⁰¹Tl 是鉀類似物，心肌分布主要反映灌注及細胞存活性。\n❌ (B) ⁹⁹ᵐTc-MIBI 聚集於存活心肌細胞的粒線體，主要用於灌注造影。\n❌ (D) ⁹⁹ᵐTc-HMPAO 是腦灌注造影劑，也可用來標記白血球。\n📚 出處：心臟交感神經造影與 MIBG 的神經末梢攝取"
@@ -408,7 +408,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "以3 mCi 201TlCl進行心肌掃描時，停止哺乳最適當的期間為：",
+   "q": "以3 mCi ²⁰¹TlCl進行心肌掃描時，停止哺乳最適當的期間為：",
    "o": [
     "24小時",
     "72小時",
@@ -421,7 +421,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "某位54歲男性病患，血中腫瘤指數CA19-9不正常升高，其18F-FDG PET/CT結果如下圖，最可能的診斷為下列何者？",
+   "q": "某位54歲男性病患，血中腫瘤指數CA19-9不正常升高，其¹⁸F-FDG PET/CT結果如下圖，最可能的診斷為下列何者？",
    "o": [
     "大腸癌",
     "肝癌",
@@ -436,7 +436,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "三相式（three-phase）99mTc-MDP骨骼造影不包括：",
+   "q": "三相式（three-phase）⁹⁹ᵐTc-MDP骨骼造影不包括：",
    "o": [
     "blood flow phase",
     "blood pool phase",
@@ -464,7 +464,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "一般臨床上為腫瘤病患進行18F-FDG PET腫瘤掃描，通常在18F-FDG注射後多久進行造影？",
+   "q": "一般臨床上為腫瘤病患進行¹⁸F-FDG PET腫瘤掃描，通常在¹⁸F-FDG注射後多久進行造影？",
    "o": [
     "10分鐘",
     "60分鐘",
@@ -520,7 +520,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "有關99mTc-sestamibi 的臨床應用，最不可能為下列何者？",
+   "q": "有關⁹⁹ᵐTc-sestamibi 的臨床應用，最不可能為下列何者？",
    "o": [
     "心肌血流灌注",
     "乳癌偵測",
@@ -548,7 +548,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "應用99mTc-DTPA造影診斷腎血管高血壓（renovascular hypertension）時，常合併何種藥物作測試？",
+   "q": "應用⁹⁹ᵐTc-DTPA造影診斷腎血管高血壓（renovascular hypertension）時，常合併何種藥物作測試？",
    "o": [
     "靜脈注射dipyridamole",
     "靜脈注射furosemide",
@@ -564,10 +564,10 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "type": "single",
    "q": "下圖可能是使用下列何者放射製劑進行造影？",
    "o": [
-    "99mTc-sulfur colloid肝臟攝影",
-    "99m Tc-MAA肺臟攝影",
-    "99m Tc-DTPA膀胱攝影",
-    "99m Tc-DMSA腎臟攝影"
+    "⁹⁹ᵐTc-sulfur colloid肝臟攝影",
+    "⁹⁹ᵐ Tc-MAA肺臟攝影",
+    "⁹⁹ᵐ Tc-DTPA膀胱攝影",
+    "⁹⁹ᵐ Tc-DMSA腎臟攝影"
    ],
    "a": 3,
    "fig": "img/q/104090_309_66_40.webp",
@@ -608,10 +608,10 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "type": "single",
    "q": "副甲狀腺造影可以由雙同位素進行減除（subtraction），藉由扣除甲狀腺影像得到異常副甲狀腺腺瘤或增生影像。下列那一組同位素藥物不適合作為副甲狀腺影像用途？",
    "o": [
-    "123I-NaI，131 I-NaI",
-    "123I-NaI，201Tl-TlCl",
-    "99mTc-NaTcO4，201Tl-TlCl",
-    "123I-NaI，99mTc-sestamibi"
+    "¹²³I-NaI，¹³¹I-NaI",
+    "¹²³I-NaI，²⁰¹Tl-TlCl",
+    "⁹⁹ᵐTc-NaTcO₄，²⁰¹Tl-TlCl",
+    "¹²³I-NaI，⁹⁹ᵐTc-sestamibi"
    ],
    "a": 0,
    "exp": "✅ (A) ¹²³I 與 ¹³¹I 碘化鈉都主要描繪甲狀腺。兩圖相減缺少能顯示異常副甲狀腺的示蹤訊號。\n❌ (B) ¹²³I 描繪甲狀腺，²⁰¹Tl 可被副甲狀腺病灶攝取，可作減除。\n❌ (C) 過鎝酸鹽提供甲狀腺輪廓，可由鉈影像中扣除。\n❌ (D) Sestamibi 可被甲狀腺及異常副甲狀腺攝取，扣除 ¹²³I 甲狀腺影像有助定位病灶。\n📚 出處：副甲狀腺雙示蹤劑減除造影原理"
@@ -636,10 +636,10 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "type": "single",
    "q": "合併肺灌注（perfusion scintigraphy）與肺通氣（ventilation scintigraphy）掃描，掃描的施行次序何者正確？",
    "o": [
-    "先進行133Xe肺通氣掃描，再進行肺灌注掃描",
-    "先進行99mTc-DTPA氣霧化（aerosol particles）肺通氣掃描，再進行133Xe肺通氣掃描，最後進行肺灌注掃描",
-    "先進行肺灌注掃描，再進行99mTc-DTPA氣霧化（aerosol particles）肺通氣掃描肺",
-    "先進行133Xe肺通氣掃描，接著進行肺灌注掃描為正常，最後進行99mTc-DTPA氣霧化（aerosol particles）肺通氣掃描"
+    "先進行¹³³Xe肺通氣掃描，再進行肺灌注掃描",
+    "先進行⁹⁹ᵐTc-DTPA氣霧化（aerosol particles）肺通氣掃描，再進行¹³³Xe肺通氣掃描，最後進行肺灌注掃描",
+    "先進行肺灌注掃描，再進行⁹⁹ᵐTc-DTPA氣霧化（aerosol particles）肺通氣掃描肺",
+    "先進行¹³³Xe肺通氣掃描，接著進行肺灌注掃描為正常，最後進行⁹⁹ᵐTc-DTPA氣霧化（aerosol particles）肺通氣掃描"
    ],
    "a": 0,
    "exp": "✅ (A) 先完成 ¹³³Xe 換氣與洗出取像，再注射 ⁹⁹ᵐTc-MAA 做灌注掃描，可避免殘留的灌注計數干擾低能量的氙影像。\n❌ (B) 先吸入鎝氣霧會留下放射活性，且常規檢查不需連做兩種換氣掃描。\n❌ (C) 灌注後再給同為 ⁹⁹ᵐTc 的氣霧，換氣影像會疊加既有灌注訊號。\n❌ (D) 已取得氙換氣及正常灌注影像，再做鎝氣霧換氣掃描沒有常規必要。\n📚 出處：肺換氣／灌注掃描的示蹤劑選擇與取像順序"
@@ -650,10 +650,10 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "type": "single",
    "q": "兒科病患神經母細胞瘤（neuroblastoma），可以應用下列何種放射製劑來偵測病灶？",
    "o": [
-    "131I-MIBG",
-    "99mTc-HMPAO",
-    "99mTc-ECD",
-    "99mTc-TRODAT-1"
+    "¹³¹I-MIBG",
+    "⁹⁹ᵐTc-HMPAO",
+    "⁹⁹ᵐTc-ECD",
+    "⁹⁹ᵐTc-TRODAT-1"
    ],
    "a": 0,
    "exp": "✅ (A) 神經母細胞瘤常保有正腎上腺素轉運機制，可攝取 MIBG。¹³¹I-MIBG 可顯示病灶，診斷造影亦常使用 ¹²³I-MIBG。\n❌ (B) ⁹⁹ᵐTc-HMPAO 主要用於腦灌注或白血球標記。\n❌ (C) ⁹⁹ᵐTc-ECD 反映腦灌注，無法利用此腫瘤的兒茶酚胺攝取特性。\n❌ (D) ⁹⁹ᵐTc-TRODAT-1 用於紋狀體多巴胺轉運體造影。\n📚 出處：神經母細胞瘤的 MIBG 攝取機制與造影"
@@ -747,10 +747,10 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "type": "single",
    "q": "下列何者為肺臟換氣檢查（ventilation scan）中，常用核醫藥物？",
    "o": [
-    "99mTc-HMPAO",
-    "99mTc-MAA",
-    "133Xe",
-    "111In"
+    "⁹⁹ᵐTc-HMPAO",
+    "⁹⁹ᵐTc-MAA",
+    "¹³³Xe",
+    "¹¹¹In"
    ],
    "a": 2,
    "exp": "✅ (C) ¹³³Xe 是可吸入的放射性惰性氣體，可觀察各肺區的進氣、平衡及洗出，評估局部換氣。\n❌ (A) ⁹⁹ᵐTc-HMPAO 常用於腦灌注或白血球標記。\n❌ (B) ⁹⁹ᵐTc-MAA 經靜脈注射後反映肺血流灌注。\n❌ (D) ¹¹¹In 常用來標記細胞或配體，本身不是常用的吸入性換氣示蹤劑。\n📚 出處：肺換氣示蹤劑與肺灌注示蹤劑的給藥途徑"
@@ -786,7 +786,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "施靈氏（Schilling）試驗中，病人服用57Co-B12後，為評估維他命B12吸收是否正常，需要取何種樣品以測量放射活性？",
+   "q": "施靈氏（Schilling）試驗中，病人服用⁵⁷Co-B₁₂後，為評估維他命B₁₂吸收是否正常，需要取何種樣品以測量放射活性？",
    "o": [
     "唾液",
     "血液",
@@ -827,7 +827,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "放射性碘治療中的病患，採血以放射免疫分析法測量T3時，下列敘述何者正確？",
+   "q": "放射性碘治療中的病患，採血以放射免疫分析法測量T₃時，下列敘述何者正確？",
    "o": [
     "測量值偏低",
     "測量值偏高",
@@ -869,7 +869,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列那一元素的化學性質與89Sr最相似？",
+   "q": "下列那一元素的化學性質與⁸⁹Sr最相似？",
    "o": [
     "Gd",
     "Ca",
@@ -911,7 +911,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "目前核醫應用131I治療臨床上良性疾病，以下列何者為主？",
+   "q": "目前核醫應用¹³¹I治療臨床上良性疾病，以下列何者為主？",
    "o": [
     "關節炎",
     "真性紅血球增多症",
@@ -925,7 +925,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "67Ga靜態造影使用128×128 byte mode收集能峰為93、185與300 keV的影像，試問所需的記憶體空間為多少kB？",
+   "q": "⁶⁷Ga靜態造影使用128×128 byte mode收集能峰為93、185與300 keV的影像，試問所需的記憶體空間為多少kB？",
    "o": [
     "16",
     "32",
@@ -968,7 +968,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "有一個20 kBq的133Ba裸態點射源，133Ba的空氣克馬率常數為0.0704 µGy m2 MBq-1 h-1，試計算離此點射源10公分的位置滯留10分鐘之空氣克馬為多少 µGy？",
+   "q": "有一個20 kBq的¹³³Ba裸態點射源，¹³³Ba的空氣克馬率常數為0.0704 µGy m² MBq⁻¹ h⁻¹，試計算離此點射源10公分的位置滯留10分鐘之空氣克馬為多少 µGy？",
    "o": [
     "0.02346",
     "0.2346",
@@ -982,7 +982,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "已知NaI(Tl)（密度為3.67 g cm-3）對500 keV的光子其質量衰減係數為0.09 cm2 g-1，試問垂直入射500 keV的光子在2 cm厚NaI(Tl)晶體中發生相互作用的百分率為多少？",
+   "q": "已知NaI(Tl)（密度為3.67 g cm⁻³）對500 keV的光子其質量衰減係數為0.09 cm² g⁻¹，試問垂直入射500 keV的光子在2 cm厚NaI(Tl)晶體中發生相互作用的百分率為多少？",
    "o": [
     "48.3",
     "49.3",
@@ -1080,7 +1080,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "有一放射樣本測量計數為108時，則百分比標準差（%σ）為多少？",
+   "q": "有一放射樣本測量計數為10⁸時，則百分比標準差（%σ）為多少？",
    "o": [
     "0.01%",
     "0.1%",
@@ -1096,10 +1096,10 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "type": "single",
    "q": "下列何者最適合作為核醫劑量校正器（dose calibrator）準確度（accuracy）的校正射源？",
    "o": [
-    "51Cr",
-    "57Co",
-    "192Ir",
-    "226Ra"
+    "⁵¹Cr",
+    "⁵⁷Co",
+    "¹⁹²Ir",
+    "²²⁶Ra"
    ],
    "a": 1,
    "exp": "✅ (B) ⁵⁷Co 半衰期約 272 天，主要光峰約 122 keV，可製成已知活度、具計量追溯性的標準源，用於劑量校正器準確度測試。\n❌ (A) ⁵¹Cr 半衰期約 28 天，且加馬光子放出率低，較不適合作長期常規標準源。\n❌ (C) ¹⁹²Ir 半衰期約 74 天，常見於近接治療，並非本題最合適的常規參考源。\n❌ (D) ²²⁶Ra 雖長壽，但衰變鏈及氡子體使射源管理較複雜。\n📚 出處：活度計準確度測試與可追溯長半衰期標準源"

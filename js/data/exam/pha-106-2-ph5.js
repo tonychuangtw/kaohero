@@ -259,7 +259,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph5'] = {
    "type": "single",
    "q": "有關藥品引發氣喘之敘述，下列何者正確？",
    "o": [
-    "β-blockers在氣喘病人中引發氣喘的比例很高，不論non-selective或β -selective blockers均為氣喘病人之絕對禁忌症",
+    "β-blockers在氣喘病人中引發氣喘的比例很高，不論non-selective或β₁-selective blockers均為氣喘病人之絕對禁忌症",
     "氣喘病人有aspirin過敏的比例在30%以下，所以NIH建議只有確知aspirin過敏史的氣喘病人須避免使用此類藥品",
     "β-blocker眼藥水不會引起氣喘病人的發作",
     "COX-2 selective NSAIDs不可使用在aspirin過敏的氣喘病人"
@@ -413,8 +413,8 @@ window.APP_EXAM_PAPERS['pha-106-2-ph5'] = {
    "type": "single",
    "q": "有關化療藥品造成的噁心與嘔吐及其預防藥品，下列敘述何者錯誤？",
    "o": [
-    "對於高致吐性化療藥品建議的預防性用藥為一種5-HT receptor antagonist加上dexamethasone及aprepitant或fosaprepitant",
-    "palonosetron是半衰期最長的5-HT3 receptor antagonist",
+    "對於高致吐性化療藥品建議的預防性用藥為一種5-HT₃ receptor antagonist加上dexamethasone及aprepitant或fosaprepitant",
+    "palonosetron是半衰期最長的5-HT₃ receptor antagonist",
     "與aprepitant併用時，口服dexamethasone應減少一半的劑量，因aprepitant會抑制CYP3A4的活性",
     "對於焦慮及預期性的噁心與嘔吐，會預防性使用作用快的midazolam"
    ],
@@ -429,7 +429,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph5'] = {
    "o": [
     "醫師開立spironolactone 50 mg PO bid，其為治療此類病人腹水之首選利尿劑",
     "醫師開立furosemide 20 mg PO bid，為維持病人電解質平衡",
-    "醫師開立metoprolol 25 mg PO bid，此β -receptor blocker是預防EV bleeding的首選",
+    "醫師開立metoprolol 25 mg PO bid，此β₁-receptor blocker是預防EV bleeding的首選",
     "除了藥物治療外，病人應同時限制水分與鹽的攝取"
    ],
    "a": 2,
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph5'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "下列何者符合代謝性鹼中毒的表現？①pH＜7.35 ②pH＞7.45 ③ 上升 ④HCO3-上升 ⑤ 下降⑥HCO3-下降",
+   "q": "下列何者符合代謝性鹼中毒的表現？①pH＜7.35 ②pH＞7.45 ③ 上升 ④HCO₃⁻上升 ⑤ 下降⑥HCO₃⁻下降",
    "o": [
     "②③④",
     "②③⑥",
@@ -636,7 +636,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph5'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "林女士29歲，經醫師評估後擬處方Li CO 治療，用藥前宜先進行評估，下列何者較無急需？2 3",
+   "q": "林女士29歲，經醫師評估後擬處方Li₂CO₃治療，用藥前宜先進行評估，下列何者較無急需？",
    "o": [
     "肝功能",
     "腎功能",
@@ -947,12 +947,12 @@ window.APP_EXAM_PAPERS['pha-106-2-ph5'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "吳小姐46歲，罹患乳癌第二期，手術切除局部乳房，術後第一次化學治療（C/T）後第7天回診。病人體溫38.6℃、WBC 900 cells/mm3、segs 20%、bands 10%、lymphocyte 15%；吳小姐並沒有任何低血壓及其他感染症狀。依序回答下列三題。病人現在的絕對嗜中性球數（absolute neutrophil count）為多少？",
+   "q": "吳小姐46歲，罹患乳癌第二期，手術切除局部乳房，術後第一次化學治療（C/T）後第7天回診。病人體溫38.6℃、WBC 900 cells/mm³、segs 20%、bands 10%、lymphocyte 15%；吳小姐並沒有任何低血壓及其他感染症狀。依序回答下列三題。病人現在的絕對嗜中性球數（absolute neutrophil count）為多少？",
    "o": [
-    "180 cells/mm3",
-    "90 cells/mm3",
-    "270 cells/mm3",
-    "405 cells/mm3"
+    "180 cells/mm³",
+    "90 cells/mm³",
+    "270 cells/mm³",
+    "405 cells/mm³"
    ],
    "a": 2,
    "exp": "✅ (C) ANC＝WBC×(分葉核＋桿狀核)%＝900×(20%＋10%)＝900×0.30＝270 cells/mm³。\n❌ (A) 180 為只算分葉核的結果。\n❌ (B) 90 為只算桿狀核的結果。\n❌ (D) 405 誤把淋巴球也算入。\n📚 出處：Applied Therapeutics—Febrile Neutropenia"
@@ -1101,7 +1101,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "病人接受CHOP的處方治療，如下：CHOP RegimenPre-medicationDexamethasone 10 mg IV infusion 5 min, 15 min before C/TMetoclopramide 10 mg IV over 15 min, 30 min before C/T, then 10 mg IV q6h × 1 dayGranisetron 2 mg PO, 60 min before C/TChemotherapyCyclophosphamide 750 mg/m2 IV slowly push 3-5 min on day 1; thenDoxorubicin 40 mg/m2 IV slowly push 3-5 min on day 1; thenVincristine 1.4 mg/m2 IV slowly push on day 1 (max. 2 mg ); thenPrednisolone 40 mg/m2/day PO bid × 5 daysAllopurinol 100 mg PO tid x 5 days started on day before chemotherapyCumulative dose of doxorubicin after this chemotherapy: 64 mg/m2依序回答下列三題。CHOP處方中何者血管外滲（extravasation）會造成嚴重傷害？",
+   "q": "病人接受CHOP的處方治療，如下：CHOP RegimenPre-medicationDexamethasone 10 mg IV infusion 5 min, 15 min before C/TMetoclopramide 10 mg IV over 15 min, 30 min before C/T, then 10 mg IV q6h × 1 dayGranisetron 2 mg PO, 60 min before C/TChemotherapyCyclophosphamide 750 mg/m² IV slowly push 3-5 min on day 1; thenDoxorubicin 40 mg/m² IV slowly push 3-5 min on day 1; thenVincristine 1.4 mg/m² IV slowly push on day 1 (max. 2 mg ); thenPrednisolone 40 mg/m²/day PO bid × 5 daysAllopurinol 100 mg PO tid x 5 days started on day before chemotherapyCumulative dose of doxorubicin after this chemotherapy: 64 mg/m² 依序回答下列三題。CHOP處方中何者血管外滲（extravasation）會造成嚴重傷害？",
    "o": [
     "cyclophosphamide",
     "dexamethasone",

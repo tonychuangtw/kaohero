@@ -77,7 +77,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "type": "single",
    "q": "7天大男嬰，發現有呼吸窘迫、發紺及心雜音。呼吸次數每分鐘60次合併厲害胸凹（Subcostal retraction）現 象，肝臟下緣位於右肋骨下4公分，右手血壓為90/50 mmHg，左手及下肢血壓約為60/45 mmHg。下列敘述何 者錯誤？",
    "o": [
-    "需要給與前列腺素（Prostaglandin E1）",
+    "需要給與前列腺素（Prostaglandin E₁）",
     "常合併胸腺發育不良（Thymic hypoplasia）",
     "常合併臉部異常及顎裂（Cleft palate）",
     "常合併血中鈣離子偏高（Hypercalcemia）"
@@ -299,12 +299,12 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是典型嚴重氣喘患童之肺功能測量儀（spirometry）測量結果？（FVC：forced vital capacity全力吐 氣量；FEV1：forced expiratory volume at one second一秒全力吐氣量。）",
+   "q": "下列何者不是典型嚴重氣喘患童之肺功能測量儀（spirometry）測量結果？（FVC：forced vital capacity全力吐 氣量；FEV₁：forced expiratory volume at one second一秒全力吐氣量。）",
    "o": [
-    "FEV1/ FVC比值＜0.80",
-    "支氣管擴張反應FEV1改善值≧12%",
-    "運動激發試驗FEV1值下降≧15%",
-    "每天晨間和晚間FEV1變異度≦20%"
+    "FEV₁/ FVC比值＜0.80",
+    "支氣管擴張反應FEV₁改善值≧12%",
+    "運動激發試驗FEV₁值下降≧15%",
+    "每天晨間和晚間FEV₁變異度≦20%"
    ],
    "a": 3,
    "exp": "✅ (D) 氣喘的特徵是「肺功能變異度大」：早晚 FEV1（或尖峰呼氣流速）的變異度應「大於」20% 才符合，≦20% 反而不像氣喘。\n❌ (A) FEV1／FVC 比值下降（兒童一般以＜0.85～0.90、成人＜0.75～0.80 為界）代表阻塞性通氣障礙，符合。\n❌ (B) 吸入支氣管擴張劑後 FEV1 改善 ≧12%（兒童）代表可逆性阻塞，是氣喘的核心診斷依據。\n❌ (C) 運動激發後 FEV1 下降 ≧15%，是運動誘發性支氣管收縮的診斷標準。\n📚 出處：Global Initiative for Asthma（GINA）Report；Nelson Textbook of Pediatrics, 21st ed., Ch. Childhood Asthma。"

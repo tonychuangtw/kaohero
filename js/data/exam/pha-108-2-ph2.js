@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph2'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "已知氫的原子量為1.008，碳的原子量為12.011，溴的原子量79.904。在CH3Br的低解析質譜中，下列何者最可能為其分子離子的實驗值？",
+   "q": "已知氫的原子量為1.008，碳的原子量為12.011，溴的原子量79.904。在CH₃Br的低解析質譜中，下列何者最可能為其分子離子的實驗值？",
    "o": [
     "95.2",
     "94.9",
@@ -346,7 +346,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph2'] = {
    "type": "single",
    "q": "下列核種中，何者的spin quantum number不是1/2？",
    "o": [
-    "1H",
+    "¹H",
     "13C",
     "2H",
     "19F"
@@ -358,7 +358,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "在某化合物的EI-質譜圖中，可觀測到明顯的M+與[M+2]+離子訊號。若M+為分子離子，則下列何種元素的同位素最不可能是[M+2]+離子訊號的主要來源？",
+   "q": "在某化合物的EI-質譜圖中，可觀測到明顯的M⁺與[M+2]⁺離子訊號。若M⁺為分子離子，則下列何種元素的同位素最不可能是[M+2]⁺離子訊號的主要來源？",
    "o": [
     "S",
     "Cl",
@@ -374,10 +374,10 @@ window.APP_EXAM_PAPERS['pha-108-2-ph2'] = {
    "type": "single",
    "q": "在氫－核磁共振光譜中，下列化合物之甲基何者的化學位移最小？",
    "o": [
-    "CH3I",
-    "CH3Br",
-    "CH3Cl",
-    "CH3F"
+    "CH₃I",
+    "CH₃Br",
+    "CH₃Cl",
+    "CH₃F"
    ],
    "a": 0,
    "exp": "✅ (A) 鹵素的電負度愈小，對甲基氫的去屏蔽效應愈弱、化學位移愈小；碘的電負度最低，故 CH₃I 的甲基訊號位移最小（約 2.2 ppm）。\n❌ (B) CH₃Br 約 2.7 ppm。\n❌ (C) CH₃Cl 約 3.0 ppm。\n❌ (D) CH₃F 約 4.3 ppm，位移最大。\n📚 出處：儀器分析，化學位移與電負度"
@@ -405,7 +405,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph2'] = {
     "A＝εbc",
     "ε值會隨著藥物濃度不同而改變",
     "在一定溫度、波長、溶媒及溶質下，ε值為一常數，可應用於藥物之鑑別試驗",
-    "ε單位為 liter · mole-1 ·cm-1"
+    "ε單位為 liter · mole⁻¹ ·cm⁻¹"
    ],
    "a": 1,
    "exp": "✅ (B) 本題選錯誤者。莫耳吸光係數是物質在特定波長、溶劑與溫度下的「常數」，不隨濃度改變（濃度過高時偏離只是 Beer 定律的限制）。\n❌ (A) A＝εbc 是 Beer-Lambert 定律的標準式。\n❌ (C) 在固定條件下 ε 為定值，可作為鑑別依據。\n❌ (D) 其單位為 L·mol⁻¹·cm⁻¹。\n📚 出處：儀器分析，Beer-Lambert 定律"
@@ -456,12 +456,12 @@ window.APP_EXAM_PAPERS['pha-108-2-ph2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "層析圖相鄰二波峰之滯留時間分別為t1及t2，波峰底部寬分別為W1及W2，則此二波峰之分離解析度（resolution, Rs），以下列何式表示最恰當？",
+   "q": "層析圖相鄰二波峰之滯留時間分別為t₁及t₂，波峰底部寬分別為W₁及W₂，則此二波峰之分離解析度（resolution, Rs），以下列何式表示最恰當？",
    "o": [
-    "Rs = 2(t2-t1)/(W2-W1)",
-    "Rs = 2(t2-t1)/(W2+W1)",
-    "Rs = 2(t2+t1)/(W2+W1)",
-    "Rs = (t2+t1)/2(W2-W1)"
+    "Rs = 2(t₂-t₁)/(W₂-W₁)",
+    "Rs = 2(t₂-t₁)/(W₂+W₁)",
+    "Rs = 2(t₂+t₁)/(W₂+W₁)",
+    "Rs = (t₂+t₁)/2(W₂-W₁)"
    ],
    "a": 1,
    "exp": "✅ (B) 解析度 Rs＝2(t₂−t₁)／(W₁＋W₂)，即兩峰滯留時間差的兩倍除以兩峰基底寬度之和。\n❌ (A) 分母應為寬度之「和」而非差。\n❌ (C) 分子應為滯留時間之差。\n❌ (D) 整個式子的結構皆不符定義。\n📚 出處：USP <621>；儀器分析層析參數"
@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列三種化合物a:CH3CH2CH2CH3；b:CH3CH2CH2CHO；c:CH3CH2CH2COOH以矽膠管柱（silica gelcolumn）配合適當溶媒進行分離，其滯留時間（tR）值關係為何？",
+   "q": "下列三種化合物a:CH₃CH₂CH₂CH₃；b:CH₃CH₂CH₂CHO；c:CH₃CH₂CH₂COOH以矽膠管柱（silica gelcolumn）配合適當溶媒進行分離，其滯留時間（tR）值關係為何？",
    "o": [
     "a＞b＞c",
     "b＞a＞c",
@@ -486,10 +486,10 @@ window.APP_EXAM_PAPERS['pha-108-2-ph2'] = {
    "type": "single",
    "q": "下列何者最適合加入tetra-n-butylammonium hydroxide於動相中，以C18管柱進行層析分析？",
    "o": [
-    "CH3CH2CH2CH2NH2",
-    "CH3CH2CH2COOH",
-    "CH3CH2CH2CH2OH",
-    "C6H5Cl"
+    "CH₃CH₂CH₂CH₂NH₂",
+    "CH₃CH₂CH₂COOH",
+    "CH₃CH₂CH₂CH₂OH",
+    "C₆H₅Cl"
    ],
    "a": 1,
    "exp": "✅ (B) 四丁基銨是「陽離子型」離子對試劑，適合與帶負電的酸性化合物（羧酸）配對，增加其在 C18 管柱的滯留。\n❌ (A) 丁胺為鹼性化合物，應搭配陰離子型離子對試劑。\n❌ (C) 丁醇為中性，不需離子對試劑。\n❌ (D) 氯苯為中性疏水物質，本身即在 C18 上滯留良好。\n📚 出處：儀器分析，離子對層析"
@@ -498,7 +498,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph2'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "以毛細管電泳接紫外光偵測器分析抗氧化劑metabisulphite（S2O52- ）時，下列何組背景電解質最適合？",
+   "q": "以毛細管電泳接紫外光偵測器分析抗氧化劑metabisulphite（S₂O₅²⁻）時，下列何組背景電解質最適合？",
    "o": [
     "50 mM sodium phosphate, 50 mM sodium borate（pH 8.0）",
     "50 mM Tris, 50 mM sodium dodecyl sulfate（pH 8.0）",
@@ -736,7 +736,7 @@ window.APP_EXAM_PAPERS['pha-108-2-ph2'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "人參成分ginsenoside Rg1之aglycone為：",
+   "q": "人參成分ginsenoside Rg₁之aglycone為：",
    "o": [
     "α-amyrin",
     "β-amyrin",

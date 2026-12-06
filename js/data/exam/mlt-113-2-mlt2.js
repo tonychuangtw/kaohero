@@ -52,7 +52,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt2'] = {
     "2,3-diphosphoglycerate（2,3-DPG）越多，曲線會左移",
     "Hb F越多，曲線會左移",
     "曲線右移，則氧氣與Hb之結合力下降",
-    "紅血球中的CO2濃度會影響曲線的位置"
+    "紅血球中的CO₂濃度會影響曲線的位置"
    ],
    "a": 0,
    "exp": "✅ (A) 2,3-DPG 增加會與去氧血紅素結合、穩定 T state，使曲線右移（親和力下降），故「左移」敘述錯誤。\n❌ (B) Hb F 對 2,3-DPG 結合力較弱，曲線較 Hb A 左移，敘述正確。\n❌ (C) 曲線右移代表 P50 上升，氧與 Hb 結合力下降，敘述正確。\n❌ (D) CO2 增加（Bohr 效應）會使曲線右移，故紅血球中 CO2 濃度會影響曲線位置，敘述正確。\n📚 出處：Rodak's Hematology 氧解離曲線章節；2,3-DPG、Bohr 效應與 P50 概念。"
@@ -160,7 +160,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt2'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "Vitamin B12缺乏患者，血清中homocysteine 與 methylmalonic acid濃度的變化，最可能為下列何者？",
+   "q": "Vitamin B₁₂缺乏患者，血清中homocysteine 與 methylmalonic acid濃度的變化，最可能為下列何者？",
    "o": [
     "Homocysteine 濃度上升，methylmalonic acid濃度下降",
     "Homocysteine 濃度下降，methylmalonic acid濃度上升",
@@ -543,7 +543,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt2'] = {
    "type": "single",
    "q": "有關hairy cell leukemia（HCL）之敘述，下列何者錯誤？",
    "o": [
-    "診斷時，周邊血液中淋巴球數目大都高於30×109/L",
+    "診斷時，周邊血液中淋巴球數目大都高於30×10⁹/L",
     "通常腫瘤細胞表面的CD11c與CD103是陽性的",
     "典型的HCL有 BRAF基因突變",
     "是一種B lineage白血病"
@@ -997,10 +997,10 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt2'] = {
    "type": "single",
    "q": "病人Rh血型系統鑑定的結果為D(+), C(+), c(-), E(-), e(+)，則最有可能的表現型為何？",
    "o": [
-    "R0R1",
-    "R1R2",
-    "R1R1",
-    "R2r"
+    "R₀R₁",
+    "R₁R₂",
+    "R₁R₁",
+    "R₂r"
    ],
    "a": 2,
    "exp": "✅ (C) 病人 D(+)、C(+)、c(-)、E(-)、e(+)，表示帶有 D、C、e 抗原，最符合的基因型為 R1R1（DCe/DCe），因兩個單倍型皆帶 D、C、e 而不帶 c、E。\n❌ (A) R0R1（Dce/DCe）應表現 c(+) 且 C(+)，與結果 c(-) 不符。\n❌ (B) R1R2（DCe/DcE）應表現 c(+) 與 E(+)，不符。\n❌ (D) R2r（DcE/dce）應有 c(+) 與 E(+)，不符。\n📚 出處：血庫學 Rh 血型；Rh 單倍型（haplotype）R1=DCe、R0=Dce 等對應抗原表現。"
@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt2'] = {
    "o": [
     "Anti-V",
     "Anti-C",
-    "Anti-P1",
+    "Anti-P₁",
     "Anti- Fya"
    ],
    "a": 3,
@@ -1054,10 +1054,10 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt2'] = {
    "type": "single",
    "q": "小兒科醫師為病人輸注六單位隨機捐血者血小板濃厚液，在計算CCI（corrected count increment）時，估算血小板輸注的數目大約為：",
    "o": [
-    "1.5×108",
-    "3.0×109",
-    "3.0×1010",
-    "1.5×1011"
+    "1.5×10⁸",
+    "3.0×10⁹",
+    "3.0×10¹⁰",
+    "1.5×10¹¹"
    ],
    "a": 3,
    "exp": "✅ (D) 每單位隨機捐血者血小板濃厚液約含 2.5×10^10 個血小板，六單位約為 6×2.5×10^10=1.5×10^11，故選 D 為最接近的估算值。\n❌ (A) 1.5×10^8 遠低於實際劑量，非六單位之血小闆數。\n❌ (B) 3.0×10^9 數量級過低，約等於不到一單位。\n❌ (C) 3.0×10^10 約為一至二單位血小板，非六單位。\n📚 出處：血庫學血小板輸注劑量；每單位 RDP 約含 ≥2.5×10^10 血小板（AABB Technical Manual）。"

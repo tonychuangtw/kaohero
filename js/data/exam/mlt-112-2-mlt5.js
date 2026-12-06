@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt5'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列何種試劑的主要成分含有I2和KI，可用於測定糞便中的澱粉？",
+   "q": "下列何種試劑的主要成分含有I₂和KI，可用於測定糞便中的澱粉？",
    "o": [
     "Benedict’s reagent",
     "Lugol’s iodine solution",
@@ -597,9 +597,9 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt5'] = {
    "type": "single",
    "q": "下列何者會導致一個或多個鹼基對的刪除或插入（deletion and insertion）？",
    "o": [
-    "活性自由基（reactive radicals）如O -、H O 、OH•2 2 2",
+    "活性自由基（reactive radicals）如O₂⁻、H₂O₂、OH•",
     "DNA嵌入劑（intecalating agents）如乙錠（ethidium）",
-    "誘變劑（mutagens）如N-methyl-N1-nitro-N-nitrosoguanidine",
+    "誘變劑（mutagens）如N-methyl-N¹-nitro-N-nitrosoguanidine",
     "誘變鹼基類似物（base analogs）如5-bromouracil"
    ],
    "a": 1,

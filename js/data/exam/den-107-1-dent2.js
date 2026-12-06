@@ -582,7 +582,7 @@ window.APP_EXAM_PAPERS['den-107-1-dent2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "使用800 mW/cm2的光固化機照光，需照光多少時間可得16 J/cm2照射能量？",
+   "q": "使用800 mW/cm²的光固化機照光，需照光多少時間可得16 J/cm²照射能量？",
    "o": [
     "10秒",
     "20秒",
@@ -657,7 +657,7 @@ window.APP_EXAM_PAPERS['den-107-1-dent2'] = {
     "高熔點陶瓷是指燒結溫度高於1300℃",
     "陶瓷義齒（denture teeth）一般屬於低熔點",
     "超低熔點陶瓷主要應用在低熔點（如Type II）金合金",
-    "超低熔點陶瓷主成分中氧化鋁（Al2O3）較少"
+    "超低熔點陶瓷主成分中氧化鋁（Al₂O₃）較少"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤在此。陶瓷義齒牙需要高強度與耐磨性，屬於「高熔點」陶瓷，不是低熔點。\n❌ (A) 正確。高熔點陶瓷的燒結溫度在 1300℃ 以上。\n❌ (C) 正確。超低熔點陶瓷是為了配合低熔點的合金（如鈦或第二型金合金）而開發。\n❌ (D) 正確。超低熔點陶瓷的氧化鋁含量較少，玻璃相比例高而軟化溫度低。\n📚 出處：Anusavice, Phillips' Science of Dental Materials，牙科陶瓷章節"
@@ -876,7 +876,7 @@ window.APP_EXAM_PAPERS['den-107-1-dent2'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "CD4+ T lymphocyte會釋放下列何種cytokine來促進B細胞的增殖與分化？",
+   "q": "CD4⁺ T lymphocyte會釋放下列何種cytokine來促進B細胞的增殖與分化？",
    "o": [
     "IL-1 and IL-2",
     "TNF-α and IL-1",

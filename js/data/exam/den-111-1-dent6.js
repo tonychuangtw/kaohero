@@ -706,7 +706,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent6'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "有一血友病患者，其白血球計數為3000/mm3，其中分葉嗜中性球（segment neutrophils）占20%，帶狀嗜中性球（band neutrophils）占5%，嗜鹼性球（basophils）占2%，嗜酸性球（eosinophils）占3%，淋巴球（lymphocytes）占65%，單核球（monocyte）占5%，請問其絕對嗜中性球計數（absolute neutrophil count,ANC）為下列何者？",
+   "q": "有一血友病患者，其白血球計數為3000/mm³，其中分葉嗜中性球（segment neutrophils）占20%，帶狀嗜中性球（band neutrophils）占5%，嗜鹼性球（basophils）占2%，嗜酸性球（eosinophils）占3%，淋巴球（lymphocytes）占65%，單核球（monocyte）占5%，請問其絕對嗜中性球計數（absolute neutrophil count,ANC）為下列何者？",
    "o": [
     "600",
     "750",

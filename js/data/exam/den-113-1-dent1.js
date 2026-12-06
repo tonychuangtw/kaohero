@@ -1025,8 +1025,8 @@ window.APP_EXAM_PAPERS['den-113-1-dent1'] = {
    "q": "生物體中，代謝的熱動力學效率是由那個偶合反應（coupling reaction）決定？",
    "o": [
     "NADH氧化",
-    "CO2釋放",
-    "O2還原",
+    "CO₂釋放",
+    "O₂還原",
     "ATP代謝（水解和合成）"
    ],
    "a": 3,
@@ -1053,9 +1053,9 @@ window.APP_EXAM_PAPERS['den-113-1-dent1'] = {
    "q": "關於細胞膜運送（membrane transport）的敘述，下列何者正確？",
    "o": [
     "飯後細胞從血液中攝取葡萄糖是屬於主動運輸（active transport）",
-    "大腸桿菌利用Lactose-H+ pump攝取lactose乃屬於一級主動運輸（primary active transport）",
+    "大腸桿菌利用Lactose-H⁺ pump攝取lactose乃屬於一級主動運輸（primary active transport）",
     "Na+-K+ ATPase屬主動運輸，將三個Na+送到細胞內，而將兩個K+送出細胞外",
-    "經由ionophores如Gramicidin A運送K+通過細胞膜乃屬被動運輸（passive transport）"
+    "經由ionophores如Gramicidin A運送K⁺通過細胞膜乃屬被動運輸（passive transport）"
    ],
    "a": 3,
    "exp": "✅ (D) 短桿菌肽 A 這類離子載體在膜上打出一個讓鉀離子順濃度梯度通過的通道，過程不消耗 ATP、也不偶合任何能量來源，屬於典型的被動運輸。\n❌ (A) 飯後細胞經 GLUT 載體攝取葡萄糖是順濃度梯度的促進性擴散，並非主動運輸。\n❌ (B) 乳糖-質子共同運輸利用的是既有的質子梯度，屬「二級」主動運輸。\n❌ (C) 鈉鉀幫浦是把三個鈉離子送「出」細胞、兩個鉀離子送「入」細胞，方向講反了。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch.11（Membrane transport）。"

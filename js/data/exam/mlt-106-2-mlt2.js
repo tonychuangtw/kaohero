@@ -23,7 +23,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
    "o": [
     "新生兒主要的Hb是Hb F",
     "β-thalassemia major主要的Hb是Hb F",
-    "可利用high-performance liquid chromatography將Hb F與Hb A和A 分開",
+    "可利用high-performance liquid chromatography將Hb F與Hb A和A₂分開",
     "相較於Hb A，Hb F對酸較敏感而對鹼較不敏感"
    ],
    "a": 3,
@@ -230,7 +230,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
    "type": "single",
    "q": "有關紅血球的生成，下列敘述何者錯誤？",
    "o": [
-    "人體每天約製造1012顆新的紅血球",
+    "人體每天約製造10¹²顆新的紅血球",
     "肝臟是調控紅血球生成的主要器官",
     "高海拔居民紅血球生成數目比低海拔的高",
     "出生後紅血球主要由骨髓製造"
@@ -541,7 +541,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
     "可能會由於第五染色體異常，產生FIP1L1-PDGFRA融合基因所致",
     "會出現在過敏疾病、寄生蟲感染的患者",
     "會由於使用GM-CSF治療而引起",
-    "正常成人血液中嗜酸性白血球的量為0.04～0.4×109/L"
+    "正常成人血液中嗜酸性白血球的量為0.04～0.4×10⁹/L"
    ],
    "a": 0,
    "exp": "✅ (A) 錯誤。FIP1L1-PDGFRA 融合基因是因第四號染色體 4q12 的隱匿性缺失（deletion）造成，而非第五染色體異常；此融合屬骨髓性與淋巴性腫瘤伴嗜酸性白血球增多，對 imatinib 敏感。\n❌ (B) 敘述正確。過敏疾病（氣喘、異位性皮膚炎）與寄生蟲感染是嗜酸性白血球增多最常見的後天原因。\n❌ (C) 敘述正確。GM-CSF 治療會刺激嗜酸性白血球生成，導致續發性嗜酸性白血球增多。\n❌ (D) 敘述正確。正常成人血液嗜酸性白血球絕對值約 0.04～0.4×10⁹/L（占白血球 1～4%）。\n📚 出處：WHO Classification，myeloid/lymphoid neoplasms with PDGFRA rearrangement；染色體 4q12。"
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列何種植物的lectin帶有anti-A 的活性？",
+   "q": "下列何種植物的lectin帶有anti-A₁的活性？",
    "o": [
     "Ulex europaeus",
     "Dolichos biflorus",
@@ -1115,10 +1115,10 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
    "type": "single",
    "q": "Lactoferrin 藉由結合下列何種細菌生長所需的離子而達到抑制細菌生長的效果？",
    "o": [
-    "Mg2+",
-    "Ca2+",
-    "Mn2+",
-    "Fe2+"
+    "Mg²⁺",
+    "Ca²⁺",
+    "Mn²⁺",
+    "Fe²⁺"
    ],
    "a": 3,
    "exp": "✅ (D) Lactoferrin（乳鐵蛋白）存在於乳汁、唾液及嗜中性白血球顆粒中，可高親和力結合游離二價鐵離子 Fe2+，使細菌因缺乏鐵而無法進行呼吸鏈與 DNA 合成，達到抑菌（bacteriostatic）效果，屬先天免疫之鐵剝奪機制。\n❌ (A) Mg2+ 並非 lactoferrin 的專一結合目標，結合鎂不會造成細菌缺鐵。\n❌ (B) Ca2+ 與 lactoferrin 結合能力遠低於 Fe2+，且細菌生長限制關鍵在鐵而非鈣。\n❌ (C) Mn2+ 雖為部分細菌所需微量元素，但 lactoferrin 的抑菌機轉主要針對鐵的螯合。\n📚 出處：免疫學教科書先天免疫章節；lactoferrin 之鐵螯合抑菌機轉（iron sequestration）。"

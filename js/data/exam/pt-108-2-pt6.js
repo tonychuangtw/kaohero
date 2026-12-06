@@ -392,7 +392,7 @@ window.APP_EXAM_PAPERS['pt-108-2-pt6'] = {
    "q": "停止訓練（detraining）會造成人體許多的體適能生理參數的改變，下列何者不會有下降的趨勢？",
    "o": [
     "最大心搏量（maximum stroke volume）",
-    "最大攝氧量（maximum VO2）",
+    "最大攝氧量（maximum VO₂）",
     "次大強度的通氣量（submaximal ventilation）",
     "血漿體積（plasma volume）"
    ],

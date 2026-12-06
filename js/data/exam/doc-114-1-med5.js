@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "58歲男性病患曾經因罹患濾泡狀甲狀腺癌接受過全甲狀腺切除及三次放射碘治療，目前檢驗結果： thyroglobulin 3872.43 ng/mL，頸部超音波未發現再犯， 131I WBS亦未顯示再犯，FDG-PET顯示肺 部及骨骼多處轉移病灶，肺部CT追蹤發現肺轉移病灶明顯增多，下列處置何者最不適當？",
+   "q": "58歲男性病患曾經因罹患濾泡狀甲狀腺癌接受過全甲狀腺切除及三次放射碘治療，目前檢驗結果： thyroglobulin 3872.43 ng/mL，頸部超音波未發現再犯，¹³¹I WBS亦未顯示再犯，FDG-PET顯示肺 部及骨骼多處轉移病灶，肺部CT追蹤發現肺轉移病灶明顯增多，下列處置何者最不適當？",
    "o": [
     "應再予以大劑量放射碘治療",
     "應予以sorafenib治療",
@@ -754,7 +754,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "q": "在美國，每年估計有1%～2%的孕婦需要進行必須的外科手術，依據美國胃腸內視鏡外科醫生協會 （The Society of American Gastrointestinal Endoscopic Surgeons）建議在懷孕期間進行腹腔 鏡手術的指南，下列與腹腔鏡手術有關的準則，何者錯誤？",
    "o": [
     "診斷性腹腔鏡檢查法（diagnostic laparoscopy）可以考慮用於懷孕患者的急性腹腔檢查與治療",
-    "孕婦腹腔鏡檢查期間應監測術中的CO 2濃度",
+    "孕婦腹腔鏡檢查期間應監測術中的CO₂濃度",
     "腹腔鏡膽囊切除術是妊娠期膽囊疾病患者的首選治療方法，但只限於懷孕後期（third trimester）",
     "懷孕期間有症狀的總膽管結石（choledocholithiasis），可以考慮用經內視鏡逆行性膽胰管攝影 術（endoscopic retrograde cholangiopancreatography, ERCP）及括約肌切開取石術，合併腹腔 鏡膽囊切除術處理"
    ],

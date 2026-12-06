@@ -21,8 +21,8 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt3'] = {
    "type": "single",
    "q": "以動脈血及靜脈血進行下列檢測，何者測得之數值差異最大？",
    "o": [
-    "氧氣分壓（pO2）",
-    "二氧化碳分壓（pCO2）",
+    "氧氣分壓（pO₂）",
+    "二氧化碳分壓（pCO₂）",
     "pH值",
     "重碳酸根（bicarbonate）"
    ],
@@ -179,7 +179,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt3'] = {
     "紅血球生成素（erythropoietin）",
     "腎素（renin）",
     "醛固酮（aldosterone）",
-    "前列腺素E2（prostaglandin E2）"
+    "前列腺素E₂（prostaglandin E₂）"
    ],
    "a": 2,
    "exp": "✅ (C) 醛固酮（aldosterone）由腎上腺皮質的球狀帶（zona glomerulosa）分泌，並非由腎臟分泌，故選 C。\n❌ (A) 紅血球生成素（erythropoietin）由腎臟皮質間質細胞分泌，刺激紅血球生成。\n❌ (B) 腎素（renin）由腎臟腎絲球旁細胞（juxtaglomerular cells）分泌，調節血壓與體液。\n❌ (D) 前列腺素 E2 可由腎臟髓質間質細胞分泌，參與腎血流與鈉排泄調節。\n📚 出處：臨床生化學腎功能與內分泌章節，腎臟分泌激素與腎上腺激素之區別。"
@@ -666,8 +666,8 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt3'] = {
    "type": "single",
    "q": "下列何種狀態最可能導致血液 pH 值落於 7.0 至 7.3 的區間？",
    "o": [
-    "血中碳酸氫根過量（HCO - excess）",
-    "血中二氧化碳缺乏（dCO2 deficit）",
+    "血中碳酸氫根過量（HCO₃⁻ excess）",
+    "血中二氧化碳缺乏（dCO₂ deficit）",
     "慢性阻塞性肺病（COPD）",
     "間質性肺病（interstital lung disease）"
    ],
@@ -680,10 +680,10 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt3'] = {
    "type": "single",
    "q": "手術麻醉病患產生低體溫時，血液氣體分析結果，會出現下列何種情形？",
    "o": [
-    "pH 上升、pO2 下降、pCO2 下降",
-    "pH 下降、pO2 上升、pCO2 上升",
-    "pH 上升、pO2 上升、pCO2 上升",
-    "pH 下降、pO2 下降、pCO2 下降"
+    "pH 上升、pO₂ 下降、pCO₂ 下降",
+    "pH 下降、pO₂ 上升、pCO₂ 上升",
+    "pH 上升、pO₂ 上升、pCO₂ 上升",
+    "pH 下降、pO₂ 下降、pCO₂ 下降"
    ],
    "a": 0,
    "exp": "✅ (A) 低體溫使血紅素對氧親和力上升、氣體溶解度增加，儀器於 37℃ 校正換算下出現 pH 上升、pO2 下降、pCO2 下降。\n❌ (B) pH 下降、pO2 及 pCO2 上升為高體溫（發燒）時的變化，方向相反。\n❌ (C) pH 上升但 pO2、pCO2 同時上升並不符合低溫之氣體溶解度變化。\n❌ (D) pH 下降與 pO2 下降同時出現並非低體溫典型變化。\n📚 出處：Tietz 臨床生化學「血液氣體分析溫度校正」章節"
@@ -692,7 +692,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt3'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "Fractional oxyhemoglobin（FO2Hb）之定義為下列何者？",
+   "q": "Fractional oxyhemoglobin（FO₂Hb）之定義為下列何者？",
    "o": [
     "含氧血紅素占所有血紅素之比例",
     "含氧血紅素所攜帶之氧量占體內總氧量之比例",
@@ -902,7 +902,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt3'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為維生素 B2 的英文別名？",
+   "q": "下列何者為維生素 B₂ 的英文別名？",
    "o": [
     "biotin",
     "riboflavin",
@@ -919,7 +919,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt3'] = {
    "q": "下列何者常作為抗氧化物且其缺乏時會造成壞血病（scurvy）？",
    "o": [
     "維生素 A",
-    "維生素 B1",
+    "維生素 B₁",
     "維生素 C",
     "維生素 D"
    ],
@@ -958,12 +958,12 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt3'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "關於反式三碘甲狀腺素（reverse T3, rT3）的敘述，下列何者最適當？",
+   "q": "關於反式三碘甲狀腺素（reverse T3, rT₃）的敘述，下列何者最適當？",
    "o": [
-    "大部分的 rT3 由 T4 轉換產生",
-    "大部分的 rT3 在甲狀腺產生",
-    "rT3 在血液中的量高於 T4",
-    "rT3 的生物活性高於 T4"
+    "大部分的 rT₃ 由 T₄ 轉換產生",
+    "大部分的 rT₃ 在甲狀腺產生",
+    "rT₃ 在血液中的量高於 T₄",
+    "rT₃ 的生物活性高於 T₄"
    ],
    "a": 0,
    "exp": "✅ (A) 血液中大部分 rT3 是由 T4 在周邊組織（肝、腎等）經 5-去碘酶（5-deiodinase）作用轉換而來，屬 T4 的代謝產物。\n❌ (B) 甲狀腺主要分泌 T4，少量 T3，rT3 幾乎不直接在甲狀腺大量製造。\n❌ (C) rT3 在血中濃度遠低於 T4；T4 是血中含量最高的甲狀腺荷爾蒙。\n❌ (D) rT3 被視為無生物活性的代謝物，活性遠低於 T4，也低於 T3。\n📚 出處：臨床生化學「甲狀腺荷爾蒙代謝」章節"
@@ -1058,10 +1058,10 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt3'] = {
    "type": "single",
    "q": "原發性甲狀腺機能亢進時，下列何者會降低？",
    "o": [
-    "T3",
-    "rT3",
+    "T₃",
+    "rT₃",
     "TSH",
-    "free T4"
+    "free T₄"
    ],
    "a": 2,
    "exp": "✅ (C) 原發性甲狀腺機能亢進（如 Graves disease）時甲狀腺素過多，透過負回饋強力抑制腦下垂體，使 TSH 明顯降低。\n❌ (A) 甲狀腺機能亢進時 T3 通常升高，不會降低。\n❌ (B) rT3 為 T4 代謝物，機能亢進時 T4 大量增加，rT3 通常也升高或持平。\n❌ (D) free T4 在甲狀腺機能亢進時升高，不是降低。\n📚 出處：臨床生化學「甲狀腺功能試驗」章節"

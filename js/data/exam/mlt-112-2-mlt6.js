@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt6'] = {
    "type": "single",
    "q": "下列何種生化反應最適合用來區分E. coli與Edwardsiella tarda？",
    "o": [
-    "H2S",
+    "H₂S",
     "Indole",
     "Lysine",
     "Ornithine"
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt6'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "生化試驗反應類似Proteus vulgaris，但是Indole(－)、H2S(－)，而且chloramphenicol呈抗性，最有可能為下列何種細菌？",
+   "q": "生化試驗反應類似Proteus vulgaris，但是Indole(－)、H₂S(－)，而且chloramphenicol呈抗性，最有可能為下列何種細菌？",
    "o": [
     "Proteus penneri",
     "Proteus myxofaciens",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt6'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列何種細菌在TSIA呈現K/K、H2S陽性反應？",
+   "q": "下列何種細菌在TSIA呈現K/K、H₂S陽性反應？",
    "o": [
     "Acinetobacter baumannii",
     "Burkholderia pseudomallei",

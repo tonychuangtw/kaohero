@@ -120,7 +120,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt3'] = {
    "q": "下列何種維生素對於鈣的代謝具有近似激素的功能？",
    "o": [
     "維生素E",
-    "維生素B12",
+    "維生素B₁₂",
     "維生素D",
     "維生素K"
    ],
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt3'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列何種微量元素為完整維生素B12活性所必需？",
+   "q": "下列何種微量元素為完整維生素B₁₂活性所必需？",
    "o": [
     "鎂",
     "鈷",
@@ -302,9 +302,9 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt3'] = {
    "q": "在以G-protein-coupled receptors為接受器的激素訊息傳遞，常需要secondary messenger來放大訊息。常見的secondary messenger不包括下列何者？",
    "o": [
     "cyclic adenosine monophosphate（cAMP）",
-    "inositol 1,4,5-triphosphate（IP3）",
+    "inositol 1,4,5-triphosphate（IP₃）",
     "diacylglycerol（DAG）",
-    "phosphatidylinositol 4,5-bisphosphate（PIP2）"
+    "phosphatidylinositol 4,5-bisphosphate（PIP₂）"
    ],
    "a": 3,
    "exp": "✅ (D) PIP2 是細胞膜上的磷脂質，為磷脂酶 C（PLC）水解的受質，水解後才產生 IP3 與 DAG 兩個二次傳訊者，本身不是二次傳訊者。\n❌ (A) cAMP 由腺苷酸環化酶將 ATP 轉化而成，是典型的二次傳訊者，可活化 PKA。\n❌ (B) IP3 由 PIP2 水解產生，可促使內質網釋放鈣離子，屬二次傳訊者。\n❌ (C) DAG 同樣由 PIP2 水解產生，可活化蛋白激酶 C（PKC），屬二次傳訊者。\n📚 出處：生物化學「訊息傳遞」章節：G 蛋白耦合受體與 PLC–IP3/DAG 路徑"
@@ -344,9 +344,9 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt3'] = {
    "q": "下列那個維生素並不參與細胞中S-adenosyl methionine的代謝？",
    "o": [
     "folic acid",
-    "vitamin B12",
-    "vitamin B1",
-    "vitamin B2"
+    "vitamin B₁₂",
+    "vitamin B₁",
+    "vitamin B₂"
    ],
    "a": 2,
    "exp": "✅ (C) vitamin B1（thiamine）以焦磷酸硫胺素（TPP）形式參與氧化脫羧與轉酮醇反應，與 S-adenosyl methionine（SAM）的甲基轉移代謝無關。\n❌ (A) folic acid 以四氫葉酸形式攜帶甲基，是 methionine synthase 再生成 methionine 所必需，與 SAM 代謝相關。\n❌ (B) vitamin B12（cobalamin）是 methionine synthase 的輔酶，負責將 homocysteine 轉為 methionine 以補充 SAM。\n❌ (D) vitamin B2（riboflavin）以 FAD 形式參與 methionine synthase reductase 反應，維持 B12 活性，與 SAM 代謝相關。\n📚 出處：生物化學「胺基酸代謝與維生素」章節：methionine–SAM 循環與 B 群維生素之角色"
@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt3'] = {
    "type": "single",
    "q": "實驗室中具有耐腐蝕性且可耐極端溫度之玻璃器皿，其內有添加下列何種化合物？",
    "o": [
-    "B2O3",
+    "B₂O₃",
     "CaO",
     "NaOH",
     "polyethylene"
@@ -514,8 +514,8 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt3'] = {
    "q": "腎病症候群患者之血清蛋白質，何者會上升？",
    "o": [
     "白蛋白",
-    "α1-球蛋白",
-    "α2-球蛋白",
+    "α₁-球蛋白",
+    "α₂-球蛋白",
     "γ-球蛋白"
    ],
    "a": 2,
@@ -571,8 +571,8 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt3'] = {
    "type": "single",
    "q": "進行血清蛋白質電泳分析，下列何者會因為體內溶血而下降？",
    "o": [
-    "α1-球蛋白",
-    "α2-球蛋白",
+    "α₁-球蛋白",
+    "α₂-球蛋白",
     "β-球蛋白",
     "白蛋白"
    ],
@@ -739,8 +739,8 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt3'] = {
    "type": "single",
    "q": "測定血清鹼性磷酸酶活性時，下列何者測得結果最高？",
    "o": [
-    "使用carbonate為反應的緩衝液，而且含有MgCl2",
-    "使用2-amino-2-methyl-1-propanol為反應的緩衝液，而且含有MgCl2",
+    "使用carbonate為反應的緩衝液，而且含有MgCl₂",
+    "使用2-amino-2-methyl-1-propanol為反應的緩衝液，而且含有MgCl₂",
     "使用borate為反應的緩衝液，而且含有EDTA",
     "使用glycine為反應的緩衝液，而且含有EDTA"
    ],
@@ -753,7 +753,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt3'] = {
    "type": "single",
    "q": "下列何種檢驗可以協助診斷肝衰竭引發的昏睡狀態？",
    "o": [
-    "NH3",
+    "NH₃",
     "AST",
     "ALT",
     "GGT"
@@ -893,10 +893,10 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt3'] = {
    "type": "single",
    "q": "下列檢驗結果，何者代表原發性甲狀腺功能不足症？",
    "o": [
-    "T3上升、T4上升、TSH下降",
-    "T3上升、T4上升、TSH上升",
-    "T3下降、T4下降、TSH下降",
-    "T3下降、T4下降、TSH上升"
+    "T₃上升、T₄上升、TSH下降",
+    "T₃上升、T₄上升、TSH上升",
+    "T₃下降、T₄下降、TSH下降",
+    "T₃下降、T₄下降、TSH上升"
    ],
    "a": 3,
    "exp": "✅ (D) 原發性甲狀腺功能不足（甲狀腺本身病變）時甲狀腺素 T3、T4 下降，因負回饋減弱使 TSH 上升，故為 T3↓、T4↓、TSH↑。\n❌ (A) T3、T4 上升且 TSH 下降為甲狀腺功能亢進型。\n❌ (B) T3、T4 上升合併 TSH 上升見於 TSH 分泌腫瘤或甲狀腺素抗性，非原發性低下。\n❌ (C) T3、T4 下降且 TSH 下降為續發性（中樞性）甲狀腺功能不足。\n📚 出處：內分泌學「甲狀腺功能檢驗數據判讀」"

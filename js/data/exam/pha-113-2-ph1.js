@@ -315,10 +315,10 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
    "type": "single",
    "q": "Fenoldopam治療高血壓危症（hypertensive emergencies）的藥理作用機轉為何？",
    "o": [
-    "活化adenosine A1 receptor，舒張周邊動脈",
-    "活化muscarinic M2 receptor，舒張周邊靜脈",
-    "活化dopamine D1 receptor，舒張周邊動脈",
-    "活化prostaglandin I2 receptor，舒張周邊靜脈"
+    "活化adenosine A₁ receptor，舒張周邊動脈",
+    "活化muscarinic M₂ receptor，舒張周邊靜脈",
+    "活化dopamine D₁ receptor，舒張周邊動脈",
+    "活化prostaglandin I₂ receptor，舒張周邊靜脈"
    ],
    "a": 2,
    "exp": "✅ (C) fenoldopam 是選擇性的多巴胺 D1 受體促效劑，活化後使周邊小動脈與腎動脈舒張，降低血壓的同時還能維持甚至增加腎血流，適合用於高血壓危症。\n❌ (A) 腺苷 A1 受體活化的效果是抑制房室結傳導與腎素釋放，不是周邊動脈舒張。\n❌ (B) 蕈毒鹼 M2 受體主要分布於心臟，活化會減慢心跳，並非舒張周邊靜脈。\n❌ (D) 前列腺素 I2 受體促效劑（如 epoprostenol）用於肺動脈高壓，且非 fenoldopam 的作用標的。\n📚 出處：fenoldopam 於高血壓危症的應用，藥理學。"
@@ -397,12 +397,12 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "關於H1抗組織胺藥物的敘述，下列何者錯誤？",
+   "q": "關於H₁抗組織胺藥物的敘述，下列何者錯誤？",
    "o": [
-    "第一代H1抗組織胺藥物具有局部麻醉作用",
-    "第二代H1抗組織胺藥物具有較少的鎮靜作用",
-    "第二代H1抗組織胺藥物具有抗帕金森氏症作用",
-    "第一代H1抗組織胺藥物具有止吐作用"
+    "第一代H₁抗組織胺藥物具有局部麻醉作用",
+    "第二代H₁抗組織胺藥物具有較少的鎮靜作用",
+    "第二代H₁抗組織胺藥物具有抗帕金森氏症作用",
+    "第一代H₁抗組織胺藥物具有止吐作用"
    ],
    "a": 2,
    "exp": "✅ (C) 敘述錯誤：具抗帕金森氏症作用的是第一代 H1 抗組織胺（如 diphenhydramine），因其中樞抗膽鹼作用；第二代不易穿過血腦障壁，沒有這項效果。\n❌ (A) 正確：第一代 H1 抗組織胺可阻斷鈉離子通道，具局部麻醉作用。\n❌ (B) 正確：第二代因親水性高且為 P 醣蛋白受質，中樞穿透少而鎮靜作用輕微。\n❌ (D) 正確：第一代藥物（如 dimenhydrinate、promethazine）可用於暈車與嘔吐。\n📚 出處：兩代 H1 抗組織胺的藥理差異，藥理學。"
@@ -483,7 +483,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
    "type": "single",
    "q": "下列有關治療癲癇（epilepsy）藥物phenytoin之藥理作用的敘述，何者錯誤？",
    "o": [
-    "為一種鈉離子管道阻斷劑（Na+ channel blocker）",
+    "為一種鈉離子管道阻斷劑（Na⁺ channel blocker）",
     "會縮短鈉離子管道不活化狀態（inactivated state）的時間",
     "會抑制神經元連續性動作電位（repetitive firing）的發生",
     "失神性小發作（absence seizures）病人不適合以phenytoin治療"
@@ -668,7 +668,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
    "o": [
     "為短效型利尿劑",
     "sulfonamide位於第3位置",
-    "phenoxy基置換成C6H5NH-，仍具利尿活性",
+    "phenoxy基置換成C₆H₅NH-，仍具利尿活性",
     "第5位導入furanylmethyl取代，活性增加"
    ],
    "a": 3,
@@ -739,7 +739,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
    "q": "下列有關phenothiazine與thioxanthene類精神疾症用藥的描述，何者錯誤？",
    "o": [
     "thiothixene之環外雙鍵，以 trans型活性為佳",
-    "主要作用標的為D2 dopamine受體",
+    "主要作用標的為D₂ dopamine受體",
     "chlorpromazine結構屬於phenothiazine類",
     "phenothiazine類之苯環上具鹵素取代，可提高活性"
    ],
@@ -840,9 +840,9 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
    "q": "下列有關ticagrelor的結構，何者正確？",
    "o": [
     "X = CH，Y = O",
-    "X = CH，Y = CH2",
+    "X = CH，Y = CH₂",
     "X = N，Y = O",
-    "X = N，Y = CH2"
+    "X = N，Y = CH₂"
    ],
    "a": 3,
    "fig": "img/q/113090_305_11_59.webp"

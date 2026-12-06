@@ -23,7 +23,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
    "o": [
     "有大量鬍鬚之男性",
     "青少年",
-    "身體質量指數（Body Mass Index）小於20 kg/m2",
+    "身體質量指數（Body Mass Index）小於20 kg/m²",
     "Mallampati classification II"
    ],
    "a": 0,
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "要抽血檢測混合靜脈氧飽和度（mixed venous blood oxygen saturation, SvO2），應從何處抽取較精確？",
+   "q": "要抽血檢測混合靜脈氧飽和度（mixed venous blood oxygen saturation, SvO₂），應從何處抽取較精確？",
    "o": [
     "外頸靜脈（external jugular vein）",
     "橈動脈導管（radial artery catheter）",
@@ -52,7 +52,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
     "呼吸監測必須包含氧合（oxygenation）與換氣（ventilation）",
     "Pulse oximetry是必要的呼吸監測項目",
     "Capnography可以監測ventilation，包含確認氣管內管（endotracheal tube）的位置",
-    "潮氣末二氧化碳（end-tidal CO2）與動脈血CO2分壓有固定的差距，其可以完全反應動脈血CO2分壓的變化"
+    "潮氣末二氧化碳（end-tidal CO₂）與動脈血CO₂分壓有固定的差距，其可以完全反應動脈血CO₂分壓的變化"
    ],
    "a": 3,
    "exp": "✅ (D) 潮氣末二氧化碳與動脈血二氧化碳分壓有固定的差距，可完全反應其變化（錯誤）：兩者的差距取決於肺泡無效腔的大小，會隨姿勢、心輸出量、肺栓塞與慢性肺病而變動，並非固定值，也不能完全取代動脈血液氣體分析。\n❌ (A) 呼吸監測必須包含氧合與換氣：正確。\n❌ (B) 脈搏血氧飽和度是必要的監測項目：正確，屬基本監測標準。\n❌ (C) 二氧化碳波形圖可監測換氣並確認氣管內管位置：正確，是確認插管成功的黃金標準。\n📚 出處：美國麻醉醫學會《Standards for Basic Anesthetic Monitoring》。"
@@ -134,7 +134,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
    "q": "急性呼吸窘迫症候群（acute respiratory distress syndrome, ARDS）之診斷條件，根據柏林定義（Berlin definition），下列何者正確？",
    "o": [
     "一週內發生的臨床事件或新的／惡化的呼吸症狀",
-    "PaO2/FiO2 ≤300，屬於重度ARDS",
+    "PaO₂/FiO₂ ≤300，屬於重度ARDS",
     "初期常合併有左心室衰竭及擴大",
     "胸部X光通常呈現單側肺浸潤，尤其是左側，因心臟擴大而受到壓迫"
    ],

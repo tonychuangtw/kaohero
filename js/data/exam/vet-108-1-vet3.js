@@ -480,9 +480,9 @@ window.APP_EXAM_PAPERS['vet-108-1-vet3'] = {
    "type": "single",
    "q": "大部分之陰離子差（anion gap）能反應出循環中的何種變化？",
    "o": [
-    "氯離子（Cl-）",
-    "重碳酸根離子（HCO3-）",
-    "鈉離子（Na+）",
+    "氯離子（Cl⁻）",
+    "重碳酸根離子（HCO₃⁻）",
+    "鈉離子（Na⁺）",
     "白蛋白與小分子量有機酸"
    ],
    "a": 3,
@@ -506,7 +506,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet3'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "犬貓嚴重代謝性鹼中毒時，其血漿HCO3-之濃度應為多少mmol/L？",
+   "q": "犬貓嚴重代謝性鹼中毒時，其血漿HCO₃⁻之濃度應為多少mmol/L？",
    "o": [
     "20以下",
     "20～24",
@@ -1050,7 +1050,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet3'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "一隻8歲齡患有糖尿病的母犬，其血液檢查數值如下：glucose 509 mg/dL、Na+ 142 mmol/L、K+ 4.7mmol/L、Cl- 100 mmol/L、pH 7.359、PCO2 35.8 mmHg、PO2 75 mmHg、HCO3- 18.9 mmol/L，其aniongap為多少mmol/L？",
+   "q": "一隻8歲齡患有糖尿病的母犬，其血液檢查數值如下：glucose 509 mg/dL、Na⁺ 142 mmol/L、K⁺ 4.7mmol/L、Cl⁻ 100 mmol/L、pH 7.359、PCO₂ 35.8 mmHg、PO₂ 75 mmHg、HCO₃⁻ 18.9 mmol/L，其aniongap為多少mmol/L？",
    "o": [
     "27.8",
     "-27.8",
@@ -1066,10 +1066,10 @@ window.APP_EXAM_PAPERS['vet-108-1-vet3'] = {
    "type": "single",
    "q": "下列何者不是中和性酸中毒之電解質型式？",
    "o": [
-    "血清HCO3-減少",
+    "血清HCO₃⁻減少",
     "陰離子差增加",
-    "血清Cl-偏高",
-    "血清TCO2減少"
+    "血清Cl⁻偏高",
+    "血清TCO₂減少"
    ],
    "a": 2,
    "exp": "✅ (C) 中和性酸中毒是新增的酸消耗HCO₃⁻，其伴隨的未測陰離子留在血中。典型表現為高陰離子差，血氯不必代償性升高。\n❌ (A) HCO₃⁻用來緩衝新增的氫離子，因此下降。\n❌ (B) 乳酸根、酮酸根等未測陰離子累積會增加陰離子差。\n❌ (D) 血清總CO₂主要由HCO₃⁻構成，通常隨之下降。\n📚 出處：高陰離子差代謝性酸中毒與高氯性酸中毒。"

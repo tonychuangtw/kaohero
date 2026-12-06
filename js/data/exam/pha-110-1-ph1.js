@@ -35,9 +35,9 @@ window.APP_EXAM_PAPERS['pha-110-1-ph1'] = {
    "type": "single",
    "q": "下列何者是Gs-coupled受體？",
    "o": [
-    "V2 receptor",
-    "5-HT3 receptor",
-    "histamine H1 receptor",
+    "V₂ receptor",
+    "5-HT₃ receptor",
+    "histamine H₁ receptor",
     "rhodopsin"
    ],
    "a": 0,
@@ -47,12 +47,12 @@ window.APP_EXAM_PAPERS['pha-110-1-ph1'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "依定義如ED50表示藥物之median有效劑量（median effective dose），而LD50表示其median致死劑量（medianlethal dose），則下列何藥之治療指數（therapeutic index）最小？",
+   "q": "依定義如ED₅₀表示藥物之median有效劑量（median effective dose），而LD₅₀表示其median致死劑量（medianlethal dose），則下列何藥之治療指數（therapeutic index）最小？",
    "o": [
-    "ED50 = 0.1；LD50 =1",
-    "ED50 = 1；LD50 = 5",
-    "ED50 = 5；LD50 = 10",
-    "ED50 = 10；LD50 = 30"
+    "ED₅₀ = 0.1；LD₅₀ =1",
+    "ED₅₀ = 1；LD₅₀ = 5",
+    "ED₅₀ = 5；LD₅₀ = 10",
+    "ED₅₀ = 10；LD₅₀ = 30"
    ],
    "a": 2,
    "exp": "✅ (C) 治療指數＝LD50／ED50。C 為 10／5＝2，是四者中最小，安全範圍最窄。\n❌ (A) 1／0.1＝10，治療指數最大。\n❌ (B) 5／1＝5。\n❌ (D) 30／10＝3。\n📚 出處：Katzung, Basic & Clinical Pharmacology，劑量反應關係章"
@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph1'] = {
    "type": "single",
    "q": "下列何者不適合使用在因抗凝血藥物warfarin造成出血（bleeding）的情況？",
    "o": [
-    "vitamin K1",
+    "vitamin K₁",
     "fresh-frozen plasma",
     "recombinant factor VIIa",
     "heparin"
@@ -205,7 +205,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph1'] = {
    "o": [
     "propylthiouracil可抑制甲狀腺素釋放",
     "methimazole可抑制iodide進入甲狀腺細胞",
-    "methimazole無法有效抑制thyroxine（T4）去碘化作用，所以不適合用於治療甲狀腺風暴",
+    "methimazole無法有效抑制thyroxine（T₄）去碘化作用，所以不適合用於治療甲狀腺風暴",
     "propylthiouracil較methimazole容易通過胎盤影響胎兒之甲狀腺功能，較不適合給孕婦使用"
    ],
    "a": 2,
@@ -288,8 +288,8 @@ window.APP_EXAM_PAPERS['pha-110-1-ph1'] = {
    "q": "治療變異型心絞痛（variant or Prinzmetal angina），主要以下列何類藥物為主？",
    "o": [
     "鈣離子通道抑制劑",
-    "α2 agonist",
-    "P2Y12 receptor抑制劑",
+    "α₂ agonist",
+    "P2Y₁₂ receptor抑制劑",
     "ETA receptor抑制劑"
    ],
    "a": 0,
@@ -442,7 +442,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph1'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為PGE2同類物，可作為墮胎藥物？",
+   "q": "下列何者為PGE₂同類物，可作為墮胎藥物？",
    "o": [
     "carboprost",
     "misoprostol",
@@ -927,7 +927,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph1'] = {
    "type": "single",
    "q": "下列有關methimazole與propylthiouracil之敘述，何者錯誤？",
    "o": [
-    "methimazole無法抑制周邊T4之去碘化作用",
+    "methimazole無法抑制周邊T₄之去碘化作用",
     "methimazole抑制thyroxine生合成，作用較強",
     "propylthiouracil抑制thyroxine生合成，時間較長",
     "皆有顆粒性白血球缺乏（agranulocytosis）副作用"
@@ -1116,8 +1116,8 @@ window.APP_EXAM_PAPERS['pha-110-1-ph1'] = {
    "o": [
     "F",
     "H",
-    "NH2",
-    "OCH3"
+    "NH₂",
+    "OCH₃"
    ],
    "a": 3,
    "exp": "✅ (D) moxifloxacin 的 C-8 位取代基為甲氧基（OCH₃），此設計可提高對革蘭氏陽性菌活性並降低抗藥性突變的產生。\n❌ (A) C-8 為氟原子者是 sparfloxacin、lomefloxacin 一類，且較易引起光毒性。\n❌ (B) C-8 為氫者對應的是 ciprofloxacin、levofloxacin 骨架以外的較早期結構。\n❌ (C) C-8 位並無胺基取代的 fluoroquinolone 上市藥品。\n📚 出處：Foye's Principles of Medicinal Chemistry，Quinolones 構效關係",

@@ -617,7 +617,7 @@ window.APP_EXAM_PAPERS['den-112-2-dent2'] = {
    "type": "single",
    "q": "關於磷酸結合包埋材（phosphate-bonded investment）的材料特性，下列敘述何者正確？",
    "o": [
-    "Mg3(P2O4)2為反應加熱至650℃時的產物",
+    "Mg₃(P₂O₄)₂為反應加熱至650℃時的產物",
     "成分中80%為氧化鎂（magnesium oxide）",
     "增加液粉比（L/P ratio）能縮短工作時間（working time）",
     "使用矽膠體溶液（colloidal silica solution）比使用水進行調拌能獲得較高的熱膨脹率"
@@ -702,7 +702,7 @@ window.APP_EXAM_PAPERS['den-112-2-dent2'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "添加三氧化二釔（Y2O3）的牙科用二氧化鋯具有相轉變韌化（phase transformation toughening），可降低裂紋的延伸，此相轉變韌化是指那兩種相之間的轉變 ？",
+   "q": "添加三氧化二釔（Y₂O₃）的牙科用二氧化鋯具有相轉變韌化（phase transformation toughening），可降低裂紋的延伸，此相轉變韌化是指那兩種相之間的轉變？",
    "o": [
     "由亞穩定四方晶相（metastable tetragonal phase）轉變成穩定單斜晶相（monoclinic phase）",
     "由穩定單斜晶相（monoclinic phase）轉變成亞穩定四方晶相（metastable tetragonal phase）",

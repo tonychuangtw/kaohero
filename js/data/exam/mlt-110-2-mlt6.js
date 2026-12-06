@@ -105,10 +105,10 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt6'] = {
    "type": "single",
    "q": "BacT/ALERT自動化血液培養系統之檢測原理為偵測下列何種氣體之產生？",
    "o": [
-    "CO2",
-    "O2",
-    "H2",
-    "H2S"
+    "CO₂",
+    "O₂",
+    "H₂",
+    "H₂S"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：BacT/ALERT 系統在培養瓶底部裝有 CO2 感應器，當細菌生長代謝產生 CO2 時，感應器顏色改變並被儀器偵測為陽性訊號。\n❌ (B) 系統並非偵測 O2 產生，某些系統（如 BACTEC）偵測 O2 消耗或 CO2 產生，BacT/ALERT 為 CO2。\n❌ (C) H2 產生並非 BacT/ALERT 的偵測標的。\n❌ (D) H2S 產生常用於傳統生化試驗（如 TSI），非自動血培養系統原理。\n📚 出處：Mahon & Lehman, Textbook of Diagnostic Microbiology, Blood Cultures 章節「BacT/ALERT 偵測 CO2 原理」；臨床微生物學血液培養章節。"
@@ -301,7 +301,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt6'] = {
    "type": "single",
    "q": "胺基酸的decarboxylation反應主要需要何種輔酶？",
    "o": [
-    "維他命 B1",
+    "維他命 B₁",
     "維他命 B2",
     "維他命 B6",
     "維他命 B12"
@@ -400,8 +400,8 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt6'] = {
    "q": "Cholera toxin與受體結合後，那個subunit會活化細胞中Gs protein與adenyl cyclase？",
    "o": [
     "A",
-    "A1",
-    "A2",
+    "A₁",
+    "A₂",
     "B"
    ],
    "a": 1,
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt6'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "若有一細菌之生化反應呈現xylose (＋)、lysine (＋)、H2S (＋)、lactose (－)、sucrose (－)，則在XLD（xyloselysine deoxycholate）agar會呈現何種菌落？",
+   "q": "若有一細菌之生化反應呈現xylose (＋)、lysine (＋)、H₂S (＋)、lactose (－)、sucrose (－)，則在XLD（xyloselysine deoxycholate）agar會呈現何種菌落？",
    "o": [
     "紅色菌落具黑色中心",
     "黃色菌落具黑色中心",
@@ -555,7 +555,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt6'] = {
    "o": [
     "去除水分",
     "調整培養基之表面張力",
-    "移除CO2",
+    "移除CO₂",
     "去除培養基中之毒性"
    ],
    "a": 0,
@@ -906,7 +906,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt6'] = {
     "若同一檢體中分離出三種以上不同微生物，表示病人嚴重感染",
     "中段排尿液檢體若培養出任何細菌，皆須做進一步鑑定",
     "尿液檢體之鏡檢對感染的判斷沒有幫助，所以可以省略",
-    "中段排尿液檢體若每毫升超過105 CFU且為單一菌落形態，則具臨床意義"
+    "中段排尿液檢體若每毫升超過10⁵ CFU且為單一菌落形態，則具臨床意義"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：中段尿定量培養若為單一菌種且菌量達 ≥10⁵ CFU/mL，具泌尿道感染臨床意義。\n❌ (A) 分離出三種以上微生物多為採檢污染，非嚴重感染。\n❌ (B) 中段尿若菌量少且為汙染菌或有混合菌，通常不須進一步鑑定。\n❌ (C) 尿液鏡檢（白血球、細菌）對感染判斷有輔助價值，不可省略。\n📚 出處：臨床微生物學「尿液檢體判讀」；Mahon & Lehman, Urinary Tract Infections 章節。"

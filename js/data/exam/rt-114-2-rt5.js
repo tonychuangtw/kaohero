@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "正常飲食的年輕男性病人在平地醫院未使用氧氣情況下抽血檢驗，發現PaO 2 70 mm Hg、PaCO 2 40mm Hg。該病人之P（A－a）O 2為多少mm Hg？",
+   "q": "正常飲食的年輕男性病人在平地醫院未使用氧氣情況下抽血檢驗，發現PaO₂ 70 mm Hg、PaCO₂ 40mm Hg。該病人之P（A－a）O₂為多少mm Hg？",
    "o": [
     "10",
     "20",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "急性呼吸窘迫症候群病人，當FiO 2＝0.21時，PaO 2＝50 mm Hg，而提高FiO 2＝1.0時，PaO 2＝60 mmHg。下列何者為病人之肺部氣體交換狀況？",
+   "q": "急性呼吸窘迫症候群病人，當FiO₂＝0.21時，PaO₂＝50 mm Hg，而提高FiO₂＝1.0時，PaO₂＝60 mmHg。下列何者為病人之肺部氣體交換狀況？",
    "o": [
     "高比率的無效腔（dead space）通氣",
     "高通氣／灌流失衡（high ventilation/perfusion mismatch）",
@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
    "type": "single",
    "q": "下列何者不屬於急性呼吸窘迫症候群的機械通氣治療策略？",
    "o": [
-    "動脈血氧（PaO 2）愈高愈好",
+    "動脈血氧（PaO₂）愈高愈好",
     "可允許性高碳酸血症（hypercapnia）",
     "低潮氣容積（tidal volume）",
     "低驅動壓力（driving pressure）"
@@ -217,10 +217,10 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
    "type": "single",
    "q": "有關急性呼吸窘迫症候群的呼吸器設定原則，下列何者最符合實證指引之建議？",
    "o": [
-    "潮氣容積＜6 mL/kg predicted body weight，吸氣末高原壓（plateau pressure）＜35 cm H 2O",
-    "潮氣容積4～8 mL/kg predicted body weight，吸氣末高原壓（plateau pressure）＜30 cm H 2O",
-    "潮氣容積4～6 mL/kg predicted body weight，吸氣末高原壓（plateau pressure）＜35 cm H 2O",
-    "潮氣容積＜6 mL/kg predicted body weight，吸氣末高原壓（plateau pressure）＜15 cm H 2O"
+    "潮氣容積＜6 mL/kg predicted body weight，吸氣末高原壓（plateau pressure）＜35 cm H₂O",
+    "潮氣容積4～8 mL/kg predicted body weight，吸氣末高原壓（plateau pressure）＜30 cm H₂O",
+    "潮氣容積4～6 mL/kg predicted body weight，吸氣末高原壓（plateau pressure）＜35 cm H₂O",
+    "潮氣容積＜6 mL/kg predicted body weight，吸氣末高原壓（plateau pressure）＜15 cm H₂O"
    ],
    "a": 1,
    "exp": "✅ (B) 指引建議潮氣容積為預測體重的 4～8 mL/kg，常從 6 mL/kg 開始，並將吸氣末高原壓控制在 30 cmH₂O 以下。\n❌ (A) 高原壓上限放寬至 35 cmH₂O，超出建議。\n❌ (C) 即使採用低潮氣容積，仍應遵守高原壓限制，35 cmH₂O 過高。\n❌ (D) 15 cmH₂O 常用於討論驅動壓力，並非一般高原壓上限。\n📚 出處：[ATS 成人 ARDS 指引〈潮氣容積與高原壓限制〉](https://academic.oup.com/ajrccm/article/209/1/24/8427573)"
@@ -229,11 +229,11 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "65歲的慢性阻塞性肺病患者，近期常食慾不佳，因虛弱無力被送至急診就醫，其動脈血氣體分析如下：pH 7.58、PaCO 2 49 mm Hg、PaO 2 68 mm Hg、HCO 3- 44 mEq/L，血中鈉離子濃度為147 mmol/L，鉀離子為2.8 mmol/L。下列那一個初始處置最適合此患者之病況？",
+   "q": "65歲的慢性阻塞性肺病患者，近期常食慾不佳，因虛弱無力被送至急診就醫，其動脈血氣體分析如下：pH 7.58、PaCO₂ 49 mm Hg、PaO₂ 68 mm Hg、HCO₃⁻ 44 mEq/L，血中鈉離子濃度為147 mmol/L，鉀離子為2.8 mmol/L。下列那一個初始處置最適合此患者之病況？",
    "o": [
     "使用非侵襲性呼吸器（non-invasive ventilation）矯正血中二氧化碳濃度",
     "使用高流量鼻導管（high-flow nasal cannula）矯正血中二氧化碳濃度",
-    "給與一般氧氣面罩以提高PaO 2到90 mm Hg以上",
+    "給與一般氧氣面罩以提高PaO₂到90 mm Hg以上",
     "給與適量輸液並矯正低血鉀"
    ],
    "a": 3,
@@ -261,7 +261,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
    "o": [
     "驅動壓力與潮氣容積成正比",
     "在固定潮氣容積下，驅動壓力與呼吸系統順應性（compliance）成反比",
-    "驅動壓力建議維持在15 cm H 2O以下",
+    "驅動壓力建議維持在15 cm H₂O以下",
     "PEEP調升會使得驅動壓力變大"
    ],
    "a": 3,
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "35歲男性因腦外傷造成重度昏迷，目前無自主呼吸，在加護病房中接受機械通氣，呼吸器設定為volume-controlled mode，潮氣容積為500 mL，通氣次數為每分鐘15次，FiO 2為0.5，動脈血液氣體分析呈現：pH 7.31，PaCO 2 51 mm Hg。若欲使此患者之PaCO 2下降至35至40 mm Hg區間，下列那一種呼吸器的調整方式最合適？",
+   "q": "35歲男性因腦外傷造成重度昏迷，目前無自主呼吸，在加護病房中接受機械通氣，呼吸器設定為volume-controlled mode，潮氣容積為500 mL，通氣次數為每分鐘15次，FiO₂為0.5，動脈血液氣體分析呈現：pH 7.31，PaCO₂ 51 mm Hg。若欲使此患者之PaCO₂下降至35至40 mm Hg區間，下列那一種呼吸器的調整方式最合適？",
    "o": [
     "通氣次數改為20次／分鐘",
     "通氣次數改為25次／分鐘",
@@ -301,10 +301,10 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
    "type": "single",
    "q": "格林－巴利症候群（Guillain-Barré syndrome）是一種急性脫髓鞘性的多發性神經炎疾病，可能導致急性肌肉癱瘓甚至呼吸衰竭。下列那些生理參數常用來監測此類病人是否將進展至呼吸衰竭？",
    "o": [
-    "vital capacity小於40 mL/kg，maximal inspiratory pressure小於 -30 cm H 2O，maximalexpiratory pressure小於 20 cm H 2O",
-    "vital capacity小於50 mL/kg，maximal inspiratory pressure小於 -30 cm H 2O，maximalexpiratory pressure小於 30 cm H 2O",
-    "vital capacity小於30 mL/kg，maximal inspiratory pressure小於 -30 cm H 2O，maximalexpiratory pressure小於 30 cm H 2O",
-    "vital capacity小於20 mL/kg，maximal inspiratory pressure小於 -30 cm H 2O，maximalexpiratory pressure小於 40 cm H 2O"
+    "vital capacity小於40 mL/kg，maximal inspiratory pressure小於 -30 cm H₂O，maximalexpiratory pressure小於 20 cm H₂O",
+    "vital capacity小於50 mL/kg，maximal inspiratory pressure小於 -30 cm H₂O，maximalexpiratory pressure小於 30 cm H₂O",
+    "vital capacity小於30 mL/kg，maximal inspiratory pressure小於 -30 cm H₂O，maximalexpiratory pressure小於 30 cm H₂O",
+    "vital capacity小於20 mL/kg，maximal inspiratory pressure小於 -30 cm H₂O，maximalexpiratory pressure小於 40 cm H₂O"
    ],
    "a": 3
   },
@@ -326,10 +326,10 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "ARDS病人呼吸器的PEEP經測試14 cm H 2O為最佳，若增加到18 cm H 2O所產生的變化，下列敘述何者錯誤？",
+   "q": "ARDS病人呼吸器的PEEP經測試14 cm H₂O為最佳，若增加到18 cm H₂O所產生的變化，下列敘述何者錯誤？",
    "o": [
     "肺順應性降低",
-    "PaO 2持平或增加",
+    "PaO₂持平或增加",
     "分流降低",
     "oxygen delivery增加"
    ],
@@ -457,7 +457,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
     "使用高劑量的短效乙二型交感神經刺激劑",
     "吐出的NO上升",
     "吸入性類固醇的不當使用",
-    "FEV 1大於60% predicted value"
+    "FEV₁大於60% predicted value"
    ],
    "a": 3,
    "exp": "✅ (D) 肺功能方面的惡化危險因子是 FEV₁ 偏低，尤其低於預測值 60%。高於 60% 本身不是該風險指標。\n❌ (A) 過度依賴短效 β₂ 促效劑與嚴重惡化風險增加有關。\n❌ (B) 呼出氣一氧化氮升高可提示第二型氣道發炎及較高惡化風險。\n❌ (C) 吸入性類固醇使用不規律或吸入技巧錯誤，會使氣道發炎控制不佳。\n📚 出處：GINA 氣喘策略報告〈氣喘惡化的危險因子〉"
@@ -522,11 +522,11 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "68歲女性病人因敗血性休克且呼吸衰竭而插管使用呼吸器進行後續照護，住院第三天醫師診視後，病人狀況惡化，胸腔X光顯示兩肺出現廣泛性的浸潤變化，呼吸器設定參數如下：使用容積控制型（volume-controlled）通氣模式，吸入氧氣分率（fraction of inspired oxygen, FiO 2）70％，潮氣容積（tidal volume, V T）450 mL（6.7 mL/kg預測體重），吐氣末正壓（PEEP）8 cm H 2O，測得的動脈血中氧氣分壓為48 mm Hg，二氧化碳分壓為47 mm Hg，pH 7.30，此時應優先調整下列那項設定？",
+   "q": "68歲女性病人因敗血性休克且呼吸衰竭而插管使用呼吸器進行後續照護，住院第三天醫師診視後，病人狀況惡化，胸腔X光顯示兩肺出現廣泛性的浸潤變化，呼吸器設定參數如下：使用容積控制型（volume-controlled）通氣模式，吸入氧氣分率（fraction of inspired oxygen, FiO₂）70％，潮氣容積（tidal volume, VT）450 mL（6.7 mL/kg預測體重），吐氣末正壓（PEEP）8 cm H₂O，測得的動脈血中氧氣分壓為48 mm Hg，二氧化碳分壓為47 mm Hg，pH 7.30，此時應優先調整下列那項設定？",
    "o": [
     "改為壓力控制型（pressure-controlled）通氣模式",
     "增加呼吸次數",
-    "增加V T",
+    "增加VT",
     "增加PEEP"
    ],
    "a": 3,
@@ -536,7 +536,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列那些指標可以用來評估休克病人的組織血液灌流或氧合程度？①血清乳酸濃度（serumlactate） ②動脈血氧飽和度（arterial O 2 saturation, SaO 2） ③混合靜脈血氧飽和度（mixed venous oxygen saturation, SvO 2） ④中心靜脈壓（central venous pressure, CVP）",
+   "q": "下列那些指標可以用來評估休克病人的組織血液灌流或氧合程度？①血清乳酸濃度（serumlactate） ②動脈血氧飽和度（arterial O₂ saturation, SaO₂） ③混合靜脈血氧飽和度（mixed venous oxygen saturation, SvO₂） ④中心靜脈壓（central venous pressure, CVP）",
    "o": [
     "僅①③",
     "僅②④",
@@ -744,7 +744,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
    "type": "single",
    "q": "承上題，下列藥物中，何者最不適合用於治療此病嬰的肺高壓？",
    "o": [
-    "prostacyclin（PGI 2）analogs",
+    "prostacyclin（PGI₂）analogs",
     "calcium channel blocker",
     "endothelin receptor antagonist",
     "phosphodiesterase inhibitor"
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
     "一開始可以嘗試用內徑3 mm的氣管內管進行插管",
     "氣管內管一定要有cuff",
     "插管位置正確，心跳和膚色應該有改善，吐氣時可見氣管內管有水氣凝結",
-    "確認氣管內管位置時，若聽診呼吸音較困難，在心輸出量足夠的情況下可使用二氧化碳監測器（end-tidal CO 2）"
+    "確認氣管內管位置時，若聽診呼吸音較困難，在心輸出量足夠的情況下可使用二氧化碳監測器（end-tidal CO₂）"
    ],
    "a": 1,
    "exp": "✅ (B) 產房為 1,200 g 早產兒插管時，一般可使用無氣囊氣管內管，沒有必須使用氣囊的要求。\n❌ (A) 出生體重約 1～2 kg，內徑 3.0 mm 是常用的起始尺寸。\n❌ (C) 有效通氣後心率上升、膚色改善及管內凝氣均可提供線索，單靠凝氣不足以確認位置。\n❌ (D) 肺血流足夠時，持續偵測到呼出 CO₂ 有助確認氣管內管位於氣管。\n📚 出處：新生兒復甦術〈氣管內管尺寸與位置確認〉"
@@ -770,7 +770,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "妊娠27週出生的嬰兒，反覆出現呼吸窘迫症候群症狀。一出生立即接受插管治療，該嬰兒在第2天順利拔管，但是在第6天呼吸功能急劇惡化，使用NCPAP，FiO 2為0.4。胸部X光片顯示廣泛的瀰漫性顆粒狀，動脈血氣體分析顯示呼吸性和代謝性酸中毒惡化，聽診時呼吸有雜音。這種呼吸系統惡化最優先要考慮的原因是：",
+   "q": "妊娠27週出生的嬰兒，反覆出現呼吸窘迫症候群症狀。一出生立即接受插管治療，該嬰兒在第2天順利拔管，但是在第6天呼吸功能急劇惡化，使用NCPAP，FiO₂為0.4。胸部X光片顯示廣泛的瀰漫性顆粒狀，動脈血氣體分析顯示呼吸性和代謝性酸中毒惡化，聽診時呼吸有雜音。這種呼吸系統惡化最優先要考慮的原因是：",
    "o": [
     "開放性動脈導管未閉合",
     "胎便吸入症候群（MAS）",
@@ -788,7 +788,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
    "o": [
     "容許高碳酸血症（permissive hypercapnia），使用低呼吸頻率和長呼氣時間，以避免動態過度充氣",
     "使用壓力控制通氣給予長吸氣時間和短呼氣時間",
-    "PEEP大於10 cm H 2O",
+    "PEEP大於10 cm H₂O",
     "使用高潮氣容積和高呼吸頻率給予超生理的每分鐘通氣量，以矯正呼吸性酸中毒"
    ],
    "a": 0,
@@ -812,10 +812,10 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "先天性心臟病心室中膈缺損的2歲病童有心臟衰竭，接受心臟手術後的第一天晚上，在強心劑使用下，血壓突然下降。動脈血液氣體分析結果：pH 7.20，PaCO 2 50 mm Hg，PaO 2 45 mm Hg，HCO 3- 15mmol/L。關於此時呼吸器的調整，下列何者最適合？",
+   "q": "先天性心臟病心室中膈缺損的2歲病童有心臟衰竭，接受心臟手術後的第一天晚上，在強心劑使用下，血壓突然下降。動脈血液氣體分析結果：pH 7.20，PaCO₂ 50 mm Hg，PaO₂ 45 mm Hg，HCO₃⁻ 15mmol/L。關於此時呼吸器的調整，下列何者最適合？",
    "o": [
-    "調整呼吸器的PIP，從20 cm H 2O下降到16 cm H 2O",
-    "調整呼吸器的PEEP，從6 cm H 2O下降到4 cm H 2O",
+    "調整呼吸器的PIP，從20 cm H₂O下降到16 cm H₂O",
+    "調整呼吸器的PEEP，從6 cm H₂O下降到4 cm H₂O",
     "調整呼吸器的呼吸次數，從30/min上升到40/min",
     "使用高頻呼吸器"
    ],
@@ -866,7 +866,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "有關體外二氧化碳清除（extracorporeal carbon dioxide removal, ECCO 2R）裝置的敘述，下列何者錯誤？",
+   "q": "有關體外二氧化碳清除（extracorporeal carbon dioxide removal, ECCO₂R）裝置的敘述，下列何者錯誤？",
    "o": [
     "可協助排出使用機械通氣也無法解決的血中二氧化碳過高",
     "常見適應症為嚴重COPD急性惡化或ARDS時，改善因二氧化碳過高而危及生命的酸血症",
@@ -884,7 +884,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
     "根據體外生命支持組織（ELSO），當預測死亡率為50～80％時，建議考慮ECMO",
     "氧合指數（oxygenation index）＜33是使用ECMO的重要指標",
     "Murray肺損傷評分（Murray Lung Injury Score）＞3",
-    "EOLIA試驗選擇PaO 2/FiO 2比值＜80持續6小時或＜50持續3小時，作為使用ECMO的時機"
+    "EOLIA試驗選擇PaO₂/FiO₂比值＜80持續6小時或＜50持續3小時，作為使用ECMO的時機"
    ],
    "a": 1,
    "exp": "✅ (B) 氧合指數＝FiO₂×平均氣道壓×100÷PaO₂。數值越高代表維持氧合越困難，不能把低於 33 當作啟動 ECMO 的重要門檻。\n❌ (A) 傳統 ELSO 準則將預估死亡風險達約 50% 列為考慮體外支持的時機。\n❌ (C) Murray 評分高於 3 代表嚴重肺損傷，可支持 ECMO 評估。\n❌ (D) EOLIA 試驗確實採用持續嚴重低氧的兩組 PaO₂/FiO₂ 與時間門檻。\n📚 出處：ELSO 成人呼吸衰竭準則與 EOLIA 試驗收案條件"
@@ -896,8 +896,8 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
    "q": "有關使用葉克膜（ECMO）時，機械通氣的設定，下列何者錯誤？",
    "o": [
     "潮氣容積設定為≦6 mL/kg預測體重，以減少過度膨脹造成的肺損傷",
-    "氣道高原壓（plateau pressure）≦30 cm H 2O，以避免肺泡過度擴張",
-    "驅動壓力（driving pressure）保持＞15 cm H 2O，以降低機械通氣相關的肺損傷風險",
+    "氣道高原壓（plateau pressure）≦30 cm H₂O，以避免肺泡過度擴張",
+    "驅動壓力（driving pressure）保持＞15 cm H₂O，以降低機械通氣相關的肺損傷風險",
     "機械通氣的設定應遵循肺保護策略，以減少機械通氣相關的肺損傷"
    ],
    "a": 2,
@@ -910,7 +910,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
    "q": "有關小兒嚴重呼吸窘迫症候群，欲將傳統模式呼吸器轉換為高頻振盪通氣（high-frequencyoscillatory ventilation, HFOV），初始設定下列何者最不恰當？",
    "o": [
     "bias flow 10～20 L/min",
-    "mean airway pressure 3～45 cm H 2O",
+    "mean airway pressure 3～45 cm H₂O",
     "frequency 3～15 Hz",
     "inspiratory time＞50％"
    ],
@@ -921,7 +921,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "使用高頻振盪通氣（HFOV）時，如果需要降低動脈血二氧化碳分壓（PaCO 2），下列步驟何者錯誤？",
+   "q": "使用高頻振盪通氣（HFOV）時，如果需要降低動脈血二氧化碳分壓（PaCO₂），下列步驟何者錯誤？",
    "o": [
     "呼吸器設定增加振幅（amplitude，ΔP）",
     "增加患者自主呼吸",
@@ -991,7 +991,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "有關肺動脈導管（pulmonary artery catheter）的臨床運用，下列何者正確？①可測量心輸出量以評估心臟和循環系統的功能狀態 ②可測量肺動脈楔壓（pulmonary artery wedge pressure）以評估左心室的舒張末壓 ③可測量動脈血氧分壓（PaO 2）以評估肺部氧合功能 ④可測量混合靜脈血氧飽和度（mixed venous oxygen saturation）以評估全身氧氣供應與需求間的平衡狀態",
+   "q": "有關肺動脈導管（pulmonary artery catheter）的臨床運用，下列何者正確？①可測量心輸出量以評估心臟和循環系統的功能狀態 ②可測量肺動脈楔壓（pulmonary artery wedge pressure）以評估左心室的舒張末壓 ③可測量動脈血氧分壓（PaO₂）以評估肺部氧合功能 ④可測量混合靜脈血氧飽和度（mixed venous oxygen saturation）以評估全身氧氣供應與需求間的平衡狀態",
    "o": [
     "①②③",
     "②③④",
@@ -1047,7 +1047,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "外科手術後，意識清醒的戴氧氣面罩35％的男性患者身上的pulse oximetry 讀數為血氧飽和80％。呼吸治療師觀察患者的四肢呈粉紅色且溫暖，於是抽了病人的動脈血液氣體分析結果如下：PaO 2 90 mm Hg，Hb 10 g/dL，SaO 2 98％，MetHb 2％，HbCO 1％。下列何者為最可能的原因？",
+   "q": "外科手術後，意識清醒的戴氧氣面罩35％的男性患者身上的pulse oximetry 讀數為血氧飽和80％。呼吸治療師觀察患者的四肢呈粉紅色且溫暖，於是抽了病人的動脈血液氣體分析結果如下：PaO₂ 90 mm Hg，Hb 10 g/dL，SaO₂ 98％，MetHb 2％，HbCO 1％。下列何者為最可能的原因？",
    "o": [
     "Hb值過低",
     "MetHb過高",
@@ -1061,7 +1061,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "下列何種狀況，P ETCO 2數值為0？",
+   "q": "下列何種狀況，PETCO₂數值為0？",
    "o": [
     "敗血症",
     "心臟停止跳動",
@@ -1075,7 +1075,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "使用侵襲性呼吸器的病人出現大量濃痰，體溫達39°C，白血球數為12,500/mm 3，最可能的情況為下列何者？",
+   "q": "使用侵襲性呼吸器的病人出現大量濃痰，體溫達39°C，白血球數為12,500/mm³，最可能的情況為下列何者？",
    "o": [
     "肺水腫",
     "肺塌陷",

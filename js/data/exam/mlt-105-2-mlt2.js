@@ -22,7 +22,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt2'] = {
    "q": "下列關於重度乙型海洋性貧血（β-thalassemia major）的敘述，何者正確？",
    "o": [
     "Hb A＞3.5%",
-    "Hb A2＞70%",
+    "Hb A₂＞70%",
     "可藉超活染色（supravital stain）見到RBC內有heinz bodies",
     "輸血治療後可能會有鐵沉積的後遺症"
    ],
@@ -49,10 +49,10 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt2'] = {
    "type": "single",
    "q": "用醋酸纖維電泳片，在pH=8.4下進行血紅素電泳分析，各種血紅素在電場中移動的速度，由快到慢排列順序為何？",
    "o": [
-    "Hb H＞Hb A＞Hb F＞Hb S＞Hb A2",
-    "Hb A＞Hb A2＞Hb F＞Hb S＞Hb H",
-    "Hb S＞Hb A2＞Hb F＞Hb A＞Hb H",
-    "Hb F＞Hb S＞Hb A＞Hb H＞Hb A2"
+    "Hb H＞Hb A＞Hb F＞Hb S＞Hb A₂",
+    "Hb A＞Hb A₂＞Hb F＞Hb S＞Hb H",
+    "Hb S＞Hb A₂＞Hb F＞Hb A＞Hb H",
+    "Hb F＞Hb S＞Hb A＞Hb H＞Hb A₂"
    ],
    "a": 0,
    "exp": "✅ (A) 醋酸纖維電泳 pH 8.4 下，血紅素帶負電向陽極移動，速度依序為 Hb H（β4，帶負電最多，最快）＞Hb A＞Hb F＞Hb S＞Hb A2（最慢）。\n❌ (B) Hb A2 帶電最少，移動最慢，不可能排在 Hb F、Hb S 之前。\n❌ (C) Hb S 因β6 glu→val 而較 Hb A 慢，且 Hb H 應最快，順序錯誤。\n❌ (D) Hb F 比 Hb S 快，且 Hb A2 應最慢，此排序不符實際電泳結果。\n📚 出處：Hoffbrand, Essential Haematology 血紅素電泳章節；鹼性電泳 Hb 移動順序 H＞A＞F＞S＞A2。"
@@ -75,12 +75,12 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt2'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Hb A2之globin chains組成為何？",
+   "q": "Hb A₂之globin chains組成為何？",
    "o": [
-    "α2β2",
-    "α2γ2",
-    "α2δ2",
-    "α2ε2"
+    "α₂β₂",
+    "α₂γ₂",
+    "α₂δ₂",
+    "α₂ε₂"
    ],
    "a": 2,
    "exp": "✅ (C) Hb A2 的球蛋白鏈組成為 α2δ2，正常成人含量約占總血紅素 2～3%，β-thalassemia minor 時會上升。\n❌ (A) α2β2 為 Hb A，是成人最主要的血紅素。\n❌ (B) α2γ2 為 Hb F（胎兒血紅素），出生後逐漸下降。\n❌ (D) α2ε2 為胚胎期血紅素 Hb Gower 2，僅見於早期胚胎發育。\n📚 出處：Hoffbrand, Essential Haematology 血紅素種類章節；Hb A2 = α2δ2。"
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "檢測vitamin B12缺乏症的病因，可用：",
+   "q": "檢測vitamin B₁₂缺乏症的病因，可用：",
    "o": [
     "sugar water test",
     "Schilling test",
@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt2'] = {
    "type": "single",
    "q": "下列何者為研究紅血球生命週期（life span）最常用的放射線標定？",
    "o": [
-    "51Cr",
+    "⁵¹Cr",
     "125I",
     "57Co",
     "35S"
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt2'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "胃會製造分泌下列何種物質幫助維生素B12的吸收？",
+   "q": "胃會製造分泌下列何種物質幫助維生素B₁₂的吸收？",
    "o": [
     "transcobalamin",
     "tissue factor",
@@ -781,7 +781,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt2'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "62歲男性，因出血問題就診，實驗室檢驗結果如下：血色素12.1 g/dL、血小板324,000/mm3、PT 11.2秒（參考值11.3～14.6秒）、PTT 99.5秒（參考值25～34秒）、出血時間正常、PTT mixing test 60.4秒、dRVVT 42秒（參考值29.6～42.9秒）、第八因子活性1%（參考值 50～158%）、Factor VIII inhibitor 64 Bethesda Units、Ristocetin cofactor assay正常，則最可能之診斷為何？",
+   "q": "62歲男性，因出血問題就診，實驗室檢驗結果如下：血色素12.1 g/dL、血小板324,000/mm³、PT 11.2秒（參考值11.3～14.6秒）、PTT 99.5秒（參考值25～34秒）、出血時間正常、PTT mixing test 60.4秒、dRVVT 42秒（參考值29.6～42.9秒）、第八因子活性1%（參考值 50～158%）、Factor VIII inhibitor 64 Bethesda Units、Ristocetin cofactor assay正常，則最可能之診斷為何？",
    "o": [
     "後天A型血友病",
     "後天B型血友病",
@@ -826,7 +826,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt2'] = {
    "q": "下列何者為血小板表面ADP受器？",
    "o": [
     "Protease-activated receptor 1（PAR1）",
-    "P2Y12",
+    "P2Y₁₂",
     "vWF",
     "Glycoprotein Ib"
    ],
@@ -898,8 +898,8 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt2'] = {
    "o": [
     "O",
     "B",
-    "A2B",
-    "A1B"
+    "A₂B",
+    "A₁B"
    ],
    "a": 3,
    "exp": "✅ (D) Ulex europaeus lectin（抗H）與O型及B型紅血球的H抗原反應最強，A1B型因A1基因產物將H抗原大量轉為A抗原，剩餘H抗原最少，故反應最弱。\n❌ (A) O型紅血球H抗原最多，與Ulex europaeus反應最強。\n❌ (B) B型紅血球仍保留大量H抗原，反應強。\n❌ (C) A2B型之A2轉移酶活性弱，H抗原轉換少，反應仍較A1B強。\n📚 出處：AABB Technical Manual，H抗原與Ulex europaeus lectin章節；ABO亞型H抗原表現量。"
@@ -938,8 +938,8 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt2'] = {
    "type": "single",
    "q": "國人的P血型系統中，下列何種表現型最常見？",
    "o": [
-    "P1",
-    "P2",
+    "P₁",
+    "P₂",
     "P1k",
     "P2k"
    ],

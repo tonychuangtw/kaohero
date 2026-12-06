@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph2'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "四種化合物結構分別為：①CH (CH=CH) CH ②CH3(CH=CH)6CH3 ③CH3(CH=CH)4CH3 ④CH33 5 3(CH=CH)3CH3此四種化合物之λmax出現在275 nm、310 nm、342 nm與380 nm，則化合物③之λmax最可能出現在何處？",
+   "q": "四種化合物結構分別為：①CH₃(CH=CH)₅CH₃ ②CH₃(CH=CH)₆CH₃ ③CH₃(CH=CH)₄CH₃ ④CH₃ (CH=CH)₃CH₃此四種化合物之λmax出現在275 nm、310 nm、342 nm與380 nm，則化合物③之λmax最可能出現在何處？",
    "o": [
     "380 nm",
     "342 nm",
@@ -121,10 +121,10 @@ window.APP_EXAM_PAPERS['pha-106-2-ph2'] = {
    "type": "single",
    "q": "下列何者在氫核磁共振光譜中的化學位移（ppm）最大？",
    "o": [
-    "CH",
-    "C H6 6",
-    "CH I",
-    "CH Cl2 2"
+    "CH₄",
+    "C₆H₆",
+    "CH₃I",
+    "CH₂Cl₂"
    ],
    "a": 1,
    "exp": "✅ (B) 苯的芳香環電子環流造成強烈去屏蔽，其氫的化學位移約 7.26 ppm，在四者中最大。\n❌ (A) 甲烷約 0.2 ppm。\n❌ (C) 碘甲烷約 2.2 ppm。\n❌ (D) 二氯甲烷約 5.3 ppm，仍低於苯。\n📚 出處：Silverstein, NMR—Chemical Shift"
@@ -319,10 +319,10 @@ window.APP_EXAM_PAPERS['pha-106-2-ph2'] = {
    "type": "single",
    "q": "在氫核磁共振光譜中，下列何者的甲基化學位移最大？",
    "o": [
-    "CH F",
-    "CH Cl",
-    "CH Br",
-    "CH I"
+    "CH₃F",
+    "CH₃Cl",
+    "CH₃Br",
+    "CH₃I"
    ],
    "a": 0,
    "exp": "✅ (A) 氟的電負度最大，去屏蔽作用最強，CH₃F 的甲基化學位移最大（約 4.3 ppm）。\n❌ (B) CH₃Cl 約 3.0 ppm。\n❌ (C) CH₃Br 約 2.7 ppm。\n❌ (D) CH₃I 約 2.2 ppm，最小。\n📚 出處：Silverstein, NMR—Chemical Shift"
@@ -401,7 +401,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "CH CH=CHCHO之極大吸收波長分別為217 nm（ε＝16,000）及321 nm（ε= 20），則217 nm與321 nm分別與下列何種電子轉移有關？",
+   "q": "CH₃CH=CHCHO之極大吸收波長分別為217 nm（ε＝16,000）及321 nm（ε= 20），則217 nm與321 nm分別與下列何種電子轉移有關？",
    "o": [
     "π→π*與σ→σ*",
     "π→π*與n→π*",
@@ -445,10 +445,10 @@ window.APP_EXAM_PAPERS['pha-106-2-ph2'] = {
    "type": "single",
    "q": "於矽膠（silica gel）管柱層析，以適當比率之正己烷－二氯甲烷為沖提液，下列何者滯留時間最長？",
    "o": [
-    "C H OH6 13",
-    "C H COCH4 9 3",
-    "C H OC H3 7 3 7",
-    "C H CHO5 11"
+    "C₆H₁₃OH",
+    "C₄H₉COCH₃",
+    "C₃H₇OC₃H₇",
+    "C₅H₁₁CHO"
    ],
    "a": 0,
    "exp": "✅ (A) 矽膠屬正相系統，極性最強者滯留最久；醇的羥基可與矽醇基形成氫鍵，滯留時間最長。\n❌ (B) 酮的極性次之。\n❌ (C) 醚的極性較低。\n❌ (D) 醛的極性介於酮與醚之間，仍低於醇。\n📚 出處：Skoog, Normal-Phase Chromatography"
@@ -457,7 +457,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "以含SO H基團之樹脂為固定相，係指何種層析？",
+   "q": "以含SO₃H基團之樹脂為固定相，係指何種層析？",
    "o": [
     "strong cation exchange",
     "strong anion exchange",
@@ -700,7 +700,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph2'] = {
     "基原為五加科Panax notoginseng",
     "主要採集1～2年生之乾燥根",
     "人參皂苷（ginsenosides）為四環三萜類苷",
-    "ginsenoside Rg 結構為 (20R)-protopanaxatriol"
+    "ginsenoside Rg₁結構為 (20R)-protopanaxatriol"
    ],
    "a": 2,
    "exp": "✅ (C) 人參皂苷屬達瑪烷型的「四環」三萜皂苷（少數為五環的齊墩果烷型）。\n❌ (A) 人參的基原為 Panax ginseng；P. notoginseng 是三七。\n❌ (B) 藥用者多為栽培 4～6 年的根。\n❌ (D) Rg1 的苷元為 (20S)-protopanaxatriol。\n📚 出處：Trease and Evans' Pharmacognosy—Ginseng"

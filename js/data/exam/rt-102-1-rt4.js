@@ -144,7 +144,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列參數何者符合病人脫離呼吸器之條件？①淺快呼吸指數（f / VT）< 105 breaths/min/L ②VD/ VT < 0.6 ③P0.1 < -6 cm H2O ④CROP指數 > 13 mL/ breaths/min（compliance, respiratory rate, oxygenation, inspiratory pressure,CROP）",
+   "q": "下列參數何者符合病人脫離呼吸器之條件？①淺快呼吸指數（f / VT）< 105 breaths/min/L ②VD/ VT < 0.6 ③P0.1 < -6 cm H₂O ④CROP指數 > 13 mL/ breaths/min（compliance, respiratory rate, oxygenation, inspiratory pressure,CROP）",
    "o": [
     "僅①②③",
     "僅①③④",
@@ -256,7 +256,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "一位病人呼吸空氣時的動脈血液氣體分析值為pH＝7.10，PaCO2＝94 mm Hg，PaO2＝35 mmHg，HCO3-＝28 mEq/L。正確的判讀為何？",
+   "q": "一位病人呼吸空氣時的動脈血液氣體分析值為pH＝7.10，PaCO₂＝94 mm Hg，PaO₂＝35 mmHg，HCO₃⁻＝28 mEq/L。正確的判讀為何？",
    "o": [
     "非代償呼吸性酸血症合併中度低血氧",
     "非代償急性呼吸性酸血症合併重度低血氧",
@@ -311,7 +311,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列何者造成的低血氧，最不易由提高吸入氧氣濃度（FiO2）而改善？",
+   "q": "下列何者造成的低血氧，最不易由提高吸入氧氣濃度（FiO₂）而改善？",
    "o": [
     "換氣不足（hypoventilation）",
     "肺內分流（intrapulmonary shunt）",
@@ -325,7 +325,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "一位病人因心肌梗塞合併肺水腫而使用呼吸器，下列有關此類病人呼吸器的初始設定那些正確？①呼吸次數＝15-20 bpm ②潮氣容積＝8-10 mL/kg ③PEEP＝5 cm H2O ④FiO2＝1.0",
+   "q": "一位病人因心肌梗塞合併肺水腫而使用呼吸器，下列有關此類病人呼吸器的初始設定那些正確？①呼吸次數＝15-20 bpm ②潮氣容積＝8-10 mL/kg ③PEEP＝5 cm H₂O ④FiO₂＝1.0",
    "o": [
     "①②③④",
     "僅①②④",
@@ -355,8 +355,8 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "q": "有關因閉鎖性腦損傷（closed head injury）導致顱內壓升高的病人，其呼吸器設定的原則，下列何者錯誤？",
    "o": [
     "以容積或壓力為目標的通氣均可",
-    "可以較大潮氣容積來降PaCO2以降低顱內壓的突然升高",
-    "為了能降顱內壓，PaCO2越低越好",
+    "可以較大潮氣容積來降PaCO₂以降低顱內壓的突然升高",
+    "為了能降顱內壓，PaCO₂越低越好",
     "不加PEEP較好"
    ],
    "a": 2
@@ -393,11 +393,11 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "使用呼吸器的ARDS病人，由機器上的pressure volume loop看出病人的lower inflection point為8cm H2O，要為此病人設定PEEP時，則適當的選擇是：",
+   "q": "使用呼吸器的ARDS病人，由機器上的pressure volume loop看出病人的lower inflection point為8cm H₂O，要為此病人設定PEEP時，則適當的選擇是：",
    "o": [
-    "4 cm H2O",
-    "6 cm H2O",
-    "10 cm H2O",
+    "4 cm H₂O",
+    "6 cm H₂O",
+    "10 cm H₂O",
     "無法由以上資料做確定"
    ],
    "a": 2,
@@ -421,7 +421,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列那些特殊測試可在 Cardinal Bear 1000 T/ES 呼吸器執行？①P100 ②最大吸氣壓 ③f/VT ④食道壓",
+   "q": "下列那些特殊測試可在 Cardinal Bear 1000 T/ES 呼吸器執行？①P₁₀₀ ②最大吸氣壓 ③f/VT ④食道壓",
    "o": [
     "僅①②",
     "僅①②③",
@@ -450,7 +450,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "一位 ARDS 病人在利用壓力容積圖做肺擴張（recruitment）與放氣（derecruitment）的過程中，發現放氣的轉折點為 10 cm H2O，請問 PEEP 的設定為多少 cm H2O 較合適？",
+   "q": "一位 ARDS 病人在利用壓力容積圖做肺擴張（recruitment）與放氣（derecruitment）的過程中，發現放氣的轉折點為 10 cm H₂O，請問 PEEP 的設定為多少 cm H₂O 較合適？",
    "o": [
     "12～14",
     "15～17",
@@ -492,7 +492,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "病人使用呼吸器，測試管路順應性時，100 mL 容積測得壓力差為 33 cm H2O。給予病人 600 mL潮氣容積，吐氣末陽壓為 0 cm H2O，吸氣尖峰氣道壓力為 30 cm H2O。病人確實得到的潮氣容積為多少 mL？",
+   "q": "病人使用呼吸器，測試管路順應性時，100 mL 容積測得壓力差為 33 cm H₂O。給予病人 600 mL潮氣容積，吐氣末陽壓為 0 cm H₂O，吸氣尖峰氣道壓力為 30 cm H₂O。病人確實得到的潮氣容積為多少 mL？",
    "o": [
     "300",
     "400",
@@ -520,7 +520,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列那些參數顯示病人需要呼吸器輔助？①最大吸氣壓（Pimax）為 -16 cm H2O ②呼吸空氣時，PaO2 為 62 mm Hg ③72 公斤體重的男人肺活量為 2.3 升 ④PaCO2 為 80 mm Hg 且 pH 值為 7.18",
+   "q": "下列那些參數顯示病人需要呼吸器輔助？①最大吸氣壓（Pimax）為 -16 cm H₂O ②呼吸空氣時，PaO₂ 為 62 mm Hg ③72 公斤體重的男人肺活量為 2.3 升 ④PaCO₂ 為 80 mm Hg 且 pH 值為 7.18",
    "o": [
     "僅①④",
     "僅②③",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "病人使用輔助控制模式（ assist/control mode），PEEP設定 10 cm H2O，呼吸速率設定15次，此時測得病人每分鐘呼吸頻率為35次，何者不是病人呼吸過速的可能原因？",
+   "q": "病人使用輔助控制模式（ assist/control mode），PEEP設定 10 cm H₂O，呼吸速率設定15次，此時測得病人每分鐘呼吸頻率為35次，何者不是病人呼吸過速的可能原因？",
    "o": [
     "呼吸頻率設定過低",
     "靈敏度（sensitivity）設定不當",
@@ -776,7 +776,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "病患的 PaCO2從40急速上升至80 mm Hg，此時pH值大約改變多少？",
+   "q": "病患的 PaCO₂從40急速上升至80 mm Hg，此時pH值大約改變多少？",
    "o": [
     "下降0.1",
     "上升0.1",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "為避免急性呼吸窘迫症候群病人使用呼吸器導致的肺損傷，其氣道高原壓最好維持在多少 cmH2O？",
+   "q": "為避免急性呼吸窘迫症候群病人使用呼吸器導致的肺損傷，其氣道高原壓最好維持在多少 cmH₂O？",
    "o": [
     "31~35",
     "30 以下",
@@ -863,7 +863,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
     "尖峰吸氣壓（peak inspiratory pressure）",
     "呼吸次數",
     "吐氣末正壓（PEEP）",
-    "吸入氧氣濃度（FiO2）"
+    "吸入氧氣濃度（FiO₂）"
    ],
    "a": 3,
    "exp": "✅ (D) 每分鐘通氣量＝潮氣容積×呼吸次數。單獨調整 FiO₂ 改變送入氣體的氧濃度，沒有直接改變這兩個量。\n❌ (A) 壓力限制通氣下，改變尖峰吸氣壓會改變驅動壓與潮氣容積。\n❌ (B) 呼吸次數是計算每分鐘通氣量的直接因子。\n❌ (C) 固定尖峰吸氣壓時，改變 PEEP 會改變吸吐壓差及潮氣容積。\n📚 出處：小兒壓力限制通氣——氧合設定與每分鐘通氣量"
@@ -1012,7 +1012,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "心因性肺水腫病人使用100%氧氣及持續氣道陽壓治療時，其壓力之合理範圍為多少 cm H2O？",
+   "q": "心因性肺水腫病人使用100%氧氣及持續氣道陽壓治療時，其壓力之合理範圍為多少 cm H₂O？",
    "o": [
     "2~4",
     "5~7",
@@ -1041,8 +1041,8 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "type": "single",
    "q": "下列有關 mechanical insufflation-exsufflation 的敘述，何者錯誤？",
    "o": [
-    "insufflation 常用的壓力範圍為 30 至 60 cm H2O",
-    "exsufflation 常用的壓力範圍為 -30 至 -60 cm H2O",
+    "insufflation 常用的壓力範圍為 30 至 60 cm H₂O",
+    "exsufflation 常用的壓力範圍為 -30 至 -60 cm H₂O",
     "氣切的病人使用時應將氣囊（cuff）排空",
     "exsufflation 配合腹部推擠（abdominal thrust）一起治療，排痰效果會更好"
    ],
@@ -1084,8 +1084,8 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "q": "下列 Lifecare PLV-102 居家型陽壓呼吸器的何項設定會影響氧氣濃度的準確性？",
    "o": [
     "VT 500 mL",
-    "sensitivity + 5 cm H2O",
-    "FiO2 80%",
+    "sensitivity + 5 cm H₂O",
+    "FiO₂ 80%",
     "rate 30 bpm"
    ],
    "a": 2
@@ -1107,7 +1107,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "有位急性低血氧衰竭病人使用鼻罩式陽壓呼吸器，呼吸器設定為壓力支持 12 cm H2O、PEEP 5cm H2O，外接氧氣 6 L/min，病人無法閉口呼吸且覺得呼吸困難，呼吸為 30 bpm，心跳 130bpm，PaO2 為 50 mm Hg，請問下列何者為最合理的解決方法？",
+   "q": "有位急性低血氧衰竭病人使用鼻罩式陽壓呼吸器，呼吸器設定為壓力支持 12 cm H₂O、PEEP 5cm H₂O，外接氧氣 6 L/min，病人無法閉口呼吸且覺得呼吸困難，呼吸為 30 bpm，心跳 130bpm，PaO₂ 為 50 mm Hg，請問下列何者為最合理的解決方法？",
    "o": [
     "插入氣管內管，接上重症呼吸器",
     "改鼻罩為面罩",
@@ -1123,9 +1123,9 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "type": "single",
    "q": "承上題，採用上述處置且提高氧氣流速後，病人低血氧仍未改善，則下列處置何者最合適？",
    "o": [
-    "將 PEEP 調高至 10 cm H2O",
+    "將 PEEP 調高至 10 cm H₂O",
     "插入氣管內管，接上重症呼吸器",
-    "將壓力支持提高至 15 cm H2O",
+    "將壓力支持提高至 15 cm H₂O",
     "插入中央靜脈導管，測量壓力後積極給予水分"
    ],
    "a": 0

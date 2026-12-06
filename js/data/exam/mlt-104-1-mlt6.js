@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt6'] = {
     "細長桿菌",
     "皆可生長於L-J培養基",
     "具有厭水性、抗酸性及抗鹼性",
-    "CO2促進生長"
+    "CO₂促進生長"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：並非所有 Mycobacterium 皆可在 L-J 培養基生長，如 M. leprae 至今無法人工培養，故選項敘述錯誤。\n❌ (A) 正確，Mycobacterium 為細長桿菌。\n❌ (C) 正確，具厭水性、抗酸性及抗鹼性，可耐酸鹼脫色。\n❌ (D) 正確，部分菌種如 M. tuberculosis 生長需 5–10% CO2 促進。\n📚 出處：Murray et al., Medical Microbiology, Mycobacterium 章節；臨床微生物學「分枝桿菌培養特性」。"
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt6'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列腸內菌科細菌何者為H2S陰性？",
+   "q": "下列腸內菌科細菌何者為H₂S陰性？",
    "o": [
     "Edwardsiella spp.",
     "Salmonella spp.",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt6'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列何種試驗需要加10% FeCl3才能判讀？",
+   "q": "下列何種試驗需要加10% FeCl₃才能判讀？",
    "o": [
     "Arginine dihydrolase",
     "Lysine decarboxylase",
@@ -626,7 +626,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt6'] = {
     "indole",
     "catalase",
     "glucose利用",
-    "H2S"
+    "H₂S"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：Bacteroides fragilis 與 B. thetaiotaomicron 的關鍵區分試驗為 indole，B. thetaiotaomicron 產 indole 陽性，B. fragilis 為陰性。\n❌ (B) catalase 兩者皆陰性或不具鑑別力，無法區分。\n❌ (C) glucose 利用兩者皆可發酵，結果相同。\n❌ (D) H2S 兩者皆不產生明顯 H2S，不具區分價值。\n📚 出處：臨床微生物學「Bacteroides 菌屬鑑定表」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Anaerobic Gram-negative Bacilli 章節。"
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt6'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "檢體培養出革蘭氏陰性桿菌，其生化反應結果如下：TSI A/A；H2S陽性；Indole陽性；Urease陽性；Motility陽性。則此菌最可能為：",
+   "q": "檢體培養出革蘭氏陰性桿菌，其生化反應結果如下：TSI A/A；H₂S陽性；Indole陽性；Urease陽性；Motility陽性。則此菌最可能為：",
    "o": [
     "Klebsiella pneumoniae",
     "Shigella sonnei",

@@ -80,7 +80,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
     "白蛋白帶負電最多，所以向陽極移動最快",
     "C-reactive protein向陰極移動",
     "γ-globulin向陰極移動",
-    "Prealbumin介於白蛋白與α1-globulin之間"
+    "Prealbumin介於白蛋白與α₁-globulin之間"
    ],
    "a": 3,
    "exp": "✅ (D) 在 pH 8.6 血清蛋白電泳中，prealbumin 移動最快、跑在白蛋白之前（正極側），並非位於白蛋白與 α1-globulin 之間；故本敘述錯誤。\n❌ (A) 白蛋白等電點最低、帶負電最多，向陽極移動最快，敘述正確。\n❌ (B) CRP 屬急性期蛋白，位於 γ 區帶，向陰極移動，敘述正確。\n❌ (C) γ-globulin 接近等電點，電荷弱，向陰極（緩慢）移動，敘述正確。\n📚 出處：臨床生化學「血清蛋白電泳」：prealbumin 位於白蛋白前方"
@@ -820,7 +820,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "q": "估算具有生物活性的睪固酮（Testosterone）含量，應檢測血清睪固酮及下列何者？",
    "o": [
     "DHEA-S",
-    "E2",
+    "E₂",
     "LH",
     "SHBG"
    ],
@@ -831,12 +831,12 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "健康未懷孕的年輕女性體內，其Estrone（E1）、Estradiol（E2）與Estriol（E3）的生物活性，由高至低排列順序應為下列何者？",
+   "q": "健康未懷孕的年輕女性體內，其Estrone（E₁）、Estradiol（E₂）與Estriol（E₃）的生物活性，由高至低排列順序應為下列何者？",
    "o": [
-    "E1，E2，E3",
-    "E3，E2，E1",
-    "E2，E1，E3",
-    "E2，E3，E1"
+    "E₁，E₂，E₃",
+    "E₃，E₂，E₁",
+    "E₂，E₁，E₃",
+    "E₂，E₃，E₁"
    ],
    "a": 0,
    "alt": [
@@ -1031,10 +1031,10 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt3'] = {
    "type": "single",
    "q": "檢測代謝性酸中毒患者之血液檢體，下列何種變化最明顯？",
    "o": [
-    "Concentration of dissolved CO2（cdCO2）過量",
-    "Concentration of dissolved CO2（cdCO2）減少",
-    "Concentration of HCO3-（cHCO3-）過量",
-    "Concentration of HCO3-（cHCO3-）減少"
+    "Concentration of dissolved CO₂（cdCO₂）過量",
+    "Concentration of dissolved CO₂（cdCO₂）減少",
+    "Concentration of HCO₃⁻（cHCO₃⁻）過量",
+    "Concentration of HCO₃⁻（cHCO₃⁻）減少"
    ],
    "a": 3,
    "exp": "✅ (D) 代謝性酸中毒時，HCO3- 被非揮發酸消耗而下降，故 cHCO3- 明顯減少，為最典型變化。\n❌ (A) cdCO2 過量見於呼吸性酸中毒（CO2 蓄積），非代謝性酸中毒。\n❌ (B) cdCO2 減少屬代償性過度換氣之結果，但變化幅度不如 HCO3- 明顯。\n❌ (C) cHCO3- 應下降而非過量，方向錯誤。\n📚 出處：臨床生化學「酸鹼平衡」章節，代謝性酸中毒之檢驗變化"

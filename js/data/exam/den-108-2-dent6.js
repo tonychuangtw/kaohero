@@ -741,8 +741,8 @@ window.APP_EXAM_PAPERS['den-108-2-dent6'] = {
    "o": [
     "有白血病病史的患者，牙科治療前皆須先驗血來掌握身體狀況",
     "白血病緩解患者（remission patient）之根管治療是禁忌症",
-    "浸潤麻醉及齲齒牙體復形時，血小板需有50,000/mm3以上",
-    "絕對嗜中性白血球數（absolute neutrophil count; ANC）在2,000/mm3時，應延後所有的牙科治療"
+    "浸潤麻醉及齲齒牙體復形時，血小板需有50,000/mm³以上",
+    "絕對嗜中性白血球數（absolute neutrophil count; ANC）在2,000/mm³時，應延後所有的牙科治療"
    ],
    "a": 2,
    "exp": "✅ (C) 浸潤麻醉與一般牙體復形屬輕度侵入處置，血小板數需在 50,000/mm³ 以上才可安全進行。\n❌ (A) 已完全緩解且停藥多年的病人不一定每次治療都要驗血，需依病況判斷。\n❌ (B) 緩解期病人接受根管治療並非禁忌，反而應盡量以根管治療保留牙齒避免拔牙。\n❌ (D) 絕對嗜中性球數 2,000/mm³ 屬正常範圍，可正常進行牙科治療；低於 1,000 才需延後。\n📚 出處：Little and Falace's Dental Management of the Medically Compromised Patient，白血病章節"

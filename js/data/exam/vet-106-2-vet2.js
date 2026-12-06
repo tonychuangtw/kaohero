@@ -37,7 +37,7 @@ window.APP_EXAM_PAPERS['vet-106-2-vet2'] = {
    "o": [
     "白蛋白（albumin）",
     "球蛋白（globulin）",
-    "α -酸性醣蛋白（α -acid glycoprotein）1 1",
+    "α₁-酸性醣蛋白（α₁-acid glycoprotein）",
     "脂蛋白（lipoprotein）"
    ],
    "a": 0,
@@ -91,7 +91,7 @@ window.APP_EXAM_PAPERS['vet-106-2-vet2'] = {
    "type": "single",
    "q": "下列何者屬於藥效學之範圍？",
    "o": [
-    "藥物之EC",
+    "藥物之EC₅₀",
     "藥物之Cmax",
     "藥物之半衰期",
     "藥物之廓清率"
@@ -190,7 +190,7 @@ window.APP_EXAM_PAPERS['vet-106-2-vet2'] = {
    "o": [
     "curare",
     "T-61",
-    "CO",
+    "CO₂",
     "hydrogen cyanide"
    ],
    "a": 2,
@@ -287,9 +287,9 @@ window.APP_EXAM_PAPERS['vet-106-2-vet2'] = {
    "q": "Digitalis的強心作用機制是：",
    "o": [
     "抑制phosphodiesterase",
-    "結合於β -adrenergic receptors",
-    "促進Na+-Ca++ATPase",
-    "抑制Na+, K+-ATPase"
+    "結合於β₁-adrenergic receptors",
+    "促進Na⁺-Ca⁺⁺ATPase",
+    "抑制Na⁺, K⁺-ATPase"
    ],
    "a": 3,
    "exp": "✅ (D) Digitalis 抑制心肌 Na⁺／K⁺-ATPase，使細胞內鈉上升，鈉鈣交換器排出的鈣減少。可供收縮的鈣因而增加。\n❌ (A) 抑制磷酸二酯酶是 amrinone 等正性肌力藥的機制。\n❌ (B) Dobutamine 主要藉刺激 β₁ 受體增強心肌收縮。\n❌ (C) 鈉鈣交換器利用鈉濃度梯度運作，本身不是 ATPase。\n📚 出處：心血管藥理學－強心苷、鈉鉀幫浦與鈉鈣交換"
@@ -412,7 +412,7 @@ window.APP_EXAM_PAPERS['vet-106-2-vet2'] = {
    "q": "Zileuton降低leukotrienes的作用機制是：",
    "o": [
     "抑制cyclooxygenase",
-    "抑制phospholipase A",
+    "抑制phospholipase A₂",
     "抑制diacylglycerol lipase",
     "抑制lipoxygenase"
    ],
@@ -428,7 +428,7 @@ window.APP_EXAM_PAPERS['vet-106-2-vet2'] = {
     "抑制胃酸分泌的作用優於質子幫浦抑制劑",
     "不具全身性作用",
     "不經肝臟代謝",
-    "具有類似prostaglandin E 的作用"
+    "具有類似prostaglandin E₁的作用"
    ],
    "a": 3,
    "exp": "✅ (D) Misoprostol 是前列腺素 E₁ 類似物，可補償 NSAID 抑制前列腺素合成後減弱的胃黏膜防禦，增加黏液與碳酸氫根分泌。\n❌ (A) 保護作用不以抑酸強度超過質子幫浦抑制劑為前提。\n❌ (B) 它也有全身性作用，例如促進子宮收縮。\n❌ (C) 藥物會代謝，其胃保護效果取決於前列腺素受體作用。\n📚 出處：胃腸藥理學－前列腺素類似物與 NSAID 相關胃潰瘍"
@@ -552,7 +552,7 @@ window.APP_EXAM_PAPERS['vet-106-2-vet2'] = {
    "q": "關於ketoprofen之敘述，下列何者錯誤？",
    "o": [
     "為選擇性cyclooxygenase抑制劑",
-    "可阻斷leukotriene B 之生合成",
+    "可阻斷leukotriene B₄之生合成",
     "促進蛋白多醣（proteoglycan）之生合成",
     "對發炎關節具有消炎作用"
    ],
@@ -576,7 +576,7 @@ window.APP_EXAM_PAPERS['vet-106-2-vet2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "血管升壓素II（angiotensin II）有二個受體亞型，下列何者是AT 受體的拮抗劑？",
+   "q": "血管升壓素II（angiotensin II）有二個受體亞型，下列何者是AT₁受體的拮抗劑？",
    "o": [
     "losartan",
     "aliskiren",
@@ -590,7 +590,7 @@ window.APP_EXAM_PAPERS['vet-106-2-vet2'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列有關H -抗組織胺的敘述，何者正確？",
+   "q": "下列有關H₂-抗組織胺的敘述，何者正確？",
    "o": [
     "常用於治療過敏反應",
     "無法口服投予",
@@ -606,7 +606,7 @@ window.APP_EXAM_PAPERS['vet-106-2-vet2'] = {
    "type": "single",
    "q": "糖質腎上腺皮質素酮（glucocorticoids）於藥理劑量時的消炎作用之機制為何？",
    "o": [
-    "抑制磷脂酶A （phospholipase A ）2 2",
+    "抑制磷脂酶A₂（phospholipase A₂）",
     "抑制酪胺酸激酶（tyrosine kinase）",
     "抑制血管加壓素轉化酶（angiotensin converting enzyme）",
     "抑制protein kinase G"
@@ -1055,7 +1055,7 @@ window.APP_EXAM_PAPERS['vet-106-2-vet2'] = {
     "ochratoxin",
     "phallotoxin",
     "zearalenone",
-    "aflatoxin B"
+    "aflatoxin B₁"
    ],
    "a": 0,
    "exp": "✅ (A) 赭麴毒素以 ochratoxin A 為代表，其主要標的器官是腎臟，可損傷近端腎小管上皮。\n❌ (B) Phallotoxin 是毒菇毒素，可結合肌動蛋白，並非典型腎毒性黴菌毒素。\n❌ (C) Zearalenone 具有類雌激素作用，典型病變集中於生殖系統。\n❌ (D) 黃麴毒素 B₁ 的代表性毒性是肝損傷與致癌性。\n📚 出處：獸醫毒理學－黴菌毒素的標的器官"

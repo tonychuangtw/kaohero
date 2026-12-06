@@ -410,7 +410,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt1'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "攝氏37度1大氣壓下，氧與二氧化碳的溶解係數分別為0.0244、0.592 mL/mm Hg/mL H 2O；在1/2大氣壓下，二氧化碳的溶解係數約為氧的多少倍？",
+   "q": "攝氏37度1大氣壓下，氧與二氧化碳的溶解係數分別為0.0244、0.592 mL/mm Hg/mL H₂O；在1/2大氣壓下，二氧化碳的溶解係數約為氧的多少倍？",
    "o": [
     "12.5",
     "25",
@@ -466,7 +466,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt1'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "有關正常直立個體通氣－灌流值（ ）的敘述，下列何者正確？①由肺尖到肺底 值漸增 ②值越高部位PCO 2越低 ③ 值越高部位PO 2越高",
+   "q": "有關正常直立個體通氣－灌流值（）的敘述，下列何者正確？①由肺尖到肺底 值漸增 ②值越高部位PCO₂越低 ③ 值越高部位PO₂越高",
    "o": [
     "①②③",
     "僅①②",
@@ -535,7 +535,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt1'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "當動脈血pH為7.3，PaCO 2為27 mm Hg，此人可能是：",
+   "q": "當動脈血pH為7.3，PaCO₂為27 mm Hg，此人可能是：",
    "o": [
     "代謝性酸中毒",
     "代謝性鹼中毒",
@@ -577,7 +577,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "已知一位病人P ĒCO 2 = 26.7 mm Hg、PaCO 2 = 40 mm Hg、P ACO 2 = 40 mm Hg，一小時後測得P ĒCO 2 =13.3 mm Hg、PaCO 2 = 40 mm Hg、P ACO 2 = 20 mm Hg，可能導致此現象的成因為何？",
+   "q": "已知一位病人PĒCO₂ = 26.7 mm Hg、PaCO₂ = 40 mm Hg、PACO₂ = 40 mm Hg，一小時後測得PĒCO₂ =13.3 mm Hg、PaCO₂ = 40 mm Hg、PACO₂ = 20 mm Hg，可能導致此現象的成因為何？",
    "o": [
     "increased anatomical dead space",
     "increased alveolar dead space",
@@ -618,7 +618,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt1'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "身高160公分之28歲女性病患，其肺功能檢查結果顯示：FEV 1/FVC為65%，用力肺活量（FVC）為預測值的80%，第一秒用力吐氣容積（FEV 1）為預測值的45%，則此受試者的肺功能診斷可能為下列何者？",
+   "q": "身高160公分之28歲女性病患，其肺功能檢查結果顯示：FEV₁/FVC為65%，用力肺活量（FVC）為預測值的80%，第一秒用力吐氣容積（FEV₁）為預測值的45%，則此受試者的肺功能診斷可能為下列何者？",
    "o": [
     "正常",
     "阻塞性肺病（obstructive lung disease）",
@@ -660,8 +660,8 @@ window.APP_EXAM_PAPERS['rt-114-2-rt1'] = {
    "type": "single",
    "q": "下列何種狀況，身體可能會有發紺（cyanosis）現象？",
    "o": [
-    "貧血患者SaO 2 82%，deoxygenated Hb 4.2 g/dL",
-    "一氧化碳中毒PaO 2= 50 mm Hg，deoxygenated Hb 4 g/dL",
+    "貧血患者SaO₂ 82%，deoxygenated Hb 4.2 g/dL",
+    "一氧化碳中毒PaO₂= 50 mm Hg，deoxygenated Hb 4 g/dL",
     "心衰竭病患，deoxygenated Hb 6 g/dL",
     "紅血球增多症（polycythemia），血中氧氣含量19.5 mL/dL，deoxygenated Hb 3.5 g/dL"
    ],
@@ -690,7 +690,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt1'] = {
    "o": [
     "心衰竭引起之肺動脈高壓",
     "高海拔肺水腫",
-    "使用呼吸器時氣道壓大於30 cm H 2O",
+    "使用呼吸器時氣道壓大於30 cm H₂O",
     "使用呼吸器時潮氣容積5 mL/kg"
    ],
    "a": 3,
@@ -755,11 +755,11 @@ window.APP_EXAM_PAPERS['rt-114-2-rt1'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列有關胎兒動脈血氧氣含量及運送（fetal O 2 content and oxygen delievery）的敘述，何者正確？",
+   "q": "下列有關胎兒動脈血氧氣含量及運送（fetal O₂ content and oxygen delievery）的敘述，何者正確？",
    "o": [
     "胎兒動脈血氧氣含量及運送與成人相當",
     "臍動脈血氧氣分壓為30 mm Hg，臍靜脈血氧氣分壓為19 mm Hg",
-    "胎兒血紅素（fetal Hemoglobin, HbF）的P 50（血紅素50%飽和時的氧氣分壓）高於成人血紅素（HbA）",
+    "胎兒血紅素（fetal Hemoglobin, HbF）的P₅₀（血紅素50%飽和時的氧氣分壓）高於成人血紅素（HbA）",
     "胎兒的血紅素濃度較成人低"
    ],
    "a": 0
@@ -796,7 +796,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt1'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "關於最大自主通氣量（maximum voluntary ventilation, MVV），下列敘述何者正確？①單位時間內以最大量進行最深最快的盡全力所得到最大通氣量 ②推估MVV=V T*RR ③推估MVV相當於FEV 1的40倍 ④推估MVV=肺活量3倍",
+   "q": "關於最大自主通氣量（maximum voluntary ventilation, MVV），下列敘述何者正確？①單位時間內以最大量進行最深最快的盡全力所得到最大通氣量 ②推估MVV=VT*RR ③推估MVV相當於FEV₁的40倍 ④推估MVV=肺活量3倍",
    "o": [
     "①②",
     "③④",
@@ -868,10 +868,10 @@ window.APP_EXAM_PAPERS['rt-114-2-rt1'] = {
    "type": "single",
    "q": "呼吸性酸中毒（respiratory acidosis）時的動脈血氣體分析結果，最有可能是下列何種組合？",
    "o": [
-    "PaCO 上升，[HCO -]上升2 3",
-    "PaCO 下降，[HCO -]上升2 3",
-    "PaCO 上升，[HCO -]下降2 3",
-    "PaCO 下降，[HCO -]下降2 3"
+    "PaCO₂上升，[HCO₃⁻]上升",
+    "PaCO₂下降，[HCO₃⁻]上升",
+    "PaCO₂上升，[HCO₃⁻]下降",
+    "PaCO₂下降，[HCO₃⁻]下降"
    ],
    "a": 0,
    "fig": "img/q/114090_313_0901_62.webp"
@@ -923,9 +923,9 @@ window.APP_EXAM_PAPERS['rt-114-2-rt1'] = {
    "type": "single",
    "q": "Dobutamine用於治療心衰竭的作用機制為何？",
    "o": [
-    "（R）-isomer dobutamine可活化β 1及β 2 adrenergic receptors產生強心作用",
-    "（S）-isomer dobutamine可活化α 1及β 2 adrenergic receptors產生升壓作用",
-    "活化β 2 adrenergic receptors之作用可刺激血管收縮",
+    "（R）-isomer dobutamine可活化β₁及β₂ adrenergic receptors產生強心作用",
+    "（S）-isomer dobutamine可活化α₁及β₂ adrenergic receptors產生升壓作用",
+    "活化β₂ adrenergic receptors之作用可刺激血管收縮",
     "dobutamine之強心作用不會引發心律不整危險"
    ],
    "a": 0,
@@ -1062,10 +1062,10 @@ window.APP_EXAM_PAPERS['rt-114-2-rt1'] = {
    "type": "single",
    "q": "下列交感神經用藥，其藥理作用敘述何者正確？",
    "o": [
-    "phenylephrine抑制α 1受體",
-    "methyldopa活化α 1受體",
-    "prazosin抑制α 1受體",
-    "albuterol活化α 1受體"
+    "phenylephrine抑制α₁受體",
+    "methyldopa活化α₁受體",
+    "prazosin抑制α₁受體",
+    "albuterol活化α₁受體"
    ],
    "a": 2,
    "exp": "✅ (C) Prazosin 是選擇性 α₁ 受體阻斷劑，可減弱血管平滑肌收縮，使周邊血管阻力下降。\n❌ (A) Phenylephrine 會刺激 α₁ 受體，引起血管收縮。\n❌ (B) Methyldopa 的活性代謝物主要刺激中樞 α₂ 受體，降低交感神經輸出。\n❌ (D) Albuterol 主要刺激 β₂ 受體，使支氣管平滑肌舒張。\n📚 出處：自主神經藥理學的腎上腺素受體促效劑與阻斷劑"

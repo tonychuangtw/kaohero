@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph2'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "在Volhard method中，以Fe(III)做為指示劑，再以NH4SCN進行反滴定。氯化物產生的氯化銀須以下列何物包覆，以免溶解而造成誤差？",
+   "q": "在Volhard method中，以Fe(III)做為指示劑，再以NH₄SCN進行反滴定。氯化物產生的氯化銀須以下列何物包覆，以免溶解而造成誤差？",
    "o": [
     "sodium carboxymethyl cellulose",
     "nitrobenzene",
@@ -94,7 +94,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph2'] = {
     "Zn2+ + 2e- → Zn",
     "Fe3+ + e-→ Fe2+",
     "MnO - + 8H+ + 5e- → Mn2+ + 4H O4 2",
-    "I + 2e- → 2I-"
+    "I₂ + 2e⁻ → 2I⁻"
    ],
    "a": 0,
    "exp": "✅ (A) Zn²⁺/Zn 的標準還原電位為 −0.76 V，是四者中最低，代表鋅最易被氧化、還原性最強。\n❌ (B) Fe³⁺/Fe²⁺ 約 +0.77 V。\n❌ (C) MnO₄⁻/Mn²⁺ 約 +1.51 V，是強氧化劑。\n❌ (D) I₂/I⁻ 約 +0.54 V。\n📚 出處：標準還原電位表；分析化學氧化還原章"
@@ -175,10 +175,10 @@ window.APP_EXAM_PAPERS['pha-110-1-ph2'] = {
    "type": "single",
    "q": "在prednisolone acetate（如下圖）之紅外光光譜中，下列何者最可能為1、2號羰基（carbonyl group）之吸收峰位置？",
    "o": [
-    "1610 cm-1；1780 cm-1",
-    "1710 cm-1；1660 cm-1",
-    "1660 cm-1；1710 cm-1",
-    "1780 cm-1；1610 cm-1"
+    "1610 cm⁻¹；1780 cm⁻¹",
+    "1710 cm⁻¹；1660 cm⁻¹",
+    "1660 cm⁻¹；1710 cm⁻¹",
+    "1780 cm⁻¹；1610 cm⁻¹"
    ],
    "a": 2,
    "exp": "✅ (C) prednisolone acetate 的 A 環 3-位屬 α,β-不飽和酮（交叉共軛雙烯酮），共振使 C=O 伸縮吸收往低波數移至約 1660 cm⁻¹；C-21 的乙酸酯羰基則無共軛，出現在約 1710～1740 cm⁻¹。\n❌ (A) 1610 cm⁻¹ 主要是 C=C 伸縮，1780 cm⁻¹ 屬張力環內酯，兩者皆不符本結構的兩個羰基。\n❌ (B) 兩個數值對調，把共軛酮與酯的位置寫反。\n❌ (D) 1780 與 1610 cm⁻¹ 均非本結構羰基的特徵位置。\n📚 出處：儀器分析，紅外光光譜特性吸收表",
@@ -188,7 +188,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph2'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "利用 MeOH-d 作為溶劑所測得之13C-核磁共振譜中，其溶劑呈現之訊號為何？",
+   "q": "利用 MeOH-d₄ 作為溶劑所測得之¹³C-核磁共振譜中，其溶劑呈現之訊號為何？",
    "o": [
     "triplet",
     "quartet",
@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "含一個氯原子之化合物，其EIMS圖譜中之分子離子峰[M]+與[M+2]+之訊號強度比為何？",
+   "q": "含一個氯原子之化合物，其EIMS圖譜中之分子離子峰[M]⁺與[M+2]⁺之訊號強度比為何？",
    "o": [
     "1：1",
     "2：1",
@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "利用HPLC定量飲料中之維生素B2（riboflavin）含量時，下列何種偵測器有最好的選擇性？",
+   "q": "利用HPLC定量飲料中之維生素B₂（riboflavin）含量時，下列何種偵測器有最好的選擇性？",
    "o": [
     "UV detector",
     "fluorescence detector",
@@ -547,7 +547,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph2'] = {
    "o": [
     "與流速成反比",
     "與capacity factor（k'）成反比",
-    "與void time（t0）成反比",
+    "與void time（t₀）成反比",
     "與滯留容積（VR）成反比"
    ],
    "a": 0,
@@ -575,7 +575,7 @@ window.APP_EXAM_PAPERS['pha-110-1-ph2'] = {
    "o": [
     "主要分析有機化合物",
     "燃料為氫氣／空氣",
-    "對CO2及SO2之靈敏度佳",
+    "對CO₂及SO₂之靈敏度佳",
     "會破壞檢體"
    ],
    "a": 2,

@@ -176,7 +176,7 @@ window.APP_EXAM_PAPERS['vet-107-1-vet2'] = {
    "type": "single",
    "q": "Morphine 之止痛作用主要透過活化何種受體造成？",
    "o": [
-    "多巴胺D2受體",
+    "多巴胺D₂受體",
     "δ受體",
     "µ受體",
     "κ受體"
@@ -272,10 +272,10 @@ window.APP_EXAM_PAPERS['vet-107-1-vet2'] = {
    "type": "single",
    "q": "Digitalis增強心肌細胞收縮力的作用機制為：",
    "o": [
-    "抑制Ca++從肌漿網釋出",
+    "抑制Ca⁺⁺從肌漿網釋出",
     "增強cAMP的產生",
-    "降低細胞內Na+濃度",
-    "抑制Na+, K+-ATPase"
+    "降低細胞內Na⁺濃度",
+    "抑制Na⁺, K⁺-ATPase"
    ],
    "a": 3,
    "exp": "✅ (D) Digitalis 抑制 Na⁺/K⁺-ATPase，使細胞內 Na⁺ 增加，Na⁺/Ca²⁺ 交換器排鈣減少。肌漿網可儲存並釋出更多 Ca²⁺，收縮力因而增強。\n❌ (A) 抑制肌漿網釋鈣會削弱心肌收縮。\n❌ (B) 增加 cAMP 是 β₁ 致效劑的機制，並非 digitalis 的起始作用。\n❌ (C) 鈉鉀幫浦受抑制後，細胞內 Na⁺ 濃度會上升。\n📚 出處：強心配糖體－鈉鉀幫浦與鈉鈣交換"
@@ -298,7 +298,7 @@ window.APP_EXAM_PAPERS['vet-107-1-vet2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列藥物均能增強心肌收縮力，何者屬於β1-agonist？",
+   "q": "下列藥物均能增強心肌收縮力，何者屬於β₁-agonist？",
    "o": [
     "digoxin",
     "dobutamine",
@@ -436,7 +436,7 @@ window.APP_EXAM_PAPERS['vet-107-1-vet2'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列何者最適合用於治療H2-受體拮抗劑無效的消化性潰瘍？",
+   "q": "下列何者最適合用於治療H₂-受體拮抗劑無效的消化性潰瘍？",
    "o": [
     "loperamide",
     "metoclopramide",
@@ -469,7 +469,7 @@ window.APP_EXAM_PAPERS['vet-107-1-vet2'] = {
     "acetylcholine",
     "gastrin",
     "diphenoxylate",
-    "prostaglandin E2"
+    "prostaglandin E₂"
    ],
    "a": 3,
    "exp": "✅ (D) 前列腺素 E₂ 活化胃壁細胞的 EP₃ 受體，可降低 cAMP，抑制胃酸分泌。\n❌ (A) 乙醯膽鹼刺激胃壁細胞的 M₃ 受體，促進胃酸分泌。\n❌ (B) 胃泌素可刺激組織胺釋放及胃壁細胞活動，使胃酸增加。\n❌ (C) Diphenoxylate 作用於腸道鴉片受體，主要藉減慢蠕動來止瀉。\n📚 出處：胃腸藥理學－胃壁細胞分泌胃酸的受體調節"
@@ -576,7 +576,7 @@ window.APP_EXAM_PAPERS['vet-107-1-vet2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為非選擇性cyclooxygenase抑制劑，此外亦可阻斷leukotriene B4之合成而增加其消炎效力？",
+   "q": "下列何者為非選擇性cyclooxygenase抑制劑，此外亦可阻斷leukotriene B₄之合成而增加其消炎效力？",
    "o": [
     "ketoprofen",
     "carprofen",
@@ -648,8 +648,8 @@ window.APP_EXAM_PAPERS['vet-107-1-vet2'] = {
    "type": "single",
    "q": "Piroxicam屬於下列那一類藥物？",
    "o": [
-    "H1-抗組織胺",
-    "H2-抗組織胺",
+    "H₁-抗組織胺",
+    "H₂-抗組織胺",
     "非類固醇消炎藥",
     "利尿劑"
    ],
@@ -914,7 +914,7 @@ window.APP_EXAM_PAPERS['vet-107-1-vet2'] = {
    "type": "single",
    "q": "下列有關抗腫瘤藥物之敘述，何者正確？",
    "o": [
-    "藥物對位於細胞週期G0之腫瘤細胞的毒殺效果最佳",
+    "藥物對位於細胞週期G₀之腫瘤細胞的毒殺效果最佳",
     "在每個劑量下藥物能毒殺固定數目的腫瘤細胞",
     "藥物因為能迅速毒殺腫瘤細胞故很少產生抗藥性",
     "藥物投予劑量大多依體表面積計算"

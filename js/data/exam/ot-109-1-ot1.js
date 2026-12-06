@@ -767,7 +767,7 @@ window.APP_EXAM_PAPERS['ot-109-1-ot1'] = {
     "溶解於血漿",
     "與血紅素（hemoglobin）結合",
     "溶解於紅血球的細胞質",
-    "碳酸氫根離子（HCO3-）"
+    "碳酸氫根離子（HCO₃⁻）"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：二氧化碳約70%在紅血球內經碳酸酐酶催化形成HCO3-，為主要運送型式。\n❌ (A) 溶解於血漿約占7%。\n❌ (B) 與血紅素結合約占23%。\n❌ (C) 溶解於紅血球細胞質比例極少。\n📚 出處：Guyton《Textbook of Medical Physiology》二氧化碳運送章節。"
@@ -1131,7 +1131,7 @@ window.APP_EXAM_PAPERS['ot-109-1-ot1'] = {
     "胃泌素（gastrin）主要是小腸分泌",
     "膽囊收縮素（CCK）可以促進胃泌素（gastrin）的分泌",
     "胃抑制胜肽（gastrin inhibitory peptide）主要由胃分泌",
-    "胰泌素（secretin）可以促進碳酸氫根離子（HCO3-）的分泌"
+    "胰泌素（secretin）可以促進碳酸氫根離子（HCO₃⁻）的分泌"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：胰泌素（secretin）由小腸S細胞分泌，作用於胰管細胞，促進碳酸氫根離子（HCO3-）分泌，中和胃酸，敘述正確。\n❌ (A) 胃泌素主要由胃竇G細胞分泌，非小腸。\n❌ (B) CCK會抑制胃泌素分泌並抑制胃排空，非促進。\n❌ (C) GIP主要由小腸K細胞分泌，非胃。\n📚 出處：Guyton《Textbook of Medical Physiology》腸胃道荷爾蒙與胰泌素章節。"

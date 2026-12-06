@@ -270,7 +270,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "有關發紺（cyanosis），下列何者正確？①cyanosis 好發於口唇、手指甲床等皮膚較薄、色素較少和毛細血管較豐富的部位 ②病人血紅素濃度正常者，若 SaO2 ≦ 85％ 時，cyanosis 即顯而易見 ③若病人血紅素濃度增多達 18 g/dL 時，雖然 SaO2 ＞ 85％ 也可以出現 cyanosis ④口唇有無發紺可以作為周圍型與中心性發紺的鑑別點",
+   "q": "有關發紺（cyanosis），下列何者正確？①cyanosis 好發於口唇、手指甲床等皮膚較薄、色素較少和毛細血管較豐富的部位 ②病人血紅素濃度正常者，若 SaO₂ ≦ 85％ 時，cyanosis 即顯而易見 ③若病人血紅素濃度增多達 18 g/dL 時，雖然 SaO₂ ＞ 85％ 也可以出現 cyanosis ④口唇有無發紺可以作為周圍型與中心性發紺的鑑別點",
    "o": [
     "僅①②④",
     "僅①③④",
@@ -313,8 +313,8 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
    "type": "single",
    "q": "下列那一種肺功能檢查的結果，不會在慢性阻塞性肺疾患者出現？",
    "o": [
-    "第一秒用力吐氣容積（FEV1）減低",
-    "第一秒用力吐氣容積與用力肺活量比值（FEV1/FVC）正常",
+    "第一秒用力吐氣容積（FEV₁）減低",
+    "第一秒用力吐氣容積與用力肺活量比值（FEV₁/FVC）正常",
     "殘餘容積（residual volume）增加",
     "尖峰吐氣流量（peak expiratory flow）減低"
    ],
@@ -339,7 +339,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "肺功能檢查顯示：FVC為90%預測值，FEV1為70%預測值，FEV1/ FVC為68%， 則此病人最可能的狀況為何？",
+   "q": "肺功能檢查顯示：FVC為90%預測值，FEV₁為70%預測值，FEV₁/ FVC為68%， 則此病人最可能的狀況為何？",
    "o": [
     "正常",
     "重症肌無力",
@@ -422,12 +422,12 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "有關血中一氧化碳（CO）與氧氣（O2）之敘述，何者正確？",
+   "q": "有關血中一氧化碳（CO）與氧氣（O₂）之敘述，何者正確？",
    "o": [
     "相似之溶解係數（solubility coefficient）",
     "相似之血紅素結合力",
-    "CO比O2血紅素結合力強100倍",
-    "O2比CO血紅素結合力強100倍"
+    "CO比O₂血紅素結合力強100倍",
+    "O₂比CO血紅素結合力強100倍"
    ],
    "a": 0,
    "exp": "✅ (A) CO 與 O₂ 在體液中的物理溶解係數相近。物理溶解度與氣體對血紅素的化學親和力是兩種不同性質。\n❌ (B) 血紅素對 CO 的親和力遠高於對 O₂ 的親和力。\n❌ (C) 常用生理估值約為 200～250 倍，100 倍偏低。\n❌ (D) 親和力較強的是 CO，此項將方向顛倒。\n📚 出處：呼吸氣體的物理溶解與[一氧化碳對血紅素的相對親和力](https://www.epa.gov/sites/default/files/2014-11/documents/carbon_monoxide_final_volume8_2010.pdf)"
@@ -535,7 +535,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "根據下列那些資訊可算出氧氣鋼瓶的使用時間？①gas flow ②cylinder size ③cylinder pressure④O2 devices",
+   "q": "根據下列那些資訊可算出氧氣鋼瓶的使用時間？①gas flow ②cylinder size ③cylinder pressure④O₂ devices",
    "o": [
     "僅②③④",
     "僅①③④",
@@ -577,7 +577,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Asthma病人使用空氣引入型面罩（air-entrainment mask），FiO2：24%，O2 flow rate：5L/min，使用鋼瓶為H型，鋼瓶壓力為1000 psig，此氧氣鋼瓶可使用幾分鐘？",
+   "q": "Asthma病人使用空氣引入型面罩（air-entrainment mask），FiO₂：24%，O₂ flow rate：5L/min，使用鋼瓶為H型，鋼瓶壓力為1000 psig，此氧氣鋼瓶可使用幾分鐘？",
    "o": [
     "280",
     "482",
@@ -659,12 +659,12 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "慢性阻塞性肺疾患者，痰液黏稠，無使用氧氣下 SpO2 = 88％，下列何種氧氣裝置最適合此病患？",
+   "q": "慢性阻塞性肺疾患者，痰液黏稠，無使用氧氣下 SpO₂ = 88％，下列何種氧氣裝置最適合此病患？",
    "o": [
-    "venturi-mask，FiO2：35％",
-    "heated pneumatic jet nebulizer，FiO2：28％",
-    "simple mask，O2 flow rate：6 Lpm",
-    "nasal cannula+humidifier，O2 flow rate：3 Lpm"
+    "venturi-mask，FiO₂：35％",
+    "heated pneumatic jet nebulizer，FiO₂：28％",
+    "simple mask，O₂ flow rate：6 Lpm",
+    "nasal cannula+humidifier，O₂ flow rate：3 Lpm"
    ],
    "a": 1,
    "exp": "✅ (B) 題中需兼顧低血氧與黏稠痰液。加熱噴霧器可提供濕化氣體，並從較低的 28% 氧濃度開始，依血氧及血氣調整。\n❌ (A) 文丘里面罩可控制濃度，但此設定未處理濕化需求。\n❌ (C) 簡單面罩的實際吸入氧濃度受病人吸氣流量影響。\n❌ (D) 低流量鼻套管的氧濃度較不固定，一般濕化瓶的濕化能力也較有限。\n📚 出處：COPD 的控制性氧療與氣體濕化"
@@ -673,7 +673,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "醫師開立醫囑，給予一個 33 歲術後中度低氧血症（PaO2 = 52 mm Hg）的病人以 simple mask的方式流量 2 L/min 給與氧氣，則您將如何處理？",
+   "q": "醫師開立醫囑，給予一個 33 歲術後中度低氧血症（PaO₂ = 52 mm Hg）的病人以 simple mask的方式流量 2 L/min 給與氧氣，則您將如何處理？",
    "o": [
     "依醫囑執行",
     "建議改為鼻套管，流量為 2 L/min",
@@ -701,7 +701,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可引起氧氣混合器（oxygen blenders）故障？①不平均的氣源壓力 ②氧氣混合器內的水分 ③設定的 FiO2 過低 ④設定的 FiO2 過高",
+   "q": "下列何者可引起氧氣混合器（oxygen blenders）故障？①不平均的氣源壓力 ②氧氣混合器內的水分 ③設定的 FiO₂ 過低 ④設定的 FiO₂ 過高",
    "o": [
     "僅②④",
     "僅①②",
@@ -948,7 +948,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Bird Mark 系列呼吸器，唯一壓力提供可達 200 cm H2O 者為何機型？",
+   "q": "Bird Mark 系列呼吸器，唯一壓力提供可達 200 cm H₂O 者為何機型？",
    "o": [
     "7",
     "8",
@@ -1032,11 +1032,11 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "某病人因慢性阻塞性肺疾（COPD）急性發作，使用非侵襲性正壓通氣（noninvasive positivepressure ventilation，NPPV）設定完後，抽動脈血分析 PaO2 = 70 mm Hg，PaCO2 = 65 mmHg，PH = 7.20，HCO3- = 48，此時應如何調整呼吸器設定？",
+   "q": "某病人因慢性阻塞性肺疾（COPD）急性發作，使用非侵襲性正壓通氣（noninvasive positivepressure ventilation，NPPV）設定完後，抽動脈血分析 PaO₂ = 70 mm Hg，PaCO₂ = 65 mmHg，PH = 7.20，HCO₃⁻ = 48，此時應如何調整呼吸器設定？",
    "o": [
-    "提高進氣正壓（IPAP）以 PaCO2 降到 35-45 mm Hg為目標",
+    "提高進氣正壓（IPAP）以 PaCO₂ 降到 35-45 mm Hg為目標",
     "提高進氣正壓（IPAP）以 pH 提高到 7.35-7.45 為目標",
-    "提高吐氣正壓（EPAP）以 PaCO2 降到 35-45 mm Hg為目標",
+    "提高吐氣正壓（EPAP）以 PaCO₂ 降到 35-45 mm Hg為目標",
     "提高吐氣正壓（EPAP）以 pH 提高到 7.35-7.45 為目標"
    ],
    "a": 1
@@ -1060,10 +1060,10 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
    "type": "single",
    "q": "有關空氣引入型面罩（venturi-mask）使用，下列敘述何者錯誤？",
    "o": [
-    "為維持固定之FiO2，總氣體流量應大於病患吸氣時的氣體流量",
-    "設定之FiO2越高，總氣體流量將減少",
+    "為維持固定之FiO₂，總氣體流量應大於病患吸氣時的氣體流量",
+    "設定之FiO₂越高，總氣體流量將減少",
     "引氣孔（Entrainment port）如阻塞，總氣體流量將上升",
-    "引氣孔（Entrainment port）如阻塞，FiO2將上升"
+    "引氣孔（Entrainment port）如阻塞，FiO₂將上升"
    ],
    "a": 2,
    "exp": "✅ (C) 引氣孔阻塞時，混入的室內空氣減少。在氧源流量不變下，總流量會下降，故「總流量將上升」錯誤。\n❌ (A) 總流量須滿足病人的尖峰吸氣需求，才可避免另吸入室內空氣而稀釋濃度。\n❌ (B) 同一氧源流量下，設定濃度越高，引入的空氣越少，總流量越低。\n❌ (D) 引氣孔阻塞使氧氣受空氣稀釋的程度降低，裝置輸出氧濃度會上升。\n📚 出處：文丘里面罩的空氧混合比、總流量與引氣孔阻塞"
@@ -1086,7 +1086,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt2'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "放置一般 endotracheal tube 或 tracheostomy tube 之呼吸衰竭病患於接受高壓氧治療過程中，常見之呼吸系統併發症為何？①hypercapnia ②hypocapnia ③decreased respiratory rate④increased tidal volume ⑤decreased tidal volume ⑥pulmonary O2 toxicity",
+   "q": "放置一般 endotracheal tube 或 tracheostomy tube 之呼吸衰竭病患於接受高壓氧治療過程中，常見之呼吸系統併發症為何？①hypercapnia ②hypocapnia ③decreased respiratory rate④increased tidal volume ⑤decreased tidal volume ⑥pulmonary O₂ toxicity",
    "o": [
     "僅③⑤",
     "僅②⑥",

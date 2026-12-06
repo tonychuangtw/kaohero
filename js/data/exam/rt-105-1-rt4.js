@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt4'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "當給一位急性呼吸窘迫症候群（ARDS）的病人壓力控制型（pressure-controlled）通氣模式，已知他的呼吸系統順應性為 20 mL/cm H2O，氣道阻力為 10 cm H2O/L/sec，則其 1 個時間常數（time constant）為多少秒？",
+   "q": "當給一位急性呼吸窘迫症候群（ARDS）的病人壓力控制型（pressure-controlled）通氣模式，已知他的呼吸系統順應性為 20 mL/cm H₂O，氣道阻力為 10 cm H₂O/L/sec，則其 1 個時間常數（time constant）為多少秒？",
    "o": [
     "20",
     "10",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt4'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "如下圖，自然呼吸之吸氣末的氣道壓、肺泡壓、肋膜內壓、經肺壓依序為多少cm H2O？",
+   "q": "如下圖，自然呼吸之吸氣末的氣道壓、肺泡壓、肋膜內壓、經肺壓依序為多少cm H₂O？",
    "o": [
     "0，0，- 5，5",
     "0，- 5，0，5",
@@ -132,7 +132,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt4'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "病人使用呼吸器，其PEEP為10 cm H2O，trigger pressure設定為-1 cm H2O（triggersensitivity）則病人吸氣時呼吸道壓力為多少cm H2O時，才能帶動呼吸器開始吸氣？",
+   "q": "病人使用呼吸器，其PEEP為10 cm H₂O，trigger pressure設定為-1 cm H₂O（triggersensitivity）則病人吸氣時呼吸道壓力為多少cm H₂O時，才能帶動呼吸器開始吸氣？",
    "o": [
     "-1",
     "11",
@@ -301,12 +301,12 @@ window.APP_EXAM_PAPERS['rt-105-1-rt4'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "病人使用容積控制型通氣（volume-controlled ventilation），其潮氣容積為600 mL，吸氣流速為60 L/min，吐氣末陽壓為5 cm H2O。測得尖峰氣道壓為35 cm H2O，吸氣高原壓為25cm H2O，使用的呼吸器管路彈性係數為5 mL/cm H2O。則其動態順應性（dynamiccompliance）為何？",
+   "q": "病人使用容積控制型通氣（volume-controlled ventilation），其潮氣容積為600 mL，吸氣流速為60 L/min，吐氣末陽壓為5 cm H₂O。測得尖峰氣道壓為35 cm H₂O，吸氣高原壓為25cm H₂O，使用的呼吸器管路彈性係數為5 mL/cm H₂O。則其動態順應性（dynamiccompliance）為何？",
    "o": [
-    "12.1 mL/cm H2O",
-    "15.0 mL/cm H2O",
-    "17.1 mL/cm H2O",
-    "20.0 mL/cm H2O"
+    "12.1 mL/cm H₂O",
+    "15.0 mL/cm H₂O",
+    "17.1 mL/cm H₂O",
+    "20.0 mL/cm H₂O"
    ],
    "a": 1,
    "exp": "✅ (B) 壓差＝35−5＝30 cm H₂O。管路佔去 5×30＝150 mL，實際送入病人 450 mL，動態順應性＝450÷30＝15.0 mL/cm H₂O。\n❌ (A) 12.1 與校正後的容積 450 mL、有效壓差 30 不符。\n❌ (C) 600÷35＝17.1，漏了管路容積校正，也未扣 PEEP。\n❌ (D) 600÷30＝20，只扣除 PEEP，仍把管路佔去的氣量算入。\n📚 出處：管路壓縮容積校正與動態順應性"
@@ -356,7 +356,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt4'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是脈衝式血氧飽和監測術（pulse oximetry）測量的血紅素？ ①去氧血紅素（HHb） ②氧合血紅素（O2Hb） ③一氧化碳血紅素（COHb） ④變性血紅素（MetHb）",
+   "q": "下列何者是脈衝式血氧飽和監測術（pulse oximetry）測量的血紅素？ ①去氧血紅素（HHb） ②氧合血紅素（O₂Hb） ③一氧化碳血紅素（COHb） ④變性血紅素（MetHb）",
    "o": [
     "僅①②",
     "僅②③",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt4'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "呼吸器顯示潮氣容積為 750 mL，吐氣末陽壓為5 cm H2O，尖峰氣道壓為30 cm H2O，氣道高原壓（plateau pressure）為20 cm H2O，若流速（flow）設定為90 L/min，使用方形波（square wave），則其呼吸道阻力為多少cm H2O/L/sec？",
+   "q": "呼吸器顯示潮氣容積為 750 mL，吐氣末陽壓為5 cm H₂O，尖峰氣道壓為30 cm H₂O，氣道高原壓（plateau pressure）為20 cm H₂O，若流速（flow）設定為90 L/min，使用方形波（square wave），則其呼吸道阻力為多少cm H₂O/L/sec？",
    "o": [
     "10",
     "20",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt4'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "一位慢性阻塞性肺疾病人因急性惡化而使用呼吸器，下列有關此類病人呼吸器的初始設定那些正確？①呼吸次數＝15-20 bpm ②潮氣容積＝8-10 mL/kg ③PEEP=5 cm H2O ④氣流以減速波形方式給予",
+   "q": "一位慢性阻塞性肺疾病人因急性惡化而使用呼吸器，下列有關此類病人呼吸器的初始設定那些正確？①呼吸次數＝15-20 bpm ②潮氣容積＝8-10 mL/kg ③PEEP=5 cm H₂O ④氣流以減速波形方式給予",
    "o": [
     "①②③④",
     "僅①②④",
@@ -484,7 +484,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt4'] = {
    "q": "按 Cardinal VELA 呼吸器的〝PANEL LOCK〞鍵會使下列那一個按鍵失效？",
    "o": [
     "MANUAL BREATH",
-    "100% O2",
+    "100% O₂",
     "NEBULIZER",
     "ALARM SILENCE"
    ],
@@ -536,7 +536,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt4'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "多重器官衰竭病人接受壓力控制型通氣（PCV），壓力設定為 24 cm H2O，發現潮氣容積下午 3:30 時為595 mL，下午7:00時為620 mL，晚上 10:00 時為 655 mL，代表什麼意義？",
+   "q": "多重器官衰竭病人接受壓力控制型通氣（PCV），壓力設定為 24 cm H₂O，發現潮氣容積下午 3:30 時為595 mL，下午7:00時為620 mL，晚上 10:00 時為 655 mL，代表什麼意義？",
    "o": [
     "肺順應性（compliance）正在惡化",
     "呼吸道阻力（Raw）正在增加",
@@ -582,8 +582,8 @@ window.APP_EXAM_PAPERS['rt-105-1-rt4'] = {
    "o": [
     "最常見於慢性阻塞性肺疾的病人",
     "由於呼吸系統的惡化是漸進的，故病人常會慢慢的適應血中二氧化碳的上升",
-    "當病人的 PaCO2 > 55 mm Hg，可考慮使用非侵襲性陽壓通氣（NPPV）治療",
-    "此類病人因 hypoventilation 造成 PaO2 較低與 PaCO2 較高，因此提高吸入氧濃度是最重要的治療"
+    "當病人的 PaCO₂ > 55 mm Hg，可考慮使用非侵襲性陽壓通氣（NPPV）治療",
+    "此類病人因 hypoventilation 造成 PaO₂ 較低與 PaCO₂ 較高，因此提高吸入氧濃度是最重要的治療"
    ],
    "a": 3,
    "exp": "✅ (D) 肺泡低通氣使 CO₂ 滯留；提高 FiO₂ 可改善低氧，卻無法排除 CO₂。須處理通氣不足，並依血氧與血氣調整給氧。\n❌ (A) COPD 是成人慢性呼吸衰竭的常見病因。\n❌ (B) CO₂ 緩慢上升時，腎臟可保留碳酸氫鹽，部分代償呼吸性酸中毒。\n❌ (C) 持續明顯高碳酸血症時可評估非侵襲性通氣，並綜合病因、症狀及穩定期血氣判斷。\n📚 出處：[ATS 指引，穩定期高碳酸血症 COPD 的長期非侵襲性通氣](https://doi.org/10.1164/rccm.202006-2382ST)"
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt4'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下列有關呼吸性鹼毒症對腦脊髓液（CSF）生理影響的敘述，何者正確？ ①間接降低的動脈血氧分壓會刺激周邊化學接受體，開始下一個呼吸動作 ②CSF內會排CO2，使CSF內的H+降低 ③中樞化學接受體的刺激減少，故不利脫離呼吸器",
+   "q": "下列有關呼吸性鹼毒症對腦脊髓液（CSF）生理影響的敘述，何者正確？ ①間接降低的動脈血氧分壓會刺激周邊化學接受體，開始下一個呼吸動作 ②CSF內會排CO₂，使CSF內的H⁺ 降低 ③中樞化學接受體的刺激減少，故不利脫離呼吸器",
    "o": [
     "僅①②",
     "僅①③",
@@ -773,7 +773,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt4'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "使用呼吸器病人的肺泡通氣量為 4 L/min，PaCO2 為 50 mm Hg，欲使 PaCO2 下降為 40mm Hg，則肺泡通氣量應為多少 L/min？",
+   "q": "使用呼吸器病人的肺泡通氣量為 4 L/min，PaCO₂ 為 50 mm Hg，欲使 PaCO₂ 下降為 40mm Hg，則肺泡通氣量應為多少 L/min？",
    "o": [
     "4.5",
     "5",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt4'] = {
    "type": "single",
    "q": "有關呼吸器面板設定值，下列何者不影響新生兒氧合作用（oxygenation）？",
    "o": [
-    "吸入氧濃度（FiO2）",
+    "吸入氧濃度（FiO₂）",
     "吐氣末陽壓（PEEP）",
     "呼吸次數（RR）",
     "吸氣時間（Ti）"
@@ -856,7 +856,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt4'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "為了預防反彈性低血氧的發生，停止吸入一氧化氮治療時，應將 FiO2 增加多少％？",
+   "q": "為了預防反彈性低血氧的發生，停止吸入一氧化氮治療時，應將 FiO₂ 增加多少％？",
    "o": [
     "31~40",
     "21~30",
@@ -1055,7 +1055,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt4'] = {
     "mandatory rate",
     "feedback control",
     "PEEP",
-    "100% 的 FiO2"
+    "100% 的 FiO₂"
    ],
    "a": 0,
    "exp": "✅ (A) 對仰賴居家呼吸器維生的病人，必須能設定強制呼吸頻率，使自主呼吸減慢或停止時，仍可按時獲得機械呼吸。\n❌ (B) 回饋控制是設備的控制設計，並非等同於可設定的備援頻率。\n❌ (C) PEEP 依病況選用，部分傳統居家機型可透過外接閥提供。\n❌ (D) 居家病人的吸氧需求各異，能直接設定 100% FiO₂ 並非通用必要條件。\n📚 出處：居家生命支持型呼吸器的強制頻率與備援通氣"

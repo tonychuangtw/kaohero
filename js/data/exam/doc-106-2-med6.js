@@ -35,10 +35,10 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "type": "single",
    "q": "全身麻醉期間使用氣管內管（endotracheal tube），應以壓力計測量其cuff pressure，並應保持下列何者合理 壓力，以預防病人吸入胃液與附近組織缺血？",
    "o": [
-    "18 cmH2O",
-    "28 cmH2O",
-    "38 cmH2O",
-    "48 cmH2O"
+    "18 cmH₂O",
+    "28 cmH₂O",
+    "38 cmH₂O",
+    "48 cmH₂O"
    ],
    "a": 1,
    "exp": "✅ (B) 氣管內管氣囊壓力應維持在 20–30 cmH₂O（約 28 為合理值）——低於 20 無法封閉氣道而易吸入胃液，高於 30 則超過氣管黏膜的微血管灌流壓，造成缺血、潰瘍甚至氣管狹窄。\n❌ (A) 18 cmH₂O 偏低，封閉不全。\n❌ (C) 38 cmH₂O 已超過黏膜灌流壓，有缺血風險。\n❌ (D) 48 cmH₂O 明顯過高，長時間會造成氣管壁壞死。\n📚 出處：Miller's Anesthesia, 9th ed., Ch. Airway Management in the Adult（Cuff pressure）。"
@@ -852,7 +852,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "o": [
     "心輸出量（cardiac output）增加",
     "心跳率（heart rate）降低",
-    "動靜脈血氧差（arteriovenous O2 difference）上升",
+    "動靜脈血氧差（arteriovenous O₂ difference）上升",
     "收縮壓（systolic blood pressure）下降"
    ],
    "a": 0,
@@ -921,7 +921,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "q": "下列何者不是心臟復健運動所造成生理上的變化？",
    "o": [
     "增加預估最大心跳率（estimated maximum heart rate）",
-    "增加最大耗氧量（VO2 max）",
+    "增加最大耗氧量（VO₂ max）",
     "減少病人在運動時之最大心肌耗氧量（maximal myocardial oxygen capacity）",
     "降低血管周邊阻力（peripheral resistance）"
    ],
