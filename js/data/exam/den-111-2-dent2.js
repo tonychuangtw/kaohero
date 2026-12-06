@@ -218,9 +218,9 @@ window.APP_EXAM_PAPERS['den-111-2-dent2'] = {
    "type": "single",
    "q": "關於白血球異常疾病的敘述，下列何者錯誤？",
    "o": [
-    "agranulocytosis 的定義是中性球（neutrophil）數目介於 1,000～1,500/mm3",
+    "agranulocytosis 的定義是中性球（neutrophil）數目介於 1,000～1,500/mm³",
     "agranulocytosis 的口腔表徵為可能出現於頰黏膜、舌之打孔狀潰瘍（punched-out ulcerations）",
-    "neutropenia 的定義是成年人血液中的中性球（neutrophil）數目少於 1,500/mm3",
+    "neutropenia 的定義是成年人血液中的中性球（neutrophil）數目少於 1,500/mm³",
     "neutropenia 若發生於嬰幼兒，則病因有可能是先天性或基因性"
    ],
    "a": 0,
@@ -965,7 +965,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent2'] = {
    "q": "下列何者不參與 bleomycin 造成細胞毒性的作用機轉？",
    "o": [
     "O2",
-    "Fe2+",
+    "Fe²⁺",
     "Mn",
     "NADPH-CYP450 reductase"
    ],
@@ -1104,7 +1104,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent2'] = {
    "type": "single",
    "q": "關於治療胃酸相關疾病藥物氫離子幫浦抑制劑（proton pump inhibitor，PPI）的敘述，下列何者錯誤？",
    "o": [
-    "PPI 與負責分泌胃酸的 H+/K+ ATPase 形成雙硫共價鍵結合，抑制胃酸分泌",
+    "PPI 與負責分泌胃酸的 H⁺/K⁺ ATPase 形成雙硫共價鍵結合，抑制胃酸分泌",
     "PPI 短期治療消化性潰瘍和胃食道逆流效果較 histamine H2-receptor antagonists 佳",
     "PPI 作用半衰期約 0.5～2 小時，每天第一次進食前 0.5～1 小時服用效果較佳",
     "PPI 會增加胃酸 PH 值，可能會導致 aspirin、digoxin 等藥物吸收率減少"

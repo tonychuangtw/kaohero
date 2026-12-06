@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp2'] = {
    "type": "single",
    "q": "下列何者不是可逆型失智症（reversible dementia）？",
    "o": [
-    "維他命 B12 缺乏",
+    "維他命 B₁₂ 缺乏",
     "藥物誘發性失智症（drug-induced dementias）",
     "額顳葉失智症",
     "甲狀腺功能低下"

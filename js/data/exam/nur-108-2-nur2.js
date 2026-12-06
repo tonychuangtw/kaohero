@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['nur-108-2-nur2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "王先生為脊髓損傷病人，臀部有一久未癒合 10×8×4 cm3 的傷口，入院時抱怨：「傷口都好幾個月了，怎麼都不會好？」。下列何者為護理師應最優先執行之護理措施？",
+   "q": "王先生為脊髓損傷病人，臀部有一久未癒合 10×8×4 cm³ 的傷口，入院時抱怨：「傷口都好幾個月了，怎麼都不會好？」。下列何者為護理師應最優先執行之護理措施？",
    "o": [
     "給予傷口換藥，以保濕性敷料覆蓋",
     "以住院期間能改善傷口大小為照顧目標",
@@ -512,8 +512,8 @@ window.APP_EXAM_PAPERS['nur-108-2-nur2'] = {
    "o": [
     "Lactated -Ringer's solution 80mL/hour I.V.F.",
     "KCl（40 mEq/Amp）20 mEq I.V. push",
-    "Gentamycin 60mg in 50 mL D5W over 30 minutes I.V.F.",
-    "D5W 100 mL/hour I.V.F."
+    "Gentamycin 60mg in 50 mL D₅W over 30 minutes I.V.F.",
+    "D₅W 100 mL/hour I.V.F."
    ],
    "a": 1,
    "exp": "✅ (B) 氯化鉀靜脈推注會造成致命性心律不整與心跳停止，屬絕對禁止的給藥方式，必須立即質疑。\n❌ (A) 林格氏液 80 mL/hr 屬常規輸液速度。\n❌ (C) Gentamicin 稀釋後滴注 30 分鐘符合建議給法。\n❌ (D) D5W 100 mL/hr 是常見的維持輸液。\n📚 出處：基本護理學（高警訊藥品的給藥安全）"
@@ -525,8 +525,8 @@ window.APP_EXAM_PAPERS['nur-108-2-nur2'] = {
    "q": "病人因車禍造成頭部外傷且出現腦水腫，下列何者是優先考慮使用的點滴溶液？",
    "o": [
     "0.45% saline",
-    "D5W",
-    "D5S",
+    "D₅W",
+    "D₅S",
     "Normal saline"
    ],
    "a": 2,

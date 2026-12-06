@@ -194,7 +194,7 @@ window.APP_EXAM_PAPERS['psy-104-1-psya002'] = {
    "o": [
     "獨立樣本 t 檢定",
     "相依樣本 t 檢定",
-    "卡方檢定（χ2 test）",
+    "卡方檢定（χ² test）",
     "單因子變異數分析（one-way analysis of variance, ANOVA）"
    ],
    "a": 2,

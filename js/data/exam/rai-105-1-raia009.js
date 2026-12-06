@@ -32,7 +32,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raia009'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "求力向量 F = i − ( y ) j + ( xyz )k ，使一質點沿曲線 x = t , y = −t 2 , z = t 由 (0,0,0) 移至 (1,−1,1) 所做之功：",
+   "q": "求力向量 F = i − ( y ) j + ( xyz )k，使一質點沿曲線 x = t , y = −t² , z = t 由 (0,0,0) 移至 (1,−1,1) 所做之功：",
    "o": [
     "0.1",
     "0.2",
@@ -60,11 +60,11 @@ window.APP_EXAM_PAPERS['rai-105-1-raia009'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "F = (2 xy)i + ( xyz2 − sin( yz)) j + ( zex + y )k 之散度（divergence） div F 為何？",
+   "q": "F = (2 xy)i + ( xyz² − sin( yz)) j + ( zex+y )k 之散度（divergence） div F 為何？",
    "o": [
-    "(2 y)i + ( xz 2 − z cos(yz)) j + (e x + y )k",
-    "(2 y) + ( xz 2 − z cos( yz)) + (e x+ y )",
-    "(−2 x)i − ( ze x ) j + (2 z − 1)k",
+    "(2 y)i + ( xz² − z cos(yz)) j + (ex+y )k",
+    "(2 y) + ( xz² − z cos( yz)) + (ex+y )",
+    "(−2 x)i − ( ze^x ) j + (2 z − 1)k",
     "(−2 x) − ( ze x ) + (2 z − 1)⎡1 2 ⎤ ＿＿＿ ⎡ 1 − 2⎤ ＿＿＿ −1⎥ ，且 X AX = D ，其中 D 為對角矩陣，求 det(A ) ："
    ],
    "a": 1,
@@ -179,7 +179,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raia009'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "採用級數解法來求微分方程式 (1 + x) y′ = 2 y 的解可得下列的表示式 y( x) = A(a + bx + cx2 + ...) ，試求 a、b、c 值：",
+   "q": "採用級數解法來求微分方程式 (1 + x) y′ = 2 y 的解可得下列的表示式 y( x) = A(a + bx + cx² + ...)，試求 a、b、c 值：",
    "o": [
     "a = 2, b = 2, c = 1",
     "a = 2, b = 1, c = 2",
@@ -193,7 +193,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raia009'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "已知微分方程式 x 2 y′′ + axy′ + by = 0 的通解為 y ( x) = c1 + c2 x 2 ，試求 a、b 之值，並判定下列何者正確？x（題中 a、b、c1 及 c2 為常數）",
+   "q": "已知微分方程式 x² y′′ + axy′ + by = 0 的通解為 y ( x) = c₁ + c₂ x²，試求 a、b 之值，並判定下列何者正確？x（題中 a、b、c₁ 及 c₂ 為常數）",
    "o": [
     "a + b = − 1 .5",
     "a + b = 1.5",

@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['nur-114-2-nur3'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "高小姐的動脈血液氣體分析結果為 pH 7.48、PaCO2 48 mmHg、HCO3- 30 mmHg、PaO2 92 mmHg，根據以上數值，判讀結果下列何者正確？",
+   "q": "高小姐的動脈血液氣體分析結果為 pH 7.48、PaCO₂ 48 mmHg、HCO₃⁻ 30 mmHg、PaO₂ 92 mmHg，根據以上數值，判讀結果下列何者正確？",
    "o": [
     "未代償性呼吸性酸中毒",
     "完全代償性代謝性酸中毒",

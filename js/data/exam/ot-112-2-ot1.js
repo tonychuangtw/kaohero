@@ -652,7 +652,7 @@ window.APP_EXAM_PAPERS['ot-112-2-ot1'] = {
    "o": [
     "乙醯膽鹼酯酶（acetylcholinesterase）製造不足",
     "尼古丁型乙醯膽鹼受器（nicotinic acetylcholine receptor）遭受自身免疫系統破壞",
-    "L 型鈣離子通道（L-type Ca2+ channel）遭受自身免疫系統破壞",
+    "L 型鈣離子通道（L-type Ca²⁺ channel）遭受自身免疫系統破壞",
     "出現分泌過量乙醯膽鹼的腫瘤"
    ],
    "a": 1,

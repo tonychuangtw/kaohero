@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph4'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "ISO 與 US standard 二系統定義無菌調配環境之空氣品質（≧0.5 μm particles/m ）互相轉換，何者正確？",
+   "q": "ISO 與 US standard 二系統定義無菌調配環境之空氣品質（≧0.5 μm particles/m³）互相轉換，何者正確？",
    "o": [
     "ISO 4＝class 1",
     "ISO 5＝class 100",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph4'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "承上題，薛先生回診之身體檢查如圖示，血壓 88/65 mmHg；抽血檢查 BUN 45.6 mg/dL、Scr 1.3 mg/dL、eGFR54.3 mL/min/1.73 m 、Na 139 mmol/L、K 4.3 mmol/L、Ca 2.07 mmol/L、Cl 100 mmol/L、UA 7.3 mg/dL、Mg 0.94 mmol/L、Alb 3.0 g/dL、free T4 0.71 ng/dL (ref 0.89～1.79 ng/dL)、hsTSH 26.85 μIU/mL(ref 0.25～4.00 μIU/mL)。下列敘述何者最適當？",
+   "q": "承上題，薛先生回診之身體檢查如圖示，血壓 88/65 mmHg；抽血檢查 BUN 45.6 mg/dL、Scr 1.3 mg/dL、eGFR54.3 mL/min/1.73 m²、Na 139 mmol/L、K 4.3 mmol/L、Ca 2.07 mmol/L、Cl 100 mmol/L、UA 7.3 mg/dL、Mg 0.94 mmol/L、Alb 3.0 g/dL、free T4 0.71 ng/dL (ref 0.89～1.79 ng/dL)、hsTSH 26.85 μIU/mL(ref 0.25～4.00 μIU/mL)。下列敘述何者最適當？",
    "o": [
     "hypothyroidism 會造成雙腿水腫，應評估甲狀腺低下的原因",
     "hypoalbuminemia 會造成 furosemide 藥效減弱，將 furosemide 40 mg QD 改為 40 mg TID",
@@ -960,7 +960,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph4'] = {
    "type": "single",
    "q": "Doxorubicin 常用於乳癌治療，下列敘述何者最適當？",
    "o": [
-    "病人一生累積劑量上限為 800 mg/m",
+    "病人一生累積劑量上限為 800 mg/m²",
     "病人在接受藥品前須接受腹部超音波檢查",
     "須確認 paclitaxel 要在 doxorubicin 給藥完成至少 30 分鐘後才開始",
     "所有病人必須在給藥後 3 個月進行心臟超音波追蹤左心室射出率（LVEF）"

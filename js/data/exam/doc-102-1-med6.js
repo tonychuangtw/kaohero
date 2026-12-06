@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "一位 30 歲之初產婦懷孕 36 週時因高血壓（170/120 mm/Hg）及蛋白尿（3.1 g/24 hours）住院，住院 時發現patellar reflex有增加的情況，主治醫師隨即指示給予MgSO4。給予MgSO4之前，下列何種檢驗 數據為絕對必須？",
+   "q": "一位 30 歲之初產婦懷孕 36 週時因高血壓（170/120 mm/Hg）及蛋白尿（3.1 g/24 hours）住院，住院 時發現patellar reflex有增加的情況，主治醫師隨即指示給予MgSO₄。給予MgSO₄之前，下列何種檢驗 數據為絕對必須？",
    "o": [
     "肝功能",
     "腎功能",
@@ -899,7 +899,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
     "自覺用力係數（rating of perceived exertion）",
     "心跳速率（heart rate）",
     "血壓（blood pressure）",
-    "體表氧血紅素飽和度（SpO2）"
+    "體表氧血紅素飽和度（SpO₂）"
    ],
    "a": 0,
    "exp": "✅ (A) 心臟移植後的心臟是「去神經化」的——心率不會隨運動迅速上升、也不受自律神經調控，因此不能用心率當強度指標，改用「自覺用力係數」（Borg 量表）最恰當。\n❌ (B) 心率反應遲鈍且不可靠，正是不能用的原因。\n❌ (C) 血壓不是運動處方的強度指標。\n❌ (D) 血氧飽和度用於肺部疾病的監測。\n📚 出處：AACVPR Guidelines；Braddom's, 6th ed.（Exercise after heart transplantation）。"
@@ -1098,7 +1098,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
    "o": [
     "處理方式比照子癎症（eclampsia），需緊急會診婦產科醫師",
     "可給予 ACE inhibitor 處理高血壓的問題",
-    "可給予MgSO4（magnesium sulfate）",
+    "可給予MgSO₄（magnesium sulfate）",
     "考慮將胎兒生出來是治療的重要關鍵"
    ],
    "a": 1,

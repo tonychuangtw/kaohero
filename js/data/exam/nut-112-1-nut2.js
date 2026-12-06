@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "色胺酸（tryptophan）代謝形成菸鹼醯胺腺嘌呤雙核苷酸（NAD）的過程中，需要那些營養素協助何種酵素進行代謝？①維生素 B1、色胺酸雙加氧酶（tryptophan dioxygenase） ②維生素 B1、甲酰胺酶（formidase） ③維生素 B2、甲酰胺酶（formidase） ④維生素 B2、犬尿胺酸單加氧酶（kynurenine monooxygenase） ⑤維生素 B6、犬尿胺酸酶（kynureninase） ⑥維生素 B12、犬尿胺酸酶（kynureninase）",
+   "q": "色胺酸（tryptophan）代謝形成菸鹼醯胺腺嘌呤雙核苷酸（NAD）的過程中，需要那些營養素協助何種酵素進行代謝？①維生素 B₁、色胺酸雙加氧酶（tryptophan dioxygenase） ②維生素 B₁、甲酰胺酶（formidase） ③維生素 B₂、甲酰胺酶（formidase） ④維生素 B₂、犬尿胺酸單加氧酶（kynurenine monooxygenase） ⑤維生素 B₆、犬尿胺酸酶（kynureninase） ⑥維生素 B₁₂、犬尿胺酸酶（kynureninase）",
    "o": [
     "①②",
     "②③",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "維生素 B2 以核黃素單核苷酸（flavin mononucleotide, FMN）型式，擔任下列何種酵素的輔酶？",
+   "q": "維生素 B₂ 以核黃素單核苷酸（flavin mononucleotide, FMN）型式，擔任下列何種酵素的輔酶？",
    "o": [
     "琥珀酸去氫酶（succinate dehydrogenase）",
     "單胺氧化酶（monoamine oxidase）",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Menaquinones（vitamin K2）主要由那一部分腸道的細菌合成？",
+   "q": "Menaquinones（vitamin K₂）主要由那一部分腸道的細菌合成？",
    "o": [
     "迴腸（ileum）",
     "十二指腸（duodenum）",
@@ -442,8 +442,8 @@ window.APP_EXAM_PAPERS['nut-112-1-nut2'] = {
    "q": "有關造成不同型式貧血的營養素，下列何者錯誤？",
    "o": [
     "鐵、銅：小球性低血色素貧血",
-    "葉酸、維生素 B12：巨球型貧血",
-    "維生素 C、B6：小球性低血色素貧血",
+    "葉酸、維生素 B₁₂：巨球型貧血",
+    "維生素 C、B₆：小球性低血色素貧血",
     "維生素 A、E：出血性的貧血"
    ],
    "a": 3,

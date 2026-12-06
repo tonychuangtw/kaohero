@@ -21,10 +21,10 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
    "type": "single",
    "q": "一個 N 通道 MOSFET 元件，其源/汲極結構會是金屬與何種半導體接觸形成？",
    "o": [
-    "N-井區",
-    "P-井區",
-    "N+區",
-    "P+區"
+    "N⁻井區",
+    "P⁻井區",
+    "N⁺區",
+    "P⁺區"
    ],
    "a": 2,
    "exp": "✅ (C) N 通道 MOSFET 的源極與汲極都是重摻雜的 N+ 區，金屬電極與這兩區形成低電阻接觸。\n❌ (A) N 井通常作為 P 通道 MOSFET 的本體。\n❌ (B) P 井可作為 N 通道 MOSFET 的本體，源極與汲極則是做在其中的 N+ 區。\n❌ (D) P+ 區是 P 通道 MOSFET 的源極與汲極所用的摻雜區。\n📚 出處：MOSFET 元件結構與源汲極摻雜"
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "某增強型 NMOS 場效電晶體的 Vt = 0.7 V、μnCox（W/L）= 50 μA/V2，今若其源極（Source）電壓 0.5 V，閘極（Gate）電壓 2.5 V，汲極（Drain）電壓 1.0 V，則此電晶體工作在那一區？",
+   "q": "某增強型 NMOS 場效電晶體的 Vt = 0.7 V、μnCox（W/L）= 50 μA/V²，今若其源極（Source）電壓 0.5 V，閘極（Gate）電壓 2.5 V，汲極（Drain）電壓 1.0 V，則此電晶體工作在那一區？",
    "o": [
     "飽和區（Saturation Region）",
     "截止區（Cutoff Region）",
@@ -252,7 +252,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "圖中之電路若二極體之導通電壓與導通電阻皆為 0，電容 C1 與 C2 之初始電壓皆為 0 V，vi(t) = 10sin(10t)伏特，於穩態時，下列敘述何者正確？C1vi C2 vo",
+   "q": "圖中之電路若二極體之導通電壓與導通電阻皆為 0，電容 C₁ 與 C₂ 之初始電壓皆為 0 V，vi(t) = 10sin(10t)伏特，於穩態時，下列敘述何者正確？C₁ vi C₂ vo",
    "o": [
     "vo(t)=5sin(10t)伏特",
     "vo(t)=10sin(10t)伏特",
@@ -282,7 +282,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示二極體電路，假設二極體導通電壓 VD0=0.7 V。已知電壓 vs(t)=12sin(120πt) V、R=2 kΩ，試求每一顆二極體峰值反向電壓約為多少？vSvAC D1 D2vORD3 D4",
+   "q": "如圖所示二極體電路，假設二極體導通電壓 VD0=0.7 V。已知電壓 vs(t)=12sin(120πt) V、R=2 kΩ，試求每一顆二極體峰值反向電壓約為多少？vS vAC D₁ D₂ vO RD₃ D₄",
    "o": [
     "12 V",
     "11.3 V",
@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "圖中電晶體 M1 之 μnCox（W/L）= 1 mA/V ，臨界電壓 VT = 0.8 V，若忽略通道調變效應，VI =1 V，Vo =？5V10 kΩVoVI M1",
+   "q": "圖中電晶體 M1 之 μnCox（W/L）= 1 mA/V²，臨界電壓 VT = 0.8 V，若忽略通道調變效應，VI =1 V，Vo =？5V10 kΩVo VI M1",
    "o": [
     "4.8 V",
     "4.6 V",
@@ -415,7 +415,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "圖中所示的增強型 MOSFET 具有特性參數包括：臨界電壓 Vth = 1 V、μnCox（W/L）= 1 mA/V2，如果MOSFET 的輸入直流電壓 VGSQ 需被設計為 3 V 時，則圖中標示的電阻 R 值應約多少？10 V2 kΩ6 MΩ12 V3 MΩR",
+   "q": "圖中所示的增強型 MOSFET 具有特性參數包括：臨界電壓 Vth = 1 V、μnCox（W/L）= 1 mA/V²，如果MOSFET 的輸入直流電壓 VGSQ 需被設計為 3 V 時，則圖中標示的電阻 R 值應約多少？10 V2 kΩ6 MΩ12 V3 MΩR",
    "o": [
     "0.5 kΩ",
     "1 kΩ",
@@ -518,7 +518,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "圖示為理想運算放大器組成的電路，運算放大器的輸出飽和電壓為±10 V，R1 = 10 kΩ、R2 = 30 kΩ，輸出電壓 vO 原為+10 V，輸入電壓 vI 為下列何電位時，輸出 vO 將為-10 V？R2R1vOvI",
+   "q": "圖示為理想運算放大器組成的電路，運算放大器的輸出飽和電壓為±10 V，R₁ = 10 kΩ、R₂ = 30 kΩ，輸出電壓 vO 原為+10 V，輸入電壓 vI 為下列何電位時，輸出 vO 將為-10 V？R2R1vOvI",
    "o": [
     "-3 V",
     "-2 V",

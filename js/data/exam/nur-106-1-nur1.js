@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['nur-106-1-nur1'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於 thromboxane A2 的藥理作用？",
+   "q": "下列何者屬於 thromboxane A₂ 的藥理作用？",
    "o": [
     "抑制血小板聚集",
     "促進支氣管舒張",

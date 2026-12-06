@@ -105,12 +105,12 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "圖示理想二極體電路中，試求輸入電壓 vI 的範圍，在此範圍內，輸出電壓 vO 的值將會隨輸入 vI 之變化而變化，其範圍為： D1 D2",
+   "q": "圖示理想二極體電路中，試求輸入電壓 vI 的範圍，在此範圍內，輸出電壓 vO 的值將會隨輸入 vI 之變化而變化，其範圍為： D₁ D₂",
    "o": [
-    "1V ≤ v I ≤ 4 V",
-    "1.5 V ≤ v I ≤ 6 V",
+    "1V ≤ vI ≤ 4 V",
+    "1.5 V ≤ vI ≤ 6 V",
     "2 V ≤ vI ≤ 8 V",
-    "4 V ≤ v I ≤ 10 V"
+    "4 V ≤ vI ≤ 10 V"
    ],
    "a": 2,
    "fig": "img/q/102080_908_2104_7.webp",
@@ -164,12 +164,12 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示的電路，則“D1＂的主要功能為何？",
+   "q": "如圖所示的電路，則“D₁＂的主要功能為何？",
    "o": [
     "限制電流 AC 電源 接至負載",
     "限制電壓",
     "提供定電流源",
-    "解調接至控制端D1 R2"
+    "解調接至控制端D₁ R₂"
    ],
    "a": 1,
    "fig": "img/q/102080_908_2104_11.webp",
@@ -179,12 +179,12 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "今有一電路如圖所示，其中 VP1=VP2=6 V、R1=10 kΩ、R2=5 kΩ，啟動二極體導通的端電壓須達 0.7 V以上，則電路中兩顆二極體導通的情形為何？",
+   "q": "今有一電路如圖所示，其中 VP1=VP2=6 V、R₁=10 kΩ、R₂=5 kΩ，啟動二極體導通的端電壓須達 0.7 V以上，則電路中兩顆二極體導通的情形為何？",
    "o": [
-    "D1(ON), D2(ON)",
-    "D1(ON), D2(OFF)",
-    "D1(OFF), D2(ON)",
-    "D1(OFF), D2(OFF)"
+    "D₁(ON), D₂(ON)",
+    "D₁(ON), D₂(OFF)",
+    "D₁(OFF), D₂(ON)",
+    "D₁(OFF), D₂(OFF)"
    ],
    "a": 2,
    "fig": "img/q/102080_908_2104_12.webp",
@@ -326,7 +326,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示電路中場效電晶體（FET）之 Vt = -1 V、μpCox(W/L)=2 mA/V2，若 FET 工作在飽和區，且電流 ID= 1 mA、VDD=5 V，則電壓 VG 應為若干伏特？",
+   "q": "如圖所示電路中場效電晶體（FET）之 Vt = -1 V、μpCox(W/L)=2 mA/V²，若 FET 工作在飽和區，且電流 ID= 1 mA、VDD=5 V，則電壓 VG 應為若干伏特？",
    "o": [
     "4.5 V",
     "4V",
@@ -355,12 +355,12 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示電路，假設 MOS 電晶體操作在飽和區，且其λ值皆大於零，忽略元件內極間電容效應，Vb為直流電壓，求此電路之轉折（corner）頻率為何？",
+   "q": "如圖所示電路，假設 MOS 電晶體操作在飽和區，且其λ值皆大於零，忽略元件內極間電容效應，Vb 為直流電壓，求此電路之轉折（corner）頻率為何？",
    "o": [
-    "VDD2πγ 01C L",
+    "VDD 2πγ₀₁CL",
     "2πγ 02C L Vb1 M2",
     "2π (γ 01 + γ 02 )C L Vo",
-    "Vin2π (γ 01 // γ 02 )C L CLM1"
+    "Vin 2π (γ₀₁ // γ₀₂ )CL CL M₁"
    ],
    "a": 3,
    "fig": "img/q/102080_908_2104_24.webp",
@@ -457,7 +457,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "一個差動放大器，若 V+= +10mV 而 V- = -10mV，那差動輸入電壓（differential-mode input voltage）為：",
+   "q": "一個差動放大器，若 V₊= +10mV 而 V₋ = -10mV，那差動輸入電壓（differential-mode input voltage）為：",
    "o": [
     "0mV",
     "+10mV",
@@ -486,7 +486,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "由電阻 R1、R2 和運算放大器組成的非反相放大器（Non-Inverting Amplifier），如圖所示。其中 R1=1kΩ，R2=1MΩ。運算放大器的輸出飽和電壓為±10V，輸入偏移電壓（Input Offset Voltage, Vos）為 5mV。若輸入 VIN 為正弦訊號，則其最大輸入振幅大約為多少才不會造成輸出訊號失真？",
+   "q": "由電阻 R₁、R₂ 和運算放大器組成的非反相放大器（Non-Inverting Amplifier），如圖所示。其中 R₁=1kΩ，R₂=1MΩ。運算放大器的輸出飽和電壓為±10V，輸入偏移電壓（Input Offset Voltage, Vos）為 5mV。若輸入 VIN 為正弦訊號，則其最大輸入振幅大約為多少才不會造成輸出訊號失真？",
    "o": [
     "15 mV",
     "10 mV",
@@ -531,7 +531,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "如圖之電路，運算放大器之飽和電壓為 ± 15 V，若 Vo 之週期為 3 ms，則 R2/R1 為何？",
+   "q": "如圖之電路，運算放大器之飽和電壓為 ± 15 V，若 Vo 之週期為 3 ms，則 R₂/R₁ 為何？",
    "o": [
     "1/10",
     "1/4",

@@ -612,7 +612,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt5'] = {
     "紫外線（～260 nm）",
     "游離輻射（ionizing radiation）",
     "DNA 嵌入劑（intercalating agents）如乙錠（ethidium）",
-    "誘變劑（mutagens）如 N-methyl-N1-nitro-N-nitrosoguanidine"
+    "誘變劑（mutagens）如 N-methyl-N¹-nitro-N-nitrosoguanidine"
    ],
    "a": 1,
    "exp": "✅ (B) 游離輻射能量高，可直接游離 DNA 分子或產生自由基，造成單股及雙股斷裂，是引起 double-strand break 最主要的原因。\n❌ (A) 紫外線（260 nm）主要造成相鄰嘧啶形成 thymine dimer，屬結構扭曲，較少直接造成雙股斷裂。\n❌ (C) 嵌入劑如乙錠插入鹼基對之間，干擾複製與拓樸異構酶作用，主要引起插入／缺失突變，非直接雙股斷裂。\n❌ (D) 烷化劑 MNNG 主要造成鹼基烷化（如 O6-methylguanine），屬點突變，非雙股斷裂主因。\n📚 出處：分子生物學 DNA 損傷類型（游離輻射與雙股斷裂）"

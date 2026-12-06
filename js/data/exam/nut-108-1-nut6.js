@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['nut-108-1-nut6'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列何者之半致死劑量（LD50）最低？",
+   "q": "下列何者之半致死劑量（LD₅₀）最低？",
    "o": [
     "滴滴涕（DDT）",
     "肉毒桿菌毒素（botulinum toxin）",

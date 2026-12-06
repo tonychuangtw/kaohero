@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt3'] = {
    "type": "single",
    "q": "有關運鐵蛋白（transferrin）的敘述，下列何者正確？",
    "o": [
-    "主要攜帶 Fe2+",
+    "主要攜帶 Fe²⁺",
     "缺鐵性貧血通常 transferrin 會上升",
     "在急性期反應（acute phase response）情況下會上升",
     "β2-transferrin 為存在血漿中的亞型蛋白"
@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt3'] = {
     "通常利用酸性環境進行此反應",
     "試劑中含 biuret 可促進呈色",
     "反應後產生黃色複合物可供偵測",
-    "試劑中含 Cu2+ 可與胜肽鍵作用"
+    "試劑中含 Cu²⁺ 可與胜肽鍵作用"
    ],
    "a": 3,
    "exp": "✅ (D) biuret 試劑含 Cu²⁺，在鹼性環境下與蛋白質的胜肽鍵形成紫藍色複合物，可測 540 nm 吸光度。\n❌ (A) 反應需鹼性環境，非酸性環境。\n❌ (B) biuret 試劑名稱源自雙縮尿（biuret）可產生類似反應，試劑中並非含 biuret 來促進呈色。\n❌ (C) 產物為紫藍色複合物，非黃色。\n📚 出處：臨床生化學「biuret 法蛋白質定量」"
@@ -595,7 +595,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt3'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "以 coulometric-amperometrictitration 測定 Cl- 時，以電解釋出 Ag+ 與 Cl- 進行反應，直到 Cl- 全部消耗。最後是以下列何者衡量 Cl- 含量之高低？",
+   "q": "以 coulometric-amperometrictitration 測定 Cl⁻ 時，以電解釋出 Ag⁺ 與 Cl⁻ 進行反應，直到 Cl⁻ 全部消耗。最後是以下列何者衡量 Cl⁻ 含量之高低？",
    "o": [
     "電解時間之長短",
     "產生沉澱物之多寡",
@@ -625,10 +625,10 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt3'] = {
    "type": "single",
    "q": "下列何種離子可利用成分為 72% SiO2，22% Na2O，6% CaO 之選擇性電極玻璃膜（glass membrane）進行偵測？",
    "o": [
-    "H+",
-    "Li+",
-    "K+",
-    "Cl-"
+    "H⁺",
+    "Li⁺",
+    "K⁺",
+    "Cl⁻"
    ],
    "a": 0,
    "exp": "✅ (A) 玻璃電極膜組成中 SiO2 比例改變會影響選擇性；72% SiO2、22% Na2O、6% CaO 之玻璃膜對 H+ 選擇性高，即為 pH 玻璃電極，用於偵測氫離子。\n❌ (B) 偵測 Li+ 需含特定鋁矽酸鹽玻璃組成之鋰選擇性電極，非此配方。\n❌ (C) 鉀離子選擇電極多用 valinomycin 液膜電極，非此玻璃膜。\n❌ (D) 氯離子電極多以 AgCl/Ag2S 固態膜製成，非玻璃膜。\n📚 出處：臨床生化學「電化學分析－離子選擇性電極」"
@@ -1015,7 +1015,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt3'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "鉻微量元素（chromium, Cr3+）可以提高人體那一種激素的敏感度？",
+   "q": "鉻微量元素（chromium, Cr³⁺）可以提高人體那一種激素的敏感度？",
    "o": [
     "升糖素",
     "皮質醇",

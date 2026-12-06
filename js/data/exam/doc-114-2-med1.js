@@ -681,7 +681,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "q": "有關骨骼肌纖維（skeletal muscle fiber）的終板電位（endplate potential, EPP），下列描述何者最為 適當？",
    "o": [
     "從運動神經纖維末梢釋放的乙醯膽鹼（acetylcholine）會與肌漿膜（sarcolemma）上的蕈毒型受器 （muscarinic receptor）結合，因而產生 EPP",
-    "EPP 是因為大量鉀離子（K+）流入肌纖維內所造成的一種動作電位（action potential）",
+    "EPP 是因為大量鉀離子（K⁺）流入肌纖維內所造成的一種動作電位（action potential）",
     "EPP 會沿著橫小管（transverse tubule）傳遞到骨骼肌纖維內部，促使肌漿網（sarcoplasmic reticulum）釋放鈣離子",
     "肉毒桿菌毒素（botulinum toxin）中毒會使運動神經纖維末梢不易釋放乙醯膽鹼，使得 EPP 變小，最終導 致肌肉無法收縮"
    ],
@@ -849,9 +849,9 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "q": "對於心室肌細胞和 SA node 細胞電位的比較，下列那一敘述最為適當？",
    "o": [
     "兩種細胞皆有穩定的靜止膜電位（steady resting membrane potential），均約為-90 mV",
-    "兩種細胞產生的動作電位皆有平原期（plateau phase），主要均是因為打開 L-type Ca2+ channels",
-    "兩種細胞動作電位的去極化，主要都是因為打開 Na+ channels，使得 Na+流入細胞而造成",
-    "兩種細胞動作電位的再極化，主要都是因為打開 K+ channels，使得 K+流出細胞而造成"
+    "兩種細胞產生的動作電位皆有平原期（plateau phase），主要均是因為打開 L-type Ca²⁺ channels",
+    "兩種細胞動作電位的去極化，主要都是因為打開 Na⁺ channels，使得 Na⁺流入細胞而造成",
+    "兩種細胞動作電位的再極化，主要都是因為打開 K⁺ channels，使得 K⁺流出細胞而造成"
    ],
    "a": 3,
    "exp": "✅ (D) 兩種細胞的再極化主要都是因鉀通道開啟使鉀離子外流：無論心室肌或竇房結細胞，再極化的共同機制都是延遲整流鉀電流的活化。\n❌ (A) 兩者皆有約 −90 mV 的穩定靜止膜電位：竇房結細胞「沒有」穩定的靜止電位，其第 4 期會自發性緩慢去極化（節律電位），最大舒張電位約 −60 mV。\n❌ (B) 兩者的動作電位皆有平原期：平原期是心室肌的特徵；竇房結細胞的動作電位沒有平原期。\n❌ (C) 兩者的去極化主要都靠鈉通道：竇房結細胞的去極化（第 0 期）主要由「L 型鈣通道」負責，因其膜電位過低而使鈉通道多處於去活化狀態。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》第 14 版，心臟節律與傳導章。"
@@ -947,8 +947,8 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "q": "下列關於腎小管水分再吸收之敘述，何者錯誤？",
    "o": [
     "亨氏管下降枝（descending limb of loop of Henle）主要因具有第一型水通道（aquaporin-1）而對水分 有高度通透性",
-    "亨氏管上升段粗枝（thick ascending limb of loop of Henle）主要因具有鈉－氯協同運輸蛋白（Na+-Cl- cotransporter）故能再吸收水分",
-    "亨氏管上升段粗枝的基底外側膜（basolateral membrane）主要因具有鈉－鉀腺苷三磷酸酶（Na+-K+ ATPase），故能帶動鈉離子及水分再吸收",
+    "亨氏管上升段粗枝（thick ascending limb of loop of Henle）主要因具有鈉－氯協同運輸蛋白（Na⁺-Cl⁻ cotransporter）故能再吸收水分",
+    "亨氏管上升段粗枝的基底外側膜（basolateral membrane）主要因具有鈉－鉀腺苷三磷酸酶（Na⁺-K⁺ ATPase），故能帶動鈉離子及水分再吸收",
     "腎小管內液在離開亨氏管上升段粗枝（thick ascending limb of loop of Henle）進入遠端小管時呈現低 張（hypotonic）狀況"
    ],
    "a": 1,
@@ -1296,10 +1296,10 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "type": "single",
    "q": "在人體尿素代謝循環（urea cycle）過程中，下列何者論述最適切？",
    "o": [
-    "麩胺酸（glutamate）釋放出氨離子（NH4+）的代謝作用發生在肝臟粒線體（mitochondria）中，尿素 （urea）的產生是在肝臟細胞質（cytosol）中進行",
-    "麩胺酸（glutamate）釋放出氨離子（NH4+）的代謝作用發生在肝臟過氧化體（peroxisome）中，尿素 （urea）的產生是在肝臟的粒線體（mitochondria）中進行",
-    "麩胺酸（glutamate）釋放出氨離子（NH4+）和尿素（urea）產生的一連串代謝作用均在肝臟的粒線體 （mitochondria）中進行。製造出的尿素（urea），主要經由囊泡（vesicle）運送機制至細胞外",
-    "麩胺酸（glutamate）釋放出氨離子（NH4+）和尿素（urea）產生的分解作用，一連串的代謝作用均在肝臟的 過氧化體（peroxisome）中進行。製造出的尿素（urea），須經由內質網（endoplasmic reticulum）和囊 泡（vesicle）共同運送機制至細胞外"
+    "麩胺酸（glutamate）釋放出氨離子（NH4⁺）的代謝作用發生在肝臟粒線體（mitochondria）中，尿素 （urea）的產生是在肝臟細胞質（cytosol）中進行",
+    "麩胺酸（glutamate）釋放出氨離子（NH4⁺）的代謝作用發生在肝臟過氧化體（peroxisome）中，尿素 （urea）的產生是在肝臟的粒線體（mitochondria）中進行",
+    "麩胺酸（glutamate）釋放出氨離子（NH4⁺）和尿素（urea）產生的一連串代謝作用均在肝臟的粒線體 （mitochondria）中進行。製造出的尿素（urea），主要經由囊泡（vesicle）運送機制至細胞外",
+    "麩胺酸（glutamate）釋放出氨離子（NH4⁺）和尿素（urea）產生的分解作用，一連串的代謝作用均在肝臟的 過氧化體（peroxisome）中進行。製造出的尿素（urea），須經由內質網（endoplasmic reticulum）和囊 泡（vesicle）共同運送機制至細胞外"
    ],
    "a": 0,
    "exp": "✅ (A) 麩胺酸脫氨釋出銨離子發生在肝細胞粒線體，尿素生成在細胞質：尿素循環橫跨兩區室——麩胺酸去氫酶與胺基甲醯磷酸合成酶 I、鳥胺酸胺甲醯基轉移酶位於粒線體基質，其後的精胺基琥珀酸合成酶、裂解酶與精胺酸酶（實際產生尿素的一步）則在細胞質。\n❌ (B) 脫氨在過氧化體、尿素生成在粒線體：過氧化體負責極長鏈脂肪酸氧化與過氧化氫代謝，不參與尿素循環。\n❌ (C) 全程都在粒線體、尿素以囊泡輸出：尿素為小分子水溶性物質，以擴散及尿素運輸蛋白進出，不需囊泡。\n❌ (D) 全程在過氧化體、經內質網與囊泡運送：與尿素循環的區室分布完全不符。\n📚 出處：Lehninger《Principles of Biochemistry》第 8 版，胺基酸的氨代謝與尿素循環章。"

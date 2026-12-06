@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['aud-106-2-aud5'] = {
    "q": "關於遮蔽級值差異測試（masking level difference test, MLD），下列敘述何者錯誤？",
    "o": [
     "屬於雙耳分聽（binaural separation）測驗",
-    "MLD = SπN0 - S0N0",
+    "MLD = SπN₀ - S₀N₀",
     "疾病如：多發性硬化症，其 MLD 可能偏低或消失",
     "反映雙耳遮蔽釋放（binaural release from masking）效應"
    ],

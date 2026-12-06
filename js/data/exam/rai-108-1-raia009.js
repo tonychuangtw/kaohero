@@ -153,7 +153,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raia009'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "給定一複數函數 f ( z ) = x 2 − y 2 + i 2 xy ，其中 z = x + yi ，則下列何者正確？",
+   "q": "給定一複數函數 f ( z ) = x² − y² + i 2 xy，其中 z = x + yi，則下列何者正確？",
    "o": [
     "f (z) 在 x > 0 且 y > 0的範圍都是可解析（Analytic）",
     "f (z) 在 x < 0 且 y < 0 的範圍都是不可微分",
@@ -166,7 +166,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raia009'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "z1 = 4 + 3i ， z2 = 2 − 5i ， i = − 1 ；則 z1 ⋅ z2 為何？（其中 z 表示 z 的共軛複數）",
+   "q": "z₁ = 4 + 3i， z₂ = 2 − 5i， i = − 1；則 z₁ ⋅ z₂ 為何？（其中 z 表示 z 的共軛複數）",
    "o": [
     "23+14i",
     "23－14i",
@@ -186,7 +186,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raia009'] = {
     "xy = + cos( x)",
     "xy = − cos( x)",
     "xy = 2 − cos( x )",
-    "xy = 2 + cos( x)2 2dy d2y"
+    "xy = 2 + cos( x)2 2dy d² y"
    ],
    "a": 1,
    "fig": "img/q/108070_703_2203_12.webp",
@@ -210,12 +210,12 @@ window.APP_EXAM_PAPERS['rai-108-1-raia009'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "邊界條件設定為 φ ( x, 0) = x 4 之偏微分方程式 + − 2 = 0 ，其解為：∂x x ∂y x",
+   "q": "邊界條件設定為 φ ( x, 0) = x⁴ 之偏微分方程式 + − 2 = 0，其解為：∂x x ∂y x",
    "o": [
-    "φ = y 2 + x 4 e −4 y",
-    "φ = y 4 + x 2 e −4 y",
-    "φ = y 2 + x 2 e −4 x",
-    "φ = y 2 + x 4e−4 x"
+    "φ = y² + x⁴ e^(-4y)",
+    "φ = y⁴ + x² e^(-4y)",
+    "φ = y² + x² e^(-4x)",
+    "φ = y² + x⁴e^(-4x)"
    ],
    "a": 0,
    "fig": "img/q/108070_703_2203_14.webp",
@@ -297,7 +297,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raia009'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "令 X 1 , X 2 , ... , X n 為獨立隨機變數， a1 , a2 , ... , an 為任意實數，下列何者錯誤？",
+   "q": "令 X₁ , X₂ , ... , Xn 為獨立隨機變數， a₁ , a₂ , ... , an 為任意實數，下列何者錯誤？",
    "o": [
     "Ε [ ∑ in=1 ai X i ] = ∑ in=1 ai E[ X i ]",
     "Var (∑ in=1 ai X i ) = ∑ in=1 aiVar ( X i )",

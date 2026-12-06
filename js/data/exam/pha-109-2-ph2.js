@@ -174,7 +174,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph2'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "在 aspirin 的 H- H COSY 圖譜中，HC 會與幾個氫有關聯訊號？",
+   "q": "在 aspirin 的 ¹H-¹H COSY 圖譜中，HC 會與幾個氫有關聯訊號？",
    "o": [
     "2",
     "3",
@@ -331,7 +331,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "在化合物 之 1H-NMR 圖譜中，劃底線之氫呈現之訊號為下列何者？",
+   "q": "在化合物 之 ¹H-NMR 圖譜中，劃底線之氫呈現之訊號為下列何者？",
    "o": [
     "singlet",
     "doublet",
@@ -727,7 +727,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph2'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "含Δ -tetrahydrocannabinol 之生藥及該成分之化學結構分類為何？",
+   "q": "含Δ⁹-tetrahydrocannabinol 之生藥及該成分之化學結構分類為何？",
    "o": [
     "myrrh；phenylpropanoid",
     "marihuana；terpenoid",

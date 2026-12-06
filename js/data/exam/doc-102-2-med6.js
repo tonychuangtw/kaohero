@@ -358,7 +358,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med6'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "一位懷孕 16 週之婦女到婦產科門診接受例行產前檢查，其平均紅血球容積（mean corpuscular volume, MCV）值為 72 fL，血紅素值為 12.3 g/dL，ferritin 值為 102 ng/mL，血紅素電泳結果 HbA 98%， HbA2 2%。接下來最適當的處理方式為：",
+   "q": "一位懷孕 16 週之婦女到婦產科門診接受例行產前檢查，其平均紅血球容積（mean corpuscular volume, MCV）值為 72 fL，血紅素值為 12.3 g/dL，ferritin 值為 102 ng/mL，血紅素電泳結果 HbA 98%， HbA₂ 2%。接下來最適當的處理方式為：",
    "o": [
     "建議該婦女接受基因晶片檢查",
     "建議該婦女接受血液染色體檢查",
@@ -612,7 +612,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med6'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "一位 26 歲男性，不孕 3 年求診，嚴格的精液分析顯示：精液量＝2.5 mL，總精蟲數＝1 × 106/mL，4% 直線前進，3%正常外觀精子，下列處理何者較適當？",
+   "q": "一位 26 歲男性，不孕 3 年求診，嚴格的精液分析顯示：精液量＝2.5 mL，總精蟲數＝1 × 10⁶/mL，4% 直線前進，3%正常外觀精子，下列處理何者較適當？",
    "o": [
     "進行子宮腔內受精（intrauterine insemination）",
     "進行體外受精（in vitro fertilization）",
@@ -1069,7 +1069,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med6'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "一位 55 歲男性，長期嚼食檳榔，最近三週，口腔潰瘍、疼痛。根據 MRI 之 T1WI（圖 A）及 T2WI with fat-suppression（圖 B）影像，你的診斷是：",
+   "q": "一位 55 歲男性，長期嚼食檳榔，最近三週，口腔潰瘍、疼痛。根據 MRI 之 T₁WI（圖 A）及 T₂WI with fat-suppression（圖 B）影像，你的診斷是：",
    "o": [
     "tongue carcinoma",
     "buccal mucosal carcinoma",
@@ -1115,7 +1115,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med6'] = {
    "q": "懷孕婦女常見的生理變化，下列敘述何者錯誤？",
    "o": [
     "血比容（Hct, hematocrit）會下降",
-    "PaCO2 會下降",
+    "PaCO₂ 會下降",
     "血液中白血球會減少",
     "平均心跳會漸漸增加"
    ],

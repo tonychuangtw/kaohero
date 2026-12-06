@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下圖電路中理想運算放大器其開迴路差模電壓增益 Aod = 104，若輸出電壓 vO = -4 V，則輸入電壓 vI 約為多少 V？",
+   "q": "下圖電路中理想運算放大器其開迴路差模電壓增益 Aod = 10⁴，若輸出電壓 vO = -4 V，則輸入電壓 vI 約為多少 V？",
    "o": [
     "-0.1 V",
     "-0.2 V",
@@ -64,7 +64,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "圖示為理想運算放大器之電路，R1 =1 kΩ、R2 =25 kΩ、R =10 kΩ，則其輸入阻抗 Ri 為若干 Ω？",
+   "q": "圖示為理想運算放大器之電路，R₁ =1 kΩ、R₂ =25 kΩ、R =10 kΩ，則其輸入阻抗 Ri 為若干 Ω？",
    "o": [
     "1 k",
     "10 k",
@@ -136,7 +136,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "圖中的 LCR 振盪器，當電容 C 值增加 2%時，其振盪頻率 ω0 改變多少？",
+   "q": "圖中的 LCR 振盪器，當電容 C 值增加 2%時，其振盪頻率 ω₀ 改變多少？",
    "o": [
     "0.5%",
     "不變",
@@ -223,7 +223,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "如圖電路中，D1 與 D2 均為理想二極體。當 VI = +5 V 時，Vo 的值為：",
+   "q": "如圖電路中，D₁ 與 D₂ 均為理想二極體。當 VI = +5 V 時，Vo 的值為：",
    "o": [
     "2 V",
     "5 V",
@@ -326,7 +326,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "圖示電路中場效電晶體 FET 之 VT = -0.5 V、μpCox(W/L) = 2 mA/V ，欲此電晶體工作在飽和區（SaturationRegion），電壓 vG 應如何？",
+   "q": "圖示電路中場效電晶體 FET 之 VT = -0.5 V、μpCox(W/L) = 2 mA/V²，欲此電晶體工作在飽和區（SaturationRegion），電壓 vG 應如何？",
    "o": [
     "0.5 V ≤ vG ≤ 3.5 V",
     "1.5 V ≤ vG ≤ 3.5 V",
@@ -398,7 +398,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "圖示電路中場效電晶體之臨限電壓 VT =1 V、μnCox(W/L) = 100 μA/V2，電壓 VD = 0.2 V，則電阻 RD 約為若干kΩ？",
+   "q": "圖示電路中場效電晶體之臨限電壓 VT =1 V、μnCox(W/L) = 100 μA/V²，電壓 VD = 0.2 V，則電阻 RD 約為若干kΩ？",
    "o": [
     "34",
     "54",
@@ -443,7 +443,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "如圖之電路，振盪發生時，R2 / R 為何？",
+   "q": "如圖之電路，振盪發生時，R₂ / R 為何？",
    "o": [
     "19",
     "29",
@@ -547,7 +547,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "圖中振盪器 L1 = μH ， L 2 = μH ， C = nF 。其振盪頻率約為：π π π",
+   "q": "圖中振盪器 L₁ = μH， L₂ = μH， C = nF。其振盪頻率約為：π π π",
    "o": [
     "1 MHz",
     "500 kHz",

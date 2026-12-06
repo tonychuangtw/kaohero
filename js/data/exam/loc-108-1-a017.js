@@ -115,7 +115,7 @@ window.APP_EXAM_PAPERS['loc-108-1-a017'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為 (−64) 4 的複數根？",
+   "q": "下列何者為 (−64)⁴ 的複數根？",
    "o": [
     "−1 − i",
     "−2 − i",
@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['loc-108-1-a017'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "假設 k1e ax + k 2 e bx + e cx 為微分方程式 y′′ − 6 y′ + 8 y = 3e x 的解，則 a + b + c 為何？",
+   "q": "假設 k₁eax + k₂ ebx + ecx 為微分方程式 y′′ − 6 y′ + 8 y = 3e^x 的解，則 a + b + c 為何？",
    "o": [
     "-6",
     "-4",
@@ -222,7 +222,7 @@ window.APP_EXAM_PAPERS['loc-108-1-a017'] = {
     "1 − sin(t ) + cos(t ), t > 0",
     "t + sin(t ) − cos(t ), t > 0",
     "1 + t − sin(t ) − cos(t ), t > 0",
-    "1 + t + sin(t ) + cos(t ), t > 0∂ 2u ∂u"
+    "1 + t + sin(t ) + cos(t ), t > 0∂²u ∂u"
    ],
    "a": 2,
    "exp": "✅ (C) (s＋1)/(s²(s²＋1)) 部分分式為 1/s＋1/s²－(s＋1)/(s²＋1)，反轉換得 1＋t－cos t－sin t。\n❌ (A) 缺少 t 項且正負號有誤。\n❌ (B) 常數項與三角函數的符號均不符。\n❌ (D) 三角函數項應為負號。\n📚 出處：拉普拉斯轉換；部分分式與反轉換。"

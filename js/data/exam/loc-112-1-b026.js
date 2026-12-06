@@ -36,10 +36,10 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "type": "single",
    "q": "完成下列化學合成反應需要什麼試劑？O1) HOO OH2)",
    "o": [
-    "1)氫氣/鈀(H2/Pd), 2)酸 H3O+",
-    "1)硼氫化鈉(NaBH4), 2)酸 H3O+",
-    "1)氫化鋁鋰(LiAlH4), 2)酸 H3O+",
-    "1)二異丁基氫化鋁(DIBAL-H), 2)酸 H3O+"
+    "1)氫氣/鈀(H₂/Pd), 2)酸 H₃O⁺",
+    "1)硼氫化鈉(NaBH₄), 2)酸 H₃O⁺",
+    "1)氫化鋁鋰(LiAlH₄), 2)酸 H₃O⁺",
+    "1)二異丁基氫化鋁(DIBAL-H), 2)酸 H₃O⁺"
    ],
    "a": 2,
    "fig": "img/q/112200_445_3407_2.webp"
@@ -157,10 +157,10 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "type": "single",
    "q": "下列未知化合物的質子核磁共振波譜圖（proton NMR spectrum）包含一個三重峰（triplet）的吸收（位置在 9.8 ppm），那項可能是此未知化合物的化學結構？",
    "o": [
-    "(CH3)3CCHO",
-    "CH3CH2CH2CO2H",
-    "CH3CH2CH2CHO",
-    "CH3(C=O)CH2Ph"
+    "(CH3)₃CCHO",
+    "CH₃CH₂CH₂CO₂H",
+    "CH₃CH₂CH₂CHO",
+    "CH₃(C=O)CH₂Ph"
    ],
    "a": 2,
    "exp": "✅ (C) 9.8 ppm 是醛基氫的特徵位移，裂分為三重峰表示鄰接的是 CH2（2 個氫），故為丁醛 CH3CH2CH2CHO。\n❌ (A) 醛基旁為第三丁基（無氫），應呈單峰。\n❌ (B) 羧酸的 O–H 位移多在 10～12 ppm 且為寬單峰。\n❌ (D) 該化合物無醛基氫。\n📚 出處：有機化學；¹H-NMR 化學位移與裂分。"
@@ -247,10 +247,10 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "type": "single",
    "q": "下列何者為完成以下反應的最佳條件？",
    "o": [
-    "1. NaNO2, HCl 2. Mg, ether 3. CO2, H3O+",
-    "1. NaNO2, HCl 2. CH3CO2H",
-    "1. NaNO2, HCl 2. KCN, Cu2CN2 3. H3O+",
-    "1. HCl 2. CH3COCl 3. NaCN, H3O+"
+    "1. NaNO₂, HCl 2. Mg, ether 3. CO₂, H₃O⁺",
+    "1. NaNO₂, HCl 2. CH₃CO₂H",
+    "1. NaNO₂, HCl 2. KCN, Cu₂CN₂ 3. H₃O⁺",
+    "1. HCl 2. CH₃COCl 3. NaCN, H₃O⁺"
    ],
    "a": 2,
    "exp": "✅ (C) NaNO2/HCl 先將芳香一級胺重氮化成重氮鹽，再以 CuCN（Cu2(CN)2）行 Sandmeyer 反應把 –N2+ 換成 –CN，最後以 H3O+ 水解腈基得羧酸，是由芳香胺導入 –COOH 的標準路線。\n❌ (A) 重氮鹽無法與 Mg/ether 形成 Grignard 試劑，重氮基遇金屬即分解放出 N2，後續與 CO2 的步驟根本走不到。\n❌ (B) 重氮鹽經羧酸類還原處理只是把重氮基脫去換成 C–H，僅得去官能基的芳環，未引入新基團。\n❌ (D) 未經重氮化，HCl 只讓胺形成銨鹽，CH3COCl 也無法取代芳環上既有的胺基。\n📚 出處：有機化學；芳香重氮鹽的 Sandmeyer 反應（CuCN）與腈的酸性水解。"
@@ -275,7 +275,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為那一類有機化合物？CHO NaBH3(CN)NH2 + ?",
+   "q": "下列反應的主要產物為那一類有機化合物？CHO NaBH₃(CN)NH₂ + ?",
    "o": [
     "酮類",
     "醯胺類",
@@ -318,7 +318,7 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為那一類有機化合物？O LiAlH4 H3O+?NH2",
+   "q": "下列反應的主要產物為那一類有機化合物？O LiAlH₄ H₃O⁺ ?NH₂",
    "o": [
     "腈類",
     "胺類",
@@ -364,9 +364,9 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "type": "single",
    "q": "下列那一種試劑最適合完成以下反應？OOH 試劑 H",
    "o": [
-    "K2Cr2O7, H2SO4, H2O",
-    "H2O2, NaOH, H2O",
-    "Ag(NH3)2+, NaOH",
+    "K₂Cr₂O₇, H₂SO₄, H₂O",
+    "H₂O₂, NaOH, H₂O",
+    "Ag(NH₃)₂⁺, NaOH",
     "PCC"
    ],
    "a": 3,

@@ -315,10 +315,10 @@ window.APP_EXAM_PAPERS['nur-106-4-nur1'] = {
    "type": "single",
    "q": "當神經衝動傳到神經纖維末梢時，神經傳遞物會以胞吐作用方式釋放出來。此一作用與下列何種離子在胞內濃度改變最直接相關？",
    "o": [
-    "Na+",
-    "K+",
-    "Ca++",
-    "Mg++"
+    "Na⁺",
+    "K⁺",
+    "Ca⁺⁺",
+    "Mg⁺⁺"
    ],
    "a": 2,
    "exp": "✅ (C) 動作電位使突觸前膜的電位依賴型鈣通道開啟，鈣離子內流觸發囊泡與細胞膜融合而釋放傳導物質。\n❌ (A) 鈉離子負責去極化本身。\n❌ (B) 鉀離子外流造成再極化。\n❌ (D) 鎂離子反而會抑制鈣的進入。\n📚 出處：生理學（突觸傳遞）"
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['nur-106-4-nur1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是 β-受體阻斷劑同時具有阻斷 α1-受體的作用？",
+   "q": "下列何者是 β-受體阻斷劑同時具有阻斷 α₁-受體的作用？",
    "o": [
     "Carvedilol",
     "Propranolol",
@@ -877,7 +877,7 @@ window.APP_EXAM_PAPERS['nur-106-4-nur1'] = {
    "o": [
     "Iodides",
     "Methimazole",
-    "Radioactive iodine（131I）",
+    "Radioactive iodine（¹³¹I）",
     "Propylthiouracil"
    ],
    "a": 3,

@@ -317,7 +317,7 @@ window.APP_EXAM_PAPERS['nur-112-3-nur2'] = {
    "o": [
     "用冷水 1：5 稀釋水溶性優碘溶液（aqua beta-iodine solution）漱口",
     "口腔潰瘍處以甘油塗抹，促進傷口癒合",
-    "使用 2%雙氧水（H2O2）漱口以消除口腔異味",
+    "使用 2%雙氧水（H₂O₂）漱口以消除口腔異味",
     "以麻醉性溶液（xylocaine solution）漱口，減輕進食時疼痛"
    ],
    "a": 3,

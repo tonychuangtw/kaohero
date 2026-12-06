@@ -276,7 +276,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med5'] = {
    "q": "下列有關器官移植排斥的描述，何者正確？",
    "o": [
     "人類白血球抗原（human leukocyte antigen, HLA）是編碼人類的主要組織相容性複合體（major histocompatibility complex）的基因，它位在第 6 對染色體的短臂上，與人類的免疫系統功能有關",
-    "人類的主要組織相容性複合體（major histocompatibility complex）主要分為兩大類，其中第一類 + （class I HLA）是與 CD4 的 T 細胞結合後活化 T 細胞",
+    "人類的主要組織相容性複合體（major histocompatibility complex）主要分為兩大類，其中第一類 （class I HLA）是與 CD4⁺的 T 細胞結合後活化 T 細胞",
     "T 細胞經由異種辨識（allorecognition）後經細胞內訊息傳遞，產生介白素-6（interleukin-6, IL-6）並 活化 T 細胞",
     "鈣調磷酸酶抑制劑（calcineurin inhibitor, CNI）可經由抑制異種辨識（allorecognition）途徑，阻斷 T 細胞被活化，進而達到抑制排斥的效果"
    ],
@@ -981,7 +981,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med5'] = {
     "尿床的成因來自這三個因素之間的不匹配：夜間尿液產生量、夜間膀胱儲尿能力、睡眠中喚醒能力",
     "尿床從 6 歲開始建議進行積極治療，4 歲以前不需要過度治療",
     "強力證據支持抗利尿激素類似物 desmopressin 與夜尿警鈴作為單一症狀尿床的第一線治療。Desmopressin 其效果是立即的，若在最初一週內沒有反應，則沒有證據支持繼續長期使用",
-    "在第 6 號與第 11 號染色體的兩個基因座上發現基因變異，這些可能的夜尿症風險基因與睡眠、尿液生成及 膀胱功能相關 99 99"
+    "在第 6 號與第 11 號染色體的兩個基因座上發現基因變異，這些可能的夜尿症風險基因與睡眠、尿液生成及 膀胱功能相關"
    ],
    "a": 3,
    "exp": "✅ (D) 在第 6 號與第 11 號染色體的兩個基因座上發現基因變異（此敘述錯誤）：夜尿症的連鎖分析所指出的候選基因座主要位於第 12、13 與 22 號染色體（尤以 13q 的 ENUR1 最著名），並非第 6 與第 11 號。\n❌ (A) 成因來自夜間尿量、夜間膀胱容量與睡眠喚醒能力三者的不匹配：正確，這是現行的三因子致病模型。\n❌ (B) 從 6 歲開始建議積極治療，4 歲以前不需過度治療：正確，5 歲以下仍屬正常發展變異，指引建議 6 歲後再積極介入。\n❌ (C) desmopressin 與夜尿警鈴為第一線，且 desmopressin 效果立即、一週無反應即不建議長期使用：正確，這是國際兒童尿控學會的建議。\n📚 出處：International Children's Continence Society《Practical Consensus Guidelines for the Management of Enuresis》；Nelson《Textbook of Pediatrics》第 22 版。"

@@ -168,7 +168,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "o": [
     "糞便通常為水便",
     "即使病人完全禁食，也是繼續解水便",
-    "大便的滲透壓（osmolality）約等於 2 × (Na+ + K+)",
+    "大便的滲透壓（osmolality）約等於 2 × (Na⁺ + K⁺)",
     "increased stool osmolality with ion gap < 100 mOsm/kg"
    ],
    "a": 0,
@@ -193,7 +193,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "一位 5 歲男童兩天前開始有發燒的現象，今日開始有小腿後方的肌肉疼痛，抽血檢驗顯示血中白血球數為 12,000/mm3（中性球 55%，淋巴球 38%，單核球 7%）；血紅素（hemoglobin）值為 11.6 g/dL；血小 板數為 360,000/mm3；血中鉀離子濃度為 4.0 mmol/L，鈉離子濃度為 135 mmol/L，血中 ALT 48 U/L， AST 226 U/L，LDH 677 U/L，CK 1502 U/L，尿液檢查顯示 OB 3+，RBC 1～3/HPF，尿蛋白：negative。 男童最有可能的診斷為：",
+   "q": "一位 5 歲男童兩天前開始有發燒的現象，今日開始有小腿後方的肌肉疼痛，抽血檢驗顯示血中白血球數為 12,000/mm³（中性球 55%，淋巴球 38%，單核球 7%）；血紅素（hemoglobin）值為 11.6 g/dL；血小 板數為 360,000/mm³；血中鉀離子濃度為 4.0 mmol/L，鈉離子濃度為 135 mmol/L，血中 ALT 48 U/L， AST 226 U/L，LDH 677 U/L，CK 1502 U/L，尿液檢查顯示 OB 3+，RBC 1～3/HPF，尿蛋白：negative。 男童最有可能的診斷為：",
    "o": [
     "急性肝炎（acute hepatitis）",
     "急性溶血症（acute hemolytic syndrome）",
@@ -207,7 +207,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "一位 3 歲的男童於一週前發燒、腹瀉，曾在診所接受藥物治療。本日求診時身體診查發現男童有脫水、四肢 水腫、肝脾腫大、身上有紫斑，而且男童顯得煩躁不安。實驗室檢查發現血中白血球數為 22,000/mm3 （中性球55%，淋巴球38%，單核球7%）；血紅素（hemoglobin）值為8.8 g/dL；血小板數為55,000/mm3， 同時在血液抹片中可以見到毛刺細胞（burr cells）及破碎的紅血球（fragmented RBC），下列何者為 最有可能之診斷？",
+   "q": "一位 3 歲的男童於一週前發燒、腹瀉，曾在診所接受藥物治療。本日求診時身體診查發現男童有脫水、四肢 水腫、肝脾腫大、身上有紫斑，而且男童顯得煩躁不安。實驗室檢查發現血中白血球數為 22,000/mm³ （中性球55%，淋巴球38%，單核球7%）；血紅素（hemoglobin）值為8.8 g/dL；血小板數為55,000/mm³， 同時在血液抹片中可以見到毛刺細胞（burr cells）及破碎的紅血球（fragmented RBC），下列何者為 最有可能之診斷？",
    "o": [
     "急性淋巴性白血病（acute lymphoblastic leukemia）",
     "葡萄糖-6-磷酸脫氫酶缺乏症（G6PD deficiency）合併急性溶血",
@@ -221,7 +221,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "若以體表面積矯正之肌酐酸廓清率（creatinine clearance rate; mL/min/1.732m2）來估算腎絲球過濾率 （glomerular filtration rate）。兒童之腎絲球過濾率（glomerular filtration rate）平均在出生後多久會發 展到成人般的數值？",
+   "q": "若以體表面積矯正之肌酐酸廓清率（creatinine clearance rate; mL/min/1.732m²）來估算腎絲球過濾率 （glomerular filtration rate）。兒童之腎絲球過濾率（glomerular filtration rate）平均在出生後多久會發 展到成人般的數值？",
    "o": [
     "第 3 個月",
     "第 6 個月",
@@ -417,7 +417,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列何種先天性心臟病，不是使用前列腺素 E1（prostaglandin E1）的適應症？",
+   "q": "下列何種先天性心臟病，不是使用前列腺素 E₁（prostaglandin E₁）的適應症？",
    "o": [
     "全殘存動脈幹（truncus arteriosus）",
     "單純大血管轉位（isolated D-transposition of great vessels）",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "q": "李先生今年 65 歲，1 年前記憶力明顯減退，走路不穩，晚上常常跌倒。身體診查發現李先生兩腳無 力，下肢肌腱反射下降，出現 Babinski sign；雙腳的本體感覺及對音叉的震動感消失，但針刺感則正 常。李先生家中並沒有其他成員有和他一樣的症狀，也沒有接觸任何化學溶劑，未曾服用中藥， 5 年前曾接受全胃切除手術。下列那一項檢查對診斷最有幫助？",
    "o": [
     "腦電圖檢查（EEG）",
-    "血中維他命 B12 濃度檢查",
+    "血中維他命 B₁₂ 濃度檢查",
     "腦部造影檢查（CT 或 MRI）",
     "腦脊髓液檢查"
    ],

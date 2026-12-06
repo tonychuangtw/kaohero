@@ -63,9 +63,9 @@ window.APP_EXAM_PAPERS['nut-104-1-nut2'] = {
    "type": "single",
    "q": "高纖維飲食的 phytate 或 phytic acid，最容易干擾下列那些營養素的吸收？",
    "o": [
-    "維生素 C、維生素 B6",
+    "維生素 C、維生素 B₆",
     "鋅、銅",
-    "葉酸、維生素 B6",
+    "葉酸、維生素 B₆",
     "維生素 D、鈣"
    ],
    "a": 1,
@@ -148,7 +148,7 @@ window.APP_EXAM_PAPERS['nut-104-1-nut2'] = {
    "q": "下列何者為前列腺素（prostaglandins）合成酵素之一，且其活性會受到 aspirin 或 acetaminophen 的抑制？",
    "o": [
     "adenylate cyclase",
-    "phospholipase A2",
+    "phospholipase A₂",
     "cyclooxygenase",
     "lipoxygenase"
    ],
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['nut-104-1-nut2'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是富含維生素 B12 的食物？",
+   "q": "下列何者是富含維生素 B₁₂ 的食物？",
    "o": [
     "柳丁汁",
     "綠色蔬菜",
@@ -274,7 +274,7 @@ window.APP_EXAM_PAPERS['nut-104-1-nut2'] = {
    "q": "王先生因為肝硬化併發沃尼可腦病變（Wernicke's encephalopathy），臨床治療上會給予下列何種營養素？",
    "o": [
     "葉酸",
-    "維生素 B1",
+    "維生素 B₁",
     "長鏈必需脂肪酸",
     "芳香族胺基酸"
    ],
@@ -304,7 +304,7 @@ window.APP_EXAM_PAPERS['nut-104-1-nut2'] = {
     "纖維質",
     "其他胡蘿蔔素",
     "油脂",
-    "維生素 B1"
+    "維生素 B₁"
    ],
    "a": 2,
    "exp": "✅ (C) 油脂可刺激膽汁分泌並協助形成微膠粒，且胡蘿蔔素為脂溶性，與油脂共食可明顯提高吸收率。\n❌ (A) 纖維質會吸附脂質、縮短腸道通過時間，反而降低胡蘿蔔素吸收。\n❌ (B) 其他胡蘿蔔素彼此競爭相同的吸收與運送途徑，大量共存時吸收率反而下降。\n❌ (D) 維生素 B1 為水溶性維生素，與脂溶性胡蘿蔔素的吸收機制無關。\n📚 出處：營養學「脂溶性維生素／類胡蘿蔔素」章節，脂溶性物質需與油脂共同攝取以增進吸收"

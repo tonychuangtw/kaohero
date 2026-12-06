@@ -172,7 +172,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt5'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "意識清楚病人因持續呼吸短促至急診室，室內空氣之動脈血氣體分析 ABG 如下：pH＝7.2，PaCO2＝60 mmHg，PaO2＝55 mm Hg，HCO3-＝23 mEq/L，下列敘述何者正確？",
+   "q": "意識清楚病人因持續呼吸短促至急診室，室內空氣之動脈血氣體分析 ABG 如下：pH＝7.2，PaCO2＝60 mmHg，PaO2＝55 mm Hg，HCO3⁻＝23 mEq/L，下列敘述何者正確？",
    "o": [
     "病人處於 respiratory alkalosis 狀態",
     "病人處於 metabolic acidosis 狀態",
@@ -283,7 +283,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt5'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "70 歲急性肺水腫病人接受侵襲性呼吸器治療，血壓 130/70 mm Hg，呼吸器設定為 pressure control ventilation，FiO2：0.8，PEEP：5 cm H2O，inspiratory pressure：30 cm H2O，動脈血氣體分析 pH：7.36，PaO2：55 mm Hg，PaCO2：38 mm Hg，HCO3-：22 mEq/L，下列敘述何者正確？",
+   "q": "70 歲急性肺水腫病人接受侵襲性呼吸器治療，血壓 130/70 mm Hg，呼吸器設定為 pressure control ventilation，FiO2：0.8，PEEP：5 cm H2O，inspiratory pressure：30 cm H2O，動脈血氣體分析 pH：7.36，PaO2：55 mm Hg，PaCO2：38 mm Hg，HCO3⁻：22 mEq/L，下列敘述何者正確？",
    "o": [
     "應嘗試調升 PEEP，以改善低血氧症並降低 FiO2",
     "應增加 inspiratory pressure 來改善低血氧",
@@ -646,7 +646,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt5'] = {
    "o": [
     "qSOFA 評估項目有 3 項，3 項中有 2 項成立，病人可進一步以 qSOFA score 評估",
     "qSOFA≧2 項成立，在院死亡率＞10%",
-    "評估項目包含血液之白血球數目 WBC count＞12,000/mm3 或＜4,000/mm3",
+    "評估項目包含血液之白血球數目 WBC count＞12,000/mm³ 或＜4,000/mm³",
     "評估項目包含呼吸速率≧22/分"
    ],
    "a": 0,

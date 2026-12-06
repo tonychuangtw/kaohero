@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph5'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "76 歲女性，罹患第三期乳癌，已經 neoadjuvant chemotherapy 與手術切除乳房；7 天前開始化學治療：docetaxel 100 mg/m （doxorubicin and cyclophosphamide followed by docetaxel）。因 febrileneutropenia 入院，經驗性給與 ceftazidime＋gentamicin，同時給與 lenograstim 100 μg SC QD。依序回答下列三題。此時的 lenograstim 目的為何？",
+   "q": "76 歲女性，罹患第三期乳癌，已經 neoadjuvant chemotherapy 與手術切除乳房；7 天前開始化學治療：docetaxel 100 mg/m²（doxorubicin and cyclophosphamide followed by docetaxel）。因 febrileneutropenia 入院，經驗性給與 ceftazidime＋gentamicin，同時給與 lenograstim 100 μg SC QD。依序回答下列三題。此時的 lenograstim 目的為何？",
    "o": [
     "primary prophylaxis",
     "secondary prophylaxis",
@@ -147,8 +147,8 @@ window.APP_EXAM_PAPERS['pha-115-2-ph5'] = {
    "type": "single",
    "q": "病人出院後將要接受下一次 docetaxel 治療，下列建議何者正確？",
    "o": [
-    "docetaxel 調整為 75 mg/m ，不需要給與 lenograstim",
-    "doxetaxel 調整為 75 mg/m ，在 docetaxel 給藥前 1 個小時開始給與 lenograstim",
+    "docetaxel 調整為 75 mg/m²，不需要給與 lenograstim",
+    "doxetaxel 調整為 75 mg/m²，在 docetaxel 給藥前 1 個小時開始給與 lenograstim",
     "docetaxel 不調整劑量，在 docetaxel 給藥前 1 個小時開始給與 lenograstim",
     "docetaxel 不調整劑量，在 docetaxel 給藥後 1 天開始給與 lenograstim"
    ],
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph5'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "陳奶奶 86 歲，BMI 21 kg/m ，生活可自理，高血壓控制良好，有糖尿病，下列 HbA1c 目標值何者最適合她？",
+   "q": "陳奶奶 86 歲，BMI 21 kg/m²，生活可自理，高血壓控制良好，有糖尿病，下列 HbA1c 目標值何者最適合她？",
    "o": [
     "＜8.5%",
     "＜8.0%",
@@ -1030,8 +1030,8 @@ window.APP_EXAM_PAPERS['pha-115-2-ph5'] = {
    "q": "有關抗癌藥品副作用與劑量相關性之敘述，下列何者正確？",
    "o": [
     "bleomycin 的 pulmonary toxicity：累積劑量＜400 units 時，發生率較低",
-    "doxorubicin 的 cardiotoxicity：累積劑量＜900 mg/m 時，發生率較低",
-    "methotrexate 的 neurotoxicity：單次劑量＞500 mg/m 時，發生率較高",
+    "doxorubicin 的 cardiotoxicity：累積劑量＜900 mg/m²時，發生率較低",
+    "methotrexate 的 neurotoxicity：單次劑量＞500 mg/m²時，發生率較高",
     "carboplatin 的 emetogenicity：單次劑量 AUC＞7 時，發生率較高"
    ],
    "a": 0,

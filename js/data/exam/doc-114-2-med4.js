@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med4'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "8 個月大男嬰因發燒住院，實驗室檢查結果如下：WBC 18600/μL，Seg 89%，Lym 10%，Mono 1%，反應性蛋 5 白（CRP）8.6 mg/dL，urine routine WBC＞100/HPF，尿液培養長出 E. coli，colony count＞10 /mL，下列 處置何者最不適當？",
+   "q": "8 個月大男嬰因發燒住院，實驗室檢查結果如下：WBC 18600/μL，Seg 89%，Lym 10%，Mono 1%，反應性蛋 白（CRP）8.6 mg/dL，urine routine WBC＞100/HPF，尿液培養長出 E. coli，colony count＞10⁵/mL，下列 處置何者最不適當？",
    "o": [
     "抗生素治療要 7～14 天",
     "應安排腎臟超音波檢查",
@@ -301,7 +301,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med4'] = {
    "type": "single",
    "q": "3 歲女童，發燒 4 天，精神活力差，血壓 60/30 mmHg，血氧飽和濃度 95%，心跳每分鐘 160 下，呼吸每分鐘 50 次。有關初期休克治療目標，下列何者最適當？",
    "o": [
-    "心輸出量指數（cardiac index）在 1～3 L/min/m2",
+    "心輸出量指數（cardiac index）在 1～3 L/min/m²",
     "血壓上升到 70/40 mmHg",
     "中央靜脈血氧濃度≧70%",
     "尿量在 0.1～0.5 mL/kg/hr"
@@ -398,7 +398,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med4'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "10 個月大的男嬰，高燒 3 天，無明顯呼吸道及腸胃道症狀，血液檢查顯示血中白血球數為 6,800/mm3，中性 球 45%，淋巴球 48%，單核球 7%，血色素（hemoglobin）值為 10.8 g/dL，血小板數為 350,000/mm3，C-反應 蛋白（C-reactive protein）數值為 0.5 mg/dL，尿液分析顯示尿蛋白 30 mg/dL，WBC 3～5/HPF，RBC 0～ 2/HPF，下列的診斷何者最有可能？",
+   "q": "10 個月大的男嬰，高燒 3 天，無明顯呼吸道及腸胃道症狀，血液檢查顯示血中白血球數為 6,800/mm³，中性 球 45%，淋巴球 48%，單核球 7%，血色素（hemoglobin）值為 10.8 g/dL，血小板數為 350,000/mm³，C-反應 蛋白（C-reactive protein）數值為 0.5 mg/dL，尿液分析顯示尿蛋白 30 mg/dL，WBC 3～5/HPF，RBC 0～ 2/HPF，下列的診斷何者最有可能？",
    "o": [
     "嬰兒玫瑰疹（roseola infantum）",
     "急性腎盂腎炎（acute pyelonephritis）",

@@ -386,7 +386,7 @@ window.APP_EXAM_PAPERS['nut-108-2-nut3'] = {
    "q": "以下何種飲食策略可降低腸道草酸之吸收，有助於減低草酸鈣腎結石之風險？",
    "o": [
     "建議以果糖取代蔗糖",
-    "補充維生素 B12",
+    "補充維生素 B₁₂",
     "可多喝無糖紅茶",
     "達到每天所需之鈣質"
    ],
@@ -513,7 +513,7 @@ window.APP_EXAM_PAPERS['nut-108-2-nut3'] = {
    "o": [
     "提供熱量 25-30 kcal/kg IBW",
     "提供蛋白質 1.2-1.5 g/kg IBW",
-    "使用 Isoniazid 藥物時，成人需補充維生素 B6 25 mg/day",
+    "使用 Isoniazid 藥物時，成人需補充維生素 B₆ 25 mg/day",
     "維生素與礦物質需求量增加，可額外服用 50-150 % RDA 的補充劑"
    ],
    "a": 0,
@@ -567,10 +567,10 @@ window.APP_EXAM_PAPERS['nut-108-2-nut3'] = {
    "type": "single",
    "q": "下列何種營養素可能會降低帕金森氏症（Parkinson’s disease）治療藥物 L-dopa 的藥效？",
    "o": [
-    "Vitamin B1",
-    "Vitamin B2",
-    "Vitamin B6",
-    "Vitamin B12"
+    "Vitamin B₁",
+    "Vitamin B₂",
+    "Vitamin B₆",
+    "Vitamin B₁₂"
    ],
    "a": 2,
    "exp": "✅ (C) 維生素B6是 L-dopa 脫羧酶之輔助因子，會促使 L-dopa 在周邊轉為多巴胺而降低進入腦內之藥量、減弱藥效；故使用 L-dopa 時常併用 carbidopa 並限制B6。\n❌ (A) 維生素B1與 L-dopa 代謝無直接交互作用。\n❌ (B) 維生素B2不影響 L-dopa 藥效。\n❌ (D) 維生素B12不影響 L-dopa 藥效。\n📚 出處：膳食療養學「神經系統疾病」章節：帕金森氏症 L-dopa 與維生素B6之交互作用"

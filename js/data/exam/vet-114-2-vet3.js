@@ -1069,7 +1069,7 @@ window.APP_EXAM_PAPERS['vet-114-2-vet3'] = {
    "type": "single",
    "q": "下列何者不是計算血漿滲透壓（osmolality）之主要物質？",
    "o": [
-    "Na+",
+    "Na⁺",
     "glucose",
     "BUN",
     "protein"

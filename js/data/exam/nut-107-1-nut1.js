@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['nut-107-1-nut1'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "一個六碳葡萄糖（glucose）在醣解作用（glycolysis）中，會淨產生幾個 ATP、CO2、H2O？",
+   "q": "一個六碳葡萄糖（glucose）在醣解作用（glycolysis）中，會淨產生幾個 ATP、CO₂、H₂O？",
    "o": [
     "0、6、2",
     "2、0、2",
@@ -316,9 +316,9 @@ window.APP_EXAM_PAPERS['nut-107-1-nut1'] = {
    "q": "下列何者不是酵母菌利用葡萄糖進行酒精發酵作用（alcoholic fermentation）之產物？",
    "o": [
     "alcohol",
-    "CO2",
+    "CO₂",
     "lactic acid",
-    "NAD+"
+    "NAD⁺"
    ],
    "a": 2,
    "exp": "✅ (C) 酒精發酵為酵母菌在缺氧下將丙酮酸脫羧成乙醛並還原成乙醇，同時釋出 CO2 並再生 NAD+，不產生乳酸。乳酸是乳酸菌或劇烈運動肌肉行乳酸發酵的產物。\n❌ (A) alcohol（乙醇）為酒精發酵的最終產物，正確。\n❌ (B) CO2 由丙酮酸脫羧酶催化丙酮酸產生，正確。\n❌ (D) NAD+ 由乙醇脫氫酶還原乙醛時再生，供糖解作用持續進行，正確。\n📚 出處：Lehninger《Principles of Biochemistry》糖解與發酵章節。"

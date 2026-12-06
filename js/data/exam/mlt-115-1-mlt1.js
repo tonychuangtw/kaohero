@@ -330,9 +330,9 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt1'] = {
    "type": "single",
    "q": "Henderson-Hasselbalch 方程式包含那三個變數？",
    "o": [
-    "血液之 pH、［HCO3-］、PaCO2-",
-    "血液之 pH、［HCO3 ］、PaO2",
-    "血液之 PaO2、［HCO3-］、PaCO2",
+    "血液之 pH、［HCO3⁻］、PaCO2",
+    "血液之 pH、［HCO3⁻］、PaO2",
+    "血液之 PaO2、［HCO3⁻］、PaCO2",
     "血液之 pH、PaO2、PaCO2"
    ],
    "a": 0,
@@ -345,7 +345,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt1'] = {
    "q": "代謝性酸中毒（metabolic acidosis）的病人，呼吸與動脈血液氣體檢驗會出現什麼變化？",
    "o": [
     "pH 上升",
-    "重碳酸鹽濃度（HCO3-）下降",
+    "重碳酸鹽濃度（HCO3⁻）下降",
     "靠緩慢呼吸來代償",
     "靠 PCO2 上升來代償"
    ],
@@ -358,8 +358,8 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt1'] = {
    "type": "single",
    "q": "氧氣（O2）從空氣進入血液後，主要是以何種形式來運輸（transport）？",
    "o": [
-    "溶解（dissolved）於血漿-",
-    "轉換成重碳酸離子（bicarbonate, HCO3 ）",
+    "溶解（dissolved）於血漿",
+    "轉換成重碳酸離子（bicarbonate, HCO3⁻）",
     "形成碳胺基化合物（carbamino compounds）",
     "和血紅素（hemoglobin）結合"
    ],
@@ -554,10 +554,10 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt1'] = {
    "type": "single",
    "q": "長期吸菸患者有呼吸困難，前次肺功能之一秒用力呼氣量（FEV1）為預期的 65％，而用力肺活量（FVC）為預期的 85％，FEV1/FVC 比值為 57％，當天血液氣體分析為 pH 7.31 及氧氣飽和度 SO2 為 90％，下列何者最合理？",
    "o": [
-    "其動脈血中的 PCO2 應為 40 mmHg-",
-    "PCO2 上升很多，HCO3 略為代償上升",
-    "HCO3- 上升很多，PCO2 略為代償上升-",
-    "HCO3 上升很多，PCO2 代償下降許多"
+    "其動脈血中的 PCO2 應為 40 mmHg",
+    "PCO2 上升很多，HCO3⁻ 略為代償上升",
+    "HCO3⁻ 上升很多，PCO2 略為代償上升",
+    "HCO3⁻ 上升很多，PCO2 代償下降許多"
    ],
    "a": 1,
    "exp": "✅ (B) FEV1/FVC 57% 顯示阻塞性通氣障礙，pH 7.31、SO2 90% 呈酸血症，最合理為長期 CO2 滯留的呼吸性酸中毒，故 PCO2 明顯上升，腎臟代償使 HCO3- 略為上升。\n❌ (A) 若 PCO2 為 40 mmHg，不會造成 pH 7.31 的酸血症，且與阻塞性肺病不符。\n❌ (C) HCO3- 大幅上升、PCO2 僅略升屬代謝性鹼中毒之代償，與此病人阻塞性通氣及酸血症不符。\n❌ (D) PCO2 代償下降是代謝性酸中毒的表現，與此病人呼吸性酸中毒相反。\n📚 出處：臨床生理學與病理學－血液氣體分析，慢性阻塞性肺病之呼吸性酸中毒與代償"

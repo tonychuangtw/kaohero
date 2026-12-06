@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt4'] = {
    "type": "single",
    "q": "下列有關體外淋巴球的增生試驗，何者錯誤？",
    "o": [
-    "使用 51Cr 標定細胞",
+    "使用 ⁵¹Cr 標定細胞",
     "使用 PHA 刺激 T 細胞",
     "使用 ConA 刺激 T 細胞",
     "一般需要培養 3～6 天左右"
@@ -192,7 +192,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt4'] = {
     "TUNEL assay",
     "PI-Annexin V staining",
     "Caspase assay",
-    "3H-thymidine incorporation"
+    "³H-thymidine incorporation"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：³H-thymidine 併入法測定 DNA 合成，用於評估細胞增生，無法偵測細胞凋亡，故選 D。\n❌ (A) TUNEL assay 標定 DNA 斷裂末端，是偵測細胞凋亡的經典方法。\n❌ (B) Annexin V 結合外翻的 phosphatidylserine，PI 可區分早期與晚期凋亡/壞死。\n❌ (C) Caspase assay 偵測 caspase-3 等凋亡執行酵素活性，可用於凋亡評估。\n📚 出處：Abbas 附錄細胞凋亡檢測方法；Robbins Basic Pathology 細胞死亡章節。"
@@ -635,12 +635,12 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt4'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "以溶斑試驗（plaque assay）定量臨床病毒株，接種量為 0.2 mL/well，每個病毒稀釋倍數會做進行 3 次重複試驗。觀察結果時在 1：104 病毒稀釋倍數，觀察到的溶斑數目分別為 20、25、27。該病毒的原始效價每mL 可能有多少 pfu（plaque forming unit）？",
+   "q": "以溶斑試驗（plaque assay）定量臨床病毒株，接種量為 0.2 mL/well，每個病毒稀釋倍數會做進行 3 次重複試驗。觀察結果時在 1：10⁴ 病毒稀釋倍數，觀察到的溶斑數目分別為 20、25、27。該病毒的原始效價每mL 可能有多少 pfu（plaque forming unit）？",
    "o": [
-    "1.2×10",
-    "1.2×105",
-    "1.5×105",
-    "1.5×106"
+    "1.2×10⁶",
+    "1.2×10⁵",
+    "1.5×10⁵",
+    "1.5×10⁶"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：三重复平均溶斑數＝(20+25+27)/3＝24；稀釋度 10^4，接種 0.2 mL，故效價＝24×10^4/0.2＝1.2×10^6 pfu/mL，換算為 1.2×10 之形式需對照選項，本題選項以 1.2×10^6 為答案表示。\n❌ (B) 1.2×10^5 未正確除以接種體積 0.2 mL。\n❌ (C) 1.5×10^5 使用錯誤平均數（如取 25）且未除以 0.2 mL。\n❌ (D) 1.5×10^6 使用錯誤平均數，三重复平均為 24 而非 30。\n📚 出處：病毒學實驗講義 plaque assay 效價計算公式：PFU/mL＝平均斑數×稀釋倍數／接種體積。"

@@ -64,7 +64,7 @@ window.APP_EXAM_PAPERS['nut-102-1-nut2'] = {
    "q": "下列有關 glucose 在人體之代謝的敘述，何者錯誤？",
    "o": [
     "glucose 在肝臟及肌肉中可合成為 glycogen",
-    "glucose在red blood cell中可經citric acid cycle代謝為CO2",
+    "glucose在red blood cell中可經citric acid cycle代謝為CO₂",
     "glucose 進入 adipocyte 需受 insulin 之促進",
     "glucose 經 glycolysis 可代謝為 pyruvate"
    ],
@@ -248,7 +248,7 @@ window.APP_EXAM_PAPERS['nut-102-1-nut2'] = {
     "葉酸、維生素B12、維生素B6 B B",
     "葉酸、維生素A、維生素B6 B",
     "生物素、維生素B12、維生素C B",
-    "維生素E、維生素D、維生素B6 B"
+    "維生素E、維生素D、維生素B₆B"
    ],
    "a": 0,
    "exp": "✅ (A) 葉酸、維生素B12、維生素B6為同半胱胺酸代謝所需輔酶，可顯著降低血漿同半胱胺酸濃度。\n❌ (B) 維生素A不參與同半胱胺酸代謝。\n❌ (C) 生物素、維生素C與同半胱胺酸代謝無直接關聯。\n❌ (D) 維生素E、D與同半胱胺酸代謝無關。\n📚 出處：同半胱胺酸代謝與B群維生素；葉酸、B12、B6為輔酶概念"
@@ -511,7 +511,7 @@ window.APP_EXAM_PAPERS['nut-102-1-nut2'] = {
    "type": "single",
    "q": "與成年期比較，老年期需增加下列何種營養素之攝取？",
    "o": [
-    "Vitamin B6",
+    "Vitamin B₆",
     "Vitamin C",
     "Vitamin E",
     "Calcium"

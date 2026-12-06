@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['nut-109-1-nut6'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "口服急毒性試驗之 LD50 依等級需大於多少者才可列為相對無毒（relatively harmless）？",
+   "q": "口服急毒性試驗之 LD₅₀ 依等級需大於多少者才可列為相對無毒（relatively harmless）？",
    "o": [
     "5,000 mg/kg body weight",
     "10,000 mg/kg body weight",

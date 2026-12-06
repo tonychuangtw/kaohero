@@ -122,7 +122,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
     "活動性癌症（active cancer）",
     "長途飛行（long-haul flight）",
     "無可確認的靜脈血栓栓塞危險因子（no identifiable risk factor of venous thromboembolism）",
-    "外傷（trauma） 2"
+    "外傷（trauma）"
    ],
    "a": 3,
    "exp": "✅ (D) 外傷：外傷屬「明確且暫時性（transient/provoked）」的誘發因子，誘因消除後再發風險最低（約 3% 以下／年），故一般給予 3 個月抗凝治療即可停藥。\n❌ (A) 活動性癌症：屬持續存在的危險因子，再發風險最高，指引建議只要癌症活動即持續抗凝。\n❌ (B) 長途飛行：同屬暫時性誘因，但相對於外傷或手術屬「較弱」的誘因，停藥後再發風險略高。\n❌ (C) 無可確認的危險因子：即誘因不明（unprovoked）的靜脈血栓栓塞，年再發率可達 10% 左右，多建議延長甚至無限期抗凝。\n📚 出處：ACCP《Antithrombotic Therapy for VTE Disease》（CHEST Guideline）；Harrison《Principles of Internal Medicine》第 21 版靜脈血栓栓塞章。"
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "40 歲男性有 10 年心悸病史未妥善就醫，近一星期症狀加重，呼吸困難。到院時，BMI=41 kg/m ， BP 126/72 mmHg，HR 141/min，RR 28/min，Temp 36.90 ℃，SpO2 97％，無貧血，甲狀腺觸診未有異常，未有第三心音 及心雜音，肝脾不大，無腹水，雙下肢微腫。相關檢查如附圖。抽血報告如下：NT Pro-BNP 2470 pg/mL， Troponin T 0.019 ng/mL，D-dimer 20 mg/L FEU，ALT 196 U/L。下列何項診斷最符合目前狀況？",
+   "q": "40 歲男性有 10 年心悸病史未妥善就醫，近一星期症狀加重，呼吸困難。到院時，BMI=41 kg/m²， BP 126/72 mmHg，HR 141/min，RR 28/min，Temp 36.90 ℃，SpO2 97％，無貧血，甲狀腺觸診未有異常，未有第三心音 及心雜音，肝脾不大，無腹水，雙下肢微腫。相關檢查如附圖。抽血報告如下：NT Pro-BNP 2470 pg/mL， Troponin T 0.019 ng/mL，D-dimer 20 mg/L FEU，ALT 196 U/L。下列何項診斷最符合目前狀況？",
    "o": [
     "急性心肌炎",
     "高血壓心臟病",
@@ -525,11 +525,11 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "一名骨肉瘤的年輕病人，手術後進行高劑量 methotrexate 的輔助性化療，3 天後出現黏膜炎、輕度骨髓抑制 7 及血中 methotrexate 濃度偏高（＞10⁻ M）且腎功能惡化，尿液偏酸性。除持續監測血中 methotrexate 濃 度外，下列處置何者最適合？",
+   "q": "一名骨肉瘤的年輕病人，手術後進行高劑量 methotrexate 的輔助性化療，3 天後出現黏膜炎、輕度骨髓抑制 及血中 methotrexate 濃度偏高（＞10⁻⁷ M）且腎功能惡化，尿液偏酸性。除持續監測血中 methotrexate 濃 度外，下列處置何者最適合？",
    "o": [
     "立即停用 leucovorin（N5-formyltetrahydrofolate），減少進一步干擾治療效果",
-    "改為投與 folic acid 取代 leucovorin 2",
-    "增加 leucovorin 劑量至 50～100 mg/m",
+    "改為投與 folic acid 取代 leucovorin",
+    "增加 leucovorin 劑量至 50～100 mg/m²",
     "使用 L-glutamine 以改善腎功能"
    ],
    "a": 2,
@@ -1076,7 +1076,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "q": "有關特殊狀況下的急救，下列敘述何者正確？",
    "o": [
     "電傷害（electric injury）時，同電量直流電比交流電容易產生心室顫動（ventricular fibrillation） o",
-    "體溫低於 32 C 的病人，其心電圖常可出現典型的 Osborn J waves",
+    "體溫低於 32°C 的病人，其心電圖常可出現典型的 Osborn J waves",
     "治療高血鉀的藥物中，可以將鉀離子轉進細胞內的藥物，包括葡萄糖酸鈣、胰島素加葡萄糖及碳酸氫鈉等",
     "病人溺水後意識清楚沒有症狀應在醫院觀察 12 小時以上，以免發生病情惡化"
    ],
@@ -1104,8 +1104,8 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "q": "下列何者不是腦中風病人接受 r-tPA 治療的排除條件？",
    "o": [
     "血糖 65 mg/dL",
-    "血壓 200/120 mmHg 3",
-    "血小板 85,000/mm",
+    "血壓 200/120 mmHg",
+    "血小板 85,000/mm³",
     "電腦斷層顯示多葉低密度影像＞1/3 大腦半球"
    ],
    "a": 0,

@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt6'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "60歲男性，主訴運動性呼吸困難六個月，理學檢查：無貧血、甲狀腺功能正常、肺功能檢查 FEV1＝2.5 L（95%）、FVC＝3.5 L（98%）、DLco＝10.2 mL/min/mm Hg（45%）。下列那一項是病人呼吸困難，最有可能的原因？",
+   "q": "60歲男性，主訴運動性呼吸困難六個月，理學檢查：無貧血、甲狀腺功能正常、肺功能檢查 FEV₁＝2.5 L（95%）、FVC＝3.5 L（98%）、DLco＝10.2 mL/min/mm Hg（45%）。下列那一項是病人呼吸困難，最有可能的原因？",
    "o": [
     "慢性阻塞性肺病（COPD）",
     "侷限性通氣障礙（restrictive ventilatory impairment）",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt6'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "一位休克病人，其生化檢查值為 Na：146 mEq/L、Cl：100 mEq /L、HCO3-：20 mEq/L，其診斷為何？",
+   "q": "一位休克病人，其生化檢查值為 Na：146 mEq/L、Cl：100 mEq /L、HCO₃⁻：20 mEq/L，其診斷為何？",
    "o": [
     "呼吸性酸中毒",
     "呼吸性鹼中毒",
@@ -121,8 +121,8 @@ window.APP_EXAM_PAPERS['rt-105-1-rt6'] = {
    "o": [
     "無法穩定 mast 細胞釋放化學介質",
     "為慢性氣喘重要維持藥物",
-    "支氣管擴張作用較 β2 agonist 差",
-    "副作用較 β2 agonist 少"
+    "支氣管擴張作用較 β₂ agonist 差",
+    "副作用較 β₂ agonist 少"
    ],
    "a": 1,
    "exp": "✅ (B) Ipratropium 是短效抗膽鹼藥，氣喘急性嚴重發作時可加在短效 β₂ 致效劑上使用。長期控制氣道發炎以含吸入型類固醇的療法為主。\n❌ (A) 此藥阻斷蕈毒鹼受體，沒有穩定肥大細胞的作用。\n❌ (C) 在急性氣喘中，單用時的支氣管擴張效果通常較短效 β₂ 致效劑弱。\n❌ (D) 吸入後全身吸收少，較少引起 β₂ 致效劑常見的心悸與手抖。\n📚 出處：氣喘急性惡化之短效抗膽鹼吸入劑"
@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt6'] = {
    "type": "single",
    "q": "有關支氣管擴張症的診斷方法和原因的組合，下列何者錯誤？",
    "o": [
-    "Serum protein electrophoresis / alpha1-antitrypsin deficiency",
+    "Serum protein electrophoresis / alpha₁-antitrypsin deficiency",
     "Immunoglobulin level / cystic fibrosis",
     "Aspergillus precipitins / allergic bronchopulmonary aspergillosis",
     "Electron microscopic examination of sperm / primary ciliary dyskinesia"
@@ -206,7 +206,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt6'] = {
     "改善運動能力",
     "減少住院次數及住院日數",
     "減少 COPD 相關之焦慮及憂鬱",
-    "改善第一秒用力吐氣容積（FEV1）"
+    "改善第一秒用力吐氣容積（FEV₁）"
    ],
    "a": 3,
    "exp": "✅ (D) 肺部復健能改善肌肉效率與活動時的呼吸困難，但通常無法逆轉氣流阻塞，FEV1 不會因此明顯增加。\n❌ (A) 耐力及肌力訓練可延長步行距離，提高運動能力。\n❌ (B) 尤其在急性惡化住院後參與復健，可降低再住院風險與住院負擔。\n❌ (C) 運動、衛教與支持可減輕疾病相關的焦慮及憂鬱。\n📚 出處：COPD 肺部復健之臨床成效與肺功能指標"
@@ -248,7 +248,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt6'] = {
     "用於急性呼吸衰竭病人，其成功率少於50%",
     "可改善呼吸性酸中毒及降低病人呼吸次數",
     "病人死亡率及插管率均可降低",
-    "適用於呼吸性酸中毒病人（動脈 pH ≦ 7.35，PaCO2 ≧ 45 mm Hg）"
+    "適用於呼吸性酸中毒病人（動脈 pH ≦ 7.35，PaCO₂ ≧ 45 mm Hg）"
    ],
    "a": 0,
    "exp": "✅ (A) 適當選擇的 COPD 急性高碳酸血症呼吸衰竭病人，使用非侵襲性通氣的成功率常約 80%～85%，高於題述的 50%。\n❌ (B) 壓力支持可增加肺泡通氣，降低 PaCO₂，使 pH 回升並減少呼吸作功。\n❌ (C) 合適病人及早使用，可降低插管需求與死亡率。\n❌ (D) 急性惡化合併高碳酸血症及 pH≤7.35，是評估使用雙正壓通氣的典型情境。\n📚 出處：COPD 急性惡化合併呼吸性酸中毒之非侵襲性通氣"
@@ -261,7 +261,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt6'] = {
    "o": [
     "痰的嗜伊紅細胞數",
     "免疫蛋白 E（IgE）",
-    "FEV1/FVC",
+    "FEV₁/FVC",
     "尖峰吐氣流量（PEFR）"
    ],
    "a": 3,
@@ -288,7 +288,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt6'] = {
    "q": "下列何項指標顯示氣喘控制不良（not-well controlled）？",
    "o": [
     "夜間發作，每月一次",
-    "肺功能的 FEV1 為預測值的 85％",
+    "肺功能的 FEV₁ 為預測值的 85％",
     "吸入型緩解劑（rescue inhaler）每週使用兩天",
     "氣喘控制測驗分數（ACT score）：18 分"
    ],
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt6'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "陳先生，60 歲，運動時呼吸困難現象十年，肺功能檢查顯示 FVC：3.0 L（70％ predicted），FEV1：1.3 L（40％ predicted），FEV1/FVC：43％，TLC：5.6 L（125％ predicted），DLCO：58％ predicted。其最可能之診斷為：",
+   "q": "陳先生，60 歲，運動時呼吸困難現象十年，肺功能檢查顯示 FVC：3.0 L（70％ predicted），FEV₁：1.3 L（40％ predicted），FEV₁/FVC：43％，TLC：5.6 L（125％ predicted），DLCO：58％ predicted。其最可能之診斷為：",
    "o": [
     "asthma",
     "chronic bronchitis",
@@ -718,10 +718,10 @@ window.APP_EXAM_PAPERS['rt-105-1-rt6'] = {
    "type": "single",
    "q": "重症肌無力（myasthenia gravis）的病人，作肺功能檢查，較會出現下列那一變化？",
    "o": [
-    "FEV1、VC、RV 下降，TLC 不變",
-    "TLC、VC、RV 下降，FEV1 不變",
-    "FEV1、TLC、VC 下降，RV 不變",
-    "FEV1、TLC、RV 下降，VC 不變"
+    "FEV₁、VC、RV 下降，TLC 不變",
+    "TLC、VC、RV 下降，FEV₁ 不變",
+    "FEV₁、TLC、VC 下降，RV 不變",
+    "FEV₁、TLC、RV 下降，VC 不變"
    ],
    "a": 2,
    "exp": "✅ (C) 吸氣肌無力使總肺量（TLC）與肺活量（VC）下降，第一秒吐氣量（FEV1）也隨可吐出的氣量減少。殘氣量（RV）可保留，合併呼氣肌無力時甚至會增加。\n❌ (A) 吸氣肌受累時 TLC 可下降，RV 並不典型地下降。\n❌ (B) 肺活量變小時，FEV1 通常也減少。\n❌ (D) VC 是追蹤重症肌無力呼吸功能的重要指標，通常會隨肌力惡化而降低。\n📚 出處：神經肌肉疾病之肺外限制型通氣障礙"
@@ -910,7 +910,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt6'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "一位 55 歲男性，身體質量指數（BMI）36，因打鼾及嗜睡到門診求診，醫師安排睡眠檢查合併呼吸器滴定測試（split nightpolysomnograph），測試結果前兩個小時呼吸中止指數（AHI）為每小時 80 次，之後進行呼吸器滴定測試由壓力 4 cm H2O 漸進到壓力16 cm H2O 時發現如圖現象，下一步處理何者最不適當？",
+   "q": "一位 55 歲男性，身體質量指數（BMI）36，因打鼾及嗜睡到門診求診，醫師安排睡眠檢查合併呼吸器滴定測試（split nightpolysomnograph），測試結果前兩個小時呼吸中止指數（AHI）為每小時 80 次，之後進行呼吸器滴定測試由壓力 4 cm H₂O 漸進到壓力16 cm H₂O 時發現如圖現象，下一步處理何者最不適當？",
    "o": [
     "開始加上氧氣",
     "改用雙正壓呼吸器（Bilevel positive pressure ventilation）",
@@ -983,9 +983,9 @@ window.APP_EXAM_PAPERS['rt-105-1-rt6'] = {
    "type": "single",
    "q": "下列有關兒科病人的急性呼吸窘迫症候群（ARDS）的敘述，何者錯誤？",
    "o": [
-    "診斷上應符合 PaO2/FiO2 ＜200",
+    "診斷上應符合 PaO₂/FiO₂ ＜200",
     "此時趴睡（prone position）可以改善換氣灌注比率不均（ mismatch）的情形",
-    "呼吸器設定方面，吐氣末正壓（PEEP）不宜超過 5 cmH2O，以免造成氣胸",
+    "呼吸器設定方面，吐氣末正壓（PEEP）不宜超過 5 cmH₂O，以免造成氣胸",
     "病因大多以感染為主"
    ],
    "a": 2
@@ -1080,7 +1080,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt6'] = {
    "o": [
     "一個復健週期通常為 8～16 週",
     "肺部復健前，須先做過運動心肺功能評估",
-    "運動訓練目的，為減少 CO2 排出量",
+    "運動訓練目的，為減少 CO₂ 排出量",
     "運動訓練是計劃中最重要的一環"
    ],
    "a": 2,

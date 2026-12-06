@@ -386,7 +386,7 @@ window.APP_EXAM_PAPERS['nut-112-2-nut1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "檸檬酸循環代謝反應中那一步驟形成 FADH2？",
+   "q": "檸檬酸循環代謝反應中那一步驟形成 FADH₂？",
    "o": [
     "α-酮基戊二酸（α-ketoglutarate）形成琥珀醯-輔酶 A（succinyl CoA）",
     "琥珀醯-輔酶 A（succinyl CoA）形成琥珀酸（succinate）",
@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['nut-112-2-nut1'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "酒精在肝細胞中氧化代謝的反應式為：C2H5OH + NAD+→CH3CHO + NADH + H+；此反應的還原電位變化 ΔE’0 = -0.123 V。已知反應自由能與電位之間的關係是 ΔG’0 = -nFΔE’0，其中 n= 2，F = 96.5 kJ/V/mol。已知 1 kcal = 4.18 kJ。計算此反應的 ΔG’0 自由能變化值約為多少？",
+   "q": "酒精在肝細胞中氧化代謝的反應式為：C₂H₅OH + NAD⁺→CH₃CHO + NADH + H⁺；此反應的還原電位變化 ΔE’⁰ = -0.123 V。已知反應自由能與電位之間的關係是 ΔG’⁰ = -nFΔE’⁰，其中 n= 2，F = 96.5 kJ/V/mol。已知 1 kcal = 4.18 kJ。計算此反應的 ΔG’⁰ 自由能變化值約為多少？",
    "o": [
     "-99 kcal/mol",
     "23.7 kJ/mol",

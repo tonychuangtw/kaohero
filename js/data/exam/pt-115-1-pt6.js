@@ -724,7 +724,7 @@ window.APP_EXAM_PAPERS['pt-115-1-pt6'] = {
    "o": [
     "兒童生活功能量表（Pediatric Evaluation of Disability Inventory）",
     "穆林早期學習評量（Mullen Scales of Early Learning）",
-    "臺北市學前兒童發展檢核第二版（Taipei City Developmental Screening Checklist for Preschoolers,nd2 Version）",
+    "臺北市學前兒童發展檢核第二版（Taipei City Developmental Screening Checklist for Preschoolers,2nd Version）",
     "嬰幼兒綜合發展測驗（Comprehensive Developmental Inventory for Infants and Toddlers）"
    ],
    "a": 2,

@@ -794,8 +794,8 @@ window.APP_EXAM_PAPERS['doc-112-2-med1'] = {
    "q": "下列何者與二氧化碳（CO2）在血液運送的機制最無關？",
    "o": [
     "CO2 溶解於血漿（plasma）中",
-    "CO2 經碳酸酐酶（carbonic anhydrase）轉化成 H2CO3 2+",
-    "紅血球醣解作用產物 2,3-biphosphoglycerate（2,3-BPG）減少，可增加 CO2 與 Fe 結合",
+    "CO2 經碳酸酐酶（carbonic anhydrase）轉化成 H2CO3",
+    "紅血球醣解作用產物 2,3-biphosphoglycerate（2,3-BPG）減少，可增加 CO2 與 Fe²⁺結合",
     "紅血球之血紅素（hemoglobin）可結合 CO2"
    ],
    "a": 2,
@@ -1113,9 +1113,9 @@ window.APP_EXAM_PAPERS['doc-112-2-med1'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "抗生素 azaserine 可抑制嘌呤的形成，其主要作用機制為下列何者？ 10",
+   "q": "抗生素 azaserine 可抑制嘌呤的形成，其主要作用機制為下列何者？",
    "o": [
-    "抑制 N -formyl tetrahydrofolate 合成",
+    "抑制 N¹⁰-formyl tetrahydrofolate 合成",
     "抑制 5-phospho-α-D-ribosyl-pyrophosphate（PRPP）合成",
     "抑制 ribose 5-phosphate 合成以降低核苷酸形成",
     "抑制 glutamine 作為嘌呤核苷酸合成原料"
@@ -1146,7 +1146,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med1'] = {
     "DNA 聚合酶（DNA polymerase）",
     "ATP",
     "脫氧核糖核苷三磷酸（dNTPs）",
-    "鎂離子（Mg2+）"
+    "鎂離子（Mg²⁺）"
    ],
    "a": 1,
    "exp": "✅ (B) 三磷酸腺苷：聚合酶鏈鎖反應不需要額外的能量分子，聚合反應的能量直接來自四種去氧核糖核苷三磷酸自身水解焦磷酸所釋出。\n❌ (A) 去氧核糖核酸聚合酶：必需，且須為耐熱型。\n❌ (C) 去氧核糖核苷三磷酸：必需，既是原料也是能量來源。\n❌ (D) 鎂離子：必需，是聚合酶催化所需的輔因子。\n📚 出處：Lehninger《Principles of Biochemistry》第 8 版，去氧核糖核酸放大技術章。"
@@ -1201,8 +1201,8 @@ window.APP_EXAM_PAPERS['doc-112-2-med1'] = {
    "o": [
     "7-methylguanosine 以 5'-to-3' diphosphate linkage 方式結合至 mRNA",
     "7-methylguanosine 以 5'-to-5' triphosphatelinkage 方式結合至 mRNA",
-    "N6-methyladenosine 以 5'-to-5' triphosphatelinkage 方式結合至 mRNA",
-    "O 6-methylguanosine 以 5'-to-3' diphosphatelinkage 方式結合至 mRNA"
+    "N⁶-methyladenosine 以 5'-to-5' triphosphatelinkage 方式結合至 mRNA",
+    "O⁶-methylguanosine 以 5'-to-3' diphosphatelinkage 方式結合至 mRNA"
    ],
    "a": 1,
    "exp": "✅ (B) 7-甲基鳥苷以 5′-對-5′ 三磷酸鍵結合至信使核糖核酸：這個獨特的反向三磷酸連結使帽端不被 5′ 核酸外切酶辨識，因而保護轉錄本並協助轉譯起始與核輸出。\n❌ (A) 以 5′-對-3′ 雙磷酸鍵結合：那是一般核苷酸間的連結方式，無法提供保護。\n❌ (C) N6-甲基腺苷以 5′-對-5′ 三磷酸鍵結合：N6-甲基腺苷是「內部」的核糖核酸修飾，不在帽端。\n❌ (D) O6-甲基鳥苷以 5′-對-3′ 雙磷酸鍵結合：O6-甲基鳥嘌呤是去氧核糖核酸的烷化損傷產物，與帽端無關。\n📚 出處：Lehninger《Principles of Biochemistry》第 8 版，核糖核酸加工章。"

@@ -128,7 +128,7 @@ window.APP_EXAM_PAPERS['loc-111-1-a017'] = {
    "q": "在下列四個選項所顯示的複變函數（complex function），其中有三個是可解析的（analytic，亦稱differentiable（可微分的）），有一個是不可解析的（not analytic）。請指出那一個是不可解析的？",
    "o": [
     "ez",
-    "z3",
+    "z³",
     "z",
     "z （z 的共軛複數）6 + i −7 5 − 2i"
    ],

@@ -794,7 +794,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
    "q": "下列何者能直接促使骨骼肌細胞中結合的 actin 與 myosin 分離？",
    "o": [
     "ATP",
-    "Ca2+",
+    "Ca²⁺",
     "myosin light-chain phosphatase",
     "myosin light-chain kinase"
    ],
@@ -891,10 +891,10 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
    "type": "single",
    "q": "體動脈（systemic artery）血中氧分壓（PaO₂）顯著降低時，頸動脈體（carotid body）內球細胞（glomus cell） 細胞膜（plasma membrane）會發生下列何種反應？",
    "o": [
-    "對氧氣敏感性鉀離子通道（O2-sensitive K+ channel）受抑制，細胞膜電位去極化（membrane depolarization）",
-    "對氧氣敏感性鉀離子通道（O2-sensitive K+ channel）活化，細胞膜電位去極化（membrane depolarization）",
-    "對氧氣敏感性鉀離子通道（O2-sensitive K+ channel）受抑制，細胞膜電位過極化（membrane hyperpolarization）",
-    "對氧氣敏感性鉀離子通道（O2-sensitive K+ channel）活化，細胞膜電位過極化（membrane hyperpolarization）"
+    "對氧氣敏感性鉀離子通道（O2-sensitive K⁺ channel）受抑制，細胞膜電位去極化（membrane depolarization）",
+    "對氧氣敏感性鉀離子通道（O2-sensitive K⁺ channel）活化，細胞膜電位去極化（membrane depolarization）",
+    "對氧氣敏感性鉀離子通道（O2-sensitive K⁺ channel）受抑制，細胞膜電位過極化（membrane hyperpolarization）",
+    "對氧氣敏感性鉀離子通道（O2-sensitive K⁺ channel）活化，細胞膜電位過極化（membrane hyperpolarization）"
    ],
    "a": 0,
    "exp": "✅ (A) 氧氣敏感性鉀離子通道受抑制、細胞膜去極化：低血氧使球細胞的鉀通道關閉，鉀外流減少而膜電位去極化，隨後電位依賴型鈣通道開啟、鈣內流促使神經傳導物質釋放，經舌咽神經傳到延腦而增加通氣。\n❌ (B) 鉀通道活化而去極化：鉀通道活化會使鉀外流增加而過極化，前後矛盾。\n❌ (C) 鉀通道受抑制而過極化：同樣自相矛盾。\n❌ (D) 鉀通道活化而過極化：方向正確但與低血氧的實際反應相反，且無法引發訊息傳遞。\n📚 出處：West《Respiratory Physiology: The Essentials》第 11 版，周邊化學受器章。"
@@ -908,7 +908,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
     "僅能吸收單一胺基酸（amino acid）",
     "分解蛋白質的酵素主要來自肝臟（liver）所分泌",
     "凝乳蛋白酵素（chymotrypsin），為主要外切酵素（exopeptidase）之一",
-    "使用的共同運輸蛋白（cotransporter）多為鈉或氫依賴型（Na+- or H+- dependent）"
+    "使用的共同運輸蛋白（cotransporter）多為鈉或氫依賴型（Na⁺- or H⁺- dependent）"
    ],
    "a": 3,
    "exp": "✅ (D) 使用的共同運輸蛋白多為鈉或氫依賴型：正確，胺基酸的吸收多靠鈉依賴型共同運輸，雙胜肽與三胜肽則由氫離子依賴型的 PepT1 運輸。\n❌ (A) 僅能吸收單一胺基酸：腸道也能直接吸收雙胜肽與三胜肽（效率甚至更高）。\n❌ (B) 分解蛋白質的酵素主要來自肝臟：來自「胃」（胃蛋白酶）與「胰臟」（胰蛋白酶、胰凝乳蛋白酶等），肝臟不分泌消化酵素。\n❌ (C) 胰凝乳蛋白酶為主要外切酵素之一：它是「內切」蛋白酶，切在蛋白質內部的胜肽鍵；羧胜肽酶才是外切酶。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》第 14 版，蛋白質的消化與吸收章。"
@@ -936,7 +936,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
     "抗利尿荷爾蒙（antidiuretic hormone, ADH）存在與否",
     "管腔內帶正電荷離子多寡",
     "近端腎小管腔內尿液流速（urine flow rate）",
-    "經特定鉀離子通道排出（specific K+ channels）"
+    "經特定鉀離子通道排出（specific K⁺ channels）"
    ],
    "a": 3,
    "exp": "✅ (D) 經特定鉀離子通道排出：遠端腎小管與集尿管主細胞管腔膜上的腎外髓質鉀通道與大電導鈣活化鉀通道，是鉀離子分泌的最終共同途徑；其開放數量與活性直接決定排鉀量。\n❌ (A) 抗利尿激素存在與否：主要調節水分再吸收，對鉀分泌的影響是間接的。\n❌ (B) 管腔內帶正電荷離子多寡：管腔的負電位確實有助鉀外流，但那是驅動力之一而非「最主要」的決定因素。\n❌ (C) 近端腎小管腔內尿液流速：影響鉀分泌的是「遠端」小管的流速（沖走管腔鉀以維持梯度），不是近端。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》第 14 版，鉀離子的腎臟調節章。"
@@ -959,7 +959,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "正常受測者之血中電解質濃度為：Na+143，K+4.5，Cl-105，HCO3-25 mEq/L。若有一病人之血中電解質濃度為： Na+120，K+6.7，Cl-86，HCO3-25 mEq/L，此病人最有可能是下列何種情況所造成？",
+   "q": "正常受測者之血中電解質濃度為：Na⁺143，K⁺4.5，Cl⁻105，HCO3⁻25 mEq/L。若有一病人之血中電解質濃度為： Na⁺120，K⁺6.7，Cl⁻86，HCO3⁻25 mEq/L，此病人最有可能是下列何種情況所造成？",
    "o": [
     "腎上腺功能不足（adrenal insufficiency）",
     "原發性高醛固酮血症（primary hyperaldosteronism）",
@@ -1071,12 +1071,12 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "某酵素的 Km=10 mM， kcat=1000 s-1，當受質濃度為 0.01 mM時，該酵素催化反應所展現的反應速率常數（rate constant）最接近下列何者？",
+   "q": "某酵素的 Km=10 mM， kcat=1000 s⁻¹，當受質濃度為 0.01 mM時，該酵素催化反應所展現的反應速率常數（rate constant）最接近下列何者？",
    "o": [
-    "1,000 s-1",
-    "10,000 mM s-1",
-    "10 mM s-1",
-    "100mM-1 s-1"
+    "1,000 s⁻¹",
+    "10,000 mM s⁻¹",
+    "10 mM s⁻¹",
+    "100mM⁻¹ s⁻¹"
    ],
    "a": 3,
    "exp": "✅ (D) 100 mM⁻¹s⁻¹：受質濃度（0.01 mM）遠低於米氏常數（10 mM）時，反應速率趨近於二級動力學，其表觀速率常數即為催化效率 kcat/Km＝1000 ÷ 10＝100 mM⁻¹s⁻¹。\n❌ (A) 1,000 s⁻¹：那是受質「飽和」時的轉換數，不適用於低受質濃度。\n❌ (B) 10,000 mM s⁻¹：把兩個數值相乘且單位不成立。\n❌ (C) 10 mM s⁻¹：數值與單位皆不符合 kcat/Km 的定義。\n📚 出處：Lehninger《Principles of Biochemistry》第 8 版，酵素動力學與催化效率章。"
@@ -1239,7 +1239,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
    "n": 88,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個酵素所催化的反應為糖解作用（glycolysis）中唯一將電子轉移給 NAD+之氧化還原反應？",
+   "q": "下列那一個酵素所催化的反應為糖解作用（glycolysis）中唯一將電子轉移給 NAD⁺之氧化還原反應？",
    "o": [
     "enolase",
     "glyceraldehyde-3-phosphate dehydrogenase",

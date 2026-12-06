@@ -61,9 +61,9 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt2'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "有關惡性貧血（pernicious anemia）的敘述，下列何者正確？+ +",
+   "q": "有關惡性貧血（pernicious anemia）的敘述，下列何者正確？",
    "o": [
-    "anti-proton pump H /K ‐ATPase 自體抗體陽性，則可以作為惡性貧血的專一性診斷",
+    "anti-proton pump H⁺/K⁺‐ATPase 自體抗體陽性，則可以作為惡性貧血的專一性診斷",
     "罹患惡性貧血的比率男多於女",
     "惡性貧血主因是嚴重缺乏葉酸",
     "幽門螺旋桿菌（H. pylori）是引起老年人惡性貧血的原因之一"
@@ -303,7 +303,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "73 歲男病人之周邊血液的 WBC 數目為 15.2×10 /uL，其白血球的分類結果為 promyelocyte (11.1％)，blasts(70.1％)；其骨髓抹片的有核細胞之細胞質可見許多顆粒且成束的 Auer rods。細胞免疫分型結果為CD13(+)、CD33(+)、CD3(-)、CD10(-)、CD19(-)，myeloperoxidase(+)，TdT(-)及染色體檢驗結果為t(15;17)(q24;q21)。此病人最可能罹患下列何種疾病？",
+   "q": "73 歲男病人之周邊血液的 WBC 數目為 15.2×10³/uL，其白血球的分類結果為 promyelocyte (11.1％)，blasts(70.1％)；其骨髓抹片的有核細胞之細胞質可見許多顆粒且成束的 Auer rods。細胞免疫分型結果為CD13(+)、CD33(+)、CD3(-)、CD10(-)、CD19(-)，myeloperoxidase(+)，TdT(-)及染色體檢驗結果為t(15;17)(q24;q21)。此病人最可能罹患下列何種疾病？",
    "o": [
     "B-acute lymphoblastic leukemia",
     "T-acute lymphoblastic leukemia",
@@ -533,7 +533,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt2'] = {
    "o": [
     "blasts 5～9％ in blood or bone marrow",
     "blood basophilia≧20％",
-    "stable platelet counts 150～200×10 /L",
+    "stable platelet counts 150～200×10⁹/L",
     "normal spleen size"
    ],
    "void": true,
@@ -599,7 +599,7 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt2'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "骨髓增生腫瘤患者之血小板數值＞1,600×10 /L，下列何者是此病人臨床上出現出血症狀的最可能機制？",
+   "q": "骨髓增生腫瘤患者之血小板數值＞1,600×10⁹/L，下列何者是此病人臨床上出現出血症狀的最可能機制？",
    "o": [
     "因造血幹細胞異常而產生功能異常之血小板",
     "血小板過高造成群聚成團（clumping），導致無法發揮正常功能",
@@ -967,9 +967,9 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt2'] = {
    "type": "single",
    "q": "有關血品中所含白血球數目與發生 HLA 異體免疫比例之敘述，下列何者最不適當？",
    "o": [
-    "殘餘白血球數為 10 ，發生 HLA 異體免疫之比例甚少5 7",
-    "殘餘白血球數為 10 ～10 ，發生 HLA 異體免疫之比例約為 15％",
-    "殘餘白血球數為＞10 ，發生 HLA 異體免疫之比例約為 50％",
+    "殘餘白血球數為 10⁵，發生 HLA 異體免疫之比例甚少",
+    "殘餘白血球數為 10⁵～10⁷，發生 HLA 異體免疫之比例約為 15％",
+    "殘餘白血球數為＞10⁷，發生 HLA 異體免疫之比例約為 50％",
     "殘餘白血球數與發生 HLA 異體免疫之比例並無相關性"
    ],
    "a": 3,

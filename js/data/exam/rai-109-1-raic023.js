@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic023'] = {
    "o": [
     "超音波加工（Ultrasonic machining）製程屬於機械能量法",
     "水刀加工（Water jet machining）製程屬於機械能量法",
-    "CO2 雷射銲接（Laser welding）製程屬於熱能法",
+    "CO₂ 雷射銲接（Laser welding）製程屬於熱能法",
     "放電加工（Electrical discharging machining, EDM）屬於電化學能量法"
    ],
    "a": 3,
@@ -549,7 +549,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic023'] = {
    "q": "有關非傳統加工之雷射加工（Laser machining）敘述，下列何者錯誤？",
    "o": [
     "雷射加工只適用於導電工件",
-    "CO2 雷射屬於連續波形雷射",
+    "CO₂ 雷射屬於連續波形雷射",
     "皮秒（Pico-second）雷射屬於脈衝波形雷射",
     "飛秒（Fento-second）雷射屬於脈衝波形雷射"
    ],

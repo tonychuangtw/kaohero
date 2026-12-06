@@ -147,7 +147,7 @@ window.APP_EXAM_PAPERS['vet-106-1-vet1'] = {
    "q": "缺乏下列何種物質會造成鱗狀上皮細胞化生與角化過度？",
    "o": [
     "維生素C",
-    "維生素B1",
+    "維生素B₁",
     "維生素A",
     "維生素D"
    ],
@@ -707,7 +707,7 @@ window.APP_EXAM_PAPERS['vet-106-1-vet1'] = {
     "vitamin K吸收與生成降低，導致glumatic acid轉化成γ-carboxyglutamic acid功能喪失",
     "肝臟合成凝血因子protein C與protein S功能不足",
     "coagulation factor IX與X代謝過多且生成量不足",
-    "thromboxane A2與plasmin被大量降解而導致濃度不足"
+    "thromboxane A₂與plasmin被大量降解而導致濃度不足"
    ],
    "a": 3
   },

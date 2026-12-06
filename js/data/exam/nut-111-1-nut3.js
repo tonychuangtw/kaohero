@@ -105,7 +105,7 @@ window.APP_EXAM_PAPERS['nut-111-1-nut3'] = {
    "type": "single",
    "q": "有關藥物對營養素的影響，下列何者錯誤？",
    "o": [
-    "H2-Receptor antagonist（拮抗劑）會減少維生素 B12 的吸收",
+    "H2-Receptor antagonist（拮抗劑）會減少維生素 B₁₂ 的吸收",
     "Loop diuretics（利尿劑）會增加鉀的排泄",
     "抗癲癇藥物（Phenobarbital、Phenytoin）會抑制維生素 D 的代謝",
     "Corticosteroids（如 Prednisone）會減少鈉排泄"
@@ -218,7 +218,7 @@ window.APP_EXAM_PAPERS['nut-111-1-nut3'] = {
    "q": "有關乳糖不耐症之敘述，下列何者錯誤？",
    "o": [
     "因缺乏乳糖酶而引起的疾病",
-    "易發生維生素 B1 攝取不足",
+    "易發生維生素 B₁ 攝取不足",
     "易引起滲透型腹瀉",
     "腹瀉時常需限制纖維攝取"
    ],

@@ -518,7 +518,7 @@ window.APP_EXAM_PAPERS['nur-104-1-nur2'] = {
     "Hibitane（chlorhexdine gluconate）",
     "Mycostatin（Nystatin）",
     "Xylocaine solution",
-    "1% H2O2"
+    "1% H₂O₂"
    ],
    "a": 2,
    "exp": "✅ (C) 含局部麻醉成分的 Xylocaine 溶液可於飯前漱口，暫時麻痺黏膜以減輕疼痛、利於進食。\n❌ (A) Hibitane 是抗菌漱口水，無止痛作用。\n❌ (B) Nystatin 用於治療口腔念珠菌感染。\n❌ (D) 雙氧水具刺激性，會加重破損黏膜的疼痛。\n📚 出處：新編基本護理學．清潔的需要／口腔護理溶液"
@@ -709,7 +709,7 @@ window.APP_EXAM_PAPERS['nur-104-1-nur2'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "陳女士 52 歲，身高 160 cm、體重 65 kg（BMI 25.4 kg/m2），腰圍 82 cm、血清白蛋白 2 gm/dL、身體脂肪量 30%。有關陳女士的營養評估結果，下列何者正確？",
+   "q": "陳女士 52 歲，身高 160 cm、體重 65 kg（BMI 25.4 kg/m²），腰圍 82 cm、血清白蛋白 2 gm/dL、身體脂肪量 30%。有關陳女士的營養評估結果，下列何者正確？",
    "o": [
     "過重、腰圍過粗，身體脂肪過多、蛋白質過少",
     "正常、腰圍正常，身體脂肪正常、蛋白質正常",
@@ -769,7 +769,7 @@ window.APP_EXAM_PAPERS['nur-104-1-nur2'] = {
    "o": [
     "脈搏漸轉弱，出現洪脈（bounding pulse）",
     "先由軀幹中心體溫下降",
-    "因 CO2 滯留呈現張口呼吸",
+    "因 CO₂ 滯留呈現張口呼吸",
     "頸動脈搏動比心尖脈搏動較晚消失"
    ],
    "a": 2,

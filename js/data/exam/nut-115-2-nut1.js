@@ -190,9 +190,9 @@ window.APP_EXAM_PAPERS['nut-115-2-nut1'] = {
    "q": "關於體液變化時，腎臟對於尿液成分調節之敘述，下列何者最適當？",
    "o": [
     "當血漿滲透壓增加時，可導致血管加壓素（vasopressin）分泌增加，使腎臟排尿量增加",
-    "當血量下降時，腎素（renin）分泌增加，後續可導致集尿管 Na+離子再吸收增加",
+    "當血量下降時，腎素（renin）分泌增加，後續可導致集尿管 Na⁺離子再吸收增加",
     "當血漿滲透壓降低時，可導致抗利尿激素（anti-diuretic hormone）分泌減少，使腎臟葡萄糖排出減少",
-    "當血量下降時，導致醛固酮（aldosterone）分泌增加，後續可導致集尿管 Na+離子分泌增加"
+    "當血量下降時，導致醛固酮（aldosterone）分泌增加，後續可導致集尿管 Na⁺離子分泌增加"
    ],
    "a": 1,
    "exp": "✅ (B) 血量下降時腎素分泌增加，經血管收縮素II刺激醛固酮分泌，醛固酮促進集尿管（及遠端腎小管）Na+再吸收增加，故敘述正確。\n❌ (A) 血漿滲透壓增加使血管加壓素分泌增加，應減少排尿量（水分再吸收增加），敘述錯誤。\n❌ (C) 血漿滲透壓降低使ADH分泌減少，尿量增加，但與葡萄糖排出無關。\n❌ (D) 醛固酮增加Na+再吸收而非分泌，敘述錯誤。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》體液調節章節；腎素-血管收縮素-醛固酮系統。"
@@ -679,7 +679,7 @@ window.APP_EXAM_PAPERS['nut-115-2-nut1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Alcohol dehydrogenase 可將 NAD+轉變為 NADH＋H+，此酵素屬於國際生物化學與分子生物學聯盟（international union of biochemistry and molecular biology, IUBMB）六大類酵素系統命名方法中的那一類？",
+   "q": "Alcohol dehydrogenase 可將 NAD⁺轉變為 NADH＋H⁺，此酵素屬於國際生物化學與分子生物學聯盟（international union of biochemistry and molecular biology, IUBMB）六大類酵素系統命名方法中的那一類？",
    "o": [
     "hydrolase",
     "transferase",
@@ -697,7 +697,7 @@ window.APP_EXAM_PAPERS['nut-115-2-nut1'] = {
    "o": [
     "在脊椎動物中，鈣離子可促進其活性",
     "受到 ATP、NADH 及 succinyl-CoA 所抑制",
-    "受到 ADP 及 NAD+所活化",
+    "受到 ADP 及 NAD⁺所活化",
     "負責催化 succinyl-CoA 轉換為 succinate"
    ],
    "a": 3,

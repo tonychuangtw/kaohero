@@ -48,7 +48,7 @@ window.APP_EXAM_PAPERS['gao-109-1-p024'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "考慮下列分子中畫有底線的氫是每個分子中酸性最強的氫原子；請依弱酸至強酸順序排列下列分子中氫原子的強度：O OO OCH2C HOH C CH3C CH2 CH3I II III",
+   "q": "考慮下列分子中畫有底線的氫是每個分子中酸性最強的氫原子；請依弱酸至強酸順序排列下列分子中氫原子的強度：O OO OCH₂C HOH C CH₃C CH₂ CH₃ I II III",
    "o": [
     "III, II, I",
     "II, III, I",
@@ -78,10 +78,10 @@ window.APP_EXAM_PAPERS['gao-109-1-p024'] = {
    "type": "single",
    "q": "進行下列反應那一個選項是最好的試劑選擇？",
    "o": [
-    "氫化鋁鋰（LiAlH4），乙醚（ether）",
-    "硼氫化鈉（NaBH4），乙醇（ethanol）",
-    "三氧化鉻（CrO3），吡啶（pyridine）",
-    "氫氣/鈀（H2/Pd）"
+    "氫化鋁鋰（LiAlH₄），乙醚（ether）",
+    "硼氫化鈉（NaBH₄），乙醇（ethanol）",
+    "三氧化鉻（CrO₃），吡啶（pyridine）",
+    "氫氣/鈀（H₂/Pd）"
    ],
    "a": 1,
    "fig": "img/q/109090_457_1807_5.webp"
@@ -122,10 +122,10 @@ window.APP_EXAM_PAPERS['gao-109-1-p024'] = {
    "type": "single",
    "q": "從下列提供的列表中選擇最佳的反應試劑進行下列官能基轉化反應：",
    "o": [
-    "1. CH3MgBr, ether",
-    "1. PBr3+2. H3O 2. NaOH",
-    "1. (CH3)3SiCl, (CH3CH2)3N",
-    "CrO3, acetone, H2O2. CH3MgBr, ether3. H3O+"
+    "1. CH₃MgBr, ether",
+    "1. PBr₃ 2. H₃O⁺ 2. NaOH",
+    "1. (CH₃)₃SiCl, (CH₃CH₂)₃N",
+    "CrO₃, acetone, H₂O2. CH₃MgBr, ether3. H₃O⁺"
    ],
    "a": 3,
    "fig": "img/q/109090_457_1807_8.webp"
@@ -176,7 +176,7 @@ window.APP_EXAM_PAPERS['gao-109-1-p024'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "利用亞硫醯氯（SOCl2）將醇類轉換成鹵烷的反應是經由那一種反應過程？",
+   "q": "利用亞硫醯氯（SOCl₂）將醇類轉換成鹵烷的反應是經由那一種反應過程？",
    "o": [
     "E1反應過程（an E1 process）",
     "SN1反應過程（an SN1 process）",
@@ -190,7 +190,7 @@ window.APP_EXAM_PAPERS['gao-109-1-p024'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "請參考下表：碳原子環數 每一亞甲基（per CH2）的燃燒熱(kJ)3 6964 6865 6646 659根據上表中的數據，下列那種化合物的張力能（strain energy）最大？",
+   "q": "請參考下表：碳原子環數 每一亞甲基（per CH₂）的燃燒熱(kJ)3 6964 6865 6646 659根據上表中的數據，下列那種化合物的張力能（strain energy）最大？",
    "o": [
     "環丙烷",
     "環戊烷",

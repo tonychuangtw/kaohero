@@ -134,10 +134,10 @@ window.APP_EXAM_PAPERS['doc-114-1-med3'] = {
    "type": "single",
    "q": "心臟動作電位（action potential）由許多離子通道（ion channel）調控。下列何種離子不直接參與心臟動 作電位的產生與維持？",
    "o": [
-    "鈉離子（Na+）",
-    "鉀離子（K+）",
-    "鈣離子（Ca2+）",
-    "鎂離子（Mg2+）"
+    "鈉離子（Na⁺）",
+    "鉀離子（K⁺）",
+    "鈣離子（Ca²⁺）",
+    "鎂離子（Mg²⁺）"
    ],
    "a": 3,
    "exp": "✅ (D) 鎂離子：它是重要的細胞內陽離子與多種酵素的輔因子，也會調節鉀與鈣通道的功能，但並不「直接」形成心臟動作電位的任何一期電流。\n❌ (A) 鈉離子：直接參與，負責心室肌與浦金氏纖維的第 0 期快速去極化。\n❌ (B) 鉀離子：直接參與，負責第 1 期與第 3 期的再極化及維持靜止膜電位。\n❌ (C) 鈣離子：直接參與，負責平原期（第 2 期）與節律細胞的去極化。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》第 14 版，心肌電生理章。"
@@ -1014,9 +1014,9 @@ window.APP_EXAM_PAPERS['doc-114-1-med3'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "陳醫師參與社區醫療群，執行全民健康保險初期慢性腎臟病醫療方案，有一個案 58 歲古先生糖尿病病史 12 年，常主訴肩頸痠痛，腎絲球過濾率（estimated glomerular filtration rate, eGFR）56 mL/min/1.73 2 m ，白蛋白尿（urine albumin/creatinine ratio, UACR）380 mg/g，有關慢性腎臟病，下列敘述何者錯 誤？",
+   "q": "陳醫師參與社區醫療群，執行全民健康保險初期慢性腎臟病醫療方案，有一個案 58 歲古先生糖尿病病史 12 年，常主訴肩頸痠痛，腎絲球過濾率（estimated glomerular filtration rate, eGFR）56 mL/min/1.73 m²，白蛋白尿（urine albumin/creatinine ratio, UACR）380 mg/g，有關慢性腎臟病，下列敘述何者錯 誤？",
    "o": [
-    "演進成為末期腎臟病的風險高於 eGFR 40 mL/min/1.73 m2 且 UACR 28 mg/g 的病人",
+    "演進成為末期腎臟病的風險高於 eGFR 40 mL/min/1.73 m² 且 UACR 28 mg/g 的病人",
     "屬於慢性腎臟病 stage 3a",
     "長期服用非類固醇止痛消炎藥（nonsteroid anti-inflammatory drugs, NSAIDs）會惡化慢性腎臟病",
     "不應繼續使用 metformin"

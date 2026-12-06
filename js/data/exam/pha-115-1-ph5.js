@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph5'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "66 歲王太太，有中度骨關節炎、心血管疾病，eGFR 35 mL/min/1.73m ；acetaminophen 無法有效緩解她的骨關節炎，下列何者最適合後續治療？",
+   "q": "66 歲王太太，有中度骨關節炎、心血管疾病，eGFR 35 mL/min/1.73m²；acetaminophen 無法有效緩解她的骨關節炎，下列何者最適合後續治療？",
    "o": [
     "celecoxib",
     "naproxen",

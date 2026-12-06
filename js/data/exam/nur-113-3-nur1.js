@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['nur-113-3-nur1'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列何者分泌內在因子（intrinsic factor），以協助維生素 B12 之吸收？",
+   "q": "下列何者分泌內在因子（intrinsic factor），以協助維生素 B₁₂ 之吸收？",
    "o": [
     "胃壁細胞（parietal cells）",
     "胃主細胞（chief cells）",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['nur-113-3-nur1'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列降血壓藥物中，何者能活化交感神經突觸前的 α2-adrenergic receptor？",
+   "q": "下列降血壓藥物中，何者能活化交感神經突觸前的 α₂-adrenergic receptor？",
    "o": [
     "prazosin",
     "acebutolol",

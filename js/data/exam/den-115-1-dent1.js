@@ -952,7 +952,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent1'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "精胺酸（arginine）的滴定曲線顯示 pK1（-COOH）為 2.17、pK2（-NH3+）為 9.04 和 pKR（R group）為12.48。精胺酸的等電點（isoelectric point）pI 約為下列何者？",
+   "q": "精胺酸（arginine）的滴定曲線顯示 pK1（-COOH）為 2.17、pK2（-NH3⁺）為 9.04 和 pKR（R group）為12.48。精胺酸的等電點（isoelectric point）pI 約為下列何者？",
    "o": [
     "5.61",
     "7.90",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent1'] = {
     "蛋白質可以藉由半透膜（semipermeable membrane）透析，降低蛋白質溶液中的離子濃度",
     "蛋白質可以藉由凝膠過濾管柱（gel-filtration column）根據蛋白質大小分離，其中較小的蛋白質會較快通過管柱",
     "蛋白質可以藉由離子交換管柱（ion-exchange column），根據蛋白質淨電荷進行分離",
-    "組胺酸標記蛋白質（His-tagged protein）可以藉由 Ni2+金屬親和性管柱（metal affinity column）進行分離"
+    "組胺酸標記蛋白質（His-tagged protein）可以藉由 Ni²⁺金屬親和性管柱（metal affinity column）進行分離"
    ],
    "a": 1,
    "exp": "✅ (B) 錯的是這一個：凝膠過濾（分子篩）中「大」蛋白質無法進入膠珠孔隙、路徑短而先出來；小蛋白質鑽進孔隙、路徑長而後出來。\n❌ (A) 正確：透析利用半透膜讓小分子鹽類擴散出去，達到脫鹽目的。\n❌ (C) 正確：離子交換管柱依蛋白質淨電荷與樹脂的靜電作用分離。\n❌ (D) 正確：His-tag 與固定化 Ni2+ 螯合，是最常用的親和純化法。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch.3（Working with proteins）。"

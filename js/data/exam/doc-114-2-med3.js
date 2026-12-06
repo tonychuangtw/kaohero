@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med3'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "60 歲肥胖（BMI：27 kg/m2）、有糖尿病史、不曾喝酒的婦女，於健康檢查接受腹部超音波檢查時發現脂肪 肝。下列敘述，何者最不恰當？",
+   "q": "60 歲肥胖（BMI：27 kg/m²）、有糖尿病史、不曾喝酒的婦女，於健康檢查接受腹部超音波檢查時發現脂肪 肝。下列敘述，何者最不恰當？",
    "o": [
     "患者可以診斷為非酒精性脂肪肝病（non-alcoholic fatty liver disease, NAFLD），定義為肝臟裡面脂肪 （主要是 triglyceride）含量過高",
     "腹部超音波檢查除了偵測脂肪浸潤（hepatic steatosis）外，也可同時偵測脂肪性肝炎 （steatohepatitis）的存在",
@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med3'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "一位病人的動脈血氣體分析結果：pH 7.30，PaCO2 32 mmHg，HCO3- 16 mEq/L，血 Na+ 136 mmol/L，血 Cl- 100 mmol/L；尿 Na+ 60 mmol/L，尿 K+ 40 mmol/L，尿 Cl- 115 mmol/L，這是何種酸鹼平衡異常？",
+   "q": "一位病人的動脈血氣體分析結果：pH 7.30，PaCO2 32 mmHg，HCO3⁻ 16 mEq/L，血 Na⁺ 136 mmol/L，血 Cl⁻ 100 mmol/L；尿 Na⁺ 60 mmol/L，尿 K⁺ 40 mmol/L，尿 Cl⁻ 115 mmol/L，這是何種酸鹼平衡異常？",
    "o": [
     "高陰離子隙代謝性酸中毒",
     "正常陰離子隙代謝性酸中毒",
@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med3'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "25 歲男性病人，無自覺不適症狀，血壓 160/100 mmHg、抽血檢驗發現血中 creatinine 0.9 mg/dL、K+ 2.5 mEq/L、Na+ 141 mEq/L，動脈血氣體分析（ABG）結果：pH 7.45、PaO2 101 mmHg、PaCO2 41 mmHg、HCO3- 26 mEq/L。此病人最有可能的診斷為：",
+   "q": "25 歲男性病人，無自覺不適症狀，血壓 160/100 mmHg、抽血檢驗發現血中 creatinine 0.9 mg/dL、K⁺ 2.5 mEq/L、Na⁺ 141 mEq/L，動脈血氣體分析（ABG）結果：pH 7.45、PaO2 101 mmHg、PaCO2 41 mmHg、HCO3⁻ 26 mEq/L。此病人最有可能的診斷為：",
    "o": [
     "牛奶–鹼症候群（milk-alkali syndrome）",
     "Gitelman's 症候群",
@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med3'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "一名低血鉀，高血壓病人，其靜脈血氣體分析結果：pH 7.45，HCO3- 31 mEq/L，PvCO2 47 mmHg，尿鉀 30 mmol/L，在鑑別診斷過程中，下列何種 plasma renin activity 及 plasma aldosterone concentration 組合 最不可能出現？",
+   "q": "一名低血鉀，高血壓病人，其靜脈血氣體分析結果：pH 7.45，HCO3⁻ 31 mEq/L，PvCO2 47 mmHg，尿鉀 30 mmol/L，在鑑別診斷過程中，下列何種 plasma renin activity 及 plasma aldosterone concentration 組合 最不可能出現？",
    "o": [
     "plasma renin activity 上升，plasma aldosterone concentration 上升",
     "plasma renin activity 上升，plasma aldosterone concentration 下降",
@@ -441,7 +441,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med3'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "一 60 歲女性，已有類風濕性關節炎 5 年，目前使用 methotrexate 10 mg/週及 plaquenil 200 mg/日，控制 良好；但近 2 週來，尤其在運動時突有右膝關節疼痛及積水，抽取關節液時，白血球數為 800/mm3。有關右膝 疼痛的原因，下列何種診斷最有可能？",
+   "q": "一 60 歲女性，已有類風濕性關節炎 5 年，目前使用 methotrexate 10 mg/週及 plaquenil 200 mg/日，控制 良好；但近 2 週來，尤其在運動時突有右膝關節疼痛及積水，抽取關節液時，白血球數為 800/mm³。有關右膝 疼痛的原因，下列何種診斷最有可能？",
    "o": [
     "類風濕性關節炎突然變成活躍（active）",
     "藥物已無法控制之類風濕性關節炎",
@@ -877,7 +877,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "40 歲男性有慢性Ｂ型肝炎病史，未規則追蹤；至市場買魚時不慎被掉落的海魚刺到腳背，數小時後被刺傷的 足背迅速紅腫疼痛，出現水泡（如圖）。12 小時後轉送到院，血壓 77/50 mmHg，脈搏 115/分，呼吸 22/分； 3 血液檢驗：肌酸酐（creatinine）2.5 mg/dL；總膽紅素 3.6 mg/dL；ALT 230 U/L；白血球 15,500/mm （band 12%）；血小板 64,000/mm3；綜合病史及病程，最可能的致病菌為何？",
+   "q": "40 歲男性有慢性Ｂ型肝炎病史，未規則追蹤；至市場買魚時不慎被掉落的海魚刺到腳背，數小時後被刺傷的 足背迅速紅腫疼痛，出現水泡（如圖）。12 小時後轉送到院，血壓 77/50 mmHg，脈搏 115/分，呼吸 22/分； 血液檢驗：肌酸酐（creatinine）2.5 mg/dL；總膽紅素 3.6 mg/dL；ALT 230 U/L；白血球 15,500/mm³ （band 12%）；血小板 64,000/mm³；綜合病史及病程，最可能的致病菌為何？",
    "o": [
     "Pseudomonas aeruginosa",
     "Staphylococcus aureus",

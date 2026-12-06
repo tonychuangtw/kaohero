@@ -107,7 +107,7 @@ window.APP_EXAM_PAPERS['nut-105-2-nut2'] = {
    "o": [
     "維生素 A",
     "維生素 C",
-    "維生素 B6",
+    "維生素 B₆",
     "維生素 D"
    ],
    "a": 1,
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['nut-105-2-nut2'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "過度飲酒（alcoholism）會造成下列那些代謝現象？①NADH：NAD+ ratio 提高 ②TCA cycle 整體反應速率下降 ③加速脂肪之 β–氧化作用 ④加速脂肪之合成作用",
+   "q": "過度飲酒（alcoholism）會造成下列那些代謝現象？①NADH：NAD⁺ ratio 提高 ②TCA cycle 整體反應速率下降 ③加速脂肪之 β–氧化作用 ④加速脂肪之合成作用",
    "o": [
     "①②③",
     "①②④",
@@ -242,7 +242,7 @@ window.APP_EXAM_PAPERS['nut-105-2-nut2'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "丙酮酸（pyruvate）經氧化去羧化作用轉換為乙醯輔酶 A（acetyl CoA）的能量代謝過程中，需要維生素B1 以下列何種型式參與作用？",
+   "q": "丙酮酸（pyruvate）經氧化去羧化作用轉換為乙醯輔酶 A（acetyl CoA）的能量代謝過程中，需要維生素B₁ 以下列何種型式參與作用？",
    "o": [
     "硫胺單磷酸（TMP）",
     "硫胺雙磷酸（TDP）",
@@ -270,7 +270,7 @@ window.APP_EXAM_PAPERS['nut-105-2-nut2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "維生素 B2 因參與下列何種營養素的代謝，被認為具有間接抗氧化能力？",
+   "q": "維生素 B₂ 因參與下列何種營養素的代謝，被認為具有間接抗氧化能力？",
    "o": [
     "維生素 C",
     "穀胱甘肽（glutathione）",
@@ -286,9 +286,9 @@ window.APP_EXAM_PAPERS['nut-105-2-nut2'] = {
    "type": "single",
    "q": "吡哆醇（pyridoxine）在肝臟中會代謝形成活化態的磷酸吡哆醛（pyridoxal 5'-phosphate），此過程需要依賴下列何種營養素擔任輔酶？",
    "o": [
-    "維生素 B1",
-    "維生素 B2",
-    "維生素 B3",
+    "維生素 B₁",
+    "維生素 B₂",
+    "維生素 B₃",
     "維生素 C"
    ],
    "a": 1,
@@ -298,7 +298,7 @@ window.APP_EXAM_PAPERS['nut-105-2-nut2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "活化 維生 素 D 的 酵 素 1-hydroxylase，其活 性受 到下 列 那些 因子 的 調控 作用 ？ ①增 加副 甲 狀腺素（parathyroid hormone），促進此酵素活性 ②低血鈣濃度，促進此酵素活性 ③高血清 1, 25-(OH)2-Vitamin D3，抑制此酵素活性",
+   "q": "活化 維生 素 D 的 酵 素 1-hydroxylase，其活 性受 到下 列 那些 因子 的 調控 作用？ ①增 加副 甲 狀腺素（parathyroid hormone），促進此酵素活性 ②低血鈣濃度，促進此酵素活性 ③高血清 1, 25-(OH)₂-Vitamin D₃，抑制此酵素活性",
    "o": [
     "僅①②",
     "僅①③",
@@ -341,10 +341,10 @@ window.APP_EXAM_PAPERS['nut-105-2-nut2'] = {
    "type": "single",
    "q": "下列何者是人體主要活化維生素 D 的形式與其作用標的組織？",
    "o": [
-    "25-OH-Vitamin D2、肝臟與腎臟",
-    "1, 25-(OH)2-Vitamin D2、小腸與肝臟",
-    "25-OH-Vitamin D3、腎臟與骨骼",
-    "1, 25-(OH)2-Vitamin D3、小腸與骨骼"
+    "25-OH-Vitamin D₂、肝臟與腎臟",
+    "1, 25-(OH)₂-Vitamin D₂、小腸與肝臟",
+    "25-OH-Vitamin D₃、腎臟與骨骼",
+    "1, 25-(OH)₂-Vitamin D₃、小腸與骨骼"
    ],
    "a": 3,
    "exp": "✅ (D) 人體主要活化形式為1,25-(OH)2-Vitamin D3，作用標的包括小腸（促進鈣吸收）與骨骼（促進骨鈣動員），故選D。\n❌ (A) 25-OH-Vitamin D2為非活化形式，且肝腎為活化場所而非主要作用標的。\n❌ (B) 活性形式為D3而非D2，且肝臟為活化場所，小腸才是作用標的。\n❌ (C) 25-OH-Vitamin D3仍非最活化形式，腎臟為活化場所而非作用標的。\n📚 出處：維生素D活化代謝與作用標的組織（小腸、骨骼、腎臟）"

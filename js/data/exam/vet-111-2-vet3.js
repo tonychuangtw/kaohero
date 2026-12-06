@@ -1074,7 +1074,7 @@ window.APP_EXAM_PAPERS['vet-111-2-vet3'] = {
    "o": [
     "Base excess",
     "TCO2",
-    "HCO3-",
+    "HCO3⁻",
     "Anion gap"
    ],
    "a": 0,
@@ -1084,7 +1084,7 @@ window.APP_EXAM_PAPERS['vet-111-2-vet3'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "正常動物血漿 TCO2 值比 HCO3-高多少？",
+   "q": "正常動物血漿 TCO2 值比 HCO3⁻高多少？",
    "o": [
     "3%",
     "5%",

@@ -596,10 +596,10 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
    "type": "single",
    "q": "In-Ceram Spinell 含有以下何種成分，可增加贋復物的透明度（translucency）？",
    "o": [
-    "ZrO2",
-    "Ca10(PO4)6(OH)2",
-    "MgAl2O4",
-    "Ca3(PO4)2"
+    "ZrO₂",
+    "Ca₁₀(PO₄)₆(OH)₂",
+    "MgAl₂O₄",
+    "Ca₃(PO₄)₂"
    ],
    "a": 2,
    "exp": "✅ (C) MgAl₂O₄ 是鎂鋁尖晶石。其晶體光學特性與滲入玻璃較匹配，可減少光散射，提高透光性。\n❌ (A) ZrO₂ 是氧化鋯，用於強化的 In-Ceram Zirconia 系統通常較不透光。\n❌ (B) Ca₁₀(PO₄)₆(OH)₂ 是羥基磷灰石，為牙齒硬組織的重要礦物。\n❌ (D) Ca₃(PO₄)₂ 是磷酸三鈣，與鎂鋁尖晶石成分不同。\n📚 出處：In-Ceram Spinell 之鎂鋁尖晶石與光散射"

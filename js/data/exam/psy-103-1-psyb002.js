@@ -281,7 +281,7 @@ window.APP_EXAM_PAPERS['psy-103-1-psyb002'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Robert Wubbolding 提出簡單（simple）、可獲得的（attainable）、可測量的（measurable）、立即的（immediate）、可控制的（controlled）、承諾（committed to）、持續去做（continuously done）原則，請問 SAMIC3 原則主要運用在 WDEP 系統中的那一個面向？",
+   "q": "Robert Wubbolding 提出簡單（simple）、可獲得的（attainable）、可測量的（measurable）、立即的（immediate）、可控制的（controlled）、承諾（committed to）、持續去做（continuously done）原則，請問 SAMIC³ 原則主要運用在 WDEP 系統中的那一個面向？",
    "o": [
     "需求與期盼（wants）",
     "方向及實行（direction/doing）",

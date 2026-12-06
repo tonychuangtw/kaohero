@@ -76,7 +76,7 @@ window.APP_EXAM_PAPERS['chu-102-1-e029'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "圖示理想運算放大器電路，若 R1 = 3 kΩ 、 R2 = 7 kΩ 、 Ra = 1 kΩ 、 R f = 19 kΩ ， v1 = 1 V ， v2 = −1 V ，則輸出電壓 vO 為若干 V？",
+   "q": "圖示理想運算放大器電路，若 R₁ = 3 kΩ、 R₂ = 7 kΩ、 Ra = 1 kΩ、 Rf = 19 kΩ， v₁ = 1 V， v₂ = −1 V，則輸出電壓 vO 為若干 V？",
    "o": [
     "0",
     "4",
@@ -91,7 +91,7 @@ window.APP_EXAM_PAPERS['chu-102-1-e029'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之MOS電路，Q1、Q2為P通道增強型MOSFET，Q3、Q4為N通道增強型MOSFET。此電路為VCC何種邏輯閘？",
+   "q": "如圖所示之MOS電路，Q₁、Q₂為P通道增強型MOSFET，Q₃、Q₄為N通道增強型MOSFET。此電路為VCC 何種邏輯閘？",
    "o": [
     "OR 閘",
     "NOR 閘",
@@ -106,7 +106,7 @@ window.APP_EXAM_PAPERS['chu-102-1-e029'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "圖中以G1及G2兩個NOR閘組成RS型正反器（Flip-Flop），下列何者為其正確的反應？",
+   "q": "圖中以G₁及G₂兩個NOR閘組成RS型正反器（Flip-Flop），下列何者為其正確的反應？",
    "o": [
     "R = 0, S = 0 , Q = 0",
     "R = 1, S = 0 , Q = 0",
@@ -170,7 +170,7 @@ window.APP_EXAM_PAPERS['chu-102-1-e029'] = {
     "Flash",
     "Mask ROM",
     "DRAM",
-    "E2PROM"
+    "E²PROM"
    ],
    "a": 2,
    "exp": "✅ (C) DRAM 以電容儲存電荷代表資料，電源一消失電荷即流失，而且通電時還必須週期性更新，屬於揮發性記憶體。\n❌ (A) Flash 是電可抹寫的非揮發性記憶體，斷電後資料仍保留。\n❌ (B) Mask ROM 的內容在製造光罩時就固定，屬永久保存的非揮發性記憶體。\n❌ (D) E²PROM 可用電氣方式逐位元組抹寫，但斷電資料不失，同樣是非揮發性。\n📚 出處：記憶體分類．揮發性（RAM）與非揮發性（ROM/Flash）"
@@ -250,7 +250,7 @@ window.APP_EXAM_PAPERS['chu-102-1-e029'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示，二極體的導通電壓為 0.7 V，順向電阻為 100 Ω，則當 V1 = 0 V 、 V2 = 5 V 時， Vo 之電壓約為： 5V",
+   "q": "如圖所示，二極體的導通電壓為 0.7 V，順向電阻為 100 Ω，則當 V₁ = 0 V、 V₂ = 5 V 時， Vo 之電壓約為： 5V",
    "o": [
     "1 V",
     "2 V",
@@ -444,10 +444,10 @@ window.APP_EXAM_PAPERS['chu-102-1-e029'] = {
    "type": "single",
    "q": "圖中振盪器之振盪頻率約為何？",
    "o": [
-    "10 × 1010 rad/sec",
-    "1010 rad/sec",
-    "10 × 10 9 rad/sec",
-    "109 rad/sec"
+    "10 × 10¹⁰ rad/sec",
+    "10¹⁰ rad/sec",
+    "10 × 10⁹ rad/sec",
+    "10⁹ rad/sec"
    ],
    "a": 0,
    "fig": "img/q/102010_514_0701_30.webp",
@@ -515,7 +515,7 @@ window.APP_EXAM_PAPERS['chu-102-1-e029'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示電路，電晶體 Q1 與 Q2 有相同特性，若 VCC = 20 V ，VEE = −10 V ，電阻 R1 = R2 = R3 = 5 kΩ ，V1 = V2 = 0 V ，輸出電壓 Vo 約為何值？",
+   "q": "如圖所示電路，電晶體 Q₁ 與 Q₂ 有相同特性，若 VCC = 20 V，VEE = −10 V，電阻 R₁ = R₂ = R₃ = 5 kΩ，V₁ = V₂ = 0 V，輸出電壓 Vo 約為何值？",
    "o": [
     "20 V",
     "15 V",
@@ -530,7 +530,7 @@ window.APP_EXAM_PAPERS['chu-102-1-e029'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "圖為疊接放大器（Cascode Amplifier），關於其中電晶體 Q2 的作用，下列敘述何者錯誤？",
+   "q": "圖為疊接放大器（Cascode Amplifier），關於其中電晶體 Q₂ 的作用，下列敘述何者錯誤？",
    "o": [
     "降低米勒效應",
     "增加放大器頻寬",
@@ -545,7 +545,7 @@ window.APP_EXAM_PAPERS['chu-102-1-e029'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "有關圖中電路之敘述，下列何者正確？R2Vi -VoR1 C +",
+   "q": "有關圖中電路之敘述，下列何者正確？R₂ Vi -Vo R₁ C +",
    "o": [
     "此為低通濾波器",
     "此為高通濾波器",

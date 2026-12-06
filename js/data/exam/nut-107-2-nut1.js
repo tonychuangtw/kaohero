@@ -21,8 +21,8 @@ window.APP_EXAM_PAPERS['nut-107-2-nut1'] = {
    "type": "single",
    "q": "下列關於氣體進出細胞之方式，何者正確？",
    "o": [
-    "二氧化碳溶於水成為 HCO3-後，可行單純擴散進入細胞",
-    "只有紅血球在氧氣不足時，可利用主動運輸將 O2 帶入細胞",
+    "二氧化碳溶於水成為 HCO₃⁻後，可行單純擴散進入細胞",
+    "只有紅血球在氧氣不足時，可利用主動運輸將 O₂ 帶入細胞",
     "二氧化碳進出細胞不受細胞內訊息傳遞分子的調控",
     "一氧化碳可透過不耗能的通道進入細胞"
    ],
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['nut-107-2-nut1'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "某病患的動脈血之 pH＝7.53、［HCO3-］＝36 mEq/L、PCO2＝40 mmHg，則下列何者為該病患最可能之情況？",
+   "q": "某病患的動脈血之 pH＝7.53、［HCO₃⁻］＝36 mEq/L、PCO2＝40 mmHg，則下列何者為該病患最可能之情況？",
    "o": [
     "呼吸性酸中毒",
     "呼吸性鹼中毒",
@@ -416,7 +416,7 @@ window.APP_EXAM_PAPERS['nut-107-2-nut1'] = {
     "α-螺旋含有大量的氫鍵",
     "胺基酸殘基具有不同的 pKa 值",
     "胺基端以及羧基端殘基可以提供或接受質子",
-    "肽鍵易於離子化以消耗 H+ 及 OH- 離子"
+    "肽鍵易於離子化以消耗 H⁺ 及 OH⁻ 離子"
    ],
    "a": 1,
    "exp": "✅ (B) 蛋白質由多種胺基酸組成，各胺基酸側鏈 R 基具不同 pKa 值（如 Asp、Glu、Lys、His），可在不同 pH 範圍提供或接受質子，故緩衝範圍寬廣。\n❌ (A) α-螺旋氫鍵屬結構穩定力，與緩衝無關。\n❌ (C) 端基雖可解離，但數量極少，不足以構成寬廣緩衝範圍。\n❌ (D) 肽鍵本身不易離子化，非緩衝主力。\n📚 出處：Lehninger《Principles of Biochemistry》胺基酸與蛋白質酸鹼性質章。"
@@ -554,8 +554,8 @@ window.APP_EXAM_PAPERS['nut-107-2-nut1'] = {
    "q": "關於檸檬酸中間產物 oxaloacetate（OAA）的敘述，下列何者錯誤？",
    "o": [
     "在粒線體內與乙醯輔酶 A 可被檸檬酸合成酶（citrate synthase）催化為檸檬酸",
-    "在動物細胞，丙酮酸羧化酶（pyruvate carboxylase）將丙酮酸加 CO2 為 OAA",
-    "在植物細胞，磷酸烯醇丙酮酸羧激酶（phosphoenolpyruvate carboxykinase）將丙酮酸加 CO2 為OAA",
+    "在動物細胞，丙酮酸羧化酶（pyruvate carboxylase）將丙酮酸加 CO₂ 為 OAA",
+    "在植物細胞，磷酸烯醇丙酮酸羧激酶（phosphoenolpyruvate carboxykinase）將丙酮酸加 CO₂ 為OAA",
     "在細胞質 OAA 可被蘋果酸去氫酶（malate dehydrogenase）還原為蘋果酸"
    ],
    "a": 2,
@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['nut-107-2-nut1'] = {
    "o": [
     "complex IV",
     "coenzyme Q",
-    "cytochrome a3",
+    "cytochrome a₃",
     "氧分子"
    ],
    "a": 3,

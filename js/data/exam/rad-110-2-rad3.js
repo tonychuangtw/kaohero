@@ -743,7 +743,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad3'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "在沒有加濾器的情況下，下列何種熱發光劑量計材料對 30keV / 60Co 的能量反應（energy response）最低？",
+   "q": "在沒有加濾器的情況下，下列何種熱發光劑量計材料對 30keV / ⁶⁰Co 的能量反應（energy response）最低？",
    "o": [
     "Li2B4O7：Mn",
     "CaF2：Mn",
@@ -928,7 +928,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad3'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "圖為 99mTc 能譜圖，其能量解析度為多少？",
+   "q": "圖為 ⁹⁹ᵐTc 能譜圖，其能量解析度為多少？",
    "o": [
     "5.6%",
     "10.7%",

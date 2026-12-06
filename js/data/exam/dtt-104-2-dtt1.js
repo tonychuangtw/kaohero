@@ -722,7 +722,7 @@ window.APP_EXAM_PAPERS['dtt-104-2-dtt1'] = {
    "type": "single",
    "q": "下列物理量的單位何者正確？",
    "o": [
-    "應力（N／mm2）",
+    "應力（N／mm²）",
     "熱膨脹係數（cm／℃）",
     "熱傳導率（cal／g．℃）",
     "比熱（cal／cm．sec．℃）"

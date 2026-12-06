@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph5'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "代謝性酸中毒，HCO3-=16 mEq/L，呼吸代償後的 PaCO2 應為下列何者？",
+   "q": "代謝性酸中毒，HCO3⁻=16 mEq/L，呼吸代償後的 PaCO2 應為下列何者？",
    "o": [
     "24 mmHg",
     "30 mmHg",
@@ -595,9 +595,9 @@ window.APP_EXAM_PAPERS['pha-114-1-ph5'] = {
    "type": "single",
    "q": "下列何者不是腎臟透析的適應症？",
    "o": [
-    "pH＜7.2+",
-    "serum K ＞8 mEq/L",
-    "serum Li+＞4 mEq/L",
+    "pH＜7.2",
+    "serum K⁺＞8 mEq/L",
+    "serum Li⁺＞4 mEq/L",
     "僅 SCr＞5 mg/dL"
    ],
    "a": 3,
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph5'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "陳先生，因敗血性休克入住加護病房，arterial blood gas（ABG）分析為 pH/PCO2/HCO3-＝7.25/30/16，血液檢查：Na+ 140 mmol/L，Cl- 100 mmol/L，其陰離子間隙（anion gap）為何？",
+   "q": "陳先生，因敗血性休克入住加護病房，arterial blood gas（ABG）分析為 pH/PCO2/HCO3⁻＝7.25/30/16，血液檢查：Na⁺ 140 mmol/L，Cl⁻ 100 mmol/L，其陰離子間隙（anion gap）為何？",
    "o": [
     "0",
     "10",

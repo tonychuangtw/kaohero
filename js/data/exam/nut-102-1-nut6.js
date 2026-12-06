@@ -217,8 +217,8 @@ window.APP_EXAM_PAPERS['nut-102-1-nut6'] = {
    "type": "single",
    "q": "毒性與安全性評估試驗中，「雖存在飲食中但不致引起動物任何有害的毒性作用濃度含量」指的是：",
    "o": [
-    "半數致死劑量（50% lethal dose; LD50）",
-    "半數致死濃度（50% lethal concentration; LC50）",
+    "半數致死劑量（50% lethal dose; LD₅₀）",
+    "半數致死濃度（50% lethal concentration; LC₅₀）",
     "無效應劑量（no observable effect level; NOEL）",
     "危害分析重要管制點（hazard analysis critical control point; HACCP）"
    ],
@@ -245,7 +245,7 @@ window.APP_EXAM_PAPERS['nut-102-1-nut6'] = {
    "type": "single",
    "q": "有關人類「每日攝取安全容許量（acceptable daily intake; ADI）」之敘述，下列何者錯誤？",
    "o": [
-    "係以試驗動物之半數致死劑量（50% lethal dose; LD50）再乘上一個安全係數所求得",
+    "係以試驗動物之半數致死劑量（50% lethal dose; LD₅₀）再乘上一個安全係數所求得",
     "可作為決定食品添加物使用量的依據資料",
     "試驗動物的個體差異會影響 ADI 值",
     "由 ADI 值可推算出人類對某物質之容許濃度，且兩者成正比關係"

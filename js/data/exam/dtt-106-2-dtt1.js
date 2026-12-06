@@ -955,7 +955,7 @@ window.APP_EXAM_PAPERS['dtt-106-2-dtt1'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列何項耐火材成分組合適合用於純鈦金屬（pure titanium）鑄造使用？①MgO ②SiO2 ③Al2O3④CaO ⑤ZrO2",
+   "q": "下列何項耐火材成分組合適合用於純鈦金屬（pure titanium）鑄造使用？①MgO ②SiO₂ ③Al₂O₃ ④CaO ⑤ZrO₂",
    "o": [
     "①②③④",
     "①③④⑤",

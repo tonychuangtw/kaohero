@@ -315,7 +315,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c029'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "某光檢測用光二極體的量子效率為 1，其接面面積 2×10-2 cm2，而入射光子通量為 5×1017 cm-2-s-1。已知電子電量為 1.6×10-19 庫倫，則此光二極體所產生之光電流為多少？",
+   "q": "某光檢測用光二極體的量子效率為 1，其接面面積 2×10⁻² cm²，而入射光子通量為 5×10¹⁷ cm⁻²-s⁻¹。已知電子電量為 1.6×10⁻¹⁹ 庫倫，則此光二極體所產生之光電流為多少？",
    "o": [
     "0.8 mA",
     "1.2 mA",
@@ -477,7 +477,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c029'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，假設電晶體操作在順向主動區，忽略爾利（Early）效應，IC= 1 mA，VT= 26 mV，β = 100，Cπ = 100 f F，Cμ = 20 f F，且 CCS ＝30 f F，採用米勒（Miller）趨近法，求於 BJT 輸出端之極點頻率為何？（f = 10-15） VCC",
+   "q": "如圖所示之電路，假設電晶體操作在順向主動區，忽略爾利（Early）效應，IC= 1 mA，VT= 26 mV，β = 100，Cπ = 100 f F，Cμ = 20 f F，且 CCS ＝30 f F，採用米勒（Miller）趨近法，求於 BJT 輸出端之極點頻率為何？（f = 10⁻¹⁵） VCC",
    "o": [
     "1.58 GHz",
     "2.58 GHz",
@@ -492,7 +492,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c029'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "如圖之 MOS 差動放大器（Differential Amplifier），Q1＝Q2，其臨界電壓（Threshold Voltage）Vt = 0.5 V，爾利電壓（Early Voltage）VA→∞。當 VG1＝VG2＝0 時，若電晶體工作於飽和模式（Saturation Mode），其汲極電流 ID 與閘源電壓 VGS 的關係為 ID＝2(VGS-Vt)2(mA)。則當 VG1＝VG2＝0 時，源極電壓 VS 為何？",
+   "q": "如圖之 MOS 差動放大器（Differential Amplifier），Q₁＝Q₂，其臨界電壓（Threshold Voltage）Vt = 0.5 V，爾利電壓（Early Voltage）VA→∞。當 VG1＝VG2＝0 時，若電晶體工作於飽和模式（Saturation Mode），其汲極電流 ID 與閘源電壓 VGS 的關係為 ID＝2(VGS-Vt)²(mA)。則當 VG1＝VG2＝0 時，源極電壓 VS 為何？",
    "o": [
     "-1 V",
     "-0.5 V",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c029'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "如圖之差動放大器（Differential amplifier），電晶體 Q1＝Q2，工作於飽和模式（Saturation Model），其轉導（transconductance）參數 gm=2 mA/V，爾利電壓（Early Voltage）VA→∞。則此差動放大器的差動電壓增益 Ad=Vod/Vid 有多大？+VDD",
+   "q": "如圖之差動放大器（Differential amplifier），電晶體 Q₁＝Q₂，工作於飽和模式（Saturation Model），其轉導（transconductance）參數 gm=2 mA/V，爾利電壓（Early Voltage）VA→∞。則此差動放大器的差動電壓增益 Ad=Vod/Vid 有多大？+VDD",
    "o": [
     "2.5",
     "3",

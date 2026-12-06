@@ -305,8 +305,8 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt2'] = {
    "q": "有關 ferritin 與 hemosiderin 的敘述，下列何者錯誤？",
    "o": [
     "ferritin 是 water-soluble，而 hemosiderin 是 water-insoluble",
-    "ferritin 經由 Perls' reaction 染色後，可在光學顯微鏡下觀察到，而 hemosiderin 則否3+",
-    "ferritin 與 hemosiderin 中的鐵是 Fe",
+    "ferritin 經由 Perls' reaction 染色後，可在光學顯微鏡下觀察到，而 hemosiderin 則否",
+    "ferritin 與 hemosiderin 中的鐵是 Fe³⁺",
     "儲存在 ferritin 與 hemosiderin 中的鐵，約共占身體中鐵總量的 30％"
    ],
    "a": 1,
@@ -360,7 +360,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt2'] = {
    "type": "single",
    "q": "下列何種檢驗結果不是血小板增多症（essential thrombocythemia）的主要診斷依據？",
    "o": [
-    "platelet count≧450×10 /L",
+    "platelet count≧450×10⁹/L",
     "骨髓 megakaryocyte 數目增加且細胞變大",
     "具有 PML::RARA 突變",
     "具有 CARL 或 MPL 突變"
@@ -430,7 +430,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "針對 HIV 感染者進行免疫表型（immunophenotying）分析時，下列何種標記陽性之 T 細胞最適合用來計算+ +CD4 /CD8 之細胞比例？",
+   "q": "針對 HIV 感染者進行免疫表型（immunophenotying）分析時，下列何種標記陽性之 T 細胞最適合用來計算 CD4⁺/CD8⁺之細胞比例？",
    "o": [
     "CD3",
     "CD19",
@@ -601,10 +601,10 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt2'] = {
    "type": "single",
    "q": "下列各情況之周邊血的血球數檢查結果，何者偏離參考區間？",
    "o": [
-    "懷孕婦女，白血球總數 28.2×10 /L",
-    "50 歲女性，白血球總數 5.2×10 /L",
-    "30 歲男性，嗜中性球數 3.0×10 /L",
-    "未滿周歲嬰兒，白血球總數 20.2×10 /L"
+    "懷孕婦女，白血球總數 28.2×10⁹/L",
+    "50 歲女性，白血球總數 5.2×10⁹/L",
+    "30 歲男性，嗜中性球數 3.0×10⁹/L",
+    "未滿周歲嬰兒，白血球總數 20.2×10⁹/L"
    ],
    "a": 0,
    "exp": "✅ (A) 孕婦白血球總數的參考區間一般為 5.7～15.0×10⁹/L（可略高於非孕婦），28.2×10⁹/L 明顯過高，屬偏離參考區間，故選A。\n❌ (B) 成人白血球參考區間約 4.0～11.0×10⁹/L，5.2×10⁹/L 在正常範圍內。\n❌ (C) 成人嗜中性球參考區間約 2.0～7.0×10⁹/L，3.0×10⁹/L 屬正常。\n❌ (D) 未滿周歲嬰兒白血球參考區間可達 6.0～17.5×10⁹/L，20.2×10⁹/L 雖略高，但本題以孕婦明顯異常為主。\n📚 出處：Rodak's Hematology, 6th ed., Ch. 8 Reference intervals；Williams Hematology 之孕期血液變化章"
@@ -739,9 +739,9 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt2'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "有關第七凝血因子（FVII）的敘述，下列何者正確？2+",
+   "q": "有關第七凝血因子（FVII）的敘述，下列何者正確？",
    "o": [
-    "FVII 結合 tissue factor 與 Ca ，催化活化第十凝血因子（factor X）",
+    "FVII 結合 tissue factor 與 Ca²⁺，催化活化第十凝血因子（factor X）",
     "其基因位於 X 染色體，其半衰期較第九凝血因子短",
     "thrombin activatable fibrinolysis inhibitor（TAFI）為 FVII-tissue factor 複合物之抑制劑",
     "FVII 是具有γ-carboxyglutamic acid-rich（Gla）domain 的 kinase"

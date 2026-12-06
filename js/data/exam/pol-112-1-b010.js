@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['pol-112-1-b010'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "警察實務工作經常需面臨裁量決定的問題。Souryal（1998）提出警察人員執法裁量公式：E=PJ2，下列敘述何者錯誤？",
+   "q": "警察實務工作經常需面臨裁量決定的問題。Souryal（1998）提出警察人員執法裁量公式：E=PJ²，下列敘述何者錯誤？",
    "o": [
     "E 代表合乎倫理的裁量決定（the Ethical Decision）",
     "P 代表道德原則（the Principle）",

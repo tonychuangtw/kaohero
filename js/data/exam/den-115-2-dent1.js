@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "磷脂酸肌醇-4,5-雙磷酸（phosphatidylinositol-4,5-bisphosphate, PIP2）水解產生用以促進細胞質中 Ca濃度增加的第二訊息傳遞物是下列何者？",
+   "q": "磷脂酸肌醇-4,5-雙磷酸（phosphatidylinositol-4,5-bisphosphate, PIP2）水解產生用以促進細胞質中 Ca²⁺ 濃度增加的第二訊息傳遞物是下列何者？",
    "o": [
     "二酸甘油酯（diacylglycerol, DAG）",
     "磷脂酸肌醇（phosphatidylinositol, PI）",
@@ -1105,7 +1105,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent1'] = {
     "3-methylcytosine",
     "alkylated bases",
     "pyrimidine dimers（thymine dimers）",
-    "O -methylguanine"
+    "O⁶-methylguanine"
    ],
    "a": 2,
    "exp": "✅ (C) DNA 光解酶（photolyase）以藍光為能量來源，直接把紫外線造成的嘧啶二聚體（如胸腺嘧啶二聚體）的環丁烷鍵打開還原成兩個獨立鹼基，屬於不切除任何核苷酸的直接修復。\n❌ (A) 3-甲基胞嘧啶這類烷基化損傷由 AlkB 家族的去甲基酶或鹼基切除修復處理。\n❌ (B) 一般烷基化鹼基靠鹼基切除修復（DNA glycosylase）移除，不是光解酶的受質。\n❌ (D) O⁶-甲基鳥嘌呤雖然也是直接修復，但負責的是 O⁶-烷基鳥嘌呤-DNA 烷基轉移酶（MGMT），把甲基轉到自身半胱胺酸上。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch.25（DNA repair：direct repair、photolyase、MGMT）。"

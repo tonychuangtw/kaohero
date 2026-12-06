@@ -149,7 +149,7 @@ window.APP_EXAM_PAPERS['nur-112-1-nur3'] = {
    "o": [
     "Atropine",
     "Buscopan",
-    "MgSO4",
+    "MgSO₄",
     "Xylocaine"
    ],
    "a": 2,
@@ -750,8 +750,8 @@ window.APP_EXAM_PAPERS['nur-112-1-nur3'] = {
    "q": "全球慢性阻塞性肺疾病倡議組織（Global Initiative for Chronic Obstructive Lung Disease, GOLD）將COPD 嚴重度分為 GOLD 1～4 級，下列何者為分級依據？",
    "o": [
     "肺餘容積（RV）",
-    "第一秒用力呼氣容積（FEV1）",
-    "血氧濃度（SaO2）",
+    "第一秒用力呼氣容積（FEV₁）",
+    "血氧濃度（SaO₂）",
     "急性惡化的次數"
    ],
    "a": 1,
@@ -806,7 +806,7 @@ window.APP_EXAM_PAPERS['nur-112-1-nur3'] = {
    "q": "病人有心衰竭病史，因車禍造成左側肋骨骨折與氣血胸，目前出現急性呼吸衰竭的情形，下列護理措施何者最不適宜？",
    "o": [
     "給與止痛藥，避免肺擴張不全，降低通氣量",
-    "給與氧氣，FiO2 60%",
+    "給與氧氣，FiO₂ 60%",
     "給與全血，避免血色素低下，影響攜氧量",
     "建議補充低醣、高蛋白食物"
    ],
@@ -833,7 +833,7 @@ window.APP_EXAM_PAPERS['nur-112-1-nur3'] = {
    "type": "single",
    "q": "有關膀胱炎之敘述，下列何者最適宜？",
    "o": [
-    "尿液檢驗值每毫升尿液菌數大於 105 個表示正常",
+    "尿液檢驗值每毫升尿液菌數大於 10⁵ 個表示正常",
     "服用抗生素 Neomycin，可給與維生素 C 酸化尿液",
     "反覆性泌尿道感染須連續使用 3～5 天抗生素",
     "指導病人每天攝取至少 3,000 c.c.以上液體"
@@ -903,10 +903,10 @@ window.APP_EXAM_PAPERS['nur-112-1-nur3'] = {
    "type": "single",
    "q": "王先生的動脈血液氣體分析判讀結果為未代償性呼吸性酸中毒，下列敘述何者正確？",
    "o": [
-    "pH 7.27、PaCO2 50 mmHg、HCO3- 25 mmHg、PaO2 80 mmHg",
-    "pH 7.30、PaCO2 52 mmHg、HCO3- 30 mmHg、PaO2 81 mmHg",
-    "pH 7.39、PaCO2 48 mmHg、HCO3- 32 mmHg、PaO2 89 mmHg",
-    "pH 7.37、PaCO2 47 mmHg、HCO3- 31 mmHg、PaO2 81 mmHg"
+    "pH 7.27、PaCO₂ 50 mmHg、HCO₃⁻ 25 mmHg、PaO₂ 80 mmHg",
+    "pH 7.30、PaCO₂ 52 mmHg、HCO₃⁻ 30 mmHg、PaO₂ 81 mmHg",
+    "pH 7.39、PaCO₂ 48 mmHg、HCO₃⁻ 32 mmHg、PaO₂ 89 mmHg",
+    "pH 7.37、PaCO₂ 47 mmHg、HCO₃⁻ 31 mmHg、PaO₂ 81 mmHg"
    ],
    "a": 0,
    "exp": "✅ (A) pH 7.27 偏酸、二氧化碳分壓 50 mmHg 升高為原發變化、重碳酸根 25 仍屬正常，代表尚未代償。\n❌ (B) 重碳酸根已上升至 30，屬部分代償。\n❌ (C) pH 已回到正常範圍，屬完全代償。\n❌ (D) pH 7.37 亦在正常範圍內。\n📚 出處：內外科護理學（動脈血液氣體分析）"
@@ -1057,7 +1057,7 @@ window.APP_EXAM_PAPERS['nur-112-1-nur3'] = {
    "type": "single",
    "q": "有關急救使用手壓式甦醒球面罩（Ambu Bag mask）給與人工呼吸的敘述，下列何者正確？",
    "o": [
-    "當病人 SPO2 95%時應該使用",
+    "當病人 SPO₂ 95%時應該使用",
     "面罩較尖的部位應對準病人下巴",
     "氧氣流速調整至 12～15 公升／分鐘",
     "一手使面罩密合病人口鼻，另一手應儘量完全壓扁球囊"

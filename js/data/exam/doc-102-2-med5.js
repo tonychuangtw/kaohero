@@ -766,9 +766,9 @@ window.APP_EXAM_PAPERS['doc-102-2-med5'] = {
    "type": "single",
    "q": "有關直腸癌的經肛門局部切除治療，下列敘述何者錯誤？",
    "o": [
-    "須小於 4 公分的 T1 和 T2 癌瘤才可使用",
+    "須小於 4 公分的 T₁ 和 T₂ 癌瘤才可使用",
     "癌瘤須在離肛門口 6 公分以內的範圍才能採用此療法",
-    "T1 和 T2 的癌瘤皆不需再接受進一步的治療",
+    "T₁ 和 T₂ 的癌瘤皆不需再接受進一步的治療",
     "癌瘤必須是分化良好或中度分化者"
    ],
    "a": 2,
@@ -1023,7 +1023,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med5'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "一位 35 歲男性病患，在一次跌倒之後，小腿有疼痛及腫脹，症狀持續；最近兩個月有加重趨勢，且 患部紅腫；病患接受小腿 MRI 檢查；A 圖為 T1WI, sagittal view；B 圖為 T2 WI, axial view。正確的診 斷為何？",
+   "q": "一位 35 歲男性病患，在一次跌倒之後，小腿有疼痛及腫脹，症狀持續；最近兩個月有加重趨勢，且 患部紅腫；病患接受小腿 MRI 檢查；A 圖為 T₁WI, sagittal view；B 圖為 T₂ WI, axial view。正確的診 斷為何？",
    "o": [
     "post-traumatic fracture of tibia",
     "primary bone tumor, complicated with fracture",

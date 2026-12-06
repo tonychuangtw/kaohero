@@ -276,7 +276,7 @@ window.APP_EXAM_PAPERS['nut-111-1-nut1'] = {
     "基本缺陷是呼吸道慢性發炎",
     "可由過敏引起",
     "呼吸道平滑肌過度反應",
-    "可透過吸入 β2 腎上腺素受體拮抗劑（β2 adrenergic receptor blocker）治療"
+    "可透過吸入 β₂ 腎上腺素受體拮抗劑（β₂ adrenergic receptor blocker）治療"
    ],
    "a": 3,
    "exp": "✅ (D) 氣喘治療應用 β2 腎上腺素受體「促進劑（agonist）」使呼吸道平滑肌擴張，而非拮抗劑（blocker）；拮抗劑會加重支氣管收縮，故本項錯誤。\n❌ (A) 氣喘基本缺陷為呼吸道慢性發炎，敘述正確。\n❌ (B) 過敏原可引起 IgE 介導的發作，敘述正確。\n❌ (C) 呼吸道平滑肌過度反應為氣喘特徵，敘述正確。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》呼吸系統與氣喘章節。"
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['nut-111-1-nut1'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "所謂呼吸鏈偶合氧化磷酸化（coupling oxidative phosphorylation），意指以下那兩個反應伴隨（偶合）發生：①NADH + 1/2 O2 + H+ → H2O + NAD+②Pyruvate + NADH + H+ → lactate + NAD+③ADP + Pi + H+ → ATP + H2O④Creatine phosphate + ADP → ATP + creatine",
+   "q": "所謂呼吸鏈偶合氧化磷酸化（coupling oxidative phosphorylation），意指以下那兩個反應伴隨（偶合）發生：①NADH + 1/2 O₂ + H⁺ → H₂O + NAD⁺ ②Pyruvate + NADH + H⁺ → lactate + NAD⁺ ③ADP + Pi + H⁺ → ATP + H₂O④Creatine phosphate + ADP → ATP + creatine",
    "o": [
     "①③",
     "②③",

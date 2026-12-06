@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph5'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "52 歲黃女士 3 個月前發生 AMI，使用 bisoprolol 10 mg PO QD 治療高血壓。回診時兩次血壓為 156/88+mmHg、154/86 mmHg，穿彈性襪，但仍雙腳水腫，serum K 3.0 mmol/L。最適合增加下列何種藥品來改善？",
+   "q": "52 歲黃女士 3 個月前發生 AMI，使用 bisoprolol 10 mg PO QD 治療高血壓。回診時兩次血壓為 156/88mmHg、154/86 mmHg，穿彈性襪，但仍雙腳水腫，serum K⁺ 3.0 mmol/L。最適合增加下列何種藥品來改善？",
    "o": [
     "amlodipine 5 mg QD",
     "ramipril 10 mg QD",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph5'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "陳小姐入院治療，檢驗數值如下：Na 138 mEq/L、K 2.5 mEq/L、Cl 92 mEq/L、pH 7.49、PaCO2 46 mmHg、HCO3 - 34 mEq/L、Urine Cl 8 mEq/L，下列治療何者最不適當？",
+   "q": "陳小姐入院治療，檢驗數值如下：Na 138 mEq/L、K 2.5 mEq/L、Cl 92 mEq/L、pH 7.49、PaCO2 46 mmHg、HCO3⁻ 34 mEq/L、Urine Cl 8 mEq/L，下列治療何者最不適當？",
    "o": [
     "acetazolamide",
     "furosemide",
@@ -919,7 +919,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph5'] = {
    "o": [
     "腰圍：男性≧90 公分；女性≧80 公分",
     "空腹血糖≧100 mg/dL",
-    "BMI≧27 kg/m",
+    "BMI≧27 kg/m²",
     "HDL-C：男性＜40 mg/dL；女性＜50 mg/dL"
    ],
    "a": 2,
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "王小姐有酒癮及藥癮，因嚴重孕吐而求診，Hgb 7.2 g/dL、Hct 25%、MCV 118 μm 、MCH 36 pg。其貧血最可能與缺乏下列何者有關？",
+   "q": "王小姐有酒癮及藥癮，因嚴重孕吐而求診，Hgb 7.2 g/dL、Hct 25%、MCV 118 μm³、MCH 36 pg。其貧血最可能與缺乏下列何者有關？",
    "o": [
     "erythropoietin",
     "folic acid",

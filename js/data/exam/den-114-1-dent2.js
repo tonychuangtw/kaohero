@@ -419,8 +419,8 @@ window.APP_EXAM_PAPERS['den-114-1-dent2'] = {
    "q": "下列何者是表面張力（surface tension）的單位？",
    "o": [
     "N/m",
-    "N/m2",
-    "N/m3",
+    "N/m²",
+    "N/m³",
     "MPa"
    ],
    "a": 0,
@@ -601,7 +601,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent2'] = {
    "q": "關於樹脂修飾玻璃離子黏合劑（RMGI）與生物活性複合樹脂（bioactive composites）Giomer 的敘述，下列何者錯誤？",
    "o": [
     "RMGI 可以釋出氟離子，並和牙齒中的 apatite 形成 fluorapatite",
-    "Giomer 可以釋出 SiO4-離子，促進牙齒再礦化",
+    "Giomer 可以釋出 SiO4⁻離子，促進牙齒再礦化",
     "RMGI 含 UDMA 樹脂基質成分提升機械性質",
     "Giomer 內含 fluoro-boro-alumino-silicate 玻璃填料"
    ],
@@ -703,7 +703,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent2'] = {
    "o": [
     "長期在口腔環境中亦可能發生水熱退化",
     "使表面特徵改變、晶粒碎裂並產生微裂縫",
-    "OH-是破壞原子鍵，進而引起內部相變的主要因子",
+    "OH⁻是破壞原子鍵，進而引起內部相變的主要因子",
     "相變導致四方晶相的含量增加，從而使機械強度下降"
    ],
    "a": 3,

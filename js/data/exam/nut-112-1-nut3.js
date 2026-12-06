@@ -414,7 +414,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut3'] = {
    "q": "下列何者對降低血膽固醇較具成效？",
    "o": [
     "Trans fatty acids",
-    "Coenzyme Q10",
+    "Coenzyme Q₁₀",
     "Stanols",
     "Antioxidants"
    ],
@@ -485,7 +485,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut3'] = {
    "o": [
     "若病人營養不良應給予 35～40 kcal/kg IBW",
     "蛋白質宜占熱量需要量的 15%",
-    "以 Isoniazid 治療者應補充 25 mg/d 的維生素 B6",
+    "以 Isoniazid 治療者應補充 25 mg/d 的維生素 B₆",
     "應補充高於 RDA 建議量的鋅"
    ],
    "a": 3,

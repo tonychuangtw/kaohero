@@ -428,7 +428,7 @@ window.APP_EXAM_PAPERS['nur-105-2-nur3'] = {
    "q": "有關心肌梗塞病人之實驗室檢查結果，下列何者錯誤？",
    "o": [
     "WBC 會上升",
-    "LDH1/LDH2＜1",
+    "LDH₁/LDH₂＜1",
     "Troponin I 上升可做為心肌壞死的標記",
     "CK-MB 值上升表示心肌受損"
    ],
@@ -746,7 +746,7 @@ window.APP_EXAM_PAPERS['nur-105-2-nur3'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "病人的動脈血氧分析結果：pH 7.52、PaO2 50 mmHg、PaCO2 28 mmHg、HCO3 24 mEq/L，下列何者為造成其結果最可能的原因？",
+   "q": "病人的動脈血氧分析結果：pH 7.52、PaO₂ 50 mmHg、PaCO₂ 28 mmHg、HCO₃⁻ 24 mEq/L，下列何者為造成其結果最可能的原因？",
    "o": [
     "慢性阻塞性肺疾病",
     "糖尿病酮酸中毒",

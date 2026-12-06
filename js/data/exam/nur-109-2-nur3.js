@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['nur-109-2-nur3'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為退化性關節炎的高危險群？①BMI 35 kg/m2 ②長期服用腎上腺皮質類固醇 ③重複性右膝受傷史 ④停經後婦女",
+   "q": "下列何者為退化性關節炎的高危險群？①BMI 35 kg/m² ②長期服用腎上腺皮質類固醇 ③重複性右膝受傷史 ④停經後婦女",
    "o": [
     "①②③",
     "①②④",
@@ -791,10 +791,10 @@ window.APP_EXAM_PAPERS['nur-109-2-nur3'] = {
    "type": "single",
    "q": "下列動脈血液氣體分析的報告，何者最能顯示慢性阻塞性肺疾病（COPD）病人的情況惡化？",
    "o": [
-    "pH 7.30，PaCO2 60 mmHg，PaO2 70 mmHg，HCO3- 30 mEq/L",
-    "pH 7.38，PaCO2 45 mmHg，PaO2 88 mmHg，HCO3- 24 mEq/L",
-    "pH 7.40，PaCO2 40 mmHg，PaO2 94 mmHg，HCO3- 22 mEq/L",
-    "pH 7.55，PaCO2 30 mmHg，PaO2 80 mmHg，HCO3- 26 mEq/L"
+    "pH 7.30，PaCO₂ 60 mmHg，PaO₂ 70 mmHg，HCO₃⁻ 30 mEq/L",
+    "pH 7.38，PaCO₂ 45 mmHg，PaO₂ 88 mmHg，HCO₃⁻ 24 mEq/L",
+    "pH 7.40，PaCO₂ 40 mmHg，PaO₂ 94 mmHg，HCO₃⁻ 22 mEq/L",
+    "pH 7.55，PaCO₂ 30 mmHg，PaO₂ 80 mmHg，HCO₃⁻ 26 mEq/L"
    ],
    "a": 0,
    "exp": "✅ (A) pH 7.30 下降、PaCO2 60 上升、HCO3- 30 代償上升，是 COPD 病人二氧化碳滯留惡化的失代償性呼吸性酸中毒。\n❌ (B) 各項數值僅輕微偏離，屬代償良好的穩定狀態。\n❌ (C) 完全正常。\n❌ (D) pH 7.55、PaCO2 30 是呼吸性鹼中毒，不是 COPD 惡化的典型表現。\n📚 出處：內外科護理學（動脈血液氣體分析）"

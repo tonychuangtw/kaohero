@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Diện tích Đài Loan là khoảng 36.000 km2, bằng:",
+   "q": "Diện tích Đài Loan là khoảng 36.000 km², bằng:",
    "o": [
     "1/10 diện tích của Việt Nam.",
     "1/8 diện tích của Việt Nam.",

@@ -33,11 +33,11 @@ window.APP_EXAM_PAPERS['loc-107-1-a017'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "微分方程式(2xy3-3y)dx-(3x-3x2y2+6y)dy = 0 其解為何？（選項中 k 為任意常數）",
+   "q": "微分方程式(2xy³-3y)dx-(3x-3x²y²+6y)dy = 0 其解為何？（選項中 k 為任意常數）",
    "o": [
-    "x2y3+3xy+3x2 = k",
-    "x2y3-3xy+3y2 = k",
-    "x2y3-3xy-3y2 = k",
+    "x²y³+3xy+3x² = k",
+    "x²y³-3xy+3y² = k",
+    "x²y³-3xy-3y² = k",
     "x2y3+3xy-3x2 = k⎡1 − 2 3 ⎤"
    ],
    "a": 2,
@@ -119,7 +119,7 @@ window.APP_EXAM_PAPERS['loc-107-1-a017'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列何組向量可以是 R3 的一個基底？",
+   "q": "下列何組向量可以是 R³ 的一個基底？",
    "o": [
     "{[1 2 3], [4 5 6], [7 8 9]}",
     "{[1 4 5], [2 7 3]}",
@@ -133,7 +133,7 @@ window.APP_EXAM_PAPERS['loc-107-1-a017'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "假設矩陣 A 為 3 × 3 的方陣，且其特徵值（eigenvalues） λ1 = 1 ， λ 2 = − 1 ， λ3 = −1 ，求 A50 =？選項中 I 為 3 × 3 單位方陣。",
+   "q": "假設矩陣 A 為 3 × 3 的方陣，且其特徵值（eigenvalues） λ₁ = 1， λ₂ = − 1， λ₃ = −1，求 A⁵⁰ =？選項中 I 為 3 × 3 單位方陣。",
    "o": [
     "A",
     "- A",
@@ -181,8 +181,8 @@ window.APP_EXAM_PAPERS['loc-107-1-a017'] = {
    "q": "下列何者是互為線性相依（linear dependent）？",
    "o": [
     "y1 = cos wx , ＿＿＿ y 2 = sin wx , ＿＿＿ y3 = e x",
-    "y1 = e x , y2 = e 2 x , y3 = xe x",
-    "y1 = e 3 x , y2 = e 6 x , y3 = e 9 x",
+    "y₁ = e^x , y₂ = e^(2x) , y₃ = xe^x",
+    "y₁ = e^(3x) , y₂ = e^(6x) , y₃ = e^(9x)",
     "y1 = x , ＿＿＿ y2 = 3x , ＿＿＿ y3 = x 2"
    ],
    "a": 3,
@@ -234,11 +234,11 @@ window.APP_EXAM_PAPERS['loc-107-1-a017'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "白努利方程式（Bernoulli equation） y′ + p ( x) y + q ( x) y a = 0 可以何方式轉換為線性方程式？",
+   "q": "白努利方程式（Bernoulli equation） y′ + p ( x) y + q ( x) ya = 0 可以何方式轉換為線性方程式？",
    "o": [
-    "以變數變換 w = y − a 轉換",
-    "以變數變換 u = y1−a 轉換",
-    "以變數變換 v = y a +1 轉換",
+    "以變數變換 w = y^(-a) 轉換",
+    "以變數變換 u = y1-a 轉換",
+    "以變數變換 v = ya+1 轉換",
     "要先知道一特解 S(X)後，以變數變換 z = S ( x ) + 轉換y⎧0, − π < x < 0⎫"
    ],
    "a": 1,

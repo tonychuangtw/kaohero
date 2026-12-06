@@ -474,7 +474,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent2'] = {
    "o": [
     "Pa⋅s",
     "Pa",
-    "m /s",
+    "m²/s",
     "J⋅s/kg"
    ],
    "a": 0,
@@ -655,7 +655,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent2'] = {
    "type": "single",
    "q": "關於牙科用鹵素光聚合機（quartz-tungsten-halogen light-curing unit）聚合複合樹脂的敘述，下列何者錯誤？",
    "o": [
-    "一般 2 mm 複合樹脂需要 40 J/cm 鹵素光照射才能聚合完全",
+    "一般 2 mm 複合樹脂需要 40 J/cm²鹵素光照射才能聚合完全",
     "光聚合複合樹脂經光催化完後，聚合反應仍會持續進行",
     "鹵素光聚合機的波長為 450～490 nm",
     "產生熱量較使用二極體雷射（light-emitting diodes）進行樹脂聚合時產生的熱量高"
@@ -905,7 +905,7 @@ window.APP_EXAM_PAPERS['den-115-2-dent2'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "下列何者經一般高壓蒸氣滅菌（溫度 121℃，壓力 15 lb/inch ，時間 15 min），最不會失去活性？",
+   "q": "下列何者經一般高壓蒸氣滅菌（溫度 121℃，壓力 15 lb/inch²，時間 15 min），最不會失去活性？",
    "o": [
     "細菌孢子（bacterial spore）",
     "具被膜病毒（enveloped virus）",

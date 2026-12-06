@@ -23,7 +23,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt1'] = {
    "o": [
     "lead I",
     "aVR",
-    "V1",
+    "V₁",
     "aVF"
    ],
    "a": 0,
@@ -340,7 +340,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt1'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "18歲糖尿病病患入急診室有不規則脈搏與用力深呼吸的症狀。其動脈血液氣體分析報告於室內空氣下，pH 7.05、 12mmHg、HCO3- 5 mEq/L、 鹼基超過量（base excess） -30 mEq/L、 108 mmHg。此病患的判讀為：",
+   "q": "18歲糖尿病病患入急診室有不規則脈搏與用力深呼吸的症狀。其動脈血液氣體分析報告於室內空氣下，pH 7.05、 12mmHg、HCO₃⁻ 5 mEq/L、 鹼基超過量（base excess） -30 mEq/L、 108 mmHg。此病患的判讀為：",
    "o": [
     "代謝性酸中毒",
     "代謝性鹼中毒",

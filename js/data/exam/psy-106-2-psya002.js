@@ -71,7 +71,7 @@ window.APP_EXAM_PAPERS['psy-106-2-psya002'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "ICD-10 系統以 BMI（body mass index, kg/m ）界定心因性厭食症（anorexia nervosa）患者體重低於正常水準，數值必須等於或低於多少？",
+   "q": "ICD-10 系統以 BMI（body mass index, kg/m²）界定心因性厭食症（anorexia nervosa）患者體重低於正常水準，數值必須等於或低於多少？",
    "o": [
     "18.5",
     "18.0",

@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt3'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列何種血液檢體之抗凝劑，其機制與 Ca 形成複合物或螯合最不相關？",
+   "q": "下列何種血液檢體之抗凝劑，其機制與 Ca²⁺形成複合物或螯合最不相關？",
    "o": [
     "EDTA",
     "肝素（heparin）",
@@ -150,7 +150,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt3'] = {
     "C-reactive protein（CRP）",
     "補體 C3",
     "運鐵蛋白（transferrin）",
-    "低密度脂蛋白（LDL）+"
+    "低密度脂蛋白（LDL）"
    ],
    "void": true,
    "a": 0
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt3'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "有關銨離子（NH4 ）代謝的敘述，下列何者最不適當？",
+   "q": "有關銨離子（NH4⁺）代謝的敘述，下列何者最不適當？",
    "o": [
     "腦中過量的銨離子轉換成 glutamate 或 glutamine 來移除",
     "肌肉中過量的銨離子透過 glucose-alanine cycle 轉換送到肝臟",
@@ -583,8 +583,8 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt3'] = {
    "o": [
     "phosphate ester",
     "ATP",
-    "hydroxyapatite-",
-    "H2PO4"
+    "hydroxyapatite",
+    "H2PO4⁻"
    ],
    "void": true,
    "a": 0
@@ -635,12 +635,12 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt3'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "可用於血漿酸鹼失衡鑑別診斷的陰離子隙（anion gap），其計算公式為下列何者？+ + -",
+   "q": "可用於血漿酸鹼失衡鑑別診斷的陰離子隙（anion gap），其計算公式為下列何者？",
    "o": [
-    "[Na ]＋[K ]－[Cl ]+ 2+ -",
-    "[K ]＋[Ca ]－[Cl ]+ 3- -",
-    "[K ]－[PO4 ]－[HCO3 ]+ - -",
-    "[Na ]－[Cl ]－[HCO3 ]"
+    "[Na⁺]＋[K⁺]－[Cl⁻]",
+    "[K⁺]＋[Ca²⁺]－[Cl⁻]",
+    "[K⁺]－[PO4³⁻]－[HCO3⁻]",
+    "[Na⁺]－[Cl⁻]－[HCO3⁻]"
    ],
    "a": 3,
    "exp": "✅ (D) 陰離子隙＝[Na⁺]－[Cl⁻]－[HCO₃⁻]，代表血中測不到的陰離子（如白蛋白、磷酸、硫酸、有機酸）。正常約8～16 mmol/L，用於代謝性酸中毒之病因鑑別：上升型（乳酸、酮酸、尿毒症）與正常型（腹瀉、腎小管酸中毒）。\n❌ (A) 公式中加K⁺且未減HCO₃⁻錯誤，無法反映陰離子差距。\n❌ (B) 加Ca²⁺、未減HCO₃⁻，非陰離子隙定義。\n❌ (C) 以K⁺為主並減PO₄³⁻、HCO₃⁻，非標準公式，臨床不採用。\n📚 出處：臨床化學／電解質與酸鹼（Tietz Fundamentals of Clinical Chemistry，Anion gap計算）"
@@ -747,12 +747,12 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt3'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "遵循 Michaelis-Menten 動力學，當[S]＝2×10 μmol/L，v＝20 μmol/min，Vmax＝60 μmol/min，這個酵素的 Km 是多少μmol/L？-5",
+   "q": "遵循 Michaelis-Menten 動力學，當[S]＝2×10⁻⁵ μmol/L，v＝20 μmol/min，Vmax＝60 μmol/min，這個酵素的 Km 是多少μmol/L？",
    "o": [
-    "1×10-5",
-    "2×10-5",
-    "4×10-5",
-    "8×10"
+    "1×10⁻⁵",
+    "2×10⁻⁵",
+    "4×10⁻⁵",
+    "8×10⁻⁵"
    ],
    "a": 2,
    "exp": "✅ (C) 依Michaelis-Menten方程式 v＝Vmax×[S]/(Km＋[S])，代入 20＝60×2×10⁻⁵/(Km＋2×10⁻⁵)，得 Km＋2×10⁻⁵＝6×10⁻⁵，故 Km＝4×10⁻⁵ μmol/L。\n❌ (A) 1×10⁻⁵ 代入後速率不符，計算錯誤。\n❌ (B) 2×10⁻⁵ 會使v＝Vmax/2＝30 μmol/min，與題給20不符。\n❌ (D) 8×10⁻⁵ 代入後v將低於20 μmol/min，不符。\n📚 出處：生物化學／酵素動力學（Tietz Fundamentals of Clinical Chemistry，Michaelis-Menten equation）"

@@ -216,10 +216,10 @@ window.APP_EXAM_PAPERS['loc-111-1-b026'] = {
    "type": "single",
    "q": "請選出用於進行下列轉化反應的最佳試劑（可以多次使用）：",
    "o": [
-    "CrO3, H2SO4, H2O",
-    "1. NaBH4, ethanol; 2. H3O+",
-    "1. LiHAl4, ether; 2. H3O+",
-    "1. PCC, CH2Cl2; 2. H3O+"
+    "CrO₃, H₂SO₄, H₂O",
+    "1. NaBH₄, ethanol; 2. H₃O⁺",
+    "1. LiHAl₄, ether; 2. H₃O⁺",
+    "1. PCC, CH₂Cl₂; 2. H₃O⁺"
    ],
    "a": 3,
    "fig": "img/q/111190_448_2730_14.webp"
@@ -230,10 +230,10 @@ window.APP_EXAM_PAPERS['loc-111-1-b026'] = {
    "type": "single",
    "q": "請選出用以進行下列合成反應的最佳試劑：",
    "o": [
-    "1. KMnO4; 2. LiAlH4",
-    "1. Mg, ether; 2. CO2; 3. LiAlH4",
-    "1. NaOH, H2O; 2. LiAlH4",
-    "1. SOCl2, benzene; 2. LiAlH4"
+    "1. KMnO₄; 2. LiAlH₄",
+    "1. Mg, ether; 2. CO₂; 3. LiAlH₄",
+    "1. NaOH, H₂O; 2. LiAlH₄",
+    "1. SOCl₂, benzene; 2. LiAlH₄"
    ],
    "a": 2,
    "fig": "img/q/111190_448_2730_15.webp"
@@ -242,7 +242,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b026'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "當甲苯（toluene）與溴（Br2）照光反應，下列那一個是主產物？",
+   "q": "當甲苯（toluene）與溴（Br₂）照光反應，下列那一個是主產物？",
    "o": [
     "（溴甲基）苯（bromomethyl）benzene",
     "鄰溴甲苯 2-bromotoluene",
@@ -318,7 +318,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b026'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "不考慮立體異構物，雙酮 CH3COCH2COC6H5 有幾個不同的烯醇（enol）結構？",
+   "q": "不考慮立體異構物，雙酮 CH₃COCH₂COC₆H₅ 有幾個不同的烯醇（enol）結構？",
    "o": [
     "1",
     "2",

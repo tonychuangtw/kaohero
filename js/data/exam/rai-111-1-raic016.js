@@ -416,7 +416,7 @@ window.APP_EXAM_PAPERS['rai-111-1-raic016'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "圖示的電晶體放大電路，求輸出 vo 不失真之最大振幅約為多少？8V2 kΩC2voC1vi β = 75IB = 40 μA",
+   "q": "圖示的電晶體放大電路，求輸出 vo 不失真之最大振幅約為多少？8V2 kΩC₂ vo C₁ vi β = 75IB = 40 μA",
    "o": [
     "1V",
     "2V",

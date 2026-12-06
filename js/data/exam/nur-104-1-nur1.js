@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['nur-104-1-nur1'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "如果細胞膜之鈉鉀幫浦（Na+-K+ pump）停止運作，下列何種運送（transport）方式會最顯著的降低運送速率？",
+   "q": "如果細胞膜之鈉鉀幫浦（Na⁺-K⁺ pump）停止運作，下列何種運送（transport）方式會最顯著的降低運送速率？",
    "o": [
     "簡單擴散（simple diffusion）",
     "促進性擴散（facilitated diffusion）",
@@ -540,9 +540,9 @@ window.APP_EXAM_PAPERS['nur-104-1-nur1'] = {
    "q": "長期酗酒最易導致何種維生素的缺乏？",
    "o": [
     "維生素 A（retinol）",
-    "維生素 B1（thiamine）",
+    "維生素 B₁（thiamine）",
     "維生素 C（ascorbic acid）",
-    "維生素 B2（riboflavin）"
+    "維生素 B₂（riboflavin）"
    ],
    "a": 1,
    "exp": "✅ (B) 長期酗酒者因攝取不足與吸收障礙，最易缺乏維生素 B1，導致韋尼克腦病變與柯沙可夫症候群。\n❌ (A) 維生素 A 缺乏造成夜盲與乾眼症，非酗酒的典型。\n❌ (C) 維生素 C 缺乏造成壞血病。\n❌ (D) 維生素 B2 缺乏造成口角炎，但與酗酒的關聯不及 B1 顯著。\n📚 出處：新編病理學．營養性疾病／酒精與維生素缺乏"
@@ -847,10 +847,10 @@ window.APP_EXAM_PAPERS['nur-104-1-nur1'] = {
    "type": "single",
    "q": "下列何種制酸劑容易產生腹瀉副作用？",
    "o": [
-    "Al(OH)3",
-    "Mg(OH)2",
-    "CaCl2",
-    "NaHCO3"
+    "Al(OH)₃",
+    "Mg(OH)₂",
+    "CaCl₂",
+    "NaHCO₃"
    ],
    "a": 1,
    "exp": "✅ (B) 含鎂制酸劑在腸道形成高滲透壓而具瀉下作用，最常造成腹瀉。\n❌ (A) 含鋁制酸劑的典型副作用是便秘。\n❌ (C) 含鈣製劑同樣易造成便秘。\n❌ (D) 碳酸氫鈉的主要問題是鈉負荷與代謝性鹼中毒。\n📚 出處：新編藥理學．消化系統藥物／制酸劑"

@@ -523,12 +523,12 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "根據化學滲透式偶聯模型（chemiosmotic coupling model），電子傳遞時所產生質子梯度的 H+，會利用下列那一個分子回到粒線體基質？",
+   "q": "根據化學滲透式偶聯模型（chemiosmotic coupling model），電子傳遞時所產生質子梯度的 H⁺，會利用下列那一個分子回到粒線體基質？",
    "o": [
     "complex II",
     "coenzyme Q",
     "complex IV",
-    "FoF1 complex"
+    "FoF₁ complex"
    ],
    "a": 3,
    "exp": "✅ (D) 依化學滲透偶聯模型，電子傳遞時將質子由基質泵至膜間隙形成質子梯度，H+ 經由 ATP 合成酶之 FoF1 complex 的 F0 通道回流至基質，驅動 F1 部分合成 ATP。\n❌ (A) complex II 為琥珀酸脫氫酶，參與電子傳遞但不運送質子。\n❌ (B) coenzyme Q 為電子載體，負責在複合體間傳遞電子，不運輸質子回基質。\n❌ (C) complex IV 為細胞色素 c 氧化酶，將電子傳給氧，會泵出質子而非使質子回流。\n📚 出處：Lehninger《Principles of Biochemistry》Oxidative Phosphorylation 章節；Guyton & Hall 能量代謝章節。"

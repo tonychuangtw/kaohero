@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "一位 12 歲男童因為發燒 7 天住院，血色素 11.2 g/dL，白血球 14,200/mm3，血小板 360,500/mm3，周 邊血液白血球有 37%均形似如圖所示的白血球。下列那一種感染最容易出現這種現象？",
+   "q": "一位 12 歲男童因為發燒 7 天住院，血色素 11.2 g/dL，白血球 14,200/mm³，血小板 360,500/mm³，周 邊血液白血球有 37%均形似如圖所示的白血球。下列那一種感染最容易出現這種現象？",
    "o": [
     "enterovirus",
     "Epstein-Barr virus",
@@ -335,8 +335,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "type": "single",
    "q": "一位 15 歲女孩來到門診，主訴發燒 3 週、體重減輕、全身倦怠，身體診查發現雙側臉頰紅斑。在懷 疑 systemic lupus erythematosus 情形下，下列何種檢查結果符合美國風濕病學院（ACR）公布的十一 項診斷準則之一？",
    "o": [
-    "淋巴球 2200/mm3",
-    "24 小時肌酐廓清率（creatinine clearance rate）45 ml/min/1.73 m2",
+    "淋巴球 2200/mm³",
+    "24 小時肌酐廓清率（creatinine clearance rate）45 ml/min/1.73 m²",
     "positive anticardiolipin IgG and IgM",
     "補體 C3：60 mg/dL, C4：9.87 mg/dL"
    ],
@@ -375,7 +375,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "一位 7 歲大的男孩因近一個月來臉色蒼白、腹脹、活動力較差到門診求診，血液常規檢查結果如 下：WBC：20,000/mm3、segment 2%、lymphocyte 25%、blast cell 72%、RBC：2.30 × 106/mm3、 Hb：6.0 g/dL、血小板：10,000/mm3。身體診查發現肝臟及脾臟有腫大現象，骨髓 blast cell 檢查顯示 early pre-B cell 及 CD10 陽性(+)，CD33 及 CD13 陰性(-)，脊髓液及染色體檢查無特殊異常。依照目 前的治療結果，預期此男孩 5 年存活率約為：",
+   "q": "一位 7 歲大的男孩因近一個月來臉色蒼白、腹脹、活動力較差到門診求診，血液常規檢查結果如 下：WBC：20,000/mm³、segment 2%、lymphocyte 25%、blast cell 72%、RBC：2.30 × 10⁶/mm³、 Hb：6.0 g/dL、血小板：10,000/mm³。身體診查發現肝臟及脾臟有腫大現象，骨髓 blast cell 檢查顯示 early pre-B cell 及 CD10 陽性(+)，CD33 及 CD13 陰性(-)，脊髓液及染色體檢查無特殊異常。依照目 前的治療結果，預期此男孩 5 年存活率約為：",
    "o": [
     "小於 30%",
     "40%~50%",
@@ -690,7 +690,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "腦內動脈二氧化碳（CO2）濃度上升時，腦內血管及血流變化為何？",
+   "q": "腦內動脈二氧化碳（CO₂）濃度上升時，腦內血管及血流變化為何？",
    "o": [
     "微動脈（arterioles）擴張，血流量不變",
     "微動脈（arterioles）擴張，血流量上升",

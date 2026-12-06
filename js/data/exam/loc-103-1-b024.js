@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['loc-103-1-b024'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "假如 (1100)X=(252)10，則基底 X 為：",
+   "q": "假如 (1100)X=(252)₁₀，則基底 X 為：",
    "o": [
     "2",
     "5",
@@ -432,7 +432,7 @@ window.APP_EXAM_PAPERS['loc-103-1-b024'] = {
    "type": "single",
    "q": "下列何者時間複雜度最高？",
    "o": [
-    "O(n2)",
+    "O(n²)",
     "O(log n)",
     "O(log nn)",
     "O(n)"

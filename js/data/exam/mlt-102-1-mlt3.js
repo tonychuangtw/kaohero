@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt3'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "精胺酸（arginine）的解離常數分別為pK1 = 2.17、pK2 = 9.04 和pK3 = 12.48，其等電點pI值為多少？",
+   "q": "精胺酸（arginine）的解離常數分別為pK₁ = 2.17、pK₂ = 9.04 和pK₃ = 12.48，其等電點pI值為多少？",
    "o": [
     "5.61",
     "7.33",
@@ -257,12 +257,12 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt3'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "Vitamin D3經肝臟代謝後形成下列何者？",
+   "q": "Vitamin D₃經肝臟代謝後形成下列何者？",
    "o": [
-    "1-hydroxyvitamin D3",
-    "7-hydroxyvitamin D3",
-    "25-hydroxyvitamin D3",
-    "1,25-dihydroxyvitamin D3"
+    "1-hydroxyvitamin D₃",
+    "7-hydroxyvitamin D₃",
+    "25-hydroxyvitamin D₃",
+    "1,25-dihydroxyvitamin D₃"
    ],
    "a": 2,
    "exp": "✅ (C) Vitamin D3 經肝臟 25-hydroxylase 作用形成 25-hydroxyvitamin D3，再至腎臟經 1α-hydroxylase 形成活性態 1,25-dihydroxyvitamin D3。\n❌ (A) 1-hydroxyvitamin D3 並非肝臟代謝的主要產物。\n❌ (B) 7-hydroxyvitamin D3 為皮膚中 7-dehydrocholesterol 受紫外光照射前的中間物，非肝臟代謝產物。\n❌ (D) 1,25-dihydroxyvitamin D3 為腎臟生成的活性形式，非肝臟產物。\n📚 出處：生物化學「維生素 D 代謝與活化」章節"
@@ -288,7 +288,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt3'] = {
    "q": "下列何種維生素（vitamin）能轉換單碳（one-carbon unit）？",
    "o": [
     "維生素B1 B",
-    "維生素B2B",
+    "維生素B₂B",
     "維生素B6 B",
     "維生素B12 B"
    ],
@@ -357,10 +357,10 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt3'] = {
    "type": "single",
    "q": "根據 SI 單位系統，fg 是代表多少克（g）？",
    "o": [
-    "10-12 g",
-    "10-15 g",
-    "10-18 g",
-    "10-21 g"
+    "10⁻¹² g",
+    "10⁻¹⁵ g",
+    "10⁻¹⁸ g",
+    "10⁻²¹ g"
    ],
    "a": 1,
    "exp": "✅ (B) SI 字首 f 代表 femto，即 10^-15；因此 1 fg = 10^-15 g。\n❌ (A) 10^-12 為 pico（p），即 pg。\n❌ (C) 10^-18 為 atto（a），即 ag。\n❌ (D) 10^-21 為 zepto（z），即 zg。\n📚 出處：臨床檢驗單位換算；SI 字首定義（n、μ、m、p、f、a）"
@@ -584,7 +584,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt3'] = {
     "erythropoietin",
     "prostaglandins",
     "thromboxanes",
-    "25-hydroxyvitamin D3"
+    "25-hydroxyvitamin D₃"
    ],
    "a": 3,
    "exp": "✅ (D) 25-hydroxyvitamin D3 是維生素 D 在肝臟經 25-羥化酶作用生成的代謝物，腎臟只負責後續 1α-羥化生成活性型 1,25-(OH)2-D3，故不是腎臟製造。\n❌ (A) erythropoietin（紅血球生成素）由腎臟皮質間質細胞製造，刺激骨髓造血。\n❌ (B) prostaglandins（前列腺素）腎臟可合成，參與腎血流與水鈉調節。\n❌ (C) thromboxanes（血栓素）腎臟亦可產生，參與血管張力與血小板功能調控。\n📚 出處：臨床生化學「腎臟功能與維生素 D 代謝」章節；Tietz Textbook of Clinical Chemistry 腎功能篇"
@@ -597,7 +597,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt3'] = {
    "o": [
     "C 反應蛋白－急性感染時快速上升",
     "藍胞漿素－威爾森氏症中會上升",
-    "β2微球蛋白－腎小管功能不全時會上升",
+    "β₂微球蛋白－腎小管功能不全時會上升",
     "攜鐵蛋白－缺鐵時會上升"
    ],
    "a": 1,
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt3'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "有關α2-巨球蛋白（α2-macroglobulin）的敘述，下列何者錯誤？",
+   "q": "有關α₂-巨球蛋白（α₂-macroglobulin）的敘述，下列何者錯誤？",
    "o": [
     "是血漿中主要的蛋白酶抑制劑（proteinase inhibitor）",
     "分子量很大，不容易滲入組織中",
@@ -777,7 +777,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt3'] = {
    "type": "single",
    "q": "下列有關酵素的敘述，何者正確？",
    "o": [
-    "測amylase活性需要加入Mg2+",
+    "測amylase活性需要加入Mg²⁺",
     "AST 是比 ALT 更具有肝特異性的酵素",
     "分辨同功酶可以利用電泳法、免疫化學法或是對熱穩定度",
     "creatine kinase 是 tetramer"
@@ -960,7 +960,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt3'] = {
    "q": "下列有關血清乳酸脫氫酶的敘述，何者錯誤？",
    "o": [
     "心肌梗塞後 48 小時升高，在 3～4 天後恢復正常",
-    "心肌梗塞時LD2 ／ LD1＞1",
+    "心肌梗塞時LD₂ ／ LD₁＞1",
     "心肌梗塞時，LD 出現上升的時間比 CK 和 AST 晚",
     "溶血檢體會造成 LD 偽陽性上升"
    ],

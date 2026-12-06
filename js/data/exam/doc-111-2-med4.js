@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med4'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "8 歲女孩，因突發高燒、頭痛、嘔吐及腹瀉而至急診求治，在急診因血壓下降而被轉到加護病房。其 腦脊髓液檢查正常，血液 WBC 21,000/mm3（band: 3%, segment: 70%），CRP 12.7 mg/dL。身體診察發 現左手臂有一大塊紅腫的區域，位於先前被蚊子叮咬而抓破皮的周圍，胸部、腹部有會癢的紅疹。 此時最適當給與的抗生素為下列何者？",
+   "q": "8 歲女孩，因突發高燒、頭痛、嘔吐及腹瀉而至急診求治，在急診因血壓下降而被轉到加護病房。其 腦脊髓液檢查正常，血液 WBC 21,000/mm³（band: 3%, segment: 70%），CRP 12.7 mg/dL。身體診察發 現左手臂有一大塊紅腫的區域，位於先前被蚊子叮咬而抓破皮的周圍，胸部、腹部有會癢的紅疹。 此時最適當給與的抗生素為下列何者？",
    "o": [
     "Ampicillin",
     "Oxacillin",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med4'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "8 歲女童一個月前皮膚出現化膿性感染，這兩天尿液變少、雙側眼皮水腫。血壓 115/80 mmHg、心跳每分鐘 85 次、呼吸每分鐘 22 次。血中白血球數為 12,000/mm3、血色素 9.6 g/dL、血小板 280,000/mm3 。尿液檢查顯示 OB 3+、RBC 35～50/HPF、WBC 5～10/HPF、尿蛋白 100 mg/dL。下列何者為最可能的診斷？",
+   "q": "8 歲女童一個月前皮膚出現化膿性感染，這兩天尿液變少、雙側眼皮水腫。血壓 115/80 mmHg、心跳每分鐘 85 次、呼吸每分鐘 22 次。血中白血球數為 12,000/mm³、血色素 9.6 g/dL、血小板 280,000/mm³。尿液檢查顯示 OB 3+、RBC 35～50/HPF、WBC 5～10/HPF、尿蛋白 100 mg/dL。下列何者為最可能的診斷？",
    "o": [
     "急性腎盂腎炎（Acute pyelonephritis）",
     "急性鏈球菌感染後腎絲球腎炎（Acute poststreptococcal glomerulonephritis）",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med4'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "10 歲男童有癲癇病史，長期使用抗癲癇藥物控制。出現全身性強直陣攣發作送到急診，抽血檢驗發現，[Na+] ＝140 mEq/L， [K+]＝4.0 mEq/L， [Cl-]＝98 mEq/L，動脈血液氣體分析為 pH＝7.14，PaCO2＝46 mmHg，[HCO3-] ＝17 mEq/L。有關此病人的敘述，下列何者錯誤？",
+   "q": "10 歲男童有癲癇病史，長期使用抗癲癇藥物控制。出現全身性強直陣攣發作送到急診，抽血檢驗發現，[Na⁺] ＝140 mEq/L， [K⁺]＝4.0 mEq/L， [Cl⁻]＝98 mEq/L，動脈血液氣體分析為 pH＝7.14，PaCO2＝46 mmHg，[HCO3⁻] ＝17 mEq/L。有關此病人的敘述，下列何者錯誤？",
    "o": [
     "代謝性酸中毒（Metabolic acidosis）合併呼吸性酸中毒（respiratory acidosis）",
     "低陰離子間隙（Low anion gap）",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med4'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "13 歲男孩，自述 4 週前有輕微腹瀉，最近 2 週內有進行性的四肢無力和感覺異常，神經學診查發現四肢深部 肌腱反射（Deep tendon reflexes）減弱，腦部和脊椎磁振造影掃描無特殊異常，腦脊髓液檢查報告如下： WBC：0 cell/mm3，RBC：0 cell/mm3，glucose：80 mg/dL，protein：105 mg/dL。此病人最可能的診斷為何？",
+   "q": "13 歲男孩，自述 4 週前有輕微腹瀉，最近 2 週內有進行性的四肢無力和感覺異常，神經學診查發現四肢深部 肌腱反射（Deep tendon reflexes）減弱，腦部和脊椎磁振造影掃描無特殊異常，腦脊髓液檢查報告如下： WBC：0 cell/mm³，RBC：0 cell/mm³，glucose：80 mg/dL，protein：105 mg/dL。此病人最可能的診斷為何？",
    "o": [
     "Poliomyelitis",
     "Acute inflammatory demyelinating polyradiculoneuropathy",

@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "一般體內生理情況下，鈉鈣交換子（Na+/Ca2+-exchanger）的輸送方式最常見屬於下列何種方式？",
+   "q": "一般體內生理情況下，鈉鈣交換子（Na⁺/Ca²⁺-exchanger）的輸送方式最常見屬於下列何種方式？",
    "o": [
     "簡單擴散",
     "協助擴散",
@@ -1153,7 +1153,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "n": 82,
    "pt": 1,
    "type": "single",
-   "q": "若欲使用 Ni2+親和層析法來純化某特定蛋白，則應以重組 DNA 技術（recombinant DNA technology）在此蛋 白加入下列何種親和性標籤（affinity tag）？",
+   "q": "若欲使用 Ni²⁺親和層析法來純化某特定蛋白，則應以重組 DNA 技術（recombinant DNA technology）在此蛋 白加入下列何種親和性標籤（affinity tag）？",
    "o": [
     "β-半乳糖苷酶（β-Galactosidase）",
     "穀胱甘肽-S-轉移酶（Glutathione-S-transferase, GST）",
@@ -1349,7 +1349,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "n": 96,
    "pt": 1,
    "type": "single",
-   "q": "肝臟以外組織中的胺基酸經代謝分解後產生 NH4+（ammonia），其會藉由形成何種物質進入肝臟粒線體，隨後 再經肝臟代謝轉化成尿素（urea）？",
+   "q": "肝臟以外組織中的胺基酸經代謝分解後產生 NH4⁺（ammonia），其會藉由形成何種物質進入肝臟粒線體，隨後 再經肝臟代謝轉化成尿素（urea）？",
    "o": [
     "葡萄糖 6-磷酸（glucose 6-phosphate）",
     "腺苷三磷酸（ATP）",

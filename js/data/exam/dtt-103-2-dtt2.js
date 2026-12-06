@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['dtt-103-2-dtt2'] = {
    "o": [
     "氧化鎂（MgO）",
     "白榴石（leucite）",
-    "氧化鋁（Al2O3）",
+    "氧化鋁（Al₂O₃）",
     "雲母"
    ],
    "a": 0,

@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "一位 36 歲男性因腹痛入院，他從半年前開始就斷斷續續有下腹痛、腹瀉、噁心、嘔吐、發燒及體 重減輕的現象。身體診查顯示：體溫：37.1°C，心跳：90/分，血壓：124/82 mmHg。抽血檢查： WBC：11,000/mm3（normal：4,000～10,000/mm3）；hemoglobin：10.8 g/dL（normal：14～16 g/dL）； C-reactive protein：3.24 mg/dL（normal：<0.5），大腸鏡檢查發現迴腸（ileum）有狹窄及硬化現象。 下列何者是最可能的診斷？",
+   "q": "一位 36 歲男性因腹痛入院，他從半年前開始就斷斷續續有下腹痛、腹瀉、噁心、嘔吐、發燒及體 重減輕的現象。身體診查顯示：體溫：37.1°C，心跳：90/分，血壓：124/82 mmHg。抽血檢查： WBC：11,000/mm³（normal：4,000～10,000/mm³）；hemoglobin：10.8 g/dL（normal：14～16 g/dL）； C-reactive protein：3.24 mg/dL（normal：<0.5），大腸鏡檢查發現迴腸（ileum）有狹窄及硬化現象。 下列何者是最可能的診斷？",
    "o": [
     "克隆氏症（Crohn’s disease）",
     "大腸癌",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "一位 75 歲男性 COPD 病人，意識清楚，因咳嗽加劇，黃痰增多，發燒且有呼吸困難和喘鳴聲掛 急診，急診檢查顯示 WBC：15,000/μL，neutrophil/lymphocyte：90/8%；動脈血（room air）檢查 PaO2 = 50 mmHg，PaCO2 = 60 mmHg，HCO3- = 30 mEq/L，pH = 7.22；vital signs：BP 160/100 mmHg， heart rate 120/min（regular），respiratory rate 30/min，體溫：38°C；下列處置何者最適宜？",
+   "q": "一位 75 歲男性 COPD 病人，意識清楚，因咳嗽加劇，黃痰增多，發燒且有呼吸困難和喘鳴聲掛 急診，急診檢查顯示 WBC：15,000/μL，neutrophil/lymphocyte：90/8%；動脈血（room air）檢查 PaO₂ = 50 mmHg，PaCO₂ = 60 mmHg，HCO₃⁻ = 30 mEq/L，pH = 7.22；vital signs：BP 160/100 mmHg， heart rate 120/min（regular），respiratory rate 30/min，體溫：38°C；下列處置何者最適宜？",
    "o": [
     "給予吸入性擴張劑（bronchodilators）、抗生素和口服類固醇",
     "給予吸入性擴張劑（bronchodilators）、抗生素、口服類固醇和氧氣",
@@ -175,8 +175,8 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
    "type": "single",
    "q": "有關 T 淋巴球（T lymphocytes）的敘述，下列何者正確？",
    "o": [
-    "活化的 CD8+T 淋巴球（CD8+T lymphocytes）可分化成可分泌細胞激素的 TH1 或 TH2 細胞（cytokine- producing TH1 or TH2 cells）",
-    "宿主對抗結核菌感染，CD4+T 淋巴球（CD4+T lymphocytes）的活化和增生是最重要的",
+    "活化的 CD8⁺T 淋巴球（CD8⁺T lymphocytes）可分化成可分泌細胞激素的 TH1 或 TH2 細胞（cytokine- producing TH1 or TH2 cells）",
+    "宿主對抗結核菌感染，CD4⁺T 淋巴球（CD4⁺T lymphocytes）的活化和增生是最重要的",
     "TH1 細胞（TH1 cells）主要製造的細胞激素為干擾素（IFN-γ）以及介白質 4 和 5（interleukin-4 and interleukin-5）",
     "TH2 細胞（TH2 cells）主要製造介白質 2、10 和 13（interleukin-2, interleukin-10 and interleukin-13）"
    ],
@@ -187,9 +187,9 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "48 歲女性因倦怠、膚色變黑來診。病人主訴食慾不振，3 個月來已減輕 4 公斤。病人年輕時曾患甲狀腺 機能亢進症，接受 131I 治療，現已甲狀腺機能低下，規則服用甲狀腺素。抽血檢查：Na+ 125 mmol/L， K+ 5.0 mmol/L，Ca2+ 2.7 mmol/L，Hb 10.5 g/dL，WBC 8000/mm3。請問下一步最有診斷價值的檢查 是：",
+   "q": "48 歲女性因倦怠、膚色變黑來診。病人主訴食慾不振，3 個月來已減輕 4 公斤。病人年輕時曾患甲狀腺 機能亢進症，接受 ¹³¹I 治療，現已甲狀腺機能低下，規則服用甲狀腺素。抽血檢查：Na⁺ 125 mmol/L， K⁺ 5.0 mmol/L，Ca²⁺ 2.7 mmol/L，Hb 10.5 g/dL，WBC 8000/mm³。請問下一步最有診斷價值的檢查 是：",
    "o": [
-    "free T4，hsTSH",
+    "free T₄，hsTSH",
     "anti-dsDNA，ANA",
     "ACTH，cortisol",
     "PET（正子掃描）"
@@ -301,7 +301,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
    "type": "single",
    "q": "有關心臟血管系統的身體診查（physical examination），下列敘述何者錯誤？",
    "o": [
-    "正常右內頸動脈的壓力應小於 12 cm H2O",
+    "正常右內頸動脈的壓力應小於 12 cm H₂O",
     "第三心音可在正常兒童或年輕人聽到",
     "第三心音與心室的血容量增加有關（volume overload）",
     "第四心音與心室的順應性（compliance）下降有關"
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "78 歲的王先生，最近三年來逐漸出現胸口悶痛，偶有昏厥的情況，今年甚至會有氣促、稍微活動 即有呼吸困難的現象。身體診查發現王先生之脈搏呈現持續的緩慢、細小之細遲脈，而心音聽診上 可發現於心尖處聽到 S3、S4 心音，於右側第二肋間可聽到低頻、粗糙、grade III/VI 之收縮中期心雜 音，亦可於左胸骨下緣至心尖處聽到較弱（grade II/VI）之收縮期雜音。請問王先生最可能罹患何種 疾病？",
+   "q": "78 歲的王先生，最近三年來逐漸出現胸口悶痛，偶有昏厥的情況，今年甚至會有氣促、稍微活動 即有呼吸困難的現象。身體診查發現王先生之脈搏呈現持續的緩慢、細小之細遲脈，而心音聽診上 可發現於心尖處聽到 S₃、S₄ 心音，於右側第二肋間可聽到低頻、粗糙、grade III/VI 之收縮中期心雜 音，亦可於左胸骨下緣至心尖處聽到較弱（grade II/VI）之收縮期雜音。請問王先生最可能罹患何種 疾病？",
    "o": [
     "心室中隔缺損合併心衰竭",
     "阻塞性肥厚心肌症合併心衰竭",
@@ -384,7 +384,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "一位 40 歲女性，因雙側下肢水腫，氣促，呼吸困難來門診就診，身體診查發現雙側肺囉音，心音聽 診有 S3 gallop，心臟超音波顯示左心室射出分率為 23%，中度二尖瓣及三尖瓣逆流，下列敘述何者 錯誤？",
+   "q": "一位 40 歲女性，因雙側下肢水腫，氣促，呼吸困難來門診就診，身體診查發現雙側肺囉音，心音聽 診有 S₃ gallop，心臟超音波顯示左心室射出分率為 23%，中度二尖瓣及三尖瓣逆流，下列敘述何者 錯誤？",
    "o": [
     "B-type natriuretic peptide（BNP）或者 N-terminal pro-BNP 可做為評估疾病嚴重度的指標",
     "飲食的衛教方面應該限鹽，一天小於 2 至 3 克",
@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "一位 29 歲男性因急性上腹痛至急診室就診，身體診查顯示病人有上腹壓痛並有輕微反彈痛（rebound tenderness），無黃疸，體溫 37.0°C。血液檢查顯示：WBC：9800/mm3，Hb：16.2 g/dL，ALT（GPT）： 58 U/L（正常值＜40 U/L），AST（GOT）：139 U/L（正常值＜45 U/L），鹼性磷酸酶（alkaline phosphatase）：108 U/L（正常值＜100 U/L），γ-glutamyltransferase（GGT）：380 U/L（正常值 ＜60 U/L），amylase：785 U/L（正常值＜190 U/L），lipase：859 U/L（正常值＜190 U/L）。請問 下列處置何者最不適宜？",
+   "q": "一位 29 歲男性因急性上腹痛至急診室就診，身體診查顯示病人有上腹壓痛並有輕微反彈痛（rebound tenderness），無黃疸，體溫 37.0°C。血液檢查顯示：WBC：9800/mm³，Hb：16.2 g/dL，ALT（GPT）： 58 U/L（正常值＜40 U/L），AST（GOT）：139 U/L（正常值＜45 U/L），鹼性磷酸酶（alkaline phosphatase）：108 U/L（正常值＜100 U/L），γ-glutamyltransferase（GGT）：380 U/L（正常值 ＜60 U/L），amylase：785 U/L（正常值＜190 U/L），lipase：859 U/L（正常值＜190 U/L）。請問 下列處置何者最不適宜？",
    "o": [
     "宜立即給予抗生素治療",
     "宜安排腹部超音波檢查",
@@ -503,7 +503,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
     "高血壓",
     "低血壓",
     "抽筋",
-    "嘔吐 -"
+    "嘔吐"
    ],
    "a": 1,
    "exp": "✅ (B) 低血壓是血液透析最常見的急性併發症（發生率約兩到三成）——超濾速度快於血漿再充填速率，導致有效循環血量下降。\n❌ (A) 透析中高血壓相對少見。\n❌ (C) 肌肉抽筋常見，但頻率低於低血壓，且常是低血壓與過度超濾的續發現象。\n❌ (D) 噁心嘔吐多半也是低血壓的伴隨症狀。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Complications of hemodialysis）。"
@@ -512,7 +512,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "腎絲球過濾液中大部分的重碳酸離子（HCO3 ）在腎小管何處回收（reabsorption）？",
+   "q": "腎絲球過濾液中大部分的重碳酸離子（HCO₃⁻）在腎小管何處回收（reabsorption）？",
    "o": [
     "近端腎小管",
     "亨利氏環粗上升支",
@@ -540,9 +540,9 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "63 歲男性，患有肺癌接受化學治療三天後，因意識不清被送至急診處。家人告知：病人食慾不好， 有噁心但無嘔吐；身體診查：體溫 36.8°C，血壓 124/75 mmHg，脈搏 78/min，呼吸 18/min。病人除 對時空有錯亂及嗜睡外，其他神經學檢查無異常；下肢無水腫；尿液檢查正常；尿素氮 18 mg/dL， 尿酸 2.5 mg/dL，ALT 20 U/L，血糖 108 mg/dL。血清電解質：Na+ 118，K+ 3.5，Cl- 79，free calcium 2.4 （電解質單位 mmol/L）；病人尿液的滲透壓是 290 mOsmol/kg H2O。對此病人下列敘述何者錯誤？",
+   "q": "63 歲男性，患有肺癌接受化學治療三天後，因意識不清被送至急診處。家人告知：病人食慾不好， 有噁心但無嘔吐；身體診查：體溫 36.8°C，血壓 124/75 mmHg，脈搏 78/min，呼吸 18/min。病人除 對時空有錯亂及嗜睡外，其他神經學檢查無異常；下肢無水腫；尿液檢查正常；尿素氮 18 mg/dL， 尿酸 2.5 mg/dL，ALT 20 U/L，血糖 108 mg/dL。血清電解質：Na⁺ 118，K⁺ 3.5，Cl⁻ 79，free calcium 2.4 （電解質單位 mmol/L）；病人尿液的滲透壓是 290 mOsmol/kg H₂O。對此病人下列敘述何者錯誤？",
    "o": [
-    "病人的血清滲透壓估算大約是 250 mOsmol/kg H2O",
+    "病人的血清滲透壓估算大約是 250 mOsmol/kg H₂O",
     "病人的抗利尿激素（antidiuretic hormone）是沒有分泌的",
     "病人應該限制水分攝取",
     "用高濃度的食鹽水靜脈輸注時，應該每 2 小時監測血清鈉濃度，如果超過 130 mmol/L 就應該停止"
@@ -573,7 +573,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
     "腎素（renin）",
     "皮質醛固酮（aldosterone）",
     "紅血球生成素（erythropoietin）",
-    "活性維生素 D3（calcitriol）"
+    "活性維生素 D₃（calcitriol）"
    ],
    "a": 1,
    "exp": "✅ (B) 醛固酮由「腎上腺皮質」的絲球帶分泌，不是腎臟製造——腎臟製造的是啟動這條軸線的腎素。\n❌ (A) 是腎臟製造：腎絲球旁器分泌腎素。\n❌ (C) 是腎臟製造：腎皮質的間質細胞分泌紅血球生成素（腎衰竭貧血的原因）。\n❌ (D) 是腎臟製造：近端腎小管的 1α-羥化酶把 25-羥維生素 D 轉為活性型。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed.（Endocrine functions of the kidney）。"
@@ -652,7 +652,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "一名 60 歲婦女因意識不清和倦怠而住院，病人有糖尿病長期服用 metformin，去年被診斷罹患肺小 細胞癌目前仍治療中。身體診查：血壓 136/80 mmHg，脈搏每分鐘 76 次，呼吸每分鐘 14 次，頸靜脈平 坦，胸腹部無異常，四肢無水腫，神經學檢查無運動缺陷，唯 deep tendon reflexes 對稱性減弱。實驗室 檢查：血鈉 108 mmol/L，鉀 3.8 mmol/L，HCO3- 24 mEq/L，尿素氮 5 mg/dL，肌酸酐 0.5 mg/dL，血 清滲透壓 220 mOsmol/kg H2O，尿滲透壓 400 mOsmol/kg H2O。若太快校正此病人之電解質異常，最 擔心發生下列何種併發症？",
+   "q": "一名 60 歲婦女因意識不清和倦怠而住院，病人有糖尿病長期服用 metformin，去年被診斷罹患肺小 細胞癌目前仍治療中。身體診查：血壓 136/80 mmHg，脈搏每分鐘 76 次，呼吸每分鐘 14 次，頸靜脈平 坦，胸腹部無異常，四肢無水腫，神經學檢查無運動缺陷，唯 deep tendon reflexes 對稱性減弱。實驗室 檢查：血鈉 108 mmol/L，鉀 3.8 mmol/L，HCO₃⁻ 24 mEq/L，尿素氮 5 mg/dL，肌酸酐 0.5 mg/dL，血 清滲透壓 220 mOsmol/kg H₂O，尿滲透壓 400 mOsmol/kg H₂O。若太快校正此病人之電解質異常，最 擔心發生下列何種併發症？",
    "o": [
     "反彈性高血糖（rebound hyperglycemia）",
     "滲透性大腦去髓鞘症候群（osmotic cerebral demyelination）",
@@ -698,7 +698,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
    "o": [
     "systemic lupus erythematosus",
     "paroxysmal nocturnal hemoglobinuria",
-    "vitamin B12 deficiency",
+    "vitamin B₁₂ deficiency",
     "iron deficiency"
    ],
    "a": 3,
@@ -792,7 +792,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "一位 67 歲女性病人，抽菸一天一包 30 年，戒菸 10 年，有過敏性鼻炎病史 40 年。主訴慢性咳嗽、痰少、 運動性呼吸困難達 10 年。肺功能檢查：FVC = 70%，FEV1 = 42%，FEV1/FVC= 47%，TLC = 109%， RV = 133%，RV/TLC = 61%，post-bronchodilator FEV1 improvement 9%，下列那一個診斷最適合此病 人？",
+   "q": "一位 67 歲女性病人，抽菸一天一包 30 年，戒菸 10 年，有過敏性鼻炎病史 40 年。主訴慢性咳嗽、痰少、 運動性呼吸困難達 10 年。肺功能檢查：FVC = 70%，FEV₁ = 42%，FEV₁/FVC= 47%，TLC = 109%， RV = 133%，RV/TLC = 61%，post-bronchodilator FEV₁ improvement 9%，下列那一個診斷最適合此病 人？",
    "o": [
     "氣喘症（asthma）",
     "慢性阻塞性肺病（COPD）",

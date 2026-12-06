@@ -783,7 +783,7 @@ window.APP_EXAM_PAPERS['nur-103-1-nur1'] = {
     "COX-1 抑制劑",
     "COX-2 抑制劑",
     "leukotriene 受體拮抗劑",
-    "PGI2"
+    "PGI₂"
    ],
    "a": 2,
    "exp": "✅ (C) 白三烯素造成支氣管收縮與氣道發炎，其受器拮抗劑可同時緩解痙攣與發炎。\n❌ (A) COX-1 抑制劑反而使花生四烯酸轉向白三烯素路徑，可能誘發氣喘。\n❌ (B) COX-2 抑制劑主要用於止痛消炎，對氣道痙攣無效。\n❌ (D) 前列環素主要作用於血管與血小板。\n📚 出處：藥理學．呼吸系統用藥／白三烯素受體拮抗劑"
@@ -795,7 +795,7 @@ window.APP_EXAM_PAPERS['nur-103-1-nur1'] = {
    "q": "乾咳（dry cough）是下列何種降血壓藥物的常見副作用？",
    "o": [
     "利尿劑（diuretics）",
-    "腎上腺素 α1 受體阻斷劑（α1-blockers）",
+    "腎上腺素 α₁ 受體阻斷劑（α₁-blockers）",
     "鈣離子通道阻斷劑（calcium-channel blockers）",
     "血管張力素轉化酶抑制劑（angiotensin-converting enzyme inhibitors）"
    ],
@@ -836,9 +836,9 @@ window.APP_EXAM_PAPERS['nur-103-1-nur1'] = {
    "type": "single",
    "q": "抗胃潰瘍藥物 misoprostol 的作用機轉為何？",
    "o": [
-    "抑制 H+/K+ ATPase",
-    "H2 receptor 拮抗劑",
-    "prostaglandin E1 之合成化合物",
+    "抑制 H⁺/K⁺ ATPase",
+    "H₂ receptor 拮抗劑",
+    "prostaglandin E₁ 之合成化合物",
     "酸鹼中和"
    ],
    "a": 2,

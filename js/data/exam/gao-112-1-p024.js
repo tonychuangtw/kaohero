@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p024'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "請問C5H11Br的結構異構物有幾個？",
+   "q": "請問C₅H₁₁Br的結構異構物有幾個？",
    "o": [
     "3個",
     "7個",
@@ -47,12 +47,12 @@ window.APP_EXAM_PAPERS['gao-112-1-p024'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "氯氟烴如CF2Cl2在到達平流層受到紫外線激發，產生自由基並與臭氧反應，下列那一個自由基不會在臭氧層產生？",
+   "q": "氯氟烴如CF₂Cl₂在到達平流層受到紫外線激發，產生自由基並與臭氧反應，下列那一個自由基不會在臭氧層產生？",
    "o": [
     "Cl自由基",
     "ClO自由基",
-    "ClO2自由基",
-    "CO2自由基"
+    "ClO₂自由基",
+    "CO₂自由基"
    ],
    "a": 3,
    "exp": "✅ (D) 臭氧層破壞的鏈鎖反應中，CFC 光解產生 Cl•，Cl• 與 O3 生成 ClO•，ClO• 進一步可生成 ClOO•／ClO2•；CO2 不含氯且非此循環的中間物，不會產生 CO2 自由基。\n❌ (A) CF2Cl2 受紫外線光解，C–Cl 鍵斷裂即生成 Cl 自由基。\n❌ (B) Cl• + O3 → ClO• + O2，ClO 自由基是循環的關鍵中間物。\n❌ (C) ClO• 與 O2 或 O3 反應可生成 ClO2 自由基。\n📚 出處：環境化學—氯氟烴破壞臭氧層的鏈鎖機構。"
@@ -124,10 +124,10 @@ window.APP_EXAM_PAPERS['gao-112-1-p024'] = {
    "type": "single",
    "q": "請為下示的轉化提供合適的試劑：",
    "o": [
-    "Br2, H2O",
-    "Hg(OAc)2, HBr",
-    "m-Cl-C6H4CO3H",
-    "OsO4, HBr"
+    "Br₂, H₂O",
+    "Hg(OAc)₂, HBr",
+    "m-Cl-C₆H₄CO₃H",
+    "OsO₄, HBr"
    ],
    "a": 0,
    "fig": "img/q/112090_451_3118_8.webp"
@@ -184,7 +184,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p024'] = {
    "type": "single",
    "q": "下列描述的反應在加入不同的試劑後，最有可能的產物為何？",
    "o": [
-    "OCH 3CH2CCl",
+    "OCH₃CH₂CCl",
     "Cl2AlCl3FeCl3ClClCl",
     "O",
     "OOO"
@@ -198,10 +198,10 @@ window.APP_EXAM_PAPERS['gao-112-1-p024'] = {
    "type": "single",
    "q": "下列何組試劑，最適合應用於下列反應？",
    "o": [
-    "CH2I2, Zn/Cu",
-    "H2/Pd",
-    "OsO4, NMO",
-    "1. Hg(OAc)2, H2O2. NaBH4"
+    "CH₂I₂, Zn/Cu",
+    "H₂/Pd",
+    "OsO₄, NMO",
+    "1. Hg(OAc)₂, H₂O2. NaBH₄"
    ],
    "a": 0,
    "fig": "img/q/112090_451_3118_13.webp"
@@ -333,10 +333,10 @@ window.APP_EXAM_PAPERS['gao-112-1-p024'] = {
    "type": "single",
    "q": "乙醇酸和乳酸的共聚高分子如下，下列那個選項為其在酸性甲醇中加熱分解成單體的結構？",
    "o": [
-    "CH3-C(O)O-CH(CH3)CO2Me",
-    "HOCH(CH3)CO2Me",
-    "CH3C(O)CO2Me",
-    "HOCH2CO2H"
+    "CH₃-C(O)O-CH(CH₃)CO₂Me",
+    "HOCH(CH₃)CO₂Me",
+    "CH₃C(O)CO₂Me",
+    "HOCH₂CO₂H"
    ],
    "a": 1,
    "exp": "✅ (B) 乙醇酸與乳酸的共聚酯（PLGA）在酸性甲醇中加熱行甲醇解，每個酯鍵斷開後羧基端成甲酯、醯氧端成游離羥基，乳酸單元即得 HOCH(CH3)CO2Me。\n❌ (A) 該結構仍保留一個酯鍵未斷，非完全解聚的單體。\n❌ (C) 該結構的羥基已被氧化為酮基，甲醇解不會造成氧化。\n❌ (D) 甲醇解的產物為甲酯，不會是游離羧酸。\n📚 出處：有機化學—聚酯的醇解（transesterification）解聚。",

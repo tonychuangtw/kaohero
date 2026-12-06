@@ -261,7 +261,7 @@ window.APP_EXAM_PAPERS['nut-110-1-nut1'] = {
    "o": [
     "雷恩諾鹼受體（ryanodine receptor）",
     "肌漿網鈣離子幫浦（calcium ATPase pump on sarcoplasmic reticulum）",
-    "鈉－鈣交換蛋白（Na+/Ca2+ antiporter）",
+    "鈉－鈣交換蛋白（Na⁺/Ca²⁺ antiporter）",
     "L 型鈣離子通道（L-type calcium channel）"
    ],
    "a": 2,
@@ -276,7 +276,7 @@ window.APP_EXAM_PAPERS['nut-110-1-nut1'] = {
     "光線刺激造成 all-trans retinene 構型轉變成 11-cis retinene",
     "光色素（photopigment）活化造成轉導素（transducin）活化",
     "cGMP phosphodiesterase 活化造成 GTP 轉變成 cGMP",
-    "cGMP 濃度下降讓 Na+/Ca2+通道打開，造成膜電位去極化"
+    "cGMP 濃度下降讓 Na⁺/Ca²⁺通道打開，造成膜電位去極化"
    ],
    "a": 1,
    "exp": "✅ (B) 光線活化視紫質中的視網膜後，使光色素活化，進而活化 G 蛋白轉導素（transducin），再活化磷酸二酯酶分解 cGMP。\n❌ (A) 應為 11-cis retinene 受光刺激轉變為 all-trans retinene，方向相反。\n❌ (C) cGMP phosphodiesterase 活化是分解 cGMP 為 GMP，而非將 GTP 轉變成 cGMP。\n❌ (D) cGMP 濃度下降會使 Na+/Ca2+ 通道關閉，造成細胞過極化而非去極化。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》視覺光傳導章節。"
@@ -344,7 +344,7 @@ window.APP_EXAM_PAPERS['nut-110-1-nut1'] = {
    "q": "關於葡萄糖代謝的敘述，下列何者正確？",
    "o": [
     "昇糖素（glucagon）會促進肝醣合成作用",
-    "糖解作用需要 NADP+",
+    "糖解作用需要 NADP⁺",
     "經糖解作用後，葡萄糖會分解成 2-碳的物質",
     "於紅血球中，糖解作用的終產物為丙酮酸（pyruvic acid）"
    ],
@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['nut-110-1-nut1'] = {
     "約 50～100 倍",
     "約 1,000～5,000 倍",
     "約 10,000～50,000 倍",
-    "106 倍以上"
+    "10⁶ 倍以上"
    ],
    "a": 3,
    "exp": "✅ (D) 酵素可大幅降低活化能，使反應速率較無酵素存在時加快約 10^6 倍以上，部分酵素加速倍率甚至可達 10^17 倍。\n❌ (A) 約 50～100 倍太保守，遠低於酵素實際催化能力。\n❌ (B) 約 1,000～5,000 倍仍偏低，不足以描述酵素的催化效率。\n❌ (C) 約 10,000～50,000 倍亦低估，實際多數酵素可達百萬倍以上。\n📚 出處：Lehninger《Principles of Biochemistry》酵素催化效率與活化能章節。"

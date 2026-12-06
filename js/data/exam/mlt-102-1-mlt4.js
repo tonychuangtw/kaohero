@@ -539,7 +539,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
    "type": "single",
    "q": "下列有關 chronic granulomatous disease（CGD）的敘述，何者錯誤？",
    "o": [
-    "H2O2的產生沒有問題，但是HOCl的產生有問題",
+    "H₂O₂的產生沒有問題，但是HOCl的產生有問題",
     "主要是因為 phox（phagosome oxidase）的缺陷造成",
     "70%的 CGD 是屬於性聯遺傳",
     "CGD 的病人常受到細菌及黴菌的感染"

@@ -244,7 +244,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b016'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "假設某獨占廠商的總成本函數為 TC(q)=225-2q+q ，則此廠商的效率規模（efficient scale）產量為何？",
+   "q": "假設某獨占廠商的總成本函數為 TC(q)=225-2q+q²，則此廠商的效率規模（efficient scale）產量為何？",
    "o": [
     "12",
     "13",

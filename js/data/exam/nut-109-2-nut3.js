@@ -203,8 +203,8 @@ window.APP_EXAM_PAPERS['nut-109-2-nut3'] = {
    "type": "single",
    "q": "魏尼克腦病（Wernicke-Korsakoff syndrome）是因為酗酒導致那一種維生素缺乏所形成的神經病變？",
    "o": [
-    "維生素 B1",
-    "維生素 B2",
+    "維生素 B₁",
+    "維生素 B₂",
     "菸鹼酸",
     "葉酸"
    ],

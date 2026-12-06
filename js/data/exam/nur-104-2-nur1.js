@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['nur-104-2-nur1'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "胃腺分泌氫離子（H+）的機制是：",
+   "q": "胃腺分泌氫離子（H⁺）的機制是：",
    "o": [
     "一級主動運輸（primary active transport）",
     "二級主動運輸（secondary active transport）",
@@ -763,10 +763,10 @@ window.APP_EXAM_PAPERS['nur-104-2-nur1'] = {
    "type": "single",
    "q": "自泌素（autacoids）相關用藥 misoprostol 可誘發子宮強烈收縮，其主要作用機制為何？",
    "o": [
-    "阻斷 thromboxane（TX）A2 的生合成",
-    "阻斷前列腺素 I2 的生合成",
-    "刺激前列腺素 E1 的受體",
-    "刺激前列腺素 F2 的受體"
+    "阻斷 thromboxane（TX）A₂ 的生合成",
+    "阻斷前列腺素 I₂ 的生合成",
+    "刺激前列腺素 E₁ 的受體",
+    "刺激前列腺素 F₂ 的受體"
    ],
    "a": 2,
    "exp": "✅ (C) Misoprostol 是前列腺素 E1 的類似物，刺激 PGE1 受體使子宮平滑肌收縮並促進子宮頸成熟。\n❌ (A) 阻斷血栓素 A2 生合成的是 Aspirin。\n❌ (B) 阻斷前列環素生合成同樣是環氧化酶抑制劑的作用。\n❌ (D) 刺激 PGF2α 受體的是 Dinoprost 等其他製劑。\n📚 出處：新編藥理學．自泌素／前列腺素製劑"
@@ -821,7 +821,7 @@ window.APP_EXAM_PAPERS['nur-104-2-nur1'] = {
    "o": [
     "氫離子幫浦抑制劑（proton pump inhibitors）",
     "sucralfate",
-    "組織胺 H2 受體拮抗劑",
+    "組織胺 H₂ 受體拮抗劑",
     "制酸劑（antacids）"
    ],
    "a": 0,
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['nur-104-2-nur1'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "多巴胺 D2 受體致效劑不適用於下列何種症狀？",
+   "q": "多巴胺 D₂ 受體致效劑不適用於下列何種症狀？",
    "o": [
     "低泌乳血症（hypoprolactinemia）",
     "退奶藥（physiologic lactation）",

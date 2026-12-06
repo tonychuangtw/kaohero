@@ -355,10 +355,10 @@ window.APP_EXAM_PAPERS['aud-104-2-aud2'] = {
    "type": "single",
    "q": "為兒童進行外耳及中耳異常篩檢時，出現平型鼓室圖，且耳道容積最少為何時，即應懷疑耳膜穿孔？",
    "o": [
-    "大於 0.5 cm3",
-    "大於 1.0 cm3",
-    "大於 1.5 cm3",
-    "大於 2.0 cm3"
+    "大於 0.5 cm³",
+    "大於 1.0 cm³",
+    "大於 1.5 cm³",
+    "大於 2.0 cm³"
    ],
    "a": 1,
    "exp": "✅ (B) 依題採用的兒童篩檢標準，平型鼓室圖合併等效耳道容積大於 1.0 cm³，應懷疑鼓膜穿孔或通氣管暢通，因探頭也量到中耳空間。\n❌ (A) 0.5 cm³ 可見於正常兒童，單憑此值難以懷疑穿孔。\n❌ (C) 1.5 cm³ 已超過門檻，等到此值才懷疑會漏掉部分個案。\n❌ (D) 2.0 cm³ 也屬偏大，但高於題目所問的起始門檻。\n📚 出處：[《Handbook of Clinical Audiology》〈Tympanometry in Clinical Practice〉表 9.2，1～7 歲篩檢標準](https://downloads.lww.com/wolterskluwer_vitalstream_com/sample-content/9780781781060_katz/samples/chapter_9.pdf)。"
@@ -423,7 +423,7 @@ window.APP_EXAM_PAPERS['aud-104-2-aud2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "在第一次測量噪音暴露所產生的暫時閾移（TTS2）會隨著時間而減少。此過程稱之為何？",
+   "q": "在第一次測量噪音暴露所產生的暫時閾移（TTS₂）會隨著時間而減少。此過程稱之為何？",
    "o": [
     "recovery",
     "still",

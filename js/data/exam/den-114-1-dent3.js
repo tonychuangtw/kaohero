@@ -232,10 +232,10 @@ window.APP_EXAM_PAPERS['den-114-1-dent3'] = {
    "type": "single",
    "q": "下列何者是錐狀射束電腦斷層掃描（cone beam computed tomography, CBCT）應用於牙髓病診斷所建議採用的體素大小（voxel size）範圍？",
    "o": [
-    "＜0.025 mm3",
-    "0.075 mm3～0.125 mm33 3",
-    "0.20 mm ～0.40 mm",
-    "0.50 mm3～0.80 mm3"
+    "＜0.025 mm³",
+    "0.075 mm³～0.125 mm³",
+    "0.20 mm³～0.40 mm³",
+    "0.50 mm³～0.80 mm³"
    ],
    "a": 1,
    "exp": "✅ (B) 牙髓病診斷需要看清根管系統、細微的根折與根尖病灶，因此建議採用高解析度的小視野掃描，體素大小落在 0.075～0.125 mm 這個範圍。\n❌ (A) 小於 0.025 mm 已接近顯微電腦斷層的等級，臨床機器達不到且輻射與時間成本過高。\n❌ (C) 0.20～0.40 mm 的解析度看不清細小的根管與裂痕。\n❌ (D) 0.50～0.80 mm 屬大視野的粗略掃描，只適合評估顎骨整體。\n📚 出處：AAE / AAOMR Joint Position Statement on CBCT in Endodontics。"

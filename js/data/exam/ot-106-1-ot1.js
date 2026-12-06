@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['ot-106-1-ot1'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "正常人第一秒之用力呼氣容積（FEV1）約為用力肺活量（forced vital capacity, FVC）的：",
+   "q": "正常人第一秒之用力呼氣容積（FEV₁）約為用力肺活量（forced vital capacity, FVC）的：",
    "o": [
     "100%",
     "80%",

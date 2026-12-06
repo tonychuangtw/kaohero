@@ -120,8 +120,8 @@ window.APP_EXAM_PAPERS['gao-103-1-g020'] = {
    "type": "single",
    "q": "下列選項何者為 ez = 1+2i 的一解，其中 i = − 1 ：",
    "o": [
-    "ln(2) + i tan−1 (5)",
-    "ln(5) + i tan−1 (2)",
+    "ln(2) + i tan⁻¹ (5)",
+    "ln(5) + i tan⁻¹ (2)",
     "ln(2) + i ( 1 2) π",
     "ln(5) + i (1 2 ) π"
    ],
@@ -176,9 +176,9 @@ window.APP_EXAM_PAPERS['gao-103-1-g020'] = {
    "type": "single",
    "q": "下列何項常微分方程式之 x = 0 為不規則奇點（irregular singular point）？",
    "o": [
-    "x 2 y′′ + xy′ + ( x 2 − 4) y = 0",
-    "x 2 y′′ + sin x ⋅ y = 0",
-    "x 5 y′′ + 4 x 4 y′ + 2 y = 0",
+    "x² y′′ + xy′ + ( x² − 4) y = 0",
+    "x² y′′ + sin x ⋅ y = 0",
+    "x⁵ y′′ + 4 x⁴ y′ + 2 y = 0",
     "4 xy′′ + 2 y′ − y = 0−s+2"
    ],
    "a": 2,

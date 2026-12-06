@@ -148,8 +148,8 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "q": "下列何種因素可使血紅素對氧之親和力降低？",
    "o": [
     "2,3-DPG濃度下降",
-    "H+濃度下降",
-    "CO2濃度下降",
+    "H⁺濃度下降",
+    "CO₂濃度下降",
     "HbS之存在"
    ],
    "a": 3,
@@ -189,7 +189,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "type": "single",
    "q": "MCV 的單位 fL 中，f 代表：",
    "o": [
-    "10-9",
+    "10⁻⁹",
     "10-12",
     "10-15",
     "10-6"
@@ -203,8 +203,8 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "type": "single",
    "q": "血紅質（Haem）之合成始於 δ-aminolaevulinic acid（ALA）synthase 將 glycine 和琥珀醯基 CoA（succinyl CoA）凝縮，此反應需何 cofactor 參與？",
    "o": [
-    "Vit. B12",
-    "Vit. B6",
+    "Vit. B₁₂",
+    "Vit. B₆",
     "Vit. E",
     "Vit. C"
    ],
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列何種蛋白質與Vit. B12之吸收有關？",
+   "q": "下列何種蛋白質與Vit. B₁₂之吸收有關？",
    "o": [
     "Transcobalamin",
     "Albumin",
@@ -341,12 +341,12 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "圖中顯示低倍顯微鏡下的 counting chamber，則每個 large square（A, B, C,或 D）中所涵蓋的體積是多少？A B 1 mmC D",
+   "q": "圖中顯示低倍顯微鏡下的 counting chamber，則每個 large square（A, B, C，或 D）中所涵蓋的體積是多少？A B 1 mmC D",
    "o": [
-    "1 mm3",
-    "0.1 mm3",
-    "0.5 mm3",
-    "0.01 mm3"
+    "1 mm³",
+    "0.1 mm³",
+    "0.5 mm³",
+    "0.01 mm³"
    ],
    "a": 1,
    "fig": "img/q/102030_109_0501_24.webp",
@@ -358,10 +358,10 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "type": "single",
    "q": "承上題，假設自一個混合均勻的 5 mL 白血球檢體中，取出 20 μL，經加入 180 μL 的 trypan blue 稀釋後，取出置於上述的 counting chamber 中，以計數白血球數目，技術員總共算了 8 個上述的 largesquare，合計有 210 個白血球。則原先的檢體中共約含有多少個白血球？",
    "o": [
-    "1.3 × 107",
-    "1.8 × 108",
-    "2.5 × 107",
-    "3.4× 108"
+    "1.3 × 10⁷",
+    "1.8 × 10⁸",
+    "2.5 × 10⁷",
+    "3.4× 10⁸"
    ],
    "a": 0,
    "exp": "✅ (A) 稀釋：20 μL 檢體加 180 μL trypan blue，總量 200 μL，為 10 倍稀釋。體積：每個 large square 為 1 mm × 1 mm × 0.1 mm 深＝0.1 mm³，8 格共 0.8 mm³（0.8 μL）。濃度：210 ÷ 0.8 ＝ 262.5 個/μL（稀釋後），× 10 ＝ 2,625 個/μL（原檢體）。總數：2,625 × 5,000 μL ≈ 1.3 × 10⁷ 個。\n❌ (B) 1.8 × 10⁸ 約大一個數量級，常見於重複乘上稀釋倍數或誤用 0.01 mm³ 計算體積。\n❌ (C) 2.5 × 10⁷ 約為正解的兩倍，是把 8 格誤算成 4 格（體積少一半）的結果。\n❌ (D) 3.4 × 10⁸ 同時算錯體積與稀釋倍數，數量級明顯偏高。\n📚 出處：血球計數盤（Neubauer hemocytometer）計數公式：細胞數 ÷ 計數體積 × 稀釋倍數。",
@@ -823,7 +823,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "q": "下列何者尚未被證實是狼瘡性凝血抑制子（lupus anticoagulant）之作用對象？",
    "o": [
     "凝血酶原（Prothrombin）",
-    "β2-glycoprotein",
+    "β₂-glycoprotein",
     "磷脂複合物（phospholipid complexes）",
     "第十三凝血因子"
    ],
@@ -949,7 +949,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "q": "下列 P 相關抗原中，何者的生化結構不屬於 Globoside 系統？",
    "o": [
     "P",
-    "P1",
+    "P₁",
     "PkP",
     "Luke（LKE）物質"
    ],
@@ -976,10 +976,10 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "type": "single",
    "q": "血小板濃厚液的品質管制，其中血小板數至少必須大於多少？",
    "o": [
-    "1 × 1010",
-    "3 × 1010",
-    "5.5× 1010",
-    "7 × 1010"
+    "1 × 10¹⁰",
+    "3 × 10¹⁰",
+    "5.5× 10¹⁰",
+    "7 × 10¹⁰"
    ],
    "a": 1,
    "exp": "✅ (B) 依國內血液製劑品管標準，由 250 mL 全血製備的一單位血小板濃厚液，血小板數須至少 3×10¹⁰（且抽驗需有一定比率合格、pH 維持在 6.0 以上）。\n❌ (A) 1×10¹⁰ 低於標準，達不到治療所需的提升量。\n❌ (C) 5.5×10¹⁰ 是美國 AABB 以 450~500 mL 全血製備單位的標準，與國內 250 mL 單位的規格不同。\n❌ (D) 7×10¹⁰ 高於任何單一全血來源單位的規定值。\n📚 出處：血液製劑品質管制標準；血小板濃厚液（PC）與分離術血小板（≥3×10¹¹）之規格差異。"
@@ -1090,7 +1090,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "o": [
     "thrombin",
     "activated protein C",
-    "α2-macroglobulin",
+    "α₂-macroglobulin",
     "lupus anticoagulant"
    ],
    "a": 1,
@@ -1130,10 +1130,10 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "type": "single",
    "q": "HbF 之分子結構中，球蛋白組成為：",
    "o": [
-    "α2β2",
-    "α2γ2",
-    "α2δ2",
-    "β4"
+    "α₂β₂",
+    "α₂γ₂",
+    "α₂δ₂",
+    "β₄"
    ],
    "a": 1,
    "exp": "✅ (B) 胎兒血紅素 HbF 由兩條 α 鏈與兩條 γ 鏈組成（α2γ2），γ 鏈與 2,3-DPG 結合力弱，使 HbF 氧親和力高於 HbA，有利於自母體攝取氧；出生後逐漸被 HbA 取代，正常成人 HbF <1%。\n❌ (A) α2β2 是成人主要的 HbA。\n❌ (C) α2δ2 為 HbA2，正常約佔 2~3%，在 β 型地中海型貧血帶因者會升高。\n❌ (D) β4 為 HbH，見於 α 型地中海型貧血（三個 α 基因缺失）。\n📚 出處：血紅素種類與 globin 鏈組成；HbF、HbA、HbA2、HbH、Hb Bart's。"

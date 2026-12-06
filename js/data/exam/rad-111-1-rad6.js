@@ -19,12 +19,12 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列何者與 Rb-rubidium chloride 進入心肌細胞的機轉相同？",
+   "q": "下列何者與 ⁸²Rb-rubidium chloride 進入心肌細胞的機轉相同？",
    "o": [
-    "N-ammonia99m",
-    "Tc-sestamibi",
-    "201Tl-thallous chloride",
-    "F-FDG"
+    "¹³N-ammonia",
+    "⁹⁹ᵐTc-sestamibi",
+    "²⁰¹Tl-thallous chloride",
+    "¹⁸F-FDG"
    ],
    "a": 2,
    "exp": "✅ (C) ⁸²Rb⁺ 與 ²⁰¹Tl⁺ 都是鉀離子類似物，可經心肌細胞膜上的鈉鉀幫浦進入細胞，攝取情形反映心肌灌流與細胞活性。\n❌ (A) ¹³N-ammonia 進入心肌後，可經代謝形成麩醯胺酸而滯留。\n❌ (B) Sestamibi 是親脂性陽離子，受膜電位吸引而聚集在線粒體。\n❌ (D) FDG 經葡萄糖轉運體進入細胞，再經磷酸化而滯留。\n📚 出處：心肌灌注示蹤劑的細胞攝取與滯留機轉"
@@ -49,10 +49,10 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "type": "single",
    "q": "有關放射製劑的純度敘述，下列何者正確？",
    "o": [
-    "30 mCi 99mTc-MAA 製劑中僅檢出 0.3 mCi 的 99Mo，故此99mTc-MAA 製劑放射化學純度為 99%",
-    "123I-MIBG 製劑中檢出 123I 碘離子（iodide），此 123I 碘離子為此製劑之放射化學不純物",
+    "30 mCi ⁹⁹ᵐTc-MAA 製劑中僅檢出 0.3 mCi 的 ⁹⁹Mo，故此⁹⁹ᵐTc-MAA 製劑放射化學純度為 99%",
+    "¹²³I-MIBG 製劑中檢出 ¹²³I 碘離子（iodide），此 ¹²³I 碘離子為此製劑之放射化學不純物",
     "Radio-HPLC 可用以檢測放射核種純度",
-    "製備 18F-FDG 使用的 Kryptofix 2.2.2 殘留，非放射化學或放射核種不純物，不須管制其在製劑中的含量"
+    "製備 ¹⁸F-FDG 使用的 Kryptofix 2.2.2 殘留，非放射化學或放射核種不純物，不須管制其在製劑中的含量"
    ],
    "a": 1,
    "exp": "✅ (B) 游離 ¹²³I⁻ 與 ¹²³I-MIBG 的核種相同，但碘未結合在 MIBG 上，故屬放射化學不純物。\n❌ (A) ⁹⁹Mo 與 ⁹⁹ᵐTc 是不同核種，這項測量評估的是放射核種純度。\n❌ (C) Radio-HPLC 依化學性質分離放射性成分，通常用於檢查放射化學純度。\n❌ (D) Kryptofix 2.2.2 殘留屬化學不純物，仍須管制含量。\n📚 出處：放射藥品品質管制中的核種純度、放射化學純度與化學純度"
@@ -75,12 +75,12 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "關於 90Y 微球體治療之敘述，下列何者錯誤？",
+   "q": "關於 ⁹⁰Y 微球體治療之敘述，下列何者錯誤？",
    "o": [
-    "治療前可先以 99mTc-MAA 評估治療所需劑量與效果",
-    "90Y 可發射α粒子，作為治療使用",
-    "90Y-TheraSphere 為玻璃微球體，粒徑為 20～30 μm",
-    "90Y-SIR-Sphere 為生物相容性樹脂微球體，粒徑為 20～60 μm"
+    "治療前可先以 ⁹⁹ᵐTc-MAA 評估治療所需劑量與效果",
+    "⁹⁰Y 可發射α粒子，作為治療使用",
+    "⁹⁰Y-TheraSphere 為玻璃微球體，粒徑為 20～30 μm",
+    "⁹⁰Y-SIR-Sphere 為生物相容性樹脂微球體，粒徑為 20～60 μm"
    ],
    "a": 1,
    "exp": "✅ (B) ⁹⁰Y 經 β⁻ 衰變，微球治療的局部吸收劑量主要來自 β⁻ 粒子。選項誤寫成 α 粒子。\n❌ (A) 治療前以 ⁹⁹ᵐTc-MAA 模擬微球分布，可估計肺分流及腫瘤與正常肝的預期劑量。\n❌ (C) TheraSphere 使用玻璃微球，粒徑約 20～30 μm。\n❌ (D) SIR-Spheres 使用生物相容性樹脂，傳統規格所列粒徑範圍為 20～60 μm。\n📚 出處：[AAPM 鈽釔微球治療建議，微球特性表與治療前評估](https://aapm.onlinelibrary.wiley.com/doi/10.1118/1.3608909)"
@@ -103,12 +103,12 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "關於 Sr- Y 孳生器，下列何者錯誤？",
+   "q": "關於 ⁹⁰Sr-⁹⁰Y 孳生器，下列何者錯誤？",
    "o": [
-    "母核 Sr 的半衰期為 28.6 年",
-    "子核 90Y 的半衰期為 64.1 小時",
-    "Sr 吸附於 Dowex 50 cation-exchange resin 管柱中",
-    "以 0.03M 之 HCl 沖提管柱即可獲得 Y"
+    "母核 ⁹⁰Sr 的半衰期為 28.6 年",
+    "子核 ⁹⁰Y 的半衰期為 64.1 小時",
+    "⁹⁰Sr 吸附於 Dowex 50 cation-exchange resin 管柱中",
+    "以 0.03M 之 HCl 沖提管柱即可獲得 ⁹⁰Y"
    ],
    "a": 3,
    "exp": "✅ (D) 題述 Dowex 50 系統利用 EDTA 與釔形成錯合物，將子核種與鍶分離。選項把螯合沖提劑誤寫為鹽酸。\n❌ (A) 母核種 ⁹⁰Sr 的半衰期約 29 年，與題列 28.6 年相符。\n❌ (B) 子核種 ⁹⁰Y 的半衰期約 64 小時，遠短於母核種。\n❌ (C) Dowex 50 是陽離子交換樹脂，可留住母核種鍶離子。\n📚 出處：[EANM 技術指南，第 4 章「鍶-90／釔-90 孳生器」](https://eanm.org/wp-content/uploads/2024/06/EANM_2019_TechGuide.pdf#page=24)"
@@ -119,8 +119,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "type": "single",
    "q": "有關電子捕獲衰變的敘述，下列何者正確？",
    "o": [
-    "當原子核內 N/Z 值大於穩定核種時可發生+",
-    "此衰變與β 衰變互為競爭反應",
+    "當原子核內 N/Z 值大於穩定核種時可發生",
+    "此衰變與β⁺衰變互為競爭反應",
     "此過程是將原子核最外層之電子捕獲至核中，使質子轉成中子同時放出微中子",
     "衰變後其原子序會增加 1"
    ],
@@ -133,10 +133,10 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "type": "single",
    "q": "下列何種製劑與細胞 DNA 增生相關？",
    "o": [
-    "18F-fluorodopa",
-    "18F-flurpiridaz",
-    "18F-fluorothymidine",
-    "11C-choline"
+    "¹⁸F-fluorodopa",
+    "¹⁸F-flurpiridaz",
+    "¹⁸F-fluorothymidine",
+    "¹¹C-choline"
    ],
    "a": 2,
    "exp": "✅ (C) ¹⁸F-FLT 是胸腺嘧啶核苷類似物，經胸腺嘧啶核苷激酶 TK1 磷酸化後滯留，可間接反映細胞增殖。\n❌ (A) ¹⁸F-fluorodopa 反映胺基酸運輸與多巴胺合成途徑。\n❌ (B) ¹⁸F-flurpiridaz 與線粒體複合體 I 結合，用於心肌灌注造影。\n❌ (D) ¹¹C-choline 反映細胞膜磷脂合成，與 DNA 合成的關聯較間接。\n📚 出處：¹⁸F-FLT 增殖造影與胸腺嘧啶核苷補救途徑"
@@ -145,10 +145,10 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "有關 99mTc-硫膠體肝臟造影劑之敘述，下列何者錯誤？",
+   "q": "有關 ⁹⁹ᵐTc-硫膠體肝臟造影劑之敘述，下列何者錯誤？",
    "o": [
-    "此膠體粒子之有效半衰期約等於 99mTc 之物理半衰期",
-    "99mTc-硫膠體之 99mTc 其氧化態為+7",
+    "此膠體粒子之有效半衰期約等於 ⁹⁹ᵐTc 之物理半衰期",
+    "⁹⁹ᵐTc-硫膠體之 ⁹⁹ᵐTc 其氧化態為+7",
     "造影劑粒子大小約為 20 μm，可被網狀內皮系統捕獲達到造影目的",
     "此造影劑可作為肝硬化、腫瘤，肝腫大等肝形態上病灶診斷使用"
    ],
@@ -158,12 +158,12 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "有關 67Ga-citrate 核醫藥物之敘述，下列何者錯誤？",
+   "q": "有關 ⁶⁷Ga-citrate 核醫藥物之敘述，下列何者錯誤？",
    "o": [
     "可作為淋巴瘤、何杰金氏症、局部發炎和感染診斷使用",
     "製備時加入檸檬酸鈉，與少量苯甲醇安定劑形成鎵二價檸檬酸錯合物",
     "作為發炎診斷，其攝取機制主要是與白血球釋出乳鐵蛋白形成錯合物",
-    "Ga 半衰期約為 78 小時，進行發炎診斷在靜脈注射 24 小時後進行造影"
+    "⁶⁷Ga 半衰期約為 78 小時，進行發炎診斷在靜脈注射 24 小時後進行造影"
    ],
    "a": 1,
    "exp": "✅ (B) ⁶⁷Ga-citrate 中的鎵為三價 Ga³⁺，選項所稱的二價鎵錯合物有誤。\n❌ (A) ⁶⁷Ga 可聚集於部分淋巴瘤及感染、發炎病灶，曾用於這些疾病的評估。\n❌ (C) 發炎處的嗜中性球可釋出乳鐵蛋白，結合鎵並促進局部滯留。\n❌ (D) ⁶⁷Ga 半衰期約 78 小時，可於注射 24 小時後取得延遲影像。\n📚 出處：⁶⁷Ga-citrate 的化學價態、發炎定位與延遲造影"
@@ -172,7 +172,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "有關 18F-florbetaben 的敘述，下列何者錯誤？",
+   "q": "有關 ¹⁸F-florbetaben 的敘述，下列何者錯誤？",
    "o": [
     "放射藥物是經由親電子性的取代反應（electrophilic substitution）製程獲得",
     "可作為觀察腦部類澱粉蛋白沉積之正子造影製劑",
@@ -188,10 +188,10 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "type": "single",
    "q": "下列何者製備時需要有正確的光學異構物？",
    "o": [
-    "18F- flutemetamol",
-    "99mTc-tetrofosmin",
-    "F-FLT",
-    "123I-MIBG"
+    "¹⁸F- flutemetamol",
+    "⁹⁹ᵐTc-tetrofosmin",
+    "¹⁸F-FLT",
+    "¹²³I-MIBG"
    ],
    "a": 2,
    "exp": "✅ (C) ¹⁸F-FLT 的糖環有多個立體中心。製備時須保留正確的糖環構型，使產物能被胸腺嘧啶核苷激酶辨識。\n❌ (A) Flutemetamol 不具 FLT 這類糖環立體中心。\n❌ (B) Tetrofosmin 以膦配位基與鎝形成錯合物，製備重點是配位反應。\n❌ (D) MIBG 的苄基胍結構沒有須選取特定光學異構物的手性碳。\n📚 出處：放射性核苷類似物的立體化學與酵素專一性"
@@ -219,7 +219,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
     "給藥後 2～7 小時造影",
     "用於腎上腺皮質造影",
     "為膽固醇（cholesterol）衍生物",
-    "為 131I 標幟藥物"
+    "為 ¹³¹I 標幟藥物"
    ],
    "a": 0,
    "exp": "✅ (A) NP-59 在腎上腺皮質累積較慢，通常須在給藥後數日取得延遲影像。選項把時間單位寫成小時。\n❌ (B) 腎上腺皮質利用膽固醇合成類固醇，因此可用 NP-59 評估皮質功能分布。\n❌ (C) NP-59 是碘化膽固醇衍生物，保有對腎上腺皮質的親和性。\n❌ (D) 此檢查使用 ¹³¹I 標幟的 NP-59。\n📚 出處：¹³¹I-NP-59 腎上腺皮質閃爍造影與延遲攝影"
@@ -230,10 +230,10 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "type": "single",
    "q": "下列何者是體抑素受體閃爍造影最適宜的藥物？",
    "o": [
-    "99mTc-pentetreotide",
-    "111In-pentetreotide",
-    "67Ga-pentetreotide",
-    "201Tl-pentetreotide"
+    "⁹⁹ᵐTc-pentetreotide",
+    "¹¹¹In-pentetreotide",
+    "⁶⁷Ga-pentetreotide",
+    "²⁰¹Tl-pentetreotide"
    ],
    "a": 1,
    "exp": "✅ (B) ¹¹¹In-pentetreotide 是經典體抑素受體閃爍造影劑。胜肽辨識受體，¹¹¹In 放出的光子供伽瑪攝影機偵測。\n❌ (A) ⁹⁹ᵐTc 受體造影另有專用胜肽，如 HYNIC-TOC，與題列 pentetreotide 配方不同。\n❌ (C) 經典 pentetreotide 製劑以銦標幟，⁶⁷Ga 並非其標準核種。\n❌ (D) ²⁰¹Tl 常以氯化亞鉈作灌注造影，未用於此標準胜肽配方。\n📚 出處：體抑素受體閃爍造影與 ¹¹¹In-pentetreotide"
@@ -260,10 +260,10 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "type": "single",
    "q": "阿茲海默氏病主要的病理機轉與β類澱粉蛋白在腦中的沉積有關，下列放射製劑何者不適合用來偵測腦中類澱粉蛋白？",
    "o": [
-    "18F-florbetaben",
-    "C-PIB",
-    "18F-florbetapir",
-    "123I-IBZM"
+    "¹⁸F-florbetaben",
+    "¹¹C-PIB",
+    "¹⁸F-florbetapir",
+    "¹²³I-IBZM"
    ],
    "a": 3,
    "exp": "✅ (D) ¹²³I-IBZM 的標的是紋狀體多巴胺 D₂ 類受體，無法用來顯示 β 類澱粉蛋白斑塊。\n❌ (A) ¹⁸F-florbetaben 可結合腦內纖維狀 β 類澱粉蛋白。\n❌ (B) ¹¹C-PiB 是用於偵測腦內類澱粉蛋白沉積的 PET 配體。\n❌ (C) ¹⁸F-florbetapir 可用來評估腦皮質 β 類澱粉蛋白斑塊密度。\n📚 出處：腦部類澱粉蛋白 PET 與多巴胺受體 SPECT 的標的"
@@ -272,10 +272,10 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "有關腦血流灌注造影放射藥物 99mTc-HMPAO 與 99mTc-ECD 的敘述，下列何者錯誤？",
+   "q": "有關腦血流灌注造影放射藥物 ⁹⁹ᵐTc-HMPAO 與 ⁹⁹ᵐTc-ECD 的敘述，下列何者錯誤？",
    "o": [
-    "99mTc-HMPAO 為脂溶性，99mTc-ECD 為親水性",
-    "99mTc-ECD 比 99mTc-HMPAO 穩定",
+    "⁹⁹ᵐTc-HMPAO 為脂溶性，⁹⁹ᵐTc-ECD 為親水性",
+    "⁹⁹ᵐTc-ECD 比 ⁹⁹ᵐTc-HMPAO 穩定",
     "可使用 acetazolamide 的血管擴張劑，提高短暫性腦缺血發作的診斷敏感度",
     "二者滯留在腦部的機轉不同"
    ],
@@ -288,10 +288,10 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "type": "single",
    "q": "下列何種製劑最適用於臨床同位素腦池造影（radionuclide cisternography）？",
    "o": [
-    "99mTc-DMSA",
-    "111In-DTPA",
-    "67Ga-citrate",
-    "201Tl-TlCl"
+    "⁹⁹ᵐTc-DMSA",
+    "¹¹¹In-DTPA",
+    "⁶⁷Ga-citrate",
+    "²⁰¹Tl-TlCl"
    ],
    "a": 1,
    "exp": "✅ (B) ¹¹¹In-DTPA 可經鞘內給藥後隨腦脊髓液流動，其半衰期約 2.8 天，適合以延遲影像追蹤腦池及顱頂的活度分布。\n❌ (A) ⁹⁹ᵐTc-DMSA 主要滯留於腎皮質，常用於偵測腎瘢痕。\n❌ (C) ⁶⁷Ga-citrate 主要用於發炎及部分腫瘤造影。\n❌ (D) ²⁰¹Tl-TlCl 是鉀離子類似物，常用於心肌灌注造影。\n📚 出處：同位素腦池造影與腦脊髓液循環示蹤"
@@ -300,9 +300,9 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "關於 I-MIBG 造影之敘述，下列何者錯誤？",
+   "q": "關於 ¹²³I-MIBG 造影之敘述，下列何者錯誤？",
    "o": [
-    "I-MIBG 是正腎上腺素類似物",
+    "¹²³I-MIBG 是正腎上腺素類似物",
     "標靶在正腎上腺素轉運體",
     "用來評估心臟交感神經分布",
     "可以用心臟／縱膈腔活性比值（H/M ratio）區分路易氏體失智症（DLB）與巴金森氏病（PD）"
@@ -316,10 +316,10 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "type": "single",
    "q": "下列何者不是突觸前多巴胺造影藥物？",
    "o": [
-    "F-FDOPA",
-    "C-raclopride",
-    "99mTc-TRODAT-1",
-    "I-F-CIT"
+    "¹⁸F-FDOPA",
+    "¹¹C-raclopride",
+    "⁹⁹ᵐTc-TRODAT-1",
+    "¹²³I-F-CIT"
    ],
    "a": 1,
    "exp": "✅ (B) ¹¹C-raclopride 主要評估紋狀體突觸後的多巴胺 D₂／D₃ 受體，與突觸前末梢的運輸或合成功能不同。\n❌ (A) ¹⁸F-FDOPA 進入突觸前末梢後可被脫羧，反映多巴胺合成與儲存功能。\n❌ (C) ⁹⁹ᵐTc-TRODAT-1 結合突觸前的多巴胺轉運體。\n❌ (D) 題列碘標幟 CIT 類配體也用來顯示多巴胺轉運體。\n📚 出處：多巴胺系統造影中的突觸前轉運體、合成與突觸後受體"
@@ -356,7 +356,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "用 99mTc-PYP 偵測心肌梗塞，於心肌梗塞多久後進行檢查，製劑攝取最高？",
+   "q": "用 ⁹⁹ᵐTc-PYP 偵測心肌梗塞，於心肌梗塞多久後進行檢查，製劑攝取最高？",
    "o": [
     "6 小時",
     "1～3 天",
@@ -401,7 +401,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "I-MIBG 或 I-MIBG 用於診療神經母細胞腫瘤（neuroblastoma）之病患前，先施以碘化鉀（KI），其目的在於保護或阻斷下列那一器官之輻射吸收？",
+   "q": "¹²³I-MIBG 或 ¹³¹I-MIBG 用於診療神經母細胞腫瘤（neuroblastoma）之病患前，先施以碘化鉀（KI），其目的在於保護或阻斷下列那一器官之輻射吸收？",
    "o": [
     "副甲狀腺",
     "甲狀腺",
@@ -417,10 +417,10 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "type": "single",
    "q": "應用於腫瘤細胞胺基酸（amino acid）代謝及胜肽合成的核醫製劑，下列何者錯誤？",
    "o": [
-    "11C-choline",
-    "11C-methionine",
-    "18F-DOPA",
-    "18F-fluoroethyltyrosine"
+    "¹¹C-choline",
+    "¹¹C-methionine",
+    "¹⁸F-DOPA",
+    "¹⁸F-fluoroethyltyrosine"
    ],
    "a": 0,
    "exp": "✅ (A) ¹¹C-choline 主要參與磷脂醯膽鹼合成，反映腫瘤細胞膜的生成，將它歸入胺基酸示蹤劑有誤。\n❌ (B) ¹¹C-methionine 是標幟甲硫胺酸，可反映胺基酸運輸並參與蛋白質合成。\n❌ (C) ¹⁸F-DOPA 是芳香族胺基酸衍生物，可經胺基酸轉運體進入細胞。\n❌ (D) ¹⁸F-FET 是酪胺酸類似物，主要反映胺基酸運輸，無須併入蛋白質即可顯影。\n📚 出處：腫瘤 PET 的胺基酸轉運與膽鹼磷脂代謝"
@@ -429,7 +429,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "有關腫瘤病人治療後的 18F-FDG 正子造影的排程，下列何者最不適當？",
+   "q": "有關腫瘤病人治療後的 ¹⁸F-FDG 正子造影的排程，下列何者最不適當？",
    "o": [
     "接受化學治療的病人安排於下一個療程開始前",
     "接受化學治療的病人安排於治療後第 4 週",
@@ -443,12 +443,12 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "分化良好的甲狀腺癌病人最適合在下列何種情況下進行 18F-FDG 正子造影檢查輔助診斷？",
+   "q": "分化良好的甲狀腺癌病人最適合在下列何種情況下進行 ¹⁸F-FDG 正子造影檢查輔助診斷？",
    "o": [
-    "131I 全身掃描結果為陰性，甲狀腺球蛋白抗體（Tg）檢查呈陰性",
-    "131I 全身掃描結果為陰性，甲狀腺球蛋白抗體（Tg）檢查呈陽性",
-    "131I 全身掃描結果為陽性，甲狀腺球蛋白抗體（Tg）檢查呈陰性",
-    "131I 全身掃描結果為陽性，甲狀腺球蛋白抗體（Tg）檢查呈陽性"
+    "¹³¹I 全身掃描結果為陰性，甲狀腺球蛋白抗體（Tg）檢查呈陰性",
+    "¹³¹I 全身掃描結果為陰性，甲狀腺球蛋白抗體（Tg）檢查呈陽性",
+    "¹³¹I 全身掃描結果為陽性，甲狀腺球蛋白抗體（Tg）檢查呈陰性",
+    "¹³¹I 全身掃描結果為陽性，甲狀腺球蛋白抗體（Tg）檢查呈陽性"
    ],
    "a": 1,
    "exp": "✅ (B) 放射碘掃描陰性，但甲狀腺球蛋白（Tg）升高或其抗體（TgAb）持續上升時，可用 FDG PET 尋找不攝碘病灶。題目將 TgAb 簡寫為 Tg，兩者應區分。\n❌ (A) 僅知碘掃描與抗體皆陰性，尚缺 Tg 升高等提示殘存病灶的線索。\n❌ (C) 碘掃描陽性已能定位攝碘組織，抗體陰性本身不構成追加 PET 的理由。\n❌ (D) 抗體可干擾 Tg 測定，但碘掃描已有陽性發現，與典型的碘掃描陰性情境不同。\n📚 出處：[SNMMI 分化型甲狀腺癌適用準則，表 2「FDG 造影情境」](https://sites.snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Appropriate%20Use%20Criteria/AUC%20for%20DTC.pdf#page=6)"
@@ -457,9 +457,9 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "關於 111In-pentetreotide 之敘述，下列何者錯誤？",
+   "q": "關於 ¹¹¹In-pentetreotide 之敘述，下列何者錯誤？",
    "o": [
-    "將 octreotide 與 DTPA 複合後再結合 111In-InCl3",
+    "將 octreotide 與 DTPA 複合後再結合 ¹¹¹In-InCl3",
     "正常生理分布包括肝臟、脾臟、腎臟和膀胱等",
     "從腎臟排除，影像不受腸道活性干擾",
     "主要可用於偵測含體抑素（somatostatin）受體者的腫瘤"
@@ -471,7 +471,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "目前已知 111In-pentetreotide 掃描對偵測下列何種腫瘤的敏感度最差？",
+   "q": "目前已知 ¹¹¹In-pentetreotide 掃描對偵測下列何種腫瘤的敏感度最差？",
    "o": [
     "嗜鉻細胞瘤（pheochromocytoma）",
     "胃泌素瘤（gastrinoma）",
@@ -485,12 +485,12 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "有關核醫腫瘤造影劑和其生物吸收機制（uptake mechanism ）之配對，下列何者錯誤？",
+   "q": "有關核醫腫瘤造影劑和其生物吸收機制（uptake mechanism）之配對，下列何者錯誤？",
    "o": [
-    "F-FDG：glucose metabolism",
-    "67Ga-citrate：DNA synthesis99m",
-    "Tc-sestamibi：uptake via mitochondria201 + +",
-    "Tl-TlCl：uptake via Na /K ATPs pump"
+    "¹⁸F-FDG：glucose metabolism",
+    "⁶⁷Ga-citrate：DNA synthesis",
+    "⁹⁹ᵐTc-sestamibi：uptake via mitochondria",
+    "²⁰¹Tl-TlCl：uptake via Na⁺/K⁺ATPs pump"
    ],
    "a": 1,
    "exp": "✅ (B) ⁶⁷Ga 在血中主要由運鐵蛋白攜帶，腫瘤攝取可與運鐵蛋白受體有關。它無法直接追蹤 DNA 合成。\n❌ (A) FDG 經葡萄糖轉運體進入細胞並被磷酸化，可反映葡萄糖利用。\n❌ (C) Sestamibi 是親脂性陽離子，受線粒體內負電位吸引而聚集。\n❌ (D) Tl⁺ 類似 K⁺，可經鈉鉀幫浦被活細胞攝取。\n📚 出處：腫瘤示蹤劑的運鐵蛋白結合、代謝與膜電位攝取"
@@ -499,7 +499,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "18F-FDG 在腫瘤細胞內主要經由何種酵素產生醣解作用？",
+   "q": "¹⁸F-FDG 在腫瘤細胞內主要經由何種酵素產生醣解作用？",
    "o": [
     "葡萄糖轉運體（glucose transporter）",
     "六碳糖激酶（hexokinase）",
@@ -513,7 +513,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "下列何種腫瘤較不適合使用 18F-FDG 正子造影偵測？",
+   "q": "下列何種腫瘤較不適合使用 ¹⁸F-FDG 正子造影偵測？",
    "o": [
     "淋巴瘤",
     "鼻咽癌",
@@ -532,7 +532,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
     "目前臨床上曾被應用的方法有：肛門指診、糞便潛血檢驗、血清癌胚胎抗原（CEA）檢驗、乙狀結腸鏡檢查及全大腸鏡檢查",
     "全大腸鏡檢查為金標準（gold standard）",
     "全大腸鏡檢查執行過程可能造成患者的不適及有潛在的風險，並非一般大眾都能接受",
-    "磁振造影偵測病灶比 18F-FDG 正子造影敏感"
+    "磁振造影偵測病灶比 ¹⁸F-FDG 正子造影敏感"
    ],
    "a": 3,
    "exp": "✅ (D) 敏感度取決於病灶部位與檢查目的。MRI 擅長直腸局部分期及肝病灶評估，FDG PET 可協助尋找復發或遠處轉移，不能概稱 MRI 一律較敏感。\n❌ (A) 這些方法均曾用於大腸直腸癌評估，其中 CEA 主要用於追蹤。\n❌ (B) 全大腸鏡可直接觀察黏膜並取樣，是診斷的重要標準。\n❌ (C) 清腸與內視鏡操作可能引起不適，也有出血或穿孔風險。\n📚 出處：大腸直腸癌的內視鏡診斷、局部分期與復發影像"
@@ -543,10 +543,10 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "type": "single",
    "q": "有關腎臟之瘢痕偵測，下列何種核醫放射性藥物最適合？",
    "o": [
-    "99mTc-DMSA",
-    "99mTc-MAA",
-    "99mTc-MDP",
-    "99mTc-DTPA"
+    "⁹⁹ᵐTc-DMSA",
+    "⁹⁹ᵐTc-MAA",
+    "⁹⁹ᵐTc-MDP",
+    "⁹⁹ᵐTc-DTPA"
    ],
    "a": 0,
    "exp": "✅ (A) ⁹⁹ᵐTc-DMSA 可滯留於有功能的腎皮質。瘢痕常呈局部攝取缺損，合併皮質變薄或腎輪廓凹陷。\n❌ (B) ⁹⁹ᵐTc-MAA 靜脈注射後主要分布於肺微血管，用於肺灌注造影。\n❌ (C) ⁹⁹ᵐTc-MDP 結合骨礦物，反映局部骨生成活性。\n❌ (D) ⁹⁹ᵐTc-DTPA 經腎絲球過濾，適合評估過濾功能與排泄動態。\n📚 出處：⁹⁹ᵐTc-DMSA 腎皮質造影與腎瘢痕判讀"
@@ -557,10 +557,10 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "type": "single",
    "q": "臨床上對於放射碘甲狀腺清除（radioiodine thyroid ablation）定義為何？",
    "o": [
-    "甲狀腺功能亢進患者進行口服 131I-NaI 治療後，以手術切除甲狀腺組織",
-    "甲狀腺功能亢進患者以手術切除甲狀腺組織後，進行口服 131I-NaI 治療",
-    "甲狀腺癌患者進行口服 131I-NaI 治療後，以手術切除甲狀腺及癌組織",
-    "甲狀腺癌患者以手術切除甲狀腺及癌組織後，進行口服 131I-NaI 治療"
+    "甲狀腺功能亢進患者進行口服 ¹³¹I-NaI 治療後，以手術切除甲狀腺組織",
+    "甲狀腺功能亢進患者以手術切除甲狀腺組織後，進行口服 ¹³¹I-NaI 治療",
+    "甲狀腺癌患者進行口服 ¹³¹I-NaI 治療後，以手術切除甲狀腺及癌組織",
+    "甲狀腺癌患者以手術切除甲狀腺及癌組織後，進行口服 ¹³¹I-NaI 治療"
    ],
    "a": 3,
    "exp": "✅ (D) 分化型甲狀腺癌先以手術切除甲狀腺及腫瘤，再視適應症口服 ¹³¹I，利用殘餘甲狀腺組織攝碘的能力予以清除。\n❌ (A) 所述為甲狀腺機能亢進症的治療安排，且先給碘後手術。\n❌ (B) 雖然先手術，但疾病是甲狀腺機能亢進，與癌症術後殘餘組織清除的定義不同。\n❌ (C) 癌症術後清除須先完成手術，本項顛倒順序。\n📚 出處：分化型甲狀腺癌術後放射碘殘餘組織清除"
@@ -644,7 +644,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "使用 131I-NaI 進行放射性核種治療的主因為何？",
+   "q": "使用 ¹³¹I-NaI 進行放射性核種治療的主因為何？",
    "o": [
     "可被無功能性的甲狀腺細胞攝取",
     "釋放α射線",
@@ -660,10 +660,10 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "type": "single",
    "q": "下列何種甲狀腺造影可使用低能量多功能型準直儀（low-energy all-purpose, LEAP）進行造影？",
    "o": [
-    "使用 131I 進行甲狀腺攝取率測定與造影",
-    "使用 131I 進行甲狀腺造影診斷甲狀腺異位",
-    "甲狀腺切除後使用 131I 進行全身造影",
-    "使用 99mTc 過鎝酸鹽進行甲狀腺造影以評估囊腫及腫塊"
+    "使用 ¹³¹I 進行甲狀腺攝取率測定與造影",
+    "使用 ¹³¹I 進行甲狀腺造影診斷甲狀腺異位",
+    "甲狀腺切除後使用 ¹³¹I 進行全身造影",
+    "使用 ⁹⁹ᵐTc 過鎝酸鹽進行甲狀腺造影以評估囊腫及腫塊"
    ],
    "a": 3,
    "exp": "✅ (D) ⁹⁹ᵐTc 的主要光子能量約 140 keV，適合使用低能量多功能型準直儀，顯示甲狀腺內過鎝酸鹽的攝取分布。\n❌ (A) ¹³¹I 的主要 γ 光子約 364 keV，使用低能量準直儀造影容易發生隔板穿透。\n❌ (B) 檢查異位甲狀腺並不改變 ¹³¹I 的光子能量，仍須選擇合適的高能量準直儀。\n❌ (C) ¹³¹I 全身掃描同樣須控制高能光子的隔板穿透。\n📚 出處：甲狀腺閃爍造影的核種光子能量與準直儀選擇"
@@ -672,7 +672,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為 131I-OIH 放射藥物測定有效腎血漿流量（ERPF）的正常值（mL/min）？",
+   "q": "下列何者為 ¹³¹I-OIH 放射藥物測定有效腎血漿流量（ERPF）的正常值（mL/min）？",
    "o": [
     "120",
     "240",
@@ -686,7 +686,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "有關 67Ga-citrate 的敘述，下列何者錯誤？",
+   "q": "有關 ⁶⁷Ga-citrate 的敘述，下列何者錯誤？",
    "o": [
     "在血液中主要會與乳鐵蛋白（lactoferrin）結合運送",
     "淚腺、唾液腺的聚積主要是與乳鐵蛋白（lactoferrin）有關",
@@ -702,10 +702,10 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "type": "single",
    "q": "有關核醫檢查建議的核醫製劑及其給與方式，下列組合何者最適合？",
    "o": [
-    "首次穿流核醫心室攝影（first-pass radionuclide ventriculography）：99mTc-MAA，頸靜脈注射99m",
-    "平衡式核醫心室攝影（equilibrium radionuclide ventriculography）： Tc-DTPA，周邊靜脈注射",
-    "腹膜腔靜脈引流管通暢檢查（peritoneal venous shunt patency evaluation）：99mTc-MAA，腹膜腔注射",
-    "腦室腹膜腔引流管通暢檢查（ventriculoperitoneal shunt patency evaluation）：99mTc-DTPA，腰椎穿刺注射"
+    "首次穿流核醫心室攝影（first-pass radionuclide ventriculography）：⁹⁹ᵐTc-MAA，頸靜脈注射",
+    "平衡式核醫心室攝影（equilibrium radionuclide ventriculography）：⁹⁹ᵐTc-DTPA，周邊靜脈注射",
+    "腹膜腔靜脈引流管通暢檢查（peritoneal venous shunt patency evaluation）：⁹⁹ᵐTc-MAA，腹膜腔注射",
+    "腦室腹膜腔引流管通暢檢查（ventriculoperitoneal shunt patency evaluation）：⁹⁹ᵐTc-DTPA，腰椎穿刺注射"
    ],
    "a": 2,
    "exp": "✅ (C) 將 ⁹⁹ᵐTc-MAA 注入腹膜腔，若腹膜腔靜脈引流管通暢，顆粒可進入靜脈並抵達肺微血管，肺部因而顯影。\n❌ (A) MAA 在肺微血管被截留，無法完整追蹤藥團由右心通過肺再到左心。\n❌ (B) DTPA 會離開血管並經腎排泄，平衡式心室攝影通常使用標幟紅血球。\n❌ (D) 腦室腹膜腔引流管通常由其儲液槽注入示蹤劑，以直接觀察沿管引流。\n📚 出處：核醫引流管通暢試驗與心室血池造影的給藥途徑"
@@ -716,7 +716,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "type": "single",
    "q": "有關唾液腺掃描的敘述，下列何者錯誤？",
    "o": [
-    "使用的放射藥品為 131I-NaI",
+    "使用的放射藥品為 ¹³¹I-NaI",
     "有靜態及動態影像",
     "檢查前病人口服過氯酸鉀，會影響唾液攝取放射藥品",
     "注射放射藥物後約 20 分鐘可給病人口服檸檬汁，提高唾液腺分泌"
@@ -730,10 +730,10 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "type": "single",
    "q": "下列何者不適合用於核醫肺通氣（ventilation）檢查？",
    "o": [
-    "99mTc-MAA",
-    "99mTc-DTPA aerosol",
-    "133Xe",
-    "99mTc-Technegas"
+    "⁹⁹ᵐTc-MAA",
+    "⁹⁹ᵐTc-DTPA aerosol",
+    "¹³³Xe",
+    "⁹⁹ᵐTc-Technegas"
    ],
    "a": 0,
    "exp": "✅ (A) ⁹⁹ᵐTc-MAA 經靜脈注射後暫時停留於肺小動脈及微血管，顯示各區血流灌注，無法反映吸入空氣的分布。\n❌ (B) 霧化的 ⁹⁹ᵐTc-DTPA 可經呼吸道吸入，用於肺通氣造影。\n❌ (C) ¹³³Xe 是可吸入的放射性惰性氣體，可觀察通氣與洗出。\n❌ (D) Technegas 是可吸入的鎝標幟超細碳粒，可顯示肺通氣分布。\n📚 出處：肺通氣與灌注掃描的示蹤劑及給藥途徑"
@@ -744,10 +744,10 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "type": "single",
    "q": "一般雙相胃排空核醫檢查所使用的核醫藥物為何？",
    "o": [
-    "111In-DTPA 和 99mTc-sulfur colloid99m 99m",
-    "Tc-sulfur colloid 和 Tc-DTPA",
-    "99mTc- DTPA 和 99mTc-pertechnetate",
-    "111In- DTPA 和 99mTc-pertechnetate"
+    "¹¹¹In-DTPA 和 ⁹⁹ᵐTc-sulfur colloid",
+    "⁹⁹ᵐTc-sulfur colloid 和 ⁹⁹ᵐTc-DTPA",
+    "⁹⁹ᵐTc- DTPA 和 ⁹⁹ᵐTc-pertechnetate",
+    "¹¹¹In- DTPA 和 ⁹⁹ᵐTc-pertechnetate"
    ],
    "a": 0,
    "exp": "✅ (A) ¹¹¹In-DTPA 混入液體，⁹⁹ᵐTc-硫膠體固定於固體餐中。兩核種光子能量不同，可分別量測液相與固相的胃排空。\n❌ (B) 兩者都標幟 ⁹⁹ᵐTc，同時檢查時無法用能窗區分兩相。\n❌ (C) 兩者核種相同，且游離過鎝酸鹽無法穩定標記固體餐。\n❌ (D) 兩種核種可區分，但游離過鎝酸鹽不能取代固定在固體餐中的硫膠體。\n📚 出處：雙核種固液雙相胃排空閃爍造影"
@@ -756,7 +756,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "使用膽道閃爍攝影診斷成人急性膽囊炎時，99mTc-DISIDA 的注射劑量可依血中何種物質之濃度作調整？",
+   "q": "使用膽道閃爍攝影診斷成人急性膽囊炎時，⁹⁹ᵐTc-DISIDA 的注射劑量可依血中何種物質之濃度作調整？",
    "o": [
     "白蛋白",
     "α-胎兒球蛋白",
@@ -770,7 +770,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "在 99mTc-IDA 膽囊造影檢查中，靜脈注射嗎啡（morphine）的最主要作用為何？",
+   "q": "在 ⁹⁹ᵐTc-IDA 膽囊造影檢查中，靜脈注射嗎啡（morphine）的最主要作用為何？",
    "o": [
     "增進腸道蠕動",
     "收縮膽囊",
@@ -870,7 +870,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "I 標幟下列何種物質時，可用同位素交換法？",
+   "q": "¹²⁵I 標幟下列何種物質時，可用同位素交換法？",
    "o": [
     "insulin",
     "T3",
@@ -912,12 +912,12 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "223Ra 衰變後的子核種，不包括下列何者？",
+   "q": "²²³Ra 衰變後的子核種，不包括下列何者？",
    "o": [
-    "219Rn",
-    "215At",
-    "211Pb",
-    "207Pb"
+    "²¹⁹Rn",
+    "²¹⁵At",
+    "²¹¹Pb",
+    "²⁰⁷Pb"
    ],
    "a": 1
   },
@@ -925,12 +925,12 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "有關 90Y-DOTATOC 治療神經內分泌腫瘤患者，下列敘述何者錯誤？",
+   "q": "有關 ⁹⁰Y-DOTATOC 治療神經內分泌腫瘤患者，下列敘述何者錯誤？",
    "o": [
-    "90Y 為主要釋放β射線之放射核種",
+    "⁹⁰Y 為主要釋放β射線之放射核種",
     "DOTATOC 為體抑素（somatostatin）之類似物",
-    "Y-DOTATOC 治療後，因其微量之加馬射線可以藉由全身造影以瞭解藥物之生物分布",
-    "90Y-DOTATOC 治療前，可以先用 111In 體抑素受體類似物（somatostatin analogue）進行造影以測定腫瘤可能之吸收情形"
+    "⁹⁰Y-DOTATOC 治療後，因其微量之加馬射線可以藉由全身造影以瞭解藥物之生物分布",
+    "⁹⁰Y-DOTATOC 治療前，可以先用 ¹¹¹In 體抑素受體類似物（somatostatin analogue）進行造影以測定腫瘤可能之吸收情形"
    ],
    "a": 2,
    "exp": "✅ (C) ⁹⁰Y 缺乏適合常規全身閃爍造影的特徵 γ 射線。治療後可利用 β 粒子產生的制動輻射，或極少量內成對生成事件所產生的互毀光子造影。\n❌ (A) ⁹⁰Y 的主要治療輻射為 β⁻ 粒子。\n❌ (B) DOTATOC 含體抑素類似胜肽，可與腫瘤的體抑素受體結合。\n❌ (D) ¹¹¹In 標幟的受體配體可於治療前評估病灶是否攝取此類胜肽。\n📚 出處：胜肽受體放射核種治療與 ⁹⁰Y 治療後造影機制"
@@ -939,7 +939,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是 90Y 微球體肝臟腫瘤放射栓塞治療之常見副作用？",
+   "q": "下列何者不是 ⁹⁰Y 微球體肝臟腫瘤放射栓塞治療之常見副作用？",
    "o": [
     "輻射性肺炎",
     "胃腸潰瘍",
@@ -954,10 +954,10 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "type": "single",
    "q": "下列何者不適用於骨痛治療？",
    "o": [
-    "153Sm-EDTMP",
-    "131I-MIBG",
-    "186Re-HEDP",
-    "89Sr-SrCl2"
+    "¹⁵³Sm-EDTMP",
+    "¹³¹I-MIBG",
+    "¹⁸⁶Re-HEDP",
+    "⁸⁹Sr-SrCl2"
    ],
    "a": 1,
    "exp": "✅ (B) ¹³¹I-MIBG 藉正腎上腺素轉運體進入特定神經內分泌腫瘤，缺乏對骨形成區的選擇性，並非常規骨轉移疼痛緩解製劑。\n❌ (A) ¹⁵³Sm-EDTMP 可結合活躍造骨處的骨礦物，用於緩解骨轉移疼痛。\n❌ (C) ¹⁸⁶Re-HEDP 具有骨親和性，可將治療輻射帶到造骨性病灶。\n❌ (D) ⁸⁹Sr²⁺ 是鈣的類似物，可聚集在骨生成旺盛處。\n📚 出處：骨轉移疼痛緩解治療的骨親和性放射藥物"
@@ -1067,9 +1067,9 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "type": "single",
    "q": "下列何種放射同位素用塑膠注射筒就能有效的屏蔽？",
    "o": [
-    "67Ga",
-    "133Xe",
-    "89Sr",
+    "⁶⁷Ga",
+    "¹³³Xe",
+    "⁸⁹Sr",
     "131I"
    ],
    "a": 2
@@ -1108,7 +1108,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "某人施打 Tc 標幟的核醫藥物，6 小時後在體內的活度降為初始活度的四分之一，則其生物半衰期為多少小時？",
+   "q": "某人施打 ⁹⁹ᵐTc 標幟的核醫藥物，6 小時後在體內的活度降為初始活度的四分之一，則其生物半衰期為多少小時？",
    "o": [
     "3",
     "6",

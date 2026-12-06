@@ -354,12 +354,12 @@ window.APP_EXAM_PAPERS['aud-103-2-aud1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "分貝（decibel，dB）可為音壓（pressure，P）的函數來轉換。假設有兩聲音，音壓分別為 P1 及 P2，其分貝轉換之方程式為下列何者？（log, logarithm）",
+   "q": "分貝（decibel，dB）可為音壓（pressure，P）的函數來轉換。假設有兩聲音，音壓分別為 P₁ 及 P₂，其分貝轉換之方程式為下列何者？（log, logarithm）",
    "o": [
-    "dB = 10 log(P1 / P2)",
-    "dB = 20 log(P1 / P2)",
-    "dB = 20 log(P1 / P2)²",
-    "dB = 30 log(P1 / P2)"
+    "dB = 10 log(P₁ / P₂)",
+    "dB = 20 log(P₁ / P₂)",
+    "dB = 20 log(P₁ / P₂)²",
+    "dB = 30 log(P₁ / P₂)"
    ],
    "a": 1,
    "exp": "✅ (B) 功率比換算為分貝時取 10 倍常用對數。在相同聲阻抗下，功率比等於音壓比的平方，因此 10 log₁₀[(P1/P2)²]＝20 log₁₀(P1/P2)。\n❌ (A) 係數 10 適用於功率比，直接代入音壓比會使分貝差減半。\n❌ (C) 係數 20 已反映音壓與功率的平方關係，再將音壓比平方會重複計算。\n❌ (D) 音壓比的平方取對數後會產生因數 2，因此係數為 10×2＝20，並非 30。\n📚 出處：聲學基本概念「音壓位準差與分貝換算」"
@@ -523,10 +523,10 @@ window.APP_EXAM_PAPERS['aud-103-2-aud1'] = {
    "type": "single",
    "q": "校準外罩式耳機（supra-aural earphone）與插入式耳機（insert earphone），分別需要使用下列何種耦合器（coupler）？",
    "o": [
-    "2 cm3 and 4 cm3",
-    "2 cm3 and 6 cm3",
-    "6 cm3 and 4 cm3",
-    "6 cm3 and 2 cm3"
+    "2 cm³ and 4 cm³",
+    "2 cm³ and 6 cm³",
+    "6 cm³ and 4 cm³",
+    "6 cm³ and 2 cm³"
    ],
    "a": 3,
    "exp": "✅ (D) 傳統校準配置中，壓耳式耳機使用 6 cm³ 耦合器，插入式耳機使用 2 cm³ 耦合器，兩者須分別採用相應的參考值。\n❌ (A) 壓耳式應配 6 cm³，插入式也未配到 2 cm³。\n❌ (B) 兩種容積都出現了，但配對順序顛倒。\n❌ (C) 前者 6 cm³ 正確，後者應為 2 cm³。\n📚 出處：氣導耳機的標準聲學耦合器與校準"

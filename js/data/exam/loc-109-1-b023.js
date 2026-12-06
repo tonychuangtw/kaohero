@@ -320,7 +320,7 @@ window.APP_EXAM_PAPERS['loc-109-1-b023'] = {
    "type": "single",
    "q": "關於快速排序法（quick sort）的敘述，下列何者錯誤？",
    "o": [
-    "在最差情況下（worst case）的時間複雜度為 O(n2)",
+    "在最差情況下（worst case）的時間複雜度為 O(n²)",
     "在最佳情況下（best case）的時間複雜度為 O(n log n)",
     "基準值（pivot）的選擇與時間複雜度無關",
     "使用分而治之法則（divide and conquer）"

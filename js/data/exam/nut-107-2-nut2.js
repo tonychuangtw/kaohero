@@ -121,7 +121,7 @@ window.APP_EXAM_PAPERS['nut-107-2-nut2'] = {
    "type": "single",
    "q": "下列關於素食的敘述，何者錯誤？",
    "o": [
-    "素食者（vegetarians）易有維生素 B12、鐵及鈣質不足的問題",
+    "素食者（vegetarians）易有維生素 B₁₂、鐵及鈣質不足的問題",
     "吃純素（vegan diet）僅能吃植物性食物及乳製品",
     "吃純素（vegan diet）可利用蛋白質互補方式得到完整的必需胺基酸",
     "吃蛋奶素（lacto-ovo-vegetarians）的營養缺乏問題較吃純素（vegan diet）少"
@@ -301,7 +301,7 @@ window.APP_EXAM_PAPERS['nut-107-2-nut2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "王先生因維生素 B3 缺乏而出現癩皮病（pellagra），下列何者不屬於癩皮病的典型臨床症狀？",
+   "q": "王先生因維生素 B₃ 缺乏而出現癩皮病（pellagra），下列何者不屬於癩皮病的典型臨床症狀？",
    "o": [
     "脫水（dehydration）",
     "腹瀉（diarrhea）",
@@ -415,10 +415,10 @@ window.APP_EXAM_PAPERS['nut-107-2-nut2'] = {
    "type": "single",
    "q": "下列有關飲食中鐵在小腸的吸收，何者正確？",
    "o": [
-    "血基質鐵（heme iron）必須在腸道中水解，釋出 Fe2+方能吸收",
-    "Fe3+與 Fe2+ 吸收效率相當",
-    "肝血蛋白（hephaestin）在小腸細胞的基底膜（basolateral membrane）協助將 Fe2+轉變成 Fe3+",
-    "運鐵蛋白（transferrin）在血液中協助運送 Fe2+"
+    "血基質鐵（heme iron）必須在腸道中水解，釋出 Fe²⁺方能吸收",
+    "Fe³⁺與 Fe²⁺ 吸收效率相當",
+    "肝血蛋白（hephaestin）在小腸細胞的基底膜（basolateral membrane）協助將 Fe²⁺轉變成 Fe³⁺",
+    "運鐵蛋白（transferrin）在血液中協助運送 Fe²⁺"
    ],
    "a": 2,
    "exp": "✅ (C) 小腸細胞基底膜上的 hephaestin（肝血蛋白）將 Fe²⁺ 氧化為 Fe³⁺，再由 transferrin 運送。\n❌ (A) 血基質鐵可直接以 heme 形式吸收，不需先水解為 Fe²⁺。\n❌ (B) Fe²⁺ 吸收效率明顯高於 Fe³⁺，兩者不相當。\n❌ (D) 運鐵蛋白在血液中運送的是 Fe³⁺，不是 Fe²⁺。\n📚 出處：鐵吸收機制；hephaestin 氧化 Fe²⁺ 為 Fe³⁺，transferrin 運送 Fe³⁺"
@@ -444,7 +444,7 @@ window.APP_EXAM_PAPERS['nut-107-2-nut2'] = {
    "q": "有關微量元素與生理功能關係之敘述，下列何者錯誤？",
    "o": [
     "Se 是穀胱甘肽過氧化酶（glutathione peroxidase）的輔因子",
-    "Cl-可以維持胃液的酸性",
+    "Cl⁻可以維持胃液的酸性",
     "Co 是 Lysyl oxidase 的輔因子",
     "Cr 與葡萄糖耐受因子（glucose tolerance factor）有關"
    ],

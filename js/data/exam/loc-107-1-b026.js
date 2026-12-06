@@ -35,10 +35,10 @@ window.APP_EXAM_PAPERS['loc-107-1-b026'] = {
    "type": "single",
    "q": "根據坎-殷高-普利洛（Cahn-Ingold-Prelog）命名系統，下列那一取代具有最高優先性？",
    "o": [
-    "–NH2",
-    "–NHCH3",
-    "–CH2NH2",
-    "–CH2NHCH3"
+    "–NH₂",
+    "–NHCH₃",
+    "–CH₂NH₂",
+    "–CH₂NHCH₃"
    ],
    "a": 1,
    "exp": "✅ (B) 先比較第一原子：−NH₂ 與 −NHCH₃ 的 N（原子序 7）優於 −CH₂− 的 C；再比較 N 上的取代原子，−NHCH₃ 為 (C, H) 勝過 −NH₂ 的 (H, H)。\n❌ (A) −NH₂ 的 N 上取代原子次序較低。\n❌ (C) 第一原子為碳，次序低於氮。\n❌ (D) 第一原子同為碳，次序低於氮。\n📚 出處：Cahn-Ingold-Prelog 次序規則。"
@@ -288,10 +288,10 @@ window.APP_EXAM_PAPERS['loc-107-1-b026'] = {
    "type": "single",
    "q": "那一反應試劑適用於下列反應？ClCO2HCO2H",
    "o": [
-    "1. SOCl2, 2.H2O",
+    "1. SOCl₂, 2.H₂O",
     "HCl",
-    "少量 P, Cl2",
-    "ZnCl2"
+    "少量 P, Cl₂",
+    "ZnCl₂"
    ],
    "a": 2,
    "exp": "✅ (C) 由羧酸得 α-氯羧酸，係 Hell-Volhard-Zelinsky 反應，試劑為少量磷（或 PBr₃）與鹵素。\n❌ (A) SOCl₂ 後水解只會回到原羧酸。\n❌ (B) HCl 不能使 α-碳鹵化。\n❌ (D) ZnCl₂ 為路易士酸催化劑，不用於此反應。\n📚 出處：Hell-Volhard-Zelinsky 反應。"
@@ -344,10 +344,10 @@ window.APP_EXAM_PAPERS['loc-107-1-b026'] = {
    "type": "single",
    "q": "下列那一個是碳酸酯（carbonate ester）的通式代表？",
    "o": [
-    "RCO2R'",
-    "ROCO2R'",
+    "RCO₂R'",
+    "ROCO₂R'",
     "RCOR'",
-    "RNHCO2R'"
+    "RNHCO₂R'"
    ],
    "a": 1,
    "exp": "✅ (B) 碳酸酯的通式為 R−O−CO−O−R′，碳上連接兩個烷氧基。\n❌ (A) RCO₂R′ 為一般的羧酸酯。\n❌ (C) RCOR′ 為酮。\n❌ (D) RNHCO₂R′ 為胺基甲酸酯。\n📚 出處：羧酸衍生物的分類。"
@@ -358,10 +358,10 @@ window.APP_EXAM_PAPERS['loc-107-1-b026'] = {
    "type": "single",
    "q": "那一化合物在 NaOH 水溶液中進行水解速率最快？",
    "o": [
-    "CH3CH2OCH2CH3",
-    "CH3CO2CH3",
-    "CH3CONH2",
-    "(CH3CO)2O"
+    "CH₃CH₂OCH₂CH₃",
+    "CH₃CO₂CH₃",
+    "CH₃CONH₂",
+    "(CH₃CO)₂O"
    ],
    "a": 3,
    "exp": "✅ (D) 酸酐的離去基為羧酸根，離去能力最佳，羰基反應活性最高，水解最快。\n❌ (A) 醚在鹼性水溶液中不水解。\n❌ (B) 酯的活性低於酸酐。\n❌ (C) 醯胺的活性最低。\n📚 出處：羧酸衍生物的反應活性順序。"

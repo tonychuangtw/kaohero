@@ -49,10 +49,10 @@ window.APP_EXAM_PAPERS['nut-108-1-nut1'] = {
    "type": "single",
    "q": "胃分泌氫離子要靠下列何種運輸蛋白？",
    "o": [
-    "H+ / K+- ATPase",
-    "Na+ / K+- ATPase",
-    "Na+ / Cl- - ATPase",
-    "H+ / Cl- - ATPase"
+    "H⁺ / K⁺- ATPase",
+    "Na⁺ / K⁺- ATPase",
+    "Na⁺ / Cl⁻ - ATPase",
+    "H⁺ / Cl⁻ - ATPase"
    ],
    "a": 0,
    "exp": "✅ (A) 胃壁細胞分泌H+主要是靠頂端膜上的H+/K+-ATPase（質子泵），以交換方式將H+與K+互換並消耗ATP。\n❌ (B) Na+/K+-ATPase存在於多數細胞基底側膜，維持細胞內外Na+、K+梯度，非胃酸分泌的直接氫離子泵。\n❌ (C) 人體無Na+/Cl--ATPase之主要運輸蛋白。\n❌ (D) 無H+/Cl--ATPase，Cl-由氯離子通道伴隨H+排出。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》胃液分泌章節；生理學胃腸道單元。"
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['nut-108-1-nut1'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "某病患的動脈血 pH＝7.23、［HCO3-］＝15 mEq/L、PCO2＝37 mmHg，則下列何者為該病患最可能之情況？",
+   "q": "某病患的動脈血 pH＝7.23、［HCO₃⁻］＝15 mEq/L、PCO2＝37 mmHg，則下列何者為該病患最可能之情況？",
    "o": [
     "呼吸性酸中毒",
     "呼吸性鹼中毒",
@@ -257,9 +257,9 @@ window.APP_EXAM_PAPERS['nut-108-1-nut1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "血液中的 CO2 大部分以下列何種型態存在？",
+   "q": "血液中的 CO₂ 大部分以下列何種型態存在？",
    "o": [
-    "溶解態 CO2",
+    "溶解態 CO₂",
     "重碳酸根離子（bicarbonate）",
     "碳醯胺基血紅素（carbaminohemoglobin）",
     "一氧化碳血紅素（carboxyhemoglobin）"
@@ -444,7 +444,7 @@ window.APP_EXAM_PAPERS['nut-108-1-nut1'] = {
     "GTP",
     "pyridoxal phosphate",
     "ADP",
-    "NAD+"
+    "NAD⁺"
    ],
    "a": 0,
    "exp": "✅ (A) GTP 為哺乳類 glutamate dehydrogenase 的變構抑制劑（負調節物），ADP 與 NAD+ 則為其活化劑，代表能量充足時抑制胺基酸氧化。\n❌ (B) Pyridoxal phosphate（PLP）為輔酶而非抑制劑，參與轉胺作用。\n❌ (C) ADP 為 glutamate dehydrogenase 的變構活化劑，促進胺基酸分解。\n❌ (D) NAD+ 為該酵素的氧化輔酶（受質），非抑制物。\n📚 出處：Lehninger《Principles of Biochemistry》胺基酸氧化與尿素循環章節。"
@@ -523,12 +523,12 @@ window.APP_EXAM_PAPERS['nut-108-1-nut1'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "1 分子乙醯-輔酶 A（acetyl CoA）經一個檸檬酸循環代謝生成 CO2 的過程，可產生多少分子 NADH和 FADH2？",
+   "q": "1 分子乙醯-輔酶 A（acetyl CoA）經一個檸檬酸循環代謝生成 CO₂ 的過程，可產生多少分子 NADH和 FADH₂？",
    "o": [
-    "2 NADH 和 1 FADH2",
-    "2 NADH 和 2 FADH2",
-    "3 NADH 和 1 FADH2",
-    "1 NADH 和 2 FADH2"
+    "2 NADH 和 1 FADH₂",
+    "2 NADH 和 2 FADH₂",
+    "3 NADH 和 1 FADH₂",
+    "1 NADH 和 2 FADH₂"
    ],
    "a": 2,
    "exp": "✅ (C) 1 分子 acetyl CoA 進入檸檬酸循環一輪，產生 3 NADH、1 FADH2、1 GTP 與 2 CO2。\n❌ (A) 2 NADH 和 1 FADH2 並非一輪循環之正確產量。\n❌ (B) 2 NADH 和 2 FADH2 錯誤，FADH2 一輪只產生 1 分子。\n❌ (D) 1 NADH 和 2 FADH2 錯誤，NADH 一輪應為 3 分子。\n📚 出處：Lehninger《Principles of Biochemistry》檸檬酸循環章節；Guyton & Hall 代謝單元。"

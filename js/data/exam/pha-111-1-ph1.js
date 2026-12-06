@@ -305,8 +305,8 @@ window.APP_EXAM_PAPERS['pha-111-1-ph1'] = {
    "q": "Milrinone 具有強心作用可用於心衰竭治療，但亦容易引發心律不整，其作用機制為何？",
    "o": [
     "cardiac myosin activator",
-    "calcium channel activator+ +",
-    "Na /K pump inhibitor",
+    "calcium channel activator",
+    "Na⁺/K⁺ pump inhibitor",
     "phosphodiesterase isozyme 3（PDE3）inhibitor"
    ],
    "a": 3,
@@ -1043,7 +1043,7 @@ window.APP_EXAM_PAPERS['pha-111-1-ph1'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "PARP 抑制劑均具有 benzamide 藥效基團，主要用於模擬 NAD+之何種結構？",
+   "q": "PARP 抑制劑均具有 benzamide 藥效基團，主要用於模擬 NAD⁺之何種結構？",
    "o": [
     "adenosine",
     "nicotinamide",

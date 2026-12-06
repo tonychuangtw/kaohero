@@ -555,7 +555,7 @@ window.APP_EXAM_PAPERS['dtt-110-2-dtt3'] = {
    "o": [
     "聚合過程中需混合單體（monomer）粉末與聚體（polymer）液體",
     "粉末的主要成分為甲基丙烯酸甲酯樹脂（methyl methacrylate resin）",
-    "樹脂填入（packing）過程中，使用油壓機試壓以 40 kgf/cm2 為初始壓力",
+    "樹脂填入（packing）過程中，使用油壓機試壓以 40 kgf/cm² 為初始壓力",
     "呈現柔軟且拉絲狀態的團狀期（dough stage）樹脂較適合填入"
    ],
    "a": 3

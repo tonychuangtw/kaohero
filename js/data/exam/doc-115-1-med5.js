@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "86 歲男性病患因意識不清被送往急診室，到院呈重度昏迷，理學檢查血壓 120/78 mmHg，心跳每分鐘 82 次， 呼吸每分鐘 12 次，體溫 36.5℃，兩眼瞳孔等距 0.4 公分，Glasgow coma scale：E1M1V1，血清生化檢查： + - + glucose 92 mg/dL，ethanol＜10 mg/dL，Na 136 mEq/L，Cl 102 mEq/L，K 3.9 mEq/L，Ca 14.6 mg/dL， BUN 38 mg/dL，creatinine 1.4 mg/dL，SGOT 32 μIU/L，SGPT 24 μIU/L，下列何項處置最不適當？",
+   "q": "86 歲男性病患因意識不清被送往急診室，到院呈重度昏迷，理學檢查血壓 120/78 mmHg，心跳每分鐘 82 次， 呼吸每分鐘 12 次，體溫 36.5℃，兩眼瞳孔等距 0.4 公分，Glasgow coma scale：E1M1V1，血清生化檢查： glucose 92 mg/dL，ethanol＜10 mg/dL，Na⁺ 136 mEq/L，Cl⁻ 102 mEq/L，K⁺ 3.9 mEq/L，Ca 14.6 mg/dL， BUN 38 mg/dL，creatinine 1.4 mg/dL，SGOT 32 μIU/L，SGPT 24 μIU/L，下列何項處置最不適當？",
    "o": [
     "應檢驗血清磷及副甲狀腺素（PTH）以鑑別高血鈣症",
     "應給與大量生理食鹽水灌注再給與 thiazide",
@@ -694,8 +694,8 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "q": "2 歲男童因反覆無痛性大量暗紅色便（melena）至急診就醫。理學檢查穩定，腹部軟，無壓痛。實驗室顯示 輕度貧血。懷疑 Meckel diverticulum。下列那一項初步處置或診斷方式最適當？",
    "o": [
     "腹部 X 光可確定是否為 Meckel diverticulum 出血",
-    "立即行小腸攝影檢查確認病灶位置 99m",
-    "Tc-pertechnetate 掃描檢查異位胃黏膜",
+    "立即行小腸攝影檢查確認病灶位置",
+    "⁹⁹ᵐTc-pertechnetate 掃描檢查異位胃黏膜",
     "安排腹腔鏡立即切除並送病理以確認診斷"
    ],
    "a": 2,

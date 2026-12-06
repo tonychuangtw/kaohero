@@ -382,7 +382,7 @@ window.APP_EXAM_PAPERS['nur-106-4-nur2'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "動脈血液氣體分析結果：pH 值：7.28，PaCO2：48 mmHg，PaO2：66 mmHg，HCO3-：23 mEq/L，BE：-1，SaO2：81%，下列何者正確？",
+   "q": "動脈血液氣體分析結果：pH 值：7.28，PaCO₂：48 mmHg，PaO₂：66 mmHg，HCO₃⁻：23 mEq/L，BE：-1，SaO₂：81%，下列何者正確？",
    "o": [
     "呼吸性酸中毒",
     "呼吸性鹼中毒",

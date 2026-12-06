@@ -568,9 +568,9 @@ window.APP_EXAM_PAPERS['nut-104-1-nut1'] = {
    "q": "下列何者可同時抑制異檸檬酸去氫酶（isocitrate dehydrogenase）和 α-酮戊二酸去氫酶（α-ketoglutaratedehydrogenase）二者活性？",
    "o": [
     "acetyl-CoA",
-    "Zn2+",
+    "Zn²⁺",
     "NADH",
-    "Mg2+"
+    "Mg²⁺"
    ],
    "a": 2,
    "exp": "✅ (C) NADH 為 TCA 循環中 isocitrate dehydrogenase 與 α-ketoglutarate dehydrogenase 之共同產物，可透過負回饋同時抑制此二酵素活性。\n❌ (A) acetyl-CoA 主要抑制 pyruvate dehydrogenase 與 citrate synthase，非同時抑制此二酵素。\n❌ (B) Zn2+ 並非此二酵素之主要共同抑制劑。\n❌ (D) Mg2+ 為多種 TCA 酵素所需之輔因子，反而促進活性。\n📚 出處：Lehninger《Principles of Biochemistry》檸檬酸循環調控章節。"

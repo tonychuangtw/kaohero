@@ -653,9 +653,9 @@ window.APP_EXAM_PAPERS['pha-115-2-ph1'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下列有關 tolcapone 之敘述，何者錯誤？+2",
+   "q": "下列有關 tolcapone 之敘述，何者錯誤？",
    "o": [
-    "其 catechol 結構可與 COMT 之 Mg 產生交互作用",
+    "其 catechol 結構可與 COMT 之 Mg⁺²產生交互作用",
     "肝功能不良患者忌用",
     "可產生 glucuronide 代謝物",
     "不可逆抑制 COMT"

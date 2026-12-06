@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['mid-115-2-mid2'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "為一位 BMI 為 15 kg/m 的成年人執行 ketorolac（Keto ）10 mg I.M. St.醫囑，下列何者最適當？",
+   "q": "為一位 BMI 為 15 kg/m² 的成年人執行 ketorolac（Keto®）10 mg I.M. St.醫囑，下列何者最適當？",
    "o": [
     "應採預留氣泡法並 90 度垂直注入肌肉",
     "應選擇號碼數小，管徑細且短的針頭",

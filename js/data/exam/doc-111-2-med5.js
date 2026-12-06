@@ -330,10 +330,10 @@ window.APP_EXAM_PAPERS['doc-111-2-med5'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "有關主動脈瓣或二尖瓣狹窄之敘述，下列何者錯誤？ 2",
+   "q": "有關主動脈瓣或二尖瓣狹窄之敘述，下列何者錯誤？",
    "o": [
-    "主動脈瓣開口小於 1 cm ，且走路會喘，可建議置換",
-    "二尖瓣開口小於 1.5 cm2，使用二尖瓣氣球擴張成效不佳，應該建議置換",
+    "主動脈瓣開口小於 1 cm²，且走路會喘，可建議置換",
+    "二尖瓣開口小於 1.5 cm²，使用二尖瓣氣球擴張成效不佳，應該建議置換",
     "現在對主動脈瓣及二尖瓣狹窄皆有成熟且經核准之經導管置換瓣膜技術，以減少手術風險",
     "主動脈瓣狹窄比二尖瓣狹窄惡化進展快，猝死死亡率也高"
    ],
@@ -557,7 +557,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med5'] = {
    "q": "一位 55 歲女性罹患高血壓多年，經 saline loading test 確診為原發性多醛酮症（primary hyperaldosteronism），為 了排除是 bilateral adrenal hyperplasia，下列定位檢查何者較不適當？",
    "o": [
     "thin-cut adrenal computed tomography（CT）scan",
-    "131I-6β-iodomethyl noriodocholesterolscintigraphy（NP-59）",
+    "¹³¹I-6β-iodomethyl noriodocholesterolscintigraphy（NP-59）",
     "selective adrenal vein sampling",
     "metaiodobenzylguanidine（MIBG）scan"
    ],

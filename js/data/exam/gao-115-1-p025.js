@@ -401,7 +401,7 @@ window.APP_EXAM_PAPERS['gao-115-1-p025'] = {
    "o": [
     "泌乳素（Prolactin）",
     "雌二醇",
-    "前列腺素 E2（Prostagladin E2）",
+    "前列腺素 E₂（Prostagladin E₂）",
     "孕酮"
    ],
    "a": 0,

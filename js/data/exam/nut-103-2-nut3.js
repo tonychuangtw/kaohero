@@ -501,8 +501,8 @@ window.APP_EXAM_PAPERS['nut-103-2-nut3'] = {
    "o": [
     "維生素 A、D",
     "維生素 D、K",
-    "維生素 B1、D",
-    "維生素 B6、D"
+    "維生素 B₁、D",
+    "維生素 B₆、D"
    ],
    "a": 1,
    "exp": "✅ (B) COPD 病人常因使用類固醇、日照不足及骨質疏鬆風險，需補充 vitamin D；vitamin K 亦與骨代謝及凝血相關，故選 D、K。\n❌ (A) vitamin A 非 COPD 常規需額外補充者，且過量有毒性。\n❌ (C) vitamin B1 非 COPD 特定補充重點。\n❌ (D) vitamin B6 非 COPD 主要補充維生素。\n📚 出處：膳食療養學「呼吸系統疾病營養」章節：COPD 營養照護"

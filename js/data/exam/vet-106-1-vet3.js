@@ -311,7 +311,7 @@ window.APP_EXAM_PAPERS['vet-106-1-vet3'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列何者直接負責血鈣之調控？①副甲狀腺素（parathormone） ②vitamin D2 ③calcitriol ④抑鈣素（calcitonin） ⑤攝入之鈣量",
+   "q": "下列何者直接負責血鈣之調控？①副甲狀腺素（parathormone） ②vitamin D₂ ③calcitriol ④抑鈣素（calcitonin） ⑤攝入之鈣量",
    "o": [
     "②④⑤",
     "①③④",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['vet-106-1-vet3'] = {
    "o": [
     "HDL約占全部脂蛋白的50～75％",
     "HDL是最大且密度最小的脂蛋白",
-    "約有50％健康犬隻在電泳圖α2 區上有一個HDL條帶",
+    "約有50％健康犬隻在電泳圖α₂ 區上有一個HDL條帶",
     "貓隻具有3個HDL條帶"
    ],
    "a": 1
@@ -1101,7 +1101,7 @@ window.APP_EXAM_PAPERS['vet-106-1-vet3'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "犬血液pH值顯著上升、PaCO2正常、HCO3-略微上升、HCO3-/H2CO3比顯著上升，依前述結果判斷其可能為：",
+   "q": "犬血液pH值顯著上升、PaCO₂正常、HCO₃⁻略微上升、HCO₃⁻/H₂CO₃比顯著上升，依前述結果判斷其可能為：",
    "o": [
     "呼吸性酸中毒",
     "呼吸性鹼中毒",
@@ -1117,8 +1117,8 @@ window.APP_EXAM_PAPERS['vet-106-1-vet3'] = {
    "type": "single",
    "q": "承上題，欲緩解上述變化需進行何種代償作用？",
    "o": [
-    "腎排泄H+，重吸收HCO3-",
-    "腎增加H+的保存與HCO3-的排除",
+    "腎排泄H⁺，重吸收HCO₃⁻",
+    "腎增加H⁺的保存與HCO₃⁻的排除",
     "加速呼吸",
     "緩慢呼吸"
    ],

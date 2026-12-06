@@ -33,9 +33,9 @@ window.APP_EXAM_PAPERS['doc-104-1-med3'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "一位 88 歲男性有攝護腺肥大病史，主訴近半年來體能衰退很多，身體虛弱，3 個月前曾因近乎昏厥（near syncope）送至急診處，心跳較慢約 58/min，規則，抽血發現 Na+ 124 mmol/L，Troponin I＜0.012 ng/mL。 病人無高血壓、糖尿病、抽菸、心絞痛及呼吸困難病史，安排核子醫學掃描，心臟超音波及 24 小時 心電圖檢查均正常。一個月前全身無力更加重且有嚴重便秘，又至急診，身體檢查無呼吸困難，無脫 水或四肢水腫。血中 Na+ 104 mmol/L，其他生化檢查：Cr 1.0 mg/dL，BUN 15.3 mg/dL，K+ 5.4 mmol/L， Ca2+ 2.07 mmol/L，albumin 4.7 g/dL，blood sugar 113 mg/dL。下列敘述何者錯誤？",
+   "q": "一位 88 歲男性有攝護腺肥大病史，主訴近半年來體能衰退很多，身體虛弱，3 個月前曾因近乎昏厥（near syncope）送至急診處，心跳較慢約 58/min，規則，抽血發現 Na⁺ 124 mmol/L，Troponin I＜0.012 ng/mL。 病人無高血壓、糖尿病、抽菸、心絞痛及呼吸困難病史，安排核子醫學掃描，心臟超音波及 24 小時 心電圖檢查均正常。一個月前全身無力更加重且有嚴重便秘，又至急診，身體檢查無呼吸困難，無脫 水或四肢水腫。血中 Na⁺ 104 mmol/L，其他生化檢查：Cr 1.0 mg/dL，BUN 15.3 mg/dL，K⁺ 5.4 mmol/L， Ca²⁺ 2.07 mmol/L，albumin 4.7 g/dL，blood sugar 113 mg/dL。下列敘述何者錯誤？",
    "o": [
-    "此病人住院時 serum osmolality 為 248 mOsmol/kg H2O，urine osmolality 為 369 mOsmol/kg H2O，因 此屬於 low osmolality 的 hyponatremia",
+    "此病人住院時 serum osmolality 為 248 mOsmol/kg H₂O，urine osmolality 為 369 mOsmol/kg H₂O，因 此屬於 low osmolality 的 hyponatremia",
     "病人無 edema，為 euvolemic status，因此病因不會是心臟衰竭或肝腎病變",
     "病人 cortisol 23.3 μg/dL，ACTH 13.9 pg/mL，因此病因不是 cortisol deficiency",
     "病人 hsTSH 66.7 μIU/mL，因此病因為 hyperthyroidism"
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med3'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "一位 70 歲男性病人因肺炎住進加護病房，經插氣管內管，給予氧氣和呼吸器輔助呼吸後，動脈血檢 查（給予 FiO2 60%）PaO2 = 60 mmHg，PaCO2 = 32 mmHg，pH = 7.38，胸部 X 光片顯示兩側肺炎浸 潤明顯，下列敘述和處置何者最正確？",
+   "q": "一位 70 歲男性病人因肺炎住進加護病房，經插氣管內管，給予氧氣和呼吸器輔助呼吸後，動脈血檢 查（給予 FiO₂ 60%）PaO₂ = 60 mmHg，PaCO₂ = 32 mmHg，pH = 7.38，胸部 X 光片顯示兩側肺炎浸 潤明顯，下列敘述和處置何者最正確？",
    "o": [
     "病況尚未演變成急性呼吸窘迫症候群（acute respiratory distress syndrome，ARDS）",
     "呼吸器初始設定建議給予 12 mL/kg predicted body weight，對病患較有幫助",
@@ -201,12 +201,12 @@ window.APP_EXAM_PAPERS['doc-104-1-med3'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "一位 60 歲女性有甲狀腺腫大病史數年，三個月前開始有心悸，甲狀腺右葉有一 3 cm 觸感堅實結 節，心電圖顯示心房震顫、驗血發現 free T4 1.9 ng/dL（normal range 0.8-1.8 ng/dL），T3 190 ng/dL （normal range 80-180 ng/dL），TSH＜0.2 μIU/mL（normal range 0.25-4.0 μIU/mL），甲促素（TSH） 受體抗體陰性反應。下一步應該做什麼檢查來診斷甲狀腺功能異常之病因？",
+   "q": "一位 60 歲女性有甲狀腺腫大病史數年，三個月前開始有心悸，甲狀腺右葉有一 3 cm 觸感堅實結 節，心電圖顯示心房震顫、驗血發現 free T₄ 1.9 ng/dL（normal range 0.8-1.8 ng/dL），T₃ 190 ng/dL （normal range 80-180 ng/dL），TSH＜0.2 μIU/mL（normal range 0.25-4.0 μIU/mL），甲促素（TSH） 受體抗體陰性反應。下一步應該做什麼檢查來診斷甲狀腺功能異常之病因？",
    "o": [
     "甲狀腺超音波",
     "甲狀腺 I-131 掃描",
     "甲釋素刺激試驗（TRH stimulation test）",
-    "18FDG 正子斷層攝影（18FDG-PET/CT）"
+    "¹⁸FDG 正子斷層攝影（¹⁸FDG-PET/CT）"
    ],
    "a": 1,
    "exp": "✅ (B) 多年甲狀腺腫的病人出現甲狀腺毒症、有單一「觸感堅實的結節」且甲促素受體抗體「陰性」（排除葛瑞夫茲氏病）——必須做碘-131 掃描區分是自主性高功能結節（熱結節）還是其他病因，這直接決定治療方式。\n❌ (A) 超音波看的是結構，無法判斷結節有無功能。\n❌ (C) 甲釋素刺激試驗在高敏感度甲促素檢驗普及後已少用。\n❌ (D) 正子攝影用於惡性腫瘤，不評估甲狀腺功能。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Thyroid Gland（Toxic adenoma; radionuclide scan）。"
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med3'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "一位 64 歲男性，長期吸菸，三年前開始出現運動性呼吸困難，近來氣促加重，兼有胸口悶痛，頭暈， 身體診察：頸靜脈怒張，左下胸緣有 grade III/VI systolic murmur，P2 加重，合併有下肢水腫，請問 最有可能的診斷是：",
+   "q": "一位 64 歲男性，長期吸菸，三年前開始出現運動性呼吸困難，近來氣促加重，兼有胸口悶痛，頭暈， 身體診察：頸靜脈怒張，左下胸緣有 grade III/VI systolic murmur，P₂ 加重，合併有下肢水腫，請問 最有可能的診斷是：",
    "o": [
     "縮窄性心包炎（constrictive pericarditis）",
     "限制性心肌病變（restrictive cardiomyopathy）",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med3'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "一位 48 歲女性主訴胸悶，偶有眩暈並有運動時呼吸困難，身體診察脈搏每分鐘 64 次，心臟大小 正常，有 S4 gallop，在胸骨右緣第二肋間有 grade III/VI 收縮期射出型心雜音（systolic ejection murmur），向頸部放散。血行動力學檢查如下（壓力單位，mmHg）：右心房平均壓：6；右心 室：43/8；肺動脈：43/18（平均壓 28）；肺動脈楔壓：平均壓 22；左心室 227/33；主動脈 139/72 （平均壓 98），則病人之心臟病診斷為何？",
+   "q": "一位 48 歲女性主訴胸悶，偶有眩暈並有運動時呼吸困難，身體診察脈搏每分鐘 64 次，心臟大小 正常，有 S₄ gallop，在胸骨右緣第二肋間有 grade III/VI 收縮期射出型心雜音（systolic ejection murmur），向頸部放散。血行動力學檢查如下（壓力單位，mmHg）：右心房平均壓：6；右心 室：43/8；肺動脈：43/18（平均壓 28）；肺動脈楔壓：平均壓 22；左心室 227/33；主動脈 139/72 （平均壓 98），則病人之心臟病診斷為何？",
    "o": [
     "僧帽瓣狹窄（mitral stenosis）",
     "僧帽瓣閉鎖不全（mitral insufficiency or regurgitation）",
@@ -511,7 +511,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med3'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "一位何杰金氏淋巴瘤（Hodgkin’s lymphoma）男性病人，發現有大量蛋白尿（5.8 gm/day/1.73 m2 body surface），血中膽固醇 328 mg/dL，血中白蛋白 1.5 gm/dL，準備接受腎臟切片檢查，他最有可能之 腎臟病理變化為：",
+   "q": "一位何杰金氏淋巴瘤（Hodgkin’s lymphoma）男性病人，發現有大量蛋白尿（5.8 gm/day/1.73 m² body surface），血中膽固醇 328 mg/dL，血中白蛋白 1.5 gm/dL，準備接受腎臟切片檢查，他最有可能之 腎臟病理變化為：",
    "o": [
     "膜性腎絲球腎炎",
     "局部腎絲球硬化症",
@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med3'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "一位 50 歲女性最近一個月胃口不佳、比較累、且有噁心，晚上小便次數增加，血壓為 175/100 mmHg。 血液生化檢查：BUN 40 mg/dL，creatinine 2.3 mg/dL，Na+ 142 mmol/L，K+ 3.5 mmol/L，Cl- 91 mmol/L， free Ca 3.0 mmol/L。在詢問病史時，下列何者對於鑑別診斷上較無幫助？",
+   "q": "一位 50 歲女性最近一個月胃口不佳、比較累、且有噁心，晚上小便次數增加，血壓為 175/100 mmHg。 血液生化檢查：BUN 40 mg/dL，creatinine 2.3 mg/dL，Na⁺ 142 mmol/L，K⁺ 3.5 mmol/L，Cl⁻ 91 mmol/L， free Ca 3.0 mmol/L。在詢問病史時，下列何者對於鑑別診斷上較無幫助？",
    "o": [
     "有無服用 thiazide 類利尿劑",
     "有無尿道結石病史",
@@ -581,7 +581,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med3'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "一位 20 歲男性因突發四肢無力至急診室就診，血壓 150/90 mmHg，心跳 110 次/分鐘，血液檢查發現： 鈉 138 mmol/L，鉀 2.4 mmol/L，氯 106 mmol/L，肌酸酐 0.9 mg/dL，滲透度 290 mOsmol/kgH2O，pH 值 7.40，重碳酸根 23 mmol/L；尿液檢查發現：肌酸酐 98.5 mg/dL，鈉 102 mmol/L，鉀 10.4 mmol/L， 氯 98 mmol/L，滲透度 600 mOsmol/kg H2O。則下列敘述，何者錯誤？",
+   "q": "一位 20 歲男性因突發四肢無力至急診室就診，血壓 150/90 mmHg，心跳 110 次/分鐘，血液檢查發現： 鈉 138 mmol/L，鉀 2.4 mmol/L，氯 106 mmol/L，肌酸酐 0.9 mg/dL，滲透度 290 mOsmol/kgH₂O，pH 值 7.40，重碳酸根 23 mmol/L；尿液檢查發現：肌酸酐 98.5 mg/dL，鈉 102 mmol/L，鉀 10.4 mmol/L， 氯 98 mmol/L，滲透度 600 mOsmol/kg H₂O。則下列敘述，何者錯誤？",
    "o": [
     "病患可能罹患甲狀腺功能亢進，需檢測病患之甲狀腺功能",
     "病患因尿液排泄大量鉀離子，需大量補充鉀離子",
@@ -668,7 +668,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med3'] = {
    "type": "single",
    "q": "一位 52 歲男性病患因咳嗽一星期就醫，胸部 X 光攝影發現右下肺野有一懷疑為腫瘤之病灶；另血液 例行檢驗亦發現有貧血現象：Hb 9 gm/dL，MCV 72 fL（Normal：80-100）。下列何種檢驗無助於診 斷？",
    "o": [
-    "serum vitamin B12",
+    "serum vitamin B₁₂",
     "serum ferritin",
     "serum Hb electrophoresis",
     "Hb H stain"
@@ -682,7 +682,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med3'] = {
    "type": "single",
    "q": "一位 35 歲男病患經診斷為結腸癌，他的母親在 20 歲時被診斷有子宮內膜癌，48 歲時被診斷有結腸 癌。他外祖父 55 歲時死於結腸癌，他 38 歲的姊姊最近接受一次大腸鏡的檢查，被診斷有第一期直 腸癌，但沒有發現息肉。下列那種突變跟他的結腸癌最可能有相關性？",
    "o": [
-    "germ-line 的 hMSH2 gene 突變或低表現",
+    "germ-line 的 hMSH₂ gene 突變或低表現",
     "ATM gene 的喪失異型結合（loss of heterozygosity）",
     "p53 的單邊等位 germ-line 基因突變（germ-line mutation of a single allele of p53 gene）",
     "體細胞的 nucleotide excision repair gene 突變"
@@ -809,7 +809,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med3'] = {
    "q": "下列有關肺炎合併肋膜積液治療之敘述，何者錯誤？",
    "o": [
     "pH＜7.0 應引流治療",
-    "白血球＞10000/mm3 應引流治療",
+    "白血球＞10000/mm³ 應引流治療",
     "LDH＞1000 unit/L 應引流治療",
     "細菌培養呈陽性，應引流治療"
    ],
@@ -823,10 +823,10 @@ window.APP_EXAM_PAPERS['doc-104-1-med3'] = {
    "type": "single",
    "q": "一位 42 歲女性，有陣發性的高血壓、頭痛和流汗。24 小時尿液測定發現 VMA（vanillylmandelic acid） 高，但腎上腺的電腦斷層攝影卻看不到腫瘤。則下一步做何種檢查最適宜？",
    "o": [
-    "131I- metaiodobenzylguanidine（MIBG）核子醫學掃描",
+    "¹³¹I- metaiodobenzylguanidine（MIBG）核子醫學掃描",
     "胸部電腦斷層攝影",
     "胸部核磁共振攝影（MRI）",
-    "99mTc-Sestamibi 核子醫學掃描"
+    "⁹⁹ᵐTc-Sestamibi 核子醫學掃描"
    ],
    "a": 0,
    "exp": "✅ (A) 生化診斷確定是嗜鉻細胞瘤但腎上腺電腦斷層找不到腫瘤，代表可能是「腎上腺外」（副神經節瘤）或已轉移——此時應做碘-131 間碘苄胍核醫掃描做全身性的功能定位。\n❌ (B) 胸部電腦斷層只涵蓋部分區域，會漏掉腹主動脈旁與骨盆的病灶。\n❌ (C) 胸部磁振造影同樣範圍不足。\n❌ (D) 鎝-99m 甲氧異丁異腈掃描用於副甲狀腺與心肌灌流，不是嗜鉻細胞瘤的定位工具。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Pheochromocytoma（Tumor localization）。"
@@ -1066,7 +1066,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med3'] = {
     "按壓胸部時深度建議大於 5 公分",
     "按壓胸部時速度建議每分鐘大於 100 次",
     "使用進階呼吸道（advanced airway）裝置人工通氣（ventilation）時，成人每 6 至 8 秒吹氣一次",
-    "若能維持呼氣末之二氧化碳分壓（PETCO2）＜10 mmHg，表示心肺復甦術品質可以接受"
+    "若能維持呼氣末之二氧化碳分壓（PETCO₂）＜10 mmHg，表示心肺復甦術品質可以接受"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤：呼氣末二氧化碳分壓「小於 10 mmHg」代表按壓品質不佳或已無有效循環——應設法改善按壓（更深、更快、確實回彈、減少中斷）以把數值提高到 10 mmHg 以上，說它「品質可以接受」完全相反。\n❌ (A) 正確：成人按壓深度至少 5 公分（不超過 6 公分）。\n❌ (B) 正確：按壓速率每分鐘 100–120 次。\n❌ (C) 正確：置放高級呼吸道後，通氣改為每 6–8 秒一次且與按壓不同步。\n📚 出處：AHA Guidelines for CPR and ECC（Quantitative waveform capnography during CPR）。",

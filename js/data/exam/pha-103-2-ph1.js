@@ -205,7 +205,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph1'] = {
    "o": [
     "口服Methimazole",
     "口服Propranolol",
-    "靜脈注射T3",
+    "靜脈注射T₃",
     "靜脈注射負載劑量的左旋性甲狀腺素（levothyroxine）"
    ],
    "a": 3,
@@ -231,10 +231,10 @@ window.APP_EXAM_PAPERS['pha-103-2-ph1'] = {
    "type": "single",
    "q": "下列何者為Clonidine之抗高血壓作用機轉？",
    "o": [
-    "抑制心臟細胞之β1-腎上腺素受體",
-    "活化中樞神經α2-腎上腺素受體",
-    "活化血管內皮細胞之β2-腎上腺素受體",
-    "抑制血管平滑肌之α1-腎上腺素受體"
+    "抑制心臟細胞之β₁-腎上腺素受體",
+    "活化中樞神經α₂-腎上腺素受體",
+    "活化血管內皮細胞之β₂-腎上腺素受體",
+    "抑制血管平滑肌之α₁-腎上腺素受體"
    ],
    "a": 1,
    "exp": "✅ (B) clonidine 活化中樞的 α2 受體，減少交感神經傳出而降低血壓。\n❌ (A) 抑制心臟 β1 是 β 阻斷劑的機轉。\n❌ (C) 它不作用於內皮細胞的 β2 受體。\n❌ (D) 阻斷血管 α1 是 prazosin 的機轉。\n📚 出處：Katzung, Antihypertensive Agents"
@@ -384,7 +384,7 @@ window.APP_EXAM_PAPERS['pha-103-2-ph1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列 H2-受體拮抗劑，何者治療十二指腸潰瘍之效價（potency）最強？",
+   "q": "下列 H₂-受體拮抗劑，何者治療十二指腸潰瘍之效價（potency）最強？",
    "o": [
     "Cimetidine",
     "Famotidine",
@@ -528,8 +528,8 @@ window.APP_EXAM_PAPERS['pha-103-2-ph1'] = {
    "o": [
     "甲型-腎上腺素性受體（α-adrenergic receptors）",
     "乙型-腎上腺素性受體（β-adrenergic receptors）",
-    "第二型多巴胺受體（D2 dopaminergic receptors）",
-    "第一型血清素受體（5-HT1 receptors）"
+    "第二型多巴胺受體（D₂ dopaminergic receptors）",
+    "第一型血清素受體（5-HT₁ receptors）"
    ],
    "a": 2,
    "exp": "✅ (C) 阻斷紋狀體的 D2 受體造成多巴胺與乙醯膽鹼失衡，產生錐體外症狀與靜坐不能。\n❌ (A) 阻斷 α 受體造成姿態性低血壓。\n❌ (B) 阻斷 β 受體影響心血管。\n❌ (D) 5-HT1 受體與偏頭痛及焦慮有關。\n📚 出處：Katzung, Antipsychotic Agents"
@@ -784,10 +784,10 @@ window.APP_EXAM_PAPERS['pha-103-2-ph1'] = {
    "type": "single",
    "q": "下圖為coumarin衍生物的共同結構式，如warfarin及dicoumarol，這些衍生物在那一個位置有取代基？",
    "o": [
-    "R1",
-    "R2",
-    "R3",
-    "R4"
+    "R₁",
+    "R₂",
+    "R₃",
+    "R₄"
    ],
    "a": 0,
    "fig": "img/q/103090_312_11_55.webp",

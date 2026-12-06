@@ -823,7 +823,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt6'] = {
    "o": [
     "agar dilution method 通常以 brucella laked sheep blood agar 進行測試",
     "broth microdilution 通常以 brucella broth 添加 lysed horse blood 進行測試",
-    "broth microdilution 最終接種菌量為 105 CFU/mL",
+    "broth microdilution 最終接種菌量為 10⁵ CFU/mL",
     "通常於厭氧環境培養 48 小時後判讀"
    ],
    "a": 2,

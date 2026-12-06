@@ -231,8 +231,8 @@ window.APP_EXAM_PAPERS['nut-112-1-nut6'] = {
    "type": "single",
    "q": "急性毒性試驗之結果可獲得下列何種資料？",
    "o": [
-    "IC50",
-    "LD50",
+    "IC₅₀",
+    "LD₅₀",
     "VSD",
     "NOEL"
    ],

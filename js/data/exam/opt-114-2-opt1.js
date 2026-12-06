@@ -105,9 +105,9 @@ window.APP_EXAM_PAPERS['opt-114-2-opt1'] = {
    "type": "single",
    "q": "關於眼角膜構造，下列何者錯誤？",
    "o": [
-    "角膜內皮細胞數在年輕成人大概有 3,000 cells/mm2",
+    "角膜內皮細胞數在年輕成人大概有 3,000 cells/mm²",
     "角膜內皮細胞數隨著年齡的增加每年約流失 0.6%，而流失的角膜內皮細胞其鄰近內皮細胞會變小（neighbouring cells shrinkage）",
-    "角膜內皮細胞低於 500cells/mm2，可能引起角膜水腫",
+    "角膜內皮細胞低於 500cells/mm²，可能引起角膜水腫",
     "中心角膜的厚度跟性別無關（does not differ between males and females），但與種族有關（varies betweenraces）"
    ],
    "a": 1

@@ -22,7 +22,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
    "q": "關於乙型海洋性貧血（β-thalassemia minor）患者的敘述，下列何者正確？",
    "o": [
     "MCV約80～95 fL",
-    "Hb F及Hb A2百分比降低",
+    "Hb F及Hb A₂百分比降低",
     "血液抹片中可見到target cells",
     "骨髓可以見到ring sideroblast"
    ],
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "當乳酸堆積時，會讓血色素－氧氣解離曲線圖（hemoglobin oxygen dissociation curve）偏移，這種狀況也會發生於下列何種情形？①2,3-DPG濃度下降 ②Hb S ③CO2濃度增加 ④Hb F",
+   "q": "當乳酸堆積時，會讓血色素－氧氣解離曲線圖（hemoglobin oxygen dissociation curve）偏移，這種狀況也會發生於下列何種情形？①2,3-DPG濃度下降 ②Hb S ③CO₂濃度增加 ④Hb F",
    "o": [
     "①④",
     "②③",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "維生素B12參與人體中那兩項重要的代謝反應？①將homocysteine轉變為methionine ②將G-6-P轉變為F-1,6-DP ③將methylmalonyl CoA轉變為succinyl CoA ④將dUMP轉變為dTMP",
+   "q": "維生素B₁₂參與人體中那兩項重要的代謝反應？①將homocysteine轉變為methionine ②將G-6-P轉變為F-1,6-DP ③將methylmalonyl CoA轉變為succinyl CoA ④將dUMP轉變為dTMP",
    "o": [
     "①②",
     "②③",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "正常人體內儲存的維生素B12約2～3mg，每日的消耗量為：",
+   "q": "正常人體內儲存的維生素B₁₂約2～3mg，每日的消耗量為：",
    "o": [
     "1～2 µg",
     "10～20 µg",
@@ -274,7 +274,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
    "q": "關於嬰兒出生前後血色素的變化，下列敘述何者正確？",
    "o": [
     "出生前胎兒時期主要在yolk sac製造",
-    "出生前胎兒時期，α2ε2為主要之血色素的組成",
+    "出生前胎兒時期，α₂ε₂為主要之血色素的組成",
     "出生後，β chain取代γ chain",
     "出生後體內的δ chain會逐漸消失，一歲後即偵測不到"
    ],
@@ -287,9 +287,9 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
    "type": "single",
    "q": "血紅質（heme）的合成，需要下列何種維生素的參與？",
    "o": [
-    "維生素 B12",
+    "維生素 B₁₂",
     "維生素 C",
-    "維生素 B6",
+    "維生素 B₆",
     "維生素 E"
    ],
    "a": 2,
@@ -685,7 +685,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
    "o": [
     "與第七因子形成複合後可活化第十因子",
     "與第七因子形成複合後可活化第九因子",
-    "會被BaSO4吸附",
+    "會被BaSO₄吸附",
     "為穿膜型醣蛋白，胺基酸初級結構與免疫球蛋白（Ig）類似"
    ],
    "a": 2,
@@ -905,10 +905,10 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "下列有關國人的B3血型之敘述，何者錯誤？",
+   "q": "下列有關國人的B₃血型之敘述，何者錯誤？",
    "o": [
     "RBC和anti-B呈混和凝集反應（mixed field reaction）",
-    "血清和A1 cells呈混和凝集反應（mixed field reaction）",
+    "血清和A₁ cells呈混和凝集反應（mixed field reaction）",
     "為國人最常見的B亞型",
     "B transferase活性呈弱陽性"
    ],

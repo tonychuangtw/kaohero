@@ -879,7 +879,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent4'] = {
    "type": "single",
    "q": "關於正子攝影的敘述，下列何者錯誤？",
    "o": [
-    "最常使用的顯影劑為 2-[18F] fluoro-2-deoxy-D-glucose（FDG），配合細胞的高糖解活性（glycolyticactivity）",
+    "最常使用的顯影劑為 2-[¹⁸F] fluoro-2-deoxy-D-glucose（FDG），配合細胞的高糖解活性（glycolyticactivity）",
     "正子掃描需配合核磁共振攝影，將兩者重疊而得最後影像",
     "可用於評估骨代謝疾病、原發或復發之惡性腫瘤、骨髓炎",
     "一次檢查可同時獲得形態及功能性資訊"

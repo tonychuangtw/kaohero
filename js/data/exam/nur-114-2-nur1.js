@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['nur-114-2-nur1'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列藥物中，何者屬於長效型 β2 腎上腺性受體（β2 adrenergic receptor）致效劑，常用於治療氣喘及慢性阻塞性肺病（chronic obstructive pulmonary disease）？",
+   "q": "下列藥物中，何者屬於長效型 β₂ 腎上腺性受體（β₂ adrenergic receptor）致效劑，常用於治療氣喘及慢性阻塞性肺病（chronic obstructive pulmonary disease）？",
    "o": [
     "Salmeterol",
     "Albuterol",
@@ -500,7 +500,7 @@ window.APP_EXAM_PAPERS['nur-114-2-nur1'] = {
     "可改善過敏症狀",
     "口服吸收良好",
     "無中樞神經抑制作用",
-    "為組織胺 H1 受體拮抗劑"
+    "為組織胺 H₁ 受體拮抗劑"
    ],
    "a": 2,
    "exp": "✅ (C) Diphenhydramine 為第一代抗組織胺，容易通過血腦障壁而有明顯鎮靜嗜睡，故本項錯誤。\n❌ (A) 可緩解過敏症狀。\n❌ (B) 口服吸收良好。\n❌ (D) 其為 H1 受體拮抗劑。\n📚 出處：藥理學（抗組織胺）"

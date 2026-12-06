@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['nut-102-2-nut3'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列何種疾病可由測量氫（H2）呼出量來做診斷？",
+   "q": "下列何種疾病可由測量氫（H₂）呼出量來做診斷？",
    "o": [
     "乳糖不耐症（lactose intolerance）",
     "克隆氏症（Crohn’s disease）",

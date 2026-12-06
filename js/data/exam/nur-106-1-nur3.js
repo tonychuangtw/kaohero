@@ -24,7 +24,7 @@ window.APP_EXAM_PAPERS['nur-106-1-nur3'] = {
     "Sinemet 無法通過腦血管障壁（BBB）",
     "on-off 反應為 Levodopa 之副作用",
     "Artane 是一種補充 Dopamine 的藥物",
-    "服用 Levodopa 應併用 Vit. B6 以增加藥效"
+    "服用 Levodopa 應併用 Vit. B₆ 以增加藥效"
    ],
    "a": 1,
    "exp": "✅ (B) 長期使用 Levodopa 會出現藥效忽然「開（on）」忽然「關（off）」的波動現象，是其典型的長期副作用。\n❌ (A) Sinemet（Levodopa 加 Carbidopa）的設計正是讓 Levodopa 能順利通過血腦障壁進入中樞。\n❌ (C) Artane 屬抗膽鹼藥物，作用在降低乙醯膽鹼活性，不是補充多巴胺。\n❌ (D) 維生素 B6 會促進 Levodopa 在周邊代謝，反而降低療效，應避免併用。\n📚 出處：新編內外科護理學．巴金森氏病／藥物治療"
@@ -78,8 +78,8 @@ window.APP_EXAM_PAPERS['nur-106-1-nur3'] = {
    "q": "陳小姐診斷為腦下垂體腫瘤，進行經蝶骨腦下垂體切除術，術後出現尿崩症，下列敘述何者錯誤？",
    "o": [
     "尿的顏色很淡",
-    "尿比重< 1.005+",
-    "血清鈉（Na ）< 125 mEq/L",
+    "尿比重< 1.005",
+    "血清鈉（Na⁺）< 125 mEq/L",
     "若不治療則會出現脫水的症狀"
    ],
    "a": 2,
@@ -120,7 +120,7 @@ window.APP_EXAM_PAPERS['nur-106-1-nur3'] = {
    "q": "有關腦脊髓液的分析結果，下列何者正常？",
    "o": [
     "外觀呈現紅色、清澈",
-    "白血球大於 10,000 個/mm3",
+    "白血球大於 10,000 個/mm³",
     "葡萄糖約為血糖值的 80%",
     "蛋白質大於 45 mg/dL"
    ],
@@ -147,7 +147,7 @@ window.APP_EXAM_PAPERS['nur-106-1-nur3'] = {
    "type": "single",
    "q": "有關消化性潰瘍常見用藥，下列何者錯誤？",
    "o": [
-    "組織胺 H1 接受器拮抗劑",
+    "組織胺 H₁ 接受器拮抗劑",
     "質子幫浦抑制劑",
     "黏膜障壁防禦製劑",
     "前列腺素合成製劑"
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['nur-106-1-nur3'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "有關病人動脈血液氣體分析結果：pH 7.30、PaCO2 40 mmHg、HCO3 18 mEq/L、PaO2 70 mmHg、 O2Saturation 93%之判讀，下列何者正確？",
+   "q": "有關病人動脈血液氣體分析結果：pH 7.30、PaCO₂ 40 mmHg、HCO₃⁻ 18 mEq/L、PaO₂ 70 mmHg、 O₂ Saturation 93%之判讀，下列何者正確？",
    "o": [
     "未代償之呼吸性酸中毒",
     "過度代償之呼吸性鹼中毒",

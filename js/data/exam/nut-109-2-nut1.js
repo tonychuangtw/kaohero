@@ -539,8 +539,8 @@ window.APP_EXAM_PAPERS['nut-109-2-nut1'] = {
    "type": "single",
    "q": "有關單碳代謝（one-carbon metabolism）調節之敘述，下列何者正確？",
    "o": [
-    "維生素B12缺乏會導致5-甲基四氫葉酸（5-methyltetrahydrofolate）累積",
-    "維生素B2缺乏會導致5,10-亞甲基四氫葉酸（5,10-methylenetetrahydrofolate）累積",
+    "維生素B₁₂缺乏會導致5-甲基四氫葉酸（5-methyltetrahydrofolate）累積",
+    "維生素B₂缺乏會導致5,10-亞甲基四氫葉酸（5,10-methylenetetrahydrofolate）累積",
     "四氫葉酸（tetrahydrofolate）轉變成5,10-亞甲基四氫葉酸（5,10-methylenetetrahydrofolate）需要羥丁胺酸（threonine）提供甲基",
     "5,10-亞甲基四氫葉酸（5,10-methylenetetrahydrofolate）轉變成5-甲基四氫葉酸（5-methyltetrahydrofolate）可將甲基轉移至甘胺酸（glycine）"
    ],
@@ -568,7 +568,7 @@ window.APP_EXAM_PAPERS['nut-109-2-nut1'] = {
    "q": "當細胞受到氧化損傷時，下列那一個電子傳遞鏈的組成分子，會自粒線體流出至細胞質，參與細胞凋亡過程？",
    "o": [
     "Cytochrome a",
-    "Cytochrome a3",
+    "Cytochrome a₃",
     "Cytochrome c",
     "Cytochrome b"
    ],

@@ -232,8 +232,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "q": "關於幽門螺旋桿菌的描述，下列何者正確？",
    "o": [
     "糞便幽門螺旋桿菌抗體檢測有 9 成的敏感性與特異性",
-    "快速尿素酶檢驗（rapid urease test）為侵入性檢查 13",
-    "吹氣試驗（urea breath test）為非侵入性檢查項目，但 C 具輻射性，不宜用於小孩及孕婦",
+    "快速尿素酶檢驗（rapid urease test）為侵入性檢查",
+    "吹氣試驗（urea breath test）為非侵入性檢查項目，但 ¹³C 具輻射性，不宜用於小孩及孕婦",
     "根除幽門螺旋桿菌使用抗生素治療後，建議需在停藥 1 週後即檢驗是否殺菌成功"
    ],
    "a": 1,
@@ -355,12 +355,12 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "臨床上可以使用 estimated glomerular filtration rate（eGFR）與 urinary albumin creatinine ratio （UACR）來判斷腎臟病的嚴重程度，與評估進展到末期腎臟病的危險度，下列何種情況最嚴重？ 2",
+   "q": "臨床上可以使用 estimated glomerular filtration rate（eGFR）與 urinary albumin creatinine ratio （UACR）來判斷腎臟病的嚴重程度，與評估進展到末期腎臟病的危險度，下列何種情況最嚴重？",
    "o": [
-    "eGFR 80（mL/min/1.73 m ），UACR＞300 mg/g 2",
-    "eGFR 70（mL/min/1.73 m ），UACR 30～300 mg/g 2",
-    "eGFR 60（mL/min/1.73 m ），UACR＜30 mg/g 2",
-    "eGFR 50（mL/min/1.73 m ），UACR＜30 mg/g"
+    "eGFR 80（mL/min/1.73 m²），UACR＞300 mg/g",
+    "eGFR 70（mL/min/1.73 m²），UACR 30～300 mg/g",
+    "eGFR 60（mL/min/1.73 m²），UACR＜30 mg/g",
+    "eGFR 50（mL/min/1.73 m²），UACR＜30 mg/g"
    ],
    "a": 0,
    "exp": "✅ (A) eGFR 80、UACR＞300 mg/g：KDIGO 以 GFR 分期（G1～G5）與白蛋白尿分期（A1～A3）併用的「熱圖」評估風險。此例雖 eGFR 仍屬 G2，但 UACR 大於 300 屬 A3（重度白蛋白尿），落在紅色高風險區——白蛋白尿是預測進展至末期腎病最強的獨立因子。\n❌ (B) eGFR 70、UACR 30～300：G2A2，屬中度風險，低於 G2A3。\n❌ (C) eGFR 60、UACR＜30：G2A1，僅低風險。\n❌ (D) eGFR 50、UACR＜30：G3aA1，屬中度風險，仍低於 G2A3 的高風險等級。\n📚 出處：KDIGO 2024 CKD Guideline，CKD 分期與風險熱圖（GFR × albuminuria）；Harrison《Principles of Internal Medicine》第 21 版。"
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "45 歲女性，因急性腸胃炎（acute gastroenteritis），上吐下瀉，血壓 130/80 mmHg，血中肌酸酐 + （creatinine）0.8 mg/dL，鈉離子（Na ）濃度 132 mmol/L，下列何種賀爾蒙分泌上升是其低鈉血症 （hyponatremia）的最可能原因？",
+   "q": "45 歲女性，因急性腸胃炎（acute gastroenteritis），上吐下瀉，血壓 130/80 mmHg，血中肌酸酐 （creatinine）0.8 mg/dL，鈉離子（Na⁺）濃度 132 mmol/L，下列何種賀爾蒙分泌上升是其低鈉血症 （hyponatremia）的最可能原因？",
    "o": [
     "甲狀腺素（thyroxine）",
     "抗利尿激素（vasopressin）",
@@ -1088,8 +1088,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "q": "對於抗利尿激素不適當分泌症候群（syndrome of inappropriate secretion of antidiuretic hormone, SIADH）導致低血鈉症的診斷標準，下列何者錯誤？",
    "o": [
     "血液滲透壓偏低，通常小於 275 mOsm/Kg H2O",
-    "尿液滲透壓不適當的偏低，通常小於 100 mOsm/Kg +",
-    "尿液的[Na ]升高，通常高於 20 mEq/L",
+    "尿液滲透壓不適當的偏低，通常小於 100 mOsm/Kg",
+    "尿液的[Na⁺]升高，通常高於 20 mEq/L",
     "正常體容積（euvolemia）"
    ],
    "a": 1,

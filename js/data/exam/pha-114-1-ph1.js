@@ -38,7 +38,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph1'] = {
     "guanylyl cyclase",
     "tyrosine kinase",
     "adenylyl cyclase",
-    "voltage-gated Na+ channel"
+    "voltage-gated Na⁺ channel"
    ],
    "a": 0,
    "exp": "✅ (A) 心房利鈉胜肽的受體本身就是一個跨膜的「顆粒性鳥苷酸環化酶」，配體結合後直接催化 GTP 生成 cGMP，再活化蛋白激酶 G 而造成血管舒張與排鈉利尿。\n❌ (B) 酪胺酸激酶連結型受體是胰島素與生長因子的訊息途徑。\n❌ (C) 腺苷酸環化酶是 Gs 偶合受體（如 β 腎上腺素受體）的下游。\n❌ (D) 電位依賴性鈉通道是動作電位的產生機制，不是荷爾蒙受體。\n📚 出處：受體訊息傳遞的類型與利鈉胜肽系統，藥理學。"
@@ -287,10 +287,10 @@ window.APP_EXAM_PAPERS['pha-114-1-ph1'] = {
    "type": "single",
    "q": "關於利尿劑 indapamide 之作用位置與機制，下列敘述何者正確？",
    "o": [
-    "抑制亨利氏環（loop of Henle）中 Na+/K+/2Cl- cotransporter+ -",
-    "抑制亨利氏環（loop of Henle）中 Na /Cl cotransporter",
-    "抑制遠曲小管（distal convoluted tubule）中 Na+/K+/2Cl- cotransporter",
-    "抑制遠曲小管（distal convoluted tubule）中 Na+/Cl- cotransporter"
+    "抑制亨利氏環（loop of Henle）中 Na⁺/K⁺/2Cl⁻ cotransporter",
+    "抑制亨利氏環（loop of Henle）中 Na⁺/Cl⁻ cotransporter",
+    "抑制遠曲小管（distal convoluted tubule）中 Na⁺/K⁺/2Cl⁻ cotransporter",
+    "抑制遠曲小管（distal convoluted tubule）中 Na⁺/Cl⁻ cotransporter"
    ],
    "a": 3,
    "exp": "✅ (D) indapamide 屬 thiazide 類似（thiazide-like）利尿劑，作用位置在「遠曲小管」，抑制該處的 Na⁺/Cl⁻ 共同運輸體而促進鈉與水的排出。\n❌ (A) 抑制亨利氏環的 Na⁺-K⁺-2Cl⁻ 共同運輸體是 loop 利尿劑的機轉。\n❌ (B) 亨利氏環並沒有 Na⁺/Cl⁻ 共同運輸體。\n❌ (C) 遠曲小管上的運輸體是 Na⁺/Cl⁻ 而非 Na⁺-K⁺-2Cl⁻。\n📚 出處：利尿劑依腎小管作用部位與運輸體的分類，臨床藥理學。"
@@ -868,7 +868,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列何種利尿劑是經由抑制 Na+/K+/2 Cl- symporter 而發揮作用？",
+   "q": "下列何種利尿劑是經由抑制 Na⁺/K⁺/2 Cl⁻ symporter 而發揮作用？",
    "o": [
     "furosemide",
     "triamterene",
@@ -1130,7 +1130,7 @@ window.APP_EXAM_PAPERS['pha-114-1-ph1'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "Rifamycin SV（結構如下圖）之何種藥效基團，可與 DNA dependent RNA polymerase 活性中心的 Zn2+結合？",
+   "q": "Rifamycin SV（結構如下圖）之何種藥效基團，可與 DNA dependent RNA polymerase 活性中心的 Zn²⁺結合？",
    "o": [
     "C-1 與 C-8 diphenol",
     "C-4 phenol 與 C-12 ketone",

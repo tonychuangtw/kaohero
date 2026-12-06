@@ -19,12 +19,12 @@ window.APP_EXAM_PAPERS['gao-102-1-p023'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列何者（約略）等於 240 bytes？",
+   "q": "下列何者（約略）等於 2⁴⁰ bytes？",
    "o": [
-    "1 megabytes 或 106 bytes",
-    "1 gigabytes 或 109 bytes",
-    "1 terabytes 或 1012 bytes",
-    "1 petabytes 或 1015 bytes"
+    "1 megabytes 或 10⁶ bytes",
+    "1 gigabytes 或 10⁹ bytes",
+    "1 terabytes 或 10¹² bytes",
+    "1 petabytes 或 10¹⁵ bytes"
    ],
    "a": 2,
    "exp": "✅ (C) 2 的 40 次方約為 10 的 12 次方，即 1 terabyte。\n❌ (A) 1 megabyte 約為 2 的 20 次方。\n❌ (B) 1 gigabyte 約為 2 的 30 次方。\n❌ (D) 1 petabyte 約為 2 的 50 次方。\n📚 出處：計算機概論－儲存容量單位。"
@@ -145,12 +145,12 @@ window.APP_EXAM_PAPERS['gao-102-1-p023'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "十六進位數(B65C)16 相當於十進位數的：",
+   "q": "十六進位數(B65C)₁₆ 相當於十進位數的：",
    "o": [
-    "(45,286)10",
-    "(89,278)10",
-    "(46,684)10",
-    "(12,784)10"
+    "(45,286)₁₀",
+    "(89,278)₁₀",
+    "(46,684)₁₀",
+    "(12,784)₁₀"
    ],
    "a": 2,
    "exp": "✅ (C) 11 × 4096 ＋ 6 × 256 ＋ 5 × 16 ＋ 12 = 45,056 ＋ 1,536 ＋ 80 ＋ 12 = 46,684。\n❌ (A) 45,286 與計算不符。\n❌ (B) 89,278 與計算不符。\n❌ (D) 12,784 與計算不符。\n📚 出處：計算機概論－進位轉換。"
@@ -230,7 +230,7 @@ window.APP_EXAM_PAPERS['gao-102-1-p023'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列為有關圖形（Graph）結構與樹狀（Tree）結構相關性之敘述：①圖形（Graph）結構與樹狀（Tree）結構之相同點之一是二者之組成皆包含節點（Node）之集合與邊線（Edge）之集合② 若 D1 是一樹狀（Tree）結構則 D1 必為圖形（Graph）結構；若 D2 是一圖形（Graph）結構則 D2 不必然為樹狀（Tree）結構③若 G 是圖形（Graph）結構且其各節點之內向度數（In-degree）di 皆滿足 d i ≤ 1，則 G 必為樹狀（Tree）結構④若 G 是由 n 節點（Node）所組成之連結圖形（Connected graph）結構，則 G 必為樹狀（Tree）結構⑤若 G 是由 n 節點（Node）所組成之圖形（Graph）結構且 G 亦為一樹狀（Tree）結構，則組成 G之邊線（Edge）數為(n-1)",
+   "q": "下列為有關圖形（Graph）結構與樹狀（Tree）結構相關性之敘述：①圖形（Graph）結構與樹狀（Tree）結構之相同點之一是二者之組成皆包含節點（Node）之集合與邊線（Edge）之集合② 若 D₁ 是一樹狀（Tree）結構則 D₁ 必為圖形（Graph）結構；若 D₂ 是一圖形（Graph）結構則 D₂ 不必然為樹狀（Tree）結構③若 G 是圖形（Graph）結構且其各節點之內向度數（In-degree）di 皆滿足 di ≤ 1，則 G 必為樹狀（Tree）結構④若 G 是由 n 節點（Node）所組成之連結圖形（Connected graph）結構，則 G 必為樹狀（Tree）結構⑤若 G 是由 n 節點（Node）所組成之圖形（Graph）結構且 G 亦為一樹狀（Tree）結構，則組成 G之邊線（Edge）數為(n-1)",
    "o": [
     "①②正確；③⑤錯誤",
     "②⑤正確；③④錯誤",
@@ -501,12 +501,12 @@ window.APP_EXAM_PAPERS['gao-102-1-p023'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "有關執行下列兩個 C 語言程式結果的比較，何者正確？程式 P1 程式 P2#include<stdio.h> #include<stdio.h>int n=0; int n=0;#define f(x) n = x; void f(int x) {n = x;}main() { main() {int n = 0; int n = 0;f(1); f(1);printf(“%d\\n”, n); printf(“%d\\n”, n);} }",
+   "q": "有關執行下列兩個 C 語言程式結果的比較，何者正確？程式 P₁ 程式 P₂ #include<stdio.h> #include<stdio.h>int n=0; int n=0;#define f(x) n = x; void f(int x) {n = x;}main() { main() {int n = 0; int n = 0;f(1); f(1);printf(“%d\\n”, n); printf(“%d\\n”, n);} }",
    "o": [
     "兩個程式的輸出都是 0",
     "兩個程式的輸出都是 1",
-    "程式片段 P1 的輸出為 0，程式片段 P2 的輸出為 1",
-    "程式片段 P1 的輸出為 1，程式片段 P2 的輸出為 0"
+    "程式片段 P₁ 的輸出為 0，程式片段 P₂ 的輸出為 1",
+    "程式片段 P₁ 的輸出為 1，程式片段 P₂ 的輸出為 0"
    ],
    "a": 3,
    "exp": "✅ (D) P1 的巨集展開後在 main 內直接對區域變數 n 賦值，印出 1；P2 呼叫函式修改的是全域 n，區域 n 仍為 0，印出 0。\n❌ (A) P1 的輸出為 1。\n❌ (B) P2 的輸出為 0。\n❌ (C) 兩者恰好顛倒。\n📚 出處：程式語言－巨集展開與變數範圍。"

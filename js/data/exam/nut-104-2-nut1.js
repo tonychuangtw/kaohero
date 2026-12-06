@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['nut-104-2-nut1'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "激烈運動時的肌肉細胞，其葡萄糖氧化所需的 NAD+是由下列那個酵素反應所提供？",
+   "q": "激烈運動時的肌肉細胞，其葡萄糖氧化所需的 NAD⁺是由下列那個酵素反應所提供？",
    "o": [
     "alcohol dehydrogenase",
     "pyruvate kinase",
@@ -540,7 +540,7 @@ window.APP_EXAM_PAPERS['nut-104-2-nut1'] = {
    "q": "下列那一個反應物在酵素所催化生成物 ATP 時，與 succinyl CoA synthetase 催化 succinyl CoA＋Pi＋GDP生成 GTP 的機制相同？",
    "o": [
     "glucose；glucokinase",
-    "ADP；F0F1ATP synthase",
+    "ADP；F₀F₁ATP synthase",
     "F-6-P；phosphofructokinase",
     "PEP；pyruvate kinase"
    ],

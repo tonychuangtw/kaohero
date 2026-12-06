@@ -329,7 +329,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列治療糖尿病的藥物中，何者的主要作用機轉為阻斷胰臟β細胞的 ATP-sensitive K channel？",
+   "q": "下列治療糖尿病的藥物中，何者的主要作用機轉為阻斷胰臟β細胞的 ATP-sensitive K⁺ channel？",
    "o": [
     "voglibose",
     "vildagliptin",
@@ -345,8 +345,8 @@ window.APP_EXAM_PAPERS['pha-115-1-ph1'] = {
    "type": "single",
    "q": "強心劑可能誘發心律不整的作用機制，下列何者錯誤？",
    "o": [
-    "milrinone 抑制 phosphodiesterase 3，過度增加心肌細胞內 cGMP 濃度導致誘發心律不整+ +",
-    "digoxin 抑制 Na /K -ATPase，細胞內鈣離子過度負荷會誘發心律不整",
+    "milrinone 抑制 phosphodiesterase 3，過度增加心肌細胞內 cGMP 濃度導致誘發心律不整",
+    "digoxin 抑制 Na⁺/K⁺-ATPase，細胞內鈣離子過度負荷會誘發心律不整",
     "dobutamine 過度刺激β1 receptor 會誘發心律不整",
     "digoxin 與 spironolactone 併用時，spironolactone 會抑制 digoxin 代謝，誘發心律不整"
    ],
@@ -1043,12 +1043,12 @@ window.APP_EXAM_PAPERS['pha-115-1-ph1'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "下列何種離子無法阻斷甲狀腺的鈉碘同向運送蛋白（sodium/iodide symporter）？-",
+   "q": "下列何種離子無法阻斷甲狀腺的鈉碘同向運送蛋白（sodium/iodide symporter）？",
    "o": [
-    "SCN-",
-    "ClO4-",
-    "I-",
-    "HCO3"
+    "SCN⁻",
+    "ClO4⁻",
+    "I⁻",
+    "HCO3⁻"
    ],
    "a": 3,
    "exp": "✅ (D) 碳酸氫根離子的大小、電荷分布與碘離子差異大，不被鈉碘同向運送蛋白辨識，因此無法競爭性阻斷碘的攝取。\n❌ (A) 硫氰酸根與碘離子的離子半徑與電荷相近，是典型的競爭性抑制劑，也是十字花科蔬菜致甲狀腺腫的成因之一。\n❌ (B) 過氯酸根同樣是經典的鈉碘同向運送蛋白阻斷劑，臨床上用於過氯酸鹽排放試驗與 amiodarone 引起的甲狀腺毒症。\n❌ (C) 高濃度的碘離子本身就會佔據運送蛋白並抑制自身的進一步攝取。\n📚 出處：鈉碘同向運送蛋白的競爭性抑制離子，臨床藥理學。"
@@ -1093,7 +1093,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph1'] = {
    "o": [
     "插入黴菌細胞膜，導致細胞內容物外漏",
     "抑制β-1,3-D-glucan synthase，阻止細胞壁合成",
-    "抑制Δ -reductase，抑制 ergosterol 生合成，阻止細胞壁合成",
+    "抑制Δ¹⁴-reductase，抑制 ergosterol 生合成，阻止細胞壁合成",
     "結合於 tRNA 末端之 adenosine，阻止蛋白質生合成"
    ],
    "a": 3,

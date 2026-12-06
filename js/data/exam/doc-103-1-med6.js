@@ -359,7 +359,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med6'] = {
    "o": [
     "減少 thromboxane",
     "增加 prostacyclin",
-    "增加 prostaglandin E2",
+    "增加 prostaglandin E₂",
     "增加 prostaglandin F"
    ],
    "a": 0,
@@ -584,7 +584,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med6'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "當施行腹腔鏡手術時，如果長時間腹內壓大於 20 mmHg，會有下列何種併發症？①二氧化碳栓塞 （CO2 embolus） ②血中二氧化碳濃度過高 ③靜脈回流血減少而導致低血壓",
+   "q": "當施行腹腔鏡手術時，如果長時間腹內壓大於 20 mmHg，會有下列何種併發症？①二氧化碳栓塞 （CO₂ embolus） ②血中二氧化碳濃度過高 ③靜脈回流血減少而導致低血壓",
    "o": [
     "僅①③",
     "僅①②",
@@ -684,7 +684,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med6'] = {
    "type": "single",
    "q": "一位 21 歲女病人因未有初經求診，身高正常，但乳房發育不良且無腋毛及陰毛，內診可見陰道及子 宮頸發育完全。此外，病人亦抱怨嗅覺異常，關於此病人，下列敘述何者錯誤？",
    "o": [
-    "血中 FSH、LH 及 E2 最有可能呈現 hypergonadotropic hypogonadism",
+    "血中 FSH、LH 及 E₂ 最有可能呈現 hypergonadotropic hypogonadism",
     "可能合併子宮發育不良",
     "可能合併唇顎裂及聽覺障礙",
     "若病人尚無生育考量，可補充女性荷爾蒙及黃體素"
@@ -925,7 +925,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med6'] = {
     "肺餘容積（residual volume）增加",
     "肺活量（vital capacity）增加",
     "肺總容量（total lung capacity）增加",
-    "第一秒用力呼氣量（FEV1）減少"
+    "第一秒用力呼氣量（FEV₁）減少"
    ],
    "a": 1,
    "exp": "✅ (B) 最不會出現：慢性阻塞性肺病因肺部過度充氣、殘氣量大增，肺活量（肺總量減去殘氣量）反而「減少」，不會增加。\n❌ (A) 會出現：氣體滯留使殘氣量增加。\n❌ (C) 會出現：過度充氣使肺總量增加（呈桶狀胸）。\n❌ (D) 會出現：一秒量下降是氣流阻塞的核心指標。\n📚 出處：GOLD Report；Harrison's, 21st ed.（Pulmonary function in COPD）。"

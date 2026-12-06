@@ -49,7 +49,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列化合物經脫水反應（dehydration）後會得到幾個同分異構物產物？CH3CH3CH2CHCH2CCH2CH3CH3 OH",
+   "q": "下列化合物經脫水反應（dehydration）後會得到幾個同分異構物產物？CH₃ CH₃CH₂CHCH₂CCH₂CH₃ CH₃ OH",
    "o": [
     "2",
     "3",
@@ -63,7 +63,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "此反應在有機溶劑下進行會得到什麼產物？+ Br2",
+   "q": "此反應在有機溶劑下進行會得到什麼產物？+ Br₂",
    "o": [
     "只有順-1,2-二溴環己烷",
     "只有反-1,2-二溴環己烷",
@@ -91,7 +91,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列兩種反應分別為 SN1 與 SN2 親核性取代反應，若溶劑的極性減小，對反應的速率有何影響？H2O(CH3)3CBr (CH3)3COHSN1NaOHCH3CH2CH2Br CH3CH2CH2OHH2O, SN2",
+   "q": "下列兩種反應分別為 SN1 與 SN2 親核性取代反應，若溶劑的極性減小，對反應的速率有何影響？H₂O(CH₃)₃CBr (CH₃)₃COHSN1NaOHCH₃CH₂CH₂Br CH₃CH₂CH₂OHH₂O, SN2",
    "o": [
     "SN1 反應變快；SN2 反應變慢",
     "SN1 反應變慢；SN2 反應變快",
@@ -105,12 +105,12 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "請選出可應用於下列反應之試劑：CH3試劑 Br",
+   "q": "請選出可應用於下列反應之試劑：CH₃ 試劑 Br",
    "o": [
-    "Br2, 照光",
-    "Br2, FeBr3",
+    "Br₂, 照光",
+    "Br₂, FeBr₃",
     "HBr",
-    "HBr, H2O2"
+    "HBr, H₂O₂"
    ],
    "a": 2,
    "fig": "img/q/106190_435_2602_7.webp"
@@ -153,7 +153,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
    "o": [
     "CO, HCl？",
     "O",
-    "OOHCH3OH",
+    "OOHCH₃ OH",
     "H"
    ],
    "a": 3,
@@ -179,7 +179,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "在 3-甲基丁醛中有幾個氫會在 NaOD/D2O 的條件中被氘置換？",
+   "q": "在 3-甲基丁醛中有幾個氫會在 NaOD/D₂O 的條件中被氘置換？",
    "o": [
     "1",
     "2",
@@ -249,12 +249,12 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？Cl2C=O + H2O ?",
+   "q": "下列反應的主要產物為何？Cl₂C=O + H₂O ?",
    "o": [
-    "H2C=O + Cl2",
-    "CO2 + HCl",
-    "H2CO3 + Cl2",
-    "HCO2H + HCl"
+    "H₂C=O + Cl₂",
+    "CO₂ + HCl",
+    "H₂CO₃ + Cl₂",
+    "HCO₂H + HCl"
    ],
    "a": 1,
    "exp": "✅ (B) 光氣（Cl₂C＝O）水解先得碳酸，隨即分解為 CO₂ 與 HCl。\n❌ (A) 不會生成甲醛與氯氣。\n❌ (C) 碳酸不穩定，會分解為二氧化碳與水。\n❌ (D) 不生成甲酸。\n📚 出處：醯氯（光氣）的水解。"

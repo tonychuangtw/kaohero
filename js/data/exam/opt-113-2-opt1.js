@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['opt-113-2-opt1'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "關於角膜構造與神經分布之敘述，下列何者正確？①角膜感覺神經來自顏面神經（facial nerve）的長睫狀神經（long ciliary nerve） ②正常老年人角膜每平方釐米有 20,000 個（20,000 cells/mm2）角膜內皮細胞（endothelial cells） ③角膜內皮細胞呈現不間斷五邊形排列（pentagonal array） ④角膜平均厚度約 520-550 μm，越往周邊越厚 ⑤德士密氏膜（Descemet's membrane）會隨年紀增加而增厚",
+   "q": "關於角膜構造與神經分布之敘述，下列何者正確？①角膜感覺神經來自顏面神經（facial nerve）的長睫狀神經（long ciliary nerve） ②正常老年人角膜每平方釐米有 20,000 個（20,000 cells/mm²）角膜內皮細胞（endothelial cells） ③角膜內皮細胞呈現不間斷五邊形排列（pentagonal array） ④角膜平均厚度約 520-550 μm，越往周邊越厚 ⑤德士密氏膜（Descemet's membrane）會隨年紀增加而增厚",
    "o": [
     "①④⑤",
     "②③⑤",

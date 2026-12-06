@@ -22,7 +22,7 @@ window.APP_EXAM_PAPERS['nut-104-1-nut3'] = {
    "q": "有關巨球性貧血（macrocytic anemia）的敘述，下列何者錯誤？",
    "o": [
     "包括巨紅芽貧血（megaloblastic anemia）和惡性貧血（pernicious anemia）",
-    "與葉酸和維生素 B12 缺乏有關",
+    "與葉酸和維生素 B₁₂ 缺乏有關",
     "亦屬於缺鐵性貧血的一種",
     "與 DNA 合成受影響有關"
    ],
@@ -486,7 +486,7 @@ window.APP_EXAM_PAPERS['nut-104-1-nut3'] = {
     "維生素 A、E、C",
     "水溶性維生素和 K",
     "維生素 A、D、E、K",
-    "脂溶性維生素和 B12"
+    "脂溶性維生素和 B₁₂"
    ],
    "a": 2,
    "alt": [

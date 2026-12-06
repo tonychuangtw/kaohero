@@ -35,7 +35,7 @@ window.APP_EXAM_PAPERS['nut-111-1-nut5'] = {
    "type": "single",
    "q": "根據第八版國人膳食營養素參考攝取量，懷孕期需要增加某些營養素攝取，下列何者例外？",
    "o": [
-    "維生素 B12",
+    "維生素 B₁₂",
     "葉酸",
     "鈣",
     "鋅"
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['nut-111-1-nut5'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列何者無法測試維生素 B6 的營養狀況？",
+   "q": "下列何者無法測試維生素 B₆ 的營養狀況？",
    "o": [
     "希林氏測驗（Schilling test）",
     "色胺酸負荷試驗（tryptophan loading test）",

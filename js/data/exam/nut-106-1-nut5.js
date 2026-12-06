@@ -246,8 +246,8 @@ window.APP_EXAM_PAPERS['nut-106-1-nut5'] = {
    "q": "下列何項營養狀況評估不是經由尿液檢測？",
    "o": [
     "葉酸缺乏：檢測甲醯亞胺麩胺酸（formiminoglutamic acid）",
-    "維生素 B12 缺乏：檢測甲基丙二酸（methylmalonic acid; MMA）",
-    "維生素 B6 缺乏：檢測磷酸吡哆醛（pyridoxal phosphate; PLP）及吡哆醛（pyridoxal; PL）",
+    "維生素 B₁₂ 缺乏：檢測甲基丙二酸（methylmalonic acid; MMA）",
+    "維生素 B₆ 缺乏：檢測磷酸吡哆醛（pyridoxal phosphate; PLP）及吡哆醛（pyridoxal; PL）",
     "菸鹼酸缺乏：氮-甲基菸鹼酸（N-methylnicotinamide）"
    ],
    "a": 2,
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['nut-106-1-nut5'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "紅血球轉酮酶活性係數（ETKAC）反映維生素 B1 的營養狀況，其「臨界缺乏」是指在何種範圍？",
+   "q": "紅血球轉酮酶活性係數（ETKAC）反映維生素 B₁ 的營養狀況，其「臨界缺乏」是指在何種範圍？",
    "o": [
     "1.15≦ETKAC < 1.2",
     "1.25≦ETKAC<1.4",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['nut-106-1-nut5'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "根據世界衛生組織的體位定義標準，BMI 為 29 kg/m2 屬於下列那一項？",
+   "q": "根據世界衛生組織的體位定義標準，BMI 為 29 kg/m² 屬於下列那一項？",
    "o": [
     "正常體重",
     "體重過重",

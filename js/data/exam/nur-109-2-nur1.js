@@ -442,7 +442,7 @@ window.APP_EXAM_PAPERS['nur-109-2-nur1'] = {
    "q": "下列何者為刺激胃泌素（gastrin）分泌之直接且重要的因子？",
    "o": [
     "膨脹的胃",
-    "胃腔內[H +]增加",
+    "胃腔內[H⁺]增加",
     "胰泌素（secretin）分泌",
     "食道的蠕動（peristalsis）"
    ],
@@ -693,9 +693,9 @@ window.APP_EXAM_PAPERS['nur-109-2-nur1'] = {
    "type": "single",
    "q": "下列何者為大麻之主要成分THC在腦部主要的結合受體？",
    "o": [
-    "Cannabinoid CB1受體",
-    "多巴胺D2受體",
-    "血清素5-HT3受體",
+    "Cannabinoid CB₁受體",
+    "多巴胺D₂受體",
+    "血清素5-HT₃受體",
     "麩胺酸AMPA受體"
    ],
    "a": 0,
@@ -808,7 +808,7 @@ window.APP_EXAM_PAPERS['nur-109-2-nur1'] = {
     "5-HT1A serotonin receptor",
     "5-HT1D serotonin receptor",
     "5-HT2C serotonin receptor",
-    "5-HT4 serotonin receptor"
+    "5-HT₄ serotonin receptor"
    ],
    "a": 2,
    "exp": "✅ (C) Lorcaserin 選擇性活化下視丘的 5-HT2C 受體而抑制食慾。\n❌ (A) 5-HT1A 受體與抗焦慮有關。\n❌ (B) 5-HT1D 受體是偏頭痛用藥的標的。\n❌ (D) 5-HT4 受體與腸道蠕動有關。\n📚 出處：藥理學（體重控制藥物）"
@@ -848,7 +848,7 @@ window.APP_EXAM_PAPERS['nur-109-2-nur1'] = {
    "q": "Cimetidine抑制胃酸分泌的藥理作用，為下列何種機轉？",
    "o": [
     "活化prostaglandin receptor",
-    "拮抗H2 histamine receptor",
+    "拮抗H₂ histamine receptor",
     "拮抗cholinergic receptor",
     "抑制proton pump"
    ],

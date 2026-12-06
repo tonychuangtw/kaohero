@@ -275,7 +275,7 @@ window.APP_EXAM_PAPERS['nut-110-2-nut2'] = {
    "type": "single",
    "q": "李先生服用高劑量的維生素 B 群補充劑後，尿液呈現亮黃色，可能是因為補充劑中含有高劑量的何種維生素？",
    "o": [
-    "維生素 B1",
+    "維生素 B₁",
     "維生素 B2",
     "維生素 B3",
     "維生素 B6"
@@ -345,7 +345,7 @@ window.APP_EXAM_PAPERS['nut-110-2-nut2'] = {
    "type": "single",
    "q": "王小姐被診斷出有腹瀉（diarrhea）、皮膚炎（bilateral dermatitis）及癡呆（dementia）的症狀，可能是缺乏下列何種維生素？",
    "o": [
-    "維生素 B1",
+    "維生素 B₁",
     "維生素 B2",
     "維生素 B3",
     "維生素 B6"

@@ -161,7 +161,7 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsib008'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列何種排序方法其最壞情況時間複雜度為 O（nlog2n）？",
+   "q": "下列何種排序方法其最壞情況時間複雜度為 O（nlog₂n）？",
    "o": [
     "選擇排序法（selection sort）",
     "插入排序法（insertion sort）",

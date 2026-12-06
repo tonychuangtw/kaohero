@@ -1030,11 +1030,11 @@ window.APP_EXAM_PAPERS['mlt-115-1-mlt5'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "qPCR 技術可應用於染色體易位造成的 fusion transcript 的絕對定量，如圖實線是連續 10 倍稀釋 10 ～10copies 的 BCR-ABL1 fusion transcript 標準品的擴增曲線，虛線則為 CML 病人檢體進行 qPCR 後的擴增曲線。此檢體中 BCR-ABL1 fusion transcript 的含量為何？1 2",
+   "q": "qPCR 技術可應用於染色體易位造成的 fusion transcript 的絕對定量，如圖實線是連續 10 倍稀釋 10⁰～10⁹ copies 的 BCR-ABL1 fusion transcript 標準品的擴增曲線，虛線則為 CML 病人檢體進行 qPCR 後的擴增曲線。此檢體中 BCR-ABL1 fusion transcript 的含量為何？",
    "o": [
-    "10 ～10 copies2 3",
+    "10¹～10² copies",
     "10 ～10 copies5 6",
-    "10 ～10 copies7 8",
+    "10⁷～10⁸ copies7",
     "10 ～10 copies"
    ],
    "a": 3,

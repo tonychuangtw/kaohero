@@ -35,7 +35,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "type": "single",
    "q": "術前病人的營養狀態（pre-operative nutrition status），常會影響術後合併症的發生及死亡率；對於病患 術前營養狀態的評估為不良者，術前需積極營養介入性治療，但下列何者除外？",
    "o": [
-    "Body Mass Index（BMI）＜18.5 kg/m2",
+    "Body Mass Index（BMI）＜18.5 kg/m²",
     "Unintentional weight loss over 6 months period＞10%",
     "Serum albumin＜3 g/dL",
     "Serum pre-albumin＜40 mg/dL"

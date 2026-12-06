@@ -359,8 +359,8 @@ window.APP_EXAM_PAPERS['nur-108-1-nur3'] = {
    "o": [
     "Protamine sulfate",
     "Streptokinase",
-    "Vitamin B12",
-    "Vitamin K1"
+    "Vitamin B₁₂",
+    "Vitamin K₁"
    ],
    "a": 0,
    "exp": "✅ (A) 魚精蛋白硫酸鹽帶強正電，可直接中和帶負電的肝素，是其專一性解毒劑。\n❌ (B) Streptokinase 是血栓溶解劑。\n❌ (C) 維生素 B12 用於惡性貧血。\n❌ (D) 維生素 K1 是 warfarin 的解毒劑。\n📚 出處：藥理學（抗凝血劑的拮抗）"
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['nur-108-1-nur3'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "汪小姐，血小板數目為 40,000/mm ，下列敘述何者正確？①非常容易引起自發性出血 ②避免使用Aspirin 或 Heparin ③肌肉注射的給藥方式最佳 ④給與軟便藥物可減少排便腸黏膜受傷",
+   "q": "汪小姐，血小板數目為 40,000/mm³，下列敘述何者正確？①非常容易引起自發性出血 ②避免使用Aspirin 或 Heparin ③肌肉注射的給藥方式最佳 ④給與軟便藥物可減少排便腸黏膜受傷",
    "o": [
     "①②",
     "①③",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['nur-108-1-nur3'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "維生素 B12 缺乏造成的惡性貧血，可透過下列何種試驗或檢查進行鑑別？",
+   "q": "維生素 B₁₂ 缺乏造成的惡性貧血，可透過下列何種試驗或檢查進行鑑別？",
    "o": [
     "直接庫姆氏試驗（direct Coombs’ test）",
     "間接庫姆氏試驗（indirect Coombs’ test）",
@@ -779,7 +779,7 @@ window.APP_EXAM_PAPERS['nur-108-1-nur3'] = {
    "o": [
     "持續觀察，這是正常的現象",
     "檢查引流裝置各部位的連接是否密合",
-    "減少抽吸壓力至 15 cm H2O 並持續觀察",
+    "減少抽吸壓力至 15 cm H₂O 並持續觀察",
     "將水封瓶內的水倒掉一半"
    ],
    "a": 1,
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['nur-108-1-nur3'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "下列何者最容易造成 α1-抗胰蛋白酶（α1-antitrypsin）缺乏？",
+   "q": "下列何者最容易造成 α₁-抗胰蛋白酶（α₁-antitrypsin）缺乏？",
    "o": [
     "慢性支氣管炎",
     "肺氣腫",
@@ -1128,7 +1128,7 @@ window.APP_EXAM_PAPERS['nur-108-1-nur3'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "有關 GFR 為 15 mL/min/1.73 m2 之慢性腎臟病病人之護理指導，下列何者最適當？",
+   "q": "有關 GFR 為 15 mL/min/1.73 m² 之慢性腎臟病病人之護理指導，下列何者最適當？",
    "o": [
     "介紹阻緩腎功能惡化的措施",
     "介紹腎臟疾病相關知識",

@@ -189,9 +189,9 @@ window.APP_EXAM_PAPERS['nut-110-1-nut5'] = {
    "type": "single",
    "q": "有關評估維生素營養狀況，下列何者錯誤？",
    "o": [
-    "紅血球天門冬胺酸轉胺酶活性係數（EASTAC）可評估維生素 B1",
-    "維生素 B2 可透過測量紅血球麩胱甘肽還原酶活性係數（EGRAC）",
-    "Tryptophan loading test 可了解維生素 B6 營養狀況",
+    "紅血球天門冬胺酸轉胺酶活性係數（EASTAC）可評估維生素 B₁",
+    "維生素 B₂ 可透過測量紅血球麩胱甘肽還原酶活性係數（EGRAC）",
+    "Tryptophan loading test 可了解維生素 B₆ 營養狀況",
     "血清維生素 C 濃度可反應飲食攝取狀況"
    ],
    "a": 0,

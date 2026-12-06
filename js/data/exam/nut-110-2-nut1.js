@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['nut-110-2-nut1'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "患者的動脈 pH7.35，且其血氧分壓（PO2）55 mmHg，血二氧化碳分壓（PCO2）52 mmHg，此患者最可能是屬於何種酸鹼失衡現象？",
+   "q": "患者的動脈 pH7.35，且其血氧分壓（PO₂）55 mmHg，血二氧化碳分壓（PCO₂）52 mmHg，此患者最可能是屬於何種酸鹼失衡現象？",
    "o": [
     "代謝性鹼中毒（metabolic alkalosis）",
     "代謝性酸中毒（metabolic acidosis）",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['nut-110-2-nut1'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "動脈中的 PGI3（prostacyclin I3）有可能由下列何種脂肪酸經代謝後所產生？",
+   "q": "動脈中的 PGI₃（prostacyclin I₃）有可能由下列何種脂肪酸經代謝後所產生？",
    "o": [
     "arachidonic acid",
     "oleic acid",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['nut-110-2-nut1'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "當電子於粒線體內膜流動時，complex I 和 complex II 共可將多少個 H+從粒線體基質送往內外膜間隙？",
+   "q": "當電子於粒線體內膜流動時，complex I 和 complex II 共可將多少個 H⁺從粒線體基質送往內外膜間隙？",
    "o": [
     "10",
     "8",
@@ -400,7 +400,7 @@ window.APP_EXAM_PAPERS['nut-110-2-nut1'] = {
    "q": "關於肝醣之代謝的敘述，下列何者正確？",
    "o": [
     "c-AMP 會活化肝醣合成作用",
-    "Ca2+無法活化 glycogen phosphorylase",
+    "Ca²⁺無法活化 glycogen phosphorylase",
     "Glycogen synthase 之活性會受昇糖素（glucagon）之抑制",
     "Glycogen synthase 之活性主要表現於肝臟及腦部"
    ],
@@ -428,7 +428,7 @@ window.APP_EXAM_PAPERS['nut-110-2-nut1'] = {
    "q": "關於五碳糖磷酸途徑（pentose phosphate pathway）的敘述，下列何者錯誤？",
    "o": [
     "主要功能為，產生還原當量以供生成能量之代謝使用",
-    "需要維生素 B1, B2, niacin 等的參與",
+    "需要維生素 B₁, B₂, niacin 等的參與",
     "產生 NADPH 及核糖磷酸以供其他代謝使用",
     "缺乏葡萄糖 6-磷酸脫氫酶（glucose 6-phosphate dehydrogenase），是一種遺傳疾病，會引起紅血球溶解，造成溶血性貧血"
    ],
@@ -541,7 +541,7 @@ window.APP_EXAM_PAPERS['nut-110-2-nut1'] = {
    "o": [
     "葡萄糖（glucose）",
     "甲硫胺酸（methionine）",
-    "N10-甲醛四氫葉酸（N10-formyl-tetrahydrofolate）",
+    "N¹⁰-甲醛四氫葉酸（N¹⁰-formyl-tetrahydrofolate）",
     "丙酮酸（pyruvate）"
    ],
    "a": 2,

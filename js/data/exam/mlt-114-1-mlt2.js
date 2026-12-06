@@ -89,11 +89,11 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "關於人體的鐵質吸收 ，下列敘述何者正確？",
+   "q": "關於人體的鐵質吸收，下列敘述何者正確？",
    "o": [
     "健康人的血清鐵，主要來自腸道吸收日常食物中所含的鐵",
     "飲食中鐵吸收主要透過迴腸部位的 enterocytes",
-    "飲食中的無機鐵質以 ferrous (Fe2+)態進入腸道細胞",
+    "飲食中的無機鐵質以 ferrous (Fe²⁺)態進入腸道細胞",
     "無機鐵質進入腸細胞的通道 DMT-1，在缺鐵情況下鐵質調節蛋白（IRP-1）可結合至 DMT-1 mRNA 5'-非轉譯區促進 DMT-1 的表現"
    ],
    "a": 2,
@@ -301,10 +301,10 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
    "type": "single",
    "q": "關於造血幹細胞（hematopoietic stem cell）的細胞表面標記（cell-surface marker），下列何者正確？",
    "o": [
-    "Lin-/CD34+/CD90+/CD38-",
-    "Lin+/CD34-/CD90-/CD38+",
-    "Lin-/CD34+/CD90-/CD38+",
-    "Lin+/CD34-/CD90+/CD38-"
+    "Lin⁻/CD34⁺/CD90⁺/CD38⁻",
+    "Lin⁺/CD34⁻/CD90⁻/CD38⁺",
+    "Lin⁻/CD34⁺/CD90⁻/CD38⁺",
+    "Lin⁺/CD34⁻/CD90⁺/CD38⁻"
    ],
    "a": 0,
    "exp": "✅ (A) 造血幹細胞為 Lin−（不表現成熟系別標記）、CD34+、CD90+（Thy-1）、CD38−，此組合代表最原始、具長期造血重建能力的細胞。\n❌ (B) Lin+ 表示已表現成熟系別標記，CD34−、CD38+ 屬較分化之後期細胞，非幹細胞。\n❌ (C) CD38+ 表示已進入分化階段，且 CD90− 失去幹細胞特性。\n❌ (D) Lin+ 與 CD34− 皆不符合造血幹細胞特徵。\n📚 出處：Hoffbrand's Essential Haematology 造血幹細胞表面標記章節；ISLH/血液學教科書 CD34/CD38/CD90 定義。"
@@ -373,10 +373,10 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
    "type": "single",
    "q": "下列何者最可能是 AML（acute myeloid leukemia）的免疫標記檢測結果？",
    "o": [
-    "CD13-/CD33-/CD34+/CD19+",
-    "CD13+/ CD33+/CD19-/CD117+",
-    "CD3+/CD19+/CD117-/TdT+",
-    "CD13-/CD34+/CD117-/TdT+"
+    "CD13⁻/CD33⁻/CD34⁺/CD19⁺",
+    "CD13⁺/ CD33⁺/CD19⁻/CD117⁺",
+    "CD3⁺/CD19⁺/CD117⁻/TdT⁺",
+    "CD13⁻/CD34⁺/CD117⁻/TdT⁺"
    ],
    "a": 1,
    "exp": "✅ (B) AML 典型表現為髓系標記 CD13+、CD33+、CD117+，且不表現 B 系 CD19，符合選項。\n❌ (A) CD13−/CD33− 缺乏髓系標記，且 CD19+ 偏向 B 系，較符合 ALL。\n❌ (C) CD3+（T 系）加上 TdT+、CD117−，較符合 T-ALL。\n❌ (D) CD13−/CD117− 缺乏髓系標記，且 TdT+ 見於淋巴性白血病。\n📚 出處：WHO 造血與淋巴腫瘤分類；AML 免疫分型 CD13/CD33/CD117/CD34 組合。"
@@ -526,7 +526,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "當病人發生 reactive neutrophilia 時，可能見到下列那些臨床檢驗特徵？①circulating neutrophils＞7.5×109/L ②Döhle bodies ③hypersegmented neutrophils ④白血球分類 ”shift to the left \" ⑤toxic granulation ⑥Pelger-Huët anomaly",
+   "q": "當病人發生 reactive neutrophilia 時，可能見到下列那些臨床檢驗特徵？①circulating neutrophils＞7.5×10⁹/L ②Döhle bodies ③hypersegmented neutrophils ④白血球分類 ”shift to the left \" ⑤toxic granulation ⑥Pelger-Huët anomaly",
    "o": [
     "①②③",
     "①⑤⑥",
@@ -586,7 +586,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
    "type": "single",
    "q": "下列關於嗜中性球減少症（neutropenia）的敘述，何者錯誤？",
    "o": [
-    "血液中嗜中性球的絕對量可能少於 0.2×109/L",
+    "血液中嗜中性球的絕對量可能少於 0.2×10⁹/L",
     "可能與 neutrophil elastase 基因突變有關",
     "可能會出現在病毒性肝炎感染患者",
     "可能會出現在 leukemoid reaction 患者"
@@ -968,7 +968,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
    "type": "single",
    "q": "依據臺灣捐血中心對減除白血球之紅血球濃厚液的標準，每袋紅血球（250 c.c.）內之白血球數目應低於多少？",
    "o": [
-    "5×10",
+    "5×10⁶",
     "2.5×106",
     "5×105",
     "2.5×105"

@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['nut-106-2-nut2'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "高劑量的維生素 B6 常被用來預防或治療臨床的若干症狀，其中不包括下列何者？",
+   "q": "高劑量的維生素 B₆ 常被用來預防或治療臨床的若干症狀，其中不包括下列何者？",
    "o": [
     "腕隧道症候群（carpal tunnel syndrome）",
     "末梢神經病變（peripheral neuropathy）",

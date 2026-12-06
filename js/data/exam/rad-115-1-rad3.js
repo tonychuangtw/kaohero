@@ -569,12 +569,12 @@ window.APP_EXAM_PAPERS['rad-115-1-rad3'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Fan-beam collimator 通常是用在下列那種臨床核醫造影檢查？99m",
+   "q": "Fan-beam collimator 通常是用在下列那種臨床核醫造影檢查？",
    "o": [
-    "Tc MDP bone scan99m",
-    "Tc ECD brain scan",
-    "I thyroid scan",
-    "I MIBG scan"
+    "⁹⁹ᵐTc MDP bone scan",
+    "⁹⁹ᵐTc ECD brain scan",
+    "¹³¹I thyroid scan",
+    "¹²³I MIBG scan"
    ],
    "a": 1,
    "fig": "img/q/115020_309_0602_40.webp"
@@ -583,12 +583,12 @@ window.APP_EXAM_PAPERS['rad-115-1-rad3'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為正子核種孳生器（generator）？82 81m",
+   "q": "下列何者為正子核種孳生器（generator）？",
    "o": [
     "Rb / Kr82 82",
-    "Sr / Rb99 99m",
-    "Mo / Tc188 188",
-    "W / Re"
+    "⁸²Sr / ⁸²Rb",
+    "⁹⁹Mo / ⁹⁹ᵐTc",
+    "¹⁸⁸W / ¹⁸⁸Re"
    ],
    "a": 1,
    "fig": "img/q/115020_309_0602_41.webp"
@@ -742,7 +742,7 @@ window.APP_EXAM_PAPERS['rad-115-1-rad3'] = {
    "q": "關於 Gamma Knife 的敘述，下列何者錯誤？",
    "o": [
     "主要用於治療腦部腫瘤",
-    "使用多顆 Co 射源進行治療",
+    "使用多顆 ⁶⁰Co 射源進行治療",
     "不具有 MLC（multi-leaf collimator）",
     "可搭配天花板的 X 光系統進行腫瘤定位及追蹤"
    ],
@@ -767,7 +767,7 @@ window.APP_EXAM_PAPERS['rad-115-1-rad3'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "關於放射治療中使用的塞羅苯低熔點合金（Cerrobend），下列敘述何者正確？①20°C 時的密度是 9.4 g/cm②合金組成中成分最多的是鉛 ③含鎘的熔點約為 70°C，無鎘的熔點是 95°C ④在室溫條件下，比鉛更堅硬",
+   "q": "關於放射治療中使用的塞羅苯低熔點合金（Cerrobend），下列敘述何者正確？①20°C 時的密度是 9.4 g/cm³ ②合金組成中成分最多的是鉛 ③含鎘的熔點約為 70°C，無鎘的熔點是 95°C ④在室溫條件下，比鉛更堅硬",
    "o": [
     "僅①③",
     "僅②④",
@@ -780,12 +780,12 @@ window.APP_EXAM_PAPERS['rad-115-1-rad3'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "已知 5 MeV 光子與碳（ C）產生成對發生的原子衰減係數為 4.1×10 m /atom，其對應的原子能量轉移係數（m /atom）為何？-31",
+   "q": "已知 5 MeV 光子與碳（¹²C）產生成對發生的原子衰減係數為 4.1×10⁻³⁰ m² /atom，其對應的原子能量轉移係數（m² /atom）為何？",
    "o": [
-    "8.4×10-30",
-    "1.6×10-30",
-    "2.2×10-30",
-    "3.3×10"
+    "8.4×10⁻³¹",
+    "1.6×10⁻³⁰",
+    "2.2×10⁻³⁰",
+    "3.3×10⁻³⁰"
    ],
    "a": 3,
    "fig": "img/q/115020_309_0602_55.webp"
@@ -989,7 +989,7 @@ window.APP_EXAM_PAPERS['rad-115-1-rad3'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "I 的主能峰為 364 keV，若能量偵測範圍設定在 327～400 keV 間，其該對稱型能窗（energy window）約為多少%？",
+   "q": "¹³¹I 的主能峰為 364 keV，若能量偵測範圍設定在 327～400 keV 間，其該對稱型能窗（energy window）約為多少%？",
    "o": [
     "10",
     "15",
@@ -1002,7 +1002,7 @@ window.APP_EXAM_PAPERS['rad-115-1-rad3'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "SPECT/CT 中，利用 CT 穿透式掃描進行衰減校正，下列四條校正曲線何者最符合 Tc 使用？",
+   "q": "SPECT/CT 中，利用 CT 穿透式掃描進行衰減校正，下列四條校正曲線何者最符合 ⁹⁹ᵐTc 使用？",
    "o": [
     "Ⅰ",
     "Ⅱ",
@@ -1017,7 +1017,7 @@ window.APP_EXAM_PAPERS['rad-115-1-rad3'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "利用平行孔準直儀，進行 Tc-DMSA 腎臟 SPECT 造影，圈選雙腎 VOI，圈得 7,500 個 voxels，經效率校正後，平均計數率為 40 cps/voxel，其腎皮質在掃描時的平均攝取活度（Bq/cm ）最接近下列何者？（掃描條件：FOV=512 mm，matrix size=128×128，zoom=1.0，重建成 cubic voxel）",
+   "q": "利用平行孔準直儀，進行 ⁹⁹ᵐTc-DMSA 腎臟 SPECT 造影，圈選雙腎 VOI，圈得 7,500 個 voxels，經效率校正後，平均計數率為 40 cps/voxel，其腎皮質在掃描時的平均攝取活度（Bq/cm³）最接近下列何者？（掃描條件：FOV=512 mm，matrix size=128×128，zoom=1.0，重建成 cubic voxel）",
    "o": [
     "175",
     "250",

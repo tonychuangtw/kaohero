@@ -1063,7 +1063,7 @@ window.APP_EXAM_PAPERS['den-106-1-dent1'] = {
    "q": "組織病理學家常以PCNA（proliferating cell nuclear antigen）的表現作為組織中之細胞分裂狀態評估，是因為PCNA的主要功能是：",
    "o": [
     "套住DNA模板，增加DNA polymerase δ 的進行",
-    "控制細胞週期，使細胞進入細胞週期之G1 phase",
+    "控制細胞週期，使細胞進入細胞週期之G₁ phase",
     "控制細胞週期，使細胞進入細胞週期之M phase",
     "防止細胞分化，讓細胞保持在幹細胞狀態"
    ],

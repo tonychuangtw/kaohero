@@ -190,9 +190,9 @@ window.APP_EXAM_PAPERS['nut-110-2-nut5'] = {
    "q": "檢測尿液排泄量以評估維生素是否缺乏，下列組合何者正確？",
    "o": [
     "菸鹼酸：檢測甲基丙二酸量（methylmalonic acid）",
-    "維生素 B6：檢測氮—甲基菸鹼酸（N-methylnicotinamide）",
+    "維生素 B₆：檢測氮—甲基菸鹼酸（N-methylnicotinamide）",
     "葉酸：檢測甲醯亞胺麩胺酸量（formiminoglutamic acid）",
-    "維生素 B12：檢測黃尿酸量（xanthurenic acid）"
+    "維生素 B₁₂：檢測黃尿酸量（xanthurenic acid）"
    ],
    "a": 2,
    "exp": "✅ (C) 葉酸缺乏時尿液排泄之甲醯亞胺麩胺酸（FIGLU）會增加，可用以評估葉酸營養狀況。\n❌ (A) 甲基丙二酸（MMA）為維生素B12缺乏的指標，非菸鹼酸。\n❌ (B) 氮—甲基菸鹼酸（N-methylnicotinamide）為菸鹼酸缺乏指標，非維生素B6。\n❌ (D) 黃尿酸（xanthurenic acid）為維生素B6缺乏指標，非維生素B12。\n📚 出處：營養生化學－維生素缺乏之尿液生化指標"
@@ -273,9 +273,9 @@ window.APP_EXAM_PAPERS['nut-110-2-nut5'] = {
    "type": "single",
    "q": "紅血球麩胺基硫還原酶活性係數（EGRAC）可用來評估那一種維生素的營養狀況？",
    "o": [
-    "維生素 B1",
-    "維生素 B2",
-    "維生素 B6",
+    "維生素 B₁",
+    "維生素 B₂",
+    "維生素 B₆",
     "葉酸"
    ],
    "a": 1,

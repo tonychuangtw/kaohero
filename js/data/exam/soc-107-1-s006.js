@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['soc-107-1-s006'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "某研究算出決定係數(R )=.49，這代表下列何者？",
+   "q": "某研究算出決定係數(R²)=.49，這代表下列何者？",
    "o": [
     "70%的最後分數之變異已經被解釋",
     "49%的最後分數之變異已經被解釋",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['soc-107-1-s006'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "在複迴歸/多變量迴歸分析（multiple regression analysis）當中，三個自變項的相關係數，其分別是：①r12 =0.85；②r23 =0.73；③r13 =0.65，請問下列那一對變項最可能發生多元共線性（multicollinearity）？",
+   "q": "在複迴歸/多變量迴歸分析（multiple regression analysis）當中，三個自變項的相關係數，其分別是：①r₁₂ =0.85；②r₂₃ =0.73；③r₁₃ =0.65，請問下列那一對變項最可能發生多元共線性（multicollinearity）？",
    "o": [
     "①",
     "②",

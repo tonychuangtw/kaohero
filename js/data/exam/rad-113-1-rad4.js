@@ -786,7 +786,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad4'] = {
    "q": "關於擴散加權（diffusion weighted）磁振造影的參數 b 值，下列敘述何者錯誤？",
    "o": [
     "b 值愈大，同一組織所得到的影像訊號愈大",
-    "b 值的單位為 s/mm2",
+    "b 值的單位為 s/mm²",
     "b 值的大小與 gradient 的強度有關",
     "b 值的大小與 gradient 所開啟的時間長短有關"
    ],

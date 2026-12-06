@@ -133,10 +133,10 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt6'] = {
    "type": "single",
    "q": "當懷疑Bacillus cereus與食物中毒有關時，必需從食物或患者糞便中分離出多少量（CFU/gram）之B. cereus，才有其臨床意義？",
    "o": [
-    "102",
-    "103",
-    "104",
-    "≧105"
+    "10²",
+    "10³",
+    "10⁴",
+    "≧10⁵"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：Bacillus cereus 食物中毒須確認檢體中菌量具意義，一般認為食物或糞便中 B. cereus 含量達 ≧10^5 CFU/gram 才足以支持其致病的臨床意義。\n❌ (A) 10^2 CFU/gram 菌量過低，不足以判定為食物中毒來源。\n❌ (B) 10^3 CFU/gram 仍低於具臨床意義的閾值。\n❌ (C) 10^4 CFU/gram 亦未達一般認定有臨床意義的菌量標準。\n📚 出處：臨床微生物學「Bacillus cereus 食物中毒」章節；Mahon & Lehman, Textbook of Diagnostic Microbiology, Bacillus 章節。"
@@ -359,7 +359,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt6'] = {
    "o": [
     "包含5個toxic A subunits",
     "包含2個binding B subunits",
-    "A subunits bind to GM1-ganglioside接受器",
+    "A subunits bind to GM₁-ganglioside接受器",
     "A2 subunit促使A1 subunit進入細胞"
    ],
    "a": 3,
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt6'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "TSIA培養基呈現H2S陽性時，會有黑色沉澱，是因為H2S與培養基當中的何種成分作用？",
+   "q": "TSIA培養基呈現H₂S陽性時，會有黑色沉澱，是因為H₂S與培養基當中的何種成分作用？",
    "o": [
     "peptone",
     "sodium thiosulfate",
@@ -612,7 +612,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt6'] = {
     "indole",
     "lipase",
     "esculin",
-    "H2S"
+    "H₂S"
    ],
    "void": true,
    "a": 0
@@ -624,7 +624,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt6'] = {
    "q": "下列何者為Propionibacterium acnes之特徵？",
    "o": [
     "nitrate reduction陽性",
-    "產生H2S",
+    "產生H₂S",
     "esculin水解陽性",
     "catalase陰性"
    ],
@@ -750,7 +750,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt6'] = {
    "q": "以培養液大量稀釋法（broth macrodilution test）測定MIC時，下列敘述何者錯誤？",
    "o": [
     "接種原調好後，應在30分鐘內接種",
-    "最後接種濃度應達1.5 × 109 CFU/ml",
+    "最後接種濃度應達1.5 × 10⁹ CFU/ml",
     "培養18～24小時後觀察",
     "以能抑制細菌生長（沒有混濁）的最低抗生素濃度為MIC"
    ],
@@ -1015,7 +1015,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt6'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "自糞便檢體培養出細菌之生化反應結果如下：TSI：K/A，H2S陽性；citrate陽性；urease陰性。最可能為下列何種細菌？",
+   "q": "自糞便檢體培養出細菌之生化反應結果如下：TSI：K/A，H₂S陽性；citrate陽性；urease陰性。最可能為下列何種細菌？",
    "o": [
     "Salmonella spp.",
     "Shigella spp.",
@@ -1115,7 +1115,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt6'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "下列何種培養基無法觀察H2S產生？",
+   "q": "下列何種培養基無法觀察H₂S產生？",
    "o": [
     "Hektoen enteric agar",
     "MacConkey agar",

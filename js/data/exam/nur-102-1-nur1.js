@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['nur-102-1-nur1'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是骨骼肌細胞儲存Ca2+的主要位置？",
+   "q": "下列何者是骨骼肌細胞儲存Ca²⁺的主要位置？",
    "o": [
     "橫小管",
     "肌漿網",
@@ -415,10 +415,10 @@ window.APP_EXAM_PAPERS['nur-102-1-nur1'] = {
    "type": "single",
    "q": "下列何者為臨床上反映通氣量之最常用指標？",
    "o": [
-    "SaO2",
+    "SaO₂",
     "Hb",
-    "PaO2",
-    "PaCO2"
+    "PaO₂",
+    "PaCO₂"
    ],
    "a": 3,
    "exp": "✅ (D) 二氧化碳分壓直接反映肺泡通氣量，是臨床評估通氣是否適當的最佳指標。\n❌ (A) 血氧飽和度反映氧合，且在高氧分壓時不敏感。\n❌ (B) 血紅素代表帶氧能力，與通氣無關。\n❌ (C) 氧分壓反映的是換氣與擴散功能。\n📚 出處：生理學．呼吸／通氣的評估"
@@ -458,7 +458,7 @@ window.APP_EXAM_PAPERS['nur-102-1-nur1'] = {
    "q": "有些胰臟癌組織會分泌大量胃泌素（gastrin），易導致十二指腸潰瘍。此因下列胃泌素之何項作用？",
    "o": [
     "減少腸道黏液質分泌量",
-    "減少胰臟分泌HCO3-",
+    "減少胰臟分泌HCO₃⁻",
     "增加胃腺分泌鹽酸",
     "增加胰腺分泌胰蛋白酶原（pepsinogen）"
    ],
@@ -781,7 +781,7 @@ window.APP_EXAM_PAPERS['nur-102-1-nur1'] = {
    "o": [
     "無法抑制胃酸分泌",
     "懷孕婦女可使用",
-    "屬於prostaglandin E1的同類物",
+    "屬於prostaglandin E₁的同類物",
     "不可與mifepristone（RU-486）同時服用"
    ],
    "a": 2,
@@ -851,8 +851,8 @@ window.APP_EXAM_PAPERS['nur-102-1-nur1'] = {
    "type": "single",
    "q": "有關 misoprostol 的敘述，下列何者正確？",
    "o": [
-    "是prostaglandin E2的結構相似物",
-    "可以活化prostaglandin E2受體",
+    "是prostaglandin E₂的結構相似物",
+    "可以活化prostaglandin E₂受體",
     "可增加胃的壁細胞內 cGMP 含量",
     "對消化性潰瘍的療效優於質子幫浦（proton pump）抑制劑"
    ],
@@ -866,7 +866,7 @@ window.APP_EXAM_PAPERS['nur-102-1-nur1'] = {
    "q": "下列藥物之敘述，何者錯誤？",
    "o": [
     "thioamide 類藥物用於治療甲狀腺亢奮症",
-    "propylthiouracil防止T4轉化成T3",
+    "propylthiouracil防止T₄轉化成T₃",
     "高濃度碘液會加劇甲狀腺亢奮症",
     "propranolol 可拮抗甲狀腺素過高而引起的心律不整"
    ],

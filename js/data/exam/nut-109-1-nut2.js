@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['nut-109-1-nut2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "人體於何處分泌內在因子（intrinsic factor）及進行維生素 B12 之吸收？",
+   "q": "人體於何處分泌內在因子（intrinsic factor）及進行維生素 B₁₂ 之吸收？",
    "o": [
     "胰臟 β-cells 與胃壁細胞（parietal cells of the stomach）",
     "唾液腺與結腸表皮細胞",
@@ -511,8 +511,8 @@ window.APP_EXAM_PAPERS['nut-109-1-nut2'] = {
    "type": "single",
    "q": "老年期的飲食很難達到建議攝取量，特別需注意下列那些營養素之攝取？",
    "o": [
-    "維生素 D、維生素 B12、鈣",
-    "鈣、維生素 B12、菸鹼素",
+    "維生素 D、維生素 B₁₂、鈣",
+    "鈣、維生素 B₁₂、菸鹼素",
     "維生素 A、維生素 C、維生素 D",
     "葉酸、纖維素、維生素 C"
    ],
@@ -525,8 +525,8 @@ window.APP_EXAM_PAPERS['nut-109-1-nut2'] = {
    "type": "single",
    "q": "朱小姐長期服用口服避孕藥，應建議增加下列何種營養素的攝取？",
    "o": [
-    "維生素 B1",
-    "維生素 B6",
+    "維生素 B₁",
+    "維生素 B₆",
     "維生素 A",
     "鐵"
    ],

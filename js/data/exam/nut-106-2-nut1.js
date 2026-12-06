@@ -93,9 +93,9 @@ window.APP_EXAM_PAPERS['nut-106-2-nut1'] = {
    "type": "single",
    "q": "腎臟處理氫離子的機制主要透過調節下列何者的重吸收？",
    "o": [
-    "磷酸氫根（HPO42-）",
-    "碳酸氫根（HCO3-）",
-    "銨離子（NH4+）",
+    "磷酸氫根（HPO₄²⁻）",
+    "碳酸氫根（HCO₃⁻）",
+    "銨離子（NH₄⁺）",
     "鈉離子"
    ],
    "a": 1,
@@ -317,7 +317,7 @@ window.APP_EXAM_PAPERS['nut-106-2-nut1'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下 列 催 化 戊 糖 磷 酸 途 徑（ pentose phosphate pathway）代 謝 反 應 酵 素 中，何 者 產 生 NADP + ？① 葡 萄 糖 -6-磷 酸 去 氫 酶（ glucose-6-phosphate dehydrogenase） ② 轉 酮 醇 酶（ transketolase）③ 轉 醛 醇 酶 （ transaldolase） ④ 6-磷 酸 葡 萄 糖 酸 去 氫 酶 （ 6-phosphogluconate dehydrogenase）",
+   "q": "下 列 催 化 戊 糖 磷 酸 途 徑（ pentose phosphate pathway）代 謝 反 應 酵 素 中，何 者 產 生 NADP⁺？① 葡 萄 糖 -6-磷 酸 去 氫 酶（ glucose-6-phosphate dehydrogenase） ② 轉 酮 醇 酶（ transketolase）③ 轉 醛 醇 酶 （ transaldolase） ④ 6-磷 酸 葡 萄 糖 酸 去 氫 酶 （ 6-phosphogluconate dehydrogenase）",
    "o": [
     "①②",
     "①③",
@@ -331,9 +331,9 @@ window.APP_EXAM_PAPERS['nut-106-2-nut1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "關於生物體缺氧時會進行無氧糖解反應（anaerobic glycolysis），下列敘述何者正確？＋",
+   "q": "關於生物體缺氧時會進行無氧糖解反應（anaerobic glycolysis），下列敘述何者正確？",
    "o": [
-    "代謝主要目的為將 NAD 還原成 NADH",
+    "代謝主要目的為將 NAD⁺還原成 NADH",
     "乳酸為人體肌肉細胞無氧糖解作用之主要產物",
     "乙醛為酵母菌無氧糖解作用之主要產物",
     "於無氧糖解作用中丙酮酸會被氧化"
@@ -376,7 +376,7 @@ window.APP_EXAM_PAPERS['nut-106-2-nut1'] = {
    "q": "脂肪酸氧化生成 acetyl-CoA 之過程不會產生下列何種產物？",
    "o": [
     "NADH",
-    "FADH2",
+    "FADH₂",
     "丙二醯輔酶 A（malonyl-CoA）",
     "β-酮醯輔酶 A（β-ketoacyl-CoA）"
    ],
@@ -543,8 +543,8 @@ window.APP_EXAM_PAPERS['nut-106-2-nut1'] = {
    "type": "single",
    "q": "丙酮酸氧化為乙醯輔酶 A 時，氧化硫辛酸（lipoic acid）首先需要下列那一個分子的輔助？",
    "o": [
-    "NADP＋",
-    "NAD＋",
+    "NADP⁺",
+    "NAD⁺",
     "FAD",
     "FMN"
    ],

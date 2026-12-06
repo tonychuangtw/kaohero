@@ -642,10 +642,10 @@ window.APP_EXAM_PAPERS['rad-106-1-rad4'] = {
    "type": "single",
    "q": "下圖為MRI中磁矩M（magnetization）隨時間變化之關係圖。下列敘述何者正確？",
    "o": [
-    "A應為M0(1-e-T1/T2)",
-    "B應為M0 e-T2/TE",
-    "A應為M0(1-e-TR/T1)",
-    "B應為M0(1-e-TE/T2)"
+    "A應為M₀(1-e^(-T1/T2))",
+    "B應為M₀ e^(-T2/TE)",
+    "A應為M₀(1-e^(-TR/T1))",
+    "B應為M₀(1-e^(-TE/T2))"
    ],
    "a": 2,
    "fig": "img/q/106020_309_44_45.webp",
@@ -1107,7 +1107,7 @@ window.APP_EXAM_PAPERS['rad-106-1-rad4'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "在顯示工作站中，下列何者會影響影像顯示的特性，並以cd/m2表示？",
+   "q": "在顯示工作站中，下列何者會影響影像顯示的特性，並以cd/m²表示？",
    "o": [
     "觀看者受視力（human perception）",
     "顯示器明亮度（luminance）",

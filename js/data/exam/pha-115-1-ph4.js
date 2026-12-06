@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph4'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Madopar capsules 使用後，尿液可能變成何種顏色？",
+   "q": "Madopar® capsules 使用後，尿液可能變成何種顏色？",
    "o": [
     "紅色",
     "綠色",
@@ -303,8 +303,8 @@ window.APP_EXAM_PAPERS['pha-115-1-ph4'] = {
    "o": [
     "itraconazole 與 PPI 併用時，itraconazole cap 之口服吸收率會增加",
     "verapamil 與葡萄柚汁併服時，verapamil 之口服吸收率會降低",
-    "furosemide injection 與 midazolam injection 混合使用，furosemide 可能產生沉澱3+ 2+",
-    "tetracycline 與含有 Al 或 Mg 的 antacid 併服時，tetracycline 之口服吸收率會增加"
+    "furosemide injection 與 midazolam injection 混合使用，furosemide 可能產生沉澱",
+    "tetracycline 與含有 Al³⁺或 Mg²⁺的 antacid 併服時，tetracycline 之口服吸收率會增加"
    ],
    "a": 2,
    "exp": "✅ (C) furosemide 注射液呈鹼性（pH 約 8 至 9），midazolam 注射液則為酸性（pH 約 3）；兩者在輸液管路中直接混合會使 furosemide 析出白色沉澱，臨床上必須分開給藥並沖洗管路。\n❌ (A) itraconazole 膠囊需要胃酸溶解才吸收，與質子幫浦抑制劑併用時吸收率「下降」而非增加。\n❌ (B) 葡萄柚汁抑制腸壁 CYP3A4，使 verapamil 的首渡代謝減少、吸收與血中濃度「上升」。\n❌ (D) 四環黴素與鋁、鎂等多價陽離子形成不溶性螯合物，吸收率大幅「下降」。\n📚 出處：藥物配伍禁忌與吸收相關的交互作用，臨床藥物治療學。"
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph4'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Paxlovid （nirmatrelvir＋ritonavir）造成交互作用之主要機轉為何？",
+   "q": "Paxlovid®（nirmatrelvir＋ritonavir）造成交互作用之主要機轉為何？",
    "o": [
     "CYP3A4/5 inhibition",
     "CYP2D6 inhibition",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph4'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "承上題，下列何者於使用 Paxlovid 時必須停藥？",
+   "q": "承上題，下列何者於使用 Paxlovid®時必須停藥？",
    "o": [
     "empagliflozin",
     "atorvastatin",
@@ -1027,7 +1027,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph4'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "吳先生，長期吸菸，最近診斷有 COPD，抽血檢查 WBC 5,000/mm ，eosinophil 1％，COPD 評估問卷（CAT）分數為 25。下列治療何者最適合？",
+   "q": "吳先生，長期吸菸，最近診斷有 COPD，抽血檢查 WBC 5,000/mm³，eosinophil 1％，COPD 評估問卷（CAT）分數為 25。下列治療何者最適合？",
    "o": [
     "umeclidinium",
     "umeclidinium＋vilanterol",

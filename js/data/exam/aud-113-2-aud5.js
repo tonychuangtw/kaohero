@@ -497,7 +497,7 @@ window.APP_EXAM_PAPERS['aud-113-2-aud5'] = {
     "耳鳴治療的療效，應該以是否經過良好設計的臨床研究（well-designed clinical studies）之驗證為判定準則",
     "耳鳴治療療效的判定，僅需經過良好設計的臨床研究驗證，其研究結果無需證實可被複製",
     "並無系統性實證指出草藥製劑（herbal supplements），例如銀杏（ginkgo），對於耳鳴具有療效",
-    "並無系統性實證指出飲食補充製劑（dietary supplements），例如維他命 B12，對於耳鳴具有療效"
+    "並無系統性實證指出飲食補充製劑（dietary supplements），例如維他命 B₁₂，對於耳鳴具有療效"
    ],
    "a": 1,
    "exp": "✅ (B) 單一研究即使設計良好，結果仍可能受樣本或偶然因素影響。其他研究能否重現效果，會影響對療效的信心。\n❌ (A) 良好研究設計有助排除偏差，是判斷治療效益的重要依據。\n❌ (C) 現有證據不足以支持用銀杏製劑常規治療耳鳴。\n❌ (D) 對一般耳鳴患者，也缺乏足夠證據支持常規補充維生素 B12。\n📚 出處：耳鳴療效的實證評估與膳食補充品。[VA／DoD 耳鳴臨床指引](https://www.healthquality.va.gov/guidelines/CD/tinnitus/VADOD-CPG-Tinnitus-Full-CPG-2024_Final_508.pdf#page=76)"

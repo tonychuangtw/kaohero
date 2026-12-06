@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['nut-106-1-nut1'] = {
    "q": "關於溶質在細胞膜間的運輸，下列敘述何者錯誤？",
    "o": [
     "紅血球細胞膜上的葡萄糖轉運蛋白（glucose transporter）屬於主動運輸的一種",
-    "Na+/K+-ATPase 在人體內所耗能量極大，約占總耗能的四分之一",
+    "Na⁺/K⁺-ATPase 在人體內所耗能量極大，約占總耗能的四分之一",
     "ABC 轉運蛋白（ABC transporter）是參與藥物排出細胞的一群蛋白質",
     "facilitative transport 需要膜蛋白協助加速運送"
    ],
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['nut-106-1-nut1'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "當胺基酸的側鏈（side-chain）為-CH3 時，則該側鏈是屬於下列何種基團？",
+   "q": "當胺基酸的側鏈（side-chain）為-CH₃ 時，則該側鏈是屬於下列何種基團？",
    "o": [
     "polar group",
     "hydrophilic group",
@@ -511,10 +511,10 @@ window.APP_EXAM_PAPERS['nut-106-1-nut1'] = {
    "type": "single",
    "q": "丙酮酸去氫酶複合體（pyruvate dehydrogenase complex）可將丙酮酸（pyruvate）催化成乙醯輔酶-A（acetyl-CoA），此酵素不需要下列何種維生素作為輔酶？",
    "o": [
-    "維生素 B1（硫胺素, thiamine）",
-    "維生素 B2（核黃素, riboflavin）",
-    "維生素 B3（菸鹼酸, niacin）",
-    "維生素 B12（鈷胺素, cobalamin）"
+    "維生素 B₁（硫胺素, thiamine）",
+    "維生素 B₂（核黃素, riboflavin）",
+    "維生素 B₃（菸鹼酸, niacin）",
+    "維生素 B₁₂（鈷胺素, cobalamin）"
    ],
    "a": 3,
    "exp": "✅ (D) 丙酮酸去氫酶複合體所需輔酶為 thiamine pyrophosphate（B1）、lipoic acid、CoA（泛酸）、FAD（B2）及 NAD+（B3）；維生素 B12（cobalamin）不參與，故選 D。\n❌ (A) 維生素 B1 構成 TPP，為 E1 脫羧反應之輔酶，需要。\n❌ (B) 維生素 B2 構成 FAD，為 E3 dihydrolipoamide dehydrogenase 之輔基，需要。\n❌ (C) 維生素 B3（niacin）構成 NAD+，為 E3 氧化反應之電子接受者，需要。\n📚 出處：Lehninger《Principles of Biochemistry》丙酮酸去氫酶複合體章節。"
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['nut-106-1-nut1'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個酵素參與反應時，產物中沒有 CO2？",
+   "q": "下列那一個酵素參與反應時，產物中沒有 CO₂？",
    "o": [
     "丙酮酸去氫酶（pyruvate dehydrogenase）",
     "蘋果酸去氫酶（malate dehydrogenase）",
@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['nut-106-1-nut1'] = {
    "o": [
     "fatty acid synthase",
     "pyruvate kinase",
-    "FoF1 ATP synthase",
+    "FoF₁ ATP synthase",
     "phosphofructokinase"
    ],
    "a": 2,

@@ -350,7 +350,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "此時下列那些治療方式對此男嬰有幫助？①Blalock-Taussig 分流術 ②心房中隔氣球造口術（balloon atrial septostomy） ③前列腺素靜脈注射（PGE1 infusion） ④肺動脈環縮術（PA banding）",
+   "q": "此時下列那些治療方式對此男嬰有幫助？①Blalock-Taussig 分流術 ②心房中隔氣球造口術（balloon atrial septostomy） ③前列腺素靜脈注射（PGE₁ infusion） ④肺動脈環縮術（PA banding）",
    "o": [
     "①②",
     "②③",
@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "o": [
     "TLC（total lung capacity）",
     "FRC（functional residual capacity）",
-    "FEV1（forced expiratory volume in first second）",
+    "FEV₁（forced expiratory volume in first second）",
     "IC（inspiratory capacity）"
    ],
    "a": 2,
@@ -493,7 +493,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "一位 30 歲男性，因急性膽囊炎在某醫學中心接受腹腔鏡膽囊切除治療，出院後一週上腹不適，但無反 彈痛，輕微黃疸，被送回原醫院急診部，抽血檢查結果：白血球 15000 /mm3，血清胰臟酵素正常， AST 及 ALT 均在正常值兩倍內，血清總膽色素 2.2 mg/dL，直接型膽色素 1.5 mg/dL，經腹部超音波 檢查發現肝內膽管粗細正常，但在肝臟下緣有直徑 15 公分大之無回音區，則第一時間應考慮如何處 理最為恰當？",
+   "q": "一位 30 歲男性，因急性膽囊炎在某醫學中心接受腹腔鏡膽囊切除治療，出院後一週上腹不適，但無反 彈痛，輕微黃疸，被送回原醫院急診部，抽血檢查結果：白血球 15000 /mm³，血清胰臟酵素正常， AST 及 ALT 均在正常值兩倍內，血清總膽色素 2.2 mg/dL，直接型膽色素 1.5 mg/dL，經腹部超音波 檢查發現肝內膽管粗細正常，但在肝臟下緣有直徑 15 公分大之無回音區，則第一時間應考慮如何處 理最為恰當？",
    "o": [
     "此為腸道因手術穿孔，需緊急開腹手術修補",
     "此為總膽管截斷，需安排 PTCD 引流",
@@ -610,8 +610,8 @@ window.APP_EXAM_PAPERS['doc-103-1-med5'] = {
    "type": "single",
    "q": "一位 45 歲女性，甲狀腺機能亢進接受 propylthiouracil 治療半年，因有過敏同時給 prednisolone（5 mg） 每天兩顆，病人接受甲狀腺右葉全切除及左葉次全切除。第二天病人體溫為 38.3℃，全身無力，血 壓較低，下列檢查何者對診斷最有幫助？",
    "o": [
-    "血中 T3",
-    "血中 T4",
+    "血中 T₃",
+    "血中 T₄",
     "血中 TSH",
     "血中可體松（cortisol）及 ACTH"
    ],

@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med3'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "一位 60 歲男性病人因腹部腫脹住院，超音波檢查發現腹水並做診斷性引流，腹水分析結果白血球數 為 300/mm3，其中多形核細胞（polymorphonuclear）占 35%，蛋白質數值為 2.0 g/dL，白蛋白值為 1.2 g/dL；血清白蛋白值為 2.6 g/dL，下列何者為最可能的診斷？",
+   "q": "一位 60 歲男性病人因腹部腫脹住院，超音波檢查發現腹水並做診斷性引流，腹水分析結果白血球數 為 300/mm³，其中多形核細胞（polymorphonuclear）占 35%，蛋白質數值為 2.0 g/dL，白蛋白值為 1.2 g/dL；血清白蛋白值為 2.6 g/dL，下列何者為最可能的診斷？",
    "o": [
     "心臟衰竭（Congestive heart failure）",
     "結核性腹膜炎（Tuberculous peritonitis）",
@@ -76,7 +76,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med3'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "一位 21 歲男性病人因長期多尿及夜尿至門診就診，血液檢查發現：鈉 158 mmol/L，鉀 3.7 mmol/L， 氯 124 mmol/L，尿液檢查發現鈉 12 mmol/L，鉀 6 mmol/L，肌酸酐 32 mg/dL，滲透度 60 mosm/kg H2O，給予desmopressin（DDAVP）測試發現尿液滲透度上升至 500 mosm/kg H2O，下列何者為正 確診斷？",
+   "q": "一位 21 歲男性病人因長期多尿及夜尿至門診就診，血液檢查發現：鈉 158 mmol/L，鉀 3.7 mmol/L， 氯 124 mmol/L，尿液檢查發現鈉 12 mmol/L，鉀 6 mmol/L，肌酸酐 32 mg/dL，滲透度 60 mosm/kg H₂O，給予desmopressin（DDAVP）測試發現尿液滲透度上升至 500 mosm/kg H₂O，下列何者為正 確診斷？",
    "o": [
     "原發性多喝水症（Primary polydipsia）",
     "腎因性尿崩症（Nephrogenic diabetes insipidus）",
@@ -359,7 +359,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med3'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "王小明，25 歲，高中入學之體檢發現有B型肝炎帶原，之後有定期追蹤。目前肝功能AST 20 U/L，ALT 15 U/L，HBeAg陽性，HBV DNA值為 2×107 IU/mL。家族史方面，他的媽媽和哥哥也是B肝帶原者， 有一位舅舅在 45 歲得到肝細胞癌。下列敘述何者錯誤？",
+   "q": "王小明，25 歲，高中入學之體檢發現有B型肝炎帶原，之後有定期追蹤。目前肝功能AST 20 U/L，ALT 15 U/L，HBeAg陽性，HBV DNA值為 2×10⁷ IU/mL。家族史方面，他的媽媽和哥哥也是B肝帶原者， 有一位舅舅在 45 歲得到肝細胞癌。下列敘述何者錯誤？",
    "o": [
     "王小明感染 B 型肝炎之最可能途徑為垂直感染（Vertical transmission）",
     "王小明目前處於 B 型肝炎自然病史中之「免疫耐受期（Immune tolerance phase）」",
@@ -376,7 +376,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med3'] = {
    "q": "一位 65 歲病人最近一個月疲倦、走路呼吸急促。十年前診斷腎病症候群，給予類固醇治療效果不 彰。他的血清肌酸酐五年前為 2.8 mg/dL，兩年前上升至 5.2 mg/dL；此次檢查為 9.5 mg/dL，BUN 120 mg/dL，血紅素 8.5 g/dL，電解質：Na 139 mmol/L，K 5.8 mmol/L，Cl 103 mmol/L，Ca 7.8 mg/dL， P 7.0 mg/dL。有關此病人的處置下列何者較不適當？",
    "o": [
     "給予 erythropoietin 注射",
-    "病人副甲狀腺素濃度通常會上升，可先用CaCO3控制磷離子",
+    "病人副甲狀腺素濃度通常會上升，可先用CaCO₃控制磷離子",
     "可考慮給予血管張力素第一型受體抑制劑（angiotensin type I receptor blocker）減緩腎功能衰退",
     "可考慮開始透析治療"
    ],
@@ -725,7 +725,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med3'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "一位 60 歲男性患者因呼吸困難接受肺功能檢查，顯示TLC為 120%預測值，FEV1為 50%預測值， FEV1/FVC為 45%，下列何者為最可能之診斷？",
+   "q": "一位 60 歲男性患者因呼吸困難接受肺功能檢查，顯示TLC為 120%預測值，FEV₁為 50%預測值， FEV₁/FVC為 45%，下列何者為最可能之診斷？",
    "o": [
     "肺癌",
     "阻塞性肺疾",
@@ -742,7 +742,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med3'] = {
    "q": "一位 27 歲男性，因為三個月的乾咳與胸悶到院求診。胸部 X 光顯示為兩側肺門腫塊。胸部電腦斷層 顯示為兩側肺門與縱膈腔淋巴腺腫。淋巴結活體切片病理顯示為非乳酪狀壞死之肉芽腫。有關後續 診斷與治療的敘述何者正確？",
    "o": [
     "有 2/3 的病例血中 Angiotensin converting enzyme（ACE）會升高",
-    "Ga67 scan可以提供此病的確診影像，為必要之檢查",
+    "Ga⁶⁷ scan可以提供此病的確診影像，為必要之檢查",
     "應給予高劑量類固醇治療",
     "應給予抗結核藥物治療"
    ],
@@ -753,10 +753,10 @@ window.APP_EXAM_PAPERS['doc-102-1-med3'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "一位 68 歲男性COPD病患，去年已有兩次因為acute exacerbation住院放置氣管內管使用呼吸器治療。最 近一星期明顯咳嗽加劇，痰量增加，顏色變黃，伴有輕微發燒及嚴重呼吸困難，急診室的血液檢查 呈現輕度leukocytosis，動脈血檢查PaO2 = 58 mmHg，PaCO2 = 68 mmHg，胸部X光片並未出現新的浸 潤。下列敘述何者錯誤？",
+   "q": "一位 68 歲男性COPD病患，去年已有兩次因為acute exacerbation住院放置氣管內管使用呼吸器治療。最 近一星期明顯咳嗽加劇，痰量增加，顏色變黃，伴有輕微發燒及嚴重呼吸困難，急診室的血液檢查 呈現輕度leukocytosis，動脈血檢查PaO₂ = 58 mmHg，PaCO₂ = 68 mmHg，胸部X光片並未出現新的浸 潤。下列敘述何者錯誤？",
    "o": [
     "應該給予 empirical intravenous antibiotics 治療，antibiotics 應該要能 cover Gram(-) bacilli",
-    "應該給予oxygen，並且儘量維持PaO2在 90 mmHg，以避免加重heart failure",
+    "應該給予oxygen，並且儘量維持PaO₂在 90 mmHg，以避免加重heart failure",
     "應該要小心排除合併 left side heart failure 的情形，必要時要安排 echocardiography",
     "病人穩定後出院給予口服 prednisolone，會減少 relapse rate"
    ],
@@ -923,7 +923,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med3'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "氯化鈣（CaCl2）靜脈注射，不適合用於下列何種病況的治療？",
+   "q": "氯化鈣（CaCl₂）靜脈注射，不適合用於下列何種病況的治療？",
    "o": [
     "高血鉀（hyperkalemia）",
     "高血鎂（hypermagnesemia）",

@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med4'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "出生 7 天大嬰兒吐奶、吸奶無力，血液檢查 pH 值為 7.21，pCO2：24 torr，HCO3-：12 mEq/L，Na+：140 mEq/L， K+：5.6 mEq/L。尿液之 ketone bodies 為陽性，病嬰身上則有一種臭腳味。此病嬰最有可能為下列何種疾病？",
+   "q": "出生 7 天大嬰兒吐奶、吸奶無力，血液檢查 pH 值為 7.21，pCO2：24 torr，HCO3⁻：12 mEq/L，Na⁺：140 mEq/L， K⁺：5.6 mEq/L。尿液之 ketone bodies 為陽性，病嬰身上則有一種臭腳味。此病嬰最有可能為下列何種疾病？",
    "o": [
     "苯酮尿症（Phenylketonuria）",
     "中鏈脂肪酸去氫酶缺乏症（Medium-chain acyl CoA dehydrogenase deficiency）",

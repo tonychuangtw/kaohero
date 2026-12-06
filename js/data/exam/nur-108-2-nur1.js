@@ -329,8 +329,8 @@ window.APP_EXAM_PAPERS['nur-108-2-nur1'] = {
    "type": "single",
    "q": "下列何種激素由腺體分泌後，可被轉變為更具活性的形式？",
    "o": [
-    "三碘甲狀腺素（triiodothyronine, T3）",
-    "逆三碘甲狀腺素（reverse triiodothyronine, rT3）",
+    "三碘甲狀腺素（triiodothyronine, T₃）",
+    "逆三碘甲狀腺素（reverse triiodothyronine, rT₃）",
     "血管張力素 II（angiotensin II）",
     "睪固酮（testosterone）"
    ],
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['nur-108-2-nur1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "有關 H1 組織胺受體拮抗藥物（anti-histamine）的治療用途，下列何者錯誤？",
+   "q": "有關 H₁ 組織胺受體拮抗藥物（anti-histamine）的治療用途，下列何者錯誤？",
    "o": [
     "過敏性疾病",
     "動暈症（motion sickness）",
@@ -749,7 +749,7 @@ window.APP_EXAM_PAPERS['nur-108-2-nur1'] = {
    "type": "single",
    "q": "每天服用一次低劑量（80～120 mg）的阿斯匹林（aspirin），可降低動脈血栓發生的機率，此作用是抑制體內何種物質的生合成？",
    "o": [
-    "thromboxane A2",
+    "thromboxane A₂",
     "prostacyclin",
     "leukotrienes",
     "angiotensin II"
@@ -864,8 +864,8 @@ window.APP_EXAM_PAPERS['nur-108-2-nur1'] = {
    "type": "single",
    "q": "下列何種藥物可使鼻黏膜上小動脈收縮，作為鼻充血腫脹解除劑，用於治療鼻炎？",
    "o": [
-    "H2 antihistamines",
-    "α1 adrenergic agonists",
+    "H₂ antihistamines",
+    "α₁ adrenergic agonists",
     "theophylline",
     "cromolyn"
    ],

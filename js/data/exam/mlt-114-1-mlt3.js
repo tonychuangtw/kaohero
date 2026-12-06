@@ -695,7 +695,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt3'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "分析下列何種生化酵素，反應試劑中要有適當的鎂離子（Mg2+）及鋅離子（Zn2+）比例？",
+   "q": "分析下列何種生化酵素，反應試劑中要有適當的鎂離子（Mg²⁺）及鋅離子（Zn²⁺）比例？",
    "o": [
     "glutamate dehydrogenase",
     "alkaline phosphatase",
@@ -1049,7 +1049,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt3'] = {
    "o": [
     "為目前最快速的檢測法，方便且正確",
     "全血必須以 potassium ferricyanide 進行前處理",
-    "CO-Hb 在前處理後，產物有 Fe2+-Hb 可檢測",
+    "CO-Hb 在前處理後，產物有 Fe²⁺-Hb 可檢測",
     "CO-Hb 在前處理後，產物有 CO2 可檢測"
    ],
    "a": 1,

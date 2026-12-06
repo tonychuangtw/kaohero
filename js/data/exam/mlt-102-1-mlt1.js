@@ -301,9 +301,9 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt1'] = {
    "type": "single",
    "q": "利用紅外線（infrared）方法分析呼吸氣體之二氧化碳濃度時，其精準度受何種氣體的干擾最大？",
    "o": [
-    "O2",
+    "O₂",
     "水蒸氣",
-    "N2O",
+    "N₂O",
     "He"
    ],
    "a": 2,
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt1'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "動脈血分析顯示：pH 7.55，PCO2 27 mmHg，PO2 105 mmHg，Bicarbonate 23 mEq/L，請問此病患最有可能具下列何種病症？",
+   "q": "動脈血分析顯示：pH 7.55，PCO₂ 27 mmHg，PO₂ 105 mmHg，Bicarbonate 23 mEq/L，請問此病患最有可能具下列何種病症？",
    "o": [
     "急性呼吸性鹼血症",
     "慢性呼吸性鹼血症",
@@ -780,8 +780,8 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt1'] = {
    "type": "single",
    "q": "後天免疫不全症候群（acquired immunodeficiency syndrome, AIDS）患者體內，下列何種細胞的數目明顯下降？",
    "o": [
-    "CD4+T細胞",
-    "CD8+T細胞",
+    "CD4⁺T細胞",
+    "CD8⁺T細胞",
     "B細胞",
     "嗜中性白血球"
    ],

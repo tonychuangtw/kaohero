@@ -415,7 +415,7 @@ window.APP_EXAM_PAPERS['den-106-1-dent2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "當200 N的張力作用在截面積為0.000002 m2的金屬線上時，其抗張應力為何？",
+   "q": "當200 N的張力作用在截面積為0.000002 m²的金屬線上時，其抗張應力為何？",
    "o": [
     "1 MPa",
     "10 MPa",
@@ -527,7 +527,7 @@ window.APP_EXAM_PAPERS['den-106-1-dent2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "患者因齲齒就診時，挖除受損牙本質時造成牙髓暴露，暴露面積小於0.5 mm2。若採取覆髓（pulp capping）治療，該用何種材料覆蓋於暴露之牙髓？",
+   "q": "患者因齲齒就診時，挖除受損牙本質時造成牙髓暴露，暴露面積小於0.5 mm²。若採取覆髓（pulp capping）治療，該用何種材料覆蓋於暴露之牙髓？",
    "o": [
     "磷酸鋅（zinc phosphate）",
     "玻璃離子聚合體（glass ionomer）",
@@ -1095,7 +1095,7 @@ window.APP_EXAM_PAPERS['den-106-1-dent2'] = {
     "具antiviral功效",
     "具immunostimulant功效",
     "具antiproliferative功效",
-    "可活化cytochrome P450 system"
+    "可活化cytochrome P₄₅₀ system"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤在此。干擾素會「抑制」細胞色素 P450 系統，使併用藥物的血中濃度升高，而不是活化它。\n❌ (A) 正確。抗病毒是干擾素最基本的作用。\n❌ (B) 正確。它可活化自然殺手細胞與巨噬細胞。\n❌ (C) 正確。它具抑制細胞增生的抗腫瘤作用。\n📚 出處：Katzung, Basic and Clinical Pharmacology，免疫調節藥物章節"

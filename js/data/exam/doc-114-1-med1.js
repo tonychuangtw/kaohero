@@ -1143,8 +1143,8 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "type": "single",
    "q": "一般 DNA 聚合酶（DNA polymerase）的聚合作用，反應中通常不需加：",
    "o": [
-    "引子（primer） 2+",
-    "鎂離子（Mg ）",
+    "引子（primer）",
+    "鎂離子（Mg²⁺）",
     "腺苷三磷酸（ATP）",
     "去氧核糖核苷三磷酸（dNTPs）"
    ],
@@ -1379,11 +1379,11 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "n": 98,
    "pt": 1,
    "type": "single",
-   "q": "如果想要將一特定基因的單股多聚核苷酸（polynucleotide）製作成偵測此特定基因的探針（probe），通常 會利用多聚核苷酸激酶（polynucleotide kinase）在其 5'端標記具有放射性的 32P，進行該反應時，需加入 下列何種 32P-dATP 材料來進行標記？",
+   "q": "如果想要將一特定基因的單股多聚核苷酸（polynucleotide）製作成偵測此特定基因的探針（probe），通常 會利用多聚核苷酸激酶（polynucleotide kinase）在其 5'端標記具有放射性的 ³²P，進行該反應時，需加入 下列何種 ³²P-dATP 材料來進行標記？",
    "o": [
-    "α-32P-dATP",
-    "β-32P-dATP",
-    "γ-32P-dATP",
+    "α-³²P-dATP",
+    "β-³²P-dATP",
+    "γ-³²P-dATP",
     "ATP"
    ],
    "a": 2,
@@ -1396,7 +1396,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "q": "在進行重組 DNA 實驗時，常需使用可接入選殖 DNA 片段的選殖質體（cloning plasmids），下列關於此選殖 質體的敘述何者正確？",
    "o": [
     "在大腸桿菌內進行 DNA 複製（replication）時，此環狀質體（circular plasmids）不需要複製起點 （origin of replication）",
-    "經常可用來選殖超過 50×103 鹼基對（base pairs）的外來 DNA 片段",
+    "經常可用來選殖超過 50×10³ 鹼基對（base pairs）的外來 DNA 片段",
     "通常需要具有抗生素抗藥性基因（antibiotic resistance gene）提供篩選的標記",
     "需要環化重組酶（Cre recombinase）協助外來 DNA 片段插入"
    ],

@@ -693,10 +693,10 @@ window.APP_EXAM_PAPERS['nur-111-1-nur1'] = {
    "type": "single",
    "q": "Dobutamine 可用於增加急性鬱血性心臟衰竭（congestive heart failure）病人的心輸出量（cardiacoutput），其作用主要是透過活化下列何種受體而產生？",
    "o": [
-    "β1 腎上腺素受體（β1 adrenergic receptor）",
-    "β2 腎上腺素受體（β2 adrenergic receptor）",
-    "D1 多巴胺受體（D1 dopaminergic receptor）",
-    "D2 多巴胺受體（D2 dopaminergic receptor）"
+    "β₁ 腎上腺素受體（β₁ adrenergic receptor）",
+    "β₂ 腎上腺素受體（β₂ adrenergic receptor）",
+    "D₁ 多巴胺受體（D₁ dopaminergic receptor）",
+    "D₂ 多巴胺受體（D₂ dopaminergic receptor）"
    ],
    "a": 0,
    "exp": "✅ (A) Dobutamine 選擇性活化心臟的β1 受體，增強心肌收縮力而提高心輸出量。\n❌ (B) β2 受體活化主要造成支氣管與血管擴張。\n❌ (C) D1 受體活化使腎血管擴張。\n❌ (D) D2 受體與中樞神經作用有關。\n📚 出處：藥理學（正性肌力藥物）"
@@ -777,8 +777,8 @@ window.APP_EXAM_PAPERS['nur-111-1-nur1'] = {
    "type": "single",
    "q": "Buspirone 治療慢性泛焦慮症，主要透過下列何種受體？",
    "o": [
-    "多巴胺 1 型（D1）",
-    "血清素 3 型（5-HT3）",
+    "多巴胺 1 型（D₁）",
+    "血清素 3 型（5-HT₃）",
     "GABAA",
     "血清素 1A 型（5-HT1A）"
    ],
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['nur-111-1-nur1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物是屬於擬抗膽鹼素性拮抗劑（cholinergic antagonists），當氣喘病人無法忍受擬腎上腺素性作用劑（β2 adrenergic agonists）的作用時，可作為替代品治療氣喘？",
+   "q": "下列何種藥物是屬於擬抗膽鹼素性拮抗劑（cholinergic antagonists），當氣喘病人無法忍受擬腎上腺素性作用劑（β₂ adrenergic agonists）的作用時，可作為替代品治療氣喘？",
    "o": [
     "Cromolyn",
     "Omalizumab",

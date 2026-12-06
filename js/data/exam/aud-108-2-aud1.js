@@ -676,7 +676,7 @@ window.APP_EXAM_PAPERS['aud-108-2-aud1'] = {
    "o": [
     "單位為十巴斯卡（dekapascals, daPa）",
     "單位為毫歐姆（mmhos）",
-    "單位可以水壓的毫米數（mm H2 O）表示",
+    "單位可以水壓的毫米數（mm H₂ O）表示",
     "0 daPa 表示耳道內的壓力等同大氣壓力"
    ],
    "a": 1,

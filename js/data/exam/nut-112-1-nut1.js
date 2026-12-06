@@ -429,10 +429,10 @@ window.APP_EXAM_PAPERS['nut-112-1-nut1'] = {
    "type": "single",
    "q": "一般而言，何者是醣類代謝中最重要的酵素輔因子？",
    "o": [
-    "Mg2+",
-    "Fe2+",
-    "Zn2+",
-    "Cu2+"
+    "Mg²⁺",
+    "Fe²⁺",
+    "Zn²⁺",
+    "Cu²⁺"
    ],
    "a": 0,
    "exp": "✅ (A) 醣類代謝中多數酵素如 hexokinase、phosphofructokinase、pyruvate kinase 等以 ATP-Mg2+ 複合物為受質，Mg2+ 可遮蔽 ATP 磷酸基負電荷，是醣解與糖質新生最重要的輔因子。\n❌ (B) Fe2+ 主要參與電子傳遞鏈之細胞色素及含鐵酵素，非醣類代謝主要輔因子。\n❌ (C) Zn2+ 主要為碳酸酐酶、酒精去氫酶等含鋅酵素之成分，非醣解通用輔因子。\n❌ (D) Cu2+ 主要參與細胞色素 c 氧化酶、超氧化物歧化酶等，非醣類代謝主要輔因子。\n📚 出處：Lehninger《Principles of Biochemistry》醣解作用章節；Harper's Biochemistry 酵素輔因子單元。"
@@ -445,7 +445,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut1'] = {
    "o": [
     "主要提供 NADH",
     "可提供核糖（Ribose）",
-    "需 Mg2+、Mn2+或 Ca2+之參與",
+    "需 Mg²⁺、Mn²⁺或 Ca²⁺之參與",
     "需轉酮酶（transketolase）之參與"
    ],
    "a": 0,
@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut1'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "以每個 NADH 及 FADH2 完全氧化可分別產生 2.5 及 1.5 分子 ATP 計算，偶數碳飽和脂肪酸每個回合（cycle）的 β-氧化（β-oxidation）可產生多少分子 ATP？",
+   "q": "以每個 NADH 及 FADH₂ 完全氧化可分別產生 2.5 及 1.5 分子 ATP 計算，偶數碳飽和脂肪酸每個回合（cycle）的 β-氧化（β-oxidation）可產生多少分子 ATP？",
    "o": [
     "12",
     "14",
@@ -530,7 +530,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut1'] = {
     "類固醇（steroids）荷爾蒙於血液中不需要運輸蛋白（transport proteins）",
     "類固醇（steroids）荷爾蒙於血漿中之半衰期較短（數分鐘）",
     "蛋白質／多胜肽（proteins/polypeptides）荷爾蒙之受器（receptors）多位於細胞內",
-    "蛋白質／多胜肽（proteins/polypeptides）荷爾蒙作用調節者（mediator）可為鈣離子（Ca2+）"
+    "蛋白質／多胜肽（proteins/polypeptides）荷爾蒙作用調節者（mediator）可為鈣離子（Ca²⁺）"
    ],
    "a": 3,
    "exp": "✅ (D) 蛋白質／多胜肽荷爾蒙與細胞膜受器結合後，可透過 Gq 蛋白活化磷脂酶 C，產生 IP3 促使細胞內 Ca2+ 釋放，Ca2+ 作為第二傳訊者（mediator）調節作用。\n❌ (A) 類固醇荷爾蒙脂溶性高，於血液中須與運輸蛋白（如 CBG、SHBG、白蛋白）結合運送，故「不需要」為錯。\n❌ (B) 類固醇荷爾蒙與運輸蛋白結合後代謝慢，血漿半衰期較長（數十分鐘至數小時），敘述相反。\n❌ (C) 蛋白質／多胜肽荷爾蒙為親水性，受器多位於細胞膜表面，而非細胞內。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》荷爾蒙作用機制章節。"
@@ -569,10 +569,10 @@ window.APP_EXAM_PAPERS['nut-112-1-nut1'] = {
    "type": "single",
    "q": "在人體內，關於熱量代謝的敘述，何者錯誤？",
    "o": [
-    "葡萄糖在體內可完全氧化代謝為 H2O 和 CO2，產生 CO2 和消耗 O2 比為 1",
-    "長鏈脂肪酸在體內可完全氧化代謝為 H2O 和 CO2，產生 CO2 和消耗 O2 比為 0.7",
-    "胺基酸在體內可完全氧化代謝為 H2O、CO2 和 N2，產生 CO2 和消耗 O2 比為 0.8",
-    "酒精在體內可完全氧化代謝為 H2O 和 CO2，產生 CO2 和消耗 O2 比為 0.66"
+    "葡萄糖在體內可完全氧化代謝為 H₂O 和 CO₂，產生 CO₂ 和消耗 O₂ 比為 1",
+    "長鏈脂肪酸在體內可完全氧化代謝為 H₂O 和 CO₂，產生 CO₂ 和消耗 O₂ 比為 0.7",
+    "胺基酸在體內可完全氧化代謝為 H₂O、CO₂ 和 N₂，產生 CO₂ 和消耗 O₂ 比為 0.8",
+    "酒精在體內可完全氧化代謝為 H₂O 和 CO₂，產生 CO₂ 和消耗 O₂ 比為 0.66"
    ],
    "a": 2,
    "exp": "✅ (C) 胺基酸完全氧化時產生 CO2 與 H2O，其氮以尿素（非 N2）形式排出，故本敘述錯誤。\n❌ (A) 葡萄糖（C6H12O6）氧化 RQ=6 CO2/6 O2=1，敘述正確。\n❌ (B) 長鏈脂肪酸如棕櫚酸（C16H32O2）RQ≈0.7，因含氫比例高、耗氧多，敘述正確。\n❌ (D) 酒精（C2H5OH）氧化 RQ=2/3≈0.66，敘述正確。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》能量代謝與呼吸商章節；Harper's Biochemistry 熱量代謝單元。"

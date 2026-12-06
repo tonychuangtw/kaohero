@@ -77,10 +77,10 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
    "type": "single",
    "q": "急性呼吸窘迫症候群（ARDS）會導致肺塌陷，當早期開始產生壓迫性肺塌陷（compression atelectasis）時，需多少之transmural pressure才足以將塌陷之肺泡打開？",
    "o": [
-    "5～10 cm H2O",
-    "10～20 cm H2O",
-    "20～30 cm H2O",
-    "30～40 cm H2O"
+    "5～10 cm H₂O",
+    "10～20 cm H₂O",
+    "20～30 cm H₂O",
+    "30～40 cm H₂O"
    ],
    "a": 1,
    "exp": "✅ (B) 早期肺組織受水腫肺重量壓迫，塌陷單位仍較易重新打開，典型開放跨壁壓落在 10～20 cmH₂O。\n❌ (A) 5～10 cmH₂O 低於此類塌陷常見的開放壓力。\n❌ (C) 20～30 cmH₂O 超出早期單純壓迫性塌陷的典型範圍。\n❌ (D) 30～40 cmH₂O 較可能涉及更難復張的肺單位，不能當成本題的固定目標。\n📚 出處：ARDS 壓迫性肺塌陷的開放跨壁壓與肺泡復張"
@@ -176,8 +176,8 @@ window.APP_EXAM_PAPERS['rt-106-2-rt5'] = {
    "type": "single",
    "q": "急性發作之氣喘病人，何時需考慮插管使用呼吸器？",
    "o": [
-    "PaCO2 低於40 mm Hg",
-    "PaO2 低於80 mm Hg",
+    "PaCO₂ 低於40 mm Hg",
+    "PaO₂ 低於80 mm Hg",
     "病人有嚴重呼吸困難，但聽診時聽不到wheezing",
     "嚴重呼吸困難而情緒激動"
    ],

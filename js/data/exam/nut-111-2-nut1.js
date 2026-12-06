@@ -77,7 +77,7 @@ window.APP_EXAM_PAPERS['nut-111-2-nut1'] = {
    "type": "single",
    "q": "營養系同學正在進行有氧運動課程，此時肺部通氣（ventilation）功能上升的原因為何？",
    "o": [
-    "體溫上升，體內動脈血氧分壓（PaO2）下降，刺激呼吸中樞",
+    "體溫上升，體內動脈血氧分壓（PaO₂）下降，刺激呼吸中樞",
     "肌肉及肌腱的本體受體（proprioceptor）直接刺激肺部進行換氣",
     "大腦皮質傳送訊號到腦幹刺激呼吸中樞",
     "大腦皮質直接傳送訊號到肋間肌，藉由肋間肌刺激呼吸中樞"
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['nut-111-2-nut1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "在長期增益（long-term potentiation）現象當中，下列何種神經傳導物質受體蛋白的活化可讓 Ca2+進入突觸後細胞？",
+   "q": "在長期增益（long-term potentiation）現象當中，下列何種神經傳導物質受體蛋白的活化可讓 Ca²⁺ 進入突觸後細胞？",
    "o": [
     "GABA receptors",
     "NMDA receptors",
@@ -301,10 +301,10 @@ window.APP_EXAM_PAPERS['nut-111-2-nut1'] = {
    "type": "single",
    "q": "下列何者可促進丙酮酸去氫酶去磷酸酶（pyruvate dehydrogenase phosphatase）活性？",
    "o": [
-    "Zn2+",
-    "Ca2+",
-    "Cu2+",
-    "Fe2+"
+    "Zn²⁺",
+    "Ca²⁺",
+    "Cu²⁺",
+    "Fe²⁺"
    ],
    "a": 1,
    "exp": "✅ (B) 丙酮酸去氫酶複合體受去磷酸酶（PDH phosphatase）作用而去磷酸後活化；此去磷酸酶為鈣依賴性酵素，Ca2+ 與其活性中心結合可促進其活性，肌肉收縮時鈣離子釋出即同時刺激 PDH 活性與 ATP 產生。\n❌ (A) Zn2+ 為多種金屬酵素（如碳酸酐酶、DNA 結合蛋白）的輔因子，並非 PDH 去磷酸酶的活化離子。\n❌ (C) Cu2+ 為細胞色素氧化酶、超氧化物歧化酶等含銅酵素的成分，與 PDH 去磷酸酶活化無關。\n❌ (D) Fe2+ 為血紅素、細胞色素及多種氧化還原酵素的成分，不參與 PDH 去磷酸酶的活化。\n📚 出處：Lehninger《Principles of Biochemistry》糖解與丙酮酸去氫酶複合體調控章節；Guyton & Hall 代謝章節。"
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['nut-111-2-nut1'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "關於糖質新生起始步驟：丙酮酸（pyruvate）轉變為草醯醋酸（OAA）反應（pyruvate + CO2 + ATP→ OAA + ADP + Pi ）， 下 列 敘 述 何 者 正 確 ？ ① 此 反 應 由 磷 酸 烯 醇 丙 酮 酸 羧 基 激 酶（phosphoenolpyruvate carboxykinase）所催化 ② 催化此反應之酵素受高濃度乙醯-輔酶 A（acetylCoA）活化 ③ 吡哆醛磷酸（PLP）為此催化反應所必需 ④ 此反應由丙酮酸羧化酶（pyruvatecarboxylase）所催化",
+   "q": "關於糖質新生起始步驟：丙酮酸（pyruvate）轉變為草醯醋酸（OAA）反應（pyruvate + CO₂ + ATP→ OAA + ADP + Pi）， 下 列 敘 述 何 者 正 確？ ① 此 反 應 由 磷 酸 烯 醇 丙 酮 酸 羧 基 激 酶（phosphoenolpyruvate carboxykinase）所催化 ② 催化此反應之酵素受高濃度乙醯-輔酶 A（acetylCoA）活化 ③ 吡哆醛磷酸（PLP）為此催化反應所必需 ④ 此反應由丙酮酸羧化酶（pyruvatecarboxylase）所催化",
    "o": [
     "①③",
     "①②",
@@ -441,10 +441,10 @@ window.APP_EXAM_PAPERS['nut-111-2-nut1'] = {
    "type": "single",
    "q": "下列那一個類二十碳衍生物（eicosanoids）， 並非花生四烯酸（arachidonic acid）透過環氧化酶（cyclooxygenase）作用的代謝產物？",
    "o": [
-    "Prostaglandin E2（PGE2）",
-    "Prostaglandin I2（PGI2）",
-    "Thromboxane A2（TXA2）",
-    "Leukotriene C4（LTC4）"
+    "Prostaglandin E₂（PGE₂）",
+    "Prostaglandin I₂（PGI₂）",
+    "Thromboxane A₂（TXA₂）",
+    "Leukotriene C₄（LTC₄）"
    ],
    "a": 3,
    "exp": "✅ (D) Leukotriene C4（LTC4）由花生四烯酸經脂氧合酶（lipoxygenase, 5-LOX）路徑生成，並非環氧化酶（COX）代謝產物。\n❌ (A) PGE2 經 COX 路徑由 PGH2 轉化生成，為環氧化酶產物，是正確的 COX 產物。\n❌ (B) PGI2（prostacyclin）由血管內皮細胞的 COX 路徑生成，屬 COX 產物。\n❌ (C) TXA2（thromboxane A2）由血小板 COX 路徑生成，屬環氧化酶產物。\n📚 出處：Lehninger《Principles of Biochemistry》脂質衍生物章節；Harper's Biochemistry 類二十碳衍生物代謝。"
@@ -498,7 +498,7 @@ window.APP_EXAM_PAPERS['nut-111-2-nut1'] = {
    "q": "關於轉胺作用（tansamination）的敘述，下列何者錯誤？",
    "o": [
     "轉胺作用需要 transaminase 及 aminotransferase 酵素的參與",
-    "轉胺作用需要維生素 B6 作為輔酶來催化反應",
+    "轉胺作用需要維生素 B₆ 作為輔酶來催化反應",
     "臨床上常利用檢測血清中 GOT（glutamate-oxaloacetate transaminase）及 GPT（glutamate-pyruvatetransaminase）酵素含量作為肝功能指標",
     "麩胺酸（glutamate）若進行轉胺作用後，會產生一個 β-ketoglutarate 的中間產物"
    ],
@@ -528,7 +528,7 @@ window.APP_EXAM_PAPERS['nut-111-2-nut1'] = {
     "嘌呤與嘧啶結構皆含有 N（nitrogen）",
     "嘌呤的環狀結構較嘧啶的環狀結構小",
     "guanine 為一種嘌呤",
-    "thymine 結構含有甲基（-CH3）"
+    "thymine 結構含有甲基（-CH₃）"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤：嘌呤為兩個稠合環（六碳環與五碳環）結構，嘧啶僅一個六碳環，故嘌呤環較嘧啶環「大」，此敘述倒置不符。\n❌ (A) 嘌呤與嘧啶皆為含氮鹼基，環上均有氮原子，敘述正確。\n❌ (C) Guanine 由嘌呤環加上胺基及羰基構成，屬嘌呤類，敘述正確。\n❌ (D) Thymine 為含甲基（-CH3）的嘧啶，與 uracil 差一個甲基，敘述正確。\n📚 出處：Lehninger《Principles of Biochemistry》核苷酸與核酸結構章節；Harper's Biochemistry 嘌呤與嘧啶結構單元。"

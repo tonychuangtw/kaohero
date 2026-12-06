@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-102-1-c013'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "A house is full of wood, and the area of the house is 100 m2. The effective combustion heat of wood is 14 kJ/g. Theweight of wood in this house is 200 kg. Please calculate the fire load density (in MJ/m2) in this house.",
+   "q": "A house is full of wood, and the area of the house is 100 m². The effective combustion heat of wood is 14 kJ/g. Theweight of wood in this house is 200 kg. Please calculate the fire load density (in MJ/m²) in this house.",
    "o": [
     "14",
     "14000",

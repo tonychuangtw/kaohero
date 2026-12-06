@@ -49,7 +49,7 @@ window.APP_EXAM_PAPERS['nut-109-1-nut1'] = {
    "type": "single",
    "q": "口腔分泌的唾液中不含下列何種物質？",
    "o": [
-    "HCO3-",
+    "HCO₃⁻",
     "蛋白質（protein）",
     "澱粉酶（amylase）",
     "脂肪酸（fatty acid）"
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['nut-109-1-nut1'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "蛋白質之三級結構中，R 基團-CH2COO 以及-CH2CH2CH2CH2NH3+之間可能形成下列何者？-",
+   "q": "蛋白質之三級結構中，R 基團-CH₂COO⁻以及-CH₂CH₂CH₂CH₂NH₃⁺之間可能形成下列何者？",
    "o": [
     "肽鍵",
     "鹽橋",
@@ -526,8 +526,8 @@ window.APP_EXAM_PAPERS['nut-109-1-nut1'] = {
    "q": "下列何者不參與 S-腺苷甲硫胺酸（S-adenosylmethionine）之甲基循環（methyl cycle）與單碳循環（one-carbon cycle）？",
    "o": [
     "維生素 A",
-    "維生素 B6",
-    "維生素 B12",
+    "維生素 B₆",
+    "維生素 B₁₂",
     "葉酸（folate）"
    ],
    "a": 0,
@@ -554,7 +554,7 @@ window.APP_EXAM_PAPERS['nut-109-1-nut1'] = {
    "q": "異檸檬酸去氫酶（isocitrate dehydrogenase）催化產生 β-keto group 中間產物，以進行去羧作用（decarboxylation），需要下列那一個分子的輔助？",
    "o": [
     "thiamine pyrophosphate",
-    "NAD+",
+    "NAD⁺",
     "lipoic acid",
     "FAD"
    ],

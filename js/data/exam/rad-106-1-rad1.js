@@ -610,7 +610,7 @@ window.APP_EXAM_PAPERS['rad-106-1-rad1'] = {
    "o": [
     "旋轉素（troponin）",
     "調鈣素（calmodulin）",
-    "鈣離子（Ca2+）",
+    "鈣離子（Ca²⁺）",
     "肌動蛋白（actin）"
    ],
    "a": 0,

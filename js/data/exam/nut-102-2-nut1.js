@@ -105,7 +105,7 @@ window.APP_EXAM_PAPERS['nut-102-2-nut1'] = {
    "type": "single",
    "q": "有關亨利氏環下降枝的敘述，下列何者正確？",
    "o": [
-    "管壁上具有豐富的 Na＋-K＋/2Cl－轉運蛋白",
+    "管壁上具有豐富的 Na⁺-K⁺/2Cl⁻轉運蛋白",
     "管內愈往髓質，滲透壓愈高",
     "對鹽類通透性良好",
     "對水不通透"
@@ -317,7 +317,7 @@ window.APP_EXAM_PAPERS['nut-102-2-nut1'] = {
    "o": [
     "以 galactose 等單醣類為基本單位所組成的多醣體",
     "具有多價的正電荷",
-    "帶有 SO3－的分子團",
+    "帶有 SO₃⁻的分子團",
     "可促進血液凝結"
    ],
    "a": 2,
@@ -329,9 +329,9 @@ window.APP_EXAM_PAPERS['nut-102-2-nut1'] = {
    "type": "single",
    "q": "從乙醯輔酶 A（acetyl-CoA）生合成膽固醇時需要使用下列何種化合物？",
    "o": [
-    "FADH2",
+    "FADH₂",
     "NADH",
-    "CO2",
+    "CO₂",
     "NADPH"
    ],
    "a": 3,
@@ -567,10 +567,10 @@ window.APP_EXAM_PAPERS['nut-102-2-nut1'] = {
    "type": "single",
    "q": "乙醛酸循環（glyoxylate cycle）之淨反應為：",
    "o": [
-    "2 acetyl-CoA＋FAD＋2H＋→ succinate＋FADH2＋2 CoA-SH",
-    "2 acetyl-CoA＋2 NAD＋→ succinate＋2 NADH＋2H＋＋2 CoA-SH",
-    "2 acetyl-CoA＋NAD＋＋FAD→ malate＋NADH＋H＋＋FADH2＋2 CoA-SH",
-    "2 acetyl-CoA＋NAD＋＋2H2O→ succinate＋NADH＋3H＋＋2 CoA-SH"
+    "2 acetyl-CoA＋FAD＋2H⁺→ succinate＋FADH₂＋2 CoA-SH",
+    "2 acetyl-CoA＋2 NAD⁺→ succinate＋2 NADH＋2H⁺＋2 CoA-SH",
+    "2 acetyl-CoA＋NAD⁺＋FAD→ malate＋NADH＋H⁺＋FADH₂＋2 CoA-SH",
+    "2 acetyl-CoA＋NAD⁺＋2H₂O→ succinate＋NADH＋3H⁺＋2 CoA-SH"
    ],
    "a": 3,
    "exp": "✅ (D) 乙醛酸循環淨反應為 2 acetyl-CoA＋NAD⁺＋2H2O → succinate＋NADH＋3H⁺＋2 CoA-SH，異於 TCA 循環（不產生 FADH2 與 CO2，以兩個乙醯基合成四碳產物）。\n❌ (A) 此式使用 FAD 並產生 FADH2，與乙醛酸循環淨反應不符。\n❌ (B) 僅列 NADH 而缺少水解步驟，且氫離子數目與反應平衡不符。\n❌ (C) 產物列為 malate 且含 FADH2，與乙醛酸循環淨產物 succinate 不符。\n📚 出處：Lehninger《Principles of Biochemistry》乙醛酸循環章節；植物與微生物之 TCA 循環變體。"

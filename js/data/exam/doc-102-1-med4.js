@@ -257,12 +257,12 @@ window.APP_EXAM_PAPERS['doc-102-1-med4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "一位 7 歲大的男孩因近一個月來臉色蒼白、腹脹、活動力較差到門診求診，血液常規檢查結果如下： WBC：320,000/mm3（segment 2%；lymphocyte 25%；blast cell 72%）、RBC：2.30×106/mm3、Hb： 6.0 g/dL、血小板：10,000/mm3。身體診查發現肝臟及脾臟有腫大現象。他最不可能出現下列那一項 血液檢查結果？",
+   "q": "一位 7 歲大的男孩因近一個月來臉色蒼白、腹脹、活動力較差到門診求診，血液常規檢查結果如下： WBC：320,000/mm³（segment 2%；lymphocyte 25%；blast cell 72%）、RBC：2.30×10⁶/mm³、Hb： 6.0 g/dL、血小板：10,000/mm³。身體診查發現肝臟及脾臟有腫大現象。他最不可能出現下列那一項 血液檢查結果？",
    "o": [
     "尿酸（uric acid）：10 mg/dL",
-    "鉀離子（K+）：6 mEq/L",
+    "鉀離子（K⁺）：6 mEq/L",
     "無機磷（phosphorus, inorganic）：8.6 mg/dL",
-    "鈉離子（Na+）：155 mEq/L"
+    "鈉離子（Na⁺）：155 mEq/L"
    ],
    "a": 3,
    "exp": "✅ (D) 最不可能：高白血球性急性白血病造成的腫瘤溶解症候群會有「高鉀、高磷、高尿酸、低鈣」——鈉離子 155（高血鈉）不在其中，這類病人反而可能因假性低血鈉或水分變化而偏低。\n❌ (A) 會出現：大量細胞崩解釋出核酸代謝成尿酸。\n❌ (B) 會出現：細胞內鉀大量釋出。\n❌ (C) 會出現：芽細胞富含磷，崩解後造成高血磷。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Tumor lysis syndrome）。"
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med4'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "一位 1 歲 10 個月大的男孩因近一個月來臉色蒼白、胃口降低、活動力較差到門診求診，身體診查肝臟 及脾臟並無腫大現象，血液常規檢查結果如下：WBC：6,100/mm3（segment 55%；lymphocyte 42%）、 RBC：2.30×106/mm3、Hb：6.5 g/dL、MCV 62 fL、MCH 19 pg/cell、RDW（RBC distribution width）上 昇、血小板：250,000/mm3，他最有可能是下列那一種疾病？",
+   "q": "一位 1 歲 10 個月大的男孩因近一個月來臉色蒼白、胃口降低、活動力較差到門診求診，身體診查肝臟 及脾臟並無腫大現象，血液常規檢查結果如下：WBC：6,100/mm³（segment 55%；lymphocyte 42%）、 RBC：2.30×10⁶/mm³、Hb：6.5 g/dL、MCV 62 fL、MCH 19 pg/cell、RDW（RBC distribution width）上 昇、血小板：250,000/mm³，他最有可能是下列那一種疾病？",
    "o": [
     "缺鐵性貧血（iron deficiency anemia）",
     "海洋性貧血症（thalassemia）",
@@ -387,10 +387,10 @@ window.APP_EXAM_PAPERS['doc-102-1-med4'] = {
    "type": "single",
    "q": "一個足月順產的新生兒，出生的前 2 天並沒有異狀，也已經開始規律性的哺乳。但是在第 3 天時出 現進食不良以及嗜睡的現象，經抽血檢查後疑似尿素循環障礙。您覺得下列那一組實驗室診斷數據， 最能讓您做出上述的診斷？",
    "o": [
-    "Glucose 60 mg/dL, pH 7.45, NH3：800 μmol/L, Lactic acid 2.5 mmol/L",
-    "Glucose 50 mg/dL, pH 7.10, NH3：120 μmol/L, Lactic acid 4.0 mmol/L",
-    "Glucose 50 mg/dL, pH 7.40, NH3：50 μmol/L, Lactic acid 2.5 mmol/L",
-    "Glucose 10 mg/dL, pH 7.30, NH3：50 μmol/L, Lactic acid 12 mmol/L"
+    "Glucose 60 mg/dL, pH 7.45, NH₃：800 μmol/L, Lactic acid 2.5 mmol/L",
+    "Glucose 50 mg/dL, pH 7.10, NH₃：120 μmol/L, Lactic acid 4.0 mmol/L",
+    "Glucose 50 mg/dL, pH 7.40, NH₃：50 μmol/L, Lactic acid 2.5 mmol/L",
+    "Glucose 10 mg/dL, pH 7.30, NH₃：50 μmol/L, Lactic acid 12 mmol/L"
    ],
    "a": 0,
    "exp": "✅ (A) 尿素循環障礙的典型是「血氨極高（800）」但血糖正常、沒有酸中毒（甚至因換氣過度而呈呼吸性鹼中毒，pH 7.45）——這組數據完全吻合。\n❌ (B) 酸中毒合併輕度高血氨與乳酸上升，較像有機酸血症。\n❌ (C) 各項都正常，無法解釋症狀。\n❌ (D) 嚴重低血糖（10）合併乳酸大幅上升，指向肝醣儲積症或脂肪酸氧化障礙。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Urea cycle defects）。"
@@ -427,7 +427,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med4'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "一位 6 歲女童持續發燒、咳嗽 8 天，因為突然意識不清並有持續 16 分鐘的全身性抽搐住院。住院時 雙側呼吸音有細囉音（fine crackles），頸部與大腿有境界不清的紅色丘疹如圖一所示，胸部X光如圖 二所示。周邊血液白血球計數 12,100/mm3（segment 76%；lymphocyte 15%；monocyte 9%）。腦脊 髓液protein 145.2 mg/dL，glucose 82 mg/dL（blood sugar 102 mg/dL），白血球 14/mm3（mononuclear cell:polymorphonuclear cell = 12:2），腦部電腦斷層影像無明顯異常，下列那一種病原的可能性最高？",
+   "q": "一位 6 歲女童持續發燒、咳嗽 8 天，因為突然意識不清並有持續 16 分鐘的全身性抽搐住院。住院時 雙側呼吸音有細囉音（fine crackles），頸部與大腿有境界不清的紅色丘疹如圖一所示，胸部X光如圖 二所示。周邊血液白血球計數 12,100/mm³（segment 76%；lymphocyte 15%；monocyte 9%）。腦脊 髓液protein 145.2 mg/dL，glucose 82 mg/dL（blood sugar 102 mg/dL），白血球 14/mm³（mononuclear cell:polymorphonuclear cell = 12:2），腦部電腦斷層影像無明顯異常，下列那一種病原的可能性最高？",
    "o": [
     "Japanese encephalitis virus",
     "Salmonella typhi",

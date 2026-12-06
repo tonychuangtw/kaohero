@@ -670,7 +670,7 @@ window.APP_EXAM_PAPERS['den-106-1-dent6'] = {
    "o": [
     "8% APF",
     "1.23% APF",
-    "2% SnF2",
+    "2% SnF₂",
     "0.2% NaF"
    ],
    "a": 1,

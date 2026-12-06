@@ -51,10 +51,10 @@ window.APP_EXAM_PAPERS['loc-102-1-c029'] = {
    "type": "single",
    "q": "圖中理想運算放大器電路的輸出電壓 Vo 為何？",
    "o": [
-    "3V1 + 2V2",
-    "2V1 + 3V2",
-    "6V1 + 4V2",
-    "4V1 + 6V2"
+    "3V₁ + 2V₂",
+    "2V₁ + 3V₂",
+    "6V₁ + 4V₂",
+    "4V₁ + 6V₂"
    ],
    "a": 1,
    "fig": "img/q/102190_515_2114_3.webp",
@@ -94,7 +94,7 @@ window.APP_EXAM_PAPERS['loc-102-1-c029'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "一匹配的 CMOS 反相器，kn = 800 μA/V2，輸出總電容為 200 fF，當操作電源為 5 V 時，高準位至低準位的傳播延遲時間（propagation delay）為何？（f = 10-15）",
+   "q": "一匹配的 CMOS 反相器，kn = 800 μA/V²，輸出總電容為 200 fF，當操作電源為 5 V 時，高準位至低準位的傳播延遲時間（propagation delay）為何？（f = 10⁻¹⁵）",
    "o": [
     "20 ps",
     "40 ps",
@@ -196,9 +196,9 @@ window.APP_EXAM_PAPERS['loc-102-1-c029'] = {
    "type": "single",
    "q": "如圖所示之電路，設二極體皆為理想，則有關此電路之敘述，下列何者正確？",
    "o": [
-    "C2 的耐壓為 Vm",
-    "C4 的耐壓為 2 Vm",
-    "D4 的峰值反向電壓為 2 Vm",
+    "C₂ 的耐壓為 Vm",
+    "C₄ 的耐壓為 2 Vm",
+    "D₄ 的峰值反向電壓為 2 Vm",
     "此電路為半波四倍壓電路"
    ],
    "a": 2,
@@ -209,7 +209,7 @@ window.APP_EXAM_PAPERS['loc-102-1-c029'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "如圖的二極體電路，二極體 D1、D2 具有相同之特性。輸出電壓 VO 的值為：",
+   "q": "如圖的二極體電路，二極體 D₁、D₂ 具有相同之特性。輸出電壓 VO 的值為：",
    "o": [
     "-10 V",
     "0V",
@@ -224,7 +224,7 @@ window.APP_EXAM_PAPERS['loc-102-1-c029'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "如圖電路中，D1 與 D2 均為理想二極體。當 VI = -5 V 時，VO 的值為：",
+   "q": "如圖電路中，D₁ 與 D₂ 均為理想二極體。當 VI = -5 V 時，VO 的值為：",
    "o": [
     "-5 V",
     "-3 V",
@@ -345,7 +345,7 @@ window.APP_EXAM_PAPERS['loc-102-1-c029'] = {
     "ID 正比於 1/Vov",
     "ID 與 Vov 無關",
     "ID 正比於 Vov",
-    "ID 正比於 Vov2"
+    "ID 正比於 Vov²"
    ],
    "a": 3,
    "exp": "✅ (D) 飽和區 I_D＝½μ_nC_ox(W/L)V_ov²，與過驅電壓的平方成正比。\n❌ (A) 兩者非反比關係。\n❌ (B) I_D 由 V_ov 決定。\n❌ (C) 為平方關係而非一次正比。\n📚 出處：MOSFET 飽和區電流方程式"
@@ -368,7 +368,7 @@ window.APP_EXAM_PAPERS['loc-102-1-c029'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "圖示電路中場效電晶體 FET 之 Vt = -1 V、μPCox(W/L) = 0.5 mA/V2，若電壓 VD 為 3 V，則電阻 RD 應為若干 kΩ？ +5V",
+   "q": "圖示電路中場效電晶體 FET 之 Vt = -1 V、μPCox(W/L) = 0.5 mA/V²，若電壓 VD 為 3 V，則電阻 RD 應為若干 kΩ？ +5V",
    "o": [
     "4",
     "6",
@@ -484,7 +484,7 @@ window.APP_EXAM_PAPERS['loc-102-1-c029'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，假設電晶體操作在飽和區，忽略電晶體輸出電阻， ID = 1 mA， CGS = 50 fF，CGD = 10 fF， C DB = 15 fF，且 V GS -VTH = 200 mV，採用米勒（ Miller）趨近法，求位於 V o 端之VDD極點頻率為何？（f = 10-15）",
+   "q": "如圖所示之電路，假設電晶體操作在飽和區，忽略電晶體輸出電阻， ID = 1 mA， CGS = 50 fF，CGD = 10 fF， CDB = 15 fF，且 VGS -VTH = 200 mV，採用米勒（ Miller）趨近法，求位於 Vo 端之VDD 極點頻率為何？（f = 10⁻¹⁵）",
    "o": [
     "2.12 GHz",
     "4.12 GHz",
@@ -504,7 +504,7 @@ window.APP_EXAM_PAPERS['loc-102-1-c029'] = {
     "Ad 愈小，Acm 愈大",
     "該差動放大器愈差",
     "愈易消除雜訊",
-    "電流源輸出電阻 R0 與 CMRR 值無關"
+    "電流源輸出電阻 R₀ 與 CMRR 值無關"
    ],
    "a": 2,
    "exp": "✅ (C) CMRR＝A_d/A_cm 愈大，表示對共模雜訊的抑制能力愈強，愈易消除雜訊。\n❌ (A) CMRR 大表示 A_d 大而 A_cm 小。\n❌ (B) CMRR 愈大表示放大器性能愈佳。\n❌ (D) 電流源輸出電阻愈大則 A_cm 愈小、CMRR 愈大，兩者有關。\n📚 出處：共模斥拒比（CMRR）"
@@ -528,7 +528,7 @@ window.APP_EXAM_PAPERS['loc-102-1-c029'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "某 NMOS 場效電晶體電路，電晶體之 Vt = 1 V、μnCox (W/L) = 1 mA/V2、電容 Cgs = 8 fF、Cgd = 2 fF，且 ID = 0.125 mA，則其單一增益頻率（unity-gain frequency）約為若干 rad/s？（f = 10-15）",
+   "q": "某 NMOS 場效電晶體電路，電晶體之 Vt = 1 V、μnCox (W/L) = 1 mA/V²、電容 Cgs = 8 fF、Cgd = 2 fF，且 ID = 0.125 mA，則其單一增益頻率（unity-gain frequency）約為若干 rad/s？（f = 10⁻¹⁵）",
    "o": [
     "1G",
     "10 G",
@@ -542,7 +542,7 @@ window.APP_EXAM_PAPERS['loc-102-1-c029'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示為達靈頓（Darlington）電路，若電晶體 Q1 與 Q2 之特性同為 VBE1 = VBE2 = 0.7 V，β1 = β2 = 50，I E2又 VCC = 10 V，R1 = 100 kΩ，R2 = 3 kΩ 則電流增益值 AI = 為何？",
+   "q": "如圖所示為達靈頓（Darlington）電路，若電晶體 Q₁ 與 Q₂ 之特性同為 VBE1 = VBE2 = 0.7 V，β₁ = β₂ = 50，IE2 又 VCC = 10 V，R₁ = 100 kΩ，R₂ = 3 kΩ 則電流增益值 AI = 為何？",
    "o": [
     "50",
     "51",
@@ -557,7 +557,7 @@ window.APP_EXAM_PAPERS['loc-102-1-c029'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "一內部補償的運算放大器其直流開路增益為 106，在 1 MHz 時交流開路增益為 60 dB，其 3 dB 頻率為何？",
+   "q": "一內部補償的運算放大器其直流開路增益為 10⁶，在 1 MHz 時交流開路增益為 60 dB，其 3 dB 頻率為何？",
    "o": [
     "0.1 kHz",
     "1 kHz",
@@ -573,10 +573,10 @@ window.APP_EXAM_PAPERS['loc-102-1-c029'] = {
    "type": "single",
    "q": "一 BJT 電晶體 β = 100 操作在 IC = 2 mA，其電容為 Cπ = 8 pF、Cμ = 2 pF，求其 3 dB 頻率 ω。",
    "o": [
-    "2 × 107 rad/s",
-    "4 × 107 rad/s",
-    "8 × 107 rad/s",
-    "1 × 108 rad/s"
+    "2 × 10⁷ rad/s",
+    "4 × 10⁷ rad/s",
+    "8 × 10⁷ rad/s",
+    "1 × 10⁸ rad/s"
    ],
    "a": 2,
    "exp": "✅ (C) g_m＝I_C/V_T＝2 m/25 m＝80 mA/V，r_π＝β/g_m＝1.25 kΩ，ω_3dB＝1/[r_π(C_π＋C_μ)]＝1/(1250×10 p)＝8×10⁷ rad/s。\n❌ (A) 2×10⁷ 與計算結果不符。\n❌ (B) 4×10⁷ 與計算結果不符。\n❌ (D) 1×10⁸ 與計算結果不符。\n📚 出處：BJT 的混合 π 模型與 β 截止頻率"

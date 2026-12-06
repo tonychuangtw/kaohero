@@ -431,10 +431,10 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt2'] = {
    "type": "single",
    "q": "下列何者最適合作為診斷急性骨髓性白血病的依據？",
    "o": [
-    "CD13+/CD33+/CD117+",
-    "CD10+/CD13+/CD19+",
-    "CD2+/CD7+/CD34+",
-    "CD19+/CD13+/CD22+"
+    "CD13⁺/CD33⁺/CD117⁺",
+    "CD10⁺/CD13⁺/CD19⁺",
+    "CD2⁺/CD7⁺/CD34⁺",
+    "CD19⁺/CD13⁺/CD22⁺"
    ],
    "a": 0,
    "exp": "✅ (A) 急性骨髓性白血病的芽細胞表現骨髓性標記，CD13、CD33 為泛骨髓性抗原，CD117（c-kit）為造血前驅細胞標記，三者陽性支持 AML 診斷。\n❌ (B) CD10、CD19 為 B 淋巴標記，此組合偏向 B 淋巴性白血病或 mixed phenotype。\n❌ (C) CD2、CD7 為 T 淋巴標記，此組合偏向 T 淋巴性白血病。\n❌ (D) CD19、CD22 為 B 淋巴標記，較符合 B-ALL 而非 AML。\n📚 出處：Sakamoto's Hematology 白血病免疫分型章節；AML 標記 CD13/CD33/CD117。"
@@ -714,7 +714,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt2'] = {
    "q": "有關凝血酶原時間（prothrombin time, PT）的敘述，下列何者最適當？",
    "o": [
     "當受檢者的 VWF 功能低下或變異時，PT 會明顯延長",
-    "Lupus inhibitors 主要是藉由螯合 Ca2+而導致 PT 延長",
+    "Lupus inhibitors 主要是藉由螯合 Ca²⁺而導致 PT 延長",
     "當受檢者正在接受肝素（heparin）治療時，PT 會明顯延長；必須補充 vitamin K，以校正凝血功能",
     "當受檢者缺乏 vitamin K 時，PT 會延長"
    ],
@@ -1050,7 +1050,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt2'] = {
    "type": "single",
    "q": "引起輸血相關移植體反宿主疾病（GVHD）的免疫細胞，最主要是下列何者？",
    "o": [
-    "CD34+ hematopoietic stem cell",
+    "CD34⁺ hematopoietic stem cell",
     "T lymphocyte",
     "B lymphocyte",
     "Monocyte"
@@ -1135,8 +1135,8 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt2'] = {
    "q": "發燒病人之血液白血球數為 60,000/μL，骨髓流式細胞儀檢驗如圖所示。有關病人癌細胞免疫分型之判讀，下列何者錯誤？",
    "o": [
     "CD22 標記表現不強",
-    "表現 CD19+（弱）/CD20-/CD10+（強）標記，符合淋巴系（lymphoid）白血病診斷",
-    "表現 CD45-/CD13+（部分）/CD33+（部分）標記，符合髓系（myeloid）白血病診斷",
+    "表現 CD19⁺（弱）/CD20⁻/CD10⁺（強）標記，符合淋巴系（lymphoid）白血病診斷",
+    "表現 CD45⁻/CD13⁺（部分）/CD33⁺（部分）標記，符合髓系（myeloid）白血病診斷",
     "表現 CD34 標記"
    ],
    "a": 2,

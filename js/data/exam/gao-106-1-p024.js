@@ -189,7 +189,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p024'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "縮酮的水解可分為兩階段如下反應式，OH3CO OCH3 H3CO OHCH3OH + CH3OH +反應 I 反應 II",
+   "q": "縮酮的水解可分為兩階段如下反應式，OH₃CO OCH₃ H₃CO OHCH₃OH + CH₃OH +反應 I 反應 II",
    "o": [
     "反應 I 只能用酸催化，但反應 II 可用酸或鹼催化進行",
     "反應 I 可用酸或鹼催化，但反應 II 只能用酸催化進行",
@@ -297,7 +297,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p024'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "毒扁豆鹼（physostigmine）為一種生物鹼使用於青光眼治療，指出結構式中鹼性最大與最小的原子：H (1)N OH 3C CO(2) N N(4)(3) CH3 CH3",
+   "q": "毒扁豆鹼（physostigmine）為一種生物鹼使用於青光眼治療，指出結構式中鹼性最大與最小的原子：H (1)N OH₃C CO(2) N N(4)(3) CH₃ CH₃",
    "o": [
     "(3)號原子鹼性最大；(1)號原子鹼性最小",
     "(4)號原子鹼性最大；(1)號原子鹼性最小",

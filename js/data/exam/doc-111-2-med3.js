@@ -497,7 +497,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med3'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "33 歲趙小姐，因為反覆流產 3 次前來評估是否有免疫相關問題。病人流產兩次發生在孕期 8～9 週，一次發生 在 16 週。病人上週於他院驗血之報告如下：WBC＝5,180/mm3 ，HgB＝12.0 g/dL，platelet count＝91,000/mm3。 下列處置何者對於確立診斷最沒有幫助？",
+   "q": "33 歲趙小姐，因為反覆流產 3 次前來評估是否有免疫相關問題。病人流產兩次發生在孕期 8～9 週，一次發生 在 16 週。病人上週於他院驗血之報告如下：WBC＝5,180/mm³，HgB＝12.0 g/dL，platelet count＝91,000/mm³。 下列處置何者對於確立診斷最沒有幫助？",
    "o": [
     "檢驗 lupus anticoagulant",
     "檢驗 anti-platelet antibodies",
@@ -651,7 +651,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med3'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "63 歲女性，3 週前因下背劇痛至門診求診，並接受 non-steroid anti-inflammatory drug 止痛劑緩解症狀。最近一週 開始出現咳嗽、發燒症狀及呼吸急促現象，至急診室求診發現胸部 X 光片有兩側肺野浸潤疑似肺炎現象，無 心臟擴大或肋膜積水，血液檢查白血球：14,200/mm3；neutrophil：70%；eosinophil：25%；C-reactive protein：0.9 mg/dL，其他生化檢查正常。下列何種檢查對確定診斷最有幫助？",
+   "q": "63 歲女性，3 週前因下背劇痛至門診求診，並接受 non-steroid anti-inflammatory drug 止痛劑緩解症狀。最近一週 開始出現咳嗽、發燒症狀及呼吸急促現象，至急診室求診發現胸部 X 光片有兩側肺野浸潤疑似肺炎現象，無 心臟擴大或肋膜積水，血液檢查白血球：14,200/mm³；neutrophil：70%；eosinophil：25%；C-reactive protein：0.9 mg/dL，其他生化檢查正常。下列何種檢查對確定診斷最有幫助？",
    "o": [
     "胸部電腦斷層",
     "blood antineutrophil cytoplasmic antibody",
@@ -891,7 +891,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med3'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "48 歲男性二週來頭隱隱的痛與漸進步履不穩，入院身體檢查沒有發燒，但是發現口腔念珠菌感染（oral candidiasis）和困難維持軀幹平衡，胸部 X 光並無異常。電腦斷層發現右側一個 3.5 cm 小腦腫瘤併有病灶周圍 水腫（perifocal edema）。血液人類免疫不全病毒（HIV）西方墨點（Western blot）呈現陽性反應，血液 CD4 數 值是 48 cells/mm3，血漿 HIV 病毒量是 432,000 copies/ml。血清弓蟲（Toxoplasma gondii）抗體呈陽性反應，隱球 菌抗原（cryptococcal antigen）呈現陰性反應。針對這些病徵的病因與處置，下列敘述何者錯誤？",
+   "q": "48 歲男性二週來頭隱隱的痛與漸進步履不穩，入院身體檢查沒有發燒，但是發現口腔念珠菌感染（oral candidiasis）和困難維持軀幹平衡，胸部 X 光並無異常。電腦斷層發現右側一個 3.5 cm 小腦腫瘤併有病灶周圍 水腫（perifocal edema）。血液人類免疫不全病毒（HIV）西方墨點（Western blot）呈現陽性反應，血液 CD4 數 值是 48 cells/mm³，血漿 HIV 病毒量是 432,000 copies/ml。血清弓蟲（Toxoplasma gondii）抗體呈陽性反應，隱球 菌抗原（cryptococcal antigen）呈現陰性反應。針對這些病徵的病因與處置，下列敘述何者錯誤？",
    "o": [
     "此臨床腦部病徵最常見的病因是原發性中樞神經淋巴瘤（primary central nervous system lymphoma），預後不 好，開顱手術（craniotomy）有風險應該避免執行。同時應儘快給與化學治療（chemotherapy）",
     "先以抗弓蟲腦炎治療一到二週後，再追蹤腦部影像學變化。如果沒有改善，需要開顱手術確認診斷",
@@ -1095,7 +1095,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med3'] = {
     "使用低溫療法，控制中心體溫（core body temperature）在 32-36 oC 之間，持續 24 小時，可以改善存活率及神 經學症狀",
     "ROSC 後 6 小時內的神經反射（neurologic reflexes）可以用來預測預後，因此可做為治療準則之參考",
     "ROSC 後的病人，神智意識清醒時，仍建議使用低溫療法來增加存活率 o",
-    "低溫療法病人，在維持溫度為 32 C 時，產生高血鉀比產生低血鉀之機會較高"
+    "低溫療法病人，在維持溫度為 32 °C 時，產生高血鉀比產生低血鉀之機會較高"
    ],
    "a": 0,
    "exp": "✅ (A) 正確：心跳停止後恢復自發性循環但仍昏迷者，應施行目標體溫管理，將中心體溫控制在 32 至 36 度並維持至少 24 小時，可改善存活率與神經學預後。\n❌ (B) 太早判斷預後是重大錯誤——鎮靜劑與低溫本身會干擾神經學檢查，指引建議至少在回溫後 72 小時才做預後評估。\n❌ (C) 已恢復意識者不需低溫治療；適應症限於仍無意識反應的病人。\n❌ (D) 低溫會使鉀離子移入細胞內而造成「低」血鉀，回溫時才需留意反彈性高血鉀。\n📚 出處：美國心臟學會《2015 CPR and ECC Guidelines》心跳停止後照護章。"

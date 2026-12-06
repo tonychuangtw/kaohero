@@ -485,7 +485,7 @@ window.APP_EXAM_PAPERS['nut-103-2-nut1'] = {
    "type": "single",
    "q": "在人體中，嘌呤被降解後是以下列何種產物排出體外？",
    "o": [
-    "銨離子（NH4+）",
+    "銨離子（NH₄⁺）",
     "牛磺酸（taurine）",
     "尿素（urea）",
     "尿酸（uric acid）"
@@ -527,7 +527,7 @@ window.APP_EXAM_PAPERS['nut-103-2-nut1'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "依據 P/O ratio 理論，各 2 分子的 NADH 和 FADH2 共可生成幾個 ATP？",
+   "q": "依據 P/O ratio 理論，各 2 分子的 NADH 和 FADH₂ 共可生成幾個 ATP？",
    "o": [
     "10",
     "8",

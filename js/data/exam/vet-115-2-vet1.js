@@ -371,12 +371,12 @@ window.APP_EXAM_PAPERS['vet-115-2-vet1'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "關於免疫反應中之 helper T lymphocyte（TH）與 cytotoxic T lymphocyte（TC）的特性與功能，何者正確？+",
+   "q": "關於免疫反應中之 helper T lymphocyte（TH）與 cytotoxic T lymphocyte（TC）的特性與功能，何者正確？",
    "o": [
-    "TH 帶有 CD4 分子，同時表現 TCR-CD3 complex，只能辨認與 MHC class Ⅰ分子結合的抗原+",
-    "TC 帶有 CD8 分子，但無表現 TCR-CD3 complex，只能辨認與 MHC class Ⅱ分子結合的抗原+",
-    "TC 帶有 CD8 分子，同時表現 TCR-CD3 complex，只能辨認與 MHC class Ⅰ分子結合的抗原+",
-    "TH 帶有 CD4 分子，但無表現 TCR-CD3 complex，只能辨認與 MHC class Ⅱ分子結合的抗原"
+    "TH 帶有 CD4⁺分子，同時表現 TCR-CD3 complex，只能辨認與 MHC class Ⅰ分子結合的抗原",
+    "TC 帶有 CD8⁺分子，但無表現 TCR-CD3 complex，只能辨認與 MHC class Ⅱ分子結合的抗原",
+    "TC 帶有 CD8⁺分子，同時表現 TCR-CD3 complex，只能辨認與 MHC class Ⅰ分子結合的抗原",
+    "TH 帶有 CD4⁺分子，但無表現 TCR-CD3 complex，只能辨認與 MHC class Ⅱ分子結合的抗原"
    ],
    "a": 2,
    "exp": "✅ (C) 典型細胞毒性 T 細胞表現 CD8 及 TCR-CD3 複合體，辨認由 MHC Ⅰ 呈現的抗原胜肽。\n❌ (A) 典型 CD4 輔助型 T 細胞辨認由 MHC Ⅱ 呈現的胜肽。\n❌ (B) CD8 T 細胞具有 TCR-CD3，配對的主要呈現分子也是 MHC Ⅰ。\n❌ (D) CD4 T 細胞同樣需要 TCR 辨認抗原，並由 CD3 傳遞訊號。\n📚 出處：細胞免疫學「CD4、CD8 共受器與 MHC 限制性」"

@@ -277,8 +277,8 @@ window.APP_EXAM_PAPERS['loc-105-1-b023'] = {
    "o": [
     "最佳情況：Θ(n)，最糟情況：Θ(n log n)",
     "最佳情況：Θ(n log n)，最糟情況：Θ(n log n)",
-    "最佳情況：Θ(n)，最糟情況：Θ(n2)",
-    "最佳情況：Θ(n log n)，最糟情況：Θ(n2)"
+    "最佳情況：Θ(n)，最糟情況：Θ(n²)",
+    "最佳情況：Θ(n log n)，最糟情況：Θ(n²)"
    ],
    "a": 1,
    "exp": "✅ (B) 合併排序不論資料初始順序均需完整分割與合併，最佳與最差情況皆為 Θ(n log n)。\n❌ (A) 最佳情況非 Θ(n)。\n❌ (C) 最差情況非 Θ(n²)。\n❌ (D) 兩者的複雜度均為 n log n。\n📚 出處：合併排序法的複雜度。"
@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['loc-105-1-b023'] = {
    "q": "關於時間複雜度的敘述，下列何者錯誤？",
    "o": [
     "線性搜尋法（linear search）在最差情況下（worst case）之時間複雜度為 O(n)",
-    "氣泡排序（bubble sort）之時間複雜度為 O(n2)",
+    "氣泡排序（bubble sort）之時間複雜度為 O(n²)",
     "二分搜尋法（binary search）在最差情況下（worst case）之時間複雜度為 O(n)",
     "二分搜尋法（binary search）在最佳情況下（best case）之時間複雜度為 O(l)"
    ],

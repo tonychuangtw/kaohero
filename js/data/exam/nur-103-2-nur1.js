@@ -248,7 +248,7 @@ window.APP_EXAM_PAPERS['nur-103-2-nur1'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "人體骨骼肌細胞內的 Ca++主要是儲存在下列何處？",
+   "q": "人體骨骼肌細胞內的 Ca⁺⁺主要是儲存在下列何處？",
    "o": [
     "肌漿網",
     "粒線體",
@@ -463,7 +463,7 @@ window.APP_EXAM_PAPERS['nur-103-2-nur1'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種物質不能活化 H+/K+-ATP 水解酶？",
+   "q": "下列那一種物質不能活化 H⁺/K⁺-ATP 水解酶？",
    "o": [
     "體抑素（somatostatin）",
     "乙醯膽鹼（acetylcholine）",
@@ -765,9 +765,9 @@ window.APP_EXAM_PAPERS['nur-103-2-nur1'] = {
    "type": "single",
    "q": "有關 levodopa 藥物交互作用之敘述，下列何者錯誤？",
    "o": [
-    "與 Phenelzine 併用，易導致高血壓危象（hypertensive crisis ）",
+    "與 Phenelzine 併用，易導致高血壓危象（hypertensive crisis）",
     "Selegiline 可降低其用藥劑量",
-    "Vitamin B6 可增強其藥效",
+    "Vitamin B₆ 可增強其藥效",
     "Entacapone 可增加其進入腦中的量"
    ],
    "a": 2,
@@ -909,7 +909,7 @@ window.APP_EXAM_PAPERS['nur-103-2-nur1'] = {
    "o": [
     "增加心肌收縮力，用於治療心臟衰竭",
     "治療劑量範圍狹窄",
-    "興奮心肌之 Na+-K+ pump 達到強心作用",
+    "興奮心肌之 Na⁺-K⁺ pump 達到強心作用",
     "中毒時可給予 lidocaine 改善心律不整"
    ],
    "a": 2,

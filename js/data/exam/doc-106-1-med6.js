@@ -66,7 +66,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med6'] = {
     "阻斷鈉離子通道（sodium channel blocker）",
     "加強γ-aminobutyric acid receptor作用",
     "抑制N-methyl-D-aspartate receptor作用",
-    "加強α2 adrenergic receptor作用"
+    "加強α₂ adrenergic receptor作用"
    ],
    "a": 1,
    "exp": "✅ (B) 巴比妥類藥物與 GABA-A 受體結合，延長氯離子通道「開放的時間」（高劑量甚至可直接打開通道），使神經細胞過極化而產生鎮靜催眠作用。\n❌ (A) 阻斷鈉離子通道是局部麻醉劑與部分抗癲癇藥的機轉。\n❌ (C) 抑制 NMDA 受體是氯胺酮（ketamine）與一氧化二氮的機轉。\n❌ (D) 活化 α2 腎上腺素受體是 dexmedetomidine 與 clonidine 的機轉。\n📚 出處：Miller's Anesthesia, 9th ed., Ch. Intravenous Anesthetics；Katzung, 15th ed., Ch. Sedative-Hypnotic Drugs。"
@@ -79,7 +79,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med6'] = {
    "o": [
     "高血壓",
     "肌肉鬆弛拮抗劑",
-    "缺氧（PaO2 < 40 mmHg）",
+    "缺氧（PaO₂ < 40 mmHg）",
     "使用reserpine"
    ],
    "a": 0,

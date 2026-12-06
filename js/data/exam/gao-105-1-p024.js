@@ -113,8 +113,8 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
    "o": [
     "t-BuOK, THF",
     "HBr",
-    "ZnCl2",
-    "H2O2KMnO4, 加熱"
+    "ZnCl₂",
+    "H₂O₂ KMnO₄, 加熱"
    ],
    "a": 0,
    "exp": "✅ (A) 強鹼奪去環戊二烯的亞甲基氫，生成 6 個 π 電子的環戊二烯基陰離子，符合休克爾規則而具芳香性。\n❌ (B) 溴化氫進行加成，破壞共軛系統。\n❌ (C) 氯化鋅為路易士酸，不生成該陰離子。\n❌ (D) 過錳酸鉀等氧化條件會使環裂解。\n📚 出處：有機化學－環戊二烯基陰離子的芳香性。"
@@ -155,10 +155,10 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
    "type": "single",
    "q": "下列那一個反應無法如預期得到醇類（alcohols）的產物？O (1) CH3MgBr",
    "o": [
-    "OH(2) H3O+",
+    "OH(2) H₃O⁺",
     "O (1) LiAlH4(2) H3O+ OH(1) NaBH4",
     "H3CH2 C O CH2CH3 2 CH3CH2OH(2) H3O+O (1) C6H5MgBr OH",
-    "H2C CH2 (2) H3O +"
+    "H₂C CH2 (2) H₃O⁺"
    ],
    "a": 2,
    "fig": "img/q/105080_445_2007_10.webp"
@@ -213,12 +213,12 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "將羧酸溶於 H218O 中，請問下列平衡式何者為最可能的現象？O O",
+   "q": "將羧酸溶於 H₂¹⁸O 中，請問下列平衡式何者為最可能的現象？O ¹⁸O",
    "o": [
-    "18 18R C OH ＋H2 O R C OH ＋H2OO O",
-    "18R C OH ＋H2 O R C OH ＋H2OO O",
-    "18 18R C OH ＋H2 O R C OH ＋ H2OO O",
-    "R C OH ＋H 18O R C O ＋ H2O"
+    "R C OH ＋H₂¹⁸ O R C ¹⁸OH ＋H₂OO ¹⁸O",
+    "R C OH ＋H₂¹⁸ O R C OH ＋H₂OO O",
+    "R C OH ＋H₂¹⁸ O R C ¹⁸OH ＋ H₂OO ¹⁸O",
+    "R C OH ＋H₂¹⁸O R C O ＋ H₂O"
    ],
    "a": 0,
    "fig": "img/q/105080_445_2007_14.webp"
@@ -257,11 +257,11 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "請選擇下列化學反應適合的試劑？Cl ClNH2",
+   "q": "請選擇下列化學反應適合的試劑？Cl ClNH₂",
    "o": [
-    "(1)NaNO2, HCl, H2O, 0-5°C (2)HNO3, H2O",
-    "(1)NaNO2, HCl, H2O, 0-5°C (2)H3PO2, H2O",
-    "(1)NaNO2, HCl, H2O, 0-5°C (2)H2, Ni",
+    "(1)NaNO₂, HCl, H₂O, 0-5°C (2)HNO₃, H₂O",
+    "(1)NaNO₂, HCl, H₂O, 0-5°C (2)H₃PO₂, H₂O",
+    "(1)NaNO₂, HCl, H₂O, 0-5°C (2)H₂, Ni",
     "NaH"
    ],
    "a": 1,
@@ -305,10 +305,10 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
    "type": "single",
    "q": "下列那一個化學試劑是用來切除胜肽（peptide）上面的三級丁氧羰基（tert-butoxycarbonyl, Boc）保護基？",
    "o": [
-    "H2/Pd",
-    "CF3CO2H",
-    "Na2CO3, H2O",
-    "LiAlH4"
+    "H₂/Pd",
+    "CF₃CO₂H",
+    "Na₂CO₃, H₂O",
+    "LiAlH₄"
    ],
    "a": 1,
    "exp": "✅ (B) 三級丁氧羰基保護基對酸敏感，以三氟乙酸即可溫和移除。\n❌ (A) 氫與鈀用於移除苄氧羰基等氫解型保護基。\n❌ (C) 碳酸鈉水溶液鹼性太弱，無法移除該保護基。\n❌ (D) 氫化鋁鋰為強還原劑，會破壞胜肽鍵。\n📚 出處：有機化學－胜肽合成的保護基。"

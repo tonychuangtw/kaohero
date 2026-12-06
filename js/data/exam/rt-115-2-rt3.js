@@ -357,8 +357,8 @@ window.APP_EXAM_PAPERS['rt-115-2-rt3'] = {
    "o": [
     "pH",
     "PCO2",
-    "PO2-",
-    "HCO3"
+    "PO2",
+    "HCO3⁻"
    ],
    "a": 3,
    "fig": "img/q/115090_313_0903_25.webp"

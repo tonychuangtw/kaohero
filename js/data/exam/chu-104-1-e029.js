@@ -63,7 +63,7 @@ window.APP_EXAM_PAPERS['chu-104-1-e029'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下圖電路中，由輸入端 V1 和 V2 所分別看到的輸入電阻 Rin1、Rin2 為何？",
+   "q": "下圖電路中，由輸入端 V₁ 和 V₂ 所分別看到的輸入電阻 Rin1、Rin2 為何？",
    "o": [
     "Rin1 = 5 kΩ、Rin2 = 5 kΩ",
     "Rin1 = 5 kΩ、Rin2 = 10 kΩ",
@@ -266,7 +266,7 @@ window.APP_EXAM_PAPERS['chu-104-1-e029'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，若 BJT 電晶體操作在順向主動區，忽略爾利效應（Early Effect）與所有其他電容，假使此電路之功率消耗為 2 mW 且-3 dB 頻寬為 1 GHz，熱電壓（Thermal Voltage）Vt = 26 mV，求其最大電壓增益約為何？2.5 VR1VoVin 2 pF",
+   "q": "如圖所示之電路，若 BJT 電晶體操作在順向主動區，忽略爾利效應（Early Effect）與所有其他電容，假使此電路之功率消耗為 2 mW 且-3 dB 頻寬為 1 GHz，熱電壓（Thermal Voltage）Vt = 26 mV，求其最大電壓增益約為何？2.5 VR₁ Vo Vin 2 pF",
    "o": [
     "2.45",
     "3.45",
@@ -356,8 +356,8 @@ window.APP_EXAM_PAPERS['chu-104-1-e029'] = {
    "q": "如圖所示放大器，若 BJT 電晶體操作於順向主動區（Forward Active Region）且忽略爾利效應（Early Effect），Vi 為輸入，Vo 為輸出，下列敘述何者錯誤？",
    "o": [
     "該放大器為同相放大器",
-    "增加 R1 則增益增加",
-    "增加 R2 則增益增加",
+    "增加 R₁ 則增益增加",
+    "增加 R₂ 則增益增加",
     "增加 Ib 則增益增加"
    ],
    "a": 1,

@@ -978,7 +978,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent1'] = {
     "肝臟細胞有 CPSI 和 CPSII",
     "大部分的細胞都有 CPSI",
     "CPSII 在肝細胞粒線體基質，是尿素循環（urea cycle）中主要的調控酵素",
-    "兩者催化的反應都是 HCO3–＋NH4+＋2 ATP →carbamoyl phosphate＋2 ADP＋Pi"
+    "兩者催化的反應都是 HCO3⁻＋NH4⁺＋2 ATP →carbamoyl phosphate＋2 ADP＋Pi"
    ],
    "a": 0,
    "exp": "✅ (A) 肝細胞同時具備兩者：粒線體基質內的 CPS I 供尿素循環使用，細胞質內的 CPS II 供嘧啶從頭合成使用，兩條路徑各自獨立運作。\n❌ (B) CPS I 只存在於肝與小腸的粒線體，並非大部分細胞都有。\n❌ (C) CPS II 位在細胞質、參與嘧啶合成；尿素循環的限速調控酵素是粒線體內的 CPS I。\n❌ (D) 只有 CPS I 以游離氨為氮源；CPS II 使用的是麩醯胺的醯胺氮。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch.18、Ch.22（Urea cycle；pyrimidine biosynthesis）。"

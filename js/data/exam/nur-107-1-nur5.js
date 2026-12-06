@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['nur-107-1-nur5'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列關於治療注意力不足／過動症藥物 methylphenidate（Ritalin ）的描述，何者正確？",
+   "q": "下列關於治療注意力不足／過動症藥物 methylphenidate（Ritalin®）的描述，何者正確？",
    "o": [
     "可促進多巴胺的釋放",
     "血壓降低為常見的副作用",

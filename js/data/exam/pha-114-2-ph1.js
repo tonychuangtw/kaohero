@@ -273,9 +273,9 @@ window.APP_EXAM_PAPERS['pha-114-2-ph1'] = {
    "type": "single",
    "q": "關於 acetazolamide 之藥理作用及副作用敘述，何者正確？",
    "o": [
-    "抑制 proximal convoluted tubule 之 carbonic anhydrase-",
-    "抑制 distal convoluted tubule 之 HCO3 reabsorption-",
-    "長期治療需補充 HCO3 ，但易於腎臟形成 calcium chloride crystal",
+    "抑制 proximal convoluted tubule 之 carbonic anhydrase",
+    "抑制 distal convoluted tubule 之 HCO3⁻ reabsorption",
+    "長期治療需補充 HCO3⁻，但易於腎臟形成 calcium chloride crystal",
     "能平衡呼吸性酸中毒，可用於預防高山症"
    ],
    "a": 0,
@@ -975,9 +975,9 @@ window.APP_EXAM_PAPERS['pha-114-2-ph1'] = {
    "type": "single",
    "q": "Norethindrone（結構如下圖）有關其黃體素（progestin）活性之敘述，下列何者錯誤？",
    "o": [
-    "Δ4 雙鍵改成Δ5(10) 雙鍵，會失去活性",
-    "C-10 若導入 CH3 ，會具有雄性素的活性",
-    "C-18 之 CH3 改成 C2 H5 ，會提高活性",
+    "Δ⁴ 雙鍵改成Δ⁵⁽¹⁰⁾ 雙鍵，會失去活性",
+    "C-10 若導入 CH3，會具有雄性素的活性",
+    "C-18 之 CH3 改成 C2 H5，會提高活性",
     "C-21 若導入 Cl，會提高活性"
    ],
    "a": 0,
@@ -1088,7 +1088,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph1'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物可與 aromatase inhibitor 併用，用在治療 HER2 轉移性乳癌（HER2 MBC）？",
+   "q": "下列何種藥物可與 aromatase inhibitor 併用，用在治療 HER2⁻轉移性乳癌（HER2⁻ MBC）？",
    "o": [
     "neratinib",
     "trastuzumab",

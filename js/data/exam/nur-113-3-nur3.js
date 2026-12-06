@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['nur-113-3-nur3'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "一位 74 歲男性，因胸痛數次到醫院檢查，檢驗報告 LDH1/LDH2＞1；CK-MB 460 U/L；Troponin I 15.0 ng/mL；K+ 3.0 mEq/dL，有關其檢驗報告的判讀，下列何者正確？",
+   "q": "一位 74 歲男性，因胸痛數次到醫院檢查，檢驗報告 LDH1/LDH2＞1；CK-MB 460 U/L；Troponin I 15.0 ng/mL；K⁺ 3.0 mEq/dL，有關其檢驗報告的判讀，下列何者正確？",
    "o": [
     "LDH1/LDH2＞1 表示無心肌細胞受損",
     "Troponin I 15.0 ng/mL 表示心肌細胞受損",
@@ -469,10 +469,10 @@ window.APP_EXAM_PAPERS['nur-113-3-nur3'] = {
    "type": "single",
    "q": "有關病人的動脈血液氣體分析結果，下列何者應立即報告醫師？",
    "o": [
-    "pH 7.34，PaO2 82 mmHg，PaCO2 40 mmHg，SaO2 97%",
-    "pH 7.35，PaO2 85 mmHg，PaCO2 45 mmHg，SaO2 95%",
-    "pH 7.46，PaO2 90 mmHg，PaCO2 32 mmHg，SaO2 98%",
-    "pH 7.31，PaO2 91 mmHg，PaCO2 50 mmHg，SaO2 96%"
+    "pH 7.34，PaO₂ 82 mmHg，PaCO₂ 40 mmHg，SaO₂ 97%",
+    "pH 7.35，PaO₂ 85 mmHg，PaCO₂ 45 mmHg，SaO₂ 95%",
+    "pH 7.46，PaO₂ 90 mmHg，PaCO₂ 32 mmHg，SaO₂ 98%",
+    "pH 7.31，PaO₂ 91 mmHg，PaCO₂ 50 mmHg，SaO₂ 96%"
    ],
    "a": 3,
    "exp": "✅ (D) pH 7.31 已低於正常且二氧化碳分壓 50 mmHg 升高，屬未代償的呼吸性酸中毒，須立即處理。\n❌ (A) 各項數值皆在正常或接近正常範圍。\n❌ (B) 數值均在正常範圍內。\n❌ (C) pH 7.46 與二氧化碳 32 屬輕度呼吸性鹼中毒，氧合良好，不需緊急處理。\n📚 出處：動脈血液氣體分析的判讀"
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['nur-113-3-nur3'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "有關敗血性休克導致的系統性炎性反應症候群（SIRS）其診斷的四個條件中，需含二項或以上，下列條件何者正確？①體溫大於 38℃或小於 36℃ ②心跳小於 60 次／分 ③呼吸速率大於 20 次／分，或 PaCO2小於 40 mmHg ④白血球大於 12000/uL 或小於 4000/uL",
+   "q": "有關敗血性休克導致的系統性炎性反應症候群（SIRS）其診斷的四個條件中，需含二項或以上，下列條件何者正確？①體溫大於 38℃或小於 36℃ ②心跳小於 60 次／分 ③呼吸速率大於 20 次／分，或 PaCO₂ 小於 40 mmHg ④白血球大於 12000/uL 或小於 4000/uL",
    "o": [
     "①②",
     "①④",

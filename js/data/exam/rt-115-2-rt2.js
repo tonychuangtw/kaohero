@@ -959,7 +959,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt2'] = {
     "肱動脈（brachial artery）",
     "足背動脈（dorsalis pedis artery）",
     "橈動脈（radial artery）",
-    "股動脈（femoral artery）-"
+    "股動脈（femoral artery）"
    ],
    "a": 2,
    "exp": "✅ (C) 成人通常首選橈動脈，因位置表淺、容易觸及與加壓止血，手部通常另有尺動脈提供側枝循環。\n❌ (A) 肱動脈鄰近神經，穿刺風險較高，通常作為替代位置。\n❌ (B) 足背動脈口徑與搏動變異較大，周邊循環不良時更難取樣。\n❌ (D) 股動脈位置較深，出血或血腫較難處理，通常保留給特定情況。\n📚 出處：動脈血液氣體分析－成人動脈採血部位選擇"
@@ -968,7 +968,7 @@ window.APP_EXAM_PAPERS['rt-115-2-rt2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Arterial blood gas analysis 呼吸性酸中毒無代償 HCO3 26 mEq/L，pH 7.30，PCO2 mm Hg 應為何？",
+   "q": "Arterial blood gas analysis 呼吸性酸中毒無代償 HCO3⁻ 26 mEq/L，pH 7.30，PCO2 mm Hg 應為何？",
    "o": [
     "25",
     "35",

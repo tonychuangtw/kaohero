@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt6'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不會在TSIA出現K/A, H2S陽性？",
+   "q": "下列何者不會在TSIA出現K/A, H₂S陽性？",
    "o": [
     "Salmonella spp.",
     "Proteus mirabilis",
@@ -681,7 +681,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt6'] = {
    "o": [
     "A, B, C",
     "M, N, O",
-    "L1, L2, L3",
+    "L₁, L₂, L₃",
     "D-K"
    ],
    "a": 0,
@@ -875,8 +875,8 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt6'] = {
    "type": "single",
    "q": "自動化儀器利用生物冷光法（Bioluminescence）分析細菌的活性，是偵測細菌產生的：",
    "o": [
-    "CO2",
-    "H2O",
+    "CO₂",
+    "H₂O",
     "ATP",
     "pH change"
    ],

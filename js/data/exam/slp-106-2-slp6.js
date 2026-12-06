@@ -704,7 +704,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp6'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Dollaghan（2011）認為成功的實證本位服務（Evidence-Based Practice, E3BP）應具備的三要素之一是運用醫學倫理的四大原則，下列何者不包括在四大原則當中？",
+   "q": "Dollaghan（2011）認為成功的實證本位服務（Evidence-Based Practice, E³BP）應具備的三要素之一是運用醫學倫理的四大原則，下列何者不包括在四大原則當中？",
    "o": [
     "合理原則",
     "自主原則",

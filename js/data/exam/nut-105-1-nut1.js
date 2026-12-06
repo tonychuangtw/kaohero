@@ -108,7 +108,7 @@ window.APP_EXAM_PAPERS['nut-105-1-nut1'] = {
     "促進鈣離子在近側腎小管的吸收",
     "促進鉀離子在近側腎小管的吸收",
     "降低磷酸根離子在遠側腎小管的吸收",
-    "促進 1,25-雙羥維生素 D3（1,25(OH)2D3）之形成"
+    "促進 1,25-雙羥維生素 D₃（1,25(OH)₂D₃）之形成"
    ],
    "a": 3,
    "exp": "✅ (D) 副甲狀腺素作用於近側腎小管，促進1α-羥化酶活性，使維生素D轉為活性型1,25(OH)2D3，間接促進鈣吸收。\n❌ (A) PTH促進鈣在遠側腎小管再吸收，而非近側腎小管，故敘述錯誤。\n❌ (B) PTH主要調節鈣、磷，不促進鉀在近側腎小管吸收。\n❌ (C) PTH抑制磷酸根在近側腎小管再吸收，使尿磷排出增加，非作用於遠側腎小管。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》副甲狀腺素與鈣磷代謝章節。"
@@ -316,8 +316,8 @@ window.APP_EXAM_PAPERS['nut-105-1-nut1'] = {
    "q": "有關巴斯德效應（Pasteur effect）之敘述，下列何者正確？",
    "o": [
     "當血液中 pH 值下降時會減低血紅蛋白（hemoglobin）和氧之結合力",
-    "當細胞中 CO2 濃度增加時會降低血紅蛋白（hemoglobin）和氧之結合力",
-    "當 O2 介入厭氧性細胞時會抑制細胞糖解反應（glycolysis）進行",
+    "當細胞中 CO₂ 濃度增加時會降低血紅蛋白（hemoglobin）和氧之結合力",
+    "當 O₂ 介入厭氧性細胞時會抑制細胞糖解反應（glycolysis）進行",
     "當細胞中 ATP 濃度增高時會抑制細胞糖解反應（glycolysis）進行"
    ],
    "a": 2,
@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['nut-105-1-nut1'] = {
    "type": "single",
    "q": "關於飯後血糖上升，同時脂肪酸的代謝也會受到調節，下列敘述何者錯誤？",
    "o": [
-    "細胞內的［NADH］／［NAD+］比例上升，會抑制 β-羥基乙醯－輔酶 A 去氫酶（β-hydroxyacyl-CoAdehydrogenase）進而抑制脂肪酸的 β-氧化作用",
+    "細胞內的［NADH］／［NAD⁺］比例上升，會抑制 β-羥基乙醯－輔酶 A 去氫酶（β-hydroxyacyl-CoAdehydrogenase）進而抑制脂肪酸的 β-氧化作用",
     "丙二醯－輔酶 A（malonyl-CoA）的生成會抑制糖解作用之進行，過多的糖可轉成三酸甘油酯貯存起來",
     "胰島素的分泌具有活化乙醯－輔酶 A 羧化酶（acetyl-CoA carboxylase）之作用",
     "肉鹼醯基轉移酶（carnitine acyltransferase）會受抑制，以確保脂肪酸不會進入細胞質而進行氧化反應"
@@ -414,8 +414,8 @@ window.APP_EXAM_PAPERS['nut-105-1-nut1'] = {
    "q": "肝臟可以利用 amino acid oxidase 將 amino acids 轉變成對應的 keto acid，該酵素反應亦會產生下列何種產物？",
    "o": [
     "ATP",
-    "H2O2",
-    "O2",
+    "H₂O₂",
+    "O₂",
     "NADH"
    ],
    "a": 1,
@@ -427,10 +427,10 @@ window.APP_EXAM_PAPERS['nut-105-1-nut1'] = {
    "type": "single",
    "q": "在 pH=13 的鹼性溶液中，glycine 的主要型式為下列何者？",
    "o": [
-    "NH2-CH2-COOH",
-    "NH2-CH2-COO-",
-    "NH3+-CH2-COOH",
-    "NH3+-CH2-COO-"
+    "NH₂-CH₂-COOH",
+    "NH₂-CH₂-COO⁻",
+    "NH₃⁺-CH₂-COOH",
+    "NH₃⁺-CH₂-COO⁻"
    ],
    "a": 1,
    "exp": "✅ (B) 在 pH=13 強鹼環境中，glycine 的羧基（-COOH）完全解離成 -COO-，而胺基（-NH3+）之 pKa 約為 9.6，鹼性下會去質子化成 -NH2，故主要型式為 NH2-CH2-COO-。\n❌ (A) NH2-CH2-COOH 之羧基未解離，僅存在於強酸環境。\n❌ (C) NH3+-CH2-COOH 為完全質子化之中性型式，僅存在於極酸環境。\n❌ (D) NH3+-CH2-COO- 為等電點附近的兩性離子（zwitterion），pH=13 時胺基已去質子化。\n📚 出處：Lehninger《Principles of Biochemistry》胺基酸酸鹼性質章節；Harper's《Biochemistry》Amino Acids 單元。"

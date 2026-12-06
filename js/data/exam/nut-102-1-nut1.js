@@ -262,7 +262,7 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
     "中樞化學感受器（central chemoreceptors）位於橋腦（pons）",
     "中樞化學感受器對血液中氫離子濃度很敏感",
     "管控呼吸的神經元主要在延髓",
-    "週邊化學感受器（peripheral chemoreceptors）只對血液中CO2的變化敏感"
+    "週邊化學感受器（peripheral chemoreceptors）只對血液中CO₂的變化敏感"
    ],
    "a": 2,
    "exp": "✅ (C) 控制呼吸節律的神經元（如 DRG、VRG 及前包辛格複合體）主要位於延髓，故本敘述正確。\n❌ (A) 中樞化學感受器位於延髓腹外側，而非橋腦。\n❌ (B) 中樞化學感受器主要對腦脊髓液中 H⁺（間接反映 CO₂）敏感，對血液 H⁺ 不敏感（H⁺ 不易通過血腦屏障）。\n❌ (D) 週邊化學感受器（頸動脈體、主動脈體）對 PO₂、PCO₂ 及 H⁺ 變化均有反應，非只對 CO₂ 敏感。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》呼吸調節與化學感受器章節。"
@@ -399,10 +399,10 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "type": "single",
    "q": "激烈運動時，骨骼肌細胞在下列那一種情況下可加速丙酮酸（pyruvate）還原為乳酸（lactate）？",
    "o": [
-    "骨骼肌NAD+/NADH比值上升時",
-    "肝臟NAD+/NADH比值上升時",
-    "骨骼肌NAD+/NADH比值下降時",
-    "肝臟NAD+/NADH比值下降時"
+    "骨骼肌NAD⁺/NADH比值上升時",
+    "肝臟NAD⁺/NADH比值上升時",
+    "骨骼肌NAD⁺/NADH比值下降時",
+    "肝臟NAD⁺/NADH比值下降時"
    ],
    "a": 2,
    "exp": "✅ (C) 激烈運動時骨骼肌處於缺氧，電子傳遞受阻使 NADH 累積、NAD+ 減少，NAD+/NADH 比值下降，此時乳酸脫氫酶（LDH）催化丙酮酸還原為乳酸，以再生 NAD+ 維持糖解進行。\n❌ (A) 骨骼肌 NAD+/NADH 比值上升表示氧化充足，傾向丙酮酸進入 TCA 循環而非還原為乳酸。\n❌ (B) 肝臟 NAD+/NADH 比值上升與骨骼肌局部丙酮酸還原無直接因果關係。\n❌ (D) 肝臟 NAD+/NADH 比值下降主要影響肝內代謝（如糖質新生），非骨骼肌丙酮酸還原的調控點。\n📚 出處：Lehninger《Principles of Biochemistry》糖解與乳酸發酵章節；Guyton & Hall 肌肉代謝單元。"
@@ -441,7 +441,7 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "type": "single",
    "q": "有關電子傳遞之敘述，下列何者正確？",
    "o": [
-    "O2直接氧化cytochrome c",
+    "O₂直接氧化cytochrome c",
     "succinate dehydrogenase 直接還原 cytochrome c",
     "電子傳遞是從具較低標準還原電位（standard reduction potential）的化合物流向電位較高的化合物",
     "carbon monoxide 可抑制電子傳遞，但不會抑制 ATP 合成"
@@ -526,9 +526,9 @@ window.APP_EXAM_PAPERS['nut-102-1-nut1'] = {
    "q": "丙酮酸鹽經氧化脫羧反應產生乙醯輔酶 A，其所需之輔酶與下列那組營養素無關？",
    "o": [
     "lipoic acid & niacin",
-    "vitamin B1 & vitamin B2",
+    "vitamin B₁ & vitamin B₂",
     "pantothenic acid & lipoic acid",
-    "folic acid & vitamin B12"
+    "folic acid & vitamin B₁₂"
    ],
    "a": 3,
    "exp": "✅ (D) 丙酮酸氧化脫羧生成乙醯-CoA 所需的 pyruvate dehydrogenase complex 輔酶包括 thiamine pyrophosphate（B1）、lipoic acid、CoA（pantothenic acid）、FAD（B2）與 NAD（niacin），與葉酸（folic acid）及 B12 無關。\n❌ (A) lipoic acid 與 niacin（NAD）皆為 PDH complex 所需輔酶。\n❌ (B) vitamin B1（TPP）與 vitamin B2（FAD）皆參與 PDH complex。\n❌ (C) pantothenic acid（形成 CoA）與 lipoic acid 皆為 PDH complex 輔酶。\n📚 出處：Lehninger《Principles of Biochemistry》丙酮酸脫氫酶複合體章節；Harper's Biochemistry 維生素與輔酶單元。"

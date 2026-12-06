@@ -735,9 +735,9 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "type": "single",
    "q": "在單一次的動作電位（action potential）期間，相對不反應期（relative refractory period）通常是 指：",
    "o": [
-    "剛開始進行再極化（repolarization）時 +",
-    "電位門控型鈉離子通道（voltage-gated Na channel）主要呈現不活化（inactivated）狀態 +",
-    "電位門控型鉀離子通道（voltage-gated K channel）部分仍維持在開啟狀態",
+    "剛開始進行再極化（repolarization）時",
+    "電位門控型鈉離子通道（voltage-gated Na⁺ channel）主要呈現不活化（inactivated）狀態",
+    "電位門控型鉀離子通道（voltage-gated K⁺ channel）部分仍維持在開啟狀態",
     "給予引發本次動作電位出現的相同刺激強度即可誘發產生新的動作電位"
    ],
    "a": 2,
@@ -887,12 +887,12 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "在正常生理狀態下，腸胃道對於各種電解質（electrolytes）的吸收或分泌，下列敘述何者最適當？ -",
+   "q": "在正常生理狀態下，腸胃道對於各種電解質（electrolytes）的吸收或分泌，下列敘述何者最適當？",
    "o": [
-    "氯離子（Cl ）於小腸與大腸以主動運輸（active transport）吸收 +",
-    "氫離子（H ）於小腸以主動運輸（active transport）分泌 +",
-    "鈉離子（Na ）於小腸與葡萄糖反向交換（exchange）而分泌 2+",
-    "鈣離子（Ca ）於小腸以主動運輸（active transport）吸收"
+    "氯離子（Cl⁻）於小腸與大腸以主動運輸（active transport）吸收",
+    "氫離子（H⁺）於小腸以主動運輸（active transport）分泌",
+    "鈉離子（Na⁺）於小腸與葡萄糖反向交換（exchange）而分泌",
+    "鈣離子（Ca²⁺）於小腸以主動運輸（active transport）吸收"
    ],
    "a": 3,
    "exp": "✅ (D) 鈣離子於小腸以主動運輸吸收：十二指腸與空腸近端經頂膜 TRPV6 進入、胞內 calbindin 運送、基底側 PMCA1b／NCX1 主動泵出，全程受活性維生素 D（1,25-(OH)₂D₃）調控，屬跨細胞主動運輸。\n❌ (A) 氯離子於小腸與大腸以主動運輸吸收：氯離子多為被動吸收（跟隨鈉的電位梯度）或經 Cl⁻/HCO₃⁻ 交換，非主動運輸。\n❌ (B) 氫離子於小腸以主動運輸分泌：以 H⁺-K⁺-ATPase 主動分泌氫離子的是胃壁細胞，小腸並非分泌氫離子的部位。\n❌ (C) 鈉離子於小腸與葡萄糖反向交換而分泌：小腸的 SGLT1 是鈉與葡萄糖「同向共同運輸」而且是「吸收」，方向與機制皆錯。\n📚 出處：Boron & Boulpaep《Medical Physiology》第 3 版，腸道吸收章；Guyton & Hall《Textbook of Medical Physiology》第 14 版。"
@@ -1223,12 +1223,12 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "n": 87,
    "pt": 1,
    "type": "single",
-   "q": "當氟代去氧葡萄糖（[ F]2-fluoro-2-deoxyglucose）進入癌細胞後，經醣類代謝後，產生何種產物，以供正 子斷層造影（positron emission tomography）檢測之用？ 18",
+   "q": "當氟代去氧葡萄糖（[¹⁸F]2-fluoro-2-deoxyglucose）進入癌細胞後，經醣類代謝後，產生何種產物，以供正 子斷層造影（positron emission tomography）檢測之用？",
    "o": [
-    "氟代羥基葡萄糖（[ F]2-fluoro-2-hydroxyglucose） 18",
-    "6-磷酸氟代去氧葡萄糖（[ F]6-phospho-2-fluoro-2-deoxyglucose） 18",
-    "6-磷酸氟代葡萄糖（[ F]6-phospho-2-fluoro-2-glucose） 18",
-    "1,6-雙磷酸氟代去氧葡萄糖（[ F]1,6-bisphospho-2-fluoro-2-deoxyglucose）"
+    "氟代羥基葡萄糖（[¹⁸F]2-fluoro-2-hydroxyglucose）",
+    "6-磷酸氟代去氧葡萄糖（[¹⁸F]6-phospho-2-fluoro-2-deoxyglucose）",
+    "6-磷酸氟代葡萄糖（[¹⁸F]6-phospho-2-fluoro-2-glucose）",
+    "1,6-雙磷酸氟代去氧葡萄糖（[¹⁸F]1,6-bisphospho-2-fluoro-2-deoxyglucose）"
    ],
    "a": 1,
    "exp": "✅ (B) 6-磷酸氟代去氧葡萄糖：FDG 經 GLUT 運輸進入細胞後被己糖激酶磷酸化成 FDG-6-磷酸；因為 2 號碳的羥基被氟取代，無法再進入下一步異構化反應，於是「代謝陷捕」（metabolic trapping）在細胞內累積，讓耗糖旺盛的癌細胞在 PET 上顯影。\n❌ (A) 氟代羥基葡萄糖：FDG 不會被還原回帶羥基的葡萄糖形式。\n❌ (C) 6-磷酸氟代葡萄糖：分子名少了去氧結構，與實際使用的 2-去氧衍生物不符。\n❌ (D) 1,6-雙磷酸氟代去氧葡萄糖：需經磷酸果糖激酶作用，但 FDG-6-磷酸卡在葡萄糖磷酸異構酶這一步，走不到雙磷酸階段。\n📚 出處：Lehninger《Principles of Biochemistry》第 8 版，醣解作用章；Mettler《Essentials of Nuclear Medicine and Molecular Imaging》第 7 版 FDG-PET 原理。"
@@ -1368,7 +1368,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
     "上游轉錄因子 p53 活化，進而刺激 p21 的轉錄（transcription）",
     "p21 從 CDK2/cyclin E 複合體脫離",
     "活化的 CDK2∕cyclin E 複合體磷酸化 pRb，使之與 E2F 分離",
-    "被活化的 E2F 轉錄因子促使參與 DNA 合成之相關基因被轉錄 32"
+    "被活化的 E2F 轉錄因子促使參與 DNA 合成之相關基因被轉錄"
    ],
    "a": 0,
    "exp": "✅ (A) p53 活化並刺激 p21 的轉錄（無助於進入 S 期）：p21 是 CDK 抑制蛋白，會結合並抑制 CDK2/cyclin E，使細胞停在 G1 檢查點——這是 DNA 受損時的煞車機制，方向與進入 S 期相反。\n❌ (B) p21 從 CDK2/cyclin E 複合體脫離：解除抑制後 CDK2 才能作用，有助於推進 G1/S。\n❌ (C) 活化的 CDK2/cyclin E 磷酸化 pRb 使其與 E2F 分離：正是 G1/S 轉換的核心事件，釋出 E2F。\n❌ (D) 活化的 E2F 促使 DNA 合成相關基因轉錄：E2F 誘導 DNA 聚合酶、胸苷激酶、cyclin A 等，直接啟動 S 期。\n📚 出處：Alberts《Molecular Biology of the Cell》第 7 版，細胞週期章；Weinberg《The Biology of Cancer》第 2 版 pRb-E2F 路徑。"
@@ -1377,11 +1377,11 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "n": 98,
    "pt": 1,
    "type": "single",
-   "q": "如果想要製作標記具有放射性之 P 的基因片段探針（probe），通常會利用 DNA 聚合酶（DNA polymerase） 32 來合成此片段 ，進行該反應時需加入下列何種 P-dATP 材料來進行標記？ 32",
+   "q": "如果想要製作標記具有放射性之 ³²P 的基因片段探針（probe），通常會利用 DNA 聚合酶（DNA polymerase） 來合成此片段，進行該反應時需加入下列何種 ³²P-dATP 材料來進行標記？",
    "o": [
-    "α- P-dATP 32",
-    "β- P-dATP 32",
-    "γ- P-dATP",
+    "α-³²P-dATP",
+    "β-³²P-dATP",
+    "γ-³²P-dATP",
     "ATP"
    ],
    "a": 0,

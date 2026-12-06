@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raib006'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "將八進位數字（0475）8 轉換為十六進位其結果應為何？",
+   "q": "將八進位數字（0475）₈ 轉換為十六進位其結果應為何？",
    "o": [
     "23F",
     "13D",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raib006'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下圖表示 4×4 乘法器（4×4 multiplier）之部分積（partial products），其具有 2 個 4 位元的輸入變數(x3x2x1x0)2 與(y3y2y1y0)2，試問下列敘述何者錯誤？x3y0 x2y0 x1y0 x0y0x3y1 x2y1 x1y1 x0y1x3y2 x2y2 x1y2 x0y2x3y3 x2y3 x1y3 x0y3",
+   "q": "下圖表示 4×4 乘法器（4×4 multiplier）之部分積（partial products），其具有 2 個 4 位元的輸入變數(x₃x₂x₁x₀)₂ 與(y₃y₂y₁y₀)₂，試問下列敘述何者錯誤？x₃y₀ x₂y₀ x₁y₀ x₀y₀ x₃y₁ x₂y₁ x₁y₁ x₀y₁ x₃y₂ x₂y₂ x₁y₂ x₀y₂ x₃y₃ x₂y₃ x₁y₃ x₀y₃",
    "o": [
     "此乘法器為無號數（unsigned）乘法器",
     "此乘法器為浮點（floating-point）乘法器",
@@ -216,7 +216,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raib006'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "程式 A 之時間複雜度為 Θ(n )，而程式 B 之時間複雜度為 Θ(n lg n)。下列敘述何者正確？",
+   "q": "程式 A 之時間複雜度為 Θ(n²)，而程式 B 之時間複雜度為 Θ(n lg n)。下列敘述何者正確？",
    "o": [
     "當 n 很大時，執行程式 B 會比執行程式 A 花更多的時間",
     "程式 B 比程式 A 擁有較低的時間複雜度",

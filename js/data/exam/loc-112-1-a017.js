@@ -126,7 +126,7 @@ window.APP_EXAM_PAPERS['loc-112-1-a017'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列子集合何者為 R 3 的子空間（subspace）？",
+   "q": "下列子集合何者為 R³ 的子空間（subspace）？",
    "o": [
     "{( a, b, a + 2b) | a, b ∈ R}",
     "{(0, a, a 2 ) | a ∈ R}",

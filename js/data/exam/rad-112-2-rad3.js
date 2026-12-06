@@ -332,7 +332,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad3'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下圖為距離 50 cm 處球管輸出量（tube output）與管電壓（kVp）對應圖，在 26 kVp 與 100 mA（Mo/Mo）條件下，距離 60 cm 處中每單位時間下的空氣克馬（air kerma）約為多少 mGy / sec？（在空氣中，1 C = 33.85 J；1R = 2.58 × 10-4 C/kg）",
+   "q": "下圖為距離 50 cm 處球管輸出量（tube output）與管電壓（kVp）對應圖，在 26 kVp 與 100 mA（Mo/Mo）條件下，距離 60 cm 處中每單位時間下的空氣克馬（air kerma）約為多少 mGy / sec？（在空氣中，1 C = 33.85 J；1R = 2.58 × 10⁻⁴ C/kg）",
    "o": [
     "1",
     "10",
@@ -744,9 +744,9 @@ window.APP_EXAM_PAPERS['rad-112-2-rad3'] = {
    "q": "為使質子射束在射束傳導系統（beam transport system）內偏轉，應使用下列何種電磁鐵？",
    "o": [
     "掃描磁鐵（scanning magnet）",
-    "四極磁鐵（quadrupole magnet ）",
+    "四極磁鐵（quadrupole magnet）",
     "搖擺磁鐵（wobbling magnet）",
-    "二極磁鐵（dipole magnet）6 -1 -1"
+    "二極磁鐵（dipole magnet）"
    ],
    "a": 3,
    "exp": "✅ (D) 二極磁鐵在束線中提供橫向磁場，運動中的質子受洛倫茲力而彎轉，可沿設計的彎曲路徑傳輸。\n❌ (A) 掃描磁鐵用於改變筆尖射束在照射平面上的位置。\n❌ (B) 四極磁鐵主要調整束流的聚焦與發散。\n❌ (C) 搖擺磁鐵使束斑週期性掃動，主要用於展寬照野。\n📚 出處：質子治療物理「束線傳輸、二極彎轉與四極聚焦」"
@@ -815,10 +815,10 @@ window.APP_EXAM_PAPERS['rad-112-2-rad3'] = {
    "type": "single",
    "q": "HDR 設備最常用到的射源為：",
    "o": [
-    "137Cs",
-    "192Ir",
-    "60Co",
-    "226Ra"
+    "¹³⁷Cs",
+    "¹⁹²Ir",
+    "⁶⁰Co",
+    "²²⁶Ra"
    ],
    "a": 1,
    "exp": "✅ (B) 銥-192 可製成體積小、活度高的密封射源，適合在遙控後荷設備的細導管內移動，是高劑量率近接治療的常用射源。\n❌ (A) 銫-137 傳統上主要用於低劑量率腔內治療。\n❌ (C) 鈷-60 也有高劑量率後荷設備採用，但本題問的是最常用者。\n❌ (D) 鐳-226 是早期近接治療射源，後來已由其他核種取代。\n📚 出處：放射治療物理「高劑量率後荷式近接治療射源」"
@@ -830,9 +830,9 @@ window.APP_EXAM_PAPERS['rad-112-2-rad3'] = {
    "q": "下列何者不適用於永久性植入（permanent implant）？",
    "o": [
     "125I",
-    "Pd",
-    "Au",
-    "137Cs"
+    "¹⁰³Pd",
+    "¹⁹⁸Au",
+    "¹³⁷Cs"
    ],
    "a": 3
   },
@@ -930,10 +930,10 @@ window.APP_EXAM_PAPERS['rad-112-2-rad3'] = {
    "type": "single",
    "q": "下列何者未曾被用來當作體外治療射束射源的核種？",
    "o": [
-    "60Co",
-    "226Ra",
-    "137Cs",
-    "103Pd"
+    "⁶⁰Co",
+    "²²⁶Ra",
+    "¹³⁷Cs",
+    "¹⁰³Pd"
    ],
    "a": 3,
    "exp": "✅ (D) 鈀-103 放出的光子能量低、在組織內的有效作用距離短，典型用途為永久植入種子，並非常規或歷史上的體外遠隔治療射源。\n❌ (A) 鈷-60 的高能加馬射線曾廣泛用於體外遠隔治療。\n❌ (B) 鐳-226 除近接治療外，早期也曾用於體外遠距鐳治療。\n❌ (C) 銫-137 曾製成遠隔治療機射源，雖不如鈷-60 普及，仍屬曾用核種。\n📚 出處：放射治療物理「歷史遠隔治療射源與永久植入種子」"
@@ -942,7 +942,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad3'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "某輻射偵檢器對 137Cs（photopeak 為 662 keV）的全寬半高（FWHM）為 55 keV，則其能量解析力（energyresolution）為多少%？",
+   "q": "某輻射偵檢器對 ¹³⁷Cs（photopeak 為 662 keV）的全寬半高（FWHM）為 55 keV，則其能量解析力（energyresolution）為多少%？",
    "o": [
     "8.3",
     "20",
@@ -1028,12 +1028,12 @@ window.APP_EXAM_PAPERS['rad-112-2-rad3'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "利用平行孔準直儀，進行 99mTc-DMSA 腎臟 SPECT 造影，圈選 VOI，圈得 7,500 個 voxels，腎皮質 VOI 的總體積最接近下列何者？（掃描條件：FOV=512 mm，matrix size=128×128, zoom=1.0，重建成 cubic voxel）",
+   "q": "利用平行孔準直儀，進行 ⁹⁹ᵐTc-DMSA 腎臟 SPECT 造影，圈選 VOI，圈得 7,500 個 voxels，腎皮質 VOI 的總體積最接近下列何者？（掃描條件：FOV=512 mm，matrix size=128×128, zoom=1.0，重建成 cubic voxel）",
    "o": [
-    "480 cm3",
-    "960 cm",
-    "1,200 cm",
-    "2,400 cm3"
+    "480 cm³",
+    "960 cm³",
+    "1,200 cm³",
+    "2,400 cm³"
    ],
    "a": 0
   },
@@ -1057,8 +1057,8 @@ window.APP_EXAM_PAPERS['rad-112-2-rad3'] = {
    "q": "下列那一個正子核種（positron emitting nuclides）的半衰期最短？",
    "o": [
     "18F",
-    "68Ga",
-    "82Rb",
+    "⁶⁸Ga",
+    "⁸²Rb",
     "15O"
    ],
    "a": 2,
@@ -1084,10 +1084,10 @@ window.APP_EXAM_PAPERS['rad-112-2-rad3'] = {
    "type": "single",
    "q": "下列何者是正子心臟肌肉代謝（myocardial metabolism）檢查的核醫藥物？",
    "o": [
-    "[13N]H3",
-    "[11C]-methionine",
-    "[11C]-acetate",
-    "H2[15O]"
+    "[¹³N]H3",
+    "[¹¹C]-methionine",
+    "[¹¹C]-acetate",
+    "H2[¹⁵O]"
    ],
    "a": 2,
    "exp": "✅ (C) 碳-11 乙酸進入心肌後轉為乙醯輔酶 A，參與三羧酸循環。其心肌清除速率可用來評估氧化代謝。\n❌ (A) 氮-13 氨的心臟 PET 主要用途為心肌灌流評估。\n❌ (B) 碳-11 甲硫胺酸主要反映胺基酸攝取與利用，常見於腫瘤影像。\n❌ (D) 氧-15 水可自由擴散，主要用來定量心肌血流。\n📚 出處：心臟核醫「PET 心肌灌流與碳-11 乙酸氧化代謝造影」"

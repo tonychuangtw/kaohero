@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph2'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "某溶液含有 6.6×10 M sodium acetate 及 3.3×10 M acetic acid，則此溶液之 pH 值約為多少？（aceticacid 之 pKa 為 4.74）",
+   "q": "某溶液含有 6.6×10⁻² M sodium acetate 及 3.3×10⁻² M acetic acid，則此溶液之 pH 值約為多少？（aceticacid 之 pKa 為 4.74）",
    "o": [
     "5.04",
     "4.47",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph2'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "在烯烴的 H NMR 圖譜中，trans 位向雙氫原子的偶合常數為多少 Hz？",
+   "q": "在烯烴的 ¹H NMR 圖譜中，trans 位向雙氫原子的偶合常數為多少 Hz？",
    "o": [
     "12～18",
     "6～10",
@@ -217,8 +217,8 @@ window.APP_EXAM_PAPERS['pha-115-1-ph2'] = {
    "type": "single",
    "q": "關於大氣壓化學游離法（APCI）的敘述，下列何者錯誤？",
    "o": [
-    "分析物在游離前，必須先氣化+ +",
-    "離子化過程會先產生如 H3O 和 N2 ，再將其電荷轉移到分析物",
+    "分析物在游離前，必須先氣化",
+    "離子化過程會先產生如 H3O⁺和 N2⁺，再將其電荷轉移到分析物",
     "APCI 在藥物分析的使用普及度較電灑法（ESI）低",
     "APCI 較適用於分析高極性的化合物"
    ],
@@ -288,7 +288,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph2'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個化合物的 H NMR 訊號最接近苯（benzene）上氫的訊號？",
+   "q": "下列那一個化合物的 ¹H NMR 訊號最接近苯（benzene）上氫的訊號？",
    "o": [
     "CH4",
     "CH2Cl2",
@@ -626,7 +626,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph2'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列有關∆ -tetrahydrocannabinol 藥理作用的敘述，何者正確？①可用於抑制化學療法引起之嘔吐 ②可抑制化學療法引起之落髮 ③具止痛作用，但易引起失眠 ④可促進 AIDS 病人之食慾",
+   "q": "下列有關∆⁹-tetrahydrocannabinol 藥理作用的敘述，何者正確？①可用於抑制化學療法引起之嘔吐 ②可抑制化學療法引起之落髮 ③具止痛作用，但易引起失眠 ④可促進 AIDS 病人之食慾",
    "o": [
     "①②",
     "①④",

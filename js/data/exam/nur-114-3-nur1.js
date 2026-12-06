@@ -301,9 +301,9 @@ window.APP_EXAM_PAPERS['nur-114-3-nur1'] = {
    "type": "single",
    "q": "有關發炎反應的媒介物（mediators of inflammation），下列何者不是花生四烯酸（arachidonic acid）的代謝物？",
    "o": [
-    "血栓素 A2（thromboxane A2）",
-    "前列腺素 D2（prostaglandin D2）",
-    "白三烯素 D4（leukotriene D4）",
+    "血栓素 A₂（thromboxane A₂）",
+    "前列腺素 D₂（prostaglandin D₂）",
+    "白三烯素 D₄（leukotriene D₄）",
     "組織胺（histamine）"
    ],
    "a": 3,
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['nur-114-3-nur1'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "面對胞外細菌感染時，下列那種效應 CD4 T 細胞對強化嗜中性球驅化反應貢獻較大？+",
+   "q": "面對胞外細菌感染時，下列那種效應 CD4⁺T 細胞對強化嗜中性球驅化反應貢獻較大？",
    "o": [
     "TH1",
     "TH2",

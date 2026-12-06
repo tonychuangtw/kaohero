@@ -986,11 +986,11 @@ window.APP_EXAM_PAPERS['ot-115-2-ot1'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "血液二氧化碳分壓（PCO2）上升後可能造成下列何種現象？+",
+   "q": "血液二氧化碳分壓（PCO2）上升後可能造成下列何種現象？",
    "o": [
-    "動脈血（arterial）氫離子濃度（proton, H ）下降",
-    "周邊化學受器（peripheral chemoreceptors）放電（firing）降低+",
-    "腦中細胞外液（extracellular fluid）氫離子濃度（proton, H ）上升",
+    "動脈血（arterial）氫離子濃度（proton, H⁺）下降",
+    "周邊化學受器（peripheral chemoreceptors）放電（firing）降低",
+    "腦中細胞外液（extracellular fluid）氫離子濃度（proton, H⁺）上升",
     "抑制呼吸頻率（respiratory frequency）"
    ],
    "a": 2,
@@ -1114,10 +1114,10 @@ window.APP_EXAM_PAPERS['ot-115-2-ot1'] = {
    "type": "single",
    "q": "人體發生呼吸性鹼中毒（respiratory alkalosis）時，腎臟會進行下列何種代償作用（renalcompensation）？",
    "o": [
-    "減少分泌（secrete）氫離子-",
-    "加強再吸收碳酸氫根（HCO3 ）離子-",
-    "加強產生新碳酸氫根（HCO3 ）離子+",
-    "加強分泌銨根（NH4 ）離子"
+    "減少分泌（secrete）氫離子",
+    "加強再吸收碳酸氫根（HCO3⁻）離子",
+    "加強產生新碳酸氫根（HCO3⁻）離子",
+    "加強分泌銨根（NH4⁺）離子"
    ],
    "a": 0,
    "exp": "✅ (A) 呼吸性鹼中毒時血液PCO2過低、H+減少，腎臟代償為減少氫離子分泌並增加碳酸氫根排泄，以降低血中碳酸氫根、恢復酸鹼平衡，故(A)正確。\n❌ (B) 加強再吸收碳酸氫根會使鹼中毒更嚴重，方向錯誤。\n❌ (C) 加強產生新碳酸氫根同樣加重鹼中毒。\n❌ (D) 加強分泌銨根為代謝性酸中毒的代償方式。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》第13版，酸鹼平衡與腎臟代償章節。"

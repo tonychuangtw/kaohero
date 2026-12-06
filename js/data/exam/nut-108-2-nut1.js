@@ -357,10 +357,10 @@ window.APP_EXAM_PAPERS['nut-108-2-nut1'] = {
    "type": "single",
    "q": "下列何者不是花生四烯酸（arachidonic acid）的代謝衍生物？",
    "o": [
-    "PGE 2",
-    "TXA 2",
-    "LTC 3",
-    "LTD 4"
+    "PGE₂",
+    "TXA₂",
+    "LTC₃",
+    "LTD₄"
    ],
    "a": 2,
    "exp": "✅ (C) LTC3 屬白三烯素，但其骨架來自 3 系列（由 EPA 衍生），並非花生四烯酸（20:4）之衍生物。\n❌ (A) PGE2 由花生四烯酸經環氧化酶（COX）生成，為正確衍生物。\n❌ (B) TXA2 由花生四烯酸經 COX 生成，為正確衍生物。\n❌ (D) LTD4 為半胱胺酸白三烯素，由花生四烯酸經脂氧合酶（LOX）生成，屬正確衍生物。\n📚 出處：Lehninger《Principles of Biochemistry》脂質訊息傳遞章節；Harper's Biochemistry 花生四烯酸代謝。"
@@ -414,8 +414,8 @@ window.APP_EXAM_PAPERS['nut-108-2-nut1'] = {
    "q": "關於奇數碳與偶數碳脂肪酸在氧化過程中的異同點比較，下列敘述何者錯誤？",
    "o": [
     "兩者皆可氧化生成乙醯輔酶 A（acetyl-CoA）",
-    "兩者皆可生成FADH 2 及NADH",
-    "前者會產生丙醯輔酶A（propionyl-CoA），而且需要生物素與維生素B 12 的參與",
+    "兩者皆可生成FADH₂ 及NADH",
+    "前者會產生丙醯輔酶A（propionyl-CoA），而且需要生物素與維生素B₁₂ 的參與",
     "後者的氧化產物通常需藉由生成琥珀醯輔酶 A（succinyl-CoA）後進入 TCA cycle"
    ],
    "a": 3,
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['nut-108-2-nut1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列何種胺基酸可提供銨離子（ammonium ion, NH 4 +）做為胺基酸合成的氮原子來源？",
+   "q": "下列何種胺基酸可提供銨離子（ammonium ion, NH₄⁺）做為胺基酸合成的氮原子來源？",
    "o": [
     "酥胺酸（threonine）",
     "半胱胺酸（cysteine）",
@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['nut-108-2-nut1'] = {
    "type": "single",
    "q": "電子傳遞鏈中電子的最終接受者（electron acceptor）是下列何者？",
    "o": [
-    "O 2 分子",
+    "O₂ 分子",
     "細胞色素c（cytochrome c）",
     "水",
     "輔酶 Q（coenzyme Q）"

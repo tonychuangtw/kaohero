@@ -866,7 +866,7 @@ window.APP_EXAM_PAPERS['rad-115-2-rad4'] = {
    "q": "關於 diffusion tensor imaging（DTI）的敘述，下列何者正確？",
    "o": [
     "有三個方向以上的 echo planar imaging（EPI）就可以做出來",
-    "腦部 DTI 通常 b 值取 0 和 500 s/mm 即可",
+    "腦部 DTI 通常 b 值取 0 和 500 s/mm²即可",
     "fractional anisotropy（FA）map 上測量到數值接近 1，代表方向性很強",
     "無法組出 apparent diffusion coefficient（ADC）map"
    ],

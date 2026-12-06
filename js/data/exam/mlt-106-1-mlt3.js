@@ -63,10 +63,10 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt3'] = {
    "type": "single",
    "q": "進行一次三羧酸循環（TCA cycle）所得到的直接產物，下列何者錯誤？",
    "o": [
-    "3分子（NADH＋H+）",
-    "1分子FADH2",
+    "3分子（NADH＋H⁺）",
+    "1分子FADH₂",
     "12分子ATP",
-    "2分子CO2"
+    "2分子CO₂"
    ],
    "a": 2,
    "exp": "✅ (C) 一次 TCA cycle 產生 3 NADH、1 FADH2、1 GTP 及 2 CO2，經氧化磷酸化共約 10～12 ATP；但「12 分子 ATP」並非 TCA cycle 直接產物，而是經電子傳遞鏈後總結算，故本題以「直接產物」判 C 錯誤。\n❌ (A) 每次循環產生 3 分子 NADH 正確。\n❌ (B) 產生 1 分子 FADH2 正確。\n❌ (D) 產生 2 分子 CO2 正確。\n📚 出處：Lehninger 生物化學「檸檬酸循環」章節"
@@ -273,10 +273,10 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt3'] = {
    "type": "single",
    "q": "下列公式中，何者可以計算血清滲透壓（osmolality）？",
    "o": [
-    "[Na+]－([Cl-]＋[HCO3-])",
-    "[Na+]＋2 × ([glucose]－100)/100",
-    "[Na+]＋[BUN]/2.8＋[EtOH]/4.6",
-    "2 × [Na+]＋[glucose]/18＋[BUN]/2.8"
+    "[Na⁺]－([Cl⁻]＋[HCO₃⁻])",
+    "[Na⁺]＋2 × ([glucose]－100)/100",
+    "[Na⁺]＋[BUN]/2.8＋[EtOH]/4.6",
+    "2 × [Na⁺]＋[glucose]/18＋[BUN]/2.8"
    ],
    "a": 3,
    "exp": "✅ (D) 血清滲透壓常用公式：2×[Na+]＋[glucose]/18＋[BUN]/2.8（單位 mOsm/kg），選項 D 正確。\n❌ (A) 為陰離子間隙（anion gap）公式。\n❌ (B) 公式錯誤，非標準滲透壓計算。\n❌ (C) 混入 BUN/2.8 與 EtOH/4.6 但缺少 2×[Na+]，不符標準公式。\n📚 出處：臨床生化學「血清滲透壓計算公式：2[Na+] + glucose/18 + BUN/2.8」"
@@ -289,7 +289,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt3'] = {
    "o": [
     "其概念為一個酵素分子在一定時間內可將受質轉變為產物的受質數量",
     "即為轉換數（turnover number）",
-    "k cat的單位是秒分之一（sec-1）",
+    "k cat的單位是秒分之一（sec⁻¹）",
     "會隨著酵素濃度而改變"
    ],
    "a": 3,
@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt3'] = {
    "type": "single",
    "q": "下列何種維生素的衍生物可作為酵素反應中的電子匯（electron sink），是許多轉胺酶所需要的prosthetic group？",
    "o": [
-    "維生素B1",
+    "維生素B₁",
     "維生素B2",
     "維生素B6",
     "維生素B12"
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt3'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "試劑內容包括LDH，pH9.2緩衝液，hydrazine，以及過量NAD+，則可以用來檢驗？",
+   "q": "試劑內容包括LDH，pH9.2緩衝液，hydrazine，以及過量NAD⁺，則可以用來檢驗？",
    "o": [
     "pyruvate",
     "lactate",
@@ -499,7 +499,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt3'] = {
    "o": [
     "testosterone",
     "insulin-like growth factor-1",
-    "free T4",
+    "free T₄",
     "estradiol"
    ],
    "a": 3,
@@ -654,7 +654,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt3'] = {
     "代表experimental GFR",
     "不需要收集24小時尿液",
     "不需要抽血",
-    "正常人< 60 mL/min/1.73 m2"
+    "正常人< 60 mL/min/1.73 m²"
    ],
    "a": 1,
    "exp": "✅ (B) eGFR 是由血清 creatinine（或 cystatin C）加上年齡、性別等參數以公式估算，不需收集 24 小時尿液，故正確。\n❌ (A) eGFR 的 e 是 estimated（估算），非 experimental。\n❌ (C) eGFR 仍需抽血測 creatinine 等生化值。\n❌ (D) 正常人 eGFR 約 >90 mL/min/1.73 m²，<60 代表腎功能已明顯下降，非正常值。\n📚 出處：KDIGO 慢性腎臟病指引「eGFR 計算與 CKD 分期」"
@@ -680,7 +680,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt3'] = {
    "q": "腎病症候群的病人，下列何種血漿蛋白質會上升？",
    "o": [
     "albumin",
-    "α2-macroglobulin",
+    "α₂-macroglobulin",
     "IgG",
     "transferrin"
    ],
@@ -1015,10 +1015,10 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt3'] = {
    "type": "single",
    "q": "溶血檢體對下列何者造成的檢測誤差最大？",
    "o": [
-    "Na+",
-    "K+",
-    "Cl-",
-    "HCO3-"
+    "Na⁺",
+    "K⁺",
+    "Cl⁻",
+    "HCO₃⁻"
    ],
    "a": 1,
    "exp": "✅ (B) 紅血球內鉀離子濃度遠高於血漿，溶血時細胞內 K+ 大量釋出，使血清鉀明顯偽性上升，是溶血干擾最大的項目。\n❌ (A) 鈉離子主要分布於細胞外，紅血球內含量低，溶血影響相對小。\n❌ (C) 氯離子與血漿濃度相近，溶血干擾不大。\n❌ (D) 碳酸氫根在紅血球內雖有碳酸酐酶，但溶血對其影響較鉀為小，非最大誤差項目。\n📚 出處：臨床生化學「檢體干擾」章節（溶血對電解質測定之影響）"
@@ -1032,7 +1032,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt3'] = {
     "alkalosis",
     "hyperthermia",
     "low 2,3-DPG",
-    "low PCO2"
+    "low PCO₂"
    ],
    "a": 1,
    "exp": "✅ (B) 體溫上升（hyperthermia）會使血紅素與氧的親和力下降，氧解離曲線右移，有利氧釋放至組織。\n❌ (A) 鹼血症（alkalosis）使氫離子減少，血紅素與氧親和力上升，曲線左移。\n❌ (C) 2,3-DPG 降低使血紅素與氧親和力上升，曲線左移。\n❌ (D) PCO2 降低（低碳酸血症）使 pH 上升，親和力上升，曲線左移。\n📚 出處：臨床生化學「氧氣運輸與血紅素」章節（氧解離曲線影響因子）"
@@ -1046,7 +1046,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt3'] = {
     "AFP",
     "inhibin A",
     "PAPP-A",
-    "uE3"
+    "uE₃"
    ],
    "a": 2,
    "exp": "✅ (C) 第一孕期唐氏症篩檢（11～14 週）採用 PAPP-A（妊娠相關血漿蛋白 A）搭配游離 β-hCG 及頸部透明帶，PAPP-A 在唐氏症胎兒母血中下降。\n❌ (A) AFP 用於第二孕期母血篩檢（四指標），非第一孕期主要指標。\n❌ (B) Inhibin A 為第二孕期四指標之一，用於中孕期篩檢。\n❌ (D) uE3（未結合雌三醇）同樣屬於第二孕期三指標或四指標項目。\n📚 出處：臨床生化學「產前篩檢」章節（第一孕期唐氏症篩檢組合）"

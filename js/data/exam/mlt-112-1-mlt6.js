@@ -246,7 +246,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt6'] = {
    "q": "關於 Bacillus cereus 引起之食物中毒，下列敘述何者正確？",
    "o": [
     "分為嘔吐型（emetic form）及腹瀉型（diarrheal form），都與腸毒素有關",
-    "病患糞便檢體中，B. cereus 之濃度在每公克檢體中會小於 105，因此須先利用冷增菌法增菌後，再進行次培養",
+    "病患糞便檢體中，B. cereus 之濃度在每公克檢體中會小於 10⁵，因此須先利用冷增菌法增菌後，再進行次培養",
     "penicillin 通常為治療優先使用藥物",
     "嘔吐型患者不可能伴隨出現腹瀉之症狀"
    ],
@@ -525,10 +525,10 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt6'] = {
    "type": "single",
    "q": "Shigella spp. 的感染劑量（infective dose）最低量約達多少時，就可讓健康成人致病？",
    "o": [
-    "101～102",
-    "103～104",
-    "105～106",
-    "107～108"
+    "10¹～10²",
+    "10³～10⁴",
+    "10⁵～10⁶",
+    "10⁷～10⁸"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：Shigella 感染劑量極低，約 10^1～10^2 個菌即可使健康成人致病，因對胃酸具耐性。\n❌ (B) 10^3～10^4 並非最低感染劑量。\n❌ (C) 10^5～10^6 為一般腸道菌常見之感染劑量，非 Shigella。\n❌ (D) 10^7～10^8 遠高於 Shigella 之最低感染劑量。\n📚 出處：臨床微生物學「Shigella 感染劑量」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Shigella 章節。"

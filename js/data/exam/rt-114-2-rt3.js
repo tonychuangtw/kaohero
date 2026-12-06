@@ -854,7 +854,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt3'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "55 歲體重 48kg 的女性上腹部手術患者，呼吸器設定為 VCV-SIMV mode、潮氣容積 500 mL、呼吸次數 12bpm、FiO2 25%、PEEP 5 cm H2O。ABG's 檢驗值：pH 7.43、PaCO2 46 torr、PaO2 160 torr、HCO3- 26 mEg/L、BE +1mEg/L、SaO2 98%，下列何者為最適當的處置？",
+   "q": "55 歲體重 48kg 的女性上腹部手術患者，呼吸器設定為 VCV-SIMV mode、潮氣容積 500 mL、呼吸次數 12bpm、FiO2 25%、PEEP 5 cm H2O。ABG's 檢驗值：pH 7.43、PaCO2 46 torr、PaO2 160 torr、HCO3⁻ 26 mEg/L、BE +1mEg/L、SaO2 98%，下列何者為最適當的處置？",
    "o": [
     "改為 VCV-AC 通氣模式",
     "維持目前的設定",
@@ -881,7 +881,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt3'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "末梢血管灌流不足的成年病人，但心輸出指數（cardiac index）尚大於 2.2 L/min/m2 時（中度休克），其PtcO2/PaO2 的比值約為：",
+   "q": "末梢血管灌流不足的成年病人，但心輸出指數（cardiac index）尚大於 2.2 L/min/m² 時（中度休克），其PtcO2/PaO2 的比值約為：",
    "o": [
     "1",
     "0.8",

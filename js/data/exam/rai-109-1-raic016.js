@@ -135,7 +135,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "有一雙極接面電晶體，其 IS = 10 A，爾利電壓（Early voltage）VA = 50 V 且 VCEsat = 0.4 V，若室溫-15時其轉導值（transconductance）為 1/26 S，則此電路之偏壓電流 IC 應為多少？",
+   "q": "有一雙極接面電晶體，其 IS = 10⁻¹⁵ A，爾利電壓（Early voltage）VA = 50 V 且 VCEsat = 0.4 V，若室溫時其轉導值（transconductance）為 1/26 S，則此電路之偏壓電流 IC 應為多少？",
    "o": [
     "10 mA",
     "1 mA",
@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "圖中電晶體 M1 之 μnCox(W/L)= 0.5 mA/V2，臨界電壓 VT = 0.8 V，若忽略通道調變效應，下列敘述何者錯誤？5V4 kΩVo1M11 mA-5 V",
+   "q": "圖中電晶體 M1 之 μnCox(W/L)= 0.5 mA/V²，臨界電壓 VT = 0.8 V，若忽略通道調變效應，下列敘述何者錯誤？5V4 kΩVo1M11 mA-5 V",
    "o": [
     "Vo1=1 V",
     "M1 操作在線性區（Linear region）",
@@ -417,7 +417,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "增強型 MOSFET 放大器中 μnCox(W/L)= 4 mA/V2，已知的電阻值分別為 R1 =600 kΩ、R2 =300 kΩ、R3 =2 kΩ 及 R4 =1 kΩ，且測得流經電阻 R3 的直流偏壓電流為 2 mA，當 R3 變為原來的 2 倍時，該放大器小信號之電壓增益變為原來者約多少倍？放大器之偏壓電路可提供該 MOSFET 正確的工作區。VDDR1CGCs voR4R2 R3vi",
+   "q": "增強型 MOSFET 放大器中 μnCox(W/L)= 4 mA/V²，已知的電阻值分別為 R₁ =600 kΩ、R₂ =300 kΩ、R₃ =2 kΩ 及 R₄ =1 kΩ，且測得流經電阻 R₃ 的直流偏壓電流為 2 mA，當 R₃ 變為原來的 2 倍時，該放大器小信號之電壓增益變為原來者約多少倍？放大器之偏壓電路可提供該 MOSFET 正確的工作區。VDDR1CGCs vo R4R2 R₃ vi",
    "o": [
     "0.5 倍",
     "1 倍",
@@ -505,7 +505,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示為一方波產生電路，如果此電路中所有的電阻值都變成原來的 2 倍，則輸出訊號的週期將變成原先的多少倍？RvOC R2R1",
+   "q": "如圖所示為一方波產生電路，如果此電路中所有的電阻值都變成原來的 2 倍，則輸出訊號的週期將變成原先的多少倍？RvOC R₂ R1",
    "o": [
     "1/4",
     "2",
@@ -520,7 +520,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "β1=8 的 p-n-p 電晶體和未知 β2 的 n-p-n 電晶體共同組合之電晶體對，測得該電晶體對之電路等效電流增益大小為 β=135，決定其 n-p-n 電晶體未知的 β2 值約為多少？icβ1=8 icib ibβ2=?",
+   "q": "β₁=8 的 p-n-p 電晶體和未知 β₂ 的 n-p-n 電晶體共同組合之電晶體對，測得該電晶體對之電路等效電流增益大小為 β=135，決定其 n-p-n 電晶體未知的 β₂ 值約為多少？icβ1=8 ic ib ibβ₂=?",
    "o": [
     "17",
     "15",
@@ -580,7 +580,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "如圖振盪器電路中，若 R1＝R2＝R3＝1 kΩ、R4＝29 kΩ 且 C1＝C2＝C3＝0.1 nF，則振盪頻率約為多少？R4C1 C2 C3VoR1 R2 R3",
+   "q": "如圖振盪器電路中，若 R₁＝R₂＝R₃＝1 kΩ、R₄＝29 kΩ 且 C₁＝C₂＝C₃＝0.1 nF，則振盪頻率約為多少？R4C₁ C2 C₃ VoR₁ R₂ R3",
    "o": [
     "450 kHz",
     "550 kHz",

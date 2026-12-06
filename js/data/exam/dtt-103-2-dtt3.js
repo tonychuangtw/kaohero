@@ -1068,8 +1068,8 @@ window.APP_EXAM_PAPERS['dtt-103-2-dtt3'] = {
    "o": [
     "在金屬雷射熔接金屬，其表面光反射率高的，對雷射的吸收率也較高",
     "一般而言雷射的點徑（spot diameter）愈小，熔接變形量也較小",
-    "牙科技師的雷射熔接機種類為 Nd:YAG 及 CO2 雷射，而 YAG 雷射波長較長",
-    "脈衝周波數（pulse frequency）為 4Hz，脈衝能（pulse energy）為 10J，雷射的點徑（spot diameter）為 1 mm，則該雷射熔接的功率密度（power density）為 40W/mm2"
+    "牙科技師的雷射熔接機種類為 Nd:YAG 及 CO₂ 雷射，而 YAG 雷射波長較長",
+    "脈衝周波數（pulse frequency）為 4Hz，脈衝能（pulse energy）為 10J，雷射的點徑（spot diameter）為 1 mm，則該雷射熔接的功率密度（power density）為 40W/mm²"
    ],
    "a": 1,
    "exp": "✅ (B) 在其他條件適當時，較小光點能將加熱集中在接合處，減少周圍金屬受熱膨脹與冷卻收縮造成的變形。\n❌ (A) 不透明金屬反射的光越多，可吸收的雷射能量就越少。\n❌ (C) Nd:YAG 波長約 1.06 μm，CO₂ 雷射約 10.6 μm，後者較長。\n❌ (D) 平均功率為 4×10＝40 W；光點面積為 π×0.5²≈0.785 mm²，平均功率密度約 51 W/mm²。\n📚 出處：牙科雷射熔接的波長、光點面積與平均功率密度"

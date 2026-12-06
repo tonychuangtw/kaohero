@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph5'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "王先生因急性腎衰竭住院，其動脈血氣體（ABG）分析為 pH/PaCO2/HCO3-＝7.30/32/16，下列判斷何者正確？",
+   "q": "王先生因急性腎衰竭住院，其動脈血氣體（ABG）分析為 pH/PaCO2/HCO3⁻＝7.30/32/16，下列判斷何者正確？",
    "o": [
     "呼吸性酸中毒",
     "呼吸性鹼中毒",
@@ -1028,7 +1028,7 @@ window.APP_EXAM_PAPERS['pha-112-1-ph5'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "王小姐 31 歲，剛生完小孩；近日常頭暈虛弱，其 Hgb 7.6 g/dL、Hct 25%、MCV 75 μm3、MCH 20 pg、serumiron 40 μg/dL、serum ferritin 9 μg/mL，依序回答下列三題。王小姐她可能有下列何種類型貧血？",
+   "q": "王小姐 31 歲，剛生完小孩；近日常頭暈虛弱，其 Hgb 7.6 g/dL、Hct 25%、MCV 75 μm³、MCH 20 pg、serumiron 40 μg/dL、serum ferritin 9 μg/mL，依序回答下列三題。王小姐她可能有下列何種類型貧血？",
    "o": [
     "macrocytic and hypochromic anemia",
     "microcytic and hyperchromic anemia",

@@ -107,7 +107,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt4'] = {
    "o": [
     "32P",
     "35S",
-    "51Cr",
+    "⁵¹Cr",
     "125I"
    ],
    "a": 2,

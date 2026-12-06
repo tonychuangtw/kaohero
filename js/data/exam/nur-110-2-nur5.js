@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['nur-110-2-nur5'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "有關抗精神病藥物的敘述，下列何者藥理作用最能歸屬於「第二型及第三型多巴胺特別性接受器阻斷劑（specific D2/D3 antagonist）」？",
+   "q": "有關抗精神病藥物的敘述，下列何者藥理作用最能歸屬於「第二型及第三型多巴胺特別性接受器阻斷劑（specific D₂/D₃ antagonist）」？",
    "o": [
     "Amisulpride（Solian®）",
     "Olanzapine（Zyprexa®）",

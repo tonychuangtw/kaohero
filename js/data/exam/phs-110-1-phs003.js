@@ -390,7 +390,7 @@ window.APP_EXAM_PAPERS['phs-110-1-phs003'] = {
    "type": "single",
    "q": "新冠肺炎（COVID-19）全球疫情嚴重，臺灣 2021 年 4 到 7 月本土疫情傳播，防疫升級為三級警戒，雖然疫苗不足，但透過積極的防疫措施後，疫情得到控制，降回二級警戒。請問對疫情控制的敘述，何者正確？",
    "o": [
-    "COVID-19 的基礎再生數（Basic reproductive number, R0）小於 1",
+    "COVID-19 的基礎再生數（Basic reproductive number, R₀）小於 1",
     "疫情嚴重度降低時，有效再生數（Effective reproductive number, Re）大於 1",
     "群體免疫是這波本土疫情獲得控制的重要原因",
     "COVID-19 為我國第五類法定傳染病"

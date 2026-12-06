@@ -65,7 +65,7 @@ window.APP_EXAM_PAPERS['nut-105-2-nut1'] = {
    "o": [
     "含有膽色素（bilirubin），主要來自於破壞的白血球",
     "含有碳酸氫根，受到胃泌素刺激而分泌",
-    "在迴腸藉由鈉連結運輸蛋白（Na+-coupled transporter）吸收回到肝臟",
+    "在迴腸藉由鈉連結運輸蛋白（Na⁺-coupled transporter）吸收回到肝臟",
     "大部分都由糞便排泄出去"
    ],
    "a": 2,
@@ -176,9 +176,9 @@ window.APP_EXAM_PAPERS['nut-105-2-nut1'] = {
    "q": "有關血管血小板凝集（platelet aggregation）反應的敘述，下列何者錯誤？",
    "o": [
     "正常狀態下，血管內皮細胞分泌一氧化氮（NO）會抑制血小板凝集",
-    "正常狀態下，血管內皮細胞分泌前列腺素 I2（prostaglandin I2）會抑制血小板凝集",
+    "正常狀態下，血管內皮細胞分泌前列腺素 I₂（prostaglandin I₂）會抑制血小板凝集",
     "血管破裂時，三磷酸腺苷（ATP）的產出增加會促進血小板凝集",
-    "血管破裂時，血栓素 A2（thromboxane A2）的產出增加會促進血小板凝集"
+    "血管破裂時，血栓素 A₂（thromboxane A₂）的產出增加會促進血小板凝集"
    ],
    "a": 2,
    "exp": "✅ (C) 血管破裂時，由內皮與血小板釋放的是 ADP（二磷酸腺苷）及血栓素 A2 等，ADP 可促進血小板凝集；ATP 並非促進凝集的主要介質，敘述有誤。\n❌ (A) 內皮細胞分泌的一氧化氮（NO）可抑制血小板凝集，敘述正確。\n❌ (B) 內皮細胞分泌的前列腺素 I2（PGI2）可抑制血小板凝集，敘述正確。\n❌ (D) 血栓素 A2 由活化血小板釋放，可促進血小板凝集與血管收縮，敘述正確。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》止血與血小板功能章節。"
@@ -260,9 +260,9 @@ window.APP_EXAM_PAPERS['nut-105-2-nut1'] = {
    "q": "下列何者為血漿中最主要的緩衝劑（buffer）？",
    "o": [
     "蛋白質",
-    "銨根離子（NH4+）= -",
-    "磷酸根離子（HPO4 ）",
-    "重碳酸根離子（HCO3 ）"
+    "銨根離子（NH₄⁺）",
+    "磷酸根離子（HPO₄⁼）",
+    "重碳酸根離子（HCO₃⁻）"
    ],
    "a": 3,
    "exp": "✅ (D) 血漿中最主要的緩衝系統為重碳酸根／碳酸（HCO3-/H2CO3）系統，因濃度最高且可經肺與腎調節，緩衝能力最強。\n❌ (A) 血漿蛋白質具緩衝能力但含量與效率不及重碳酸根系統。\n❌ (B) 銨根離子主要在腎臟排酸過程形成，非血漿主要緩衝劑。\n❌ (C) 磷酸根緩衝系統濃度低，主要見於細胞內與尿液中。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》酸鹼平衡與緩衝系統章節。"
@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['nut-105-2-nut1'] = {
    "q": "關於長鏈脂肪酸的 β-氧化作用，下列敘述何者錯誤？",
    "o": [
     "反應中所參與的酵素複合物含有生物素",
-    "FADH2 是氧化過程中的電子攜帶者",
+    "FADH₂ 是氧化過程中的電子攜帶者",
     "NADH 是反應過程所需的電子攜帶者",
     "15 個碳的脂肪酸至少會產生一分子的丙醯輔酶 A（propionyl-CoA）"
    ],
@@ -554,7 +554,7 @@ window.APP_EXAM_PAPERS['nut-105-2-nut1'] = {
    "o": [
     "dinitrophenol（DNP）",
     "cyanide",
-    "CO2",
+    "CO₂",
     "methylene blue"
    ],
    "a": 0,
@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['nut-105-2-nut1'] = {
     "acetate/acetyl-CoA",
     "ADP/ATP",
     "succinate/succinyl-CoA",
-    "NAD+/NADH"
+    "NAD⁺/NADH"
    ],
    "a": 3,
    "exp": "✅ (D) 檸檬酸循環受能荷與氧化還原狀態調控，其中 NAD+/NADH 比值為最重要因子：NAD+ 充足時（比值高）促進 isocitrate dehydrogenase、α-KG dehydrogenase 等關鍵酵素活性；NADH 累積則抑制循環。\n❌ (A) acetyl-CoA 為受質供應之一，但其對循環的調控重要性不及 NAD+/NADH 之氧化還原調節。\n❌ (B) ADP/ATP 主要調節呼吸鏈與部分酵素，屬能荷調控，但對 TCA 循環的直接調節地位不如 NAD+/NADH。\n❌ (C) succinate/succinyl-CoA 比值可調節 α-KG dehydrogenase，但非整體循環最重要之調節因子。\n📚 出處：Lehninger《Principles of Biochemistry》檸檬酸循環調控章節。"

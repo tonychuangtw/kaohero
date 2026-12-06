@@ -119,10 +119,10 @@ window.APP_EXAM_PAPERS['slp-104-2-slp1'] = {
    "type": "single",
    "q": "在中音域（modal phonation）中，聲帶振動需要的最小壓力（minimum driving pressure），是多少聲門下壓（subglottal pressure）？",
    "o": [
-    "3-5 cm H2O",
-    "5-8 cm H2O",
-    "8-11 cm H2O",
-    "11-14 cm H2O"
+    "3-5 cm H₂O",
+    "5-8 cm H₂O",
+    "8-11 cm H₂O",
+    "11-14 cm H₂O"
    ],
    "a": 0,
    "exp": "✅ (A) 在舒適音高、正常聲帶狀態下，啟動振動所需的最低聲門下壓約為 3–5 cm H₂O，稱為發聲閾壓。\n❌ (B) 5–8 cm H₂O 接近一般交談時可用的壓力，題目問的是剛能起振的門檻。\n❌ (C) 8–11 cm H₂O 高於典型起振門檻，足以提供更大的發聲驅動力。\n❌ (D) 11–14 cm H₂O 更高，不能代表正常中音域的最低需求。\n📚 出處：發聲空氣動力學｜發聲閾壓與交談聲門下壓"

@@ -345,7 +345,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt2'] = {
    "type": "single",
    "q": "有關淋巴球功能的敘述，下列何者最不適當？",
    "o": [
-    "CD4+ T 細胞可協助 B 細胞產生抗體及協助產生細胞介導性免疫（cell‐mediated immunity）",
+    "CD4⁺ T 細胞可協助 B 細胞產生抗體及協助產生細胞介導性免疫（cell‐mediated immunity）",
     "natural killer（NK）細胞會毒殺 HLA class I 表現低的細胞",
     "natural killer（NK）細胞可藉由 antibody‐dependent cell‐mediated cytotoxicity（ADCC）機制毒殺被抗體結合的細胞",
     "chimeric antigen receptor T（CAR‐T）細胞可同時具有分泌抗體及直接毒殺腫瘤細胞的功能"
@@ -977,7 +977,7 @@ window.APP_EXAM_PAPERS['mlt-114-2-mlt2'] = {
    "type": "single",
    "q": "有關顆粒球濃厚液之輸用，病患必須具備的條件，下列何者不適當？",
    "o": [
-    "顆粒球少於 500/mm3 者",
+    "顆粒球少於 500/mm³ 者",
     "顆粒球功能異常但可用抗生素控制者",
     "感染病情經抗生素治療仍無法穩定，而持續發燒 24～48 小時以上者",
     "造血機能有恢復之可能者"

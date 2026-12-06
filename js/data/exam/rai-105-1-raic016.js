@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "一運算放大器其增益為 3× 10 ，直流供應電壓為±12 V，最大輸出電壓變化範圍為±11.5 V，當其正輸入端與負輸入端電壓分別為 50 μV 和 90 μV，其輸出電壓為何？",
+   "q": "一運算放大器其增益為 3× 10⁵，直流供應電壓為±12 V，最大輸出電壓變化範圍為±11.5 V，當其正輸入端與負輸入端電壓分別為 50 μV 和 90 μV，其輸出電壓為何？",
    "o": [
     "11.5 V",
     "-11.5 V",
@@ -320,7 +320,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
    "o": [
     "BJT 的轉導（Transconductance）gm 比 FET 的轉導大",
     "BJT 的輸出電阻 ro 比 FET 的輸出電阻小",
-    "BJT 的本質增益（Intrinsic Gain）A0 比 FET 的本質增益大",
+    "BJT 的本質增益（Intrinsic Gain）A₀ 比 FET 的本質增益大",
     "BJT 的輸入阻抗 Ri 比 FET 的輸入阻抗小"
    ],
    "a": 1,
@@ -578,7 +578,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "圖示放大器中所有電晶體特性完全相同且匹配，所有電晶體的|VA |=2 V，過驅電壓（Overdrive voltage）|VOV |=|VGS－Vt |=0.2 V，工作電流 ID 皆為 0.2 mA，則輸出阻抗 Ro 約為若干 kΩ？VDDVG4 Q4VG3 Q3voVG2 Q2Rovi Q1",
+   "q": "圖示放大器中所有電晶體特性完全相同且匹配，所有電晶體的|VA |=2 V，過驅電壓（Overdrive voltage）|VOV |=|VGS－Vt |=0.2 V，工作電流 ID 皆為 0.2 mA，則輸出阻抗 Ro 約為若干 kΩ？VDD VG4 Q₄ VG3 Q₃ vo VG2 Q₂ Ro vi Q₁",
    "o": [
     "50",
     "100",

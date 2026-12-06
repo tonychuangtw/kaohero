@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['nur-107-1-nur1'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "主動脈體透過下列何者傳遞血液中 O2 含量變化的訊息？",
+   "q": "主動脈體透過下列何者傳遞血液中 O₂ 含量變化的訊息？",
    "o": [
     "三叉神經",
     "迷走神經",
@@ -262,10 +262,10 @@ window.APP_EXAM_PAPERS['nur-107-1-nur1'] = {
    "type": "single",
    "q": "骨骼肌收縮時的鈣離子是從那種鈣通道釋放出來？",
    "o": [
-    "肌醇三磷酸受體（IP3 receptor）",
+    "肌醇三磷酸受體（IP₃ receptor）",
     "雷恩諾鹼受體（ryanodine receptor）",
     "乙醯膽鹼受體（ACh receptor）",
-    "磷酸脂肌醇二磷酸受體（PIP2 receptor）"
+    "磷酸脂肌醇二磷酸受體（PIP₂ receptor）"
    ],
    "a": 1,
    "exp": "✅ (B) 骨骼肌的橫小管去極化活化 DHP 受體，進而開啟肌漿網上的雷恩諾鹼受體釋出鈣離子。\n❌ (A) IP3 受體主要見於平滑肌與非肌肉細胞。\n❌ (C) 乙醯膽鹼受體位於運動終板，負責啟動肌纖維膜的去極化。\n❌ (D) PIP2 是訊息傳遞的膜脂質，不是鈣通道。\n📚 出處：生理學（興奮收縮偶聯）"
@@ -586,7 +586,7 @@ window.APP_EXAM_PAPERS['nur-107-1-nur1'] = {
    "o": [
     "血清中攜鐵蛋白（transferrin）濃度上升",
     "紅血球的葡萄糖-6-磷酸去氫酶（glucose-6-phosphatedehydrogenase）降低",
-    "血清中 vitamin B12 值降低",
+    "血清中 vitamin B₁₂ 值降低",
     "血清中抗紅血球抗體上升"
    ],
    "a": 2,
@@ -778,7 +778,7 @@ window.APP_EXAM_PAPERS['nur-107-1-nur1'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "有關第一代 H1 組織胺（histamine）受體拮抗劑（如 Chlorpheniramine 與 Diphenhydramine），其主要副作用之敘述，下列何者錯誤？",
+   "q": "有關第一代 H₁ 組織胺（histamine）受體拮抗劑（如 Chlorpheniramine 與 Diphenhydramine），其主要副作用之敘述，下列何者錯誤？",
    "o": [
     "口乾舌燥",
     "嗜睡或精神不濟",

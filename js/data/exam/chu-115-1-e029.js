@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['chu-115-1-e029'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "兩電壓 v1(t) = 8 cos(20πt+13°)及 v2(t) = 4sin(20πt+45°)則兩電壓的相位差為多少度？",
+   "q": "兩電壓 v₁(t) = 8 cos(20πt+13°)及 v₂(t) = 4sin(20πt+45°)則兩電壓的相位差為多少度？",
    "o": [
     "58 度",
     "45 度",
@@ -133,7 +133,7 @@ window.APP_EXAM_PAPERS['chu-115-1-e029'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "一晶片含有 106 個 CMOS 邏輯閘，每個邏輯閘負載電容為 40 fF。該晶片電源為 3.3 V，頻率為 500 MHz，該晶片最大總功率散逸為何？",
+   "q": "一晶片含有 10⁶ 個 CMOS 邏輯閘，每個邏輯閘負載電容為 40 fF。該晶片電源為 3.3 V，頻率為 500 MHz，該晶片最大總功率散逸為何？",
    "o": [
     "0.2178 W",
     "2.178 W",
@@ -323,7 +323,7 @@ window.APP_EXAM_PAPERS['chu-115-1-e029'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示電路，D1 為理想二極體，若脈波 Vi 的工作週期（duty cycle）為 50%且其最大值為 4 V、最小值為 0 V，則 Vo 的平均值為何？",
+   "q": "如圖所示電路，D₁ 為理想二極體，若脈波 Vi 的工作週期（duty cycle）為 50%且其最大值為 4 V、最小值為 0 V，則 Vo 的平均值為何？",
    "o": [
     "3V",
     "2.5 V",
@@ -454,7 +454,7 @@ window.APP_EXAM_PAPERS['chu-115-1-e029'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "圖中放大器電路中電晶體的 VTH= -1 V，μpCox(W/L)=2 mA/V ，放大器的輸入電阻 Rin 為何？",
+   "q": "圖中放大器電路中電晶體的 VTH= -1 V，μpCox(W/L)=2 mA/V²，放大器的輸入電阻 Rin 為何？",
    "o": [
     "2 kΩ",
     "3.6 MΩ",
@@ -469,7 +469,7 @@ window.APP_EXAM_PAPERS['chu-115-1-e029'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "圖中放大器電路中電晶體的 VTH= 1 V，VA=∞ V，μnCox(W/L)=2 mA/V2，放大器的輸出電阻 Rout 為何？",
+   "q": "圖中放大器電路中電晶體的 VTH= 1 V，VA=∞ V，μnCox(W/L)=2 mA/V²，放大器的輸出電阻 Rout 為何？",
    "o": [
     "0.5 kΩ",
     "1 kΩ",
@@ -498,7 +498,7 @@ window.APP_EXAM_PAPERS['chu-115-1-e029'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示 R1=335 kΩ，R2=125 kΩ，RC=2.2 kΩ，RE=1 kΩ。已知電晶體 Q1 之 β1=100，rπ1 =200 kΩ；電晶體 Q2 之 β2=100，rπ2 =2 kΩ。求此電路之電壓增益 Vo/Vi 約為何？VCC VCCRCR1 VoVi Q1CCQ2R2RE CP",
+   "q": "如圖所示 R₁=335 kΩ，R₂=125 kΩ，RC=2.2 kΩ，RE=1 kΩ。已知電晶體 Q₁ 之 β₁=100，rπ1 =200 kΩ；電晶體 Q₂ 之 β₂=100，rπ2 =2 kΩ。求此電路之電壓增益 Vo/Vi 約為何？VCC VCC RC R₁ Vo Vi Q₁ CC Q₂ R₂ RE CP",
    "o": [
     "-55.82",
     "-5.82",
@@ -586,7 +586,7 @@ window.APP_EXAM_PAPERS['chu-115-1-e029'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "圖示電路，若電晶體的 μnCox(W/L)= 20 mA/V ，RD = 10 kΩ，I = 0.1 mA，則輸入阻抗 Rin 約為何？",
+   "q": "圖示電路，若電晶體的 μnCox(W/L)= 20 mA/V²，RD = 10 kΩ，I = 0.1 mA，則輸入阻抗 Rin 約為何？",
    "o": [
     "50 Ω",
     "100 Ω",

@@ -50,7 +50,7 @@ window.APP_EXAM_PAPERS['nut-102-2-nut5'] = {
    "q": "衛生福利部（原行政院衛生署）所公告之現行「國人膳食營養素參考攝取量」中，對於成年人的建議攝取量，下列何組營養素的數值皆為 RDA？",
    "o": [
     "維生素 E、硒",
-    "維生素 B12、生物素",
+    "維生素 B₁₂、生物素",
     "葉酸、鎂",
     "碘、氟"
    ],
@@ -259,8 +259,8 @@ window.APP_EXAM_PAPERS['nut-102-2-nut5'] = {
    "type": "single",
    "q": "下列評估維生素營養狀況的生化檢測法，何者配對錯誤？",
    "o": [
-    "以色胺酸負荷試驗（Tryptophan loading test）評估維生素 B6",
-    "以希林氏試驗（Schilling test）評估維生素 B12",
+    "以色胺酸負荷試驗（Tryptophan loading test）評估維生素 B₆",
+    "以希林氏試驗（Schilling test）評估維生素 B₁₂",
     "以紅血球溶血試驗（Erythrocyte hemolysis test）評估維生素 K",
     "以去氧尿核苷抑制試驗（Deoxyuridine suppression test）評估葉酸"
    ],
@@ -567,7 +567,7 @@ window.APP_EXAM_PAPERS['nut-102-2-nut5'] = {
    "type": "single",
    "q": "根據「臺灣地區老人營養健康狀況調查 1999-2000」的調查結果，老年人在下列何種營養素的攝取量上達到 DRIs？",
    "o": [
-    "維生素 B6",
+    "維生素 B₆",
     "維生素 E",
     "鎂",
     "鐵"

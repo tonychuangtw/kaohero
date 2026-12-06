@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['aud-107-2-aud1'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "聲音強度 20 dynes/cm2 相當於多少音壓級分貝（dB SPL）？",
+   "q": "聲音強度 20 dynes/cm² 相當於多少音壓級分貝（dB SPL）？",
    "o": [
     "20",
     "40",
@@ -605,7 +605,7 @@ window.APP_EXAM_PAPERS['aud-107-2-aud1'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "根據平方反比定律（inverse square law），小明在距離固定音源 1 公尺測得一聲音音強為 90 dB SPL。請問需距離音源多遠，音強才會降至 72 dB SPL？（log102=0.30, log103=0.48）",
+   "q": "根據平方反比定律（inverse square law），小明在距離固定音源 1 公尺測得一聲音音強為 90 dB SPL。請問需距離音源多遠，音強才會降至 72 dB SPL？（log₁₀2=0.30, log₁₀3=0.48）",
    "o": [
     "8 公尺",
     "14.4 公尺",

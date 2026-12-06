@@ -258,9 +258,9 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt2'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "有關血色素之敘述，下列何者正確？2+",
+   "q": "有關血色素之敘述，下列何者正確？",
    "o": [
-    "變性血色素（methemoglobin）含有兩價鐵離子（Fe ）",
+    "變性血色素（methemoglobin）含有兩價鐵離子（Fe²⁺）",
     "6 至 30 週的胎兒，其主要血色素製造部位是卵黃囊（yolk sac）",
     "血色素只能攜帶氧氣，不能攜帶其他氣體",
     "血色素與肌紅素（myoglobin）及細胞色素 C（cytochrome C）一樣，均含有血基質（heme）"
@@ -402,10 +402,10 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt2'] = {
    "type": "single",
    "q": "下列何者屬於 early T-cell precursor lymphoblastic leukemia 的 blast cells 所表達的免疫標記？",
    "o": [
-    "CD7+/CD1a+/CD8+",
-    "CD7-/CD1a-/CD8+",
-    "CD7+/CD1a+/CD8-",
-    "CD7+/CD1a-/CD8-"
+    "CD7⁺/CD1a⁺/CD8⁺",
+    "CD7⁻/CD1a⁻/CD8⁺",
+    "CD7⁺/CD1a⁺/CD8⁻",
+    "CD7⁺/CD1a⁻/CD8⁻"
    ],
    "a": 3,
    "exp": "✅ (D) Early T-cell precursor（ETP）ALL 的 blast 表現未成熟 T 細胞標記，典型為 CD7 陽性、CD1a 陰性、CD8 陰性，且 CD5 弱表現。\n❌ (A) CD1a 與 CD8 陽性表示為較成熟皮質期 T-ALL，非 ETP 表型。\n❌ (B) CD7 陰性不符 ETP 定義，ETP 需 CD7 陽性。\n❌ (C) CD1a 陽性代表皮質期 T 細胞，非 ETP。\n📚 出處：WHO 分類；early T-cell precursor lymphoblastic leukemia 免疫表型（CD7+/CD1a−/CD8−）。"
@@ -931,7 +931,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt2'] = {
    "o": [
     "過濾法效果最佳",
     "鹽水洗滌法之減除血品存放不得超過 24 小時",
-    "每單位血品白血球含量應低於 5×106",
+    "每單位血品白血球含量應低於 5×10⁶",
     "倒置離心法可去除 99.9%白血球"
    ],
    "a": 3,

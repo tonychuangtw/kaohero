@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med4'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "一位 5 歲男童有生長遲緩（growth failure），血液檢查顯示血中白血球數為 9,600/mm3，中性球 45%， 淋巴球 48%，單核球 7%；血色素（hemoglobin）值為 11.6 g/dL；血小板數為 360,000/mm3；血中鉀 離子濃度為 2.1 mmol/L，鈉離子濃度為 135 mmol/L，血中氯離子濃度為 101 mmol/L，血中pH 7.41，碳 酸根（HCO 3 -）離子濃度為 33.2 mmol/L，血中鎂離子濃度正常。請問下列何者為最有可能之診斷？",
+   "q": "一位 5 歲男童有生長遲緩（growth failure），血液檢查顯示血中白血球數為 9,600/mm³，中性球 45%， 淋巴球 48%，單核球 7%；血色素（hemoglobin）值為 11.6 g/dL；血小板數為 360,000/mm³；血中鉀 離子濃度為 2.1 mmol/L，鈉離子濃度為 135 mmol/L，血中氯離子濃度為 101 mmol/L，血中pH 7.41，碳 酸根（HCO₃⁻）離子濃度為 33.2 mmol/L，血中鎂離子濃度正常。請問下列何者為最有可能之診斷？",
    "o": [
     "Bartter 氏症候群（Bartter syndrome）",
     "Gitelman 氏症候群（Gitelman syndrome）",
@@ -318,9 +318,9 @@ window.APP_EXAM_PAPERS['doc-104-1-med4'] = {
    "type": "single",
    "q": "一位 20 天大女嬰，因新生兒篩檢 TSH 值為 30 μU/mL 而就診，下列那一項檢查對確診的助益最少？",
    "o": [
-    "血清T 4 值",
-    "血清free T 4 值",
-    "血清T 3 值",
+    "血清T₄ 值",
+    "血清free T₄ 值",
+    "血清T₃ 值",
     "血清甲狀腺球蛋白值"
    ],
    "a": 2,
@@ -417,7 +417,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med4'] = {
    "type": "single",
    "q": "一位一向在健康檢查時，血液常規檢查都未發現異常的媽媽（某一次結果為 Hb: 13.5g/dL, MCV: 85 fL, MCH: 27 pg），卻發現她 5 歲的女兒被診斷為血色素 H 疾病（Hb H disease）。下列的那一個血色素 基因形式最可能是媽媽的？",
    "o": [
-    "ß0/A",
+    "ß⁰/A",
     "-α/-α",
     "-α/αα",
     "- -/αα"
@@ -518,7 +518,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med4'] = {
    "type": "single",
    "q": "下列何者不是乾癬（psoriasis）常用的治療方法？",
    "o": [
-    "外用維生素D 3 及其衍生物",
+    "外用維生素D₃ 及其衍生物",
     "外用皮質類固醇藥劑",
     "紫外線光照治療",
     "口服皮質類固醇藥劑"
@@ -836,7 +836,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med4'] = {
     "多發性硬化症（multiple sclerosis）",
     "慢性脫髓鞘多發性神經炎（chronic inflammatory demyelinating polyneuropathy）",
     "神經性梅毒（neurosyphilis）",
-    "維他命B 12 缺乏之神經系統併發症"
+    "維他命B₁₂ 缺乏之神經系統併發症"
    ],
    "a": 0,
    "exp": "✅ (A) 五年前的視神經炎、兩年前的複視與偏癱、現在的橫貫性脊髓炎——病灶在「時間上分散、空間上也分散」且每次都幾乎完全恢復，這正是多發性硬化症的診斷核心。\n❌ (B) 慢性發炎性脫髓鞘多發性神經病變侵犯的是周邊神經，不會有視神經炎與尿滯留的中樞表現。\n❌ (C) 神經性梅毒的病程是持續進展而非復發緩解。\n❌ (D) 維生素 B12 缺乏造成的亞急性合併退化是漸進性的，不會反覆發作又完全恢復。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Multiple Sclerosis（Dissemination in time and space）。"
