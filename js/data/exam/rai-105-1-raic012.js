@@ -54,7 +54,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raic012'] = {
     "40 kg",
     "50 kgFW"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105070_906_2208_3.webp"
   },
   {
    "n": 4,
@@ -81,7 +82,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raic012'] = {
     "35 cm",
     "40 cm"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105070_906_2208_5.webp"
   },
   {
    "n": 6,
@@ -290,7 +292,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raic012'] = {
     "40 R25 t",
     "50100 tBD84 tW"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105070_906_2208_20.webp"
   },
   {
    "n": 21,
@@ -359,7 +362,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raic012'] = {
     "機械利益=3；機械效率=50%",
     "機械利益=3；機械效率=66.7%"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105070_906_2208_25.webp"
   },
   {
    "n": 26,
@@ -386,7 +390,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raic012'] = {
     "齒輪 A 旋轉 1 圈時，齒輪 E 旋轉 2.5 圈",
     "若改變齒輪 D 之齒數將會影響齒輪系之輪系值"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105070_906_2208_27.webp"
   },
   {
    "n": 28,
@@ -441,7 +446,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raic012'] = {
     "AB＋BC－DC＜ADB2D",
     "AD－AB＋DC＜BC AB1"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/105070_906_2208_31.webp"
   },
   {
    "n": 32,
@@ -481,7 +487,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raic012'] = {
     "10 rpm 順時針旋轉C D",
     "10 rpm 逆時針旋轉CA B D"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105070_906_2208_34.webp"
   },
   {
    "n": 35,

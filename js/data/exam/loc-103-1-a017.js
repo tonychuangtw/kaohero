@@ -239,26 +239,29 @@ window.APP_EXAM_PAPERS['loc-103-1-a017'] = {
    "type": "single",
    "q": "請求出 d [ln( x / y)] 之解為下列何者？",
    "o": [
-    "xdy − ydx",
-    "ydx − xdyx2y2",
-    "xdy − ydx",
-    "ydx − xdyxyxy∞(−1) m 2m"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 3,
-   "exp": "✅ (D) d[ln(x/y)]＝d(ln x)−d(ln y)＝dx/x−dy/y＝(y·dx−x·dy)/(xy)。\n❌ (A) 分子的正負號相反。\n❌ (B) 分母應為 xy 而非 y²。\n❌ (C) 分子的正負號相反。\n📚 出處：對數函數的全微分"
+   "fig": "img/q/103180_342_2112_15.webp",
+   "needfig": true
   },
   {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是級數 ∑ m x 的收斂半徑（radius of convergence）R？ m=0 9",
+   "q": "下列何者是級數 ∑ m x 的收斂半徑（radius of convergence）R？",
    "o": [
-    "1",
-    "1",
-    "9",
-    "3"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/103180_342_2112_16.webp",
+   "needfig": true
   },
   {
    "n": 17,

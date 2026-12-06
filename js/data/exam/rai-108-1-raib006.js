@@ -180,7 +180,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raib006'] = {
     "{C}",
     "{C, D}"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108070_807_1608_12.webp"
   },
   {
    "n": 13,
@@ -304,7 +305,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raib006'] = {
     "串列（list）",
     "佇列（queue）"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108070_807_1608_21.webp"
   },
   {
    "n": 22,
@@ -386,7 +388,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raib006'] = {
     "3",
     "4"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108070_807_1608_27.webp"
   },
   {
    "n": 28,

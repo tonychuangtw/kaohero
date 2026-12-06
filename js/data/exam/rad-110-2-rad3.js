@@ -639,14 +639,16 @@ window.APP_EXAM_PAPERS['rad-110-2-rad3'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "磁場強度（magnetic field strength）的單位為 tesla（T）或 gauss（G），1T 等於多少 G？-4",
+   "q": "磁場強度（magnetic field strength）的單位為 tesla（T）或 gauss（G），1T 等於多少 G？",
    "o": [
-    "10-2",
-    "10",
-    "10",
-    "104"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/110100_309_33_45.webp",
+   "needfig": true
   },
   {
    "n": 46,

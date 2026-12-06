@@ -182,14 +182,16 @@ window.APP_EXAM_PAPERS['loc-111-1-b026'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "那一個可能為下列反應的中間物？O ＿＿＿ cat. H2 SO4 ＿＿＿ OHOethanolH ＿＿＿ HO ＿＿＿ O ＿＿＿ O",
+   "q": "那一個可能為下列反應的中間物？",
    "o": [
-    "O",
-    "O",
-    "HO",
-    "HO"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/111190_448_2730_12.webp",
+   "needfig": true
   },
   {
    "n": 13,

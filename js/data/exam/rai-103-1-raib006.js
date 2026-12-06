@@ -138,7 +138,8 @@ window.APP_EXAM_PAPERS['rai-103-1-raib006'] = {
     "此乘法器可以利用加法器（adder）完成",
     "此乘法器可以利用 4 個 2×2 無號數乘法器完成"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/103070_812_1409_9.webp"
   },
   {
    "n": 10,
@@ -278,7 +279,8 @@ window.APP_EXAM_PAPERS['rai-103-1-raib006'] = {
     "abcdfheg",
     "abegcdfh"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/103070_812_1409_19.webp"
   },
   {
    "n": 20,

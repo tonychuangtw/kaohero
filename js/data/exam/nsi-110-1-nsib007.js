@@ -439,14 +439,15 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsib007'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "請問下列二元樹其前序走訪（Pre-order）何者正確？BQ ＿＿＿ RA ＿＿＿ V ＿＿＿ SN M ＿＿＿ P",
+   "q": "請問下列二元樹其前序走訪（Pre-order）何者正確？",
    "o": [
     "BQAVNRSMP",
     "BQVNSARMP",
     "AQVNBRMSP",
     "ANVQMPSRB"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110070_952_1605_31.webp"
   },
   {
    "n": 32,

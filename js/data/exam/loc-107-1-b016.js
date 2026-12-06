@@ -582,12 +582,14 @@ window.APP_EXAM_PAPERS['loc-107-1-b016'] = {
    "type": "single",
    "q": "以下為一開放經濟體系的資料：Y = C + I + G + X − M ；C = Ca + cYd ；0＜c＜1；Yd = Y − T ；I = I ；G = G ； X = X ； T = Ta + tY ，0＜t＜1； M = mY ，0＜m＜1。政府支出乘數為：",
    "o": [
-    "1",
-    "1",
-    "1",
-    "1"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107190_412_1509_41.webp",
+   "needfig": true
   },
   {
    "n": 42,

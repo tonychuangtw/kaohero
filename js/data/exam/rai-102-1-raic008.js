@@ -362,7 +362,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic008'] = {
     "1112",
     "968"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/102080_902_0410_25.webp"
   },
   {
    "n": 26,
@@ -708,7 +709,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic008'] = {
     "5",
     "6"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102080_902_0410_50.webp"
   }
  ]
 };

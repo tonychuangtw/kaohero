@@ -360,9 +360,9 @@ window.APP_EXAM_PAPERS['pha-106-2-ph1'] = {
    "type": "single",
    "q": "臨床上以靜脈注射小劑量多巴胺增加腎臟的灌流，可改善少尿症，多巴胺最有可能透過那一型受體產生腎血管的舒張作用？",
    "o": [
-    "D",
-    "D",
-    "β",
+    "D₁",
+    "D₃",
+    "β₁",
     "α"
    ],
    "a": 0
@@ -513,8 +513,8 @@ window.APP_EXAM_PAPERS['pha-106-2-ph1'] = {
    "type": "single",
    "q": "下列那一種維生素會增加週邊組織對於Levodopa的代謝作用？",
    "o": [
-    "Vitamin B",
-    "Vitamin B",
+    "Vitamin B₆",
+    "Vitamin B₁₂",
     "Vitamin D",
     "Vitamin E"
    ],
@@ -898,13 +898,12 @@ window.APP_EXAM_PAPERS['pha-106-2-ph1'] = {
    "type": "single",
    "q": "下列何者是第二代抗精神病藥物作用之主要標的？",
    "o": [
-    "D",
-    "D",
+    "D₁",
+    "D₂",
     "5-HT2A",
     "sodium channel"
    ],
-   "a": 2,
-   "exp": "✅ (C) 第二代（非典型）抗精神病藥的共同特徵是對 5-HT2A 受體的阻斷強於 D2，因而錐體外副作用較少。\n❌ (A) 單純的 D 受體阻斷是第一代藥物的特徵。\n❌ (B) 同上，不足以區分兩代藥物。\n❌ (D) 它們不作用於鈉離子通道。\n📚 出處：Katzung, Antipsychotic Agents"
+   "a": 2
   },
   {
    "n": 64,

@@ -313,12 +313,14 @@ window.APP_EXAM_PAPERS['slp-114-2-slp5'] = {
    "type": "single",
    "q": "下列4位個案的構音表現，何者最適合使用區辨特徵治療法（distinctive feature therapy）介入？",
    "o": [
-    "「烤肉」說成",
-    "「烤肉」說成",
-    "「烤肉」說成",
-    "「烤肉」說成"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/114100_105_0505_22.webp",
+   "needfig": true
   },
   {
    "n": 23,

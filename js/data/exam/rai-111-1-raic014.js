@@ -68,7 +68,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic014'] = {
     "6 安培",
     "-6 安培"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111070_907_2010_4.webp"
   },
   {
    "n": 5,
@@ -81,7 +82,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic014'] = {
     "24",
     "28"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111070_907_2010_5.webp"
   },
   {
    "n": 6,
@@ -108,7 +110,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic014'] = {
     "8",
     "12"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/111070_907_2010_7.webp"
   },
   {
    "n": 8,
@@ -121,7 +124,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic014'] = {
     "i(t ) = 5e −500t A",
     "i(t ) = 5e−5000t A"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/111070_907_2010_8.webp"
   },
   {
    "n": 9,
@@ -134,7 +138,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic014'] = {
     "1.05",
     "4"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/111070_907_2010_9.webp"
   },
   {
    "n": 10,
@@ -161,7 +166,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic014'] = {
     "75",
     "100"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111070_907_2010_11.webp"
   },
   {
    "n": 12,
@@ -174,7 +180,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic014'] = {
     "1.2 W",
     "1.5 W"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111070_907_2010_12.webp"
   },
   {
    "n": 13,
@@ -187,7 +194,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic014'] = {
     "1",
     "2"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111070_907_2010_13.webp"
   },
   {
    "n": 14,
@@ -200,7 +208,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic014'] = {
     "1",
     "2"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/111070_907_2010_14.webp"
   },
   {
    "n": 15,
@@ -226,7 +235,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic014'] = {
     "4",
     "5"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111070_907_2010_16.webp"
   },
   {
    "n": 17,
@@ -239,7 +249,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic014'] = {
     "6",
     "9"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111070_907_2010_17.webp"
   },
   {
    "n": 18,
@@ -252,7 +263,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic014'] = {
     "3Ω",
     "4Ω"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111070_907_2010_18.webp"
   },
   {
    "n": 19,
@@ -265,7 +277,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic014'] = {
     "1W",
     "2W"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111070_907_2010_19.webp"
   },
   {
    "n": 20,
@@ -278,7 +291,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic014'] = {
     "37 V",
     "0V"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111070_907_2010_20.webp"
   },
   {
    "n": 21,
@@ -291,7 +305,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic014'] = {
     "6.55 A，0.2 s",
     "6 A，0.2 s"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/111070_907_2010_21.webp"
   },
   {
    "n": 22,
@@ -304,7 +319,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic014'] = {
     "VA < VB",
     "VA = 3VB"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/111070_907_2010_22.webp"
   },
   {
    "n": 23,
@@ -331,7 +347,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic014'] = {
     "3V",
     "5V"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/111070_907_2010_24.webp"
   },
   {
    "n": 25,
@@ -344,7 +361,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic014'] = {
     "0.4 A",
     "0.5 A"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/111070_907_2010_25.webp"
   },
   {
    "n": 26,
@@ -357,7 +375,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic014'] = {
     "12.39 pF",
     "14.16 pF"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/111070_907_2010_26.webp"
   },
   {
    "n": 27,
@@ -398,7 +417,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic014'] = {
     "3.57 mH",
     "6.51 mH"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111070_907_2010_29.webp"
   },
   {
    "n": 30,
@@ -439,7 +459,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic014'] = {
     "0.707 V",
     "0.577 V10◊ − 30° + (3 − j 4)"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111070_907_2010_32.webp"
   },
   {
    "n": 33,
@@ -507,7 +528,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic014'] = {
     "2.5",
     "4"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/111070_907_2010_37.webp"
   },
   {
    "n": 38,
@@ -520,7 +542,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic014'] = {
     "1：1：1",
     "2：1：3"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/111070_907_2010_38.webp"
   },
   {
    "n": 39,

@@ -266,7 +266,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raib006'] = {
     "後序走訪（postorder）",
     "外序走訪（outorder）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104070_808_1310_18.webp"
   },
   {
    "n": 19,

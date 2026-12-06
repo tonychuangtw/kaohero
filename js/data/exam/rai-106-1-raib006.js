@@ -193,7 +193,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raib006'] = {
     "1327654 61 4",
     "14235762 7"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/106070_807_1510_13.webp"
   },
   {
    "n": 14,
@@ -288,7 +289,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raib006'] = {
     "1234567 6 2",
     "12637545 3"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106070_807_1510_20.webp"
   },
   {
    "n": 21,
@@ -301,7 +303,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raib006'] = {
     "a, c, f, g, h b a ＿＿＿ c ＿＿＿ f ＿＿＿ e",
     "b, a, c, h, g, fgi ＿＿＿ j ＿＿＿ hk"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106070_807_1510_21.webp"
   },
   {
    "n": 22,
@@ -314,7 +317,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raib006'] = {
     "203 3",
     "21 b 4 d e 63 33 4 hc i"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106070_807_1510_22.webp"
   },
   {
    "n": 23,

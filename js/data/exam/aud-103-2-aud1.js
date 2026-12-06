@@ -358,7 +358,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud1'] = {
    "o": [
     "dB = 10 log(P1 / P2)",
     "dB = 20 log(P1 / P2)",
-    "dB = 20 log(P1 / P2)",
+    "dB = 20 log(P1 / P2)²",
     "dB = 30 log(P1 / P2)"
    ],
    "a": 1

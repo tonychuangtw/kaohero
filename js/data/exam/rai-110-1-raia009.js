@@ -290,14 +290,16 @@ window.APP_EXAM_PAPERS['rai-110-1-raia009'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "設 X 為一具有常態分布(normal distribution)的連續隨機變數，其平均值(mean)為 1，標準差(standarddeviation)為 2。若將其標準化為平均值為 0，標準差為 1 的標準常態分布(standard normaldistribution)，對應的隨機變數為 Z。則 X 和 Z 的關係式為何？1 1 1",
+   "q": "設 X 為一具有常態分布(normal distribution)的連續隨機變數，其平均值(mean)為 1，標準差(standarddeviation)為 2。若將其標準化為平均值為 0，標準差為 1 的標準常態分布(standard normaldistribution)，對應的隨機變數為 Z。則 X 和 Z 的關係式為何？",
    "o": [
-    "Z = ( X − 1)",
-    "Z = X −1",
-    "Z = ( X − 1)",
-    "Z = ( X − 1)4 2 2"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110070_703_2111_19.webp",
+   "needfig": true
   },
   {
    "n": 20,

@@ -291,7 +291,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raib008'] = {
     "8",
     "9"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106070_808_1511_20.webp"
   },
   {
    "n": 21,
@@ -525,7 +526,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raib008'] = {
     "Windows",
     "Unix"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106070_808_1511_37.webp"
   },
   {
    "n": 38,

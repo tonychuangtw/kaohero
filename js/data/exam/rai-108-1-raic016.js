@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic016'] = {
     "4.43 V",
     "4.3 V Dvi 1voR=10 kΩ"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108070_908_2103_1.webp"
   },
   {
    "n": 2,
@@ -81,7 +82,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic016'] = {
     "200 kHz",
     "150 kHzt (μ sec)"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108070_908_2103_5.webp"
   },
   {
    "n": 6,
@@ -136,7 +138,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic016'] = {
     "VDD/3",
     "0"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108070_908_2103_9.webp"
   },
   {
    "n": 10,
@@ -176,7 +179,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic016'] = {
     "4 kΩ vI2",
     "8 kΩU1 vOR3Rin2 R4"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108070_908_2103_12.webp"
   },
   {
    "n": 13,
@@ -203,7 +207,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic016'] = {
     "- 2.5 V",
     "- 5 VVi Vo"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108070_908_2103_14.webp"
   },
   {
    "n": 15,
@@ -216,7 +221,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic016'] = {
     "2.92 V",
     "0.324 V"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108070_908_2103_15.webp"
   },
   {
    "n": 16,
@@ -243,7 +249,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic016'] = {
     "4.8 V",
     "6.4 V vO"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108070_908_2103_17.webp"
   },
   {
    "n": 18,
@@ -256,7 +263,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic016'] = {
     "0.4 V",
     "0.1 V"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108070_908_2103_18.webp"
   },
   {
    "n": 19,
@@ -269,7 +277,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic016'] = {
     "V+＝5.7 V，V-＝-8 V VDC",
     "V+＝8 V，V-＝-5.7 V"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108070_908_2103_19.webp"
   },
   {
    "n": 20,
@@ -282,7 +291,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic016'] = {
     "9V",
     "10 V"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108070_908_2103_20.webp"
   },
   {
    "n": 21,
@@ -295,7 +305,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic016'] = {
     "VO 之值為 2 Vm Vm sin ωt D1",
     "D2 的峰值反向電壓為 2 Vm"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108070_908_2103_21.webp"
   },
   {
    "n": 22,
@@ -308,7 +319,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic016'] = {
     "9.3 V vi vo",
     "12.7 V"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108070_908_2103_22.webp"
   },
   {
    "n": 23,
@@ -321,7 +333,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic016'] = {
     "-6.02 10 kΩ",
     "-8.025 kΩvi2.2 kΩ1 kΩ"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108070_908_2103_23.webp"
   },
   {
    "n": 24,
@@ -334,7 +347,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic016'] = {
     "30 Ω",
     "40 Ω viRIN5 mA"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108070_908_2103_24.webp"
   },
   {
    "n": 25,
@@ -347,7 +361,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic016'] = {
     "1.24 V",
     "2.24 V M1 M2Vo1 kΩ"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108070_908_2103_25.webp"
   },
   {
    "n": 26,
@@ -374,7 +389,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic016'] = {
     "|vo/vs | = 100 10 kΩ",
     "輸入阻抗 < 10 kΩ"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108070_908_2103_27.webp"
   },
   {
    "n": 28,
@@ -415,7 +431,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic016'] = {
     "減為一半",
     "不變"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108070_908_2103_30.webp"
   },
   {
    "n": 31,
@@ -442,7 +459,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic016'] = {
     "-10 Vicm 1 kΩ",
     "-"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108070_908_2103_32.webp"
   },
   {
    "n": 33,
@@ -455,7 +473,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic016'] = {
     "Rout = 5 kΩ vsRout",
     "若電阻 R 值增加且電晶體 M1 維持操作在飽和區，| vo / vs |降低"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108070_908_2103_33.webp"
   },
   {
    "n": 34,
@@ -468,7 +487,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic016'] = {
     "500",
     "1000"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108070_908_2103_34.webp"
   },
   {
    "n": 35,
@@ -481,7 +501,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic016'] = {
     "反相器電晶體通道長度愈長，功率消耗愈小",
     "反相器電源電壓 VDD 愈低，功率消耗愈大"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108070_908_2103_35.webp"
   },
   {
    "n": 36,
@@ -494,7 +515,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic016'] = {
     "脈波 vi (t)",
     "矩形波"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108070_908_2103_36.webp"
   },
   {
    "n": 37,
@@ -534,7 +556,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic016'] = {
     "225 kHzL2",
     "84 kHz"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108070_908_2103_39.webp"
   },
   {
    "n": 40,
@@ -547,7 +570,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic016'] = {
     "高通 C L",
     "全通"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108070_908_2103_40.webp"
   }
  ]
 };

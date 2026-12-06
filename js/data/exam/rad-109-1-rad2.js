@@ -522,12 +522,14 @@ window.APP_EXAM_PAPERS['rad-109-1-rad2'] = {
    "type": "single",
    "q": "在其它參數固定的情況之下，改變磁振造影中的偏折角（flip angle）由20°變為60°，則射頻輻射的特定吸收率（specific absorption rate, SAR）如何改變？",
    "o": [
-    "3倍",
-    "9倍",
-    "倍",
-    "倍"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109020_309_22_37.webp",
+   "needfig": true
   },
   {
    "n": 38,

@@ -497,13 +497,14 @@ window.APP_EXAM_PAPERS['pt-103-1-pt1'] = {
    "type": "single",
    "q": "呼吸交換率（respiratory exchange ratio）是指那二種能量代謝過程中之產物的比率？",
    "o": [
-    "/",
-    "/",
-    "/Clactate",
-    "/Clactate"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 1,
-   "exp": "✅ (B) 呼吸交換率（RER）＝CO₂產生量 ÷ O₂消耗量（VCO₂/VO₂），代表同一代謝過程中二氧化碳產物與氧氣消耗產物的比率。\n❌ (A) 分子分母若為氧氣與二氧化碳以外的組合（如本選項缺漏的代號），不能表示RER的定義。\n❌ (C) 乳酸（lactate）並非RER的分子，RER不涉及乳酸／氧氣的比率。\n❌ (D) 同理，乳酸與氧氣（或二氧化碳）的比值不是RER，乳酸只在無氧代謝與RER上升的間接解釋中提及。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》能量代謝與呼吸交換率（respiratory exchange ratio, RER）章節"
+   "fig": "img/q/103020_309_11_35.webp",
+   "needfig": true
   },
   {
    "n": 36,

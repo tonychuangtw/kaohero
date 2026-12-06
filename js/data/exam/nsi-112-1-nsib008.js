@@ -63,12 +63,14 @@ window.APP_EXAM_PAPERS['nsi-112-1-nsib008'] = {
    "type": "single",
    "q": "X 與 Y 皆為一位元二進位的數，下列何者布林函式可用於判斷 X 與 Y 是否相同（當 X=Y 時輸出 1，反之則輸出 0）？",
    "o": [
-    "XiY+Xi Y",
-    "X iY+X iY",
-    "XiY",
-    "XiY"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112070_952_1607_4.webp",
+   "needfig": true
   },
   {
    "n": 5,

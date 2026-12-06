@@ -188,12 +188,14 @@ window.APP_EXAM_PAPERS['rad-107-2-rad2'] = {
    "type": "single",
    "q": "若已知某位置的假體劑量為Dmed，對電子射束而言，在電子通量不變的情形下，其相對應等效位置的水中劑量Dwater為下列何者？（ ：mean mass energy absorption coefficient， ：average restricted masscollision stopping power， ：mass attenuation coefficient， ：average mass stopping power）",
    "o": [
-    "Dwater＝Dmed×( /ρ)water/( /ρ)med",
-    "Dwater＝Dmed×( /ρ)water/( /ρ)med",
-    "Dwater＝Dmed×(µ/ρ)water/(µ/ρ)med",
-    "Dwater＝Dmed×( /ρ)water/( /ρ)med"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/107100_309_22_13.webp",
+   "needfig": true
   },
   {
    "n": 14,

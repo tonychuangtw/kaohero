@@ -364,12 +364,14 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
    "type": "single",
    "q": "下列那一化合物為毒牛奶事件中三聚氰胺（melamine）的化學結構？",
    "o": [
-    "CN",
-    "NH2",
-    "NH2",
-    "CN"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105080_445_2007_24.webp",
+   "needfig": true
   },
   {
    "n": 25,

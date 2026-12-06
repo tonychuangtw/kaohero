@@ -67,14 +67,16 @@ window.APP_EXAM_PAPERS['gao-103-1-p024'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主產物為何？ O",
+   "q": "下列反應的主產物為何？",
    "o": [
-    "Br2？CCl4, 加熱Br",
-    "Br",
-    "BrBrBrBrBr",
-    "Br"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/103080_446_1807_4.webp",
+   "needfig": true
   },
   {
    "n": 5,
@@ -176,14 +178,16 @@ window.APP_EXAM_PAPERS['gao-103-1-p024'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列胺類何者具有光學活性？ CH3",
+   "q": "下列胺類何者具有光學活性？",
    "o": [
-    "N",
-    "CH3",
-    "N",
-    "NCH3CH3CH3"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103080_446_1807_11.webp",
+   "needfig": true
   },
   {
    "n": 12,
@@ -235,14 +239,16 @@ window.APP_EXAM_PAPERS['gao-103-1-p024'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列轉換，何者屬於還原反應？ ＿＿＿ O ＿＿＿ 2 CH3SH ＿＿＿ CH3 S S CH3 ＿＿＿ CH3SCH3 ＿＿＿ CH3 S ＿＿＿ CH3",
+   "q": "下列轉換，何者屬於還原反應？",
    "o": [
-    "+",
-    "O",
-    "O",
-    "+O"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103080_446_1807_15.webp",
+   "needfig": true
   },
   {
    "n": 16,
@@ -387,14 +393,16 @@ window.APP_EXAM_PAPERS['gao-103-1-p024'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列反應何者最易進行？ ＿＿＿ + NaOCH3 ＿＿＿ CH3 ＿＿＿ Br ＿＿＿ O ＿＿＿ Br ＿＿＿ O CH3 ＿＿＿ + NaOCH3",
+   "q": "下列反應何者最易進行？",
    "o": [
-    "CH3",
-    "CH3",
-    "CH3",
-    "CH3"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/103080_446_1807_25.webp",
+   "needfig": true
   }
  ]
 };

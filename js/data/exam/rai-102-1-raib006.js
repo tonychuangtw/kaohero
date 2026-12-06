@@ -95,7 +95,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raib006'] = {
     "D7 ~ 0 = 11101111B",
     "D7 ~ 0 = 10101000B"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102080_810_1411_6.webp"
   },
   {
    "n": 7,
@@ -115,27 +116,31 @@ window.APP_EXAM_PAPERS['rai-102-1-raib006'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "一時序電路（sequential circuit）由 1 個 D 正反器（flip-flop）與 5 個邏輯閘所組成，如下圖所示，其中 B、C1、C2、C3 為輸入位元，A 為狀態位元，試問 A 之狀態方程式為何？C1 C2 C3BDACLK C",
+   "q": "一時序電路（sequential circuit）由 1 個 D 正反器（flip-flop）與 5 個邏輯閘所組成，如下圖所示，其中 B、C1、C2、C3 為輸入位元，A 為狀態位元，試問 A 之狀態方程式為何？",
    "o": [
-    "A( t + 1) = C1AB + C 2 (AB + AB)",
-    "A( t + 1) = C1AB + C2 ( A B + AB)",
-    "A( t + 1) = C1AB + C 2 ( AB + AB) + C3A",
-    "A( t + 1) = C1AB + C2 ( A B + AB) + C3A"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/102080_810_1411_8.webp",
+   "needfig": true
   },
   {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "一電路如下圖所示，其中 TS（three-state）表示三態閘，Inv（inverter）表示反向器，試問該電路的布林函數(F)為何？A InvB TSFInv TS",
+   "q": "一電路如下圖所示，其中 TS（three-state）表示三態閘，Inv（inverter）表示反向器，試問該電路的布林函數(F)為何？",
    "o": [
-    "F = A B + AB",
-    "F = AB + AB",
-    "F= A+B",
-    "F= A+ B"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102080_810_1411_9.webp",
+   "needfig": true
   },
   {
    "n": 10,
@@ -218,7 +223,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raib006'] = {
     "P1 在執行的過程當中只需要 R2 這項資源",
     "R2 這項資源已經分配給 P2"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/102080_810_1411_15.webp"
   },
   {
    "n": 16,

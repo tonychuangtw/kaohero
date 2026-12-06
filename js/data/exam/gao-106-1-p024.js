@@ -338,14 +338,16 @@ window.APP_EXAM_PAPERS['gao-106-1-p024'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？ 加熱 CO2H ？ S A. B. C. D. HO2C S CO2H",
+   "q": "下列反應的主要產物為何？ 加熱 CO2H ？",
    "o": [
-    "S",
-    "CHO",
-    "S",
-    "CH2OH"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106090_442_1607_22.webp",
+   "needfig": true
   },
   {
    "n": 23,

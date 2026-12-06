@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['rai-103-1-raic016'] = {
     "+15 V",
     "5kΩ+10V-15 V"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/103070_908_2304_1.webp"
   },
   {
    "n": 2,
@@ -69,7 +70,8 @@ window.APP_EXAM_PAPERS['rai-103-1-raic016'] = {
     "BC",
     "D"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103070_908_2304_4.webp"
   },
   {
    "n": 5,
@@ -82,7 +84,8 @@ window.APP_EXAM_PAPERS['rai-103-1-raic016'] = {
     "電晶體 MP1 的工作狀態為三極管（Triode）區、電晶體 MN1 的工作狀態為飽和（Saturation）區",
     "電晶體 MP1 的工作狀態為飽和（Saturation）區、電晶體 MN1 的工作狀態為飽和（Saturation）區"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103070_908_2304_5.webp"
   },
   {
    "n": 6,
@@ -137,7 +140,8 @@ window.APP_EXAM_PAPERS['rai-103-1-raic016'] = {
     "10 mA",
     "100 mA"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/103070_908_2304_9.webp"
   },
   {
    "n": 10,
@@ -211,7 +215,8 @@ window.APP_EXAM_PAPERS['rai-103-1-raic016'] = {
     "1kΩ",
     "vo-14.3 V-20.7 V"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103070_908_2304_14.webp"
   },
   {
    "n": 15,
@@ -224,7 +229,8 @@ window.APP_EXAM_PAPERS['rai-103-1-raic016'] = {
     "69.4 Vvo",
     "104.1 V"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/103070_908_2304_15.webp"
   },
   {
    "n": 16,
@@ -295,7 +301,8 @@ window.APP_EXAM_PAPERS['rai-103-1-raic016'] = {
     "-gm(RC+rπ )",
     "RC-RC/(RE+re)voRsigvi-Rsig/REvsigRE"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103070_908_2304_20.webp"
   },
   {
    "n": 21,
@@ -308,7 +315,8 @@ window.APP_EXAM_PAPERS['rai-103-1-raic016'] = {
     "加大 RE",
     "加大 RCQ1VBRE"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/103070_908_2304_21.webp"
   },
   {
    "n": 22,
@@ -545,7 +553,8 @@ window.APP_EXAM_PAPERS['rai-103-1-raic016'] = {
     "-10",
     "VOM1M2ViIb"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/103070_908_2304_37.webp"
   },
   {
    "n": 38,

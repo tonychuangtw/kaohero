@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
     "CMOSFET（互補式金氧半場效電晶體）",
     "FIN FET（鰭式場效電晶體）"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106070_909_2003_1.webp"
   },
   {
    "n": 2,
@@ -39,7 +40,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
     "-1vo",
     "-3 ＋+ vi R- 2R"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106070_909_2003_2.webp"
   },
   {
    "n": 3,
@@ -108,7 +110,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
     "iB = 0，iC =βICBO，iE = -(1+β)ICBO Q",
     "iB = -ICBO，iC = ICBO，iE = (1+β)ICBOiE"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106070_909_2003_7.webp"
   },
   {
    "n": 8,
@@ -163,7 +166,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
     "-4.5V ＞ VB ≧ -5.0V",
     "-5.0V ＞ VB"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/106070_909_2003_11.webp"
   },
   {
    "n": 12,
@@ -176,7 +180,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
     "12 V1 kΩ",
     "14 V 1V Vout1 kΩ Ao4V4 kΩ"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106070_909_2003_12.webp"
   },
   {
    "n": 13,
@@ -189,7 +194,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
     "2V 5 ＋ C D ＋",
     "3V ＋ Rt vi (t) vo (t)VR-5 －－－"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106070_909_2003_13.webp"
   },
   {
    "n": 14,
@@ -202,7 +208,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
     "-3 VVin Vout",
     "-2 VD2 5 kΩ D33 kΩ"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106070_909_2003_14.webp"
   },
   {
    "n": 15,
@@ -215,7 +222,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
     "50 mA ＋VZ = 10 VVE",
     "500 mA35 V PD (max) = 500 mW－"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106070_909_2003_15.webp"
   },
   {
    "n": 16,
@@ -228,7 +236,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
     "12 V0",
     "t-5 V"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106070_909_2003_16.webp"
   },
   {
    "n": 17,
@@ -241,7 +250,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
     "-23 mA vs i D1",
     "-37 mA"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106070_909_2003_17.webp"
   },
   {
    "n": 18,
@@ -270,7 +280,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
     "-14.3 V",
     "-15.7 V vin = 10 sin ωt V R vout－ 5V －"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106070_909_2003_19.webp"
   },
   {
    "n": 20,
@@ -283,7 +294,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
     "0V +2 VD2",
     "3V － D11 kΩ+1 V ＋vO"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106070_909_2003_20.webp"
   },
   {
    "n": 21,
@@ -326,7 +338,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
     "1.769 kΩ vo10 kΩ",
     "2.169 kΩ Ri5 kΩvi2.2 kΩ1 kΩ"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106070_909_2003_23.webp"
   },
   {
    "n": 24,
@@ -367,7 +380,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
     "9/10 M1",
     "100/3 vs＋VB I RL vo－"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106070_909_2003_26.webp"
   },
   {
    "n": 27,
@@ -380,7 +394,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
     "|vo1 / vo2 | = 99/10010 kΩ",
     "|vo1 / vo2 | = 1vo1Q1vs vo29.9 kΩVB"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/106070_909_2003_27.webp"
   },
   {
    "n": 28,
@@ -393,7 +408,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
     "4 mA/V1.5 kΩ",
     "10 mA/VRGVOVGG"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106070_909_2003_28.webp"
   },
   {
    "n": 29,
@@ -447,7 +463,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
     "160 V/V vc1 vc2iC1 iC2vI",
     "200 V/V＋ ＋vB1 vB2－ －IVEE"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/106070_909_2003_32.webp"
   },
   {
    "n": 33,
@@ -474,7 +491,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
     "vO2 的頻率仍為 f2 ＋＋",
     "vO2 的振幅為 2 Vm2 R1R2"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/106070_909_2003_34.webp"
   },
   {
    "n": 35,
@@ -500,7 +518,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
     "2.5 mΩ",
     "0.25 mΩQ∞＋ n:1vs －＋ ＋Is ＋v1 v2 RL vo－ － －-VEE RI Ro"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106070_909_2003_36.webp"
   },
   {
    "n": 37,
@@ -513,7 +532,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
     "5 mA 1 MΩ",
     "10 mA ∞vi Q1IE11 MΩ VE1 Q2∞vo50 μA5 mA"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106070_909_2003_37.webp"
   },
   {
    "n": 38,
@@ -526,7 +546,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
     "1.2 V ＋",
     "2.4 V 2 MΩvin10 MΩ"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106070_909_2003_38.webp"
   },
   {
    "n": 39,
@@ -552,7 +573,8 @@ window.APP_EXAM_PAPERS['rai-106-1-raic016'] = {
     "提升高頻 3 dB 截止頻率",
     "頻率補償"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106070_909_2003_40.webp"
   }
  ]
 };

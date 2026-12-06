@@ -116,12 +116,14 @@ window.APP_EXAM_PAPERS['rai-104-1-raia009'] = {
    "type": "single",
    "q": "一矩陣 A = ⎢ 2⎢⎣ − 1 − 2 0 ⎥⎦⎡ − 2⎤ ⎡1⎤ ⎡2⎤ ⎡3⎤⎢1⎥ ⎢2⎥ ⎢1⎥ ⎢ ⎥",
    "o": [
-    "⎢ ⎥",
-    "⎢ ⎥",
-    "⎢ ⎥",
-    "⎢0 ⎥⎢⎣ 0 ⎥⎦ ⎢⎣−1⎥⎦ ⎢⎣− 2⎥⎦ ⎢⎣1⎥⎦"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104070_708_2203_8.webp",
+   "needfig": true
   },
   {
    "n": 9,
@@ -157,14 +159,16 @@ window.APP_EXAM_PAPERS['rai-104-1-raia009'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "令 g ( z) = ，其中 z ≠ 0 ，若 z = x + iy ，則有關 g ( z ) 的敘述何者正確？zx y x y",
+   "q": "令 g ( z) = ，其中 z ≠ 0 ，若 z = x + iy ，則有關 g ( z ) 的敘述何者正確？",
    "o": [
-    "實部為 −",
-    "實部為 −",
-    "虛部為 −",
-    "虛部為 −x + y2x + y2x + y2x + y2d2y"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104070_708_2203_11.webp",
+   "needfig": true
   },
   {
    "n": 12,
@@ -238,14 +242,16 @@ window.APP_EXAM_PAPERS['rai-104-1-raia009'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "定義傅立葉轉換（Fourier transform）為 F (ω ) = dx ，其中 i = − 1 ，若 f (x) 之傅立葉轉換2π −∞2 cos(ω ) − 1為 F (ω ) = i ⋅ ，試問 f (x) 為何？π ω⎧ x, if 0 < x < 2 ⎧e − x , if x > 0",
+   "q": "定義傅立葉轉換（Fourier transform）為 F (ω ) = dx ，其中 i = − 1 ，若 f (x) 之傅立葉轉換2π −∞2 cos(ω ) − 1為 F (ω ) = i ⋅ ，試問 f (x) 為何？",
    "o": [
-    "f ( x) = ⎨",
-    "f ( x) = ⎨⎩0, otherwise ⎩ 0, otherwise⎧− 1, if − 1 < x < 0⎧ xe − x , if x > 0 ⎪",
-    "f ( x) = ⎨",
-    "f ( x) = ⎨ 1, if 0 < x < 1⎩ 0, otherwise ⎪ 0, otherwise⎩"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104070_708_2203_17.webp",
+   "needfig": true
   },
   {
    "n": 18,

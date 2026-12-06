@@ -163,12 +163,13 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt1'] = {
    "type": "single",
    "q": "此張心電圖的過渡帶（transitional zone）最接近：",
    "o": [
-    "V",
-    "V",
-    "V",
-    "V"
+    "V2",
+    "V3",
+    "V4",
+    "V5"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/106100_308_11_11.webp"
   },
   {
    "n": 12,

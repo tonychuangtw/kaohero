@@ -96,7 +96,8 @@ window.APP_EXAM_PAPERS['rai-112-1-raic016'] = {
     "VC = 3.8 V，VB = 5.5 V，VE = 3.6 V",
     "VC = 5.3 V，VB = 3.4 V，VE = 4.8 V"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112070_908_2103_6.webp"
   },
   {
    "n": 7,
@@ -165,7 +166,8 @@ window.APP_EXAM_PAPERS['rai-112-1-raic016'] = {
     "3.5 V",
     "4V"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112070_908_2103_11.webp"
   },
   {
    "n": 12,
@@ -206,7 +208,8 @@ window.APP_EXAM_PAPERS['rai-112-1-raic016'] = {
     "1.7 A",
     "1.52 A"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/112070_908_2103_14.webp"
   },
   {
    "n": 15,
@@ -247,7 +250,8 @@ window.APP_EXAM_PAPERS['rai-112-1-raic016'] = {
     "-5 V",
     "0.7 V"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112070_908_2103_17.webp"
   },
   {
    "n": 18,
@@ -260,7 +264,8 @@ window.APP_EXAM_PAPERS['rai-112-1-raic016'] = {
     "-7 V",
     "-9 V"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112070_908_2103_18.webp"
   },
   {
    "n": 19,
@@ -273,7 +278,8 @@ window.APP_EXAM_PAPERS['rai-112-1-raic016'] = {
     "0.32 mA",
     "0 mA"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112070_908_2103_19.webp"
   },
   {
    "n": 20,
@@ -300,7 +306,8 @@ window.APP_EXAM_PAPERS['rai-112-1-raic016'] = {
     "0.5 mA",
     "1 mA"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/112070_908_2103_21.webp"
   },
   {
    "n": 22,
@@ -313,7 +320,8 @@ window.APP_EXAM_PAPERS['rai-112-1-raic016'] = {
     "5.1 V",
     "6.5 V"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/112070_908_2103_22.webp"
   },
   {
    "n": 23,
@@ -326,7 +334,8 @@ window.APP_EXAM_PAPERS['rai-112-1-raic016'] = {
     "-2.5 V",
     "-3 V"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112070_908_2103_23.webp"
   },
   {
    "n": 24,
@@ -339,7 +348,8 @@ window.APP_EXAM_PAPERS['rai-112-1-raic016'] = {
     "20 kΩ",
     "24 kΩ"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112070_908_2103_24.webp"
   },
   {
    "n": 25,
@@ -380,7 +390,8 @@ window.APP_EXAM_PAPERS['rai-112-1-raic016'] = {
     "116",
     "126"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112070_908_2103_27.webp"
   },
   {
    "n": 28,
@@ -393,7 +404,8 @@ window.APP_EXAM_PAPERS['rai-112-1-raic016'] = {
     "提升輸入阻抗",
     "頻率補償"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112070_908_2103_28.webp"
   },
   {
    "n": 29,
@@ -448,7 +460,8 @@ window.APP_EXAM_PAPERS['rai-112-1-raic016'] = {
     "75 Ω",
     "750 Ω"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112070_908_2103_32.webp"
   },
   {
    "n": 33,
@@ -489,7 +502,8 @@ window.APP_EXAM_PAPERS['rai-112-1-raic016'] = {
     "8.33 kΩ",
     "12 kΩ"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112070_908_2103_35.webp"
   },
   {
    "n": 36,
@@ -502,7 +516,8 @@ window.APP_EXAM_PAPERS['rai-112-1-raic016'] = {
     "20 kΩ",
     "50 kΩ"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112070_908_2103_36.webp"
   },
   {
    "n": 37,
@@ -515,7 +530,8 @@ window.APP_EXAM_PAPERS['rai-112-1-raic016'] = {
     "94 ms",
     "407 ms"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/112070_908_2103_37.webp"
   },
   {
    "n": 38,
@@ -542,7 +558,8 @@ window.APP_EXAM_PAPERS['rai-112-1-raic016'] = {
     "94",
     "104"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112070_908_2103_39.webp"
   },
   {
    "n": 40,
@@ -555,7 +572,8 @@ window.APP_EXAM_PAPERS['rai-112-1-raic016'] = {
     "2.6 V",
     "-2.6 V"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112070_908_2103_40.webp"
   }
  ]
 };

@@ -243,12 +243,14 @@ window.APP_EXAM_PAPERS['gao-107-1-p024'] = {
    "type": "single",
    "q": "下列那一個化合物具有 β-內醯胺（β-lactam）的結構？",
    "o": [
-    "OOHH",
-    "ONH2",
-    "O",
-    "O"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107090_448_1807_16.webp",
+   "needfig": true
   },
   {
    "n": 17,
@@ -312,14 +314,16 @@ window.APP_EXAM_PAPERS['gao-107-1-p024'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列反應中，主要產物分子為：Br2?NHBrBr",
+   "q": "下列反應中，主要產物分子為：Br2?",
    "o": [
-    "N",
-    "NHHBr",
-    "N",
-    "NBr H H"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107090_448_1807_21.webp",
+   "needfig": true
   },
   {
    "n": 22,

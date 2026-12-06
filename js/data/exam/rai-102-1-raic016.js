@@ -40,7 +40,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "n 通道接面場效電晶體（N-JFET）",
     "p 通道接面場效電晶體（P-JFET） GD"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102080_908_2104_2.webp"
   },
   {
    "n": 3,
@@ -53,7 +54,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "當輸入電壓 Vi 為 7V，LED 燈為暗 10kΩ",
     "此電路為比較器電路 VREF-Vo10kΩ Vi + 470Ω-12VLED"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102080_908_2104_3.webp"
   },
   {
    "n": 4,
@@ -108,7 +110,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "2 V ≤ vI ≤ 8 V 2 kΩ4V",
     "4 V ≤ v I ≤ 10 V - -"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102080_908_2104_7.webp"
   },
   {
    "n": 8,
@@ -121,7 +124,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "71.4 Hz",
     "81.4 Hz 30 μF0.2 H"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/102080_908_2104_8.webp"
   },
   {
    "n": 9,
@@ -134,7 +138,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "13.3 V ac - vO +vS",
     "17.3 V-"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102080_908_2104_9.webp"
   },
   {
    "n": 10,
@@ -160,7 +165,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "提供定電流源 R1",
     "解調接至控制端D1 R2"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102080_908_2104_11.webp"
   },
   {
    "n": 12,
@@ -173,7 +179,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "D1(OFF), D2(ON)",
     "D1(OFF), D2(OFF)+D1 D2 Vout-GNDR1-VP2"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102080_908_2104_12.webp"
   },
   {
    "n": 13,
@@ -200,7 +207,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "影響輸出波形的頻率 C",
     "電容值愈大，輸出波形愈接近輸入波形 R"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/102080_908_2104_14.webp"
   },
   {
    "n": 15,
@@ -213,7 +221,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "400 Ω",
     "500 Ω+ IZRLVZ-"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102080_908_2104_15.webp"
   },
   {
    "n": 16,
@@ -226,7 +235,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "-gmRE",
     "-gmRE/(1+gmRE) voRE"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102080_908_2104_16.webp"
   },
   {
    "n": 17,
@@ -239,7 +249,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "-15/2",
     "-25/3 RGVOC1Ii"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102080_908_2104_17.webp"
   },
   {
    "n": 18,
@@ -252,7 +263,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "65 MHzRC=5.6 kΩ",
     "70 MHz VoViCL=0.5 pF"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/102080_908_2104_18.webp"
   },
   {
    "n": 19,
@@ -265,7 +277,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "降低 CD 可增加 ωH - ωL RD CDRGVo",
     "增加 RG 可增加 ωH - ωLcViRS CS"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102080_908_2104_19.webp"
   },
   {
    "n": 20,
@@ -292,7 +305,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "轉阻放大器（Transresistance Amplifier） ＿＿＿ vo",
     "截波電路（Limiter Circuit） ＿＿＿ + v ＿＿＿ RG- sigRL-VSS"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/102080_908_2104_21.webp"
   },
   {
    "n": 22,
@@ -305,7 +319,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "3.5 V RG1",
     "3VVGIDRG2RD"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/102080_908_2104_22.webp"
   },
   {
    "n": 23,
@@ -332,7 +347,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "2π (γ 01 + γ 02 )C L Vo",
     "Vin2π (γ 01 // γ 02 )C L CLM1"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/102080_908_2104_24.webp"
   },
   {
    "n": 25,
@@ -372,7 +388,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "450 Hz C1 C2Vi +",
     "700 Hz 0.1μF 0.1μF Vo-R214.14 kΩ"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/102080_908_2104_27.webp"
   },
   {
    "n": 28,
@@ -385,7 +402,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "2(β+1)VT/I ＿＿＿ B1",
     "4(β+1)VT/I ＿＿＿ Q1 ＿＿＿ Q2B2RidI-VEE"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/102080_908_2104_28.webp"
   },
   {
    "n": 29,
@@ -412,7 +430,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "40 kΩQ1 Q2",
     "50 kΩRe ReIRid-VEE"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/102080_908_2104_30.webp"
   },
   {
    "n": 31,
@@ -439,7 +458,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "受外接電容與 MOSFET 寄生電容的影響程度均相同",
     "主要受其他電容影響，但受外接電容與 MOSFET 寄生電容的影響程度不大"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102080_908_2104_32.webp"
   },
   {
    "n": 33,
@@ -452,7 +472,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "5 mVR1",
     "2 mV-VO+VIN"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102080_908_2104_33.webp"
   },
   {
    "n": 34,
@@ -465,7 +486,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "15 V +VCC",
     "18 V 3kΩ3V +VoVi --VCC"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/102080_908_2104_34.webp"
   },
   {
    "n": 35,
@@ -478,7 +500,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "38 kΩ",
     "45 kΩ RGVoC2RLC1Vi"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102080_908_2104_35.webp"
   },
   {
    "n": 36,
@@ -491,7 +514,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "1/3",
     "1/2 - 15kΩ-+R1 + VoR2"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102080_908_2104_36.webp"
   },
   {
    "n": 37,
@@ -517,7 +541,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "1/10",
     "∞ M3 M4VoVi+ M1 M2 Vi-10 kΩ"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/102080_908_2104_38.webp"
   },
   {
    "n": 39,
@@ -530,7 +555,8 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
     "輸出阻抗、電壓增益 vo/vi",
     "輸出阻抗、頻寬 I2viQ1 voQ2I1"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/102080_908_2104_39.webp"
   },
   {
    "n": 40,

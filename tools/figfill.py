@@ -21,6 +21,12 @@ sys.path.insert(0, HERE)
 import cropfig
 
 
+def load_stems(pid):
+    s = open(os.path.join(ROOT, 'js/data/exam', pid + '.js'), encoding='utf-8').read()
+    d = json.loads(s[s.index("['%s'] = " % pid) + len(pid) + 7:].rstrip().rstrip(';'))
+    return {q['n']: q['q'] for q in d['qs'] if '都在圖上' not in q['q']}
+
+
 def main():
     if len(sys.argv) < 2: sys.exit(__doc__)
     src = sys.argv[1]
@@ -45,8 +51,8 @@ def main():
             if os.path.exists(dst):
                 done[pid][n] = fn; continue
             try:
-                if pages is None: pages = cropfig.boxes(pdf)
-                cropfig.crop(pdf, n, dst, pages=pages)
+                if pages is None: pages, stems = cropfig.boxes(pdf), load_stems(pid)
+                cropfig.crop(pdf, n, dst, pages=pages, stems=stems)
                 done[pid][n] = fn; nq += 1
             except BaseException as e:
                 bad.append([pid, n, str(e)[:120]])

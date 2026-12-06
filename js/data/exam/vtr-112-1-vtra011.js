@@ -40,7 +40,8 @@ window.APP_EXAM_PAPERS['vtr-112-1-vtra011'] = {
     "P1；b+c+d+f+g+h；f+g+h+i+j+k",
     "P1；b+c+d+f+g+h；i+j+k"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/112070_133_2001_2.webp"
   },
   {
    "n": 3,
@@ -262,7 +263,8 @@ window.APP_EXAM_PAPERS['vtr-112-1-vtra011'] = {
     "貨幣工資在 a、b 點皆可自由調整",
     "貨幣工資在 a、b 點皆不可自由調整"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/112070_133_2001_18.webp"
   },
   {
    "n": 19,

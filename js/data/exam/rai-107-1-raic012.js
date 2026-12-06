@@ -166,7 +166,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raic012'] = {
     "1.5",
     "2.0"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107070_906_2004_11.webp"
   },
   {
    "n": 12,
@@ -488,7 +489,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raic012'] = {
     "20 rpm、順時鐘",
     "15 rpm、逆時鐘"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107070_906_2004_34.webp"
   },
   {
    "n": 35,

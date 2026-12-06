@@ -145,14 +145,16 @@ window.APP_EXAM_PAPERS['rai-105-1-raib006'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下圖為一個全以 NAND 閘所構成的電路。若將該電路的功能以 sum-of-products 形式的布林函數（Boolean function）描述，則下列何者正確？ABSC",
+   "q": "下圖為一個全以 NAND 閘所構成的電路。若將該電路的功能以 sum-of-products 形式的布林函數（Boolean function）描述，則下列何者正確？",
    "o": [
-    "S = ABC",
-    "S = A + BC",
-    "S = AB + BC",
-    "S = AB + BC"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/105070_808_1307_10.webp",
+   "needfig": true
   },
   {
    "n": 11,
@@ -220,7 +222,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raib006'] = {
     "在陣列上，若一節點的索引值為 612，其左邊子節點的索引值為 1224",
     "在陣列上，若一節點的索引值為 396，其右邊子節點的索引值為 793"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105070_808_1307_15.webp"
   },
   {
    "n": 16,
@@ -233,7 +236,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raib006'] = {
     "line (1): int rear2 = rear % MaxQueueSize;line (2): if (front == (rear2 + 1) % MaxSize) QueueFull();",
     "line (1): int rear2 = (rear + 1) % MaxQueueSize;line (2): if (front == (rear2 + 1) % MaxSize) QueueFull();"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105070_808_1307_16.webp"
   },
   {
    "n": 17,
@@ -246,7 +250,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raib006'] = {
     "6",
     "8"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105070_808_1307_17.webp"
   },
   {
    "n": 18,
@@ -273,7 +278,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raib006'] = {
     "15",
     "17"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105070_808_1307_19.webp"
   },
   {
    "n": 20,

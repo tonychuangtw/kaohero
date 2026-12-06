@@ -387,7 +387,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic008'] = {
     "A003",
     "A004"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104070_902_0410_27.webp"
   },
   {
    "n": 28,
@@ -428,7 +429,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic008'] = {
     "B003",
     "B004"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104070_902_0410_30.webp"
   },
   {
    "n": 31,
@@ -454,7 +456,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic008'] = {
     "600 個",
     "700 個"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104070_902_0410_32.webp"
   },
   {
    "n": 33,
@@ -691,7 +694,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic008'] = {
     "3 個",
     "4 個"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104070_902_0410_49.webp"
   },
   {
    "n": 50,

@@ -50,12 +50,11 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
    "q": "Hb SS病人的血色素電泳除可以見到大量的Hb S存在外，還可以見到約10～15%的：",
    "o": [
     "Hb A",
-    "Hb A",
+    "Hb A₂",
     "Hb C",
     "Hb F"
    ],
-   "a": 3,
-   "exp": "✅ (D) Hb SS（鐮狀細胞貧血）病人因 β 鏈突變，代償性製造 γ 鏈，故電泳除大量 Hb S 外，常見約 10～15% 的 Hb F，可作為病情修飾因子。\n❌ (A) 此處選項與 B 同為 Hb A，但 Hb SS 病人幾乎無正常 Hb A 生成。\n❌ (B) 同 A，Hb SS 病人 β 鏈異常，無法製造足量 Hb A。\n❌ (C) Hb C 為另一種 β 鏈變異，與鐮狀細胞貧血無關。\n📚 出處：Hoffman Hematology: Basic Principles and Practice，鐮狀細胞病章節。"
+   "a": 3
   },
   {
    "n": 4,

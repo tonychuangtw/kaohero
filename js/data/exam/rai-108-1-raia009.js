@@ -34,12 +34,14 @@ window.APP_EXAM_PAPERS['rai-108-1-raia009'] = {
    "type": "single",
    "q": "在三度空間中，由 P1(4, 6, 5)、P2(4, 9, 5)與 P3(8, 6, 7)所形成的三角形面積為何？",
    "o": [
-    "45",
-    "45",
-    "2",
-    "2"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108070_703_2203_2.webp",
+   "needfig": true
   },
   {
    "n": 3,
@@ -58,14 +60,16 @@ window.APP_EXAM_PAPERS['rai-108-1-raia009'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "試決定 a 與 b 之值，使以下系統方程式具有無限多組解（infinite number of solutions）？x + 2 y + 3z = 52 x + y + az = 43x + 2 y + 2 z = b3 3 4 4",
+   "q": "試決定 a 與 b 之值，使以下系統方程式具有無限多組解（infinite number of solutions）？",
    "o": [
-    "a = − ，b = −7",
-    "a = ，b = 7",
-    "a = − ，b = −7",
-    "a = − ，b = 74 4 3 3"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108070_703_2203_4.webp",
+   "needfig": true
   },
   {
    "n": 5,
@@ -125,14 +129,16 @@ window.APP_EXAM_PAPERS['rai-108-1-raia009'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "根據下圖所示之路徑 C = C1 + C2， z = x + yi ，試問線積分 ∫ zdz 為何？Cπ π 5π 5π",
+   "q": "根據下圖所示之路徑 C = C1 + C2， z = x + yi ，試問線積分 ∫ zdz 為何？",
    "o": [
-    "1 + i",
-    "(1 + )i",
-    "1 + i",
-    "(1 + )i2 2 2 2"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108070_703_2203_9.webp",
+   "needfig": true
   },
   {
    "n": 10,
@@ -232,12 +238,14 @@ window.APP_EXAM_PAPERS['rai-108-1-raia009'] = {
    "type": "single",
    "q": "設 f ( x) = ⎨ ，求其傅立葉轉換（Fourier transform）中 fˆ (ω ) = ∫−∞ f ( x)e dx 為何？⎩0, 其他 2π1 sin 2ω sin 2ω",
    "o": [
-    "fˆ (ω ) =",
-    "fˆ (ω ) =2π ω ω2 sin 2ω sin 2ω",
-    "fˆ (ω ) =",
-    "fˆ (ω ) = 2ππ ω ω"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108070_703_2203_17.webp",
+   "needfig": true
   },
   {
    "n": 18,

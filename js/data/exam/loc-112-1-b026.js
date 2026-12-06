@@ -294,14 +294,16 @@ window.APP_EXAM_PAPERS['loc-112-1-b026'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列反應的主要產物為何？BH3 H2O2?NaOH",
+   "q": "下列反應的主要產物為何？BH3 H2O2?",
    "o": [
-    "OH",
-    "OHO",
-    "OH",
-    "HOH"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/112200_445_3407_20.webp",
+   "needfig": true
   },
   {
    "n": 21,

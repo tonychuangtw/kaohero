@@ -706,7 +706,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic017'] = {
     "C○",
     "①"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104070_910_1704_50.webp"
   }
  ]
 };

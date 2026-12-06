@@ -35,12 +35,14 @@ window.APP_EXAM_PAPERS['rad-115-2-rad6'] = {
    "type": "single",
    "q": "試計算 10 mg 無載體（carrier-free）的 F 離子，其比活度（specific activity）為何？（t1/2＝110 min，單位為 MBq/mmol）",
    "o": [
-    "9.48×10 MBq/mmol",
-    "3.51×10 MBq/mmol",
-    "6.32×10 MBq/mmol",
-    "3.51×10 MBq/mmol"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/115090_309_0605_2.webp",
+   "needfig": true
   },
   {
    "n": 3,
@@ -395,10 +397,10 @@ window.APP_EXAM_PAPERS['rad-115-2-rad6'] = {
    "type": "single",
    "q": "下列何種同位素最常被用來輔助治療分化型甲狀腺癌？",
    "o": [
-    "I-NaI",
-    "I-NaI",
-    "I-NaI",
-    "I-NaI"
+    "¹²³I-NaI",
+    "¹²⁴I-NaI",
+    "¹²⁵I-NaI",
+    "¹³¹I-NaI"
    ],
    "a": 3
   },

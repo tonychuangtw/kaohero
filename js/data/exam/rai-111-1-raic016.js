@@ -100,7 +100,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic016'] = {
     "RC / (2rπ + 2 RE )",
     "RC / (rπ + RE )"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111070_909_2003_6.webp"
   },
   {
    "n": 7,
@@ -199,7 +200,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic016'] = {
     "6",
     "16"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111070_909_2003_13.webp"
   },
   {
    "n": 14,
@@ -226,7 +228,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic016'] = {
     "V1 = 2 伏特， V2 = 8 伏特",
     "V1 = 4 伏特， V2 = 2 伏特"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111070_909_2003_15.webp"
   },
   {
    "n": 16,
@@ -267,7 +270,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic016'] = {
     "R1 = 2R2",
     "I1V1 = 2I2V2"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111070_909_2003_18.webp"
   },
   {
    "n": 19,
@@ -280,7 +284,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic016'] = {
     "1",
     "0.3"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111070_909_2003_19.webp"
   },
   {
    "n": 20,
@@ -293,7 +298,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic016'] = {
     "60 mA",
     "74 mA"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111070_909_2003_20.webp"
   },
   {
    "n": 21,
@@ -306,7 +312,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic016'] = {
     "vout 最高電壓為 0 伏特",
     "vC 之穩態電壓為 −20 伏特"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/111070_909_2003_21.webp"
   },
   {
    "n": 22,
@@ -319,7 +326,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic016'] = {
     "輸出為直流電壓，電壓 = 4.3 伏特",
     "輸出為直流電壓，電壓 = −5 伏特"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/111070_909_2003_22.webp"
   },
   {
    "n": 23,
@@ -332,7 +340,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic016'] = {
     "( g m vi ) × (ro / / RL )",
     "( g m vi ) × (ro + RL )"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111070_909_2003_23.webp"
   },
   {
    "n": 24,
@@ -359,20 +368,23 @@ window.APP_EXAM_PAPERS['rai-111-1-raic016'] = {
     "− g m Ro",
     "− g m ( Ro / / ro )"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/111070_909_2003_25.webp"
   },
   {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之 PNP 雙極性電晶體（BJT），下列何者為其輸出特性曲線圖？EIEBIBICC",
+   "q": "如圖所示之 PNP 雙極性電晶體（BJT），下列何者為其輸出特性曲線圖？",
    "o": [
-    "IC (mA)",
-    "IC (mA)",
-    "IC (mA)",
-    "IC (mA)0 VCE (V) 0VCE (V)VCE (V) VCE (V)0 0"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111070_909_2003_26.webp",
+   "needfig": true
   },
   {
    "n": 27,
@@ -385,7 +397,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic016'] = {
     "-6 V",
     "6V"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111070_909_2003_27.webp"
   },
   {
    "n": 28,
@@ -398,7 +411,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic016'] = {
     "2.8 V",
     "3.8 V"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111070_909_2003_28.webp"
   },
   {
    "n": 29,
@@ -411,7 +425,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic016'] = {
     "40",
     "25"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/111070_909_2003_29.webp"
   },
   {
    "n": 30,
@@ -424,7 +439,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic016'] = {
     "4V",
     "5V"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/111070_909_2003_30.webp"
   },
   {
    "n": 31,
@@ -437,7 +453,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic016'] = {
     "10",
     "100"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111070_909_2003_31.webp"
   },
   {
    "n": 32,
@@ -450,7 +467,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic016'] = {
     "提高 R",
     "選用逆向飽和電流（Is）較大之 BJT 電晶體"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111070_909_2003_32.webp"
   },
   {
    "n": 33,
@@ -476,7 +494,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic016'] = {
     "2V",
     "4V"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/111070_909_2003_34.webp"
   },
   {
    "n": 35,
@@ -489,7 +508,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic016'] = {
     "-40",
     "-100"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/111070_909_2003_35.webp"
   },
   {
    "n": 36,
@@ -502,7 +522,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic016'] = {
     "160 kHz",
     "1 MHz"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/111070_909_2003_36.webp"
   },
   {
    "n": 37,
@@ -515,7 +536,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic016'] = {
     "2.8 V",
     "3.8 V"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/111070_909_2003_37.webp"
   },
   {
    "n": 38,
@@ -528,7 +550,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic016'] = {
     "100",
     "50"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111070_909_2003_38.webp"
   },
   {
    "n": 39,
@@ -541,7 +564,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic016'] = {
     "vI < − 5 V",
     "v I > +5 V"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/111070_909_2003_39.webp"
   },
   {
    "n": 40,
@@ -554,7 +578,8 @@ window.APP_EXAM_PAPERS['rai-111-1-raic016'] = {
     "1.1 kHz",
     "5.5 kHz"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111070_909_2003_40.webp"
   }
  ]
 };

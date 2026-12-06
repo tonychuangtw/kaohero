@@ -259,13 +259,14 @@ window.APP_EXAM_PAPERS['loc-104-1-b024'] = {
    "type": "single",
    "q": "下列函數（function）何者正確？",
    "o": [
-    "double funl(int r);",
-    "double fun2(float i)",
-    "int fun3(int x)",
-    "void fun4(int s){ ＿＿＿ { ＿＿＿ { ＿＿＿ {return(3.14 * 2 * r); ＿＿＿ return(3 * i); ＿＿＿ int x; ＿＿＿ print(\"%i\", s);} ＿＿＿ } ＿＿＿ return(x * x * x); ＿＿＿ return s;} ＿＿＿ }"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 1,
-   "exp": "✅ (B) double fun2(float i) 後直接接大括號主體並回傳 double 值，函式定義的語法正確。（本題四個選項的函式主體在轉檔時被合併到最後一個選項，判讀時須對應各自的宣告。）\n❌ (A) 函式標頭後加了分號即成為「宣告」，其後再接主體屬語法錯誤。\n❌ (C) 函式主體內重複宣告與參數同名的變數 x，造成名稱衝突。\n❌ (D) 宣告為 void 的函式卻回傳值，型態不符。\n📚 出處：C 語言函式定義與宣告的語法"
+   "fig": "img/q/104180_438_2215_18.webp",
+   "needfig": true
   },
   {
    "n": 19,

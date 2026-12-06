@@ -164,13 +164,14 @@ window.APP_EXAM_PAPERS['loc-107-1-a017'] = {
    "type": "single",
    "q": "求微分方程式 xy ′ + y = sin x 的解。（選項中 C 為任意常數）(− cos x + c) (− tan x + c) (− cos x + c sin x)",
    "o": [
-    "y=",
-    "y=",
-    "y = − cos x + c sin x",
-    "y=x x x"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 0,
-   "exp": "✅ (A) xy′ + y = (xy)′ = sin x，積分得 xy = −cos x + C，故 y = (−cos x + C)/x。\n❌ (B) 與積分結果不符。\n❌ (C) 未除以 x。\n❌ (D) 分子的形式不正確。\n📚 出處：一階線性微分方程式的正合形式。"
+   "fig": "img/q/107190_335_2712_11.webp",
+   "needfig": true
   },
   {
    "n": 12,
@@ -275,15 +276,16 @@ window.APP_EXAM_PAPERS['loc-107-1-a017'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "離散隨機變數 X 與 Y 之結合機率質量函數（joint probability mass function）為：⎧c ⋅ xy 2 , if x = 1,2, y = 1,2,3p X ,Y ( x, y ) = ⎨ ，試問下列何者正確？⎩0, otherwise4 5 10 12",
+   "q": "離散隨機變數 X 與 Y 之結合機率質量函數（joint probability mass function）為：⎧c ⋅ xy 2 , if x = 1,2, y = 1,2,3p X ,Y ( x, y ) = ⎨ ，試問下列何者正確？",
    "o": [
-    "E[ X ] =",
-    "E[ X ] =",
-    "E[ X ] =",
-    "E[ X ] =3 3 7 7"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 1,
-   "exp": "✅ (B) 由 Σ c·xy² = c × 3 × 14 = 42c = 1 得 c = 1/42；邊際機率 p(x) = 14x/42 = x/3，E[X] = 1 × (1/3) + 2 × (2/3) = 5/3。\n❌ (A) 4/3 與邊際分配不符。\n❌ (C) 10/7 的常數 c 取用有誤。\n❌ (D) 12/7 同樣不符。\n📚 出處：結合機率質量函數與邊際期望值。"
+   "fig": "img/q/107190_335_2712_19.webp",
+   "needfig": true
   },
   {
    "n": 20,

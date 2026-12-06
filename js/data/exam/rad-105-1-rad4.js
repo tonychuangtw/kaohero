@@ -723,12 +723,14 @@ window.APP_EXAM_PAPERS['rad-105-1-rad4'] = {
    "type": "single",
    "q": "當MRI取樣的頻寬變成2倍時，對訊雜比（signal-to-noise ratio）之影響為何？",
    "o": [
-    "訊雜比變成 倍",
-    "訊雜比變成 倍",
-    "訊雜比變成2倍",
-    "和訊雜比無關"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105020_309_44_51.webp",
+   "needfig": true
   },
   {
    "n": 52,

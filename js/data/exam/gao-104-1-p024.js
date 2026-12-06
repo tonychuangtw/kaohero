@@ -63,14 +63,16 @@ window.APP_EXAM_PAPERS['gao-104-1-p024'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "請問下列反應的主要產物為何？ Br CH 3 (CH 3) 3CO-K+, 25 oC CH3 CH3 CH3 CH3 CH2 A. B. C. D.",
+   "q": "請問下列反應的主要產物為何？",
    "o": [
-    "CH 3",
-    "CH 3",
-    "CH 3",
-    "CH 3"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104080_446_1907_4.webp",
+   "needfig": true
   },
   {
    "n": 5,
@@ -268,12 +270,14 @@ window.APP_EXAM_PAPERS['gao-104-1-p024'] = {
    "type": "single",
    "q": "下列反應的產物為何？(其中 O* 代表 18O)OH2 O* + NaOHOO O",
    "o": [
-    "+",
-    "+O*Na O*H ONa O*HO O",
-    "+",
-    "+ONa OH O*Na OH"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104080_446_1907_18.webp",
+   "needfig": true
   },
   {
    "n": 19,

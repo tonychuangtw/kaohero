@@ -1101,12 +1101,14 @@ window.APP_EXAM_PAPERS['rad-111-1-rad3'] = {
    "type": "single",
    "q": "正子斷層掃描的 FDG 核醫藥物用於癌症造影時，通常利用標準攝取值（SUV）來評估相關組織的 FDG 攝取量。SUV 如何由以下三種測量值獲得？ 體重（body weight） 單位體積的藥物活度濃度（concentration ofactivity） 注射到體內的藥物活度（injected activity）",
    "o": [
-    "× ÷",
-    "× ÷",
-    "× ÷",
-    "× ×"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/111020_309_33_78.webp",
+   "needfig": true
   },
   {
    "n": 79,

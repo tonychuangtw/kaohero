@@ -179,7 +179,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raib006'] = {
     "181.82 MHz",
     "166.67 MHz"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109070_809_1406_12.webp"
   },
   {
    "n": 13,
@@ -206,7 +207,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raib006'] = {
     "8",
     "10"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109070_809_1406_14.webp"
   },
   {
    "n": 15,
@@ -233,7 +235,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raib006'] = {
     "2",
     "3"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109070_809_1406_16.webp"
   },
   {
    "n": 17,
@@ -288,7 +291,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raib006'] = {
     "DEBCA",
     "DEBAC"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109070_809_1406_20.webp"
   },
   {
    "n": 21,
@@ -301,7 +305,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raib006'] = {
     "45",
     "50"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109070_809_1406_21.webp"
   },
   {
    "n": 22,

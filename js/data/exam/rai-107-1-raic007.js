@@ -54,7 +54,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raic007'] = {
     "598",
     "603"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107070_902_0311_3.webp"
   },
   {
    "n": 4,
@@ -81,7 +82,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raic007'] = {
     "607",
     "613"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107070_902_0311_5.webp"
   },
   {
    "n": 6,

@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
     "-0.3 V1 kΩ",
     "-0.4 V"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104070_909_2104_1.webp"
   },
   {
    "n": 2,
@@ -39,7 +40,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
     "3 V－",
     "4 V 2R 2R 2R 2R VO+R R R 2R2R"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104070_909_2104_2.webp"
   },
   {
    "n": 3,
@@ -52,7 +54,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
     "調整共模互斥比 2－ 7",
     "調整電壓增益 μA741 63 5+ RL1 - VEEVR"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104070_909_2104_3.webp"
   },
   {
    "n": 4,
@@ -65,7 +68,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
     "25 k R1",
     "∞ －vI+ vORRi"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104070_909_2104_4.webp"
   },
   {
    "n": 5,
@@ -114,12 +118,14 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "type": "single",
    "q": "當一雙極接面電晶體（BJT）操作於主動模式，其轉導值（transconductance）gm 與集極電流 IC 的關係為：1 1",
    "o": [
-    "gm ∝ IC",
-    "gm ∝ IC",
-    "gm ∝",
-    "gm ∝IC IC"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104070_909_2104_8.webp",
+   "needfig": true
   },
   {
    "n": 9,
@@ -132,7 +138,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
     "-0.5%R C L",
     "-1%"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104070_909_2104_9.webp"
   },
   {
    "n": 10,
@@ -187,7 +194,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
     "20 V +",
     "28 V ac 10 Vrms D1 C vO－"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104070_909_2104_13.webp"
   },
   {
    "n": 14,
@@ -200,7 +208,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
     "8.3 V",
     "3.7 V DRVDC"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104070_909_2104_14.webp"
   },
   {
    "n": 15,
@@ -213,7 +222,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
     "7 V 1 mA",
     "10 V VoD1 2 kΩD2VI"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104070_909_2104_15.webp"
   },
   {
    "n": 16,
@@ -254,7 +264,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
     "RC || ro RC CC2",
     "RC + re Rsig CC1Vi VORLVsig + RoutRB－ ICE-VEE"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104070_909_2104_18.webp"
   },
   {
    "n": 19,
@@ -267,7 +278,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
     "-8 ∞",
     "-4 R L+v RB－ i ReI ∞-VEE"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104070_909_2104_19.webp"
   },
   {
    "n": 20,
@@ -280,7 +292,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
     "8310 kΩ",
     "101(∞)10 kΩ (∞)(∞)iiVS+ 100 kΩio +－ 10 kΩ 10 kΩ VO－-10 V"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104070_909_2104_20.webp"
   },
   {
    "n": 21,
@@ -307,7 +320,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
     "0.5 V ≤ vG ≤ 2.5 V",
     "1.5 V ≤ vG ≤ 2.5 V vG+1 V"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104070_909_2104_22.webp"
   },
   {
    "n": 23,
@@ -320,7 +334,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
     "若電晶體操作於飽和區，增加 RB 可使電晶體進入順向主動（forward active）區",
     "若電晶體操作於飽和區，增加 RE 可使電晶體進入順向主動（forward active）區"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104070_909_2104_23.webp"
   },
   {
    "n": 24,
@@ -333,7 +348,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
     "-20/3RD",
     "-25/3Rb VoVbC1RsVi"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104070_909_2104_24.webp"
   },
   {
    "n": 25,
@@ -374,7 +390,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
     "74 RD",
     "94VD=0.2 V"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104070_909_2104_27.webp"
   },
   {
    "n": 28,
@@ -387,7 +404,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
     "∞ vI",
     "0vORiRs"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104070_909_2104_28.webp"
   },
   {
    "n": 29,
@@ -413,7 +431,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
     "39",
     "49 C C C－+ VoR R R"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104070_909_2104_30.webp"
   },
   {
    "n": 31,
@@ -440,7 +459,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
     "3 GHz",
     "4 GHz R1VoVin2 pF"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104070_909_2104_32.webp"
   },
   {
    "n": 33,
@@ -453,7 +473,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
     "398 Hz 4 kΩ R1",
     "498 Hz－4 kΩ VoR2+0.1 μF"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104070_909_2104_33.webp"
   },
   {
    "n": 34,
@@ -466,7 +487,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
     "18 V +VCC",
     "30 V 3 kΩ1V+ VoVi －-VCC"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104070_909_2104_34.webp"
   },
   {
    "n": 35,
@@ -479,7 +501,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
     "正弦波 － R1－",
     "脈波 + Vo+R2R3"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104070_909_2104_35.webp"
   },
   {
    "n": 36,
@@ -505,7 +528,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
     "250 kHz R L1",
     "125 kHzCL2"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104070_909_2104_37.webp"
   },
   {
    "n": 38,

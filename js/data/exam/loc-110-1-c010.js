@@ -704,9 +704,9 @@ window.APP_EXAM_PAPERS['loc-110-1-c010'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "關於慈善組織會社（Charity Organization Society, COS）",
+   "q": "關於慈善組織會社（Charity Organization Society, COS），下列敘述何者錯誤？",
    "o": [
-    "，下列敘述何者錯誤？早期的名稱是「組織慈善救濟暨抑制行乞會社」",
+    "早期的名稱是「組織慈善救濟暨抑制行乞會社」",
     "1869 年由索里牧師（Rev. Henry Solly）建議在倫敦設立",
     "1877 年美國在芝加哥仿效設立",
     "派親善訪問員（friendly visitor）對申請救助者進行調查"

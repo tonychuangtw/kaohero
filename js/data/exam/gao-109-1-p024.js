@@ -208,14 +208,16 @@ window.APP_EXAM_PAPERS['gao-109-1-p024'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "化合物X是經由下列的狄爾士-阿德反應（Diels-Alder reaction）所得到的最終產物，因此化合 物X的結構？ O O",
+   "q": "化合物X是經由下列的狄爾士-阿德反應（Diels-Alder reaction）所得到的最終產物，因此化合 物X的結構？",
    "o": [
-    "+",
-    "X",
-    "+",
-    "CO2"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109090_457_1807_15.webp",
+   "needfig": true
   },
   {
    "n": 16,
@@ -328,14 +330,16 @@ window.APP_EXAM_PAPERS['gao-109-1-p024'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列是D-甘露糖（D-mannose）的費雪投影式（Fischer projection），那一個是它最穩定的椅狀半縮醛（hemiacetal）的結構？CHOHO ＿＿＿ HHO ＿＿＿ HH ＿＿＿ OHH ＿＿＿ OHCH2OHD-mannoseH OH ＿＿＿ H OHHO ＿＿＿ HO",
+   "q": "下列是D-甘露糖（D-mannose）的費雪投影式（Fischer projection），那一個是它最穩定的椅狀半縮醛（hemiacetal）的結構？",
    "o": [
-    "HO",
-    "HOHOH ＿＿＿ OH ＿＿＿ OHH ＿＿＿ OH ＿＿＿ H ＿＿＿ OHH ＿＿＿ H ＿＿＿ HOHH OH ＿＿＿ OH OHOHO ＿＿＿ HO",
-    "HO",
-    "HHO ＿＿＿ OHHO ＿＿＿ OHH H ＿＿＿ OHH ＿＿＿ H ＿＿＿ HH ＿＿＿ H"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109090_457_1807_23.webp",
+   "needfig": true
   },
   {
    "n": 24,

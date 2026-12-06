@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
     "空乏型 NMOS",
     "空乏型 PMOS"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109070_909_2003_1.webp"
   },
   {
    "n": 2,
@@ -53,7 +54,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
     "40 mV",
     "200 mV"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109070_909_2003_3.webp"
   },
   {
    "n": 4,
@@ -94,7 +96,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
     "VDD/2",
     "QP 與 QN 皆關閉，輸出浮接"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109070_909_2003_6.webp"
   },
   {
    "n": 7,
@@ -121,7 +124,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
     "0.5 mA",
     "0.25 mA"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109070_909_2003_8.webp"
   },
   {
    "n": 9,
@@ -163,7 +167,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
     "-4",
     "-5"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109070_909_2003_11.webp"
   },
   {
    "n": 12,
@@ -176,7 +181,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
     "3 MHz",
     "4 MHz"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109070_909_2003_12.webp"
   },
   {
    "n": 13,
@@ -217,7 +223,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
     "5.3 mA",
     "6.3 mA"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109070_909_2003_15.webp"
   },
   {
    "n": 16,
@@ -230,7 +237,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
     "vo 之最高電壓為 2.5 V",
     "vo 之最高電壓為 1 V"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109070_909_2003_16.webp"
   },
   {
    "n": 17,
@@ -243,7 +251,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
     "33 mA",
     "40 mA"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109070_909_2003_17.webp"
   },
   {
    "n": 18,
@@ -272,7 +281,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
     "60 V",
     "80 V"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109070_909_2003_19.webp"
   },
   {
    "n": 20,
@@ -285,7 +295,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
     "1",
     "2"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109070_909_2003_20.webp"
   },
   {
    "n": 21,
@@ -298,7 +309,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
     "6 V",
     "8 V"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109070_909_2003_21.webp"
   },
   {
    "n": 22,
@@ -325,7 +337,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
     "3.54 kΩ",
     "4.67 kΩ"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109070_909_2003_23.webp"
   },
   {
    "n": 24,
@@ -351,7 +364,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
     "Vgs1 = 2.8 V",
     "若 M1 之（W/L）增加兩倍，Vo1 之電壓維持不變"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109070_909_2003_25.webp"
   },
   {
    "n": 26,
@@ -364,7 +378,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
     "2.95 V",
     "1.95 V"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109070_909_2003_26.webp"
   },
   {
    "n": 27,
@@ -377,7 +392,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
     "2.5 kΩ",
     "3.5 kΩ"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109070_909_2003_27.webp"
   },
   {
    "n": 28,
@@ -417,7 +433,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
     "提高輸出阻抗 RO",
     "穩定輸出電流 IO"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109070_909_2003_30.webp"
   },
   {
    "n": 31,
@@ -444,7 +461,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
     "0 V",
     "0.7V"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109070_909_2003_32.webp"
   },
   {
    "n": 33,
@@ -457,7 +475,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
     "5 伏特",
     "6 伏特"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109070_909_2003_33.webp"
   },
   {
    "n": 34,
@@ -470,7 +489,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
     "4",
     "8"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109070_909_2003_34.webp"
   },
   {
    "n": 35,
@@ -496,7 +516,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
     "10 V",
     "20 V"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109070_909_2003_36.webp"
   },
   {
    "n": 37,
@@ -509,7 +530,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
     "187 kHz",
     "796 kHzs +8 2"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109070_909_2003_37.webp"
   },
   {
    "n": 38,
@@ -535,7 +557,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic016'] = {
     "650 kHz",
     "750 kHz"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109070_909_2003_39.webp"
   },
   {
    "n": 40,

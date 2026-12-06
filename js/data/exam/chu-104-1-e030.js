@@ -466,12 +466,14 @@ window.APP_EXAM_PAPERS['chu-104-1-e030'] = {
    "type": "single",
    "q": "三相平衡Δ接電源，線電壓為 V，線電流為 I，功率因數為 cosθ，則三相實功率為幾瓦特？",
    "o": [
-    "VI cosθ",
-    "3 VI cosθ",
-    "3 VI cosθ",
-    "3 3 VI cosθ"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104010_515_0703_32.webp",
+   "needfig": true
   },
   {
    "n": 33,

@@ -401,12 +401,14 @@ window.APP_EXAM_PAPERS['rad-115-1-rad4'] = {
    "type": "single",
    "q": "進行電腦斷層檢查時，影像接受曝射劑量（image receptor exposure）與 kVp 之關係，下列何者正確？",
    "o": [
-    "曝射劑量與 kVp 無關",
-    "曝射劑量正比於 kVp",
-    "曝射劑量正比於 kVp",
-    "曝射劑量正比於 kVp"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/115020_309_0603_28.webp",
+   "needfig": true
   },
   {
    "n": 29,
@@ -484,12 +486,14 @@ window.APP_EXAM_PAPERS['rad-115-1-rad4'] = {
    "type": "single",
    "q": "CT 主要是計算 X 光的線性衰減係數（linear attenuation coefficient），其單位為何？",
    "o": [
-    "mm",
-    "cm",
-    "cm−",
-    "mm"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/115020_309_0603_34.webp",
+   "needfig": true
   },
   {
    "n": 35,

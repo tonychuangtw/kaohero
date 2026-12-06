@@ -126,7 +126,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic012'] = {
     "nA：nG =270：1，轉向相同",
     "nA：nG =270：1，轉向相反"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104070_906_2308_8.webp"
   },
   {
    "n": 9,
@@ -572,7 +573,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic012'] = {
     "4",
     "0.5"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104070_906_2308_40.webp"
   }
  ]
 };

@@ -1134,12 +1134,14 @@ window.APP_EXAM_PAPERS['pha-104-1-ph3'] = {
    "type": "single",
    "q": "承上題，設phenobarbital符合一室模式的藥動學特性，估算在透析儀使用時（on）與關閉後（off），phenobarbital的排除相半衰期各為多少h？",
    "o": [
-    ";",
-    ";",
-    ";",
-    ";"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104020_312_33_80.webp",
+   "needfig": true
   }
  ]
 };

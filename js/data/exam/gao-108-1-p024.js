@@ -344,14 +344,16 @@ window.APP_EXAM_PAPERS['gao-108-1-p024'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列那一化合物進行 SN1 水解反應速率最快？Cl ＿＿＿ Cl ＿＿＿ Cl ＿＿＿ Cl",
+   "q": "下列那一化合物進行 SN1 水解反應速率最快？",
    "o": [
-    "CHCH3",
-    "CHCH3",
-    "CHCH3",
-    "N CHCH3O ＿＿＿ S ＿＿＿ N"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108090_447_1807_23.webp",
+   "needfig": true
   },
   {
    "n": 24,

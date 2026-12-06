@@ -1001,13 +1001,14 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt4'] = {
    "type": "single",
    "q": "下列何者是冠狀病毒在電子顯微鏡下的形態？",
    "o": [
-    "病毒體顆粒平均大小120 nm",
-    "病毒體顆粒平均大小300 nm",
-    "病毒體顆粒平均大小42 nm",
-    "病毒體顆粒平均大小120 nm"
+    "",
+    "",
+    "",
+    ""
    ],
    "a": 0,
-   "exp": "✅ (A) 說明：冠狀病毒為具套膜的正股RNA病毒，電子顯微鏡下直徑約80–160 nm（平均約120 nm），表面有皇冠状棘蛋白。\n❌ (B) 300 nm為痘病毒等大型病毒等級，並非冠狀病毒。\n❌ (C) 42 nm為B型肝炎病毒（Dane particle）的大小。\n❌ (D) 選項與A完全相同，屬重複選項，不為正解。\n📚 出處：Fields Virology Coronaviridae章節；Murray Medical Microbiology 冠狀病毒形態。"
+   "fig": "img/q/112020_308_66_71.webp",
+   "needfig": true
   },
   {
    "n": 72,

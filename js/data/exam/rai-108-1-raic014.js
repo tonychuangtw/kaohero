@@ -54,7 +54,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic014'] = {
     "10",
     "4012A Rx10Ω"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108070_906_2108_3.webp"
   },
   {
    "n": 4,
@@ -123,7 +124,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic014'] = {
     "RT＜R1 R1RT",
     "RT＜(R1＋R3)R2 R3"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108070_906_2108_8.webp"
   },
   {
    "n": 9,
@@ -150,7 +152,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic014'] = {
     "15",
     "196Ω 5Ω 5Ω10VI0 30V"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108070_906_2108_10.webp"
   },
   {
    "n": 11,
@@ -163,7 +166,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic014'] = {
     "14.2 V",
     "15.2 V2Ω5A 50Ω v10Ω10V"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108070_906_2108_11.webp"
   },
   {
    "n": 12,
@@ -176,7 +180,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic014'] = {
     "3V3Ω",
     "6V2A 2Ω 1Ω 2A"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108070_906_2108_12.webp"
   },
   {
    "n": 13,
@@ -189,7 +194,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic014'] = {
     "18 20Ω20Ω",
     "2150Ω5Ω 30ΩA B"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108070_906_2108_13.webp"
   },
   {
    "n": 14,
@@ -202,7 +208,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic014'] = {
     "10 Ω a",
     "16 ΩI4Ω 4A10Ω16Vb"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108070_906_2108_14.webp"
   },
   {
    "n": 15,
@@ -215,7 +222,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic014'] = {
     "3 安培I",
     "4 安培18A 1Ω 6Ωb"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108070_906_2108_15.webp"
   },
   {
    "n": 16,
@@ -228,7 +236,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic014'] = {
     "4 安培",
     "6 安培 4Ω 2ΩI18Ab 2Ω a4Ω 8Ω"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108070_906_2108_16.webp"
   },
   {
    "n": 17,
@@ -241,7 +250,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic014'] = {
     "0.53 A IX",
     "0.92 A 6Ω3Ω 3Ωca5Ω10V 15Vb"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108070_906_2108_17.webp"
   },
   {
    "n": 18,
@@ -254,7 +264,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic014'] = {
     "2 6Ω4Ω",
     "4IL36VRL4Ω 3Ω"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108070_906_2108_18.webp"
   },
   {
    "n": 19,
@@ -267,7 +278,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic014'] = {
     "8 R1 I0",
     "91AR5R4 R25A 1AR33A 3A"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108070_906_2108_19.webp"
   },
   {
    "n": 20,
@@ -280,7 +292,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic014'] = {
     "25",
     "45 ba 5Ω20Ω 10Ω10V2A 20ΩVab"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/108070_906_2108_20.webp"
   },
   {
    "n": 21,
@@ -316,12 +329,14 @@ window.APP_EXAM_PAPERS['rai-108-1-raic014'] = {
    "type": "single",
    "q": "有兩平行金屬板分別接到一個電池的兩端，若金屬板的面積增加為 10 倍，且板距增加為 2 倍，則兩 平行板間的電場會增加為原來的多少倍？",
    "o": [
-    "1",
-    "1",
-    "5",
-    "2"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108070_906_2108_23.webp",
+   "needfig": true
   },
   {
    "n": 24,
@@ -362,7 +377,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic014'] = {
     "5e-0.2t 10Ω iL",
     "5(1-e-0.2t)50V 2H VL"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108070_906_2108_26.webp"
   },
   {
    "n": 27,
@@ -375,7 +391,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic014'] = {
     "25.25 i(t) R",
     "43.25V L"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108070_906_2108_27.webp"
   },
   {
    "n": 28,
@@ -430,7 +447,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic014'] = {
     "7.2 伏特 T T",
     "6 伏特t（ms）1 2 3 4 5 6 7 8 9 10"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108070_906_2108_31.webp"
   },
   {
    "n": 32,
@@ -443,7 +461,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic014'] = {
     "70.71 伏特",
     "74.53 伏特 0 t0 T/6 T/3 T/2 2T/3 5T/6 T-100"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/108070_906_2108_32.webp"
   },
   {
    "n": 33,
@@ -470,7 +489,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic014'] = {
     "0.6 ＋ ZT",
     "0.9 V∠θ R C－"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/108070_906_2108_34.webp"
   },
   {
    "n": 35,
@@ -483,7 +503,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic014'] = {
     "tan-1 3.1 ＋",
     "tan-1 -3.1 V∠θ ZT－ C"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108070_906_2108_35.webp"
   },
   {
    "n": 36,
@@ -538,7 +559,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic014'] = {
     "0.6 落後 I1 I2",
     "0.8 超前 V＝200V∠0°60Hz"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108070_906_2108_39.webp"
   },
   {
    "n": 40,
@@ -551,7 +573,8 @@ window.APP_EXAM_PAPERS['rai-108-1-raic014'] = {
     "2400",
     "3200V RL"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/108070_906_2108_40.webp"
   }
  ]
 };

@@ -82,7 +82,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic014'] = {
     "VA=4 V，VB=10 V",
     "VA=2 V，VB=12 V"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110070_907_2109_5.webp"
   },
   {
    "n": 6,
@@ -95,7 +96,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic014'] = {
     "25",
     "35"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110070_907_2109_6.webp"
   },
   {
    "n": 7,
@@ -108,7 +110,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic014'] = {
     "1安培",
     "4/3安培"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/110070_907_2109_7.webp"
   },
   {
    "n": 8,
@@ -121,7 +124,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic014'] = {
     "6 A",
     "7 A"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110070_907_2109_8.webp"
   },
   {
    "n": 9,
@@ -192,7 +196,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic014'] = {
     "4",
     "6"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110070_907_2109_13.webp"
   },
   {
    "n": 14,
@@ -221,7 +226,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic014'] = {
     "3 Ω",
     "2 Ω"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/110070_907_2109_15.webp"
   },
   {
    "n": 16,
@@ -234,7 +240,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic014'] = {
     "10",
     "12"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110070_907_2109_16.webp"
   },
   {
    "n": 17,
@@ -247,7 +254,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic014'] = {
     "3",
     "4"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110070_907_2109_17.webp"
   },
   {
    "n": 18,
@@ -260,7 +268,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic014'] = {
     "3.5",
     "4.5"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110070_907_2109_18.webp"
   },
   {
    "n": 19,
@@ -273,7 +282,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic014'] = {
     "IN =20 A",
     "流經20 Ω 的電流 I 約為3.3 A"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/110070_907_2109_19.webp"
   },
   {
    "n": 20,
@@ -286,7 +296,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic014'] = {
     "1 W",
     "1.2W"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110070_907_2109_20.webp"
   },
   {
    "n": 21,
@@ -313,7 +324,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic014'] = {
     "無電流產生",
     "垂直流出紙面"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110070_907_2109_22.webp"
   },
   {
    "n": 23,
@@ -326,7 +338,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic014'] = {
     "1+6e-t/2",
     "1+2e-t"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110070_907_2109_23.webp"
   },
   {
    "n": 24,
@@ -339,7 +352,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic014'] = {
     "5安培",
     "6安培"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110070_907_2109_24.webp"
   },
   {
    "n": 25,
@@ -366,7 +380,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic014'] = {
     "6 μF",
     "8 μF"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110070_907_2109_26.webp"
   },
   {
    "n": 27,
@@ -421,7 +436,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic014'] = {
     "0.8",
     "1"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110070_907_2109_30.webp"
   },
   {
    "n": 31,
@@ -443,12 +459,14 @@ window.APP_EXAM_PAPERS['rai-110-1-raic014'] = {
    "type": "single",
    "q": "若在一穩態電路的某兩端電壓 v ( t ) = Vm sin (ω t + α ) ( V ) ，流入該兩端間的電流 i ( t ) = I m sin (ω t + β )",
    "o": [
-    "，則下列敘述何者錯誤？A.瞬時功率表示式 p ( t ) = m m ( cos (α − β ) − cos (ω t + α + β ) ) ( W )V I",
-    "最大瞬時功率 pmax ( t ) = m m ( cos (α − β ) + 1) ( W )V I( cos (α − β ) − 1) ( W )Vm I m",
-    "最小瞬時功率 pmin ( t ) =",
-    "瞬時功率的頻率為電壓頻率的2倍"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110070_907_2109_32.webp",
+   "needfig": true
   },
   {
    "n": 33,
@@ -503,7 +521,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic014'] = {
     "[(R3//R1)+R2]•C",
     "(R1//R2//R3)•C"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110070_907_2109_36.webp"
   },
   {
    "n": 37,
@@ -516,7 +535,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic014'] = {
     "0.8 H",
     "0.4 H"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/110070_907_2109_37.webp"
   },
   {
    "n": 38,

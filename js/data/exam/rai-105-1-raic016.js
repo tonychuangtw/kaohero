@@ -60,14 +60,16 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "圖中邏輯電路的輸出信號 Y 為何？ABYCD",
+   "q": "圖中邏輯電路的輸出信號 Y 為何？",
    "o": [
-    "Y = A+B+C+D",
-    "Y = ABCD",
-    "Y = (A + B)(C + D)",
-    "Y = (A + B)(C + D)"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105070_909_2004_4.webp",
+   "needfig": true
   },
   {
    "n": 5,
@@ -108,7 +110,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
     "高通",
     "全通"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105070_909_2004_7.webp"
   },
   {
    "n": 8,
@@ -151,7 +154,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
     "-7 V",
     "-10 V"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/105070_909_2004_10.webp"
   },
   {
    "n": 11,
@@ -164,7 +168,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
     "4.11 A",
     "5.11 A"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105070_909_2004_11.webp"
   },
   {
    "n": 12,
@@ -177,7 +182,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
     "±6.4 V",
     "±11.4 V"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105070_909_2004_12.webp"
   },
   {
    "n": 13,
@@ -190,7 +196,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
     "電容值 C 變大",
     "電阻值 R 變大"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105070_909_2004_13.webp"
   },
   {
    "n": 14,
@@ -203,7 +210,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
     "3 kΩ",
     "4 kΩ"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105070_909_2004_14.webp"
   },
   {
    "n": 15,
@@ -216,7 +224,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
     "1 mA",
     "2 mA"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105070_909_2004_15.webp"
   },
   {
    "n": 16,
@@ -229,7 +238,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
     "2.5 V/V",
     "∞"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105070_909_2004_16.webp"
   },
   {
    "n": 17,
@@ -255,7 +265,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
     "-RC/RE",
     "-ro/RE"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105070_909_2004_18.webp"
   },
   {
    "n": 19,
@@ -277,12 +288,14 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
    "type": "single",
    "q": "若要使一操作於飽和區的 MOS 電晶體的轉導值增為 2 倍，可藉由下列的何種方式改變汲極電流 ID來達成？",
    "o": [
-    "將 ID 增為 4 倍",
-    "將 ID 增為 2 倍",
-    "將 ID 增為 2 倍",
-    "將 ID 減半"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105070_909_2004_20.webp",
+   "needfig": true
   },
   {
    "n": 21,
@@ -309,7 +322,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
     "-10",
     "-20"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105070_909_2004_22.webp"
   },
   {
    "n": 23,
@@ -322,7 +336,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
     "0.7",
     "1.3"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105070_909_2004_23.webp"
   },
   {
    "n": 24,
@@ -349,7 +364,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
     "0.1 mA",
     "0 mA"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105070_909_2004_25.webp"
   },
   {
    "n": 26,
@@ -362,7 +378,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
     "提高輸入訊號的線性放大範圍",
     "頻率補償"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105070_909_2004_26.webp"
   },
   {
    "n": 27,
@@ -389,7 +406,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
     "716 MHz",
     "816 MHz"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105070_909_2004_28.webp"
   },
   {
    "n": 29,
@@ -402,7 +420,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
     "Cc 增加有助於降低低頻-3 dB 頻率（ ωL ）",
     "該電路為同相放大器V a"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105070_909_2004_29.webp"
   },
   {
    "n": 30,
@@ -471,7 +490,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
     "10",
     "20"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/105070_909_2004_34.webp"
   },
   {
    "n": 35,
@@ -497,7 +517,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
     "100 MHz",
     "125 MHz"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105070_909_2004_36.webp"
   },
   {
    "n": 37,
@@ -538,7 +559,8 @@ window.APP_EXAM_PAPERS['rai-105-1-raic016'] = {
     "150",
     "200"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/105070_909_2004_39.webp"
   },
   {
    "n": 40,

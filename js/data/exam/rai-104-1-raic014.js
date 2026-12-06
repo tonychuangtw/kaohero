@@ -54,7 +54,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic014'] = {
     "5/3 Ω +",
     "2 Ω 10 V R R－"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104070_907_2109_3.webp"
   },
   {
    "n": 4,
@@ -67,7 +68,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic014'] = {
     "12",
     "14RT 6Ω 8Ω8Ω4Ω 4Ω 9Ω"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104070_907_2109_4.webp"
   },
   {
    "n": 5,
@@ -94,7 +96,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic014'] = {
     "3：2 I2",
     "2：1 + 2Ω 4Ω30 V 12 Ω 12 Ω－2Ω"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104070_907_2109_6.webp"
   },
   {
    "n": 7,
@@ -121,7 +124,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic014'] = {
     "1.9",
     "6.3 1 1RT kΩ kΩ1.5 3.5"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104070_907_2109_8.webp"
   },
   {
    "n": 9,
@@ -148,7 +152,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic014'] = {
     "3：25A",
     "4：14Ω+Vs － R1 R21A"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104070_907_2109_10.webp"
   },
   {
    "n": 11,
@@ -161,7 +166,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic014'] = {
     "6 安培 +",
     "8 安培 IA 2 Ω 6V5A－"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104070_907_2109_11.webp"
   },
   {
    "n": 12,
@@ -174,7 +180,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic014'] = {
     "8 6Ω 4Ω+ + V －",
     "1036 V 12 Ω 8Ω 8Ω－"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104070_907_2109_12.webp"
   },
   {
    "n": 13,
@@ -187,7 +194,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic014'] = {
     "I3>I2>I1 I1 I2",
     "I3>I1>I2 + 6Ω 6A12 V －I36Ω"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104070_907_2109_13.webp"
   },
   {
    "n": 14,
@@ -200,7 +208,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic014'] = {
     "44Ω 8Ω",
     "1010 V4V 5A4Ω"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104070_907_2109_14.webp"
   },
   {
    "n": 15,
@@ -213,7 +222,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic014'] = {
     "9 12 Ω",
     "1212 V 9Ω 6Ω RL"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104070_907_2109_15.webp"
   },
   {
    "n": 16,
@@ -226,7 +236,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic014'] = {
     "3 A + －",
     "4 A+3A 2Ω Vx 40 Ω voc ISC－"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104070_907_2109_16.webp"
   },
   {
    "n": 17,
@@ -239,7 +250,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic014'] = {
     "20 Ω + －",
     "-20 Ω +3A 2Ω Vx 40 Ω－"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104070_907_2109_17.webp"
   },
   {
    "n": 18,
@@ -266,7 +278,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic014'] = {
     "3 + Vx －",
     "42Ω 4Ω2Ω 10 A10 V"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104070_907_2109_19.webp"
   },
   {
    "n": 20,
@@ -279,7 +292,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic014'] = {
     "10 Ω 10 A",
     "12 Ω RIsc IL 12 Ω 60 V + V IL 12 Ωoc－"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104070_907_2109_20.webp"
   },
   {
    "n": 21,
@@ -347,7 +361,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic014'] = {
     "5",
     "2.5 3H 5H"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104070_907_2109_25.webp"
   },
   {
    "n": 26,
@@ -388,7 +403,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic014'] = {
     "電容抗值為 10 Ω 10 3 ( A )",
     "電容值為 0.1 F+v (t ) = 100 2 sin 100t R C－"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104070_907_2109_28.webp"
   },
   {
    "n": 29,
@@ -551,7 +567,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raic014'] = {
     "1 安培 i",
     "0 安培 8Ω 10 Ω10 A 2Ω5 μF 6 mH"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/104070_907_2109_40.webp"
   }
  ]
 };

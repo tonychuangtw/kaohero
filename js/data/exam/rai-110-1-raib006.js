@@ -151,7 +151,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raib006'] = {
     "6",
     "14"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110070_806_1608_10.webp"
   },
   {
    "n": 11,
@@ -288,7 +289,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raib006'] = {
     "+*-DEA/BC",
     "+*A-DE/BC"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110070_806_1608_20.webp"
   },
   {
    "n": 21,

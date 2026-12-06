@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic012'] = {
     "軸徑較大處",
     "未圓角處"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/110070_906_2204_1.webp"
   },
   {
    "n": 2,
@@ -469,7 +470,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic012'] = {
     "25.33 rpm",
     "15.79 rpm"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/110070_906_2204_33.webp"
   },
   {
    "n": 34,
@@ -510,7 +512,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic012'] = {
     "Fa1 向右、Fa2 向左",
     "Fa1 向左、Fa2 向右"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/110070_906_2204_36.webp"
   },
   {
    "n": 37,

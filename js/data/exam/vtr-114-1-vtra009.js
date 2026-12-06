@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['vtr-114-1-vtra009'] = {
     "240",
     "280"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/114060_136_1601_1.webp"
   },
   {
    "n": 2,

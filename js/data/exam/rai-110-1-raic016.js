@@ -67,7 +67,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
     "1.5 kΩ",
     "34 kΩ"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110070_909_2103_4.webp"
   },
   {
    "n": 5,
@@ -80,7 +81,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
     "-6",
     "5"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110070_909_2103_5.webp"
   },
   {
    "n": 6,
@@ -93,7 +95,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
     "iE = -(1+β)ICBO",
     "iE = (1+β)ICBO"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110070_909_2103_6.webp"
   },
   {
    "n": 7,
@@ -106,7 +109,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
     "0.54",
     "0.11"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110070_909_2103_7.webp"
   },
   {
    "n": 8,
@@ -174,7 +178,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
     "正輸入或負輸入均可",
     "無法判斷"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110070_909_2103_12.webp"
   },
   {
    "n": 13,
@@ -201,7 +206,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
     "-4 V",
     "-6 V"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/110070_909_2103_14.webp"
   },
   {
    "n": 15,
@@ -228,7 +234,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
     "用於耦接直流信號但隔離交流信號",
     "用於同時隔離直流、交流信號"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110070_909_2103_16.webp"
   },
   {
    "n": 17,
@@ -241,20 +248,23 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
     "vo(t)=20sin(10t)伏特",
     "vo(t)=20 伏特"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/110070_909_2103_17.webp"
   },
   {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，假設二極體皆為理想，vin=Vmsin(ωt)，且 Vm > 3 V，則其輸出電壓 vout 之波形最有可能為下列何者？R1+ +R2vin vout+3V_ __",
+   "q": "如圖所示之電路，假設二極體皆為理想，vin=Vmsin(ωt)，且 Vm > 3 V，則其輸出電壓 vout 之波形最有可能為下列何者？",
    "o": [
-    "vout",
-    "vouttt",
-    "vout",
-    "vouttt"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/110070_909_2103_18.webp",
+   "needfig": true
   },
   {
    "n": 19,
@@ -267,7 +277,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
     "10.6 V",
     "9.2 V"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/110070_909_2103_19.webp"
   },
   {
    "n": 20,
@@ -280,7 +291,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
     "-2.5 V < vB ≤ 0 V",
     "vB ≤ -2.5 V"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110070_909_2103_20.webp"
   },
   {
    "n": 21,
@@ -293,7 +305,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
     "10.6 V",
     "22.6 V"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/110070_909_2103_21.webp"
   },
   {
    "n": 22,
@@ -306,7 +319,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
     "-6 V",
     "-8 V"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/110070_909_2103_22.webp"
   },
   {
    "n": 23,
@@ -319,7 +333,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
     "160 MHz",
     "1600 MHz"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110070_909_2103_23.webp"
   },
   {
    "n": 24,
@@ -360,7 +375,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
     "3V",
     "1.8 V"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110070_909_2103_26.webp"
   },
   {
    "n": 27,
@@ -373,7 +389,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
     "2.4 kΩ",
     "3.2 kΩ"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110070_909_2103_27.webp"
   },
   {
    "n": 28,
@@ -386,7 +403,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
     "2 kΩ",
     "3 kΩ"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110070_909_2103_28.webp"
   },
   {
    "n": 29,
@@ -399,7 +417,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
     "1.6 kΩ",
     "2.4 kΩ"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/110070_909_2103_29.webp"
   },
   {
    "n": 30,
@@ -412,7 +431,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
     "增加 RE",
     "減低 IC"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110070_909_2103_30.webp"
   },
   {
    "n": 31,
@@ -425,7 +445,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
     "4 kΩ",
     "5.5 kΩ"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110070_909_2103_31.webp"
   },
   {
    "n": 32,
@@ -452,7 +473,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
     "10 kHz",
     "50 kHz"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/110070_909_2103_33.webp"
   },
   {
    "n": 34,
@@ -479,7 +501,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
     "2V",
     "4V"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/110070_909_2103_35.webp"
   },
   {
    "n": 36,
@@ -492,7 +515,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
     "保持在+10 V",
     "保持在 0 V"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110070_909_2103_36.webp"
   },
   {
    "n": 37,
@@ -519,7 +543,8 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
     "脈波",
     "方波10s"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/110070_909_2103_38.webp"
   },
   {
    "n": 39,
@@ -538,14 +563,16 @@ window.APP_EXAM_PAPERS['rai-110-1-raic016'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "如圖由理想運算放大器所組成之哈特萊振盪器，其振盪頻率為何？R1 RF-+RL1 L2C1 1",
+   "q": "如圖由理想運算放大器所組成之哈特萊振盪器，其振盪頻率為何？",
    "o": [
-    "f =",
-    "f =2π ( L1 + L2 ) C 2π L1 L2C1 1",
-    "f =",
-    "f =2π ( L1 + L2 ) C 2π L1L2C"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/110070_909_2103_40.webp",
+   "needfig": true
   }
  ]
 };

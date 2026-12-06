@@ -40,7 +40,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic014'] = {
     "0.5",
     "0"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109070_907_2009_2.webp"
   },
   {
    "n": 3,
@@ -95,7 +96,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic014'] = {
     "3",
     "4"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109070_907_2009_6.webp"
   },
   {
    "n": 7,
@@ -108,7 +110,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic014'] = {
     "30",
     "32"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109070_907_2009_7.webp"
   },
   {
    "n": 8,
@@ -121,7 +124,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic014'] = {
     "I1＝6 mA，I2＝3 mA",
     "I1＝6 mA，I2＝4 mA"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109070_907_2009_8.webp"
   },
   {
    "n": 9,
@@ -162,7 +166,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic014'] = {
     "4 A",
     "10 A"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109070_907_2009_11.webp"
   },
   {
    "n": 12,
@@ -175,7 +180,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic014'] = {
     "1.09 A",
     "1.29 A"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109070_907_2009_12.webp"
   },
   {
    "n": 13,
@@ -188,7 +194,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic014'] = {
     "-5 VR",
     "5 VR"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109070_907_2009_13.webp"
   },
   {
    "n": 14,
@@ -201,7 +208,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic014'] = {
     "5.5 W",
     "6 W"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109070_907_2009_14.webp"
   },
   {
    "n": 15,
@@ -214,7 +222,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic014'] = {
     "-V/(3R)",
     "-3V/(2R)"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109070_907_2009_15.webp"
   },
   {
    "n": 16,
@@ -227,7 +236,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic014'] = {
     "R1 = 25 Ω，R2 = 25 Ω，R3 =50 Ω",
     "R1 = 25 Ω，R2 = 50 Ω，R3 =50 Ω"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109070_907_2009_16.webp"
   },
   {
    "n": 17,
@@ -253,7 +263,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic014'] = {
     "3 安培",
     "4 安培"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/109070_907_2009_18.webp"
   },
   {
    "n": 19,
@@ -280,7 +291,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic014'] = {
     "10 Ω",
     "16 Ω"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109070_907_2009_20.webp"
   },
   {
    "n": 21,
@@ -307,7 +319,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic014'] = {
     "0.68",
     "0.4"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109070_907_2009_22.webp"
   },
   {
    "n": 23,
@@ -361,7 +374,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic014'] = {
     "0.5e-500t",
     "0.5(1-e-500t)"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109070_907_2009_26.webp"
   },
   {
    "n": 27,
@@ -374,7 +388,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic014'] = {
     "100e-50t",
     "100(1-e-100t)"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109070_907_2009_27.webp"
   },
   {
    "n": 28,
@@ -429,7 +444,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic014'] = {
     "1.414",
     "1.225"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109070_907_2009_31.webp"
   },
   {
    "n": 32,
@@ -484,7 +500,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic014'] = {
     "|ZT1| > |ZT2|",
     "θI1 <θI2"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/109070_907_2009_35.webp"
   },
   {
    "n": 36,
@@ -553,7 +570,8 @@ window.APP_EXAM_PAPERS['rai-109-1-raic014'] = {
     "30",
     "40"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/109070_907_2009_40.webp"
   }
  ]
 };

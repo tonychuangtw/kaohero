@@ -217,12 +217,14 @@ window.APP_EXAM_PAPERS['gao-113-1-p027'] = {
    "type": "single",
    "q": "一個二輸入 AND 閘，其中 A、B 為輸入，F 為輸出，下列何者可以代表 F 的布林函數？",
    "o": [
-    "AB",
-    "A+B",
-    "A+B",
-    "AB"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/113080_455_2707_15.webp",
+   "needfig": true
   },
   {
    "n": 16,

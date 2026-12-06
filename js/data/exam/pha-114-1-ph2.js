@@ -1038,7 +1038,8 @@ window.APP_EXAM_PAPERS['pha-114-1-ph2'] = {
     "：neocnidilide",
     "：butylidene phthalide"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/114020_305_0402_73.webp"
   },
   {
    "n": 74,

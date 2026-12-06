@@ -166,7 +166,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raib006'] = {
     "17",
     "18"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107070_808_1310_11.webp"
   },
   {
    "n": 12,
@@ -187,12 +188,14 @@ window.APP_EXAM_PAPERS['rai-107-1-raib006'] = {
    "type": "single",
    "q": "空的二元樹其高度為 0，一個節點的二元樹高度為 1，那麼高度為 k 的二元樹最多有幾個節點？",
    "o": [
-    "2k-1",
-    "2(k-1)",
-    "2k-1",
-    "2k"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107070_808_1310_13.webp",
+   "needfig": true
   },
   {
    "n": 14,
@@ -275,7 +278,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raib006'] = {
     "a, b, c, h, i, j, k ＿＿＿ b",
     "d, e, f, gcdf ＿＿＿ ehgi ＿＿＿ jk"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/107070_808_1310_19.webp"
   },
   {
    "n": 20,
@@ -288,7 +292,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raib006'] = {
     "不是 Min-heap 也不是 Max-heap",
     "是 Min-heap 也是 Max-heap 10 2015 30 50"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107070_808_1310_20.webp"
   },
   {
    "n": 21,
@@ -412,7 +417,8 @@ window.APP_EXAM_PAPERS['rai-107-1-raib006'] = {
     "0110",
     "1001"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107070_808_1310_29.webp"
   },
   {
    "n": 30,

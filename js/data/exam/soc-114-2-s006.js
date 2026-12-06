@@ -179,7 +179,8 @@ window.APP_EXAM_PAPERS['soc-114-2-s006'] = {
     "Guttman 量表法",
     "Thurstone 量表法"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/114100_103_0306_12.webp"
   },
   {
    "n": 13,

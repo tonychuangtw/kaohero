@@ -807,13 +807,12 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt6'] = {
    "type": "single",
    "q": "腸內桿菌科採用瓊脂稀釋法（agar dilution method）測定抗生素藥敏試驗時，接種菌數（CFU/spot）為何？",
    "o": [
-    "1×10",
-    "1×10",
-    "1×10",
-    "1×10"
+    "1×10²",
+    "1×10⁴",
+    "1×10⁶",
+    "1×10⁸"
    ],
-   "a": 1,
-   "exp": "✅ (B) CLSI 建議腸內桿菌科 agar dilution method 之接種菌量為 1×10⁴ CFU/spot（由 0.5 McFarland 稀釋後接種），故選 B。\n❌ (A) 1×10¹ CFU/spot 菌量過低，非常規標準。\n❌ (C) 1×10⁵ 常用於其他菌種之參考，非腸內桿菌科 agar dilution 的標準接種量。\n❌ (D) 1×10⁶ 菌量過高，易造成偽抗藥結果。\n📚 出處：CLSI M07／M100 藥敏試驗指引；agar dilution method 腸內桿菌科接種菌量 1×10⁴ CFU/spot。"
+   "a": 1
   },
   {
    "n": 58,

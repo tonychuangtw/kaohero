@@ -399,12 +399,14 @@ window.APP_EXAM_PAPERS['rt-109-2-rt1'] = {
    "type": "single",
    "q": "下列何項是氧消耗量（ mL/min）的公式？【 （L/min）：每分鐘心輸出量、CaO2：動脈血氧含量、C O2：靜脈血氧含量 】",
    "o": [
-    "= （CaO2－C O2）",
-    "=（CaO2－C O2）÷",
-    "= （CaO2－C O2）×10",
-    "=（CaO2－C O2）÷ ×10"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/109100_313_11_28.webp",
+   "needfig": true
   },
   {
    "n": 29,

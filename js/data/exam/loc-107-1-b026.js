@@ -107,12 +107,14 @@ window.APP_EXAM_PAPERS['loc-107-1-b026'] = {
    "type": "single",
    "q": "依據伍德沃德（Woodward）和費哲（Fieser）的經驗法則（empirical rules）推論，下列那一 化合物在紫外線光譜中的吸收波長最長？",
    "o": [
-    "CH3",
-    "CH3",
-    "CH3",
-    "CH3"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/107190_435_2902_7.webp",
+   "needfig": true
   },
   {
    "n": 8,
@@ -237,14 +239,16 @@ window.APP_EXAM_PAPERS['loc-107-1-b026'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列加熱反應的主要產物為何？+ HO- 加熱N CH3 ？H3C CH3",
+   "q": "下列加熱反應的主要產物為何？+ HO- 加熱N CH3 ？",
    "o": [
-    "+ H2O",
-    "+ H 2ON CH3 NH3C CH3 H 3C CH3",
-    "+ H2O",
-    "+ CH3OHN CH3 N CH3H 3C CH3CH3"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107190_435_2902_16.webp",
+   "needfig": true
   },
   {
    "n": 17,
@@ -362,14 +366,16 @@ window.APP_EXAM_PAPERS['loc-107-1-b026'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列反應會得到那一個主要產物？ O",
+   "q": "下列反應會得到那一個主要產物？",
    "o": [
-    "KOHHO",
-    "H",
-    "H",
-    "OOO"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/107190_435_2902_25.webp",
+   "needfig": true
   }
  ]
 };

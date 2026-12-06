@@ -16159,7 +16159,7 @@ window.APP_EXAMS = [
   "subjName": "藥學（一）",
   "label": "106 年第二次　藥學（一）",
   "n": 80,
-  "exp": 78,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -19365,7 +19365,7 @@ window.APP_EXAMS = [
   "subjName": "微生物學與臨床微生物學",
   "label": "115 年第二次　微生物學與臨床微生物學",
   "n": 80,
-  "exp": 78,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -19561,7 +19561,7 @@ window.APP_EXAMS = [
   "subjName": "臨床血液學與血庫學",
   "label": "113 年第一次　臨床血液學與血庫學",
   "n": 80,
-  "exp": 78,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -19757,7 +19757,7 @@ window.APP_EXAMS = [
   "subjName": "臨床血清免疫學與臨床病毒學",
   "label": "112 年第一次　臨床血清免疫學與臨床病毒學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -19967,7 +19967,7 @@ window.APP_EXAMS = [
   "subjName": "臨床生理學與病理學",
   "label": "111 年第二次　臨床生理學與病理學",
   "n": 80,
-  "exp": 76,
+  "exp": 75,
   "mins": 60
  },
  {
@@ -20821,7 +20821,7 @@ window.APP_EXAMS = [
   "subjName": "臨床血液學與血庫學",
   "label": "106 年第二次　臨床血液學與血庫學",
   "n": 80,
-  "exp": 77,
+  "exp": 76,
   "mins": 60
  },
  {
@@ -23579,7 +23579,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療基礎學",
   "label": "103 年第一次　物理治療基礎學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -25259,7 +25259,7 @@ window.APP_EXAMS = [
   "subjName": "解剖學與生理學",
   "label": "104 年第一次　解剖學與生理學",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -31013,7 +31013,7 @@ window.APP_EXAMS = [
   "subjName": "工程數學",
   "label": "112 年　高考三級　工程數學",
   "n": 20,
-  "exp": 16,
+  "exp": 15,
   "mins": 60
  },
  {
@@ -32035,7 +32035,7 @@ window.APP_EXAMS = [
   "subjName": "有機化學概要",
   "label": "111 年　普通考試　有機化學概要",
   "n": 25,
-  "exp": 19,
+  "exp": 18,
   "mins": 75
  },
  {
@@ -32847,7 +32847,7 @@ window.APP_EXAMS = [
   "subjName": "財政學（財稅行政組）",
   "label": "109 年　高考三級　財政學（財稅行政組）",
   "n": 25,
-  "exp": 25,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -33001,7 +33001,7 @@ window.APP_EXAMS = [
   "subjName": "工程數學",
   "label": "109 年　高考三級　工程數學",
   "n": 20,
-  "exp": 20,
+  "exp": 19,
   "mins": 60
  },
  {
@@ -33631,7 +33631,7 @@ window.APP_EXAMS = [
   "subjName": "工程數學",
   "label": "108 年　高考三級　工程數學",
   "n": 20,
-  "exp": 17,
+  "exp": 14,
   "mins": 60
  },
  {
@@ -34275,7 +34275,7 @@ window.APP_EXAMS = [
   "subjName": "工程數學",
   "label": "107 年　高考三級　工程數學",
   "n": 20,
-  "exp": 19,
+  "exp": 17,
   "mins": 60
  },
  {
@@ -34485,7 +34485,7 @@ window.APP_EXAMS = [
   "subjName": "經濟學概要",
   "label": "107 年　普通考試　經濟學概要",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -34625,7 +34625,7 @@ window.APP_EXAMS = [
   "subjName": "計算機概要（資訊處理組）",
   "label": "107 年　普通考試　計算機概要（資訊處理組）",
   "n": 40,
-  "exp": 40,
+  "exp": 39,
   "mins": 60
  },
  {
@@ -35857,7 +35857,7 @@ window.APP_EXAMS = [
   "subjName": "計算機概要（電子工程組）",
   "label": "105 年　普通考試　計算機概要（電子工程組）",
   "n": 40,
-  "exp": 39,
+  "exp": 38,
   "mins": 60
  },
  {
@@ -36781,7 +36781,7 @@ window.APP_EXAMS = [
   "subjName": "工程數學",
   "label": "103 年　高考三級　工程數學",
   "n": 20,
-  "exp": 18,
+  "exp": 16,
   "mins": 60
  },
  {
@@ -40813,7 +40813,7 @@ window.APP_EXAMS = [
   "subjName": "工程數學",
   "label": "110 年　三等　工程數學",
   "n": 20,
-  "exp": 17,
+  "exp": 16,
   "mins": 60
  },
  {
@@ -41667,7 +41667,7 @@ window.APP_EXAMS = [
   "subjName": "工程數學",
   "label": "109 年　三等　工程數學",
   "n": 20,
-  "exp": 8,
+  "exp": 7,
   "mins": 60
  },
  {
@@ -42871,7 +42871,7 @@ window.APP_EXAMS = [
   "subjName": "計算機概要（資訊處理組）",
   "label": "108 年　四等　計算機概要（資訊處理組）",
   "n": 40,
-  "exp": 40,
+  "exp": 39,
   "mins": 60
  },
  {
@@ -43445,7 +43445,7 @@ window.APP_EXAMS = [
   "subjName": "工程數學",
   "label": "107 年　三等　工程數學",
   "n": 20,
-  "exp": 18,
+  "exp": 16,
   "mins": 60
  },
  {
@@ -44285,7 +44285,7 @@ window.APP_EXAMS = [
   "subjName": "經濟學概論與財政學概論",
   "label": "106 年　三等　經濟學概論與財政學概論",
   "n": 20,
-  "exp": 19,
+  "exp": 18,
   "mins": 60
  },
  {
@@ -44467,7 +44467,7 @@ window.APP_EXAMS = [
   "subjName": "稅務法規概要",
   "label": "106 年　四等　稅務法規概要",
   "n": 25,
-  "exp": 25,
+  "exp": 19,
   "mins": 75
  },
  {
@@ -44929,7 +44929,7 @@ window.APP_EXAMS = [
   "subjName": "電子學大意",
   "label": "106 年　五等　電子學大意",
   "n": 40,
-  "exp": 39,
+  "exp": 38,
   "mins": 60
  },
  {
@@ -46329,7 +46329,7 @@ window.APP_EXAMS = [
   "subjName": "衛生行政學概要",
   "label": "104 年　四等　衛生行政學概要",
   "n": 25,
-  "exp": 25,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -46371,7 +46371,7 @@ window.APP_EXAMS = [
   "subjName": "計算機概要（資訊處理組）",
   "label": "104 年　四等　計算機概要（資訊處理組）",
   "n": 40,
-  "exp": 40,
+  "exp": 39,
   "mins": 60
  },
  {
@@ -46833,7 +46833,7 @@ window.APP_EXAMS = [
   "subjName": "會計學",
   "label": "103 年　三等　會計學",
   "n": 25,
-  "exp": 25,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -46931,7 +46931,7 @@ window.APP_EXAMS = [
   "subjName": "工程數學",
   "label": "103 年　三等　工程數學",
   "n": 20,
-  "exp": 19,
+  "exp": 18,
   "mins": 60
  },
  {
@@ -47603,7 +47603,7 @@ window.APP_EXAMS = [
   "subjName": "基本電學大意",
   "label": "103 年　五等　基本電學大意",
   "n": 40,
-  "exp": 38,
+  "exp": 37,
   "mins": 60
  },
  {
@@ -48569,7 +48569,7 @@ window.APP_EXAMS = [
   "subjName": "電子學大意",
   "label": "102 年　五等　電子學大意",
   "n": 40,
-  "exp": 39,
+  "exp": 38,
   "mins": 60
  },
  {
@@ -49829,7 +49829,7 @@ window.APP_EXAMS = [
   "subjName": "財政學大意",
   "label": "112 年　初等考試　財政學大意",
   "n": 50,
-  "exp": 50,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -52475,7 +52475,7 @@ window.APP_EXAMS = [
   "subjName": "統計學大意",
   "label": "105 年　初等考試　統計學大意",
   "n": 40,
-  "exp": 40,
+  "exp": 39,
   "mins": 60
  },
  {
@@ -53077,7 +53077,7 @@ window.APP_EXAMS = [
   "subjName": "電子學大意",
   "label": "104 年　初等考試　電子學大意",
   "n": 40,
-  "exp": 38,
+  "exp": 37,
   "mins": 60
  },
  {
@@ -53945,7 +53945,7 @@ window.APP_EXAMS = [
   "subjName": "電子學大意",
   "label": "102 年　初等考試　電子學大意",
   "n": 40,
-  "exp": 38,
+  "exp": 36,
   "mins": 60
  },
  {
@@ -56787,7 +56787,7 @@ window.APP_EXAMS = [
   "subjName": "普通物理學概要與普通化學概要",
   "label": "111 年　四等考試　普通物理學概要與普通化學概要",
   "n": 40,
-  "exp": 40,
+  "exp": 39,
   "mins": 60
  },
  {
@@ -63885,7 +63885,7 @@ window.APP_EXAMS = [
   "subjName": "國民小學數學能力測驗",
   "label": "106 年　國民小學師資類科　國民小學數學能力測驗",
   "n": 30,
-  "exp": 26,
+  "exp": 25,
   "mins": 80
  },
  {
@@ -68421,7 +68421,7 @@ window.APP_EXAMS = [
   "subjName": "導遊實務（二）（外語組）",
   "label": "105 年　導遊人員　導遊實務（二）（外語組）",
   "n": 50,
-  "exp": 38,
+  "exp": 37,
   "mins": 60
  },
  {
@@ -68631,7 +68631,7 @@ window.APP_EXAMS = [
   "subjName": "領隊實務（一）",
   "label": "105 年　領隊人員　領隊實務（一）",
   "n": 80,
-  "exp": 78,
+  "exp": 76,
   "mins": 60
  },
  {
@@ -68813,7 +68813,7 @@ window.APP_EXAMS = [
   "subjName": "外國語（日語）",
   "label": "104 年　導遊人員　外國語（日語）",
   "n": 80,
-  "exp": 79,
+  "exp": 78,
   "mins": 80
  },
  {
@@ -73489,7 +73489,7 @@ window.APP_EXAMS = [
   "subjName": "記帳相關法規概要",
   "label": "106 年　記帳士　記帳相關法規概要",
   "n": 50,
-  "exp": 47,
+  "exp": 46,
   "mins": 60
  },
  {
