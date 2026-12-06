@@ -236,7 +236,8 @@ window.APP_EXAM_PAPERS['slp-104-2-slp5'] = {
     "② ③",
     "③ ④"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) ①④。不同兒童注意到的語音特徵不同（顯著性），也會避開含有難發音的詞（迴避），因此早期詞彙中出現的語音各異。\n❌ (B) ①可解釋哪些音容易引起注意，但此處另一項因子是選詞時的迴避，並非②性別。\n❌ (C) ②③都是背景變項，兩者都未說明兒童如何選擇嘗試說出的詞。\n❌ (D) ④可解釋某些音為何少見，但③社會地位無法代表語音對兒童的顯著性。\n📚 出處：Ferguson 與 Farwell（1975），〈[Words and Sounds in Early Language Acquisition](https://linguistics.berkeley.edu/~kjohnson/ling290e/Ferguson_Farwell_1975.pdf)〉，早期選詞與音韻發展的個別差異。"
   },
   {
    "n": 17,
@@ -401,7 +402,8 @@ window.APP_EXAM_PAPERS['slp-104-2-slp5'] = {
     "①③",
     "②④"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) ①記錄個案說過哪些音，④測試經示範後能否發出目標音。兩者都較難單獨判斷個案能否運用這些音區分詞義。\n❌ (B) ②可看出不同目標音是否被說成同一音，③可檢查錯誤是否反覆出現，兩者都有助鑑別。\n❌ (C) ①的鑑別力有限，但③可比較同一目標音在不同詞中的表現，協助辨認錯誤型態。\n❌ (D) ④的鑑別力有限，但②能直接檢查音素的辨義功能。\n📚 出處：美國聽語學會（ASHA），[構音與音韻異常的評估](https://www.asha.org/practice-portal/clinical-topics/articulation-and-phonology/)，語音庫存、音素對比、錯誤一致性與可誘發性。"
   },
   {
    "n": 29,
@@ -512,7 +514,8 @@ window.APP_EXAM_PAPERS['slp-104-2-slp5'] = {
     "② ④",
     "① ④"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 「安」/an/ 說成「阿」/a/，省略了韻尾鼻音 /n/（②），使第二音節由閉音節變為開音節，音節結構也隨之改變（④）。\n❌ (A) ②正確，但「阿」的母音原本就在「安」裡，沒有添加新音（③）。\n❌ (B) 只有④符合。韻尾 /n/ 消失，題中沒有扭曲音（①）或額外加入的音（③）。\n❌ (D) ④正確，但扭曲指目標音仍有發出、音質卻偏離正常；此處 /n/ 已省略。\n📚 出處：美國聽語學會（ASHA），[音韻歷程中的音節結構變化](https://www.asha.org/practice-portal/clinical-topics/articulation-and-phonology/selected-phonological-patterns/)，韻尾子音省略。"
   },
   {
    "n": 37,
