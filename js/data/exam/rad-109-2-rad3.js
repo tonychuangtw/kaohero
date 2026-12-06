@@ -543,7 +543,8 @@ window.APP_EXAM_PAPERS['rad-109-2-rad3'] = {
     "高對比解析度（high contrast resolution）"
    ],
    "a": 2,
-   "fig": "img/q/109100_309_33_38.webp"
+   "fig": "img/q/109100_309_33_38.webp",
+   "exp": "✅ (C) 第 11 切面中央的淡色圓點與背景亮度接近，呈放射狀排列。每組三點都能辨認才計分，以可辨認的完整組數評估低對比解析度。\n❌ (A) 影像強度均勻性是在第 7 切面的均質區內，比較最亮與最暗區域的訊號強度。\n❌ (B) 切面厚度正確性是量測第 1 切面兩條斜坡影像的長度，換算實際切面厚度。\n❌ (D) 高對比解析度是觀察第 1 切面的高對比孔陣列，判斷相鄰小孔能否分開辨認。\n📚 出處：[ACR《MRI 認證大型與中型假體測試指南》第 7 節「低對比物體可偵測性」，圖 19](https://www.acraccreditation.org/-/media/ACRAccreditation/Documents/MRI/ACR-Large--Med-Phantom-Guidance-102022.pdf#page=38)"
   },
   {
    "n": 39,
