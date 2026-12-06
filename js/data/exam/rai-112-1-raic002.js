@@ -661,7 +661,8 @@ window.APP_EXAM_PAPERS['rai-112-1-raic002'] = {
     "by"
    ],
    "a": 0,
-   "psg": "We have all seen really horrific images and accounts from the extensive and unrelenting attacks 46 civilians and civilian sites being conducted by Russian forces in Ukraine. There have been numerous credible reports of hospitals, schools, theaters, etc., being intentionally attacked, as well as 47 attacks. Russia's forces have destroyed apartment buildings, schools, hospitals, other elements of the critical civilian 48 . We've been shocked by images of Russian forces and strikes hitting civilian sites in Mariupol, 49 the maternity hospital, a museum, and an art school. The United Nations and other credible observers have 50 hundreds of civilian deaths. We believe that the exact civilian death toll will be in the thousands."
+   "psg": "We have all seen really horrific images and accounts from the extensive and unrelenting attacks 46 civilians and civilian sites being conducted by Russian forces in Ukraine. There have been numerous credible reports of hospitals, schools, theaters, etc., being intentionally attacked, as well as 47 attacks. Russia's forces have destroyed apartment buildings, schools, hospitals, other elements of the critical civilian 48 . We've been shocked by images of Russian forces and strikes hitting civilian sites in Mariupol, 49 the maternity hospital, a museum, and an art school. The United Nations and other credible observers have 50 hundreds of civilian deaths. We believe that the exact civilian death toll will be in the thousands.",
+   "exp": "✅ (A) 名詞「attack」後接「on」引出受攻擊的對象。此處的「attacks on civilians and civilian sites」指對平民及民用場所的攻擊。\n❌ (B) 「with」可引出使用的工具，句中的平民及民用場所是受攻擊的對象。\n❌ (C) 名詞「attack」表示對某人的攻擊時，慣用介系詞「on」，不能直接換成「to」。\n❌ (D) 「by」引出發動攻擊的一方，填入會把平民誤解成攻擊者。\n📚 出處：英文文法「名詞與介系詞的搭配」"
   },
   {
    "n": 47,
@@ -675,7 +676,8 @@ window.APP_EXAM_PAPERS['rai-112-1-raic002'] = {
     "independent"
    ],
    "a": 0,
-   "psg": "We have all seen really horrific images and accounts from the extensive and unrelenting attacks 46 civilians and civilian sites being conducted by Russian forces in Ukraine. There have been numerous credible reports of hospitals, schools, theaters, etc., being intentionally attacked, as well as 47 attacks. Russia's forces have destroyed apartment buildings, schools, hospitals, other elements of the critical civilian 48 . We've been shocked by images of Russian forces and strikes hitting civilian sites in Mariupol, 49 the maternity hospital, a museum, and an art school. The United Nations and other credible observers have 50 hundreds of civilian deaths. We believe that the exact civilian death toll will be in the thousands."
+   "psg": "We have all seen really horrific images and accounts from the extensive and unrelenting attacks 46 civilians and civilian sites being conducted by Russian forces in Ukraine. There have been numerous credible reports of hospitals, schools, theaters, etc., being intentionally attacked, as well as 47 attacks. Russia's forces have destroyed apartment buildings, schools, hospitals, other elements of the critical civilian 48 . We've been shocked by images of Russian forces and strikes hitting civilian sites in Mariupol, 49 the maternity hospital, a museum, and an art school. The United Nations and other credible observers have 50 hundreds of civilian deaths. We believe that the exact civilian death toll will be in the thousands.",
+   "exp": "✅ (A) 「indiscriminate」指不加區分的。前文提到刻意攻擊特定場所，「as well as」再補充另一類情況，即不分對象的攻擊。\n❌ (B) 「insightful」指有洞察力的，常用來形容分析或見解。\n❌ (C) 「indispensable」指不可或缺的，文中沒有說這些攻擊有其必要。\n❌ (D) 「independent」指獨立的，無法表達攻擊不分對象的意思。\n📚 出處：英文詞彙「形容詞辨義與上下文線索」"
   },
   {
    "n": 48,
@@ -689,7 +691,8 @@ window.APP_EXAM_PAPERS['rai-112-1-raic002'] = {
     "instrument"
    ],
    "a": 2,
-   "psg": "We have all seen really horrific images and accounts from the extensive and unrelenting attacks 46 civilians and civilian sites being conducted by Russian forces in Ukraine. There have been numerous credible reports of hospitals, schools, theaters, etc., being intentionally attacked, as well as 47 attacks. Russia's forces have destroyed apartment buildings, schools, hospitals, other elements of the critical civilian 48 . We've been shocked by images of Russian forces and strikes hitting civilian sites in Mariupol, 49 the maternity hospital, a museum, and an art school. The United Nations and other credible observers have 50 hundreds of civilian deaths. We believe that the exact civilian death toll will be in the thousands."
+   "psg": "We have all seen really horrific images and accounts from the extensive and unrelenting attacks 46 civilians and civilian sites being conducted by Russian forces in Ukraine. There have been numerous credible reports of hospitals, schools, theaters, etc., being intentionally attacked, as well as 47 attacks. Russia's forces have destroyed apartment buildings, schools, hospitals, other elements of the critical civilian 48 . We've been shocked by images of Russian forces and strikes hitting civilian sites in Mariupol, 49 the maternity hospital, a museum, and an art school. The United Nations and other credible observers have 50 hundreds of civilian deaths. We believe that the exact civilian death toll will be in the thousands.",
+   "exp": "✅ (C) 「infrastructure」指支撐社會運作的基礎設施。前面列舉學校、醫院等，「other elements」則指其他重要民用設施。\n❌ (A) 「parliament」指國會，學校和醫院並非國會的組成部分。\n❌ (B) 「propriety」指行為合宜或得體，無法概括這些實體設施。\n❌ (D) 「instrument」指儀器或工具，不能統稱學校、醫院等設施。\n📚 出處：英文閱讀「從列舉事例判斷上位概念」"
   },
   {
    "n": 49,
@@ -703,7 +706,8 @@ window.APP_EXAM_PAPERS['rai-112-1-raic002'] = {
     "against"
    ],
    "a": 2,
-   "psg": "We have all seen really horrific images and accounts from the extensive and unrelenting attacks 46 civilians and civilian sites being conducted by Russian forces in Ukraine. There have been numerous credible reports of hospitals, schools, theaters, etc., being intentionally attacked, as well as 47 attacks. Russia's forces have destroyed apartment buildings, schools, hospitals, other elements of the critical civilian 48 . We've been shocked by images of Russian forces and strikes hitting civilian sites in Mariupol, 49 the maternity hospital, a museum, and an art school. The United Nations and other credible observers have 50 hundreds of civilian deaths. We believe that the exact civilian death toll will be in the thousands."
+   "psg": "We have all seen really horrific images and accounts from the extensive and unrelenting attacks 46 civilians and civilian sites being conducted by Russian forces in Ukraine. There have been numerous credible reports of hospitals, schools, theaters, etc., being intentionally attacked, as well as 47 attacks. Russia's forces have destroyed apartment buildings, schools, hospitals, other elements of the critical civilian 48 . We've been shocked by images of Russian forces and strikes hitting civilian sites in Mariupol, 49 the maternity hospital, a museum, and an art school. The United Nations and other credible observers have 50 hundreds of civilian deaths. We believe that the exact civilian death toll will be in the thousands.",
+   "exp": "✅ (C) 「including」意為「包括」，可直接接名詞。後面的婦產醫院、博物館和藝術學校都是前述民用場所的例子。\n❌ (A) 「where」引導關係子句時，後面需要動詞，此處只有名詞列舉。\n❌ (B) 「that」無法接在逗號後引導非限定關係子句，也沒有列舉功能。\n❌ (D) 「against」表示對抗或針對，無法表達這些場所與前文的包含關係。\n📚 出處：英文文法「用介系詞 including 引出例子」"
   },
   {
    "n": 50,
@@ -717,7 +721,8 @@ window.APP_EXAM_PAPERS['rai-112-1-raic002'] = {
     "confirmed"
    ],
    "a": 3,
-   "psg": "We have all seen really horrific images and accounts from the extensive and unrelenting attacks 46 civilians and civilian sites being conducted by Russian forces in Ukraine. There have been numerous credible reports of hospitals, schools, theaters, etc., being intentionally attacked, as well as 47 attacks. Russia's forces have destroyed apartment buildings, schools, hospitals, other elements of the critical civilian 48 . We've been shocked by images of Russian forces and strikes hitting civilian sites in Mariupol, 49 the maternity hospital, a museum, and an art school. The United Nations and other credible observers have 50 hundreds of civilian deaths. We believe that the exact civilian death toll will be in the thousands."
+   "psg": "We have all seen really horrific images and accounts from the extensive and unrelenting attacks 46 civilians and civilian sites being conducted by Russian forces in Ukraine. There have been numerous credible reports of hospitals, schools, theaters, etc., being intentionally attacked, as well as 47 attacks. Russia's forces have destroyed apartment buildings, schools, hospitals, other elements of the critical civilian 48 . We've been shocked by images of Russian forces and strikes hitting civilian sites in Mariupol, 49 the maternity hospital, a museum, and an art school. The United Nations and other credible observers have 50 hundreds of civilian deaths. We believe that the exact civilian death toll will be in the thousands.",
+   "exp": "✅ (D) 「confirmed」意為「證實」。聯合國等觀察者已證實數百名平民死亡，下一句則推估實際死亡人數可能達數千人。\n❌ (A) 「inform」指告知，通常以被告知的人作受詞，本句的受詞是死亡事件。\n❌ (B) 「transform」指使事物轉變，與查證死亡情形的語意不合。\n❌ (C) 「transmit」指傳送，可用於傳送消息，此處要表達的是證實死亡事件。\n📚 出處：英文詞彙「及物動詞的語意與受詞搭配」"
   }
  ]
 };
