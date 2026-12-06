@@ -149,7 +149,7 @@ window.APP_EXAM_PAPERS['aud-109-2-aud2'] = {
     "13 dB SPL",
     "11.5 dB SPL",
     "9.5 dB SPL",
-    "7.0 dB SPL頁次：4－2"
+    "7.0 dB SPL"
    ],
    "a": 3,
    "exp": "✅ (D) TDH-39 配 NBS 9A 耦合器時，1,000 Hz 的 RETSPL 是 7.0 dB SPL。因此 0 dB HL 對應 0＋7.0＝7.0 dB SPL。\n❌ (A) 同一配置下，13 dB SPL 是 8,000 Hz 的參考值。\n❌ (B) 11.5 dB SPL 對應 500 Hz。\n❌ (C) 9.5 dB SPL 對應 4,000 Hz。\n📚 出處：[Audiolab+ 使用手冊，TDH-39 搭配 NBS 9A 的 RETSPL 表](https://vimda.moh.gov.vn/documents/10182/74648517/upload_00000042_1760241577817.pdf?fileId=74648520&version=1.0#page=92)"
@@ -316,7 +316,7 @@ window.APP_EXAM_PAPERS['aud-109-2-aud2'] = {
     "雙耳同時聽取由不同頻帶的窄頻濾波器過濾後的語音",
     "反應不佳時，常與腦幹異常有關",
     "必須運用由下而上的（buttom-up）語音處理過程",
-    "評量中樞聽覺神經系統整合來自兩耳不同部分的語音信號頁次：4－3"
+    "評量中樞聽覺神經系統整合來自兩耳不同部分的語音信號"
    ],
    "a": 2
   },
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['aud-109-2-aud2'] = {
     "為聽覺理解能力",
     "為對聲音的反射性反應",
     "等同於聽閾值",
-    "需要制約頁次：4－4"
+    "需要制約"
    ],
    "a": 1,
    "exp": "✅ (B) BOA 的最小反應級，是能觀察到嬰兒因聲音而眨眼、驚動或停止吸吮等反應的最低呈現級。\n❌ (A) 這些動作顯示嬰兒察覺聲音，無法據此判斷是否理解語意。\n❌ (C) 嬰兒即使聽見也可能沒有明顯動作，因此最小反應級可能高於真正聽閾。\n❌ (D) BOA 觀察自然出現的反應，事前無須教嬰兒完成指定動作。\n📚 出處：[ASHA 兒童聽損評估，行為觀察聽檢與最小反應級](https://www.asha.org/practice-portal/clinical-topics/hearing-loss-in-children)"

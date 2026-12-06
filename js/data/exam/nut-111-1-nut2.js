@@ -150,7 +150,7 @@ window.APP_EXAM_PAPERS['nut-111-1-nut2'] = {
     "serotonin",
     "acetylcholine",
     "γ-aminobutyric acid",
-    "dopamine頁次：3－2"
+    "dopamine"
    ],
    "a": 2,
    "exp": "✅ (C) 麩胺酸（glutamic acid）經麩胺酸脫羧酶（GAD）脫羧，生成抑制性神經傳導物質 γ-胺基丁酸（GABA）。\n❌ (A) 血清素（serotonin）由色胺酸合成。\n❌ (B) 乙醯膽鹼（acetylcholine）由膽鹼與乙醯輔酶 A 合成。\n❌ (D) 多巴胺（dopamine）由酪胺酸經 DOPA 合成。\n📚 出處：生物化學「胺基酸衍生之神經傳導物質」：glutamate 生成 GABA"
@@ -360,7 +360,7 @@ window.APP_EXAM_PAPERS['nut-111-1-nut2'] = {
     "維生素 A",
     "維生素 D",
     "維生素 E",
-    "維生素 K頁次：3－3"
+    "維生素 K"
    ],
    "a": 3,
    "exp": "✅ (D) 維生素K可由大腸（結腸）細菌合成，部分被人體吸收利用，是腸道菌相提供的重要維生素之一。\n❌ (A) 維生素A須由飲食中動物性來源或β-胡蘿蔔素轉換，腸道細菌無法合成。\n❌ (B) 維生素D主要靠皮膚經UV照射合成或飲食攝取，非腸道細菌製造。\n❌ (C) 維生素E為植物性來源，人體及腸道細菌無法合成。\n📚 出處：營養學教科書，脂溶性維生素與腸道菌合成維生素K"

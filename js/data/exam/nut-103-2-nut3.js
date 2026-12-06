@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['nut-103-2-nut3'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "服用皮質類固醇（corticosteroids）藥物所引起的高血糖是因下列何種原因？藥物促進糖解作用（glycolysis） 藥物降低胰島素阻抗藥物減少胰島素分泌 藥物促進糖質新生作用（gluconeogenesis）頁次：4－2",
+   "q": "服用皮質類固醇（corticosteroids）藥物所引起的高血糖是因下列何種原因？藥物促進糖解作用（glycolysis） 藥物降低胰島素阻抗藥物減少胰島素分泌 藥物促進糖質新生作用（gluconeogenesis）",
    "o": [
     "",
     "",
@@ -261,7 +261,7 @@ window.APP_EXAM_PAPERS['nut-103-2-nut3'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "有關血糖調控的敘述，下列何者錯誤？胰島素（insulin）抑制脂肪分解，並使血糖下降腎上腺皮質類固醇（adrenal corticosteroids）促進消化道對葡萄糖的吸收，使血糖上升昇糖激素（glucagon）促進肝臟內肝醣分解，使血糖上升ACTH（adrenocorticotropic hormone）減少組織對葡萄糖的利用，使血糖上升頁次：4－3",
+   "q": "有關血糖調控的敘述，下列何者錯誤？胰島素（insulin）抑制脂肪分解，並使血糖下降腎上腺皮質類固醇（adrenal corticosteroids）促進消化道對葡萄糖的吸收，使血糖上升昇糖激素（glucagon）促進肝臟內肝醣分解，使血糖上升ACTH（adrenocorticotropic hormone）減少組織對葡萄糖的利用，使血糖上升",
    "o": [
     "",
     "",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['nut-103-2-nut3'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是脂肪代謝之衍生物？白三烯素（leukotrienes） 一氧化氮（nitric oxide）前列腺素（prostaglandins） 前凝素（thromboxanes）頁次：4－4",
+   "q": "下列何者不是脂肪代謝之衍生物？白三烯素（leukotrienes） 一氧化氮（nitric oxide）前列腺素（prostaglandins） 前凝素（thromboxanes）",
    "o": [
     "",
     "",

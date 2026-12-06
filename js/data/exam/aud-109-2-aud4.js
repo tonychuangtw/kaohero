@@ -81,7 +81,7 @@ window.APP_EXAM_PAPERS['aud-109-2-aud4'] = {
     "70 dB SPL",
     "80 dB SPL",
     "90 dB SPL",
-    "100 dB SPL頁次：6－2"
+    "100 dB SPL"
    ],
    "a": 3,
    "exp": "✅ (D) OSPL90 是以 90 dB SPL 輸入時的輸出音壓級。承上圖，此時增益為 10 dB，故輸出為 90＋10＝100 dB SPL。\n❌ (A) 70 dB SPL 落在曲線前段，低於圖示的飽和輸出。\n❌ (B) 80 dB SPL 是輸入約 40 dB SPL 時的輸出。\n❌ (C) 90 dB SPL 是指定的輸入音級，尚須加上該點的增益。\n📚 出處：助聽器聲電測試－OSPL90 與輸入－輸出曲線"
@@ -221,7 +221,7 @@ window.APP_EXAM_PAPERS['aud-109-2-aud4'] = {
     "Hearing Aid Selection Profile（HASP）第一個子測驗",
     "The Attitudes Towards Loss of Hearing Questionaire（ALHQ）",
     "The Wishes and Needs Tool（WANT）",
-    "Parents' Evaluation of Aural/Oral performance of Children（PEACH）頁次：6－3"
+    "Parents' Evaluation of Aural/Oral performance of Children（PEACH）"
    ],
    "a": 3,
    "exp": "✅ (D) PEACH 請家長觀察孩子在安靜、噪音等日常情境中的聽覺與口語表現，用於評估功能與成效。\n❌ (A) HASP 的動機分量表評估個案選用助聽器的意願。\n❌ (B) ALHQ 評估個案對聽損的態度，包括接受聽損及面對溝通困難的方式。\n❌ (C) WANT 讓個案表達希望改善的情境與需求，可了解其選配動機。\n📚 出處：助聽器選配前需求評估與兒童日常聽覺成效量表；[HASP 量表研究](https://pubmed.ncbi.nlm.nih.gov/11316050/)"
@@ -361,7 +361,7 @@ window.APP_EXAM_PAPERS['aud-109-2-aud4'] = {
     "IHAFF",
     "FIG 6",
     "CAMREST",
-    "NAL-NL1頁次：6－4"
+    "NAL-NL1"
    ],
    "a": 0,
    "exp": "✅ (A) IHAFF 以個案對不同音級的響度分級建立響度成長曲線，再推算輸入－輸出目標；關鍵資料來自個人的閾上響度判斷。\n❌ (B) FIG 6 用各頻率聽閾推算弱、中、強輸入所需的增益。\n❌ (C) CAMREST 利用聽閾與響度模型推算恢復響度所需的增益。\n❌ (D) NAL-NL1 以聽力圖及輸入音級計算各頻帶的非線性增益。\n📚 出處：助聽器處方－[IHAFF 的 Contour 響度分級與 VIOLA 選配程序](https://pmc.ncbi.nlm.nih.gov/articles/PMC4172239/)"
@@ -472,7 +472,7 @@ window.APP_EXAM_PAPERS['aud-109-2-aud4'] = {
     "普遍用於現行語音處理策略的電流刺激模式",
     "相較於單極有更多刺激區域",
     "耳蝸內只有一個是返回（return）電極，其餘皆為主動（active）電極",
-    "對於偵測電極短路敏感頁次：6－5"
+    "對於偵測電極短路敏感"
    ],
    "a": 3,
    "exp": "✅ (D) 共用極測試時，若受測接點與另一接點短路，該接點便提供低阻抗返回路徑，因此容易測出異常低阻抗。\n❌ (A) 現行臨床語音編碼較常採用單極刺激。\n❌ (B) 共用返回路徑改變電流分布，並不增加可獨立刺激的接點數。\n❌ (C) 共用極每次選一個耳蝸內接點為主動極，其餘耳蝸內接點共同作為返回極。\n📚 出處：人工耳蝸電極阻抗遙測－共用極與短路偵測"
@@ -598,7 +598,7 @@ window.APP_EXAM_PAPERS['aud-109-2-aud4'] = {
     "ESRT（Evoked stapedial reflex threshold）",
     "EABR（Evoked auditory brainstem response）",
     "ECAP（Electrically evoked compound action potential）",
-    "electrically evoked middle latency response頁次：6－6"
+    "electrically evoked middle latency response"
    ],
    "a": 0,
    "exp": "✅ (A) 電誘發鐙骨肌反射閾值（ESRT）通常與舒適刺激上限較有關聯，可協助預估嬰幼兒的 C/M 值，再依實際反應調整。\n❌ (B) EABR 記錄電刺激引起的腦幹反應，主要反映聽覺路徑能否被刺激。\n❌ (C) ECAP 反映聽神經同步放電，可輔助調頻，但個別閾值與舒適上限的關係較不固定。\n❌ (D) 中潛時反應評估較高階聽覺路徑，並非常用的舒適上限估計指標。\n📚 出處：人工耳蝸客觀調頻－電誘發鐙骨肌反射閾值與舒適刺激上限"

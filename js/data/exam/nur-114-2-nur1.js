@@ -150,7 +150,7 @@ window.APP_EXAM_PAPERS['nur-114-2-nur1'] = {
     "顏面神經",
     "舌咽神經",
     "動眼神經",
-    "迷走神經頁次：4－2"
+    "迷走神經"
    ],
    "a": 1,
    "exp": "✅ (B) 舌咽神經的副交感纖維經耳神經節支配耳下腺分泌。\n❌ (A) 顏面神經支配淚腺、下頷下腺與舌下腺。\n❌ (C) 動眼神經支配瞳孔括約肌與睫狀肌。\n❌ (D) 迷走神經支配胸腹腔臟器。\n📚 出處：解剖學（腦神經的副交感成分）"
@@ -332,7 +332,7 @@ window.APP_EXAM_PAPERS['nur-114-2-nur1'] = {
     "抗核抗體（anti-nuclear antibody）",
     "抗肌動蛋白抗體（anti-actin antibody）",
     "抗粒線體抗體（anti-mitochondrial antibody）",
-    "抗嗜中性球細胞質抗體（anti-neutrophil cytoplasmic antibody）頁次：4－3"
+    "抗嗜中性球細胞質抗體（anti-neutrophil cytoplasmic antibody）"
    ],
    "a": 0,
    "exp": "✅ (A) 抗核抗體在全身性紅斑性狼瘡的陽性率接近 100%，是篩檢的首選。\n❌ (B) 抗肌動蛋白（平滑肌）抗體與自體免疫肝炎有關。\n❌ (C) 抗粒線體抗體與原發性膽汁性膽管炎有關。\n❌ (D) 抗嗜中性球細胞質抗體與血管炎有關。\n📚 出處：免疫學（自體抗體）"
@@ -528,7 +528,7 @@ window.APP_EXAM_PAPERS['nur-114-2-nur1'] = {
     "Thiazide diuretics",
     "Loop diuretics",
     "Aldosterone antagonists",
-    "Carbonic anhydrase inhibitors頁次：4－4"
+    "Carbonic anhydrase inhibitors"
    ],
    "a": 1,
    "exp": "✅ (B) 環利尿劑會影響內耳的離子運輸，高劑量或快速靜脈注射時易造成耳毒性。\n❌ (A) 塞嗪類主要副作用是低血鉀與高尿酸。\n❌ (C) 醛固酮拮抗劑以高血鉀與男性女乳症為主。\n❌ (D) 碳酸酐酶抑制劑以代謝性酸中毒為主。\n📚 出處：藥理學（利尿劑的副作用）"

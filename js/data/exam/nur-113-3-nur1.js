@@ -206,7 +206,7 @@ window.APP_EXAM_PAPERS['nur-113-3-nur1'] = {
     "胰島素",
     "生長激素",
     "礦物皮質素",
-    "升糖激素頁次：4－2"
+    "升糖激素"
    ],
    "a": 1,
    "exp": "✅ (B) 生長激素具強烈的脂解作用，促使脂肪組織釋出游離脂肪酸作為能量來源。\n❌ (A) 胰島素抑制脂解並促進脂肪合成。\n❌ (C) 礦物皮質素主要調節鈉鉀與水分。\n❌ (D) 升糖素以促進肝醣分解與糖質新生為主，脂解作用不如生長激素顯著。\n📚 出處：生理學（激素對脂質代謝的作用）"
@@ -331,7 +331,7 @@ window.APP_EXAM_PAPERS['nur-113-3-nur1'] = {
     "Epstein-Barr virus（EBV）和勃氏淋巴瘤（Burkitt lymphoma）",
     "幽門螺旋桿菌和胃的邊緣區型淋巴瘤（marginal zone lymphoma）",
     "HTLV－1（human T－cell leukemia virus type 1）和慢性淋巴性白血病（chronic lymphocytic leukemia）",
-    "埃及血吸蟲（Schistosoma haematobium）和膀胱癌頁次：4－3"
+    "埃及血吸蟲（Schistosoma haematobium）和膀胱癌"
    ],
    "a": 2,
    "exp": "✅ (C) HTLV-1 造成的是「成人 T 細胞白血病／淋巴瘤」，不是慢性淋巴性白血病，故最不適當。\n❌ (A) EB 病毒與勃氏淋巴瘤、鼻咽癌相關。\n❌ (B) 幽門螺旋桿菌與胃黏膜相關淋巴組織淋巴瘤相關。\n❌ (D) 埃及血吸蟲與膀胱鱗狀上皮癌相關。\n📚 出處：病理學（感染與癌症）"
@@ -541,7 +541,7 @@ window.APP_EXAM_PAPERS['nur-113-3-nur1'] = {
     "bromocriptine",
     "leuprolide",
     "follitropin",
-    "cetrorelix頁次：4－4"
+    "cetrorelix"
    ],
    "a": 2,
    "exp": "✅ (C) follitropin 為重組濾泡刺激素，可直接刺激卵巢濾泡發育成熟。\n❌ (A) bromocriptine 用於高泌乳素血症。\n❌ (B) leuprolide 為性釋素類似物，長期使用反而抑制性腺。\n❌ (D) cetrorelix 為性釋素拮抗劑，用於防止過早排卵。\n📚 出處：藥理學（不孕症用藥）"

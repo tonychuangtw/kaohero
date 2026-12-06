@@ -94,7 +94,7 @@ window.APP_EXAM_PAPERS['nut-107-1-nut1'] = {
     "增加抗利尿激素分泌",
     "增加留鈉素分泌",
     "增加血管張力素分泌",
-    "增加腎素分泌頁次： 4－2"
+    "增加腎素分泌"
    ],
    "a": 1,
    "exp": "✅ (B) 香蕉與楊桃富含鉀離子，血鉀升高刺激腎上腺皮質絲球帶分泌留鈉素（醛固酮, aldosterone），促進腎臟排鉀留鈉。\n❌ (A) 抗利尿激素（ADH）主要受血漿滲透度與容積調控，高鉀並不直接刺激其分泌。\n❌ (C) 血管張力素分泌受血量、腎素調控，與鉀離子無直接關係。\n❌ (D) 腎素受交感神經與入球小動脈張力、遠端鈉負荷調控，高鉀不直接增加腎素分泌。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》鉀離子與醛固酮調節章節；生理學電解質平衡單元。"
@@ -262,7 +262,7 @@ window.APP_EXAM_PAPERS['nut-107-1-nut1'] = {
     "呼氣時使用到橫膈（diaphragm）和外肋間肌（external intercostal muscle）",
     "吸氣時使用到橫膈和內肋間肌（internal intercostal muscle）",
     "呼氣與吸氣都只使用到橫膈（diaphragm）",
-    "呼氣時會使用到內肋間肌與腹直肌（rectus abdominis）頁次：4－3"
+    "呼氣時會使用到內肋間肌與腹直肌（rectus abdominis）"
    ],
    "a": 3,
    "exp": "✅ (D) 劇烈運動接近終點時需強力呼氣，屬用力呼氣，除內肋間肌收縮下降肋骨外，腹肌（腹直肌等）收縮增加腹內壓、推擠橫膈向上，故用力呼氣使用內肋間肌與腹直肌。\n❌ (A) 呼氣為被動或用力時由內肋間肌與腹肌完成，外肋間肌為吸氣肌，橫膈亦非主要呼氣肌。\n❌ (B) 吸氣時使用橫膈與外肋間肌，內肋間肌為呼氣肌，敘述錯誤。\n❌ (C) 用力呼吸不可能只使用橫膈，尚需肋間肌與腹肌參與。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》呼吸肌與肺通氣章節。"
@@ -444,7 +444,7 @@ window.APP_EXAM_PAPERS['nut-107-1-nut1'] = {
     "維生素 K（vitamin K）",
     "菸鹼酸（niacin）",
     "維生素 E（vitamin E）",
-    "生物素（biotin）頁次： 4－4"
+    "生物素（biotin）"
    ],
    "a": 3,
    "exp": "✅ (D) 生蛋白中的 avidin 為醣蛋白，與生物素（biotin）具極高親和力，以非共價鍵緊密結合，使生物素無法被吸收而失活，長期生食蛋白可致生物素缺乏。\n❌ (A) 維生素 K 與 avidin 無結合作用。\n❌ (B) 菸鹼酸與 avidin 無結合作用。\n❌ (C) 維生素 E 與 avidin 無結合作用。\n📚 出處：Lehninger《Principles of Biochemistry》維生素章節；Guyton & Hall 營養單元。"

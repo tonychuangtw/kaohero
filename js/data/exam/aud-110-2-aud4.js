@@ -109,7 +109,7 @@ window.APP_EXAM_PAPERS['aud-110-2-aud4'] = {
     "實耳測量和聲場中功能增益值測量的結果均在高頻部分呈現更多增益值",
     "實耳測量和聲場中功能增益值測量的結果均在高頻部分呈現較少增益值",
     "實耳測量結果在高頻部分呈現更多增益值，聲場中功能增益值測量結果在高頻部分呈現較少增益值",
-    "實耳測量結果在高頻部分呈現較少增益值，聲場中功能增益值測量結果在高頻部分呈現更多增益值頁次：6－2"
+    "實耳測量結果在高頻部分呈現較少增益值，聲場中功能增益值測量結果在高頻部分呈現更多增益值"
    ],
    "a": 3,
    "exp": "✅ (D) 頻率壓縮把高頻訊號移到較低頻帶。實耳測量在原高頻處量到的輸出減少；聲場測試仍依刺激頻率記錄，受測者聽見移頻後的聲音，高頻刺激的功能增益便可增加。\n❌ (A) 耳道麥克風依實際輸出頻率分析，移到低頻的能量不會算成原高頻的增益。\n❌ (B) 原高頻輸出雖減少，行為測試的助聽閾值仍可因移頻而改善。\n❌ (C) 此項將兩種結果顛倒，混淆了刺激頻率與輸出頻率。\n📚 出處：非線性頻率壓縮的實耳驗證與聲場功能增益"
@@ -193,7 +193,7 @@ window.APP_EXAM_PAPERS['aud-110-2-aud4'] = {
     "A",
     "B",
     "C",
-    "D頁次：6－3"
+    "D"
    ],
    "a": 1,
    "fig": "img/q/110111_110_0904_13.webp",
@@ -320,7 +320,7 @@ window.APP_EXAM_PAPERS['aud-110-2-aud4'] = {
     "參考助聽器選配軟體的最大功率輸出（MPO）設定",
     "以大響聲的噪音施測，觀察他們助聽後的行為反應",
     "以個案的聽反射閾值（acoustic reflex threshold）設定助聽器之 OSPL90",
-    "以純音聽閾值推測嬰幼兒的 LDL頁次：6－4"
+    "以純音聽閾值推測嬰幼兒的 LDL"
    ],
    "a": 1,
    "exp": "✅ (B) 嬰幼兒難以口述不適。在確認助聽器輸出安全後，由聽力師控制較大聲的刺激，觀察是否持續退縮、哭鬧或想移除助聽器，可直接檢核佩戴時的耐受情形。\n❌ (A) 軟體顯示的是預設輸出，無法反映個別耳道聲壓或佩戴反應。\n❌ (C) 聽反射閾值是反射出現的強度，與主觀不舒適響度不同。\n❌ (D) 相同純音聽閾的嬰幼兒仍可能有不同的響度耐受範圍。\n📚 出處：[兒童助聽器選配：輸出驗證與響度不適的行為觀察](https://www.ncbi.nlm.nih.gov/sites/books/NBK589673/)"
@@ -431,7 +431,7 @@ window.APP_EXAM_PAPERS['aud-110-2-aud4'] = {
     "聽覺表現清單（Hearing Performance Inventory, HPI）",
     "語音、空間和音質的聽力量表（Speech, Spatial and Qualities of Hearing Scale, SSQ）",
     "助聽器效果評估表（Profile of Hearing Aid Benefit, PHAB）",
-    "成年人聽力障礙量表（Hearing Handicap Inventory for Adults, HHIA）頁次：6－5"
+    "成年人聽力障礙量表（Hearing Handicap Inventory for Adults, HHIA）"
    ],
    "a": 1,
    "exp": "✅ (B) SSQ 同時評估語音、空間聽覺與音質。空間題項涵蓋聲源方向、距離與移動，能捕捉由單耳改為雙耳佩戴後的主觀差異。\n❌ (A) HPI 著重各種日常情境中的聆聽困難，沒有 SSQ 這樣完整的空間聽覺構面。\n❌ (C) PHAB 主要比較佩戴前後的聆聽困難，對雙耳定位線索的涵蓋較少。\n❌ (D) HHIA 主要評估成人聽損的社交及情緒影響，難以區分雙耳定位帶來的效益。\n📚 出處：SSQ 語音、空間聽覺與音質三構面"
@@ -584,7 +584,7 @@ window.APP_EXAM_PAPERS['aud-110-2-aud4'] = {
     "SPL（sound pressure level）",
     "HL（hearing level）",
     "SL（sensation level）",
-    "CU（charge units）頁次：6－6"
+    "CU（charge units）"
    ],
    "a": 3,
    "exp": "✅ (D) Advanced Bionics 的 M 值代表舒適響度所對應的電刺激量，以 CU 表示。原廠稱為 clinical units，其數值與脈衝電流及脈寬的乘積有關。\n❌ (A) dB SPL 表示空氣中的聲壓級，無法直接表示植入電極的刺激量。\n❌ (B) dB HL 是相對於正常聽閾的聽力級，常見於聽力圖。\n❌ (C) dB SL 是聲音高於個人聽閾的分貝數，與調圖軟體的電刺激刻度不同。\n📚 出處：[Advanced Bionics 選配指南：Mapping／Map Levels](https://www.advancedbionics.com/content/dam/advancedbionics/ifus/ch/029-Q871-02_Rev%20B_Ibiza-Fitting-Guide-TUV_EN_preview.pdf)"

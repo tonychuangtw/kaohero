@@ -80,7 +80,7 @@ window.APP_EXAM_PAPERS['nut-105-2-nut2'] = {
     "threonine",
     "glycine",
     "cysteine",
-    "glutamic acid頁次： 4－2"
+    "glutamic acid"
    ],
    "a": 0,
    "exp": "✅ (A) threonine（蘇胺酸）為人體九種必需胺基酸之一，必須由膳食供給。\n❌ (B) glycine（甘胺酸）屬非必需胺基酸，人體可自行合成。\n❌ (C) cysteine（半胱胺酸）屬條件性必需胺基酸，可由 methionine 轉換而來。\n❌ (D) glutamic acid（麩胺酸）屬非必需胺基酸，可自行合成。\n📚 出處：蛋白質營養學／必需胺基酸種類"
@@ -248,7 +248,7 @@ window.APP_EXAM_PAPERS['nut-105-2-nut2'] = {
     "硫胺單磷酸（TMP）",
     "硫胺雙磷酸（TDP）",
     "硫胺三磷酸（TTP）",
-    "轉酮酶（transketolase）頁次：4－3"
+    "轉酮酶（transketolase）"
    ],
    "a": 1,
    "exp": "✅ (B) 丙酮酸氧化去羧化生成 acetyl CoA 由 pyruvate dehydrogenase complex 催化，需維生素B1 之活性型式 TDP（硫胺雙磷酸）作為輔酶。\n❌ (A) TMP（硫胺單磷酸）非此酵素之活性輔酶型式。\n❌ (C) TTP（硫胺三磷酸）主要與神經傳導有關，非 PDH 輔酶。\n❌ (D) transketolase 為需 TDP 的酵素本身，並非維生素B1 之輔酶型式。\n📚 出處：生物化學／醣類代謝；維生素B1（thiamine）與 pyruvate dehydrogenase 輔酶 TDP"
@@ -406,7 +406,7 @@ window.APP_EXAM_PAPERS['nut-105-2-nut2'] = {
     "鉀",
     "鈉",
     "氯",
-    "鎂頁次： 4－4"
+    "鎂"
    ],
    "a": 3,
    "exp": "✅ (D) ADP進行磷酸化生成ATP需鎂離子參與，Mg2+可與ATP/ADP的磷酸基結合，穩定結構並作為酵素（如kinase）輔因子，故選D。\n❌ (A) 鉀主要與細胞內外液平衡、神經傳導有關，非ATP磷酸化所必需。\n❌ (B) 鈉與體液平衡、神經肌肉功能相關，非此反應所需。\n❌ (C) 氯為主要陰離子，與酸鹼平衡有關，非ATP生成所需。\n📚 出處：鎂的生理功能，作為ATP相關反應之輔因子"

@@ -106,7 +106,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
     "包埋時抽真空不足（inadequate vacuum）",
     "不適當的毛刷技術（improper brush technique）",
     "表面活性劑不足（lack of surfactant）",
-    "溫度上升太快（too-rapid heating）頁次：8－2"
+    "溫度上升太快（too-rapid heating）"
    ],
    "a": 3,
    "exp": "✅ (D) 升溫過快容易使包埋模龜裂，金屬流入裂縫形成薄鰭；多發圓形小結則是蠟型表面氣泡留下的痕跡。\n❌ (A) 抽真空不足會使調好的包埋材殘留較多空氣。\n❌ (B) 毛刷塗布不當，容易把氣泡留在蠟型的溝窩處。\n❌ (C) 表面活性劑不足使包埋漿不易潤濕蠟面，氣泡較難排開。\n📚 出處：失蠟鑄造缺陷之表面小結與鰭狀突起"
@@ -207,7 +207,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
     "Jelenko O",
     "Cameo",
     "Olympia",
-    "Jelstar頁次：8－3"
+    "Jelstar"
    ],
    "a": 3,
    "exp": "✅ (D) Jelstar 以鈀、銀為主。鈀含量已達貴金屬合金門檻，但金含量未達高貴金屬所需的 40%。\n❌ (A) Jelenko O 含金逾 80%，屬高貴金屬合金。\n❌ (B) Cameo 的金加鈀超過 60%，且金超過 40%，屬高貴金屬合金。\n❌ (C) Olympia 含金約 51.5%、鈀約 38.4%，亦達高貴金屬標準。\n📚 出處：[ADA 間接修復材料合金分類](https://www.ada.org/resources/ada-library/oral-health-topics/materials-for-indirect-restorations)、[Jelenko 合金成分表](https://www.dentaltotal.es/images/marcas-dentaltotal/JELENKO-ARGEN/ALEACIONES-Jelenko.pdf)"
@@ -362,7 +362,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
     "鎳（nickel）",
     "鈷（cobalt）",
     "鉻（chromium）",
-    "銅（copper）頁次：8－4"
+    "銅（copper）"
    ],
    "a": 2,
    "exp": "✅ (C) 鉻能迅速在合金表面形成薄而緻密的氧化鉻鈍化膜，阻隔口腔液體繼續侵蝕金屬。\n❌ (A) 鎳是鎳鉻合金的基底元素，主要保護膜仍富含鉻。\n❌ (B) 鈷使鈷鉻合金具有剛性與強度，耐蝕性則高度仰賴鉻。\n❌ (D) 銅可調整某些合金的硬度，其氧化物無法提供相同的保護效果。\n📚 出處：牙科賤金屬合金之鉻鈍化與抗腐蝕機制"
@@ -502,7 +502,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
     "950 oC-1020 oC",
     "1090 oC-1260 oC",
     "1290 oC-1370 oC",
-    "1380 oC-1420 oC頁次：8－5"
+    "1380 oC-1420 oC"
    ],
    "a": 0,
    "exp": "✅ (A) 傳統金瓷冠使用低熔鑲面瓷，題列的 950～1020 °C 符合其典型燒成範圍，實際爐溫依瓷粉配方而定。\n❌ (B) 1090～1260 °C 屬較高的中熔區間。\n❌ (C) 1290～1370 °C 已達高熔瓷區間，超出傳統鑲面瓷所需溫度。\n❌ (D) 1380～1420 °C 遠高於需要，會增加金屬支架高溫變形風險。\n📚 出處：牙科陶瓷依燒成溫度分類與傳統金瓷鑲面瓷"
@@ -697,7 +697,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
     "增加銅的量",
     "增加金的量",
     "增加銀的量",
-    "增加鈀的量頁次：8－6"
+    "增加鈀的量"
    ],
    "a": 2,
    "exp": "✅ (C) 增加銀含量可提高傳統牙科銲料的流動性，熔融填料較易在乾淨的金屬表面鋪展並流入接縫。\n❌ (A) 增加銅反而會降低這類銲料的流動性。\n❌ (B) 金主要影響貴金屬含量與抗腐蝕性。\n❌ (D) 鈀常用來調整熔融範圍與強度，增加流動性的代表成分為銀。\n📚 出處：《Contemporary Fixed Prosthodontics》[〈Connectors for Partial Fixed Dental Prostheses〉銲料流動性](https://pocketdentistry.com/28-connectors-for-partial-fixed-dental-prostheses/)"
@@ -836,7 +836,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
     "堅硬（rigid）",
     "足夠的燒瓷空間",
     "強壯的連接體",
-    "理想的金屬支架設計頁次：8－7"
+    "理想的金屬支架設計"
    ],
    "a": 1,
    "exp": "✅ (B) 依橋體設計的典型分類，預留足夠燒瓷空間，是為了建立牙色、透光層次與自然外形，歸入美觀考量。\n❌ (A) 剛性決定橋體受咬合力時抵抗彎曲的能力。\n❌ (C) 連接體須有足夠截面，才能承受支柱與橋體間傳遞的力量。\n❌ (D) 支架的跨距、截面與支撐外形都影響負荷分布。\n📚 出處：《Contemporary Fixed Prosthodontics》〈Pontic Design〉橋體設計的三類考量"
@@ -962,7 +962,7 @@ window.APP_EXAM_PAPERS['dtt-102-2-dtt2'] = {
     "瓷-金屬牙冠的製作，符合保存牙齒結構的原則，較全瓷牙冠佳",
     "瓷-金屬牙冠的製作，所使用金屬的特性，應有較小的熔合範圍",
     "瓷-金屬牙冠的製作，所使用金屬的特性，應有較高的熱膨脹",
-    "牙科使用的瓷的熔合溫度約 960 oC，故不能使用傳統的金合金，必須使用特殊金屬頁次：8－8"
+    "牙科使用的瓷的熔合溫度約 960 oC，故不能使用傳統的金合金，必須使用特殊金屬"
    ],
    "a": 3,
    "exp": "✅ (D) 傳統鑲面瓷約在 960 °C 燒成，須選用固相線夠高、能抗高溫變形且可與瓷鍵結的專用烤瓷合金。\n❌ (A) 金瓷冠須同時容納金屬與瓷層，無法概括為比全瓷冠更省齒質。\n❌ (B) 即使熔融範圍窄，若固相線太低仍無法承受燒瓷。\n❌ (C) 熱膨脹係數須與瓷匹配，兩者差距過大會留下有害應力。\n📚 出處：烤瓷合金之固相線、抗高溫變形與熱膨脹匹配"

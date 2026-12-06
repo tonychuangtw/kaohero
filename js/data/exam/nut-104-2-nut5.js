@@ -94,7 +94,7 @@ window.APP_EXAM_PAPERS['nut-104-2-nut5'] = {
     "「全穀產品」所含全穀成分應占配方總重量 51%以上",
     "穀類包含：稻米、小麥、燕麥、玉米、小米、番薯、芋頭等",
     "全麥土司材料中全麥成分無法達到規定比例，可標示其產品含全麥麵粉百分比",
-    "標示原料為「全麥麵粉」時，必須保有與原來全麥相同比例的胚乳、胚芽和麩皮頁次：4－2"
+    "標示原料為「全麥麵粉」時，必須保有與原來全麥相同比例的胚乳、胚芽和麩皮"
    ],
    "a": 1,
    "exp": "✅ (B) 番薯、芋頭為根莖類，不屬全穀產品原則所稱之穀類。\n❌ (A) 全穀產品所含全穀成分應占配方總重量51%以上，敘述正確。\n❌ (C) 全麥成分未達規定比例時可標示含全麥麵粉百分比，敘述正確。\n❌ (D) 標示「全麥麵粉」須保有與原全麥相同比例的胚乳、胚芽和麩皮，敘述正確。\n📚 出處：衛生署民國102年修訂公告「全穀產品宣稱及標示原則」"
@@ -262,7 +262,7 @@ window.APP_EXAM_PAPERS['nut-104-2-nut5'] = {
     "Schilling test",
     "測量血清 alkaline phosphatase",
     "測量 erythrocyte transketolase activity coefficient（ETKAC）",
-    "測量 erythrocyte glutathione reductase activity coefficient（EGRAC）頁次：4－3"
+    "測量 erythrocyte glutathione reductase activity coefficient（EGRAC）"
    ],
    "a": 2,
    "exp": "✅ (C) 測量erythrocyte transketolase activity coefficient（ETKAC）可評估維生素B1營養狀況。\n❌ (A) Schilling test用於評估維生素B12吸收。\n❌ (B) 血清alkaline phosphatase主要與骨骼、肝膽相關。\n❌ (D) EGRAC用於評估維生素B2（核黃素）狀況。\n📚 出處：營養評估「維生素B1功能性生化檢測」"
@@ -444,7 +444,7 @@ window.APP_EXAM_PAPERS['nut-104-2-nut5'] = {
     "充能（empowerment）",
     "社會資本（social capital）",
     "社區能力（community capacity）",
-    "批判意識（critical consciousness）頁次：4－4"
+    "批判意識（critical consciousness）"
    ],
    "a": 0,
    "exp": "✅ (A) 充能（empowerment）指人們經由社會行動過程，獲得解決問題與掌控自身生活的能力，是社區組織與社區營造的核心概念。\n❌ (B) 社會資本指社區中的人際網絡、信任與互惠規範等資源。\n❌ (C) 社區能力指社區運用資源解決共同問題的整體能力，非強調個人能力獲得的過程。\n❌ (D) 批判意識指個體覺察社會結構與不公並反思的能力，是充能的一部分但非定義本身。\n📚 出處：《公共衛生營養學》社區組織與社區營造；社區充能（empowerment）概念"

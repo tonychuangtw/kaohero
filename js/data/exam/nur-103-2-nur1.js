@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['nur-103-2-nur1'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列何者的分泌物占精液體積的最高百分比？副睪 精囊 前列腺 尿道球腺頁次：7－2",
+   "q": "下列何者的分泌物占精液體積的最高百分比？副睪 精囊 前列腺 尿道球腺",
    "o": [
     "",
     "",
@@ -332,7 +332,7 @@ window.APP_EXAM_PAPERS['nur-103-2-nur1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "拉隆氏侏儒症（Laron dwarfism）主要原因為何？缺乏生長激素（growth hormone）缺乏生長激素受體（receptor）缺乏動情素（estrogen）缺乏類胰島素生長因子-I（insulin-like growth factor-I）頁次：7－3",
+   "q": "拉隆氏侏儒症（Laron dwarfism）主要原因為何？缺乏生長激素（growth hormone）缺乏生長激素受體（receptor）缺乏動情素（estrogen）缺乏類胰島素生長因子-I（insulin-like growth factor-I）",
    "o": [
     "",
     "",
@@ -505,7 +505,7 @@ window.APP_EXAM_PAPERS['nur-103-2-nur1'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列何種器官或組織，最少見到因休克引起的缺氧性傷害？肌肉 心臟 腎臟 腦部頁次：7－4",
+   "q": "下列何種器官或組織，最少見到因休克引起的缺氧性傷害？肌肉 心臟 腎臟 腦部",
    "o": [
     "",
     "",
@@ -689,7 +689,7 @@ window.APP_EXAM_PAPERS['nur-103-2-nur1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列何種腫瘤較常伴隨有重症肌無力 （myasthenia gravis）？淋巴瘤 胸腺瘤 卵巢瘤 腦瘤頁次：7－5",
+   "q": "下列何種腫瘤較常伴隨有重症肌無力 （myasthenia gravis）？淋巴瘤 胸腺瘤 卵巢瘤 腦瘤",
    "o": [
     "",
     "",
@@ -833,7 +833,7 @@ window.APP_EXAM_PAPERS['nur-103-2-nur1'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "關於 cimetidine 之敘述，下列何者正確？促進 cAMP 之生成 促進 cGMP 之生成選擇性 H1 組織胺受體（H1-receptor）抑制劑 可用於治療胃酸逆流之心灼熱（heartburn）頁次：7－6",
+   "q": "關於 cimetidine 之敘述，下列何者正確？促進 cAMP 之生成 促進 cGMP 之生成選擇性 H1 組織胺受體（H1-receptor）抑制劑 可用於治療胃酸逆流之心灼熱（heartburn）",
    "o": [
     "",
     "",
@@ -989,7 +989,7 @@ window.APP_EXAM_PAPERS['nur-103-2-nur1'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列何種酶是由葡萄球菌分泌的？凝固酶（coagulase） 琉璃醣酶（hyaluronidase）鏈球菌激酶（streptokinase） 去氧核醣核酸酶（deoxyribonucleic enzyme）頁次：7－7",
+   "q": "下列何種酶是由葡萄球菌分泌的？凝固酶（coagulase） 琉璃醣酶（hyaluronidase）鏈球菌激酶（streptokinase） 去氧核醣核酸酶（deoxyribonucleic enzyme）",
    "o": [
     "",
     "",

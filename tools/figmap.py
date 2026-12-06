@@ -34,7 +34,19 @@ SOURCES = [
     ('pt', 'med4', 'bank', 'pt'),
     ('ot', 'med4', 'bank', 'ot'),
     ('nut', 'med4', 'bank', 'nut'),
-]
+    ('rai', 'pol', 'civil', 'rail'),
+    ('imm', 'pol', 'civil', 'imm'),
+    ('nsi', 'pol', 'civil', 'nsi'),
+    ('vtr', 'pol', 'civil', 'vtr'),
+    ('jud', 'jud', 'civil', 'jud'),
+    ('rea', 'rea', 'civil', 'rea'),
+    ('acc', 'rea', 'civil', 'acc'),
+    ('soc', 'sw', 'civil', 'sw'),
+    ('fir', 'fire', 'civil', 'fire'),
+    ('psy', 'psy', 'civil', 'psy'),
+    ('psy', 'psy2', 'civil', 'psy'),
+    ('phs', 'phs', 'civil', 'phs'),
+] + [(p, 'med5', 'bank', p) for p in ('rad', 'rt', 'vet', 'mid', 'opt', 'slp', 'aud', 'dtt')]
 
 
 def map_civil(work, spec_name):
@@ -62,7 +74,7 @@ def map_civil(work, spec_name):
                 pr = C.primary(trs, lvl)
                 if pr: name = '%s（%s組）' % (name, pr)
         key = C.key_of(reg, lvl, name)
-        out.setdefault('%s-%d-1-%s' % (C.SPEC['prefix'], roc, key), []).append('%s_%s_%s' % (code, c, s))
+        out.setdefault('%s-%d-%d-%s' % (C.SPEC['prefix'], roc, C.CODE_NTH.get(code, 1), key), []).append('%s_%s_%s' % (code, c, s))
     return out
 
 
@@ -144,7 +156,8 @@ def build():
             os.chdir(cwd)
         for pid, stems in got.items():
             stems = [st for st in stems if os.path.exists(os.path.join(work, 'pdf', st + '_q.pdf'))]
-            if stems: m[pid] = [work, pick(pid, stems, work, info)]
+            # 站上沒有的卷不列（當初刻意沒收，列了 figfill 會白跑）
+            if stems and pid in info: m[pid] = [work, pick(pid, stems, work, info)]
         print('%-4s %5d 卷' % (prefix, len([1 for p in got if p in m])))
     return m
 
@@ -171,7 +184,12 @@ process.stdout.write(JSON.stringify(out));'''], cwd=ROOT, capture_output=True)
 
 
 if __name__ == '__main__':
+    dst = os.path.join(HERE, 'pid-pdf.json')
+    old = json.load(open(dst, encoding='utf-8')) if os.path.exists(dst) else {}
     m = build()
-    json.dump(m, open(os.path.join(HERE, 'pid-pdf.json'), 'w'), ensure_ascii=False, indent=0)
+    # 這次算不出來的沿用舊表：教檢（tea）是 figmap-tqa.py 另外補的，直接覆蓋會整批不見（2026-12-07）
+    keep = {p: v for p, v in old.items() if p not in m}
+    print('沿用舊表 %d 卷' % len(keep)); m.update(keep)
+    json.dump(m, open(dst, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     print('共 %d 卷 → tools/pid-pdf.json' % len(m))
     if '--check' in sys.argv: check(m)

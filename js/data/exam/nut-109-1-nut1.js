@@ -80,7 +80,7 @@ window.APP_EXAM_PAPERS['nut-109-1-nut1'] = {
     "70",
     "80",
     "95",
-    "125頁次：4－2"
+    "125"
    ],
    "a": 1,
    "exp": "✅ (B) 肌酸酐清除率＝（尿中濃度×尿量）÷血中濃度＝(120×720)÷0.75＝115200 mg/24h ÷ 0.75 mg/ml。先算清除率：C＝(U×V)/P＝(120×720)/0.75＝115200 ml/day，換算每分鐘＝115200÷1440＝80 ml/min，故GFR約80 ml/min。\n❌ (A) 70 ml/min為計算錯誤或單位換算失當之結果。\n❌ (C) 95 ml/min未依題目數據正確代入公式。\n❌ (D) 125 ml/min為正常GFR參考值，非依本題數據計算所得。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》腎臟清除率章節；腎絲球濾過率計算公式 C=(U×V)/P。"
@@ -248,7 +248,7 @@ window.APP_EXAM_PAPERS['nut-109-1-nut1'] = {
     "半規管－前庭神經",
     "柯替氏器－前庭神經",
     "半規管－耳蝸神經",
-    "柯替氏器－耳蝸神經頁次：4－3"
+    "柯替氏器－耳蝸神經"
    ],
    "a": 3,
    "exp": "✅ (D) 聽覺受器位於耳蝸內柯替氏器（organ of Corti），毛細胞受刺激後經耳蝸神經（第八對腦神經之耳蝸支）將聽覺訊息傳入腦。\n❌ (A) 半規管負責平衡感覺，經前庭神經傳遞，與聽覺無關。\n❌ (B) 柯替氏器為聽覺受器，但前庭神經負責平衡，配對錯誤。\n❌ (C) 半規管為平衡器官，不經耳蝸神經傳遞聽覺。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》聽覺與平衡感覺章節。"
@@ -416,7 +416,7 @@ window.APP_EXAM_PAPERS['nut-109-1-nut1'] = {
     "甲硫胺酸（methionine）",
     "天門冬胺酸（aspartate）",
     "絲胺酸（serine）",
-    "麩胺酸（glutamate）頁次：4－4"
+    "麩胺酸（glutamate）"
    ],
    "a": 0,
    "exp": "✅ (A) 甲硫胺酸（methionine）為人體無法自行合成、必須由飲食攝取的必需胺基酸之一。\n❌ (B) 天門冬胺酸（aspartate）可由草醯乙酸經轉胺作用生成，屬非必需胺基酸。\n❌ (C) 絲胺酸（serine）可由3-磷酸甘油酸經多步反應合成，屬非必需胺基酸。\n❌ (D) 麩胺酸（glutamate）可由α-酮戊二酸經轉胺或還原胺化生成，屬非必需胺基酸。\n📚 出處：Lehninger《Principles of Biochemistry》胺基酸代謝章節；Harper's Biochemistry 胺基酸單元。"

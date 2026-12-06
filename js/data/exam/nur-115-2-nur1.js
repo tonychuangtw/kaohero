@@ -178,7 +178,7 @@ window.APP_EXAM_PAPERS['nur-115-2-nur1'] = {
     "肌鈣蛋白（tropoin）和原肌球蛋白（tropomyosin）",
     "肌動蛋白（actin）和肌球蛋白（myosin）",
     "肌球蛋白（myosin）和鈣離子",
-    "肌鈣蛋白（tropoin）和鈣離子頁次：4－2"
+    "肌鈣蛋白（tropoin）和鈣離子"
    ],
    "a": 1,
    "exp": "✅ (B) 滑動絲學說描述肌球蛋白頭部與肌動蛋白形成橫橋並拉動細肌絲滑行。\n❌ (A) 肌鈣蛋白與原肌球蛋白負責調控結合位的暴露，不是滑動的動力對。\n❌ (C) 鈣離子是啟動者而非滑動的結構蛋白。\n❌ (D) 鈣離子與肌鈣蛋白結合屬興奮收縮偶聯的步驟。\n📚 出處：生理學（骨骼肌收縮的分子機轉）"
@@ -346,7 +346,7 @@ window.APP_EXAM_PAPERS['nur-115-2-nur1'] = {
     "鱗狀上皮癌（squamous cell carcinoma）好發於不抽菸的女性病患",
     "小細胞癌（small cell carcinoma）最常見的基因變異是 EGFR 基因突變",
     "大細胞癌（large cell carcinoma）是最常見的肺癌組織類型（histologic type）",
-    "肺腺癌（adenocarcinoma）好發於肺臟的周邊位置頁次：4－3"
+    "肺腺癌（adenocarcinoma）好發於肺臟的周邊位置"
    ],
    "a": 3,
    "exp": "✅ (D) 肺腺癌好發於肺臟周邊，也是不吸菸者與女性最常見的肺癌。\n❌ (A) 鱗狀上皮癌與吸菸高度相關，好發於中央支氣管。\n❌ (B) EGFR 突變主要見於肺腺癌，小細胞癌以 TP53、RB1 缺失為主。\n❌ (C) 最常見的組織類型是腺癌，非大細胞癌。\n📚 出處：病理學（肺癌的分型）"
@@ -556,7 +556,7 @@ window.APP_EXAM_PAPERS['nur-115-2-nur1'] = {
     "denosumab",
     "romosozumab",
     "teriparatide",
-    "alendronate頁次：4－4"
+    "alendronate"
    ],
    "a": 3,
    "exp": "✅ (D) alendronate 為口服雙磷酸鹽，易刺激食道黏膜，須配大量開水並保持直立 30 分鐘。\n❌ (A) denosumab 為皮下注射的單株抗體。\n❌ (B) romosozumab 亦為注射劑。\n❌ (C) teriparatide 為每日皮下注射的副甲狀腺素類似物。\n📚 出處：藥理學（骨質疏鬆症用藥）"

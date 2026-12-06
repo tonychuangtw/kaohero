@@ -80,7 +80,7 @@ window.APP_EXAM_PAPERS['nut-102-2-nut1'] = {
     "胺基酸",
     "脂肪性物質",
     "高張溶液",
-    "葡萄糖頁次：4－2"
+    "葡萄糖"
    ],
    "a": 1,
    "exp": "✅ (B) 脂肪性物質進入十二指腸後刺激膽囊收縮素（CCK）分泌，並透過腸道神經反射強力抑制胃排空，效果最強。\n❌ (A) 胺基酸亦可抑制胃排空但強度不及脂肪。\n❌ (C) 高張溶液可延緩胃排空，但效應較脂肪弱。\n❌ (D) 葡萄糖抑制胃排空的作用最弱。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》胃排空調控章節。"
@@ -248,7 +248,7 @@ window.APP_EXAM_PAPERS['nut-102-2-nut1'] = {
     "步態平衡",
     "快速動作的平穩度",
     "程序記憶（procedure memory）的執行",
-    "靜態動作穩定度頁次：4－3"
+    "靜態動作穩定度"
    ],
    "a": 1,
    "exp": "✅ (B) 脊髓小腦（spinocerebellum）接收脊髓與腦幹傳入的本體感覺，負責調控快速動作的平穩度與協調。\n❌ (A) 步態平衡主要是前庭小腦（vestibulocerebellum）的功能。\n❌ (C) 程序記憶的執行與大腦皮質及基底核較相關。\n❌ (D) 靜態動作穩定度與維持姿勢較偏前庭小腦及脊髓小腦共同參與，但本題標準答案強調快速動作平穩度，敘述不及選項B精準。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》小腦功能章節。"
@@ -416,7 +416,7 @@ window.APP_EXAM_PAPERS['nut-102-2-nut1'] = {
     "100 base pairs",
     "500 base pairs",
     "1,000 base pairs",
-    "10,000 base pairs頁次：4－4"
+    "10,000 base pairs"
    ],
    "a": 0,
    "exp": "✅ (A) 電泳中 DNA 片段帶負電，會由負極向正極移動，片段越小移動越快，故 100 base pairs 最短、移動距離最遠。\n❌ (B) 500 base pairs 較 100 bp 大，移動較慢，不會最遠。\n❌ (C) 1,000 base pairs 分子量較大，受凝膠網孔阻礙更多，移動距離更短。\n❌ (D) 10,000 base pairs 為最大片段，移動最慢，距起始位置最近。\n📚 出處：分子生物學技術章節；DNA 電泳之分離原理（依分子量大小分離）。"

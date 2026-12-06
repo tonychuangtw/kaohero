@@ -80,7 +80,7 @@ window.APP_EXAM_PAPERS['nut-108-1-nut1'] = {
     "受交感神經刺激引起肌肉收縮",
     "受副交感神經刺激引起肌肉收縮",
     "受交感神經刺激引起肌肉舒張",
-    "受副交感神經刺激引起肌肉舒張頁次：4－2"
+    "受副交感神經刺激引起肌肉舒張"
    ],
    "a": 1,
    "exp": "✅ (B) 逼尿肌排尿由副交感神經（骨盆神經）刺激，釋放乙醯膽鹼作用於毒蕈鹼受體促其收縮，使膀胱內壓上升排出尿液。\n❌ (A) 交感神經興奮作用於β3受體使逼尿肌放鬆，不會促其收縮。\n❌ (C) 交感神經刺激造成逼尿肌放鬆，但題目問排尿的正確機轉並非此選項。\n❌ (D) 副交感刺激不會使逼尿肌舒張，而是收縮。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》排尿生理章節。"
@@ -262,7 +262,7 @@ window.APP_EXAM_PAPERS['nut-108-1-nut1'] = {
     "溶解態 CO2",
     "重碳酸根離子（bicarbonate）",
     "碳醯胺基血紅素（carbaminohemoglobin）",
-    "一氧化碳血紅素（carboxyhemoglobin）頁次：4－3"
+    "一氧化碳血紅素（carboxyhemoglobin）"
    ],
    "a": 1,
    "exp": "✅ (B) 血液中CO2約70%以重碳酸根離子形式存在，由紅血球碳酸酐酶催化CO2與水生成碳酸再解離而成。\n❌ (A) 溶解態CO2約占7%，比例較低。\n❌ (C) 碳醯胺基血紅素約占23%，比例次之。\n❌ (D) 一氧化碳血紅素為CO與血紅素結合，屬中毒現象，非正常CO2運輸形式。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》呼吸氣體運輸章節。"
@@ -458,7 +458,7 @@ window.APP_EXAM_PAPERS['nut-108-1-nut1'] = {
     "肽鍵數目",
     "N-端胺基酸",
     "胺基酸的種類與數量",
-    "C-端胺基酸頁次：4－4"
+    "C-端胺基酸"
    ],
    "a": 3,
    "exp": "✅ (D) Carboxypeptidase 自胜肽鏈 C-端逐一水解胺基酸，可用來確認蛋白質的 C-端胺基酸；相對地 aminopeptidase 用於 N-端分析。\n❌ (A) 肽鍵數目需由胺基酸總數與分子量推算，非 carboxypeptidase 之用途。\n❌ (B) N-端胺基酸由 Edman degradation 或 aminopeptidase 分析。\n❌ (C) 胺基酸種類與數量需經完全水解與胺基酸分析儀測定，非此酵素功能。\n📚 出處：Lehninger《Principles of Biochemistry》蛋白質序列分析章節。"

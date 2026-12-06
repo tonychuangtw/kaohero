@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut1'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "有關心臟週期（cardiac cycle）的敘述，下列何者錯誤？頁次：4－2",
+   "q": "有關心臟週期（cardiac cycle）的敘述，下列何者錯誤？",
    "o": [
     "等體積心室舒張期（isovolumetric ventricular relaxation）發生在心室血量射出期（ventricularejection）前",
     "心室血量射出期所射出的血量稱之為心搏血量（stroke volume）",
@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut1'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "懷孕時母體高濃度雌激素對泌乳素分泌的抑制，是屬於下列何種作用？頁次：4－3",
+   "q": "懷孕時母體高濃度雌激素對泌乳素分泌的抑制，是屬於下列何種作用？",
    "o": [
     "拮抗作用（antagonistic effect）",
     "調降作用（down regulation）",
@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut1'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "在檸檬酸循環（citric acid cycle）中，下列何種酵素作用又稱為受質－層次磷酸化作用（substrate-level phosphorylation），可不經由電子傳遞鏈產生一個 GTP 或 ATP？頁次：4－4",
+   "q": "在檸檬酸循環（citric acid cycle）中，下列何種酵素作用又稱為受質－層次磷酸化作用（substrate-level phosphorylation），可不經由電子傳遞鏈產生一個 GTP 或 ATP？",
    "o": [
     "延胡索酸酶（fumarase）",
     "檸檬酸合成酶（citrate synthase）",

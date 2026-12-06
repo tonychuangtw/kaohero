@@ -80,7 +80,7 @@ window.APP_EXAM_PAPERS['nut-104-1-nut2'] = {
     "Oxyhemoglobin",
     "Interleukin-6",
     "DNA",
-    "Transferrin頁次：4－2"
+    "Transferrin"
    ],
    "a": 1,
    "exp": "✅ (B) Interleukin-6（IL-6）為促發炎細胞激素，在感染、創傷或發炎時大量產生，會促進急性期蛋白合成與肌肉蛋白分解，造成氮流失（nitrogen loss）。\n❌ (A) Oxyhemoglobin為氧合血紅素，與氮流失無關。\n❌ (C) DNA為遺傳物質，其大量產生不直接造成氮流失。\n❌ (D) Transferrin為運鐵蛋白，屬急性期蛋白，是被誘發的結果而非造成氮流失的物質。\n📚 出處：Gropper《Advanced Nutrition and Human Metabolism》蛋白質與胺基酸代謝章節；細胞激素與氮平衡"
@@ -262,7 +262,7 @@ window.APP_EXAM_PAPERS['nut-104-1-nut2'] = {
     "①③④",
     "②③④",
     "①②③",
-    "①②④頁次：4－3"
+    "①②④"
    ],
    "a": 2,
    "exp": "✅ (C) 葉酸缺乏會影響細胞分裂快速的組織，包括①腸道絨毛吸收細胞、②骨髓紅血球母細胞（造成巨球性貧血）、③胚胎間葉幹細胞，均為更新快速、對葉酸敏感之細胞。\n❌ (A) ④成骨細胞分裂速率相對較低，非最敏感者，且組合含④故錯。\n❌ (B) 同上，含④故錯。\n❌ (D) 含④且缺③，故錯。\n📚 出處：Gropper《Advanced Nutrition and Human Metabolism》葉酸章節；葉酸缺乏與巨球性貧血"
@@ -416,7 +416,7 @@ window.APP_EXAM_PAPERS['nut-104-1-nut2'] = {
     "Serum albumin",
     "Serum transferrin",
     "Plasma prealbumin",
-    "Plasma total protein頁次：4－4"
+    "Plasma total protein"
    ],
    "a": 0,
    "exp": "✅ (A) 血清白蛋白（serum albumin）半衰期約 20 天，是臨床評估老年人長期蛋白質營養狀況最常用且穩定的指標。\n❌ (B) 運鐵蛋白半衰期較短（約 8 天），且受鐵營養狀態影響，較不適合作為長期指標。\n❌ (C) 前白蛋白半衰期僅約 2 天，反映短期變化，較適合急性期營養監測。\n❌ (D) 總蛋白質受多種血漿蛋白影響，敏感度與特異性皆不如白蛋白。\n📚 出處：臨床營養學「蛋白質營養狀況評估指標」章節"

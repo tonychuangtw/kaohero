@@ -94,7 +94,7 @@ window.APP_EXAM_PAPERS['aud-104-2-aud2'] = {
     "耳硬化症大多為感音神經性聽損",
     "男多於女",
     "有家族傾向",
-    "Carhart 氏切迹（notch）是指 2,000 Hz 之氣導聽閾值劣於其他頻率頁次：8－2"
+    "Carhart 氏切迹（notch）是指 2,000 Hz 之氣導聽閾值劣於其他頻率"
    ],
    "a": 2,
    "exp": "✅ (C) 耳硬化症可在家族中聚集，詢問親屬是否有類似的漸進性聽損，有助於評估病史。\n❌ (A) 常見表現是鐙骨足板固定所致的傳導性聽損，累及耳蝸才可能出現感音成分。\n❌ (B) 臨床上女性較常見。\n❌ (D) Carhart 切跡指約 2,000 Hz 的骨導聽閾變差，與鐙骨固定造成的機械效應有關。\n📚 出處：耳硬化症的家族傾向與 Carhart 切跡。"
@@ -233,7 +233,7 @@ window.APP_EXAM_PAPERS['aud-104-2-aud2'] = {
     "感音神經性聽損",
     "聽覺過敏",
     "響音重振",
-    "傳導性聽損頁次：8－3"
+    "傳導性聽損"
    ],
    "a": 2,
    "exp": "✅ (C) 響音重振指聲音剛能聽見後，音強再提高一些，主觀響度就異常快速增加，常見於耳蝸性聽損。\n❌ (A) 感音神經性聽損是一類聽損，只有部分個案呈現響音重振。\n❌ (B) 聽覺過敏的核心是難以忍受日常聲音，可在純音聽閾正常時發生。\n❌ (D) 傳導性聽損主要使傳入內耳的聲音減弱，通常不造成這種響度成長型態。\n📚 出處：響度成長、耳蝸性響音重振與聽覺過敏。"
@@ -400,7 +400,7 @@ window.APP_EXAM_PAPERS['aud-104-2-aud2'] = {
     "30 dB",
     "20 dB",
     "15 dB",
-    "10 dB頁次：8－4"
+    "10 dB"
    ],
    "a": 3,
    "exp": "✅ (D) 各耳分別和基準聽力圖比較。若（2,000 Hz 閾值增加量＋3,000 Hz 增加量＋4,000 Hz 增加量）÷3 ≥10 dB，即達 OSHA 的標準閾移門檻。\n❌ (A) 30 dB 是三頻增加量合計的門檻，題目問的是平均值。\n❌ (B) 平均增加 20 dB 已超過規定，無須等到此值。\n❌ (C) 平均增加 15 dB 也已超過門檻。\n📚 出處：[美國 OSHA 29 CFR 1910.95(g)(10)(i)，標準閾移定義](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.95)。"
@@ -554,7 +554,7 @@ window.APP_EXAM_PAPERS['aud-104-2-aud2'] = {
     "工作場所之噪音同質性低（homogeneous）",
     "工作人員不需要常移動",
     "噪音的脈衝性低（little or no impulse）",
-    "噪音的波動性低（little or no fluctuation）頁次：8－5"
+    "噪音的波動性低（little or no fluctuation）"
    ],
    "a": 0,
    "exp": "✅ (A) 區域內各處噪音差異大時，固定測點的讀值難以代表工作者實際暴露，此時較適合使用個人噪音劑量計。\n❌ (B) 人員活動範圍固定，附近測點較能代表其暴露。\n❌ (C) 脈衝成分少，區域讀值較不易漏掉短暫的高音量事件。\n❌ (D) 音量隨時間的變化小，固定位置讀值較有代表性。\n📚 出處：[美國 OSHA 29 CFR 1910.95(d)(1)(ii)，區域與個人噪音監測](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.95)。"
@@ -680,7 +680,7 @@ window.APP_EXAM_PAPERS['aud-104-2-aud2'] = {
     "staggered spondaic word",
     "synthetic sentence identification",
     "competing sentences",
-    "compressed speech頁次：8－6"
+    "compressed speech"
    ],
    "a": 0,
    "exp": "✅ (A) 交錯強弱格雙音節詞測驗（SSW）使兩耳部分語詞在時間上重疊，要求受測者把兩耳聽到的內容都複誦出來，因此可評估雙耳整合。\n❌ (B) 合成句辨認在競爭訊息下辨識指定句子，作答時只需選出目標句。\n❌ (C) 競爭句測驗通常要求只複誦指定耳的句子，重點是雙耳分離。\n❌ (D) 壓縮語音減少時間線索，重點是辨認降質語音。\n📚 出處：雙耳異訊測驗的雙耳整合與雙耳分離。"
@@ -847,7 +847,7 @@ window.APP_EXAM_PAPERS['aud-104-2-aud2'] = {
     "10 dB",
     "20 dB",
     "30 dB",
-    "40 dB頁次：8－7"
+    "40 dB"
    ],
    "a": 1,
    "exp": "✅ (B) 谷型聽力圖的中頻聽閾比兩側頻段差至少約 20 dB。例如低、高頻都是 10 dB HL，中頻為 30 dB HL，差值即為 20 dB。\n❌ (A) 相差 10 dB 未達題採用的谷型判準。\n❌ (C) 相差 30 dB 可以形成谷型，但已超過最低差值。\n❌ (D) 相差 40 dB 表示更深的谷形，並非起始門檻。\n📚 出處：[《Handbook of Clinical Audiology》〈Puretone Evaluation〉聽力圖構型](https://pejvakava.com/pr/wp-content/uploads/2023/08/Handbook-of-Clinical-Audiology-Katz-Jack-2015.pdf#page=57)。"
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['aud-104-2-aud2'] = {
     "鎚骨（malleus）",
     "鐙骨（stapes）",
     "砧骨（incus）",
-    "鐙骨足板（stapes footplate）頁次：8－8"
+    "鐙骨足板（stapes footplate）"
    ],
    "a": 2,
    "exp": "✅ (C) 砧骨長突較細，慢性中耳炎常侵蝕此處；外傷也容易使砧鐙關節脫位，造成聽小骨鏈中斷。\n❌ (A) 鎚骨柄附著於鼓膜，並非此類聽小骨鏈中斷最典型的部位。\n❌ (B) 鐙骨可受傷，但砧骨長突及砧鐙關節更常是問題所在。\n❌ (D) 足板位於卵圓窗，單獨足板斷裂不是此題所指的常見型態。\n📚 出處：慢性中耳炎與顳骨外傷的聽小骨鏈病變。"

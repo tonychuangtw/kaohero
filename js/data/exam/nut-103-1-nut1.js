@@ -66,7 +66,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
     "小腸前段的強力收縮",
     "下食道括約肌的收縮",
     "腹腔肌肉的放鬆",
-    "胸腔肌肉的放鬆頁次：4－2"
+    "胸腔肌肉的放鬆"
    ],
    "a": 0,
    "exp": "✅ (A) 嘔吐時小腸前段（十二指腸、空腸近端）出現強力的逆向收縮，將腸內容物推回胃內，再配合腹肌與橫膈收縮將胃內容物經口排出。\n❌ (B) 嘔吐時下食道括約肌需放鬆，胃內容物才能通過，故非收縮。\n❌ (C) 腹腔肌肉（腹肌）需強力收縮以增加腹內壓，協助內容物排出，非放鬆。\n❌ (D) 胸腔肌肉（橫膈）需收縮下降，配合腹壓上升，非放鬆。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》胃腸道運動章節；嘔吐反射（vomiting reflex）機制。"
@@ -234,7 +234,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
     "酸和鹹",
     "苦和甜",
     "酸和苦",
-    "鹹和甜頁次：4－3"
+    "鹹和甜"
    ],
    "a": 1,
    "exp": "✅ (B) 苦與甜味由味覺接受器（T2R、T1R家族）經G蛋白（gustducin）活化訊息傳遞路徑而感知，屬G蛋白偶聯受體機制。\n❌ (A) 酸與鹹屬離子通道機制：酸由氫離子影響通道，鹹由鈉離子直接通過上皮鈉通道，不經G蛋白。\n❌ (C) 酸屬離子通道機制，苦則屬G蛋白，兩者機制不同，不能並列為G蛋白。\n❌ (D) 鹹為離子通道機制，甜為G蛋白，兩者機制不同。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》感覺生理章節；味覺訊息傳遞。"
@@ -388,7 +388,7 @@ window.APP_EXAM_PAPERS['nut-103-1-nut1'] = {
     "乙醯輔酶 A（acetyl-CoA）",
     "丙二醯－輔酶 A（malonyl-CoA）",
     "丙醯－輔酶 A（propionyl-CoA）",
-    "琥珀醯－輔酶 A（succinyl-CoA）頁次：4－4"
+    "琥珀醯－輔酶 A（succinyl-CoA）"
    ],
    "a": 1,
    "exp": "✅ (B) Malonyl-CoA 是脂肪酸合成的第一個中間產物，由 acetyl-CoA carboxylase 催化生成；同時它可抑制 carnitine palmitoyltransferase I（CPT-I），阻止脂肪酸進入粒線體進行 β-氧化，因此可調節脂肪酸氧化與合成之平衡。\n❌ (A) acetyl-CoA 為脂肪酸合成原料及乙醯輔酶 A 羧化酶的活化劑，但非直接調控氧化或合成切換的關鍵調節中間物。\n❌ (C) propionyl-CoA 為奇數碳脂肪酸或胺基酸代謝中間物，與脂肪酸氧化/合成調節無直接關係。\n❌ (D) succinyl-CoA 為檸檬酸循環中間物，不參與脂肪酸氧化或合成的調節。\n📚 出處：Lehninger《Principles of Biochemistry》Fatty Acid Synthesis 與 β-oxidation 調節章節。"

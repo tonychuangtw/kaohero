@@ -94,7 +94,7 @@ window.APP_EXAM_PAPERS['nut-104-1-nut1'] = {
     "近側腎小管",
     "亨利氏環下行支",
     "亨利氏環上行支",
-    "集尿管頁次：4－2"
+    "集尿管"
    ],
    "a": 0,
    "exp": "✅ (A) 不論 ADH 濃度高低，近側腎小管皆再吸收約 65～70% 的濾過水分，是各腎小管節段中水分再吸收比例最高者。\n❌ (B) 亨利氏環下行支再吸收水分但比例低於近側腎小管，且受髓質高張性影響。\n❌ (C) 亨利氏環上行支對水不通透，幾乎不再吸收水分。\n❌ (D) 集尿管雖受 ADH 調控可大幅增加水分再吸收，但大量分泌時其比例仍不及近側腎小管的固定再吸收量。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》腎小管水分再吸收章節；ADH 作用機轉。"
@@ -234,7 +234,7 @@ window.APP_EXAM_PAPERS['nut-104-1-nut1'] = {
     "腎上腺素",
     "血清胺",
     "多巴胺",
-    "乙醯膽鹼頁次：4－3"
+    "乙醯膽鹼"
    ],
    "a": 3,
    "exp": "✅ (D) 箭毒（curare）為菸鹼型乙醯膽鹼接受器拮抗劑，阻斷神經肌肉接合處的乙醯膽鹼作用，使骨骼肌無法收縮。\n❌ (A) 腎上腺素為交感神經傳導物質，非箭毒作用標的。\n❌ (B) 血清胺為中樞與腸道傳導物質，與箭毒作用無關。\n❌ (C) 多巴胺主要作用於中樞與腎臟，非神經肌肉接合處傳導物質。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》神經肌肉接合章節；乙醯膽鹼接受器與箭毒。"
@@ -388,7 +388,7 @@ window.APP_EXAM_PAPERS['nut-104-1-nut1'] = {
     "S-腺核苷甲硫胺酸（S-adenosylmethione）",
     "乙醇胺（ethanolamine）",
     "甲硫胺酸（methionine）",
-    "膽鹼（choline）頁次：4－4"
+    "膽鹼（choline）"
    ],
    "a": 0,
    "exp": "✅ (A) 磷脂醯膽鹼可由 phosphatidylethanolamine 經 PEMT 反應，以 S-adenosylmethionine（SAM）為甲基提供者進行三次甲基化生成；SAM 為體內主要甲基供應者。\n❌ (B) ethanolamine 為 phosphatidylethanolamine 之前驅物，需先磷酸化、活化，並非直接提供甲基。\n❌ (C) methionine 需先與 ATP 反應轉為 SAM 才能提供甲基，非直接供應者。\n❌ (D) choline 可經 Kennedy 途徑參與合成，但作為整分子併入，並非提供甲基。\n📚 出處：Lehninger《Principles of Biochemistry》磷脂合成章節。"

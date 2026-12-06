@@ -105,7 +105,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "承上題，支配此肌肉的運動神經為何？頁次：8－2",
+   "q": "承上題，支配此肌肉的運動神經為何？",
    "o": [
     "喉返神經（recurrent laryngeal nerve）",
     "喉上神經外支（superior laryngeal nerve ext. branch）",
@@ -196,7 +196,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
     "胸大肌（pectoralis major muscle）",
     "斜方肌（trapezius muscle）",
     "提肩胛肌（levator scapulae muscle）",
-    "大菱形肌（rhomboids major muscle）頁次：8－3"
+    "大菱形肌（rhomboids major muscle）"
    ],
    "a": 1,
    "exp": "✅ (B) 聳肩的主要動作是肩胛帶上提，兩側斜方肌上部纖維收縮可完成此動作。\n❌ (A) 胸大肌主要使上臂內收、內旋，作用位置在肩關節。\n❌ (C) 提肩胛肌也參與上提，並使肩胛骨下旋，是聳肩的協同肌。\n❌ (D) 大菱形肌主要將肩胛骨向脊柱拉近，產生後縮。\n📚 出處：肌動學「肩胛帶上提的主動肌與協同肌」"
@@ -331,7 +331,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是負責咀嚼功能的肌肉（muscle of mastication）？頁次：8－4",
+   "q": "下列何者是負責咀嚼功能的肌肉（muscle of mastication）？",
    "o": [
     "腭舌肌（palatoglossus muscle）",
     "上咽縮肌（superior pharyngeal constrictor）",
@@ -473,7 +473,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "q": "何處受損會造成輪替運動障礙（dysdiadochokinesia）？",
    "o": [
     "基底核（basal ganglion）",
-    "弓狀束（arcuate fasciculus）頁次：8－5",
+    "弓狀束（arcuate fasciculus）",
     "中央後回（postcentral gyrus）",
     "小腦（cerebellum）"
    ],
@@ -634,7 +634,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "平靜呼吸時，一般成人平均每分鐘的換氣量（minute volume）約為：頁次：8－6",
+   "q": "平靜呼吸時，一般成人平均每分鐘的換氣量（minute volume）約為：",
    "o": [
     "500 cc",
     "1000 cc",
@@ -793,7 +793,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
     "0 Hz",
     "250 Hz",
     "500 Hz",
-    "750 Hz頁次：8－7"
+    "750 Hz"
    ],
    "a": 1,
    "exp": "✅ (B) 第 n 個諧波的頻率為 n×基頻，因此第一諧波＝1×250＝250 Hz。\n❌ (A) 0 Hz 是直流成分，沒有週期振動。\n❌ (C) 500＝2×250 Hz，是第二諧波，也是第一泛音。\n❌ (D) 750＝3×250 Hz，是第三諧波。\n📚 出處：基礎聲學「基頻、諧波與泛音的編號」"
@@ -982,7 +982,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp1'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列那個母音的第一共振峰（F1）頻率最高？頁次：8－8",
+   "q": "下列那個母音的第一共振峰（F1）頻率最高？",
    "o": [
     "/i/",
     "/a/",

@@ -164,7 +164,7 @@ window.APP_EXAM_PAPERS['aud-108-2-aud2'] = {
     "行為觀察聽力檢查法（behavioral observation audiometry）1000、2000 及 4000 Hz 通過 30 分貝標準",
     "視覺增強聽力檢查法（visual reinforcement audiometry）1000、2000 及 4000 Hz 通過 30 分貝標準",
     "制約遊戲聽力檢查法（conditioned play audiometry）1000、2000 及 4000 Hz 通過 30 分貝標準",
-    "以電生理檢查法為主頁次：4－2"
+    "以電生理檢查法為主"
    ],
    "a": 1,
    "exp": "✅ (B) 依 1997 年準則，能建立轉頭制約的嬰幼兒可戴耳機做視覺增強聽檢。各耳在 1000、2000、4000 Hz 均對 30 dB HL 有反應才通過。\n❌ (A) 行為觀察法記錄自發反應，未建立聽聲轉頭的制約。\n❌ (C) 制約遊戲需要幼兒理解並完成指定動作，適用發展年齡較大。\n❌ (D) 該版準則對能配合轉頭的幼兒明列行為篩檢程序。\n📚 出處：[ASHA（1997）《聽力篩檢準則》，7 個月至 2 歲幼兒篩檢](https://www.iup.edu/assets/units/so_-_sz/communication_disorders_special_education_and_disability_services/programs/guidelines-for-audiologic-screening.pdf#page=34)"
@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['aud-108-2-aud2'] = {
     "PBmax = 90%，PBmin = 40%",
     "PBmax = 76%，PBmin = 68%",
     "PBmax = 90%，PBmin = 80%",
-    "PBmax = 40%，PBmin = 36%頁次：4－3"
+    "PBmax = 40%，PBmin = 36%"
    ],
    "a": 0,
    "exp": "✅ (A) 回跌指數＝（最高辨識率−其後較高音量的最低辨識率）÷最高辨識率。（90−40）÷90≈0.56，超過傳統顯著回跌參考值 0.45。\n❌ (B) （76−68）÷76≈0.11，降幅小。\n❌ (C) （90−80）÷90≈0.11，未達顯著回跌範圍。\n❌ (D) （40−36）÷40＝0.10，最高得分低與加大音量後明顯回跌是兩件事。\n📚 出處：語音辨識率－音量函數與回跌指數"
@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['aud-108-2-aud2'] = {
     "右耳 10 dB HL，左耳 10 dB HL",
     "右耳 40 dB HL，左耳 40 dB HL",
     "右耳 10 dB HL，左耳 40 dB HL",
-    "右耳 40 dB HL，左耳 10 dB HL頁次：4－4"
+    "右耳 40 dB HL，左耳 10 dB HL"
    ],
    "a": 2,
    "exp": "✅ (C) 以圖中 500、1000、2000 Hz 氣導估算，右耳平均（0＋10＋5）÷3＝5，左耳（45＋45＋50）÷3≈47 dB HL。SRT 通常接近各耳平均閾，選項中以右 10、左 40 最吻合。\n❌ (A) 左耳 10 dB HL 接近其骨導，與氣導平均相差過大。\n❌ (B) 右耳氣導正常，估為 40 dB HL 過高。\n❌ (D) 圖中較差的是左耳，此項將耳別對調。\n📚 出處：語音接收閾與三頻氣導純音平均閾的交叉檢核"

@@ -163,7 +163,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud2'] = {
     "word identification by picture identification（WIPI）",
     "phonetically-balanced kindergarten（PBK）",
     "northwestern university children’s perception of speech（NU-CHIPS）",
-    "hearing in noise test（HINT）頁次：8－2"
+    "hearing in noise test（HINT）"
    ],
    "a": 3,
    "exp": "✅ (D) HINT 要求受測者在背景噪音中複誦句子，藉調整語音音級，求出能正確辨識約半數句子的訊噪比。\n❌ (A) WIPI 以指圖方式測兒童的語詞辨識。\n❌ (B) PBK 使用適合兒童的單音節詞表。\n❌ (C) NU-CHIPS 以有限張圖片供兒童指認所聽見的詞。\n📚 出處：噪音下語句接收閾值與 HINT"
@@ -358,7 +358,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud2'] = {
     "每題共有 6 個選項",
     "為封閉式測驗",
     "所有的選項均為押韻字",
-    "適用於接收性詞彙能力約 4 歲以上的孩童頁次：8－3"
+    "適用於接收性詞彙能力約 4 歲以上的孩童"
    ],
    "a": 2,
    "exp": "✅ (C) WIPI 的六圖選項可含發音相近的干擾詞，但不要求六個圖名全部押韻。\n❌ (A) 每題呈現六張候選圖片，符合測驗設計。\n❌ (B) 可選答案已列在圖卡上，因此屬封閉式測驗。\n❌ (D) 受測者須認得圖中詞彙，通常適合接收性詞彙約達 4 歲的兒童。\n📚 出處：WIPI 兒童指圖語詞辨識測驗的選項設計"
@@ -497,7 +497,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud2'] = {
     "35 dB HL，35 dB HL",
     "35 dB HL，30 dB HL",
     "30 dB HL，25 dB HL",
-    "30 dB HL，20 dB HL頁次：8－4"
+    "30 dB HL，20 dB HL"
    ],
    "a": 3,
    "exp": "✅ (D) 依題指的 ASHA 指引，耳機下 VRA 用 30 dB HL，CPA 用 20 dB HL。能做遊戲反應的幼兒通常較能持續注意微弱聲音。\n❌ (A) 兩種方法都設為 35 dB HL，均高於建議音級。\n❌ (B) VRA 高了 5 dB，CPA 高了 10 dB。\n❌ (C) VRA 的設定正確，CPA 應為 20 dB HL。\n📚 出處：[ASHA（1997）聽力篩檢指引，嬰幼兒行為篩檢](https://www.iup.edu/assets/units/so_-_sz/communication_disorders_special_education_and_disability_services/programs/guidelines-for-audiologic-screening.pdf#page=34)"
@@ -609,7 +609,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud2'] = {
     "效應會依頻率不同而變化",
     "阻塞後的閾值會劣於不阻塞的閾值",
     "效應會有個別差異",
-    "有中耳病變的個案效應會消失頁次：8－5"
+    "有中耳病變的個案效應會消失"
    ],
    "a": 1
   },
@@ -690,7 +690,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud2'] = {
     "PTA 和 SRT 有顯著差異（例如 SRT 優於 PTA 12 dB 以上）",
     "斯坦格測驗陰性（negative Stenger test）",
     "Type V Bekesy tracings",
-    "SRT 為 50 dB，10 dB SL 的 WRS 為 92%頁次：8－6"
+    "SRT 為 50 dB，10 dB SL 的 WRS 為 92%"
    ],
    "a": 1,
    "exp": "✅ (B) 懷疑單側非器質性成分的線索是 Stenger 陽性。陰性結果本身不能支持誇大聽損的判斷。\n❌ (A) SRT 明顯優於純音平均閾值，提示兩項行為結果不一致。\n❌ (C) 第 V 型 Békésy 圖呈現連續音閾值優於脈衝音，是傳統不一致線索。\n❌ (D) 若僅比 SRT 高 10 dB 就辨對 92%，值得交叉檢查先前測得的閾值。\n📚 出處：非器質性聽損的 Stenger 測驗與行為測聽交叉驗證"
@@ -828,7 +828,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud2'] = {
     "5 分貝",
     "7 分貝",
     "9 分貝",
-    "10 分貝頁次：8－7"
+    "10 分貝"
    ],
    "a": 3,
    "exp": "✅ (D) 依題目的 5 dB 階距，兩種方法相差 10 dB 已差兩級，應重測並交叉驗證反應一致性。單一次差異不能確診非器質性聽損。\n❌ (A) 5 dB 只差一級，常見於一般重測變異。\n❌ (B) 7 dB 不是 5 dB 階距可直接測出的差值。\n❌ (C) 9 dB 同樣不是兩個常規測聽級距間的差值。\n📚 出處：純音測聽的閾值階距與行為反應一致性"
@@ -968,7 +968,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud2'] = {
     "勞工所接受的瞬間噪音不得大於 140 dBA",
     "耳塞的隔音效果比耳罩好",
     "噪音傷害可能造成聽覺系統產生複聽（diplacusis）的狀況",
-    "量測噪音時一般使用音壓計上的 B-weighting 加權網頁次：8－8"
+    "量測噪音時一般使用音壓計上的 B-weighting 加權網"
    ],
    "a": 0
   },

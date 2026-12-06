@@ -66,7 +66,7 @@ window.APP_EXAM_PAPERS['nut-105-2-nut1'] = {
     "含有膽色素（bilirubin），主要來自於破壞的白血球",
     "含有碳酸氫根，受到胃泌素刺激而分泌",
     "在迴腸藉由鈉連結運輸蛋白（Na+-coupled transporter）吸收回到肝臟",
-    "大部分都由糞便排泄出去頁次： 4－2"
+    "大部分都由糞便排泄出去"
    ],
    "a": 2,
    "exp": "✅ (C) 膽汁中的膽鹽在迴腸末端透過鈉連結運輸蛋白（ASBT）被主動吸收，經肝門靜脈回到肝臟進行腸肝循環。\n❌ (A) 膽色素（bilirubin）主要來自老化紅血球血紅素的分解，而非白血球。\n❌ (B) 膽汁含碳酸氫根，但其分泌主要受胰泌素刺激，而非胃泌素。\n❌ (D) 膽鹽絕大部分在迴腸被再吸收回收，僅少量隨糞便排出，並非大部分由糞便排泄。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》膽汁分泌與腸肝循環章節。"
@@ -206,7 +206,7 @@ window.APP_EXAM_PAPERS['nut-105-2-nut1'] = {
     "嗜酸性球（eosinophils）",
     "肥大細胞（mast cells）",
     "單核球（monocytes）",
-    "嗜中性球（neutrophils）頁次：4－3"
+    "嗜中性球（neutrophils）"
    ],
    "a": 1,
    "exp": "✅ (B) 組織胺主要貯存於結締組織的肥大細胞（mast cells）及血液中的嗜鹼性球，發炎或過敏時由肥大細胞釋放，引起血管擴張、通透性增加。\n❌ (A) 嗜酸性球主要參與對抗寄生蟲及調節過敏反應，非組織胺主要來源。\n❌ (C) 單核球分化為巨噬細胞，負責吞噬，非組織胺主要分泌者。\n❌ (D) 嗜中性球為急性發炎主要吞噬細胞，不分泌組織胺。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》發炎與免疫反應章節。"
@@ -374,7 +374,7 @@ window.APP_EXAM_PAPERS['nut-105-2-nut1'] = {
     "反應中所參與的酵素複合物含有生物素",
     "FADH2 是氧化過程中的電子攜帶者",
     "NADH 是反應過程所需的電子攜帶者",
-    "15 個碳的脂肪酸至少會產生一分子的丙醯輔酶 A（propionyl-CoA）頁次： 4－4"
+    "15 個碳的脂肪酸至少會產生一分子的丙醯輔酶 A（propionyl-CoA）"
    ],
    "a": 0,
    "exp": "✅ (A) 錯誤。長鏈脂肪酸的β-氧化（螺旋）酵素複合體並不含生物素（biotin），biotin 為羧化酶（如 pyruvate carboxylase、acetyl-CoA carboxylase）之輔酶，參與的是脂肪酸合成第一步。\n❌ (B) 正確。β-氧化第一步醯基輔酶 A 去氫酶以 FAD 為輔酶，產生 FADH2 作為電子攜帶者。\n❌ (C) 正確。β-羥基醯基輔酶 A 去氫酶以 NAD+ 為輔酶，產生 NADH 攜帶電子。\n❌ (D) 正確。奇數碳脂肪酸經β-氧化最後產生一分子 propionyl-CoA（丙醯輔酶 A）與若干乙醯輔酶 A。\n📚 出處：Lehninger《Principles of Biochemistry》脂肪酸氧化章節。"

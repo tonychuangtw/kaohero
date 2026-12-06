@@ -120,7 +120,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
     "弛緩型（flaccid）",
     "痙攣型（spastic）",
     "運動不足型（hypokinetic）",
-    "單側上運動神經元型（unilateral upper motor neuron）頁次：10－2"
+    "單側上運動神經元型（unilateral upper motor neuron）"
    ],
    "a": 3,
    "exp": "✅ (D) 前題右下半臉無力但皺額正常，提示左側上運動神經元病變，對應單側上運動神經元型吶吃。\n❌ (A) 弛緩型源於下運動神經元或運動單位受損，無法解釋前題典型的中樞性顏面無力。\n❌ (B) 痙攣型的典型病灶涉及雙側上運動神經元。\n❌ (C) 運動不足型涉及基底核控制迴路，常見音量小、動作幅度減少。\n📚 出處：運動性言語障礙的神經解剖分類。"
@@ -274,7 +274,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
     "①①②",
     "①①①",
     "①②①",
-    "①①①頁次：10－3"
+    "①①①"
    ],
    "a": 1
   },
@@ -409,7 +409,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
     "加強運動（strengthening exercise）：弛緩型吶吃（flaccid dysarthria）",
     "放鬆運動（relaxation exercise）：痙攣型吶吃（spastic dysarthria）",
     "感覺性小技巧（sensory tricks）：運動不足型吶吃（hypokinetic dysarthria）",
-    "清晰度訓練（intelligibility drills）：可適用於各類型之吶吃頁次：10－4"
+    "清晰度訓練（intelligibility drills）：可適用於各類型之吶吃"
    ],
    "a": 2,
    "exp": "✅ (C) 感覺性小技巧可使部分肌張力不全患者的不自主收縮暫時減輕，典型適用於運動過度型吶吃中的肌張力不全。\n❌ (A) 弛緩型患者若確有影響言語的肌力不足，可依病因、疲勞情形與目標考慮肌力訓練。\n❌ (B) 痙攣型患者可練習減少說話時額外用力，以改善緊繃發聲。\n❌ (D) 各類型吶吃都可依個別困難練習提高聽者辨識語句的能力。\n📚 出處：吶吃的症狀導向介入與肌張力不全的感覺性小技巧。"
@@ -493,7 +493,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
     "①",
     "②",
     "③",
-    "⑥頁次：10－5情況題：語言治療師請患者發「ㄚ」的聲音，下圖為其聲帶及軟腭的示意圖（軟腭上方之虛線代表軟腭上抬後之位置）。請依上文回答第 36 題至 38 題："
+    "⑥情況題：語言治療師請患者發「ㄚ」的聲音，下圖為其聲帶及軟腭的示意圖（軟腭上方之虛線代表軟腭上抬後之位置）。請依上文回答第 36 題至 38 題："
    ],
    "a": 1,
    "fig": "img/q/104100_109_0802_35.webp",
@@ -590,7 +590,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
     "Constraint-Induced Language Therapy（CILT）",
     "Promoting Aphasics’ Communicative Effectiveness（PACE）",
     "Response Elaboration Training（RET）",
-    "Schuell’s Stimulation Approach頁次：10－6"
+    "Schuell’s Stimulation Approach"
    ],
    "a": 0,
    "exp": "✅ (A) 依題目指定的 2015 年教材，限制誘發語言治療（CILT）是四者中研究較系統、成效資料較多者。其典型設計是密集練習，鼓勵以口語傳遞訊息。\n❌ (B) PACE 讓雙方自由選用口語、手勢或圖畫，以訊息是否傳達成功為重點。\n❌ (C) RET 由患者自發說出的內容出發，逐步擴展語句的資訊量。\n❌ (D) Schuell 刺激法強調適量、反覆的語言刺激，尤其是聽覺刺激。\n📚 出處：Brookshire 與 McNeil《Introduction to Neurogenic Communication Disorders》第 9 章〈Treatment of Aphasia and Related Disorders〉。"
@@ -703,7 +703,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
     "①②⑤",
     "②③④",
     "僅①⑤",
-    "僅③④頁次：10－7"
+    "僅③④"
    ],
    "a": 0,
    "exp": "✅ (A) 經皮質運動型失語症難以主動生成語句，但①聽理解、②複誦與⑤閱讀理解相對保留，其中複誦優於自發說話最具鑑別力。\n❌ (B) ②符合，但③自發表達是主要弱點，④自發書寫也可能受影響。\n❌ (C) 只選兩項理解能力，漏掉重要的②複誦。\n❌ (D) ③④都需要自行形成訊息，並非此型患者的典型強項。\n📚 出處：經皮質運動型失語症的自發表達、複誦與理解。"
@@ -787,7 +787,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
     "①③④⑥",
     "③④⑤⑥",
     "①②④⑦",
-    "②④⑤⑦頁次：10－8"
+    "②④⑤⑦"
    ],
    "void": true,
    "a": 0,
@@ -898,7 +898,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
     "左側額葉",
     "右側額葉",
     "左側頂葉",
-    "右側頂葉頁次：10－9"
+    "右側頂葉"
    ],
    "a": 3,
    "exp": "✅ (D) 典型例子是患者左側偏癱，卻否認左手不能動。這種病覺缺失常與右半球病變相關，四個選項中以右頂葉最典型。\n❌ (A) 左額葉病變較常影響語言表達或動作計畫。\n❌ (B) 右額葉也參與自我監控，但此題所問偏癱病覺缺失的經典定位在右頂葉。\n❌ (C) 優勢側左頂葉病變較常見失用、失寫或計算困難。\n📚 出處：右半球損傷、身體覺察與偏癱病覺缺失。"
@@ -1010,7 +1010,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp2'] = {
     "腫瘤造成顱內壓升高，導致周圍腦組織受到壓迫及變形",
     "腫瘤中斷腦部特定區域的血流供應或干擾腦脊髓液的循環",
     "腫瘤生長在腦膜、周邊神經髓鞘或腦下垂體",
-    "腫瘤在局部區域直接破壞腦部組織頁次：10－10"
+    "腫瘤在局部區域直接破壞腦部組織"
    ],
    "a": 1,
    "exp": "✅ (B) 依本題採用的病程描述，腫瘤若較早干擾局部腦供血或腦脊髓液循環，語言網絡便可能在明顯組織破壞前出現功能障礙。\n❌ (A) 腫塊增大造成廣泛壓迫與顱內壓升高，較符合隨病程發展的效應。\n❌ (C) 腦膜、神經鞘或腦下垂體是起源部位，單憑位置無法解釋早期失語。\n❌ (D) 直接破壞語言組織可致失語，但教材將早期例外特別歸因於血流或腦脊髓液循環受阻。\n📚 出處：Murdoch《Acquired Speech and Language Disorders》第 1 章〈Neuroanatomical and Neuropathological Framework of Speech and Language〉。[原書章節](https://catalogimages.wiley.com/images/db/pdf/9780470025673.excerpt.pdf#page=44)。"

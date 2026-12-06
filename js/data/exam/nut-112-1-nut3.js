@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut3'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "有關衛教病人的營養諮詢策略及方法，下列何者正確？頁次：4－2",
+   "q": "有關衛教病人的營養諮詢策略及方法，下列何者正確？",
    "o": [
     "CBT（cognitive behavioral therapy）是指計算行為理論，可以從此理論計算出病人吃了多少食物是否與行為有關",
     "SCT（social cognitive theory）是指社會地位理論，可以了解病人所吃的食物內容與社會地位有關",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut3'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "有關 Wilson's disease，下列敘述何者錯誤？頁次：4－3",
+   "q": "有關 Wilson's disease，下列敘述何者錯誤？",
    "o": [
     "病人血清 ceruloplasmin 濃度降低",
     "肝臟常有 Kayser-Fleischer rings",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut3'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是心臟衰竭（heart failure）病人惡病質（cardiac cachexia）常見的臨床症狀？頁次：4－4",
+   "q": "下列何者不是心臟衰竭（heart failure）病人惡病質（cardiac cachexia）常見的臨床症狀？",
    "o": [
     "口腔潰瘍",
     "腹痛",

@@ -178,7 +178,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
     "Hemolytic assay 一般用兔子抗體吸附於羊的紅血球來測",
     "C3, C4 濃度可以用 hemolytic assay 測得",
     "常用 CH50 來表示",
-    "血清檢體通常要保存於零下 80 度頁次：6－2"
+    "血清檢體通常要保存於零下 80 度"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：Hemolytic assay（CH50）測定的是補體總溶血活性（classical pathway 整體功能），而非個別 C3、C4 濃度；C3、C4 濃度須以 immunoturbidimetry 或 nephlometry 等免疫化學方法測定。\n❌ (A) CH50 assay 一般以兔子抗羊紅血球抗體（hemolysin）致敏羊紅血球作為活化補體的目標，敘述正確。\n❌ (C) 臨床上常以 CH50 表示 classical pathway 整體補體活性，敘述正確。\n❌ (D) 血清檢體補體易失活，通常需保存於 −80°C，敘述正確。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods 補體檢測章節。"
@@ -402,7 +402,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
     "幾分鐘以內",
     "2 至 5 天",
     "7 至 21 天",
-    "一個月內頁次：6－3"
+    "一個月內"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：超急性排斥（hyperacute rejection）由受贈者體內既存抗體（如抗 ABO、抗 HLA 抗體）與移植器官血管內皮結合，活化補體，於血管接通後數分鐘至數小時內發生，故選「幾分鐘以內」。\n❌ (B) 2～5 天為急性排斥（acute rejection）的時間範圍。\n❌ (C) 7～21 天亦屬急性排斥，非超急性。\n❌ (D) 一個月內為慢性排斥（chronic rejection）的起始或急性排斥後期，非超急性。\n📚 出處：移植免疫學——超急性、急性、慢性排斥之時間與機轉分類；Janeway's Immunobiology 移植章節。"
@@ -584,7 +584,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
     "MAC-酵素免疫法（MAC-ELISA）",
     "顆粒凝集法（particle agglutination）",
     "補體結合反應（complement fixation assay）",
-    "中和反應（neutralization assay）頁次：6－4"
+    "中和反應（neutralization assay）"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：德國麻疹（Rubella）近期感染的血清學診斷以檢測特異性 IgM 為主，MAC-ELISA（IgM antibody capture ELISA）可捕捉病人血清中的 IgM，避免 IgG 與類風濕因子的干擾，為孕婦急性／近期感染最常使用的方法。\n❌ (B) 顆粒凝集法主要用於檢測梅毒（TPPA）或某些病毒 IgG，並非德國麻疹近期感染的首選。\n❌ (C) 補體結合反應靈敏度低、操作繁瑣，無法區分 IgM 與 IgG，已漸被淘汰。\n❌ (D) 中和反應需培養病毒、耗時且成本高，多用於疫苗免疫力的確認，不用於急性期快速診斷。\n📚 出處：Murray Medical Microbiology 病毒學章節 Rubella 血清診斷；臨床病毒檢驗學「先天性德國麻疹症候群之實驗室診斷」。"
@@ -794,7 +794,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
     "E1",
     "E2",
     "E6",
-    "E7頁次：6－5"
+    "E7"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：高危險型 HPV（如 16、18 型）的 E6 蛋白可結合並促進 p53 降解，使細胞逃過凋亡與 DNA 修復監控，是導致子宮頸癌的重要機轉。\n❌ (A) E1 參與病毒 DNA 複製，不與 p53 結合。\n❌ (B) E2 調控病毒基因轉錄，且會抑制 E6/E7 表現。\n❌ (D) E7 主要與 retinoblastoma 蛋白（pRb）結合，而非 p53。\n📚 出處：Murray Medical Microbiology 病毒學章節 Papillomavirus 致癌機轉；Robbins Basic Pathology 子宮頸癌分子病理。"
@@ -976,7 +976,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt4'] = {
     "屬於反轉錄病毒科（Retroviridae）",
     "病毒含有反轉錄酵素",
     "第二型病毒與成人 T 細胞白血病（Adult T cell leukemia）之形成有關",
-    "以酵素免疫分析法檢測抗體可分辨出第一型及第二型頁次：6－6"
+    "以酵素免疫分析法檢測抗體可分辨出第一型及第二型"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：HTLV-1 與成人 T 細胞白血病（ATL）及熱帶痙攣性下身麻痺相關；HTLV-2 與毛細胞白血病等關聯較弱，並非 ATL 的主要病原，故敘述錯誤。\n❌ (A) HTLV 屬 Retroviridae（Deltaretrovirus 屬），含單股正極性 RNA 與反轉錄酶。\n❌ (B) HTLV 為反轉錄病毒，帶有 reverse transcriptase，可將 RNA 反轉錄為 DNA 並整合至宿主基因體。\n❌ (D) 以酵素免疫分析法（EIA）檢測抗體可初步篩檢，但無法區分 HTLV-1 與 HTLV-2，須以 Western blot 或核酸分析確認型別，故選項亦不盡正確。\n📚 出處：Murray Medical Microbiology Retroviridae 章節；CDC HTLV 檢驗指引。"

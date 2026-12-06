@@ -80,7 +80,7 @@ window.APP_EXAM_PAPERS['nut-111-2-nut1'] = {
     "體溫上升，體內動脈血氧分壓（PaO2）下降，刺激呼吸中樞",
     "肌肉及肌腱的本體受體（proprioceptor）直接刺激肺部進行換氣",
     "大腦皮質傳送訊號到腦幹刺激呼吸中樞",
-    "大腦皮質直接傳送訊號到肋間肌，藉由肋間肌刺激呼吸中樞頁次：4－2"
+    "大腦皮質直接傳送訊號到肋間肌，藉由肋間肌刺激呼吸中樞"
    ],
    "a": 2,
    "exp": "✅ (C) 運動開始時大腦皮質發出訊號至腦幹呼吸中樞，屬前饋（feedforward）機制，使換氣在血中氣體尚未明顯改變前就先上升。\n❌ (A) 運動時動脈血氧分壓通常維持正常，並非驅動換氣上升的主要因素，體溫上升也不是主因。\n❌ (B) 本體受體傳入衝動可刺激呼吸中樞，但不能「直接刺激肺部」進行換氣，說法錯誤。\n❌ (D) 大腦皮質確實可影響呼吸肌，但敘述稱肋間肌去刺激呼吸中樞，因果關係錯誤。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》呼吸調節與運動換氣章節。"
@@ -248,7 +248,7 @@ window.APP_EXAM_PAPERS['nut-111-2-nut1'] = {
     "使用特化感覺受器（specialized receptors）",
     "動作電位的頻率（the frequency of action potential）",
     "側面抑制（lateral inhibition）",
-    "快速適應作用（rapid adaptation）頁次：4－3"
+    "快速適應作用（rapid adaptation）"
    ],
    "a": 2,
    "exp": "✅ (C) 側面抑制指受刺激最強的感覺路徑會抑制鄰近較弱路徑的訊號，使刺激中心與周邊對比加大，可強化感覺刺激的空間定位與辨識。\n❌ (A) 特化感覺受器可提高特定刺激的敏感度，但不直接負責定位對比。\n❌ (B) 動作電位頻率代表刺激強度（編碼強度），與空間定位無關。\n❌ (D) 快速適應使受器對持續刺激反應減弱，反而降低持續定位能力。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》感覺訊息處理與側面抑制章節。"
@@ -416,7 +416,7 @@ window.APP_EXAM_PAPERS['nut-111-2-nut1'] = {
     "可以產生 ATP",
     "能產生 NADH 提供氧化還原之反應",
     "能產生 NADPH 供脂肪酸及固醇類物質的生合成所需",
-    "能生成 ribulose 供核苷酸及核酸生合成所需頁次：4－4"
+    "能生成 ribulose 供核苷酸及核酸生合成所需"
    ],
    "a": 2,
    "exp": "✅ (C) 五碳糖磷酸途徑（pentose phosphate shunt）產生 NADPH，主要供脂肪酸、固醇類等還原性生合成反應及維持 glutathione 之還原態使用。\n❌ (A) 此途徑不產生 ATP，其氧化階段產物為 NADPH 與 ribulose-5-phosphate。\n❌ (B) 產生的是 NADPH 而非 NADH；NADH 主要來自糖解與 TCA 循環。\n❌ (D) 此途徑生成的是 ribulose-5-phosphate，再異構化為 ribose-5-phosphate 供核苷酸與核酸生合成使用，並非直接生成 ribulose 供核酸合成。\n📚 出處：Lehninger《Principles of Biochemistry》五碳糖磷酸途徑章節；Harper's Biochemistry PPP 功能單元。"

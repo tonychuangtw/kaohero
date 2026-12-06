@@ -66,7 +66,7 @@ window.APP_EXAM_PAPERS['nut-110-2-nut1'] = {
     "通常進食後分泌",
     "由胰島 beta 細胞分泌",
     "促進肝臟與骨骼肌肝醣的水解",
-    "可增加血漿酮體頁次：4－2"
+    "可增加血漿酮體"
    ],
    "a": 3,
    "exp": "✅ (D) 昇糖素由胰島alpha細胞分泌，促進脂肪分解及肝臟生酮作用，使血中酮體增加。\n❌ (A) 昇糖素在禁食、低血糖時分泌增加，進食後（血糖升高）分泌反而下降。\n❌ (B) 昇糖素由胰島alpha細胞分泌，beta細胞分泌的是胰島素。\n❌ (C) 昇糖素促進肝臟肝醣水解，但骨骼肌缺乏昇糖素受器，故不作用於骨骼肌。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》胰島激素章節。"
@@ -234,7 +234,7 @@ window.APP_EXAM_PAPERS['nut-110-2-nut1'] = {
     "62.5 ml/min",
     "125 ml/min",
     "150 ml/min",
-    "3 ml/min頁次：4－3"
+    "3 ml/min"
    ],
    "a": 1,
    "exp": "✅ (B) 菊糖清除率＝（尿中濃度×尿流速）÷血漿濃度＝(25 mg/ml × 150 ml/hr) ÷ 0.5 mg/ml＝7500 ml/hr＝125 ml/min。\n❌ (A) 62.5 ml/min為計算或單位換算錯誤（如誤除以2）之結果。\n❌ (C) 150 ml/min為直接取尿流速數值，未經公式運算。\n❌ (D) 3 ml/min為計算方式錯誤之結果。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》腎臟清除率章節；清除率公式 C＝UV/P。"
@@ -416,7 +416,7 @@ window.APP_EXAM_PAPERS['nut-110-2-nut1'] = {
     "是單醣環上的一個羥基（hydroxyl group）被氫原子取代",
     "DNA 結構含有 2-deoxyribulose",
     "L-fucose 出現在糖蛋白中",
-    "2-deoxyglucose 實驗上常作為葡萄糖代謝的抑制劑頁次：4－4"
+    "2-deoxyglucose 實驗上常作為葡萄糖代謝的抑制劑"
    ],
    "a": 1,
    "exp": "✅ (B) DNA 所含為 2-deoxyribose（去氧核糖），非 2-deoxyribulose（去氧核酮糖），故敘述錯誤。\n❌ (A) 去氧糖是單醣環上羥基被氫原子取代，定義正確。\n❌ (C) L-fucose 為常見去氧糖，確實出現於糖蛋白與醣脂中。\n❌ (D) 2-deoxyglucose 為葡萄糖結構類似物，常作葡萄糖代謝抑制劑。\n📚 出處：Lehninger《Principles of Biochemistry》醣類結構章節。"

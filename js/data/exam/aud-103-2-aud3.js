@@ -108,7 +108,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
     "4 > 1 > 2 > 3",
     "4 > 3 > 1 > 2",
     "3 > 2 > 1 > 4",
-    "3 > 4 > 2 > 1頁次：12－2"
+    "3 > 4 > 2 > 1"
    ],
    "a": 0,
    "fig": "img/q/103100_113_0903_7.webp"
@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
     "不會受到性別的影響",
     "女性的潛時（latency）較短但波幅（amplitude）較小",
     "女性的潛時較長且波幅較小",
-    "女性的潛時較短且波幅較大頁次：12－3"
+    "女性的潛時較短且波幅較大"
    ],
    "a": 3,
    "exp": "✅ (D) 在刺激條件相同時，正常成年女性的 ABR 平均潛時較短，V 波振幅通常較大。這是群體平均差異。\n❌ (A) 建立成人 ABR 常模時，性別是可能影響結果的因素。\n❌ (B) 潛時方向正確，但振幅的典型方向寫反。\n❌ (C) 潛時較長、振幅較小，兩者都與女性常見的平均表現相反。\n📚 出處：聽性腦幹反應「成人性別差異與潛時常模」"
@@ -416,7 +416,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
     "ABR 在 30 dB nHL 有反應，表示兩耳 ABR 閾值都約 30 dB nHL",
     "ABR 在 30 dB nHL 有反應，表示至少有一耳 ABR 閾值約 30 dB nHL",
     "因兩耳同時刺激，有加成作用，兩耳 ABR 閾值約 60 dB nHL",
-    "因兩耳會互相干擾，所以無法預估其 ABR 閾值頁次：12－4"
+    "因兩耳會互相干擾，所以無法預估其 ABR 閾值"
    ],
    "a": 1,
    "fig": "img/q/103100_113_0903_29.webp",
@@ -502,7 +502,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
     "右耳迷路炎（labyrinthitis）",
     "右耳前庭神經炎（vestibular neuritis）",
     "左耳迷路炎",
-    "左耳前庭神經炎頁次：12－5"
+    "左耳前庭神經炎"
    ],
    "a": 1,
    "exp": "✅ (B) 首次急性眩暈後逐漸改善，聽力大致保留，且題示右側溫差反應較弱，最符合右側前庭神經炎。\n❌ (A) 右側迷路炎也會引起眩暈，但耳蝸常同時受累，伴有新發感音性聽損。\n❌ (C) 左側迷路炎既不符合反應較弱的耳別，也缺少相應聽損。\n❌ (D) 前庭神經炎符合聽力保留的表現，但本例功能較弱的是右側。\n📚 出處：周邊前庭疾病「前庭神經炎與迷路炎的鑑別」"
@@ -613,7 +613,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
     "巴比妥鹽（barbiturate）",
     "酒精（alcohol）",
     "抗精神病藥物（chlorpromazine）",
-    "耳道局部麻醉（ear canal topical lidocaine application）頁次：12－6"
+    "耳道局部麻醉（ear canal topical lidocaine application）"
    ],
    "a": 3,
    "exp": "✅ (D) 利多卡因局部用於完整外耳道，主要降低皮膚感覺。聲音誘發的鐙骨肌反射經聽神經、腦幹與顏面神經傳遞，通常不受這種表面麻醉影響。\n❌ (A) 巴比妥類可抑制中樞神經活動，使聲反射較難誘發。\n❌ (B) 酒精可影響腦幹反射，使反射閾值升高。\n❌ (C) 氯丙嗪具有中樞作用，也可能提高聲反射閾值。\n📚 出處：聲反射測量「藥物與麻醉對反射弧的影響」"
@@ -711,7 +711,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
     "1222 Hz",
     "1612 Hz",
     "1807 Hz",
-    "2197 Hz頁次：12－7"
+    "2197 Hz"
    ],
    "a": 1,
    "exp": "✅ (B) 臨床最常測量的三階失真產物是 2f₁−f₂。代入後為 2 × 1807 − 2002 = 1612 Hz。\n❌ (A) 1222 Hz 不符合本題所測的主要失真頻率 2f₁−f₂。\n❌ (C) 1807 Hz 是刺激音 f₁ 本身。\n❌ (D) 2197 Hz = 2f₂−f₁，是另一側的失真產物，並非本題的主要測量頻率。\n📚 出處：變頻耳聲傳射「三階失真產物 2f₁−f₂」"
@@ -782,7 +782,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
     "不同相位（phase）對低頻刺激音（low frequency tone burst）的 ABR 波峰潛時（peak latency）影響較大",
     "一般耳神經學檢查（otoneurologic application）的 ABR 不建議使用交叉相位（alternating phase）的聲音刺激",
     "低頻刺激音 ABR 的反應潛時（latency） 比高頻的長，原因是低頻音有較長的行波延遲 （traveling wavedelay）",
-    "以插入式耳機（insert earphone）來操作 ABR 檢查，作 0.9 ms 的潛時校正是因為耳機常有機械延遲反應頁次：12－8"
+    "以插入式耳機（insert earphone）來操作 ABR 檢查，作 0.9 ms 的潛時校正是因為耳機常有機械延遲反應"
    ],
    "a": 3,
    "exp": "✅ (D) 插入式耳機約 0.9 ms 的校正主要補償聲音通過導音管的傳遞時間。實際校正量取決於設備與管長，將原因歸為耳機機械反應延遲有誤。\n❌ (A) 低頻短音的週期較長，改變刺激極性可能造成較明顯的峰值時間差。\n❌ (B) 神經學 ABR 需辨識早期波，交替極性平均可能掩蓋兩種極性的波形差異。\n❌ (C) 低頻主要刺激較靠近耳蝸頂端的位置，行波時間較長，反應也較晚。\n📚 出處：聽性腦幹反應「刺激極性、耳蝸行波與導音管延遲」"
@@ -851,7 +851,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
     "偵測小聽神經瘤（<1 cm），敏感度（sensitivity）比標準 click ABR 高，但特異性（specificity）欠佳（<70%）",
     "對於有重度聽損（劣於 60 dB nHL）的病患不適合這種檢查",
     "利用兩側反應潛時差異（latency difference）是否超過 10%來判斷是否有病變",
-    "反應波形需先用短聲（click）以及低通噪音遮蔽（low-pass noises）來得到各頻帶的反應（derived-bandABR）再加以組合而得頁次：12－9"
+    "反應波形需先用短聲（click）以及低通噪音遮蔽（low-pass noises）來得到各頻帶的反應（derived-bandABR）再加以組合而得"
    ],
    "a": 1,
    "exp": "✅ (B) 堆疊 ABR 須先辨識各頻帶的 V 波，再對齊相加。重度聽損時，多個頻帶可能缺乏可辨反應，堆疊振幅便難用於判斷耳蝸後病變。\n❌ (A) 小型腫瘤研究曾得敏感度 95%、特異性 88%，並不支持特異性必低於 70%。\n❌ (C) 核心指標是堆疊後的 V 波振幅及耳間振幅差。\n❌ (D) 傳統方法用高通噪音遮蔽，再由相鄰遮蔽條件相減取得各頻帶反應。\n📚 出處：堆疊 ABR 與小型聽神經瘤篩檢。[Don 等人的研究](https://karger.com/aud/article-abstract/10/5/274/43874/The-Stacked-ABR-A-Sensitive-and-Specific-Screening)"
@@ -923,7 +923,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
     "Type As",
     "Type D",
     "Type B",
-    "Type C頁次：12－10"
+    "Type C"
    ],
    "a": 2,
    "fig": "img/q/103100_113_0903_65.webp",
@@ -982,7 +982,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
     "兩側聽神經瘤（acoustic neuroma）",
     "腦幹中風（brainstem infarction）",
     "兩側老年性聽障（presbycusis）",
-    "兩側面神經麻痺（facial paralysis）頁次：12－11"
+    "兩側面神經麻痺（facial paralysis）"
    ],
    "a": 1,
    "fig": "img/q/103100_113_0903_69.webp",
@@ -1026,7 +1026,7 @@ window.APP_EXAM_PAPERS['aud-103-2-aud3'] = {
     "N1",
     "P1",
     "N2",
-    "P2頁次：12－12"
+    "P2"
    ],
    "a": 1,
    "fig": "img/q/103100_113_0903_72.webp",

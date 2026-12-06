@@ -80,7 +80,7 @@ window.APP_EXAM_PAPERS['nut-105-1-nut5'] = {
     "300",
     "350",
     "400",
-    "450頁次： 4－2"
+    "450"
    ],
    "a": 2,
    "exp": "✅ (C) 依「校園飲品及點心販售範圍」規定，國民小學販售之每份飲品或點心鈉含量應在400毫克以下，故選400。\n❌ (A) 300毫克非本規範所定上限。\n❌ (B) 350毫克非本規範所定上限。\n❌ (D) 450毫克已超過規定上限400毫克。\n📚 出處：教育部與衛生福利部公告「校園飲品及點心販售範圍」"
@@ -220,7 +220,7 @@ window.APP_EXAM_PAPERS['nut-105-1-nut5'] = {
     "ferritin",
     "retinol-binding protein",
     "thyroxin-binding prealbumin",
-    "erythrocyte glutathione reductase activity coefficient頁次：4－3"
+    "erythrocyte glutathione reductase activity coefficient"
    ],
    "a": 0,
    "exp": "✅ (A) ferritin（鐵蛋白）為體內鐵儲存量指標，可用於評估鐵的營養狀況，屬礦物質檢測。\n❌ (B) retinol-binding protein為運輸維生素A的蛋白質，反映維生素A而非礦物質狀況。\n❌ (C) thyroxin-binding prealbumin（甲狀腺素結合前白蛋白）為蛋白質營養狀況指標，非礦物質。\n❌ (D) erythrocyte glutathione reductase activity coefficient反映核黃素（維生素B2）狀況，非礦物質。\n📚 出處：公共衛生營養學「營養狀況生化評估」－礦物質與維生素指標章節"
@@ -402,7 +402,7 @@ window.APP_EXAM_PAPERS['nut-105-1-nut5'] = {
     "同理",
     "引導",
     "自我揭露",
-    "情感反應頁次： 4－4"
+    "情感反應"
    ],
    "a": 2,
    "exp": "✅ (C) 營養師分享自己過去血糖及膽固醇偏高的親身經驗與感受，是將自身訊息主動告知對方，屬於自我揭露（self-disclosure）。\n❌ (A) 同理是指正確理解並回應對方的情緒與處境，重點在對方而非自身經驗。\n❌ (B) 引導是指以提問或提示帶動對方思考與表達。\n❌ (D) 情感反應是指說出對方的情緒感受，使其感到被了解。\n📚 出處：營養諮商技巧：自我揭露（self-disclosure）之定義與應用"

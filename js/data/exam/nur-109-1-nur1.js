@@ -276,7 +276,7 @@ window.APP_EXAM_PAPERS['nur-109-1-nur1'] = {
     "DNA 轉錄（transcription）",
     "轉錄後修飾（post-transcritional modification）",
     "DNA 轉譯（translation）",
-    "轉譯後修飾（post-translational modification）頁次：4－2"
+    "轉譯後修飾（post-translational modification）"
    ],
    "a": 3,
    "exp": "✅ (D) 醣基化在內質網與高爾基體內把醣鏈接到已合成的多胜肽鏈上，屬轉譯後修飾。\n❌ (A) 轉錄是由 DNA 合成 mRNA。\n❌ (B) 轉錄後修飾指加帽、加尾與剪接，處理的是 RNA。\n❌ (C) 轉譯是核糖體依 mRNA 序列合成胜肽鏈。\n📚 出處：生物化學（蛋白質的修飾）"
@@ -612,7 +612,7 @@ window.APP_EXAM_PAPERS['nur-109-1-nur1'] = {
     "此種腫瘤由不成熟的 B or T 淋巴性細胞構成",
     "以 T 細胞型（T-ALL）為多",
     "大多會表現 Terminal deoxynucleotidyl transferase（TdT）",
-    "大部分的 ALL 會有染色體異常頁次：4－3"
+    "大部分的 ALL 會有染色體異常"
    ],
    "a": 1,
    "exp": "✅ (B) 急性淋巴母細胞性白血病約 85% 為前驅 B 細胞型（pre-B ALL），T 細胞型只占少數，故本項錯誤。\n❌ (A) 腫瘤細胞確實由不成熟的 B 或 T 淋巴母細胞構成。\n❌ (C) TdT 陽性是淋巴母細胞的重要標記。\n❌ (D) 多數 ALL 帶有染色體數目或轉位異常。\n📚 出處：病理學（急性淋巴母細胞性白血病）"
@@ -892,7 +892,7 @@ window.APP_EXAM_PAPERS['nur-109-1-nur1'] = {
     "骨質疏鬆",
     "食慾減退",
     "傷口癒合困難",
-    "血糖上升頁次：4－4"
+    "血糖上升"
    ],
    "a": 1,
    "exp": "✅ (B) 長期使用類固醇會「增加」食慾並造成體重上升與月亮臉，食慾減退的說法錯誤。\n❌ (A) 抑制成骨細胞並增加鈣排出，導致骨質疏鬆。\n❌ (C) 抑制膠原蛋白合成而使傷口不易癒合。\n❌ (D) 促進糖質新生並拮抗胰島素，使血糖上升。\n📚 出處：藥理學（腎上腺皮質類固醇）"

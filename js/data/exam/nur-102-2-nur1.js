@@ -248,7 +248,7 @@ window.APP_EXAM_PAPERS['nur-102-2-nur1'] = {
     "G1→S→G2→M",
     "G1→M→G2→S",
     "S→M→G1→G2",
-    "M→S→G1→G2頁次：4－2"
+    "M→S→G1→G2"
    ],
    "a": 0,
    "exp": "✅ (A) 細胞週期依序為G1期、S期（DNA複製）、G2期與M期（有絲分裂）。\n❌ (B) 有絲分裂不會排在S期之前。\n❌ (C) S期之後應接G2再進入M期。\n❌ (D) 順序顛倒，M期之後是G1期。\n📚 出處：細胞學．細胞分裂／細胞週期"
@@ -528,7 +528,7 @@ window.APP_EXAM_PAPERS['nur-102-2-nur1'] = {
     "慢性骨髓性白血病",
     "急性闌尾炎",
     "燒燙傷後大量組織壞死",
-    "慢性萎縮性胃炎頁次：4－3"
+    "慢性萎縮性胃炎"
    ],
    "a": 3,
    "exp": "✅ (D) 慢性萎縮性胃炎屬慢性低度發炎，不會造成明顯的白血球增多。\n❌ (A) 慢性骨髓性白血病白血球數常極度升高。\n❌ (B) 急性闌尾炎為急性化膿性發炎，白血球明顯上升。\n❌ (C) 大量組織壞死會引發顯著的白血球反應。\n📚 出處：病理學．發炎／白血球的變化"
@@ -836,7 +836,7 @@ window.APP_EXAM_PAPERS['nur-102-2-nur1'] = {
     "dopamine antagonist",
     "cholinoceptor antagonist",
     "histamine antagonist",
-    "serotonin antagonist頁次：4－4"
+    "serotonin antagonist"
    ],
    "a": 3,
    "exp": "✅ (D) Ondansetron 阻斷化學受器觸發區與腸道的血清素5-HT3受體而止吐。\n❌ (A) 多巴胺拮抗止吐藥如 metoclopramide。\n❌ (B) 抗膽鹼止吐藥如 scopolamine，用於暈動症。\n❌ (C) 抗組織胺止吐藥如 dimenhydrinate。\n📚 出處：藥理學．消化系統用藥／止吐劑"

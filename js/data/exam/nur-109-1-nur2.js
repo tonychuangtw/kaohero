@@ -181,7 +181,7 @@ window.APP_EXAM_PAPERS['nur-109-1-nur2'] = {
     "按撫法（stroking）",
     "揉捏法（kneading）",
     "重擦法（friction）",
-    "敲擊法（tapotement）頁次：6－2"
+    "敲擊法（tapotement）"
    ],
    "a": 0,
    "exp": "✅ (A) 按撫法輕柔且範圍大，適合作為背部護理的開始與結束動作，幫助放鬆並收尾。\n❌ (B) 揉捏法屬中段的深層按摩手法。\n❌ (C) 重擦法用於局部肌肉緊繃處。\n❌ (D) 敲擊法刺激較強，老年人更應謹慎使用。\n📚 出處：基本護理學（背部護理）"
@@ -391,7 +391,7 @@ window.APP_EXAM_PAPERS['nur-109-1-nur2'] = {
     "3% Saline",
     "Normal Saline",
     "Mannitol",
-    "Ringer’s solution頁次：6－3"
+    "Ringer’s solution"
    ],
    "a": 3,
    "exp": "✅ (D) 林格氏液屬等張的多種電解質溶液，最適合補充鼻胃管引流所流失的水分與電解質。\n❌ (A) 3% 食鹽水為高張液，僅用於嚴重低血鈉。\n❌ (B) 生理食鹽水只含鈉與氯，無法補充流失的鉀與其他電解質。\n❌ (C) Mannitol 是滲透性利尿劑，會加重脫水。\n📚 出處：基本護理學（靜脈輸液的選擇）"
@@ -559,7 +559,7 @@ window.APP_EXAM_PAPERS['nur-109-1-nur2'] = {
     "喟嘆氏呼吸（sighing respiration）",
     "陳施氏呼吸（Cheyne-stokes respiration）",
     "畢歐氏呼吸（Biot’s respiration）",
-    "庫斯毛耳呼吸（Kussmaul’s respiration）頁次：6－4"
+    "庫斯毛耳呼吸（Kussmaul’s respiration）"
    ],
    "a": 1,
    "exp": "✅ (B) 呼吸由淺漸深再轉淺，繼而出現呼吸暫停並週期性反覆，即陳施氏呼吸，常見於臨終與嚴重心衰竭。\n❌ (A) 喟嘆氏呼吸是規律呼吸中夾雜深長的嘆息。\n❌ (C) 畢歐氏呼吸為深度一致的呼吸中突然出現暫停，無漸強漸弱。\n❌ (D) 庫斯毛耳呼吸是又深又快的規律呼吸，見於代謝性酸中毒。\n📚 出處：基本護理學（異常呼吸型態）"
@@ -741,7 +741,7 @@ window.APP_EXAM_PAPERS['nur-109-1-nur2'] = {
     "如有需要給予 Pethidine（Demerol）50 mg 肌肉注射一次，可重複給",
     "如有需要給予 Pethidine（Demerol）50 mg 肌肉注射一次，不可重複給",
     "立即給予 Pethidine（Demerol）50 mg 肌肉注射一次，可重複給",
-    "立即給予 Pethidine（Demerol）50 mg 肌肉注射一次，不可重複給頁次：6－5"
+    "立即給予 Pethidine（Demerol）50 mg 肌肉注射一次，不可重複給"
    ],
    "a": 3,
    "exp": "✅ (D) st. 表示「立即給予一次」，屬單次醫囑，執行後即失效，不可重複。\n❌ (A) 「如有需要」是 p.r.n. 的意思。\n❌ (B) 同樣誤解為需要時給予。\n❌ (C) st. 醫囑執行一次後即失效，不可重複給藥。\n📚 出處：基本護理學（醫囑的種類）"
@@ -937,7 +937,7 @@ window.APP_EXAM_PAPERS['nur-109-1-nur2'] = {
     "個別性護理",
     "分工清楚",
     "節省人力",
-    "省錢頁次：6－6"
+    "省錢"
    ],
    "a": 0,
    "exp": "✅ (A) 功能性護理依技術分工，每人只做固定項目，病人被切割成多項工作，最缺乏的正是個別性護理。\n❌ (B) 工作項目明確劃分，分工清楚。\n❌ (C) 可由不同層級人力分擔，節省人力。\n❌ (D) 人力運用效率高，成本相對低廉。\n📚 出處：護理行政（護理照護模式）"

@@ -178,7 +178,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt6'] = {
     "Methylene blue",
     "Crystal violet",
     "Carbolfuchsin",
-    "Safranin頁次：6－2"
+    "Safranin"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：Kinyoun 法為冷染抗酸性染色法，第一道染色劑為 carbolfuchsin（高濃度），不需加熱即可使抗酸性細菌染色。\n❌ (A) Methylene blue 為 Kinyoun 法之複染劑，非第一道染色劑。\n❌ (B) Crystal violet 為革蘭氏染色之初級染劑，非抗酸性染色用。\n❌ (D) Safranin 為革蘭氏染色之複染劑，非 Kinyoun 法之染色劑。\n📚 出處：臨床微生物學「Kinyoun 冷染法抗酸性染色步驟：carbolfuchsin、酸性酒精脫色、methylene blue 複染」。"
@@ -346,7 +346,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt6'] = {
     "Legionella pneumophila",
     "Mycoplasma pneumoniae",
     "Coxiella burnetti",
-    "Chlamydophila pneumoniae頁次：6－3"
+    "Chlamydophila pneumoniae"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：Pontiac fever 為 Legionella pneumophila 引起的急性自限性類流感疾病，潛伏期短、無肺炎表現，與退伍軍人病同一病原但不同症候。\n❌ (B) Mycoplasma pneumoniae 引起非典型肺炎（原發性非典型肺炎），非 Pontiac fever。\n❌ (C) Coxiella burnetii 引起 Q 熱，非 Pontiac fever。\n❌ (D) Chlamydophila pneumoniae 引起非典型肺炎及支氣管炎，非 Pontiac fever。\n📚 出處：臨床微生物學「Legionella 感染症」；Murray et al., Manual of Clinical Microbiology, Legionella 章節。"
@@ -514,7 +514,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt6'] = {
     "Escherichia coli",
     "Morganella morganii",
     "Providencia stuartii",
-    "Proteus vulgaris頁次：6－4"
+    "Proteus vulgaris"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：Escherichia coli 的 phenylalanine deaminase 試驗為陰性，不產生 PPA，故為正確答案。\n❌ (B) Morganella morganii 為 phenylalanine deaminase 陽性（Proteeae 族特徵）。\n❌ (C) Providencia stuartii 亦為 phenylalanine deaminase 陽性。\n❌ (D) Proteus vulgaris 同樣為 phenylalanine deaminase 陽性。\n📚 出處：臨床微生物學「Phenylalanine deaminase 試驗於腸內菌鑑別」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Enterobacteriaceae 章節。"
@@ -696,7 +696,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt6'] = {
     "產生 Penicillin-binding protein 2a（PBP 2a）",
     "產生 Penicillinase",
     "改變 PBP3",
-    "改變 D-alanyl-D-alanyl terminus頁次：6－5"
+    "改變 D-alanyl-D-alanyl terminus"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：MRSA 主要機制為帶有 mecA 基因，產生 Penicillin-binding protein 2a（PBP 2a），對 β-lactam 類抗生素親和力低，導致 methicillin 抗藥。\n❌ (B) 產生 penicillinase 只造成 penicillin 抗藥，可被 β-lactamase inhibitor 克服，非 methicillin 抗藥主因。\n❌ (C) 改變 PBP3 並非金黃色葡萄球菌 methicillin 抗藥之機制。\n❌ (D) 改變 D-alanyl-D-alanyl terminus 是 vancomycin 抗藥（如 VRE）之機制，非 methicillin 抗藥。\n📚 出處：臨床微生物學「MRSA 抗藥機制」；Mahon & Lehman, Textbook of Diagnostic Microbiology, Staphylococcus 章節。"
@@ -920,7 +920,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt6'] = {
     "C. parapsilosis",
     "C. tropicalis",
     "C. dubliniensis",
-    "C. krusei頁次：6－6"
+    "C. krusei"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：C. dubliniensis 與 C. albicans 同樣在血清中 37℃ 培養可形成 germ tube（芽管），為其重要鑑別特徵，兩者需再以其他試驗區分。\n❌ (A) 說明：C. parapsilosis 不形成 germ tube。\n❌ (B) 說明：C. tropicalis 不形成 germ tube，但可形成豐富偽菌絲。\n❌ (D) 說明：C. krusei 不形成 germ tube，且對 fluconazole 具天然抗藥性。\n📚 出處：臨床微生物學「Candida 菌種鑑定」章節，Germ tube test；C. albicans／C. dubliniensis 之鑑別。"

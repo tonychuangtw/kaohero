@@ -108,7 +108,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp1'] = {
     "此方法可以將聲門氣流（glottal airflow）轉換為口腔氣流",
     "此方法需要使用氣流感應器（airflow transducer）",
     "此方法需要估計發聲氣流閾值（phonation threshold flow）",
-    "此方法需要估計聲道共振峰（formants）頁次：4－2"
+    "此方法需要估計聲道共振峰（formants）"
    ],
    "a": 3
   },
@@ -275,7 +275,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp1'] = {
     "顎舌肌（palatoglossus muscle）",
     "莖突舌肌（styloglossus muscle）",
     "莖突舌骨肌（stylohyoid muscle）",
-    "舌骨舌肌（hyoglossus muscle）頁次：4－3"
+    "舌骨舌肌（hyoglossus muscle）"
    ],
    "a": 1
   },
@@ -484,7 +484,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp1'] = {
     "若 F1 和 F2 頻率的間距大，可推測為/u/",
     "若 F1 和 F2 頻率的間距小，可推測為/i/",
     "若 F1、F2 和 F3 頻率的間距呈平均分配，可推測為/e/",
-    "若 F1、F2 和 F3 頻率的間距呈平均分配，可推測為央母音（schwa）頁次：4－4"
+    "若 F1、F2 和 F3 頻率的間距呈平均分配，可推測為央母音（schwa）"
    ],
    "a": 3,
    "exp": "✅ (D) 放鬆發央母音 /ə/ 時，聲道可近似等截面的一端閉管，共振頻率約成1：3：5，因此相鄰共振峰的頻率差接近相等。\n❌ (A) /u/ 是高後圓唇母音，F1、F2皆低，兩峰通常較靠近。\n❌ (B) /i/ 是高前母音，F1低而F2高，兩峰間距大。\n❌ (C) /e/ 是前母音，F2偏高，前三個共振峰等距並非其典型特徵。\n📚 出處：母音聲學：均勻管模型與央母音的共振峰"

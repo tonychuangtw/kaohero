@@ -206,7 +206,7 @@ window.APP_EXAM_PAPERS['nur-112-2-nur1'] = {
     "增加胰島素受體數目",
     "減少胰島素受體數目",
     "增加胰島素受體之親和力",
-    "減少胰島素受體之親和力頁次：4－2"
+    "減少胰島素受體之親和力"
    ],
    "a": 1,
    "exp": "✅ (B) 生長激素具抗胰島素作用，會使胰島素受體數目與敏感度下降，血糖上升。\n❌ (A) 受體數目是減少而非增加。\n❌ (C) 親和力並非其主要影響方式。\n❌ (D) 主要影響在受體數目（向下調節）。\n📚 出處：生理學（生長激素的代謝作用）"
@@ -388,7 +388,7 @@ window.APP_EXAM_PAPERS['nur-112-2-nur1'] = {
     "此惡性腫瘤來自間質細胞（mesenchymal cells）",
     "分化差（poorly-differentiated）是指腫瘤細胞和正常結腸細胞十分相似",
     "N1 指的是病人的腫瘤已侵犯神經（nerves）",
-    "此腫瘤沒有遠端轉移（distant metastasis）頁次：4－3"
+    "此腫瘤沒有遠端轉移（distant metastasis）"
    ],
    "a": 3,
    "exp": "✅ (D) M0 代表沒有遠端轉移（肝臟病灶經切除後證實並非轉移）。\n❌ (A) 腺癌來自上皮細胞，不是間質細胞。\n❌ (B) 分化差代表與正常細胞「差異大」。\n❌ (C) N1 指區域「淋巴結」轉移，不是神經侵犯。\n📚 出處：病理學（TNM 分期的判讀）"
@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['nur-112-2-nur1'] = {
     "amoxicillin",
     "oxacillin",
     "ampicillin",
-    "piperacillin頁次：4－4"
+    "piperacillin"
    ],
    "a": 3,
    "exp": "✅ (D) piperacillin 屬廣效性（脲基）青黴素，對綠膿桿菌有效。\n❌ (A) amoxicillin 對綠膿桿菌無效。\n❌ (B) oxacillin 用於抗青黴素酶的葡萄球菌。\n❌ (C) ampicillin 對綠膿桿菌無效。\n📚 出處：藥理學（青黴素類的抗菌譜）"

@@ -96,7 +96,7 @@ window.APP_EXAM_PAPERS['nut-106-2-nut1'] = {
     "磷酸氫根（HPO42-）",
     "碳酸氫根（HCO3-）",
     "銨離子（NH4+）",
-    "鈉離子頁次： 4－2"
+    "鈉離子"
    ],
    "a": 1,
    "exp": "✅ (B) 腎臟調節酸鹼平衡的核心是碳酸氫根（HCO3-）的再吸收與新生。近曲小管以碳酸酐酶及 Na+-H+ 交換子將濾液中約 85% 的 HCO3- 回收，遠曲小管與集尿管亦分泌 H+ 並再生 HCO3- 回血，故 H+ 的處理主要透過調節 HCO3- 的重吸收來完成。\n❌ (A) 磷酸氫根屬可滴定酸，僅為 H+ 排出的一種緩衝形式，非主要調節對象。\n❌ (C) 銨離子（NH4+）為 H+ 排出的重要形式，由麩醯胺酸代謝產生，但題意所指之主要機制為 HCO3- 回收。\n❌ (D) 鈉離子的重吸收與酸鹼調節無直接關係。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》腎臟酸鹼調節章節。"
@@ -280,7 +280,7 @@ window.APP_EXAM_PAPERS['nut-106-2-nut1'] = {
     "嬰兒哭聲導致母親心情緊張，所以交感神經系統興奮",
     "嬰兒哭聲導致母親分泌 oxytocin 量增加，輸乳管收縮",
     "嬰兒哭聲導致母親分泌 vasopressin 量增加，輸乳管收縮",
-    "因為是首次懷孕生子，母親心情愉悅即將要哺乳自己的小孩頁次：4－3"
+    "因為是首次懷孕生子，母親心情愉悅即將要哺乳自己的小孩"
    ],
    "a": 1,
    "exp": "✅ (B) 乳汁噴射（排乳）反射屬神經內分泌反射：嬰兒吸吮或哭聲等刺激經感覺傳入下視丘，促使後葉分泌催產素（oxytocin），經血流至乳房使肌上皮細胞收縮、輸乳管收縮，將乳汁排出。\n❌ (A) 交感神經興奮會使乳房血管收縮、抑制排乳，緊張情緒反而妨礙反射。\n❌ (C) vasopressin（抗利尿激素）主要調節水分再吸收，非排乳之激素。\n❌ (D) 首次懷孕或心情愉悅並非引起排乳反射之機理，反射核心為催產素釋放。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》泌乳與催產素章節。"
@@ -420,7 +420,7 @@ window.APP_EXAM_PAPERS['nut-106-2-nut1'] = {
     "芳香環胺基酸（aromatic amino acids）",
     "正電荷胺基酸（positive amino acids）",
     "非極性疏水性胺基酸（nonpolar, aliphatic amino acids）",
-    "極性不帶電荷胺基酸（polar, uncharged amino acids）頁次： 4－4"
+    "極性不帶電荷胺基酸（polar, uncharged amino acids）"
    ],
    "a": 0,
    "exp": "✅ (A) 莽草酸路徑經 chorismate 分支，是合成芳香環胺基酸（phenylalanine、tyrosine、tryptophan）的關鍵中間產物，此路徑見於植物與微生物。\n❌ (B) 正電荷胺基酸（Lys、Arg、His）多經由天門冬酸或麩胺酸衍生路徑合成，不經 chorismate。\n❌ (C) 非極性疏水性胺基酸如 Ala、Val、Leu 由丙酮酸或 α-酮戊二酸衍生，與莽草酸路徑無關。\n❌ (D) 極性不帶電荷胺基酸如 Ser、Cys、Asn 由 3-磷酸甘油酸等衍生，不經 chorismate。\n📚 出處：Lehninger《Principles of Biochemistry》胺基酸生合成章節（shikimate pathway）。"

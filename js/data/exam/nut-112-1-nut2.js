@@ -66,7 +66,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut2'] = {
     "mouth",
     "pylorus",
     "gastric fundus",
-    "duodenum頁次：4－2"
+    "duodenum"
    ],
    "a": 3,
    "exp": "✅ (D) Sucrose（蔗糖）的分解酵素sucrase位於小腸刷狀緣，故消化始於十二指腸（小腸）。\n❌ (A) 口腔唾液不含sucrase，蔗糖在口腔不被水解。\n❌ (B) 幽門為胃出口，胃部無蔗糖分解酵素。\n❌ (C) 胃底亦不分泌蔗糖酶，蔗糖不在胃中消化。\n📚 出處：雙醣酶（sucrase、lactase、maltase）分布於小腸刷狀緣，營養學「碳水化合物消化與吸收」章節"
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut2'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列何者占每日身體能量消耗的比例最少？頁次：4－3",
+   "q": "下列何者占每日身體能量消耗的比例最少？",
    "o": [
     "基礎代謝（basal metabolism）",
     "身體活動量（physical activity）",
@@ -402,7 +402,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut2'] = {
     "感覺口渴",
     "肌肉無力",
     "虛弱",
-    "昏迷頁次：4－4"
+    "昏迷"
    ],
    "a": 0,
    "exp": "✅ (A) 流失體重 1～2% 的水分時，血漿滲透壓上升刺激口渴中樞，最先出現口渴感。\n❌ (B) 肌肉無力通常見於脫水程度較嚴重（約 5% 以上）。\n❌ (C) 虛弱為中重度脫水表現，非 1～2% 時的主要反應。\n❌ (D) 昏迷屬嚴重脫水（>10%）之危急表現，非初期反應。\n📚 出處：Groff & Gropper《Advanced Nutrition and Human Metabolism》水分平衡章節；脫水程度分級"

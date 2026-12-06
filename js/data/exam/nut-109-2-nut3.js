@@ -220,7 +220,7 @@ window.APP_EXAM_PAPERS['nut-109-2-nut3'] = {
     "Iron-deficiency anemia",
     "Hyperglycemia",
     "Hyperlipidemia",
-    "Low serum magnesium level頁次：4－3"
+    "Low serum magnesium level"
    ],
    "a": 0,
    "exp": "✅ (A) 肝移植後常用免疫抑制劑（如 tacrolimus、cyclosporine、sirolimus）之常見併發症為高血糖、高血脂與低血鎂；缺鐵性貧血並非免疫抑制劑的典型併發症，故為錯誤敘述。\n❌ (B) Tacrolimus 等可抑制胰島素分泌，造成高血糖。\n❌ (C) Sirolimus、類固醇等會引起高血脂。\n❌ (D) Tacrolimus／cyclosporine 可致腎鎂流失，造成低血鎂。\n📚 出處：膳食療養學「器官移植」章節：肝移植後免疫抑制劑之代謝併發症"
@@ -402,7 +402,7 @@ window.APP_EXAM_PAPERS['nut-109-2-nut3'] = {
     "每天運動 30-40 分鐘",
     "Low cholesterol diet",
     "Carbohydrate restricted diet",
-    "Calorie restricted diet頁次：4－4"
+    "Calorie restricted diet"
    ],
    "a": 1,
    "exp": "✅ (B) 病人 TG 350 mg/dL、AC 120 mg/dL，屬高三酸甘油酯與血糖偏高，主要問題為胰島素阻抗與醣類代謝，飲食重點為限制精製醣類與熱量；低膽固醇飲食對其效益有限，故最不適用。\n❌ (A) 規律有氧運動可改善胰島素敏感性、降低 TG 並幫助減重。\n❌ (C) 限制醣類（尤其精製糖）可有效降低三酸甘油酯與血糖。\n❌ (D) BMI 約 27.5，熱量限制以減重對代謝症候群有幫助。\n📚 出處：膳食療養學「高血脂與代謝症候群」章節：高三酸甘油酯之飲食調整原則"

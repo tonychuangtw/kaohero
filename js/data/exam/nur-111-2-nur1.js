@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['nur-111-2-nur1'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列何者具有最低的腎臟血漿清除率（renal clearance）？頁次：4－2",
+   "q": "下列何者具有最低的腎臟血漿清除率（renal clearance）？",
    "o": [
     "葡萄糖（glucose）",
     "尿素（urea）",
@@ -402,7 +402,7 @@ window.APP_EXAM_PAPERS['nur-111-2-nur1'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "關於 A 型肝炎（hepatitis A）的敘述，下列何者正確？頁次：4－3",
+   "q": "關於 A 型肝炎（hepatitis A）的敘述，下列何者正確？",
    "o": [
     "A 型肝炎病毒（hepatitis A virus, HAV）屬於 DNA 病毒",
     "A 型肝炎病毒為一缺陷的病毒，必須有 B 型肝炎病毒（hepatitis B virus, HBV）的存在才能感染人體",
@@ -584,7 +584,7 @@ window.APP_EXAM_PAPERS['nur-111-2-nur1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種作用過程，不能用來傳遞細菌的遺傳物質？頁次：4－4",
+   "q": "下列那一種作用過程，不能用來傳遞細菌的遺傳物質？",
    "o": [
     "接合作用（conjugation）",
     "形質導入（transduction）",

@@ -94,7 +94,7 @@ window.APP_EXAM_PAPERS['aud-109-2-aud1'] = {
     "耳膜最凹陷（maxium concavity）的位置稱為 umbo",
     "耳膜與中耳三小聽骨黏附在一起的為鎚骨柄（manubrium of the malleus）",
     "耳 膜 在 中 耳 腔 的 內 層 屬 於 黏 膜 層 （ mucous membrane ）， 在 外 耳 道 的 外 層 屬 於 皮 膚 上 皮 層（epithelium），在內外層中間含有纖維層（fibrous layer）",
-    "耳膜大部分結構為緊張部（pars tensa），一小部分為鬆弛部（pars flaccida），而兩部分都含有一樣的組織結構頁次：6－2"
+    "耳膜大部分結構為緊張部（pars tensa），一小部分為鬆弛部（pars flaccida），而兩部分都含有一樣的組織結構"
    ],
    "a": 3,
    "exp": "✅ (D) 緊張部有排列規則的放射狀與環狀纖維。鬆弛部缺乏同樣的纖維排列，因此兩部分的組織結構有別。\n❌ (A) 鎚骨柄末端向內牽引鼓膜，形成最凹陷的鼓膜臍（umbo）。\n❌ (B) 附著於鼓膜的鎚骨柄可將鼓膜振動傳入聽小骨鏈。\n❌ (C) 鼓膜緊張部由外向內依序為皮膚上皮、纖維層與黏膜。\n📚 出處：鼓膜緊張部、鬆弛部與鼓膜臍"
@@ -221,7 +221,7 @@ window.APP_EXAM_PAPERS['aud-109-2-aud1'] = {
     "靜止電位（resting potential）是屬於交流電位（alternating current）",
     "總和電位（summating potential）是屬於交流電位",
     "耳蝸微音電位（cochlear microphonic）是屬於交流電位",
-    "聽神經動作電位（auditory action potential）是屬於直流電位（direct current）頁次：6－3"
+    "聽神經動作電位（auditory action potential）是屬於直流電位（direct current）"
    ],
    "a": 2,
    "exp": "✅ (C) 耳蝸微音電位隨聲波週期交替改變極性，波形可反映刺激音，因此屬於交流電位。\n❌ (A) 靜止電位是未受刺激時相對穩定的電位差，屬直流成分。\n❌ (B) 總和電位表現為聲音刺激期間的基線偏移，屬直流成分。\n❌ (D) 聽神經複合動作電位來自多條神經纖維同步放電，呈短暫波形。\n📚 出處：耳蝸電圖的微音電位、總和電位與複合動作電位"
@@ -347,7 +347,7 @@ window.APP_EXAM_PAPERS['aud-109-2-aud1'] = {
     "中央核（central nucleus）",
     "下丘的背側皮質（dorsal cortex of the inferior colliculus）",
     "中央旁核（paracentral nuclei）",
-    "斜方體（trapezoid body）頁次：6－4"
+    "斜方體（trapezoid body）"
    ],
    "a": 3,
    "exp": "✅ (D) 斜方體位於橋腦，含有橫越中線的聽覺纖維。下丘位於中腦，兩者層級不同。\n❌ (A) 中央核是下丘的核心區，具有音頻排列。\n❌ (B) 背側皮質覆於下丘中央核的背側，屬下丘分區。\n❌ (C) 中央旁核是傳統下丘解剖分區中位於中央核周邊的核群。\n📚 出處：下丘的中央核、皮質與中央旁核。[下丘神經解剖分區研究](https://onlinelibrary.wiley.com/doi/abs/10.1002/cne.902220206)"
@@ -444,7 +444,7 @@ window.APP_EXAM_PAPERS['aud-109-2-aud1'] = {
     "基頻及第 1 泛音是 400 Hz",
     "基頻是 200 Hz，第 1 諧波是 400 Hz",
     "基頻及第 1 諧波是 200 Hz",
-    "第 1 諧波是 200 Hz，第 2 泛音是 400 Hz頁次：6－5"
+    "第 1 諧波是 200 Hz，第 2 泛音是 400 Hz"
    ],
    "a": 2,
    "exp": "✅ (C) 200、400、600、800 Hz 分別是 200 Hz 的 1、2、3、4 倍。基頻為 200 Hz，也就是第一諧波。\n❌ (A) 400 Hz 是基頻上方的第一個泛音，基頻本身為 200 Hz。\n❌ (B) 400 Hz＝2×200 Hz，應稱為第二諧波。\n❌ (D) 泛音從基頻上方開始編號，第二泛音為 600 Hz。\n📚 出處：週期複合音的基頻、諧波與泛音編號"
@@ -598,7 +598,7 @@ window.APP_EXAM_PAPERS['aud-109-2-aud1'] = {
     "2 毫秒",
     "10 毫秒",
     "25 毫秒",
-    "50 毫秒頁次：6－6"
+    "50 毫秒"
    ],
    "a": 1,
    "exp": "✅ (B) 對 1,000 Hz 以上的短純音，約 10 毫秒是聽出音高的常用估計值，實際門檻也受音量與判定方式影響。\n❌ (A) 2 毫秒的聲音很短，通常以短促的喀聲感為主。\n❌ (C) 25 毫秒可讓音高更容易辨認，已超過題問的最低時間。\n❌ (D) 50 毫秒足以聽出音高，但無須持續這麼久才開始有音高感。\n📚 出處：短純音的音高知覺與最短持續時間。[聽覺知覺與認知表現，第 11 章](https://leblogaudiologie.com/wp-content/uploads/2019/12/5e7d3-section-19-chapter-11-auditory-perception-and-cognitive-performance.pdf#page=43)"

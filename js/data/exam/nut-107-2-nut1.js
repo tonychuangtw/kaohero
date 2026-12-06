@@ -38,7 +38,7 @@ window.APP_EXAM_PAPERS['nut-107-2-nut1'] = {
     "蛋白質是由胰蛋白酶分解後，再被膜胜肽酶分解",
     "脂肪被脂肪酶分解成短鏈脂肪酸之後才進入上皮細胞",
     "維生素Ｂ群皆為水溶性，由小腸微絨毛上的運輸器吸收",
-    "膳食纖維可增加直腸內含物的體積而引發排便反射頁次： 4－2"
+    "膳食纖維可增加直腸內含物的體積而引發排便反射"
    ],
    "a": 1,
    "exp": "✅ (B) 脂肪經脂肪酶分解後之產物為甘油單酯與游離脂肪酸（含長鏈脂肪酸），長鏈脂肪酸需與膽鹽形成微膠體，於空腸微絨毛以擴散進入上皮細胞，再於細胞內重新酯化為三酸甘油酯；並非「分解成短鏈脂肪酸之後才」進入上皮細胞。\n❌ (A) 蛋白質先受胃蛋白酶、胰蛋白酶等分解為胜肽，再由小腸刷狀緣膜胜肽酶分解為胺基酸吸收，敘述正確。\n❌ (C) 維生素B群皆為水溶性，主要靠小腸微絨毛上特定運輸器吸收，敘述正確。\n❌ (D) 膳食纖維不被消化吸收，可增加腸內容物體積、刺激腸壁而引發排便反射，敘述正確。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》消化吸收章節；膳食纖維與脂質消化吸收單元。"
@@ -234,7 +234,7 @@ window.APP_EXAM_PAPERS['nut-107-2-nut1'] = {
     "為長鏈脂肪酸特性之脂肪，無法被視為神經傳遞物質",
     "具備脂肪特性，無法貯存於突觸前神經末梢內之突觸小泡",
     "會導致學習力與記憶之損傷",
-    "具備蛋白質特性，由顆粒性內質網製造頁次：4－3"
+    "具備蛋白質特性，由顆粒性內質網製造"
    ],
    "a": 1,
    "exp": "✅ (B) 內源性大麻素（endocannabinoids）具脂溶性（如anandamide、2-AG），可溶於脂質膜，無法如同傳統神經傳遞物質貯存於突觸前神經末梢的突觸小泡中，而是在需要時即時合成並擴散。\n❌ (A) 內源性大麻素雖為脂質，但仍被視為神經傳遞物質（逆行性傳遞物質），可調控突觸前神經元。\n❌ (C) 內源性大麻素本身在正常生理下與學習記憶調控相關，但外源性大麻素（如THC）才會造成學習記憶損傷，敘述不當。\n❌ (D) 內源性大麻素為脂質而非蛋白質，亦非由顆粒性內質網製造蛋白質的機制。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》神經傳遞物質與突觸章節；endocannabinoid（逆行性傳遞物質）單元。"
@@ -374,7 +374,7 @@ window.APP_EXAM_PAPERS['nut-107-2-nut1'] = {
     "β-酮醯基輔酶 A 轉移酶（β-ketoacyl-CoA transferase）",
     "β-羥基丁酸去氫酶（β-hydroxybutyrate dehydrogenase）",
     "HMG-輔酶 A 裂解酶（HMG-CoA lyase）",
-    "乙醯乙酸脫羧酶（acetoacetate decarboxylase）頁次： 4－4"
+    "乙醯乙酸脫羧酶（acetoacetate decarboxylase）"
    ],
    "a": 0,
    "exp": "✅ (A) 肝臟缺乏 β-ketoacyl-CoA transferase（即 thiophorase），無法將 acetoacetate 活化為 acetoacetyl-CoA，故肝臟不能利用酮體產能；此酶存在於肝外組織。\n❌ (B) β-hydroxybutyrate dehydrogenase 可將 β-hydroxybutyrate 轉為 acetoacetate，肝臟具此酶。\n❌ (C) HMG-CoA lyase 參與酮體生成，肝臟含量豐富。\n❌ (D) acetoacetate decarboxylase 非哺乳動物利用酮體的主要途徑酵素。\n📚 出處：Lehninger《Principles of Biochemistry》酮體代謝章；Harper's Biochemistry 脂肪酸氧化單元。"

@@ -67,7 +67,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud3'] = {
     "外毛細胞（outer hair cell）、內毛細胞（inner hair cell）、聽神經（8th nerve fiber）",
     "內毛細胞（inner hair cell）、外毛細胞（outer hair cell）、外毛細胞（outer hair cell）與內毛細胞（inner hair cell）",
     "內毛細胞（inner hair cell）、外毛細胞（outer hair cell）、聽神經（8th nerve fiber）",
-    "外毛細胞（outer hair cell）、外毛細胞（outer hair cell）與內毛細胞（inner hair cell）、聽神經（8thnerve fiber）頁次：8－2"
+    "外毛細胞（outer hair cell）、外毛細胞（outer hair cell）與內毛細胞（inner hair cell）、聽神經（8thnerve fiber）"
    ],
    "a": 3,
    "exp": "✅ (D) 耳蝸微音電位（CM）主要來自外毛細胞，總和電位（SP）有內、外毛細胞參與，複合動作電位（AP）則來自聽神經纖維同步放電。\n❌ (A) SP 的毛細胞來源還包括外毛細胞。\n❌ (B) 把 CM 的主要來源寫成內毛細胞，又把神經性的 AP 歸給毛細胞。\n❌ (C) AP 的來源正確，但 CM 主要來自外毛細胞，SP 也不限於外毛細胞。\n📚 出處：耳蝸電圖各成分的生理來源"
@@ -137,7 +137,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud3'] = {
     "②",
     "③",
     "④",
-    "②③④頁次：8－3"
+    "②③④"
    ],
    "a": 1,
    "fig": "img/q/102110_111_0703_9.webp",
@@ -320,7 +320,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud3'] = {
     "可以完整代替語言處理器設定的刺激閾值",
     "可以術前預測手術後成效",
     "可以建立個案是否對電子耳的電刺激有神經反應",
-    "ECAP（electrically evoked compound action potential）的閾值與語言處理器所設閾值間的一致性，在個案間的個別差異很小頁次：8－4"
+    "ECAP（electrically evoked compound action potential）的閾值與語言處理器所設閾值間的一致性，在個案間的個別差異很小"
    ],
    "a": 2,
    "exp": "✅ (C) NRT 利用已植入的電子耳電極給予電刺激並記錄 ECAP，可確認受測部位的聽神經纖維是否產生可測反應。\n❌ (A) ECAP 閾值可輔助初次調機，仍須配合個案的行為反應設定處理器。\n❌ (B) NRT 需經植入電極量測，不能當作術前預測術後成效的工具。\n❌ (D) ECAP 閾值與行為刺激閾值的對應因人、因電極而異。\n📚 出處：人工電子耳的神經反應遙測與電誘發複合動作電位"
@@ -490,7 +490,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud3'] = {
     "為一個直流負電荷",
     "源自 stria vascularis",
     "不需聲音刺激來產生",
-    "可以在 scala media 記錄到此電荷頁次：8－5"
+    "可以在 scala media 記錄到此電荷"
    ],
    "a": 0,
    "exp": "✅ (A) 錯在極性。以外淋巴為參考，耳蝸中階內淋巴的耳蝸內電位約為 +80 mV，是靜息直流正電位。\n❌ (B) 血管紋的離子運輸機制產生並維持此電位。\n❌ (C) 即使沒有聲音刺激，耳蝸內電位仍然存在。\n❌ (D) 記錄電極進入充滿內淋巴的中階，即可測得相對於外淋巴的正電位。\n📚 出處：血管紋與耳蝸內電位"
@@ -643,7 +643,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud3'] = {
     "耳聲傳射（OAE）與鼓室圖（tympanogram）",
     "自動聽性腦幹反應（aABR）",
     "聽性穩定狀態反應（ASSR）",
-    "行為純音聽檢（behavioral puretone audiometry）頁次：8－6"
+    "行為純音聽檢（behavioral puretone audiometry）"
    ],
    "a": 3,
    "exp": "✅ (D) 能配合的學齡前兒童，可用舉手或制約遊戲回應各頻率的篩檢純音，直接檢查能否聽見指定音量。\n❌ (A) OAE 與鼓室圖可補充耳蝸及中耳資訊，也可用於難以配合純音篩檢的幼兒。\n❌ (B) aABR 主要用於新生兒篩檢，需貼電極並保持安靜。\n❌ (C) ASSR 可客觀估計分頻聽閾，測量時間與設備需求較不適合例行團體篩檢。\n📚 出處：學齡前兒童純音聽力篩檢與制約遊戲反應"
@@ -783,7 +783,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud3'] = {
     "最佳記錄點，是將電極置於 fronto-central scalp",
     "主要發生於 primary auditory cortex",
     "主要發生於 secondary auditory cortex",
-    "潛時值約 50-100 ms頁次：8－7"
+    "潛時值約 50-100 ms"
    ],
    "a": 3
   },
@@ -948,7 +948,7 @@ window.APP_EXAM_PAPERS['aud-102-2-aud3'] = {
     "5.0 ms",
     "4.0 ms",
     "3.0 ms",
-    "2.0 ms頁次：8－8"
+    "2.0 ms"
    ],
    "a": 0,
    "alt": [

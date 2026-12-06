@@ -94,7 +94,7 @@ window.APP_EXAM_PAPERS['aud-112-2-aud1'] = {
     "鼓膜張肌（tensor tympani muscle）、顏面神經、匙狀突（cochleariform process）－鐙骨（stapes）",
     "鐙骨肌（stapes muscle）、顏面神經、錐隆起（pyramidal eminence）－鐙骨",
     "鐙骨肌、顏面神經、匙狀突－鐙骨",
-    "鼓膜張肌、三叉神經、匙狀突－鐙骨頁次：6－2"
+    "鼓膜張肌、三叉神經、匙狀突－鐙骨"
    ],
    "a": 1,
    "exp": "✅ (B) 鐙骨肌位於中耳後壁的錐隆起內，肌腱自隆起尖端伸出，附著於鐙骨頸，由顏面神經支配。\n❌ (A) 鼓膜張肌由三叉神經下頷支支配，肌腱附著於鎚骨柄。\n❌ (C) 匙狀突供鼓膜張肌肌腱繞行，鐙骨肌肌腱由錐隆起伸出。\n❌ (D) 神經配對正確，但鼓膜張肌肌腱繞過匙狀突後止於鎚骨柄。\n📚 出處：中耳肌肉的附著點與顱神經支配"
@@ -234,7 +234,7 @@ window.APP_EXAM_PAPERS['aud-112-2-aud1'] = {
     "primary-like units",
     "onset units",
     "choppers units",
-    "pausers units頁次：6－3"
+    "pausers units"
    ],
    "a": 1,
    "exp": "✅ (B) 題列細胞可呈起始型放電。以章魚細胞為例，短音剛開始時多條輸入同步到達，形成突出的起始尖峰，之後放電稀少。\n❌ (A) 初級樣反應在起始高峰後仍持續放電，形狀近似聽神經反應。\n❌ (C) 切割型反應在直方圖上形成一連串間隔規律的尖峰。\n❌ (D) 暫停型在起始放電後出現空檔，接著恢復放電。\n📚 出處：[Gelfand《Hearing》第 6 章，耳蝸神經核的放電型態](https://zhenilo.narod.ru/main/students/Gelfand.pdf#page=131)"
@@ -345,7 +345,7 @@ window.APP_EXAM_PAPERS['aud-112-2-aud1'] = {
     "位在大腦枕葉（occipital lobe）的兩側",
     "屬於中樞聽覺系統一環",
     "位在大腦的外側溝（sylvius fissure）",
-    "常使用功能性磁振造影（functional magnetic resonance imaging, fMRI）去研究聽覺皮質的活動頁次：6－4"
+    "常使用功能性磁振造影（functional magnetic resonance imaging, fMRI）去研究聽覺皮質的活動"
    ],
    "a": 0,
    "exp": "✅ (A) 初級聽覺皮質位於兩側顳葉上面的橫顳回（Heschl 回）。枕葉主要負責視覺處理。\n❌ (B) 聽覺皮質接收視丘內側膝狀體的輸入，屬中樞聽覺系統。\n❌ (C) 橫顳回藏在外側溝深處，位置與敘述相符。\n❌ (D) 功能性磁振造影可利用聲刺激引起的血氧變化，定位皮質反應。\n📚 出處：初級聽覺皮質的解剖位置與功能定位"
@@ -457,7 +457,7 @@ window.APP_EXAM_PAPERS['aud-112-2-aud1'] = {
     "參考 100 phons 等響度取線，與 A 加權在 1000 Hz 相差 60 dB",
     "參考 100 phons 等響度取線，與 A 加權在 1000 Hz 相同",
     "參考 80 phons 等響度取線，與 A 加權在 1000 Hz 相差 40 dB",
-    "參考 80 phons 等響度取線，與 A 加權在 1000 Hz 相同頁次：6－5"
+    "參考 80 phons 等響度取線，與 A 加權在 1000 Hz 相同"
    ],
    "a": 1,
    "exp": "✅ (B) C 加權的設計參考約 100 phon 的等響度曲線。A、C 加權均以 1,000 Hz 為基準，在該頻率的修正量都是 0 dB。\n❌ (A) 100 與 40 phon 相差 60 phon，不能當作兩個加權濾波器在 1,000 Hz 的增益差。\n❌ (C) 參考響度級與 1,000 Hz 的差值都不符。\n❌ (D) 兩種加權在 1,000 Hz 相同，但 C 加權對應的歷史參考值約為 100 phon。\n📚 出處：聲級計的頻率加權與 1 kHz 正規化"
@@ -580,7 +580,7 @@ window.APP_EXAM_PAPERS['aud-112-2-aud1'] = {
     "single up-down method",
     "Bekesy tracking method",
     "parameter estimation by sequential testing（PEST）",
-    "ratio estimation and production頁次：6－6"
+    "ratio estimation and production"
    ],
    "a": 3,
    "exp": "✅ (D) 比例估計要求受試者說出感覺量的比例，比例製作則要求調整刺激，例如調到「聽起來兩倍響」。兩者都直接量化主觀感覺。\n❌ (A) 單一升降法依前次反應增減刺激，用於估計閾值。\n❌ (B) Békésy 追蹤法由受試者按鍵追蹤剛好聽見的強度，取得聽閾軌跡。\n❌ (C) PEST 根據連續作答結果調整刺激與步幅，估計特定正確率對應的刺激值。\n📚 出處：心理聲學的直接量尺法與適應性閾值測量"

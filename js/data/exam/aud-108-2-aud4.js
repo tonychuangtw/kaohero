@@ -92,7 +92,7 @@ window.APP_EXAM_PAPERS['aud-108-2-aud4'] = {
     "紅外線（infra-red）與無線電波（radio waves）是相同類型的電磁能量，但是紅外線具有較低頻率的能量",
     "教室內，只有佩戴助聽器與人工耳蝸的兒童才會從教室聲場擴音系統中獲益",
     "使用調頻系統（FM）比使用方向性麥克風之語音接收閾值較差",
-    "在使用線圈系統（induction loops）時，低於 500 Hz 是磁干擾最容易發生的頻率區域頁次：6－2"
+    "在使用線圈系統（induction loops）時，低於 500 Hz 是磁干擾最容易發生的頻率區域"
    ],
    "a": 3,
    "exp": "✅ (D) 感應線圈會一併拾取環境磁場。市電的 50 或 60 Hz 及其低次諧波均在低頻，故 500 Hz 以下特別容易聽到交流嗡聲。\n❌ (A) 紅外線波長比無線電波短，頻率較高。\n❌ (B) 聲場擴音可讓遠離教師的學生也聽清楚，聽力正常的兒童同樣可能受益。\n❌ (C) FM 麥克風靠近說話者收音，可減少距離及噪音影響，通常能改善語音接收閾值。\n📚 出處：聽覺輔具的感應線圈、教室聲場擴音與遠端麥克風。"
@@ -204,7 +204,7 @@ window.APP_EXAM_PAPERS['aud-108-2-aud4'] = {
     "PEACH（Parent’s Evaluation of Aural/Oral Performance of Children）適用於 1 個月大至 4 歲",
     "COSI-C（Client Oriented Scale of Improvement for Children）與成人版一樣，使用 5 分量表－幾乎沒有（hardly ever）、偶爾（occasionally）、一半的時間（half-the-time）、大部分時間（most of time）與幾乎總是（almost always）",
     "IT-MAIS（Infant-Toddler Meaningful Auditory Integration Scale）適用至 3 歲",
-    "CHILD（Children’s Home Inventory of Listening Difficulties）適用年齡是 3 至 12 歲頁次：6－3"
+    "CHILD（Children’s Home Inventory of Listening Difficulties）適用年齡是 3 至 12 歲"
    ],
    "a": 1,
    "exp": "✅ (B) COSI-C 由家庭與聽力師訂定具體目標，到期檢視達成情形並調整策略。題列五種頻率是成人版的最終能力量尺，不能原樣套用於兒童版。\n❌ (A) PEACH 由家長觀察日常聆聽表現，可用於約 1 個月大的嬰兒至學齡前兒童。\n❌ (C) IT-MAIS 以照顧者訪談評估嬰幼兒對聲音的反應，適用於出生至約 3 歲。\n❌ (D) CHILD 可用來了解約 3～12 歲兒童在家中的聆聽困難。\n📚 出處：兒童助聽成效問卷。[澳洲國家聲學實驗室 COSI-C 施測指引](https://www.nal.gov.au/wp-content/uploads/2021/12/COSI-C-Administration-Instructions.pdf)"
@@ -329,7 +329,7 @@ window.APP_EXAM_PAPERS['aud-108-2-aud4'] = {
     "數位訊號處理器（digital signal processor）的帶通濾波器頻寬",
     "有效植入耳蝸的啟用電極（active electrode）數目",
     "預強調濾波器（pre-emphasis filter）的斜率",
-    "包封檢測器（envelope detector）的低通濾波器截止頻率頁次：6－4"
+    "包封檢測器（envelope detector）的低通濾波器截止頻率"
    ],
    "a": 3,
    "exp": "✅ (D) CIS 以脈衝振幅表示各頻道的包絡。包絡低通截止頻率越高，保留的變化越快；依取樣原理，每頻道刺激率至少須達最高包絡頻率的兩倍。\n❌ (A) 帶通濾波器頻寬決定該頻道接收哪些聲頻。\n❌ (B) 啟用電極數會限制可實現的每頻道速率，但不能決定包絡需要多快的取樣。\n❌ (C) 預強調斜率調整高低頻的相對強度，不決定包絡變化的頻寬。\n📚 出處：連續交錯取樣策略的包絡低通濾波與奈奎斯特取樣條件。"
@@ -441,7 +441,7 @@ window.APP_EXAM_PAPERS['aud-108-2-aud4'] = {
     "所有驗證頻率皆達到建議採用的處方公式目標值，驗證結果「有效益」",
     "共四個驗證頻率達到建議採用的處方公式目標值，驗證結果「有效益」",
     "共兩個驗證頻率未達到建議採用的處方公式目標值，驗證結果「效益不佳」",
-    "所有驗證頻率皆未達到建議採用的處方公式目標值，驗證結果「效益不佳」頁次：6－5"
+    "所有驗證頻率皆未達到建議採用的處方公式目標值，驗證結果「效益不佳」"
    ],
    "a": 2,
    "fig": "img/q/108110_110_0904_31.webp",
@@ -610,7 +610,7 @@ window.APP_EXAM_PAPERS['aud-108-2-aud4'] = {
     "使用插入式耳機分別得到左、右耳的 500 Hz、2,000 Hz 氣導 ASSR 閾值",
     "使用插入式耳機分別得到左、右耳的 500 Hz 氣導 tone-burst ABR 閾值及氣導 click-ABR 閾值",
     "使用插入式耳機分別得到左、右耳的 500 Hz、2,000 Hz 純音聽力可靠行為閾值",
-    "使用聲場喇叭得到 500 Hz、1,000 Hz、2,000 Hz、4,000 Hz 的行為最小反應音量（MRL）頁次：6－6"
+    "使用聲場喇叭得到 500 Hz、1,000 Hz、2,000 Hz、4,000 Hz 的行為最小反應音量（MRL）"
    ],
    "a": 2,
    "exp": "✅ (C) 插入式耳機可分耳測量，500 與 2,000 Hz 又各有可靠的行為閾值，可直接依左右耳實際聽到的最小音量設定初步增益。\n❌ (A) ASSR 具分耳與頻率特異性，但電生理閾值仍須換算成估計行為閾值。\n❌ (B) 500 Hz tone-burst 有頻率特異性，但 click-ABR 無法提供明確的單一高頻閾值。\n❌ (D) 聲場反應通常反映較佳耳，且最小反應音量可能高於真正聽閾。\n📚 出處：兒童助聽器選配的分耳行為閾值、電生理估計閾值與最小反應音量。"
