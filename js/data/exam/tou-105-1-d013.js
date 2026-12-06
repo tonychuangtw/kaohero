@@ -1064,7 +1064,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d013'] = {
     "non conviene andare ad Alishan in estate perché c’è troppa gente.",
     "non conviene andare ad Alishan in inverno perché nevica.",
     "è preferibile andare ad Alishan in primavera per vedere i ciliegi in fiore.",
-    "si può andare ad Alishan in ogni stagione dell’anno.Mazu [Ma-tsu], letteralmente “Antenata madre”, ampiamente venerata nelle zone costiere sud-occidentali"
+    "si può andare ad Alishan in ogni stagione dell’anno."
    ],
    "a": 3,
    "exp": "✅ (D) 文中結論是阿里山四季皆宜造訪（in ogni stagione dell’anno）。\n❌ (A) 文中未說夏天人多不宜前往。\n❌ (B) 文中未說冬天下雪不宜去。\n❌ (C) 文中未特別推薦春天賞櫻。\n📚 出處：閱讀測驗：阿里山四季旅遊建議（visitare Alishan in ogni stagione）",
@@ -1082,23 +1082,23 @@ window.APP_EXAM_PAPERS['tou-105-1-d013'] = {
     "secondo tutte le leggende, Mazu in origine era una dea chiamata Lin Moniang."
    ],
    "a": 0,
-   "exp": "✅ (A) 文中提到依所有傳說，媽祖原是一位名叫林默娘的少女。\n❌ (B) 傳說中林默娘是女兒而非母親。\n❌ (C) 文中說所有傳說，並非只有少數。\n❌ (D) 文中說她原是人（少女），非原本就是女神。\n📚 出處：閱讀測驗：媽祖傳說（Mazu, Lin Moniang）"
+   "exp": "✅ (A) 文中提到依所有傳說，媽祖原是一位名叫林默娘的少女。\n❌ (B) 傳說中林默娘是女兒而非母親。\n❌ (C) 文中說所有傳說，並非只有少數。\n❌ (D) 文中說她原是人（少女），非原本就是女神。\n📚 出處：閱讀測驗：媽祖傳說（Mazu, Lin Moniang）",
+   "psg": "Mazu [Ma-tsu], letteralmente “Antenata madre”, ampiamente venerata nelle zone costiere sud-occidentali della Cina, è la divinità più popolare del folclore taiwanese, con oltre cinquecento templi a lei dedicati sparsi per l’intera isola. Le diverse leggende sulla dea variano molto l’una dall’altra, ma concordano tutte sul fatto che ella fosse stata un tempo una persona reale, chiamata Lin Moniang e nata da una famiglia di pescatori sull’isola di Meizhou, presso la provincia cinese del Fujian, probabilmente nel 960 d. C. Si narra di come Lin Moniang, sebbene avesse imparato a nuotare solo a quindici anni, amasse il mare e stesse spesso in piedi lungo la riva, vestita di rosso, per guidare in porto le barche durante i temporali. Sembra che un giorno, mentre il padre e i suoi quattro fratelli erano in mare, si fosse scatenato un forte temporale, mettendone in serio pericolo le vite. Lin Moniang, seduta al telaio presso il focolare domestico, si addormentò e sognò di salvare i suoi familiari mentre stavano annegando; la madre però la svegliò proprio quando aveva ormai salvato tutti tranne uno dei suoi fratelli: successivamente il padre e solo tre dei quattro fratelli tornarono vivi! Le versioni riguardo l’ultima parte della sua vita non sono concordi, pare comunque che sia morta giovane in un’età compresa tra i sedici e i ventotto anni. Poco dopo un tempio venne edificato in memoria della ragazza, alla quale si iniziarono a rivolgere preghiere perché proteggesse e guidasse le barche dei pescatori sul mare. Il suo culto fu ufficializzato nel 1126, su richiesta di Lu Yudi, potente ministro della corte imperiale, che riteneva di essere stato salvato dallo spirito della ragazza quando, in mare, era stato sorpreso da una tempesta."
   },
   {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "In base al testo ＿＿＿ .",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Lin Moniang nacque a Taiwan.",
+    "Lin Moniang nacque nel IX secolo d. C.",
+    "Lin Moniang nacque in Cina.",
+    "Lin Moniang era figlia di un potente ministro di corte."
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105040_410_0415_77.webp",
-   "exp": "✅ (C) 題目問「In base al testo ＿＿」（根據本文，下列何者正確）。林默娘（媽祖）出生於中國福建省莆田縣湄洲嶼，因此「Lin Moniang nacque in Cina.」（林默娘生於中國）正確。\n❌ (A) 「nacque a Taiwan」指出生於臺灣。媽祖信仰雖隨移民傳入臺灣、廟宇遍布全臺，但她本人並非在臺灣出生，而是渡海傳來的信仰。\n❌ (B) 「nel IX secolo d. C.」指西元九世紀。媽祖生於北宋建隆元年（西元 960 年），屬十世紀（X secolo），世紀數字不符。\n❌ (D) 「figlia di un potente ministro di corte」指朝中重臣之女。其父林愿只是地方上的巡檢小吏、出身沿海討海人家，並非權傾朝廷的大臣。\n📚 出處：媽祖（林默娘）生平：北宋建隆元年（960）生於福建湄洲；導遊人員外國語（義大利語）臺灣民俗信仰題材"
+   "exp": "✅ (C) 題目問「In base al testo ＿＿」（根據本文，下列何者正確）。林默娘（媽祖）出生於中國福建省莆田縣湄洲嶼，因此「Lin Moniang nacque in Cina.」（林默娘生於中國）正確。\n❌ (A) 「nacque a Taiwan」指出生於臺灣。媽祖信仰雖隨移民傳入臺灣、廟宇遍布全臺，但她本人並非在臺灣出生，而是渡海傳來的信仰。\n❌ (B) 「nel IX secolo d. C.」指西元九世紀。媽祖生於北宋建隆元年（西元 960 年），屬十世紀（X secolo），世紀數字不符。\n❌ (D) 「figlia di un potente ministro di corte」指朝中重臣之女。其父林愿只是地方上的巡檢小吏、出身沿海討海人家，並非權傾朝廷的大臣。\n📚 出處：媽祖（林默娘）生平：北宋建隆元年（960）生於福建湄洲；導遊人員外國語（義大利語）臺灣民俗信仰題材",
+   "psg": "Mazu [Ma-tsu], letteralmente “Antenata madre”, ampiamente venerata nelle zone costiere sud-occidentali della Cina, è la divinità più popolare del folclore taiwanese, con oltre cinquecento templi a lei dedicati sparsi per l’intera isola. Le diverse leggende sulla dea variano molto l’una dall’altra, ma concordano tutte sul fatto che ella fosse stata un tempo una persona reale, chiamata Lin Moniang e nata da una famiglia di pescatori sull’isola di Meizhou, presso la provincia cinese del Fujian, probabilmente nel 960 d. C. Si narra di come Lin Moniang, sebbene avesse imparato a nuotare solo a quindici anni, amasse il mare e stesse spesso in piedi lungo la riva, vestita di rosso, per guidare in porto le barche durante i temporali. Sembra che un giorno, mentre il padre e i suoi quattro fratelli erano in mare, si fosse scatenato un forte temporale, mettendone in serio pericolo le vite. Lin Moniang, seduta al telaio presso il focolare domestico, si addormentò e sognò di salvare i suoi familiari mentre stavano annegando; la madre però la svegliò proprio quando aveva ormai salvato tutti tranne uno dei suoi fratelli: successivamente il padre e solo tre dei quattro fratelli tornarono vivi! Le versioni riguardo l’ultima parte della sua vita non sono concordi, pare comunque che sia morta giovane in un’età compresa tra i sedici e i ventotto anni. Poco dopo un tempio venne edificato in memoria della ragazza, alla quale si iniziarono a rivolgere preghiere perché proteggesse e guidasse le barche dei pescatori sul mare. Il suo culto fu ufficializzato nel 1126, su richiesta di Lu Yudi, potente ministro della corte imperiale, che riteneva di essere stato salvato dallo spirito della ragazza quando, in mare, era stato sorpreso da una tempesta."
   },
   {
    "n": 78,
@@ -1112,7 +1112,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d013'] = {
     "era con loro sulla barca."
    ],
    "a": 1,
-   "exp": "✅ (B) 文中描述父兄遇暴風雨時，林默娘正在家中（era a casa）。\n❌ (A) 文中未說她跳海救人。\n❌ (C) 文中未說她在海邊。\n❌ (D) 文中未說她在船上與他們同在。\n📚 出處：閱讀測驗：媽祖傳說情節（Lin Moniang a casa）"
+   "exp": "✅ (B) 文中描述父兄遇暴風雨時，林默娘正在家中（era a casa）。\n❌ (A) 文中未說她跳海救人。\n❌ (C) 文中未說她在海邊。\n❌ (D) 文中未說她在船上與他們同在。\n📚 出處：閱讀測驗：媽祖傳說情節（Lin Moniang a casa）",
+   "psg": "Mazu [Ma-tsu], letteralmente “Antenata madre”, ampiamente venerata nelle zone costiere sud-occidentali della Cina, è la divinità più popolare del folclore taiwanese, con oltre cinquecento templi a lei dedicati sparsi per l’intera isola. Le diverse leggende sulla dea variano molto l’una dall’altra, ma concordano tutte sul fatto che ella fosse stata un tempo una persona reale, chiamata Lin Moniang e nata da una famiglia di pescatori sull’isola di Meizhou, presso la provincia cinese del Fujian, probabilmente nel 960 d. C. Si narra di come Lin Moniang, sebbene avesse imparato a nuotare solo a quindici anni, amasse il mare e stesse spesso in piedi lungo la riva, vestita di rosso, per guidare in porto le barche durante i temporali. Sembra che un giorno, mentre il padre e i suoi quattro fratelli erano in mare, si fosse scatenato un forte temporale, mettendone in serio pericolo le vite. Lin Moniang, seduta al telaio presso il focolare domestico, si addormentò e sognò di salvare i suoi familiari mentre stavano annegando; la madre però la svegliò proprio quando aveva ormai salvato tutti tranne uno dei suoi fratelli: successivamente il padre e solo tre dei quattro fratelli tornarono vivi! Le versioni riguardo l’ultima parte della sua vita non sono concordi, pare comunque che sia morta giovane in un’età compresa tra i sedici e i ventotto anni. Poco dopo un tempio venne edificato in memoria della ragazza, alla quale si iniziarono a rivolgere preghiere perché proteggesse e guidasse le barche dei pescatori sul mare. Il suo culto fu ufficializzato nel 1126, su richiesta di Lu Yudi, potente ministro della corte imperiale, che riteneva di essere stato salvato dallo spirito della ragazza quando, in mare, era stato sorpreso da una tempesta."
   },
   {
    "n": 79,
@@ -1126,7 +1127,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d013'] = {
     "uno dei fratelli morì durante la tempesta."
    ],
    "a": 3,
-   "exp": "✅ (D) 文中指出父兄遇難時，其中一位兄弟喪生。\n❌ (A) 並非全部生還。\n❌ (B) 並非只有三位兄弟生還。\n❌ (C) 文中說父親生還，非死亡。\n📚 出處：閱讀測驗：媽祖傳說情節（morte di un fratello）"
+   "exp": "✅ (D) 文中指出父兄遇難時，其中一位兄弟喪生。\n❌ (A) 並非全部生還。\n❌ (B) 並非只有三位兄弟生還。\n❌ (C) 文中說父親生還，非死亡。\n📚 出處：閱讀測驗：媽祖傳說情節（morte di un fratello）",
+   "psg": "Mazu [Ma-tsu], letteralmente “Antenata madre”, ampiamente venerata nelle zone costiere sud-occidentali della Cina, è la divinità più popolare del folclore taiwanese, con oltre cinquecento templi a lei dedicati sparsi per l’intera isola. Le diverse leggende sulla dea variano molto l’una dall’altra, ma concordano tutte sul fatto che ella fosse stata un tempo una persona reale, chiamata Lin Moniang e nata da una famiglia di pescatori sull’isola di Meizhou, presso la provincia cinese del Fujian, probabilmente nel 960 d. C. Si narra di come Lin Moniang, sebbene avesse imparato a nuotare solo a quindici anni, amasse il mare e stesse spesso in piedi lungo la riva, vestita di rosso, per guidare in porto le barche durante i temporali. Sembra che un giorno, mentre il padre e i suoi quattro fratelli erano in mare, si fosse scatenato un forte temporale, mettendone in serio pericolo le vite. Lin Moniang, seduta al telaio presso il focolare domestico, si addormentò e sognò di salvare i suoi familiari mentre stavano annegando; la madre però la svegliò proprio quando aveva ormai salvato tutti tranne uno dei suoi fratelli: successivamente il padre e solo tre dei quattro fratelli tornarono vivi! Le versioni riguardo l’ultima parte della sua vita non sono concordi, pare comunque che sia morta giovane in un’età compresa tra i sedici e i ventotto anni. Poco dopo un tempio venne edificato in memoria della ragazza, alla quale si iniziarono a rivolgere preghiere perché proteggesse e guidasse le barche dei pescatori sul mare. Il suo culto fu ufficializzato nel 1126, su richiesta di Lu Yudi, potente ministro della corte imperiale, che riteneva di essere stato salvato dallo spirito della ragazza quando, in mare, era stato sorpreso da una tempesta."
   },
   {
    "n": 80,
@@ -1140,7 +1142,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d013'] = {
     "il culto della dea inizialmente aveva lo scopo di proteggere le grandi navi dei mercanti."
    ],
    "a": 2,
-   "exp": "✅ (C) 文中提到媽祖信仰於十二世紀（XII secolo）成為官方信仰。\n❌ (A) 文中未說生前即建廟。\n❌ (B) 文中未說她結婚生子、長壽而終。\n❌ (D) 文中未說最初目的是保護大商船。\n📚 出處：閱讀測驗：媽祖信仰官方化（culto ufficiale nel XII secolo）"
+   "exp": "✅ (C) 文中提到媽祖信仰於十二世紀（XII secolo）成為官方信仰。\n❌ (A) 文中未說生前即建廟。\n❌ (B) 文中未說她結婚生子、長壽而終。\n❌ (D) 文中未說最初目的是保護大商船。\n📚 出處：閱讀測驗：媽祖信仰官方化（culto ufficiale nel XII secolo）",
+   "psg": "Mazu [Ma-tsu], letteralmente “Antenata madre”, ampiamente venerata nelle zone costiere sud-occidentali della Cina, è la divinità più popolare del folclore taiwanese, con oltre cinquecento templi a lei dedicati sparsi per l’intera isola. Le diverse leggende sulla dea variano molto l’una dall’altra, ma concordano tutte sul fatto che ella fosse stata un tempo una persona reale, chiamata Lin Moniang e nata da una famiglia di pescatori sull’isola di Meizhou, presso la provincia cinese del Fujian, probabilmente nel 960 d. C. Si narra di come Lin Moniang, sebbene avesse imparato a nuotare solo a quindici anni, amasse il mare e stesse spesso in piedi lungo la riva, vestita di rosso, per guidare in porto le barche durante i temporali. Sembra che un giorno, mentre il padre e i suoi quattro fratelli erano in mare, si fosse scatenato un forte temporale, mettendone in serio pericolo le vite. Lin Moniang, seduta al telaio presso il focolare domestico, si addormentò e sognò di salvare i suoi familiari mentre stavano annegando; la madre però la svegliò proprio quando aveva ormai salvato tutti tranne uno dei suoi fratelli: successivamente il padre e solo tre dei quattro fratelli tornarono vivi! Le versioni riguardo l’ultima parte della sua vita non sono concordi, pare comunque che sia morta giovane in un’età compresa tra i sedici e i ventotto anni. Poco dopo un tempio venne edificato in memoria della ragazza, alla quale si iniziarono a rivolgere preghiere perché proteggesse e guidasse le barche dei pescatori sul mare. Il suo culto fu ufficializzato nel 1126, su richiesta di Lu Yudi, potente ministro della corte imperiale, che riteneva di essere stato salvato dallo spirito della ragazza quando, in mare, era stato sorpreso da una tempesta."
   }
  ]
 };

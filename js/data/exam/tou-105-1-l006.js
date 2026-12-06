@@ -1022,7 +1022,8 @@ window.APP_EXAM_PAPERS['tou-105-1-l006'] = {
     "attitudes"
    ],
    "a": 2,
-   "exp": "✅ (C) 「polyvalent」意為「多才多藝的、多功能的」，即具有多種能力，故為 ayant plusieurs aptitudes（具多種才能）。\n❌ (A) altitude 意為海拔高度，與 polyvalent 無關。\n❌ (B) appétit 意為食慾，與字義不符。\n❌ (D) attitude 意為態度，亦非能力之意。\n📚 出處：法語詞彙（polyvalent = ayant plusieurs aptitudes）"
+   "exp": "✅ (C) 「polyvalent」意為「多才多藝的、多功能的」，即具有多種能力，故為 ayant plusieurs aptitudes（具多種才能）。\n❌ (A) altitude 意為海拔高度，與 polyvalent 無關。\n❌ (B) appétit 意為食慾，與字義不符。\n❌ (D) attitude 意為態度，亦非能力之意。\n📚 出處：法語詞彙（polyvalent = ayant plusieurs aptitudes）",
+   "psg": "Selon la dernière enquête de l’Institut FRESSO réalisée à l’occasion du Salon du tourisme, voici les principales qualités attendues par les recruteurs du secteur touristique. Les chiffres sont sans appel, plus de la moitié des interviewés confirme que l’expérience est un plus, il peut s’agir de petits boulots d’été ou de stage mais l’employeur se sent plus en confiance face à un candidat qui a déjà baigné dans le secteur. Le goût du voyage et de la connaissance de langues étrangères sont également très appréciés par plus de 70 % des recruteurs. Si vous êtes étudiant et vous n’avez pas encore d’expérience, ne vous inquiétez pas, la motivation des candidats est également prise en compte car c’est une qualité indispensable aux métiers touristiques. Il faut également être polyvalent car les tâches sont nombreuses et variées. La politesse et une bonne présentation sont vivement recommandées et appréciées. Vous vous reconnaissez dans cette description? Alors filez au Salon du tourisme, Portes de Versailles!"
   },
   {
    "n": 73,
@@ -1066,7 +1067,8 @@ window.APP_EXAM_PAPERS['tou-105-1-l006'] = {
     "La conception de produits touristiques"
    ],
    "a": 0,
-   "exp": "✅ (A) 全文圍繞觀光旅遊業的理想從業條件（經驗、能力、語言等），最適合作為標題。\n❌ (B) 文章並非討論管理旅行社所需文憑。\n❌ (C) 蜜月旅行計畫與文章主題無關。\n❌ (D) 觀光產品設計非全文主旨。\n📚 出處：法語閱讀理解（文章主旨與標題判斷）"
+   "exp": "✅ (A) 全文圍繞觀光旅遊業的理想從業條件（經驗、能力、語言等），最適合作為標題。\n❌ (B) 文章並非討論管理旅行社所需文憑。\n❌ (C) 蜜月旅行計畫與文章主題無關。\n❌ (D) 觀光產品設計非全文主旨。\n📚 出處：法語閱讀理解（文章主旨與標題判斷）",
+   "psg": "Selon la dernière enquête de l’Institut FRESSO réalisée à l’occasion du Salon du tourisme, voici les principales qualités attendues par les recruteurs du secteur touristique. Les chiffres sont sans appel, plus de la moitié des interviewés confirme que l’expérience est un plus, il peut s’agir de petits boulots d’été ou de stage mais l’employeur se sent plus en confiance face à un candidat qui a déjà baigné dans le secteur. Le goût du voyage et de la connaissance de langues étrangères sont également très appréciés par plus de 70 % des recruteurs. Si vous êtes étudiant et vous n’avez pas encore d’expérience, ne vous inquiétez pas, la motivation des candidats est également prise en compte car c’est une qualité indispensable aux métiers touristiques. Il faut également être polyvalent car les tâches sont nombreuses et variées. La politesse et une bonne présentation sont vivement recommandées et appréciées. Vous vous reconnaissez dans cette description? Alors filez au Salon du tourisme, Portes de Versailles!"
   },
   {
    "n": 76,
@@ -1080,7 +1082,8 @@ window.APP_EXAM_PAPERS['tou-105-1-l006'] = {
     "un homme important dans l’histoire de la tragédie française"
    ],
    "a": 0,
-   "exp": "✅ (A) 莫里哀（Molière）的本名即為 Jean-Baptiste Poquelin，為法國文學常識。\n❌ (B) 法蘭西喜劇院非莫里哀所創立。\n❌ (C) 六邊形劇院（Théâtre de l’Hexagone）之說與莫里哀無關。\n❌ (D) 莫里哀以喜劇聞名，非法國悲劇史上的重要人物。\n📚 出處：法國文學常識（Molière, nom réel Jean-Baptiste Poquelin）"
+   "exp": "✅ (A) 莫里哀（Molière）的本名即為 Jean-Baptiste Poquelin，為法國文學常識。\n❌ (B) 法蘭西喜劇院非莫里哀所創立。\n❌ (C) 六邊形劇院（Théâtre de l’Hexagone）之說與莫里哀無關。\n❌ (D) 莫里哀以喜劇聞名，非法國悲劇史上的重要人物。\n📚 出處：法國文學常識（Molière, nom réel Jean-Baptiste Poquelin）",
+   "psg": "A Paris, tout près du Louvre, se trouve le plus célèbre théâtre de l’Hexagone, la Comédie française. A l’origine de ce lieu un homme et sa troupe de comédiens, Jean-Baptiste Poquelin, aussi appelé Molière. Lui-même n’a pas vu la création de la Comédie française, mais elle n’aurait probablement pas vu le jour sans lui, car il a eu une grande importance dans l’histoire du théâtre français. Fils d’un tapissier, Molière est chassé par son père lorsqu’il décide de devenir comédien, un métier considéré alors comme indigne. Pendant 12 ans il est sur les routes avec sa troupe. Il va de ville en ville. D’abord attiré par la tragédie, Molière se spécialise peu à peu dans les pièces comiques. En 1658 c’est enfin le succès: Molière revient à Paris et joue devant le jeune roi Louis XIV. Celui-ci lui offre une salle de théâtre et un revenu régulier. Pendant 15 ans il sera au centre de la scène artistique parisienne. Ses comédies font rire mais ses ennemis sont nombreux, car ses pièces n’hésitent pas à ridiculiser de nombreux personnages: les médecins, les hypocrites, les nobles, les avares. Il meurt sur scène en 1673. Quelques années après les survivants de sa troupe de théâtre fondent la Comédie française. Aujourd’hui Molière est toujours joué fréquemment dans les théâtres français et ses œuvres sont étudiées dans les écoles. Certains de ses personnages sont entrés dans le langage courant: un don Juan par exemple est un séducteur sans scrupules, un Tartuffe est un hypocrite."
   },
   {
    "n": 77,
@@ -1094,7 +1097,8 @@ window.APP_EXAM_PAPERS['tou-105-1-l006'] = {
     "des membres de la troupe de Molière"
    ],
    "a": 3,
-   "exp": "✅ (D) 法蘭西喜劇院（Comédie-Française）由莫里哀劇團的成員於其逝世後合併創立，故答案為劇團成員。\n❌ (A) 莫里哀已於 1673 年去世，非他本人創立。\n❌ (B) 路易十四支持劇院，但非親自創立。\n❌ (C) Jean-Baptiste Poquelin 即莫里哀本人，故不正確。\n📚 出處：法國戲劇史（fondation de la Comédie-Française par les comédiens de la troupe de Molière）"
+   "exp": "✅ (D) 法蘭西喜劇院（Comédie-Française）由莫里哀劇團的成員於其逝世後合併創立，故答案為劇團成員。\n❌ (A) 莫里哀已於 1673 年去世，非他本人創立。\n❌ (B) 路易十四支持劇院，但非親自創立。\n❌ (C) Jean-Baptiste Poquelin 即莫里哀本人，故不正確。\n📚 出處：法國戲劇史（fondation de la Comédie-Française par les comédiens de la troupe de Molière）",
+   "psg": "A Paris, tout près du Louvre, se trouve le plus célèbre théâtre de l’Hexagone, la Comédie française. A l’origine de ce lieu un homme et sa troupe de comédiens, Jean-Baptiste Poquelin, aussi appelé Molière. Lui-même n’a pas vu la création de la Comédie française, mais elle n’aurait probablement pas vu le jour sans lui, car il a eu une grande importance dans l’histoire du théâtre français. Fils d’un tapissier, Molière est chassé par son père lorsqu’il décide de devenir comédien, un métier considéré alors comme indigne. Pendant 12 ans il est sur les routes avec sa troupe. Il va de ville en ville. D’abord attiré par la tragédie, Molière se spécialise peu à peu dans les pièces comiques. En 1658 c’est enfin le succès: Molière revient à Paris et joue devant le jeune roi Louis XIV. Celui-ci lui offre une salle de théâtre et un revenu régulier. Pendant 15 ans il sera au centre de la scène artistique parisienne. Ses comédies font rire mais ses ennemis sont nombreux, car ses pièces n’hésitent pas à ridiculiser de nombreux personnages: les médecins, les hypocrites, les nobles, les avares. Il meurt sur scène en 1673. Quelques années après les survivants de sa troupe de théâtre fondent la Comédie française. Aujourd’hui Molière est toujours joué fréquemment dans les théâtres français et ses œuvres sont étudiées dans les écoles. Certains de ses personnages sont entrés dans le langage courant: un don Juan par exemple est un séducteur sans scrupules, un Tartuffe est un hypocrite."
   },
   {
    "n": 78,
@@ -1108,7 +1112,8 @@ window.APP_EXAM_PAPERS['tou-105-1-l006'] = {
     "Pendant les premiers quinze ans de sa carrière."
    ],
    "a": 1,
-   "exp": "✅ (B) 題幹問「莫里哀的成功是立即的嗎？」答案為否定：他是在十多年後才獲得成功。\n❌ (A) 1658 年他初到巴黎並未立即成功，此說不正確。\n❌ (C) 一開始成功的是悲劇之說與史實不符，他初期並不順利。\n❌ (D) 職業生涯前十五年之說非題旨所問的正確答案。\n📚 出處：法國文學史（Molière 的成功歷程）"
+   "exp": "✅ (B) 題幹問「莫里哀的成功是立即的嗎？」答案為否定：他是在十多年後才獲得成功。\n❌ (A) 1658 年他初到巴黎並未立即成功，此說不正確。\n❌ (C) 一開始成功的是悲劇之說與史實不符，他初期並不順利。\n❌ (D) 職業生涯前十五年之說非題旨所問的正確答案。\n📚 出處：法國文學史（Molière 的成功歷程）",
+   "psg": "A Paris, tout près du Louvre, se trouve le plus célèbre théâtre de l’Hexagone, la Comédie française. A l’origine de ce lieu un homme et sa troupe de comédiens, Jean-Baptiste Poquelin, aussi appelé Molière. Lui-même n’a pas vu la création de la Comédie française, mais elle n’aurait probablement pas vu le jour sans lui, car il a eu une grande importance dans l’histoire du théâtre français. Fils d’un tapissier, Molière est chassé par son père lorsqu’il décide de devenir comédien, un métier considéré alors comme indigne. Pendant 12 ans il est sur les routes avec sa troupe. Il va de ville en ville. D’abord attiré par la tragédie, Molière se spécialise peu à peu dans les pièces comiques. En 1658 c’est enfin le succès: Molière revient à Paris et joue devant le jeune roi Louis XIV. Celui-ci lui offre une salle de théâtre et un revenu régulier. Pendant 15 ans il sera au centre de la scène artistique parisienne. Ses comédies font rire mais ses ennemis sont nombreux, car ses pièces n’hésitent pas à ridiculiser de nombreux personnages: les médecins, les hypocrites, les nobles, les avares. Il meurt sur scène en 1673. Quelques années après les survivants de sa troupe de théâtre fondent la Comédie française. Aujourd’hui Molière est toujours joué fréquemment dans les théâtres français et ses œuvres sont étudiées dans les écoles. Certains de ses personnages sont entrés dans le langage courant: un don Juan par exemple est un séducteur sans scrupules, un Tartuffe est un hypocrite."
   },
   {
    "n": 79,
@@ -1122,7 +1127,8 @@ window.APP_EXAM_PAPERS['tou-105-1-l006'] = {
     "Molière se spécialise peu à peu dans les pièces comiques."
    ],
    "a": 2,
-   "exp": "✅ (C) 1673 年莫里哀在演出自己的劇作《病夫》（Le Malade imaginaire）時病發去世。\n❌ (A) 法蘭西喜劇院成立於 1680 年，非 1673 年。\n❌ (B) 國王賜予劇院廳之事非 1673 年的關鍵事件。\n❌ (D) 專門化於喜劇是漸進過程，並非 1673 年發生之事。\n📚 出處：法國戲劇史（mort de Molière en 1673）"
+   "exp": "✅ (C) 1673 年莫里哀在演出自己的劇作《病夫》（Le Malade imaginaire）時病發去世。\n❌ (A) 法蘭西喜劇院成立於 1680 年，非 1673 年。\n❌ (B) 國王賜予劇院廳之事非 1673 年的關鍵事件。\n❌ (D) 專門化於喜劇是漸進過程，並非 1673 年發生之事。\n📚 出處：法國戲劇史（mort de Molière en 1673）",
+   "psg": "A Paris, tout près du Louvre, se trouve le plus célèbre théâtre de l’Hexagone, la Comédie française. A l’origine de ce lieu un homme et sa troupe de comédiens, Jean-Baptiste Poquelin, aussi appelé Molière. Lui-même n’a pas vu la création de la Comédie française, mais elle n’aurait probablement pas vu le jour sans lui, car il a eu une grande importance dans l’histoire du théâtre français. Fils d’un tapissier, Molière est chassé par son père lorsqu’il décide de devenir comédien, un métier considéré alors comme indigne. Pendant 12 ans il est sur les routes avec sa troupe. Il va de ville en ville. D’abord attiré par la tragédie, Molière se spécialise peu à peu dans les pièces comiques. En 1658 c’est enfin le succès: Molière revient à Paris et joue devant le jeune roi Louis XIV. Celui-ci lui offre une salle de théâtre et un revenu régulier. Pendant 15 ans il sera au centre de la scène artistique parisienne. Ses comédies font rire mais ses ennemis sont nombreux, car ses pièces n’hésitent pas à ridiculiser de nombreux personnages: les médecins, les hypocrites, les nobles, les avares. Il meurt sur scène en 1673. Quelques années après les survivants de sa troupe de théâtre fondent la Comédie française. Aujourd’hui Molière est toujours joué fréquemment dans les théâtres français et ses œuvres sont étudiées dans les écoles. Certains de ses personnages sont entrés dans le langage courant: un don Juan par exemple est un séducteur sans scrupules, un Tartuffe est un hypocrite."
   },
   {
    "n": 80,
@@ -1136,7 +1142,8 @@ window.APP_EXAM_PAPERS['tou-105-1-l006'] = {
     "des caractères inventés par Molière qui sont devenus des mots courants dans la langue française."
    ],
    "a": 3,
-   "exp": "✅ (D) 唐璜（don Juan）與達爾杜弗（Tartuffe）是莫里哀創造的人物典型，其名已成為法語中「風流之徒」與「偽善者」的常用詞。\n❌ (A) 他們是劇中人物，並非劇團演員。\n❌ (B) 雖為常被研讀的劇作，但這不是其名字成為日常用語的原因。\n❌ (C) 最常上演的角色之說非重點，重點在於成為常用詞。\n📚 出處：法國文學常識（don Juan, Tartuffe 成為法語常用詞）"
+   "exp": "✅ (D) 唐璜（don Juan）與達爾杜弗（Tartuffe）是莫里哀創造的人物典型，其名已成為法語中「風流之徒」與「偽善者」的常用詞。\n❌ (A) 他們是劇中人物，並非劇團演員。\n❌ (B) 雖為常被研讀的劇作，但這不是其名字成為日常用語的原因。\n❌ (C) 最常上演的角色之說非重點，重點在於成為常用詞。\n📚 出處：法國文學常識（don Juan, Tartuffe 成為法語常用詞）",
+   "psg": "A Paris, tout près du Louvre, se trouve le plus célèbre théâtre de l’Hexagone, la Comédie française. A l’origine de ce lieu un homme et sa troupe de comédiens, Jean-Baptiste Poquelin, aussi appelé Molière. Lui-même n’a pas vu la création de la Comédie française, mais elle n’aurait probablement pas vu le jour sans lui, car il a eu une grande importance dans l’histoire du théâtre français. Fils d’un tapissier, Molière est chassé par son père lorsqu’il décide de devenir comédien, un métier considéré alors comme indigne. Pendant 12 ans il est sur les routes avec sa troupe. Il va de ville en ville. D’abord attiré par la tragédie, Molière se spécialise peu à peu dans les pièces comiques. En 1658 c’est enfin le succès: Molière revient à Paris et joue devant le jeune roi Louis XIV. Celui-ci lui offre une salle de théâtre et un revenu régulier. Pendant 15 ans il sera au centre de la scène artistique parisienne. Ses comédies font rire mais ses ennemis sont nombreux, car ses pièces n’hésitent pas à ridiculiser de nombreux personnages: les médecins, les hypocrites, les nobles, les avares. Il meurt sur scène en 1673. Quelques années après les survivants de sa troupe de théâtre fondent la Comédie française. Aujourd’hui Molière est toujours joué fréquemment dans les théâtres français et ses œuvres sont étudiées dans les écoles. Certains de ses personnages sont entrés dans le langage courant: un don Juan par exemple est un séducteur sans scrupules, un Tartuffe est un hypocrite."
   }
  ]
 };

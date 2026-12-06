@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['loc-110-1-a002'] = {
     "deprivation",
     "delegation",
     "dissertation",
-    "distribution請依下文回答第 41 題至第 45 題：Since March 2020, routine childhood immunization services have been disrupted on a global scale that may be"
+    "distribution"
    ],
    "a": 3,
    "exp": "✅ (D) 句意謂天然資源的「分布」並非偶然，須有土地、氣候、海拔等條件配合，故用 distribution。\n❌ (A) deprivation 意為剝奪、匱乏。\n❌ (B) delegation 意為代表團、授權。\n❌ (C) dissertation 意為論文。\n📚 出處：英文；字彙。"
@@ -579,76 +579,71 @@ window.APP_EXAM_PAPERS['loc-110-1-a002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "promotion",
+    "suspension",
+    "sustenance",
+    "persistence"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/110190_301_0107_41.webp"
+   "psg": "Since March 2020, routine childhood immunization services have been disrupted on a global scale that may be unprecedented since the inception of expanded programs on immunization in the 1970s. Fifty-three percent of the 129 countries where data were available reported moderate-to-severe disruptions, or a total 41 of vaccination services during March-April 2020. “Immunization is one of the most powerful and fundamental disease prevention tools in the history of public health,” said Dr. Tedros Adhanom Ghebreyesus, WHO Director-General. “Disruption to immunization programmes from the COVID-19 pandemic 42 to unwind decades of progress against vaccine-preventable diseases like measles.” “At the 4 June Global Vaccine Summit in London, donors will 43 their support to the Vaccine Alliance to sustain and accelerate this lifesaving work in some of the most vulnerable countries. From the bottom of my heart, I urge donors to fully fund the Alliance.” The reasons for disrupted services 44 . Some parents are reluctant to leave home because of restrictions on movement, lack of information or because they fear 45 with the COVID-19 virus. And many health workers are unavailable because of restrictions on travel, or redeployment to COVID response duties, as well as a lack of protective equipment."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "promises",
+    "refers",
+    "threatens",
+    "rejects"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/110190_301_0107_42.webp"
+   "psg": "Since March 2020, routine childhood immunization services have been disrupted on a global scale that may be unprecedented since the inception of expanded programs on immunization in the 1970s. Fifty-three percent of the 129 countries where data were available reported moderate-to-severe disruptions, or a total 41 of vaccination services during March-April 2020. “Immunization is one of the most powerful and fundamental disease prevention tools in the history of public health,” said Dr. Tedros Adhanom Ghebreyesus, WHO Director-General. “Disruption to immunization programmes from the COVID-19 pandemic 42 to unwind decades of progress against vaccine-preventable diseases like measles.” “At the 4 June Global Vaccine Summit in London, donors will 43 their support to the Vaccine Alliance to sustain and accelerate this lifesaving work in some of the most vulnerable countries. From the bottom of my heart, I urge donors to fully fund the Alliance.” The reasons for disrupted services 44 . Some parents are reluctant to leave home because of restrictions on movement, lack of information or because they fear 45 with the COVID-19 virus. And many health workers are unavailable because of restrictions on travel, or redeployment to COVID response duties, as well as a lack of protective equipment."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "denounce",
+    "pledge",
+    "apply",
+    "allow"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/110190_301_0107_43.webp"
+   "psg": "Since March 2020, routine childhood immunization services have been disrupted on a global scale that may be unprecedented since the inception of expanded programs on immunization in the 1970s. Fifty-three percent of the 129 countries where data were available reported moderate-to-severe disruptions, or a total 41 of vaccination services during March-April 2020. “Immunization is one of the most powerful and fundamental disease prevention tools in the history of public health,” said Dr. Tedros Adhanom Ghebreyesus, WHO Director-General. “Disruption to immunization programmes from the COVID-19 pandemic 42 to unwind decades of progress against vaccine-preventable diseases like measles.” “At the 4 June Global Vaccine Summit in London, donors will 43 their support to the Vaccine Alliance to sustain and accelerate this lifesaving work in some of the most vulnerable countries. From the bottom of my heart, I urge donors to fully fund the Alliance.” The reasons for disrupted services 44 . Some parents are reluctant to leave home because of restrictions on movement, lack of information or because they fear 45 with the COVID-19 virus. And many health workers are unavailable because of restrictions on travel, or redeployment to COVID response duties, as well as a lack of protective equipment."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "vary",
+    "defer",
+    "deter",
+    "verify"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/110190_301_0107_44.webp"
+   "psg": "Since March 2020, routine childhood immunization services have been disrupted on a global scale that may be unprecedented since the inception of expanded programs on immunization in the 1970s. Fifty-three percent of the 129 countries where data were available reported moderate-to-severe disruptions, or a total 41 of vaccination services during March-April 2020. “Immunization is one of the most powerful and fundamental disease prevention tools in the history of public health,” said Dr. Tedros Adhanom Ghebreyesus, WHO Director-General. “Disruption to immunization programmes from the COVID-19 pandemic 42 to unwind decades of progress against vaccine-preventable diseases like measles.” “At the 4 June Global Vaccine Summit in London, donors will 43 their support to the Vaccine Alliance to sustain and accelerate this lifesaving work in some of the most vulnerable countries. From the bottom of my heart, I urge donors to fully fund the Alliance.” The reasons for disrupted services 44 . Some parents are reluctant to leave home because of restrictions on movement, lack of information or because they fear 45 with the COVID-19 virus. And many health workers are unavailable because of restrictions on travel, or redeployment to COVID response duties, as well as a lack of protective equipment."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "obsession",
+    "acquaintance",
+    "insurance",
+    "infection"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/110190_301_0107_45.webp"
+   "psg": "Since March 2020, routine childhood immunization services have been disrupted on a global scale that may be unprecedented since the inception of expanded programs on immunization in the 1970s. Fifty-three percent of the 129 countries where data were available reported moderate-to-severe disruptions, or a total 41 of vaccination services during March-April 2020. “Immunization is one of the most powerful and fundamental disease prevention tools in the history of public health,” said Dr. Tedros Adhanom Ghebreyesus, WHO Director-General. “Disruption to immunization programmes from the COVID-19 pandemic 42 to unwind decades of progress against vaccine-preventable diseases like measles.” “At the 4 June Global Vaccine Summit in London, donors will 43 their support to the Vaccine Alliance to sustain and accelerate this lifesaving work in some of the most vulnerable countries. From the bottom of my heart, I urge donors to fully fund the Alliance.” The reasons for disrupted services 44 . Some parents are reluctant to leave home because of restrictions on movement, lack of information or because they fear 45 with the COVID-19 virus. And many health workers are unavailable because of restrictions on travel, or redeployment to COVID response duties, as well as a lack of protective equipment."
   },
   {
    "n": 46,

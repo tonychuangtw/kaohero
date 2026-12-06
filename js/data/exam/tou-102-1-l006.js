@@ -1009,7 +1009,8 @@ window.APP_EXAM_PAPERS['tou-102-1-l006'] = {
     "japonais"
    ],
    "a": 2,
-   "exp": "✅ (C) 補語形容詞須與主詞 Benjamin 的性別一致，Benjamin 為男性，故用陽性單數形式？但本題答案為 chinoise（陰性），係因 « être d’origine + 形容詞 » 中形容詞修飾陰性名詞 origine，故用陰性 chinoise。\n❌ (A) Coréenne 為陰性「韓國的」，國籍錯誤。\n❌ (B) Chinois 雖為陽性且國籍正確，但此處形容詞須配合 origine（陰性），故形式錯誤。\n❌ (D) japonais 為陽性「日本的」，國籍與性數皆不合。\n📚 出處：法語文法（être d’origine + adjectif 的性數配合，配合 origine）"
+   "exp": "✅ (C) 補語形容詞須與主詞 Benjamin 的性別一致，Benjamin 為男性，故用陽性單數形式？但本題答案為 chinoise（陰性），係因 « être d’origine + 形容詞 » 中形容詞修飾陰性名詞 origine，故用陰性 chinoise。\n❌ (A) Coréenne 為陰性「韓國的」，國籍錯誤。\n❌ (B) Chinois 雖為陽性且國籍正確，但此處形容詞須配合 origine（陰性），故形式錯誤。\n❌ (D) japonais 為陽性「日本的」，國籍與性數皆不合。\n📚 出處：法語文法（être d’origine + adjectif 的性數配合，配合 origine）",
+   "psg": "Adopter un enfant a toujours été le rêve le plus cher de Valérie, qui a fini par vaincre les réticences de Julien, son mari. Le hasard dépose à leur porte un petit garçon de trois ans et demi, abandonné par sa famille chinoise. Adoptable? Pas adoptable? Après un an de péripéties, de difficultés et d’angoisses, Valérie, grâce à sa ténacité, trouvera la meilleure solution pour Benjamin. Ce récit émouvant est une double et belle histoire d’amour : celui d’une jeune femme pour un petit garçon perdu, et celui d’un couple au grand coeur pour l’enfant qui lui tombe du ciel et qui devient aussi le sien. Ce livre vrai, qui ne nous cache rien des problèmes et des joies de l’adoption, est un bouleversant message d’espoir."
   },
   {
    "n": 72,
@@ -1023,7 +1024,8 @@ window.APP_EXAM_PAPERS['tou-102-1-l006'] = {
     "odieux"
    ],
    "a": 1,
-   "exp": "✅ (B) 在本題文章中 cher 取其「珍貴的、寶貴的」之意（précieux），而非價錢昂貴。因文章內容未提供，僅能依官方答案判定其語境為「珍貴」。\n❌ (A) coûteux 指「價格高昂的」，是 cher 的常見義，但非本文語境義。\n❌ (C) détestable 意為「可憎的」，與 cher 無關。\n❌ (D) odieux 意為「可惡的」，亦非 cher 之義。\n📚 出處：法語詞彙（cher 的多義：coûteux 昂貴／précieux 珍貴）"
+   "exp": "✅ (B) 在本題文章中 cher 取其「珍貴的、寶貴的」之意（précieux），而非價錢昂貴。因文章內容未提供，僅能依官方答案判定其語境為「珍貴」。\n❌ (A) coûteux 指「價格高昂的」，是 cher 的常見義，但非本文語境義。\n❌ (C) détestable 意為「可憎的」，與 cher 無關。\n❌ (D) odieux 意為「可惡的」，亦非 cher 之義。\n📚 出處：法語詞彙（cher 的多義：coûteux 昂貴／précieux 珍貴）",
+   "psg": "Adopter un enfant a toujours été le rêve le plus cher de Valérie, qui a fini par vaincre les réticences de Julien, son mari. Le hasard dépose à leur porte un petit garçon de trois ans et demi, abandonné par sa famille chinoise. Adoptable? Pas adoptable? Après un an de péripéties, de difficultés et d’angoisses, Valérie, grâce à sa ténacité, trouvera la meilleure solution pour Benjamin. Ce récit émouvant est une double et belle histoire d’amour : celui d’une jeune femme pour un petit garçon perdu, et celui d’un couple au grand coeur pour l’enfant qui lui tombe du ciel et qui devient aussi le sien. Ce livre vrai, qui ne nous cache rien des problèmes et des joies de l’adoption, est un bouleversant message d’espoir."
   },
   {
    "n": 73,
@@ -1037,7 +1039,8 @@ window.APP_EXAM_PAPERS['tou-102-1-l006'] = {
     "l’assurance"
    ],
    "a": 0,
-   "exp": "✅ (A) l’angoisse 意為「焦慮、不安」，與 l’inquiétude（擔憂、不安）義近。\n❌ (B) le courage 意為「勇氣」，與焦慮相反。\n❌ (C) la confiance 意為「信任、自信」，語意相反。\n❌ (D) l’assurance 意為「自信、保證」，亦與焦慮相反。\n📚 出處：法語詞彙（angoisse ＝ inquiétude 焦慮不安）"
+   "exp": "✅ (A) l’angoisse 意為「焦慮、不安」，與 l’inquiétude（擔憂、不安）義近。\n❌ (B) le courage 意為「勇氣」，與焦慮相反。\n❌ (C) la confiance 意為「信任、自信」，語意相反。\n❌ (D) l’assurance 意為「自信、保證」，亦與焦慮相反。\n📚 出處：法語詞彙（angoisse ＝ inquiétude 焦慮不安）",
+   "psg": "Adopter un enfant a toujours été le rêve le plus cher de Valérie, qui a fini par vaincre les réticences de Julien, son mari. Le hasard dépose à leur porte un petit garçon de trois ans et demi, abandonné par sa famille chinoise. Adoptable? Pas adoptable? Après un an de péripéties, de difficultés et d’angoisses, Valérie, grâce à sa ténacité, trouvera la meilleure solution pour Benjamin. Ce récit émouvant est une double et belle histoire d’amour : celui d’une jeune femme pour un petit garçon perdu, et celui d’un couple au grand coeur pour l’enfant qui lui tombe du ciel et qui devient aussi le sien. Ce livre vrai, qui ne nous cache rien des problèmes et des joies de l’adoption, est un bouleversant message d’espoir."
   },
   {
    "n": 74,
@@ -1051,7 +1054,8 @@ window.APP_EXAM_PAPERS['tou-102-1-l006'] = {
     "la mollesse"
    ],
    "a": 2,
-   "exp": "✅ (C) la ténacité 意為「堅持不懈、毅力」，與 la détermination（決心、堅定）義近。\n❌ (A) la liberté 意為「自由」，與堅持有別。\n❌ (B) l’indifférence 意為「冷漠、不在乎」，語意相反。\n❌ (D) la mollesse 意為「軟弱、懈怠」，正是 ténacité 的反義。\n📚 出處：法語詞彙（ténacité ＝ détermination 堅持、毅力）"
+   "exp": "✅ (C) la ténacité 意為「堅持不懈、毅力」，與 la détermination（決心、堅定）義近。\n❌ (A) la liberté 意為「自由」，與堅持有別。\n❌ (B) l’indifférence 意為「冷漠、不在乎」，語意相反。\n❌ (D) la mollesse 意為「軟弱、懈怠」，正是 ténacité 的反義。\n📚 出處：法語詞彙（ténacité ＝ détermination 堅持、毅力）",
+   "psg": "Adopter un enfant a toujours été le rêve le plus cher de Valérie, qui a fini par vaincre les réticences de Julien, son mari. Le hasard dépose à leur porte un petit garçon de trois ans et demi, abandonné par sa famille chinoise. Adoptable? Pas adoptable? Après un an de péripéties, de difficultés et d’angoisses, Valérie, grâce à sa ténacité, trouvera la meilleure solution pour Benjamin. Ce récit émouvant est une double et belle histoire d’amour : celui d’une jeune femme pour un petit garçon perdu, et celui d’un couple au grand coeur pour l’enfant qui lui tombe du ciel et qui devient aussi le sien. Ce livre vrai, qui ne nous cache rien des problèmes et des joies de l’adoption, est un bouleversant message d’espoir."
   },
   {
    "n": 75,
@@ -1065,7 +1069,8 @@ window.APP_EXAM_PAPERS['tou-102-1-l006'] = {
     "le hasard"
    ],
    "a": 3,
-   "exp": "✅ (D) 本題依官方答案為 le hasard（偶然、機緣），指小男孩是偶然被棄於他們家門口。由於題組文章未提供，僅能依答案與題意判斷。\n❌ (A) un messager（使者）文中並未提及。\n❌ (B) le vent（風）非文中人物。\n❌ (C) le facteur（郵差）文中亦未提及。\n📚 出處：法語閱讀理解（le hasard 表偶然機緣）"
+   "exp": "✅ (D) 本題依官方答案為 le hasard（偶然、機緣），指小男孩是偶然被棄於他們家門口。由於題組文章未提供，僅能依答案與題意判斷。\n❌ (A) un messager（使者）文中並未提及。\n❌ (B) le vent（風）非文中人物。\n❌ (C) le facteur（郵差）文中亦未提及。\n📚 出處：法語閱讀理解（le hasard 表偶然機緣）",
+   "psg": "Adopter un enfant a toujours été le rêve le plus cher de Valérie, qui a fini par vaincre les réticences de Julien, son mari. Le hasard dépose à leur porte un petit garçon de trois ans et demi, abandonné par sa famille chinoise. Adoptable? Pas adoptable? Après un an de péripéties, de difficultés et d’angoisses, Valérie, grâce à sa ténacité, trouvera la meilleure solution pour Benjamin. Ce récit émouvant est une double et belle histoire d’amour : celui d’une jeune femme pour un petit garçon perdu, et celui d’un couple au grand coeur pour l’enfant qui lui tombe du ciel et qui devient aussi le sien. Ce livre vrai, qui ne nous cache rien des problèmes et des joies de l’adoption, est un bouleversant message d’espoir."
   },
   {
    "n": 76,

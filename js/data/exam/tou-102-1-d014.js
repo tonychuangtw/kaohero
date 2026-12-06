@@ -937,7 +937,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
     "Tại vì món ăn Việt Nam được chế biến công phu."
    ],
    "a": 2,
-   "exp": "✅ (C) 「Tại vì món ăn Việt Nam luôn được ăn kèm với rau sống và không béo ngậy」：越南菜常搭配生菜且不油膩，故被認為有益健康，最能完整說明原因。\n❌ (A) 「béo ngậy」（油膩）與健康飲食的說法相反。\n❌ (B) 只說「很好吃」，好吃不等於有益健康，未切合題意。\n❌ (D) 「chế biến công phu」（製作費工）與是否健康無直接因果關係。\n📚 出處：越南飲食文化：越南菜以生菜搭配、少油為特色"
+   "exp": "✅ (C) 「Tại vì món ăn Việt Nam luôn được ăn kèm với rau sống và không béo ngậy」：越南菜常搭配生菜且不油膩，故被認為有益健康，最能完整說明原因。\n❌ (A) 「béo ngậy」（油膩）與健康飲食的說法相反。\n❌ (B) 只說「很好吃」，好吃不等於有益健康，未切合題意。\n❌ (D) 「chế biến công phu」（製作費工）與是否健康無直接因果關係。\n📚 出處：越南飲食文化：越南菜以生菜搭配、少油為特色",
+   "psg": "Nhiều người cho rằng món ăn Việt Nam rất ngon và tốt cho sức khỏe, vì món ăn Việt Nam luôn được ăn kèm với rau sống và không béo ngậy. Món ăn Việt Nam được chế biến rất công phu, người Việt Nam khi nấu ăn thường dùng gia vị nước mắm. Tuy là nhiều người cho rằng nước mắm có mùi tanh của cá, nhưng nếu không có nước mắm thì món ăn Việt Nam sẽ trở nên không ngon. Nước mắm được làm từ cá, vì vậy thành phần dinh dưỡng của nước mắm rất cần thiết cho con người. Nếu có dịp đến thành phố Đài Bắc bạn có thể thưởng thức các món ăn ngon Việt Nam tại những nhà hàng và tiệm ăn Việt Nam. Những món ăn Việt Nam mà được nhiều người yêu thích nhất là phở bò, mì gà, gỏi cuốn và chả giò chiên v...v."
   },
   {
    "n": 67,
@@ -951,7 +952,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
     "Nước trái cây."
    ],
    "a": 1,
-   "exp": "✅ (B) 越南人烹調時最常使用的調味料是「nước mắm」（魚露），為越南料理的代表性調味品。\n❌ (A) 「Nước tương」是醬油，中式料理常用，非越南菜最具代表性的調味料。\n❌ (C) 「Nước mía」是甘蔗汁，屬飲料而非烹調調味料。\n❌ (D) 「Nước trái cây」是果汁，亦為飲品，不用於烹調調味。\n📚 出處：越南飲食文化：魚露（nước mắm）為越南料理核心調味"
+   "exp": "✅ (B) 越南人烹調時最常使用的調味料是「nước mắm」（魚露），為越南料理的代表性調味品。\n❌ (A) 「Nước tương」是醬油，中式料理常用，非越南菜最具代表性的調味料。\n❌ (C) 「Nước mía」是甘蔗汁，屬飲料而非烹調調味料。\n❌ (D) 「Nước trái cây」是果汁，亦為飲品，不用於烹調調味。\n📚 出處：越南飲食文化：魚露（nước mắm）為越南料理核心調味",
+   "psg": "Nhiều người cho rằng món ăn Việt Nam rất ngon và tốt cho sức khỏe, vì món ăn Việt Nam luôn được ăn kèm với rau sống và không béo ngậy. Món ăn Việt Nam được chế biến rất công phu, người Việt Nam khi nấu ăn thường dùng gia vị nước mắm. Tuy là nhiều người cho rằng nước mắm có mùi tanh của cá, nhưng nếu không có nước mắm thì món ăn Việt Nam sẽ trở nên không ngon. Nước mắm được làm từ cá, vì vậy thành phần dinh dưỡng của nước mắm rất cần thiết cho con người. Nếu có dịp đến thành phố Đài Bắc bạn có thể thưởng thức các món ăn ngon Việt Nam tại những nhà hàng và tiệm ăn Việt Nam. Những món ăn Việt Nam mà được nhiều người yêu thích nhất là phở bò, mì gà, gỏi cuốn và chả giò chiên v...v."
   },
   {
    "n": 68,
@@ -965,7 +967,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
     "Cá."
    ],
    "a": 3,
-   "exp": "✅ (D) 魚露（nước mắm）的營養成分主要來自「cá」（魚），以魚鹽發酵製成，故選 D。\n❌ (A) 「Đậu」（豆）是製作醬油等的原料，非魚露主要來源。\n❌ (B) 「Tôm」（蝦）可製蝦醬，但非魚露的主要成分。\n❌ (C) 「Thịt」（肉）不用於製作魚露。\n📚 出處：越南飲食文化：魚露以魚加鹽發酵製成，營養源自魚類"
+   "exp": "✅ (D) 魚露（nước mắm）的營養成分主要來自「cá」（魚），以魚鹽發酵製成，故選 D。\n❌ (A) 「Đậu」（豆）是製作醬油等的原料，非魚露主要來源。\n❌ (B) 「Tôm」（蝦）可製蝦醬，但非魚露的主要成分。\n❌ (C) 「Thịt」（肉）不用於製作魚露。\n📚 出處：越南飲食文化：魚露以魚加鹽發酵製成，營養源自魚類",
+   "psg": "Nhiều người cho rằng món ăn Việt Nam rất ngon và tốt cho sức khỏe, vì món ăn Việt Nam luôn được ăn kèm với rau sống và không béo ngậy. Món ăn Việt Nam được chế biến rất công phu, người Việt Nam khi nấu ăn thường dùng gia vị nước mắm. Tuy là nhiều người cho rằng nước mắm có mùi tanh của cá, nhưng nếu không có nước mắm thì món ăn Việt Nam sẽ trở nên không ngon. Nước mắm được làm từ cá, vì vậy thành phần dinh dưỡng của nước mắm rất cần thiết cho con người. Nếu có dịp đến thành phố Đài Bắc bạn có thể thưởng thức các món ăn ngon Việt Nam tại những nhà hàng và tiệm ăn Việt Nam. Những món ăn Việt Nam mà được nhiều người yêu thích nhất là phở bò, mì gà, gỏi cuốn và chả giò chiên v...v."
   },
   {
    "n": 69,
@@ -979,7 +982,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
     "Tại vì người Đài Bắc thích nhà hàng Việt Nam."
    ],
    "a": 0,
-   "exp": "✅ (A) 台北能吃到越南菜的原因是「在台北有許多越南餐廳與小吃店」（có nhiều nhà hàng và tiệm ăn Việt Nam），直接說明供應來源。\n❌ (B) 只說台北人喜歡吃越南菜，並不能說明「為何吃得到」。\n❌ (C) 只說台北有很多餐廳，未點出是越南餐廳，回答不精確。\n❌ (D) 「喜歡越南餐廳」不等於實際上吃得到越南菜，因果不成立。\n📚 出處：越南語閱讀理解：越南餐飲在台灣之分布"
+   "exp": "✅ (A) 台北能吃到越南菜的原因是「在台北有許多越南餐廳與小吃店」（có nhiều nhà hàng và tiệm ăn Việt Nam），直接說明供應來源。\n❌ (B) 只說台北人喜歡吃越南菜，並不能說明「為何吃得到」。\n❌ (C) 只說台北有很多餐廳，未點出是越南餐廳，回答不精確。\n❌ (D) 「喜歡越南餐廳」不等於實際上吃得到越南菜，因果不成立。\n📚 出處：越南語閱讀理解：越南餐飲在台灣之分布",
+   "psg": "Nhiều người cho rằng món ăn Việt Nam rất ngon và tốt cho sức khỏe, vì món ăn Việt Nam luôn được ăn kèm với rau sống và không béo ngậy. Món ăn Việt Nam được chế biến rất công phu, người Việt Nam khi nấu ăn thường dùng gia vị nước mắm. Tuy là nhiều người cho rằng nước mắm có mùi tanh của cá, nhưng nếu không có nước mắm thì món ăn Việt Nam sẽ trở nên không ngon. Nước mắm được làm từ cá, vì vậy thành phần dinh dưỡng của nước mắm rất cần thiết cho con người. Nếu có dịp đến thành phố Đài Bắc bạn có thể thưởng thức các món ăn ngon Việt Nam tại những nhà hàng và tiệm ăn Việt Nam. Những món ăn Việt Nam mà được nhiều người yêu thích nhất là phở bò, mì gà, gỏi cuốn và chả giò chiên v...v."
   },
   {
    "n": 70,
@@ -993,7 +997,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
     "Phở dê."
    ],
    "a": 2,
-   "exp": "✅ (C) 越南料理中最廣受喜愛、最具代表性的是「Phở bò」（牛肉河粉），故選 C。\n❌ (A) 「Cà phê」（咖啡）是飲品，非「món ăn」（菜餚）。\n❌ (B) 「Canh chua」（酸湯）是越南菜之一，但名氣與普遍受歡迎程度不及牛肉河粉。\n❌ (D) 「Phở dê」（羊肉河粉）並非越南代表性菜餚，越南常見為牛肉或雞肉河粉。\n📚 出處：越南飲食文化：牛肉河粉（phở bò）為越南國菜代表"
+   "exp": "✅ (C) 越南料理中最廣受喜愛、最具代表性的是「Phở bò」（牛肉河粉），故選 C。\n❌ (A) 「Cà phê」（咖啡）是飲品，非「món ăn」（菜餚）。\n❌ (B) 「Canh chua」（酸湯）是越南菜之一，但名氣與普遍受歡迎程度不及牛肉河粉。\n❌ (D) 「Phở dê」（羊肉河粉）並非越南代表性菜餚，越南常見為牛肉或雞肉河粉。\n📚 出處：越南飲食文化：牛肉河粉（phở bò）為越南國菜代表",
+   "psg": "Nhiều người cho rằng món ăn Việt Nam rất ngon và tốt cho sức khỏe, vì món ăn Việt Nam luôn được ăn kèm với rau sống và không béo ngậy. Món ăn Việt Nam được chế biến rất công phu, người Việt Nam khi nấu ăn thường dùng gia vị nước mắm. Tuy là nhiều người cho rằng nước mắm có mùi tanh của cá, nhưng nếu không có nước mắm thì món ăn Việt Nam sẽ trở nên không ngon. Nước mắm được làm từ cá, vì vậy thành phần dinh dưỡng của nước mắm rất cần thiết cho con người. Nếu có dịp đến thành phố Đài Bắc bạn có thể thưởng thức các món ăn ngon Việt Nam tại những nhà hàng và tiệm ăn Việt Nam. Những món ăn Việt Nam mà được nhiều người yêu thích nhất là phở bò, mì gà, gỏi cuốn và chả giò chiên v...v."
   },
   {
    "n": 71,
@@ -1007,7 +1012,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
     "Phương tiện giao thông ở Đài Bắc hiện đại hơn."
    ],
    "a": 1,
-   "exp": "✅ (B) 「Phương tiện giao thông ở Đài Bắc có nhiều loại tiện lợi và hiện đại」：台北交通工具種類多樣、便利且現代化，敘述最完整。\n❌ (A) 只說台北有很多交通工具，未描述其便利與現代之特質，不夠完整。\n❌ (C) 只說「較便利」，缺少「多樣、現代」之完整描述。\n❌ (D) 只說「較現代」，同樣不夠完整。\n📚 出處：越南語閱讀理解：台北交通運輸概況"
+   "exp": "✅ (B) 「Phương tiện giao thông ở Đài Bắc có nhiều loại tiện lợi và hiện đại」：台北交通工具種類多樣、便利且現代化，敘述最完整。\n❌ (A) 只說台北有很多交通工具，未描述其便利與現代之特質，不夠完整。\n❌ (C) 只說「較便利」，缺少「多樣、現代」之完整描述。\n❌ (D) 只說「較現代」，同樣不夠完整。\n📚 出處：越南語閱讀理解：台北交通運輸概況",
+   "psg": "Thành phố Đài Bắc là một thành phố có đủ loại phương tiện giao thông tiện lợi và hiện đại. Khi sống ở thành phố Đài Bắc bạn có thể đi làm, đi học, hoặc đi chơi v...v bằng các phương tiện giao thông công cộng như xe buýt, xe điện ngầm, xe tắc xi, xe lửa hay tàu cao tốc. Các phương tiện giao thông này có một hệ thống phục vụ rất tốt và tiện nghi. Bạn có thể dùng thẻ EasyCard để trả tiền khi đi xe. Nếu bạn không muốn đi xe công cộng thì có thể thuê xe đạp để chạy trong thành phố, vừa tốt cho môi trường lại vừa tốt cho sức khỏe. Việc thuê xe đạp và hoàn trả xe hoàn toàn tự động, vì vậy sẽ không mất nhiều thời gian của bạn. Tuy nhiên người Đài Bắc cũng rất thích tự lái xe, vì vậy giao thông ở Đài Bắc đôi khi bị ùn tắc."
   },
   {
    "n": 72,
@@ -1021,7 +1027,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
     "Bạn có thể sử dụng xe buýt, xe điện ngầm, xe tắc xi, xe lửa hay tàu cao tốc."
    ],
    "a": 3,
-   "exp": "✅ (D) 在台北可使用的公共運輸包括公車、捷運、計程車、火車及高鐵，「xe buýt, xe điện ngầm, xe tắc xi, xe lửa hay tàu cao tốc」最完整。\n❌ (A) 只列公車與計程車，遺漏捷運、火車、高鐵。\n❌ (B) 只列公車與捷運，遺漏計程車、火車、高鐵。\n❌ (C) 只列捷運、火車與計程車，遺漏公車及高鐵。\n📚 出處：越南語閱讀理解：台北大眾運輸工具種類"
+   "exp": "✅ (D) 在台北可使用的公共運輸包括公車、捷運、計程車、火車及高鐵，「xe buýt, xe điện ngầm, xe tắc xi, xe lửa hay tàu cao tốc」最完整。\n❌ (A) 只列公車與計程車，遺漏捷運、火車、高鐵。\n❌ (B) 只列公車與捷運，遺漏計程車、火車、高鐵。\n❌ (C) 只列捷運、火車與計程車，遺漏公車及高鐵。\n📚 出處：越南語閱讀理解：台北大眾運輸工具種類",
+   "psg": "Thành phố Đài Bắc là một thành phố có đủ loại phương tiện giao thông tiện lợi và hiện đại. Khi sống ở thành phố Đài Bắc bạn có thể đi làm, đi học, hoặc đi chơi v...v bằng các phương tiện giao thông công cộng như xe buýt, xe điện ngầm, xe tắc xi, xe lửa hay tàu cao tốc. Các phương tiện giao thông này có một hệ thống phục vụ rất tốt và tiện nghi. Bạn có thể dùng thẻ EasyCard để trả tiền khi đi xe. Nếu bạn không muốn đi xe công cộng thì có thể thuê xe đạp để chạy trong thành phố, vừa tốt cho môi trường lại vừa tốt cho sức khỏe. Việc thuê xe đạp và hoàn trả xe hoàn toàn tự động, vì vậy sẽ không mất nhiều thời gian của bạn. Tuy nhiên người Đài Bắc cũng rất thích tự lái xe, vì vậy giao thông ở Đài Bắc đôi khi bị ùn tắc."
   },
   {
    "n": 73,
@@ -1035,7 +1042,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
     "Xe ô tô."
    ],
    "a": 0,
-   "exp": "✅ (A) 除大眾運輸外，在台北市區可租借「xe đạp」（自行車，即 YouBike）代步，故選 A。\n❌ (B) 「Xe máy」（機車）在台北多為私人持有，並無普遍之市區租借制度。\n❌ (C) 「Xe xích lô」（三輪車）並非台北市區常見之租借交通工具。\n❌ (D) 「Xe ô tô」（汽車）可租賃但非本題所指之市區短程代步工具。\n📚 出處：越南語閱讀理解：台北公共自行車（YouBike）租借"
+   "exp": "✅ (A) 除大眾運輸外，在台北市區可租借「xe đạp」（自行車，即 YouBike）代步，故選 A。\n❌ (B) 「Xe máy」（機車）在台北多為私人持有，並無普遍之市區租借制度。\n❌ (C) 「Xe xích lô」（三輪車）並非台北市區常見之租借交通工具。\n❌ (D) 「Xe ô tô」（汽車）可租賃但非本題所指之市區短程代步工具。\n📚 出處：越南語閱讀理解：台北公共自行車（YouBike）租借",
+   "psg": "Thành phố Đài Bắc là một thành phố có đủ loại phương tiện giao thông tiện lợi và hiện đại. Khi sống ở thành phố Đài Bắc bạn có thể đi làm, đi học, hoặc đi chơi v...v bằng các phương tiện giao thông công cộng như xe buýt, xe điện ngầm, xe tắc xi, xe lửa hay tàu cao tốc. Các phương tiện giao thông này có một hệ thống phục vụ rất tốt và tiện nghi. Bạn có thể dùng thẻ EasyCard để trả tiền khi đi xe. Nếu bạn không muốn đi xe công cộng thì có thể thuê xe đạp để chạy trong thành phố, vừa tốt cho môi trường lại vừa tốt cho sức khỏe. Việc thuê xe đạp và hoàn trả xe hoàn toàn tự động, vì vậy sẽ không mất nhiều thời gian của bạn. Tuy nhiên người Đài Bắc cũng rất thích tự lái xe, vì vậy giao thông ở Đài Bắc đôi khi bị ùn tắc."
   },
   {
    "n": 74,
@@ -1049,7 +1057,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
     "Đi xe đạp có ích lợi và tốt cho mọi người."
    ],
    "a": 2,
-   "exp": "✅ (C) 「Đi xe đạp vừa tốt cho môi trường lại vừa tốt cho sức khỏe」：騎自行車既環保（不排廢氣）又有益健康（運動），兩者兼具。\n❌ (A) 只說對環境好，遺漏對健康的好處。\n❌ (B) 只說對健康好，遺漏對環境的好處。\n❌ (D) 「tốt cho mọi người」敘述含糊，未具體點出環保與健康兩項益處。\n📚 出處：越南語閱讀理解：自行車之環保與健康效益"
+   "exp": "✅ (C) 「Đi xe đạp vừa tốt cho môi trường lại vừa tốt cho sức khỏe」：騎自行車既環保（不排廢氣）又有益健康（運動），兩者兼具。\n❌ (A) 只說對環境好，遺漏對健康的好處。\n❌ (B) 只說對健康好，遺漏對環境的好處。\n❌ (D) 「tốt cho mọi người」敘述含糊，未具體點出環保與健康兩項益處。\n📚 出處：越南語閱讀理解：自行車之環保與健康效益",
+   "psg": "Thành phố Đài Bắc là một thành phố có đủ loại phương tiện giao thông tiện lợi và hiện đại. Khi sống ở thành phố Đài Bắc bạn có thể đi làm, đi học, hoặc đi chơi v...v bằng các phương tiện giao thông công cộng như xe buýt, xe điện ngầm, xe tắc xi, xe lửa hay tàu cao tốc. Các phương tiện giao thông này có một hệ thống phục vụ rất tốt và tiện nghi. Bạn có thể dùng thẻ EasyCard để trả tiền khi đi xe. Nếu bạn không muốn đi xe công cộng thì có thể thuê xe đạp để chạy trong thành phố, vừa tốt cho môi trường lại vừa tốt cho sức khỏe. Việc thuê xe đạp và hoàn trả xe hoàn toàn tự động, vì vậy sẽ không mất nhiều thời gian của bạn. Tuy nhiên người Đài Bắc cũng rất thích tự lái xe, vì vậy giao thông ở Đài Bắc đôi khi bị ùn tắc."
   },
   {
    "n": 75,
@@ -1063,7 +1072,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
     "Tại vì Đài Bắc quá nhiều người."
    ],
    "a": 1,
-   "exp": "✅ (B) 「Tại vì xe cộ nhiều và nhiều người thích tự lái xe」：車輛多且許多人偏好自行開車，是台北交通壅塞的主因。\n❌ (A) 大眾運輸工具多反有助紓解車流，不會造成壅塞。\n❌ (C) 台北面積小並非壅塞的根本原因，敘述過於簡化。\n❌ (D) 只說人口多，未點出車輛與自駕偏好之關鍵因素。\n📚 出處：越南語閱讀理解：台北交通壅塞成因"
+   "exp": "✅ (B) 「Tại vì xe cộ nhiều và nhiều người thích tự lái xe」：車輛多且許多人偏好自行開車，是台北交通壅塞的主因。\n❌ (A) 大眾運輸工具多反有助紓解車流，不會造成壅塞。\n❌ (C) 台北面積小並非壅塞的根本原因，敘述過於簡化。\n❌ (D) 只說人口多，未點出車輛與自駕偏好之關鍵因素。\n📚 出處：越南語閱讀理解：台北交通壅塞成因",
+   "psg": "Thành phố Đài Bắc là một thành phố có đủ loại phương tiện giao thông tiện lợi và hiện đại. Khi sống ở thành phố Đài Bắc bạn có thể đi làm, đi học, hoặc đi chơi v...v bằng các phương tiện giao thông công cộng như xe buýt, xe điện ngầm, xe tắc xi, xe lửa hay tàu cao tốc. Các phương tiện giao thông này có một hệ thống phục vụ rất tốt và tiện nghi. Bạn có thể dùng thẻ EasyCard để trả tiền khi đi xe. Nếu bạn không muốn đi xe công cộng thì có thể thuê xe đạp để chạy trong thành phố, vừa tốt cho môi trường lại vừa tốt cho sức khỏe. Việc thuê xe đạp và hoàn trả xe hoàn toàn tự động, vì vậy sẽ không mất nhiều thời gian của bạn. Tuy nhiên người Đài Bắc cũng rất thích tự lái xe, vì vậy giao thông ở Đài Bắc đôi khi bị ùn tắc."
   },
   {
    "n": 76,
@@ -1077,7 +1087,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
     "Không phải, ngày nay phụ nữ thích nam giới mua sắm."
    ],
    "a": 1,
-   "exp": "✅ (B) 「Không phải, ngày nay nam giới cũng thích đi mua sắm」：購物並非女性專屬，現今男性也喜歡購物，故選 B。\n❌ (A) 認為只有女性喜歡購物，是過時且不符現況的刻板印象。\n❌ (C) 同樣以「女性只喜歡購物」回應，觀念偏狹。\n❌ (D) 「phụ nữ thích nam giới mua sắm」（女性喜歡男性去購物）語意偏離問題核心，答非所問。\n📚 出處：越南語閱讀理解：現代購物行為與性別角色變遷"
+   "exp": "✅ (B) 「Không phải, ngày nay nam giới cũng thích đi mua sắm」：購物並非女性專屬，現今男性也喜歡購物，故選 B。\n❌ (A) 認為只有女性喜歡購物，是過時且不符現況的刻板印象。\n❌ (C) 同樣以「女性只喜歡購物」回應，觀念偏狹。\n❌ (D) 「phụ nữ thích nam giới mua sắm」（女性喜歡男性去購物）語意偏離問題核心，答非所問。\n📚 出處：越南語閱讀理解：現代購物行為與性別角色變遷",
+   "psg": "Trước đây mua sắm là một việc mà phụ nữ thường làm những khi rảnh rỗi. Ở Đài Loan việc mua sắm không chỉ dành riêng cho phụ nữ, ngày nay nam giới cũng rất thích đi mua sắm, họ thường đi mua sắm với người nhà vào ngày nghỉ hay những dịp lễ Tết. Ở Đài Loan có rất nhiều cửa hàng bách hoá, cửa hàng bán sỉ, siêu thị lớn nhỏ trong các thành phố lớn, người ta có nhiều sự lựa chọn trong việc mua sắm. Khi đi mua sắm bạn có thể trả tiền mặt, cà thẻ tín dụng, thẻ tiền mặt v...v, người phục vụ tại các cửa hàng bách hoá hay siêu thị luôn luôn niềm nở với bạn. Khi mua sắm tại những nơi này nếu bạn không hài lòng về một mặt hàng nào đó thì có thể trả lại hàng trong vòng 7 ngày đến 30 ngày tùy theo các hệ thống cửa hàng khác nhau."
   },
   {
    "n": 77,
@@ -1091,7 +1102,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
     "Các khu hẻo lánh."
    ],
    "a": 0,
-   "exp": "✅ (A) 百貨公司與批發商店多位於「các thành phố lớn」（各大城市），因人潮與商業機能集中，故選 A。\n❌ (B) 小城市商業規模有限，百貨與批發店較少。\n❌ (C) 山區以自然景觀為主，非百貨批發業聚集地。\n❌ (D) 偏遠地區人口稀少，不符百貨與批發店設點條件。\n📚 出處：越南語閱讀理解：台灣百貨與批發業之區位分布"
+   "exp": "✅ (A) 百貨公司與批發商店多位於「các thành phố lớn」（各大城市），因人潮與商業機能集中，故選 A。\n❌ (B) 小城市商業規模有限，百貨與批發店較少。\n❌ (C) 山區以自然景觀為主，非百貨批發業聚集地。\n❌ (D) 偏遠地區人口稀少，不符百貨與批發店設點條件。\n📚 出處：越南語閱讀理解：台灣百貨與批發業之區位分布",
+   "psg": "Trước đây mua sắm là một việc mà phụ nữ thường làm những khi rảnh rỗi. Ở Đài Loan việc mua sắm không chỉ dành riêng cho phụ nữ, ngày nay nam giới cũng rất thích đi mua sắm, họ thường đi mua sắm với người nhà vào ngày nghỉ hay những dịp lễ Tết. Ở Đài Loan có rất nhiều cửa hàng bách hoá, cửa hàng bán sỉ, siêu thị lớn nhỏ trong các thành phố lớn, người ta có nhiều sự lựa chọn trong việc mua sắm. Khi đi mua sắm bạn có thể trả tiền mặt, cà thẻ tín dụng, thẻ tiền mặt v...v, người phục vụ tại các cửa hàng bách hoá hay siêu thị luôn luôn niềm nở với bạn. Khi mua sắm tại những nơi này nếu bạn không hài lòng về một mặt hàng nào đó thì có thể trả lại hàng trong vòng 7 ngày đến 30 ngày tùy theo các hệ thống cửa hàng khác nhau."
   },
   {
    "n": 78,
@@ -1105,7 +1117,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
     "Thẻ ra vào cổng."
    ],
    "a": 2,
-   "exp": "✅ (C) 在百貨公司購物除現金外，可用「thẻ tín dụng」（信用卡）付款，故選 C。\n❌ (A) 「Thẻ nhân viên」（員工證）是識別證，非付款工具。\n❌ (B) 「Thẻ điện thoại」（電話卡）用於儲值通話，不能購物付款。\n❌ (D) 「Thẻ ra vào cổng」（門禁卡）用於進出管制，非支付方式。\n📚 出處：越南語閱讀理解：百貨公司付款方式"
+   "exp": "✅ (C) 在百貨公司購物除現金外，可用「thẻ tín dụng」（信用卡）付款，故選 C。\n❌ (A) 「Thẻ nhân viên」（員工證）是識別證，非付款工具。\n❌ (B) 「Thẻ điện thoại」（電話卡）用於儲值通話，不能購物付款。\n❌ (D) 「Thẻ ra vào cổng」（門禁卡）用於進出管制，非支付方式。\n📚 出處：越南語閱讀理解：百貨公司付款方式",
+   "psg": "Trước đây mua sắm là một việc mà phụ nữ thường làm những khi rảnh rỗi. Ở Đài Loan việc mua sắm không chỉ dành riêng cho phụ nữ, ngày nay nam giới cũng rất thích đi mua sắm, họ thường đi mua sắm với người nhà vào ngày nghỉ hay những dịp lễ Tết. Ở Đài Loan có rất nhiều cửa hàng bách hoá, cửa hàng bán sỉ, siêu thị lớn nhỏ trong các thành phố lớn, người ta có nhiều sự lựa chọn trong việc mua sắm. Khi đi mua sắm bạn có thể trả tiền mặt, cà thẻ tín dụng, thẻ tiền mặt v...v, người phục vụ tại các cửa hàng bách hoá hay siêu thị luôn luôn niềm nở với bạn. Khi mua sắm tại những nơi này nếu bạn không hài lòng về một mặt hàng nào đó thì có thể trả lại hàng trong vòng 7 ngày đến 30 ngày tùy theo các hệ thống cửa hàng khác nhau."
   },
   {
    "n": 79,
@@ -1119,7 +1132,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
     "Họ rất niềm nở."
    ],
    "a": 3,
-   "exp": "✅ (D) 「Họ rất niềm nở」：百貨公司、批發店與超市的店員服務態度十分親切殷勤，故選 D。\n❌ (A) 「Hài lòng」（滿意）是顧客的感受，非描述店員服務態度。\n❌ (B) 「Không hài lòng lắm」（不太滿意）同樣是顧客感受，且語意否定，不合。\n❌ (C) 「Không niềm nở lắm」（不太親切）與台灣服務業殷切待客之實況相反。\n📚 出處：越南語閱讀理解：台灣商店服務態度"
+   "exp": "✅ (D) 「Họ rất niềm nở」：百貨公司、批發店與超市的店員服務態度十分親切殷勤，故選 D。\n❌ (A) 「Hài lòng」（滿意）是顧客的感受，非描述店員服務態度。\n❌ (B) 「Không hài lòng lắm」（不太滿意）同樣是顧客感受，且語意否定，不合。\n❌ (C) 「Không niềm nở lắm」（不太親切）與台灣服務業殷切待客之實況相反。\n📚 出處：越南語閱讀理解：台灣商店服務態度",
+   "psg": "Trước đây mua sắm là một việc mà phụ nữ thường làm những khi rảnh rỗi. Ở Đài Loan việc mua sắm không chỉ dành riêng cho phụ nữ, ngày nay nam giới cũng rất thích đi mua sắm, họ thường đi mua sắm với người nhà vào ngày nghỉ hay những dịp lễ Tết. Ở Đài Loan có rất nhiều cửa hàng bách hoá, cửa hàng bán sỉ, siêu thị lớn nhỏ trong các thành phố lớn, người ta có nhiều sự lựa chọn trong việc mua sắm. Khi đi mua sắm bạn có thể trả tiền mặt, cà thẻ tín dụng, thẻ tiền mặt v...v, người phục vụ tại các cửa hàng bách hoá hay siêu thị luôn luôn niềm nở với bạn. Khi mua sắm tại những nơi này nếu bạn không hài lòng về một mặt hàng nào đó thì có thể trả lại hàng trong vòng 7 ngày đến 30 ngày tùy theo các hệ thống cửa hàng khác nhau."
   },
   {
    "n": 80,
@@ -1133,7 +1147,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
     "Trong vòng 10 ngày đến 20 ngày."
    ],
    "a": 2,
-   "exp": "✅ (C) 「Trong vòng 7 ngày đến 30 ngày」：依各賣場退換貨制度不同，不滿意之商品通常可在7至30天內退貨，故選 C。\n❌ (A) 3至20天並非一般退貨期限之常見敘述。\n❌ (B) 5至30天亦非本題所述之期間。\n❌ (D) 10至20天同樣不符題意所述之範圍。\n📚 出處：越南語閱讀理解：台灣商店退換貨期限制度"
+   "exp": "✅ (C) 「Trong vòng 7 ngày đến 30 ngày」：依各賣場退換貨制度不同，不滿意之商品通常可在7至30天內退貨，故選 C。\n❌ (A) 3至20天並非一般退貨期限之常見敘述。\n❌ (B) 5至30天亦非本題所述之期間。\n❌ (D) 10至20天同樣不符題意所述之範圍。\n📚 出處：越南語閱讀理解：台灣商店退換貨期限制度",
+   "psg": "Trước đây mua sắm là một việc mà phụ nữ thường làm những khi rảnh rỗi. Ở Đài Loan việc mua sắm không chỉ dành riêng cho phụ nữ, ngày nay nam giới cũng rất thích đi mua sắm, họ thường đi mua sắm với người nhà vào ngày nghỉ hay những dịp lễ Tết. Ở Đài Loan có rất nhiều cửa hàng bách hoá, cửa hàng bán sỉ, siêu thị lớn nhỏ trong các thành phố lớn, người ta có nhiều sự lựa chọn trong việc mua sắm. Khi đi mua sắm bạn có thể trả tiền mặt, cà thẻ tín dụng, thẻ tiền mặt v...v, người phục vụ tại các cửa hàng bách hoá hay siêu thị luôn luôn niềm nở với bạn. Khi mua sắm tại những nơi này nếu bạn không hài lòng về một mặt hàng nào đó thì có thể trả lại hàng trong vòng 7 ngày đến 30 ngày tùy theo các hệ thống cửa hàng khác nhau."
   }
  ]
 };

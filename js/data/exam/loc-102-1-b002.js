@@ -657,7 +657,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
     "The kind of food this person consumes.",
     "The amount of food one consumes.",
     "Whether one has an inclination for diabetes or not.",
-    "The genes inherited from one’s family.Most visitors land at Taiwan Taoyuan International Airport and drive to Taipei, where they spend a few days in the"
+    "The genes inherited from one’s family."
    ],
    "a": 3,
    "psg": "For many, summer is the time to shed the extra pounds piled on all winter. But for some of those trying to lose weight, there’s often this one spot on their body that just won’t let go of that fat. It turns out there’s a genetic reason for this and the information is proving helpful to researchers trying to learn who is at risk for diabetes. Dr. Ronald Kahn, president of Boston’s Joslin Diabetes Center, says the research stems from basic questions people ask of him. He explains, “People ask me as a diabetes and obesity expert, … ‘Doctor, why is it that when I gain weight it always goes to my belly?’ Or, ‘When I lose weight my face gets thin and my hips stay big?’” Kahn and his team have identified genes that match up to where our bodies store fat. Kahn said fat location is an important risk factor in developing diabetes. He said, “When fat is inter-abdominal—that is, inside our bellies, the so-called beer belly type of obesity—this fat creates more insulin resistance. And remember that insulin is the major hormone that controls our blood sugar.” He said doctors might one day be able to analyze someone’s genes and warn those with the greatest disposition for large bellies. 閱讀上文，回答第 43 題至第 46 題",
@@ -667,65 +667,61 @@ window.APP_EXAM_PAPERS['loc-102-1-b002'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 47 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "distributed",
+    "contributed",
+    "covered",
+    "recovered"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/102190_401_0205_47.webp",
-   "exp": "✅ (C) be covered with 為固定用法，指「布滿、覆蓋著」偏遠的森林山脈，語意與搭配均正確。\n❌ (A) distributed 指分配、分布，不與 with 搭配作此用法。\n❌ (B) contributed 指貢獻，語意不合。\n❌ (D) recovered 指復原、尋回，語意不合。\n📚 出處：動詞片語 be covered with"
+   "exp": "✅ (C) be covered with 為固定用法，指「布滿、覆蓋著」偏遠的森林山脈，語意與搭配均正確。\n❌ (A) distributed 指分配、分布，不與 with 搭配作此用法。\n❌ (B) contributed 指貢獻，語意不合。\n❌ (D) recovered 指復原、尋回，語意不合。\n📚 出處：動詞片語 be covered with",
+   "psg": "Most visitors land at Taiwan Taoyuan International Airport and drive to Taipei, where they spend a few days in the city’s perpetual gray haze. But Taipei and the industrial west coast are only a small part of Taiwan. The rest of the island is 47 with remote, forested mountains, which are laced with hundreds of hiking trails. Trekking in Taiwan is not for the fainthearted. The Central Mountain Range is steep and wild. Summer thunderstorms rise unseen, temperatures can drop below zero, and facilities are few and far between. But for those willing to carry their own gear, the treks are 48 the most beautiful in Asia. The top hikes in Taiwan—on Chilai Ridge and Yushan—require a reasonable level of 49 and the proper equipment, including a tent and a stove, food and water, a sleeping bag, good boots and warm clothes. It sounds ideal—get out of Taipei, see the mountains, and spend a few days in the fresh air. However, there is one thing you have to attend to. The government requires hikers to have mountain 50 , which in turn necessitates a group of three and a guide."
   },
   {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 48 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "at",
+    "during",
+    "between",
+    "among"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/102190_401_0205_48.webp",
-   "exp": "✅ (D) among the most beautiful 表示「屬於最美的之列」，用於三者以上的群體，符合文意。\n❌ (A) at 不與最高級作此搭配。\n❌ (B) during 表期間，語意不合。\n❌ (C) between 用於兩者之間。\n📚 出處：among＋最高級的用法"
+   "exp": "✅ (D) among the most beautiful 表示「屬於最美的之列」，用於三者以上的群體，符合文意。\n❌ (A) at 不與最高級作此搭配。\n❌ (B) during 表期間，語意不合。\n❌ (C) between 用於兩者之間。\n📚 出處：among＋最高級的用法",
+   "psg": "Most visitors land at Taiwan Taoyuan International Airport and drive to Taipei, where they spend a few days in the city’s perpetual gray haze. But Taipei and the industrial west coast are only a small part of Taiwan. The rest of the island is 47 with remote, forested mountains, which are laced with hundreds of hiking trails. Trekking in Taiwan is not for the fainthearted. The Central Mountain Range is steep and wild. Summer thunderstorms rise unseen, temperatures can drop below zero, and facilities are few and far between. But for those willing to carry their own gear, the treks are 48 the most beautiful in Asia. The top hikes in Taiwan—on Chilai Ridge and Yushan—require a reasonable level of 49 and the proper equipment, including a tent and a stove, food and water, a sleeping bag, good boots and warm clothes. It sounds ideal—get out of Taipei, see the mountains, and spend a few days in the fresh air. However, there is one thing you have to attend to. The government requires hikers to have mountain 50 , which in turn necessitates a group of three and a guide."
   },
   {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 49 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "height",
+    "fitness",
+    "appetite",
+    "hobby"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/102190_401_0205_49.webp",
-   "exp": "✅ (B) 登山健行需要合理程度的「體能」（fitness），並搭配適當裝備，符合上下文。\n❌ (A) height 指高度，與所需條件不合。\n❌ (C) appetite 指食慾，語意不合。\n❌ (D) hobby 指嗜好，不以「程度」形容。\n📚 出處：語意搭配（a reasonable level of fitness）"
+   "exp": "✅ (B) 登山健行需要合理程度的「體能」（fitness），並搭配適當裝備，符合上下文。\n❌ (A) height 指高度，與所需條件不合。\n❌ (C) appetite 指食慾，語意不合。\n❌ (D) hobby 指嗜好，不以「程度」形容。\n📚 出處：語意搭配（a reasonable level of fitness）",
+   "psg": "Most visitors land at Taiwan Taoyuan International Airport and drive to Taipei, where they spend a few days in the city’s perpetual gray haze. But Taipei and the industrial west coast are only a small part of Taiwan. The rest of the island is 47 with remote, forested mountains, which are laced with hundreds of hiking trails. Trekking in Taiwan is not for the fainthearted. The Central Mountain Range is steep and wild. Summer thunderstorms rise unseen, temperatures can drop below zero, and facilities are few and far between. But for those willing to carry their own gear, the treks are 48 the most beautiful in Asia. The top hikes in Taiwan—on Chilai Ridge and Yushan—require a reasonable level of 49 and the proper equipment, including a tent and a stove, food and water, a sleeping bag, good boots and warm clothes. It sounds ideal—get out of Taipei, see the mountains, and spend a few days in the fresh air. However, there is one thing you have to attend to. The government requires hikers to have mountain 50 , which in turn necessitates a group of three and a guide."
   },
   {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 50 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "permits",
+    "traces",
+    "incentives",
+    "approvals"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/102190_401_0205_50.webp",
-   "exp": "✅ (A) 政府要求登山者持有「入山許可證」（mountain permits），故須三人成行並有嚮導。\n❌ (B) traces 指痕跡，語意不合。\n❌ (C) incentives 指誘因，與規定的性質不符。\n❌ (D) approvals 指核准的行為，不作為登山者「持有」的文件名稱。\n📚 出處：語意判斷（mountain permits）"
+   "exp": "✅ (A) 政府要求登山者持有「入山許可證」（mountain permits），故須三人成行並有嚮導。\n❌ (B) traces 指痕跡，語意不合。\n❌ (C) incentives 指誘因，與規定的性質不符。\n❌ (D) approvals 指核准的行為，不作為登山者「持有」的文件名稱。\n📚 出處：語意判斷（mountain permits）",
+   "psg": "Most visitors land at Taiwan Taoyuan International Airport and drive to Taipei, where they spend a few days in the city’s perpetual gray haze. But Taipei and the industrial west coast are only a small part of Taiwan. The rest of the island is 47 with remote, forested mountains, which are laced with hundreds of hiking trails. Trekking in Taiwan is not for the fainthearted. The Central Mountain Range is steep and wild. Summer thunderstorms rise unseen, temperatures can drop below zero, and facilities are few and far between. But for those willing to carry their own gear, the treks are 48 the most beautiful in Asia. The top hikes in Taiwan—on Chilai Ridge and Yushan—require a reasonable level of 49 and the proper equipment, including a tent and a stove, food and water, a sleeping bag, good boots and warm clothes. It sounds ideal—get out of Taipei, see the mountains, and spend a few days in the fresh air. However, there is one thing you have to attend to. The government requires hikers to have mountain 50 , which in turn necessitates a group of three and a guide."
   }
  ]
 };

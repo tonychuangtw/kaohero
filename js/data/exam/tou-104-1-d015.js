@@ -1007,7 +1007,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
     "ditakuti"
    ],
    "a": 0,
-   "exp": "✅ (A) 依前文描述 Yangmingshan 國家公園是知名景點，「terkenal」（著名）最符合作者推薦之意。\n❌ (B) 「tidak disukai」（不受喜愛）與推薦景點的語意相反。\n❌ (C) 「biasa」（普通、平凡）無法凸顯其名氣。\n❌ (D) 「ditakuti」（令人畏懼）與風景名勝語境不合。\n📚 出處：印尼語閱讀理解（形容詞 terkenal 著名）"
+   "exp": "✅ (A) 依前文描述 Yangmingshan 國家公園是知名景點，「terkenal」（著名）最符合作者推薦之意。\n❌ (B) 「tidak disukai」（不受喜愛）與推薦景點的語意相反。\n❌ (C) 「biasa」（普通、平凡）無法凸顯其名氣。\n❌ (D) 「ditakuti」（令人畏懼）與風景名勝語境不合。\n📚 出處：印尼語閱讀理解（形容詞 terkenal 著名）",
+   "psg": "Obyek Wisata Pasar Malam Pasar malam di Taiwan telah menjadi obyek wisata yang sangat 71 . Para turis asing manca negara selalu menyisipkan 72 kunjungan ke sana dalam jadwal wisatanya. Setiap pasar malam mempunyai 73 tersendiri, ada yang banyak menjual 74 dan aksesoris, ada pula yang lebih mengkhususkan pada makanan dan minuman seperti 75 yang tidak akan dilewatkan para wisatawan."
   },
   {
    "n": 72,
@@ -1021,7 +1022,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
     "acara"
    ],
    "a": 3,
-   "exp": "✅ (D) 依上下文談論行程安排的時間，「acara」（活動、節目、行程）最契合語意。\n❌ (A) 「uang」（錢）與文意無關。\n❌ (B) 「kertas」（紙）不合語境。\n❌ (C) 「surat」（信件）亦不符。\n📚 出處：印尼語閱讀理解（acara 活動/節目）"
+   "exp": "✅ (D) 依上下文談論行程安排的時間，「acara」（活動、節目、行程）最契合語意。\n❌ (A) 「uang」（錢）與文意無關。\n❌ (B) 「kertas」（紙）不合語境。\n❌ (C) 「surat」（信件）亦不符。\n📚 出處：印尼語閱讀理解（acara 活動/節目）",
+   "psg": "Obyek Wisata Pasar Malam Pasar malam di Taiwan telah menjadi obyek wisata yang sangat 71 . Para turis asing manca negara selalu menyisipkan 72 kunjungan ke sana dalam jadwal wisatanya. Setiap pasar malam mempunyai 73 tersendiri, ada yang banyak menjual 74 dan aksesoris, ada pula yang lebih mengkhususkan pada makanan dan minuman seperti 75 yang tidak akan dilewatkan para wisatawan."
   },
   {
    "n": 73,
@@ -1035,7 +1037,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
     "kemauan"
    ],
    "a": 1,
-   "exp": "✅ (B) 前文提及陽明山設計具中國文化風格、有其特色，「keunikan」（獨特性）最能表達其特色之意。\n❌ (A) 「kebesaran」（偉大、龐大）非強調特色。\n❌ (C) 「kesalahan」（錯誤）語意相反。\n❌ (D) 「kemauan」（意願）與文意無關。\n📚 出處：印尼語抽象名詞（ke-...-an 構詞，keunikan 獨特性）"
+   "exp": "✅ (B) 前文提及陽明山設計具中國文化風格、有其特色，「keunikan」（獨特性）最能表達其特色之意。\n❌ (A) 「kebesaran」（偉大、龐大）非強調特色。\n❌ (C) 「kesalahan」（錯誤）語意相反。\n❌ (D) 「kemauan」（意願）與文意無關。\n📚 出處：印尼語抽象名詞（ke-...-an 構詞，keunikan 獨特性）",
+   "psg": "Obyek Wisata Pasar Malam Pasar malam di Taiwan telah menjadi obyek wisata yang sangat 71 . Para turis asing manca negara selalu menyisipkan 72 kunjungan ke sana dalam jadwal wisatanya. Setiap pasar malam mempunyai 73 tersendiri, ada yang banyak menjual 74 dan aksesoris, ada pula yang lebih mengkhususkan pada makanan dan minuman seperti 75 yang tidak akan dilewatkan para wisatawan."
   },
   {
    "n": 74,
@@ -1049,7 +1052,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
     "barang yang rusak"
    ],
    "a": 0,
-   "exp": "✅ (A) 依文章談觀光旅遊情境，最可能與旅客行為相關的是「pakaian」（衣物），如提醒穿著。\n❌ (B) 「uang palsu」（假鈔）與風景介紹主題不符。\n❌ (C) 「tiket pesawat」（機票）非文中所述。\n❌ (D) 「barang yang rusak」（損壞物品）與旅遊介紹無關。\n📚 出處：印尼語閱讀理解（pakaian 服裝）"
+   "exp": "✅ (A) 依文章談觀光旅遊情境，最可能與旅客行為相關的是「pakaian」（衣物），如提醒穿著。\n❌ (B) 「uang palsu」（假鈔）與風景介紹主題不符。\n❌ (C) 「tiket pesawat」（機票）非文中所述。\n❌ (D) 「barang yang rusak」（損壞物品）與旅遊介紹無關。\n📚 出處：印尼語閱讀理解（pakaian 服裝）",
+   "psg": "Obyek Wisata Pasar Malam Pasar malam di Taiwan telah menjadi obyek wisata yang sangat 71 . Para turis asing manca negara selalu menyisipkan 72 kunjungan ke sana dalam jadwal wisatanya. Setiap pasar malam mempunyai 73 tersendiri, ada yang banyak menjual 74 dan aksesoris, ada pula yang lebih mengkhususkan pada makanan dan minuman seperti 75 yang tidak akan dilewatkan para wisatawan."
   },
   {
    "n": 75,
@@ -1063,7 +1067,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
     "reparasi payung"
    ],
    "a": 2,
-   "exp": "✅ (C) 依文章介紹台灣小吃，蚵仔煎（oa jien，dadar telur isi tiram）與珍珠奶茶（zhen zhu nai cha／es susu mutiara）為代表，故選 C。\n❌ (A) 「gelang emas」（金手鐲）為飾品非小吃。\n❌ (B) 「sepatu plastik」（塑膠鞋）為用品。\n❌ (D) 「reparasi payung」（修傘）為服務，皆非小吃。\n📚 出處：台灣小吃（蚵仔煎、珍珠奶茶）"
+   "exp": "✅ (C) 依文章介紹台灣小吃，蚵仔煎（oa jien，dadar telur isi tiram）與珍珠奶茶（zhen zhu nai cha／es susu mutiara）為代表，故選 C。\n❌ (A) 「gelang emas」（金手鐲）為飾品非小吃。\n❌ (B) 「sepatu plastik」（塑膠鞋）為用品。\n❌ (D) 「reparasi payung」（修傘）為服務，皆非小吃。\n📚 出處：台灣小吃（蚵仔煎、珍珠奶茶）",
+   "psg": "Obyek Wisata Pasar Malam Pasar malam di Taiwan telah menjadi obyek wisata yang sangat 71 . Para turis asing manca negara selalu menyisipkan 72 kunjungan ke sana dalam jadwal wisatanya. Setiap pasar malam mempunyai 73 tersendiri, ada yang banyak menjual 74 dan aksesoris, ada pula yang lebih mengkhususkan pada makanan dan minuman seperti 75 yang tidak akan dilewatkan para wisatawan."
   },
   {
    "n": 76,

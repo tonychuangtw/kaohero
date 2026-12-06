@@ -350,7 +350,7 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
     "When something difficult is going on, it will make us stronger and keep us going.",
     "In dealing with something difficult, the winners can easily outdo the losers.",
     "When the situation becomes difficult, we need to be strong in order to get ahead.",
-    "To deal with a difficult situation, we have to do something in order to keep going.30140-3034030740-30940"
+    "To deal with a difficult situation, we have to do something in order to keep going."
    ],
    "a": 2,
    "exp": "✅ (C) 前半的「the going」指情勢，後半的「the tough」指堅韌的人。整句是說情勢艱難時，堅韌的人會行動起來，最接近迎難而上的意思。\n❌ (A) 把困境說成使人變強的原因，改變了原句重點。\n❌ (B) 加入贏家勝過輸家的比較，原句未談競爭。\n❌ (D) 只說要採取行動才能繼續，漏掉逆境中展現堅韌的寓意。\n📚 出處：英語諺語「When the going gets tough, the tough get going」"

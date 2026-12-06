@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['chu-108-1-e002'] = {
     "awards",
     "awarded",
     "was awarded",
-    "is to award請依下文回答第 41 題至第 45 題Christmas is full of old traditions, like having a turkey feast. But how did this begin？ First turkeys ＿＿＿ 41 into"
+    "is to award"
    ],
    "a": 2,
    "exp": "✅ (C) Amy 是獎學金的「受領者」，須用被動語態 was awarded the scholarship（award sb. sth. 的被動形式）。\n❌ (A) awards 為主動且時態不合（頒發者才用主動）。\n❌ (B) awarded 主動語態表示 Amy 頒發獎學金給別人，語意不合。\n❌ (D) is to award 表示未來將頒發，主被動與時態皆不符。\n📚 出處：Murphy, R.《English Grammar in Use》被動語態"
@@ -579,81 +579,76 @@ window.APP_EXAM_PAPERS['chu-108-1-e002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "are brought",
+    "were brought",
+    "brought",
+    "were bringing"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/108010_501_0102_41.webp",
-   "exp": "✅ (B) 主詞 turkeys 是被帶入英國的對象，且時間為 1526 年（過去），須用過去式被動 were brought。\n❌ (A) are brought 為現在式被動，與 1526 年不符。\n❌ (C) brought 為主動語態，火雞不會自己「帶來」。\n❌ (D) were bringing 為過去進行式主動，語態與語意皆不合。\n📚 出處：英文被動語態與時態一致；本題圖檔選項"
+   "exp": "✅ (B) 主詞 turkeys 是被帶入英國的對象，且時間為 1526 年（過去），須用過去式被動 were brought。\n❌ (A) are brought 為現在式被動，與 1526 年不符。\n❌ (C) brought 為主動語態，火雞不會自己「帶來」。\n❌ (D) were bringing 為過去進行式主動，語態與語意皆不合。\n📚 出處：英文被動語態與時態一致；本題圖檔選項",
+   "psg": "Christmas is full of old traditions, like having a turkey feast. But how did this begin？ First turkeys ＿＿＿ 41 into Britain in 1526. 42 this time, people used to eat geese and even peacocks for Christmas meals. Henry VIII, King of England, was the first person to eat turkey on Christmas, but it wasn't until the 1950s that the turkey became a 43 popular choice than the goose. Cows and chickens were not eaten for Christmas because people needed milk and eggs. People would have turkey as it was something different and they could also 44 their cows and chickens. The good thing about this tradition is that turkeys are big 45 to feed the whole family. Today, 87% of people believe that Christmas would not be the same without a traditional roast turkey."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Before",
+    "After",
+    "When",
+    "While"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/108010_501_0102_42.webp",
-   "exp": "✅ (A) 空格後說「人們（當時）吃鵝甚至孔雀」，是在火雞引進「之前」的情形，故填 Before this time。\n❌ (B) After this time 與火雞引進後才普及的敘述矛盾。\n❌ (C) When 作連接詞須接子句，不能接 this time 構成本句結構。\n❌ (D) While 同樣須接子句。\n📚 出處：英文介系詞與時間順序；本題圖檔選項"
+   "exp": "✅ (A) 空格後說「人們（當時）吃鵝甚至孔雀」，是在火雞引進「之前」的情形，故填 Before this time。\n❌ (B) After this time 與火雞引進後才普及的敘述矛盾。\n❌ (C) When 作連接詞須接子句，不能接 this time 構成本句結構。\n❌ (D) While 同樣須接子句。\n📚 出處：英文介系詞與時間順序；本題圖檔選項",
+   "psg": "Christmas is full of old traditions, like having a turkey feast. But how did this begin？ First turkeys ＿＿＿ 41 into Britain in 1526. 42 this time, people used to eat geese and even peacocks for Christmas meals. Henry VIII, King of England, was the first person to eat turkey on Christmas, but it wasn't until the 1950s that the turkey became a 43 popular choice than the goose. Cows and chickens were not eaten for Christmas because people needed milk and eggs. People would have turkey as it was something different and they could also 44 their cows and chickens. The good thing about this tradition is that turkeys are big 45 to feed the whole family. Today, 87% of people believe that Christmas would not be the same without a traditional roast turkey."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "better",
+    "more",
+    "less",
+    "least"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/108010_501_0102_43.webp",
-   "exp": "✅ (B) 空格後有 than，須用比較級；popular 為多音節形容詞，比較級為 more popular。\n❌ (A) better 雖是比較級，但與 popular 連用不合語法。\n❌ (C) less popular 語意相反（火雞是變得更受歡迎）。\n❌ (D) least 為最高級，不與 than 連用。\n📚 出處：英文比較級與最高級用法；本題圖檔選項"
+   "exp": "✅ (B) 空格後有 than，須用比較級；popular 為多音節形容詞，比較級為 more popular。\n❌ (A) better 雖是比較級，但與 popular 連用不合語法。\n❌ (C) less popular 語意相反（火雞是變得更受歡迎）。\n❌ (D) least 為最高級，不與 than 連用。\n📚 出處：英文比較級與最高級用法；本題圖檔選項",
+   "psg": "Christmas is full of old traditions, like having a turkey feast. But how did this begin？ First turkeys ＿＿＿ 41 into Britain in 1526. 42 this time, people used to eat geese and even peacocks for Christmas meals. Henry VIII, King of England, was the first person to eat turkey on Christmas, but it wasn't until the 1950s that the turkey became a 43 popular choice than the goose. Cows and chickens were not eaten for Christmas because people needed milk and eggs. People would have turkey as it was something different and they could also 44 their cows and chickens. The good thing about this tradition is that turkeys are big 45 to feed the whole family. Today, 87% of people believe that Christmas would not be the same without a traditional roast turkey."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "bake",
+    "take",
+    "leave",
+    "save"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/108010_501_0102_44.webp",
-   "exp": "✅ (D) 因為需要牛奶與雞蛋，人們改吃火雞就能「保住（save）」牛與雞，語意最合。\n❌ (A) bake（烘烤）與牛、雞的語境不符。\n❌ (B) take their cows and chickens 語意不明。\n❌ (C) leave 意為離開、留下，無法表達「省下不宰殺」之意。\n📚 出處：《Longman Dictionary of Contemporary English》save 詞條；本題圖檔選項"
+   "exp": "✅ (D) 因為需要牛奶與雞蛋，人們改吃火雞就能「保住（save）」牛與雞，語意最合。\n❌ (A) bake（烘烤）與牛、雞的語境不符。\n❌ (B) take their cows and chickens 語意不明。\n❌ (C) leave 意為離開、留下，無法表達「省下不宰殺」之意。\n📚 出處：《Longman Dictionary of Contemporary English》save 詞條；本題圖檔選項",
+   "psg": "Christmas is full of old traditions, like having a turkey feast. But how did this begin？ First turkeys ＿＿＿ 41 into Britain in 1526. 42 this time, people used to eat geese and even peacocks for Christmas meals. Henry VIII, King of England, was the first person to eat turkey on Christmas, but it wasn't until the 1950s that the turkey became a 43 popular choice than the goose. Cows and chickens were not eaten for Christmas because people needed milk and eggs. People would have turkey as it was something different and they could also 44 their cows and chickens. The good thing about this tradition is that turkeys are big 45 to feed the whole family. Today, 87% of people believe that Christmas would not be the same without a traditional roast turkey."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "too",
+    "least",
+    "enough",
+    "as"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/108010_501_0102_45.webp",
-   "exp": "✅ (C) big enough to feed the whole family 為「形容詞＋enough＋to V」句型，表示「大到足以餵飽全家」。\n❌ (A) too...to 表示「太…以致不能」，語意相反。\n❌ (B) least 為最高級，語法不合。\n❌ (D) as 須與另一個 as 構成同等比較。\n📚 出處：英文 enough to／too...to 句型；本題圖檔選項"
+   "exp": "✅ (C) big enough to feed the whole family 為「形容詞＋enough＋to V」句型，表示「大到足以餵飽全家」。\n❌ (A) too...to 表示「太…以致不能」，語意相反。\n❌ (B) least 為最高級，語法不合。\n❌ (D) as 須與另一個 as 構成同等比較。\n📚 出處：英文 enough to／too...to 句型；本題圖檔選項",
+   "psg": "Christmas is full of old traditions, like having a turkey feast. But how did this begin？ First turkeys ＿＿＿ 41 into Britain in 1526. 42 this time, people used to eat geese and even peacocks for Christmas meals. Henry VIII, King of England, was the first person to eat turkey on Christmas, but it wasn't until the 1950s that the turkey became a 43 popular choice than the goose. Cows and chickens were not eaten for Christmas because people needed milk and eggs. People would have turkey as it was something different and they could also 44 their cows and chickens. The good thing about this tradition is that turkeys are big 45 to feed the whole family. Today, 87% of people believe that Christmas would not be the same without a traditional roast turkey."
   },
   {
    "n": 46,

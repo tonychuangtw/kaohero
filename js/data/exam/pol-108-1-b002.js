@@ -512,7 +512,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b002'] = {
    "q": "依短文選出第 36 格最適合的答案",
    "o": [
     "It's a distance that is so minute that comparing it to anything in the regular world is a bit of a joke.",
-    "Nanotechnology matters because familiar materials begin to develop odd properties when they'renanosize.",
+    "Nanotechnology matters because familiar materials begin to develop odd properties when they're nanosize.",
     "Not all nanosize materials change properties so usefully, but the fact that some do is a boon.",
     "Technological revolutions travel with the same stealth."
    ],
@@ -527,8 +527,8 @@ window.APP_EXAM_PAPERS['pol-108-1-b002'] = {
    "q": "依短文選出第 37 格最適合的答案",
    "o": [
     "It's a distance that is so minute that comparing it to anything in the regular world is a bit of a joke.",
-    "Nanotechnology matters because familiar materials begin to develop odd properties when they'renanosize.",
-    "Nanotechnology has been around for two decades, but the first wave of applications is only nowbeginning to break.",
+    "Nanotechnology matters because familiar materials begin to develop odd properties when they're nanosize.",
+    "Nanotechnology has been around for two decades, but the first wave of applications is only now beginning to break.",
     "Not all nanosize materials change properties so usefully, but the fact that some do is a boon."
    ],
    "psg": "A tsunami is unnoticeable in the open ocean－a long, low wave whose power becomes clear only when it reaches shore and breaks. 36 Spotting the wave while it's still crossing the ocean is tricky, which explains why so few of us are aware of the one that's approaching. 37 As it does, it will make the computer revolution look like small change. It will affect everything from the batteries we use to the pants we wear to the way we treat cancer. The main thing to know about nanotechnology is that it's small. Really small. Nano, a prefix that means \"dwarf\" in Greek, is shorthand for nanometer, one-billionth of a meter. 38 This comma, for instance, spans about half a million nanometers. To put it another way, a nanometer is the amount a man's beard grows in the time it takes him to lift a razor to his face. 39 Tear a piece of aluminum foil into tiny strips, and it will still behave like aluminum－even after the strips have become so small that you need a microscope to see them. But keep chopping them smaller, and at some point－20 to 30 nanometers, in this case－ the pieces can explode. 40 With them, scientists can engineer a cornucopia of exotic new materials, such as plastic that conducts electricity and coatings that prevent iron from rusting.",
@@ -542,7 +542,7 @@ window.APP_EXAM_PAPERS['pol-108-1-b002'] = {
    "q": "依短文選出第 38 格最適合的答案",
    "o": [
     "It's a distance that is so minute that comparing it to anything in the regular world is a bit of a joke.",
-    "Nanotechnology matters because familiar materials begin to develop odd properties when they'renanosize.",
+    "Nanotechnology matters because familiar materials begin to develop odd properties when they're nanosize.",
     "Not all nanosize materials can change properties so usefully, but the fact that some do is a boon.",
     "Technological revolutions travel with the same stealth."
    ],
@@ -564,7 +564,8 @@ window.APP_EXAM_PAPERS['pol-108-1-b002'] = {
    "a": 0,
    "needfig": true,
    "fig": "img/q/108070_131_0202_39.webp",
-   "exp": "✅ (A) 本空格引導下文「將鋁箔剪成微小條狀仍為鋁，但縮小到 20-30 奈米時卻會爆炸」，(A) 選項「奈米科技之所以重要，是因為熟悉的材料在奈米尺寸下會產生奇特特性」，為下文最佳主題句。\n❌ (B) 該句說明奈米科技發展歷史與首波應用，已於第 37 格使用，無法解釋後文鋁箔爆炸的物理性質轉變。\n❌ (C) 該句應置於第 40 格，此處需要的是引出材料性質劇烈改變之總括句。\n❌ (D) 該句描述科技革命如同海嘯般隱密，已於第 36 格使用，與此處材料性質實驗之例證無關。\n📚 出處：克漏字篇章結構理解（段落主題句與物質物理性質轉變）"
+   "exp": "✅ (A) 本空格引導下文「將鋁箔剪成微小條狀仍為鋁，但縮小到 20-30 奈米時卻會爆炸」，(A) 選項「奈米科技之所以重要，是因為熟悉的材料在奈米尺寸下會產生奇特特性」，為下文最佳主題句。\n❌ (B) 該句說明奈米科技發展歷史與首波應用，已於第 37 格使用，無法解釋後文鋁箔爆炸的物理性質轉變。\n❌ (C) 該句應置於第 40 格，此處需要的是引出材料性質劇烈改變之總括句。\n❌ (D) 該句描述科技革命如同海嘯般隱密，已於第 36 格使用，與此處材料性質實驗之例證無關。\n📚 出處：克漏字篇章結構理解（段落主題句與物質物理性質轉變）",
+   "psg": "A tsunami is unnoticeable in the open ocean－a long, low wave whose power becomes clear only when it reaches shore and breaks. 36 Spotting the wave while it's still crossing the ocean is tricky, which explains why so few of us are aware of the one that's approaching. 37 As it does, it will make the computer revolution look like small change. It will affect everything from the batteries we use to the pants we wear to the way we treat cancer. The main thing to know about nanotechnology is that it's small. Really small. Nano, a prefix that means \"dwarf\" in Greek, is shorthand for nanometer, one-billionth of a meter. 38 This comma, for instance, spans about half a million nanometers. To put it another way, a nanometer is the amount a man's beard grows in the time it takes him to lift a razor to his face. 39 Tear a piece of aluminum foil into tiny strips, and it will still behave like aluminum－even after the strips have become so small that you need a microscope to see them. But keep chopping them smaller, and at some point－20 to 30 nanometers, in this case－ the pieces can explode. 40 With them, scientists can engineer a cornucopia of exotic new materials, such as plastic that conducts electricity and coatings that prevent iron from rusting."
   },
   {
    "n": 40,

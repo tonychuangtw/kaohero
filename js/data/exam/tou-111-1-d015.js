@@ -1007,7 +1007,8 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
     "oleh-oleh untuk wisatawan Indonesia"
    ],
    "a": 2,
-   "exp": "✅ (C) 「halal」（清真）在伊斯蘭教法中指合乎教規的，因此清真食品指符合宗教規範、穆斯林得以合法食用的食物（makanan sah yang layak untuk muslim）。\n❌ (A) 「makanan yang belum matang」指尚未煮熟的生食，與清真教規無關。\n❌ (B) 「makanan untuk wisatawan asing」指給外國遊客的餐食，清真屬於宗教規範而非外國人專用。\n❌ (D) 「oleh-oleh untuk wisatawan Indonesia」指印尼遊客的伴手禮，非清真食品之定義。\n📚 出處：伊斯蘭文化與清真飲食教規常識"
+   "exp": "✅ (C) 「halal」（清真）在伊斯蘭教法中指合乎教規的，因此清真食品指符合宗教規範、穆斯林得以合法食用的食物（makanan sah yang layak untuk muslim）。\n❌ (A) 「makanan yang belum matang」指尚未煮熟的生食，與清真教規無關。\n❌ (B) 「makanan untuk wisatawan asing」指給外國遊客的餐食，清真屬於宗教規範而非外國人專用。\n❌ (D) 「oleh-oleh untuk wisatawan Indonesia」指印尼遊客的伴手禮，非清真食品之定義。\n📚 出處：伊斯蘭文化與清真飲食教規常識",
+   "psg": "Bento Kereta Api di Taiwan Untuk orang yang tidak mempersoalkan makanan halal atau tidak, tentu sangat sulit untuk menolak tawaran makan Bento Kereta Api, apalagi yang isi daging iga babi kecap maupun goreng. Bento khas ini dijual oleh TRA yaitu Perusahaan Kereta Api Taiwan. TRA juga mengetengahkan bento-bento aneka aroma sesuai dengan makanan khas setiap daerah yang dilalui KA. Bagaimana rasanya bento Taiwan? Ini adalah pertanyaan dari hampir setiap wisatawan asing yang ke Taiwan. Ada pemandu wisata memberikan gambaran bento seperti ini kepada tamu-tamunya agar tambah penasaran. Ia mengatakan bahwa ketika anda membuka tutup nasi bento yakni nasi kotak atau lazim disebut biandang, segera tercium bau harum semerbak gurihnya lauk-pauk di dalam kotak bento yang kadang bulat kadang kotak-kotak, dan bento sering dilengkapi dengan sebutir telur kecap yang gurih rasanya, ditambah lagi dengan tekstur nasi Taiwan yang lembut tapi ada sedikit kenyal, pokoknya tiada duanya di atas dunia ini. Bagi orang Taiwan sendiri, aroma nostalgia seperti ini sudah terpatri lekat dalam lubuk hati setiap orang Taiwan. Harga yang sangat terjangkau, jumlah lauk yang lengkap dan banyak, adalah ciri khas bento KA Taiwan."
   },
   {
    "n": 72,
@@ -1021,7 +1022,8 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
     "Para tamu banyak yang kepanasan karena makan bento Taiwan."
    ],
    "a": 1,
-   "exp": "✅ (B) 形容詞「penasaran」意為「好奇、非常想一探究竟」，句意即指旅客大多非常想了解台灣稱為便當（biandang/bento）的盒餐。\n❌ (A) 選項稱旅客不感興趣也不想了解，與「penasaran」意思完全相反。\n❌ (C) 選項稱少數人好奇多數人不想知道，曲解原句文意。\n❌ (D) 選項將「penasaran」（好奇）混淆為諧音詞「kepanasan」（覺得太熱），完全錯誤。\n📚 出處：印尼語常用情態形容詞詞義辨析（penasaran）"
+   "exp": "✅ (B) 形容詞「penasaran」意為「好奇、非常想一探究竟」，句意即指旅客大多非常想了解台灣稱為便當（biandang/bento）的盒餐。\n❌ (A) 選項稱旅客不感興趣也不想了解，與「penasaran」意思完全相反。\n❌ (C) 選項稱少數人好奇多數人不想知道，曲解原句文意。\n❌ (D) 選項將「penasaran」（好奇）混淆為諧音詞「kepanasan」（覺得太熱），完全錯誤。\n📚 出處：印尼語常用情態形容詞詞義辨析（penasaran）",
+   "psg": "Bento Kereta Api di Taiwan Untuk orang yang tidak mempersoalkan makanan halal atau tidak, tentu sangat sulit untuk menolak tawaran makan Bento Kereta Api, apalagi yang isi daging iga babi kecap maupun goreng. Bento khas ini dijual oleh TRA yaitu Perusahaan Kereta Api Taiwan. TRA juga mengetengahkan bento-bento aneka aroma sesuai dengan makanan khas setiap daerah yang dilalui KA. Bagaimana rasanya bento Taiwan? Ini adalah pertanyaan dari hampir setiap wisatawan asing yang ke Taiwan. Ada pemandu wisata memberikan gambaran bento seperti ini kepada tamu-tamunya agar tambah penasaran. Ia mengatakan bahwa ketika anda membuka tutup nasi bento yakni nasi kotak atau lazim disebut biandang, segera tercium bau harum semerbak gurihnya lauk-pauk di dalam kotak bento yang kadang bulat kadang kotak-kotak, dan bento sering dilengkapi dengan sebutir telur kecap yang gurih rasanya, ditambah lagi dengan tekstur nasi Taiwan yang lembut tapi ada sedikit kenyal, pokoknya tiada duanya di atas dunia ini. Bagi orang Taiwan sendiri, aroma nostalgia seperti ini sudah terpatri lekat dalam lubuk hati setiap orang Taiwan. Harga yang sangat terjangkau, jumlah lauk yang lengkap dan banyak, adalah ciri khas bento KA Taiwan."
   },
   {
    "n": 73,
@@ -1035,7 +1037,8 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
     "bento sebenarnya tidak berisi lauk-pauk"
    ],
    "a": 0,
-   "exp": "✅ (A) 「lauk-pauk ... sangat lengkap」指便當菜色豐富多樣且齊全完整，包含米飯、主菜肉類、蔬菜及蛋等豐富組合。\n❌ (B) 「lauk-pauk」是各式下飯菜餚配菜的統稱，並非某一道特定菜餚名稱。\n❌ (C) 「lauk-pauk」並非某種點心零食（kudapan）的名稱。\n❌ (D) 選項稱便當內實際上沒有配菜，與題幹表達配菜齊全豐富完全相悖。\n📚 出處：印尼語餐飲名詞（lauk-pauk 的意涵與用法）"
+   "exp": "✅ (A) 「lauk-pauk ... sangat lengkap」指便當菜色豐富多樣且齊全完整，包含米飯、主菜肉類、蔬菜及蛋等豐富組合。\n❌ (B) 「lauk-pauk」是各式下飯菜餚配菜的統稱，並非某一道特定菜餚名稱。\n❌ (C) 「lauk-pauk」並非某種點心零食（kudapan）的名稱。\n❌ (D) 選項稱便當內實際上沒有配菜，與題幹表達配菜齊全豐富完全相悖。\n📚 出處：印尼語餐飲名詞（lauk-pauk 的意涵與用法）",
+   "psg": "Bento Kereta Api di Taiwan Untuk orang yang tidak mempersoalkan makanan halal atau tidak, tentu sangat sulit untuk menolak tawaran makan Bento Kereta Api, apalagi yang isi daging iga babi kecap maupun goreng. Bento khas ini dijual oleh TRA yaitu Perusahaan Kereta Api Taiwan. TRA juga mengetengahkan bento-bento aneka aroma sesuai dengan makanan khas setiap daerah yang dilalui KA. Bagaimana rasanya bento Taiwan? Ini adalah pertanyaan dari hampir setiap wisatawan asing yang ke Taiwan. Ada pemandu wisata memberikan gambaran bento seperti ini kepada tamu-tamunya agar tambah penasaran. Ia mengatakan bahwa ketika anda membuka tutup nasi bento yakni nasi kotak atau lazim disebut biandang, segera tercium bau harum semerbak gurihnya lauk-pauk di dalam kotak bento yang kadang bulat kadang kotak-kotak, dan bento sering dilengkapi dengan sebutir telur kecap yang gurih rasanya, ditambah lagi dengan tekstur nasi Taiwan yang lembut tapi ada sedikit kenyal, pokoknya tiada duanya di atas dunia ini. Bagi orang Taiwan sendiri, aroma nostalgia seperti ini sudah terpatri lekat dalam lubuk hati setiap orang Taiwan. Harga yang sangat terjangkau, jumlah lauk yang lengkap dan banyak, adalah ciri khas bento KA Taiwan."
   },
   {
    "n": 74,
@@ -1049,7 +1052,8 @@ window.APP_EXAM_PAPERS['tou-111-1-d015'] = {
     "Bento Taiwan baik nasi dan lauk-pauknya adalah nomor satu di dunia ini. Tidak ada yang bisamelawan."
    ],
    "a": 3,
-   "exp": "✅ (D) 慣用語「tidak ada duanya di atas dunia」（世上絕無僅有、獨一無二）表達最高度的讚譽，形容台灣便當美味世界第一、無與倫比（nomor satu di dunia ini）。\n❌ (A) 選項字面直譯為「排世界第二」，完全扭曲該成語的原意。\n❌ (B) 選項字面直譯為「便當有兩種」，為無稽之字面誤解。\n❌ (C) 選項字面直譯為「比賽中榮獲第二名」，扭曲成語涵義。\n📚 出處：印尼語成語與修辭表達（tidak ada duanya）"
+   "exp": "✅ (D) 慣用語「tidak ada duanya di atas dunia」（世上絕無僅有、獨一無二）表達最高度的讚譽，形容台灣便當美味世界第一、無與倫比（nomor satu di dunia ini）。\n❌ (A) 選項字面直譯為「排世界第二」，完全扭曲該成語的原意。\n❌ (B) 選項字面直譯為「便當有兩種」，為無稽之字面誤解。\n❌ (C) 選項字面直譯為「比賽中榮獲第二名」，扭曲成語涵義。\n📚 出處：印尼語成語與修辭表達（tidak ada duanya）",
+   "psg": "Bento Kereta Api di Taiwan Untuk orang yang tidak mempersoalkan makanan halal atau tidak, tentu sangat sulit untuk menolak tawaran makan Bento Kereta Api, apalagi yang isi daging iga babi kecap maupun goreng. Bento khas ini dijual oleh TRA yaitu Perusahaan Kereta Api Taiwan. TRA juga mengetengahkan bento-bento aneka aroma sesuai dengan makanan khas setiap daerah yang dilalui KA. Bagaimana rasanya bento Taiwan? Ini adalah pertanyaan dari hampir setiap wisatawan asing yang ke Taiwan. Ada pemandu wisata memberikan gambaran bento seperti ini kepada tamu-tamunya agar tambah penasaran. Ia mengatakan bahwa ketika anda membuka tutup nasi bento yakni nasi kotak atau lazim disebut biandang, segera tercium bau harum semerbak gurihnya lauk-pauk di dalam kotak bento yang kadang bulat kadang kotak-kotak, dan bento sering dilengkapi dengan sebutir telur kecap yang gurih rasanya, ditambah lagi dengan tekstur nasi Taiwan yang lembut tapi ada sedikit kenyal, pokoknya tiada duanya di atas dunia ini. Bagi orang Taiwan sendiri, aroma nostalgia seperti ini sudah terpatri lekat dalam lubuk hati setiap orang Taiwan. Harga yang sangat terjangkau, jumlah lauk yang lengkap dan banyak, adalah ciri khas bento KA Taiwan."
   },
   {
    "n": 75,

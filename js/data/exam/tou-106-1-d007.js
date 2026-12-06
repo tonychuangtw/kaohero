@@ -1006,7 +1006,8 @@ window.APP_EXAM_PAPERS['tou-106-1-d007'] = {
     "Für diejenigen, die gern zu Hause bleiben."
    ],
    "a": 0,
-   "exp": "✅ (A) 本文第一句就說 Ob für Familien, Naturfreunde, Sportliebhaber oder Kulturbegeisterte – die Bodensee-Region hat für jeden etwas zu bieten，其中 Sportliebhaber（愛好運動者）正對應「喜歡運動的人」。\n❌ (B) 文中吸引的是 Naturfreunde（親近自然的人），不是迴避大自然的人。\n❌ (C) 文中列出布雷根茲音樂節、比爾瑙朝聖教堂、薩勒姆宮等文化亮點，訴求對象正是 Kulturbegeisterte。\n❌ (D) 喜歡待在家裡的人不會出門旅遊，與文章介紹旅遊景點的主旨相反。\n📚 出處：Bodensee-Region 短文第 1 句（für jeden etwas zu bieten）"
+   "exp": "✅ (A) 本文第一句就說 Ob für Familien, Naturfreunde, Sportliebhaber oder Kulturbegeisterte – die Bodensee-Region hat für jeden etwas zu bieten，其中 Sportliebhaber（愛好運動者）正對應「喜歡運動的人」。\n❌ (B) 文中吸引的是 Naturfreunde（親近自然的人），不是迴避大自然的人。\n❌ (C) 文中列出布雷根茲音樂節、比爾瑙朝聖教堂、薩勒姆宮等文化亮點，訴求對象正是 Kulturbegeisterte。\n❌ (D) 喜歡待在家裡的人不會出門旅遊，與文章介紹旅遊景點的主旨相反。\n📚 出處：Bodensee-Region 短文第 1 句（für jeden etwas zu bieten）",
+   "psg": "Ob für Familien, Naturfreunde, Sportliebhaber oder Kulturbegeisterte – die Bodensee-Region hat für jeden etwas zu bieten. Städtetouren durch Konstanz, Meersburg oder Überlingen lohnen sich genauso wie ein Besuch der Wallfahrtskirche Birnau oder des Schlosses Salem. Zu den kulturellen Highlights rund um den Bodensee zählen die Bregenzer Festspiele, die jedes Jahr im Sommer stattfinden. Neben dem Rheinfall von Schaffhausen und den prähistorischen Pfahlbauten in Unteruhldingen sind die zehn größeren Inseln im Bodensee weitere attraktive Ausflugsziele, allen voran die Blumeninsel Mainau sowie die größte Insel Reichenau mit ihrem gleichnamigen Kloster, das zum UNESCO-Welterbe gehört. Wer es etwas ruhiger angehen will, geht schwimmen, wandern oder fährt Fahrrad auf dem Bodensee-Radweg – oder bucht einen Zeppelin-Flug. Die Luftschiffe werden heute noch in Friedrichshafen am Bodensee gebaut."
   },
   {
    "n": 72,
@@ -1020,7 +1021,8 @@ window.APP_EXAM_PAPERS['tou-106-1-d007'] = {
     "Köln"
    ],
    "a": 3,
-   "exp": "✅ (D) 文中提到的城市巡禮是 Konstanz、Meersburg、Überlingen；科隆位於德國西部萊茵河畔，距波登湖數百公里，未被提及也不屬該區。\n❌ (A) 康斯坦茨在湖的西南岸，是文中第一個列出的城市。\n❌ (B) 於柏林根位於 Überlinger See 北岸，文中明列。\n❌ (C) 梅爾斯堡在湖北岸，以古堡與葡萄酒著名，文中亦明列。\n📚 出處：Bodensee-Region 短文（Städtetouren durch Konstanz, Meersburg oder Überlingen）"
+   "exp": "✅ (D) 文中提到的城市巡禮是 Konstanz、Meersburg、Überlingen；科隆位於德國西部萊茵河畔，距波登湖數百公里，未被提及也不屬該區。\n❌ (A) 康斯坦茨在湖的西南岸，是文中第一個列出的城市。\n❌ (B) 於柏林根位於 Überlinger See 北岸，文中明列。\n❌ (C) 梅爾斯堡在湖北岸，以古堡與葡萄酒著名，文中亦明列。\n📚 出處：Bodensee-Region 短文（Städtetouren durch Konstanz, Meersburg oder Überlingen）",
+   "psg": "Ob für Familien, Naturfreunde, Sportliebhaber oder Kulturbegeisterte – die Bodensee-Region hat für jeden etwas zu bieten. Städtetouren durch Konstanz, Meersburg oder Überlingen lohnen sich genauso wie ein Besuch der Wallfahrtskirche Birnau oder des Schlosses Salem. Zu den kulturellen Highlights rund um den Bodensee zählen die Bregenzer Festspiele, die jedes Jahr im Sommer stattfinden. Neben dem Rheinfall von Schaffhausen und den prähistorischen Pfahlbauten in Unteruhldingen sind die zehn größeren Inseln im Bodensee weitere attraktive Ausflugsziele, allen voran die Blumeninsel Mainau sowie die größte Insel Reichenau mit ihrem gleichnamigen Kloster, das zum UNESCO-Welterbe gehört. Wer es etwas ruhiger angehen will, geht schwimmen, wandern oder fährt Fahrrad auf dem Bodensee-Radweg – oder bucht einen Zeppelin-Flug. Die Luftschiffe werden heute noch in Friedrichshafen am Bodensee gebaut."
   },
   {
    "n": 73,
@@ -1034,7 +1036,8 @@ window.APP_EXAM_PAPERS['tou-106-1-d007'] = {
     "Reisfelder"
    ],
    "a": 2,
-   "exp": "✅ (C) 文中稱麥瑙島為 die Blumeninsel Mainau（花島），島上以四季花卉與地中海植物聞名。\n❌ (A) 文中沒有把動物列為該島特色。\n❌ (B) 魚在湖裡，不是島上的特色。\n❌ (D) 稻田屬亞洲熱帶、亞熱帶的農業景觀，德國南部不種水稻。\n📚 出處：Bodensee-Region 短文（die Blumeninsel Mainau）"
+   "exp": "✅ (C) 文中稱麥瑙島為 die Blumeninsel Mainau（花島），島上以四季花卉與地中海植物聞名。\n❌ (A) 文中沒有把動物列為該島特色。\n❌ (B) 魚在湖裡，不是島上的特色。\n❌ (D) 稻田屬亞洲熱帶、亞熱帶的農業景觀，德國南部不種水稻。\n📚 出處：Bodensee-Region 短文（die Blumeninsel Mainau）",
+   "psg": "Ob für Familien, Naturfreunde, Sportliebhaber oder Kulturbegeisterte – die Bodensee-Region hat für jeden etwas zu bieten. Städtetouren durch Konstanz, Meersburg oder Überlingen lohnen sich genauso wie ein Besuch der Wallfahrtskirche Birnau oder des Schlosses Salem. Zu den kulturellen Highlights rund um den Bodensee zählen die Bregenzer Festspiele, die jedes Jahr im Sommer stattfinden. Neben dem Rheinfall von Schaffhausen und den prähistorischen Pfahlbauten in Unteruhldingen sind die zehn größeren Inseln im Bodensee weitere attraktive Ausflugsziele, allen voran die Blumeninsel Mainau sowie die größte Insel Reichenau mit ihrem gleichnamigen Kloster, das zum UNESCO-Welterbe gehört. Wer es etwas ruhiger angehen will, geht schwimmen, wandern oder fährt Fahrrad auf dem Bodensee-Radweg – oder bucht einen Zeppelin-Flug. Die Luftschiffe werden heute noch in Friedrichshafen am Bodensee gebaut."
   },
   {
    "n": 74,
@@ -1048,7 +1051,8 @@ window.APP_EXAM_PAPERS['tou-106-1-d007'] = {
     "boxen"
    ],
    "a": 0,
-   "exp": "✅ (A) 文中寫 Wer es etwas ruhiger angehen will, geht schwimmen, wandern oder fährt Fahrrad——想放慢步調的人就去游泳、健行或騎單車，游泳正是選項中唯一列出的活動。\n❌ (B) 飆車本身就是最匆忙緊張的行為，與 ruhiger 相反。\n❌ (C) 足球是激烈的競賽運動，文中並未提及。\n❌ (D) 拳擊是對抗性運動，更談不上悠閒。\n📚 出處：Bodensee-Region 短文（Wer es etwas ruhiger angehen will…）"
+   "exp": "✅ (A) 文中寫 Wer es etwas ruhiger angehen will, geht schwimmen, wandern oder fährt Fahrrad——想放慢步調的人就去游泳、健行或騎單車，游泳正是選項中唯一列出的活動。\n❌ (B) 飆車本身就是最匆忙緊張的行為，與 ruhiger 相反。\n❌ (C) 足球是激烈的競賽運動，文中並未提及。\n❌ (D) 拳擊是對抗性運動，更談不上悠閒。\n📚 出處：Bodensee-Region 短文（Wer es etwas ruhiger angehen will…）",
+   "psg": "Ob für Familien, Naturfreunde, Sportliebhaber oder Kulturbegeisterte – die Bodensee-Region hat für jeden etwas zu bieten. Städtetouren durch Konstanz, Meersburg oder Überlingen lohnen sich genauso wie ein Besuch der Wallfahrtskirche Birnau oder des Schlosses Salem. Zu den kulturellen Highlights rund um den Bodensee zählen die Bregenzer Festspiele, die jedes Jahr im Sommer stattfinden. Neben dem Rheinfall von Schaffhausen und den prähistorischen Pfahlbauten in Unteruhldingen sind die zehn größeren Inseln im Bodensee weitere attraktive Ausflugsziele, allen voran die Blumeninsel Mainau sowie die größte Insel Reichenau mit ihrem gleichnamigen Kloster, das zum UNESCO-Welterbe gehört. Wer es etwas ruhiger angehen will, geht schwimmen, wandern oder fährt Fahrrad auf dem Bodensee-Radweg – oder bucht einen Zeppelin-Flug. Die Luftschiffe werden heute noch in Friedrichshafen am Bodensee gebaut."
   },
   {
    "n": 75,
@@ -1062,7 +1066,8 @@ window.APP_EXAM_PAPERS['tou-106-1-d007'] = {
     "Kloster Bregenz"
    ],
    "a": 1,
-   "exp": "✅ (B) 文中說 die größte Insel Reichenau mit ihrem gleichnamigen Kloster（賴興瑙島與同名的修道院），gleichnamig 即「同名」，故修道院叫 Kloster Reichenau，且列入 UNESCO 世界文化遺產。\n❌ (A) Maria Kirche 只是常見的教堂名稱，文中未提及。\n❌ (C) Saint Augustin 是法語形式的名稱，與這座島上的本篤會修道院無關。\n❌ (D) 布雷根茲在湖的奧地利岸，文中只提到那裡的音樂節（Bregenzer Festspiele），不是賴興瑙島上的修道院。\n📚 出處：Bodensee-Region 短文（Insel Reichenau, gleichnamiges Kloster, UNESCO-Welterbe）"
+   "exp": "✅ (B) 文中說 die größte Insel Reichenau mit ihrem gleichnamigen Kloster（賴興瑙島與同名的修道院），gleichnamig 即「同名」，故修道院叫 Kloster Reichenau，且列入 UNESCO 世界文化遺產。\n❌ (A) Maria Kirche 只是常見的教堂名稱，文中未提及。\n❌ (C) Saint Augustin 是法語形式的名稱，與這座島上的本篤會修道院無關。\n❌ (D) 布雷根茲在湖的奧地利岸，文中只提到那裡的音樂節（Bregenzer Festspiele），不是賴興瑙島上的修道院。\n📚 出處：Bodensee-Region 短文（Insel Reichenau, gleichnamiges Kloster, UNESCO-Welterbe）",
+   "psg": "Ob für Familien, Naturfreunde, Sportliebhaber oder Kulturbegeisterte – die Bodensee-Region hat für jeden etwas zu bieten. Städtetouren durch Konstanz, Meersburg oder Überlingen lohnen sich genauso wie ein Besuch der Wallfahrtskirche Birnau oder des Schlosses Salem. Zu den kulturellen Highlights rund um den Bodensee zählen die Bregenzer Festspiele, die jedes Jahr im Sommer stattfinden. Neben dem Rheinfall von Schaffhausen und den prähistorischen Pfahlbauten in Unteruhldingen sind die zehn größeren Inseln im Bodensee weitere attraktive Ausflugsziele, allen voran die Blumeninsel Mainau sowie die größte Insel Reichenau mit ihrem gleichnamigen Kloster, das zum UNESCO-Welterbe gehört. Wer es etwas ruhiger angehen will, geht schwimmen, wandern oder fährt Fahrrad auf dem Bodensee-Radweg – oder bucht einen Zeppelin-Flug. Die Luftschiffe werden heute noch in Friedrichshafen am Bodensee gebaut."
   },
   {
    "n": 76,

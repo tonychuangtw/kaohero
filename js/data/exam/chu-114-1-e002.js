@@ -628,16 +628,15 @@ window.APP_EXAM_PAPERS['chu-114-1-e002'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "deny",
+    "deprive",
+    "insist",
+    "involve"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/114010_501_0102_44.webp"
+   "psg": "A meetup is a gathering or event where people with similar interests come together to socialize, network, or participate in activities. It’s like a planned get-together 41 one can meet new people and connect with others who share their hobbies, passions, or goals. Meetups can take many 42 , from casual coffee meetups to organized group outings. For example, a book club meetup might bring together book lovers to discuss their 43 reads, share recommendations, and enjoy lively conversations. Similarly, a hiking meetup could 44 a group of outdoor enthusiasts coming together to explore nature trails, enjoy scenic views, and bond over their love for hiking. Meetups provide opportunities for people to make new friends, learn from one another, and build supportive communities based on shared interests and experiences. Whether it’s cooking, photography or fitness, there is a meetup for 45 every interest imaginable, making it easy for people to connect with like-minded peers and enrich their lives through meaningful interactions."
   },
   {
    "n": 45,

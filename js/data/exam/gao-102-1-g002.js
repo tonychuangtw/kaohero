@@ -596,17 +596,16 @@ window.APP_EXAM_PAPERS['gao-102-1-g002'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "succinctly",
+    "sparsely",
+    "diminutively",
+    "trivially"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/102090_301_0109_42.webp",
-   "exp": "✅ (B) 空格所在句為「…are __42__ distributed, you are not.」，談的是味蕾分布的疏密。「sparsely」意為「稀疏地、零星地」，味蕾分布稀疏的人味覺較不敏銳，正好接上後半句「你就不是（超級味覺者）」，與下文提到的「non-tasters（無味覺者）」相呼應。\n❌ (A) succinctly 意為「簡潔扼要地」，只能形容說話或文字的表達方式，不能形容事物的分布。\n❌ (C) diminutively 意為「小小地、以指小的方式」，描述的是尺寸大小，不是分布的疏密。\n❌ (D) trivially 意為「瑣碎地、微不足道地」，形容事情不重要，與分布狀態無關。\n📚 出處：《Oxford Collocations Dictionary》distribute 條，固定搭配 sparsely／densely distributed（分布稀疏／密集）"
+   "exp": "✅ (B) 空格所在句為「…are __42__ distributed, you are not.」，談的是味蕾分布的疏密。「sparsely」意為「稀疏地、零星地」，味蕾分布稀疏的人味覺較不敏銳，正好接上後半句「你就不是（超級味覺者）」，與下文提到的「non-tasters（無味覺者）」相呼應。\n❌ (A) succinctly 意為「簡潔扼要地」，只能形容說話或文字的表達方式，不能形容事物的分布。\n❌ (C) diminutively 意為「小小地、以指小的方式」，描述的是尺寸大小，不是分布的疏密。\n❌ (D) trivially 意為「瑣碎地、微不足道地」，形容事情不重要，與分布狀態無關。\n📚 出處：《Oxford Collocations Dictionary》distribute 條，固定搭配 sparsely／densely distributed（分布稀疏／密集）",
+   "psg": "A study at the University of New South Wales in Sydney found that around a quarter of people have a 39 sense of taste, making foods like broccoli taste bitter and rich foods 40 . These “supertasters” tend to be slim and have a lower risk of heart disease. To determine if you are a supertaster, 41 a dot of blue food coloring on your tongue and look in the mirror. If you see a densely spotted area, there is a good chance you are a supertaster. If the spots are 42 distributed, you are not. The study also found 15 percent of people, 43 men, were “non-tasters”—they will devour anything put in front of them. They get the benefits of a broad diet, but risk overdoing it."
   },
   {
    "n": 43,

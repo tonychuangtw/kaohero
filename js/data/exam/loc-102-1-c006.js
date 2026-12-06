@@ -500,7 +500,7 @@ window.APP_EXAM_PAPERS['loc-102-1-c006'] = {
     "里約宣言",
     "森林原則",
     "京都議定書",
-    "生物多樣性公約George Washington first proposed a military school in 1783. Two decades 36 Washington’s first proposal, on"
+    "生物多樣性公約"
    ],
    "a": 2,
    "exp": "✅ (C) 京都議定書是以法律形式規範各國溫室氣體減量義務的國際文件，我國推動溫室氣體減量法即與之呼應。\n❌ (A) 里約宣言揭示永續發展的原則，未設具體減量義務。\n❌ (B) 森林原則針對森林的保育與經營。\n❌ (D) 生物多樣性公約旨在保育生物多樣性。\n📚 出處：公民與社會；聯合國氣候變化綱要公約與京都議定書"
@@ -509,81 +509,76 @@ window.APP_EXAM_PAPERS['loc-102-1-c006'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 36 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "despite",
+    "after",
+    "with",
+    "above"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/102190_502_0207_36.webp",
-   "exp": "✅ (B) 由「Two decades ___ Washington's first proposal」可知係指其提議「之後」二十年，應填 after。\n❌ (A) despite 表讓步，不與時間長度搭配。\n❌ (C) with 無「之後」的時間意涵。\n❌ (D) above 表位置在上方，語意不合。\n📚 出處：時間介系詞的用法"
+   "exp": "✅ (B) 由「Two decades ___ Washington's first proposal」可知係指其提議「之後」二十年，應填 after。\n❌ (A) despite 表讓步，不與時間長度搭配。\n❌ (C) with 無「之後」的時間意涵。\n❌ (D) above 表位置在上方，語意不合。\n📚 出處：時間介系詞的用法",
+   "psg": "George Washington first proposed a military school in 1783. Two decades 36 Washington’s first proposal, on March 16, 1802, the United States Military Academy opened. It was located at West Point, New York, 50 miles north of Manhattan. West Point became an important American school in the years before the Civil War, establishing 37 as the country’s finest school of engineering and science. Its graduates held 38 roles in American life. They 39 began to serve as junior officers, many later rising to command armies on both sides of the Civil War. 40 the later years of the 19th century, West Point focused on military courses. When the United States entered World War I, its graduates had charge of almost every major field command."
   },
   {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 37 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "one",
+    "them",
+    "itself",
+    "theirs"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/102190_502_0207_37.webp",
-   "exp": "✅ (C) establish oneself as… 為固定用法，主詞為 West Point，反身代名詞用 itself。\n❌ (A) one 無法作反身受詞。\n❌ (B) them 與單數主詞不一致。\n❌ (D) theirs 為所有格代名詞，句法不合。\n📚 出處：反身代名詞與 establish oneself as"
+   "exp": "✅ (C) establish oneself as… 為固定用法，主詞為 West Point，反身代名詞用 itself。\n❌ (A) one 無法作反身受詞。\n❌ (B) them 與單數主詞不一致。\n❌ (D) theirs 為所有格代名詞，句法不合。\n📚 出處：反身代名詞與 establish oneself as",
+   "psg": "George Washington first proposed a military school in 1783. Two decades 36 Washington’s first proposal, on March 16, 1802, the United States Military Academy opened. It was located at West Point, New York, 50 miles north of Manhattan. West Point became an important American school in the years before the Civil War, establishing 37 as the country’s finest school of engineering and science. Its graduates held 38 roles in American life. They 39 began to serve as junior officers, many later rising to command armies on both sides of the Civil War. 40 the later years of the 19th century, West Point focused on military courses. When the United States entered World War I, its graduates had charge of almost every major field command."
   },
   {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 38 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "small",
+    "doubtful",
+    "empty",
+    "key"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/102190_502_0207_38.webp",
-   "exp": "✅ (D) 下文說畢業生後來多晉升為統帥，可見他們在美國社會中扮演「關鍵的」角色，用 key。\n❌ (A) small 與後文的重要性相反。\n❌ (B) doubtful 指可疑的，語意不合。\n❌ (C) empty 指空的，不與 roles 搭配。\n📚 出處：形容詞語意與上下文推斷"
+   "exp": "✅ (D) 下文說畢業生後來多晉升為統帥，可見他們在美國社會中扮演「關鍵的」角色，用 key。\n❌ (A) small 與後文的重要性相反。\n❌ (B) doubtful 指可疑的，語意不合。\n❌ (C) empty 指空的，不與 roles 搭配。\n📚 出處：形容詞語意與上下文推斷",
+   "psg": "George Washington first proposed a military school in 1783. Two decades 36 Washington’s first proposal, on March 16, 1802, the United States Military Academy opened. It was located at West Point, New York, 50 miles north of Manhattan. West Point became an important American school in the years before the Civil War, establishing 37 as the country’s finest school of engineering and science. Its graduates held 38 roles in American life. They 39 began to serve as junior officers, many later rising to command armies on both sides of the Civil War. 40 the later years of the 19th century, West Point focused on military courses. When the United States entered World War I, its graduates had charge of almost every major field command."
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 39 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "also",
+    "never",
+    "barely",
+    "seldom"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/102190_502_0207_39.webp",
-   "exp": "✅ (A) 承接前句所述的重要地位，再補述他們「也」從基層軍官做起，用 also。\n❌ (B) never 為否定，與後文的晉升敘述矛盾。\n❌ (C) barely 表幾乎不，語意相反。\n❌ (D) seldom 表很少，語意相反。\n📚 出處：頻率與語氣副詞"
+   "exp": "✅ (A) 承接前句所述的重要地位，再補述他們「也」從基層軍官做起，用 also。\n❌ (B) never 為否定，與後文的晉升敘述矛盾。\n❌ (C) barely 表幾乎不，語意相反。\n❌ (D) seldom 表很少，語意相反。\n📚 出處：頻率與語氣副詞",
+   "psg": "George Washington first proposed a military school in 1783. Two decades 36 Washington’s first proposal, on March 16, 1802, the United States Military Academy opened. It was located at West Point, New York, 50 miles north of Manhattan. West Point became an important American school in the years before the Civil War, establishing 37 as the country’s finest school of engineering and science. Its graduates held 38 roles in American life. They 39 began to serve as junior officers, many later rising to command armies on both sides of the Civil War. 40 the later years of the 19th century, West Point focused on military courses. When the United States entered World War I, its graduates had charge of almost every major field command."
   },
   {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 40 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Although",
+    "Whether",
+    "During",
+    "When"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/102190_502_0207_40.webp",
-   "exp": "✅ (C) 空格後為名詞片語 the later years of the 19th century，須用介系詞 During。\n❌ (A) Although 為連接詞，後須接子句。\n❌ (B) Whether 為連接詞，後須接子句。\n❌ (D) When 作連接詞時後亦須接子句。\n📚 出處：介系詞與連接詞的區別"
+   "exp": "✅ (C) 空格後為名詞片語 the later years of the 19th century，須用介系詞 During。\n❌ (A) Although 為連接詞，後須接子句。\n❌ (B) Whether 為連接詞，後須接子句。\n❌ (D) When 作連接詞時後亦須接子句。\n📚 出處：介系詞與連接詞的區別",
+   "psg": "George Washington first proposed a military school in 1783. Two decades 36 Washington’s first proposal, on March 16, 1802, the United States Military Academy opened. It was located at West Point, New York, 50 miles north of Manhattan. West Point became an important American school in the years before the Civil War, establishing 37 as the country’s finest school of engineering and science. Its graduates held 38 roles in American life. They 39 began to serve as junior officers, many later rising to command armies on both sides of the Civil War. 40 the later years of the 19th century, West Point focused on military courses. When the United States entered World War I, its graduates had charge of almost every major field command."
   },
   {
    "n": 41,

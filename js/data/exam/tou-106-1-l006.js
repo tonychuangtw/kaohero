@@ -1049,7 +1049,8 @@ window.APP_EXAM_PAPERS['tou-106-1-l006'] = {
     "l’Égypte"
    ],
    "a": 3,
-   "exp": "✅ (D) 協和廣場的盧克索方尖碑原立於埃及底比斯盧克索神廟前，1830 年代由埃及總督穆罕默德·阿里贈予法國，1836 年在巴黎豎立。\n❌ (A) 荷蘭與這座方尖碑的來源無關。\n❌ (B) 德國並未致贈此碑。\n❌ (C) 瑞士同樣與這件古埃及文物無關。\n📚 出處：巴黎地標（協和廣場盧克索方尖碑）"
+   "exp": "✅ (D) 協和廣場的盧克索方尖碑原立於埃及底比斯盧克索神廟前，1830 年代由埃及總督穆罕默德·阿里贈予法國，1836 年在巴黎豎立。\n❌ (A) 荷蘭與這座方尖碑的來源無關。\n❌ (B) 德國並未致贈此碑。\n❌ (C) 瑞士同樣與這件古埃及文物無關。\n📚 出處：巴黎地標（協和廣場盧克索方尖碑）",
+   "psg": "Devant vous, l’Arc de triomphe qui a été construit pour célébrer les victoires de Napoléon Ier. Sa construction a duré 30 ans, de 1806 à 1836. Nous descendons maintenant l’avenue des Champs-Élysées qui a été dessinée au XVIIe siècle sous Louis XIV. C’est la plus longue avenue de Paris : 2 km de long sur 71 m de large. Aujourd’hui, sur cette avenue se déroulent les grands événements de la nation, comme le défilé du 14 Juillet. Nous arrivons sur la place de la Concorde, qui date du XVIIIe siècle. Au milieu, vous voyez l’obélisque de Louqsor qui remonte au XIIIe siècle avant Jésus-Christ. Il a été donné à la France par l’Égypte en 1836. Sur votre droite, au loin, vous apercevez le symbole de Paris : la tour Eiffel, qui a été érigée en 1889 pour l’Exposition universelle. De l’autre côté du pont de la Cοncorde, vous avez le palais Bourbon, c’est le siège de l’Assemblée nationale. Nous continuons notre visite en direction de la cathédrale Notre-Dame de Paris. Sur votre gauche, vous pouvez admirer le palais du Louvre, un des plus grands musées du monde. Nous poursuivons notre découverte de Paris : nous longeons les quais de la Seine, qui ont été classés en 1990 au Patrimoine mondial de l’humanité par l’Unesco. Devant vous, sur votre droite, Notre-Dame de Paris. C’est un chef-d’œuvre de l’architecture gothique qui date du Moyen Âge."
   },
   {
    "n": 75,
@@ -1063,7 +1064,8 @@ window.APP_EXAM_PAPERS['tou-106-1-l006'] = {
     "la tour Eiffel"
    ],
    "a": 3,
-   "exp": "✅ (D) 艾菲爾鐵塔是為 1889 年巴黎萬國博覽會（Exposition universelle）而建，兼作紀念法國大革命一百週年的入口拱門。\n❌ (A) 香榭麗舍大道是 17 世紀起闢建的林蔭大道，非為博覽會而建。\n❌ (B) 協和廣場 18 世紀即已興建，原名路易十五廣場。\n❌ (C) 巴黎聖母院是 12 世紀起興建的主教座堂。\n📚 出處：巴黎地標（1889 年萬國博覽會與艾菲爾鐵塔）"
+   "exp": "✅ (D) 艾菲爾鐵塔是為 1889 年巴黎萬國博覽會（Exposition universelle）而建，兼作紀念法國大革命一百週年的入口拱門。\n❌ (A) 香榭麗舍大道是 17 世紀起闢建的林蔭大道，非為博覽會而建。\n❌ (B) 協和廣場 18 世紀即已興建，原名路易十五廣場。\n❌ (C) 巴黎聖母院是 12 世紀起興建的主教座堂。\n📚 出處：巴黎地標（1889 年萬國博覽會與艾菲爾鐵塔）",
+   "psg": "Devant vous, l’Arc de triomphe qui a été construit pour célébrer les victoires de Napoléon Ier. Sa construction a duré 30 ans, de 1806 à 1836. Nous descendons maintenant l’avenue des Champs-Élysées qui a été dessinée au XVIIe siècle sous Louis XIV. C’est la plus longue avenue de Paris : 2 km de long sur 71 m de large. Aujourd’hui, sur cette avenue se déroulent les grands événements de la nation, comme le défilé du 14 Juillet. Nous arrivons sur la place de la Concorde, qui date du XVIIIe siècle. Au milieu, vous voyez l’obélisque de Louqsor qui remonte au XIIIe siècle avant Jésus-Christ. Il a été donné à la France par l’Égypte en 1836. Sur votre droite, au loin, vous apercevez le symbole de Paris : la tour Eiffel, qui a été érigée en 1889 pour l’Exposition universelle. De l’autre côté du pont de la Cοncorde, vous avez le palais Bourbon, c’est le siège de l’Assemblée nationale. Nous continuons notre visite en direction de la cathédrale Notre-Dame de Paris. Sur votre gauche, vous pouvez admirer le palais du Louvre, un des plus grands musées du monde. Nous poursuivons notre découverte de Paris : nous longeons les quais de la Seine, qui ont été classés en 1990 au Patrimoine mondial de l’humanité par l’Unesco. Devant vous, sur votre droite, Notre-Dame de Paris. C’est un chef-d’œuvre de l’architecture gothique qui date du Moyen Âge."
   },
   {
    "n": 76,

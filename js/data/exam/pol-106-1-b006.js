@@ -738,7 +738,7 @@ window.APP_EXAM_PAPERS['pol-106-1-b006'] = {
     "policy development",
     "negative discipline",
     "training",
-    "supervision50720-5102051220-51320"
+    "supervision"
    ],
    "a": 1,
    "exp": "✅ (B) negative discipline 意為「負向懲戒/消極懲戒」，指事後之懲罰手段，並非預防（prevent）職場性騷擾之前瞻性預防機制。\n❌ (A) policy development 意為「政策制定」，建立明確之防制指引與規章為有效預防騷擾之措施。\n❌ (C) training 意為「員工訓練」，透過在職性平教育能提高全員警覺並防範騷擾行為。\n❌ (D) supervision 意為「主管督導」，落實日常督導能及早發決並防範職場不當言行。\n📚 出處：警察專業英文（職場管理與性騷擾防治）。"

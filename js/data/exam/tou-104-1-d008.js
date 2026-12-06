@@ -1007,7 +1007,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
     "París"
    ],
    "a": 3,
-   "exp": "✅ (D) París 曾多次舉辦世界博覽會（如 1889、1900 年），為正確選項。\n❌ (A) Bilbao 未舉辦過世界博覽會。\n❌ (B) Madrid 未舉辦過世界博覽會。\n❌ (C) Nueva York 雖曾辦世博會，但本題依文本所述答案為 París。\n📚 出處：西語文化常識（Exposición Universal：París 1889/1900）"
+   "exp": "✅ (D) París 曾多次舉辦世界博覽會（如 1889、1900 年），為正確選項。\n❌ (A) Bilbao 未舉辦過世界博覽會。\n❌ (B) Madrid 未舉辦過世界博覽會。\n❌ (C) Nueva York 雖曾辦世博會，但本題依文本所述答案為 París。\n📚 出處：西語文化常識（Exposición Universal：París 1889/1900）",
+   "psg": "En 1937, en plena Guerra Civil española, el gobierno de la República española encargó a Pablo Picasso un cuadro para exponerlo en el pabellón de España de la Exposición Universal de París. En esos días se produjo un ataque de la aviación alemana contra Guernica, un pueblo de Euskadi, en el norte de España. Picasso, en recuerdo de ese bombardeo, pintó su cuadro, en el que reflejó el dolor y el sufrimiento de la gente en la guerra. Durante la II Guerra Mundial el cuadro fue trasladado al Museo de Arte Moderno de Nueva York (MOMA). El cuadro está en Madrid desde 1981, cuando España era ya una democracia, como soñaba Picasso. Actualmente se expone en el Museo Nacional de Arte Contemporáneo Reina Sofía, de la capital española, y cada año lo ven millones de personas."
   },
   {
    "n": 72,
@@ -1021,7 +1022,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
     "Nueva York"
    ],
    "a": 1,
-   "exp": "✅ (B) Guernica 於 1937 年西班牙內戰期間遭轟炸，即畢卡索名畫《格爾尼卡》所描繪的事件。\n❌ (A) París 未發生此類轟炸事件。\n❌ (C) Madrid 非本題文本所述轟炸地。\n❌ (D) Nueva York 亦然，與史實不符。\n📚 出處：西語文化常識（1937 年 Guernica 轟炸事件）"
+   "exp": "✅ (B) Guernica 於 1937 年西班牙內戰期間遭轟炸，即畢卡索名畫《格爾尼卡》所描繪的事件。\n❌ (A) París 未發生此類轟炸事件。\n❌ (C) Madrid 非本題文本所述轟炸地。\n❌ (D) Nueva York 亦然，與史實不符。\n📚 出處：西語文化常識（1937 年 Guernica 轟炸事件）",
+   "psg": "En 1937, en plena Guerra Civil española, el gobierno de la República española encargó a Pablo Picasso un cuadro para exponerlo en el pabellón de España de la Exposición Universal de París. En esos días se produjo un ataque de la aviación alemana contra Guernica, un pueblo de Euskadi, en el norte de España. Picasso, en recuerdo de ese bombardeo, pintó su cuadro, en el que reflejó el dolor y el sufrimiento de la gente en la guerra. Durante la II Guerra Mundial el cuadro fue trasladado al Museo de Arte Moderno de Nueva York (MOMA). El cuadro está en Madrid desde 1981, cuando España era ya una democracia, como soñaba Picasso. Actualmente se expone en el Museo Nacional de Arte Contemporáneo Reina Sofía, de la capital española, y cada año lo ven millones de personas."
   },
   {
    "n": 73,
@@ -1035,7 +1037,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
     "100"
    ],
    "a": 0,
-   "exp": "✅ (A) 30 依文本敘述，該畫作在紐約停留超過 30 年後才歸還西班牙。\n❌ (B) 50 與文本所述年數不符。\n❌ (C) 60 與文本所述年數不符。\n❌ (D) 100 與文本所述年數不符。\n📚 出處：西語閱讀（畢卡索《格爾尼卡》典藏流轉）"
+   "exp": "✅ (A) 30 依文本敘述，該畫作在紐約停留超過 30 年後才歸還西班牙。\n❌ (B) 50 與文本所述年數不符。\n❌ (C) 60 與文本所述年數不符。\n❌ (D) 100 與文本所述年數不符。\n📚 出處：西語閱讀（畢卡索《格爾尼卡》典藏流轉）",
+   "psg": "En 1937, en plena Guerra Civil española, el gobierno de la República española encargó a Pablo Picasso un cuadro para exponerlo en el pabellón de España de la Exposición Universal de París. En esos días se produjo un ataque de la aviación alemana contra Guernica, un pueblo de Euskadi, en el norte de España. Picasso, en recuerdo de ese bombardeo, pintó su cuadro, en el que reflejó el dolor y el sufrimiento de la gente en la guerra. Durante la II Guerra Mundial el cuadro fue trasladado al Museo de Arte Moderno de Nueva York (MOMA). El cuadro está en Madrid desde 1981, cuando España era ya una democracia, como soñaba Picasso. Actualmente se expone en el Museo Nacional de Arte Contemporáneo Reina Sofía, de la capital española, y cada año lo ven millones de personas."
   },
   {
    "n": 74,
@@ -1049,7 +1052,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
     "Madrid"
    ],
    "a": 3,
-   "exp": "✅ (D) Madrid 該畫作現藏於馬德里蘇菲亞王后國家藝術中心博物館（Museo Reina Sofía）。\n❌ (A) Nueva York 為畫作先前長期停留地，非現藏地。\n❌ (B) Barcelona 並非現藏地。\n❌ (C) Málaga 為畢卡索出生地，非畫作現藏地。\n📚 出處：西語文化常識（《格爾尼卡》現藏馬德里 Museo Reina Sofía）"
+   "exp": "✅ (D) Madrid 該畫作現藏於馬德里蘇菲亞王后國家藝術中心博物館（Museo Reina Sofía）。\n❌ (A) Nueva York 為畫作先前長期停留地，非現藏地。\n❌ (B) Barcelona 並非現藏地。\n❌ (C) Málaga 為畢卡索出生地，非畫作現藏地。\n📚 出處：西語文化常識（《格爾尼卡》現藏馬德里 Museo Reina Sofía）",
+   "psg": "En 1937, en plena Guerra Civil española, el gobierno de la República española encargó a Pablo Picasso un cuadro para exponerlo en el pabellón de España de la Exposición Universal de París. En esos días se produjo un ataque de la aviación alemana contra Guernica, un pueblo de Euskadi, en el norte de España. Picasso, en recuerdo de ese bombardeo, pintó su cuadro, en el que reflejó el dolor y el sufrimiento de la gente en la guerra. Durante la II Guerra Mundial el cuadro fue trasladado al Museo de Arte Moderno de Nueva York (MOMA). El cuadro está en Madrid desde 1981, cuando España era ya una democracia, como soñaba Picasso. Actualmente se expone en el Museo Nacional de Arte Contemporáneo Reina Sofía, de la capital española, y cada año lo ven millones de personas."
   },
   {
    "n": 75,
@@ -1063,7 +1067,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
     "americano"
    ],
    "a": 0,
-   "exp": "✅ (A) español 西班牙共和政府於 1937 年委託畢卡索為巴黎世博會西班牙館創作此畫。\n❌ (B) alemán 德國是轟炸格爾尼卡的一方，非委託者。\n❌ (C) francés 法國為主辦國，非委託者。\n❌ (D) americano 美國非委託者。\n📚 出處：西語文化常識（西班牙共和政府委託畢卡索繪製《格爾尼卡》）"
+   "exp": "✅ (A) español 西班牙共和政府於 1937 年委託畢卡索為巴黎世博會西班牙館創作此畫。\n❌ (B) alemán 德國是轟炸格爾尼卡的一方，非委託者。\n❌ (C) francés 法國為主辦國，非委託者。\n❌ (D) americano 美國非委託者。\n📚 出處：西語文化常識（西班牙共和政府委託畢卡索繪製《格爾尼卡》）",
+   "psg": "En 1937, en plena Guerra Civil española, el gobierno de la República española encargó a Pablo Picasso un cuadro para exponerlo en el pabellón de España de la Exposición Universal de París. En esos días se produjo un ataque de la aviación alemana contra Guernica, un pueblo de Euskadi, en el norte de España. Picasso, en recuerdo de ese bombardeo, pintó su cuadro, en el que reflejó el dolor y el sufrimiento de la gente en la guerra. Durante la II Guerra Mundial el cuadro fue trasladado al Museo de Arte Moderno de Nueva York (MOMA). El cuadro está en Madrid desde 1981, cuando España era ya una democracia, como soñaba Picasso. Actualmente se expone en el Museo Nacional de Arte Contemporáneo Reina Sofía, de la capital española, y cada año lo ven millones de personas."
   },
   {
    "n": 76,
@@ -1077,7 +1082,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
     "cantidad"
    ],
    "a": 2,
-   "exp": "✅ (C) envergadura 在此指計畫的「規模、重要性」，故與 importancia 意義最接近。\n❌ (A) calidad 意為「品質」，雖有關但非 envergadura 的核心義。\n❌ (B) precio 意為「價格」，與此詞無關。\n❌ (D) cantidad 意為「數量」，envergadura 側重規模與重要性而非單純數量。\n📚 出處：西班牙語字彙（envergadura＝ importancia、magnitud）"
+   "exp": "✅ (C) envergadura 在此指計畫的「規模、重要性」，故與 importancia 意義最接近。\n❌ (A) calidad 意為「品質」，雖有關但非 envergadura 的核心義。\n❌ (B) precio 意為「價格」，與此詞無關。\n❌ (D) cantidad 意為「數量」，envergadura 側重規模與重要性而非單純數量。\n📚 出處：西班牙語字彙（envergadura＝ importancia、magnitud）",
+   "psg": "A partir de mediados de los años 80 Chile inicia una estrategia exportadora de gran envergadura, lo que le ha permitido estar hoy entre los grandes exportadores de vino del munndo. En 1998 Chile exportó vino a 85 países y ocupó el tercer lugar del total de la importación de este producto a los Estados Unidos, después de Francia e Italia. Chile cuenta con una tradición vitivinícola iniciada hace 400 años, heredada de los conquistadores españoles que llegaron a estas tierras. A esta tradición se ha sumado el clima y la riqueza de la tierra que permite producir vinos de alta calidad. Muchas de las vides que crecen en Chile fueron importadas de Francia en 1800, el mismo año en el que una desastrosa plaga destruyó muchas vides en Europa y en el mundo. Sin embargo, el aislamiento en el que se encuentra Chile por su situación geográfica, le permite ahora contar con las únicas especies originales de aquellas vides.（出處: Ventana a la civilización: cultura y tiempo libre）"
   },
   {
    "n": 77,
@@ -1091,7 +1097,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
     "Italia"
    ],
    "a": 3,
-   "exp": "✅ (D) Italia 依文本，智利為對美葡萄酒出口國之一，而第二大出口國為義大利。\n❌ (A) España 非文本所述第二大出口國。\n❌ (B) Chile 為文本主角，但非第二大。\n❌ (C) Francia 非第二大出口國。\n📚 出處：西語閱讀（智利葡萄酒出口文本）"
+   "exp": "✅ (D) Italia 依文本，智利為對美葡萄酒出口國之一，而第二大出口國為義大利。\n❌ (A) España 非文本所述第二大出口國。\n❌ (B) Chile 為文本主角，但非第二大。\n❌ (C) Francia 非第二大出口國。\n📚 出處：西語閱讀（智利葡萄酒出口文本）",
+   "psg": "A partir de mediados de los años 80 Chile inicia una estrategia exportadora de gran envergadura, lo que le ha permitido estar hoy entre los grandes exportadores de vino del munndo. En 1998 Chile exportó vino a 85 países y ocupó el tercer lugar del total de la importación de este producto a los Estados Unidos, después de Francia e Italia. Chile cuenta con una tradición vitivinícola iniciada hace 400 años, heredada de los conquistadores españoles que llegaron a estas tierras. A esta tradición se ha sumado el clima y la riqueza de la tierra que permite producir vinos de alta calidad. Muchas de las vides que crecen en Chile fueron importadas de Francia en 1800, el mismo año en el que una desastrosa plaga destruyó muchas vides en Europa y en el mundo. Sin embargo, el aislamiento en el que se encuentra Chile por su situación geográfica, le permite ahora contar con las únicas especies originales de aquellas vides.（出處: Ventana a la civilización: cultura y tiempo libre）"
   },
   {
    "n": 78,
@@ -1105,7 +1112,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
     "va"
    ],
    "a": 1,
-   "exp": "✅ (B) tiene 「cuenta con」為固定片語，意為「擁有、具備」，故等於 tiene。\n❌ (A) dice 意為「說」，與「擁有」無關。\n❌ (C) es 意為「是」，不能表示「擁有」。\n❌ (D) va 意為「去」，語意不符。\n📚 出處：西班牙語片語（contar con＝ tener）"
+   "exp": "✅ (B) tiene 「cuenta con」為固定片語，意為「擁有、具備」，故等於 tiene。\n❌ (A) dice 意為「說」，與「擁有」無關。\n❌ (C) es 意為「是」，不能表示「擁有」。\n❌ (D) va 意為「去」，語意不符。\n📚 出處：西班牙語片語（contar con＝ tener）",
+   "psg": "A partir de mediados de los años 80 Chile inicia una estrategia exportadora de gran envergadura, lo que le ha permitido estar hoy entre los grandes exportadores de vino del munndo. En 1998 Chile exportó vino a 85 países y ocupó el tercer lugar del total de la importación de este producto a los Estados Unidos, después de Francia e Italia. Chile cuenta con una tradición vitivinícola iniciada hace 400 años, heredada de los conquistadores españoles que llegaron a estas tierras. A esta tradición se ha sumado el clima y la riqueza de la tierra que permite producir vinos de alta calidad. Muchas de las vides que crecen en Chile fueron importadas de Francia en 1800, el mismo año en el que una desastrosa plaga destruyó muchas vides en Europa y en el mundo. Sin embargo, el aislamiento en el que se encuentra Chile por su situación geográfica, le permite ahora contar con las únicas especies originales de aquellas vides.（出處: Ventana a la civilización: cultura y tiempo libre）"
   },
   {
    "n": 79,
@@ -1119,7 +1127,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
     "Chile cuenta con una tradición vitivinícola muy lejana."
    ],
    "a": 1,
-   "exp": "✅ (B) Chile está en una región muy aislada 文本指出智利因地理位置偏遠孤立，得以避開 1800 年歐洲與世界各地的自然灾害。\n❌ (A) 文本未提及政府採取適當措施。\n❌ (C) 葡萄藤著名與否並非避災原因。\n❌ (D) 釀酒傳統悠久與避開災害無直接因果。\n📚 出處：西語閱讀（智利地理孤立與葡萄種植）"
+   "exp": "✅ (B) Chile está en una región muy aislada 文本指出智利因地理位置偏遠孤立，得以避開 1800 年歐洲與世界各地的自然灾害。\n❌ (A) 文本未提及政府採取適當措施。\n❌ (C) 葡萄藤著名與否並非避災原因。\n❌ (D) 釀酒傳統悠久與避開災害無直接因果。\n📚 出處：西語閱讀（智利地理孤立與葡萄種植）",
+   "psg": "A partir de mediados de los años 80 Chile inicia una estrategia exportadora de gran envergadura, lo que le ha permitido estar hoy entre los grandes exportadores de vino del munndo. En 1998 Chile exportó vino a 85 países y ocupó el tercer lugar del total de la importación de este producto a los Estados Unidos, después de Francia e Italia. Chile cuenta con una tradición vitivinícola iniciada hace 400 años, heredada de los conquistadores españoles que llegaron a estas tierras. A esta tradición se ha sumado el clima y la riqueza de la tierra que permite producir vinos de alta calidad. Muchas de las vides que crecen en Chile fueron importadas de Francia en 1800, el mismo año en el que una desastrosa plaga destruyó muchas vides en Europa y en el mundo. Sin embargo, el aislamiento en el que se encuentra Chile por su situación geográfica, le permite ahora contar con las únicas especies originales de aquellas vides.（出處: Ventana a la civilización: cultura y tiempo libre）"
   },
   {
    "n": 80,
@@ -1133,7 +1142,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d008'] = {
     "Estados Unidos"
    ],
    "a": 2,
-   "exp": "✅ (C) Francia 文本指出智利大部分葡萄藤源自法國。\n❌ (A) España 非文本所述主要來源。\n❌ (B) Italia 非文本所述主要來源。\n❌ (D) Estados Unidos 非文本所述來源。\n📚 出處：西語閱讀（智利葡萄藤的法國起源）"
+   "exp": "✅ (C) Francia 文本指出智利大部分葡萄藤源自法國。\n❌ (A) España 非文本所述主要來源。\n❌ (B) Italia 非文本所述主要來源。\n❌ (D) Estados Unidos 非文本所述來源。\n📚 出處：西語閱讀（智利葡萄藤的法國起源）",
+   "psg": "A partir de mediados de los años 80 Chile inicia una estrategia exportadora de gran envergadura, lo que le ha permitido estar hoy entre los grandes exportadores de vino del munndo. En 1998 Chile exportó vino a 85 países y ocupó el tercer lugar del total de la importación de este producto a los Estados Unidos, después de Francia e Italia. Chile cuenta con una tradición vitivinícola iniciada hace 400 años, heredada de los conquistadores españoles que llegaron a estas tierras. A esta tradición se ha sumado el clima y la riqueza de la tierra que permite producir vinos de alta calidad. Muchas de las vides que crecen en Chile fueron importadas de Francia en 1800, el mismo año en el que una desastrosa plaga destruyó muchas vides en Europa y en el mundo. Sin embargo, el aislamiento en el que se encuentra Chile por su situación geográfica, le permite ahora contar con las únicas especies originales de aquellas vides.（出處: Ventana a la civilización: cultura y tiempo libre）"
   }
  ]
 };

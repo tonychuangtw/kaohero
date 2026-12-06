@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['loc-112-1-a002'] = {
     "efficient",
     "malfunctioning",
     "affluent",
-    "outstanding請依下文回答第 41 至第 45 題：Wolf pack leadership has long been of great interest to many scientists. What makes a wolf decide to ＿＿＿ 41 out on"
+    "outstanding"
    ],
    "a": 1,
    "exp": "✅ (B) malfunctioning 意為「故障的」，故障的探測器使資料毀損，影響實驗結果的準確性。\n❌ (A) efficient 是有效率的。\n❌ (C) affluent 是富裕的。\n❌ (D) outstanding 是傑出的，三者都無法解釋資料毀損。\n📚 出處：英文字彙（malfunction 的字義）"
@@ -579,76 +579,71 @@ window.APP_EXAM_PAPERS['loc-112-1-a002'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 41 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "strike",
+    "churn",
+    "phase",
+    "blurt"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/112200_301_0205_41.webp"
+   "psg": "Wolf pack leadership has long been of great interest to many scientists. What makes a wolf decide to ＿＿＿ 41 out on its own and assert leadership of its pack? That question has long 42 scientists. Now, a new study shows that gray wolves infected with the parasite Toxoplasma gondii are more likely to become top dogs than uninfected wolves. The finding forces us to think more broadly about what influences how animals act, says Kira Cassidy, a 43 biologist. Toxoplasma gondii is a single-celled parasite that infects at least one-third of the world’s human population at any given time with the disease toxoplasmosis. 44 the infection is usually mild, it can be fatal to the young or immune- suppressed. It’s famous for its ability to 45 its hosts, most notably in making rodents reckless around house cats. Toxoplasma can only reproduce in the intestines of domestic or wild cats, yet it is widespread in nature, and can infect any warm-blooded animal."
   },
   {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 42 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "laminated",
+    "intrigued",
+    "paralleled",
+    "traversed"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/112200_301_0205_42.webp"
+   "psg": "Wolf pack leadership has long been of great interest to many scientists. What makes a wolf decide to ＿＿＿ 41 out on its own and assert leadership of its pack? That question has long 42 scientists. Now, a new study shows that gray wolves infected with the parasite Toxoplasma gondii are more likely to become top dogs than uninfected wolves. The finding forces us to think more broadly about what influences how animals act, says Kira Cassidy, a 43 biologist. Toxoplasma gondii is a single-celled parasite that infects at least one-third of the world’s human population at any given time with the disease toxoplasmosis. 44 the infection is usually mild, it can be fatal to the young or immune- suppressed. It’s famous for its ability to 45 its hosts, most notably in making rodents reckless around house cats. Toxoplasma can only reproduce in the intestines of domestic or wild cats, yet it is widespread in nature, and can infect any warm-blooded animal."
   },
   {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "marine",
+    "nutritional",
+    "wildlife",
+    "forensic"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/112200_301_0205_43.webp"
+   "psg": "Wolf pack leadership has long been of great interest to many scientists. What makes a wolf decide to ＿＿＿ 41 out on its own and assert leadership of its pack? That question has long 42 scientists. Now, a new study shows that gray wolves infected with the parasite Toxoplasma gondii are more likely to become top dogs than uninfected wolves. The finding forces us to think more broadly about what influences how animals act, says Kira Cassidy, a 43 biologist. Toxoplasma gondii is a single-celled parasite that infects at least one-third of the world’s human population at any given time with the disease toxoplasmosis. 44 the infection is usually mild, it can be fatal to the young or immune- suppressed. It’s famous for its ability to 45 its hosts, most notably in making rodents reckless around house cats. Toxoplasma can only reproduce in the intestines of domestic or wild cats, yet it is widespread in nature, and can infect any warm-blooded animal."
   },
   {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 44 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "While",
+    "What",
+    "Which",
+    "How"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/112200_301_0205_44.webp"
+   "psg": "Wolf pack leadership has long been of great interest to many scientists. What makes a wolf decide to ＿＿＿ 41 out on its own and assert leadership of its pack? That question has long 42 scientists. Now, a new study shows that gray wolves infected with the parasite Toxoplasma gondii are more likely to become top dogs than uninfected wolves. The finding forces us to think more broadly about what influences how animals act, says Kira Cassidy, a 43 biologist. Toxoplasma gondii is a single-celled parasite that infects at least one-third of the world’s human population at any given time with the disease toxoplasmosis. 44 the infection is usually mild, it can be fatal to the young or immune- suppressed. It’s famous for its ability to 45 its hosts, most notably in making rodents reckless around house cats. Toxoplasma can only reproduce in the intestines of domestic or wild cats, yet it is widespread in nature, and can infect any warm-blooded animal."
   },
   {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 45 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "transplant",
+    "manipulate",
+    "demobilize",
+    "impoverish"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/112200_301_0205_45.webp"
+   "psg": "Wolf pack leadership has long been of great interest to many scientists. What makes a wolf decide to ＿＿＿ 41 out on its own and assert leadership of its pack? That question has long 42 scientists. Now, a new study shows that gray wolves infected with the parasite Toxoplasma gondii are more likely to become top dogs than uninfected wolves. The finding forces us to think more broadly about what influences how animals act, says Kira Cassidy, a 43 biologist. Toxoplasma gondii is a single-celled parasite that infects at least one-third of the world’s human population at any given time with the disease toxoplasmosis. 44 the infection is usually mild, it can be fatal to the young or immune- suppressed. It’s famous for its ability to 45 its hosts, most notably in making rodents reckless around house cats. Toxoplasma can only reproduce in the intestines of domestic or wild cats, yet it is widespread in nature, and can infect any warm-blooded animal."
   },
   {
    "n": 46,
@@ -677,7 +672,8 @@ window.APP_EXAM_PAPERS['loc-112-1-a002'] = {
     "It was a failure because it was slow in learning new content."
    ],
    "a": 0,
-   "exp": "✅ (A) Tay 是微軟 2016 年 3 月在 Twitter 推出的聊天機器人，上線不到 24 小時就被網友「教壞」而發出種族歧視與仇恨言論，微軟當天即緊急下架，正是選項所說「推出第一天就被撤下」。\n❌ (B) Tay 由微軟（Microsoft）開發，不是 OpenAI；OpenAI 的產品是 GPT 系列與 ChatGPT。\n❌ (C) Tay 推出於 2016 年，ChatGPT 到 2022 年 11 月才問世，時間上不可能是為了與 ChatGPT 競爭而推出。\n❌ (D) Tay 失敗的原因不是學得慢，而是毫無過濾地快速吸收使用者餵給它的偏激內容。\n📚 出處：Microsoft 官方部落格〈Learning from Tay's introduction〉(2016-03-25)"
+   "exp": "✅ (A) Tay 是微軟 2016 年 3 月在 Twitter 推出的聊天機器人，上線不到 24 小時就被網友「教壞」而發出種族歧視與仇恨言論，微軟當天即緊急下架，正是選項所說「推出第一天就被撤下」。\n❌ (B) Tay 由微軟（Microsoft）開發，不是 OpenAI；OpenAI 的產品是 GPT 系列與 ChatGPT。\n❌ (C) Tay 推出於 2016 年，ChatGPT 到 2022 年 11 月才問世，時間上不可能是為了與 ChatGPT 競爭而推出。\n❌ (D) Tay 失敗的原因不是學得慢，而是毫無過濾地快速吸收使用者餵給它的偏激內容。\n📚 出處：Microsoft 官方部落格〈Learning from Tay's introduction〉(2016-03-25)",
+   "psg": "Soon after ChatGPT debuted in 2022, researchers tested what the artificial intelligence (AI) chatbot would write after it was asked questions peppered with conspiracy theories and false narratives. The results — in writings formatted as news articles, essays and television scripts — were so troubling that the researchers minced no words in their criticism of the new technology. Researchers predict that generative technology like ChatGPT could make disinformation cheaper and easier to produce for an even larger number of conspiracy theorists and spreaders of disinformation. Personalized, real-time chatbots could share conspiracy theories in increasingly credible and persuasive ways, researchers say, smoothing out human errors like poor syntax and mistranslations and advancing beyond easily discoverable copy-paste jobs. And they say that no available mitigation tactics can effectively combat it. Predecessors to ChatGPT, which was created by the company OpenAI, have been used for years to pepper online forums and social media platforms with comments and spam. Microsoft had to halt activity from its Tay chatbot within 24 hours of introducing it on Twitter in 2016 after trolls taught it to spew racist and xenophobic language. ChatGPT is far more powerful and sophisticated. Supplied with questions loaded with disinformation, it can produce convincing, clean variations on the content within seconds, without disclosing its sources. Recently, Microsoft and OpenAI introduced a new Bing search engine and web browser that can use chatbot technology to plan vacations, translate texts or conduct research. OpenAI researchers have long been nervous about chatbots falling into villainous hands. In a 2019 paper, they voiced their concern about their chatbot’s capabilities to lower costs of disinformation campaigns and aid in the malicious pursuit of monetary gains, particular political agendas, and/or desires to create chaos or confusion. OpenAI uses machines and humans to monitor content that is fed into and produced by ChatGPT. The company relies on both its human AI trainers and feedback from users to identify and filter out toxic training data while teaching ChatGPT to produce better-informed responses. OpenAI’s policies prohibit use of its technology to promote dishonesty, deceive or manipulate users or attempt to influence politics; the company offers a free moderation tool to handle content that promotes hate, self-harm, violence or sex."
   },
   {
    "n": 48,

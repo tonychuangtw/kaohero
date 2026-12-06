@@ -951,7 +951,8 @@ window.APP_EXAM_PAPERS['tou-112-1-d014'] = {
     "Tượng trưng cho sự sum họp, thành công, đầm ấm."
    ],
    "a": 1,
-   "exp": "✅ (B) 台灣中秋節烤肉文化的核心在於月圓人團圓，象徵親友家人「團聚（sum họp）」、「幸福（hạnh phúc）」與家庭「溫馨（đầm ấm）」。\n❌ (A) 烤肉的核心在於親人團圓（sum họp），而非單純強調衣食溫飽（no đủ）。\n❌ (C) 雖然氣氛歡樂，但傳統節慶文化更強調家庭親情之「溫馨（đầm ấm）」而非一般的「歡樂（vui vẻ）」。\n❌ (D) 中秋烤肉為闔家團聚之民俗活動，與個人事業「成功（thành công）」無直接文化象徵關聯。\n📚 出處：台灣節慶與民俗文化（中秋節烤肉習俗之文化意涵）"
+   "exp": "✅ (B) 台灣中秋節烤肉文化的核心在於月圓人團圓，象徵親友家人「團聚（sum họp）」、「幸福（hạnh phúc）」與家庭「溫馨（đầm ấm）」。\n❌ (A) 烤肉的核心在於親人團圓（sum họp），而非單純強調衣食溫飽（no đủ）。\n❌ (C) 雖然氣氛歡樂，但傳統節慶文化更強調家庭親情之「溫馨（đầm ấm）」而非一般的「歡樂（vui vẻ）」。\n❌ (D) 中秋烤肉為闔家團聚之民俗活動，與個人事業「成功（thành công）」無直接文化象徵關聯。\n📚 出處：台灣節慶與民俗文化（中秋節烤肉習俗之文化意涵）",
+   "psg": "Tết Trung Thu ở Đài Loan mà nhiều người có thể chưa biết, đó chính là ngoài bánh trung thu và bưởi, người dân Đài Loan còn tổ chức nướng thịt ăn vào ngày kỉ niệm đặc biệt này. Bởi, theo quan niệm của người Đài Loan, việc nướng thịt trong ngày tết Trung Thu tượng trưng cho sự sum họp, hạnh phúc, đầm ấm khi cả nhà quây quần bên bếp than hồng cùng nhau nướng và thưởng thức những miếng thịt tươi ngon."
   },
   {
    "n": 68,

@@ -920,7 +920,7 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
     "porter misère",
     "porter plaisir",
     "porter plainte",
-    "porter paroleLe train"
+    "porter parole"
    ],
    "a": 2,
    "exp": "✅ (C) porter plainte 是固定片語，意為「報案、提出告訴」，錢包在地鐵被偷到警局就是要報案。\n❌ (A) porter misère 不是法語慣用語，misère 指困苦、悲慘。\n❌ (B) porter plaisir 不成片語，「令人高興」的說法是 faire plaisir。\n❌ (D) porter parole 不成片語，porte-parole 是名詞「發言人」，與報案無關。\n📚 出處：法語治安會話（porter plainte 報案）"
@@ -937,7 +937,8 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
     "pendant"
    ],
    "a": 3,
-   "exp": "✅ (D) pendant + 一段時間表示「持續多久」，「來看你一星期」即停留期間為一週，說 pendant une semaine。\n❌ (A) après une semaine 指「一星期之後」，講的是時間點而非停留長度。\n❌ (B) avant une semaine 指「一星期之前」，同樣是時間點。\n❌ (C) dans une semaine 指「一星期後（才會來）」，說的是行動發生的時間，不是停留多久。\n📚 出處：法語時間介系詞（pendant 持續期間 vs. dans 多久之後）"
+   "exp": "✅ (D) pendant + 一段時間表示「持續多久」，「來看你一星期」即停留期間為一週，說 pendant une semaine。\n❌ (A) après une semaine 指「一星期之後」，講的是時間點而非停留長度。\n❌ (B) avant une semaine 指「一星期之前」，同樣是時間點。\n❌ (C) dans une semaine 指「一星期後（才會來）」，說的是行動發生的時間，不是停留多久。\n📚 出處：法語時間介系詞（pendant 持續期間 vs. dans 多久之後）",
+   "psg": "Le train Votre ami Mathieu vient vous voir une semaine. Vous allez le chercher à la gare du Nord. Ecoutez l’annonce : « Le train direct 1 235, en provenance de Lille et à destination de Paris, aura dix minutes de retard. Il est annoncé quai 17. Je répète : Le train direct 1 235, en provenance de Lille, à destination de Paris, est annoncé dix minutes après l’heure prévue et stationnera quai 17. »"
   },
   {
    "n": 67,
@@ -951,7 +952,8 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
     "prendre."
    ],
    "a": 3,
-   "exp": "✅ (D) aller chercher quelqu’un à la gare 意為「去車站接某人」，此處 chercher 等於去把人接回來，語意最接近 prendre。\n❌ (A) découvrir 指發現、發掘新事物，與接人無關。\n❌ (B) voir 只是見面、看見，沒有前往接送的意思。\n❌ (C) rechercher 指搜尋、查訪下落，用於找失物或找失蹤的人。\n📚 出處：法語動詞語意（aller chercher qqn 去接某人）"
+   "exp": "✅ (D) aller chercher quelqu’un à la gare 意為「去車站接某人」，此處 chercher 等於去把人接回來，語意最接近 prendre。\n❌ (A) découvrir 指發現、發掘新事物，與接人無關。\n❌ (B) voir 只是見面、看見，沒有前往接送的意思。\n❌ (C) rechercher 指搜尋、查訪下落，用於找失物或找失蹤的人。\n📚 出處：法語動詞語意（aller chercher qqn 去接某人）",
+   "psg": "Le train Votre ami Mathieu vient vous voir une semaine. Vous allez le chercher à la gare du Nord. Ecoutez l’annonce : « Le train direct 1 235, en provenance de Lille et à destination de Paris, aura dix minutes de retard. Il est annoncé quai 17. Je répète : Le train direct 1 235, en provenance de Lille, à destination de Paris, est annoncé dix minutes après l’heure prévue et stationnera quai 17. »"
   },
   {
    "n": 68,
@@ -1055,7 +1057,8 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
     "remarquable"
    ],
    "a": 2,
-   "exp": "✅ (C) 在商業與價格語境中 intéressant 指「划算、優惠的」，說這個方案很 intéressante 即條件很划算，同義詞為 avantageuse。\n❌ (A) amusante 指有趣好玩，形容娛樂性，不是方案的優惠性。\n❌ (B) riche 指豐富、富有，不用來形容價格條件划算。\n❌ (D) remarquable 指出色、引人注目，稱讚的是品質而非划算。\n📚 出處：法語詞義辨析（un prix / une offre intéressant(e) = avantageux）"
+   "exp": "✅ (C) 在商業與價格語境中 intéressant 指「划算、優惠的」，說這個方案很 intéressante 即條件很划算，同義詞為 avantageuse。\n❌ (A) amusante 指有趣好玩，形容娛樂性，不是方案的優惠性。\n❌ (B) riche 指豐富、富有，不用來形容價格條件划算。\n❌ (D) remarquable 指出色、引人注目，稱讚的是品質而非划算。\n📚 出處：法語詞義辨析（un prix / une offre intéressant(e) = avantageux）",
+   "psg": "Réserver un voyage A : Bonjour, Mademoiselle. Je voudrais faire un voyage pendant les vacances de Noël. Qu’est-ce que vous me proposez ? B : Avez-vous une idée de votre destination ? A : Non, mais je voudrais aller au soleil. Peut-être au Maroc ou en Tunisie. B : Préférez-vous faire un circuit ou voulez-vous rester dans un hôtel ? A : Je préfère passer une semaine dans un hôtel, au bord de la mer. Je voudrais faire du sport. J’adore le tennis. B : Je vois ! Nous proposons des forfaits d’une semaine à Noël dans un hôtel trois étoiles, au bord de la mer en Tunisie. Il y a la possibilité de jouer au tennis. Cette formule est très intéressante. Pour 480 euros, vous avez les billets d’avion, six nuits d’hôtel, tous les repas et les activités sportives. A : Ça m’intéresse. Je vais en parler à ma femme. Merci, Mademoiselle."
   },
   {
    "n": 75,
@@ -1129,7 +1132,8 @@ window.APP_EXAM_PAPERS['tou-109-1-l006'] = {
     "frais"
    ],
    "a": 1,
-   "exp": "✅ (B) antiquités（古董）指年代久遠的舊物件，形容詞為 anciens。\n❌ (A) nouveaux 指新的，與古董的定義正好相反。\n❌ (C) modernes 指現代的，同樣與古董相反。\n❌ (D) frais 指新鮮的，用於食物，不能形容器物的年代。\n📚 出處：法語字彙（antiquité 古董；ancien 古老的）"
+   "exp": "✅ (B) antiquités（古董）指年代久遠的舊物件，形容詞為 anciens。\n❌ (A) nouveaux 指新的，與古董的定義正好相反。\n❌ (C) modernes 指現代的，同樣與古董相反。\n❌ (D) frais 指新鮮的，用於食物，不能形容器物的年代。\n📚 出處：法語字彙（antiquité 古董；ancien 古老的）",
+   "psg": "Des marchés parisiens Dans Paris, il y a un marché aux fleurs ; il est dans le 4e arrondissement, place Louis Lépine et quai de la Corse, à la station de métro Cité. Il existe depuis 1808. Il est ouvert le lundi, le mardi, le mercredi, le jeudi, le vendredi, le samedi et le dimanche. Les enfants aiment venir le dimanche : il devient le marché aux oiseaux, mais il y a aussi des fleurs. Le marché aux Puces de Saint-Ouen est un très grand marché d’antiquités. Il comprend en totale onze marchés. Les antiquités sont des objets anciens ; il y a des livres, des meubles, des objets d’art, des bijoux, des vêtements. Il est ouvert toute l’année le samedi, le dimanche et le lundi, de 09h00 à 18h00. Il n’est pas dans Paris, mais très près : à la station de métro Porte de Clignancourt."
   },
   {
    "n": 80,

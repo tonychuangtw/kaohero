@@ -320,12 +320,12 @@ window.APP_EXAM_PAPERS['rai-106-1-raib006'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列 Java 程式碼中的兩個 method1 方法運用了物件導向程式設計中的何種概念？",
+   "q": "下列 Java 程式碼中的兩個 method1 方法運用了物件導向程式設計中的何種概念？\nclass A{\n    public int method1(int a, int b) { return a+b; }\n}\nclass B extends A {\n    public int method1(int a, int b) { return a-b; }\n}",
    "o": [
-    "class A{public int method1(int a, int b) { return a+b; }",
-    "}",
-    "class B extends A {public int method1(int a, int b) { return a-b; }",
-    "}"
+    "多載（overloading）",
+    "強制推翻（overriding）",
+    "抽象化（abstraction）",
+    "封裝（encapsulation）"
    ],
    "a": 1
   },

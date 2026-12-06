@@ -361,12 +361,12 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 程式的輸出應為何？ ＿＿＿ #include <stdio.h> ＿＿＿ int unknown(int array [], int size , int key) ＿＿＿ { ＿＿＿ int left = 0, right = size-1, middle; ＿＿＿ while( left <= right) ＿＿＿ {",
+   "q": "下列 C 程式的輸出應為何？\n#include <stdio.h>\nint unknown(int array [], int size , int key)\n{\n    int left = 0, right = size-1, middle;\n    while( left <= right)\n    {\n        middle = (left+right) / 2;\n        if( array[middle] == key){\n            return( array[middle]);\n        }\n        else if( array[middle] > key)\n            right = middle - 1;\n        else\n            left = middle + 1;\n    }\n    return(-1);\n}\nvoid main(){\n    int list[]={1,2,3,4,5};\n    int output =unknown(list, 5, 2);\n    printf(\"%d\", output);\n}",
    "o": [
-    "middle = (left+right) / 2;",
-    "if( array[middle] == key){return( array[middle]);",
-    "}",
-    "else if( array[middle] > key)right = middle - 1;elseleft = middle + 1;"
+    "-1",
+    "1",
+    "2",
+    "3"
    ],
    "a": 2
   },

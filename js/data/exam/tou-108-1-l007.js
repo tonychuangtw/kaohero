@@ -1006,7 +1006,8 @@ window.APP_EXAM_PAPERS['tou-108-1-l007'] = {
     "Ungefähr 2.000.",
     "Ungefähr 2.200."
    ],
-   "a": 1
+   "a": 1,
+   "psg": "Hallstatt am gleichnamigen See in Oberösterreich ist insbesondere bei chinesischen Touristen ein „Muss“. Die Hallstätter selbst haben immer weniger Freude damit. Um die Magie der 800-Seelen-Gemeinde im inneren Salzkammergut zu spüren, gibt es nur eine goldene Regel: In Hallstatt muss man übernachten. Wenn am späten Nachmittag die letzten Tagestouristen abziehen, legt sich eine unvergleichliche Stille über den Ort. Es sind Licht und Schatten eines Weltkulturerbes: Der Tourismus blüht, doch die Massen können auch zur Last werden. Pro Jahr kommen zwischen 600.000 und 700.000 Personen nach Hallstatt, im Schnitt 1.800 Personen pro Tag. Aus den Bussen steigen vorwiegend Chinesen, Japaner, Koreaner und Thailänder aus. Hallstatt lebt zwar von diesen Gästen, leidet aber massiv unter ihnen. Die Bürgerliste „Bürger für Hallstatt“ fordert vehement eine Obergrenze für Tagesgäste. Es brauche vor allem Beschränkungen bei den Bussen. Auch Hallstatts Bürgermeister Alexander Scheutz (SPÖ) kann sich eine Tagesobergrenze durchaus vorstellen, sieht aber massive Probleme bei der Umsetzung: „Wir haben eine Straße – und die führt weiter nach Obertraun. Ich kann nicht einfach die Schranken zumachen.“ Fakt sei aber: „Wir haben das Maximum erreicht. Mehr Touristen sind den Einheimischen nicht zumutbar.“"
   },
   {
    "n": 72,
@@ -1019,7 +1020,8 @@ window.APP_EXAM_PAPERS['tou-108-1-l007'] = {
     "den ersten Bus zu erreichen",
     "das Geld zu sparen"
    ],
-   "a": 1
+   "a": 1,
+   "psg": "Hallstatt am gleichnamigen See in Oberösterreich ist insbesondere bei chinesischen Touristen ein „Muss“. Die Hallstätter selbst haben immer weniger Freude damit. Um die Magie der 800-Seelen-Gemeinde im inneren Salzkammergut zu spüren, gibt es nur eine goldene Regel: In Hallstatt muss man übernachten. Wenn am späten Nachmittag die letzten Tagestouristen abziehen, legt sich eine unvergleichliche Stille über den Ort. Es sind Licht und Schatten eines Weltkulturerbes: Der Tourismus blüht, doch die Massen können auch zur Last werden. Pro Jahr kommen zwischen 600.000 und 700.000 Personen nach Hallstatt, im Schnitt 1.800 Personen pro Tag. Aus den Bussen steigen vorwiegend Chinesen, Japaner, Koreaner und Thailänder aus. Hallstatt lebt zwar von diesen Gästen, leidet aber massiv unter ihnen. Die Bürgerliste „Bürger für Hallstatt“ fordert vehement eine Obergrenze für Tagesgäste. Es brauche vor allem Beschränkungen bei den Bussen. Auch Hallstatts Bürgermeister Alexander Scheutz (SPÖ) kann sich eine Tagesobergrenze durchaus vorstellen, sieht aber massive Probleme bei der Umsetzung: „Wir haben eine Straße – und die führt weiter nach Obertraun. Ich kann nicht einfach die Schranken zumachen.“ Fakt sei aber: „Wir haben das Maximum erreicht. Mehr Touristen sind den Einheimischen nicht zumutbar.“"
   },
   {
    "n": 73,
@@ -1032,7 +1034,8 @@ window.APP_EXAM_PAPERS['tou-108-1-l007'] = {
     "Weil es zu viele Tagestouristen gibt, die mit den Bussen kommen.",
     "Weil es in Hallstatt zu wenig Hotels gibt."
    ],
-   "a": 2
+   "a": 2,
+   "psg": "Hallstatt am gleichnamigen See in Oberösterreich ist insbesondere bei chinesischen Touristen ein „Muss“. Die Hallstätter selbst haben immer weniger Freude damit. Um die Magie der 800-Seelen-Gemeinde im inneren Salzkammergut zu spüren, gibt es nur eine goldene Regel: In Hallstatt muss man übernachten. Wenn am späten Nachmittag die letzten Tagestouristen abziehen, legt sich eine unvergleichliche Stille über den Ort. Es sind Licht und Schatten eines Weltkulturerbes: Der Tourismus blüht, doch die Massen können auch zur Last werden. Pro Jahr kommen zwischen 600.000 und 700.000 Personen nach Hallstatt, im Schnitt 1.800 Personen pro Tag. Aus den Bussen steigen vorwiegend Chinesen, Japaner, Koreaner und Thailänder aus. Hallstatt lebt zwar von diesen Gästen, leidet aber massiv unter ihnen. Die Bürgerliste „Bürger für Hallstatt“ fordert vehement eine Obergrenze für Tagesgäste. Es brauche vor allem Beschränkungen bei den Bussen. Auch Hallstatts Bürgermeister Alexander Scheutz (SPÖ) kann sich eine Tagesobergrenze durchaus vorstellen, sieht aber massive Probleme bei der Umsetzung: „Wir haben eine Straße – und die führt weiter nach Obertraun. Ich kann nicht einfach die Schranken zumachen.“ Fakt sei aber: „Wir haben das Maximum erreicht. Mehr Touristen sind den Einheimischen nicht zumutbar.“"
   },
   {
    "n": 74,
@@ -1045,7 +1048,8 @@ window.APP_EXAM_PAPERS['tou-108-1-l007'] = {
     "Amerika",
     "Deutschland"
    ],
-   "a": 1
+   "a": 1,
+   "psg": "Hallstatt am gleichnamigen See in Oberösterreich ist insbesondere bei chinesischen Touristen ein „Muss“. Die Hallstätter selbst haben immer weniger Freude damit. Um die Magie der 800-Seelen-Gemeinde im inneren Salzkammergut zu spüren, gibt es nur eine goldene Regel: In Hallstatt muss man übernachten. Wenn am späten Nachmittag die letzten Tagestouristen abziehen, legt sich eine unvergleichliche Stille über den Ort. Es sind Licht und Schatten eines Weltkulturerbes: Der Tourismus blüht, doch die Massen können auch zur Last werden. Pro Jahr kommen zwischen 600.000 und 700.000 Personen nach Hallstatt, im Schnitt 1.800 Personen pro Tag. Aus den Bussen steigen vorwiegend Chinesen, Japaner, Koreaner und Thailänder aus. Hallstatt lebt zwar von diesen Gästen, leidet aber massiv unter ihnen. Die Bürgerliste „Bürger für Hallstatt“ fordert vehement eine Obergrenze für Tagesgäste. Es brauche vor allem Beschränkungen bei den Bussen. Auch Hallstatts Bürgermeister Alexander Scheutz (SPÖ) kann sich eine Tagesobergrenze durchaus vorstellen, sieht aber massive Probleme bei der Umsetzung: „Wir haben eine Straße – und die führt weiter nach Obertraun. Ich kann nicht einfach die Schranken zumachen.“ Fakt sei aber: „Wir haben das Maximum erreicht. Mehr Touristen sind den Einheimischen nicht zumutbar.“"
   },
   {
    "n": 75,
@@ -1058,7 +1062,8 @@ window.APP_EXAM_PAPERS['tou-108-1-l007'] = {
     "es den Einheimischen nicht zumutbar ist",
     "es viel Geld kostet"
    ],
-   "a": 1
+   "a": 1,
+   "psg": "Hallstatt am gleichnamigen See in Oberösterreich ist insbesondere bei chinesischen Touristen ein „Muss“. Die Hallstätter selbst haben immer weniger Freude damit. Um die Magie der 800-Seelen-Gemeinde im inneren Salzkammergut zu spüren, gibt es nur eine goldene Regel: In Hallstatt muss man übernachten. Wenn am späten Nachmittag die letzten Tagestouristen abziehen, legt sich eine unvergleichliche Stille über den Ort. Es sind Licht und Schatten eines Weltkulturerbes: Der Tourismus blüht, doch die Massen können auch zur Last werden. Pro Jahr kommen zwischen 600.000 und 700.000 Personen nach Hallstatt, im Schnitt 1.800 Personen pro Tag. Aus den Bussen steigen vorwiegend Chinesen, Japaner, Koreaner und Thailänder aus. Hallstatt lebt zwar von diesen Gästen, leidet aber massiv unter ihnen. Die Bürgerliste „Bürger für Hallstatt“ fordert vehement eine Obergrenze für Tagesgäste. Es brauche vor allem Beschränkungen bei den Bussen. Auch Hallstatts Bürgermeister Alexander Scheutz (SPÖ) kann sich eine Tagesobergrenze durchaus vorstellen, sieht aber massive Probleme bei der Umsetzung: „Wir haben eine Straße – und die führt weiter nach Obertraun. Ich kann nicht einfach die Schranken zumachen.“ Fakt sei aber: „Wir haben das Maximum erreicht. Mehr Touristen sind den Einheimischen nicht zumutbar.“"
   },
   {
    "n": 76,
@@ -1072,7 +1077,8 @@ window.APP_EXAM_PAPERS['tou-108-1-l007'] = {
     "Im Englischen Garten."
    ],
    "a": 1,
-   "exp": "✅ (B) 慕尼黑啤酒節在市中心西南側的 Theresienwiese 舉行，當地人暱稱該場地為 die Wiesn，因此啤酒節本身也常被直接稱作 die Wiesn。\n❌ (A) 慕尼黑市長只負責開幕敲出第一桶酒，活動並非在市長處舉行。\n❌ (C) Biergarten 是德國各地常見的露天啤酒園，屬日常場所，不是啤酒節會場。\n❌ (D) Englischer Garten 是慕尼黑的大型公園，園內雖有啤酒園，但不是啤酒節場地。\n📚 出處：德國節慶常識：Oktoberfest 於 Theresienwiese（die Wiesn）舉行"
+   "exp": "✅ (B) 慕尼黑啤酒節在市中心西南側的 Theresienwiese 舉行，當地人暱稱該場地為 die Wiesn，因此啤酒節本身也常被直接稱作 die Wiesn。\n❌ (A) 慕尼黑市長只負責開幕敲出第一桶酒，活動並非在市長處舉行。\n❌ (C) Biergarten 是德國各地常見的露天啤酒園，屬日常場所，不是啤酒節會場。\n❌ (D) Englischer Garten 是慕尼黑的大型公園，園內雖有啤酒園，但不是啤酒節場地。\n📚 出處：德國節慶常識：Oktoberfest 於 Theresienwiese（die Wiesn）舉行",
+   "psg": "Das Oktoberfest – trinken statt streiten Jedes Jahr kommen über sechs Millionen Besucher aus aller Welt nach München, um am Oktoberfest teilzunehmen. Politik ist wie immer Teil des Oktoberfestes. Aber es geht nicht mehr so streng zu wie früher. Ja, klar. Wer zum Oktoberfest kommt, sollte unbedingt deutsches Bier trinken. Aber man sollte allerdings etwas Geld mitbringen. Denn eine Maß Bier kostet um die 11,50 Euro. Aber auch die Sicherheitsvorkehrungen sind dieses Jahr hoch, denn die Gefahr terroristischer Anschläge ist im letzten Jahr gestiegen. Fast elf Millionen Euro wurden in die Sicherheit investiert. Der zweite Bürgermeister Josef Schmid beschloss, dass diese Summe von den Wirten gezahlt werden sollte und nicht von den Gästen. Doch der regierende Bürgermeister und die Vertreter anderer Parteien waren dagegen. Eine Obergrenze für einen Liter Bier blieb aus. Das Beispiel zeigt: Politik ist auf dem Oktoberfest präsent, und zwar eigentlich schon vom ersten Moment des Festes an. Der Bürgermeister sticht pünktlich um 12 Uhr das erste Fass an und eröffnet so das Fest. Dieser besondere Augenblick bringt alle Anwesenden zusammen – Trotz ihrer Differenzen: Da trinkt ein SPD-Politiker zusammen mit dem CSU-Ministerpräsidenten Bier. Heute geht es auf „der Wiesn“ weniger politisch zu. Es geht vor allem darum, sich vom Stress des Alltags zu erholen. Eben, das ist die wichtigste Botschaft des Oktoberfestes: Streitet nicht! Trinkt!"
   },
   {
    "n": 77,
@@ -1101,7 +1107,8 @@ window.APP_EXAM_PAPERS['tou-108-1-l007'] = {
     "einen Liter"
    ],
    "a": 2,
-   "exp": "✅ (C) 啤酒節上的啤酒以一公升大杯 Maß 計，不會用 Tasse（咖啡、茶用的有柄小杯）盛裝，故 eine Tasse Bier 不合搭配。\n❌ (A) eine Maß Bier 正是啤酒節的標準單位，一公升。\n❌ (B) einen Krug Bier 指一大壺／一大杯啤酒，是啤酒的慣用量詞。\n❌ (D) einen Liter Bier 以公升計量啤酒完全自然。\n📚 出處：量詞搭配：Maß／Krug／Liter Bier 與 Tasse 的使用限制"
+   "exp": "✅ (C) 啤酒節上的啤酒以一公升大杯 Maß 計，不會用 Tasse（咖啡、茶用的有柄小杯）盛裝，故 eine Tasse Bier 不合搭配。\n❌ (A) eine Maß Bier 正是啤酒節的標準單位，一公升。\n❌ (B) einen Krug Bier 指一大壺／一大杯啤酒，是啤酒的慣用量詞。\n❌ (D) einen Liter Bier 以公升計量啤酒完全自然。\n📚 出處：量詞搭配：Maß／Krug／Liter Bier 與 Tasse 的使用限制",
+   "psg": "Das Oktoberfest – trinken statt streiten Jedes Jahr kommen über sechs Millionen Besucher aus aller Welt nach München, um am Oktoberfest teilzunehmen. Politik ist wie immer Teil des Oktoberfestes. Aber es geht nicht mehr so streng zu wie früher. Ja, klar. Wer zum Oktoberfest kommt, sollte unbedingt deutsches Bier trinken. Aber man sollte allerdings etwas Geld mitbringen. Denn eine Maß Bier kostet um die 11,50 Euro. Aber auch die Sicherheitsvorkehrungen sind dieses Jahr hoch, denn die Gefahr terroristischer Anschläge ist im letzten Jahr gestiegen. Fast elf Millionen Euro wurden in die Sicherheit investiert. Der zweite Bürgermeister Josef Schmid beschloss, dass diese Summe von den Wirten gezahlt werden sollte und nicht von den Gästen. Doch der regierende Bürgermeister und die Vertreter anderer Parteien waren dagegen. Eine Obergrenze für einen Liter Bier blieb aus. Das Beispiel zeigt: Politik ist auf dem Oktoberfest präsent, und zwar eigentlich schon vom ersten Moment des Festes an. Der Bürgermeister sticht pünktlich um 12 Uhr das erste Fass an und eröffnet so das Fest. Dieser besondere Augenblick bringt alle Anwesenden zusammen – Trotz ihrer Differenzen: Da trinkt ein SPD-Politiker zusammen mit dem CSU-Ministerpräsidenten Bier. Heute geht es auf „der Wiesn“ weniger politisch zu. Es geht vor allem darum, sich vom Stress des Alltags zu erholen. Eben, das ist die wichtigste Botschaft des Oktoberfestes: Streitet nicht! Trinkt!"
   },
   {
    "n": 79,
@@ -1130,7 +1137,8 @@ window.APP_EXAM_PAPERS['tou-108-1-l007'] = {
     "ein CSU-Ministerpräsident"
    ],
    "a": 1,
-   "exp": "✅ (B) 依傳統，啤酒節由慕尼黑市長在 Schottenhamel 帳篷敲開第一桶啤酒並高喊「O'zapft is!」，才算正式開幕。\n❌ (A) 巴伐利亞邦總理通常只是座上貴賓，不執行敲桶儀式。\n❌ (C) 開幕者的身分取決於誰擔任市長，與其黨籍無關，不能以政黨界定。\n❌ (D) 同樣以政黨加職位混指，開幕者既非邦總理，也不由黨籍決定。\n📚 出處：德國節慶常識：Oktoberfest 開幕儀式「O'zapft is!」由慕尼黑市長主持"
+   "exp": "✅ (B) 依傳統，啤酒節由慕尼黑市長在 Schottenhamel 帳篷敲開第一桶啤酒並高喊「O'zapft is!」，才算正式開幕。\n❌ (A) 巴伐利亞邦總理通常只是座上貴賓，不執行敲桶儀式。\n❌ (C) 開幕者的身分取決於誰擔任市長，與其黨籍無關，不能以政黨界定。\n❌ (D) 同樣以政黨加職位混指，開幕者既非邦總理，也不由黨籍決定。\n📚 出處：德國節慶常識：Oktoberfest 開幕儀式「O'zapft is!」由慕尼黑市長主持",
+   "psg": "Das Oktoberfest – trinken statt streiten Jedes Jahr kommen über sechs Millionen Besucher aus aller Welt nach München, um am Oktoberfest teilzunehmen. Politik ist wie immer Teil des Oktoberfestes. Aber es geht nicht mehr so streng zu wie früher. Ja, klar. Wer zum Oktoberfest kommt, sollte unbedingt deutsches Bier trinken. Aber man sollte allerdings etwas Geld mitbringen. Denn eine Maß Bier kostet um die 11,50 Euro. Aber auch die Sicherheitsvorkehrungen sind dieses Jahr hoch, denn die Gefahr terroristischer Anschläge ist im letzten Jahr gestiegen. Fast elf Millionen Euro wurden in die Sicherheit investiert. Der zweite Bürgermeister Josef Schmid beschloss, dass diese Summe von den Wirten gezahlt werden sollte und nicht von den Gästen. Doch der regierende Bürgermeister und die Vertreter anderer Parteien waren dagegen. Eine Obergrenze für einen Liter Bier blieb aus. Das Beispiel zeigt: Politik ist auf dem Oktoberfest präsent, und zwar eigentlich schon vom ersten Moment des Festes an. Der Bürgermeister sticht pünktlich um 12 Uhr das erste Fass an und eröffnet so das Fest. Dieser besondere Augenblick bringt alle Anwesenden zusammen – Trotz ihrer Differenzen: Da trinkt ein SPD-Politiker zusammen mit dem CSU-Ministerpräsidenten Bier. Heute geht es auf „der Wiesn“ weniger politisch zu. Es geht vor allem darum, sich vom Stress des Alltags zu erholen. Eben, das ist die wichtigste Botschaft des Oktoberfestes: Streitet nicht! Trinkt!"
   }
  ]
 };

@@ -1084,7 +1084,8 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
     "me - i",
     "pe - kan"
    ],
-   "a": 1
+   "a": 1,
+   "psg": "Berwisata adalah hal yang sangat menarik, selain membuat hati senang, kita juga bisa mengenal (budaya) 76 lain. Mengunjungi tempat yang berbeda dengan tempat tinggal kita, bisa membuat kita lebih (harga) 77 perbedaan dan bisa (luas) 78 wawasan. Selain itu melakukan aktivitas wisata akan (dapat) 79 kebahagian dan ketenangan jiwa pikiran yang mampu melepas stres, gelisah, serta pikiran negatif lainnya, sehingga membuat anda menjadi lebih percaya diri dan memberi banyak manfaat (sehat) 80 ."
   },
   {
    "n": 77,
@@ -1097,7 +1098,8 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
     "me - i",
     "pe - kan"
    ],
-   "a": 2
+   "a": 2,
+   "psg": "Berwisata adalah hal yang sangat menarik, selain membuat hati senang, kita juga bisa mengenal (budaya) 76 lain. Mengunjungi tempat yang berbeda dengan tempat tinggal kita, bisa membuat kita lebih (harga) 77 perbedaan dan bisa (luas) 78 wawasan. Selain itu melakukan aktivitas wisata akan (dapat) 79 kebahagian dan ketenangan jiwa pikiran yang mampu melepas stres, gelisah, serta pikiran negatif lainnya, sehingga membuat anda menjadi lebih percaya diri dan memberi banyak manfaat (sehat) 80 ."
   },
   {
    "n": 78,
@@ -1110,7 +1112,8 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
     "mem per - i",
     "mem per"
    ],
-   "a": 3
+   "a": 3,
+   "psg": "Berwisata adalah hal yang sangat menarik, selain membuat hati senang, kita juga bisa mengenal (budaya) 76 lain. Mengunjungi tempat yang berbeda dengan tempat tinggal kita, bisa membuat kita lebih (harga) 77 perbedaan dan bisa (luas) 78 wawasan. Selain itu melakukan aktivitas wisata akan (dapat) 79 kebahagian dan ketenangan jiwa pikiran yang mampu melepas stres, gelisah, serta pikiran negatif lainnya, sehingga membuat anda menjadi lebih percaya diri dan memberi banyak manfaat (sehat) 80 ."
   },
   {
    "n": 79,
@@ -1123,7 +1126,8 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
     "me - i",
     "pe - kan"
    ],
-   "a": 0
+   "a": 0,
+   "psg": "Berwisata adalah hal yang sangat menarik, selain membuat hati senang, kita juga bisa mengenal (budaya) 76 lain. Mengunjungi tempat yang berbeda dengan tempat tinggal kita, bisa membuat kita lebih (harga) 77 perbedaan dan bisa (luas) 78 wawasan. Selain itu melakukan aktivitas wisata akan (dapat) 79 kebahagian dan ketenangan jiwa pikiran yang mampu melepas stres, gelisah, serta pikiran negatif lainnya, sehingga membuat anda menjadi lebih percaya diri dan memberi banyak manfaat (sehat) 80 ."
   },
   {
    "n": 80,
@@ -1136,7 +1140,8 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
     "me - i",
     "pe - kan"
    ],
-   "a": 1
+   "a": 1,
+   "psg": "Berwisata adalah hal yang sangat menarik, selain membuat hati senang, kita juga bisa mengenal (budaya) 76 lain. Mengunjungi tempat yang berbeda dengan tempat tinggal kita, bisa membuat kita lebih (harga) 77 perbedaan dan bisa (luas) 78 wawasan. Selain itu melakukan aktivitas wisata akan (dapat) 79 kebahagian dan ketenangan jiwa pikiran yang mampu melepas stres, gelisah, serta pikiran negatif lainnya, sehingga membuat anda menjadi lebih percaya diri dan memberi banyak manfaat (sehat) 80 ."
   }
  ]
 };

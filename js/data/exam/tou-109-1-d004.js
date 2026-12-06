@@ -1022,7 +1022,8 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
     "Love at first sight is not reliable."
    ],
    "a": 2,
-   "exp": "✅ (C) 該句字面為「愛不是用眼睛看，而是用心靈看」，意即不以外貌論人，而看重內在，故選「愛看的不是外表而是一個人的內在」。\n❌ (A) 「愛是盲目而不理性的」只取了 not with the eyes 的前半，忽略後半 but with the mind 所強調的以心判斷。\n❌ (B) 「愛既不是你所見也不是你所想」與原句後半 but with the mind 直接牴觸。\n❌ (D) 「一見鍾情不可靠」屬額外延伸，原句並未論及初見面的情感。\n📚 出處：莎士比亞《仲夏夜之夢》名句 Love looks not with the eyes, but with the mind."
+   "exp": "✅ (C) 該句字面為「愛不是用眼睛看，而是用心靈看」，意即不以外貌論人，而看重內在，故選「愛看的不是外表而是一個人的內在」。\n❌ (A) 「愛是盲目而不理性的」只取了 not with the eyes 的前半，忽略後半 but with the mind 所強調的以心判斷。\n❌ (B) 「愛既不是你所見也不是你所想」與原句後半 but with the mind 直接牴觸。\n❌ (D) 「一見鍾情不可靠」屬額外延伸，原句並未論及初見面的情感。\n📚 出處：莎士比亞《仲夏夜之夢》名句 Love looks not with the eyes, but with the mind.",
+   "psg": "For some museums in the world, love is in the air all year round. The Palazzo Filomela in Venice is better known as the Museum of Love. This museum was once the private home of a famous 16th-century singer. On the walls, you can see paintings of legendary lovers, such as the god Cupid and his lover, Psyche. For many, love and chocolate go hand in hand, so a visit to the Chocolate Museum in Cologne, Germany, makes sense. There, visitors can learn about the history of chocolate and watch chocolate bars being made. The museum also gives out wafers that were dipped in chocolate from a three-meter-high chocolate fountain. What is more, the Diamond Museum Amsterdam in Holland is the place to go when your’re ready to take your love to the next level. At this museum, you can learn about diamonds, including how to tell a real one from a fake one. You may also get some ideas about which diamond to buy when you’re getting engaged. Shakespeare once wrote, “Love looks not with the eyes, but with the mind.” Thanks to these special museums, we can all open our minds to, and fill our hearts with, love."
   },
   {
    "n": 73,
@@ -1066,7 +1067,8 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
     "Love is so unreliable."
    ],
    "a": 0,
-   "exp": "✅ (A) Love is in the air 是英語慣用語，指「處處洋溢著愛的氣氛」，即愛無所不在。\n❌ (B) 「愛像空氣一樣」只停留在字面比喻，未表達慣用語「四處瀰漫」的意思。\n❌ (C) 「愛是看不見的」著眼於空氣無形，但此語強調氛圍濃厚而非不可見。\n❌ (D) 「愛很不可靠」與慣用語的正面語氣完全相反。\n📚 出處：英語慣用語：Love is in the air（處處充滿愛的氣氛）"
+   "exp": "✅ (A) Love is in the air 是英語慣用語，指「處處洋溢著愛的氣氛」，即愛無所不在。\n❌ (B) 「愛像空氣一樣」只停留在字面比喻，未表達慣用語「四處瀰漫」的意思。\n❌ (C) 「愛是看不見的」著眼於空氣無形，但此語強調氛圍濃厚而非不可見。\n❌ (D) 「愛很不可靠」與慣用語的正面語氣完全相反。\n📚 出處：英語慣用語：Love is in the air（處處充滿愛的氣氛）",
+   "psg": "For some museums in the world, love is in the air all year round. The Palazzo Filomela in Venice is better known as the Museum of Love. This museum was once the private home of a famous 16th-century singer. On the walls, you can see paintings of legendary lovers, such as the god Cupid and his lover, Psyche. For many, love and chocolate go hand in hand, so a visit to the Chocolate Museum in Cologne, Germany, makes sense. There, visitors can learn about the history of chocolate and watch chocolate bars being made. The museum also gives out wafers that were dipped in chocolate from a three-meter-high chocolate fountain. What is more, the Diamond Museum Amsterdam in Holland is the place to go when your’re ready to take your love to the next level. At this museum, you can learn about diamonds, including how to tell a real one from a fake one. You may also get some ideas about which diamond to buy when you’re getting engaged. Shakespeare once wrote, “Love looks not with the eyes, but with the mind.” Thanks to these special museums, we can all open our minds to, and fill our hearts with, love."
   },
   {
    "n": 76,
@@ -1110,7 +1112,8 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
     "tour information"
    ],
    "a": 1,
-   "exp": "✅ (B) 一大把一大把的自拍棒（bunches of selfie sticks）代表同一景點擠滿了拍照的旅客，是「觀光人潮」的具體寫照。\n❌ (A) high technology 指「高科技」，自拍棒只是普通配件，談不上科技指標。\n❌ (C) tourist attraction 指「觀光景點」本身，自拍棒反映的是人潮而非景點。\n❌ (D) tour information 指「旅遊資訊」，與自拍棒的意象無關。\n📚 出處：閱讀技巧：以具體意象推論抽象概念（overtourism 與 tourist crowds）"
+   "exp": "✅ (B) 一大把一大把的自拍棒（bunches of selfie sticks）代表同一景點擠滿了拍照的旅客，是「觀光人潮」的具體寫照。\n❌ (A) high technology 指「高科技」，自拍棒只是普通配件，談不上科技指標。\n❌ (C) tourist attraction 指「觀光景點」本身，自拍棒反映的是人潮而非景點。\n❌ (D) tour information 指「旅遊資訊」，與自拍棒的意象無關。\n📚 出處：閱讀技巧：以具體意象推論抽象概念（overtourism 與 tourist crowds）",
+   "psg": "As a flood of news headlines highlighting overtourism, it's easy to think that the planet is simply full. But away from the well-worn tourist trails, you'll discover another travel story entirely different. In much of the world, there are places that are eager to welcome tourists. Based on the most recent data by the United Nations World Tourism Organization (UNWTO), in 2017, nearly 87 million international tourists arrived in France; yet mere 2,000 international tourists visited the South Pacific country of Tuvalu, where it's easy to find a beach -- or even an entire island -- to yourself. The same data reflect many of the world's least-visited countries and territories, where you'll find gorgeous natural beauty, culture and history without pushing through bunches of selfie sticks. Imagine lounging on Sierra Leone beaches, exploring Liechtenstein's mountaintop castles or shipwreck diving in the South Pacific! How rewarding it can be to leave the popular sites behind. If you can't picture a week in Kiribati or imagine the flavor of Timor Leste's traditional cuisine, it's OK. By spinning the globe and booking a flight to a country you know little about, you'll infuse the journey with a sense of wonder. That, after all, is what travel is for."
   },
   {
    "n": 79,
@@ -1139,7 +1142,8 @@ window.APP_EXAM_PAPERS['tou-109-1-d004'] = {
     "adventure travel"
    ],
    "a": 3,
-   "exp": "✅ (D) 「轉動地球儀、訂一張飛往你幾乎不了解的國家的機票」強調未知與探索，正是冒險式旅遊（adventure travel）的精神。\n❌ (A) business travel 是「商務旅行」，目的地由公務決定，不可能隨機挑選。\n❌ (B) cruise travel 是「郵輪旅遊」，航線與停靠港固定，並非隨興前往陌生國度。\n❌ (C) holiday travel 泛指「假期休閒旅遊」，未凸顯「前往全然陌生之地」的冒險性。\n📚 出處：觀光英語：adventure travel（冒險旅遊）的定義"
+   "exp": "✅ (D) 「轉動地球儀、訂一張飛往你幾乎不了解的國家的機票」強調未知與探索，正是冒險式旅遊（adventure travel）的精神。\n❌ (A) business travel 是「商務旅行」，目的地由公務決定，不可能隨機挑選。\n❌ (B) cruise travel 是「郵輪旅遊」，航線與停靠港固定，並非隨興前往陌生國度。\n❌ (C) holiday travel 泛指「假期休閒旅遊」，未凸顯「前往全然陌生之地」的冒險性。\n📚 出處：觀光英語：adventure travel（冒險旅遊）的定義",
+   "psg": "As a flood of news headlines highlighting overtourism, it's easy to think that the planet is simply full. But away from the well-worn tourist trails, you'll discover another travel story entirely different. In much of the world, there are places that are eager to welcome tourists. Based on the most recent data by the United Nations World Tourism Organization (UNWTO), in 2017, nearly 87 million international tourists arrived in France; yet mere 2,000 international tourists visited the South Pacific country of Tuvalu, where it's easy to find a beach -- or even an entire island -- to yourself. The same data reflect many of the world's least-visited countries and territories, where you'll find gorgeous natural beauty, culture and history without pushing through bunches of selfie sticks. Imagine lounging on Sierra Leone beaches, exploring Liechtenstein's mountaintop castles or shipwreck diving in the South Pacific! How rewarding it can be to leave the popular sites behind. If you can't picture a week in Kiribati or imagine the flavor of Timor Leste's traditional cuisine, it's OK. By spinning the globe and booking a flight to a country you know little about, you'll infuse the journey with a sense of wonder. That, after all, is what travel is for."
   }
  ]
 };

@@ -610,16 +610,15 @@ window.APP_EXAM_PAPERS['loc-109-1-a002'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "依短文選出第 43 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "rush hours",
+    "career periods",
+    "incubation periods",
+    "peak seasons"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/109190_301_0207_43.webp"
+   "psg": "Between 1700 and 1750, the population of Bath tripled from three to nine thousand and was comprised of diverse types. Doctors settled in Bath to administer to the patients who came seeking relief from 42 such as gout, fever, palsy, rashes, and rheumatism. Professional gamblers stopped at Bath on their annual itinerary through London and the continental spas. The 43 for visitors were September/October and March/April, although the entertainments were continuous all year. The aristocracy came from London to take the waters and escape the bustle of the big city. Parsons, country squires, tradesmen, and their wives came to mingle with the nobility. Indeed the seasonal retreat of the middle class to Bath may mark the first time in English history when the concept of 44 for large numbers of working people became a reality."
   },
   {
    "n": 44,

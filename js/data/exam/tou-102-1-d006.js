@@ -500,7 +500,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d006'] = {
     "la serrure",
     "le clé",
     "ouverture",
-    "la clôtureMadame, Monsieur,Par votre lettre du 2 septembre, vous demandez le remboursement de votre billet de train pour le trajetAéroport Charles-de-Gaulle-Lille du 30 août.J’ai le regret de vous informer que ce remboursement n’est pas possible. En effet, votre billet n’est ni"
+    "la clôture"
    ],
    "a": 0,
    "exp": "✅ (A) 「la serrure」意為「鎖」，行李箱的鎖很難打開，語意正確，故選 A。\n❌ (B) 「le clé」應為「la clé」（鑰匙），且性別錯誤。\n❌ (C) 「ouverture」意為「開口、開放」，與行李箱難以打開的鎖不搭配。\n❌ (D) 「la clôture」意為「圍籬、結束」，與行李箱無關。\n📚 出處：法語名詞 serrure（鎖）與 clé（鑰匙）等相關詞彙"
@@ -517,7 +517,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d006'] = {
     "le remboursement du billet de train"
    ],
    "a": 3,
-   "exp": "✅ (D) 信件開頭明言「vous demandez le remboursement de votre billet de train」，即要求退還火車票款，故選 D。\n❌ (A) 信中為火車票（billet de train），非機票（billet d’avion）。\n❌ (B) 並非詢問火車票資訊，而是要求退費。\n❌ (C) 並非詢問路線資訊，而是要求退款。\n📚 出處：法語閱讀理解（書信體：辨識 demande 的內容）"
+   "exp": "✅ (D) 信件開頭明言「vous demandez le remboursement de votre billet de train」，即要求退還火車票款，故選 D。\n❌ (A) 信中為火車票（billet de train），非機票（billet d’avion）。\n❌ (B) 並非詢問火車票資訊，而是要求退費。\n❌ (C) 並非詢問路線資訊，而是要求退款。\n📚 出處：法語閱讀理解（書信體：辨識 demande 的內容）",
+   "psg": "Madame, Monsieur, Par votre lettre du 2 septembre, vous demandez le remboursement de votre billet de train pour le trajetAéroport Charles-de-Gaulle-Lille du 30 août.J’ai le regret de vous informer que ce remboursement n’est pas possible. En effet, votre billet n’est ni échangeable ni remboursable car ce n’est pas un billet flexi-prime. Par ailleurs, au moment de la validation d’une future commande par Internet, je vous conseille de vérifier que vous avez bien donné toutes les informations nécessaires. En effet, la SNCF ne peut pas être tenue pour responsable d’une erreur de votre part. Vous pouvez modifier votre billet flexi-prime jusqu’à 1 heure avant le départ du train. Vous pouvez retrouver toutes les informations sur ce programme sur www.grand-voyageur-sncf.com. Je vous remercie de votre fidélité et vous prie de croire, Madame, Monsieur, en l’expression de mes sincères salutations. Émilie Gendron Chargée de clientèle"
   },
   {
    "n": 37,
@@ -531,7 +532,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d006'] = {
     "on lui propose un remboursement"
    ],
    "a": 2,
-   "exp": "✅ (C) 信中寫道「J’ai le regret de vous informer que ce remboursement n’est pas possible」，即給予否定的答覆，故選 C。\n❌ (A) 並非要求對方補充說明，而是直接回覆。\n❌ (B) 信中為壞消息（無法退款），非好消息。\n❌ (D) 信中明確拒絕退款，並非提議退款。\n📚 出處：法語閱讀理解（書信體：辨識答覆的性質 positive/négative）"
+   "exp": "✅ (C) 信中寫道「J’ai le regret de vous informer que ce remboursement n’est pas possible」，即給予否定的答覆，故選 C。\n❌ (A) 並非要求對方補充說明，而是直接回覆。\n❌ (B) 信中為壞消息（無法退款），非好消息。\n❌ (D) 信中明確拒絕退款，並非提議退款。\n📚 出處：法語閱讀理解（書信體：辨識答覆的性質 positive/négative）",
+   "psg": "Madame, Monsieur, Par votre lettre du 2 septembre, vous demandez le remboursement de votre billet de train pour le trajetAéroport Charles-de-Gaulle-Lille du 30 août.J’ai le regret de vous informer que ce remboursement n’est pas possible. En effet, votre billet n’est ni échangeable ni remboursable car ce n’est pas un billet flexi-prime. Par ailleurs, au moment de la validation d’une future commande par Internet, je vous conseille de vérifier que vous avez bien donné toutes les informations nécessaires. En effet, la SNCF ne peut pas être tenue pour responsable d’une erreur de votre part. Vous pouvez modifier votre billet flexi-prime jusqu’à 1 heure avant le départ du train. Vous pouvez retrouver toutes les informations sur ce programme sur www.grand-voyageur-sncf.com. Je vous remercie de votre fidélité et vous prie de croire, Madame, Monsieur, en l’expression de mes sincères salutations. Émilie Gendron Chargée de clientèle"
   },
   {
    "n": 38,
@@ -545,7 +547,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d006'] = {
     "Société nationale des charges français"
    ],
    "a": 0,
-   "exp": "✅ (A) SNCF 為「Société nationale des chemins de fer français」的縮寫，即法國國家鐵路公司，故選 A。\n❌ (B) 「cheminées françaises」意為法國煙囪，與鐵路無關。\n❌ (C) 「clientèles fidèles」意為忠實客戶，非 SNCF 全稱。\n❌ (D) 「charges français」意為法國負擔，與鐵路公司無關。\n📚 出處：法國國家鐵路公司 SNCF 全稱（Société nationale des chemins de fer français）"
+   "exp": "✅ (A) SNCF 為「Société nationale des chemins de fer français」的縮寫，即法國國家鐵路公司，故選 A。\n❌ (B) 「cheminées françaises」意為法國煙囪，與鐵路無關。\n❌ (C) 「clientèles fidèles」意為忠實客戶，非 SNCF 全稱。\n❌ (D) 「charges français」意為法國負擔，與鐵路公司無關。\n📚 出處：法國國家鐵路公司 SNCF 全稱（Société nationale des chemins de fer français）",
+   "psg": "Madame, Monsieur, Par votre lettre du 2 septembre, vous demandez le remboursement de votre billet de train pour le trajetAéroport Charles-de-Gaulle-Lille du 30 août.J’ai le regret de vous informer que ce remboursement n’est pas possible. En effet, votre billet n’est ni échangeable ni remboursable car ce n’est pas un billet flexi-prime. Par ailleurs, au moment de la validation d’une future commande par Internet, je vous conseille de vérifier que vous avez bien donné toutes les informations nécessaires. En effet, la SNCF ne peut pas être tenue pour responsable d’une erreur de votre part. Vous pouvez modifier votre billet flexi-prime jusqu’à 1 heure avant le départ du train. Vous pouvez retrouver toutes les informations sur ce programme sur www.grand-voyageur-sncf.com. Je vous remercie de votre fidélité et vous prie de croire, Madame, Monsieur, en l’expression de mes sincères salutations. Émilie Gendron Chargée de clientèle"
   },
   {
    "n": 39,
@@ -559,7 +562,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d006'] = {
     "régulier"
    ],
    "a": 0,
-   "exp": "✅ (A) 「flexi-prime」為可更改、可換票的彈性車票，故選 modifiable（可修改的）。\n❌ (B) 「payable」意為應付費的，與彈性票種的意義不符。\n❌ (C) 「validé」意為已驗證的，非 flexi-prime 的特徵。\n❌ (D) 「régulier」意為規則的、定期的，無法表達可更改之意。\n📚 出處：法國 TGV 車票種類（flexi-prime 為可更改的彈性票）"
+   "exp": "✅ (A) 「flexi-prime」為可更改、可換票的彈性車票，故選 modifiable（可修改的）。\n❌ (B) 「payable」意為應付費的，與彈性票種的意義不符。\n❌ (C) 「validé」意為已驗證的，非 flexi-prime 的特徵。\n❌ (D) 「régulier」意為規則的、定期的，無法表達可更改之意。\n📚 出處：法國 TGV 車票種類（flexi-prime 為可更改的彈性票）",
+   "psg": "Madame, Monsieur, Par votre lettre du 2 septembre, vous demandez le remboursement de votre billet de train pour le trajetAéroport Charles-de-Gaulle-Lille du 30 août.J’ai le regret de vous informer que ce remboursement n’est pas possible. En effet, votre billet n’est ni échangeable ni remboursable car ce n’est pas un billet flexi-prime. Par ailleurs, au moment de la validation d’une future commande par Internet, je vous conseille de vérifier que vous avez bien donné toutes les informations nécessaires. En effet, la SNCF ne peut pas être tenue pour responsable d’une erreur de votre part. Vous pouvez modifier votre billet flexi-prime jusqu’à 1 heure avant le départ du train. Vous pouvez retrouver toutes les informations sur ce programme sur www.grand-voyageur-sncf.com. Je vous remercie de votre fidélité et vous prie de croire, Madame, Monsieur, en l’expression de mes sincères salutations. Émilie Gendron Chargée de clientèle"
   },
   {
    "n": 40,
@@ -573,7 +577,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d006'] = {
     "donner une partie des informations nécessaires"
    ],
    "a": 2,
-   "exp": "✅ (C) 文中建議為完成訂購須提供所有必要資訊（donner toutes les informations nécessaires），故選 C。\n❌ (A) 並非建議不要提供個人資訊。\n❌ (B) 並非建議提供較少資訊。\n❌ (D) 並非只提供部分必要資訊，而是全部必要資訊。\n📚 出處：法語閱讀理解（E. Gendron 對完成訂購的建議）"
+   "exp": "✅ (C) 文中建議為完成訂購須提供所有必要資訊（donner toutes les informations nécessaires），故選 C。\n❌ (A) 並非建議不要提供個人資訊。\n❌ (B) 並非建議提供較少資訊。\n❌ (D) 並非只提供部分必要資訊，而是全部必要資訊。\n📚 出處：法語閱讀理解（E. Gendron 對完成訂購的建議）",
+   "psg": "Madame, Monsieur, Par votre lettre du 2 septembre, vous demandez le remboursement de votre billet de train pour le trajetAéroport Charles-de-Gaulle-Lille du 30 août.J’ai le regret de vous informer que ce remboursement n’est pas possible. En effet, votre billet n’est ni échangeable ni remboursable car ce n’est pas un billet flexi-prime. Par ailleurs, au moment de la validation d’une future commande par Internet, je vous conseille de vérifier que vous avez bien donné toutes les informations nécessaires. En effet, la SNCF ne peut pas être tenue pour responsable d’une erreur de votre part. Vous pouvez modifier votre billet flexi-prime jusqu’à 1 heure avant le départ du train. Vous pouvez retrouver toutes les informations sur ce programme sur www.grand-voyageur-sncf.com. Je vous remercie de votre fidélité et vous prie de croire, Madame, Monsieur, en l’expression de mes sincères salutations. Émilie Gendron Chargée de clientèle"
   },
   {
    "n": 41,
@@ -1060,7 +1065,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d006'] = {
     "un fleuve.",
     "une île.",
     "un pays.",
-    "une capitale.Le temps du Carnaval"
+    "une capitale."
    ],
    "a": 0,
    "exp": "✅ (A) 「La Seine」是塞納河，法語中注入大海的河流稱「fleuve」，故為「un fleuve」。\n❌ (B) 「une île」（島）不符，塞納河是河流不是島。\n❌ (C) 「un pays」（國家）錯誤，塞納河不是國家。\n❌ (D) 「une capitale」（首都）錯誤，巴黎才是首都，塞納河是河流。\n📚 出處：法國地理常識（fleuve 與 rivière 的區別、塞納河）"
@@ -1077,7 +1082,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d006'] = {
     "On ne sait pas."
    ],
    "a": 0,
-   "exp": "✅ (A) 題組文章開頭即說明「Il y a des carnavals partout dans le monde.」（世界各地都有嘉年華），故本敘述為真。\n❌ (B) 「Faux」錯誤，文章明確陳述世界各地都有嘉年華。\n❌ (C) 「Le texte ne dit pas」錯誤，文章已直接說明。\n❌ (D) 「On ne sait pas」錯誤，文章資訊明確。\n📚 出處：閱讀理解（Le temps du Carnaval 篇章主旨）"
+   "exp": "✅ (A) 題組文章開頭即說明「Il y a des carnavals partout dans le monde.」（世界各地都有嘉年華），故本敘述為真。\n❌ (B) 「Faux」錯誤，文章明確陳述世界各地都有嘉年華。\n❌ (C) 「Le texte ne dit pas」錯誤，文章已直接說明。\n❌ (D) 「On ne sait pas」錯誤，文章資訊明確。\n📚 出處：閱讀理解（Le temps du Carnaval 篇章主旨）",
+   "psg": "Le temps du Carnaval Toutes les grandes villes du monde organisent un carnaval au mois de février. Les plus connus sont ceux de Nice, Dunkerque, Rio de Janeiro, Venise ou encore Québec. Pendant les carnavals, les gens se déguisent, chantent, dansent… C’est une période de fête. Les carnavals existent depuis très longtemps. Avant, selon la tradition, on inversait tout : les jeunes se déguisaient en vieux, les riches en pauvres… Aujourd’hui, les déguisements sont très variés : on trouve des clowns, des animaux, des super-héros comme Spiderman ou Batman… A Dunkerque, les hommes s’habillent en femme et les femmes se déguisent en homme. A Venise ou à Rio de Janeiro les gens portent des masques. […] Le carnaval permet à tout le monde de faire la fête et de ne plus penser aux problèmes."
   },
   {
    "n": 77,
@@ -1091,7 +1097,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d006'] = {
     "Tout est vrai."
    ],
    "a": 3,
-   "exp": "✅ (D) 文章描述人們在嘉年華期間會裝扮、唱歌、跳舞，三者皆是，故選「Tout est vrai」。\n❌ (A) 「Ils se déguisent」只提到裝扮，不完整。\n❌ (B) 「Ils chantent」只提到唱歌，不完整。\n❌ (C) 「Ils dansent」只提到跳舞，不完整。\n📚 出處：閱讀理解（Le temps du Carnaval 篇章細節）"
+   "exp": "✅ (D) 文章描述人們在嘉年華期間會裝扮、唱歌、跳舞，三者皆是，故選「Tout est vrai」。\n❌ (A) 「Ils se déguisent」只提到裝扮，不完整。\n❌ (B) 「Ils chantent」只提到唱歌，不完整。\n❌ (C) 「Ils dansent」只提到跳舞，不完整。\n📚 出處：閱讀理解（Le temps du Carnaval 篇章細節）",
+   "psg": "Le temps du Carnaval Toutes les grandes villes du monde organisent un carnaval au mois de février. Les plus connus sont ceux de Nice, Dunkerque, Rio de Janeiro, Venise ou encore Québec. Pendant les carnavals, les gens se déguisent, chantent, dansent… C’est une période de fête. Les carnavals existent depuis très longtemps. Avant, selon la tradition, on inversait tout : les jeunes se déguisaient en vieux, les riches en pauvres… Aujourd’hui, les déguisements sont très variés : on trouve des clowns, des animaux, des super-héros comme Spiderman ou Batman… A Dunkerque, les hommes s’habillent en femme et les femmes se déguisent en homme. A Venise ou à Rio de Janeiro les gens portent des masques. […] Le carnaval permet à tout le monde de faire la fête et de ne plus penser aux problèmes."
   },
   {
    "n": 78,
@@ -1105,7 +1112,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d006'] = {
     "en Batman"
    ],
    "a": 1,
-   "exp": "✅ (B) 文章提到以前嘉年華時孩子會裝扮成大人（en adultes），故選此項。\n❌ (A) 「en clowns」（小丑）文章未提及。\n❌ (C) 「en animaux」（動物）文章未提及。\n❌ (D) 「en Batman」（蝙蝠俠）文章未提及。\n📚 出處：閱讀理解（Le temps du Carnaval 篇章細節）"
+   "exp": "✅ (B) 文章提到以前嘉年華時孩子會裝扮成大人（en adultes），故選此項。\n❌ (A) 「en clowns」（小丑）文章未提及。\n❌ (C) 「en animaux」（動物）文章未提及。\n❌ (D) 「en Batman」（蝙蝠俠）文章未提及。\n📚 出處：閱讀理解（Le temps du Carnaval 篇章細節）",
+   "psg": "Le temps du Carnaval Toutes les grandes villes du monde organisent un carnaval au mois de février. Les plus connus sont ceux de Nice, Dunkerque, Rio de Janeiro, Venise ou encore Québec. Pendant les carnavals, les gens se déguisent, chantent, dansent… C’est une période de fête. Les carnavals existent depuis très longtemps. Avant, selon la tradition, on inversait tout : les jeunes se déguisaient en vieux, les riches en pauvres… Aujourd’hui, les déguisements sont très variés : on trouve des clowns, des animaux, des super-héros comme Spiderman ou Batman… A Dunkerque, les hommes s’habillent en femme et les femmes se déguisent en homme. A Venise ou à Rio de Janeiro les gens portent des masques. […] Le carnaval permet à tout le monde de faire la fête et de ne plus penser aux problèmes."
   },
   {
    "n": 79,
@@ -1119,7 +1127,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d006'] = {
     "En citrouilles."
    ],
    "a": 2,
-   "exp": "✅ (C) 文章描述敦克爾克（Dunkerque）嘉年華中男人會裝扮成女人（en femmes），故選此項。\n❌ (A) 「En animaux」（動物）非本文所述。\n❌ (B) 「En fleurs」（花朵）非本文所述。\n❌ (D) 「En citrouilles」（南瓜）非本文所述。\n📚 出處：閱讀理解（Le temps du Carnaval 篇章細節）"
+   "exp": "✅ (C) 文章描述敦克爾克（Dunkerque）嘉年華中男人會裝扮成女人（en femmes），故選此項。\n❌ (A) 「En animaux」（動物）非本文所述。\n❌ (B) 「En fleurs」（花朵）非本文所述。\n❌ (D) 「En citrouilles」（南瓜）非本文所述。\n📚 出處：閱讀理解（Le temps du Carnaval 篇章細節）",
+   "psg": "Le temps du Carnaval Toutes les grandes villes du monde organisent un carnaval au mois de février. Les plus connus sont ceux de Nice, Dunkerque, Rio de Janeiro, Venise ou encore Québec. Pendant les carnavals, les gens se déguisent, chantent, dansent… C’est une période de fête. Les carnavals existent depuis très longtemps. Avant, selon la tradition, on inversait tout : les jeunes se déguisaient en vieux, les riches en pauvres… Aujourd’hui, les déguisements sont très variés : on trouve des clowns, des animaux, des super-héros comme Spiderman ou Batman… A Dunkerque, les hommes s’habillent en femme et les femmes se déguisent en homme. A Venise ou à Rio de Janeiro les gens portent des masques. […] Le carnaval permet à tout le monde de faire la fête et de ne plus penser aux problèmes."
   },
   {
    "n": 80,
@@ -1133,7 +1142,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d006'] = {
     "oublient leurs problèmes"
    ],
    "a": 3,
-   "exp": "✅ (D) 文章指出嘉年華期間人們暫時忘卻煩惱（oublient leurs problèmes），故選此項。\n❌ (A) 「ne mangent pas」（不吃）文章未提及。\n❌ (B) 「ne dorment pas」（不睡）過於絕對，文章說的是睡得少。\n❌ (C) 「dorment peu」（睡得少）雖接近，但文章強調的是忘卻煩惱，故選 (D)。\n📚 出處：閱讀理解（Le temps du Carnaval 篇章細節）"
+   "exp": "✅ (D) 文章指出嘉年華期間人們暫時忘卻煩惱（oublient leurs problèmes），故選此項。\n❌ (A) 「ne mangent pas」（不吃）文章未提及。\n❌ (B) 「ne dorment pas」（不睡）過於絕對，文章說的是睡得少。\n❌ (C) 「dorment peu」（睡得少）雖接近，但文章強調的是忘卻煩惱，故選 (D)。\n📚 出處：閱讀理解（Le temps du Carnaval 篇章細節）",
+   "psg": "Le temps du Carnaval Toutes les grandes villes du monde organisent un carnaval au mois de février. Les plus connus sont ceux de Nice, Dunkerque, Rio de Janeiro, Venise ou encore Québec. Pendant les carnavals, les gens se déguisent, chantent, dansent… C’est une période de fête. Les carnavals existent depuis très longtemps. Avant, selon la tradition, on inversait tout : les jeunes se déguisaient en vieux, les riches en pauvres… Aujourd’hui, les déguisements sont très variés : on trouve des clowns, des animaux, des super-héros comme Spiderman ou Batman… A Dunkerque, les hommes s’habillent en femme et les femmes se déguisent en homme. A Venise ou à Rio de Janeiro les gens portent des masques. […] Le carnaval permet à tout le monde de faire la fête et de ne plus penser aux problèmes."
   }
  ]
 };

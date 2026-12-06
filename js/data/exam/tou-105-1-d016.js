@@ -990,7 +990,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
     "Sebenarnya…menarik",
     "Setidaknya…tarik",
     "Setingginya…baik",
-    "Sejauhnya…bagus-bagusKira-kira lapan peratus daripada lebih 2.6 juta pesakit diabetes di negara ini tidak sedar menghidap penyakit"
+    "Sejauhnya…bagus-bagus"
    ],
    "a": 0,
    "exp": "✅ (A) Sebenarnya 意為「事實上」，menarik 意為「有趣的」，全句為「事實上，台灣有許多有趣的旅遊景點」，語意正確。\n❌ (B) Setidaknya 意為「至少」，tarik 為動詞「拉」，不能作形容詞。\n❌ (C) Setingginya 意為「最高」，baik 意為「好」，搭配不當。\n❌ (D) Sejauhnya 意為「到目前為止」，bagus-bagus 重疊形式不合此句語法。\n📚 出處：馬來語副詞：sebenarnya 表「事實上」之用法"
@@ -1007,7 +1007,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
     "Mengadakan amalan makanan yang sihat"
    ],
    "a": 2,
-   "exp": "✅ (C) 引文指出患者因「不願做健康檢查」而不知已罹患糖尿病，故選 enggan melakukan pemeriksaan kesihatan。\n❌ (A) Merokok（吸菸）文中未提，並非不知罹病的原因。\n❌ (B) Jarang bersenam（少運動）文中未提及。\n❌ (D) Mengadakan amalan makanan yang sihat（維持健康飲食）與不知罹病無關。\n📚 出處：閱讀理解：糖尿病早期篩檢之報導內容"
+   "exp": "✅ (C) 引文指出患者因「不願做健康檢查」而不知已罹患糖尿病，故選 enggan melakukan pemeriksaan kesihatan。\n❌ (A) Merokok（吸菸）文中未提，並非不知罹病的原因。\n❌ (B) Jarang bersenam（少運動）文中未提及。\n❌ (D) Mengadakan amalan makanan yang sihat（維持健康飲食）與不知罹病無關。\n📚 出處：閱讀理解：糖尿病早期篩檢之報導內容",
+   "psg": "Kira-kira lapan peratus daripada lebih 2.6 juta pesakit diabetes di negara ini tidak sedar menghidap penyakit itu ketika di peringkat awal. Menteri Kesihatan, Datuk Seri Dr. S. Subramaniam berkata, perkara itu berpunca daripada keengganan golongan itu menggunakan kemudahan kesihatan untuk melakukan pemeriksaan. Beliau berkata, tanpa kesedaran awal, risiko untuk mendapat penyakit peringkat akhir akibat diabetes seperti masalah buah pinggang, mata, otot serta saraf adalah tinggi. “Perkara ini sangat membimbangkan kerana kita mempunyai rangkaian kemudahan kesihatan begitu luas di seluruh negara terutama klinik swasta dan kerajaan. Bagaimanapun, ada sebahagian daripada rakyat tidak menggunakan kemudahan ini dengan optimum untuk mengetahui sama ada mereka mempunyai penyakit ini atau tidak,” katanya dalam sidang akhbar selepas melancarkan alat rawatan dialisis, Lucenxia Intellis di sini hari ini. Subramaniam seterusnya menasihatkan semua pihak untuk memanfaatkan kemudahan kesihatan sekurang-kurangnya setahun sekali untuk melakukan ujian darah. Lebih-lebih lagi katanya, apabila kebanyakan pemeriksaan tersebut boleh dijalankan tanpa melibatkan sebarang kos. “Banyak farmasi dan makmal swasta menyediakan kemudahan ujian darah, jadi peluang untuk periksa memang banyak tetapi kesedaran tiada, maka tidak ramai yang mengambil peluang melakukan pemeriksaan awal,” katanya."
   },
   {
    "n": 72,
@@ -1021,7 +1022,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
     "masalah buah pinggang, mata, otot serta saraf"
    ],
    "a": 3,
-   "exp": "✅ (D) 文中指出未及早發現的糖尿病患會面臨腎臟、眼睛、肌肉及神經等問題。\n❌ (A) sakit jiwa（精神疾病）文中未提。\n❌ (B) sakit jantung 雖為糖尿病併發症之一，但文中未列為本題所述風險。\n❌ (C) sistem saraf berkembang（神經系統發展）語意與文意相反。\n📚 出處：閱讀理解：糖尿病併發症之報導內容"
+   "exp": "✅ (D) 文中指出未及早發現的糖尿病患會面臨腎臟、眼睛、肌肉及神經等問題。\n❌ (A) sakit jiwa（精神疾病）文中未提。\n❌ (B) sakit jantung 雖為糖尿病併發症之一，但文中未列為本題所述風險。\n❌ (C) sistem saraf berkembang（神經系統發展）語意與文意相反。\n📚 出處：閱讀理解：糖尿病併發症之報導內容",
+   "psg": "Kira-kira lapan peratus daripada lebih 2.6 juta pesakit diabetes di negara ini tidak sedar menghidap penyakit itu ketika di peringkat awal. Menteri Kesihatan, Datuk Seri Dr. S. Subramaniam berkata, perkara itu berpunca daripada keengganan golongan itu menggunakan kemudahan kesihatan untuk melakukan pemeriksaan. Beliau berkata, tanpa kesedaran awal, risiko untuk mendapat penyakit peringkat akhir akibat diabetes seperti masalah buah pinggang, mata, otot serta saraf adalah tinggi. “Perkara ini sangat membimbangkan kerana kita mempunyai rangkaian kemudahan kesihatan begitu luas di seluruh negara terutama klinik swasta dan kerajaan. Bagaimanapun, ada sebahagian daripada rakyat tidak menggunakan kemudahan ini dengan optimum untuk mengetahui sama ada mereka mempunyai penyakit ini atau tidak,” katanya dalam sidang akhbar selepas melancarkan alat rawatan dialisis, Lucenxia Intellis di sini hari ini. Subramaniam seterusnya menasihatkan semua pihak untuk memanfaatkan kemudahan kesihatan sekurang-kurangnya setahun sekali untuk melakukan ujian darah. Lebih-lebih lagi katanya, apabila kebanyakan pemeriksaan tersebut boleh dijalankan tanpa melibatkan sebarang kos. “Banyak farmasi dan makmal swasta menyediakan kemudahan ujian darah, jadi peluang untuk periksa memang banyak tetapi kesedaran tiada, maka tidak ramai yang mengambil peluang melakukan pemeriksaan awal,” katanya."
   },
   {
    "n": 73,
@@ -1035,7 +1037,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
     "setahun dua kali"
    ],
    "a": 1,
-   "exp": "✅ (B) 衛生部長建議至少一年做一次血液檢查，故選 setahun sekali。\n❌ (A) sebulan sekali（每月一次）過於頻繁，非文中建議。\n❌ (C) sebulan dua kali（每月兩次）頻率更高，不符。\n❌ (D) setahun dua kali（每年兩次）文中未如此建議。\n📚 出處：閱讀理解：衛生部長呼籲定期驗血之報導"
+   "exp": "✅ (B) 衛生部長建議至少一年做一次血液檢查，故選 setahun sekali。\n❌ (A) sebulan sekali（每月一次）過於頻繁，非文中建議。\n❌ (C) sebulan dua kali（每月兩次）頻率更高，不符。\n❌ (D) setahun dua kali（每年兩次）文中未如此建議。\n📚 出處：閱讀理解：衛生部長呼籲定期驗血之報導",
+   "psg": "Kira-kira lapan peratus daripada lebih 2.6 juta pesakit diabetes di negara ini tidak sedar menghidap penyakit itu ketika di peringkat awal. Menteri Kesihatan, Datuk Seri Dr. S. Subramaniam berkata, perkara itu berpunca daripada keengganan golongan itu menggunakan kemudahan kesihatan untuk melakukan pemeriksaan. Beliau berkata, tanpa kesedaran awal, risiko untuk mendapat penyakit peringkat akhir akibat diabetes seperti masalah buah pinggang, mata, otot serta saraf adalah tinggi. “Perkara ini sangat membimbangkan kerana kita mempunyai rangkaian kemudahan kesihatan begitu luas di seluruh negara terutama klinik swasta dan kerajaan. Bagaimanapun, ada sebahagian daripada rakyat tidak menggunakan kemudahan ini dengan optimum untuk mengetahui sama ada mereka mempunyai penyakit ini atau tidak,” katanya dalam sidang akhbar selepas melancarkan alat rawatan dialisis, Lucenxia Intellis di sini hari ini. Subramaniam seterusnya menasihatkan semua pihak untuk memanfaatkan kemudahan kesihatan sekurang-kurangnya setahun sekali untuk melakukan ujian darah. Lebih-lebih lagi katanya, apabila kebanyakan pemeriksaan tersebut boleh dijalankan tanpa melibatkan sebarang kos. “Banyak farmasi dan makmal swasta menyediakan kemudahan ujian darah, jadi peluang untuk periksa memang banyak tetapi kesedaran tiada, maka tidak ramai yang mengambil peluang melakukan pemeriksaan awal,” katanya."
   },
   {
    "n": 74,
@@ -1049,7 +1052,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
     "sebahagian daripada rakyat tidak menggunakan kemudahan kesihatan dengan optimum untuk mengetahuisama ada mereka mempunyai penyakit kencing manis atau tidak"
    ],
    "a": 0,
-   "exp": "✅ (A) 引文談糖尿病與驗血，並未提及「許多人參加醫學考試」，此項與主題無關。\n❌ (B) 藥局與私人實驗室提供驗血設施為文中所述，與主題相關。\n❌ (C) 全國公私醫療網絡廣泛為文中所述。\n❌ (D) 部分民眾未善用醫療設施檢驗糖尿病，為文中主旨之一。\n📚 出處：閱讀理解：段落主題與無關資訊之判斷"
+   "exp": "✅ (A) 引文談糖尿病與驗血，並未提及「許多人參加醫學考試」，此項與主題無關。\n❌ (B) 藥局與私人實驗室提供驗血設施為文中所述，與主題相關。\n❌ (C) 全國公私醫療網絡廣泛為文中所述。\n❌ (D) 部分民眾未善用醫療設施檢驗糖尿病，為文中主旨之一。\n📚 出處：閱讀理解：段落主題與無關資訊之判斷",
+   "psg": "Kira-kira lapan peratus daripada lebih 2.6 juta pesakit diabetes di negara ini tidak sedar menghidap penyakit itu ketika di peringkat awal. Menteri Kesihatan, Datuk Seri Dr. S. Subramaniam berkata, perkara itu berpunca daripada keengganan golongan itu menggunakan kemudahan kesihatan untuk melakukan pemeriksaan. Beliau berkata, tanpa kesedaran awal, risiko untuk mendapat penyakit peringkat akhir akibat diabetes seperti masalah buah pinggang, mata, otot serta saraf adalah tinggi. “Perkara ini sangat membimbangkan kerana kita mempunyai rangkaian kemudahan kesihatan begitu luas di seluruh negara terutama klinik swasta dan kerajaan. Bagaimanapun, ada sebahagian daripada rakyat tidak menggunakan kemudahan ini dengan optimum untuk mengetahui sama ada mereka mempunyai penyakit ini atau tidak,” katanya dalam sidang akhbar selepas melancarkan alat rawatan dialisis, Lucenxia Intellis di sini hari ini. Subramaniam seterusnya menasihatkan semua pihak untuk memanfaatkan kemudahan kesihatan sekurang-kurangnya setahun sekali untuk melakukan ujian darah. Lebih-lebih lagi katanya, apabila kebanyakan pemeriksaan tersebut boleh dijalankan tanpa melibatkan sebarang kos. “Banyak farmasi dan makmal swasta menyediakan kemudahan ujian darah, jadi peluang untuk periksa memang banyak tetapi kesedaran tiada, maka tidak ramai yang mengambil peluang melakukan pemeriksaan awal,” katanya."
   },
   {
    "n": 75,
@@ -1063,7 +1067,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d016'] = {
     "diabetes boleh dikesan melalui pemeriksaan X-ray"
    ],
    "a": 0,
-   "exp": "✅ (A) 引文開頭即指出約 8% 的糖尿病患者不知自己罹病，為全文傳達的主要訊息。\n❌ (B) bulimia（暴食症）文中未提及，屬錯誤置換。\n❌ (C) 糖尿病並非無害，文中強調其併發症風險。\n❌ (D) 文中主張以驗血檢測，而非 X 光檢查。\n📚 出處：閱讀理解：文章主旨之歸納"
+   "exp": "✅ (A) 引文開頭即指出約 8% 的糖尿病患者不知自己罹病，為全文傳達的主要訊息。\n❌ (B) bulimia（暴食症）文中未提及，屬錯誤置換。\n❌ (C) 糖尿病並非無害，文中強調其併發症風險。\n❌ (D) 文中主張以驗血檢測，而非 X 光檢查。\n📚 出處：閱讀理解：文章主旨之歸納",
+   "psg": "Kira-kira lapan peratus daripada lebih 2.6 juta pesakit diabetes di negara ini tidak sedar menghidap penyakit itu ketika di peringkat awal. Menteri Kesihatan, Datuk Seri Dr. S. Subramaniam berkata, perkara itu berpunca daripada keengganan golongan itu menggunakan kemudahan kesihatan untuk melakukan pemeriksaan. Beliau berkata, tanpa kesedaran awal, risiko untuk mendapat penyakit peringkat akhir akibat diabetes seperti masalah buah pinggang, mata, otot serta saraf adalah tinggi. “Perkara ini sangat membimbangkan kerana kita mempunyai rangkaian kemudahan kesihatan begitu luas di seluruh negara terutama klinik swasta dan kerajaan. Bagaimanapun, ada sebahagian daripada rakyat tidak menggunakan kemudahan ini dengan optimum untuk mengetahui sama ada mereka mempunyai penyakit ini atau tidak,” katanya dalam sidang akhbar selepas melancarkan alat rawatan dialisis, Lucenxia Intellis di sini hari ini. Subramaniam seterusnya menasihatkan semua pihak untuk memanfaatkan kemudahan kesihatan sekurang-kurangnya setahun sekali untuk melakukan ujian darah. Lebih-lebih lagi katanya, apabila kebanyakan pemeriksaan tersebut boleh dijalankan tanpa melibatkan sebarang kos. “Banyak farmasi dan makmal swasta menyediakan kemudahan ujian darah, jadi peluang untuk periksa memang banyak tetapi kesedaran tiada, maka tidak ramai yang mengambil peluang melakukan pemeriksaan awal,” katanya."
   },
   {
    "n": 76,

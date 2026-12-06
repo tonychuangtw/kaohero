@@ -1052,7 +1052,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d006'] = {
     "les visites sont gratuites pour tout le monde"
    ],
    "a": 3,
-   "exp": "✅ (D) 文化遺產日（Journées du patrimoine）期間，博物館與古蹟對所有人免費開放，這是此活動的核心精神，故選「對所有人都免費」。\n❌ (A) 免費並非僅限年輕人，而是全面開放。\n❌ (B) 古蹟並非連續開放 24 小時，而是延長或特別時段開放。\n❌ (C) 外國人同樣可參觀，並無限制。\n📚 出處：法國文化遺產日（Journées européennes du patrimoine）相關介紹"
+   "exp": "✅ (D) 文化遺產日（Journées du patrimoine）期間，博物館與古蹟對所有人免費開放，這是此活動的核心精神，故選「對所有人都免費」。\n❌ (A) 免費並非僅限年輕人，而是全面開放。\n❌ (B) 古蹟並非連續開放 24 小時，而是延長或特別時段開放。\n❌ (C) 外國人同樣可參觀，並無限制。\n📚 出處：法國文化遺產日（Journées européennes du patrimoine）相關介紹",
+   "psg": "Savez-vous que le public qui visite le patrimoine culturel tout au long de l’année n’augmente pas, mais stagne ou décroît? Et savez-vous que ce public – les statistiques sont hélas formelles – est d’avantage riche que pauvre, vieux que jeune, étranger que français? C’est pourquoi j’ai créé les journées du patrimoine lorsque j’étais ministre de la Culture. Pour que nos monuments soient une fois par an porte ouverte, gratuitement, à tous, quels que soient leur âge et leur condition. L’objectif, c’était – et c’est encore – que les Français s’approprient ou se réapproprient un patrimoine qui est en définitive le leur. Et qu’ils prennent l’habitude d’y revenir! Le public de proximité, c’est seulement 3% des visiteurs actuels. Les Parisiens ne visitent pas l’Arc de triomphe, pas plus que les Angevins le château d’Angers. C’est cela qu’il faut changer. ( Jack Lang, 20 minutes—No-355 2003 )"
   },
   {
    "n": 75,
@@ -1066,7 +1067,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d006'] = {
     "Un ancien ministre des Affaires Étrangères"
    ],
    "a": 2,
-   "exp": "✅ (C) Jack Lang（傑克·朗）曾任法國文化部長（ministre de la Culture），並於 1984 年創辦法國文化遺產日。\n❌ (A) 他並非教育部長。\n❌ (B) 他並非內政部長。\n❌ (D) 他並非外交部長。\n📚 出處：法國文化政策人物 Jack Lang 與文化遺產日起源"
+   "exp": "✅ (C) Jack Lang（傑克·朗）曾任法國文化部長（ministre de la Culture），並於 1984 年創辦法國文化遺產日。\n❌ (A) 他並非教育部長。\n❌ (B) 他並非內政部長。\n❌ (D) 他並非外交部長。\n📚 出處：法國文化政策人物 Jack Lang 與文化遺產日起源",
+   "psg": "Savez-vous que le public qui visite le patrimoine culturel tout au long de l’année n’augmente pas, mais stagne ou décroît? Et savez-vous que ce public – les statistiques sont hélas formelles – est d’avantage riche que pauvre, vieux que jeune, étranger que français? C’est pourquoi j’ai créé les journées du patrimoine lorsque j’étais ministre de la Culture. Pour que nos monuments soient une fois par an porte ouverte, gratuitement, à tous, quels que soient leur âge et leur condition. L’objectif, c’était – et c’est encore – que les Français s’approprient ou se réapproprient un patrimoine qui est en définitive le leur. Et qu’ils prennent l’habitude d’y revenir! Le public de proximité, c’est seulement 3% des visiteurs actuels. Les Parisiens ne visitent pas l’Arc de triomphe, pas plus que les Angevins le château d’Angers. C’est cela qu’il faut changer. ( Jack Lang, 20 minutes—No-355 2003 )"
   },
   {
    "n": 76,
@@ -1080,7 +1082,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d006'] = {
     "n’est pas élevé"
    ],
    "a": 2,
-   "exp": "✅ (C) 依文章所述，當時法國失業率處於歷史高點，故選「法國從未經歷過的最高水準」。\n❌ (A) 文中並非指失業率自去年十一月起下降。\n❌ (B) 並非維持相對穩定，而是創新高。\n❌ (D) 失業率明顯偏高，並非不高。\n📚 出處：法國失業率統計相關報導（taux de chômage en France）"
+   "exp": "✅ (C) 依文章所述，當時法國失業率處於歷史高點，故選「法國從未經歷過的最高水準」。\n❌ (A) 文中並非指失業率自去年十一月起下降。\n❌ (B) 並非維持相對穩定，而是創新高。\n❌ (D) 失業率明顯偏高，並非不高。\n📚 出處：法國失業率統計相關報導（taux de chômage en France）",
+   "psg": "Le taux de chômage en France n’a jamais été aussi élevé : 3,57 millions de demandeurs d’emploi en novembre dernier. C’est 650,000 personnes de plus depuis l’élection de François Hollande. Dans l’espoir d’inverser cette courbe d’ici 2017, le chef de l’Etat a dévoilé, le 18 janvier, un plan “ d’urgence ” de deux milliards d’euros pour former un demi-million de chômeurs, alors que l’assurance chômage doit être renégociée."
   },
   {
    "n": 77,
@@ -1094,7 +1097,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d006'] = {
     "diminuée"
    ],
    "a": 2,
-   "exp": "✅ (C) 文中指出失業保險制度應該「改變」（changée），以因應失業問題。\n❌ (A) 並非維持不變。\n❌ (B) 並非廢除失業保險。\n❌ (D) 並非單純減少，而是整體制度改革。\n📚 出處：法國失業保險制度（assurance chômage）改革相關報導"
+   "exp": "✅ (C) 文中指出失業保險制度應該「改變」（changée），以因應失業問題。\n❌ (A) 並非維持不變。\n❌ (B) 並非廢除失業保險。\n❌ (D) 並非單純減少，而是整體制度改革。\n📚 出處：法國失業保險制度（assurance chômage）改革相關報導",
+   "psg": "Le taux de chômage en France n’a jamais été aussi élevé : 3,57 millions de demandeurs d’emploi en novembre dernier. C’est 650,000 personnes de plus depuis l’élection de François Hollande. Dans l’espoir d’inverser cette courbe d’ici 2017, le chef de l’Etat a dévoilé, le 18 janvier, un plan “ d’urgence ” de deux milliards d’euros pour former un demi-million de chômeurs, alors que l’assurance chômage doit être renégociée."
   },
   {
    "n": 78,
@@ -1108,7 +1112,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d006'] = {
     "a augmenté de 650,000 personnes"
    ],
    "a": 3,
-   "exp": "✅ (D) 自歐蘭德當選總統以來，求職人數增加了約 650,000 人，符合文中數據。\n❌ (A) 3,57 百萬是求職總人數，而非增加的人數。\n❌ (B) 20 億歐元並非求職人數的變化。\n❌ (C) 求職人數是增加而非減少。\n📚 出處：法國就業統計（demandeurs d'emploi）與歐蘭德任期數據"
+   "exp": "✅ (D) 自歐蘭德當選總統以來，求職人數增加了約 650,000 人，符合文中數據。\n❌ (A) 3,57 百萬是求職總人數，而非增加的人數。\n❌ (B) 20 億歐元並非求職人數的變化。\n❌ (C) 求職人數是增加而非減少。\n📚 出處：法國就業統計（demandeurs d'emploi）與歐蘭德任期數據",
+   "psg": "Le taux de chômage en France n’a jamais été aussi élevé : 3,57 millions de demandeurs d’emploi en novembre dernier. C’est 650,000 personnes de plus depuis l’élection de François Hollande. Dans l’espoir d’inverser cette courbe d’ici 2017, le chef de l’Etat a dévoilé, le 18 janvier, un plan “ d’urgence ” de deux milliards d’euros pour former un demi-million de chômeurs, alors que l’assurance chômage doit être renégociée."
   },
   {
    "n": 79,
@@ -1122,7 +1127,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d006'] = {
     "ne rien faire concernant le taux de chômage"
    ],
    "a": 1,
-   "exp": "✅ (B) 文中指出總統希望透過緊急計畫「扭轉求職人數上升的曲線」，即遏止失業上升趨勢。\n❌ (A) 並非僅穩定增幅，而是希望扭轉下降。\n❌ (C) 並非發放 20 億歐元給失業者。\n❌ (D) 並非無所作為。\n📚 出處：法國總統歐蘭德就業政策與緊急計畫相關報導"
+   "exp": "✅ (B) 文中指出總統希望透過緊急計畫「扭轉求職人數上升的曲線」，即遏止失業上升趨勢。\n❌ (A) 並非僅穩定增幅，而是希望扭轉下降。\n❌ (C) 並非發放 20 億歐元給失業者。\n❌ (D) 並非無所作為。\n📚 出處：法國總統歐蘭德就業政策與緊急計畫相關報導",
+   "psg": "Le taux de chômage en France n’a jamais été aussi élevé : 3,57 millions de demandeurs d’emploi en novembre dernier. C’est 650,000 personnes de plus depuis l’élection de François Hollande. Dans l’espoir d’inverser cette courbe d’ici 2017, le chef de l’Etat a dévoilé, le 18 janvier, un plan “ d’urgence ” de deux milliards d’euros pour former un demi-million de chômeurs, alors que l’assurance chômage doit être renégociée."
   },
   {
    "n": 80,
@@ -1136,7 +1142,8 @@ window.APP_EXAM_PAPERS['tou-105-1-d006'] = {
     "laisser un demi-million de chômeurs se débrouiller"
    ],
    "a": 1,
-   "exp": "✅ (B) 「former un demi-million de chômeurs」意為「培訓五十萬名失業者」，使其具備工作能力，former 在此指職業訓練。\n❌ (A) former 並非「創造」失業者。\n❌ (C) 並非為失業者投保。\n❌ (D) 並非讓失業者自行想辦法。\n📚 出處：法語動詞 former（培訓、養成）與就業政策用語"
+   "exp": "✅ (B) 「former un demi-million de chômeurs」意為「培訓五十萬名失業者」，使其具備工作能力，former 在此指職業訓練。\n❌ (A) former 並非「創造」失業者。\n❌ (C) 並非為失業者投保。\n❌ (D) 並非讓失業者自行想辦法。\n📚 出處：法語動詞 former（培訓、養成）與就業政策用語",
+   "psg": "Le taux de chômage en France n’a jamais été aussi élevé : 3,57 millions de demandeurs d’emploi en novembre dernier. C’est 650,000 personnes de plus depuis l’élection de François Hollande. Dans l’espoir d’inverser cette courbe d’ici 2017, le chef de l’Etat a dévoilé, le 18 janvier, un plan “ d’urgence ” de deux milliards d’euros pour former un demi-million de chômeurs, alors que l’assurance chômage doit être renégociée."
   }
  ]
 };

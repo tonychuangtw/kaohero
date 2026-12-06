@@ -1007,7 +1007,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
     "Travelers looking for accommodations."
    ],
    "a": 3,
-   "exp": "✅ (D) 由題組上下文可知本文為住宿訂房指南，介紹旅客如何選擇旅館、線上訂房與換匯，故資訊的對象是「尋找住宿的旅客」。\n❌ (A) Diners looking for restaurants 指找餐廳的用餐者，本文主題為住宿而非餐飲。\n❌ (B) Hotel managers looking for guests 指旅館經理找客人，方向相反，本文是給旅客看的。\n❌ (C) Online booking operators 指線上訂房業者，本文對象是使用者（旅客）而非業者。\n📚 出處：旅遊英文閱讀「住宿與訂房」（Accommodations and Booking）主旨題。"
+   "exp": "✅ (D) 由題組上下文可知本文為住宿訂房指南，介紹旅客如何選擇旅館、線上訂房與換匯，故資訊的對象是「尋找住宿的旅客」。\n❌ (A) Diners looking for restaurants 指找餐廳的用餐者，本文主題為住宿而非餐飲。\n❌ (B) Hotel managers looking for guests 指旅館經理找客人，方向相反，本文是給旅客看的。\n❌ (C) Online booking operators 指線上訂房業者，本文對象是使用者（旅客）而非業者。\n📚 出處：旅遊英文閱讀「住宿與訂房」（Accommodations and Booking）主旨題。",
+   "psg": "For about US$50, a cheap, acceptable hotel room can be found in most countries. In some countries, you may even be able to pay less. If you are traveling on a tight budget, another option is a boarding house. They are normally found in abundance near bus and railway stations. In some towns with a high number of tourists, it is common for families to rent rooms to visitors. Both these options are difficult to book in advance. However you can easily find out about them at the local bus or railway station when you arrive at your destination, if you are not immediately inundated with offers the minute you step off your bus. Although traveling this way does not provide the security of knowing exactly where you will next spend the night, it does have the advantage of giving you an experience with the local culture that most motels and hotels cannot provide. Good inexpensive hotels can be found in most cities away from the airport, tourist areas, and central business districts. There are often great seasonal variations in hotel prices at resorts. Remember, cheaper hotels do not always supply soap, towels, and toilet paper, so carry these items with you. By going online, it’s a simple matter to find a hotel within your price range in practically any city in the world. Most sites also include customer reviews, an especially important feature when booking budget-priced accommodations. In addition, most hotels and motels offer discounts to travelers making their reservations online."
   },
   {
    "n": 72,
@@ -1021,7 +1022,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
     "walking distance"
    ],
    "a": 0,
-   "exp": "✅ (A) abundance 意為「大量、豐富、充裕」，與 great quantity（大量）意思最接近。\n❌ (B) middle-class neighborhood 意為「中產階級社區」，與「豐富」無關。\n❌ (C) safe areas 意為「安全區域」，非 abundance 之義。\n❌ (D) walking distance 意為「步行可達的距離」，與字義不符。\n📚 出處：字彙 abundance（豐富、大量）之同義字替換題。"
+   "exp": "✅ (A) abundance 意為「大量、豐富、充裕」，與 great quantity（大量）意思最接近。\n❌ (B) middle-class neighborhood 意為「中產階級社區」，與「豐富」無關。\n❌ (C) safe areas 意為「安全區域」，非 abundance 之義。\n❌ (D) walking distance 意為「步行可達的距離」，與字義不符。\n📚 出處：字彙 abundance（豐富、大量）之同義字替換題。",
+   "psg": "For about US$50, a cheap, acceptable hotel room can be found in most countries. In some countries, you may even be able to pay less. If you are traveling on a tight budget, another option is a boarding house. They are normally found in abundance near bus and railway stations. In some towns with a high number of tourists, it is common for families to rent rooms to visitors. Both these options are difficult to book in advance. However you can easily find out about them at the local bus or railway station when you arrive at your destination, if you are not immediately inundated with offers the minute you step off your bus. Although traveling this way does not provide the security of knowing exactly where you will next spend the night, it does have the advantage of giving you an experience with the local culture that most motels and hotels cannot provide. Good inexpensive hotels can be found in most cities away from the airport, tourist areas, and central business districts. There are often great seasonal variations in hotel prices at resorts. Remember, cheaper hotels do not always supply soap, towels, and toilet paper, so carry these items with you. By going online, it’s a simple matter to find a hotel within your price range in practically any city in the world. Most sites also include customer reviews, an especially important feature when booking budget-priced accommodations. In addition, most hotels and motels offer discounts to travelers making their reservations online."
   },
   {
    "n": 73,
@@ -1035,7 +1037,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
     "Make on-line booking."
    ],
    "a": 0,
-   "exp": "✅ (A) 本文建議抵達當地後再自行尋找旅館，才能深入體驗當地文化，故「抵達後再找旅館」是貼近體驗當地文化的好方法。\n❌ (B) Go traveling at the right season 指在對的季節旅行，文中未提季節與體驗文化的關聯。\n❌ (C) Stay away from business districts 指遠離商業區，文中並未如此建議。\n❌ (D) Make on-line booking 指線上訂房，屬便利與價格考量，非貼近當地文化的方式。\n📚 出處：旅遊英文閱讀「體驗當地文化」細節題。"
+   "exp": "✅ (A) 本文建議抵達當地後再自行尋找旅館，才能深入體驗當地文化，故「抵達後再找旅館」是貼近體驗當地文化的好方法。\n❌ (B) Go traveling at the right season 指在對的季節旅行，文中未提季節與體驗文化的關聯。\n❌ (C) Stay away from business districts 指遠離商業區，文中並未如此建議。\n❌ (D) Make on-line booking 指線上訂房，屬便利與價格考量，非貼近當地文化的方式。\n📚 出處：旅遊英文閱讀「體驗當地文化」細節題。",
+   "psg": "For about US$50, a cheap, acceptable hotel room can be found in most countries. In some countries, you may even be able to pay less. If you are traveling on a tight budget, another option is a boarding house. They are normally found in abundance near bus and railway stations. In some towns with a high number of tourists, it is common for families to rent rooms to visitors. Both these options are difficult to book in advance. However you can easily find out about them at the local bus or railway station when you arrive at your destination, if you are not immediately inundated with offers the minute you step off your bus. Although traveling this way does not provide the security of knowing exactly where you will next spend the night, it does have the advantage of giving you an experience with the local culture that most motels and hotels cannot provide. Good inexpensive hotels can be found in most cities away from the airport, tourist areas, and central business districts. There are often great seasonal variations in hotel prices at resorts. Remember, cheaper hotels do not always supply soap, towels, and toilet paper, so carry these items with you. By going online, it’s a simple matter to find a hotel within your price range in practically any city in the world. Most sites also include customer reviews, an especially important feature when booking budget-priced accommodations. In addition, most hotels and motels offer discounts to travelers making their reservations online."
   },
   {
    "n": 74,
@@ -1049,23 +1052,23 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
     "An offer for a free bus ride."
    ],
    "a": 1,
-   "exp": "✅ (B) 文中指出線上訂房通常可獲得較低的房價，故旅客能得到的是更便宜的房價。\n❌ (A) Free soap and towels 指免費肥皂毛巾，文中未提及。\n❌ (C) A taste of the local culture 指體驗當地文化，文中認為這須靠抵達後自行尋找住宿等方式，非線上訂房所能得到。\n❌ (D) An offer for a free bus ride 指免費巴士搭乘，文中未提及。\n📚 出處：旅遊英文閱讀「線上訂房的優點」細節題。"
+   "exp": "✅ (B) 文中指出線上訂房通常可獲得較低的房價，故旅客能得到的是更便宜的房價。\n❌ (A) Free soap and towels 指免費肥皂毛巾，文中未提及。\n❌ (C) A taste of the local culture 指體驗當地文化，文中認為這須靠抵達後自行尋找住宿等方式，非線上訂房所能得到。\n❌ (D) An offer for a free bus ride 指免費巴士搭乘，文中未提及。\n📚 出處：旅遊英文閱讀「線上訂房的優點」細節題。",
+   "psg": "For about US$50, a cheap, acceptable hotel room can be found in most countries. In some countries, you may even be able to pay less. If you are traveling on a tight budget, another option is a boarding house. They are normally found in abundance near bus and railway stations. In some towns with a high number of tourists, it is common for families to rent rooms to visitors. Both these options are difficult to book in advance. However you can easily find out about them at the local bus or railway station when you arrive at your destination, if you are not immediately inundated with offers the minute you step off your bus. Although traveling this way does not provide the security of knowing exactly where you will next spend the night, it does have the advantage of giving you an experience with the local culture that most motels and hotels cannot provide. Good inexpensive hotels can be found in most cities away from the airport, tourist areas, and central business districts. There are often great seasonal variations in hotel prices at resorts. Remember, cheaper hotels do not always supply soap, towels, and toilet paper, so carry these items with you. By going online, it’s a simple matter to find a hotel within your price range in practically any city in the world. Most sites also include customer reviews, an especially important feature when booking budget-priced accommodations. In addition, most hotels and motels offer discounts to travelers making their reservations online."
   },
   {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "The underlined word inundated is closest in meaning to“ ＿＿＿ ”.achieved ＿＿＿ established ＿＿＿ overwhelmed ＿＿＿ satisfied",
+   "q": "The underlined word inundated is closest in meaning to “＿＿＿”.",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "achieved",
+    "established",
+    "overwhelmed",
+    "satisfied"
    ],
-   "needfig": true,
-   "fig": "img/q/104040_401_0406_75.webp",
    "a": 2,
-   "exp": "✅ (C) 本題考單字同義替換。「inundate」原意為「淹沒、氾濫」，引申為「使應接不暇、被大量事物壓得喘不過氣」；「overwhelm」同樣兼有「淹沒」與「使不堪負荷」兩義，兩字在「被大量湧入的事物淹沒」這個語意上可互換，例如「be inundated with requests＝be overwhelmed with requests」（被如潮水般的要求淹沒）。四個選項中只有 overwhelmed 具備「淹沒／不堪負荷」的核心語意。\n❌ (A) achieved 意為「達成、實現」，指努力後獲得成果（achieve a goal），是正面的完成義，與「被淹沒」的被動承受感完全不同。\n❌ (B) established 意為「建立、設立、確立」（establish a company／an agency），強調從無到有地創設或使某事被確認，與 inundate 的大量湧入義無關。\n❌ (D) satisfied 意為「感到滿意的、被滿足的」，描述心理上的滿足狀態；被大量事物 inundated 通常是負擔而非滿足，語意方向相反。\n📚 出處：英語字彙同義辨析：inundate（flood／overwhelm）與 achieve、establish、satisfy 之語意區別"
+   "exp": "✅ (C) 本題考單字同義替換。「inundate」原意為「淹沒、氾濫」，引申為「使應接不暇、被大量事物壓得喘不過氣」；「overwhelm」同樣兼有「淹沒」與「使不堪負荷」兩義，兩字在「被大量湧入的事物淹沒」這個語意上可互換，例如「be inundated with requests＝be overwhelmed with requests」（被如潮水般的要求淹沒）。四個選項中只有 overwhelmed 具備「淹沒／不堪負荷」的核心語意。\n❌ (A) achieved 意為「達成、實現」，指努力後獲得成果（achieve a goal），是正面的完成義，與「被淹沒」的被動承受感完全不同。\n❌ (B) established 意為「建立、設立、確立」（establish a company／an agency），強調從無到有地創設或使某事被確認，與 inundate 的大量湧入義無關。\n❌ (D) satisfied 意為「感到滿意的、被滿足的」，描述心理上的滿足狀態；被大量事物 inundated 通常是負擔而非滿足，語意方向相反。\n📚 出處：英語字彙同義辨析：inundate（flood／overwhelm）與 achieve、establish、satisfy 之語意區別",
+   "psg": "For about US$50, a cheap, acceptable hotel room can be found in most countries. In some countries, you may even be able to pay less. If you are traveling on a tight budget, another option is a boarding house. They are normally found in abundance near bus and railway stations. In some towns with a high number of tourists, it is common for families to rent rooms to visitors. Both these options are difficult to book in advance. However you can easily find out about them at the local bus or railway station when you arrive at your destination, if you are not immediately inundated with offers the minute you step off your bus. Although traveling this way does not provide the security of knowing exactly where you will next spend the night, it does have the advantage of giving you an experience with the local culture that most motels and hotels cannot provide. Good inexpensive hotels can be found in most cities away from the airport, tourist areas, and central business districts. There are often great seasonal variations in hotel prices at resorts. Remember, cheaper hotels do not always supply soap, towels, and toilet paper, so carry these items with you. By going online, it’s a simple matter to find a hotel within your price range in practically any city in the world. Most sites also include customer reviews, an especially important feature when booking budget-priced accommodations. In addition, most hotels and motels offer discounts to travelers making their reservations online."
   },
   {
    "n": 76,

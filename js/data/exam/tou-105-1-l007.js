@@ -1007,7 +1007,8 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
     "Immer mehr ältere Menschen besuchen Sportvereine"
    ],
    "a": 2,
-   "exp": "✅ (C) 文章主旨為透過運動與健康飲食，即使年長也能保持健康，故標題「Durch Sport und gesunde Ernährung fit auch im Alter」最貼切。\n❌ (A) 「什麼都不做越來越重要」與文章倡導運動飲食之旨意完全相反。\n❌ (B) 「藉運動年老後不再生病」過於絕對，文中強調的是保持健康、降低風險，非完全免疫。\n❌ (D) 「越來越多老年人上健身房」僅為部分細節，非全文主旨。\n📚 出處：德語閱讀測驗：文章主旨（Überschrift）與內容對應之判斷"
+   "exp": "✅ (C) 文章主旨為透過運動與健康飲食，即使年長也能保持健康，故標題「Durch Sport und gesunde Ernährung fit auch im Alter」最貼切。\n❌ (A) 「什麼都不做越來越重要」與文章倡導運動飲食之旨意完全相反。\n❌ (B) 「藉運動年老後不再生病」過於絕對，文中強調的是保持健康、降低風險，非完全免疫。\n❌ (D) 「越來越多老年人上健身房」僅為部分細節，非全文主旨。\n📚 出處：德語閱讀測驗：文章主旨（Überschrift）與內容對應之判斷",
+   "psg": "Auch ältere Menschen, die bisher wenig für ihre Gesundheit getan haben, können durch Sport und vernünftige Ernährung etwas gegen Krankheiten im Alter tun. „Dafür bin ich schon zu alt“, eine Ausrede, zu der viele gerne greifen, wurde jetzt widerlegt. In einer Studie, die vom New York Presbyterian Hospital/Weill Cornell Medical Center durchgeführt wurde, konnten die Wissenschaftler beweisen, dass auch Menschen, die älter als 65 Jahre sind, ihre Gesundheit verbessern können. Das Rezept ist sehr einfach: Sie müssen nur mehr Sport treiben und auf eine vernünftige Ernährung achten. Man kann auch mit 60 oder 70 Jahren die typischen Krankheiten des Alters vermeiden oder zumindest abschwächen."
   },
   {
    "n": 72,
@@ -1021,7 +1022,8 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
     "Das ist eine deutsche Weisheit und bedeutet: Sport ist Mord."
    ],
    "a": 0,
-   "exp": "✅ (A) 「Dafür bin ich schon zu alt」意為「我已經太老（做這件事）了」，文章視之為不想為自身健康付出的藉口。\n❌ (B) 文中並未指出說話者仍期待自己保持健康，此推論超出文本。\n❌ (C) 該句並非成語，且意思與「我很健康」相反。\n❌ (D) 「Sport ist Mord」是另一句德語俗語，與本句意思不同。\n📚 出處：德語閱讀測驗：文句語意推論（zu alt sein 作為藉口）"
+   "exp": "✅ (A) 「Dafür bin ich schon zu alt」意為「我已經太老（做這件事）了」，文章視之為不想為自身健康付出的藉口。\n❌ (B) 文中並未指出說話者仍期待自己保持健康，此推論超出文本。\n❌ (C) 該句並非成語，且意思與「我很健康」相反。\n❌ (D) 「Sport ist Mord」是另一句德語俗語，與本句意思不同。\n📚 出處：德語閱讀測驗：文句語意推論（zu alt sein 作為藉口）",
+   "psg": "Auch ältere Menschen, die bisher wenig für ihre Gesundheit getan haben, können durch Sport und vernünftige Ernährung etwas gegen Krankheiten im Alter tun. „Dafür bin ich schon zu alt“, eine Ausrede, zu der viele gerne greifen, wurde jetzt widerlegt. In einer Studie, die vom New York Presbyterian Hospital/Weill Cornell Medical Center durchgeführt wurde, konnten die Wissenschaftler beweisen, dass auch Menschen, die älter als 65 Jahre sind, ihre Gesundheit verbessern können. Das Rezept ist sehr einfach: Sie müssen nur mehr Sport treiben und auf eine vernünftige Ernährung achten. Man kann auch mit 60 oder 70 Jahren die typischen Krankheiten des Alters vermeiden oder zumindest abschwächen."
   },
   {
    "n": 73,
@@ -1035,7 +1037,8 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
     "Die älteren Menschen sollten Sportvereine besuchen."
    ],
    "a": 2,
-   "exp": "✅ (C) 文中「Das Rezept ist sehr einfach」為比喻用法，意指年長者保持健康的方法很簡單：多運動、合理飲食。\n❌ (A) 此處 Rezept 非指烹飪食譜，誤解為字面意義。\n❌ (B) 文中未提及休閒活動（Freizeitangebote），與文意無關。\n❌ (D) 上健身房運動僅為文中一項舉例，非該句強調之重點。\n📚 出處：德語閱讀測驗：Rezept 一詞之比喻義（方法、秘方）"
+   "exp": "✅ (C) 文中「Das Rezept ist sehr einfach」為比喻用法，意指年長者保持健康的方法很簡單：多運動、合理飲食。\n❌ (A) 此處 Rezept 非指烹飪食譜，誤解為字面意義。\n❌ (B) 文中未提及休閒活動（Freizeitangebote），與文意無關。\n❌ (D) 上健身房運動僅為文中一項舉例，非該句強調之重點。\n📚 出處：德語閱讀測驗：Rezept 一詞之比喻義（方法、秘方）",
+   "psg": "Auch ältere Menschen, die bisher wenig für ihre Gesundheit getan haben, können durch Sport und vernünftige Ernährung etwas gegen Krankheiten im Alter tun. „Dafür bin ich schon zu alt“, eine Ausrede, zu der viele gerne greifen, wurde jetzt widerlegt. In einer Studie, die vom New York Presbyterian Hospital/Weill Cornell Medical Center durchgeführt wurde, konnten die Wissenschaftler beweisen, dass auch Menschen, die älter als 65 Jahre sind, ihre Gesundheit verbessern können. Das Rezept ist sehr einfach: Sie müssen nur mehr Sport treiben und auf eine vernünftige Ernährung achten. Man kann auch mit 60 oder 70 Jahren die typischen Krankheiten des Alters vermeiden oder zumindest abschwächen."
   },
   {
    "n": 74,
@@ -1049,7 +1052,8 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
     "Sport ist gefährlich für die älteren Menschen."
    ],
    "a": 1,
-   "exp": "✅ (B) 文中科學家證明即使超過 65 歲，仍可改善健康狀況，故選「Es ist durchaus möglich, Gesundheit zu verbessern, wenn man älter als 65 Jahre ist」。\n❌ (A) 文中否定「太遲」的說法，與研究結論相反。\n❌ (C) 文中指出運動與飲食可避免或減緩老年疾病，此選項與之矛盾。\n❌ (D) 文中強調運動有益，並非危險，此說法錯誤。\n📚 出處：德語閱讀測驗：科學研究結論之理解（運動與飲食可改善老年人健康）"
+   "exp": "✅ (B) 文中科學家證明即使超過 65 歲，仍可改善健康狀況，故選「Es ist durchaus möglich, Gesundheit zu verbessern, wenn man älter als 65 Jahre ist」。\n❌ (A) 文中否定「太遲」的說法，與研究結論相反。\n❌ (C) 文中指出運動與飲食可避免或減緩老年疾病，此選項與之矛盾。\n❌ (D) 文中強調運動有益，並非危險，此說法錯誤。\n📚 出處：德語閱讀測驗：科學研究結論之理解（運動與飲食可改善老年人健康）",
+   "psg": "Auch ältere Menschen, die bisher wenig für ihre Gesundheit getan haben, können durch Sport und vernünftige Ernährung etwas gegen Krankheiten im Alter tun. „Dafür bin ich schon zu alt“, eine Ausrede, zu der viele gerne greifen, wurde jetzt widerlegt. In einer Studie, die vom New York Presbyterian Hospital/Weill Cornell Medical Center durchgeführt wurde, konnten die Wissenschaftler beweisen, dass auch Menschen, die älter als 65 Jahre sind, ihre Gesundheit verbessern können. Das Rezept ist sehr einfach: Sie müssen nur mehr Sport treiben und auf eine vernünftige Ernährung achten. Man kann auch mit 60 oder 70 Jahren die typischen Krankheiten des Alters vermeiden oder zumindest abschwächen."
   },
   {
    "n": 75,
@@ -1060,10 +1064,11 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
     "Die deutschen Wissenschaftler haben diese Studie durchgeführt.",
     "Die Gesundheit hat nur mit der genetischen Veranlagung zu tun. Sport hilft kaum.",
     "Die typischen Krankheiten des Alters können nur durch bestimmte Arzneien geheilt werden.",
-    "Mehr Sport und gesunde Ernährung können unsere Gesundheit positiv beeinflussen.Hotel Mama"
+    "Mehr Sport und gesunde Ernährung können unsere Gesundheit positiv beeinflussen."
    ],
    "a": 3,
-   "exp": "✅ (D) 更多運動與健康飲食能正面影響我們的健康，此為文章核心論點，句子結構亦正確。\n❌ (A) 該句文法正確，但選項本身並非文章重點結論（且題目要選文章正確敘述）；依文意重點應為 (D)，此項亦可能被誤選，但在文中並非主要陳述。\n❌ (B) 文中指出健康不僅取決於基因，運動亦大有幫助，此選項與文意相反。\n❌ (C) 文中並不主張老年疾病只能靠藥物治癒，說法錯誤。\n📚 出處：德語閱讀測驗：文章主旨句之辨識（運動與飲食對健康之正面影響）"
+   "exp": "✅ (D) 更多運動與健康飲食能正面影響我們的健康，此為文章核心論點，句子結構亦正確。\n❌ (A) 該句文法正確，但選項本身並非文章重點結論（且題目要選文章正確敘述）；依文意重點應為 (D)，此項亦可能被誤選，但在文中並非主要陳述。\n❌ (B) 文中指出健康不僅取決於基因，運動亦大有幫助，此選項與文意相反。\n❌ (C) 文中並不主張老年疾病只能靠藥物治癒，說法錯誤。\n📚 出處：德語閱讀測驗：文章主旨句之辨識（運動與飲食對健康之正面影響）",
+   "psg": "Auch ältere Menschen, die bisher wenig für ihre Gesundheit getan haben, können durch Sport und vernünftige Ernährung etwas gegen Krankheiten im Alter tun. „Dafür bin ich schon zu alt“, eine Ausrede, zu der viele gerne greifen, wurde jetzt widerlegt. In einer Studie, die vom New York Presbyterian Hospital/Weill Cornell Medical Center durchgeführt wurde, konnten die Wissenschaftler beweisen, dass auch Menschen, die älter als 65 Jahre sind, ihre Gesundheit verbessern können. Das Rezept ist sehr einfach: Sie müssen nur mehr Sport treiben und auf eine vernünftige Ernährung achten. Man kann auch mit 60 oder 70 Jahren die typischen Krankheiten des Alters vermeiden oder zumindest abschwächen."
   },
   {
    "n": 76,
@@ -1077,7 +1082,8 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
     "gerne in einem Hotel wohnen."
    ],
    "a": 1,
-   "exp": "✅ (B) 「Nesthocker」原指留在巢中的雛鳥，引申為遲遲不搬離父母家的年輕人，故 Nesterhocker-Tendenzen 指「越來越晚離家獨立」。\n❌ (A) 此為字面誤解，與比喻義無關。\n❌ (C) 將 Hocker（凳子）與 Nest（巢）作字面拼湊，理解錯誤。\n❌ (D) 「喜歡住飯店」為無根據之臆測。\n📚 出處：德語閱讀測驗：Nesthocker 一詞之比喻義（晚離家之年輕人）"
+   "exp": "✅ (B) 「Nesthocker」原指留在巢中的雛鳥，引申為遲遲不搬離父母家的年輕人，故 Nesterhocker-Tendenzen 指「越來越晚離家獨立」。\n❌ (A) 此為字面誤解，與比喻義無關。\n❌ (C) 將 Hocker（凳子）與 Nest（巢）作字面拼湊，理解錯誤。\n❌ (D) 「喜歡住飯店」為無根據之臆測。\n📚 出處：德語閱讀測驗：Nesthocker 一詞之比喻義（晚離家之年輕人）",
+   "psg": "Hotel Mama Das Essen ist stets fertig, die Wäsche gebügelt und umsonst ist der Service auch noch. Heute zeigen immer mehr Kinder Nesthocker-Tendenzen – Jungs wie Mädchen. Sie denken gar nicht daran, ihrem bequemen Nest den Rücken zu kehren. Besonders junge Männer entschließen sich immer später dazu, die „Eltern-Pension“ zu verlassen. Die Statistik hat bestätigt, dass Männer im Schnitt fünf Jahre später ausziehen als Frauen. Heute wohnen noch 82 Prozent der 20-jährigen Männer zu Hause – bei den Frauen sind es 66 Prozent. Als Gründe werden gemeinhin längere Ausbildungszeiten und der teure Wohnungsmarkt genannt. Die schlechte Wirtschaftslage führt außerdem dazu, dass Jugendliche oft erst später eine feste Stelle bekämen. Die jungen Leute geben ihr Geld lieber für Reisen und andere Freizeitaktivitäten aus als für die Miete. Eine Erklärung dafür, warum Jungs länger das „Hotel Mama“ in Anspruch nehmen als Mädchen, ist, dass sie mehr Freiheit im Elternhaus genießen als ihre Schwestern. Während Söhne in der Regel kommen und gehen können, wann sie wollen, sehen sich Töchter einer größeren Kontrolle ausgesetzt. Darüber hinaus müssen sie mehr im Haushalt helfen. Außerdem haben Frauen oft kürzere Ausbildungswege und somit früher ein eigenes Einkommen. Die Familiengründung erfolgt bei Frauen ebenfalls früher als Männer."
   },
   {
    "n": 77,
@@ -1091,7 +1097,8 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
     "fünf Jahre kürzer zu Hause als Frauen."
    ],
    "a": 1,
-   "exp": "✅ (B) 文章指出男性待在父母家（Eltern-Pension）的時間明顯比女性長，故選「viel länger bei ihren Eltern als Frauen」。\n❌ (A) 「比從前多住三年」文中未給出此具體數字。\n❌ (C) 文中說男性住得更久，非更短。\n❌ (D) 「比女性少五年」與文中所述方向相反。\n📚 出處：德語閱讀測驗：男女離家年齡差異之理解"
+   "exp": "✅ (B) 文章指出男性待在父母家（Eltern-Pension）的時間明顯比女性長，故選「viel länger bei ihren Eltern als Frauen」。\n❌ (A) 「比從前多住三年」文中未給出此具體數字。\n❌ (C) 文中說男性住得更久，非更短。\n❌ (D) 「比女性少五年」與文中所述方向相反。\n📚 出處：德語閱讀測驗：男女離家年齡差異之理解",
+   "psg": "Hotel Mama Das Essen ist stets fertig, die Wäsche gebügelt und umsonst ist der Service auch noch. Heute zeigen immer mehr Kinder Nesthocker-Tendenzen – Jungs wie Mädchen. Sie denken gar nicht daran, ihrem bequemen Nest den Rücken zu kehren. Besonders junge Männer entschließen sich immer später dazu, die „Eltern-Pension“ zu verlassen. Die Statistik hat bestätigt, dass Männer im Schnitt fünf Jahre später ausziehen als Frauen. Heute wohnen noch 82 Prozent der 20-jährigen Männer zu Hause – bei den Frauen sind es 66 Prozent. Als Gründe werden gemeinhin längere Ausbildungszeiten und der teure Wohnungsmarkt genannt. Die schlechte Wirtschaftslage führt außerdem dazu, dass Jugendliche oft erst später eine feste Stelle bekämen. Die jungen Leute geben ihr Geld lieber für Reisen und andere Freizeitaktivitäten aus als für die Miete. Eine Erklärung dafür, warum Jungs länger das „Hotel Mama“ in Anspruch nehmen als Mädchen, ist, dass sie mehr Freiheit im Elternhaus genießen als ihre Schwestern. Während Söhne in der Regel kommen und gehen können, wann sie wollen, sehen sich Töchter einer größeren Kontrolle ausgesetzt. Darüber hinaus müssen sie mehr im Haushalt helfen. Außerdem haben Frauen oft kürzere Ausbildungswege und somit früher ein eigenes Einkommen. Die Familiengründung erfolgt bei Frauen ebenfalls früher als Männer."
   },
   {
    "n": 78,
@@ -1105,7 +1112,8 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
     "sie mehr Geld für Reisen und andere Freizeitaktivitäten ausgeben als Frauen."
    ],
    "a": 1,
-   "exp": "✅ (B) 文中指出男性在父母家享有較多自由（如不必做家事、行動較不受限），因此較不願搬出。\n❌ (A) 文中未提男性較難找到合適住房。\n❌ (C) 文中未將求職地點列為主因。\n❌ (D) 文中未提男性花更多錢於旅行或休閒。\n📚 出處：德語閱讀測驗：男性留在父母家較久之原因（自由較多）"
+   "exp": "✅ (B) 文中指出男性在父母家享有較多自由（如不必做家事、行動較不受限），因此較不願搬出。\n❌ (A) 文中未提男性較難找到合適住房。\n❌ (C) 文中未將求職地點列為主因。\n❌ (D) 文中未提男性花更多錢於旅行或休閒。\n📚 出處：德語閱讀測驗：男性留在父母家較久之原因（自由較多）",
+   "psg": "Hotel Mama Das Essen ist stets fertig, die Wäsche gebügelt und umsonst ist der Service auch noch. Heute zeigen immer mehr Kinder Nesthocker-Tendenzen – Jungs wie Mädchen. Sie denken gar nicht daran, ihrem bequemen Nest den Rücken zu kehren. Besonders junge Männer entschließen sich immer später dazu, die „Eltern-Pension“ zu verlassen. Die Statistik hat bestätigt, dass Männer im Schnitt fünf Jahre später ausziehen als Frauen. Heute wohnen noch 82 Prozent der 20-jährigen Männer zu Hause – bei den Frauen sind es 66 Prozent. Als Gründe werden gemeinhin längere Ausbildungszeiten und der teure Wohnungsmarkt genannt. Die schlechte Wirtschaftslage führt außerdem dazu, dass Jugendliche oft erst später eine feste Stelle bekämen. Die jungen Leute geben ihr Geld lieber für Reisen und andere Freizeitaktivitäten aus als für die Miete. Eine Erklärung dafür, warum Jungs länger das „Hotel Mama“ in Anspruch nehmen als Mädchen, ist, dass sie mehr Freiheit im Elternhaus genießen als ihre Schwestern. Während Söhne in der Regel kommen und gehen können, wann sie wollen, sehen sich Töchter einer größeren Kontrolle ausgesetzt. Darüber hinaus müssen sie mehr im Haushalt helfen. Außerdem haben Frauen oft kürzere Ausbildungswege und somit früher ein eigenes Einkommen. Die Familiengründung erfolgt bei Frauen ebenfalls früher als Männer."
   },
   {
    "n": 79,
@@ -1119,7 +1127,8 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
     "Frauen längere Ausbildungszeiten haben."
    ],
    "a": 0,
-   "exp": "✅ (A) 文中指出父母對女兒的管束較嚴，女孩因此較早離家以獲得自由。\n❌ (B) 文中未提及女性因通勤距離而搬家。\n❌ (C) 文中未說女性對家庭不滿。\n❌ (D) 文中未以女性受教育時間較長作為原因。\n📚 出處：德語閱讀測驗：女性較早離家之原因（父母對女兒管束較嚴）"
+   "exp": "✅ (A) 文中指出父母對女兒的管束較嚴，女孩因此較早離家以獲得自由。\n❌ (B) 文中未提及女性因通勤距離而搬家。\n❌ (C) 文中未說女性對家庭不滿。\n❌ (D) 文中未以女性受教育時間較長作為原因。\n📚 出處：德語閱讀測驗：女性較早離家之原因（父母對女兒管束較嚴）",
+   "psg": "Hotel Mama Das Essen ist stets fertig, die Wäsche gebügelt und umsonst ist der Service auch noch. Heute zeigen immer mehr Kinder Nesthocker-Tendenzen – Jungs wie Mädchen. Sie denken gar nicht daran, ihrem bequemen Nest den Rücken zu kehren. Besonders junge Männer entschließen sich immer später dazu, die „Eltern-Pension“ zu verlassen. Die Statistik hat bestätigt, dass Männer im Schnitt fünf Jahre später ausziehen als Frauen. Heute wohnen noch 82 Prozent der 20-jährigen Männer zu Hause – bei den Frauen sind es 66 Prozent. Als Gründe werden gemeinhin längere Ausbildungszeiten und der teure Wohnungsmarkt genannt. Die schlechte Wirtschaftslage führt außerdem dazu, dass Jugendliche oft erst später eine feste Stelle bekämen. Die jungen Leute geben ihr Geld lieber für Reisen und andere Freizeitaktivitäten aus als für die Miete. Eine Erklärung dafür, warum Jungs länger das „Hotel Mama“ in Anspruch nehmen als Mädchen, ist, dass sie mehr Freiheit im Elternhaus genießen als ihre Schwestern. Während Söhne in der Regel kommen und gehen können, wann sie wollen, sehen sich Töchter einer größeren Kontrolle ausgesetzt. Darüber hinaus müssen sie mehr im Haushalt helfen. Außerdem haben Frauen oft kürzere Ausbildungswege und somit früher ein eigenes Einkommen. Die Familiengründung erfolgt bei Frauen ebenfalls früher als Männer."
   },
   {
    "n": 80,
@@ -1133,7 +1142,8 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
     "die Mutter ihre Kinder verwöhnen wollen."
    ],
    "a": 0,
-   "exp": "✅ (A) 文中指出成年人延後離家的主因是自身住房太貴，無力負擔。\n❌ (B) 文中未提父母反對子女搬出。\n❌ (C) 文中未說住房數量減少。\n❌ (D) 文中未提母親想寵溺孩子。\n📚 出處：德語閱讀測驗：延後離家之經濟因素（自有住房昂貴）"
+   "exp": "✅ (A) 文中指出成年人延後離家的主因是自身住房太貴，無力負擔。\n❌ (B) 文中未提父母反對子女搬出。\n❌ (C) 文中未說住房數量減少。\n❌ (D) 文中未提母親想寵溺孩子。\n📚 出處：德語閱讀測驗：延後離家之經濟因素（自有住房昂貴）",
+   "psg": "Hotel Mama Das Essen ist stets fertig, die Wäsche gebügelt und umsonst ist der Service auch noch. Heute zeigen immer mehr Kinder Nesthocker-Tendenzen – Jungs wie Mädchen. Sie denken gar nicht daran, ihrem bequemen Nest den Rücken zu kehren. Besonders junge Männer entschließen sich immer später dazu, die „Eltern-Pension“ zu verlassen. Die Statistik hat bestätigt, dass Männer im Schnitt fünf Jahre später ausziehen als Frauen. Heute wohnen noch 82 Prozent der 20-jährigen Männer zu Hause – bei den Frauen sind es 66 Prozent. Als Gründe werden gemeinhin längere Ausbildungszeiten und der teure Wohnungsmarkt genannt. Die schlechte Wirtschaftslage führt außerdem dazu, dass Jugendliche oft erst später eine feste Stelle bekämen. Die jungen Leute geben ihr Geld lieber für Reisen und andere Freizeitaktivitäten aus als für die Miete. Eine Erklärung dafür, warum Jungs länger das „Hotel Mama“ in Anspruch nehmen als Mädchen, ist, dass sie mehr Freiheit im Elternhaus genießen als ihre Schwestern. Während Söhne in der Regel kommen und gehen können, wann sie wollen, sehen sich Töchter einer größeren Kontrolle ausgesetzt. Darüber hinaus müssen sie mehr im Haushalt helfen. Außerdem haben Frauen oft kürzere Ausbildungswege und somit früher ein eigenes Einkommen. Die Familiengründung erfolgt bei Frauen ebenfalls früher als Männer."
   }
  ]
 };
