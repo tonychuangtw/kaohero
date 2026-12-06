@@ -620,7 +620,8 @@ window.APP_EXAM_PAPERS['jud-104-1-judb003'] = {
     "only"
    ],
    "a": 3,
-   "psg": "People think turkeys are very dumb because they don’t know enough to come in out of the rain. In fact, they’ve been known to hold their mouths open during rainstorms and drown! But that’s 43 true of the domesticated turkey. The wild turkey is one of nature’s most cunning creatures. Wild turkeys are very wary, 44 mothers with chicks. They are rarely seen by humans. They hide in the bushes where their natural coloring makes them just about 45 their natural enemies. Unlike the domesticated turkey, the wild bird is a powerful flyer. When it is frightened, the wild turkey spreads its five-to six-foot wings and flies away at up to 50 miles per hour. Even on the ground the bird is 46 and can run as fast as 25 miles per hour."
+   "psg": "People think turkeys are very dumb because they don’t know enough to come in out of the rain. In fact, they’ve been known to hold their mouths open during rainstorms and drown! But that’s 43 true of the domesticated turkey. The wild turkey is one of nature’s most cunning creatures. Wild turkeys are very wary, 44 mothers with chicks. They are rarely seen by humans. They hide in the bushes where their natural coloring makes them just about 45 their natural enemies. Unlike the domesticated turkey, the wild bird is a powerful flyer. When it is frightened, the wild turkey spreads its five-to six-foot wings and flies away at up to 50 miles per hour. Even on the ground the bird is 46 and can run as fast as 25 miles per hour.",
+   "exp": "✅ (D) 「only」意為「只」。下句轉而形容野生火雞十分機警，可知作者把前面的說法限定在家養火雞身上。\n❌ (A) 「completely」意為「完全」，強調說法有多正確，無法表達適用對象的限制。\n❌ (B) 「partly」意為「部分地」，表示說法只有一部分正確；下文比較的是兩類火雞。\n❌ (C) 「hardly」意為「幾乎不」，會變成前面的說法對家養火雞也幾乎不成立。\n📚 出處：英文克漏字｜限定副詞 only 與上下文對比"
   },
   {
    "n": 44,
@@ -634,7 +635,8 @@ window.APP_EXAM_PAPERS['jud-104-1-judb003'] = {
     "even"
    ],
    "a": 0,
-   "psg": "People think turkeys are very dumb because they don’t know enough to come in out of the rain. In fact, they’ve been known to hold their mouths open during rainstorms and drown! But that’s 43 true of the domesticated turkey. The wild turkey is one of nature’s most cunning creatures. Wild turkeys are very wary, 44 mothers with chicks. They are rarely seen by humans. They hide in the bushes where their natural coloring makes them just about 45 their natural enemies. Unlike the domesticated turkey, the wild bird is a powerful flyer. When it is frightened, the wild turkey spreads its five-to six-foot wings and flies away at up to 50 miles per hour. Even on the ground the bird is 46 and can run as fast as 25 miles per hour."
+   "psg": "People think turkeys are very dumb because they don’t know enough to come in out of the rain. In fact, they’ve been known to hold their mouths open during rainstorms and drown! But that’s 43 true of the domesticated turkey. The wild turkey is one of nature’s most cunning creatures. Wild turkeys are very wary, 44 mothers with chicks. They are rarely seen by humans. They hide in the bushes where their natural coloring makes them just about 45 their natural enemies. Unlike the domesticated turkey, the wild bird is a powerful flyer. When it is frightened, the wild turkey spreads its five-to six-foot wings and flies away at up to 50 miles per hour. Even on the ground the bird is 46 and can run as fast as 25 miles per hour.",
+   "exp": "✅ (A) 「especially」意為「尤其」。前半句說野生火雞都很警戒，後半句特別指出帶著幼鳥的母火雞更是如此。\n❌ (B) 「despite」意為「儘管」，用來引出阻礙或相反情況，這裡沒有讓步語意。\n❌ (C) 「except」意為「除了……以外」，會把帶幼鳥的母火雞排除在外。\n❌ (D) 「even」意為「甚至」，暗示母火雞也很警戒出乎意料，文中沒有這層暗示。\n📚 出處：英文克漏字｜焦點副詞 especially 與 even"
   },
   {
    "n": 45,
@@ -648,7 +650,8 @@ window.APP_EXAM_PAPERS['jud-104-1-judb003'] = {
     "confused with"
    ],
    "a": 2,
-   "psg": "People think turkeys are very dumb because they don’t know enough to come in out of the rain. In fact, they’ve been known to hold their mouths open during rainstorms and drown! But that’s 43 true of the domesticated turkey. The wild turkey is one of nature’s most cunning creatures. Wild turkeys are very wary, 44 mothers with chicks. They are rarely seen by humans. They hide in the bushes where their natural coloring makes them just about 45 their natural enemies. Unlike the domesticated turkey, the wild bird is a powerful flyer. When it is frightened, the wild turkey spreads its five-to six-foot wings and flies away at up to 50 miles per hour. Even on the ground the bird is 46 and can run as fast as 25 miles per hour."
+   "psg": "People think turkeys are very dumb because they don’t know enough to come in out of the rain. In fact, they’ve been known to hold their mouths open during rainstorms and drown! But that’s 43 true of the domesticated turkey. The wild turkey is one of nature’s most cunning creatures. Wild turkeys are very wary, 44 mothers with chicks. They are rarely seen by humans. They hide in the bushes where their natural coloring makes them just about 45 their natural enemies. Unlike the domesticated turkey, the wild bird is a powerful flyer. When it is frightened, the wild turkey spreads its five-to six-foot wings and flies away at up to 50 miles per hour. Even on the ground the bird is 46 and can run as fast as 25 miles per hour.",
+   "exp": "✅ (C) 火雞躲在灌木叢裡，天然體色讓天敵幾乎看不見牠們，故選「invisible」。表達「某人看不見」時，較自然的搭配是「invisible to」。\n❌ (A) 「scared of」指害怕天敵，無法說明體色如何幫助火雞隱蔽。\n❌ (B) 「attractive to」指對天敵有吸引力，與躲藏的目的相反。\n❌ (D) 「confused with」指被誤認為天敵，文中沒有說火雞長得像天敵。\n📚 出處：英文克漏字｜依偽裝情境判斷詞義與形容詞搭配"
   },
   {
    "n": 46,
@@ -662,7 +665,8 @@ window.APP_EXAM_PAPERS['jud-104-1-judb003'] = {
     "handy"
    ],
    "a": 1,
-   "psg": "People think turkeys are very dumb because they don’t know enough to come in out of the rain. In fact, they’ve been known to hold their mouths open during rainstorms and drown! But that’s 43 true of the domesticated turkey. The wild turkey is one of nature’s most cunning creatures. Wild turkeys are very wary, 44 mothers with chicks. They are rarely seen by humans. They hide in the bushes where their natural coloring makes them just about 45 their natural enemies. Unlike the domesticated turkey, the wild bird is a powerful flyer. When it is frightened, the wild turkey spreads its five-to six-foot wings and flies away at up to 50 miles per hour. Even on the ground the bird is 46 and can run as fast as 25 miles per hour."
+   "psg": "People think turkeys are very dumb because they don’t know enough to come in out of the rain. In fact, they’ve been known to hold their mouths open during rainstorms and drown! But that’s 43 true of the domesticated turkey. The wild turkey is one of nature’s most cunning creatures. Wild turkeys are very wary, 44 mothers with chicks. They are rarely seen by humans. They hide in the bushes where their natural coloring makes them just about 45 their natural enemies. Unlike the domesticated turkey, the wild bird is a powerful flyer. When it is frightened, the wild turkey spreads its five-to six-foot wings and flies away at up to 50 miles per hour. Even on the ground the bird is 46 and can run as fast as 25 miles per hour.",
+   "exp": "✅ (B) 「speedy」意為「快速的」。緊接著的「can run as fast as 25 miles per hour」指出野生火雞在地面上每小時可跑 25 英里，直接說明牠跑得快。\n❌ (A) 「noisy」意為「吵鬧的」，跑速無法說明聲音大小。\n❌ (C) 「clumsy」意為「笨拙的」，文中沒有描述牠動作不靈活。\n❌ (D) 「handy」可指「手巧的」或「方便好用的」，與奔跑速度無關。\n📚 出處：英文克漏字｜利用速度數據判斷形容詞詞義"
   },
   {
    "n": 47,
