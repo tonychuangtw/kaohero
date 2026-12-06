@@ -865,7 +865,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad3'] = {
     "6～7226 60 125 103"
    ],
    "a": 1,
-   "fig": "img/q/111020_309_33_61.webp"
+   "fig": "img/q/111020_309_33_61.webp",
+   "exp": "✅ (B) 高速電子束撞擊鎢靶時產生制動輻射。靶上產生 X 光的小區域稱為焦斑，傳統醫用直線加速器的焦斑直徑約為 2～3 mm。\n❌ (A) 0.5～1 mm 接近部分新型機種的小焦斑尺寸，小於本題所問的典型值。\n❌ (C) 4～5 mm 已超過典型焦斑直徑。2～3 mm 本身就是直徑，無須再乘以二。\n❌ (D) 6～7 mm 超過典型直徑的兩倍。在相同照射幾何條件下，這麼大的焦斑會使射野邊緣的幾何半影變寬。\n📚 出處：[《Khan’s Lectures: Handbook of the Physics of Radiation Therapy》「Clinical Radiation Generators」章，鎢靶與焦斑](https://www.scribd.com/document/1018790040/Khan-s-Lectures-2011)"
   },
   {
    "n": 62,
