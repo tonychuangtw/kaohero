@@ -690,7 +690,8 @@ window.APP_EXAM_PAPERS['chu-102-1-e006'] = {
     "Theo’s brotherly love for Vincent Van Gogh"
    ],
    "a": 2,
-   "exp": "✅ (C) 全文依時間敘述梵谷1888年遷居亞爾作畫、與高更爭吵後割耳、畫作送到巴黎卻賣不出去，到1890年自殺，主軸是他在亞爾這段沒沒無聞的畫家生涯。\n❌ (A) 與高更的友誼只是第一段的一部分，不足以涵蓋全文。\n❌ (B) 文中僅提到他生氣、與高更爭吵後割耳，並未深入解釋原因。\n❌ (D) 弟弟 Theo 只出現一句（從巴黎趕來陪伴），不是全文重點。\n📚 出處：閱讀測驗主旨題——掌握全文時間軸與反覆出現的主題"
+   "exp": "✅ (C) 全文依時間敘述梵谷1888年遷居亞爾作畫、與高更爭吵後割耳、畫作送到巴黎卻賣不出去，到1890年自殺，主軸是他在亞爾這段沒沒無聞的畫家生涯。\n❌ (A) 與高更的友誼只是第一段的一部分，不足以涵蓋全文。\n❌ (B) 文中僅提到他生氣、與高更爭吵後割耳，並未深入解釋原因。\n❌ (D) 弟弟 Theo 只出現一句（從巴黎趕來陪伴），不是全文重點。\n📚 出處：閱讀測驗主旨題——掌握全文時間軸與反覆出現的主題",
+   "psg": "In 1888, Vincent Van Gogh moved to Arles, a town in southern France. The artist Paul Gauguin moved there too, and they became good friends. The weather was beautiful, and they were both inspired by the colorful countryside. They painted daily and talked about art, but they didn’t have much money. Van Gogh often became sad and couldn’t paint. One day he became very angry and argued with Gauguin. Gauguin left Arles, and shortly after, Van Gogh cut off a piece of his own ear. After a while, Van Gogh began to paint again. He sent some paintings to Paris but couldn’t sell them. Then, in 1890, early on a Sunday evening, Van Gogh went out to the countryside with his paints. He took out a gun and shot himself in the chest. His brother Theo traveled from Paris to be with him. Two days later, Van Gogh died. In his short, sad life, Van Gogh painted 200 paintings. He sold only one of them. In 1990, one of his paintings was sold for 82.5 million U.S. dollars."
   },
   {
    "n": 49,
@@ -704,7 +705,8 @@ window.APP_EXAM_PAPERS['chu-102-1-e006'] = {
     "Van Gogh killed himself in the countryside."
    ],
    "a": 3,
-   "exp": "✅ (D) 文中說1890年梵谷帶著顏料走到鄉間（went out to the countryside），舉槍射向自己的胸口，兩天後死亡，故自殺地點在鄉間。\n❌ (A) 割耳後文章明寫 After a while, Van Gogh began to paint again，他仍繼續作畫。\n❌ (B) 他確實開槍自盡，並非沒有企圖自殺。\n❌ (C) Theo 從巴黎趕來是陪伴仍活著的梵谷（兩天後才過世），文中未提葬禮。\n📚 出處：閱讀測驗細節題——逐句比對原文敘述"
+   "exp": "✅ (D) 文中說1890年梵谷帶著顏料走到鄉間（went out to the countryside），舉槍射向自己的胸口，兩天後死亡，故自殺地點在鄉間。\n❌ (A) 割耳後文章明寫 After a while, Van Gogh began to paint again，他仍繼續作畫。\n❌ (B) 他確實開槍自盡，並非沒有企圖自殺。\n❌ (C) Theo 從巴黎趕來是陪伴仍活著的梵谷（兩天後才過世），文中未提葬禮。\n📚 出處：閱讀測驗細節題——逐句比對原文敘述",
+   "psg": "In 1888, Vincent Van Gogh moved to Arles, a town in southern France. The artist Paul Gauguin moved there too, and they became good friends. The weather was beautiful, and they were both inspired by the colorful countryside. They painted daily and talked about art, but they didn’t have much money. Van Gogh often became sad and couldn’t paint. One day he became very angry and argued with Gauguin. Gauguin left Arles, and shortly after, Van Gogh cut off a piece of his own ear. After a while, Van Gogh began to paint again. He sent some paintings to Paris but couldn’t sell them. Then, in 1890, early on a Sunday evening, Van Gogh went out to the countryside with his paints. He took out a gun and shot himself in the chest. His brother Theo traveled from Paris to be with him. Two days later, Van Gogh died. In his short, sad life, Van Gogh painted 200 paintings. He sold only one of them. In 1990, one of his paintings was sold for 82.5 million U.S. dollars."
   },
   {
    "n": 50,
@@ -718,7 +720,8 @@ window.APP_EXAM_PAPERS['chu-102-1-e006'] = {
     "200"
    ],
    "a": 1,
-   "exp": "✅ (B) 文中說梵谷於1890年去世，而他的一幅畫在1990年以8,250萬美元售出，相隔約100年。\n❌ (A) 50 年約為1940年，與文中的1990年不符。\n❌ (C) 150 年會是2040年，尚未發生。\n❌ (D) 200 年會是2090年，更不可能。\n📚 出處：閱讀測驗數字推算（1890 → 1990）"
+   "exp": "✅ (B) 文中說梵谷於1890年去世，而他的一幅畫在1990年以8,250萬美元售出，相隔約100年。\n❌ (A) 50 年約為1940年，與文中的1990年不符。\n❌ (C) 150 年會是2040年，尚未發生。\n❌ (D) 200 年會是2090年，更不可能。\n📚 出處：閱讀測驗數字推算（1890 → 1990）",
+   "psg": "In 1888, Vincent Van Gogh moved to Arles, a town in southern France. The artist Paul Gauguin moved there too, and they became good friends. The weather was beautiful, and they were both inspired by the colorful countryside. They painted daily and talked about art, but they didn’t have much money. Van Gogh often became sad and couldn’t paint. One day he became very angry and argued with Gauguin. Gauguin left Arles, and shortly after, Van Gogh cut off a piece of his own ear. After a while, Van Gogh began to paint again. He sent some paintings to Paris but couldn’t sell them. Then, in 1890, early on a Sunday evening, Van Gogh went out to the countryside with his paints. He took out a gun and shot himself in the chest. His brother Theo traveled from Paris to be with him. Two days later, Van Gogh died. In his short, sad life, Van Gogh painted 200 paintings. He sold only one of them. In 1990, one of his paintings was sold for 82.5 million U.S. dollars."
   }
  ]
 };

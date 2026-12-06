@@ -670,7 +670,8 @@ window.APP_EXAM_PAPERS['jud-102-1-judb002'] = {
     "SUVs have super theft alarm systems."
    ],
    "a": 3,
-   "exp": "✅ (D) 第一段介紹休旅車的動力、空間及越野性能，全文未提到防盜警報系統，符合題目所問的「未提及」。\n❌ (A) 第一段明說許多休旅車配備四輪驅動，可在不良路況增加抓地力。\n❌ (B) 原文的「roominess」就是空間寬敞，對應選項所說的車內空間充足。\n❌ (C) 文中提到可行駛於非鋪裝路面，並以雪地、泥地及沙地為例。\n📚 出處：本卷休旅車閱讀測驗第一段（明示細節與同義改寫）"
+   "exp": "✅ (D) 第一段介紹休旅車的動力、空間及越野性能，全文未提到防盜警報系統，符合題目所問的「未提及」。\n❌ (A) 第一段明說許多休旅車配備四輪驅動，可在不良路況增加抓地力。\n❌ (B) 原文的「roominess」就是空間寬敞，對應選項所說的車內空間充足。\n❌ (C) 文中提到可行駛於非鋪裝路面，並以雪地、泥地及沙地為例。\n📚 出處：本卷休旅車閱讀測驗第一段（明示細節與同義改寫）",
+   "psg": "A sport utility vehicle (SUV) is a utility vehicle weighing 8,500 pounds or less. Sport utility vehicles are popular because they are loaded with a combination of qualities—many standard features of passenger cars and special features for driving on and off paved roads. SUVs offer ruggedness, engine power, roominess, and comfort. Many are equipped with 4-wheel drive to give the extra traction needed for driving in difficult conditions, such as on snow, mud, or sand. Prospective customers need to realistically evaluate their transportation needs. While the multipurpose SUVs are not passenger cars, most owners use SUVs in much the same way—for both everyday commuting and shopping and for light recreation. Because sport utility vehicles are more top-heavy than passenger cars, the SUVs handle and maneuver differently. They are not designed like passenger cars to round corners at high speeds. Reckless SUV drivers cause their vehicles to roll over at a much higher rate than do drivers of passenger vehicles. Sport utility vehicles may only be a passing trend. After all, another choice—be it a luxury sports car or a sturdy station wagon—may give more value for the dollar. In the final analysis, this old adage works best: “Let the buyer beware!”"
   },
   {
    "n": 48,
@@ -684,7 +685,8 @@ window.APP_EXAM_PAPERS['jud-102-1-judb002'] = {
     "Trade carefully"
    ],
    "a": 2,
-   "exp": "✅ (C) 「maneuver」在此指操控車輛移動或轉向，最接近「move skillfully」。下一句以高速轉彎為例，提示詞義與操控有關。\n❌ (A) 「drive fast」只指開快車，速度快慢無法概括操控動作。\n❌ (B) 「hold tightly」指緊握，原文討論的是整輛車的移動表現。\n❌ (D) 「trade carefully」指謹慎交易，與第三段的行車情境無關。\n📚 出處：本卷休旅車閱讀測驗第三段（由轉彎情境判讀動詞詞義）"
+   "exp": "✅ (C) 「maneuver」在此指操控車輛移動或轉向，最接近「move skillfully」。下一句以高速轉彎為例，提示詞義與操控有關。\n❌ (A) 「drive fast」只指開快車，速度快慢無法概括操控動作。\n❌ (B) 「hold tightly」指緊握，原文討論的是整輛車的移動表現。\n❌ (D) 「trade carefully」指謹慎交易，與第三段的行車情境無關。\n📚 出處：本卷休旅車閱讀測驗第三段（由轉彎情境判讀動詞詞義）",
+   "psg": "A sport utility vehicle (SUV) is a utility vehicle weighing 8,500 pounds or less. Sport utility vehicles are popular because they are loaded with a combination of qualities—many standard features of passenger cars and special features for driving on and off paved roads. SUVs offer ruggedness, engine power, roominess, and comfort. Many are equipped with 4-wheel drive to give the extra traction needed for driving in difficult conditions, such as on snow, mud, or sand. Prospective customers need to realistically evaluate their transportation needs. While the multipurpose SUVs are not passenger cars, most owners use SUVs in much the same way—for both everyday commuting and shopping and for light recreation. Because sport utility vehicles are more top-heavy than passenger cars, the SUVs handle and maneuver differently. They are not designed like passenger cars to round corners at high speeds. Reckless SUV drivers cause their vehicles to roll over at a much higher rate than do drivers of passenger vehicles. Sport utility vehicles may only be a passing trend. After all, another choice—be it a luxury sports car or a sturdy station wagon—may give more value for the dollar. In the final analysis, this old adage works best: “Let the buyer beware!”"
   },
   {
    "n": 49,
@@ -698,7 +700,8 @@ window.APP_EXAM_PAPERS['jud-102-1-judb002'] = {
     "Most SUV drivers only drive their cars on rough roads."
    ],
    "a": 2,
-   "exp": "✅ (C) 第二段說多數車主用休旅車通勤、購物及從事輕度休閒活動，可推知他們在日常生活中把休旅車當一般乘用車使用。\n❌ (A) 用車從事輕度休閒活動，不能推知多數車主都喜愛戶外活動。\n❌ (B) 作者只談魯莽駕駛造成的風險，未說這類人占駕駛的大多數。\n❌ (D) 車輛能越野不代表車主只走崎嶇路面，通勤與購物正是文中列出的常見用途。\n📚 出處：本卷休旅車閱讀測驗第二、三段（依使用情境推論與辨認過度概括）"
+   "exp": "✅ (C) 第二段說多數車主用休旅車通勤、購物及從事輕度休閒活動，可推知他們在日常生活中把休旅車當一般乘用車使用。\n❌ (A) 用車從事輕度休閒活動，不能推知多數車主都喜愛戶外活動。\n❌ (B) 作者只談魯莽駕駛造成的風險，未說這類人占駕駛的大多數。\n❌ (D) 車輛能越野不代表車主只走崎嶇路面，通勤與購物正是文中列出的常見用途。\n📚 出處：本卷休旅車閱讀測驗第二、三段（依使用情境推論與辨認過度概括）",
+   "psg": "A sport utility vehicle (SUV) is a utility vehicle weighing 8,500 pounds or less. Sport utility vehicles are popular because they are loaded with a combination of qualities—many standard features of passenger cars and special features for driving on and off paved roads. SUVs offer ruggedness, engine power, roominess, and comfort. Many are equipped with 4-wheel drive to give the extra traction needed for driving in difficult conditions, such as on snow, mud, or sand. Prospective customers need to realistically evaluate their transportation needs. While the multipurpose SUVs are not passenger cars, most owners use SUVs in much the same way—for both everyday commuting and shopping and for light recreation. Because sport utility vehicles are more top-heavy than passenger cars, the SUVs handle and maneuver differently. They are not designed like passenger cars to round corners at high speeds. Reckless SUV drivers cause their vehicles to roll over at a much higher rate than do drivers of passenger vehicles. Sport utility vehicles may only be a passing trend. After all, another choice—be it a luxury sports car or a sturdy station wagon—may give more value for the dollar. In the final analysis, this old adage works best: “Let the buyer beware!”"
   },
   {
    "n": 50,
@@ -712,7 +715,8 @@ window.APP_EXAM_PAPERS['jud-102-1-judb002'] = {
     "Consider their needs first."
    ],
    "a": 3,
-   "exp": "✅ (D) 第二段明確提醒買家先評估自己的交通需求。末段舉出其他車型，讓買家依實際用途衡量哪種車更值得購買。\n❌ (A) 作者提到是否物有所值，但沒有要求把價格列為第一考量。\n❌ (B) 乘用車用來比較日常用途與操控差異，作者未一律推薦此車型。\n❌ (C) 旅行車只是末段列舉的選擇之一，是否適合仍取決於買家的需求。\n📚 出處：本卷休旅車閱讀測驗第二、四段（作者觀點與購車建議）"
+   "exp": "✅ (D) 第二段明確提醒買家先評估自己的交通需求。末段舉出其他車型，讓買家依實際用途衡量哪種車更值得購買。\n❌ (A) 作者提到是否物有所值，但沒有要求把價格列為第一考量。\n❌ (B) 乘用車用來比較日常用途與操控差異，作者未一律推薦此車型。\n❌ (C) 旅行車只是末段列舉的選擇之一，是否適合仍取決於買家的需求。\n📚 出處：本卷休旅車閱讀測驗第二、四段（作者觀點與購車建議）",
+   "psg": "A sport utility vehicle (SUV) is a utility vehicle weighing 8,500 pounds or less. Sport utility vehicles are popular because they are loaded with a combination of qualities—many standard features of passenger cars and special features for driving on and off paved roads. SUVs offer ruggedness, engine power, roominess, and comfort. Many are equipped with 4-wheel drive to give the extra traction needed for driving in difficult conditions, such as on snow, mud, or sand. Prospective customers need to realistically evaluate their transportation needs. While the multipurpose SUVs are not passenger cars, most owners use SUVs in much the same way—for both everyday commuting and shopping and for light recreation. Because sport utility vehicles are more top-heavy than passenger cars, the SUVs handle and maneuver differently. They are not designed like passenger cars to round corners at high speeds. Reckless SUV drivers cause their vehicles to roll over at a much higher rate than do drivers of passenger vehicles. Sport utility vehicles may only be a passing trend. After all, another choice—be it a luxury sports car or a sturdy station wagon—may give more value for the dollar. In the final analysis, this old adage works best: “Let the buyer beware!”"
   }
  ]
 };

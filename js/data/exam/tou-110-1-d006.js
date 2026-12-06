@@ -1082,7 +1082,8 @@ window.APP_EXAM_PAPERS['tou-110-1-d006'] = {
     "Du prix de la cuisine traditionnelle du peuple autochtone paiwan."
    ],
    "a": 2,
-   "exp": "✅ (C) 全文主要介紹由雙流國家森林遊樂區與台灣森林保健學會合辦的「森林療癒體驗計畫」（programme de thérapie forestière）。\n❌ (A) 文中僅提及屏東雙流這一處森林遊樂區，並非在統計或討論屏東森林遊樂區的總數量。\n❌ (B) 內文明確指出活動行程為「兩天一夜」（deux jours et une nuit），而非三天。\n❌ (D) 體驗排灣族傳統美食僅為活動行程之一部分，並非全文核心主題。\n📚 出處：法語閱讀測驗——文章主旨理解（Thérapie forestière）"
+   "exp": "✅ (C) 全文主要介紹由雙流國家森林遊樂區與台灣森林保健學會合辦的「森林療癒體驗計畫」（programme de thérapie forestière）。\n❌ (A) 文中僅提及屏東雙流這一處森林遊樂區，並非在統計或討論屏東森林遊樂區的總數量。\n❌ (B) 內文明確指出活動行程為「兩天一夜」（deux jours et une nuit），而非三天。\n❌ (D) 體驗排灣族傳統美食僅為活動行程之一部分，並非全文核心主題。\n📚 出處：法語閱讀測驗——文章主旨理解（Thérapie forestière）",
+   "psg": "L’aire de loisirs forestière de Shuangliu, dans le district de Pingtung, propose une expérience unique d’immersion dans la nature, organisée avec l’Association taïwanaise de thérapie forestière. Ce programme, qui inclut randonnées en forêt et le long des cours d’eau, fabrication d’huiles essentielles, accrobranche et découverte de la cuisine traditionnelle du peuple autochtone paiwan, se déroule sur deux jours et une nuit, au prix de 3500 dollars taïwanais par personne. Vingt places sont disponibles et peuvent être réservées en ligne à partir du 21 octobre à 10h du matin."
   },
   {
    "n": 77,
@@ -1096,7 +1097,8 @@ window.APP_EXAM_PAPERS['tou-110-1-d006'] = {
     "Thérapie forestière à Pingtung."
    ],
    "a": 3,
-   "exp": "✅ (D) 「Thérapie forestière à Pingtung」（屏東森林療癒）精準涵蓋文章地點（Pingtung）與活動核心宗旨（thérapie forestière），最適合作為標題。\n❌ (A) 「Découverte de la cuisine paiwan」僅為行程中的單項體驗，不足以概括整體計畫。\n❌ (B) 「Fabrication d’huiles essentielles」（精油製作）僅是活動內的一項體驗課程。\n❌ (C) 「Randonnées avec le peuple autochtone」文中並未提及與原住民一同健行，偏離文章主旨。\n📚 出處：法語閱讀測驗——文章標題判讀（Titre d’un texte）"
+   "exp": "✅ (D) 「Thérapie forestière à Pingtung」（屏東森林療癒）精準涵蓋文章地點（Pingtung）與活動核心宗旨（thérapie forestière），最適合作為標題。\n❌ (A) 「Découverte de la cuisine paiwan」僅為行程中的單項體驗，不足以概括整體計畫。\n❌ (B) 「Fabrication d’huiles essentielles」（精油製作）僅是活動內的一項體驗課程。\n❌ (C) 「Randonnées avec le peuple autochtone」文中並未提及與原住民一同健行，偏離文章主旨。\n📚 出處：法語閱讀測驗——文章標題判讀（Titre d’un texte）",
+   "psg": "L’aire de loisirs forestière de Shuangliu, dans le district de Pingtung, propose une expérience unique d’immersion dans la nature, organisée avec l’Association taïwanaise de thérapie forestière. Ce programme, qui inclut randonnées en forêt et le long des cours d’eau, fabrication d’huiles essentielles, accrobranche et découverte de la cuisine traditionnelle du peuple autochtone paiwan, se déroule sur deux jours et une nuit, au prix de 3500 dollars taïwanais par personne. Vingt places sont disponibles et peuvent être réservées en ligne à partir du 21 octobre à 10h du matin."
   },
   {
    "n": 78,
@@ -1110,7 +1112,8 @@ window.APP_EXAM_PAPERS['tou-110-1-d006'] = {
     "faire de l’acrobatie avec des branches d’arbres"
    ],
    "a": 1,
-   "exp": "✅ (B) 「accrobranche」是由「accrocher」與「branche」構成的現代法語複合詞，指在樹上枝幹間攀爬或進行樹冠探險的戶外活動。\n❌ (A) 誤將字首「accro」理解為「上癮、熱愛（être accro à）」，偏離戶外體能探險的運動本意。\n❌ (C) 「rester accroché(e)...」指被樹枝掛住吊在樹上，非一項主動參與的休閒運動。\n❌ (D) 意為「拿樹枝做特技雜耍」，非樹冠攀爬冒險運動。\n📚 出處：法語戶外休閒運動詞彙（accrobranche）"
+   "exp": "✅ (B) 「accrobranche」是由「accrocher」與「branche」構成的現代法語複合詞，指在樹上枝幹間攀爬或進行樹冠探險的戶外活動。\n❌ (A) 誤將字首「accro」理解為「上癮、熱愛（être accro à）」，偏離戶外體能探險的運動本意。\n❌ (C) 「rester accroché(e)...」指被樹枝掛住吊在樹上，非一項主動參與的休閒運動。\n❌ (D) 意為「拿樹枝做特技雜耍」，非樹冠攀爬冒險運動。\n📚 出處：法語戶外休閒運動詞彙（accrobranche）",
+   "psg": "L’aire de loisirs forestière de Shuangliu, dans le district de Pingtung, propose une expérience unique d’immersion dans la nature, organisée avec l’Association taïwanaise de thérapie forestière. Ce programme, qui inclut randonnées en forêt et le long des cours d’eau, fabrication d’huiles essentielles, accrobranche et découverte de la cuisine traditionnelle du peuple autochtone paiwan, se déroule sur deux jours et une nuit, au prix de 3500 dollars taïwanais par personne. Vingt places sont disponibles et peuvent être réservées en ligne à partir du 21 octobre à 10h du matin."
   },
   {
    "n": 79,
@@ -1124,7 +1127,8 @@ window.APP_EXAM_PAPERS['tou-110-1-d006'] = {
     "découvrir la cuisine paiwan"
    ],
    "a": 1,
-   "exp": "✅ (B) 文中僅提及「le long des cours d'eau」（沿著溪流健行），並無「courir longuement dans les eaux」（在水中長時間跑步）這項活動。\n❌ (A) 文中明確列有「randonnées en forêt」（森林健行）。\n❌ (C) 文中明確包含「fabrication d’huiles essentielles」（精油製作）。\n❌ (D) 文中明確包含「découverte de la cuisine traditionnelle du peuple autochtone paiwan」（體驗排灣族傳統美食）。\n📚 出處：法語閱讀測驗——細節對比與檢索（Détails du texte）"
+   "exp": "✅ (B) 文中僅提及「le long des cours d'eau」（沿著溪流健行），並無「courir longuement dans les eaux」（在水中長時間跑步）這項活動。\n❌ (A) 文中明確列有「randonnées en forêt」（森林健行）。\n❌ (C) 文中明確包含「fabrication d’huiles essentielles」（精油製作）。\n❌ (D) 文中明確包含「découverte de la cuisine traditionnelle du peuple autochtone paiwan」（體驗排灣族傳統美食）。\n📚 出處：法語閱讀測驗——細節對比與檢索（Détails du texte）",
+   "psg": "L’aire de loisirs forestière de Shuangliu, dans le district de Pingtung, propose une expérience unique d’immersion dans la nature, organisée avec l’Association taïwanaise de thérapie forestière. Ce programme, qui inclut randonnées en forêt et le long des cours d’eau, fabrication d’huiles essentielles, accrobranche et découverte de la cuisine traditionnelle du peuple autochtone paiwan, se déroule sur deux jours et une nuit, au prix de 3500 dollars taïwanais par personne. Vingt places sont disponibles et peuvent être réservées en ligne à partir du 21 octobre à 10h du matin."
   },
   {
    "n": 80,
@@ -1138,7 +1142,8 @@ window.APP_EXAM_PAPERS['tou-110-1-d006'] = {
     "Vingt places gratuites sont offertes et peuvent être réservées en ligne."
    ],
    "a": 3,
-   "exp": "✅ (D) 文中指出「20 places sont disponibles」（提供20個名額），每人收費3500元，並非「免費名額」（places gratuites），故此敘述不正確。\n❌ (A) 文中明確提到活動是「organisée avec l’Association taïwanaise de thérapie forestière」（與台灣森林保健學會合辦），敘述正確。\n❌ (B) 文中明確說明「se déroule sur deux jours et une nuit」（兩天一夜），敘述正確。\n❌ (C) 文中明確提及費用為「au prix de 3500 dollars taïwanais par personne」（每人3500新台幣），敘述正確。\n📚 出處：法語閱讀測驗——事實判斷（Vérification des faits）"
+   "exp": "✅ (D) 文中指出「20 places sont disponibles」（提供20個名額），每人收費3500元，並非「免費名額」（places gratuites），故此敘述不正確。\n❌ (A) 文中明確提到活動是「organisée avec l’Association taïwanaise de thérapie forestière」（與台灣森林保健學會合辦），敘述正確。\n❌ (B) 文中明確說明「se déroule sur deux jours et une nuit」（兩天一夜），敘述正確。\n❌ (C) 文中明確提及費用為「au prix de 3500 dollars taïwanais par personne」（每人3500新台幣），敘述正確。\n📚 出處：法語閱讀測驗——事實判斷（Vérification des faits）",
+   "psg": "L’aire de loisirs forestière de Shuangliu, dans le district de Pingtung, propose une expérience unique d’immersion dans la nature, organisée avec l’Association taïwanaise de thérapie forestière. Ce programme, qui inclut randonnées en forêt et le long des cours d’eau, fabrication d’huiles essentielles, accrobranche et découverte de la cuisine traditionnelle du peuple autochtone paiwan, se déroule sur deux jours et une nuit, au prix de 3500 dollars taïwanais par personne. Vingt places sont disponibles et peuvent être réservées en ligne à partir du 21 octobre à 10h du matin."
   }
  ]
 };

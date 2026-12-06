@@ -665,7 +665,8 @@ window.APP_EXAM_PAPERS['chu-103-1-e002'] = {
     "Abortion"
    ],
    "a": 3,
-   "exp": "✅ (D) Abortion。全文兩段分別陳述 pro-life 與 pro-choice 兩方對墮胎是否應合法的主張，通篇圍繞墮胎爭議，故為主旨。\n❌ (A) Motherhood 只是 pro-life 陣營提出的一項支持理由，屬細節。\n❌ (B) Children 文章討論的是胚胎與胎兒的地位，並未探討兒童議題。\n❌ (C) Eggs 受精卵是雙方爭論時引用的概念之一，不足以概括全文。\n📚 出處：英文．閱讀測驗／主旨題"
+   "exp": "✅ (D) Abortion。全文兩段分別陳述 pro-life 與 pro-choice 兩方對墮胎是否應合法的主張，通篇圍繞墮胎爭議，故為主旨。\n❌ (A) Motherhood 只是 pro-life 陣營提出的一項支持理由，屬細節。\n❌ (B) Children 文章討論的是胚胎與胎兒的地位，並未探討兒童議題。\n❌ (C) Eggs 受精卵是雙方爭論時引用的概念之一，不足以概括全文。\n📚 出處：英文．閱讀測驗／主旨題",
+   "psg": "According to “pro-life” supporters, a fertilized human egg is a human being. Any effort to stop its development is murder. No one has the right to kill another human being, and so abortion, to end a pregnancy and kill a life, should not be legal. Moreover, pro-life groups often emphasize the importance of motherhood to women. They argue that abortion can do terrible damage to a woman’s body and mind. “Pro-choice” groups, on the other hand, support a woman’s right to choose whether or not to have an abortion. They argue that a woman has the right to control her body and to determine her future. Besides, as the majority of fertilized eggs are lost from the womb naturally and do not develop further, it is wrong to see an embryo or a fetus as a person, with a right to life."
   },
   {
    "n": 47,
@@ -679,7 +680,8 @@ window.APP_EXAM_PAPERS['chu-103-1-e002'] = {
     "lawyer"
    ],
    "a": 2,
-   "exp": "✅ (C) person。第一段開頭即說 a fertilized human egg is a human being，pro-life 把受精卵、胚胎視為人，因此終止其發育等同殺人。\n❌ (A) killer 文中說墮胎是 murder，被視為加害者的是墮胎行為，不是胚胎。\n❌ (B) womb 子宮是胚胎所在的器官，不是胚胎本身。\n❌ (D) lawyer 全文完全沒有這個概念。\n📚 出處：英文．閱讀測驗／細節理解"
+   "exp": "✅ (C) person。第一段開頭即說 a fertilized human egg is a human being，pro-life 把受精卵、胚胎視為人，因此終止其發育等同殺人。\n❌ (A) killer 文中說墮胎是 murder，被視為加害者的是墮胎行為，不是胚胎。\n❌ (B) womb 子宮是胚胎所在的器官，不是胚胎本身。\n❌ (D) lawyer 全文完全沒有這個概念。\n📚 出處：英文．閱讀測驗／細節理解",
+   "psg": "According to “pro-life” supporters, a fertilized human egg is a human being. Any effort to stop its development is murder. No one has the right to kill another human being, and so abortion, to end a pregnancy and kill a life, should not be legal. Moreover, pro-life groups often emphasize the importance of motherhood to women. They argue that abortion can do terrible damage to a woman’s body and mind. “Pro-choice” groups, on the other hand, support a woman’s right to choose whether or not to have an abortion. They argue that a woman has the right to control her body and to determine her future. Besides, as the majority of fertilized eggs are lost from the womb naturally and do not develop further, it is wrong to see an embryo or a fetus as a person, with a right to life."
   },
   {
    "n": 48,
@@ -693,7 +695,8 @@ window.APP_EXAM_PAPERS['chu-103-1-e002'] = {
     "Men will have an affair if their wives have an abortion."
    ],
    "a": 0,
-   "exp": "✅ (A) 第一段最後一句 They argue that abortion can do terrible damage to a woman's body and mind，即主張墮胎會對女性造成身心的嚴重傷害，與本選項相符。\n❌ (B) 文中 pro-life 強調 the importance of motherhood，與母職完全不重要的說法相反。\n❌ (C) 文章沒有討論男性對女性態度或好惡的問題。\n❌ (D) 文章未提及外遇（affair）相關內容。\n📚 出處：英文．閱讀測驗／細節理解"
+   "exp": "✅ (A) 第一段最後一句 They argue that abortion can do terrible damage to a woman's body and mind，即主張墮胎會對女性造成身心的嚴重傷害，與本選項相符。\n❌ (B) 文中 pro-life 強調 the importance of motherhood，與母職完全不重要的說法相反。\n❌ (C) 文章沒有討論男性對女性態度或好惡的問題。\n❌ (D) 文章未提及外遇（affair）相關內容。\n📚 出處：英文．閱讀測驗／細節理解",
+   "psg": "According to “pro-life” supporters, a fertilized human egg is a human being. Any effort to stop its development is murder. No one has the right to kill another human being, and so abortion, to end a pregnancy and kill a life, should not be legal. Moreover, pro-life groups often emphasize the importance of motherhood to women. They argue that abortion can do terrible damage to a woman’s body and mind. “Pro-choice” groups, on the other hand, support a woman’s right to choose whether or not to have an abortion. They argue that a woman has the right to control her body and to determine her future. Besides, as the majority of fertilized eggs are lost from the womb naturally and do not develop further, it is wrong to see an embryo or a fetus as a person, with a right to life."
   },
   {
    "n": 49,
@@ -707,7 +710,8 @@ window.APP_EXAM_PAPERS['chu-103-1-e002'] = {
     "children are unimportant to women"
    ],
    "a": 1,
-   "exp": "✅ (B) 第二段指出 pro-choice 支持 a woman's right to choose，主張女性有權掌控自己的身體、決定自己的未來，也就是應由女性自行做選擇。\n❌ (A) 認為終止懷孕是錯的，是 pro-life 的立場。\n❌ (C) 主張胎兒享有生命權同樣是 pro-life 的主張，pro-choice 明白反對這種看法。\n❌ (D) 文章並未表示孩子對女性不重要。\n📚 出處：英文．閱讀測驗／立場辨識"
+   "exp": "✅ (B) 第二段指出 pro-choice 支持 a woman's right to choose，主張女性有權掌控自己的身體、決定自己的未來，也就是應由女性自行做選擇。\n❌ (A) 認為終止懷孕是錯的，是 pro-life 的立場。\n❌ (C) 主張胎兒享有生命權同樣是 pro-life 的主張，pro-choice 明白反對這種看法。\n❌ (D) 文章並未表示孩子對女性不重要。\n📚 出處：英文．閱讀測驗／立場辨識",
+   "psg": "According to “pro-life” supporters, a fertilized human egg is a human being. Any effort to stop its development is murder. No one has the right to kill another human being, and so abortion, to end a pregnancy and kill a life, should not be legal. Moreover, pro-life groups often emphasize the importance of motherhood to women. They argue that abortion can do terrible damage to a woman’s body and mind. “Pro-choice” groups, on the other hand, support a woman’s right to choose whether or not to have an abortion. They argue that a woman has the right to control her body and to determine her future. Besides, as the majority of fertilized eggs are lost from the womb naturally and do not develop further, it is wrong to see an embryo or a fetus as a person, with a right to life."
   },
   {
    "n": 50,
@@ -721,7 +725,8 @@ window.APP_EXAM_PAPERS['chu-103-1-e002'] = {
     "human right"
    ],
    "a": 3,
-   "exp": "✅ (D) human right。pro-choice 一方通篇以 right 的語彙立論，主張女性有權控制自己的身體與決定自己的未來，可推論他們把是否墮胎視為女性的基本人權。\n❌ (A) dangerous choice 強調墮胎危險、造成身心傷害的是 pro-life 一方。\n❌ (B) medical issue 文章並未從醫療技術或健康照護的角度切入。\n❌ (C) serious crime 把墮胎視同謀殺、犯罪的是 pro-life 一方。\n📚 出處：英文．閱讀測驗／推論題"
+   "exp": "✅ (D) human right。pro-choice 一方通篇以 right 的語彙立論，主張女性有權控制自己的身體與決定自己的未來，可推論他們把是否墮胎視為女性的基本人權。\n❌ (A) dangerous choice 強調墮胎危險、造成身心傷害的是 pro-life 一方。\n❌ (B) medical issue 文章並未從醫療技術或健康照護的角度切入。\n❌ (C) serious crime 把墮胎視同謀殺、犯罪的是 pro-life 一方。\n📚 出處：英文．閱讀測驗／推論題",
+   "psg": "According to “pro-life” supporters, a fertilized human egg is a human being. Any effort to stop its development is murder. No one has the right to kill another human being, and so abortion, to end a pregnancy and kill a life, should not be legal. Moreover, pro-life groups often emphasize the importance of motherhood to women. They argue that abortion can do terrible damage to a woman’s body and mind. “Pro-choice” groups, on the other hand, support a woman’s right to choose whether or not to have an abortion. They argue that a woman has the right to control her body and to determine her future. Besides, as the majority of fertilized eggs are lost from the womb naturally and do not develop further, it is wrong to see an embryo or a fetus as a person, with a right to life."
   }
  ]
 };

@@ -1082,7 +1082,8 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
     "Le fossé des générations."
    ],
    "a": 1,
-   "exp": "✅ (B) 全文從消費品（produits de consommation）講到電子產品、名牌、勞力士與賓士，主軸是以消費展現成就，故標題應圍繞「消費社會」。\n❌ (A) 工業化社會只出現在文末一句附帶比較，並非全文主題。\n❌ (C) 文章談的是消費心態，不是台灣的社會地位或國際處境。\n❌ (D) 文中未比較不同世代的觀念，沒有世代差距的內容。\n📚 出處：閱讀測驗主旨題（société de consommation）"
+   "exp": "✅ (B) 全文從消費品（produits de consommation）講到電子產品、名牌、勞力士與賓士，主軸是以消費展現成就，故標題應圍繞「消費社會」。\n❌ (A) 工業化社會只出現在文末一句附帶比較，並非全文主題。\n❌ (C) 文章談的是消費心態，不是台灣的社會地位或國際處境。\n❌ (D) 文中未比較不同世代的觀念，沒有世代差距的內容。\n📚 出處：閱讀測驗主旨題（société de consommation）",
+   "psg": "Les Taïwanais sont très attachés aux traditions, ce qui ne les empêche pas de s’enthousiasmer pour tout ce qui est moderne, à commencer par les produits de consommation. Ils sont fascinés par les gadgets électroniques sophistiqués et changent volontiers de téléphone portable pour avoir le dernier modèle à la mode. Pour nombre de Taïwanais qui sont issus de la culture chinoise, la réussite sociale doit être visible. Elle s’exprime à travers l’acquisition de biens matériels. On arbore fièrement les étiquettes de grandes marques, on porte sa Rolex de façon à ce qu’elle soit remarquée par tous. Si l’on a « réussi dans la vie », on le proclame en s’offrant une Mercedes : une attitude finalement partagée avec la plupart des sociétés industrialisées..."
   },
   {
    "n": 77,
@@ -1096,7 +1097,8 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
     "ne s’attachent qu’à ce qui est du moderne."
    ],
    "a": 0,
-   "exp": "✅ (A) 文中說 Ils sont fascinés par les gadgets électroniques sophistiqués（著迷於精巧的電子產品），與「熱衷追逐電子新奇小物」相符。\n❌ (B) 文章強調的正是熱衷購置物質財貨，與「不愛購物」相反。\n❌ (C) 文中說成功要讓人看得見，是彰顯自己的成就，不是以別人的成功為榮。\n❌ (D) 開頭明言台灣人 très attachés aux traditions（非常重視傳統），故不能說只重視現代事物。\n📚 出處：閱讀測驗細節比對（gadgets électroniques / attachés aux traditions）"
+   "exp": "✅ (A) 文中說 Ils sont fascinés par les gadgets électroniques sophistiqués（著迷於精巧的電子產品），與「熱衷追逐電子新奇小物」相符。\n❌ (B) 文章強調的正是熱衷購置物質財貨，與「不愛購物」相反。\n❌ (C) 文中說成功要讓人看得見，是彰顯自己的成就，不是以別人的成功為榮。\n❌ (D) 開頭明言台灣人 très attachés aux traditions（非常重視傳統），故不能說只重視現代事物。\n📚 出處：閱讀測驗細節比對（gadgets électroniques / attachés aux traditions）",
+   "psg": "Les Taïwanais sont très attachés aux traditions, ce qui ne les empêche pas de s’enthousiasmer pour tout ce qui est moderne, à commencer par les produits de consommation. Ils sont fascinés par les gadgets électroniques sophistiqués et changent volontiers de téléphone portable pour avoir le dernier modèle à la mode. Pour nombre de Taïwanais qui sont issus de la culture chinoise, la réussite sociale doit être visible. Elle s’exprime à travers l’acquisition de biens matériels. On arbore fièrement les étiquettes de grandes marques, on porte sa Rolex de façon à ce qu’elle soit remarquée par tous. Si l’on a « réussi dans la vie », on le proclame en s’offrant une Mercedes : une attitude finalement partagée avec la plupart des sociétés industrialisées..."
   },
   {
    "n": 78,
@@ -1110,7 +1112,8 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
     "Pour créer plus d’opportunités dans la vie moderne."
    ],
    "a": 2,
-   "exp": "✅ (C) 文中明寫 changent volontiers de téléphone portable pour avoir le dernier modèle à la mode（換手機是為了擁有最新流行機款）。\n❌ (A) 文章未提到換機是為了通話品質更好。\n❌ (B) 隨時可被聯絡上不是文中所述的換機理由。\n❌ (D) 創造更多現代生活的機會也非文中提及的原因。\n📚 出處：閱讀測驗細節比對（le dernier modèle à la mode）"
+   "exp": "✅ (C) 文中明寫 changent volontiers de téléphone portable pour avoir le dernier modèle à la mode（換手機是為了擁有最新流行機款）。\n❌ (A) 文章未提到換機是為了通話品質更好。\n❌ (B) 隨時可被聯絡上不是文中所述的換機理由。\n❌ (D) 創造更多現代生活的機會也非文中提及的原因。\n📚 出處：閱讀測驗細節比對（le dernier modèle à la mode）",
+   "psg": "Les Taïwanais sont très attachés aux traditions, ce qui ne les empêche pas de s’enthousiasmer pour tout ce qui est moderne, à commencer par les produits de consommation. Ils sont fascinés par les gadgets électroniques sophistiqués et changent volontiers de téléphone portable pour avoir le dernier modèle à la mode. Pour nombre de Taïwanais qui sont issus de la culture chinoise, la réussite sociale doit être visible. Elle s’exprime à travers l’acquisition de biens matériels. On arbore fièrement les étiquettes de grandes marques, on porte sa Rolex de façon à ce qu’elle soit remarquée par tous. Si l’on a « réussi dans la vie », on le proclame en s’offrant une Mercedes : une attitude finalement partagée avec la plupart des sociétés industrialisées..."
   },
   {
    "n": 79,
@@ -1124,7 +1127,8 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
     "porter"
    ],
    "a": 3,
-   "exp": "✅ (D) arborer 意為（驕傲地）佩帶、展示出來，文中 On arbore fièrement les étiquettes de grandes marques 即把名牌標籤穿戴出來炫耀，故同義動詞為 porter。\n❌ (A) aborder 是接近、著手或搭話，與佩戴無關，是拼字相近的陷阱。\n❌ (B) paraître 是顯得、看起來，屬不及物的樣態動詞，不能接名牌當受詞。\n❌ (C) armurer 並非法語常用動詞（armure 為盔甲），語意也不符。\n📚 出處：動詞 arborer 的字義（porter ostensiblement）"
+   "exp": "✅ (D) arborer 意為（驕傲地）佩帶、展示出來，文中 On arbore fièrement les étiquettes de grandes marques 即把名牌標籤穿戴出來炫耀，故同義動詞為 porter。\n❌ (A) aborder 是接近、著手或搭話，與佩戴無關，是拼字相近的陷阱。\n❌ (B) paraître 是顯得、看起來，屬不及物的樣態動詞，不能接名牌當受詞。\n❌ (C) armurer 並非法語常用動詞（armure 為盔甲），語意也不符。\n📚 出處：動詞 arborer 的字義（porter ostensiblement）",
+   "psg": "Les Taïwanais sont très attachés aux traditions, ce qui ne les empêche pas de s’enthousiasmer pour tout ce qui est moderne, à commencer par les produits de consommation. Ils sont fascinés par les gadgets électroniques sophistiqués et changent volontiers de téléphone portable pour avoir le dernier modèle à la mode. Pour nombre de Taïwanais qui sont issus de la culture chinoise, la réussite sociale doit être visible. Elle s’exprime à travers l’acquisition de biens matériels. On arbore fièrement les étiquettes de grandes marques, on porte sa Rolex de façon à ce qu’elle soit remarquée par tous. Si l’on a « réussi dans la vie », on le proclame en s’offrant une Mercedes : une attitude finalement partagée avec la plupart des sociétés industrialisées..."
   },
   {
    "n": 80,
@@ -1138,7 +1142,8 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
     "à travers la culture chinoise."
    ],
    "a": 0,
-   "exp": "✅ (A) 文中直接寫 la réussite sociale doit être visible. Elle s'exprime à travers l'acquisition de biens matériels（社會成就必須看得見，透過購置物質財貨來表現）。\n❌ (B) 文章談的是個人展示財富，不是分享社會生活。\n❌ (C) 電子產品只是消費項目之一，作者歸結的是整體物質財貨的取得。\n❌ (D) 中華文化只是解釋成就須外顯的背景原因，不是成就展現的方式。\n📚 出處：閱讀測驗細節比對（acquisition de biens matériels）"
+   "exp": "✅ (A) 文中直接寫 la réussite sociale doit être visible. Elle s'exprime à travers l'acquisition de biens matériels（社會成就必須看得見，透過購置物質財貨來表現）。\n❌ (B) 文章談的是個人展示財富，不是分享社會生活。\n❌ (C) 電子產品只是消費項目之一，作者歸結的是整體物質財貨的取得。\n❌ (D) 中華文化只是解釋成就須外顯的背景原因，不是成就展現的方式。\n📚 出處：閱讀測驗細節比對（acquisition de biens matériels）",
+   "psg": "Les Taïwanais sont très attachés aux traditions, ce qui ne les empêche pas de s’enthousiasmer pour tout ce qui est moderne, à commencer par les produits de consommation. Ils sont fascinés par les gadgets électroniques sophistiqués et changent volontiers de téléphone portable pour avoir le dernier modèle à la mode. Pour nombre de Taïwanais qui sont issus de la culture chinoise, la réussite sociale doit être visible. Elle s’exprime à travers l’acquisition de biens matériels. On arbore fièrement les étiquettes de grandes marques, on porte sa Rolex de façon à ce qu’elle soit remarquée par tous. Si l’on a « réussi dans la vie », on le proclame en s’offrant une Mercedes : une attitude finalement partagée avec la plupart des sociétés industrialisées..."
   }
  ]
 };

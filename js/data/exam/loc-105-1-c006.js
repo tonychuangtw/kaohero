@@ -603,7 +603,8 @@ window.APP_EXAM_PAPERS['loc-105-1-c006'] = {
     "Around the year 2000."
    ],
    "a": 0,
-   "exp": "✅ (A) 文中稱其已有六十多年歷史，由試題年度回推約創立於 1950 年前後。\n❌ (B) 1970 年距今不足六十年。\n❌ (C) 1990 年僅二十餘年。\n❌ (D) 2000 年與「六十多年」明顯不符。\n📚 出處：閱讀測驗的細節推算。"
+   "exp": "✅ (A) 文中稱其已有六十多年歷史，由試題年度回推約創立於 1950 年前後。\n❌ (B) 1970 年距今不足六十年。\n❌ (C) 1990 年僅二十餘年。\n❌ (D) 2000 年與「六十多年」明顯不符。\n📚 出處：閱讀測驗的細節推算。",
+   "psg": "For more than 6 decades, Central has been a trusted name—and the store of choice—for generations of shoppers. To mark its 65th Anniversary, Central will hold its annual Flower Extravaganza Exhibition featuring for the first time ever, world renowned Belgian floral designer Daniel Ost, who along with top Thai designers will create unique, breathtaking storewide flower arrangements, merging art and nature splendor. There will also be a variety of activities along with live concerts featuring Thai and international acts plus anniversary promotion offers. Don’t miss one of Bangkok’s most anticipated social events, from the 24th to the 28th of October at our flagship Central Chidlom store. Located in the heart of Bangkok’s shopping district—Central Chidlom has long been one of the city’s most well-known shopping destinations. Shoppers will love the exciting new Beauty Galerie, along with a huge selection of international luxury-brand items and top-name fashion labels including GUCCI, BOTTEGA VENETA, ALFRED DUNHILL, BALLY, BURBERRY, COACH, and many, many, more. And there’s fine dining on the 7th floor at FoodLoft, with a choice of 8 international cuisines. With our world-class selection and Thai-style hospitality, you’re sure to go home with bags full of happiness…from Central."
   },
   {
    "n": 43,
@@ -617,7 +618,8 @@ window.APP_EXAM_PAPERS['loc-105-1-c006'] = {
     "He is a famous flower designer."
    ],
    "a": 3,
-   "exp": "✅ (D) Daniel Ost 為國際知名的花藝設計師，受邀策劃該店的花卉展演。\n❌ (A) 其非泰國時尚界人士。\n❌ (B) 其專長為花藝而非廚藝。\n❌ (C) 其非該百貨公司的所有人。\n📚 出處：閱讀測驗的人物細節。"
+   "exp": "✅ (D) Daniel Ost 為國際知名的花藝設計師，受邀策劃該店的花卉展演。\n❌ (A) 其非泰國時尚界人士。\n❌ (B) 其專長為花藝而非廚藝。\n❌ (C) 其非該百貨公司的所有人。\n📚 出處：閱讀測驗的人物細節。",
+   "psg": "For more than 6 decades, Central has been a trusted name—and the store of choice—for generations of shoppers. To mark its 65th Anniversary, Central will hold its annual Flower Extravaganza Exhibition featuring for the first time ever, world renowned Belgian floral designer Daniel Ost, who along with top Thai designers will create unique, breathtaking storewide flower arrangements, merging art and nature splendor. There will also be a variety of activities along with live concerts featuring Thai and international acts plus anniversary promotion offers. Don’t miss one of Bangkok’s most anticipated social events, from the 24th to the 28th of October at our flagship Central Chidlom store. Located in the heart of Bangkok’s shopping district—Central Chidlom has long been one of the city’s most well-known shopping destinations. Shoppers will love the exciting new Beauty Galerie, along with a huge selection of international luxury-brand items and top-name fashion labels including GUCCI, BOTTEGA VENETA, ALFRED DUNHILL, BALLY, BURBERRY, COACH, and many, many, more. And there’s fine dining on the 7th floor at FoodLoft, with a choice of 8 international cuisines. With our world-class selection and Thai-style hospitality, you’re sure to go home with bags full of happiness…from Central."
   },
   {
    "n": 44,
@@ -646,7 +648,8 @@ window.APP_EXAM_PAPERS['loc-105-1-c006'] = {
     "Extravaganza."
    ],
    "a": 3,
-   "exp": "✅ (D) extravaganza 指盛大而令人印象深刻的活動。\n❌ (A) flagship 指旗艦（店）。\n❌ (B) promotion 指促銷或升遷。\n❌ (C) hospitality 指款待。\n📚 出處：字義推論。"
+   "exp": "✅ (D) extravaganza 指盛大而令人印象深刻的活動。\n❌ (A) flagship 指旗艦（店）。\n❌ (B) promotion 指促銷或升遷。\n❌ (C) hospitality 指款待。\n📚 出處：字義推論。",
+   "psg": "For more than 6 decades, Central has been a trusted name—and the store of choice—for generations of shoppers. To mark its 65th Anniversary, Central will hold its annual Flower Extravaganza Exhibition featuring for the first time ever, world renowned Belgian floral designer Daniel Ost, who along with top Thai designers will create unique, breathtaking storewide flower arrangements, merging art and nature splendor. There will also be a variety of activities along with live concerts featuring Thai and international acts plus anniversary promotion offers. Don’t miss one of Bangkok’s most anticipated social events, from the 24th to the 28th of October at our flagship Central Chidlom store. Located in the heart of Bangkok’s shopping district—Central Chidlom has long been one of the city’s most well-known shopping destinations. Shoppers will love the exciting new Beauty Galerie, along with a huge selection of international luxury-brand items and top-name fashion labels including GUCCI, BOTTEGA VENETA, ALFRED DUNHILL, BALLY, BURBERRY, COACH, and many, many, more. And there’s fine dining on the 7th floor at FoodLoft, with a choice of 8 international cuisines. With our world-class selection and Thai-style hospitality, you’re sure to go home with bags full of happiness…from Central."
   },
   {
    "n": 46,

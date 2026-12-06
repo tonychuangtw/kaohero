@@ -515,7 +515,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raic006'] = {
     "stick to",
     "walk across"
    ],
-   "psg": "names for! For example, what should we call all the coke, popcorn, and candy that 36 the floor after a movie is finished? There is no name for that! Wouldn’t it be useful if there 37 a word we could use to describe it! Well, this site has a word for it: CINEMUCK! But it’s a made-up word because you won’t find 3888 in any dictionary. Actually, lots of real words 39 made-up words. You’ll find a long list of made-up words and their definitions at this funny site. Now, go to the site and see if you can guess why a certain word 4088 to describe something?",
+   "psg": "There are many, many words in the English language. But there are still lots of things that we don’t have names for! For example, what should we call all the coke, popcorn, and candy that 36 the floor after a movie is finished? There is no name for that! Wouldn’t it be useful if there 37 a word we could use to describe it! Well, this site has a word for it: CINEMUCK! But it’s a made-up word because you won’t find 38 in any dictionary. Actually, lots of real words 39 made-up words. You’ll find a long list of made-up words and their definitions at this funny site. Now, go to the site and see if you can guess why a certain word 40 to describe something?",
    "a": 2,
    "exp": "✅ (C) 「stick to」意為「黏在……上」。可樂、爆米花與糖果黏在電影院地板上，正是下文想替它取名的現象。\n❌ (A) 「cover A with B」表示「用B覆蓋A」，此處填入後缺少被覆蓋的受詞，語意也顛倒。\n❌ (B) 「sit down」是「坐下」，無法描述這些食物與地板的關係。\n❌ (D) 「walk across」是「走過」，食物不會自行走過地板。\n📚 出處：英文動詞片語與語境判讀"
   },
@@ -530,7 +530,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raic006'] = {
     "were",
     "will be"
    ],
-   "psg": "names for! For example, what should we call all the coke, popcorn, and candy that 36 the floor after a movie is finished? There is no name for that! Wouldn’t it be useful if there 37 a word we could use to describe it! Well, this site has a word for it: CINEMUCK! But it’s a made-up word because you won’t find 3888 in any dictionary. Actually, lots of real words 39 made-up words. You’ll find a long list of made-up words and their definitions at this funny site. Now, go to the site and see if you can guess why a certain word 4088 to describe something?",
+   "psg": "There are many, many words in the English language. But there are still lots of things that we don’t have names for! For example, what should we call all the coke, popcorn, and candy that 36 the floor after a movie is finished? There is no name for that! Wouldn’t it be useful if there 37 a word we could use to describe it! Well, this site has a word for it: CINEMUCK! But it’s a made-up word because you won’t find 38 in any dictionary. Actually, lots of real words 39 made-up words. You’ll find a long list of made-up words and their definitions at this funny site. Now, go to the site and see if you can guess why a certain word 40 to describe something?",
    "a": 2,
    "exp": "✅ (C) 作者想像「要是有這樣一個字就好了」。「Wouldn’t it be useful if there were…」用「were」表達與當下情況有距離的假設。\n❌ (A) 「be」是原形，此處的條件子句需要有時態的動詞。\n❌ (B) 「is」用於陳述現況，與前句說目前沒有名稱及主句的假設語氣不合。\n❌ (D) 「will be」表示將來會有，無法表達本句對當下情況的想像。\n📚 出處：英文假設語氣與現在非事實條件句"
   },
@@ -545,7 +545,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raic006'] = {
     "some",
     "them"
    ],
-   "psg": "names for! For example, what should we call all the coke, popcorn, and candy that 36 the floor after a movie is finished? There is no name for that! Wouldn’t it be useful if there 37 a word we could use to describe it! Well, this site has a word for it: CINEMUCK! But it’s a made-up word because you won’t find 3888 in any dictionary. Actually, lots of real words 39 made-up words. You’ll find a long list of made-up words and their definitions at this funny site. Now, go to the site and see if you can guess why a certain word 4088 to describe something?",
+   "psg": "There are many, many words in the English language. But there are still lots of things that we don’t have names for! For example, what should we call all the coke, popcorn, and candy that 36 the floor after a movie is finished? There is no name for that! Wouldn’t it be useful if there 37 a word we could use to describe it! Well, this site has a word for it: CINEMUCK! But it’s a made-up word because you won’t find 38 in any dictionary. Actually, lots of real words 39 made-up words. You’ll find a long list of made-up words and their definitions at this funny site. Now, go to the site and see if you can guess why a certain word 40 to describe something?",
    "a": 0,
    "exp": "✅ (A) 「find」的受詞是前句提到的那一個自創詞，應用單數代名詞「it」回指，意思是「你在字典裡找不到這個字」。\n❌ (B) 「those」意為「那些」，指複數事物。\n❌ (C) 「some」表示不確定的數量，無法明確回指剛命名的那個詞。\n❌ (D) 「them」是複數受格，與單數先行詞「a made-up word」不一致。\n📚 出處：英文代名詞的單複數一致與篇章指涉"
   },
@@ -560,7 +560,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raic006'] = {
     "pick up",
     "start as"
    ],
-   "psg": "names for! For example, what should we call all the coke, popcorn, and candy that 36 the floor after a movie is finished? There is no name for that! Wouldn’t it be useful if there 37 a word we could use to describe it! Well, this site has a word for it: CINEMUCK! But it’s a made-up word because you won’t find 3888 in any dictionary. Actually, lots of real words 39 made-up words. You’ll find a long list of made-up words and their definitions at this funny site. Now, go to the site and see if you can guess why a certain word 4088 to describe something?",
+   "psg": "There are many, many words in the English language. But there are still lots of things that we don’t have names for! For example, what should we call all the coke, popcorn, and candy that 36 the floor after a movie is finished? There is no name for that! Wouldn’t it be useful if there 37 a word we could use to describe it! Well, this site has a word for it: CINEMUCK! But it’s a made-up word because you won’t find 38 in any dictionary. Actually, lots of real words 39 made-up words. You’ll find a long list of made-up words and their definitions at this funny site. Now, go to the site and see if you can guess why a certain word 40 to describe something?",
    "a": 3,
    "exp": "✅ (D) 「start as」表示「起初是」。許多如今通行的詞起初也是自創詞，這句承接上文對新造詞的介紹。\n❌ (A) 「compare to」表示比較或比擬，無法說明這些詞最初的身分。\n❌ (B) 「mistake A for B」表示把A誤認為B，此處並未談到誤認。\n❌ (C) 「pick up」可表示撿起或學會，用在這裡會變成詞語本身去學習或撿起別的詞。\n📚 出處：英文動詞片語「start as」與上下文銜接"
   },
@@ -575,7 +575,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raic006'] = {
     "could use",
     "is used"
    ],
-   "psg": "gets married, his friends give a party for him. This party is only for men. When the bride gets dressed for her wedding, she puts on “something old, something new, something borrowed, and something blue.” When she enters the church, everyone stands up. After the groom puts the ring on his bride’s finger, he kisses her. As the newly-wed leave the church, the guests throw rice at them. At the wedding party, the bride dances with her father before she does with her new husband. Finally, friends and family decorate the groom’s car with empty cans and colored paper before he and his bride leave the party to begin their honeymoon.",
+   "psg": "There are many, many words in the English language. But there are still lots of things that we don’t have names for! For example, what should we call all the coke, popcorn, and candy that 36 the floor after a movie is finished? There is no name for that! Wouldn’t it be useful if there 37 a word we could use to describe it! Well, this site has a word for it: CINEMUCK! But it’s a made-up word because you won’t find 38 in any dictionary. Actually, lots of real words 39 made-up words. You’ll find a long list of made-up words and their definitions at this funny site. Now, go to the site and see if you can guess why a certain word 40 to describe something?",
    "a": 3,
    "exp": "✅ (D) 造字短文末句問「為什麼某個字被用來描述某事」。單數主詞「a certain word」承受使用這個動作，現在簡單式的被動語態是「is used」。\n❌ (A) 「be used」缺少有時態的動詞，不能單獨作此子句的謂語。\n❌ (B) 「use」是主動語態原形，也未配合第三人稱單數主詞。\n❌ (C) 「could use」意為「可以使用」，會讓詞語變成執行動作的一方。\n📚 出處：英文間接問句與現在簡單式被動語態"
   },
@@ -591,7 +591,8 @@ window.APP_EXAM_PAPERS['rai-103-1-raic006'] = {
     "similar all over the world."
    ],
    "a": 0,
-   "exp": "✅ (A) 考選部原文首句說婚禮習俗會隨文化而異，之後以美國為例。因此能概括全文的是「不同文化有不同婚俗」。\n❌ (B) 文中列舉美國婚俗，沒有評斷這些習俗對美國人有多重要。\n❌ (C) 作者描述人們會遵循的習俗，沒有說美國人很少遵循。\n❌ (D) 世界各地婚俗相似，與首句指出的文化差異相反。\n📚 出處：英文閱讀的主旨與例證、[考選部原卷第41至45題婚禮短文](https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=904&code=103070&q=1&s=0206&t=Q)"
+   "exp": "✅ (A) 考選部原文首句說婚禮習俗會隨文化而異，之後以美國為例。因此能概括全文的是「不同文化有不同婚俗」。\n❌ (B) 文中列舉美國婚俗，沒有評斷這些習俗對美國人有多重要。\n❌ (C) 作者描述人們會遵循的習俗，沒有說美國人很少遵循。\n❌ (D) 世界各地婚俗相似，與首句指出的文化差異相反。\n📚 出處：英文閱讀的主旨與例證、[考選部原卷第41至45題婚禮短文](https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=904&code=103070&q=1&s=0206&t=Q)",
+   "psg": "Wedding customs vary from culture to culture. In the United States, for example, the night before a man gets married, his friends give a party for him. This party is only for men. When the bride gets dressed for her wedding, she puts on “something old, something new, something borrowed, and something blue.” When she enters the church, everyone stands up. After the groom puts the ring on his bride’s finger, he kisses her. As the newly-wed leave the church, the guests throw rice at them. At the wedding party, the bride dances with her father before she does with her new husband. Finally, friends and family decorate the groom’s car with empty cans and colored paper before he and his bride leave the party to begin their honeymoon."
   },
   {
    "n": 42,
@@ -605,7 +606,8 @@ window.APP_EXAM_PAPERS['rai-103-1-raic006'] = {
     "wave them goodbye."
    ],
    "a": 2,
-   "exp": "✅ (C) 題目問新人「離開教堂」時賓客做什麼。文中把這個時刻與撒米的動作連在一起，因此選向新人撒米。\n❌ (A) 跳舞發生在婚宴，文中提到的舞伴是新娘的父親與丈夫。\n❌ (B) 大家起立是在新娘進入教堂時，與新人離場的時間不同。\n❌ (D) 揮手道別雖是可能的送別動作，文中寫的具體動作是撒米。\n📚 出處：英文閱讀的時間線索與細節定位"
+   "exp": "✅ (C) 題目問新人「離開教堂」時賓客做什麼。文中把這個時刻與撒米的動作連在一起，因此選向新人撒米。\n❌ (A) 跳舞發生在婚宴，文中提到的舞伴是新娘的父親與丈夫。\n❌ (B) 大家起立是在新娘進入教堂時，與新人離場的時間不同。\n❌ (D) 揮手道別雖是可能的送別動作，文中寫的具體動作是撒米。\n📚 出處：英文閱讀的時間線索與細節定位",
+   "psg": "Wedding customs vary from culture to culture. In the United States, for example, the night before a man gets married, his friends give a party for him. This party is only for men. When the bride gets dressed for her wedding, she puts on “something old, something new, something borrowed, and something blue.” When she enters the church, everyone stands up. After the groom puts the ring on his bride’s finger, he kisses her. As the newly-wed leave the church, the guests throw rice at them. At the wedding party, the bride dances with her father before she does with her new husband. Finally, friends and family decorate the groom’s car with empty cans and colored paper before he and his bride leave the party to begin their honeymoon."
   },
   {
    "n": 43,
@@ -619,7 +621,8 @@ window.APP_EXAM_PAPERS['rai-103-1-raic006'] = {
     "when the bride is getting dressed."
    ],
    "a": 2,
-   "exp": "✅ (C) 考選部原文交代，朋友在男子結婚的前一晚為他辦聚會。題中的「the evening before his wedding day」正好改述這個時間。\n❌ (A) 婚禮後一週把聚會排到了婚後。\n❌ (B) 婚禮當晚比文中所說的前一晚晚了一天。\n❌ (D) 新娘穿戴婚服是文中接著介紹的另一項習俗，兩件事沒有同時發生的敘述。\n📚 出處：英文閱讀的時間順序、[考選部原卷第41至45題婚禮短文](https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=904&code=103070&q=1&s=0206&t=Q)"
+   "exp": "✅ (C) 考選部原文交代，朋友在男子結婚的前一晚為他辦聚會。題中的「the evening before his wedding day」正好改述這個時間。\n❌ (A) 婚禮後一週把聚會排到了婚後。\n❌ (B) 婚禮當晚比文中所說的前一晚晚了一天。\n❌ (D) 新娘穿戴婚服是文中接著介紹的另一項習俗，兩件事沒有同時發生的敘述。\n📚 出處：英文閱讀的時間順序、[考選部原卷第41至45題婚禮短文](https://wwwq.moex.gov.tw/exam/wHandExamQandA_File.ashx?c=904&code=103070&q=1&s=0206&t=Q)",
+   "psg": "Wedding customs vary from culture to culture. In the United States, for example, the night before a man gets married, his friends give a party for him. This party is only for men. When the bride gets dressed for her wedding, she puts on “something old, something new, something borrowed, and something blue.” When she enters the church, everyone stands up. After the groom puts the ring on his bride’s finger, he kisses her. As the newly-wed leave the church, the guests throw rice at them. At the wedding party, the bride dances with her father before she does with her new husband. Finally, friends and family decorate the groom’s car with empty cans and colored paper before he and his bride leave the party to begin their honeymoon."
   },
   {
    "n": 44,
@@ -633,7 +636,8 @@ window.APP_EXAM_PAPERS['rai-103-1-raic006'] = {
     "the groom’s friends must dance with the bride one by one."
    ],
    "a": 2,
-   "exp": "✅ (C) 文中說新娘先和父親跳舞，再和丈夫跳。連接詞「before」標明先後，因此須等父女跳過，新郎才與新娘共舞。\n❌ (A) 文中交代兩位舞伴的順序，沒有規定只有親屬可以與新娘跳舞。\n❌ (B) 丈夫是後面才登場的舞伴，這個選項把順序顛倒了。\n❌ (D) 文中沒有說新郎的朋友得逐一與新娘跳舞。\n📚 出處：英文時間連接詞「before」與事件排序"
+   "exp": "✅ (C) 文中說新娘先和父親跳舞，再和丈夫跳。連接詞「before」標明先後，因此須等父女跳過，新郎才與新娘共舞。\n❌ (A) 文中交代兩位舞伴的順序，沒有規定只有親屬可以與新娘跳舞。\n❌ (B) 丈夫是後面才登場的舞伴，這個選項把順序顛倒了。\n❌ (D) 文中沒有說新郎的朋友得逐一與新娘跳舞。\n📚 出處：英文時間連接詞「before」與事件排序",
+   "psg": "Wedding customs vary from culture to culture. In the United States, for example, the night before a man gets married, his friends give a party for him. This party is only for men. When the bride gets dressed for her wedding, she puts on “something old, something new, something borrowed, and something blue.” When she enters the church, everyone stands up. After the groom puts the ring on his bride’s finger, he kisses her. As the newly-wed leave the church, the guests throw rice at them. At the wedding party, the bride dances with her father before she does with her new husband. Finally, friends and family decorate the groom’s car with empty cans and colored paper before he and his bride leave the party to begin their honeymoon."
   },
   {
    "n": 45,
@@ -647,7 +651,8 @@ window.APP_EXAM_PAPERS['rai-103-1-raic006'] = {
     "something blue."
    ],
    "a": 1,
-   "exp": "✅ (B) 親友用空罐和彩紙裝飾新人度蜜月的車，其中「colored paper」就是彩紙。\n❌ (A) 「canned food」是罐頭食品，文中用的是已經空了的罐子。\n❌ (C) 米是在新人離開教堂時撒向兩人的，並非裝飾車輛的用品。\n❌ (D) 藍色物品是新娘結婚時穿戴的物件，文中沒有說用它裝飾車子。\n📚 出處：英文閱讀的細節辨識與物品用途"
+   "exp": "✅ (B) 親友用空罐和彩紙裝飾新人度蜜月的車，其中「colored paper」就是彩紙。\n❌ (A) 「canned food」是罐頭食品，文中用的是已經空了的罐子。\n❌ (C) 米是在新人離開教堂時撒向兩人的，並非裝飾車輛的用品。\n❌ (D) 藍色物品是新娘結婚時穿戴的物件，文中沒有說用它裝飾車子。\n📚 出處：英文閱讀的細節辨識與物品用途",
+   "psg": "Wedding customs vary from culture to culture. In the United States, for example, the night before a man gets married, his friends give a party for him. This party is only for men. When the bride gets dressed for her wedding, she puts on “something old, something new, something borrowed, and something blue.” When she enters the church, everyone stands up. After the groom puts the ring on his bride’s finger, he kisses her. As the newly-wed leave the church, the guests throw rice at them. At the wedding party, the bride dances with her father before she does with her new husband. Finally, friends and family decorate the groom’s car with empty cans and colored paper before he and his bride leave the party to begin their honeymoon."
   },
   {
    "n": 46,
