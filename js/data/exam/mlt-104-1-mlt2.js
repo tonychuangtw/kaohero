@@ -152,8 +152,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "Aue I",
     "brilliant cresyl blue"
    ],
-   "a": 1,
-   "exp": "✅ (B) 鐵染色（Prussian blue reaction）利用 potassium ferrocyanide 與組織中的三價鐵結合，形成藍色 ferric ferrocyanide 沉澱，可顯示骨髓鐵及 sideroblast。\n❌ (A) methylene blue 為鹼性染料，用於 reticulocyte 染色或血球形態，不染鐵。\n❌ (C) Auer I 非鐵染色試劑，選項名稱疑為轉檔錯誤，非正確試劑。\n❌ (D) brilliant cresyl blue 為 supravital stain，染 reticulocyte 之 RNA，非鐵。\n📚 出處：Rodak's Hematology 骨髓鐵染色章節；Prussian blue（potassium ferrocyanide）反應原理。"
+   "a": 1
   },
   {
    "n": 11,

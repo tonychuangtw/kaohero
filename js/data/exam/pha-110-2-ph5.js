@@ -467,15 +467,14 @@ window.APP_EXAM_PAPERS['pha-110-2-ph5'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "林先生，60公斤，動脈血氣體（ABG）分析為pH/PaCO /HCO -＝7.3/35/18，若要將 HCO -增加到24 mEq/L，2 3 3應給與多少mEq之 NaHCO3？",
+   "q": "林先生，60公斤，動脈血氣體（ABG）分析為pH/PaCO₂/HCO₃⁻＝7.3/35/18，若要將 HCO₃⁻增加到24 mEq/L，應給與多少mEq之 NaHCO₃？",
    "o": [
     "60",
     "120",
     "180",
     "240"
    ],
-   "a": 2,
-   "exp": "✅ (C) 重碳酸鹽缺口＝(目標 24 − 目前 18)＝6 mEq/L；HCO₃⁻ 的分布體積約為體重的 0.5 L/kg，故所需量＝6 × 0.5 × 60＝180 mEq。（本題題幹於轉檔時數字排列稍亂，原始 ABG 為 pH 7.3／PaCO₂ 35／HCO₃⁻ 18）\n❌ (A) 60 mEq 是誤用 1 mEq/L 缺口或漏乘分布體積係數。\n❌ (B) 120 mEq 是把缺口誤算為 4 mEq/L。\n❌ (D) 240 mEq 是把分布體積誤用為 0.67 L/kg 或缺口算成 8 mEq/L。\n📚 出處：Applied Therapeutics，Acid-Base Disorders 章"
+   "a": 2
   },
   {
    "n": 34,

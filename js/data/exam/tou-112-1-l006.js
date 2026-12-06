@@ -998,15 +998,14 @@ window.APP_EXAM_PAPERS['tou-112-1-l006'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "Pendant son séjour à Paris, Lisa a passé des nuits blanches. Que veut dire “passer lesnuits blanches”?",
+   "q": "Pendant son séjour à Paris, Lisa a passé des nuits blanches. Que veut dire “passer les nuits blanches”?",
    "o": [
     "Lisa fait son travail nocturne.",
     "Lisa participe aux activités toute la journée.",
     "Lisa a bien dormi.",
     "Lisa a mal dormi."
    ],
-   "a": 3,
-   "exp": "✅ (D) 成語「passer une nuit blanche」意為「徹夜未眠／整夜失眠」，選項 (D)「Lisa a mal dormi（Lisa 沒睡好）」符合題意（選項後方文字為轉檔時誤黏之閱讀測驗開頭）。\n❌ (A) Lisa fait son travail nocturne 意為「Lisa 從事夜間工作」，度過不眠之夜不等於夜班工作。\n❌ (B) Lisa participe aux activités toute la journée 意為「Lisa 一整天參加活動」，無法解釋夜晚未眠。\n❌ (C) Lisa a bien dormi 意為「Lisa 睡得很好」，意思恰與 nuit blanche 相反。\n📚 出處：法語慣用語（Expressions idiomatiques: passer une nuit blanche）"
+   "a": 3
   },
   {
    "n": 72,

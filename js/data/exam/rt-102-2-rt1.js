@@ -781,10 +781,10 @@ window.APP_EXAM_PAPERS['rt-102-2-rt1'] = {
    "type": "single",
    "q": "碳酸酐酶（carbonic anhydrase）會催化下列何種反應？",
    "o": [
-    "CO ＋H O H2CO32 2",
-    "H CO2 3 H HCO3-+ ＋",
-    "H CO2 3 2H+＋CO32-",
-    "CO ＋H O2 2 H+＋HCO3-"
+    "CO₂＋H₂O ⇌ H₂CO₃",
+    "H₂CO₃ ⇌ H⁺＋HCO₃⁻",
+    "H₂CO₃ ⇌ 2H⁺＋CO₃²⁻",
+    "CO₂＋H₂O ⇌ H⁺＋HCO₃⁻"
    ],
    "a": 0
   },
@@ -808,12 +808,14 @@ window.APP_EXAM_PAPERS['rt-102-2-rt1'] = {
    "type": "single",
    "q": "pH 7.0與pH7.4之間氫離子濃度約相差多少（mEq）？",
    "o": [
-    "A.",
-    "B.",
-    "C.",
-    "D."
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 0
+   "a": 0,
+   "needfig": true,
+   "fig": "img/q/102100_306_11_58.webp"
   },
   {
    "n": 59,

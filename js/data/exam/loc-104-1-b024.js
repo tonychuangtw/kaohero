@@ -286,15 +286,15 @@ window.APP_EXAM_PAPERS['loc-104-1-b024'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列程式執行後，執行結果為何？#include \"stdafx.h\"#include <iostream>#include <string>using namespace std;class SayHi{public:SayHi(string name){setHiName(name);}void setHiName(string name){hiName=name;}string getHiName(){return hiName;}void displayHiName(){cout << getHiName() << \"!\" << endl;}private:string hiName;};int _tmain(int argc , _TCHAR* argv[]){SayHi hello1(\"Lunar\");SayHi hello2(\"Iris\");cout << \"Say1: \" << hello1.getHiName()<< \"\\nSay2: \"<< hello2.getHiName()<< endl;return 0;}",
+   "q": "下列程式執行後，執行結果為何？\n#include \"stdafx.h\"\n#include <iostream>\n#include <string>\nusing namespace std;\nclass SayHi\n{\npublic:\n  SayHi(string name)\n  {setHiName(name);}\n  void setHiName(string name)\n  {hiName=name;}\n  string getHiName()\n  {return hiName;}\n  void displayHiName()\n  {cout << getHiName() << \"!\" << endl;}\nprivate:\n  string hiName;\n};\nint _tmain(int argc , _TCHAR* argv[])\n{\n  SayHi hello1(\"Lunar\");\n  SayHi hello2(\"Iris\");\n  cout << \"Say1: \" << hello1.getHiName()\n    << \"\\nSay2: \"<< hello2.getHiName()\n    << endl;\n  return 0;\n}",
    "o": [
     "Say1: Lunar Say2:Iris",
     "Lunar Iris",
-    "Say1: Lunar",
-    "LunarSay2: Iris ＿＿＿ Iris"
+    "Say1: Lunar\nSay2: Iris",
+    "Lunar\nIris"
    ],
    "a": 2,
-   "exp": "✅ (C) 兩個物件分別以 \"Lunar\"、\"Iris\" 建構，輸出為「Say1: Lunar」換行後接「Say2: Iris」；選項 C 即此兩行輸出的組合。（本題選項的兩行文字在轉檔時被拆散黏至其他選項。）\n❌ (A) 兩段輸出之間有換行，並非同一行。\n❌ (B) 漏掉 \"Say1: \"、\"Say2: \" 等字串常數。\n❌ (D) 字串的排列順序與程式輸出不符。\n📚 出處：C++ 類別、建構子與標準輸出"
+   "fig": "img/q/104180_438_2215_20.webp"
   },
   {
    "n": 21,

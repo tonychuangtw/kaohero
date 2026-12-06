@@ -992,8 +992,7 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
     "danach",
     "nächster"
    ],
-   "a": 1,
-   "exp": "✅ (B) folgend（接下來的、次日的）修飾陽性單數名詞 Tag（der Tag）；在介系詞縮寫 am（an dem，第三格）之後，依形容詞弱變化規則字尾加 -en，為「am folgenden Tag」（在隔天）。\n❌ (A) nächste 字尾為 -e，定冠詞第三格後之形容詞弱變化字尾必須加 -en（應為 am nächsten Tag），詞尾錯誤。\n❌ (C) danach 為副詞（在那之後），不能作為定語形容詞直接修飾名詞 Tag。\n❌ (D) nächster 字尾 -er 為強變化詞尾，定冠詞第三格後不可用強變化詞尾，且選項夾帶轉檔雜訊。\n📚 出處：德語語法：形容詞弱變化（Schwache Deklination）第三格陽性詞尾"
+   "a": 1
   },
   {
    "n": 71,

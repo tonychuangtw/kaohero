@@ -37,10 +37,10 @@ window.APP_EXAM_PAPERS['rai-103-1-raia009'] = {
    "type": "single",
    "q": "若 f ( x, y) = 1 為定義於下圖所示區域之質量密度，下列有關其質量 M、重心（center of gravity， x , y ）、及慣性矩 （moment of inertia，Ix, Iy）何者錯誤？",
    "o": [
-    "π",
-    "yππ",
-    "16",
-    "0"
+    "M = π/4",
+    "x̄ = 4/(3π)",
+    "Ix = π/8",
+    "Iy = π/16"
    ],
    "a": 2,
    "fig": "img/q/103070_709_2404_2.webp"

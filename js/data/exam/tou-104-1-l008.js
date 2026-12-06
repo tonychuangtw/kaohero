@@ -985,15 +985,14 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "– Lo que pasa es que en este problema concurren varias causas.",
+   "q": "– Lo que pasa es que en este problema “concurren” varias causas.\n– ¿Y cuáles son?\nEl fragmento marcado puede ser sustituido por:",
    "o": [
-    "– ¿Y cuáles son?El fragmento marcado puede ser sustituido por :se unen",
+    "se unen",
     "se repiten",
     "se meten",
     "se delinean"
    ],
-   "a": 0,
-   "exp": "✅ (A) 正確。此題問「concurren」（同時匯集、並存）可被哪個詞替換。concurrir 在此意為「（多種原因）同時出現、匯集」，與 se unen（結合、會合）語意相近。\n❌ (B) 錯誤。「se repiten」意為「重複」，與多因並存不同。\n❌ (C) 錯誤。「se meten」意為「介入、插入」，語意不合。\n❌ (D) 錯誤。「se delinean」意為「勾勒、描繪輪廓」，與匯集無關。\n📚 出處：西班牙語動詞同義詞辨識 concurrir/unirse（匯集）"
+   "a": 0
   },
   {
    "n": 71,

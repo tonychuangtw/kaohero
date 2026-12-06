@@ -1133,7 +1133,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
     "Di Indonesia.",
     "Di kabupaten Yilan.",
     "Di Taichung.",
-    "Di Kabupaten Miaoli.Berwisata ke Kebun Binatang Taipei"
+    "Di Kabupaten Miaoli."
    ],
    "a": 1,
    "exp": "✅ (B) 題目問「我所喜愛的那座像雲之國度的山在哪裡？」，答案為「Di kabupaten Yilan.」，即宜蘭縣，指太平山一帶雲霧繚繞的景致，故選 B。\n❌ (A) 「Di Indonesia.」指印尼，非台灣境內。\n❌ (C) 「Di Taichung.」指台中，與「雲之國度」所指的宜蘭山區不符。\n❌ (D) 「Di Kabupaten Miaoli.」指苗栗縣，亦非正確地點。\n📚 出處：台灣觀光地理（宜蘭太平山國家森林遊樂區）",

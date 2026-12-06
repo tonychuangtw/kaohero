@@ -985,15 +985,14 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Sejumlah daerah memutuskan ＿＿＿ menunda pelaksanaan sekolah tatap muka karena keadaanpandemi yang bertambah serius.",
+   "q": "Sejumlah daerah memutuskan ＿＿＿ menunda pelaksanaan sekolah tatap muka karena keadaan pandemi yang bertambah serius.",
    "o": [
     "sebab",
     "dan",
     "yang",
     "untuk"
    ],
-   "a": 3,
-   "exp": "✅ (D) 「memutuskan untuk...」為印尼語固定動詞搭配，意為「決定去做……」，後接動詞原形「menunda」（延後），句意最通順完整（選項 D 後方文字係排版轉檔時黏入之閱讀題標題）。\n❌ (A) 「sebab」為表原因之連接詞，意為「因為」，放於決定動詞之後不符語法結構。\n❌ (B) 「dan」為對等連接詞，意為「和、與」，無法連接決定與其後續動作。\n❌ (C) 「yang」為關係代名詞，意為「……的」，放於此處文法錯誤。\n📚 出處：印尼語動詞搭配（memutuskan untuk）與介系詞用法"
+   "a": 3
   },
   {
    "n": 71,

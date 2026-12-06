@@ -1139,7 +1139,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
     "Yangmingshan National Park harus menjadi destinasi pertama yang patut dilewatkan.",
     "Waktu terbaik untuk mengunjungi Yangmingshan adalah sekitar bulan Februari dan Maret.",
     "Yangmingshan dirancang dengan design budaya China yang sangat kental.",
-    "Karena bunga sakura sedang bermekaran, sehingga bulan Februari dan Maret adalah waktu yang terbaik"
+    "Karena bunga sakura sedang bermekaran, sehingga bulan Februari dan Maret adalah waktu yang terbaik untuk mengunjungi Yangmingshan."
    ],
    "a": 0,
    "exp": "✅ (A) 題問「何者與文章不符」，文中陽明山被列為不可錯過的景點，選項 A「harus menjadi destinasi pertama yang patut dilewatkan」（應成為第一個可略過的景點）與文意相反，故為答案。\n❌ (B) 文中稱二、三月為最佳造訪時機，與文章相符。\n❌ (C) 文中提及中國文化風格設計，與文章相符。\n❌ (D) 文中因櫻花盛開而推薦二、三月，與文章相符。\n📚 出處：陽明山國家公園介紹（閱讀理解，判斷與文意不符者）",

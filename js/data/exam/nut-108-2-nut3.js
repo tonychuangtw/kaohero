@@ -79,7 +79,7 @@ window.APP_EXAM_PAPERS['nut-108-2-nut3'] = {
    "o": [
     "含有較高麩醯胺酸（glutamine）商業灌食配方適用於肝硬化病人改善肝腦病變",
     "適用於洗腎患者的商業灌食液體配方特性一般為低滲透壓、低鉀、高磷",
-    "天 然 食 物 混 和 攪 拌 的 灌 食 飲 食 （ blenderized tube feedings ） 不 適 用 於 限 水 ， 空 腸 造 口（jejunostomy）灌食者",
+    "天然食物混和攪拌的灌食飲食（blenderized tube feedings）不適用於限水，空腸造口（jejunostomy）灌食者",
     "元素配方（monomeric formula）的成分容易消化吸收，適合慢性胰臟炎病患長期使用"
    ],
    "a": 2,

@@ -992,8 +992,7 @@ window.APP_EXAM_PAPERS['tou-110-1-d019'] = {
     "-yerek / -mayı",
     "-yip / -mak"
    ],
-   "a": 1,
-   "exp": "✅ (B) 後綴「-(y)ecekken」表示「正打算／正要進行某動作時卻被中斷」；片語「zorunda kalmak」（被迫／不得不）前接動詞原型不定詞「-mak」，「söyleyecekken / susmak zorunda kaldım」（正要告訴他祕密時媽媽來了，因此我不得不保持沉默），語法完全正確。\n❌ (A) 「-mişken」表示「趁著…的時候」，與後續動作中斷的因果語境不合；且「zorunda kalmak」不能接方向格「-maya」。\n❌ (C) 「-yerek」表示動作方式，無法體現正要開口卻被打斷的轉折；且「-mayı」為受格形式，與 zorunda kalmak 搭配錯誤。\n❌ (D) 「-yip」表示連續進行之副詞分詞，無法表達「正要說祕密時」的特定時間點；且選項文字於轉檔時混入了後續文章之題幹殘存字句。\n📚 出處：土耳其語副詞從屬子句（-(y)ecekken）與義務情態短語（zorunda kalmak）"
+   "a": 1
   },
   {
    "n": 71,

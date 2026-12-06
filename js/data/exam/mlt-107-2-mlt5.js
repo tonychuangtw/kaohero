@@ -696,12 +696,11 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt5'] = {
    "q": "有關β-lactamase在國際上的分類，下列敘述何者錯誤？",
    "o": [
     "Class A酵素活性位置為serine",
-    "Class",
-    "D酵素活性位置為serineC.Class B是一種metalloenzyme",
+    "Class C、D酵素活性位置為serine",
+    "Class B是一種metalloenzyme",
     "Class A、B、C、D酵素無法用等電點（pI）分析來區別"
    ],
-   "a": 3,
-   "exp": "✅ (D) 此敘述錯誤。Class A、C、D 的活性位為 serine，Class B 為 metalloenzyme（鋅離子），各類 pI 範圍不同，可用等電點分析協助區別。\n❌ (A) Class A 為 serine β-lactamase，此敘述正確。\n❌ (B) 選項文字轉檔毀損，依原意應指 Class C 活性位為 serine，敘述正確。\n❌ (C) Class B 為 metallo-β-lactamase（鋅依賴），敘述正確。\n📚 出處：β-lactamase Ambler 分類（Class A/B/C/D，serine 與 metalloenzyme）"
+   "a": 3
   },
   {
    "n": 50,

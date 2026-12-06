@@ -992,8 +992,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d014'] = {
     "Tân Trúc là thành phố lâu đời nhất ở vùng Tây Bắc Đài Loan.",
     "Tân Trúc là Đài Loan vùng Tây Bắc thành phố lâu đời nhất."
    ],
-   "a": 2,
-   "exp": "✅ (C) 「thành phố lâu đời nhất ở vùng Tây Bắc Đài Loan」意為「臺灣西北部最古老的城市」，形容詞最高級「lâu đời nhất」與修飾語後置皆正確。\n❌ (A) 「lâu đời là thành phố nhất」語序混亂，nhất位置錯誤。\n❌ (B) 「thành phố nhất lâu đời」語序錯誤，nhất應緊接形容詞之後。\n❌ (D) 選項文字轉檔毀損，且「Đài Loan vùng Tây Bắc thành phố」語序錯亂。\n📚 出處：越南語語法：名詞短語與最高級形容詞「lâu đời nhất」之語序"
+   "a": 2
   },
   {
    "n": 71,

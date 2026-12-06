@@ -318,12 +318,12 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "The carrot-and-stick strategy alone might not have resulted in serious negotiations had it not been for the ＿＿＿ tireless efforts of the chief UN envoy.",
+   "q": "The carrot-and-stick strategy alone might not have resulted in serious negotiations had it not been for the tireless efforts of the chief UN envoy.",
    "o": [
-    "The chief UN envoy worked very hard to pursue serious negotiations using the carrot-and-stick strategy",
-    "The chief UN envoy initiated and completed serious negotiations effortlessly without using the carrot-and-stick",
-    "Without the chief UN envoy's hard work, the carrot-and-stick strategy itself might not have brought about",
-    "With the carrot-and-stick strategy alone, serious negotiations did not result from the tireless efforts of the"
+    "The chief UN envoy worked very hard to pursue serious negotiations using the carrot-and-stick strategy alone.",
+    "The chief UN envoy initiated and completed serious negotiations effortlessly without using the carrot-and-stick strategy.",
+    "Without the chief UN envoy's hard work, the carrot-and-stick strategy itself might not have brought about serious negotiations.",
+    "With the carrot-and-stick strategy alone, serious negotiations did not result from the tireless efforts of the chief UN envoy."
    ],
    "a": 2
   },
@@ -359,12 +359,12 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Since road traffic is a significant contributing factor to greenhouse gas emissions, major cities in the world ＿＿＿ are starting to reduce their traffic volume by implementing a congestion charge.",
+   "q": "Since road traffic is a significant contributing factor to greenhouse gas emissions, major cities in the world are starting to reduce their traffic volume by implementing a congestion charge.",
    "o": [
     "Major cities in the world charge drivers for causing traffic jams and emitting harmful gas into the air.",
     "Major cities in the world will be charged because they are major contributors to the greenhouse effect.",
-    "Major cities in the world will be charged for causing heavy traffic on their streets and for contributing tothe greenhouse effect.Major cities in the world begin to charge drivers for speed driving that contributes to greenhouse gas",
-    "emissions."
+    "Major cities in the world will be charged for causing heavy traffic on their streets and for contributing to the greenhouse effect.",
+    "Major cities in the world begin to charge drivers for speed driving that contributes to greenhouse gas emissions."
    ],
    "a": 0
   },

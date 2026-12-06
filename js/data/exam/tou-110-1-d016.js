@@ -985,15 +985,14 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Hasan membeli sekotak kuih nanas yang berharga dua ratus lima puluh NTD, dia membayar denganlima ratus NTD, berapakah penjual akan kembalikan?",
+   "q": "Hasan membeli sekotak kuih nanas yang berharga dua ratus lima puluh NTD, dia membayar dengan lima ratus NTD, berapakah penjual akan kembalikan?",
    "o": [
     "Tiga puluh NTD",
     "Dua ratus lima puluh NTD",
     "Lima ratus NTD",
     "Dua ratus NTD"
    ],
-   "a": 1,
-   "exp": "✅ (B) 購買 250 元台幣（dua ratus lima puluh NTD）的鳳梨酥，支付 500 元台幣（lima ratus NTD），賣家應找回 500 - 250 = 250 元台幣（Dua ratus lima puluh NTD）。\n❌ (A) Tiga puluh NTD 為 30 元台幣，找零計算錯誤。\n❌ (C) Lima ratus NTD 為 500 元台幣，此為買家支付之全額，並非找零金額。\n❌ (D) Dua ratus NTD 為 200 元台幣，找零計算錯誤（後方附帶字樣為試卷轉檔殘留之篇章碎屑）。\n📚 出處：馬來語基礎數學運算與購物找零：wang baki（找零計算）"
+   "a": 1
   },
   {
    "n": 71,

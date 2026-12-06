@@ -992,8 +992,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d004'] = {
     "at",
     "in"
    ],
-   "a": 0,
-   "exp": "✅ (A) be famous for 為固定片語，意為「以……聞名」，符合句意「台灣以其豐富的水果供應聞名」。\n❌ (B) on 不能與 famous 搭配表示以某特質聞名。\n❌ (C) at 不能與 famous 搭配，通常 at 用於 be good at（擅長於）。\n❌ (D) in（選項末端附隨轉檔混入之文字）不能與 famous 搭配表示「以……聞名」。\n📚 出處：實用英文法：形容詞搭配介系詞（be famous for）"
+   "a": 0
   },
   {
    "n": 71,

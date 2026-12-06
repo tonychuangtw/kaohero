@@ -985,15 +985,14 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "unserer Öffnungszeiten können Sie uns in Notfällen unter der Nummer +886-(0)-933154031erreichen.",
+   "q": "＿＿＿ unserer Öffnungszeiten können Sie uns in Notfällen unter der Nummer +886-(0)-933154031 erreichen.",
    "o": [
     "Außerhalb",
     "Bei",
     "Nach",
     "In"
    ],
-   "a": 0,
-   "exp": "✅ (A) außerhalb 是支配第二格的介詞，「außerhalb unserer Öffnungszeiten」＝在營業時間之外，正好說明緊急時可打這支電話。\n❌ (B) bei 支配第三格，且「bei unseren Öffnungszeiten」語意是在營業時間內，與提供緊急電話的用意相反。\n❌ (C) nach 支配第三格，需說 nach unseren Öffnungszeiten，此處為第二格 unserer，格位不合。\n❌ (D) in 同樣支配第三格，且語意是營業時間內，與緊急聯絡的情境矛盾（該選項尾端黏到下一篇文章標題，屬轉檔瑕疵）。\n📚 出處：德語第二格介詞：außerhalb／innerhalb + Genitiv"
+   "a": 0
   },
   {
    "n": 71,

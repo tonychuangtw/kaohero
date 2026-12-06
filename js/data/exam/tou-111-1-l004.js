@@ -992,8 +992,7 @@ window.APP_EXAM_PAPERS['tou-111-1-l004'] = {
     "upgrade",
     "coverage"
    ],
-   "a": 2,
-   "exp": "✅ (C) upgrade 意為「升等、升級」，an upgrade to the business class 指「升等至商務艙」，地勤隨後查詢商務艙是否有空位，完全符合機位升等情境。\n❌ (A) dismay 意為「沮喪、驚慌」，無法搭配升等商務艙。\n❌ (B) installment 意為「分期付款」，與航空座艙升等無關。\n❌ (D) coverage 意為「涵蓋範圍、保險額度」，不能用於表示機位艙等升級（選項後混入之文字為題目轉檔殘存文字）。\n📚 出處：航空搭機票務英語、機位升等（upgrade）"
+   "a": 2
   },
   {
    "n": 71,

@@ -165,10 +165,10 @@ window.APP_EXAM_PAPERS['pha-109-2-ph2'] = {
     "9-13",
     "3-5",
     "1-2",
-    "5-81 1"
+    "5-8"
    ],
    "a": 0,
-   "exp": "✅ (A) tranexamic acid 為反式取代的環己烷，H2a 與 H3a 皆位於直立鍵（axial），兩個 axial 氫之間的二面角接近 180°，依 Karplus 關係其偶合常數最大，約 9～13 Hz。\n❌ (B) 3～5 Hz 對應 axial-equatorial 或 equatorial-equatorial 的偶合。\n❌ (C) 1～2 Hz 屬遠距（W 型）耦合的範圍。\n❌ (D) 該選項數值於轉檔時毀損，且範圍與 axial-axial 偶合不符。\n📚 出處：儀器分析，核磁共振 Karplus 方程式"
+   "fig": "img/q/109100_305_22_11.webp"
   },
   {
    "n": 12,

@@ -1067,8 +1067,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l008'] = {
     "vuestro",
     "vosotros"
    ],
-   "a": 2,
-   "exp": "✅ (C) 正確。此題語意為「我認識你們的那位朋友」，「vuestro」為「你們的」，符合所有格形容詞用法。原文括號處應補入所有格。\n❌ (A) 錯誤。「de vuestro」語法不完整，不成詞組。\n❌ (B) 錯誤。「de vos」為「你們的」但屬 vosotros 的特殊用法，語法搭配不順。\n❌ (D) 錯誤。此選項因轉檔與後方文章標題「La Tomatina」黏連而毀損，無法作為有效選項。\n📚 出處：西班牙語所有格形容詞（vuestro / vuestra）。"
+   "a": 2
   },
   {
    "n": 76,

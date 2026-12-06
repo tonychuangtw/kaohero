@@ -985,15 +985,14 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "A: Quiero ver las películas sin que las corten con anuncios. B:",
+   "q": "A: Quiero ver las películas sin que las corten con anuncios. B: ＿＿＿",
    "o": [
     "Pero la tele es grande.",
     "Entonces tendrás que abonarte a un canal de pago.",
     "No pagas por ver la tele.",
     "¿Por qué no apagas el televisor?"
    ],
-   "a": 1,
-   "exp": "✅ (B) A 表示希望看電影時不要被廣告打斷（sin que las corten con anuncios），B 提供了解決方案：「Entonces tendrás que abonarte a un canal de pago.」（那你得訂閱付費頻道）。\n❌ (A) 提到電視很大，與廣告打斷電影的問題無關。\n❌ (C) 說看電視不用付費，無法解決去廣告的需求。\n❌ (D) 關掉電視無法看電影，無法達成 A 想看電影的訴求，且選項後段為轉檔混入的文章殘句。\n📚 出處：西班牙語生活會話（休閒生活與建議方案）"
+   "a": 1
   },
   {
    "n": 71,

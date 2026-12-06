@@ -722,7 +722,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
    "q": "下列何種造血幹細胞移植（hematopoietic stem cell transplantation）的移植後 100 天內死亡併發率 （100-day mortality rate）最低？",
    "o": [
     "自體造血幹細胞移植（autologous hematopoietic stem cell transplantation）",
-    "人 類 白 血 球 抗 原 吻 合 之 手 足 造 血 幹 細 胞 移 植 （ HLA-matched sibling hematopoietic stem cell transplantation）",
+    "人類白血球抗原吻合之手足造血幹細胞移植（HLA-matched sibling hematopoietic stem cell transplantation）",
     "人類白血球抗原吻合之非血親造血幹細胞移植（HLA-matched unrelated hematopoietic stem cell transplantation）",
     "人類白血球抗原吻合之臍帶血移植（HLA-matched cord blood transplantation）"
    ],

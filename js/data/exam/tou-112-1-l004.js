@@ -985,15 +985,14 @@ window.APP_EXAM_PAPERS['tou-112-1-l004'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "A: What can I do if I lose my passport during the trip? B: You have to go to the embassy to have anew one ＿＿＿ .",
+   "q": "A: What can I do if I lose my passport during the trip? B: You have to go to the embassy to have a new one ＿＿＿ .",
    "o": [
     "reassured",
     "resigned",
     "received",
     "reissued"
    ],
-   "a": 3,
-   "exp": "✅ (D) reissue 意為「重新核發、補發」，片語 have a new one reissued 表示「讓新護照被補發」，完全符合旅途中遺失護照時之處理情境（選項後方文字為轉檔時排版黏合）。\n❌ (A) reassured 意為「感到安心的、再次保證的」，不合補發證照之語境。\n❌ (B) resigned 意為「辭職的、順從聽命的」，不合句意。\n❌ (C) received 意為「接收的、被領取的」，此處使役動詞用法需表達「申請重新核發」，reissued 更加精確切題。\n📚 出處：護照遺失補發處置與使役動詞過去分詞受詞補語用法"
+   "a": 3
   },
   {
    "n": 71,

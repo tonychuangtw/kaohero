@@ -992,8 +992,7 @@ window.APP_EXAM_PAPERS['tou-103-1-d007'] = {
     "an",
     "zu"
    ],
-   "a": 0,
-   "exp": "✅ (A) 「von jemandem Geld leihen」表示「向某人借錢」，Mediator 為「von seinem Freund」，語意為 Tony 向朋友借錢。\n❌ (B) 「für seinen Freund」意為「為朋友借錢」，與「他自己沒錢了」的語境不合。\n❌ (C) 「an seinen Freund」意為「借給朋友」，與「borgen/ausleihen」的方向相反，且與原動詞 geliehen 搭配不合。\n❌ (D) 「zu seinem Freund」不符 leihen 的介系詞搭配，且選項文字有轉檔毀損。\n📚 出處：德語文法：leihen 的介系詞搭配（von + Dat. 向某人借）"
+   "a": 0
   },
   {
    "n": 71,

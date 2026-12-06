@@ -134,28 +134,29 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "布林函數 Y = A + AB + ABC + ABCD 可化簡為下列何者？",
+   "q": "布林函數 Y = A + A′B + ABC + ABCD 可化簡為下列何者？（A′ 表示 A 的反相，即原卷 A 上方的橫線）",
    "o": [
     "Y=A+C",
     "Y=A+B",
     "Y=A+D",
     "Y=A"
    ],
-   "a": 1,
-   "exp": "✅ (B) 原題的補數符號（上橫線）在轉檔時遺失，式子應為 Y＝A＋Ā B＋Ā B C＋Ā B C D；由 A＋Ā B＝A＋B，其餘各項均被 B 所涵蓋，故化簡為 Y＝A＋B。\n❌ (A) 化簡結果不含 C。\n❌ (C) 化簡結果不含 D。\n❌ (D) 僅得 A 是把 Ā B 項一併吸收的誤判。\n📚 出處：布林代數的化簡（A＋Ā B＝A＋B）"
+   "a": 1
   },
   {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列電路中，何者為循序電路（sequential circuit）？ ＿＿＿ A ＿＿＿ A",
+   "q": "下列電路中，何者為循序電路（sequential circuit）？",
    "o": [
-    "SSBCAS11",
-    "DX",
-    "BSS0D",
-    "Cclock"
+    "",
+    "",
+    "",
+    ""
    ],
-   "a": 3
+   "a": 3,
+   "needfig": true,
+   "fig": "img/q/103180_436_2213_10.webp"
   },
   {
    "n": 11,
@@ -347,15 +348,14 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列的 C++語言程式執行後輸出為何？ ＿＿＿ #include <iostream> ＿＿＿ using namespace std; ＿＿＿ int x=0; ＿＿＿ class A ＿＿＿ { ＿＿＿ public: ＿＿＿ void fun(){x++;}; ＿＿＿ }; ＿＿＿ class B：public A ＿＿＿ { ＿＿＿ public: ＿＿＿ void fun(){x=0;}; ＿＿＿ }; ＿＿＿ class C：public A ＿＿＿ { ＿＿＿ public: ＿＿＿ void fun(){x--;}; ＿＿＿ }; ＿＿＿ int main() ＿＿＿ { ＿＿＿ A a; ＿＿＿ B b; ＿＿＿ C c; ＿＿＿ A * d[3]; ＿＿＿ d[0]=&a; ＿＿＿ d[1]=&b; ＿＿＿ d[2]=&c; ＿＿＿ for(int i=0;i<3;i++) d[i]->fun(); ＿＿＿ cout<<x; ＿＿＿ }",
+   "q": "下列的 C++語言程式執行後輸出為何？\n#include <iostream>\nusing namespace std;\nint x=0;\nclass A\n{\npublic:\nvoid fun(){x++;};\n};\nclass B：public A\n{\npublic:\nvoid fun(){x=0;};\n};\nclass C：public A\n{\npublic:\nvoid fun(){x--;};\n};\nint main()\n{\nA a;\nB b;\nC c;\nA * d[3];\nd[0]=&a;\nd[1]=&b;\nd[2]=&c;\nfor(int i=0;i<3;i++) d[i]->fun();\ncout<<x;\n}",
    "o": [
     "3",
     "-1",
     "1",
     "0"
    ],
-   "a": 0,
-   "exp": "✅ (A) fun() 未宣告為 virtual，透過 A* 指標呼叫時採靜態繫結，三次呼叫的都是 A::fun()，x 被累加三次，輸出 3。\n❌ (B) −1 是誤以為執行了 C::fun()。\n❌ (C) 1 是誤以為 B::fun() 將 x 歸零後再累加。\n❌ (D) 0 是誤以為最後執行 B::fun()。\n📚 出處：C++ 的虛擬函式與靜態繫結"
+   "a": 0
   },
   {
    "n": 25,
@@ -374,12 +374,12 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "執行以下 C 語言撰寫之程式，下列敘述何者正確？ #include <stdio.h> #include <iostream> main() {",
+   "q": "執行以下 C 語言撰寫之程式，下列敘述何者正確？\n#include <stdio.h>\n#include <iostream>\nmain()\n{\nint i=18, s=0;\ndo{s=s+i;}while(i<18);\nprintf(\"%d\",s);\nsystem(\"PAUSE\");\n}",
    "o": [
-    "int i=18, s=0;do",
-    "{s=s+i;",
-    "}while(i<18);",
-    "printf(\"%d\",s);system(\"PAUSE\");"
+    "輸出 0",
+    "輸出 18",
+    "輸出 35",
+    "無窮循環"
    ],
    "a": 1
   },
@@ -401,12 +401,12 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式後，產生的輸出為何？ #include <stdio.h> void foo(){ static int a = 0;",
+   "q": "執行下列 C 程式後，產生的輸出為何？\n#include <stdio.h>\nvoid foo(){\nstatic int a = 0;\nint b = 0;\na = a+1;\nb = b+1;\nprintf(\"%d-%d;\", a, b);\n}\nvoid main () {\nfoo();\nfoo();\n}",
    "o": [
-    "int b = 0;",
-    "a = a+1;",
-    "b = b+1;",
-    "printf(\"%d-%d;\", a, b);"
+    "0-0;1-1;",
+    "1-1;2-2;",
+    "1-1;2-1;",
+    "1-1;1-1;"
    ],
    "a": 2
   },
@@ -486,12 +486,11 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
    "q": "下列有關 Mobile IP 的敘述何者錯誤？",
    "o": [
     "Mobile node 擁有一個 permanent address，該 address 稱為 home address",
-    "若採用 agent advertisement 方式取得目前網路的 foreign agent 的資訊時，mobile node 會等待該 foreign agent發送 router advertisement 封包若採用 agent solicitation 方式取得目前網路的 foreign agent 的資訊時，mobile node 會發送 router discovery",
-    "封包去尋找 foreign agent",
+    "若採用 agent advertisement 方式取得目前網路的 foreign agent 的資訊時，mobile node 會等待該 foreign agent 發送 router advertisement 封包",
+    "若採用 agent solicitation 方式取得目前網路的 foreign agent 的資訊時，mobile node 會發送 router discovery 封包去尋找 foreign agent",
     "Mobile node 在 foreign network 取得的 address 稱做 foreign address"
    ],
-   "a": 3,
-   "exp": "✅ (D) 行動節點在外地網路取得的位址稱為「轉交位址（care-of address）」，並非 foreign address，故本項敘述錯誤。\n❌ (A) 行動節點的永久位址即 home address。\n❌ (B) 採 agent advertisement 時，行動節點等待代理者發送通告封包。\n❌ (C) 採 agent solicitation 時，行動節點主動發送請求封包尋找外地代理者。\n📚 出處：Mobile IP 的運作機制"
+   "a": 3
   },
   {
    "n": 35,

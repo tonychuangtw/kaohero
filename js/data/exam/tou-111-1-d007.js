@@ -992,8 +992,7 @@ window.APP_EXAM_PAPERS['tou-111-1-d007'] = {
     "gewachsen",
     "getragen"
    ],
-   "a": 1,
-   "exp": "✅ (B) 「einen (guten) Ruf genießen」為德語固定名詞動詞組合（Nomen-Verb-Verbindung），意為「享有（良好）聲譽」，完全符合臺灣晶片享譽全球的語意。\n❌ (A) 「gewichten」意為加權、評估權重，無法與名詞「Ruf」搭配。\n❌ (C) 「gewachsen」為動詞 wachsen 之過去分詞或形容詞，文法結構與語意皆不符。\n❌ (D) 「getragen」為動詞 tragen 之過去分詞，不能與「einen Ruf」搭配（選項後段文字為轉檔時附帶之排版標題）。\n📚 出處：德語名詞動詞搭配（Nomen-Verb-Verbindung）：einen guten Ruf genießen"
+   "a": 1
   },
   {
    "n": 71,

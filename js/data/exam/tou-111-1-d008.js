@@ -990,10 +990,9 @@ window.APP_EXAM_PAPERS['tou-111-1-d008'] = {
     "me das",
     "me prestas",
     "podría dar",
-    "podría prestarTaiwán"
+    "podría prestar"
    ],
-   "a": 0,
-   "exp": "✅ (A) 口語中向熟識朋友（Ana，使用 tú）索取物品時，慣用直陳式現在式「¿me das...?」（可以給我……嗎？）；口香糖（un chicle）為消耗品，應用 dar（給予）而非 prestar（借出）。\n❌ (B) me prestas 意為「借我」，口香糖為消耗品，西班牙語習慣用 dar 而非 prestar。\n❌ (C) podría dar 為第三人稱條件式，與對象 tú 不符，且缺少間接受詞代名詞 me。\n❌ (D) podría prestar 原文混入題組標題贅字，且條件式第三人稱與對象 tú 不符，prestar 亦不適用於口香糖。\n📚 出處：西班牙語日常會話與請求用語"
+   "a": 0
   },
   {
    "n": 71,

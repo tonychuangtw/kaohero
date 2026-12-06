@@ -985,15 +985,14 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Der Reiseleiter sagt zum Abschied: „ ＿＿＿ ein großes Vergnügen, Ihnen meine Heimat zuzeigen.“",
+   "q": "Der Reiseleiter sagt zum Abschied: „ ＿＿＿ ein großes Vergnügen, Ihnen meine Heimat zu zeigen.“",
    "o": [
     "Es war mir",
     "Mich war es",
     "War es mir",
     "Es war für mir"
    ],
-   "a": 0,
-   "exp": "✅ (A) 慣用句型 Es war mir ein großes Vergnügen, … zu …＝「能…是我極大的榮幸」，es 作主詞、感受者用第三格 mir。\n❌ (B) 主詞必須是 es，mich 不能作主詞，且語序錯誤。\n❌ (C) 動詞置於句首屬疑問句或條件句語序，陳述句應為 Es war mir。\n❌ (D) für 支配第四格應為 für mich，且此慣用語固定用第三格 mir（選項尾端黏著的標題文字是轉檔殘留）。\n📚 出處：德語慣用句 Es ist/war mir ein Vergnügen ＋ zu 不定式"
+   "a": 0
   },
   {
    "n": 71,
@@ -1063,7 +1062,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
    "o": [
     "In Taiwan sind die Tempel einzigartige kulturelle Anziehungspunkte.",
     "In Taiwan hat jeder Tempelbau seinen einzigartigen Grundriss.",
-    "Der Dachfirst der traditionellen Wohnhäuser in Taiwan ist mit Keramik-Verzierungenausgestattet.",
+    "Der Dachfirst der traditionellen Wohnhäuser in Taiwan ist mit Keramik-Verzierungen ausgestattet.",
     "Kunstvolle Wandgemälde und Holzschnitzereien sind bezeichnend für den klassischen Tempelbau Taiwans."
    ],
    "a": 1,

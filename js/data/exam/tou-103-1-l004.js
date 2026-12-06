@@ -985,15 +985,14 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Some retailers, desperate for sales and customer loyalty, have begun training their employees in the art of ＿＿＿ withcustomers.",
+   "q": "Some retailers, desperate for sales and customer loyalty, have begun training their employees in the art of ＿＿＿ with customers.",
    "o": [
     "playing",
     "cheating",
     "bargaining",
     "persuading"
    ],
-   "a": 2,
-   "exp": "✅ (C) bargaining with customers 意為「與顧客討價還價」，符合零售商訓練員工議價技巧的語境。\n❌ (A) playing with customers 意為「與顧客玩耍」，不合商業情境。\n❌ (B) cheating with customers 語意及搭配皆不當。\n❌ (D) 選項文字轉檔毀損且與題幹不連續，無法判斷。\n📚 出處：商業零售英語詞彙、bargain 之用法"
+   "a": 2
   },
   {
    "n": 71,

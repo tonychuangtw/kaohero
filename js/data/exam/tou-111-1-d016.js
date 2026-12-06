@@ -985,15 +985,14 @@ window.APP_EXAM_PAPERS['tou-111-1-d016'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Bayaran yang ＿＿＿ ialah NT800 bagi dewasa dan NT400 bagi kanak-kanak berusia antara empathingga sebelas tahun.",
+   "q": "Bayaran yang ＿＿＿ ialah NT800 bagi dewasa dan NT400 bagi kanak-kanak berusia antara empat hingga sebelas tahun.",
    "o": [
     "dibetulkan",
     "dikenakan",
     "dianjurkan",
     "dibungkus"
    ],
-   "a": 1,
-   "exp": "✅ (B) dikenakan 意為「被徵收、被收取」，bayaran yang dikenakan 指「收取的費用/門票價格」，為收費規定的最標準用法。\n❌ (A) dibetulkan 意為「被訂正、被更正」，無法用於修飾門票收費標準。\n❌ (C) dianjurkan 意為「被提倡、被舉辦或被推薦」，不能指法定徵收的門票費用。\n❌ (D) dibungkus 意為「被打包、被包裝」，不能修飾門票費用（選項後端附帶文字為轉檔時混入之下一題短文片段）。\n📚 出處：馬來語被動動詞搭配：收費與票價表達（bayaran yang dikenakan）"
+   "a": 1
   },
   {
    "n": 71,

@@ -719,15 +719,14 @@ window.APP_EXAM_PAPERS['pol-104-1-b014'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Fire stations need to assess the suitability and condition of their internal and external travel routes, ＿＿＿ safeaccess, and egress at all times.",
+   "q": "Fire stations need to assess the suitability and condition of their internal and external travel routes, ＿＿＿ safe access, and egress at all times.",
    "o": [
     "ensuring",
     "concluding",
     "regarding",
     "assembling"
    ],
-   "a": 0,
-   "exp": "✅ (A) ensuring 為現在分詞作分詞構句，修飾前述評估內外動線之作為，表伴隨狀態或目的，「以隨時確保（ensuring）安全的進出路徑」，文法及文意完全正確。\n❌ (B) concluding 意為「推斷出、使結束」，放入句中與進出通道之維護安全語意不合。\n❌ (C) regarding 為介系詞，意為「關於」，無法作為表伴隨動作之後續修飾。\n❌ (D) assembling 意為「集合、聚集」，且題幹轉檔殘留之雜訊文字不影響判斷，該詞本身與確保動線順暢之文意不符。\n📚 出處：消防專業英文、分詞構句文法。"
+   "a": 0
   },
   {
    "n": 52,
