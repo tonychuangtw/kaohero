@@ -560,7 +560,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raia002'] = {
     "filtered"
    ],
    "a": 0,
-   "psg": "If you want to actively keep the marriage happy, how do you do that? Don't fix the bad, but 38 the good. Research indicates that when people 39 their relationship improvement attempts on changing the partner, individuals reported more negative improvement strategies, lower improvement success, and, in turn, more negative relationship evaluations. Results suggest that targeting the partner may do more 40 than good despite that relationship evaluations pivot on whether the partner produces change."
+   "psg": "If you want to actively keep the marriage happy, how do you do that? Don't fix the bad, but 38 the good. Research indicates that when people 39 their relationship improvement attempts on changing the partner, individuals reported more negative improvement strategies, lower improvement success, and, in turn, more negative relationship evaluations. Results suggest that targeting the partner may do more 40 than good despite that relationship evaluations pivot on whether the partner produces change.",
+   "exp": "✅ (A) 「focus A on B」意為「把 A 集中在 B 上」。此處指人們把改善關係的努力集中在改變伴侶上。\n❌ (B) 「foresaw」意為「預見」，無法表達把努力集中在某個目標上。\n❌ (C) 「flirted with」可指「與人調情」或「對某個想法躍躍欲試」，不合句意與句型。\n❌ (D) 「filtered」意為「過濾、篩選」，文中並未提到篩選改善關係的方法。\n📚 出處：英語動詞搭配「focus A on B」"
   },
   {
    "n": 40,
@@ -574,7 +575,8 @@ window.APP_EXAM_PAPERS['rai-104-1-raia002'] = {
     "harm"
    ],
    "a": 3,
-   "psg": "If you want to actively keep the marriage happy, how do you do that? Don't fix the bad, but 38 the good. Research indicates that when people 39 their relationship improvement attempts on changing the partner, individuals reported more negative improvement strategies, lower improvement success, and, in turn, more negative relationship evaluations. Results suggest that targeting the partner may do more 40 than good despite that relationship evaluations pivot on whether the partner produces change."
+   "psg": "If you want to actively keep the marriage happy, how do you do that? Don't fix the bad, but 38 the good. Research indicates that when people 39 their relationship improvement attempts on changing the partner, individuals reported more negative improvement strategies, lower improvement success, and, in turn, more negative relationship evaluations. Results suggest that targeting the partner may do more 40 than good despite that relationship evaluations pivot on whether the partner produces change.",
+   "exp": "✅ (D) 「do more harm than good」意為「弊大於利」。前文指出，試圖改變伴侶的人較少成功，對關係的評價也較負面。\n❌ (A) 「essence」意為「本質」，無法與此處表示「益處」的「good」形成對比。\n❌ (B) 「rattle」作名詞可指「喀啦聲」，與文中討論的關係好壞無關。\n❌ (C) 「components」意為「組成部分」，無法表達試圖改變伴侶帶來的害處。\n📚 出處：英語慣用語「do more harm than good」"
   },
   {
    "n": 41,
