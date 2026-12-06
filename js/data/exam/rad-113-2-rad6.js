@@ -123,7 +123,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
     "99mTc-phytate"
    ],
    "a": 3,
-   "fig": "img/q/113090_309_66_8.webp"
+   "fig": "img/q/113090_309_66_8.webp",
+   "exp": "✅ (D) ⁹⁹ᵐTc-phytate 在血中與鈣離子形成膠體，主要由肝、脾的吞噬細胞攝取，用於肝脾造影，並非心肌造影劑。\n❌ (A) ¹⁸F-FDG 可顯示心肌的葡萄糖代謝，搭配灌流影像可判斷缺血區是否仍有存活心肌。\n❌ (B) ⁹⁹ᵐTc-sestamibi 的心肌攝取量與局部血流有關，可用 SPECT 比較負荷與休息時的心肌灌流，評估心肌缺血。\n❌ (C) ¹³N-NH₃ 經冠狀動脈送達心肌後被攝取，可用 PET 顯示心肌灌流並定量心肌血流。\n📚 出處：[心肌灌流與心肌存活性造影（IAEA）](https://www-pub.iaea.org/MTCD/publications/PDF/PUB1931_web.pdf)、[植酸鹽膠體的肝脾攝取機轉（藥品仿單）](https://www.izotop.hu/wp-content/uploads/FYTON_SPC_PIL_en_20091218.pdf)"
   },
   {
    "n": 9,
