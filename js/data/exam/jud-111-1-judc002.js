@@ -373,10 +373,10 @@ window.APP_EXAM_PAPERS['jud-111-1-judc002'] = {
    "type": "single",
    "q": "若某國之政府財政結構已達舉債上限、內需市場不振、國內外投資者裹足不前，但 GDP 的表現卻呈 現正成長的態勢。若從 GDP 的支出面分析，試問對 GDP 貢獻最多的應指下列何者？",
    "o": [
-    "consumption expenditure）",
-    "investment）",
-    "government expenditure）",
-    "net exports）"
+    "消費支出（consumption expenditure）",
+    "投資（investment）",
+    "政府支出（government expenditure）",
+    "淨出口（net exports）"
    ],
    "a": 3,
    "exp": "✅ (D) GDP＝C＋I＋G＋(X－M)。政府已達舉債上限（G難增加）、內需不振（C弱）、投資者裹足不前（I弱），GDP仍正成長，貢獻最大的只能是淨出口。\n❌ (A) 內需市場不振，消費支出不會是主要貢獻。\n❌ (B) 國內外投資者觀望，投資不會增加。\n❌ (C) 政府已達舉債上限，難以擴大支出。\n📚 出處：經濟學－國民所得（支出面GDP的構成）"

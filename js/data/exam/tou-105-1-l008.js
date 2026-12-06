@@ -227,13 +227,12 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "type": "single",
    "q": "Natalia no ＿＿＿ su madre.",
    "o": [
-    "se",
-    "parece",
-    "algo",
-    "a"
+    "se parece algo a",
+    "se parece nada de",
+    "se parece algo de",
+    "se parece nada a"
    ],
-   "a": 3,
-   "exp": "✅ (D) 正確。句意為「Natalia 長得不像她母親」，「parecerse a alguien」表示「長得像某人」，須用介系詞「a」連接對象。\n❌ (A) 錯誤。「se」是反身代名詞，缺少動詞與介系詞，無法構成完整表達。\n❌ (B) 錯誤。「parece」雖為「看起來」的動詞，但「parecerse a」才表示「長得像」，且此處缺動詞而直接放「parece」語法不通。\n❌ (C) 錯誤。「algo」意為「某事物」，與句意「長得像母親」完全無關。\n📚 出處：西班牙語動詞 parecerse a 之用法（相似、長得像）"
+   "a": 3
   },
   {
    "n": 15,
@@ -1182,15 +1181,14 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "Los orígenes del carnaval de Cádiz datan de ＿＿＿ .",
+   "q": "Los orígenes del carnaval de Cádiz datan de ＿＿＿.",
    "o": [
-    "la",
-    "ciudad",
-    "de",
-    "Venecia"
+    "la ciudad de Venecia",
+    "el siglo XVI",
+    "antes del siglo XVI",
+    "después del siglo XVI"
    ],
    "a": 1,
-   "exp": "✅ (B) 正確。句意為「加的斯狂歡節的起源可追溯至該城市」，動詞 datan de 後接起源的時間或地點，「ciudad」在此指「該城市」，語意通順。\n❌ (A) 錯誤。「la」為陰性定冠詞，後面缺少名詞，無法單獨作為 datan de 的補語。\n❌ (C) 錯誤。「de」為介系詞，重複了 datan de 的介系詞，語法不通。\n❌ (D) 錯誤。「Venecia」（威尼斯）與加的斯狂歡節的起源無關，且句中並未提及。\n📚 出處：西班牙文化常識：加的斯狂歡節（Carnaval de Cádiz）起源",
    "psg": "En febrero, Cádiz se transforma en una fiesta. Es época de Carnaval. La alegría del carnaval llena las calles de Cádiz. La ciudad se convierte en escenario y su gente en protagonista porque llega don Carnal. La ciudad entera se vuelca con el carnaval, es una ocasión perfecta para conocerla y disfrutar del ingenio y la gracia de los gaditanos. La música carnavalesca se oye por cualquier rincón de la ciudad, se ultiman los detalles de los disfraces (en Cádiz se conocen como \"tipo\"), algunos de ellos verdaderas obras de arte y el gaditano vive con toda su alma uno de los acontecimientos lúdicos más esperados. Quizá de los carnavales españoles, el de Cádiz es el que tiene una imagen más jocosa y divertida. Los orígenes de este carnaval son bastante curiosos, ya que se remontan al siglo XVI, cuando Cádiz era uno de los puertos más importantes del Imperio español. A esta ciudad llegaban influencias de todas partes del mundo. En concreto de Venecia, ciudad con la que compartía muchos lazos comerciales. El Carnaval se celebra en toda Andalucía, impregnando muchos rincones y pueblos de algarabía, color y gracejo. El arraigo de esta festividad en los andaluces se manifiesta en las divertidas cabalgatas de carrozas, bailes, concursos de disfraces y agrupaciones carnavalescas que salen a la calle."
   },
   {
@@ -1282,15 +1280,14 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "Mientras los otros nueve candidatos se dedicaban a prometer cosas más propias de un primer ministro, Marcelo ＿＿＿ Rebelo de Sousa tomaba una estrategia de ＿＿＿ .",
+   "q": "Mientras los otros nueve candidatos se dedicaban a prometer cosas más propias de un primer ministro, Marcelo Rebelo de Sousa tomaba una estrategia de ＿＿＿.",
    "o": [
-    "mostrar",
-    "su",
-    "capacidad",
-    "política"
+    "mostrar su capacidad política",
+    "acercarse al público",
+    "visitar a los políticos importantes",
+    "hacer propaganda en los medios"
    ],
    "a": 1,
-   "exp": "✅ (B) 正確。句意為「當其他九位候選人忙於承諾總理層級的事務時，Marcelo Rebelo de Sousa 採取了屬於他自己的策略」，空格後接人名，須用所有格形容詞「su」（他的）修飾其後的職稱或身分。\n❌ (A) 錯誤。「mostrar」為動詞「展示」，無法直接接人名與後續名詞構成完整結構。\n❌ (C) 錯誤。「capacidad」意為「能力」，與句意「採取策略」不符，且無法修飾人名。\n❌ (D) 錯誤。「política」意為「政治」，若置於人名前語法不通，且句意重點在於「他的」策略。\n📚 出處：西班牙語所有格形容詞 su 與新聞報導人物描述用法",
    "psg": "Marcelo Rebelo de Sousa es el nuevo presidente de Portugal al obtener el 52% de los votos. Marcelo Rebelo de Sousa creció entre políticos. Su padre fue recriminado por llevar al hijo al Ministerio; eran los tiempos de la dictadura de Marcello Caetano. En 1974 comenzó a militar en el Partido Socialdemócrata y en 1989 inició su cátedra de derecho en la Universidad; pero antes ya se dedicaba al tercer pilar de su carrera, el periodismo. Ha sido casi todo en la política (diputado, eurodiputado, ministro); en el periodismo creó y dirigió Semanário y Expresso, ha sido comentarista de la radio TSF y en los últimos 15 años alternó sus comentarios televisivos en RTP y TVI, donde se convirtió en un fenómeno mediático. El carné del PSD no garantiza que sea un disciplinado militante. Su personalidad hiperactiva desborda, más temprano que tarde, cualquier frontera. Sus comentarios en TVI eran de los más críticos con el primer ministro y jefe de partido, Passos Coelho; algo que ya había ocurrido en los años 80 cuando desde Expresso lanzaba furibundas críticas contra Pinto Balsemão que, además de ser primer ministro del PSD, era dueño de la revista. Frente a la estrategia de los otros nueve candidatos de prometer cosas más propias de un primer ministro, Rebelo de Sousa paseaba por las calles y hablaba con la gente y la abrazaba. “Las personas están faltas de cariño”, asegura."
   }
  ]

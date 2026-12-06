@@ -957,9 +957,9 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "– ¿Cuántos bultos tiene?",
+   "q": "– ¿Cuántos bultos tiene? – Dos. El fragmento marcado（畫線處：bultos）puede ser sustituido por:",
    "o": [
-    "– Dos.El fragmento marcado puede ser sustituido por :maletas",
+    "maletas",
     "tarjetas de crédito",
     "tiestos",
     "hijos"
@@ -971,9 +971,9 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "– Has hecho un trabajo impecable. Como siempre. ¿Cómo lo haces?",
+   "q": "– Has hecho un trabajo impecable. Como siempre. ¿Cómo lo haces? – No sé. Me pongo a ello y me sale. El fragmento marcado（畫線處：impecable）puede ser sustituido por:",
    "o": [
-    "– No sé. Me pongo a ello y me sale.El fragmento marcado puede ser sustituido por :de poca calidad",
+    "de poca calidad",
     "regular",
     "perfecto",
     "aceptable"

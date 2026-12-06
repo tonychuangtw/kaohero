@@ -458,8 +458,8 @@ window.APP_EXAM_PAPERS['slp-103-2-slp1'] = {
    "q": "下列對嗓音音域（register）的描述何者錯誤？",
    "o": [
     "日常生活中最常使用的音域是 modal register（中音域）",
-    "（高音域）是指 modal register（中音域）中音調較高的部分",
-    "（低音域）發聲時聲帶的關閉時間較 modal register（中音域）久",
+    "Falsetto（高音域）是指 modal register（中音域）中音調較高的部分",
+    "Pulse register（低音域）發聲時聲帶的關閉時間較 modal register（中音域）久",
     "在以 Falsetto（高音域）發聲時，聲帶會變得緊繃，邊緣變得較薄以發高音"
    ],
    "a": 1,
@@ -662,7 +662,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp1'] = {
    "type": "single",
    "q": "下列對大腦額葉解剖的敘述何者正確？",
    "o": [
-    "位於大腦額葉的額中回（middle frontal gyrus）和言語功能有重要關係",
+    "Broca’s area 位於大腦額葉的額中回（middle frontal gyrus）和言語功能有重要關係",
     "額葉是大腦中所占區域第二大的組織",
     "額葉蓋部（frontal operculum）和言語功能有重要關係",
     "中央前回位於額葉主司意識性感覺功能"

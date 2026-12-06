@@ -146,9 +146,9 @@ window.APP_EXAM_PAPERS['gao-103-1-p027'] = {
    "q": "布林函數 F(X,Y,Z)=XY+(X+Y)Z'+Y 可以簡化為：",
    "o": [
     "X+YZ'",
-    "'",
+    "XZ'",
     "Y+XZ'",
-    "'+YZ'"
+    "XZ'+YZ'"
    ],
    "a": 2,
    "fig": "img/q/103080_444_1405_9.webp"
@@ -159,10 +159,10 @@ window.APP_EXAM_PAPERS['gao-103-1-p027'] = {
    "type": "single",
    "q": "KB, TB, MB, GB 乃常見四種電腦記憶體容量的單位，請問它們的大小排序為何？",
    "o": [
-    "B>TB>MB>GB",
-    "B>GB>TB>KB",
-    "B>TB>MB>KB",
-    "B>GB>MB>KB"
+    "KB>TB>MB>GB",
+    "MB>GB>TB>KB",
+    "GB>TB>MB>KB",
+    "TB>GB>MB>KB"
    ],
    "a": 3,
    "exp": "✅ (D) 容量單位由大到小依序為 TB、GB、MB、KB。\n❌ (A) TB 應大於 GB。\n❌ (B) GB 小於 TB。\n❌ (C) GB 不會大於 TB。\n📚 出處：計算機概論－儲存容量單位。"
@@ -261,10 +261,10 @@ window.APP_EXAM_PAPERS['gao-103-1-p027'] = {
    "type": "single",
    "q": "高畫質電視（HDTV）每秒傳送 30 張圖，每張圖為 1920× 1080 像素（Pixels）全彩圖像（24 bit/pixel），試 問電視台傳送高畫質節目需要至少大約多快的速率？",
    "o": [
-    "2 Mbps",
-    "7 Mbps",
-    "9 Gbps",
-    "3 Gbps"
+    "186.62 Mbps",
+    "18.67 Mbps",
+    "1.49 Gbps",
+    "14.93 Gbps"
    ],
    "a": 2,
    "fig": "img/q/103080_444_1405_17.webp"
@@ -435,10 +435,10 @@ window.APP_EXAM_PAPERS['gao-103-1-p027'] = {
    "type": "single",
    "q": "依據磁碟陣列 (RAID 0, 1, 5)的資料存放安全性，由低到高之排列為何？",
    "o": [
-    "0→ RAID 1→ RAID 5",
-    "1→ RAID 0→ RAID 5",
-    "1→ RAID 5→ RAID 0",
-    "0→ RAID 5→ RAID 1"
+    "RAID 0→RAID 1→RAID 5",
+    "RAID 1→RAID 0→RAID 5",
+    "RAID 1→RAID 5→RAID 0",
+    "RAID 0→RAID 5→RAID 1"
    ],
    "a": 3,
    "exp": "✅ (D) RAID 0 無任何容錯，RAID 5 以同位資料容許單顆故障，RAID 1 完整鏡射最安全。\n❌ (A) RAID 1 的安全性高於 RAID 5。\n❌ (B) RAID 0 的安全性最低。\n❌ (C) 順序完全顛倒。\n📚 出處：計算機概論－磁碟陣列。"
@@ -525,10 +525,10 @@ window.APP_EXAM_PAPERS['gao-103-1-p027'] = {
    "type": "single",
    "q": "下列有關電腦網路中的 IP 位址的敘述，何者正確？",
    "o": [
-    "位址為 128 bits",
-    "位址為 64 bits",
-    "位址以 4 段式、16 進位表示",
-    "是正確的 IPv4 位址"
+    "IPv6 位址為 128 bits",
+    "IPv4 位址為 64 bits",
+    "IPv4 位址以 4 段式、16 進位表示",
+    "203.15.256.122 是正確的 IPv4 位址"
    ],
    "a": 0
   },

@@ -324,7 +324,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b024'] = {
    "q": "在統一塑模語言（Unified Modeling Language）中，下列圖型中何者著重於敘述物件間的訊息傳遞與順序？",
    "o": [
     "類別圖（Class Diagram）",
-    "署圖（Deployment Diagram）",
+    "佈署圖（Deployment Diagram）",
     "物件圖（Object Diagram）",
     "循序圖（Sequence Diagram）"
    ],

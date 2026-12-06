@@ -67,10 +67,10 @@ window.APP_EXAM_PAPERS['jud-111-1-judb010'] = {
    "type": "single",
    "q": "下列何者提出「犯罪飽和原則（The law of criminal saturation）」？",
    "o": [
-    "Cesare Lombroso）",
-    "Enrico Ferri）",
-    "Roffaella Garofalo）",
-    "Edward Smith）"
+    "龍布羅梭（Cesare Lombroso）",
+    "費利（Enrico Ferri）",
+    "加洛法洛（Roffaella Garofalo）",
+    "史密斯（Edward Smith）"
    ],
    "a": 1,
    "exp": "✅ (B) 義大利實證學派學者菲利（Enrico Ferri）提出「犯罪飽和原則」。他認為，一定的社會在一定的自然與社會條件下，只會發生一定數量的犯罪，就像溶液在一定溫度下只能溶解一定量的溶質。因此應改善社會條件，才能降低犯罪。\n❌ (A) 龍布羅梭（Lombroso）提出「生來犯罪人」說，從生理特徵研究犯罪人，與犯罪飽和原則無關。\n❌ (C) 加洛法羅（Garofalo）提出「自然犯罪」概念，主張以犯罪人的危險性決定處遇，不是犯罪飽和原則的提出者。\n❌ (D) Edward Smith 不是實證學派代表人物，也沒有提出這項原則。\n📚 出處：犯罪學－實證學派（義大利學派三傑：Lombroso、Ferri、Garofalo；Ferri 犯罪飽和原則）"
@@ -97,10 +97,10 @@ window.APP_EXAM_PAPERS['jud-111-1-judb010'] = {
    "type": "single",
    "q": "下列何者不是犯罪學者費爾遜（Marcus Felson）和克拉克（Ronald V. Clarke）提出新機會理論（New opportunity theory）中的基礎理論之一？",
    "o": [
-    "Rational choice theory）",
-    "Social control theory）",
-    "Crime pattern theory）",
-    "Routine activity theory）"
+    "理性選擇理論（Rational choice theory）",
+    "社會控制理論（Social control theory）",
+    "犯罪型態理論（Crime pattern theory）",
+    "日常活動理論（Routine activity theory）"
    ],
    "a": 1,
    "exp": "✅ (B) 社會控制理論（Hirschi 的社會鍵理論）從「人為何不犯罪」與社會鍵的強弱解釋犯罪，屬於犯罪人取向的理論，不在新機會理論的基礎理論之中。\n❌ (A) 理性選擇理論是新機會理論的基礎之一，說明犯罪人會評估成本與利益，再決定是否犯罪。\n❌ (C) 犯罪型態理論是新機會理論的基礎之一，說明犯罪人在日常活動路徑與節點上，怎樣在空間中發現犯罪機會。\n❌ (D) 日常活動理論是新機會理論的基礎之一，主張有動機的犯罪者、合適的標的、缺乏有能力的監控者三者在時空上聚合，就會發生犯罪。\n📚 出處：犯罪學－Felson & Clarke《Opportunity Makes the Thief》新機會理論（日常活動理論、犯罪型態理論、理性選擇理論）"
@@ -127,10 +127,10 @@ window.APP_EXAM_PAPERS['jud-111-1-judb010'] = {
    "type": "single",
    "q": "下列何者被尊稱為「犯罪學之父」（Father of Criminology）？",
    "o": [
-    "Cesare Beccaria）",
-    "Emile Durkheim）",
-    "Cesare Lombroso）",
-    "Karl Marx）"
+    "貝加利亞（Cesare Beccaria）",
+    "涂爾幹（Emile Durkheim）",
+    "龍布羅梭（Cesare Lombroso）",
+    "馬克斯（Karl Marx）"
    ],
    "a": 2,
    "exp": "✅ (C) 龍布羅梭（Cesare Lombroso）是實證學派創始者。他用科學實證方法研究犯罪人，著有《犯罪人論》，提出「生來犯罪人」說，因此被尊稱為「犯罪學之父」（另有「現代犯罪學之父」的說法）。\n❌ (A) 貝加利亞（Beccaria）是古典學派代表，著有《犯罪與刑罰》，通常被稱為「古典犯罪學之父」或「近代刑法學之父」。\n❌ (B) 涂爾幹（Durkheim）是社會學家，提出「迷亂」（anomie）與「犯罪是正常現象」的觀點，不是「犯罪學之父」。\n❌ (D) 馬克思（Marx）的階級衝突理論影響了激進／批判犯罪學，但他本人沒有從事犯罪學研究。\n📚 出處：犯罪學－實證學派（Lombroso 生來犯罪人論）；犯罪學發展史"
