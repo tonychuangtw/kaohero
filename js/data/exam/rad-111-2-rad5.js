@@ -1008,7 +1008,8 @@ window.APP_EXAM_PAPERS['rad-111-2-rad5'] = {
     "0.02，mAs/wk"
    ],
    "a": 3,
-   "fig": "img/q/111100_309_55_71.webp"
+   "fig": "img/q/111100_309_55_71.webp",
+   "exp": "✅ (D) 非管制區以每年 1 mSv、每年 50 個工作週換算，P＝1÷50＝0.02 mSv/wk。將一週內每次曝光的管電流（mA）乘以曝光時間（s）再加總，即得工作負荷 W，單位為 mAs/wk。\n❌ (A) 0.1 mSv/wk 高於非管制區的設計值，且 A/wk 缺少曝光時間因子。\n❌ (B) P 值正確，但 mA/wk 只計入管電流，無法反映每次曝光持續多久。\n❌ (C) mAs/wk 正確，但 0.1 mSv/wk 是管制區的設計值。\n📚 出處：[NCRP 第 147 號報告，第 4 章〈醫用 X 光屏蔽需求的計算〉：屏蔽設計目標與工作負荷](https://www.aapm.org/pubs/protected_files/NCRP/NCRP_Report_147_AAPM.pdf#page=40)"
   },
   {
    "n": 72,
