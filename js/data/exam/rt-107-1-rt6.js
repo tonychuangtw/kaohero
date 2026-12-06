@@ -916,7 +916,8 @@ window.APP_EXAM_PAPERS['rt-107-1-rt6'] = {
     "屬於複雜性睡眠呼吸中止症（complex sleep apnea），CPAP與BiPAP效果不佳，宜安排ASV（adaptiveservo ventilation）調整測試"
    ],
    "a": 1,
-   "fig": "img/q/107020_313_66_65.webp"
+   "fig": "img/q/107020_313_66_65.webp",
+   "exp": "✅ (B) COPD 患者在快速動眼期反覆出現深度血氧下降，最低達 43%，須評估是否合併睡眠低通氣。晨間動脈血氣可判斷清醒時有無二氧化碳滯留，CPAP 調壓時監測經皮二氧化碳則可評估睡眠中的通氣是否改善。\n❌ (A) AHI 每小時 78.4 次確屬重度，但單靠 Auto-CPAP 調壓無法判斷解除阻塞後是否仍有低通氣。\n❌ (C) 血氧下降集中於特定睡眠時段，且伴隨阻塞性呼吸事件。題幹缺乏肺間質病變線索，無須優先安排 HRCT。\n❌ (D) 複雜性睡眠呼吸中止症須有正壓治療解除阻塞後出現或持續的中樞性呼吸中止。本圖未提供這項證據，無從據此選用 ASV。\n📚 出處：[NICE NG202 第 3 章〈COPD 與阻塞性睡眠呼吸中止症重疊症候群〉，第 3.3、3.5 節](https://www.nice.org.uk/guidance/ng202/chapter/3-COPDOSAHS-overlap-syndrome)"
   },
   {
    "n": 66,
