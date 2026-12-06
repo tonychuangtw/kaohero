@@ -71,16 +71,14 @@ window.APP_EXAM_PAPERS['psy-106-1-psya002'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "Anna O 是誰的臨床個案？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "J. M. Charcot",
+    "C. Rogers",
+    "J. Breuer",
+    "C. Jung"
    ],
-   "a": 2,
-   "needfig": true,
-   "fig": "img/q/106030_104_0302_5.webp"
+   "a": 2
   },
   {
    "n": 6,
@@ -125,16 +123,14 @@ window.APP_EXAM_PAPERS['psy-106-1-psya002'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "在臨床神經心理學的研究方法中，「雙重分離」（double dissociation）是相當重要的方法概念。是由那位學者所提出？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "N. Geschwind",
+    "H. L. Teuber",
+    "A. R. Luria",
+    "J. Babinski"
    ],
-   "a": 1,
-   "needfig": true,
-   "fig": "img/q/106030_104_0302_9.webp"
+   "a": 1
   },
   {
    "n": 10,

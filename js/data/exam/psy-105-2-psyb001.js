@@ -188,16 +188,14 @@ window.APP_EXAM_PAPERS['psy-105-2-psyb001'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "下列那一位心理學家認為人就像科學家一般，使用構念來預測事情？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "George A. Kelly",
+    "Donald Meichenbaum",
+    "Albert Ellis",
+    "Aaron T. Beck"
    ],
-   "a": 0,
-   "needfig": true,
-   "fig": "img/q/105090_105_0401_14.webp"
+   "a": 0
   },
   {
    "n": 15,

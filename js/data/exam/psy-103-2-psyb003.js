@@ -294,16 +294,14 @@ window.APP_EXAM_PAPERS['psy-103-2-psyb003'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "下列關於西方生涯輔導的發展歷史敘述，何者錯誤？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "第一個團體智力測驗，是陸軍甲種量表（Army Alpha Scale）",
+    "職業輔導之父是 D. Super",
+    "Williamson 在《How to Counsel Students》一書中將諮商過程分為分析、綜合、診斷、預斷、諮商、追蹤等六個連續步驟",
+    "美國第一個興趣測驗是史東職業興趣量表（The Strong Vocational Interest Blank）"
    ],
-   "a": 1,
-   "needfig": true,
-   "fig": "img/q/103100_108_0409_22.webp"
+   "a": 1
   },
   {
    "n": 23,

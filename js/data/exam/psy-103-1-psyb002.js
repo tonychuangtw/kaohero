@@ -162,16 +162,14 @@ window.APP_EXAM_PAPERS['psy-103-1-psyb002'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "下列那一位學者的諮商風格是現象學、強調全人及創造力，並將當事人視為目標導向？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "A. Adler",
+    "A. Ellis",
+    "A. Lazarus",
+    "W. Glasser"
    ],
-   "a": 0,
-   "needfig": true,
-   "fig": "img/q/103030_108_0408_12.webp"
+   "a": 0
   },
   {
    "n": 13,

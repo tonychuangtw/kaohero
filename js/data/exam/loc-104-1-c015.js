@@ -19,15 +19,13 @@ window.APP_EXAM_PAPERS['loc-104-1-c015'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "主張教育目的是使兒童固有本性能充分自由地自然發展，是下列那位西方教育思想家？A.洛克（J. Locke） B.盧梭（J. Rousseau） C.赫爾巴特（J. Herbart）D.蒙泰恩（M. Montigne）",
+   "q": "主張教育目的是使兒童固有本性能充分自由地自然發展，是下列那位西方教育思想家？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "洛克（J. Locke）",
+    "盧梭（J. Rousseau）",
+    "赫爾巴特（J. Herbart）",
+    "蒙泰恩（M. Montigne）"
    ],
-   "needfig": true,
-   "fig": "img/q/104180_507_0913_1.webp",
    "a": 1
   },
   {
@@ -216,15 +214,13 @@ window.APP_EXAM_PAPERS['loc-104-1-c015'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列那一位學者是較早對社會學與教育學建立關係有所貢獻的人？A.艾波（M. Apple） B.楊格（M. F. D. Young）C.華勒（W. Waller） D.涂爾幹（E. Durkheim）",
+   "q": "下列那一位學者是較早對社會學與教育學建立關係有所貢獻的人？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "艾波（M. Apple）",
+    "楊格（M. F. D. Young）",
+    "華勒（W. Waller）",
+    "涂爾幹（E. Durkheim）"
    ],
-   "needfig": true,
-   "fig": "img/q/104180_507_0913_15.webp",
    "a": 3
   },
   {
@@ -259,16 +255,14 @@ window.APP_EXAM_PAPERS['loc-104-1-c015'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "教育行政組織理論的發展中，下列那一位學者曾提出科層體制（bureaucracy）的理論？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "韋伯（M. Weber）",
+    "泰勒（F. W. Taylor）",
+    "賽蒙（H. A. Simon）",
+    "杜拉克（P. F. Drucker）"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/104180_507_0913_18.webp",
    "exp": "✅ (A) 韋伯提出科層體制（bureaucracy）理論，以層級節制、依法行事、專業分工、對事不對人等為理想型特徵。\n❌ (B) 泰勒提出科學管理。\n❌ (C) 賽蒙提出有限理性與決策理論。\n❌ (D) 杜拉克以目標管理與現代管理學著稱。\n📚 出處：M. Weber 科層體制理論"
   },
   {

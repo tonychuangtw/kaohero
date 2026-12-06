@@ -593,16 +593,14 @@ window.APP_EXAM_PAPERS['tou-107-1-l001'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "航空公司銷售業務總代理的英文簡稱為：",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "C.I.Q.",
+    "G.H.A.",
+    "G.S.A.",
+    "G.D.S."
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/107040_501_0101_42.webp",
    "exp": "✅ (C) G.S.A. 為 General Sales Agent，即航空公司在特定地區委任的「銷售業務總代理」，代為推廣、訂位、開票與市場經營。\n❌ (A) C.I.Q. 指 Customs（海關）、Immigration（證照查驗）、Quarantine（檢疫），是機場出入境三大查驗關卡。\n❌ (B) G.H.A. 為 Ground Handling Agent，即地勤代理，負責報到、行李、機坪與清艙等作業。\n❌ (D) G.D.S. 為 Global Distribution System，全球訂位（旅遊配銷）系統，如 Amadeus、Sabre。\n📚 出處：航空票務／航空公司代理型態與常見英文縮寫"
   },
   {

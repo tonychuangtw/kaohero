@@ -131,15 +131,13 @@ window.APP_EXAM_PAPERS['aud-111-2-aud5'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "王聽力師採用對話模擬治療策略（conversation-like therapy strategy）來促進患者的溝通表現，此策略屬於下列那一種取向？A.分析取向（analytic） B.綜合取向（synthetic） C.實用取向（pragmatic）D.折衷取向（eclectic）",
+   "q": "王聽力師採用對話模擬治療策略（conversation-like therapy strategy）來促進患者的溝通表現，此策略屬於下列那一種取向？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "分析取向（analytic）",
+    "綜合取向（synthetic）",
+    "實用取向（pragmatic）",
+    "折衷取向（eclectic）"
    ],
-   "needfig": true,
-   "fig": "img/q/111110_108_0705_9.webp",
    "a": 2,
    "exp": "✅ (C) 模擬對話讓個案練習輪替發言、察覺誤解及請對方澄清，目標是在實際互動中傳達意思，屬實用取向。\n❌ (A) 分析取向著重辨別音素、口形等細部線索。\n❌ (B) 綜合取向著重利用上下文掌握整句或整段意思。\n❌ (D) 折衷取向須結合多種取向，單憑模擬對話這項策略不能判為折衷。\n📚 出處：溝通訓練的實用取向與對話模擬策略"
   },

@@ -683,16 +683,14 @@ window.APP_EXAM_PAPERS['pol-103-1-c002'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "Which of the following is the best title for the passage?",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "A Cat Personality Test to Match Cats with Owners",
+    "A Scientist Working on Better Understanding of Cats",
+    "An Ideal Shelter for Cats in Washington D.C.",
+    "A Program to Improve the Sociability of Cats"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/103070_401_0203_46.webp",
    "exp": "✅ (A) A Cat Personality Test to Match Cats with Owners 是最佳標題。全文主旨介紹「Feline-ality」貓咪性格測驗計畫，旨在透過評估貓咪性格以配對最合適的認養人，提高收養成功率。\n❌ (B) 錯誤，Monsma 是動物救援聯盟主管而非科學家，文章重點在配對計畫而非科學研究。\n❌ (C) 錯誤，華盛頓特區的動物庇護所僅為試行該計畫的機構之一，非文章探討主題。\n❌ (D) 錯誤，該計畫目的在於「評估與媒合」現有性格，並非「改善或訓練」貓咪的社交能力。\n📚 出處：英文閱讀測驗；文章主旨與最佳標題判讀。",
    "psg": "Jim Monsma of the Washington Animal Rescue League in Washington D.C. is now using the Feline-ality program, a personality test designed to match cats with prospective owners. The program assesses a variety of behaviors in individual cats, and then tallies those assessments to place the cat into nine personality categories, which can be matched with a family’s situation and desires. It’s not unlike a magazine quiz to find out “Which kind of cat are you?” The program is used at 45 shelters, with additional facilities preparing to use it. As part of the personality test on a cat named Barnaby, Monsma brings Barnaby into an unfamiliar room and opens his cat carrier. Barnaby shoots out and takes charge, checking out the room and everything in it. Monsma uses a stopwatch to track how much time Barnaby spends on social interactions. For example, he adds up how many seconds Barnaby spends trying to get on his lap. He also monitors his noises and blink rate, both indicators of sociability. Monsma then initiates some interactions, offering a hand, three different toys, and hugs. Each transaction earns Barnaby some points. His total comes out high on both scales—he’s both highly sociable and highly confident. Equally important to the Feline-ality program is the fact that people differ, too. Adopters fill out a questionnaire and the results give them a color code, telling them which set of personality types would be best for them to consider. The program aims to end animal-human mismatches, often a reason cats are returned to the shelter, Monsma says. He says the program has helped to increase adoption in shelters that have tested the Feline-ality program, partly because people find the process fun."
   },
@@ -715,16 +713,14 @@ window.APP_EXAM_PAPERS['pol-103-1-c002'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "Which of the following statements is true?",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "People think the program is a waste of time.",
+    "Currently only one shelter in Washington D.C. is using the program.",
+    "More cats have been adopted than before in shelters that use the program.",
+    "The program puts more stress on the personality of cats than that of adopters."
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/103070_401_0203_48.webp",
    "exp": "✅ (C) More cats have been adopted than before in shelters that use the program. 為正確敘述。第四段末句指出試辦該計畫的收容所貓咪認養率明顯提高（helped to increase adoption）。\n❌ (A) 敘述錯誤，第四段指出認養人覺得此過程十分有趣（find the process fun），並非浪費時間。\n❌ (B) 敘述錯誤，第一段指出已有 45 家收容所採用，並有更多機構籌備中，非僅有一家。\n❌ (D) 敘述錯誤，第三段首句即指出認養人的性格差異「同等重要」（Equally important），並未偏重貓咪。\n📚 出處：英文閱讀測驗；文章事實是非判斷。",
    "psg": "Jim Monsma of the Washington Animal Rescue League in Washington D.C. is now using the Feline-ality program, a personality test designed to match cats with prospective owners. The program assesses a variety of behaviors in individual cats, and then tallies those assessments to place the cat into nine personality categories, which can be matched with a family’s situation and desires. It’s not unlike a magazine quiz to find out “Which kind of cat are you?” The program is used at 45 shelters, with additional facilities preparing to use it. As part of the personality test on a cat named Barnaby, Monsma brings Barnaby into an unfamiliar room and opens his cat carrier. Barnaby shoots out and takes charge, checking out the room and everything in it. Monsma uses a stopwatch to track how much time Barnaby spends on social interactions. For example, he adds up how many seconds Barnaby spends trying to get on his lap. He also monitors his noises and blink rate, both indicators of sociability. Monsma then initiates some interactions, offering a hand, three different toys, and hugs. Each transaction earns Barnaby some points. His total comes out high on both scales—he’s both highly sociable and highly confident. Equally important to the Feline-ality program is the fact that people differ, too. Adopters fill out a questionnaire and the results give them a color code, telling them which set of personality types would be best for them to consider. The program aims to end animal-human mismatches, often a reason cats are returned to the shelter, Monsma says. He says the program has helped to increase adoption in shelters that have tested the Feline-ality program, partly because people find the process fun."
   },

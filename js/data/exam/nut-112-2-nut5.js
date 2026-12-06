@@ -341,15 +341,13 @@ window.APP_EXAM_PAPERS['nut-112-2-nut5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "在營養教育課程中，若學員願意專心聆聽低脂乳品的好處，則其屬於教學目標的情意領域（affective domain）中之何種學習層次？A.觀察（observing） B.理解（comprehension）C.接受（receiving） D.反應（responding）",
+   "q": "在營養教育課程中，若學員願意專心聆聽低脂乳品的好處，則其屬於教學目標的情意領域（affective domain）中之何種學習層次？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "觀察（observing）",
+    "理解（comprehension）",
+    "接受（receiving）",
+    "反應（responding）"
    ],
-   "needfig": true,
-   "fig": "img/q/112110_101_0105_24.webp",
    "a": 2,
    "exp": "✅ (C) Bloom 情意領域由低而高為接受（receiving）、反應（responding）、價值判斷（valuing）、組織（organization）、品格形成（characterization）。「願意專心聆聽」只是願意注意、接收訊息，尚未做出主動行為，屬最低層次的接受。\n❌ (A) 觀察（observing）屬技能領域（psychomotor domain）的起始層次，指模仿前的知覺動作，不屬情意領域。\n❌ (B) 理解（comprehension）屬認知領域（cognitive domain）第二層次，強調對知識的了解，與情意態度無關。\n❌ (D) 反應（responding）指學員主動參與，例如發問、回答、試著改喝低脂乳品；本題僅止於願意聆聽，尚未達此層次。\n📚 出處：Bloom 教育目標分類——情意領域（affective domain）五層次"
   },

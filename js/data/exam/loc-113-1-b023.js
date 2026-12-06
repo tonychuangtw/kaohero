@@ -373,15 +373,14 @@ window.APP_EXAM_PAPERS['loc-113-1-b023'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "執行以下 Python 程式並輸入「65」，下列何者為程式的輸出？ score = int(input()) if (score >= 90): print(\"A\") elif (score >= 80): print(\"B\") elif (score >= 60): print(\"C\") else: print(\"F\")",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "A",
+    "B",
+    "C",
+    "F"
    ],
    "a": 2,
-   "needfig": true,
    "fig": "img/q/113200_440_2110_26.webp",
    "exp": "✅ (C) 輸入 65：不滿足 score>=90 與 score>=80，符合 elif score>=60，故執行 print(\"C\")。\n❌ (A) 須達 90 分以上才會輸出 A。\n❌ (B) 須達 80 分以上才會輸出 B。\n❌ (D) 只有低於 60 分才會落入 else 輸出 F。\n📚 出處：Python 條件敘述 if-elif-else。"
   },

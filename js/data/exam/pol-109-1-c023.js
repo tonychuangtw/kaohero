@@ -47,19 +47,17 @@ window.APP_EXAM_PAPERS['pol-109-1-c023'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "1885 年世界上第一個使用「犯罪學」名詞的人是誰？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "C. Lombroso",
+    "R. Garofalo",
+    "E. Ferri",
+    "P. Topinard"
    ],
    "a": 1,
    "alt": [
     3
-   ],
-   "needfig": true,
-   "fig": "img/q/109070_401_1201_3.webp"
+   ]
   },
   {
    "n": 4,

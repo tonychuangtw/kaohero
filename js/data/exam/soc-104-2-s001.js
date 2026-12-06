@@ -311,15 +311,13 @@ window.APP_EXAM_PAPERS['soc-104-2-s001'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "社會工作者的「紀錄撰寫不實」是屬於那一種業務過失？濫權（misfeasance） ＿＿＿ 瀆職（malfeasance） 怠職（nonfeasance） 抗拒（resistance）",
+   "q": "社會工作者的「紀錄撰寫不實」是屬於那一種業務過失？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "濫權（misfeasance）",
+    "瀆職（malfeasance）",
+    "怠職（nonfeasance）",
+    "抗拒（resistance）"
    ],
-   "needfig": true,
-   "fig": "img/q/104100_107_0601_22.webp",
    "a": 1,
    "exp": "✅ (B) 瀆職（malfeasance）指故意做出違法或不當的行為，紀錄撰寫不實是蓄意造假，屬瀆職。\n❌ (A) 濫權（misfeasance）指執行合法職務但方法不當或有疏失，如處遇程序錯誤，非蓄意造假。\n❌ (C) 怠職（nonfeasance）指應作為而不作為，如未通報、未提供應有服務。\n❌ (D) 抗拒（resistance）是案主在處遇中的反應，不是業務過失類型。\n📚 出處：社會工作倫理—業務過失（Reamer：misfeasance、malfeasance、nonfeasance）"
   },

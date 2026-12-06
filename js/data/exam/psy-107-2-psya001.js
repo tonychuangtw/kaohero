@@ -19,16 +19,14 @@ window.APP_EXAM_PAPERS['psy-107-2-psya001'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "下列那位學者認為心理學應該要分析意識的運作方式，而非其組成元素或內容？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "John Wason",
+    "E. B. Tichner",
+    "William James",
+    "Sigmund Freud"
    ],
-   "a": 2,
-   "needfig": true,
-   "fig": "img/q/107110_104_0301_1.webp"
+   "a": 2
   },
   {
    "n": 2,
@@ -349,16 +347,14 @@ window.APP_EXAM_PAPERS['psy-107-2-psya001'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "下列何者強調需求是人格的核心且奠基於生理相關機制？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "D. McClenlland",
+    "H. Maslow",
+    "D. Hebb",
+    "H. Murray"
    ],
-   "a": 3,
-   "needfig": true,
-   "fig": "img/q/107110_104_0301_26.webp"
+   "a": 3
   },
   {
    "n": 27,

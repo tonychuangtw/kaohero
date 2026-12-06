@@ -136,16 +136,14 @@ window.APP_EXAM_PAPERS['phs-112-1-phs005'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "有關毒性化學物質與管制機構、管制方式之相關敘述，下列何者最正確？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "IARC（International Agency for Research on Cancer），中文為國際癌症研究署，是聯合國環境規劃署（UNEP）下屬的一個跨政府機構",
+    "IARC 的致癌性分類分為 5 類，其中 Group 2A 為或許對人類致癌（Group 2A：Possibly carcinogenic to humans）",
+    "POPs（Persistent Organic Pollutants），中文為持久性有機污染物，國際斯德哥爾摩公約（The Stockholm Convention on Persistent Organic Pollutants）管制項目包括農藥和工業用化學物質二大類",
+    "POPs 是指具有持久性、半揮發性、生物累積性及高毒性四大特性的化學物質。國際斯德哥爾摩公約將 POPs 分別列入附件 A、B 和 C 中，以達到消除、限制及減少無意生產 POPs目的"
    ],
-   "a": 3,
-   "needfig": true,
-   "fig": "img/q/112110_108_0805_10.webp"
+   "a": 3
   },
   {
    "n": 11,

@@ -201,16 +201,14 @@ window.APP_EXAM_PAPERS['chu-102-1-e025'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "冒號分類法是誰所發展出來的分類法？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "李查遜（E. C. Richardson）",
+    "阮甘納桑（S. R. Ranganathan）",
+    "布利斯（H. E. Bliss）",
+    "布朗（J. D. Brown）"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/102010_511_0404_14.webp",
    "exp": "✅ (B) 冒號分類法（Colon Classification）為印度圖書館學家阮甘納桑（S. R. Ranganathan）所創，以人、物、能、地、時五個基本面（PMEST）分析主題後用冒號等記號串接組合，是分析綜合式分類法的代表。\n❌ (A) 李查遜（E. C. Richardson）著有圖書分類理論專著，未創冒號分類法。\n❌ (C) 布利斯（H. E. Bliss）發展的是書目分類法（BC）。\n❌ (D) 布朗（J. D. Brown）發展的是主題分類法（SC）。\n📚 出處：中文圖書分類編目．分析綜合式分類法／冒號分類法"
   },
   {

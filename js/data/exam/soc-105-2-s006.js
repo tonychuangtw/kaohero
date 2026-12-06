@@ -173,16 +173,14 @@ window.APP_EXAM_PAPERS['soc-105-2-s006'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "某社工人員在撰寫有關課後照顧的評估報告時，參考了一篇由 Chatili Das、Mary Ellen Kondrat、Ching Man Lam、Lee S. Shulman 四位作者所共同撰寫的文章。依 APA 格式，在此評估報告的「參考文獻」中，這篇文獻作者的寫法應該是：",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "C. Das, M. E. Kondrat, C. M. Lam, and L. S. Shulman",
+    "Chatili Das, Mary Ellen Kondrat, Ching Man Lam, Lee S. Shulman",
+    "Das, C., Kondrat, M. E., Lam, C. M., and Shulman, L. S.",
+    "Chatili, D., Mary, E. K., Ching, M. L., and Lee, S. S."
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/105090_107_0606_12.webp",
    "exp": "✅ (C) APA 格式參考文獻作者寫法為「姓, 名縮寫.」，依原文順序列出，最後一位前加「&」（題目選項以 and 表示）：Das, C., Kondrat, M. E., Lam, C. M., & Shulman, L. S.。\n❌ (A) 名字縮寫放在姓之前，不符 APA「姓在前」的規則。\n❌ (B) 寫出全名，APA 參考文獻只寫名字縮寫。\n❌ (D) 把名字（Chatili、Mary…）誤當成姓，姓名順序錯置。\n📚 出處：APA 出版手冊（第 6 版）參考文獻章：作者姓名格式"
   },
   {

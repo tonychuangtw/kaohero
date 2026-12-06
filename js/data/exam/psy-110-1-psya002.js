@@ -257,16 +257,14 @@ window.APP_EXAM_PAPERS['psy-110-1-psya002'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "下列何者不屬於 A. Harvey 等人以跨診斷取向（Transdiagnostic approach）所提到的注意力歷程？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "對於關切–相關之外在刺激（concern-related external stimuli）的選擇注意力",
+    "對於關切–相關之內在刺激（concern-related internal stimuli）的選擇注意力",
+    "注意力逃避（attentional avoidance）",
+    "分散注意力（divided attention）"
    ],
-   "a": 3,
-   "needfig": true,
-   "fig": "img/q/110111_106_0502_19.webp"
+   "a": 3
   },
   {
    "n": 20,

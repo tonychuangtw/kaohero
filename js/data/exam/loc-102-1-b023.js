@@ -372,16 +372,14 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "一個空的堆疊（stack）依序執行以下的指令後：push J, push K, pop, push L, push M, pop, push N, pop，則堆疊最頂端的元素為何？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "J",
+    "K",
+    "L",
+    "M"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/102190_438_2213_26.webp",
    "exp": "✅ (C) 依序操作後堆疊內容為 [J, L]：push J、K 後 pop 去 K；push L、M 後 pop 去 M；push N 後 pop 去 N，最頂端為 L。\n❌ (A) J 位於堆疊底部。\n❌ (B) K 已於第三個指令被彈出。\n❌ (D) M 已於第六個指令被彈出。\n📚 出處：堆疊的後進先出特性"
   },
   {

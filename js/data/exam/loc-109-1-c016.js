@@ -145,16 +145,14 @@ window.APP_EXAM_PAPERS['loc-109-1-c016'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "俱樂部財（club goods）理論是由那一位學者提出？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "馬斯葛雷夫（R. A. Musgrave）",
+    "丁波（C. Tiebout）",
+    "布坎南（J. M. Buchanan）",
+    "薩穆爾遜（P. A. Samuelson）"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/109190_508_1516_10.webp",
    "exp": "✅ (C) 俱樂部財理論由布坎南（J. M. Buchanan）於 1965 年提出，討論具排他性但在擁擠前不具敵對性的財貨與最適會員規模。\n❌ (A) 馬斯葛雷夫的貢獻在財政三大功能與殊價財。\n❌ (B) 丁波提出的是以足投票的地方公共財理論。\n❌ (D) 薩穆爾遜提出的是純公共財的最適提供條件。\n📚 出處：Buchanan (1965), An Economic Theory of Clubs。"
   },
   {

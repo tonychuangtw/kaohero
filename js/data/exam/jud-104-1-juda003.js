@@ -508,16 +508,14 @@ window.APP_EXAM_PAPERS['jud-104-1-juda003'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "What do the passages mainly discuss?how insects use pheromones to facilitate reproductionhow pheromones are produced by insectswhy analyzing insect pheromones is thornythe different uses of pheromones among various insect species",
+   "q": "What do the passages mainly discuss?",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "how insects use pheromones to facilitate reproduction",
+    "how pheromones are produced by insects",
+    "why analyzing insect pheromones is thorny",
+    "the different uses of pheromones among various insect species"
    ],
    "psg": "Pheromones are substances that serve as chemical signals between members of the same species. They are secreted to the outside of the body and cause other individuals of the species to have specific reactions. Pheromones, sometimes also called \"social hormones,\" affect a group of individuals somewhat like hormones do to an individual animal. Pheromones are the predominant medium of communication among insects (but rarely the sole method). Some species have simple pheromone systems and produce only a few pheromones, but others produce many with various functions. Pheromone systems are the most complicated in some of the so-called social insects, insects that live in organized groups. Pheromones play various roles in the activities of insects. They may act as alarm substances, play a role in individual and group recognition, serve as attractants between sexes, mediate the formation of aggregations, identify foraging trails, and be involved in caste determination. For example, pheromones involved in caste determination include the \"queen substance\" produced by queen honey bees. Aphids, which are particularly vulnerable to predators because of their gregarious habits and sedentary nature, secrete an alarm pheromone when attacked that causes nearby aphids to respond by moving away.",
-   "needfig": true,
-   "fig": "img/q/104120_201_0202_34.webp",
    "a": 3,
    "exp": "✅ (D) 文章介紹費洛蒙的定義後，列舉其在昆蟲中的多種功能：警報、辨識、求偶、聚集、覓食路徑、階級決定等，主旨是費洛蒙在不同昆蟲中的各種用途。\n❌ (A) 吸引異性只是眾多功能之一，範圍過窄。\n❌ (B) 文中說費洛蒙分泌到體外，但未詳述昆蟲如何製造費洛蒙。\n❌ (C) 文中沒有討論分析費洛蒙的困難。\n📚 出處：英文閱讀—主旨理解"
   },
@@ -572,16 +570,14 @@ window.APP_EXAM_PAPERS['jud-104-1-juda003'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Based on the premise that “we are much more reluctant to walk away from an ongoing enterprise in which wehave invested a lot than from one in which we have invested only a little,” which one of the following is theeasiest to do?To burn the first chapter of your PhD dissertation draft after having worked on it for a few weeksTo rewrite the body of your PhD dissertation draft after having spent two whole years on itTo find another dissertation supervisor after having worked with your original supervisor for three yearsTo change your dissertation topic after working on it for one year and having finished three chapters",
+   "q": "Based on the premise that “we are much more reluctant to walk away from an ongoing enterprise in which we have invested a lot than from one in which we have invested only a little,” which one of the following is the easiest to do?",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "To burn the first chapter of your PhD dissertation draft after having worked on it for a few weeks",
+    "To rewrite the body of your PhD dissertation draft after having spent two whole years on it",
+    "To find another dissertation supervisor after having worked with your original supervisor for three years",
+    "To change your dissertation topic after working on it for one year and having finished three chapters"
    ],
    "psg": "All of us know from experience that we are much more reluctant to walk away from an ongoing enterprise in which we have invested a lot than from one in which we have invested only a little. That is true of our investment in human relationships, in business projects, or in the stock market. It is true regardless of whether our investment is in the form of money, time, or effort. The same principle applies to parental investment in potential offspring. Even at the moment when an egg is fertilized by a sperm, the resulting fertilized embryo generally represents a greater investment for the female than for the male, because in most animal species the egg is much larger than the sperm. While both eggs and sperms contain chromosomes, the egg in addition must contain enough nutrients and metabolic machinery to support the embryo’s further development for some time, at least until the embryo can start feeding itself. Sperms, in contrast, need contain only a flagellar motor and sufficient energy to drive that motor and support swimming for at most a few days. As a result, a mature human egg has roughly one million times the mass of the sperm that fertilizes it. Hence a fertilized embryo, viewed simply as an early-stage construction project, represents an utterly trivial investment of its father’s body mass compared to its mother’s. But, that doesn’t mean the female has automatically lost the game of chicken before the moment of conception. Along with the one sperm that fertilized the egg, the male may have produced several hundred million other sperms in the ejaculation, so that his total investment may be not dissimilar to the female.",
-   "needfig": true,
-   "fig": "img/q/104120_201_0202_38.webp",
    "a": 0,
    "exp": "✅ (A) 依「投入越少越容易放棄」的前提，只花幾週寫的論文第一章投入最少，燒掉它最容易。\n❌ (B) 已投入整整兩年，重寫論文主體最難割捨。\n❌ (C) 與原指導教授合作已三年，投入很多，換指導教授不容易。\n❌ (D) 已做一年並完成三章，投入多，換題目也不容易。\n📚 出處：英文閱讀—推論應用（沉沒成本概念）"
   },

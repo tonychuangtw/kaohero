@@ -524,16 +524,14 @@ window.APP_EXAM_PAPERS['chu-105-1-e018'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "二元樹（binary tree）之後序（postfix order）追蹤結果為：A、B、C、D、E、F、G、H，則其樹根（root）為何？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "A",
+    "B",
+    "E",
+    "H"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/105010_509_0701_37.webp",
    "exp": "✅ (D) 後序追蹤的順序是「左子樹→右子樹→樹根」，樹根一定被排在整個序列的最後，所以 A、B、C、D、E、F、G、H 中的 H 就是樹根。\n❌ (A) A 是後序序列的第一個節點，通常是最左下方的葉節點。\n❌ (B) B 排在第二個位置，同樣不可能是樹根。\n❌ (C) E 位於序列中間，只能是某棵子樹裡的節點。\n📚 出處：資料結構．二元樹追蹤（前序／中序／後序）"
   },
   {
@@ -651,16 +649,14 @@ window.APP_EXAM_PAPERS['chu-105-1-e018'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "在一個空堆疊（empty stack）中，依序執行以下指令：Push(A)、Pop、Push(B)、Push(C)、Pop、Push(D)、Push(E)、Pop，試問在最頂端的元素（the top element）為何？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "A",
+    "B",
+    "C",
+    "D"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/105010_509_0701_46.webp",
    "exp": "✅ (D) 依序追蹤堆疊：Push(A) 後 Pop 取出 A 變空；Push(B)、Push(C) 後 Pop 取出最後進入的 C，剩 [B]；Push(D)、Push(E) 後 Pop 取出 E，剩 [B, D]，最頂端因此是 D。\n❌ (A) A 在第一次 Pop 時就已被取出。\n❌ (B) B 仍留在堆疊中，但位置在底部而非頂端。\n❌ (C) C 已被第二次 Pop 取出。\n📚 出處：資料結構．堆疊（Stack，後進先出）"
   },
   {

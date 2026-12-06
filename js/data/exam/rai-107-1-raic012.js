@@ -174,16 +174,14 @@ window.APP_EXAM_PAPERS['rai-107-1-raic012'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "斜角滾珠軸承之接觸角符號有三種，分別為 A、B、C，各有其接觸角範圍，若按其可承受的推力荷重排序，由大至小，分別為：",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "A>B>C",
+    "C>B>A",
+    "B>A>C",
+    "C>A>B"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/107070_906_2004_12.webp",
    "exp": "✅ (C) 同尺寸、同條件下，接觸角越大，軸承承受軸向推力的能力越高。B、A、C 的代表角度依序為 40°、30°、15°，故 B＞A＞C。\n❌ (A) A 的接觸角小於 B，推力承載能力應排在 B 之後。\n❌ (B) C 的接觸角最小，推力承載能力應排最後。\n❌ (D) 此排列將接觸角最小的 C 排首位、最大的 B 排末位，順序相反。\n📚 出處：[NSK《Bearing and Linear Replacement Guide》「Angular Contact Ball Bearings」](https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Bearing-and-Linear-Replacement-Guide.pdf)"
   },
   {

@@ -145,16 +145,14 @@ window.APP_EXAM_PAPERS['chu-108-1-e014'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "殊價財（merit goods）理論，是下列那一位學者所提出的？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "布坎南（J. Buchanan）",
+    "克拉奇（E. Clarke）",
+    "馬斯葛雷夫（R. A. Musgrave）",
+    "亞羅（K. Arrow）"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/108010_506_0503_10.webp",
    "exp": "✅ (C) 殊價財（merit goods）概念由馬斯葛雷夫（R. A. Musgrave）提出，指政府基於社會價值判斷認為應多消費而予以干預的財貨（如義務教育、疫苗）。\n❌ (A) 布坎南以公共選擇理論與俱樂部財理論著稱。\n❌ (B) 克拉奇以克拉克稅（誘因相容的公共財表態機制）聞名。\n❌ (D) 亞羅提出不可能定理。\n📚 出處：Musgrave, R. A.《The Theory of Public Finance》；本題圖檔選項"
   },
   {

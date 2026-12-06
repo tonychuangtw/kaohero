@@ -91,15 +91,13 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Apa arti dari peribahasa “ Ada rupa ada harga”?Harga barang tidak sesuai dengan kualitas barang. Harga barang lebih tinggi dari kualitas barang.Harga barang sesuai dengan kualitas barang. ＿＿＿ Kualitas barang lebih rendah dari harga barang.",
+   "q": "Apa arti dari peribahasa “ Ada rupa ada harga”?",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Harga barang tidak sesuai dengan kualitas barang.",
+    "Harga barang lebih tinggi dari kualitas barang.",
+    "Harga barang sesuai dengan kualitas barang.",
+    "Kualitas barang lebih rendah dari harga barang."
    ],
-   "needfig": true,
-   "fig": "img/q/105040_412_0417_6.webp",
    "a": 2,
    "exp": "✅ (C) 諺語「Ada rupa ada harga」字面是「有樣子就有價錢」，即一分錢一分貨，故選「商品價格與商品品質相符」。\n❌ (A) 「價格與品質不符」正好與諺語相反。\n❌ (B) 「價格高於品質」是買貴了，諺語並無此貶義。\n❌ (D) 「品質低於價格」同樣指不划算，與一分錢一分貨的原意不合。\n📚 出處：印尼諺語（peribahasa）Ada rupa ada harga"
   },

@@ -71,16 +71,14 @@ window.APP_EXAM_PAPERS['psy-106-2-psya001'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "下列那位心理學家設立第一個心理學實驗室？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Edward B. Titchener",
+    "William James",
+    "Wilhelm M. Wundt",
+    "Max Wertheimer"
    ],
-   "a": 2,
-   "needfig": true,
-   "fig": "img/q/106110_104_0301_5.webp"
+   "a": 2
   },
   {
    "n": 6,
@@ -398,16 +396,14 @@ window.APP_EXAM_PAPERS['psy-106-2-psya001'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "智商的定義為：",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "心智年齡",
+    "（生理年齡／心智年齡）×100",
+    "大腦年齡",
+    "（心智年齡／生理年齡）×100"
    ],
-   "a": 3,
-   "needfig": true,
-   "fig": "img/q/106110_104_0301_30.webp"
+   "a": 3
   },
   {
    "n": 31,

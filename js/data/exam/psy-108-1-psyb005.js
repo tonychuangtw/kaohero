@@ -214,16 +214,14 @@ window.APP_EXAM_PAPERS['psy-108-1-psyb005'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "某公司年終考績分成 A、B、C，D 四等，並規定各部門主管評定該部門員工年終考績時，考績 A等的員工總數不得超過該部門員工總人數的 20%。此規定可避免各部門主管評估員工考績時，出現下列何種現象？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "月暈偏誤（halo error）",
+    "仁慈偏誤（leniency error）",
+    "文化偏誤（culture bias error）",
+    "趨中偏誤（central tendency error）"
    ],
-   "a": 1,
-   "needfig": true,
-   "fig": "img/q/108020_105_0405_16.webp"
+   "a": 1
   },
   {
    "n": 17,

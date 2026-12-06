@@ -19,16 +19,14 @@ window.APP_EXAM_PAPERS['psy-104-2-psya001'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "從研究觀點角度來看，下列何者與其他三者不同？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Edward C. Tolman",
+    "Edward L. Thorndike",
+    "John B. Watson",
+    "Burrhus F. Skinner"
    ],
-   "a": 0,
-   "needfig": true,
-   "fig": "img/q/104100_104_0301_1.webp"
+   "a": 0
   },
   {
    "n": 2,

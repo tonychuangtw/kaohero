@@ -162,16 +162,14 @@ window.APP_EXAM_PAPERS['psy-106-1-psya005'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "「utilization behaviour」這個臨床現象，最早是由下列那位學者所提出？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "J. Babinski",
+    "A.R. Luria",
+    "F. Lhermitte",
+    "H. Liepmann"
    ],
-   "a": 2,
-   "needfig": true,
-   "fig": "img/q/106030_104_0305_12.webp"
+   "a": 2
   },
   {
    "n": 13,

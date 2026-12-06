@@ -75,16 +75,14 @@ window.APP_EXAM_PAPERS['gao-112-1-p014'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "政府並非良善之公共財提供者，而是利用財政幻覺與選民的無知，進而極大化歲出，造成公共支出過度擴張。以上巨靈假說（Leviathan hypothesis）論述係由下列那些學者提出？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "布瑞南與布坎南（G. Brennan and J. Buchanan）",
+    "柯列特與漢格（W. Corlett and D. Hague）",
+    "丁波與寇斯（C. Tiebout and R. Coase）",
+    "柯列特與寇斯（W. Corlett and R. Coase）"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/112090_412_1007_5.webp",
    "exp": "✅ (A) 巨靈假說由布瑞南與布坎南於《課稅權力》（The Power to Tax, 1980）提出，視政府為追求歲入極大化的巨靈。\n❌ (B) 柯列特與漢格提出的是最適商品稅的柯列特—漢格法則。\n❌ (C) 丁波提出用腳投票模型，寇斯提出寇斯定理。\n❌ (D) 兩人的理論均與巨靈假說無關。\n📚 出處：Brennan & Buchanan 的 Leviathan hypothesis"
   },
   {

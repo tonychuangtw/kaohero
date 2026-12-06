@@ -19,15 +19,13 @@ window.APP_EXAM_PAPERS['dtt-110-2-dtt1'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列何者與顴骨形成顴骨弓（zygomatic arch）？A.枕骨（occipital bone）B.上顎骨（maxilla） C.蝶骨（sphenoid bone）D.顳骨（temporal bone）",
+   "q": "下列何者與顴骨形成顴骨弓（zygomatic arch）？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "枕骨（occipital bone）",
+    "上顎骨（maxilla）",
+    "蝶骨（sphenoid bone）",
+    "顳骨（temporal bone）"
    ],
-   "needfig": true,
-   "fig": "img/q/110111_111_1001_1.webp",
    "a": 3,
    "exp": "✅ (D) 顳骨的顴突向前延伸，與顴骨向後伸出的顳突相接，形成顴骨弓。\n❌ (A) 枕骨位於顱骨後下方，參與形成顱底。\n❌ (B) 上顎骨雖與顴骨相接，但兩者的接合處位於顴骨弓前方。\n❌ (C) 蝶骨大翼與顴骨共同構成眼眶外側壁，未參與形成顴骨弓。\n📚 出處：顱骨解剖學〈顴骨、顳骨與顴骨弓〉"
   },

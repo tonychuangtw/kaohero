@@ -769,15 +769,13 @@ window.APP_EXAM_PAPERS['tou-104-1-d001'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "搭機旅客的託運行李遭到損害或遺失，應填具下列何種表格？CPR（Cardiopulmonary Resuscitation） ＿＿＿ PNR（Passenger Name Record）PIR（Property Irregularity Report） VAT（Value Added Tax）",
+   "q": "搭機旅客的託運行李遭到損害或遺失，應填具下列何種表格？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "CPR（Cardiopulmonary Resuscitation）",
+    "PNR（Passenger Name Record）",
+    "PIR（Property Irregularity Report）",
+    "VAT（Value Added Tax）"
    ],
-   "needfig": true,
-   "fig": "img/q/104040_401_0102_48.webp",
    "a": 2,
    "exp": "✅ (C) 託運行李延誤、破損或遺失時，旅客應在機場的行李組（Baggage Service）填具 PIR（Property Irregularity Report，行李事故報告書），作為航空公司查詢、賠償的憑據；一般須在提領行李當場或規定期限內辦理。\n❌ (A) CPR 是心肺復甦術，與行李無關。\n❌ (B) PNR 是航空訂位系統中的旅客訂位紀錄，記載行程、姓名與聯絡資料。\n❌ (D) VAT 是加值型營業稅，與退稅有關而非行李理賠。\n📚 出處：航空客運—行李事故處理（PIR）；華沙／蒙特婁公約行李賠償程序"
   },
@@ -912,15 +910,13 @@ window.APP_EXAM_PAPERS['tou-104-1-d001'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是有關「禮儀」的英文名稱？Etiquette Courtesy ＿＿＿ Formality ＿＿＿ Behavior",
+   "q": "下列何者不是有關「禮儀」的英文名稱？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Etiquette",
+    "Courtesy",
+    "Formality",
+    "Behavior"
    ],
-   "needfig": true,
-   "fig": "img/q/104040_401_0102_58.webp",
    "a": 3,
    "exp": "✅ (D) Behavior 是「行為、舉止」的中性用語，只描述一個人做了什麼，不帶有禮節規範的意涵，因此不是「禮儀」的英文名稱。\n❌ (A) Etiquette 指禮儀、禮節，是最標準的對應字，如 business etiquette（商務禮儀）。\n❌ (B) Courtesy 指禮貌、謙恭有禮的態度與言行，屬禮儀範疇。\n❌ (C) Formality 指正式的禮節與儀式性規矩，如 diplomatic formalities（外交禮節）。\n📚 出處：國際禮儀—禮儀相關英文用語（etiquette、courtesy、protocol、formality）"
   },

@@ -173,16 +173,14 @@ window.APP_EXAM_PAPERS['gao-106-1-p021'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "資訊素養（information literacy）這個名詞是在 1974 年，由下列何者提出？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Carol C. Kuhlthau",
+    "Paul G. Zurkowski",
+    "Mike Eisenberg",
+    "Patricia Breivikl"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/106090_426_0318_12.webp",
    "exp": "✅ (B) 「資訊素養」一詞係 Paul G. Zurkowski 於 1974 年首先提出。\n❌ (A) Kuhlthau 以資訊尋求歷程模式著稱。\n❌ (C) Eisenberg 提出 Big6 技能模式。\n❌ (D) Breivik 推動高等教育的資訊素養教育。\n📚 出處：圖書資訊學－資訊素養的起源。"
   },
   {

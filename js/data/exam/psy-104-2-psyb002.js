@@ -272,16 +272,14 @@ window.APP_EXAM_PAPERS['psy-104-2-psyb002'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "運用角色理論於劇場，以看清自己與別人之關係並產生治療的是下列那一位學者的觀點？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "F. S. Perls",
+    "J. L. Moreno",
+    "V. Frankl",
+    "C.Whitaker"
    ],
-   "a": 1,
-   "needfig": true,
-   "fig": "img/q/104100_105_0402_20.webp"
+   "a": 1
   },
   {
    "n": 21,

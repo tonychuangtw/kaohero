@@ -271,15 +271,13 @@ window.APP_EXAM_PAPERS['loc-103-1-b014'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "工廠排放廢水污染河川。下列那一項與解決此污染事件的手段無關？寇斯定理（Coase Theorem） ＿＿＿ 皮古稅（Pigouvian Tax）外部成本內生化（Internalization of external cost） 雷姆西法則（Ramsey Rule）",
+   "q": "工廠排放廢水污染河川。下列那一項與解決此污染事件的手段無關？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "寇斯定理（Coase Theorem）",
+    "皮古稅（Pigouvian Tax）",
+    "外部成本內生化（Internalization of external cost）",
+    "雷姆西法則（Ramsey Rule）"
    ],
-   "needfig": true,
-   "fig": "img/q/103180_412_1014_19.webp",
    "a": 3,
    "exp": "✅ (D) 雷姆西法則處理的是最適商品稅如何使超額負擔最小，與矯正污染外部性的手段無關。\n❌ (A) 寇斯定理主張在交易成本低且產權明確時，當事人協商即可解決外部性。\n❌ (B) 皮古稅對污染者課稅以內部化外部成本。\n❌ (C) 外部成本內生化正是解決污染問題的核心概念。\n📚 出處：外部性的矯正手段"
   },

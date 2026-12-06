@@ -103,16 +103,14 @@ window.APP_EXAM_PAPERS['gao-102-1-p021'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "層面（facet）分類法是由那位大師所提出？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Shiyali Ramamrita Ranganathan",
+    "William A. Katz",
+    "John Dewey",
+    "Jesse Hauk Shera"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/102090_422_1103_7.webp",
    "exp": "✅ (A) 印度圖書館學家阮岡納贊提出層面分類法，並據以編製冒號分類法。\n❌ (B) 卡茲以參考服務的著作聞名。\n❌ (C) 杜威提出的是十進分類法。\n❌ (D) 謝拉以社會知識論的研究著稱。\n📚 出處：圖書館學－層面分類法。"
   },
   {

@@ -214,15 +214,13 @@ window.APP_EXAM_PAPERS['slp-112-2-slp3'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "進行幼兒園語言發展篩檢時，請照顧者填寫衛生局提供的兒童發展檢核表，以了解兒童是否已發展出某項語言能力，如：是否已經出現五十個表達性詞彙、是否能主動用至少一種句型問問題。此類檢核表屬於何種評估方式？A.效標參照評量（criterion-referenced assessment）B.生態評量（ecological assessment）C.常模參照測驗（norm-referenced assessment） D.動態評量（dynamic assessment）",
+   "q": "進行幼兒園語言發展篩檢時，請照顧者填寫衛生局提供的兒童發展檢核表，以了解兒童是否已發展出某項語言能力，如：是否已經出現五十個表達性詞彙、是否能主動用至少一種句型問問題。此類檢核表屬於何種評估方式？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "效標參照評量（criterion-referenced assessment）",
+    "生態評量（ecological assessment）",
+    "常模參照測驗（norm-referenced assessment）",
+    "動態評量（dynamic assessment）"
    ],
-   "needfig": true,
-   "fig": "img/q/112110_105_0503_15.webp",
    "a": 0,
    "exp": "✅ (A) 「能表達五十個詞」及「能主動用至少一種句型提問」都是預先訂好的效標。照顧者逐項勾選孩子是否達成，即為效標參照評量。\n❌ (B) 生態評量關注孩子在特定生活情境中的溝通需求與表現；由照顧者填表不足以判定為生態評量。\n❌ (C) 常模參照測驗須與同齡常模比較，例如換算百分等級。\n❌ (D) 動態評量會觀察孩子接受提示或教學後的改變。\n📚 出處：語言評估中的效標參照、常模參照與動態評量"
   },

@@ -47,16 +47,14 @@ window.APP_EXAM_PAPERS['gao-111-1-p003'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "古立克（L. H. Gulick）以「POSDCORB」來說明行政管理的七大項工作，提供員工培訓主要屬於下列那一項工作的內涵？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "P",
+    "O",
+    "S",
+    "D"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/111090_401_0302_3.webp",
    "exp": "✅ (C) POSDCORB 中的 S 代表 Staffing（人事），內容包括員工的甄補、培訓與維持良好工作條件，故提供員工培訓屬之。\n❌ (A) P 為 Planning（計畫）。\n❌ (B) O 為 Organizing（組織）。\n❌ (D) D 為 Directing（指揮）。\n📚 出處：Gulick & Urwick—POSDCORB。"
   },
   {
@@ -161,15 +159,13 @@ window.APP_EXAM_PAPERS['gao-111-1-p003'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "政府公營事業的民營化有許多種類別，下列何者不屬之？A.撤資（divestment） B.委託授權（delegation）C.替代（displacement） D.融資（financing）",
+   "q": "政府公營事業的民營化有許多種類別，下列何者不屬之？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "撤資（divestment）",
+    "委託授權（delegation）",
+    "替代（displacement）",
+    "融資（financing）"
    ],
-   "needfig": true,
-   "fig": "img/q/111090_401_0302_11.webp",
    "a": 3,
    "exp": "✅ (D) 民營化的類型依 Savas 分為撤資、委託（授權）與替代三大類，「融資」是取得資金的方式，不屬民營化類別。\n❌ (A) 撤資（divestment）指出售或無償移轉公營事業。\n❌ (B) 委託授權（delegation）指以簽約外包、特許、補助等方式交由民間提供。\n❌ (C) 替代（displacement）指政府退出後由市場或志願部門自然遞補。\n📚 出處：Savas—民營化的三大類型。"
   },

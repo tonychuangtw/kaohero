@@ -266,16 +266,14 @@ window.APP_EXAM_PAPERS['psy-102-1-psya003'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "臨床心理學發韌於 1896 年，首先由誰在美國賓州大學建立心理門診開始？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "C. Rogers",
+    "W. James",
+    "L. Witmer",
+    "A. Maslow"
    ],
-   "a": 2,
-   "needfig": true,
-   "fig": "img/q/102030_107_0403_20.webp"
+   "a": 2
   },
   {
    "n": 21,

@@ -103,16 +103,14 @@ window.APP_EXAM_PAPERS['loc-107-1-c016'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "公共支出成長理論中的位移效果（displacement effect），係由下列何位學者提出？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "雷姆斯和雅羅（F. Ramsey & K. Arrow）",
+    "皮寇克和魏斯曼（A. Peacock & J. Wiseman）",
+    "貝克和華格納（G. Becker & A. Wagner）",
+    "薩穆爾遜（P. Samuelson）"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/107190_506_1608_7.webp",
    "exp": "✅ (B) 位移效果由皮寇克與魏斯曼提出，指戰爭等劇變使公共支出跳升後不再回到原水準。\n❌ (A) 雷姆斯研究最適課稅，雅羅提出不可能定理。\n❌ (C) 貝克研究人力資本與犯罪經濟學，華格納提出公共支出成長法則。\n❌ (D) 薩穆爾遜提出公共財的最適供給條件。\n📚 出處：Peacock 與 Wiseman 的位移效果。"
   },
   {

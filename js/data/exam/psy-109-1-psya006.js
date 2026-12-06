@@ -461,15 +461,13 @@ window.APP_EXAM_PAPERS['psy-109-1-psya006'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "目前研究發現，有某些因應（coping）方法可能是較重要的、有為的（promising），這些方法與心理上或健康上的結果（psychological and health outcomes）有關，下列何者不屬於這些因應方法？A.投入正向情緒（engaging positive emotion） ＿＿＿ B.尋找益處或意義（finding benefit or meaning）C.投入情緒趨近（engaging in emotional approach）D.將壓力源同化（assimilation to a stressor）",
+   "q": "目前研究發現，有某些因應（coping）方法可能是較重要的、有為的（promising），這些方法與心理上或健康上的結果（psychological and health outcomes）有關，下列何者不屬於這些因應方法？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "投入正向情緒（engaging positive emotion）",
+    "尋找益處或意義（finding benefit or meaning）",
+    "投入情緒趨近（engaging in emotional approach）",
+    "將壓力源同化（assimilation to a stressor）"
    ],
-   "needfig": true,
-   "fig": "img/q/109030_104_0306_35.webp",
    "a": 3
   },
   {

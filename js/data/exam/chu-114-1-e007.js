@@ -89,16 +89,14 @@ window.APP_EXAM_PAPERS['chu-114-1-e007'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "下列那一位學者提出「原初立場」（original position）及「無知之幕」（veil of ignorance）作為選擇正義原則的方式？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "約翰・羅爾斯（John Rwals）",
+    "湯馬斯・H・馬歇爾（Thomas Humphrey Marshall）",
+    "弗里德里希・海耶克（Friedrich A. Hayek）",
+    "理查德・提特姆斯（Richard Morris Titmuss）"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/114010_505_0401_6.webp",
    "exp": "✅ (A) 以「原初立場」與「無知之幕」推導正義原則者為羅爾斯。\n❌ (B) 馬歇爾提出的是公民權的三階段發展。\n❌ (C) 海耶克主張自由市場，反對重分配式的社會正義。\n❌ (D) 提特姆斯以社會政策的三模型與禮物關係著稱。\n📚 出處：社政法規．社會福利理論／正義理論"
   },
   {

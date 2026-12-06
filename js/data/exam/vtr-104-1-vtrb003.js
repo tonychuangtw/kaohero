@@ -19,16 +19,14 @@ window.APP_EXAM_PAPERS['vtr-104-1-vtrb003'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "權威的接受論（acceptance theory of authority）是那一位學者最早提出？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "賽蒙（Herbert A. Simon）",
+    "丹哈特（Robert B. Denhardt）",
+    "巴納德（Chester I. Barnard）",
+    "哈蒙（Michael M. Harmon）"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/104070_141_0302_1.webp",
    "exp": "✅ (C) 巴納德最早提出權威接受論。主管下達命令後，部屬理解並接受命令，命令才對部屬具有權威。\n❌ (A) 賽蒙承接巴納德的觀點，並以有限理性解釋行政決策，並非此說的首倡者。\n❌ (B) 丹哈特倡議新公共服務，重視公民參與及公共利益。\n❌ (D) 哈蒙以行動理論探討行政人員如何理解情境並採取行動。\n📚 出處：巴納德《經理人員的職能》第十二章〈權威理論〉"
   },
   {

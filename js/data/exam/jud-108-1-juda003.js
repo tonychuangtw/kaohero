@@ -553,16 +553,14 @@ window.APP_EXAM_PAPERS['jud-108-1-juda003'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Why does the author use the phrase “by the same token” in Paragraph 2?To imply that the example given before is to offer an opposite view.To introduce an instance which is true for the same reason that was given previously.To add another case which is more important than what was said and to correct it.To indicate that what is said is partly true in spite of the thing that has happened.",
+   "q": "Why does the author use the phrase “by the same token” in Paragraph 2?",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "To imply that the example given before is to offer an opposite view.",
+    "To introduce an instance which is true for the same reason that was given previously.",
+    "To add another case which is more important than what was said and to correct it.",
+    "To indicate that what is said is partly true in spite of the thing that has happened."
    ],
    "psg": "One of the biggest ideas to hit the political world in recent years is that politics is increasingly defined by the division between open and closed, rather than left and right. Openness means support for both economic openness (welcoming immigration and free trade) and the cultural sort (embracing ethnic and sexual minorities). Closedness means the opposite. The most obvious problem with the open-closed theory is that the divide is so slippery. Few people support entirely open societies—it would be unreasonable to allow Ebola victims to cross borders unimpeded. By the same token, few people advocate becoming a hermit kingdom like North Korea. Nor are open and closed necessarily opposites. Having a strong border can make people more open, by giving them a sense that they can manage openness. Historically, most of the world’s great centers of commerce have been walled cities. Constantinople, the crossroads between east and west, boasted not just a formidable wall but an outer and inner harbor. 60340、60440 There is a better explanation of political polarization than the open-closed split. It is the gap between exam-passers and exam-flunkers. Qualifications grant access to a world that is protected from the downside of globalization. You can get a job with a superstar company that has constructed moats and drawbridges to protect itself, or with a middle-class guild that provides job security, or with the state bureaucracy. Failing exams casts you down into an unpredictable world of cut-throat competition. Exam-passers combine a common ability to manage the downside of globalization with a common outlook that binds them together and legitimizes their disdain for rival tribes. Exam-flunkers, meanwhile, are united by anger at the elitists who claim to be open as long as their jobs are protected. They are increasingly willing to bring the system crashing down. Talking about open v closed is a double error. It obscures the deeper forces dividing the world, and spares winners by playing down the legitimate concerns of losers.",
-   "needfig": true,
-   "fig": "img/q/108130_401_0202_37.webp",
    "a": 1,
    "exp": "✅ (B) by the same token 意為「同理、基於同樣理由」，前面說很少人支持完全開放，接著同理推出很少人主張像北韓那樣封閉，兩例同樣說明立場難以截然二分。\n❌ (A) 此片語用來引出同理的例子，不是提出相反觀點。\n❌ (C) 此片語不表示更重要的例子，也不是修正前述內容。\n❌ (D) 表示「儘管……仍部分成立」應用 nevertheless 等讓步語，與此片語不同。\n📚 出處：英文閱讀測驗—轉承詞（by the same token 同理）"
   },
@@ -585,16 +583,14 @@ window.APP_EXAM_PAPERS['jud-108-1-juda003'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Why does the author mention “Constantinople” in Paragraph 2?To imply that having a strong border gives people a sense that they can be more open.To make readers doubt the boast the city once made of having a formidable wall.To suggest that the world’s great center of commerce was the crossroads and the harbor.To question whether a walled city necessarily means closedness.",
+   "q": "Why does the author mention “Constantinople” in Paragraph 2?",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "To imply that having a strong border gives people a sense that they can be more open.",
+    "To make readers doubt the boast the city once made of having a formidable wall.",
+    "To suggest that the world’s great center of commerce was the crossroads and the harbor.",
+    "To question whether a walled city necessarily means closedness."
    ],
    "psg": "One of the biggest ideas to hit the political world in recent years is that politics is increasingly defined by the division between open and closed, rather than left and right. Openness means support for both economic openness (welcoming immigration and free trade) and the cultural sort (embracing ethnic and sexual minorities). Closedness means the opposite. The most obvious problem with the open-closed theory is that the divide is so slippery. Few people support entirely open societies—it would be unreasonable to allow Ebola victims to cross borders unimpeded. By the same token, few people advocate becoming a hermit kingdom like North Korea. Nor are open and closed necessarily opposites. Having a strong border can make people more open, by giving them a sense that they can manage openness. Historically, most of the world’s great centers of commerce have been walled cities. Constantinople, the crossroads between east and west, boasted not just a formidable wall but an outer and inner harbor. 60340、60440 There is a better explanation of political polarization than the open-closed split. It is the gap between exam-passers and exam-flunkers. Qualifications grant access to a world that is protected from the downside of globalization. You can get a job with a superstar company that has constructed moats and drawbridges to protect itself, or with a middle-class guild that provides job security, or with the state bureaucracy. Failing exams casts you down into an unpredictable world of cut-throat competition. Exam-passers combine a common ability to manage the downside of globalization with a common outlook that binds them together and legitimizes their disdain for rival tribes. Exam-flunkers, meanwhile, are united by anger at the elitists who claim to be open as long as their jobs are protected. They are increasingly willing to bring the system crashing down. Talking about open v closed is a double error. It obscures the deeper forces dividing the world, and spares winners by playing down the legitimate concerns of losers.",
-   "needfig": true,
-   "fig": "img/q/108130_401_0202_39.webp",
    "a": 3,
    "exp": "✅ (D) 作者前面說開放與封閉未必對立，接著指出歷史上偉大商業中心多為有城牆的城市，以君士坦丁堡為例：既有堅固城牆，卻是東西方交會的開放樞紐，藉此質疑有城牆就等於封閉。\n❌ (A) 「強大邊界讓人覺得能掌控開放」是前一句的論點，君士坦丁堡的例子直接用來挑戰「城牆＝封閉」，選項較偏離舉例目的。\n❌ (B) 作者並未要讀者懷疑該城擁有堅固城牆的說法。\n❌ (C) 作者重點不在說明商業中心是十字路口與港口，而在城牆與開放並存。\n📚 出處：英文閱讀測驗—舉例目的"
   },

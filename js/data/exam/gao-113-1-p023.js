@@ -370,15 +370,14 @@ window.APP_EXAM_PAPERS['gao-113-1-p023'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "考慮下列的 C 語言程式： int main(void) { char string[20]; scanf(\"%s\", &string); printf(\"%c\", string[5]+1); return 0; } 如果這個程式執行的時候輸入 TAIWAN，則其輸出為何？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "A",
+    "N",
+    "O",
+    "P"
    ],
    "a": 2,
-   "needfig": true,
    "fig": "img/q/113080_453_2604_26.webp",
    "exp": "✅ (C) 輸入 TAIWAN 後 string 的索引 0 至 5 依序為 T、A、I、W、A、N，故 string[5] 為 'N'，加 1 後的字元碼對應 'O'。\n❌ (A) 'A' 是 string[1] 或 string[4]。\n❌ (B) 'N' 是未加 1 前的原字元。\n❌ (D) 'P' 是再加 1 的結果。\n📚 出處：C 語言字元陣列索引與字元碼運算。"
   },

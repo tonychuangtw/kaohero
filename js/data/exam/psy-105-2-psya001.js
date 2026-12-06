@@ -363,16 +363,14 @@ window.APP_EXAM_PAPERS['psy-105-2-psya001'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "下列何位學者提出生態視覺理論（Theory of Ecological Optics）？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "J. Gibson",
+    "D. Broadbent",
+    "A. Allport",
+    "C. Cherry"
    ],
-   "a": 0,
-   "needfig": true,
-   "fig": "img/q/105090_104_0301_27.webp"
+   "a": 0
   },
   {
    "n": 28,

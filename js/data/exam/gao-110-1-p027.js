@@ -327,15 +327,13 @@ window.APP_EXAM_PAPERS['gao-110-1-p027'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "在物件導向程式設計中，下列特性何者可以達到資訊隱藏（Information Hiding）的目的？A.封裝（Encapsulation）B.識別（Identity） C.繼承（Inheritance） D.多型（Polymorphism）",
+   "q": "在物件導向程式設計中，下列特性何者可以達到資訊隱藏（Information Hiding）的目的？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "封裝（Encapsulation）",
+    "識別（Identity）",
+    "繼承（Inheritance）",
+    "多型（Polymorphism）"
    ],
-   "needfig": true,
-   "fig": "img/q/110090_451_1217_23.webp",
    "a": 0,
    "exp": "✅ (A) 封裝將資料與操作包裝於物件內，僅以公開介面對外，隱藏內部實作細節，正是資訊隱藏的手段。\n❌ (B) 識別指每個物件具有唯一的身分。\n❌ (C) 繼承著重於類別間屬性與行為的重用。\n❌ (D) 多型指同一介面在不同型別上有不同實作。\n📚 出處：物件導向程式設計－封裝與資訊隱藏。"
   },

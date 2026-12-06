@@ -33,15 +33,13 @@ window.APP_EXAM_PAPERS['soc-103-2-s005'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "未曾探索價值，未對重要價值做出承諾的青少年，其自我認定是下列選項的那一種？認同迷失（認定擴散，identity diffusion） 未定（認定延期償付，moratorium）閉鎖（認定喪失主權，foreclosure） 認同達成（identity achievement）",
+   "q": "未曾探索價值，未對重要價值做出承諾的青少年，其自我認定是下列選項的那一種？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "認同迷失（認定擴散，identity diffusion）",
+    "未定（認定延期償付，moratorium）",
+    "閉鎖（認定喪失主權，foreclosure）",
+    "認同達成（identity achievement）"
    ],
-   "needfig": true,
-   "fig": "img/q/103100_110_0605_2.webp",
    "a": 0,
    "exp": "✅ (A) 馬西亞（Marcia）依「是否經歷探索（危機）」與「是否做出承諾」分四種認定狀態；既未探索也未承諾者為認同迷失（認定擴散）。\n❌ (B) 未定（延期償付）是正在探索、尚未做出承諾。\n❌ (C) 閉鎖（早閉）是未經探索，就直接接受父母或權威的價值而做出承諾。\n❌ (D) 認同達成是經過探索後做出承諾，為最成熟的狀態。\n📚 出處：人類行為與社會環境－青少年期：馬西亞自我認定狀態（Identity Status）"
   },

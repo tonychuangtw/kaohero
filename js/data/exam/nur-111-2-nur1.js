@@ -131,15 +131,13 @@ window.APP_EXAM_PAPERS['nur-111-2-nur1'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是由勃起組織（erectile tissue）構成，與男性的陰莖（penis）有相似的構造，受刺激時會充血勃起？A.陰阜（mons pubis） B.陰蒂（clitoris） C.大陰唇（labia majora）D.小陰唇（labia minora）",
+   "q": "下列何者是由勃起組織（erectile tissue）構成，與男性的陰莖（penis）有相似的構造，受刺激時會充血勃起？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "陰阜（mons pubis）",
+    "陰蒂（clitoris）",
+    "大陰唇（labia majora）",
+    "小陰唇（labia minora）"
    ],
-   "needfig": true,
-   "fig": "img/q/111110_104_0301_9.webp",
    "a": 1,
    "exp": "✅ (B) 陰蒂由海綿狀勃起組織構成，與陰莖同源，受刺激時會充血勃起。\n❌ (A) 陰阜是恥骨聯合前方的脂肪墊。\n❌ (C) 大陰唇與男性陰囊同源，主要為脂肪與皮膚。\n❌ (D) 小陰唇為無毛的皮膚皺襞，不含勃起組織。\n📚 出處：解剖學（女性外生殖器）"
   },

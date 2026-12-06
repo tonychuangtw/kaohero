@@ -525,16 +525,14 @@ window.APP_EXAM_PAPERS['chu-103-1-e025'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "下列那一位分類學者沒有建置過分類表？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "卡特（C. A. Cutter）",
+    "胡爾梅（E. W. Hulme）",
+    "布朗（J. D. Brown）",
+    "布利斯（H. E. Bliss）"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/103010_512_0404_37.webp",
    "exp": "✅ (B) 胡爾梅（E. W. Hulme）以提出「文獻保證原則」（literary warrant）著稱，主張類目應依實際出版文獻的多寡設立，他本人並未編製任何分類表。\n❌ (A) 卡特編有展開分類法（Expansive Classification），並創著者號碼表。\n❌ (C) 布朗編有主題分類法（Subject Classification）。\n❌ (D) 布利斯編有書目分類法（Bibliographic Classification, BC）。\n📚 出處：西洋圖書分類法／分類學者與其分類表"
   },
   {

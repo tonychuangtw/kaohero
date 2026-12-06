@@ -33,16 +33,14 @@ window.APP_EXAM_PAPERS['gao-105-1-p023'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "資料表Ｒ有 5 個屬性 A、B、C、D、E，包含功能相依（functional dependencies）：A→B、BC→E、ED→A。下列何者不是 R 的候選鍵（candidate key）？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "ACD",
+    "CDE",
+    "BCD",
+    "ADE"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/105080_442_1604_2.webp",
    "exp": "✅ (D) ADE 的閉包為 ABDE，無法推導出 C，不是超鍵，自然也不是候選鍵。\n❌ (A) ACD 可推得 B 與 E，且任一真子集皆不足，為候選鍵。\n❌ (B) CDE 可經 ED→A、A→B 推得全部屬性，為候選鍵。\n❌ (C) BCD 可經 BC→E、ED→A 推得全部屬性，為候選鍵。\n📚 出處：資料庫系統－函數相依與候選鍵。"
   },
   {

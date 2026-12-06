@@ -47,16 +47,14 @@ window.APP_EXAM_PAPERS['soc-111-1-s002'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "有關社會政策的制定模式有理性途徑、政治途徑及漸進途徑等不同類型，其中提出漸進途徑的學者，下列何者正確？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "A. Etzioni",
+    "A. Wildavsky",
+    "C. E. Lindblom",
+    "H. A. Simon"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/111030_105_0404_3.webp",
    "exp": "✅ (C) 正確。C. E. Lindblom 提出漸進途徑（incrementalism，「漸進調適」或「蒙混過關的科學」），認為決策者受限於資訊與時間，只能在既有政策上做小幅修正。\n❌ (A) A. Etzioni 提出綜合掃描途徑（mixed scanning），折衷理性與漸進兩者。\n❌ (B) A. Wildavsky 以預算政治研究著稱，強調政策是政治協商過程，並非漸進途徑的提出者。\n❌ (D) H. A. Simon 提出有限理性（bounded rationality）與滿意決策，屬理性途徑的修正。\n📚 出處：社會政策與社會立法—社會政策制定模式：理性、漸進與綜合掃描途徑"
   },
   {

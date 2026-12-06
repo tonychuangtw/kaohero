@@ -303,16 +303,14 @@ window.APP_EXAM_PAPERS['pol-112-1-c023'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "有關犯罪學實證學派代表人物 C. Lombroso 提出其天生犯罪人之主張的時代背景，下列何者錯誤？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "當時在德國已有醫生 F. Gall 首創「骨相學」（Phrenologie），指出頭蓋骨的構造與犯罪行為具有相當程度之關係",
+    "當時在法國已有E. Durkheim 提出「亂迷理論」（Anomie Theory），指出犯罪是社會的正常現象",
+    "當時英國社會極為推崇 C. Darwin 所提出的「進化論」（Evolution Theory），認為人類是從猿猴演化而來",
+    "法國社會學之父 A. Comte 曾謂：「沒有實證研究方法，即沒有社會現象的真實知識」（There could be no real knowledge of social phenomena unless it was based on a positive approach）之論述，影響 C. Lombroso 的學說甚鉅"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/112070_401_1401_21.webp",
    "exp": "✅ (B) 本題問時代背景何者錯誤。Lombroso 於 1876 年出版《犯罪人論》提出天生犯罪人說，而 Durkheim 的亂迷概念要到 1893 年《社會分工論》與 1897 年《自殺論》才提出，時間在後，不可能是 Lombroso 立說「當時已有」的背景，故本項錯誤。\n❌ (A) Gall 於十九世紀初首創骨相學，主張頭蓋骨形狀反映心智與犯罪傾向，確為 Lombroso 生理決定論的先聲，敘述正確。\n❌ (C) Darwin 於 1859 年發表進化論，其人類由低等生物演化而來的觀點，直接啟發 Lombroso 的隔代遺傳（返祖）主張，敘述正確。\n❌ (D) Comte 的實證主義強調唯有實證方法才能獲得社會現象的真實知識，是實證學派方法論的源頭，對 Lombroso 影響甚鉅，敘述正確。\n📚 出處：實證學派之時代背景——Comte 實證主義、Gall 骨相學、Darwin 進化論與 Lombroso 天生犯罪人說。"
   },
   {

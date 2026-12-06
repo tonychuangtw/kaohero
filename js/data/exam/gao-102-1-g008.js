@@ -301,15 +301,13 @@ window.APP_EXAM_PAPERS['gao-102-1-g008'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列何者強調機會均等較所得分配相等為重要，以實現社會正義（justice）？A.羅爾斯（John Rawls）B.諾吉克（Robert Nozick）C.邊沁（Jeremy Bentham）D.柏瑞圖（Vilfredo Pareto）",
+   "q": "下列何者強調機會均等較所得分配相等為重要，以實現社會正義（justice）？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "羅爾斯（John Rawls）",
+    "諾吉克（Robert Nozick）",
+    "邊沁（Jeremy Bentham）",
+    "柏瑞圖（Vilfredo Pareto）"
    ],
-   "needfig": true,
-   "fig": "img/q/102090_317_1203_21.webp",
    "a": 1,
    "exp": "✅ (B) 諾吉克主張權利資格理論，重視取得過程的正當與機會的開放，而非結果的均等。\n❌ (A) 羅爾斯的差異原則關切最劣勢者的處境。\n❌ (C) 邊沁的效益主義追求最大多數的最大幸福。\n❌ (D) 柏瑞圖的準則只論效率不論分配。\n📚 出處：財政學－社會正義理論。"
   },

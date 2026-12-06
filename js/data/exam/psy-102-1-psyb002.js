@@ -318,16 +318,14 @@ window.APP_EXAM_PAPERS['psy-102-1-psyb002'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "下列那一位治療者提出「夢是人們破碎、未經統整的人格」的概念？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "S. Freud",
+    "F. Perls",
+    "A. Adler",
+    "J. Moreno"
    ],
-   "a": 1,
-   "needfig": true,
-   "fig": "img/q/102030_108_0408_24.webp"
+   "a": 1
   },
   {
    "n": 25,

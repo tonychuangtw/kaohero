@@ -370,19 +370,17 @@ window.APP_EXAM_PAPERS['chu-104-1-e014'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "社會安全制度最早是由誰所建立？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "普魯士首相俾斯麥（Otto von Bismarck）",
+    "英國首相邱吉爾（Winston Churchill）",
+    "美國總統胡佛（Herbert Hoover）",
+    "美國總統羅斯福（Franklin D. Roosevelt）"
    ],
    "a": 0,
    "alt": [
     3
-   ],
-   "needfig": true,
-   "fig": "img/q/104010_506_0503_26.webp"
+   ]
   },
   {
    "n": 27,

@@ -63,15 +63,13 @@ window.APP_EXAM_PAPERS['loc-103-1-a008'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "公共財之存在會造成消費者之搭便車（free riding）誘因，此乃因公共財不具下列何種特性？耗竭性（rivalry） 排他性（excludability） 利他性（altruism） 效率性（efficiency）",
+   "q": "公共財之存在會造成消費者之搭便車（free riding）誘因，此乃因公共財不具下列何種特性？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "耗竭性（rivalry）",
+    "排他性（excludability）",
+    "利他性（altruism）",
+    "效率性（efficiency）"
    ],
-   "needfig": true,
-   "fig": "img/q/103180_313_1012_4.webp",
    "a": 1,
    "exp": "✅ (B) 公共財不具排他性，無法排除未付費者享用，因而產生搭便車誘因。\n❌ (A) 非耗竭性（非敵對性）使增加一人消費不減損他人效用，與搭便車誘因不直接相關。\n❌ (C) 利他性不是公共財的界定特性。\n❌ (D) 效率性是資源配置的評價標準，非財貨特性。\n📚 出處：公共財的特性與搭便車問題"
   },

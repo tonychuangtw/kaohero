@@ -448,16 +448,14 @@ window.APP_EXAM_PAPERS['psy-108-2-psya005'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "「病患需要去學習成人型式的溝通且洞察過去扮演的角色在目前問題中的影響」，該論點是那位精神分析學派大師提出？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "S. Freud",
+    "H. S. Sullivan",
+    "F. Fromm-Reichmann",
+    "C. G. Jung"
    ],
-   "a": 1,
-   "needfig": true,
-   "fig": "img/q/108110_104_0305_34.webp"
+   "a": 1
   },
   {
    "n": 35,

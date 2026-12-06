@@ -330,16 +330,14 @@ window.APP_EXAM_PAPERS['loc-105-1-c025'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "下列何者曾為分類定下「相同律」、「歷史律」及「進化律」三律？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "李查遜（Ernest C. Richardson）",
+    "布朗（James Duff Brown）",
+    "胡爾梅（E. Wyndham Hulme）",
+    "賽也（W. C. Berwick Sayers）"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/105180_512_1210_23.webp",
    "exp": "✅ (A) 李查遜（Ernest C. Richardson）在《分類：理論與實務》中提出分類三律，即相同律、歷史律與進化律，主張分類體系應反映事物本身的自然秩序與演化。\n❌ (B) 布朗（James Duff Brown）提出的是主題分類法（Subject Classification）。\n❌ (C) 胡爾梅（E. Wyndham Hulme）提出的是文獻保證原則（literary warrant）。\n❌ (D) 賽也（W. C. Berwick Sayers）以分類法則（canons of classification）與分類教科書著稱，非此三律。\n📚 出處：E. C. Richardson, Classification: Theoretical and Practical"
   },
   {

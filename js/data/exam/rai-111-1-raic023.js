@@ -203,16 +203,14 @@ window.APP_EXAM_PAPERS['rai-111-1-raic023'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "鑞接係一種：",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "電磁能銲法（Electromagnetic Energy Welding）",
+    "機械能銲法（Mechanical Energy Welding）",
+    "化學反應能銲法（Chemical Reaction Energy Welding）",
+    "結晶能銲法（Crystalline Energy Welding）"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/111070_906_2102_14.webp",
    "exp": "✅ (D) 鑞接時母材保持固態，熔融填料潤濕母材，藉毛細作用流入接縫，凝固後形成接頭。依題列分類屬結晶能銲法。\n❌ (A) 電磁能銲法以電磁能量作用於工件，例如雷射銲。\n❌ (B) 機械能銲法利用摩擦或振動等作用接合工件，例如摩擦銲。\n❌ (C) 化學反應能銲法以反應熱完成銲接，典型例子是鋁熱銲。\n📚 出處：銲接能源分類中的結晶能銲法與鑞接"
   },
   {

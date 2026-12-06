@@ -58,16 +58,14 @@ window.APP_EXAM_PAPERS['psy-107-2-psyb004'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "下列那位學者被認為在正向心理學運動中具有重要的貢獻？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "B. F. Skinner",
+    "Sigmund Freud",
+    "Abraham Maslow",
+    "Hans Selye"
    ],
-   "a": 2,
-   "needfig": true,
-   "fig": "img/q/107110_105_0404_4.webp"
+   "a": 2
   },
   {
    "n": 5,

@@ -510,15 +510,13 @@ window.APP_EXAM_PAPERS['slp-111-2-slp6'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "語言治療師在評估的過程中，透過漸進的提示（graduated prompting），以及「測驗－介入－再測（test－teach－retest）」的方式進行評估，治療師所使用的是下列那一種評估方式？A.標準參照評估（criterion-referenced assessment）B.動態評估（dynamic assessment）C.真實評估（authentic assessment） D.靜態評估（static assessment）",
+   "q": "語言治療師在評估的過程中，透過漸進的提示（graduated prompting），以及「測驗－介入－再測（test－teach－retest）」的方式進行評估，治療師所使用的是下列那一種評估方式？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "標準參照評估（criterion-referenced assessment）",
+    "動態評估（dynamic assessment）",
+    "真實評估（authentic assessment）",
+    "靜態評估（static assessment）"
    ],
-   "needfig": true,
-   "fig": "img/q/111110_107_0606_36.webp",
    "a": 1,
    "exp": "✅ (B) 動態評估先測目前表現，再教學並逐步給予提示，最後重測。治療師藉由進步幅度與所需協助量了解學習潛力。\n❌ (A) 標準參照評估比較個案表現與預設能力標準，沒有必然的介入再測程序。\n❌ (C) 真實評估著重個案在日常情境或真實任務中的表現。\n❌ (D) 靜態評估記錄當下獨立表現，通常不在測驗中教會答案再測。\n📚 出處：動態評估的漸進提示與測驗－教學－再測程序。"
   },
@@ -612,15 +610,13 @@ window.APP_EXAM_PAPERS['slp-111-2-slp6'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "患肌萎縮性脊髓側索硬化症（amyotrophic lateral sclerosis）者和家人常面臨「模糊性失落（ambiguousloss）」，關於「模糊性失落」的特性描述，下列何者較為適當？A.潛水鐘與蝴蝶（the diving bell and the butterfly）B.一件好事發生（a good thing happened）C.再見而未離開（goodbye without leaving） D.選擇自己的生活（choosing one’s way）",
+   "q": "患肌萎縮性脊髓側索硬化症（amyotrophic lateral sclerosis）者和家人常面臨「模糊性失落（ambiguous loss）」，關於「模糊性失落」的特性描述，下列何者較為適當？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "潛水鐘與蝴蝶（the diving bell and the butterfly）",
+    "一件好事發生（a good thing happened）",
+    "再見而未離開（goodbye without leaving）",
+    "選擇自己的生活（choosing one’s way）"
    ],
-   "needfig": true,
-   "fig": "img/q/111110_107_0606_43.webp",
    "a": 2,
    "exp": "✅ (C) 「再見而未離開」描寫患者仍在身邊，熟悉的交談方式、共同活動或家庭角色卻逐漸改變。家人已感到失落，又沒有明確的告別時點。\n❌ (A) 「潛水鐘與蝴蝶」描繪身體受限與內在心智活動，重點不同。\n❌ (B) 「一件好事發生」未表達關係仍持續卻已有失落的經驗。\n❌ (D) 「選擇自己的生活」著重自主決策，未說明失落的界線為何模糊。\n📚 出處：模糊性失落理論與漸進性疾病中的家庭角色改變。"
   },

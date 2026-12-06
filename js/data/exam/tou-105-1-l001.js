@@ -161,15 +161,13 @@ window.APP_EXAM_PAPERS['tou-105-1-l001'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "當您要為一名中暑旅客代為向醫生陳述其病情，您該使用那個用語？Heat Cramps Heat Syncope Heat Edema Heat Stroke",
+   "q": "當您要為一名中暑旅客代為向醫生陳述其病情，您該使用那個用語？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Heat Cramps",
+    "Heat Syncope",
+    "Heat Edema",
+    "Heat Stroke"
    ],
-   "needfig": true,
-   "fig": "img/q/105040_601_0101_11.webp",
    "a": 3,
    "exp": "✅ (D) 中暑的英文專有名詞為「Heat Stroke」，指體溫調節中樞失效、核心體溫超過 40°C，伴隨意識改變、皮膚乾熱無汗，屬熱傷害中最嚴重且會致命者。向醫師陳述中暑病情時應使用此語，才能讓醫師立即啟動降溫急救。\n❌ (A)「Heat Cramps」是熱痙攣，因流汗導致鹽分流失引起的肌肉抽筋，體溫正常，程度最輕。\n❌ (B)「Heat Syncope」是熱昏厥，久站或暴熱下周邊血管擴張造成短暫腦部灌流不足而暈厥，平躺後多可恢復。\n❌ (C)「Heat Edema」是熱水腫，高溫使末梢血管擴張造成手腳輕微腫脹，屬良性反應，並非中暑。\n📚 出處：急救常識／熱傷害分級（Heat Cramps、Heat Exhaustion、Heat Stroke）"
   },
@@ -448,15 +446,13 @@ window.APP_EXAM_PAPERS['tou-105-1-l001'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "ABACUS 訂位系統中，欲查詢波音公司之各式機型代碼，下列指令何項正確？W/EQ*BOEING ＿＿＿ W/EQ-BOEING ＿＿＿ W/AL*BOEING W/AL-BOEING",
+   "q": "ABACUS 訂位系統中，欲查詢波音公司之各式機型代碼，下列指令何項正確？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "W/EQ*BOEING",
+    "W/EQ-BOEING",
+    "W/AL*BOEING",
+    "W/AL-BOEING"
    ],
-   "needfig": true,
-   "fig": "img/q/105040_601_0101_31.webp",
    "a": 1,
    "exp": "✅ (B) ABACUS 系統查詢代碼分「解碼」與「編碼」：已知代碼要查全名用星號「*」解碼，已知全名要查代碼則用連字號「-」編碼。本題是想由「BOEING」查出波音各機型的代碼，屬編碼，且機型類別代號為 EQ（Equipment），故正確指令為「W/EQ-BOEING」。\n❌ (A)「W/EQ*BOEING」用的是解碼符號「*」，其後應接機型代碼（如 W/EQ*744）而非公司全名。\n❌ (C)「W/AL*BOEING」的 AL 是航空公司（Airline）類別，且為解碼格式，查的不是機型。\n❌ (D)「W/AL-BOEING」雖為編碼格式，但類別錯用 AL（航空公司），波音是飛機製造商而非航空公司。\n📚 出處：航空訂位系統實務／ABACUS Encode 與 Decode 指令（W/EQ、W/AL、* 與 - 之別）"
   },
@@ -464,14 +460,13 @@ window.APP_EXAM_PAPERS['tou-105-1-l001'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "1.1CHEN/AAMS 2.1CHEN/BBMR 3.1CHEN/CCMISS *C104.I/1CHEN/DDMSTR *I111KA 433Y 12DEC 3 KHHHKG*SS3 1120 1250 SPM /DCKA2KA 5360Y 12DEC 3 HKGPVG*SS3 1400 1620 SPM /DCKAOPERATED BY CATHAY PACIFIC AIRWAYS3 ARNK4CX 391Y 17DEC 1 PEKHKG*SS3 1330 1710 SPM /DCCX5CX 6762Y 17DEC 1 HKGKHH*SS3 1855 2020 SPM /DCCXOPERATED BY DRAGONAIR HONG KONGTKT/TIME LIMITTAW N618 02DEC 009/0400A/PHONES1.KHH ABC TOUR 077777777 MS WU-A2.KHH 076666666 MR CHEN-B3.KHH 075555555 MS CHEN-HPASSENGER DETAIL FIELD EXISTS – USE PD TO DISPLAYTICKET RECORD – NOT PRICEDGENERAL FACTS1.SSR CHLD YY NN1/06JUN02 3.1 CHEN/CCMISS2.SSR INFT YY NN1/CHEN/DDMSTR/11 JAN12 1.1 CHEN/AAMS3.SSR VGML KA NN1 KHHHKG0433Y12DEC4.SSR BBML KA NN1 KHHHKG0433Y12DEC5.SSR BBML KA NN1 HKGPVG5360Y12DEC6.SSR BBML CX NN1 PEKHKG0391Y17DEC7.SSR BBML CX NN1 HKGKHH6762Y17DEC8.SSR SFML CX NN1 HKGKHH6762Y17DECRECEIVED FROM – 0988888888 CHEN/BBMRN618.N6186ATW 1917/30NOV12根據上面顯示之 PNR，嬰兒相關的特殊服務需求，指定給下列那一位旅客？CHEN/AA ＿＿＿ CHEN/BB ＿＿＿ CHEN/CC ＿＿＿ CHEN/DD",
+   "q": "1.1CHEN/AAMS 2.1CHEN/BBMR 3.1CHEN/CCMISS *C10 4.I/1CHEN/DDMSTR *I11 1KA 433Y 12DEC 3 KHHHKG*SS3 1120 1250 SPM /DCKA 2KA 5360Y 12DEC 3 HKGPVG*SS3 1400 1620 SPM /DCKA OPERATED BY CATHAY PACIFIC AIRWAYS 3 ARNK 4CX 391Y 17DEC 1 PEKHKG*SS3 1330 1710 SPM /DCCX 5CX 6762Y 17DEC 1 HKGKHH*SS3 1855 2020 SPM /DCCX OPERATED BY DRAGONAIR HONG KONG TKT/TIME LIMIT TAW N618 02DEC 009/0400A/ PHONES 1.KHH ABC TOUR 077777777 MS WU-A 2.KHH 076666666 MR CHEN-B 3.KHH 075555555 MS CHEN-H PASSENGER DETAIL FIELD EXISTS – USE PD TO DISPLAY TICKET RECORD – NOT PRICED GENERAL FACTS 1.SSR CHLD YY NN1/06JUN02 3.1 CHEN/CCMISS 2.SSR INFT YY NN1/CHEN/DDMSTR/11 JAN12 1.1 CHEN/AAMS 3.SSR VGML KA NN1 KHHHKG0433Y12DEC 4.SSR BBML KA NN1 KHHHKG0433Y12DEC 5.SSR BBML KA NN1 HKGPVG5360Y12DEC 6.SSR BBML CX NN1 PEKHKG0391Y17DEC 7.SSR BBML CX NN1 HKGKHH6762Y17DEC 8.SSR SFML CX NN1 HKGKHH6762Y17DEC RECEIVED FROM – 0988888888 CHEN/BBMR N618.N6186ATW 1917/30NOV12 根據上面顯示之PNR，嬰兒相關的特殊服務需求，指定給下列那一位旅客？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "CHEN/AA",
+    "CHEN/BB",
+    "CHEN/CC",
+    "CHEN/DD"
    ],
-   "needfig": true,
    "fig": "img/q/105040_601_0101_32.webp",
    "a": 0,
    "exp": "✅ (A) PNR 的 GENERAL FACTS 第 2 項為「SSR INFT YY NN1/CHEN/DDMSTR/11JAN12 1.1 CHEN/AAMS」。嬰兒（INFT）本身不占機位、不列為獨立旅客，該需求必須掛在抱嬰的成人名下；指令末尾的「1.1 CHEN/AAMS」即指定給第 1 位旅客 CHEN/AA，DDMSTR 只是嬰兒姓名與出生日期資料。\n❌ (B) CHEN/BB 是旅客編號 2（MR），僅出現在 RECEIVED FROM 與電話欄，SSR INFT 未指向他。\n❌ (C) CHEN/CC 為旅客編號 3，其對應的是第 1 項「SSR CHLD」（兒童，06JUN02 出生），不是嬰兒需求。\n❌ (D) CHEN/DD 是嬰兒本人（*I11 標示），嬰兒不能作為 SSR 的指定對象，需求須掛在同行成人身上。\n📚 出處：航空訂位實務／PNR 特殊服務需求（SSR INFT、SSR CHLD）之旅客指定規則"
@@ -665,15 +660,13 @@ window.APP_EXAM_PAPERS['tou-105-1-l001'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "中餐席間，要放下筷子時，下列何種擺放方式，較為適當？放在碗上 插在碗中 縱放在碗側 橫放在碗前",
+   "q": "中餐席間，要放下筷子時，下列何種擺放方式，較為適當？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "放在碗上",
+    "插在碗中",
+    "縱放在碗側",
+    "橫放在碗前"
    ],
-   "needfig": true,
-   "fig": "img/q/105040_601_0101_46.webp",
    "a": 2,
    "exp": "✅ (C) 中式餐桌禮儀中，暫時放下筷子應將筷子併攏、縱向放在自己碗（或餐盤）的右側，或放在筷架上，筷尖朝外不指向他人，既衛生又不失禮。\n❌ (A) 架放在碗上易滑落並沾染菜汁，且有「攔門筷」之嫌，被視為不禮貌。\n❌ (B) 將筷子直插碗中形似上香祭祀，是中式餐桌最大的忌諱，絕不可為。\n❌ (D) 橫放碗前是日式擺法（筷子橫置於膳前），且在中式席間有暗示「不吃了、要散席」之意，不適當。\n📚 出處：國際禮儀／中餐餐桌禮儀—筷子使用之忌諱與擺放方式"
   },
@@ -751,15 +744,13 @@ window.APP_EXAM_PAPERS['tou-105-1-l001'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "有關航空公司提供「SOPK」之服務，下列敘述何項正確？落地免簽證 中途不停留 轉機食宿招待 機位座艙升等",
+   "q": "有關航空公司提供「SOPK」之服務，下列敘述何項正確？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "落地免簽證",
+    "中途不停留",
+    "轉機食宿招待",
+    "機位座艙升等"
    ],
-   "needfig": true,
-   "fig": "img/q/105040_601_0101_52.webp",
    "a": 2,
    "exp": "✅ (C)「SOPK」為 Stop Over on Company's Account Paid by Carrier 之縮寫，指旅客因班機銜接需在中途站過夜時，由航空公司負擔轉機期間的食宿（含接送機、旅館、餐食）之服務，屬航空公司的責任招待。\n❌ (A) 落地免簽證是入境國的簽證政策（Visa on Arrival／Visa Free），與航空公司提供的服務無關。\n❌ (B) 中途不停留為直飛或 Non-stop／No Stopover，與 SOPK 的「須在中途站停留過夜」剛好相反。\n❌ (D) 機位座艙升等為 Upgrade，屬里程酬賓或超賣補償措施，非 SOPK 所指。\n📚 出處：航空票務實務／STPC（SOPK）Stopover Paid by Carrier 轉機食宿招待"
   },

@@ -47,16 +47,14 @@ window.APP_EXAM_PAPERS['chu-111-1-e024'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "下列那位學者提出「意義建構論」（Sense Making）的主張？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "B. Dervin",
+    "B. Frohmann",
+    "T. Leahey",
+    "F. Miksa"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/111010_505_0402_3.webp",
    "exp": "✅ (A) 意義建構論由 Dervin 提出，強調使用者在情境、鴻溝與用途之間主動建構意義的過程。\n❌ (B) Frohmann 的研究以資訊學的論述分析為主。\n❌ (C) Leahey 的研究領域與該理論無關。\n❌ (D) Miksa 以分類理論與圖書館學史研究著稱。\n📚 出處：資訊行為理論——意義建構論"
   },
   {

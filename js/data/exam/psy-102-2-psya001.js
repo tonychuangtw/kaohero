@@ -45,16 +45,14 @@ window.APP_EXAM_PAPERS['psy-102-2-psya001'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "從研究取向角度來看，下列何者與其他三者不同？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Burrhus F. Skinner",
+    "Lev S. Vygotsky",
+    "John B. Watson",
+    "Edward L. Thorndike"
    ],
-   "a": 1,
-   "needfig": true,
-   "fig": "img/q/102110_107_0401_3.webp"
+   "a": 1
   },
   {
    "n": 4,

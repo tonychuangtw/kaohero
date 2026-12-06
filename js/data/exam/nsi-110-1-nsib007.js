@@ -257,15 +257,13 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsib007'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "在物件導向程式設計（Object-Oriented Programming）方法中，下列何者乃是將抽象性函式介面的實作細節包裝隱藏起來的方法？A.繼承（Inheritance） B.多型（Polymorphism）C.封裝（Encapsulation） D.抽象（abstraction）",
+   "q": "在物件導向程式設計（Object-Oriented Programming）方法中，下列何者乃是將抽象性函式介面的實作細節包裝隱藏起來的方法？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "繼承（Inheritance）",
+    "多型（Polymorphism）",
+    "封裝（Encapsulation）",
+    "抽象（abstraction）"
    ],
-   "needfig": true,
-   "fig": "img/q/110070_952_1605_18.webp",
    "a": 2,
    "exp": "✅ (C) 封裝讓外部程式透過公開介面呼叫功能，把資料與操作細節留在物件內部。題幹的「將實作細節包裝隱藏」就是辨識線索。\n❌ (A) 繼承讓子類別沿用或擴充父類別的屬性與方法。\n❌ (B) 多型讓相同的介面呼叫能依物件型別執行不同實作。\n❌ (D) 抽象著重挑出必要特徵，描述物件提供哪些功能。\n📚 出處：物件導向程式設計的封裝與資訊隱藏"
   },

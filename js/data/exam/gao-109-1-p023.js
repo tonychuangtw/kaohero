@@ -159,15 +159,13 @@ window.APP_EXAM_PAPERS['gao-109-1-p023'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "提供多人同時進行交易的資料庫管理系統，所謂交易成功，需要滿足四項基本的交易屬性，以英文字頭的縮寫為ACID交易。請問下列那一項不屬於ACID？A.單元性（Atomicity） B.一致性（Consistency） C.獨立性（Independence）D.永久性（Durability）",
+   "q": "提供多人同時進行交易的資料庫管理系統，所謂交易成功，需要滿足四項基本的交易屬性，以英文字頭的縮寫為ACID交易。請問下列那一項不屬於ACID？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "單元性（Atomicity）",
+    "一致性（Consistency）",
+    "獨立性（Independence）",
+    "永久性（Durability）"
    ],
-   "needfig": true,
-   "fig": "img/q/109090_450_1416_11.webp",
    "a": 2,
    "exp": "✅ (C) ACID 中的 I 為隔離性（Isolation），並非獨立性（Independence）。\n❌ (A) 單元性（Atomicity）為 ACID 之一。\n❌ (B) 一致性（Consistency）為 ACID 之一。\n❌ (D) 永久性（Durability）為 ACID 之一。\n📚 出處：資料庫－交易的 ACID 特性。"
   },
@@ -376,15 +374,13 @@ window.APP_EXAM_PAPERS['gao-109-1-p023'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "下列何者對CPU執行程式的效能影響最小？A.主記憶體的存取速度 B.CPU內部旗標的位元數C.資料滙流排的位元數 D.CPU內部時序的頻率",
+   "q": "下列何者對CPU執行程式的效能影響最小？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "主記憶體的存取速度",
+    "CPU內部旗標的位元數",
+    "資料滙流排的位元數",
+    "CPU內部時序的頻率"
    ],
-   "needfig": true,
-   "fig": "img/q/109090_450_1416_26.webp",
    "a": 1,
    "exp": "✅ (B) CPU 內部旗標僅記錄運算狀態，位元數多寡不影響資料吞吐與執行速度。\n❌ (A) 主記憶體存取速度直接影響指令與資料的供給。\n❌ (C) 資料匯流排寬度決定每次可搬移的資料量。\n❌ (D) 時脈頻率直接決定指令週期的長短。\n📚 出處：計算機組織－影響 CPU 效能的因素。"
   },

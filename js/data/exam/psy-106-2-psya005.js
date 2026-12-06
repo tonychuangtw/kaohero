@@ -149,16 +149,14 @@ window.APP_EXAM_PAPERS['psy-106-2-psya005'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "建構型失用症（constructional apraxia）一詞，最早是由那位學者所提出？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "M. Critchley",
+    "K. Kleist",
+    "A. L. Benton",
+    "J. Lhermitte"
    ],
-   "a": 1,
-   "needfig": true,
-   "fig": "img/q/106110_104_0305_11.webp"
+   "a": 1
   },
   {
    "n": 12,

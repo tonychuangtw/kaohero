@@ -33,15 +33,13 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "在關聯式資料庫（relational database）中，若要表示每個員工（employee）有一個不會和他人重複的編號（id）、一個姓名（name）和很多個電話號碼（tel），我們不會定義成一個關聯：employee（id,name,tel），而是定義成兩個關聯：employeel （id,name）和 employee2 (id,tel）。這樣做的目的是為了符合下列那種正規式（normalform）的要求？第一正規式（first normal form） ＿＿＿ 第二正規式（second normal form）第三正規式（third normal form） ＿＿＿ BC 正規式（Boyce-Codd normal form）",
+   "q": "在關聯式資料庫（relational database）中，若要表示每個員工（employee）有一個不會和他人重複的編號（id）、一個姓名（name）和很多個電話號碼（tel），我們不會定義成一個關聯：employee（id,name,tel），而是定義成兩個關聯：employeel （id,name）和employee2 (id,tel）。這樣做的目的是為了符合下列那種正規式（normal form）的要求？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "第一正規式（first normal form）",
+    "第二正規式（second normal form）",
+    "第三正規式（third normal form）",
+    "BC 正規式（Boyce-Codd normal form）"
    ],
-   "needfig": true,
-   "fig": "img/q/103180_436_2213_2.webp",
    "a": 0,
    "exp": "✅ (A) 第一正規式要求每個屬性值均為單元值（不可有重複群組）；一位員工有多個電話會使 tel 欄位出現多值，故須拆為兩個關聯。\n❌ (B) 第二正規式處理非鍵屬性對候選鍵的部分相依。\n❌ (C) 第三正規式處理非鍵屬性間的遞移相依。\n❌ (D) BC 正規式處理決定因素非候選鍵的情形。\n📚 出處：關聯式資料庫的正規化"
   },

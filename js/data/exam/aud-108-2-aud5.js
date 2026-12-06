@@ -593,15 +593,13 @@ window.APP_EXAM_PAPERS['aud-108-2-aud5'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列何種前庭障礙最容易產生振動幻視（oscillopsia）？A.單側晚期梅尼爾氏症（Ménière’s disease） B.前庭偏頭痛（vestibular migraine）C.單側急性前庭神經炎（acute vestibular neuritis）D.雙側晚期梅尼爾氏症",
+   "q": "下列何種前庭障礙最容易產生振動幻視（oscillopsia）？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "單側晚期梅尼爾氏症（Ménière’s disease）",
+    "前庭偏頭痛（vestibular migraine）",
+    "單側急性前庭神經炎（acute vestibular neuritis）",
+    "雙側晚期梅尼爾氏症"
    ],
-   "needfig": true,
-   "fig": "img/q/108110_110_0905_42.webp",
    "a": 3,
    "exp": "✅ (D) 雙側晚期梅尼爾氏症可使兩側前庭功能都減退。走路或轉頭時，前庭眼反射無法穩住視線，原本靜止的景物便看似隨步伐跳動。\n❌ (A) 單側病變仍保有對側前庭輸入，較能補償頭動時的視線偏移。\n❌ (B) 前庭偏頭痛可有視覺動作敏感，但反覆眩暈較具代表性。\n❌ (C) 單側急性前庭神經炎可暫時造成振動幻視，持續的頭動性振動幻視以雙側功能低下較典型。\n📚 出處：[Bárány 學會雙側前庭病變診斷準則：頭動性振動幻視](https://pmc.ncbi.nlm.nih.gov/articles/PMC9249284/)"
   },

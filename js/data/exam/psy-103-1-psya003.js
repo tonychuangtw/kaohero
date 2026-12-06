@@ -331,16 +331,14 @@ window.APP_EXAM_PAPERS['psy-103-1-psya003'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "精神分析理論學家當中，以真實自我（true self）和偽造自我（false self）的方式作為問題解析的學者是那一個？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "M. Klein",
+    "H. Kohut",
+    "S. R. D. Fairbain",
+    "D. W. Winnicott"
    ],
-   "a": 3,
-   "needfig": true,
-   "fig": "img/q/103030_107_0403_25.webp"
+   "a": 3
   },
   {
    "n": 26,

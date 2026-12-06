@@ -523,16 +523,14 @@ window.APP_EXAM_PAPERS['loc-102-1-c025'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "對現代編目規則的發展貢獻極大之字典式目錄規則（Rules for a Dictionary Catalog）作者是誰？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "潘尼茲（Anthony Panizzi）",
+    "杜威（Melvil Dewey）",
+    "克特（Charles A. Cutter）",
+    "阮甘那桑（S.R. Ranganathan）"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/102190_513_1217_37.webp",
    "exp": "✅ (C) 《字典式目錄規則》（Rules for a Dictionary Catalog）為克特（Charles A. Cutter）所著。\n❌ (A) 潘尼茲訂定大英博物館的九十一條編目規則。\n❌ (B) 杜威創編杜威十進分類法。\n❌ (D) 阮甘那桑提出圖書館學五律與冒號分類法。\n📚 出處：Cutter, Rules for a Dictionary Catalog（1876）"
   },
   {

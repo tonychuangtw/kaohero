@@ -327,15 +327,14 @@ window.APP_EXAM_PAPERS['gao-114-1-p023'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "C 語言字串陣列宣告如下： char *names[]={\"ABCD\",\"EFG\",\"XYZ\"}; 則下列程式執行後輸出的內容為何？ printf(\"%c\",*names[2]);",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "B",
+    "C",
+    "E",
+    "X"
    ],
    "a": 3,
-   "needfig": true,
    "fig": "img/q/114080_446_2504_23.webp",
    "exp": "✅ (D) names[2] 指向字串 \"XYZ\"，*names[2] 取出該字串的第一個字元 'X'，以 %c 輸出即為 X。\n❌ (A) B 是 \"ABCD\" 的第二個字元，與 names[2] 無關。\n❌ (B) C 同樣屬於 names[0] 的字元。\n❌ (C) E 是 names[1]（\"EFG\"）的第一個字元。\n📚 出處：C 語言—字元指標陣列與間接運算子。"
   },
@@ -568,15 +567,14 @@ window.APP_EXAM_PAPERS['gao-114-1-p023'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "class A { friend class B; private： static int data; public： A(){data++;} }; class B { public： void f(A var){ A.data+=1; cnt << A.data; } }; int A::data=1; 針對以上類別定義，且在 main()中執行以下指令，則將產生的輸出為何？ A v1, v2, v3; B v4; v4.f(v1);",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "2",
+    "3",
+    "4",
+    "5"
    ],
    "a": 3,
-   "needfig": true,
    "fig": "img/q/114080_446_2504_40.webp",
    "exp": "✅ (D) static 成員 data 初始化為 1；建立 v1、v2、v3 三個 A 物件各執行一次 data++ 使 data 變為 4；v4.f(v1) 再把 data 加 1 成為 5 並輸出。\n❌ (A) 2 只計了一次建構或一次加值。\n❌ (B) 3 漏計了部分建構式的呼叫。\n❌ (C) 4 是三個物件建構後、尚未執行 f() 的值。\n📚 出處：C++—靜態資料成員與 friend 類別。"
   }

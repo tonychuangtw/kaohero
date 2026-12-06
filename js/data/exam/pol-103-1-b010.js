@@ -47,15 +47,13 @@ window.APP_EXAM_PAPERS['pol-103-1-b010'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "有關犯罪環境或地點的研究，下列何者錯誤？Newman 提出「防衛空間」概念，認為可藉環境設計預防犯罪Newman 認為增加居民對建築物的領域感，可增加建築物的防衛力犯罪者通常喜歡選擇很靠近自己居住所之標的犯案適當的物理障礙具有防止標的被接近的效能",
+   "q": "有關犯罪環境或地點的研究，下列何者錯誤？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Newman 提出「防衛空間」概念，認為可藉環境設計預防犯罪",
+    "Newman 認為增加居民對建築物的領域感，可增加建築物的防衛力",
+    "犯罪者通常喜歡選擇很靠近自己居住所之標的犯案",
+    "適當的物理障礙具有防止標的被接近的效能"
    ],
-   "needfig": true,
-   "fig": "img/q/103070_501_1007_3.webp",
    "a": 2,
    "exp": "✅ (C) 環境犯罪學的幾何理論與犯罪常規活動理論指出，犯罪者通常有「安全緩衝區」（Buffer Zone）概念，為避免被熟人認出，通常不會選擇緊鄰自己住處的標的犯案。\n❌ (A) Oscar Newman 於 1972 年出版《防衛空間》，開創藉由都市與建築物理環境設計來減少犯罪的先河。\n❌ (B) Newman 指出透過環境界定強化居民對建築與周遭區域的領域感（Territoriality），能提高自主維護與防衛意識。\n❌ (D) 門禁管制、鎖具與圍牆等物理障礙（目標硬化技術），能有效阻絕潛在犯罪者輕易接近犯罪標的。\n📚 出處：犯罪預防／環境犯罪學－Newman 防衛空間理論與 Brantingham 犯罪幾何理論。"
   },
@@ -245,15 +243,13 @@ window.APP_EXAM_PAPERS['pol-103-1-b010'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Herman Goldstein 將 SARA 模式作為「問題導向警政」的精髓，所謂「SARA」指的是：Strategy, Asset, Responsibility, Analysis ＿＿＿ Signing, Addressing, Response, AbilityStrengthening, Addressing, Responding, Analyzing Scanning, Analysis, Response, Assessment",
+   "q": "Herman Goldstein 將SARA 模式作為「問題導向警政」的精髓，所謂「SARA」指的是：",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Strategy, Asset, Responsibility, Analysis",
+    "Signing, Addressing, Response, Ability",
+    "Strengthening, Addressing, Responding, Analyzing",
+    "Scanning, Analysis, Response, Assessment"
    ],
-   "needfig": true,
-   "fig": "img/q/103070_501_1007_17.webp",
    "a": 3,
    "exp": "✅ (D) Herman Goldstein 倡導之問題導向警政（POP），其 SARA 模式四步驟原文為：Scanning（掃描確認問題）、Analysis（深入分析）、Response（研擬回應）、Assessment（評估成效）。\n❌ (A) Strategy（策略）、Asset（資產）、Responsibility（責任）均非 SARA 縮寫所指之步驟。\n❌ (B) Signing（簽署）、Addressing（處理）、Ability（能力）非問題導向警政之標準流程名稱。\n❌ (C) Strengthening（強化）、Responding（回應）、Analyzing（分析）文法與名詞不符標準 SARA 原型。\n📚 出處：警察政策／犯罪預防－Goldstein 問題導向警政（POP）與 SARA 模式。"
   },

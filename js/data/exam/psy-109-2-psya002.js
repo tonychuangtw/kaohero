@@ -422,15 +422,13 @@ window.APP_EXAM_PAPERS['psy-109-2-psya002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "若不去探究病人行為背後的動機，則幾乎不太容易區辨那兩種人格疾患？A.自戀型（narcissistic）；反社會（antisocial）B.依賴型（dependent）；自戀型（narcissistic）C.孤僻型（schizoid）；畏避性（avoidant） ＿＿＿ D.邊緣性（borderline）；戲劇性（histrionic）",
+   "q": "若不去探究病人行為背後的動機，則幾乎不太容易區辨那兩種人格疾患？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "自戀型（narcissistic）；反社會（antisocial）",
+    "依賴型（dependent）；自戀型（narcissistic）",
+    "孤僻型（schizoid）；畏避性（avoidant）",
+    "邊緣性（borderline）；戲劇性（histrionic）"
    ],
-   "needfig": true,
-   "fig": "img/q/109110_104_0302_32.webp",
    "a": 2
   },
   {

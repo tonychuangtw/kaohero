@@ -383,15 +383,13 @@ window.APP_EXAM_PAPERS['nut-112-2-nut2'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為含硫胺基酸？A.胱胺酸（cystine） B.苯丙胺酸（phenylalanine）C.酪胺酸（tyrosine） D.離胺酸（lysine）",
+   "q": "下列何者為含硫胺基酸？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "胱胺酸（cystine）",
+    "苯丙胺酸（phenylalanine）",
+    "酪胺酸（tyrosine）",
+    "離胺酸（lysine）"
    ],
-   "needfig": true,
-   "fig": "img/q/112110_101_0102_27.webp",
    "a": 0,
    "exp": "✅ (A) 胱胺酸（cystine）由兩分子半胱胺酸（cysteine）以雙硫鍵（-S-S-）結合而成，側鏈含硫，屬含硫胺基酸；人體含硫胺基酸即甲硫胺酸與半胱胺酸／胱胺酸。\n❌ (B) 苯丙胺酸（phenylalanine）側鏈為苯環，屬芳香族胺基酸，結構中不含硫。\n❌ (C) 酪胺酸（tyrosine）是苯丙胺酸羥化後的產物，側鏈為酚基，同屬芳香族胺基酸而非含硫胺基酸。\n❌ (D) 離胺酸（lysine）側鏈末端為胺基（-NH2），屬鹼性胺基酸，不含硫。\n📚 出處：營養學／生物化學胺基酸分類——含硫胺基酸（methionine、cysteine/cystine）"
   },
