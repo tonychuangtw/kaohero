@@ -307,7 +307,8 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia002'] = {
     "fortells"
    ],
    "a": 0,
-   "psg": "The most common question that curator Edward Bleiberg fields from visitors is a straightforward but salient one：Why are the statues’ noses broken？Bleiberg, who 21 the Brooklyn museum's extensive holdings of Egyptian, Classical and ancient Near Eastern art, was surprised the first few times he heard this question. He had taken for 22 that the sculptures were damaged; his training in Egyptology encouraged visualizing how a statue would look if it were still 23 . It might seem inevitable that after thousands of years, an ancient artifact would show wear and 24 . But this simple observation led Bleiberg to uncover a widespread pattern of deliberate destruction, which pointed to a complex set of reasons why most works of Egyptian art came to be 25 in the first place."
+   "psg": "The most common question that curator Edward Bleiberg fields from visitors is a straightforward but salient one：Why are the statues’ noses broken？Bleiberg, who 21 the Brooklyn museum's extensive holdings of Egyptian, Classical and ancient Near Eastern art, was surprised the first few times he heard this question. He had taken for 22 that the sculptures were damaged; his training in Egyptology encouraged visualizing how a statue would look if it were still 23 . It might seem inevitable that after thousands of years, an ancient artifact would show wear and 24 . But this simple observation led Bleiberg to uncover a widespread pattern of deliberate destruction, which pointed to a complex set of reasons why most works of Egyptian art came to be 25 in the first place.",
+   "exp": "✅ (A) 「oversees」意為「掌管」。受詞「holdings」指館藏，整句說明這位策展人負責管理哪些藏品。\n❌ (B) 「alienates」意為「使疏遠」，無法表達管理館藏的職責。\n❌ (C) 「devastates」意為「重創、摧毀」，文中沒有說策展人破壞藏品。\n❌ (D) 選項「fortells」拼字有誤，正確的「foretells」意為「預言」，也不符合語意。\n📚 出處：英語詞彙辨析——博物館語境中的「oversee」與「holdings」"
   },
   {
    "n": 22,
@@ -321,7 +322,8 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia002'] = {
     "abridged"
    ],
    "a": 1,
-   "psg": "The most common question that curator Edward Bleiberg fields from visitors is a straightforward but salient one：Why are the statues’ noses broken？Bleiberg, who 21 the Brooklyn museum's extensive holdings of Egyptian, Classical and ancient Near Eastern art, was surprised the first few times he heard this question. He had taken for 22 that the sculptures were damaged; his training in Egyptology encouraged visualizing how a statue would look if it were still 23 . It might seem inevitable that after thousands of years, an ancient artifact would show wear and 24 . But this simple observation led Bleiberg to uncover a widespread pattern of deliberate destruction, which pointed to a complex set of reasons why most works of Egyptian art came to be 25 in the first place."
+   "psg": "The most common question that curator Edward Bleiberg fields from visitors is a straightforward but salient one：Why are the statues’ noses broken？Bleiberg, who 21 the Brooklyn museum's extensive holdings of Egyptian, Classical and ancient Near Eastern art, was surprised the first few times he heard this question. He had taken for 22 that the sculptures were damaged; his training in Egyptology encouraged visualizing how a statue would look if it were still 23 . It might seem inevitable that after thousands of years, an ancient artifact would show wear and 24 . But this simple observation led Bleiberg to uncover a widespread pattern of deliberate destruction, which pointed to a complex set of reasons why most works of Egyptian art came to be 25 in the first place.",
+   "exp": "✅ (B) 「take for granted that…」意為「把……視為理所當然」。他原本認為雕像有損傷很平常，沒去追問原因。\n❌ (A) 「convinced」指「深信的」，常用「be convinced that…」，不符合題幹句型。\n❌ (C) 「poached」可指「遭盜獵的」，與說話者如何看待一件事無關。\n❌ (D) 「abridged」指篇幅經過刪節，無法表達「視為當然」。\n📚 出處：英語慣用語——「take for granted that…」句型"
   },
   {
    "n": 23,
@@ -335,7 +337,8 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia002'] = {
     "intact"
    ],
    "a": 3,
-   "psg": "The most common question that curator Edward Bleiberg fields from visitors is a straightforward but salient one：Why are the statues’ noses broken？Bleiberg, who 21 the Brooklyn museum's extensive holdings of Egyptian, Classical and ancient Near Eastern art, was surprised the first few times he heard this question. He had taken for 22 that the sculptures were damaged; his training in Egyptology encouraged visualizing how a statue would look if it were still 23 . It might seem inevitable that after thousands of years, an ancient artifact would show wear and 24 . But this simple observation led Bleiberg to uncover a widespread pattern of deliberate destruction, which pointed to a complex set of reasons why most works of Egyptian art came to be 25 in the first place."
+   "psg": "The most common question that curator Edward Bleiberg fields from visitors is a straightforward but salient one：Why are the statues’ noses broken？Bleiberg, who 21 the Brooklyn museum's extensive holdings of Egyptian, Classical and ancient Near Eastern art, was surprised the first few times he heard this question. He had taken for 22 that the sculptures were damaged; his training in Egyptology encouraged visualizing how a statue would look if it were still 23 . It might seem inevitable that after thousands of years, an ancient artifact would show wear and 24 . But this simple observation led Bleiberg to uncover a widespread pattern of deliberate destruction, which pointed to a complex set of reasons why most works of Egyptian art came to be 25 in the first place.",
+   "exp": "✅ (D) 「intact」意為「完好無損的」。前句提到雕像已受損，此處則是假設鼻子等部位仍完整，想像雕像原本的樣貌。\n❌ (A) 「tolerant」意為「寬容的、能耐受的」，無法描述雕像是否完整。\n❌ (B) 「latent」意為「潛在的」，指尚未顯現，與受損前的外觀無關。\n❌ (C) 「alert」意為「警覺的」，描述注意力狀態。\n📚 出處：英語形容詞辨析——由「damaged」與「intact」的語意對照判讀文意"
   },
   {
    "n": 24,
@@ -349,7 +352,8 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia002'] = {
     "display"
    ],
    "a": 2,
-   "psg": "The most common question that curator Edward Bleiberg fields from visitors is a straightforward but salient one：Why are the statues’ noses broken？Bleiberg, who 21 the Brooklyn museum's extensive holdings of Egyptian, Classical and ancient Near Eastern art, was surprised the first few times he heard this question. He had taken for 22 that the sculptures were damaged; his training in Egyptology encouraged visualizing how a statue would look if it were still 23 . It might seem inevitable that after thousands of years, an ancient artifact would show wear and 24 . But this simple observation led Bleiberg to uncover a widespread pattern of deliberate destruction, which pointed to a complex set of reasons why most works of Egyptian art came to be 25 in the first place."
+   "psg": "The most common question that curator Edward Bleiberg fields from visitors is a straightforward but salient one：Why are the statues’ noses broken？Bleiberg, who 21 the Brooklyn museum's extensive holdings of Egyptian, Classical and ancient Near Eastern art, was surprised the first few times he heard this question. He had taken for 22 that the sculptures were damaged; his training in Egyptology encouraged visualizing how a statue would look if it were still 23 . It might seem inevitable that after thousands of years, an ancient artifact would show wear and 24 . But this simple observation led Bleiberg to uncover a widespread pattern of deliberate destruction, which pointed to a complex set of reasons why most works of Egyptian art came to be 25 in the first place.",
+   "exp": "✅ (C) 「wear and tear」是固定搭配，指日常使用或時間累積造成的自然耗損。句中說古物歷經數千年，出現磨損似乎在所難免。\n❌ (A) 「layer」指「層」，與「wear」連用無法表達自然耗損。\n❌ (B) 「fair」可指「公平的」，與古物表面的磨損無關。\n❌ (D) 「display」指「展示」，沒有耗損之意。\n📚 出處：英語慣用語——「wear and tear」的搭配與語意"
   },
   {
    "n": 25,
@@ -363,7 +367,8 @@ window.APP_EXAM_PAPERS['nsi-111-1-nsia002'] = {
     "despised"
    ],
    "a": 1,
-   "psg": "The most common question that curator Edward Bleiberg fields from visitors is a straightforward but salient one：Why are the statues’ noses broken？Bleiberg, who 21 the Brooklyn museum's extensive holdings of Egyptian, Classical and ancient Near Eastern art, was surprised the first few times he heard this question. He had taken for 22 that the sculptures were damaged; his training in Egyptology encouraged visualizing how a statue would look if it were still 23 . It might seem inevitable that after thousands of years, an ancient artifact would show wear and 24 . But this simple observation led Bleiberg to uncover a widespread pattern of deliberate destruction, which pointed to a complex set of reasons why most works of Egyptian art came to be 25 in the first place."
+   "psg": "The most common question that curator Edward Bleiberg fields from visitors is a straightforward but salient one：Why are the statues’ noses broken？Bleiberg, who 21 the Brooklyn museum's extensive holdings of Egyptian, Classical and ancient Near Eastern art, was surprised the first few times he heard this question. He had taken for 22 that the sculptures were damaged; his training in Egyptology encouraged visualizing how a statue would look if it were still 23 . It might seem inevitable that after thousands of years, an ancient artifact would show wear and 24 . But this simple observation led Bleiberg to uncover a widespread pattern of deliberate destruction, which pointed to a complex set of reasons why most works of Egyptian art came to be 25 in the first place.",
+   "exp": "✅ (B) 「defaced」意為「外觀遭到毀損」。前文提到雕像斷鼻，又指出有人刻意破壞，正好說明作品外觀為何殘缺。\n❌ (A) 「debarked」可指「下船」或「被剝去樹皮」，與雕像斷鼻無關。\n❌ (C) 「deserted」意為「遭遺棄的」，被棄置無法表達外觀遭破壞。\n❌ (D) 「despised」意為「遭鄙視的」，描述人的態度，無法表達作品受到的實際損傷。\n📚 出處：英語動詞辨析——依「deliberate destruction」判讀「deface」的語意"
   },
   {
    "n": 26,
