@@ -625,12 +625,12 @@ window.APP_EXAM_PAPERS['slp-103-2-slp2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列敘述為某評估工具的題目：「將綠色的正方形放在紅色的圓形旁邊」、「請摸紅色的正方形和",
+   "q": "下列敘述為某評估工具的題目：「將綠色的正方形放在紅色的圓形旁邊」、「請摸紅色的正方形和藍色的圓形」、「請給我藍色的正方形和黃色的圓形」，請問這是出自下列那一個評估工具？",
    "o": [
-    "藍色的圓形」、「請給我藍色的正方形和黃色的圓形」，請問這是出自下列那一個評估工具？",
-    "（MTDDA）",
-    "（PICA）",
-    "（ADP）"
+    "The Minnesota Test for Differential Diagnosis of Aphasia（MTDDA）",
+    "The Porch Index of Communicative Ability（PICA）",
+    "The Aphasia Diagnostic Profiles（ADP）",
+    "The Token Test"
    ],
    "a": 3
   },
