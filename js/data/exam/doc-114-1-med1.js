@@ -876,7 +876,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "q": "下列何種刺激最可能會造成支氣管收縮（bronchoconstriction）？",
    "o": [
     "鄰近的肺小動脈（pulmonary arteriole）被阻塞",
-    "肺泡（alveolus）內二氧化碳分壓（ ）上升",
+    "肺泡（alveolus）內二氧化碳分壓（PCO₂）上升",
     "吸氣（inspiration）",
     "支氣管平滑肌（smooth muscle）的β2 腎上腺素受器（adrenergic receptor）被刺激"
    ],

@@ -69,7 +69,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med3'] = {
     "心電圖顯示模稜兩可，應二小時後再做一次心電圖檢查"
    ],
    "a": 1,
-   "exp": "✅ (B) 心電圖顯示下壁（II、III、aVF）導程的變化時，必須加做「右胸導程」（V4R）——右心室梗塞不會顯示在標準十二導程上，卻會改變治療（右心室梗塞禁用硝化甘油與利尿劑，需大量輸液）。\n❌ (A) 錯誤：ST 段上升型心肌梗塞是靠心電圖立即診斷，等心臟酵素會延誤再灌流治療。\n❌ (C) 錯誤：心電圖已有變化，不能讓病人回家。\n❌ (D) 雖然連續追蹤心電圖是常規，但本例應先加做右胸導程，而不是被動等待。\n📚 出處：Braunwald's Heart Disease, 12th ed.（Right ventricular infarction; V4R）。"
+   "exp": "✅ (B) 心電圖顯示下壁（II、III、aVF）導程的變化時，必須加做「右胸導程」（V4R）——右心室梗塞不會顯示在標準十二導程上，卻會改變治療（右心室梗塞禁用硝化甘油與利尿劑，需大量輸液）。\n❌ (A) 錯誤：ST 段上升型心肌梗塞是靠心電圖立即診斷，等心臟酵素會延誤再灌流治療。\n❌ (C) 錯誤：心電圖已有變化，不能讓病人回家。\n❌ (D) 雖然連續追蹤心電圖是常規，但本例應先加做右胸導程，而不是被動等待。\n📚 出處：Braunwald's Heart Disease, 12th ed.（Right ventricular infarction; V4R）。",
+   "fig": "img/q/102030_102_0103_4.webp"
   },
   {
    "n": 5,
@@ -125,7 +126,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med3'] = {
     "心室心搏過速（ventricular tachycardia）"
    ],
    "a": 2,
-   "exp": "✅ (C) 心電圖呈現規則、窄 QRS、每分鐘約 140–180 次且看不到明顯 P 波的心搏過速——這是陣發性上心室頻脈（多為房室結迴旋性）。\n❌ (A) 竇性頻脈有清楚的 P 波，且心率通常隨活動與情緒逐漸變化。\n❌ (B) 心房顫動的 R-R 間期「完全不規則」。\n❌ (D) 心室頻脈是「寬」QRS 波。\n📚 出處：Braunwald's Heart Disease, 12th ed.（Paroxysmal supraventricular tachycardia）。"
+   "exp": "✅ (C) 心電圖呈現規則、窄 QRS、每分鐘約 140–180 次且看不到明顯 P 波的心搏過速——這是陣發性上心室頻脈（多為房室結迴旋性）。\n❌ (A) 竇性頻脈有清楚的 P 波，且心率通常隨活動與情緒逐漸變化。\n❌ (B) 心房顫動的 R-R 間期「完全不規則」。\n❌ (D) 心室頻脈是「寬」QRS 波。\n📚 出處：Braunwald's Heart Disease, 12th ed.（Paroxysmal supraventricular tachycardia）。",
+   "fig": "img/q/102030_102_0103_8.webp"
   },
   {
    "n": 9,
@@ -139,7 +141,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med3'] = {
     "靜脈注射 adenosine"
    ],
    "a": 3,
-   "exp": "✅ (D) 血行動力學穩定的上心室頻脈，先試迷走神經刺激（伐氏操作、頸動脈按摩），無效即「靜脈快速推注 adenosine」——半衰期只有數秒，可安全地阻斷房室結而終止心律不整。\n❌ (A) 毛地黃起效慢，不適合急性終止。\n❌ (B) lidocaine 用於心室性心律不整。\n❌ (C) 電擊整流保留給血行動力學「不穩定」者。\n📚 出處：AHA ACLS Guidelines；Braunwald's, 12th ed.。"
+   "exp": "✅ (D) 血行動力學穩定的上心室頻脈，先試迷走神經刺激（伐氏操作、頸動脈按摩），無效即「靜脈快速推注 adenosine」——半衰期只有數秒，可安全地阻斷房室結而終止心律不整。\n❌ (A) 毛地黃起效慢，不適合急性終止。\n❌ (B) lidocaine 用於心室性心律不整。\n❌ (C) 電擊整流保留給血行動力學「不穩定」者。\n📚 出處：AHA ACLS Guidelines；Braunwald's, 12th ed.。",
+   "fig": "img/q/102030_102_0103_8.webp"
   },
   {
    "n": 10,
@@ -335,7 +338,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med3'] = {
     "腹部血管攝影及栓塞"
    ],
    "a": 3,
-   "exp": "✅ (D) 肝癌栓塞後三週突發劇痛、休克與「鮮紅色腹水」，電腦斷層顯示腹腔積血——這是肝腫瘤破裂出血。輸血後血壓已穩定，最佳的下一步是「血管攝影併經導管栓塞」止血（微創、快速、可同時處理腫瘤血管）。\n❌ (A) 腹腔鏡在活動性出血與大量積血的情況下視野極差。\n❌ (B) 病人沒有解黑便、血紅素下降來自腹腔內出血而非食道靜脈瘤。\n❌ (C) 急診開腹肝切除的死亡率極高，應保留給栓塞失敗者。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.；APASL HCC Guidelines（Ruptured HCC）。"
+   "exp": "✅ (D) 肝癌栓塞後三週突發劇痛、休克與「鮮紅色腹水」，電腦斷層顯示腹腔積血——這是肝腫瘤破裂出血。輸血後血壓已穩定，最佳的下一步是「血管攝影併經導管栓塞」止血（微創、快速、可同時處理腫瘤血管）。\n❌ (A) 腹腔鏡在活動性出血與大量積血的情況下視野極差。\n❌ (B) 病人沒有解黑便、血紅素下降來自腹腔內出血而非食道靜脈瘤。\n❌ (C) 急診開腹肝切除的死亡率極高，應保留給栓塞失敗者。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.；APASL HCC Guidelines（Ruptured HCC）。",
+   "fig": "img/q/102030_102_0103_23.webp"
   },
   {
    "n": 24,
@@ -531,7 +535,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med3'] = {
     "Protein electrophoresis"
    ],
    "a": 0,
-   "exp": "✅ (A) 多發性骨髓瘤（單株免疫球蛋白疾病）病人在「冬天」出現手指遇冷變白變紫與耳廓的皮膚壞死——這是冷凝球蛋白造成的血管阻塞，應檢驗冷凝球蛋白（採血與運送過程必須保溫至 37 度，否則會偽陰性）。\n❌ (B) 凝血酶原時間評估的是外在凝血路徑，與此無關。\n❌ (C) 抗核抗體用於自體免疫疾病篩檢，但本例病因明確指向單株蛋白。\n❌ (D) 蛋白電泳可證實有單株蛋白（病人已診斷骨髓瘤，早已知道），但無法解釋「遇冷發作」的機轉。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Cryoglobulinemia）。"
+   "exp": "✅ (A) 多發性骨髓瘤（單株免疫球蛋白疾病）病人在「冬天」出現手指遇冷變白變紫與耳廓的皮膚壞死——這是冷凝球蛋白造成的血管阻塞，應檢驗冷凝球蛋白（採血與運送過程必須保溫至 37 度，否則會偽陰性）。\n❌ (B) 凝血酶原時間評估的是外在凝血路徑，與此無關。\n❌ (C) 抗核抗體用於自體免疫疾病篩檢，但本例病因明確指向單株蛋白。\n❌ (D) 蛋白電泳可證實有單株蛋白（病人已診斷骨髓瘤，早已知道），但無法解釋「遇冷發作」的機轉。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Cryoglobulinemia）。",
+   "fig": "img/q/102030_102_0103_37.webp"
   },
   {
    "n": 38,
@@ -545,7 +550,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med3'] = {
     "Juxta-articular osteoporosis"
    ],
    "a": 0,
-   "exp": "✅ (A) 骨刺（骨贅）是「退化性關節炎」的特徵——它不會出現在類風濕性關節炎的 X 光上（類風濕是侵蝕與破壞，不是增生）。\n❌ (B) 有出現：關節腔均勻變窄（軟骨破壞）。\n❌ (C) 有出現：關節邊緣的骨侵蝕，是類風濕性關節炎的標誌。\n❌ (D) 有出現：關節周圍骨質疏鬆（發炎造成的局部脫鈣）。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Radiographic features of RA vs OA）。"
+   "exp": "✅ (A) 骨刺（骨贅）是「退化性關節炎」的特徵——它不會出現在類風濕性關節炎的 X 光上（類風濕是侵蝕與破壞，不是增生）。\n❌ (B) 有出現：關節腔均勻變窄（軟骨破壞）。\n❌ (C) 有出現：關節邊緣的骨侵蝕，是類風濕性關節炎的標誌。\n❌ (D) 有出現：關節周圍骨質疏鬆（發炎造成的局部脫鈣）。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Radiographic features of RA vs OA）。",
+   "fig": "img/q/102030_102_0103_38.webp"
   },
   {
    "n": 39,
@@ -769,7 +775,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med3'] = {
     "縱膈腔鏡檢查"
    ],
    "a": 3,
-   "exp": "✅ (D) 胸部 X 光顯示「前縱膈腔腫塊」——縱膈鏡（或前縱膈切開術）可直接取得足量組織做病理與免疫染色，是確定診斷（淋巴瘤、胸腺瘤、生殖細胞瘤）最有幫助的檢查。\n❌ (A) 支氣管鏡只能取到氣道內或鄰近的病灶。\n❌ (B) 肋膜切片針對的是肋膜病變。\n❌ (C) 核子攝影只能提供代謝活性，無法確診。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Anterior mediastinal mass: tissue diagnosis）。"
+   "exp": "✅ (D) 胸部 X 光顯示「前縱膈腔腫塊」——縱膈鏡（或前縱膈切開術）可直接取得足量組織做病理與免疫染色，是確定診斷（淋巴瘤、胸腺瘤、生殖細胞瘤）最有幫助的檢查。\n❌ (A) 支氣管鏡只能取到氣道內或鄰近的病灶。\n❌ (B) 肋膜切片針對的是肋膜病變。\n❌ (C) 核子攝影只能提供代謝活性，無法確診。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Anterior mediastinal mass: tissue diagnosis）。",
+   "fig": "img/q/102030_102_0103_54.webp"
   },
   {
    "n": 55,
@@ -895,7 +902,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med3'] = {
     "治療以 Metronidazole 為首選用藥"
    ],
    "a": 0,
-   "exp": "✅ (A) 最不恰當：致病的是「痢疾阿米巴」（Entamoeba histolytica）；Entamoeba dispar 在型態上完全相同但「不致病」，這正是兩者必須用分子或抗原方法區分的原因。\n❌ (B) 恰當：吃到被囊體污染的食物或水而感染。\n❌ (C) 恰當：細胞免疫低下者（含愛滋病人）風險較高。\n❌ (D) 恰當：metronidazole 是首選，之後需再用腸腔內殺蟲劑清除囊體。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Amebiasis）。"
+   "exp": "✅ (A) 最不恰當：致病的是「痢疾阿米巴」（Entamoeba histolytica）；Entamoeba dispar 在型態上完全相同但「不致病」，這正是兩者必須用分子或抗原方法區分的原因。\n❌ (B) 恰當：吃到被囊體污染的食物或水而感染。\n❌ (C) 恰當：細胞免疫低下者（含愛滋病人）風險較高。\n❌ (D) 恰當：metronidazole 是首選，之後需再用腸腔內殺蟲劑清除囊體。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Amebiasis）。",
+   "fig": "img/q/102030_102_0103_63.webp"
   },
   {
    "n": 64,
@@ -979,7 +987,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med3'] = {
     "胸腺瘤"
    ],
    "a": 3,
-   "exp": "✅ (D) 影像顯示「前縱膈腔」界線清楚的軟組織腫塊——在成人這個位置最常見的就是胸腺瘤（須同時詢問有無重症肌無力症狀）。\n❌ (A) 主動脈瘤與主動脈相連且可見鈣化與血管腔強化。\n❌ (B) 肺動脈瘤同樣是血管性病灶，與肺動脈相連。\n❌ (C) 肺癌位於肺實質內，不是前縱膈的界限清楚腫塊。\n📚 出處：Fraser and Paré's Diagnosis of Diseases of the Chest（Anterior mediastinal masses）。"
+   "exp": "✅ (D) 影像顯示「前縱膈腔」界線清楚的軟組織腫塊——在成人這個位置最常見的就是胸腺瘤（須同時詢問有無重症肌無力症狀）。\n❌ (A) 主動脈瘤與主動脈相連且可見鈣化與血管腔強化。\n❌ (B) 肺動脈瘤同樣是血管性病灶，與肺動脈相連。\n❌ (C) 肺癌位於肺實質內，不是前縱膈的界限清楚腫塊。\n📚 出處：Fraser and Paré's Diagnosis of Diseases of the Chest（Anterior mediastinal masses）。",
+   "fig": "img/q/102030_102_0103_69.webp"
   },
   {
    "n": 70,
@@ -993,7 +1002,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med3'] = {
     "Peutz-Jeghers syndrome"
    ],
    "a": 0,
-   "exp": "✅ (A) 中年女性「同時」出現脊髓病灶（血管母細胞瘤）、腎臟與胰臟病灶——這種多器官同時存在腫瘤／囊腫的組合，是馮希伯-林道症候群（VHL 抑癌基因突變，體染色體顯性）。\n❌ (B) 胰島素瘤會有低血糖發作，且極少轉移到脊髓。\n❌ (C) 腎細胞癌轉移到脊椎確實常見，但同時在胰臟出現病灶並不典型，且無法解釋這樣的多發性組合。\n❌ (D) 波茲-耶格症候群是唇部色素斑加腸道錯構瘤性息肉。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Von Hippel-Lindau disease）。"
+   "exp": "✅ (A) 中年女性「同時」出現脊髓病灶（血管母細胞瘤）、腎臟與胰臟病灶——這種多器官同時存在腫瘤／囊腫的組合，是馮希伯-林道症候群（VHL 抑癌基因突變，體染色體顯性）。\n❌ (B) 胰島素瘤會有低血糖發作，且極少轉移到脊髓。\n❌ (C) 腎細胞癌轉移到脊椎確實常見，但同時在胰臟出現病灶並不典型，且無法解釋這樣的多發性組合。\n❌ (D) 波茲-耶格症候群是唇部色素斑加腸道錯構瘤性息肉。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Von Hippel-Lindau disease）。",
+   "fig": "img/q/102030_102_0103_70.webp"
   },
   {
    "n": 71,
@@ -1119,7 +1129,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med3'] = {
     "此一結果應該是 length-time bias"
    ],
    "a": 2,
-   "exp": "✅ (C) 兩組的肺癌「發生數」（37 對 39）與死亡率其實沒有差別，只有「從診斷後的存活時間」變長——這正是前導時間偏差：篩檢只是把診斷時間提早，病人並沒有真的活得比較久。\n❌ (A) 錯誤：存活時間拉長是偏差造成的假象，不能據此說篩檢有效。\n❌ (B) 錯誤：胸部 X 光篩檢肺癌已被大型試驗證實無法降低死亡率（現行建議是高風險者做低劑量電腦斷層）。\n❌ (D) 長度時間偏差指的是篩檢容易抓到生長緩慢、預後好的腫瘤；本例的設計與數據更直接指向前導時間偏差。\n📚 出處：Gordis, Epidemiology（Lead-time bias）；PLCO trial。"
+   "exp": "✅ (C) 兩組的肺癌「發生數」（37 對 39）與死亡率其實沒有差別，只有「從診斷後的存活時間」變長——這正是前導時間偏差：篩檢只是把診斷時間提早，病人並沒有真的活得比較久。\n❌ (A) 錯誤：存活時間拉長是偏差造成的假象，不能據此說篩檢有效。\n❌ (B) 錯誤：胸部 X 光篩檢肺癌已被大型試驗證實無法降低死亡率（現行建議是高風險者做低劑量電腦斷層）。\n❌ (D) 長度時間偏差指的是篩檢容易抓到生長緩慢、預後好的腫瘤；本例的設計與數據更直接指向前導時間偏差。\n📚 出處：Gordis, Epidemiology（Lead-time bias）；PLCO trial。",
+   "fig": "img/q/102030_102_0103_79.webp"
   },
   {
    "n": 80,

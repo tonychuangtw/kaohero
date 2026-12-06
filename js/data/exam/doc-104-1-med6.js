@@ -405,7 +405,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med6'] = {
     "Doppler flow velocity test"
    ],
    "a": 2,
-   "exp": "✅ (C) 催產素挑釁試驗是以靜脈滴注催產素誘發子宮收縮，觀察胎心率對收縮的反應，其正式名稱就是「收縮壓力試驗」。\n❌ (A) 無壓力試驗是不誘發收縮、單純觀察胎動與加速。\n❌ (B) 乳頭刺激試驗雖然也是收縮壓力試驗的一種做法，但本題明言使用催產素。\n❌ (D) 都卜勒血流速度測定量的是臍動脈或中大腦動脈血流阻力，與收縮無關。\n📚 出處：Williams Obstetrics, 26th ed.（Contraction stress test）。"
+   "exp": "✅ (C) 催產素挑釁試驗是以靜脈滴注催產素誘發子宮收縮，觀察胎心率對收縮的反應，其正式名稱就是「收縮壓力試驗」。\n❌ (A) 無壓力試驗是不誘發收縮、單純觀察胎動與加速。\n❌ (B) 乳頭刺激試驗雖然也是收縮壓力試驗的一種做法，但本題明言使用催產素。\n❌ (D) 都卜勒血流速度測定量的是臍動脈或中大腦動脈血流阻力，與收縮無關。\n📚 出處：Williams Obstetrics, 26th ed.（Contraction stress test）。",
+   "fig": "img/q/104030_102_0106_28.webp"
   },
   {
    "n": 29,
@@ -419,7 +420,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med6'] = {
     "unsatisfactory"
    ],
    "a": 1,
-   "exp": "✅ (B) 圖中在足夠的子宮收縮（10 分鐘內三次）下，胎心率沒有出現晚期減速——收縮壓力試驗判讀為「陰性」，代表胎盤功能足以承受收縮時的短暫缺氧，是令人安心的結果。\n❌ (A) 陽性是指半數以上的收縮都伴隨晚期減速，本圖沒有。\n❌ (C) 可疑是指偶發、非持續性的晚期或明顯變異減速。\n❌ (D) 不滿意是指收縮次數不足或胎心追蹤品質太差無法判讀。\n📚 出處：Williams Obstetrics, 26th ed.（Interpretation of the contraction stress test）。"
+   "exp": "✅ (B) 圖中在足夠的子宮收縮（10 分鐘內三次）下，胎心率沒有出現晚期減速——收縮壓力試驗判讀為「陰性」，代表胎盤功能足以承受收縮時的短暫缺氧，是令人安心的結果。\n❌ (A) 陽性是指半數以上的收縮都伴隨晚期減速，本圖沒有。\n❌ (C) 可疑是指偶發、非持續性的晚期或明顯變異減速。\n❌ (D) 不滿意是指收縮次數不足或胎心追蹤品質太差無法判讀。\n📚 出處：Williams Obstetrics, 26th ed.（Interpretation of the contraction stress test）。",
+   "fig": "img/q/104030_102_0106_28.webp"
   },
   {
    "n": 30,
@@ -461,7 +463,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med6'] = {
     "acoustic stimulation test ; early deceleration"
    ],
    "a": 0,
-   "exp": "✅ (A) 圖上標記胎動且未給催產素或乳頭刺激，屬「無壓力試驗」；箭頭所指是胎動後胎心率短暫上升的波形，即「加速」。\n❌ (B) 乳頭刺激試驗會出現規則子宮收縮，圖中沒有。\n❌ (C) 收縮壓力試驗需誘發收縮，且晚期減速是收縮後才落底的下降波形，與此不符。\n❌ (D) 早期減速的波形是與收縮同步的鏡像下凹，不是上升。\n📚 出處：Williams Obstetrics, 26th ed.（Nonstress test: fetal heart rate acceleration）。"
+   "exp": "✅ (A) 圖上標記胎動且未給催產素或乳頭刺激，屬「無壓力試驗」；箭頭所指是胎動後胎心率短暫上升的波形，即「加速」。\n❌ (B) 乳頭刺激試驗會出現規則子宮收縮，圖中沒有。\n❌ (C) 收縮壓力試驗需誘發收縮，且晚期減速是收縮後才落底的下降波形，與此不符。\n❌ (D) 早期減速的波形是與收縮同步的鏡像下凹，不是上升。\n📚 出處：Williams Obstetrics, 26th ed.（Nonstress test: fetal heart rate acceleration）。",
+   "fig": "img/q/104030_102_0106_32.webp"
   },
   {
    "n": 33,
@@ -475,7 +478,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med6'] = {
     "nonreactive"
    ],
    "a": 2,
-   "exp": "✅ (C) 20 分鐘內出現兩次以上、幅度 ≥15 bpm 且持續 ≥15 秒的加速，無壓力試驗判讀為「有反應性」，代表胎兒中樞神經與自律神經功能良好。\n❌ (A) 陽性／陰性是收縮壓力試驗的判讀用語，不用於無壓力試驗。\n❌ (B) 同上，用錯判讀系統。\n❌ (D) 無反應性是指 40 分鐘內仍達不到加速標準，與圖中所見相反。\n📚 出處：Williams Obstetrics, 26th ed.（Nonstress test: reactive vs nonreactive）。"
+   "exp": "✅ (C) 20 分鐘內出現兩次以上、幅度 ≥15 bpm 且持續 ≥15 秒的加速，無壓力試驗判讀為「有反應性」，代表胎兒中樞神經與自律神經功能良好。\n❌ (A) 陽性／陰性是收縮壓力試驗的判讀用語，不用於無壓力試驗。\n❌ (B) 同上，用錯判讀系統。\n❌ (D) 無反應性是指 40 分鐘內仍達不到加速標準，與圖中所見相反。\n📚 出處：Williams Obstetrics, 26th ed.（Nonstress test: reactive vs nonreactive）。",
+   "fig": "img/q/104030_102_0106_32.webp"
   },
   {
    "n": 34,
@@ -546,7 +550,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med6'] = {
     "導尿後再次超音波掃描"
    ],
    "a": 3,
-   "exp": "✅ (D) 位於子宮「上方」的無回音水囊狀構造，在慢性便秘、可能有排尿困難的少女身上，最該先想到的是「脹滿的膀胱」——導尿後再掃一次，若囊狀物消失即可確診，既簡單又零風險。\n❌ (A) 在還沒排除膀胱之前就做電腦斷層或核磁共振，昂貴且不必要。\n❌ (B) 該病人無性經驗，且水囊在子宮外，做子宮鏡與搔刮完全不對位置。\n❌ (C) 若那是膀胱，經腹穿刺等於刺破膀胱，是嚴重的醫療傷害。\n📚 出處：Callen's Ultrasonography in Obstetrics and Gynecology, 6th ed.（Pelvic cystic masses: the distended bladder as a pitfall）。"
+   "exp": "✅ (D) 位於子宮「上方」的無回音水囊狀構造，在慢性便秘、可能有排尿困難的少女身上，最該先想到的是「脹滿的膀胱」——導尿後再掃一次，若囊狀物消失即可確診，既簡單又零風險。\n❌ (A) 在還沒排除膀胱之前就做電腦斷層或核磁共振，昂貴且不必要。\n❌ (B) 該病人無性經驗，且水囊在子宮外，做子宮鏡與搔刮完全不對位置。\n❌ (C) 若那是膀胱，經腹穿刺等於刺破膀胱，是嚴重的醫療傷害。\n📚 出處：Callen's Ultrasonography in Obstetrics and Gynecology, 6th ed.（Pelvic cystic masses: the distended bladder as a pitfall）。",
+   "fig": "img/q/104030_102_0106_38.webp"
   },
   {
    "n": 39,
@@ -560,7 +565,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med6'] = {
     "尿管及尿管球"
    ],
    "a": 3,
-   "exp": "✅ (D) 影像中箭頭所指的是骨盆腔內、膀胱區呈現高密度的導管與其前端氣囊——那是術前置放的輸尿管導管與導尿管的氣囊，不是病灶。\n❌ (A) 淋巴結是軟組織密度的圓形結節，不會呈現導管狀高密度影像。\n❌ (B) 子宮頸腫塊位於子宮下段中央，形態不規則且與子宮相連。\n❌ (C) 子宮肌瘤是子宮壁上的實質腫塊，可能鈣化但形狀不會是細長導管。\n📚 出處：Radiologic Anatomy of the Pelvis；Te Linde's Operative Gynecology, 12th ed.（Ureteral stent placement before radical pelvic surgery）。"
+   "exp": "✅ (D) 影像中箭頭所指的是骨盆腔內、膀胱區呈現高密度的導管與其前端氣囊——那是術前置放的輸尿管導管與導尿管的氣囊，不是病灶。\n❌ (A) 淋巴結是軟組織密度的圓形結節，不會呈現導管狀高密度影像。\n❌ (B) 子宮頸腫塊位於子宮下段中央，形態不規則且與子宮相連。\n❌ (C) 子宮肌瘤是子宮壁上的實質腫塊，可能鈣化但形狀不會是細長導管。\n📚 出處：Radiologic Anatomy of the Pelvis；Te Linde's Operative Gynecology, 12th ed.（Ureteral stent placement before radical pelvic surgery）。",
+   "fig": "img/q/104030_102_0106_39.webp"
   },
   {
    "n": 40,
@@ -1023,7 +1029,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med6'] = {
     "osteochondroses"
    ],
    "a": 2,
-   "exp": "✅ (C) 3 歲幼兒走路不穩，X 光顯示患側股骨頭骨骺位於髖臼外上方、髖臼發育淺平、Shenton 線中斷——這是先天性（發育性）髖關節脫位未及早發現的典型影像。\n❌ (A) 佩爾特氏病好發於 4–8 歲，影像為股骨頭骨骺變扁、硬化與碎裂，但股骨頭仍在髖臼內。\n❌ (B) 股骨頭骨骺滑脫好發於青春期肥胖少年，不會出現在 3 歲。\n❌ (D) 骨軟骨病是一群骨骺缺血性壞死的統稱，不會造成髖關節脫位的影像。\n📚 出處：Tachdjian's Pediatric Orthopaedics（Developmental dysplasia of the hip）。"
+   "exp": "✅ (C) 3 歲幼兒走路不穩，X 光顯示患側股骨頭骨骺位於髖臼外上方、髖臼發育淺平、Shenton 線中斷——這是先天性（發育性）髖關節脫位未及早發現的典型影像。\n❌ (A) 佩爾特氏病好發於 4–8 歲，影像為股骨頭骨骺變扁、硬化與碎裂，但股骨頭仍在髖臼內。\n❌ (B) 股骨頭骨骺滑脫好發於青春期肥胖少年，不會出現在 3 歲。\n❌ (D) 骨軟骨病是一群骨骺缺血性壞死的統稱，不會造成髖關節脫位的影像。\n📚 出處：Tachdjian's Pediatric Orthopaedics（Developmental dysplasia of the hip）。",
+   "fig": "img/q/104030_102_0106_72.webp"
   },
   {
    "n": 73,
@@ -1037,7 +1044,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med6'] = {
     "阿基里斯肌腱斷裂（Achilles tendon tear）"
    ],
    "a": 0,
-   "exp": "✅ (A) 中年男性運動中突然小腿腹疼痛腫脹（俗稱「網球腿」），超音波在腓腸肌內側頭與比目魚肌之間看到肌纖維中斷與低回音的血腫，彩色都卜勒無血流訊號——這是腓腸肌部分撕裂。\n❌ (B) 血管瘤在彩色都卜勒下會有明顯血流訊號，且無急性外傷病史。\n❌ (C) 膿瘍會有發燒、紅熱與周邊充血的血流增加，且無明確受傷時間點。\n❌ (D) 阿基里斯腱斷裂的病灶在跟腱（腳踝上方），不在小腿腹肌肉內，且會有 Thompson 測驗陽性。\n📚 出處：Musculoskeletal Ultrasound（Tennis leg: medial gastrocnemius tear）。"
+   "exp": "✅ (A) 中年男性運動中突然小腿腹疼痛腫脹（俗稱「網球腿」），超音波在腓腸肌內側頭與比目魚肌之間看到肌纖維中斷與低回音的血腫，彩色都卜勒無血流訊號——這是腓腸肌部分撕裂。\n❌ (B) 血管瘤在彩色都卜勒下會有明顯血流訊號，且無急性外傷病史。\n❌ (C) 膿瘍會有發燒、紅熱與周邊充血的血流增加，且無明確受傷時間點。\n❌ (D) 阿基里斯腱斷裂的病灶在跟腱（腳踝上方），不在小腿腹肌肉內，且會有 Thompson 測驗陽性。\n📚 出處：Musculoskeletal Ultrasound（Tennis leg: medial gastrocnemius tear）。",
+   "fig": "img/q/104030_102_0106_73.webp"
   },
   {
    "n": 74,
@@ -1051,7 +1059,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med6'] = {
     "輸卵管卵巢膿瘍"
    ],
    "a": 0,
-   "exp": "✅ (A) 電腦斷層顯示卵巢腫瘤內含「脂肪密度」（負的 Hounsfield 值）並伴有鈣化（牙齒或骨骼成分）——脂肪加鈣化的組合是成熟囊性畸胎瘤（皮樣囊腫）的診斷特徵。\n❌ (B) 子宮肌瘤位於子宮肌層，呈實質軟組織密度，不會含脂肪。\n❌ (C) 巧克力囊腫（子宮內膜異位瘤）內容物是陳舊血液，密度較高但無脂肪與牙齒鈣化。\n❌ (D) 輸卵管卵巢膿瘍呈厚壁多房、周邊發炎浸潤，臨床上有發燒與白血球上升。\n📚 出處：Radiology of the Female Pelvis；Callen's Ultrasonography in Obstetrics and Gynecology, 6th ed.（Mature cystic teratoma）。"
+   "exp": "✅ (A) 電腦斷層顯示卵巢腫瘤內含「脂肪密度」（負的 Hounsfield 值）並伴有鈣化（牙齒或骨骼成分）——脂肪加鈣化的組合是成熟囊性畸胎瘤（皮樣囊腫）的診斷特徵。\n❌ (B) 子宮肌瘤位於子宮肌層，呈實質軟組織密度，不會含脂肪。\n❌ (C) 巧克力囊腫（子宮內膜異位瘤）內容物是陳舊血液，密度較高但無脂肪與牙齒鈣化。\n❌ (D) 輸卵管卵巢膿瘍呈厚壁多房、周邊發炎浸潤，臨床上有發燒與白血球上升。\n📚 出處：Radiology of the Female Pelvis；Callen's Ultrasonography in Obstetrics and Gynecology, 6th ed.（Mature cystic teratoma）。",
+   "fig": "img/q/104030_102_0106_74.webp"
   },
   {
    "n": 75,
@@ -1065,7 +1074,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med6'] = {
     "腹膜膿瘍"
    ],
    "a": 1,
-   "exp": "✅ (B) 錯誤：子宮內膜異位是內膜組織長在子宮以外，屬慢性疼痛與不孕的疾病，不會造成急性腹膜炎，也與避孕器穿孔無關。\n❌ (A) 可能：避孕器長期置放合併感染可造成子宮腔積膿。\n❌ (C) 可能：避孕器（尤其停經後長期未取出者）可穿透子宮壁造成壞死穿孔，是本例最該考慮的診斷。\n❌ (D) 可能：穿孔後感染擴散即形成腹腔膿瘍與腹膜炎。\n📚 出處：Williams Gynecology, 4th ed.（Intrauterine device complications: uterine perforation）。"
+   "exp": "✅ (B) 錯誤：子宮內膜異位是內膜組織長在子宮以外，屬慢性疼痛與不孕的疾病，不會造成急性腹膜炎，也與避孕器穿孔無關。\n❌ (A) 可能：避孕器長期置放合併感染可造成子宮腔積膿。\n❌ (C) 可能：避孕器（尤其停經後長期未取出者）可穿透子宮壁造成壞死穿孔，是本例最該考慮的診斷。\n❌ (D) 可能：穿孔後感染擴散即形成腹腔膿瘍與腹膜炎。\n📚 出處：Williams Gynecology, 4th ed.（Intrauterine device complications: uterine perforation）。",
+   "fig": "img/q/104030_102_0106_75.webp"
   },
   {
    "n": 76,

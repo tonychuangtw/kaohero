@@ -889,7 +889,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "體動脈（systemic artery）血中氧分壓（ ） 顯著降低時，頸動脈體（carotid body）內球細胞（glomus cell） 細胞膜（plasma membrane）會發生下列何種反應？",
+   "q": "體動脈（systemic artery）血中氧分壓（PaO₂）顯著降低時，頸動脈體（carotid body）內球細胞（glomus cell） 細胞膜（plasma membrane）會發生下列何種反應？",
    "o": [
     "對氧氣敏感性鉀離子通道（O2-sensitive K+ channel）受抑制，細胞膜電位去極化（membrane depolarization）",
     "對氧氣敏感性鉀離子通道（O2-sensitive K+ channel）活化，細胞膜電位去極化（membrane depolarization）",

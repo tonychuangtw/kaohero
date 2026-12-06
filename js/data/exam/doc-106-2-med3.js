@@ -153,7 +153,8 @@ window.APP_EXAM_PAPERS['doc-106-2-med3'] = {
     "psoriatic arthritis"
    ],
    "a": 3,
-   "exp": "✅ (D) 乾癬病史多年後出現「香腸指」（整指瀰漫腫脹）、遠端指骨間關節發炎與指甲增厚變形——這三項合起來就是乾癬性關節炎的典型表現。\n❌ (A) 退化性關節炎雖侵犯遠端指骨間關節，但形成的是骨性硬結節，不會有香腸指與指甲病變。\n❌ (B) 類風濕性關節炎不侵犯遠端指骨間關節，也不會有香腸指。\n❌ (C) 甲癬只影響指甲，不會造成關節腫脹發炎。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. The Spondyloarthritides（Psoriatic arthritis; dactylitis）。"
+   "exp": "✅ (D) 乾癬病史多年後出現「香腸指」（整指瀰漫腫脹）、遠端指骨間關節發炎與指甲增厚變形——這三項合起來就是乾癬性關節炎的典型表現。\n❌ (A) 退化性關節炎雖侵犯遠端指骨間關節，但形成的是骨性硬結節，不會有香腸指與指甲病變。\n❌ (B) 類風濕性關節炎不侵犯遠端指骨間關節，也不會有香腸指。\n❌ (C) 甲癬只影響指甲，不會造成關節腫脹發炎。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. The Spondyloarthritides（Psoriatic arthritis; dactylitis）。",
+   "fig": "img/q/106080_302_11_10.webp"
   },
   {
    "n": 11,
@@ -223,7 +224,8 @@ window.APP_EXAM_PAPERS['doc-106-2-med3'] = {
     "measles"
    ],
    "a": 0,
-   "exp": "✅ (A) 到蘭嶼旅遊後出現發燒、頭痛、淡紅色斑丘疹，加上膕窩處「無痛的黑色焦痂」與肝功能異常——這是恙蟲病的教科書級表現，蘭嶼、綠島與金門都是高流行區。\n❌ (B) 藥物過敏不會有焦痂，也不會有這種疫區旅遊史。\n❌ (C) 水痘的皮疹是不同階段並存的水疱，會癢，且不會形成單一焦痂。\n❌ (D) 麻疹有高燒、咳嗽、結膜炎與科氏斑，皮疹自臉部往下蔓延。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Rickettsial Diseases（Scrub typhus）；衛福部疾管署恙蟲病指引。"
+   "exp": "✅ (A) 到蘭嶼旅遊後出現發燒、頭痛、淡紅色斑丘疹，加上膕窩處「無痛的黑色焦痂」與肝功能異常——這是恙蟲病的教科書級表現，蘭嶼、綠島與金門都是高流行區。\n❌ (B) 藥物過敏不會有焦痂，也不會有這種疫區旅遊史。\n❌ (C) 水痘的皮疹是不同階段並存的水疱，會癢，且不會形成單一焦痂。\n❌ (D) 麻疹有高燒、咳嗽、結膜炎與科氏斑，皮疹自臉部往下蔓延。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Rickettsial Diseases（Scrub typhus）；衛福部疾管署恙蟲病指引。",
+   "fig": "img/q/106080_302_11_15.webp"
   },
   {
    "n": 16,
@@ -363,7 +365,8 @@ window.APP_EXAM_PAPERS['doc-106-2-med3'] = {
     "gastroesophageal reflux disease"
    ],
    "a": 2,
-   "exp": "✅ (C) 大量飲酒後「先劇烈嘔吐、後吐鮮血」，胃鏡在食道胃交界處看到縱向黏膜撕裂——這是馬洛里-魏斯撕裂，因腹壓驟升造成黏膜層與黏膜下層裂開，多數可自行止血或以止血夾處理。\n❌ (A) 食道靜脈瘤出血通常一開始就大量吐血，且病人有肝硬化與門脈高壓病史，內視鏡可見曲張靜脈。\n❌ (B) 消化性潰瘍出血多以解黑便或吐咖啡色物表現，病灶在胃或十二指腸而非交界處。\n❌ (D) 胃食道逆流造成的是糜爛性食道炎，不會有大量鮮血與縱向撕裂。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Gastrointestinal Bleeding（Mallory-Weiss tear）。"
+   "exp": "✅ (C) 大量飲酒後「先劇烈嘔吐、後吐鮮血」，胃鏡在食道胃交界處看到縱向黏膜撕裂——這是馬洛里-魏斯撕裂，因腹壓驟升造成黏膜層與黏膜下層裂開，多數可自行止血或以止血夾處理。\n❌ (A) 食道靜脈瘤出血通常一開始就大量吐血，且病人有肝硬化與門脈高壓病史，內視鏡可見曲張靜脈。\n❌ (B) 消化性潰瘍出血多以解黑便或吐咖啡色物表現，病灶在胃或十二指腸而非交界處。\n❌ (D) 胃食道逆流造成的是糜爛性食道炎，不會有大量鮮血與縱向撕裂。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Gastrointestinal Bleeding（Mallory-Weiss tear）。",
+   "fig": "img/q/106080_302_11_25.webp"
   },
   {
    "n": 26,
@@ -517,7 +520,8 @@ window.APP_EXAM_PAPERS['doc-106-2-med3'] = {
     "冰凍肩（frozen shoulder）"
    ],
    "a": 2,
-   "exp": "✅ (C) 中年女性突發性、劇烈到消炎藥壓不住的肩痛，壓痛點在三角肌下滑液囊，影像可見肩峰下鈣化沉積——這是磷灰石結晶（鈣化性肌腱炎）引發的急性發炎，又稱「米爾瓦基肩」，急性期疼痛程度往往比痛風還劇烈。\n❌ (A) 尿酸 8.0 只是輕度偏高，痛風極少以肩關節為首發部位。\n❌ (B) 類風濕因子 30 屬輕度升高，缺乏特異性，且類風濕性關節炎是多發對稱、慢性起病。\n❌ (D) 冰凍肩是「漸進性」活動受限，不會突然劇痛，影像上也沒有鈣化沉積。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Gout and Other Crystal-Associated Arthropathies（Basic calcium phosphate/apatite deposition disease）。"
+   "exp": "✅ (C) 中年女性突發性、劇烈到消炎藥壓不住的肩痛，壓痛點在三角肌下滑液囊，影像可見肩峰下鈣化沉積——這是磷灰石結晶（鈣化性肌腱炎）引發的急性發炎，又稱「米爾瓦基肩」，急性期疼痛程度往往比痛風還劇烈。\n❌ (A) 尿酸 8.0 只是輕度偏高，痛風極少以肩關節為首發部位。\n❌ (B) 類風濕因子 30 屬輕度升高，缺乏特異性，且類風濕性關節炎是多發對稱、慢性起病。\n❌ (D) 冰凍肩是「漸進性」活動受限，不會突然劇痛，影像上也沒有鈣化沉積。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Gout and Other Crystal-Associated Arthropathies（Basic calcium phosphate/apatite deposition disease）。",
+   "fig": "img/q/106080_302_11_36.webp"
   },
   {
    "n": 37,
@@ -587,7 +591,8 @@ window.APP_EXAM_PAPERS['doc-106-2-med3'] = {
     "adult T cell lymphoma/leukemia"
    ],
    "a": 1,
-   "exp": "✅ (B) 青少年男性、頸部淋巴結腫大，加上胸部 X 光顯示前縱隔腔腫塊（可能合併肋膜積液）——這是前驅 T 細胞淋巴芽細胞淋巴瘤的典型表現，因為 T 細胞來自胸腺，腫瘤自然長在前縱隔。\n❌ (A) 前驅 B 細胞型多以骨髓侵犯（白血病型）表現，不會形成縱隔腫塊。\n❌ (C) 伯基特氏淋巴瘤好發於腹部（迴盲部）或顎骨，且腫瘤生長極快、乳酸脫氫酶飆高。\n❌ (D) 成人 T 細胞白血病與人類 T 細胞白血病病毒第一型相關，好發於中老年，伴高血鈣與溶骨病變。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Malignancies of Lymphoid Cells（T-lymphoblastic lymphoma）。"
+   "exp": "✅ (B) 青少年男性、頸部淋巴結腫大，加上胸部 X 光顯示前縱隔腔腫塊（可能合併肋膜積液）——這是前驅 T 細胞淋巴芽細胞淋巴瘤的典型表現，因為 T 細胞來自胸腺，腫瘤自然長在前縱隔。\n❌ (A) 前驅 B 細胞型多以骨髓侵犯（白血病型）表現，不會形成縱隔腫塊。\n❌ (C) 伯基特氏淋巴瘤好發於腹部（迴盲部）或顎骨，且腫瘤生長極快、乳酸脫氫酶飆高。\n❌ (D) 成人 T 細胞白血病與人類 T 細胞白血病病毒第一型相關，好發於中老年，伴高血鈣與溶骨病變。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Malignancies of Lymphoid Cells（T-lymphoblastic lymphoma）。",
+   "fig": "img/q/106080_302_11_41.webp"
   },
   {
    "n": 42,
@@ -1049,7 +1054,8 @@ window.APP_EXAM_PAPERS['doc-106-2-med3'] = {
     "acute pancreatitis"
    ],
    "a": 3,
-   "exp": "✅ (D) 急性上腹痛合併噁心嘔吐，電腦斷層顯示胰臟腫大、輪廓模糊並有胰周脂肪浮腫與液體滯留——這是急性胰臟炎的典型影像。\n❌ (A) 急性胃炎在電腦斷層上通常沒有明顯發現，診斷靠內視鏡。\n❌ (B) 缺血性腸病變會看到腸壁增厚、腸壁積氣或腸繫膜血管阻塞，病灶在腸道而非胰臟。\n❌ (C) 急性十二指腸炎的影像變化侷限於腸壁，不會有胰周脂肪浮腫。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Acute and Chronic Pancreatitis（Imaging）。"
+   "exp": "✅ (D) 急性上腹痛合併噁心嘔吐，電腦斷層顯示胰臟腫大、輪廓模糊並有胰周脂肪浮腫與液體滯留——這是急性胰臟炎的典型影像。\n❌ (A) 急性胃炎在電腦斷層上通常沒有明顯發現，診斷靠內視鏡。\n❌ (B) 缺血性腸病變會看到腸壁增厚、腸壁積氣或腸繫膜血管阻塞，病灶在腸道而非胰臟。\n❌ (C) 急性十二指腸炎的影像變化侷限於腸壁，不會有胰周脂肪浮腫。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Acute and Chronic Pancreatitis（Imaging）。",
+   "fig": "img/q/106080_302_11_74.webp"
   },
   {
    "n": 75,
@@ -1091,7 +1097,8 @@ window.APP_EXAM_PAPERS['doc-106-2-med3'] = {
     "注射adenosine"
    ],
    "a": 2,
-   "exp": "✅ (C) 病人已因心搏過速出現休克徵象（血壓 70/30、意識模糊、冒冷汗）——這是「不穩定的頻脈」，處置就是立即同步電擊整流，不能再花時間試藥。\n❌ (A) 頸動脈竇按摩只適用於血流動力學穩定的窄波頻脈。\n❌ (B) atropine 用於心搏過「緩」，方向完全相反。\n❌ (D) adenosine 也只用於穩定的窄波規則頻脈；病人已休克，不應延誤電擊。\n📚 出處：AHA ACLS Guidelines（Tachycardia with a pulse algorithm）；Harrison's, 21st ed.。"
+   "exp": "✅ (C) 病人已因心搏過速出現休克徵象（血壓 70/30、意識模糊、冒冷汗）——這是「不穩定的頻脈」，處置就是立即同步電擊整流，不能再花時間試藥。\n❌ (A) 頸動脈竇按摩只適用於血流動力學穩定的窄波頻脈。\n❌ (B) atropine 用於心搏過「緩」，方向完全相反。\n❌ (D) adenosine 也只用於穩定的窄波規則頻脈；病人已休克，不應延誤電擊。\n📚 出處：AHA ACLS Guidelines（Tachycardia with a pulse algorithm）；Harrison's, 21st ed.。",
+   "fig": "img/q/106080_302_11_77.webp"
   },
   {
    "n": 78,

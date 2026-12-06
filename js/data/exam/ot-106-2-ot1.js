@@ -967,7 +967,8 @@ window.APP_EXAM_PAPERS['ot-106-2-ot1'] = {
     "6000"
    ],
    "a": 1,
-   "exp": "✅ (B) 說明：Bohr死腔公式：VD＝VT×(PACO2−PECO2)/PACO2＝500×(40−28)/40＝500×0.3＝150 mL。\n❌ (A) 125 mL對應之呼氣CO2分壓不符計算結果。\n❌ (C) 250 mL為分母誤用或比例錯誤所致。\n❌ (D) 6000 mL數值過大，顯然非死腔容積。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》肺通氣與死腔章節；Bohr方程式。"
+   "exp": "✅ (B) 說明：Bohr死腔公式：VD＝VT×(PACO2−PECO2)/PACO2＝500×(40−28)/40＝500×0.3＝150 mL。\n❌ (A) 125 mL對應之呼氣CO2分壓不符計算結果。\n❌ (C) 250 mL為分母誤用或比例錯誤所致。\n❌ (D) 6000 mL數值過大，顯然非死腔容積。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》肺通氣與死腔章節；Bohr方程式。",
+   "fig": "img/q/106100_312_11_68.webp"
   },
   {
    "n": 69,

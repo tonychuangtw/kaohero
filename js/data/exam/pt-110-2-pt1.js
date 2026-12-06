@@ -834,7 +834,7 @@ window.APP_EXAM_PAPERS['pt-110-2-pt1'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "下列那一條肌肉沒有通過距下關節軸（subtalar joint）的外側？①脛後肌（tibialis posterior） ②腓骨長肌（peroneus longus） ③伸 趾長肌（extensor hallucis longus） ④腓骨短肌（peroneus brevis）",
+   "q": "下列那一條肌肉沒有通過距下關節軸（subtalar joint）的外側？①脛後肌（tibialis posterior） ②腓骨長肌（peroneus longus） ③伸𧿹趾長肌（extensor hallucis longus） ④腓骨短肌（peroneus brevis）",
    "o": [
     "僅①",
     "①③",

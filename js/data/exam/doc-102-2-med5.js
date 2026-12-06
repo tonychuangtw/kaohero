@@ -24,10 +24,11 @@ window.APP_EXAM_PAPERS['doc-102-2-med5'] = {
     "病變位於下肺葉",
     "為良性病變的機會較大",
     "每月定期追蹤病患病變大小的變化",
-    "應考慮作診斷性切片 圖一 圖二"
+    "應考慮作診斷性切片"
    ],
    "a": 3,
-   "exp": "✅ (D) 中年女性、持續咳嗽兩個多月、電腦斷層顯示肺部病灶——不論是否吸菸，都必須取得組織診斷（不吸菸的女性肺腺癌在臺灣相當常見），應安排診斷性切片。\n❌ (A) 病灶位置的描述與影像不符。\n❌ (B) 有症狀且持續存在的病灶不能先假設良性。\n❌ (C) 「每月追蹤」既無實證依據，又會延誤可能的癌症治療。\n📚 出處：Fleischner Society Guidelines；Harrison's, 21st ed.（Solitary pulmonary nodule）。"
+   "exp": "✅ (D) 中年女性、持續咳嗽兩個多月、電腦斷層顯示肺部病灶——不論是否吸菸，都必須取得組織診斷（不吸菸的女性肺腺癌在臺灣相當常見），應安排診斷性切片。\n❌ (A) 病灶位置的描述與影像不符。\n❌ (B) 有症狀且持續存在的病灶不能先假設良性。\n❌ (C) 「每月追蹤」既無實證依據，又會延誤可能的癌症治療。\n📚 出處：Fleischner Society Guidelines；Harrison's, 21st ed.（Solitary pulmonary nodule）。",
+   "fig": "img/q/102110_102_0105_1.webp"
   },
   {
    "n": 2,
@@ -41,7 +42,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med5'] = {
     "以神經性上皮（neuroepithelium）為主"
    ],
    "a": 2,
-   "exp": "✅ (C) 切片顯示腫瘤細胞排列成「腺體（腺管）結構」並可能有黏液分泌——這是肺腺癌的組織學特徵（也是不吸菸女性最常見的肺癌型態）。\n❌ (A) 乾酪性壞死是結核的肉芽腫特徵。\n❌ (B) 角質珠與細胞間橋是「鱗狀細胞癌」的特徵。\n❌ (D) 小細胞癌的細胞小、胞質稀少並呈現神經內分泌分化（不是神經上皮）。\n📚 出處：WHO Classification of Lung Tumours；Robbins, 10th ed.。"
+   "exp": "✅ (C) 切片顯示腫瘤細胞排列成「腺體（腺管）結構」並可能有黏液分泌——這是肺腺癌的組織學特徵（也是不吸菸女性最常見的肺癌型態）。\n❌ (A) 乾酪性壞死是結核的肉芽腫特徵。\n❌ (B) 角質珠與細胞間橋是「鱗狀細胞癌」的特徵。\n❌ (D) 小細胞癌的細胞小、胞質稀少並呈現神經內分泌分化（不是神經上皮）。\n📚 出處：WHO Classification of Lung Tumours；Robbins, 10th ed.。",
+   "fig": "img/q/102110_102_0105_1.webp"
   },
   {
    "n": 3,
@@ -657,7 +659,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med5'] = {
     "大量喝水和抗生素治療"
    ],
    "a": 2,
-   "exp": "✅ (C) 12 歲女童右下腹痛合併反彈痛、白血球 16,500 且嗜中性球 88%，電腦斷層顯示闌尾腫大——這是急性闌尾炎，處置是闌尾切除術。\n❌ (A) 體外震波是治療結石，與此無關。\n❌ (B) 輸尿管鏡同樣是治療結石。\n❌ (D) 已有腹膜刺激徵象，只給水與抗生素會延誤破裂。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Acute appendicitis）。"
+   "exp": "✅ (C) 12 歲女童右下腹痛合併反彈痛、白血球 16,500 且嗜中性球 88%，電腦斷層顯示闌尾腫大——這是急性闌尾炎，處置是闌尾切除術。\n❌ (A) 體外震波是治療結石，與此無關。\n❌ (B) 輸尿管鏡同樣是治療結石。\n❌ (D) 已有腹膜刺激徵象，只給水與抗生素會延誤破裂。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Acute appendicitis）。",
+   "fig": "img/q/102110_102_0105_46.webp"
   },
   {
    "n": 47,
@@ -841,7 +844,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med5'] = {
     "蒙特基亞氏骨折（Monteggia’s fracture）"
    ],
    "a": 3,
-   "exp": "✅ (D) X 光顯示「尺骨近端骨折合併橈骨頭脫臼」——這是蒙特吉亞骨折（兒童常見），關鍵在於不能只看到尺骨骨折而漏掉橈骨頭脫位（每張前臂片都要確認橈骨頭與肱骨小頭的對位）。\n❌ (A) 柯力氏骨折是橈骨遠端骨折併背側移位（老年人跌倒）。\n❌ (B) 巴頓氏骨折是橈骨遠端關節內骨折併腕關節半脫位。\n❌ (C) 蓋氏骨折是「橈骨」骨折合併遠端橈尺關節脫位，位置與本例相反。\n📚 出處：Rockwood and Green's Fractures in Children（Monteggia fracture）。"
+   "exp": "✅ (D) X 光顯示「尺骨近端骨折合併橈骨頭脫臼」——這是蒙特吉亞骨折（兒童常見），關鍵在於不能只看到尺骨骨折而漏掉橈骨頭脫位（每張前臂片都要確認橈骨頭與肱骨小頭的對位）。\n❌ (A) 柯力氏骨折是橈骨遠端骨折併背側移位（老年人跌倒）。\n❌ (B) 巴頓氏骨折是橈骨遠端關節內骨折併腕關節半脫位。\n❌ (C) 蓋氏骨折是「橈骨」骨折合併遠端橈尺關節脫位，位置與本例相反。\n📚 出處：Rockwood and Green's Fractures in Children（Monteggia fracture）。",
+   "fig": "img/q/102110_102_0105_59.webp"
   },
   {
    "n": 60,
@@ -855,7 +859,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med5'] = {
     "左股骨頭部缺血性壞死（Legg-Calvĕ-Perthes disease）"
    ],
    "a": 2,
-   "exp": "✅ (C) 青春期、肥胖的青少年出現腹股溝與大腿內側轉移痛，運動後突然劇痛無法行走——這是股骨頭骨骺滑脫（X 光正面可能只看到骨骺高度變低，蛙式側位更清楚），須立即禁止負重並手術固定。\n❌ (A) 化膿性關節炎會有發燒與感染指標上升，且不會與運動誘發相關。\n❌ (B) 創傷性脫位需要高能量外力（車禍），跳遠不足以造成。\n❌ (D) 佩爾特氏病好發於 4–8 歲兒童，病程是數月的漸進跛行。\n📚 出處：Tachdjian's Pediatric Orthopaedics（Slipped capital femoral epiphysis）。"
+   "exp": "✅ (C) 青春期、肥胖的青少年出現腹股溝與大腿內側轉移痛，運動後突然劇痛無法行走——這是股骨頭骨骺滑脫（X 光正面可能只看到骨骺高度變低，蛙式側位更清楚），須立即禁止負重並手術固定。\n❌ (A) 化膿性關節炎會有發燒與感染指標上升，且不會與運動誘發相關。\n❌ (B) 創傷性脫位需要高能量外力（車禍），跳遠不足以造成。\n❌ (D) 佩爾特氏病好發於 4–8 歲兒童，病程是數月的漸進跛行。\n📚 出處：Tachdjian's Pediatric Orthopaedics（Slipped capital femoral epiphysis）。",
+   "fig": "img/q/102110_102_0105_60.webp"
   },
   {
    "n": 61,
@@ -869,7 +874,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med5'] = {
     "行近端股骨內翻切骨手術（varus osteotomy）"
    ],
    "a": 2,
-   "exp": "✅ (C) 股骨頭骨骺滑脫的標準治療是「原位以單一空心螺絲固定」——目的是防止繼續滑脫並促使骨骺癒合；不做復位是為了避免傷及旋股內側動脈而造成股骨頭壞死。\n❌ (A) 這不是感染，抗生素無用。\n❌ (B) 徒手復位會大幅增加缺血性壞死的風險，屬禁忌。\n❌ (D) 內翻切骨術是後期嚴重變形的矯正手術，不是急性期處置。\n📚 出處：Tachdjian's Pediatric Orthopaedics（SCFE: in situ fixation）。"
+   "exp": "✅ (C) 股骨頭骨骺滑脫的標準治療是「原位以單一空心螺絲固定」——目的是防止繼續滑脫並促使骨骺癒合；不做復位是為了避免傷及旋股內側動脈而造成股骨頭壞死。\n❌ (A) 這不是感染，抗生素無用。\n❌ (B) 徒手復位會大幅增加缺血性壞死的風險，屬禁忌。\n❌ (D) 內翻切骨術是後期嚴重變形的矯正手術，不是急性期處置。\n📚 出處：Tachdjian's Pediatric Orthopaedics（SCFE: in situ fixation）。",
+   "fig": "img/q/102110_102_0105_60.webp"
   },
   {
    "n": 62,
@@ -883,7 +889,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med5'] = {
     "馬蹄足（ankle equinus）"
    ],
    "a": 1,
-   "exp": "✅ (B) 不包括：先天性馬蹄內翻足（俗稱杵狀足）的四大變形是「後足內翻、後足馬蹄（下垂）、中足高弓、前足內收」——足弓是「增高」（高弓足），絕不是扁平足。\n❌ (A) 包括：前足內收。\n❌ (C) 包括：足跟（後足）內翻。\n❌ (D) 包括：踝關節馬蹄下垂。\n📚 出處：Tachdjian's Pediatric Orthopaedics（Clubfoot: CAVE deformity）。"
+   "exp": "✅ (B) 不包括：先天性馬蹄內翻足（俗稱杵狀足）的四大變形是「後足內翻、後足馬蹄（下垂）、中足高弓、前足內收」——足弓是「增高」（高弓足），絕不是扁平足。\n❌ (A) 包括：前足內收。\n❌ (C) 包括：足跟（後足）內翻。\n❌ (D) 包括：踝關節馬蹄下垂。\n📚 出處：Tachdjian's Pediatric Orthopaedics（Clubfoot: CAVE deformity）。",
+   "fig": "img/q/102110_102_0105_62.webp"
   },
   {
    "n": 63,
@@ -897,7 +904,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med5'] = {
     "痛風性關節炎併骨囊腫（gouty arthritis with bone cyst）"
    ],
    "a": 1,
-   "exp": "✅ (B) 老年女性、單側膝關節逐漸加劇的疼痛，磁振造影在股骨內髁負重面看到局部的骨髓水腫與軟骨下病灶——這是膝關節自發性骨壞死（好發於 60 歲以上女性），後續造成關節塌陷與退化性關節炎。\n❌ (A) 類風濕性關節炎是多關節、對稱性且有全身症狀。\n❌ (C) 感染性關節炎會有發燒、紅腫熱與發炎指標飆高。\n❌ (D) 痛風性關節炎是急性反覆發作，且好發於第一蹠趾關節。\n📚 出處：Rockwood and Green's / Musculoskeletal MRI（Spontaneous osteonecrosis of the knee）。"
+   "exp": "✅ (B) 老年女性、單側膝關節逐漸加劇的疼痛，磁振造影在股骨內髁負重面看到局部的骨髓水腫與軟骨下病灶——這是膝關節自發性骨壞死（好發於 60 歲以上女性），後續造成關節塌陷與退化性關節炎。\n❌ (A) 類風濕性關節炎是多關節、對稱性且有全身症狀。\n❌ (C) 感染性關節炎會有發燒、紅腫熱與發炎指標飆高。\n❌ (D) 痛風性關節炎是急性反覆發作，且好發於第一蹠趾關節。\n📚 出處：Rockwood and Green's / Musculoskeletal MRI（Spontaneous osteonecrosis of the knee）。",
+   "fig": "img/q/102110_102_0105_63.webp"
   },
   {
    "n": 64,
@@ -1015,7 +1023,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med5'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "一位 35 歲男性病患，在一次跌倒之後，小腿有疼痛及腫脹，症狀持續；最近兩個月有加重趨勢，且 患部紅腫；病患接受小腿 MRI 檢查；A 圖為 T1WI, sagittal view；B 圖為 T2 WI, axial view。正確的診 斷為何？ A圖 B圖",
+   "q": "一位 35 歲男性病患，在一次跌倒之後，小腿有疼痛及腫脹，症狀持續；最近兩個月有加重趨勢，且 患部紅腫；病患接受小腿 MRI 檢查；A 圖為 T1WI, sagittal view；B 圖為 T2 WI, axial view。正確的診 斷為何？",
    "o": [
     "post-traumatic fracture of tibia",
     "primary bone tumor, complicated with fracture",
@@ -1023,7 +1031,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med5'] = {
     "chronic osteomyelitis with sinus tract of fibula"
    ],
    "a": 2,
-   "exp": "✅ (C) 外傷後持續數月的小腿疼痛腫脹並紅腫，磁振造影顯示「脛骨」骨髓訊號異常並有貫穿至皮膚的竇道——這是慢性骨髓炎合併竇道形成。\n❌ (A) 單純外傷後骨折不會有持續數月加重的紅腫與竇道。\n❌ (B) 原發性骨腫瘤會有軟組織腫塊與骨膜反應，但不會形成竇道。\n❌ (D) 病灶在脛骨（承重的主要骨骼）而非腓骨。\n📚 出處：Musculoskeletal MRI（Chronic osteomyelitis with sinus tract）。"
+   "exp": "✅ (C) 外傷後持續數月的小腿疼痛腫脹並紅腫，磁振造影顯示「脛骨」骨髓訊號異常並有貫穿至皮膚的竇道——這是慢性骨髓炎合併竇道形成。\n❌ (A) 單純外傷後骨折不會有持續數月加重的紅腫與竇道。\n❌ (B) 原發性骨腫瘤會有軟組織腫塊與骨膜反應，但不會形成竇道。\n❌ (D) 病灶在脛骨（承重的主要骨骼）而非腓骨。\n📚 出處：Musculoskeletal MRI（Chronic osteomyelitis with sinus tract）。",
+   "fig": "img/q/102110_102_0105_72.webp"
   },
   {
    "n": 73,
@@ -1037,7 +1046,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med5'] = {
     "腎挫傷併發急性腎盂腎炎（acute pyelonephritis）"
    ],
    "a": 0,
-   "exp": "✅ (A) 腎臟外傷後「數週至數月」才發生的延遲性大量血尿，血管攝影可見腎動脈分支處的囊袋狀顯影——這是外傷後假性動脈瘤破入集尿系統。\n❌ (B) 動靜脈廔管的影像特徵是動脈期就看到靜脈提早顯影。\n❌ (C) 被膜下血腫在血管攝影上是無血管區壓迫腎實質，不會造成持續血尿。\n❌ (D) 急性腎盂腎炎不會造成大量血尿，且血管攝影不是其診斷工具。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（Delayed hemorrhage after renal trauma）。"
+   "exp": "✅ (A) 腎臟外傷後「數週至數月」才發生的延遲性大量血尿，血管攝影可見腎動脈分支處的囊袋狀顯影——這是外傷後假性動脈瘤破入集尿系統。\n❌ (B) 動靜脈廔管的影像特徵是動脈期就看到靜脈提早顯影。\n❌ (C) 被膜下血腫在血管攝影上是無血管區壓迫腎實質，不會造成持續血尿。\n❌ (D) 急性腎盂腎炎不會造成大量血尿，且血管攝影不是其診斷工具。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（Delayed hemorrhage after renal trauma）。",
+   "fig": "img/q/102110_102_0105_73.webp"
   },
   {
    "n": 74,
@@ -1051,7 +1061,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med5'] = {
     "保守性療法（僅輸血和輸液）"
    ],
    "a": 2,
-   "exp": "✅ (C) 外傷後假性動脈瘤造成的延遲性出血，最適當的治療是「經導管選擇性動脈栓塞」——微創、可精準塞住出血的分支並最大限度保留腎功能，成功率高。\n❌ (A) 全腎切除會犧牲整顆腎臟，屬最後手段。\n❌ (B) 部分腎切除在急性出血時技術困難且出血風險高。\n❌ (D) 持續大量血尿已不能只靠輸血保守處理。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（Angioembolization for renal pseudoaneurysm）。"
+   "exp": "✅ (C) 外傷後假性動脈瘤造成的延遲性出血，最適當的治療是「經導管選擇性動脈栓塞」——微創、可精準塞住出血的分支並最大限度保留腎功能，成功率高。\n❌ (A) 全腎切除會犧牲整顆腎臟，屬最後手段。\n❌ (B) 部分腎切除在急性出血時技術困難且出血風險高。\n❌ (D) 持續大量血尿已不能只靠輸血保守處理。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（Angioembolization for renal pseudoaneurysm）。",
+   "fig": "img/q/102110_102_0105_73.webp"
   },
   {
    "n": 75,

@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-105-1-med4'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "一位4歲女童，因高燒5天及喉嚨疼痛就醫，給予ampicillin後出現如圖一所示的全身皮疹，同時 發現其有眼皮浮腫和如圖二的扁桃腺變化。最可能的致病原為何？ 圖一 圖二",
+   "q": "一位4歲女童，因高燒5天及喉嚨疼痛就醫，給予ampicillin後出現如圖一所示的全身皮疹，同時 發現其有眼皮浮腫和如圖二的扁桃腺變化。最可能的致病原為何？",
    "o": [
     "腸病毒（enterovirus）",
     "EB病毒（Epstein-Barr virus）",
@@ -27,7 +27,8 @@ window.APP_EXAM_PAPERS['doc-105-1-med4'] = {
     "德國麻疹病毒（rubella virus）"
    ],
    "a": 1,
-   "exp": "✅ (B) 滲出性扁桃腺炎、眼瞼浮腫，加上「給了 ampicillin 之後全身出疹」——這組合是 EB 病毒傳染性單核球增多症的經典表現，約八成病人在使用胺基青黴素後會出現皮疹（這不是真正的藥物過敏）。\n❌ (A) 腸病毒以口腔潰瘍與手足皮疹為主，不會有滲出性扁桃腺炎與眼瞼浮腫。\n❌ (C) 麻疹有咳嗽、鼻炎、結膜炎與柯氏斑，皮疹在發燒第 3–4 天自然出現，與用藥無關。\n❌ (D) 德國麻疹的疹子輕微、退得快，並有耳後與枕後淋巴結腫大。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Epstein-Barr Virus（Ampicillin rash）。"
+   "exp": "✅ (B) 滲出性扁桃腺炎、眼瞼浮腫，加上「給了 ampicillin 之後全身出疹」——這組合是 EB 病毒傳染性單核球增多症的經典表現，約八成病人在使用胺基青黴素後會出現皮疹（這不是真正的藥物過敏）。\n❌ (A) 腸病毒以口腔潰瘍與手足皮疹為主，不會有滲出性扁桃腺炎與眼瞼浮腫。\n❌ (C) 麻疹有咳嗽、鼻炎、結膜炎與柯氏斑，皮疹在發燒第 3–4 天自然出現，與用藥無關。\n❌ (D) 德國麻疹的疹子輕微、退得快，並有耳後與枕後淋巴結腫大。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Epstein-Barr Virus（Ampicillin rash）。",
+   "fig": "img/q/105020_302_22_1.webp"
   },
   {
    "n": 2,
@@ -139,7 +140,8 @@ window.APP_EXAM_PAPERS['doc-105-1-med4'] = {
     "flat villous adenoma"
    ],
    "a": 0,
-   "exp": "✅ (A) 嘴唇與口腔黏膜的黑色素斑點加上腸道息肉造成的出血——這是波伊茨-耶格症候群（體染色體顯性，STK11 基因突變），息肉屬錯構瘤，且日後多種癌症風險升高。\n❌ (B) 家族性腺瘤性息肉症的息肉數以百計，但不會有唇部色素斑。\n❌ (C) 加德納症候群是家族性息肉症加上骨瘤與軟組織腫瘤，同樣沒有黏膜色素斑。\n❌ (D) 扁平絨毛狀腺瘤是單一病灶，與皮膚黏膜表現無關。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Polyps and Polyposis Syndromes（Peutz-Jeghers syndrome）。"
+   "exp": "✅ (A) 嘴唇與口腔黏膜的黑色素斑點加上腸道息肉造成的出血——這是波伊茨-耶格症候群（體染色體顯性，STK11 基因突變），息肉屬錯構瘤，且日後多種癌症風險升高。\n❌ (B) 家族性腺瘤性息肉症的息肉數以百計，但不會有唇部色素斑。\n❌ (C) 加德納症候群是家族性息肉症加上骨瘤與軟組織腫瘤，同樣沒有黏膜色素斑。\n❌ (D) 扁平絨毛狀腺瘤是單一病灶，與皮膚黏膜表現無關。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Polyps and Polyposis Syndromes（Peutz-Jeghers syndrome）。",
+   "fig": "img/q/105020_302_22_9.webp"
   },
   {
    "n": 10,
@@ -167,7 +169,8 @@ window.APP_EXAM_PAPERS['doc-105-1-med4'] = {
     "建議只要觀察有無復發性感染，暫不需任何治療"
    ],
    "a": 2,
-   "exp": "✅ (C) 嬰兒第一次泌尿道感染合併膀胱輸尿管逆流（輕到中度），標準處置是「低劑量預防性抗生素」並定期追蹤——多數逆流會隨年齡自行改善，用藥期間可保護腎臟不留疤痕。\n❌ (A) 手術（輸尿管再植）保留給高度逆流（第四、五級）、突破性感染或已出現腎疤痕者。\n❌ (B) 內視鏡注射填充劑同屬第二線處置。\n❌ (D) 完全不治療會讓反覆感染造成腎臟結疤與日後高血壓、腎功能不全。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Vesicoureteral Reflux；AUA VUR Guideline。"
+   "exp": "✅ (C) 嬰兒第一次泌尿道感染合併膀胱輸尿管逆流（輕到中度），標準處置是「低劑量預防性抗生素」並定期追蹤——多數逆流會隨年齡自行改善，用藥期間可保護腎臟不留疤痕。\n❌ (A) 手術（輸尿管再植）保留給高度逆流（第四、五級）、突破性感染或已出現腎疤痕者。\n❌ (B) 內視鏡注射填充劑同屬第二線處置。\n❌ (D) 完全不治療會讓反覆感染造成腎臟結疤與日後高血壓、腎功能不全。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Vesicoureteral Reflux；AUA VUR Guideline。",
+   "fig": "img/q/105020_302_22_11.webp"
   },
   {
    "n": 12,
@@ -377,7 +380,8 @@ window.APP_EXAM_PAPERS['doc-105-1-med4'] = {
     "肺出血（pulmonary hemorrhage）"
    ],
    "a": 0,
-   "exp": "✅ (A) 嬰兒胸部 X 光上前縱隔那片邊緣平滑、形似「風帆」或波浪狀的軟組織陰影，是正常的胸腺——它在嬰幼兒相當大，隨年齡逐漸退化，常被誤判為腫瘤或心臟擴大。\n❌ (B) 心臟擴大的判斷是心胸比超過 0.6（嬰兒），且心影形狀改變，與這片邊界銳利的上縱隔陰影不同。\n❌ (C) 肺炎會有肺實質的浸潤陰影與臨床症狀。\n❌ (D) 肺出血會有瀰漫性的肺泡浸潤與臨床上的血性分泌物。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Diagnostic Imaging in Pediatric Chest Disease（Normal thymus, sail sign）。"
+   "exp": "✅ (A) 嬰兒胸部 X 光上前縱隔那片邊緣平滑、形似「風帆」或波浪狀的軟組織陰影，是正常的胸腺——它在嬰幼兒相當大，隨年齡逐漸退化，常被誤判為腫瘤或心臟擴大。\n❌ (B) 心臟擴大的判斷是心胸比超過 0.6（嬰兒），且心影形狀改變，與這片邊界銳利的上縱隔陰影不同。\n❌ (C) 肺炎會有肺實質的浸潤陰影與臨床症狀。\n❌ (D) 肺出血會有瀰漫性的肺泡浸潤與臨床上的血性分泌物。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Diagnostic Imaging in Pediatric Chest Disease（Normal thymus, sail sign）。",
+   "fig": "img/q/105020_302_22_26.webp"
   },
   {
    "n": 27,
@@ -447,7 +451,8 @@ window.APP_EXAM_PAPERS['doc-105-1-med4'] = {
     "細菌性氣管炎（bacterial tracheitis）"
    ],
    "a": 0,
-   "exp": "✅ (A) 3 歲幼兒、發燒合併聲音沙啞與犬吠樣咳嗽，頸部前後位 X 光顯示聲門下狹窄的「尖塔徵」——這是哮吼（急性喉氣管支氣管炎），最常由副流感病毒引起。\n❌ (B) 喉頭軟化症是嬰兒出生後不久就有的慢性吸氣性喘鳴，不會發燒。\n❌ (C) 扁桃腺炎不會造成聲音沙啞與尖塔徵。\n❌ (D) 細菌性氣管炎的病人毒性病容明顯、高燒且分泌物多，X 光可見氣管內膜不規則。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Acute Inflammatory Upper Airway Obstruction（Croup, steeple sign）。"
+   "exp": "✅ (A) 3 歲幼兒、發燒合併聲音沙啞與犬吠樣咳嗽，頸部前後位 X 光顯示聲門下狹窄的「尖塔徵」——這是哮吼（急性喉氣管支氣管炎），最常由副流感病毒引起。\n❌ (B) 喉頭軟化症是嬰兒出生後不久就有的慢性吸氣性喘鳴，不會發燒。\n❌ (C) 扁桃腺炎不會造成聲音沙啞與尖塔徵。\n❌ (D) 細菌性氣管炎的病人毒性病容明顯、高燒且分泌物多，X 光可見氣管內膜不規則。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Acute Inflammatory Upper Airway Obstruction（Croup, steeple sign）。",
+   "fig": "img/q/105020_302_22_31.webp"
   },
   {
    "n": 32,
@@ -461,7 +466,8 @@ window.APP_EXAM_PAPERS['doc-105-1-med4'] = {
     "抽血做黴漿菌抗體檢測"
    ],
    "a": 2,
-   "exp": "✅ (C) 哮吼的病原絕大多數是病毒（副流感病毒第 1、2、3 型為主），要「確定致病原因」就得做咽喉檢體的病毒培養或核酸檢測。\n❌ (A) 支氣管鏡屬侵入性檢查，可能誘發喉痙攣，不用於典型哮吼。\n❌ (B) 細菌培養只會長出正常菌叢，無法找到真正病原。\n❌ (D) 黴漿菌造成的是下呼吸道感染，且好發於學齡兒童與青少年。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Parainfluenza Viruses。"
+   "exp": "✅ (C) 哮吼的病原絕大多數是病毒（副流感病毒第 1、2、3 型為主），要「確定致病原因」就得做咽喉檢體的病毒培養或核酸檢測。\n❌ (A) 支氣管鏡屬侵入性檢查，可能誘發喉痙攣，不用於典型哮吼。\n❌ (B) 細菌培養只會長出正常菌叢，無法找到真正病原。\n❌ (D) 黴漿菌造成的是下呼吸道感染，且好發於學齡兒童與青少年。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Parainfluenza Viruses。",
+   "fig": "img/q/105020_302_22_31.webp"
   },
   {
    "n": 33,
@@ -545,7 +551,8 @@ window.APP_EXAM_PAPERS['doc-105-1-med4'] = {
     "基底細胞癌（basal cell carcinoma）"
    ],
    "a": 0,
-   "exp": "✅ (A) 老年男性長期日曬部位出現粗糙、砂紙感的紅色鱗屑斑，病理見基底層角質細胞異型增生但未穿透基底膜、伴角化不全與日光性彈力纖維變性——這是日光性角化症，屬鱗狀細胞癌的癌前病變。\n❌ (B) 盤狀紅斑性狼瘡的病理是界面皮膚炎、毛囊角栓與血管周圍淋巴球浸潤。\n❌ (C) 脂漏性角化症是良性的角化細胞增生（有角質囊腫），外觀像黏上去的疣狀斑塊。\n❌ (D) 基底細胞癌的病理是基底樣細胞團塊呈柵欄狀排列並與間質分離。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Actinic keratosis）。"
+   "exp": "✅ (A) 老年男性長期日曬部位出現粗糙、砂紙感的紅色鱗屑斑，病理見基底層角質細胞異型增生但未穿透基底膜、伴角化不全與日光性彈力纖維變性——這是日光性角化症，屬鱗狀細胞癌的癌前病變。\n❌ (B) 盤狀紅斑性狼瘡的病理是界面皮膚炎、毛囊角栓與血管周圍淋巴球浸潤。\n❌ (C) 脂漏性角化症是良性的角化細胞增生（有角質囊腫），外觀像黏上去的疣狀斑塊。\n❌ (D) 基底細胞癌的病理是基底樣細胞團塊呈柵欄狀排列並與間質分離。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Actinic keratosis）。",
+   "fig": "img/q/105020_302_22_38.webp"
   },
   {
    "n": 39,
@@ -573,13 +580,14 @@ window.APP_EXAM_PAPERS['doc-105-1-med4'] = {
     "咖啡牛奶斑（café-au-lait spot）"
    ],
    "a": 2,
-   "exp": "✅ (C) 幼兒期即出現的淡褐色斑，其上散布較深的褐黑色小點（「灑上胡椒鹽」的外觀）——這是斑痣（nevus spilus），本質是咖啡牛奶斑上疊加多顆小痣細胞巢。\n❌ (A) 雀斑細小、只在曝曬部位、隨季節深淺變化，不會有底色斑塊。\n❌ (B) 肝斑是成年女性臉部的對稱褐斑，不會出現在兒童的前臂。\n❌ (D) 單純咖啡牛奶斑的顏色均勻，上面「不會」有深色小點。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Nevus spilus）。"
+   "exp": "✅ (C) 幼兒期即出現的淡褐色斑，其上散布較深的褐黑色小點（「灑上胡椒鹽」的外觀）——這是斑痣（nevus spilus），本質是咖啡牛奶斑上疊加多顆小痣細胞巢。\n❌ (A) 雀斑細小、只在曝曬部位、隨季節深淺變化，不會有底色斑塊。\n❌ (B) 肝斑是成年女性臉部的對稱褐斑，不會出現在兒童的前臂。\n❌ (D) 單純咖啡牛奶斑的顏色均勻，上面「不會」有深色小點。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Nevus spilus）。",
+   "fig": "img/q/105020_302_22_40.webp"
   },
   {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "26歲的女性，約從十歲起，身上便開始出現搔癢的角化丘疹如圖（一），數目時多時少，夏天工作流汗時會變得較嚴重。指甲板上出 現紅白相間的長帶，及游離端有V字型的凹缺如圖（二）所示，下列有關此疾病之敘述何者正確？ 圖（一） 圖（二）",
+   "q": "26歲的女性，約從十歲起，身上便開始出現搔癢的角化丘疹如圖（一），數目時多時少，夏天工作流汗時會變得較嚴重。指甲板上出 現紅白相間的長帶，及游離端有V字型的凹缺如圖（二）所示，下列有關此疾病之敘述何者正確？",
    "o": [
     "臨床病灶易發生於脂漏性區域（seborrheic area）",
     "屬體染色體隱性遺傳",
@@ -587,7 +595,8 @@ window.APP_EXAM_PAPERS['doc-105-1-med4'] = {
     "突變基因為ATP2C2 gene，其功能為調節細胞鈣離子濃度"
    ],
    "a": 0,
-   "exp": "✅ (A) 青春期起病、流汗與悶熱時惡化的角化性丘疹，加上指甲的紅白相間縱紋與游離緣 V 形缺口——這是毛囊角化症（達里耶氏病），病灶正好分布在脂漏區（前胸、後背、頭皮、耳後與皺褶處）。\n❌ (B) 它是體染色體「顯性」遺傳。\n❌ (C) 治療以外用維甲酸、口服維甲酸與避免悶熱日曬為主，口服類固醇無效。\n❌ (D) 突變基因是 ATP2A2（編碼肌漿內質網鈣幫浦），不是 ATP2C2（ATP2C1 突變造成的是家族性良性天疱瘡）。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Darier disease, ATP2A2）。"
+   "exp": "✅ (A) 青春期起病、流汗與悶熱時惡化的角化性丘疹，加上指甲的紅白相間縱紋與游離緣 V 形缺口——這是毛囊角化症（達里耶氏病），病灶正好分布在脂漏區（前胸、後背、頭皮、耳後與皺褶處）。\n❌ (B) 它是體染色體「顯性」遺傳。\n❌ (C) 治療以外用維甲酸、口服維甲酸與避免悶熱日曬為主，口服類固醇無效。\n❌ (D) 突變基因是 ATP2A2（編碼肌漿內質網鈣幫浦），不是 ATP2C2（ATP2C1 突變造成的是家族性良性天疱瘡）。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Darier disease, ATP2A2）。",
+   "fig": "img/q/105020_302_22_41.webp"
   },
   {
    "n": 42,
@@ -601,7 +610,8 @@ window.APP_EXAM_PAPERS['doc-105-1-med4'] = {
     "皮癬菌感染"
    ],
    "a": 2,
-   "exp": "✅ (C) 異位性皮膚炎病人臉上突然出現成群、大小一致的凹陷性水疱與糜爛並迅速蔓延——這是皰疹性濕疹（卡波西水痘樣疹），由單純皰疹病毒在受損的皮膚屏障上大量播散所致，屬皮膚科急症。\n❌ (A) 單純的濕疹惡化不會出現這種一致大小的凹陷性糜爛與快速擴散。\n❌ (B) 念珠菌感染好發於潮濕皺褶處，有衛星狀膿疱。\n❌ (D) 皮癬菌感染是環狀、邊緣隆起脫屑的病灶，進展緩慢。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Eczema herpeticum）。"
+   "exp": "✅ (C) 異位性皮膚炎病人臉上突然出現成群、大小一致的凹陷性水疱與糜爛並迅速蔓延——這是皰疹性濕疹（卡波西水痘樣疹），由單純皰疹病毒在受損的皮膚屏障上大量播散所致，屬皮膚科急症。\n❌ (A) 單純的濕疹惡化不會出現這種一致大小的凹陷性糜爛與快速擴散。\n❌ (B) 念珠菌感染好發於潮濕皺褶處，有衛星狀膿疱。\n❌ (D) 皮癬菌感染是環狀、邊緣隆起脫屑的病灶，進展緩慢。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Eczema herpeticum）。",
+   "fig": "img/q/105020_302_22_42.webp"
   },
   {
    "n": 43,
@@ -615,7 +625,8 @@ window.APP_EXAM_PAPERS['doc-105-1-med4'] = {
     "外用抗生素藥膏"
    ],
    "a": 2,
-   "exp": "✅ (C) 皰疹性濕疹必須「立即」給予全身性抗病毒藥（口服 valacyclovir 或 acyclovir；嚴重者靜脈注射）——延誤治療可能造成播散性感染、角膜侵犯甚至致命。\n❌ (A) 單用外用類固醇會抑制局部免疫，讓病毒擴散得更快。\n❌ (B) fluconazole 是抗黴菌藥，對病毒無效。\n❌ (D) 外用抗生素只在合併細菌重複感染時輔助使用，不能取代抗病毒治療。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Eczema herpeticum: management）。"
+   "exp": "✅ (C) 皰疹性濕疹必須「立即」給予全身性抗病毒藥（口服 valacyclovir 或 acyclovir；嚴重者靜脈注射）——延誤治療可能造成播散性感染、角膜侵犯甚至致命。\n❌ (A) 單用外用類固醇會抑制局部免疫，讓病毒擴散得更快。\n❌ (B) fluconazole 是抗黴菌藥，對病毒無效。\n❌ (D) 外用抗生素只在合併細菌重複感染時輔助使用，不能取代抗病毒治療。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Eczema herpeticum: management）。",
+   "fig": "img/q/105020_302_22_42.webp"
   },
   {
    "n": 44,
@@ -629,7 +640,8 @@ window.APP_EXAM_PAPERS['doc-105-1-med4'] = {
     "貝 特氏病（Behçet’s disease）"
    ],
    "a": 3,
-   "exp": "✅ (D) 反覆口腔潰瘍、葡萄膜炎，加上小腿疼痛的紅紫色結節（結節性紅斑樣病灶）——這三者合起來是貝賽特氏病的典型組合，屬於侵犯各種口徑血管的血管炎。\n❌ (A) 疤痕性類天疱瘡侵犯黏膜並造成結疤（尤其結膜），不會有下肢結節。\n❌ (B) 多形性紅斑是靶心狀病灶，好發於四肢末端。\n❌ (C) 尋常性天疱瘡是鬆弛性水疱與廣泛黏膜糜爛，不會有結節性紅斑。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Behçet's Syndrome。"
+   "exp": "✅ (D) 反覆口腔潰瘍、葡萄膜炎，加上小腿疼痛的紅紫色結節（結節性紅斑樣病灶）——這三者合起來是貝賽特氏病的典型組合，屬於侵犯各種口徑血管的血管炎。\n❌ (A) 疤痕性類天疱瘡侵犯黏膜並造成結疤（尤其結膜），不會有下肢結節。\n❌ (B) 多形性紅斑是靶心狀病灶，好發於四肢末端。\n❌ (C) 尋常性天疱瘡是鬆弛性水疱與廣泛黏膜糜爛，不會有結節性紅斑。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Behçet's Syndrome。",
+   "fig": "img/q/105020_302_22_44.webp"
   },
   {
    "n": 45,
@@ -643,7 +655,8 @@ window.APP_EXAM_PAPERS['doc-105-1-med4'] = {
     "亞洲人與可能與HLA-B5及HLA-B51有關"
    ],
    "a": 0,
-   "exp": "✅ (A) 錯誤：貝賽特氏病沿著古絲路分布——土耳其發生率最高（每十萬人 80–370 例），其次是中東、日本與韓國；美國與西歐反而相當罕見。\n❌ (B) 正確：針刺反應試驗陽性是其特異的診斷依據。\n❌ (C) 正確：少數病人會出現腦幹或腦膜腦炎等中樞神經併發症（預後較差）。\n❌ (D) 正確：亞洲族群與 HLA-B5／B51 高度相關。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Behçet's Syndrome（Epidemiology）。"
+   "exp": "✅ (A) 錯誤：貝賽特氏病沿著古絲路分布——土耳其發生率最高（每十萬人 80–370 例），其次是中東、日本與韓國；美國與西歐反而相當罕見。\n❌ (B) 正確：針刺反應試驗陽性是其特異的診斷依據。\n❌ (C) 正確：少數病人會出現腦幹或腦膜腦炎等中樞神經併發症（預後較差）。\n❌ (D) 正確：亞洲族群與 HLA-B5／B51 高度相關。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Behçet's Syndrome（Epidemiology）。",
+   "fig": "img/q/105020_302_22_44.webp"
   },
   {
    "n": 46,
@@ -1077,7 +1090,8 @@ window.APP_EXAM_PAPERS['doc-105-1-med4'] = {
     "多囊腎"
    ],
    "a": 3,
-   "exp": "✅ (D) 青少年、父親有高血壓，電腦斷層顯示兩側腎臟布滿大小不一的囊腫並使腎臟明顯增大——這是體染色體顯性遺傳的多囊腎，常合併肝囊腫與早發性高血壓。\n❌ (A) 腎絲球腎炎在影像上腎臟大小形態多正常，靠尿液檢查與切片診斷。\n❌ (B) 腎盂腎炎的影像是腎臟腫大合併條紋狀顯影不均，且有發燒腰痛。\n❌ (C) 腎結石是集尿系統內的高密度鈣化影，不是多發性囊腫。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Cystic Kidney Disease；Harrison's, 21st ed., Ch. Polycystic Kidney Disease。"
+   "exp": "✅ (D) 青少年、父親有高血壓，電腦斷層顯示兩側腎臟布滿大小不一的囊腫並使腎臟明顯增大——這是體染色體顯性遺傳的多囊腎，常合併肝囊腫與早發性高血壓。\n❌ (A) 腎絲球腎炎在影像上腎臟大小形態多正常，靠尿液檢查與切片診斷。\n❌ (B) 腎盂腎炎的影像是腎臟腫大合併條紋狀顯影不均，且有發燒腰痛。\n❌ (C) 腎結石是集尿系統內的高密度鈣化影，不是多發性囊腫。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Cystic Kidney Disease；Harrison's, 21st ed., Ch. Polycystic Kidney Disease。",
+   "fig": "img/q/105020_302_22_76.webp"
   },
   {
    "n": 77,

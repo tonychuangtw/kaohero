@@ -1009,7 +1009,8 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt5'] = {
     "ddTTP"
    ],
    "a": 3,
-   "exp": "✅ (D) 突變位置之鹼基為A（正常）變為T（突變）。以ddTTP終止時，正常序列在突變位置前的T會終止、突變序列可延伸至下一個T，兩者產物長度差異最大，故選ddTTP。\n❌ (A) ddATP會在A的位置終止，正常與突變產物長度差異較小。\n❌ (B) ddCTP對應C，無法區別A→T之突變位置。\n❌ (C) ddGTP對應G，非區別A/T突變之最佳終止鹼基。\n📚 出處：DHPLC/primer extension突變檢測原理（單一核苷酸延伸終止法之設計）"
+   "exp": "✅ (D) 突變位置之鹼基為A（正常）變為T（突變）。以ddTTP終止時，正常序列在突變位置前的T會終止、突變序列可延伸至下一個T，兩者產物長度差異最大，故選ddTTP。\n❌ (A) ddATP會在A的位置終止，正常與突變產物長度差異較小。\n❌ (B) ddCTP對應C，無法區別A→T之突變位置。\n❌ (C) ddGTP對應G，非區別A/T突變之最佳終止鹼基。\n📚 出處：DHPLC/primer extension突變檢測原理（單一核苷酸延伸終止法之設計）",
+   "fig": "img/q/106100_308_33_71.webp"
   },
   {
    "n": 72,

@@ -153,7 +153,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
     "葡萄腫（staphyloma）"
    ],
    "a": 1,
-   "exp": "✅ (B) 裂孔性視網膜剝離：高度近視眼軸拉長使周邊視網膜變薄，玻璃體後剝離時牽扯造成裂孔，液化的玻璃體經裂孔進入視網膜下腔而剝離；突然出現的飛蚊症與閃光正是典型的前驅症狀。\n❌ (A) 牽引性視網膜剝離：多見於增殖性糖尿病視網膜病變或早產兒視網膜病變，由纖維血管膜收縮牽拉所致，無視網膜裂孔。\n❌ (C) 滲出性視網膜剝離：因脈絡膜或視網膜色素上皮病變（腫瘤、發炎、Vogt-Koyanagi-Harada 症候群、惡性高血壓）滲液積聚，無裂孔且剝離會隨體位移動。\n❌ (D) 葡萄腫：是高度近視眼球壁向後膨出的結構變化，屬慢性形態異常，不會造成急性飛蚊症。\n📚 出處：American Academy of Ophthalmology《Preferred Practice Pattern: Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration》；Kanski《Clinical Ophthalmology》第 9 版。"
+   "exp": "✅ (B) 裂孔性視網膜剝離：高度近視眼軸拉長使周邊視網膜變薄，玻璃體後剝離時牽扯造成裂孔，液化的玻璃體經裂孔進入視網膜下腔而剝離；突然出現的飛蚊症與閃光正是典型的前驅症狀。\n❌ (A) 牽引性視網膜剝離：多見於增殖性糖尿病視網膜病變或早產兒視網膜病變，由纖維血管膜收縮牽拉所致，無視網膜裂孔。\n❌ (C) 滲出性視網膜剝離：因脈絡膜或視網膜色素上皮病變（腫瘤、發炎、Vogt-Koyanagi-Harada 症候群、惡性高血壓）滲液積聚，無裂孔且剝離會隨體位移動。\n❌ (D) 葡萄腫：是高度近視眼球壁向後膨出的結構變化，屬慢性形態異常，不會造成急性飛蚊症。\n📚 出處：American Academy of Ophthalmology《Preferred Practice Pattern: Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration》；Kanski《Clinical Ophthalmology》第 9 版。",
+   "fig": "img/q/115070_302_0104_10.webp"
   },
   {
    "n": 11,
@@ -279,7 +280,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
     "膽脂瘤"
    ],
    "a": 0,
-   "exp": "✅ (A) 急性中耳炎：學齡前兒童在上呼吸道感染後出現耳痛，耳鏡見鼓膜明顯充血、膨出且失去正常標誌，是急性中耳炎的典型表現。\n❌ (B) 積液性中耳炎：鼓膜後可見液平面或氣泡、內陷或琥珀色，但「不會」有急性發炎的紅腫熱痛，臨床以聽力下降表現。\n❌ (C) 慢性中耳炎：病程超過三個月，特徵是鼓膜穿孔合併反覆或持續耳漏。\n❌ (D) 膽脂瘤：於鼓膜鬆弛部或穿孔處見白色角質團塊與骨質破壞，屬慢性病程並常伴惡臭耳漏。\n📚 出處：AAP《Clinical Practice Guideline: The Diagnosis and Management of Acute Otitis Media》；Cummings《Otolaryngology: Head and Neck Surgery》第 7 版。"
+   "exp": "✅ (A) 急性中耳炎：學齡前兒童在上呼吸道感染後出現耳痛，耳鏡見鼓膜明顯充血、膨出且失去正常標誌，是急性中耳炎的典型表現。\n❌ (B) 積液性中耳炎：鼓膜後可見液平面或氣泡、內陷或琥珀色，但「不會」有急性發炎的紅腫熱痛，臨床以聽力下降表現。\n❌ (C) 慢性中耳炎：病程超過三個月，特徵是鼓膜穿孔合併反覆或持續耳漏。\n❌ (D) 膽脂瘤：於鼓膜鬆弛部或穿孔處見白色角質團塊與骨質破壞，屬慢性病程並常伴惡臭耳漏。\n📚 出處：AAP《Clinical Practice Guideline: The Diagnosis and Management of Acute Otitis Media》；Cummings《Otolaryngology: Head and Neck Surgery》第 7 版。",
+   "fig": "img/q/115070_302_0104_19.webp"
   },
   {
    "n": 20,
@@ -363,7 +365,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
     "肺外結核（extrapulmonary tuberculosis）"
    ],
    "a": 1,
-   "exp": "✅ (B) 喉乳突瘤病：年輕成人、無菸酒史、數月來聲音漸差，喉內視鏡見聲帶上多發性、桑葚狀（外生疣狀）的病灶，是人類乳突病毒（第 6、11 型）所致復發性呼吸道乳突瘤的典型表現。\n❌ (A) 喉部類澱粉沉積症：呈黏膜下平滑、橘黃色的瘤樣隆起，表面光滑而非疣狀。\n❌ (C) Wegener 氏肉芽腫（肉芽腫性多血管炎）：以聲門下狹窄、黏膜潰瘍與結痂表現，並常合併鼻部破壞、腎炎與 c-ANCA 陽性。\n❌ (D) 肺外結核：喉結核多呈潰瘍性或增生性病灶合併明顯疼痛與吞嚥痛，且通常伴有肺部病灶與全身症狀。\n📚 出處：Cummings《Otolaryngology: Head and Neck Surgery》第 7 版，復發性呼吸道乳突瘤章；WHO《Classification of Head and Neck Tumours》第 5 版。"
+   "exp": "✅ (B) 喉乳突瘤病：年輕成人、無菸酒史、數月來聲音漸差，喉內視鏡見聲帶上多發性、桑葚狀（外生疣狀）的病灶，是人類乳突病毒（第 6、11 型）所致復發性呼吸道乳突瘤的典型表現。\n❌ (A) 喉部類澱粉沉積症：呈黏膜下平滑、橘黃色的瘤樣隆起，表面光滑而非疣狀。\n❌ (C) Wegener 氏肉芽腫（肉芽腫性多血管炎）：以聲門下狹窄、黏膜潰瘍與結痂表現，並常合併鼻部破壞、腎炎與 c-ANCA 陽性。\n❌ (D) 肺外結核：喉結核多呈潰瘍性或增生性病灶合併明顯疼痛與吞嚥痛，且通常伴有肺部病灶與全身症狀。\n📚 出處：Cummings《Otolaryngology: Head and Neck Surgery》第 7 版，復發性呼吸道乳突瘤章；WHO《Classification of Head and Neck Tumours》第 5 版。",
+   "fig": "img/q/115070_302_0104_25.webp"
   },
   {
    "n": 26,
@@ -503,7 +506,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
     "uterine inversion"
    ],
    "a": 0,
-   "exp": "✅ (A) placental abruption（胎盤早期剝離）：妊娠中晚期出現「僵直性、持續不放鬆」的子宮疼痛是胎盤早期剝離的典型表現；手術中可見子宮肌層因血液滲入而呈紫藍色斑駁外觀（Couvelaire 子宮），並見胎盤後方血塊。\n❌ (B) 前置胎盤合併出血：典型表現是「無痛性」鮮紅色出血，子宮柔軟不痛。\n❌ (C) 前置血管：破水時胎兒血管破裂造成胎兒失血，母體不痛，主要表現為胎心率驟然惡化。\n❌ (D) 子宮翻轉：發生於第三產程胎盤娩出時，表現為劇痛、大量出血與休克，且子宮底無法觸及。\n📚 出處：Williams《Obstetrics》第 26 版，產前出血章；ACOG《Practice Bulletin: Placenta Accreta Spectrum / Antepartum Hemorrhage》。"
+   "exp": "✅ (A) placental abruption（胎盤早期剝離）：妊娠中晚期出現「僵直性、持續不放鬆」的子宮疼痛是胎盤早期剝離的典型表現；手術中可見子宮肌層因血液滲入而呈紫藍色斑駁外觀（Couvelaire 子宮），並見胎盤後方血塊。\n❌ (B) 前置胎盤合併出血：典型表現是「無痛性」鮮紅色出血，子宮柔軟不痛。\n❌ (C) 前置血管：破水時胎兒血管破裂造成胎兒失血，母體不痛，主要表現為胎心率驟然惡化。\n❌ (D) 子宮翻轉：發生於第三產程胎盤娩出時，表現為劇痛、大量出血與休克，且子宮底無法觸及。\n📚 出處：Williams《Obstetrics》第 26 版，產前出血章；ACOG《Practice Bulletin: Placenta Accreta Spectrum / Antepartum Hemorrhage》。",
+   "fig": "img/q/115070_302_0104_35.webp"
   },
   {
    "n": 36,
@@ -587,7 +591,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
     "external iliac artery"
    ],
    "a": 0,
-   "exp": "✅ (A) deep inferior epigastric artery（腹壁下深動脈）：此動脈源自外髂動脈，沿腹直肌後方上行於腹直肌鞘內，是腹腔鏡側邊套管置入時最容易誤傷的血管；預防之道是在腹腔鏡直視下辨認臍外側韌帶並將套管置於其外側。\n❌ (B) superficial circumflex iliac artery：位於淺筋膜層，屬股動脈分支，出血量小且不在腹腔鏡視野內。\n❌ (C) deep circumflex iliac artery：走行於髂窩沿髂嵴，位置較低外側，非典型的套管損傷部位。\n❌ (D) external iliac artery：位於腹膜後、骨盆側壁深處，若被傷及屬災難性大血管損傷（多發生於盲目穿刺氣腹針時），不是圖中腹壁層次的血管。\n📚 出處：Moore《Clinically Oriented Anatomy》第 9 版，腹前壁章；Te Linde《Operative Gynecology》第 12 版腹腔鏡併發症。"
+   "exp": "✅ (A) deep inferior epigastric artery（腹壁下深動脈）：此動脈源自外髂動脈，沿腹直肌後方上行於腹直肌鞘內，是腹腔鏡側邊套管置入時最容易誤傷的血管；預防之道是在腹腔鏡直視下辨認臍外側韌帶並將套管置於其外側。\n❌ (B) superficial circumflex iliac artery：位於淺筋膜層，屬股動脈分支，出血量小且不在腹腔鏡視野內。\n❌ (C) deep circumflex iliac artery：走行於髂窩沿髂嵴，位置較低外側，非典型的套管損傷部位。\n❌ (D) external iliac artery：位於腹膜後、骨盆側壁深處，若被傷及屬災難性大血管損傷（多發生於盲目穿刺氣腹針時），不是圖中腹壁層次的血管。\n📚 出處：Moore《Clinically Oriented Anatomy》第 9 版，腹前壁章；Te Linde《Operative Gynecology》第 12 版腹腔鏡併發症。",
+   "fig": "img/q/115070_302_0104_41.webp"
   },
   {
    "n": 42,
@@ -601,7 +606,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
     "子宮肌腺瘤"
    ],
    "a": 1,
-   "exp": "✅ (B) 子宮內膜息肉：子宮鏡下可見自子宮內膜表面長出、具明確蒂部、表面光滑且富含表面血管的舌狀或指狀突起，是子宮內膜息肉的典型外觀，可同時以子宮鏡切除。\n❌ (A) 子宮中膈：表現為子宮腔底部向下延伸的縱走組織帶，將宮腔分成左右兩半，兩側各見一個輸卵管開口。\n❌ (C) 雙角子宮：屬子宮外形的異常（融合不全），須靠三維超音波或磁振造影評估子宮底外緣凹陷，單靠子宮鏡無法診斷。\n❌ (D) 子宮肌腺瘤：病灶位於肌層內，子宮鏡下可能僅見宮腔變形或黏膜下開口，不呈現有蒂的息肉樣突起。\n📚 出處：Te Linde《Operative Gynecology》第 12 版，子宮鏡章；AAGL《Practice Guideline for the Diagnosis and Management of Endometrial Polyps》。"
+   "exp": "✅ (B) 子宮內膜息肉：子宮鏡下可見自子宮內膜表面長出、具明確蒂部、表面光滑且富含表面血管的舌狀或指狀突起，是子宮內膜息肉的典型外觀，可同時以子宮鏡切除。\n❌ (A) 子宮中膈：表現為子宮腔底部向下延伸的縱走組織帶，將宮腔分成左右兩半，兩側各見一個輸卵管開口。\n❌ (C) 雙角子宮：屬子宮外形的異常（融合不全），須靠三維超音波或磁振造影評估子宮底外緣凹陷，單靠子宮鏡無法診斷。\n❌ (D) 子宮肌腺瘤：病灶位於肌層內，子宮鏡下可能僅見宮腔變形或黏膜下開口，不呈現有蒂的息肉樣突起。\n📚 出處：Te Linde《Operative Gynecology》第 12 版，子宮鏡章；AAGL《Practice Guideline for the Diagnosis and Management of Endometrial Polyps》。",
+   "fig": "img/q/115070_302_0104_42.webp"
   },
   {
    "n": 43,
@@ -1021,7 +1027,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
     "肩旋轉環帶外生骨疣（exostosis）"
    ],
    "a": 1,
-   "exp": "✅ (B) 肩旋轉環帶鈣化性肌腱變性：X 光在肱骨大結節附近見到均質、界線清楚的鈣化沉積，超音波則顯示肌腱內高回音團塊伴後方聲影，是鈣化性肌腱炎的典型組合，好發於 40～60 歲女性並以急性劇痛表現。\n❌ (A) 肩旋轉環帶破裂：超音波應見肌腱不連續、局部變薄或無回音缺損，X 光通常無鈣化沉積。\n❌ (C) 肩部退化性關節炎：影像特徵為關節腔狹窄、骨刺與軟骨下硬化，鈣化不會位於肌腱內。\n❌ (D) 肩旋轉環帶外生骨疣：外生骨疣是自骨皮質長出並與骨髓腔相連的骨性突起，並非肌腱內的鈣化。\n📚 出處：Rockwood《The Shoulder》第 5 版，鈣化性肌腱炎章；Braddom《Physical Medicine and Rehabilitation》第 6 版肌肉骨骼超音波。"
+   "exp": "✅ (B) 肩旋轉環帶鈣化性肌腱變性：X 光在肱骨大結節附近見到均質、界線清楚的鈣化沉積，超音波則顯示肌腱內高回音團塊伴後方聲影，是鈣化性肌腱炎的典型組合，好發於 40～60 歲女性並以急性劇痛表現。\n❌ (A) 肩旋轉環帶破裂：超音波應見肌腱不連續、局部變薄或無回音缺損，X 光通常無鈣化沉積。\n❌ (C) 肩部退化性關節炎：影像特徵為關節腔狹窄、骨刺與軟骨下硬化，鈣化不會位於肌腱內。\n❌ (D) 肩旋轉環帶外生骨疣：外生骨疣是自骨皮質長出並與骨髓腔相連的骨性突起，並非肌腱內的鈣化。\n📚 出處：Rockwood《The Shoulder》第 5 版，鈣化性肌腱炎章；Braddom《Physical Medicine and Rehabilitation》第 6 版肌肉骨骼超音波。",
+   "fig": "img/q/115070_302_0104_72.webp"
   },
   {
    "n": 73,
@@ -1035,7 +1042,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
     "osteogenic sarcoma（OGS）"
    ],
    "a": 1,
-   "exp": "✅ (B) 膝關節自發性骨壞死（SONK）：好發於 60 歲以上女性，以突發劇烈的膝內側疼痛（夜間加劇）表現；磁振造影可見股骨內髁負重面下方的骨髓水腫與軟骨下低訊號線，X 光早期常正常、後期見軟骨下塌陷。\n❌ (A) 類風濕性關節炎：呈對稱性多關節侵犯、關節腔均勻狹窄與骨侵蝕，且應有全身症狀與血清學異常。\n❌ (C) 色素性絨毛結節性滑膜炎：影像特徵為滑膜大量增生的腫塊，磁振造影因含鐵血黃素沉積而在各序列呈低訊號並有磁化率假影。\n❌ (D) 骨肉瘤：好發於青少年，影像見侵蝕性骨破壞、骨膜反應（Codman 三角、日光放射狀）與軟組織腫塊。\n📚 出處：Miller《Review of Orthopaedics》第 8 版，膝關節骨壞死章；Resnick《Diagnosis of Bone and Joint Disorders》第 4 版。"
+   "exp": "✅ (B) 膝關節自發性骨壞死（SONK）：好發於 60 歲以上女性，以突發劇烈的膝內側疼痛（夜間加劇）表現；磁振造影可見股骨內髁負重面下方的骨髓水腫與軟骨下低訊號線，X 光早期常正常、後期見軟骨下塌陷。\n❌ (A) 類風濕性關節炎：呈對稱性多關節侵犯、關節腔均勻狹窄與骨侵蝕，且應有全身症狀與血清學異常。\n❌ (C) 色素性絨毛結節性滑膜炎：影像特徵為滑膜大量增生的腫塊，磁振造影因含鐵血黃素沉積而在各序列呈低訊號並有磁化率假影。\n❌ (D) 骨肉瘤：好發於青少年，影像見侵蝕性骨破壞、骨膜反應（Codman 三角、日光放射狀）與軟組織腫塊。\n📚 出處：Miller《Review of Orthopaedics》第 8 版，膝關節骨壞死章；Resnick《Diagnosis of Bone and Joint Disorders》第 4 版。",
+   "fig": "img/q/115070_302_0104_73.webp"
   },
   {
    "n": 74,
@@ -1049,7 +1057,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
     "頸動脈體腫瘤（carotid body tumor）"
    ],
    "a": 2,
-   "exp": "✅ (C) 頸動脈剝離：年輕人在外傷後數日內發生中風，磁振造影於 T1 加權脂肪抑制影像上見到頸內動脈「半月形壁內血腫」合併管腔狹窄，這正是動脈剝離的診斷性表現，也是青壯年中風最重要的可辨識病因之一。\n❌ (A) 頸動脈硬化合併血栓剝落：粥狀硬化斑塊好發於年長者、有血管危險因子，影像呈鈣化斑塊而非新月形壁內血腫。\n❌ (B) 急性顳動脈炎：好發於 50 歲以上，侵犯的是顳淺動脈等中大型顱外分支，表現為頭痛、頜跛行與視力喪失，且發炎指標顯著上升。\n❌ (D) 頸動脈體腫瘤：位於頸總動脈分叉處的血管豐富腫塊，影像上使內外頸動脈分開（高腳杯徵），不造成壁內血腫。\n📚 出處：Harrison《Principles of Internal Medicine》第 21 版，青壯年中風與動脈剝離章；AHA/ASA《Guidelines for the Early Management of Acute Ischemic Stroke》。"
+   "exp": "✅ (C) 頸動脈剝離：年輕人在外傷後數日內發生中風，磁振造影於 T1 加權脂肪抑制影像上見到頸內動脈「半月形壁內血腫」合併管腔狹窄，這正是動脈剝離的診斷性表現，也是青壯年中風最重要的可辨識病因之一。\n❌ (A) 頸動脈硬化合併血栓剝落：粥狀硬化斑塊好發於年長者、有血管危險因子，影像呈鈣化斑塊而非新月形壁內血腫。\n❌ (B) 急性顳動脈炎：好發於 50 歲以上，侵犯的是顳淺動脈等中大型顱外分支，表現為頭痛、頜跛行與視力喪失，且發炎指標顯著上升。\n❌ (D) 頸動脈體腫瘤：位於頸總動脈分叉處的血管豐富腫塊，影像上使內外頸動脈分開（高腳杯徵），不造成壁內血腫。\n📚 出處：Harrison《Principles of Internal Medicine》第 21 版，青壯年中風與動脈剝離章；AHA/ASA《Guidelines for the Early Management of Acute Ischemic Stroke》。",
+   "fig": "img/q/115070_302_0104_74.webp"
   },
   {
    "n": 75,

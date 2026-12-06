@@ -97,7 +97,8 @@ window.APP_EXAM_PAPERS['pha-106-2-ph2'] = {
     "C=C–C"
    ],
    "a": 0,
-   "exp": "✅ (A) C=C 與 C=O 共軛時偶極矩變化最大，紅外吸收強度最高。\n❌ (B) C=C 與 C=C 共軛的極性變化小，吸收弱。\n❌ (C) 孤立的 C=C 吸收強度中等偏低。\n❌ (D) 單獨 C=C 的吸收亦不強。\n📚 出處：Silverstein, Infrared Spectrometry"
+   "exp": "✅ (A) C=C 與 C=O 共軛時偶極矩變化最大，紅外吸收強度最高。\n❌ (B) C=C 與 C=C 共軛的極性變化小，吸收弱。\n❌ (C) 孤立的 C=C 吸收強度中等偏低。\n❌ (D) 單獨 C=C 的吸收亦不強。\n📚 出處：Silverstein, Infrared Spectrometry",
+   "fig": "img/q/106100_305_22_6.webp"
   },
   {
    "n": 7,

@@ -281,7 +281,8 @@ window.APP_EXAM_PAPERS['doc-103-2-med5'] = {
     "②④"
    ],
    "a": 2,
-   "exp": "✅ (C) ②③正確：良好的營養（尤其蛋白質與熱量）是傷口癒合的基礎；適當清創加上負壓傷口治療能促進肉芽組織生長。\n❌ (A) 含①，錯誤。\n❌ (B) 含①④，錯誤。\n❌ (D) 含④，錯誤。①的問題：已出現肌肉壞死腐爛，至少是第三期（甚至第四期）褥瘡，不是第二期（第二期只到部分皮層缺損）。④的問題：造成組織缺血的壓力門檻約為微血管壓力 32 mmHg，遠低於 80 mmHg。\n📚 出處：NPUAP/EPUAP Pressure Ulcer Guidelines；Neligan, Plastic Surgery。"
+   "exp": "✅ (C) ②③正確：良好的營養（尤其蛋白質與熱量）是傷口癒合的基礎；適當清創加上負壓傷口治療能促進肉芽組織生長。\n❌ (A) 含①，錯誤。\n❌ (B) 含①④，錯誤。\n❌ (D) 含④，錯誤。①的問題：已出現肌肉壞死腐爛，至少是第三期（甚至第四期）褥瘡，不是第二期（第二期只到部分皮層缺損）。④的問題：造成組織缺血的壓力門檻約為微血管壓力 32 mmHg，遠低於 80 mmHg。\n📚 出處：NPUAP/EPUAP Pressure Ulcer Guidelines；Neligan, Plastic Surgery。",
+   "fig": "img/q/103100_102_0105_19.webp"
   },
   {
    "n": 20,
@@ -464,7 +465,8 @@ window.APP_EXAM_PAPERS['doc-103-2-med5'] = {
     "腹腔鏡手術並不適用此症"
    ],
    "a": 0,
-   "exp": "✅ (A) 電腦斷層顯示肝內單一或少數的膿瘍腔——細菌性肝膿瘍的現行標準治療是「抗生素加上經皮導管引流」，成功率高且併發症少，多數病人不需開刀。\n❌ (B) 合併休克與多重器官衰竭時當然要積極源頭控制，但首選仍是經皮引流；本敘述把手術當成唯一手段並不正確。\n❌ (C) 錯誤：對於多發性、位於單一肝葉或合併潛在腫瘤者，肝切除仍是選項之一。\n❌ (D) 錯誤：腹腔鏡引流與清創在特定病例（引流失敗、位置合適）是可行的。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Pyogenic liver abscess: management）。"
+   "exp": "✅ (A) 電腦斷層顯示肝內單一或少數的膿瘍腔——細菌性肝膿瘍的現行標準治療是「抗生素加上經皮導管引流」，成功率高且併發症少，多數病人不需開刀。\n❌ (B) 合併休克與多重器官衰竭時當然要積極源頭控制，但首選仍是經皮引流；本敘述把手術當成唯一手段並不正確。\n❌ (C) 錯誤：對於多發性、位於單一肝葉或合併潛在腫瘤者，肝切除仍是選項之一。\n❌ (D) 錯誤：腹腔鏡引流與清創在特定病例（引流失敗、位置合適）是可行的。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Pyogenic liver abscess: management）。",
+   "fig": "img/q/103100_102_0105_32.webp"
   },
   {
    "n": 33,
@@ -576,7 +578,8 @@ window.APP_EXAM_PAPERS['doc-103-2-med5'] = {
     "腸扭轉"
    ],
    "a": 0,
-   "exp": "✅ (A) 突發性上腹劇痛、明顯的腹膜刺激徵象（反彈痛），加上胸部 X 光在橫膈下看到「游離空氣」——這是消化性潰瘍穿孔，屬外科急症。\n❌ (B) 膽道阻塞的表現是黃疸、右上腹痛與發燒，不會有游離空氣。\n❌ (C) 急性胰臟炎的疼痛會傳到背部，且胸部 X 光不會有橫膈下游離氣體。\n❌ (D) 腸扭轉的影像是腸道擴張與咖啡豆徵象。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Perforated peptic ulcer: free air under the diaphragm）。"
+   "exp": "✅ (A) 突發性上腹劇痛、明顯的腹膜刺激徵象（反彈痛），加上胸部 X 光在橫膈下看到「游離空氣」——這是消化性潰瘍穿孔，屬外科急症。\n❌ (B) 膽道阻塞的表現是黃疸、右上腹痛與發燒，不會有游離空氣。\n❌ (C) 急性胰臟炎的疼痛會傳到背部，且胸部 X 光不會有橫膈下游離氣體。\n❌ (D) 腸扭轉的影像是腸道擴張與咖啡豆徵象。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Perforated peptic ulcer: free air under the diaphragm）。",
+   "fig": "img/q/103100_102_0105_40.webp"
   },
   {
    "n": 41,
@@ -590,7 +593,8 @@ window.APP_EXAM_PAPERS['doc-103-2-med5'] = {
     "經皮膽囊引流術"
    ],
    "a": 2,
-   "exp": "✅ (C) 已確診消化性潰瘍穿孔（腹膜炎徵象加橫膈下游離空氣）——治療是「緊急剖腹探查」修補穿孔並沖洗腹腔，同時給抗生素與輸液。\n❌ (A) 已經穿孔還做胃鏡，打氣會使穿孔擴大並讓污染擴散，是禁忌。\n❌ (B) 大腸鏡與病灶完全無關。\n❌ (D) 經皮膽囊引流用於高風險病人的急性膽囊炎，與此無關。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Perforated peptic ulcer: management）。"
+   "exp": "✅ (C) 已確診消化性潰瘍穿孔（腹膜炎徵象加橫膈下游離空氣）——治療是「緊急剖腹探查」修補穿孔並沖洗腹腔，同時給抗生素與輸液。\n❌ (A) 已經穿孔還做胃鏡，打氣會使穿孔擴大並讓污染擴散，是禁忌。\n❌ (B) 大腸鏡與病灶完全無關。\n❌ (D) 經皮膽囊引流用於高風險病人的急性膽囊炎，與此無關。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Perforated peptic ulcer: management）。",
+   "fig": "img/q/103100_102_0105_40.webp"
   },
   {
    "n": 42,
@@ -702,7 +706,8 @@ window.APP_EXAM_PAPERS['doc-103-2-med5'] = {
     "嬰兒型幽門肥厚狹窄（infantile hypertrophic pyloric stenosis）"
    ],
    "a": 2,
-   "exp": "✅ (C) 出生一週的新生兒「含膽汁」嘔吐，上消化道攝影顯示十二指腸空腸交界位置異常（未越過中線、位置偏低）與螺旋狀的空腸——這是腸旋轉不良（可能已合併中腸扭轉）。\n❌ (A) 小腸閉鎖的影像是近端擴張、遠端完全無氣體。\n❌ (B) 十二指腸閉鎖是典型的「雙泡徵象」且遠端無氣，多在出生後數小時內即發病。\n❌ (D) 幽門狹窄的嘔吐物不含膽汁，且好發於 3–6 週大。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Malrotation: upper GI findings）。"
+   "exp": "✅ (C) 出生一週的新生兒「含膽汁」嘔吐，上消化道攝影顯示十二指腸空腸交界位置異常（未越過中線、位置偏低）與螺旋狀的空腸——這是腸旋轉不良（可能已合併中腸扭轉）。\n❌ (A) 小腸閉鎖的影像是近端擴張、遠端完全無氣體。\n❌ (B) 十二指腸閉鎖是典型的「雙泡徵象」且遠端無氣，多在出生後數小時內即發病。\n❌ (D) 幽門狹窄的嘔吐物不含膽汁，且好發於 3–6 週大。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Malrotation: upper GI findings）。",
+   "fig": "img/q/103100_102_0105_49.webp"
   },
   {
    "n": 50,
@@ -716,7 +721,8 @@ window.APP_EXAM_PAPERS['doc-103-2-med5'] = {
     "①③"
    ],
    "a": 1,
-   "exp": "✅ (B) ②③正確：腸旋轉不良最可怕的併發症就是中腸扭轉（腸繫膜根部窄，整段中腸繞著上腸繫膜動脈扭轉而壞死）；一旦懷疑，必須「緊急手術」（拉德氏手術），因為腸子可能在數小時內壞死。\n❌ (A) 含①④，錯誤。\n❌ (C) 含④，錯誤。\n❌ (D) 含①，錯誤。①的問題：幽門切開術是幽門狹窄的手術，不是本症。④的問題：低血鉀性代謝性鹼中毒是幽門狹窄的電解質變化。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Malrotation with midgut volvulus）。"
+   "exp": "✅ (B) ②③正確：腸旋轉不良最可怕的併發症就是中腸扭轉（腸繫膜根部窄，整段中腸繞著上腸繫膜動脈扭轉而壞死）；一旦懷疑，必須「緊急手術」（拉德氏手術），因為腸子可能在數小時內壞死。\n❌ (A) 含①④，錯誤。\n❌ (C) 含④，錯誤。\n❌ (D) 含①，錯誤。①的問題：幽門切開術是幽門狹窄的手術，不是本症。④的問題：低血鉀性代謝性鹼中毒是幽門狹窄的電解質變化。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Malrotation with midgut volvulus）。",
+   "fig": "img/q/103100_102_0105_49.webp"
   },
   {
    "n": 51,
@@ -814,7 +820,8 @@ window.APP_EXAM_PAPERS['doc-103-2-med5'] = {
     "compression fracture"
    ],
    "a": 0,
-   "exp": "✅ (A) X 光顯示骨折發生在原本就有病灶（骨囊腫、纖維性發育不良等溶骨性病變）的位置——輕微跌倒即造成骨折，這是「病理性骨折」。\n❌ (B) 壓力性骨折是反覆微創傷造成，X 光初期常看不到，且無原發病灶。\n❌ (C) 凹陷性骨折是關節面被壓陷（如脛骨平台骨折）。\n❌ (D) 壓迫性骨折主要用於脊椎椎體。\n📚 出處：Rockwood and Green's Fractures in Adults / Tachdjian's（Pathologic fracture through a bone lesion）。"
+   "exp": "✅ (A) X 光顯示骨折發生在原本就有病灶（骨囊腫、纖維性發育不良等溶骨性病變）的位置——輕微跌倒即造成骨折，這是「病理性骨折」。\n❌ (B) 壓力性骨折是反覆微創傷造成，X 光初期常看不到，且無原發病灶。\n❌ (C) 凹陷性骨折是關節面被壓陷（如脛骨平台骨折）。\n❌ (D) 壓迫性骨折主要用於脊椎椎體。\n📚 出處：Rockwood and Green's Fractures in Adults / Tachdjian's（Pathologic fracture through a bone lesion）。",
+   "fig": "img/q/103100_102_0105_57.webp"
   },
   {
    "n": 58,
@@ -1066,7 +1073,8 @@ window.APP_EXAM_PAPERS['doc-103-2-med5'] = {
     "Smith fracture"
    ],
    "a": 1,
-   "exp": "✅ (B) X 光顯示「尺骨近端骨折合併橈骨頭脫臼」——這是孟氏骨折，關鍵是不能只看到尺骨骨折而漏掉橈骨頭脫位（必須在每張前臂 X 光上確認橈骨頭與肱骨小頭的對位）。\n❌ (A) 單純橈骨頭骨折不會有尺骨骨折。\n❌ (C) 蓋氏骨折是「橈骨遠端骨折合併遠端橈尺關節脫位」，位置相反。\n❌ (D) 史密斯氏骨折是橈骨遠端骨折合併掌側移位（反向科力氏骨折）。\n📚 出處：Rockwood and Green's Fractures in Adults, 9th ed.（Monteggia fracture-dislocation）。"
+   "exp": "✅ (B) X 光顯示「尺骨近端骨折合併橈骨頭脫臼」——這是孟氏骨折，關鍵是不能只看到尺骨骨折而漏掉橈骨頭脫位（必須在每張前臂 X 光上確認橈骨頭與肱骨小頭的對位）。\n❌ (A) 單純橈骨頭骨折不會有尺骨骨折。\n❌ (C) 蓋氏骨折是「橈骨遠端骨折合併遠端橈尺關節脫位」，位置相反。\n❌ (D) 史密斯氏骨折是橈骨遠端骨折合併掌側移位（反向科力氏骨折）。\n📚 出處：Rockwood and Green's Fractures in Adults, 9th ed.（Monteggia fracture-dislocation）。",
+   "fig": "img/q/103100_102_0105_75.webp"
   },
   {
    "n": 76,
@@ -1080,7 +1088,8 @@ window.APP_EXAM_PAPERS['doc-103-2-med5'] = {
     "lymphoma"
    ],
    "a": 1,
-   "exp": "✅ (B) 成人長骨近端（肱骨、股骨）的髓內病灶，X 光可見環弧狀／爆米花狀的軟骨鈣化與骨內膜扇貝狀侵蝕，磁振造影 T2 呈明顯高訊號的分葉狀腫塊——這是軟骨肉瘤的典型表現。\n❌ (A) 漿細胞瘤是純溶骨性的穿鑿狀病灶，無軟骨鈣化。\n❌ (C) 骨肉瘤好發於青少年的骨幹端，會有雲霧狀成骨與骨膜反應。\n❌ (D) 骨的淋巴瘤呈滲透性破壞且軟組織腫塊大，但無軟骨型鈣化。\n📚 出處：WHO Classification of Tumours of Soft Tissue and Bone；Rockwood and Green's, 9th ed.。"
+   "exp": "✅ (B) 成人長骨近端（肱骨、股骨）的髓內病灶，X 光可見環弧狀／爆米花狀的軟骨鈣化與骨內膜扇貝狀侵蝕，磁振造影 T2 呈明顯高訊號的分葉狀腫塊——這是軟骨肉瘤的典型表現。\n❌ (A) 漿細胞瘤是純溶骨性的穿鑿狀病灶，無軟骨鈣化。\n❌ (C) 骨肉瘤好發於青少年的骨幹端，會有雲霧狀成骨與骨膜反應。\n❌ (D) 骨的淋巴瘤呈滲透性破壞且軟組織腫塊大，但無軟骨型鈣化。\n📚 出處：WHO Classification of Tumours of Soft Tissue and Bone；Rockwood and Green's, 9th ed.。",
+   "fig": "img/q/103100_102_0105_76.webp"
   },
   {
    "n": 77,
@@ -1094,7 +1103,8 @@ window.APP_EXAM_PAPERS['doc-103-2-med5'] = {
     "右側睪丸精細胞瘤（seminoma）"
    ],
    "a": 2,
-   "exp": "✅ (C) 彩色都卜勒顯示右側睪丸「完全沒有血流訊號」（對照左側血流正常），加上急性陰囊腫大變硬——這是睪丸扭轉，必須在 6 小時內緊急手術復位固定，否則睪丸就會壞死。\n❌ (A) 睪丸炎的血流會「增加」而非消失。\n❌ (B) 副睪炎同樣是副睪血流增加。\n❌ (D) 精細胞瘤是無痛性、逐漸長大的實質腫塊，內部仍有血流。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（Testicular torsion: Doppler findings）。"
+   "exp": "✅ (C) 彩色都卜勒顯示右側睪丸「完全沒有血流訊號」（對照左側血流正常），加上急性陰囊腫大變硬——這是睪丸扭轉，必須在 6 小時內緊急手術復位固定，否則睪丸就會壞死。\n❌ (A) 睪丸炎的血流會「增加」而非消失。\n❌ (B) 副睪炎同樣是副睪血流增加。\n❌ (D) 精細胞瘤是無痛性、逐漸長大的實質腫塊，內部仍有血流。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（Testicular torsion: Doppler findings）。",
+   "fig": "img/q/103100_102_0105_77.webp"
   },
   {
    "n": 78,

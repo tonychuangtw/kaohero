@@ -441,7 +441,8 @@ window.APP_EXAM_PAPERS['pol-105-1-c007'] = {
     "HNO3+H2S→ NO+S+H2O",
     "K2Cr2O7 +SnCl2 +HCl→ CrCl3 +SnCl4 +KCl+H2O"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/105070_402_1405_30.webp"
   },
   {
    "n": 31,

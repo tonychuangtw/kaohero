@@ -1077,7 +1077,8 @@ window.APP_EXAM_PAPERS['doc-110-1-med1'] = {
     "不可逆抑制劑（irreversible inhibitor）"
    ],
    "a": 0,
-   "exp": "✅ (A) 雙倒數作圖中，y 軸截距＝1/Vmax。兩條線交於 y 軸代表 Vmax 不變、只有斜率（Km/Vmax）變大，也就是表觀 Km 上升——這正是競爭性抑制的特徵（抑制劑與受質競爭活性部位，加大量受質即可克服）。\n❌ (B) 非競爭性（uncompetitive）抑制劑只結合酵素–受質複合體，Km 與 Vmax 同比例下降，兩線平行、不相交。\n❌ (C) 混合性抑制會同時改變 Km 與 Vmax，交點落在 y 軸以外（第二或第三象限）。\n❌ (D) 不可逆抑制劑等於減少有效酵素量，表現為 Vmax 下降、Km 不變，兩線交於 x 軸。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch.6 Enzymes（Lineweaver-Burk plot 判讀抑制型態）；Berg, Tymoczko & Stryer, Biochemistry, 9th ed.。"
+   "exp": "✅ (A) 雙倒數作圖中，y 軸截距＝1/Vmax。兩條線交於 y 軸代表 Vmax 不變、只有斜率（Km/Vmax）變大，也就是表觀 Km 上升——這正是競爭性抑制的特徵（抑制劑與受質競爭活性部位，加大量受質即可克服）。\n❌ (B) 非競爭性（uncompetitive）抑制劑只結合酵素–受質複合體，Km 與 Vmax 同比例下降，兩線平行、不相交。\n❌ (C) 混合性抑制會同時改變 Km 與 Vmax，交點落在 y 軸以外（第二或第三象限）。\n❌ (D) 不可逆抑制劑等於減少有效酵素量，表現為 Vmax 下降、Km 不變，兩線交於 x 軸。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch.6 Enzymes（Lineweaver-Burk plot 判讀抑制型態）；Berg, Tymoczko & Stryer, Biochemistry, 9th ed.。",
+   "fig": "img/q/110020_301_11_76.webp"
   },
   {
    "n": 77,

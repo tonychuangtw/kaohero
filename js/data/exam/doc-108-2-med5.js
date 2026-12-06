@@ -447,7 +447,8 @@ window.APP_EXAM_PAPERS['doc-108-2-med5'] = {
     "該腫瘤屬於肝膿瘍"
    ],
    "a": 1,
-   "exp": "✅ (B) 影像顯示腫瘤位於肝左葉並壓迫、阻塞「左肝管」，造成上游肝內膽管擴張——這也是病人腹脹與影像上局部膽道擴張的原因，手術切除後標本可見囊性病灶與其相連的膽管。\n❌ (A) 尾狀葉位於肝臟後方、下腔靜脈與靜脈韌帶之間，與本例病灶的位置不符。\n❌ (C) 標本呈囊性（含液體與分隔）而非全實心腫塊。\n❌ (D) 肝膿瘍會有發燒與白血球上升，內容物為膿液且壁厚不規則，與本例的病程與標本表現不同。\n📚 出處：Sabiston Textbook of Surgery, 21st ed., Ch. The Liver／Biliary System。"
+   "exp": "✅ (B) 影像顯示腫瘤位於肝左葉並壓迫、阻塞「左肝管」，造成上游肝內膽管擴張——這也是病人腹脹與影像上局部膽道擴張的原因，手術切除後標本可見囊性病灶與其相連的膽管。\n❌ (A) 尾狀葉位於肝臟後方、下腔靜脈與靜脈韌帶之間，與本例病灶的位置不符。\n❌ (C) 標本呈囊性（含液體與分隔）而非全實心腫塊。\n❌ (D) 肝膿瘍會有發燒與白血球上升，內容物為膿液且壁厚不規則，與本例的病程與標本表現不同。\n📚 出處：Sabiston Textbook of Surgery, 21st ed., Ch. The Liver／Biliary System。",
+   "fig": "img/q/108080_302_33_31.webp"
   },
   {
    "n": 32,
@@ -559,7 +560,8 @@ window.APP_EXAM_PAPERS['doc-108-2-med5'] = {
     "橫膈膜疝氣（diaphragmatic hernia）"
    ],
    "a": 2,
-   "exp": "✅ (C) 出生後即大量泡沫狀唾液無法吞嚥、合併發紺與呼吸急促，是食道閉鎖的典型表現；本例已知有肛門閉鎖，兩者同屬 VACTERL 聯合畸形（脊椎、肛門、心臟、氣管食道、腎臟、肢體），因此一發現肛門閉鎖就要主動找其他成員。\n❌ (A) 十二指腸閉鎖以膽汁性嘔吐與雙泡影表現，唾液可正常吞下。\n❌ (B) 肥厚性幽門狹窄在出生 3～6 週才出現噴射狀非膽汁性嘔吐。\n❌ (D) 橫膈膜疝氣的表現是出生後立即的嚴重呼吸窘迫、舟狀腹與患側呼吸音消失，不會有泡沫狀唾液。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Congenital Anomalies of the Esophagus；VACTERL Association。"
+   "exp": "✅ (C) 出生後即大量泡沫狀唾液無法吞嚥、合併發紺與呼吸急促，是食道閉鎖的典型表現；本例已知有肛門閉鎖，兩者同屬 VACTERL 聯合畸形（脊椎、肛門、心臟、氣管食道、腎臟、肢體），因此一發現肛門閉鎖就要主動找其他成員。\n❌ (A) 十二指腸閉鎖以膽汁性嘔吐與雙泡影表現，唾液可正常吞下。\n❌ (B) 肥厚性幽門狹窄在出生 3～6 週才出現噴射狀非膽汁性嘔吐。\n❌ (D) 橫膈膜疝氣的表現是出生後立即的嚴重呼吸窘迫、舟狀腹與患側呼吸音消失，不會有泡沫狀唾液。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Congenital Anomalies of the Esophagus；VACTERL Association。",
+   "fig": "img/q/108080_302_33_39.webp"
   },
   {
    "n": 40,
@@ -629,7 +631,8 @@ window.APP_EXAM_PAPERS['doc-108-2-med5'] = {
     "骨盆腔鈣化腫瘤"
    ],
    "a": 1,
-   "exp": "✅ (B) 老年女性、長期右上腹痛（慢性膽囊炎）、突發腸阻塞，加上腹部 X 光在右下腹（迴腸末端）看到不透射線的結石，是「膽石性腸阻塞」的典型三徵——大結石經膽囊十二指腸瘻管進入腸道，卡在最狹窄的迴盲瓣附近；若再看到膽道積氣（pneumobilia）即為 Rigler 三徵。\n❌ (A) 胃石（bezoar）多由纖維或毛髮構成，X 光上不會呈現高密度的鈣化結石。\n❌ (C) 尿路結石位於輸尿管走行（沿脊椎旁往骨盆），且症狀是絞痛與血尿，不會造成腸阻塞。\n❌ (D) 骨盆腔鈣化腫瘤不會突然造成腸阻塞與嘔吐。\n📚 出處：Sabiston Textbook of Surgery, 21st ed., Ch. Biliary System（Gallstone ileus）。"
+   "exp": "✅ (B) 老年女性、長期右上腹痛（慢性膽囊炎）、突發腸阻塞，加上腹部 X 光在右下腹（迴腸末端）看到不透射線的結石，是「膽石性腸阻塞」的典型三徵——大結石經膽囊十二指腸瘻管進入腸道，卡在最狹窄的迴盲瓣附近；若再看到膽道積氣（pneumobilia）即為 Rigler 三徵。\n❌ (A) 胃石（bezoar）多由纖維或毛髮構成，X 光上不會呈現高密度的鈣化結石。\n❌ (C) 尿路結石位於輸尿管走行（沿脊椎旁往骨盆），且症狀是絞痛與血尿，不會造成腸阻塞。\n❌ (D) 骨盆腔鈣化腫瘤不會突然造成腸阻塞與嘔吐。\n📚 出處：Sabiston Textbook of Surgery, 21st ed., Ch. Biliary System（Gallstone ileus）。",
+   "fig": "img/q/108080_302_33_44.webp"
   },
   {
    "n": 45,
@@ -699,7 +702,8 @@ window.APP_EXAM_PAPERS['doc-108-2-med5'] = {
     "傷口衛生照顧不良（poor hygiene）"
    ],
    "a": 1,
-   "exp": "✅ (B) 褥瘡的根本成因是「持續的壓力」：當接觸面壓力超過微血管灌流壓（約 32 mmHg）並持續一段時間，組織即缺血壞死；骨突處（薦骨、坐骨結節、大轉子、腳跟）壓力最集中，所以最常發生。\n❌ (A) 摩擦力破壞表皮，是加重因子而非主因。\n❌ (C) 剪力（如床頭抬高時身體下滑）會扭曲並剪斷穿通血管，同樣是重要的加重因子，但根本仍是壓力。\n❌ (D) 潮濕與衛生不良（失禁）使皮膚浸潤脆弱，屬促成因素。\n📚 出處：Grabb and Smith's Plastic Surgery, 8th ed., Ch. Pressure Sores。"
+   "exp": "✅ (B) 褥瘡的根本成因是「持續的壓力」：當接觸面壓力超過微血管灌流壓（約 32 mmHg）並持續一段時間，組織即缺血壞死；骨突處（薦骨、坐骨結節、大轉子、腳跟）壓力最集中，所以最常發生。\n❌ (A) 摩擦力破壞表皮，是加重因子而非主因。\n❌ (C) 剪力（如床頭抬高時身體下滑）會扭曲並剪斷穿通血管，同樣是重要的加重因子，但根本仍是壓力。\n❌ (D) 潮濕與衛生不良（失禁）使皮膚浸潤脆弱，屬促成因素。\n📚 出處：Grabb and Smith's Plastic Surgery, 8th ed., Ch. Pressure Sores。",
+   "fig": "img/q/108080_302_33_49.webp"
   },
   {
    "n": 50,
@@ -713,7 +717,8 @@ window.APP_EXAM_PAPERS['doc-108-2-med5'] = {
     "腹直肌肌皮瓣（rectus abdominis myocutaneous flap)"
    ],
    "a": 0,
-   "exp": "✅ (A) 薦骨部褥瘡的首選重建是臀大肌肌皮瓣（可做旋轉或 V-Y 推進）：它就在缺損旁、血流豐富（上下臀動脈）、肌肉量足以填補死腔並耐壓，對無法行走的臥床病人犧牲臀大肌也不影響功能。\n❌ (B) 張闊筋膜肌皮瓣主要用於「大轉子」部位的褥瘡。\n❌ (C) 闊背肌肌皮瓣用於胸背部與乳房重建，離薦骨太遠。\n❌ (D) 腹直肌肌皮瓣用於乳房、腹壁與會陰重建，位置也不合。\n📚 出處：Grabb and Smith's Plastic Surgery, 8th ed., Ch. Pressure Sores（Flap選擇依部位）。"
+   "exp": "✅ (A) 薦骨部褥瘡的首選重建是臀大肌肌皮瓣（可做旋轉或 V-Y 推進）：它就在缺損旁、血流豐富（上下臀動脈）、肌肉量足以填補死腔並耐壓，對無法行走的臥床病人犧牲臀大肌也不影響功能。\n❌ (B) 張闊筋膜肌皮瓣主要用於「大轉子」部位的褥瘡。\n❌ (C) 闊背肌肌皮瓣用於胸背部與乳房重建，離薦骨太遠。\n❌ (D) 腹直肌肌皮瓣用於乳房、腹壁與會陰重建，位置也不合。\n📚 出處：Grabb and Smith's Plastic Surgery, 8th ed., Ch. Pressure Sores（Flap選擇依部位）。",
+   "fig": "img/q/108080_302_33_49.webp"
   },
   {
    "n": 51,
@@ -811,7 +816,8 @@ window.APP_EXAM_PAPERS['doc-108-2-med5'] = {
     "此病例可採用更換較大的骨髓內釘（intramedullary nail）及骨移植（bone grafting）進行治療"
    ],
    "a": 1,
-   "exp": "✅ (B) 錯的是這一項：過度剝離骨折端的軟組織會切斷骨膜與周邊血流，使骨折端缺血——這是造成不癒合的重要原因；現代骨折手術強調的是「保護生物學（biological fixation）」，盡量減少剝離。\n❌ (A) 嚴重軟組織損傷、感染、固定不穩、營養不良、吸菸與長期類固醇，都是公認的不癒合危險因子。\n❌ (C) 增生性不癒合的 X 光特徵是骨折端骨痂增生如象腳，代表血流足夠但「穩定度不足」，只要加強固定即可癒合。\n❌ (D) 換用更粗的髓內釘（增加穩定度）並視情況植骨，是標準的處理方式。\n📚 出處：Campbell's Operative Orthopaedics, 14th ed., Ch. Delayed Union and Nonunion of Fractures。"
+   "exp": "✅ (B) 錯的是這一項：過度剝離骨折端的軟組織會切斷骨膜與周邊血流，使骨折端缺血——這是造成不癒合的重要原因；現代骨折手術強調的是「保護生物學（biological fixation）」，盡量減少剝離。\n❌ (A) 嚴重軟組織損傷、感染、固定不穩、營養不良、吸菸與長期類固醇，都是公認的不癒合危險因子。\n❌ (C) 增生性不癒合的 X 光特徵是骨折端骨痂增生如象腳，代表血流足夠但「穩定度不足」，只要加強固定即可癒合。\n❌ (D) 換用更粗的髓內釘（增加穩定度）並視情況植骨，是標準的處理方式。\n📚 出處：Campbell's Operative Orthopaedics, 14th ed., Ch. Delayed Union and Nonunion of Fractures。",
+   "fig": "img/q/108080_302_33_57.webp"
   },
   {
    "n": 58,
@@ -1021,7 +1027,8 @@ window.APP_EXAM_PAPERS['doc-108-2-med5'] = {
     "post-biopsy pyelonephritis"
    ],
    "a": 1,
-   "exp": "✅ (B) 腎臟切片後數天出現血尿，血管攝影在動脈期看到局部囊狀的顯影積聚（假性動脈瘤）並有靜脈提早顯影（動靜脈瘻管），是切片針同時穿破動脈與靜脈造成的典型併發症；治療是選擇性血管栓塞。\n❌ (A) 輸尿管結石是尿路而非血管的病灶，血管攝影不會顯示。\n❌ (C) 纖維肌肉發育不良的影像是腎動脈中段的「串珠狀」變化，且與切片無關。\n❌ (D) 切片後腎盂腎炎會有發燒與膿尿，影像上是腎實質的楔形低灌流區，不會有異常的血管腔隙。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed., Ch. Renal Biopsy Complications；Harrison's Principles of Internal Medicine, 21st ed.。"
+   "exp": "✅ (B) 腎臟切片後數天出現血尿，血管攝影在動脈期看到局部囊狀的顯影積聚（假性動脈瘤）並有靜脈提早顯影（動靜脈瘻管），是切片針同時穿破動脈與靜脈造成的典型併發症；治療是選擇性血管栓塞。\n❌ (A) 輸尿管結石是尿路而非血管的病灶，血管攝影不會顯示。\n❌ (C) 纖維肌肉發育不良的影像是腎動脈中段的「串珠狀」變化，且與切片無關。\n❌ (D) 切片後腎盂腎炎會有發燒與膿尿，影像上是腎實質的楔形低灌流區，不會有異常的血管腔隙。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed., Ch. Renal Biopsy Complications；Harrison's Principles of Internal Medicine, 21st ed.。",
+   "fig": "img/q/108080_302_33_72.webp"
   },
   {
    "n": 73,
@@ -1035,7 +1042,8 @@ window.APP_EXAM_PAPERS['doc-108-2-med5'] = {
     "peripancreatic abscess"
    ],
    "a": 0,
-   "exp": "✅ (A) 左上腹痛、發燒與白血球上升，加上電腦斷層在脾臟實質內看到單一或多發、周邊環狀強化的低密度病灶，是脾膿瘍的典型表現（常源自心內膜炎的敗血性栓塞、外傷或免疫低下）。\n❌ (B) 腰大肌膿瘍位於腹膜後、脊椎兩側，臨床上會有髖屈曲攣縮與伸髖疼痛。\n❌ (C) 大腸憩室炎在西方以乙狀結腸（左「下」腹）為主，影像是腸壁增厚與周圍脂肪條紋狀變化。\n❌ (D) 胰周膿瘍位於胰臟旁與腹膜後，多有急性胰臟炎病史與血清澱粉酶上升。\n📚 出處：Sabiston Textbook of Surgery, 21st ed., Ch. The Spleen；Harrison's Principles of Internal Medicine, 21st ed.。"
+   "exp": "✅ (A) 左上腹痛、發燒與白血球上升，加上電腦斷層在脾臟實質內看到單一或多發、周邊環狀強化的低密度病灶，是脾膿瘍的典型表現（常源自心內膜炎的敗血性栓塞、外傷或免疫低下）。\n❌ (B) 腰大肌膿瘍位於腹膜後、脊椎兩側，臨床上會有髖屈曲攣縮與伸髖疼痛。\n❌ (C) 大腸憩室炎在西方以乙狀結腸（左「下」腹）為主，影像是腸壁增厚與周圍脂肪條紋狀變化。\n❌ (D) 胰周膿瘍位於胰臟旁與腹膜後，多有急性胰臟炎病史與血清澱粉酶上升。\n📚 出處：Sabiston Textbook of Surgery, 21st ed., Ch. The Spleen；Harrison's Principles of Internal Medicine, 21st ed.。",
+   "fig": "img/q/108080_302_33_73.webp"
   },
   {
    "n": 74,
@@ -1049,7 +1057,8 @@ window.APP_EXAM_PAPERS['doc-108-2-med5'] = {
     "osteochondrosis"
    ],
    "a": 2,
-   "exp": "✅ (C) 3 歲幼兒的搖擺步態（Trendelenburg 步態）加上 X 光顯示股骨頭骨骺偏離、髖臼發育淺而外斜、Shenton 線中斷，是發展性髖關節發育不良未被早期發現的表現。\n❌ (A) Legg-Calvé-Perthes 病好發於 4～8 歲，X 光可見股骨頭骨骺變扁、硬化與碎裂，且股骨頭仍在髖臼內。\n❌ (B) 股骨頭骨骺滑脫好發於肥胖的青春期少年（10～16 歲），3 歲不可能。\n❌ (D) 骨軟骨病變是一大類疾病的統稱，不是此影像的具體診斷。\n📚 出處：Campbell's Operative Orthopaedics, 14th ed., Ch. Congenital and Developmental Anomalies of the Hip；Nelson Textbook of Pediatrics, 21st ed.。"
+   "exp": "✅ (C) 3 歲幼兒的搖擺步態（Trendelenburg 步態）加上 X 光顯示股骨頭骨骺偏離、髖臼發育淺而外斜、Shenton 線中斷，是發展性髖關節發育不良未被早期發現的表現。\n❌ (A) Legg-Calvé-Perthes 病好發於 4～8 歲，X 光可見股骨頭骨骺變扁、硬化與碎裂，且股骨頭仍在髖臼內。\n❌ (B) 股骨頭骨骺滑脫好發於肥胖的青春期少年（10～16 歲），3 歲不可能。\n❌ (D) 骨軟骨病變是一大類疾病的統稱，不是此影像的具體診斷。\n📚 出處：Campbell's Operative Orthopaedics, 14th ed., Ch. Congenital and Developmental Anomalies of the Hip；Nelson Textbook of Pediatrics, 21st ed.。",
+   "fig": "img/q/108080_302_33_74.webp"
   },
   {
    "n": 75,

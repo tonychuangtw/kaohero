@@ -1329,7 +1329,8 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
     "慢性纖維性甲狀腺炎（chronic fibrosing thyroiditis）"
    ],
    "a": 0,
-   "exp": "✅ (A) 中年女性、甲狀腺瀰漫對稱腫大、血中抗微粒體（即抗甲狀腺過氧化酶）抗體陽性，加上顯微鏡下大量淋巴球與漿細胞浸潤、形成生發中心並可見嗜酸性的 Hürthle 細胞，是橋本氏甲狀腺炎的典型組合。\n❌ (B) 亞急性（肉芽腫性）甲狀腺炎多在病毒感染後出現「疼痛」的甲狀腺，病理是肉芽腫與多核巨細胞。\n❌ (C) 雷得氏甲狀腺炎腺體堅硬如石並與周圍組織「沾黏」，本例明確描述無沾黏。\n❌ (D) 慢性纖維性甲狀腺炎同屬纖維化為主的病變，也會固著於周邊組織。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch. The Endocrine System（Hashimoto thyroiditis）。"
+   "exp": "✅ (A) 中年女性、甲狀腺瀰漫對稱腫大、血中抗微粒體（即抗甲狀腺過氧化酶）抗體陽性，加上顯微鏡下大量淋巴球與漿細胞浸潤、形成生發中心並可見嗜酸性的 Hürthle 細胞，是橋本氏甲狀腺炎的典型組合。\n❌ (B) 亞急性（肉芽腫性）甲狀腺炎多在病毒感染後出現「疼痛」的甲狀腺，病理是肉芽腫與多核巨細胞。\n❌ (C) 雷得氏甲狀腺炎腺體堅硬如石並與周圍組織「沾黏」，本例明確描述無沾黏。\n❌ (D) 慢性纖維性甲狀腺炎同屬纖維化為主的病變，也會固著於周邊組織。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch. The Endocrine System（Hashimoto thyroiditis）。",
+   "fig": "img/q/108030_301_22_94.webp"
   },
   {
    "n": 95,

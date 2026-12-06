@@ -612,7 +612,8 @@ window.APP_EXAM_PAPERS['rt-104-1-rt1'] = {
     "僅②③",
     "①②③"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/104020_306_11_43.webp"
   },
   {
    "n": 44,
@@ -625,7 +626,8 @@ window.APP_EXAM_PAPERS['rt-104-1-rt1'] = {
     "Pa＞ ＞Pv",
     "Pa＞Pv＞"
    ],
-   "a": 3
+   "a": 3,
+   "fig": "img/q/104020_306_11_44.webp"
   },
   {
    "n": 45,

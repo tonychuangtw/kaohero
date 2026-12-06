@@ -307,7 +307,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med6'] = {
     "耳道膽脂瘤（ear canal cholesteatoma）"
    ],
    "a": 0,
-   "exp": "✅ (A) 耳鏡下見「完整無穿孔」的鼓膜後方有一顆白色珍珠樣腫塊（多在前上象限），病人也沒有中耳炎或耳部手術病史——這是先天性膽脂瘤（胚胎期表皮殘存於中耳所致）。\n❌ (B) 原發性後天膽脂瘤源於鼓膜鬆弛部的內陷袋，鼓膜會看到內陷或痂皮，不是完整的。\n❌ (C) 續發性後天膽脂瘤是鼓膜穿孔（外傷、慢性中耳炎、中耳通氣管）後上皮長入形成，一定看得到穿孔。\n❌ (D) 外耳道膽脂瘤位於外耳道骨部，會有骨質侵蝕與耳漏，位置不在鼓膜後方。\n📚 出處：Cummings Otolaryngology: Head and Neck Surgery, 7th ed., Ch. Cholesteatoma。"
+   "exp": "✅ (A) 耳鏡下見「完整無穿孔」的鼓膜後方有一顆白色珍珠樣腫塊（多在前上象限），病人也沒有中耳炎或耳部手術病史——這是先天性膽脂瘤（胚胎期表皮殘存於中耳所致）。\n❌ (B) 原發性後天膽脂瘤源於鼓膜鬆弛部的內陷袋，鼓膜會看到內陷或痂皮，不是完整的。\n❌ (C) 續發性後天膽脂瘤是鼓膜穿孔（外傷、慢性中耳炎、中耳通氣管）後上皮長入形成，一定看得到穿孔。\n❌ (D) 外耳道膽脂瘤位於外耳道骨部，會有骨質侵蝕與耳漏，位置不在鼓膜後方。\n📚 出處：Cummings Otolaryngology: Head and Neck Surgery, 7th ed., Ch. Cholesteatoma。",
+   "fig": "img/q/107080_302_44_21.webp"
   },
   {
    "n": 22,
@@ -407,7 +408,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med6'] = {
     "子宮膀胱瘻管（uterovesical fistula）"
    ],
    "a": 2,
-   "exp": "✅ (C) 第四度會陰撕裂傷（貫穿肛門括約肌與直腸黏膜）修補後感染裂開，之後出現「糞便樣分泌物與氣體從陰道排出」——這是直腸陰道廔管的典型表現。\n❌ (A) 膀胱陰道廔管排出的是「尿液」（持續性漏尿），不是糞便與氣體。\n❌ (B) 尿道陰道廔管同樣是漏尿。\n❌ (D) 子宮膀胱廔管（多見於剖腹產後）表現為週期性血尿或經血從尿道排出。\n📚 出處：Williams Gynecology, 4th ed., Ch. Urinary Incontinence and Pelvic Floor Disorders（Rectovaginal fistula）；Williams Obstetrics, 26th ed.。"
+   "exp": "✅ (C) 第四度會陰撕裂傷（貫穿肛門括約肌與直腸黏膜）修補後感染裂開，之後出現「糞便樣分泌物與氣體從陰道排出」——這是直腸陰道廔管的典型表現。\n❌ (A) 膀胱陰道廔管排出的是「尿液」（持續性漏尿），不是糞便與氣體。\n❌ (B) 尿道陰道廔管同樣是漏尿。\n❌ (D) 子宮膀胱廔管（多見於剖腹產後）表現為週期性血尿或經血從尿道排出。\n📚 出處：Williams Gynecology, 4th ed., Ch. Urinary Incontinence and Pelvic Floor Disorders（Rectovaginal fistula）；Williams Obstetrics, 26th ed.。",
+   "fig": "img/q/107080_302_44_28.webp"
   },
   {
    "n": 29,
@@ -451,7 +453,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med6'] = {
     "子宮輸卵管攝影"
    ],
    "a": 0,
-   "exp": "✅ (A) 進行性經痛、性交疼痛與非經期骨盆痛，超音波見卵巢有均質毛玻璃樣回音的囊腫（巧克力囊腫）——臨床高度懷疑子宮內膜異位症，但「確診」的黃金標準仍是腹腔鏡直視加病理切片。\n❌ (B) CA-125 在子宮內膜異位症會升高但特異度低，不能用於確診。\n❌ (C) 病史與理學檢查提供的是臨床「懷疑」，不足以確立診斷。\n❌ (D) 子宮輸卵管攝影評估的是輸卵管通暢度，看不到腹膜與卵巢的異位病灶。\n📚 出處：Williams Gynecology, 4th ed., Ch. Endometriosis（Diagnosis）。"
+   "exp": "✅ (A) 進行性經痛、性交疼痛與非經期骨盆痛，超音波見卵巢有均質毛玻璃樣回音的囊腫（巧克力囊腫）——臨床高度懷疑子宮內膜異位症，但「確診」的黃金標準仍是腹腔鏡直視加病理切片。\n❌ (B) CA-125 在子宮內膜異位症會升高但特異度低，不能用於確診。\n❌ (C) 病史與理學檢查提供的是臨床「懷疑」，不足以確立診斷。\n❌ (D) 子宮輸卵管攝影評估的是輸卵管通暢度，看不到腹膜與卵巢的異位病灶。\n📚 出處：Williams Gynecology, 4th ed., Ch. Endometriosis（Diagnosis）。",
+   "fig": "img/q/107080_302_44_31.webp"
   },
   {
    "n": 32,
@@ -535,7 +538,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med6'] = {
     "lemon sign"
    ],
    "a": 1,
-   "exp": "✅ (B) 「香蕉徵」指的是小腦因後顱窩變小而被向下牽拉、包住腦幹，在超音波橫切面上呈彎曲的香蕉狀——它是 Chiari II 型畸形（幾乎都合併開放性脊柱裂）的典型顱內指標。\n❌ (A) 雙泡徵是十二指腸閉鎖的腹部影像。\n❌ (C) 鑰匙孔徵是後尿道瓣膜造成擴張膀胱與後尿道的影像。\n❌ (D) 檸檬徵指的是額骨的內凹（頭顱呈檸檬形），與香蕉徵並列為脊柱裂的兩大顱內指標，但本題影像所指的是小腦形狀。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Fetal Imaging（Neural tube defects：lemon and banana signs）。"
+   "exp": "✅ (B) 「香蕉徵」指的是小腦因後顱窩變小而被向下牽拉、包住腦幹，在超音波橫切面上呈彎曲的香蕉狀——它是 Chiari II 型畸形（幾乎都合併開放性脊柱裂）的典型顱內指標。\n❌ (A) 雙泡徵是十二指腸閉鎖的腹部影像。\n❌ (C) 鑰匙孔徵是後尿道瓣膜造成擴張膀胱與後尿道的影像。\n❌ (D) 檸檬徵指的是額骨的內凹（頭顱呈檸檬形），與香蕉徵並列為脊柱裂的兩大顱內指標，但本題影像所指的是小腦形狀。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Fetal Imaging（Neural tube defects：lemon and banana signs）。",
+   "fig": "img/q/107080_302_44_37.webp"
   },
   {
    "n": 38,
@@ -759,7 +763,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med6'] = {
     "胎動檢查"
    ],
    "a": 0,
-   "exp": "✅ (A) 圖形呈現「收縮期高峰加舒張期血流」的搏動性波形，是都卜勒測量的「臍動脈血流速度波形」——臨床上用收縮期/舒張期比值、阻力指數與搏動指數來評估胎盤阻力，是子癇前症與胎兒生長遲滯監測的核心工具。\n❌ (B) 臍靜脈的波形應是連續平坦的（出現搏動反而代表病態）。\n❌ (C) 加壓（收縮）壓力試驗記錄的是胎心率與宮縮的關係，不是血流波形。\n❌ (D) 胎動檢查是計數胎動次數，不會有這種波形。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Fetal Assessment（Doppler velocimetry）。"
+   "exp": "✅ (A) 圖形呈現「收縮期高峰加舒張期血流」的搏動性波形，是都卜勒測量的「臍動脈血流速度波形」——臨床上用收縮期/舒張期比值、阻力指數與搏動指數來評估胎盤阻力，是子癇前症與胎兒生長遲滯監測的核心工具。\n❌ (B) 臍靜脈的波形應是連續平坦的（出現搏動反而代表病態）。\n❌ (C) 加壓（收縮）壓力試驗記錄的是胎心率與宮縮的關係，不是血流波形。\n❌ (D) 胎動檢查是計數胎動次數，不會有這種波形。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Fetal Assessment（Doppler velocimetry）。",
+   "fig": "img/q/107080_302_44_53.webp"
   },
   {
    "n": 54,
@@ -773,7 +778,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med6'] = {
     "胎兒窘迫"
    ],
    "a": 3,
-   "exp": "✅ (D) 嚴重子癇前症孕婦的臍動脈都卜勒出現「舒張期血流消失或逆流」，代表胎盤血管阻力極高、胎兒灌流嚴重不足——這是胎兒窘迫的明確指標，與周產期死亡率密切相關，須考慮提早生產。\n❌ (A) 都卜勒測的是血流，與腦波無關。\n❌ (B) 胎兒睡眠週期影響的是胎心變異與胎動，不會改變臍動脈舒張期血流。\n❌ (C) 正常的臍動脈波形在整個舒張期都應有向前的血流，本例明顯異常。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Fetal Assessment（Absent or reversed end-diastolic flow）。"
+   "exp": "✅ (D) 嚴重子癇前症孕婦的臍動脈都卜勒出現「舒張期血流消失或逆流」，代表胎盤血管阻力極高、胎兒灌流嚴重不足——這是胎兒窘迫的明確指標，與周產期死亡率密切相關，須考慮提早生產。\n❌ (A) 都卜勒測的是血流，與腦波無關。\n❌ (B) 胎兒睡眠週期影響的是胎心變異與胎動，不會改變臍動脈舒張期血流。\n❌ (C) 正常的臍動脈波形在整個舒張期都應有向前的血流，本例明顯異常。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Fetal Assessment（Absent or reversed end-diastolic flow）。",
+   "fig": "img/q/107080_302_44_53.webp"
   },
   {
    "n": 55,
@@ -1025,7 +1031,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med6'] = {
     "retro-calcaneal bursitis"
    ],
    "a": 2,
-   "exp": "✅ (C) 下樓梯時（跟腱承受最大偏心負荷）突發劇痛，超音波矢狀切面見跟腱纖維連續性中斷、兩斷端回縮並有低回音的血腫填充其間——這是跟腱斷裂（理學檢查的 Thompson 試驗會呈陽性）。\n❌ (A) 跟腱炎的肌腱雖增厚、回音變低，但纖維「連續性完整」。\n❌ (B) 跟腱纖維瘤是罕見的實質腫塊，不會急性劇痛。\n❌ (D) 跟骨後滑液囊炎的病灶是跟腱與跟骨之間的積液，肌腱本身完整。\n📚 出處：Braddom's Physical Medicine and Rehabilitation, 6th ed., Ch. Musculoskeletal Disorders of the Lower Limb；Rockwood and Green's Fractures in Adults, 9th ed.。"
+   "exp": "✅ (C) 下樓梯時（跟腱承受最大偏心負荷）突發劇痛，超音波矢狀切面見跟腱纖維連續性中斷、兩斷端回縮並有低回音的血腫填充其間——這是跟腱斷裂（理學檢查的 Thompson 試驗會呈陽性）。\n❌ (A) 跟腱炎的肌腱雖增厚、回音變低，但纖維「連續性完整」。\n❌ (B) 跟腱纖維瘤是罕見的實質腫塊，不會急性劇痛。\n❌ (D) 跟骨後滑液囊炎的病灶是跟腱與跟骨之間的積液，肌腱本身完整。\n📚 出處：Braddom's Physical Medicine and Rehabilitation, 6th ed., Ch. Musculoskeletal Disorders of the Lower Limb；Rockwood and Green's Fractures in Adults, 9th ed.。",
+   "fig": "img/q/107080_302_44_72.webp"
   },
   {
    "n": 73,
@@ -1053,7 +1060,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med6'] = {
     "子宮頸癌"
    ],
    "a": 1,
-   "exp": "✅ (B) 年輕女性發燒合併下腹痛，電腦斷層見附件區厚壁、多房、環狀強化並內含液體與氣體的複雜性腫塊——這是輸卵管卵巢膿瘍（骨盆腔發炎疾病的併發症），需靜脈抗生素並視情況引流。\n❌ (A) 子宮內膜炎的變化侷限在子宮腔（內膜增厚、積液），不會形成附件區的厚壁膿腔。\n❌ (C) 子宮外孕的驗孕會陽性，且典型不會發燒。\n❌ (D) 子宮頸癌是子宮頸的實質腫塊，不會急性發燒起病。\n📚 出處：Williams Gynecology, 4th ed., Ch. Gynecologic Infection（Tubo-ovarian abscess）。"
+   "exp": "✅ (B) 年輕女性發燒合併下腹痛，電腦斷層見附件區厚壁、多房、環狀強化並內含液體與氣體的複雜性腫塊——這是輸卵管卵巢膿瘍（骨盆腔發炎疾病的併發症），需靜脈抗生素並視情況引流。\n❌ (A) 子宮內膜炎的變化侷限在子宮腔（內膜增厚、積液），不會形成附件區的厚壁膿腔。\n❌ (C) 子宮外孕的驗孕會陽性，且典型不會發燒。\n❌ (D) 子宮頸癌是子宮頸的實質腫塊，不會急性發燒起病。\n📚 出處：Williams Gynecology, 4th ed., Ch. Gynecologic Infection（Tubo-ovarian abscess）。",
+   "fig": "img/q/107080_302_44_74.webp"
   },
   {
    "n": 75,
@@ -1067,7 +1075,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med6'] = {
     "卵巢濾泡囊腫（ovarian follicular cyst）"
    ],
    "a": 1,
-   "exp": "✅ (B) 影像顯示卵巢腫瘤內同時含有「脂肪、鈣化（牙齒或骨骼）與毛髮」的混合成分，並可見液脂平面——這是成熟囊性畸胎瘤（皮樣囊腫）的診斷性所見；它也可能造成 CA-199 輕度升高，屬良性。\n❌ (A) 卵巢癌多為實質與囊性混合、有壁結節與腹水，不會有牙齒狀鈣化與脂肪。\n❌ (C) 子宮內膜異位瘤（巧克力囊腫）呈均質的毛玻璃樣回音，無脂肪與鈣化。\n❌ (D) 濾泡囊腫是單純的薄壁無回音囊腫。\n📚 出處：Williams Gynecology, 4th ed., Ch. Ovarian Germ Cell Tumors（Mature cystic teratoma）。"
+   "exp": "✅ (B) 影像顯示卵巢腫瘤內同時含有「脂肪、鈣化（牙齒或骨骼）與毛髮」的混合成分，並可見液脂平面——這是成熟囊性畸胎瘤（皮樣囊腫）的診斷性所見；它也可能造成 CA-199 輕度升高，屬良性。\n❌ (A) 卵巢癌多為實質與囊性混合、有壁結節與腹水，不會有牙齒狀鈣化與脂肪。\n❌ (C) 子宮內膜異位瘤（巧克力囊腫）呈均質的毛玻璃樣回音，無脂肪與鈣化。\n❌ (D) 濾泡囊腫是單純的薄壁無回音囊腫。\n📚 出處：Williams Gynecology, 4th ed., Ch. Ovarian Germ Cell Tumors（Mature cystic teratoma）。",
+   "fig": "img/q/107080_302_44_75.webp"
   },
   {
    "n": 76,

@@ -139,7 +139,8 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
     "肺動脈栓塞症"
    ],
    "a": 3,
-   "exp": "✅ (D) 肺動脈栓塞症：肥胖（身體質量指數 41）合併突發呼吸困難、心搏過速（141 次／分）、D-dimer 高達 20 mg/L FEU、NT-proBNP 顯著升高而肌鈣蛋白僅輕微上升，並有下肢水腫——完全符合急性肺栓塞造成右心壓力負荷的臨床與生化樣態。\n❌ (A) 急性心肌炎：肌鈣蛋白通常明顯升高，且常有前驅病毒感染史與心電圖廣泛 ST-T 變化。\n❌ (B) 高血壓心臟病：血壓 126/72 mmHg 且無高血壓病史，不符。\n❌ (C) 肥厚性心肌病：理學檢查應可聞及左胸骨緣的收縮期雜音（且隨 Valsalva 增強），本例無心雜音，也無法解釋 D-dimer 的極度升高。\n📚 出處：ESC《Guidelines for the Diagnosis and Management of Acute Pulmonary Embolism》（2019）；Harrison《Principles of Internal Medicine》第 21 版。"
+   "exp": "✅ (D) 肺動脈栓塞症：肥胖（身體質量指數 41）合併突發呼吸困難、心搏過速（141 次／分）、D-dimer 高達 20 mg/L FEU、NT-proBNP 顯著升高而肌鈣蛋白僅輕微上升，並有下肢水腫——完全符合急性肺栓塞造成右心壓力負荷的臨床與生化樣態。\n❌ (A) 急性心肌炎：肌鈣蛋白通常明顯升高，且常有前驅病毒感染史與心電圖廣泛 ST-T 變化。\n❌ (B) 高血壓心臟病：血壓 126/72 mmHg 且無高血壓病史，不符。\n❌ (C) 肥厚性心肌病：理學檢查應可聞及左胸骨緣的收縮期雜音（且隨 Valsalva 增強），本例無心雜音，也無法解釋 D-dimer 的極度升高。\n📚 出處：ESC《Guidelines for the Diagnosis and Management of Acute Pulmonary Embolism》（2019）；Harrison《Principles of Internal Medicine》第 21 版。",
+   "fig": "img/q/115020_302_0103_9.webp"
   },
   {
    "n": 10,
@@ -209,7 +210,8 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
     "在心臟以外區域若有 Thallium-201 同位素蓄積，如附圖箭頭所示，有可能是乳房腫瘤"
    ],
    "a": 2,
-   "exp": "✅ (C) 肺部攝取增加與短暫左心室擴大的「診斷專一性」高於大範圍可逆性灌流缺損（此敘述最不適當）：這兩項是提示嚴重多條血管疾病的「高風險輔助徵象」，其特異性並不優於直接顯示的大範圍或多血管分布區可逆性灌流缺損——後者才是診斷冠狀動脈疾病的核心依據。\n❌ (A) 壓力後肺部攝取增加可能代表嚴重多條血管阻塞：正確，反映運動誘發的左心室舒張末壓上升。\n❌ (B) 短暫左心室擴大與多條血管阻塞有關：正確，屬廣泛心內膜下缺血的表現。\n❌ (D) 心臟以外區域有同位素蓄積可能是乳房腫瘤：正確，thallium-201 可被腫瘤攝取，是核醫影像的偶見發現。\n📚 出處：ASNC《Imaging Guidelines for Nuclear Cardiology Procedures》；Mettler《Essentials of Nuclear Medicine and Molecular Imaging》第 7 版。"
+   "exp": "✅ (C) 肺部攝取增加與短暫左心室擴大的「診斷專一性」高於大範圍可逆性灌流缺損（此敘述最不適當）：這兩項是提示嚴重多條血管疾病的「高風險輔助徵象」，其特異性並不優於直接顯示的大範圍或多血管分布區可逆性灌流缺損——後者才是診斷冠狀動脈疾病的核心依據。\n❌ (A) 壓力後肺部攝取增加可能代表嚴重多條血管阻塞：正確，反映運動誘發的左心室舒張末壓上升。\n❌ (B) 短暫左心室擴大與多條血管阻塞有關：正確，屬廣泛心內膜下缺血的表現。\n❌ (D) 心臟以外區域有同位素蓄積可能是乳房腫瘤：正確，thallium-201 可被腫瘤攝取，是核醫影像的偶見發現。\n📚 出處：ASNC《Imaging Guidelines for Nuclear Cardiology Procedures》；Mettler《Essentials of Nuclear Medicine and Molecular Imaging》第 7 版。",
+   "fig": "img/q/115020_302_0103_14.webp"
   },
   {
    "n": 15,
@@ -1021,7 +1023,8 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
     "Community oriented primary care model"
    ],
    "a": 3,
-   "exp": "✅ (D) 社區導向基層醫療模式（Community oriented primary care model）：此模式的核心流程是「界定社區與其人口 → 評估社區健康需求 → 排定優先問題 → 設計並執行介入 → 監測與再評估」的循環，把臨床照護與公共衛生方法結合，圖示的循環流程正符合此架構。\n❌ (A) 以人為中心的基層照護模式：強調的是醫病關係與全人照護的態度，而非社區層次的循環式評估流程。\n❌ (B) 疾病導向的基層照護模式：以個別疾病的診斷治療為主軸，缺乏社區需求評估的步驟。\n❌ (C) 人工整合基層照護模式：並非公認的照護模式名稱。\n📚 出處：Kark SL《The Practice of Community-Oriented Primary Care》；Institute of Medicine《Community-Oriented Primary Care: A Practical Assessment》。"
+   "exp": "✅ (D) 社區導向基層醫療模式（Community oriented primary care model）：此模式的核心流程是「界定社區與其人口 → 評估社區健康需求 → 排定優先問題 → 設計並執行介入 → 監測與再評估」的循環，把臨床照護與公共衛生方法結合，圖示的循環流程正符合此架構。\n❌ (A) 以人為中心的基層照護模式：強調的是醫病關係與全人照護的態度，而非社區層次的循環式評估流程。\n❌ (B) 疾病導向的基層照護模式：以個別疾病的診斷治療為主軸，缺乏社區需求評估的步驟。\n❌ (C) 人工整合基層照護模式：並非公認的照護模式名稱。\n📚 出處：Kark SL《The Practice of Community-Oriented Primary Care》；Institute of Medicine《Community-Oriented Primary Care: A Practical Assessment》。",
+   "fig": "img/q/115020_302_0103_72.webp"
   },
   {
    "n": 73,
@@ -1049,7 +1052,8 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
     "缺血性壞死（avascular necrosis）"
    ],
    "a": 3,
-   "exp": "✅ (D) 缺血性壞死：月狀骨的缺血性壞死即 Kienböck 氏病，X 光顯示月狀骨密度增高（硬化）、後期塌陷變扁與碎裂，好發於年輕成人，且長期使用類固醇（風濕免疫科病人常見）是重要的危險因子。\n❌ (A) 退化性關節炎：影像特徵為關節腔狹窄、軟骨下硬化與骨刺，且不會侷限於單一月狀骨的密度改變。\n❌ (B) 類風濕性關節炎：呈對稱性關節腔狹窄、骨侵蝕與關節周圍骨質疏鬆（密度「下降」），與月狀骨密度增高相反。\n❌ (C) 痛風性關節炎：典型為邊緣銳利、有懸垂邊緣的穿鑿樣骨侵蝕與痛風石，好發於第一蹠趾關節。\n📚 出處：Green《Operative Hand Surgery》第 8 版，Kienböck 病章；Resnick《Diagnosis of Bone and Joint Disorders》第 4 版。"
+   "exp": "✅ (D) 缺血性壞死：月狀骨的缺血性壞死即 Kienböck 氏病，X 光顯示月狀骨密度增高（硬化）、後期塌陷變扁與碎裂，好發於年輕成人，且長期使用類固醇（風濕免疫科病人常見）是重要的危險因子。\n❌ (A) 退化性關節炎：影像特徵為關節腔狹窄、軟骨下硬化與骨刺，且不會侷限於單一月狀骨的密度改變。\n❌ (B) 類風濕性關節炎：呈對稱性關節腔狹窄、骨侵蝕與關節周圍骨質疏鬆（密度「下降」），與月狀骨密度增高相反。\n❌ (C) 痛風性關節炎：典型為邊緣銳利、有懸垂邊緣的穿鑿樣骨侵蝕與痛風石，好發於第一蹠趾關節。\n📚 出處：Green《Operative Hand Surgery》第 8 版，Kienböck 病章；Resnick《Diagnosis of Bone and Joint Disorders》第 4 版。",
+   "fig": "img/q/115020_302_0103_74.webp"
   },
   {
    "n": 75,

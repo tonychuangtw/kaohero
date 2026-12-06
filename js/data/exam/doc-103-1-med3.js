@@ -377,7 +377,8 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
     "應使用乙型阻斷劑（beta-blockers）來控制心律"
    ],
    "a": 2,
-   "exp": "✅ (C) 心電圖為寬複合波心搏過速（心室頻脈），病人血壓 104/72 仍屬穩定、意識清楚——此時可先給抗心律不整藥物，amiodarone 靜脈注射是標準選擇。\n❌ (A) 毛地黃對心室頻脈無效，還可能誘發更嚴重的心律不整。\n❌ (B) 病人意識清楚且有脈搏血壓，不需插管與心肺復甦。\n❌ (D) β 阻斷劑用於控制心房顫動的心室率，不是穩定型心室頻脈的首選；且此時給予可能造成血壓下降。\n📚 出處：AHA/ACC/HRS Guideline for Ventricular Arrhythmias；Braunwald's, 12th ed.。"
+   "exp": "✅ (C) 心電圖為寬複合波心搏過速（心室頻脈），病人血壓 104/72 仍屬穩定、意識清楚——此時可先給抗心律不整藥物，amiodarone 靜脈注射是標準選擇。\n❌ (A) 毛地黃對心室頻脈無效，還可能誘發更嚴重的心律不整。\n❌ (B) 病人意識清楚且有脈搏血壓，不需插管與心肺復甦。\n❌ (D) β 阻斷劑用於控制心房顫動的心室率，不是穩定型心室頻脈的首選；且此時給予可能造成血壓下降。\n📚 出處：AHA/ACC/HRS Guideline for Ventricular Arrhythmias；Braunwald's, 12th ed.。",
+   "fig": "img/q/103030_102_0103_26.webp"
   },
   {
    "n": 27,
@@ -405,7 +406,8 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
     "meloxicam"
    ],
    "a": 0,
-   "exp": "✅ (A) 最不可能：acetaminophen 不抑制環氧合酶第一型、不影響胃黏膜的前列腺素保護作用——正因如此，它才是消化性潰瘍病史病人的首選止痛退燒藥。\n❌ (B) 可能：clopidogrel 雖不直接傷胃，但會抑制血小板並妨礙潰瘍癒合，明顯增加消化道出血。\n❌ (C) 可能：celecoxib 雖是選擇性環氧合酶第二型抑制劑，胃腸風險較低但並非為零，高危險群仍可能出血。\n❌ (D) 可能：meloxicam 屬非類固醇消炎藥，是典型的潰瘍出血元兇。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（NSAID-induced peptic ulcer disease）。"
+   "exp": "✅ (A) 最不可能：acetaminophen 不抑制環氧合酶第一型、不影響胃黏膜的前列腺素保護作用——正因如此，它才是消化性潰瘍病史病人的首選止痛退燒藥。\n❌ (B) 可能：clopidogrel 雖不直接傷胃，但會抑制血小板並妨礙潰瘍癒合，明顯增加消化道出血。\n❌ (C) 可能：celecoxib 雖是選擇性環氧合酶第二型抑制劑，胃腸風險較低但並非為零，高危險群仍可能出血。\n❌ (D) 可能：meloxicam 屬非類固醇消炎藥，是典型的潰瘍出血元兇。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（NSAID-induced peptic ulcer disease）。",
+   "fig": "img/q/103030_102_0103_28.webp"
   },
   {
    "n": 29,
@@ -439,7 +441,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "35 歲男性從泰國旅遊回來一個月後出現腹瀉、右上腹疼痛和發燒，其糞便檢查（圖一）、腹部電腦 斷層（圖二）如下，下列何項藥物是最適當的治療？ 圖一 圖二",
+   "q": "35 歲男性從泰國旅遊回來一個月後出現腹瀉、右上腹疼痛和發燒，其糞便檢查（圖一）、腹部電腦 斷層（圖二）如下，下列何項藥物是最適當的治療？",
    "o": [
     "ciprofloxacin",
     "teicoplanin",
@@ -447,7 +449,8 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
     "metronidazole"
    ],
    "a": 3,
-   "exp": "✅ (D) 東南亞旅遊後出現腹瀉、右上腹痛與發燒，糞便可見阿米巴原蟲，電腦斷層顯示肝臟單一囊性病灶——這是阿米巴肝膿瘍，治療首選 metronidazole，之後再以腸道內殺蟲劑（paromomycin）清除腸腔內囊體。\n❌ (A) ciprofloxacin 用於細菌性腸炎，對阿米巴無效。\n❌ (B) teicoplanin 只對革蘭氏陽性菌有效。\n❌ (C) vancomycin 同樣只針對革蘭氏陽性菌（口服用於困難梭狀桿菌腸炎）。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Amebic liver abscess）。"
+   "exp": "✅ (D) 東南亞旅遊後出現腹瀉、右上腹痛與發燒，糞便可見阿米巴原蟲，電腦斷層顯示肝臟單一囊性病灶——這是阿米巴肝膿瘍，治療首選 metronidazole，之後再以腸道內殺蟲劑（paromomycin）清除腸腔內囊體。\n❌ (A) ciprofloxacin 用於細菌性腸炎，對阿米巴無效。\n❌ (B) teicoplanin 只對革蘭氏陽性菌有效。\n❌ (C) vancomycin 同樣只針對革蘭氏陽性菌（口服用於困難梭狀桿菌腸炎）。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Amebic liver abscess）。",
+   "fig": "img/q/103030_102_0103_31.webp"
   },
   {
    "n": 32,
@@ -1049,7 +1052,8 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
     "左肺動脈栓塞（left pulmonary artery embolism）"
    ],
    "a": 2,
-   "exp": "✅ (C) 影像顯示左下肺區三角形緻密陰影、左側橫膈與心緣輪廓消失，同時「縱膈與心臟向左偏移」、左側橫膈上抬——這些容積「減少」的徵象是塌陷（肺不張）的特徵。\n❌ (A) 橫膈疝脫會在胸腔內看到腸胃道的氣體影像。\n❌ (B) 肋膜積液是佔位性病灶，會把縱膈推向「對側」，而非拉向同側。\n❌ (D) 肺栓塞的胸部 X 光多半接近正常，不會有大片緻密陰影。\n📚 出處：Fraser and Paré's Diagnosis of Diseases of the Chest（Atelectasis: direct and indirect signs）。"
+   "exp": "✅ (C) 影像顯示左下肺區三角形緻密陰影、左側橫膈與心緣輪廓消失，同時「縱膈與心臟向左偏移」、左側橫膈上抬——這些容積「減少」的徵象是塌陷（肺不張）的特徵。\n❌ (A) 橫膈疝脫會在胸腔內看到腸胃道的氣體影像。\n❌ (B) 肋膜積液是佔位性病灶，會把縱膈推向「對側」，而非拉向同側。\n❌ (D) 肺栓塞的胸部 X 光多半接近正常，不會有大片緻密陰影。\n📚 出處：Fraser and Paré's Diagnosis of Diseases of the Chest（Atelectasis: direct and indirect signs）。",
+   "fig": "img/q/103030_102_0103_74.webp"
   },
   {
    "n": 75,
@@ -1091,7 +1095,8 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
     "Klebsiella pneumoniae"
    ],
    "a": 1,
-   "exp": "✅ (B) 肝硬化病人生食牡蠣後急速發燒、出現出血性水疱並進展為敗血性休克——這是創傷弧菌感染的典型三部曲，死亡率極高，必須立即給予第三代頭孢菌素併 doxycycline 並外科清創。\n❌ (A) 金黃色葡萄球菌造成的是膿疱、癤或蜂窩組織炎，不會與生食海鮮相關。\n❌ (C) A 群鏈球菌可造成壞死性筋膜炎，但無生食海鮮與肝硬化的特殊關聯。\n❌ (D) 克雷伯氏菌在糖尿病人造成肝膿瘍，不會以出血性水疱表現。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Vibrio vulnificus infection）。"
+   "exp": "✅ (B) 肝硬化病人生食牡蠣後急速發燒、出現出血性水疱並進展為敗血性休克——這是創傷弧菌感染的典型三部曲，死亡率極高，必須立即給予第三代頭孢菌素併 doxycycline 並外科清創。\n❌ (A) 金黃色葡萄球菌造成的是膿疱、癤或蜂窩組織炎，不會與生食海鮮相關。\n❌ (C) A 群鏈球菌可造成壞死性筋膜炎，但無生食海鮮與肝硬化的特殊關聯。\n❌ (D) 克雷伯氏菌在糖尿病人造成肝膿瘍，不會以出血性水疱表現。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Vibrio vulnificus infection）。",
+   "fig": "img/q/103030_102_0103_77.webp"
   },
   {
    "n": 78,

@@ -446,7 +446,8 @@ window.APP_EXAM_PAPERS['rt-105-1-rt4'] = {
     "僅①③④⑥"
    ],
    "void": true,
-   "a": 0
+   "a": 0,
+   "fig": "img/q/105020_313_44_31.webp"
   },
   {
    "n": 32,

@@ -696,7 +696,8 @@ window.APP_EXAM_PAPERS['rt-102-1-rt1'] = {
     "Pa＞ ＞Pv",
     "＞Pa＞Pv"
    ],
-   "a": 2
+   "a": 2,
+   "fig": "img/q/102020_306_11_49.webp"
   },
   {
    "n": 50,

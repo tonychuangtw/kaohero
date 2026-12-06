@@ -83,7 +83,8 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
     "後中膈（posterior septum）"
    ],
    "a": 1,
-   "exp": "✅ (B) 預激症候群的旁道定位主要看 V1 的 delta 波與 QRS 主波方向：V1 呈明顯正向（R 波為主）、且下側壁導程 I、aVL 的 delta 波為負向，代表旁道位於「左心室側壁」——這也是最常見的旁道位置。\n❌ (A) 右心室側壁旁道在 V1 呈負向 QRS（類左束支傳導型態），電軸偏左。\n❌ (C) 前中膈旁道在下壁導程（II、III、aVF）delta 波為正向，且 V1 為負向。\n❌ (D) 後中膈旁道的特徵是下壁導程 delta 波「負向」，與本例不符。\n📚 出處：Braunwald's Heart Disease, 12th ed., Ch. Supraventricular Tachyarrhythmias（WPW accessory pathway localization）。"
+   "exp": "✅ (B) 預激症候群的旁道定位主要看 V1 的 delta 波與 QRS 主波方向：V1 呈明顯正向（R 波為主）、且下側壁導程 I、aVL 的 delta 波為負向，代表旁道位於「左心室側壁」——這也是最常見的旁道位置。\n❌ (A) 右心室側壁旁道在 V1 呈負向 QRS（類左束支傳導型態），電軸偏左。\n❌ (C) 前中膈旁道在下壁導程（II、III、aVF）delta 波為正向，且 V1 為負向。\n❌ (D) 後中膈旁道的特徵是下壁導程 delta 波「負向」，與本例不符。\n📚 出處：Braunwald's Heart Disease, 12th ed., Ch. Supraventricular Tachyarrhythmias（WPW accessory pathway localization）。",
+   "fig": "img/q/108030_302_11_5.webp"
   },
   {
    "n": 6,
@@ -97,7 +98,8 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
     "低⾎鉀症（hypokalemia）"
    ],
    "a": 2,
-   "exp": "✅ (C) 慢性腎臟病病人出現疲倦無力，心電圖若見高聳而基底狹窄的對稱性 T 波、P 波變平消失、PR 間期延長與 QRS 增寬，就是高血鉀的典型序列——腎臟排鉀能力下降是最常見原因，屬需立即處理的電解質急症。\n❌ (A) 高血鈣造成 QT「縮短」，不會有高聳 T 波。\n❌ (B) 低血鈣造成 QT 間期延長。\n❌ (D) 低血鉀表現為 T 波變平、ST 下降並出現明顯 U 波。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Fluid and Electrolyte Disturbances（Hyperkalemia）；Braunwald's Heart Disease, 12th ed.。"
+   "exp": "✅ (C) 慢性腎臟病病人出現疲倦無力，心電圖若見高聳而基底狹窄的對稱性 T 波、P 波變平消失、PR 間期延長與 QRS 增寬，就是高血鉀的典型序列——腎臟排鉀能力下降是最常見原因，屬需立即處理的電解質急症。\n❌ (A) 高血鈣造成 QT「縮短」，不會有高聳 T 波。\n❌ (B) 低血鈣造成 QT 間期延長。\n❌ (D) 低血鉀表現為 T 波變平、ST 下降並出現明顯 U 波。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Fluid and Electrolyte Disturbances（Hyperkalemia）；Braunwald's Heart Disease, 12th ed.。",
+   "fig": "img/q/108030_302_11_6.webp"
   },
   {
    "n": 7,
@@ -111,7 +113,8 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
     "肺栓塞"
    ],
    "a": 2,
-   "exp": "✅ (C) 年輕女性、感冒症狀後出現隨姿勢改變的胸痛（前傾可緩解）、發炎指數上升而心肌酶正常、心電圖呈廣泛 ST 上升合併 PR 下降，加上超音波可見少量心包膜積液而心室收縮功能正常——這是急性心包膜炎的完整組合。\n❌ (A) 急性冠心病應有心肌酶上升與對應導程的局部室壁運動異常。\n❌ (B) 心肌炎會有心肌酶上升與收縮功能或局部室壁運動異常。\n❌ (D) 肺栓塞的 D-dimer 幾乎不會正常，且不會有心包膜積液與姿勢相關胸痛。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Pericardial Disease；Braunwald's Heart Disease, 12th ed.。"
+   "exp": "✅ (C) 年輕女性、感冒症狀後出現隨姿勢改變的胸痛（前傾可緩解）、發炎指數上升而心肌酶正常、心電圖呈廣泛 ST 上升合併 PR 下降，加上超音波可見少量心包膜積液而心室收縮功能正常——這是急性心包膜炎的完整組合。\n❌ (A) 急性冠心病應有心肌酶上升與對應導程的局部室壁運動異常。\n❌ (B) 心肌炎會有心肌酶上升與收縮功能或局部室壁運動異常。\n❌ (D) 肺栓塞的 D-dimer 幾乎不會正常，且不會有心包膜積液與姿勢相關胸痛。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Pericardial Disease；Braunwald's Heart Disease, 12th ed.。",
+   "fig": "img/q/108030_302_11_7.webp"
   },
   {
    "n": 8,
@@ -531,7 +534,8 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
     "此類病⼈的red cell distribution width（RDW）index常是增加的"
    ],
    "a": 2,
-   "exp": "✅ (C) 錯的是這一項：缺鐵性貧血（ferritin 3.84、血清鐵低、TIBC 高、MCV 74.8）時紅血球內的原紫質因為缺乏鐵可供嵌入而「累積增加」，游離紅血球原紫質上升正是診斷缺鐵的敏感指標，不是降低。\n❌ (A) 造血原料不足使骨髓反應受限，網狀紅血球通常偏低。\n❌ (B) 骨髓鐵耗竭，含鐵芽細胞比例明顯下降甚至消失。\n❌ (D) 大小不一的紅血球使紅血球分布寬度上升，是缺鐵早期就出現的變化。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Iron Deficiency and Other Hypoproliferative Anemias。"
+   "exp": "✅ (C) 錯的是這一項：缺鐵性貧血（ferritin 3.84、血清鐵低、TIBC 高、MCV 74.8）時紅血球內的原紫質因為缺乏鐵可供嵌入而「累積增加」，游離紅血球原紫質上升正是診斷缺鐵的敏感指標，不是降低。\n❌ (A) 造血原料不足使骨髓反應受限，網狀紅血球通常偏低。\n❌ (B) 骨髓鐵耗竭，含鐵芽細胞比例明顯下降甚至消失。\n❌ (D) 大小不一的紅血球使紅血球分布寬度上升，是缺鐵早期就出現的變化。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Iron Deficiency and Other Hypoproliferative Anemias。",
+   "fig": "img/q/108030_302_11_37.webp"
   },
   {
    "n": 38,
@@ -545,7 +549,8 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
     "此類病⼈⼀開始通常無明顯與此病相關的症狀，⽽是偶然抽⾎檢驗⾎球數據時才發現此病"
    ],
    "a": 1,
-   "exp": "✅ (B) 錯的是這一項：慢性淋巴球性白血病（CD19+、CD5+、dim CD20、CD23+、輕鏈受限）是無痛性疾病，早期無症狀者只需觀察等待；治療以 BTK 抑制劑、BCL-2 抑制劑或化學免疫療法為主，並非大多數人需要高劑量化療與異體幹細胞移植。\n❌ (A) 腫瘤細胞脆弱，抹片推片時破裂形成的破碎細胞（smudge/basket cells）是典型所見。\n❌ (C) 併發自體免疫性溶血性貧血或免疫性血小板低下並不少見，是此病的免疫失調表現。\n❌ (D) 多數病人是健檢或其他原因抽血時偶然發現淋巴球增多才診斷。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Chronic Lymphocytic Leukemia。"
+   "exp": "✅ (B) 錯的是這一項：慢性淋巴球性白血病（CD19+、CD5+、dim CD20、CD23+、輕鏈受限）是無痛性疾病，早期無症狀者只需觀察等待；治療以 BTK 抑制劑、BCL-2 抑制劑或化學免疫療法為主，並非大多數人需要高劑量化療與異體幹細胞移植。\n❌ (A) 腫瘤細胞脆弱，抹片推片時破裂形成的破碎細胞（smudge/basket cells）是典型所見。\n❌ (C) 併發自體免疫性溶血性貧血或免疫性血小板低下並不少見，是此病的免疫失調表現。\n❌ (D) 多數病人是健檢或其他原因抽血時偶然發現淋巴球增多才診斷。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Chronic Lymphocytic Leukemia。",
+   "fig": "img/q/108030_302_11_38.webp"
   },
   {
    "n": 39,
@@ -1049,7 +1054,8 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
     "良性多發性結節（nodular goiter）"
    ],
    "a": 1,
-   "exp": "✅ (B) 甲狀腺結節合併同側頸部淋巴結無痛性腫大，超音波呈低回音、邊緣不規則、縱長大於橫寬並可見微鈣化與內部雜亂血流——這組惡性特徵指向甲狀腺乳突狀癌，它也是最常經淋巴轉移到頸部的甲狀腺癌。\n❌ (A) 甲狀腺炎表現為瀰漫性回音不均，通常不會有孤立結節加淋巴轉移。\n❌ (C) 甲狀腺腺瘤為邊界清楚、有完整暈環的實質結節，不會造成淋巴結轉移。\n❌ (D) 結節性甲狀腺腫為多發、邊界清楚的良性結節，同樣不伴淋巴結轉移。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Disorders of the Thyroid Gland（Thyroid nodules and papillary carcinoma）；ATA Guidelines for Thyroid Nodules。"
+   "exp": "✅ (B) 甲狀腺結節合併同側頸部淋巴結無痛性腫大，超音波呈低回音、邊緣不規則、縱長大於橫寬並可見微鈣化與內部雜亂血流——這組惡性特徵指向甲狀腺乳突狀癌，它也是最常經淋巴轉移到頸部的甲狀腺癌。\n❌ (A) 甲狀腺炎表現為瀰漫性回音不均，通常不會有孤立結節加淋巴轉移。\n❌ (C) 甲狀腺腺瘤為邊界清楚、有完整暈環的實質結節，不會造成淋巴結轉移。\n❌ (D) 結節性甲狀腺腫為多發、邊界清楚的良性結節，同樣不伴淋巴結轉移。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Disorders of the Thyroid Gland（Thyroid nodules and papillary carcinoma）；ATA Guidelines for Thyroid Nodules。",
+   "fig": "img/q/108030_302_11_74.webp"
   },
   {
    "n": 75,

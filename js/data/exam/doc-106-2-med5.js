@@ -153,7 +153,8 @@ window.APP_EXAM_PAPERS['doc-106-2-med5'] = {
     "①④⑤"
    ],
    "a": 1,
-   "exp": "✅ (B) ②③④⑤ 正確：唇腭裂病人約有一至兩成合併其他先天畸形；照護需要跨科團隊長期合作；修補時程遵循「10 法則」——唇裂約 3 個月、腭裂約 12 個月；合併小耳症者的耳廓重建通常等到 6–7 歲肋軟骨足夠時再進行。\n❌ (A) 第 ① 項錯誤：唇腭裂在臺灣與亞洲族群的發生率約每 500–700 名活產一例，並非五千分之一。\n❌ (C) 同樣採用了錯誤的發生率，且漏掉正確的第 ②、④ 項。\n❌ (D) 除發生率錯誤外，也漏掉了第 ②、③ 項。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Plastic and Reconstructive Surgery（Cleft lip and palate）。"
+   "exp": "✅ (B) ②③④⑤ 正確：唇腭裂病人約有一至兩成合併其他先天畸形；照護需要跨科團隊長期合作；修補時程遵循「10 法則」——唇裂約 3 個月、腭裂約 12 個月；合併小耳症者的耳廓重建通常等到 6–7 歲肋軟骨足夠時再進行。\n❌ (A) 第 ① 項錯誤：唇腭裂在臺灣與亞洲族群的發生率約每 500–700 名活產一例，並非五千分之一。\n❌ (C) 同樣採用了錯誤的發生率，且漏掉正確的第 ②、④ 項。\n❌ (D) 除發生率錯誤外，也漏掉了第 ②、③ 項。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Plastic and Reconstructive Surgery（Cleft lip and palate）。",
+   "fig": "img/q/106080_302_33_10.webp"
   },
   {
    "n": 11,
@@ -335,7 +336,8 @@ window.APP_EXAM_PAPERS['doc-106-2-med5'] = {
     "第Ⅷ分葉"
    ],
    "a": 1,
-   "exp": "✅ (B) 依 Couinaud 分節法，位於鐮狀韌帶右側、門靜脈左右分支平面之間的前上與前下區塊即為第 IV 分葉（左內葉，又細分為 IVa 與 IVb）——影像中腫瘤正落在此區。\n❌ (A) 第 II 分葉位於鐮狀韌帶「左側」的上方（左外葉上段）。\n❌ (C) 第 VI 分葉在右肝的後下段，位置偏右後。\n❌ (D) 第 VIII 分葉在右肝的前上段，靠近橫膈。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Liver（Couinaud segmental anatomy）。"
+   "exp": "✅ (B) 依 Couinaud 分節法，位於鐮狀韌帶右側、門靜脈左右分支平面之間的前上與前下區塊即為第 IV 分葉（左內葉，又細分為 IVa 與 IVb）——影像中腫瘤正落在此區。\n❌ (A) 第 II 分葉位於鐮狀韌帶「左側」的上方（左外葉上段）。\n❌ (C) 第 VI 分葉在右肝的後下段，位置偏右後。\n❌ (D) 第 VIII 分葉在右肝的前上段，靠近橫膈。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Liver（Couinaud segmental anatomy）。",
+   "fig": "img/q/106080_302_33_23.webp"
   },
   {
    "n": 24,
@@ -657,7 +659,8 @@ window.APP_EXAM_PAPERS['doc-106-2-med5'] = {
     "類澱粉血管病變（amyloid angiopathy)"
    ],
    "a": 2,
-   "exp": "✅ (C) 20 歲、沒有高血壓病史的年輕人突發腦出血，影像顯示出血灶周邊有異常擴張迂曲的血管團與早期引流靜脈——這是動靜脈畸形破裂，也是年輕族群自發性腦出血最重要的原因。\n❌ (A) 高血壓性腦出血好發於中老年，位置在基底核、視丘與橋腦。\n❌ (B) 單純蜘蛛網膜下腔出血的血液分布在腦池與腦溝，且多源自動脈瘤。\n❌ (D) 類澱粉血管病變是高齡者的腦葉出血，20 歲不可能。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Intracerebral Hemorrhage；Schwartz's, 11th ed., Ch. Neurosurgery。"
+   "exp": "✅ (C) 20 歲、沒有高血壓病史的年輕人突發腦出血，影像顯示出血灶周邊有異常擴張迂曲的血管團與早期引流靜脈——這是動靜脈畸形破裂，也是年輕族群自發性腦出血最重要的原因。\n❌ (A) 高血壓性腦出血好發於中老年，位置在基底核、視丘與橋腦。\n❌ (B) 單純蜘蛛網膜下腔出血的血液分布在腦池與腦溝，且多源自動脈瘤。\n❌ (D) 類澱粉血管病變是高齡者的腦葉出血，20 歲不可能。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Intracerebral Hemorrhage；Schwartz's, 11th ed., Ch. Neurosurgery。",
+   "fig": "img/q/106080_302_33_46.webp"
   },
   {
    "n": 47,
@@ -699,7 +702,8 @@ window.APP_EXAM_PAPERS['doc-106-2-med5'] = {
     "②③⑤"
    ],
    "a": 2,
-   "exp": "✅ (C) ①③④：燙傷病人首要建立輸液管道；影像顯示的水泡與蒼白皮革樣區域屬二到三度燙傷；依九法則計算受傷面積為 18%（相當於整條下肢或整個軀幹前面）。\n❌ (A) 「1–2 度」低估了傷勢深度（三度區沒有算進去，會低估補液與植皮需求）。\n❌ (B) 除深度低估外，面積算成 9% 也不符影像範圍。\n❌ (D) 漏掉最關鍵的第一步（建立輸液管道），面積也算錯。\n📚 出處：ATLS Student Course Manual, 10th ed.（Thermal Injuries: rule of nines, burn depth）。"
+   "exp": "✅ (C) ①③④：燙傷病人首要建立輸液管道；影像顯示的水泡與蒼白皮革樣區域屬二到三度燙傷；依九法則計算受傷面積為 18%（相當於整條下肢或整個軀幹前面）。\n❌ (A) 「1–2 度」低估了傷勢深度（三度區沒有算進去，會低估補液與植皮需求）。\n❌ (B) 除深度低估外，面積算成 9% 也不符影像範圍。\n❌ (D) 漏掉最關鍵的第一步（建立輸液管道），面積也算錯。\n📚 出處：ATLS Student Course Manual, 10th ed.（Thermal Injuries: rule of nines, burn depth）。",
+   "fig": "img/q/106080_302_33_49.webp"
   },
   {
    "n": 50,
@@ -713,7 +717,8 @@ window.APP_EXAM_PAPERS['doc-106-2-med5'] = {
     "輸液前12小時給crystalloid溶液2160 mL"
    ],
    "a": 2,
-   "exp": "✅ (C) 帕克蘭公式：4 mL × 體重（60 kg）× 燒傷面積（18%）＝ 4320 mL，是「24 小時」的總量；其中一半（2160 mL）要在受傷後最初 8 小時內給完，剩下一半分 16 小時給。\n❌ (A) 4320 mL 是 24 小時總量，不是前 8 小時的量。\n❌ (B) 同樣把總量誤植到前 12 小時。\n❌ (D) 2160 mL 的數字正確，但時間應為前 8 小時而非 12 小時。\n📚 出處：ATLS Student Course Manual, 10th ed.（Parkland formula）。"
+   "exp": "✅ (C) 帕克蘭公式：4 mL × 體重（60 kg）× 燒傷面積（18%）＝ 4320 mL，是「24 小時」的總量；其中一半（2160 mL）要在受傷後最初 8 小時內給完，剩下一半分 16 小時給。\n❌ (A) 4320 mL 是 24 小時總量，不是前 8 小時的量。\n❌ (B) 同樣把總量誤植到前 12 小時。\n❌ (D) 2160 mL 的數字正確，但時間應為前 8 小時而非 12 小時。\n📚 出處：ATLS Student Course Manual, 10th ed.（Parkland formula）。",
+   "fig": "img/q/106080_302_33_49.webp"
   },
   {
    "n": 51,
@@ -727,7 +732,8 @@ window.APP_EXAM_PAPERS['doc-106-2-med5'] = {
     "3000 kcal"
    ],
    "a": 2,
-   "exp": "✅ (C) 柯瑞里公式：每日熱量＝（25 大卡 × 體重 60 公斤）＋（40 大卡 × 燒傷面積 18%）＝ 1500 ＋ 720 ＝ 2220 大卡。\n❌ (A) 1500 大卡只算了體重那一項，漏掉燒傷面積的額外需求。\n❌ (B) 1860 大卡與公式計算不符。\n❌ (D) 3000 大卡明顯高估，會造成過度餵食。\n📚 出處：Curreri formula；Schwartz's Principles of Surgery, 11th ed., Ch. Burns（Nutritional support）。"
+   "exp": "✅ (C) 柯瑞里公式：每日熱量＝（25 大卡 × 體重 60 公斤）＋（40 大卡 × 燒傷面積 18%）＝ 1500 ＋ 720 ＝ 2220 大卡。\n❌ (A) 1500 大卡只算了體重那一項，漏掉燒傷面積的額外需求。\n❌ (B) 1860 大卡與公式計算不符。\n❌ (D) 3000 大卡明顯高估，會造成過度餵食。\n📚 出處：Curreri formula；Schwartz's Principles of Surgery, 11th ed., Ch. Burns（Nutritional support）。",
+   "fig": "img/q/106080_302_33_49.webp"
   },
   {
    "n": 52,
@@ -769,7 +775,8 @@ window.APP_EXAM_PAPERS['doc-106-2-med5'] = {
     "直腸閉鎖症（rectal atresia）"
    ],
    "a": 2,
-   "exp": "✅ (C) 新生兒胎便排出延遲加上腹脹，鋇劑攝影顯示遠端狹窄段與其近端明顯擴張、形成「移行區」——這是先天性巨結腸症（腸神經節細胞缺乏），確診靠直腸切片看不到神經節細胞。\n❌ (A) 胎便栓塞症候群的鋇劑檢查會看到結腸內的栓塞物，且灌腸後多能解決。\n❌ (B) 細小左結腸症好發於糖尿病母親的嬰兒，是左結腸整段細小而無明顯移行區。\n❌ (D) 直腸閉鎖在身體檢查時肛門即異常，鋇劑根本灌不進去。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Pediatric Surgery（Hirschsprung disease）。"
+   "exp": "✅ (C) 新生兒胎便排出延遲加上腹脹，鋇劑攝影顯示遠端狹窄段與其近端明顯擴張、形成「移行區」——這是先天性巨結腸症（腸神經節細胞缺乏），確診靠直腸切片看不到神經節細胞。\n❌ (A) 胎便栓塞症候群的鋇劑檢查會看到結腸內的栓塞物，且灌腸後多能解決。\n❌ (B) 細小左結腸症好發於糖尿病母親的嬰兒，是左結腸整段細小而無明顯移行區。\n❌ (D) 直腸閉鎖在身體檢查時肛門即異常，鋇劑根本灌不進去。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Pediatric Surgery（Hirschsprung disease）。",
+   "fig": "img/q/106080_302_33_54.webp"
   },
   {
    "n": 55,
@@ -783,7 +790,8 @@ window.APP_EXAM_PAPERS['doc-106-2-med5'] = {
     "Swenson氏法"
    ],
    "a": 1,
-   "exp": "✅ (B) 錯誤：Ramstedt 手術是治療「肥厚性幽門狹窄」的幽門肌切開術，與巨結腸症無關。\n❌ (A) 正確：Soave 手術（黏膜下拉出術）是巨結腸症的標準術式之一。\n❌ (C) 正確：Duhamel 手術（後方拉出並側側吻合）同樣是經典術式。\n❌ (D) 正確：Swenson 手術（切除無神經節腸段後直接吻合）是最早的根治術式。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Pediatric Surgery（Surgical treatment of Hirschsprung disease）。"
+   "exp": "✅ (B) 錯誤：Ramstedt 手術是治療「肥厚性幽門狹窄」的幽門肌切開術，與巨結腸症無關。\n❌ (A) 正確：Soave 手術（黏膜下拉出術）是巨結腸症的標準術式之一。\n❌ (C) 正確：Duhamel 手術（後方拉出並側側吻合）同樣是經典術式。\n❌ (D) 正確：Swenson 手術（切除無神經節腸段後直接吻合）是最早的根治術式。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Pediatric Surgery（Surgical treatment of Hirschsprung disease）。",
+   "fig": "img/q/106080_302_33_54.webp"
   },
   {
    "n": 56,
@@ -797,7 +805,8 @@ window.APP_EXAM_PAPERS['doc-106-2-med5'] = {
     "骨軟骨瘤（osteochondroma）"
    ],
    "a": 1,
-   "exp": "✅ (B) 年輕人、膝關節周圍（骨肉瘤最好發於股骨遠端與脛骨近端）、「夜間痛加劇」且可摸到腫塊，X 光呈現骨質破壞、骨膜反應（Codman 三角或日光放射狀）——這是骨肉瘤的典型表現。\n❌ (A) 單純性骨囊腫是無症狀的界限清楚溶骨病灶，多因病理性骨折才發現。\n❌ (C) 纖維性發育不良呈毛玻璃樣病灶，通常無疼痛與軟組織腫塊。\n❌ (D) 骨軟骨瘤是骨表面的良性外生骨疣，不會有夜間痛與破壞性變化。\n📚 出處：Rockwood and Green's / Campbell's Operative Orthopaedics（Osteosarcoma）。"
+   "exp": "✅ (B) 年輕人、膝關節周圍（骨肉瘤最好發於股骨遠端與脛骨近端）、「夜間痛加劇」且可摸到腫塊，X 光呈現骨質破壞、骨膜反應（Codman 三角或日光放射狀）——這是骨肉瘤的典型表現。\n❌ (A) 單純性骨囊腫是無症狀的界限清楚溶骨病灶，多因病理性骨折才發現。\n❌ (C) 纖維性發育不良呈毛玻璃樣病灶，通常無疼痛與軟組織腫塊。\n❌ (D) 骨軟骨瘤是骨表面的良性外生骨疣，不會有夜間痛與破壞性變化。\n📚 出處：Rockwood and Green's / Campbell's Operative Orthopaedics（Osteosarcoma）。",
+   "fig": "img/q/106080_302_33_56.webp"
   },
   {
    "n": 57,
@@ -1021,7 +1030,8 @@ window.APP_EXAM_PAPERS['doc-106-2-med5'] = {
     "colon cancer"
    ],
    "a": 1,
-   "exp": "✅ (B) 電腦斷層顯示闌尾管徑增粗（超過 6 mm）、管壁增厚強化並伴周圍脂肪浮腫——這是急性闌尾炎的典型影像，臨床上右下腹逐漸悶痛加噁心也完全吻合。\n❌ (A) 盲腸憩室炎的發炎中心在盲腸壁的憩室，闌尾本身正常。\n❌ (C) 腸繫膜淋巴腺炎會看到成群腫大的淋巴結，但闌尾正常，好發於兒童。\n❌ (D) 大腸癌的影像是腸壁不規則環狀增厚與管腔狹窄，病程也不會只有一天。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. The Appendix（CT findings）。"
+   "exp": "✅ (B) 電腦斷層顯示闌尾管徑增粗（超過 6 mm）、管壁增厚強化並伴周圍脂肪浮腫——這是急性闌尾炎的典型影像，臨床上右下腹逐漸悶痛加噁心也完全吻合。\n❌ (A) 盲腸憩室炎的發炎中心在盲腸壁的憩室，闌尾本身正常。\n❌ (C) 腸繫膜淋巴腺炎會看到成群腫大的淋巴結，但闌尾正常，好發於兒童。\n❌ (D) 大腸癌的影像是腸壁不規則環狀增厚與管腔狹窄，病程也不會只有一天。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. The Appendix（CT findings）。",
+   "fig": "img/q/106080_302_33_72.webp"
   },
   {
    "n": 73,
@@ -1035,7 +1045,8 @@ window.APP_EXAM_PAPERS['doc-106-2-med5'] = {
     "胰臟頭癌（pancreatic head cancer）"
    ],
    "a": 3,
-   "exp": "✅ (D) 老年人無痛性黃疸、CA 19-9 上升，電腦斷層顯示胰頭有低顯影腫塊並造成膽管與胰管同時擴張（雙管徵）——這是胰臟頭部腺癌的典型組合。\n❌ (A) 肝內膽管癌的腫塊在肝實質內，會造成局部肝內膽管擴張，但不會有胰管擴張。\n❌ (B) 肝細胞癌多有肝硬化背景與甲型胎兒蛋白升高，影像為動脈期強化、靜脈期洗脫。\n❌ (C) 胃癌的病灶在胃壁，不會造成雙管徵。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Pancreas（Pancreatic adenocarcinoma; double duct sign）。"
+   "exp": "✅ (D) 老年人無痛性黃疸、CA 19-9 上升，電腦斷層顯示胰頭有低顯影腫塊並造成膽管與胰管同時擴張（雙管徵）——這是胰臟頭部腺癌的典型組合。\n❌ (A) 肝內膽管癌的腫塊在肝實質內，會造成局部肝內膽管擴張，但不會有胰管擴張。\n❌ (B) 肝細胞癌多有肝硬化背景與甲型胎兒蛋白升高，影像為動脈期強化、靜脈期洗脫。\n❌ (C) 胃癌的病灶在胃壁，不會造成雙管徵。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Pancreas（Pancreatic adenocarcinoma; double duct sign）。",
+   "fig": "img/q/106080_302_33_73.webp"
   },
   {
    "n": 74,
@@ -1049,7 +1060,8 @@ window.APP_EXAM_PAPERS['doc-106-2-med5'] = {
     "外陰部挫傷"
    ],
    "a": 1,
-   "exp": "✅ (B) 青春期男孩（尤其體重過重者）出現鼠蹊或膝部疼痛與跛行，蛙式側位 X 光顯示股骨頭相對於頸部向後下方滑移（如同冰淇淋從甜筒滑落）——這是股骨頭骨骺滑脫，需緊急以螺釘原位固定，並避免負重。\n❌ (A) 肌肉拉傷不會有 X 光上的骨骺變化。\n❌ (C) 腹股溝疝氣是可復位的鼠蹊腫塊，不會造成跛行與骨骺異常。\n❌ (D) 外陰部挫傷有明確外傷史與局部瘀傷。\n📚 出處：Rockwood and Green's Fractures in Children, 9th ed.（Slipped capital femoral epiphysis）。"
+   "exp": "✅ (B) 青春期男孩（尤其體重過重者）出現鼠蹊或膝部疼痛與跛行，蛙式側位 X 光顯示股骨頭相對於頸部向後下方滑移（如同冰淇淋從甜筒滑落）——這是股骨頭骨骺滑脫，需緊急以螺釘原位固定，並避免負重。\n❌ (A) 肌肉拉傷不會有 X 光上的骨骺變化。\n❌ (C) 腹股溝疝氣是可復位的鼠蹊腫塊，不會造成跛行與骨骺異常。\n❌ (D) 外陰部挫傷有明確外傷史與局部瘀傷。\n📚 出處：Rockwood and Green's Fractures in Children, 9th ed.（Slipped capital femoral epiphysis）。",
+   "fig": "img/q/106080_302_33_74.webp"
   },
   {
    "n": 75,

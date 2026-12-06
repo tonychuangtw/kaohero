@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "相較於健康者，肺氣腫（emphysema）的病患有下列那些特徵？①呼吸道阻力（airway resistance）增 加 ②肺臟順應性（lung compliance）減少 ③生理無效腔（physiological dead space）增加 ④體動 脈（systemic artery）血中血氧飽和度百分比（oxygen saturation percentage, ）不變",
+   "q": "相較於健康者，肺氣腫（emphysema）的病患有下列那些特徵？①呼吸道阻力（airway resistance）增 加 ②肺臟順應性（lung compliance）減少 ③生理無效腔（physiological dead space）增加 ④體動 脈（systemic artery）血中血氧飽和度百分比（oxygen saturation percentage, SaO₂）不變",
    "o": [
     "①②③④",
     "僅①③",

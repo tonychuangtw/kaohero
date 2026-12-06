@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['pt-107-1-pt5'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下背痛患者主訴為小腿外側和足部內側三腳趾出現痠、麻、刺痛，檢查時下列那些肌群最可能因神經根壓迫而呈現無力狀態？①腓骨肌群（peroneals） ②股四頭肌（quadriceps） ③伸 趾長肌（extensorhallucis longus） ④鵝掌肌群（pes anserinus）",
+   "q": "下背痛患者主訴為小腿外側和足部內側三腳趾出現痠、麻、刺痛，檢查時下列那些肌群最可能因神經根壓迫而呈現無力狀態？①腓骨肌群（peroneals） ②股四頭肌（quadriceps） ③伸𧿹趾長肌（extensor hallucis longus） ④鵝掌肌群（pes anserinus）",
    "o": [
     "僅①②",
     "僅③④",

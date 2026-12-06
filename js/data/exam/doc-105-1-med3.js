@@ -27,7 +27,8 @@ window.APP_EXAM_PAPERS['doc-105-1-med3'] = {
     "肺部動脈靜脈畸形（arterio-venous malformation of the lung）"
    ],
    "a": 0,
-   "exp": "✅ (A) 重度吸菸者出現「右上背與上肢的疼痛麻木無力（臂神經叢 C8-T1 受侵）」加上「同側眼瞼下垂」（霍納氏症候群，交感神經鏈受侵），影像顯示肺尖腫塊——這是肺尖溝腫瘤（潘科斯特腫瘤）的完整表現。\n❌ (B) 過敏性支氣管肺麴菌病表現為氣喘惡化、中央型支氣管擴張與痰栓，不會侵犯臂神經叢。\n❌ (C) 肺膿瘍會有高燒、大量惡臭痰，影像可見含液平面的空洞。\n❌ (D) 肺動靜脈畸形多無症狀或以低血氧、腦膿瘍表現，不會造成神經壓迫症狀。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Neoplasms of the Lung（Pancoast/superior sulcus tumor）。"
+   "exp": "✅ (A) 重度吸菸者出現「右上背與上肢的疼痛麻木無力（臂神經叢 C8-T1 受侵）」加上「同側眼瞼下垂」（霍納氏症候群，交感神經鏈受侵），影像顯示肺尖腫塊——這是肺尖溝腫瘤（潘科斯特腫瘤）的完整表現。\n❌ (B) 過敏性支氣管肺麴菌病表現為氣喘惡化、中央型支氣管擴張與痰栓，不會侵犯臂神經叢。\n❌ (C) 肺膿瘍會有高燒、大量惡臭痰，影像可見含液平面的空洞。\n❌ (D) 肺動靜脈畸形多無症狀或以低血氧、腦膿瘍表現，不會造成神經壓迫症狀。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Neoplasms of the Lung（Pancoast/superior sulcus tumor）。",
+   "fig": "img/q/105020_302_11_1.webp"
   },
   {
    "n": 2,
@@ -363,7 +364,8 @@ window.APP_EXAM_PAPERS['doc-105-1-med3'] = {
     "腸化生（intestinal metaplasia）為此病之前驅病灶（precursor lesion）"
    ],
    "a": 3,
-   "exp": "✅ (D) 慢性萎縮性胃炎進展到「腸上皮化生」，再到異型增生，最後成為腸型胃腺癌——這是柯瑞亞級聯（Correa cascade），腸化生是公認的癌前病灶，需定期追蹤。\n❌ (A) 全球胃癌發生率其實在「下降」（與幽門螺旋桿菌盛行率下降及食物保存方式改變有關）。\n❌ (B) 除菌可降低風險與治癒胃黏膜相關淋巴組織淋巴瘤，但無法治癒已形成的胃腺癌。\n❌ (C) 與胃癌相關的是「A 型」血型，不是 O 型（O 型與十二指腸潰瘍相關）。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch. The Stomach；Harrison's, 21st ed., Ch. Gastrointestinal Tract Cancers。"
+   "exp": "✅ (D) 慢性萎縮性胃炎進展到「腸上皮化生」，再到異型增生，最後成為腸型胃腺癌——這是柯瑞亞級聯（Correa cascade），腸化生是公認的癌前病灶，需定期追蹤。\n❌ (A) 全球胃癌發生率其實在「下降」（與幽門螺旋桿菌盛行率下降及食物保存方式改變有關）。\n❌ (B) 除菌可降低風險與治癒胃黏膜相關淋巴組織淋巴瘤，但無法治癒已形成的胃腺癌。\n❌ (C) 與胃癌相關的是「A 型」血型，不是 O 型（O 型與十二指腸潰瘍相關）。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch. The Stomach；Harrison's, 21st ed., Ch. Gastrointestinal Tract Cancers。",
+   "fig": "img/q/105020_302_11_25.webp"
   },
   {
    "n": 26,
@@ -1049,7 +1051,8 @@ window.APP_EXAM_PAPERS['doc-105-1-med3'] = {
     "pneumomediastinum"
    ],
    "a": 0,
-   "exp": "✅ (A) 胸部 X 光在心影後方看到含氣體或液平面的囊狀陰影（胃泡跑到胸腔內）——這是橫膈裂孔疝氣，臨床上以胸骨後灼熱感、上腹不適與逆流症狀表現。\n❌ (B) 主動脈剝離會有縱隔腔增寬與撕裂樣劇痛，不會有胃泡在胸腔。\n❌ (C) 心肌梗塞的胸部 X 光通常正常，診斷靠心電圖與心肌酵素。\n❌ (D) 縱隔氣腫是縱隔輪廓旁的線狀透亮氣體，不會形成含液平面的囊袋。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Esophagus and Diaphragmatic Hernia（Hiatal hernia）。"
+   "exp": "✅ (A) 胸部 X 光在心影後方看到含氣體或液平面的囊狀陰影（胃泡跑到胸腔內）——這是橫膈裂孔疝氣，臨床上以胸骨後灼熱感、上腹不適與逆流症狀表現。\n❌ (B) 主動脈剝離會有縱隔腔增寬與撕裂樣劇痛，不會有胃泡在胸腔。\n❌ (C) 心肌梗塞的胸部 X 光通常正常，診斷靠心電圖與心肌酵素。\n❌ (D) 縱隔氣腫是縱隔輪廓旁的線狀透亮氣體，不會形成含液平面的囊袋。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Esophagus and Diaphragmatic Hernia（Hiatal hernia）。",
+   "fig": "img/q/105020_302_11_74.webp"
   },
   {
    "n": 75,

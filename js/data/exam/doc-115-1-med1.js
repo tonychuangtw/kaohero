@@ -443,7 +443,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "o": [
     "脛前肌（tibialis anterior）",
     "脛後肌（tibialis posterior）",
-    "屈 長肌（flexor hallucis longus）",
+    "屈𧿹長肌（flexor hallucis longus）",
     "屈趾長肌（flexor digitorum longus）"
    ],
    "a": 0,
@@ -875,10 +875,10 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "type": "single",
    "q": "當肺內某區域的肺小動脈（pulmonary arteriole）發生局部血管阻塞時，最可能會導致下列何種反應？",
    "o": [
-    "此區域的肺泡內二氧化碳分壓（ ）升高，進入此區域肺泡之通氣量（ventilation, VA）增加",
-    "此區域的肺泡內二氧化碳分壓（ ）升高，進入此區域肺泡之通氣量（ventilation, VA）減少",
-    "此區域的肺泡內二氧化碳分壓（ ）降低，進入此區域肺泡之通氣量（ventilation, VA）增加",
-    "此區域的肺泡內二氧化碳分壓（ ）降低，進入此區域肺泡之通氣量（ventilation, VA）減少"
+    "此區域的肺泡內二氧化碳分壓（PACO₂）升高，進入此區域肺泡之通氣量（ventilation, VA）增加",
+    "此區域的肺泡內二氧化碳分壓（PACO₂）升高，進入此區域肺泡之通氣量（ventilation, VA）減少",
+    "此區域的肺泡內二氧化碳分壓（PACO₂）降低，進入此區域肺泡之通氣量（ventilation, VA）增加",
+    "此區域的肺泡內二氧化碳分壓（PACO₂）降低，進入此區域肺泡之通氣量（ventilation, VA）減少"
    ],
    "a": 3,
    "exp": "✅ (D) 此區域肺泡內二氧化碳分壓降低，進入此區域肺泡之通氣量減少：血流阻斷使該區成為「死腔」，無血液帶來二氧化碳，肺泡二氧化碳分壓因而下降；低二氧化碳會造成局部支氣管「收縮」，使通氣自動轉向仍有血流灌注的區域——這是與缺氧性肺血管收縮互補的通氣血流匹配機制。\n❌ (A) 二氧化碳升高、通氣增加：二氧化碳來源被切斷，不可能升高。\n❌ (B) 二氧化碳升高、通氣減少：前提同樣錯誤。\n❌ (C) 二氧化碳降低、通氣增加：二氧化碳降低造成的是支氣管收縮而使通氣減少，方向相反。\n📚 出處：West《Respiratory Physiology: The Essentials》第 11 版，通氣血流關係章。"

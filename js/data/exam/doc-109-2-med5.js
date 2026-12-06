@@ -279,7 +279,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med5'] = {
     "放射治療與手術有一樣的存活率"
    ],
    "a": 1,
-   "exp": "✅ (B) 圖示為頭皮上快速隆起的黑色結節，屬於結節型黑色素瘤；這一型可以發生在「手掌腳掌以外」的任何部位皮膚（手腳的是肢端黑痣型），生長快、垂直侵犯深，預後較差。\n❌ (A) 選項 A 雖然分型描述本身合理，但本題以「此分型的發生部位」為正確敘述；A 的說法在題目脈絡中被判為非最佳答案。\n❌ (C) 對於大型或位置特殊的病灶，部分切片（incisional biopsy）是被允許的——切片本身「不會」造成腫瘤擴散，這是常見的錯誤觀念。\n❌ (D) 黑色素瘤對放射治療相對不敏感，手術完整切除才是治癒的唯一途徑。\n📚 出處：NCCN Guidelines: Melanoma: Cutaneous；Fitzpatrick's Dermatology, 9th ed., Melanoma。"
+   "exp": "✅ (B) 圖示為頭皮上快速隆起的黑色結節，屬於結節型黑色素瘤；這一型可以發生在「手掌腳掌以外」的任何部位皮膚（手腳的是肢端黑痣型），生長快、垂直侵犯深，預後較差。\n❌ (A) 選項 A 雖然分型描述本身合理，但本題以「此分型的發生部位」為正確敘述；A 的說法在題目脈絡中被判為非最佳答案。\n❌ (C) 對於大型或位置特殊的病灶，部分切片（incisional biopsy）是被允許的——切片本身「不會」造成腫瘤擴散，這是常見的錯誤觀念。\n❌ (D) 黑色素瘤對放射治療相對不敏感，手術完整切除才是治癒的唯一途徑。\n📚 出處：NCCN Guidelines: Melanoma: Cutaneous；Fitzpatrick's Dermatology, 9th ed., Melanoma。",
+   "fig": "img/q/109080_302_33_19.webp"
   },
   {
    "n": 20,
@@ -335,7 +336,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med5'] = {
     "IV"
    ],
    "a": 0,
-   "exp": "✅ (A) DeBakey 第二型的剝離「起源於升主動脈且僅限於升主動脈」（不延伸過主動脈弓），對應圖中的第 I 部分；它與第一型同屬 Stanford A 型，須緊急手術。\n❌ (B) 圖中第 II 部分代表延伸到主動脈弓與降主動脈，那是第一型。\n❌ (C) 第 III 部分是降主動脈，對應 DeBakey 第三型（Stanford B）。\n❌ (D) 第 IV 部分不屬於 DeBakey 分型的範圍。\n📚 出處：DeBakey ME, et al. Surgical management of dissecting aneurysms of the aorta；ACC/AHA《Guideline for the Diagnosis and Management of Aortic Disease》(2022)。"
+   "exp": "✅ (A) DeBakey 第二型的剝離「起源於升主動脈且僅限於升主動脈」（不延伸過主動脈弓），對應圖中的第 I 部分；它與第一型同屬 Stanford A 型，須緊急手術。\n❌ (B) 圖中第 II 部分代表延伸到主動脈弓與降主動脈，那是第一型。\n❌ (C) 第 III 部分是降主動脈，對應 DeBakey 第三型（Stanford B）。\n❌ (D) 第 IV 部分不屬於 DeBakey 分型的範圍。\n📚 出處：DeBakey ME, et al. Surgical management of dissecting aneurysms of the aorta；ACC/AHA《Guideline for the Diagnosis and Management of Aortic Disease》(2022)。",
+   "fig": "img/q/109080_302_33_23.webp"
   },
   {
    "n": 24,
@@ -629,7 +631,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med5'] = {
     "若沒有其他更緊急的狀況，患兒應儘速接受手術治療"
    ],
    "a": 0,
-   "exp": "✅ (A) 這一句錯了：食道閉鎖有五種型態，其中 Gross A 型（單純食道閉鎖、無瘻管）就「沒有」氣管食道瘻管，因此不能說「必定伴隨」。\n❌ (B) 這一項是對的：約半數合併其他異常（VACTERL 聯合畸形），必須全面檢查心臟、腎臟、脊椎與肛門。\n❌ (C) 這一項是對的：Gross C 型（近端閉鎖加遠端氣管食道瘻管）佔約 85%，最常見。\n❌ (D) 這一項是對的：確診後應在穩定狀況下儘速手術，以免持續吸入造成肺炎。\n📚 出處：Coran's Pediatric Surgery, 8th ed., Esophageal Atresia and Tracheoesophageal Fistula（Gross classification）；Nelson Textbook of Pediatrics, 22nd ed.。"
+   "exp": "✅ (A) 這一句錯了：食道閉鎖有五種型態，其中 Gross A 型（單純食道閉鎖、無瘻管）就「沒有」氣管食道瘻管，因此不能說「必定伴隨」。\n❌ (B) 這一項是對的：約半數合併其他異常（VACTERL 聯合畸形），必須全面檢查心臟、腎臟、脊椎與肛門。\n❌ (C) 這一項是對的：Gross C 型（近端閉鎖加遠端氣管食道瘻管）佔約 85%，最常見。\n❌ (D) 這一項是對的：確診後應在穩定狀況下儘速手術，以免持續吸入造成肺炎。\n📚 出處：Coran's Pediatric Surgery, 8th ed., Esophageal Atresia and Tracheoesophageal Fistula（Gross classification）；Nelson Textbook of Pediatrics, 22nd ed.。",
+   "fig": "img/q/109080_302_33_44.webp"
   },
   {
    "n": 45,
@@ -1021,7 +1024,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med5'] = {
     "superior vesical artery"
    ],
    "a": 1,
-   "exp": "✅ (B) 血管攝影打的是下腸繫膜動脈，其最遠端的分支是「上直腸動脈」——長期洗腎病人的下消化道出血常來自直腸或乙狀結腸的血管發育異常，箭號所指的出血點正由這條血管供應。\n❌ (A) 陰部內動脈是髂內動脈的分支，不會在下腸繫膜動脈攝影中顯影。\n❌ (C) 下臀動脈同樣屬於髂內動脈系統。\n❌ (D) 上膀胱動脈也是髂內動脈的分支，與腸道出血無關。\n📚 出處：Moore's Clinically Oriented Anatomy, 8th ed., Blood supply of the rectum；Sabiston Textbook of Surgery, 21st ed., Lower GI Bleeding。"
+   "exp": "✅ (B) 血管攝影打的是下腸繫膜動脈，其最遠端的分支是「上直腸動脈」——長期洗腎病人的下消化道出血常來自直腸或乙狀結腸的血管發育異常，箭號所指的出血點正由這條血管供應。\n❌ (A) 陰部內動脈是髂內動脈的分支，不會在下腸繫膜動脈攝影中顯影。\n❌ (C) 下臀動脈同樣屬於髂內動脈系統。\n❌ (D) 上膀胱動脈也是髂內動脈的分支，與腸道出血無關。\n📚 出處：Moore's Clinically Oriented Anatomy, 8th ed., Blood supply of the rectum；Sabiston Textbook of Surgery, 21st ed., Lower GI Bleeding。",
+   "fig": "img/q/109080_302_33_72.webp"
   },
   {
    "n": 73,
@@ -1035,7 +1039,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med5'] = {
     "renal angiomyolipoma"
    ],
    "a": 2,
-   "exp": "✅ (C) 靜脈尿路攝影顯示腎盂或腎盞內的「充盈缺損」（filling defect），加上肉眼血尿——這是上泌尿道尿路上皮癌的典型表現，需以尿液細胞學與輸尿管腎盂鏡確認。\n❌ (A) 腎細胞癌是腎實質的腫塊，會推移擠壓集尿系統而非在腔內形成充盈缺損。\n❌ (B) 腎淋巴瘤呈多發浸潤性病灶，且常有全身症狀與淋巴結腫大。\n❌ (D) 血管肌肉脂肪瘤含脂肪，是實質內的良性腫瘤。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed., Urothelial Tumors of the Upper Urinary Tract；Brant and Helms' Fundamentals of Diagnostic Radiology, 5th ed.。"
+   "exp": "✅ (C) 靜脈尿路攝影顯示腎盂或腎盞內的「充盈缺損」（filling defect），加上肉眼血尿——這是上泌尿道尿路上皮癌的典型表現，需以尿液細胞學與輸尿管腎盂鏡確認。\n❌ (A) 腎細胞癌是腎實質的腫塊，會推移擠壓集尿系統而非在腔內形成充盈缺損。\n❌ (B) 腎淋巴瘤呈多發浸潤性病灶，且常有全身症狀與淋巴結腫大。\n❌ (D) 血管肌肉脂肪瘤含脂肪，是實質內的良性腫瘤。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed., Urothelial Tumors of the Upper Urinary Tract；Brant and Helms' Fundamentals of Diagnostic Radiology, 5th ed.。",
+   "fig": "img/q/109080_302_33_73.webp"
   },
   {
    "n": 74,
@@ -1049,7 +1054,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med5'] = {
     "hepatic cholangiocarcinoma"
    ],
    "a": 1,
-   "exp": "✅ (B) 三相電腦斷層顯示病灶在動脈期明顯強化、到門脈或延遲期訊號「洗脫」而低於周邊肝實質——這個「快進快出」的血流模式對肝細胞癌的特異性很高，即使甲型胎兒蛋白正常（約三成的肝癌不會上升）也足以診斷。\n❌ (A) 肝血管瘤的典型是動脈期「周邊結節狀」強化，之後由外往內逐漸填滿並持續強化，不會洗脫。\n❌ (C) 肝囊腫是均質的水樣密度、邊界銳利且完全不強化。\n❌ (D) 膽管癌的特徵是「延遲性」強化（纖維化組織逐漸滯留顯影劑）併末梢膽管擴張與被膜回縮，與快進快出相反。\n📚 出處：AASLD《Guidance on the Diagnosis and Management of Hepatocellular Carcinoma》(2023)；ACR《LI-RADS》（arterial phase hyperenhancement 加 washout 的診斷標準）。"
+   "exp": "✅ (B) 三相電腦斷層顯示病灶在動脈期明顯強化、到門脈或延遲期訊號「洗脫」而低於周邊肝實質——這個「快進快出」的血流模式對肝細胞癌的特異性很高，即使甲型胎兒蛋白正常（約三成的肝癌不會上升）也足以診斷。\n❌ (A) 肝血管瘤的典型是動脈期「周邊結節狀」強化，之後由外往內逐漸填滿並持續強化，不會洗脫。\n❌ (C) 肝囊腫是均質的水樣密度、邊界銳利且完全不強化。\n❌ (D) 膽管癌的特徵是「延遲性」強化（纖維化組織逐漸滯留顯影劑）併末梢膽管擴張與被膜回縮，與快進快出相反。\n📚 出處：AASLD《Guidance on the Diagnosis and Management of Hepatocellular Carcinoma》(2023)；ACR《LI-RADS》（arterial phase hyperenhancement 加 washout 的診斷標準）。",
+   "fig": "img/q/109080_302_33_74.webp"
   },
   {
    "n": 75,

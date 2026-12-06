@@ -27,7 +27,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med4'] = {
     "可能為惡性腫瘤，應儘速安排電腦斷層檢查"
    ],
    "a": 1,
-   "exp": "✅ (B) 卡介苗接種在「左上臂」，同側腋下淋巴結在接種後數週到數月腫大化膿，卻不發燒、對一般抗生素無效——這是卡介苗接種後淋巴腺炎（BCG lymphadenitis），處置是細針抽吸引流並送抗酸性染色與分枝桿菌培養確認。\n❌ (A) 一般抗生素對分枝桿菌無效，加量沒有意義。\n❌ (C) 血管瘤不會化膿紅腫，也不會在數週內快速惡化。\n❌ (D) 惡性腫瘤不會有這種與接種部位對應的位置關係，且不會化膿。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Tuberculosis（BCG complications）；衛福部疾管署卡介苗異常反應處置。"
+   "exp": "✅ (B) 卡介苗接種在「左上臂」，同側腋下淋巴結在接種後數週到數月腫大化膿，卻不發燒、對一般抗生素無效——這是卡介苗接種後淋巴腺炎（BCG lymphadenitis），處置是細針抽吸引流並送抗酸性染色與分枝桿菌培養確認。\n❌ (A) 一般抗生素對分枝桿菌無效，加量沒有意義。\n❌ (C) 血管瘤不會化膿紅腫，也不會在數週內快速惡化。\n❌ (D) 惡性腫瘤不會有這種與接種部位對應的位置關係，且不會化膿。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Tuberculosis（BCG complications）；衛福部疾管署卡介苗異常反應處置。",
+   "fig": "img/q/105100_302_22_1.webp"
   },
   {
    "n": 2,
@@ -41,7 +42,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med4'] = {
     "麻疹（measles）"
    ],
    "a": 1,
-   "exp": "✅ (B) 幼兒發燒、口腔黏膜小水疱（潰瘍），加上手、腳、膝與臀部的水疱疹——這是腸病毒引起的手足口症；臀部與膝部的皮疹在臺灣的個案中相當常見。\n❌ (A) 水痘的皮疹從軀幹開始向外擴散，且各階段病灶（丘疹、水疱、結痂）同時並存，會癢。\n❌ (C) 天花已於 1980 年宣告根除。\n❌ (D) 麻疹是斑丘疹（不是水疱），並伴咳嗽、鼻炎、結膜炎與柯氏斑。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Nonpolio Enteroviruses。"
+   "exp": "✅ (B) 幼兒發燒、口腔黏膜小水疱（潰瘍），加上手、腳、膝與臀部的水疱疹——這是腸病毒引起的手足口症；臀部與膝部的皮疹在臺灣的個案中相當常見。\n❌ (A) 水痘的皮疹從軀幹開始向外擴散，且各階段病灶（丘疹、水疱、結痂）同時並存，會癢。\n❌ (C) 天花已於 1980 年宣告根除。\n❌ (D) 麻疹是斑丘疹（不是水疱），並伴咳嗽、鼻炎、結膜炎與柯氏斑。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Nonpolio Enteroviruses。",
+   "fig": "img/q/105100_302_22_2.webp"
   },
   {
    "n": 3,
@@ -55,7 +57,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med4'] = {
     "多形性紅斑"
    ],
    "a": 2,
-   "exp": "✅ (C) 幼兒急性發燒、嘔吐嗜睡，加上「出血點與紫斑」及左移的白血球增多、血小板下降、發炎指數極高——這是腦膜炎雙球菌敗血症（暴發性腦膜炎球菌血症），須立即抗生素，延誤數小時就可能死亡。\n❌ (A) 亨諾-許蘭紫斑症不會有高燒與意識改變，血小板也正常。\n❌ (B) 免疫性血小板低下紫斑症的病童看起來精神良好，不會發燒嗜睡，白血球也正常。\n❌ (D) 多形性紅斑是靶心狀病灶，不是出血點與紫斑。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Neisseria meningitidis。"
+   "exp": "✅ (C) 幼兒急性發燒、嘔吐嗜睡，加上「出血點與紫斑」及左移的白血球增多、血小板下降、發炎指數極高——這是腦膜炎雙球菌敗血症（暴發性腦膜炎球菌血症），須立即抗生素，延誤數小時就可能死亡。\n❌ (A) 亨諾-許蘭紫斑症不會有高燒與意識改變，血小板也正常。\n❌ (B) 免疫性血小板低下紫斑症的病童看起來精神良好，不會發燒嗜睡，白血球也正常。\n❌ (D) 多形性紅斑是靶心狀病灶，不是出血點與紫斑。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Neisseria meningitidis。",
+   "fig": "img/q/105100_302_22_3.webp"
   },
   {
    "n": 4,
@@ -377,7 +380,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med4'] = {
     "右心室雙出口合併肺動脈狹窄"
    ],
    "a": 0,
-   "exp": "✅ (A) 新生兒嚴重發紺合併呼吸急促、胸部 X 光呈現肺水腫樣的瀰漫浸潤，且「給前列腺素後不但沒改善」——這是全肺靜脈回流異常合併阻塞：問題在肺靜脈出不去，維持動脈導管開放無濟於事（甚至更糟），必須緊急手術。\n❌ (B) 大血管轉位合併心室中膈缺損給前列腺素後會改善（增加混合）。\n❌ (C) 法洛氏四重症靠動脈導管供應肺血流，前列腺素有效。\n❌ (D) 右心室雙出口合併肺動脈狹窄同樣依賴動脈導管，前列腺素有效。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Total Anomalous Pulmonary Venous Return。"
+   "exp": "✅ (A) 新生兒嚴重發紺合併呼吸急促、胸部 X 光呈現肺水腫樣的瀰漫浸潤，且「給前列腺素後不但沒改善」——這是全肺靜脈回流異常合併阻塞：問題在肺靜脈出不去，維持動脈導管開放無濟於事（甚至更糟），必須緊急手術。\n❌ (B) 大血管轉位合併心室中膈缺損給前列腺素後會改善（增加混合）。\n❌ (C) 法洛氏四重症靠動脈導管供應肺血流，前列腺素有效。\n❌ (D) 右心室雙出口合併肺動脈狹窄同樣依賴動脈導管，前列腺素有效。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Total Anomalous Pulmonary Venous Return。",
+   "fig": "img/q/105100_302_22_26.webp"
   },
   {
    "n": 27,
@@ -405,7 +409,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med4'] = {
     "tracheostomy"
    ],
    "a": 0,
-   "exp": "✅ (A) 出生不久因心跳過慢（先天性完全房室阻斷）接受的手術就是「植入心律調節器」；此刻突然臉色蒼白冒冷汗、心跳只有 56 下，代表節律器可能失效（導線斷裂或電池耗盡），胸部 X 光正可看到節律器與導線的位置。\n❌ (B) 肺葉切除與心跳過慢無關。\n❌ (C) 心包膜切除術用於收縮性心包炎，不會用於新生兒心搏過緩。\n❌ (D) 氣管切開處理的是呼吸道問題，不影響心跳。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Disturbances of Rate and Rhythm（Congenital complete heart block; pacemaker）。"
+   "exp": "✅ (A) 出生不久因心跳過慢（先天性完全房室阻斷）接受的手術就是「植入心律調節器」；此刻突然臉色蒼白冒冷汗、心跳只有 56 下，代表節律器可能失效（導線斷裂或電池耗盡），胸部 X 光正可看到節律器與導線的位置。\n❌ (B) 肺葉切除與心跳過慢無關。\n❌ (C) 心包膜切除術用於收縮性心包炎，不會用於新生兒心搏過緩。\n❌ (D) 氣管切開處理的是呼吸道問題，不影響心跳。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Disturbances of Rate and Rhythm（Congenital complete heart block; pacemaker）。",
+   "fig": "img/q/105100_302_22_28.webp"
   },
   {
    "n": 29,
@@ -489,7 +494,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med4'] = {
     "貼膚試驗有助於確認過敏成分"
    ],
    "a": 2,
-   "exp": "✅ (C) 錯誤：染髮劑造成的是「第四型」（遲發型、T 細胞媒介）過敏反應，不是第二型（抗體依賴的細胞毒性反應）。\n❌ (A) 正確：對苯二胺是染髮劑中最主要的致敏成分。\n❌ (B) 正確：它屬於接觸性皮膚炎，機轉是第四型過敏。\n❌ (D) 正確：貼膚試驗是確認接觸性過敏原的標準方法。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Allergic contact dermatitis to hair dye）。"
+   "exp": "✅ (C) 錯誤：染髮劑造成的是「第四型」（遲發型、T 細胞媒介）過敏反應，不是第二型（抗體依賴的細胞毒性反應）。\n❌ (A) 正確：對苯二胺是染髮劑中最主要的致敏成分。\n❌ (B) 正確：它屬於接觸性皮膚炎，機轉是第四型過敏。\n❌ (D) 正確：貼膚試驗是確認接觸性過敏原的標準方法。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Allergic contact dermatitis to hair dye）。",
+   "fig": "img/q/105100_302_22_34.webp"
   },
   {
    "n": 35,
@@ -503,7 +509,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med4'] = {
     "asteatotic eczema"
    ],
    "a": 1,
-   "exp": "✅ (B) 學齡兒童腳底前半部（尤其腳趾腹與蹠骨頭處）對稱性發紅、光亮乾裂並有疼痛性裂隙——這是幼年蹠部皮膚炎，與密不透氣的球鞋加流汗有關，趾縫通常「不受影響」（這是與香港腳最重要的鑑別點）。\n❌ (A) 足癬（香港腳）好發於趾縫，且在學齡前兒童相當少見，氫氧化鉀鏡檢可見菌絲。\n❌ (C) 魚鱗癬是全身性乾燥脫屑，不會侷限在腳底前半。\n❌ (D) 缺脂性濕疹好發於老年人的小腿，呈龜裂磁磚樣。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Juvenile plantar dermatosis）。"
+   "exp": "✅ (B) 學齡兒童腳底前半部（尤其腳趾腹與蹠骨頭處）對稱性發紅、光亮乾裂並有疼痛性裂隙——這是幼年蹠部皮膚炎，與密不透氣的球鞋加流汗有關，趾縫通常「不受影響」（這是與香港腳最重要的鑑別點）。\n❌ (A) 足癬（香港腳）好發於趾縫，且在學齡前兒童相當少見，氫氧化鉀鏡檢可見菌絲。\n❌ (C) 魚鱗癬是全身性乾燥脫屑，不會侷限在腳底前半。\n❌ (D) 缺脂性濕疹好發於老年人的小腿，呈龜裂磁磚樣。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Juvenile plantar dermatosis）。",
+   "fig": "img/q/105100_302_22_35.webp"
   },
   {
    "n": 36,
@@ -517,7 +524,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med4'] = {
     "肌肉"
    ],
    "a": 2,
-   "exp": "✅ (C) 頭皮、肘膝伸側與軀幹反覆十年的界限鮮明脫屑紅斑塊、氫氧化鉀鏡檢陰性，病理呈表皮增生與角化不全——這是乾癬；它最常侵犯的皮膚外器官就是「關節」（約 10–30% 併發乾癬性關節炎）。\n❌ (A) 腎臟不是乾癬的直接標的器官。\n❌ (B) 乾癬雖與心血管疾病風險上升相關（共病），但不是「侵犯」心臟。\n❌ (D) 肌肉不是乾癬的侵犯部位。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Psoriasis and psoriatic arthritis）。"
+   "exp": "✅ (C) 頭皮、肘膝伸側與軀幹反覆十年的界限鮮明脫屑紅斑塊、氫氧化鉀鏡檢陰性，病理呈表皮增生與角化不全——這是乾癬；它最常侵犯的皮膚外器官就是「關節」（約 10–30% 併發乾癬性關節炎）。\n❌ (A) 腎臟不是乾癬的直接標的器官。\n❌ (B) 乾癬雖與心血管疾病風險上升相關（共病），但不是「侵犯」心臟。\n❌ (D) 肌肉不是乾癬的侵犯部位。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Psoriasis and psoriatic arthritis）。",
+   "fig": "img/q/105100_302_22_36.webp"
   },
   {
    "n": 37,
@@ -545,7 +553,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med4'] = {
     "恙蟲病（scrub typhus）"
    ],
    "a": 3,
-   "exp": "✅ (D) 山區旅遊後出現發燒、頭痛、倦怠與皮疹，加上「肘窩的焦痂」——這是恙蟲病；焦痂常長在腋下、腹股溝、腰際等隱密潮濕處，是最關鍵的診斷線索。\n❌ (A) 鉤端螺旋體病與淹水污水接觸有關，表現為結膜充血、小腿肌痛與黃疸腎損傷，不會有焦痂。\n❌ (B) 二期梅毒的皮疹侵犯手掌腳掌且不痛不癢，不會有焦痂與高燒。\n❌ (C) 麻疹有咳嗽、鼻炎、結膜炎與柯氏斑。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Rickettsial Diseases（Scrub typhus, eschar）。"
+   "exp": "✅ (D) 山區旅遊後出現發燒、頭痛、倦怠與皮疹，加上「肘窩的焦痂」——這是恙蟲病；焦痂常長在腋下、腹股溝、腰際等隱密潮濕處，是最關鍵的診斷線索。\n❌ (A) 鉤端螺旋體病與淹水污水接觸有關，表現為結膜充血、小腿肌痛與黃疸腎損傷，不會有焦痂。\n❌ (B) 二期梅毒的皮疹侵犯手掌腳掌且不痛不癢，不會有焦痂與高燒。\n❌ (C) 麻疹有咳嗽、鼻炎、結膜炎與柯氏斑。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Rickettsial Diseases（Scrub typhus, eschar）。",
+   "fig": "img/q/105100_302_22_38.webp"
   },
   {
    "n": 39,
@@ -559,7 +568,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med4'] = {
     "VDRL及TPHA"
    ],
    "a": 3,
-   "exp": "✅ (D) 手掌與腳掌對稱出現無症狀的脫屑丘疹——這是第二期梅毒的招牌病灶，確診靠梅毒血清學（非螺旋體試驗 VDRL 加螺旋體試驗 TPHA）。\n❌ (A) 這不是化膿性細菌感染，培養毫無幫助。\n❌ (B) 氫氧化鉀鏡檢用於黴菌感染；手足癬不會如此對稱地同時侵犯掌蹠且無癢感。\n❌ (C) 貼膚試驗用於接觸性皮膚炎。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Syphilis（Serologic diagnosis）。"
+   "exp": "✅ (D) 手掌與腳掌對稱出現無症狀的脫屑丘疹——這是第二期梅毒的招牌病灶，確診靠梅毒血清學（非螺旋體試驗 VDRL 加螺旋體試驗 TPHA）。\n❌ (A) 這不是化膿性細菌感染，培養毫無幫助。\n❌ (B) 氫氧化鉀鏡檢用於黴菌感染；手足癬不會如此對稱地同時侵犯掌蹠且無癢感。\n❌ (C) 貼膚試驗用於接觸性皮膚炎。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Syphilis（Serologic diagnosis）。",
+   "fig": "img/q/105100_302_22_39.webp"
   },
   {
    "n": 40,
@@ -587,7 +597,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med4'] = {
     "脂漏性角化症（seborrheic keratosis）"
    ],
    "a": 1,
-   "exp": "✅ (B) 老年人日曬部位（耳後、頭頸）長年緩慢長大的病灶，病理見基底樣細胞形成團塊、周邊呈「柵欄狀排列」並與周圍間質產生收縮裂隙——這是基底細胞癌的診斷特徵。\n❌ (A) 鱗狀細胞癌的病理是異型鱗狀細胞侵入真皮並形成角珠。\n❌ (C) 惡性黑色素瘤可見異型黑色素細胞不規則增生並向上侵犯表皮。\n❌ (D) 脂漏性角化症是良性的角質細胞增生，可見假性角質囊腫，不會侵犯真皮。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Basal cell carcinoma）；Robbins, 10th ed.。"
+   "exp": "✅ (B) 老年人日曬部位（耳後、頭頸）長年緩慢長大的病灶，病理見基底樣細胞形成團塊、周邊呈「柵欄狀排列」並與周圍間質產生收縮裂隙——這是基底細胞癌的診斷特徵。\n❌ (A) 鱗狀細胞癌的病理是異型鱗狀細胞侵入真皮並形成角珠。\n❌ (C) 惡性黑色素瘤可見異型黑色素細胞不規則增生並向上侵犯表皮。\n❌ (D) 脂漏性角化症是良性的角質細胞增生，可見假性角質囊腫，不會侵犯真皮。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Basal cell carcinoma）；Robbins, 10th ed.。",
+   "fig": "img/q/105100_302_22_41.webp"
   },
   {
    "n": 42,
@@ -615,7 +626,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med4'] = {
     "magnesium oxide"
    ],
    "a": 0,
-   "exp": "✅ (A) amiodarone 長期使用會在日曬部位（鼻、頰、耳）造成「藍灰色色素沉著」——藥物代謝產物與脂褐素沉積在真皮巨噬細胞內所致，停藥後可緩慢消退。\n❌ (B) 阿斯匹靈不造成色素沉著。\n❌ (C) 質子幫浦抑制劑的皮膚副作用是亞急性皮膚型狼瘡，不是藍灰色沉著。\n❌ (D) 氧化鎂是制酸與軟便劑，無此副作用。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Drug-induced pigmentation）；Katzung, 15th ed.。"
+   "exp": "✅ (A) amiodarone 長期使用會在日曬部位（鼻、頰、耳）造成「藍灰色色素沉著」——藥物代謝產物與脂褐素沉積在真皮巨噬細胞內所致，停藥後可緩慢消退。\n❌ (B) 阿斯匹靈不造成色素沉著。\n❌ (C) 質子幫浦抑制劑的皮膚副作用是亞急性皮膚型狼瘡，不是藍灰色沉著。\n❌ (D) 氧化鎂是制酸與軟便劑，無此副作用。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Drug-induced pigmentation）；Katzung, 15th ed.。",
+   "fig": "img/q/105100_302_22_43.webp"
   },
   {
    "n": 44,
@@ -629,7 +641,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med4'] = {
     "漢生病（leprosy）"
    ],
    "a": 0,
-   "exp": "✅ (A) 癲癇＋輕度智能障礙＋「葉狀脫色斑」＋臉部（鼻唇溝周圍）血管纖維瘤——這四項合起來是結節性硬化症的典型組合，還要追查腎血管肌脂肪瘤與心臟橫紋肌瘤。\n❌ (B) 第一型神經纖維瘤症的皮膚表現是「咖啡牛奶斑」（色素增加）與神經纖維瘤，不是脫色斑。\n❌ (C) 白斑症只有色素脫失，不會有癲癇與臉部丘疹。\n❌ (D) 漢生病的脫色斑會伴隨感覺喪失與周邊神經腫大。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Neurocutaneous Syndromes（Tuberous sclerosis complex）。"
+   "exp": "✅ (A) 癲癇＋輕度智能障礙＋「葉狀脫色斑」＋臉部（鼻唇溝周圍）血管纖維瘤——這四項合起來是結節性硬化症的典型組合，還要追查腎血管肌脂肪瘤與心臟橫紋肌瘤。\n❌ (B) 第一型神經纖維瘤症的皮膚表現是「咖啡牛奶斑」（色素增加）與神經纖維瘤，不是脫色斑。\n❌ (C) 白斑症只有色素脫失，不會有癲癇與臉部丘疹。\n❌ (D) 漢生病的脫色斑會伴隨感覺喪失與周邊神經腫大。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Neurocutaneous Syndromes（Tuberous sclerosis complex）。",
+   "fig": "img/q/105100_302_22_44.webp"
   },
   {
    "n": 45,
@@ -1077,7 +1090,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med4'] = {
     "膽結石"
    ],
    "a": 0,
-   "exp": "✅ (A) 學齡兒童急性腹痛、嘔吐發燒，電腦斷層顯示右下腹闌尾周圍的液體積聚、脂肪浮腫與腸壁增厚（甚至可見糞石與膿瘍）——這是急性闌尾炎已經破裂形成局部膿瘍。\n❌ (B) 腎結石是集尿系統內的高密度影，會有腎水腫與血尿，不會發燒白血球高。\n❌ (C) 血吸蟲病在臺灣沒有本土病例，且不會急性發作。\n❌ (D) 膽結石造成的是右上腹痛，位置完全不同。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Acute Appendicitis；Schwartz's, 11th ed.。"
+   "exp": "✅ (A) 學齡兒童急性腹痛、嘔吐發燒，電腦斷層顯示右下腹闌尾周圍的液體積聚、脂肪浮腫與腸壁增厚（甚至可見糞石與膿瘍）——這是急性闌尾炎已經破裂形成局部膿瘍。\n❌ (B) 腎結石是集尿系統內的高密度影，會有腎水腫與血尿，不會發燒白血球高。\n❌ (C) 血吸蟲病在臺灣沒有本土病例，且不會急性發作。\n❌ (D) 膽結石造成的是右上腹痛，位置完全不同。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Acute Appendicitis；Schwartz's, 11th ed.。",
+   "fig": "img/q/105100_302_22_76.webp"
   },
   {
    "n": 77,
@@ -1091,7 +1105,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med4'] = {
     "H2接受器抑制劑（H2 receptor blocker），如ranitidine是沒有治療效果"
    ],
    "a": 3,
-   "exp": "✅ (D) 錯誤：H2 受體阻斷劑（ranitidine、famotidine）在急性蕁麻疹「確實有輔助效果」——皮膚血管上約有 15% 的組織胺受體屬 H2 型，與 H1 抗組織胺併用可提高療效。\n❌ (A) 正確：食物引起的急性過敏反應，首要評估氣道是否受影響（喉頭水腫）。\n❌ (B) 正確：注射抗組織胺可快速緩解。\n❌ (C) 正確：嚴重或廣泛的急性蕁麻疹可短期給予口服類固醇。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Allergies, Anaphylaxis（Urticaria treatment）。"
+   "exp": "✅ (D) 錯誤：H2 受體阻斷劑（ranitidine、famotidine）在急性蕁麻疹「確實有輔助效果」——皮膚血管上約有 15% 的組織胺受體屬 H2 型，與 H1 抗組織胺併用可提高療效。\n❌ (A) 正確：食物引起的急性過敏反應，首要評估氣道是否受影響（喉頭水腫）。\n❌ (B) 正確：注射抗組織胺可快速緩解。\n❌ (C) 正確：嚴重或廣泛的急性蕁麻疹可短期給予口服類固醇。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Allergies, Anaphylaxis（Urticaria treatment）。",
+   "fig": "img/q/105100_302_22_77.webp"
   },
   {
    "n": 78,

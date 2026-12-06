@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "貧血（anemia）患者，其血紅素（hemoglobin）濃度僅達正常值之50%，此外並無其它心肺功能異常。此人 進行正常換氣（ventilation）時，與健康的人相比較，下列那些參數顯著偏低？①體動脈血中氧分壓 ②體動脈血中氧合血紅素飽和百分比 ③肺泡內氧分壓 ④供給周邊組織的氧氣量",
+   "q": "貧血（anemia）患者，其血紅素（hemoglobin）濃度僅達正常值之50%，此外並無其它心肺功能異常。此人 進行正常換氣（ventilation）時，與健康的人相比較，下列那些參數顯著偏低？①體動脈血中氧分壓（PO₂） ②體動脈血中氧合血紅素飽和百分比 ③肺泡內氧分壓 ④供給周邊組織的氧氣量",
    "o": [
     "僅②③④",
     "僅①②④",
@@ -1175,7 +1175,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
     "a-III, b-I, c-II"
    ],
    "a": 3,
-   "exp": "✅ (D) 依乳糖操縱組的基因功能配對：β-半乳糖苷酶（lacZ）把乳糖水解為葡萄糖與半乳糖、透性酶（lacY）把乳糖運進菌體、乙醯基轉移酶（lacA）把乙醯基轉到半乳糖苷上；上游的 I 基因則製造抑制蛋白，未有乳糖時結合操縱基因而關閉整組基因——只有此選項的三組配對全部正確。\n❌ (A) 其中的配對與上述功能不符。\n❌ (B) 同樣至少一組配對錯誤。\n❌ (C) 同樣有配對錯置。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. Regulation of Gene Expression（The lac operon）。"
+   "exp": "✅ (D) 依乳糖操縱組的基因功能配對：β-半乳糖苷酶（lacZ）把乳糖水解為葡萄糖與半乳糖、透性酶（lacY）把乳糖運進菌體、乙醯基轉移酶（lacA）把乙醯基轉到半乳糖苷上；上游的 I 基因則製造抑制蛋白，未有乳糖時結合操縱基因而關閉整組基因——只有此選項的三組配對全部正確。\n❌ (A) 其中的配對與上述功能不符。\n❌ (B) 同樣至少一組配對錯誤。\n❌ (C) 同樣有配對錯置。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. Regulation of Gene Expression（The lac operon）。",
+   "fig": "img/q/106100_301_11_83.webp"
   },
   {
    "n": 84,

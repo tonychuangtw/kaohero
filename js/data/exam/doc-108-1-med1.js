@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列何者氧分壓 最⾼？",
+   "q": "下列何者氧分壓（PO₂）最⾼？",
    "o": [
     "肺泡（alveolus）",
     "肺泡微⾎管（alveolar capillary）內⾎液",

@@ -265,7 +265,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med6'] = {
     "後天性膽脂瘤（acquired cholesteatoma）"
    ],
    "a": 2,
-   "exp": "✅ (C) 幼童、耳膜「完整」（無穿孔、無中耳炎病史）而在耳膜前上或前下方看到白色珍珠樣腫塊——這是先天性膽脂瘤，源自胚胎期殘留的上皮組織。\n❌ (A) 聽神經瘤位於內耳道與橋小腦角，耳鏡看不到，且以單側感音性聽損與耳鳴表現。\n❌ (B) 膽固醇肉芽腫多呈藍色或棕色（含血鐵質），不是白色。\n❌ (D) 後天性膽脂瘤源自耳膜內陷袋或穿孔，一定會有耳膜異常與慢性中耳炎病史，與本例耳膜完整不符。\n📚 出處：Cummings Otolaryngology, 7th ed.（Congenital cholesteatoma）。"
+   "exp": "✅ (C) 幼童、耳膜「完整」（無穿孔、無中耳炎病史）而在耳膜前上或前下方看到白色珍珠樣腫塊——這是先天性膽脂瘤，源自胚胎期殘留的上皮組織。\n❌ (A) 聽神經瘤位於內耳道與橋小腦角，耳鏡看不到，且以單側感音性聽損與耳鳴表現。\n❌ (B) 膽固醇肉芽腫多呈藍色或棕色（含血鐵質），不是白色。\n❌ (D) 後天性膽脂瘤源自耳膜內陷袋或穿孔，一定會有耳膜異常與慢性中耳炎病史，與本例耳膜完整不符。\n📚 出處：Cummings Otolaryngology, 7th ed.（Congenital cholesteatoma）。",
+   "fig": "img/q/106020_302_44_18.webp"
   },
   {
    "n": 19,
@@ -349,7 +350,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med6'] = {
     "4"
    ],
    "a": 2,
-   "exp": "✅ (C) 顏面與上顎的血液供應來自「外頸動脈」，要止住上顎骨骨折的大出血，應在頸動脈分叉之上結紮外頸動脈（於甲狀腺上動脈分支之遠端），既能阻斷出血又保留腦部血流。\n❌ (A) 總頸動脈結紮會切斷同側腦部血流，造成大範圍腦梗塞。\n❌ (B) 內頸動脈是腦部主要供血來源，絕不可結紮。\n❌ (D) 位置錯誤，無法有效阻斷上顎骨的血液供應。\n📚 出處：Cummings Otolaryngology, 7th ed.（Management of severe facial hemorrhage; external carotid artery ligation）。"
+   "exp": "✅ (C) 顏面與上顎的血液供應來自「外頸動脈」，要止住上顎骨骨折的大出血，應在頸動脈分叉之上結紮外頸動脈（於甲狀腺上動脈分支之遠端），既能阻斷出血又保留腦部血流。\n❌ (A) 總頸動脈結紮會切斷同側腦部血流，造成大範圍腦梗塞。\n❌ (B) 內頸動脈是腦部主要供血來源，絕不可結紮。\n❌ (D) 位置錯誤，無法有效阻斷上顎骨的血液供應。\n📚 出處：Cummings Otolaryngology, 7th ed.（Management of severe facial hemorrhage; external carotid artery ligation）。",
+   "fig": "img/q/106020_302_44_24.webp"
   },
   {
    "n": 25,
@@ -405,7 +407,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med6'] = {
     "輸尿管結石（ureteral stone）"
    ],
    "a": 1,
-   "exp": "✅ (B) 停經後不規則出血、單側下腹痛、驗孕陽性、附屬器有 3–4 公分腫塊——這是子宮外孕的典型四聯表現，腹腔鏡可直接看到輸卵管腫脹紫紅（甚至破裂出血），同時完成診斷與治療。\n❌ (A) 卵巢腫瘤扭轉不會有驗孕陽性與陰道出血。\n❌ (C) 急性闌尾炎不會驗孕陽性，也不會有附屬器腫塊與陰道出血。\n❌ (D) 輸尿管結石疼痛為絞痛併放射至鼠蹊，會有血尿而非陰道出血。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Ectopic Pregnancy；Comprehensive Gynecology。"
+   "exp": "✅ (B) 停經後不規則出血、單側下腹痛、驗孕陽性、附屬器有 3–4 公分腫塊——這是子宮外孕的典型四聯表現，腹腔鏡可直接看到輸卵管腫脹紫紅（甚至破裂出血），同時完成診斷與治療。\n❌ (A) 卵巢腫瘤扭轉不會有驗孕陽性與陰道出血。\n❌ (C) 急性闌尾炎不會驗孕陽性，也不會有附屬器腫塊與陰道出血。\n❌ (D) 輸尿管結石疼痛為絞痛併放射至鼠蹊，會有血尿而非陰道出血。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Ectopic Pregnancy；Comprehensive Gynecology。",
+   "fig": "img/q/106020_302_44_28.webp"
   },
   {
    "n": 29,
@@ -531,7 +534,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med6'] = {
     "降低真空吸引器於輔助生產時，與胎兒頭部脫開之機會"
    ],
    "a": 1,
-   "exp": "✅ (B) 不是優點：吸杯放在「屈曲點」（後囟前方約 3 公分、矢狀縫上）的目的正是促進胎頭「屈曲」而非伸展——屈曲才能讓最小徑通過產道，伸展反而會讓較大的徑線卡住。\n❌ (A) 是優點：放在屈曲點時牽引力方向與產道軸一致，能發揮最大有效力道。\n❌ (C) 是優點：促進屈曲使枕下前囟徑（最小徑）通過骨盆出口。\n❌ (D) 是優點：位置正確可減少吸杯滑脫的機會。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Operative Vaginal Delivery（Vacuum cup placement at the flexion point）。"
+   "exp": "✅ (B) 不是優點：吸杯放在「屈曲點」（後囟前方約 3 公分、矢狀縫上）的目的正是促進胎頭「屈曲」而非伸展——屈曲才能讓最小徑通過產道，伸展反而會讓較大的徑線卡住。\n❌ (A) 是優點：放在屈曲點時牽引力方向與產道軸一致，能發揮最大有效力道。\n❌ (C) 是優點：促進屈曲使枕下前囟徑（最小徑）通過骨盆出口。\n❌ (D) 是優點：位置正確可減少吸杯滑脫的機會。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Operative Vaginal Delivery（Vacuum cup placement at the flexion point）。",
+   "fig": "img/q/106020_302_44_37.webp"
   },
   {
    "n": 38,
@@ -755,7 +759,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med6'] = {
     "ventricle，keyhole sign"
    ],
    "a": 1,
-   "exp": "✅ (B) 影像顯示小腦形狀被牽拉變形、呈弧形貼向後顱窩並使小腦延髓池消失——這就是「香蕉徵」，是 Arnold-Chiari II 型畸形在超音波上的典型表現。\n❌ (A) 大腦沒有所謂的青蛙徵這種標準名詞。\n❌ (C) 檸檬徵指的是「顱骨」額骨兩側內凹呈檸檬狀，是另一個徵象，箭頭所指的部位不同。\n❌ (D) 鑰匙孔徵是「後尿道瓣膜」造成膀胱與後尿道擴張的影像，屬泌尿系統。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Fetal Imaging（Cranial signs of open neural tube defects）。"
+   "exp": "✅ (B) 影像顯示小腦形狀被牽拉變形、呈弧形貼向後顱窩並使小腦延髓池消失——這就是「香蕉徵」，是 Arnold-Chiari II 型畸形在超音波上的典型表現。\n❌ (A) 大腦沒有所謂的青蛙徵這種標準名詞。\n❌ (C) 檸檬徵指的是「顱骨」額骨兩側內凹呈檸檬狀，是另一個徵象，箭頭所指的部位不同。\n❌ (D) 鑰匙孔徵是「後尿道瓣膜」造成膀胱與後尿道擴張的影像，屬泌尿系統。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Fetal Imaging（Cranial signs of open neural tube defects）。",
+   "fig": "img/q/106020_302_44_53.webp"
   },
   {
    "n": 54,
@@ -769,7 +774,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med6'] = {
     "Neural tube defect"
    ],
    "a": 3,
-   "exp": "✅ (D) 香蕉徵與檸檬徵都是「開放性神經管缺損」（脊柱裂合併 Chiari II 型畸形）的間接顱內徵象——脊髓被向下牽引使後腦下疝，因此看到這些徵象要仔細檢查胎兒脊柱。\n❌ (A) 唐氏症的超音波軟指標是頸部透明帶增厚、鼻骨發育不全與心臟缺損。\n❌ (B) 第 13 對三體症以前腦無裂畸形、唇腭裂與多指症為主。\n❌ (C) 第 18 對三體症以握拳重疊指、搖椅腳與脈絡叢囊腫為主。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Fetal Disorders（Neural tube defects）。"
+   "exp": "✅ (D) 香蕉徵與檸檬徵都是「開放性神經管缺損」（脊柱裂合併 Chiari II 型畸形）的間接顱內徵象——脊髓被向下牽引使後腦下疝，因此看到這些徵象要仔細檢查胎兒脊柱。\n❌ (A) 唐氏症的超音波軟指標是頸部透明帶增厚、鼻骨發育不全與心臟缺損。\n❌ (B) 第 13 對三體症以前腦無裂畸形、唇腭裂與多指症為主。\n❌ (C) 第 18 對三體症以握拳重疊指、搖椅腳與脈絡叢囊腫為主。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Fetal Disorders（Neural tube defects）。",
+   "fig": "img/q/106020_302_44_53.webp"
   },
   {
    "n": 55,
@@ -1021,7 +1027,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med6'] = {
     "肩三角肌撕裂（deltoid muscle tear）"
    ],
    "a": 1,
-   "exp": "✅ (B) 高齡病人慢性肩痛，超音波在長軸與短軸切面都看到棘上肌腱處失去正常纖維紋理、出現低回音缺損並可見三角肌下滑液囊塌陷——這是棘上肌腱撕裂的典型影像（退化性撕裂在 80 歲以上相當常見）。\n❌ (A) 類風濕性關節炎會有多關節對稱侵犯與滑膜增生，不會只表現為單一肌腱缺損。\n❌ (C) 化膿性關節炎有紅腫熱痛與發燒，病程急，不會拖六個月。\n❌ (D) 三角肌撕裂極為罕見，且會有明顯外傷史與肌肉輪廓改變。\n📚 出處：Braddom's Physical Medicine and Rehabilitation, 6th ed.（Musculoskeletal ultrasound of the shoulder）；Rockwood and Green's, 9th ed.。"
+   "exp": "✅ (B) 高齡病人慢性肩痛，超音波在長軸與短軸切面都看到棘上肌腱處失去正常纖維紋理、出現低回音缺損並可見三角肌下滑液囊塌陷——這是棘上肌腱撕裂的典型影像（退化性撕裂在 80 歲以上相當常見）。\n❌ (A) 類風濕性關節炎會有多關節對稱侵犯與滑膜增生，不會只表現為單一肌腱缺損。\n❌ (C) 化膿性關節炎有紅腫熱痛與發燒，病程急，不會拖六個月。\n❌ (D) 三角肌撕裂極為罕見，且會有明顯外傷史與肌肉輪廓改變。\n📚 出處：Braddom's Physical Medicine and Rehabilitation, 6th ed.（Musculoskeletal ultrasound of the shoulder）；Rockwood and Green's, 9th ed.。",
+   "fig": "img/q/106020_302_44_72.webp"
   },
   {
    "n": 73,
@@ -1035,7 +1042,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med6'] = {
     "鈣化性肌腱變性（calcific tendinosis）"
    ],
    "a": 2,
-   "exp": "✅ (C) 超音波顯示肩峰下與三角肌下滑液囊積液增厚（旋轉肌腱本身連續完整），X 光未見鈣化或關節破壞——這是肩峰下三角肌下滑液囊炎，是中年肩痛合併活動受限最常見的原因。\n❌ (A) 旋轉肌腱斷裂在超音波上會看到肌腱不連續或缺損，本例肌腱完整。\n❌ (B) 退化性關節炎的 X 光會有關節腔變窄與骨刺，本例未見。\n❌ (D) 鈣化性肌腱病變會在 X 光與超音波上看到高回音的鈣化沉積與聲影，本例沒有。\n📚 出處：Braddom's Physical Medicine and Rehabilitation, 6th ed.（Shoulder disorders; subacromial-subdeltoid bursitis）。"
+   "exp": "✅ (C) 超音波顯示肩峰下與三角肌下滑液囊積液增厚（旋轉肌腱本身連續完整），X 光未見鈣化或關節破壞——這是肩峰下三角肌下滑液囊炎，是中年肩痛合併活動受限最常見的原因。\n❌ (A) 旋轉肌腱斷裂在超音波上會看到肌腱不連續或缺損，本例肌腱完整。\n❌ (B) 退化性關節炎的 X 光會有關節腔變窄與骨刺，本例未見。\n❌ (D) 鈣化性肌腱病變會在 X 光與超音波上看到高回音的鈣化沉積與聲影，本例沒有。\n📚 出處：Braddom's Physical Medicine and Rehabilitation, 6th ed.（Shoulder disorders; subacromial-subdeltoid bursitis）。",
+   "fig": "img/q/106020_302_44_73.webp"
   },
   {
    "n": 74,
@@ -1063,7 +1071,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med6'] = {
     "子宮（輸卵管）外孕"
    ],
    "a": 1,
-   "exp": "✅ (B) 子宮輸卵管攝影顯示子宮腔呈細長、偏向一側的香蕉狀，且只有單側輸卵管顯影——這是單角子宮（穆勒氏管單側發育不全），常合併同側腎臟發育異常，應加做腎臟影像檢查。\n❌ (A) 子宮肌瘤造成的是子宮腔的局部壓迫變形或充盈缺損，輪廓不會整體縮成單側細管狀。\n❌ (C) 子宮內膜異位無法用輸卵管攝影診斷（要靠腹腔鏡）。\n❌ (D) 子宮輸卵管攝影是不孕檢查，禁用於懷孕婦女，也不會用來診斷外孕。\n📚 出處：Williams Gynecology（Müllerian anomalies: unicornuate uterus）。"
+   "exp": "✅ (B) 子宮輸卵管攝影顯示子宮腔呈細長、偏向一側的香蕉狀，且只有單側輸卵管顯影——這是單角子宮（穆勒氏管單側發育不全），常合併同側腎臟發育異常，應加做腎臟影像檢查。\n❌ (A) 子宮肌瘤造成的是子宮腔的局部壓迫變形或充盈缺損，輪廓不會整體縮成單側細管狀。\n❌ (C) 子宮內膜異位無法用輸卵管攝影診斷（要靠腹腔鏡）。\n❌ (D) 子宮輸卵管攝影是不孕檢查，禁用於懷孕婦女，也不會用來診斷外孕。\n📚 出處：Williams Gynecology（Müllerian anomalies: unicornuate uterus）。",
+   "fig": "img/q/106020_302_44_75.webp"
   },
   {
    "n": 76,

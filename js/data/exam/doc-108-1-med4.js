@@ -27,7 +27,8 @@ window.APP_EXAM_PAPERS['doc-108-1-med4'] = {
     "此疾病最常⾒的病原為腸病毒（Enterovirus）"
    ],
    "a": 3,
-   "exp": "✅ (D) 錯的是這一項：哮吼最常見的病原是「副流感病毒」（尤其第一型），腸病毒不是主要致病原。\n❌ (A) 頸部前後位 X 光上聲門下狹窄形成的倒 V 形，就是尖塔徵象。\n❌ (B) 幼兒半夜發作、聲音沙啞、犬吠樣咳嗽合併吸氣性喘鳴，是哮吼的典型三聯表現。\n❌ (C) 急性期給氧並以吸入型腎上腺素快速消腫，同時給予單劑類固醇（dexamethasone），是標準處置。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Acute Inflammatory Upper Airway Obstruction（Croup）。"
+   "exp": "✅ (D) 錯的是這一項：哮吼最常見的病原是「副流感病毒」（尤其第一型），腸病毒不是主要致病原。\n❌ (A) 頸部前後位 X 光上聲門下狹窄形成的倒 V 形，就是尖塔徵象。\n❌ (B) 幼兒半夜發作、聲音沙啞、犬吠樣咳嗽合併吸氣性喘鳴，是哮吼的典型三聯表現。\n❌ (C) 急性期給氧並以吸入型腎上腺素快速消腫，同時給予單劑類固醇（dexamethasone），是標準處置。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Acute Inflammatory Upper Airway Obstruction（Croup）。",
+   "fig": "img/q/108030_302_22_1.webp"
   },
   {
    "n": 2,
@@ -139,7 +140,8 @@ window.APP_EXAM_PAPERS['doc-108-1-med4'] = {
     "橫膈膜疝氣（Diaphragmatic hernia）"
    ],
    "a": 3,
-   "exp": "✅ (D) 出生即發紺、呼吸窘迫，胸部飽滿而腹部凹陷（舟狀腹），心音移到右側——這是左側橫膈膜疝氣把腸子推入左胸腔、將縱膈往右推擠的典型表現，X 光可見胸腔內腸氣影。\n❌ (A) 張力性氣胸雖也會使縱膈偏移，但胸廓不會有腹部凹陷的舟狀腹，X 光是無肺紋的透亮區而非腸氣。\n❌ (B) 食道閉鎖以口水多、無法放鼻胃管表現，不會造成心音移位。\n❌ (C) 十二指腸閉鎖的表現是出生後嘔吐膽汁與腹部 X 光的雙泡徵象，不影響呼吸。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Congenital Diaphragmatic Hernia。"
+   "exp": "✅ (D) 出生即發紺、呼吸窘迫，胸部飽滿而腹部凹陷（舟狀腹），心音移到右側——這是左側橫膈膜疝氣把腸子推入左胸腔、將縱膈往右推擠的典型表現，X 光可見胸腔內腸氣影。\n❌ (A) 張力性氣胸雖也會使縱膈偏移，但胸廓不會有腹部凹陷的舟狀腹，X 光是無肺紋的透亮區而非腸氣。\n❌ (B) 食道閉鎖以口水多、無法放鼻胃管表現，不會造成心音移位。\n❌ (C) 十二指腸閉鎖的表現是出生後嘔吐膽汁與腹部 X 光的雙泡徵象，不影響呼吸。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Congenital Diaphragmatic Hernia。",
+   "fig": "img/q/108030_302_22_9.webp"
   },
   {
    "n": 10,
@@ -433,7 +435,8 @@ window.APP_EXAM_PAPERS['doc-108-1-med4'] = {
     "皆為2/3"
    ],
    "a": 3,
-   "exp": "✅ (D) 體染色體隱性遺傳中，父母皆為帶因者，子代基因型比例為 1 正常：2 帶因：1 患病；哥哥與姊姊「已知沒有發病」，等於排除了患病那一格，因此在剩下的三種可能中帶因的機率各為 2/3。\n❌ (A) 兩人條件完全相同，機率不可能一個 1/4、一個 1/2。\n❌ (B) 1/4 是未考慮「已知未發病」這項資訊時，隨機子代患病的機率。\n❌ (C) 1/2 是未排除患病可能時的帶因機率（也是患者子女必為帶因以外情境的常見答案）。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Genetics（Autosomal recessive inheritance and Bayesian risk）；Ch. Defects in Metabolism of Amino Acids（Phenylketonuria）。"
+   "exp": "✅ (D) 體染色體隱性遺傳中，父母皆為帶因者，子代基因型比例為 1 正常：2 帶因：1 患病；哥哥與姊姊「已知沒有發病」，等於排除了患病那一格，因此在剩下的三種可能中帶因的機率各為 2/3。\n❌ (A) 兩人條件完全相同，機率不可能一個 1/4、一個 1/2。\n❌ (B) 1/4 是未考慮「已知未發病」這項資訊時，隨機子代患病的機率。\n❌ (C) 1/2 是未排除患病可能時的帶因機率（也是患者子女必為帶因以外情境的常見答案）。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Genetics（Autosomal recessive inheritance and Bayesian risk）；Ch. Defects in Metabolism of Amino Acids（Phenylketonuria）。",
+   "fig": "img/q/108030_302_22_30.webp"
   },
   {
    "n": 31,
@@ -461,7 +464,8 @@ window.APP_EXAM_PAPERS['doc-108-1-med4'] = {
     "結節性硬化症（Tuberous sclerosis complex）"
    ],
    "a": 1,
-   "exp": "✅ (B) 庫利氏貧血（重型乙型海洋性貧血）屬體染色體隱性遺傳：父母皆為帶因而外表正常，子代不分性別皆有 1/4 機率發病——家族譜系中患者出現在同一世代的兄弟姊妹、且父母未患病，就是典型的隱性遺傳圖形。\n❌ (A) 軟骨發育不全是體染色體顯性遺傳，患者每一世代都會出現（八成為新生突變）。\n❌ (C) 裘馨氏肌肉失養症是 X 染色體隱性遺傳，患者幾乎全為男性，經帶因母親傳遞。\n❌ (D) 結節性硬化症為體染色體顯性遺傳。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Genetics（Patterns of inheritance）；Ch. The Thalassemias。"
+   "exp": "✅ (B) 庫利氏貧血（重型乙型海洋性貧血）屬體染色體隱性遺傳：父母皆為帶因而外表正常，子代不分性別皆有 1/4 機率發病——家族譜系中患者出現在同一世代的兄弟姊妹、且父母未患病，就是典型的隱性遺傳圖形。\n❌ (A) 軟骨發育不全是體染色體顯性遺傳，患者每一世代都會出現（八成為新生突變）。\n❌ (C) 裘馨氏肌肉失養症是 X 染色體隱性遺傳，患者幾乎全為男性，經帶因母親傳遞。\n❌ (D) 結節性硬化症為體染色體顯性遺傳。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Genetics（Patterns of inheritance）；Ch. The Thalassemias。",
+   "fig": "img/q/108030_302_22_32.webp"
   },
   {
    "n": 33,
@@ -517,7 +521,8 @@ window.APP_EXAM_PAPERS['doc-108-1-med4'] = {
     "類澱粉性苔癬（lichen amyloidsis）"
    ],
    "a": 3,
-   "exp": "✅ (D) 中老年人背部與四肢伸側長年反覆搔癢的褐色角化丘疹，切片以剛果紅染色陽性、偏光顯微鏡下呈蘋果綠雙折射——證實真皮乳頭有類澱粉沉積，即類澱粉性苔癬（角質細胞退化產生的角蛋白衍生類澱粉，屬皮膚局限型）。\n❌ (A) 點滴狀乾癬為急性發作的多發小紅斑塊覆銀白鱗屑，常在鏈球菌咽炎後出現，剛果紅陰性。\n❌ (B) 結節性癢疹是搔抓造成的表皮增生結節，病理為表皮肥厚與神經增生，無類澱粉沉積。\n❌ (C) 扁平苔癬為紫紅色多角形扁平丘疹，病理是界面皮膚炎與帶狀淋巴球浸潤。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Amyloidosis of the Skin（Lichen amyloidosis）。"
+   "exp": "✅ (D) 中老年人背部與四肢伸側長年反覆搔癢的褐色角化丘疹，切片以剛果紅染色陽性、偏光顯微鏡下呈蘋果綠雙折射——證實真皮乳頭有類澱粉沉積，即類澱粉性苔癬（角質細胞退化產生的角蛋白衍生類澱粉，屬皮膚局限型）。\n❌ (A) 點滴狀乾癬為急性發作的多發小紅斑塊覆銀白鱗屑，常在鏈球菌咽炎後出現，剛果紅陰性。\n❌ (B) 結節性癢疹是搔抓造成的表皮增生結節，病理為表皮肥厚與神經增生，無類澱粉沉積。\n❌ (C) 扁平苔癬為紫紅色多角形扁平丘疹，病理是界面皮膚炎與帶狀淋巴球浸潤。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Amyloidosis of the Skin（Lichen amyloidosis）。",
+   "fig": "img/q/108030_302_22_36.webp"
   },
   {
    "n": 37,
@@ -545,7 +550,8 @@ window.APP_EXAM_PAPERS['doc-108-1-med4'] = {
     "鬱⾎性⽪膚炎"
    ],
    "a": 2,
-   "exp": "✅ (C) 幼年即發病、慢性反覆、劇癢，好發於四肢屈側，加上父母有過敏性鼻炎的家族史（異位性體質）——這是異位性皮膚炎的典型輪廓，病生理為皮膚屏障缺損（filaggrin 相關）合併第二型免疫發炎。\n❌ (A) 脂漏性皮膚炎分布在皮脂腺豐富處且多不劇癢，嬰兒期後即少見。\n❌ (B) 接觸性皮膚炎侷限在接觸部位，且會隨接觸而發、避開就好，不會從兩歲反覆到六歲。\n❌ (D) 鬱血性皮膚炎發生在有靜脈曲張的成人小腿，兒童不會有。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Atopic Dermatitis；Fitzpatrick's Dermatology, 9th ed.。"
+   "exp": "✅ (C) 幼年即發病、慢性反覆、劇癢，好發於四肢屈側，加上父母有過敏性鼻炎的家族史（異位性體質）——這是異位性皮膚炎的典型輪廓，病生理為皮膚屏障缺損（filaggrin 相關）合併第二型免疫發炎。\n❌ (A) 脂漏性皮膚炎分布在皮脂腺豐富處且多不劇癢，嬰兒期後即少見。\n❌ (B) 接觸性皮膚炎侷限在接觸部位，且會隨接觸而發、避開就好，不會從兩歲反覆到六歲。\n❌ (D) 鬱血性皮膚炎發生在有靜脈曲張的成人小腿，兒童不會有。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Atopic Dermatitis；Fitzpatrick's Dermatology, 9th ed.。",
+   "fig": "img/q/108030_302_22_38.webp"
   },
   {
    "n": 39,
@@ -629,7 +635,8 @@ window.APP_EXAM_PAPERS['doc-108-1-med4'] = {
     "竇狀⾎管瘤（sinusoid hemangioma）"
    ],
    "a": 1,
-   "exp": "✅ (B) 老年男性下肢逐漸出現的紫紅色斑塊，病理見篩板狀（sieve-like）不規則增生的血管腔隙、夾雜梭形細胞與外滲紅血球及含鐵血黃素——這是卡波西氏肉瘤的典型病理，臺灣與地中海地區常見的是這種「經典型」。\n❌ (A) 血管肉瘤好發於老年人的頭頸部，呈瘀青樣浸潤性斑塊，病理為異型內皮細胞形成互相吻合的血管網，惡性度高。\n❌ (C) 血管角化瘤是表皮角化過度合併真皮乳頭擴張的血管腔，病灶為孤立的黑紫色角化丘疹。\n❌ (D) 竇狀血管瘤是良性的海綿狀血管腔隙，不會有梭形細胞增生。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Kaposi Sarcoma。"
+   "exp": "✅ (B) 老年男性下肢逐漸出現的紫紅色斑塊，病理見篩板狀（sieve-like）不規則增生的血管腔隙、夾雜梭形細胞與外滲紅血球及含鐵血黃素——這是卡波西氏肉瘤的典型病理，臺灣與地中海地區常見的是這種「經典型」。\n❌ (A) 血管肉瘤好發於老年人的頭頸部，呈瘀青樣浸潤性斑塊，病理為異型內皮細胞形成互相吻合的血管網，惡性度高。\n❌ (C) 血管角化瘤是表皮角化過度合併真皮乳頭擴張的血管腔，病灶為孤立的黑紫色角化丘疹。\n❌ (D) 竇狀血管瘤是良性的海綿狀血管腔隙，不會有梭形細胞增生。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Kaposi Sarcoma。",
+   "fig": "img/q/108030_302_22_44.webp"
   },
   {
    "n": 45,
@@ -643,7 +650,8 @@ window.APP_EXAM_PAPERS['doc-108-1-med4'] = {
     "Epstein-Barr virus（EBV）"
    ],
    "a": 0,
-   "exp": "✅ (A) 卡波西氏肉瘤的致病病毒是第八型人類疱疹病毒（又稱卡波西氏肉瘤相關疱疹病毒），四種臨床型別（經典型、地方型、器官移植相關型、愛滋病相關型）都與它有關，免疫組織化學染色 LANA-1 陽性可協助確診。\n❌ (B) 第二型單純疱疹病毒造成生殖器疱疹，與腫瘤無關。\n❌ (C) 人類乳突病毒與子宮頸癌、頭頸癌及疣有關。\n❌ (D) EB 病毒與伯基特淋巴瘤、鼻咽癌及移植後淋巴增生性疾病有關。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Kaposi Sarcoma；Harrison's Principles of Internal Medicine, 21st ed.。"
+   "exp": "✅ (A) 卡波西氏肉瘤的致病病毒是第八型人類疱疹病毒（又稱卡波西氏肉瘤相關疱疹病毒），四種臨床型別（經典型、地方型、器官移植相關型、愛滋病相關型）都與它有關，免疫組織化學染色 LANA-1 陽性可協助確診。\n❌ (B) 第二型單純疱疹病毒造成生殖器疱疹，與腫瘤無關。\n❌ (C) 人類乳突病毒與子宮頸癌、頭頸癌及疣有關。\n❌ (D) EB 病毒與伯基特淋巴瘤、鼻咽癌及移植後淋巴增生性疾病有關。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Kaposi Sarcoma；Harrison's Principles of Internal Medicine, 21st ed.。",
+   "fig": "img/q/108030_302_22_44.webp"
   },
   {
    "n": 46,

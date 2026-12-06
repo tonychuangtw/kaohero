@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med3'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "左心室的填充速度和心臟的舒張功能有關，左心室的硬度也影響了心室的填充速度而可能引起心臟 舒張功能的改變，如下圖的左心室壓力體積圖（pressure-volume curve），實線代表正常的左心室功 能，虛線代表舒張功能（diastolic function）出現異常的左心室，下列那一個圖形代表左心室的 chamber dilation？ 圖A 圖B Left ventricular pressure 圖C 圖D Left ventricular volume",
+   "q": "左心室的填充速度和心臟的舒張功能有關，左心室的硬度也影響了心室的填充速度而可能引起心臟 舒張功能的改變，如下圖的左心室壓力體積圖（pressure-volume curve），實線代表正常的左心室功 能，虛線代表舒張功能（diastolic function）出現異常的左心室，下列那一個圖形代表左心室的 chamber dilation？",
    "o": [
     "圖 A",
     "圖 B",
@@ -405,7 +405,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med3'] = {
     "圖 D"
    ],
    "a": 3,
-   "exp": "✅ (D) 心室腔擴大（chamber dilation）的壓力容積曲線特徵是「舒張末期壓力容積關係曲線向右平移」——在同樣的舒張壓下容納更大的容積，這是心室重塑後的表現。\n❌ (A) 此圖形不符合曲線右移的型態。\n❌ (B) 曲線向左上陡升代表心室僵硬度增加（順應性下降）。\n❌ (C) 同樣不是腔室擴大的表現。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Heart Failure（Pressure-volume relationships）。"
+   "exp": "✅ (D) 心室腔擴大（chamber dilation）的壓力容積曲線特徵是「舒張末期壓力容積關係曲線向右平移」——在同樣的舒張壓下容納更大的容積，這是心室重塑後的表現。\n❌ (A) 此圖形不符合曲線右移的型態。\n❌ (B) 曲線向左上陡升代表心室僵硬度增加（順應性下降）。\n❌ (C) 同樣不是腔室擴大的表現。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Heart Failure（Pressure-volume relationships）。",
+   "fig": "img/q/104030_102_0103_28.webp"
   },
   {
    "n": 29,
@@ -419,7 +420,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med3'] = {
     "Salmonella"
    ],
    "a": 1,
-   "exp": "✅ (B) 住院中使用抗生素後出現發燒與血便性腹瀉，大腸鏡看到黏膜上黃白色隆起的偽膜——這是困難梭狀桿菌造成的偽膜性結腸炎。\n❌ (A) 霍亂弧菌造成的是無血無白血球的大量米湯樣水便。\n❌ (C) 出血性大腸桿菌造成的是血便但「不太發燒」，且與生食牛肉相關，不會有偽膜。\n❌ (D) 沙門氏菌腸炎多為社區感染，內視鏡不會見到典型偽膜。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Clostridioides difficile Infection。"
+   "exp": "✅ (B) 住院中使用抗生素後出現發燒與血便性腹瀉，大腸鏡看到黏膜上黃白色隆起的偽膜——這是困難梭狀桿菌造成的偽膜性結腸炎。\n❌ (A) 霍亂弧菌造成的是無血無白血球的大量米湯樣水便。\n❌ (C) 出血性大腸桿菌造成的是血便但「不太發燒」，且與生食牛肉相關，不會有偽膜。\n❌ (D) 沙門氏菌腸炎多為社區感染，內視鏡不會見到典型偽膜。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Clostridioides difficile Infection。",
+   "fig": "img/q/104030_102_0103_29.webp"
   },
   {
    "n": 30,
@@ -1052,7 +1054,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med3'] = {
     "空洞性肺癌（cystic lung carcinoma）"
    ],
    "a": 0,
-   "exp": "✅ (A) 長期咳嗽多痰，影像顯示成簇的薄壁囊狀空腔並可見氣液平面、支氣管壁增厚——這是囊狀（末期）支氣管擴張症的典型表現。\n❌ (B) 膿胸是位於肋膜腔的單一新月形積液，會壓迫肺臟並有分葉狀邊緣。\n❌ (C) 橫膈疝脫可見腹腔臟器（腸道氣體）進入胸腔且橫膈輪廓中斷。\n❌ (D) 空洞性肺癌是厚壁、內壁不規則的單一空洞，不會呈成簇的囊狀變化。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Bronchiectasis（Imaging）。"
+   "exp": "✅ (A) 長期咳嗽多痰，影像顯示成簇的薄壁囊狀空腔並可見氣液平面、支氣管壁增厚——這是囊狀（末期）支氣管擴張症的典型表現。\n❌ (B) 膿胸是位於肋膜腔的單一新月形積液，會壓迫肺臟並有分葉狀邊緣。\n❌ (C) 橫膈疝脫可見腹腔臟器（腸道氣體）進入胸腔且橫膈輪廓中斷。\n❌ (D) 空洞性肺癌是厚壁、內壁不規則的單一空洞，不會呈成簇的囊狀變化。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Bronchiectasis（Imaging）。",
+   "fig": "img/q/104030_102_0103_74.webp"
   },
   {
    "n": 75,
@@ -1066,7 +1069,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med3'] = {
     "若能維持呼氣末之二氧化碳分壓（PETCO2）＜10 mmHg，表示心肺復甦術品質可以接受"
    ],
    "a": 3,
-   "exp": "✅ (D) 錯誤：呼氣末二氧化碳分壓「小於 10 mmHg」代表按壓品質不佳或已無有效循環——應設法改善按壓（更深、更快、確實回彈、減少中斷）以把數值提高到 10 mmHg 以上，說它「品質可以接受」完全相反。\n❌ (A) 正確：成人按壓深度至少 5 公分（不超過 6 公分）。\n❌ (B) 正確：按壓速率每分鐘 100–120 次。\n❌ (C) 正確：置放高級呼吸道後，通氣改為每 6–8 秒一次且與按壓不同步。\n📚 出處：AHA Guidelines for CPR and ECC（Quantitative waveform capnography during CPR）。"
+   "exp": "✅ (D) 錯誤：呼氣末二氧化碳分壓「小於 10 mmHg」代表按壓品質不佳或已無有效循環——應設法改善按壓（更深、更快、確實回彈、減少中斷）以把數值提高到 10 mmHg 以上，說它「品質可以接受」完全相反。\n❌ (A) 正確：成人按壓深度至少 5 公分（不超過 6 公分）。\n❌ (B) 正確：按壓速率每分鐘 100–120 次。\n❌ (C) 正確：置放高級呼吸道後，通氣改為每 6–8 秒一次且與按壓不同步。\n📚 出處：AHA Guidelines for CPR and ECC（Quantitative waveform capnography during CPR）。",
+   "fig": "img/q/104030_102_0103_75.webp"
   },
   {
    "n": 76,

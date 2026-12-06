@@ -55,7 +55,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med4'] = {
     "梅毒（syphilis）"
    ],
    "a": 3,
-   "exp": "✅ (D) 青少年的膜性腎病變合併「手掌的圓形脫屑皮疹」——手掌皮疹是第二期梅毒的招牌，而梅毒正是次發性膜性腎病變的已知病因（免疫複合體沉積），治療梅毒後腎病可緩解。\n❌ (A) B 型肝炎在兒童確實會造成膜性腎病變，但不會有手掌的圓形脫屑皮疹。\n❌ (B) 巨細胞病毒感染較少造成膜性腎病變。\n❌ (C) 鉤端螺旋體病是急性發熱疾病（結膜充血、小腿肌痛、黃疸腎損傷），不會有慢性腎病症候群。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Membranous Nephropathy；Harrison's, 21st ed., Ch. Syphilis。"
+   "exp": "✅ (D) 青少年的膜性腎病變合併「手掌的圓形脫屑皮疹」——手掌皮疹是第二期梅毒的招牌，而梅毒正是次發性膜性腎病變的已知病因（免疫複合體沉積），治療梅毒後腎病可緩解。\n❌ (A) B 型肝炎在兒童確實會造成膜性腎病變，但不會有手掌的圓形脫屑皮疹。\n❌ (B) 巨細胞病毒感染較少造成膜性腎病變。\n❌ (C) 鉤端螺旋體病是急性發熱疾病（結膜充血、小腿肌痛、黃疸腎損傷），不會有慢性腎病症候群。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Membranous Nephropathy；Harrison's, 21st ed., Ch. Syphilis。",
+   "fig": "img/q/104030_102_0104_3.webp"
   },
   {
    "n": 4,
@@ -167,7 +168,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med4'] = {
     "Meckel’s diverticulum"
    ],
    "a": 1,
-   "exp": "✅ (B) 新生兒腹脹嘔吐，腹部 X 光可見腹腔內散在的「鈣化點」——這是胎便性腹膜炎：胎兒期腸道穿孔使胎便流入腹腔引起無菌性化學性腹膜炎並鈣化（常與囊性纖維化或腸閉鎖有關）。\n❌ (A) 新生兒幾乎不會有闌尾炎。\n❌ (C) 氣腹的影像是橫膈下方的游離氣體，不是鈣化點。\n❌ (D) 梅克耳憩室在新生兒期通常無症狀，也不會有腹腔鈣化。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Meconium Peritonitis；Schwartz's, 11th ed., Ch. Pediatric Surgery。"
+   "exp": "✅ (B) 新生兒腹脹嘔吐，腹部 X 光可見腹腔內散在的「鈣化點」——這是胎便性腹膜炎：胎兒期腸道穿孔使胎便流入腹腔引起無菌性化學性腹膜炎並鈣化（常與囊性纖維化或腸閉鎖有關）。\n❌ (A) 新生兒幾乎不會有闌尾炎。\n❌ (C) 氣腹的影像是橫膈下方的游離氣體，不是鈣化點。\n❌ (D) 梅克耳憩室在新生兒期通常無症狀，也不會有腹腔鈣化。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Meconium Peritonitis；Schwartz's, 11th ed., Ch. Pediatric Surgery。",
+   "fig": "img/q/104030_102_0104_11.webp"
   },
   {
    "n": 12,
@@ -336,7 +338,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med4'] = {
     "骨盆腔超音波檢查"
    ],
    "a": 1,
-   "exp": "✅ (B) 最沒有幫助：新生兒的雌二醇濃度深受母體胎盤來源的雌激素影響，數值高低無法解釋性別發育異常的病因。\n❌ (A) 有幫助：睪固酮可判斷睪丸是否存在且有功能。\n❌ (C) 有幫助：染色體核型是性別發育異常評估的第一步（決定是 46,XX 男性化或 46,XY 男性化不足）。\n❌ (D) 有幫助：超音波確認有無子宮與性腺位置，是最關鍵的解剖資訊。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Disorders of Sex Development（Evaluation of the newborn）。"
+   "exp": "✅ (B) 最沒有幫助：新生兒的雌二醇濃度深受母體胎盤來源的雌激素影響，數值高低無法解釋性別發育異常的病因。\n❌ (A) 有幫助：睪固酮可判斷睪丸是否存在且有功能。\n❌ (C) 有幫助：染色體核型是性別發育異常評估的第一步（決定是 46,XX 男性化或 46,XY 男性化不足）。\n❌ (D) 有幫助：超音波確認有無子宮與性腺位置，是最關鍵的解剖資訊。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Disorders of Sex Development（Evaluation of the newborn）。",
+   "fig": "img/q/104030_102_0104_23.webp"
   },
   {
    "n": 24,
@@ -426,7 +429,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med4'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "一位 9 歲女孩主訴常有心悸；2 年前曾因靜脈竇（sinus venosus）型的心房中隔缺損接受外科手術。 心電圖如下圖。下列何者為最可能的診斷？ I aVR V1 V4 II aVL V2 V5 III aVF V3 V6",
+   "q": "一位 9 歲女孩主訴常有心悸；2 年前曾因靜脈竇（sinus venosus）型的心房中隔缺損接受外科手術。 心電圖如下圖。下列何者為最可能的診斷？",
    "o": [
     "心房顫動（atrial fibrillation）",
     "心房撲動（atrial flutter）",
@@ -434,7 +437,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med4'] = {
     "房室結迴旋頻脈（AVNRT）"
    ],
    "a": 1,
-   "exp": "✅ (B) 心房中膈缺損修補術後常見的晚期心律不整就是心房撲動（切口相關的心房內折返）——心電圖呈規則的鋸齒狀撲動波（尤其在第 II、III、aVF 導程）與固定比例的房室傳導。\n❌ (A) 心房顫動的心房活動雜亂無章、心室反應「絕對不規則」。\n❌ (C) 房室迴旋頻脈與旁路有關，與手術切口無關。\n❌ (D) 房室結迴旋頻脈是窄波規則頻脈但看不到獨立的心房波。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Disturbances of Rate and Rhythm（Postoperative atrial flutter）。"
+   "exp": "✅ (B) 心房中膈缺損修補術後常見的晚期心律不整就是心房撲動（切口相關的心房內折返）——心電圖呈規則的鋸齒狀撲動波（尤其在第 II、III、aVF 導程）與固定比例的房室傳導。\n❌ (A) 心房顫動的心房活動雜亂無章、心室反應「絕對不規則」。\n❌ (C) 房室迴旋頻脈與旁路有關，與手術切口無關。\n❌ (D) 房室結迴旋頻脈是窄波規則頻脈但看不到獨立的心房波。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Disturbances of Rate and Rhythm（Postoperative atrial flutter）。",
+   "fig": "img/q/104030_102_0104_30.webp"
   },
   {
    "n": 31,
@@ -482,7 +486,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med4'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "一位 25 歲男性，嘴唇出現如圖一之症狀，病理切片如圖二，請問該患者最適合的診斷為： 圖一 圖二",
+   "q": "一位 25 歲男性，嘴唇出現如圖一之症狀，病理切片如圖二，請問該患者最適合的診斷為：",
    "o": [
     "leukoplakia",
     "lichen planus",
@@ -490,7 +494,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med4'] = {
     "psoriasis"
    ],
    "a": 1,
-   "exp": "✅ (B) 口腔黏膜的白色網狀條紋（威克漢紋）加上病理呈「鋸齒狀表皮突、基底細胞液化變性與帶狀淋巴球浸潤」——這是口腔扁平苔癬的典型組合。\n❌ (A) 白斑症是均質的白色斑塊，病理為角化過度與上皮增生，沒有帶狀淋巴球浸潤。\n❌ (C) 念珠菌感染的白色偽膜可以擦掉，氫氧化鉀鏡檢可見假菌絲。\n❌ (D) 乾癬極少侵犯口腔黏膜，病理為角化不全與微膿瘍。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Lichen planus）。"
+   "exp": "✅ (B) 口腔黏膜的白色網狀條紋（威克漢紋）加上病理呈「鋸齒狀表皮突、基底細胞液化變性與帶狀淋巴球浸潤」——這是口腔扁平苔癬的典型組合。\n❌ (A) 白斑症是均質的白色斑塊，病理為角化過度與上皮增生，沒有帶狀淋巴球浸潤。\n❌ (C) 念珠菌感染的白色偽膜可以擦掉，氫氧化鉀鏡檢可見假菌絲。\n❌ (D) 乾癬極少侵犯口腔黏膜，病理為角化不全與微膿瘍。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Lichen planus）。",
+   "fig": "img/q/104030_102_0104_34.webp"
   },
   {
    "n": 35,
@@ -504,7 +509,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med4'] = {
     "二期梅毒"
    ],
    "a": 1,
-   "exp": "✅ (B) 反覆發作、對稱侵犯手掌腳掌側緣的深在性小水疱、極癢，黴菌與細菌檢查都陰性、病理是濕疹性發炎——這是汗皰疹（異汗性濕疹）。\n❌ (A) 足癬的氫氧化鉀鏡檢會看到菌絲，且多從趾縫開始。\n❌ (C) 掌蹠膿疱症的病灶是「無菌性膿疱」（不是清澈水疱），且與吸菸高度相關。\n❌ (D) 二期梅毒的掌蹠皮疹是「不痛不癢」的脫屑丘疹，本例奇癢。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Dyshidrotic eczema）。"
+   "exp": "✅ (B) 反覆發作、對稱侵犯手掌腳掌側緣的深在性小水疱、極癢，黴菌與細菌檢查都陰性、病理是濕疹性發炎——這是汗皰疹（異汗性濕疹）。\n❌ (A) 足癬的氫氧化鉀鏡檢會看到菌絲，且多從趾縫開始。\n❌ (C) 掌蹠膿疱症的病灶是「無菌性膿疱」（不是清澈水疱），且與吸菸高度相關。\n❌ (D) 二期梅毒的掌蹠皮疹是「不痛不癢」的脫屑丘疹，本例奇癢。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Dyshidrotic eczema）。",
+   "fig": "img/q/104030_102_0104_35.webp"
   },
   {
    "n": 36,
@@ -532,7 +538,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med4'] = {
     "汗管瘤（syringoma）"
    ],
    "a": 2,
-   "exp": "✅ (C) 幼兒皮膚上出現中央有臍狀凹陷的珍珠色小丘疹，「可擠出白色乳酪狀內容物」（軟疣小體）——這是傳染性軟疣，由痘病毒引起，會自行接種擴散，多數數月到兩年內自癒。\n❌ (A) 扁平疣是扁平、膚色至淡褐色的小丘疹，擠不出東西。\n❌ (B) 粟丘疹是表淺的白色角質囊腫，不會有臍窩狀凹陷。\n❌ (D) 汗管瘤好發於成年女性的下眼瞼，是膚色小丘疹且無內容物。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Molluscum Contagiosum。"
+   "exp": "✅ (C) 幼兒皮膚上出現中央有臍狀凹陷的珍珠色小丘疹，「可擠出白色乳酪狀內容物」（軟疣小體）——這是傳染性軟疣，由痘病毒引起，會自行接種擴散，多數數月到兩年內自癒。\n❌ (A) 扁平疣是扁平、膚色至淡褐色的小丘疹，擠不出東西。\n❌ (B) 粟丘疹是表淺的白色角質囊腫，不會有臍窩狀凹陷。\n❌ (D) 汗管瘤好發於成年女性的下眼瞼，是膚色小丘疹且無內容物。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Molluscum Contagiosum。",
+   "fig": "img/q/104030_102_0104_37.webp"
   },
   {
    "n": 38,
@@ -546,7 +553,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med4'] = {
     "白斑（vitiligo）"
    ],
    "a": 2,
-   "exp": "✅ (C) 夏天反覆發作、軀幹前胸後背的圓形脫屑斑（顏色可紅可棕可白），氫氧化鉀鏡檢見「短菌絲加成簇孢子」的義大利麵加肉丸外觀——這是變色糠疹（汗斑），由皮屑芽孢菌引起。\n❌ (A) 玫瑰糠疹是急性單次發作的聖誕樹樣分布，氫氧化鉀鏡檢陰性。\n❌ (B) 白色糠疹是兒童臉部的淡白色細屑斑，鏡檢陰性。\n❌ (D) 白斑症是完全脫色且無脫屑，鏡檢也不會有菌絲。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Pityriasis versicolor）。"
+   "exp": "✅ (C) 夏天反覆發作、軀幹前胸後背的圓形脫屑斑（顏色可紅可棕可白），氫氧化鉀鏡檢見「短菌絲加成簇孢子」的義大利麵加肉丸外觀——這是變色糠疹（汗斑），由皮屑芽孢菌引起。\n❌ (A) 玫瑰糠疹是急性單次發作的聖誕樹樣分布，氫氧化鉀鏡檢陰性。\n❌ (B) 白色糠疹是兒童臉部的淡白色細屑斑，鏡檢陰性。\n❌ (D) 白斑症是完全脫色且無脫屑，鏡檢也不會有菌絲。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Pityriasis versicolor）。",
+   "fig": "img/q/104030_102_0104_38.webp"
   },
   {
    "n": 39,
@@ -560,7 +568,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med4'] = {
     "帶狀疱疹（herpes zoster）"
    ],
    "a": 1,
-   "exp": "✅ (B) 兩天內出現的小腿紅腫熱痛、界限不清並合併「同側腹股溝淋巴結腫痛」——這是蜂窩組織炎（多為 A 族鏈球菌或金黃色葡萄球菌），須抗生素治療。\n❌ (A) 缺脂性濕疹是乾燥龜裂如碎瓷的癢疹，不會熱痛與淋巴結腫。\n❌ (C) 萊姆病的遊走性紅斑是中央淡化的靶心狀病灶且不痛，臺灣也極罕見。\n❌ (D) 帶狀皰疹是沿單一皮節分布的成群水疱，不會跨越中線。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Skin and Soft Tissue Infections（Cellulitis）。"
+   "exp": "✅ (B) 兩天內出現的小腿紅腫熱痛、界限不清並合併「同側腹股溝淋巴結腫痛」——這是蜂窩組織炎（多為 A 族鏈球菌或金黃色葡萄球菌），須抗生素治療。\n❌ (A) 缺脂性濕疹是乾燥龜裂如碎瓷的癢疹，不會熱痛與淋巴結腫。\n❌ (C) 萊姆病的遊走性紅斑是中央淡化的靶心狀病灶且不痛，臺灣也極罕見。\n❌ (D) 帶狀皰疹是沿單一皮節分布的成群水疱，不會跨越中線。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Skin and Soft Tissue Infections（Cellulitis）。",
+   "fig": "img/q/104030_102_0104_39.webp"
   },
   {
    "n": 40,
@@ -574,13 +583,14 @@ window.APP_EXAM_PAPERS['doc-104-1-med4'] = {
     "塵蟎"
    ],
    "a": 2,
-   "exp": "✅ (C) 顯微鏡下看到有四對短足、龜狀身軀的蟲體與其卵——這是疥蟎（人疥蟎），臨床上以夜間奇癢、指縫與皺褶處的隧道為特徵，老人與長照機構常見群聚。\n❌ (A) 陰蝨體型較寬扁、前足有巨大的爪，形態明顯不同。\n❌ (B) 體蝨的身體細長，多藏在衣物縫線中。\n❌ (D) 塵蟎不會寄生在人體皮膚內（它引起的是過敏而非感染）。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Scabies）。"
+   "exp": "✅ (C) 顯微鏡下看到有四對短足、龜狀身軀的蟲體與其卵——這是疥蟎（人疥蟎），臨床上以夜間奇癢、指縫與皺褶處的隧道為特徵，老人與長照機構常見群聚。\n❌ (A) 陰蝨體型較寬扁、前足有巨大的爪，形態明顯不同。\n❌ (B) 體蝨的身體細長，多藏在衣物縫線中。\n❌ (D) 塵蟎不會寄生在人體皮膚內（它引起的是過敏而非感染）。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Scabies）。",
+   "fig": "img/q/104030_102_0104_40.webp"
   },
   {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "一位 81 歲男性病患，右臉頰有一黑色潰瘍的腫瘤如圖 A，已 2 年之久，皮膚病理檢查發現腫瘤由表 皮向下延伸如圖 B，請問診斷為何？ 圖A 圖B",
+   "q": "一位 81 歲男性病患，右臉頰有一黑色潰瘍的腫瘤如圖 A，已 2 年之久，皮膚病理檢查發現腫瘤由表 皮向下延伸如圖 B，請問診斷為何？",
    "o": [
     "惡性黑色素細胞瘤（malignant melanoma）",
     "日光性角化症（actinic keratosis）",
@@ -588,7 +598,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med4'] = {
     "基底細胞癌（basal cell carcinoma）"
    ],
    "a": 3,
-   "exp": "✅ (D) 老年人日曬部位長達兩年、緩慢長大的潰瘍性病灶（鼠咬狀邊緣、常帶色素），病理見基底樣細胞團塊自表皮向下延伸並呈「周邊柵欄狀排列」——這是（色素型）基底細胞癌。\n❌ (A) 惡性黑色素瘤的病理是異型黑色素細胞在表皮基底層不規則增生並向上侵犯。\n❌ (B) 日光性角化症是癌前病變，不會形成兩年的潰瘍性腫瘤，病理也未穿透基底膜。\n❌ (C) 鱗狀細胞癌的病理是異型鱗狀細胞侵入真皮並形成角珠。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Pigmented basal cell carcinoma）。"
+   "exp": "✅ (D) 老年人日曬部位長達兩年、緩慢長大的潰瘍性病灶（鼠咬狀邊緣、常帶色素），病理見基底樣細胞團塊自表皮向下延伸並呈「周邊柵欄狀排列」——這是（色素型）基底細胞癌。\n❌ (A) 惡性黑色素瘤的病理是異型黑色素細胞在表皮基底層不規則增生並向上侵犯。\n❌ (B) 日光性角化症是癌前病變，不會形成兩年的潰瘍性腫瘤，病理也未穿透基底膜。\n❌ (C) 鱗狀細胞癌的病理是異型鱗狀細胞侵入真皮並形成角珠。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Pigmented basal cell carcinoma）。",
+   "fig": "img/q/104030_102_0104_41.webp"
   },
   {
    "n": 42,
@@ -602,7 +613,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med4'] = {
     "此病根據臨床表現就可以診斷，不一定要切片檢查"
    ],
    "a": 0,
-   "exp": "✅ (A) 錯誤：第一型神經纖維瘤症是「體染色體顯性」遺傳（NF1 基因位於第 17 對染色體），不是性聯遺傳；且約半數為新生突變。\n❌ (B) 正確：常合併蝶骨發育不良、長骨假關節與脊柱側彎。\n❌ (C) 正確：可合併視神經膠質瘤與其他中樞神經腫瘤。\n❌ (D) 正確：依美國國衛院的臨床診斷準則（咖啡牛奶斑、腋下雀斑、神經纖維瘤、Lisch 結節等）即可診斷，不必切片。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Neurofibromatosis（NIH criteria）。"
+   "exp": "✅ (A) 錯誤：第一型神經纖維瘤症是「體染色體顯性」遺傳（NF1 基因位於第 17 對染色體），不是性聯遺傳；且約半數為新生突變。\n❌ (B) 正確：常合併蝶骨發育不良、長骨假關節與脊柱側彎。\n❌ (C) 正確：可合併視神經膠質瘤與其他中樞神經腫瘤。\n❌ (D) 正確：依美國國衛院的臨床診斷準則（咖啡牛奶斑、腋下雀斑、神經纖維瘤、Lisch 結節等）即可診斷，不必切片。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Neurofibromatosis（NIH criteria）。",
+   "fig": "img/q/104030_102_0104_42.webp"
   },
   {
    "n": 43,
@@ -616,7 +628,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med4'] = {
     "anemia"
    ],
    "a": 3,
-   "exp": "✅ (D) 無關：貧血不會造成黑色棘皮症——它的核心機轉是「胰島素阻抗使胰島素樣生長因子受體被過度活化」而促進角質細胞與纖維母細胞增生。\n❌ (A) 有關：胰島素阻抗型糖尿病是最經典的原因。\n❌ (B) 有關：肥胖是最常見的背景（因為伴隨胰島素阻抗）。\n❌ (C) 有關：高劑量菸鹼酸是已知會誘發黑色棘皮症的藥物（其他還有類固醇與口服避孕藥）。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Acanthosis nigricans）。"
+   "exp": "✅ (D) 無關：貧血不會造成黑色棘皮症——它的核心機轉是「胰島素阻抗使胰島素樣生長因子受體被過度活化」而促進角質細胞與纖維母細胞增生。\n❌ (A) 有關：胰島素阻抗型糖尿病是最經典的原因。\n❌ (B) 有關：肥胖是最常見的背景（因為伴隨胰島素阻抗）。\n❌ (C) 有關：高劑量菸鹼酸是已知會誘發黑色棘皮症的藥物（其他還有類固醇與口服避孕藥）。\n📚 出處：Fitzpatrick's Dermatology in General Medicine（Acanthosis nigricans）。",
+   "fig": "img/q/104030_102_0104_43.webp"
   },
   {
    "n": 44,
@@ -1078,7 +1091,8 @@ window.APP_EXAM_PAPERS['doc-104-1-med4'] = {
     "超音波掃描有助於對該病灶的診斷"
    ],
    "a": 0,
-   "exp": "✅ (A) 錯誤：肥厚性幽門狹窄「不需要」也不應該做內視鏡與切片——診斷靠典型病史、觸診橄欖狀腫塊與超音波（幽門肌厚度大於 3–4 mm），影像已足夠，內視鏡只是徒增風險。\n❌ (B) 正確：上消化道攝影顯示胃出口阻塞與細長的幽門管（線狀徵）。\n❌ (C) 正確：一歲以內男嬰、噴射狀非膽汁性嘔吐加上此影像，符合此診斷。\n❌ (D) 正確：超音波是現行的首選診斷工具（無輻射且準確）。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Hypertrophic Pyloric Stenosis。"
+   "exp": "✅ (A) 錯誤：肥厚性幽門狹窄「不需要」也不應該做內視鏡與切片——診斷靠典型病史、觸診橄欖狀腫塊與超音波（幽門肌厚度大於 3–4 mm），影像已足夠，內視鏡只是徒增風險。\n❌ (B) 正確：上消化道攝影顯示胃出口阻塞與細長的幽門管（線狀徵）。\n❌ (C) 正確：一歲以內男嬰、噴射狀非膽汁性嘔吐加上此影像，符合此診斷。\n❌ (D) 正確：超音波是現行的首選診斷工具（無輻射且準確）。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Hypertrophic Pyloric Stenosis。",
+   "fig": "img/q/104030_102_0104_76.webp"
   },
   {
    "n": 77,

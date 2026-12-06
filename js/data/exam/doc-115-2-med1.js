@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列何者對於偵測動脈氧分壓（ ）下降，進而引發肺通氣量增加，具有最主要之角色？",
+   "q": "下列何者對於偵測動脈氧分壓（PaO₂）下降，進而引發肺通氣量增加，具有最主要之角色？",
    "o": [
     "肺牽扯性受器（lung stretch receptors）",
     "中樞化學受器（central chemoreceptors）",

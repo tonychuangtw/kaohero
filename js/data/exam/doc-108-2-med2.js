@@ -573,7 +573,8 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
     "費雪恰當檢定（Fisher’s exact test）"
    ],
    "a": 3,
-   "exp": "✅ (D) 病例對照研究中吸菸（有／無）與疾病（有／無）都是類別變項，形成 2×2 列聯表；當樣本數不大、有格子的期望次數小於 5 時，卡方檢定的近似不成立，應改用不依賴大樣本近似的費雪精確檢定。\n❌ (A) 獨立 t 檢定用於比較兩組「連續」變項的平均值。\n❌ (B) 配對 t 檢定用於配對的連續資料。\n❌ (C) McNemar 檢定用於「配對」設計的類別資料；本題是未配對的病例對照資料。\n📚 出處：Rosner, Fundamentals of Biostatistics, 8th ed., Ch. Hypothesis Testing: Categorical Data（Fisher's exact test）。"
+   "exp": "✅ (D) 病例對照研究中吸菸（有／無）與疾病（有／無）都是類別變項，形成 2×2 列聯表；當樣本數不大、有格子的期望次數小於 5 時，卡方檢定的近似不成立，應改用不依賴大樣本近似的費雪精確檢定。\n❌ (A) 獨立 t 檢定用於比較兩組「連續」變項的平均值。\n❌ (B) 配對 t 檢定用於配對的連續資料。\n❌ (C) McNemar 檢定用於「配對」設計的類別資料；本題是未配對的病例對照資料。\n📚 出處：Rosner, Fundamentals of Biostatistics, 8th ed., Ch. Hypothesis Testing: Categorical Data（Fisher's exact test）。",
+   "fig": "img/q/108100_301_22_40.webp"
   },
   {
    "n": 41,

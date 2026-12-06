@@ -503,7 +503,8 @@ window.APP_EXAM_PAPERS['doc-110-2-med6'] = {
     "ROP"
    ],
    "a": 1,
-   "exp": "✅ (B) 附圖中胎兒的枕部（occiput，以矢狀縫與後囟門的位置判讀）指向母體骨盆的「左後方」象限，命名法把枕部所指的方向寫成「左枕後位」，也就是 LOP（left occiput posterior）。\n❌ (A) LOA 是枕部朝母體左前方，圖中枕部並不在前象限。\n❌ (C) ROA 是枕部朝母體右前方，左右與前後都不合。\n❌ (D) ROP 是枕部朝母體右後方，前後對了但左右相反。\n📚 出處：Williams Obstetrics, 26th ed., Ch.22 Normal Labor（Fetal position 的命名與判讀）。"
+   "exp": "✅ (B) 附圖中胎兒的枕部（occiput，以矢狀縫與後囟門的位置判讀）指向母體骨盆的「左後方」象限，命名法把枕部所指的方向寫成「左枕後位」，也就是 LOP（left occiput posterior）。\n❌ (A) LOA 是枕部朝母體左前方，圖中枕部並不在前象限。\n❌ (C) ROA 是枕部朝母體右前方，左右與前後都不合。\n❌ (D) ROP 是枕部朝母體右後方，前後對了但左右相反。\n📚 出處：Williams Obstetrics, 26th ed., Ch.22 Normal Labor（Fetal position 的命名與判讀）。",
+   "fig": "img/q/110080_302_44_35.webp"
   },
   {
    "n": 36,
@@ -671,7 +672,8 @@ window.APP_EXAM_PAPERS['doc-110-2-med6'] = {
     "卵巢畸胎瘤（ovarian teratoma）"
    ],
    "a": 3,
-   "exp": "✅ (D) 題目附的是切除下來的腫塊剖面照片：囊壁內含毛髮、皮脂樣物與牙齒／軟骨等三胚層組織，是成熟囊性畸胎瘤（皮樣囊腫）的典型肉眼所見；此瘤好發於年輕女性，常因扭轉而以急性腹痛表現，臨床上很容易被誤當成闌尾炎送進開刀房——正如本例闌尾正常卻在附屬器找到腫塊。\n❌ (A) 輸卵管卵巢膿瘍的標本是充滿膿液、周邊嚴重沾黏發炎的腫塊，且病人多有發燒、白帶與骨盆腔發炎病史。\n❌ (B) 子宮內膜異位瘤剖面是陳舊血液形成的巧克力色黏稠液，內壁沒有毛髮或皮脂。\n❌ (C) 輸卵管子宮外孕的標本會看到輸卵管膨大、內含血塊與絨毛組織；本例最後一次月經是 27 天前（月經即將來或剛過），也不符合停經後才出現的外孕病程。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch.22（Mature cystic teratoma 的肉眼與顯微特徵）；Williams Gynecology, 4th ed., Ch.9 Pelvic Mass。"
+   "exp": "✅ (D) 題目附的是切除下來的腫塊剖面照片：囊壁內含毛髮、皮脂樣物與牙齒／軟骨等三胚層組織，是成熟囊性畸胎瘤（皮樣囊腫）的典型肉眼所見；此瘤好發於年輕女性，常因扭轉而以急性腹痛表現，臨床上很容易被誤當成闌尾炎送進開刀房——正如本例闌尾正常卻在附屬器找到腫塊。\n❌ (A) 輸卵管卵巢膿瘍的標本是充滿膿液、周邊嚴重沾黏發炎的腫塊，且病人多有發燒、白帶與骨盆腔發炎病史。\n❌ (B) 子宮內膜異位瘤剖面是陳舊血液形成的巧克力色黏稠液，內壁沒有毛髮或皮脂。\n❌ (C) 輸卵管子宮外孕的標本會看到輸卵管膨大、內含血塊與絨毛組織；本例最後一次月經是 27 天前（月經即將來或剛過），也不符合停經後才出現的外孕病程。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch.22（Mature cystic teratoma 的肉眼與顯微特徵）；Williams Gynecology, 4th ed., Ch.9 Pelvic Mass。",
+   "fig": "img/q/110080_302_44_47.webp"
   },
   {
    "n": 48,
@@ -825,7 +827,8 @@ window.APP_EXAM_PAPERS['doc-110-2-med6'] = {
     "副脊椎神經（spinal accessory nerve）"
    ],
    "a": 0,
-   "exp": "✅ (A) 推牆時肩胛骨內緣翹起、往外上方移動＝翼狀肩胛（winged scapula），典型是長胸神經受損造成前鋸肌（serratus anterior）無力；前鋸肌的功能就是把肩胛骨貼在胸壁上並使其向前旋轉。\n❌ (B) 背肩胛神經支配菱形肌，受損時肩胛骨會往「外側」滑開並出現輕微的內側翼狀，臨床表現遠不如前鋸肌無力明顯，也不是推牆測試的典型陽性。\n❌ (C) 腋神經支配三角肌與小圓肌，受損表現為肩外展無力與肩外側感覺喪失，不會造成翼狀肩胛。\n❌ (D) 副神經（第 XI 對腦神經）支配斜方肌，受損造成的是垂肩、肩胛骨「向下外側」移位的側向翼狀，常見於頸部淋巴結手術後，方向與本題描述不同。\n📚 出處：Braddom's Physical Medicine and Rehabilitation, 6th ed., Ch.42 Upper limb neuropathies；Preston & Shapiro, Electromyography and Neuromuscular Disorders, 4th ed.。"
+   "exp": "✅ (A) 推牆時肩胛骨內緣翹起、往外上方移動＝翼狀肩胛（winged scapula），典型是長胸神經受損造成前鋸肌（serratus anterior）無力；前鋸肌的功能就是把肩胛骨貼在胸壁上並使其向前旋轉。\n❌ (B) 背肩胛神經支配菱形肌，受損時肩胛骨會往「外側」滑開並出現輕微的內側翼狀，臨床表現遠不如前鋸肌無力明顯，也不是推牆測試的典型陽性。\n❌ (C) 腋神經支配三角肌與小圓肌，受損表現為肩外展無力與肩外側感覺喪失，不會造成翼狀肩胛。\n❌ (D) 副神經（第 XI 對腦神經）支配斜方肌，受損造成的是垂肩、肩胛骨「向下外側」移位的側向翼狀，常見於頸部淋巴結手術後，方向與本題描述不同。\n📚 出處：Braddom's Physical Medicine and Rehabilitation, 6th ed., Ch.42 Upper limb neuropathies；Preston & Shapiro, Electromyography and Neuromuscular Disorders, 4th ed.。",
+   "fig": "img/q/110080_302_44_58.webp"
   },
   {
    "n": 59,
@@ -1021,7 +1024,8 @@ window.APP_EXAM_PAPERS['doc-110-2-med6'] = {
     "tumors in the paranasal sinus"
    ],
    "a": 1,
-   "exp": "✅ (B) 青少年鼻塞加上濃稠鼻涕持續超過一年，屬於慢性鼻竇炎的病程；X 光（Waters view）呈現鼻竇腔混濁、黏膜增厚或氣液平面，即支持慢性副鼻竇炎的診斷。\n❌ (A) 慢性鼻炎的分泌物多為清澈水樣，且鼻竇本身在 X 光上應該是清澈透亮的。\n❌ (C) 顏面骨骨折會有明確外傷史與骨皮質不連續、眼眶氣腫等影像所見，與長達一年的慢性鼻涕病史不符。\n❌ (D) 鼻竇腫瘤的影像特徵是單側軟組織腫塊合併骨質破壞，且臨床常見單側鼻塞、鼻出血或顏面麻木；本例症狀與影像都不支持。\n📚 出處：EPOS 2020（慢性鼻竇炎的定義：症狀持續 12 週以上並有影像佐證）；Cummings Otolaryngology, 7th ed., Chronic rhinosinusitis。"
+   "exp": "✅ (B) 青少年鼻塞加上濃稠鼻涕持續超過一年，屬於慢性鼻竇炎的病程；X 光（Waters view）呈現鼻竇腔混濁、黏膜增厚或氣液平面，即支持慢性副鼻竇炎的診斷。\n❌ (A) 慢性鼻炎的分泌物多為清澈水樣，且鼻竇本身在 X 光上應該是清澈透亮的。\n❌ (C) 顏面骨骨折會有明確外傷史與骨皮質不連續、眼眶氣腫等影像所見，與長達一年的慢性鼻涕病史不符。\n❌ (D) 鼻竇腫瘤的影像特徵是單側軟組織腫塊合併骨質破壞，且臨床常見單側鼻塞、鼻出血或顏面麻木；本例症狀與影像都不支持。\n📚 出處：EPOS 2020（慢性鼻竇炎的定義：症狀持續 12 週以上並有影像佐證）；Cummings Otolaryngology, 7th ed., Chronic rhinosinusitis。",
+   "fig": "img/q/110080_302_44_72.webp"
   },
   {
    "n": 73,
@@ -1035,7 +1039,8 @@ window.APP_EXAM_PAPERS['doc-110-2-med6'] = {
     "在眼眶的內側及下方是這種骨折最常發生的位置"
    ],
    "a": 2,
-   "exp": "✅ (C) 這一句錯了：傳統 X 光（尤其 Waters view）確實可以看到爆裂性骨折的間接徵象——上頜竇頂部（眼眶底）不連續、竇腔混濁積血，以及眶內容物疝入形成的「淚滴徵（teardrop sign）」；只是電腦斷層在判斷範圍與有無肌肉嵌頓上明顯較準確。\n❌ (A) 這一句是對的：車禍造成的顏面骨折合併複視，最需要優先想到的就是眼眶爆裂性骨折。\n❌ (B) 這一句是對的：眶內脂肪與軟組織疝入上頜竇後眶容積相對變大，臨床上出現眼球凹陷（enophthalmos）。\n❌ (D) 這一句是對的：眼眶內側壁（篩骨紙板）與眼眶底最薄，是爆裂性骨折最常發生的兩個位置。\n📚 出處：Cummings Otolaryngology, 7th ed., Orbital fractures；Rosen's Emergency Medicine, 10th ed., Facial trauma。"
+   "exp": "✅ (C) 這一句錯了：傳統 X 光（尤其 Waters view）確實可以看到爆裂性骨折的間接徵象——上頜竇頂部（眼眶底）不連續、竇腔混濁積血，以及眶內容物疝入形成的「淚滴徵（teardrop sign）」；只是電腦斷層在判斷範圍與有無肌肉嵌頓上明顯較準確。\n❌ (A) 這一句是對的：車禍造成的顏面骨折合併複視，最需要優先想到的就是眼眶爆裂性骨折。\n❌ (B) 這一句是對的：眶內脂肪與軟組織疝入上頜竇後眶容積相對變大，臨床上出現眼球凹陷（enophthalmos）。\n❌ (D) 這一句是對的：眼眶內側壁（篩骨紙板）與眼眶底最薄，是爆裂性骨折最常發生的兩個位置。\n📚 出處：Cummings Otolaryngology, 7th ed., Orbital fractures；Rosen's Emergency Medicine, 10th ed., Facial trauma。",
+   "fig": "img/q/110080_302_44_73.webp"
   },
   {
    "n": 74,
@@ -1049,7 +1054,8 @@ window.APP_EXAM_PAPERS['doc-110-2-med6'] = {
     "膀胱瘤（bladder tumor）"
    ],
    "a": 0,
-   "exp": "✅ (A) 附圖是下腹部電腦斷層，箭號所指為卵巢區域的薄壁、均質、水樣密度（近於 0～20 HU）且邊界清楚的囊性腫塊——這是卵巢囊腺瘤最典型的影像表現。\n❌ (B) 子宮肌瘤是與子宮相連的實質性腫塊，密度接近或略低於子宮肌層，常見粗大鈣化，不會呈現均質的水樣密度。\n❌ (C) 畸胎瘤的招牌是內含脂肪（負 CT 值）、鈣化或牙齒與毛髮球，影像上密度混雜，不會均質。\n❌ (D) 膀胱腫瘤是自膀胱壁突向腔內的軟組織腫塊，位置在膀胱內、與膀胱壁相連，與本例卵巢區的囊性病灶不同。\n📚 出處：Williams Gynecology, 4th ed., Ch.9 Pelvic Mass（附屬器腫塊的影像判讀）；Brant and Helms' Fundamentals of Diagnostic Radiology, 5th ed., Adnexal masses。"
+   "exp": "✅ (A) 附圖是下腹部電腦斷層，箭號所指為卵巢區域的薄壁、均質、水樣密度（近於 0～20 HU）且邊界清楚的囊性腫塊——這是卵巢囊腺瘤最典型的影像表現。\n❌ (B) 子宮肌瘤是與子宮相連的實質性腫塊，密度接近或略低於子宮肌層，常見粗大鈣化，不會呈現均質的水樣密度。\n❌ (C) 畸胎瘤的招牌是內含脂肪（負 CT 值）、鈣化或牙齒與毛髮球，影像上密度混雜，不會均質。\n❌ (D) 膀胱腫瘤是自膀胱壁突向腔內的軟組織腫塊，位置在膀胱內、與膀胱壁相連，與本例卵巢區的囊性病灶不同。\n📚 出處：Williams Gynecology, 4th ed., Ch.9 Pelvic Mass（附屬器腫塊的影像判讀）；Brant and Helms' Fundamentals of Diagnostic Radiology, 5th ed., Adnexal masses。",
+   "fig": "img/q/110080_302_44_74.webp"
   },
   {
    "n": 75,

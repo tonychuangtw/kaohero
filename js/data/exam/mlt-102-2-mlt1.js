@@ -307,7 +307,8 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt1'] = {
     "碳酸氫根"
    ],
    "a": 0,
-   "exp": "✅ (A) 血液氣體分析儀之二氧化碳分壓（PCO2）電極採用 Severinghaus 氏設計，利用 CO2 擴散通過薄膜改變內部碳酸氫鹽溶液之 pH，所測得者為血漿中物理性溶解的二氧化碳所產生之分壓。\n❌ (B) 與血紅素結合之二氧化碳（carbaminohemoglobin）屬化學結合形式，不產生分壓，無法由 PCO2 電極測得。\n❌ (C) 與血紅素結合及血漿溶解之二氧化碳總量為「二氧化碳含量（total CO2 content）」，非 PCO2 所測。\n❌ (D) 碳酸氫根（HCO3-）是 CO2 溶於血漿後經碳酸酐酶轉換而來的主要緩衝形式，屬含量測定項目，非分壓測定。\n📚 出處：臨床生理學與病理學－血液氣體分析，Severinghaus PCO2 電極原理與 total CO2 content 之區別"
+   "exp": "✅ (A) 血液氣體分析儀之二氧化碳分壓（PCO2）電極採用 Severinghaus 氏設計，利用 CO2 擴散通過薄膜改變內部碳酸氫鹽溶液之 pH，所測得者為血漿中物理性溶解的二氧化碳所產生之分壓。\n❌ (B) 與血紅素結合之二氧化碳（carbaminohemoglobin）屬化學結合形式，不產生分壓，無法由 PCO2 電極測得。\n❌ (C) 與血紅素結合及血漿溶解之二氧化碳總量為「二氧化碳含量（total CO2 content）」，非 PCO2 所測。\n❌ (D) 碳酸氫根（HCO3-）是 CO2 溶於血漿後經碳酸酐酶轉換而來的主要緩衝形式，屬含量測定項目，非分壓測定。\n📚 出處：臨床生理學與病理學－血液氣體分析，Severinghaus PCO2 電極原理與 total CO2 content 之區別",
+   "fig": "img/q/102100_311_11_21.webp"
   },
   {
    "n": 22,

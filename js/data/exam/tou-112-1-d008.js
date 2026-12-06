@@ -797,7 +797,8 @@ window.APP_EXAM_PAPERS['tou-112-1-d008'] = {
     "inodoras"
    ],
    "a": 0,
-   "exp": "✅ (A) desfavorables 意為「不利的、惡劣的」，為形容詞 adverso/a（不利的、逆境的）在天候語境中的同義詞。\n❌ (B) anticuadas 意為過時的、陳舊的。\n❌ (C) contratantes 意為簽約的、締約雙方的。\n❌ (D) inodoras 意為無氣味的、無臭的。\n📚 出處：西班牙語字彙（同義詞辨析）"
+   "exp": "✅ (A) desfavorables 意為「不利的、惡劣的」，為形容詞 adverso/a（不利的、逆境的）在天候語境中的同義詞。\n❌ (B) anticuadas 意為過時的、陳舊的。\n❌ (C) contratantes 意為簽約的、締約雙方的。\n❌ (D) inodoras 意為無氣味的、無臭的。\n📚 出處：西班牙語字彙（同義詞辨析）",
+   "fig": "img/q/112040_205_0410_56.webp"
   },
   {
    "n": 57,

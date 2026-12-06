@@ -195,7 +195,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med4'] = {
     "持續第五動脈弓（persistent fifth arch）"
    ],
    "a": 2,
-   "exp": "✅ (C) 肺動脈吊帶是左肺動脈異常起源於右肺動脈，繞行於「氣管與食道之間」——因此壓迫氣管造成喘鳴，食道攝影可見食道「前壁」有壓迫凹痕，這個位置是它獨有的診斷特徵。\n❌ (A) 雙主動脈弓形成完整血管環，食道攝影會在食道「後方」兩側都有壓痕。\n❌ (B) 右主動脈弓合併左開放性動脈導管也是血管環，壓痕同樣在食道後方。\n❌ (D) 持續第五動脈弓極罕見，且不會造成此典型的食道前壁壓迫。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Vascular Rings（Pulmonary artery sling）。"
+   "exp": "✅ (C) 肺動脈吊帶是左肺動脈異常起源於右肺動脈，繞行於「氣管與食道之間」——因此壓迫氣管造成喘鳴，食道攝影可見食道「前壁」有壓迫凹痕，這個位置是它獨有的診斷特徵。\n❌ (A) 雙主動脈弓形成完整血管環，食道攝影會在食道「後方」兩側都有壓痕。\n❌ (B) 右主動脈弓合併左開放性動脈導管也是血管環，壓痕同樣在食道後方。\n❌ (D) 持續第五動脈弓極罕見，且不會造成此典型的食道前壁壓迫。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Vascular Rings（Pulmonary artery sling）。",
+   "fig": "img/q/106020_302_22_13.webp"
   },
   {
    "n": 14,
@@ -223,7 +224,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med4'] = {
     "腸病毒的傳染途徑，主要經由糞口傳染或藉由呼吸道分泌物傳播"
    ],
    "a": 1,
-   "exp": "✅ (B) 錯誤：手足口症由腸病毒引起，acyclovir 是抗皰疹病毒藥物，對腸病毒完全無效——治療以支持療法為主（止痛退燒、維持水分），重症則考慮免疫球蛋白。\n❌ (A) 正確：軟顎水疱加上手掌、腳掌與臀部的紅疹，是手足口症的典型分布。\n❌ (C) 正確：腸病毒 71 型最容易引起腦幹腦炎與心肺衰竭等重症。\n❌ (D) 正確：腸病毒經糞口與呼吸道飛沫傳染，故洗手與環境清潔是防治重點。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Nonpolio Enteroviruses；衛福部疾管署腸病毒防治指引。"
+   "exp": "✅ (B) 錯誤：手足口症由腸病毒引起，acyclovir 是抗皰疹病毒藥物，對腸病毒完全無效——治療以支持療法為主（止痛退燒、維持水分），重症則考慮免疫球蛋白。\n❌ (A) 正確：軟顎水疱加上手掌、腳掌與臀部的紅疹，是手足口症的典型分布。\n❌ (C) 正確：腸病毒 71 型最容易引起腦幹腦炎與心肺衰竭等重症。\n❌ (D) 正確：腸病毒經糞口與呼吸道飛沫傳染，故洗手與環境清潔是防治重點。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Nonpolio Enteroviruses；衛福部疾管署腸病毒防治指引。",
+   "fig": "img/q/106020_302_22_15.webp"
   },
   {
    "n": 16,
@@ -509,7 +511,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med4'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "70歲臥床男性，在腹股溝和大腿內側出現如圖A的紅色斑塊，周圍有散在性膿疱，KOH鏡檢如圖B，診斷為何？ 圖A 圖B",
+   "q": "70歲臥床男性，在腹股溝和大腿內側出現如圖A的紅色斑塊，周圍有散在性膿疱，KOH鏡檢如圖B，診斷為何？",
    "o": [
     "股癬（tinea cruris）",
     "皮膚念珠菌感染（cutaneous candidiasis）",
@@ -517,7 +519,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med4'] = {
     "汗斑（pityriasis versicolor）"
    ],
    "a": 1,
-   "exp": "✅ (B) 臥床老人的腹股溝潮濕摩擦處出現鮮紅斑塊，「周圍散在衛星狀膿疱」是皮膚念珠菌感染的招牌；氫氧化鉀鏡檢可見出芽酵母與假菌絲。\n❌ (A) 股癬的邊緣呈環狀隆起、中央較清，且「不會」有衛星病灶，鏡檢只見分節菌絲。\n❌ (C) 陰部單純皰疹是成群的小水疱與糜爛，疼痛明顯，氫氧化鉀鏡檢不會有菌體。\n❌ (D) 汗斑好發於軀幹，為色素不均的細屑斑，鏡檢呈「義大利麵加肉丸」外觀，不會有膿疱。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Cutaneous Fungal Infections；Fitzpatrick's Dermatology in General Medicine。"
+   "exp": "✅ (B) 臥床老人的腹股溝潮濕摩擦處出現鮮紅斑塊，「周圍散在衛星狀膿疱」是皮膚念珠菌感染的招牌；氫氧化鉀鏡檢可見出芽酵母與假菌絲。\n❌ (A) 股癬的邊緣呈環狀隆起、中央較清，且「不會」有衛星病灶，鏡檢只見分節菌絲。\n❌ (C) 陰部單純皰疹是成群的小水疱與糜爛，疼痛明顯，氫氧化鉀鏡檢不會有菌體。\n❌ (D) 汗斑好發於軀幹，為色素不均的細屑斑，鏡檢呈「義大利麵加肉丸」外觀，不會有膿疱。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Cutaneous Fungal Infections；Fitzpatrick's Dermatology in General Medicine。",
+   "fig": "img/q/106020_302_22_36.webp"
   },
   {
    "n": 37,
@@ -545,7 +548,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med4'] = {
     "體癬"
    ],
    "a": 0,
-   "exp": "✅ (A) 進食後數小時內全身出現奇癢難耐的紅色風疹塊——這是急性蕁麻疹（多為食物過敏或食物中的組織胺），病灶邊界清楚、會遊走且單一風疹塊 24 小時內消退。\n❌ (B) 多型性紅斑是靶心狀病灶，好發於手足伸側，多與皰疹病毒或藥物相關，且不會奇癢。\n❌ (C) 蜂窩性組織炎是局部單側的紅腫熱痛，會發燒，不會全身多處同時出現。\n❌ (D) 體癬是慢性、環狀、邊緣隆起脫屑的病灶，不會數小時內急性發作。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Urticaria and Angioedema。"
+   "exp": "✅ (A) 進食後數小時內全身出現奇癢難耐的紅色風疹塊——這是急性蕁麻疹（多為食物過敏或食物中的組織胺），病灶邊界清楚、會遊走且單一風疹塊 24 小時內消退。\n❌ (B) 多型性紅斑是靶心狀病灶，好發於手足伸側，多與皰疹病毒或藥物相關，且不會奇癢。\n❌ (C) 蜂窩性組織炎是局部單側的紅腫熱痛，會發燒，不會全身多處同時出現。\n❌ (D) 體癬是慢性、環狀、邊緣隆起脫屑的病灶，不會數小時內急性發作。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Urticaria and Angioedema。",
+   "fig": "img/q/106020_302_22_38.webp"
   },
   {
    "n": 39,
@@ -1077,7 +1081,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med4'] = {
     "右肺中葉肺炎"
    ],
    "a": 1,
-   "exp": "✅ (B) 兒童無症狀而在胸部 X 光偶然發現的後縱隔腫塊，最常見的就是神經源性腫瘤（神經節細胞瘤、神經母細胞瘤），源自交感神經鏈，影像上緊貼脊柱旁並可能造成肋骨或椎間孔變化。\n❌ (A) 兒童心臟腫瘤罕見（多為橫紋肌瘤合併結節硬化症），且會造成心影變形與血流動力學症狀。\n❌ (C) 橫膈疝脫多在新生兒期就有呼吸窘迫，且影像可見腸道氣體進入胸腔。\n❌ (D) 肺炎會有發燒咳嗽等症狀，不會「偶然發現」，影像也呈實質化而非邊界清楚的腫塊。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Neoplasms of the Chest（Mediastinal masses in children）。"
+   "exp": "✅ (B) 兒童無症狀而在胸部 X 光偶然發現的後縱隔腫塊，最常見的就是神經源性腫瘤（神經節細胞瘤、神經母細胞瘤），源自交感神經鏈，影像上緊貼脊柱旁並可能造成肋骨或椎間孔變化。\n❌ (A) 兒童心臟腫瘤罕見（多為橫紋肌瘤合併結節硬化症），且會造成心影變形與血流動力學症狀。\n❌ (C) 橫膈疝脫多在新生兒期就有呼吸窘迫，且影像可見腸道氣體進入胸腔。\n❌ (D) 肺炎會有發燒咳嗽等症狀，不會「偶然發現」，影像也呈實質化而非邊界清楚的腫塊。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Neoplasms of the Chest（Mediastinal masses in children）。",
+   "fig": "img/q/106020_302_22_76.webp"
   },
   {
    "n": 77,
@@ -1091,7 +1096,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med4'] = {
     "是經由恙蟲媒介"
    ],
    "a": 2,
-   "exp": "✅ (C) 錯誤：焦痂雖是恙蟲病最具特徵的線索，但只在約「一半」（各研究五到六成）的病人身上找得到，而且常長在腋下、腹股溝、腰際等隱密處而被忽略——說「大多數病患皆會出現」並不正確。\n❌ (A) 正確：金門是臺灣恙蟲病的高發地區，旅遊後發燒、頭痛、咳嗽加皮膚焦痂高度符合。\n❌ (B) 正確：恙蟲病是我國第四類法定傳染病，須於一週內通報。\n❌ (D) 正確：由帶有恙蟲病立克次體的恙蟎幼蟲叮咬傳播。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Rickettsial Diseases（Scrub typhus）；衛福部疾管署恙蟲病防治手冊。"
+   "exp": "✅ (C) 錯誤：焦痂雖是恙蟲病最具特徵的線索，但只在約「一半」（各研究五到六成）的病人身上找得到，而且常長在腋下、腹股溝、腰際等隱密處而被忽略——說「大多數病患皆會出現」並不正確。\n❌ (A) 正確：金門是臺灣恙蟲病的高發地區，旅遊後發燒、頭痛、咳嗽加皮膚焦痂高度符合。\n❌ (B) 正確：恙蟲病是我國第四類法定傳染病，須於一週內通報。\n❌ (D) 正確：由帶有恙蟲病立克次體的恙蟎幼蟲叮咬傳播。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Rickettsial Diseases（Scrub typhus）；衛福部疾管署恙蟲病防治手冊。",
+   "fig": "img/q/106020_302_22_77.webp"
   },
   {
    "n": 78,
@@ -1105,7 +1111,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med4'] = {
     "支持性療法（Supportive care），沒有特效藥"
    ],
    "a": 0,
-   "exp": "✅ (A) 恙蟲病的首選藥物是 doxycycline，通常投藥後 48 小時內就退燒，反應之快本身還可作為臨床診斷的佐證（孕婦與幼童可選 azithromycin）。\n❌ (B) 立克次體屬細胞內寄生菌且無細胞壁，β-內醯胺類抗生素完全無效。\n❌ (C) 第二代頭孢子素同理無效。\n❌ (D) 未治療的恙蟲病死亡率可達一成以上，絕非只能支持療法。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Rickettsial Diseases；衛福部疾管署恙蟲病治療建議。"
+   "exp": "✅ (A) 恙蟲病的首選藥物是 doxycycline，通常投藥後 48 小時內就退燒，反應之快本身還可作為臨床診斷的佐證（孕婦與幼童可選 azithromycin）。\n❌ (B) 立克次體屬細胞內寄生菌且無細胞壁，β-內醯胺類抗生素完全無效。\n❌ (C) 第二代頭孢子素同理無效。\n❌ (D) 未治療的恙蟲病死亡率可達一成以上，絕非只能支持療法。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Rickettsial Diseases；衛福部疾管署恙蟲病治療建議。",
+   "fig": "img/q/106020_302_22_77.webp"
   },
   {
    "n": 79,

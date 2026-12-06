@@ -167,7 +167,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med5'] = {
     "此病人目前GCS為10分"
    ],
    "a": 0,
-   "exp": "✅ (A) 老年人跌倒後的顱內出血，影像呈沿著顱骨內側延展、可跨過骨縫的「新月形」血塊——這是硬腦膜下出血，源自橋接靜脈撕裂，老人腦萎縮使橋接靜脈拉長而特別脆弱。\n❌ (B) 顱骨骨折造成中腦膜動脈破裂形成的是「硬腦膜外」出血，影像呈雙凸透鏡形且不跨骨縫。\n❌ (C) 有意義的血塊合併意識障礙應手術清除，單靠降腦壓藥物無法解決壓迫。\n❌ (D) 依昏迷指數計算：對痛張眼 2 分、對痛能定位撥開 5 分、無語言 1 分，合計 8 分而非 10 分。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Neurosurgery（Subdural hematoma）；ATLS 10th ed. GCS scoring。"
+   "exp": "✅ (A) 老年人跌倒後的顱內出血，影像呈沿著顱骨內側延展、可跨過骨縫的「新月形」血塊——這是硬腦膜下出血，源自橋接靜脈撕裂，老人腦萎縮使橋接靜脈拉長而特別脆弱。\n❌ (B) 顱骨骨折造成中腦膜動脈破裂形成的是「硬腦膜外」出血，影像呈雙凸透鏡形且不跨骨縫。\n❌ (C) 有意義的血塊合併意識障礙應手術清除，單靠降腦壓藥物無法解決壓迫。\n❌ (D) 依昏迷指數計算：對痛張眼 2 分、對痛能定位撥開 5 分、無語言 1 分，合計 8 分而非 10 分。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Neurosurgery（Subdural hematoma）；ATLS 10th ed. GCS scoring。",
+   "fig": "img/q/106020_302_33_11.webp"
   },
   {
    "n": 12,
@@ -251,7 +252,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med5'] = {
     "右側Le Fort I + II，左側Le Fort IV"
    ],
    "a": 2,
-   "exp": "✅ (C) 勒福氏骨折可以左右不對稱地合併出現：本例右側同時具有第一型（上頜骨橫斷、齒槽段游離）與第三型（顱面分離，經眶底與顴額縫）的骨折線，左側則為第二型（金字塔型，經鼻額縫與眶下緣）。\n❌ (A) 把第三型錯置於左側，與影像上的骨折線走向不符。\n❌ (B) 左右兩側的型別完全對調。\n❌ (D) 勒福氏分類只有第一、二、三型，沒有「第四型」。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Plastic and Reconstructive Surgery（Le Fort classification of midface fractures）。"
+   "exp": "✅ (C) 勒福氏骨折可以左右不對稱地合併出現：本例右側同時具有第一型（上頜骨橫斷、齒槽段游離）與第三型（顱面分離，經眶底與顴額縫）的骨折線，左側則為第二型（金字塔型，經鼻額縫與眶下緣）。\n❌ (A) 把第三型錯置於左側，與影像上的骨折線走向不符。\n❌ (B) 左右兩側的型別完全對調。\n❌ (D) 勒福氏分類只有第一、二、三型，沒有「第四型」。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Plastic and Reconstructive Surgery（Le Fort classification of midface fractures）。",
+   "fig": "img/q/106020_302_33_17.webp"
   },
   {
    "n": 18,
@@ -881,7 +883,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med5'] = {
     "手腕彎曲（wrist flexion）"
    ],
    "a": 0,
-   "exp": "✅ (A) 兒童橈骨頭（或先天性橈骨頭脫位、蒙特吉亞骨折漏診）病變時，最受限的是「前臂旋後」——旋轉發生在近端與遠端橈尺關節，橈骨頭位置一旦異常，旋後與旋前立刻受阻，其中旋後受限最明顯。\n❌ (B) 上臂外旋由肩關節完成，與肘部病灶無關。\n❌ (C) 肘彎曲多仍可完成，只是末端受限。\n❌ (D) 手腕彎曲由腕關節負責，不受橈骨頭影響。\n📚 出處：Rockwood and Green's Fractures in Children, 9th ed.（Radial head dislocation; forearm rotation）。"
+   "exp": "✅ (A) 兒童橈骨頭（或先天性橈骨頭脫位、蒙特吉亞骨折漏診）病變時，最受限的是「前臂旋後」——旋轉發生在近端與遠端橈尺關節，橈骨頭位置一旦異常，旋後與旋前立刻受阻，其中旋後受限最明顯。\n❌ (B) 上臂外旋由肩關節完成，與肘部病灶無關。\n❌ (C) 肘彎曲多仍可完成，只是末端受限。\n❌ (D) 手腕彎曲由腕關節負責，不受橈骨頭影響。\n📚 出處：Rockwood and Green's Fractures in Children, 9th ed.（Radial head dislocation; forearm rotation）。",
+   "fig": "img/q/106020_302_33_62.webp"
   },
   {
    "n": 63,
@@ -1021,7 +1024,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med5'] = {
     "osteomyelitis"
    ],
    "a": 0,
-   "exp": "✅ (A) 副甲狀腺素升高（次發於慢性腎病）造成的骨骼變化，在脊椎呈現典型的「橄欖球衣脊椎」——椎體上下終板附近骨質硬化、中間帶疏鬆，形成明暗相間的橫紋，是腎性骨失養症的招牌影像。\n❌ (B) 僵直性脊椎炎呈竹節狀脊椎與薦腸關節融合，不會有橫向明暗帶。\n❌ (C) 轉移病灶呈局部溶骨或成骨性破壞，分布不規則。\n❌ (D) 脊椎骨髓炎會有椎間盤高度塌陷與相鄰終板破壞，且有發燒與發炎指數上升。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Chronic Kidney Disease（Renal osteodystrophy）；Robbins, 10th ed.。"
+   "exp": "✅ (A) 副甲狀腺素升高（次發於慢性腎病）造成的骨骼變化，在脊椎呈現典型的「橄欖球衣脊椎」——椎體上下終板附近骨質硬化、中間帶疏鬆，形成明暗相間的橫紋，是腎性骨失養症的招牌影像。\n❌ (B) 僵直性脊椎炎呈竹節狀脊椎與薦腸關節融合，不會有橫向明暗帶。\n❌ (C) 轉移病灶呈局部溶骨或成骨性破壞，分布不規則。\n❌ (D) 脊椎骨髓炎會有椎間盤高度塌陷與相鄰終板破壞，且有發燒與發炎指數上升。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Chronic Kidney Disease（Renal osteodystrophy）；Robbins, 10th ed.。",
+   "fig": "img/q/106020_302_33_72.webp"
   },
   {
    "n": 73,
@@ -1035,7 +1039,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med5'] = {
     "mesentery laceration"
    ],
    "a": 2,
-   "exp": "✅ (C) 上腹部受到方向盤或安全帶擠壓時，胰臟被壓在脊椎上而斷裂——電腦斷層可見胰臟實質有低密度裂痕、周圍脂肪浮腫與液體堆積，位置正好跨在脊椎前方。\n❌ (A) 肝臟撕裂位於右上腹肝實質內，影像位置與型態不同。\n❌ (B) 結腸撕裂主要表現為腸壁不連續、腸繫膜血腫與腹腔游離氣體。\n❌ (D) 腸繫膜撕裂的影像特徵是繫膜血腫與腸壁增厚，不會是胰臟實質的裂痕。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Trauma（Pancreatic injury）；ATLS 10th ed.。"
+   "exp": "✅ (C) 上腹部受到方向盤或安全帶擠壓時，胰臟被壓在脊椎上而斷裂——電腦斷層可見胰臟實質有低密度裂痕、周圍脂肪浮腫與液體堆積，位置正好跨在脊椎前方。\n❌ (A) 肝臟撕裂位於右上腹肝實質內，影像位置與型態不同。\n❌ (B) 結腸撕裂主要表現為腸壁不連續、腸繫膜血腫與腹腔游離氣體。\n❌ (D) 腸繫膜撕裂的影像特徵是繫膜血腫與腸壁增厚，不會是胰臟實質的裂痕。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Trauma（Pancreatic injury）；ATLS 10th ed.。",
+   "fig": "img/q/106020_302_33_73.webp"
   },
   {
    "n": 74,
@@ -1049,7 +1054,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med5'] = {
     "Colles fracture"
    ],
    "a": 1,
-   "exp": "✅ (B) 拳擊手骨折指的是第五（或第四）掌骨頸的骨折，典型機轉是握拳出力撞擊，X 光可見掌骨頸部向掌側成角。\n❌ (A) 槌狀指骨折是末端指骨背側伸肌腱附著處的撕脫，表現為遠端指節無法伸直。\n❌ (C) 班奈特骨折是第一掌骨基部的關節內骨折併脫位。\n❌ (D) 柯力氏骨折是橈骨遠端骨折併背側移位，位置在手腕而非掌骨。\n📚 出處：Green's Operative Hand Surgery, 7th ed.（Metacarpal fractures: boxer's fracture）。"
+   "exp": "✅ (B) 拳擊手骨折指的是第五（或第四）掌骨頸的骨折，典型機轉是握拳出力撞擊，X 光可見掌骨頸部向掌側成角。\n❌ (A) 槌狀指骨折是末端指骨背側伸肌腱附著處的撕脫，表現為遠端指節無法伸直。\n❌ (C) 班奈特骨折是第一掌骨基部的關節內骨折併脫位。\n❌ (D) 柯力氏骨折是橈骨遠端骨折併背側移位，位置在手腕而非掌骨。\n📚 出處：Green's Operative Hand Surgery, 7th ed.（Metacarpal fractures: boxer's fracture）。",
+   "fig": "img/q/106020_302_33_74.webp"
   },
   {
    "n": 75,

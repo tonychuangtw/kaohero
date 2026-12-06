@@ -629,7 +629,8 @@ window.APP_EXAM_PAPERS['doc-109-1-med5'] = {
     "消化性潰瘍"
    ],
    "a": 1,
-   "exp": "✅ (B) 年輕男性、噁心後由肚臍周圍轉移到右下腹的疼痛，是急性闌尾炎最典型的病史（內臟痛轉為體壁痛）；腹部 X 光雖非診斷工具，但偶可見右下腹的闌尾糞石、局部腸阻塞氣體型態或腰大肌陰影模糊。\n❌ (A) 急性膽囊炎的疼痛在右上腹並轉移至右肩胛，且多與油膩飲食有關。\n❌ (C) 乙狀結腸憩室炎表現為「左」下腹痛，好發於中老年人。\n❌ (D) 消化性潰瘍的疼痛在上腹，與進食有時序關係；若穿孔會是突發劇痛合併板硬腹與橫膈下游離氣體。\n📚 出處：Sabiston Textbook of Surgery, 21st ed., Ch. The Appendix。"
+   "exp": "✅ (B) 年輕男性、噁心後由肚臍周圍轉移到右下腹的疼痛，是急性闌尾炎最典型的病史（內臟痛轉為體壁痛）；腹部 X 光雖非診斷工具，但偶可見右下腹的闌尾糞石、局部腸阻塞氣體型態或腰大肌陰影模糊。\n❌ (A) 急性膽囊炎的疼痛在右上腹並轉移至右肩胛，且多與油膩飲食有關。\n❌ (C) 乙狀結腸憩室炎表現為「左」下腹痛，好發於中老年人。\n❌ (D) 消化性潰瘍的疼痛在上腹，與進食有時序關係；若穿孔會是突發劇痛合併板硬腹與橫膈下游離氣體。\n📚 出處：Sabiston Textbook of Surgery, 21st ed., Ch. The Appendix。",
+   "fig": "img/q/109020_302_33_44.webp"
   },
   {
    "n": 45,
@@ -1021,7 +1022,8 @@ window.APP_EXAM_PAPERS['doc-109-1-med5'] = {
     "degenerative spine disease"
    ],
    "a": 1,
-   "exp": "✅ (B) 停經後女性（已切除卵巢）加上骨盆腔放射治療，是薦骨與骨盆環「機能不全性骨折」的兩大危險因子；核醫骨掃描典型呈現薦骨兩側縱向加上橫向攝取的「本田字（Honda sign）」，X 光上常看不出明顯骨折線。\n❌ (A) 骨轉移的攝取多為隨機分布的多發熱點，不會呈現對稱的 H 形，且常伴隨溶骨或成骨變化。\n❌ (C) 局部腫瘤復發應在軟組織形成腫塊，需靠電腦斷層或磁振造影評估，不會表現為對稱性骨骼攝取。\n❌ (D) 退化性脊椎病變的攝取集中在小面關節與椎間盤緣，且與臨床上放療後的骨質脆弱不符。\n📚 出處：Resnick's Diagnosis of Bone and Joint Disorders；Campbell's Operative Orthopaedics, 14th ed.（Insufficiency fractures）。"
+   "exp": "✅ (B) 停經後女性（已切除卵巢）加上骨盆腔放射治療，是薦骨與骨盆環「機能不全性骨折」的兩大危險因子；核醫骨掃描典型呈現薦骨兩側縱向加上橫向攝取的「本田字（Honda sign）」，X 光上常看不出明顯骨折線。\n❌ (A) 骨轉移的攝取多為隨機分布的多發熱點，不會呈現對稱的 H 形，且常伴隨溶骨或成骨變化。\n❌ (C) 局部腫瘤復發應在軟組織形成腫塊，需靠電腦斷層或磁振造影評估，不會表現為對稱性骨骼攝取。\n❌ (D) 退化性脊椎病變的攝取集中在小面關節與椎間盤緣，且與臨床上放療後的骨質脆弱不符。\n📚 出處：Resnick's Diagnosis of Bone and Joint Disorders；Campbell's Operative Orthopaedics, 14th ed.（Insufficiency fractures）。",
+   "fig": "img/q/109020_302_33_72.webp"
   },
   {
    "n": 73,
@@ -1035,7 +1037,8 @@ window.APP_EXAM_PAPERS['doc-109-1-med5'] = {
     "膽囊炎"
    ],
    "a": 2,
-   "exp": "✅ (C) 陣發性腹痛（絞痛）、體溫正常、生命徵象穩定，加上「未打顯影劑」的電腦斷層——這正是診斷尿路結石的標準檢查（結石在無顯影劑影像上呈高密度亮點，並可見輸尿管擴張與腎周圍脂肪條紋狀變化）。\n❌ (A) 急性闌尾炎多為持續性右下腹痛合併發燒與白血球上升，本例體溫正常且疼痛為陣發性。\n❌ (B) 腸胃炎以腹瀉、嘔吐為主，且不需要以電腦斷層診斷。\n❌ (D) 膽囊炎的疼痛在右上腹且持續，首選檢查是超音波。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed., Ch. Urinary Lithiasis（Noncontrast CT as the gold standard）。"
+   "exp": "✅ (C) 陣發性腹痛（絞痛）、體溫正常、生命徵象穩定，加上「未打顯影劑」的電腦斷層——這正是診斷尿路結石的標準檢查（結石在無顯影劑影像上呈高密度亮點，並可見輸尿管擴張與腎周圍脂肪條紋狀變化）。\n❌ (A) 急性闌尾炎多為持續性右下腹痛合併發燒與白血球上升，本例體溫正常且疼痛為陣發性。\n❌ (B) 腸胃炎以腹瀉、嘔吐為主，且不需要以電腦斷層診斷。\n❌ (D) 膽囊炎的疼痛在右上腹且持續，首選檢查是超音波。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed., Ch. Urinary Lithiasis（Noncontrast CT as the gold standard）。",
+   "fig": "img/q/109020_302_33_73.webp"
   },
   {
    "n": 74,
@@ -1049,7 +1052,8 @@ window.APP_EXAM_PAPERS['doc-109-1-med5'] = {
     "eosinophilic granuloma"
    ],
    "a": 2,
-   "exp": "✅ (C) 13 歲男孩、膝關節附近（股骨遠端或脛骨近端幹骺端）持續加劇且「夜間明顯」的疼痛，X 光呈現骨質破壞合併骨膜反應（Codman 三角、日光放射狀骨針），是骨肉瘤的經典表現——好發年齡正是生長最快的青春期。\n❌ (A) 纖維性發育不良的典型影像是磨砂玻璃樣、界線清楚的髓內病灶，通常無痛或僅在病理性骨折時才有症狀。\n❌ (B) 動脈瘤性骨囊腫是偏心、膨脹性的溶骨病灶，內有液平面，不會有侵襲性的骨膜反應。\n❌ (D) 嗜伊紅性肉芽腫多見於顱骨、脊椎與長骨骨幹，表現為界線清楚的穿鑿狀溶骨病灶。\n📚 出處：Campbell's Operative Orthopaedics, 14th ed., Ch. Malignant Bone Tumors；Robbins and Cotran Pathologic Basis of Disease, 10th ed.。"
+   "exp": "✅ (C) 13 歲男孩、膝關節附近（股骨遠端或脛骨近端幹骺端）持續加劇且「夜間明顯」的疼痛，X 光呈現骨質破壞合併骨膜反應（Codman 三角、日光放射狀骨針），是骨肉瘤的經典表現——好發年齡正是生長最快的青春期。\n❌ (A) 纖維性發育不良的典型影像是磨砂玻璃樣、界線清楚的髓內病灶，通常無痛或僅在病理性骨折時才有症狀。\n❌ (B) 動脈瘤性骨囊腫是偏心、膨脹性的溶骨病灶，內有液平面，不會有侵襲性的骨膜反應。\n❌ (D) 嗜伊紅性肉芽腫多見於顱骨、脊椎與長骨骨幹，表現為界線清楚的穿鑿狀溶骨病灶。\n📚 出處：Campbell's Operative Orthopaedics, 14th ed., Ch. Malignant Bone Tumors；Robbins and Cotran Pathologic Basis of Disease, 10th ed.。",
+   "fig": "img/q/109020_302_33_74.webp"
   },
   {
    "n": 75,

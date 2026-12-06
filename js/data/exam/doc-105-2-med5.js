@@ -867,7 +867,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
     "Salter-Harris第四型"
    ],
    "a": 1,
-   "exp": "✅ (B) 沙特-哈里斯第二型是「骨折線通過生長板並延伸到幹骺端」，帶下一小塊三角形骨塊（Thurston-Holland 徵象）——這是所有生長板骨折中最常見的型態（約占七成），預後也最好。\n❌ (A) 第一型只單純通過生長板，X 光上常看不出（僅生長板變寬）。\n❌ (C) 第三型是骨折線通過生長板再穿出骨骺，屬關節內骨折。\n❌ (D) 第四型同時貫穿骨骺、生長板與幹骺端。\n📚 出處：Rockwood and Green's Fractures in Children, 9th ed.（Salter-Harris classification）。"
+   "exp": "✅ (B) 沙特-哈里斯第二型是「骨折線通過生長板並延伸到幹骺端」，帶下一小塊三角形骨塊（Thurston-Holland 徵象）——這是所有生長板骨折中最常見的型態（約占七成），預後也最好。\n❌ (A) 第一型只單純通過生長板，X 光上常看不出（僅生長板變寬）。\n❌ (C) 第三型是骨折線通過生長板再穿出骨骺，屬關節內骨折。\n❌ (D) 第四型同時貫穿骨骺、生長板與幹骺端。\n📚 出處：Rockwood and Green's Fractures in Children, 9th ed.（Salter-Harris classification）。",
+   "fig": "img/q/105100_302_33_61.webp"
   },
   {
    "n": 62,
@@ -1021,7 +1022,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
     "primary osteoblastic bone tumor"
    ],
    "a": 1,
-   "exp": "✅ (B) 中年女性的慢性肩痛（夜間尤其困擾），X 光在肩袖（棘上肌腱）走行處看到「界限清楚的均質鈣化沉積」——這是鈣化性肌腱病變，跌倒只是讓症狀浮現的誘因。\n❌ (A) 大結節撕脫性骨折會看到骨皮質的斷裂線與移位骨塊，而非軟組織內的均質鈣化。\n❌ (C) 骨轉移是骨質破壞或成骨性病灶，位置在骨內而非肌腱。\n❌ (D) 原發性成骨性骨腫瘤會有骨膜反應與軟組織腫塊，臨床病程也不同。\n📚 出處：Rockwood and Green's / Campbell's Operative Orthopaedics（Calcific tendinitis of the shoulder）。"
+   "exp": "✅ (B) 中年女性的慢性肩痛（夜間尤其困擾），X 光在肩袖（棘上肌腱）走行處看到「界限清楚的均質鈣化沉積」——這是鈣化性肌腱病變，跌倒只是讓症狀浮現的誘因。\n❌ (A) 大結節撕脫性骨折會看到骨皮質的斷裂線與移位骨塊，而非軟組織內的均質鈣化。\n❌ (C) 骨轉移是骨質破壞或成骨性病灶，位置在骨內而非肌腱。\n❌ (D) 原發性成骨性骨腫瘤會有骨膜反應與軟組織腫塊，臨床病程也不同。\n📚 出處：Rockwood and Green's / Campbell's Operative Orthopaedics（Calcific tendinitis of the shoulder）。",
+   "fig": "img/q/105100_302_33_72.webp"
   },
   {
    "n": 73,
@@ -1035,7 +1037,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
     "osteosarcoma"
    ],
    "a": 0,
-   "exp": "✅ (A) X 光顯示髓內界限清楚、呈「毛玻璃樣」密度的病灶並使骨皮質變薄膨脹（股骨近端者可形成牧羊人柺杖畸形）——這是纖維性發育不良的典型影像。\n❌ (B) 骨轉移的病灶邊界不清、常為多發且伴骨皮質破壞。\n❌ (C) 軟骨肉瘤會有爆米花狀或環弧狀的軟骨鈣化並侵蝕骨皮質。\n❌ (D) 骨肉瘤有明顯的骨膜反應（日光放射狀、Codman 三角）與軟組織腫塊。\n📚 出處：Campbell's Operative Orthopaedics（Fibrous dysplasia）。"
+   "exp": "✅ (A) X 光顯示髓內界限清楚、呈「毛玻璃樣」密度的病灶並使骨皮質變薄膨脹（股骨近端者可形成牧羊人柺杖畸形）——這是纖維性發育不良的典型影像。\n❌ (B) 骨轉移的病灶邊界不清、常為多發且伴骨皮質破壞。\n❌ (C) 軟骨肉瘤會有爆米花狀或環弧狀的軟骨鈣化並侵蝕骨皮質。\n❌ (D) 骨肉瘤有明顯的骨膜反應（日光放射狀、Codman 三角）與軟組織腫塊。\n📚 出處：Campbell's Operative Orthopaedics（Fibrous dysplasia）。",
+   "fig": "img/q/105100_302_33_73.webp"
   },
   {
    "n": 74,
@@ -1049,7 +1052,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
     "eosinophilic granuloma"
    ],
    "a": 1,
-   "exp": "✅ (B) X 光在膝關節周圍的幹骺端看到多發、由骨表面長出且「與髓腔相通」的骨性突起（外生骨疣），並使幹骺端變寬——這是遺傳性多發性外生骨疣（體染色體顯性，EXT 基因突變）。\n❌ (A) 纖維性發育不良是髓內的毛玻璃樣病灶，不會有骨表面的突起。\n❌ (C) 骨肉瘤有骨質破壞、骨膜反應與軟組織腫塊。\n❌ (D) 嗜伊紅性肉芽腫是界限清楚的溶骨病灶（穿鑿樣），不會形成外生骨疣。\n📚 出處：Campbell's Operative Orthopaedics（Hereditary multiple exostoses）。"
+   "exp": "✅ (B) X 光在膝關節周圍的幹骺端看到多發、由骨表面長出且「與髓腔相通」的骨性突起（外生骨疣），並使幹骺端變寬——這是遺傳性多發性外生骨疣（體染色體顯性，EXT 基因突變）。\n❌ (A) 纖維性發育不良是髓內的毛玻璃樣病灶，不會有骨表面的突起。\n❌ (C) 骨肉瘤有骨質破壞、骨膜反應與軟組織腫塊。\n❌ (D) 嗜伊紅性肉芽腫是界限清楚的溶骨病灶（穿鑿樣），不會形成外生骨疣。\n📚 出處：Campbell's Operative Orthopaedics（Hereditary multiple exostoses）。",
+   "fig": "img/q/105100_302_33_74.webp"
   },
   {
    "n": 75,

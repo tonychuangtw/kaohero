@@ -779,7 +779,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med3'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "附圖為描述糖尿病發病過程的一些生理變化，甲、乙及丙三條曲線分別描述那些變化？ 甲 乙 丙 I II III IV Time",
+   "q": "附圖為描述糖尿病發病過程的一些生理變化，甲、乙及丙三條曲線分別描述那些變化？",
    "o": [
     "甲：血糖變化；乙：胰島素分泌量；丙：胰島素敏感度",
     "甲：胰島素分泌量；乙：胰島素敏感度；丙：血糖變化",
@@ -787,7 +787,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med3'] = {
     "甲：胰島素敏感度；乙：胰島素分泌量；丙：血糖變化"
    ],
    "a": 0,
-   "exp": "✅ (A) 第二型糖尿病的自然史是：胰島素「敏感度」最早開始下降（丙）；為了代償，胰島素「分泌量」先上升到高峰後再衰竭（乙）；而「血糖」在代償失敗後才逐漸攀升（甲）——甲乙丙依序對應血糖、胰島素分泌與敏感度。\n❌ (B) 順序錯置。\n❌ (C) 把敏感度與分泌量對調。\n❌ (D) 把血糖排在最後一條，與圖形不符。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Natural history of type 2 diabetes）。"
+   "exp": "✅ (A) 第二型糖尿病的自然史是：胰島素「敏感度」最早開始下降（丙）；為了代償，胰島素「分泌量」先上升到高峰後再衰竭（乙）；而「血糖」在代償失敗後才逐漸攀升（甲）——甲乙丙依序對應血糖、胰島素分泌與敏感度。\n❌ (B) 順序錯置。\n❌ (C) 把敏感度與分泌量對調。\n❌ (D) 把血糖排在最後一條，與圖形不符。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Natural history of type 2 diabetes）。",
+   "fig": "img/q/102110_102_0103_55.webp"
   },
   {
    "n": 56,
@@ -801,7 +802,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med3'] = {
     "IV"
    ],
    "a": 2,
-   "exp": "✅ (C) 糖尿病的發病點在「胰島素分泌開始跟不上、血糖明顯攀升」的轉折處——也就是代償失敗的第 III 點。\n❌ (A) 第 I 點時胰島素敏感度才剛開始下降，血糖仍正常。\n❌ (B) 第 II 點是代償期（高胰島素血症但血糖仍正常或僅耐受不良）。\n❌ (D) 第 IV 點已是病程晚期（β 細胞衰竭、血糖更高）。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Pathogenesis of type 2 diabetes）。"
+   "exp": "✅ (C) 糖尿病的發病點在「胰島素分泌開始跟不上、血糖明顯攀升」的轉折處——也就是代償失敗的第 III 點。\n❌ (A) 第 I 點時胰島素敏感度才剛開始下降，血糖仍正常。\n❌ (B) 第 II 點是代償期（高胰島素血症但血糖仍正常或僅耐受不良）。\n❌ (D) 第 IV 點已是病程晚期（β 細胞衰竭、血糖更高）。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Pathogenesis of type 2 diabetes）。",
+   "fig": "img/q/102110_102_0103_55.webp"
   },
   {
    "n": 57,
@@ -899,7 +901,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med3'] = {
     "tuberculous infection of ear auricles"
    ],
    "a": 0,
-   "exp": "✅ (A) 反覆發作的雙側「耳廓紅腫疼痛」且不侵犯耳垂（耳垂無軟骨），多次發作後軟骨破壞造成菜花耳變形——這是復發性多軟骨炎（自體免疫攻擊全身軟骨，也可侵犯鼻、氣管與關節）。\n❌ (B) 化膿性感染是單側、急性且有全身感染徵象，不會反覆四年。\n❌ (C) 濕疹會侵犯耳垂與周圍皮膚，且不會破壞軟骨。\n❌ (D) 結核感染極少以此形式表現。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Relapsing polychondritis）。"
+   "exp": "✅ (A) 反覆發作的雙側「耳廓紅腫疼痛」且不侵犯耳垂（耳垂無軟骨），多次發作後軟骨破壞造成菜花耳變形——這是復發性多軟骨炎（自體免疫攻擊全身軟骨，也可侵犯鼻、氣管與關節）。\n❌ (B) 化膿性感染是單側、急性且有全身感染徵象，不會反覆四年。\n❌ (C) 濕疹會侵犯耳垂與周圍皮膚，且不會破壞軟骨。\n❌ (D) 結核感染極少以此形式表現。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Relapsing polychondritis）。",
+   "fig": "img/q/102110_102_0103_63.webp"
   },
   {
    "n": 64,
@@ -913,7 +916,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med3'] = {
     "antibiotics"
    ],
    "a": 0,
-   "exp": "✅ (A) 復發性多軟骨炎的急性發作應立即給予「全身性類固醇」——它能迅速抑制發炎、避免軟骨進一步破壞（嚴重或反覆者再加免疫抑制劑）。\n❌ (B) 非類固醇消炎藥只適用於最輕微的發作。\n❌ (C) 局部麻醉劑注射只能止痛，不能阻止軟骨破壞。\n❌ (D) 這不是感染性疾病，抗生素無效。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Treatment of relapsing polychondritis）。"
+   "exp": "✅ (A) 復發性多軟骨炎的急性發作應立即給予「全身性類固醇」——它能迅速抑制發炎、避免軟骨進一步破壞（嚴重或反覆者再加免疫抑制劑）。\n❌ (B) 非類固醇消炎藥只適用於最輕微的發作。\n❌ (C) 局部麻醉劑注射只能止痛，不能阻止軟骨破壞。\n❌ (D) 這不是感染性疾病，抗生素無效。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Treatment of relapsing polychondritis）。",
+   "fig": "img/q/102110_102_0103_63.webp"
   },
   {
    "n": 65,
@@ -927,7 +931,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med3'] = {
     "下一步應考慮安排心臟超音波檢查確診"
    ],
    "a": 1,
-   "exp": "✅ (B) 錯誤：奇異脈的定義是「吸氣」時收縮壓下降超過 10 mmHg，不是呼氣時——本例的臨床圖像是心包填塞（心音遙遠、低血壓、頸靜脈怒張，胸部 X 光心影擴大呈燒瓶狀）。\n❌ (A) 正確：頸靜脈怒張是貝克三徵之一。\n❌ (C) 正確：大量心包積液會造成心電圖低電位（甚至電交替）。\n❌ (D) 正確：心臟超音波是確診心包填塞最快也最準確的工具。\n📚 出處：Braunwald's Heart Disease, 12th ed.（Cardiac tamponade: pulsus paradoxus）。"
+   "exp": "✅ (B) 錯誤：奇異脈的定義是「吸氣」時收縮壓下降超過 10 mmHg，不是呼氣時——本例的臨床圖像是心包填塞（心音遙遠、低血壓、頸靜脈怒張，胸部 X 光心影擴大呈燒瓶狀）。\n❌ (A) 正確：頸靜脈怒張是貝克三徵之一。\n❌ (C) 正確：大量心包積液會造成心電圖低電位（甚至電交替）。\n❌ (D) 正確：心臟超音波是確診心包填塞最快也最準確的工具。\n📚 出處：Braunwald's Heart Disease, 12th ed.（Cardiac tamponade: pulsus paradoxus）。",
+   "fig": "img/q/102110_102_0103_65.webp"
   },
   {
    "n": 66,
@@ -1053,7 +1058,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med3'] = {
     "肺動脈栓塞（pulmonary embolism）"
    ],
    "a": 3,
-   "exp": "✅ (D) 突發胸痛與呼吸短促，胸部 X 光相對正常，而電腦斷層肺動脈攝影在肺動脈內看到「充盈缺損」——這是肺動脈栓塞的直接影像診斷。\n❌ (A) 縱膈腫瘤是縱膈內的實質腫塊，不會在血管腔內。\n❌ (B) 肺炎會看到肺實質浸潤與空氣支氣管徵象。\n❌ (C) 肺腺癌是肺實質內的結節或腫塊。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（CT pulmonary angiography）。"
+   "exp": "✅ (D) 突發胸痛與呼吸短促，胸部 X 光相對正常，而電腦斷層肺動脈攝影在肺動脈內看到「充盈缺損」——這是肺動脈栓塞的直接影像診斷。\n❌ (A) 縱膈腫瘤是縱膈內的實質腫塊，不會在血管腔內。\n❌ (B) 肺炎會看到肺實質浸潤與空氣支氣管徵象。\n❌ (C) 肺腺癌是肺實質內的結節或腫塊。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（CT pulmonary angiography）。",
+   "fig": "img/q/102110_102_0103_74.webp"
   },
   {
    "n": 75,

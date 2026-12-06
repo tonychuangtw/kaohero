@@ -449,7 +449,8 @@ window.APP_EXAM_PAPERS['pt-107-2-pt1'] = {
     "順應性（compliance）"
    ],
    "a": 2,
-   "exp": "✅ (C) 直立肺因重力影響，肺頂端灌流量（Q）相對通氣量（V）明顯偏低，故V/Q值頂端大於底部。\n❌ (A) 通氣量（V）底部大於頂端。\n❌ (B) 灌流量（Q）因重力作用於底部最大，非頂端。\n❌ (D) 順應性（compliance）底部因位於順應性曲線較佳位置而大於頂端。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》肺血流與通氣灌流比（V/Q ratio）章節"
+   "exp": "✅ (C) 直立肺因重力影響，肺頂端灌流量（Q）相對通氣量（V）明顯偏低，故V/Q值頂端大於底部。\n❌ (A) 通氣量（V）底部大於頂端。\n❌ (B) 灌流量（Q）因重力作用於底部最大，非頂端。\n❌ (D) 順應性（compliance）底部因位於順應性曲線較佳位置而大於頂端。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》肺血流與通氣灌流比（V/Q ratio）章節",
+   "fig": "img/q/107100_311_11_31.webp"
   },
   {
    "n": 32,

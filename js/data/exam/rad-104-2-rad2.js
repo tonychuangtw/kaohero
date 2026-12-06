@@ -756,7 +756,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad2'] = {
     "4，2"
    ],
    "void": true,
-   "a": 0
+   "a": 0,
+   "fig": "img/q/104090_309_22_53.webp"
   },
   {
    "n": 54,

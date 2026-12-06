@@ -279,7 +279,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med6'] = {
     "posterior cerebral artery, anterior inferior cerebellar artery"
    ],
    "a": 0,
-   "exp": "✅ (A) 華倫伯格（延腦外側）症候群的血管病灶最常在「椎動脈」，其次是它的分支「後下小腦動脈」——供應延腦外側區。\n❌ (B) 前下小腦動脈阻塞造成的是橋腦外側症候群（合併聽力喪失）。\n❌ (C) 上小腦動脈供應的是小腦上部與橋腦上外側。\n❌ (D) 後大腦動脈供應枕葉與視丘。\n📚 出處：Adams and Victor's Principles of Neurology, 11th ed.（Lateral medullary syndrome）。"
+   "exp": "✅ (A) 華倫伯格（延腦外側）症候群的血管病灶最常在「椎動脈」，其次是它的分支「後下小腦動脈」——供應延腦外側區。\n❌ (B) 前下小腦動脈阻塞造成的是橋腦外側症候群（合併聽力喪失）。\n❌ (C) 上小腦動脈供應的是小腦上部與橋腦上外側。\n❌ (D) 後大腦動脈供應枕葉與視丘。\n📚 出處：Adams and Victor's Principles of Neurology, 11th ed.（Lateral medullary syndrome）。",
+   "fig": "img/q/102110_102_0106_19.webp"
   },
   {
    "n": 20,
@@ -321,7 +322,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med6'] = {
     "腦幹"
    ],
    "a": 1,
-   "exp": "✅ (B) 腦幹聽性反應中「只有第一波」（源自聽神經遠端／耳蝸）的潛時異常，其後各波正常——代表病灶在耳蝸本身（感音性），不是後耳蝸病變。\n❌ (A) 中耳病變會造成傳導性聽損（氣骨導有差距），與突發性高頻感音聽損不符。\n❌ (C) 聽神經病變（如聽神經瘤）會造成第一波之後各波的潛時延長與波間期拉長。\n❌ (D) 腦幹病變會影響第三波之後的波形。\n📚 出處：Cummings Otolaryngology, 7th ed.（ABR interpretation）。"
+   "exp": "✅ (B) 腦幹聽性反應中「只有第一波」（源自聽神經遠端／耳蝸）的潛時異常，其後各波正常——代表病灶在耳蝸本身（感音性），不是後耳蝸病變。\n❌ (A) 中耳病變會造成傳導性聽損（氣骨導有差距），與突發性高頻感音聽損不符。\n❌ (C) 聽神經病變（如聽神經瘤）會造成第一波之後各波的潛時延長與波間期拉長。\n❌ (D) 腦幹病變會影響第三波之後的波形。\n📚 出處：Cummings Otolaryngology, 7th ed.（ABR interpretation）。",
+   "fig": "img/q/102110_102_0106_22.webp"
   },
   {
    "n": 23,
@@ -335,7 +337,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med6'] = {
     "左側前庭神經炎（vestibular neuritis）"
    ],
    "a": 3,
-   "exp": "✅ (D) 急性眩暈但「沒有耳鳴與聽力障礙」，眼震圖顯示自發性水平眼震——這是前庭神經炎；由於眼震的快相會打向健側，圖形顯示的方向指向右側，代表病灶在「左側」。\n❌ (A) 梅尼爾氏病必定合併耳鳴、耳脹與波動性聽力障礙。\n❌ (B) 同樣不符合（無聽力症狀）。\n❌ (C) 病灶側判斷錯誤（眼震快相打向健側）。\n📚 出處：Cummings Otolaryngology, 7th ed.（Vestibular neuritis; nystagmus direction）。"
+   "exp": "✅ (D) 急性眩暈但「沒有耳鳴與聽力障礙」，眼震圖顯示自發性水平眼震——這是前庭神經炎；由於眼震的快相會打向健側，圖形顯示的方向指向右側，代表病灶在「左側」。\n❌ (A) 梅尼爾氏病必定合併耳鳴、耳脹與波動性聽力障礙。\n❌ (B) 同樣不符合（無聽力症狀）。\n❌ (C) 病灶側判斷錯誤（眼震快相打向健側）。\n📚 出處：Cummings Otolaryngology, 7th ed.（Vestibular neuritis; nystagmus direction）。",
+   "fig": "img/q/102110_102_0106_23.webp"
   },
   {
    "n": 24,
@@ -632,7 +635,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med6'] = {
    ],
    "void": true,
    "a": 0,
-   "exp": "✅ (A)（本題經考選部公布送分，四個選項均給分）子宮輸卵管攝影只能看到「子宮腔的內部輪廓」——雙角子宮與中隔子宮在攝影上都呈現兩個分開的角，「必須靠超音波或磁振造影看子宮底外緣的形狀」才能區分（雙角子宮外緣凹陷、中隔子宮外緣平滑），單憑此圖無法確定，故送分。\n❌ (B) 單角子宮只會看到單一香蕉狀的腔室。\n❌ (C) 雙子宮會有兩個完全分開的子宮頸與子宮體。\n❌ (D) 中隔子宮在造影上與雙角子宮難以區分——這正是本題的爭議所在。\n📚 出處：Williams Gynecology, 4th ed.（Müllerian anomalies: imaging）；考選部公告本題送分。"
+   "exp": "✅ (A)（本題經考選部公布送分，四個選項均給分）子宮輸卵管攝影只能看到「子宮腔的內部輪廓」——雙角子宮與中隔子宮在攝影上都呈現兩個分開的角，「必須靠超音波或磁振造影看子宮底外緣的形狀」才能區分（雙角子宮外緣凹陷、中隔子宮外緣平滑），單憑此圖無法確定，故送分。\n❌ (B) 單角子宮只會看到單一香蕉狀的腔室。\n❌ (C) 雙子宮會有兩個完全分開的子宮頸與子宮體。\n❌ (D) 中隔子宮在造影上與雙角子宮難以區分——這正是本題的爭議所在。\n📚 出處：Williams Gynecology, 4th ed.（Müllerian anomalies: imaging）；考選部公告本題送分。",
+   "fig": "img/q/102110_102_0106_44.webp"
   },
   {
    "n": 45,
@@ -800,7 +804,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med6'] = {
     "膀胱息肉（bladder polyp）"
    ],
    "a": 1,
-   "exp": "✅ (B) 膀胱攝影顯示膀胱壁呈鋸齒不規則的「小樑化」（甚至聖誕樹狀膀胱）——這是長期出口阻塞或神經性膀胱造成逼尿肌代償性肥厚的結果。\n❌ (A) 膀胱腫瘤呈現腔內的充盈缺損。\n❌ (C) 憩室是從膀胱壁突出的囊袋狀顯影（雖然常與小樑化並存，但本題的主要異常是壁面不規則）。\n❌ (D) 息肉同樣是腔內的局部缺損。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（Bladder trabeculation）。"
+   "exp": "✅ (B) 膀胱攝影顯示膀胱壁呈鋸齒不規則的「小樑化」（甚至聖誕樹狀膀胱）——這是長期出口阻塞或神經性膀胱造成逼尿肌代償性肥厚的結果。\n❌ (A) 膀胱腫瘤呈現腔內的充盈缺損。\n❌ (C) 憩室是從膀胱壁突出的囊袋狀顯影（雖然常與小樑化並存，但本題的主要異常是壁面不規則）。\n❌ (D) 息肉同樣是腔內的局部缺損。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（Bladder trabeculation）。",
+   "fig": "img/q/102110_102_0106_56.webp"
   },
   {
    "n": 57,
@@ -856,7 +861,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med6'] = {
     "凸向左側，約 140 度"
    ],
    "a": 1,
-   "exp": "✅ (B) 脊椎側彎的方向以「彎曲的凸側」命名——本片為凸向左側；柯卜氏角是取上下端椎終板的垂線夾角，約 40 度（超過 40–45 度即考慮手術）。\n❌ (A) 凸側方向判讀錯誤。\n❌ (C) 柯卜氏角不可能到 140 度（那是量到補角）。\n❌ (D) 兩者都錯。\n📚 出處：Tachdjian's Pediatric Orthopaedics（Cobb angle measurement）。"
+   "exp": "✅ (B) 脊椎側彎的方向以「彎曲的凸側」命名——本片為凸向左側；柯卜氏角是取上下端椎終板的垂線夾角，約 40 度（超過 40–45 度即考慮手術）。\n❌ (A) 凸側方向判讀錯誤。\n❌ (C) 柯卜氏角不可能到 140 度（那是量到補角）。\n❌ (D) 兩者都錯。\n📚 出處：Tachdjian's Pediatric Orthopaedics（Cobb angle measurement）。",
+   "fig": "img/q/102110_102_0106_60.webp"
   },
   {
    "n": 61,
@@ -940,7 +946,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med6'] = {
     "痙攣型腦性麻痺"
    ],
    "a": 3,
-   "exp": "✅ (D) 圖中兒童呈現雙側下肢內收、膝蓋互相摩擦的「剪刀式步態」並以腳尖著地——這是痙攣型腦性麻痺（雙側麻痺）的典型步態。\n❌ (A) 小兒麻痺是不對稱的軟弱麻痺，呈跨閾步態或臀中肌步態。\n❌ (B) 脊髓性肌肉萎縮症是低張無力，嚴重者根本無法行走。\n❌ (C) 髖關節脫位造成的是搖擺（特倫德倫堡）步態與長短腳。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.；Braddom's（Scissoring gait in spastic CP）。"
+   "exp": "✅ (D) 圖中兒童呈現雙側下肢內收、膝蓋互相摩擦的「剪刀式步態」並以腳尖著地——這是痙攣型腦性麻痺（雙側麻痺）的典型步態。\n❌ (A) 小兒麻痺是不對稱的軟弱麻痺，呈跨閾步態或臀中肌步態。\n❌ (B) 脊髓性肌肉萎縮症是低張無力，嚴重者根本無法行走。\n❌ (C) 髖關節脫位造成的是搖擺（特倫德倫堡）步態與長短腳。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.；Braddom's（Scissoring gait in spastic CP）。",
+   "fig": "img/q/102110_102_0106_66.webp"
   },
   {
    "n": 67,
@@ -954,7 +961,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med6'] = {
     "八個月"
    ],
    "a": 1,
-   "exp": "✅ (B) 圖中的動作（俯臥時以前臂撐起抬頭 90 度、頭部控制穩定、雙手能在中線相碰、翻身的準備動作）——這些要到「四個月大」才能全部完成。\n❌ (A) 兩個月大只能短暫抬頭 45 度。\n❌ (C) 六個月大已能獨坐並主動抓握，超過圖中所示。\n❌ (D) 八個月大已能爬行與扶站。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Gross motor milestones at 4 months）。"
+   "exp": "✅ (B) 圖中的動作（俯臥時以前臂撐起抬頭 90 度、頭部控制穩定、雙手能在中線相碰、翻身的準備動作）——這些要到「四個月大」才能全部完成。\n❌ (A) 兩個月大只能短暫抬頭 45 度。\n❌ (C) 六個月大已能獨坐並主動抓握，超過圖中所示。\n❌ (D) 八個月大已能爬行與扶站。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Gross motor milestones at 4 months）。",
+   "fig": "img/q/102110_102_0106_67.webp"
   },
   {
    "n": 68,
@@ -1024,7 +1032,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med6'] = {
     "sequela of previous Japanese encephalitis"
    ],
    "a": 0,
-   "exp": "✅ (A) 磁振造影顯示「雙側額葉與枕葉（分水嶺區與矢狀旁區）對稱性」的萎縮與訊號異常——這是「足月兒」周產期窒息的典型後遺症（足月兒的缺氧缺血傷害好發於分水嶺區與皮質；早產兒則是腦室周圍白質軟化）。\n❌ (B) 嬰兒頭部外傷的病灶不對稱，且常有硬腦膜下血腫的痕跡。\n❌ (C) 疱疹腦炎的後遺症集中在「顳葉」內側與眶額區。\n❌ (D) 日本腦炎的病灶典型在視丘與基底核。\n📚 出處：Osborn's Brain（Hypoxic-ischemic injury in the term neonate）。"
+   "exp": "✅ (A) 磁振造影顯示「雙側額葉與枕葉（分水嶺區與矢狀旁區）對稱性」的萎縮與訊號異常——這是「足月兒」周產期窒息的典型後遺症（足月兒的缺氧缺血傷害好發於分水嶺區與皮質；早產兒則是腦室周圍白質軟化）。\n❌ (B) 嬰兒頭部外傷的病灶不對稱，且常有硬腦膜下血腫的痕跡。\n❌ (C) 疱疹腦炎的後遺症集中在「顳葉」內側與眶額區。\n❌ (D) 日本腦炎的病灶典型在視丘與基底核。\n📚 出處：Osborn's Brain（Hypoxic-ischemic injury in the term neonate）。",
+   "fig": "img/q/102110_102_0106_72.webp"
   },
   {
    "n": 73,
@@ -1038,7 +1047,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med6'] = {
     "子宮外孕（ectopic pregnancy）"
    ],
    "a": 0,
-   "exp": "✅ (A) 育齡女性、斷續陰道出血、子宮增大，影像顯示子宮內「高血管性」的腫塊——這是絨毛膜癌（滋養細胞腫瘤血流極豐富，容易大出血並轉移到肺），應立即驗人類絨毛膜促性腺激素。\n❌ (B) 子宮內膜異位症不會形成高血管性腫塊。\n❌ (C) 子宮肌瘤在顯影後強化程度不如絨毛膜癌，且典型是界線清楚的實質腫瘤。\n❌ (D) 子宮外孕的病灶在附屬器區，不會使子宮出現高血管腫塊。\n📚 出處：Williams Obstetrics, 26th ed.（Choriocarcinoma: imaging）。"
+   "exp": "✅ (A) 育齡女性、斷續陰道出血、子宮增大，影像顯示子宮內「高血管性」的腫塊——這是絨毛膜癌（滋養細胞腫瘤血流極豐富，容易大出血並轉移到肺），應立即驗人類絨毛膜促性腺激素。\n❌ (B) 子宮內膜異位症不會形成高血管性腫塊。\n❌ (C) 子宮肌瘤在顯影後強化程度不如絨毛膜癌，且典型是界線清楚的實質腫瘤。\n❌ (D) 子宮外孕的病灶在附屬器區，不會使子宮出現高血管腫塊。\n📚 出處：Williams Obstetrics, 26th ed.（Choriocarcinoma: imaging）。",
+   "fig": "img/q/102110_102_0106_73.webp"
   },
   {
    "n": 74,
@@ -1052,7 +1062,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med6'] = {
     "絨毛膜癌（choriocarcinoma）"
    ],
    "a": 2,
-   "exp": "✅ (C) 懷孕合併高血壓與陰道出血、子宮大於妊娠週數，影像上「除了正常胎兒之外還有一團葡萄串樣的囊泡狀組織」——這是雙胞胎中一個是正常胎兒、另一個是完全性葡萄胎（部分性葡萄胎與此類似），須密切追蹤絨毛膜促性腺激素與母體併發症。\n❌ (A) 死胎會呈現胎兒形體，不是囊泡狀組織。\n❌ (B) 另一個胎兒會有清楚的胎兒結構。\n❌ (D) 絨毛膜癌是侵犯性的實質腫塊，不是囊泡狀。\n📚 出處：Williams Obstetrics, 26th ed.（Twin pregnancy with complete mole）。"
+   "exp": "✅ (C) 懷孕合併高血壓與陰道出血、子宮大於妊娠週數，影像上「除了正常胎兒之外還有一團葡萄串樣的囊泡狀組織」——這是雙胞胎中一個是正常胎兒、另一個是完全性葡萄胎（部分性葡萄胎與此類似），須密切追蹤絨毛膜促性腺激素與母體併發症。\n❌ (A) 死胎會呈現胎兒形體，不是囊泡狀組織。\n❌ (B) 另一個胎兒會有清楚的胎兒結構。\n❌ (D) 絨毛膜癌是侵犯性的實質腫塊，不是囊泡狀。\n📚 出處：Williams Obstetrics, 26th ed.（Twin pregnancy with complete mole）。",
+   "fig": "img/q/102110_102_0106_74.webp"
   },
   {
    "n": 75,
@@ -1063,10 +1074,11 @@ window.APP_EXAM_PAPERS['doc-102-2-med6'] = {
     "tongue carcinoma",
     "buccal mucosal carcinoma",
     "minor salivary adenocarcinoma",
-    "lip carcinoma （圖 A） （圖 B）"
+    "lip carcinoma"
    ],
    "a": 1,
-   "exp": "✅ (B) 長期嚼檳榔的中年男性，磁振造影顯示病灶位於「頰部黏膜」（在下頜骨與咬肌之間的頰間隙），T2 抑脂影像呈高訊號——這是頰黏膜癌，臺灣男性口腔癌最常見的部位之一。\n❌ (A) 舌癌的病灶位於舌體內。\n❌ (C) 小唾液腺腺癌罕見，且位置多在硬腭。\n❌ (D) 唇癌的病灶在唇部表淺處。\n📚 出處：Cummings Otolaryngology, 7th ed.（Buccal mucosa carcinoma: MRI）。"
+   "exp": "✅ (B) 長期嚼檳榔的中年男性，磁振造影顯示病灶位於「頰部黏膜」（在下頜骨與咬肌之間的頰間隙），T2 抑脂影像呈高訊號——這是頰黏膜癌，臺灣男性口腔癌最常見的部位之一。\n❌ (A) 舌癌的病灶位於舌體內。\n❌ (C) 小唾液腺腺癌罕見，且位置多在硬腭。\n❌ (D) 唇癌的病灶在唇部表淺處。\n📚 出處：Cummings Otolaryngology, 7th ed.（Buccal mucosa carcinoma: MRI）。",
+   "fig": "img/q/102110_102_0106_75.webp"
   },
   {
    "n": 76,

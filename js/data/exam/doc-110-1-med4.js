@@ -55,7 +55,8 @@ window.APP_EXAM_PAPERS['doc-110-1-med4'] = {
     "此菌為新生兒泌尿道最常見之致病細菌"
    ],
    "a": 2,
-   "exp": "✅ (C) 早發型新生兒敗血症最主要的機轉就是產道細菌（尤以 B 群鏈球菌）在破水後上行感染羊膜腔，或分娩過程中吸入含菌的分泌物；本例母親未規則產檢、沒有做 B 群鏈球菌篩檢與預防性抗生素，正是高風險情境。\n❌ (A) 圖中為成鏈排列的紫色球菌，屬革蘭氏「陽性」。\n❌ (B) 早發型新生兒敗血症最常見的是 B 群鏈球菌與大腸桿菌；李斯特菌雖然重要但相對少見。\n❌ (D) 新生兒泌尿道感染最常見的病原是大腸桿菌，不是鏈球菌。\n📚 出處：AAP《Management of Infants at Risk for Group B Streptococcal Disease》(2019)；Nelson Textbook of Pediatrics, 22nd ed., Infections of the Neonatal Infant。"
+   "exp": "✅ (C) 早發型新生兒敗血症最主要的機轉就是產道細菌（尤以 B 群鏈球菌）在破水後上行感染羊膜腔，或分娩過程中吸入含菌的分泌物；本例母親未規則產檢、沒有做 B 群鏈球菌篩檢與預防性抗生素，正是高風險情境。\n❌ (A) 圖中為成鏈排列的紫色球菌，屬革蘭氏「陽性」。\n❌ (B) 早發型新生兒敗血症最常見的是 B 群鏈球菌與大腸桿菌；李斯特菌雖然重要但相對少見。\n❌ (D) 新生兒泌尿道感染最常見的病原是大腸桿菌，不是鏈球菌。\n📚 出處：AAP《Management of Infants at Risk for Group B Streptococcal Disease》(2019)；Nelson Textbook of Pediatrics, 22nd ed., Infections of the Neonatal Infant。",
+   "fig": "img/q/110020_302_22_3.webp"
   },
   {
    "n": 4,
@@ -223,7 +224,8 @@ window.APP_EXAM_PAPERS['doc-110-1-med4'] = {
     "腸道旋轉不良（Intestinal malrotation）"
    ],
    "a": 2,
-   "exp": "✅ (C) 9 個月大、陣發性劇烈哭鬧（每次數分鐘、間隔恢復）、嘔吐、無發燒腹瀉，加上超音波橫切面的「靶心徵（target sign）」與腹部 X 光的軟組織腫塊與腸氣分布異常——這是腸套疊的典型表現，處置是水壓或空氣灌腸復位。\n❌ (A) 急性闌尾炎在 9 個月大極為罕見，且表現為持續腹痛與發燒。\n❌ (B) 嬰兒腸絞痛好發於 3 個月以下，不會伴隨反覆嘔吐與影像異常。\n❌ (D) 腸道旋轉不良合併中腸扭轉多在新生兒期以「膽汁性嘔吐」表現，上消化道攝影可見十二指腸空腸接合處異位。\n📚 出處：Nelson Textbook of Pediatrics, 22nd ed., Intussusception；Brant and Helms' Fundamentals of Diagnostic Radiology, 5th ed.。"
+   "exp": "✅ (C) 9 個月大、陣發性劇烈哭鬧（每次數分鐘、間隔恢復）、嘔吐、無發燒腹瀉，加上超音波橫切面的「靶心徵（target sign）」與腹部 X 光的軟組織腫塊與腸氣分布異常——這是腸套疊的典型表現，處置是水壓或空氣灌腸復位。\n❌ (A) 急性闌尾炎在 9 個月大極為罕見，且表現為持續腹痛與發燒。\n❌ (B) 嬰兒腸絞痛好發於 3 個月以下，不會伴隨反覆嘔吐與影像異常。\n❌ (D) 腸道旋轉不良合併中腸扭轉多在新生兒期以「膽汁性嘔吐」表現，上消化道攝影可見十二指腸空腸接合處異位。\n📚 出處：Nelson Textbook of Pediatrics, 22nd ed., Intussusception；Brant and Helms' Fundamentals of Diagnostic Radiology, 5th ed.。",
+   "fig": "img/q/110020_302_22_15.webp"
   },
   {
    "n": 16,
@@ -517,7 +519,8 @@ window.APP_EXAM_PAPERS['doc-110-1-med4'] = {
     "接觸性皮膚炎（contact dermatitis）"
    ],
    "a": 0,
-   "exp": "✅ (A) 巴金森氏症病人因皮脂分泌增加與臉部活動減少，脂漏性皮膚炎的盛行率明顯偏高；典型病灶就是頭皮屑、眉間、鼻翼兩側與鼻唇溝的油性黃色鱗屑紅斑，與皮屑芽孢菌（Malassezia）有關。\n❌ (B) 缺脂性皮膚炎好發於冬季老年人的小腿，呈龜裂如乾涸河床的樣子，不會集中在鼻翼與眉毛。\n❌ (C) 異位性皮膚炎在成人好發於屈側與手部，且有異位性體質病史。\n❌ (D) 接觸性皮膚炎的分布會與接觸物形狀吻合，且有明確的接觸史。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Seborrheic Dermatitis；AAD 脂漏性皮膚炎臨床摘要。"
+   "exp": "✅ (A) 巴金森氏症病人因皮脂分泌增加與臉部活動減少，脂漏性皮膚炎的盛行率明顯偏高；典型病灶就是頭皮屑、眉間、鼻翼兩側與鼻唇溝的油性黃色鱗屑紅斑，與皮屑芽孢菌（Malassezia）有關。\n❌ (B) 缺脂性皮膚炎好發於冬季老年人的小腿，呈龜裂如乾涸河床的樣子，不會集中在鼻翼與眉毛。\n❌ (C) 異位性皮膚炎在成人好發於屈側與手部，且有異位性體質病史。\n❌ (D) 接觸性皮膚炎的分布會與接觸物形狀吻合，且有明確的接觸史。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Seborrheic Dermatitis；AAD 脂漏性皮膚炎臨床摘要。",
+   "fig": "img/q/110020_302_22_36.webp"
   },
   {
    "n": 37,
@@ -531,7 +534,8 @@ window.APP_EXAM_PAPERS['doc-110-1-med4'] = {
     "應抽血檢查IgE，若數值異常升高，則可診斷為異位性皮膚炎"
    ],
    "a": 3,
-   "exp": "✅ (D) 這一句錯了：血中 IgE 上升在許多過敏與寄生蟲疾病都會出現，特異性很低，「不能」單憑數值診斷異位性皮膚炎；而且異位性皮膚炎好發於屈側，不會以手掌腳掌紅斑表現。\n❌ (A) 這一句是對的：手掌腳掌的無痛性紅斑（銅紅色斑疹）是二期梅毒最具代表性的皮膚表現，必須問性接觸史。\n❌ (B) 這一句是對的：懷疑梅毒就要驗 VDRL／RPR，且梅毒與 HIV 常合併存在，應一併篩檢。\n❌ (C) 這一句是對的：近期服藥史加上手足紅斑，要考慮多形性紅斑或史蒂芬強生症候群，黏膜（口腔、眼睛、生殖器）受侵犯與否是關鍵鑑別點。\n📚 出處：CDC《Sexually Transmitted Infections Treatment Guidelines, 2021》Syphilis；Fitzpatrick's Dermatology, 9th ed., Cutaneous manifestations of syphilis。"
+   "exp": "✅ (D) 這一句錯了：血中 IgE 上升在許多過敏與寄生蟲疾病都會出現，特異性很低，「不能」單憑數值診斷異位性皮膚炎；而且異位性皮膚炎好發於屈側，不會以手掌腳掌紅斑表現。\n❌ (A) 這一句是對的：手掌腳掌的無痛性紅斑（銅紅色斑疹）是二期梅毒最具代表性的皮膚表現，必須問性接觸史。\n❌ (B) 這一句是對的：懷疑梅毒就要驗 VDRL／RPR，且梅毒與 HIV 常合併存在，應一併篩檢。\n❌ (C) 這一句是對的：近期服藥史加上手足紅斑，要考慮多形性紅斑或史蒂芬強生症候群，黏膜（口腔、眼睛、生殖器）受侵犯與否是關鍵鑑別點。\n📚 出處：CDC《Sexually Transmitted Infections Treatment Guidelines, 2021》Syphilis；Fitzpatrick's Dermatology, 9th ed., Cutaneous manifestations of syphilis。",
+   "fig": "img/q/110020_302_22_37.webp"
   },
   {
    "n": 38,
@@ -545,7 +549,8 @@ window.APP_EXAM_PAPERS['doc-110-1-med4'] = {
     "惡性黑色素瘤（malignant melanoma）"
    ],
    "a": 2,
-   "exp": "✅ (C) 角化棘皮瘤的特徵就是「快速長大」（數週至數月）的圓頂狀結節，中央凹陷充滿角質栓塞，外觀像火山口；它與高分化鱗狀細胞癌難以區分，因此臨床上多主張切除並送病理。\n❌ (A) 基底細胞癌生長緩慢，典型是有珍珠樣捲邊與微血管擴張的潰瘍，不會在三個月內長到 1.5 公分。\n❌ (B) 波文氏病是原位鱗狀細胞癌，呈界線清楚的紅色鱗屑斑塊，不是火山口狀結節。\n❌ (D) 惡性黑色素瘤的特徵是不對稱、邊緣不規則、顏色不均的色素性病灶（ABCDE 準則）。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Keratoacanthoma；WHO Classification of Skin Tumours, 4th ed.。"
+   "exp": "✅ (C) 角化棘皮瘤的特徵就是「快速長大」（數週至數月）的圓頂狀結節，中央凹陷充滿角質栓塞，外觀像火山口；它與高分化鱗狀細胞癌難以區分，因此臨床上多主張切除並送病理。\n❌ (A) 基底細胞癌生長緩慢，典型是有珍珠樣捲邊與微血管擴張的潰瘍，不會在三個月內長到 1.5 公分。\n❌ (B) 波文氏病是原位鱗狀細胞癌，呈界線清楚的紅色鱗屑斑塊，不是火山口狀結節。\n❌ (D) 惡性黑色素瘤的特徵是不對稱、邊緣不規則、顏色不均的色素性病灶（ABCDE 準則）。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Keratoacanthoma；WHO Classification of Skin Tumours, 4th ed.。",
+   "fig": "img/q/110020_302_22_38.webp"
   },
   {
    "n": 39,
@@ -573,7 +578,8 @@ window.APP_EXAM_PAPERS['doc-110-1-med4'] = {
     "皮肌炎（dermatomyositis）"
    ],
    "a": 1,
-   "exp": "✅ (B) 糖尿病性硬腫病好發於控制不良的第二型糖尿病男性，在上背與後頸出現對稱、無症狀的皮膚增厚硬化（真皮膠原增粗、黏多醣堆積），捏不起皮膚皺褶，病程慢且對治療反應不佳。\n❌ (A) 庫欣氏症候群的皮膚變化是「變薄」、易瘀青與紫紅色紋，與增厚相反。\n❌ (C) 硬化性黏液水腫多合併單株免疫球蛋白病變，病灶為廣泛的丘疹與硬化，好發於手、臉與軀幹，且常有全身症狀。\n❌ (D) 皮肌炎的皮膚表現是眼瞼的紫紅色斑與指節上的 Gottron 丘疹，並伴近端肌無力。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Scleredema；Endocrine Society 相關糖尿病皮膚表現回顧。"
+   "exp": "✅ (B) 糖尿病性硬腫病好發於控制不良的第二型糖尿病男性，在上背與後頸出現對稱、無症狀的皮膚增厚硬化（真皮膠原增粗、黏多醣堆積），捏不起皮膚皺褶，病程慢且對治療反應不佳。\n❌ (A) 庫欣氏症候群的皮膚變化是「變薄」、易瘀青與紫紅色紋，與增厚相反。\n❌ (C) 硬化性黏液水腫多合併單株免疫球蛋白病變，病灶為廣泛的丘疹與硬化，好發於手、臉與軀幹，且常有全身症狀。\n❌ (D) 皮肌炎的皮膚表現是眼瞼的紫紅色斑與指節上的 Gottron 丘疹，並伴近端肌無力。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Scleredema；Endocrine Society 相關糖尿病皮膚表現回顧。",
+   "fig": "img/q/110020_302_22_40.webp"
   },
   {
    "n": 41,
@@ -1063,7 +1069,8 @@ window.APP_EXAM_PAPERS['doc-110-1-med4'] = {
     "硬腦膜下水囊（subdural hygroma）"
    ],
    "a": 1,
-   "exp": "✅ (B) 姿勢性頭痛加上顯影後 T1 影像顯示硬腦膜「瀰漫性、光滑、連續」的增強，是顱內低壓（腦脊髓液滲漏）的特徵；其他常見所見還有腦下垂，硬腦膜下積液與靜脈竇擴張。\n❌ (A) 腦膜炎的顯影是軟腦膜（沿腦溝走行）增強，且會有發燒、頸部僵硬與腦脊髓液發炎。\n❌ (C) 蜘蛛網膜下腔出血在 FLAIR 上是腦溝內高訊號，臨床是突發霹靂式頭痛。\n❌ (D) 硬腦膜下水囊是新月形的腦脊髓液積聚，本身不會造成硬腦膜瀰漫增強（雖然可能是顱內低壓的伴隨表現）。\n📚 出處：Mokri B. Spontaneous intracranial hypotension. Continuum 2015；ICHD-3, 7.2 Headache attributed to low CSF pressure。"
+   "exp": "✅ (B) 姿勢性頭痛加上顯影後 T1 影像顯示硬腦膜「瀰漫性、光滑、連續」的增強，是顱內低壓（腦脊髓液滲漏）的特徵；其他常見所見還有腦下垂，硬腦膜下積液與靜脈竇擴張。\n❌ (A) 腦膜炎的顯影是軟腦膜（沿腦溝走行）增強，且會有發燒、頸部僵硬與腦脊髓液發炎。\n❌ (C) 蜘蛛網膜下腔出血在 FLAIR 上是腦溝內高訊號，臨床是突發霹靂式頭痛。\n❌ (D) 硬腦膜下水囊是新月形的腦脊髓液積聚，本身不會造成硬腦膜瀰漫增強（雖然可能是顱內低壓的伴隨表現）。\n📚 出處：Mokri B. Spontaneous intracranial hypotension. Continuum 2015；ICHD-3, 7.2 Headache attributed to low CSF pressure。",
+   "fig": "img/q/110020_302_22_75.webp"
   },
   {
    "n": 76,

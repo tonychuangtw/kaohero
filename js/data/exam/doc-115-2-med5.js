@@ -435,7 +435,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med5'] = {
     "討論血管再暢通（revascularization）的策略：血管腔內治療（endovascular therapy）或繞道手術治療 （bypass surgery）"
    ],
    "a": 2,
-   "exp": "✅ (C) 口服抗凝血劑 warfarin（此處置不適當）：ABI 0.3 合併靜止痛，屬「慢性肢體威脅性缺血」，病因是動脈粥狀硬化性阻塞。此類病人的實證用藥是抗血小板藥與史他汀；warfarin 在周邊動脈疾病並無預防益處，反而顯著增加出血風險（WAVE 試驗已證實）。\n❌ (A) 診斷性動脈攝影：正確且必要，用以界定病灶位置與流出道，作為血管重建的依據。\n❌ (B) 口服阿斯匹靈：正確，抗血小板治療是周邊動脈疾病的基礎用藥。\n❌ (D) 討論血管再暢通策略（腔內治療或繞道手術）：正確，靜止痛與組織缺損屬急迫的血管重建適應症，否則面臨截肢。\n📚 出處：2016 AHA/ACC《Guideline on the Management of Patients With Lower Extremity Peripheral Artery Disease》；WAVE Investigators, N Engl J Med 2007。"
+   "exp": "✅ (C) 口服抗凝血劑 warfarin（此處置不適當）：ABI 0.3 合併靜止痛，屬「慢性肢體威脅性缺血」，病因是動脈粥狀硬化性阻塞。此類病人的實證用藥是抗血小板藥與史他汀；warfarin 在周邊動脈疾病並無預防益處，反而顯著增加出血風險（WAVE 試驗已證實）。\n❌ (A) 診斷性動脈攝影：正確且必要，用以界定病灶位置與流出道，作為血管重建的依據。\n❌ (B) 口服阿斯匹靈：正確，抗血小板治療是周邊動脈疾病的基礎用藥。\n❌ (D) 討論血管再暢通策略（腔內治療或繞道手術）：正確，靜止痛與組織缺損屬急迫的血管重建適應症，否則面臨截肢。\n📚 出處：2016 AHA/ACC《Guideline on the Management of Patients With Lower Extremity Peripheral Artery Disease》；WAVE Investigators, N Engl J Med 2007。",
+   "fig": "img/q/115070_302_0103_30.webp"
   },
   {
    "n": 31,
@@ -701,7 +702,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med5'] = {
     "腹腔內腫瘤（intraabdominal tumor）"
    ],
    "a": 1,
-   "exp": "✅ (B) 腸扭轉（volvulus）：幼兒膽汁性（黃綠色）嘔吐是中腸扭轉的紅旗警訊；超音波彩色都卜勒顯示上腸繫膜靜脈環繞上腸繫膜動脈旋轉的「漩渦徵」（whirlpool sign），是腸扭轉的特徵性影像。\n❌ (A) 腸旋轉不良：是造成扭轉的解剖基礎，影像上表現為上腸繫膜動靜脈相對位置顛倒，但單純旋轉不良未扭轉時不會出現漩渦徵，也不會有急性膽汁性嘔吐。\n❌ (C) 腸套疊：超音波特徵是橫切面的「靶心徵」與縱切面的「假腎徵」，臨床多為陣發性腹痛、果醬樣血便，嘔吐通常非膽汁性。\n❌ (D) 腹腔內腫瘤：呈實質或囊性腫塊，不會有血管環繞的漩渦狀構造。\n📚 出處：Nelson《Textbook of Pediatrics》第 22 版，腸旋轉不良與中腸扭轉章；Sabiston《Textbook of Surgery》第 21 版小兒外科章。"
+   "exp": "✅ (B) 腸扭轉（volvulus）：幼兒膽汁性（黃綠色）嘔吐是中腸扭轉的紅旗警訊；超音波彩色都卜勒顯示上腸繫膜靜脈環繞上腸繫膜動脈旋轉的「漩渦徵」（whirlpool sign），是腸扭轉的特徵性影像。\n❌ (A) 腸旋轉不良：是造成扭轉的解剖基礎，影像上表現為上腸繫膜動靜脈相對位置顛倒，但單純旋轉不良未扭轉時不會出現漩渦徵，也不會有急性膽汁性嘔吐。\n❌ (C) 腸套疊：超音波特徵是橫切面的「靶心徵」與縱切面的「假腎徵」，臨床多為陣發性腹痛、果醬樣血便，嘔吐通常非膽汁性。\n❌ (D) 腹腔內腫瘤：呈實質或囊性腫塊，不會有血管環繞的漩渦狀構造。\n📚 出處：Nelson《Textbook of Pediatrics》第 22 版，腸旋轉不良與中腸扭轉章；Sabiston《Textbook of Surgery》第 21 版小兒外科章。",
+   "fig": "img/q/115070_302_0103_49.webp"
   },
   {
    "n": 50,
@@ -813,7 +815,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med5'] = {
     "編號 6 的虛線為髖臼後唇的邊緣（edge of the posterior lip of the acetabulum）"
    ],
    "a": 2,
-   "exp": "✅ (C) 編號 5 的實線為髖臼頂（此敘述最不適當）：依 Judet 與 Letournel 提出的六條標準線，其排列順序中該編號對應的並非髖臼頂；髖臼頂（acetabular roof／sourcil）是承重面的緻密骨線，與髂恥線、髂坐線、淚滴、髖臼前唇與後唇並列為六條線之一，本題以編號錯置作為錯誤選項。\n❌ (A) 髂恥線自坐骨大切跡向恥骨結節延伸：正確，代表前柱。\n❌ (B) 髂坐線由方形區後側構成：正確，代表後柱。\n❌ (D) 編號 6 的虛線為髖臼後唇邊緣：正確，後唇線位於前唇線的外側。\n📚 出處：Judet R, Letournel E《Fractures of the Acetabulum: Classification and Surgical Approaches》, J Bone Joint Surg Am 1964；Rockwood & Green《Fractures in Adults》第 9 版髖臼骨折章。"
+   "exp": "✅ (C) 編號 5 的實線為髖臼頂（此敘述最不適當）：依 Judet 與 Letournel 提出的六條標準線，其排列順序中該編號對應的並非髖臼頂；髖臼頂（acetabular roof／sourcil）是承重面的緻密骨線，與髂恥線、髂坐線、淚滴、髖臼前唇與後唇並列為六條線之一，本題以編號錯置作為錯誤選項。\n❌ (A) 髂恥線自坐骨大切跡向恥骨結節延伸：正確，代表前柱。\n❌ (B) 髂坐線由方形區後側構成：正確，代表後柱。\n❌ (D) 編號 6 的虛線為髖臼後唇邊緣：正確，後唇線位於前唇線的外側。\n📚 出處：Judet R, Letournel E《Fractures of the Acetabulum: Classification and Surgical Approaches》, J Bone Joint Surg Am 1964；Rockwood & Green《Fractures in Adults》第 9 版髖臼骨折章。",
+   "fig": "img/q/115070_302_0103_57.webp"
   },
   {
    "n": 58,
@@ -1023,7 +1026,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med5'] = {
     "這類病患大部分都需要緊急開刀"
    ],
    "a": 2,
-   "exp": "✅ (C) 這類病患未治療前，肩部無法做出外轉的動作：影像顯示的是「後脫臼」——典型表現為手臂固定於內收內轉姿勢、外轉完全受限，理學檢查上這正是最具特徵的發現（也是常被忽略而延遲診斷的原因）。\n❌ (A) 這是盂肱關節最常見的脫臼：最常見的是「前脫臼」（約占 95%），後脫臼僅約 2～4%。\n❌ (B) 肩盂前部比後部更容易受損：後脫臼傷及的是肩盂「後緣」與肱骨頭前內側（反向 Hill-Sachs 病灶）。\n❌ (D) 大部分都需要緊急開刀：多數可先行閉鎖性復位並固定於外轉位；手術保留給復位失敗、肱骨頭缺損過大或合併骨折者。\n📚 出處：Rockwood & Green《Fractures in Adults》第 9 版，肩關節脫臼章；Rockwood《The Shoulder》第 5 版。"
+   "exp": "✅ (C) 這類病患未治療前，肩部無法做出外轉的動作：影像顯示的是「後脫臼」——典型表現為手臂固定於內收內轉姿勢、外轉完全受限，理學檢查上這正是最具特徵的發現（也是常被忽略而延遲診斷的原因）。\n❌ (A) 這是盂肱關節最常見的脫臼：最常見的是「前脫臼」（約占 95%），後脫臼僅約 2～4%。\n❌ (B) 肩盂前部比後部更容易受損：後脫臼傷及的是肩盂「後緣」與肱骨頭前內側（反向 Hill-Sachs 病灶）。\n❌ (D) 大部分都需要緊急開刀：多數可先行閉鎖性復位並固定於外轉位；手術保留給復位失敗、肱骨頭缺損過大或合併骨折者。\n📚 出處：Rockwood & Green《Fractures in Adults》第 9 版，肩關節脫臼章；Rockwood《The Shoulder》第 5 版。",
+   "fig": "img/q/115070_302_0103_72.webp"
   },
   {
    "n": 73,
@@ -1037,7 +1041,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med5'] = {
     "泌尿上皮細胞癌（urothelial cell carcinoma）"
    ],
    "a": 0,
-   "exp": "✅ (A) 腎髓質鈣化症：腹部平片顯示雙側腎臟錐體（髓質）區呈現對稱、瀰漫的簇狀鈣化影，是腎髓質鈣化症的典型影像；常見病因包括腎小管酸中毒第一型、副甲狀腺功能亢進與髓質海綿腎，後者常以無痛性血尿或反覆結石表現。\n❌ (B) 腎水腫：腎盂腎盞擴張在平片上無法直接顯示，須靠超音波或電腦斷層診斷。\n❌ (C) 急性腎結核：影像特徵為腎實質破壞、空洞與後期的「油灰腎」不規則鈣化，且應有全身性結核症狀與無菌性膿尿。\n❌ (D) 泌尿上皮細胞癌：以充盈缺損或軟組織腫塊表現，一般不呈現雙側對稱的髓質鈣化。\n📚 出處：Campbell-Walsh-Wein《Urology》第 12 版，腎鈣質沉著症與髓質海綿腎章；Brant & Helms《Fundamentals of Diagnostic Radiology》第 5 版。"
+   "exp": "✅ (A) 腎髓質鈣化症：腹部平片顯示雙側腎臟錐體（髓質）區呈現對稱、瀰漫的簇狀鈣化影，是腎髓質鈣化症的典型影像；常見病因包括腎小管酸中毒第一型、副甲狀腺功能亢進與髓質海綿腎，後者常以無痛性血尿或反覆結石表現。\n❌ (B) 腎水腫：腎盂腎盞擴張在平片上無法直接顯示，須靠超音波或電腦斷層診斷。\n❌ (C) 急性腎結核：影像特徵為腎實質破壞、空洞與後期的「油灰腎」不規則鈣化，且應有全身性結核症狀與無菌性膿尿。\n❌ (D) 泌尿上皮細胞癌：以充盈缺損或軟組織腫塊表現，一般不呈現雙側對稱的髓質鈣化。\n📚 出處：Campbell-Walsh-Wein《Urology》第 12 版，腎鈣質沉著症與髓質海綿腎章；Brant & Helms《Fundamentals of Diagnostic Radiology》第 5 版。",
+   "fig": "img/q/115070_302_0103_73.webp"
   },
   {
    "n": 74,
@@ -1051,7 +1056,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med5'] = {
     "神經源性腫瘤（neurogenic tumor）"
    ],
    "a": 1,
-   "exp": "✅ (B) 畸胎瘤：年輕女性、前縱膈腔腫瘤，電腦斷層上呈現同時含有「脂肪、液體與鈣化」的異質性病灶，是成熟型畸胎瘤的診斷性表現（所謂前縱膈四大 T 之一）。\n❌ (A) 主動脈剝離：應見內膜片與真假腔，且好發於高血壓或結締組織疾病者，臨床以撕裂性胸痛表現。\n❌ (C) 肺癌：24 歲女性極為罕見，且病灶應位於肺實質而非前縱膈腔。\n❌ (D) 神經源性腫瘤：好發於「後」縱膈腔的脊椎旁溝，且不會含有脂肪與牙齒樣鈣化。\n📚 出處：Sabiston《Textbook of Surgery》第 21 版，縱膈腔腫瘤章；Brant & Helms《Fundamentals of Diagnostic Radiology》第 5 版。"
+   "exp": "✅ (B) 畸胎瘤：年輕女性、前縱膈腔腫瘤，電腦斷層上呈現同時含有「脂肪、液體與鈣化」的異質性病灶，是成熟型畸胎瘤的診斷性表現（所謂前縱膈四大 T 之一）。\n❌ (A) 主動脈剝離：應見內膜片與真假腔，且好發於高血壓或結締組織疾病者，臨床以撕裂性胸痛表現。\n❌ (C) 肺癌：24 歲女性極為罕見，且病灶應位於肺實質而非前縱膈腔。\n❌ (D) 神經源性腫瘤：好發於「後」縱膈腔的脊椎旁溝，且不會含有脂肪與牙齒樣鈣化。\n📚 出處：Sabiston《Textbook of Surgery》第 21 版，縱膈腔腫瘤章；Brant & Helms《Fundamentals of Diagnostic Radiology》第 5 版。",
+   "fig": "img/q/115070_302_0103_74.webp"
   },
   {
    "n": 75,

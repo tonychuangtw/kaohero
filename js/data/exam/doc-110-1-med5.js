@@ -461,7 +461,8 @@ window.APP_EXAM_PAPERS['doc-110-1-med5'] = {
     "將不慎切除的膽管②清除乾淨，重新橋接回原處（①-②-③銜接），並由此段膽管②放置T型管作為支架"
    ],
    "a": 2,
-   "exp": "✅ (C) 總膽管被切掉 3 公分屬於重大膽道損傷、兩端無法無張力吻合；標準處置是把近端（肝側）膽管修整乾淨後做 Roux-en-Y 肝管空腸吻合，遠端斷端縫合關閉——這是長期通暢率最好的重建方式。\n❌ (A) 缺損 3 公分做端對端吻合必然有張力，加上膽管血流是縱向供應，術後狹窄與滲漏率極高。\n❌ (B) 同樣是端對端吻合，T 型管的放置位置改變並不能解決張力與缺血的根本問題。\n❌ (D) 已被電燒切除的那段膽管組織早已失去活性，不可能「重新橋接回原處」。\n📚 出處：Strasberg SM, et al. An analysis of the problem of biliary injury during laparoscopic cholecystectomy. J Am Coll Surg 1995;180:101；Sabiston Textbook of Surgery, 21st ed., Biliary System。"
+   "exp": "✅ (C) 總膽管被切掉 3 公分屬於重大膽道損傷、兩端無法無張力吻合；標準處置是把近端（肝側）膽管修整乾淨後做 Roux-en-Y 肝管空腸吻合，遠端斷端縫合關閉——這是長期通暢率最好的重建方式。\n❌ (A) 缺損 3 公分做端對端吻合必然有張力，加上膽管血流是縱向供應，術後狹窄與滲漏率極高。\n❌ (B) 同樣是端對端吻合，T 型管的放置位置改變並不能解決張力與缺血的根本問題。\n❌ (D) 已被電燒切除的那段膽管組織早已失去活性，不可能「重新橋接回原處」。\n📚 出處：Strasberg SM, et al. An analysis of the problem of biliary injury during laparoscopic cholecystectomy. J Am Coll Surg 1995;180:101；Sabiston Textbook of Surgery, 21st ed., Biliary System。",
+   "fig": "img/q/110020_302_33_32.webp"
   },
   {
    "n": 33,
@@ -1021,7 +1022,8 @@ window.APP_EXAM_PAPERS['doc-110-1-med5'] = {
     "renal angiomyolipoma"
    ],
    "a": 3,
-   "exp": "✅ (D) 電腦斷層上腎臟腫瘤內出現明確的「脂肪密度」（CT 值為負），幾乎就是血管肌肉脂肪瘤的診斷；它是良性的錯構瘤，好發於中年女性，若合併多發性雙側病灶要想到結節硬化症。\n❌ (A) 腎細胞癌的典型是明顯強化且會洗脫（wash-out）的實質腫瘤，含有肉眼可見脂肪的極為罕見。\n❌ (B) 腎淋巴瘤多為兩側、多發、強化程度低的浸潤性病灶，且常合併後腹腔淋巴結腫大。\n❌ (C) 腎尿路上皮癌長在集尿系統內，表現為腎盂內的充盈缺損，不是含脂肪的實質腫塊。\n📚 出處：Brant and Helms' Fundamentals of Diagnostic Radiology, 5th ed., Renal masses；Campbell-Walsh-Wein Urology, 12th ed., Benign Renal Tumors。"
+   "exp": "✅ (D) 電腦斷層上腎臟腫瘤內出現明確的「脂肪密度」（CT 值為負），幾乎就是血管肌肉脂肪瘤的診斷；它是良性的錯構瘤，好發於中年女性，若合併多發性雙側病灶要想到結節硬化症。\n❌ (A) 腎細胞癌的典型是明顯強化且會洗脫（wash-out）的實質腫瘤，含有肉眼可見脂肪的極為罕見。\n❌ (B) 腎淋巴瘤多為兩側、多發、強化程度低的浸潤性病灶，且常合併後腹腔淋巴結腫大。\n❌ (C) 腎尿路上皮癌長在集尿系統內，表現為腎盂內的充盈缺損，不是含脂肪的實質腫塊。\n📚 出處：Brant and Helms' Fundamentals of Diagnostic Radiology, 5th ed., Renal masses；Campbell-Walsh-Wein Urology, 12th ed., Benign Renal Tumors。",
+   "fig": "img/q/110020_302_33_72.webp"
   },
   {
    "n": 73,
@@ -1035,7 +1037,8 @@ window.APP_EXAM_PAPERS['doc-110-1-med5'] = {
     "DeBakey第三型主動脈剝離（DeBakey Type III aortic dissection）"
    ],
    "a": 0,
-   "exp": "✅ (A) 影像顯示升主動脈壁呈現新月形的高密度增厚，管腔內沒有內膜瓣或雙腔——這是主動脈壁內血腫；病灶位於升主動脈即屬 Stanford A 型，處置原則與 A 型剝離相同，需要緊急手術。\n❌ (B) B 型的定義是病灶「不」侵犯升主動脈，與影像不符。\n❌ (C) 主動脈剝離必須看到內膜瓣分隔真假腔，本例沒有；且位置也在升主動脈。\n❌ (D) DeBakey 第三型等同 Stanford B 型（起源於降主動脈），位置不符。\n📚 出處：ACC/AHA《Guideline for the Diagnosis and Management of Aortic Disease》(2022)（acute aortic syndromes）；Braunwald's Heart Disease, 12th ed.。"
+   "exp": "✅ (A) 影像顯示升主動脈壁呈現新月形的高密度增厚，管腔內沒有內膜瓣或雙腔——這是主動脈壁內血腫；病灶位於升主動脈即屬 Stanford A 型，處置原則與 A 型剝離相同，需要緊急手術。\n❌ (B) B 型的定義是病灶「不」侵犯升主動脈，與影像不符。\n❌ (C) 主動脈剝離必須看到內膜瓣分隔真假腔，本例沒有；且位置也在升主動脈。\n❌ (D) DeBakey 第三型等同 Stanford B 型（起源於降主動脈），位置不符。\n📚 出處：ACC/AHA《Guideline for the Diagnosis and Management of Aortic Disease》(2022)（acute aortic syndromes）；Braunwald's Heart Disease, 12th ed.。",
+   "fig": "img/q/110020_302_33_73.webp"
   },
   {
    "n": 74,
@@ -1049,7 +1052,8 @@ window.APP_EXAM_PAPERS['doc-110-1-med5'] = {
     "eosinophilic granuloma"
    ],
    "a": 0,
-   "exp": "✅ (A) 影像顯示股骨近端界線清楚、呈「毛玻璃樣（ground-glass）」的髓腔內病灶並使骨皮質變薄——這是纖維性骨發育不良的典型表現；病灶造成骨質強度下降，因此病人在負重或搬重物時疼痛。\n❌ (B) 軟骨母細胞瘤好發於長骨的「骨骺」，呈溶骨性伴周邊硬化與點狀鈣化，位置與型態都不符。\n❌ (C) 骨肉瘤影像特徵是骨破壞、Codman 三角與日光放射狀骨膜反應，並常有軟組織腫塊，臨床上疼痛也遠比本例劇烈。\n❌ (D) 嗜伊紅性肉芽腫好發於兒童與青少年，多為邊緣清楚的溶骨性病灶（顱骨呈穿鑿狀），不呈毛玻璃樣。\n📚 出處：Brant and Helms' Fundamentals of Diagnostic Radiology, 5th ed., Benign Bone Lesions（fibrous dysplasia 的 ground-glass matrix）；WHO Classification of Soft Tissue and Bone Tumours, 5th ed.。"
+   "exp": "✅ (A) 影像顯示股骨近端界線清楚、呈「毛玻璃樣（ground-glass）」的髓腔內病灶並使骨皮質變薄——這是纖維性骨發育不良的典型表現；病灶造成骨質強度下降，因此病人在負重或搬重物時疼痛。\n❌ (B) 軟骨母細胞瘤好發於長骨的「骨骺」，呈溶骨性伴周邊硬化與點狀鈣化，位置與型態都不符。\n❌ (C) 骨肉瘤影像特徵是骨破壞、Codman 三角與日光放射狀骨膜反應，並常有軟組織腫塊，臨床上疼痛也遠比本例劇烈。\n❌ (D) 嗜伊紅性肉芽腫好發於兒童與青少年，多為邊緣清楚的溶骨性病灶（顱骨呈穿鑿狀），不呈毛玻璃樣。\n📚 出處：Brant and Helms' Fundamentals of Diagnostic Radiology, 5th ed., Benign Bone Lesions（fibrous dysplasia 的 ground-glass matrix）；WHO Classification of Soft Tissue and Bone Tumours, 5th ed.。",
+   "fig": "img/q/110020_302_33_74.webp"
   },
   {
    "n": 75,

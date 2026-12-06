@@ -427,7 +427,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med4'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "一位 6 歲女童持續發燒、咳嗽 8 天，因為突然意識不清並有持續 16 分鐘的全身性抽搐住院。住院時 雙側呼吸音有細囉音（fine crackles），頸部與大腿有境界不清的紅色丘疹如圖一所示，胸部X光如圖 二所示。周邊血液白血球計數 12,100/mm3（segment 76%；lymphocyte 15%；monocyte 9%）。腦脊 髓液protein 145.2 mg/dL，glucose 82 mg/dL（blood sugar 102 mg/dL），白血球 14/mm3（mononuclear cell:polymorphonuclear cell = 12:2），腦部電腦斷層影像無明顯異常，下列那一種病原的可能性最高？ 圖一 圖二",
+   "q": "一位 6 歲女童持續發燒、咳嗽 8 天，因為突然意識不清並有持續 16 分鐘的全身性抽搐住院。住院時 雙側呼吸音有細囉音（fine crackles），頸部與大腿有境界不清的紅色丘疹如圖一所示，胸部X光如圖 二所示。周邊血液白血球計數 12,100/mm3（segment 76%；lymphocyte 15%；monocyte 9%）。腦脊 髓液protein 145.2 mg/dL，glucose 82 mg/dL（blood sugar 102 mg/dL），白血球 14/mm3（mononuclear cell:polymorphonuclear cell = 12:2），腦部電腦斷層影像無明顯異常，下列那一種病原的可能性最高？",
    "o": [
     "Japanese encephalitis virus",
     "Salmonella typhi",
@@ -435,7 +435,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med4'] = {
     "Mycoplasma pneumoniae"
    ],
    "a": 3,
-   "exp": "✅ (D) 學齡兒童持續咳嗽發燒（非典型肺炎的胸部 X 光表現）、皮膚出現紅色斑丘疹，加上腦脊髓液呈現「蛋白高、糖正常、單核球為主」的無菌性腦膜腦炎——這是黴漿菌感染合併中樞神經併發症的典型組合。\n❌ (A) 日本腦炎有明確的流行季節與蚊媒暴露，且不會有這樣的肺炎表現。\n❌ (B) 傷寒沙門氏菌造成的是持續高燒、玫瑰疹與腹部症狀，腦脊髓液通常正常。\n❌ (C) 肺炎鏈球菌腦膜炎的腦脊髓液是「糖低、蛋白高、嗜中性球為主」。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Mycoplasma pneumoniae: extrapulmonary manifestations）。"
+   "exp": "✅ (D) 學齡兒童持續咳嗽發燒（非典型肺炎的胸部 X 光表現）、皮膚出現紅色斑丘疹，加上腦脊髓液呈現「蛋白高、糖正常、單核球為主」的無菌性腦膜腦炎——這是黴漿菌感染合併中樞神經併發症的典型組合。\n❌ (A) 日本腦炎有明確的流行季節與蚊媒暴露，且不會有這樣的肺炎表現。\n❌ (B) 傷寒沙門氏菌造成的是持續高燒、玫瑰疹與腹部症狀，腦脊髓液通常正常。\n❌ (C) 肺炎鏈球菌腦膜炎的腦脊髓液是「糖低、蛋白高、嗜中性球為主」。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Mycoplasma pneumoniae: extrapulmonary manifestations）。",
+   "fig": "img/q/102030_102_0104_30.webp"
   },
   {
    "n": 31,
@@ -449,7 +450,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med4'] = {
     "尿液抗原檢測"
    ],
    "a": 1,
-   "exp": "✅ (B) 黴漿菌沒有細胞壁、培養困難且耗時數週——臨床診斷主要靠「血清抗體」（IgM 或急性期與恢復期抗體效價上升四倍），或以聚合酶連鎖反應偵測。\n❌ (A) 黴漿菌不會在血液培養中生長。\n❌ (C) 腦脊髓液培養同樣培養不出黴漿菌。\n❌ (D) 尿液抗原檢測用於肺炎鏈球菌與退伍軍人菌。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Diagnosis of M. pneumoniae infection）。"
+   "exp": "✅ (B) 黴漿菌沒有細胞壁、培養困難且耗時數週——臨床診斷主要靠「血清抗體」（IgM 或急性期與恢復期抗體效價上升四倍），或以聚合酶連鎖反應偵測。\n❌ (A) 黴漿菌不會在血液培養中生長。\n❌ (C) 腦脊髓液培養同樣培養不出黴漿菌。\n❌ (D) 尿液抗原檢測用於肺炎鏈球菌與退伍軍人菌。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Diagnosis of M. pneumoniae infection）。",
+   "fig": "img/q/102030_102_0104_30.webp"
   },
   {
    "n": 32,
@@ -463,7 +465,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med4'] = {
     "Bone marrow biopsy"
    ],
    "a": 0,
-   "exp": "✅ (A) 3 個月大嬰兒、咳嗽後出現喘鳴、粗囉音與肋下凹陷，胸部 X 光呈過度充氣與間質浸潤——這是細支氣管炎，最常見的病原是呼吸道融合病毒，鼻咽抗原快篩即可診斷。\n❌ (B) 黴漿菌好發於學齡兒童與青少年，不是三個月大嬰兒。\n❌ (C) 香草扁桃酸用於神經母細胞瘤的診斷。\n❌ (D) 骨髓切片與此臨床表現無關。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Bronchiolitis）。"
+   "exp": "✅ (A) 3 個月大嬰兒、咳嗽後出現喘鳴、粗囉音與肋下凹陷，胸部 X 光呈過度充氣與間質浸潤——這是細支氣管炎，最常見的病原是呼吸道融合病毒，鼻咽抗原快篩即可診斷。\n❌ (B) 黴漿菌好發於學齡兒童與青少年，不是三個月大嬰兒。\n❌ (C) 香草扁桃酸用於神經母細胞瘤的診斷。\n❌ (D) 骨髓切片與此臨床表現無關。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Bronchiolitis）。",
+   "fig": "img/q/102030_102_0104_32.webp"
   },
   {
    "n": 33,
@@ -477,7 +480,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med4'] = {
     "膀胱鏡檢查（cystoscope）"
    ],
    "a": 1,
-   "exp": "✅ (B) 3 個月大女嬰的發燒性泌尿道感染，核醫掃描已顯示腎皮質受損（急性腎盂腎炎或疤痕）——下一步應做「排尿性膀胱尿道攝影」以評估有無膀胱輸尿管逆流（決定是否需預防性抗生素與後續處置）。\n❌ (A) 靜脈腎盂攝影輻射高且已被超音波與核醫取代。\n❌ (C) 電腦斷層輻射量大，不是嬰幼兒的常規檢查。\n❌ (D) 膀胱鏡屬侵入性，且無法評估逆流。\n📚 出處：AAP Clinical Practice Guideline: UTI in Febrile Infants；Nelson, 21st ed.。"
+   "exp": "✅ (B) 3 個月大女嬰的發燒性泌尿道感染，核醫掃描已顯示腎皮質受損（急性腎盂腎炎或疤痕）——下一步應做「排尿性膀胱尿道攝影」以評估有無膀胱輸尿管逆流（決定是否需預防性抗生素與後續處置）。\n❌ (A) 靜脈腎盂攝影輻射高且已被超音波與核醫取代。\n❌ (C) 電腦斷層輻射量大，不是嬰幼兒的常規檢查。\n❌ (D) 膀胱鏡屬侵入性，且無法評估逆流。\n📚 出處：AAP Clinical Practice Guideline: UTI in Febrile Infants；Nelson, 21st ed.。",
+   "fig": "img/q/102030_102_0104_33.webp"
   },
   {
    "n": 34,
@@ -491,13 +495,14 @@ window.APP_EXAM_PAPERS['doc-102-1-med4'] = {
     "使用抗病毒藥物如 acyclovir，須注意腎功能"
    ],
    "a": 2,
-   "exp": "✅ (C) 錯誤：帶狀疱疹是病人「自己體內」潛伏的水痘帶狀疱疹病毒再活化，不是被隔壁床急性傳染來的——接觸他人的水疱液只會讓「沒得過水痘的人」得到水痘。\n❌ (A) 正確：帶狀疱疹的前提是曾感染過水痘（或接種過活性疫苗）。\n❌ (B) 正確：疱疹後神經痛（尤其老年人）可持續數月至數年。\n❌ (D) 正確：acyclovir 主要經腎臟排除，腎功能不良者需調整劑量以免神經毒性。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.；Harrison's, 21st ed.（Herpes zoster）。"
+   "exp": "✅ (C) 錯誤：帶狀疱疹是病人「自己體內」潛伏的水痘帶狀疱疹病毒再活化，不是被隔壁床急性傳染來的——接觸他人的水疱液只會讓「沒得過水痘的人」得到水痘。\n❌ (A) 正確：帶狀疱疹的前提是曾感染過水痘（或接種過活性疫苗）。\n❌ (B) 正確：疱疹後神經痛（尤其老年人）可持續數月至數年。\n❌ (D) 正確：acyclovir 主要經腎臟排除，腎功能不良者需調整劑量以免神經毒性。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.；Harrison's, 21st ed.（Herpes zoster）。",
+   "fig": "img/q/102030_102_0104_34.webp"
   },
   {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "一位 30 歲男性，職業為農，大腿處皮膚出現病灶有 5 年之久，如圖一。皮膚病理切片 H&E 染色， 如圖二。此患者的正確診斷為： 圖一 圖二",
+   "q": "一位 30 歲男性，職業為農，大腿處皮膚出現病灶有 5 年之久，如圖一。皮膚病理切片 H&E 染色， 如圖二。此患者的正確診斷為：",
    "o": [
     "foreign body granuloma",
     "tuberculosis verrucosa cutis",
@@ -505,7 +510,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med4'] = {
     "sporotrichosis"
    ],
    "a": 2,
-   "exp": "✅ (C) 農夫下肢長達五年的疣狀增生斑塊，病理在表皮或真皮中看到棕色厚壁的「硬殼小體」（銅板樣細胞）——這是著色芽生菌病（黑色黴菌經外傷植入皮膚所致）。\n❌ (A) 異物肉芽腫的病理可見異物與巨細胞，無硬殼小體。\n❌ (B) 疣狀皮膚結核的病理是結核性肉芽腫，並可找到耐酸菌。\n❌ (D) 孢子絲菌病典型是沿淋巴管排列的結節鏈，病理不易看到菌體。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Chromoblastomycosis: sclerotic bodies）。"
+   "exp": "✅ (C) 農夫下肢長達五年的疣狀增生斑塊，病理在表皮或真皮中看到棕色厚壁的「硬殼小體」（銅板樣細胞）——這是著色芽生菌病（黑色黴菌經外傷植入皮膚所致）。\n❌ (A) 異物肉芽腫的病理可見異物與巨細胞，無硬殼小體。\n❌ (B) 疣狀皮膚結核的病理是結核性肉芽腫，並可找到耐酸菌。\n❌ (D) 孢子絲菌病典型是沿淋巴管排列的結節鏈，病理不易看到菌體。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Chromoblastomycosis: sclerotic bodies）。",
+   "fig": "img/q/102030_102_0104_35.webp"
   },
   {
    "n": 36,
@@ -519,13 +525,14 @@ window.APP_EXAM_PAPERS['doc-102-1-med4'] = {
     "口服 itraconazole 三個月是極為有效的標準治療"
    ],
    "a": 3,
-   "exp": "✅ (D) 錯誤：著色芽生菌病是出了名的「難治」——即使口服 itraconazole 也需持續 6–12 個月以上，且復發率高，三個月療程遠遠不夠。\n❌ (A) 正確：免疫狀態影響病灶進展速度與治療反應。\n❌ (B) 正確：長期慢性角化病灶有轉變為鱗狀細胞癌的風險。\n❌ (C) 正確：局部熱療（黴菌不耐熱）是有效的輔助治療。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Chromoblastomycosis: treatment）。"
+   "exp": "✅ (D) 錯誤：著色芽生菌病是出了名的「難治」——即使口服 itraconazole 也需持續 6–12 個月以上，且復發率高，三個月療程遠遠不夠。\n❌ (A) 正確：免疫狀態影響病灶進展速度與治療反應。\n❌ (B) 正確：長期慢性角化病灶有轉變為鱗狀細胞癌的風險。\n❌ (C) 正確：局部熱療（黴菌不耐熱）是有效的輔助治療。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Chromoblastomycosis: treatment）。",
+   "fig": "img/q/102030_102_0104_35.webp"
   },
   {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "一位 20 歲男性，為 HIV 帶原者，自一年前陸續在臉上及軀幹長出多個如圖 A 的無症狀紫色至褐色 的皮膚結節，皮膚切片如圖 B，可見許多紡錘狀細胞（spindle cell）增生，及許多類似血管腔的構造。 Polymerase chain reaction（PCR）發現病變有 human herpes virus 8（HHV-8）的 DNA。最可能的診斷 為： 圖B圖A",
+   "q": "一位 20 歲男性，為 HIV 帶原者，自一年前陸續在臉上及軀幹長出多個如圖 A 的無症狀紫色至褐色 的皮膚結節，皮膚切片如圖 B，可見許多紡錘狀細胞（spindle cell）增生，及許多類似血管腔的構造。 Polymerase chain reaction（PCR）發現病變有 human herpes virus 8（HHV-8）的 DNA。最可能的診斷 為：",
    "o": [
     "黑色素細胞瘤（melanoma）",
     "微血管性血管瘤（capillary hemangioma）",
@@ -533,7 +540,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med4'] = {
     "基底細胞瘤（basal cell carcinoma）"
    ],
    "a": 2,
-   "exp": "✅ (C) 人類免疫缺乏病毒帶原者出現多發性紫褐色皮膚結節，病理為梭形細胞增生並形成不規則血管腔隙，且驗出第八型人類疱疹病毒——這是卡波西氏肉瘤（愛滋病的指標性疾病）。\n❌ (A) 黑色素細胞瘤是不對稱、邊界不規則的色素病灶，病理可見異型黑色素細胞。\n❌ (B) 微血管性血管瘤是良性、單一且不會多發於愛滋病人身上。\n❌ (D) 基底細胞癌好發於日曬處的老年人，病理是柵欄狀排列的基底樣細胞。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Kaposi sarcoma and HHV-8）。"
+   "exp": "✅ (C) 人類免疫缺乏病毒帶原者出現多發性紫褐色皮膚結節，病理為梭形細胞增生並形成不規則血管腔隙，且驗出第八型人類疱疹病毒——這是卡波西氏肉瘤（愛滋病的指標性疾病）。\n❌ (A) 黑色素細胞瘤是不對稱、邊界不規則的色素病灶，病理可見異型黑色素細胞。\n❌ (B) 微血管性血管瘤是良性、單一且不會多發於愛滋病人身上。\n❌ (D) 基底細胞癌好發於日曬處的老年人，病理是柵欄狀排列的基底樣細胞。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Kaposi sarcoma and HHV-8）。",
+   "fig": "img/q/102030_102_0104_37.webp"
   },
   {
    "n": 38,
@@ -547,13 +555,14 @@ window.APP_EXAM_PAPERS['doc-102-1-med4'] = {
     "neurofibromatosis"
    ],
    "a": 2,
-   "exp": "✅ (C) 圖中臉部（鼻唇溝周圍）對稱分布的紅色小丘疹（血管纖維瘤），以及可能合併的鯊魚皮斑與甲周纖維瘤——這是結節性硬化症的皮膚表現。\n❌ (A) 多發性硬化症沒有特徵性的皮膚病灶。\n❌ (B) 全身性硬化症的皮膚是變硬、緊繃、面具臉與手指硬化。\n❌ (D) 神經纖維瘤症的皮膚是咖啡牛奶斑與柔軟可壓入的神經纖維瘤。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Tuberous sclerosis: facial angiofibroma）。"
+   "exp": "✅ (C) 圖中臉部（鼻唇溝周圍）對稱分布的紅色小丘疹（血管纖維瘤），以及可能合併的鯊魚皮斑與甲周纖維瘤——這是結節性硬化症的皮膚表現。\n❌ (A) 多發性硬化症沒有特徵性的皮膚病灶。\n❌ (B) 全身性硬化症的皮膚是變硬、緊繃、面具臉與手指硬化。\n❌ (D) 神經纖維瘤症的皮膚是咖啡牛奶斑與柔軟可壓入的神經纖維瘤。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Tuberous sclerosis: facial angiofibroma）。",
+   "fig": "img/q/102030_102_0104_38.webp"
   },
   {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "一位 65 歲男性，自六個月前在頭部、軀幹、四肢出現許多如圖 A、B 的紅色斑塊，合併糜爛（erosion）、 痂皮（crust）、脫屑，口腔內並無病變，皮膚切片如圖 C，直接免疫螢光檢查，發現 IgG 在表皮細 胞間沈積如圖 D，此患者最可能的診斷為： 圖A 圖B 圖C 圖D",
+   "q": "一位 65 歲男性，自六個月前在頭部、軀幹、四肢出現許多如圖 A、B 的紅色斑塊，合併糜爛（erosion）、 痂皮（crust）、脫屑，口腔內並無病變，皮膚切片如圖 C，直接免疫螢光檢查，發現 IgG 在表皮細 胞間沈積如圖 D，此患者最可能的診斷為：",
    "o": [
     "疱疹樣皮膚炎（dermatitis herpetiformis）",
     "尋常性天疱瘡（pemphigus vulgaris）",
@@ -561,7 +570,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med4'] = {
     "落葉性天疱瘡（pemphigus foliaceus）"
    ],
    "a": 3,
-   "exp": "✅ (D) 免疫螢光顯示免疫球蛋白 G 沉積在「表皮細胞之間」（魚網狀）＝天疱瘡；而病灶只有淺表的紅斑、糜爛與結痂、水疱不明顯，且「口腔沒有病變」——這是落葉型天疱瘡。\n❌ (A) 疱疹樣皮膚炎是免疫球蛋白 A 在真皮乳頭呈顆粒狀沉積。\n❌ (B) 尋常性天疱瘡幾乎都會有口腔黏膜潰瘍（常為首發症狀）。\n❌ (C) 類天疱瘡的免疫螢光沿基底膜帶呈線狀，且水疱厚實張力大。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Pemphigus foliaceus）。"
+   "exp": "✅ (D) 免疫螢光顯示免疫球蛋白 G 沉積在「表皮細胞之間」（魚網狀）＝天疱瘡；而病灶只有淺表的紅斑、糜爛與結痂、水疱不明顯，且「口腔沒有病變」——這是落葉型天疱瘡。\n❌ (A) 疱疹樣皮膚炎是免疫球蛋白 A 在真皮乳頭呈顆粒狀沉積。\n❌ (B) 尋常性天疱瘡幾乎都會有口腔黏膜潰瘍（常為首發症狀）。\n❌ (C) 類天疱瘡的免疫螢光沿基底膜帶呈線狀，且水疱厚實張力大。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Pemphigus foliaceus）。",
+   "fig": "img/q/102030_102_0104_39.webp"
   },
   {
    "n": 40,
@@ -575,7 +585,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med4'] = {
     "keratin 5"
    ],
    "a": 1,
-   "exp": "✅ (B) 落葉型天疱瘡的自體抗體攻擊的是「橋粒芯蛋白第一型」（desmoglein 1）——它分布於表皮淺層（顆粒層）而黏膜幾乎沒有，這正好解釋了病灶淺表且不侵犯口腔的臨床特徵。\n❌ (A) BP180 是類天疱瘡的抗原（位於基底膜帶）。\n❌ (C) 橋粒芯蛋白第三型是尋常性天疱瘡的抗原（分布於黏膜與表皮深層）。\n❌ (D) 角蛋白 5 突變造成的是單純型表皮鬆解水疱症（遺傳性，非自體免疫）。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Desmoglein compensation theory）。"
+   "exp": "✅ (B) 落葉型天疱瘡的自體抗體攻擊的是「橋粒芯蛋白第一型」（desmoglein 1）——它分布於表皮淺層（顆粒層）而黏膜幾乎沒有，這正好解釋了病灶淺表且不侵犯口腔的臨床特徵。\n❌ (A) BP180 是類天疱瘡的抗原（位於基底膜帶）。\n❌ (C) 橋粒芯蛋白第三型是尋常性天疱瘡的抗原（分布於黏膜與表皮深層）。\n❌ (D) 角蛋白 5 突變造成的是單純型表皮鬆解水疱症（遺傳性，非自體免疫）。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Desmoglein compensation theory）。",
+   "fig": "img/q/102030_102_0104_39.webp"
   },
   {
    "n": 41,
@@ -589,7 +600,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med4'] = {
     "脈衝光治療（intense pulse light therapy）"
    ],
    "a": 3,
-   "exp": "✅ (D) 最不適當：脈衝光是用來破壞色素與血管病灶（治療斑點、血管擴張）——對「已經失去黑色素細胞」的白斑不但無效，還可能因光熱傷害誘發寇布納現象使病灶擴大。\n❌ (A) 適當：窄波段紫外線 B 是中重度白斑的第一線光療。\n❌ (B) 適當：光化學療法也是傳統的有效治療。\n❌ (C) 適當：局部類固醇（或鈣調磷酸酶抑制劑）用於侷限型病灶。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Vitiligo: treatment）。"
+   "exp": "✅ (D) 最不適當：脈衝光是用來破壞色素與血管病灶（治療斑點、血管擴張）——對「已經失去黑色素細胞」的白斑不但無效，還可能因光熱傷害誘發寇布納現象使病灶擴大。\n❌ (A) 適當：窄波段紫外線 B 是中重度白斑的第一線光療。\n❌ (B) 適當：光化學療法也是傳統的有效治療。\n❌ (C) 適當：局部類固醇（或鈣調磷酸酶抑制劑）用於侷限型病灶。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Vitiligo: treatment）。",
+   "fig": "img/q/102030_102_0104_41.webp"
   },
   {
    "n": 42,
@@ -603,7 +615,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med4'] = {
     "對磨疹（intertrigo）"
    ],
    "a": 2,
-   "exp": "✅ (C) 家族三代都有、好發於腋下與腹股溝等皺褶處、夏天流汗時惡化的反覆糜爛與浸潤——這是海利-海利氏症（家族性良性慢性天疱瘡，ATP2C1 基因缺陷，體染色體顯性），病理可見表皮全層的棘層鬆解（如同倒塌的磚牆）。\n❌ (A) 天疱瘡是自體免疫疾病，不會有三代家族史。\n❌ (B) 類天疱瘡好發於老年人，是張力性大水疱。\n❌ (D) 對磨疹是單純的摩擦與念珠菌感染，不會有家族史與棘層鬆解的病理。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Hailey-Hailey disease）。"
+   "exp": "✅ (C) 家族三代都有、好發於腋下與腹股溝等皺褶處、夏天流汗時惡化的反覆糜爛與浸潤——這是海利-海利氏症（家族性良性慢性天疱瘡，ATP2C1 基因缺陷，體染色體顯性），病理可見表皮全層的棘層鬆解（如同倒塌的磚牆）。\n❌ (A) 天疱瘡是自體免疫疾病，不會有三代家族史。\n❌ (B) 類天疱瘡好發於老年人，是張力性大水疱。\n❌ (D) 對磨疹是單純的摩擦與念珠菌感染，不會有家族史與棘層鬆解的病理。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Hailey-Hailey disease）。",
+   "fig": "img/q/102030_102_0104_42.webp"
   },
   {
    "n": 43,
@@ -1023,7 +1036,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med4'] = {
     "夜間肌躍症（nocturnal myoclonus）"
    ],
    "a": 1,
-   "exp": "✅ (B) 依本題公布答案為不寧腿症候群——睡眠檢查顯示入睡前後反覆出現的下肢動作與相關覺醒。（須留意：睡眠檢查上記錄到的週期性肢體抽動嚴格說是「週期性肢體運動」，而不寧腿的診斷主要靠病史；本題採廣義判讀。）\n❌ (A) 睡眠呼吸中止症的圖形會顯示反覆的氣流停止與血氧下降。\n❌ (C) 克萊恩-李文症候群是反覆發作的嗜睡加上食慾與性慾亢進，屬罕見疾病。\n❌ (D) 夜間肌躍症（週期性肢體運動障礙）在概念上與此重疊，但本題以不寧腿為答案。\n📚 出處：ICSD-3；Kaplan & Sadock's, 12th ed.（Restless legs syndrome）。"
+   "exp": "✅ (B) 依本題公布答案為不寧腿症候群——睡眠檢查顯示入睡前後反覆出現的下肢動作與相關覺醒。（須留意：睡眠檢查上記錄到的週期性肢體抽動嚴格說是「週期性肢體運動」，而不寧腿的診斷主要靠病史；本題採廣義判讀。）\n❌ (A) 睡眠呼吸中止症的圖形會顯示反覆的氣流停止與血氧下降。\n❌ (C) 克萊恩-李文症候群是反覆發作的嗜睡加上食慾與性慾亢進，屬罕見疾病。\n❌ (D) 夜間肌躍症（週期性肢體運動障礙）在概念上與此重疊，但本題以不寧腿為答案。\n📚 出處：ICSD-3；Kaplan & Sadock's, 12th ed.（Restless legs syndrome）。",
+   "fig": "img/q/102030_102_0104_72.webp"
   },
   {
    "n": 73,
@@ -1093,7 +1107,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med4'] = {
     "Subacute hematoma with peripheral brain tissue edema"
    ],
    "a": 2,
-   "exp": "✅ (C) 影像顯示病灶呈環狀強化、周圍有大範圍的「血管性水腫」（水腫範圍遠大於病灶本身）——這是腦轉移瘤的典型表現。\n❌ (A) 急性中大腦動脈梗塞的病灶符合血管分布區、呈楔形，且急性期不會有強化。\n❌ (B) 前大腦動脈梗塞同理。\n❌ (D) 亞急性血腫在 T1 加權上本身就是高訊號（不需打顯影劑），且形態不同。\n📚 出處：Osborn's Brain（Brain metastases）。"
+   "exp": "✅ (C) 影像顯示病灶呈環狀強化、周圍有大範圍的「血管性水腫」（水腫範圍遠大於病灶本身）——這是腦轉移瘤的典型表現。\n❌ (A) 急性中大腦動脈梗塞的病灶符合血管分布區、呈楔形，且急性期不會有強化。\n❌ (B) 前大腦動脈梗塞同理。\n❌ (D) 亞急性血腫在 T1 加權上本身就是高訊號（不需打顯影劑），且形態不同。\n📚 出處：Osborn's Brain（Brain metastases）。",
+   "fig": "img/q/102030_102_0104_77.webp"
   },
   {
    "n": 78,
@@ -1107,7 +1122,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med4'] = {
     "內科治療為首要，使用後線抗生素無效後，再考慮外科清創手術"
    ],
    "a": 3,
-   "exp": "✅ (D) 錯誤：壞死性筋膜炎是「外科急症」——診斷（或高度懷疑）當下就要立即手術清創，抗生素只是輔助；等抗生素無效再開刀，病人早已死於敗血症。\n❌ (A) 正確：糖尿病人的爆裂聲（皮下氣體）加上不成比例的劇痛，就是壞死性筋膜炎。\n❌ (B) 正確：已符合敗血性休克，須積極輸液復甦。\n❌ (C) 正確：多為混合菌種（含厭氧菌）感染，抗生素需廣效涵蓋。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.；Sabiston, 21st ed.（Necrotizing fasciitis）。"
+   "exp": "✅ (D) 錯誤：壞死性筋膜炎是「外科急症」——診斷（或高度懷疑）當下就要立即手術清創，抗生素只是輔助；等抗生素無效再開刀，病人早已死於敗血症。\n❌ (A) 正確：糖尿病人的爆裂聲（皮下氣體）加上不成比例的劇痛，就是壞死性筋膜炎。\n❌ (B) 正確：已符合敗血性休克，須積極輸液復甦。\n❌ (C) 正確：多為混合菌種（含厭氧菌）感染，抗生素需廣效涵蓋。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.；Sabiston, 21st ed.（Necrotizing fasciitis）。",
+   "fig": "img/q/102030_102_0104_78.webp"
   },
   {
    "n": 79,

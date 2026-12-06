@@ -251,7 +251,8 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
     "要排除病人是否有合併Sacral agenesis, occult spinal dysraphism"
    ],
    "a": 2,
-   "exp": "✅ (C) 錯的是這一項：膀胱輸尿管逆流的處置以「內科為主」——預防性抗生素、排尿訓練與便祕處理，並定期追蹤，多數低到中度逆流會隨年齡自行改善；手術（輸尿管再植或內視鏡注射）保留給高度逆流、反覆突破性腎盂腎炎或已出現腎疤痕惡化者，不是一診斷就立刻開刀。\n❌ (A) 鎝-99m-DMSA 腎皮質掃描可評估急性腎盂腎炎與後續腎疤痕，是合理的後續檢查。\n❌ (B) 膀胱功能異常（神經性膀胱、後尿道瓣膜、排尿功能障礙）會造成次發性逆流，必須評估。\n❌ (D) 薦椎發育不全與隱性脊柱裂會造成神經性膀胱，是必須排除的潛在原因。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Vesicoureteral Reflux；AAP Clinical Practice Guideline, Urinary Tract Infection in Febrile Infants and Young Children（2011, reaffirmed 2016）。"
+   "exp": "✅ (C) 錯的是這一項：膀胱輸尿管逆流的處置以「內科為主」——預防性抗生素、排尿訓練與便祕處理，並定期追蹤，多數低到中度逆流會隨年齡自行改善；手術（輸尿管再植或內視鏡注射）保留給高度逆流、反覆突破性腎盂腎炎或已出現腎疤痕惡化者，不是一診斷就立刻開刀。\n❌ (A) 鎝-99m-DMSA 腎皮質掃描可評估急性腎盂腎炎與後續腎疤痕，是合理的後續檢查。\n❌ (B) 膀胱功能異常（神經性膀胱、後尿道瓣膜、排尿功能障礙）會造成次發性逆流，必須評估。\n❌ (D) 薦椎發育不全與隱性脊柱裂會造成神經性膀胱，是必須排除的潛在原因。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Vesicoureteral Reflux；AAP Clinical Practice Guideline, Urinary Tract Infection in Febrile Infants and Young Children（2011, reaffirmed 2016）。",
+   "fig": "img/q/109020_302_22_17.webp"
   },
   {
    "n": 18,
@@ -377,7 +378,8 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
     "靜脈給與Amiodarone治療"
    ],
    "a": 2,
-   "exp": "✅ (C) 心跳 200 次／分的上心室頻脈合併血壓 50/25 mmHg、末梢循環不良，屬於「血流動力學不穩定」的頻脈；依兒童高級救命術流程，應立即施行同步整流（起始 0.5～1 J/kg），不可先花時間嘗試藥物。\n❌ (A) adenosine 只適用於穩定的窄複合波頻脈，或在準備整流時「不延誤整流」的情況下嘗試。\n❌ (B) 迷走神經刺激（冰敷）僅用於穩定病人，休克狀態下嘗試等於浪費時間。\n❌ (D) amiodarone 需緩慢輸注，且本身會造成低血壓，不適合已休克的病人。\n📚 出處：AHA Pediatric Advanced Life Support（PALS）Guidelines（Circulation, 2020）；Nelson Textbook of Pediatrics, 21st ed., Ch. Disturbances of Rate and Rhythm of the Heart。"
+   "exp": "✅ (C) 心跳 200 次／分的上心室頻脈合併血壓 50/25 mmHg、末梢循環不良，屬於「血流動力學不穩定」的頻脈；依兒童高級救命術流程，應立即施行同步整流（起始 0.5～1 J/kg），不可先花時間嘗試藥物。\n❌ (A) adenosine 只適用於穩定的窄複合波頻脈，或在準備整流時「不延誤整流」的情況下嘗試。\n❌ (B) 迷走神經刺激（冰敷）僅用於穩定病人，休克狀態下嘗試等於浪費時間。\n❌ (D) amiodarone 需緩慢輸注，且本身會造成低血壓，不適合已休克的病人。\n📚 出處：AHA Pediatric Advanced Life Support（PALS）Guidelines（Circulation, 2020）；Nelson Textbook of Pediatrics, 21st ed., Ch. Disturbances of Rate and Rhythm of the Heart。",
+   "fig": "img/q/109020_302_22_26.webp"
   },
   {
    "n": 27,
@@ -447,7 +449,8 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
     "Autosomal dominant inheritance"
    ],
    "a": 0,
-   "exp": "✅ (A) 粒線體遺傳的判讀關鍵是「只由母親傳給下一代」：患病母親的子女（男女都有）都可能發病，而患病父親的子女全部正常；再加上因異質性（heteroplasmy）造成家族成員間表現差異極大，即符合此譜系。\n❌ (B) 體染色體隱性的特徵是父母表現正常而子女發病、常見近親聯姻，男女比例相當，與「男性患者子女全不發病」的母系傳遞模式不同。\n❌ (C) X 連鎖隱性的特徵是男性患者遠多於女性，且透過帶因母親傳給兒子；患病男性的兒子全部正常但「女兒全為帶因者」，不會出現女兒發病的母系連續傳遞。\n❌ (D) 體染色體顯性是每代都有患者、男女機率各半，且患病「父親」也會把疾病傳給子女，與母系專一傳遞不符。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Genetics（Patterns of Inheritance／Mitochondrial disorders）。"
+   "exp": "✅ (A) 粒線體遺傳的判讀關鍵是「只由母親傳給下一代」：患病母親的子女（男女都有）都可能發病，而患病父親的子女全部正常；再加上因異質性（heteroplasmy）造成家族成員間表現差異極大，即符合此譜系。\n❌ (B) 體染色體隱性的特徵是父母表現正常而子女發病、常見近親聯姻，男女比例相當，與「男性患者子女全不發病」的母系傳遞模式不同。\n❌ (C) X 連鎖隱性的特徵是男性患者遠多於女性，且透過帶因母親傳給兒子；患病男性的兒子全部正常但「女兒全為帶因者」，不會出現女兒發病的母系連續傳遞。\n❌ (D) 體染色體顯性是每代都有患者、男女機率各半，且患病「父親」也會把疾病傳給子女，與母系專一傳遞不符。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Genetics（Patterns of Inheritance／Mitochondrial disorders）。",
+   "fig": "img/q/109020_302_22_31.webp"
   },
   {
    "n": 32,
@@ -489,7 +492,8 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
     "使用潤膚劑"
    ],
    "a": 0,
-   "exp": "✅ (A) 最不適當的是這一項：冬季寒流時小腿出現乾裂、龜裂如碎瓷紋且會癢的皮疹，是缺脂性濕疹（冬季癢）；病因就是皮脂與角質層水分流失，鼓勵多洗澡（尤其熱水久泡）會把皮脂洗掉，讓病情更嚴重。\n❌ (B) 發炎明顯時短期使用外用類固醇可迅速緩解癢與紅斑。\n❌ (C) 提高室內濕度可減少經皮水分散失，是合理的環境調整。\n❌ (D) 沐浴後立即塗抹潤膚劑鎖水，是治療與預防的核心。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Eczematous Dermatitis（Asteatotic eczema）；Nelson Textbook of Pediatrics, 21st ed.。"
+   "exp": "✅ (A) 最不適當的是這一項：冬季寒流時小腿出現乾裂、龜裂如碎瓷紋且會癢的皮疹，是缺脂性濕疹（冬季癢）；病因就是皮脂與角質層水分流失，鼓勵多洗澡（尤其熱水久泡）會把皮脂洗掉，讓病情更嚴重。\n❌ (B) 發炎明顯時短期使用外用類固醇可迅速緩解癢與紅斑。\n❌ (C) 提高室內濕度可減少經皮水分散失，是合理的環境調整。\n❌ (D) 沐浴後立即塗抹潤膚劑鎖水，是治療與預防的核心。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Eczematous Dermatitis（Asteatotic eczema）；Nelson Textbook of Pediatrics, 21st ed.。",
+   "fig": "img/q/109020_302_22_34.webp"
   },
   {
    "n": 35,
@@ -573,7 +577,8 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
     "卡波希氏肉瘤 （Kaposi's sarcoma）"
    ],
    "a": 0,
-   "exp": "✅ (A) 皮膚出現紅褐色丘疹斑塊、病理為「無乾酪化壞死的上皮樣細胞肉芽腫」，加上胸部 X 光的雙側肺門淋巴結腫大，是類肉瘤病的經典組合（皮膚常見表現包括結節性紅斑、凍瘡樣狼瘡與疤痕內肉芽腫）。\n❌ (B) 結核病的肉芽腫有「乾酪化壞死」，且肺門淋巴結腫大通常為單側，抗酸菌染色或培養可陽性。\n❌ (C) 皮膚 T 細胞淋巴癌的病理是異型淋巴球向表皮性浸潤與 Pautrier 微膿瘍，不是肉芽腫。\n❌ (D) 卡波希氏肉瘤的病理是梭形細胞增生與裂隙狀血管腔，臨床上是紫紅色斑塊，與人類疱疹病毒第八型有關。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Sarcoidosis；Harrison's Principles of Internal Medicine, 21st ed.。"
+   "exp": "✅ (A) 皮膚出現紅褐色丘疹斑塊、病理為「無乾酪化壞死的上皮樣細胞肉芽腫」，加上胸部 X 光的雙側肺門淋巴結腫大，是類肉瘤病的經典組合（皮膚常見表現包括結節性紅斑、凍瘡樣狼瘡與疤痕內肉芽腫）。\n❌ (B) 結核病的肉芽腫有「乾酪化壞死」，且肺門淋巴結腫大通常為單側，抗酸菌染色或培養可陽性。\n❌ (C) 皮膚 T 細胞淋巴癌的病理是異型淋巴球向表皮性浸潤與 Pautrier 微膿瘍，不是肉芽腫。\n❌ (D) 卡波希氏肉瘤的病理是梭形細胞增生與裂隙狀血管腔，臨床上是紫紅色斑塊，與人類疱疹病毒第八型有關。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Sarcoidosis；Harrison's Principles of Internal Medicine, 21st ed.。",
+   "fig": "img/q/109020_302_22_40.webp"
   },
   {
    "n": 41,
@@ -615,7 +620,8 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
     "波長308 nm之準分子光治療（excimer phototherapy）有效"
    ],
    "a": 2,
-   "exp": "✅ (C) 錯的是這一項：白斑症的核心病理是自體免疫攻擊使表皮的黑色素細胞「被破壞而消失」（病灶處組織切片找不到黑色素細胞），不是細胞還在卻無法製造色素。\n❌ (A) 白斑症會出現柯氏現象——摩擦、抓傷或手術傷口處長出新的白斑，敘述正確。\n❌ (B) 顏面與頸部的明顯脫色會造成外觀困擾、自尊受損與社交退縮，敘述正確。\n❌ (D) 308 nm 準分子光（或窄波段 UVB）是誘導色素回復的有效治療，對顏面與頸部效果最好，敘述正確。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Vitiligo。"
+   "exp": "✅ (C) 錯的是這一項：白斑症的核心病理是自體免疫攻擊使表皮的黑色素細胞「被破壞而消失」（病灶處組織切片找不到黑色素細胞），不是細胞還在卻無法製造色素。\n❌ (A) 白斑症會出現柯氏現象——摩擦、抓傷或手術傷口處長出新的白斑，敘述正確。\n❌ (B) 顏面與頸部的明顯脫色會造成外觀困擾、自尊受損與社交退縮，敘述正確。\n❌ (D) 308 nm 準分子光（或窄波段 UVB）是誘導色素回復的有效治療，對顏面與頸部效果最好，敘述正確。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Vitiligo。",
+   "fig": "img/q/109020_302_22_43.webp"
   },
   {
    "n": 44,
@@ -1049,7 +1055,8 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
     "肺支氣管發育不良（bronchopulmonary dysplasia）"
    ],
    "a": 3,
-   "exp": "✅ (D) 支氣管肺發育不良的胸部 X 光特徵是兩側肺野「粗糙不均」的網狀陰影夾雜過度充氣的囊狀透亮區，肺容積增加、橫膈壓低，見於曾長期使用氧氣與正壓呼吸器的早產兒。\n❌ (A) 肺隔離症是界線清楚的實質腫塊，好發於左下葉後基底段，且有來自體循環（多為胸主動脈）的異常供血。\n❌ (B) 氣胸的影像是可見的肺臟邊緣線，其外側完全無肺紋，嚴重時縱膈腔往對側偏移。\n❌ (C) 大葉性肺炎是侷限在單一肺葉、界線與葉間裂吻合的均質實質化，並可見支氣管充氣徵。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Bronchopulmonary Dysplasia。"
+   "exp": "✅ (D) 支氣管肺發育不良的胸部 X 光特徵是兩側肺野「粗糙不均」的網狀陰影夾雜過度充氣的囊狀透亮區，肺容積增加、橫膈壓低，見於曾長期使用氧氣與正壓呼吸器的早產兒。\n❌ (A) 肺隔離症是界線清楚的實質腫塊，好發於左下葉後基底段，且有來自體循環（多為胸主動脈）的異常供血。\n❌ (B) 氣胸的影像是可見的肺臟邊緣線，其外側完全無肺紋，嚴重時縱膈腔往對側偏移。\n❌ (C) 大葉性肺炎是侷限在單一肺葉、界線與葉間裂吻合的均質實質化，並可見支氣管充氣徵。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Bronchopulmonary Dysplasia。",
+   "fig": "img/q/109020_302_22_74.webp"
   },
   {
    "n": 75,
@@ -1063,7 +1070,8 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
     "海綿狀血管瘤（cavernous hemangioma）"
    ],
    "a": 0,
-   "exp": "✅ (A) 年輕人的自發性腦葉出血，血管攝影看到一團異常糾結的血管巢（nidus）、供血動脈擴大且引流靜脈在動脈期就提早顯影（動靜脈短路），是腦動靜脈畸形的診斷特徵。\n❌ (B) 靜脈畸形（發育性靜脈異常）在血管攝影只在靜脈期出現「水母頭」狀的擴張髓靜脈，沒有動脈期的早期引流，且極少出血。\n❌ (C) 靜脈竇栓塞的影像是靜脈竇不顯影（空三角徵），造成的是靜脈性梗塞合併出血，不會有血管巢。\n❌ (D) 海綿狀血管瘤屬於血管攝影「看不到」的隱匿性血管畸形，診斷靠磁振造影的爆米花樣病灶與含鐵血黃素環。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Cerebrovascular Diseases（Vascular malformations）。"
+   "exp": "✅ (A) 年輕人的自發性腦葉出血，血管攝影看到一團異常糾結的血管巢（nidus）、供血動脈擴大且引流靜脈在動脈期就提早顯影（動靜脈短路），是腦動靜脈畸形的診斷特徵。\n❌ (B) 靜脈畸形（發育性靜脈異常）在血管攝影只在靜脈期出現「水母頭」狀的擴張髓靜脈，沒有動脈期的早期引流，且極少出血。\n❌ (C) 靜脈竇栓塞的影像是靜脈竇不顯影（空三角徵），造成的是靜脈性梗塞合併出血，不會有血管巢。\n❌ (D) 海綿狀血管瘤屬於血管攝影「看不到」的隱匿性血管畸形，診斷靠磁振造影的爆米花樣病灶與含鐵血黃素環。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Cerebrovascular Diseases（Vascular malformations）。",
+   "fig": "img/q/109020_302_22_75.webp"
   },
   {
    "n": 76,
@@ -1091,7 +1099,8 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
     "病患平常需使用彈性襪，並將下肢抬高以減少下肢的靜脈高壓（venous hypertension）"
    ],
    "a": 1,
-   "exp": "✅ (B) 錯的是這一項：這是「靜脈」問題不是動脈問題。慢性靜脈功能不全的表現是下肢水腫、色素沉著、搔癢的濕疹樣變化與內踝附近的潰瘍；周邊動脈阻塞疾病則表現為間歇性跛行、肢體冰冷蒼白、脈搏消失、毛髮脫落，潰瘍位於足趾與壓力點且非常疼痛。\n❌ (A) 靜脈曲張多年、水腫加上搔癢紅腫的皮疹，正是鬱積性皮膚炎。\n❌ (C) 潰瘍合併蜂窩組織炎時需要抗生素治療。\n❌ (D) 治療核心是壓力治療（彈性襪）與抬高患肢以降低靜脈高壓，這也是預防復發的關鍵。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Venous Insufficiency and Stasis Dermatitis；Harrison's Principles of Internal Medicine, 21st ed.。"
+   "exp": "✅ (B) 錯的是這一項：這是「靜脈」問題不是動脈問題。慢性靜脈功能不全的表現是下肢水腫、色素沉著、搔癢的濕疹樣變化與內踝附近的潰瘍；周邊動脈阻塞疾病則表現為間歇性跛行、肢體冰冷蒼白、脈搏消失、毛髮脫落，潰瘍位於足趾與壓力點且非常疼痛。\n❌ (A) 靜脈曲張多年、水腫加上搔癢紅腫的皮疹，正是鬱積性皮膚炎。\n❌ (C) 潰瘍合併蜂窩組織炎時需要抗生素治療。\n❌ (D) 治療核心是壓力治療（彈性襪）與抬高患肢以降低靜脈高壓，這也是預防復發的關鍵。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Venous Insufficiency and Stasis Dermatitis；Harrison's Principles of Internal Medicine, 21st ed.。",
+   "fig": "img/q/109020_302_22_77.webp"
   },
   {
    "n": 78,

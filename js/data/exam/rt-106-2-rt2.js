@@ -342,7 +342,8 @@ window.APP_EXAM_PAPERS['rt-106-2-rt2'] = {
     "PO2 減少，PCO2 增加",
     "PO"
    ],
-   "a": 0
+   "a": 0,
+   "fig": "img/q/106100_313_22_24.webp"
   },
   {
    "n": 25,

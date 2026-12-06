@@ -83,7 +83,8 @@ window.APP_EXAM_PAPERS['doc-108-2-med3'] = {
     "右冠狀動脈"
    ],
    "a": 1,
-   "exp": "✅ (B) 心電圖在 V1～V4（前壁與中隔導程）出現 ST 段上升，對應的供血血管是左前降支——它供應前壁、心尖與心室中隔前三分之二，也是急性心肌梗塞中最常阻塞、範圍最大的血管。\n❌ (A) 左主幹阻塞的心電圖典型是 aVR 導程 ST 上升合併廣泛導程 ST 下降，病人多半已休克。\n❌ (C) 左迴旋支阻塞造成側壁（I、aVL、V5、V6）或後壁的變化。\n❌ (D) 右冠狀動脈阻塞造成下壁（II、III、aVF）ST 上升，常合併心搏過緩與右心室梗塞。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. ST-Segment Elevation Myocardial Infarction；Braunwald's Heart Disease, 12th ed.。"
+   "exp": "✅ (B) 心電圖在 V1～V4（前壁與中隔導程）出現 ST 段上升，對應的供血血管是左前降支——它供應前壁、心尖與心室中隔前三分之二，也是急性心肌梗塞中最常阻塞、範圍最大的血管。\n❌ (A) 左主幹阻塞的心電圖典型是 aVR 導程 ST 上升合併廣泛導程 ST 下降，病人多半已休克。\n❌ (C) 左迴旋支阻塞造成側壁（I、aVL、V5、V6）或後壁的變化。\n❌ (D) 右冠狀動脈阻塞造成下壁（II、III、aVF）ST 上升，常合併心搏過緩與右心室梗塞。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. ST-Segment Elevation Myocardial Infarction；Braunwald's Heart Disease, 12th ed.。",
+   "fig": "img/q/108080_302_11_5.webp"
   },
   {
    "n": 6,
@@ -531,7 +532,8 @@ window.APP_EXAM_PAPERS['doc-108-2-med3'] = {
     "一般而言，此病之治療效果不佳，以目前之治療，長期存活率小於3成"
    ],
    "a": 3,
-   "exp": "✅ (D) 錯的是這一項：伯基特淋巴瘤／白血病雖然生長極快，但對高強度短療程化療（如 CODOX-M／IVAC、DA-EPOCH-R）反應極佳，成人長期存活率可達七成以上，兒童更高，並非「小於三成」。\n❌ (A) t(8;14) 及其變異型 t(2;8)、t(8;22) 都把 c-MYC 放到免疫球蛋白基因的強力增強子旁而失控表現，是本病的核心機轉。\n❌ (B) 它是人類倍增最快的腫瘤之一（約 24 小時），必須立即治療並預防腫瘤溶解症候群（本例尿酸 12.1、LDH 2342 已是警訊）。\n❌ (C) 中樞神經侵犯風險高，療程必須包含腦脊髓液檢查與鞘內化療預防。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Malignancies of Lymphoid Cells；WHO Classification of Haematolymphoid Tumours, 5th ed.。"
+   "exp": "✅ (D) 錯的是這一項：伯基特淋巴瘤／白血病雖然生長極快，但對高強度短療程化療（如 CODOX-M／IVAC、DA-EPOCH-R）反應極佳，成人長期存活率可達七成以上，兒童更高，並非「小於三成」。\n❌ (A) t(8;14) 及其變異型 t(2;8)、t(8;22) 都把 c-MYC 放到免疫球蛋白基因的強力增強子旁而失控表現，是本病的核心機轉。\n❌ (B) 它是人類倍增最快的腫瘤之一（約 24 小時），必須立即治療並預防腫瘤溶解症候群（本例尿酸 12.1、LDH 2342 已是警訊）。\n❌ (C) 中樞神經侵犯風險高，療程必須包含腦脊髓液檢查與鞘內化療預防。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Malignancies of Lymphoid Cells；WHO Classification of Haematolymphoid Tumours, 5th ed.。",
+   "fig": "img/q/108080_302_11_37.webp"
   },
   {
    "n": 38,
@@ -643,7 +645,8 @@ window.APP_EXAM_PAPERS['doc-108-2-med3'] = {
     "丙型干擾素血液測驗（interferon γ release assay）"
    ],
    "a": 3,
-   "exp": "✅ (D) 最不適當的是丙型干擾素釋放試驗：它只能判斷「有沒有被結核菌致敏」，無法區分潛伏感染與活動性結核，對這位高度懷疑活動性肺結核（久咳、體重減輕、胸片異常）的病人沒有診斷價值。\n❌ (A) 痰液抗酸染色可快速判斷傳染性並立即啟動隔離。\n❌ (B) 分枝桿菌培養是診斷的金標準，並可做藥物敏感性試驗。\n❌ (C) 核酸增幅試驗數小時內即可確認是否為結核分枝桿菌並偵測 rifampin 抗藥基因，是現行建議的第一線檢驗。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Tuberculosis；WHO Consolidated Guidelines on Tuberculosis, Module 3: Diagnosis。"
+   "exp": "✅ (D) 最不適當的是丙型干擾素釋放試驗：它只能判斷「有沒有被結核菌致敏」，無法區分潛伏感染與活動性結核，對這位高度懷疑活動性肺結核（久咳、體重減輕、胸片異常）的病人沒有診斷價值。\n❌ (A) 痰液抗酸染色可快速判斷傳染性並立即啟動隔離。\n❌ (B) 分枝桿菌培養是診斷的金標準，並可做藥物敏感性試驗。\n❌ (C) 核酸增幅試驗數小時內即可確認是否為結核分枝桿菌並偵測 rifampin 抗藥基因，是現行建議的第一線檢驗。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Tuberculosis；WHO Consolidated Guidelines on Tuberculosis, Module 3: Diagnosis。",
+   "fig": "img/q/108080_302_11_45.webp"
   },
   {
    "n": 46,
@@ -1049,7 +1052,8 @@ window.APP_EXAM_PAPERS['doc-108-2-med3'] = {
     "腦幹出血"
    ],
    "a": 3,
-   "exp": "✅ (D) 未打顯影劑的電腦斷層上「高密度（白色）」病灶就是急性出血；病灶位於腦幹（橋腦）且病人有酗酒與可能未控制的高血壓，加上構音障礙與吞嚥困難的腦幹症狀，最符合腦幹（橋腦）出血。\n❌ (A) 小腦梗塞在早期電腦斷層多半看不出來，或呈低密度。\n❌ (B) 小腦出血同樣是高密度，但位置在小腦半球或蚓部，且典型表現是後枕痛、嘔吐與步態不穩。\n❌ (C) 腦幹梗塞在急性期的非顯影電腦斷層通常正常或呈低密度，不會是高密度病灶。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Cerebrovascular Diseases（Intracerebral hemorrhage）。"
+   "exp": "✅ (D) 未打顯影劑的電腦斷層上「高密度（白色）」病灶就是急性出血；病灶位於腦幹（橋腦）且病人有酗酒與可能未控制的高血壓，加上構音障礙與吞嚥困難的腦幹症狀，最符合腦幹（橋腦）出血。\n❌ (A) 小腦梗塞在早期電腦斷層多半看不出來，或呈低密度。\n❌ (B) 小腦出血同樣是高密度，但位置在小腦半球或蚓部，且典型表現是後枕痛、嘔吐與步態不穩。\n❌ (C) 腦幹梗塞在急性期的非顯影電腦斷層通常正常或呈低密度，不會是高密度病灶。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Cerebrovascular Diseases（Intracerebral hemorrhage）。",
+   "fig": "img/q/108080_302_11_74.webp"
   },
   {
    "n": 75,
@@ -1063,7 +1067,8 @@ window.APP_EXAM_PAPERS['doc-108-2-med3'] = {
     "轉移癌"
    ],
    "a": 2,
-   "exp": "✅ (C) 單純性肝囊腫在超音波上的定義就是「完全無回音（全黑）、邊界銳利、後方回音增強、無內部結構」；箭頭所指若是有內部回音的實質或複雜病灶，就不可能是單純性囊腫。\n❌ (A) 肝膿瘍呈現厚壁、內部有雜亂回音與碎屑的複雜性病灶，符合。\n❌ (B) 肝細胞癌可呈低回音、高回音或馬賽克樣的實質腫塊，並常有暈環，符合。\n❌ (D) 轉移癌典型為多發的「牛眼徵」（中心高回音、周邊低回音暈環）病灶，符合。\n📚 出處：Rumack's Diagnostic Ultrasound, 5th ed., Ch. The Liver；Harrison's Principles of Internal Medicine, 21st ed.。"
+   "exp": "✅ (C) 單純性肝囊腫在超音波上的定義就是「完全無回音（全黑）、邊界銳利、後方回音增強、無內部結構」；箭頭所指若是有內部回音的實質或複雜病灶，就不可能是單純性囊腫。\n❌ (A) 肝膿瘍呈現厚壁、內部有雜亂回音與碎屑的複雜性病灶，符合。\n❌ (B) 肝細胞癌可呈低回音、高回音或馬賽克樣的實質腫塊，並常有暈環，符合。\n❌ (D) 轉移癌典型為多發的「牛眼徵」（中心高回音、周邊低回音暈環）病灶，符合。\n📚 出處：Rumack's Diagnostic Ultrasound, 5th ed., Ch. The Liver；Harrison's Principles of Internal Medicine, 21st ed.。",
+   "fig": "img/q/108080_302_11_75.webp"
   },
   {
    "n": 76,

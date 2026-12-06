@@ -195,7 +195,8 @@ window.APP_EXAM_PAPERS['doc-111-2-med1'] = {
     "右外膝狀核（right lateral geniculate nucleus）"
    ],
    "a": 0,
-   "exp": "✅ (A) 左視徑：圖示為「右側同側性偏盲」——兩眼的右半視野同時缺損；視交叉之後的左側視徑攜帶的正是來自兩眼的右側視野訊息。\n❌ (B) 視交叉：中央受損造成雙顳側偏盲（隧道視野）。\n❌ (C) 右視神經：造成右眼全盲，另一眼完全正常。\n❌ (D) 右外側膝狀體：造成的是「左側」同側性偏盲，方向相反。\n📚 出處：Snell《Clinical Neuroanatomy》第 8 版，視覺路徑與視野缺損章。"
+   "exp": "✅ (A) 左視徑：圖示為「右側同側性偏盲」——兩眼的右半視野同時缺損；視交叉之後的左側視徑攜帶的正是來自兩眼的右側視野訊息。\n❌ (B) 視交叉：中央受損造成雙顳側偏盲（隧道視野）。\n❌ (C) 右視神經：造成右眼全盲，另一眼完全正常。\n❌ (D) 右外側膝狀體：造成的是「左側」同側性偏盲，方向相反。\n📚 出處：Snell《Clinical Neuroanatomy》第 8 版，視覺路徑與視野缺損章。",
+   "fig": "img/q/111100_301_11_13.webp"
   },
   {
    "n": 14,
@@ -399,9 +400,9 @@ window.APP_EXAM_PAPERS['doc-111-2-med1'] = {
    "type": "single",
    "q": "下列何者的肌腱繞過載距突（sustentaculum tali）下方的溝槽進入足底？",
    "o": [
-    "屈 長肌（flexor hallucis longus）",
+    "屈𧿹長肌（flexor hallucis longus）",
     "屈趾長肌（flexor digitorum longus）",
-    "屈 短肌（flexor hallucis brevis）",
+    "屈𧿹短肌（flexor hallucis brevis）",
     "屈趾短肌（flexor digitorum brevis）"
    ],
    "a": 0,
@@ -419,7 +420,8 @@ window.APP_EXAM_PAPERS['doc-111-2-med1'] = {
     "丙→甲→乙"
    ],
    "a": 3,
-   "exp": "✅ (D) 丙→甲→乙：判斷椎骨所屬節段的關鍵在辨識特徵——頸椎有「橫突孔」且棘突分叉；胸椎在椎體側面與橫突有與肋骨相接的肋凹、棘突細長下斜；腰椎椎體最粗大、棘突短而方正且無橫突孔與肋凹。依此把三者由頭端排到尾端，順序即為丙、甲、乙。\n❌ (A) 甲→乙→丙：與各椎骨的形態特徵不符。\n❌ (B) 丙→乙→甲：把腰椎排在胸椎之前。\n❌ (C) 乙→甲→丙：把最尾端的椎骨排到最前面。\n📚 出處：Moore《Clinically Oriented Anatomy》第 9 版，脊柱章。"
+   "exp": "✅ (D) 丙→甲→乙：判斷椎骨所屬節段的關鍵在辨識特徵——頸椎有「橫突孔」且棘突分叉；胸椎在椎體側面與橫突有與肋骨相接的肋凹、棘突細長下斜；腰椎椎體最粗大、棘突短而方正且無橫突孔與肋凹。依此把三者由頭端排到尾端，順序即為丙、甲、乙。\n❌ (A) 甲→乙→丙：與各椎骨的形態特徵不符。\n❌ (B) 丙→乙→甲：把腰椎排在胸椎之前。\n❌ (C) 乙→甲→丙：把最尾端的椎骨排到最前面。\n📚 出處：Moore《Clinically Oriented Anatomy》第 9 版，脊柱章。",
+   "fig": "img/q/111100_301_11_29.webp"
   },
   {
    "n": 30,
@@ -929,7 +931,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "計算純水清除率（clearance of free-water, ）的公式是 = V（urine flow rate）–Cosm（clearance of osmoles）。而Cosm之定義為：V×（Uosm/Posm），其中Uosm與Posm分別為尿液與血漿之osmolality。下列何種 生理狀態，最可能使純水清除率（ ）成為負值？",
+   "q": "計算純水清除率（clearance of free-water, CH₂O）的公式是 CH₂O = V（urine flow rate）–Cosm（clearance of osmoles）。而Cosm之定義為：V×（Uosm/Posm），其中Uosm與Posm分別為尿液與血漿之osmolality。下列何種 生理狀態，最可能使純水清除率（CH₂O）成為負值？",
    "o": [
     "飲用大量純水之後",
     "腎小球濾過率（glomerular filtration rate）增加",

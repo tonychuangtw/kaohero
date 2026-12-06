@@ -309,7 +309,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
     "給予heparin靜脈注射治療"
    ],
    "a": 2,
-   "exp": "✅ (C) 飲酒後新發作、持續 8 小時的快速心律不整，病人「血流動力學穩定」（意識清楚、血壓 150/80）——此時應以藥物做心律或心率控制，amiodarone 靜脈注射可同時控制心室反應速率並有機會轉復竇性心律。\n❌ (A) warfarin 口服要數天才生效，無法處理當下的心律問題。\n❌ (B) 電擊整流保留給「不穩定」的病人（低血壓、意識改變、心肌缺血）；本例穩定，且發作已超過 48 小時的心房顫動貿然整流有血栓栓塞風險。\n❌ (D) 肝素是抗凝血，不會改善心律不整本身。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Atrial Fibrillation；ACLS Tachycardia Algorithm。"
+   "exp": "✅ (C) 飲酒後新發作、持續 8 小時的快速心律不整，病人「血流動力學穩定」（意識清楚、血壓 150/80）——此時應以藥物做心律或心率控制，amiodarone 靜脈注射可同時控制心室反應速率並有機會轉復竇性心律。\n❌ (A) warfarin 口服要數天才生效，無法處理當下的心律問題。\n❌ (B) 電擊整流保留給「不穩定」的病人（低血壓、意識改變、心肌缺血）；本例穩定，且發作已超過 48 小時的心房顫動貿然整流有血栓栓塞風險。\n❌ (D) 肝素是抗凝血，不會改善心律不整本身。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Atrial Fibrillation；ACLS Tachycardia Algorithm。",
+   "fig": "img/q/105100_302_11_21.webp"
   },
   {
    "n": 22,
@@ -351,7 +352,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
     "應立即置放永久性心臟節律器（permanent pacemaker）"
    ],
    "a": 1,
-   "exp": "✅ (B) 老年人出現房室傳導阻滯導致昏厥時，第一件事是「檢視用藥」——乙型阻斷劑、非二氫吡啶類鈣離子阻斷劑與毛地黃都是常見且「可逆」的原因，停藥後傳導往往可恢復。\n❌ (A) 圖上的傳導阻滯尚未達到心房與心室完全分離（完全房室阻斷）的程度。\n❌ (C) 若由心肌梗塞造成，最常見的是「下壁」梗塞（右冠狀動脈供應房室結），不是前壁。\n❌ (D) 在排除可逆原因（藥物、電解質、缺血）之前，不應貿然植入永久節律器。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. The Bradyarrhythmias（Atrioventricular block）。"
+   "exp": "✅ (B) 老年人出現房室傳導阻滯導致昏厥時，第一件事是「檢視用藥」——乙型阻斷劑、非二氫吡啶類鈣離子阻斷劑與毛地黃都是常見且「可逆」的原因，停藥後傳導往往可恢復。\n❌ (A) 圖上的傳導阻滯尚未達到心房與心室完全分離（完全房室阻斷）的程度。\n❌ (C) 若由心肌梗塞造成，最常見的是「下壁」梗塞（右冠狀動脈供應房室結），不是前壁。\n❌ (D) 在排除可逆原因（藥物、電解質、缺血）之前，不應貿然植入永久節律器。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. The Bradyarrhythmias（Atrioventricular block）。",
+   "fig": "img/q/105100_302_11_24.webp"
   },
   {
    "n": 25,
@@ -365,7 +367,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
     "急性腸胃炎"
    ],
    "a": 2,
-   "exp": "✅ (C) 腹痛、發燒加上「結合型為主的高膽紅素血症」（夏科三聯症），電腦斷層顯示膽管擴張並可見結石——這是急性膽管炎，須立即抗生素加膽道引流。\n❌ (A) 急性肝炎的轉胺酶會高達數百甚至上千，且不會有膽管擴張。\n❌ (B) 急性闌尾炎不會造成黃疸與膽管擴張。\n❌ (D) 急性腸胃炎不會有膽紅素上升與膽管變化。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Diseases of the Gallbladder and Bile Ducts（Acute cholangitis）。"
+   "exp": "✅ (C) 腹痛、發燒加上「結合型為主的高膽紅素血症」（夏科三聯症），電腦斷層顯示膽管擴張並可見結石——這是急性膽管炎，須立即抗生素加膽道引流。\n❌ (A) 急性肝炎的轉胺酶會高達數百甚至上千，且不會有膽管擴張。\n❌ (B) 急性闌尾炎不會造成黃疸與膽管擴張。\n❌ (D) 急性腸胃炎不會有膽紅素上升與膽管變化。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Diseases of the Gallbladder and Bile Ducts（Acute cholangitis）。",
+   "fig": "img/q/105100_302_11_25.webp"
   },
   {
    "n": 26,
@@ -393,7 +396,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
     "adynamic ileus"
    ],
    "a": 1,
-   "exp": "✅ (B) 電腦斷層顯示腹壁（臍周）筋膜缺損處有腸管疝出並伴腸壁充血、周圍脂肪浮腫——這是腹壁（臍旁）疝氣發生箝閉，與臨床上的局部壓痛、噁心嘔吐與白血球上升完全吻合。\n❌ (A) 急性闌尾炎的病灶在右下腹的闌尾，影像會見闌尾腫脹。\n❌ (C) 憩室炎好發於乙狀結腸，影像為腸壁增厚與周圍脂肪浮腫，位置在左下腹。\n❌ (D) 麻痺性腸阻塞是全腸道均勻擴張、無移行點，也不會有腹壁缺損。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Abdominal Wall（Incarcerated ventral hernia）。"
+   "exp": "✅ (B) 電腦斷層顯示腹壁（臍周）筋膜缺損處有腸管疝出並伴腸壁充血、周圍脂肪浮腫——這是腹壁（臍旁）疝氣發生箝閉，與臨床上的局部壓痛、噁心嘔吐與白血球上升完全吻合。\n❌ (A) 急性闌尾炎的病灶在右下腹的闌尾，影像會見闌尾腫脹。\n❌ (C) 憩室炎好發於乙狀結腸，影像為腸壁增厚與周圍脂肪浮腫，位置在左下腹。\n❌ (D) 麻痺性腸阻塞是全腸道均勻擴張、無移行點，也不會有腹壁缺損。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Abdominal Wall（Incarcerated ventral hernia）。",
+   "fig": "img/q/105100_302_11_27.webp"
   },
   {
    "n": 28,

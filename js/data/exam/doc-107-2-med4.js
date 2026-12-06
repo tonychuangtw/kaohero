@@ -503,7 +503,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med4'] = {
     "Tzanck抹片檢查（Tzanck test）"
    ],
    "a": 1,
-   "exp": "✅ (B) 貼藥布後兩天才出現、且與藥布形狀吻合的搔癢性皮疹——這是延遲型（第四型）的過敏性接觸皮膚炎；貼膚試驗可找出真正的致敏成分（藥布中的 methyl salicylate、松香或黏著劑）。\n❌ (A) 氫氧化鉀鏡檢用於診斷黴菌感染。\n❌ (C) 針刺試驗測的是立即型（IgE 媒介）過敏，與此延遲反應不符。\n❌ (D) Tzanck 抹片用於檢查疱疹病毒感染的多核巨細胞。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Allergic Contact Dermatitis（Patch testing）。"
+   "exp": "✅ (B) 貼藥布後兩天才出現、且與藥布形狀吻合的搔癢性皮疹——這是延遲型（第四型）的過敏性接觸皮膚炎；貼膚試驗可找出真正的致敏成分（藥布中的 methyl salicylate、松香或黏著劑）。\n❌ (A) 氫氧化鉀鏡檢用於診斷黴菌感染。\n❌ (C) 針刺試驗測的是立即型（IgE 媒介）過敏，與此延遲反應不符。\n❌ (D) Tzanck 抹片用於檢查疱疹病毒感染的多核巨細胞。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Allergic Contact Dermatitis（Patch testing）。",
+   "fig": "img/q/107080_302_22_35.webp"
   },
   {
    "n": 36,
@@ -545,7 +546,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med4'] = {
     "若皮疹合併有搔抓之小潰瘍，亦要小心是否合併繼發性細菌感染"
    ],
    "a": 0,
-   "exp": "✅ (A) 錯的是這一項：伍氏燈下會發螢光的只有「小孢子菌屬」造成的頭癬；體癬最常見的病原是紅色髮癬菌（Trichophyton rubrum），它「不發螢光」——因此沒有螢光反應完全不能排除體癬。\n❌ (B) 貓狗是犬小孢子菌的重要來源，應詢問寵物接觸史。\n❌ (C) 氫氧化鉀鏡檢看到分節菌絲是診斷的關鍵（自行擦類固醇藥膏會造成「難辨癬」而使病灶擴大變形）。\n❌ (D) 搔抓造成的破皮可能續發細菌感染，需一併評估。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Superficial Fungal Infections（Tinea corporis）。"
+   "exp": "✅ (A) 錯的是這一項：伍氏燈下會發螢光的只有「小孢子菌屬」造成的頭癬；體癬最常見的病原是紅色髮癬菌（Trichophyton rubrum），它「不發螢光」——因此沒有螢光反應完全不能排除體癬。\n❌ (B) 貓狗是犬小孢子菌的重要來源，應詢問寵物接觸史。\n❌ (C) 氫氧化鉀鏡檢看到分節菌絲是診斷的關鍵（自行擦類固醇藥膏會造成「難辨癬」而使病灶擴大變形）。\n❌ (D) 搔抓造成的破皮可能續發細菌感染，需一併評估。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Superficial Fungal Infections（Tinea corporis）。",
+   "fig": "img/q/107080_302_22_38.webp"
   },
   {
    "n": 39,
@@ -601,7 +603,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med4'] = {
     "繼續局部熱敷可促進色素消散"
    ],
    "a": 2,
-   "exp": "✅ (C) 長期局部熱敷造成的「火激性紅斑（erythema ab igne）」，皮膚呈網狀色素沉著與表皮萎縮；長期反覆的熱傷害會使表皮出現異常增生，日後可能發展成「皮膚鱗狀上皮細胞癌」（類似慢性燒傷疤痕癌）。\n❌ (A) 它是「紅外線熱」造成的慢性損傷，不是紫外線。\n❌ (B) 病灶並非燙傷起水泡後的發炎後色素沉著，而是低溫長期暴露造成的網狀變化。\n❌ (D) 繼續熱敷只會讓色素與萎縮更嚴重，應立即停止熱源。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Thermal Injuries（Erythema ab igne）。"
+   "exp": "✅ (C) 長期局部熱敷造成的「火激性紅斑（erythema ab igne）」，皮膚呈網狀色素沉著與表皮萎縮；長期反覆的熱傷害會使表皮出現異常增生，日後可能發展成「皮膚鱗狀上皮細胞癌」（類似慢性燒傷疤痕癌）。\n❌ (A) 它是「紅外線熱」造成的慢性損傷，不是紫外線。\n❌ (B) 病灶並非燙傷起水泡後的發炎後色素沉著，而是低溫長期暴露造成的網狀變化。\n❌ (D) 繼續熱敷只會讓色素與萎縮更嚴重，應立即停止熱源。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Thermal Injuries（Erythema ab igne）。",
+   "fig": "img/q/107080_302_22_42.webp"
   },
   {
    "n": 43,
@@ -629,7 +632,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med4'] = {
     "verruca"
    ],
    "a": 2,
-   "exp": "✅ (C) 出生時或嬰兒期就出現在頭皮、呈黃橙色無毛髮的隆起斑塊，並隨年齡（尤其青春期荷爾蒙刺激）緩慢變厚變大——這是皮脂腺母斑（nevus sebaceous）。\n❌ (A) 脂漏性角化症是中老年人的病灶，不會出現在嬰兒。\n❌ (B) 皮脂腺增生是成人臉部的小黃色丘疹，中央有臍凹。\n❌ (D) 病毒疣表面粗糙呈乳突狀，且不會從嬰兒期就存在。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Tumors of Cutaneous Appendages（Nevus sebaceus）。"
+   "exp": "✅ (C) 出生時或嬰兒期就出現在頭皮、呈黃橙色無毛髮的隆起斑塊，並隨年齡（尤其青春期荷爾蒙刺激）緩慢變厚變大——這是皮脂腺母斑（nevus sebaceous）。\n❌ (A) 脂漏性角化症是中老年人的病灶，不會出現在嬰兒。\n❌ (B) 皮脂腺增生是成人臉部的小黃色丘疹，中央有臍凹。\n❌ (D) 病毒疣表面粗糙呈乳突狀，且不會從嬰兒期就存在。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Tumors of Cutaneous Appendages（Nevus sebaceus）。",
+   "fig": "img/q/107080_302_22_44.webp"
   },
   {
    "n": 45,
@@ -643,7 +647,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med4'] = {
     "除了手術切除以外，二氧化碳雷射也是一種治療的選擇"
    ],
    "a": 2,
-   "exp": "✅ (C) 錯的是這一項：皮脂腺母斑「不會自然消失」——它是錯構瘤性的病灶，青春期後反而變得更厚、更明顯。\n❌ (A) 若外觀穩定、只是隨生長等比例變大，可先觀察追蹤。\n❌ (B) 成年後在病灶上長出續發腫瘤（最常見是良性的乳突狀汗管囊腺瘤，也可能是基底細胞癌），是建議切除的主要理由。\n❌ (D) 除手術切除外，二氧化碳雷射可作為改善外觀的選擇（但無法完全去除深部腺體）。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Tumors of Cutaneous Appendages（Nevus sebaceus）。"
+   "exp": "✅ (C) 錯的是這一項：皮脂腺母斑「不會自然消失」——它是錯構瘤性的病灶，青春期後反而變得更厚、更明顯。\n❌ (A) 若外觀穩定、只是隨生長等比例變大，可先觀察追蹤。\n❌ (B) 成年後在病灶上長出續發腫瘤（最常見是良性的乳突狀汗管囊腺瘤，也可能是基底細胞癌），是建議切除的主要理由。\n❌ (D) 除手術切除外，二氧化碳雷射可作為改善外觀的選擇（但無法完全去除深部腺體）。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Tumors of Cutaneous Appendages（Nevus sebaceus）。",
+   "fig": "img/q/107080_302_22_44.webp"
   },
   {
    "n": 46,
@@ -1077,7 +1082,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med4'] = {
     "甲狀腺水囊"
    ],
    "a": 1,
-   "exp": "✅ (B) 學齡兒童突發高燒、吞嚥困難（甚至頸部僵硬、拒絕轉頭），電腦斷層見咽喉後腔的低密度病灶合併環狀強化與周邊軟組織腫脹——這是咽喉後膿瘍（多源於上呼吸道感染後的咽後淋巴結化膿），可能壓迫氣道，屬急症。\n❌ (A) 扁桃腺炎的病灶在扁桃腺本身，不會在咽喉後腔形成環狀強化的積膿。\n❌ (C) 咽喉癌是成人（尤其菸酒族群）的疾病，不會急性發燒起病。\n❌ (D) 甲狀腺水囊位於頸前甲狀腺區，不會造成高燒與吞嚥困難。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Retropharyngeal Abscess；Cummings Otolaryngology, 7th ed.。"
+   "exp": "✅ (B) 學齡兒童突發高燒、吞嚥困難（甚至頸部僵硬、拒絕轉頭），電腦斷層見咽喉後腔的低密度病灶合併環狀強化與周邊軟組織腫脹——這是咽喉後膿瘍（多源於上呼吸道感染後的咽後淋巴結化膿），可能壓迫氣道，屬急症。\n❌ (A) 扁桃腺炎的病灶在扁桃腺本身，不會在咽喉後腔形成環狀強化的積膿。\n❌ (C) 咽喉癌是成人（尤其菸酒族群）的疾病，不會急性發燒起病。\n❌ (D) 甲狀腺水囊位於頸前甲狀腺區，不會造成高燒與吞嚥困難。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Retropharyngeal Abscess；Cummings Otolaryngology, 7th ed.。",
+   "fig": "img/q/107080_302_22_76.webp"
   },
   {
    "n": 77,

@@ -265,7 +265,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
     "膽脂瘤"
    ],
    "a": 3,
-   "exp": "✅ (D) 長達十年的反覆耳漏（常有惡臭）與傳導性聽力損失，電腦斷層見「上鼓室軟組織包圍並侵蝕聽小骨」——這是膽脂瘤的典型表現；它會持續破壞骨質，可能併發顏面神經麻痺、迷路瘻管與顱內感染，須手術清除。\n❌ (A) 積液性中耳炎是中耳腔均勻的液體積聚，不會侵蝕聽小骨。\n❌ (B) 單純乳突炎是乳突氣室混濁與骨隔破壞，多為急性病程並有紅腫熱痛。\n❌ (C) 聽神經瘤位於內耳道與小腦橋腦角，不在上鼓室，且造成的是感音性聽損。\n📚 出處：Cummings Otolaryngology: Head and Neck Surgery, 7th ed., Ch. Chronic Otitis Media and Cholesteatoma。"
+   "exp": "✅ (D) 長達十年的反覆耳漏（常有惡臭）與傳導性聽力損失，電腦斷層見「上鼓室軟組織包圍並侵蝕聽小骨」——這是膽脂瘤的典型表現；它會持續破壞骨質，可能併發顏面神經麻痺、迷路瘻管與顱內感染，須手術清除。\n❌ (A) 積液性中耳炎是中耳腔均勻的液體積聚，不會侵蝕聽小骨。\n❌ (B) 單純乳突炎是乳突氣室混濁與骨隔破壞，多為急性病程並有紅腫熱痛。\n❌ (C) 聽神經瘤位於內耳道與小腦橋腦角，不在上鼓室，且造成的是感音性聽損。\n📚 出處：Cummings Otolaryngology: Head and Neck Surgery, 7th ed., Ch. Chronic Otitis Media and Cholesteatoma。",
+   "fig": "img/q/107020_302_44_18.webp"
   },
   {
    "n": 19,
@@ -377,7 +378,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
     "Dandy-Walker malformation"
    ],
    "a": 1,
-   "exp": "✅ (B) 超音波見兩側大腦半球未分開、單一融合的腦室腔與缺乏中線構造，是全前腦畸形（holoprosencephaly）；常合併中線顏面異常（獨眼、單鼻孔）與第 13 號染色體三體。\n❌ (A) 無腦症的特徵是顱骨穹窿與大腦缺損，眼眶突出呈「青蛙眼」，不會有融合的單一腦室。\n❌ (C) 脈絡叢囊腫是腦室內的小囊狀構造，多為良性且會自行消失。\n❌ (D) Dandy-Walker 畸形的特徵是小腦蚓部缺損與後顱窩囊腫和第四腦室相通。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Fetal Imaging（Central nervous system anomalies）。"
+   "exp": "✅ (B) 超音波見兩側大腦半球未分開、單一融合的腦室腔與缺乏中線構造，是全前腦畸形（holoprosencephaly）；常合併中線顏面異常（獨眼、單鼻孔）與第 13 號染色體三體。\n❌ (A) 無腦症的特徵是顱骨穹窿與大腦缺損，眼眶突出呈「青蛙眼」，不會有融合的單一腦室。\n❌ (C) 脈絡叢囊腫是腦室內的小囊狀構造，多為良性且會自行消失。\n❌ (D) Dandy-Walker 畸形的特徵是小腦蚓部缺損與後顱窩囊腫和第四腦室相通。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Fetal Imaging（Central nervous system anomalies）。",
+   "fig": "img/q/107020_302_44_26.webp"
   },
   {
    "n": 27,
@@ -587,7 +589,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
     "Whiff test可能成陽性"
    ],
    "a": 0,
-   "exp": "✅ (A) 錯的是這一項：大量惡臭的黃綠色泡沫狀分泌物、陰道充血、子宮頸呈草莓狀點狀出血，加上 pH 值升高與胺臭味試驗陽性——這是「陰道滴蟲」感染；披衣菌感染多為無症狀或黏膿性子宮頸炎，不會有這種分泌物與草莓子宮頸。\n❌ (B) 滴蟲感染時陰道 pH 通常大於 5（正常為 3.8–4.5）。\n❌ (C) 外陰搔癢與灼熱感是常見的伴隨症狀。\n❌ (D) 加入氫氧化鉀後產生魚腥味（胺臭味試驗）在滴蟲與細菌性陰道炎都可能陽性。\n📚 出處：Williams Gynecology, 4th ed., Ch. Gynecologic Infection（Trichomoniasis）；CDC STI Treatment Guidelines。"
+   "exp": "✅ (A) 錯的是這一項：大量惡臭的黃綠色泡沫狀分泌物、陰道充血、子宮頸呈草莓狀點狀出血，加上 pH 值升高與胺臭味試驗陽性——這是「陰道滴蟲」感染；披衣菌感染多為無症狀或黏膿性子宮頸炎，不會有這種分泌物與草莓子宮頸。\n❌ (B) 滴蟲感染時陰道 pH 通常大於 5（正常為 3.8–4.5）。\n❌ (C) 外陰搔癢與灼熱感是常見的伴隨症狀。\n❌ (D) 加入氫氧化鉀後產生魚腥味（胺臭味試驗）在滴蟲與細菌性陰道炎都可能陽性。\n📚 出處：Williams Gynecology, 4th ed., Ch. Gynecologic Infection（Trichomoniasis）；CDC STI Treatment Guidelines。",
+   "fig": "img/q/107020_302_44_41.webp"
   },
   {
    "n": 42,
@@ -685,7 +688,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
     "性交疼痛"
    ],
    "a": 2,
-   "exp": "✅ (C) 子宮輸卵管攝影顯示中膈子宮；中膈缺乏良好血流供應，胚胎著床其上容易早期流產——因此子宮鏡中膈切除術最能改善的就是「反覆早期流產」，術後活產率可明顯提升。\n❌ (A) 經痛與子宮中膈沒有因果關係，多與子宮內膜異位或腺肌症有關。\n❌ (B) 經血過多常源於肌瘤、腺肌症或內膜病變，切除中膈不會改善。\n❌ (D) 性交疼痛多與子宮內膜異位、骨盆腔沾黏或陰道問題有關。\n📚 出處：Williams Gynecology, 4th ed., Ch. Anatomic Disorders（Septate uterus）；ASRM Guideline on Uterine Septum。"
+   "exp": "✅ (C) 子宮輸卵管攝影顯示中膈子宮；中膈缺乏良好血流供應，胚胎著床其上容易早期流產——因此子宮鏡中膈切除術最能改善的就是「反覆早期流產」，術後活產率可明顯提升。\n❌ (A) 經痛與子宮中膈沒有因果關係，多與子宮內膜異位或腺肌症有關。\n❌ (B) 經血過多常源於肌瘤、腺肌症或內膜病變，切除中膈不會改善。\n❌ (D) 性交疼痛多與子宮內膜異位、骨盆腔沾黏或陰道問題有關。\n📚 出處：Williams Gynecology, 4th ed., Ch. Anatomic Disorders（Septate uterus）；ASRM Guideline on Uterine Septum。",
+   "fig": "img/q/107020_302_44_48.webp"
   },
   {
    "n": 49,
@@ -727,7 +731,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
     "sinusoid pattern"
    ],
    "a": 1,
-   "exp": "✅ (B) 圖形顯示減速的最低點「落在子宮收縮波峰之後」，且開始、最低與恢復都相對於收縮延遲——這是晚期減速的定義，波形呈平緩對稱的 U 形。\n❌ (A) 早期減速的最低點與收縮波峰「同步」，形狀對稱。\n❌ (C) 變異性減速呈突然陡降陡升的 V 形或 W 形，與收縮沒有固定關係。\n❌ (D) 正弦波型是規則平滑的波浪狀基線，見於嚴重胎兒貧血。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Intrapartum Assessment（Fetal heart rate patterns）。"
+   "exp": "✅ (B) 圖形顯示減速的最低點「落在子宮收縮波峰之後」，且開始、最低與恢復都相對於收縮延遲——這是晚期減速的定義，波形呈平緩對稱的 U 形。\n❌ (A) 早期減速的最低點與收縮波峰「同步」，形狀對稱。\n❌ (C) 變異性減速呈突然陡降陡升的 V 形或 W 形，與收縮沒有固定關係。\n❌ (D) 正弦波型是規則平滑的波浪狀基線，見於嚴重胎兒貧血。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Intrapartum Assessment（Fetal heart rate patterns）。",
+   "fig": "img/q/107020_302_44_51.webp"
   },
   {
    "n": 52,
@@ -741,7 +746,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
     "Respiration"
    ],
    "a": 2,
-   "exp": "✅ (C) 晚期減速的機轉是「子宮胎盤循環功能不良」——子宮收縮時絨毛間隙血流暫時中斷，已處於邊緣氧合的胎兒因而出現延遲的化學受器（或心肌抑制）反應，是需要立刻處置（左側臥、給氧、停止催生、輸液）的警訊。\n❌ (A) 臍帶受壓造成的是「變異性」減速。\n❌ (B) 胎頭受壓造成的是「早期」減速（迷走神經反射），屬良性。\n❌ (D) 呼吸相關的變異不會呈現這種與收縮同步延遲的減速。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Intrapartum Assessment（Late decelerations）。"
+   "exp": "✅ (C) 晚期減速的機轉是「子宮胎盤循環功能不良」——子宮收縮時絨毛間隙血流暫時中斷，已處於邊緣氧合的胎兒因而出現延遲的化學受器（或心肌抑制）反應，是需要立刻處置（左側臥、給氧、停止催生、輸液）的警訊。\n❌ (A) 臍帶受壓造成的是「變異性」減速。\n❌ (B) 胎頭受壓造成的是「早期」減速（迷走神經反射），屬良性。\n❌ (D) 呼吸相關的變異不會呈現這種與收縮同步延遲的減速。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Intrapartum Assessment（Late decelerations）。",
+   "fig": "img/q/107020_302_44_51.webp"
   },
   {
    "n": 53,
@@ -769,7 +775,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
     "庫欣氏症（Cushing syndrome）"
    ],
    "a": 2,
-   "exp": "✅ (C) 睪固酮升高「加上 DHEAS 高達 800 μg/dL」是關鍵——硫酸脫氫表雄酮幾乎專由腎上腺分泌，數值超過 700 μg/dL 就要高度懷疑腎上腺腫瘤，配合電腦斷層的腎上腺腫塊即可診斷。\n❌ (A) 卵巢來源的腫瘤主要使睪固酮上升，DHEAS 通常正常。\n❌ (B) 多囊性卵巢的雄性素只是輕度上升，不會到這種程度，也不會有腎上腺腫塊。\n❌ (D) 單純的庫欣氏症候群以皮質醇過多為主，本例的主軸是雄性素。\n📚 出處：Williams Gynecology, 4th ed., Ch. Androgen Excess；Harrison's Principles of Internal Medicine, 21st ed.（Adrenal tumors）。"
+   "exp": "✅ (C) 睪固酮升高「加上 DHEAS 高達 800 μg/dL」是關鍵——硫酸脫氫表雄酮幾乎專由腎上腺分泌，數值超過 700 μg/dL 就要高度懷疑腎上腺腫瘤，配合電腦斷層的腎上腺腫塊即可診斷。\n❌ (A) 卵巢來源的腫瘤主要使睪固酮上升，DHEAS 通常正常。\n❌ (B) 多囊性卵巢的雄性素只是輕度上升，不會到這種程度，也不會有腎上腺腫塊。\n❌ (D) 單純的庫欣氏症候群以皮質醇過多為主，本例的主軸是雄性素。\n📚 出處：Williams Gynecology, 4th ed., Ch. Androgen Excess；Harrison's Principles of Internal Medicine, 21st ed.（Adrenal tumors）。",
+   "fig": "img/q/107020_302_44_54.webp"
   },
   {
    "n": 55,
@@ -1021,7 +1028,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
     "椎間盤突出"
    ],
    "a": 0,
-   "exp": "✅ (A) 磁振造影橫切面顯示椎管後方沿「後縱韌帶」走行的帶狀低訊號（骨化）病灶壓迫脊髓——這是後縱韌帶骨化症，好發於東亞高齡男性，輕微跌倒即可造成急性脊髓損傷（常表現為中央脊髓症候群的上肢麻痛無力）。\n❌ (B) 肌筋膜疼痛不會有影像上的椎管內壓迫病灶。\n❌ (C) 後骨刺是局限於椎體後緣的骨性突起，不會呈沿韌帶延伸的帶狀病灶。\n❌ (D) 椎間盤突出在 T2 影像上訊號較高且侷限於椎間盤層面。\n📚 出處：Rothman-Simeone The Spine, 7th ed.（Ossification of the posterior longitudinal ligament）；Schwartz's Principles of Surgery, 11th ed.。"
+   "exp": "✅ (A) 磁振造影橫切面顯示椎管後方沿「後縱韌帶」走行的帶狀低訊號（骨化）病灶壓迫脊髓——這是後縱韌帶骨化症，好發於東亞高齡男性，輕微跌倒即可造成急性脊髓損傷（常表現為中央脊髓症候群的上肢麻痛無力）。\n❌ (B) 肌筋膜疼痛不會有影像上的椎管內壓迫病灶。\n❌ (C) 後骨刺是局限於椎體後緣的骨性突起，不會呈沿韌帶延伸的帶狀病灶。\n❌ (D) 椎間盤突出在 T2 影像上訊號較高且侷限於椎間盤層面。\n📚 出處：Rothman-Simeone The Spine, 7th ed.（Ossification of the posterior longitudinal ligament）；Schwartz's Principles of Surgery, 11th ed.。",
+   "fig": "img/q/107020_302_44_72.webp"
   },
   {
    "n": 73,
@@ -1035,7 +1043,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
     "畸胎瘤（teratoma）"
    ],
    "a": 3,
-   "exp": "✅ (D) 骨盆腔病灶內含「脂肪、鈣化（牙齒或骨骼）與毛髮」的混合成分，是成熟囊性畸胎瘤（皮樣囊腫）的診斷性影像——它是年輕女性最常見的卵巢腫瘤，主要風險是扭轉。\n❌ (A) 子宮肌瘤的鈣化呈粗糙斑塊狀且病灶與子宮相連、不含脂肪。\n❌ (B) 卵巢癌多為實質與囊性混合、有壁結節與腹水，不會有牙齒狀鈣化。\n❌ (C) 輸卵管卵巢膿瘍呈厚壁的複雜囊腫合併發燒與發炎指數上升。\n📚 出處：Williams Gynecology, 4th ed., Ch. Ovarian Germ Cell Tumors（Mature cystic teratoma）。"
+   "exp": "✅ (D) 骨盆腔病灶內含「脂肪、鈣化（牙齒或骨骼）與毛髮」的混合成分，是成熟囊性畸胎瘤（皮樣囊腫）的診斷性影像——它是年輕女性最常見的卵巢腫瘤，主要風險是扭轉。\n❌ (A) 子宮肌瘤的鈣化呈粗糙斑塊狀且病灶與子宮相連、不含脂肪。\n❌ (B) 卵巢癌多為實質與囊性混合、有壁結節與腹水，不會有牙齒狀鈣化。\n❌ (C) 輸卵管卵巢膿瘍呈厚壁的複雜囊腫合併發燒與發炎指數上升。\n📚 出處：Williams Gynecology, 4th ed., Ch. Ovarian Germ Cell Tumors（Mature cystic teratoma）。",
+   "fig": "img/q/107020_302_44_73.webp"
   },
   {
    "n": 74,
@@ -1063,7 +1072,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
     "Subdural hematoma"
    ],
    "a": 2,
-   "exp": "✅ (C) 血腫「侷限在單一顱骨（左側頂骨）的範圍內、不越過骨縫」，並在數週到數月後吸收時出現鈣化——這是骨膜下血腫（cephalohematoma）的定義性特徵，因為骨膜在骨縫處與骨頭緊密相連而形成天然界線。\n❌ (A) 產瘤（caput succedaneum）是頭皮皮下的水腫，會「跨越骨縫」且在數天內消退。\n❌ (B) 帽狀腱膜下血腫同樣跨越骨縫，且可容納大量出血造成低血容積休克，是危險的產傷。\n❌ (D) 硬腦膜下血腫位於顱骨「內」，不是頭皮腫塊。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Birth Injuries（Cephalohematoma）。"
+   "exp": "✅ (C) 血腫「侷限在單一顱骨（左側頂骨）的範圍內、不越過骨縫」，並在數週到數月後吸收時出現鈣化——這是骨膜下血腫（cephalohematoma）的定義性特徵，因為骨膜在骨縫處與骨頭緊密相連而形成天然界線。\n❌ (A) 產瘤（caput succedaneum）是頭皮皮下的水腫，會「跨越骨縫」且在數天內消退。\n❌ (B) 帽狀腱膜下血腫同樣跨越骨縫，且可容納大量出血造成低血容積休克，是危險的產傷。\n❌ (D) 硬腦膜下血腫位於顱骨「內」，不是頭皮腫塊。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Birth Injuries（Cephalohematoma）。",
+   "fig": "img/q/107020_302_44_75.webp"
   },
   {
    "n": 76,

@@ -1189,7 +1189,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
     "急性淋巴母細胞白血病（acute lymphoblastic leukemia）"
    ],
    "a": 0,
-   "exp": "✅ (A) 血液抹片可見大量帶有明顯核仁、胞質可見奧爾小體（Auer rod）的骨髓芽細胞，加上貧血與血小板低下（正常造血被排擠）——這是急性骨髓性白血病的典型表現。\n❌ (B) 漿細胞白血病的細胞呈偏心核與核旁淡染區，且極為罕見。\n❌ (C) 慢性淋巴球性白血病好發於老年人，抹片為大量成熟小淋巴球與破碎細胞。\n❌ (D) 急性淋巴母細胞白血病好發於兒童，芽細胞胞質少、無奧爾小體。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch. Hematopoietic and Lymphoid Systems（Acute myeloid leukemia）。"
+   "exp": "✅ (A) 血液抹片可見大量帶有明顯核仁、胞質可見奧爾小體（Auer rod）的骨髓芽細胞，加上貧血與血小板低下（正常造血被排擠）——這是急性骨髓性白血病的典型表現。\n❌ (B) 漿細胞白血病的細胞呈偏心核與核旁淡染區，且極為罕見。\n❌ (C) 慢性淋巴球性白血病好發於老年人，抹片為大量成熟小淋巴球與破碎細胞。\n❌ (D) 急性淋巴母細胞白血病好發於兒童，芽細胞胞質少、無奧爾小體。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch. Hematopoietic and Lymphoid Systems（Acute myeloid leukemia）。",
+   "fig": "img/q/107100_301_22_84.webp"
   },
   {
    "n": 85,

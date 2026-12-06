@@ -307,7 +307,8 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
     "嬰兒於喝奶時症狀較嚴重"
    ],
    "a": 3,
-   "exp": "✅ (D) 這是喉軟化症（laryngomalacia）——出生後數週開始出現吸氣性喘鳴，喝奶時因吸吮、吞嚥與呼吸協調加上腹壓變化，負壓把鬆軟的杓會厭皺襞吸入聲門，症狀最明顯，嚴重者會嗆咳、餵食困難甚至體重不增。\n❌ (A) 喉軟化症以男嬰居多，男女比約 2:1。\n❌ (B) 症狀通常在 6–9 個月大時最嚴重，多數要到 12–24 個月才隨軟骨變硬而自行緩解。\n❌ (C) 平躺時舌根後倒、重力使組織塌陷，症狀反而「加重」；俯臥或側臥較輕。\n📚 出處：Cummings Otolaryngology: Head and Neck Surgery, 7th ed., Ch. Congenital Anomalies of the Larynx（Laryngomalacia）。"
+   "exp": "✅ (D) 這是喉軟化症（laryngomalacia）——出生後數週開始出現吸氣性喘鳴，喝奶時因吸吮、吞嚥與呼吸協調加上腹壓變化，負壓把鬆軟的杓會厭皺襞吸入聲門，症狀最明顯，嚴重者會嗆咳、餵食困難甚至體重不增。\n❌ (A) 喉軟化症以男嬰居多，男女比約 2:1。\n❌ (B) 症狀通常在 6–9 個月大時最嚴重，多數要到 12–24 個月才隨軟骨變硬而自行緩解。\n❌ (C) 平躺時舌根後倒、重力使組織塌陷，症狀反而「加重」；俯臥或側臥較輕。\n📚 出處：Cummings Otolaryngology: Head and Neck Surgery, 7th ed., Ch. Congenital Anomalies of the Larynx（Laryngomalacia）。",
+   "fig": "img/q/108030_302_44_21.webp"
   },
   {
    "n": 22,
@@ -377,7 +378,8 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
     "duodenal atresia"
    ],
    "a": 2,
-   "exp": "✅ (C) 產前超音波在胎兒顏面冠狀切面看到上唇連續性中斷（並可能延伸到齒槽），就是唇裂——這是最常見的顏面先天異常之一，診斷後應進一步詳查是否合併其他結構異常或染色體問題。\n❌ (A) 無腦症在超音波上看到的是顱骨穹窿與大腦半球缺損（「青蛙眼」外觀），十分容易辨識。\n❌ (B) 唐氏症的超音波是軟指標（頸部皺褶增厚、鼻骨發育不良等），無法只憑顏面切面診斷。\n❌ (D) 十二指腸閉鎖的典型影像是腹部的「雙泡徵象」，位置在腹部而非顏面。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Fetal Imaging（Facial anomalies）。"
+   "exp": "✅ (C) 產前超音波在胎兒顏面冠狀切面看到上唇連續性中斷（並可能延伸到齒槽），就是唇裂——這是最常見的顏面先天異常之一，診斷後應進一步詳查是否合併其他結構異常或染色體問題。\n❌ (A) 無腦症在超音波上看到的是顱骨穹窿與大腦半球缺損（「青蛙眼」外觀），十分容易辨識。\n❌ (B) 唐氏症的超音波是軟指標（頸部皺褶增厚、鼻骨發育不良等），無法只憑顏面切面診斷。\n❌ (D) 十二指腸閉鎖的典型影像是腹部的「雙泡徵象」，位置在腹部而非顏面。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Fetal Imaging（Facial anomalies）。",
+   "fig": "img/q/108030_302_44_26.webp"
   },
   {
    "n": 27,
@@ -419,7 +421,8 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
     "膀胱憩室（bladder diverticulum）"
    ],
    "a": 2,
-   "exp": "✅ (C) 頻尿、夜尿、脹尿後下腹痛而尿液無菌、尿動力學無逼尿肌過動，加上膀胱容量明顯縮小，麻醉下水擴張後黏膜出現瀰漫性點狀出血（glomerulations）——這是間質性膀胱炎／膀胱疼痛症候群的典型表現。\n❌ (A) 膀胱結石在膀胱鏡下可直接看到結石，且症狀多為終末血尿與排尿中斷。\n❌ (B) 膀胱腫瘤在鏡下呈乳突狀或實質腫塊，典型症狀是無痛性血尿。\n❌ (D) 膀胱憩室在鏡下看到的是黏膜的袋狀開口，且常合併餘尿與感染。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（Interstitial cystitis/bladder pain syndrome）；AUA Guideline on IC/BPS。"
+   "exp": "✅ (C) 頻尿、夜尿、脹尿後下腹痛而尿液無菌、尿動力學無逼尿肌過動，加上膀胱容量明顯縮小，麻醉下水擴張後黏膜出現瀰漫性點狀出血（glomerulations）——這是間質性膀胱炎／膀胱疼痛症候群的典型表現。\n❌ (A) 膀胱結石在膀胱鏡下可直接看到結石，且症狀多為終末血尿與排尿中斷。\n❌ (B) 膀胱腫瘤在鏡下呈乳突狀或實質腫塊，典型症狀是無痛性血尿。\n❌ (D) 膀胱憩室在鏡下看到的是黏膜的袋狀開口，且常合併餘尿與感染。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（Interstitial cystitis/bladder pain syndrome）；AUA Guideline on IC/BPS。",
+   "fig": "img/q/108030_302_44_29.webp"
   },
   {
    "n": 30,
@@ -1021,7 +1024,8 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
     "深頸部感染症"
    ],
    "a": 0,
-   "exp": "✅ (A) 年輕男性以上頸部（後三角區）無痛硬塊表現，電腦斷層見鼻咽頂後壁軟組織增厚、咽隱窩消失並合併頸部淋巴結腫大——這是鼻咽癌最典型的臨床與影像組合（臺灣好發，與 EB 病毒相關）。\n❌ (B) 淋巴管瘤多在嬰幼兒時期發現，影像上是不強化的多房囊狀病灶，且不會有鼻咽壁增厚。\n❌ (C) 上呼吸道感染造成的淋巴結腫大會疼痛、伴隨發燒且短期內消退。\n❌ (D) 深頸部感染會有紅腫熱痛、發燒與影像上的膿瘍環狀強化。\n📚 出處：Cummings Otolaryngology: Head and Neck Surgery, 7th ed., Ch. Nasopharyngeal Carcinoma。"
+   "exp": "✅ (A) 年輕男性以上頸部（後三角區）無痛硬塊表現，電腦斷層見鼻咽頂後壁軟組織增厚、咽隱窩消失並合併頸部淋巴結腫大——這是鼻咽癌最典型的臨床與影像組合（臺灣好發，與 EB 病毒相關）。\n❌ (B) 淋巴管瘤多在嬰幼兒時期發現，影像上是不強化的多房囊狀病灶，且不會有鼻咽壁增厚。\n❌ (C) 上呼吸道感染造成的淋巴結腫大會疼痛、伴隨發燒且短期內消退。\n❌ (D) 深頸部感染會有紅腫熱痛、發燒與影像上的膿瘍環狀強化。\n📚 出處：Cummings Otolaryngology: Head and Neck Surgery, 7th ed., Ch. Nasopharyngeal Carcinoma。",
+   "fig": "img/q/108030_302_44_72.webp"
   },
   {
    "n": 73,
@@ -1035,7 +1039,8 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
     "⼦宮內膜息⾁（endometrial polyp）"
    ],
    "a": 2,
-   "exp": "✅ (C) 磁振造影顯示腫瘤中心位於「子宮頸」並向外破壞子宮頸基質環（T2 低訊號環中斷）、往陰道或旁組織延伸——這是子宮頸癌的典型影像，磁振造影也是子宮頸癌術前分期評估旁組織侵犯的最佳工具。\n❌ (A) 子宮肌瘤位於肌肉層，T2 呈邊界清楚的低訊號腫塊，不會破壞子宮頸基質環。\n❌ (B) 子宮內膜癌的病灶中心在子宮腔內膜，向肌肉層侵犯，位置與本例不同。\n❌ (D) 子宮內膜息肉是內膜腔內帶蒂的小病灶，不會侵犯周邊組織。\n📚 出處：Williams Gynecology, 4th ed., Ch. Cervical Cancer（Imaging and FIGO staging）。"
+   "exp": "✅ (C) 磁振造影顯示腫瘤中心位於「子宮頸」並向外破壞子宮頸基質環（T2 低訊號環中斷）、往陰道或旁組織延伸——這是子宮頸癌的典型影像，磁振造影也是子宮頸癌術前分期評估旁組織侵犯的最佳工具。\n❌ (A) 子宮肌瘤位於肌肉層，T2 呈邊界清楚的低訊號腫塊，不會破壞子宮頸基質環。\n❌ (B) 子宮內膜癌的病灶中心在子宮腔內膜，向肌肉層侵犯，位置與本例不同。\n❌ (D) 子宮內膜息肉是內膜腔內帶蒂的小病灶，不會侵犯周邊組織。\n📚 出處：Williams Gynecology, 4th ed., Ch. Cervical Cancer（Imaging and FIGO staging）。",
+   "fig": "img/q/108030_302_44_73.webp"
   },
   {
    "n": 74,
@@ -1049,7 +1054,8 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
     "Root avulsion是指神經根與脊髓（spinal cord）的神經節後分離（post-ganglionic separation）"
    ],
    "a": 3,
-   "exp": "✅ (D) 錯的是這一項：神經根撕脫是神經根在「背根神經節近端」與脊髓分離，屬「節前（pre-ganglionic）」損傷——這也是它預後極差、無法靠神經修補恢復的原因（節後損傷才有機會自行再生或修補）。\n❌ (A) 車禍後單側上肢無力麻痺合併頸椎影像異常，符合臂神經叢損傷。\n❌ (B) 磁振造影上神經根袖套處的假性脊髓膜膨出（腦脊髓液外漏形成的囊袋），是神經根撕脫的間接證據。\n❌ (C) 臂神經叢損傷的影像表現包含牽拉傷造成的神經增粗訊號增強，以及神經根撕脫。\n📚 出處：Braddom's Physical Medicine and Rehabilitation, 6th ed., Ch. Brachial Plexopathy；Schwartz's Principles of Surgery, 11th ed.。"
+   "exp": "✅ (D) 錯的是這一項：神經根撕脫是神經根在「背根神經節近端」與脊髓分離，屬「節前（pre-ganglionic）」損傷——這也是它預後極差、無法靠神經修補恢復的原因（節後損傷才有機會自行再生或修補）。\n❌ (A) 車禍後單側上肢無力麻痺合併頸椎影像異常，符合臂神經叢損傷。\n❌ (B) 磁振造影上神經根袖套處的假性脊髓膜膨出（腦脊髓液外漏形成的囊袋），是神經根撕脫的間接證據。\n❌ (C) 臂神經叢損傷的影像表現包含牽拉傷造成的神經增粗訊號增強，以及神經根撕脫。\n📚 出處：Braddom's Physical Medicine and Rehabilitation, 6th ed., Ch. Brachial Plexopathy；Schwartz's Principles of Surgery, 11th ed.。",
+   "fig": "img/q/108030_302_44_74.webp"
   },
   {
    "n": 75,

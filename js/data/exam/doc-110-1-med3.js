@@ -195,7 +195,8 @@ window.APP_EXAM_PAPERS['doc-110-1-med3'] = {
     "急性藥物溶栓治療可爭取時效，較緊急心導管介入治療療效更好，應優先考慮"
    ],
    "a": 1,
-   "exp": "✅ (B) 題目附的心電圖呈現 ST 段上升，符合急性 ST 段上升心肌梗塞；此時最重要的是「時間就是心肌」——立即啟動心導管團隊，目標是到院至打通血管 90 分鐘內完成。\n❌ (A) 等心肌酶結果會延誤再灌流時機；ST 段上升本身就足以診斷並啟動治療，不必等生化報告。\n❌ (C) 這些用藥方向大致合理（阿斯匹靈應嚼服 160～325 mg 負荷劑量），但把它當成「處置」而不去啟動再灌流，仍是本末倒置；且血氧正常者不建議常規給氧。\n❌ (D) 在具備 24 小時心導管能力的醫院，直接介入治療優於溶栓；溶栓只在無法及時轉送時才作為替代。\n📚 出處：ACC/AHA《Guideline for the Management of ST-Elevation Myocardial Infarction》；ESC《Guidelines for the Management of Acute Myocardial Infarction in Patients Presenting with ST-Segment Elevation》(2023)。"
+   "exp": "✅ (B) 題目附的心電圖呈現 ST 段上升，符合急性 ST 段上升心肌梗塞；此時最重要的是「時間就是心肌」——立即啟動心導管團隊，目標是到院至打通血管 90 分鐘內完成。\n❌ (A) 等心肌酶結果會延誤再灌流時機；ST 段上升本身就足以診斷並啟動治療，不必等生化報告。\n❌ (C) 這些用藥方向大致合理（阿斯匹靈應嚼服 160～325 mg 負荷劑量），但把它當成「處置」而不去啟動再灌流，仍是本末倒置；且血氧正常者不建議常規給氧。\n❌ (D) 在具備 24 小時心導管能力的醫院，直接介入治療優於溶栓；溶栓只在無法及時轉送時才作為替代。\n📚 出處：ACC/AHA《Guideline for the Management of ST-Elevation Myocardial Infarction》；ESC《Guidelines for the Management of Acute Myocardial Infarction in Patients Presenting with ST-Segment Elevation》(2023)。",
+   "fig": "img/q/110020_302_11_13.webp"
   },
   {
    "n": 14,
@@ -601,7 +602,8 @@ window.APP_EXAM_PAPERS['doc-110-1-med3'] = {
     "此類疾病緣起於RBC membrane-cytoskeleton之異常"
    ],
    "a": 0,
-   "exp": "✅ (A) 這一句錯了：遺傳性球形紅血球症的溶血發生在「血管外」——變形能力差的球形紅血球通過脾竇時被巨噬細胞捕捉破壞，所以脾腫大、脾切除有效；血管內溶血的表現是血紅素尿與含鐵血黃素尿，本例並沒有。\n❌ (B) 這一句是對的：脾切除能顯著改善貧血與黃疸，但會增加莢膜菌敗血症風險，因此輕症不建議，術前須完成疫苗接種。\n❌ (C) 這一句是對的：感染（尤其細小病毒 B19）可誘發再生不良危象或加重溶血。\n❌ (D) 這一句是對的：致病機轉是 ankyrin、spectrin、band 3 等膜骨架蛋白缺陷，使膜表面積流失而變成球形；MCHC 偏高（本例 37）正是典型線索，家族史（父、祖父）也符合體染色體顯性遺傳。\n📚 出處：Hoffman's Hematology: Basic Principles and Practice, 8th ed., Hereditary spherocytosis；British Society for Haematology《Guidelines for the Diagnosis and Management of Hereditary Spherocytosis》。"
+   "exp": "✅ (A) 這一句錯了：遺傳性球形紅血球症的溶血發生在「血管外」——變形能力差的球形紅血球通過脾竇時被巨噬細胞捕捉破壞，所以脾腫大、脾切除有效；血管內溶血的表現是血紅素尿與含鐵血黃素尿，本例並沒有。\n❌ (B) 這一句是對的：脾切除能顯著改善貧血與黃疸，但會增加莢膜菌敗血症風險，因此輕症不建議，術前須完成疫苗接種。\n❌ (C) 這一句是對的：感染（尤其細小病毒 B19）可誘發再生不良危象或加重溶血。\n❌ (D) 這一句是對的：致病機轉是 ankyrin、spectrin、band 3 等膜骨架蛋白缺陷，使膜表面積流失而變成球形；MCHC 偏高（本例 37）正是典型線索，家族史（父、祖父）也符合體染色體顯性遺傳。\n📚 出處：Hoffman's Hematology: Basic Principles and Practice, 8th ed., Hereditary spherocytosis；British Society for Haematology《Guidelines for the Diagnosis and Management of Hereditary Spherocytosis》。",
+   "fig": "img/q/110020_302_11_42.webp"
   },
   {
    "n": 43,
@@ -615,7 +617,8 @@ window.APP_EXAM_PAPERS['doc-110-1-med3'] = {
     "單獨tretinoin持續使用，不加上其他療法，也可以維持長期的疾病控制"
    ],
    "a": 3,
-   "exp": "✅ (D) 這一句錯了：單用全反式維甲酸雖然能誘導緩解，但幾乎一定會復發並產生抗藥性，必須合併三氧化二砷或化療（並接續鞏固與維持治療）才能長期控制。\n❌ (A) 這一句是對的：急性前骨髓球性白血病（本例：promyelocyte 67%、瀰漫性血管內凝血、FDP 與 D-dimer 大幅上升）在現代治療下長期存活率可達九成，是預後最好的急性白血病。\n❌ (B) 這一句是對的：低中危險群使用 ATRA 加三氧化二砷、不用傳統化療，效果不亞於且毒性低於 ATRA 加化療（APL0406 試驗）。\n❌ (C) 這一句是對的：三氧化二砷會延長 QT 間期，用藥期間須監測心電圖與電解質。\n📚 出處：Lo-Coco F, et al. Retinoic acid and arsenic trioxide for acute promyelocytic leukemia. N Engl J Med 2013;369:111；NCCN Guidelines: Acute Myeloid Leukemia（APL）。"
+   "exp": "✅ (D) 這一句錯了：單用全反式維甲酸雖然能誘導緩解，但幾乎一定會復發並產生抗藥性，必須合併三氧化二砷或化療（並接續鞏固與維持治療）才能長期控制。\n❌ (A) 這一句是對的：急性前骨髓球性白血病（本例：promyelocyte 67%、瀰漫性血管內凝血、FDP 與 D-dimer 大幅上升）在現代治療下長期存活率可達九成，是預後最好的急性白血病。\n❌ (B) 這一句是對的：低中危險群使用 ATRA 加三氧化二砷、不用傳統化療，效果不亞於且毒性低於 ATRA 加化療（APL0406 試驗）。\n❌ (C) 這一句是對的：三氧化二砷會延長 QT 間期，用藥期間須監測心電圖與電解質。\n📚 出處：Lo-Coco F, et al. Retinoic acid and arsenic trioxide for acute promyelocytic leukemia. N Engl J Med 2013;369:111；NCCN Guidelines: Acute Myeloid Leukemia（APL）。",
+   "fig": "img/q/110020_302_11_43.webp"
   },
   {
    "n": 44,
@@ -825,7 +828,8 @@ window.APP_EXAM_PAPERS['doc-110-1-med3'] = {
     "退伍軍人症"
    ],
    "a": 3,
-   "exp": "✅ (D) 郵輪旅遊史（水系統氣霧）、高燒、乾咳、腹瀉、意識混亂、低血鈉（125）、痰液只有大量白血球卻看不到細菌——這一整組是退伍軍人菌肺炎的經典組合，診斷靠尿液抗原與特殊培養基（BCYE）。\n❌ (A) 急性心肌梗塞不會有這種發燒、腹瀉與痰中大量白血球的表現。\n❌ (B) 急性肺栓塞是突發呼吸困難與胸痛，胸部 X 光常相對正常，也不會有低血鈉與腹瀉。\n❌ (C) 肺結核是數週至數月的慢性病程，以咳嗽、夜間盜汗、體重下降表現，不會四天內急速惡化。\n📚 出處：Mandell, Douglas, and Bennett's, 9th ed., Legionella；IDSA/ATS《Diagnosis and Treatment of Adults with Community-acquired Pneumonia》(2019)。"
+   "exp": "✅ (D) 郵輪旅遊史（水系統氣霧）、高燒、乾咳、腹瀉、意識混亂、低血鈉（125）、痰液只有大量白血球卻看不到細菌——這一整組是退伍軍人菌肺炎的經典組合，診斷靠尿液抗原與特殊培養基（BCYE）。\n❌ (A) 急性心肌梗塞不會有這種發燒、腹瀉與痰中大量白血球的表現。\n❌ (B) 急性肺栓塞是突發呼吸困難與胸痛，胸部 X 光常相對正常，也不會有低血鈉與腹瀉。\n❌ (C) 肺結核是數週至數月的慢性病程，以咳嗽、夜間盜汗、體重下降表現，不會四天內急速惡化。\n📚 出處：Mandell, Douglas, and Bennett's, 9th ed., Legionella；IDSA/ATS《Diagnosis and Treatment of Adults with Community-acquired Pneumonia》(2019)。",
+   "fig": "img/q/110020_302_11_58.webp"
   },
   {
    "n": 59,
@@ -1063,7 +1067,8 @@ window.APP_EXAM_PAPERS['doc-110-1-med3'] = {
     "若肝門靜脈內有血栓（portal vein thrombosis），最常見的診斷是膽管癌"
    ],
    "a": 3,
-   "exp": "✅ (D) 這一句錯了：肝門靜脈血栓在有肝腫瘤的情況下，最常見的原因是「肝細胞癌」直接侵犯門靜脈（形成腫瘤血栓）；膽管癌主要沿膽管生長並造成阻塞性黃疸，門靜脈腫瘤栓塞遠不如肝細胞癌典型。\n❌ (A) 這一句與影像相符：肝實質內可見界線可辨的實質性腫塊。\n❌ (B) 這一句與影像相符：膽囊內強回音伴後方聲影，是膽結石的典型超音波表現。\n❌ (C) 這一句是對的：箭號所指為肝門部的管狀無回音構造，管壁回音較強者即肝門靜脈。\n📚 出處：EASL《Clinical Practice Guidelines: Management of Hepatocellular Carcinoma》(2018)（門靜脈腫瘤侵犯）；Brant and Helms' Fundamentals of Diagnostic Radiology, 5th ed.。"
+   "exp": "✅ (D) 這一句錯了：肝門靜脈血栓在有肝腫瘤的情況下，最常見的原因是「肝細胞癌」直接侵犯門靜脈（形成腫瘤血栓）；膽管癌主要沿膽管生長並造成阻塞性黃疸，門靜脈腫瘤栓塞遠不如肝細胞癌典型。\n❌ (A) 這一句與影像相符：肝實質內可見界線可辨的實質性腫塊。\n❌ (B) 這一句與影像相符：膽囊內強回音伴後方聲影，是膽結石的典型超音波表現。\n❌ (C) 這一句是對的：箭號所指為肝門部的管狀無回音構造，管壁回音較強者即肝門靜脈。\n📚 出處：EASL《Clinical Practice Guidelines: Management of Hepatocellular Carcinoma》(2018)（門靜脈腫瘤侵犯）；Brant and Helms' Fundamentals of Diagnostic Radiology, 5th ed.。",
+   "fig": "img/q/110020_302_11_75.webp"
   },
   {
    "n": 76,

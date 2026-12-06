@@ -531,7 +531,8 @@ window.APP_EXAM_PAPERS['doc-105-1-med5'] = {
     "膽囊結石併膽囊炎"
    ],
    "a": 2,
-   "exp": "✅ (C) 發燒加右上腹痛，電腦斷層顯示總膽管擴張並在其內看到高密度結石、肝內膽管也擴張——這是總膽管結石併發膽道炎（夏科三聯症），須緊急抗生素與內視鏡逆行性膽道引流。\n❌ (A) 阿米巴肝膿瘍的影像是肝內單一大型低密度病灶（膽管不會擴張），且多有旅遊或痢疾病史。\n❌ (B) 細菌性肝膿瘍同樣是肝實質內的低密度病灶，不會有膽管擴張與結石。\n❌ (D) 膽囊結石併膽囊炎的變化侷限在膽囊（壁增厚、周圍積液），總膽管不會擴張。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Gallbladder and the Extrahepatic Biliary System（Choledocholithiasis, cholangitis）。"
+   "exp": "✅ (C) 發燒加右上腹痛，電腦斷層顯示總膽管擴張並在其內看到高密度結石、肝內膽管也擴張——這是總膽管結石併發膽道炎（夏科三聯症），須緊急抗生素與內視鏡逆行性膽道引流。\n❌ (A) 阿米巴肝膿瘍的影像是肝內單一大型低密度病灶（膽管不會擴張），且多有旅遊或痢疾病史。\n❌ (B) 細菌性肝膿瘍同樣是肝實質內的低密度病灶，不會有膽管擴張與結石。\n❌ (D) 膽囊結石併膽囊炎的變化侷限在膽囊（壁增厚、周圍積液），總膽管不會擴張。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Gallbladder and the Extrahepatic Biliary System（Choledocholithiasis, cholangitis）。",
+   "fig": "img/q/105020_302_33_37.webp"
   },
   {
    "n": 38,
@@ -839,7 +840,8 @@ window.APP_EXAM_PAPERS['doc-105-1-med5'] = {
     "蒙特基亞氏骨折（Monteggia’s fracture）"
    ],
    "a": 2,
-   "exp": "✅ (C) 幼兒「前臂固定在旋前位、無法旋後」，X 光顯示近端橈骨與尺骨骨性融合——這是先天性橈尺骨黏合，因胚胎期兩骨未完成分離所致，多在孩子出現功能障礙（無法手心朝上）時才被發現。\n❌ (A) 先天性橈骨頭脫位會有肘部外觀異常與屈曲受限，X 光可見橈骨頭位置異常但無骨性融合。\n❌ (B) 臂神經叢產傷會有明顯的肌力減退與感覺異常，且出生時即發現。\n❌ (D) 蒙特吉亞骨折是外傷造成的尺骨骨折併橈骨頭脫位，有急性外傷史。\n📚 出處：Green's Operative Hand Surgery, 7th ed.（Congenital radioulnar synostosis）。"
+   "exp": "✅ (C) 幼兒「前臂固定在旋前位、無法旋後」，X 光顯示近端橈骨與尺骨骨性融合——這是先天性橈尺骨黏合，因胚胎期兩骨未完成分離所致，多在孩子出現功能障礙（無法手心朝上）時才被發現。\n❌ (A) 先天性橈骨頭脫位會有肘部外觀異常與屈曲受限，X 光可見橈骨頭位置異常但無骨性融合。\n❌ (B) 臂神經叢產傷會有明顯的肌力減退與感覺異常，且出生時即發現。\n❌ (D) 蒙特吉亞骨折是外傷造成的尺骨骨折併橈骨頭脫位，有急性外傷史。\n📚 出處：Green's Operative Hand Surgery, 7th ed.（Congenital radioulnar synostosis）。",
+   "fig": "img/q/105020_302_33_59.webp"
   },
   {
    "n": 60,
@@ -1021,7 +1023,8 @@ window.APP_EXAM_PAPERS['doc-105-1-med5'] = {
     "攝護腺肥大"
    ],
    "a": 2,
-   "exp": "✅ (C) 中年男性「無痛性血尿」是泌尿上皮癌最重要的警訊；影像顯示膀胱壁上有向腔內突出的乳突狀腫塊並有強化——這是膀胱癌的典型表現，須做膀胱鏡與經尿道切除確診。\n❌ (A) 膀胱結石在影像上是可移動的高密度鈣化影，不會強化。\n❌ (B) 膀胱炎是壁瀰漫性增厚，不會形成局部腫塊。\n❌ (D) 攝護腺肥大是腺體從膀胱底部往上頂，位置與型態都不同。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（Bladder cancer: presentation and imaging）。"
+   "exp": "✅ (C) 中年男性「無痛性血尿」是泌尿上皮癌最重要的警訊；影像顯示膀胱壁上有向腔內突出的乳突狀腫塊並有強化——這是膀胱癌的典型表現，須做膀胱鏡與經尿道切除確診。\n❌ (A) 膀胱結石在影像上是可移動的高密度鈣化影，不會強化。\n❌ (B) 膀胱炎是壁瀰漫性增厚，不會形成局部腫塊。\n❌ (D) 攝護腺肥大是腺體從膀胱底部往上頂，位置與型態都不同。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（Bladder cancer: presentation and imaging）。",
+   "fig": "img/q/105020_302_33_72.webp"
   },
   {
    "n": 73,
@@ -1035,7 +1038,8 @@ window.APP_EXAM_PAPERS['doc-105-1-med5'] = {
     "diaphragm laceration"
    ],
    "a": 0,
-   "exp": "✅ (A) 左上腹劇痛合併進行性休克，電腦斷層顯示脾臟實質內有低密度的裂痕並伴脾周血腫與腹腔積血——這是脾臟撕裂傷，也是腹部鈍傷最常見的器官損傷。\n❌ (B) 胰臟撕裂的病灶橫跨脊椎前方，位置在中線而非左上腹脾區。\n❌ (C) 腎臟撕裂位於腹膜後，常合併血尿與腎周血腫。\n❌ (D) 橫膈破裂的影像特徵是腹腔臟器疝入胸腔。\n📚 出處：ATLS Student Course Manual, 10th ed.（Abdominal Trauma）；Schwartz's, 11th ed.。"
+   "exp": "✅ (A) 左上腹劇痛合併進行性休克，電腦斷層顯示脾臟實質內有低密度的裂痕並伴脾周血腫與腹腔積血——這是脾臟撕裂傷，也是腹部鈍傷最常見的器官損傷。\n❌ (B) 胰臟撕裂的病灶橫跨脊椎前方，位置在中線而非左上腹脾區。\n❌ (C) 腎臟撕裂位於腹膜後，常合併血尿與腎周血腫。\n❌ (D) 橫膈破裂的影像特徵是腹腔臟器疝入胸腔。\n📚 出處：ATLS Student Course Manual, 10th ed.（Abdominal Trauma）；Schwartz's, 11th ed.。",
+   "fig": "img/q/105020_302_33_73.webp"
   },
   {
    "n": 74,
@@ -1049,7 +1053,8 @@ window.APP_EXAM_PAPERS['doc-105-1-med5'] = {
     "avascular necrosis"
    ],
    "a": 3,
-   "exp": "✅ (D) X 光顯示股骨頭軟骨下骨出現新月徵、密度不均與後續的關節面塌陷，而關節腔仍保留——這是股骨頭缺血性壞死的典型演變（危險因子包括類固醇、酗酒、外傷與潛水夫病）。\n❌ (A) 軟骨下囊腫是退化性關節炎的次發變化，會伴隨關節腔變窄與骨刺。\n❌ (B) 骨轉移多為多發、界限不清的溶骨或成骨病灶，且常見於骨盆與脊椎。\n❌ (C) 骨髓炎會有骨膜反應、骨質破壞與臨床發炎徵象。\n📚 出處：Rockwood and Green's Fractures in Adults, 9th ed.；Campbell's Operative Orthopaedics（Osteonecrosis of the femoral head）。"
+   "exp": "✅ (D) X 光顯示股骨頭軟骨下骨出現新月徵、密度不均與後續的關節面塌陷，而關節腔仍保留——這是股骨頭缺血性壞死的典型演變（危險因子包括類固醇、酗酒、外傷與潛水夫病）。\n❌ (A) 軟骨下囊腫是退化性關節炎的次發變化，會伴隨關節腔變窄與骨刺。\n❌ (B) 骨轉移多為多發、界限不清的溶骨或成骨病灶，且常見於骨盆與脊椎。\n❌ (C) 骨髓炎會有骨膜反應、骨質破壞與臨床發炎徵象。\n📚 出處：Rockwood and Green's Fractures in Adults, 9th ed.；Campbell's Operative Orthopaedics（Osteonecrosis of the femoral head）。",
+   "fig": "img/q/105020_302_33_74.webp"
   },
   {
    "n": 75,

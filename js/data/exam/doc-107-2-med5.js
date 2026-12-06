@@ -293,7 +293,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med5'] = {
     "雖腔內血管修補術式（TEVAR）發展迅速，但手術仍以傳統開胸置換手術為主"
    ],
    "a": 3,
-   "exp": "✅ (D) 錯的是這一項：對「複雜性」B 型主動脈剝離（持續疼痛、器官灌流不良、瘤徑擴大、破裂風險），現行首選已是「胸主動脈腔內修補術（TEVAR）」——其死亡率與併發症均低於傳統開胸置換，開胸手術已退居後線。\n❌ (A) 剝離侷限在左鎖骨下動脈以遠的降主動脈與腹主動脈，依史丹佛分類屬 B 型。\n❌ (B) 症狀持續三週未緩解代表屬複雜性剝離，需要介入治療。\n❌ (C) 發病超過 14 天即歸為慢性期（2 週內為急性、2–6 週為亞急性，分類依版本略有差異）。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Thoracic Aortic Aneurysms and Aortic Dissection；ACC/AHA Aortic Disease Guideline。"
+   "exp": "✅ (D) 錯的是這一項：對「複雜性」B 型主動脈剝離（持續疼痛、器官灌流不良、瘤徑擴大、破裂風險），現行首選已是「胸主動脈腔內修補術（TEVAR）」——其死亡率與併發症均低於傳統開胸置換，開胸手術已退居後線。\n❌ (A) 剝離侷限在左鎖骨下動脈以遠的降主動脈與腹主動脈，依史丹佛分類屬 B 型。\n❌ (B) 症狀持續三週未緩解代表屬複雜性剝離，需要介入治療。\n❌ (C) 發病超過 14 天即歸為慢性期（2 週內為急性、2–6 週為亞急性，分類依版本略有差異）。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Thoracic Aortic Aneurysms and Aortic Dissection；ACC/AHA Aortic Disease Guideline。",
+   "fig": "img/q/107080_302_33_20.webp"
   },
   {
    "n": 21,
@@ -411,7 +412,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med5'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "張奶奶已經76歲了，B型肝炎帶原多年，這次被診所醫師發現肝臟有三顆腫瘤，合併有甲型胎兒蛋白 （AFP）上升，懷疑是肝癌而住院。抽血報告如下。若考慮為患者進行手術，下列何項措施最不恰當？ Hb Platelet PT aPTT 張奶奶 10.2 40 16.2 36.4 正常值 13.5-17 138-353 9.4-12.5 26-38 單位 g/dL 10^3/mL sec sec",
+   "q": "張奶奶已經76歲了，B型肝炎帶原多年，這次被診所醫師發現肝臟有三顆腫瘤，合併有甲型胎兒蛋白 （AFP）上升，懷疑是肝癌而住院。抽血報告如下。若考慮為患者進行手術，下列何項措施最不恰當？",
    "o": [
     "肝癌嚴重，應逕行開刀",
     "血小板過低，須矯正之",
@@ -419,7 +420,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med5'] = {
     "PT異常，必須先矯正coagulopathy"
    ],
    "a": 0,
-   "exp": "✅ (A) 最不恰當：血小板只有 40,000、凝血酶原時間延長，代表肝硬化造成的凝血功能不良；肝臟手術本就出血量大，在未矯正凝血功能前逕行開刀，極可能造成無法控制的大出血。\n❌ (B) 術前應輸血小板把數值拉到安全範圍（一般 >50,000，肝切除建議更高）。\n❌ (C) 預先備妥紅血球濃厚液是肝臟手術的標準準備。\n❌ (D) 以維生素 K、新鮮冷凍血漿矯正凝血病變，是術前必要步驟。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Liver（Preoperative assessment for hepatic resection）。"
+   "exp": "✅ (A) 最不恰當：血小板只有 40,000、凝血酶原時間延長，代表肝硬化造成的凝血功能不良；肝臟手術本就出血量大，在未矯正凝血功能前逕行開刀，極可能造成無法控制的大出血。\n❌ (B) 術前應輸血小板把數值拉到安全範圍（一般 >50,000，肝切除建議更高）。\n❌ (C) 預先備妥紅血球濃厚液是肝臟手術的標準準備。\n❌ (D) 以維生素 K、新鮮冷凍血漿矯正凝血病變，是術前必要步驟。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Liver（Preoperative assessment for hepatic resection）。",
+   "fig": "img/q/107080_302_33_29.webp"
   },
   {
    "n": 30,
@@ -629,7 +631,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med5'] = {
     "手術的原則是要將腫瘤完全切除，過程中要避免傷害到肛門直腸及周邊的正常結構，並將尾骨保留"
    ],
    "a": 3,
-   "exp": "✅ (D) 錯的是這一項：薦尾椎畸胎瘤手術「必須連同尾骨一併切除」——尾骨尖端殘留的多能細胞是復發（可達三至四成）的來源，這是此手術最重要的原則。\n❌ (A) 新生兒薦尾部的巨大腫瘤，最常見的就是薦尾椎畸胎瘤（也是新生兒最常見的腫瘤）。\n❌ (B) 腫瘤血流豐富可造成動靜脈分流與高輸出性心衰竭（盜血現象），產前與產後都要密切監測。\n❌ (C) 電腦斷層或磁振造影可評估向骨盆腔與腹腔內延伸的範圍，是手術計畫的必要資訊。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Pediatric Surgery（Sacrococcygeal teratoma）。"
+   "exp": "✅ (D) 錯的是這一項：薦尾椎畸胎瘤手術「必須連同尾骨一併切除」——尾骨尖端殘留的多能細胞是復發（可達三至四成）的來源，這是此手術最重要的原則。\n❌ (A) 新生兒薦尾部的巨大腫瘤，最常見的就是薦尾椎畸胎瘤（也是新生兒最常見的腫瘤）。\n❌ (B) 腫瘤血流豐富可造成動靜脈分流與高輸出性心衰竭（盜血現象），產前與產後都要密切監測。\n❌ (C) 電腦斷層或磁振造影可評估向骨盆腔與腹腔內延伸的範圍，是手術計畫的必要資訊。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Pediatric Surgery（Sacrococcygeal teratoma）。",
+   "fig": "img/q/107080_302_33_44.webp"
   },
   {
    "n": 45,
@@ -769,7 +772,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med5'] = {
     "安排腦部核磁共振，再決定是否要住院"
    ],
    "a": 0,
-   "exp": "✅ (A) 突發劇烈頭痛合併「瞳孔放大」的第三對腦神經麻痺，是後交通動脈瘤壓迫（或已滲漏）的典型警訊——這是隨時會大出血的急症，必須立即住院並安排腦血管攝影（或電腦斷層血管攝影）確認並儘速處理。\n❌ (B) 糖尿病性動眼神經麻痺的特徵是「瞳孔功能保留」，且不會有劇烈頭痛。\n❌ (C) 重症肌無力不會有瞳孔異常，也不會突發劇痛。\n❌ (D) 在如此高度懷疑動脈瘤的情況下，安排磁振造影再決定是否住院會延誤時機。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Cranial Nerve Disorders；Schwartz's Principles of Surgery, 11th ed., Ch. Neurosurgery。"
+   "exp": "✅ (A) 突發劇烈頭痛合併「瞳孔放大」的第三對腦神經麻痺，是後交通動脈瘤壓迫（或已滲漏）的典型警訊——這是隨時會大出血的急症，必須立即住院並安排腦血管攝影（或電腦斷層血管攝影）確認並儘速處理。\n❌ (B) 糖尿病性動眼神經麻痺的特徵是「瞳孔功能保留」，且不會有劇烈頭痛。\n❌ (C) 重症肌無力不會有瞳孔異常，也不會突發劇痛。\n❌ (D) 在如此高度懷疑動脈瘤的情況下，安排磁振造影再決定是否住院會延誤時機。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Cranial Nerve Disorders；Schwartz's Principles of Surgery, 11th ed., Ch. Neurosurgery。",
+   "fig": "img/q/107080_302_33_54.webp"
   },
   {
    "n": 55,
@@ -783,7 +787,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med5'] = {
     "前交通動脈瘤破裂"
    ],
    "a": 2,
-   "exp": "✅ (C) 後交通動脈瘤緊鄰第三對腦神經，瘤體膨大或滲漏時最典型的表現就是「痛性、瞳孔受累」的動眼神經麻痺（眼瞼下垂、眼球外下偏斜、瞳孔放大且對光反應消失）。\n❌ (A) 重症肌無力的眼瞼下垂具易疲勞性、且瞳孔不受影響。\n❌ (B) 糖尿病造成的微血管缺血性麻痺，因供應瞳孔纖維的表層血流保留而「瞳孔正常」。\n❌ (D) 前交通動脈瘤破裂造成的是蜘蛛膜下腔出血與額葉症狀，不會壓迫第三對腦神經。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Cerebrovascular Diseases（Intracranial aneurysms）。"
+   "exp": "✅ (C) 後交通動脈瘤緊鄰第三對腦神經，瘤體膨大或滲漏時最典型的表現就是「痛性、瞳孔受累」的動眼神經麻痺（眼瞼下垂、眼球外下偏斜、瞳孔放大且對光反應消失）。\n❌ (A) 重症肌無力的眼瞼下垂具易疲勞性、且瞳孔不受影響。\n❌ (B) 糖尿病造成的微血管缺血性麻痺，因供應瞳孔纖維的表層血流保留而「瞳孔正常」。\n❌ (D) 前交通動脈瘤破裂造成的是蜘蛛膜下腔出血與額葉症狀，不會壓迫第三對腦神經。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Cerebrovascular Diseases（Intracranial aneurysms）。",
+   "fig": "img/q/107080_302_33_54.webp"
   },
   {
    "n": 56,
@@ -881,7 +886,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med5'] = {
     "尺骨鷹嘴突骨折（ulnar olecranon fracture）"
    ],
    "a": 1,
-   "exp": "✅ (B) X 光顯示骨折線由外髁向外上延伸、跨越生長板進入關節面（Salter-Harris 第四型），這是兒童常見的「肱骨外髁骨折」——它屬關節內骨折，容易移位且癒合不良。\n❌ (A) 肱骨髁上骨折的骨折線位於關節「外」的髁上區，前脂肪墊被推高呈帆狀徵象。\n❌ (C) 肱骨內上髁骨折多與肘關節脫臼相關，骨塊在內側。\n❌ (D) 尺骨鷹嘴突骨折的病灶在尺骨近端而非肱骨。\n📚 出處：Rockwood and Wilkins' Fractures in Children, 9th ed.（Lateral condylar fractures of the humerus）。"
+   "exp": "✅ (B) X 光顯示骨折線由外髁向外上延伸、跨越生長板進入關節面（Salter-Harris 第四型），這是兒童常見的「肱骨外髁骨折」——它屬關節內骨折，容易移位且癒合不良。\n❌ (A) 肱骨髁上骨折的骨折線位於關節「外」的髁上區，前脂肪墊被推高呈帆狀徵象。\n❌ (C) 肱骨內上髁骨折多與肘關節脫臼相關，骨塊在內側。\n❌ (D) 尺骨鷹嘴突骨折的病灶在尺骨近端而非肱骨。\n📚 出處：Rockwood and Wilkins' Fractures in Children, 9th ed.（Lateral condylar fractures of the humerus）。",
+   "fig": "img/q/107080_302_33_62.webp"
   },
   {
    "n": 63,
@@ -895,7 +901,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med5'] = {
     "手術復位及鋼針固定治療（open reduction and pinning）"
    ],
    "a": 3,
-   "exp": "✅ (D) 肱骨外髁骨折是「關節內加生長板」的骨折，只要移位超過 2 mm 就必須手術復位並以鋼針固定——復位不良會造成骨不癒合、外翻畸形與遲發性尺神經麻痺。\n❌ (A) 只冰敷與吊帶完全無法維持復位。\n❌ (B) 支架固定的穩定度不足。\n❌ (C) 僅在完全沒有移位（<2 mm）時才可考慮石膏固定並密切追蹤，本例已有移位。\n📚 出處：Rockwood and Wilkins' Fractures in Children, 9th ed.（Treatment of lateral condylar fractures）。"
+   "exp": "✅ (D) 肱骨外髁骨折是「關節內加生長板」的骨折，只要移位超過 2 mm 就必須手術復位並以鋼針固定——復位不良會造成骨不癒合、外翻畸形與遲發性尺神經麻痺。\n❌ (A) 只冰敷與吊帶完全無法維持復位。\n❌ (B) 支架固定的穩定度不足。\n❌ (C) 僅在完全沒有移位（<2 mm）時才可考慮石膏固定並密切追蹤，本例已有移位。\n📚 出處：Rockwood and Wilkins' Fractures in Children, 9th ed.（Treatment of lateral condylar fractures）。",
+   "fig": "img/q/107080_302_33_62.webp"
   },
   {
    "n": 64,
@@ -1035,7 +1042,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med5'] = {
     "colon cancer with perforation"
    ],
    "a": 0,
-   "exp": "✅ (A) 年輕男性右下腹局部劇痛但白血球幾乎正常，電腦斷層見結腸旁一個「有高密度環（發炎的臟層腹膜）包住的卵圓形脂肪密度病灶」，周邊脂肪條紋狀變化——這是腸脂垂炎，屬自限性疾病，只需止痛與觀察，不必手術。\n❌ (B) 急性腸阻塞的影像是腸段擴張與液平面。\n❌ (C) 腸套疊呈現靶心狀或香腸狀的腸中腸影像。\n❌ (D) 大腸癌穿孔會有腸壁增厚、腫塊與腹腔游離氣體。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Colon, Rectum, and Anus；放射診斷學（Epiploic appendagitis）。"
+   "exp": "✅ (A) 年輕男性右下腹局部劇痛但白血球幾乎正常，電腦斷層見結腸旁一個「有高密度環（發炎的臟層腹膜）包住的卵圓形脂肪密度病灶」，周邊脂肪條紋狀變化——這是腸脂垂炎，屬自限性疾病，只需止痛與觀察，不必手術。\n❌ (B) 急性腸阻塞的影像是腸段擴張與液平面。\n❌ (C) 腸套疊呈現靶心狀或香腸狀的腸中腸影像。\n❌ (D) 大腸癌穿孔會有腸壁增厚、腫塊與腹腔游離氣體。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Colon, Rectum, and Anus；放射診斷學（Epiploic appendagitis）。",
+   "fig": "img/q/107080_302_33_73.webp"
   },
   {
    "n": 74,
@@ -1049,7 +1057,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med5'] = {
     "traumatic pneumoencephalus"
    ],
    "a": 1,
-   "exp": "✅ (B) 影像顯示高密度的血液「沿著腦溝與腦裂分布」（而非形成局限的血塊或沿顱骨內側的新月形），這是外傷性蜘蛛膜下腔出血——它是頭部外傷最常見的顱內出血型態。\n❌ (A) 腦挫傷出血是位於腦實質內、常見於額顳葉前下方的斑點狀高密度病灶。\n❌ (C) 急性硬腦膜下血腫呈沿顱骨內板的「新月形」高密度影，可跨越骨縫。\n❌ (D) 外傷性顱內積氣是低密度（黑色）的氣體影，不是高密度。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Neurosurgery（Traumatic brain injury imaging）。"
+   "exp": "✅ (B) 影像顯示高密度的血液「沿著腦溝與腦裂分布」（而非形成局限的血塊或沿顱骨內側的新月形），這是外傷性蜘蛛膜下腔出血——它是頭部外傷最常見的顱內出血型態。\n❌ (A) 腦挫傷出血是位於腦實質內、常見於額顳葉前下方的斑點狀高密度病灶。\n❌ (C) 急性硬腦膜下血腫呈沿顱骨內板的「新月形」高密度影，可跨越骨縫。\n❌ (D) 外傷性顱內積氣是低密度（黑色）的氣體影，不是高密度。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Neurosurgery（Traumatic brain injury imaging）。",
+   "fig": "img/q/107080_302_33_74.webp"
   },
   {
    "n": 75,

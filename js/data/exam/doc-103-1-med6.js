@@ -391,7 +391,8 @@ window.APP_EXAM_PAPERS['doc-103-1-med6'] = {
     "胎兒下行主動脈血流速度波形"
    ],
    "a": 0,
-   "exp": "✅ (A) 圖示為都卜勒血流速度波形，具有收縮期高峰與舒張期持續前向血流的型態，是產科例行評估胎盤阻力用的「臍動脈血流速度波形」。\n❌ (B) 胎兒下腔靜脈波形有 a 波（心房收縮）等三相靜脈型態，與此不同。\n❌ (C) 中大腦動脈波形呈高阻力（舒張期血流極低）的腦部動脈型態。\n❌ (D) 下行主動脈的波形不是產前例行監測項目。\n📚 出處：Williams Obstetrics, 26th ed.（Umbilical artery Doppler velocimetry）。"
+   "exp": "✅ (A) 圖示為都卜勒血流速度波形，具有收縮期高峰與舒張期持續前向血流的型態，是產科例行評估胎盤阻力用的「臍動脈血流速度波形」。\n❌ (B) 胎兒下腔靜脈波形有 a 波（心房收縮）等三相靜脈型態，與此不同。\n❌ (C) 中大腦動脈波形呈高阻力（舒張期血流極低）的腦部動脈型態。\n❌ (D) 下行主動脈的波形不是產前例行監測項目。\n📚 出處：Williams Obstetrics, 26th ed.（Umbilical artery Doppler velocimetry）。",
+   "fig": "img/q/103030_102_0106_27.webp"
   },
   {
    "n": 28,
@@ -405,7 +406,8 @@ window.APP_EXAM_PAPERS['doc-103-1-med6'] = {
     "increase of middle cerebral arterial flow"
    ],
    "a": 0,
-   "exp": "✅ (A) 圖中舒張末期血流「消失」（波形在舒張末回到基線但未反向）——代表胎盤血管阻力嚴重上升，是胎兒生長受限與胎兒窘迫的警訊，須密集監測並考慮提早生產。\n❌ (B) 舒張期血流「逆流」比消失更嚴重，圖中未呈反向。\n❌ (C) 中大腦動脈血流的變化不是本圖測量的對象。\n❌ (D) 同上。\n📚 出處：Williams Obstetrics, 26th ed.（Absent or reversed end-diastolic flow）。"
+   "exp": "✅ (A) 圖中舒張末期血流「消失」（波形在舒張末回到基線但未反向）——代表胎盤血管阻力嚴重上升，是胎兒生長受限與胎兒窘迫的警訊，須密集監測並考慮提早生產。\n❌ (B) 舒張期血流「逆流」比消失更嚴重，圖中未呈反向。\n❌ (C) 中大腦動脈血流的變化不是本圖測量的對象。\n❌ (D) 同上。\n📚 出處：Williams Obstetrics, 26th ed.（Absent or reversed end-diastolic flow）。",
+   "fig": "img/q/103030_102_0106_27.webp"
   },
   {
    "n": 29,
@@ -419,7 +421,8 @@ window.APP_EXAM_PAPERS['doc-103-1-med6'] = {
     "heart"
    ],
    "a": 0,
-   "exp": "✅ (A) 圖中可見對稱的橢圓形顱骨輪廓、中線大腦鐮與兩側腦室，是標準的胎兒「頭部」橫切面（測量雙頂徑與頭圍的切面）。\n❌ (B) 胸部切面會看到心臟四腔與肋骨。\n❌ (C) 腹部切面會看到胃泡、臍靜脈與脊椎。\n❌ (D) 心臟切面會看到四個心腔與房室瓣。\n📚 出處：Williams Obstetrics, 26th ed.（Standard fetal biometry planes）。"
+   "exp": "✅ (A) 圖中可見對稱的橢圓形顱骨輪廓、中線大腦鐮與兩側腦室，是標準的胎兒「頭部」橫切面（測量雙頂徑與頭圍的切面）。\n❌ (B) 胸部切面會看到心臟四腔與肋骨。\n❌ (C) 腹部切面會看到胃泡、臍靜脈與脊椎。\n❌ (D) 心臟切面會看到四個心腔與房室瓣。\n📚 出處：Williams Obstetrics, 26th ed.（Standard fetal biometry planes）。",
+   "fig": "img/q/103030_102_0106_29.webp"
   },
   {
    "n": 30,
@@ -433,7 +436,8 @@ window.APP_EXAM_PAPERS['doc-103-1-med6'] = {
     "Down syndrome"
    ],
    "a": 1,
-   "exp": "✅ (B) 圖中側腦室（心房部）明顯擴大——超過 10 毫米即診斷為「腦室擴大症」，須進一步尋找病因（神經管缺損、感染、染色體異常）並追蹤。\n❌ (A) 無顱症的特徵是完全看不到顱蓋骨，本圖顱骨完整。\n❌ (C) 脈絡叢囊腫是脈絡叢內的小圓形無回音區，不是整個腦室擴大。\n❌ (D) 唐氏症沒有單一的超音波診斷影像，只有一系列軟指標。\n📚 出處：Williams Obstetrics, 26th ed.（Ventriculomegaly）。"
+   "exp": "✅ (B) 圖中側腦室（心房部）明顯擴大——超過 10 毫米即診斷為「腦室擴大症」，須進一步尋找病因（神經管缺損、感染、染色體異常）並追蹤。\n❌ (A) 無顱症的特徵是完全看不到顱蓋骨，本圖顱骨完整。\n❌ (C) 脈絡叢囊腫是脈絡叢內的小圓形無回音區，不是整個腦室擴大。\n❌ (D) 唐氏症沒有單一的超音波診斷影像，只有一系列軟指標。\n📚 出處：Williams Obstetrics, 26th ed.（Ventriculomegaly）。",
+   "fig": "img/q/103030_102_0106_29.webp"
   },
   {
    "n": 31,
@@ -559,7 +563,8 @@ window.APP_EXAM_PAPERS['doc-103-1-med6'] = {
     "導尿管水球（Foley catheter balloon）"
    ],
    "a": 3,
-   "exp": "✅ (D) 圖中位於子宮前方、膀胱內的長條狀管子加末端圓球——那是麻醉後放置的「導尿管與其水球」隔著膀胱壁被看到，是正常的術中所見，不是病灶。\n❌ (A) 子宮肌瘤是長在子宮壁上的實質腫塊，不會呈現長條加球狀的人工物外觀。\n❌ (B) 卵巢腫瘤位於子宮兩側的附屬器區。\n❌ (C) 子宮內膜息肉長在子宮腔內，腹腔鏡從外面根本看不到。\n📚 出處：Te Linde's Operative Gynecology, 12th ed.（Laparoscopic pelvic anatomy）。"
+   "exp": "✅ (D) 圖中位於子宮前方、膀胱內的長條狀管子加末端圓球——那是麻醉後放置的「導尿管與其水球」隔著膀胱壁被看到，是正常的術中所見，不是病灶。\n❌ (A) 子宮肌瘤是長在子宮壁上的實質腫塊，不會呈現長條加球狀的人工物外觀。\n❌ (B) 卵巢腫瘤位於子宮兩側的附屬器區。\n❌ (C) 子宮內膜息肉長在子宮腔內，腹腔鏡從外面根本看不到。\n📚 出處：Te Linde's Operative Gynecology, 12th ed.（Laparoscopic pelvic anatomy）。",
+   "fig": "img/q/103030_102_0106_39.webp"
   },
   {
    "n": 40,
@@ -1013,7 +1018,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med6'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "3 歲男孩，左眼瞳孔泛白（leukocoria），接受電腦斷層檢查，圖 A 為未注射顯影劑影像，圖 B 則為 注射顯影劑後的影像，下列何者是最可能的診斷？ 圖A 圖B",
+   "q": "3 歲男孩，左眼瞳孔泛白（leukocoria），接受電腦斷層檢查，圖 A 為未注射顯影劑影像，圖 B 則為 注射顯影劑後的影像，下列何者是最可能的診斷？",
    "o": [
     "淋巴癌（lymphoma）",
     "血管瘤（hemangioma）",
@@ -1021,7 +1026,8 @@ window.APP_EXAM_PAPERS['doc-103-1-med6'] = {
     "視網膜母細胞瘤（retinoblastoma）"
    ],
    "a": 3,
-   "exp": "✅ (D) 幼兒白瞳症加上電腦斷層在眼球內看到「含鈣化」的腫塊並在顯影後強化——這是視網膜母細胞瘤最典型的表現（九成以上有鈣化，是重要的診斷特徵）。\n❌ (A) 眼內原發淋巴瘤幾乎只見於老年人與免疫低下者。\n❌ (B) 血管瘤（脈絡膜血管瘤）不會有鈣化。\n❌ (C) 3 歲幼兒的眼內轉移極為罕見。\n📚 出處：Kanski's Clinical Ophthalmology, 9th ed.；Nelson, 21st ed.（Retinoblastoma）。"
+   "exp": "✅ (D) 幼兒白瞳症加上電腦斷層在眼球內看到「含鈣化」的腫塊並在顯影後強化——這是視網膜母細胞瘤最典型的表現（九成以上有鈣化，是重要的診斷特徵）。\n❌ (A) 眼內原發淋巴瘤幾乎只見於老年人與免疫低下者。\n❌ (B) 血管瘤（脈絡膜血管瘤）不會有鈣化。\n❌ (C) 3 歲幼兒的眼內轉移極為罕見。\n📚 出處：Kanski's Clinical Ophthalmology, 9th ed.；Nelson, 21st ed.（Retinoblastoma）。",
+   "fig": "img/q/103030_102_0106_72.webp"
   },
   {
    "n": 73,
@@ -1035,7 +1041,8 @@ window.APP_EXAM_PAPERS['doc-103-1-med6'] = {
     "多型性神經膠母細胞瘤（glioblastoma multiforme）"
    ],
    "a": 0,
-   "exp": "✅ (A) 搏動性耳鳴、聽力減退、聲音沙啞與吞嚥困難（第九、十、十一對腦神經受壓）——加上磁振造影在頸靜脈孔區看到強烈強化並帶「鹽與胡椒」訊號的腫塊，這是頸靜脈球瘤（副神經節瘤）。\n❌ (B) 脊索瘤位於斜坡中線，是溶骨性破壞的腫瘤。\n❌ (C) 神經鞘瘤也會出現在頸靜脈孔，但強化較均勻、不會有血管流空造成的鹽胡椒徵象，也不會有搏動性耳鳴。\n❌ (D) 膠質母細胞瘤是腦實質內的腫瘤。\n📚 出處：Cummings Otolaryngology, 7th ed.（Glomus jugulare tumor）。"
+   "exp": "✅ (A) 搏動性耳鳴、聽力減退、聲音沙啞與吞嚥困難（第九、十、十一對腦神經受壓）——加上磁振造影在頸靜脈孔區看到強烈強化並帶「鹽與胡椒」訊號的腫塊，這是頸靜脈球瘤（副神經節瘤）。\n❌ (B) 脊索瘤位於斜坡中線，是溶骨性破壞的腫瘤。\n❌ (C) 神經鞘瘤也會出現在頸靜脈孔，但強化較均勻、不會有血管流空造成的鹽胡椒徵象，也不會有搏動性耳鳴。\n❌ (D) 膠質母細胞瘤是腦實質內的腫瘤。\n📚 出處：Cummings Otolaryngology, 7th ed.（Glomus jugulare tumor）。",
+   "fig": "img/q/103030_102_0106_73.webp"
   },
   {
    "n": 74,
@@ -1049,7 +1056,8 @@ window.APP_EXAM_PAPERS['doc-103-1-med6'] = {
     "輸卵管卵巢膿瘍（tubo-ovarian abscess）"
    ],
    "a": 1,
-   "exp": "✅ (B) 育齡女性劇烈腹痛，未打顯影劑的電腦斷層即見附屬器區與骨盆腔內「高密度」液體（急性血液）——這是子宮外孕破裂造成的腹腔內出血，屬婦科急症（診斷必須立刻驗尿或血中絨毛膜促性腺激素）。\n❌ (A) 卵巢癌不會以急性腹痛與高密度腹水（血）表現，且好發於年長女性。\n❌ (C) 巧克力囊腫是慢性病程，內含陳舊血液但不會有急性腹腔積血。\n❌ (D) 輸卵管卵巢膿瘍會有發燒與白血球上升，積液密度低。\n📚 出處：Williams Gynecology, 4th ed.（Ruptured ectopic pregnancy: imaging）。"
+   "exp": "✅ (B) 育齡女性劇烈腹痛，未打顯影劑的電腦斷層即見附屬器區與骨盆腔內「高密度」液體（急性血液）——這是子宮外孕破裂造成的腹腔內出血，屬婦科急症（診斷必須立刻驗尿或血中絨毛膜促性腺激素）。\n❌ (A) 卵巢癌不會以急性腹痛與高密度腹水（血）表現，且好發於年長女性。\n❌ (C) 巧克力囊腫是慢性病程，內含陳舊血液但不會有急性腹腔積血。\n❌ (D) 輸卵管卵巢膿瘍會有發燒與白血球上升，積液密度低。\n📚 出處：Williams Gynecology, 4th ed.（Ruptured ectopic pregnancy: imaging）。",
+   "fig": "img/q/103030_102_0106_74.webp"
   },
   {
    "n": 75,
@@ -1063,7 +1071,8 @@ window.APP_EXAM_PAPERS['doc-103-1-med6'] = {
     "ankylosing spondylitis"
    ],
    "a": 3,
-   "exp": "✅ (D) 中年男性長年下背痛，骨盆 X 光顯示雙側薦腸關節對稱性侵蝕、硬化終至融合，脊椎呈竹節狀——這是僵直性脊椎炎。\n❌ (A) 類風濕性關節炎侵犯的是周邊小關節，薦腸關節受累罕見且不對稱。\n❌ (B) 退化性關節炎的變化在髖關節腔變窄與骨刺，不會使薦腸關節融合。\n❌ (C) 痛風性關節炎的典型是穿鑿樣骨侵蝕與痛風石，好發於第一蹠趾關節。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Ankylosing spondylitis: radiographic findings）。"
+   "exp": "✅ (D) 中年男性長年下背痛，骨盆 X 光顯示雙側薦腸關節對稱性侵蝕、硬化終至融合，脊椎呈竹節狀——這是僵直性脊椎炎。\n❌ (A) 類風濕性關節炎侵犯的是周邊小關節，薦腸關節受累罕見且不對稱。\n❌ (B) 退化性關節炎的變化在髖關節腔變窄與骨刺，不會使薦腸關節融合。\n❌ (C) 痛風性關節炎的典型是穿鑿樣骨侵蝕與痛風石，好發於第一蹠趾關節。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Ankylosing spondylitis: radiographic findings）。",
+   "fig": "img/q/103030_102_0106_75.webp"
   },
   {
    "n": 76,

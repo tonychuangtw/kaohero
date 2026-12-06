@@ -345,11 +345,12 @@ window.APP_EXAM_PAPERS['doc-110-1-med6'] = {
    "o": [
     "環甲膜切開術（cricothyrotomy）與氣管切開造口術（tracheostomy）皆為建立長期呼吸繞道之選項",
     "頸部皮膚橫向切開可避免於術中傷及前頸靜脈（anterior jugular vein）",
-    "氣管切開造口術（tracheostomy）適當位置為圖中 處",
+    "氣管切開造口術（tracheostomy）適當位置為圖中 Ⓒ 處",
     "氣切手術後如氣管內持續滲血，則可能是傷及外頸動脈之徵兆"
    ],
    "a": 2,
-   "exp": "✅ (C) 氣管切開造口的標準位置是第 2～3（或 3～4）氣管環：太高（第 1 環或環狀軟骨）會造成聲門下狹窄，太低則接近無名動脈，有致命性氣管–無名動脈瘻管的風險——圖中所標的正是這個安全區間。\n❌ (A) 環甲膜切開術只能作為緊急暫時氣道，原則上 72 小時內要改為正規氣切。\n❌ (B) 前頸靜脈是「縱向」走在頸前，橫向切開皮膚反而容易橫斷它；避開的方式是仔細分離與結紮，不是靠切開方向。\n❌ (D) 氣管內持續滲血最需要警惕的是「無名動脈」（頭臂動脈）受侵蝕，那是致命的氣管–無名動脈瘻管，不是外頸動脈。\n📚 出處：Cummings Otolaryngology, 7th ed., Tracheotomy；Shields' General Thoracic Surgery, 8th ed.。"
+   "exp": "✅ (C) 氣管切開造口的標準位置是第 2～3（或 3～4）氣管環：太高（第 1 環或環狀軟骨）會造成聲門下狹窄，太低則接近無名動脈，有致命性氣管–無名動脈瘻管的風險——圖中所標的正是這個安全區間。\n❌ (A) 環甲膜切開術只能作為緊急暫時氣道，原則上 72 小時內要改為正規氣切。\n❌ (B) 前頸靜脈是「縱向」走在頸前，橫向切開皮膚反而容易橫斷它；避開的方式是仔細分離與結紮，不是靠切開方向。\n❌ (D) 氣管內持續滲血最需要警惕的是「無名動脈」（頭臂動脈）受侵蝕，那是致命的氣管–無名動脈瘻管，不是外頸動脈。\n📚 出處：Cummings Otolaryngology, 7th ed., Tracheotomy；Shields' General Thoracic Surgery, 8th ed.。",
+   "fig": "img/q/110020_302_44_24.webp"
   },
   {
    "n": 25,
@@ -797,7 +798,8 @@ window.APP_EXAM_PAPERS['doc-110-1-med6'] = {
     "ventricle，keyhole sign"
    ],
    "a": 0,
-   "exp": "✅ (A) 超音波顯示胎兒顱骨穹窿缺失、僅見顏面部與兩側眼眶突出於腦組織之上，正面看起來像青蛙的臉，這就是無腦症在中期超音波的「青蛙徵（frog sign／frog-eye appearance）」。\n❌ (B) 香蕉徵指的是小腦因後顱窩壓力變化被往下拉扯而變形，是開放性脊柱裂（Arnold-Chiari II）的間接徵象。\n❌ (C) 檸檬徵是額骨凹陷使頭顱橫切面呈檸檬形，同樣是脊柱裂的顱內徵象，而且位置不在橋腦。\n❌ (D) 鑰匙孔徵是後尿道瓣膜造成膀胱與擴張的後尿道相連的影像，屬於泌尿道異常。\n📚 出處：Williams Obstetrics, 26th ed., Ch.14 Fetal Imaging（neural tube defects）；Callen's Ultrasonography in Obstetrics and Gynecology, 6th ed.。"
+   "exp": "✅ (A) 超音波顯示胎兒顱骨穹窿缺失、僅見顏面部與兩側眼眶突出於腦組織之上，正面看起來像青蛙的臉，這就是無腦症在中期超音波的「青蛙徵（frog sign／frog-eye appearance）」。\n❌ (B) 香蕉徵指的是小腦因後顱窩壓力變化被往下拉扯而變形，是開放性脊柱裂（Arnold-Chiari II）的間接徵象。\n❌ (C) 檸檬徵是額骨凹陷使頭顱橫切面呈檸檬形，同樣是脊柱裂的顱內徵象，而且位置不在橋腦。\n❌ (D) 鑰匙孔徵是後尿道瓣膜造成膀胱與擴張的後尿道相連的影像，屬於泌尿道異常。\n📚 出處：Williams Obstetrics, 26th ed., Ch.14 Fetal Imaging（neural tube defects）；Callen's Ultrasonography in Obstetrics and Gynecology, 6th ed.。",
+   "fig": "img/q/110020_302_44_56.webp"
   },
   {
    "n": 57,
@@ -811,7 +813,8 @@ window.APP_EXAM_PAPERS['doc-110-1-med6'] = {
     "anencephaly"
    ],
    "a": 3,
-   "exp": "✅ (D) 顱骨穹窿完全缺失、腦組織暴露且沒有大腦半球——這是無腦症（神經管上端未閉合），屬於致死性畸形，同時母血甲型胎兒蛋白會顯著升高。\n❌ (A) 唐氏症的超音波軟指標是頸部透明帶增厚、鼻骨發育不全、心臟缺損等，顱骨是完整的。\n❌ (B) 第 18 對三倍體的表現是握拳重疊指、搖椅腳、生長受限與心臟缺損。\n❌ (C) 第 13 對三倍體的表現是前腦無裂畸形、唇腭裂與多指，但顱骨仍存在。\n📚 出處：Williams Obstetrics, 26th ed., Ch.14／Ch.17；Nelson Textbook of Pediatrics, 22nd ed., Neural Tube Defects。"
+   "exp": "✅ (D) 顱骨穹窿完全缺失、腦組織暴露且沒有大腦半球——這是無腦症（神經管上端未閉合），屬於致死性畸形，同時母血甲型胎兒蛋白會顯著升高。\n❌ (A) 唐氏症的超音波軟指標是頸部透明帶增厚、鼻骨發育不全、心臟缺損等，顱骨是完整的。\n❌ (B) 第 18 對三倍體的表現是握拳重疊指、搖椅腳、生長受限與心臟缺損。\n❌ (C) 第 13 對三倍體的表現是前腦無裂畸形、唇腭裂與多指，但顱骨仍存在。\n📚 出處：Williams Obstetrics, 26th ed., Ch.14／Ch.17；Nelson Textbook of Pediatrics, 22nd ed., Neural Tube Defects。",
+   "fig": "img/q/110020_302_44_56.webp"
   },
   {
    "n": 58,
@@ -1021,7 +1024,8 @@ window.APP_EXAM_PAPERS['doc-110-1-med6'] = {
     "畸胎瘤（teratoma）"
    ],
    "a": 0,
-   "exp": "✅ (A) 磁振造影上「T1 高訊號、T2 低訊號（陰影／shading sign）」是陳舊血液產物的特徵，正是子宮內膜異位瘤（巧克力囊腫）最典型的表現——這組訊號特性幾乎可以直接診斷。\n❌ (B) 卵巢癌是含實質成分與乳突狀突起的複雜囊實性腫瘤，會顯影強化。\n❌ (C) 輸卵管卵巢膿瘍呈厚壁、周邊明顯強化、內含膿液，臨床伴發燒與白血球上升。\n❌ (D) 畸胎瘤的關鍵是含「脂肪」，在脂肪抑制序列上訊號會被壓下去，這是與出血最重要的鑑別方式。\n📚 出處：Brant and Helms' Fundamentals of Diagnostic Radiology, 5th ed., Adnexal masses（endometrioma 的 T1 bright／T2 shading）；Williams Gynecology, 4th ed., Ch.10。"
+   "exp": "✅ (A) 磁振造影上「T1 高訊號、T2 低訊號（陰影／shading sign）」是陳舊血液產物的特徵，正是子宮內膜異位瘤（巧克力囊腫）最典型的表現——這組訊號特性幾乎可以直接診斷。\n❌ (B) 卵巢癌是含實質成分與乳突狀突起的複雜囊實性腫瘤，會顯影強化。\n❌ (C) 輸卵管卵巢膿瘍呈厚壁、周邊明顯強化、內含膿液，臨床伴發燒與白血球上升。\n❌ (D) 畸胎瘤的關鍵是含「脂肪」，在脂肪抑制序列上訊號會被壓下去，這是與出血最重要的鑑別方式。\n📚 出處：Brant and Helms' Fundamentals of Diagnostic Radiology, 5th ed., Adnexal masses（endometrioma 的 T1 bright／T2 shading）；Williams Gynecology, 4th ed., Ch.10。",
+   "fig": "img/q/110020_302_44_72.webp"
   },
   {
    "n": 73,
@@ -1035,7 +1039,8 @@ window.APP_EXAM_PAPERS['doc-110-1-med6'] = {
     "X光可看到Segond fracture"
    ],
    "a": 2,
-   "exp": "✅ (C) 這一項診斷錯誤：影像所呈現的是前十字韌帶撕裂的典型組合，其相關的半月板損傷是「內側」半月板（尤其在慢性期，即 O'Donoghue 三聯傷的一部分），本例影像並不支持外側半月板撕裂。\n❌ (A) 前十字韌帶纖維不連續、走向異常，診斷正確。\n❌ (B) 股骨外髁與脛骨後外側的骨挫傷（骨髓水腫）是前十字韌帶撕裂的特徵性對吻傷（kissing contusion）。\n❌ (D) Segond 骨折是脛骨外側平台外緣的小撕脫骨折，與前十字韌帶撕裂高度相關，X 光上看得到。\n📚 出處：Brant and Helms' Fundamentals of Diagnostic Radiology, 5th ed., Knee MRI（ACL tear 的次級徵象）；Rockwood and Green's Fractures in Adults, 9th ed.。"
+   "exp": "✅ (C) 這一項診斷錯誤：影像所呈現的是前十字韌帶撕裂的典型組合，其相關的半月板損傷是「內側」半月板（尤其在慢性期，即 O'Donoghue 三聯傷的一部分），本例影像並不支持外側半月板撕裂。\n❌ (A) 前十字韌帶纖維不連續、走向異常，診斷正確。\n❌ (B) 股骨外髁與脛骨後外側的骨挫傷（骨髓水腫）是前十字韌帶撕裂的特徵性對吻傷（kissing contusion）。\n❌ (D) Segond 骨折是脛骨外側平台外緣的小撕脫骨折，與前十字韌帶撕裂高度相關，X 光上看得到。\n📚 出處：Brant and Helms' Fundamentals of Diagnostic Radiology, 5th ed., Knee MRI（ACL tear 的次級徵象）；Rockwood and Green's Fractures in Adults, 9th ed.。",
+   "fig": "img/q/110020_302_44_73.webp"
   },
   {
    "n": 74,

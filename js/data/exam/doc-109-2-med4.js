@@ -41,7 +41,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
     "Erythema multiforme"
    ],
    "a": 1,
-   "exp": "✅ (B) 服藥兩週後出現持續發燒與圖示的黏膜糜爛（唇部血痂）加上標靶樣皮疹與表皮剝離，是史蒂芬強生症候群——藥物（抗生素、抗癲癇藥）是最常見的誘因，黏膜侵犯是與其他發疹的關鍵鑑別點。\n❌ (A) 猩紅熱是砂紙樣紅疹加草莓舌，不會有黏膜糜爛與水疱剝離。\n❌ (C) 嬰兒玫瑰疹是高燒 3～5 天退燒後才出疹，好發於 6～24 個月大。\n❌ (D) 多形性紅斑主要由單純疱疹病毒誘發，以四肢的典型標靶病灶為主、黏膜侵犯輕微且不會有大片表皮剝離。\n📚 出處：Nelson Textbook of Pediatrics, 22nd ed., Stevens-Johnson Syndrome and Toxic Epidermal Necrolysis；Fitzpatrick's Dermatology, 9th ed.。"
+   "exp": "✅ (B) 服藥兩週後出現持續發燒與圖示的黏膜糜爛（唇部血痂）加上標靶樣皮疹與表皮剝離，是史蒂芬強生症候群——藥物（抗生素、抗癲癇藥）是最常見的誘因，黏膜侵犯是與其他發疹的關鍵鑑別點。\n❌ (A) 猩紅熱是砂紙樣紅疹加草莓舌，不會有黏膜糜爛與水疱剝離。\n❌ (C) 嬰兒玫瑰疹是高燒 3～5 天退燒後才出疹，好發於 6～24 個月大。\n❌ (D) 多形性紅斑主要由單純疱疹病毒誘發，以四肢的典型標靶病灶為主、黏膜侵犯輕微且不會有大片表皮剝離。\n📚 出處：Nelson Textbook of Pediatrics, 22nd ed., Stevens-Johnson Syndrome and Toxic Epidermal Necrolysis；Fitzpatrick's Dermatology, 9th ed.。",
+   "fig": "img/q/109080_302_22_2.webp"
   },
   {
    "n": 3,
@@ -489,7 +490,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
     "乾癬（psoriasis vulgaris）"
    ],
    "a": 3,
-   "exp": "✅ (D) 頭皮、手肘、膝蓋與小腿伸側出現界線分明、覆蓋銀白色厚鱗屑的紅斑丘疹，且已四年慢性反覆——這是尋常性乾癬的典型分布與病程（伸側受侵犯是與異位性皮膚炎最重要的區別）。\n❌ (A) 慢性單純苔癬是長期搔抓造成的局部皮膚增厚苔蘚化，通常單一部位且與搔癢習慣相關。\n❌ (B) 蕈狀肉芽腫好發於「非日曬部位」（臀部、大腿內側），呈斑塊狀且進展緩慢，需切片確診。\n❌ (C) 玫瑰糠疹是急性、數週內自癒的疾病，以聖誕樹狀分布在軀幹，不會持續四年。\n📚 出處：AAD《Guidelines of Care for the Management of Psoriasis》；Fitzpatrick's Dermatology, 9th ed.。"
+   "exp": "✅ (D) 頭皮、手肘、膝蓋與小腿伸側出現界線分明、覆蓋銀白色厚鱗屑的紅斑丘疹，且已四年慢性反覆——這是尋常性乾癬的典型分布與病程（伸側受侵犯是與異位性皮膚炎最重要的區別）。\n❌ (A) 慢性單純苔癬是長期搔抓造成的局部皮膚增厚苔蘚化，通常單一部位且與搔癢習慣相關。\n❌ (B) 蕈狀肉芽腫好發於「非日曬部位」（臀部、大腿內側），呈斑塊狀且進展緩慢，需切片確診。\n❌ (C) 玫瑰糠疹是急性、數週內自癒的疾病，以聖誕樹狀分布在軀幹，不會持續四年。\n📚 出處：AAD《Guidelines of Care for the Management of Psoriasis》；Fitzpatrick's Dermatology, 9th ed.。",
+   "fig": "img/q/109080_302_22_34.webp"
   },
   {
    "n": 35,
@@ -523,7 +525,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "45歲男性，數星期內於軀幹及四肢皮膚出現許多鬆垮的水疱；這些水疱非常容易破裂並留下十分疼痛之糜爛 病灶。口腔黏膜亦見有糜爛病灶，皮膚理學檢查有Nikolsky sign。將此患者病灶旁的正常皮膚切片做直接免疫 螢光檢查（direct immunofluorescent test），下列何者為最可能的結果？ 圖一 圖二 圖三 圖四",
+   "q": "45歲男性，數星期內於軀幹及四肢皮膚出現許多鬆垮的水疱；這些水疱非常容易破裂並留下十分疼痛之糜爛 病灶。口腔黏膜亦見有糜爛病灶，皮膚理學檢查有Nikolsky sign。將此患者病灶旁的正常皮膚切片做直接免疫 螢光檢查（direct immunofluorescent test），下列何者為最可能的結果？",
    "o": [
     "IgM沈積（附圖一）",
     "IgA沈積（附圖二）",
@@ -531,7 +533,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
     "IgE沈積（附圖四）"
    ],
    "a": 2,
-   "exp": "✅ (C) 鬆弛易破的水疱、疼痛的糜爛、口腔黏膜受侵犯加上 Nikolsky 徵象陽性，是尋常性天疱瘡；其自體抗體針對橋粒芯蛋白 3（desmoglein 3），直接免疫螢光呈現表皮細胞間「魚網狀」的 IgG（與 C3）沉積。\n❌ (A) IgM 沉積不是天疱瘡的模式（狼瘡的帶狀試驗才可能見到 IgM）。\n❌ (B) 表皮真皮交界處呈顆粒狀 IgA 沉積於真皮乳頭是疱疹樣皮膚炎（合併乳糜瀉）的特徵。\n❌ (D) IgE 不會以組織沉積的形式呈現在直接免疫螢光上。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Pemphigus；AAD《Guidelines of Care for the Management of Pemphigus Vulgaris》。"
+   "exp": "✅ (C) 鬆弛易破的水疱、疼痛的糜爛、口腔黏膜受侵犯加上 Nikolsky 徵象陽性，是尋常性天疱瘡；其自體抗體針對橋粒芯蛋白 3（desmoglein 3），直接免疫螢光呈現表皮細胞間「魚網狀」的 IgG（與 C3）沉積。\n❌ (A) IgM 沉積不是天疱瘡的模式（狼瘡的帶狀試驗才可能見到 IgM）。\n❌ (B) 表皮真皮交界處呈顆粒狀 IgA 沉積於真皮乳頭是疱疹樣皮膚炎（合併乳糜瀉）的特徵。\n❌ (D) IgE 不會以組織沉積的形式呈現在直接免疫螢光上。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Pemphigus；AAD《Guidelines of Care for the Management of Pemphigus Vulgaris》。",
+   "fig": "img/q/109080_302_22_37.webp"
   },
   {
    "n": 38,
@@ -657,7 +660,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
     "內頸動脈阻塞（internal carotid artery occlusion）"
    ],
    "a": 1,
-   "exp": "✅ (B) 突發「霹靂式」發作、瞬間失去意識倒地，電腦斷層顯示基底池與腦溝內的高密度血液——這是蜘蛛網膜下腔出血（多為動脈瘤破裂），必須立即做血管攝影並處理動脈瘤。\n❌ (A) 腦室內出血在斷層上是血液侷限在腦室系統，且多為其他出血的延伸。\n❌ (C) 基底動脈阻塞造成的是進行性的意識障礙與腦幹徵象，早期電腦斷層多正常。\n❌ (D) 內頸動脈阻塞造成的是對側偏癱與失語，不會以瞬間昏倒表現，早期斷層也看不到高密度出血。\n📚 出處：AHA/ASA《Guidelines for the Management of Aneurysmal Subarachnoid Hemorrhage》；Adams and Victor's Principles of Neurology, 12th ed.。"
+   "exp": "✅ (B) 突發「霹靂式」發作、瞬間失去意識倒地，電腦斷層顯示基底池與腦溝內的高密度血液——這是蜘蛛網膜下腔出血（多為動脈瘤破裂），必須立即做血管攝影並處理動脈瘤。\n❌ (A) 腦室內出血在斷層上是血液侷限在腦室系統，且多為其他出血的延伸。\n❌ (C) 基底動脈阻塞造成的是進行性的意識障礙與腦幹徵象，早期電腦斷層多正常。\n❌ (D) 內頸動脈阻塞造成的是對側偏癱與失語，不會以瞬間昏倒表現，早期斷層也看不到高密度出血。\n📚 出處：AHA/ASA《Guidelines for the Management of Aneurysmal Subarachnoid Hemorrhage》；Adams and Victor's Principles of Neurology, 12th ed.。",
+   "fig": "img/q/109080_302_22_46.webp"
   },
   {
    "n": 47,
@@ -1049,7 +1053,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
     "血管瘤"
    ],
    "a": 0,
-   "exp": "✅ (A) 兩歲幼兒的胸腺仍然很大，在前縱膈（主動脈弓前方）呈現均質軟組織影，常在胸部 X 光上被誤判為縱膈腔變寬；它會隨呼吸與心跳變形、不壓迫周邊構造，是正常結構而非病灶。\n❌ (B) 淋巴瘤會造成腫塊壓迫氣管與血管、密度不均，且常合併症狀。\n❌ (C) 淋巴管瘤是分葉狀的囊性低密度病灶，會穿插在組織間隙。\n❌ (D) 血管瘤在注射對比劑後會有明顯的血管性強化。\n📚 出處：Brant and Helms' Fundamentals of Diagnostic Radiology, 5th ed., Pediatric Chest（normal thymus）；Nelson Textbook of Pediatrics, 22nd ed.。"
+   "exp": "✅ (A) 兩歲幼兒的胸腺仍然很大，在前縱膈（主動脈弓前方）呈現均質軟組織影，常在胸部 X 光上被誤判為縱膈腔變寬；它會隨呼吸與心跳變形、不壓迫周邊構造，是正常結構而非病灶。\n❌ (B) 淋巴瘤會造成腫塊壓迫氣管與血管、密度不均，且常合併症狀。\n❌ (C) 淋巴管瘤是分葉狀的囊性低密度病灶，會穿插在組織間隙。\n❌ (D) 血管瘤在注射對比劑後會有明顯的血管性強化。\n📚 出處：Brant and Helms' Fundamentals of Diagnostic Radiology, 5th ed., Pediatric Chest（normal thymus）；Nelson Textbook of Pediatrics, 22nd ed.。",
+   "fig": "img/q/109080_302_22_74.webp"
   },
   {
    "n": 75,
@@ -1063,7 +1068,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
     "硬腦膜下血腫（subdural hematoma）"
    ],
    "a": 0,
-   "exp": "✅ (A) 未打對比劑的電腦斷層上，基底池、外側裂與腦溝內出現高密度（白色）血液，是蜘蛛網膜下腔出血的診斷性影像；配合突然昏倒的病史，最可能是動脈瘤破裂。\n❌ (B) 硬腦膜外血腫是「凸透鏡形」、不越過骨縫的高密度病灶。\n❌ (C) 急性腦梗塞在早期斷層上是低密度或僅見早期缺血徵象，不會是高密度。\n❌ (D) 硬腦膜下血腫呈「新月形」沿腦表面分布，可越過骨縫。\n📚 出處：Brant and Helms' Fundamentals of Diagnostic Radiology, 5th ed., Neuroimaging；AHA/ASA《Aneurysmal Subarachnoid Hemorrhage Guideline》。"
+   "exp": "✅ (A) 未打對比劑的電腦斷層上，基底池、外側裂與腦溝內出現高密度（白色）血液，是蜘蛛網膜下腔出血的診斷性影像；配合突然昏倒的病史，最可能是動脈瘤破裂。\n❌ (B) 硬腦膜外血腫是「凸透鏡形」、不越過骨縫的高密度病灶。\n❌ (C) 急性腦梗塞在早期斷層上是低密度或僅見早期缺血徵象，不會是高密度。\n❌ (D) 硬腦膜下血腫呈「新月形」沿腦表面分布，可越過骨縫。\n📚 出處：Brant and Helms' Fundamentals of Diagnostic Radiology, 5th ed., Neuroimaging；AHA/ASA《Aneurysmal Subarachnoid Hemorrhage Guideline》。",
+   "fig": "img/q/109080_302_22_75.webp"
   },
   {
    "n": 76,

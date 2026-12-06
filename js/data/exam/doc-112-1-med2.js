@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "假設某研究利用100人之樣本評估12歲兒童的智力測驗分數（IQ，範圍80～140分）與產前暴露到多氯聯苯 （Polychlorinated biphenyls, PCBs，範圍500～1800 ng/g of Fat）之關係，建構其迴歸模式如下： =125.7- 0.02×PCBs，迴歸模式之判定係數（R2）為0.4。下列敘述何者最正確？",
+   "q": "假設某研究利用100人之樣本評估12歲兒童的智力測驗分數（IQ，範圍80～140分）與產前暴露到多氯聯苯 （Polychlorinated biphenyls, PCBs，範圍500～1800 ng/g of Fat）之關係，建構其迴歸模式如下：ÎQ = 125.7 - 0.02×PCBs，迴歸模式之判定係數（R2）為0.4。下列敘述何者最正確？",
    "o": [
     "IQ與PCBs的Pearson相關係數為 -0.02，呈負相關",
     "此模式之依變項（dependent variable）為PCBs，自變項（independent variable）為IQ",

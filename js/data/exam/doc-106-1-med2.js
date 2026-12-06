@@ -1301,7 +1301,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med2'] = {
     "VHL基因發生低甲基化（hypomethylation）"
    ],
    "a": 3,
-   "exp": "✅ (D) 最不可能：VHL 這個抑癌基因在腎透明細胞癌是被「高」甲基化而沉默（表觀遺傳失活），不是低甲基化；低甲基化通常是活化基因表現，方向相反。\n❌ (A) 第 3 對染色體短臂缺失（3p-）是腎透明細胞癌最常見的染色體變化。\n❌ (B) 3p 與其他染色體（如 5q、6p）的不平衡易位也常造成 3p 物質喪失。\n❌ (C) 散發性腎透明細胞癌中，另一套 VHL 等位基因常有體細胞突變（符合二次打擊）。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch. The Kidney（Clear cell renal cell carcinoma, VHL gene）。"
+   "exp": "✅ (D) 最不可能：VHL 這個抑癌基因在腎透明細胞癌是被「高」甲基化而沉默（表觀遺傳失活），不是低甲基化；低甲基化通常是活化基因表現，方向相反。\n❌ (A) 第 3 對染色體短臂缺失（3p-）是腎透明細胞癌最常見的染色體變化。\n❌ (B) 3p 與其他染色體（如 5q、6p）的不平衡易位也常造成 3p 物質喪失。\n❌ (C) 散發性腎透明細胞癌中，另一套 VHL 等位基因常有體細胞突變（符合二次打擊）。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch. The Kidney（Clear cell renal cell carcinoma, VHL gene）。",
+   "fig": "img/q/106100_301_22_92.webp"
   },
   {
    "n": 93,
@@ -1399,7 +1400,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med2'] = {
     "白血病細胞"
    ],
    "a": 1,
-   "exp": "✅ (B) 白血病化療後免疫低下、先出現肺部浸潤再擴散到腦部造成出血性壞死病灶——這是侵襲性黴菌（麴菌或毛黴菌）血行播散的典型路徑，鏡下可見侵入血管壁的菌絲。\n❌ (A) 細菌性腦膿瘍以中性球與膿液為主，不會有菌絲構造。\n❌ (C) 病毒性腦炎表現為神經元內包涵體、微膠細胞結節與血管周圍淋巴球浸潤，不造成血管侵犯性壞死。\n❌ (D) 白血病細胞浸潤中樞多在腦膜（腦膜白血病），不會以肺部病灶先行再造成腦壞死。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch. The Central Nervous System（Fungal infections）；Ch. The Lung（Invasive aspergillosis）。"
+   "exp": "✅ (B) 白血病化療後免疫低下、先出現肺部浸潤再擴散到腦部造成出血性壞死病灶——這是侵襲性黴菌（麴菌或毛黴菌）血行播散的典型路徑，鏡下可見侵入血管壁的菌絲。\n❌ (A) 細菌性腦膿瘍以中性球與膿液為主，不會有菌絲構造。\n❌ (C) 病毒性腦炎表現為神經元內包涵體、微膠細胞結節與血管周圍淋巴球浸潤，不造成血管侵犯性壞死。\n❌ (D) 白血病細胞浸潤中樞多在腦膜（腦膜白血病），不會以肺部病灶先行再造成腦壞死。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch. The Central Nervous System（Fungal infections）；Ch. The Lung（Invasive aspergillosis）。",
+   "fig": "img/q/106100_301_22_99.webp"
   },
   {
    "n": 100,

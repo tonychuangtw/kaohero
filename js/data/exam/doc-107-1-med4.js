@@ -97,7 +97,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med4'] = {
     "ANCA-mediated腎絲球腎炎（ANCA-mediated glomerulonephritis）合併急性腎衰竭"
    ],
    "a": 1,
-   "exp": "✅ (B) 急進性腎絲球腎炎合併細胞性半月體、免疫螢光可見免疫複合體沉積，而「補體 C3、C4 皆正常」——在青少年最符合的是 IgA 腎病變（它的補體不會下降，這正是與感染後腎炎的關鍵區別）。\n❌ (A) 鏈球菌感染後腎炎的 C3 會明顯「下降」（約 6–8 週後回升）。\n❌ (C) 第四類狼瘡腎炎的 C3 與 C4 通常同時下降，且應有其他系統性表現與自體抗體。\n❌ (D) ANCA 相關腎絲球腎炎屬「寡免疫型」，免疫螢光幾乎不見免疫複合體沉積。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. IgA Nephropathy；Ch. Rapidly Progressive Glomerulonephritis。"
+   "exp": "✅ (B) 急進性腎絲球腎炎合併細胞性半月體、免疫螢光可見免疫複合體沉積，而「補體 C3、C4 皆正常」——在青少年最符合的是 IgA 腎病變（它的補體不會下降，這正是與感染後腎炎的關鍵區別）。\n❌ (A) 鏈球菌感染後腎炎的 C3 會明顯「下降」（約 6–8 週後回升）。\n❌ (C) 第四類狼瘡腎炎的 C3 與 C4 通常同時下降，且應有其他系統性表現與自體抗體。\n❌ (D) ANCA 相關腎絲球腎炎屬「寡免疫型」，免疫螢光幾乎不見免疫複合體沉積。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. IgA Nephropathy；Ch. Rapidly Progressive Glomerulonephritis。",
+   "fig": "img/q/107020_302_22_6.webp"
   },
   {
    "n": 7,
@@ -517,7 +518,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med4'] = {
     "friction induced melanonychia"
    ],
    "a": 1,
-   "exp": "✅ (B) 單一指甲出現持續一年、逐漸變寬且顏色不均的縱向黑色條紋，尤其色素蔓延到甲褶皮膚（Hutchinson 徵象）時，必須高度懷疑甲下黑色素瘤，應立即切片（拇趾與拇指是好發部位）。\n❌ (A) 甲下血腫會隨指甲生長往外推移並在數月內消失，不會持續一年。\n❌ (C) 甲母痣多見於兒童、條紋界線整齊且寬度穩定。\n❌ (D) 摩擦造成的黑甲症多發生在多個腳趾且與鞋子壓迫部位相符。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Melanoma（Acral lentiginous and subungual melanoma）。"
+   "exp": "✅ (B) 單一指甲出現持續一年、逐漸變寬且顏色不均的縱向黑色條紋，尤其色素蔓延到甲褶皮膚（Hutchinson 徵象）時，必須高度懷疑甲下黑色素瘤，應立即切片（拇趾與拇指是好發部位）。\n❌ (A) 甲下血腫會隨指甲生長往外推移並在數月內消失，不會持續一年。\n❌ (C) 甲母痣多見於兒童、條紋界線整齊且寬度穩定。\n❌ (D) 摩擦造成的黑甲症多發生在多個腳趾且與鞋子壓迫部位相符。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Melanoma（Acral lentiginous and subungual melanoma）。",
+   "fig": "img/q/107020_302_22_36.webp"
   },
   {
    "n": 37,
@@ -545,7 +547,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med4'] = {
     "過敏性接觸性皮膚炎；因為對於染髮劑中的對苯二胺（para-phenylenediamine）過敏"
    ],
    "a": 3,
-   "exp": "✅ (D) 「重複暴露後才發作、且潛伏 1–3 天」是延遲型（第四型）過敏的典型時序；染髮劑中的對苯二胺是全球最常見的染髮過敏原，屬過敏性接觸皮膚炎，可用貼膚試驗證實。\n❌ (A) 刺激性接觸皮膚炎在首次接觸就會發作、與濃度和接觸時間成正比，且不需致敏。\n❌ (B) 洗髮精的介面活性劑造成的多是刺激性反應，且不會有這種延遲數天的致敏模式。\n❌ (C) 對苯二胺確實是元凶，但機轉是免疫媒介的過敏而非單純刺激。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Allergic Contact Dermatitis（Para-phenylenediamine）。"
+   "exp": "✅ (D) 「重複暴露後才發作、且潛伏 1–3 天」是延遲型（第四型）過敏的典型時序；染髮劑中的對苯二胺是全球最常見的染髮過敏原，屬過敏性接觸皮膚炎，可用貼膚試驗證實。\n❌ (A) 刺激性接觸皮膚炎在首次接觸就會發作、與濃度和接觸時間成正比，且不需致敏。\n❌ (B) 洗髮精的介面活性劑造成的多是刺激性反應，且不會有這種延遲數天的致敏模式。\n❌ (C) 對苯二胺確實是元凶，但機轉是免疫媒介的過敏而非單純刺激。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Allergic Contact Dermatitis（Para-phenylenediamine）。",
+   "fig": "img/q/107020_302_22_38.webp"
   },
   {
    "n": 39,
@@ -559,7 +562,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med4'] = {
     "化生骨贅（exostosis）"
    ],
    "a": 2,
-   "exp": "✅ (C) 蹠疣由人類乳突病毒感染引起：病灶會「中斷皮紋」，削去表層角質後可見黑色點狀的血栓微血管，且「側向擠壓」時疼痛更明顯——這三點是與雞眼、胼胝鑑別的關鍵。\n❌ (A) 胼胝是受壓部位瀰漫性的角質增厚，通常不痛且皮紋仍連續。\n❌ (B) 雞眼中央有角質栓，垂直下壓時最痛，皮紋不會中斷。\n❌ (D) 骨贅是骨性突起，觸診硬如骨頭且 X 光可見，不是角化結節。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Human Papillomavirus Infections（Plantar warts）。"
+   "exp": "✅ (C) 蹠疣由人類乳突病毒感染引起：病灶會「中斷皮紋」，削去表層角質後可見黑色點狀的血栓微血管，且「側向擠壓」時疼痛更明顯——這三點是與雞眼、胼胝鑑別的關鍵。\n❌ (A) 胼胝是受壓部位瀰漫性的角質增厚，通常不痛且皮紋仍連續。\n❌ (B) 雞眼中央有角質栓，垂直下壓時最痛，皮紋不會中斷。\n❌ (D) 骨贅是骨性突起，觸診硬如骨頭且 X 光可見，不是角化結節。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Human Papillomavirus Infections（Plantar warts）。",
+   "fig": "img/q/107020_302_22_39.webp"
   },
   {
    "n": 40,
@@ -587,7 +591,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med4'] = {
     "皮脂腺細胞癌（Sebaceous carcinoma）"
    ],
    "a": 2,
-   "exp": "✅ (C) 老年人在臉部曝曬部位出現珍珠樣光澤、邊緣捲起並可見表面微血管擴張、中央潰瘍結痂的緩慢生長結節，是基底細胞癌——它是最常見的皮膚癌，局部侵犯但極少轉移。\n❌ (A) 鱗狀細胞癌多呈粗糙角化的紅色斑塊或潰瘍，常由日光性角化演變而來，且有轉移風險。\n❌ (B) 黑色素瘤以不對稱、邊緣不規則、顏色不均的色素病灶表現。\n❌ (D) 皮脂腺癌罕見，好發於眼瞼並常偽裝成霰粒腫。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Basal Cell Carcinoma。"
+   "exp": "✅ (C) 老年人在臉部曝曬部位出現珍珠樣光澤、邊緣捲起並可見表面微血管擴張、中央潰瘍結痂的緩慢生長結節，是基底細胞癌——它是最常見的皮膚癌，局部侵犯但極少轉移。\n❌ (A) 鱗狀細胞癌多呈粗糙角化的紅色斑塊或潰瘍，常由日光性角化演變而來，且有轉移風險。\n❌ (B) 黑色素瘤以不對稱、邊緣不規則、顏色不均的色素病灶表現。\n❌ (D) 皮脂腺癌罕見，好發於眼瞼並常偽裝成霰粒腫。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Basal Cell Carcinoma。",
+   "fig": "img/q/107020_302_22_41.webp"
   },
   {
    "n": 42,
@@ -643,7 +648,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med4'] = {
     "水疱性表皮鬆解症（epidermolysis bullosa）"
    ],
    "a": 2,
-   "exp": "✅ (C) 自幼發病、全身廣泛而持續的乾燥鱗屑（尤其四肢伸側呈魚鱗狀、屈側相對保留），是魚鱗癬——多為遺傳性角化障礙（尋常型魚鱗癬與 filaggrin 基因突變有關）。\n❌ (A) 乾癬是邊界清楚的紅色斑塊覆銀白色厚鱗屑，好發於頭皮、肘膝伸側，且多在青春期後發病。\n❌ (B) 體癬呈環狀、邊緣隆起鱗屑而中央消退，且不會是全身自幼持續存在。\n❌ (D) 水疱性表皮鬆解症以摩擦後起水疱與糜爛為主，不是脫屑。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Disorders of Keratinization（Ichthyoses）。"
+   "exp": "✅ (C) 自幼發病、全身廣泛而持續的乾燥鱗屑（尤其四肢伸側呈魚鱗狀、屈側相對保留），是魚鱗癬——多為遺傳性角化障礙（尋常型魚鱗癬與 filaggrin 基因突變有關）。\n❌ (A) 乾癬是邊界清楚的紅色斑塊覆銀白色厚鱗屑，好發於頭皮、肘膝伸側，且多在青春期後發病。\n❌ (B) 體癬呈環狀、邊緣隆起鱗屑而中央消退，且不會是全身自幼持續存在。\n❌ (D) 水疱性表皮鬆解症以摩擦後起水疱與糜爛為主，不是脫屑。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Disorders of Keratinization（Ichthyoses）。",
+   "fig": "img/q/107020_302_22_45.webp"
   },
   {
    "n": 46,
@@ -1077,7 +1083,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med4'] = {
     "右支氣管異物導致完全阻塞"
    ],
    "a": 2,
-   "exp": "✅ (C) 最不可能：影像顯示右側胸腔全白且縱膈往「患側（右）」偏移，代表右肺容積減少；大量肋膜積水是佔位病灶，會把縱膈推向「對側（左）」，方向正好相反。\n❌ (A) 右肺發育不全造成該側容積缺失，縱膈往右移位，符合。\n❌ (B) 右肺塌陷同樣是容積喪失，縱膈被拉向患側。\n❌ (D) 支氣管完全阻塞導致遠端肺葉塌陷，影像表現與 (B) 相同。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Atelectasis；放射診斷學（縱膈偏移方向的判讀原則）。"
+   "exp": "✅ (C) 最不可能：影像顯示右側胸腔全白且縱膈往「患側（右）」偏移，代表右肺容積減少；大量肋膜積水是佔位病灶，會把縱膈推向「對側（左）」，方向正好相反。\n❌ (A) 右肺發育不全造成該側容積缺失，縱膈往右移位，符合。\n❌ (B) 右肺塌陷同樣是容積喪失，縱膈被拉向患側。\n❌ (D) 支氣管完全阻塞導致遠端肺葉塌陷，影像表現與 (B) 相同。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Atelectasis；放射診斷學（縱膈偏移方向的判讀原則）。",
+   "fig": "img/q/107020_302_22_76.webp"
   },
   {
    "n": 77,

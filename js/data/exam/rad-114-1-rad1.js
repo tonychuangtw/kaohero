@@ -177,7 +177,7 @@ window.APP_EXAM_PAPERS['rad-114-1-rad1'] = {
    "o": [
     "脛前肌（tibialis anterior）",
     "腓長肌（fibularis longus）",
-    "伸 長肌（extensor hallucis longus）",
+    "伸𧿹長肌（extensor hallucis longus）",
     "伸趾長肌（extensor digitorum longus）"
    ],
    "a": 1,

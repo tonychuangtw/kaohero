@@ -125,7 +125,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med4'] = {
     "發育中斷（disruption）"
    ],
    "a": 3,
-   "exp": "✅ (D) 發育中斷（disruption）：發育中斷指原本正常發育的組織，因外來因素（如羊膜索帶壓迫、血管阻斷、感染）破壞而形成的缺陷；圖示的環狀縊痕與遠端截肢即羊膜索帶症候群的典型表現。\n❌ (A) 畸形（malformation）：指器官自胚胎發生之初即因內在因素而形成異常，如心室中隔缺損、唇顎裂。\n❌ (B) 發育不良（dysplasia）：指細胞在組織內的排列組織異常，如骨骼發育不良、血管瘤。\n❌ (C) 形變（deformation）：指正常形成的構造受外力（如羊水過少、子宮壓迫）擠壓而改變形狀，如馬蹄內翻足、斜頸，通常可逆。\n📚 出處：Nelson《Textbook of Pediatrics》第 22 版，先天畸形的分類（malformation／deformation／disruption／dysplasia）；Jones《Smith's Recognizable Patterns of Human Malformation》第 8 版。"
+   "exp": "✅ (D) 發育中斷（disruption）：發育中斷指原本正常發育的組織，因外來因素（如羊膜索帶壓迫、血管阻斷、感染）破壞而形成的缺陷；圖示的環狀縊痕與遠端截肢即羊膜索帶症候群的典型表現。\n❌ (A) 畸形（malformation）：指器官自胚胎發生之初即因內在因素而形成異常，如心室中隔缺損、唇顎裂。\n❌ (B) 發育不良（dysplasia）：指細胞在組織內的排列組織異常，如骨骼發育不良、血管瘤。\n❌ (C) 形變（deformation）：指正常形成的構造受外力（如羊水過少、子宮壓迫）擠壓而改變形狀，如馬蹄內翻足、斜頸，通常可逆。\n📚 出處：Nelson《Textbook of Pediatrics》第 22 版，先天畸形的分類（malformation／deformation／disruption／dysplasia）；Jones《Smith's Recognizable Patterns of Human Malformation》第 8 版。",
+   "fig": "img/q/115070_302_0102_8.webp"
   },
   {
    "n": 9,
@@ -517,7 +518,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med4'] = {
     "血清免疫球蛋白 E（IgE）"
    ],
    "a": 3,
-   "exp": "✅ (D) 血清免疫球蛋白 E（IgE）：本例為典型的 IgA 血管炎（類過敏性紫斑症）——感冒後出現下肢可觸摸性紫斑，合併腹痛與關節痛。其致病機轉為 IgA1 免疫複合物沉積，與 IgE 無關，故不需檢驗 IgE。\n❌ (A) 皮膚切片併免疫螢光染色：正確且關鍵，可見白血球破碎性血管炎與血管壁 IgA 沉積，是確診依據。\n❌ (B) 紅血球沉降速率：正確，用於評估發炎程度與追蹤病情。\n❌ (C) 尿液檢查：正確且必要，用以偵測血尿與蛋白尿，決定是否有腎臟侵犯，並須持續追蹤數月。\n📚 出處：Nelson《Textbook of Pediatrics》第 22 版，IgA 血管炎章；EULAR/PRINTO/PRES 兒童血管炎分類標準（2010）。"
+   "exp": "✅ (D) 血清免疫球蛋白 E（IgE）：本例為典型的 IgA 血管炎（類過敏性紫斑症）——感冒後出現下肢可觸摸性紫斑，合併腹痛與關節痛。其致病機轉為 IgA1 免疫複合物沉積，與 IgE 無關，故不需檢驗 IgE。\n❌ (A) 皮膚切片併免疫螢光染色：正確且關鍵，可見白血球破碎性血管炎與血管壁 IgA 沉積，是確診依據。\n❌ (B) 紅血球沉降速率：正確，用於評估發炎程度與追蹤病情。\n❌ (C) 尿液檢查：正確且必要，用以偵測血尿與蛋白尿，決定是否有腎臟侵犯，並須持續追蹤數月。\n📚 出處：Nelson《Textbook of Pediatrics》第 22 版，IgA 血管炎章；EULAR/PRINTO/PRES 兒童血管炎分類標準（2010）。",
+   "fig": "img/q/115070_302_0102_36.webp"
   },
   {
    "n": 37,
@@ -559,7 +561,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med4'] = {
     "不可自行抓摳病灶，以免周邊皮膚自體接種傳染"
    ],
    "a": 1,
-   "exp": "✅ (B) 此疾病可自行消失，所以不需抽血檢查及治療（此敘述錯誤）：本例為傳染性軟疣。成人若在生殖器周圍或大量、頑固發作，須考慮性接觸傳染與免疫低下（尤其應篩檢 HIV），並非一律觀察即可；且為避免自體接種與傳染他人，多數仍建議治療。\n❌ (A) 可擠出中心角質栓子並以 Giemsa 染色鏡檢確診：正確，可見特徵性的軟疣小體（Henderson-Paterson bodies）。\n❌ (C) 病理可見表皮細胞內大型嗜伊紅性包涵體：正確，即胞質內的軟疣小體。\n❌ (D) 不可自行抓摳以免自體接種傳染：正確，搔抓會沿抓痕擴散（同形反應）。\n📚 出處：Fitzpatrick《Dermatology in General Medicine》第 9 版，痘病毒感染章；CDC《Molluscum Contagiosum》臨床資料。"
+   "exp": "✅ (B) 此疾病可自行消失，所以不需抽血檢查及治療（此敘述錯誤）：本例為傳染性軟疣。成人若在生殖器周圍或大量、頑固發作，須考慮性接觸傳染與免疫低下（尤其應篩檢 HIV），並非一律觀察即可；且為避免自體接種與傳染他人，多數仍建議治療。\n❌ (A) 可擠出中心角質栓子並以 Giemsa 染色鏡檢確診：正確，可見特徵性的軟疣小體（Henderson-Paterson bodies）。\n❌ (C) 病理可見表皮細胞內大型嗜伊紅性包涵體：正確，即胞質內的軟疣小體。\n❌ (D) 不可自行抓摳以免自體接種傳染：正確，搔抓會沿抓痕擴散（同形反應）。\n📚 出處：Fitzpatrick《Dermatology in General Medicine》第 9 版，痘病毒感染章；CDC《Molluscum Contagiosum》臨床資料。",
+   "fig": "img/q/115070_302_0102_39.webp"
   },
   {
    "n": 40,
@@ -573,7 +576,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med4'] = {
     "甲下外生骨（subungual exostosis）"
    ],
    "a": 2,
-   "exp": "✅ (C) 黏液樣偽囊腫（myxoid pseudocyst）：位於甲近端皺襞的半透明結節，壓迫甲母質而在指甲上造成一條縱向凹溝，是最典型的臨床組合；磁振造影呈 T2 高訊號的囊性病灶並常與遠端指間關節相通（多伴退化性關節炎）。\n❌ (A) 血管球腫瘤：以劇烈的搏動性疼痛、對冷敏感與壓痛點極為侷限為特徵，病灶位於「甲床下」而非甲皺襞，且甲板變化多為縱向紅線。\n❌ (B) 波文氏病：即原位鱗狀細胞癌，表現為甲周持續不癒的角化性紅斑或疣狀增生，不會是壓痛性圓形結節。\n❌ (D) 甲下外生骨：好發於年輕人的拇趾，為遠端趾骨長出的骨性突起，將甲板頂起，X 光即可見骨性病灶。\n📚 出處：Fitzpatrick《Dermatology in General Medicine》第 9 版，指甲疾病章；Baran & Dawber《Diseases of the Nails and Their Management》第 5 版。"
+   "exp": "✅ (C) 黏液樣偽囊腫（myxoid pseudocyst）：位於甲近端皺襞的半透明結節，壓迫甲母質而在指甲上造成一條縱向凹溝，是最典型的臨床組合；磁振造影呈 T2 高訊號的囊性病灶並常與遠端指間關節相通（多伴退化性關節炎）。\n❌ (A) 血管球腫瘤：以劇烈的搏動性疼痛、對冷敏感與壓痛點極為侷限為特徵，病灶位於「甲床下」而非甲皺襞，且甲板變化多為縱向紅線。\n❌ (B) 波文氏病：即原位鱗狀細胞癌，表現為甲周持續不癒的角化性紅斑或疣狀增生，不會是壓痛性圓形結節。\n❌ (D) 甲下外生骨：好發於年輕人的拇趾，為遠端趾骨長出的骨性突起，將甲板頂起，X 光即可見骨性病灶。\n📚 出處：Fitzpatrick《Dermatology in General Medicine》第 9 版，指甲疾病章；Baran & Dawber《Diseases of the Nails and Their Management》第 5 版。",
+   "fig": "img/q/115070_302_0102_40.webp"
   },
   {
    "n": 41,
@@ -587,7 +591,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med4'] = {
     "血管瘤（hemangioma）"
    ],
    "a": 0,
-   "exp": "✅ (A) 皮膚纖維瘤（dermatofibroma）：好發於四肢的硬實小結節，捏擠時因病灶與其上表皮相連而向下凹陷，即典型的酒窩徵（dimple sign／Fitzpatrick sign），是臨床診斷的關鍵。\n❌ (B) 脂肪瘤：質地柔軟、可推動、界線清楚，捏擠不會凹陷，且通常較大。\n❌ (C) 神經纖維瘤：質軟且具「鈕扣孔」現象——按壓時可陷入皮下缺損，與捏擠邊緣造成的酒窩徵不同。\n❌ (D) 血管瘤：呈紅紫色、可壓迫褪色，質地不硬。\n📚 出處：Fitzpatrick《Dermatology in General Medicine》第 9 版，纖維組織腫瘤章；WHO《Classification of Skin Tumours》第 4 版。"
+   "exp": "✅ (A) 皮膚纖維瘤（dermatofibroma）：好發於四肢的硬實小結節，捏擠時因病灶與其上表皮相連而向下凹陷，即典型的酒窩徵（dimple sign／Fitzpatrick sign），是臨床診斷的關鍵。\n❌ (B) 脂肪瘤：質地柔軟、可推動、界線清楚，捏擠不會凹陷，且通常較大。\n❌ (C) 神經纖維瘤：質軟且具「鈕扣孔」現象——按壓時可陷入皮下缺損，與捏擠邊緣造成的酒窩徵不同。\n❌ (D) 血管瘤：呈紅紫色、可壓迫褪色，質地不硬。\n📚 出處：Fitzpatrick《Dermatology in General Medicine》第 9 版，纖維組織腫瘤章；WHO《Classification of Skin Tumours》第 4 版。",
+   "fig": "img/q/115070_302_0102_41.webp"
   },
   {
    "n": 42,
@@ -1049,7 +1054,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med4'] = {
     "應該做電腦斷層血管造影（CTA）來排除血管病變"
    ],
    "a": 1,
-   "exp": "✅ (B) 比較像外傷造成的腦出血（此敘述錯誤）：影像顯示蜘蛛網膜下腔出血合併腦實質內血塊，且患者以「頭痛」自行就醫、無外傷病史，最符合動脈瘤破裂等自發性血管病變；外傷性出血典型分布於腦凸面與對衝部位，且應有外傷史與顱骨或頭皮的傷害跡象。\n❌ (A) 有蜘蛛網膜下腔出血：正確，影像中基底池與腦溝呈高密度充填。\n❌ (C) 有腦組織實質的出血：正確，實質內可見高密度血塊。\n❌ (D) 應做電腦斷層血管造影排除血管病變：正確，自發性蜘蛛網膜下腔出血的標準流程即以 CTA 尋找動脈瘤或動靜脈畸形。\n📚 出處：AHA/ASA《Guidelines for the Management of Aneurysmal Subarachnoid Hemorrhage》；Harrison《Principles of Internal Medicine》第 21 版腦血管疾病章。"
+   "exp": "✅ (B) 比較像外傷造成的腦出血（此敘述錯誤）：影像顯示蜘蛛網膜下腔出血合併腦實質內血塊，且患者以「頭痛」自行就醫、無外傷病史，最符合動脈瘤破裂等自發性血管病變；外傷性出血典型分布於腦凸面與對衝部位，且應有外傷史與顱骨或頭皮的傷害跡象。\n❌ (A) 有蜘蛛網膜下腔出血：正確，影像中基底池與腦溝呈高密度充填。\n❌ (C) 有腦組織實質的出血：正確，實質內可見高密度血塊。\n❌ (D) 應做電腦斷層血管造影排除血管病變：正確，自發性蜘蛛網膜下腔出血的標準流程即以 CTA 尋找動脈瘤或動靜脈畸形。\n📚 出處：AHA/ASA《Guidelines for the Management of Aneurysmal Subarachnoid Hemorrhage》；Harrison《Principles of Internal Medicine》第 21 版腦血管疾病章。",
+   "fig": "img/q/115070_302_0102_74.webp"
   },
   {
    "n": 75,

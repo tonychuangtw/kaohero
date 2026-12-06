@@ -97,7 +97,8 @@ window.APP_EXAM_PAPERS['doc-104-2-med5'] = {
     "需考慮手術的可能"
    ],
    "a": 3,
-   "exp": "✅ (D) 影像顯示的是縱膈腔內界線清楚的大型囊性／實質病灶，即使無症狀也需考慮手術切除——因為無法排除惡性、且日後可能壓迫氣管食道或發生感染出血。\n❌ (A) 病灶不在肝門，描述與影像不符。\n❌ (B) 位置與後縱膈腔的神經源性腫瘤（沿脊柱旁）不符。\n❌ (C) 單純超音波導引抽吸只能暫時減壓，囊液很快再積聚，也拿不到完整病理，不是適當處置。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Mediastinal masses: indications for resection）。"
+   "exp": "✅ (D) 影像顯示的是縱膈腔內界線清楚的大型囊性／實質病灶，即使無症狀也需考慮手術切除——因為無法排除惡性、且日後可能壓迫氣管食道或發生感染出血。\n❌ (A) 病灶不在肝門，描述與影像不符。\n❌ (B) 位置與後縱膈腔的神經源性腫瘤（沿脊柱旁）不符。\n❌ (C) 單純超音波導引抽吸只能暫時減壓，囊液很快再積聚，也拿不到完整病理，不是適當處置。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Mediastinal masses: indications for resection）。",
+   "fig": "img/q/104090_302_33_6.webp"
   },
   {
    "n": 7,
@@ -475,7 +476,8 @@ window.APP_EXAM_PAPERS['doc-104-2-med5'] = {
     "此時宜進行緊急開腹手術"
    ],
    "a": 2,
-   "exp": "✅ (C) 兒童實質器官（肝、脾、腎）鈍挫傷的處置原則是「只要血行動力學穩定，就採非手術的保守療法」——密切監測、輸液、臥床，絕大多數可自行止血，成功率超過九成。\n❌ (A) 影像顯示的損傷部位與描述不符（本例為腹部實質器官挫傷，非單純右腎撕裂）。\n❌ (B) 血紅素 10.5 且血壓仍可維持，尚未達立即輸血的標準，應先以晶質液復甦並追蹤。\n❌ (D) 沒有腹膜炎徵象或持續惡化的休克，緊急開腹屬過度處置。\n📚 出處：ATLS Student Course Manual, 10th ed.（Pediatric trauma）；Sabiston Textbook of Surgery, 21st ed.。"
+   "exp": "✅ (C) 兒童實質器官（肝、脾、腎）鈍挫傷的處置原則是「只要血行動力學穩定，就採非手術的保守療法」——密切監測、輸液、臥床，絕大多數可自行止血，成功率超過九成。\n❌ (A) 影像顯示的損傷部位與描述不符（本例為腹部實質器官挫傷，非單純右腎撕裂）。\n❌ (B) 血紅素 10.5 且血壓仍可維持，尚未達立即輸血的標準，應先以晶質液復甦並追蹤。\n❌ (D) 沒有腹膜炎徵象或持續惡化的休克，緊急開腹屬過度處置。\n📚 出處：ATLS Student Course Manual, 10th ed.（Pediatric trauma）；Sabiston Textbook of Surgery, 21st ed.。",
+   "fig": "img/q/104090_302_33_33.webp"
   },
   {
    "n": 34,
@@ -503,7 +505,8 @@ window.APP_EXAM_PAPERS['doc-104-2-med5'] = {
     "十二指腸扭結"
    ],
    "a": 2,
-   "exp": "✅ (C) 長期臥床的老年人、便秘腹脹，X 光顯示從骨盆往右上腹延伸的巨大擴張腸圈、呈「咖啡豆徵象」——這是乙狀結腸扭結，是老年臥床病人最常見的結腸扭結型態。\n❌ (A) 升結腸位置固定於後腹壁，極少扭結。\n❌ (B) 橫結腸扭結相當罕見。\n❌ (D) 十二指腸位於後腹膜，不會扭結（先天性腸旋轉不良的中腸扭轉屬另一回事，好發於嬰幼兒）。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Sigmoid volvulus: coffee-bean sign）。"
+   "exp": "✅ (C) 長期臥床的老年人、便秘腹脹，X 光顯示從骨盆往右上腹延伸的巨大擴張腸圈、呈「咖啡豆徵象」——這是乙狀結腸扭結，是老年臥床病人最常見的結腸扭結型態。\n❌ (A) 升結腸位置固定於後腹壁，極少扭結。\n❌ (B) 橫結腸扭結相當罕見。\n❌ (D) 十二指腸位於後腹膜，不會扭結（先天性腸旋轉不良的中腸扭轉屬另一回事，好發於嬰幼兒）。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Sigmoid volvulus: coffee-bean sign）。",
+   "fig": "img/q/104090_302_33_35.webp"
   },
   {
    "n": 36,
@@ -657,7 +660,8 @@ window.APP_EXAM_PAPERS['doc-104-2-med5'] = {
     "給與動脈及靜脈導管"
    ],
    "a": 2,
-   "exp": "✅ (C) 錯誤：胸部 X 光顯示胸腔內有腸道陰影、縱膈往對側移位——這是先天性橫膈疝氣，絕對「不可」用面罩正壓通氣，因為氣體會灌進疝入胸腔的腸胃道，使肺部受壓更嚴重。\n❌ (A) 正確：應立即氣管內插管建立確定的氣道。\n❌ (B) 正確：放置胃管持續抽吸可讓疝入的腸胃道減壓。\n❌ (D) 正確：需建立動脈與靜脈導管以監測血氧、血壓並給藥。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Congenital diaphragmatic hernia: initial management）。"
+   "exp": "✅ (C) 錯誤：胸部 X 光顯示胸腔內有腸道陰影、縱膈往對側移位——這是先天性橫膈疝氣，絕對「不可」用面罩正壓通氣，因為氣體會灌進疝入胸腔的腸胃道，使肺部受壓更嚴重。\n❌ (A) 正確：應立即氣管內插管建立確定的氣道。\n❌ (B) 正確：放置胃管持續抽吸可讓疝入的腸胃道減壓。\n❌ (D) 正確：需建立動脈與靜脈導管以監測血氧、血壓並給藥。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Congenital diaphragmatic hernia: initial management）。",
+   "fig": "img/q/104090_302_33_46.webp"
   },
   {
    "n": 47,
@@ -741,7 +745,8 @@ window.APP_EXAM_PAPERS['doc-104-2-med5'] = {
     "膽結石"
    ],
    "a": 0,
-   "exp": "✅ (A) 長期酗酒、反覆發作且會轉移到背部的腹痛，電腦斷層顯示胰臟實質廣泛鈣化與胰管內結石——這是酒精性慢性胰臟炎的典型影像與病史組合。\n❌ (B) 急性胰臟炎的影像是胰臟腫大、周圍脂肪浸潤與積液，不會有慢性鈣化。\n❌ (C) 胰臟癌會看到低顯影的實質腫塊與遠端胰管擴張、胰體尾萎縮，不會是瀰漫性鈣化。\n❌ (D) 膽結石的鈣化位於膽囊內，位置與型態都不同。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Chronic pancreatitis: imaging）。"
+   "exp": "✅ (A) 長期酗酒、反覆發作且會轉移到背部的腹痛，電腦斷層顯示胰臟實質廣泛鈣化與胰管內結石——這是酒精性慢性胰臟炎的典型影像與病史組合。\n❌ (B) 急性胰臟炎的影像是胰臟腫大、周圍脂肪浸潤與積液，不會有慢性鈣化。\n❌ (C) 胰臟癌會看到低顯影的實質腫塊與遠端胰管擴張、胰體尾萎縮，不會是瀰漫性鈣化。\n❌ (D) 膽結石的鈣化位於膽囊內，位置與型態都不同。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Chronic pancreatitis: imaging）。",
+   "fig": "img/q/104090_302_33_52.webp"
   },
   {
    "n": 53,
@@ -755,7 +760,8 @@ window.APP_EXAM_PAPERS['doc-104-2-med5'] = {
     "引流管置放引流術"
    ],
    "a": 1,
-   "exp": "✅ (B) 主胰管明顯擴張（大於 7–8 mm，本例超過 1 公分）的慢性胰臟炎，標準術式是縱向胰管空腸吻合術（Puestow／Partington-Rochelle 手術）——把胰管縱切、取出結石後與空腸做側對側吻合引流，保留胰臟實質。\n❌ (A) 惠普式手術切除範圍過大，保留給胰頭腫塊型或無法排除惡性者。\n❌ (C) 膽囊切除與胰管結石無關。\n❌ (D) 單純放引流管無法解決胰管內結石與長段狹窄。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Chronic pancreatitis: drainage procedures）。"
+   "exp": "✅ (B) 主胰管明顯擴張（大於 7–8 mm，本例超過 1 公分）的慢性胰臟炎，標準術式是縱向胰管空腸吻合術（Puestow／Partington-Rochelle 手術）——把胰管縱切、取出結石後與空腸做側對側吻合引流，保留胰臟實質。\n❌ (A) 惠普式手術切除範圍過大，保留給胰頭腫塊型或無法排除惡性者。\n❌ (C) 膽囊切除與胰管結石無關。\n❌ (D) 單純放引流管無法解決胰管內結石與長段狹窄。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Chronic pancreatitis: drainage procedures）。",
+   "fig": "img/q/104090_302_33_52.webp"
   },
   {
    "n": 54,
@@ -811,7 +817,8 @@ window.APP_EXAM_PAPERS['doc-104-2-med5'] = {
     "腋神經（axillary nerve）"
    ],
    "a": 1,
-   "exp": "✅ (B) 投擲造成的肱骨幹（尤其中下三分之一交界處的螺旋斜行骨折，即霍斯坦-路易斯骨折）最容易傷到緊貼骨面走在橈神經溝內的橈神經——典型後果是垂腕與手背橈側感覺喪失。\n❌ (A) 正中神經損傷多見於肱骨髁上骨折（兒童）與腕部外傷。\n❌ (C) 尺神經損傷多見於肱骨內上髁骨折與肘部外傷。\n❌ (D) 腋神經損傷多見於肩關節脫臼與肱骨外科頸骨折。\n📚 出處：Rockwood and Green's Fractures in Adults, 9th ed.（Humeral shaft fracture: radial nerve palsy）。"
+   "exp": "✅ (B) 投擲造成的肱骨幹（尤其中下三分之一交界處的螺旋斜行骨折，即霍斯坦-路易斯骨折）最容易傷到緊貼骨面走在橈神經溝內的橈神經——典型後果是垂腕與手背橈側感覺喪失。\n❌ (A) 正中神經損傷多見於肱骨髁上骨折（兒童）與腕部外傷。\n❌ (C) 尺神經損傷多見於肱骨內上髁骨折與肘部外傷。\n❌ (D) 腋神經損傷多見於肩關節脫臼與肱骨外科頸骨折。\n📚 出處：Rockwood and Green's Fractures in Adults, 9th ed.（Humeral shaft fracture: radial nerve palsy）。",
+   "fig": "img/q/104090_302_33_57.webp"
   },
   {
    "n": 58,
@@ -1021,7 +1028,8 @@ window.APP_EXAM_PAPERS['doc-104-2-med5'] = {
     "bone metastasis"
    ],
    "a": 1,
-   "exp": "✅ (B) 年輕成人（骨骺已閉合）、位於長骨「骨骺端」並延伸至軟骨下的溶骨性、偏心性病灶，邊界不硬化——這是巨細胞瘤最典型的位置與影像，好發於膝關節周圍。\n❌ (A) 纖維性發育不良的影像是毛玻璃樣、位於骨幹的病灶。\n❌ (C) 骨肉瘤好發於「骨幹端」，會有骨膜反應（日光放射狀、科德曼三角）與軟組織腫塊。\n❌ (D) 骨轉移在 23 歲無病史者極不可能，且多發生在中軸骨。\n📚 出處：WHO Classification of Soft Tissue and Bone Tumours；Rockwood and Green's, 9th ed.（Giant cell tumor of bone）。"
+   "exp": "✅ (B) 年輕成人（骨骺已閉合）、位於長骨「骨骺端」並延伸至軟骨下的溶骨性、偏心性病灶，邊界不硬化——這是巨細胞瘤最典型的位置與影像，好發於膝關節周圍。\n❌ (A) 纖維性發育不良的影像是毛玻璃樣、位於骨幹的病灶。\n❌ (C) 骨肉瘤好發於「骨幹端」，會有骨膜反應（日光放射狀、科德曼三角）與軟組織腫塊。\n❌ (D) 骨轉移在 23 歲無病史者極不可能，且多發生在中軸骨。\n📚 出處：WHO Classification of Soft Tissue and Bone Tumours；Rockwood and Green's, 9th ed.（Giant cell tumor of bone）。",
+   "fig": "img/q/104090_302_33_72.webp"
   },
   {
    "n": 73,
@@ -1049,7 +1057,8 @@ window.APP_EXAM_PAPERS['doc-104-2-med5'] = {
     "除了肺部之外，也可能會在腎臟、神經系統等部位出現異常"
    ],
    "a": 2,
-   "exp": "✅ (C) 錯誤：淋巴血管平滑肌增生症幾乎只發生在「育齡期女性」（與雌激素相關），男性發生率極低——這是本病最重要的流行病學特徵。\n❌ (A) 正確：結節性硬化症合併的肺部病變影像與此病幾乎相同（兩者機轉都涉及 mTOR 路徑）。\n❌ (B) 正確：多發薄壁囊泡破裂造成的反覆自發性氣胸是典型併發症，也常是初診原因。\n❌ (D) 正確：可合併腎臟血管肌肉脂肪瘤、淋巴管肌瘤與乳糜胸。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Lymphangioleiomyomatosis）。"
+   "exp": "✅ (C) 錯誤：淋巴血管平滑肌增生症幾乎只發生在「育齡期女性」（與雌激素相關），男性發生率極低——這是本病最重要的流行病學特徵。\n❌ (A) 正確：結節性硬化症合併的肺部病變影像與此病幾乎相同（兩者機轉都涉及 mTOR 路徑）。\n❌ (B) 正確：多發薄壁囊泡破裂造成的反覆自發性氣胸是典型併發症，也常是初診原因。\n❌ (D) 正確：可合併腎臟血管肌肉脂肪瘤、淋巴管肌瘤與乳糜胸。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Lymphangioleiomyomatosis）。",
+   "fig": "img/q/104090_302_33_74.webp"
   },
   {
    "n": 75,

@@ -139,7 +139,8 @@ window.APP_EXAM_PAPERS['doc-109-1-med3'] = {
     "立即給與快速輸液治療normal saline 500 mL"
    ],
    "a": 3,
-   "exp": "✅ (D) 低血壓＋心跳慢＋肺部乾淨（無囉音）＋右心室擴大，是下壁心肌梗塞合併「右心室梗塞」的經典三聯表現。右心室失去收縮力後完全依賴前負荷把血送進肺循環，因此第一步就是快速輸液擴充容積。\n❌ (A) 主動脈氣球幫浦是輸液與強心劑仍無法穩定時的後線選項，不是立即處置。\n❌ (B) dobutamine 可在補足容積後仍低血壓時加上，但先給強心劑而不補液，效果有限。\n❌ (C) 硝化甘油會降低前負荷，在右心室梗塞是禁忌，可能造成血壓瞬間崩跌。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. ST-Segment Elevation Myocardial Infarction（Right ventricular infarction）；Braunwald's Heart Disease, 12th ed.。"
+   "exp": "✅ (D) 低血壓＋心跳慢＋肺部乾淨（無囉音）＋右心室擴大，是下壁心肌梗塞合併「右心室梗塞」的經典三聯表現。右心室失去收縮力後完全依賴前負荷把血送進肺循環，因此第一步就是快速輸液擴充容積。\n❌ (A) 主動脈氣球幫浦是輸液與強心劑仍無法穩定時的後線選項，不是立即處置。\n❌ (B) dobutamine 可在補足容積後仍低血壓時加上，但先給強心劑而不補液，效果有限。\n❌ (C) 硝化甘油會降低前負荷，在右心室梗塞是禁忌，可能造成血壓瞬間崩跌。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. ST-Segment Elevation Myocardial Infarction（Right ventricular infarction）；Braunwald's Heart Disease, 12th ed.。",
+   "fig": "img/q/109020_302_11_9.webp"
   },
   {
    "n": 10,
@@ -531,7 +532,8 @@ window.APP_EXAM_PAPERS['doc-109-1-med3'] = {
     "lenalidomide、steroid與bortezomib是治療此病的有效處方"
    ],
    "a": 1,
-   "exp": "✅ (B) 錯的是這一項：多發性骨髓瘤（老年、貧血、腎功能不全、溶骨性脊椎塌陷、骨髓漿細胞增生）的標準治療是先以三合一或四合一的「誘導」處方（蛋白酶體抑制劑＋免疫調節劑＋類固醇，必要時加抗 CD38 抗體），適合者再考慮自體幹細胞移植；一診斷就給高劑量靜脈化療並非標準，75 歲且腎功能不全者更不適用。\n❌ (A) 本病中位診斷年齡約 65～70 歲，確實好發於老人。\n❌ (C) 約 2～3% 屬於非分泌型骨髓瘤，血中測不到單株蛋白仍不能排除，需靠骨髓與游離輕鏈檢查。\n❌ (D) lenalidomide、類固醇與 bortezomib 正是目前的核心有效藥物組合。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Plasma Cell Disorders；NCCN Guidelines, Multiple Myeloma。"
+   "exp": "✅ (B) 錯的是這一項：多發性骨髓瘤（老年、貧血、腎功能不全、溶骨性脊椎塌陷、骨髓漿細胞增生）的標準治療是先以三合一或四合一的「誘導」處方（蛋白酶體抑制劑＋免疫調節劑＋類固醇，必要時加抗 CD38 抗體），適合者再考慮自體幹細胞移植；一診斷就給高劑量靜脈化療並非標準，75 歲且腎功能不全者更不適用。\n❌ (A) 本病中位診斷年齡約 65～70 歲，確實好發於老人。\n❌ (C) 約 2～3% 屬於非分泌型骨髓瘤，血中測不到單株蛋白仍不能排除，需靠骨髓與游離輕鏈檢查。\n❌ (D) lenalidomide、類固醇與 bortezomib 正是目前的核心有效藥物組合。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Plasma Cell Disorders；NCCN Guidelines, Multiple Myeloma。",
+   "fig": "img/q/109020_302_11_37.webp"
   },
   {
    "n": 38,
@@ -867,7 +869,8 @@ window.APP_EXAM_PAPERS['doc-109-1-med3'] = {
     "治療療程完成4週即可停止治療"
    ],
    "a": 3,
-   "exp": "✅ (D) 最不適當的是這一項：隱球菌腦膜炎的療程遠不止 4 週——標準是「誘導期」amphotericin B 加 flucytosine 至少 2 週，接著 fluconazole 400 mg／日「鞏固期」8 週，再以 fluconazole 200 mg／日「維持期」至少一年，直到抗病毒治療使 CD4 回升並持續 6 個月以上才能停藥。\n❌ (A) 39 歲男性、口腔白斑（鵝口瘡）、隱球菌腦膜炎，是愛滋病的典型表現，必須驗 HIV。\n❌ (B) 腦壓高（＞600 mmH₂O）、蛋白質升高、墨汁染色可見帶莢膜的酵母菌，正是新型隱球菌。\n❌ (C) 誘導期的標準組合就是 amphotericin B（脂質體型更佳）加 flucytosine，且必須反覆腰椎穿刺引流以控制顱內壓。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Cryptococcosis；IDSA Clinical Practice Guidelines for the Management of Cryptococcal Disease（2010）。"
+   "exp": "✅ (D) 最不適當的是這一項：隱球菌腦膜炎的療程遠不止 4 週——標準是「誘導期」amphotericin B 加 flucytosine 至少 2 週，接著 fluconazole 400 mg／日「鞏固期」8 週，再以 fluconazole 200 mg／日「維持期」至少一年，直到抗病毒治療使 CD4 回升並持續 6 個月以上才能停藥。\n❌ (A) 39 歲男性、口腔白斑（鵝口瘡）、隱球菌腦膜炎，是愛滋病的典型表現，必須驗 HIV。\n❌ (B) 腦壓高（＞600 mmH₂O）、蛋白質升高、墨汁染色可見帶莢膜的酵母菌，正是新型隱球菌。\n❌ (C) 誘導期的標準組合就是 amphotericin B（脂質體型更佳）加 flucytosine，且必須反覆腰椎穿刺引流以控制顱內壓。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Cryptococcosis；IDSA Clinical Practice Guidelines for the Management of Cryptococcal Disease（2010）。",
+   "fig": "img/q/109020_302_11_61.webp"
   },
   {
    "n": 62,
@@ -881,7 +884,8 @@ window.APP_EXAM_PAPERS['doc-109-1-med3'] = {
     "低血鉀症（hypokalemia）"
    ],
    "a": 3,
-   "exp": "✅ (D) 使用利尿劑後反覆昏厥、無脈搏並需電擊，心電圖為 QT 延長合併尖端扭轉型心室頻脈，最常見的誘因就是利尿劑造成的低血鉀（常合併低血鎂）：細胞外鉀離子降低使再極化變慢、QT 延長並產生早期後去極化。\n❌ (A) 低血鈉的表現是意識改變與抽搐，不會造成 QT 延長與尖端扭轉。\n❌ (B) 高血鉀的心電圖是高尖 T 波、P 波變平、QRS 變寬，最後成正弦波，而且會使 QT「縮短」。\n❌ (C) 高血鈣使 ST 段縮短、QT 間期「縮短」，方向相反。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Fluid and Electrolyte Disturbances／Ventricular Arrhythmias；Braunwald's Heart Disease, 12th ed.。"
+   "exp": "✅ (D) 使用利尿劑後反覆昏厥、無脈搏並需電擊，心電圖為 QT 延長合併尖端扭轉型心室頻脈，最常見的誘因就是利尿劑造成的低血鉀（常合併低血鎂）：細胞外鉀離子降低使再極化變慢、QT 延長並產生早期後去極化。\n❌ (A) 低血鈉的表現是意識改變與抽搐，不會造成 QT 延長與尖端扭轉。\n❌ (B) 高血鉀的心電圖是高尖 T 波、P 波變平、QRS 變寬，最後成正弦波，而且會使 QT「縮短」。\n❌ (C) 高血鈣使 ST 段縮短、QT 間期「縮短」，方向相反。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Fluid and Electrolyte Disturbances／Ventricular Arrhythmias；Braunwald's Heart Disease, 12th ed.。",
+   "fig": "img/q/109020_302_11_62.webp"
   },
   {
    "n": 63,
@@ -895,7 +899,8 @@ window.APP_EXAM_PAPERS['doc-109-1-med3'] = {
     "暫時性節律器心跳維持70次/分"
    ],
    "a": 2,
-   "exp": "✅ (C) 硫酸鎂無效的尖端扭轉型心室頻脈，下一步是「加快心跳」以縮短 QT 間期並消除長短週期現象：可用 isoproterenol 滴注把心跳提到 100～120 次／分，或以超速心律調節（overdrive pacing）達到相同效果，同時補鉀矯正病因。\n❌ (A) amiodarone 會進一步延長 QT，在尖端扭轉型心室頻脈屬於禁忌。\n❌ (B) lidocaine 雖不延長 QT，但療效有限，且無法解決「心跳太慢使 QT 更長」這個核心問題。\n❌ (D) 暫時性節律器方向正確，但只設 70 次／分太慢，達不到縮短 QT 的目的，一般需設在 90～110 次／分以上。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Ventricular Arrhythmias；2017 AHA／ACC／HRS Guideline for Management of Patients With Ventricular Arrhythmias and the Prevention of Sudden Cardiac Death。"
+   "exp": "✅ (C) 硫酸鎂無效的尖端扭轉型心室頻脈，下一步是「加快心跳」以縮短 QT 間期並消除長短週期現象：可用 isoproterenol 滴注把心跳提到 100～120 次／分，或以超速心律調節（overdrive pacing）達到相同效果，同時補鉀矯正病因。\n❌ (A) amiodarone 會進一步延長 QT，在尖端扭轉型心室頻脈屬於禁忌。\n❌ (B) lidocaine 雖不延長 QT，但療效有限，且無法解決「心跳太慢使 QT 更長」這個核心問題。\n❌ (D) 暫時性節律器方向正確，但只設 70 次／分太慢，達不到縮短 QT 的目的，一般需設在 90～110 次／分以上。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Ventricular Arrhythmias；2017 AHA／ACC／HRS Guideline for Management of Patients With Ventricular Arrhythmias and the Prevention of Sudden Cardiac Death。",
+   "fig": "img/q/109020_302_11_62.webp"
   },
   {
    "n": 64,
@@ -1021,7 +1026,8 @@ window.APP_EXAM_PAPERS['doc-109-1-med3'] = {
     "A：美國，B：加拿大，C：英國"
    ],
    "a": 1,
-   "exp": "✅ (B) 2011 年三國醫療支出占 GDP 比例分別約為：英國 8.5%、加拿大 10.4%、美國 16.2%。美國基層醫療醫師比例最低而支出最高，英國有完善的家庭醫師守門制度而支出最低，正好呈現「基層醫療愈強、醫療成本愈低」的關係。\n❌ (A) 把美國排在 10.4%、加拿大排在 16.2%，與實際數據不符。\n❌ (C) 把加拿大放在最低的 8.5%，與實際不符。\n❌ (D) 把美國放在最低、英國放在最高，完全顛倒。\n📚 出處：OECD Health Statistics（2011）；Starfield B, Shi L, Macinko J. Contribution of primary care to health systems and health, Milbank Q, 2005。"
+   "exp": "✅ (B) 2011 年三國醫療支出占 GDP 比例分別約為：英國 8.5%、加拿大 10.4%、美國 16.2%。美國基層醫療醫師比例最低而支出最高，英國有完善的家庭醫師守門制度而支出最低，正好呈現「基層醫療愈強、醫療成本愈低」的關係。\n❌ (A) 把美國排在 10.4%、加拿大排在 16.2%，與實際數據不符。\n❌ (C) 把加拿大放在最低的 8.5%，與實際不符。\n❌ (D) 把美國放在最低、英國放在最高，完全顛倒。\n📚 出處：OECD Health Statistics（2011）；Starfield B, Shi L, Macinko J. Contribution of primary care to health systems and health, Milbank Q, 2005。",
+   "fig": "img/q/109020_302_11_72.webp"
   },
   {
    "n": 73,
@@ -1049,7 +1055,8 @@ window.APP_EXAM_PAPERS['doc-109-1-med3'] = {
     "肝細胞癌（hepatocellular carcinoma）"
    ],
    "a": 1,
-   "exp": "✅ (B) 未打顯影劑的電腦斷層上，正常肝臟的密度應高於脾臟；脂肪浸潤使肝臟密度下降，出現「肝臟比脾臟還黑」、肝內血管相對變亮的特徵，配合超音波的肝實質回音增強與深部衰減，即為脂肪肝。\n❌ (A) 阻塞性黃疸的影像特徵是肝內外膽管擴張與總膽管直徑增加，臨床上會有黃疸與搔癢。\n❌ (C) 肝硬化的影像是肝表面結節不平、肝右葉萎縮尾葉肥大，並常合併脾腫大與側支循環。\n❌ (D) 肝細胞癌在影像上是局部性腫塊，且 32 歲女性、無慢性肝病背景，機率極低。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Nonalcoholic Fatty Liver Diseases and Nonalcoholic Steatohepatitis。"
+   "exp": "✅ (B) 未打顯影劑的電腦斷層上，正常肝臟的密度應高於脾臟；脂肪浸潤使肝臟密度下降，出現「肝臟比脾臟還黑」、肝內血管相對變亮的特徵，配合超音波的肝實質回音增強與深部衰減，即為脂肪肝。\n❌ (A) 阻塞性黃疸的影像特徵是肝內外膽管擴張與總膽管直徑增加，臨床上會有黃疸與搔癢。\n❌ (C) 肝硬化的影像是肝表面結節不平、肝右葉萎縮尾葉肥大，並常合併脾腫大與側支循環。\n❌ (D) 肝細胞癌在影像上是局部性腫塊，且 32 歲女性、無慢性肝病背景，機率極低。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Nonalcoholic Fatty Liver Diseases and Nonalcoholic Steatohepatitis。",
+   "fig": "img/q/109020_302_11_74.webp"
   },
   {
    "n": 75,
@@ -1063,7 +1070,8 @@ window.APP_EXAM_PAPERS['doc-109-1-med3'] = {
     "肺動脈栓塞（pulmonary embolism）"
    ],
    "a": 0,
-   "exp": "✅ (A) 50 歲男性有胸痛與咳嗽，影像顯示肺野內邊緣不規則、帶毛刺的實質腫塊，最符合的診斷是肺癌；此年齡層出現持續症狀合併孤立性肺腫塊，一律先當惡性處理並安排組織診斷。\n❌ (B) 侷限性肋膜積液貼著胸壁呈鈍角、邊界光滑，隨體位改變，形態與腫塊不同。\n❌ (C) 葉間積液沿葉間裂呈梭形（假腫瘤），常見於心衰竭病人並在利尿後消失。\n❌ (D) 肺動脈栓塞的胸部 X 光多半正常或只有非特異變化，診斷靠電腦斷層肺動脈攝影。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Neoplasms of the Lung。"
+   "exp": "✅ (A) 50 歲男性有胸痛與咳嗽，影像顯示肺野內邊緣不規則、帶毛刺的實質腫塊，最符合的診斷是肺癌；此年齡層出現持續症狀合併孤立性肺腫塊，一律先當惡性處理並安排組織診斷。\n❌ (B) 侷限性肋膜積液貼著胸壁呈鈍角、邊界光滑，隨體位改變，形態與腫塊不同。\n❌ (C) 葉間積液沿葉間裂呈梭形（假腫瘤），常見於心衰竭病人並在利尿後消失。\n❌ (D) 肺動脈栓塞的胸部 X 光多半正常或只有非特異變化，診斷靠電腦斷層肺動脈攝影。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Neoplasms of the Lung。",
+   "fig": "img/q/109020_302_11_75.webp"
   },
   {
    "n": 76,

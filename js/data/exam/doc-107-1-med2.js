@@ -1119,7 +1119,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
     "①②③"
    ],
    "a": 3,
-   "exp": "✅ (D) 三類病毒都能侵犯中樞或周邊神經系統：水痘帶狀疱疹病毒潛伏於背根神經節並可造成腦炎與血管病變；腸病毒（尤其 71 型與小兒麻痺病毒）侵犯腦幹與前角運動神經元；西尼羅河病毒可造成腦炎與類小兒麻痺的急性無力。\n❌ (A) 只算水痘帶狀疱疹病毒，漏掉另外兩類。\n❌ (B) 只算腸病毒，同樣不完整。\n❌ (C) 漏掉西尼羅河病毒。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch. The Central Nervous System（Viral encephalitis）。"
+   "exp": "✅ (D) 三類病毒都能侵犯中樞或周邊神經系統：水痘帶狀疱疹病毒潛伏於背根神經節並可造成腦炎與血管病變；腸病毒（尤其 71 型與小兒麻痺病毒）侵犯腦幹與前角運動神經元；西尼羅河病毒可造成腦炎與類小兒麻痺的急性無力。\n❌ (A) 只算水痘帶狀疱疹病毒，漏掉另外兩類。\n❌ (B) 只算腸病毒，同樣不完整。\n❌ (C) 漏掉西尼羅河病毒。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch. The Central Nervous System（Viral encephalitis）。",
+   "fig": "img/q/107020_301_66_79.webp"
   },
   {
    "n": 80,
@@ -1203,7 +1204,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
     "腫瘤之成長雖極快，但少見轉化為白血病"
    ],
    "a": 2,
-   "exp": "✅ (C) 錯的是這一項：伯基特淋巴瘤是「B 細胞」來源（帶 MYC 與免疫球蛋白基因的轉位，最常見 t(8;14)），不是 T 細胞。\n❌ (A) 非洲地方型與 EB 病毒感染幾乎百分之百相關。\n❌ (B) 地方型好發於非洲兒童，典型侵犯下頜骨或顏面骨。\n❌ (D) 它是增殖速度最快的人類腫瘤之一（切片可見星空現象），但轉為白血病相對少見。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch. Hematopoietic and Lymphoid Systems（Burkitt lymphoma）。"
+   "exp": "✅ (C) 錯的是這一項：伯基特淋巴瘤是「B 細胞」來源（帶 MYC 與免疫球蛋白基因的轉位，最常見 t(8;14)），不是 T 細胞。\n❌ (A) 非洲地方型與 EB 病毒感染幾乎百分之百相關。\n❌ (B) 地方型好發於非洲兒童，典型侵犯下頜骨或顏面骨。\n❌ (D) 它是增殖速度最快的人類腫瘤之一（切片可見星空現象），但轉為白血病相對少見。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch. Hematopoietic and Lymphoid Systems（Burkitt lymphoma）。",
+   "fig": "img/q/107020_301_66_85.webp"
   },
   {
    "n": 86,
@@ -1329,7 +1331,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
     "此腫瘤為表皮囊腫"
    ],
    "a": 3,
-   "exp": "✅ (D) 最不適當：切片顯示的是含多種胚層成分的畸胎瘤，不是單純由角化鱗狀上皮構成的表皮囊腫（表皮囊腫是良性且不屬生殖細胞腫瘤的病灶）。\n❌ (A) 成人（青春期後）睪丸的畸胎瘤即使組織成熟，臨床行為仍視為惡性，會轉移。\n❌ (B) 它常以混合型生殖細胞瘤的形式出現，合併胚胎癌、卵黃囊瘤或絨毛膜癌。\n❌ (C) 若混有卵黃囊或絨毛膜癌成分，甲型胎兒蛋白與 β 人類絨毛膜性腺激素可能上升。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch. The Male Genital Tract（Testicular teratoma）。"
+   "exp": "✅ (D) 最不適當：切片顯示的是含多種胚層成分的畸胎瘤，不是單純由角化鱗狀上皮構成的表皮囊腫（表皮囊腫是良性且不屬生殖細胞腫瘤的病灶）。\n❌ (A) 成人（青春期後）睪丸的畸胎瘤即使組織成熟，臨床行為仍視為惡性，會轉移。\n❌ (B) 它常以混合型生殖細胞瘤的形式出現，合併胚胎癌、卵黃囊瘤或絨毛膜癌。\n❌ (C) 若混有卵黃囊或絨毛膜癌成分，甲型胎兒蛋白與 β 人類絨毛膜性腺激素可能上升。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch. The Male Genital Tract（Testicular teratoma）。",
+   "fig": "img/q/107020_301_66_94.webp"
   },
   {
    "n": 95,

@@ -279,7 +279,8 @@ window.APP_EXAM_PAPERS['doc-104-2-med3'] = {
     "可考慮使用class IC的抗心律不整藥物（antiarrhythmic agent），如：flecainide或是 propafenone治療"
    ],
    "a": 3,
-   "exp": "✅ (D) 不適當：本例心電圖為心房顫動，而病人有二尖瓣閉鎖不全等結構性心臟病——第 IC 類抗心律不整藥（flecainide、propafenone）在結構性心臟病或缺血性心臟病患者屬禁忌，會增加致命性心律不整與死亡率。\n❌ (A) 適當：血行動力學不穩定的快速心房顫動應立即同步電擊整流。\n❌ (B) 適當：血壓穩定者以 β 阻斷劑或非二氫吡啶類鈣離子阻斷劑控制心室率。\n❌ (C) 適當：心房顫動持續超過 48 小時（本題敘述已逾 12 小時且屬高風險族群）應評估抗凝血治療以預防中風。\n📚 出處：Braunwald's Heart Disease, 12th ed.（Atrial fibrillation: rate control and antiarrhythmic drug selection）；CAST 試驗結論。"
+   "exp": "✅ (D) 不適當：本例心電圖為心房顫動，而病人有二尖瓣閉鎖不全等結構性心臟病——第 IC 類抗心律不整藥（flecainide、propafenone）在結構性心臟病或缺血性心臟病患者屬禁忌，會增加致命性心律不整與死亡率。\n❌ (A) 適當：血行動力學不穩定的快速心房顫動應立即同步電擊整流。\n❌ (B) 適當：血壓穩定者以 β 阻斷劑或非二氫吡啶類鈣離子阻斷劑控制心室率。\n❌ (C) 適當：心房顫動持續超過 48 小時（本題敘述已逾 12 小時且屬高風險族群）應評估抗凝血治療以預防中風。\n📚 出處：Braunwald's Heart Disease, 12th ed.（Atrial fibrillation: rate control and antiarrhythmic drug selection）；CAST 試驗結論。",
+   "fig": "img/q/104090_302_11_19.webp"
   },
   {
    "n": 20,
@@ -307,7 +308,8 @@ window.APP_EXAM_PAPERS['doc-104-2-med3'] = {
     "即使在腫塊內發現血栓（mural thrombi），也不會增加周邊動脈栓塞的風險（peripheral embolization）"
    ],
    "a": 2,
-   "exp": "✅ (C) 腹主動脈瘤直徑小於 5 公分時，五年內破裂的機會約只有 1～2%，因此臨床上以定期超音波追蹤為主，達到 5.5 公分（或每年成長超過 0.5 公分）才建議修補。\n❌ (A) 相反：腹主動脈瘤在男性遠多於女性（約 4–6 倍），吸菸是最強的危險因子。\n❌ (B) 相反：約九成的腹主動脈瘤位於「腎動脈以下」，這也是血管內支架可行的原因。\n❌ (D) 相反：瘤內附壁血栓可能剝落造成下肢的周邊動脈栓塞（藍趾症候群）。\n📚 出處：Braunwald's Heart Disease, 12th ed.（Abdominal aortic aneurysm）；SVS Practice Guideline。"
+   "exp": "✅ (C) 腹主動脈瘤直徑小於 5 公分時，五年內破裂的機會約只有 1～2%，因此臨床上以定期超音波追蹤為主，達到 5.5 公分（或每年成長超過 0.5 公分）才建議修補。\n❌ (A) 相反：腹主動脈瘤在男性遠多於女性（約 4–6 倍），吸菸是最強的危險因子。\n❌ (B) 相反：約九成的腹主動脈瘤位於「腎動脈以下」，這也是血管內支架可行的原因。\n❌ (D) 相反：瘤內附壁血栓可能剝落造成下肢的周邊動脈栓塞（藍趾症候群）。\n📚 出處：Braunwald's Heart Disease, 12th ed.（Abdominal aortic aneurysm）；SVS Practice Guideline。",
+   "fig": "img/q/104090_302_11_21.webp"
   },
   {
    "n": 22,
@@ -817,7 +819,7 @@ window.APP_EXAM_PAPERS['doc-104-2-med3'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "王老太太85歲，過去病史有糖尿病、高血壓、鬱血性心衰竭（congestive heart failure），平 日體重76公斤，今日早晨因為喘的情形惡化而到醫院求診。在急診室時心跳每分鐘152次， 呼吸每分鐘28次，血壓120/60 mmHg，體重為77.5公斤，心血管的檢查發現心跳快速及節律 不規則，聽診雙側肺底都出現囉音（crackles）。病人的胸部X光如圖1所示，心電圖檢查如 圖2所示。胸部X光所示最可能的診斷為何？ (圖１） （圖 ２）",
+   "q": "王老太太85歲，過去病史有糖尿病、高血壓、鬱血性心衰竭（congestive heart failure），平 日體重76公斤，今日早晨因為喘的情形惡化而到醫院求診。在急診室時心跳每分鐘152次， 呼吸每分鐘28次，血壓120/60 mmHg，體重為77.5公斤，心血管的檢查發現心跳快速及節律 不規則，聽診雙側肺底都出現囉音（crackles）。病人的胸部X光如圖1所示，心電圖檢查如 圖2所示。胸部X光所示最可能的診斷為何？",
    "o": [
     "急性肺水腫（acute pulmonary edema）",
     "氣胸（pneumothorax）",
@@ -825,7 +827,8 @@ window.APP_EXAM_PAPERS['doc-104-2-med3'] = {
     "肺栓塞（pulmonary embolism）"
    ],
    "a": 0,
-   "exp": "✅ (A) 病史為心衰竭病人突發喘、雙側肺底囉音、心跳每分鐘 152 且不規則——胸部 X 光顯示雙側肺門周圍蝴蝶狀浸潤、肺紋增加與心臟擴大，是快速心房顫動誘發的急性肺水腫。\n❌ (B) 氣胸的影像是單側肺紋消失與臟層肋膜線，臨床呼吸音會減弱而非囉音。\n❌ (C) 膿胸為單側肋膜積液伴發燒與感染指標上升。\n❌ (D) 肺栓塞的胸部 X 光多半接近正常，不會有瀰漫性肺泡浸潤。\n📚 出處：Braunwald's Heart Disease, 12th ed.（Acute decompensated heart failure）。"
+   "exp": "✅ (A) 病史為心衰竭病人突發喘、雙側肺底囉音、心跳每分鐘 152 且不規則——胸部 X 光顯示雙側肺門周圍蝴蝶狀浸潤、肺紋增加與心臟擴大，是快速心房顫動誘發的急性肺水腫。\n❌ (B) 氣胸的影像是單側肺紋消失與臟層肋膜線，臨床呼吸音會減弱而非囉音。\n❌ (C) 膿胸為單側肋膜積液伴發燒與感染指標上升。\n❌ (D) 肺栓塞的胸部 X 光多半接近正常，不會有瀰漫性肺泡浸潤。\n📚 出處：Braunwald's Heart Disease, 12th ed.（Acute decompensated heart failure）。",
+   "fig": "img/q/104090_302_11_58.webp"
   },
   {
    "n": 59,
@@ -839,7 +842,8 @@ window.APP_EXAM_PAPERS['doc-104-2-med3'] = {
     "右心室肥大（RVH）"
    ],
    "a": 2,
-   "exp": "✅ (C) 心電圖顯示 P 波消失、代之以雜亂的顫動波，R-R 間距完全不規則且心室率快速——這是心房顫動，也是本例心衰竭急性惡化的誘因。\n❌ (A) 房室結迴旋性心搏過速的節律是「規則」的窄複合波心搏過速。\n❌ (B) 若為 ST 段上升型心肌梗塞會有連續導程的 ST 段上升，本圖沒有。\n❌ (D) 右心室肥大表現為右軸偏移與 V1 高 R 波，與心律不規則無關。\n📚 出處：Braunwald's Heart Disease, 12th ed.（Atrial fibrillation: ECG diagnosis）。"
+   "exp": "✅ (C) 心電圖顯示 P 波消失、代之以雜亂的顫動波，R-R 間距完全不規則且心室率快速——這是心房顫動，也是本例心衰竭急性惡化的誘因。\n❌ (A) 房室結迴旋性心搏過速的節律是「規則」的窄複合波心搏過速。\n❌ (B) 若為 ST 段上升型心肌梗塞會有連續導程的 ST 段上升，本圖沒有。\n❌ (D) 右心室肥大表現為右軸偏移與 V1 高 R 波，與心律不規則無關。\n📚 出處：Braunwald's Heart Disease, 12th ed.（Atrial fibrillation: ECG diagnosis）。",
+   "fig": "img/q/104090_302_11_58.webp"
   },
   {
    "n": 60,
@@ -881,7 +885,8 @@ window.APP_EXAM_PAPERS['doc-104-2-med3'] = {
     "甲：low-density lipoprotein、乙： high-density lipoprotein、丙：chylomicron"
    ],
    "a": 2,
-   "exp": "✅ (C) 依脂蛋白代謝流程：肝臟合成並釋出「極低密度脂蛋白」（甲），經脂蛋白脂解酶去除三酸甘油酯後依序變成中密度、再變成「低密度脂蛋白」（乙）；而小腸吸收食物脂肪後包裝成的是「乳糜微粒」（丙）。\n❌ (A) 把甲乙順序顛倒了，低密度脂蛋白是極低密度脂蛋白的代謝產物而非前驅物。\n❌ (B) 高密度脂蛋白由肝與小腸合成、負責膽固醇逆向運輸，不在這條由肝往周邊的路徑上。\n❌ (D) 同樣把高密度脂蛋白錯放進這條代謝鏈。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Lipoprotein metabolism）。"
+   "exp": "✅ (C) 依脂蛋白代謝流程：肝臟合成並釋出「極低密度脂蛋白」（甲），經脂蛋白脂解酶去除三酸甘油酯後依序變成中密度、再變成「低密度脂蛋白」（乙）；而小腸吸收食物脂肪後包裝成的是「乳糜微粒」（丙）。\n❌ (A) 把甲乙順序顛倒了，低密度脂蛋白是極低密度脂蛋白的代謝產物而非前驅物。\n❌ (B) 高密度脂蛋白由肝與小腸合成、負責膽固醇逆向運輸，不在這條由肝往周邊的路徑上。\n❌ (D) 同樣把高密度脂蛋白錯放進這條代謝鏈。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Lipoprotein metabolism）。",
+   "fig": "img/q/104090_302_11_62.webp"
   },
   {
    "n": 63,
@@ -895,7 +900,8 @@ window.APP_EXAM_PAPERS['doc-104-2-med3'] = {
     "ApoC"
    ],
    "a": 0,
-   "exp": "✅ (A) 低密度脂蛋白（乙）表面的結構性載脂蛋白是 ApoB100，它同時是肝臟低密度脂蛋白受體的辨識配體——家族性高膽固醇血症就是受體或這個配體出問題。\n❌ (B) ApoB48 是小腸製造乳糜微粒時使用的截短型，只出現在乳糜微粒上。\n❌ (C) ApoE 存在於乳糜微粒殘餘物與極低密度脂蛋白，介導肝臟清除（第三型高脂血症與其異型相關）。\n❌ (D) ApoC-II 是脂蛋白脂解酶的活化因子，存在於乳糜微粒與極低密度脂蛋白。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Apolipoproteins）。"
+   "exp": "✅ (A) 低密度脂蛋白（乙）表面的結構性載脂蛋白是 ApoB100，它同時是肝臟低密度脂蛋白受體的辨識配體——家族性高膽固醇血症就是受體或這個配體出問題。\n❌ (B) ApoB48 是小腸製造乳糜微粒時使用的截短型，只出現在乳糜微粒上。\n❌ (C) ApoE 存在於乳糜微粒殘餘物與極低密度脂蛋白，介導肝臟清除（第三型高脂血症與其異型相關）。\n❌ (D) ApoC-II 是脂蛋白脂解酶的活化因子，存在於乳糜微粒與極低密度脂蛋白。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Apolipoproteins）。",
+   "fig": "img/q/104090_302_11_62.webp"
   },
   {
    "n": 64,
@@ -909,7 +915,8 @@ window.APP_EXAM_PAPERS['doc-104-2-med3'] = {
     "Haemophilus ducreyi"
    ],
    "a": 2,
-   "exp": "✅ (C) 年輕男性、多重無防護性行為、急性尿道炎合併膿樣分泌物，革蘭氏染色看到「嗜中性球內」的革蘭氏陰性雙球菌——這是淋病雙球菌感染，此鏡檢在男性尿道炎的敏感度與特異度都超過九成。\n❌ (A) 大腸桿菌是革蘭氏陰性桿菌，且很少造成年輕男性的尿道炎。\n❌ (B) 鮑氏不動桿菌是院內感染菌，不會造成性接觸傳染的尿道炎。\n❌ (D) 杜克嗜血桿菌造成的是軟性下疳（生殖器潰瘍），不是尿道分泌物。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Gonococcal infections）；CDC STI Treatment Guidelines。"
+   "exp": "✅ (C) 年輕男性、多重無防護性行為、急性尿道炎合併膿樣分泌物，革蘭氏染色看到「嗜中性球內」的革蘭氏陰性雙球菌——這是淋病雙球菌感染，此鏡檢在男性尿道炎的敏感度與特異度都超過九成。\n❌ (A) 大腸桿菌是革蘭氏陰性桿菌，且很少造成年輕男性的尿道炎。\n❌ (B) 鮑氏不動桿菌是院內感染菌，不會造成性接觸傳染的尿道炎。\n❌ (D) 杜克嗜血桿菌造成的是軟性下疳（生殖器潰瘍），不是尿道分泌物。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Gonococcal infections）；CDC STI Treatment Guidelines。",
+   "fig": "img/q/104090_302_11_64.webp"
   },
   {
    "n": 65,
@@ -923,7 +930,8 @@ window.APP_EXAM_PAPERS['doc-104-2-med3'] = {
     "oral erythromycin"
    ],
    "a": 1,
-   "exp": "✅ (B) 淋菌性尿道炎的標準治療是「肌肉注射 ceftriaxone」單劑，並同時涵蓋常合併的披衣菌感染（加上 azithromycin 或 doxycycline）。\n❌ (A) cefazolin 是第一代頭孢菌素，對淋病雙球菌效果不佳，也沒有這樣的用法。\n❌ (C) 淋病雙球菌對氟喹諾酮類的抗藥性已經普遍，早在 2007 年起就不再建議使用。\n❌ (D) erythromycin 對淋病雙球菌效果差，不是治療選項。\n📚 出處：CDC Sexually Transmitted Infections Treatment Guidelines；Harrison's, 21st ed.。"
+   "exp": "✅ (B) 淋菌性尿道炎的標準治療是「肌肉注射 ceftriaxone」單劑，並同時涵蓋常合併的披衣菌感染（加上 azithromycin 或 doxycycline）。\n❌ (A) cefazolin 是第一代頭孢菌素，對淋病雙球菌效果不佳，也沒有這樣的用法。\n❌ (C) 淋病雙球菌對氟喹諾酮類的抗藥性已經普遍，早在 2007 年起就不再建議使用。\n❌ (D) erythromycin 對淋病雙球菌效果差，不是治療選項。\n📚 出處：CDC Sexually Transmitted Infections Treatment Guidelines；Harrison's, 21st ed.。",
+   "fig": "img/q/104090_302_11_64.webp"
   },
   {
    "n": 66,
@@ -1049,7 +1057,8 @@ window.APP_EXAM_PAPERS['doc-104-2-med3'] = {
     "hydronephrosis"
    ],
    "a": 0,
-   "exp": "✅ (A) 發燒加上腰部疼痛，電腦斷層顯示右腎實質出現楔狀（條紋狀）的低顯影區、腎周脂肪浸潤模糊——這是急性腎盂腎炎的典型影像（條紋狀腎影）。\n❌ (B) 腎細胞癌是會強化的實質腫塊，不會呈現楔狀低顯影，也不會以發燒腰痛急性表現。\n❌ (C) 血管肌肉脂肪瘤的影像特徵是內含明顯脂肪成分的腫塊。\n❌ (D) 水腎表現為腎盂腎盞擴張的液體密度，腎實質受壓變薄。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（Acute pyelonephritis: imaging）。"
+   "exp": "✅ (A) 發燒加上腰部疼痛，電腦斷層顯示右腎實質出現楔狀（條紋狀）的低顯影區、腎周脂肪浸潤模糊——這是急性腎盂腎炎的典型影像（條紋狀腎影）。\n❌ (B) 腎細胞癌是會強化的實質腫塊，不會呈現楔狀低顯影，也不會以發燒腰痛急性表現。\n❌ (C) 血管肌肉脂肪瘤的影像特徵是內含明顯脂肪成分的腫塊。\n❌ (D) 水腎表現為腎盂腎盞擴張的液體密度，腎實質受壓變薄。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（Acute pyelonephritis: imaging）。",
+   "fig": "img/q/104090_302_11_74.webp"
   },
   {
    "n": 75,
@@ -1063,7 +1072,8 @@ window.APP_EXAM_PAPERS['doc-104-2-med3'] = {
     "CPR"
    ],
    "a": 3,
-   "exp": "✅ (D) 心電圖呈一直線（心搏停止／無脈搏電氣活動），這是「不可電擊」的心律——處置就是立即高品質心肺復甦術加上腎上腺素，並尋找可逆原因（5H5T）。\n❌ (A) 雙相電擊用於心室顫動與無脈搏性心室頻脈，對心搏停止無效。\n❌ (B) 單相 360 焦耳同樣只用於可電擊心律。\n❌ (C) atropine 已自 2010 年心肺復甦術指引中的心搏停止流程刪除，證實無益。\n📚 出處：AHA Guidelines for CPR and ECC（Adult Cardiac Arrest Algorithm）。"
+   "exp": "✅ (D) 心電圖呈一直線（心搏停止／無脈搏電氣活動），這是「不可電擊」的心律——處置就是立即高品質心肺復甦術加上腎上腺素，並尋找可逆原因（5H5T）。\n❌ (A) 雙相電擊用於心室顫動與無脈搏性心室頻脈，對心搏停止無效。\n❌ (B) 單相 360 焦耳同樣只用於可電擊心律。\n❌ (C) atropine 已自 2010 年心肺復甦術指引中的心搏停止流程刪除，證實無益。\n📚 出處：AHA Guidelines for CPR and ECC（Adult Cardiac Arrest Algorithm）。",
+   "fig": "img/q/104090_302_11_75.webp"
   },
   {
    "n": 76,

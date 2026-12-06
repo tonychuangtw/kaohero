@@ -209,7 +209,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med5'] = {
     "手術治療"
    ],
    "a": 3,
-   "exp": "✅ (D) 泌乳素只有 49 ng/mL 卻已造成雙顳側偏盲，代表這不是泌乳素瘤，而是「非功能性大腺瘤壓迫垂體柄」造成的輕度泌乳素上升（垂體柄效應）；藥物無效，應手術（經蝶竇）減壓以挽救視野。\n❌ (A) 多巴胺促效劑只對真正的泌乳素瘤有效（那時泌乳素通常大於 150–200 ng/mL）。\n❌ (B) 先試藥物會延誤視神經減壓的時機，視野缺損可能變成永久性。\n❌ (C) 放射治療起效要數月至數年，無法解決急迫的壓迫問題。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Hypothalamic-Pituitary Disorders（Stalk effect）；Schwartz's Principles of Surgery, 11th ed.。"
+   "exp": "✅ (D) 泌乳素只有 49 ng/mL 卻已造成雙顳側偏盲，代表這不是泌乳素瘤，而是「非功能性大腺瘤壓迫垂體柄」造成的輕度泌乳素上升（垂體柄效應）；藥物無效，應手術（經蝶竇）減壓以挽救視野。\n❌ (A) 多巴胺促效劑只對真正的泌乳素瘤有效（那時泌乳素通常大於 150–200 ng/mL）。\n❌ (B) 先試藥物會延誤視神經減壓的時機，視野缺損可能變成永久性。\n❌ (C) 放射治療起效要數月至數年，無法解決急迫的壓迫問題。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Hypothalamic-Pituitary Disorders（Stalk effect）；Schwartz's Principles of Surgery, 11th ed.。",
+   "fig": "img/q/107020_302_33_14.webp"
   },
   {
    "n": 15,
@@ -237,7 +238,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med5'] = {
     "游離皮瓣移植（free tissue transfer）"
    ],
    "a": 3,
-   "exp": "✅ (D) 小腿「遠端三分之一」的大面積缺損合併骨骼與肌腱外露、又有骨折——這個部位缺乏可用的局部肌肉（比目魚肌與腓腸肌只能覆蓋近端與中段），因此標準做法是顯微手術的游離皮瓣移植。\n❌ (A) 骨骼與肌腱外露處沒有血管化的軟組織床，植皮無法存活。\n❌ (B) 小腿遠端皮膚缺乏鬆弛度，局部推進皮瓣無法覆蓋 10 公分的缺損。\n❌ (C) 腓腸肌皮瓣適用於膝與小腿近端，比目魚肌皮瓣適用於中段，兩者都構不到遠端三分之一。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Plastic and Reconstructive Surgery（Lower extremity reconstruction）。"
+   "exp": "✅ (D) 小腿「遠端三分之一」的大面積缺損合併骨骼與肌腱外露、又有骨折——這個部位缺乏可用的局部肌肉（比目魚肌與腓腸肌只能覆蓋近端與中段），因此標準做法是顯微手術的游離皮瓣移植。\n❌ (A) 骨骼與肌腱外露處沒有血管化的軟組織床，植皮無法存活。\n❌ (B) 小腿遠端皮膚缺乏鬆弛度，局部推進皮瓣無法覆蓋 10 公分的缺損。\n❌ (C) 腓腸肌皮瓣適用於膝與小腿近端，比目魚肌皮瓣適用於中段，兩者都構不到遠端三分之一。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Plastic and Reconstructive Surgery（Lower extremity reconstruction）。",
+   "fig": "img/q/107020_302_33_16.webp"
   },
   {
    "n": 17,
@@ -265,7 +267,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med5'] = {
     "D"
    ],
    "a": 0,
-   "exp": "✅ (A) 疤痕要不明顯，切口必須「順著鬆弛皮膚張力線」（與皺紋平行、垂直於下方肌肉收縮方向），並盡量藏在解剖交界處；選項 A 的設計與張力線交叉，傷口持續被拉扯，疤痕最容易變寬變厚。\n❌ (B) 順著張力線的切口在縫合後張力最小，疤痕細窄。\n❌ (C) 沿著自然皺紋或解剖分界（如鼻唇溝、下頜緣）設計，疤痕可被掩蓋。\n❌ (D) 梭形切口的長寬比達 3:1 以上、兩端夾角約 30 度，可避免縫合後產生貓耳朵並讓張力沿長軸分散。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Plastic and Reconstructive Surgery（Relaxed skin tension lines and elliptical excision）。"
+   "exp": "✅ (A) 疤痕要不明顯，切口必須「順著鬆弛皮膚張力線」（與皺紋平行、垂直於下方肌肉收縮方向），並盡量藏在解剖交界處；選項 A 的設計與張力線交叉，傷口持續被拉扯，疤痕最容易變寬變厚。\n❌ (B) 順著張力線的切口在縫合後張力最小，疤痕細窄。\n❌ (C) 沿著自然皺紋或解剖分界（如鼻唇溝、下頜緣）設計，疤痕可被掩蓋。\n❌ (D) 梭形切口的長寬比達 3:1 以上、兩端夾角約 30 度，可避免縫合後產生貓耳朵並讓張力沿長軸分散。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Plastic and Reconstructive Surgery（Relaxed skin tension lines and elliptical excision）。",
+   "fig": "img/q/107020_302_33_18.webp"
   },
   {
    "n": 19,
@@ -279,7 +282,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med5'] = {
     "①②④"
    ],
    "a": 2,
-   "exp": "✅ (C) ③④錯：筋膜切開的門檻是腔室壓「大於 30 mmHg」（或舒張壓減腔室壓的差值小於 30 mmHg），不是 20；而且小腿只有「四個」腔室（前、外側、淺後、深後），沒有內側腔室。\n❌ (A) ①②都正確：主動脈氣球幫浦與葉克膜的股動脈管路可造成肢體缺血，第一件事就是確認遠端脈搏；肌肉缺血壞死會使肌酸激酶上升。\n❌ (B) 含③，門檻值有誤。\n❌ (D) 含④，腔室數目有誤。\n📚 出處：Rockwood and Green's Fractures in Adults, 9th ed.（Acute compartment syndrome）；Schwartz's Principles of Surgery, 11th ed.。"
+   "exp": "✅ (C) ③④錯：筋膜切開的門檻是腔室壓「大於 30 mmHg」（或舒張壓減腔室壓的差值小於 30 mmHg），不是 20；而且小腿只有「四個」腔室（前、外側、淺後、深後），沒有內側腔室。\n❌ (A) ①②都正確：主動脈氣球幫浦與葉克膜的股動脈管路可造成肢體缺血，第一件事就是確認遠端脈搏；肌肉缺血壞死會使肌酸激酶上升。\n❌ (B) 含③，門檻值有誤。\n❌ (D) 含④，腔室數目有誤。\n📚 出處：Rockwood and Green's Fractures in Adults, 9th ed.（Acute compartment syndrome）；Schwartz's Principles of Surgery, 11th ed.。",
+   "fig": "img/q/107020_302_33_19.webp"
   },
   {
    "n": 20,
@@ -713,7 +717,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med5'] = {
     "輸入腸端症候群（afferent loop syndrome）"
    ],
    "a": 3,
-   "exp": "✅ (D) 畢羅二式吻合術後，「輸入腸端」（含膽胰液的那一段）阻塞時，膽胰液累積使腸段擴張——臨床上表現為突發上腹劇痛、黃疸與澱粉酶／脂解酶顯著升高（酵素逆流入血），電腦斷層可見充滿液體的擴張腸段。\n❌ (A) 單純胰臟炎不會有這種手術解剖背景下的膽紅素上升與腸段擴張型態。\n❌ (B) 一般腸阻塞不會造成脂解酶飆到 7,000 U/L 這種程度。\n❌ (C) 缺血性腸壞死會有明顯腹膜炎徵象、乳酸上升與代謝性酸中毒，本例並無肌肉緊繃與反彈痛。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Stomach（Afferent loop syndrome）。"
+   "exp": "✅ (D) 畢羅二式吻合術後，「輸入腸端」（含膽胰液的那一段）阻塞時，膽胰液累積使腸段擴張——臨床上表現為突發上腹劇痛、黃疸與澱粉酶／脂解酶顯著升高（酵素逆流入血），電腦斷層可見充滿液體的擴張腸段。\n❌ (A) 單純胰臟炎不會有這種手術解剖背景下的膽紅素上升與腸段擴張型態。\n❌ (B) 一般腸阻塞不會造成脂解酶飆到 7,000 U/L 這種程度。\n❌ (C) 缺血性腸壞死會有明顯腹膜炎徵象、乳酸上升與代謝性酸中毒，本例並無肌肉緊繃與反彈痛。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Stomach（Afferent loop syndrome）。",
+   "fig": "img/q/107020_302_33_50.webp"
   },
   {
    "n": 51,
@@ -727,7 +732,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med5'] = {
     "剖腹探查"
    ],
    "a": 3,
-   "exp": "✅ (D) 輸入腸端症候群的本質是「機械性阻塞」，藥物無法解決；急性完全阻塞若不手術會進展為腸壁壞死與穿孔，因此需剖腹探查並重建（如改為 Roux-en-Y 或做腸腸吻合減壓）。\n❌ (A) 抗生素只能處理續發的細菌過度生長，無法解除阻塞。\n❌ (B) 血管攝影用於出血或缺血的評估，與此無關。\n❌ (C) 胃鏡不易到達輸入腸端，且無法解除阻塞（僅少數慢性病例可嘗試內視鏡支架）。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Stomach（Postgastrectomy syndromes）。"
+   "exp": "✅ (D) 輸入腸端症候群的本質是「機械性阻塞」，藥物無法解決；急性完全阻塞若不手術會進展為腸壁壞死與穿孔，因此需剖腹探查並重建（如改為 Roux-en-Y 或做腸腸吻合減壓）。\n❌ (A) 抗生素只能處理續發的細菌過度生長，無法解除阻塞。\n❌ (B) 血管攝影用於出血或缺血的評估，與此無關。\n❌ (C) 胃鏡不易到達輸入腸端，且無法解除阻塞（僅少數慢性病例可嘗試內視鏡支架）。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Stomach（Postgastrectomy syndromes）。",
+   "fig": "img/q/107020_302_33_50.webp"
   },
   {
    "n": 52,
@@ -769,7 +775,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med5'] = {
     "克隆氏症（Crohn's disease）"
    ],
    "a": 1,
-   "exp": "✅ (B) 老年人「無痛性、大量」的下消化道出血且來源在右側結腸，最常見的就是憩室出血——憩室頸部的直小動脈破裂所致，出血量大但約八成會自行止住。\n❌ (A) 大腸癌多為慢性少量滲血與貧血，很少造成休克級的急性大出血。\n❌ (C) 潰瘍性結腸炎的血便伴隨腹瀉、裡急後重與腹痛，且從直腸連續向上侵犯。\n❌ (D) 克隆氏症以腹痛、腹瀉與體重減輕為主，大出血少見。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Colon, Rectum, and Anus（Diverticular bleeding）。"
+   "exp": "✅ (B) 老年人「無痛性、大量」的下消化道出血且來源在右側結腸，最常見的就是憩室出血——憩室頸部的直小動脈破裂所致，出血量大但約八成會自行止住。\n❌ (A) 大腸癌多為慢性少量滲血與貧血，很少造成休克級的急性大出血。\n❌ (C) 潰瘍性結腸炎的血便伴隨腹瀉、裡急後重與腹痛，且從直腸連續向上侵犯。\n❌ (D) 克隆氏症以腹痛、腹瀉與體重減輕為主，大出血少見。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Colon, Rectum, and Anus（Diverticular bleeding）。",
+   "fig": "img/q/107020_302_33_54.webp"
   },
   {
    "n": 55,
@@ -783,7 +790,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med5'] = {
     "保守治療無效的情形下，安排手術治療"
    ],
    "a": 0,
-   "exp": "✅ (A) 較不恰當：憩室「出血」是血管破裂造成的機械性問題，不是感染，抗生素完全沒有治療角色（那是憩室「炎」的處置）。\n❌ (B) 大腸鏡下以止血夾、電燒或注射腎上腺素止血，是第一線的治療。\n❌ (C) 內視鏡無法止血或找不到出血點時，血管攝影併超選擇性栓塞是有效的方式。\n❌ (D) 保守與介入治療都失敗、或持續大量出血血行不穩時，應手術切除病灶腸段。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Colon, Rectum, and Anus（Management of lower GI bleeding）。"
+   "exp": "✅ (A) 較不恰當：憩室「出血」是血管破裂造成的機械性問題，不是感染，抗生素完全沒有治療角色（那是憩室「炎」的處置）。\n❌ (B) 大腸鏡下以止血夾、電燒或注射腎上腺素止血，是第一線的治療。\n❌ (C) 內視鏡無法止血或找不到出血點時，血管攝影併超選擇性栓塞是有效的方式。\n❌ (D) 保守與介入治療都失敗、或持續大量出血血行不穩時，應手術切除病灶腸段。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Colon, Rectum, and Anus（Management of lower GI bleeding）。",
+   "fig": "img/q/107020_302_33_54.webp"
   },
   {
    "n": 56,
@@ -797,7 +805,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med5'] = {
     "創傷後關節炎（post-traumatic arthritis）是手術後的晚期併發症（late complications）之一，可能導因於手 術後關節面不平整（joint incongruity）"
    ],
    "a": 0,
-   "exp": "✅ (A) 錯的是這一項：評估關節內骨折的「骨折型態、骨塊移位與關節面塌陷」，電腦斷層（尤其三維重組）才是公認最精準的工具；磁振造影的強項是軟組織（韌帶、半月板）與隱匿性骨折。\n❌ (B) 脛骨平台骨折常合併副韌帶、半月板與十字韌帶損傷。\n❌ (C) 高能量的脛骨近端骨折是急性肌腔室症候群的高風險，需密切監測。\n❌ (D) 關節面復位不良會加速軟骨磨損，造成創傷後關節炎這種晚期併發症。\n📚 出處：Rockwood and Green's Fractures in Adults, 9th ed.（Tibial plateau fractures）。"
+   "exp": "✅ (A) 錯的是這一項：評估關節內骨折的「骨折型態、骨塊移位與關節面塌陷」，電腦斷層（尤其三維重組）才是公認最精準的工具；磁振造影的強項是軟組織（韌帶、半月板）與隱匿性骨折。\n❌ (B) 脛骨平台骨折常合併副韌帶、半月板與十字韌帶損傷。\n❌ (C) 高能量的脛骨近端骨折是急性肌腔室症候群的高風險，需密切監測。\n❌ (D) 關節面復位不良會加速軟骨磨損，造成創傷後關節炎這種晚期併發症。\n📚 出處：Rockwood and Green's Fractures in Adults, 9th ed.（Tibial plateau fractures）。",
+   "fig": "img/q/107020_302_33_56.webp"
   },
   {
    "n": 57,
@@ -1021,7 +1030,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med5'] = {
     "xanthogranulomatous pyelonephritis"
    ],
    "a": 2,
-   "exp": "✅ (C) 電腦斷層在腎腫塊內測到「脂肪密度」（負 HU 值）幾乎就等於血管肌肉脂肪瘤的診斷——它是良性的間葉腫瘤（含血管、平滑肌與脂肪），常合併結節性硬化症，主要風險是動脈瘤破裂出血。\n❌ (A) 腎細胞癌不含大體脂肪（含脂肪時多為腫瘤包住腎竇脂肪的少見情形），且強化型態不同。\n❌ (B) 尿路上皮癌長在腎盂腔內，呈充盈缺損。\n❌ (D) 黃色肉芽腫性腎盂腎炎多合併結石、感染徵象與白血球上升，本例白血球正常。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（Benign renal tumors：angiomyolipoma）。"
+   "exp": "✅ (C) 電腦斷層在腎腫塊內測到「脂肪密度」（負 HU 值）幾乎就等於血管肌肉脂肪瘤的診斷——它是良性的間葉腫瘤（含血管、平滑肌與脂肪），常合併結節性硬化症，主要風險是動脈瘤破裂出血。\n❌ (A) 腎細胞癌不含大體脂肪（含脂肪時多為腫瘤包住腎竇脂肪的少見情形），且強化型態不同。\n❌ (B) 尿路上皮癌長在腎盂腔內，呈充盈缺損。\n❌ (D) 黃色肉芽腫性腎盂腎炎多合併結石、感染徵象與白血球上升，本例白血球正常。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（Benign renal tumors：angiomyolipoma）。",
+   "fig": "img/q/107020_302_33_72.webp"
   },
   {
    "n": 73,
@@ -1049,7 +1059,8 @@ window.APP_EXAM_PAPERS['doc-107-1-med5'] = {
     "S8"
    ],
    "a": 0,
-   "exp": "✅ (A) 依 Couinaud 分節，肝右葉以肝右靜脈分為前後扇區、再以門靜脈左右主幹的水平面分上下：右前扇區「下段」即第 5 節（S5），位於膽囊窩右側偏尾側。\n❌ (B) 第 6 節位於右後扇區的下段（較外側後方）。\n❌ (C) 第 7 節位於右後扇區的上段（最靠橫膈與後方）。\n❌ (D) 第 8 節位於右前扇區的上段（門靜脈主幹平面以上）。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Liver（Couinaud segmental anatomy）。"
+   "exp": "✅ (A) 依 Couinaud 分節，肝右葉以肝右靜脈分為前後扇區、再以門靜脈左右主幹的水平面分上下：右前扇區「下段」即第 5 節（S5），位於膽囊窩右側偏尾側。\n❌ (B) 第 6 節位於右後扇區的下段（較外側後方）。\n❌ (C) 第 7 節位於右後扇區的上段（最靠橫膈與後方）。\n❌ (D) 第 8 節位於右前扇區的上段（門靜脈主幹平面以上）。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Liver（Couinaud segmental anatomy）。",
+   "fig": "img/q/107020_302_33_74.webp"
   },
   {
    "n": 75,

@@ -7871,7 +7871,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（三）",
   "label": "115 年第二次　醫學（三）",
   "n": 80,
-  "exp": 80,
+  "exp": 79,
   "mins": 100
  },
  {
@@ -9551,7 +9551,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（五）",
   "label": "104 年第一次　醫學（五）",
   "n": 80,
-  "exp": 80,
+  "exp": 77,
   "mins": 100
  },
  {
@@ -9691,7 +9691,7 @@ window.APP_EXAMS = [
   "subjName": "醫學（三）",
   "label": "103 年第二次　醫學（三）",
   "n": 80,
-  "exp": 80,
+  "exp": 77,
   "mins": 100
  },
  {

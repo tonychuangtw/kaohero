@@ -401,8 +401,8 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "o": [
     "脛前肌（tibialis anterior）與脛後肌（tibialis posterior）",
     "腓骨長肌（fibularis longus）與腓骨短肌（fibularis brevis）",
-    "屈 趾長肌（flexor hallucis longus）與屈趾長肌（flexor digitorum longus）",
-    "屈 趾短肌（flexor hallucis brevis）與屈趾短肌（flexor digitorum brevis）"
+    "屈𧿹趾長肌（flexor hallucis longus）與屈趾長肌（flexor digitorum longus）",
+    "屈𧿹趾短肌（flexor hallucis brevis）與屈趾短肌（flexor digitorum brevis）"
    ],
    "a": 2,
    "exp": "✅ (C) 屈拇長肌與屈趾長肌：兩條肌腱在足底內側（所謂的亨利氏結）交叉，屈拇長肌由外下方走向內上方，與屈趾長肌相交並常有腱束相連。\n❌ (A) 脛前肌走在足背，脛後肌走在足底內側深層，兩者不在足底交叉。\n❌ (B) 腓骨長短肌走在足的「外側」。\n❌ (D) 屈拇短肌與屈趾短肌屬足部內在肌，位於各自的分區內，不交叉。\n📚 出處：Moore《Clinically Oriented Anatomy》第 9 版，足部章。"
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "甲、乙兩試管內含有相同的正常人體血液，分別灌入氣體使得兩者血液之氧分壓（ ）均為40 mmHg，甲 試管內血液之二氧化碳分壓（ ）為40 mmHg，乙試管內血液之二氧化碳分壓為46 mmHg。下列敘述何者 正確？",
+   "q": "甲、乙兩試管內含有相同的正常人體血液，分別灌入氣體使得兩者血液之氧分壓（PO₂）均為40 mmHg，甲 試管內血液之二氧化碳分壓（PCO₂）為40 mmHg，乙試管內血液之二氧化碳分壓為46 mmHg。下列敘述何者 正確？",
    "o": [
     "甲、乙兩試管內血液之氧氣總含量（total oxygen content）相同",
     "甲試管內血漿（plasma）含有的氧氣量比乙試管更多",

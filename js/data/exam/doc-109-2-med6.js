@@ -335,7 +335,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
     "顯微手術切除，並將檢體送病理檢驗以排除惡性腫瘤之可能"
    ],
    "a": 2,
-   "exp": "✅ (C) 職業性大量用聲者（老師）逐漸沙啞、說話費力、咽喉乾緊痛，喉鏡看到兩側聲帶前中三分之一交界對稱性的白色隆起，是典型的聲帶結節（vocal nodules）——本質是發聲行為造成的良性反應性病變，第一線治療是嗓音／語言治療，矯正用聲習慣與發聲方式，多數可消退。\n❌ (A) 胃食道逆流雖可造成聲音沙啞，但影像是對稱結節時不需先安排上消化道內視鏡；逆流評估屬於輔助處置而非首要治療。\n❌ (B) 沒有急性感染徵象（發燒、膿性分泌物），抗生素對聲帶結節無效。\n❌ (D) 兩側對稱的良性結節不必先開刀，也沒有惡性疑慮；未先行嗓音治療就手術，術後容易復發並留下疤痕。\n📚 出處：Cummings Otolaryngology, 7th ed., Ch. Benign Vocal Fold Mucosal Disorders；AAO-HNS Clinical Practice Guideline: Hoarseness（Dysphonia）2018 update。"
+   "exp": "✅ (C) 職業性大量用聲者（老師）逐漸沙啞、說話費力、咽喉乾緊痛，喉鏡看到兩側聲帶前中三分之一交界對稱性的白色隆起，是典型的聲帶結節（vocal nodules）——本質是發聲行為造成的良性反應性病變，第一線治療是嗓音／語言治療，矯正用聲習慣與發聲方式，多數可消退。\n❌ (A) 胃食道逆流雖可造成聲音沙啞，但影像是對稱結節時不需先安排上消化道內視鏡；逆流評估屬於輔助處置而非首要治療。\n❌ (B) 沒有急性感染徵象（發燒、膿性分泌物），抗生素對聲帶結節無效。\n❌ (D) 兩側對稱的良性結節不必先開刀，也沒有惡性疑慮；未先行嗓音治療就手術，術後容易復發並留下疤痕。\n📚 出處：Cummings Otolaryngology, 7th ed., Ch. Benign Vocal Fold Mucosal Disorders；AAO-HNS Clinical Practice Guideline: Hoarseness（Dysphonia）2018 update。",
+   "fig": "img/q/109080_302_44_23.webp"
   },
   {
    "n": 24,
@@ -363,7 +364,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
     "左側慢性中耳炎"
    ],
    "a": 2,
-   "exp": "✅ (C) 病程只有兩三天、先有上呼吸道感染與發燒，接著單耳疼痛、悶脹、聽力下降，耳鏡看到該側鼓膜膨出、充血、透光消失，正是急性中耳炎；圖中異常的是左耳。\n❌ (A) 右耳鼓膜外觀正常（透光、可見錘骨柄與光錐），沒有急性發炎表現。\n❌ (B) 慢性中耳炎在右耳同樣不成立；右耳鼓膜完整無穿孔、無鈣化斑。\n❌ (D) 慢性中耳炎的定義是長期（三個月以上）耳漏或鼓膜穿孔，本例去年聽力檢查正常、症狀才兩三天，病程完全不符。\n📚 出處：Cummings Otolaryngology, 7th ed., Ch. Otitis Media；AAP Clinical Practice Guideline: The Diagnosis and Management of Acute Otitis Media（2013）。"
+   "exp": "✅ (C) 病程只有兩三天、先有上呼吸道感染與發燒，接著單耳疼痛、悶脹、聽力下降，耳鏡看到該側鼓膜膨出、充血、透光消失，正是急性中耳炎；圖中異常的是左耳。\n❌ (A) 右耳鼓膜外觀正常（透光、可見錘骨柄與光錐），沒有急性發炎表現。\n❌ (B) 慢性中耳炎在右耳同樣不成立；右耳鼓膜完整無穿孔、無鈣化斑。\n❌ (D) 慢性中耳炎的定義是長期（三個月以上）耳漏或鼓膜穿孔，本例去年聽力檢查正常、症狀才兩三天，病程完全不符。\n📚 出處：Cummings Otolaryngology, 7th ed., Ch. Otitis Media；AAP Clinical Practice Guideline: The Diagnosis and Management of Acute Otitis Media（2013）。",
+   "fig": "img/q/109080_302_44_25.webp"
   },
   {
    "n": 26,
@@ -451,7 +453,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
     "卵巢懸吊韌帶（suspensory ovarian ligament）"
    ],
    "a": 0,
-   "exp": "✅ (A) 腹腔鏡由前方俯視骨盆時，子宮體後方、子宮頸與子宮薦椎交界處向後外側延伸到薦骨的兩條皺褶就是子宮薦椎韌帶；它們圍出直腸子宮陷凹（Douglas cul-de-sac），也是子宮內膜異位症最常見的著床處。\n❌ (B) 圓韌帶是從子宮角向前外側走向鼠蹊環的索狀構造，位置在子宮「前方」，與圖中標示的後方皺褶不同。\n❌ (C) 闊韌帶是覆蓋子宮兩側、由兩層腹膜構成的大片薄膜，不是條索狀皺褶。\n❌ (D) 卵巢懸吊韌帶（骨盆漏斗韌帶）自卵巢向外上走到骨盆側壁、內含卵巢動靜脈，位置在骨盆側壁而非子宮後方正中。\n📚 出處：Te Linde's Operative Gynecology, 12th ed., Ch. Surgical Anatomy of the Female Pelvis；Williams Gynecology, 4th ed., Ch. 38 Anatomy。"
+   "exp": "✅ (A) 腹腔鏡由前方俯視骨盆時，子宮體後方、子宮頸與子宮薦椎交界處向後外側延伸到薦骨的兩條皺褶就是子宮薦椎韌帶；它們圍出直腸子宮陷凹（Douglas cul-de-sac），也是子宮內膜異位症最常見的著床處。\n❌ (B) 圓韌帶是從子宮角向前外側走向鼠蹊環的索狀構造，位置在子宮「前方」，與圖中標示的後方皺褶不同。\n❌ (C) 闊韌帶是覆蓋子宮兩側、由兩層腹膜構成的大片薄膜，不是條索狀皺褶。\n❌ (D) 卵巢懸吊韌帶（骨盆漏斗韌帶）自卵巢向外上走到骨盆側壁、內含卵巢動靜脈，位置在骨盆側壁而非子宮後方正中。\n📚 出處：Te Linde's Operative Gynecology, 12th ed., Ch. Surgical Anatomy of the Female Pelvis；Williams Gynecology, 4th ed., Ch. 38 Anatomy。",
+   "fig": "img/q/109080_302_44_31.webp"
   },
   {
    "n": 32,
@@ -493,7 +496,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
     "詳細內診診查（pelvic examination）"
    ],
    "a": 1,
-   "exp": "✅ (B) 第二性徵正常、原發性無月經合併週期性腹痛、超音波看到陰道／子宮腔積血，是下生殖道阻塞（處女膜閉鎖或陰道橫隔）。此時下視丘—腦下垂體—卵巢軸與子宮內膜功能都正常，問題純粹是解剖阻塞；黃體素催經是用來評估體內雌激素是否足夠的檢查，對阻塞毫無診斷價值，血還是排不出來，是最不適當的處置。\n❌ (A) 手術（處女膜切開或切除橫隔）正是根本治療。\n❌ (C) 米勒管發育異常常合併泌尿道畸形，安排腎臟攝影或超音波評估腎臟是合理的。\n❌ (D) 仔細的內診（可見膨出、紫藍色的處女膜）是最直接的診斷步驟。\n📚 出處：Speroff's Clinical Gynecologic Endocrinology and Infertility, 9th ed., Ch. Amenorrhea；Williams Gynecology, 4th ed., Ch. 18 Anatomic Disorders。"
+   "exp": "✅ (B) 第二性徵正常、原發性無月經合併週期性腹痛、超音波看到陰道／子宮腔積血，是下生殖道阻塞（處女膜閉鎖或陰道橫隔）。此時下視丘—腦下垂體—卵巢軸與子宮內膜功能都正常，問題純粹是解剖阻塞；黃體素催經是用來評估體內雌激素是否足夠的檢查，對阻塞毫無診斷價值，血還是排不出來，是最不適當的處置。\n❌ (A) 手術（處女膜切開或切除橫隔）正是根本治療。\n❌ (C) 米勒管發育異常常合併泌尿道畸形，安排腎臟攝影或超音波評估腎臟是合理的。\n❌ (D) 仔細的內診（可見膨出、紫藍色的處女膜）是最直接的診斷步驟。\n📚 出處：Speroff's Clinical Gynecologic Endocrinology and Infertility, 9th ed., Ch. Amenorrhea；Williams Gynecology, 4th ed., Ch. 18 Anatomic Disorders。",
+   "fig": "img/q/109080_302_44_34.webp"
   },
   {
    "n": 35,
@@ -563,7 +567,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
     "胎兒水腫（hydrops fetalis）"
    ],
    "a": 2,
-   "exp": "✅ (C) Kleihauer–Betke 酸洗脫試驗的用途，是在母血抹片中把含胎兒血紅素（HbF）、抗酸的胎兒紅血球染成粉紅色，母體紅血球被酸洗脫成透明「鬼影」，藉此計數並「定量」進入母體循環的胎兒血量，也就是診斷與量化胎兒母體間出血（如外傷、胎盤早期剝離後），並據以計算需追加多少劑量的 anti-D 免疫球蛋白。\n❌ (A) 雙胞胎輸血症候群是單絨毛膜雙胎之間的血管吻合造成，診斷靠超音波的羊水量落差與膀胱大小，血流不會進入母體循環。\n❌ (B) 羊水栓塞是臨床診斷（突發低血氧、低血壓、瀰漫性血管內凝血），K-B 試驗並非其診斷工具。\n❌ (D) 胎兒水腫以超音波看到兩處以上體腔積液來診斷，K-B 試驗只在懷疑其病因為胎兒母體間出血時才順帶使用。\n📚 出處：Williams Obstetrics, 25th ed., Ch. 15 Fetal Disorders（Fetomaternal hemorrhage）；ACOG Practice Bulletin No. 181 Prevention of Rh D Alloimmunization。"
+   "exp": "✅ (C) Kleihauer–Betke 酸洗脫試驗的用途，是在母血抹片中把含胎兒血紅素（HbF）、抗酸的胎兒紅血球染成粉紅色，母體紅血球被酸洗脫成透明「鬼影」，藉此計數並「定量」進入母體循環的胎兒血量，也就是診斷與量化胎兒母體間出血（如外傷、胎盤早期剝離後），並據以計算需追加多少劑量的 anti-D 免疫球蛋白。\n❌ (A) 雙胞胎輸血症候群是單絨毛膜雙胎之間的血管吻合造成，診斷靠超音波的羊水量落差與膀胱大小，血流不會進入母體循環。\n❌ (B) 羊水栓塞是臨床診斷（突發低血氧、低血壓、瀰漫性血管內凝血），K-B 試驗並非其診斷工具。\n❌ (D) 胎兒水腫以超音波看到兩處以上體腔積液來診斷，K-B 試驗只在懷疑其病因為胎兒母體間出血時才順帶使用。\n📚 出處：Williams Obstetrics, 25th ed., Ch. 15 Fetal Disorders（Fetomaternal hemorrhage）；ACOG Practice Bulletin No. 181 Prevention of Rh D Alloimmunization。",
+   "fig": "img/q/109080_302_44_39.webp"
   },
   {
    "n": 40,
@@ -1025,7 +1030,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
     "可以看到 Hill-Sachs 病灶"
    ],
    "a": 1,
-   "exp": "✅ (B) 錯的是這一項：X 光上關節盂前下緣可見骨性缺損／撕脫的碎骨片，正是 bony Bankart 病灶，不能說「沒有」。\n❌ (A) 一般 X 光只能顯示骨骼，旋轉肌是軟組織，要靠超音波或磁振造影評估，敘述正確。\n❌ (C) Hill-Sachs 與 bony Bankart 同時存在，代表曾發生肩關節前脫臼，病人確實可能有肩關節不穩定，敘述正確。\n❌ (D) 內旋姿勢的正位片正是顯示 Hill-Sachs（肱骨頭後上外側的壓迫性骨缺損）最好的角度，敘述正確。\n📚 出處：Rockwood and Matsen's The Shoulder, 5th ed., Ch. Glenohumeral Instability；Braddom's Physical Medicine and Rehabilitation, 6th ed., Ch. Musculoskeletal Imaging。"
+   "exp": "✅ (B) 錯的是這一項：X 光上關節盂前下緣可見骨性缺損／撕脫的碎骨片，正是 bony Bankart 病灶，不能說「沒有」。\n❌ (A) 一般 X 光只能顯示骨骼，旋轉肌是軟組織，要靠超音波或磁振造影評估，敘述正確。\n❌ (C) Hill-Sachs 與 bony Bankart 同時存在，代表曾發生肩關節前脫臼，病人確實可能有肩關節不穩定，敘述正確。\n❌ (D) 內旋姿勢的正位片正是顯示 Hill-Sachs（肱骨頭後上外側的壓迫性骨缺損）最好的角度，敘述正確。\n📚 出處：Rockwood and Matsen's The Shoulder, 5th ed., Ch. Glenohumeral Instability；Braddom's Physical Medicine and Rehabilitation, 6th ed., Ch. Musculoskeletal Imaging。",
+   "fig": "img/q/109080_302_44_72.webp"
   },
   {
    "n": 73,
@@ -1039,7 +1045,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
     "臂橈肌部分斷裂（partial tear of brachioradialis muscle）"
    ],
    "a": 1,
-   "exp": "✅ (B) 疼痛位置在肘關節橈側（外上髁），超音波在總伸肌腱起點看到肌腱增厚、回音減低甚至鈣化，彩色杜卜勒顯示新生血管訊號增加，是典型的網球肘（外上髁病變／總伸肌腱病）。\n❌ (A) 高爾夫球肘是內上髁的總屈肌腱病變，位置在尺側，與本例的橈側疼痛相反。\n❌ (C) 橈側側副韌帶位於總伸肌腱深層，單純部分斷裂會表現為韌帶纖維中斷與外翻不穩定，且較少出現總伸肌腱本體的新生血管變化。\n❌ (D) 臂橈肌屬於肌腹，其部分斷裂通常有明確外傷史、表現為肌腹內血腫，位置也偏前臂近端而非外上髁。\n📚 出處：Jacobson JA, Fundamentals of Musculoskeletal Ultrasound, 3rd ed., Ch. Elbow；Braddom's Physical Medicine and Rehabilitation, 6th ed., Ch. Upper Limb Musculoskeletal Disorders。"
+   "exp": "✅ (B) 疼痛位置在肘關節橈側（外上髁），超音波在總伸肌腱起點看到肌腱增厚、回音減低甚至鈣化，彩色杜卜勒顯示新生血管訊號增加，是典型的網球肘（外上髁病變／總伸肌腱病）。\n❌ (A) 高爾夫球肘是內上髁的總屈肌腱病變，位置在尺側，與本例的橈側疼痛相反。\n❌ (C) 橈側側副韌帶位於總伸肌腱深層，單純部分斷裂會表現為韌帶纖維中斷與外翻不穩定，且較少出現總伸肌腱本體的新生血管變化。\n❌ (D) 臂橈肌屬於肌腹，其部分斷裂通常有明確外傷史、表現為肌腹內血腫，位置也偏前臂近端而非外上髁。\n📚 出處：Jacobson JA, Fundamentals of Musculoskeletal Ultrasound, 3rd ed., Ch. Elbow；Braddom's Physical Medicine and Rehabilitation, 6th ed., Ch. Upper Limb Musculoskeletal Disorders。",
+   "fig": "img/q/109080_302_44_73.webp"
   },
   {
    "n": 74,

@@ -930,7 +930,8 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
     "16 cm H2O；frequency 15 HZ",
     "16 cm H2O；frequency 10 HZ"
    ],
-   "a": 1
+   "a": 1,
+   "fig": "img/q/107100_313_44_66.webp"
   },
   {
    "n": 67,

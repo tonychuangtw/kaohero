@@ -41,7 +41,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
     "influenza virus"
    ],
    "a": 1,
-   "exp": "✅ (B) 圖中是胞質豐富、邊緣被鄰近紅血球壓迫的「非典型淋巴球」——占周邊白血球超過一成即高度指向 EB 病毒造成的傳染性單核球增多症。\n❌ (A) 腸病毒感染不會出現這麼高比例的非典型淋巴球。\n❌ (C) 肺炎鏈球菌是細菌感染，以嗜中性球增加與核左移為主。\n❌ (D) 流感病毒感染多為淋巴球減少，不會有大量非典型淋巴球。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Infectious mononucleosis: atypical lymphocytes）。"
+   "exp": "✅ (B) 圖中是胞質豐富、邊緣被鄰近紅血球壓迫的「非典型淋巴球」——占周邊白血球超過一成即高度指向 EB 病毒造成的傳染性單核球增多症。\n❌ (A) 腸病毒感染不會出現這麼高比例的非典型淋巴球。\n❌ (C) 肺炎鏈球菌是細菌感染，以嗜中性球增加與核左移為主。\n❌ (D) 流感病毒感染多為淋巴球減少，不會有大量非典型淋巴球。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Infectious mononucleosis: atypical lymphocytes）。",
+   "fig": "img/q/102110_102_0104_2.webp"
   },
   {
    "n": 3,
@@ -55,7 +56,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
     "Staphylococcus aureus infection"
    ],
    "a": 2,
-   "exp": "✅ (C) 最少出現：圖中是「草莓舌」——它見於川崎症、猩紅熱與毒素相關疾病；肺炎鏈球菌肺炎不會造成草莓舌。\n❌ (A) 會出現：草莓舌是川崎症的診斷條件之一（口腔黏膜變化）。\n❌ (B) 會出現：猩紅熱的草莓舌是經典表現。\n❌ (D) 會出現：金黃色葡萄球菌的毒性休克症候群同樣會有草莓舌。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Strawberry tongue: differential diagnosis）。"
+   "exp": "✅ (C) 最少出現：圖中是「草莓舌」——它見於川崎症、猩紅熱與毒素相關疾病；肺炎鏈球菌肺炎不會造成草莓舌。\n❌ (A) 會出現：草莓舌是川崎症的診斷條件之一（口腔黏膜變化）。\n❌ (B) 會出現：猩紅熱的草莓舌是經典表現。\n❌ (D) 會出現：金黃色葡萄球菌的毒性休克症候群同樣會有草莓舌。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Strawberry tongue: differential diagnosis）。",
+   "fig": "img/q/102110_102_0104_3.webp"
   },
   {
    "n": 4,
@@ -69,7 +71,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
     "急性闌尾炎併發肺積水"
    ],
    "a": 1,
-   "exp": "✅ (B) 幼兒的下葉肺炎會刺激橫膈與胸膜，造成「轉移性腹痛」與嘔吐，臨床上極像急性腹症——胸部 X 光顯示肺部浸潤即可揭曉。這是兒科最經典的診斷陷阱之一（開刀前的例行胸片救了病人）。\n❌ (A) 腸阻塞會有腸道擴張與液平面，且不會有肺水腫。\n❌ (C) 腸道破裂會在橫膈下看到游離空氣並有腹膜炎徵象。\n❌ (D) 闌尾炎的壓痛侷限在右下腹，且不會有肺部浸潤。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Pneumonia presenting as abdominal pain）。"
+   "exp": "✅ (B) 幼兒的下葉肺炎會刺激橫膈與胸膜，造成「轉移性腹痛」與嘔吐，臨床上極像急性腹症——胸部 X 光顯示肺部浸潤即可揭曉。這是兒科最經典的診斷陷阱之一（開刀前的例行胸片救了病人）。\n❌ (A) 腸阻塞會有腸道擴張與液平面，且不會有肺水腫。\n❌ (C) 腸道破裂會在橫膈下看到游離空氣並有腹膜炎徵象。\n❌ (D) 闌尾炎的壓痛侷限在右下腹，且不會有肺部浸潤。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Pneumonia presenting as abdominal pain）。",
+   "fig": "img/q/102110_102_0104_4.webp"
   },
   {
    "n": 5,
@@ -83,7 +86,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
     "可給 ceftriaxone、metronidazole、amikacin 等抗生素"
    ],
    "a": 0,
-   "exp": "✅ (A) 最不適當：懷疑「腸套疊」或侵襲性腸炎時使用「鋇劑」是禁忌——若腸道已缺血穿孔，鋇劑漏入腹腔會造成致命的化學性腹膜炎（復位應使用空氣或水溶性顯影劑灌腸）。\n❌ (B) 適當：超音波是腸套疊的首選檢查（靶心徵象）。\n❌ (C) 適當：黏液血便需做糞便培養找侵襲性病原。\n❌ (D) 適當：懷疑侵襲性細菌腸炎或敗血症時給予涵蓋革蘭氏陰性與厭氧菌的抗生素。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Intussusception: contrast enema）。"
+   "exp": "✅ (A) 最不適當：懷疑「腸套疊」或侵襲性腸炎時使用「鋇劑」是禁忌——若腸道已缺血穿孔，鋇劑漏入腹腔會造成致命的化學性腹膜炎（復位應使用空氣或水溶性顯影劑灌腸）。\n❌ (B) 適當：超音波是腸套疊的首選檢查（靶心徵象）。\n❌ (C) 適當：黏液血便需做糞便培養找侵襲性病原。\n❌ (D) 適當：懷疑侵襲性細菌腸炎或敗血症時給予涵蓋革蘭氏陰性與厭氧菌的抗生素。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Intussusception: contrast enema）。",
+   "fig": "img/q/102110_102_0104_5.webp"
   },
   {
    "n": 6,
@@ -97,7 +101,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
     "腹膜積氣（pneumoperitonium）"
    ],
    "a": 1,
-   "exp": "✅ (B) 影像顯示氣體「完整環繞」心臟輪廓並在心臟下方形成連續的透亮帶（橫膈上方也可見氣體與心臟分離）——這是心包積氣的特徵（氣體被心包膜局限，不會超過心包反折處）。\n❌ (A) 張力性氣胸會看到單側肺塌陷、縱膈往對側推移。\n❌ (C) 縱膈積氣的氣體會沿大血管往上延伸到頸部，並可能有「胸腺帆狀徵象」。\n❌ (D) 腹膜積氣的氣體位於橫膈「下方」。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Air leak syndromes in the newborn）。"
+   "exp": "✅ (B) 影像顯示氣體「完整環繞」心臟輪廓並在心臟下方形成連續的透亮帶（橫膈上方也可見氣體與心臟分離）——這是心包積氣的特徵（氣體被心包膜局限，不會超過心包反折處）。\n❌ (A) 張力性氣胸會看到單側肺塌陷、縱膈往對側推移。\n❌ (C) 縱膈積氣的氣體會沿大血管往上延伸到頸部，並可能有「胸腺帆狀徵象」。\n❌ (D) 腹膜積氣的氣體位於橫膈「下方」。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed.（Air leak syndromes in the newborn）。",
+   "fig": "img/q/102110_102_0104_6.webp"
   },
   {
    "n": 7,
@@ -519,7 +524,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
     "慢性苔蘚性糠疹（pityriasis lichenoides chronica）"
    ],
    "a": 1,
-   "exp": "✅ (B) 夏天反覆出現的軀幹色素不均斑疹，氫氧化鉀鏡檢看到「義大利麵與肉丸」（短菌絲與成團孢子）——這是汗斑（變色糠疹），由馬拉色菌造成。\n❌ (A) 玫瑰糠疹是先出現前驅斑再沿皮紋分布的聖誕樹狀疹，鏡檢陰性。\n❌ (C) 白色糠疹是兒童臉頰的淡白色細屑斑，鏡檢陰性。\n❌ (D) 慢性苔蘚樣糠疹是反覆出現的紅褐色鱗屑丘疹，鏡檢也不會有菌絲。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Pityriasis versicolor）。"
+   "exp": "✅ (B) 夏天反覆出現的軀幹色素不均斑疹，氫氧化鉀鏡檢看到「義大利麵與肉丸」（短菌絲與成團孢子）——這是汗斑（變色糠疹），由馬拉色菌造成。\n❌ (A) 玫瑰糠疹是先出現前驅斑再沿皮紋分布的聖誕樹狀疹，鏡檢陰性。\n❌ (C) 白色糠疹是兒童臉頰的淡白色細屑斑，鏡檢陰性。\n❌ (D) 慢性苔蘚樣糠疹是反覆出現的紅褐色鱗屑丘疹，鏡檢也不會有菌絲。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Pityriasis versicolor）。",
+   "fig": "img/q/102110_102_0104_36.webp"
   },
   {
    "n": 37,
@@ -533,7 +539,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
     "尖端濕疣（condyloma acuminata）"
    ],
    "a": 2,
-   "exp": "✅ (C) 中央有「臍窩狀凹陷」的珍珠樣小丘疹，病理可見表皮細胞內大型嗜酸性的包涵體（軟疣小體）——這是傳染性軟疣（痘病毒），在愛滋病人可廣泛而巨大。\n❌ (A) 尋常疣是粗糙的角化丘疹，病理有挖空細胞與角化不全。\n❌ (B) 扁平疣是平坦的小丘疹，無中央凹陷。\n❌ (D) 尖形濕疣是柔軟的菜花狀增生。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Molluscum contagiosum: Henderson-Paterson bodies）。"
+   "exp": "✅ (C) 中央有「臍窩狀凹陷」的珍珠樣小丘疹，病理可見表皮細胞內大型嗜酸性的包涵體（軟疣小體）——這是傳染性軟疣（痘病毒），在愛滋病人可廣泛而巨大。\n❌ (A) 尋常疣是粗糙的角化丘疹，病理有挖空細胞與角化不全。\n❌ (B) 扁平疣是平坦的小丘疹，無中央凹陷。\n❌ (D) 尖形濕疣是柔軟的菜花狀增生。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Molluscum contagiosum: Henderson-Paterson bodies）。",
+   "fig": "img/q/102110_102_0104_37.webp"
   },
   {
    "n": 38,
@@ -547,7 +554,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
     "血管肉瘤（angiosarcoma）"
    ],
    "a": 2,
-   "exp": "✅ (C) 接受化學治療（免疫抑制）的老年人，四肢陸續出現暗紫色丘疹斑塊，病理為梭形細胞增生並形成裂隙狀血管腔與外滲紅血球——這是卡波西氏肉瘤（此處屬醫源性／免疫抑制相關型）。\n❌ (A) 化膿性肉芽腫是單一、快速長大且易出血的紅色息肉狀病灶。\n❌ (B) 纖維肉瘤是深部的單一腫塊，不會多發於四肢皮膚。\n❌ (D) 血管肉瘤好發於老年人頭頸部，呈瘀斑樣浸潤性斑塊。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Kaposi sarcoma: histopathology）。"
+   "exp": "✅ (C) 接受化學治療（免疫抑制）的老年人，四肢陸續出現暗紫色丘疹斑塊，病理為梭形細胞增生並形成裂隙狀血管腔與外滲紅血球——這是卡波西氏肉瘤（此處屬醫源性／免疫抑制相關型）。\n❌ (A) 化膿性肉芽腫是單一、快速長大且易出血的紅色息肉狀病灶。\n❌ (B) 纖維肉瘤是深部的單一腫塊，不會多發於四肢皮膚。\n❌ (D) 血管肉瘤好發於老年人頭頸部，呈瘀斑樣浸潤性斑塊。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Kaposi sarcoma: histopathology）。",
+   "fig": "img/q/102110_102_0104_38.webp"
   },
   {
    "n": 39,
@@ -561,7 +569,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
     "人類疱疹病毒第八型（human herpesvirus 8）"
    ],
    "a": 3,
-   "exp": "✅ (D) 卡波西氏肉瘤的致病原是「第八型人類疱疹病毒」（又稱卡波西氏肉瘤相關疱疹病毒），可在病灶組織中偵測到其去氧核糖核酸。\n❌ (A) 第三型是水痘帶狀疱疹病毒。\n❌ (B) 第六型造成嬰兒玫瑰疹。\n❌ (C) 第七型同樣與玫瑰疹相關。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（HHV-8 and Kaposi sarcoma）。"
+   "exp": "✅ (D) 卡波西氏肉瘤的致病原是「第八型人類疱疹病毒」（又稱卡波西氏肉瘤相關疱疹病毒），可在病灶組織中偵測到其去氧核糖核酸。\n❌ (A) 第三型是水痘帶狀疱疹病毒。\n❌ (B) 第六型造成嬰兒玫瑰疹。\n❌ (C) 第七型同樣與玫瑰疹相關。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（HHV-8 and Kaposi sarcoma）。",
+   "fig": "img/q/102110_102_0104_38.webp"
   },
   {
    "n": 40,
@@ -603,7 +612,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
     "紅寶石雷射治療是最佳處置"
    ],
    "a": 1,
-   "exp": "✅ (B) 圖中是雙頰對稱的褐色色素斑（肝斑／黑斑）——其發生與「紫外線曝曬、懷孕與口服避孕藥」（女性荷爾蒙）密切相關，因此又稱孕斑。\n❌ (A) 錯誤：它不會先出現濕疹樣病變（那是發炎後色素沉著的過程）。\n❌ (C) 錯誤：中文俗稱「肝斑」只是形容顏色像肝臟，與肝功能完全無關。\n❌ (D) 錯誤：治療首重防曬與外用退斑藥（對苯二酚、A 酸）；紅寶石雷射反而容易造成反黑而不建議。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Melasma）。"
+   "exp": "✅ (B) 圖中是雙頰對稱的褐色色素斑（肝斑／黑斑）——其發生與「紫外線曝曬、懷孕與口服避孕藥」（女性荷爾蒙）密切相關，因此又稱孕斑。\n❌ (A) 錯誤：它不會先出現濕疹樣病變（那是發炎後色素沉著的過程）。\n❌ (C) 錯誤：中文俗稱「肝斑」只是形容顏色像肝臟，與肝功能完全無關。\n❌ (D) 錯誤：治療首重防曬與外用退斑藥（對苯二酚、A 酸）；紅寶石雷射反而容易造成反黑而不建議。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Melasma）。",
+   "fig": "img/q/102110_102_0104_42.webp"
   },
   {
    "n": 43,
@@ -645,7 +655,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
     "異位性皮膚炎（atopic dermatitis）"
    ],
    "a": 1,
-   "exp": "✅ (B) 自出生起、全掌與全蹠瀰漫性角化增厚且邊緣有紅暈、無癢感、父親也有相同表現、黴菌鏡檢陰性——這是遺傳性（體染色體顯性）掌蹠角化症。\n❌ (A) 足癬的氫氧化鉀鏡檢會看到菌絲，且不會自出生就有、也不會遺傳。\n❌ (C) 汗疱疹是反覆發作的深在性小水疱並伴劇癢。\n❌ (D) 異位性皮膚炎有劇癢與屈側濕疹，且不會是全掌均勻角化。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Palmoplantar keratoderma）。"
+   "exp": "✅ (B) 自出生起、全掌與全蹠瀰漫性角化增厚且邊緣有紅暈、無癢感、父親也有相同表現、黴菌鏡檢陰性——這是遺傳性（體染色體顯性）掌蹠角化症。\n❌ (A) 足癬的氫氧化鉀鏡檢會看到菌絲，且不會自出生就有、也不會遺傳。\n❌ (C) 汗疱疹是反覆發作的深在性小水疱並伴劇癢。\n❌ (D) 異位性皮膚炎有劇癢與屈側濕疹，且不會是全掌均勻角化。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Palmoplantar keratoderma）。",
+   "fig": "img/q/102110_102_0104_45.webp"
   },
   {
    "n": 46,
@@ -1081,7 +1092,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
     "heterotopia of gray matter"
    ],
    "a": 2,
-   "exp": "✅ (C) 智能不足合併癲癇，電腦斷層顯示「腦室管膜下多發性鈣化結節」（以及皮質結節）——這是結節性硬化症的特徵性影像。\n❌ (A) 大腦膠質瘤病是瀰漫浸潤的腫瘤，不會有鈣化結節。\n❌ (B) 多發性硬化症的病灶在白質，且電腦斷層上不易顯示、不會鈣化。\n❌ (D) 灰質異位是灰質密度的結節，但「不會鈣化」，這是與結節性硬化症的鑑別點。\n📚 出處：Osborn's Brain（Tuberous sclerosis: subependymal calcified nodules）。"
+   "exp": "✅ (C) 智能不足合併癲癇，電腦斷層顯示「腦室管膜下多發性鈣化結節」（以及皮質結節）——這是結節性硬化症的特徵性影像。\n❌ (A) 大腦膠質瘤病是瀰漫浸潤的腫瘤，不會有鈣化結節。\n❌ (B) 多發性硬化症的病灶在白質，且電腦斷層上不易顯示、不會鈣化。\n❌ (D) 灰質異位是灰質密度的結節，但「不會鈣化」，這是與結節性硬化症的鑑別點。\n📚 出處：Osborn's Brain（Tuberous sclerosis: subependymal calcified nodules）。",
+   "fig": "img/q/102110_102_0104_76.webp"
   },
   {
    "n": 77,
@@ -1095,7 +1107,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
     "接觸性皮膚炎（contact dermatitis）"
    ],
    "a": 1,
-   "exp": "✅ (B) 85 歲老人單側額頭出現「不跨越中線」的群聚水疱並伴隨疼痛與眼瞼腫脹——這是三叉神經第一分支的帶狀疱疹（眼帶狀疱疹）。\n❌ (A) 水痘是全身散在、不同時期病灶並存的水疱。\n❌ (C) 單純疱疹好發於口唇周圍，且不會依皮節分布。\n❌ (D) 接觸性皮膚炎的病灶符合接觸範圍且以癢為主，不會有神經痛。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Herpes zoster ophthalmicus）。"
+   "exp": "✅ (B) 85 歲老人單側額頭出現「不跨越中線」的群聚水疱並伴隨疼痛與眼瞼腫脹——這是三叉神經第一分支的帶狀疱疹（眼帶狀疱疹）。\n❌ (A) 水痘是全身散在、不同時期病灶並存的水疱。\n❌ (C) 單純疱疹好發於口唇周圍，且不會依皮節分布。\n❌ (D) 接觸性皮膚炎的病灶符合接觸範圍且以癢為主，不會有神經痛。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Herpes zoster ophthalmicus）。",
+   "fig": "img/q/102110_102_0104_77.webp"
   },
   {
    "n": 78,
@@ -1109,7 +1122,8 @@ window.APP_EXAM_PAPERS['doc-102-2-med4'] = {
     "可能產生神經痛的後遺症"
    ],
    "a": 1,
-   "exp": "✅ (B) 錯誤：病灶位於額頭與眼周，是「第五對腦神經（三叉神經）的眼分支」支配區——不是第七對顏面神經（那是侵犯膝狀神經節的侖謝-亨特症候群，病灶在耳廓與外耳道）。\n❌ (A) 正確：可能侵犯角膜造成潰瘍與失明，必須會診眼科。\n❌ (C) 正確：早期使用抗病毒藥物可縮短病程並減少併發症。\n❌ (D) 正確：疱疹後神經痛是老年病人最常見也最困擾的後遺症。\n📚 出處：Kanski's Clinical Ophthalmology, 9th ed.；Fitzpatrick's, 9th ed.。"
+   "exp": "✅ (B) 錯誤：病灶位於額頭與眼周，是「第五對腦神經（三叉神經）的眼分支」支配區——不是第七對顏面神經（那是侵犯膝狀神經節的侖謝-亨特症候群，病灶在耳廓與外耳道）。\n❌ (A) 正確：可能侵犯角膜造成潰瘍與失明，必須會診眼科。\n❌ (C) 正確：早期使用抗病毒藥物可縮短病程並減少併發症。\n❌ (D) 正確：疱疹後神經痛是老年病人最常見也最困擾的後遺症。\n📚 出處：Kanski's Clinical Ophthalmology, 9th ed.；Fitzpatrick's, 9th ed.。",
+   "fig": "img/q/102110_102_0104_77.webp"
   },
   {
    "n": 79,

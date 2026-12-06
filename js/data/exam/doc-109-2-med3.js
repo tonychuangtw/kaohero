@@ -139,7 +139,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
     "有房室傳導阻滯（atrioventricular block）"
    ],
    "a": 3,
-   "exp": "✅ (D) 心跳 48 次／分加上心電圖上 P 波與 QRS 的關係異常（PR 間期延長或 P 波與 QRS 各走各的），代表傳導阻滯；病人的疲倦、運動耐受不良與胸悶，正是心搏過慢造成心輸出量不足的表現，需評估是否植入心律調節器。\n❌ (A) 竇性心搏過緩每個 P 波後面都有 QRS 且 PR 間期固定正常，與圖不符。\n❌ (B) 圖上沒有 QTc 延長的證據，且 QTc 延長不會造成這些症狀。\n❌ (C) 左心室肥厚看的是電壓標準（如 Sokolow-Lyon），與心搏過慢無關。\n📚 出處：Braunwald's Heart Disease, 12th ed., Bradyarrhythmias and Atrioventricular Block；ACC/AHA/HRS《Guideline on the Evaluation and Management of Patients With Bradycardia》(2018)。"
+   "exp": "✅ (D) 心跳 48 次／分加上心電圖上 P 波與 QRS 的關係異常（PR 間期延長或 P 波與 QRS 各走各的），代表傳導阻滯；病人的疲倦、運動耐受不良與胸悶，正是心搏過慢造成心輸出量不足的表現，需評估是否植入心律調節器。\n❌ (A) 竇性心搏過緩每個 P 波後面都有 QRS 且 PR 間期固定正常，與圖不符。\n❌ (B) 圖上沒有 QTc 延長的證據，且 QTc 延長不會造成這些症狀。\n❌ (C) 左心室肥厚看的是電壓標準（如 Sokolow-Lyon），與心搏過慢無關。\n📚 出處：Braunwald's Heart Disease, 12th ed., Bradyarrhythmias and Atrioventricular Block；ACC/AHA/HRS《Guideline on the Evaluation and Management of Patients With Bradycardia》(2018)。",
+   "fig": "img/q/109080_302_11_9.webp"
   },
   {
    "n": 10,
@@ -153,7 +154,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
     "抬腳（leg raising）"
    ],
    "a": 2,
-   "exp": "✅ (C) 這是肥厚性阻塞型心肌病（年輕運動員運動時暈厥、家族猝死史、心室壁肥厚與心室內壓力梯度）。它的雜音來自左心室出口動態阻塞——凡是「減少前負荷」的動作（站起、Valsalva 用力期）都會讓心室變小、阻塞加重，雜音變大。\n❌ (A) 用力握手增加後負荷，使血液較難射出、心室變大，雜音變小。\n❌ (B) 蹲下同時增加前負荷與後負荷，心室變大，雜音變小。\n❌ (D) 抬腳增加靜脈回流（前負荷），心室變大，雜音變小。\n📚 出處：ACC/AHA《Guideline for the Management of Patients With Hypertrophic Cardiomyopathy》(2020)；Braunwald's Heart Disease, 12th ed.。"
+   "exp": "✅ (C) 這是肥厚性阻塞型心肌病（年輕運動員運動時暈厥、家族猝死史、心室壁肥厚與心室內壓力梯度）。它的雜音來自左心室出口動態阻塞——凡是「減少前負荷」的動作（站起、Valsalva 用力期）都會讓心室變小、阻塞加重，雜音變大。\n❌ (A) 用力握手增加後負荷，使血液較難射出、心室變大，雜音變小。\n❌ (B) 蹲下同時增加前負荷與後負荷，心室變大，雜音變小。\n❌ (D) 抬腳增加靜脈回流（前負荷），心室變大，雜音變小。\n📚 出處：ACC/AHA《Guideline for the Management of Patients With Hypertrophic Cardiomyopathy》(2020)；Braunwald's Heart Disease, 12th ed.。",
+   "fig": "img/q/109080_302_11_10.webp"
   },
   {
    "n": 11,
@@ -265,7 +267,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
     "個案4可以是B型肝炎疫苗注射後或是假陽性"
    ],
    "a": 2,
-   "exp": "✅ (C) 這一句錯了：表面抗原陰性、核心抗體與表面抗體陽性代表過去感染已恢復，但「潛伏感染（occult HBV infection）」仍然存在——肝細胞核內的 cccDNA 不會消失，在免疫抑制（如化療、使用 rituximab）時可能再活化，因此不能說「不可能偵測到病毒」。\n❌ (A) 這一句是對的：表面抗原陽性、e 抗原陰性、e 抗體陽性，可以是 e 抗原陰性慢性肝炎或急性感染後期。\n❌ (B) 這一句是對的：只要表面抗原持續陽性超過六個月就是慢性帶原。\n❌ (D) 這一句是對的：單獨表面抗體陽性可以是疫苗接種後的免疫，也可能是低效價的偽陽性。\n📚 出處：AASLD《Hepatitis B Guidance》(2018)；Mandell, Douglas, and Bennett's, 9th ed., Hepatitis B Virus（occult HBV infection）。"
+   "exp": "✅ (C) 這一句錯了：表面抗原陰性、核心抗體與表面抗體陽性代表過去感染已恢復，但「潛伏感染（occult HBV infection）」仍然存在——肝細胞核內的 cccDNA 不會消失，在免疫抑制（如化療、使用 rituximab）時可能再活化，因此不能說「不可能偵測到病毒」。\n❌ (A) 這一句是對的：表面抗原陽性、e 抗原陰性、e 抗體陽性，可以是 e 抗原陰性慢性肝炎或急性感染後期。\n❌ (B) 這一句是對的：只要表面抗原持續陽性超過六個月就是慢性帶原。\n❌ (D) 這一句是對的：單獨表面抗體陽性可以是疫苗接種後的免疫，也可能是低效價的偽陽性。\n📚 出處：AASLD《Hepatitis B Guidance》(2018)；Mandell, Douglas, and Bennett's, 9th ed., Hepatitis B Virus（occult HBV infection）。",
+   "fig": "img/q/109080_302_11_18.webp"
   },
   {
    "n": 19,
@@ -853,7 +856,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
     "金黃色葡萄球菌（Staphylococcus aureus）"
    ],
    "a": 0,
-   "exp": "✅ (A) 糖尿病人出現眼眶與鼻腔的侵犯性黴菌感染，病理切片若見到「有隔膜、45 度銳角分支」的菌絲，即為麴菌；若是寬大無隔、直角分支則為毛黴菌。兩者都需緊急清創與全身抗黴菌治療。\n❌ (B) 念珠菌在組織中呈現酵母與假菌絲混合，不是規則分支的菌絲。\n❌ (C) 非結核分枝桿菌需抗酸染色才看得到，不會呈現菌絲。\n❌ (D) 金黃色葡萄球菌是革蘭氏陽性球菌，不會有菌絲形態。\n📚 出處：Mandell, Douglas, and Bennett's, 9th ed., Aspergillus Species；IDSA《Practice Guidelines for the Diagnosis and Management of Aspergillosis》。"
+   "exp": "✅ (A) 糖尿病人出現眼眶與鼻腔的侵犯性黴菌感染，病理切片若見到「有隔膜、45 度銳角分支」的菌絲，即為麴菌；若是寬大無隔、直角分支則為毛黴菌。兩者都需緊急清創與全身抗黴菌治療。\n❌ (B) 念珠菌在組織中呈現酵母與假菌絲混合，不是規則分支的菌絲。\n❌ (C) 非結核分枝桿菌需抗酸染色才看得到，不會呈現菌絲。\n❌ (D) 金黃色葡萄球菌是革蘭氏陽性球菌，不會有菌絲形態。\n📚 出處：Mandell, Douglas, and Bennett's, 9th ed., Aspergillus Species；IDSA《Practice Guidelines for the Diagnosis and Management of Aspergillosis》。",
+   "fig": "img/q/109080_302_11_60.webp"
   },
   {
    "n": 61,
@@ -1063,7 +1067,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
     "intra-abdominal bleeding"
    ],
    "a": 0,
-   "exp": "✅ (A) 酒精性肝硬化病人的電腦斷層上，箭號所指是擴張迂曲的側支血管（食道胃底靜脈曲張、脾腎分流或臍旁靜脈再通），加上脾腫大與腹水——這些都是門脈高壓的直接證據。\n❌ (B) 淋巴結腫大是實質性的圓形結節，不會呈現迂曲的管狀強化。\n❌ (C) 肝細胞癌是肝實質內的腫塊，動脈期強化並在門脈期洗脫，形態與位置都不同。\n❌ (D) 腹內出血在未打顯影劑時就是高密度的血液堆積，臨床也會有休克表現。\n📚 出處：Brant and Helms' Fundamentals of Diagnostic Radiology, 5th ed., Liver and Portal Hypertension；AASLD《Portal Hypertensive Bleeding in Cirrhosis》。"
+   "exp": "✅ (A) 酒精性肝硬化病人的電腦斷層上，箭號所指是擴張迂曲的側支血管（食道胃底靜脈曲張、脾腎分流或臍旁靜脈再通），加上脾腫大與腹水——這些都是門脈高壓的直接證據。\n❌ (B) 淋巴結腫大是實質性的圓形結節，不會呈現迂曲的管狀強化。\n❌ (C) 肝細胞癌是肝實質內的腫塊，動脈期強化並在門脈期洗脫，形態與位置都不同。\n❌ (D) 腹內出血在未打顯影劑時就是高密度的血液堆積，臨床也會有休克表現。\n📚 出處：Brant and Helms' Fundamentals of Diagnostic Radiology, 5th ed., Liver and Portal Hypertension；AASLD《Portal Hypertensive Bleeding in Cirrhosis》。",
+   "fig": "img/q/109080_302_11_75.webp"
   },
   {
    "n": 76,

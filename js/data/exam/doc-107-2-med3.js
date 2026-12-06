@@ -237,7 +237,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med3'] = {
     "後中膈（Posterior septum）"
    ],
    "a": 3,
-   "exp": "✅ (D) 預激症候群的旁道定位看 delta 波方向：下壁導程（II、III、aVF）的 delta 波呈「負向」，代表提前激動由下往上傳，旁道位於「後中膈」。\n❌ (A) 右心室側壁旁道在 V1 呈負向 QRS（類左束支傳導型態），且下壁 delta 波為正。\n❌ (B) 左心室側壁旁道在 V1 呈明顯正向 R 波，第一導程與 aVL 的 delta 波為負。\n❌ (C) 前中膈旁道的下壁導程 delta 波為「正向」。\n📚 出處：Braunwald's Heart Disease, 12th ed., Ch. Supraventricular Tachyarrhythmias（WPW pathway localization）。"
+   "exp": "✅ (D) 預激症候群的旁道定位看 delta 波方向：下壁導程（II、III、aVF）的 delta 波呈「負向」，代表提前激動由下往上傳，旁道位於「後中膈」。\n❌ (A) 右心室側壁旁道在 V1 呈負向 QRS（類左束支傳導型態），且下壁 delta 波為正。\n❌ (B) 左心室側壁旁道在 V1 呈明顯正向 R 波，第一導程與 aVL 的 delta 波為負。\n❌ (C) 前中膈旁道的下壁導程 delta 波為「正向」。\n📚 出處：Braunwald's Heart Disease, 12th ed., Ch. Supraventricular Tachyarrhythmias（WPW pathway localization）。",
+   "fig": "img/q/107080_302_11_16.webp"
   },
   {
    "n": 17,
@@ -559,7 +560,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med3'] = {
     "對這個疾病而言，少有一開始診斷即是急性期"
    ],
    "a": 1,
-   "exp": "✅ (B) 錯的是這一項：慢性骨髓性白血病即使在慢性期無明顯症狀，也「必須立即開始」酪胺酸激酶抑制劑治療——目標是達成分子學緩解、防止進展為急性期，不能只是觀察追蹤。\n❌ (A) imatinib 等酪胺酸激酶抑制劑是第一線標準治療，把此病從致死疾病變成可長期控制的慢性病。\n❌ (C) 白血球鹼性磷酸酶分數降低是它的傳統特徵（與類白血病反應鑑別）。\n❌ (D) 絕大多數病人在慢性期被診斷，一開始就以急性期表現者相對少見。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Chronic Myeloid Leukemia。"
+   "exp": "✅ (B) 錯的是這一項：慢性骨髓性白血病即使在慢性期無明顯症狀，也「必須立即開始」酪胺酸激酶抑制劑治療——目標是達成分子學緩解、防止進展為急性期，不能只是觀察追蹤。\n❌ (A) imatinib 等酪胺酸激酶抑制劑是第一線標準治療，把此病從致死疾病變成可長期控制的慢性病。\n❌ (C) 白血球鹼性磷酸酶分數降低是它的傳統特徵（與類白血病反應鑑別）。\n❌ (D) 絕大多數病人在慢性期被診斷，一開始就以急性期表現者相對少見。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Chronic Myeloid Leukemia。",
+   "fig": "img/q/107080_302_11_39.webp"
   },
   {
    "n": 40,
@@ -1049,7 +1051,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med3'] = {
     "splenic artery arteriosclerosis"
    ],
    "a": 1,
-   "exp": "✅ (B) 酗酒男性的上腹悶痛與食慾不佳，電腦斷層見胰臟實質萎縮、胰管擴張並有多發性「鈣化」——這是慢性胰臟炎的典型影像（酒精是最主要的病因）。\n❌ (A) 腸穿孔的影像特徵是腹腔游離氣體與腹膜炎表現。\n❌ (C) 總膽管結石會造成膽道擴張與黃疸，鈣化位置在膽道而非胰臟實質。\n❌ (D) 脾動脈硬化的鈣化沿著彎曲的血管走行，不會散布在胰臟實質內。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Chronic Pancreatitis。"
+   "exp": "✅ (B) 酗酒男性的上腹悶痛與食慾不佳，電腦斷層見胰臟實質萎縮、胰管擴張並有多發性「鈣化」——這是慢性胰臟炎的典型影像（酒精是最主要的病因）。\n❌ (A) 腸穿孔的影像特徵是腹腔游離氣體與腹膜炎表現。\n❌ (C) 總膽管結石會造成膽道擴張與黃疸，鈣化位置在膽道而非胰臟實質。\n❌ (D) 脾動脈硬化的鈣化沿著彎曲的血管走行，不會散布在胰臟實質內。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Chronic Pancreatitis。",
+   "fig": "img/q/107080_302_11_74.webp"
   },
   {
    "n": 75,

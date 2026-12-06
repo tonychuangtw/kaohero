@@ -237,7 +237,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
     "膽脂瘤性中耳炎"
    ],
    "a": 0,
-   "exp": "✅ (A) 耳鏡顯示耳膜完整但內陷、透出琥珀色液體並可見氣液平面或氣泡，光錐變形——這是積液性（漿液性）中耳炎。成人單側積液性中耳炎務必檢查鼻咽以排除鼻咽癌。\n❌ (B) 慢性化膿性中耳炎會有耳膜穿孔與耳漏。\n❌ (C) 急性化膿性中耳炎的耳膜是紅腫膨出且劇痛發燒。\n❌ (D) 膽脂瘤會在鬆弛部或邊緣性穿孔處看到白色角質團塊。\n📚 出處：Cummings Otolaryngology, 7th ed.（Otitis media with effusion）。"
+   "exp": "✅ (A) 耳鏡顯示耳膜完整但內陷、透出琥珀色液體並可見氣液平面或氣泡，光錐變形——這是積液性（漿液性）中耳炎。成人單側積液性中耳炎務必檢查鼻咽以排除鼻咽癌。\n❌ (B) 慢性化膿性中耳炎會有耳膜穿孔與耳漏。\n❌ (C) 急性化膿性中耳炎的耳膜是紅腫膨出且劇痛發燒。\n❌ (D) 膽脂瘤會在鬆弛部或邊緣性穿孔處看到白色角質團塊。\n📚 出處：Cummings Otolaryngology, 7th ed.（Otitis media with effusion）。",
+   "fig": "img/q/102030_102_0106_16.webp"
   },
   {
    "n": 17,
@@ -771,7 +772,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
     "直接施行 IUI（intrauterine insemination）"
    ],
    "a": 1,
-   "exp": "✅ (B) 大於 3 公分的輸卵管水腫會使試管嬰兒的著床率與懷孕率減半（積液逆流入子宮腔具胚胎毒性）——先做輸卵管切除（或近端阻斷）再做試管嬰兒，可使懷孕率倍增。\n❌ (A) 嚴重水腫的輸卵管黏膜與纖毛已破壞，修補手術的自然懷孕率極低且子宮外孕風險高。\n❌ (C) 不先處理水腫就做試管嬰兒，成功率明顯較差。\n❌ (D) 輸卵管完全阻塞時，人工授精毫無意義。\n📚 出處：ASRM Practice Committee（Salpingectomy for hydrosalpinx before IVF）。"
+   "exp": "✅ (B) 大於 3 公分的輸卵管水腫會使試管嬰兒的著床率與懷孕率減半（積液逆流入子宮腔具胚胎毒性）——先做輸卵管切除（或近端阻斷）再做試管嬰兒，可使懷孕率倍增。\n❌ (A) 嚴重水腫的輸卵管黏膜與纖毛已破壞，修補手術的自然懷孕率極低且子宮外孕風險高。\n❌ (C) 不先處理水腫就做試管嬰兒，成功率明顯較差。\n❌ (D) 輸卵管完全阻塞時，人工授精毫無意義。\n📚 出處：ASRM Practice Committee（Salpingectomy for hydrosalpinx before IVF）。",
+   "fig": "img/q/102030_102_0106_54.webp"
   },
   {
    "n": 55,
@@ -785,7 +787,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
     "股骨外旋（femoral lateral torsion）"
    ],
    "a": 2,
-   "exp": "✅ (C) 圖中孩子走路時「整個下肢與髕骨都朝內」（斜視髕骨），代表旋轉異常來自髖部——這是股骨前傾（股骨內旋）造成的內八，好發於 3–6 歲，多數會隨成長自行矯正。\n❌ (A) 脛骨內旋造成的內八，髕骨會朝向正前方而只有足部向內（好發於 1–3 歲）。\n❌ (B) 脛骨外旋造成的是外八。\n❌ (D) 股骨外旋同樣造成外八。\n📚 出處：Tachdjian's Pediatric Orthopaedics（Rotational profile: femoral anteversion）。"
+   "exp": "✅ (C) 圖中孩子走路時「整個下肢與髕骨都朝內」（斜視髕骨），代表旋轉異常來自髖部——這是股骨前傾（股骨內旋）造成的內八，好發於 3–6 歲，多數會隨成長自行矯正。\n❌ (A) 脛骨內旋造成的內八，髕骨會朝向正前方而只有足部向內（好發於 1–3 歲）。\n❌ (B) 脛骨外旋造成的是外八。\n❌ (D) 股骨外旋同樣造成外八。\n📚 出處：Tachdjian's Pediatric Orthopaedics（Rotational profile: femoral anteversion）。",
+   "fig": "img/q/102030_102_0106_55.webp"
   },
   {
    "n": 56,
@@ -799,7 +802,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
     "第四、五腰椎椎間盤突出"
    ],
    "a": 1,
-   "exp": "✅ (B) 膀胱容量極小（80 毫升）、灌注時膀胱內壓急速飆到 73 公分水柱，且逼尿肌收縮時外括約肌肌電圖同時活躍（逼尿肌括約肌協同失調）——這是「薦髓以上」的脊髓損傷特徵，第六胸髓損傷完全符合。\n❌ (A) 糖尿病膀胱是感覺遲鈍、容量變大、收縮力弱的無張力膀胱。\n❌ (C) 第二腰椎爆裂性骨折傷及圓錐與馬尾，造成的是下運動神經元型的無反射膀胱。\n❌ (D) 腰椎間盤突出造成的是神經根壓迫，通常不會有這麼嚴重的協同失調。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（Detrusor-sphincter dyssynergia in suprasacral SCI）。"
+   "exp": "✅ (B) 膀胱容量極小（80 毫升）、灌注時膀胱內壓急速飆到 73 公分水柱，且逼尿肌收縮時外括約肌肌電圖同時活躍（逼尿肌括約肌協同失調）——這是「薦髓以上」的脊髓損傷特徵，第六胸髓損傷完全符合。\n❌ (A) 糖尿病膀胱是感覺遲鈍、容量變大、收縮力弱的無張力膀胱。\n❌ (C) 第二腰椎爆裂性骨折傷及圓錐與馬尾，造成的是下運動神經元型的無反射膀胱。\n❌ (D) 腰椎間盤突出造成的是神經根壓迫，通常不會有這麼嚴重的協同失調。\n📚 出處：Campbell-Walsh-Wein Urology, 12th ed.（Detrusor-sphincter dyssynergia in suprasacral SCI）。",
+   "fig": "img/q/102030_102_0106_56.webp"
   },
   {
    "n": 57,
@@ -827,7 +831,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
     "退化性膝關節炎"
    ],
    "a": 2,
-   "exp": "✅ (C) 脊髓損傷數年後，關節周圍軟組織出現成熟的異常骨化（X 光上可見關節旁大片鈣化陰影）造成關節活動受限——這是「異位性骨化」，好發於髖與膝關節。\n❌ (A) 骨癌會有骨質破壞與骨膜反應，且不會對稱地出現在雙膝。\n❌ (B) 骨質疏鬆是骨密度下降，不會有大片鈣化團塊。\n❌ (D) 退化性關節炎是關節腔變窄與骨刺，不會造成關節完全無法彎曲。\n📚 出處：Braddom's Physical Medicine and Rehabilitation, 6th ed.（Heterotopic ossification after SCI）。"
+   "exp": "✅ (C) 脊髓損傷數年後，關節周圍軟組織出現成熟的異常骨化（X 光上可見關節旁大片鈣化陰影）造成關節活動受限——這是「異位性骨化」，好發於髖與膝關節。\n❌ (A) 骨癌會有骨質破壞與骨膜反應，且不會對稱地出現在雙膝。\n❌ (B) 骨質疏鬆是骨密度下降，不會有大片鈣化團塊。\n❌ (D) 退化性關節炎是關節腔變窄與骨刺，不會造成關節完全無法彎曲。\n📚 出處：Braddom's Physical Medicine and Rehabilitation, 6th ed.（Heterotopic ossification after SCI）。",
+   "fig": "img/q/102030_102_0106_58.webp"
   },
   {
    "n": 59,
@@ -1023,7 +1028,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
     "herniated disc fragment"
    ],
    "a": 3,
-   "exp": "✅ (D) 磁振造影顯示與椎間盤相連、突入椎管內並壓迫神經根的軟組織團塊——這是椎間盤突出的游離碎片，與下肢酸麻無力的臨床表現完全吻合。\n❌ (A) 神經源性腫瘤（神經鞘瘤）多位於椎間孔並呈啞鈴狀，且會明顯強化。\n❌ (B) 硬膜上血腫是急性劇痛與快速進展的神經缺損，訊號隨血液產物變化。\n❌ (C) 退化性骨刺在 T1 與 T2 加權上都是低訊號（骨皮質），型態也不同。\n📚 出處：Osborn / Musculoskeletal MRI（Herniated disc fragment）。"
+   "exp": "✅ (D) 磁振造影顯示與椎間盤相連、突入椎管內並壓迫神經根的軟組織團塊——這是椎間盤突出的游離碎片，與下肢酸麻無力的臨床表現完全吻合。\n❌ (A) 神經源性腫瘤（神經鞘瘤）多位於椎間孔並呈啞鈴狀，且會明顯強化。\n❌ (B) 硬膜上血腫是急性劇痛與快速進展的神經缺損，訊號隨血液產物變化。\n❌ (C) 退化性骨刺在 T1 與 T2 加權上都是低訊號（骨皮質），型態也不同。\n📚 出處：Osborn / Musculoskeletal MRI（Herniated disc fragment）。",
+   "fig": "img/q/102030_102_0106_72.webp"
   },
   {
    "n": 73,
@@ -1037,7 +1043,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
     "tonsillar abscess"
    ],
    "a": 0,
-   "exp": "✅ (A) 吸菸、喝酒、嚼檳榔的中年男性，電腦斷層顯示「頰黏膜」處的強化腫塊並侵犯鄰近軟組織與下頜——這是臺灣男性最典型的頰黏膜癌（口腔鱗狀細胞癌）。\n❌ (B) 舌癌的病灶在舌體內。\n❌ (C) 扁桃腺癌位於口咽側壁。\n❌ (D) 扁桃腺膿瘍是環狀強化的低密度積膿，且臨床有高燒與吞嚥困難。\n📚 出處：Cummings Otolaryngology, 7th ed.（Oral cavity cancer: buccal mucosa）。"
+   "exp": "✅ (A) 吸菸、喝酒、嚼檳榔的中年男性，電腦斷層顯示「頰黏膜」處的強化腫塊並侵犯鄰近軟組織與下頜——這是臺灣男性最典型的頰黏膜癌（口腔鱗狀細胞癌）。\n❌ (B) 舌癌的病灶在舌體內。\n❌ (C) 扁桃腺癌位於口咽側壁。\n❌ (D) 扁桃腺膿瘍是環狀強化的低密度積膿，且臨床有高燒與吞嚥困難。\n📚 出處：Cummings Otolaryngology, 7th ed.（Oral cavity cancer: buccal mucosa）。",
+   "fig": "img/q/102030_102_0106_73.webp"
   },
   {
    "n": 74,
@@ -1051,7 +1058,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
     "intraarticular bony fragments"
    ],
    "a": 0,
-   "exp": "✅ (A) 最不可能：影像顯示的是「後」脫位的特徵——肱骨頭內轉呈燈泡狀、反向希爾-薩克斯變形（肱骨頭「前內側」的壓迫缺損）與關節內骨碎片；這些都與前脫位不符（前脫位會有典型的希爾-薩克斯與班卡氏病灶）。\n❌ (B) 符合：後脫位是本例的診斷（常見於癲癇發作或電擊後）。\n❌ (C) 符合：反向希爾-薩克斯變形是後脫位的特徵。\n❌ (D) 符合：關節內骨碎片可與後脫位並存。\n📚 出處：Rockwood and Green's Fractures in Adults, 9th ed.（Posterior shoulder dislocation）。"
+   "exp": "✅ (A) 最不可能：影像顯示的是「後」脫位的特徵——肱骨頭內轉呈燈泡狀、反向希爾-薩克斯變形（肱骨頭「前內側」的壓迫缺損）與關節內骨碎片；這些都與前脫位不符（前脫位會有典型的希爾-薩克斯與班卡氏病灶）。\n❌ (B) 符合：後脫位是本例的診斷（常見於癲癇發作或電擊後）。\n❌ (C) 符合：反向希爾-薩克斯變形是後脫位的特徵。\n❌ (D) 符合：關節內骨碎片可與後脫位並存。\n📚 出處：Rockwood and Green's Fractures in Adults, 9th ed.（Posterior shoulder dislocation）。",
+   "fig": "img/q/102030_102_0106_74.webp"
   },
   {
    "n": 75,
@@ -1065,7 +1073,8 @@ window.APP_EXAM_PAPERS['doc-102-1-med6'] = {
     "卵巢癌（ovarian cancer）"
    ],
    "a": 2,
-   "exp": "✅ (C) 骨盆腔 X 光看到含「牙齒或鈣化」的病灶，電腦斷層顯示囊性腫瘤內含「脂肪成分」——脂肪加鈣化的組合是卵巢成熟囊性畸胎瘤（皮樣囊腫）的診斷特徵。\n❌ (A) 子宮內妊娠囊不會有牙齒鈣化。\n❌ (B) 子宮外孕是急症，不會以數月的月經不規則表現，也不會有鈣化。\n❌ (D) 卵巢癌是實質性、不均勻強化的腫瘤，常合併腹水與腹膜結節。\n📚 出處：Williams Gynecology, 4th ed.（Mature cystic teratoma imaging）。"
+   "exp": "✅ (C) 骨盆腔 X 光看到含「牙齒或鈣化」的病灶，電腦斷層顯示囊性腫瘤內含「脂肪成分」——脂肪加鈣化的組合是卵巢成熟囊性畸胎瘤（皮樣囊腫）的診斷特徵。\n❌ (A) 子宮內妊娠囊不會有牙齒鈣化。\n❌ (B) 子宮外孕是急症，不會以數月的月經不規則表現，也不會有鈣化。\n❌ (D) 卵巢癌是實質性、不均勻強化的腫瘤，常合併腹水與腹膜結節。\n📚 出處：Williams Gynecology, 4th ed.（Mature cystic teratoma imaging）。",
+   "fig": "img/q/102030_102_0106_75.webp"
   },
   {
    "n": 76,

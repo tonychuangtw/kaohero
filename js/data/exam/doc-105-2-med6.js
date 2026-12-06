@@ -475,7 +475,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med6'] = {
     "輸卵管水腫（hydrosalpinx）"
    ],
    "a": 3,
-   "exp": "✅ (D) 附屬器區「香腸狀、細長的囊狀構造」（長 9.5 公分而寬僅 3.9 公分）——這是輸卵管水腫的典型超音波外觀，常見於曾有骨盆腔發炎或輸卵管結紮後。\n❌ (A) 尿道憩室位於陰道前壁的尿道旁，不會出現在附屬器區。\n❌ (B) 闌尾炎的闌尾直徑約 6 mm 以上但不會長成 9.5 公分的水囊，且會有右下腹壓痛與發炎症狀。\n❌ (C) 輸尿管水腫會沿輸尿管走行呈長管狀並可追溯到腎盂，且多合併腎水腫。\n📚 出處：Williams Gynecology（Hydrosalpinx: sonographic features）。"
+   "exp": "✅ (D) 附屬器區「香腸狀、細長的囊狀構造」（長 9.5 公分而寬僅 3.9 公分）——這是輸卵管水腫的典型超音波外觀，常見於曾有骨盆腔發炎或輸卵管結紮後。\n❌ (A) 尿道憩室位於陰道前壁的尿道旁，不會出現在附屬器區。\n❌ (B) 闌尾炎的闌尾直徑約 6 mm 以上但不會長成 9.5 公分的水囊，且會有右下腹壓痛與發炎症狀。\n❌ (C) 輸尿管水腫會沿輸尿管走行呈長管狀並可追溯到腎盂，且多合併腎水腫。\n📚 出處：Williams Gynecology（Hydrosalpinx: sonographic features）。",
+   "fig": "img/q/105100_302_44_33.webp"
   },
   {
    "n": 34,
@@ -671,7 +672,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med6'] = {
     "胎兒降主動脈血流速度波形"
    ],
    "a": 0,
-   "exp": "✅ (A) 圖中呈現的是心臟收縮期高峰與舒張期持續正向血流的低阻力波形，並可同時看到臍靜脈——這是產科最常用的「臍動脈都卜勒血流速度波形」，用來評估胎盤阻力與胎兒健康。\n❌ (B) 胎兒升主動脈的波形是高阻力、舒張期幾乎無血流，型態完全不同。\n❌ (C) 主動脈弓的取樣位置與波形也不符。\n❌ (D) 降主動脈同樣是高阻力波形。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Fetal Imaging（Umbilical artery Doppler）。"
+   "exp": "✅ (A) 圖中呈現的是心臟收縮期高峰與舒張期持續正向血流的低阻力波形，並可同時看到臍靜脈——這是產科最常用的「臍動脈都卜勒血流速度波形」，用來評估胎盤阻力與胎兒健康。\n❌ (B) 胎兒升主動脈的波形是高阻力、舒張期幾乎無血流，型態完全不同。\n❌ (C) 主動脈弓的取樣位置與波形也不符。\n❌ (D) 降主動脈同樣是高阻力波形。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Fetal Imaging（Umbilical artery Doppler）。",
+   "fig": "img/q/105100_302_44_47.webp"
   },
   {
    "n": 48,
@@ -685,7 +687,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med6'] = {
     "normal"
    ],
    "a": 3,
-   "exp": "✅ (D) 足月時臍動脈的收縮舒張比小於 3 即屬正常——2.5 落在正常範圍，代表胎盤阻力正常、舒張期血流充足。\n❌ (A) 舒張末期血流消失時，比值無法計算（分母為零）。\n❌ (B) 舒張末期血流逆流是最嚴重的異常，波形會出現負向血流。\n❌ (C) 「無反應型」是胎心率無壓力試驗的判讀名詞，不是都卜勒的結果。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Fetal Imaging（Umbilical artery S/D ratio）。"
+   "exp": "✅ (D) 足月時臍動脈的收縮舒張比小於 3 即屬正常——2.5 落在正常範圍，代表胎盤阻力正常、舒張期血流充足。\n❌ (A) 舒張末期血流消失時，比值無法計算（分母為零）。\n❌ (B) 舒張末期血流逆流是最嚴重的異常，波形會出現負向血流。\n❌ (C) 「無反應型」是胎心率無壓力試驗的判讀名詞，不是都卜勒的結果。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Fetal Imaging（Umbilical artery S/D ratio）。",
+   "fig": "img/q/105100_302_44_47.webp"
   },
   {
    "n": 49,
@@ -699,7 +702,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med6'] = {
     "fourth-degree laceration"
    ],
    "a": 3,
-   "exp": "✅ (D) 第四度會陰裂傷的定義是「裂傷貫穿肛門括約肌複合體並延伸到直腸黏膜」——圖中可見直腸黏膜已裸露，屬最嚴重的等級，修補不完全會造成大便失禁與直腸陰道廔管。\n❌ (A) 第一度只傷及會陰皮膚與陰道黏膜。\n❌ (B) 第二度延伸到會陰肌肉但未傷及括約肌。\n❌ (C) 第三度傷及肛門括約肌但「未」穿透直腸黏膜。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Vaginal Delivery（Perineal laceration classification）。"
+   "exp": "✅ (D) 第四度會陰裂傷的定義是「裂傷貫穿肛門括約肌複合體並延伸到直腸黏膜」——圖中可見直腸黏膜已裸露，屬最嚴重的等級，修補不完全會造成大便失禁與直腸陰道廔管。\n❌ (A) 第一度只傷及會陰皮膚與陰道黏膜。\n❌ (B) 第二度延伸到會陰肌肉但未傷及括約肌。\n❌ (C) 第三度傷及肛門括約肌但「未」穿透直腸黏膜。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Vaginal Delivery（Perineal laceration classification）。",
+   "fig": "img/q/105100_302_44_49.webp"
   },
   {
    "n": 50,
@@ -713,7 +717,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med6'] = {
     "rectal mucosa"
    ],
    "a": 3,
-   "exp": "✅ (D) 第四度裂傷的修補順序是「由內而外」——先縫合最深層的直腸黏膜（避免打結在腸腔內），再修補肛門內外括約肌，最後才處理陰道黏膜與會陰肌肉。\n❌ (A) 陰道黏膜是最後才縫的層次。\n❌ (B) 陰道黏膜下層同理。\n❌ (C) 肛門括約肌是在直腸黏膜之後才修補。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Vaginal Delivery（Repair of fourth-degree laceration）。"
+   "exp": "✅ (D) 第四度裂傷的修補順序是「由內而外」——先縫合最深層的直腸黏膜（避免打結在腸腔內），再修補肛門內外括約肌，最後才處理陰道黏膜與會陰肌肉。\n❌ (A) 陰道黏膜是最後才縫的層次。\n❌ (B) 陰道黏膜下層同理。\n❌ (C) 肛門括約肌是在直腸黏膜之後才修補。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Vaginal Delivery（Repair of fourth-degree laceration）。",
+   "fig": "img/q/105100_302_44_49.webp"
   },
   {
    "n": 51,
@@ -727,7 +732,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med6'] = {
     "neck"
    ],
    "a": 2,
-   "exp": "✅ (C) 影像顯示的是胎兒「頭部」的橫切面——可辨識出對稱的大腦半球、中線的大腦鐮與兩側的側腦室，這是產前超音波測量雙頂徑與頭圍的標準平面。\n❌ (A) 腹部橫切面應看到胃泡、臍靜脈與脊椎。\n❌ (B) 胸部橫切面應看到四腔心與肋骨。\n❌ (D) 頸部切面用於測量頸部透明帶。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Fetal Imaging（Standard biometric planes）。"
+   "exp": "✅ (C) 影像顯示的是胎兒「頭部」的橫切面——可辨識出對稱的大腦半球、中線的大腦鐮與兩側的側腦室，這是產前超音波測量雙頂徑與頭圍的標準平面。\n❌ (A) 腹部橫切面應看到胃泡、臍靜脈與脊椎。\n❌ (B) 胸部橫切面應看到四腔心與肋骨。\n❌ (D) 頸部切面用於測量頸部透明帶。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Fetal Imaging（Standard biometric planes）。",
+   "fig": "img/q/105100_302_44_51.webp"
   },
   {
    "n": 52,
@@ -741,7 +747,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med6'] = {
     "multicystic dysplastic kidney"
    ],
    "a": 1,
-   "exp": "✅ (B) 在胎兒頭部橫切面、側腦室內看到界限清楚的圓形無回音囊腫——這是脈絡叢囊腫，是常見的超音波軟指標，絕大多數在 26 週前自行消失，孤立出現時預後良好（但要仔細檢查有無第 18 對三體症的其他徵象）。\n❌ (A) 肺囊腺瘤樣畸形位於「胸腔」，本圖是頭部。\n❌ (C) 囊狀水瘤位於頸部後方，且常有分隔。\n❌ (D) 多囊性發育不良腎位於腹腔的腎臟位置。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Fetal Imaging（Choroid plexus cyst）。"
+   "exp": "✅ (B) 在胎兒頭部橫切面、側腦室內看到界限清楚的圓形無回音囊腫——這是脈絡叢囊腫，是常見的超音波軟指標，絕大多數在 26 週前自行消失，孤立出現時預後良好（但要仔細檢查有無第 18 對三體症的其他徵象）。\n❌ (A) 肺囊腺瘤樣畸形位於「胸腔」，本圖是頭部。\n❌ (C) 囊狀水瘤位於頸部後方，且常有分隔。\n❌ (D) 多囊性發育不良腎位於腹腔的腎臟位置。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Fetal Imaging（Choroid plexus cyst）。",
+   "fig": "img/q/105100_302_44_51.webp"
   },
   {
    "n": 53,
@@ -1021,7 +1028,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med6'] = {
     "轉移（metastasis）"
    ],
    "a": 2,
-   "exp": "✅ (C) 舌根中線的圓形腫塊，在「未打顯影劑時就呈現高密度」（因為含碘），打了顯影劑後明顯強化——這兩個特徵合起來就是甲狀腺組織，位置在舌根即為舌根甲狀腺。\n❌ (A) 舌根癌不會在平掃時就呈高密度，且邊界不規則並可能有壞死。\n❌ (B) 血管瘤平掃時是等密度，強化型態呈漸進性填充。\n❌ (D) 轉移病灶在此位置罕見，且會有原發癌病史。\n📚 出處：Cummings Otolaryngology, 7th ed.（Lingual thyroid: imaging）。"
+   "exp": "✅ (C) 舌根中線的圓形腫塊，在「未打顯影劑時就呈現高密度」（因為含碘），打了顯影劑後明顯強化——這兩個特徵合起來就是甲狀腺組織，位置在舌根即為舌根甲狀腺。\n❌ (A) 舌根癌不會在平掃時就呈高密度，且邊界不規則並可能有壞死。\n❌ (B) 血管瘤平掃時是等密度，強化型態呈漸進性填充。\n❌ (D) 轉移病灶在此位置罕見，且會有原發癌病史。\n📚 出處：Cummings Otolaryngology, 7th ed.（Lingual thyroid: imaging）。",
+   "fig": "img/q/105100_302_44_72.webp"
   },
   {
    "n": 73,
@@ -1035,7 +1043,8 @@ window.APP_EXAM_PAPERS['doc-105-2-med6'] = {
     "子宮融合異常合併處女膜未穿孔（uterine fusion abnormality with imperforated hymen）"
    ],
    "a": 3,
-   "exp": "✅ (D) 青春期少女「原發性無月經加週期性下腹痛」，影像顯示子宮腔與陰道被大量經血撐大（子宮陰道積血）——這是處女膜閉鎖（或合併子宮融合異常）造成經血無法排出，處置是切開引流。\n❌ (A) 子宮肌瘤在 13 歲極為罕見，且不會造成無月經。\n❌ (B) 子宮內膜癌不會發生在青少女。\n❌ (C) 輸卵管卵巢膿瘍會有發燒與發炎指數上升，且病灶在附屬器而非子宮腔內積血。\n📚 出處：Williams Gynecology（Imperforate hymen and obstructive müllerian anomalies）。"
+   "exp": "✅ (D) 青春期少女「原發性無月經加週期性下腹痛」，影像顯示子宮腔與陰道被大量經血撐大（子宮陰道積血）——這是處女膜閉鎖（或合併子宮融合異常）造成經血無法排出，處置是切開引流。\n❌ (A) 子宮肌瘤在 13 歲極為罕見，且不會造成無月經。\n❌ (B) 子宮內膜癌不會發生在青少女。\n❌ (C) 輸卵管卵巢膿瘍會有發燒與發炎指數上升，且病灶在附屬器而非子宮腔內積血。\n📚 出處：Williams Gynecology（Imperforate hymen and obstructive müllerian anomalies）。",
+   "fig": "img/q/105100_302_44_73.webp"
   },
   {
    "n": 74,
