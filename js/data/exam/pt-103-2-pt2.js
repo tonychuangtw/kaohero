@@ -768,7 +768,8 @@ window.APP_EXAM_PAPERS['pt-103-2-pt2'] = {
     "治療項目之一是轉位訓練",
     "治療項目之一是左下肢主動關節活動運動"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 此敘述錯誤：BID 源自拉丁文 bis in die，意思是「每天兩次」，不是一週兩次；一週兩次通常寫作 2x/wk 或 biw。\n❌ (B) 敘述正確：「gait training」就是步態訓練，為紀錄中的治療項目之一。\n❌ (C) 敘述正確：「gait & transfer training」中的 transfer training 是轉位訓練，例如床與輪椅間的移位。\n❌ (D) 敘述正確：Ⓛ 表示左側，LE（lower extremity）為下肢，AROM（active range of motion）為主動關節活動，合起來即左下肢主動關節活動運動。\n📚 出處：Kettenbach, Writing Patient/Client Notes「Medical Terminology and Abbreviations」；物理治療學概論「病歷紀錄與常用醫療縮寫」。"
   },
   {
    "n": 55,

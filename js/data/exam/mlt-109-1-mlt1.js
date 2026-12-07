@@ -297,7 +297,8 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt1'] = {
     "PCO₂上升"
    ],
    "a": 0,
-   "fig": "img/q/109020_308_11_20.webp"
+   "fig": "img/q/109020_308_11_20.webp",
+   "exp": "✅ (A) 糖尿病酮酸中毒時胰島素不足，脂肪大量分解並在肝臟生成乙醯乙酸與 β-羥丁酸等酮酸；酮酸解離出的 H⁺ 被 HCO₃⁻ 緩衝而消耗，所以血中［HCO₃⁻］減少，屬高陰離子間隙代謝性酸中毒。\n❌ (B) ［HCO₃⁻］上升見於代謝性鹼中毒，或慢性呼吸性酸中毒的腎臟代償，與酮酸消耗 HCO₃⁻ 的情形相反。\n❌ (C) 酮酸堆積使 H⁺ 增加，pH 應下降；pH 上升是鹼血症的表現。\n❌ (D) 酸血症會刺激化學感受器，引起深而快的 Kussmaul 呼吸，排出較多 CO₂ 作為呼吸代償，因此 PCO₂ 應下降而非上升。\n📚 出處：Guyton and Hall, Textbook of Medical Physiology「Acid-Base Regulation：Metabolic Acidosis」；病理學「糖尿病急性併發症－糖尿病酮酸中毒」。"
   },
   {
    "n": 21,

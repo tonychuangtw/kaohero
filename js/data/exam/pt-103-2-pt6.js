@@ -503,7 +503,8 @@ window.APP_EXAM_PAPERS['pt-103-2-pt6'] = {
     "乳酸鹽／焦葡萄酸鹽（lactate/pyruvate）的比值減少",
     "V̇CO₂與V̇O₂比例關係改變"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 此敘述錯誤：超過無氧閾值後，糖解產生的 NADH 來不及由粒線體氧化，焦葡萄酸鹽便接受氫而轉成乳酸鹽，乳酸鹽增加的幅度大於焦葡萄酸鹽，因此 lactate/pyruvate 比值是「上升」，不是減少。\n❌ (A) 敘述可接受：無氧閾值是有氧代謝已不足以應付運動需求、無氧糖解供能比重明顯增加的轉折點，題目以「開始以無氧代謝為主」描述此轉變。\n❌ (B) 敘述正確：此時乳酸生成速率超過清除速率，血中乳酸濃度由緩慢上升轉為急速增加。\n❌ (D) 敘述正確：乳酸解離的 H⁺ 由 HCO₃⁻ 緩衝，產生額外的 CO₂，使 V̇CO₂ 上升速率大於 V̇O₂，兩者原本的線性比例關係改變，這也是 V-slope 法判定無氧閾值的依據。\n📚 出處：Wasserman, Principles of Exercise Testing and Interpretation「Physiology of Exercise：Anaerobic (Lactate) Threshold」；心肺物理治療學「運動測試－無氧閾值」。"
   },
   {
    "n": 36,

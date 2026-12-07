@@ -521,7 +521,8 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt1'] = {
     "體動脈血中 H⁺ 濃度上升",
     "血漿中鉀離子濃度上升"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 此敘述錯誤：運動時 CO₂ 產量雖增加，但肺泡通氣量也隨之增加，動脈 PCO₂ 大致維持正常；劇烈運動時乳酸堆積的 H⁺ 再刺激周邊化學感受器，造成過度換氣，體動脈 PCO₂ 反而下降，不會上升。\n❌ (B) 敘述正確：運動肌肉耗氧量大增，從血液攝取更多氧氣，回流的靜脈血含氧量減少，體靜脈 PO₂ 下降。\n❌ (C) 敘述正確：劇烈運動時無氧糖解增加，乳酸堆積並釋出 H⁺，使動脈血 H⁺ 濃度上升、pH 下降。\n❌ (D) 敘述正確：骨骼肌反覆產生動作電位，再極化時 K⁺ 流出細胞，速度超過 Na⁺-K⁺ 幫浦回收的速度，使血漿鉀離子濃度上升。\n📚 出處：Guyton and Hall, Textbook of Medical Physiology「Regulation of Respiration：Regulation of Respiration During Exercise」；生理學「運動時的呼吸與血液氣體變化」。"
   },
   {
    "n": 37,

@@ -880,7 +880,8 @@ window.APP_EXAM_PAPERS['ot-102-2-ot1'] = {
     "增加尿中的鈉離子濃度",
     "降低動脈血中的pH值"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 主動脈體是周邊化學感受器，可感受動脈血 PO₂ 下降、PCO₂ 上升等變化，受刺激後經迷走神經傳入延腦呼吸中樞，反射性增加通氣量；肺泡通氣增加使 CO₂ 排出增多，因此動脈血 PCO₂ 降低。\n❌ (A) 血漿氯離子濃度主要由腎臟與酸鹼平衡調節，並非主動脈體反射直接調控的項目；此反射的主要效應是增加通氣。\n❌ (C) 尿鈉排出主要受醛固酮、心房利鈉肽與腎絲球過濾率等調控，增加尿鈉不是主動脈體化學反射的典型反應。\n❌ (D) 方向相反：通氣增加使 PCO₂ 下降，CO₂ ＋ H₂O ⇌ H⁺ ＋ HCO₃⁻ 的反應向左移動，H⁺ 減少，動脈血 pH 應上升而非降低。\n📚 出處：Guyton and Hall, Textbook of Medical Physiology「Regulation of Respiration：Peripheral Chemoreceptor System」；生理學「呼吸的化學性調節」。"
   },
   {
    "n": 63,
