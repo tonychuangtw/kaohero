@@ -820,7 +820,8 @@ window.APP_EXAM_PAPERS['vet-106-2-vet3'] = {
     "folate↓，vitamin B₁₂↓，TLI↑"
    ],
    "a": 1,
-   "fig": "img/q/106100_314_33_58.webp"
+   "fig": "img/q/106100_314_33_58.webp",
+   "exp": "✅ (B) 犬的內在因子主要由胰臟分泌。胰外分泌不足時，內在因子減少，使迴腸吸收維生素 B₁₂ 的能力下降。常見組合為葉酸升高、B₁₂ 降低、TLI 降低。\n❌ (A) 併發小腸菌相失衡時，腸菌可合成葉酸，使血清葉酸升高；葉酸降低較少見。\n❌ (C) 胰腺泡細胞製造的胰蛋白酶原減少，血清胰蛋白酶樣免疫反應性（TLI）應下降。\n❌ (D) 只有 B₁₂ 降低符合典型表現，葉酸與 TLI 的變化方向都相反。\n📚 出處：康乃爾大學獸醫學院〈[犬維生素 B₁₂、葉酸與 TLI 檢驗判讀](https://www.vet.cornell.edu/animal-health-diagnostic-center/testing/testing-protocols-interpretations/canine-feline-and-equine-metabolic-function-tests)〉"
   },
   {
    "n": 59,
@@ -1016,7 +1017,8 @@ window.APP_EXAM_PAPERS['vet-106-2-vet3'] = {
     "40：1"
    ],
    "a": 1,
-   "fig": "img/q/106100_314_33_72.webp"
+   "fig": "img/q/106100_314_33_72.webp",
+   "exp": "✅ (B) 健康犬動脈血的 pH 約為 7.40。依 Henderson–Hasselbalch 方程式，以溶解 CO₂ 估算碳酸項，兩者濃度比約為 10^(7.40−6.10)＝20，即 20：1。\n❌ (A) 10：1 對應的 pH 為 6.10＋log₁₀(10)＝7.10，低於正常值。\n❌ (C) 30：1 對應的 pH 約為 7.58，表示血液偏鹼。\n❌ (D) 40：1 對應的 pH 約為 7.70，偏鹼程度更高。\n📚 出處：康乃爾大學 eClinpath〈[酸鹼平衡概論：碳酸氫鹽緩衝系統](https://eclinpath.com/chemistry/acid-base/overview/)〉"
   },
   {
    "n": 73,
