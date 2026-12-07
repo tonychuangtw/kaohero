@@ -2388,6 +2388,862 @@
     "phs-114-1-phs005",
     "phs-114-1-phs006"
    ]
+  },
+  {
+   "name": "115 年關務、身障特考三等",
+   "pids": [
+    "cus-115-1-cusa002",
+    "cus-115-1-cusa003",
+    "cus-115-1-cusa004",
+    "cus-115-1-cusa012",
+    "cus-115-1-cusa016",
+    "cus-115-1-cusa017",
+    "cus-115-1-cusa019",
+    "cus-115-1-cusa020",
+    "cus-115-1-cusa021",
+    "cus-115-1-cusa023",
+    "cus-115-1-cusa024",
+    "cus-115-1-cusa025",
+    "cus-115-1-cusa026",
+    "cus-115-1-cusa027",
+    "cus-115-1-cusa028"
+   ]
+  },
+  {
+   "name": "115 年關務、身障特考四等",
+   "pids": [
+    "cus-115-1-cusb002",
+    "cus-115-1-cusb004",
+    "cus-115-1-cusb005",
+    "cus-115-1-cusb006",
+    "cus-115-1-cusb007",
+    "cus-115-1-cusb009",
+    "cus-115-1-cusb013",
+    "cus-115-1-cusb014",
+    "cus-115-1-cusb015",
+    "cus-115-1-cusb016",
+    "cus-115-1-cusb018",
+    "cus-115-1-cusb019",
+    "cus-115-1-cusb025",
+    "cus-115-1-cusb026",
+    "cus-115-1-cusb027",
+    "cus-115-1-cusb029",
+    "cus-115-1-cusb030",
+    "cus-115-1-cusb031",
+    "cus-115-1-cusb032",
+    "cus-115-1-cusb033",
+    "cus-115-1-cusb034",
+    "cus-115-1-cusb035"
+   ]
+  },
+  {
+   "name": "115 年關務、身障特考五等",
+   "pids": [
+    "cus-115-1-cusc001",
+    "cus-115-1-cusc002",
+    "cus-115-1-cusc003",
+    "cus-115-1-cusc005",
+    "cus-115-1-cusc010",
+    "cus-115-1-cusc011",
+    "cus-115-1-cusc014",
+    "cus-115-1-cusc015",
+    "cus-115-1-cusc016",
+    "cus-115-1-cusc017",
+    "cus-115-1-cusc018",
+    "cus-115-1-cusc019",
+    "cus-115-1-cusc020",
+    "cus-115-1-cusc021",
+    "cus-115-1-cusc023",
+    "cus-115-1-cusc024"
+   ]
+  },
+  {
+   "name": "114 年關務、身障特考三等",
+   "pids": [
+    "cus-114-1-cusa002",
+    "cus-114-1-cusa003",
+    "cus-114-1-cusa004",
+    "cus-114-1-cusa012",
+    "cus-114-1-cusa016",
+    "cus-114-1-cusa017",
+    "cus-114-1-cusa019",
+    "cus-114-1-cusa020",
+    "cus-114-1-cusa021",
+    "cus-114-1-cusa023",
+    "cus-114-1-cusa024",
+    "cus-114-1-cusa025"
+   ]
+  },
+  {
+   "name": "114 年關務、身障特考四等",
+   "pids": [
+    "cus-114-1-cusb002",
+    "cus-114-1-cusb004",
+    "cus-114-1-cusb005",
+    "cus-114-1-cusb006",
+    "cus-114-1-cusb007",
+    "cus-114-1-cusb009",
+    "cus-114-1-cusb013",
+    "cus-114-1-cusb014",
+    "cus-114-1-cusb015",
+    "cus-114-1-cusb016",
+    "cus-114-1-cusb018",
+    "cus-114-1-cusb019",
+    "cus-114-1-cusb026",
+    "cus-114-1-cusb027",
+    "cus-114-1-cusb029",
+    "cus-114-1-cusb030",
+    "cus-114-1-cusb031",
+    "cus-114-1-cusb032",
+    "cus-114-1-cusb033",
+    "cus-114-1-cusb034"
+   ]
+  },
+  {
+   "name": "114 年關務、身障特考五等",
+   "pids": [
+    "cus-114-1-cusc001",
+    "cus-114-1-cusc002",
+    "cus-114-1-cusc003",
+    "cus-114-1-cusc006",
+    "cus-114-1-cusc007",
+    "cus-114-1-cusc010",
+    "cus-114-1-cusc011",
+    "cus-114-1-cusc014",
+    "cus-114-1-cusc015",
+    "cus-114-1-cusc016",
+    "cus-114-1-cusc019",
+    "cus-114-1-cusc020",
+    "cus-114-1-cusc027"
+   ]
+  },
+  {
+   "name": "113 年關務、身障特考三等",
+   "pids": [
+    "cus-113-1-cusa001",
+    "cus-113-1-cusa002",
+    "cus-113-1-cusa003",
+    "cus-113-1-cusa004",
+    "cus-113-1-cusa011",
+    "cus-113-1-cusa016",
+    "cus-113-1-cusa018",
+    "cus-113-1-cusa019",
+    "cus-113-1-cusa020",
+    "cus-113-1-cusa021",
+    "cus-113-1-cusa023",
+    "cus-113-1-cusa024"
+   ]
+  },
+  {
+   "name": "113 年關務、身障特考四等",
+   "pids": [
+    "cus-113-1-cusb001",
+    "cus-113-1-cusb002",
+    "cus-113-1-cusb004",
+    "cus-113-1-cusb005",
+    "cus-113-1-cusb006",
+    "cus-113-1-cusb007",
+    "cus-113-1-cusb010",
+    "cus-113-1-cusb013",
+    "cus-113-1-cusb014",
+    "cus-113-1-cusb015",
+    "cus-113-1-cusb018",
+    "cus-113-1-cusb019",
+    "cus-113-1-cusb025",
+    "cus-113-1-cusb026",
+    "cus-113-1-cusb027",
+    "cus-113-1-cusb029",
+    "cus-113-1-cusb030"
+   ]
+  },
+  {
+   "name": "113 年關務、身障特考五等",
+   "pids": [
+    "cus-113-1-cusc001",
+    "cus-113-1-cusc002",
+    "cus-113-1-cusc003",
+    "cus-113-1-cusc005",
+    "cus-113-1-cusc014",
+    "cus-113-1-cusc016",
+    "cus-113-1-cusc017",
+    "cus-113-1-cusc018",
+    "cus-113-1-cusc019",
+    "cus-113-1-cusc020",
+    "cus-113-1-cusc021",
+    "cus-113-1-cusc022",
+    "cus-113-1-cusc023",
+    "cus-113-1-cusc024"
+   ]
+  },
+  {
+   "name": "112 年關務、身障特考三等",
+   "pids": [
+    "cus-112-1-cusa001",
+    "cus-112-1-cusa002",
+    "cus-112-1-cusa003",
+    "cus-112-1-cusa004",
+    "cus-112-1-cusa011",
+    "cus-112-1-cusa013",
+    "cus-112-1-cusa016",
+    "cus-112-1-cusa018",
+    "cus-112-1-cusa019",
+    "cus-112-1-cusa020",
+    "cus-112-1-cusa021"
+   ]
+  },
+  {
+   "name": "112 年關務、身障特考四等",
+   "pids": [
+    "cus-112-1-cusb001",
+    "cus-112-1-cusb002",
+    "cus-112-1-cusb003",
+    "cus-112-1-cusb004",
+    "cus-112-1-cusb005",
+    "cus-112-1-cusb006",
+    "cus-112-1-cusb010",
+    "cus-112-1-cusb013",
+    "cus-112-1-cusb014",
+    "cus-112-1-cusb015",
+    "cus-112-1-cusb017",
+    "cus-112-1-cusb018",
+    "cus-112-1-cusb019",
+    "cus-112-1-cusb020",
+    "cus-112-1-cusb027"
+   ]
+  },
+  {
+   "name": "112 年關務、身障特考五等",
+   "pids": [
+    "cus-112-1-cusc001",
+    "cus-112-1-cusc002",
+    "cus-112-1-cusc003",
+    "cus-112-1-cusc005",
+    "cus-112-1-cusc010",
+    "cus-112-1-cusc011",
+    "cus-112-1-cusc014",
+    "cus-112-1-cusc016",
+    "cus-112-1-cusc017",
+    "cus-112-1-cusc018",
+    "cus-112-1-cusc019",
+    "cus-112-1-cusc020",
+    "cus-112-1-cusc021",
+    "cus-112-1-cusc022",
+    "cus-112-1-cusc023",
+    "cus-112-1-cusc024",
+    "cus-112-1-cusc028",
+    "cus-112-1-cusc029"
+   ]
+  },
+  {
+   "name": "111 年關務、身障特考三等",
+   "pids": [
+    "cus-111-1-cusa001",
+    "cus-111-1-cusa002",
+    "cus-111-1-cusa003",
+    "cus-111-1-cusa004",
+    "cus-111-1-cusa013",
+    "cus-111-1-cusa016",
+    "cus-111-1-cusa018",
+    "cus-111-1-cusa019",
+    "cus-111-1-cusa020",
+    "cus-111-1-cusa021"
+   ]
+  },
+  {
+   "name": "111 年關務、身障特考四等",
+   "pids": [
+    "cus-111-1-cusb001",
+    "cus-111-1-cusb002",
+    "cus-111-1-cusb003",
+    "cus-111-1-cusb004",
+    "cus-111-1-cusb005",
+    "cus-111-1-cusb006",
+    "cus-111-1-cusb013",
+    "cus-111-1-cusb014",
+    "cus-111-1-cusb015",
+    "cus-111-1-cusb017",
+    "cus-111-1-cusb018",
+    "cus-111-1-cusb019",
+    "cus-111-1-cusb020",
+    "cus-111-1-cusb025",
+    "cus-111-1-cusb027"
+   ]
+  },
+  {
+   "name": "111 年關務、身障特考五等",
+   "pids": [
+    "cus-111-1-cusc001",
+    "cus-111-1-cusc002",
+    "cus-111-1-cusc003",
+    "cus-111-1-cusc005",
+    "cus-111-1-cusc014",
+    "cus-111-1-cusc016",
+    "cus-111-1-cusc017",
+    "cus-111-1-cusc018",
+    "cus-111-1-cusc021",
+    "cus-111-1-cusc022",
+    "cus-111-1-cusc023",
+    "cus-111-1-cusc024",
+    "cus-111-1-cusc025",
+    "cus-111-1-cusc026"
+   ]
+  },
+  {
+   "name": "110 年關務、身障特考三等",
+   "pids": [
+    "cus-110-1-cusa001",
+    "cus-110-1-cusa002",
+    "cus-110-1-cusa003",
+    "cus-110-1-cusa004",
+    "cus-110-1-cusa013",
+    "cus-110-1-cusa016",
+    "cus-110-1-cusa018",
+    "cus-110-1-cusa019",
+    "cus-110-1-cusa020",
+    "cus-110-1-cusa021"
+   ]
+  },
+  {
+   "name": "110 年關務、身障特考四等",
+   "pids": [
+    "cus-110-1-cusb001",
+    "cus-110-1-cusb002",
+    "cus-110-1-cusb003",
+    "cus-110-1-cusb004",
+    "cus-110-1-cusb005",
+    "cus-110-1-cusb006",
+    "cus-110-1-cusb013",
+    "cus-110-1-cusb014",
+    "cus-110-1-cusb015",
+    "cus-110-1-cusb017",
+    "cus-110-1-cusb018",
+    "cus-110-1-cusb019",
+    "cus-110-1-cusb020",
+    "cus-110-1-cusb026",
+    "cus-110-1-cusb027",
+    "cus-110-1-cusb028"
+   ]
+  },
+  {
+   "name": "110 年關務、身障特考五等",
+   "pids": [
+    "cus-110-1-cusc001",
+    "cus-110-1-cusc002",
+    "cus-110-1-cusc003",
+    "cus-110-1-cusc014",
+    "cus-110-1-cusc016",
+    "cus-110-1-cusc019",
+    "cus-110-1-cusc020",
+    "cus-110-1-cusc021",
+    "cus-110-1-cusc022",
+    "cus-110-1-cusc023",
+    "cus-110-1-cusc024",
+    "cus-110-1-cusc025",
+    "cus-110-1-cusc026"
+   ]
+  },
+  {
+   "name": "109 年關務、身障特考三等",
+   "pids": [
+    "cus-109-1-cusa001",
+    "cus-109-1-cusa002",
+    "cus-109-1-cusa003",
+    "cus-109-1-cusa004",
+    "cus-109-1-cusa013",
+    "cus-109-1-cusa016",
+    "cus-109-1-cusa018",
+    "cus-109-1-cusa019",
+    "cus-109-1-cusa020",
+    "cus-109-1-cusa021"
+   ]
+  },
+  {
+   "name": "109 年關務、身障特考四等",
+   "pids": [
+    "cus-109-1-cusb001",
+    "cus-109-1-cusb002",
+    "cus-109-1-cusb003",
+    "cus-109-1-cusb004",
+    "cus-109-1-cusb005",
+    "cus-109-1-cusb006",
+    "cus-109-1-cusb007",
+    "cus-109-1-cusb008",
+    "cus-109-1-cusb009",
+    "cus-109-1-cusb013",
+    "cus-109-1-cusb014",
+    "cus-109-1-cusb015",
+    "cus-109-1-cusb017",
+    "cus-109-1-cusb018",
+    "cus-109-1-cusb019",
+    "cus-109-1-cusb020",
+    "cus-109-1-cusb025",
+    "cus-109-1-cusb027"
+   ]
+  },
+  {
+   "name": "109 年關務、身障特考五等",
+   "pids": [
+    "cus-109-1-cusc001",
+    "cus-109-1-cusc002",
+    "cus-109-1-cusc003",
+    "cus-109-1-cusc005",
+    "cus-109-1-cusc010",
+    "cus-109-1-cusc011",
+    "cus-109-1-cusc014",
+    "cus-109-1-cusc016",
+    "cus-109-1-cusc017",
+    "cus-109-1-cusc018",
+    "cus-109-1-cusc021",
+    "cus-109-1-cusc023",
+    "cus-109-1-cusc024",
+    "cus-109-1-cusc027"
+   ]
+  },
+  {
+   "name": "108 年關務、身障特考三等",
+   "pids": [
+    "cus-108-1-cusa001",
+    "cus-108-1-cusa002",
+    "cus-108-1-cusa003",
+    "cus-108-1-cusa004",
+    "cus-108-1-cusa013",
+    "cus-108-1-cusa019",
+    "cus-108-1-cusa020"
+   ]
+  },
+  {
+   "name": "108 年關務、身障特考四等",
+   "pids": [
+    "cus-108-1-cusb001",
+    "cus-108-1-cusb002",
+    "cus-108-1-cusb003",
+    "cus-108-1-cusb004",
+    "cus-108-1-cusb005",
+    "cus-108-1-cusb006",
+    "cus-108-1-cusb007",
+    "cus-108-1-cusb013",
+    "cus-108-1-cusb014",
+    "cus-108-1-cusb015",
+    "cus-108-1-cusb017",
+    "cus-108-1-cusb018",
+    "cus-108-1-cusb019",
+    "cus-108-1-cusb020",
+    "cus-108-1-cusb024"
+   ]
+  },
+  {
+   "name": "108 年關務、身障特考五等",
+   "pids": [
+    "cus-108-1-cusc001",
+    "cus-108-1-cusc002",
+    "cus-108-1-cusc003",
+    "cus-108-1-cusc004",
+    "cus-108-1-cusc006",
+    "cus-108-1-cusc007",
+    "cus-108-1-cusc010",
+    "cus-108-1-cusc011",
+    "cus-108-1-cusc014",
+    "cus-108-1-cusc016",
+    "cus-108-1-cusc017",
+    "cus-108-1-cusc018",
+    "cus-108-1-cusc019",
+    "cus-108-1-cusc020",
+    "cus-108-1-cusc021",
+    "cus-108-1-cusc022",
+    "cus-108-1-cusc023",
+    "cus-108-1-cusc024"
+   ]
+  },
+  {
+   "name": "107 年關務、身障特考三等",
+   "pids": [
+    "cus-107-1-cusa001",
+    "cus-107-1-cusa002",
+    "cus-107-1-cusa003",
+    "cus-107-1-cusa004",
+    "cus-107-1-cusa013",
+    "cus-107-1-cusa016",
+    "cus-107-1-cusa018",
+    "cus-107-1-cusa019",
+    "cus-107-1-cusa020",
+    "cus-107-1-cusa021"
+   ]
+  },
+  {
+   "name": "107 年關務、身障特考四等",
+   "pids": [
+    "cus-107-1-cusb001",
+    "cus-107-1-cusb002",
+    "cus-107-1-cusb003",
+    "cus-107-1-cusb004",
+    "cus-107-1-cusb005",
+    "cus-107-1-cusb006",
+    "cus-107-1-cusb007",
+    "cus-107-1-cusb013",
+    "cus-107-1-cusb014",
+    "cus-107-1-cusb015",
+    "cus-107-1-cusb017",
+    "cus-107-1-cusb018",
+    "cus-107-1-cusb019",
+    "cus-107-1-cusb020",
+    "cus-107-1-cusb026",
+    "cus-107-1-cusb027",
+    "cus-107-1-cusb028"
+   ]
+  },
+  {
+   "name": "107 年關務、身障特考五等",
+   "pids": [
+    "cus-107-1-cusc001",
+    "cus-107-1-cusc002",
+    "cus-107-1-cusc003",
+    "cus-107-1-cusc005",
+    "cus-107-1-cusc010",
+    "cus-107-1-cusc011",
+    "cus-107-1-cusc014",
+    "cus-107-1-cusc015",
+    "cus-107-1-cusc016",
+    "cus-107-1-cusc017",
+    "cus-107-1-cusc018",
+    "cus-107-1-cusc019",
+    "cus-107-1-cusc020",
+    "cus-107-1-cusc021",
+    "cus-107-1-cusc023",
+    "cus-107-1-cusc024",
+    "cus-107-1-cusc027"
+   ]
+  },
+  {
+   "name": "106 年關務、身障特考三等",
+   "pids": [
+    "cus-106-1-cusa001",
+    "cus-106-1-cusa002",
+    "cus-106-1-cusa003",
+    "cus-106-1-cusa004",
+    "cus-106-1-cusa013",
+    "cus-106-1-cusa016",
+    "cus-106-1-cusa018",
+    "cus-106-1-cusa019",
+    "cus-106-1-cusa020",
+    "cus-106-1-cusa021"
+   ]
+  },
+  {
+   "name": "106 年關務、身障特考四等",
+   "pids": [
+    "cus-106-1-cusb001",
+    "cus-106-1-cusb002",
+    "cus-106-1-cusb003",
+    "cus-106-1-cusb004",
+    "cus-106-1-cusb005",
+    "cus-106-1-cusb006",
+    "cus-106-1-cusb008",
+    "cus-106-1-cusb009",
+    "cus-106-1-cusb013",
+    "cus-106-1-cusb014",
+    "cus-106-1-cusb015",
+    "cus-106-1-cusb017",
+    "cus-106-1-cusb018",
+    "cus-106-1-cusb019",
+    "cus-106-1-cusb020"
+   ]
+  },
+  {
+   "name": "106 年關務、身障特考五等",
+   "pids": [
+    "cus-106-1-cusc001",
+    "cus-106-1-cusc002",
+    "cus-106-1-cusc003",
+    "cus-106-1-cusc005",
+    "cus-106-1-cusc006",
+    "cus-106-1-cusc007",
+    "cus-106-1-cusc008",
+    "cus-106-1-cusc009",
+    "cus-106-1-cusc010",
+    "cus-106-1-cusc011",
+    "cus-106-1-cusc012",
+    "cus-106-1-cusc013",
+    "cus-106-1-cusc014",
+    "cus-106-1-cusc015",
+    "cus-106-1-cusc021",
+    "cus-106-1-cusc023",
+    "cus-106-1-cusc024",
+    "cus-106-1-cusc025",
+    "cus-106-1-cusc026"
+   ]
+  },
+  {
+   "name": "105 年關務、身障特考三等",
+   "pids": [
+    "cus-105-1-cusa002",
+    "cus-105-1-cusa003",
+    "cus-105-1-cusa004",
+    "cus-105-1-cusa011",
+    "cus-105-1-cusa012",
+    "cus-105-1-cusa013",
+    "cus-105-1-cusa016",
+    "cus-105-1-cusa018",
+    "cus-105-1-cusa019",
+    "cus-105-1-cusa020",
+    "cus-105-1-cusa021"
+   ]
+  },
+  {
+   "name": "105 年關務、身障特考四等",
+   "pids": [
+    "cus-105-1-cusb002",
+    "cus-105-1-cusb003",
+    "cus-105-1-cusb004",
+    "cus-105-1-cusb005",
+    "cus-105-1-cusb006",
+    "cus-105-1-cusb013",
+    "cus-105-1-cusb014",
+    "cus-105-1-cusb015",
+    "cus-105-1-cusb016",
+    "cus-105-1-cusb017",
+    "cus-105-1-cusb018",
+    "cus-105-1-cusb019",
+    "cus-105-1-cusb020",
+    "cus-105-1-cusb021",
+    "cus-105-1-cusb022",
+    "cus-105-1-cusb023"
+   ]
+  },
+  {
+   "name": "105 年關務、身障特考五等",
+   "pids": [
+    "cus-105-1-cusc001",
+    "cus-105-1-cusc002",
+    "cus-105-1-cusc003",
+    "cus-105-1-cusc004",
+    "cus-105-1-cusc005",
+    "cus-105-1-cusc010",
+    "cus-105-1-cusc011",
+    "cus-105-1-cusc014",
+    "cus-105-1-cusc015",
+    "cus-105-1-cusc016",
+    "cus-105-1-cusc017",
+    "cus-105-1-cusc018",
+    "cus-105-1-cusc019",
+    "cus-105-1-cusc020",
+    "cus-105-1-cusc021",
+    "cus-105-1-cusc022",
+    "cus-105-1-cusc023",
+    "cus-105-1-cusc024",
+    "cus-105-1-cusc025",
+    "cus-105-1-cusc026",
+    "cus-105-1-cusc027"
+   ]
+  },
+  {
+   "name": "104 年關務、身障特考三等",
+   "pids": [
+    "cus-104-1-cusa002",
+    "cus-104-1-cusa003",
+    "cus-104-1-cusa004",
+    "cus-104-1-cusa005",
+    "cus-104-1-cusa011",
+    "cus-104-1-cusa012",
+    "cus-104-1-cusa013",
+    "cus-104-1-cusa016",
+    "cus-104-1-cusa018",
+    "cus-104-1-cusa019",
+    "cus-104-1-cusa020"
+   ]
+  },
+  {
+   "name": "104 年關務、身障特考四等",
+   "pids": [
+    "cus-104-1-cusb002",
+    "cus-104-1-cusb003",
+    "cus-104-1-cusb004",
+    "cus-104-1-cusb005",
+    "cus-104-1-cusb006",
+    "cus-104-1-cusb007",
+    "cus-104-1-cusb008",
+    "cus-104-1-cusb009",
+    "cus-104-1-cusb013",
+    "cus-104-1-cusb014",
+    "cus-104-1-cusb015",
+    "cus-104-1-cusb016",
+    "cus-104-1-cusb017",
+    "cus-104-1-cusb018",
+    "cus-104-1-cusb019",
+    "cus-104-1-cusb020",
+    "cus-104-1-cusb024",
+    "cus-104-1-cusb025",
+    "cus-104-1-cusb026"
+   ]
+  },
+  {
+   "name": "104 年關務、身障特考五等",
+   "pids": [
+    "cus-104-1-cusc001",
+    "cus-104-1-cusc002",
+    "cus-104-1-cusc003",
+    "cus-104-1-cusc004",
+    "cus-104-1-cusc005",
+    "cus-104-1-cusc006",
+    "cus-104-1-cusc007",
+    "cus-104-1-cusc008",
+    "cus-104-1-cusc009",
+    "cus-104-1-cusc014",
+    "cus-104-1-cusc015",
+    "cus-104-1-cusc016",
+    "cus-104-1-cusc017",
+    "cus-104-1-cusc018",
+    "cus-104-1-cusc021",
+    "cus-104-1-cusc023",
+    "cus-104-1-cusc024"
+   ]
+  },
+  {
+   "name": "103 年關務、身障特考三等",
+   "pids": [
+    "cus-103-1-cusa002",
+    "cus-103-1-cusa003",
+    "cus-103-1-cusa004",
+    "cus-103-1-cusa005",
+    "cus-103-1-cusa012",
+    "cus-103-1-cusa013",
+    "cus-103-1-cusa016",
+    "cus-103-1-cusa018",
+    "cus-103-1-cusa019",
+    "cus-103-1-cusa020"
+   ]
+  },
+  {
+   "name": "103 年關務、身障特考四等",
+   "pids": [
+    "cus-103-1-cusb002",
+    "cus-103-1-cusb003",
+    "cus-103-1-cusb004",
+    "cus-103-1-cusb005",
+    "cus-103-1-cusb006",
+    "cus-103-1-cusb007",
+    "cus-103-1-cusb008",
+    "cus-103-1-cusb009",
+    "cus-103-1-cusb013",
+    "cus-103-1-cusb014",
+    "cus-103-1-cusb015",
+    "cus-103-1-cusb016",
+    "cus-103-1-cusb017",
+    "cus-103-1-cusb018",
+    "cus-103-1-cusb019",
+    "cus-103-1-cusb020",
+    "cus-103-1-cusb021",
+    "cus-103-1-cusb022",
+    "cus-103-1-cusb023"
+   ]
+  },
+  {
+   "name": "103 年關務、身障特考五等",
+   "pids": [
+    "cus-103-1-cusc001",
+    "cus-103-1-cusc002",
+    "cus-103-1-cusc003",
+    "cus-103-1-cusc004",
+    "cus-103-1-cusc005",
+    "cus-103-1-cusc006",
+    "cus-103-1-cusc007",
+    "cus-103-1-cusc010",
+    "cus-103-1-cusc011",
+    "cus-103-1-cusc014",
+    "cus-103-1-cusc015",
+    "cus-103-1-cusc016",
+    "cus-103-1-cusc017",
+    "cus-103-1-cusc018",
+    "cus-103-1-cusc021",
+    "cus-103-1-cusc022",
+    "cus-103-1-cusc023",
+    "cus-103-1-cusc024"
+   ]
+  },
+  {
+   "name": "102 年關務、稅務特考三等",
+   "pids": [
+    "cus-102-1-cusa004",
+    "cus-102-1-cusa012",
+    "cus-102-1-cusa013",
+    "cus-102-1-cusa014",
+    "cus-102-1-cusa015",
+    "cus-102-1-cusa016",
+    "cus-102-1-cusa017",
+    "cus-102-1-cusa018",
+    "cus-102-1-cusa019"
+   ]
+  },
+  {
+   "name": "102 年關務、稅務特考四等",
+   "pids": [
+    "cus-102-1-cusb011",
+    "cus-102-1-cusb012",
+    "cus-102-1-cusb013",
+    "cus-102-1-cusb014",
+    "cus-102-1-cusb015"
+   ]
+  },
+  {
+   "name": "102 年關務、稅務特考五等",
+   "pids": [
+    "cus-102-1-cusc001",
+    "cus-102-1-cusc016",
+    "cus-102-1-cusc017",
+    "cus-102-1-cusc018",
+    "cus-102-1-cusc019",
+    "cus-102-1-cusc020"
+   ]
+  },
+  {
+   "name": "102 年身障特考三等",
+   "pids": [
+    "cus-102-2-cusa001",
+    "cus-102-2-cusa002",
+    "cus-102-2-cusa003",
+    "cus-102-2-cusa004",
+    "cus-102-2-cusa005",
+    "cus-102-2-cusa006",
+    "cus-102-2-cusa007",
+    "cus-102-2-cusa008",
+    "cus-102-2-cusa009",
+    "cus-102-2-cusa010",
+    "cus-102-2-cusa011"
+   ]
+  },
+  {
+   "name": "102 年身障特考四等",
+   "pids": [
+    "cus-102-2-cusb001",
+    "cus-102-2-cusb002",
+    "cus-102-2-cusb003",
+    "cus-102-2-cusb004",
+    "cus-102-2-cusb005",
+    "cus-102-2-cusb006",
+    "cus-102-2-cusb007",
+    "cus-102-2-cusb008",
+    "cus-102-2-cusb009",
+    "cus-102-2-cusb010"
+   ]
+  },
+  {
+   "name": "102 年身障特考五等",
+   "pids": [
+    "cus-102-2-cusc001",
+    "cus-102-2-cusc002",
+    "cus-102-2-cusc003",
+    "cus-102-2-cusc004",
+    "cus-102-2-cusc005",
+    "cus-102-2-cusc006",
+    "cus-102-2-cusc007",
+    "cus-102-2-cusc008",
+    "cus-102-2-cusc009",
+    "cus-102-2-cusc010",
+    "cus-102-2-cusc011",
+    "cus-102-2-cusc012",
+    "cus-102-2-cusc013",
+    "cus-102-2-cusc014",
+    "cus-102-2-cusc015"
+   ]
   }
  ],
  "done": [

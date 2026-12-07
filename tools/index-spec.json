@@ -6240,6 +6240,1267 @@
        ]
       }
      ]
+    },
+    {
+     "id": "cus",
+     "name": "關務／身障／國稅特考",
+     "icon": "🛃",
+     "live": true,
+     "note": "公務人員特種考試關務人員考試、身心障礙人員考試與 102 年稅務人員考試，收測驗題",
+     "stages": [
+      {
+       "no": 1,
+       "name": "三等",
+       "note": "關務／身障特考・三等，大學（含）以上程度",
+       "subjects": [
+        "cusa001",
+        "cusa002",
+        "cusa003",
+        "cusa004",
+        "cusa005",
+        "cusa006",
+        "cusa007",
+        "cusa008",
+        "cusa009",
+        "cusa010",
+        "cusa011",
+        "cusa012",
+        "cusa013",
+        "cusa014",
+        "cusa015",
+        "cusa016",
+        "cusa017",
+        "cusa018",
+        "cusa019",
+        "cusa020",
+        "cusa021",
+        "cusa023",
+        "cusa024",
+        "cusa025",
+        "cusa026",
+        "cusa027",
+        "cusa028"
+       ],
+       "groups": [
+        {
+         "name": "一般行政與民政",
+         "tracks": [
+          {
+           "id": "cus1-身障・一般民政",
+           "name": "身障・一般民政",
+           "subjects": [
+            "cusa001",
+            "cusa002",
+            "cusa003",
+            "cusa004"
+           ]
+          },
+          {
+           "id": "cus1-身障・一般行政",
+           "name": "身障・一般行政",
+           "subjects": [
+            "cusa001",
+            "cusa002",
+            "cusa003",
+            "cusa004",
+            "cusa012",
+            "cusa025"
+           ]
+          },
+          {
+           "id": "cus1-身障・人事行政",
+           "name": "身障・人事行政",
+           "subjects": [
+            "cusa001",
+            "cusa002",
+            "cusa003",
+            "cusa004",
+            "cusa012"
+           ]
+          },
+          {
+           "id": "cus1-身障・戶政",
+           "name": "身障・戶政",
+           "subjects": [
+            "cusa001",
+            "cusa003",
+            "cusa004",
+            "cusa012"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "財經與會計",
+         "tracks": [
+          {
+           "id": "cus1-稅務・財稅法務",
+           "name": "稅務・財稅法務",
+           "subjects": [
+            "cusa001",
+            "cusa012",
+            "cusa014",
+            "cusa015",
+            "cusa017"
+           ]
+          },
+          {
+           "id": "cus1-稅務・財稅行政",
+           "name": "稅務・財稅行政",
+           "subjects": [
+            "cusa001",
+            "cusa012",
+            "cusa014",
+            "cusa015",
+            "cusa016",
+            "cusa017",
+            "cusa018",
+            "cusa019"
+           ]
+          },
+          {
+           "id": "cus1-身障・會計",
+           "name": "身障・會計",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa006",
+            "cusa007",
+            "cusa008",
+            "cusa009",
+            "cusa010"
+           ]
+          },
+          {
+           "id": "cus1-身障・統計",
+           "name": "身障・統計",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa020",
+            "cusa025"
+           ]
+          },
+          {
+           "id": "cus1-身障・經建行政",
+           "name": "身障・經建行政",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa020",
+            "cusa025"
+           ]
+          },
+          {
+           "id": "cus1-身障・財稅行政",
+           "name": "身障・財稅行政",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa005",
+            "cusa012",
+            "cusa016",
+            "cusa017",
+            "cusa018",
+            "cusa019",
+            "cusa020",
+            "cusa021",
+            "cusa025"
+           ]
+          },
+          {
+           "id": "cus1-身障・金融保險",
+           "name": "身障・金融保險",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa019",
+            "cusa020"
+           ]
+          },
+          {
+           "id": "cus1-關務・財稅行政",
+           "name": "關務・財稅行政",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa012",
+            "cusa013",
+            "cusa023",
+            "cusa024"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "法律與政風",
+         "tracks": [
+          {
+           "id": "cus1-身障・法制",
+           "name": "身障・法制",
+           "subjects": [
+            "cusa001",
+            "cusa003",
+            "cusa004",
+            "cusa005",
+            "cusa012",
+            "cusa021",
+            "cusa025",
+            "cusa026",
+            "cusa027"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "教育文化與社福",
+         "tracks": [
+          {
+           "id": "cus1-身障・勞工行政",
+           "name": "身障・勞工行政",
+           "subjects": [
+            "cusa001",
+            "cusa003",
+            "cusa004",
+            "cusa012",
+            "cusa025"
+           ]
+          },
+          {
+           "id": "cus1-身障・圖書資訊管理",
+           "name": "身障・圖書資訊管理",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa012",
+            "cusa025"
+           ]
+          },
+          {
+           "id": "cus1-身障・教育行政",
+           "name": "身障・教育行政",
+           "subjects": [
+            "cusa001",
+            "cusa003",
+            "cusa004",
+            "cusa012",
+            "cusa025"
+           ]
+          },
+          {
+           "id": "cus1-身障・社會行政",
+           "name": "身障・社會行政",
+           "subjects": [
+            "cusa001",
+            "cusa003",
+            "cusa004"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "交通觀光與航運",
+         "tracks": [
+          {
+           "id": "cus1-身障・交通行政",
+           "name": "身障・交通行政",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa025"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "土木建築與都計",
+         "tracks": [
+          {
+           "id": "cus1-身障・地政",
+           "name": "身障・地政",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa012",
+            "cusa025",
+            "cusa028"
+           ]
+          },
+          {
+           "id": "cus1-身障・水利工程",
+           "name": "身障・水利工程",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa012",
+            "cusa025"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "機電資訊與工業",
+         "tracks": [
+          {
+           "id": "cus1-身障・機械工程",
+           "name": "身障・機械工程",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa012",
+            "cusa025"
+           ]
+          },
+          {
+           "id": "cus1-身障・資訊處理",
+           "name": "身障・資訊處理",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa012",
+            "cusa025"
+           ]
+          },
+          {
+           "id": "cus1-身障・電力工程",
+           "name": "身障・電力工程",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa011",
+            "cusa012"
+           ]
+          },
+          {
+           "id": "cus1-身障・電子工程",
+           "name": "身障・電子工程",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa011",
+            "cusa025"
+           ]
+          },
+          {
+           "id": "cus1-關務・化學工程",
+           "name": "關務・化學工程",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa012",
+            "cusa013",
+            "cusa023"
+           ]
+          },
+          {
+           "id": "cus1-關務・機械工程",
+           "name": "關務・機械工程",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa012",
+            "cusa013",
+            "cusa023"
+           ]
+          },
+          {
+           "id": "cus1-關務・資訊處理",
+           "name": "關務・資訊處理",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa012",
+            "cusa013",
+            "cusa023"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "環境安全與衛生",
+         "tracks": [
+          {
+           "id": "cus1-身障・衛生技術",
+           "name": "身障・衛生技術",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa012",
+            "cusa025"
+           ]
+          },
+          {
+           "id": "cus1-關務・藥事",
+           "name": "關務・藥事",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa012",
+            "cusa013",
+            "cusa023"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "農林漁牧與生態",
+         "tracks": [
+          {
+           "id": "cus1-身障・園藝",
+           "name": "身障・園藝",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa012",
+            "cusa025"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "其他類科",
+         "tracks": [
+          {
+           "id": "cus1-關務・紡織工程",
+           "name": "關務・紡織工程",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa012",
+            "cusa013",
+            "cusa023"
+           ]
+          },
+          {
+           "id": "cus1-關務・船舶駕駛",
+           "name": "關務・船舶駕駛",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa012",
+            "cusa013"
+           ]
+          },
+          {
+           "id": "cus1-關務・輪機工程",
+           "name": "關務・輪機工程",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa012",
+            "cusa013"
+           ]
+          },
+          {
+           "id": "cus1-關務・輻射安全技術工程",
+           "name": "關務・輻射安全技術工程",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa012",
+            "cusa013",
+            "cusa023"
+           ]
+          },
+          {
+           "id": "cus1-關務・關稅會計",
+           "name": "關務・關稅會計",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa012",
+            "cusa013",
+            "cusa023"
+           ]
+          },
+          {
+           "id": "cus1-關務・關稅法務",
+           "name": "關務・關稅法務",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa012",
+            "cusa013",
+            "cusa023",
+            "cusa024"
+           ]
+          },
+          {
+           "id": "cus1-關務・關稅統計",
+           "name": "關務・關稅統計",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa012",
+            "cusa013",
+            "cusa023"
+           ]
+          },
+          {
+           "id": "cus1-關務・電機工程",
+           "name": "關務・電機工程",
+           "subjects": [
+            "cusa001",
+            "cusa004",
+            "cusa012",
+            "cusa013",
+            "cusa023"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "no": 2,
+       "name": "四等",
+       "note": "關務／身障特考・四等，高中職（含）以上程度",
+       "subjects": [
+        "cusb001",
+        "cusb002",
+        "cusb003",
+        "cusb004",
+        "cusb005",
+        "cusb006",
+        "cusb007",
+        "cusb008",
+        "cusb009",
+        "cusb010",
+        "cusb011",
+        "cusb012",
+        "cusb013",
+        "cusb014",
+        "cusb015",
+        "cusb016",
+        "cusb017",
+        "cusb018",
+        "cusb019",
+        "cusb020",
+        "cusb021",
+        "cusb022",
+        "cusb023",
+        "cusb024",
+        "cusb025",
+        "cusb026",
+        "cusb027",
+        "cusb028",
+        "cusb029",
+        "cusb030",
+        "cusb031",
+        "cusb032",
+        "cusb033",
+        "cusb034",
+        "cusb035"
+       ],
+       "groups": [
+        {
+         "name": "一般行政與民政",
+         "tracks": [
+          {
+           "id": "cus2-身障・一般民政",
+           "name": "身障・一般民政",
+           "subjects": [
+            "cusb001",
+            "cusb002",
+            "cusb004",
+            "cusb005",
+            "cusb006",
+            "cusb007",
+            "cusb016",
+            "cusb031"
+           ]
+          },
+          {
+           "id": "cus2-身障・一般行政",
+           "name": "身障・一般行政",
+           "subjects": [
+            "cusb001",
+            "cusb002",
+            "cusb003",
+            "cusb004",
+            "cusb005",
+            "cusb006",
+            "cusb016",
+            "cusb031"
+           ]
+          },
+          {
+           "id": "cus2-身障・人事行政",
+           "name": "身障・人事行政",
+           "subjects": [
+            "cusb001",
+            "cusb004",
+            "cusb005",
+            "cusb006",
+            "cusb016"
+           ]
+          },
+          {
+           "id": "cus2-身障・戶政",
+           "name": "身障・戶政",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb006",
+            "cusb008",
+            "cusb009",
+            "cusb016",
+            "cusb031",
+            "cusb032",
+            "cusb033"
+           ]
+          },
+          {
+           "id": "cus2-關務・一般行政",
+           "name": "關務・一般行政",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb016",
+            "cusb017",
+            "cusb018",
+            "cusb029",
+            "cusb030"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "財經與會計",
+         "tracks": [
+          {
+           "id": "cus2-稅務・財稅行政",
+           "name": "稅務・財稅行政",
+           "subjects": [
+            "cusb011",
+            "cusb012",
+            "cusb013",
+            "cusb014",
+            "cusb015"
+           ]
+          },
+          {
+           "id": "cus2-身障・會計",
+           "name": "身障・會計",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb015",
+            "cusb016",
+            "cusb021",
+            "cusb022",
+            "cusb023"
+           ]
+          },
+          {
+           "id": "cus2-身障・經建行政",
+           "name": "身障・經建行政",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb016",
+            "cusb018",
+            "cusb024",
+            "cusb027",
+            "cusb031"
+           ]
+          },
+          {
+           "id": "cus2-身障・財稅行政",
+           "name": "身障・財稅行政",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb013",
+            "cusb014",
+            "cusb015",
+            "cusb016",
+            "cusb020",
+            "cusb031"
+           ]
+          },
+          {
+           "id": "cus2-身障・金融保險",
+           "name": "身障・金融保險",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb015",
+            "cusb016",
+            "cusb018",
+            "cusb024"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "教育文化與社福",
+         "tracks": [
+          {
+           "id": "cus2-身障・教育行政",
+           "name": "身障・教育行政",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb006",
+            "cusb016",
+            "cusb031"
+           ]
+          },
+          {
+           "id": "cus2-身障・文化行政",
+           "name": "身障・文化行政",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb016"
+           ]
+          },
+          {
+           "id": "cus2-身障・社會行政",
+           "name": "身障・社會行政",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb006",
+            "cusb009",
+            "cusb016",
+            "cusb031",
+            "cusb034"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "交通觀光與航運",
+         "tracks": [
+          {
+           "id": "cus2-身障・交通行政",
+           "name": "身障・交通行政",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb016",
+            "cusb031"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "土木建築與都計",
+         "tracks": [
+          {
+           "id": "cus2-身障・土木工程",
+           "name": "身障・土木工程",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb016",
+            "cusb031"
+           ]
+          },
+          {
+           "id": "cus2-身障・地政",
+           "name": "身障・地政",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb016",
+            "cusb031",
+            "cusb035"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "機電資訊與工業",
+         "tracks": [
+          {
+           "id": "cus2-身障・化學工程",
+           "name": "身障・化學工程",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb028"
+           ]
+          },
+          {
+           "id": "cus2-身障・機械工程",
+           "name": "身障・機械工程",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb016",
+            "cusb031"
+           ]
+          },
+          {
+           "id": "cus2-身障・資訊處理",
+           "name": "身障・資訊處理",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb016",
+            "cusb019",
+            "cusb026",
+            "cusb031"
+           ]
+          },
+          {
+           "id": "cus2-身障・電力工程",
+           "name": "身障・電力工程",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb016"
+           ]
+          },
+          {
+           "id": "cus2-身障・電子工程",
+           "name": "身障・電子工程",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb016",
+            "cusb019",
+            "cusb025",
+            "cusb031"
+           ]
+          },
+          {
+           "id": "cus2-關務・化學工程",
+           "name": "關務・化學工程",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb016",
+            "cusb017",
+            "cusb029",
+            "cusb030"
+           ]
+          },
+          {
+           "id": "cus2-關務・機械工程",
+           "name": "關務・機械工程",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb016",
+            "cusb017",
+            "cusb029"
+           ]
+          },
+          {
+           "id": "cus2-關務・資訊處理",
+           "name": "關務・資訊處理",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb016",
+            "cusb017",
+            "cusb019",
+            "cusb029"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "環境安全與衛生",
+         "tracks": [
+          {
+           "id": "cus2-身障・環保行政",
+           "name": "身障・環保行政",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb016"
+           ]
+          },
+          {
+           "id": "cus2-身障・衛生技術",
+           "name": "身障・衛生技術",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb016",
+            "cusb031"
+           ]
+          },
+          {
+           "id": "cus2-身障・衛生行政",
+           "name": "身障・衛生行政",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb010"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "農林漁牧與生態",
+         "tracks": [
+          {
+           "id": "cus2-身障・園藝",
+           "name": "身障・園藝",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb016"
+           ]
+          },
+          {
+           "id": "cus2-身障・林業技術",
+           "name": "身障・林業技術",
+           "subjects": [
+            "cusb031"
+           ]
+          },
+          {
+           "id": "cus2-身障・植物病蟲害防治",
+           "name": "身障・植物病蟲害防治",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb016"
+           ]
+          },
+          {
+           "id": "cus2-身障・漁業技術",
+           "name": "身障・漁業技術",
+           "subjects": [
+            "cusb001",
+            "cusb005"
+           ]
+          },
+          {
+           "id": "cus2-身障・農業技術",
+           "name": "身障・農業技術",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb016",
+            "cusb031"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "天文氣象與其他",
+         "tracks": [
+          {
+           "id": "cus2-身障・氣象",
+           "name": "身障・氣象",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb031"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "其他類科",
+         "tracks": [
+          {
+           "id": "cus2-身障・保育人員",
+           "name": "身障・保育人員",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb016"
+           ]
+          },
+          {
+           "id": "cus2-身障・執達員",
+           "name": "身障・執達員",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb016"
+           ]
+          },
+          {
+           "id": "cus2-身障・法院書記官",
+           "name": "身障・法院書記官",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb016"
+           ]
+          },
+          {
+           "id": "cus2-關務・紡織工程",
+           "name": "關務・紡織工程",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb016",
+            "cusb017",
+            "cusb029"
+           ]
+          },
+          {
+           "id": "cus2-關務・關稅會計",
+           "name": "關務・關稅會計",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb016",
+            "cusb017",
+            "cusb029"
+           ]
+          },
+          {
+           "id": "cus2-關務・關稅統計",
+           "name": "關務・關稅統計",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb016",
+            "cusb017",
+            "cusb029"
+           ]
+          },
+          {
+           "id": "cus2-關務・電機工程",
+           "name": "關務・電機工程",
+           "subjects": [
+            "cusb001",
+            "cusb005",
+            "cusb016",
+            "cusb017",
+            "cusb029",
+            "cusb030"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "no": 3,
+       "name": "五等",
+       "note": "關務／身障特考・五等，不限學歷",
+       "subjects": [
+        "cusc001",
+        "cusc002",
+        "cusc003",
+        "cusc004",
+        "cusc005",
+        "cusc006",
+        "cusc007",
+        "cusc008",
+        "cusc009",
+        "cusc010",
+        "cusc011",
+        "cusc012",
+        "cusc013",
+        "cusc014",
+        "cusc015",
+        "cusc016",
+        "cusc017",
+        "cusc018",
+        "cusc019",
+        "cusc020",
+        "cusc021",
+        "cusc022",
+        "cusc023",
+        "cusc024",
+        "cusc025",
+        "cusc026",
+        "cusc027",
+        "cusc028",
+        "cusc029"
+       ],
+       "groups": [
+        {
+         "name": "一般行政與民政",
+         "tracks": [
+          {
+           "id": "cus3-身障・一般民政",
+           "name": "身障・一般民政",
+           "subjects": [
+            "cusc001",
+            "cusc003",
+            "cusc022"
+           ]
+          },
+          {
+           "id": "cus3-身障・一般行政",
+           "name": "身障・一般行政",
+           "subjects": [
+            "cusc001",
+            "cusc002",
+            "cusc003"
+           ]
+          },
+          {
+           "id": "cus3-身障・人事行政",
+           "name": "身障・人事行政",
+           "subjects": [
+            "cusc001",
+            "cusc003",
+            "cusc004"
+           ]
+          },
+          {
+           "id": "cus3-身障・戶政",
+           "name": "身障・戶政",
+           "subjects": [
+            "cusc001",
+            "cusc003",
+            "cusc005"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "財經與會計",
+         "tracks": [
+          {
+           "id": "cus3-身障・會計",
+           "name": "身障・會計",
+           "subjects": [
+            "cusc001",
+            "cusc012",
+            "cusc013"
+           ]
+          },
+          {
+           "id": "cus3-身障・經建行政",
+           "name": "身障・經建行政",
+           "subjects": [
+            "cusc001",
+            "cusc003",
+            "cusc027"
+           ]
+          },
+          {
+           "id": "cus3-身障・財稅行政",
+           "name": "身障・財稅行政",
+           "subjects": [
+            "cusc001",
+            "cusc010",
+            "cusc011"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "教育文化與社福",
+         "tracks": [
+          {
+           "id": "cus3-身障・圖書資訊管理",
+           "name": "身障・圖書資訊管理",
+           "subjects": [
+            "cusc001",
+            "cusc008",
+            "cusc009"
+           ]
+          },
+          {
+           "id": "cus3-身障・教育行政",
+           "name": "身障・教育行政",
+           "subjects": [
+            "cusc001",
+            "cusc006",
+            "cusc007"
+           ]
+          },
+          {
+           "id": "cus3-身障・社會行政",
+           "name": "身障・社會行政",
+           "subjects": [
+            "cusc001",
+            "cusc025",
+            "cusc026"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "土木建築與都計",
+         "tracks": [
+          {
+           "id": "cus3-身障・地政",
+           "name": "身障・地政",
+           "subjects": [
+            "cusc001",
+            "cusc023",
+            "cusc024"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "機電資訊與工業",
+         "tracks": [
+          {
+           "id": "cus3-身障・電子工程",
+           "name": "身障・電子工程",
+           "subjects": [
+            "cusc001",
+            "cusc028",
+            "cusc029"
+           ]
+          }
+         ]
+        },
+        {
+         "name": "其他類科",
+         "tracks": [
+          {
+           "id": "cus3-身障・庭務員",
+           "name": "身障・庭務員",
+           "subjects": [
+            "cusc001",
+            "cusc014",
+            "cusc015"
+           ]
+          },
+          {
+           "id": "cus3-身障・錄事",
+           "name": "身障・錄事",
+           "subjects": [
+            "cusc001",
+            "cusc003",
+            "cusc014"
+           ]
+          },
+          {
+           "id": "cus3-身障・電腦打字",
+           "name": "身障・電腦打字",
+           "subjects": [
+            "cusc001",
+            "cusc021"
+           ]
+          },
+          {
+           "id": "cus3-關務・船舶駕駛",
+           "name": "關務・船舶駕駛",
+           "subjects": [
+            "cusc001",
+            "cusc016",
+            "cusc017",
+            "cusc018"
+           ]
+          },
+          {
+           "id": "cus3-關務・輪機工程",
+           "name": "關務・輪機工程",
+           "subjects": [
+            "cusc001",
+            "cusc016",
+            "cusc019",
+            "cusc020"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -9354,6 +10615,461 @@
    "name": "健康社會行為學",
    "note": "",
    "stage": 1
+  },
+  "cusa001": {
+   "name": "國文（身障；106 年起關務同卷）",
+   "note": "國文（作文、公文與測驗）",
+   "stage": 1
+  },
+  "cusa002": {
+   "name": "行政學",
+   "note": "",
+   "stage": 1
+  },
+  "cusa003": {
+   "name": "行政法",
+   "note": "",
+   "stage": 1
+  },
+  "cusa004": {
+   "name": "法學知識",
+   "note": "法學知識（包括中華民國憲法、法學緒論）",
+   "stage": 1
+  },
+  "cusa005": {
+   "name": "民法（身障・法制組）",
+   "note": "",
+   "stage": 1
+  },
+  "cusa006": {
+   "name": "會計審計法規",
+   "note": "會計審計法規（包括預算法、會計法、決算法與審計法）",
+   "stage": 1
+  },
+  "cusa007": {
+   "name": "中級會計學",
+   "note": "",
+   "stage": 1
+  },
+  "cusa008": {
+   "name": "成本與管理會計",
+   "note": "",
+   "stage": 1
+  },
+  "cusa009": {
+   "name": "政府會計",
+   "note": "",
+   "stage": 1
+  },
+  "cusa010": {
+   "name": "審計學",
+   "note": "",
+   "stage": 1
+  },
+  "cusa011": {
+   "name": "工程數學",
+   "note": "",
+   "stage": 1
+  },
+  "cusa012": {
+   "name": "國文（關務；102～105 年）",
+   "note": "國文（作文、公文與測驗）",
+   "stage": 1
+  },
+  "cusa013": {
+   "name": "英文",
+   "note": "",
+   "stage": 1
+  },
+  "cusa014": {
+   "name": "法學知識與英文",
+   "note": "法學知識與英文（包括中華民國憲法、法學緒論、英文）",
+   "stage": 1
+  },
+  "cusa015": {
+   "name": "民法（稅務・財稅行政組）",
+   "note": "",
+   "stage": 1
+  },
+  "cusa016": {
+   "name": "財政學",
+   "note": "",
+   "stage": 1
+  },
+  "cusa017": {
+   "name": "稅務法規",
+   "note": "",
+   "stage": 1
+  },
+  "cusa018": {
+   "name": "租稅各論",
+   "note": "",
+   "stage": 1
+  },
+  "cusa019": {
+   "name": "會計學",
+   "note": "",
+   "stage": 1
+  },
+  "cusa020": {
+   "name": "經濟學",
+   "note": "",
+   "stage": 1
+  },
+  "cusa021": {
+   "name": "民法（身障・財稅行政組）",
+   "note": "",
+   "stage": 1
+  },
+  "cusa023": {
+   "name": "外國文（英文）",
+   "note": "外國文(英文)",
+   "stage": 1
+  },
+  "cusa024": {
+   "name": "外國文（日文兼試基礎英文）",
+   "note": "外國文(日文兼試基礎英文)",
+   "stage": 1
+  },
+  "cusa025": {
+   "name": "基礎能力測驗",
+   "note": "基礎能力測驗(作文、中華民國憲法及法學緒論)",
+   "stage": 1
+  },
+  "cusa026": {
+   "name": "民事訴訟法與刑事訴訟法",
+   "note": "",
+   "stage": 1
+  },
+  "cusa027": {
+   "name": "刑法",
+   "note": "",
+   "stage": 1
+  },
+  "cusa028": {
+   "name": "民法（身障・地政組）",
+   "note": "民法（包括總則、物權、親屬與繼承編）",
+   "stage": 1
+  },
+  "cusb001": {
+   "name": "國文（身障；106 年起關務同卷）",
+   "note": "國文（作文、公文與測驗）",
+   "stage": 2
+  },
+  "cusb002": {
+   "name": "政治學概要",
+   "note": "",
+   "stage": 2
+  },
+  "cusb003": {
+   "name": "公共管理概要",
+   "note": "",
+   "stage": 2
+  },
+  "cusb004": {
+   "name": "行政學概要",
+   "note": "",
+   "stage": 2
+  },
+  "cusb005": {
+   "name": "法學知識",
+   "note": "法學知識（包括中華民國憲法、法學緒論）",
+   "stage": 2
+  },
+  "cusb006": {
+   "name": "行政法概要",
+   "note": "",
+   "stage": 2
+  },
+  "cusb007": {
+   "name": "地方自治概要",
+   "note": "",
+   "stage": 2
+  },
+  "cusb008": {
+   "name": "移民法規與戶籍法規概要",
+   "note": "",
+   "stage": 2
+  },
+  "cusb009": {
+   "name": "社會工作概要",
+   "note": "",
+   "stage": 2
+  },
+  "cusb010": {
+   "name": "衛生行政學概要",
+   "note": "",
+   "stage": 2
+  },
+  "cusb011": {
+   "name": "國文（稅務・財稅行政組）",
+   "note": "國文（作文、公文與測驗）",
+   "stage": 2
+  },
+  "cusb012": {
+   "name": "法學知識與英文",
+   "note": "法學知識與英文（包括中華民國憲法、法學緒論、英文）",
+   "stage": 2
+  },
+  "cusb013": {
+   "name": "民法概要",
+   "note": "",
+   "stage": 2
+  },
+  "cusb014": {
+   "name": "稅務法規概要",
+   "note": "",
+   "stage": 2
+  },
+  "cusb015": {
+   "name": "會計學概要",
+   "note": "",
+   "stage": 2
+  },
+  "cusb016": {
+   "name": "國文（關務；102～105 年）",
+   "note": "國文（作文、公文與測驗）",
+   "stage": 2
+  },
+  "cusb017": {
+   "name": "英文",
+   "note": "",
+   "stage": 2
+  },
+  "cusb018": {
+   "name": "經濟學概要（關務・一般行政組）",
+   "note": "",
+   "stage": 2
+  },
+  "cusb019": {
+   "name": "計算機概要（關務・資訊處理組）",
+   "note": "",
+   "stage": 2
+  },
+  "cusb020": {
+   "name": "財政學概要",
+   "note": "",
+   "stage": 2
+  },
+  "cusb021": {
+   "name": "審計學概要",
+   "note": "",
+   "stage": 2
+  },
+  "cusb022": {
+   "name": "政府會計概要",
+   "note": "",
+   "stage": 2
+  },
+  "cusb023": {
+   "name": "成本與管理會計概要",
+   "note": "",
+   "stage": 2
+  },
+  "cusb024": {
+   "name": "經濟學概要（身障・金融保險組）",
+   "note": "",
+   "stage": 2
+  },
+  "cusb025": {
+   "name": "計算機概要（身障・電子工程組）",
+   "note": "",
+   "stage": 2
+  },
+  "cusb026": {
+   "name": "計算機概要（身障・資訊處理組）",
+   "note": "",
+   "stage": 2
+  },
+  "cusb027": {
+   "name": "經濟學概要（身障・經建行政組）",
+   "note": "",
+   "stage": 2
+  },
+  "cusb028": {
+   "name": "有機化學概要",
+   "note": "",
+   "stage": 2
+  },
+  "cusb029": {
+   "name": "外國文（英文）",
+   "note": "外國文(英文)",
+   "stage": 2
+  },
+  "cusb030": {
+   "name": "外國文（日文兼試基礎英文）",
+   "note": "外國文(日文兼試基礎英文)",
+   "stage": 2
+  },
+  "cusb031": {
+   "name": "基礎能力測驗",
+   "note": "基礎能力測驗(作文、中華民國憲法及法學緒論)",
+   "stage": 2
+  },
+  "cusb032": {
+   "name": "民法總則、親屬與繼承編概要",
+   "note": "",
+   "stage": 2
+  },
+  "cusb033": {
+   "name": "國籍與戶政法規概要",
+   "note": "國籍與戶政法規概要（包括國籍法、戶籍法、姓名條例及涉外民事法律適用法）",
+   "stage": 2
+  },
+  "cusb034": {
+   "name": "社會政策與社會立法概要",
+   "note": "",
+   "stage": 2
+  },
+  "cusb035": {
+   "name": "民法物權編概要",
+   "note": "",
+   "stage": 2
+  },
+  "cusc001": {
+   "name": "國文",
+   "note": "國文(包括公文格式用語)",
+   "stage": 3
+  },
+  "cusc002": {
+   "name": "行政學大意",
+   "note": "",
+   "stage": 3
+  },
+  "cusc003": {
+   "name": "法學大意",
+   "note": "",
+   "stage": 3
+  },
+  "cusc004": {
+   "name": "人事行政大意",
+   "note": "",
+   "stage": 3
+  },
+  "cusc005": {
+   "name": "戶籍法規大意",
+   "note": "",
+   "stage": 3
+  },
+  "cusc006": {
+   "name": "教育學大意",
+   "note": "",
+   "stage": 3
+  },
+  "cusc007": {
+   "name": "教育法規大意",
+   "note": "",
+   "stage": 3
+  },
+  "cusc008": {
+   "name": "圖書館學大意",
+   "note": "",
+   "stage": 3
+  },
+  "cusc009": {
+   "name": "中文圖書分類編目大意",
+   "note": "",
+   "stage": 3
+  },
+  "cusc010": {
+   "name": "財政學大意",
+   "note": "",
+   "stage": 3
+  },
+  "cusc011": {
+   "name": "稅務法規大意",
+   "note": "",
+   "stage": 3
+  },
+  "cusc012": {
+   "name": "會計學大意",
+   "note": "",
+   "stage": 3
+  },
+  "cusc013": {
+   "name": "會計審計法規大意",
+   "note": "",
+   "stage": 3
+  },
+  "cusc014": {
+   "name": "民事訴訟法大意與刑事訴訟法大意",
+   "note": "",
+   "stage": 3
+  },
+  "cusc015": {
+   "name": "法院組織法大意",
+   "note": "法院組織法大意（包括法庭席位布置規則、法庭旁聽規則、臺灣高等法院以下各級法院或分院臨時開庭辦法、法庭錄音錄影及其利用保存辦法、法院便民禮民實施要點)",
+   "stage": 3
+  },
+  "cusc016": {
+   "name": "英文",
+   "note": "",
+   "stage": 3
+  },
+  "cusc017": {
+   "name": "航行當值大意",
+   "note": "",
+   "stage": 3
+  },
+  "cusc018": {
+   "name": "航海船藝大意",
+   "note": "",
+   "stage": 3
+  },
+  "cusc019": {
+   "name": "輪機當值大意",
+   "note": "",
+   "stage": 3
+  },
+  "cusc020": {
+   "name": "輪機工程大意",
+   "note": "輪機工程大意(包括柴油機大意與輔機大意)",
+   "stage": 3
+  },
+  "cusc021": {
+   "name": "計算機大意",
+   "note": "",
+   "stage": 3
+  },
+  "cusc022": {
+   "name": "地方自治大意",
+   "note": "",
+   "stage": 3
+  },
+  "cusc023": {
+   "name": "土地行政大意",
+   "note": "",
+   "stage": 3
+  },
+  "cusc024": {
+   "name": "土地法大意",
+   "note": "",
+   "stage": 3
+  },
+  "cusc025": {
+   "name": "社政法規大意",
+   "note": "",
+   "stage": 3
+  },
+  "cusc026": {
+   "name": "社會工作大意",
+   "note": "",
+   "stage": 3
+  },
+  "cusc027": {
+   "name": "經濟學大意",
+   "note": "",
+   "stage": 3
+  },
+  "cusc028": {
+   "name": "電子學大意",
+   "note": "",
+   "stage": 3
+  },
+  "cusc029": {
+   "name": "基本電學大意",
+   "note": "",
+   "stage": 3
   }
  }
 }
