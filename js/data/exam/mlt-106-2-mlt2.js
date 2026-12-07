@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是embryonic hemoglobin的分子結構？①α δ ②ζ2ε2 ③α2γ2 ④ζ2γ2 ⑤α2β2 ⑥α2ε22 2",
+   "q": "下列何者是embryonic hemoglobin的分子結構？①α₂δ₂ ②ζ₂ε₂ ③α₂γ₂ ④ζ₂γ₂ ⑤α₂β₂ ⑥α₂ε₂",
    "o": [
     "①②③",
     "②④⑥",
@@ -69,7 +69,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt2'] = {
     "③④⑤"
    ],
    "a": 1,
-   "exp": "✅ (B) 胚胎期血紅素（embryonic hemoglobin）包括 Hb Gower 1（ζ2ε2）、Hb Gower 2（α2ε2）及 Hb Portland（ζ2γ2），故正確組合為 ②④⑥。\n❌ (A) ①α δ 與 ③α2γ2 分別為 Hb A2 與 Hb F，屬胎兒/成人血紅素，非胚胎性。\n❌ (C) ①③⑤皆非胚胎期結構，⑤α2β2 為 Hb A。\n❌ (D) ③④⑤混入非胚胎性血紅素。\n📚 出處：Hoffman Hematology；血紅素發育階段，胚胎性 Hb（Gower、Portland）。"
+   "exp": "✅ (B) 胚胎期血紅素（embryonic hemoglobin）包括 Hb Gower 1（ζ2ε2）、Hb Gower 2（α2ε2）及 Hb Portland（ζ2γ2），故正確組合為 ②④⑥。\n❌ (A) ①α2δ2 與 ③α2γ2 分別為 Hb A2 與 Hb F，屬胎兒/成人血紅素，非胚胎性。\n❌ (C) ①③⑤皆非胚胎期結構，⑤α2β2 為 Hb A。\n❌ (D) ③④⑤混入非胚胎性血紅素。\n📚 出處：Hoffman Hematology；血紅素發育階段，胚胎性 Hb（Gower、Portland）。"
   },
   {
    "n": 5,

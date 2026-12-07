@@ -896,9 +896,9 @@ window.APP_EXAM_PAPERS['doc-102-2-med6'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "一位 59 歲糖尿病病人，其上臂腳踝血壓比（ankle-brachial index）為 0.48，被轉介至復健科做心肺測試，其結果最不可能是： & O₂ ）正常",
+   "q": "一位 59 歲糖尿病病人，其上臂腳踝血壓比（ankle-brachial index）為 0.48，被轉介至復健科做心肺測試，其結果最不可能是：",
    "o": [
-    "最大攝氧量（peak V",
+    "最大攝氧量（peak V̇O₂）正常",
     "血壓異常上升",
     "無氧閾值（anaerobic threshold）下降",
     "未達年齡預期最大心跳率（age-predicted maximal heart rate）"
