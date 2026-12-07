@@ -766,7 +766,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph3'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "承上題，於 elimination phase 進行外插時，於 Y 軸所得之截距，下列參數組合排列何者正確？（劑量：Ｄ0 ）A.B.C.D.",
+   "q": "承上題，於 elimination phase 進行外插時，於 Y 軸所得之截距，下列參數組合排列何者正確？（劑量：Ｄ0 ）",
    "o": [
     "",
     "",

@@ -35793,6 +35793,11 @@
  ],
  "vet-104-2-vet5": [
   {
+   "n": 5,
+   "reason": "依現行分類，(A) 鉤端螺旋體屬歸入 Leptospirales，(B) 大腸彎曲菌歸入 Campylobacterales。兩者皆符合「不屬於 Spirochaetales」，因此無法以 B 為唯一答案。[LPSN 鉤端螺旋體目分類](h",
+   "at": "2026-12-07"
+  },
+  {
    "n": 6,
    "reason": "D 豬丹毒符合題意，但 A 非洲豬瘟是否主要由軟蜱傳播取決於地區及傳播循環。題幹未限定情境，不能把「可由軟蜱傳播」等同於「主要由軟蜱傳播」。[WOAH 非洲豬瘟傳播途徑](https://www.woah.org/en/disease/af",
    "at": "2026-12-04"

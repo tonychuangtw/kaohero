@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['rai-111-1-raic016'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "如圖為變壓器交連金氧半場效電晶體（MOSFET）放大器，若電晶體 Q 的有效值汲極電流 I D ( rms ) = 1 A，RL = 10 Ω ，圈數比 n = 5 ；求 RL 上之輸出功率為多少瓦特？n：1 IoIDQ v1 v2 RL vovs+VDD",
+   "q": "如圖為變壓器交連金氧半場效電晶體（MOSFET）放大器，若電晶體 Q 的有效值汲極電流 I D ( rms ) = 1 A，RL = 10 Ω ，圈數比 n = 5 ；求 RL 上之輸出功率為多少瓦特？",
    "o": [
     "500",
     "250",

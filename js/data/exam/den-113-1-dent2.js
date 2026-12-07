@@ -611,7 +611,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent2'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列那些是與牙齒有化學鍵結的單體？ MDP（10-methacryloyloxydecyl dihydrogen phosphate） GPDM（glycerol phosphate dimethacrylate） DDCDMA（dimer dicarbamate dimethacrylate） 4-META（4-methacryloyloxyethyl trimetellitic acid）A.B.C.D.",
+   "q": "下列那些是與牙齒有化學鍵結的單體？ MDP（10-methacryloyloxydecyl dihydrogen phosphate） GPDM（glycerol phosphate dimethacrylate） DDCDMA（dimer dicarbamate dimethacrylate） 4-META（4-methacryloyloxyethyl trimetellitic acid）",
    "o": [
     "",
     "",

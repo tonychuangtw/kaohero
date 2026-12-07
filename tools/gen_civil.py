@@ -381,6 +381,8 @@ def main():
                 item['needfig'] = True; item['fig'] = fn
                 # 題幹本身有還原不了的符號時就不要留下豆腐，直接請人看圖
                 item['q'] = ('' if PUA.search(q['q'] or '') else q['q']) or '（本題題幹與選項都在圖上，請見下圖作答）'
+                # 圖是整題裁切，「？」後面黏到的圖中標示與 A. B. C. D. 不留
+                item['q'] = re.sub(r'([？?])[^一-鿿？?｜]*A\.\s*B\.[^一-鿿？?]*$', r'\1', item['q'])
                 item['o'] = [''] * len(item['o'] or [1, 2, 3, 4])
                 figs.append([qp, n, os.path.join('outimg', os.path.basename(fn)), fn])
             acc, a0 = corr.get(n), ans.get(n, '#')
