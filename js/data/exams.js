@@ -22018,7 +22018,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療基礎學",
   "label": "115 年第一次　物理治療基礎學",
   "n": 80,
-  "exp": 77,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -22228,7 +22228,7 @@ window.APP_EXAMS = [
   "subjName": "神經疾病物理治療學",
   "label": "114 年第一次　神經疾病物理治療學",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -22256,7 +22256,7 @@ window.APP_EXAMS = [
   "subjName": "心肺疾病與小兒疾病物理治療學",
   "label": "114 年第一次　心肺疾病與小兒疾病物理治療學",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -22284,7 +22284,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療學概論",
   "label": "114 年第二次　物理治療學概論",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -22326,7 +22326,7 @@ window.APP_EXAMS = [
   "subjName": "骨科疾病物理治療學",
   "label": "114 年第二次　骨科疾病物理治療學",
   "n": 80,
-  "exp": 77,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -22508,7 +22508,7 @@ window.APP_EXAMS = [
   "subjName": "心肺疾病與小兒疾病物理治療學",
   "label": "113 年第二次　心肺疾病與小兒疾病物理治療學",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -22704,7 +22704,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療學概論",
   "label": "111 年第一次　物理治療學概論",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -22760,7 +22760,7 @@ window.APP_EXAMS = [
   "subjName": "心肺疾病與小兒疾病物理治療學",
   "label": "111 年第一次　心肺疾病與小兒疾病物理治療學",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -22774,7 +22774,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療基礎學",
   "label": "111 年第二次　物理治療基礎學",
   "n": 80,
-  "exp": 77,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -22788,7 +22788,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療學概論",
   "label": "111 年第二次　物理治療學概論",
   "n": 80,
-  "exp": 77,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -22886,7 +22886,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "110 年第一次　物理治療技術學",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -22914,7 +22914,7 @@ window.APP_EXAMS = [
   "subjName": "骨科疾病物理治療學",
   "label": "110 年第一次　骨科疾病物理治療學",
   "n": 80,
-  "exp": 77,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -23040,7 +23040,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療學概論",
   "label": "109 年第一次　物理治療學概論",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -23096,7 +23096,7 @@ window.APP_EXAMS = [
   "subjName": "心肺疾病與小兒疾病物理治療學",
   "label": "109 年第一次　心肺疾病與小兒疾病物理治療學",
   "n": 80,
-  "exp": 77,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -23124,7 +23124,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療學概論",
   "label": "109 年第二次　物理治療學概論",
   "n": 80,
-  "exp": 77,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -23320,7 +23320,7 @@ window.APP_EXAMS = [
   "subjName": "神經疾病物理治療學",
   "label": "108 年第二次　神經疾病物理治療學",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -23474,7 +23474,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "107 年第二次　物理治療技術學",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -23516,7 +23516,7 @@ window.APP_EXAMS = [
   "subjName": "心肺疾病與小兒疾病物理治療學",
   "label": "107 年第二次　心肺疾病與小兒疾病物理治療學",
   "n": 80,
-  "exp": 76,
+  "exp": 77,
   "mins": 60
  },
  {
@@ -72502,7 +72502,7 @@ window.APP_EXAMS = [
   "subjName": "國文",
   "label": "103 年第一次　國文",
   "n": 20,
-  "exp": 18,
+  "exp": 20,
   "mins": 60
  },
  {
@@ -72642,7 +72642,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作管理",
   "label": "102 年第一次　社會工作管理",
   "n": 40,
-  "exp": 38,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -72726,7 +72726,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作管理",
   "label": "102 年第二次　社會工作管理",
   "n": 40,
-  "exp": 34,
+  "exp": 35,
   "mins": 120
  },
  {
@@ -73272,7 +73272,7 @@ window.APP_EXAMS = [
   "subjName": "土地法與土地相關稅法概要",
   "label": "106 年　不動產經紀人　土地法與土地相關稅法概要",
   "n": 40,
-  "exp": 34,
+  "exp": 38,
   "mins": 120
  },
  {
@@ -73524,7 +73524,7 @@ window.APP_EXAMS = [
   "subjName": "國文",
   "label": "103 年　不動產經紀人　國文",
   "n": 20,
-  "exp": 18,
+  "exp": 20,
   "mins": 60
  },
  {
@@ -73594,7 +73594,7 @@ window.APP_EXAMS = [
   "subjName": "國文",
   "label": "102 年　不動產經紀人　國文",
   "n": 20,
-  "exp": 16,
+  "exp": 20,
   "mins": 60
  },
  {
