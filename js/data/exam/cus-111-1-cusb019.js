@@ -26,7 +26,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "3 GHz",
     "6 GHz"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 時脈頻率＝每秒指令數×CPI＝300×10⁶×2＝600×10⁶ Hz＝600 MHz。\n❌ (A) 300 MHz 是把每個指令當成只需 1 個週期（CPI＝1），漏乘了 CPI＝2。\n❌ (C) 3 GHz 若要得到 300 MIPS，CPI 必須是 3000÷300＝10，與題目不符。\n❌ (D) 6 GHz 對應的 CPI 是 6000÷300＝20，是把數量級多算了 10 倍。\n📚 出處：Patterson & Hennessy《Computer Organization and Design》第 1 章 Computer Abstractions and Technology（MIPS＝時脈頻率÷(CPI×10⁶)）"
   },
   {
    "n": 2,
@@ -39,7 +40,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "過多的快取錯失（cache misses）",
     "過大的主記憶體容量"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 主記憶體容量大並不會讓管道停滯；容量充足反而可減少分頁錯誤，因此不是影響效能的主因。\n❌ (A) 除法、浮點運算等長延遲指令會讓後面相依的指令等待結果，是造成停滯的原因。\n❌ (B) 分支預測錯誤時，已擷取進管道的指令必須清除重來；管道越深，損失的週期越多。\n❌ (C) 快取錯失時須到下一層快取或主記憶體取資料，等待可達數十到數百個週期，容易造成停滯。\n📚 出處：Patterson & Hennessy《Computer Organization and Design》第 4 章 The Processor（管道化危障、多重派發與 Core i7 管道效能）"
   },
   {
    "n": 3,
@@ -52,7 +54,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "雙核心 CPU 是利用平行運算的概念來提高效能",
     "雙核心 CPU 就是指加入了 Hyper-Threading 技術的 CPU"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 雙核心是在一顆處理器中放入兩個獨立的運算核心，可同時執行不同的執行緒或程序，以平行運算提高整體效能。\n❌ (A) 32 或 64 位元指的是暫存器與資料處理的寬度，和核心數無關，兩個 32 位元核心不會變成 64 位元 CPU。\n❌ (B) 時脈是每個核心的運作頻率，不會因核心數加倍而相加；兩個 2 GHz 核心仍是 2 GHz。\n❌ (D) Hyper-Threading 是讓一個實體核心模擬成兩個邏輯處理器，共用執行單元；雙核心則是真正有兩個實體核心。\n📚 出處：Patterson & Hennessy《Computer Organization and Design》第 6 章 Parallel Processors from Client to Cloud（多核心與硬體多執行緒）"
   },
   {
    "n": 4,
@@ -65,7 +68,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "10⁶",
     "1.25×10⁸"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 1 Gbps＝每秒 10⁹ 位元，1 位元組＝8 位元，故每秒傳輸 10⁹÷8＝1.25×10⁸ 位元組（約 125 MB）。\n❌ (A) 10⁹ 是每秒的位元（bit）數，還沒有除以 8 換算成位元組。\n❌ (B) 1.25×10⁶ 位元組是 10 Mbps 網路每秒的傳輸量，比 1 Gbps 少了 100 倍。\n❌ (C) 10⁶ 位元組只相當於 8 Mbps，數量級與單位換算都不對。\n📚 出處：Forouzan《Data Communications and Networking》第 3 章 Data and Signals（位元率 bps 與位元組的換算）"
   },
   {
    "n": 5,
@@ -78,7 +82,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "boot.ini",
     "CONFIG.SYS"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 開機時主記憶體尚無內容，CPU 會從固定位址讀取第一條指令，該位址對應到非揮發性的 ROM BIOS，由它進行自我測試並載入作業系統。\n❌ (B) CPU 是執行指令的元件，本身並不長期存放開機程式，必須到 ROM 取得指令。\n❌ (C) boot.ini 是舊版 Windows（NT／XP）的開機選單設定檔，存在硬碟中，要等開機載入程式執行後才會讀取。\n❌ (D) CONFIG.SYS 是 DOS 的系統組態檔，在作業系統核心載入後才讀取，不是第一條指令的來源。\n📚 出處：Silberschatz《Operating System Concepts》Operating-System Structures 章（System Boot 系統啟動與 BIOS 韌體）"
   },
   {
    "n": 6,
@@ -91,7 +96,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "NAND Flash 有較高的位元密度",
     "NAND Flash 可對任意單獨位址隨機讀寫"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 此敘述錯誤。NAND Flash 以頁（page）為單位讀寫、以區塊（block）為單位抹除，無法對任意單獨位址隨機存取。\n❌ (A) 敘述正確。NOR Flash 具有完整的位址線與資料線，可對個別位址隨機存取（改寫已寫入的資料前仍須先抹除區塊）。\n❌ (B) 敘述正確。NOR Flash 可隨機讀取，程式能直接在晶片內執行（XIP），故常用來存放韌體與開機程式碼。\n❌ (C) 敘述正確。NAND Flash 的記憶單元串接，所需接點少、單元面積小，位元密度較高，適合大量資料儲存。\n📚 出處：Patterson & Hennessy《Computer Organization and Design》第 5 章 Large and Fast: Exploiting Memory Hierarchy（Flash Memory：NOR 與 NAND 的比較）"
   },
   {
    "n": 7,
@@ -104,7 +110,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "如果是開機磁碟，在磁碟置換區域擺入啟動程式",
     "找到無法讀寫的壞區塊，將它記錄到檔案配置表格，以避免再使用到"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 此敘述錯誤。啟動程式應放在磁碟的啟動區塊（boot block／啟動磁區），而不是置換區域；置換區域（swap space）是供虛擬記憶體暫存分頁之用。\n❌ (A) 敘述正確。邏輯格式化會建立檔案系統，包含初始的空目錄（根目錄）結構。\n❌ (B) 敘述正確。格式化會建立檔案配置表（如 FAT）或可用空間記錄，標示哪些空間尚未使用。\n❌ (D) 敘述正確。格式化時可掃描壞區塊並在配置表中註記，日後配置檔案時便會略過。\n📚 出處：Silberschatz《Operating System Concepts》Mass-Storage Structure 章（磁碟格式化、啟動區塊、壞區塊與置換空間管理）"
   },
   {
    "n": 8,
@@ -117,7 +124,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "減少快閃記憶體操作時的功耗",
     "藉此修復由硬體造成的資料錯誤"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 快閃記憶體每個區塊的抹除／寫入次數有限，耗損均攤把寫入平均分散到各區塊，避免少數區塊因反覆寫入而提早損壞。\n❌ (A) 耗損均攤需要重新映射甚至搬移資料，反而可能帶來額外寫入，目的不是提高寫入效率。\n❌ (C) 它並不會降低讀寫所需的電力，搬移資料還可能增加操作，與省電無關。\n❌ (D) 修正硬體造成的資料錯誤要靠錯誤更正碼（ECC），耗損均攤只能延緩損壞，不能修復資料。\n📚 出處：Patterson & Hennessy《Computer Organization and Design》第 5 章 Large and Fast: Exploiting Memory Hierarchy（Flash Memory 的 wear leveling）"
   },
   {
    "n": 9,
@@ -143,7 +151,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "硬碟容量",
     "CPU 品牌"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) CPU 執行時間＝指令數×CPI×時脈週期時間，硬碟容量大小不在式中，對執行時間的影響最小。\n❌ (A) 演算法決定要執行多少指令，也會影響所用指令的種類，進而改變指令數與 CPI。\n❌ (B) 編譯器決定高階程式如何翻成機器指令，會影響指令數與各類指令的比例，因此影響 CPI。\n❌ (D) 不同品牌的 CPU 在指令集、微架構與時脈上可能不同，CPI 和週期時間也會跟著改變。\n📚 出處：Patterson & Hennessy《Computer Organization and Design》第 1 章 Computer Abstractions and Technology（CPU 效能公式與影響因素）"
   },
   {
    "n": 11,
@@ -169,7 +178,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "Value 1>Value 2>Value 3",
     "Value 1>Value 3>Value 2"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 1111 以無號數解讀為 8＋4＋2＋1＝15；以符號大小解讀，首位 1 為負、大小 111＝7，得 −7；以 2 補數解讀為 −8＋4＋2＋1＝−1。故 15＞−1＞−7，即 Value 1＞Value 3＞Value 2。\n❌ (A) 位元內容雖相同，但三種系統的解讀方式不同，數值分別為 15、−7、−1，並不相等。\n❌ (B) Value 2 是 −7、Value 3 是 −1，兩者不相等。\n❌ (C) −7 小於 −1，所以 Value 2 應小於 Value 3，此選項把兩者大小顛倒了。\n📚 出處：Forouzan《Foundations of Computer Science》第 3 章 Data Storage（無號數、符號大小與 2 補數表示法）"
   },
   {
    "n": 13,
@@ -182,7 +192,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "00AC",
     "0AC0"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 2572÷16＝160 餘 12（C），160÷16＝10 餘 0，10 為 A，由下往上得 A0C，補滿四位為 0A0C。驗算：10×256＋0×16＋12＝2572。\n❌ (A) A00C＝10×4096＋12＝40972，A 的位置高了一位。\n❌ (C) 00AC＝10×16＋12＝172，漏掉中間的 0，使 A 的權重由 256 變成 16。\n❌ (D) 0AC0＝10×256＋12×16＝2752，把 C 放到十六位、0 放到個位，順序錯置。\n📚 出處：Forouzan《Foundations of Computer Science》第 2 章 Number Systems（十進位轉十六進位的連除取餘法）"
   },
   {
    "n": 14,
@@ -195,7 +206,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "00011011",
     "00011110"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 兩數最高位都是 0，皆為正數：00010010＝18、00001100＝12，相加為 30＝16＋8＋4＋2，即 00011110，沒有溢位。\n❌ (A) 00000001＝1，與 18＋12＝30 不符。\n❌ (B) 00000010＝2，遺漏了 16、8、4 這幾個位元的和。\n❌ (C) 00011011＝27，最低位為 1，但兩個加數的最低位都是 0，和的最低位不可能是 1。\n📚 出處：Forouzan《Foundations of Computer Science》第 4 章 Operations on Data（2 補數整數加法）"
   },
   {
    "n": 15,
@@ -208,7 +220,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "4D2.3125",
     "4D2.8"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 整數部分：1234÷16＝77 餘 2，77÷16＝4 餘 13（D），得 4D2；小數部分：0.5×16＝8，得 .8。合併為 4D2.8。\n❌ (A) 整數 4C2＝4×256＋12×16＋2＝1218，不是 1234；小數 .3125 也不等於 0.5。\n❌ (B) 小數 .8 正確，但整數 4C2 等於 1218，比 1234 少 16。\n❌ (C) 整數 4D2 正確，但十六進位的 .3125 約為 3/16＋1/256＋…≈0.19，不是 0.5。\n📚 出處：Forouzan《Foundations of Computer Science》第 2 章 Number Systems（整數連除取餘、小數連乘取整）"
   },
   {
    "n": 16,
@@ -221,7 +234,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "spatial redundancy 指的是因同畫面相鄰的點之間可能具極高的相關性，進而可以減少壓縮計算量",
     "spatial redundancy 經過一連串的轉換方式對畫面數值進行量化，捨棄高頻訊號，保留低頻訊號"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 此敘述錯誤。消除時間冗餘時，除了以前面的畫面預測（P 畫面），也可同時參考後面的畫面做雙向預測（B 畫面），並非無法以後一個畫面當參考。\n❌ (A) 敘述正確。相鄰畫面內容通常相近，只需記錄移動向量與預測誤差，即可大幅減少資料量。\n❌ (C) 敘述大致正確。空間冗餘指同一畫面內相鄰像素高度相關，可利用此特性減少需要處理與編碼的資料。\n❌ (D) 敘述正確。空間冗餘的處理常以 DCT 轉到頻率域再量化，人眼較不敏感的高頻成分被捨棄，保留低頻成分。\n📚 出處：Forouzan《Data Communications and Networking》Multimedia 章（MPEG 視訊壓縮：空間壓縮、時間壓縮與 I／P／B 畫面）"
   },
   {
    "n": 17,
@@ -234,7 +248,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "進行資料存取的安全性控管",
     "進行資料的格式設計"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 資料要有哪些欄位、採用何種格式，是資料庫設計者依需求規劃的工作；DBMS 只提供定義工具並依定義管理資料，不負責替使用者設計格式。\n❌ (A) 多人同時存取同一筆資料時，DBMS 以鎖定、交易等並行控制機制確保結果正確，是其主要功能。\n❌ (B) 同一筆資料重複儲存時容易出現不一致，DBMS 須控制冗餘並維持一致性。\n❌ (C) DBMS 透過帳號、權限與視界等機制控管誰能存取哪些資料，屬於安全性管理功能。\n📚 出處：Silberschatz《Database System Concepts》第 1 章 Introduction（資料庫系統的目的：一致性、並行存取與安全性）"
   },
   {
    "n": 18,
@@ -262,7 +277,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "A=1, B=1, C=1"
    ],
    "a": 3,
-   "fig": "img/q/111050_144_1412_19.webp"
+   "fig": "img/q/111050_144_1412_19.webp",
+   "exp": "✅ (D) 由圖可知 A 經反相器、B 與 C 經 XOR 閘，兩者再進入 OR 閘，故 X＝A'＋(B⊕C)。A=1、B=1、C=1 時，A'＝0、1⊕1＝0，X＝0，所以輸出為 1 時不可能是此組輸入。\n❌ (A) A=0 使 A'＝1，OR 閘只要一個輸入為 1 即輸出 1，故 X＝1，有可能。\n❌ (B) A=0 使 A'＝1，且 B⊕C＝1⊕0＝1，X＝1，有可能。\n❌ (C) A=1 使 A'＝0，但 B⊕C＝0⊕1＝1，X＝0＋1＝1，有可能。\n📚 出處：Mano《Digital Design》第 2 章 Boolean Algebra and Logic Gates（NOT、XOR、OR 閘的真值表與電路分析）"
   },
   {
    "n": 20,
@@ -275,7 +291,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "3",
     "4"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 每次合併最小的兩個：b(8)＋a(11)＝19；f(13)＋c(15)＝28；19＋d(23)＝42；28＋e(30)＝58；42＋58＝100。d 位在 42 之下、42 位在根節點之下，深度為 2，故編碼長 2 位元。\n❌ (A) 長度 1 表示 d 直接接在根節點下，但根的兩個子節點是 42 與 58，都是合併而成的節點。\n❌ (C) 長度 3 的是出現頻率較低的 a、b、c、f，它們比 d 多合併一次。\n❌ (D) 這棵霍夫曼樹最深只有 3 層，沒有任何字元的編碼長達 4 位元。\n📚 出處：Cormen 等《Introduction to Algorithms》Greedy Algorithms 章（Huffman codes 霍夫曼編碼）"
   },
   {
    "n": 21,
@@ -288,7 +305,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "不會產生記憶體碎片（fragmentation）",
     "對於固定大小的物件可快速為其配置記憶體空間"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 此敘述錯誤。slab 分配是用來配置核心本身的資料結構（如行程描述子、檔案物件、號誌）所需的記憶體；應用程式的記憶體是以分頁方式配置，並非由 slab 直接提供。\n❌ (B) 敘述正確。slab 依其中物件的使用情形分為全滿、全空與部分使用，配置時優先使用部分使用的 slab。\n❌ (C) 敘述正確。每個快取對應一種核心物件，slab 切成剛好等於物件大小的區塊，教科書將不因碎片而浪費記憶體列為其優點。\n❌ (D) 敘述正確。物件事先建立在快取中，需要時直接取用、釋放後標為可用，配置速度快。\n📚 出處：Silberschatz《Operating System Concepts》Virtual Memory 章（Allocating Kernel Memory：Slab Allocation）"
   },
   {
    "n": 22,
@@ -301,7 +319,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "提供一個大定址空間的虛擬記憶空間",
     "程式不用全部放入主記憶體內便可以執行"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 分頁法以固定大小的頁框配置，程式最後一頁通常用不滿，剩餘空間便形成內部碎裂，因此「消除內部支離破碎」不是它的優點。\n❌ (A) 任何空閒頁框都可配置給任一頁，不要求連續空間，所以能消除外部碎裂，是優點。\n❌ (C) 邏輯位址與實體位址分離後，程式可使用比實體記憶體更大的虛擬位址空間，是優點。\n❌ (D) 配合需求分頁，只需載入目前用到的頁即可執行，其餘留在磁碟，是優點。\n📚 出處：Silberschatz《Operating System Concepts》Main Memory 章（Paging 分頁與內部／外部碎裂）及 Virtual Memory 章（需求分頁）"
   },
   {
    "n": 23,
@@ -314,7 +333,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "排程（scheduling）",
     "等待（waiting）"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 程序的五個基本狀態為建立、就緒、執行、等待與結束。執行中的程序若需等候 I／O 完成或某事件發生，就進入等待狀態，事件完成後再回到就緒。\n❌ (A) 忙碌通常用來描述 CPU 或裝置正在使用中，不是程序的狀態名稱。\n❌ (B) 恢復是讓暫停的程序繼續執行的動作，不屬於五個基本狀態。\n❌ (C) 排程是作業系統從就緒佇列挑選程序交給 CPU 的工作，是動作而非狀態。\n📚 出處：Silberschatz《Operating System Concepts》第 3 章 Processes（Process State 程序狀態圖）"
   },
   {
    "n": 24,
@@ -327,7 +347,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "當單倍精準數之符號位元為 0，指數位元為 10000011，尾數位元為 00000000000000000000001 時，其代表之數字為 2⁻⁵",
     "雙倍精準數之指數範圍為-1022 至+1023"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 此敘述錯誤。指數位元 10000011＝131，減去偏移值 127 得 4；尾數最末位為 1 代表 2⁻²³，故數值為 (1＋2⁻²³)×2⁴，略大於 16，不是 2⁻⁵。\n❌ (A) 敘述正確。雙倍精準數共 64 位元：符號 1 位元、指數 11 位元、尾數 52 位元。\n❌ (B) 就正規化數而言正確。最小指數欄位為 1，實際指數 1−127＝−126，尾數全 0 時為 1.0×2⁻¹²⁶（非正規化數可更小，本題不採該範圍）。\n❌ (D) 敘述正確。雙倍精準數偏移值為 1023，正規化數的指數欄位 1 至 2046 對應 −1022 至 +1023。\n📚 出處：Patterson & Hennessy《Computer Organization and Design》第 3 章 Arithmetic for Computers（IEEE 754 浮點數表示法）"
   },
   {
    "n": 25,
@@ -340,7 +361,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "物件的存取清單（access lists for objects）",
     "領域的能力清單（capability lists for domains）"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 反轉式分頁表是記憶體管理的資料結構，以實體頁框為索引記錄所屬的程序與頁碼，用來縮小分頁表，與存取權限矩陣的實作無關。\n❌ (A) 全域表格把矩陣存成一組組〈領域, 物件, 權限集合〉，是最簡單的實作方式，缺點是表格很大。\n❌ (C) 物件的存取清單是把矩陣按行（column）儲存，每個物件記錄哪些領域有哪些權限。\n❌ (D) 領域的能力清單是把矩陣按列（row）儲存，每個領域記錄可對哪些物件做哪些操作。\n📚 出處：Silberschatz《Operating System Concepts》Protection 章（Implementation of the Access Matrix 存取矩陣的實作）"
   },
   {
    "n": 26,
@@ -353,7 +375,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "平行系統（parallel systems）",
     "分時系統（time-sharing systems）"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 分時系統把 CPU 時間切成很短的時間片段，輪流分給各使用者的程序，因切換非常快速，每個人都覺得電腦持續在為自己運算。\n❌ (A) 分散式系統是由多部以網路連接的電腦合作完成工作，題目只有一部單 CPU 電腦。\n❌ (B) 管理系統泛指管理資料或資源的軟體，並不是讓多人共用 CPU 的技術。\n❌ (C) 平行系統需要多個處理器同時運算，題目僅有一個中央處理器，無法真正平行執行。\n📚 出處：Silberschatz《Operating System Concepts》第 1 章 Introduction（Multiprogramming and Multitasking 多工與分時系統）"
   },
   {
    "n": 27,
@@ -366,7 +389,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "不適用於分時系統",
     "有最小的平均等待時間"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 此敘述錯誤。先到先服務若讓長工作排在前面，後面的短工作都得久等（護送效應），平均等待時間往往偏長；能使平均等待時間最小的是最短工作優先（SJF）。\n❌ (A) 敘述正確。程序取得 CPU 後會一直執行到結束或等待 I／O，不會被強制奪走，屬不可奪取。\n❌ (B) 敘述正確。使用者的短暫操作可能要等前面的長工作做完，回應時間過長，不適合交談。\n❌ (C) 敘述正確。分時系統要求每位使用者定期分到 CPU，先到先服務無法做到，應採循環排程。\n📚 出處：Silberschatz《Operating System Concepts》第 5 章 CPU Scheduling（First-Come, First-Served Scheduling 與護送效應）"
   },
   {
    "n": 28,
@@ -379,7 +403,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "100100",
     "101010"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) XOR 逐位元運算，相同得 0、相異得 1。110101⊕001010＝111111，再 111111⊕011011＝100100（與全 1 做 XOR 等於取補數）。\n❌ (A) 010101 的最左位為 0，但該位應為 1⊕0⊕0＝1，不符。\n❌ (B) 011011 只是第三個運算元本身；要得到它，前兩數的 XOR 必須是 000000，但實際是 111111。\n❌ (D) 101010 的左起第三位為 1，但該位應為 0⊕1⊕1＝0，不符。\n📚 出處：Forouzan《Foundations of Computer Science》第 4 章 Operations on Data（位元層級的 XOR 邏輯運算）"
   },
   {
    "n": 29,
@@ -392,7 +417,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "RAID 5 最少需要 3 個硬碟，只有 1 個硬碟異常時，檔案資料仍不會遺失",
     "RAID 6 最少需要 6 個硬碟，即使 3 個硬碟同時發生異常，檔案資料仍不會遺失"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 此敘述錯誤。RAID 6 使用兩組獨立的同位資訊，最少只需 4 個硬碟，且最多容許 2 個硬碟同時故障；3 個同時故障時資料就會遺失。\n❌ (A) 敘述正確。RAID 0 只把資料分散存放，沒有任何備援，任一硬碟故障都會造成檔案資料遺失。\n❌ (B) 敘述正確。RAID 1 為鏡像，各硬碟內容相同，只要還有 1 個正常就能讀到完整資料。\n❌ (C) 敘述正確。RAID 5 把同位資訊分散於各硬碟，最少需 3 個，單一硬碟故障時可由其餘硬碟算回資料。\n📚 出處：Silberschatz《Operating System Concepts》Mass-Storage Structure 章（RAID Structure：RAID 等級與容錯能力）"
   },
   {
    "n": 30,
@@ -405,7 +431,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "不可切分的讀取並設定指令（atomic test-and-set）",
     "檢查溢位旗標的指令（check overflow flag）"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) test-and-set 在一個不可分割的動作內讀出鎖的舊值並設為 1，其他程序無法插入其間，因此能保證只有一個程序搶到鎖，是實作互斥鎖的硬體基礎。\n❌ (A) 乘累加指令用來計算 a＋b×c，常見於訊號處理與矩陣運算，與資源保護無關。\n❌ (B) 關閉中斷只能避免單一處理器上的切換，無法阻止其他處理器存取共享資源，且其主要功能是中斷控制，並非專為鎖而設計。\n❌ (D) 檢查溢位旗標是判斷算術結果是否超出表示範圍，不能提供互斥。\n📚 出處：Silberschatz《Operating System Concepts》第 6 章 Synchronization Tools（Hardware Support for Synchronization：test_and_set 指令）"
   },
   {
    "n": 31,
@@ -418,7 +445,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "掃毒軟體",
     "資料庫軟體"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 防火牆設在內部網路與外部網際網路的交界，依規則檢查進出的封包或連線，放行合法流量並阻擋未經許可的外來存取。\n❌ (A) 瀏覽器是用來瀏覽網頁的用戶端程式，不負責過濾網路流量。\n❌ (C) 掃毒軟體主要安裝在個別主機上，偵測與清除惡意程式，不是部署在兩個網路之間的關卡。\n❌ (D) 資料庫軟體用來儲存、查詢與管理資料，沒有阻擋外部網路攻擊的功能。\n📚 出處：Stallings《Cryptography and Network Security》Firewalls 章（防火牆的特性與部署位置）"
   },
   {
    "n": 32,
@@ -431,7 +459,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "若每個像素使用 24 個位元來編碼，則可產生約一千六百萬種顏色組合",
     "若使用（R,G,B）表示一個顏色，可透過計算 Euclidean 距離來評估顏色的相似程度，距離越近表示顏色一定會越接近"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 此敘述錯誤。RGB 空間並非感知均勻的色彩空間，數值上的 Euclidean 距離近，人眼看來不一定較相似；要評估視覺色差通常會轉到 CIELAB 等較均勻的空間。\n❌ (A) 敘述正確。光的三原色為加法混色，等量紅綠藍光相加得到白（灰階）光，量越大越亮。\n❌ (B) 敘述正確。人眼有三種錐狀細胞，分別對偏紅、綠、藍波段的光較敏感，因此選用紅綠藍為三原色。\n❌ (C) 敘述正確。24 位元可表示 2²⁴＝16,777,216 種組合，約一千六百多萬色。\n📚 出處：Gonzalez & Woods《Digital Image Processing》Color Image Processing 章（RGB 色彩模型與 CIELAB 感知均勻色彩空間）"
   },
   {
    "n": 33,
@@ -444,7 +473,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "6 dB",
     "8 dB"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 每增加 1 位元，量化階數加倍、量化誤差振幅減半，訊雜比增加 20log₁₀2≈6.02 dB，最接近 6 dB。常用公式為 SNR≈6.02n＋1.76 dB。\n❌ (A) 2 dB 遠低於誤差振幅減半所帶來的 6.02 dB 增量。\n❌ (B) 4 dB 只相當於振幅比約 1.58 倍，不是加 1 位元所得的 2 倍。\n❌ (D) 8 dB 相當於振幅比約 2.5 倍，超過加 1 位元所能帶來的改善。\n📚 出處：Forouzan《Data Communications and Networking》第 4 章 Digital Transmission（PCM 量化誤差：SNR＝6.02n＋1.76 dB）"
   },
   {
    "n": 34,
@@ -457,7 +487,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "16 MB",
     "26 MB"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 4×6 英吋、600 ppi 的像素數為 (4×600)×(6×600)＝2400×3600＝8,640,000；全彩每像素 24 位元＝3 位元組，共 25,920,000 位元組，約 26 MB。\n❌ (A) 1.7 MB 約為 150 ppi 全彩影像的大小（600×900×3≈1.62 MB），解析度不符。\n❌ (B) 6.5 MB 是 300 ppi 時的大小（1200×1800×3≈6.48 MB）；解析度加倍，像素數應變 4 倍。\n❌ (C) 16 MB 平均每像素不到 2 位元組，不足以存放全彩所需的 3 位元組。\n📚 出處：Forouzan《Foundations of Computer Science》第 3 章 Data Storage（影像儲存：解析度與色彩深度）"
   },
   {
    "n": 35,
@@ -470,7 +501,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "閃光補償",
     "曝光補償"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 紅眼是瞳孔放大時，閃光照到眼底血管反射造成的。防紅眼功能先以微弱閃光讓瞳孔收縮，再以正式的高亮度閃光拍攝，可減少紅光反射。\n❌ (A) 夜間攝影主要靠延長曝光時間或提高感光度取得足夠光線，特徵不是先微閃再強閃。\n❌ (C) 閃光補償是調整閃光燈輸出的強弱，讓主體更亮或更暗，不是為了多閃一次。\n❌ (D) 曝光補償是在相機測光結果上增減曝光量（EV 值），與閃光次數無關。\n📚 出處：數位攝影概論—閃光燈攝影章節（防紅眼預閃功能與紅眼成因）"
   },
   {
    "n": 36,
@@ -483,7 +515,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "120 ms",
     "140 ms"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 設四個工作皆於時間 0 到達，排程為 P1(0–20)、P2(20–60)、P3(60–100)、P4(100–140)、P2(140–160)、P4(160–200)。完成時間依序為 P1＝20、P2＝160、P3＝100、P4＝200，平均＝(20＋160＋100＋200)÷4＝120 ms。\n❌ (A) 100 ms 是最短工作優先的結果：(20＋60＋120＋200)÷4＝100，不是循環排程。\n❌ (B) 105 ms 是先到先服務的結果：(20＋80＋120＋200)÷4＝105，沒有考慮 40 ms 的時間量。\n❌ (D) 140 ms 需要完成時間總和為 560 ms，但實際總和只有 480 ms。\n📚 出處：Silberschatz《Operating System Concepts》第 5 章 CPU Scheduling（Round-Robin Scheduling 與 turnaround time）"
   },
   {
    "n": 37,
@@ -496,7 +529,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "HDMI",
     "VGA"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) VGA 以類比訊號傳送紅綠藍影像，數位畫面須先經數位類比轉換才能輸出，因此不是數位視訊介面。\n❌ (A) DisplayPort 是 VESA 制定的數位介面，以封包方式傳送影像，也可同時傳送聲音。\n❌ (B) DVI 意為數位視訊介面（Digital Visual Interface），主要設計用來傳送數位影像（部分接頭另相容類比訊號）。\n❌ (C) HDMI 是高畫質多媒體介面，以數位方式在同一條線上傳送影像與聲音。\n📚 出處：計算機概論—電腦硬體與周邊設備章節（視訊介面：VGA 類比與 DVI、HDMI、DisplayPort 數位之比較）"
   },
   {
    "n": 38,
@@ -509,7 +543,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "5×2²⁰ 位元（bits）",
     "5×2³⁰ 位元（bits）"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 檔案大小單位 GB 中的大寫 B 代表位元組，G 在電腦儲存上約為 2³⁰（約 10⁹），故 5 GB≈5×2³⁰ 位元組。\n❌ (A) 2²⁰ 是 M（百萬），5×2²⁰ 位元組為 5 MB，比 5 GB 小 1024 倍。\n❌ (C) 5×2²⁰ 位元是 5 Mb，前綴與單位都不對。\n❌ (D) 5×2³⁰ 位元是 5 Gb（小寫 b），只有 5 GB 的八分之一。\n📚 出處：計算機概論—資料表示與儲存單位章節（KB、MB、GB 與位元／位元組換算）"
   },
   {
    "n": 39,
@@ -522,7 +557,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "Σm(2, 3, 7)",
     "Σm(1, 5)"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) F₁＝AB＋ĀC＝Σm(1, 3, 6, 7)；F₂＝(A＋B)C＝AC＋BC＝Σm(3, 5, 7)。兩函數相 AND 等於取共同的最小項，得 Σm(3, 7)，即 ĀBC＋ABC。\n❌ (A) 多了 m6（A=1, B=1, C=0）；此時 F₂ 因 C=0 而為 0，乘積為 0。\n❌ (C) 多了 m2（A=0, B=1, C=0）；此時 F₁＝0、F₂＝0，乘積為 0。\n❌ (D) m1 使 F₁＝1 但 F₂＝0，m5 使 F₂＝1 但 F₁＝0，兩者乘積都是 0，且漏掉 m3、m7。\n📚 出處：Mano《Digital Design》第 2 章 Boolean Algebra and Logic Gates（Canonical and Standard Forms：最小項之和）"
   },
   {
    "n": 40,
@@ -535,7 +571,8 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
     "動態數據部分（dynamic data segment）",
     "堆疊部分（stack segment）"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 每次呼叫程序都會在堆疊上建立一個框（frame），存放返回位址、參數與區域變數，要到返回時才釋放。遞迴太深時框不斷累積，就會造成堆疊溢位（stack overflow）。\n❌ (A) 文字部分存放程式的機器碼，遞迴重複執行同一段程式碼，不會使它變大。\n❌ (B) 靜態數據部分存放全域與靜態變數，大小在編譯時就決定，不隨呼叫次數增加。\n❌ (C) 動態數據部分即堆積（heap），供 malloc、new 等動態配置使用，單純的程序呼叫不會占用它。\n📚 出處：Patterson & Hennessy《Computer Organization and Design》第 2 章 Instructions: Language of the Computer（程序呼叫、堆疊框與記憶體配置）"
   }
  ]
 };
