@@ -244,7 +244,7 @@ window.APP_EXAM_PAPERS['gao-102-1-p023'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列二元樹（binary tree），若採用中序走訪（inorder traversal），則走訪順序為何？AB ＿＿＿ CD ＿＿＿ E",
+   "q": "下列二元樹（binary tree），若採用中序走訪（inorder traversal），則走訪順序為何？",
    "o": [
     "DBEAC",
     "ABCDE",
@@ -252,7 +252,8 @@ window.APP_EXAM_PAPERS['gao-102-1-p023'] = {
     "DEBCA"
    ],
    "a": 0,
-   "exp": "✅ (A) 該二元樹以 A 為根，左子節點 B、右子節點 C，B 底下再接左子 D、右子 E。中序走訪的規則是「左子樹 → 根 → 右子樹」：先深入左子樹走到 D，回到 B，再走 B 的右子 E，接著回到根 A，最後走右子樹 C，順序為 D→B→E→A→C。\n❌ (B) ABCDE 是層序走訪（level-order，由上而下、由左而右逐層列出）的結果。\n❌ (C) ABDEC 是前序走訪（preorder，根 → 左 → 右）的結果。\n❌ (D) DEBCA 是後序走訪（postorder，左 → 右 → 根）的結果。\n📚 出處：資料結構—二元樹的走訪方式（inorder、preorder、postorder 與 level-order 的差異）。"
+   "exp": "✅ (A) 該二元樹以 A 為根，左子節點 B、右子節點 C，B 底下再接左子 D、右子 E。中序走訪的規則是「左子樹 → 根 → 右子樹」：先深入左子樹走到 D，回到 B，再走 B 的右子 E，接著回到根 A，最後走右子樹 C，順序為 D→B→E→A→C。\n❌ (B) ABCDE 是層序走訪（level-order，由上而下、由左而右逐層列出）的結果。\n❌ (C) ABDEC 是前序走訪（preorder，根 → 左 → 右）的結果。\n❌ (D) DEBCA 是後序走訪（postorder，左 → 右 → 根）的結果。\n📚 出處：資料結構—二元樹的走訪方式（inorder、preorder、postorder 與 level-order 的差異）。",
+   "fig": "img/q/102090_439_1504_17.webp"
   },
   {
    "n": 18,

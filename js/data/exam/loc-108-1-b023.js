@@ -286,7 +286,7 @@ window.APP_EXAM_PAPERS['loc-108-1-b023'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "若對以下二元樹（binary tree）採用前序走訪（preorder traversal），則走訪順序為何？AB ＿＿＿ CD ＿＿＿ E",
+   "q": "若對以下二元樹（binary tree）採用前序走訪（preorder traversal），則走訪順序為何？",
    "o": [
     "DBEAC",
     "ABCDE",
@@ -294,7 +294,8 @@ window.APP_EXAM_PAPERS['loc-108-1-b023'] = {
     "DEBCA"
    ],
    "a": 2,
-   "exp": "✅ (C) 前序走訪為「根→左→右」：A→B→D→E→C，即 ABDEC。\n❌ (A) DBEAC 為中序走訪的結果。\n❌ (B) ABCDE 未依左子樹優先的順序。\n❌ (D) DEBCA 為後序走訪的結果。\n📚 出處：二元樹的走訪順序。"
+   "exp": "✅ (C) 前序走訪為「根→左→右」：A→B→D→E→C，即 ABDEC。\n❌ (A) DBEAC 為中序走訪的結果。\n❌ (B) ABCDE 未依左子樹優先的順序。\n❌ (D) DEBCA 為後序走訪的結果。\n📚 出處：二元樹的走訪順序。",
+   "fig": "img/q/108190_434_2912_20.webp"
   },
   {
    "n": 21,

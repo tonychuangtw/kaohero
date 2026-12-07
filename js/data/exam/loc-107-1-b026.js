@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['loc-107-1-b026'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "那一反應試劑適用於下列反應？ClCO2HCO2H",
+   "q": "那一反應試劑適用於下列反應？",
    "o": [
     "1. SOCl₂, 2.H₂O",
     "HCl",
@@ -298,7 +298,8 @@ window.APP_EXAM_PAPERS['loc-107-1-b026'] = {
     "ZnCl₂"
    ],
    "a": 2,
-   "exp": "✅ (C) 由羧酸得 α-氯羧酸，係 Hell-Volhard-Zelinsky 反應，試劑為少量磷（或 PBr₃）與鹵素。\n❌ (A) SOCl₂ 後水解只會回到原羧酸。\n❌ (B) HCl 不能使 α-碳鹵化。\n❌ (D) ZnCl₂ 為路易士酸催化劑，不用於此反應。\n📚 出處：Hell-Volhard-Zelinsky 反應。"
+   "exp": "✅ (C) 由羧酸得 α-氯羧酸，係 Hell-Volhard-Zelinsky 反應，試劑為少量磷（或 PBr₃）與鹵素。\n❌ (A) SOCl₂ 後水解只會回到原羧酸。\n❌ (B) HCl 不能使 α-碳鹵化。\n❌ (D) ZnCl₂ 為路易士酸催化劑，不用於此反應。\n📚 出處：Hell-Volhard-Zelinsky 反應。",
+   "fig": "img/q/107190_435_2902_19.webp"
   },
   {
    "n": 20,

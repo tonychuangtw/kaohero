@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['gao-115-1-p023'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列布林（Boolean）代數式代表那一種邏輯閘（logic gate）？X =A+ B",
+   "q": "下列布林（Boolean）代數式代表那一種邏輯閘（logic gate）？\nX = A + B",
    "o": [
     "AND",
     "OR",

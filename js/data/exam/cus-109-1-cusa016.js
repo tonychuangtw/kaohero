@@ -162,12 +162,12 @@ window.APP_EXAM_PAPERS['cus-109-1-cusa016'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "假設一個經濟體系僅有A、B 兩人，兩人對公共財的邊際願意支付代價分別為 MWTPA 與 MWTPB，而公共財的邊際成本為 MC。林達爾模型（Lindahlmodel）的最適公共財數量（Q*）如何決定？Q* Q*",
+   "q": "假設一個經濟體系僅有 A、B 兩人，兩人對公共財的邊際願意支付代價分別為 MWTPA 與 MWTPB，而公共財的邊際成本為 MC。林達爾模型（Lindahl model）的最適公共財數量（Q*）如何決定？",
    "o": [
-    "∫0 MWTPA dQ+ ∫0 MWTPB dQ=MC",
-    "MWTPA (Q* )+MWTPB (Q* )=MC(Q* )Q* Q*",
-    "∫0 MWTPA dQ= ∫0 MWTPB dQ",
-    "MWTPA (Q* )=MWTPB (Q* )"
+    "∫（0 到 Q*）MWTPA dQ + ∫（0 到 Q*）MWTPB dQ = MC",
+    "MWTPA(Q*) + MWTPB(Q*) = MC(Q*)",
+    "∫（0 到 Q*）MWTPA dQ = ∫（0 到 Q*）MWTPB dQ",
+    "MWTPA(Q*) = MWTPB(Q*)"
    ],
    "a": 1
   },
