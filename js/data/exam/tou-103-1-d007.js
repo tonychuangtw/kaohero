@@ -992,7 +992,8 @@ window.APP_EXAM_PAPERS['tou-103-1-d007'] = {
     "an",
     "zu"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 「Geld von jemandem leihen」表示「向某人借錢」，「von」支配第三格，正好接「seinem Freund」。後句說他已經沒錢了，所以是 Tony 向朋友借入。\n❌ (B) 「für」意為「為了、替」，且支配第四格，應接「seinen Freund」，與題中的第三格「seinem」不合。\n❌ (C) 「an」用於「Geld an jemanden verleihen」（把錢借給某人），要接第四格「seinen Freund」，而且語意變成借出，與「自己沒錢了」矛盾。\n❌ (D) 「zu」雖然支配第三格，但表示「往某人那裡去」的方向，不與「leihen」搭配表示借錢的來源。\n📚 出處：德語文法－動詞與介系詞搭配：「leihen von＋Dativ」（向某人借）"
   },
   {
    "n": 71,

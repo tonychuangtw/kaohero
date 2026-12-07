@@ -1069,7 +1069,8 @@ window.APP_EXAM_PAPERS['tou-102-1-l006'] = {
     "le hasard"
    ],
    "a": 3,
-   "psg": "Adopter un enfant a toujours été le rêve le plus cher de Valérie, qui a fini par vaincre les réticences de Julien, son mari. Le hasard dépose à leur porte un petit garçon de trois ans et demi, abandonné par sa famille chinoise. Adoptable? Pas adoptable? Après un an de péripéties, de difficultés et d’angoisses, Valérie, grâce à sa ténacité, trouvera la meilleure solution pour Benjamin. Ce récit émouvant est une double et belle histoire d’amour : celui d’une jeune femme pour un petit garçon perdu, et celui d’un couple au grand coeur pour l’enfant qui lui tombe du ciel et qui devient aussi le sien. Ce livre vrai, qui ne nous cache rien des problèmes et des joies de l’adoption, est un bouleversant message d’espoir."
+   "psg": "Adopter un enfant a toujours été le rêve le plus cher de Valérie, qui a fini par vaincre les réticences de Julien, son mari. Le hasard dépose à leur porte un petit garçon de trois ans et demi, abandonné par sa famille chinoise. Adoptable? Pas adoptable? Après un an de péripéties, de difficultés et d’angoisses, Valérie, grâce à sa ténacité, trouvera la meilleure solution pour Benjamin. Ce récit émouvant est une double et belle histoire d’amour : celui d’une jeune femme pour un petit garçon perdu, et celui d’un couple au grand coeur pour l’enfant qui lui tombe du ciel et qui devient aussi le sien. Ce livre vrai, qui ne nous cache rien des problèmes et des joies de l’adoption, est un bouleversant message d’espoir.",
+   "exp": "✅ (D) 文中寫「Le hasard dépose à leur porte un petit garçon de trois ans et demi」，意思是「機緣巧合把一個三歲半的小男孩送到他們家門口」，動詞「dépose」的主詞就是「le hasard」（偶然、機緣），屬擬人寫法。\n❌ (A) 「un messager」是信差、使者。文末只出現「message d’espoir」（希望的訊息），指這本書傳達的意義，沒有信差送來孩子。\n❌ (B) 「le vent」是風，文中完全沒有提到；「tombe du ciel」（從天而降）只是比喻孩子意外到來。\n❌ (C) 「le facteur」是郵差，文章沒有這個人物，是利用「送到門口」的聯想設計的干擾選項。\n📚 出處：法語閱讀測驗－細節理解：擬人化主詞「le hasard」與動詞「déposer」"
   },
   {
    "n": 76,

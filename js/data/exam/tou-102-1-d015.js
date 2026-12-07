@@ -1007,7 +1007,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
     "gadai barang"
    ],
    "a": 1,
-   "psg": "Pasar Pasar merupakan tempat orang melakukan transaksi 71 . Di pasar, orang menjual bermacam-macam sayur mayur dan bahan makanan, sampai segala macam kebutuhan lainnya. Di sana, kita bisa berbelanja secara 72 .Nah, pasar seperti ini disebut dengan pasar 73 . Ada pasar tradisional, ada pula pasar modern. Pasar modern kita kenal sebagai supermarket atau 74 . Segala macam kebutuhan tersedia di sini, bahkan lebih lengkap daripada pasar tradisional. Dibandingkan dengan pasar tradisional, pasar modern suasananya lebih 75 . Keadaannya lebih bersih dan teratur, dan sangat sejuk karena memakai mesin pendingin atau AC."
+   "psg": "Pasar Pasar merupakan tempat orang melakukan transaksi 71 . Di pasar, orang menjual bermacam-macam sayur mayur dan bahan makanan, sampai segala macam kebutuhan lainnya. Di sana, kita bisa berbelanja secara 72 .Nah, pasar seperti ini disebut dengan pasar 73 . Ada pasar tradisional, ada pula pasar modern. Pasar modern kita kenal sebagai supermarket atau 74 . Segala macam kebutuhan tersedia di sini, bahkan lebih lengkap daripada pasar tradisional. Dibandingkan dengan pasar tradisional, pasar modern suasananya lebih 75 . Keadaannya lebih bersih dan teratur, dan sangat sejuk karena memakai mesin pendingin atau AC.",
+   "exp": "✅ (B) 第 71 格說市場是人們進行某種交易的地方，後句接著說「orang menjual bermacam-macam sayur mayur」（人們販賣各種蔬菜），所以填「jual beli」（買賣），「transaksi jual beli」即「買賣交易」。\n❌ (A) 「pinjam meminjam」是互相借貸，與後文販賣蔬菜和食材的內容不符。\n❌ (C) 「kredit」是信貸、賒購，屬於銀行或分期付款的用語，不是市場的基本功能。\n❌ (D) 「gadai barang」是典當物品，那是當鋪的業務，不是在市場進行的交易。\n📚 出處：印尼語克漏字－商業詞彙：「transaksi jual beli」（買賣交易）"
   },
   {
    "n": 72,
@@ -1021,7 +1022,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
     "harga rata-rata"
    ],
    "a": 2,
-   "psg": "Pasar Pasar merupakan tempat orang melakukan transaksi 71 . Di pasar, orang menjual bermacam-macam sayur mayur dan bahan makanan, sampai segala macam kebutuhan lainnya. Di sana, kita bisa berbelanja secara 72 .Nah, pasar seperti ini disebut dengan pasar 73 . Ada pasar tradisional, ada pula pasar modern. Pasar modern kita kenal sebagai supermarket atau 74 . Segala macam kebutuhan tersedia di sini, bahkan lebih lengkap daripada pasar tradisional. Dibandingkan dengan pasar tradisional, pasar modern suasananya lebih 75 . Keadaannya lebih bersih dan teratur, dan sangat sejuk karena memakai mesin pendingin atau AC."
+   "psg": "Pasar Pasar merupakan tempat orang melakukan transaksi 71 . Di pasar, orang menjual bermacam-macam sayur mayur dan bahan makanan, sampai segala macam kebutuhan lainnya. Di sana, kita bisa berbelanja secara 72 .Nah, pasar seperti ini disebut dengan pasar 73 . Ada pasar tradisional, ada pula pasar modern. Pasar modern kita kenal sebagai supermarket atau 74 . Segala macam kebutuhan tersedia di sini, bahkan lebih lengkap daripada pasar tradisional. Dibandingkan dengan pasar tradisional, pasar modern suasananya lebih 75 . Keadaannya lebih bersih dan teratur, dan sangat sejuk karena memakai mesin pendingin atau AC.",
+   "exp": "✅ (C) 第 72 格描述在市場購物的方式，後句指出這樣的市場屬於某一類，並與現代超市對照。傳統市場的特色是可以講價，「secara tawar menawar」即「以討價還價的方式」。\n❌ (A) 「harga jadi」指雙方談定的成交價，是議價後的結果，不是購物方式，不能接在「secara」後面說明如何購物。\n❌ (B) 「harga pas」是不二價，通常見於超市或商店，與傳統市場可議價的特色相反。\n❌ (D) 「harga rata-rata」是平均價格，屬於統計用語，不能表示購物的方式。\n📚 出處：印尼語克漏字－購物用語：「tawar menawar」（討價還價）與「harga pas」（不二價）"
   },
   {
    "n": 73,
@@ -1035,7 +1037,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
     "tradisional"
    ],
    "a": 3,
-   "psg": "Pasar Pasar merupakan tempat orang melakukan transaksi 71 . Di pasar, orang menjual bermacam-macam sayur mayur dan bahan makanan, sampai segala macam kebutuhan lainnya. Di sana, kita bisa berbelanja secara 72 .Nah, pasar seperti ini disebut dengan pasar 73 . Ada pasar tradisional, ada pula pasar modern. Pasar modern kita kenal sebagai supermarket atau 74 . Segala macam kebutuhan tersedia di sini, bahkan lebih lengkap daripada pasar tradisional. Dibandingkan dengan pasar tradisional, pasar modern suasananya lebih 75 . Keadaannya lebih bersih dan teratur, dan sangat sejuk karena memakai mesin pendingin atau AC."
+   "psg": "Pasar Pasar merupakan tempat orang melakukan transaksi 71 . Di pasar, orang menjual bermacam-macam sayur mayur dan bahan makanan, sampai segala macam kebutuhan lainnya. Di sana, kita bisa berbelanja secara 72 .Nah, pasar seperti ini disebut dengan pasar 73 . Ada pasar tradisional, ada pula pasar modern. Pasar modern kita kenal sebagai supermarket atau 74 . Segala macam kebutuhan tersedia di sini, bahkan lebih lengkap daripada pasar tradisional. Dibandingkan dengan pasar tradisional, pasar modern suasananya lebih 75 . Keadaannya lebih bersih dan teratur, dan sangat sejuk karena memakai mesin pendingin atau AC.",
+   "exp": "✅ (D) 第 73 格承接前文「可以討價還價購物」，說這樣的市場稱為某種市場；下一句又說「Ada pasar tradisional, ada pula pasar modern」（有傳統市場，也有現代市場），可知應填「tradisional」（傳統的）。\n❌ (A) 「pasar swalayan」是自助式超市，標價固定、不能議價；而且空格前已有「pasar」，填入會重複。\n❌ (B) 「pasar malam」是夜市，文中沒有提到晚上營業；空格前已有「pasar」，填入也會重複。\n❌ (C) 「modern」是現代的，文章後面說現代市場就是超市，與可議價的市場形成對比，不符。\n📚 出處：印尼語克漏字－上下文對比：「pasar tradisional」（傳統市場）與「pasar modern」（現代市場）"
   },
   {
    "n": 74,
@@ -1049,7 +1052,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
     "tradisional"
    ],
    "a": 0,
-   "psg": "Pasar Pasar merupakan tempat orang melakukan transaksi 71 . Di pasar, orang menjual bermacam-macam sayur mayur dan bahan makanan, sampai segala macam kebutuhan lainnya. Di sana, kita bisa berbelanja secara 72 .Nah, pasar seperti ini disebut dengan pasar 73 . Ada pasar tradisional, ada pula pasar modern. Pasar modern kita kenal sebagai supermarket atau 74 . Segala macam kebutuhan tersedia di sini, bahkan lebih lengkap daripada pasar tradisional. Dibandingkan dengan pasar tradisional, pasar modern suasananya lebih 75 . Keadaannya lebih bersih dan teratur, dan sangat sejuk karena memakai mesin pendingin atau AC."
+   "psg": "Pasar Pasar merupakan tempat orang melakukan transaksi 71 . Di pasar, orang menjual bermacam-macam sayur mayur dan bahan makanan, sampai segala macam kebutuhan lainnya. Di sana, kita bisa berbelanja secara 72 .Nah, pasar seperti ini disebut dengan pasar 73 . Ada pasar tradisional, ada pula pasar modern. Pasar modern kita kenal sebagai supermarket atau 74 . Segala macam kebutuhan tersedia di sini, bahkan lebih lengkap daripada pasar tradisional. Dibandingkan dengan pasar tradisional, pasar modern suasananya lebih 75 . Keadaannya lebih bersih dan teratur, dan sangat sejuk karena memakai mesin pendingin atau AC.",
+   "exp": "✅ (A) 第 74 格前為「supermarket atau」，「atau」在此表示「也就是、或稱」，要填超市的同義詞。「pasar swalayan」意為「自助式市場」，就是印尼語的超級市場。\n❌ (B) 「bersih dan teratur」意為乾淨且有秩序，是形容詞組，不是超市的別名，而且文末才用來描述現代市場的環境。\n❌ (C) 「nyaman」意為舒適，是形容詞，不能與名詞「supermarket」並列作為名稱。\n❌ (D) 「tradisional」意為傳統的，與句首的「pasar modern」（現代市場）意思相反。\n📚 出處：印尼語克漏字－同義詞：「supermarket」＝「pasar swalayan」（自助式超市）"
   },
   {
    "n": 75,
@@ -1063,7 +1067,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
     "kotor"
    ],
    "a": 2,
-   "psg": "Pasar Pasar merupakan tempat orang melakukan transaksi 71 . Di pasar, orang menjual bermacam-macam sayur mayur dan bahan makanan, sampai segala macam kebutuhan lainnya. Di sana, kita bisa berbelanja secara 72 .Nah, pasar seperti ini disebut dengan pasar 73 . Ada pasar tradisional, ada pula pasar modern. Pasar modern kita kenal sebagai supermarket atau 74 . Segala macam kebutuhan tersedia di sini, bahkan lebih lengkap daripada pasar tradisional. Dibandingkan dengan pasar tradisional, pasar modern suasananya lebih 75 . Keadaannya lebih bersih dan teratur, dan sangat sejuk karena memakai mesin pendingin atau AC."
+   "psg": "Pasar Pasar merupakan tempat orang melakukan transaksi 71 . Di pasar, orang menjual bermacam-macam sayur mayur dan bahan makanan, sampai segala macam kebutuhan lainnya. Di sana, kita bisa berbelanja secara 72 .Nah, pasar seperti ini disebut dengan pasar 73 . Ada pasar tradisional, ada pula pasar modern. Pasar modern kita kenal sebagai supermarket atau 74 . Segala macam kebutuhan tersedia di sini, bahkan lebih lengkap daripada pasar tradisional. Dibandingkan dengan pasar tradisional, pasar modern suasananya lebih 75 . Keadaannya lebih bersih dan teratur, dan sangat sejuk karena memakai mesin pendingin atau AC.",
+   "exp": "✅ (C) 第 75 格比較現代市場與傳統市場的氣氛，下一句說明現代市場「lebih bersih dan teratur, dan sangat sejuk」（較乾淨有秩序，而且很涼爽），都是優點，所以填「nyaman」（舒適的）。\n❌ (A) 「berisik」意為吵鬧，是負面描述，與後文乾淨、有秩序的說明不符。\n❌ (B) 「becek」意為地面潮濕泥濘，常用來形容傳統市場，不是有空調的超市。\n❌ (D) 「kotor」意為骯髒，與下一句的「bersih」（乾淨）直接矛盾。\n📚 出處：印尼語克漏字－形容詞辨析：「nyaman」（舒適）與「berisik／becek／kotor」"
   },
   {
    "n": 76,

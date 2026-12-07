@@ -1067,7 +1067,8 @@ window.APP_EXAM_PAPERS['tou-102-1-l008'] = {
     "vuestro",
     "vosotros"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 「ese amigo vuestro」意為「你們的那位朋友」。名詞前已有指示詞「ese」時，所有格要用重讀形式放在名詞後，並與陽性單數「amigo」一致，所以用「vuestro」。\n❌ (A) 「vuestro」本身已含「……的」之意，前面不必再加「de」；「de vuestro」後面缺少名詞，結構不成立。\n❌ (B) 「vos」是部分拉丁美洲地區使用的第二人稱單數代名詞，標準用法以重讀所有格「amigo tuyo」或「amigo vuestro」表達所屬，不用「de vos」。\n❌ (D) 「vosotros」是主格人稱代名詞「你們」，不能直接放在名詞後面表示所屬。\n📚 出處：西班牙語文法－重讀所有格形容詞（posesivos tónicos）：指示詞＋名詞＋「mío／tuyo／vuestro」"
   },
   {
    "n": 76,
