@@ -260,6 +260,8 @@ Gulim 字型缺的 76 個常用字（列、不、率、量、度…）字形編�
 - `tools/textfix.js --write <pid>`、`breakfix.py`、`ghostfix.py`、`wrapfix.py`、`blankfix.py`、`underfix.py`、`circfix.py`：排版、換行、多出的填空線、折行、漏掉的填空、底線、圈號。用法在各檔檔頭
 - `tools/set-img2t.js 清單 [--write]`：照圖手抄選項／題幹的寫入工具，圖片題改回文字都用它
 - `tools/inline-img.py out.json [pid…]`：找夾在文字行裡的小圖（罕用字、PO₂、√2 常做成圖，轉檔後變空格或「（）」）；看過的圖記在 `inline-img-map.json`
+- `tools/chemfix.js [pid…] [--write]`：化學式與離子補上下標（PaCO2 → PaCO₂）
+- `tools/opt-trunc.js`（選項續行被丟）、`img2t-check.js`（手抄清單順序有沒有寫反）、`exam-sheet.py`（整卷拼成一張圖）：用法在檔頭
 - `tools/thai-extract.py`＋`thai-fix.js`：泰文卷補聲調、去多餘空格（檔頭有說明）
 
 檢查抓不到、要知道的：
@@ -272,6 +274,9 @@ Gulim 字型缺的 76 個常用字（列、不、率、量、度…）字形編�
 - **沒過測試的題庫改動不要留在工作區**：worker 每卷都跑全站測試，別卷壞掉會讓它連敗 3 次收工（12/07）。改完測過立刻提交，新圖跟著一起推
 - **改 `exp-worker.sh` 後要重啟**（`tools/exp-engine.sh restart`）：bash 邊跑邊讀檔，直接改執行中的檔會出怪事，先寫成新檔再 `mv` 蓋過去
 - **教檢冒號後的引文**會黏到前一題 D 選項尾巴；選項尾多出「2 1」「3 4」是下一行分數的分子分母
+- **四個選項共同的開頭掉了**：選項只剩「$0 及負債$0」，題目問的卻是資產與負債；原卷每個選項前還有「應認列資產」（12/07 鐵路 112 年中會）
+- **裁圖裡沒有圖**：圖被推到下一頁頂端，或「承上題」的圖在前一題。改裁下一頁，或掛前一題的圖
+- **改了題目要看舊詳解**：選項原本少了根號、反相線，詳解會照錯的選項寫；錯就刪 `q.exp` 讓 worker 重寫
 - **選項第一個字不見**：103～107 年部分卷的 (A)～(D) 是小圖，蓋住第一個字，要看原卷補
 - **pymupdf、Pillow 在 `~/.venvs/pdf`**，系統 python 沒有。重建：`python3 -m venv ~/.venvs/pdf && ~/.venvs/pdf/bin/pip install pymupdf pillow numpy`
 - **`pdftotext` 卡住不動**：腳本讀到不存在的檔會等 stdin，呼叫時加 `timeout` 與 `</dev/null`
