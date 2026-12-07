@@ -859,7 +859,8 @@ window.APP_EXAM_PAPERS['pha-109-1-ph2'] = {
     "lobeline"
    ],
    "a": 2,
-   "fig": "img/q/109020_305_22_60.webp"
+   "fig": "img/q/109020_305_22_60.webp",
+   "exp": "✅ (C) 圖中為苯環接上 CH(OH)-CH(CH₃)-NHCH₃，即苯丙醇胺骨架加 N-甲基，就是麻黃鹼 ephedrine；其氮原子在側鏈而不在環上，屬原生物鹼（protoalkaloid）。\n❌ (A) hyoscyamine 是 tropane 類生物鹼，由 tropine 雙環胺醇與 tropic acid 形成酯，圖中沒有雙環與酯基。\n❌ (B) reserpine 是蘿芙木的 indole 類生物鹼，含吲哚多環骨架與 trimethoxybenzoyl 酯，分子大得多。\n❌ (D) lobeline 是山梗菜的 piperidine 類生物鹼，中央有六員含氮環，兩側各接含苯環的側鏈。\n📚 出處：生藥學，生物鹼章－生物鹼胺類（麻黃與 ephedrine）"
   },
   {
    "n": 61,

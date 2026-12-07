@@ -1140,7 +1140,8 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
     "抗帕金森氏症"
    ],
    "a": 0,
-   "fig": "img/q/105020_305_11_79.webp"
+   "fig": "img/q/105020_305_11_79.webp",
+   "exp": "✅ (A) ①為 GABA，②為 vigabatrin，③為 gabapentin，④為 tiagabine。②～④都是以 GABA 結構為基礎設計的抗癲癇藥，①則是腦內主要的抑制性神經傳導物質，可抑制神經元過度放電，故共同指向抗癲癇作用。\n❌ (B) 抗精神病藥以阻斷 D₂、5-HT2A 受體為主，常見 phenothiazine、butyrophenone 等骨架，與圖中的胺基酸結構不同。\n❌ (C) 抗老年癡呆症藥為乙醯膽鹼酯酶抑制劑（如 donepezil）或 NMDA 拮抗劑（memantine），不是 GABA 類似物。\n❌ (D) 抗帕金森氏症藥以補充多巴胺或活化多巴胺受體為主，如 levodopa 含兒茶酚結構，圖中沒有。\n📚 出處：藥物化學，抗癲癇藥物章－GABA 類似物之結構與作用"
   },
   {
    "n": 80,
@@ -1154,7 +1155,8 @@ window.APP_EXAM_PAPERS['pha-105-1-ph1'] = {
     "④"
    ],
    "a": 1,
-   "fig": "img/q/105020_305_11_79.webp"
+   "fig": "img/q/105020_305_11_79.webp",
+   "exp": "✅ (B) ②為 vigabatrin（γ-vinyl GABA），在 GABA 的 γ 碳上接乙烯基。它被 GABA 轉胺酶當成受質，與輔酶 PLP 反應後生成活性中間體，再與酵素共價結合，屬自殺型不可逆抑制劑，使腦中 GABA 增加。\n❌ (A) ①為 GABA 本身，是 GABA 轉胺酶的天然受質，會被代謝而不會抑制酵素。\n❌ (C) ③為 gabapentin，主要結合電位控制型鈣離子通道的 α₂δ 次單元，減少興奮性傳導物質釋放。\n❌ (D) ④為 tiagabine，為 nipecotic acid 衍生物，抑制 GABA 回收轉運體 GAT-1，不是轉胺酶抑制劑。\n📚 出處：藥物化學，抗癲癇藥物章－vigabatrin 與 GABA 轉胺酶自殺型抑制"
   }
  ]
 };

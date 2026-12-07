@@ -959,7 +959,8 @@ window.APP_EXAM_PAPERS['pha-104-2-ph1'] = {
     "④"
    ],
    "a": 2,
-   "fig": "img/q/104090_305_11_67.webp"
+   "fig": "img/q/104090_305_11_67.webp",
+   "exp": "✅ (C) 圖中藥物為質子幫浦抑制劑 omeprazole。其主要代謝為甲基羥化、亞碸氧化成碸與 O-去甲基化；吡啶環氮的 N-氧化不是其代謝途徑，故選③。\n❌ (A) ①吡啶環 5 位甲基的羥化由 CYP2C19 催化，生成 5-hydroxyomeprazole，是最主要的代謝途徑。\n❌ (B) ②硫原子再氧化由 CYP3A4 催化，使亞碸（sulfoxide）變成 omeprazole sulfone，屬已知代謝途徑。\n❌ (D) ④苯並咪唑環上甲氧基的 O-去甲基化主要由 CYP2C19 催化，也是已知代謝途徑。\n📚 出處：藥物化學，抗潰瘍藥物章－質子幫浦抑制劑 omeprazole 之代謝"
   },
   {
    "n": 68,
