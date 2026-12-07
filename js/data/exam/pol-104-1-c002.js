@@ -372,7 +372,8 @@ window.APP_EXAM_PAPERS['pol-104-1-c002'] = {
     "changes into"
    ],
    "a": 0,
-   "psg": "A long healthy life is no accident. It begins with good genes, but it also （25） good habits. If you adopt the right lifestyle, experts say, chances are you may live up to a decade longer. So what’s the formula for success? In recent years researchers have fanned out across the globe to find the secrets to long life. （26） in part by the US National Institute on Aging, scientists have focused on several regions where people live significantly longer. In Sardinia, Italy, one team of demographers found a hot spot of （27） in mountain villages where men reach age 100 at an amazing rate. On the islands of Okinawa, Japan, another team examined a group that is among the longest lived on earth."
+   "psg": "A long healthy life is no accident. It begins with good genes, but it also （25） good habits. If you adopt the right lifestyle, experts say, chances are you may live up to a decade longer. So what’s the formula for success? In recent years researchers have fanned out across the globe to find the secrets to long life. （26） in part by the US National Institute on Aging, scientists have focused on several regions where people live significantly longer. In Sardinia, Italy, one team of demographers found a hot spot of （27） in mountain villages where men reach age 100 at an amazing rate. On the islands of Okinawa, Japan, another team examined a group that is among the longest lived on earth.",
+   "exp": "✅ (A) 「depend on」意為「取決於、仰賴」。句意為「健康長壽始於良好的基因，但也取決於良好的習慣」，好習慣是長壽的條件，與下一句「採取正確的生活方式就可能多活十年」相呼應。\n❌ (B) 「lead to」意為「導致」，後面接結果；填入會變成長壽導致好習慣，因果顛倒。\n❌ (C) 「result in」意為「造成」，後面也接結果，同樣把因果關係弄反；若要表示起因應該用「result from」。\n❌ (D) 「change into」意為「轉變成」，長壽不會變成好習慣，語意不通。\n📚 出處：英文「克漏字－因果關係動詞片語（depend on、lead to、result in）」"
   },
   {
    "n": 26,

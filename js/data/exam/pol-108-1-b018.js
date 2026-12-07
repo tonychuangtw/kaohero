@@ -769,7 +769,8 @@ window.APP_EXAM_PAPERS['pol-108-1-b018'] = {
     "pleased"
    ],
    "a": 1,
-   "psg": "Marine police often inspect boats to ensure they are （54） with regulations. In some parts of the country, the marine police are also responsible for （55） smuggling operations and arresting criminals."
+   "psg": "Marine police often inspect boats to ensure they are （54） with regulations. In some parts of the country, the marine police are also responsible for （55） smuggling operations and arresting criminals.",
+   "exp": "✅ (B) 「comply with＋規定」意為「遵守、符合」。空格前有 be 動詞「are」，後面接「with regulations」，用現在分詞 complying 構成進行式，句意為「水警經常檢查船隻，以確保它們遵守規定」。\n❌ (A) 「be satisfied with」意為「對……感到滿意」，檢查船隻的目的不是確認對法規滿不滿意，語意不合。\n❌ (C) 「tamper with」意為「擅自更動、竄改」，與確保守法的目的相反。\n❌ (D) 「be pleased with」意為「對……感到高興」，同樣是情緒用語，與檢查的目的無關。\n📚 出處：英文「動詞片語與介系詞搭配－comply with」"
   },
   {
    "n": 55,
