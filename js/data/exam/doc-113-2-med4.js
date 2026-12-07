@@ -813,13 +813,11 @@ window.APP_EXAM_PAPERS['doc-113-2-med4'] = {
    "o": [
     "SOD1",
     "APP",
-    "LRRK2 parkin",
-    ""
+    "LRRK2",
+    "parkin"
    ],
    "a": 0,
-   "exp": "✅ (A) SOD1：超氧化物歧化酶 1 基因是最早被發現的家族性肌萎縮性側索硬化致病基因（約佔家族型的兩成），現已有針對它的反義寡核苷酸藥物（tofersen）。\n❌ (B) APP：類澱粉前驅蛋白基因，與早發型家族性阿茲海默症相關。\n❌ (C) LRRK2：與體染色體顯性遺傳的巴金森氏病相關。\n❌ (D) parkin：與早發型體染色體隱性巴金森氏病相關。\n📚 出處：Harrison《Principles of Internal Medicine》第 21 版，運動神經元疾病章。",
-   "needfig": true,
-   "fig": "img/q/113070_22_57.webp"
+   "exp": "✅ (A) SOD1：超氧化物歧化酶 1 基因是最早被發現的家族性肌萎縮性側索硬化致病基因（約佔家族型的兩成），現已有針對它的反義寡核苷酸藥物（tofersen）。\n❌ (B) APP：類澱粉前驅蛋白基因，與早發型家族性阿茲海默症相關。\n❌ (C) LRRK2：與體染色體顯性遺傳的巴金森氏病相關。\n❌ (D) parkin：與早發型體染色體隱性巴金森氏病相關。\n📚 出處：Harrison《Principles of Internal Medicine》第 21 版，運動神經元疾病章。"
   },
   {
    "n": 58,

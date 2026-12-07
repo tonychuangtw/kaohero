@@ -967,9 +967,9 @@ window.APP_EXAM_PAPERS['pt-115-2-pt1'] = {
    "q": "下列那個肌肉沒有支持內側縱弓的功能？",
    "o": [
     "脛後肌（tibialis posterior）",
-    "屈 長肌（flexor hallucis longus）",
+    "屈𧿹長肌（flexor hallucis longus）",
     "外展小趾肌（abductor digiti minimi）",
-    "外展 肌（abductor hallucis）"
+    "外展𧿹肌（abductor hallucis）"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：外展小趾肌位於足部外側，主要作用於第五趾外展，屬外側縱弓之支持結構，不具支持內側縱弓功能。\n❌ (A) 說明：脛後肌為內側縱弓最主要的動態支持肌。\n❌ (B) 說明：屈拇長肌經內側縱弓下方，具支持作用。\n❌ (D) 說明：外展拇肌位於內側縱弓，具支持功能。\n📚 出處：Kinesiology of the Musculoskeletal System（Neumann）足弓支持結構章節",

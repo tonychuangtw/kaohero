@@ -1000,17 +1000,15 @@ window.APP_EXAM_PAPERS['doc-111-2-med6'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "De Quervain's 肌腱腱鞘炎常見以下那兩條肌腱的發炎？ 伸拇短肌（extensor pollicis brevis） 伸拇長肌（extensor pollicis longus） 外展拇短肌（abductor pollicis brevis） 外展拇長肌（abductor pollicis longus）",
+   "q": "De Quervain's 肌腱腱鞘炎常見以下那兩條肌腱的發炎？①伸拇短肌（extensor pollicis brevis） ②伸拇長肌（extensor pollicis longus） ③外展拇短肌（abductor pollicis brevis） ④外展拇長肌（abductor pollicis longus）",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "①③",
+    "②④",
+    "①④",
+    "②③"
    ],
    "a": 2,
-   "exp": "✅ (C) 伸拇短肌與外展拇長肌：這兩條肌腱共同通過腕背第一伸肌間隔，反覆摩擦造成腱鞘增厚狹窄即狄魁文氏症；理學檢查以芬克斯坦測試（握拳尺偏誘發疼痛）為診斷依據。\n❌ (A) 若含伸拇長肌就不對——它走在第三伸肌間隔，繞過李斯特結節，與本症無關。\n❌ (B) 同樣納入了不屬於第一間隔的肌腱。\n❌ (D) 外展拇短肌是手部的內在肌（魚際肌），由正中神經支配，根本不通過腕背伸肌間隔。\n📚 出處：Green《Operative Hand Surgery》第 8 版，腱鞘炎章。",
-   "needfig": true,
-   "fig": "img/q/111080_44_71.webp"
+   "exp": "✅ (C) 伸拇短肌與外展拇長肌：這兩條肌腱共同通過腕背第一伸肌間隔，反覆摩擦造成腱鞘增厚狹窄即狄魁文氏症；理學檢查以芬克斯坦測試（握拳尺偏誘發疼痛）為診斷依據。\n❌ (A) 若含伸拇長肌就不對——它走在第三伸肌間隔，繞過李斯特結節，與本症無關。\n❌ (B) 同樣納入了不屬於第一間隔的肌腱。\n❌ (D) 外展拇短肌是手部的內在肌（魚際肌），由正中神經支配，根本不通過腕背伸肌間隔。\n📚 出處：Green《Operative Hand Surgery》第 8 版，腱鞘炎章。"
   },
   {
    "n": 72,

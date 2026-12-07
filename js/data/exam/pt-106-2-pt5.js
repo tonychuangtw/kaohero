@@ -218,7 +218,7 @@ window.APP_EXAM_PAPERS['pt-106-2-pt5'] = {
    "q": "當第四、五節腰椎間盤向後外側突出並壓迫神經根時，下列那一條肌肉力量最容易受影響？",
    "o": [
     "臀大肌（gluteus maximus）",
-    "伸 趾長肌（extensor hallucis longus）",
+    "伸𧿹趾長肌（extensor hallucis longus）",
     "腓腸肌（gastrocnemius）",
     "股二頭肌（biceps femoris）"
    ],

@@ -159,12 +159,12 @@ window.APP_EXAM_PAPERS['rad-111-2-rad1'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "關於外展 肌（abductor hallucis）的敘述，下列何者錯誤？",
+   "q": "關於外展𧿹肌（abductor hallucis）的敘述，下列何者錯誤？",
    "o": [
     "起點為跟骨（calcaneus）",
-    "連結至 趾的近端趾骨",
+    "連結至𧿹趾的近端趾骨",
     "受到足底外側神經（lateral plantar nerve）所支配",
-    "負責外展 趾（abducts great toe）"
+    "負責外展𧿹趾（abducts great toe）"
    ],
    "a": 2,
    "fig": "img/q/111100_309_11_11.webp",

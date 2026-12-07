@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['pt-102-1-pt5'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列那些肌肉具有維持內側縱向足弓（medial longitudinal arch）的功能？①脛前肌（tibialis anterior） ②脛後肌（tibialis posterior） ③屈 長肌（flexor hallucis longus）",
+   "q": "下列那些肌肉具有維持內側縱向足弓（medial longitudinal arch）的功能？①脛前肌（tibialis anterior） ②脛後肌（tibialis posterior） ③屈𧿹長肌（flexor hallucis longus）",
    "o": [
     "僅①②",
     "僅②③",

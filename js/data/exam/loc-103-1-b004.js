@@ -131,15 +131,13 @@ window.APP_EXAM_PAPERS['loc-103-1-b004'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列何者與「公部門與私部門形成平等互惠、共同參與，以及責任分擔的關係」之論述顯然無關？職能移轉（devolution） 協力（collaboration）公私合夥（public-private partnerships） 分裂政府（divided government）",
+   "q": "下列何者與「公部門與私部門形成平等互惠、共同參與，以及責任分擔的關係」之論述顯然無關？職能移轉",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "職能移轉（devolution）",
+    "協力（collaboration）",
+    "公私合夥（public-private partnerships）",
+    "分裂政府（divided government）"
    ],
-   "needfig": true,
-   "fig": "img/q/103180_401_0503_9.webp",
    "a": 3,
    "exp": "✅ (D) 分裂政府指行政與立法部門分屬不同政黨掌握，屬政黨政治的概念，與公私部門平等互惠、責任分擔的協力關係無關。\n❌ (A) 職能移轉是政府將職能下放或移轉給民間與地方，與該論述相關。\n❌ (B) 協力正是公私部門共同參與、責任分擔的表現。\n❌ (C) 公私合夥直接對應該一論述。\n📚 出處：公私協力（public-private partnership）"
   },

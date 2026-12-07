@@ -809,11 +809,11 @@ window.APP_EXAM_PAPERS['pt-102-2-pt1'] = {
    "o": [
     "腓腸肌（gastrocnemius）",
     "比目魚肌（soleus）",
-    "屈 長肌（flexor hallucis longus）",
+    "屈𧿹長肌（flexor hallucis longus）",
     "屈趾長肌（flexor digitorum longus）"
    ],
    "a": 1,
-   "exp": "✅ (B) 膝屈曲 90 度時腓腸肌（跨膝）處於縮短狀態、產生踝蹠屈力量降低；比目魚肌不跨膝，仍能有效蹠屈，故貢獻最大。\n❌ (A) 腓腸肌跨膝，屈膝時長度縮短、力量下降，貢獻不若比目魚肌。\n❌ (C) 屈 長肌主屈大拇趾、輔助蹠屈，力量貢獻小。\n❌ (D) 屈趾長肌主屈趾，蹠屈貢獻亦小。\n📚 出處：Kendall 肌肉功能；踝蹠屈肌在膝屈曲下之力量分析（比目魚肌為主要蹠屈肌）",
+   "exp": "✅ (B) 膝屈曲 90 度時腓腸肌（跨膝）處於縮短狀態、產生踝蹠屈力量降低；比目魚肌不跨膝，仍能有效蹠屈，故貢獻最大。\n❌ (A) 腓腸肌跨膝，屈膝時長度縮短、力量下降，貢獻不若比目魚肌。\n❌ (C) 屈𧿹長肌主屈大拇趾、輔助蹠屈，力量貢獻小。\n❌ (D) 屈趾長肌主屈趾，蹠屈貢獻亦小。\n📚 出處：Kendall 肌肉功能；踝蹠屈肌在膝屈曲下之力量分析（比目魚肌為主要蹠屈肌）",
    "fig": "img/q/102100_309_11_57.webp"
   },
   {
@@ -848,7 +848,7 @@ window.APP_EXAM_PAPERS['pt-102-2-pt1'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "站立姿勢下，下列何動作可使足底筋膜（plantar aponeurosis）拉長且張力增加？①大 趾蹠趾關節（metatarsophalangeal joint）背屈 ②小腿外轉 ③足部旋前（pronation）",
+   "q": "站立姿勢下，下列何動作可使足底筋膜（plantar aponeurosis）拉長且張力增加？①大𧿹趾蹠趾關節（metatarsophalangeal joint）背屈 ②小腿外轉 ③足部旋前（pronation）",
    "o": [
     "僅①②",
     "僅①③",

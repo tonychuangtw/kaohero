@@ -1017,7 +1017,7 @@ window.APP_EXAM_PAPERS['pt-109-1-pt5'] = {
    "type": "single",
    "q": "扁平足之內足弓下陷，常造成下列何肌肉酸痛？",
    "o": [
-    "伸 趾短肌（extensor hallucis brevis）",
+    "伸𧿹趾短肌（extensor hallucis brevis）",
     "伸趾長肌（extensor digitorum longus）",
     "腓骨短肌（peroneus brevis）",
     "脛後肌（tibialis posterior）"

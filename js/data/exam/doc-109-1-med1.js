@@ -1407,14 +1407,12 @@ window.APP_EXAM_PAPERS['doc-109-1-med1'] = {
    "type": "single",
    "q": "下列何者不是type II限制酶的辨認序列？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "5'-GAATTC-3'；3'-CTTAAG-5'",
+    "5'-CATTAG-3'；3'-GTAATC-5'",
+    "5'-CATATG-3'；3'-GTATAC-5'",
+    "5'-CAATTG-3'；3'-GTTAAC-5'"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/109020_11_100.webp",
    "exp": "✅ (B) 第二型限制酶的辨認序列幾乎都是「迴文序列」——兩股由 5'→3' 讀起來完全相同。5'-CATTAG-3' 的互補股由 5'→3' 讀是 CTAATG，與原序列不同，不是迴文，因此不會是第二型限制酶的辨認序列。\n❌ (A) 5'-GAATTC-3' 的互補股讀起來同樣是 GAATTC，是標準迴文（EcoRI 的辨認序列）。\n❌ (C) 5'-CATATG-3' 的互補股讀起來也是 CATATG，是迴文（NdeI 的辨認序列）。\n❌ (D) 5'-CAATTG-3' 的互補股讀起來仍是 CAATTG，是迴文（MfeI 的辨認序列）。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. DNA-Based Information Technologies（Restriction endonucleases and palindromic recognition sites）。"
   }
  ]

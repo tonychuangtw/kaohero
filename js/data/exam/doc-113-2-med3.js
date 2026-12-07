@@ -219,14 +219,12 @@ window.APP_EXAM_PAPERS['doc-113-2-med3'] = {
    "q": "有關自體免疫肝炎（autoimmune hepatitis）的病理機轉，何者錯誤？",
    "o": [
     "病理特色為肝細胞的壞死發炎，經常合併纖維化，可能導致肝硬化甚至肝衰竭",
-    "肝臟內調節性T淋巴細胞（regulatory T cells）活性上升 CTLA-4或TNFA*2的基因多形性（polymorphism）和此疾病的發生有關",
-    "",
-    "病患血清中常出現抗核抗體（antinuclear antibody）、antibody to liver-kidney microsomes（anti- LKM）等自體抗體"
+    "肝臟內調節性T淋巴細胞（regulatory T cells）活性上升",
+    "CTLA-4或TNFA*2的基因多形性（polymorphism）和此疾病的發生有關",
+    "病患血清中常出現抗核抗體（antinuclear antibody）、antibody to liver-kidney microsomes（anti-LKM）等自體抗體"
    ],
    "a": 1,
-   "exp": "✅ (B) 肝臟內調節性 T 淋巴細胞活性上升（錯誤）：自體免疫肝炎的核心機轉正是調節性 T 細胞的數量與功能「下降」，使自體反應性的效應 T 細胞失去抑制而攻擊肝細胞。\n❌ (A) 病理為肝細胞壞死發炎並常合併纖維化：正確，典型可見界面性肝炎與漿細胞浸潤。\n❌ (C) CTLA-4 或腫瘤壞死因子基因多形性與此病相關：正確，屬遺傳易感因子。\n❌ (D) 血清常出現抗核抗體、抗肝腎微粒體抗體：正確，分別對應第一型與第二型。\n📚 出處：美國肝病研究學會自體免疫性肝炎診療指引；Harrison《Principles of Internal Medicine》第 21 版。",
-   "needfig": true,
-   "fig": "img/q/113070_11_15.webp"
+   "exp": "✅ (B) 肝臟內調節性 T 淋巴細胞活性上升（錯誤）：自體免疫肝炎的核心機轉正是調節性 T 細胞的數量與功能「下降」，使自體反應性的效應 T 細胞失去抑制而攻擊肝細胞。\n❌ (A) 病理為肝細胞壞死發炎並常合併纖維化：正確，典型可見界面性肝炎與漿細胞浸潤。\n❌ (C) CTLA-4 或腫瘤壞死因子基因多形性與此病相關：正確，屬遺傳易感因子。\n❌ (D) 血清常出現抗核抗體、抗肝腎微粒體抗體：正確，分別對應第一型與第二型。\n📚 出處：美國肝病研究學會自體免疫性肝炎診療指引；Harrison《Principles of Internal Medicine》第 21 版。"
   },
   {
    "n": 16,

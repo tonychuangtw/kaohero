@@ -149,8 +149,8 @@ window.APP_EXAM_PAPERS['pt-103-1-pt1'] = {
    "o": [
     "腓腸肌（Gastrocnemius）",
     "脛骨後肌（Tibialis posterior）",
-    "屈 趾長肌（Flexor hallucis longus）",
-    "外展 趾肌（Abductor hallucis）"
+    "屈𧿹趾長肌（Flexor hallucis longus）",
+    "外展𧿹趾肌（Abductor hallucis）"
    ],
    "a": 3,
    "exp": "✅ (D) 踮腳尖（蹠屈）主要由腓腸肌、比目魚肌及脛骨後肌、屈趾長肌等足底屈肌協同完成；外展拇趾肌（abductor hallucis）負責拇趾外展，與蹠屈無直接關係，最不需運用。\n❌ (A) 腓腸肌為最強蹠屈肌，踮腳尖時主要作用肌。\n❌ (B) 脛骨後肌可輔助蹠屈及穩定足弓。\n❌ (C) 屈拇趾長肌在踮腳尖時協助推蹬。\n📚 出處：Moore's Clinically Oriented Anatomy，小腿後群肌肉功能",

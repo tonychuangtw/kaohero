@@ -515,16 +515,14 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb019'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "若布林函數 F₁(A, B, C)=AB+ĀC，F₂(A, B, C)=(A+B)C，則 F₁•F₂ 以正規最小項之和（Canonical Sum of Minterms）表示時，其結果為：",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Σm(3, 6, 7)",
+    "Σm(3, 7)",
+    "Σm(2, 3, 7)",
+    "Σm(1, 5)"
    ],
-   "a": 1,
-   "needfig": true,
-   "fig": "img/q/111050_144_1412_39.webp"
+   "a": 1
   },
   {
    "n": 40,

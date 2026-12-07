@@ -580,7 +580,7 @@ window.APP_EXAM_PAPERS['tcm-115-2-cmc3'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "關於 趾外翻之敘述，下列何者最不適宜？",
+   "q": "關於𧿹趾外翻之敘述，下列何者最不適宜？",
    "o": [
     "可能原因為長期站立、經常穿緊小的尖頭鞋",
     "可能產生內側蹠趾關節（metatarsophalangeal joints）滑囊炎",

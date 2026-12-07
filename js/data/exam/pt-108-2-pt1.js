@@ -851,7 +851,7 @@ window.APP_EXAM_PAPERS['pt-108-2-pt1'] = {
    "type": "single",
    "q": "下列那個肌肉與維持內側縱向足弓（medial longitudinal arch）最有關係？",
    "o": [
-    "屈 趾長肌",
+    "屈𧿹趾長肌",
     "腓骨長肌",
     "腓骨短肌",
     "第三腓骨肌"

@@ -937,9 +937,9 @@ window.APP_EXAM_PAPERS['pt-104-2-pt5'] = {
    "q": "下列何者是與脛骨前外側疼痛（anterolateral shin splints）相關之肌肉？",
    "o": [
     "脛前肌（tibialis anterior）及脛後肌（tibialis posterior）",
-    "脛後肌（tibialis posterior）及屈 長肌（flexor hallucis longus）",
-    "脛前肌（tibialis anterior）及伸 長肌（extensor hallucis longus）",
-    "屈 長肌（flexor hallucis longus）及伸 長肌（extensor hallucis longus）"
+    "脛後肌（tibialis posterior）及屈𧿹長肌（flexor hallucis longus）",
+    "脛前肌（tibialis anterior）及伸𧿹長肌（extensor hallucis longus）",
+    "屈𧿹長肌（flexor hallucis longus）及伸𧿹長肌（extensor hallucis longus）"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：脛骨前外側疼痛（anterolateral shin splints）涉及前側與外側肌群，主要為脛前肌（tibialis anterior）與伸𧿹長肌（extensor hallucis longus）等前腔室肌肉的反覆收縮與牽拉。\n❌ (A) 含脛後肌：脛後肌位於後腔室，與後內側脛痛（posteromedial shin splints）相關，非前外側。\n❌ (B) 脛後肌與屈𧿹長肌：兩者皆屬後腔室肌肉，對應後內側疼痛。\n❌ (D) 含屈𧿹長肌：屈𧿹長肌為後腔室肌肉，與前外側脛痛的解剖位置不符。\n📚 出處：骨科物理治療學「脛骨疼痛症候群（shin splints）」；前外側對應前腔室肌群。",

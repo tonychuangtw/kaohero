@@ -789,10 +789,10 @@ window.APP_EXAM_PAPERS['pt-109-1-pt1'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列那條肌肉用力收縮，可使第一腳趾基部外翻和蹠屈，以穩定第一跗蹠關節（tarsometatarsal joint），避免發展成大 趾外翻畸形（hallux valgus deformity）的現象？",
+   "q": "下列那條肌肉用力收縮，可使第一腳趾基部外翻和蹠屈，以穩定第一跗蹠關節（tarsometatarsal joint），避免發展成大𧿹趾外翻畸形（hallux valgus deformity）的現象？",
    "o": [
-    "內收 趾肌",
-    "外展 趾肌",
+    "內收𧿹趾肌",
+    "外展𧿹趾肌",
     "腓骨長肌",
     "腓骨短肌"
    ],
@@ -836,7 +836,7 @@ window.APP_EXAM_PAPERS['pt-109-1-pt1'] = {
    "o": [
     "脛前肌",
     "腓腸肌和比目魚肌",
-    "伸 趾長肌",
+    "伸𧿹趾長肌",
     "脛後肌"
    ],
    "a": 1,

@@ -850,7 +850,7 @@ window.APP_EXAM_PAPERS['pt-102-1-pt6'] = {
     "脛骨外扭轉（external torsion）角度過大",
     "股骨頭前傾（anteversion）角度過大",
     "髖關節外轉（external rotation）角度過大",
-    "大 趾外翻（hallux valgus）角度過大"
+    "大𧿹趾外翻（hallux valgus）角度過大"
    ],
    "a": 1,
    "exp": "✅ (B) 股骨頭前傾角度過大會造成股骨內轉增加，走路時呈現內八字步態。\n❌ (A) 脛骨外扭轉過大造成外八字（out-toeing），與題意相反。\n❌ (C) 髖關節外轉過大應造成外八字，非內八字。\n❌ (D) 大腳趾外翻造成足部變形，與內八字步態無直接關聯。\n📚 出處：兒童骨科與步態分析；in-toeing成因（femoral anteversion）。",

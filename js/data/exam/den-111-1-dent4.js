@@ -679,15 +679,13 @@ window.APP_EXAM_PAPERS['den-111-1-dent4'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列何種囊腫是屬於發育性囊腫（developmental cyst）？ 齒源性角化囊腫（odontogenic keratocyst） 含齒囊腫（dentigerous cyst） 鼻腭管囊腫（nasopalatine duct cyst）",
+   "q": "下列何種囊腫是屬於發育性囊腫（developmental cyst）？①齒源性角化囊腫（odontogenic keratocyst） ②含齒囊腫（dentigerous cyst） ③鼻腭管囊腫（nasopalatine duct cyst）",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "僅①",
+    "僅①②",
+    "僅②③",
+    "①②③"
    ],
-   "needfig": true,
-   "fig": "img/q/111020_304_44_48.webp",
    "a": 3,
    "exp": "✅ (D) ①齒源性角化囊腫、②含齒囊腫都屬齒源性發育性囊腫，③鼻腭管囊腫屬非齒源性的發育性囊腫，三者皆非發炎所致。\n❌ (A) 含齒囊腫與鼻腭管囊腫同樣是發育性囊腫。\n❌ (B) 漏掉鼻腭管囊腫。\n❌ (C) 漏掉齒源性角化囊腫。\n📚 出處：口腔病理學—囊腫的分類"
   },

@@ -176,7 +176,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad1'] = {
    "q": "下列何者的近端附著於腓骨頭（head of fibula）的後側？",
    "o": [
     "腓骨短肌（fibularis brevis）",
-    "屈 長肌（flexor hallucis longus）",
+    "屈𧿹長肌（flexor hallucis longus）",
     "蹠肌（plantaris）",
     "比目魚肌（soleus）"
    ],

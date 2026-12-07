@@ -66,7 +66,7 @@ window.APP_EXAM_PAPERS['ot-108-2-ot1'] = {
     "屈趾長肌（flexor digitorum longus）",
     "第三腓骨肌（fibularis tertius）",
     "脛骨後肌（tibialis posteiror）",
-    "屈 長肌（flexor hallucis longus）"
+    "屈𧿹長肌（flexor hallucis longus）"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：第三腓骨肌位於小腿前側（前腔室），屬前側肌群，並非後側深層肌肉。\n❌ (A) 屈趾長肌為小腿後側深層肌肉，屈曲第2～5趾。\n❌ (C) 脛骨後肌屬小腿後側深層肌，負責足內翻與蹠屈。\n❌ (D) 屈拇長肌為小腿後側深層肌，屈曲大拇趾。\n📚 出處：Moore《Clinically Oriented Anatomy》小腿腔室肌肉分類。",

@@ -434,15 +434,13 @@ window.APP_EXAM_PAPERS['den-113-1-dent2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "牙科氧化鋯材料在不同溫度條件會具有下列那幾種晶格構造？ 菱面體晶系（rhombohedral） 斜方晶系（orthorhombic） 立方晶系（cubic） 三斜晶系（triclinic） 四方晶系（tetragonal） 六方晶系（hexagonal） 單斜晶系（monoclinic）A.B.C.D.",
+   "q": "牙科氧化鋯材料在不同溫度條件會具有下列那幾種晶格構造？①菱面體晶系（rhombohedral） ②斜方晶系（orthorhombic） ③立方晶系（cubic） ④三斜晶系（triclinic） ⑤四方晶系（tetragonal） ⑥六方晶系（hexagonal） ⑦單斜晶系（monoclinic）",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "②③⑤",
+    "②④⑤",
+    "③⑤⑦",
+    "①⑥⑦"
    ],
-   "needfig": true,
-   "fig": "img/q/113020_303_22_30.webp",
    "a": 2,
    "exp": "✅ (C) 氧化鋯隨溫度上升依序呈現單斜晶系（③室溫至約 1170°C）、四方晶系（⑤約 1170～2370°C）與立方晶系（③高於 2370°C），即③⑤⑦。\n❌ (A) 斜方晶系須在高壓下才出現，非一般溫度變化的相。\n❌ (B) 三斜晶系不是氧化鋯的晶相。\n❌ (D) 菱面體與六方晶系同樣不屬氧化鋯的溫度相變。\n📚 出處：牙科材料學—氧化鋯的相變"
   },

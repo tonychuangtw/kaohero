@@ -793,7 +793,7 @@ window.APP_EXAM_PAPERS['pt-105-2-pt1'] = {
    "type": "single",
    "q": "踝關節的背屈肌不包括：",
    "o": [
-    "伸 長肌（extensor hallucis longus）",
+    "伸𧿹長肌（extensor hallucis longus）",
     "伸趾長肌（extensor digitorum longus）",
     "腓長肌（peroneus longus）",
     "第三腓骨肌（peroneus tertius）"

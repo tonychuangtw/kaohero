@@ -160,7 +160,7 @@ window.APP_EXAM_PAPERS['rad-107-2-rad1'] = {
    "type": "single",
    "q": "下列何者受腓深神經（deep fibular nerve）支配？",
    "o": [
-    "外展 趾肌（abductor hallucis）",
+    "外展𧿹趾肌（abductor hallucis）",
     "外展小趾肌（abductor digiti minimi）",
     "屈趾短肌（flexor digitorum brevis）",
     "伸趾短肌（extensor digitorum brevis）"

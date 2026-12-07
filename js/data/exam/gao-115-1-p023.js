@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['gao-115-1-p023'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "若從 a 開始以深度優先搜尋（Depth first search，簡稱 DFS）走訪下圖，何者可為其深度優先擴張樹（DFS spanning tree）？",
    "o": [
     "",
     "",

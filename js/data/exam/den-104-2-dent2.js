@@ -400,16 +400,14 @@ window.APP_EXAM_PAPERS['den-104-2-dent2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "（本題有電腦打不出來的罕用字，請見下圖的原卷作答）",
+   "q": "下列那一種疾病與惡性腫瘤無關？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "paraneoplastic pemphigus",
+    "Gardner syndrome",
+    "Gorlin syndrome",
+    "Stevens-Johnson syndrome"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/den-104-2-dent2_28.webp",
    "exp": "✅ (D) 史帝文生-強生症候群是藥物或感染誘發的嚴重皮膚黏膜過敏反應，與惡性腫瘤無關。\n❌ (A) 副腫瘤性天疱瘡常伴隨淋巴瘤、慢性淋巴球白血病或卡斯爾曼氏病。\n❌ (B) 加德納症候群屬家族性大腸息肉症，息肉幾乎必然惡化為大腸癌。\n❌ (C) 高林症候群會多發基底細胞癌並伴隨齒源性角化囊腫。\n📚 出處：口腔病理學—與惡性腫瘤相關的症候群"
   },
   {

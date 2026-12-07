@@ -833,7 +833,7 @@ window.APP_EXAM_PAPERS['pt-109-2-pt1'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "下列那些肌肉同時通過踝關節橫向軸的前方與距下關節軸（subtalar joint）的外側？ ①脛前肌（tibialis anterior） ②伸趾長肌（extensor digitorum longus） ③伸 長肌（extensor hallucis longus） ④腓骨長肌（peroneus longus）",
+   "q": "下列那些肌肉同時通過踝關節橫向軸的前方與距下關節軸（subtalar joint）的外側？ ①脛前肌（tibialis anterior） ②伸趾長肌（extensor digitorum longus） ③伸𧿹長肌（extensor hallucis longus） ④腓骨長肌（peroneus longus）",
    "o": [
     "①②",
     "②③",

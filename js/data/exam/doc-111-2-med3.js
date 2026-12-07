@@ -847,17 +847,15 @@ window.APP_EXAM_PAPERS['doc-111-2-med3'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Extended-spectrum β-lactamase（ESBL）可以水解下列那些β-lactam 類抗生素，而使其失效？ cefotaxime（第三代頭孢子素） aztreonam（monobactam） ertapenem（carbapenem）",
+   "q": "Extended-spectrum β-lactamase（ESBL）可以水解下列那些 β-lactam 類抗生素，而使其失效？①cefotaxime（第三代頭孢子素） ②aztreonam（monobactam） ③ertapenem（carbapenem）",
    "o": [
-    "僅",
-    "僅",
-    "僅",
-    ""
+    "僅①②",
+    "僅①③",
+    "僅②③",
+    "①②③"
    ],
    "a": 0,
-   "exp": "✅ (A) 僅第一、二項（cefotaxime 與 aztreonam）：延伸性頻譜乙內醯胺酶的定義就是能水解青黴素、第一至第三代（含第四代）頭孢菌素以及單環類的 aztreonam，且可被 clavulanate 等抑制劑抑制。\n❌ (B) 只選其中一項，漏掉另一種同樣會被水解的抗生素。\n❌ (C) 同樣不完整，未涵蓋兩類都失效的事實。\n❌ (D) 把碳青黴烯類（ertapenem）也算進去是錯的——碳青黴烯正因為不被此酶水解，才成為延伸性頻譜乙內醯胺酶菌株感染的首選治療。\n📚 出處：Mandell《Principles and Practice of Infectious Diseases》第 9 版，乙內醯胺酶章；美國臨床實驗室標準協會抗藥性判讀準則。",
-   "needfig": true,
-   "fig": "img/q/111080_11_60.webp"
+   "exp": "✅ (A) 僅第一、二項（cefotaxime 與 aztreonam）：延伸性頻譜乙內醯胺酶的定義就是能水解青黴素、第一至第三代（含第四代）頭孢菌素以及單環類的 aztreonam，且可被 clavulanate 等抑制劑抑制。\n❌ (B) 只選其中一項，漏掉另一種同樣會被水解的抗生素。\n❌ (C) 同樣不完整，未涵蓋兩類都失效的事實。\n❌ (D) 把碳青黴烯類（ertapenem）也算進去是錯的——碳青黴烯正因為不被此酶水解，才成為延伸性頻譜乙內醯胺酶菌株感染的首選治療。\n📚 出處：Mandell《Principles and Practice of Infectious Diseases》第 9 版，乙內醯胺酶章；美國臨床實驗室標準協會抗藥性判讀準則。"
   },
   {
    "n": 61,
