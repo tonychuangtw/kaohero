@@ -351,7 +351,8 @@ window.APP_EXAM_PAPERS['den-108-2-dent1'] = {
     "44"
    ],
    "a": 0,
-   "fig": "img/q/108100_303_11_24.webp"
+   "fig": "img/q/108100_303_11_24.webp",
+   "exp": "✅ (A) 圖中符號為「└4」，屬 Palmer 標記法：直線在左、橫線在下，代表病人的左上象限，4 為第一小臼齒，所以是左上第一小臼齒。FDI 系統恆牙左上象限代碼為 2，故為 24。\n❌ (B) 14 是右上第一小臼齒，Palmer 符號的直線應在數字右側。\n❌ (C) 34 是左下第一小臼齒，Palmer 符號的橫線應在數字上方。\n❌ (D) 44 是右下第一小臼齒，直線應在右側、橫線應在上方。\n📚 出處：Wheeler's Dental Anatomy, Physiology, and Occlusion（Introduction to Dental Anatomy：Tooth Numbering Systems）。"
   },
   {
    "n": 25,

@@ -842,7 +842,8 @@ window.APP_EXAM_PAPERS['den-108-1-dent3'] = {
     "口腔衛生教育與牙結石清除及牙根整平術即可改善其狀況"
    ],
    "a": 2,
-   "fig": "img/q/108030_304_33_59.webp"
+   "fig": "img/q/108030_304_33_59.webp",
+   "exp": "✅ (C) 表中六個區段有三區為 code 4（探測深度達 6 mm 以上），一區為 code 3（約 4～5 mm）。BPE 只是篩檢工具，出現 code 4 即表示可能有嚴重牙周破壞，必須進一步做全口詳細牙周檢查（探測深度、附連喪失、動搖度、根分岔、X 光）後才能診斷並擬定治療。\n❌ (A) 多區有深牙周囊袋，只處理蛀牙會放任牙周病繼續惡化。\n❌ (B) X 表示該區段缺牙或牙數不足，應先控制牙周病、評估支台牙狀況，再做贋復重建。\n❌ (D) 衛教、洗牙與牙根整平是基本治療，但 code 4 區段可能還需更複雜的治療甚至手術，未經詳細檢查不能斷言這樣即可改善。\n📚 出處：Lindhe, Clinical Periodontology and Implant Dentistry（Examination of Patients／Treatment Planning：Basic Periodontal Examination）。"
   },
   {
    "n": 60,

@@ -350,7 +350,8 @@ window.APP_EXAM_PAPERS['den-107-1-dent3'] = {
     "切削穿孔（stripping perforation）"
    ],
    "a": 1,
-   "fig": "img/q/107020_304_33_23.webp"
+   "fig": "img/q/107020_304_33_23.webp",
+   "exp": "✅ (B) 兩張片中，近心頰側根的充填材在牙根中段便沿直線走向根側並終止，沒有順著原本彎曲的根管；斷裂器械則留在轉彎後的原始根管方向上。這表示修形時器械偏離原路徑，在牙本質中另外切出一條通道，即人為根管。\n❌ (A) zipping 是彎曲根管的根尖孔被器械拉成橢圓或淚滴狀，發生在根尖端；本例的偏離在牙根中段。\n❌ (C) 根尖穿孔是器械穿出根尖孔造成根尖破壞，本例充填材根本未到達根尖。\n❌ (D) 切削穿孔是彎曲牙根的內側（靠根分岔側）管壁被磨薄而穿透；本例偏向彎曲的外側，不是根分岔側。\n📚 出處：Torabinejad, Endodontics: Principles and Practice（Procedural Accidents：Ledge formation 與 artificial canal creation）。"
   },
   {
    "n": 25,
@@ -520,7 +521,8 @@ window.APP_EXAM_PAPERS['den-107-1-dent3'] = {
     "No. 169L carbide bur"
    ],
    "a": 1,
-   "fig": "img/q/107020_304_33_36.webp"
+   "fig": "img/q/107020_304_33_36.webp",
+   "exp": "✅ (B) 依原卷圖，此選項為 No. 33½ 碳化鎢鑽針，屬倒錐形（inverted cone）：頭部末端較寬、往柄部漸窄，切削後窩洞底部比開口寬，自然形成倒凹，最適合製備倒凹固位。\n❌ (A) No. 4 是圓形鑽針，用於初步穿入、去除齲質或製作圓形固位點，不會直接形成底寬口窄的洞形。\n❌ (C) No. 271 是末端圓角的錐形裂鑽，末端較窄，用來製備向咬合面擴開的嵌體、冠蓋體窩洞，壁面不帶倒凹。\n❌ (D) No. 169L 是細長的錐形裂鑽，同樣末端較窄，用於外展的壁面與溝槽修形，不適合做倒凹。\n📚 出處：Sturdevant's Art and Science of Operative Dentistry（Instruments and Equipment for Tooth Preparation：Bur shapes and numbering）。"
   },
   {
    "n": 37,

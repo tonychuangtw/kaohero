@@ -181,7 +181,8 @@ window.APP_EXAM_PAPERS['den-106-2-dent6'] = {
     "Angle Class Ⅲ"
    ],
    "a": 1,
-   "fig": "img/q/106100_304_66_12.webp"
+   "fig": "img/q/106100_304_66_12.webp",
+   "exp": "✅ (B) 口內照可見上顎牙列相對下顎偏前，為第二級咬合關係；側面照與測顱X光片顯示上顎門齒明顯唇傾前突，水平覆咬很大，並有深咬。第二級關係加上門齒前突、覆咬增大，就是第二級第一類。\n❌ (A) 第一級的上下第一大臼齒前後關係正常，通常不會出現這麼明顯的上下顎前後落差。\n❌ (C) 第二級第二類雖也有深咬，但上顎正中門齒應向舌側傾斜，水平覆咬小；本例門齒是向前突出。\n❌ (D) 第三級為下顎相對前突，常見前牙對咬或錯咬，與本例上顎門齒遠在下顎之前相反。\n📚 出處：Proffit, Contemporary Orthodontics（Malocclusion and Dentofacial Deformity in Contemporary Society：Angle classification）。"
   },
   {
    "n": 13,
@@ -394,7 +395,8 @@ window.APP_EXAM_PAPERS['den-106-2-dent6'] = {
     "克魯氏症（Crouzon's syndrome）"
    ],
    "a": 1,
-   "fig": "img/q/106100_304_66_27.webp"
+   "fig": "img/q/106100_304_66_27.webp",
+   "exp": "✅ (B) 正面照可見帶有門齒的前上顎骨段與左右兩側後方牙弓都不連續，位置下垂突出且歪斜，兩側皆有裂隙與開咬；上顎咬合面照也顯示前段獨立於兩側骨段之外、後方齒弓狹窄。前上顎骨兩側皆分離，是雙側唇腭裂的典型表現。\n❌ (A) 單側唇腭裂只有一側齒槽中斷，前上顎骨仍與健側相連，不會形成兩側分離的孤立前段。\n❌ (C) 皮爾氏症以小下顎、舌後墜與呼吸道阻塞為主，腭裂多只在硬、軟腭，不會造成前上顎骨分離。\n❌ (D) 克魯氏症為顱縫早閉、眼球突出與中臉部發育不足，口內多為上顎狹窄、前牙錯咬，齒槽骨並無裂隙。\n📚 出處：Proffit, Contemporary Orthodontics（Special Considerations in Treatment：Cleft lip and palate）。"
   },
   {
    "n": 28,

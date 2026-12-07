@@ -1078,7 +1078,8 @@ window.APP_EXAM_PAPERS['den-110-2-dent5'] = {
     "關節張口疼痛"
    ],
    "a": 2,
-   "fig": "img/q/110100_304_55_76.webp"
+   "fig": "img/q/110100_304_55_76.webp",
+   "exp": "✅ (C) 片中髁突變短、變細且外形不規則，呈現退化性關節病變（骨關節炎）的骨吸收變化。彈響是關節盤移位但仍可復位時，髁突越過盤後緣瞬間的單一「喀」聲；關節退化到骨質已明顯破壞的階段，關節盤多已無法復位或穿孔，因此最不可能出現典型彈響。\n❌ (A) 可能出現：關節疼痛會引發咀嚼肌保護性收縮，常合併咬肌肌筋膜疼痛。\n❌ (B) 可能出現：捻髮音是粗糙的骨關節面互相摩擦的聲音，為退化性關節病變的典型徵象。\n❌ (D) 可能出現：關節發炎與骨面破壞，張口使髁突移動時會誘發疼痛。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion（Diagnosis of Temporomandibular Disorders：Osteoarthritis）。"
   },
   {
    "n": 77,

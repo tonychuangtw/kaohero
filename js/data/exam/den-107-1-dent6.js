@@ -196,7 +196,8 @@ window.APP_EXAM_PAPERS['den-107-1-dent6'] = {
     "圖D齒列有代償性生長，可歸類為第一級異常咬合（Class I malocclusion）"
    ],
    "a": 2,
-   "fig": "img/q/107020_304_66_13.webp"
+   "fig": "img/q/107020_304_66_13.webp",
+   "exp": "✅ (C) 安格氏分類以第一大臼齒的前後關係為準。圖C中上顎第一大臼齒的近心頰側咬頭落在下顎第一大臼齒頰側溝的近心方，代表下顎相對後退，加上前牙水平覆咬增大，為第二級異常咬合，敘述與診斷根據都正確。\n❌ (A) 圖A的臼齒為第一級關係，且牙齒排列整齊、咬合線正常，應為正常咬合，不是異常咬合。\n❌ (B) 圖B確為第一級異常咬合（犬齒異位擁擠），但根據應是上顎第一大臼齒近心頰側咬頭對準下顎第一大臼齒頰側溝，不是小臼齒的關係。\n❌ (D) 圖D的上顎近心頰側咬頭落在下顎頰側溝的遠心方，並有前牙錯咬，為第三級異常咬合；門齒有無代償不影響分類。\n📚 出處：Proffit, Contemporary Orthodontics（Malocclusion and Dentofacial Deformity in Contemporary Society：Angle classification）。"
   },
   {
    "n": 14,
@@ -325,7 +326,8 @@ window.APP_EXAM_PAPERS['den-107-1-dent6'] = {
     "圖D"
    ],
    "a": 2,
-   "fig": "img/q/107020_304_66_22.webp"
+   "fig": "img/q/107020_304_66_22.webp",
+   "exp": "✅ (C) 病人的上顎門牙角度原本正常，後退時應維持原有傾斜度，讓牙冠與牙根等量後移，也就是整體移動（bodily movement）。此時力偶力矩與施力力矩相等，MC/MF＝1，旋轉中心在無限遠處，即圖C。\n❌ (A) 圖A的 MC/MF＝0，為無控制的傾斜移動：牙冠向舌側、根尖向唇側，門牙會過度直立內傾。\n❌ (B) 圖B的 MC/MF 介於 0 與 1，為控制性傾斜：根尖大致不動、牙冠後退，適合原本門牙過度唇傾者；本例角度正常，會變得太直立。\n❌ (D) 圖D的 MC/MF＞1，以牙根移動（轉矩）為主，牙根後移多於牙冠，適合門牙已過度內傾、需要矯正牙根者。\n📚 出處：Proffit, Contemporary Orthodontics（Mechanical Principles in Orthodontic Force Control：MC/MF ratio 與牙齒移動型態）。"
   },
   {
    "n": 23,
@@ -339,7 +341,8 @@ window.APP_EXAM_PAPERS['den-107-1-dent6'] = {
     "d"
    ],
    "a": 1,
-   "fig": "img/q/107020_304_66_23.webp"
+   "fig": "img/q/107020_304_66_23.webp",
+   "exp": "✅ (B) 屈服點（屈服強度）的定義是產生 0.1% 永久變形的那一點。作圖時從橫軸 0.1% 處畫一條與彈性段斜率平行的虛線，它與曲線的交點就是屈服點，圖中即為 b。\n❌ (A) a 是比例極限，為曲線仍維持直線（力與變形成正比）的最高點，超過後才開始偏離直線。\n❌ (C) c 是超過屈服點後的任意臨床負載點；由此卸力時沿平行虛線回彈，可量出回彈量（springback），即圖中①。\n❌ (D) d 是曲線的終點，代表斷裂點（failure point），線材在此斷裂。\n📚 出處：Proffit, Contemporary Orthodontics（Mechanical Principles in Orthodontic Force Control：Elastic materials，force-deflection curve）。"
   },
   {
    "n": 24,

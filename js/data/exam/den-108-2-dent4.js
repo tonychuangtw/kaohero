@@ -1121,7 +1121,8 @@ window.APP_EXAM_PAPERS['den-108-2-dent4'] = {
     "腺瘤樣齒源性瘤（adenomatoid odontogenic tumor）"
    ],
    "a": 0,
-   "fig": "img/q/108100_304_44_77.webp"
+   "fig": "img/q/108100_304_44_77.webp",
+   "exp": "✅ (A) 環口片中，上顎兩側正中門齒之間靠近中線處有形態較小、呈圓錐狀的多餘牙齒，並擋住正中門齒的萌出路徑，正好解釋大門牙長不出來。位於上顎中線、兩正中門齒之間的贅齒稱為正中贅齒。\n❌ (B) 旁邊贅齒位於臼齒的頰側、舌側或鄰接間隙，不在門牙正中區。\n❌ (C) 含牙囊腫應在未萌牙的牙冠周圍，見到自牙頸部起始、邊界清楚的擴大透射影像，圖中未見。\n❌ (D) 腺瘤樣齒源性瘤雖好發於上顎前牙區，但呈邊界清楚的透射病灶，常圍繞阻生犬齒並含細小鈣化點，不是牙齒形態的構造。\n📚 出處：White & Pharoah, Oral Radiology: Principles and Interpretation（Dental Anomalies：Supernumerary teeth，mesiodens）。"
   },
   {
    "n": 79,

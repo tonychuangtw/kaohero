@@ -545,7 +545,8 @@ window.APP_EXAM_PAPERS['den-107-2-dent4'] = {
     "左側上顎骨和右側下顎骨體"
    ],
    "a": 2,
-   "fig": "img/q/107100_304_44_38.webp"
+   "fig": "img/q/107100_304_44_38.webp",
+   "exp": "✅ (C) 環口片的左邊是病人右側。片中右側髁突下方、下顎枝上部可見斜行的透射骨折線，下顎正中聯合區也有一條由牙根下方往下緣延伸的縱向骨折線，故為右側髁突下區合併下顎骨聯合骨折。頦部受撞擊時力量傳到髁突，常見這種組合。\n❌ (A) 右側下顎骨體的皮質骨與下緣連續，前方的骨折線位在正中聯合，不在骨體。\n❌ (B) 正中聯合骨折正確，但左側下顎角的骨輪廓連續，未見骨折線。\n❌ (D) 左側上顎骨未見明確骨折，右側下顎骨體也完整。\n📚 出處：Hupp, Contemporary Oral and Maxillofacial Surgery（Management of Facial Fractures：Mandibular fractures）。"
   },
   {
    "n": 39,
@@ -966,7 +967,8 @@ window.APP_EXAM_PAPERS['den-107-2-dent4'] = {
     "纖維性發育不良（fibrous dysplasia）"
    ],
    "a": 1,
-   "fig": "img/q/107100_304_44_68.webp"
+   "fig": "img/q/107100_304_44_68.webp",
+   "exp": "✅ (B) 頰側雙叉囊腫好發於兒童，位置就在下顎第一大臼齒（其次為第二大臼齒）的頰側根分岔處，可雙側發生。囊腫把牙根推向舌側、牙冠倒向頰側，使鄰牙移位並造成頰側皮質骨膨大，咬合片可清楚看見，與圖A至C完全相符。\n❌ (A) 造釉細胞瘤多見於成人，好發於下顎後方與下顎枝，常為單側多房性透射並有牙根吸收，雙側對稱極少見。\n❌ (C) 美童臉雖為兒童雙側病變，但由下顎枝、下顎角開始，呈廣泛多房性，並常把臼齒往前推，不是局限於第一大臼齒周圍。\n❌ (D) 纖維性發育不良多為單側，呈邊界不清的毛玻璃樣影像，不是邊界清楚、環繞牙根的透射病灶。\n📚 出處：White & Pharoah, Oral Radiology: Principles and Interpretation（Cysts：Buccal bifurcation cyst）。"
   },
   {
    "n": 69,

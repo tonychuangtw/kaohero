@@ -83,7 +83,8 @@ window.APP_EXAM_PAPERS['den-109-1-dent3'] = {
     "遠心側根管（distal canal）"
    ],
    "a": 1,
-   "fig": "img/q/109020_304_33_5.webp"
+   "fig": "img/q/109020_304_33_5.webp",
+   "exp": "✅ (B) 依 SLOB 原則（Same Lingual, Opposite Buccal），X 光管往近心移動時，舌側物體的影像往近心移、頰側物體往遠心移。圖A為近心投照，第一小臼齒原有的根管充填影像偏在牙根的遠心側，表示已充填的是頰側根管；圖C再治療後在近心側多出一條充填影像，即原先遺漏的舌側根管。\n❌ (A) 頰側根管在近心投照時會移向遠心，對應圖A中已充填的那一條，並未遺漏。\n❌ (C) 圖C的兩條根管看似一近心一遠心，是投照角度把頰舌重疊的根管分開所致；圖B正角度照射時兩者重疊，可知並非近遠心排列。\n❌ (D) 同理，遠心位置的影像是頰側根管的投影，不是獨立的遠心根管。\n📚 出處：Cohen's Pathways of the Pulp（Diagnostic Imaging／Radiographic Interpretation：SLOB rule、cone shift technique）。"
   },
   {
    "n": 6,
@@ -111,7 +112,8 @@ window.APP_EXAM_PAPERS['den-109-1-dent3'] = {
     "震盪（concussion）"
    ],
    "a": 0,
-   "fig": "img/q/109020_304_33_7.webp"
+   "fig": "img/q/109020_304_33_7.webp",
+   "exp": "✅ (A) 根尖片顯示患牙根尖與側面的牙周韌帶空間增寬；CBCT 矢狀切面更可見牙根偏離原齒槽窩、往唇側移位，腭側與窩壁間出現明顯空隙，唇側骨板也不完整。牙齒沿非長軸方向移位並伴隨齒槽窩骨折，即為側向脫位。\n❌ (B) 突出脫位是牙齒沿長軸往切端方向部分脫出，齒槽骨通常完整；本例主要是唇腭向的移位。\n❌ (C) 半脫位時牙齒鬆動、齦溝可能出血，但牙齒沒有移位，影像上位置大致正常。\n❌ (D) 震盪只有叩痛，既無移位也無異常鬆動，X 光通常無異常。\n📚 出處：Andreasen, Textbook and Color Atlas of Traumatic Injuries to the Teeth（Extrusive Luxation and Lateral Luxation）。"
   },
   {
    "n": 8,

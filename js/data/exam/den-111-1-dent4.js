@@ -930,7 +930,8 @@ window.APP_EXAM_PAPERS['den-111-1-dent4'] = {
     "下顎舌骨嵴（mylohyoid ridge）"
    ],
    "a": 0,
-   "fig": "img/q/111020_304_44_65.webp"
+   "fig": "img/q/111020_304_44_65.webp",
+   "exp": "✅ (A) 箭頭指在下顎骨正中聯合的舌側面，可見一對小而尖的放射線不透過性突起，這正是頦結節，為頦舌肌與頦舌骨肌的附著處。下顎咬合片由下往上投照，最能看出它自舌側皮質骨突出的樣子。\n❌ (B) 下顎小舌位於下顎枝內側面、下顎孔前方，是蝶下顎韌帶的附著處，不在前牙正中區。\n❌ (C) 頦骨嵴位於下顎前部的唇側面，若出現應在門齒的唇側，而箭頭所指在舌側。\n❌ (D) 下顎舌骨嵴是沿下顎骨體舌側、由臼齒區斜向前下走的長條骨嵴，不是正中線上的小突起。\n📚 出處：White & Pharoah, Oral Radiology: Principles and Interpretation（Intraoral Anatomy：genial tubercles）。"
   },
   {
    "n": 66,

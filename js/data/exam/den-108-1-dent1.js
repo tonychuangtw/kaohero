@@ -370,7 +370,8 @@ window.APP_EXAM_PAPERS['den-108-1-dent1'] = {
     "13"
    ],
    "a": 1,
-   "fig": "img/q/108030_303_11_25.webp"
+   "fig": "img/q/108030_303_11_25.webp",
+   "exp": "✅ (B) 圖中符號為「┌5」，屬 Palmer 標記法：直線在左、橫線在上，代表病人的左下象限，5 為第二小臼齒，所以是左下第二小臼齒（FDI 35）。通用系統由右上第三大臼齒 1 號編到左上 16 號，再由左下第三大臼齒 17 號往右編：17、18、19 為大臼齒，20 即左下第二小臼齒。\n❌ (A) 29 是右下第二小臼齒（FDI 45），左右相反。\n❌ (C) 4 是右上第二小臼齒（FDI 15），上下、左右都不對。\n❌ (D) 13 是左上第二小臼齒（FDI 25），上下顎相反。\n📚 出處：Wheeler's Dental Anatomy, Physiology, and Occlusion（Introduction to Dental Anatomy：Tooth Numbering Systems）。"
   },
   {
    "n": 26,

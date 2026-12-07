@@ -790,7 +790,8 @@ window.APP_EXAM_PAPERS['den-110-2-dent4'] = {
     "oblique view"
    ],
    "a": 2,
-   "fig": "img/q/110100_304_44_55.webp"
+   "fig": "img/q/110100_304_44_55.webp",
+   "exp": "✅ (C) 影像中下顎骨呈弓形投影在顱底上，兩側顴弓像提把一樣分開顯現，這是中心射線由頦下往頭頂方向投照的頦下顱頂像（submentovertex view），最適合觀察顴弓骨折與顱底。\n❌ (A) Towne view 是由前上往後下投照的前後向像，主要看髁突頸、下顎枝與枕骨，不會呈現整個下顎弓。\n❌ (B) Waters view 是頭後仰的枕頦投照，主要看上顎竇、眼眶下緣與顴骨，畫面應為正面顏面骨。\n❌ (D) 斜位像（oblique view）用於展開單側下顎骨體與下顎枝，不會出現兩側對稱的顴弓與下顎弓。\n📚 出處：White & Pharoah, Oral Radiology: Principles and Interpretation（Extraoral Projections：Submentovertex projection）。"
   },
   {
    "n": 56,
@@ -804,7 +805,8 @@ window.APP_EXAM_PAPERS['den-110-2-dent4'] = {
     "comminuted fracture"
    ],
    "a": 2,
-   "fig": "img/q/110100_304_44_55.webp"
+   "fig": "img/q/110100_304_44_55.webp",
+   "exp": "✅ (C) 這張頦下顱頂像中，一側顴弓完整呈弧形，另一側顴弓則連續性中斷、骨段受外力壓迫而向內移位。這是側面受撞擊後骨頭被壓陷的型態，選項中以壓迫性骨折最符合。\n❌ (A) favorable fracture 用於下顎骨，指骨折線方向使肌肉拉力讓斷端靠攏、不易移位，不是描述顴弓的壓陷。\n❌ (B) 青枝骨折是一側皮質骨斷裂、另一側僅彎曲，多見於兒童；圖中斷端已分離移位，不符。\n❌ (D) 粉碎性骨折指同一處碎成多塊小骨片，圖中主要是骨段壓陷移位，並非多塊碎裂。\n📚 出處：Hupp, Contemporary Oral and Maxillofacial Surgery（Management of Facial Fractures：Zygomatic arch fracture 與骨折分類）。"
   },
   {
    "n": 57,

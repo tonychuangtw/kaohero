@@ -506,7 +506,8 @@ window.APP_EXAM_PAPERS['den-107-1-dent4'] = {
     "①②③"
    ],
    "a": 2,
-   "fig": "img/q/107020_304_44_35.webp"
+   "fig": "img/q/107020_304_44_35.webp",
+   "exp": "✅ (C) 唾液腺導管發炎時，主導管與分枝會擴張、粗細不均，呈臘腸狀或粗短的枯枝狀。①的腺內導管明顯擴張且不規則；③的主導管顯著變粗並有結石造成的充盈缺損（箭頭處），腺內分枝也擴張，屬阻塞後的發炎變化，故為①③。\n❌ (A) ②的主導管細而均勻、管壁平滑，沒有擴張或串珠狀變化，不屬於發炎表現。\n❌ (B) 同樣誤納入②，且漏掉導管明顯擴張不規則的①。\n❌ (D) ②不具發炎徵象，三張不能全選。\n📚 出處：White & Pharoah, Oral Radiology: Principles and Interpretation（Salivary Gland Diseases：Sialography，sialodochitis 與 sialolithiasis）。"
   },
   {
    "n": 36,
@@ -773,7 +774,8 @@ window.APP_EXAM_PAPERS['den-107-1-dent4'] = {
     "Enucleation"
    ],
    "a": 2,
-   "fig": "img/q/107020_304_44_53.webp"
+   "fig": "img/q/107020_304_44_53.webp",
+   "exp": "✅ (C) 影像顯示 9 歲男童左下顎後方有膨脹性多房透射病灶，內有細而直的骨小樑隔，最符合齒源性黏液瘤。這是良性但具局部侵犯性的腫瘤，以手術為主；它對放射線不敏感，兒童接受照射還有生長障礙、放射性骨壞死與誘發惡性腫瘤的風險，因此手術合併放射治療最不正確。\n❌ (A) 刮除術可用於較小的病灶，優點是保留骨骼，但須長期追蹤復發。\n❌ (B) 病灶較大時，因腫瘤無包膜且會滲入骨小樑間，部分切除可取得較安全的邊緣，是合理選擇。\n❌ (D) 剜除術屬保守性手術，考量兒童的顎骨發育可以採用，但復發率較高，需密切追蹤。\n📚 出處：Neville, Oral and Maxillofacial Pathology（Odontogenic Cysts and Tumors：Odontogenic myxoma）。"
   },
   {
    "n": 55,

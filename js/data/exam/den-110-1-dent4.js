@@ -912,7 +912,8 @@ window.APP_EXAM_PAPERS['den-110-1-dent4'] = {
     "唾液腺結石（sialolithiases）"
    ],
    "a": 2,
-   "fig": "img/q/110020_304_44_64.webp"
+   "fig": "img/q/110020_304_44_64.webp",
+   "exp": "✅ (C) 箭頭指的是兩側對稱、位於下顎枝後內側的小圓形骨影，外圈為皮質骨。莖突是由顳骨往前下方伸出的細長骨突，在軸狀切面上被橫切，就呈現這種成對的小圓點。\n❌ (A) 第一頸椎位於中線後方，為圍繞齒突的較大骨塊，即圖中下方中央圓形齒突兩旁的構造，不是箭頭所指。\n❌ (B) 舌骨位於下顎骨下方、約第三頸椎高度，此切面在上顎竇高度，不會出現舌骨。\n❌ (D) 唾液腺結石多為單側、均質的鈣化，位於腺體或導管走向上，不會兩側對稱且具有皮質骨外緣。\n📚 出處：White & Pharoah, Oral Radiology: Principles and Interpretation（Cone Beam CT：Anatomy，styloid process）。"
   },
   {
    "n": 65,
@@ -1145,7 +1146,8 @@ window.APP_EXAM_PAPERS['den-110-1-dent4'] = {
     "靜脈結石（phleboliths）"
    ],
    "a": 1,
-   "fig": "img/q/110020_304_44_79.webp"
+   "fig": "img/q/110020_304_44_79.webp",
+   "exp": "✅ (B) 電腦斷層顯示兩側下顎舌側有多個分葉狀、緻密均勻的骨性突起，基底與舌側皮質骨相連，分布由犬齒、小臼齒區往後延伸。雙側、與皮質骨相連的良性骨增生，正是下顎隆突的典型表現。\n❌ (A) 涎石位於口底軟組織的頜下腺導管內，應與下顎骨分離，且多為單側。\n❌ (C) 牙瘤位於顎骨內，內含牙釉質、牙本質等牙齒樣構造，周圍有透射帶，不會長在舌側骨表面。\n❌ (D) 靜脈結石位於軟組織血管病變內，呈同心圓狀的小圓形鈣化，不與骨面相連。\n📚 出處：White & Pharoah, Oral Radiology: Principles and Interpretation（Benign Tumors and Hyperplasias：Torus mandibularis）。"
   }
  ]
 };

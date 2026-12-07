@@ -367,7 +367,8 @@ window.APP_EXAM_PAPERS['den-110-1-dent1'] = {
     "47"
    ],
    "a": 1,
-   "fig": "img/q/110020_303_11_25.webp"
+   "fig": "img/q/110020_303_11_25.webp",
+   "exp": "✅ (B) 圖中符號為「└7」，屬 Palmer 標記法：直線在左、橫線在下，代表病人的左上象限，7 為第二大臼齒，所以是左上第二大臼齒。FDI 系統以第一碼表示象限，恆牙左上為 2，故為 27。\n❌ (A) 17 是右上第二大臼齒，Palmer 符號的直線應在數字右側。\n❌ (C) 37 是左下第二大臼齒，Palmer 符號的橫線應在數字上方。\n❌ (D) 47 是右下第二大臼齒，直線應在右側、橫線應在上方。\n📚 出處：Wheeler's Dental Anatomy, Physiology, and Occlusion（Introduction to Dental Anatomy：Tooth Numbering Systems）。"
   },
   {
    "n": 26,

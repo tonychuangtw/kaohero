@@ -144,7 +144,8 @@ window.APP_EXAM_PAPERS['den-106-2-dent1'] = {
     "標示D：下顎孔（mandibular foramen）"
    ],
    "a": 1,
-   "fig": "img/q/106100_303_11_9.webp"
+   "fig": "img/q/106100_303_11_9.webp",
+   "exp": "✅ (B) 此標示錯誤。B 指到的是髁突前上方、切面呈骨小樑的顳骨突起，應為關節結節（articular tubercle，又稱關節隆起）。關節盤是夾在髁突與下顎窩之間的薄層纖維軟骨，位在 B 的後方，切面上不會有骨小樑。\n❌ (A) 標示正確：A 由蝶骨棘往下呈扇形展開，附著於下顎小舌，為蝶下顎韌帶。\n❌ (C) 標示正確：C 由莖突往前下延伸至下顎角後緣，為莖突下顎韌帶，可限制下顎過度前突。\n❌ (D) 標示正確：D 指在下顎枝內側面、蝶下顎韌帶附著處下方的開口，即下齒槽神經血管進入的下顎孔。\n📚 出處：Netter, Atlas of Human Anatomy（Head and Neck：Temporomandibular Joint）。"
   },
   {
    "n": 10,
@@ -285,7 +286,8 @@ window.APP_EXAM_PAPERS['den-106-2-dent1'] = {
     "標示D：內翼肌（medial pterygoid muscle）"
    ],
    "a": 0,
-   "fig": "img/q/106100_303_11_19.webp"
+   "fig": "img/q/106100_303_11_19.webp",
+   "exp": "✅ (A) 此標示錯誤。A 指的神經由下顎神經後幹發出，往後繞過髁突頸後方，再於耳前往上走向顳部，應為耳顳神經（auriculotemporal nerve）。顳部淺層的感覺分枝只是它的末梢，這一段主幹不稱為顳淺神經。\n❌ (B) 標示正確：B 由下顎神經前幹發出，往前下走向頰部與臼齒區頰側牙齦，為管感覺的頰神經（長頰神經）。\n❌ (C) 標示正確：C 走在下顎管內，沿途分枝到下顎牙齒，為下齒槽神經。\n❌ (D) 標示正確：D 由翼突區往後下走到下顎枝與下顎角的內側面，為內翼肌。\n📚 出處：Netter, Atlas of Human Anatomy（Head and Neck：Mandibular Nerve, CN V3）。"
   },
   {
    "n": 20,

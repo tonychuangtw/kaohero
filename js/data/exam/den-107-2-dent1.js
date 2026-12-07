@@ -112,7 +112,8 @@ window.APP_EXAM_PAPERS['den-107-2-dent1'] = {
     "標示4處為中咽縮肌（middle constrictor of pharynx）"
    ],
    "a": 1,
-   "fig": "img/q/107100_303_11_7.webp"
+   "fig": "img/q/107100_303_11_7.webp",
+   "exp": "✅ (B) 此標示不合理。標示2位於舌骨體下緣、最靠近中線處，這裡是胸骨舌骨肌（sternohyoid）的附著處。甲狀舌骨肌附著在較外側的舌骨大角與舌骨體外側部下緣，不在正中位置。\n❌ (A) 合理：標示1在舌骨體上緣近中線處，為頦舌肌（圖中稱頦舌骨舌肌）下部纖維的附著處。\n❌ (C) 合理：標示3在舌骨體下緣、緊鄰胸骨舌骨肌外側，為肩胛舌骨肌上腹的附著處。\n❌ (D) 合理：標示4沿舌骨大角上面走行，為中咽縮肌的起始處，舌骨舌肌則附著於其外側。\n📚 出處：Gray's Anatomy（Neck：Hyoid bone 之肌肉附著）。"
   },
   {
    "n": 8,
@@ -408,7 +409,8 @@ window.APP_EXAM_PAPERS['den-107-2-dent1'] = {
     "左側下顎第一乳臼齒"
    ],
    "a": 3,
-   "fig": "img/q/107100_303_11_28.webp"
+   "fig": "img/q/107100_303_11_28.webp",
+   "exp": "✅ (D) 圖中符號為「┌D」：直線在左代表病人的左側，橫線在上代表下顎，因此是左下象限。Palmer 標記法的乳牙由中線往後以 A～E 表示，A 正中門齒、B 側門齒、C 犬齒、D 第一乳臼齒、E 第二乳臼齒，故為左側下顎第一乳臼齒。\n❌ (A) 右側上顎乳犬齒的字母應為 C，直線在右、橫線在下。\n❌ (B) 左側上顎第二乳臼齒的字母應為 E，且橫線應在字母下方。\n❌ (C) 右側下顎第一乳臼齒字母同為 D、橫線同在上方，但直線應在字母右側。\n📚 出處：Wheeler's Dental Anatomy, Physiology, and Occlusion（Introduction to Dental Anatomy：Tooth Numbering Systems）。"
   },
   {
    "n": 29,

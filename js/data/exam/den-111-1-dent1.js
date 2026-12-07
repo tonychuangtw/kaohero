@@ -139,7 +139,8 @@ window.APP_EXAM_PAPERS['den-111-1-dent1'] = {
     "標示D：外頸靜脈"
    ],
    "a": 3,
-   "fig": "img/q/111020_303_11_9.webp"
+   "fig": "img/q/111020_303_11_9.webp",
+   "exp": "✅ (D) 此標示錯誤。D 是與頸動脈並行於頸動脈鞘內的粗大靜脈，位在動脈外側，並接受舌部回流的靜脈，應為內頸靜脈。外頸靜脈走在胸鎖乳突肌的表面，屬淺層靜脈，不會緊貼頸總動脈。\n❌ (A) 標示正確：A 在頸動脈分叉之上繼續往顱底直行，頸部沒有分枝，為內頸動脈；圖中另已標出外頸動脈。\n❌ (B) 標示正確：B 位於舌下方、頦舌肌外側、靠近下顎骨前部內側，為舌下腺。\n❌ (C) 標示正確：C 是伴隨舌下神經走在舌骨舌肌表面的細靜脈，即舌下神經伴行靜脈。\n📚 出處：Netter, Atlas of Human Anatomy（Head and Neck：Tongue 與 Carotid sheath 之血管神經）。"
   },
   {
    "n": 10,
@@ -352,7 +353,8 @@ window.APP_EXAM_PAPERS['den-111-1-dent1'] = {
     "L"
    ],
    "a": 1,
-   "fig": "img/q/111020_303_11_24.webp"
+   "fig": "img/q/111020_303_11_24.webp",
+   "exp": "✅ (B) 圖中符號為「└D」，屬 Palmer 標記法：直線在左、橫線在下，代表病人的左上象限；英文字母 D 代表第一乳臼齒，所以是左上第一乳臼齒。通用系統的乳牙由右上第二乳臼齒 A 依序編到左上第二乳臼齒 J，左上第一乳臼齒為 I。\n❌ (A) B 是右上第一乳臼齒，左右相反。\n❌ (C) S 是右下第一乳臼齒，上下、左右都不對。\n❌ (D) L 是左下第一乳臼齒，上下顎相反；其 Palmer 符號的橫線應在字母上方。\n📚 出處：Wheeler's Dental Anatomy, Physiology, and Occlusion（Introduction to Dental Anatomy：Tooth Numbering Systems）。"
   },
   {
    "n": 25,

@@ -506,7 +506,8 @@ window.APP_EXAM_PAPERS['den-108-1-dent6'] = {
     "21.0"
    ],
    "a": 3,
-   "fig": "img/q/108030_304_66_35.webp"
+   "fig": "img/q/108030_304_66_35.webp",
+   "exp": "✅ (D) Moyers 分析不論預估上顎或下顎，都以「下顎四顆恆門齒」的寬度總和查表：31＋41＋32＋42＝5＋5＋5.5＋5.5＝21.0 mm。在測量值 21.0 那一欄查下顎列，得 21.0 mm，即單側下顎犬齒與第一、第二小臼齒的預估寬度總和。\n❌ (A) 23.1 是誤用上顎四顆門齒總和（7＋7＋5＋5＝24.0）查表，又查了上顎列的結果。\n❌ (B) 22.8 是誤用上顎門齒總和 24.0，再查下顎列的結果。\n❌ (C) 21.5 是測量值 21.0 所對應的上顎列數值，題目問的是下顎。\n📚 出處：McDonald and Avery's Dentistry for the Child and Adolescent（Managing the Developing Occlusion：Moyers mixed dentition analysis）。"
   },
   {
    "n": 36,

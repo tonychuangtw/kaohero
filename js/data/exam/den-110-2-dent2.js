@@ -266,7 +266,8 @@ window.APP_EXAM_PAPERS['den-110-2-dent2'] = {
     "牙齦囊腫（gingival cyst）"
    ],
    "a": 3,
-   "fig": "img/q/110101_303_22_18.webp"
+   "fig": "img/q/110101_303_22_18.webp",
+   "exp": "✅ (D) 照片中病變位於右下犬齒、側門齒附近的唇側附連牙齦，為表面平滑、略帶藍灰色的小圓頂狀腫起，且 X 光顯示顎骨無病變。這符合成人牙齦囊腫：源自牙板殘留，好發於下顎犬齒與小臼齒區的唇側牙齦，屬軟組織病變。\n❌ (A) 黏液囊腫來自小唾液腺導管破裂，最常見於下唇；附連牙齦一般沒有小唾液腺，極少發生。\n❌ (B) 側位牙周囊腫好發部位相同，但位於骨內，X 光應見牙根側面有邊界清楚的透射影像。\n❌ (C) 腺狀齒源性囊腫是骨內病變，常呈較大的單房或多房透射影像並具侵犯性，與顎骨無病變不符。\n📚 出處：Neville, Oral and Maxillofacial Pathology（Odontogenic Cysts and Tumors：Gingival cyst of the adult）。"
   },
   {
    "n": 19,
