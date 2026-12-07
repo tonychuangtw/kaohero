@@ -351,7 +351,8 @@ window.APP_EXAM_PAPERS['vet-115-2-vet4'] = {
     "靜脈注射含 NaHCO3 的生理鹽水"
    ],
    "a": 3,
-   "fig": "img/q/115090_314_1004_24.webp"
+   "fig": "img/q/115090_314_1004_24.webp",
+   "exp": "✅ (D) 小牛脫水達 10％且無法站立，應靜脈補液。嚴重下痢常伴代謝性酸中毒，含 NaHCO₃ 的生理鹽水可同時補充循環血量、矯正酸中毒。\n❌ (A) 單靠口服生理食鹽水難以及時矯正重度脫水，也無法補充流失的鹼。\n❌ (B) 5％葡萄糖液可補充能量，但缺乏鈉及鹼化成分，無法充分補償下痢造成的損失。\n❌ (C) 是否補鉀須依血鉀評估，且補鉀無法矯正碳酸氫鹽缺乏。\n📚 出處：《Merck Veterinary Manual》〈[新生反芻動物下痢](https://www.merckvetmanual.com/digestive-system/intestinal-diseases-in-ruminants/diarrhea-in-neonatal-ruminants)〉"
   },
   {
    "n": 25,
@@ -393,7 +394,8 @@ window.APP_EXAM_PAPERS['vet-115-2-vet4'] = {
     "near-far-far-near suture"
    ],
    "a": 0,
-   "fig": "img/q/115090_314_1004_27.webp"
+   "fig": "img/q/115090_314_1004_27.webp",
+   "exp": "✅ (A) 圖中每一針的縫線都穿過前一針的線圈，在切口同一側形成一排相扣的線環，是 Ford 連續互鎖縫合。\n❌ (B) 十字褥式縫合的兩段縫線在皮膚表面交叉成 X 形，每組各自打結。\n❌ (C) 連續水平褥式縫合的表面線段沿兩側創緣交替排列，各針之間沒有互鎖線環。\n❌ (D) 近－遠－遠－近縫合依針孔距創緣的遠近辨識，遠針承受張力，近針對合創緣。\n📚 出處：《Large Animal Surgery – Supplemental Notes》〈[Suturing – skin closure](https://open.lib.umn.edu/largeanimalsurgery/chapter/suturing-skin/)〉"
   },
   {
    "n": 28,
