@@ -33,16 +33,14 @@ window.APP_EXAM_PAPERS['rad-115-2-rad6'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "試計算 10 mg 無載體（carrier-free）的 F 離子，其比活度（specific activity）為何？（t1/2＝110 min，單位為 MBq/mmol）",
+   "q": "試計算10 mg無載體（carrier-free）的¹⁸F⁻離子，其比活度（specific activity）為何？（t₁/₂＝110 min，單位為MBq/mmol）",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "9.48×10⁷ MBq/mmol",
+    "3.51×10¹⁰ MBq/mmol",
+    "6.32×10¹⁰ MBq/mmol",
+    "3.51×10¹¹ MBq/mmol"
    ],
    "a": 2,
-   "fig": "img/q/115090_309_0605_2.webp",
-   "needfig": true,
    "exp": "✅ (C) 無載體表示每 1 mmol 氟離子含 6.02×10²⁰ 個 ¹⁸F 核。由 A＝λN，莫耳比活度＝[ln 2／(110×60)]×6.02×10²⁰÷10⁶＝6.32×10¹⁰ MBq/mmol。\n❌ (A) 半衰期為 6600 秒，故每 mmol 的活度為 6.32×10¹⁶ Bq，換算成 MBq 後仍有 10¹⁰ 的量級。\n❌ (B) 10 mg ¹⁸F 約為 0.556 mmol，樣品總活度為 3.51×10¹⁰ MBq，還要除以 0.556 mmol 才得到比活度。\n❌ (D) 無載體樣品的活度與莫耳數成正比，取樣量會在相除時消去，不能因取樣 10 mg 就將總活度乘以 10。\n📚 出處：放射性衰變定律（A＝λN）與無載體核種的莫耳比活度"
   },
   {

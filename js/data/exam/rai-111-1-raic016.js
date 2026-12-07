@@ -33,16 +33,14 @@ window.APP_EXAM_PAPERS['rai-111-1-raic016'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "某增強型NMOS場效電晶體的V_t=1 V、μₙC_ox(W/L)=25 μA/V²，今若其源極（Source）電壓0.5 V，汲極（Drain）電壓1.5 V，閘極（Gate）電壓1.0 V，則此電晶體工作在：",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "飽和區（Saturation Region）",
+    "截止區（Cutoff Region）",
+    "三極體區（Triode Region）",
+    "主動區（Active Region）"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/111070_909_2003_2.webp",
    "exp": "✅ (B) 閘源電壓 VGS＝1.0－0.5＝0.5 V，低於臨界電壓 1 V。增強型 NMOS 尚未形成強反轉通道，工作於截止區。\n❌ (A) 進入飽和區須先形成通道，僅有正的汲源電壓仍不足以導通。\n❌ (C) 三極體區須滿足 VGS＞Vt 且 VDS＜VGS－Vt，第一項條件即未滿足。\n❌ (D) 主動區須有受閘源電壓控制的通道電流，本題的閘源電壓低於臨界值。\n📚 出處：增強型 MOSFET 的偏壓與工作區判定"
   },
   {

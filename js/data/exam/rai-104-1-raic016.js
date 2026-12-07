@@ -122,14 +122,12 @@ window.APP_EXAM_PAPERS['rai-104-1-raic016'] = {
    "type": "single",
    "q": "當一雙極接面電晶體（BJT）操作於主動模式，其轉導值（transconductance）gm 與集極電流 IC 的關係為：",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "g_m∝I_C",
+    "g_m∝√I_C",
+    "g_m∝1/√I_C",
+    "g_m∝1/I_C"
    ],
    "a": 0,
-   "fig": "img/q/104070_909_2104_8.webp",
-   "needfig": true,
    "exp": "✅ (A) BJT 在順向主動區有 I_C≈I_S·exp(V_BE/V_T)。對 V_BE 微分得轉導 gₘ＝I_C/V_T，因此溫度固定時，gₘ 與 I_C 成正比。\n❌ (B) 平方根關係適用於遵循平方律的飽和區 MOSFET，BJT 的電流遵循指數律。\n❌ (C) 此式預測電流越大、轉導越小，與 gₘ＝I_C/V_T 相反。\n❌ (D) 與 I_C 成反比的是 1/gₘ＝V_T/I_C。\n📚 出處：雙極接面電晶體的順向主動區與小訊號轉導"
   },
   {

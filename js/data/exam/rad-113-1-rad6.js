@@ -426,15 +426,13 @@ window.APP_EXAM_PAPERS['rad-113-1-rad6'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "與 ⁹⁹ᵐTc-MDP 比較，以 ¹⁸F-FDG 偵測下列何種類型的癌症骨轉移靈敏度較高？ 成骨活性（osteoblastic activity）明顯的骨轉移 對蝕骨活性（osteoclastic activity）明顯的骨轉移 侵犯骨髓（bone marrow）",
+   "q": "與⁹⁹ᵐTc-MDP比較，以¹⁸F-FDG偵測下列何種類型的癌症骨轉移靈敏度較高？①成骨活性（osteoblastic activity）明顯的骨轉移 ②對蝕骨活性（osteoclastic activity）明顯的骨轉移 ③侵犯骨髓（bone marrow）",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "僅①②",
+    "僅①③",
+    "僅②③",
+    "①②③"
    ],
-   "needfig": true,
-   "fig": "img/q/113020_309_66_30.webp",
    "a": 2,
    "exp": "✅ (C) ②溶骨性轉移及③骨髓侵犯可有活躍的腫瘤糖代謝，即使尚無明顯成骨反應，FDG 也能顯示病灶。\n❌ (A) ①成骨活性強時 MDP 容易聚集，且此組漏掉③。\n❌ (B) 骨髓侵犯選對，但漏掉成骨反應可能很弱的②溶骨性轉移。\n❌ (D) 把①也列入，忽略 MDP 本身對活躍成骨反應相當敏感。\n📚 出處：骨轉移的腫瘤糖代謝與成骨反應造影"
   },
