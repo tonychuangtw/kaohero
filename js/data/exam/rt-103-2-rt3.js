@@ -167,7 +167,8 @@ window.APP_EXAM_PAPERS['rt-103-2-rt3'] = {
     "①②③④"
    ],
    "a": 1,
-   "fig": "img/q/103090_306_33_11.webp"
+   "fig": "img/q/103090_306_33_11.webp",
+   "exp": "✅ (B) E 型鋼瓶便於移動。裝氧氣時，可供心肺復甦急救及病人轉送時使用；裝氧化亞氮（N₂O，笑氣）時，可供麻醉機使用，故①②③皆正確。\n❌ (A) 漏列③。氧化亞氮是吸入性麻醉氣體，可由 E 型鋼瓶供應。\n❌ (C) 僅選④，漏掉 E 型鋼瓶常見的急救供氧、轉送供氧及麻醉供氣用途。\n❌ (D) 多列④。吸入性一氧化氮（NO）治療使用專用氣瓶與輸送系統，例如 INOmax 採 D 型或 88 型鋼瓶。\n📚 出處：醫療氣體鋼瓶的規格與用途。[《Anesthesia Equipment Simplified》〈Pneumatic Systems〉](https://accessanesthesiology.mhmedical.com/content.aspx?bookid=871&sectionid=51860168)、[INOmax 仿單〈供應規格〉](https://www.accessdata.fda.gov/drugsatfda_docs/label/1999/20845lbl.htm)"
   },
   {
    "n": 12,
