@@ -370,7 +370,8 @@ window.APP_EXAM_PAPERS['mid-104-2-mid5'] = {
     "使用他人的精子做人工受精（AI）"
    ],
    "a": 2,
-   "fig": "img/q/104090_310_55_26.webp"
+   "fig": "img/q/104090_310_55_26.webp",
+   "exp": "✅ (C) 精子活動力雖低，但每毫升仍有 1.4 億 × 25%＝3,500 萬個活動精子。可先篩洗並集中活動精子，再注入子宮腔，縮短精子到達輸卵管的距離。\n❌ (A) Clomiphene 可刺激促性腺激素分泌。本例荷爾蒙正常，單為改善精子活動力而用藥，效益有限。\n❌ (B) 體外受精需取卵。若篩洗後活動精子總數過低，或多次子宮內授精未成功，再考慮此法。\n❌ (D) 病人本身仍有可供授精的活動精子，沒有優先使用捐贈精子的理由。\n📚 出處：[AUA／ASRM《男性不孕症診療指引》第二部分：活動精子總數與子宮內授精](https://www.asrm.org/practice-guidance/practice-committee-documents/diagnosis-and-treatment-of-infertility-in-men-aua-asrm-guideline-part2/)"
   },
   {
    "n": 27,
