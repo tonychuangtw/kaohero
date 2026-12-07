@@ -280,6 +280,11 @@ PY
     [ "$DRY" = 1 ] && break
     [ "$ONCE" = 1 ] && break; continue
   fi
+  # 題圖剛加、runner 還沒拿到（別人的 commit 還沒推完）：等 2 分再試，最多 5 次，不算失敗（2026-12-07 因此一條連敗 3 次收工）
+  if grep -q 'image unavailable' "$T/err.txt" 2>/dev/null && [ ! -s "$T/patch.json" ] && [ "$DRY" != 1 ] && [ "${imgwait:-0}" -lt 5 ]; then
+    imgwait=$((${imgwait:-0}+1)); log "$pid 題圖還沒到 runner，等 2 分再試（$imgwait/5）"; sleep 120; continue
+  fi
+  imgwait=0
   if [ ! -s "$T/patch.json" ] && [ ! -s "$T/skip.json" ]; then
     log "$pid 失敗：模型沒寫 patch/skip（rc=$rc $usage ${secs}s）$(tail -c 200 "$T/err.txt" | tr '\n' ' ')"
     fails=$((fails+1)); consec_fail=$((consec_fail+1))

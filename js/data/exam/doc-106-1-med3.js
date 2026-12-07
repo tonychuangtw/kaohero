@@ -37,7 +37,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med3'] = {
    "o": [
     "血壓上升且脈搏壓變寬",
     "呼氣時，頸動脈擴張可能更形顯著",
-    "少數病例聽診時會有心包敲擊音（pericardial knock），有些會出現｢奇脈｣（paradoxical pulse）",
+    "少數病例聽診時會有心包敲擊音（pericardial knock），有些會出現「奇脈」（paradoxical pulse）",
     "胸部X光片呈現肺鬱血（lung congestion）現象"
    ],
    "a": 2,

@@ -360,7 +360,7 @@ window.APP_EXAM_PAPERS['tea-112-1-t3001'] = {
     "自我效能(self-efficacy)",
     "學術樂觀(academic optimism)",
     "幸福感(psychological well-being)",
-    "組織承諾(organizational commitment)≥第貳部分、"
+    "組織承諾(organizational commitment)"
    ],
    "a": 2,
    "exp": "✅ (C) 兼具工作意義感、良好人際關係、投入與成就感，並能正向面對挑戰，屬心理幸福感。\n❌ (A) 自我效能只涉及對自身能力的信念。\n❌ (B) 學術樂觀是學校集體層次的概念。\n❌ (D) 組織承諾指對組織的認同與留任意願。\n📚 出處：正向心理學—幸福感"

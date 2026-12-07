@@ -7,8 +7,8 @@ const ns = s => (s || '').replace(/\s+/g, '');
 // 外語卷會拿「Sometimes／Some times」當選項，空格不能忽略
 const key = (s, id) => /^tou-|^\w+-\d+-1-[a-z]+00[26]#/.test(id) ? s.trim() : ns(s);
 const RULES = [
-  ['相容字', q => /[⺀-⿟豈-﫿]/.test(q.q + q.o.join('') + (q.psg || '') + (q.exp || '')),
-    '有相容區漢字，搜尋會找不到 → python3 tools/clean_compat.py --write'],
+  ['相容字', q => /[⺀-⿟豈-﫿｢｣]/.test(q.q + q.o.join('') + (q.psg || '') + (q.exp || '')),
+    '有相容區漢字或半形引號，搜尋會找不到 → python3 tools/clean_compat.py --write'],
   ['選項相同', (q, id) => !q.fig && !OK_SAME.has(id) && new Set(q.o.map(s => key(s, id))).size < q.o.length,
     '兩個選項一模一樣 → 多半是符號或上標掉了，看原卷補字或裁圖掛 fig'],
   ['圈號全同', q => !q.fig && /①[^②-⑳]*①[^②-⑳]*①/.test(q.q) && !/[②-⑳]/.test(q.q),
@@ -17,6 +17,10 @@ const RULES = [
     '最後一個選項黏到下一題組的引言 → 切掉，文章掛到後面各題的 psg'],
   ['頁首黏選項', q => /(代號：\s*\d{4,5}|頁次：\s*\d|全[一二三四]張)/.test(q.o.join('\n')),
     '選項黏到頁首／頁次 → 切掉'],
+  ['教檢頁尾記號', (q, id) => /^tea-/.test(id) && /[★▲◆◇\uf0b2▼▽\uf0a4≡◎●○△≥]\s*$|第貳部分、|非選擇題\s*[（(]占/.test(q.o[q.o.length - 1] + '\n' + (q.psg || '')),
+    '頁尾的科目記號或「第貳部分、」黏在選項／文章尾 → 刪掉'],
+  ['矩陣括號殘片', q => !q.fig && /[⎡-⎭⎛-⎠]/.test(q.q + q.o.join('')),
+    '矩陣或分段函數的大括號被拆成碎片 → 對原卷改寫成一行文字，太複雜就裁圖掛 fig'],
   ['如圖沒圖', q => !q.fig && /(如下圖|下圖所示|附圖所示|如附圖|如圖所示|下圖為)/.test(q.q),
     '題幹說看圖卻沒有 fig → tools/figfill.py 從原卷裁'],
   ['畫底線沒圖', q => !q.fig && /(밑줄 친|下線部|畫底線|劃底線|畫線部分|劃線部分)/.test(q.q) && !/[「‘㉠-㉤]|접촉|전염/.test(q.q),

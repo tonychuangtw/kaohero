@@ -144,7 +144,7 @@ window.APP_EXAM_PAPERS['soc-107-1-s004'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "根據 Papell 和 Rothman（1962）的團體工作實務模型分類，｢失智症家屬互助團體」屬於下列何者？",
+   "q": "根據 Papell 和 Rothman（1962）的團體工作實務模型分類，「失智症家屬互助團體」屬於下列何者？",
    "o": [
     "社會目標模型（social goals model）",
     "治療模型（remedial model）",

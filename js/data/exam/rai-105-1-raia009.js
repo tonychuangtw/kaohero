@@ -266,7 +266,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raia009'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "離 散 隨 機 變 數 X 與 Y 之 結 合 機 率 質 量 函 數 （ joint probability mass function ） 為⎧ cx⎪ , if x = 1, 2, 3, y = 1, 2, 3PX , Y ( x, y ) = ⎨ y ，試求條件機率 P( X = 1 | Y ≤ 2) ：⎪⎩0, otherwise",
+   "q": "離散隨機變數 X 與 Y 之結合機率質量函數（joint probability mass function）為 P_X,Y(x, y) = cx/y，if x = 1, 2, 3，y = 1, 2, 3；otherwise 為 0。試求條件機率 P(X = 1 | Y ≤ 2)：",
    "o": [
     "1/ 6",
     "1/ 4",

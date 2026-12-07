@@ -80,7 +80,7 @@ window.APP_EXAM_PAPERS['tea-113-1-t2002'] = {
     "心理分析論",
     "社會學習論",
     "生態系統論",
-    "認知發展論◆"
+    "認知發展論"
    ],
    "a": 1,
    "exp": "✅ (B) 其他幼兒因看到小修受到讚美而跟著做，屬替代性增強下的觀察學習。\n❌ (A) 心理分析論以潛意識解釋行為。\n❌ (C) 生態系統論分析環境層次的影響。\n❌ (D) 認知發展論著重心智結構的建構。\n📚 出處：班度拉社會學習論"
@@ -150,7 +150,7 @@ window.APP_EXAM_PAPERS['tea-113-1-t2002'] = {
     "甲乙丙",
     "甲乙丁",
     "甲丙丁",
-    "乙丙丁◆"
+    "乙丙丁"
    ],
    "a": 0,
    "exp": "✅ (A) 他察覺自己同時有期待與害怕（覺察）、理解兩種情緒可以並存（理解），並以語言說出（表達）。\n❌ (B) 丁的情緒調節未在對話中出現。\n❌ (C) 誤含調節。\n❌ (D) 同樣誤含調節。\n📚 出處：幼兒園教保活動課程大綱—情緒領域"
@@ -220,7 +220,7 @@ window.APP_EXAM_PAPERS['tea-113-1-t2002'] = {
     "安安能應用基數原則(the cardinal principle)來計數",
     "安安能應用次序無關原則(the order-irrelevance)來計數",
     "小新已經有計數的抽象原則(the abstraction principle)概念",
-    "小新已經有計數的一對一原則(the one-to-one principle)概念◆"
+    "小新已經有計數的一對一原則(the one-to-one principle)概念"
    ],
    "a": 0,
    "exp": "✅ (A) 安安知道最後一個數詞代表總數，並據此糾正小新，顯示已掌握基數原則。\n❌ (B) 次序無關原則指從哪個物件開始數都不影響總數，安安反而堅持要從第一個開始。\n❌ (C) 抽象原則指任何事物都可被計數，此例未凸顯。\n❌ (D) 小新重複計數，正表示一對一原則尚未穩固。\n📚 出處：Gelman 與 Gallistel 計數五原則"
@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['tea-113-1-t2002'] = {
     "信任與不信任(trust vs. mistrust)",
     "活潑自主與羞愧懷疑(autonomy vs. shame and doubt)",
     "自動自發與退縮內疚(initiative vs. guilt)",
-    "勤勉與自卑(industry vs. inferiority)◆"
+    "勤勉與自卑(industry vs. inferiority)"
    ],
    "a": 1,
    "exp": "✅ (B) 一至三歲的幼兒因過度保護而無法自己動手，容易產生羞愧與懷疑，未能發展自主性。\n❌ (A) 信任與不信任是嬰兒期的課題。\n❌ (C) 自動自發與退縮內疚約在學前後期。\n❌ (D) 勤勉與自卑是學齡期的課題。\n📚 出處：艾瑞克森心理社會發展論"
@@ -360,7 +360,7 @@ window.APP_EXAM_PAPERS['tea-113-1-t2002'] = {
     "初級循環反應(primary circular reactions)",
     "次級循環反應(secondary circular reactions)",
     "協調次級反應(coordination of secondary circular reactions)",
-    "三級循環反應(tertiary circular reactions)◆非選擇題(占 30 分)"
+    "三級循環反應(tertiary circular reactions)"
    ],
    "a": 3,
    "exp": "✅ (D) 以不同方式反覆嘗試同一物體並觀察結果差異，屬三級循環反應的「主動實驗」。\n❌ (A) 初級循環反應以自己的身體為中心。\n❌ (B) 次級循環反應重複同一動作以重現有趣結果。\n❌ (C) 協調次級反應是把既有基模組合以達成目的。\n📚 出處：皮亞傑感覺動作期六階段"

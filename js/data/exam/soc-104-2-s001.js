@@ -496,7 +496,7 @@ window.APP_EXAM_PAPERS['soc-104-2-s001'] = {
    "q": "關於身心障礙社會工作，下列何者敘述錯誤？",
    "o": [
     "身心障礙類別共八類，包括多重障礙者和重要器官失去功能者",
-    "身心障礙分類採用｢國際健康功能與身心障礙分類」（International Classification of Functioning, Disability, and Health）",
+    "身心障礙分類採用「國際健康功能與身心障礙分類」（International Classification of Functioning, Disability, and Health）",
     "民國 104 年通過「身心障礙者權益保障法」部分條文修正",
     "身障福利機構負責人如有性騷擾、性侵害行為、施打毒品、暴力犯罪、行為不檢，經查證屬實者，應停止職務，不得繼任"
    ],

@@ -283,11 +283,11 @@ window.APP_EXAM_PAPERS['gao-108-1-g020'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "設隨機變數（random variable）X 和 Y 的聯合機率密度函數（joint probability density function）為⎧ 1 −( x / 4) −( y / 3) 0 < x < ∞ and 0 < y < ∞⎪ ef X ,Y ( x, y ) = ⎨12 , 。則機率 P[4 < X ≤ 12,0 < Y < ∞] 之值為何？⎪⎩ 0, elsewhere",
+   "q": "設隨機變數（random variable）X 和 Y 的聯合機率密度函數（joint probability density function）為 f_X,Y(x, y) = (1/12)e^(−(x/4)−(y/3))，0 < x < ∞ and 0 < y < ∞；elsewhere 為 0。則機率 P[4 < X ≤ 12, 0 < Y < ∞] 之值為何？",
    "o": [
-    "e−3 − e−4",
-    "e−1 − e−3",
-    "e−1 − e−4",
+    "e⁻³ − e⁻⁴",
+    "e⁻¹ − e⁻³",
+    "e⁻¹ − e⁻⁴",
     "2/3"
    ],
    "a": 1,

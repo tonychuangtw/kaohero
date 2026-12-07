@@ -3,8 +3,8 @@
 考選部部分 PDF 的文字層用這些碼位，畫面看起來一樣，但使用者搜尋、Google、錯題比對都對不到。
 用法：python3 tools/clean_compat.py [--write] [檔…]（預設 js/data/exam、js/data/essay 全部）"""
 import glob, re, sys, unicodedata
-RE = re.compile('[⺀-⿟豈-﫿]')
-EXTRA = {'⻑': '長', '⺠': '民', '⻄': '西'}      # NFKC 不會轉的
+RE = re.compile('[⺀-⿟豈-﫿｢｣]')
+EXTRA = {'⻑': '長', '⺠': '民', '⻄': '西'}      # NFKC 不會轉的；半形引號 ｢｣ NFKC 會轉成「」
 
 
 def fix(t):
