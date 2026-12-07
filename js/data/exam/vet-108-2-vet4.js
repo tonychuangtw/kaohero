@@ -1036,7 +1036,8 @@ window.APP_EXAM_PAPERS['vet-108-2-vet4'] = {
     "變大的右心室"
    ],
    "a": 0,
-   "fig": "img/q/108100_314_44_73.webp"
+   "fig": "img/q/108100_314_44_73.webp",
+   "exp": "✅ (A) 側照箭頭指向心影尾背側約 1～2 點鐘的隆起，此處為左心房。左心房擴大時可將左主支氣管向背側推移。\n❌ (B) 左心室形成心影尾腹側輪廓並延伸至心尖，位置比箭頭更靠腹側。\n❌ (C) 左心耳擴大時，典型表現是腹背照上左側心緣約 2～3 點鐘處局部突出。\n❌ (D) 右心室位於心影頭腹側，擴大時可增加心影與胸骨的接觸範圍。\n📚 出處：[塔夫茨大學獸醫心臟學講義〈Cardiovascular Radiology〉](https://sites.tufts.edu/cardiorush/cardiovascular-radiology-faculty-syllabus/)，犬側照心腔定位。"
   },
   {
    "n": 74,
@@ -1050,7 +1051,8 @@ window.APP_EXAM_PAPERS['vet-108-2-vet4'] = {
     "心臟10~11點鐘位置（D）"
    ],
    "a": 2,
-   "fig": "img/q/108100_314_44_73.webp"
+   "fig": "img/q/108100_314_44_73.webp",
+   "exp": "✅ (C) 腹背照上，左心房本體投影於氣管分岔尾側、左右主支氣管之間，對應圖中 C。左心房擴大可將兩支主支氣管向兩側推開。\n❌ (A) A 位於犬左側心緣約 2～3 點鐘處，對應左心耳。左心房本體的投影更靠近中線。\n❌ (B) B 位於約 5 點鐘、靠近心尖的左側心緣，該段輪廓由左心室形成。\n❌ (D) D 位於犬右側心緣約 10～11 點鐘處，該段輪廓主要由右心房形成。\n📚 出處：[塔夫茨大學獸醫心臟學講義〈Cardiovascular Radiology〉](https://sites.tufts.edu/cardiorush/cardiovascular-radiology-faculty-syllabus/)，犬腹背照心腔定位與心影時鐘法。"
   },
   {
    "n": 75,
