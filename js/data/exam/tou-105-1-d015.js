@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Berikut manakah pernyataan di bawah ini yang bukan merupakan kebiasaan makan orang Indonesia? Orang Indonesia suka makan dengan duduk di lantai. Orang Indonesia suka makan makanan pedas. ia suka makan makanan mentah.",
+   "q": "Berikut manakah pernyataan di bawah ini yang bukan merupakan kebiasaan makan orang Indonesia?",
    "o": [
     "",
     "",
@@ -191,7 +191,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Saat berwisata ke luar negeri, ada banyak hal yang harus diperhatikan. Di bawah ini manakah yang tidak termasuk hal yang harus di perhatikan? Jumlah penduduk negara tujuan. Hari libur dan festival menarik negara tujuan. ＿＿＿ Keamanan dan ketentuan khusus negara tujuan.",
+   "q": "Saat berwisata ke luar negeri, ada banyak hal yang harus diperhatikan. Di bawah ini manakah yang tidak termasuk hal yang harus di perhatikan?",
    "o": [
     "",
     "",
@@ -235,7 +235,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Apa arti dari peribahasa “ Sekali mendayung dua tiga pulau terlampaui”? Melakukan banyak tindakan dan hanya membuahkan sedikit hasil. akukan banyak tindakan dan membuahkan hasil berlipat.",
+   "q": "Apa arti dari peribahasa “ Sekali mendayung dua tiga pulau terlampaui”?",
    "o": [
     "",
     "",
@@ -335,7 +335,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Saat melakukan perjalanan wisata, Anda akan membawa beberapa barang keperluan. Berikut di bawah ini adalah hal–hal yang harus diperhatikan saat mempersiapkan barang bawaan, kecuali: Barang–barang tajam boleh dibawa masuk ke dalam kabin pesawat. Barang–barang tajam tidak boleh dibawa masuk ke dalam pesawat.- barang berharga tidak boleh diletakkan di dalam koper.–barang dalam bentuk cairan yang melebihi seratus ml tidak boleh dibawa masuk ke dalam kabin pesawat.",
+   "q": "Saat melakukan perjalanan wisata, Anda akan membawa beberapa barang keperluan. Berikut di bawah ini adalah hal–hal yang harus diperhatikan saat mempersiapkan barang bawaan, kecuali:",
    "o": [
     "",
     "",
@@ -351,7 +351,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Sebagai seorang pemandu wisata ada beberapa hal yang harus diperhatikan, kecuali: Ramah dan sabar dalam melayani tamu. Cekatan dalam pekerjaan dan mempunyai selera humor tinggi. Menggunakan gaya bahasa sembarangan dan bertingkah laku sesuka hati.",
+   "q": "Sebagai seorang pemandu wisata ada beberapa hal yang harus diperhatikan, kecuali:",
    "o": [
     "",
     "",
@@ -381,7 +381,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Selain tempat wisata yang menarik, Taiwan juga sangat terkenal dengan makanannya yang sangat enak. Berikut di bawah ini manakah hal yang berhubungan dengan budaya makan Taiwan? Makanan Taiwan sangat pedas dan asin. at mirip dengan makanan India. nan Taiwan banyak terdapat makanan mentah.",
+   "q": "Selain tempat wisata yang menarik, Taiwan juga sangat terkenal dengan makanannya yang sangat enak. Berikut di bawah ini manakah hal yang berhubungan dengan budaya makan Taiwan?",
    "o": [
     "",
     "",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Sebagai pemandu wisata yang bertanggung jawab, tidak hanya harus bisa berbahasa asing, jugaharus_____.pandai bernyanyiai menyetir mobil",
+   "q": "Sebagai pemandu wisata yang bertanggung jawab, tidak hanya harus bisa berbahasa asing, jugaharus_____.",
    "o": [
     "",
     "",
@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Berhati-hatilah saat berwisata sendirian, Anda harus waspada dengan pedagang yang menawarkan barang dagangan, kadang-kadang ada yang”ada udang di balik batu”. Apa makna dari peribahasa di atas? Mempunyai niat terselubung.",
+   "q": "Berhati-hatilah saat berwisata sendirian, Anda harus waspada dengan pedagang yang menawarkan barang dagangan, kadang-kadang ada yang”ada udang di balik batu”. Apa makna dari peribahasa di atas?",
    "o": [
     "",
     "",
@@ -429,7 +429,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Masyarakat Taiwan terkenal sangat ramah, selain itu mereka juga memiliki karakteristik lain. Berikut di bawah ini manakah yang bukan karakteristik masyarakat Taiwan? Cinta dengan produk dalam negeri. mereka terbiasa berbaris teratur di sebelah kiri.",
+   "q": "Masyarakat Taiwan terkenal sangat ramah, selain itu mereka juga memiliki karakteristik lain. Berikut di bawah ini manakah yang bukan karakteristik masyarakat Taiwan?",
    "o": [
     "",
     "",
@@ -459,7 +459,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Kini perfilman Indonesia didominasi oleh film barat, meskipun demikian popularitas film lokal tidak hilang di kalangan masyarakat.Apa makna kalimat di atas? Selain film barat, masyarakat Indonesia juga suka film lokal. rakat Indonesia tidak suka film barat maupun lokal.",
+   "q": "Kini perfilman Indonesia didominasi oleh film barat, meskipun demikian popularitas film lokal tidak hilang di kalangan masyarakat.Apa makna kalimat di atas?",
    "o": [
     "",
     "",
@@ -475,7 +475,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "Gaya hidup masyarakat sekarang, kebanyakan suka membagi waktunya sebagian untuk ____, tidak melulu bekerja saja.tidur-tiduran ＿＿＿ bersantai misalnya berwisata-malasan ＿＿＿ mbuang waktu",
+   "q": "Gaya hidup masyarakat sekarang, kebanyakan suka membagi waktunya sebagian untuk ____, tidak melulu bekerja saja.",
    "o": [
     "",
     "",
@@ -622,7 +622,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "Tidak boleh uang saya meminta dari tamu yang saya pandu. Susunan kalimat yang benar adalah :-Saya tidak boleh meminta uang dari tamu yang saya pandu. Boleh Saya meminta uang tidak dari tamu yang saya pandu? Tamu yang saya pandu boleh meminta uang dari saya tidak. aya boleh meminta uang dari tamu yang saya pandu.",
+   "q": "Tidak boleh uang saya meminta dari tamu yang saya pandu. Susunan kalimat yang benar adalah :-",
    "o": [
     "",
     "",
@@ -680,7 +680,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Kata duty free shop artinya ?Toko yang menjual makanan dan minuman. Toko obat.",
+   "q": "Kata duty free shop artinya ?",
    "o": [
     "",
     "",
@@ -696,7 +696,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Daerah Maokong selain ada gondola juga banyak kebun teh, tempat ini adalah_____.isata dekat pinggir kota Taipei industri ＿＿＿ u terpencil",
+   "q": "Daerah Maokong selain ada gondola juga banyak kebun teh, tempat ini adalah_____.",
    "o": [
     "",
     "",
@@ -754,7 +754,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "Ia bersin-bersin di pagi hari, karena semalam lupa berselimut waktu tidur. memakai selimut ＿＿＿ tidur",
+   "q": "Ia bersin-bersin di pagi hari, karena semalam lupa berselimut waktu tidur.",
    "o": [
     "",
     "",
@@ -802,7 +802,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Anda tidak usah menempeli perangko lagi di atas kartu pos ini, karena sudah______tinggal dikirim saja.terpakai ＿＿＿ bercap perangko di atasnya",
+   "q": "Anda tidak usah menempeli perangko lagi di atas kartu pos ini, karena sudah______tinggal dikirim saja.",
    "o": [
     "",
     "",
@@ -832,7 +832,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Wisata kuliner telah menjadi trend masa kini. berwisata sambil menjadi kuli tempat",
+   "q": "Wisata kuliner telah menjadi trend masa kini.",
    "o": [
     "",
     "",
@@ -934,7 +934,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Tour guide adalah istilah bahasa Inggris dari kata______, harus bersertifikat resmi kalau di Taiwan. cang",
+   "q": "Tour guide adalah istilah bahasa Inggris dari kata______, harus bersertifikat resmi kalau di Taiwan.",
    "o": [
     "",
     "",
@@ -950,7 +950,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "Kata berdarmawisata sebenarnya berarti_______________.melanjutkan sekolahberjalan-jalan ke luar kota atau bahkan ke luar negeri uliah",
+   "q": "Kata berdarmawisata sebenarnya berarti_______________.",
    "o": [
     "",
     "",
@@ -966,7 +966,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Ukuran tas yang diijinkan untuk dibawa naik ke kabin pesawat, sekarang telah lebih______ dari ukuran sebelumnya.banyak ＿＿＿ besar dan tidak dibatasi kecil",
+   "q": "Ukuran tas yang diijinkan untuk dibawa naik ke kabin pesawat, sekarang telah lebih______ dari ukuran sebelumnya.",
    "o": [
     "",
     "",
@@ -1010,7 +1010,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Kalimat mana yang berkaitan dengan pariwisata ?Setiap musim panas banyak mahasiswa lulus ujian. Para mahasiswa kuliah sambil bekerja. Pasar tradisional Taiwan juga ber AC. usim panas, jumlah wisatawan asing yang datang ke Taiwan meningkat drastis.",
+   "q": "Kalimat mana yang berkaitan dengan pariwisata ?",
    "o": [
     "",
     "",
@@ -1026,7 +1026,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Turis yang kehilangan paspornya, sebaiknya anda membawanya____________.berjalan-jalan ke pasar malam. a ke kantor perwakilan negaranya.",
+   "q": "Turis yang kehilangan paspornya, sebaiknya anda membawanya____________.",
    "o": [
     "",
     "",
@@ -1058,7 +1058,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "Seperti kebanyakan orang Taiwan, saya juga suka berwisata ke daerah pegunungan, ini mengartikan bahwa______.orang Taiwan banyak yang gemar berwisata ke daerah pegunungan yang banyak di Taiwan orang Taiwan suka berdiam di rumah saja",
+   "q": "Seperti kebanyakan orang Taiwan, saya juga suka berwisata ke daerah pegunungan, ini mengartikan bahwa______.",
    "o": [
     "",
     "",
@@ -1075,7 +1075,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "Di bulan berapa saya berwisata ke gunung Taiping ?Maret ＿＿＿ ari",
+   "q": "Di bulan berapa saya berwisata ke gunung Taiping ?",
    "o": [
     "",
     "",
@@ -1141,7 +1141,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "Sejak kapan saya sudah suka ke kebun binatang ?-kanak saya sudah suka ke kebun binatang.",
+   "q": "Sejak kapan saya sudah suka ke kebun binatang ?",
    "o": [
     "",
     "",
@@ -1158,7 +1158,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "Binatang apa saja yang prioritas saya kunjungi apabila diajak ke kebun binatang bersama orang tua ?Bersama orang tua, saya diajak nonton bioskop. gi dulu.",
+   "q": "Binatang apa saja yang prioritas saya kunjungi apabila diajak ke kebun binatang bersama orang tua ?",
    "o": [
     "",
     "",
@@ -1175,7 +1175,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "Di masa kecil saya ke kebun binatang bersama siapa saja ?Pergi sendirian saja.Saya pergi bersama ayah dan ibu. Saya pergi bersama tetangga saya.",
+   "q": "Di masa kecil saya ke kebun binatang bersama siapa saja ?",
    "o": [
     "",
     "",
@@ -1207,7 +1207,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d015'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "Selain saya siapa saja yang juga suka berkunjung ke Kebun Binatang Taipei ?Tua muda dan anak-anak semua suka berkunjung ke sana.",
+   "q": "Selain saya siapa saja yang juga suka berkunjung ke Kebun Binatang Taipei ?",
    "o": [
     "",
     "",

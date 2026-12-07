@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Date prisa, que Lucas ya ＿＿＿ preparado para irse. es",
+   "q": "Date prisa, que Lucas ya ＿＿＿ preparado para irse.",
    "o": [
     "",
     "",
@@ -49,7 +49,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "No veo que Luisa ＿＿＿ ganas de ir de excursión este fin de semana. tiene",
+   "q": "No veo que Luisa ＿＿＿ ganas de ir de excursión este fin de semana.",
    "o": [
     "",
     "",
@@ -65,7 +65,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "Jaime me dijo que cuando ＿＿＿ la carrera, ＿＿＿ de piso. Le dije que lo haría. había acabado...cambiaba",
+   "q": "Jaime me dijo que cuando ＿＿＿ la carrera, ＿＿＿ de piso. Le dije que lo haría.",
    "o": [
     "",
     "",
@@ -81,7 +81,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "A: Mis padres me dejan que ＿＿＿ hasta muy tarde. B: Pues... qué suerte. Los míos, ＿＿＿ : A la 1:00, ¿eh?, a la 1:00 en casa. quede / dicen",
+   "q": "A: Mis padres me dejan que ＿＿＿ hasta muy tarde. B: Pues... qué suerte. Los míos, ＿＿＿ : A la 1:00, ¿eh?, a la 1:00 en casa.",
    "o": [
     "",
     "",
@@ -97,7 +97,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Oye, Juan. No ＿＿＿ la luz, que estoy leyendo una novela. apagas",
+   "q": "Oye, Juan. No ＿＿＿ la luz, que estoy leyendo una novela.",
    "o": [
     "",
     "",
@@ -113,7 +113,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Antes de que ＿＿＿ el sol, te será revelado el gran secreto que solo los iniciados pueden conocer. salga",
+   "q": "Antes de que ＿＿＿ el sol, te será revelado el gran secreto que solo los iniciados pueden conocer.",
    "o": [
     "",
     "",
@@ -129,7 +129,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "No sé por qué te ＿＿＿ en salir siempre sin abrigo. Con el frío que hace, te vas a constipar. niegas",
+   "q": "No sé por qué te ＿＿＿ en salir siempre sin abrigo. Con el frío que hace, te vas a constipar.",
    "o": [
     "",
     "",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "No estoy de acuerdo con ＿＿＿ dices.el cual",
+   "q": "No estoy de acuerdo con ＿＿＿ dices.",
    "o": [
     "",
     "",
@@ -161,7 +161,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Intenté enviarte un email, pero no ＿＿＿ , no encontré ningún cibercafé abierto. puedo",
+   "q": "Intenté enviarte un email, pero no ＿＿＿ , no encontré ningún cibercafé abierto.",
    "o": [
     "",
     "",
@@ -177,7 +177,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "¿Sabes dónde ＿＿＿ una farmacia por aquí?hay",
+   "q": "¿Sabes dónde ＿＿＿ una farmacia por aquí?",
    "o": [
     "",
     "",
@@ -193,7 +193,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "leer en el periódico una noticia muy interesante hace poco. Había acabado de",
+   "q": "leer en el periódico una noticia muy interesante hace poco.",
    "o": [
     "",
     "",
@@ -209,7 +209,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Qué vino llevamos a casa de Juan? B: ＿＿＿ , Juan no entiende mucho de vinos. Cual quiera",
+   "q": "A: ¿Qué vino llevamos a casa de Juan? B: ＿＿＿ , Juan no entiende mucho de vinos.",
    "o": [
     "",
     "",
@@ -239,7 +239,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "He hablado con el jefe y me deja salir antes todas las tardes ＿＿＿ hacer cursos de formación para los nuevos empleados un día por semana. a cambio de",
+   "q": "He hablado con el jefe y me deja salir antes todas las tardes ＿＿＿ hacer cursos de formación para los nuevos empleados un día por semana.",
    "o": [
     "",
     "",
@@ -255,7 +255,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Preparar una tortilla es ＿＿＿ . Todo el mundo puede hacerla con mucha facilidad. dar calabazas",
+   "q": "Preparar una tortilla es ＿＿＿ . Todo el mundo puede hacerla con mucha facilidad.",
    "o": [
     "",
     "",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Este camarero tiene muy mala leche, yo siempre le pido al otro, que es más amable. tiene la leche estropeada ＿＿＿ leche ya vendida",
+   "q": "Este camarero tiene muy mala leche, yo siempre le pido al otro, que es más amable.",
    "o": [
     "",
     "",
@@ -287,7 +287,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "A lo mejor Juanita ＿＿＿ de vacaciones estos días. es",
+   "q": "A lo mejor Juanita ＿＿＿ de vacaciones estos días.",
    "o": [
     "",
     "",
@@ -303,7 +303,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "Si Elena ＿＿＿ un poco más alta, podría jugar al baloncesto. será",
+   "q": "Si Elena ＿＿＿ un poco más alta, podría jugar al baloncesto.",
    "o": [
     "",
     "",
@@ -319,7 +319,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "Cuando yo ＿＿＿ pequeña, mis abuelos ＿＿＿ una casa en la playa. soy...tienen",
+   "q": "Cuando yo ＿＿＿ pequeña, mis abuelos ＿＿＿ una casa en la playa.",
    "o": [
     "",
     "",
@@ -335,7 +335,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Ojalá no ＿＿＿ tanto frío como hoy. hace",
+   "q": "Ojalá no ＿＿＿ tanto frío como hoy.",
    "o": [
     "",
     "",
@@ -351,7 +351,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "No puedo creerlo. Este mensaje es una tontería para Julia. No ＿＿＿ mandes.le lo ＿＿＿ lo le ＿＿＿ la lo",
+   "q": "No puedo creerlo. Este mensaje es una tontería para Julia. No ＿＿＿ mandes.",
    "o": [
     "",
     "",
@@ -381,7 +381,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Más vale ＿＿＿ que ＿＿＿ .pronto...tarde",
+   "q": "Más vale ＿＿＿ que ＿＿＿ .",
    "o": [
     "",
     "",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Después de recorrer las calles, ＿＿＿ hecha polvo.me pongo",
+   "q": "Después de recorrer las calles, ＿＿＿ hecha polvo.",
    "o": [
     "",
     "",
@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Es imprescindible que ＿＿＿ puntuales.seáis",
+   "q": "Es imprescindible que ＿＿＿ puntuales.",
    "o": [
     "",
     "",
@@ -429,7 +429,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "No hace falta que me ＿＿＿ tu idea.explicas",
+   "q": "No hace falta que me ＿＿＿ tu idea.",
    "o": [
     "",
     "",
@@ -445,7 +445,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Es tan fantasioso que nadie da ＿＿＿ a lo que dice. verdad",
+   "q": "Es tan fantasioso que nadie da ＿＿＿ a lo que dice.",
    "o": [
     "",
     "",
@@ -461,7 +461,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "No es seguro que nos ＿＿＿ en junio.veríamos",
+   "q": "No es seguro que nos ＿＿＿ en junio.",
    "o": [
     "",
     "",
@@ -477,7 +477,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "El chico ＿＿＿ viste ayer sale con Ana. con quien",
+   "q": "El chico ＿＿＿ viste ayer sale con Ana.",
    "o": [
     "",
     "",
@@ -493,7 +493,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Tiene un amigo ＿＿＿ simpatía es extraordinaria. que",
+   "q": "Tiene un amigo ＿＿＿ simpatía es extraordinaria.",
    "o": [
     "",
     "",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "No comprendimos ＿＿＿ le pasaba.lo que",
+   "q": "No comprendimos ＿＿＿ le pasaba.",
    "o": [
     "",
     "",
@@ -525,7 +525,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Puedes beber ＿＿＿ quieras de esta botella. que",
+   "q": "Puedes beber ＿＿＿ quieras de esta botella.",
    "o": [
     "",
     "",
@@ -541,7 +541,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "De ＿＿＿ a saber que era tan tonto, no hubiera venido. estar",
+   "q": "De ＿＿＿ a saber que era tan tonto, no hubiera venido.",
    "o": [
     "",
     "",
@@ -557,7 +557,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "La avería del coche le ＿＿＿ llegar tarde. puso",
+   "q": "La avería del coche le ＿＿＿ llegar tarde.",
    "o": [
     "",
     "",
@@ -573,7 +573,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Pásame el vaso para que te ＿＿＿ un poco más de vino. pondría",
+   "q": "Pásame el vaso para que te ＿＿＿ un poco más de vino.",
    "o": [
     "",
     "",
@@ -589,7 +589,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Tráeme mañana ＿＿＿ todos los papeles cumplimentados. sin horror",
+   "q": "Tráeme mañana ＿＿＿ todos los papeles cumplimentados.",
    "o": [
     "",
     "",
@@ -605,7 +605,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "¿Cuánto tiempo ＿＿＿ que esperas?ya",
+   "q": "¿Cuánto tiempo ＿＿＿ que esperas?",
    "o": [
     "",
     "",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "José Antonio es ＿＿＿ de este grupo de excursión. la guía",
+   "q": "José Antonio es ＿＿＿ de este grupo de excursión.",
    "o": [
     "",
     "",
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "Madre Teresa es ＿＿＿ mujer que dedica toda su vida al bienestar de los pobres. la gran ＿＿＿ un grande ＿＿＿ el grande",
+   "q": "Madre Teresa es ＿＿＿ mujer que dedica toda su vida al bienestar de los pobres.",
    "o": [
     "",
     "",
@@ -653,7 +653,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "No puedo gastar ＿＿＿ dos mil dólares por el regalo. más",
+   "q": "No puedo gastar ＿＿＿ dos mil dólares por el regalo.",
    "o": [
     "",
     "",
@@ -683,7 +683,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "A: Señorita, quería comprar esa pulsera a mi esposa para su cumpleaños. B: Muy bien señor. ＿＿＿ voy a envolver. Te la",
+   "q": "A: Señorita, quería comprar esa pulsera a mi esposa para su cumpleaños. B: Muy bien señor. ＿＿＿ voy a envolver.",
    "o": [
     "",
     "",
@@ -699,7 +699,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "A los jóvenes les gusta mucho este modelo de aparato de discos compactos. Lo siento, pero no ＿＿＿ . Porquenunca escucho música.me gusta",
+   "q": "A los jóvenes les gusta mucho este modelo de aparato de discos compactos. Lo siento, pero no ＿＿＿ . Porquenunca escucho música.",
    "o": [
     "",
     "",
@@ -715,7 +715,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "Los clientes reciben un folleto con información y también ＿＿＿ una guía que les mostrará los lugares más importantes.se la proporciona",
+   "q": "Los clientes reciben un folleto con información y también ＿＿＿ una guía que les mostrará los lugares más importantes.",
    "o": [
     "",
     "",
@@ -731,7 +731,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Hace mucho tiempo que estoy aquí en casa; estoy ＿＿＿ salir.para",
+   "q": "Hace mucho tiempo que estoy aquí en casa; estoy ＿＿＿ salir.",
    "o": [
     "",
     "",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "Legalmente, no puedes entrar a los Estados Unidos ＿＿＿ la documentación apropiada. según",
+   "q": "Legalmente, no puedes entrar a los Estados Unidos ＿＿＿ la documentación apropiada.",
    "o": [
     "",
     "",
@@ -763,7 +763,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Muchas personas no se atreven ＿＿＿ aprender una lengua extranjera. a",
+   "q": "Muchas personas no se atreven ＿＿＿ aprender una lengua extranjera.",
    "o": [
     "",
     "",
@@ -779,7 +779,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "¿Cómo se dice “551 books” en español? Cincocientos cincuenta y uno libros.",
+   "q": "¿Cómo se dice “551 books” en español?",
    "o": [
     "",
     "",
@@ -795,7 +795,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Anoche, las encías ＿＿＿ rojas, y yo sentí un fuerte dolor en la quijada. Se ponen",
+   "q": "Anoche, las encías ＿＿＿ rojas, y yo sentí un fuerte dolor en la quijada.",
    "o": [
     "",
     "",
@@ -811,7 +811,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "El mole ＿＿＿ de sabores diferentes: el maní, la semilla de sésamo, chocolate y chiles. se pone ＿＿＿ opone",
+   "q": "El mole ＿＿＿ de sabores diferentes: el maní, la semilla de sésamo, chocolate y chiles.",
    "o": [
     "",
     "",
@@ -827,7 +827,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "¿Qué hacen los niños en la víspera de los Reyes? Se acuestan temprano para salir a jugar el día siguiente. sa de gallo.",
+   "q": "¿Qué hacen los niños en la víspera de los Reyes?",
    "o": [
     "",
     "",
@@ -843,7 +843,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Si llovía, yo siempre ＿＿＿ en casa.me quedo",
+   "q": "Si llovía, yo siempre ＿＿＿ en casa.",
    "o": [
     "",
     "",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Ellos ＿＿＿ en aquel restaurante de vez en cuando cuando eran pequeños. comieron",
+   "q": "Ellos ＿＿＿ en aquel restaurante de vez en cuando cuando eran pequeños.",
    "o": [
     "",
     "",
@@ -875,7 +875,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Después de saber la noticia del fallecimiento de su novia, Juan ＿＿＿ loco. Hasta ahora todavía está en un manicomio.se volvió",
+   "q": "Después de saber la noticia del fallecimiento de su novia, Juan ＿＿＿ loco. Hasta ahora todavía está en un manicomio.",
    "o": [
     "",
     "",
@@ -891,7 +891,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "A: Hijo, pasa por la sastrería y dile al satre que arregle la cintura de estos pantalones. B: Si, mamá. Tú y papá podéis descansar un rato. ＿＿＿ .No se preocupe",
+   "q": "A: Hijo, pasa por la sastrería y dile al satre que arregle la cintura de estos pantalones. B: Si, mamá. Tú y papá podéis descansar un rato. ＿＿＿ .",
    "o": [
     "",
     "",
@@ -907,7 +907,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "A: Señorita, ¿puede enviarme estos productos a mi compañía? B: ¡Cómo no! Favor de ＿＿＿ la dirección. dígame",
+   "q": "A: Señorita, ¿puede enviarme estos productos a mi compañía? B: ¡Cómo no! Favor de ＿＿＿ la dirección.",
    "o": [
     "",
     "",
@@ -923,7 +923,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "A: Julián, ahora se está poniendo una película muy buena en el Cine Oro. B: Es que no puedo ir contigo. ＿＿＿ con Anita. Ella está libre. Vamos",
+   "q": "A: Julián, ahora se está poniendo una película muy buena en el Cine Oro. B: Es que no puedo ir contigo. ＿＿＿ con Anita. Ella está libre.",
    "o": [
     "",
     "",
@@ -939,7 +939,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "A: Busquemos asientos cerca de la pantalla. B: ¡Qué pena que no ＿＿＿ contigo los anteojos! llevar",
+   "q": "A: Busquemos asientos cerca de la pantalla. B: ¡Qué pena que no ＿＿＿ contigo los anteojos!",
    "o": [
     "",
     "",
@@ -955,7 +955,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "Muchos jóvenes desean que sus padres ＿＿＿ sus problemas. No obstante, eso no les vendría bien porque tendrían que saber enfrentarlos por sí mismos .ponen",
+   "q": "Muchos jóvenes desean que sus padres ＿＿＿ sus problemas. No obstante, eso no les vendría bien porque tendrían que saber enfrentarlos por sí mismos .",
    "o": [
     "",
     "",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Es dudoso que las autoridades ＿＿＿ la manifestación. permitan",
+   "q": "Es dudoso que las autoridades ＿＿＿ la manifestación.",
    "o": [
     "",
     "",
@@ -987,7 +987,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "Mis amigos me habían llevado a un restaurante para que todos nosotros ＿＿＿ .nos leyeramos",
+   "q": "Mis amigos me habían llevado a un restaurante para que todos nosotros ＿＿＿ .",
    "o": [
     "",
     "",
@@ -1003,7 +1003,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "Se ha hecho todo para que nosotros ＿＿＿ las noticias con mayor rapidez. sepamos",
+   "q": "Se ha hecho todo para que nosotros ＿＿＿ las noticias con mayor rapidez.",
    "o": [
     "",
     "",
@@ -1019,7 +1019,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "mejor que no hubiera tales noticias, pero ellas representan hechos reales. Es",
+   "q": "mejor que no hubiera tales noticias, pero ellas representan hechos reales.",
    "o": [
     "",
     "",
@@ -1035,7 +1035,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "Si hubiera más fiestas, sin duda las ＿＿＿ .celebramos ＿＿＿ raríamos",
+   "q": "Si hubiera más fiestas, sin duda las ＿＿＿ .",
    "o": [
     "",
     "",
@@ -1051,7 +1051,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "Si yo hubiera tenido más tiempo, lo ＿＿＿ mucho mejor. Pero ya no queda más remedio. habré hecho",
+   "q": "Si yo hubiera tenido más tiempo, lo ＿＿＿ mucho mejor. Pero ya no queda más remedio.",
    "o": [
     "",
     "",
@@ -1067,7 +1067,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Aquel chico ＿＿＿ listo. Sabe manejar muy bien las relaciones con otras personas. es",
+   "q": "Aquel chico ＿＿＿ listo. Sabe manejar muy bien las relaciones con otras personas.",
    "o": [
     "",
     "",
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Mi padre me regañaría muy fuerte, si ＿＿＿ aquí con nosotros. Es que he roto su jarrón favorito. está",
+   "q": "Mi padre me regañaría muy fuerte, si ＿＿＿ aquí con nosotros. Es que he roto su jarrón favorito.",
    "o": [
     "",
     "",
@@ -1099,7 +1099,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "A: Señorita, ¿por dónde puedo escoger mi asiento en el avión?B: En la puerta de embarque misma ＿＿＿ un agente que le ayudaría. ¡Buen viaje!ha",
+   "q": "A: Señorita, ¿por dónde puedo escoger mi asiento en el avión?B: En la puerta de embarque misma ＿＿＿ un agente que le ayudaría. ¡Buen viaje!",
    "o": [
     "",
     "",
@@ -1131,7 +1131,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "Los carnavales se celebran en ＿＿＿ .invierno",
+   "q": "Los carnavales se celebran en ＿＿＿ .",
    "o": [
     "",
     "",
@@ -1148,7 +1148,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "¿Qué ciudad europea ha influido directamente en los carnavales gaditanos? Cádiz.",
+   "q": "¿Qué ciudad europea ha influido directamente en los carnavales gaditanos?",
    "o": [
     "",
     "",
@@ -1165,7 +1165,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "¿Qué ocurre en Cádiz cuando llega D. Carnal? La ciudad entera se vuelca con el carnaval. agonistas de la obra de teatro salen a la calle.",
+   "q": "¿Qué ocurre en Cádiz cuando llega D. Carnal?",
    "o": [
     "",
     "",
@@ -1214,7 +1214,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "¿Quién es Marcelo Rebelo de Sousa? Es el Primer Ministro de Portugal. profesor.",
+   "q": "¿Quién es Marcelo Rebelo de Sousa?",
    "o": [
     "",
     "",
@@ -1231,7 +1231,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "Marcelo Rebelo de Sousa ＿＿＿ el Partido Socialdemócrata en el año 1974. ha ingresado en",
+   "q": "Marcelo Rebelo de Sousa ＿＿＿ el Partido Socialdemócrata en el año 1974.",
    "o": [
     "",
     "",
@@ -1248,7 +1248,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "Aparte de ser profesor de derecho en la Universidad, Marcelo Rebelo de Sousa también era un ＿＿＿ antes de sercandidato a la presidencia. militar",
+   "q": "Aparte de ser profesor de derecho en la Universidad, Marcelo Rebelo de Sousa también era un ＿＿＿ antes de sercandidato a la presidencia.",
    "o": [
     "",
     "",
@@ -1265,7 +1265,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l008'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "¿Qué tipo de persona es Marcelo Rebelo de Sousa? muy activo",
+   "q": "¿Qué tipo de persona es Marcelo Rebelo de Sousa?",
    "o": [
     "",
     "",
