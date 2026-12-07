@@ -14696,7 +14696,7 @@ window.APP_EXAMS = [
   "subjName": "中醫基礎醫學（二）",
   "label": "103 年第一次　中醫基礎醫學（二）",
   "n": 80,
-  "exp": 77,
+  "exp": 78,
   "mins": 90
  },
  {
@@ -17524,7 +17524,7 @@ window.APP_EXAMS = [
   "subjName": "基本護理學與護理行政",
   "label": "115 年第三次　基本護理學與護理行政",
   "n": 50,
-  "exp": 44,
+  "exp": 46,
   "mins": 60
  },
  {
@@ -17538,7 +17538,7 @@ window.APP_EXAMS = [
   "subjName": "內外科護理學",
   "label": "115 年第三次　內外科護理學",
   "n": 50,
-  "exp": 43,
+  "exp": 44,
   "mins": 60
  },
  {
