@@ -153,7 +153,8 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
     "Aue I",
     "brilliant cresyl blue"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 鐵質染色即普魯士藍（Prussian blue）反應：先以鹽酸使血鐵質中的三價鐵離子游離，再與亞鐵氰化鉀（potassium ferrocyanide）作用，生成藍色的亞鐵氰化鐵沉澱，可用來觀察骨髓儲存鐵、含鐵芽球與環狀鐵芽球。\n❌ (A) methylene blue 是鹼性染料，用於羅曼諾夫斯基類染色，使核酸等嗜鹼性物質著色，不會與鐵產生專一的呈色反應。\n❌ (C) 此類天青（azure）染料是 methylene blue 的氧化產物，為 Giemsa 等血液抹片染色的成分，用於染細胞核與嗜天青顆粒，並非鐵的呈色試劑。\n❌ (D) brilliant cresyl blue 是活體染色劑，用於沉澱網狀紅血球殘存的 RNA，也可用於觀察 Hb H 包涵體，並非偵測鐵質。\n📚 出處：臨床血液學－骨髓鐵質染色（普魯士藍反應）"
   },
   {
    "n": 11,
