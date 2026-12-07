@@ -54190,7 +54190,7 @@ window.APP_EXAMS = [
   "subjName": "財政學大意",
   "label": "102 年　初等考試　財政學大意",
   "n": 50,
-  "exp": 48,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -54288,7 +54288,7 @@ window.APP_EXAMS = [
   "subjName": "經濟學大意",
   "label": "102 年　初等考試　經濟學大意",
   "n": 50,
-  "exp": 48,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -54400,7 +54400,7 @@ window.APP_EXAMS = [
   "subjName": "電子學大意",
   "label": "102 年　初等考試　電子學大意",
   "n": 40,
-  "exp": 36,
+  "exp": 39,
   "mins": 60
  },
  {
@@ -73790,7 +73790,7 @@ window.APP_EXAMS = [
   "subjName": "會計學概要",
   "label": "110 年　記帳士　會計學概要",
   "n": 20,
-  "exp": 19,
+  "exp": 20,
   "mins": 60
  },
  {
@@ -73944,7 +73944,7 @@ window.APP_EXAMS = [
   "subjName": "記帳相關法規概要",
   "label": "106 年　記帳士　記帳相關法規概要",
   "n": 50,
-  "exp": 46,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -73958,7 +73958,7 @@ window.APP_EXAMS = [
   "subjName": "會計學概要",
   "label": "106 年　記帳士　會計學概要",
   "n": 25,
-  "exp": 19,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -73972,7 +73972,7 @@ window.APP_EXAMS = [
   "subjName": "稅務相關法規概要",
   "label": "106 年　記帳士　稅務相關法規概要",
   "n": 50,
-  "exp": 48,
+  "exp": 50,
   "mins": 60
  },
  {
