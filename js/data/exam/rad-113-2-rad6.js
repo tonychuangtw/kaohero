@@ -1042,7 +1042,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad6'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "在PET儀器訊號校正中，下列方程式中 是選項中何項的意義？（T：真實事件計數率（true event rate），S：散射事件計數率（scatter event rate），R：隨機事件計數率（random event rate），k：隨機事件常數）",
+   "q": "在PET儀器訊號校正中，下列方程式中χ是選項中何項的意義？（T：真實事件計數率（true event rate），S：散射事件計數率（scatter event rate），R：隨機事件計數率（random event rate），k：隨機事件常數）",
    "o": [
     "noise equivalent count rate（NECR）",
     "dead time correction",

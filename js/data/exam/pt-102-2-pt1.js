@@ -122,7 +122,7 @@ window.APP_EXAM_PAPERS['pt-102-2-pt1'] = {
    "o": [
     "蹠方肌（Quadratus plantae）",
     "蚓狀肌（Lumbricals）",
-    "趾外展肌（Abductor hallucis）",
+    "𧿹趾外展肌（Abductor hallucis）",
     "小趾外展肌（Abductor digiti minimi）"
    ],
    "a": 1,

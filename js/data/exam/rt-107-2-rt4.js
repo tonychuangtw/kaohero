@@ -747,12 +747,12 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "平躺情況下，使用陽壓呼吸器，下列有關通氣、血流灌注與兩者間配合（ventilation/perfusion match，match）影響的敘述，何者正確？",
+   "q": "平躺情況下，使用陽壓呼吸器，下列有關通氣、血流灌注與兩者間配合（ventilation/perfusion match，V̇/Q̇ match）影響的敘述，何者正確？",
    "o": [
-    "增加通氣減少血流灌注，使 match變差",
-    "增加通氣增加血流灌注，使 match變好",
-    "增加通氣增加血流灌注， match不變",
-    "減少通氣減少血流灌注，使 match變好"
+    "增加通氣減少血流灌注，使V̇/Q̇ match變差",
+    "增加通氣增加血流灌注，使V̇/Q̇ match變好",
+    "增加通氣增加血流灌注，V̇/Q̇ match不變",
+    "減少通氣減少血流灌注，使V̇/Q̇ match變好"
    ],
    "a": 0,
    "exp": "✅ (A) 仰臥正壓通氣時，氣體較易進入較開放的腹側肺區；局部肺泡若過度膨脹，微血管受壓，便形成通氣多、灌流少的高 V/Q 區。\n❌ (B) 增加某區通氣不能保證該區血流也增加。\n❌ (C) 仰臥時背側通常仍分得較多血流，通氣與灌流未必同比例改變。\n❌ (D) 非依賴區常接受較多通氣，與選項所述通氣減少不符。\n📚 出處：仰臥正壓通氣的區域性通氣與灌流分布"
@@ -926,12 +926,12 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "29 週的新生兒體重 950 克被診斷為 RDS，使用陽壓呼吸器其平均氣道壓（ ）16 cm H2O，當更換為HFOV時應如何設定？",
+   "q": "29 週的新生兒體重 950 克被診斷為 RDS，使用陽壓呼吸器其平均氣道壓（P̄aw）16 cm H2O，當更換為HFOV時應如何設定？",
    "o": [
-    "18 cm H2O；frequency 15 HZ",
-    "18 cm H2O；frequency 10 HZ",
-    "16 cm H2O；frequency 15 HZ",
-    "16 cm H2O；frequency 10 HZ"
+    "P̄aw 18 cm H2O；frequency 15 HZ",
+    "P̄aw 18 cm H2O；frequency 10 HZ",
+    "P̄aw 16 cm H2O；frequency 15 HZ",
+    "P̄aw 16 cm H2O；frequency 10 HZ"
    ],
    "a": 1,
    "fig": "img/q/107100_313_44_66.webp"

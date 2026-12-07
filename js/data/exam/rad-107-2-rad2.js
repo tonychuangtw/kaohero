@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['rad-107-2-rad2'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "當放射性核種 進行β⁻衰變，其子核為下列何者？",
+   "q": "當放射性核種¹³¹₅₃I進行β⁻衰變，其子核為下列何者？",
    "o": [
     "₅₁Sb",
     "₅₂Te",
@@ -188,16 +188,14 @@ window.APP_EXAM_PAPERS['rad-107-2-rad2'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "若已知某位置的假體劑量為Dmed，對電子射束而言，在電子通量不變的情形下，其相對應等效位置的水中劑量Dwater為下列何者？（ ：mean mass energy absorption coefficient， ：average restricted mass collision stopping power， ：mass attenuation coefficient， ：average mass stopping power）",
+   "q": "若已知某位置的假體劑量為Dmed，對電子射束而言，在電子通量不變的情形下，其相對應等效位置的水中劑量Dwater為下列何者？（μ̄en/ρ：mean mass energy absorption coefficient，L̄/ρ：average restricted mass collision stopping power，μ/ρ：mass attenuation coefficient，S̄/ρ：average mass stopping power）",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Dwater＝Dmed×(μ̄en/ρ)water/(μ̄en/ρ)med",
+    "Dwater＝Dmed×(L̄/ρ)water/(L̄/ρ)med",
+    "Dwater＝Dmed×(μ/ρ)water/(μ/ρ)med",
+    "Dwater＝Dmed×(S̄/ρ)water/(S̄/ρ)med"
    ],
    "a": 3,
-   "fig": "img/q/107100_309_22_13.webp",
-   "needfig": true,
    "exp": "✅ (D) 電子通量相同時，劑量比等於依電子能譜平均的質量碰撞阻止本領比。由假體換算到水，水在分子：D_water＝D_med × (S̄/ρ)_water／(S̄/ρ)_med。\n❌ (A) 質量能量吸收係數用於將光子能量通量換算為碰撞克馬，本題給的是電子通量。\n❌ (B) L̄/ρ 是限制質量碰撞阻止本領，排除轉移給高於截止能量之次級電子的能量。本題採用非限制值。\n❌ (C) 質量衰減係數描述光子因交互作用而移出原射束的程度，無法據此求得電子沿途沉積的能量。\n📚 出處：[IAEA《Radiation Oncology Physics》第 2 章〈Dosimetric Principles, Quantities and Units〉](https://www-pub.iaea.org/mtcd/publications/pdf/pub1196_web.pdf#page=95)"
   },
   {

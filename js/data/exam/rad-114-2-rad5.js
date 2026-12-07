@@ -310,7 +310,7 @@ window.APP_EXAM_PAPERS['rad-114-2-rad5'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "使用克拉森法（Clarkson's method）進行 mantle field 劑量計算，若僅提供照野圖與照野 0×0 到 40×40 cm² 不同深度 TAR 表，可使用①TAR(0) ② ③，下列計算式何項正確？",
+   "q": "使用克拉森法（Clarkson's method）進行 mantle field 劑量計算，若僅提供照野圖與照野 0×0 到 40×40 cm² 不同深度 TAR 表，可使用①TAR(0) ② T̅A̅R̅ ③ S̅A̅R̅，下列計算式何項正確？",
    "o": [
     "②＝①＋③",
     "①＝②＋③",
@@ -506,7 +506,7 @@ window.APP_EXAM_PAPERS['rad-114-2-rad5'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "電子射束水中深度劑量 R₅₀＝5.2 cm，則此射束水表面平均能量（）及 3 cm 深度的平均能量（）分別約為下列何者（MeV）？",
+   "q": "電子射束水中深度劑量 R₅₀＝5.2 cm，則此射束水表面平均能量（Ē₀）及 3 cm 深度的平均能量（Ē_z）分別約為下列何者（MeV）？",
    "o": [
     "6；3",
     "9；6",

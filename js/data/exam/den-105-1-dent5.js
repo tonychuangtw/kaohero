@@ -1005,9 +1005,9 @@ window.APP_EXAM_PAPERS['den-105-1-dent5'] = {
    "type": "single",
    "q": "當下顎向左側進行側突運動（laterotrusive movement）時，對於非工作側（non-working side）可能的觸碰，下列何者正確？",
    "o": [
-    "下顎頰側咬頭的舌側斜面（lingual incline of mandibular buccal cusps）碰觸上顎 側咬頭的 側斜面（palatal incline of maxillary palatal cusps）",
-    "下顎頰側咬頭的舌側斜面（lingual incline of mandibular buccal cusps）碰觸上顎 側咬頭的頰側斜面（buccal incline of maxillary palatal cusps）",
-    "下顎頰側咬頭的頰側斜面（buccal incline of mandibular buccal cusps）碰觸上顎頰側咬頭的 側斜面（palatal incline of maxillary buccal cusps）",
+    "下顎頰側咬頭的舌側斜面（lingual incline of mandibular buccal cusps）碰觸上顎腭側咬頭的腭側斜面（palatal incline of maxillary palatal cusps）",
+    "下顎頰側咬頭的舌側斜面（lingual incline of mandibular buccal cusps）碰觸上顎腭側咬頭的頰側斜面（buccal incline of maxillary palatal cusps）",
+    "下顎頰側咬頭的頰側斜面（buccal incline of mandibular buccal cusps）碰觸上顎頰側咬頭的腭側斜面（palatal incline of maxillary buccal cusps）",
     "下顎頰側咬頭的頰側斜面（buccal incline of mandibular buccal cusps）碰觸上顎頰側咬頭的頰側斜面（buccal incline of maxillary buccal cusps）"
    ],
    "a": 1,

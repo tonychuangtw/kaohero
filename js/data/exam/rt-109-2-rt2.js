@@ -351,12 +351,12 @@ window.APP_EXAM_PAPERS['rt-109-2-rt2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "有關 mismatch之敘述，下列何者錯誤？",
+   "q": "有關V̇/Q̇ mismatch之敘述，下列何者錯誤？",
    "o": [
     "慢性阻塞性肺病（COPD）中以肺氣腫（emphysema）較易發生",
-    "出現 mismatch時，PaCO₂常出現正常或降低",
+    "出現V̇/Q̇ mismatch時，PaCO₂常出現正常或降低",
     "PaCO₂ 保持正常或降低，可由增加通氣量（ventilation）達到",
-    "高 mismatch代表高的CO₂排出"
+    "高V̇/Q̇ mismatch代表高的CO₂排出"
    ],
    "a": 3,
    "fig": "img/q/109100_313_22_25.webp",

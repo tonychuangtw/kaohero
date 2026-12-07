@@ -779,10 +779,10 @@ window.APP_EXAM_PAPERS['ot-108-2-ot1'] = {
    "type": "single",
    "q": "當氣體吸進肺部，卻無法做氣體交換，此部分的氣體稱為：",
    "o": [
-    "灌流量（perfusion, ）",
+    "灌流量（perfusion, Q̇）",
     "死腔（dead space）",
     "分流（shunt）",
-    "通氣量（ventilation, ）"
+    "通氣量（ventilation, V̇）"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：吸入氣體進入呼吸道但因解剖構造（如氣管、支氣管）或肺泡無血流灌流而無法進行氣體交換的部分，稱為死腔（dead space），前者為解剖死腔、後者為肺泡死腔。\n❌ (A) 灌流量指血流到達肺微血管的過程，不是氣體無法交換的氣體部分。\n❌ (C) 分流指血流經過肺但未接觸到通氣肺泡，屬灌流問題。\n❌ (D) 通氣量指每分鐘進出肺的氣體總量，不含無法交換的意義。\n📚 出處：Guyton《Textbook of Medical Physiology》呼吸章節，死腔與通氣／灌流。",

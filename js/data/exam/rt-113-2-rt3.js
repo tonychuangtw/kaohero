@@ -144,7 +144,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt3'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "根據帕穗定律（Poiseuille's law），△P= ×R = × [(8ŋl)/(πr⁴)]，有關流體流量及阻力的影響因子，下列何者錯誤？",
+   "q": "根據帕穗定律（Poiseuille's law），△P= Q̇×R = Q̇× [(8ŋl)/(πr⁴)]，有關流體流量及阻力的影響因子，下列何者錯誤？",
    "o": [
     "此定律適用於層流（laminar flow）及亂流（turbulent flow）",
     "流量與流體黏度（viscosity）呈反比",

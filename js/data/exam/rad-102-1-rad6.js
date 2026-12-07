@@ -995,7 +995,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad6'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "¹³¹I的曝露率常數 為何？",
+   "q": "¹³¹I的曝露率常數Γ為何？",
    "o": [
     "0.010 Rm2/hCi",
     "0.077 Rm2/hCi",

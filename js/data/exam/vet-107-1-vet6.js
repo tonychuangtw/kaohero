@@ -970,7 +970,7 @@ window.APP_EXAM_PAPERS['vet-107-1-vet6'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "進行獸醫流行病學資料整理時，若以 表示無發生； 表示地方性； 表示高發生率。此種表示是屬於下列何種編碼？",
+   "q": "進行獸醫流行病學資料整理時，若以“τ”表示無發生；“σ”表示地方性；“φ”表示高發生率。此種表示是屬於下列何種編碼？",
    "o": [
     "字母順序式編碼（alphanumeric codes）",
     "階級開端診斷性編碼（hierarchic alpha diagnostic codes）",

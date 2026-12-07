@@ -984,7 +984,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt6'] = {
    "q": "下列有關兒科病人的急性呼吸窘迫症候群（ARDS）的敘述，何者錯誤？",
    "o": [
     "診斷上應符合 PaO₂/FiO₂ ＜200",
-    "此時趴睡（prone position）可以改善換氣灌注比率不均（mismatch）的情形",
+    "此時趴睡（prone position）可以改善換氣灌注比率不均（V̇/Q̇ mismatch）的情形",
     "呼吸器設定方面，吐氣末正壓（PEEP）不宜超過 5 cmH₂O，以免造成氣胸",
     "病因大多以感染為主"
    ],

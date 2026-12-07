@@ -1041,7 +1041,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt2'] = {
    "q": "下列何者不是臨床上用來評估病人是否能成功脫離呼吸器的參數？",
    "o": [
     "呼吸次數（respiratory rate）小於 30 次/min",
-    "呼吸次數除以流量（f/）小於 105",
+    "呼吸次數除以流量（f/V̇）小於 105",
     "潮氣容積（VT）大於 5 mL/kg",
     "靜態順應性（static compliance）大於 25 mL/cm H₂O"
    ],

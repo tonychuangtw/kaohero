@@ -1031,13 +1031,11 @@ window.APP_EXAM_PAPERS['rad-109-1-rad3'] = {
    "type": "single",
    "q": "PET影像掃描有以下幾種模式：blank（B）scan、emission（E）scan、transmission（T）scan、normalization（N）scan，下列何者是衰減校正因子（ACF）的公式？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "B/T",
+    "T/B",
+    "E/N",
+    "B/E"
    ],
-   "needfig": true,
-   "fig": "img/q/109020_309_33_73.webp",
    "a": 0,
    "exp": "✅ (A) 對同一反應線，空白掃描B量到未經人體衰減的計數，穿透掃描T量到衰減後計數。穿透率為T/B，補回損失的因子為B/T。\n❌ (B) T/B是剩餘比例，乘上它會使計數更低。\n❌ (C) E/N涉及放射掃描與正規化，無法求得人體的穿透率。\n❌ (D) E也受體內活性分布影響，不能取代穿透掃描T。\n📚 出處：PET穿透掃描的衰減校正因子"
   },

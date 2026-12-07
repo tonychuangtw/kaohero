@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['pt-103-2-pt2'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列有關治療項目“Pt. was seen BID for gait & transfer training & LE AROM exercises.”的敘述，何者錯誤？",
+   "q": "下列有關治療項目“Pt. was seen BID for gait & transfer training &Ⓛ LE AROM exercises.”的敘述，何者錯誤？",
    "o": [
     "病患一週要來治療兩次",
     "治療項目之一是步態訓練",

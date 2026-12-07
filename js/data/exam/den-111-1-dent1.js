@@ -345,7 +345,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent1'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "在牙科病歷上標示為 的牙齒，若以通用命名系統（universal numbering system）來標示應為下列何者？",
+   "q": "在牙科病歷上標示為└D的牙齒，若以通用命名系統（universal numbering system）來標示應為下列何者？",
    "o": [
     "B",
     "I",

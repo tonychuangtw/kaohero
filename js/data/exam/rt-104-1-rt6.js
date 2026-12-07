@@ -466,7 +466,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt6'] = {
    "type": "single",
    "q": "造成間質性肺病（interstitial lung disease）氣體交換異常的主要病理機轉中，不包含下列何者？",
    "o": [
-    "通氣／灌流異常比（ / mismatch）增加",
+    "通氣／灌流異常比（V̇/Q̇ mismatch）增加",
     "分流（shunt）增加",
     "肺順應性（lung compliance）增加",
     "擴散作用（diffusion）降低"

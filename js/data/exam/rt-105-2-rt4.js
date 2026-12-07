@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "病人呼吸次數：15 bpm，潮氣容積：600 mL，PaCO₂：40 mm Hg，P CO₂（吐出氣體CO₂平均分壓）：28 mm Hg，則其全部無效腔（total deadspace）約為多少mL？",
+   "q": "病人呼吸次數：15 bpm，潮氣容積：600 mL，PaCO₂：40 mm Hg，PĒCO₂（吐出氣體CO₂平均分壓）：28 mm Hg，則其全部無效腔（total deadspace）約為多少mL？",
    "o": [
     "60",
     "167",
@@ -946,8 +946,8 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "o": [
     "control valve在吐氣端",
     "平均壓力限制是設定limit valve之壓力",
-    "增加bias flow會降低",
-    "增加amplitude會增加"
+    "增加bias flow會降低P̄aw",
+    "增加amplitude會增加P̄aw"
    ],
    "a": 2
   },

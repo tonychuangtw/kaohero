@@ -400,7 +400,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent1'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "以Palmer Notation System牙齒命名表示方法， 指的是那顆牙齒？",
+   "q": "以Palmer Notation System牙齒命名表示方法，┌D指的是那顆牙齒？",
    "o": [
     "右側上顎乳犬齒",
     "左側上顎第二乳臼齒",

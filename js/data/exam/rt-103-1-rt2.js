@@ -135,7 +135,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt2'] = {
     "肺底部之通氧量（ventilation）較小",
     "肺底部之血流灌注（perfusion）較大",
     "肺尖之氧氣分壓較大",
-    "肺尖之 比較大"
+    "肺尖之V̇/Q̇比較大"
    ],
    "a": 0
   },

@@ -588,7 +588,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt1'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列有關會造成通氣－灌流值（ventilation/perfusion, ）下降的臨床成因，何者錯誤？",
+   "q": "下列有關會造成通氣－灌流值（ventilation/perfusion, V̇/Q̇）下降的臨床成因，何者錯誤？",
    "o": [
     "慢性阻塞性肺疾（COPD）",
     "肺動脈栓塞（pulmonary embolism）",

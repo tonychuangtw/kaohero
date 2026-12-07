@@ -516,7 +516,7 @@ window.APP_EXAM_PAPERS['den-107-1-dent3'] = {
    "q": "窩洞修形時，下列何者最適合製備倒凹型的窩洞？",
    "o": [
     "No. 4 carbide bur",
-    "No. carbide bur",
+    "No.33½ carbide bur",
     "No. 271 carbide bur",
     "No. 169L carbide bur"
    ],

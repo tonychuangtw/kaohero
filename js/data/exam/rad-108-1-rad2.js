@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad2'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "關於物質對α粒子的阻擋本領（stopping power），下列那些正確？①〔 〕r ≅ 0 ②〔 〕c ≅ 0 ③〔 〕≅〔 〕c ④〔 〕≅〔 〕r ⑤〔 〕c ≅〔 〕r（r＝radiative, c＝collisional）",
+   "q": "關於物質對α粒子的阻擋本領（stopping power），下列那些正確？①〔dT/ρdx〕r ≅ 0 ②〔dT/ρdx〕c ≅ 0 ③〔dT/ρdx〕≅〔dT/ρdx〕c ④〔dT/ρdx〕≅〔dT/ρdx〕r ⑤〔dT/ρdx〕c ≅〔dT/ρdx〕r（r＝radiative, c＝collisional）",
    "o": [
     "①⑤",
     "①③",
@@ -830,7 +830,7 @@ window.APP_EXAM_PAPERS['rad-108-1-rad2'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "鉛的克原子量為207克，若鉛對500 keV光子之質量衰減係數( )為0.16 cm²g⁻¹，則鉛對500 keV光子的原子截面約為多少邦？（1邦＝10⁻²⁴ cm²）",
+   "q": "鉛的克原子量為207克，若鉛對500 keV光子之質量衰減係數(μ/ρ)為0.16 cm²g⁻¹，則鉛對500 keV光子的原子截面約為多少邦？（1邦＝10⁻²⁴ cm²）",
    "o": [
     "55",
     "45",

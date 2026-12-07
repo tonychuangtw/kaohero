@@ -977,7 +977,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt2'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "正常成人平靜休息時的耗氧量（oxygen consumption , O₂）約為多少 mL/min？",
+   "q": "正常成人平靜休息時的耗氧量（oxygen consumption , V̇O₂）約為多少 mL/min？",
    "o": [
     "150",
     "200",

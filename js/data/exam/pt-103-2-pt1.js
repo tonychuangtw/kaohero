@@ -66,7 +66,7 @@ window.APP_EXAM_PAPERS['pt-103-2-pt1'] = {
     "蹠方肌（Quadratus plantae）",
     "趾短屈肌（Flexor digitorum brevis）",
     "小趾短屈肌（Flexor digiti minimi brevis）",
-    "趾內收肌（Adductor hallucis）"
+    "𧿹趾內收肌（Adductor hallucis）"
    ],
    "a": 1,
    "exp": "✅ (B) 蹠內神經（medial plantar nerve）支配趾短屈肌、外展拇趾肌、屈拇趾短肌及第一蟲狀肌，趾短屈肌為其代表目標肌。\n❌ (A) 蹠方肌由蹠外神經（lateral plantar nerve）支配。\n❌ (C) 小趾短屈肌由蹠外神經支配。\n❌ (D) 趾內收肌由蹠外神經支配。\n📚 出處：Moore's Clinically Oriented Anatomy，足底神經支配（medial vs lateral plantar nerve）",

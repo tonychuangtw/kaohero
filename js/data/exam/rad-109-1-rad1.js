@@ -106,7 +106,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad1'] = {
    "type": "single",
    "q": "下列足底肌肉何者不連接到跟骨（calcaneus）？",
    "o": [
-    "外展肌（abductor hallucis muscle）",
+    "𧿹外展肌（abductor hallucis muscle）",
     "蚓狀肌（lumbrical muscle）",
     "屈趾短肌（flexor digitorum brevis muscle）",
     "小趾外展肌（abductor digiti minimi muscle）"

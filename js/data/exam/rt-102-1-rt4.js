@@ -762,7 +762,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是平躺時陽壓通氣得以改善通氣／血流灌注搭配不良（ventilation/perfusion mismatch， mismatch）的原因？",
+   "q": "下列何者是平躺時陽壓通氣得以改善通氣／血流灌注搭配不良（ventilation/perfusion mismatch，V̇/Q̇ mismatch）的原因？",
    "o": [
     "雖然無效腔增加，但潮氣容積增加更多，可降低無效腔與潮氣容積比值（VD/VT）",
     "血流灌注流向下肺區可改善陽壓呼吸對通氣／血流灌注搭配不良",

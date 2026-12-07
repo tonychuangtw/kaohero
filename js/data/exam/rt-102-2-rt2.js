@@ -881,7 +881,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt2'] = {
    "type": "single",
    "q": "下列何項可視為心肺耐力的最佳單一指標？",
    "o": [
-    "最大耗氧量（O₂ max）",
+    "最大耗氧量（V̇O₂ max）",
     "無氧閾（anaerobic threshold）",
     "最大自願通氣量（MVV）",
     "最大經膈壓（Pdi max）"

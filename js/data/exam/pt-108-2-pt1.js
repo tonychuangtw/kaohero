@@ -454,7 +454,7 @@ window.APP_EXAM_PAPERS['pt-108-2-pt1'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "40歲的肺炎病人使用50%氧氣所測得之動脈血氣檢查結果如下：「pH：7.36， ：33 mmHg， ：55mmHg」。假設呼吸商（respiratory exchange ratio, R）＝ 0.8，此病人肺泡與動脈的氧分壓差最可能為多少mmHg？（37℃ 的飽和水蒸氣壓＝ 47 mmHg）",
+   "q": "40歲的肺炎病人使用50%氧氣所測得之動脈血氣檢查結果如下：「pH：7.36，PaCO₂：33 mmHg，PaO₂：55mmHg」。假設呼吸商（respiratory exchange ratio, R）＝ 0.8，此病人肺泡與動脈的氧分壓差最可能為多少mmHg？（37℃ 的飽和水蒸氣壓＝ 47 mmHg）",
    "o": [
     "188",
     "319",

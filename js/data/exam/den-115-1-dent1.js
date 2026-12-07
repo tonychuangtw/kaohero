@@ -346,9 +346,9 @@ window.APP_EXAM_PAPERS['den-115-1-dent1'] = {
    "q": "下列何者是近遠心徑最寬的恆齒？",
    "o": [
     "通用命名法（Universal numbering system）3",
-    "帕瑪氏命名法（Palmer notation system）",
+    "帕瑪氏命名法（Palmer notation system）7┘",
     "國際牙科聯盟命名法（FDI numbering system）46",
-    "西格蒙氐命名法（Zsigmondy system）"
+    "西格蒙氐命名法（Zsigmondy system）7┐"
    ],
    "a": 2,
    "fig": "img/q/115020_303_0201_24.webp",

@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad2'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "某輻射場量得0.6 cm³體積的空氣產生1.5×10⁻⁸ C的游離電量，請問其空氣克馬（air kerma）為若干戈雷（Gy）？（ρair＝0.001293 g/cm³， ＝33.97 eV / ion pair，1R＝2.58×10⁻⁴ C/kg）",
+   "q": "某輻射場量得0.6 cm³體積的空氣產生1.5×10⁻⁸ C的游離電量，請問其空氣克馬（air kerma）為若干戈雷（Gy）？（ρair＝0.001293 g/cm³，W̄air/e＝33.97 eV / ion pair，1R＝2.58×10⁻⁴ C/kg）",
    "o": [
     "0.657",
     "6.81",

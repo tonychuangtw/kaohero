@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['rad-108-2-rad2'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "⁶⁰Co曝露場之某一位置測得其曝露率（exposure rate）為25 R / h，則相同位置其空氣克馬率（air kerma rate）約為多少Gy / h？（ ＝33.97 eV / ion pair）",
+   "q": "⁶⁰Co曝露場之某一位置測得其曝露率（exposure rate）為25 R / h，則相同位置其空氣克馬率（air kerma rate）約為多少Gy / h？（W̄air/e＝33.97 eV / ion pair）",
    "o": [
     "0.22",
     "1.36",
@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['rad-108-2-rad2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "在量測直線加速器的光子輸出劑量為100 cGy時，使用0.6 cm³的Farmer游離腔，可收集到的電量值約為多少nC？（ ＝33.97 eV/ion pair，空氣密度為0.001293 g/cm³）",
+   "q": "在量測直線加速器的光子輸出劑量為100 cGy時，使用0.6 cm³的Farmer游離腔，可收集到的電量值約為多少nC？（W̄air/e＝33.97 eV/ion pair，空氣密度為0.001293 g/cm³）",
    "o": [
     "0.23",
     "2.3",
@@ -400,7 +400,7 @@ window.APP_EXAM_PAPERS['rad-108-2-rad2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "天然鈾系衰變由 開始，終止於穩定的 ，請問一個鈾原子在衰變過程中放出之α粒子及β粒子各為多少個？",
+   "q": "天然鈾系衰變由²³⁸₉₂U開始，終止於穩定的²⁰⁶₈₂Pb，請問一個鈾原子在衰變過程中放出之α粒子及β粒子各為多少個？",
    "o": [
     "8，10",
     "8，6",

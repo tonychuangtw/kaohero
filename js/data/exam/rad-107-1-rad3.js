@@ -645,7 +645,7 @@ window.APP_EXAM_PAPERS['rad-107-1-rad3'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "若主磁場強度 B₀＝1 T，線性磁場梯度 Gx＝1 G / cm，若氫質子在x＝1 cm處的拉莫頻率為ω₁，在x＝-1cm處的拉莫頻率為ω₂，且氫質子的γ值（磁旋比，gyromagnetic ratio）＝42.57 MHz/T，則ω₁－ω₂為多少kHz？",
+   "q": "若主磁場強度 B₀＝1 T k̂，線性磁場梯度 Gx＝1 G / cm，若氫質子在x＝1 cm處的拉莫頻率為ω₁，在x＝-1cm處的拉莫頻率為ω₂，且氫質子的γ值（磁旋比，gyromagnetic ratio）＝42.57 MHz/T，則ω₁－ω₂為多少kHz？",
    "o": [
     "-4.26",
     "0",

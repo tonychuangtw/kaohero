@@ -286,7 +286,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt1'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "血液氣體分析中之氧氣分壓（oxygen partial pressure, ）是測定人體中何者之含量？",
+   "q": "血液氣體分析中之氧氣分壓（oxygen partial pressure, PO₂）是測定人體中何者之含量？",
    "o": [
     "血漿中溶解之氧氣",
     "與血紅素結合之氧氣",

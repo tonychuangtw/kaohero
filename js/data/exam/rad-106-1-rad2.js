@@ -158,7 +158,7 @@ window.APP_EXAM_PAPERS['rad-106-1-rad2'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "已知氫、碳、氧元素為、、，則1個C₆H₁₂O₆分子的質量約為多少amu？",
+   "q": "已知氫、碳、氧元素為¹₁H、¹²₆C、¹⁶₈O，則1個C₆H₁₂O₆分子的質量約為多少amu？",
    "o": [
     "24",
     "96",
@@ -593,10 +593,10 @@ window.APP_EXAM_PAPERS['rad-106-1-rad2'] = {
    "type": "single",
    "q": "某核種之物理半衰期TP很長，而在人體內之生物半衰期TB很短，則其有效半衰期TE為：",
    "o": [
-    "T TBE",
-    "TE TP",
-    "TE TB",
-    "T TPE"
+    "TE≫TB",
+    "TE≅TP",
+    "TE≅TB",
+    "TE≫TP"
    ],
    "a": 2,
    "fig": "img/q/106020_309_22_42.webp",

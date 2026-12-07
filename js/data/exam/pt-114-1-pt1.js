@@ -454,7 +454,7 @@ window.APP_EXAM_PAPERS['pt-114-1-pt1'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "正常肺泡的通氣灌流比（ventilation-perfusion ratio,）約為1左右，若檢查發現一個人有很多通氣灌流比在0.3～0.5的肺泡，下列那個變化最可能發生？",
+   "q": "正常肺泡的通氣灌流比（ventilation-perfusion ratio,V̇/Q̇）約為1左右，若檢查發現一個人有很多通氣灌流比在0.3～0.5的肺泡，下列那個變化最可能發生？",
    "o": [
     "分流比減少（decreased shunt fraction）",
     "氧跨越肺泡－微血管擴散速率降低",

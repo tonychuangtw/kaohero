@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['pt-107-1-pt5'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "關於腰椎相關的深部肌腱反射評估，下列敘述何者正確？①膝反射（knee jerk）可檢定L3／4之異常 ②踝反射（ankle jerk）檢定L5之異常 ③ 趾反射可檢定S1之異常 ④內側膕旁肌反射（hamstrings reflex）可檢定L5／S1之異常",
+   "q": "關於腰椎相關的深部肌腱反射評估，下列敘述何者正確？①膝反射（knee jerk）可檢定L3／4之異常 ②踝反射（ankle jerk）檢定L5之異常 ③𧿹趾反射可檢定S1之異常 ④內側膕旁肌反射（hamstrings reflex）可檢定L5／S1之異常",
    "o": [
     "僅①②",
     "僅②③",
@@ -989,7 +989,7 @@ window.APP_EXAM_PAPERS['pt-107-1-pt5'] = {
    "o": [
     "有家族遺傳因子，且男性多於女性",
     "蹠趾角（metatarsophalangeal angle）大於20度",
-    "與內翻足（supinated foot）有關，且容易在外側形成 囊腫（bunion）",
+    "與內翻足（supinated foot）有關，且容易在外側形成𧿹囊腫（bunion）",
     "希臘足型（Greek foot）的人最容易產生此變形"
    ],
    "a": 1,

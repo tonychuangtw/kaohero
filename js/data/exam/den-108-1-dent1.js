@@ -362,7 +362,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "牙科病歷中記載為 之牙位，若以通用命名系統（universal numbering system）表示，應為下列何者？",
+   "q": "牙科病歷中記載為┌5之牙位，若以通用命名系統（universal numbering system）表示，應為下列何者？",
    "o": [
     "29",
     "20",

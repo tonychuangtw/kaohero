@@ -689,12 +689,12 @@ window.APP_EXAM_PAPERS['rt-102-1-rt1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "將直立個體的肺由上至下均分為三等區：zone1，zone2，zone3；在zone2肺動脈壓（Pa），肺靜脈壓（Pv）及肺泡壓（ ）的大小，下列何者正確？",
+   "q": "將直立個體的肺由上至下均分為三等區：zone1，zone2，zone3；在zone2肺動脈壓（Pa），肺靜脈壓（Pv）及肺泡壓（PA）的大小，下列何者正確？",
    "o": [
-    "Pa＞Pv＞",
-    "Pv＞ ＞Pa",
-    "Pa＞ ＞Pv",
-    "＞Pa＞Pv"
+    "Pa＞Pv＞PA",
+    "Pv＞PA＞Pa",
+    "Pa＞PA＞Pv",
+    "PA＞Pa＞Pv"
    ],
    "a": 2,
    "fig": "img/q/102020_306_11_49.webp",
@@ -704,7 +704,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "有關通氣（ventilation, ）與灌流（perfusion, ），下列敘述何者正確？①正常的 比值約0.8 ②就直立個體而言，上下肺 比值差異很大 ③直立個體的上肺通氣低，灌流高 比值低",
+   "q": "有關通氣（ventilation, V̇）與灌流（perfusion, Q̇），下列敘述何者正確？①正常的V̇/Q̇比值約0.8 ②就直立個體而言，上下肺V̇/Q̇比值差異很大 ③直立個體的上肺通氣低，灌流高V̇/Q̇比值低",
    "o": [
     "僅①②",
     "僅①③",

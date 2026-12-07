@@ -443,9 +443,9 @@ window.APP_EXAM_PAPERS['pt-107-2-pt1'] = {
    "type": "single",
    "q": "在一般直立姿的肺中，下列那個數值在肺的頂端（apex）比肺的底部（base）大？",
    "o": [
-    "通氣量（ventilation, ）",
+    "通氣量（ventilation, V̇）",
     "灌流量（perfusion, Q）",
-    "通氣量／灌流量（ /Q）",
+    "通氣量／灌流量（V̇/Q）",
     "順應性（compliance）"
    ],
    "a": 2,
@@ -540,7 +540,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt1'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "一位病人抽取動脈血檢查數據顯示：「pH=7.25，HCO₃⁻ =22 mEq/L， =38 mmHg」，則推斷該病人可能為何？",
+   "q": "一位病人抽取動脈血檢查數據顯示：「pH=7.25，HCO₃⁻ =22 mEq/L，PaCO₂ =38 mmHg」，則推斷該病人可能為何？",
    "o": [
     "呼吸性酸中毒",
     "呼吸性鹼中毒",

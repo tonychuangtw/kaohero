@@ -471,7 +471,7 @@ window.APP_EXAM_PAPERS['den-107-2-dent6'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "臨床上運用W形牙弓裝置（W-arch appliance）來矯正後牙錯咬（posterior crossbite）時，下列敘 何者錯誤？",
+   "q": "臨床上運用W形牙弓裝置（W-arch appliance）來矯正後牙錯咬（posterior crossbite）時，下列敘述何者錯誤？",
    "o": [
     "用直徑0.036或0.040英吋鋼線，彎成W形且與所有錯咬牙接觸",
     "鋼線應緊密貼住腭面組織（palatal tissue）",

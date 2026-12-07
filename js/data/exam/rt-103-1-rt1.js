@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt1'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "氧氣抽取率（O₂ER）是指周邊組織取得的氧氣量除以它的氧氣提供量，若以動脈血氧含量（CaO₂），混合靜脈血氧含量（）來陳述，下列何者正確？①O₂ER=（CaO₂－）╱CaO₂ ②正常SaO₂100%，CaO₂20 vol% ③正常O₂ER為25 vol%",
+   "q": "氧氣抽取率（O₂ER）是指周邊組織取得的氧氣量除以它的氧氣提供量，若以動脈血氧含量（CaO₂），混合靜脈血氧含量（Cv̄O₂）來陳述，下列何者正確？①O₂ER=（CaO₂－Cv̄O₂）╱CaO₂ ②正常SaO₂100%，CaO₂20 vol% ③正常O₂ER為25 vol%",
    "o": [
     "僅①②",
     "僅②③",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "一個病人呼吸100%純氧，環境氣壓為760 mmHg，體溫37℃，血紅素含量14 g%，血液氣體分析為PaO₂ 80 mmHg, PaCO₂ 40 mmHg, 40 mmHg, SaO₂ 90%, 65%，依shunt公式計算，本個案的shunt約為多少%？",
+   "q": "一個病人呼吸100%純氧，環境氣壓為760 mmHg，體溫37℃，血紅素含量14 g%，血液氣體分析為PaO₂ 80 mmHg, PaCO₂ 40 mmHg, Pv̄O₂ 40 mmHg, SaO₂ 90%, Sv̄O₂ 65%，依shunt公式計算，本個案的shunt約為多少%？",
    "o": [
     "23",
     "33",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt1'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "劇烈運動時，肺泡-動脈氧分壓差（alveolar-arterial oxygen tension difference）維持穩定，直至達到多少%最大氧耗量（maximal）才開始上升？",
+   "q": "劇烈運動時，肺泡-動脈氧分壓差（alveolar-arterial oxygen tension difference）維持穩定，直至達到多少%最大氧耗量（maximal V̇O₂）才開始上升？",
    "o": [
     "10",
     "20",

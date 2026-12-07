@@ -356,7 +356,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt4'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "病人因外傷導致出血由家人送至急診，測得TPR：37.5℃、120次／分、28次／分，Hb：10 gm/dL、動脈血氣體分析顯示 pH：7.38、PaO₂：100 mm Hg、SaO₂：97%、PvO₂：40 mmHg、SvO₂：65%、每分鐘心輸出量5L/min，目前病人氧氣消耗量（O₂ consumption or）為多少mL/min？",
+   "q": "病人因外傷導致出血由家人送至急診，測得TPR：37.5℃、120次／分、28次／分，Hb：10 gm/dL、動脈血氣體分析顯示 pH：7.38、PaO₂：100 mm Hg、SaO₂：97%、PvO₂：40 mmHg、SvO₂：65%、每分鐘心輸出量5L/min，目前病人氧氣消耗量（O₂ consumption or V̇O₂）為多少mL/min？",
    "o": [
     "20.1",
     "250",

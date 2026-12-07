@@ -934,9 +934,9 @@ window.APP_EXAM_PAPERS['ot-104-2-ot1'] = {
    "type": "single",
    "q": "因受重力的影響，在一直立的肺中，下列那個數值在肺的頂端（apex）比肺的底部（bottom）大？",
    "o": [
-    "通氣量／灌流量（ / ）",
-    "通氣量（ventilation; ）",
-    "灌流量（perfusion; ）",
+    "通氣量／灌流量（V̇/Q̇）",
+    "通氣量（ventilation; V̇）",
+    "灌流量（perfusion; Q̇）",
     "順應性（compliance）"
    ],
    "a": 0,

@@ -62,7 +62,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad2'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "衰變過程中產生的正子（positron）最大能量為多少MeV？（¹⁸F atomic mass＝18.000937 amu，18O atomic mass＝17.999160 amu）",
+   "q": "¹⁸₉F→¹⁸₈O＋⁰₁β＋ν衰變過程中產生的正子（positron）最大能量為多少MeV？（¹⁸F atomic mass＝18.000937 amu，¹⁸O atomic mass＝17.999160 amu）",
    "o": [
     "1.02",
     "0.511",
@@ -749,7 +749,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad2'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列4個計測值「2，3，5，6」的平均值（ ）與平均值之標準差（ ）為下列何者？",
+   "q": "下列4個計測值「2，3，5，6」的平均值（X̄）與平均值之標準差（σ_X̄）為下列何者？",
    "o": [
     "4，1",
     "4，1.33",
@@ -903,7 +903,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad2'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "X光室主屏蔽牆的計算公式為 ，式中W代表：",
+   "q": "X光室主屏蔽牆的計算公式為K＝P·d²/(W·U·T)，式中W代表：",
    "o": [
     "射質因數",
     "使用因數",

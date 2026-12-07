@@ -768,7 +768,7 @@ window.APP_EXAM_PAPERS['pt-115-1-pt5'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "關於獵場看守員 拇指（gamekeeper's thumb）之治療策略，下列何者最不適當？",
+   "q": "關於獵場看守員大拇指（gamekeeper's thumb）之治療策略，下列何者最不適當？",
    "o": [
     "穩定型（stable）大拇指以副木（splint）或石膏固定應至少 4 週",
     "掌指關節外翻大於 35 度，是接受韌帶重建術的適應症",

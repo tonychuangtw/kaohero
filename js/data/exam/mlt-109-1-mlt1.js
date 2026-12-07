@@ -294,7 +294,7 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt1'] = {
     "［HCO₃⁻］減少",
     "［HCO₃⁻］上升",
     "pH上升",
-    "上升"
+    "PCO₂上升"
    ],
    "a": 0,
    "exp": "✅ (A) 糖尿病酮酸中毒時，酮體（β-羥丁酸等）堆積造成代謝性酸中毒，HCO₃⁻ 被消耗而明顯減少。\n❌ (B) HCO₃⁻ 上升見於代謝性鹼中毒，與酮酸中毒的酸中毒方向相反。\n❌ (C) 酮酸中毒時 pH 下降（<7.35），而非上升。\n❌ (D) 選項文字缺漏無法判讀，且酮酸中毒時 HCO₃⁻ 下降、pH 下降，不會上升。\n📚 出處：臨床生理學與病理學－血液氣體分析，糖尿病酮酸中毒之代謝性酸中毒變化",
@@ -321,10 +321,10 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt1'] = {
    "type": "single",
    "q": "在 1 大氣壓（760 mmHg）下吸氣，此時肺泡壁與肺微血管氣體之分壓最接近下列何者？",
    "o": [
-    "肺泡壁： =105 mmHg， =40 mmHg，肺微血管： =40 mmHg， =46 mmHg",
-    "肺泡壁： =40 mmHg， =45 mmHg，肺微血管： =105 mmHg， =46 mmHg",
-    "肺泡壁： =105 mmHg， =46 mmHg，肺微血管： =120 mmHg， =40 mmHg",
-    "肺泡壁： =105 mmHg， =20 mmHg，肺微血管： =120 mmHg， =46 mmHg"
+    "肺泡壁：PO₂ =105 mmHg，PCO₂ =40 mmHg，肺微血管：PO₂ =40 mmHg，PCO₂ =46 mmHg",
+    "肺泡壁：PO₂ =40 mmHg，PCO₂ =45 mmHg，肺微血管：PO₂ =105 mmHg，PCO₂ =46 mmHg",
+    "肺泡壁：PO₂ =105 mmHg，PCO₂ =46 mmHg，肺微血管：PO₂ =120 mmHg，PCO₂ =40 mmHg",
+    "肺泡壁：PO₂ =105 mmHg，PCO₂ =20 mmHg，肺微血管：PO₂ =120 mmHg，PCO₂ =46 mmHg"
    ],
    "a": 0,
    "exp": "✅ (A) 吸空氣（1 大氣壓）時，肺泡壁 PO₂ 約 105 mmHg、PCO₂ 約 40 mmHg；肺微血管血 PO₂ 約 40 mmHg、PCO₂ 約 46 mmHg，兩側分壓差促成氣體交換。\n❌ (B) 將肺泡與肺微血管的數值對調，肺泡 PO₂ 不可能只有 40 mmHg。\n❌ (C) 肺微血管 PO₂ 不會高於肺泡（120 mmHg），違反擴散方向。\n❌ (D) 肺泡 PCO₂ 約 40 mmHg，不會低至 20 mmHg。\n📚 出處：臨床生理學與病理學－呼吸生理，肺泡與肺微血管之氧、二氧化碳分壓正常值",

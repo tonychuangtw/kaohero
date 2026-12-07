@@ -35,7 +35,7 @@ window.APP_EXAM_PAPERS['pt-106-2-pt6'] = {
    "type": "single",
    "q": "有關通氣儲備量，下列敘述何者錯誤？",
    "o": [
-    "最大運動時通氣（ ）所占的最大自主通氣量（maximal voluntary ventilation, MVV）的比值，即",
+    "最大運動時通氣（V̇Emax）所占的最大自主通氣量（maximal voluntary ventilation, MVV）的比值，即",
     "一般正常人約為50～85%",
     "有肺部疾病者此值較低",
     "此值越低表示通氣儲備越好"

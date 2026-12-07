@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp2'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列那種腦傷閱讀障礙患者，無法由全字直接閱讀，只能利用形音轉換規則（grapheme-phoneme conversion rule）有邊讀邊，以致常將不規則字規則化，例如把 eye 由唸成 /i/、「猜」唸成「情」？",
+   "q": "下列那種腦傷閱讀障礙患者，無法由全字直接閱讀，只能利用形音轉換規則（grapheme-phoneme conversion rule）有邊讀邊，以致常將不規則字規則化，例如把 eye 由[aɪ]唸成 /i/、「猜」唸成「情」？",
    "o": [
     "音韻型失讀症（phonological dyslexia）",
     "表層失讀症（surface dyslexia）",

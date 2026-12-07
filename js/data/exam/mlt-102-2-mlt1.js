@@ -301,7 +301,7 @@ window.APP_EXAM_PAPERS['mlt-102-2-mlt1'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "血液氣體分析中之二氧化碳分壓（carbon dioxide partial pressure, ）是測定人體中何者之含量？",
+   "q": "血液氣體分析中之二氧化碳分壓（carbon dioxide partial pressure, PCO₂）是測定人體中何者之含量？",
    "o": [
     "血漿中溶解之二氧化碳",
     "與血紅素結合之二氧化碳",

@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad2'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "某輻射場量得0.6 cm³體積的空氣產生1.5×10⁻⁸ C的游離量，請問其曝露（exposure）約為若干侖琴（Roentgen, R）？[ρair＝0.001293(g/cm³) , /e＝33.97(eV / ion pair) , 1R＝2.58×10⁻⁴ C/kg]",
+   "q": "某輻射場量得0.6 cm³體積的空氣產生1.5×10⁻⁸ C的游離量，請問其曝露（exposure）約為若干侖琴（Roentgen, R）？[ρair＝0.001293(g/cm³) , W̄/e＝33.97(eV / ion pair) , 1R＝2.58×10⁻⁴ C/kg]",
    "o": [
     "6.5",
     "120.6",

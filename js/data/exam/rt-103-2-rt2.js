@@ -434,7 +434,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt2'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "大氣壓（PB）：760 mm Hg，水蒸氣壓（）：47 mm Hg，FiO₂：100%，PiO₂為何？",
+   "q": "大氣壓（PB）：760 mm Hg，水蒸氣壓（PH₂O）：47 mm Hg，FiO₂：100%，PiO₂為何？",
    "o": [
     "160 mm Hg",
     "47 mm Hg",

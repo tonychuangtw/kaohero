@@ -335,7 +335,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc028'] = {
     "IC = 2 mA",
     "VC = 6.2 V",
     "BJT 操作在主動區（active region）",
-    "IC/IB 1"
+    "IC/IB ≅1"
    ],
    "a": 3,
    "fig": "img/q/112050_508_1610_24.webp"

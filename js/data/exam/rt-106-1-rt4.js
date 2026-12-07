@@ -871,7 +871,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "18 個月體重 15 公斤的 RDS 病童，使用 5 天陽壓呼吸器的 PCV mode，設定為 PIP = 37 cm H₂O、PEEP = 8 cm H₂O、FiO₂ = 100%，Ti = 0.9 sec、Rate = 40 bpm；他的 = 16.4 cm H₂O、ABG：pH = 7.29、PaCO₂ = 53 mm Hg、PaO₂ = 46mm Hg、VTexh = 75 - 85mL、 = 2.92 L/min，下列處置何者最適當？",
+   "q": "18 個月體重 15 公斤的 RDS 病童，使用 5 天陽壓呼吸器的 PCV mode，設定為 PIP = 37 cm H₂O、PEEP = 8 cm H₂O、FiO₂ = 100%，Ti = 0.9 sec、Rate = 40 bpm；他的P̄aw = 16.4 cm H₂O、ABG：pH = 7.29、PaCO₂ = 53 mm Hg、PaO₂ = 46mm Hg、VTexh = 75 - 85mL、V̇E = 2.92 L/min，下列處置何者最適當？",
    "o": [
     "補充 NaHCO₃ 維持正常 pH值",
     "調整為高潮氣容積／低呼吸速率的通氣策略",

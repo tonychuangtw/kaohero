@@ -909,7 +909,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt2'] = {
     "預防肺炎",
     "使 functional residual capacity（FRC）正常化",
     "幫助痰液移動",
-    "改善通氣／灌流（ ）"
+    "改善通氣／灌流（V̇/Q̇）"
    ],
    "a": 0,
    "fig": "img/q/106020_313_22_65.webp",

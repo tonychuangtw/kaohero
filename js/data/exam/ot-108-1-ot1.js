@@ -850,8 +850,8 @@ window.APP_EXAM_PAPERS['ot-108-1-ot1'] = {
    "o": [
     "分流（shunt）",
     "死腔（dead space）",
-    "灌流量（perfusion; ）",
-    "通氣量（ventilation; ）"
+    "灌流量（perfusion; Q̇）",
+    "通氣量（ventilation; V̇）"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：靜脈血流經肺循環未經氣體交換即進入體循環，稱為分流（shunt），會使動脈血氧下降。\n❌ (B) 死腔指有通氣但無灌流、未參與氣體交換的呼吸道空間。\n❌ (C) 灌流量指血液流經組織的流量，非未交換的血液。\n❌ (D) 通氣量指氣體進出肺的量，與血流未交換無關。\n📚 出處：Guyton《Textbook of Medical Physiology》通氣—灌流關係與分流概念。",
@@ -880,7 +880,7 @@ window.APP_EXAM_PAPERS['ot-108-1-ot1'] = {
     "酸中毒（acidosis）指血液中的pH小於7.4",
     "代謝性鹼中毒（metabolic alkalosis）為腎臟碳酸氫根（HCO₃⁻）分泌過量所造成",
     "呼吸性酸中毒（respiratory acidosis）常以腎臟增加碳酸氫根（HCO₃⁻）再吸收來代償",
-    "呼吸性鹼中毒（respiratory alkalosis）為過度換氣使動脈 下降所造成"
+    "呼吸性鹼中毒（respiratory alkalosis）為過度換氣使動脈PCO₂下降所造成"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：代謝性鹼中毒是因血中HCO3-濃度升高，常見原因為嘔吐流失胃酸、過量攝取鹼劑或腎臟HCO3-再吸收增加，並非腎臟「分泌過量HCO3-」。腎臟對HCO3-主要是再吸收而非分泌，故敘述錯誤。\n❌ (A) 酸中毒定義為動脈血pH小於7.4，敘述正確。\n❌ (C) 呼吸性酸中毒時腎臟會增加HCO3-再吸收以代償，敘述正確。\n❌ (D) 呼吸性鹼中毒因過度換氣使動脈PCO2下降，敘述正確。\n📚 出處：Guyton《Textbook of Medical Physiology》酸鹼平衡章節，代謝性鹼中毒與腎臟HCO3-處理。"

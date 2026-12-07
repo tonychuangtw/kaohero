@@ -982,10 +982,10 @@ window.APP_EXAM_PAPERS['rad-103-1-rad4'] = {
    "type": "single",
    "q": "電腦斷層的影像均勻度（uniformity）不可超過下列那一限值？",
    "o": [
-    "1 HU",
-    "5 HU",
-    "3 HU",
-    "7 HU"
+    "±1 HU",
+    "±5 HU",
+    "±3 HU",
+    "±7 HU"
    ],
    "a": 1,
    "exp": "✅ (B) 水假體均勻度測試比較中心與周邊感興趣區的平均 CT 值，影像不均勻度差異須在 5 HU 以下。\n❌ (A) 1 HU 可符合標準，但並非規定的上限。\n❌ (C) 3 HU 同樣在可接受範圍內，仍低於上限。\n❌ (D) 7 HU 超過均勻度容許差異，勿與水的 CT 值準確度混淆。\n📚 出處：[核安會診斷用 CT 校驗項目「水假體影像均勻度及雜訊評估」](https://www.nusc.gov.tw/share/file/convenience/YBHnsXwQY0Bg4RCf0sG~rA__.pdf)"

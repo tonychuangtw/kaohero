@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['pt-104-1-pt2'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "下列有關病歷記載“ hemiplegia resulting from craniotomy for removal of tumor on2008/8/21. Hx of htn. Referring physician: Dr. Chen.”的敘述，何者錯誤？",
+   "q": "下列有關病歷記載“Ⓛ hemiplegia resulting from craniotomy for removal of tumor on2008/8/21. Hx of htn. Referring physician: Dr. Chen.”的敘述，何者錯誤？",
    "o": [
     "病患左側偏癱",
     "病患左側大腦腫瘤移除",

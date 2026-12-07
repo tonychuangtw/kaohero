@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "某研究收集30人的收縮壓（mmHg）及年齡的隨機樣本資料，計算皮爾森氏相關係數（Pearson’s correlation coefficient）得 0.7。假若同樣的資料，以血壓當依變項（Y；dependent variable），以年齡當自變項（X； independent variable），可得到直線迴歸線 。下列何者正確？",
+   "q": "某研究收集30人的收縮壓（mmHg）及年齡的隨機樣本資料，計算皮爾森氏相關係數（Pearson’s correlation coefficient）得 0.7。假若同樣的資料，以血壓當依變項（Y；dependent variable），以年齡當自變項（X； independent variable），可得到直線迴歸線Ŷ=a+bX。下列何者正確？",
    "o": [
     "b一定大於零",
     "a一定小於零",

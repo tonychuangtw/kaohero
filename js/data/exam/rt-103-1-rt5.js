@@ -458,12 +458,12 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列有關 imbalance（low）與 shunt 之敘述，何者錯誤？",
+   "q": "下列有關 V̇/Q̇ imbalance（low V̇/Q̇）與 shunt 之敘述，何者錯誤？",
    "o": [
     "shunt：有 perfusion 但無 ventilation",
     "shunt：增加 PAO₂ 可以改善低血氧（hypoxemia）",
-    "imbalance：Ventilation減少的效應相對大於 perfusion 的減少",
-    "imbalance可以增加 PAO₂ 而改善 hypoxemia"
+    "V̇/Q̇ imbalance：Ventilation減少的效應相對大於 perfusion 的減少",
+    "V̇/Q̇ imbalance可以增加 PAO₂ 而改善 hypoxemia"
    ],
    "a": 1,
    "fig": "img/q/103020_306_55_33.webp",
@@ -755,7 +755,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt5'] = {
    "q": "下列脫離呼吸器的標準呼吸參數中，何者錯誤？",
    "o": [
     "潮氣量＞5 mL/kg",
-    "＜-25 cmH₂O",
+    "PImax＜-25 cmH₂O",
     "Vital capacity＞10 mL/kg",
     "VD/VT＞0.6"
    ],

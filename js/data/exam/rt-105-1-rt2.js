@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt2'] = {
    "type": "single",
    "q": "插管使用呼吸器後，給與 100％ 氧氣條件下，1 小時後抽驗動脈氣體分析結果如下：pH =7.38，PaCO₂ = 24 mm Hg，PaO₂ = 45 mm Hg，HCO₃⁻ =14 mEq/L，SpO₂：86％，此時的低血氧可能因下列那個主要問題所導致？",
    "o": [
-    "換氣／血流不平衡（ / mismatch）",
+    "換氣／血流不平衡（V̇/Q̇ mismatch）",
     "分流（shunting）",
     "換氣量不足",
     "血色素不足"

@@ -161,10 +161,10 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt3'] = {
    "type": "single",
    "q": "下列何種糖解作用的反應使用相同酵素催化正逆反應？",
    "o": [
-    "1,3-雙磷酸甘油酸（1,3-bisphophoglycerate） 3-磷酸甘油酸（3-phosphoglycerate）",
-    "果糖6-磷酸（fructose 6-phosphate） 果糖1,6-雙磷酸（fructose 1,6-bisphosphate）",
-    "葡萄糖（glucose） 葡萄糖6-磷酸（glucose 6-phosphate）",
-    "磷酸烯醇丙酮酸（phosphoenolpyruvate） 丙酮酸（pyruvate）"
+    "1,3-雙磷酸甘油酸（1,3-bisphophoglycerate）⇌3-磷酸甘油酸（3-phosphoglycerate）",
+    "果糖6-磷酸（fructose 6-phosphate）⇌果糖1,6-雙磷酸（fructose 1,6-bisphosphate）",
+    "葡萄糖（glucose）⇌葡萄糖6-磷酸（glucose 6-phosphate）",
+    "磷酸烯醇丙酮酸（phosphoenolpyruvate）⇌丙酮酸（pyruvate）"
    ],
    "a": 0,
    "exp": "✅ (A) 1,3-雙磷酸甘油酸與 3-磷酸甘油酸間的反應由磷酸甘油酸激酶催化，糖解時產生 ATP、糖質新生時消耗 ATP，同一酵素催化正逆反應。\n❌ (B) 果糖 6-磷酸與果糖 1,6-雙磷酸由磷酸果糖激酶-1（糖解）與果糖雙磷酸酶-1（糖質新生）兩種不同酵素催化。\n❌ (C) 葡萄糖與葡萄糖 6-磷酸由己糖激酶／葡萄糖激酶（去路）與葡萄糖 6-磷酸酶（回程）不同酵素催化。\n❌ (D) 磷酸烯醇丙酮酸與丙酮酸由丙酮酸激酶（去路）與丙酮酸羧化酶／PEPCK（回程）不同酵素催化。\n📚 出處：糖解與糖質新生「不可逆步驟與雙向酵素」"

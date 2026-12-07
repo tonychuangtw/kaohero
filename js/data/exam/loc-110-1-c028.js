@@ -558,12 +558,12 @@ window.APP_EXAM_PAPERS['loc-110-1-c028'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "設 ， ，求 為何？",
+   "q": "設 i_A＝5sinωt，i_B＝5cosωt，求 i_A＋i_B 為何？",
    "o": [
-    "5 sin(ωt-45°)",
+    "5√2sin(ωt−45°)",
     "5sin(ωt+45°)",
-    "5 sin(ωt+45°)",
-    "5sin(ωt-45°)"
+    "5√2sin(ωt+45°)",
+    "5sin(ωt−45°)"
    ],
    "a": 2,
    "fig": "img/q/110190_512_2413_38.webp",

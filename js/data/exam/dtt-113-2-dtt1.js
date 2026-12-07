@@ -164,7 +164,7 @@ window.APP_EXAM_PAPERS['dtt-113-2-dtt1'] = {
    "o": [
     "若以通用號碼系統（universal notation system）標記，它指的是左下的智齒",
     "若以國際牙科聯盟系統（FDI system）標記，它指的是右上第二大臼齒",
-    "若以帕瑪氏命名系統（Palmer notation system）標記，它指的是",
+    "若以帕瑪氏命名系統（Palmer notation system）標記，它指的是└7",
     "若以通用號碼系統標記，它應該讀為「十七」"
    ],
    "a": 2,

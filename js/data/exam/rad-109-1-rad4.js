@@ -1088,10 +1088,10 @@ window.APP_EXAM_PAPERS['rad-109-1-rad4'] = {
    "type": "single",
    "q": "磁振造影的影像切片厚度（slice thickness）與設定的切片厚度（nominal slice thickness）之差異，通常建議不可超過下列何值？",
    "o": [
-    "0.1 mm",
-    "0.7 mm",
-    "1.2 mm",
-    "2.0 mm"
+    "±0.1 mm",
+    "±0.7 mm",
+    "±1.2 mm",
+    "±2.0 mm"
    ],
    "a": 1,
    "exp": "✅ (B) 依ACR磁振假體測試，設定層厚5.0 mm時，實測應為5.0±0.7 mm，即4.3～5.7 mm，故容許差為0.7 mm。\n❌ (A) 0.1 mm比此項測試的容許差嚴格，並非其規定上限。\n❌ (C) 1.2 mm超過0.7 mm，例如測得6.2 mm即已超出範圍。\n❌ (D) 2.0 mm相當於設定層厚的40%，超出允許誤差。\n📚 出處：[ACR《磁振造影品質管制手冊》－切片厚度準確性](https://www.acr.org/-/media/ACR/Files/Clinical-Resources/QC-Manuals/MR_QCManual.pdf#page=96)"

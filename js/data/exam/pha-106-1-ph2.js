@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['pha-106-1-ph2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "欲直接分析異構物 -alanine, -alanine，應選用下列何種靜相？",
+   "q": "欲直接分析異構物D-alanine, L-alanine，應選用下列何種靜相？",
    "o": [
     "Pirkle phase",
     "silica gel",

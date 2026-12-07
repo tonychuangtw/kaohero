@@ -959,7 +959,7 @@ window.APP_EXAM_PAPERS['ot-106-2-ot1'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "若從一受試者身上測得下列數值：潮氣量（tidal volume）＝500 mL，血液中的二氧化碳分壓（ ）＝40mmHg，吐出氣體的二氧化碳分壓（ ）＝28 mmHg，此人的死腔（dead space）為多少mL？",
+   "q": "若從一受試者身上測得下列數值：潮氣量（tidal volume）＝500 mL，血液中的二氧化碳分壓（PaCO₂）＝40mmHg，吐出氣體的二氧化碳分壓（PECO₂）＝28 mmHg，此人的死腔（dead space）為多少mL？",
    "o": [
     "125",
     "150",

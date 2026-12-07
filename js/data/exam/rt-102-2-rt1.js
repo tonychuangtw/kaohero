@@ -614,12 +614,12 @@ window.APP_EXAM_PAPERS['rt-102-2-rt1'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "在計算肺內分流intrapulmonary shunting（）時要根據以下那個公式？（CcO₂：肺微血管氧氣含量，CaO₂：動脈血氧氣含量，：混合靜脈血氧氣含量）",
+   "q": "在計算肺內分流intrapulmonary shunting（Q̇S/Q̇T）時要根據以下那個公式？（CcO₂：肺微血管氧氣含量，CaO₂：動脈血氧氣含量，Cv̄O₂：混合靜脈血氧氣含量）",
    "o": [
-    "CcO₂-CaO₂／CcO₂-",
-    "CaO₂-CcO₂／CaO₂-",
-    "-CcO₂／ -CaO₂",
-    "CcO₂-CaO₂／CaO₂-"
+    "CcO₂-CaO₂／CcO₂-Cv̄O₂",
+    "CaO₂-CcO₂／CaO₂-Cv̄O₂",
+    "Cv̄O₂-CcO₂／Cv̄O₂-CaO₂",
+    "CcO₂-CaO₂／CaO₂-Cv̄O₂"
    ],
    "a": 0,
    "fig": "img/q/102100_306_11_44.webp",
@@ -656,7 +656,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "有關通氣灌流比值（ventilation/perfusion,）下降的敘述，下列何者正確？①此時部分肺部灌流區可能無通氣 ②此時肺泡氧氣分壓PO₂會上升 ③此時肺泡二氧化碳分壓PCO₂會上升",
+   "q": "有關通氣灌流比值（ventilation/perfusion,V̇/Q̇）下降的敘述，下列何者正確？①此時部分肺部灌流區可能無通氣 ②此時肺泡氧氣分壓PO₂會上升 ③此時肺泡二氧化碳分壓PCO₂會上升",
    "o": [
     "僅①②",
     "①②③",
@@ -811,14 +811,12 @@ window.APP_EXAM_PAPERS['rt-102-2-rt1'] = {
    "type": "single",
    "q": "pH 7.0與pH7.4之間氫離子濃度約相差多少（mEq）？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "1.5×10⁷",
+    "1.5×10⁵",
+    "1.5×10³",
+    "1.5×10²"
    ],
-   "a": 0,
-   "needfig": true,
-   "fig": "img/q/102100_306_11_58.webp"
+   "a": 0
   },
   {
    "n": 59,

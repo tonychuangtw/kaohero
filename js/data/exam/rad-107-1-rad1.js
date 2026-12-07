@@ -485,7 +485,7 @@ window.APP_EXAM_PAPERS['rad-107-1-rad1'] = {
     "乙的構造含有卵巢動脈（ovarian artery）",
     "丙的黏膜含有具纖毛的（ciliated）和不具纖毛的柱狀上皮細胞",
     "丁是卵子受精最常發生的地方",
-    "處發生的常見癌症是子宮頸癌（cervical cancer）"
+    "★處發生的常見癌症是子宮頸癌（cervical cancer）"
    ],
    "a": 2,
    "fig": "img/q/107020_309_11_34.webp",

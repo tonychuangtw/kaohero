@@ -286,12 +286,12 @@ window.APP_EXAM_PAPERS['rai-102-1-raia009'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列何者錯誤？其中 u (t ) 為單位步階（unit step）函數， F(s) = ( f (t )) 為拉氏轉換（Laplace Transform）",
+   "q": "下列何者錯誤？其中 u(t) 為單位步階（unit step）函數，F(s)=ℒ(f(t)) 為拉氏轉換（Laplace Transform）",
    "o": [
-    "{eat f (t )} = F ( s − a)",
-    "{e at f (t )} = { f (t )}s → s − a−1 e 2πs",
-    "⁻¹{e^(-as) F ( s )} = f (t − a)u (t − a)",
-    "−1{ 2 } = sin(t − 2π )u (t − 2π )s +1"
+    "ℒ{e^(at)f(t)}=F(s−a)",
+    "ℒ{e^(at)f(t)}=ℒ{f(t)}（s→s−a）",
+    "ℒ⁻¹{e^(−as)F(s)}=f(t−a)u(t−a)",
+    "ℒ⁻¹{e^(2πs)/(s²+1)}=sin(t−2π)u(t−2π)"
    ],
    "a": 3,
    "exp": "✅ (D) sin(t−2π)u(t−2π) 表示延遲 2π，其轉換為 e^(−2πs)/(s²＋1)。選項寫成 e^(2πs)，指數符號錯誤。\n❌ (A) 乘上 e^(at) 會使積分中的指數變成 −(s−a)t，因此轉換為 F(s−a)。\n❌ (B) 在 F(s) 中以 s−a 代替 s，正是乘上 e^(at) 所對應的位移。\n❌ (C) 由時間位移定理，e^(−as)F(s) 的反轉換為 f(t−a)u(t−a)。\n📚 出處：工程數學「拉氏轉換的第一與第二位移定理」"

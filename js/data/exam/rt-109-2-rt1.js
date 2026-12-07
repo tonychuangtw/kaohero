@@ -397,16 +397,14 @@ window.APP_EXAM_PAPERS['rt-109-2-rt1'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列何項是氧消耗量（mL/min）的公式？【 （L/min）：每分鐘心輸出量、CaO2：動脈血氧含量、C O2：靜脈血氧含量 】",
+   "q": "下列何項是氧消耗量（mL/min）的公式？【Q̇T（L/min）：每分鐘心輸出量、CaO₂：動脈血氧含量、Cv̄O₂：靜脈血氧含量】",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "V̇O₂=Q̇T（CaO₂－Cv̄O₂）",
+    "V̇O₂=（CaO₂－Cv̄O₂）÷Q̇T",
+    "V̇O₂=Q̇T（CaO₂－Cv̄O₂）×10",
+    "V̇O₂=（CaO₂－Cv̄O₂）÷Q̇T×10"
    ],
    "a": 2,
-   "fig": "img/q/109100_313_11_28.webp",
-   "needfig": true,
    "exp": "✅ (C) 依費克原理，氧消耗量＝心輸出量 × 動靜脈血氧含量差 × 10。心輸出量以 L/min 表示，血氧含量以 mL O₂/dL 表示，因 1 L＝10 dL，換算後即得 mL O₂/min。\n❌ (A) 少了換算係數 10，代入上述單位會使算出的數值只有正確值的十分之一。\n❌ (B) 血氧含量差代表每單位血液供給組織的氧量，應乘以每分鐘血流量，除以血流量無法算出每分鐘耗氧量。\n❌ (D) 乘以 10 可換算容積單位，但心輸出量仍誤放在分母。\n📚 出處：循環生理學「費克原理與全身氧消耗量」"
   },
   {
@@ -649,7 +647,7 @@ window.APP_EXAM_PAPERS['rt-109-2-rt1'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "在成人的肺動脈中混合靜脈血的氧分壓（partial pressure of oxygen in mixed venous blood, P O₂）平均值（mmHg）為何？",
+   "q": "在成人的肺動脈中混合靜脈血的氧分壓（partial pressure of oxygen in mixed venous blood, Pv̄O₂）平均值（mmHg）為何？",
    "o": [
     "40",
     "46",

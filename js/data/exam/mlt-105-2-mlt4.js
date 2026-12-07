@@ -1029,7 +1029,7 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt4'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "65歲的老王出車禍造成其左側肋骨斷裂 12天後老王的身體左側劇痛，並在該處出現泡狀皮疹（vesicular rash），症狀持續數週。泡狀皮疹最有可能是由以下何病因引起？",
+   "q": "65歲的老王出車禍造成其左側肋骨斷裂。12天後老王的身體左側劇痛，並在該處出現泡狀皮疹（vesicular rash），症狀持續數週。泡狀皮疹最有可能是由以下何病因引起？",
    "o": [
     "EB病毒（Epstein-Barr virus）復發（reactivation）",
     "B型肝炎病毒（hepatitis B virus） 初次感染（primary infection）",

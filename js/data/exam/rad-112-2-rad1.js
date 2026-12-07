@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad1'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "如圖是膀胱和尿道（ 處）的切面圖，下列敘述何者正確？",
+   "q": "如圖是膀胱和尿道（★處）的切面圖，下列敘述何者正確？",
    "o": [
     "甲是精囊（seminal vesicle）",
     "乙是攝護腺（prostate）",

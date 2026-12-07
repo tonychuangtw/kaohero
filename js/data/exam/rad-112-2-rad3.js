@@ -988,7 +988,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad3'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列何種掃描條件下，使用 step and shoot 掃描比起使用 continuous 掃描損失的時間百分比最高？（損失百分比= 為 step and shoot 掃描所需之時間， 為 continuous 掃描所需之時間，假設每個角度的移動時間皆固定為 2 秒）？",
+   "q": "下列何種掃描條件下，使用 step and shoot 掃描比起使用 continuous 掃描損失的時間百分比最高？（損失百分比= 為 step and shoot 掃描所需之時間，T_cont為 continuous 掃描所需之時間，假設每個角度的移動時間皆固定為 2 秒）？",
    "o": [
     "360 度，取樣 32 個角度，每個角度掃描 30 秒",
     "360 度，取樣 16 個角度，每個角度掃描 20 秒",

@@ -147,7 +147,7 @@ window.APP_EXAM_PAPERS['pha-106-2-ph2'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Chlorhexidine acetate（pKa= 10.8； ＝19 mg/mL；結構見附圖）為漱口藥水的主要成分，若以滴定法進行其含量分析時，下列何者最合適？",
+   "q": "Chlorhexidine acetate（pKa= 10.8；Sol_H₂O＝19 mg/mL；結構見附圖）為漱口藥水的主要成分，若以滴定法進行其含量分析時，下列何者最合適？",
    "o": [
     "酸滴定法",
     "鹼滴定法",

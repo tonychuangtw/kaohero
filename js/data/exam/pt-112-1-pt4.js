@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['pt-112-1-pt4'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不符合神經發展治療技術（NDT）中關鍵點控制（key point control）的運 ？",
+   "q": "下列何者不符合神經發展治療技術（NDT）中關鍵點控制（key point control）的運用？",
    "o": [
     "以腳趾帶動髖關節彎曲／伸直動作",
     "以肩部帶動身體平衡反應",
