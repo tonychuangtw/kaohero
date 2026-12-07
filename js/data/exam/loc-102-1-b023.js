@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['loc-102-1-b023'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "數學中的複數（complex number）以 a + bi（i = − 1 ）的形式表示，且 a 與 b 為實數（real number）。使用 C 語言設計程式時，若變數 x 將儲存一複數，則下列選項中何者最適合用於宣告 x 的資料型態？",
+   "q": "數學中的複數（complex number）以 a + bi（i=√−1）的形式表示，且 a 與 b 為實數（real number）。使用 C 語言設計程式時，若變數 x 將儲存一複數，則下列選項中何者最適合用於宣告 x 的資料型態？",
    "o": [
     "double",
     "enum",

@@ -174,12 +174,12 @@ window.APP_EXAM_PAPERS['chu-104-1-e017'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "隨機樣本 X1 , X 2 , L , X n ，其母體平均數= μ，若 X = ∑in=1 X i /n ，下列關於 X 的敘述，何者錯誤？",
+   "q": "隨機樣本 X₁, X₂, ⋯, Xₙ，其母體平均數=μ，若 X̄=∑Xᵢ/n（i 由 1 到 n），下列關於 X̄ 的敘述，何者錯誤？",
    "o": [
-    "X 是 μ 的不偏估計量（unbiased estimator）",
-    "X 是 μ 的點估計量（point estimator）",
-    "X 是 μ 的動差法估計量（method-of-moments estimator）",
-    "X 與 μ 的區間估計量之寬度有關"
+    "X̄ 是 μ 的不偏估計量（unbiased estimator）",
+    "X̄ 是 μ 的點估計量（point estimator）",
+    "X̄ 是 μ 的動差法估計量（method-of-moments estimator）",
+    "X̄ 與 μ 的區間估計量之寬度有關"
    ],
    "a": 3,
    "exp": "✅ (D) 錯在區間估計的寬度由標準誤（σ/√n 或 s/√n）與信賴係數決定，X̄ 只決定區間的「中心位置」，跟寬度無關。\n❌ (A) E(X̄)＝μ，X̄ 確實是 μ 的不偏估計量。\n❌ (B) X̄ 以單一數值估計 μ，屬點估計量。\n❌ (C) 一階動差法就是令樣本一階動差等於母體一階動差，解出的估計量正是 X̄。\n📚 出處：統計學．估計／點估計量的性質與區間估計"

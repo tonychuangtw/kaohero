@@ -294,7 +294,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p024'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "(S)-6-chloro-1-methyl-1-cyclohexene 和酸（H3O+）反應之後，產生下列那一個產物？",
+   "q": "(S)-6-chloro-1-methyl-1-cyclohexene 和酸（H₃O⁺）反應之後，產生下列那一個產物？",
    "o": [
     "A 和 C",
     "B",

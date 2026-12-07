@@ -79,7 +79,7 @@ window.APP_EXAM_PAPERS['chu-107-1-e029'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "有一以矽材料所製的互補式金氧半場效電晶體（Si-CMOSFET）電路及輸入電壓 vI 的波形如下所示，VDD = 5 V，假設兩個電晶體 QP、QN 的特性參數一致，即通道導通臨界電壓（threshold voltage）的絕⎛W⎞ ⎛W⎞對值均為 | Vth | = 0.5 V，相同的轉導值（transconductance）與幾何參數，亦即 μ n Cox ⎜ ⎟ = μ p C ox ⎜ ⎟ 。⎝ L ⎠n ⎝ L ⎠p試研判下列波形何者最接近輸出電壓 vO 的波形？",
+   "q": "有一以矽材料所製的互補式金氧半場效電晶體（Si-CMOSFET）電路及輸入電壓 v_I 的波形如下所示，V_DD=5 V，假設兩個電晶體 Q_P、Q_N 的特性參數一致，即通道導通臨界電壓（threshold voltage）的絕對值均為 ∣V_th∣=0.5 V，相同的轉導值（transconductance）與幾何參數，亦即 μₙC_ox(W/L)ₙ=μₚC_ox(W/L)ₚ。試研判下列波形何者最接近輸出電壓 v_O 的波形？",
    "o": [
     "",
     "",
