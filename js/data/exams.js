@@ -17510,7 +17510,7 @@ window.APP_EXAMS = [
   "subjName": "基礎醫學",
   "label": "115 年第三次　基礎醫學",
   "n": 50,
-  "exp": 45,
+  "exp": 46,
   "mins": 60
  },
  {
@@ -17538,7 +17538,7 @@ window.APP_EXAMS = [
   "subjName": "內外科護理學",
   "label": "115 年第三次　內外科護理學",
   "n": 50,
-  "exp": 42,
+  "exp": 43,
   "mins": 60
  },
  {
@@ -17552,7 +17552,7 @@ window.APP_EXAMS = [
   "subjName": "產兒科護理學",
   "label": "115 年第三次　產兒科護理學",
   "n": 50,
-  "exp": 44,
+  "exp": 47,
   "mins": 60
  },
  {
@@ -17566,7 +17566,7 @@ window.APP_EXAMS = [
   "subjName": "精神科與社區衛生護理學",
   "label": "115 年第三次　精神科與社區衛生護理學",
   "n": 50,
-  "exp": 47,
+  "exp": 48,
   "mins": 60
  },
  {
@@ -30964,7 +30964,7 @@ window.APP_EXAMS = [
   "subjName": "地方自治概要",
   "label": "113 年　普通考試　地方自治概要",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -38776,7 +38776,7 @@ window.APP_EXAMS = [
   "subjName": "行政法（一般行政組）",
   "label": "113 年　三等　行政法（一般行政組）",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -38902,7 +38902,7 @@ window.APP_EXAMS = [
   "subjName": "行政法（法制組）",
   "label": "113 年　三等　行政法（法制組）",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -72040,7 +72040,7 @@ window.APP_EXAMS = [
   "subjName": "社會政策與社會立法",
   "label": "105 年第一次　社會政策與社會立法",
   "n": 40,
-  "exp": 36,
+  "exp": 37,
   "mins": 120
  },
  {
@@ -72712,7 +72712,7 @@ window.APP_EXAMS = [
   "subjName": "社會政策與社會立法",
   "label": "102 年第二次　社會政策與社會立法",
   "n": 40,
-  "exp": 36,
+  "exp": 37,
   "mins": 120
  },
  {
@@ -73636,7 +73636,7 @@ window.APP_EXAMS = [
   "subjName": "稅務相關法規概要",
   "label": "114 年　記帳士　稅務相關法規概要",
   "n": 50,
-  "exp": 48,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -74028,7 +74028,7 @@ window.APP_EXAMS = [
   "subjName": "記帳相關法規概要",
   "label": "104 年　記帳士　記帳相關法規概要",
   "n": 50,
-  "exp": 47,
+  "exp": 48,
   "mins": 60
  },
  {
