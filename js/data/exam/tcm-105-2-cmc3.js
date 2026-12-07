@@ -331,16 +331,14 @@ window.APP_EXAM_PAPERS['tcm-105-2-cmc3'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "（本題有電腦打不出來的罕用字，請見下圖的原卷作答）",
+   "q": "下列何者不屬足部蹠屈肌（plantar flexors）？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "屈𧿹長肌（flexor hallucis longus）",
+    "腓腸肌（gastrocnemius）",
+    "腓骨第三肌（peroneus tertius）",
+    "脛骨後肌（tibialis posterior）"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/tcm-105-2-cmc3_23.webp",
    "exp": "✅ (C) 腓骨第三肌由腓深神經支配，走行於小腿前群，作用是足的背屈與外翻，不屬蹠屈肌。\n❌ (A) 屈拇長肌經內踝後方下行，參與足的蹠屈。\n❌ (B) 腓腸肌經跟腱止於跟骨，是最主要的蹠屈肌。\n❌ (D) 脛骨後肌經內踝後方，能使足蹠屈並內翻。\n📚 出處：解剖學—小腿肌群的作用"
   },
   {
@@ -547,16 +545,14 @@ window.APP_EXAM_PAPERS['tcm-105-2-cmc3'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "（本題有電腦打不出來的罕用字，請見下圖的原卷作答）",
+   "q": "下列何者不屬於小腿後側深層肌群？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "屈𧿹長肌（flexor hallucis longus）",
+    "屈趾長肌（flexor digitorum longus）",
+    "比目魚肌（soleus）",
+    "脛骨後肌（tibialis posterior）"
    ],
    "a": 2,
-   "needfig": true,
-   "fig": "img/q/tcm-105-2-cmc3_38.webp",
    "exp": "✅ (C) 比目魚肌與腓腸肌、蹠肌同屬小腿後側淺層，共同構成小腿三頭肌並止於跟腱，不屬深層肌群。\n❌ (A) 屈拇長肌位於小腿後側深層，居腓側。\n❌ (B) 屈趾長肌同屬後側深層，居脛側。\n❌ (D) 脛骨後肌是後側深層中位置最深者。\n📚 出處：解剖學—小腿後側肌群"
   },
   {

@@ -1103,16 +1103,14 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "En 1907 ＿＿＿",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "cambia su manera de pintar.",
+    "termina la etapa conocida como el cubismo.",
+    "comienza a hacer autorretratos tradicionales.",
+    "emprende una evolución lineal en el autorretrato."
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/106040_405_0410_78.webp",
    "psg": "El Museo Picasso de Barcelona presenta la primera gran antología de retratos del artista malagueño, hechos por él mismo, con la exposición 《Yo Picasso》. Pablo Picasso se autorretrató desde su infancia hasta poco antes de su muerte. Más de ochenta años pintando. El artista escribió: “Yo pinto del mismo modo que otros escriben su autobiografía. Mis cuadros, acabados o no, son las páginas de mi diario, y son igualmente importantes. El futuro escogerá las páginas que prefiera.” Con estas palabras, el artista deja evidente su interés por recoger sus diferentes estados de ánimos y sus etapas biográficas. Los críticos Eduard Vallés e Isabel Cendoya observan que no hay una evolución lineal en el autorretrato picassiano. “La mayor parte de los autorretratos tradicionales fueron hechos antes de 1907”; y en el mismo año, con la obra Las señoritas de Aviñón, inicia una nueva etapa en su pintura, conocida en todo el mundo como el cubismo. En 1945 pintó una cabeza de adolescente; un retrato de su juventud; un ejercicio para volver a su infancia. Sus autorretratos son un gran álbum de su vida personal y artística. Termina esta actividad en 1972 con dos autorretratos sobre la muerte, que, de alguna manera, anuncian la suya, en abril de 1973. Para el espectador será una verdadera sorpresa la despedida de esta gran exposición, con su «Autorretrato» de 1972, hecho con lápices y colores, que pertenece a una colección privada de Tokio.",
    "exp": "✅ (A) 本題題幹為「En 1907 ___」。文中說 1907 年以《亞維農的少女》開啟「una nueva etapa en su pintura」，即立體派，代表他「cambia su manera de pintar」（改變了作畫方式）。\n❌ (B) 1907 年是立體派「開始」，不是「termina」（結束）。\n❌ (C) 文中說傳統自畫像大多是「antes de 1907」完成，1907 年並非開始畫傳統自畫像。\n❌ (D) 評論家明言畢卡索自畫像「no hay una evolución lineal」（沒有線性演變），與選項相反。\n📚 出處：西班牙語閱讀測驗（細節判斷：時間點 1907 與 cubismo 立體派）"
   },

@@ -666,16 +666,14 @@ window.APP_EXAM_PAPERS['pol-103-1-c002'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "In what tone does the author present himself?",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "humorous",
+    "objective",
+    "sarcastic",
+    "pessimistic"
    ],
    "a": 1,
-   "needfig": true,
-   "fig": "img/q/103070_401_0203_45.webp",
    "psg": "Real quicksand, the kind that is almost impossible to extricate yourself from, is not just water and sand. A report in the current issue of Nature shows that salt and clay are also major ingredients.\nTheir study began when Dr. Daniel Bonn, a professor of physics at the University of Amsterdam, was in Iran a few years ago and saw signs warning of quicksand. Naturally, the warning prompted him to collect samples and he sank in to his ankles.\nHe quickly escaped, but even shallow quicksand can be hard to step out of. Back home, Dr. Bonn and his colleagues found out why. Sand grains in quicksand are usually loosely packed, with the clay acting as a fragile gel holding the grains together.\nHit with sudden force from a hapless victim, the quicksand gel turns to liquid. Then salt causes clay particles to stick to one another instead of the sand grains, with the result that a victim ends up surrounded by densely packed sand.\nThe force needed to pull out a person immersed in quicksand is about the same needed to lift a car, Dr. Bonn said. The trick for escaping is to slowly wiggle the feet and legs, allowing water to flow in. People float in quicksand so it is also impossible to sink all the way in, but quicksand usually forms at river estuaries, so a captive could drown at high tide.",
    "exp": "✅ (B) 本文以報導口吻引述期刊研究、說明流沙成分與成因，並轉述研究者的數據與建議，語氣客觀（objective）。\n❌ (A) humorous 是「幽默的」，文中沒有刻意搞笑的寫法。\n❌ (C) sarcastic 是「諷刺的」，作者沒有嘲諷任何人或事。\n❌ (D) pessimistic 是「悲觀的」，文章還提供脫困方法，並不悲觀。\n📚 出處：英文閱讀測驗；語氣態度題（tone）。"
   },

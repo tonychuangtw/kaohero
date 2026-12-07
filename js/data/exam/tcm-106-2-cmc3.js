@@ -300,16 +300,14 @@ window.APP_EXAM_PAPERS['tcm-106-2-cmc3'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "（本題有電腦打不出來的罕用字，請見下圖的原卷作答）",
+   "q": "足部背屈肌（Dorsiflexors）若失去功能，病人會發生垂足（drop foot），下列何者不屬足部背屈肌？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "伸𧿹長肌（Extensor hallucis longus）",
+    "伸趾長肌（Extensor digitorum longus）",
+    "脛骨前肌（Tibialis anterior）",
+    "骨間背側肌（Dorsal interossei）"
    ],
    "a": 3,
-   "needfig": true,
-   "fig": "img/q/tcm-106-2-cmc3_21.webp",
    "exp": "✅ (D) 骨間背側肌屬足的內在肌，作用是使足趾外展並協助屈蹠趾關節，與踝關節的背屈無關。\n❌ (A) 伸拇長肌自小腿前群下行止於拇趾，參與踝背屈。\n❌ (B) 伸趾長肌同屬小腿前群，能背屈踝關節並伸各趾。\n❌ (C) 脛骨前肌是最主要的踝背屈肌，麻痺後即出現垂足。\n📚 出處：解剖學—足部背屈肌群"
   },
   {

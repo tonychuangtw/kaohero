@@ -259,14 +259,12 @@ window.APP_EXAM_PAPERS['loc-104-1-b024'] = {
    "type": "single",
    "q": "下列函數（function）何者正確？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "double funl(int r);{return(3.14 * 2 * r);}",
+    "double fun2(float i){return(3 * i);}",
+    "int fun3(int x){int x;return(x * x * x);}",
+    "void fun4(int s){print(\"%i\", s);return s;}"
    ],
    "a": 1,
-   "fig": "img/q/104180_438_2215_18.webp",
-   "needfig": true,
    "exp": "✅ (B) fun2 的定義語法完整：有回傳型別 double、參數 float i，並回傳 3 * i；運算結果為 float，會自動轉型為 double 回傳，完全合法。\n❌ (A) 函數標頭 double fun1(int r) 後面多了分號，變成只是原型宣告，後面的大括號區塊便沒有所屬函數，造成語法錯誤。\n❌ (C) 參數已經叫 x，函數本體最外層又宣告 int x，屬同一範圍重複宣告，編譯錯誤。\n❌ (D) 回傳型別為 void 卻寫 return s;，void 函數不可回傳值；且 C 的標準輸出函數應為 printf，不是 print。\n📚 出處：C 程式設計「函數」—函數定義、參數範圍與回傳型別。"
   },
   {

@@ -607,16 +607,14 @@ window.APP_EXAM_PAPERS['pol-107-1-c013'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "（本題題幹與選項都在圖上，請見下圖作答）",
+   "q": "According to Regulations for Emergency Medical Services, which of the following patients is NOT included?",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Anyone who donates blood or organ",
+    "Any pregnant woman who is ready for childbirth",
+    "Anyone who falls down on the road and can not move due to injury or sickness",
+    "Anyone who is in urgent need of medical care due to disaster"
    ],
    "a": 0,
-   "needfig": true,
-   "fig": "img/q/107070_602_0209_43.webp",
    "exp": "✅ (A) 依《緊急救護辦法》第3條規定，緊急傷病患並不包含捐血或器官捐贈者（Anyone who donates blood or organ），故本項非屬法定救護對象。\n❌ (B) 《緊急救護辦法》第3條第3款明定「孕婦待產者」（Any pregnant woman who is ready for childbirth）為法定緊急傷病患。\n❌ (C) 《緊急救護辦法》第3條第2款明定「路倒傷病無法行動者」（Anyone who falls down on the road and can not move...）為緊急傷病患。\n❌ (D) 《緊急救護辦法》第3條第1款明定「因災害或意外事故急待救護者」（Anyone who is in urgent need of medical care due to disaster）為緊急傷病患。\n📚 出處：緊急救護辦法第 3 條（緊急傷病患之定義）。"
   },
   {
