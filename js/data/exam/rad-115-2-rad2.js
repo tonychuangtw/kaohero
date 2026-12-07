@@ -1040,7 +1040,8 @@ window.APP_EXAM_PAPERS['rad-115-2-rad2'] = {
     "J/cm²",
     "W/sr"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) Radiant exposure（輻射曝露量，H）是單位面積所接受的輻射能量，即 H＝dQ/dA，單位為 J/cm²（SI 為 J/m²），常用於雷射等脈衝或短時間曝露的限值。\n❌ (A) W/cm² 是單位面積的輻射功率，為輻照度（irradiance，E）的單位；E 乘以曝露時間才得到 H。\n❌ (B) J 是輻射能量（radiant energy，Q）的單位，未除以受照面積。\n❌ (D) W/sr 是單位立體角的輻射功率，為輻射強度（radiant intensity，I）的單位。\n📚 出處：非游離輻射防護—輻射度量學的量與單位（radiant exposure、irradiance）"
   },
   {
    "n": 74,
