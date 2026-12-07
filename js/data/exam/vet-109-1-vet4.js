@@ -1094,7 +1094,8 @@ window.APP_EXAM_PAPERS['vet-109-1-vet4'] = {
     "propofol引起的呼吸抑制"
    ],
    "a": 1,
-   "fig": "img/q/109020_314_44_77.webp"
+   "fig": "img/q/109020_314_44_77.webp",
+   "exp": "✅ (B) 每次呼氣的波形上都有數個規律小波紋。心臟搏動使鄰近肺組織中的氣體微幅移動，測得的 CO₂ 濃度便隨心搏起伏，稱為心源性振盪。\n❌ (A) Isoflurane 抑制呼吸時，肺泡通氣量下降，ETCO₂ 通常會升高。本題為 42 mmHg，且呼吸抑制無法解釋規律小波紋。\n❌ (C) 疼痛刺激可使呼吸加快或節律改變，難以解釋單次呼氣內反覆出現的小波紋。\n❌ (D) Propofol 導入時可造成呼吸變淺或短暫停止。呼吸暫停時，波形會出現間斷。\n📚 出處：《BSAVA Manual of Canine and Feline Anaesthesia and Analgesia》第 7 章〈[Patient monitoring and monitoring equipment](https://www.bsavalibrary.com/content/chapter/10.22233/9781910443231.chap7)〉。"
   },
   {
    "n": 78,
