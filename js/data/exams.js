@@ -73874,7 +73874,7 @@ window.APP_EXAMS = [
   "subjName": "會計學概要",
   "label": "108 年　記帳士　會計學概要",
   "n": 20,
-  "exp": 17,
+  "exp": 18,
   "mins": 60
  },
  {
