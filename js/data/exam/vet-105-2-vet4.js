@@ -276,7 +276,8 @@ window.APP_EXAM_PAPERS['vet-105-2-vet4'] = {
     "4"
    ],
    "a": 2,
-   "fig": "img/q/105100_314_44_19.webp"
+   "fig": "img/q/105100_314_44_19.webp",
+   "exp": "✅ (C) 3 號位於眼眶後方，對應眶上突與顴弓形成的骨性切跡，是牛 Peterson 眼神經阻斷術的穿刺標誌。\n❌ (A) 1 號靠近內眼角，位於眼眶的鼻側，與切跡方向相反。\n❌ (B) 2 號緊鄰外眼角，仍靠近眼瞼，尚未到達眶後的骨性切跡。\n❌ (D) 4 號比切跡更靠頭頂，位置過高。\n📚 出處：《Large Animal Surgery – Supplemental Notes》[〈Ocular blocks〉](https://open.lib.umn.edu/largeanimalsurgery/chapter/ocular-blocks/)"
   },
   {
    "n": 20,
@@ -652,7 +653,8 @@ window.APP_EXAM_PAPERS['vet-105-2-vet4'] = {
     "竇停止（sinus arrest）"
    ],
    "a": 2,
-   "fig": "img/q/105100_314_44_46.webp"
+   "fig": "img/q/105100_314_44_46.webp",
+   "exp": "✅ (C) 圖中 P 波比 QRS 波群頻繁，兩者各自出現，沒有固定的 PR 關係。心房與心室各自搏動，符合第 3 級房室阻滯。\n❌ (A) 第 1 級僅有 PR 間期延長，每個 P 波仍會傳導出一個 QRS 波群。\n❌ (B) 第 2 級仍有部分 P 波能傳至心室，可辨認出成功傳導的心搏。\n❌ (D) 竇停止時，停頓期間會缺少預期的 P 波；本圖在相鄰 QRS 波群之間仍可見持續出現的 P 波。\n📚 出處：《MSD Veterinary Manual》[〈犬貓心臟傳導異常〉](https://www.msdvetmanual.com/circulatory-system/heart-disease-conduction-abnormalities-in-dogs-and-cats/heart-disease-conduction-abnormalities-in-dogs-and-cats)"
   },
   {
    "n": 47,
