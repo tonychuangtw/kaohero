@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['pha-109-1-ph2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Dexamethasone之紅外光光譜主要吸收帶為A: 3140-3600 cm-1；B: 2750-3122 cm-1；C: 1705 cm-1；D: 1655 cm-1；則B吸收帶係何基團之吸收？",
+   "q": "Dexamethasone之紅外光光譜主要吸收帶為A: 3140-3600 cm⁻¹；B: 2750-3122 cm⁻¹；C: 1705 cm⁻¹；D: 1655 cm⁻¹；則B吸收帶係何基團之吸收？",
    "o": [
     "O–H bending",
     "O–H stretching",

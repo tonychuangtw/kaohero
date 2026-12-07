@@ -592,7 +592,7 @@ window.APP_EXAM_PAPERS['rad-103-2-rad5'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "⁶⁰Co射束，照野為15×15 cm2，SSD=100 cm，10 cm深的PDD=60.9，若相同照野，SSD改成80cm，則10 cm深處的PDD=？",
+   "q": "⁶⁰Co射束，照野為15×15 cm²，SSD=100 cm，10 cm深的PDD=60.9，若相同照野，SSD改成80cm，則10 cm深處的PDD=？",
    "o": [
     "56.7",
     "58.4",

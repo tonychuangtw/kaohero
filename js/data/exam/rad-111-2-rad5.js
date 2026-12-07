@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['rad-111-2-rad5'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "今有一治療照野，能量為6 MV（d =1.6 cm）、照野大小為12×12 cm2、SSD = 90 cm，10 cm深度處查表得mPDD = 71.8，若SSD改為100 cm，則其PDD為何？",
+   "q": "今有一治療照野，能量為6 MV（d =1.6 cm）、照野大小為12×12 cm²、SSD = 90 cm，10 cm深度處查表得mPDD = 71.8，若SSD改為100 cm，則其PDD為何？",
    "o": [
     "70",
     "71",
@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['rad-111-2-rad5'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "某⁶⁰Co治療機在距離射源50.5 cm空氣中的曝露率為100 R/min，若給予深度5 cm的腫瘤200 cGy的治療劑量，在照野8×8 cm2、SSD=50 cm之照射條件下，已知PDD=64.8、BSF=1.2、ftissue=0.95 cGy/R，則須多少治療時間？",
+   "q": "某⁶⁰Co治療機在距離射源50.5 cm空氣中的曝露率為100 R/min，若給予深度5 cm的腫瘤200 cGy的治療劑量，在照野8×8 cm²、SSD=50 cm之照射條件下，已知PDD=64.8、BSF=1.2、ftissue=0.95 cGy/R，則須多少治療時間？",
    "o": [
     "1分鐘",
     "1.7分鐘",

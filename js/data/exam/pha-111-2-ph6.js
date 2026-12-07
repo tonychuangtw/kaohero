@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['pha-111-2-ph6'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "某藥師研發成功自acetophenone（ ）經五步驟製得中間體amphetamine （），再經三步驟製得強效抗鬱藥bupropion （ ）新製程。今擬申請藥品主檔案審核，下列敘述何者正確？",
+   "q": "某藥師研發成功自acetophenone（結構見圖）經五步驟製得中間體amphetamine（結構見圖），再經三步驟製得強效抗鬱藥bupropion（結構見圖）新製程。今擬申請藥品主檔案審核，下列敘述何者正確？",
    "o": [
     "該藥品得以主檔案申請，提交「通用技術文件」",
     "若bupropion在白種人體內證明會代謝成amphetamine，則須提交黃種人之銜接性試驗結果",

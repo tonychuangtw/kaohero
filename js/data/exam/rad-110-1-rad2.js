@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "若1,000個1 MeV的光子與2公分之介質作用，其中介質之μ = 0.1 cm-1、μ = 0.06 cm-1、μ = 0.03 cm-1，穿過介tr en質的光子數目約為多少個？（μ、μtr、μen分別為物質的linear attenuation coefficient、energy transfer coefficient、energy absorption coefficient）",
+   "q": "若1,000個1 MeV的光子與2公分之介質作用，其中介質之μ = 0.1 cm⁻¹、μtr = 0.06 cm⁻¹、μen = 0.03 cm⁻¹，穿過介質的光子數目約為多少個？（μ、μtr、μen分別為物質的linear attenuation coefficient、energy transfer coefficient、energy absorption coefficient）",
    "o": [
     "819",
     "181",
@@ -106,7 +106,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad2'] = {
    "type": "single",
    "q": "假設能量為1.5 MeV的光子與鉛（原子量=207.2，密度＝11.3 g/cm³）作用，鉛原子發生光電效應、康普吞效應及成對發生的截面各為0.1、0.2及0.3邦（barn），則直線衰減係數（μ）約為多少cm⁻¹？",
    "o": [
-    "6×10-25",
+    "6×10⁻²⁵",
     "0.36",
     "1.97×10⁻²",
     "4.10"

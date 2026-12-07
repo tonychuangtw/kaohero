@@ -707,7 +707,7 @@ window.APP_EXAM_PAPERS['rad-103-2-rad2'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "⁶⁰Co的Γ值為3.7×10-4 mSv．m2/MBq．h，試問距離1Ci的⁶⁰Co射源2公尺處的劑量率約為多少mSv/h？",
+   "q": "⁶⁰Co的Γ值為3.7×10⁻⁴ mSv．m²/MBq．h，試問距離1Ci的⁶⁰Co射源2公尺處的劑量率約為多少mSv/h？",
    "o": [
     "0.93",
     "1.33",

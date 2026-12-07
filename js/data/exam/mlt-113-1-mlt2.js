@@ -516,7 +516,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt2'] = {
    "o": [
     "好發於年老族群",
     "腫瘤細胞上常伴隨有 CD19、CD5 與 CD23 的表現",
-    "定義上，clonal B cells 在周邊血應大於 5×109/L",
+    "定義上，clonal B cells 在周邊血應大於 5×10⁹/L",
     "大多數具有 IGHV 基因高度突變（hypermutation）的病人，預後較差"
    ],
    "a": 3,
@@ -568,7 +568,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "25 歲女性因貧血易生瘀青就醫，CBC 檢驗結果為 WBC 40.6×109/L、RBC 2.05×1012/L、Hb 6.2g/dL、PLT 2×10 /L，骨髓抹片染色如圖，依序回答下列 3 題。此病人應是罹患下列那種疾病？",
+   "q": "25 歲女性因貧血易生瘀青就醫，CBC 檢驗結果為 WBC 40.6×10⁹/L、RBC 2.05×10¹²/L、Hb 6.2g/dL、PLT 2×10⁹/L，骨髓抹片染色如圖，依序回答下列 3 題。此病人應是罹患下列那種疾病？",
    "o": [
     "Chronic myeloid leukemia",
     "Acute promyelocytic leukemia",

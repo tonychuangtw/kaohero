@@ -749,7 +749,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph3'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "已知某抗生素具有下面特性：抗生素U53107 solubility（mg/mL） fu（%） Papp（x 10-6 cm/sec）pH=7.4 buffer 1 - 5serum 1.5 10 5Papp = Apparent Permeability, fu: unbound fraction of drug下面那一個原因最可能是抗生素盤（antibiotic disc assay）抑制區實驗在相同抗生素（總）濃度下（10 µg/mL），配在pH=7.4緩衝溶液中（A）與在血清中（B），抑制區大小不同的可能原因？",
+   "q": "已知某抗生素具有下面特性：\n抗生素U53107｜solubility（mg/mL）｜fu（%）｜Papp（×10⁻⁶ cm/sec）\npH=7.4 buffer｜1｜-｜5\nserum｜1.5｜10｜5\nPapp = Apparent Permeability, fu: unbound fraction of drug\n下面那一個原因最可能是抗生素盤（antibiotic disc assay）抑制區實驗在相同抗生素（總）濃度下（10 µg/mL），配在pH=7.4緩衝溶液中（A）與在血清中（B），抑制區大小不同的可能原因？",
    "o": [
     "本抗生素根據pH-partition theory比較喜歡分布至細胞內",
     "本抗生素－蛋白質結合力，導致血清未結合藥品濃度比在緩衝液中小",

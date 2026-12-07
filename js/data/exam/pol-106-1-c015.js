@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c015'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Neither the carrier nor the ship shall be responsible for loss or damage of cargo, arising or resulting from arrest or ＿＿＿ ________ of the TCGS, or seizure under legal process.",
+   "q": "Neither the carrier nor the ship shall be responsible for loss or damage of cargo, arising or resulting from arrest or ＿＿＿ of the TCGS, or seizure under legal process.",
    "o": [
     "restraint",
     "restriction",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c015'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "One of the most important missions of the TCGA is its ＿＿＿ ___________ ＿＿＿ over the disputed Taiping Island within the Spratly Islands in the South China Sea.",
+   "q": "One of the most important missions of the TCGA is its ＿＿＿ over the disputed Taiping Island within the Spratly Islands in the South China Sea.",
    "o": [
     "jurisdiction",
     "commission",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c015'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "One of the extraordinary functions of TCGA is to perform intelligence-gathering mission, and while executing the function, the TCGA is subjected to the supervisory and ________ ＿＿＿ from the National Security Bureau.",
+   "q": "One of the extraordinary functions of TCGA is to perform intelligence-gathering mission, and while executing the function, the TCGA is subjected to the supervisory and ＿＿＿ from the National Security Bureau.",
    "o": [
     "arbitration",
     "coordination",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c015'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "The TCGA is committed to ensuring national maritime security, the most important missions are including and not limited to: the investigation and ＿＿＿ _______ of smuggling operations and illegal vessels or people entering or exiting the country, search and rescue, and intelligence gathering.",
+   "q": "The TCGA is committed to ensuring national maritime security, the most important missions are including and not limited to: the investigation and ＿＿＿ of smuggling operations and illegal vessels or people entering or exiting the country, search and rescue, and intelligence gathering.",
    "o": [
     "torture",
     "seizure",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-106-1-c015'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "The TCGA takes part in numerous missions such as search and rescue, extradition of ＿＿＿ ________, and anti-smuggling operations.",
+   "q": "The TCGA takes part in numerous missions such as search and rescue, extradition of ＿＿＿, and anti-smuggling operations.",
    "o": [
     "abductor",
     "conductor",

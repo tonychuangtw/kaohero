@@ -97,7 +97,7 @@ window.APP_EXAM_PAPERS['cus-107-1-cusa013'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "People suffering from economic recession will migrate from the country to the city, mostly attracted by the _____ ＿＿＿ of work.",
+   "q": "People suffering from economic recession will migrate from the country to the city, mostly attracted by the ＿＿＿ of work.",
    "o": [
     "process",
     "pretext",

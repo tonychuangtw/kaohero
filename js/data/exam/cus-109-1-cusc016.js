@@ -494,7 +494,7 @@ window.APP_EXAM_PAPERS['cus-109-1-cusc016'] = {
     "takes",
     "stays"
    ],
-   "psg": "The Gobi Desert is one of the largest deserts in the world. It （36） between northern China and Mongolia, in the heart of Asia. About half the （37） of India, the Gobi Desert occupies an arc of land 1,300,000 km2 in area. Sandstorms are common, and most of the soil has been （38） by strong winds. Plant growth is sparse in the desert’s interior, but its borders of grasslands vary from year to year, （39） different amounts of rain. Humans have lived there for thousands of years as nomads, or wanderers, who raise sheep and cattle. Today their communities are more permanent than in previous centuries. Droughts and sandstorms, （40） , still make the Gobi Desert one of the harshest places to live on the earth.",
+   "psg": "The Gobi Desert is one of the largest deserts in the world. It （36） between northern China and Mongolia, in the heart of Asia. About half the （37） of India, the Gobi Desert occupies an arc of land 1,300,000 km² in area. Sandstorms are common, and most of the soil has been （38） by strong winds. Plant growth is sparse in the desert’s interior, but its borders of grasslands vary from year to year, （39） different amounts of rain. Humans have lived there for thousands of years as nomads, or wanderers, who raise sheep and cattle. Today their communities are more permanent than in previous centuries. Droughts and sandstorms, （40） , still make the Gobi Desert one of the harshest places to live on the earth.",
    "a": 1
   },
   {
@@ -508,7 +508,7 @@ window.APP_EXAM_PAPERS['cus-109-1-cusc016'] = {
     "weight",
     "quantity"
    ],
-   "psg": "The Gobi Desert is one of the largest deserts in the world. It （36） between northern China and Mongolia, in the heart of Asia. About half the （37） of India, the Gobi Desert occupies an arc of land 1,300,000 km2 in area. Sandstorms are common, and most of the soil has been （38） by strong winds. Plant growth is sparse in the desert’s interior, but its borders of grasslands vary from year to year, （39） different amounts of rain. Humans have lived there for thousands of years as nomads, or wanderers, who raise sheep and cattle. Today their communities are more permanent than in previous centuries. Droughts and sandstorms, （40） , still make the Gobi Desert one of the harshest places to live on the earth.",
+   "psg": "The Gobi Desert is one of the largest deserts in the world. It （36） between northern China and Mongolia, in the heart of Asia. About half the （37） of India, the Gobi Desert occupies an arc of land 1,300,000 km² in area. Sandstorms are common, and most of the soil has been （38） by strong winds. Plant growth is sparse in the desert’s interior, but its borders of grasslands vary from year to year, （39） different amounts of rain. Humans have lived there for thousands of years as nomads, or wanderers, who raise sheep and cattle. Today their communities are more permanent than in previous centuries. Droughts and sandstorms, （40） , still make the Gobi Desert one of the harshest places to live on the earth.",
    "a": 0
   },
   {
@@ -522,7 +522,7 @@ window.APP_EXAM_PAPERS['cus-109-1-cusc016'] = {
     "replaced",
     "removed"
    ],
-   "psg": "The Gobi Desert is one of the largest deserts in the world. It （36） between northern China and Mongolia, in the heart of Asia. About half the （37） of India, the Gobi Desert occupies an arc of land 1,300,000 km2 in area. Sandstorms are common, and most of the soil has been （38） by strong winds. Plant growth is sparse in the desert’s interior, but its borders of grasslands vary from year to year, （39） different amounts of rain. Humans have lived there for thousands of years as nomads, or wanderers, who raise sheep and cattle. Today their communities are more permanent than in previous centuries. Droughts and sandstorms, （40） , still make the Gobi Desert one of the harshest places to live on the earth.",
+   "psg": "The Gobi Desert is one of the largest deserts in the world. It （36） between northern China and Mongolia, in the heart of Asia. About half the （37） of India, the Gobi Desert occupies an arc of land 1,300,000 km² in area. Sandstorms are common, and most of the soil has been （38） by strong winds. Plant growth is sparse in the desert’s interior, but its borders of grasslands vary from year to year, （39） different amounts of rain. Humans have lived there for thousands of years as nomads, or wanderers, who raise sheep and cattle. Today their communities are more permanent than in previous centuries. Droughts and sandstorms, （40） , still make the Gobi Desert one of the harshest places to live on the earth.",
    "a": 3
   },
   {
@@ -536,7 +536,7 @@ window.APP_EXAM_PAPERS['cus-109-1-cusc016'] = {
     "as for",
     "apart from"
    ],
-   "psg": "The Gobi Desert is one of the largest deserts in the world. It （36） between northern China and Mongolia, in the heart of Asia. About half the （37） of India, the Gobi Desert occupies an arc of land 1,300,000 km2 in area. Sandstorms are common, and most of the soil has been （38） by strong winds. Plant growth is sparse in the desert’s interior, but its borders of grasslands vary from year to year, （39） different amounts of rain. Humans have lived there for thousands of years as nomads, or wanderers, who raise sheep and cattle. Today their communities are more permanent than in previous centuries. Droughts and sandstorms, （40） , still make the Gobi Desert one of the harshest places to live on the earth.",
+   "psg": "The Gobi Desert is one of the largest deserts in the world. It （36） between northern China and Mongolia, in the heart of Asia. About half the （37） of India, the Gobi Desert occupies an arc of land 1,300,000 km² in area. Sandstorms are common, and most of the soil has been （38） by strong winds. Plant growth is sparse in the desert’s interior, but its borders of grasslands vary from year to year, （39） different amounts of rain. Humans have lived there for thousands of years as nomads, or wanderers, who raise sheep and cattle. Today their communities are more permanent than in previous centuries. Droughts and sandstorms, （40） , still make the Gobi Desert one of the harshest places to live on the earth.",
    "a": 1
   },
   {
@@ -550,7 +550,7 @@ window.APP_EXAM_PAPERS['cus-109-1-cusc016'] = {
     "in contrast",
     "in addition"
    ],
-   "psg": "The Gobi Desert is one of the largest deserts in the world. It （36） between northern China and Mongolia, in the heart of Asia. About half the （37） of India, the Gobi Desert occupies an arc of land 1,300,000 km2 in area. Sandstorms are common, and most of the soil has been （38） by strong winds. Plant growth is sparse in the desert’s interior, but its borders of grasslands vary from year to year, （39） different amounts of rain. Humans have lived there for thousands of years as nomads, or wanderers, who raise sheep and cattle. Today their communities are more permanent than in previous centuries. Droughts and sandstorms, （40） , still make the Gobi Desert one of the harshest places to live on the earth.",
+   "psg": "The Gobi Desert is one of the largest deserts in the world. It （36） between northern China and Mongolia, in the heart of Asia. About half the （37） of India, the Gobi Desert occupies an arc of land 1,300,000 km² in area. Sandstorms are common, and most of the soil has been （38） by strong winds. Plant growth is sparse in the desert’s interior, but its borders of grasslands vary from year to year, （39） different amounts of rain. Humans have lived there for thousands of years as nomads, or wanderers, who raise sheep and cattle. Today their communities are more permanent than in previous centuries. Droughts and sandstorms, （40） , still make the Gobi Desert one of the harshest places to live on the earth.",
    "a": 0
   },
   {

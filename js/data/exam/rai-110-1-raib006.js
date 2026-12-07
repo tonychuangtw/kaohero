@@ -547,7 +547,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raib006'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "假設 a, b, c, d, e, f 是類別 CLS 的六個物件變數（object variables），下列 C++語言程式片段，a, b, c, d, e, f六個物件的建構（construct）順序為何？\nvoid foo(void) {\n  CLS a;\n  static CLS b;\n  &frac14;\n}\nCLS c;\nint main(void) {\n    CLS d;\n    static CLS e;\n    if (1){CLS f; &frac14;}\n    foo();\n   &frac14;\n}",
+   "q": "假設 a, b, c, d, e, f 是類別 CLS 的六個物件變數（object variables），下列 C++語言程式片段，a, b, c, d, e, f六個物件的建構（construct）順序為何？（程式中的 … 表示省略的敘述，原卷誤印成 &frac14;）\nvoid foo(void) {\n  CLS a;\n  static CLS b;\n  …\n}\nCLS c;\nint main(void) {\n  CLS d;\n  static CLS e;\n  if (1){CLS f; …}\n  foo();\n  …\n}",
    "o": [
     "abcdef",
     "defabc",

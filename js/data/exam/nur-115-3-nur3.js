@@ -605,9 +605,9 @@ window.APP_EXAM_PAPERS['nur-115-3-nur3'] = {
    "q": "乳癌病人接受化學治療前，抽血檢查結果：WBC 2,300/mm 、Seg 40％、Lymphocyte 40％、Monocyte 7％、Eosinophil 1％、Band 3％、Basophil 1％，以下敘述何者正確？",
    "o": [
     "ANC 為 230/mm ，不可以接受化學治療",
-    "ANC 為 989/mm3，不可以接受化學治療",
+    "ANC 為 989/mm³，不可以接受化學治療",
     "ANC 為 1,840/mm ，可以接受化學治療",
-    "ANC 為 2,070/mm3，可以接受化學治療"
+    "ANC 為 2,070/mm³，可以接受化學治療"
    ],
    "a": 1,
    "exp": "✅ (B) ANC＝WBC×(Seg＋Band)＝2,300×(40%＋3%)＝989/mm³；低於1,000，通常須暫緩化療並評估。\n❌ (A) 230/mm³不符合嗜中性球絕對值的計算公式。\n❌ (C) 1,840是將40%淋巴球也加入計算，淋巴球不屬於ANC。\n❌ (D) ANC只計入分葉型與帶狀嗜中性球，2,070的算法不正確。\n📚 出處：ANC計算；[eviQ乳癌化療—血液毒性與延後治療原則](https://www.eviq.org.au/medical-oncology/breast/neoadjuvant-adjuvant/3812-breast-neoadjuvant-carboplatin-weekly-and-pac)。"

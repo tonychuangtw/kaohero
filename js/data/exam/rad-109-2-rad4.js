@@ -582,7 +582,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad4'] = {
    "q": "電腦斷層掃描時使用掃描視野（field of view，FOV）＝20 cm，512 × 512 matrix，切片厚度為5 mm，此檢查的體素（voxel）最接近下列何者？",
    "o": [
     "14.5 mm³",
-    "5 mm3",
+    "5 mm³",
     "0.8 mm³",
     "0.1 mm³"
    ],

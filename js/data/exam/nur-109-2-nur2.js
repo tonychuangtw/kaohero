@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['nur-109-2-nur2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "因自發性氣胸接受手術的男性病人，其BMI為 20 kg/m2，術後給藥Pethidine（Demerol） （ 50 mg/mL/amp），下列敘述何者不適當？40 mg I.M. q.4h. p.r.n.（if pain）",
+   "q": "因自發性氣胸接受手術的男性病人，其BMI為 20 kg/m²，術後給藥Pethidine（Demerol） （ 50 mg/mL/amp），下列敘述何者不適當？40 mg I.M. q.4h. p.r.n.（if pain）",
    "o": [
     "每次給藥劑量為 0.8 mL，採肌肉注射",
     "背臀區是首選注射部位",

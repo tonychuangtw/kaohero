@@ -21,10 +21,10 @@ window.APP_EXAM_PAPERS['rad-110-1-rad4'] = {
    "type": "single",
    "q": "骨質密度儀（dual energy X ray absorptiometry, DXA）測出骨密度（bone mineral density）最常用的單位為何？",
    "o": [
-    "kg/cm2",
-    "g/cm2",
-    "g/cm3",
-    "kg/m2"
+    "kg/cm²",
+    "g/cm²",
+    "g/cm³",
+    "kg/m²"
    ],
    "a": 1,
    "exp": "✅ (B) DXA 將骨礦物質含量（g）除以骨骼投影面積（cm²），得到面積骨密度，單位為 g/cm²。\n❌ (A) 分母雖為面積，DXA 報告的骨礦物質質量慣用公克。\n❌ (C) g/cm³ 表示體積骨密度，常用於定量 CT。\n❌ (D) kg/m² 雖可表示面積密度，但不是 DXA 的慣用單位。\n📚 出處：骨密度測量中的面積骨密度與體積骨密度"

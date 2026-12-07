@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['pol-108-1-c013'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Sprinkler and standpipe system ＿＿＿ are typically limited to maximum working pressures of approximately 10 Kgf/cm2.",
+   "q": "Sprinkler and standpipe system ＿＿＿ are typically limited to maximum working pressures of approximately 10 Kgf/cm².",
    "o": [
     "combinations",
     "compartments",

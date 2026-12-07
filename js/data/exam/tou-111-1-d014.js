@@ -777,10 +777,10 @@ window.APP_EXAM_PAPERS['tou-111-1-d014'] = {
    "type": "single",
    "q": "Bên cạnh Nhật Bản và Hàn Quốc, Đài Loan là một trong những điểm du lịch lý tưởng cho du khách Việt với cảnh quan kết hợp rừng núi và bờ biển xinh đẹp, nền văn hóa đa dạng, ẩm thực tinh tế, ...Với diện tích khoảng ... và có phần lớn lãnh thổ tạo thành từ các đảo, Đài Loan là một nơi ... được cả nét đẹp thiên nhiên, nét hoài niệm cổ xưa của văn hóa truyền thống và sự hiện đại, sôi động của một đô thị hiện đại nhất nhì châu Á.",
    "o": [
-    "...môi trường du lịch an toàn và lợi ích ... 28.000 km2 ... hội tụ...",
-    "...môi trường du lịch an toàn và tiện lợi ... 36.000 km2 ... hội tụ...",
-    "...môi trường du lịch sạch sẽ và dễ chịu ... 26.000 km2 ... hội nhập...",
-    "...môi trường du lịch an toàn và vệ sinh ... 38.000 km2 ... hội nhập..."
+    "...môi trường du lịch an toàn và lợi ích ... 28.000 km² ... hội tụ...",
+    "...môi trường du lịch an toàn và tiện lợi ... 36.000 km² ... hội tụ...",
+    "...môi trường du lịch sạch sẽ và dễ chịu ... 26.000 km² ... hội nhập...",
+    "...môi trường du lịch an toàn và vệ sinh ... 38.000 km² ... hội nhập..."
    ],
    "a": 1,
    "exp": "✅ (B) 台灣旅遊環境安全便利（an toàn và tiện lợi），總面積約為36,000平方公里（36.000 km2），融合匯聚（hội tụ）了自然與現代多元魅力。\n❌ (A) 誤將台灣土地面積寫為28,000平方公里。\n❌ (C) 誤將台灣土地面積寫為26,000平方公里，且「hội nhập」（接軌融入）非匯聚之意。\n❌ (D) 誤將台灣土地面積寫為38,000平方公里。\n📚 出處：台灣地理與觀光概況簡介"

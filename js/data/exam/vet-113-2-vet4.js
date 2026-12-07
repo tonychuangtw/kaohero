@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet4'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "6歲已絕育公短毛家貓，體重4.5公斤，因為精神沉鬱、食慾不佳、體重下降而就診。該病畜無預防接種及心絲蟲或外寄生蟲預防。就診時呼吸急促，體溫39.8oC，血檢每µl WBC 22000, neu. 18000, lym. 1200,mon. 2800, RBC 3.5x106, non-regenerative anemia, Alb 2.8, Glo 4.7, A/G ratio = 0.59，血清電泳顯示α-2 spike and broad-based β-γ polyclonal gammopathies，該貓最可能的診斷為下列何項？",
+   "q": "6歲已絕育公短毛家貓，體重4.5公斤，因為精神沉鬱、食慾不佳、體重下降而就診。該病畜無預防接種及心絲蟲或外寄生蟲預防。就診時呼吸急促，體溫39.8oC，血檢每µl WBC 22000, neu. 18000, lym. 1200,mon. 2800, RBC 3.5x10⁶, non-regenerative anemia, Alb 2.8, Glo 4.7, A/G ratio = 0.59，血清電泳顯示α-2 spike and broad-based β-γ polyclonal gammopathies，該貓最可能的診斷為下列何項？",
    "o": [
     "多發性骨髓瘤（multiple myeloma）",
     "貓傳染性腹膜炎（feline infectious peritonitis）",

@@ -384,7 +384,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raic016'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "有一放大器電路的高頻響應轉移函數（Transfer Function）FH(s)如下所示，其中 s=jω=j2πf：s1−FH ( s ) = 2π × 105，⎛ s ⎞⎛ s ⎞⎜1 + ⎟⎜ 1 + ⎟⎝ 6π × 10 ⎠⎝ 4π × 10 ⎠3 4若繪製 FH (s ) 的波德圖（Bode Plot），試問在頻率 f = 600 kHz 時的線段斜率應落在下列何範圍內？",
+   "q": "有一放大器電路的高頻響應轉移函數（Transfer Function）F_H(s) 如下所示，其中 s=jω=j2πf：\nF_H(s)=[1−s/(2π×10⁵)]/{[1+s/(6π×10³)][1+s/(4π×10⁴)]}\n若繪製 ∣F_H(s)∣ 的波德圖（Bode Plot），試問在頻率 f=600 kHz 時的線段斜率應落在下列何範圍內？",
    "o": [
     "> +25 dB/decade",
     "0 dB/decade 至+25 dB/decade",
