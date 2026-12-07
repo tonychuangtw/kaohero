@@ -1004,7 +1004,7 @@ window.APP_EXAM_PAPERS['den-111-2-dent5'] = {
     "在年輕的自然齒列不常見到",
     "不應建立於全口義齒的咬合",
     "可藉由咬合調整得到",
-    "涵蓋長中心（ long centric）"
+    "涵蓋長中心（long centric）"
    ],
    "a": 1,
    "exp": "✅ (B) 全口義齒的咬合更需要中心自由——讓下顎在中心關係附近有一小段可以自由滑動而不改變垂直高度的範圍，能大幅減少義齒受到的側向推擠；說「不應建立」正好相反，所以這句錯誤。\n❌ (A) 敘述正確：年輕未磨耗的自然齒列多為單點中心，較少見中心自由。\n❌ (C) 敘述正確：可經由選擇性磨修建立出來。\n❌ (D) 敘述正確：長中心是中心自由在前後向的表現。\n📚 出處：Okeson, Management of Temporomandibular Disorders and Occlusion, 8th ed.（Freedom in centric）。"

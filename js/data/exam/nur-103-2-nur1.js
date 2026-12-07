@@ -613,7 +613,7 @@ window.APP_EXAM_PAPERS['nur-103-2-nur1'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下列有關隱睪症（cryptorchidism ）之敘述，何者錯誤？",
+   "q": "下列有關隱睪症（cryptorchidism）之敘述，何者錯誤？",
    "o": [
     "發生率偏低，約為 1%",
     "可發生雙側或單側",

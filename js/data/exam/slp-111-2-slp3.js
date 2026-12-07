@@ -49,7 +49,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp3'] = {
    "type": "single",
    "q": "有關語言發展與大腦功能的描述，下列何者錯誤？",
    "o": [
-    "前額葉皮質（prefrontal cortex） ：最新演化出來，除負責執行功能外，也具有統合感覺與運動訊息的功能",
+    "前額葉皮質（prefrontal cortex）：最新演化出來，除負責執行功能外，也具有統合感覺與運動訊息的功能",
     "額葉（frontal lobe）：中央溝將其與相鄰腦區分隔，語用分析需額葉的參與",
     "聯合纖維（association fibers）：位在灰質層下的白色纖維，其連結腦幹及其以下的皮質",
     "緣上迴（supramarginal gyrus）：緣上迴負責處理較大的語法單位，角迴則負責處理語詞的回想"
@@ -171,7 +171,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp3'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是注意力不足過動症（attention deficit hyperactivity disorder, ADHD）兒童常見的語言問題？①語言形式（form）：構音／音韻錯誤 ②語言內容（content）：隱喻理解困難 ③語言使用（use） ：交談中不當的插話 ④讀寫表現（literacy） ：新訊息與舊訊息處理能力不佳",
+   "q": "下列何者是注意力不足過動症（attention deficit hyperactivity disorder, ADHD）兒童常見的語言問題？①語言形式（form）：構音／音韻錯誤 ②語言內容（content）：隱喻理解困難 ③語言使用（use）：交談中不當的插話 ④讀寫表現（literacy）：新訊息與舊訊息處理能力不佳",
    "o": [
     "①②③",
     "①③④",
@@ -594,7 +594,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp3'] = {
    "q": "關於 Owens（2013）和 Paul（2005）所建議的語用分析向度，下列敘述何者正確？",
    "o": [
     "話題起始（topic initiation）：兒童可維持一個對話主題的輪替次數",
-    "社會性與非社會性（social vs. nonsocial） ：兒童所開啟的話題是否適合對話情境",
+    "社會性與非社會性（social vs. nonsocial）：兒童所開啟的話題是否適合對話情境",
     "相隨程度（contingency）：在對話中兒童自行開啟新話題的次數",
     "言談管理（discourse management）：兒童是否出現打斷別人或中斷對話內容的表現"
    ],

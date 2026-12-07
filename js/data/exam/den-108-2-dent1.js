@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['den-108-2-dent1'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "在通用命名法（universal numbering system ）中，關於7和8的敘述，下列何者正確？",
+   "q": "在通用命名法（universal numbering system）中，關於7和8的敘述，下列何者正確？",
    "o": [
     "7牙冠較大，齒頸部較寬",
     "8的近心切緣角（mesial incisal angle）較圓",

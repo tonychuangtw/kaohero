@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['gao-114-1-p023'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "假設有一台電腦的記憶體容量為 512 MB（Megabytes） ，每一筆資料會用 16 bytes 的單位來儲存資料，至少需要多少位元數（bits）來定位記憶體中的任何一筆資料？",
+   "q": "假設有一台電腦的記憶體容量為 512 MB（Megabytes），每一筆資料會用 16 bytes 的單位來儲存資料，至少需要多少位元數（bits）來定位記憶體中的任何一筆資料？",
    "o": [
     "12 位元",
     "16 位元",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['gao-114-1-p023'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "若有 22 個節點形成一棵完整二元樹（Complete Binary Tree） ，第 4 階層（Level 4）有幾個是樹葉節點（Leaf Node）？（假設樹根為第 1 階層，往下之子節點層數遞增）",
+   "q": "若有 22 個節點形成一棵完整二元樹（Complete Binary Tree），第 4 階層（Level 4）有幾個是樹葉節點（Leaf Node）？（假設樹根為第 1 階層，往下之子節點層數遞增）",
    "o": [
     "3",
     "4",
@@ -232,7 +232,7 @@ window.APP_EXAM_PAPERS['gao-114-1-p023'] = {
    "q": "對於圖的定義，所謂簡圖（Simple Graph），下列敘述何者正確？",
    "o": [
     "以相鄰矩陣（Adjacency Matrices）表示該圖，其主對角線上的值均為 0",
-    "對於簡單有向圖（Simple Directed Graph） ，則兩節點（u, v）之間僅允許一個邊，亦即（u→v）或是（v→u）的任一個",
+    "對於簡單有向圖（Simple Directed Graph），則兩節點（u, v）之間僅允許一個邊，亦即（u→v）或是（v→u）的任一個",
     "對於簡單有向圖，相鄰矩陣上的數字會有 0,1,或 2 的數值",
     "該圖允許某些節點可以直接連接自我的節點，稱為自我迴圈（Self Loops）"
    ],

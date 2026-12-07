@@ -32,7 +32,7 @@ window.APP_EXAM_PAPERS['cus-110-1-cusb026'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列常見的四種 記憶體技術：① SRAM 記憶體（ static random access memory） ②DRAM 記憶體（dynamic random access memory） ③快閃記憶體（flash memory） ④磁碟（hard disks），其存取時間由小至大的排序為何？",
+   "q": "下列常見的四種 記憶體技術：① SRAM 記憶體（static random access memory） ②DRAM 記憶體（dynamic random access memory） ③快閃記憶體（flash memory） ④磁碟（hard disks），其存取時間由小至大的排序為何？",
    "o": [
     "①②③④",
     "②①③④",

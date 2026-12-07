@@ -373,7 +373,7 @@ window.APP_EXAM_PAPERS['pt-103-1-pt5'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "進行腹肌收縮狀態之檢查時，患者採仰臥屈膝姿（ hook-lying），治療師將 雙手拇指放在緊鄰於患者髂前上棘（anterior superior iliac spine）內側下方之處，然後引導患者開始微縮下腹，此時治療師若於拇指下感覺明顯鼓起而非僅有一層薄膜拉緊的感覺，則表示患者正在進行下列何種肌肉之收縮？",
+   "q": "進行腹肌收縮狀態之檢查時，患者採仰臥屈膝姿（hook-lying），治療師將 雙手拇指放在緊鄰於患者髂前上棘（anterior superior iliac spine）內側下方之處，然後引導患者開始微縮下腹，此時治療師若於拇指下感覺明顯鼓起而非僅有一層薄膜拉緊的感覺，則表示患者正在進行下列何種肌肉之收縮？",
    "o": [
     "腹橫肌（transverse abdominis）",
     "腹直肌（rectus abdominis）",

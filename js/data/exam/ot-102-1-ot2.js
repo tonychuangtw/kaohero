@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "生物醫學於二十世紀初開始崇尚還原主義（ reductionism ），這對職能治療的影響有那些？ ①強調以恢復身體功能的訓練，如肌力與關節活動度的訓練，來達到治療目標 ② 將解剖學、生理學納入職能治療師所需具備的基本知識 ③ 忽略以職能為中心的治療媒介與治療目的",
+   "q": "生物醫學於二十世紀初開始崇尚還原主義（reductionism），這對職能治療的影響有那些？ ①強調以恢復身體功能的訓練，如肌力與關節活動度的訓練，來達到治療目標 ② 將解剖學、生理學納入職能治療師所需具備的基本知識 ③ 忽略以職能為中心的治療媒介與治療目的",
    "o": [
     "①②③",
     "僅①②",
@@ -581,10 +581,10 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "type": "single",
    "q": "關於近代職能治療專業發展的敘述，下列何者正確？",
    "o": [
-    "Kielhofner 倡導職能科學（ Occupational Science）",
+    "Kielhofner 倡導職能科學（Occupational Science）",
     "美國南加州大學首先發展職能科學",
     "Holm發展出人－環境－職能－表現模式（Person-Environment-Occupation-Performance Model）",
-    "Christiansen 及 Baum 提出職能調適模式（ Occupational Adaptation Model）"
+    "Christiansen 及 Baum 提出職能調適模式（Occupational Adaptation Model）"
    ],
    "a": 1,
    "exp": "✅ (B) 職能科學（occupational science）於 1989 年由美國南加州大學（USC）首創為博士學程，是最早發展此學門的機構。\n❌ (A) 倡導職能科學的是 Yerxa、Clark 等人；Kielhofner 的代表貢獻是人類職能模式（MOHO）。\n❌ (C) 人－環境－職能－表現模式由 Christiansen 與 Baum 提出，Holm 以推動實證實務著名。\n❌ (D) 職能調適模式由 Schkade 與 Schultz 提出，非 Christiansen 與 Baum。\n📚 出處：近代職能治療理論發展與職能科學的起源"
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列那些人鼓吹並參與以道德療法（ moral treatment ）對待精神病患？ ① Phillippe Pinel ②Benjamin Rush ③ William Tuke ④ Thomas Fowler ⑤ Thomas Kidner",
+   "q": "下列那些人鼓吹並參與以道德療法（moral treatment）對待精神病患？ ① Phillippe Pinel ②Benjamin Rush ③ William Tuke ④ Thomas Fowler ⑤ Thomas Kidner",
    "o": [
     "①②③④",
     "②③④⑤",
@@ -607,12 +607,12 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "依據職能治療實務架構（ Occupational Therapy Practice Framework） 的「由上而下」（top-down）概念，職能治療師首先要評估的層面為何？",
+   "q": "依據職能治療實務架構（Occupational Therapy Practice Framework） 的「由上而下」（top-down）概念，職能治療師首先要評估的層面為何？",
    "o": [
-    "職能表現的技巧（performance skills ）",
-    "職能參與的環境（context ）",
-    "身體功能與結構（body functions and structures ）",
-    "職能表現領域（performace in areas of occupation ）"
+    "職能表現的技巧（performance skills）",
+    "職能參與的環境（context）",
+    "身體功能與結構（body functions and structures）",
+    "職能表現領域（performace in areas of occupation）"
    ],
    "a": 3,
    "exp": "✅ (D) 由上而下的評估先了解個案的職能表現領域與職能剖面：他想做什麼、哪些做不到、什麼對他有意義，再往下探究影響因素。\n❌ (A) 表現技巧是為解釋職能表現困難而後續分析的層面，不是起點。\n❌ (B) 環境情境同樣在釐清職能問題之後才進一步評估。\n❌ (C) 先評身體功能與結構屬「由下而上」（bottom-up）的做法，正是 top-down 所要避免的。\n📚 出處：OTPF—top-down 評估與職能剖面（occupational profile）"
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不屬於職能治療實務架構（Occupational Therapy Practice Framework）中的職能表現技巧（performance skills ） 範疇？",
+   "q": "下列何者不屬於職能治療實務架構（Occupational Therapy Practice Framework）中的職能表現技巧（performance skills） 範疇？",
    "o": [
     "精細動作",
     "處理技巧",
@@ -635,12 +635,12 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "在學術期刊上登載新版評估工具的信效度之研究，依實證治療（ evidence-based practice） 分類，該研究的結果，應歸屬於那一類型證據？",
+   "q": "在學術期刊上登載新版評估工具的信效度之研究，依實證治療（evidence-based practice） 分類，該研究的結果，應歸屬於那一類型證據？",
    "o": [
-    "描述性證據（descriptive evidence ）",
-    "評估性證據（assessment evidence ）",
-    "效果性證據（effective evidence ）",
-    "反應性證據（responsive evidence ）"
+    "描述性證據（descriptive evidence）",
+    "評估性證據（assessment evidence）",
+    "效果性證據（effective evidence）",
+    "反應性證據（responsive evidence）"
    ],
    "a": 1,
    "exp": "✅ (B) 探討評估工具信度與效度的研究，回答的是「這個測量工具準不準、可不可靠」，提供的是評估性證據。\n❌ (A) 描述性證據說明現象、族群特性或問題分布狀況。\n❌ (C) 效果性證據來自介入成效研究（如隨機對照試驗），回答治療有效與否。\n❌ (D) 實證證據分類中並無「反應性證據」這一類型。\n📚 出處：實證實務—證據依臨床問題類型分類（描述性、評估性、效果性）"
@@ -677,12 +677,12 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Wilcock 與 Townsend 所提出的職能公義（ occupational justice） 的概念，下列定義何者最符合？",
+   "q": "Wilcock 與 Townsend 所提出的職能公義（occupational justice） 的概念，下列定義何者最符合？",
    "o": [
     "能夠滿足基本的生活需求、有平等的機會求生存，是每一個人應有的權利",
     "不論種族、階級、性別、收入、或失能程度，每一個人都有平等的社會關係與條件",
     "能夠滿足基本需求、有平等機會參與不同且有意義的職能，是每一個人應有的權利",
-    "大家對職能的所欲、所求、和義務通常是一樣的，所以每個人應有平等的機會參與所有的職能，亦即職能公義是一種大家都平等的公義（ justice of equality）"
+    "大家對職能的所欲、所求、和義務通常是一樣的，所以每個人應有平等的機會參與所有的職能，亦即職能公義是一種大家都平等的公義（justice of equality）"
    ],
    "a": 2,
    "exp": "✅ (C) 職能公義關注「參與有意義且多樣職能的機會是否公平」，主張滿足基本需求並有平等機會參與不同且有意義的職能，是每個人應有的權利。\n❌ (A) 講的是生存需求與生存機會，屬一般人權範疇，未指向職能參與。\n❌ (B) 這是社會公義（social justice）對平等社會關係與條件的界定。\n❌ (D) 錯在把職能公義解為「一視同仁的平等」；Wilcock 與 Townsend 強調人的職能需求本有差異，職能公義是承認差異的公義。\n📚 出處：Wilcock & Townsend—occupational justice 的概念"
@@ -693,10 +693,10 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "type": "single",
    "q": "針對神經衰弱的個案，下列那位學者採用逐漸參與不同層級美術及手工藝活動，取代休息療法？",
    "o": [
-    "賀伯特賀爾（ Herbert Hall ）",
-    "喬治巴頓（ George Barton ）",
-    "菲利普派內爾（ Phillippe Pinel ）",
-    "威廉丹頓（ William Rush Dunton, Jr. ）"
+    "賀伯特賀爾（Herbert Hall）",
+    "喬治巴頓（George Barton）",
+    "菲利普派內爾（Phillippe Pinel）",
+    "威廉丹頓（William Rush Dunton, Jr.）"
    ],
    "a": 0,
    "exp": "✅ (A) Herbert Hall 是醫師，針對神經衰弱者提出「工作療法（work cure）」，讓病人依分級逐步參與美術與手工藝活動，取代當時 Weir Mitchell 式的臥床休息療法。\n❌ (B) George Barton 以自身失能復原經驗創辦 Consolation House，強調以職能重建生活，非針對神經衰弱的分級手工藝。\n❌ (C) Pinel 是 18 世紀末道德治療的推動者，年代與主題均不符。\n❌ (D) Dunton 是精神科醫師、職能治療創始會員，貢獻在整理職能治療原則與創辦專業期刊。\n📚 出處：職能治療先驅—Herbert Hall 的分級手工藝 work cure"
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "對一個 C5 損傷造成四肢癱瘓（ quadriplegia） 的個案而言，下列那一個職能治療策略是適當的？",
+   "q": "對一個 C5 損傷造成四肢癱瘓（quadriplegia） 的個案而言，下列那一個職能治療策略是適當的？",
    "o": [
     "改善手部功能，使其可以獨立進食",
     "以輔具代償手部喪失的動作，使其可獨立進食",
@@ -775,12 +775,12 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "林治療師評估一個五歲、發展遲緩的新個案，母親為外籍配偶，他嘗試以開放的態度去了解母親照顧這孩子的理念與未來的計畫、她的文化裡對親子關係的期待。以 McGruder 所提出的成為一個具有「文化能力（ cultural competence ）」的治療師的要件，林的行為代表他具有那些能力？",
+   "q": "林治療師評估一個五歲、發展遲緩的新個案，母親為外籍配偶，他嘗試以開放的態度去了解母親照顧這孩子的理念與未來的計畫、她的文化裡對親子關係的期待。以 McGruder 所提出的成為一個具有「文化能力（cultural competence）」的治療師的要件，林的行為代表他具有那些能力？",
    "o": [
-    "文化知覺（ cultural awareness）",
-    "文化敏感度（ cultural sensitivity）",
-    "文化態度（ cultural attitudes）",
-    "文化理解（ cultural understanding ）"
+    "文化知覺（cultural awareness）",
+    "文化敏感度（cultural sensitivity）",
+    "文化態度（cultural attitudes）",
+    "文化理解（cultural understanding）"
    ],
    "a": 1,
    "exp": "✅ (B) 以開放、不預設的態度主動了解對方文化中的信念、親子期待與照顧理念，並據以調整互動，屬文化敏感度。\n❌ (A) 文化知覺停留在察覺文化差異存在、意識到自己也帶著文化立場，尚未主動探詢對方觀點。\n❌ (C)「文化態度」不是 McGruder 所列的要件名稱。\n❌ (D)「文化理解」同樣不是該架構中的專門要件。\n📚 出處：McGruder—文化能力（cultural competence）的構成要件"
@@ -789,12 +789,12 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "「改變個人和社會兩者的互動」是那一種模式用以改變失能（ disability） 的機制？",
+   "q": "「改變個人和社會兩者的互動」是那一種模式用以改變失能（disability） 的機制？",
    "o": [
-    "醫療模式（ medical model）",
-    "復健模式（ rehabilitation model）",
-    "社會模式（ social model）",
-    "道德模式（ moral model）"
+    "醫療模式（medical model）",
+    "復健模式（rehabilitation model）",
+    "社會模式（social model）",
+    "道德模式（moral model）"
    ],
    "a": 2,
    "exp": "✅ (C) 社會模式認為失能源自社會的障礙、制度與歧視，因此改變失能的機制在於調整個人與社會的互動關係，例如消除環境障礙、修改制度與態度。\n❌ (A) 醫療模式把失能視為個人的病理問題，靠診斷與治療矯正個人。\n❌ (B) 復健模式著重訓練個人能力與功能，問題仍定位在個人身上。\n❌ (D) 道德模式把失能歸因於罪責、命運或考驗，靠宗教、接受或贖罪面對。\n📚 出處：失能觀點—醫療、復健、社會與道德模式"
@@ -805,10 +805,10 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "type": "single",
    "q": "就生態相關理論而言，職能治療師所關心的主要成效，下列何者錯誤？",
    "o": [
-    "活動（ activity） 表現",
-    "任務（ task） 表現",
-    "職能（occupation ） 表現",
-    "生理（ physical） 表現"
+    "活動（activity） 表現",
+    "任務（task） 表現",
+    "職能（occupation） 表現",
+    "生理（physical） 表現"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤。生理層面的表現屬個案因素或身體功能，不是生態相關理論所關心的主要成效；這類理論看的是人在真實情境中「做事」的結果。\n❌ (A) 活動表現是生態相關理論關心的成效之一。\n❌ (B) 任務表現同樣是人—任務—環境互動下的結果指標。\n❌ (C) 職能表現是生態相關理論最核心的成效。\n📚 出處：人類表現生態論／人—環境—職能模式的成效焦點"
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "生態學理論（ ecological theory） 強調個人在環境中執行動作時，最重要的影響因素是下列那一項？",
+   "q": "生態學理論（ecological theory） 強調個人在環境中執行動作時，最重要的影響因素是下列那一項？",
    "o": [
     "感覺",
     "知覺",
@@ -833,10 +833,10 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "type": "single",
    "q": "「坐在輪椅上，髖關節和膝關節角度不變，藉由輪椅將整個身體向後傾。」，此輪椅坐姿之改變稱為：",
    "o": [
-    "後傾（ recline）",
-    "空間傾躺（ tilt-in-space）",
-    "後移（ backward mobility）",
-    "後趨（ backward propulsion）"
+    "後傾（recline）",
+    "空間傾躺（tilt-in-space）",
+    "後移（backward mobility）",
+    "後趨（backward propulsion）"
    ],
    "a": 1,
    "exp": "✅ (B) 髖與膝角度維持不變、整組座椅（座墊與椅背一起）向後傾斜，即空間傾躺（tilt-in-space），可分散坐姿壓力又不改變既有擺位角度。\n❌ (A) 後傾（recline）是椅背相對座墊往後倒，髖關節角度會被打開，並易在背部產生剪力。\n❌ (C)「後移」不是輪椅擺位的專門術語。\n❌ (D)「後趨」指往後推進輪椅的移動動作，與座椅角度調整無關。\n📚 出處：輪椅擺位—tilt-in-space 與 recline 的差異"
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "關於職能導向的活動分析（ occupation-based activity analysis） 的敘述，下列何者最不適當？",
+   "q": "關於職能導向的活動分析（occupation-based activity analysis） 的敘述，下列何者最不適當？",
    "o": [
     "個人化（individualized）的過程",
     "首先要了解活動對個人的意義",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "各種理論類型對職能治療臨床實務（ clinical practice ）影響的敘述，下列何者正確？",
+   "q": "各種理論類型對職能治療臨床實務（clinical practice）影響的敘述，下列何者正確？",
    "o": [
     "廣義型正式理論所解釋的概念可藉由科學性驗證來證實",
     "狹義型正式理論通常提供專業人員進行人體與環境因子評估的準則",
@@ -904,9 +904,9 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "q": "有關職能調適理論（Occupational Adaptation Theory）所提出的職能調適過程（occupational adaptation process），下列敘述何者正確？",
    "o": [
     "可分為人、職能環境、職能活動三個部分來分析",
-    "目標為掌控環境（ mastery of the environment）",
-    "過程始於人感覺到環境有嘗試掌控人的壓力（ press for mastery）",
-    "職能挑戰相當於活動分析中活動要求（ activity demands） 的概念"
+    "目標為掌控環境（mastery of the environment）",
+    "過程始於人感覺到環境有嘗試掌控人的壓力（press for mastery）",
+    "職能挑戰相當於活動分析中活動要求（activity demands） 的概念"
    ],
    "a": 1,
    "exp": "✅ (B) 職能調適理論中，人始終追求對環境的精熟與掌控（mastery），調適過程即在回應這個目標，並以調適的適切性作為成效。\n❌ (A) 該理論的三個分析元素是人、職能環境與兩者的互動，而非「職能活動」；活動只是互動發生的媒介。\n❌ (C) 過程始於「人想要掌控」與「職能環境要求掌控」兩者交會所形成的掌控壓力（press for mastery），不是環境想掌控人。\n❌ (D) 職能挑戰指個案在特定情境中面對的職能要求，與活動分析中界定活動本身屬性的 activity demands 概念不同。\n📚 出處：Schkade & Schultz 職能調適理論—desire／demand／press for mastery"
@@ -917,10 +917,10 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "type": "single",
    "q": "有關於關節活動度介入處理之敘述，下列何者錯誤？",
    "o": [
-    "類風濕性關節炎患者，手部已呈現嚴重關節變形，此時適合使用生物力學參考架構，透過被動關節活動運動（ passive range of motion exercise） 以避免進一步變形發生",
+    "類風濕性關節炎患者，手部已呈現嚴重關節變形，此時適合使用生物力學參考架構，透過被動關節活動運動（passive range of motion exercise） 以避免進一步變形發生",
     "類風濕性關節炎患者，手部已呈現嚴重關節變形，此時適合使用復健參考架構，透過提供輔具等代償方法以避免進一步變形發生",
-    "骨折患者因石膏暫時性制動（ immobilization） 所導致之關節活動度受限，適合使用生物力學參考架構，透過主動關節活動運動（ active range of motion exercise） 以改善關節活動度",
-    "骨折患者因石膏暫時性制動（ immobilization） 所導致之關節活動度受限，適合使用生物力學參考架構，透過主動輔助關節活動運動（ active assistive range of motion exercise） 以改善關節活動度"
+    "骨折患者因石膏暫時性制動（immobilization） 所導致之關節活動度受限，適合使用生物力學參考架構，透過主動關節活動運動（active range of motion exercise） 以改善關節活動度",
+    "骨折患者因石膏暫時性制動（immobilization） 所導致之關節活動度受限，適合使用生物力學參考架構，透過主動輔助關節活動運動（active assistive range of motion exercise） 以改善關節活動度"
    ],
    "a": 0,
    "exp": "✅ (A) 錯在手段與時機。類風濕性關節炎已嚴重變形時，被動關節活動運動無法阻止變形，反而可能因韌帶鬆弛、關節不穩與發炎而加重破壞；此時應以關節保護原則、副木與代償方法處理。\n❌ (B) 正確：此階段採復健（代償）參考架構，用輔具、關節保護技巧與環境調整維持功能並減少變形壓力。\n❌ (C) 正確：石膏制動造成的可逆性受限適用生物力學架構，能主動動作即以主動關節活動運動改善角度。\n❌ (D) 正確：肌力不足或疼痛使主動動作不完全時，以主動輔助關節活動運動漸進增加角度。\n📚 出處：生物力學與復健參考架構的適用時機；類風濕性關節炎的關節保護原則"
@@ -985,12 +985,12 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Lave（1988） 提出活動場所（ arenas） 與環境背景（ settings） 之差別，就如同下列何者？",
+   "q": "Lave（1988） 提出活動場所（arenas） 與環境背景（settings） 之差別，就如同下列何者？",
    "o": [
-    "工作（ job） 與職業（ occupation）",
-    "能力（ ability） 與才能（ capacity）",
-    "活動（ activity） 與職能（ occupation）",
-    "責任（ duty） 與角色（ role）"
+    "工作（job） 與職業（occupation）",
+    "能力（ability） 與才能（capacity）",
+    "活動（activity） 與職能（occupation）",
+    "責任（duty） 與角色（role）"
    ],
    "a": 2,
    "exp": "✅ (C) Lave 的 arena 是外在、客觀存在的活動場所，setting 則是個人主觀經驗到的那一部分；這組對比正如 activity 指客觀可觀察的活動，occupation 則加入個人賦予的意義與經驗。\n❌ (A) job 與 occupation 在此是職業用語的分別，未涉客觀場所與主觀經驗的對照。\n❌ (B) ability 與 capacity 指現有表現水準與潛在能力，屬能力概念。\n❌ (D) duty 與 role 指責任與角色，不是客觀與主觀之別。\n📚 出處：Lave（1988）arena 與 setting；activity 與 occupation 的區別"
@@ -1027,12 +1027,12 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "依美國職能治療學會 (AOTA) 所使用的專門術語「職能治療人員」（ OT personnel） 一詞是指：",
+   "q": "依美國職能治療學會 (AOTA) 所使用的專門術語「職能治療人員」（OT personnel） 一詞是指：",
    "o": [
-    "所有提供職能治療服務的人員，包括職能治療學生與職能治療佐（ OT aide）",
+    "所有提供職能治療服務的人員，包括職能治療學生與職能治療佐（OT aide）",
     "所有提供職能治療服務的人員，但並不包括職能治療學生",
-    "經認證可執業的職能治療師或職能治療助理（ OT assistant）",
-    "所有提供職能治療服務的人員，但並不包括職能治療學生與職能治療佐（ OT aide）"
+    "經認證可執業的職能治療師或職能治療助理（OT assistant）",
+    "所有提供職能治療服務的人員，但並不包括職能治療學生與職能治療佐（OT aide）"
    ],
    "a": 0,
    "exp": "✅ (A) AOTA 用語中「職能治療人員（OT personnel）」是最廣義的稱法，涵蓋所有提供職能治療服務者，包括職能治療師、職能治療助理、實習學生與職能治療佐（aide）。\n❌ (B) 排除學生與該詞的涵蓋範圍不符。\n❌ (C) 只含領照的治療師與助理，屬 occupational therapy practitioner 的範圍。\n❌ (D) 同時排除學生與治療佐，範圍過窄。\n📚 出處：AOTA 用語—OT personnel 與 OT practitioner 的區別"
@@ -1046,7 +1046,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
     "科學推理",
     "臨床經驗",
     "以個案為中心的價值與倫理",
-    "研究結果的共同性（ generality） 與個人的差異性（ individual variation） 擇其一"
+    "研究結果的共同性（generality） 與個人的差異性（individual variation） 擇其一"
    ],
    "a": 3,
    "exp": "✅ (D) 不包含。實證取向要求把研究證據的普遍性與個案的個別差異兩者並重、依個案狀況調整，而不是二者擇一。\n❌ (A) 科學推理是實證臨床推理的基礎，用以形成與檢驗假設。\n❌ (B) 臨床經驗與專業判斷是實證實務三支柱之一。\n❌ (C) 以個案為中心的價值、偏好與倫理同樣是三支柱之一。\n📚 出處：實證實務三要素—最佳研究證據、臨床專業、個案價值與情境"
@@ -1057,10 +1057,10 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "type": "single",
    "q": "在「面對有限的時間與資源時，什麼才是安排治療優先順序最公平的方式？ 」以上問題最適合採用下列那項臨床推理？",
    "o": [
-    "實用推理（ pragmatic reasoning）",
-    "程序推理（ procedural reasoning）",
-    "情境推理（ conditional reasoning）",
-    "倫理推理（ ethical reasoning）"
+    "實用推理（pragmatic reasoning）",
+    "程序推理（procedural reasoning）",
+    "情境推理（conditional reasoning）",
+    "倫理推理（ethical reasoning）"
    ],
    "a": 3,
    "exp": "✅ (D)「時間與資源有限時，怎樣排序才最公平」涉及價值判斷與資源的公平分配，屬倫理推理（含分配正義）。\n❌ (A) 實用推理處理現實可行性（時間、給付、設備、機構規定），問的是做不做得到，而非什麼才公平。\n❌ (B) 程序推理是決定採用哪些評估與處置方法、依何步驟進行。\n❌ (C) 情境推理整合個案的整體脈絡，預想其未來可能的生活樣貌。\n📚 出處：臨床推理類型—倫理推理與資源分配的抉擇"
@@ -1069,7 +1069,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "一般而言， 「 行銷」（ marketing） 分為下列四個步驟： ① 市場分析（ marketing analysis）② 機構評估（ organizational assessment） ③ 行銷通訊（ marketing communication） ④ 環境評估 （environmental assessment） ，這四個步驟之順序為下列何者？",
+   "q": "一般而言， 「 行銷」（marketing） 分為下列四個步驟： ① 市場分析（marketing analysis）② 機構評估（organizational assessment） ③ 行銷通訊（marketing communication） ④ 環境評估 （environmental assessment），這四個步驟之順序為下列何者？",
    "o": [
     "① →② →③ →④",
     "④ →② →① →③",
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "安寧醫護機構（ hospice） 屬於那一種型態的臨床單位？ ① 生理型（ biological）② 社會型（sociological ） ③ 心理型（psychological）",
+   "q": "安寧醫護機構（hospice） 屬於那一種型態的臨床單位？ ① 生理型（biological）② 社會型（sociological） ③ 心理型（psychological）",
    "o": [
     "①②③",
     "僅①②",
@@ -1111,12 +1111,12 @@ window.APP_EXAM_PAPERS['ot-102-1-ot2'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "「確保消費者可以在無障礙環境中生活」，屬於復健機構認證委員會（ Commission on Accreditation of Rehabilitation Facilities，CARF） 那一項目標政策（ ends policies） ？",
+   "q": "「確保消費者可以在無障礙環境中生活」，屬於復健機構認證委員會（Commission on Accreditation of Rehabilitation Facilities，CARF） 那一項目標政策（ends policies）？",
    "o": [
-    "確保消費者有機會獲得自我實現的人生（ fulfilling lives）",
-    "確保消費者有機會獲得高品質的服務（ high quality services）",
-    "確保服務提供者是一位稱職的服務提供者（ competent service providers）",
-    "確保服務提供者是一位成功的服務提供者（ successful service providers）"
+    "確保消費者有機會獲得自我實現的人生（fulfilling lives）",
+    "確保消費者有機會獲得高品質的服務（high quality services）",
+    "確保服務提供者是一位稱職的服務提供者（competent service providers）",
+    "確保服務提供者是一位成功的服務提供者（successful service providers）"
    ],
    "a": 0,
    "exp": "✅ (A) CARF 的目標政策以消費者能過自我實現、有意義的生活（fulfilling lives）為最終目的；確保消費者能在無障礙環境中生活，正是達成此目標的條件之一。\n❌ (B) 高品質服務針對服務本身的品質標準，不是消費者的生活環境與人生成果。\n❌ (C) 稱職的服務提供者針對人員的能力與資格條件。\n❌ (D) 成功的服務提供者針對機構的經營與永續成效。\n📚 出處：CARF（復健機構認證委員會）之目標政策（ends policies）"

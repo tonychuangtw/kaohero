@@ -176,7 +176,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt4'] = {
    "type": "single",
    "q": "下列何者不是評估病人肌力和通氣能力的呼吸器脫離參數？",
    "o": [
-    "淺快呼吸指數（f/V ）< 105 breaths/min/LT",
+    "淺快呼吸指數（f/V）< 105 breaths/min/LT",
     "PEmax > 20 cm H₂O",
     "MV< 10 L/min",
     "PImax< -30 cm H₂O"

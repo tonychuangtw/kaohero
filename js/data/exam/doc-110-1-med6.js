@@ -468,7 +468,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med6'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "60歲女性，罹患子宮頸鱗狀上皮細胞癌Ib期，接受子宮根除術（radical hysterectomy）及骨盆腔淋巴摘除術（ pelvic lymph node dissection），術後恢復情形良好，依據病理報告可以判斷病患之預後。下列何者並非病患重要之預後因子？",
+   "q": "60歲女性，罹患子宮頸鱗狀上皮細胞癌Ib期，接受子宮根除術（radical hysterectomy）及骨盆腔淋巴摘除術（pelvic lymph node dissection），術後恢復情形良好，依據病理報告可以判斷病患之預後。下列何者並非病患重要之預後因子？",
    "o": [
     "淋巴有無轉移（status of the lymph node）",
     "腫瘤體積（size of the primary tumor）",

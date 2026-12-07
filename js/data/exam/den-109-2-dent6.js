@@ -148,9 +148,9 @@ window.APP_EXAM_PAPERS['den-109-2-dent6'] = {
    "q": "當有骨性三級異常咬合時，下列治療考量何者最不適當？",
    "o": [
     "可給予掩飾性矯正治療（orthodontic camouflage）",
-    "有生長潛能時可給予正顎手術（orthognathic surgery ）",
+    "有生長潛能時可給予正顎手術（orthognathic surgery）",
     "仍有生長潛能時，可給予矯正生長調控（growth modification）",
-    "生長發育完成後，可給予正顎手術（orthognathic surgery ）"
+    "生長發育完成後，可給予正顎手術（orthognathic surgery）"
    ],
    "a": 1,
    "exp": "✅ (B) 最不適當。仍在生長期就施行正顎手術，術後持續的下顎生長會使結果復發（尤其第三類病人下顎生長結束最晚），必須等生長完成後才手術。\n❌ (A) 適當。輕度骨性不調可用掩飾性矯正以牙齒代償。\n❌ (C) 適當。仍有生長潛能時可用面具、頦托等做生長調控。\n❌ (D) 適當。生長完成後才是正顎手術的正確時機。\n📚 出處：Proffit, Contemporary Treatment of Dentofacial Deformity，治療時機章節"

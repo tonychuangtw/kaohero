@@ -952,7 +952,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet6'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "有關日本住血吸蟲（ Schistosoma japonicum）的敘述，下列何者正確？",
+   "q": "有關日本住血吸蟲（Schistosoma japonicum）的敘述，下列何者正確？",
    "o": [
     "主要寄生於右心室與肺動脈附近，造成循環系統的問題",
     "產卵後經循環由腎臟穿出，經由輸卵管及尿道將蟲卵排出體外",
@@ -966,7 +966,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet6'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "有關人類感染犬蛔蟲（ Toxocara canis）的敘述，下列何者錯誤？",
+   "q": "有關人類感染犬蛔蟲（Toxocara canis）的敘述，下列何者錯誤？",
    "o": [
     "透過食入蟲卵造成感染",
     "蟲卵排出後可在環境中維持數週到數月之久",
@@ -980,7 +980,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet6'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "有關人畜共通傳染病原孟松裂頭絛蟲（ Spirometra mansoni）之敘述，下列何者正確？",
+   "q": "有關人畜共通傳染病原孟松裂頭絛蟲（Spirometra mansoni）之敘述，下列何者正確？",
    "o": [
     "成蟲頭節具有吸盤，以幫助蟲體附著於宿主上",
     "屬於小型絛蟲，外型較短，僅有4～5個體節",

@@ -204,7 +204,7 @@ window.APP_EXAM_PAPERS['opt-109-2-opt3'] = {
    "type": "single",
    "q": "有關像差的敘述，下列何者最不適當？",
    "o": [
-    "因為眼睛的像差（ocular aberrations） ，所以瞳孔的各個部分，並非都能測量到相同的屈光度數（refractive power）",
+    "因為眼睛的像差（ocular aberrations），所以瞳孔的各個部分，並非都能測量到相同的屈光度數（refractive power）",
     "測量高階像差（higher-order aberrations）的儀器，是指測量瞳孔中心 2.0 mm 直徑範圍以內的屈光狀態",
     "我們可以用澤氏多項式（Zernike polynomials）來描述這些像差（aberrations）",
     "所謂像差是指實際光學系統（optical system）中的前導波（wavefront）偏離了理想的前導波"
@@ -248,7 +248,7 @@ window.APP_EXAM_PAPERS['opt-109-2-opt3'] = {
    "o": [
     "當受測者為較高近視度數者，反射光之焦點會落在檢查者視網膜檢影鏡之後方，因而造成逆動影像（against movement）",
     "針對某些眼底反光較不易判斷的患者（如：白內障患者），些微工作距離的改變可能會造成測得屈光度的大量誤差",
-    "測量時檢查者應偏離受測者視軸（visual axis） ，以避免殘餘散光度數過高",
+    "測量時檢查者應偏離受測者視軸（visual axis），以避免殘餘散光度數過高",
     "造成視網膜檢影鏡誤差之主要原因為未確實控制受測者之調節，故可使用非調節性視標（特別是紅綠視標的紅色部分）來避免調節介入而影響檢查結果"
    ],
    "a": 1,
@@ -412,7 +412,7 @@ window.APP_EXAM_PAPERS['opt-109-2-opt3'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "常用調節幅度測量的兩種方法，包括推近法（push-up method）及拉遠法（pull-away method） 。一般情況下，其測出的調節幅度量是否有差異？",
+   "q": "常用調節幅度測量的兩種方法，包括推近法（push-up method）及拉遠法（pull-away method）。一般情況下，其測出的調節幅度量是否有差異？",
    "o": [
     "推近法結果高於拉遠法",
     "推近法結果低於拉遠法",

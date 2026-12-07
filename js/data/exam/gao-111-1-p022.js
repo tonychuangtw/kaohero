@@ -401,7 +401,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p022'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列何人提出巨靈假說（Leviathan hypothesis） ，認為政府並非良善的公共財提供者，而是如同聖經故事裏的海中怪物一般？",
+   "q": "下列何人提出巨靈假說（Leviathan hypothesis），認為政府並非良善的公共財提供者，而是如同聖經故事裏的海中怪物一般？",
    "o": [
     "布瑞南（G. Brennan）與布坎南（J. M. Buchanan）",
     "布坎南（J. M. Buchanan）與杜洛克（G. Tullock）",

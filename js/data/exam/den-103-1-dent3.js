@@ -729,7 +729,7 @@ window.APP_EXAM_PAPERS['den-103-1-dent3'] = {
    "q": "對於製作金合金嵌體（gold inlay）之窩洞修形，下列敘述何者正確？",
    "o": [
     "為了達到邊緣完整性，即使是較小的第一級窩洞也必須將邊緣嵴一併修除",
-    "理想之窩洞修形角度，應是將頰側壁及舌側壁修成向咬合面聚攏（convergence ）6～10度",
+    "理想之窩洞修形角度，應是將頰側壁及舌側壁修成向咬合面聚攏（convergence）6～10度",
     "在第二級窩洞修形中，必須有咬合斜面（occlusal bevel）及牙齦斜面（gingival bevel）的設計",
     "鄰接盒（proximal box）之軸向深度（axial depth）必須達到3 mm以上"
    ],

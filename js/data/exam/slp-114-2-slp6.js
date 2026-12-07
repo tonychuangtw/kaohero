@@ -162,8 +162,8 @@ window.APP_EXAM_PAPERS['slp-114-2-slp6'] = {
    "o": [
     "標準參照評估（criterion-referenced assessment）",
     "常模參照評估（norm-referenced assessment）",
-    "功能參照評估（ function-referenced assessment ）",
-    "行為參照評估（ behavior-referenced assessment ）"
+    "功能參照評估（function-referenced assessment）",
+    "行為參照評估（behavior-referenced assessment）"
    ],
    "a": 0,
    "exp": "✅ (A) 標準參照評估先訂出具體表現要求，例如能否穩定選中目標符號，再試用不同大小或排列的按鍵，找出符合個案需求的系統。\n❌ (B) 常模參照比較個案與同齡群體的表現，排名無法直接決定設備特質。\n❌ (C) 功能需求是匹配時要考慮的內容，仍須用具體標準檢驗是否合用。\n❌ (D) 觀察操作行為可蒐集資料，真正的匹配依據仍是預定的操作或溝通標準。\n📚 出處：AAC特質匹配／[評估項目與系統選擇](https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication)"

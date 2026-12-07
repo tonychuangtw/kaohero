@@ -669,7 +669,7 @@ window.APP_EXAM_PAPERS['nur-114-2-nur2'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "傑克斯（Jaques, 1961）指出，員工的工作滿意度取決於能力（capacity, C） 、生產力（work productivity, W）及報酬（pay level, P）三者之間的關係，下列何種狀況會讓員工有被剝削懲罰感？",
+   "q": "傑克斯（Jaques, 1961）指出，員工的工作滿意度取決於能力（capacity, C）、生產力（work productivity, W）及報酬（pay level, P）三者之間的關係，下列何種狀況會讓員工有被剝削懲罰感？",
    "o": [
     "W＞C＞P",
     "C＝W＞P",

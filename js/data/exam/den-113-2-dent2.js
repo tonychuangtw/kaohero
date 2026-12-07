@@ -320,7 +320,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent2'] = {
    "q": "下列何者為McCune-Albright syndrome的疾病特徵？",
    "o": [
     "牙骨質骨質發育不良（cemento-osseous dysplasia）",
-    "皮膚咖啡牛奶斑（ café au lait pigmentation）",
+    "皮膚咖啡牛奶斑（café au lait pigmentation）",
     "虹膜立奇氏小結（Lisch nodules）",
     "神經纖維瘤（neurofibromas）"
    ],
@@ -378,7 +378,7 @@ window.APP_EXAM_PAPERS['den-113-2-dent2'] = {
     "副甲狀腺功能不足（hypoparathyroidism）",
     "呆小症（cretinism）",
     "低磷酸酯酶症（hypophosphatasia）",
-    "垂體性侏儒症（pituitary dwarfism ）"
+    "垂體性侏儒症（pituitary dwarfism）"
    ],
    "a": 2,
    "exp": "✅ (C) 低磷酸酯酶症因鹼性磷酸酶活性不足而使硬組織礦化障礙：牙骨質形成不良使乳牙（尤其乳門齒）在沒有發炎的情況下提早脫落，同時伴隨髓腔擴大與牙根短小。\n❌ (A) 副甲狀腺功能不足造成的是釉質發育不全與牙根發育遲緩，不會有乳牙無痛脫落。\n❌ (B) 呆小症造成的是牙齒萌發遲緩與顏面發育不良。\n❌ (D) 垂體性侏儒症的牙齒與齒列發育同樣是「遲緩」而非提早脫落。\n📚 出處：Neville, Oral and Maxillofacial Pathology, 4th ed.（Hypophosphatasia）。"

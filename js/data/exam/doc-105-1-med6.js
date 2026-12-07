@@ -712,7 +712,7 @@ window.APP_EXAM_PAPERS['doc-105-1-med6'] = {
    "o": [
     "根據第5次世界工作坊會議（fifth international workshop conference）的標準，小穎已符合妊娠糖尿病的診斷",
     "兩種測試（50g GCT and 100g OGTT）皆不需要空腹就可以執行",
-    "妊娠糖尿病的產婦在生產後20年有超過一半的女性可能發展成糖尿病（overt DM ）",
+    "妊娠糖尿病的產婦在生產後20年有超過一半的女性可能發展成糖尿病（overt DM）",
     "妊娠糖尿病或母親體重過胖的胎兒死產率（unexplained stillbirth rate）都較一般孕婦為高"
    ],
    "a": 1,

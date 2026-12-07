@@ -403,7 +403,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent2'] = {
    "o": [
     "出現高血鈣症（hypercalcemia）",
     "出現不正常發育的牙齒",
-    "出現貝爾氏麻痺（Bell's palsy ）",
+    "出現貝爾氏麻痺（Bell's palsy）",
     "有明顯B淋巴細胞缺乏"
    ],
    "a": 1,

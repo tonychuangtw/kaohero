@@ -393,7 +393,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent2'] = {
    "q": "成人型低磷酸酶症（adult hypophosphatasia）最常見到下列何種臨床症狀？",
    "o": [
     "血中及尿中的磷酸乙醇胺（phosphoethanolamine）常明顯降低",
-    "頭骨的X光檢查可見到打洞（punched-out ）樣病變區",
+    "頭骨的X光檢查可見到打洞（punched-out）樣病變區",
     "常有早期牙齒脫落造成無牙區的出現",
     "骨骼發育異常，易造成下肢彎曲及出現搖擺不穩的步伐（waddling gait）"
    ],

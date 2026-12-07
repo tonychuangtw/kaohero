@@ -864,7 +864,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
     "間歇強制型通氣（intermittent mandatory ventilation）",
     "氣道壓力釋放型通氣（airway pressure release ventilation）",
     "反比例通氣（inverse ratio ventilation）",
-    "輔助控制型（assist control ）通氣"
+    "輔助控制型（assist control）通氣"
    ],
    "a": 2,
    "exp": "✅ (C) 依題中與 APRV 分列的傳統控制型反比通氣，機器強制延長吸氣。保有自主呼吸的兒童容易在機器仍送氣時想吐氣，難以同步。\n❌ (A) IMV 允許病人在兩次強制呼吸之間自行呼吸。\n❌ (B) APRV 設計上允許病人在高、低壓階段自主呼吸。\n❌ (D) A/C 可由病人觸發，觸發後由機器完成該次輔助呼吸。\n📚 出處：兒科傳統反比通氣、APRV 與病人－呼吸器同步性"

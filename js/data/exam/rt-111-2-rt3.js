@@ -269,7 +269,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt3'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "動脈血液氣體分析儀的品管圖Levey-Jennings chart中，若數值都在平均之上， 下列何者不是可能的原因？",
+   "q": "動脈血液氣體分析儀的品管圖Levey-Jennings chart中，若數值都在平均之上，下列何者不是可能的原因？",
    "o": [
     "電子成分的損壞",
     "電極有蛋白質污染",

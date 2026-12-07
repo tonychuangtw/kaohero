@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['slp-109-2-slp4'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "關於變聲性假聲（mutational falsetto） ，下列敘述何者錯誤？",
+   "q": "關於變聲性假聲（mutational falsetto），下列敘述何者錯誤？",
    "o": [
     "喉部在發育過程中，無論男女生在進入青春期，其發聲頻率皆比幼兒期來的低",
     "成因與拒絕長大、性別認同及想維持童音等因素有關",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['slp-109-2-slp4'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "關於 3-oz（85 c.c.）喝水測試（water test） ，下列敘述何者錯誤？",
+   "q": "關於 3-oz（85 c.c.）喝水測試（water test），下列敘述何者錯誤？",
    "o": [
     "選擇水是因為水相較其他食物對於肺部傷害性最小",
     "適用於清醒的患者以篩檢有無吸入現象",
@@ -690,7 +690,7 @@ window.APP_EXAM_PAPERS['slp-109-2-slp4'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "吞嚥時食物殘留於咽部溝槽中（depression on pharynegeal wall） ，下列何者是主要的原因？",
+   "q": "吞嚥時食物殘留於咽部溝槽中（depression on pharynegeal wall），下列何者是主要的原因？",
    "o": [
     "喉部上抬不足（reduced laryngeal elevation）",
     "咽部疤痕組織（scar tissue）",

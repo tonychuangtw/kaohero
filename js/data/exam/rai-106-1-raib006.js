@@ -102,7 +102,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raib006'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "一數位計算機使用 16 位元指令（instruction） ，該指令分成 3 個欄位：Opcode 欄位、暫存器位址欄位（register address field）、立即運算元（immediate operand）欄位。若該指令集可支援 110 個不同的運算與 32 個暫存器，試問該指令中無號數（unsigned）立即運算元的最可能範圍為何？",
+   "q": "一數位計算機使用 16 位元指令（instruction），該指令分成 3 個欄位：Opcode 欄位、暫存器位址欄位（register address field）、立即運算元（immediate operand）欄位。若該指令集可支援 110 個不同的運算與 32 個暫存器，試問該指令中無號數（unsigned）立即運算元的最可能範圍為何？",
    "o": [
     "0~15",
     "0~31",

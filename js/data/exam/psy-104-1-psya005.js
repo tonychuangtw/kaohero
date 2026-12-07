@@ -48,7 +48,7 @@ window.APP_EXAM_PAPERS['psy-104-1-psya005'] = {
    "q": "病程早期就出現失去抑制性的行為問題 (behavioral disinhibition)，是下列何種疾病患者的特徵？",
    "o": [
     "巴金森病失智症（Parkinson’s disease dementia）",
-    "額顳葉失智症（frontotemporal dementia ）",
+    "額顳葉失智症（frontotemporal dementia）",
     "阿茲海默型失智症（Alzheimer’s dementia）",
     "假性失智症（pseudodementia）"
    ],

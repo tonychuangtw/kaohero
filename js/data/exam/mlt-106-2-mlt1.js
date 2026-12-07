@@ -364,7 +364,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt1'] = {
    "type": "single",
    "q": "盡力吸氣後，再用力呼氣至最大程度所吐出的氣體量稱為：",
    "o": [
-    "總肺量（total lung capacity ）",
+    "總肺量（total lung capacity）",
     "功能餘氣量（functional residual capacity）",
     "呼氣儲備容積（expiratory reserve volume）",
     "肺活量（vital capacity）"

@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b024'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "計算機中的記憶體可分為讀寫記憶體（Read Write Memory, RWM）與唯讀記憶體（Read Only Memory, ROM） ，常見的讀寫記憶體中又有動態隨機存取記憶體（Dynamic Random Access Memory, DRAM）與靜態隨機存取記憶體（Static Random Access Memory, SRAM）。在現實世界中，下列敘述何者正確？",
+   "q": "計算機中的記憶體可分為讀寫記憶體（Read Write Memory, RWM）與唯讀記憶體（Read Only Memory, ROM），常見的讀寫記憶體中又有動態隨機存取記憶體（Dynamic Random Access Memory, DRAM）與靜態隨機存取記憶體（Static Random Access Memory, SRAM）。在現實世界中，下列敘述何者正確？",
    "o": [
     "唯讀記憶體為揮發性的",
     "計算機中的唯讀記憶體容量比讀寫記憶體小",
@@ -427,7 +427,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b024'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "有一電腦系統支援虛擬記憶體（Virtual Memory）管理，此虛擬記憶體系統之平均分頁錯誤（Page Fault）處理時間為 8 毫秒（ms） ，記憶體存取時間為 120 奈秒（ns） ，吾人若希望虛擬記憶體的有效記憶體存取時間（Effective Memory-Access Time）不大於 130 奈秒，試算其分頁錯誤比率（Page Fault Rate）約不能高於多少，若以頻率形式表示，相當於必須約高於每多少次記憶體存取才會發生一次分頁錯誤？（下列何者最接近最小值）",
+   "q": "有一電腦系統支援虛擬記憶體（Virtual Memory）管理，此虛擬記憶體系統之平均分頁錯誤（Page Fault）處理時間為 8 毫秒（ms），記憶體存取時間為 120 奈秒（ns），吾人若希望虛擬記憶體的有效記憶體存取時間（Effective Memory-Access Time）不大於 130 奈秒，試算其分頁錯誤比率（Page Fault Rate）約不能高於多少，若以頻率形式表示，相當於必須約高於每多少次記憶體存取才會發生一次分頁錯誤？（下列何者最接近最小值）",
    "o": [
     "約 70 萬次",
     "約 80 萬次",

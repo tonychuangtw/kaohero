@@ -283,7 +283,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt3'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "5％次氯酸鈉（sodium hypochlorite）用於化學消毒，建議濃度為 1000 ppm時， 請問次氯酸鈉與水比例為多少？",
+   "q": "5％次氯酸鈉（sodium hypochlorite）用於化學消毒，建議濃度為 1000 ppm時，請問次氯酸鈉與水比例為多少？",
    "o": [
     "1:50",
     "1:10",

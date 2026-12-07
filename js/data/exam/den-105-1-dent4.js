@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent4'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "麻醉劑分子的何部分，會結合神經膜感受部位（receptor site）而阻礙去極化（depolarization） ？",
+   "q": "麻醉劑分子的何部分，會結合神經膜感受部位（receptor site）而阻礙去極化（depolarization）？",
    "o": [
     "鈣離子（calcium ion）",
     "游離鹽基（free base）",

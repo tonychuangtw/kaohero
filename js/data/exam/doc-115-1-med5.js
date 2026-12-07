@@ -1001,7 +1001,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "陰莖勃起充血時，可以分成 0～7 個 phases（ flaccid；latent；tumescence；full erection；rigid erection；initial detumescence；slow detumescence；fast detumescence），其中血流量在那一個 phase 最少？",
+   "q": "陰莖勃起充血時，可以分成 0～7 個 phases（flaccid；latent；tumescence；full erection；rigid erection；initial detumescence；slow detumescence；fast detumescence），其中血流量在那一個 phase 最少？",
    "o": [
     "tumescence",
     "full erection",

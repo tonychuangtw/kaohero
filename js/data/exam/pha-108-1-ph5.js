@@ -173,12 +173,12 @@ window.APP_EXAM_PAPERS['pha-108-1-ph5'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "有關纖維囊腫（ cystic fibrosis）的敘述，下列何者錯誤？",
+   "q": "有關纖維囊腫（cystic fibrosis）的敘述，下列何者錯誤？",
    "o": [
     "病因為表皮細胞鈉離子運輸功能異常",
     "主要影響肺及胃腸系統",
     "因分泌物變濃稠導致器官系統阻塞、感染及發炎",
-    "最容易感染綠膿桿菌（ Pseudomonas aeruginosa ）"
+    "最容易感染綠膿桿菌（Pseudomonas aeruginosa）"
    ],
    "a": 0,
    "exp": "✅ (A) 本題選錯誤者。囊性纖維化的病因是 CFTR 基因缺陷造成「氯離子」通道功能異常，並非鈉離子運輸原發缺損。\n❌ (B) 主要侵犯肺臟與消化系統（含胰臟）。\n❌ (C) 分泌物黏稠導致阻塞、反覆感染與慢性發炎。\n❌ (D) 綠膿桿菌是最典型的慢性呼吸道定植菌。\n📚 出處：Applied Therapeutics—Cystic Fibrosis"

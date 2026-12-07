@@ -567,7 +567,7 @@ window.APP_EXAM_PAPERS['dtt-115-2-dtt3'] = {
    "type": "single",
    "q": "關於活動局部義齒金屬支架的製作，下列敘述何者錯誤？",
    "o": [
-    "可以利用製作完成的金屬義齒支架進行修正模型技術法（altered cast technique） ，以補償殘留齒與殘嵴黏膜受壓之變形量差異",
+    "可以利用製作完成的金屬義齒支架進行修正模型技術法（altered cast technique），以補償殘留齒與殘嵴黏膜受壓之變形量差異",
     "活動局部義齒金屬支架鑄造完成後，為避免鑄造體龜裂或變形應放置於室溫冷卻",
     "為避免對咬自然牙的過度磨耗，需優先考慮使用鈷鉻合金製作支架",
     "鍛造金屬線牙鈎與金屬支架的理想銲接位置是遠離線鈎彎曲位置的網狀結構（mesh construction）上方"
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['dtt-115-2-dtt3'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "患者全口僅存上、下顎各六顆前牙，且前牙深咬（deep bite） 。欲以既有之顎間關係重建上、下顎活動局部義齒時，可用下列何種方式獲得雙側平衡咬合（bilateral balanced occlusion）？",
+   "q": "患者全口僅存上、下顎各六顆前牙，且前牙深咬（deep bite）。欲以既有之顎間關係重建上、下顎活動局部義齒時，可用下列何種方式獲得雙側平衡咬合（bilateral balanced occlusion）？",
    "o": [
     "增加咬合器髁導引（condylar guidance）之傾斜度",
     "減少咬合定位平面（plane of orientation）之傾斜度",

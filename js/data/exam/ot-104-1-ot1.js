@@ -456,10 +456,10 @@ window.APP_EXAM_PAPERS['ot-104-1-ot1'] = {
    "type": "single",
    "q": "下列何者不屬於中樞神經系統的神經膠細胞？",
    "o": [
-    "星狀神經膠細胞（ astrocyte ）",
-    "微小神經膠細胞（ microglia ）",
-    "寡樹突神經膠細胞（ oligodendroglia ）",
-    "許旺細胞（ Schwann cell ）"
+    "星狀神經膠細胞（astrocyte）",
+    "微小神經膠細胞（microglia）",
+    "寡樹突神經膠細胞（oligodendroglia）",
+    "許旺細胞（Schwann cell）"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：許旺細胞（Schwann cell）位於周邊神經系統，負責形成周邊神經髓鞘與支持軸突，不屬中樞神經系統之神經膠細胞。\n❌ (A) 星狀神經膠細胞為中樞神經系統主要之神經膠細胞。\n❌ (B) 微小神經膠細胞屬中樞神經系統，具免疫吞噬功能。\n❌ (C) 寡樹突神經膠細胞屬中樞神經系統，負責中樞髓鞘形成。\n📚 出處：Ross《Histology: A Text and Atlas》神經組織章節；中樞與周邊神經膠細胞分類。"
@@ -875,7 +875,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "關於肺泡通氣量（ventilation ）與灌流量（perfusion）的比值（ / ），下列敘述何者正確？",
+   "q": "關於肺泡通氣量（ventilation）與灌流量（perfusion）的比值（ / ），下列敘述何者正確？",
    "o": [
     "",
     "",

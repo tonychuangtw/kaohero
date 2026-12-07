@@ -678,7 +678,7 @@ window.APP_EXAM_PAPERS['slp-112-2-slp1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "有關語音說話者的正規化（normalization） ，下列敘述何者錯誤？",
+   "q": "有關語音說話者的正規化（normalization），下列敘述何者錯誤？",
    "o": [
     "主要有兩個學派理論，包括結構估計理論（structure estimation theories）和脈絡調整理論（contextual tuning theories）",
     "聽者對不同說話者所產生的語音會依照說話者的口道和聲帶音源特性差異，作校正程序以取得說者欲傳達的語音類別訊息",

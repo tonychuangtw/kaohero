@@ -639,9 +639,9 @@ window.APP_EXAM_PAPERS['doc-110-2-med6'] = {
    "q": "下列何者不是腹腔鏡子宮切除的併發症？",
    "o": [
     "皮下氣腫（subcutaneous emphysema）",
-    "腸穿孔（bowel perforation ）",
+    "腸穿孔（bowel perforation）",
     "外髂動脈損傷（external iliac artery injury）",
-    "子宮穿孔（uterine perforation ）"
+    "子宮穿孔（uterine perforation）"
    ],
    "a": 3,
    "exp": "✅ (D) 子宮切除術是把子宮整個取下來，不可能發生「子宮穿孔」；子宮穿孔是子宮鏡、擴刮術或人工流產這類器械進入子宮腔的處置才會有的併發症。\n❌ (A) 皮下氣腫是腹腔鏡建立氣腹時二氧化碳滲入皮下組織造成，是典型的腹腔鏡併發症。\n❌ (B) 腸穿孔可發生在氣腹針／套管穿刺或電燒分離沾黏時，是腹腔鏡的重要併發症。\n❌ (C) 外髂動脈損傷可能發生在套管穿刺或骨盆腔淋巴結廓清時，雖罕見但屬於已知的血管併發症。\n📚 出處：Te Linde's Operative Gynecology, 12th ed., Complications of laparoscopic surgery；ACOG Committee Opinion No. 701: Choosing the Route of Hysterectomy。"

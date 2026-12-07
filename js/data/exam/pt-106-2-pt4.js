@@ -303,7 +303,7 @@ window.APP_EXAM_PAPERS['pt-106-2-pt4'] = {
    "o": [
     "輪替運動困難（dysdiadochokinesia）",
     "協同動作不良（dys-synergia）",
-    "意向性震顫（intention tremor ）",
+    "意向性震顫（intention tremor）",
     "回彈現象（rebound phenomenon）"
    ],
    "a": 3,

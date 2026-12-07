@@ -651,7 +651,7 @@ window.APP_EXAM_PAPERS['chu-107-1-e018'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "假設以下的發生次數分布（Distribution），那一項是最佳的霍夫曼編碼（Huffman Code）？w 發生 40%的時間x 發生 35%的時間y 發生 15%的時間z 發生 10%的時間",
+   "q": "假設以下的發生次數分布（Distribution），那一項是最佳的霍夫曼編碼（Huffman Code）？\nw 發生 40%的時間\nx 發生 35%的時間\ny 發生 15%的時間\nz 發生 10%的時間",
    "o": [
     "w = 001, x = 1, y = 011, z = 010",
     "w = 0, x = 10, y = 110, z = 111",

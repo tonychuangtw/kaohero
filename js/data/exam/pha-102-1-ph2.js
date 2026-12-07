@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "有關benzoic acid 與cinnamic acid兩化合物之敘述，下列何者為正確？（benzoicacid ；cinnamic acid ）",
+   "q": "有關benzoic acid 與cinnamic acid兩化合物之敘述，下列何者為正確？（benzoicacid ；cinnamic acid）",
    "o": [
     "此兩化合物皆含助色團（auxochrome）",
     "此兩化合物吸光度A（1%, 1 cm）相近",

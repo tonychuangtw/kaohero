@@ -76,7 +76,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp2'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "大腦負責語言功能的布洛卡區（Broca’s area） ，若以 Brodmann 的皮質細胞結構及排列來定位，則在下列那兩個 Brodmann 區？",
+   "q": "大腦負責語言功能的布洛卡區（Broca’s area），若以 Brodmann 的皮質細胞結構及排列來定位，則在下列那兩個 Brodmann 區？",
    "o": [
     "44、45 區",
     "41、42 區",
@@ -134,7 +134,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp2'] = {
    "type": "single",
    "q": "語誤（paraphasia）為常見於失語症之語言特徵，下列敘述何者正確？",
    "o": [
-    "布洛卡失語症（Broca’s aphasia）較可能出現語音型語誤（phonemic paraphasia） ，但其語音錯誤也可能為運動不及型吶語症（hypokinetic dysarthria）之影響",
+    "布洛卡失語症（Broca’s aphasia）較可能出現語音型語誤（phonemic paraphasia），但其語音錯誤也可能為運動不及型吶語症（hypokinetic dysarthria）之影響",
     "傳導型失語症（conduction aphasia）較可能出現語意型語誤（semantic paraphasia）",
     "渥尼克失語症（Wernicke’s aphasia）可能出現語意型語誤、音素型語誤、以及新詞型語誤（neologism）",
     "命名型失語症（anomic aphasia）不常出現語誤，多出現迂迴語（circumlocution）"
@@ -162,9 +162,9 @@ window.APP_EXAM_PAPERS['slp-111-2-slp2'] = {
    "type": "single",
    "q": "關於美國聽語學會溝通功能評估工具（American Speech-Language-Hearing Association Functional Assessment of Communication Skills, ASHA FACS）的敘述，下列何者正確？",
    "o": [
-    "採用七點量表來評估各項目的溝通獨立性（communication independence） ，分數越高代表越需要他人的幫忙才能執行該項目",
+    "採用七點量表來評估各項目的溝通獨立性（communication independence），分數越高代表越需要他人的幫忙才能執行該項目",
     "除了評量個案的溝通獨立性，也會針對個案溝通的質性面向來評分（qualitative dimensions of communication）",
-    "評分內容分為五大領域，分別是社交溝通（social communication），基本需求溝通（communication of basic need），每日計畫（daily planning） ，閱讀／書寫／數字使用（reading/writing/number concepts） ，以及認知溝通（cognitive communication）",
+    "評分內容分為五大領域，分別是社交溝通（social communication），基本需求溝通（communication of basic need），每日計畫（daily planning），閱讀／書寫／數字使用（reading/writing/number concepts），以及認知溝通（cognitive communication）",
     "「能辨認出熟悉的臉孔／聲音」這項行為被歸類在社交溝通的範圍內"
    ],
    "a": 1,
@@ -318,7 +318,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp2'] = {
    "o": [
     "為支配運動之顱神經",
     "支配所有舌內肌與舌外肌的運動",
-    "當右側舌下神經核或其軸突損傷時，可導致舌頭左側萎縮、無力和肌束震顫（fasciculations） ，舌頭伸出時偏向左側",
+    "當右側舌下神經核或其軸突損傷時，可導致舌頭左側萎縮、無力和肌束震顫（fasciculations），舌頭伸出時偏向左側",
     "舌下神經的神經支配，當左側單側上運動神經病變時，舌頭伸出時偏向左側"
    ],
    "a": 0,
@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp2'] = {
    "type": "single",
    "q": "有關言語失用症（apraxia of speech），下列敘述何者正確？",
    "o": [
-    "主要病灶位置為左腦，有可能為布洛卡區（Broca’s area） 、島腦（insula） 、輔助運動區（supplementary motor area）等",
+    "主要病灶位置為左腦，有可能為布洛卡區（Broca’s area）、島腦（insula）、輔助運動區（supplementary motor area）等",
     "兒童發展性言語失用症為後天腦神經受損引起",
     "下運動神經元損傷，可能造成言語失用症",
     "言語失用症為動作系統中（motor system）最高階的動作計畫（motor planning）障礙所致"
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "語言治療師替一名個案進行評估，該名個案的輪替動作速率（alternating motion rate） ，ㄆㄚ及ㄊㄚ及ㄎㄚ的表現分別為 8.5 次／秒、8.1 次／秒及 7.6 次／秒，但是構音卻聽起來含糊不清，請問該名個案的吶語症類型為下列何者？",
+   "q": "語言治療師替一名個案進行評估，該名個案的輪替動作速率（alternating motion rate），ㄆㄚ及ㄊㄚ及ㄎㄚ的表現分別為 8.5 次／秒、8.1 次／秒及 7.6 次／秒，但是構音卻聽起來含糊不清，請問該名個案的吶語症類型為下列何者？",
    "o": [
     "運動不及型吶語症（hypokinetic dysarthria）",
     "運動過度型吶語症（hyperkinetic dysarthria）",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "黃阿姨在第一次中風後，留下左側肢體輕癱與輕微的口齒不清症狀，但在二度中風後，增加了右側肢體無力的情形，且說話清晰度大受影響，但幸運的是語言與認知功能保留完整。其言語特質為：說話速度規律且慢、調律過度（prosodic excess） 、重音過度（excess）、構音子音不準（imprecise consonants）、輕微鼻音過重（hypernasality），以下何者為其最主要的嗓音特質者？",
+   "q": "黃阿姨在第一次中風後，留下左側肢體輕癱與輕微的口齒不清症狀，但在二度中風後，增加了右側肢體無力的情形，且說話清晰度大受影響，但幸運的是語言與認知功能保留完整。其言語特質為：說話速度規律且慢、調律過度（prosodic excess）、重音過度（excess）、構音子音不準（imprecise consonants）、輕微鼻音過重（hypernasality），以下何者為其最主要的嗓音特質者？",
    "o": [
     "氣息聲（breathiness）",
     "聲音停頓（voice arrests）",
@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp2'] = {
    "type": "single",
    "q": "下列何者不是痙攣型（spastic）與弛緩型（flaccid）吶語症共同出現的言語特徵？",
    "o": [
-    "嗓音特質上呈現缺乏變化的音調（monopitch）、音量（monoloudness） ，存在氣息聲（breathiness）",
+    "嗓音特質上呈現缺乏變化的音調（monopitch）、音量（monoloudness），存在氣息聲（breathiness）",
     "說話節律（rhythm）上呈不規律表現，且說話速度（speech rate）緩慢",
     "共鳴異常（resonatory incompetence）呈現鼻音過重（hypernasality）",
     "構音異常上呈現子音不精準（imprecise consonants）"
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "語言治療師可提供吶語症個案與他人溝通時的策略，以增加個案的理解度（comprehensibility） ，但不建議使用下列何項策略？",
+   "q": "語言治療師可提供吶語症個案與他人溝通時的策略，以增加個案的理解度（comprehensibility），但不建議使用下列何項策略？",
    "o": [
     "說話時可使用手勢加以輔助溝通的訊息",
     "在說話之前，可先用其他方式（例如：書寫）讓聽者知道說話內容之主題",
@@ -527,7 +527,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp2'] = {
    "o": [
     "應避免頻繁的構音練習，否則會導致疲勞而混淆構音動作的連貫性與流暢性",
     "Rosenbek（1985）所提出的八步驟連續法（eight-step continuum），屬於強調聽覺刺激的輸入訓練",
-    "語音目標口部肌肉重建提示（prompts for restructuring oral muscular phonetic targets, PROMPT） ，應用甚廣，涵蓋成人與兒童，不限於言語失用症患者",
+    "語音目標口部肌肉重建提示（prompts for restructuring oral muscular phonetic targets, PROMPT），應用甚廣，涵蓋成人與兒童，不限於言語失用症患者",
     "旋律語調治療法（melodic intonation therapy, MIT），是使用熟悉的曲調加入改編的詞彙，誘發說話動作的執行"
    ],
    "a": 2,
@@ -622,7 +622,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp2'] = {
    "type": "single",
    "q": "關於右腦傷個案在認知-溝通上的異常，下列敘述何者錯誤？",
    "o": [
-    "右腦傷個案可能會有失調律症（aprosodia） ，表達時較無法使用調律的變化來傳遞情感及語言訊息；對於他人藉由調律所傳遞的訊息可能也有理解上的困難",
+    "右腦傷個案可能會有失調律症（aprosodia），表達時較無法使用調律的變化來傳遞情感及語言訊息；對於他人藉由調律所傳遞的訊息可能也有理解上的困難",
     "語用缺失可能是影響右腦傷個案溝通障礙的核心問題之一",
     "右腦傷的個案主要是因忽略症候群而造成讀寫問題，並不會因為視覺訊息編碼和處理的機制受損而造成讀寫問題",
     "右腦傷個案在執行功能上可能會有問題，在進行記帳、規劃行事曆或確認備忘錄等日常生活活動時會有困難"

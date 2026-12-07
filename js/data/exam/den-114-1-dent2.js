@@ -405,7 +405,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent2'] = {
    "q": "下列病變中，何者的惡性轉化潛能最高？",
    "o": [
     "顆粒型白斑（granular leukoplakia）",
-    "毛狀白斑（hairy leukoplakia ）",
+    "毛狀白斑（hairy leukoplakia）",
     "增殖性疣狀白斑（proliferative verrucous leukoplakia）",
     "扁平苔癬（lichen planus）"
    ],

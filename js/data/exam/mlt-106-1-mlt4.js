@@ -105,10 +105,10 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt4'] = {
    "type": "single",
    "q": "進行細胞毒殺實驗（cell-mediated cytotoxicity）時，常將下列何種同位素標示於目標細胞？",
    "o": [
-    "32P",
+    "³²P",
     "35S",
     "⁵¹Cr",
-    "125I"
+    "¹²⁵I"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：細胞毒殺試驗（如 CTL 或 NK 毒殺分析）以 ⁵¹Cr（鉻-51）標記目標細胞，目標細胞被毒殺後釋出 ⁵¹Cr，測上清液放射活性即可計算毒殺百分比。\n❌ (A) ³²P 通常用於標記核酸（DNA/RNA），非細胞毒殺試驗。\n❌ (B) ³⁵S 常用於標記蛋白質（如 methionine 標記），非此試驗。\n❌ (D) ¹²⁵I 多用於放射免疫分析（RIA）標記抗原或抗體，非細胞毒殺目標細胞標記。\n📚 出處：免疫學實驗技術「⁵¹Cr release assay」；Janeway's Immunobiology 實驗方法附錄。"

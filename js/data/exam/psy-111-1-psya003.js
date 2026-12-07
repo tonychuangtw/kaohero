@@ -331,7 +331,7 @@ window.APP_EXAM_PAPERS['psy-111-1-psya003'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "根據Wedding and Corsini（2019） ，關於治療初期的冥想（meditation）練習，下列敘述何者正確？",
+   "q": "根據Wedding and Corsini（2019），關於治療初期的冥想（meditation）練習，下列敘述何者正確？",
    "o": [
     "個案應避免單獨練習，必須由專家在旁引導",
     "個案需要天天練習，且必須持續二小時",

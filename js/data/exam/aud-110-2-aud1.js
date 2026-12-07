@@ -94,7 +94,7 @@ window.APP_EXAM_PAPERS['aud-110-2-aud1'] = {
     "雖然耳膜病理不一定會造成聽損，但對鼓室圖可能會有顯著影響",
     "耳膜硬化係來自於中耳反覆發炎，導致鈣化物質堆積，使得耳膜通透度由半透明變為偏乳白色",
     "耳膜因故穿孔後，所長出的新薄膜，其組織型態和原有的一模一樣",
-    "耳膜若有萎縮性結痂（atrophic scar） ，鼓室圖之外耳道容積和壓力通常是接近正常，但順應值（compliance）可能會大於正常值"
+    "耳膜若有萎縮性結痂（atrophic scar），鼓室圖之外耳道容積和壓力通常是接近正常，但順應值（compliance）可能會大於正常值"
    ],
    "a": 2,
    "exp": "✅ (C) 鼓膜穿孔癒合後，有時只長回外側上皮層和內側黏膜層，中間纖維層仍有缺損，因此新膜可比原鼓膜薄。\n❌ (A) 局部病變可改變鼓膜的活動度，即使聽閾正常，鼓室圖仍可能改變。\n❌ (B) 中耳反覆發炎後可形成鈣化斑塊，外觀呈乳白色。\n❌ (D) 萎縮薄膜較容易移動，鼓室圖峰值順應量可偏高，峰壓與外耳道容積則可接近正常。\n📚 出處：聽力檢查－鼓膜病變對鼓室圖的影響"
@@ -497,7 +497,7 @@ window.APP_EXAM_PAPERS['aud-110-2-aud1'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "一個截止頻率（cutoff frequency）為 2,000 Hz 的高通濾波器（high-pass filter） ，其振幅衰減率為每八度音程10 dB（10 dB/octave roll-off），則當一個 1,000 Hz 正弦波的聲音通過此濾波器時，其振幅將減少：",
+   "q": "一個截止頻率（cutoff frequency）為 2,000 Hz 的高通濾波器（high-pass filter），其振幅衰減率為每八度音程10 dB（10 dB/octave roll-off），則當一個 1,000 Hz 正弦波的聲音通過此濾波器時，其振幅將減少：",
    "o": [
     "15 dB",
     "30 dB",
@@ -581,7 +581,7 @@ window.APP_EXAM_PAPERS['aud-110-2-aud1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "當頻率分辨閾值（frequency-discrimination thresholds）的提升是導因於對 stimulus 的不確定性（uncertainty）所產生的遮蔽（masking） ，此稱為：",
+   "q": "當頻率分辨閾值（frequency-discrimination thresholds）的提升是導因於對 stimulus 的不確定性（uncertainty）所產生的遮蔽（masking），此稱為：",
    "o": [
     "優先遮蔽（precedence masking）",
     "近因遮蔽（recency masking）",
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['aud-110-2-aud1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列有關響度（loudness）的敘述，那一組合最正確？①一般情況下，離聲源的距離越遠，音強（intensity）越小，聲音響度也越低 ②當殘響時間（reverberation time）很長時（例如：1.03 秒） ，不論離聲源的距離多長，響度基本上是不變的 ③當殘響時間很短時（例如：0.14 秒） ，離聲源的距離越長，響度越低④殘響時間的測量是計算原音量衰減 40 分貝（dB）所需的時間",
+   "q": "下列有關響度（loudness）的敘述，那一組合最正確？①一般情況下，離聲源的距離越遠，音強（intensity）越小，聲音響度也越低 ②當殘響時間（reverberation time）很長時（例如：1.03 秒），不論離聲源的距離多長，響度基本上是不變的 ③當殘響時間很短時（例如：0.14 秒），離聲源的距離越長，響度越低④殘響時間的測量是計算原音量衰減 40 分貝（dB）所需的時間",
    "o": [
     "①②④",
     "①③④",

@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['nut-111-2-nut5'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "針對美國老人的營養主動檢查計畫（Nutrition screening inititive, NSI） ，下列何者不是 DETERMINE檢核表的項目？",
+   "q": "針對美國老人的營養主動檢查計畫（Nutrition screening inititive, NSI），下列何者不是 DETERMINE檢核表的項目？",
    "o": [
     "抽菸、喝酒",
     "飲食貧乏、不自主體重減輕或增加",

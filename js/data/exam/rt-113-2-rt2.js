@@ -748,7 +748,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt2'] = {
    "type": "single",
    "q": "下列何者為格蘭氏陰性細菌？",
    "o": [
-    "金黃色葡萄球菌（ S. aureus）",
+    "金黃色葡萄球菌（S. aureus）",
     "肺炎鏈球菌（S. pneumniae）",
     "鮑氏不動桿菌（A.baumannii）",
     "炭疽桿菌（B.anthracis）"

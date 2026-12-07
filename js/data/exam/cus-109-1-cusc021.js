@@ -136,7 +136,7 @@ window.APP_EXAM_PAPERS['cus-109-1-cusc021'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "一般文書編輯軟體（例如：Microsoft Office、OpenOffice 及 LibreOffice ）是屬於電腦系統架構的那一個部分？",
+   "q": "一般文書編輯軟體（例如：Microsoft Office、OpenOffice 及 LibreOffice）是屬於電腦系統架構的那一個部分？",
    "o": [
     "電腦硬體",
     "作業系統",

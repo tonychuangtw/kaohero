@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['nur-102-2-nur3'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "格雷氏病（ Grave’s disease ）會出現下列何種臨床表徵？ ① 神經質 ② 骨質疏鬆 ③ 熱耐受力佳④皮膚潮紅及多汗 ⑤排便次數增加 ⑥脈搏壓下降",
+   "q": "格雷氏病（Grave’s disease）會出現下列何種臨床表徵？ ① 神經質 ② 骨質疏鬆 ③ 熱耐受力佳④皮膚潮紅及多汗 ⑤排便次數增加 ⑥脈搏壓下降",
    "o": [
     "①③⑥",
     "①④⑤",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['nur-102-2-nur3'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "有關發炎或腫瘤造成的滲出性肋膜積水（ Exudative pleural effusion ）的特徵，下列何者正確？①比重＜1.015 ②Rivalta 試驗陽性反應 ③蛋白質＞3 gm/dL ④紅血球正常",
+   "q": "有關發炎或腫瘤造成的滲出性肋膜積水（Exudative pleural effusion）的特徵，下列何者正確？①比重＜1.015 ②Rivalta 試驗陽性反應 ③蛋白質＞3 gm/dL ④紅血球正常",
    "o": [
     "①②",
     "①④",

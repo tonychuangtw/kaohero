@@ -631,7 +631,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent1'] = {
     "完全由牙釉質（enamel）發育而成的小圓珠",
     "會阻礙正常牙周組織於牙根面的附著",
     "好發於大臼齒",
-    "在Ｘ光影像下，呈現小圓球狀放射線不透射影像（radiopaque image ）"
+    "在Ｘ光影像下，呈現小圓球狀放射線不透射影像（radiopaque image）"
    ],
    "a": 0,
    "exp": "✅ (A) 錯誤在此。牙釉珠並非純由牙釉質構成，內部常含牙本質，少數甚至含有牙髓組織的延伸。\n❌ (B) 正確。牙釉珠表面沒有牙周韌帶附著，會妨礙結締組織附連而成為牙周病灶。\n❌ (C) 正確。最常見於上顎大臼齒的根分叉處。\n❌ (D) 正確。X 光上呈界線清楚的小圓形阻射影。\n📚 出處：Neville, Oral and Maxillofacial Pathology，牙齒發育異常章節"
@@ -1105,7 +1105,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent1'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "下列關於拓璞酶（ topoisomerase ）的敘述，何者正確？",
+   "q": "下列關於拓璞酶（topoisomerase）的敘述，何者正確？",
    "o": [
     "可改變DNA的supercoil結構",
     "可改變DNA的telomere結構",

@@ -189,10 +189,10 @@ window.APP_EXAM_PAPERS['pt-104-2-pt6'] = {
    "type": "single",
    "q": "此心電圖應如何判讀？",
    "o": [
-    "第一度房室阻斷（1° AV block ）",
+    "第一度房室阻斷（1° AV block）",
     "第二度房室阻斷第一型（2° AV block （Wenckebach））",
     "第二度房室阻斷第二型（2° AV block （Mobitz type II））",
-    "第三度房室阻斷（3° AV block ）"
+    "第三度房室阻斷（3° AV block）"
    ],
    "a": 1,
    "exp": "✅ (B) 第二度房室阻斷第一型（Wenckebach）的特徵是 PR 間隔逐跳延長，直到一個 P 波後不出現 QRS（脫漏），之後 PR 又縮短重新循環，此週期性變化即為典型判讀依據。\n❌ (A) 第一度房室阻斷只有 PR 間隔固定延長（>0.2 秒），每個 P 波後都有 QRS，不會有脫漏。\n❌ (C) Mobitz type II 的 PR 間隔固定不變，卻突然出現無 QRS 的脫漏，與逐跳延長的型態不同。\n❌ (D) 第三度房室阻斷時 P 波與 QRS 完全解離、各自有獨立節律，心房與心室無固定傳導關係。\n📚 出處：心電圖判讀（AV block 分類）；心肺物理治療學心律不整章節。",

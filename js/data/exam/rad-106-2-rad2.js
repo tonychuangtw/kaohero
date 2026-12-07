@@ -62,7 +62,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad2'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "13N與13C核衰變之能階差為多少MeV？",
+   "q": "¹³N與13C核衰變之能階差為多少MeV？",
    "o": [
     "0.68",
     "1.70",

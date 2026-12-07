@@ -490,7 +490,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc021'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "從來源代碼（Source code）到目標代碼（Object code）的翻譯過程包含以下步驟，1：目標代碼生成、2：語意分析（Semantic） 、3：語法分析（Syntax）、4：詞彙法分析（Lexical），正確順序為：",
+   "q": "從來源代碼（Source code）到目標代碼（Object code）的翻譯過程包含以下步驟，1：目標代碼生成、2：語意分析（Semantic）、3：語法分析（Syntax）、4：詞彙法分析（Lexical），正確順序為：",
    "o": [
     "3→2→4→1",
     "3→4→2→1",

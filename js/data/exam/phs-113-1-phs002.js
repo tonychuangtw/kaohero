@@ -169,7 +169,7 @@ window.APP_EXAM_PAPERS['phs-113-1-phs002'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "為研究一氧化碳暴露對於冠狀動脈疾病的影響，某研究從三個醫學中心招募男性參與者，首先進行基線特徵檢查，以確保來自不同中心的男性是可比較的。接著測量參與者的肺功能之第 1 秒用力呼氣體積（FEV1） ，得到 A 中心 20 位參與者的平均 FEV1 為 2.63、標準差 0.49；B 中心 15位參與者的平均 FEV1 為 3.10、標準差 0.52；C 中心 25 位參與者的平均 FEV1 為 2.83、標準差0.50。若三個中心的男性群體平均 FEV1 分別為 μA、μB、μC，以變異數分析（ANOVA）比較三個中心的男性平均 FEV1，下列何者正確？",
+   "q": "為研究一氧化碳暴露對於冠狀動脈疾病的影響，某研究從三個醫學中心招募男性參與者，首先進行基線特徵檢查，以確保來自不同中心的男性是可比較的。接著測量參與者的肺功能之第 1 秒用力呼氣體積（FEV1），得到 A 中心 20 位參與者的平均 FEV1 為 2.63、標準差 0.49；B 中心 15位參與者的平均 FEV1 為 3.10、標準差 0.52；C 中心 25 位參與者的平均 FEV1 為 2.83、標準差0.50。若三個中心的男性群體平均 FEV1 分別為 μA、μB、μC，以變異數分析（ANOVA）比較三個中心的男性平均 FEV1，下列何者正確？",
    "o": [
     "H0：μA=μB=μC vs. H1：μA≠μB≠μC",
     "組間均方（mean square between groups）為 0.25",
@@ -244,7 +244,7 @@ window.APP_EXAM_PAPERS['phs-113-1-phs002'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "某個關於美國高中校園靜脈注射毒品的研究，收集了以下變項。毒品使用（drug use） ：1 代表在過去一年中有使用毒品，0 代表沒有使用毒品；是否有接受 HIV 教育（HIV instruction） ：1（yes）與 0（no）；年紀（age, 單位：歲）；性別（gender）：1（male）與 0（female）；具有 HIV 常識（HIV knowledge）：1（yes）與 0（no），以羅吉斯迴歸分析使用毒品的機率並考慮交互作用項（HIV instruction × gender）得到以下結果。HIV HIVVariable Intercept age gender HIV instruction × gender instruction knowledgeCoefficient -1.18 0.04 -0.16 1.21 -0.19 -0.66Std Error 0.86 0.42 0.09 0.42 0.05 0.51（註：exp(1.21)=3.3535、exp(0.04)=1.0408、exp(-0.16)=0.8521、exp(-0.19)=0.8270、exp(-0.66)=0.5169、exp(-1.18)=0.3073、exp(-2.88)=0.0561）一位 18 歲的女高中生無接受 HIV 教育、亦無 HIV 常識，試問她有使用毒品的機率？",
+   "q": "某個關於美國高中校園靜脈注射毒品的研究，收集了以下變項。毒品使用（drug use）：1 代表在過去一年中有使用毒品，0 代表沒有使用毒品；是否有接受 HIV 教育（HIV instruction）：1（yes）與 0（no）；年紀（age, 單位：歲）；性別（gender）：1（male）與 0（female）；具有 HIV 常識（HIV knowledge）：1（yes）與 0（no），以羅吉斯迴歸分析使用毒品的機率並考慮交互作用項（HIV instruction × gender）得到以下結果。HIV HIVVariable Intercept age gender HIV instruction × gender instruction knowledgeCoefficient -1.18 0.04 -0.16 1.21 -0.19 -0.66Std Error 0.86 0.42 0.09 0.42 0.05 0.51（註：exp(1.21)=3.3535、exp(0.04)=1.0408、exp(-0.16)=0.8521、exp(-0.19)=0.8270、exp(-0.66)=0.5169、exp(-1.18)=0.3073、exp(-2.88)=0.0561）一位 18 歲的女高中生無接受 HIV 教育、亦無 HIV 常識，試問她有使用毒品的機率？",
    "o": [
     "0.03274",
     "0.02506",

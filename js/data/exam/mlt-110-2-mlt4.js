@@ -418,7 +418,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt4'] = {
    "o": [
     "隱孢子蟲（Cryptosporidium parvum）",
     "梨形鞭毛蟲（Giardia lamblia）",
-    "曼森血吸蟲（Schistosoma mansoni ）",
+    "曼森血吸蟲（Schistosoma mansoni）",
     "弓漿蟲（Toxoplasma gondii）"
    ],
    "a": 2,

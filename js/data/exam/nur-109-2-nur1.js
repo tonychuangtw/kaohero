@@ -654,7 +654,7 @@ window.APP_EXAM_PAPERS['nur-109-2-nur1'] = {
     "隱睪症會增加腫瘤風險",
     "生殖細胞腫瘤最常見的染色體異常為染色體12短臂的等臂染色體（isochromosome）",
     "青春期後的男性（postpubertal male）大多的睪丸腫瘤源自生殖細胞，且大多為良性",
-    "睪丸生殖細胞瘤分為精子細胞瘤（seminoma）與非精子細胞瘤（nonseminomatous germ cell tumor） ，而以seminoma較常見"
+    "睪丸生殖細胞瘤分為精子細胞瘤（seminoma）與非精子細胞瘤（nonseminomatous germ cell tumor），而以seminoma較常見"
    ],
    "a": 2,
    "exp": "✅ (C) 青春期後男性的睪丸腫瘤九成以上源自生殖細胞且大多為「惡性」，故本項錯誤。\n❌ (A) 隱睪症是明確的危險因子。\n❌ (B) 12 號染色體短臂等臂染色體是特徵性的染色體異常。\n❌ (D) 精原細胞瘤是最常見的型別。\n📚 出處：病理學（睪丸腫瘤）"

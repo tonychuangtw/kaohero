@@ -838,7 +838,7 @@ window.APP_EXAM_PAPERS['pt-111-1-pt1'] = {
    "q": "第一蹠趾關節（first metatarsophalangeal joint）於下列何種情形，關節接觸面積最大？",
    "o": [
     "背屈40度",
-    "正中位置（neutral postion ）",
+    "正中位置（neutral postion）",
     "背屈70度",
     "全背屈（full dorsiflexion）"
    ],

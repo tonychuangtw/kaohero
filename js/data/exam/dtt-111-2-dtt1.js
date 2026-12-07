@@ -204,7 +204,7 @@ window.APP_EXAM_PAPERS['dtt-111-2-dtt1'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "咬合關係中的垂直覆蓋（overbite）與水平覆蓋（overjet） ，主要是參考下列何者的相互關係？",
+   "q": "咬合關係中的垂直覆蓋（overbite）與水平覆蓋（overjet），主要是參考下列何者的相互關係？",
    "o": [
     "上、下顎門齒",
     "上、下顎犬齒",

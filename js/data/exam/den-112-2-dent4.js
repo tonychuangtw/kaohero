@@ -777,9 +777,9 @@ window.APP_EXAM_PAPERS['den-112-2-dent4'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "一位24歲病人來求診，嘴巴張不開，咬合為二級異常咬合，下巴頦部非常小， 側方運動和前突運動也無法做，臉有明顯不對稱，最常見的診斷是下列何者？",
+   "q": "一位24歲病人來求診，嘴巴張不開，咬合為二級異常咬合，下巴頦部非常小，側方運動和前突運動也無法做，臉有明顯不對稱，最常見的診斷是下列何者？",
    "o": [
-    "顳顎關節類風濕性關節炎（rheumatoid arthritis of TMJ ）",
+    "顳顎關節類風濕性關節炎（rheumatoid arthritis of TMJ）",
     "可復位之關節盤前置位移（anterior disk displacement with reduction）",
     "顳顎關節內黏連（intracapsular ankylosis）",
     "顳顎關節外黏連（extracapsular ankylosis）"

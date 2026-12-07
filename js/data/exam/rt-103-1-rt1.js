@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt1'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "劇烈運動時，肺泡-動脈氧分壓差（alveolar-arterial oxygen tension difference）維持穩定，直至達到多少%最大氧耗量（maximal ）才開始上升？",
+   "q": "劇烈運動時，肺泡-動脈氧分壓差（alveolar-arterial oxygen tension difference）維持穩定，直至達到多少%最大氧耗量（maximal）才開始上升？",
    "o": [
     "10",
     "20",

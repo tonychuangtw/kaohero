@@ -288,7 +288,7 @@ window.APP_EXAM_PAPERS['nut-111-2-nut1'] = {
    "q": "自然呼吸和用力呼吸時相關肌肉的運用，下列何者錯誤？",
    "o": [
     "自然吸氣時，橫膈膜（diaphragm）和外肋間肌（external intercostals）收縮，使胸廓的容積增加",
-    "用力吸氣時，胸鎖乳突肌（sternocleidomastoid） 、斜角肌（scalenes） 、胸小肌（pectoralis minor）等輔助肌肉放鬆，以增加胸廓容積",
+    "用力吸氣時，胸鎖乳突肌（sternocleidomastoid）、斜角肌（scalenes）、胸小肌（pectoralis minor）等輔助肌肉放鬆，以增加胸廓容積",
     "自然呼氣時，橫隔膜和外肋間肌放鬆，使得胸廓容積減少（恢復至原來的大小）",
     "用力呼氣時，內肋間肌（internal intercostals）和腹肌（abdominals）收縮以減少胸廓容積"
    ],
@@ -567,7 +567,7 @@ window.APP_EXAM_PAPERS['nut-111-2-nut1'] = {
    "type": "single",
    "q": "關於罕見疾病的先天性丙酮酸去氫酶（pyruvate dehydrogenase）缺乏症，下列敘述何者錯誤？",
    "o": [
-    "丙酮酸去氫酶的去磷酸酶（pyruvate dehydrogenase phosphatase）缺乏（基因缺陷） ，可能導致此病",
+    "丙酮酸去氫酶的去磷酸酶（pyruvate dehydrogenase phosphatase）缺乏（基因缺陷），可能導致此病",
     "易發生乳酸中毒（lactic acidosis）",
     "活化丙酮酸去氫激酶（pyruvate dehydrogenase kinase）之藥物可用於治療",
     "患者可使用生酮飲食"

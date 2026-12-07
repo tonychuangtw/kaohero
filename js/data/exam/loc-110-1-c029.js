@@ -360,7 +360,7 @@ window.APP_EXAM_PAPERS['loc-110-1-c029'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之回授偏壓共源極放大器之增益（v o /v i ）為何？假設汲極電流 ID = 1 mA，MOSFET 的VTH＝0.5 V。",
+   "q": "如圖所示之回授偏壓共源極放大器之增益（v o /v i）為何？假設汲極電流 ID = 1 mA，MOSFET 的VTH＝0.5 V。",
    "o": [
     "-3",
     "-4",

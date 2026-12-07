@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad2'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "關於18F放射核種，下列敘述何者錯誤？",
+   "q": "關於¹⁸F放射核種，下列敘述何者錯誤？",
    "o": [
     "為純β⁺發射的正子核種",
     "正電子最大能量為0.633 MeV",
@@ -401,9 +401,9 @@ window.APP_EXAM_PAPERS['rad-113-2-rad2'] = {
    "type": "single",
    "q": "下列那個放射核種，其條件較不適合做為核醫儀器之標準校正射源（calibration standards sources）？",
    "o": [
-    "68Ga",
-    "137Cs",
-    "57Co",
+    "⁶⁸Ga",
+    "¹³⁷Cs",
+    "⁵⁷Co",
     "129I"
    ],
    "a": 0,
@@ -678,7 +678,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "已知192Ir的曝露率常數（Γ）為0.48（R m2 h-1 Ci-1），則距離一顆10 Ci的192Ir射源2公尺處空氣中的劑量率為多少Gy/h？",
+   "q": "已知¹⁹²Ir的曝露率常數（Γ）為0.48（R m2 h-1 Ci-1），則距離一顆10 Ci的¹⁹²Ir射源2公尺處空氣中的劑量率為多少Gy/h？",
    "o": [
     "1.05",
     "0.0105",
@@ -934,8 +934,8 @@ window.APP_EXAM_PAPERS['rad-113-2-rad2'] = {
    "q": "氧氣效應在放射治療扮演重要角色，下列何者不適合用來偵測腫瘤內氧氣分布情形？",
    "o": [
     "氧氣探針",
-    "18F-MISO PET",
-    "123I-IAZA PET",
+    "¹⁸F-MISO PET",
+    "¹²³I-IAZA PET",
     "60Cu-ATSM PET"
    ],
    "a": 2,

@@ -147,7 +147,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet1'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "貓感染肺蟲（ Aelurostrongylus abstrusus），其肺動脈壁增厚之主要原因為：",
+   "q": "貓感染肺蟲（Aelurostrongylus abstrusus），其肺動脈壁增厚之主要原因為：",
    "o": [
     "內膜纖維增生",
     "外膜纖維增生",

@@ -387,7 +387,7 @@ window.APP_EXAM_PAPERS['pha-115-2-ph2'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "於 LC/MS 進行 diphenhydramine 氧化產物分析時，若欲運用多次碎裂（MS ）質譜資訊判斷其氧化位置，下列何種質譜儀最適合？",
+   "q": "於 LC/MS 進行 diphenhydramine 氧化產物分析時，若欲運用多次碎裂（MS）質譜資訊判斷其氧化位置，下列何種質譜儀最適合？",
    "o": [
     "飛行時間質譜儀（time of flight mass spectrometry）",
     "磁場式質譜儀（magnetic sector mass spectrometry）",

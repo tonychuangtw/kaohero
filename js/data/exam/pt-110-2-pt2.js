@@ -905,7 +905,7 @@ window.APP_EXAM_PAPERS['pt-110-2-pt2'] = {
    "type": "single",
    "q": "張先生60歲，因為注意力不集中、記憶力衰退、胃口減退與便秘、伴有體重增加而求診，經系列檢查發現可能是自體免疫性甲狀腺機能不足。張先生的抽血報告中，最可能出現下列何種情況？",
    "o": [
-    "抗TPO（ thyroid peroxidase）抗體陰性",
+    "抗TPO（thyroid peroxidase）抗體陰性",
     "CPK（creatine phosphokinase）降低",
     "膽固醇（cholesterol）增加",
     "血紅素（hemoglobin）正常"

@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['nut-110-1-nut1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "脂肪酸從細胞質進入粒線體進行 beta-氧化作用，須先轉換成醯基脂肪酸-輔酶 A（fatty acyl-CoA） ，再透過那一個轉移酶與肉鹼共價結合進入粒線體內？",
+   "q": "脂肪酸從細胞質進入粒線體進行 beta-氧化作用，須先轉換成醯基脂肪酸-輔酶 A（fatty acyl-CoA），再透過那一個轉移酶與肉鹼共價結合進入粒線體內？",
    "o": [
     "Carnitine acyltransferase I",
     "Carnitine acyltransferase II",

@@ -472,7 +472,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p016'] = {
    "o": [
     "財富將從借入方（borrowers）轉移到貸出方（lenders）",
     "財富將從貸出方（lenders）轉移到借入方（borrowers）",
-    "依據加入預期的菲利普曲線（expectations-augmented Phillips-curve） ，循環性失業（cyclical unemployment）下降",
+    "依據加入預期的菲利普曲線（expectations-augmented Phillips-curve），循環性失業（cyclical unemployment）下降",
     "自然失業率（natural rate of unemployment）會下降"
    ],
    "a": 0,

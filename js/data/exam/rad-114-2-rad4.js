@@ -832,7 +832,7 @@ window.APP_EXAM_PAPERS['rad-114-2-rad4'] = {
    "q": "下列何者為特定組織訊號抑制（tissue suppression）的MRI技術？",
    "o": [
     "STIR（short tau inversion recovery）",
-    "GRASS（gradient-recalled acquisitions in steady state ）",
+    "GRASS（gradient-recalled acquisitions in steady state）",
     "TOF（time of flight）",
     "EPI（echo planar imaging）"
    ],

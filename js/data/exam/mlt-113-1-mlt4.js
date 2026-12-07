@@ -988,7 +988,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt4'] = {
    "type": "single",
    "q": "有關伊科病毒（Echovirus）的敘述，下列何者錯誤？",
    "o": [
-    "屬於小RNA病毒科（ Picornaviridae）",
+    "屬於小RNA病毒科（Picornaviridae）",
     "其中只有Echovirus 30可以感染人類",
     "可能會造成中樞神經症狀",
     "可能感染嬰幼兒"
@@ -1000,7 +1000,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt4'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列何種病毒屬於絲狀病毒科（ Filoviridae）？",
+   "q": "下列何種病毒屬於絲狀病毒科（Filoviridae）？",
    "o": [
     "Rift Valley Fever virus",
     "Marburg virus",
@@ -1028,7 +1028,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt4'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "有關披膜病毒科（ Togaviridae）與黃病毒科（Flaviviridae）的敘述，下列何者錯誤？",
+   "q": "有關披膜病毒科（Togaviridae）與黃病毒科（Flaviviridae）的敘述，下列何者錯誤？",
    "o": [
     "均為具有套膜包裹的單股正性RNA病毒",
     "兩病毒科的RNA，其5'端有cap，而且結構基因也皆在5'端",
@@ -1084,7 +1084,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt4'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "有關副黏液病毒科（ Paramyxoviridae）的敘述，下列何者最不適當？",
+   "q": "有關副黏液病毒科（Paramyxoviridae）的敘述，下列何者最不適當？",
    "o": [
     "病毒顆粒包裹一條負股RNA基因組",
     "具有外套膜",

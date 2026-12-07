@@ -726,7 +726,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent2'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "根據美國毒性物質和疾病註冊局（U.S. Agency for Toxic Substances and Disease Registry）的定義， 若材料填補牙齒10天後，病人呈現周圍組織化學性灼燒（chemical burn），此種情形屬於何種毒性？",
+   "q": "根據美國毒性物質和疾病註冊局（U.S. Agency for Toxic Substances and Disease Registry）的定義，若材料填補牙齒10天後，病人呈現周圍組織化學性灼燒（chemical burn），此種情形屬於何種毒性？",
    "o": [
     "急性毒性（acute toxicity）",
     "中型期間暴露（Intermediate-duration exposure）毒性",

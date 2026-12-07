@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp1'] = {
    "q": "舌內肌的功用下列何者錯誤？",
    "o": [
     "提供舌面及舌尖的精細塑形（fine shaping of tongue surface and tip）",
-    "舌上縱肌（superior longitudinal ）提高舌頭，像[l]",
+    "舌上縱肌（superior longitudinal）提高舌頭，像[l]",
     "舌下縱肌（inferior longitudinal）下降舌頭，像[i]",
     "舌直肌（vertical muscles of tongue）和舌橫肌（transverse muscles of tongue）都是使舌頭變平"
    ],

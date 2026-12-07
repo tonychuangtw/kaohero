@@ -359,7 +359,7 @@ window.APP_EXAM_PAPERS['den-108-2-dent2'] = {
    "type": "single",
    "q": "中年女性病患因刷牙疼痛容易流血求診，檢查發現全口牙齦潰瘍（如附圖），臉頰有蝴蝶斑（malar rash），此患者最可能罹患下列何種疾病？病？",
    "o": [
-    "移植體抗宿主疾病（graft-versus-host disease ）",
+    "移植體抗宿主疾病（graft-versus-host disease）",
     "扁平苔癬（lichen planus）",
     "尋常性天疱瘡（pemphigus vulgaris）",
     "全身性紅斑性狼瘡（systemic lupus erythematosus）"

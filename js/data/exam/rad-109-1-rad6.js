@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad6'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "131I衰變時釋出的主要加馬能峰為多少keV？",
+   "q": "¹³¹I衰變時釋出的主要加馬能峰為多少keV？",
    "o": [
     "140",
     "364",
@@ -91,10 +91,10 @@ window.APP_EXAM_PAPERS['rad-109-1-rad6'] = {
    "type": "single",
    "q": "活度同為5 mCi的條件下，操作下列那一核種需要最厚的鉛屏蔽，以確保安全？",
    "o": [
-    "18F",
+    "¹⁸F",
     "¹¹¹In",
     "⁶⁷Ga",
-    "131I"
+    "¹³¹I"
    ],
    "a": 0,
    "exp": "✅ (A) ¹⁸F 放出的正子湮滅時通常產生兩個 511 keV 光子。同活度、相同操作條件下，要將外部曝露降至同一目標，四者以它所需鉛屏蔽最厚。\n❌ (B) ¹¹¹In 的主要光子約為 171、245 keV，較易以鉛衰減。\n❌ (C) ⁶⁷Ga 常用能峰約為 93、185、300 keV，均低於湮滅光子。\n❌ (D) ¹³¹I 的主要加馬能峰約為 364 keV，低於 511 keV。\n📚 出處：核醫光子能量、鉛半值層與外部曝露"
@@ -172,7 +172,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad6'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "201Tl核種主要經由下列何種方式衰變？",
+   "q": "²⁰¹Tl核種主要經由下列何種方式衰變？",
    "o": [
     "貝他蛻變（beta decay）",
     "異構物躍遷（isomeric transition）",
@@ -213,7 +213,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad6'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "123I的物理半衰期為：",
+   "q": "¹²³I的物理半衰期為：",
    "o": [
     "6小時",
     "13小時",
@@ -369,12 +369,12 @@ window.APP_EXAM_PAPERS['rad-109-1-rad6'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "13N-ammonia及18F-FDG正子造影檢查中，心肌壞死的影像為：",
+   "q": "¹³N-ammonia及¹⁸F-FDG正子造影檢查中，心肌壞死的影像為：",
    "o": [
-    "18F-FDG有缺損，13N-ammonia為正常攝取",
-    "18F-FDG為正常攝取，13N-ammonia有缺損",
-    "18F-FDG及13N-ammonia均有缺損",
-    "18F-FDG及13N-ammonia均為正常攝取"
+    "¹⁸F-FDG有缺損，¹³N-ammonia為正常攝取",
+    "¹⁸F-FDG為正常攝取，¹³N-ammonia有缺損",
+    "¹⁸F-FDG及¹³N-ammonia均有缺損",
+    "¹⁸F-FDG及¹³N-ammonia均為正常攝取"
    ],
    "a": 2,
    "exp": "✅ (C) 壞死或瘢痕區血流減少，也缺少能利用葡萄糖的存活心肌，故 ¹³N-ammonia 灌注與 FDG 代謝在同一區域均有缺損。\n❌ (A) 灌注保留、FDG 降低不符合典型梗塞瘢痕的配對表現。\n❌ (B) 灌注下降而 FDG 保留是灌注與代謝不匹配，提示仍存活的冬眠心肌。\n❌ (D) 兩者皆正常代表灌注與葡萄糖利用均保留。\n📚 出處：心肌存活性 PET 的灌注與代謝配對判讀"
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad6'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-ECD 進入腦部後，主要分布在腦內的那一部分組織中？",
+   "q": "⁹⁹ᵐTc-ECD 進入腦部後，主要分布在腦內的那一部分組織中？",
    "o": [
     "腦幹",
     "灰質",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad6'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "11C-choline與18F-fluorocholine最適合用於偵測下列何種腫瘤？",
+   "q": "¹¹C-choline與¹⁸F-fluorocholine最適合用於偵測下列何種腫瘤？",
    "o": [
     "前列腺癌（prostate cancer）",
     "胰臟癌（pancreatic cancer）",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad6'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "123I-MIBG結構類似正腎上腺素，可被攝入突觸前腎上腺素的儲存顆粒進行腎上腺造影，亦可被用來評估下列何種活性？",
+   "q": "¹²³I-MIBG結構類似正腎上腺素，可被攝入突觸前腎上腺素的儲存顆粒進行腎上腺造影，亦可被用來評估下列何種活性？",
    "o": [
     "交感神經",
     "副交感神經",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['rad-109-1-rad6'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "123I-sodium iodide的甲狀腺影像，如呈現同位素分布均勻，右葉較左葉稍大，較可能是下列何種情形？",
+   "q": "¹²³I-sodium iodide的甲狀腺影像，如呈現同位素分布均勻，右葉較左葉稍大，較可能是下列何種情形？",
    "o": [
     "右葉甲狀腺囊腫",
     "左葉甲狀腺功能低下",

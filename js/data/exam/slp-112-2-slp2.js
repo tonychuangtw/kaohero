@@ -654,9 +654,9 @@ window.APP_EXAM_PAPERS['slp-112-2-slp2'] = {
    "type": "single",
    "q": "失智症可分為皮質型、皮質下型和混合型，下列組合何者正確？",
    "o": [
-    "皮質型：皮克氏症（Pick's disease） ；皮質下型：愛滋病失智綜合症（AIDS dementia complex） ；混合型：血管型失智症（vascular dementia）",
-    "皮質型：阿茲海默症（Alzheimer's disease） ；皮質下型：血管型失智症（vascular dementia）；混合型：亨丁頓氏症（Huntington's disease）",
-    "皮質型：路易氏體失智症（Lewy body dementia） ；皮質下型：亨丁頓氏症；混合型：皮克氏症",
+    "皮質型：皮克氏症（Pick's disease）；皮質下型：愛滋病失智綜合症（AIDS dementia complex）；混合型：血管型失智症（vascular dementia）",
+    "皮質型：阿茲海默症（Alzheimer's disease）；皮質下型：血管型失智症（vascular dementia）；混合型：亨丁頓氏症（Huntington's disease）",
+    "皮質型：路易氏體失智症（Lewy body dementia）；皮質下型：亨丁頓氏症；混合型：皮克氏症",
     "皮質型：阿茲海默症；皮質下型：路易氏體失智症；混合型：愛滋病失智綜合症"
    ],
    "a": 0,

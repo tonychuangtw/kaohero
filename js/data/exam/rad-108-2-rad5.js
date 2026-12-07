@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['rad-108-2-rad5'] = {
    "type": "single",
    "q": "下列何者最適合用於電子射束之深度劑量量測？",
    "o": [
-    "法默式游離腔（Farmer-type ionization chamber ）",
+    "法默式游離腔（Farmer-type ionization chamber）",
     "平行板游離腔（parallel-plate ionization chamber）",
     "熱發光劑量計（TLD）",
     "熱卡計（calorimeter）"

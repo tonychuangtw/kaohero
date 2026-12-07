@@ -986,7 +986,7 @@ window.APP_EXAM_PAPERS['pt-103-2-pt6'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為自閉症候群（autism spectrum disorders ）兒童的特色？",
+   "q": "下列何者為自閉症候群（autism spectrum disorders）兒童的特色？",
    "o": [
     "身材短小",
     "動作發展速度和正常發展同儕一樣",

@@ -192,7 +192,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt1'] = {
     "左頭臂動脈（left brachiocephalic trunk）、右頭臂動脈（right brachiocephalic trunk）、左鎖骨下動脈（left subclavian artery）",
     "左頭臂動脈（left brachiocephalic trunk）、動脈導管（ductus arteriosus）、左鎖骨下動脈（left subclavian artery）",
     "右冠狀動脈（right coronary artery）、左冠狀動脈（left coronary artery）、左總頸動脈（left common carotid artery）",
-    "左總頸動脈（left common carotid artery） 、頭臂動脈（brachiocephalic trunk）、左鎖骨下動脈（left subclavian artery）"
+    "左總頸動脈（left common carotid artery）、頭臂動脈（brachiocephalic trunk）、左鎖骨下動脈（left subclavian artery）"
    ],
    "a": 3,
    "exp": "✅ (D) 主動脈弓（aortic arch）由右至左的直接分支為頭臂動脈幹（brachiocephalic trunk）、左總頸動脈、左鎖骨下動脈。\n❌ (A) 左頭臂動脈不存在，頭臂動脈僅右側一條。\n❌ (B) 動脈導管（ductus arteriosus）為胎兒構造，非成人主動脈弓分支。\n❌ (C) 冠狀動脈起源於主動脈根，非主動脈弓分支。\n📚 出處：Gray's Anatomy for Students，主動脈弓分支"

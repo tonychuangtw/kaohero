@@ -754,7 +754,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt1'] = {
    "type": "single",
    "q": "下列那一種線蟲（nematodes）的幼蟲，可寄生於人體腦膜的血管中，引起嗜伊紅性腦膜炎（eosinophilic meningitis）？",
    "o": [
-    "廣東血線蟲（ Angiostrongylus cantonensis）",
+    "廣東血線蟲（Angiostrongylus cantonensis）",
     "班氏血絲蟲（Wuchereria bancrofti）",
     "旋毛蟲（Trichinella spiralis）",
     "糞線蟲（Strongyloides stercoralis）"

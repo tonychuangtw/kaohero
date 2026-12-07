@@ -22,7 +22,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp6'] = {
    "q": "針對中耳的聲音轉換（the middle ear transformer）機能，下列何者具有最大的轉換功能？",
    "o": [
     "聽小骨鍊的槓桿效應（lever action of the ossicular chain）",
-    "耳膜與卵圓窗的面積比增益（area advantage ）",
+    "耳膜與卵圓窗的面積比增益（area advantage）",
     "鼓膜的曲面效應（curved membrane buckling effect）",
     "聽反射（acoustic reflex）"
    ],
@@ -157,7 +157,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp6'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "何美是一位中年女性，目前在一家貿易公司擔任會計工作，然最近一場意外使她成為感音神經型聽力損失者， 請問聽力師在為她選配助聽輔具時主要應考量下列那些因素？①性別 ②工作型態③精細動作能力 ④聽力損失程度 ⑤個人喜好",
+   "q": "何美是一位中年女性，目前在一家貿易公司擔任會計工作，然最近一場意外使她成為感音神經型聽力損失者，請問聽力師在為她選配助聽輔具時主要應考量下列那些因素？①性別 ②工作型態③精細動作能力 ④聽力損失程度 ⑤個人喜好",
    "o": [
     "②③④⑤",
     "①③④⑤",

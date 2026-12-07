@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt4'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "使用機械通氣時，要提高氧合可以：①增加吸氣暫止時間（ inspiratory pause） ②調高PEEP ③縮短Ti ④增加吸氣流量",
+   "q": "使用機械通氣時，要提高氧合可以：①增加吸氣暫止時間（inspiratory pause） ②調高PEEP ③縮短Ti ④增加吸氣流量",
    "o": [
     "①②",
     "③④",

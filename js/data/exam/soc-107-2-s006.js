@@ -267,7 +267,7 @@ window.APP_EXAM_PAPERS['soc-107-2-s006'] = {
     "俗民方法論（ethnomethodology）",
     "自然論（naturalism）",
     "紮根理論（grounded theory）",
-    "建制民族誌（ institutional ethnography）"
+    "建制民族誌（institutional ethnography）"
    ],
    "a": 3,
    "exp": "✅ (D) 建制民族誌（D. Smith）從個人日常經驗出發，追溯形塑這些經驗的制度、文本與權力關係，連結微觀與巨觀。\n❌ (A) 俗民方法論關注人們如何在日常互動中建構社會秩序，聚焦微觀互動規則。\n❌ (B) 自然論強調在自然情境中觀察與描述現象原貌。\n❌ (C) 紮根理論重在從資料歸納建立理論，不特別以制度連結為核心。\n📚 出處：Rubin & Babbie《社會工作研究方法》質性研究範型章：建制民族誌"

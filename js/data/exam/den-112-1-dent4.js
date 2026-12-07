@@ -752,7 +752,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent4'] = {
    "type": "single",
    "q": "關於顳顎關節黏連所造成的孩童下顎骨直枝垂直高度不足，考慮顎骨發育尚未完全，下列手術治療何者最理想？",
    "o": [
-    "口內裝置之骨延長術（distraction osteogenesis ）",
+    "口內裝置之骨延長術（distraction osteogenesis）",
     "口外裝置之骨延長術（distraction osteogenesis）",
     "口內進行肋軟骨骨移植（costochondral graft）",
     "口外進行肋軟骨骨移植（costochondral graft）"

@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列何種疾病不是經由埃及斑蚊（ Aedes aegypti）傳播？",
+   "q": "下列何種疾病不是經由埃及斑蚊（Aedes aegypti）傳播？",
    "o": [
     "西尼羅河熱症（West Nile fever）",
     "屈公病（Chikungunya）",
@@ -959,7 +959,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt4'] = {
    "type": "single",
    "q": "有關野生株小兒麻痺病毒的敘述，下列何者最不合適？",
    "o": [
-    "屬於微小RNA病毒科（ Picornaviridae）",
+    "屬於微小RNA病毒科（Picornaviridae）",
     "感染後若造成poliomyelitis，致死率可到2～5％",
     "感染多年後仍有可能發生後小兒麻痺症狀（post-polio syndrome）",
     "在大多數國家仍可發現野生株小兒麻痺病毒"
@@ -1015,7 +1015,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt4'] = {
    "type": "single",
    "q": "有關呼吸道融合病毒（respiratory syncytial virus）之敘述，下列何者錯誤？",
    "o": [
-    "屬於肺病毒科（ Pneumoviridae）的一員",
+    "屬於肺病毒科（Pneumoviridae）的一員",
     "具套膜，單股正向RNA基因體之病毒",
     "可在HEp-2細胞中生長",
     "病毒F蛋白質（F protein）可用於疫苗之製作"
@@ -1114,7 +1114,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt4'] = {
    "q": "有關腸病毒D68型的敘述，下列何者較為適當？",
    "o": [
     "可用70％酒精去活化",
-    "屬於小RNA病毒科（ Picornaviridae）",
+    "屬於小RNA病毒科（Picornaviridae）",
     "病毒顆粒具有外套膜",
     "病毒RNA在細胞核中複製"
    ],

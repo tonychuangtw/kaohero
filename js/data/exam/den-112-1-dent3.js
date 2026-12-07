@@ -809,7 +809,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent3'] = {
    "type": "single",
    "q": "關於dental biofilms中微生物組成的敘述，下列何者正確？",
    "o": [
-    "在牙齒的咬合面裂溝中，較多的細菌為葡萄球菌（staphylococci ）",
+    "在牙齒的咬合面裂溝中，較多的細菌為葡萄球菌（staphylococci）",
     "在牙齒與牙齒之鄰接面（approximal surface）存在較多嗜氣細菌（aerobic species）",
     "微生物組成不受到唾液分泌、食物及刷牙的影響",
     "在牙齦溝中（gingival crevice）因為low Eh（oxidation-reduction potential）所以存在大量厭氣細菌（anaerobic species）"

@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent4'] = {
    "type": "single",
    "q": "關於前庭區腫裂齦瘤（epulis fissuratum）的敘述，下列何者錯誤？",
    "o": [
-    "如果增生的軟組織較初期時，可以把假牙過度接觸的地方修掉，用軟底墊（soft liner）治療， 增生的軟組織會自行消除",
+    "如果增生的軟組織較初期時，可以把假牙過度接觸的地方修掉，用軟底墊（soft liner）治療，增生的軟組織會自行消除",
     "大量的發炎性纖維組織，可切除後並做繼生上皮形成（secondary epithelialization），因為初級閉合（primary closure）可能導致前庭（vestibule）消失",
     "手術後戴上暫時性的假牙或手術固定裝置（splint）持續 5～7 天",
     "只發生在全口無牙的病人"
@@ -809,7 +809,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent4'] = {
    "type": "single",
    "q": "X 光管中 filter 構造是用來阻隔低能量的光子，其成分是？",
    "o": [
-    "銅（copper ）",
+    "銅（copper）",
     "鎢（tungsten）",
     "鋁（aluminum）",
     "鉛（lead）"

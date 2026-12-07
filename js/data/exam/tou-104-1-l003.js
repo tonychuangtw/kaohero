@@ -316,7 +316,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l003'] = {
    "q": "美國「獨立宣言」的主要起草者是：",
    "o": [
     "傑佛遜（Thomas Jefferson）",
-    "林肯（Abraham Lincoln ）",
+    "林肯（Abraham Lincoln）",
     "華盛頓（George Washington）",
     "漢彌爾頓（Alexander Hamilton）"
    ],

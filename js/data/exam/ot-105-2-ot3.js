@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['ot-105-2-ot3'] = {
    "type": "single",
    "q": "下列為中風後所常用的評估工具，何項屬於以個案為焦點（client-centered）的評估？",
    "o": [
-    "巴氏量表（Barthel Index ）",
+    "巴氏量表（Barthel Index）",
     "芙蘭切日常生活活動量表（Frenchay Activities Index）",
     "Arnadottir職能治療日常生活活動神經行為評估表（Arnadottir OT-ADL Neurobehavioral Evaluation）",
     "加拿大職能表現量表（Canadian Occupational Performance Measure）"

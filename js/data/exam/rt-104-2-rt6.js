@@ -261,7 +261,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt6'] = {
    "o": [
     "anti-IgE antibody 單獨使用治療氣喘效果極佳",
     "極少數病例產生過敏反應（anaphylaxis）",
-    "主要抑制 IgE 與其受體之結合（IgE receptor-binding ）",
+    "主要抑制 IgE 與其受體之結合（IgE receptor-binding）",
     "可抑制肥大細胞顆粒散出（degranulation）"
    ],
    "a": 0,

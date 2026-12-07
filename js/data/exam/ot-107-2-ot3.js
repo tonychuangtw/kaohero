@@ -289,7 +289,7 @@ window.APP_EXAM_PAPERS['ot-107-2-ot3'] = {
    "o": [
     "手眼協調障礙（eye-hand coordination disorder）",
     "意動型失用症（ideomotor apraxia）",
-    "意念型失用症（ideational apraxia ）",
+    "意念型失用症（ideational apraxia）",
     "模仿型失用症（imitation apraxia）"
    ],
    "a": 2,

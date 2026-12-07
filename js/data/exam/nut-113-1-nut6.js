@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['nut-113-1-nut6'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "變形桿菌（ Proteus）會產生下列何種化合物造成蛋的黑變？",
+   "q": "變形桿菌（Proteus）會產生下列何種化合物造成蛋的黑變？",
    "o": [
     "過氧化氫",
     "二氧化碳",
@@ -203,9 +203,9 @@ window.APP_EXAM_PAPERS['nut-113-1-nut6'] = {
    "type": "single",
    "q": "真空包裝可能增加下列何種微生物毒素危害的風險？",
    "o": [
-    "肉毒桿菌（ Clostridium botulinum）毒素中毒",
+    "肉毒桿菌（Clostridium botulinum）毒素中毒",
     "黃麴毒素（aflatoxin）中毒",
-    "仙人掌桿菌（ Bacillus cereus）毒素中毒",
+    "仙人掌桿菌（Bacillus cereus）毒素中毒",
     "赭麴毒素（ochratoxin）中毒"
    ],
    "a": 0,
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['nut-113-1-nut6'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "某公司擬向衛生福利部食品藥物管理署申請牡丹（ Paeonia suffruticosa）之花蕊做為食品原料，則該公司應檢具之資料：",
+   "q": "某公司擬向衛生福利部食品藥物管理署申請牡丹（Paeonia suffruticosa）之花蕊做為食品原料，則該公司應檢具之資料：",
    "o": [
     "基因毒性試驗、90天餵食毒性試驗、致畸試驗",
     "基因毒性試驗、28天餵食毒性試驗、繁殖試驗",

@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "有關123I-IMP的敘述，下列何者錯誤？",
+   "q": "有關¹²³I-IMP的敘述，下列何者錯誤？",
    "o": [
     "臨床用途與⁹⁹ᵐTc-ECD相似",
     "為無載體（carrier-free）製劑",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "有關32P-sodium orthophosphate的敘述，下列何者錯誤？",
+   "q": "有關³²P-sodium orthophosphate的敘述，下列何者錯誤？",
    "o": [
     "可用於治療紅血球增多症（polycythemia vera）",
     "用於骨痛抑制會有嚴重的骨髓抑制副作用",
@@ -49,10 +49,10 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "type": "single",
    "q": "核醫檢查發現心肌某區域只有在靜止（rest）狀態下呈現正常血流灌注，壓力（stress）狀態下呈現低血流灌注。下列何種放射藥物在該區域攝取會增加？",
    "o": [
-    "201Tl-TlCl",
-    "99mTc-pyrophosphate",
-    "18F-FDG",
-    "13N-ammonia"
+    "²⁰¹Tl-TlCl",
+    "⁹⁹ᵐTc-pyrophosphate",
+    "¹⁸F-FDG",
+    "¹³N-ammonia"
    ],
    "a": 2,
    "exp": "✅ (C) 負荷時灌注下降、休息時恢復，符合可逆性缺血。存活心肌在缺血後可增加葡萄糖利用，使 ¹⁸F-FDG 攝取增加。\n❌ (A) ²⁰¹Tl 反映灌注及細胞存活性，負荷缺血區的初始相對攝取下降。\n❌ (B) ⁹⁹ᵐTc-焦磷酸鹽可聚集於壞死心肌的鈣沉積處，單純可逆性缺血不具此特徵。\n❌ (D) ¹³N-氨是灌注示蹤劑，顯示的是缺血區相對血流不足。\n📚 出處：心肌灌注與缺血後葡萄糖代謝。[運動誘發缺血的 FDG 研究](https://pubmed.ncbi.nlm.nih.gov/3486725/)"
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "比較99mTc-HMPAO與99mTc-ECD，下列敘述何者正確？",
+   "q": "比較⁹⁹ᵐTc-HMPAO與⁹⁹ᵐTc-ECD，下列敘述何者正確？",
    "o": [
     "龍膽酸（gentisic acid）可以改善⁹⁹ᵐTc-HMPAO放射化學不穩定性",
     "人腦內的酵素可以將⁹⁹ᵐTc-ECD轉變成極性分子",
@@ -102,7 +102,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-HMPAO具有下列何種特性，因此可以穿透血腦障壁（blood-brain barrier）？",
+   "q": "⁹⁹ᵐTc-HMPAO具有下列何種特性，因此可以穿透血腦障壁（blood-brain barrier）？",
    "o": [
     "水溶性佳，易溶於血漿中",
     "電中性，親脂性",
@@ -145,10 +145,10 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "type": "single",
    "q": "下列何種放射藥物適用於神經母細胞瘤（neuroblastoma）的治療？",
    "o": [
-    "131I-MIBG",
-    "32P-orthophosphate",
-    "153Sm-EDTMP",
-    "89Sr-SrCl₂"
+    "¹³¹I-MIBG",
+    "³²P-orthophosphate",
+    "¹⁵³Sm-EDTMP",
+    "⁸⁹Sr-SrCl₂"
    ],
    "a": 0,
    "fig": "img/q/109100_309_66_10.webp",
@@ -172,7 +172,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "有關67Ga放射核種的敘述，下列何者錯誤？",
+   "q": "有關⁶⁷Ga放射核種的敘述，下列何者錯誤？",
    "o": [
     "核種產生器（generator）之產物",
     "以質子撞擊鋅靶產生之產物",
@@ -188,10 +188,10 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "type": "single",
    "q": "鉈-201-氯化亞鉈（²⁰¹Tl-TlCl）被心肌攝取的機制與下列何種放射藥物相似？",
    "o": [
-    "99mTc-sestamibi",
-    "99mTc-tetrofosmin",
-    "82Rb-RbCl",
-    "13N-ammonia"
+    "⁹⁹ᵐTc-sestamibi",
+    "⁹⁹ᵐTc-tetrofosmin",
+    "⁸²Rb-RbCl",
+    "¹³N-ammonia"
    ],
    "a": 2,
    "exp": "✅ (C) Tl⁺ 與 Rb⁺ 都能模擬 K⁺，經鈉鉀幫浦進入存活心肌細胞，因此攝取機制最相近。\n❌ (A) Sestamibi 是親脂性陽離子，主要依細胞膜與粒線體膜電位聚集。\n❌ (B) Tetrofosmin 也是親脂性陽離子，其攝取受膜電位影響。\n❌ (D) ¹³N-氨進入心肌後，可經麩醯胺合成途徑滯留，機制與鉀離子轉運不同。\n📚 出處：心肌灌注示蹤劑的鉀類似物、膜電位與代謝滯留機制。"
@@ -274,7 +274,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "o": [
     "與女性比較，男性較常在左心室心肌前壁發生衰減假影（attenuation artifact）",
     "與男性比較，女性較常在左心室心肌下壁發生衰減假影（attenuation artifact）",
-    "使用201Tl-TlCl進行心肌灌注檢查通常比起使用99mTc-sestamibi較不會有衰減假影的問題",
+    "使用²⁰¹Tl-TlCl進行心肌灌注檢查通常比起使用⁹⁹ᵐTc-sestamibi較不會有衰減假影的問題",
     "病人以趴著（prone）的姿勢造影比起以平躺（supine）的姿勢造影較會減少橫膈衰減（diaphragmatic attenuation）"
    ],
    "a": 3,
@@ -301,9 +301,9 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "type": "single",
    "q": "進行下列核醫檢查何者需在檢查前先禁食？",
    "o": [
-    "131I-MIBG scan",
+    "¹³¹I-MIBG scan",
     "心肌灌注掃描（myocardial perfusion scan）",
-    "67Ga-citrate scan",
+    "⁶⁷Ga-citrate scan",
     "腦部灌注掃描（cerebral perfusion scan）"
    ],
    "a": 1,
@@ -329,10 +329,10 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "type": "single",
    "q": "若要於癲癇的發作期（ictal state）以核子醫學檢查來定位病灶所在的部位，下列何者為較適合的檢查項目？",
    "o": [
-    "18FDG-PET",
-    "99mTc-ECD SPECT",
-    "99mTc-TRODAT-1 SPECT",
-    "11C-choline PET"
+    "¹⁸FDG-PET",
+    "⁹⁹ᵐTc-ECD SPECT",
+    "⁹⁹ᵐTc-TRODAT-1 SPECT",
+    "¹¹C-choline PET"
    ],
    "a": 1,
    "exp": "✅ (B) 癲癇發作時儘早注射 ⁹⁹ᵐTc-ECD，可保留注射當下的腦灌注分布，稍後以 SPECT 尋找局部高灌注區。\n❌ (A) FDG 攝取橫跨較長時間，常用於發作間期尋找低代謝區，較難捕捉短暫發作。\n❌ (C) TRODAT-1 顯示紋狀體多巴胺轉運體分布。\n❌ (D) ¹¹C-choline 反映膽鹼代謝，主要應用於腫瘤造影。\n📚 出處：癲癇定位的發作期腦灌注 SPECT 與發作間期 FDG-PET。"
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "123I-MIBG與下列何種物質結構相似？",
+   "q": "¹²³I-MIBG與下列何種物質結構相似？",
    "o": [
     "正腎上腺素（norepinephrine）",
     "體抑素（somatostatin）",
@@ -415,7 +415,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "o": [
     "正常乳房腺體組織呈現輕度到中度¹⁸F-FDG攝取，偶爾出現不均勻的情形",
     "乳房的良性病變是不會出現¹⁸F-FDG的攝取",
-    "乳頭18F-FDG的攝取較乳房腺體為高，呈對稱性",
+    "乳頭¹⁸F-FDG的攝取較乳房腺體為高，呈對稱性",
     "對於正在泌乳的授乳者，乳房可呈現高度均勻¹⁸F-FDG的攝取，也可能有局部較高¹⁸F-FDG不均勻的攝取"
    ],
    "a": 1,
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "如圖99mTc-methylene diphosphonate（99mTc-MDP）骨骼造影影像胸椎有一截同位素活性減少，下列何者為最可能的原因？",
+   "q": "如圖⁹⁹ᵐTc-methylene diphosphonate（⁹⁹ᵐTc-MDP）骨骼造影影像胸椎有一截同位素活性減少，下列何者為最可能的原因？",
    "o": [
     "脊柱側彎",
     "放射治療",
@@ -442,10 +442,10 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "type": "single",
    "q": "下列何者最適合用來診斷乳癌 ？",
    "o": [
-    "67Ga-citrate",
-    "99mTc-exametazime（Ceretec）",
-    "99mTc-sestamibi",
-    "123I-MIBG"
+    "⁶⁷Ga-citrate",
+    "⁹⁹ᵐTc-exametazime（Ceretec）",
+    "⁹⁹ᵐTc-sestamibi",
+    "¹²³I-MIBG"
    ],
    "a": 2,
    "exp": "✅ (C) ⁹⁹ᵐTc-sestamibi 可在部分乳癌細胞的粒線體聚集，是選項中適用於輔助評估乳房病灶的造影劑。\n❌ (A) ⁶⁷Ga-citrate 可用於部分腫瘤與發炎造影，乳房病灶鑑別用途有限。\n❌ (B) Exametazime 即 HMPAO，常用於腦灌注造影或標誌白血球。\n❌ (D) MIBG 主要顯示具有正腎上腺素攝取機制的神經內分泌組織。\n📚 出處：分子乳房造影的 ⁹⁹ᵐTc-sestamibi 攝取機制與適應症。"
@@ -454,7 +454,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "有關18F-FDG造影可能發生偽陰性的判讀結果，下列何者錯誤？",
+   "q": "有關¹⁸F-FDG造影可能發生偽陰性的判讀結果，下列何者錯誤？",
    "o": [
     "病灶的體積太小",
     "病灶局部壞死",
@@ -470,10 +470,10 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "type": "single",
    "q": "下列何者最可能是利用腫瘤脂質合成（lipid synthesis）特性的腫瘤造影劑？",
    "o": [
-    "11C-acetate",
-    "18F-FET",
-    "18F-FDOPA",
-    "11C-methionine"
+    "¹¹C-acetate",
+    "¹⁸F-FET",
+    "¹⁸F-FDOPA",
+    "¹¹C-methionine"
    ],
    "a": 0,
    "exp": "✅ (A) ¹¹C-acetate 可轉為乙醯輔酶 A，進入脂肪酸合成途徑，因此能反映部分腫瘤增加的脂質合成。\n❌ (B) ¹⁸F-FET 是酪胺酸類似物，主要反映胺基酸轉運。\n❌ (C) ¹⁸F-FDOPA 反映胺基酸攝取及後續脫羧等途徑。\n❌ (D) ¹¹C-methionine 是標誌甲硫胺酸，反映胺基酸運輸及利用。\n📚 出處：腫瘤 PET 示蹤劑的乙酸脂質合成途徑與胺基酸轉運。"
@@ -484,10 +484,10 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "type": "single",
    "q": "下列何者是核苷（nucleoside）類似物的腫瘤造影劑？",
    "o": [
-    "18F-FET",
-    "18F-FLT",
-    "18F-FDOPA",
-    "18F-FDG"
+    "¹⁸F-FET",
+    "¹⁸F-FLT",
+    "¹⁸F-FDOPA",
+    "¹⁸F-FDG"
    ],
    "a": 1,
    "exp": "✅ (B) ¹⁸F-FLT 是胸苷類似物，保有含氮鹼基與糖的核苷結構，可用來評估細胞增生。\n❌ (A) ¹⁸F-FET 是酪胺酸衍生物，屬胺基酸類似物。\n❌ (C) ¹⁸F-FDOPA 是左旋多巴衍生物，屬芳香族胺基酸類示蹤劑。\n❌ (D) ¹⁸F-FDG 是葡萄糖類似物，用以反映葡萄糖攝取與磷酸化。\n📚 出處：腫瘤 PET 示蹤劑分類與氟胸苷的核苷結構。"
@@ -524,7 +524,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "201Tl-TlCl聚積於腫瘤，與下列何者有關？",
+   "q": "²⁰¹Tl-TlCl聚積於腫瘤，與下列何者有關？",
    "o": [
     "鈉－鉀幫浦（sodium-potassium pump）",
     "鈉／碘共載體（sodium/iodide symporter）",
@@ -636,7 +636,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "有關99mTc-sestamibi 及123I-NaI 進行減除法之副甲狀腺檢查，下列何者為必要的檢查前準備工作？",
+   "q": "有關⁹⁹ᵐTc-sestamibi 及¹²³I-NaI 進行減除法之副甲狀腺檢查，下列何者為必要的檢查前準備工作？",
    "o": [
     "空腹4～6小時",
     "停止服用影響甲狀腺攝取碘的藥物（如methimazole）",
@@ -664,7 +664,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-DTPA aerosol particles的生物半衰期約為多長？",
+   "q": "⁹⁹ᵐTc-DTPA aerosol particles的生物半衰期約為多長？",
    "o": [
     "20秒",
     "45分鐘",
@@ -678,7 +678,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "133Xe是由下列何者產生？",
+   "q": "¹³³Xe是由下列何者產生？",
    "o": [
     "迴旋加速器",
     "反應器",
@@ -694,10 +694,10 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "type": "single",
    "q": "下列何者不適宜製成氣霧化懸浮粒子（aerosol particles）進行肺換氣造影（ventilation imaging）？",
    "o": [
-    "99mTc-diethylenetriamine pentaacetic acid（⁹⁹ᵐTc-DTPA）",
-    "99mTcO₄⁻",
-    "99mTc-sulfur colloid",
-    "99mTc-MAA"
+    "⁹⁹ᵐTc-diethylenetriamine pentaacetic acid（⁹⁹ᵐTc-DTPA）",
+    "⁹⁹ᵐTcO₄⁻",
+    "⁹⁹ᵐTc-sulfur colloid",
+    "⁹⁹ᵐTc-MAA"
    ],
    "a": 3,
    "fig": "img/q/109100_309_66_49.webp",
@@ -707,7 +707,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "將99mTc-sulfur colloid腹腔內注射可用以協助腹膜透析病患診斷下列何種情況？",
+   "q": "將⁹⁹ᵐTc-sulfur colloid腹腔內注射可用以協助腹膜透析病患診斷下列何種情況？",
    "o": [
     "腎衰竭導致腎血管高血壓",
     "肝硬化導致肝門靜脈高血壓",
@@ -735,7 +735,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "利用51Cr-labeled red blood cells核醫檢查可協助診斷下列何者？",
+   "q": "利用⁵¹Cr-labeled red blood cells核醫檢查可協助診斷下列何者？",
    "o": [
     "溶血性貧血",
     "發炎",
@@ -752,7 +752,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "q": "下列有關胃排空檢查的敘述，何者錯誤？",
    "o": [
     "雞蛋加入⁹⁹ᵐTc-SC後煎熟，製成三明治當作固態造影製劑",
-    "111In-DTPA加入果汁中當作液態造影製劑",
+    "¹¹¹In-DTPA加入果汁中當作液態造影製劑",
     "固、液態製劑可同時造影",
     "吃下製劑後15分鐘，病人採坐姿於攝影機前，以動態攝影至30分鐘檢查結束"
    ],
@@ -777,7 +777,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "應用99mTc-pertechnetate進行梅克爾氏憩室（Meckel diverticulum）掃描，下列敘述何者正確？",
+   "q": "應用⁹⁹ᵐTc-pertechnetate進行梅克爾氏憩室（Meckel diverticulum）掃描，下列敘述何者正確？",
    "o": [
     "使用針孔準直儀，頸部前位進行平面攝影",
     "使用平行孔準直儀，腹部前位進行平面攝影",
@@ -860,7 +860,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "99mTc是核醫影像檢查的理想核種。下列有關⁹⁹ᵐTc的敘述何者錯誤？",
+   "q": "⁹⁹ᵐTc是核醫影像檢查的理想核種。下列有關⁹⁹ᵐTc的敘述何者錯誤？",
    "o": [
     "為純γ射線核種，因此病人接受的劑量相較粒子輻射核種低",
     "物理半衰期只有6小時，適合大多數的核醫學檢查",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-焦磷酸鹽（pyrophosphate）可診斷心肌梗塞（infarction），下列敘述何者錯誤？",
+   "q": "⁹⁹ᵐTc-焦磷酸鹽（pyrophosphate）可診斷心肌梗塞（infarction），下列敘述何者錯誤？",
    "o": [
     "專一性約100%，靈敏度約 89%。靈敏度稍低是因為小範圍的心肌梗塞較難偵測",
     "急性梗塞時是與心肌內的鈣結合",
@@ -886,7 +886,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "以111In-DTPA結合持續灌注技術（constant infusion method）測量腎絲球過濾速率。若血漿及尿液的111In-DTPA濃度分別為1,350 cpm/ml和 17,550 cpm/ml，尿流速為13 ml/min，則腎絲球的過濾速率為多少ml/min？",
+   "q": "以¹¹¹In-DTPA結合持續灌注技術（constant infusion method）測量腎絲球過濾速率。若血漿及尿液的¹¹¹In-DTPA濃度分別為1,350 cpm/ml和 17,550 cpm/ml，尿流速為13 ml/min，則腎絲球的過濾速率為多少ml/min？",
    "o": [
     "117",
     "169",
@@ -900,7 +900,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "99Mo-⁹⁹ᵐTc產生器有濕式及乾式兩種（如下圖）。下列敘述何者錯誤？",
+   "q": "⁹⁹Mo-⁹⁹ᵐTc產生器有濕式及乾式兩種（如下圖）。下列敘述何者錯誤？",
    "o": [
     "濕式的過鎝酸鹽（⁹⁹ᵐTcO₄⁻）產率較乾式高",
     "左圖為濕式，右圖為乾式",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "以131I治療甲狀腺癌時，下列何者為病人常見急性副作用（acute side effect）？",
+   "q": "以¹³¹I治療甲狀腺癌時，下列何者為病人常見急性副作用（acute side effect）？",
    "o": [
     "肺水腫",
     "噁心、嘔吐",
@@ -997,7 +997,7 @@ window.APP_EXAM_PAPERS['rad-109-2-rad6'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-MAA在肺部的生物半衰期為3小時，物理半衰期為6小時，⁹⁹ᵐTc-MAA的有效半衰期為多少小時？",
+   "q": "⁹⁹ᵐTc-MAA在肺部的生物半衰期為3小時，物理半衰期為6小時，⁹⁹ᵐTc-MAA的有效半衰期為多少小時？",
    "o": [
     "6",
     "2",

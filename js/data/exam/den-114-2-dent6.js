@@ -485,7 +485,7 @@ window.APP_EXAM_PAPERS['den-114-2-dent6'] = {
    "o": [
     "當犬齒與第一乳臼齒有鄰接面接觸（proximal contact）時，犬齒的遠心處常見齲齒發生",
     "乳犬齒遠心處窩洞修型時，常在頰舌側加上dove tail，增加固位性（retention）",
-    "上顎乳門齒鄰接面窩洞修型時，常在頰舌側加上 dove tail ，增加固位性（ retention）",
+    "上顎乳門齒鄰接面窩洞修型時，常在頰舌側加上 dove tail ，增加固位性（retention）",
     "五歲孩童的下顎乳門齒鄰接面齲齒，仍需進行窩洞修型及樹脂填補"
    ],
    "a": 3,

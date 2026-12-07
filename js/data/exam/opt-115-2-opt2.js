@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['opt-115-2-opt2'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "關於球面像差（spherical aberration） ，下列敘述何者錯誤？",
+   "q": "關於球面像差（spherical aberration），下列敘述何者錯誤？",
    "o": [
     "正球面像差指周邊光線成像相較近軸光線成像的位置更靠近後頂距（back vertex）",
     "瞳孔（pupillary）越小，其球面像差越小",

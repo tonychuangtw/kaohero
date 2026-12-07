@@ -112,10 +112,10 @@ window.APP_EXAM_PAPERS['psy-109-2-psya001'] = {
    "type": "single",
    "q": "有關痕跡制約（trace conditioning）的敘述，下列何者正確？",
    "o": [
-    "先呈現非制約刺激（unconditioned stimulus） ，再呈現制約刺激（conditioned stimulus）",
+    "先呈現非制約刺激（unconditioned stimulus），再呈現制約刺激（conditioned stimulus）",
     "痕跡制約的學習速度很快，只需要配對一次就能學會",
     "味覺嫌惡制約（taste aversive conditioning）也可視為一種痕跡制約",
-    "相同之非制約刺激（unconditioned stimulus） ，在痕跡制約與延遲制約（delay conditioning）中會誘發出完全不同的制約反應（conditioned response）"
+    "相同之非制約刺激（unconditioned stimulus），在痕跡制約與延遲制約（delay conditioning）中會誘發出完全不同的制約反應（conditioned response）"
    ],
    "a": 2
   },
@@ -123,7 +123,7 @@ window.APP_EXAM_PAPERS['psy-109-2-psya001'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "在人類的聽覺裡，主要可知覺的頻率範圍為20～20000赫茲（Hz） ，個體對下列那一個頻段的敏感度最高？",
+   "q": "在人類的聽覺裡，主要可知覺的頻率範圍為20～20000赫茲（Hz），個體對下列那一個頻段的敏感度最高？",
    "o": [
     "100赫茲（Hz）",
     "1000赫茲（Hz）",
@@ -219,7 +219,7 @@ window.APP_EXAM_PAPERS['psy-109-2-psya001'] = {
     "感覺記憶（sensory memory）以視覺圖像記憶作為唯一的收錄形式",
     "視覺圖像記憶的特色是十分生動鮮明的，正如照相式記憶（photographic memory）",
     "以全部報告程序（whole-report procedure）來進行研究，無法真正探測視覺圖像記憶的容量，其一原因是因為視覺圖像記憶消逝的很快",
-    "Sperling發展部分報告程序（partial-report procedure） ，以高、中、低音提示受試者需報告第一、第二或第三行刺激，結果發現只要聲音提示出現的延宕時間是在一秒鐘之內，參與者都可報告出全部刺激"
+    "Sperling發展部分報告程序（partial-report procedure），以高、中、低音提示受試者需報告第一、第二或第三行刺激，結果發現只要聲音提示出現的延宕時間是在一秒鐘之內，參與者都可報告出全部刺激"
    ],
    "a": 2
   },
@@ -387,7 +387,7 @@ window.APP_EXAM_PAPERS['psy-109-2-psya001'] = {
    "o": [
     "受到現象學（phenomenology）的影響，強調個體客觀真實性（objective view of reality）的重要性",
     "強調個體都具有追求自我實現（self-actualization）的動機",
-    "強調唯有給予無條件的正向關懷（unconditional positive regard） ，個體才能真正肯定自己的價值",
+    "強調唯有給予無條件的正向關懷（unconditional positive regard），個體才能真正肯定自己的價值",
     "相關研究多半藉助Q分類法（Q-sort）來了解個體真實我和理想我之間的差異"
    ],
    "a": 0

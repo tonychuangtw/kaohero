@@ -50,7 +50,7 @@ window.APP_EXAM_PAPERS['rad-106-1-rad6'] = {
    "q": "在無載體狀態下，下列何者之比放射活度（specific activity，單位 Ci/mg）最低？",
    "o": [
     "⁶⁷Ga",
-    "123I",
+    "¹²³I",
     "²⁰¹Tl",
     "⁸²Rb"
    ],
@@ -61,9 +61,9 @@ window.APP_EXAM_PAPERS['rad-106-1-rad6'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "123I-MIBG製劑檢測出微量125I-MIBG，下列敘述何者正確？",
+   "q": "¹²³I-MIBG製劑檢測出微量¹²⁵I-MIBG，下列敘述何者正確？",
    "o": [
-    "125I-MIBG為123I-MIBG之放射化學不純物",
+    "¹²⁵I-MIBG為¹²³I-MIBG之放射化學不純物",
     "可以用HPLC檢測",
     "可以用加馬能譜分析檢測",
     "無法以物理半衰期檢定鑑別"
@@ -119,10 +119,10 @@ window.APP_EXAM_PAPERS['rad-106-1-rad6'] = {
    "type": "single",
    "q": "下列何種放射性同位素所標誌的化合物其同位素效應（isotope effect）最為明顯？",
    "o": [
-    "11C",
-    "125I",
+    "¹¹C",
+    "¹²⁵I",
     "³H",
-    "18F"
+    "¹⁸F"
    ],
    "a": 2,
    "exp": "✅ (C) 氚（³H）的質量約為普通氫的三倍。若反應涉及 C–H 鍵斷裂，改成 C–³H 後，反應速率可明顯改變。\n❌ (A) ¹¹C 與常見的 ¹²C 相對質量差約 8%，小於氫與氚。\n❌ (B) ¹²⁵I 與穩定的 ¹²⁷I 質量接近，同位素效應較小。\n❌ (D) ¹⁸F 與穩定的 ¹⁹F 僅差一個質量單位，相對差異也較小。\n📚 出處：放射藥物化學「動力學同位素效應與氚標誌」"
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['rad-106-1-rad6'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "18F-FDG放射藥物製備完成後，最適合採用下列何種方法進行滅菌處理？",
+   "q": "¹⁸F-FDG放射藥物製備完成後，最適合採用下列何種方法進行滅菌處理？",
    "o": [
     "高溫高壓蒸氣滅菌",
     "乾熱滅菌",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['rad-106-1-rad6'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-HMPAO常用於何種造影？",
+   "q": "⁹⁹ᵐTc-HMPAO常用於何種造影？",
    "o": [
     "腫瘤灌注造影",
     "腦灌注造影",
@@ -522,7 +522,7 @@ window.APP_EXAM_PAPERS['rad-106-1-rad6'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-sestamibi積聚於腫瘤，與下列何者有關？",
+   "q": "⁹⁹ᵐTc-sestamibi積聚於腫瘤，與下列何者有關？",
    "o": [
     "鈉－鉀幫浦（sodium-potassium pump）",
     "鈉／碘共載體（sodium/iodide symporter）",
@@ -536,7 +536,7 @@ window.APP_EXAM_PAPERS['rad-106-1-rad6'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-MAG3腎臟功能造影前準備事項，下列敘述何者正確？",
+   "q": "⁹⁹ᵐTc-MAG3腎臟功能造影前準備事項，下列敘述何者正確？",
    "o": [
     "造影前至少禁食4小時",
     "造影前需喝水",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['rad-106-1-rad6'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "133Xe肺通氣造影共收錄三部分影像，下列何者不包括在內？",
+   "q": "¹³³Xe肺通氣造影共收錄三部分影像，下列何者不包括在內？",
    "o": [
     "單一次吸入相（single-breath）",
     "呼出相（washout）",
@@ -956,10 +956,10 @@ window.APP_EXAM_PAPERS['rad-106-1-rad6'] = {
    "type": "single",
    "q": "以meta-iodobenzylguanidine（MIBG）作為無法切除之轉移嗜鉻細胞瘤（metastatic pheochromocytoma）標靶治療時，可標誌下列何種放射同位素？",
    "o": [
-    "123I",
-    "124I",
-    "125I",
-    "131I"
+    "¹²³I",
+    "¹²⁴I",
+    "¹²⁵I",
+    "¹³¹I"
    ],
    "a": 3,
    "exp": "✅ (D) ¹³¹I-MIBG 可被保有正腎上腺素轉運體的嗜鉻細胞瘤攝取。¹³¹I 放出的 β⁻ 粒子可在病灶內提供治療劑量。\n❌ (A) ¹²³I-MIBG 主要以 γ 光子進行診斷及評估病灶攝取。\n❌ (B) ¹²⁴I 是正子核種，標記 MIBG 後主要用於 PET 造影或劑量評估。\n❌ (C) ¹²⁵I 主要經電子捕獲衰變，其短程電子特性不同於常規 ¹³¹I-MIBG 治療。\n📚 出處：核種治療「¹³¹I-MIBG 治療攝取陽性的轉移性嗜鉻細胞瘤」"

@@ -192,7 +192,7 @@ window.APP_EXAM_PAPERS['pt-108-2-pt6'] = {
    "q": "有關人類血漿「脂蛋白（lipoprotein）」的敘述，下列何者錯誤？",
    "o": [
     "脂質（lipid）加上表面蛋白（apolipoprotein）合稱脂蛋白",
-    "脂蛋白種類，包含乳糜蛋白（chylomicron）、極低密度脂蛋白（very low density lipoprotein）、中密度脂蛋白（intermediate density lipoprotein）、低密度脂蛋白（low density lipoprotein）以及高密度脂蛋白膽固醇（high density lipoprotein ）",
+    "脂蛋白種類，包含乳糜蛋白（chylomicron）、極低密度脂蛋白（very low density lipoprotein）、中密度脂蛋白（intermediate density lipoprotein）、低密度脂蛋白（low density lipoprotein）以及高密度脂蛋白膽固醇（high density lipoprotein）",
     "乳糜蛋白與極低密度脂蛋白，富含三酸甘油酯（triglyceride）為其特徵",
     "高密度脂蛋白為小比重之大粒子（直徑大、比重小）"
    ],

@@ -218,9 +218,9 @@ window.APP_EXAM_PAPERS['doc-107-1-med4'] = {
    "type": "single",
    "q": "新生兒出生時身高體重及頭圍正常，7天大時發燒，鞏膜呈現黃色，肝脾腫大，聽力檢查異常，最有可能是下列何種感染？",
    "o": [
-    "單純性疱疹（herpes simplex virus ）",
+    "單純性疱疹（herpes simplex virus）",
     "先天性梅毒（congenital syphilis）",
-    "Ｂ型肝炎（hepatitis B virus ）",
+    "Ｂ型肝炎（hepatitis B virus）",
     "先天性巨細胞病毒（congenital cytomegalovirus）"
    ],
    "a": 3,
@@ -230,7 +230,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med4'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "6週大男嬰，從1週前吐奶的情況，突然越吐越厲害，最近幾乎每一餐喝完奶半小時內很快就吐光，吐出的內容物為沒有黃綠色，體重也沒有增加反而減少，住院後若抽血檢驗動脈血氣體分析（arterial blood gas analysis） ，最有可能會呈現下列那種結果？",
+   "q": "6週大男嬰，從1週前吐奶的情況，突然越吐越厲害，最近幾乎每一餐喝完奶半小時內很快就吐光，吐出的內容物為沒有黃綠色，體重也沒有增加反而減少，住院後若抽血檢驗動脈血氣體分析（arterial blood gas analysis），最有可能會呈現下列那種結果？",
    "o": [
     "代謝性鹼中毒（metabolic alkalosis）",
     "代謝性酸中毒（metabolic acidosis）",

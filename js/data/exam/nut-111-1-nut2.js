@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['nut-111-1-nut2'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "胰島素敏感的葡萄糖載體 4（glucose transporter 4, GLUT4） ，與下列何者之葡萄糖運輸代謝及利用有關？",
+   "q": "胰島素敏感的葡萄糖載體 4（glucose transporter 4, GLUT4），與下列何者之葡萄糖運輸代謝及利用有關？",
    "o": [
     "腦部、白血球",
     "肝臟、腎臟",

@@ -783,7 +783,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot3'] = {
     "格巴二氏症候群（Guillain-Barré syndrome）",
     "阿茲海默氏症（Alzheimer's disease）",
     "多發性硬化症（multiple sclerosis）",
-    "肌萎縮性側索硬化症（amyotrophic lateral sclerosis ）"
+    "肌萎縮性側索硬化症（amyotrophic lateral sclerosis）"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：阿茲海默氏症主要表現為認知功能退化，疲勞並非其主要症狀。\n❌ (A) 格巴二氏症候群因急性去髓鞘與肌肉無力，疲勞是常見主訴。\n❌ (C) 多發性硬化症為典型慢性疲勞（MS fatigue）之一。\n❌ (D) 肌萎縮性側索硬化症因運動神經元退化，肌肉易疲勞無力為主要徵狀。\n📚 出處：神經退化性疾病主要症狀辨識（疲勞為 MS、GBS、ALS 之重要表現）；職能治療生理障礙章節"
@@ -848,7 +848,7 @@ window.APP_EXAM_PAPERS['ot-104-2-ot3'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "吳太太因火災造成前胸及腹處及右手全部燒傷，入院診斷為三度燒傷，依九法則（rules ofnines ）估計其燒傷面積占多少百分比？",
+   "q": "吳太太因火災造成前胸及腹處及右手全部燒傷，入院診斷為三度燒傷，依九法則（rules ofnines）估計其燒傷面積占多少百分比？",
    "o": [
     "9",
     "18",

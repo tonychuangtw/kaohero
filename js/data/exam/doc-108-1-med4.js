@@ -1067,7 +1067,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med4'] = {
    "o": [
     "睡眠驚恐症（sleep terror）常發生於睡眠的後半夜",
     "夢遊（sleepwalking）主要發生於快速動眼期（REM period）",
-    "夢魘（噩夢，nightmare）主要發生於非快速動眼期（NREM ）",
+    "夢魘（噩夢，nightmare）主要發生於非快速動眼期（NREM）",
     "睡眠驚恐症（sleep terror）常發生於非快速動眼期的深睡期（deep NREM sleep）"
    ],
    "a": 3,

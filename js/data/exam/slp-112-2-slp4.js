@@ -38,7 +38,7 @@ window.APP_EXAM_PAPERS['slp-112-2-slp4'] = {
     "此肌肉收縮時，使得聲帶本體（body）張力提升，增加聲帶長度",
     "一般而言此肌肉分成三束，分別為 thyromuscularis、thyrovocalis pars recta，以及 thyrovocalis pars oblique",
     "聲帶肌中的 thyromuscularis 主要由慢縮肌（slow twitch fibers）組成，主要負責聲帶向中靠攏（adduction）的動作",
-    "此肌肉連結甲狀軟骨（thyroid cartilage）及杓狀軟骨（arytenoid cartilage ），並由喉返神經（recurrentlaryngeal nerve ）支配"
+    "此肌肉連結甲狀軟骨（thyroid cartilage）及杓狀軟骨（arytenoid cartilage），並由喉返神經（recurrentlaryngeal nerve）支配"
    ],
    "a": 3,
    "exp": "✅ (D) 甲杓肌從甲狀軟骨內面連到杓狀軟骨，由迷走神經的分支喉返神經支配。\n❌ (A) 甲杓肌收縮可增加聲帶本體的硬度，但通常會縮短聲帶；拉長聲帶主要靠環甲肌。\n❌ (B) 甲杓肌通常區分為內側聲帶部與外側肌部；直部、斜部是環甲肌常用的分法。\n❌ (C) 外側肌部參與內收，快縮纖維比例較高，選項錯在描述成以慢縮纖維為主。\n📚 出處：喉內肌解剖〈甲杓肌的分部、作用及神經支配〉"

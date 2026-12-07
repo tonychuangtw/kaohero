@@ -130,7 +130,7 @@ window.APP_EXAM_PAPERS['opt-109-2-opt4'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "比較硬式隱形眼鏡驗配方式－診斷法（diagnostic fitting）與經驗法（empirical fitting） ，經驗法之優點為何？",
+   "q": "比較硬式隱形眼鏡驗配方式－診斷法（diagnostic fitting）與經驗法（empirical fitting），經驗法之優點為何？",
    "o": [
     "較低機會重開配鏡處方",
     "更好的配戴者滿意度與順從性",
@@ -158,7 +158,7 @@ window.APP_EXAM_PAPERS['opt-109-2-opt4'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "使用硬式隱形眼鏡，已知配戴者球面屈光度為+3.00 DS，角膜弧度為 7.95 mm（42.50D@ 90 及 180 degree） ，若鏡片基弧為 7.80 mm（43.25 D），則產生的淚液鏡度數為何？",
+   "q": "使用硬式隱形眼鏡，已知配戴者球面屈光度為+3.00 DS，角膜弧度為 7.95 mm（42.50D@ 90 及 180 degree），若鏡片基弧為 7.80 mm（43.25 D），則產生的淚液鏡度數為何？",
    "o": [
     "+2.75 DS",
     "+0.75 DS",
@@ -261,7 +261,7 @@ window.APP_EXAM_PAPERS['opt-109-2-opt4'] = {
     "瀰漫性點狀角膜螢光染色（diffuse punctate staining）：角膜乾燥（corneal desiccation）",
     "線狀角膜螢光染色（linear corneal staining）：角膜缺氧（corneal hypoxia）",
     "面紗狀淺凹角膜螢光染色（dimple veil staing）：鏡片內陷氣泡造成角膜壓跡",
-    "角膜 3 點和 9 點位置螢光染色（3 and 9 o'clock staining） ：隱形眼鏡清潔液毒性（solution sensitivity）"
+    "角膜 3 點和 9 點位置螢光染色（3 and 9 o'clock staining）：隱形眼鏡清潔液毒性（solution sensitivity）"
    ],
    "a": 2,
    "exp": "✅ (C) 鏡片下的氣泡可在角膜上皮壓出成群小凹痕，螢光素積在凹處，呈面紗狀亮點。\n❌ (A) 瀰漫點狀染色也常見於藥液毒性，單憑此形態難以指向乾燥。\n❌ (B) 線狀染色較符合異物或鏡緣刮擦留下的軌跡。\n❌ (D) 三點、九點鐘染色常見於鏡片兩側淚膜覆蓋不足，與藥液敏感的典型分布不同。\n📚 出處：角膜螢光素染色形態與氣泡壓痕。[藥液毒性與瀰漫點狀染色研究](https://pubmed.ncbi.nlm.nih.gov/17435514/)"
@@ -381,7 +381,7 @@ window.APP_EXAM_PAPERS['opt-109-2-opt4'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "關於硬式後表面非球面多焦點隱形眼鏡（back-surface aspheric design） ，何者敘述錯誤？",
+   "q": "關於硬式後表面非球面多焦點隱形眼鏡（back-surface aspheric design），何者敘述錯誤？",
    "o": [
     "會造成負的球面像差",
     "中央看遠，周邊看近",
@@ -618,7 +618,7 @@ window.APP_EXAM_PAPERS['opt-109-2-opt4'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "使用與鏡片相同折射率之模具（折射率 1.523） ，磨製完成某一鏡片的前表面屈光度為+6.00 D，後表面屈光度為-10.00 D，如模具不變但欲磨製折射率為 1.70 之鏡片，求磨製後的薄透鏡屈光度為多少？",
+   "q": "使用與鏡片相同折射率之模具（折射率 1.523），磨製完成某一鏡片的前表面屈光度為+6.00 D，後表面屈光度為-10.00 D，如模具不變但欲磨製折射率為 1.70 之鏡片，求磨製後的薄透鏡屈光度為多少？",
    "o": [
     "-5.25 D",
     "-5.50 D",

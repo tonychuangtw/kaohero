@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
    "type": "single",
    "q": "副睪（epididymis）之內襯上皮屬於：",
    "o": [
-    "偽複層柱狀上皮（pseudostratified columnar epithelium ）",
+    "偽複層柱狀上皮（pseudostratified columnar epithelium）",
     "複層扁平上皮（stratified squamous epithelium）",
     "多層柱狀上皮（stratified columnar epithelium）",
     "移形上皮（transitional epithelium）"

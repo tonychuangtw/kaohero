@@ -255,7 +255,7 @@ window.APP_EXAM_PAPERS['opt-110-2-opt1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "若視野呈現雙顳側半盲（bitemporal hemianopia） ，其病灶為下列何者？",
+   "q": "若視野呈現雙顳側半盲（bitemporal hemianopia），其病灶為下列何者？",
    "o": [
     "視神經（optic nerve）",
     "視徑（optic tract）",
@@ -325,7 +325,7 @@ window.APP_EXAM_PAPERS['opt-110-2-opt1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "眼外直肌的血液供應通常由來自眼動脈（ophthalmic artery）的前睫狀動脈（anterior ciliary artery） ，下列何外眼直肌的前睫狀動脈是來自淚動脈（lacrimal artery）？",
+   "q": "眼外直肌的血液供應通常由來自眼動脈（ophthalmic artery）的前睫狀動脈（anterior ciliary artery），下列何外眼直肌的前睫狀動脈是來自淚動脈（lacrimal artery）？",
    "o": [
     "內直肌",
     "外直肌",
@@ -396,7 +396,7 @@ window.APP_EXAM_PAPERS['opt-110-2-opt1'] = {
    "type": "single",
    "q": "當人長時間身在暗處，突然進入明亮環境時，最初感到光線刺眼，也不能看清物體，稍待片刻後才能恢復視覺，這種現象稱為光適應（light adaptation），其主要的形成機制與感光細胞（photoreceptors）之何種變化有關？",
    "o": [
-    "是桿狀細胞在暗處蓄積了大量的視紫質（rhodopsin） ，遇強光後迅速分解含量降低所致",
+    "是桿狀細胞在暗處蓄積了大量的視紫質（rhodopsin），遇強光後迅速分解含量降低所致",
     "感光細胞內之光視蛋白（photopsin）遇強光後含量迅速上升",
     "感光細胞之環鳥苷單磷酸（cyclic guanosine monophosphate, cGMP）遇強光後含量上升",
     "感光細胞膜上之鈉離子通道（sodium channels）遇強光後打開"
@@ -421,7 +421,7 @@ window.APP_EXAM_PAPERS['opt-110-2-opt1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "眼球外在肌上的上斜肌（superior oblique muscle） ，是經由那一對腦神經控制其運動功能？",
+   "q": "眼球外在肌上的上斜肌（superior oblique muscle），是經由那一對腦神經控制其運動功能？",
    "o": [
     "動眼神經",
     "滑車神經",
@@ -482,7 +482,7 @@ window.APP_EXAM_PAPERS['opt-110-2-opt1'] = {
     "正常單眼向上視野約為 60 度，鼻側 60 度，向下 75 度，顳側 100 度",
     "當兩眼一起看的時候，水平視野可以從 160 度增廣到 200 度，其中有 150 度視野是重疊的",
     "當一眼影像扭曲或視力較差時，兩眼一起看，好眼的影像可以補償取代壞眼；所以雙眼一起看的視力通常接近於好眼的視力",
-    "雙眼視覺功能會比單眼視覺功能好，一個原因是雙眼加成（binocular summation） ，另一個原因是有立體感（stereopsis）"
+    "雙眼視覺功能會比單眼視覺功能好，一個原因是雙眼加成（binocular summation），另一個原因是有立體感（stereopsis）"
    ],
    "a": 1,
    "exp": "✅ (B) 兩眼水平視野的重疊寬度約為 160°＋160°－200°＝120°，題目所列的 150° 過大。\n❌ (A) 單眼視野顳側最寬，鼻側及上方較窄，所列角度符合常用近似值。\n❌ (C) 兩眼影像品質不同時，視覺系統可偏重較清晰的影像，雙眼視力常接近較佳眼。\n❌ (D) 兩眼訊號加成可提升視覺敏感度，兩眼影像的微小視差則可產生立體感。\n📚 出處：雙眼視覺－水平視野重疊、雙眼加成與立體視"

@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['aud-109-2-aud1'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "某週期訊號音（periodic signal）之聲譜（sound spectrum）頻率包含 200 Hz、400 Hz、600 Hz 及 800、泛音（overtones）以及諧波（harmonics）Hz，關於此聲音的基頻（fundamental frequency） ，下列敘述何者正確？",
+   "q": "某週期訊號音（periodic signal）之聲譜（sound spectrum）頻率包含 200 Hz、400 Hz、600 Hz 及 800、泛音（overtones）以及諧波（harmonics）Hz，關於此聲音的基頻（fundamental frequency），下列敘述何者正確？",
    "o": [
     "基頻及第 1 泛音是 400 Hz",
     "基頻是 200 Hz，第 1 諧波是 400 Hz",

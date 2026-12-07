@@ -454,7 +454,7 @@ window.APP_EXAM_PAPERS['dtt-107-2-dtt3'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "關於可撤式局部義齒支架（removable partial denture framework）連結樹脂床的小連接體（minor connector）和主連接體（major connector）形成終接線（finishing line），試問下列敘述何者正確？①外終接線（external finishing line）是在刻蠟型（wax pattern）時形成 ②可使樹脂和支架間有理想之交接面 ③內終接線（internal finishing line）是在封凹及緩壓（blockout and relief）形成 ④內、外終接線在金屬支架上，與主連接體（major connector）形成一個鈍角以增加樹脂與金屬支架的固持（retention ） ⑤外終接線位於組織面（tissue surface）上，樹脂與金屬支架的交界",
+   "q": "關於可撤式局部義齒支架（removable partial denture framework）連結樹脂床的小連接體（minor connector）和主連接體（major connector）形成終接線（finishing line），試問下列敘述何者正確？①外終接線（external finishing line）是在刻蠟型（wax pattern）時形成 ②可使樹脂和支架間有理想之交接面 ③內終接線（internal finishing line）是在封凹及緩壓（blockout and relief）形成 ④內、外終接線在金屬支架上，與主連接體（major connector）形成一個鈍角以增加樹脂與金屬支架的固持（retention） ⑤外終接線位於組織面（tissue surface）上，樹脂與金屬支架的交界",
    "o": [
     "①②③",
     "②③④",
@@ -692,7 +692,7 @@ window.APP_EXAM_PAPERS['dtt-107-2-dtt3'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "以壓力的觀點下列何種固位體的設計，最適用於遠伸性（distal extension）可撤式局部義齒的最終端支柱牙上？①RPI 鉤組設計 ②鑄造環周鉤（cast circumferential clasp） ③組合鉤組設計（combination clasp）④減壓體（stress breaker ）",
+   "q": "以壓力的觀點下列何種固位體的設計，最適用於遠伸性（distal extension）可撤式局部義齒的最終端支柱牙上？①RPI 鉤組設計 ②鑄造環周鉤（cast circumferential clasp） ③組合鉤組設計（combination clasp）④減壓體（stress breaker）",
    "o": [
     "①②③",
     "②③④",

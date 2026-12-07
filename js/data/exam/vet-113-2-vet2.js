@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet2'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列何者對綠膿桿菌（ Pseudomonas aeruginosa）的療效最差？",
+   "q": "下列何者對綠膿桿菌（Pseudomonas aeruginosa）的療效最差？",
    "o": [
     "amikacin",
     "bacitracin",
@@ -328,7 +328,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "對於犬隻分離出犬小孢黴菌（ Microsporum canis）之皮膚癬菌感染症，下列何者的藥效最佳？",
+   "q": "對於犬隻分離出犬小孢黴菌（Microsporum canis）之皮膚癬菌感染症，下列何者的藥效最佳？",
    "o": [
     "局部塗抹mupirocin",
     "口服terbinafine",
@@ -412,7 +412,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "寵物鳥糞便檢出毛細線蟲屬（ Capillaria spp.）蟲卵，可用下列何者驅除之？",
+   "q": "寵物鳥糞便檢出毛細線蟲屬（Capillaria spp.）蟲卵，可用下列何者驅除之？",
    "o": [
     "permethrin",
     "promethazine",

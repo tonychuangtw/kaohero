@@ -1107,7 +1107,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt6'] = {
    "q": "下列何種微生物，不屬於絕對細胞內生長細菌（obligate intracellular bacteria）？",
    "o": [
     "砂眼披衣菌（Chlamydia trachomatis）",
-    "伯納特氏柯克斯氏菌（Coxiella burnetii ）",
+    "伯納特氏柯克斯氏菌（Coxiella burnetii）",
     "立克次氏立克次體（Rickettsia rickettsii）",
     "金黃色葡萄球菌（Staphylococcus aureus）"
    ],

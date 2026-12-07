@@ -671,7 +671,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med4'] = {
    "q": "15 歲女孩，無過去病史，兩年前開始清晨剛睡醒時，偶有全身性僵直陣攣發作（generalized tonic-clonic seizure）及雙手短暫抽動，刷牙時曾因雙手突然抽動而將漱口杯甩掉，也曾在白天時被見到有短暫發呆的情形。下列敘述何者錯誤？",
    "o": [
     "家族成員中亦可能見到類似之癲癇病人",
-    "每秒 4 到 6 次的棘波-慢波（4- to 6-Hz spike waves ）及多重棘波（polyspikes）為其特徵性之腦電圖（EEG）表現",
+    "每秒 4 到 6 次的棘波-慢波（4- to 6-Hz spike waves）及多重棘波（polyspikes）為其特徵性之腦電圖（EEG）表現",
     "最可能的診斷為青少年肌抽躍癲癇（juvenile myoclonic epilepsy）",
     "屬於頑固性的次發性全面性癲癇（secondary generalized epilepsy）之一"
    ],

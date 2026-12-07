@@ -491,7 +491,7 @@ window.APP_EXAM_PAPERS['rt-103-1-rt6'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列何者較不是肺炎鏈球菌疫苗（ pneumococcal vaccine）之適應症？",
+   "q": "下列何者較不是肺炎鏈球菌疫苗（pneumococcal vaccine）之適應症？",
    "o": [
     "65 歲以上年長者",
     "鬱血性心衰竭",

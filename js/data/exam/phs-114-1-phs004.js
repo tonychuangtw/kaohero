@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['phs-114-1-phs004'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "健康照護體系支付制度的新興方式，稱為以價值為基礎的支付（Value-based payment） ，不包括下列何種方式？",
+   "q": "健康照護體系支付制度的新興方式，稱為以價值為基礎的支付（Value-based payment），不包括下列何種方式？",
    "o": [
     "論質計酬支付",
     "照護協調支付",

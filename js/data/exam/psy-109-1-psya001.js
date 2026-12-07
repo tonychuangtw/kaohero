@@ -282,7 +282,7 @@ window.APP_EXAM_PAPERS['psy-109-1-psya001'] = {
    "q": "關於記憶的類別，下列敘述何者正確？",
    "o": [
     "程序性記憶（procedural memory）經由練習使步驟成為產出匯集（production compilation），形成內隱（implicit）的程序",
-    "程序性記憶（procedural memory）訊息的編碼（encoding）與提取（retrieval） ，全都是外顯（explicit）的記憶歷程",
+    "程序性記憶（procedural memory）訊息的編碼（encoding）與提取（retrieval），全都是外顯（explicit）的記憶歷程",
     "進入實驗室中進行記憶作業，依序記下蘋果、長頸鹿、飛機等項目，稍後回憶，此過程基本上屬於語意記憶（semantic memory）",
     "語意記憶（semantic memory）與事件記憶（episodic memory）都包含時空的訊息"
    ],

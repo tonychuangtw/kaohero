@@ -585,7 +585,7 @@ window.APP_EXAM_PAPERS['vet-110-2-vet1'] = {
     "環頸奧斯他胃蟲（Ostertagia circumcincta）",
     "捻轉線蟲（Haemonchus contortus）",
     "毛樣線蟲（Trichostrongylus spp.）",
-    "鉤蟲（Ancylostoma caninum ）"
+    "鉤蟲（Ancylostoma caninum）"
    ],
    "a": 1,
    "exp": "✅ (B) 捻轉線蟲在皺胃吸血。雌蟲白色生殖管纏繞充血的紅色腸管，形成麻花紋；持續失血及蛋白流失可造成貧血與水腫。\n❌ (A) 環頸奧斯他胃蟲主要損害皺胃腺，常見結節性黏膜變化，沒有典型麻花紋。\n❌ (C) 毛樣線蟲可造成胃腸炎與消瘦，難以解釋粗顯的紅白相間蟲體。\n❌ (D) 犬鉤蟲也會吸血，但典型寄生部位是犬的小腸。\n📚 出處：獸醫寄生蟲學的反芻動物皺胃捻轉線蟲症。"

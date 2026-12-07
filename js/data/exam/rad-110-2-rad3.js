@@ -1011,7 +1011,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad3'] = {
    "o": [
     "PET 需要準直儀來限制γ射線方向",
     "PET 閃爍晶體中 LSO 晶體的衰變時間比 BGO 晶體來的短",
-    "PET 的衰減校正射源可以使用電腦斷層或是 137Cs 射源",
+    "PET 的衰減校正射源可以使用電腦斷層或是 ¹³⁷Cs 射源",
     "PET 的 prompt events 包含 true events、scatter events 與 random events"
    ],
    "a": 0,
@@ -1050,7 +1050,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad3'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "99mTc 由 NaI（Tl）閃爍晶體偵測到的能譜，開±15%能窗時，碘逃逸峰（iodine escape peak）和光峰（photopeak）的能量差是多少 keV？",
+   "q": "⁹⁹ᵐTc 由 NaI（Tl）閃爍晶體偵測到的能譜，開±15%能窗時，碘逃逸峰（iodine escape peak）和光峰（photopeak）的能量差是多少 keV？",
    "o": [
     "28",
     "10.5",

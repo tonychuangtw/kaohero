@@ -386,7 +386,7 @@ window.APP_EXAM_PAPERS['nut-111-1-nut1'] = {
    "q": "下列關於脂解酶（lipase）生化代謝之敘述，何者錯誤？",
    "o": [
     "胃的 gastric lipase，可切解部分三酸甘油酯 sn3 位置，生成雙酸甘油酯",
-    "小腸中胰脂解酶（pancreatic lipase） ，可切解三酸甘油酯的 sn1 或 sn3 位置，生成雙酸甘油酯",
+    "小腸中胰脂解酶（pancreatic lipase），可切解三酸甘油酯的 sn1 或 sn3 位置，生成雙酸甘油酯",
     "輔脂解酶（colipase），是將雙酸甘油酯切解成單酸甘油酯與脂肪酸",
     "磷脂解酶（phospholipase）A2，可將卵磷脂（lecithin）切解為脫脂卵磷脂（lysolecithin）與脂肪酸"
    ],
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['nut-111-1-nut1'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "膽固醇與酮體的合成起始物質皆為 acetyl-CoA（乙醯輔酶 A） ，但是兩者發生的場所不同，分別在何處進行？",
+   "q": "膽固醇與酮體的合成起始物質皆為 acetyl-CoA（乙醯輔酶 A），但是兩者發生的場所不同，分別在何處進行？",
    "o": [
     "膽固醇：肝臟細胞的粒線體；酮體：肝臟細胞的細胞質",
     "膽固醇：肝臟細胞的細胞質；酮體：肝臟細胞的粒線體",
@@ -456,8 +456,8 @@ window.APP_EXAM_PAPERS['nut-111-1-nut1'] = {
    "q": "下列關於各類胺基酸在腎臟代謝的敘述，何者錯誤？",
    "o": [
     "麩醯胺酸（glutamine）在腎臟代謝後，可參與酸鹼平衡的作用",
-    "精胺酸（arginine）和甘胺酸（glycine）在腎臟中可以生成胍基乙酸酯（guanidinoacetate） ，進一步於其他組織參與肌酸（creatine）的生合成",
-    "多數胺基酸，例如精胺酸（arginine） 、組胺酸（histidine）和絲胺酸（serine）等，可在腎臟中生成",
+    "精胺酸（arginine）和甘胺酸（glycine）在腎臟中可以生成胍基乙酸酯（guanidinoacetate），進一步於其他組織參與肌酸（creatine）的生合成",
+    "多數胺基酸，例如精胺酸（arginine）、組胺酸（histidine）和絲胺酸（serine）等，可在腎臟中生成",
     "穀胱甘肽（glutathione）主要是在腎臟中形成"
    ],
    "a": 3,
@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['nut-111-1-nut1'] = {
    "q": "下列關於膠原蛋白（collagen）的敘述，何者錯誤？",
    "o": [
     "膠原蛋白是脊椎動物體內含量豐富的蛋白質之一",
-    "組合成膠原蛋白的重要胺基酸，包含甘胺酸（glycine） 、脯胺酸（proline）以及離胺酸（lysine）等",
+    "組合成膠原蛋白的重要胺基酸，包含甘胺酸（glycine）、脯胺酸（proline）以及離胺酸（lysine）等",
     "維生素 C 可協助將脯胺酸（proline）從膠原蛋白的殘基中解離",
     "原膠原蛋白（tropocollagen）由三條多胜肽（polypeptide）纏繞而成，是膠原蛋白的基本構造單位"
    ],

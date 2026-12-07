@@ -952,7 +952,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt4'] = {
    "q": "關於human immunodeficiency virus（HIV）病毒檢驗之敘述，下列何者錯誤？",
    "o": [
     "可用測病毒抗體之酶聯免疫吸附試驗（ELISA）當作篩選的診斷試劑",
-    "以西方墨點法（Western blot assay ）確認愛滋病毒引發的抗體",
+    "以西方墨點法（Western blot assay）確認愛滋病毒引發的抗體",
     "以RT-PCR或bDNA法測血漿中的愛滋病毒DNA",
     "感染初期，可用酶聯免疫吸附試驗（ELISA）偵測到低量的HIV p24抗原"
    ],

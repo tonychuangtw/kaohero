@@ -334,7 +334,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med6'] = {
     "箭頭所指為甲狀軟骨（thyroid cartilage）發炎腫脹",
     "常見之病原為病毒感染",
     "此病人可能發生急性呼吸道阻塞",
-    "側頸部X光可見尖塔徵象（steeple sign ）"
+    "側頸部X光可見尖塔徵象（steeple sign）"
    ],
    "a": 2,
    "exp": "✅ (C) 成人急性會厭炎的最大危險就是「短時間內的完全呼吸道阻塞」，因此病人必須在能立即建立氣道（插管或氣切）的環境下監測，並給予靜脈抗生素與類固醇。\n❌ (A) 內視鏡下箭頭所指的是紅腫如球狀的「會厭」，甲狀軟骨是喉外的骨架，內視鏡看不到。\n❌ (B) 常見病原是細菌——流感嗜血桿菌（疫苗普及後成人以 A 群鏈球菌、肺炎鏈球菌與金黃色葡萄球菌為主）。\n❌ (D) 尖塔徵是「哮吼」在正面頸部 X 光的表現；急性會厭炎在「側」頸 X 光看到的是拇指徵（thumb sign）。\n📚 出處：Cummings Otolaryngology, 7th ed., Ch. Infections of the Airway；Harrison's Principles of Internal Medicine, 21st ed.。",

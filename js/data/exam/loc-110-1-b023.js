@@ -529,7 +529,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b023'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "針對無類別域間路由 （ Classless Inter-Domain Routing, CIDR）而 言， 下列那個 IP 位址，不 在123.32.226.14/22 網域下？",
+   "q": "針對無類別域間路由 （Classless Inter-Domain Routing, CIDR）而 言， 下列那個 IP 位址，不 在123.32.226.14/22 網域下？",
    "o": [
     "123.32.228.14",
     "123.32.224.233",

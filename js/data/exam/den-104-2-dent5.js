@@ -415,7 +415,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent5'] = {
    "o": [
     "RPI 鉤組設計",
     "組合鉤組設計（combination clasp）",
-    "減壓體 （stress breaker ）",
+    "減壓體 （stress breaker）",
     "鑄造環周鉤（cast circumferential clasp）"
    ],
    "a": 3,

@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['nut-110-1-nut2'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "在正常狀態下，輕度工作者的每日休息能量消耗（resting energy expenditure） ，約占總能量消耗之多少百分比？",
+   "q": "在正常狀態下，輕度工作者的每日休息能量消耗（resting energy expenditure），約占總能量消耗之多少百分比？",
    "o": [
     "5-10%",
     "15-30%",

@@ -144,7 +144,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp2'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "有關失語症的治療：「提升失語症溝通效度法（promoting aphasics communicative effectiveness, PACE ）」，下列敘述何者錯誤？",
+   "q": "有關失語症的治療：「提升失語症溝通效度法（promoting aphasics communicative effectiveness, PACE）」，下列敘述何者錯誤？",
    "o": [
     "使用面對面方式，固定由語言治療師當聆聽者，患者當表達者",
     "表達者可以利用口語、手勢、寫字及畫圖等來表達訊息",

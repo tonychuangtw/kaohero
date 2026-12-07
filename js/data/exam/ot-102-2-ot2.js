@@ -511,8 +511,8 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "type": "single",
    "q": "有關職能治療哲學概念的敘述，下列何者錯誤？",
    "o": [
-    "以現象主義（ phenomenalism） 為基礎",
-    "相信生活品質（ quality of life） 是重要的",
+    "以現象主義（phenomenalism） 為基礎",
+    "相信生活品質（quality of life） 是重要的",
     "將人視為主動的個體",
     "採用全人觀點"
    ],
@@ -539,10 +539,10 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "type": "single",
    "q": "Williamson所陳述參考架構（frame of reference），是從專業本身的知識產生，並用於處理專業所關注領域之特定層面，下列何者非參考架構之必要的要素？",
    "o": [
-    "族群（ population）",
-    "定義功能與失能（ function and dysfunction）",
-    "介入原則（ principles）",
-    "照顧者的角色（ role of the caregiver）"
+    "族群（population）",
+    "定義功能與失能（function and dysfunction）",
+    "介入原則（principles）",
+    "照顧者的角色（role of the caregiver）"
    ],
    "a": 3,
    "exp": "✅ (D) 照顧者的角色屬於個別方案執行時的安排，不是參考架構的必要組成。參考架構須說明理論基礎、適用族群、功能與失能的界定、行為指標、評估方法與促成改變的介入原則。\n❌ (A) 必須界定此架構適用於哪一類族群或問題，是必要要素。\n❌ (B) 必須定義何謂功能、何謂失能，才能判定介入方向與成效。\n❌ (C) 必須說明促成改變的介入原則（postulates regarding change）。\n📚 出處：Mosey／Williamson 參考架構（frame of reference）的組成要素"
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "有關通用設計（ universal design ）的敘述，下列何者正確？",
+   "q": "有關通用設計（universal design）的敘述，下列何者正確？",
    "o": [
     "非失能者無法使用其設計",
     "只適用於環境或建築空間設計",
@@ -565,12 +565,12 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "在學術期刊上登載利用隨機對照實驗來實證穿戴副木對於腕隧道症候群改善效果，依實證治療（ Evidence-based practice） 分類，該研究的結果，應歸屬於那一類型證據？",
+   "q": "在學術期刊上登載利用隨機對照實驗來實證穿戴副木對於腕隧道症候群改善效果，依實證治療（Evidence-based practice） 分類，該研究的結果，應歸屬於那一類型證據？",
    "o": [
-    "描述性證據（descriptive evidence ）",
-    "評估性證據（assessment evidence ）",
-    "效果性證據（effective evidence ）",
-    "反應性證據（responsive evidence ）"
+    "描述性證據（descriptive evidence）",
+    "評估性證據（assessment evidence）",
+    "效果性證據（effective evidence）",
+    "反應性證據（responsive evidence）"
    ],
    "a": 2,
    "exp": "✅ (C) 隨機對照試驗（RCT）操弄介入變項並與對照組比較，回答的是「這個介入有沒有效」，屬於效果性證據，在實證醫學證據等級中層級最高。\n❌ (A) 描述性證據描述現象、盛行率或個案特性，不能推論因果。\n❌ (B) 評估性證據處理的是評估工具的信效度與臨床適用性。\n❌ (D) 反應性證據關注個案或家屬對服務的經驗與感受。\n📚 出處：實證執業（EBP）證據類型——descriptive、assessment、effectiveness、experience/responsive"
@@ -623,7 +623,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "type": "single",
    "q": "以職能科學的觀點來看待健康，下列敘述何者最適合？",
    "o": [
-    "健康就是沒有生病（ absence of disease）",
+    "健康就是沒有生病（absence of disease）",
     "健康是執行職能活動的重要資源之一",
     "職能參與對健康只有正面的影響",
     "參與職能越多，對健康越好"
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "根據人類職能模式（ Model of Human Occupation） 的內容，一個人的職能表現受那些因素影響？ ① 國家的政策方針 ② 個人所須扮演的人生角色 ③ 個人對自我能力的認知 ④ 個人興趣發展結果",
+   "q": "根據人類職能模式（Model of Human Occupation） 的內容，一個人的職能表現受那些因素影響？ ① 國家的政策方針 ② 個人所須扮演的人生角色 ③ 個人對自我能力的認知 ④ 個人興趣發展結果",
    "o": [
     "①②③④",
     "僅②③④",
@@ -663,12 +663,12 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "有關人類職能模式（ Model of Human Occupation） 習慣化（ habituation） 的敘述，下列何者最不適當？",
+   "q": "有關人類職能模式（Model of Human Occupation） 習慣化（habituation） 的敘述，下列何者最不適當？",
    "o": [
-    "個人習慣（ habits ）與角色（ roles ）規範個人行動的模式",
-    "個人如何將個人行動組織成模式（ patterns） 與規律（ routines） 的過程",
+    "個人習慣（habits）與角色（roles）規範個人行動的模式",
+    "個人如何將個人行動組織成模式（patterns） 與規律（routines） 的過程",
     "主要探討人如何使用生理與心智能力來參與職能，與心智能力對職能表現的影響",
-    "習慣（ habituation） 引導個人如何與物理、時間和社會環境互動"
+    "習慣（habituation） 引導個人如何與物理、時間和社會環境互動"
    ],
    "a": 2,
    "exp": "✅ (C) 最不適當。運用生理與心智能力參與職能、心智能力如何影響表現，講的是 MOHO 的「表現能力（performance capacity）」，不是習慣化。\n❌ (A) 習慣與角色規範個人行動的模式，正是習慣化的定義。\n❌ (B) 習慣化即把行動組織成模式與規律的內在歷程。\n❌ (D) 習慣化引導個人以慣常方式與物理、時間、社會環境互動。\n📚 出處：MOHO 三次系統——volition、habituation、performance capacity 的區分"
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "陳先生是一位慢性疲勞症候群（ chronic fatigue syndrome） 的患者，下列何者是最適合的職能治療目標？",
+   "q": "陳先生是一位慢性疲勞症候群（chronic fatigue syndrome） 的患者，下列何者是最適合的職能治療目標？",
    "o": [
     "以抗最大阻力且強調運動重複性之運動來提升個案從事重度負重居家管理活動（home management） 的能力",
     "以抗最大阻力且少量多次重複之運動來提升個案從事重度負重居家管理活動的能力",
@@ -719,12 +719,12 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "「失能（ disability） 是指無法功能性地獨立執行日常生活活動。」上述是那一種模式對於失能的定義？",
+   "q": "「失能（disability） 是指無法功能性地獨立執行日常生活活動。」上述是那一種模式對於失能的定義？",
    "o": [
-    "醫療模式（ medical model）",
-    "復健模式（ rehabilitation model）",
-    "少數群體模式（ monority group model）",
-    "社會模式（ social model）"
+    "醫療模式（medical model）",
+    "復健模式（rehabilitation model）",
+    "少數群體模式（monority group model）",
+    "社會模式（social model）"
    ],
    "a": 1,
    "exp": "✅ (B) 復健模式把失能界定為功能缺損，重點在透過訓練與代償恢復日常生活的獨立執行能力，「無法功能性地獨立執行日常生活活動」正是這個模式的定義方式。\n❌ (A) 醫療模式把失能視為疾病或病理的結果，處理焦點在治癒病灶。\n❌ (C) 少數群體模式視失能者為受歧視的少數族群，強調權利與反歧視。\n❌ (D) 社會模式主張失能是社會障礙與環境不友善造成，非個人缺損。\n📚 出處：失能的模式——medical、rehabilitation、minority group、social model"
@@ -736,9 +736,9 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "q": "有關肌力訓練運動之設計，下列何者錯誤？",
    "o": [
     "被動運動（passive exercise）中，治療師可施予15～30秒之被動牽張（stretch）",
-    "等長阻力運動（ isometric resistance exercise） 不適用於有心臟病和高血壓之患者",
-    "等張阻力運動（ isotonic resistive exercise） 不適用於關節穩定度不佳之患者",
-    "等速度運動（ isokinetic exercise） 不適用於徒手肌力測驗（ Manual Muscle Test） 得分為「 Good 」之患者"
+    "等長阻力運動（isometric resistance exercise） 不適用於有心臟病和高血壓之患者",
+    "等張阻力運動（isotonic resistive exercise） 不適用於關節穩定度不佳之患者",
+    "等速度運動（isokinetic exercise） 不適用於徒手肌力測驗（Manual Muscle Test） 得分為「 Good 」之患者"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤。等速運動需要個案能主動完成全範圍且持續出力，適用對象正是肌力 Good 等級以上者；肌力不足（Poor 以下）才不適用。\n❌ (A) 被動運動中施予 15～30 秒的持續性被動牽張以維持軟組織長度，敘述正確。\n❌ (B) 等長收縮會引發閉氣用力（Valsalva）使血壓上升，心臟病與高血壓患者應避免。\n❌ (C) 等張抗阻運動需關節在活動中承受負荷，關節穩定度不佳者不適用。\n📚 出處：治療性運動——被動運動、等長、等張、等速運動之適應症與禁忌"
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "依據世界衛生組織所提倡的健康促進（ health promotion） 的理念，下列敘述何者錯誤？",
+   "q": "依據世界衛生組織所提倡的健康促進（health promotion） 的理念，下列敘述何者錯誤？",
    "o": [
     "是一個逐漸讓人有能力控制與改善自己健康的過程",
     "將每人所有的日常生活活動之參與及維持都列入醫療領域",
@@ -792,8 +792,8 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "q": "下列何者為Llorens提出的發展理論中，青年期的重要發展里程碑？",
    "o": [
     "發展自我認同",
-    "建立一個有重要的另一半（ significant other） 關係",
-    "學習在最沒有限制的環境裡（ least restrictive environment） 發揮功能",
+    "建立一個有重要的另一半（significant other） 關係",
+    "學習在最沒有限制的環境裡（least restrictive environment） 發揮功能",
     "建立性別認同"
    ],
    "a": 1,
@@ -819,10 +819,10 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "type": "single",
    "q": "有關身心障礙者選擇電動輪椅控制介面之敘述，下列何者錯誤？",
    "o": [
-    "動作控制能力佳者，適合選擇比例式控制（ proportional control） 介面",
-    "動作控制能力佳者，適合選擇開關式控制（ on-off control） 介面",
-    "動作控制能力不佳者，適合選擇數位控制器（ digital controller）",
-    "動作控制能力不佳者，適合選擇微處理控制器（ microprocessor-based controller）"
+    "動作控制能力佳者，適合選擇比例式控制（proportional control） 介面",
+    "動作控制能力佳者，適合選擇開關式控制（on-off control） 介面",
+    "動作控制能力不佳者，適合選擇數位控制器（digital controller）",
+    "動作控制能力不佳者，適合選擇微處理控制器（microprocessor-based controller）"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤。開關式（on-off）控制只有啟動與停止兩種狀態，速度與方向無法細調，適合動作控制不佳、無法精準操作搖桿者；動作控制佳者不需退而使用開關式介面。\n❌ (A) 比例式控制可依推桿幅度調整速度與方向，需要良好的動作分級能力，敘述正確。\n❌ (C) 數位控制器以離散訊號輸入（如吸吹、按鍵），適合動作控制不佳者。\n❌ (D) 微處理控制器可設定加速度、靈敏度與驅動參數，協助動作控制不佳者順利操控。\n📚 出處：輔具科技——電動輪椅控制介面（proportional vs. on-off/digital control）"
@@ -845,12 +845,12 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "以個案為中心（ client-centered practice） 一詞最先由那位學者提出？",
+   "q": "以個案為中心（client-centered practice） 一詞最先由那位學者提出？",
    "o": [
-    "羅傑斯（ C. Rogers）",
-    "吉爾霍夫拿（ G. Kielhofner）",
-    "雷莉（ M. Reilly）",
-    "柯伯格（ L. Kohlberg）"
+    "羅傑斯（C. Rogers）",
+    "吉爾霍夫拿（G. Kielhofner）",
+    "雷莉（M. Reilly）",
+    "柯伯格（L. Kohlberg）"
    ],
    "a": 0,
    "exp": "✅ (A) 以個案為中心一詞源自人本心理學家 Carl Rogers 的個案中心治療（client-centered therapy），強調無條件正向關懷、同理與個案自主，後經 Mary Law 等人引入職能治療。\n❌ (B) Kielhofner 提出的是人類職能模式（MOHO）。\n❌ (C) Mary Reilly 提出職能行為（occupational behavior）取向。\n❌ (D) Kohlberg 提出的是道德發展階段理論。\n📚 出處：Carl Rogers 個案中心治療與職能治療的個案中心執業"
@@ -861,10 +861,10 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "type": "single",
    "q": "Penny Kyler（2005） 提出下列何種模式，其論點著重治療師與個案之間的互動並強調外在環境的影響？",
    "o": [
-    "個案為中心（ client-centered model）",
-    "關係為中心的模式（ relationship-centered approach）",
-    "家庭為中心（ family-centered model）",
-    "情境為中心（ context-centered approach）"
+    "個案為中心（client-centered model）",
+    "關係為中心的模式（relationship-centered approach）",
+    "家庭為中心（family-centered model）",
+    "情境為中心（context-centered approach）"
    ],
    "a": 1,
    "exp": "✅ (B) 關係為中心的模式主張治療的核心在治療師與個案之間相互的關係，並把家庭、社區、社會制度等外在環境對這段關係的影響一併納入考量，與題幹描述相符。\n❌ (A) 個案為中心的焦點放在個案的選擇與自主，關係與外在環境非其論述重心。\n❌ (C) 家庭為中心強調以家庭為決策單位，多用於早期療育。\n❌ (D) 情境為中心強調在真實情境中介入，非指治療師與個案的互動關係。\n📚 出處：Penny Kyler（2005）relationship-centered care"
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "職能治療師必須具有「應用證據、研究發現及結果數據來做出決定」的能力，是屬於維續能力標準（ Standards for Continuing Competence） 中的那一項標準？",
+   "q": "職能治療師必須具有「應用證據、研究發現及結果數據來做出決定」的能力，是屬於維續能力標準（Standards for Continuing Competence） 中的那一項標準？",
    "o": [
     "知識",
     "批判性推理",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "有關世界職能治療師聯盟（ WFOT） 的敘述，下列何者錯誤？",
+   "q": "有關世界職能治療師聯盟（WFOT） 的敘述，下列何者錯誤？",
    "o": [
     "於 1952 年成立",
     "每 6 年舉辦一次國際學術研討會",
@@ -943,12 +943,12 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下列有關職能治療博士（ OTD） 學位的敘述，何者錯誤？",
+   "q": "下列有關職能治療博士（OTD） 學位的敘述，何者錯誤？",
    "o": [
     "是專攻職能科學領域的學位",
     "著重發展「精良的職業能力而非產生研究或理論」",
     "攻讀職能治療博士學位的學歷要求為學士或是研究所以上",
-    "平均修業年限為 3 年學士後（ post-baccalaureate）"
+    "平均修業年限為 3 年學士後（post-baccalaureate）"
    ],
    "a": 0,
    "exp": "✅ (A) 錯誤。OTD 是臨床／專業實務博士，培養的是高階臨床實務與領導能力；專攻職能科學、以產出研究與理論為主的是哲學博士（PhD）。\n❌ (B) OTD 著重培養精良的專業實務能力而非研究產出，敘述正確。\n❌ (C) 入學學歷要求為學士或碩士以上，敘述正確。\n❌ (D) 學士後 OTD 平均修業年限約 3 年，敘述正確。\n📚 出處：職能治療學位體系——OTD（臨床博士）與 PhD（研究博士）之區分"
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "職能治療師運用訪談的目的有兩個，一是結果（ product） 另一個為過程（ process） 。訪談結果是指資料的蒐集，而過程是指什麼？",
+   "q": "職能治療師運用訪談的目的有兩個，一是結果（product） 另一個為過程（process）。訪談結果是指資料的蒐集，而過程是指什麼？",
    "o": [
     "完成職能剖面",
     "與個案發展治療性關係",
@@ -973,10 +973,10 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "type": "single",
    "q": "「 某一情境和某一反應之間的連結，其發生的時間越近，則其連結越牢固 」稱之為何？由那位學者提出？",
    "o": [
-    "近因律（ Law of Recency） ；華生（Watson）",
-    "近因律（ Law of Recency） ；史金納（Skinner）",
-    "效果律（ Law of effect ） ； 桑代克（ Thorndike）",
-    "效果律（ Law of effect ） ；史金納（Skinner）"
+    "近因律（Law of Recency）；華生（Watson）",
+    "近因律（Law of Recency）；史金納（Skinner）",
+    "效果律（Law of effect）； 桑代克（Thorndike）",
+    "效果律（Law of effect）；史金納（Skinner）"
    ],
    "a": 0,
    "exp": "✅ (A) 題幹描述的是近因律：情境與反應在時間上越接近，兩者的連結越牢固。依本題所採之分類，近因律由行為主義學者華生（Watson）提出。\n❌ (B) 史金納提出的是操作制約與增強時制，不是近因律。\n❌ (C) 效果律由桑代克提出，但內容是「帶來滿足結果的反應會被強化」，與時間接近性無關。\n❌ (D) 效果律既非史金納所提，內容也與題幹不符。\n📚 出處：學習理論——近因律（Law of Recency）與桑代克效果律的內容區辨"
@@ -985,12 +985,12 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Mattingly（1994） 指出職能治療師的臨床工作應注重人有兩方面（ two-body practice）： 身體（the body as a machine）與經驗（the person as a life）。因此特別著重那兩種推理模式？",
+   "q": "Mattingly（1994） 指出職能治療師的臨床工作應注重人有兩方面（two-body practice）： 身體（the body as a machine）與經驗（the person as a life）。因此特別著重那兩種推理模式？",
    "o": [
-    "程序推理（ procedural reasoning） 與情境推理（ conditional reasoning）",
-    "實用推理（ pragmatic reasoning） 與倫理推理（ ethical reasoning）",
-    "程序推理（ procedural reasoning） 與敘述推理（ narrative reasoning）",
-    "實用推理（ pragmatic reasoning） 與敘述推理（ narrative reasoning）"
+    "程序推理（procedural reasoning） 與情境推理（conditional reasoning）",
+    "實用推理（pragmatic reasoning） 與倫理推理（ethical reasoning）",
+    "程序推理（procedural reasoning） 與敘述推理（narrative reasoning）",
+    "實用推理（pragmatic reasoning） 與敘述推理（narrative reasoning）"
    ],
    "a": 2,
    "exp": "✅ (C) Mattingly 的「two-body practice」指治療師既要處理身體這部機器（生物醫學面），也要理解疾病對個人生命故事的意義，前者對應程序推理，後者對應敘述推理。\n❌ (A) 情境推理是整合現在與未來、想像個案復原後生活的高階推理，不是題幹的兩者之一。\n❌ (B) 實用推理處理資源、給付、時間等現實限制；倫理推理處理價值衝突，皆非題幹所指。\n❌ (D) 實用推理與身體機械面的處理無關，配對不符。\n📚 出處：Mattingly（1994）two-body practice——procedural reasoning 與 narrative reasoning"
@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "職能治療經理（ occupational therapy manager） 在做財務計畫中的總收入估算時，下列何者不是必須考量的因素？",
+   "q": "職能治療經理（occupational therapy manager） 在做財務計畫中的總收入估算時，下列何者不是必須考量的因素？",
    "o": [
     "工作人員所能承擔的工作量",
     "保險給付的溢收",
@@ -1055,12 +1055,12 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "「消費者可以主動參與影響個人生活之決策」，屬於復健機構認證委員會（ Commission on Accredition of Rehabilitation Facilities，CARF） 那一項目標政策（ ends policies） ？",
+   "q": "「消費者可以主動參與影響個人生活之決策」，屬於復健機構認證委員會（Commission on Accredition of Rehabilitation Facilities，CARF） 那一項目標政策（ends policies）？",
    "o": [
-    "確保消費者有機會獲得自我實現的人生（ fulfilling lives）",
-    "確保消費者有機會獲得高品質的服務（ high quality services）",
-    "確保服務提供者是一位稱職的服務提供者（ competent service providers）",
-    "確保服務提供者是一位成功的服務提供者（ successful service providers）"
+    "確保消費者有機會獲得自我實現的人生（fulfilling lives）",
+    "確保消費者有機會獲得高品質的服務（high quality services）",
+    "確保服務提供者是一位稱職的服務提供者（competent service providers）",
+    "確保服務提供者是一位成功的服務提供者（successful service providers）"
    ],
    "a": 0,
    "exp": "✅ (A) 消費者能主動參與影響自己生活的決策，體現的是自主與選擇權，對應 CARF 目標政策中「確保消費者有機會獲得自我實現的人生」。\n❌ (B) 高品質服務談的是服務內容與流程的品質標準，不是消費者的決策參與。\n❌ (C) 稱職的服務提供者針對的是人員資格與能力要求。\n❌ (D) 成功的服務提供者針對的是機構經營成效，非消費者自主。\n📚 出處：CARF ends policies——fulfilling lives、high quality services、competent/successful providers"
@@ -1069,7 +1069,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "根據美國職能治療學會所制訂職能治療實務架構（ Occupational Therapy Practice Framework）的相關資訊中，下列那一項活動不屬於工具性日常生活活動（ IADL） 的範疇？",
+   "q": "根據美國職能治療學會所制訂職能治療實務架構（Occupational Therapy Practice Framework）的相關資訊中，下列那一項活動不屬於工具性日常生活活動（IADL） 的範疇？",
    "o": [
     "清潔隱形眼鏡",
     "養育小孩",
@@ -1127,9 +1127,9 @@ window.APP_EXAM_PAPERS['ot-102-2-ot2'] = {
    "type": "single",
    "q": "美國職能治療專業教育課程之評鑑單位為何？",
    "o": [
-    "職能治療教育認證會議（ Accreditation for Occupational Therapy Education）",
-    "社會健康教育認證會議（ Accreditation for Community Health Education）",
-    "醫學教育認證會議（ Accreditation for Medicine Education）",
+    "職能治療教育認證會議（Accreditation for Occupational Therapy Education）",
+    "社會健康教育認證會議（Accreditation for Community Health Education）",
+    "醫學教育認證會議（Accreditation for Medicine Education）",
     "復健教育認證會議（Accreditation for Rehabilitation Education）"
    ],
    "a": 0,

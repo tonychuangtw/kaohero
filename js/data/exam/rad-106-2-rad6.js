@@ -33,12 +33,12 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列放射藥物何者與18F-sodium fluoride的氟離子電價相同？",
+   "q": "下列放射藥物何者與¹⁸F-sodium fluoride的氟離子電價相同？",
    "o": [
-    "201Tl-TlCl",
-    "99mTc-sestamibi",
-    "99mTc-MAG3",
-    "99mTc-HMPAO"
+    "²⁰¹Tl-TlCl",
+    "⁹⁹ᵐTc-sestamibi",
+    "⁹⁹ᵐTc-MAG3",
+    "⁹⁹ᵐTc-HMPAO"
    ],
    "a": 2,
    "exp": "✅ (C) ¹⁸F⁻ 帶一個負電荷。⁹⁹ᵐTc-MAG3 的配位結構帶 −1 電荷，末端羧基未解離時與 F⁻ 同價。在生理 pH 下，羧基解離後整個分子帶 −2 電荷。\n❌ (A) 氯化亞鉈解離後，具放射性的是帶 +1 電荷的 Tl⁺。\n❌ (B) ⁹⁹ᵐTc-sestamibi 是帶 +1 電荷的錯合物。\n❌ (D) 穿越血腦障壁的 ⁹⁹ᵐTc-HMPAO 是電中性的錯合物。\n📚 出處：鎝錯合物的配位電荷與[生理 pH 下的 MAG3 淨電荷](https://pmc.ncbi.nlm.nih.gov/articles/PMC5340577/)"
@@ -47,12 +47,12 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列99mTc放射藥物，何者物理特性與其餘三者不同？",
+   "q": "下列⁹⁹ᵐTc放射藥物，何者物理特性與其餘三者不同？",
    "o": [
-    "99mTc-MAG3",
-    "99mTc-MDP",
-    "99mTc-MAA",
-    "99mTc-ECD"
+    "⁹⁹ᵐTc-MAG3",
+    "⁹⁹ᵐTc-MDP",
+    "⁹⁹ᵐTc-MAA",
+    "⁹⁹ᵐTc-ECD"
    ],
    "a": 2,
    "exp": "✅ (C) MAA 是聚集白蛋白形成的微粒，注射劑呈懸浮液。四者都含 ⁹⁹ᵐTc，差異在製劑的物理形態。\n❌ (A) MAG3 是溶於水相的腎臟造影錯合物。\n❌ (B) MDP 是溶液中的骨骼造影劑，注射後才吸附於骨礦物表面。\n❌ (D) ECD 是可通過血腦障壁的脂溶性小分子錯合物。\n📚 出處：放射藥物劑型・溶液與聚集白蛋白微粒懸浮液"
@@ -77,10 +77,10 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "type": "single",
    "q": "下列何種放射藥物適用於膽道造影檢查？",
    "o": [
-    "123I-IPPA",
-    "99mTc-DISIDA",
-    "99mTc-sulfur colloid",
-    "99mTc-albumin"
+    "¹²³I-IPPA",
+    "⁹⁹ᵐTc-DISIDA",
+    "⁹⁹ᵐTc-sulfur colloid",
+    "⁹⁹ᵐTc-albumin"
    ],
    "a": 1,
    "exp": "✅ (B) ⁹⁹ᵐTc-DISIDA 由肝細胞攝取並隨膽汁排出，可依序觀察肝內膽道、膽囊及小腸顯影。\n❌ (A) ¹²³I-IPPA 是脂肪酸類似物，主要用於研究心肌脂肪酸代謝。\n❌ (C) 硫膠體由肝、脾吞噬細胞攝取，主要顯示肝脾分布。\n❌ (D) 可溶性標記白蛋白主要留在血管內，適合顯示血池。\n📚 出處：肝膽閃爍攝影・亞胺二醋酸衍生物的膽汁排泄"
@@ -119,10 +119,10 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "type": "single",
    "q": "下列何種腦部造影劑無法在正常情況下穿越血腦障壁（BBB）？",
    "o": [
-    "99mTc-HMPAO",
-    "99mTc-DTPA",
-    "18F-FDG",
-    "123I-IMP"
+    "⁹⁹ᵐTc-HMPAO",
+    "⁹⁹ᵐTc-DTPA",
+    "¹⁸F-FDG",
+    "¹²³I-IMP"
    ],
    "a": 1,
    "exp": "✅ (B) ⁹⁹ᵐTc-DTPA 親水且帶電，完整血腦障壁會阻擋它進入腦實質，障壁受損處才可能出現異常集積。\n❌ (A) HMPAO 的初始鎝錯合物具脂溶性，可擴散通過障壁。\n❌ (C) FDG 是葡萄糖類似物，可經 GLUT1 轉運進入腦部。\n❌ (D) ¹²³I-IMP 是脂溶性胺類，可進入腦實質反映灌注。\n📚 出處：腦部核醫造影・脂溶性擴散、葡萄糖轉運與血腦障壁"
@@ -133,10 +133,10 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "type": "single",
    "q": "下列何種放射藥物製備需有正確的光學異構物？",
    "o": [
-    "99mTc-ECD",
-    "99mTc-MIBI",
-    "99mTc-MAG3",
-    "99mTc-DTPA"
+    "⁹⁹ᵐTc-ECD",
+    "⁹⁹ᵐTc-MIBI",
+    "⁹⁹ᵐTc-MAG3",
+    "⁹⁹ᵐTc-DTPA"
    ],
    "a": 0,
    "exp": "✅ (A) 腦灌注造影使用 L,L-ECD。其鎝錯合物進入腦內後可被酯酶水解而滯留，這個過程具有立體選擇性。\n❌ (B) MIBI 的組織攝取主要取決於脂溶性與膜電位，配體無須選用特定光學異構物。\n❌ (C) MAG3 使用巰基乙醯三甘胺酸配體，甘胺酸沒有手性碳。\n❌ (D) DTPA 利用多個配位基團螯合鎝，製備不需指定配體的光學異構物。\n📚 出處：腦灌注放射藥物・L,L-ECD 的立體選擇性與酯酶水解"
@@ -147,10 +147,10 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "type": "single",
    "q": "下列各種藥物均與DNA的複製有關，惟何者除外？",
    "o": [
-    "11C-methionine",
-    "18F-FLT",
-    "11C-thymidine",
-    "18F-FUdR"
+    "¹¹C-methionine",
+    "¹⁸F-FLT",
+    "¹¹C-thymidine",
+    "¹⁸F-FUdR"
    ],
    "a": 0,
    "exp": "✅ (A) ¹¹C-methionine 是標記胺基酸，主要反映胺基酸運輸及蛋白質代謝，與其餘三種核苷類示蹤劑的用途不同。\n❌ (B) FLT 經胸苷激酶磷酸化而滯留，可間接反映與 DNA 合成相關的細胞增殖。\n❌ (C) 胸苷是 DNA 合成原料，標記胸苷可經補救途徑併入 DNA。\n❌ (D) FUdR 是氟代去氧尿苷，其代謝物會干擾 DNA 合成所需的胸苷酸生成。\n📚 出處：腫瘤 PET・胺基酸代謝與核苷類增殖示蹤劑"
@@ -161,10 +161,10 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "type": "single",
    "q": "下列何種心臟放射造影藥物主要是靠Na/K-ATPase酵素幫浦傳送至細胞內？",
    "o": [
-    "201Tl-TlCl",
-    "99mTc-sestamibi",
-    "99mTc-tetrofosmin",
-    "18F-FDG"
+    "²⁰¹Tl-TlCl",
+    "⁹⁹ᵐTc-sestamibi",
+    "⁹⁹ᵐTc-tetrofosmin",
+    "¹⁸F-FDG"
    ],
    "a": 0,
    "exp": "✅ (A) Tl⁺ 的性質類似 K⁺，可由心肌細胞膜上的 Na⁺/K⁺-ATPase 攝入，活心肌因此能保留 ²⁰¹Tl。\n❌ (B) Sestamibi 是脂溶性陽離子，攝取及滯留主要受細胞膜與粒線體膜電位影響。\n❌ (C) Tetrofosmin 也是脂溶性陽離子，攝取主要與膜電位有關。\n❌ (D) FDG 經葡萄糖轉運蛋白入胞，再由己糖激酶磷酸化。\n📚 出處：心肌核醫造影・鉈離子的鉀類似性與心肌攝取機轉"
@@ -201,12 +201,12 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列有關123I與131I之敘述，何者正確？",
+   "q": "下列有關¹²³I與¹³¹I之敘述，何者正確？",
    "o": [
-    "123I的半衰期小於131I的半衰期",
-    "123I與131I均進行β-衰變",
-    "123I衰變後，放射的光子能量較高",
-    "123I與131I皆由迴旋加速器（cyclotron）製備"
+    "¹²³I的半衰期小於¹³¹I的半衰期",
+    "¹²³I與¹³¹I均進行β-衰變",
+    "¹²³I衰變後，放射的光子能量較高",
+    "¹²³I與¹³¹I皆由迴旋加速器（cyclotron）製備"
    ],
    "a": 0,
    "exp": "✅ (A) ¹²³I 的物理半衰期約 13.2 小時，¹³¹I 約 8 天，因此 ¹²³I 衰變較快。\n❌ (B) ¹²³I 以電子捕獲衰變，¹³¹I 則進行 β⁻ 衰變。\n❌ (C) 比較主要造影光峰，¹²³I 約 159 keV，低於 ¹³¹I 的 364 keV。\n❌ (D) 醫用 ¹²³I 通常由迴旋加速器製備，¹³¹I 則通常來自反應爐。\n📚 出處：醫用碘核種・半衰期、衰變方式與主要光峰"
@@ -231,10 +231,10 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "type": "single",
    "q": "下列那一核種是由迴旋加速器（cyclotron）產生？",
    "o": [
-    "131I",
-    "67Ga",
-    "133Xe",
-    "99Mo"
+    "¹³¹I",
+    "⁶⁷Ga",
+    "¹³³Xe",
+    "⁹⁹Mo"
    ],
    "a": 1,
    "exp": "✅ (B) 醫用 ⁶⁷Ga 通常由迴旋加速器的帶電粒子照射鋅靶製得。\n❌ (A) 醫用 ¹³¹I 通常取自反應爐分裂產物，或由碲靶中子活化後取得。\n❌ (C) 醫用 ¹³³Xe 通常從反應爐的核分裂產物中回收。\n❌ (D) 供傳統 ⁹⁹Mo/⁹⁹ᵐTc 產生器使用的 ⁹⁹Mo，主要由反應爐生產。\n📚 出處：醫用放射核種・迴旋加速器與反應爐的常規製備途徑"
@@ -245,10 +245,10 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "type": "single",
    "q": "下列何者可特異性地結合於多巴胺轉運體（dopamine transporter）上，而用於巴金森氏病的診斷？",
    "o": [
-    "99mTc-ECD",
-    "99mTc-HMPAO",
-    "123I-β-CIT",
-    "123I-MIBG"
+    "⁹⁹ᵐTc-ECD",
+    "⁹⁹ᵐTc-HMPAO",
+    "¹²³I-β-CIT",
+    "¹²³I-MIBG"
    ],
    "a": 2,
    "exp": "✅ (C) ¹²³I-β-CIT 可結合紋狀體突觸前末梢的多巴胺轉運體。紋狀體攝取下降支持黑質紋狀體多巴胺系統退化。\n❌ (A) ECD 的腦內分布主要反映局部腦血流。\n❌ (B) HMPAO 也是腦灌注示蹤劑，無法直接測量多巴胺轉運體。\n❌ (D) MIBG 是正腎上腺素類似物，可評估心臟交感神經末梢功能。\n📚 出處：神經核醫・突觸前多巴胺轉運體造影"
@@ -273,10 +273,10 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "type": "single",
    "q": "下列放射藥物何者最適於用在心電圖閘門心肌灌注單光子電腦斷層掃描（ECG-gated myocardial perfusion SPECT），計算心臟射出分率（ejection fraction）和評估局部心壁運動（regional wall motion）？",
    "o": [
-    "201Tl-TlCl",
-    "99mTc-labeled red blood cells",
-    "99mTc-sestamibi",
-    "123I-MIBG"
+    "²⁰¹Tl-TlCl",
+    "⁹⁹ᵐTc-labeled red blood cells",
+    "⁹⁹ᵐTc-sestamibi",
+    "¹²³I-MIBG"
    ],
    "a": 2,
    "exp": "✅ (C) ⁹⁹ᵐTc-sestamibi 能顯示心肌灌注，且計數適合心電圖閘門分格。由各時相的心室輪廓可計算射出分率並評估局部心壁運動。\n❌ (A) ²⁰¹Tl 可做灌注造影，但光子能量與分格後的計數條件通常較不利。\n❌ (B) 標記紅血球適合閘門血池造影，可測射出分率，但無法同時顯示心肌灌注分布。\n❌ (D) MIBG 主要評估心臟交感神經支配。\n📚 出處：核醫心臟學・心電圖閘門心肌灌注 SPECT"
@@ -287,10 +287,10 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "type": "single",
    "q": "阿茲海默氏病主要的病理機轉與β類澱粉蛋白（β-amyloid peptides）在腦中的沉積有關，下列何種放射藥物是用來偵測腦中類澱粉蛋白？",
    "o": [
-    "18F-AV-133",
-    "11C-PIB",
-    "18F-FDG",
-    "123I-IBZM"
+    "¹⁸F-AV-133",
+    "¹¹C-PIB",
+    "¹⁸F-FDG",
+    "¹²³I-IBZM"
    ],
    "a": 1,
    "exp": "✅ (B) ¹¹C-PiB 可結合纖維狀 β 類澱粉蛋白，用 PET 顯示腦皮質類澱粉斑塊的分布。\n❌ (A) ¹⁸F-AV-133 的標的是第二型囊泡單胺轉運體（VMAT2）。\n❌ (C) FDG 顯示局部葡萄糖代謝，能反映神經功能變化，無法直接標記斑塊。\n❌ (D) ¹²³I-IBZM 主要結合多巴胺 D₂ 類受體。\n📚 出處：失智症分子影像・類澱粉蛋白 PET 與神經傳導示蹤劑"
@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "q": "下列有關腦血流灌注造影放射藥物⁹⁹ᵐTc-HMPAO與⁹⁹ᵐTc-ECD的敘述，何者錯誤？",
    "o": [
     "二者都是親水性（hydrophilic），經主動運輸原理通過血腦障壁",
-    "99mTc-HMPAO在頭皮及臉部軟組織的非特異性吸收較99mTc-ECD明顯",
+    "⁹⁹ᵐTc-HMPAO在頭皮及臉部軟組織的非特異性吸收較⁹⁹ᵐTc-ECD明顯",
     "可使用acetazolamide的血管擴張劑，提高短暫性腦缺血發作的診斷敏感度",
     "二者滯留在腦部的機轉不同"
    ],
@@ -442,7 +442,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "o": [
     "PET/CT較單獨使用PET或CT會增加偽陽性與偽陰性率",
     "電腦斷層（computed tomography, CT）能提供腫瘤原發處與其區域性轉移之解剖結構性資訊",
-    "18F-FDG PET可提供與腫瘤代謝有關之功能性資訊",
+    "¹⁸F-FDG PET可提供與腫瘤代謝有關之功能性資訊",
     "PET/CT之正確性較單獨使用PET或CT來得更好"
    ],
    "a": 0,
@@ -454,10 +454,10 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "type": "single",
    "q": "下列何種放射藥物不適合腫瘤造影？",
    "o": [
-    "18F-FDG",
-    "99mTc+3-DMSA",
-    "201Tl-TlCl",
-    "67Ga-citrate"
+    "¹⁸F-FDG",
+    "⁹⁹ᵐTc+3-DMSA",
+    "²⁰¹Tl-TlCl",
+    "⁶⁷Ga-citrate"
    ],
    "a": 1,
    "exp": "✅ (B) 題目指定三價鎝的 ⁹⁹ᵐTc(III)-DMSA，主要累積在腎皮質。曾用於腫瘤造影的是五價鎝的 DMSA，價態是辨別重點。\n❌ (A) FDG 可顯示多種腫瘤的葡萄糖代謝增加。\n❌ (C) ²⁰¹Tl 可被存活腫瘤細胞攝取，曾用於腦瘤等病灶評估。\n❌ (D) ⁶⁷Ga-citrate 可用於部分淋巴瘤等腫瘤的造影。\n📚 出處：放射藥物化學・三價與五價鎝 DMSA 的組織分布"
@@ -466,7 +466,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "18F-FDOPA最適合用於偵測下列何種腫瘤？",
+   "q": "¹⁸F-FDOPA最適合用於偵測下列何種腫瘤？",
    "o": [
     "前列腺癌（prostate cancer）",
     "甲狀腺癌（thyroid cancer）",
@@ -483,9 +483,9 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "q": "下列何者是針對雌激素受體（estrogen receptor）的腫瘤造影劑？",
    "o": [
     "16β-¹⁸F-fluoro-5α-dihydrotestosterone (¹⁸F-FDHT)",
-    "16α-17β-18F-fluoroestradiol (18F-FES)",
-    "18F-FLT",
-    "18F-FDOPA"
+    "16α-17β-18F-fluoroestradiol (¹⁸F-FES)",
+    "¹⁸F-FLT",
+    "¹⁸F-FDOPA"
    ],
    "a": 1,
    "exp": "✅ (B) ¹⁸F-FES 是雌二醇類似物，可與雌激素受體結合，顯示腫瘤病灶的受體表現。\n❌ (A) FDHT 是雙氫睪固酮類似物，標的是雄性素受體。\n❌ (C) FLT 是胸苷類似物，主要反映與細胞增殖有關的胸苷激酶活性。\n❌ (D) FDOPA 反映胺基酸運輸與脫羧，可用於部分神經內分泌腫瘤。\n📚 出處：腫瘤分子影像・性荷爾蒙受體 PET 示蹤劑"
@@ -498,7 +498,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "o": [
     "對於偵測何杰金氏淋巴瘤（Hodgkin’s lymphoma）的敏感度高於偵測大腸癌的敏感度",
     "攝影時應使用低能量準直儀（low energy collimator）",
-    "67Ga-citrate 注射入人體後的前12小時，主要是經由腸胃道排泄出去",
+    "⁶⁷Ga-citrate 注射入人體後的前12小時，主要是經由腸胃道排泄出去",
     "一般在⁶⁷Ga-citrate 注射2小時後進行攝影"
    ],
    "a": 0,
@@ -609,10 +609,10 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "type": "single",
    "q": "庫辛氏症（Cushing’s syndrome）的病人可以進行下列何者核醫造影檢查？",
    "o": [
-    "131I-NP-59評估腎上腺皮質",
-    "131I-NP-59評估腎上腺髓質",
-    "131I-MIBG評估腎上腺皮質",
-    "131I-MIBG評估腎上腺髓質"
+    "¹³¹I-NP-59評估腎上腺皮質",
+    "¹³¹I-NP-59評估腎上腺髓質",
+    "¹³¹I-MIBG評估腎上腺皮質",
+    "¹³¹I-MIBG評估腎上腺髓質"
    ],
    "a": 0,
    "exp": "✅ (A) 庫辛氏症候群的特徵是皮質醇過多。NP-59 是膽固醇類似物，可顯示製造皮質醇的腎上腺皮質之功能分布。\n❌ (B) NP-59 進入類固醇合成組織，無法用來評估髓質的兒茶酚胺功能。\n❌ (C) MIBG 主要由交感神經及髓質嗜鉻細胞攝取。\n❌ (D) MIBG 確可評估髓質，但庫辛氏症所涉及的皮質醇由皮質分泌。\n📚 出處：腎上腺核醫・皮質醇過多與 NP-59 皮質造影"
@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "111In-octreotide 核醫造影，主要用於下列何種疾病之評估？",
+   "q": "¹¹¹In-octreotide 核醫造影，主要用於下列何種疾病之評估？",
    "o": [
     "神經內分泌瘤",
     "泌尿系統腫瘤",
@@ -679,7 +679,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-MAA經肝動脈導管注射後進行造影，主要用於下列何種情況？",
+   "q": "⁹⁹ᵐTc-MAA經肝動脈導管注射後進行造影，主要用於下列何種情況？",
    "o": [
     "偵測肝－肺分流",
     "鑑別診斷肝血管瘤",
@@ -707,7 +707,7 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-DTPA氣霧化懸浮粒子（aerosol particles）的粒徑約為多少？",
+   "q": "⁹⁹ᵐTc-DTPA氣霧化懸浮粒子（aerosol particles）的粒徑約為多少？",
    "o": [
     "0.01～10 nm",
     "0.5～3 µm",
@@ -776,12 +776,12 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "比較靜脈注射99mTc-sulfur colloid與99mTc-DISIDA後，因藥物分布所造成的器官輻射劑量，下列敘述何者錯誤？",
+   "q": "比較靜脈注射⁹⁹ᵐTc-sulfur colloid與⁹⁹ᵐTc-DISIDA後，因藥物分布所造成的器官輻射劑量，下列敘述何者錯誤？",
    "o": [
-    "99mTc-sulfur colloid在肝臟造成的輻射劑量最高",
-    "99mTc-sulfur colloid對於脾臟造成的輻射劑量比膽囊高",
-    "99mTc-DISIDA在膽囊造成的輻射劑量最高",
-    "99mTc-DISIDA對於大腸造成的輻射劑量比肝臟高"
+    "⁹⁹ᵐTc-sulfur colloid在肝臟造成的輻射劑量最高",
+    "⁹⁹ᵐTc-sulfur colloid對於脾臟造成的輻射劑量比膽囊高",
+    "⁹⁹ᵐTc-DISIDA在膽囊造成的輻射劑量最高",
+    "⁹⁹ᵐTc-DISIDA對於大腸造成的輻射劑量比肝臟高"
    ],
    "a": 2
   },
@@ -831,11 +831,11 @@ window.APP_EXAM_PAPERS['rad-106-2-rad6'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "下列何種射源，能量與125I相近，常用來校正放射免疫分析專用的加馬計數器？",
+   "q": "下列何種射源，能量與¹²⁵I相近，常用來校正放射免疫分析專用的加馬計數器？",
    "o": [
-    "57Co",
-    "137Cs",
-    "192Ir",
+    "⁵⁷Co",
+    "¹³⁷Cs",
+    "¹⁹²Ir",
     "129I"
    ],
    "a": 3,

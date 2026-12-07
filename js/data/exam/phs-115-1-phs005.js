@@ -246,7 +246,7 @@ window.APP_EXAM_PAPERS['phs-115-1-phs005'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "依據國際癌症研究機構（IARC）將致癌物質分為 1 級（確定為人類致癌物，carcinogenic to humans） ＿＿＿ 、2A 級（很可能為人類致癌物，probably carcinogenic to humans） 、2B 級（可能為人類致癌物，possibly carcinogenic to humans）與 3 級（尚無法分類，not classifiable as to human carcinogenicity）四組，「室外空氣污染（Outdoor Air Pollution）」目前被分類為那一組？",
+   "q": "依據國際癌症研究機構（IARC）將致癌物質分為 1 級（確定為人類致癌物，carcinogenic to humans） ＿＿＿ 、2A 級（很可能為人類致癌物，probably carcinogenic to humans）、2B 級（可能為人類致癌物，possibly carcinogenic to humans）與 3 級（尚無法分類，not classifiable as to human carcinogenicity）四組，「室外空氣污染（Outdoor Air Pollution）」目前被分類為那一組？",
    "o": [
     "1級",
     "2A 級",

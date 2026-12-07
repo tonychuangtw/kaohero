@@ -493,7 +493,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp5'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個詞組有最多構音特徵的差距（Maximal Opposition ）？",
+   "q": "下列那一個詞組有最多構音特徵的差距（Maximal Opposition）？",
    "o": [
     "手套/手銬",
     "氣球/地球",

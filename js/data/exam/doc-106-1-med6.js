@@ -36,7 +36,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med6'] = {
    "q": "麻醉藥物的效應可以大致分為催眠（hypnotic）以及止痛（analgesic）兩大方面來獨立考量，前者是麻醉深度監測（monitoring of the depth of anesthesia）的主要範疇。下列關於麻醉深度監測的敘述，何者錯誤？",
    "o": [
     "麻醉的深度可以用腦波圖（electroencephalogram, EEG）或由腦波圖計算出來的相關指標進行監測，主要是因為這些指標和麻醉藥物所導致的鎮靜、失憶（amnesia）、意識喪失、以及腦部代謝率降低相關性很高",
-    "手術過程中麻醉深度不足，可能導致病患術中清醒（intraoperative awareness） ，低體溫時，其發生率較高",
+    "手術過程中麻醉深度不足，可能導致病患術中清醒（intraoperative awareness），低體溫時，其發生率較高",
     "越來越多的證據顯示，術中進行麻醉深度監測，有助於降低病患術中清醒的發生率。但是，進行此項監測，並不能保證病患完全不會發生術中清醒",
     "在病患可以承受的範圍內，儘量維持適當而且穩定的吸入性麻醉氣體濃度，有助於減少病患術中清醒的發生"
    ],
@@ -1008,7 +1008,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med6'] = {
    "q": "下列何者最不常用於吞嚥功能的評估？",
    "o": [
     "理學檢查（physical examination）",
-    "動態吞嚥攝影（videofluorographic swallowing study ）",
+    "動態吞嚥攝影（videofluorographic swallowing study）",
     "電腦斷層咽喉掃描（CT scan of pharynx）",
     "纖維內視鏡吞嚥檢查（fiberoptic endoscopic examination of swallowing）"
    ],

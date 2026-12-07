@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['chu-106-1-e017'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "假如 A 及 B 是獨立事件（Independent Event），且知 P（A）= 0.7 及 P（B）= 0.15，則 P（ A ∪ B ）=？",
+   "q": "假如 A 及 B 是獨立事件（Independent Event），且知 P（A）= 0.7 及 P（B）= 0.15，則 P（A ∪ B）=？",
    "o": [
     "0.85",
     "0.645",
@@ -374,7 +374,7 @@ window.APP_EXAM_PAPERS['chu-106-1-e017'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "一完全隨機實驗設計包含 5 個處理，且每個處理中都有 13 個觀察值被記錄（全部共有 65 個觀察值） 。變異數分析表（ANOVA）呈現如下表，則檢定不同處理間的平均數是否完全相同的 F 值為：\n變異來源｜平方和（Sum of Squares） 自由度（degree of freedom） 均方和（Mean Square）｜F\n處理間｜200\n處理內（誤差）\n總和｜600",
+   "q": "一完全隨機實驗設計包含 5 個處理，且每個處理中都有 13 個觀察值被記錄（全部共有 65 個觀察值）。變異數分析表（ANOVA）呈現如下表，則檢定不同處理間的平均數是否完全相同的 F 值為：\n變異來源｜平方和（Sum of Squares） 自由度（degree of freedom） 均方和（Mean Square）｜F\n處理間｜200\n處理內（誤差）\n總和｜600",
    "o": [
     "5.5",
     "6.5",

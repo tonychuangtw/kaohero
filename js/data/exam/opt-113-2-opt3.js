@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['opt-113-2-opt3'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "有關動眼功能異常（Ocular Motor Dysfunction）如平順追視（pursuit） 、跳躍追視（saccadic）及固視（fixation）等異常的處理先後順序為：①屈光異常的矯正 ②運用附加鏡片調整 ③視覺訓練 ④開刀處理",
+   "q": "有關動眼功能異常（Ocular Motor Dysfunction）如平順追視（pursuit）、跳躍追視（saccadic）及固視（fixation）等異常的處理先後順序為：①屈光異常的矯正 ②運用附加鏡片調整 ③視覺訓練 ④開刀處理",
    "o": [
     "①②③",
     "①②④",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['opt-113-2-opt3'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "對比敏感度的光柵敏感度上限（grating acuity limit） ，或稱截止頻率（cutoff frequency）為 30 cycles per degree，對應的 Snellen 視力為：",
+   "q": "對比敏感度的光柵敏感度上限（grating acuity limit），或稱截止頻率（cutoff frequency）為 30 cycles per degree，對應的 Snellen 視力為：",
    "o": [
     "20/15",
     "20/20",
@@ -144,7 +144,7 @@ window.APP_EXAM_PAPERS['opt-113-2-opt3'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "下列檢查：馬竇氏鏡檢查（Maddox rod test）、方斯沃斯－孟賽爾（Farnsworth Munsell 100 Hue Test）、手電筒搖擺檢查（the swinging flashlight test）、阿姆斯勒方格表檢測（Amsler chart） 、亂點 E 檢測（Random Dot E test）等檢查，其檢測目的之對應者依序為何？①瞳孔功能檢查 ②立體感檢查 ③黃斑部功能檢測 ④色覺檢查 ⑤斜視偏移量",
+   "q": "下列檢查：馬竇氏鏡檢查（Maddox rod test）、方斯沃斯－孟賽爾（Farnsworth Munsell 100 Hue Test）、手電筒搖擺檢查（the swinging flashlight test）、阿姆斯勒方格表檢測（Amsler chart）、亂點 E 檢測（Random Dot E test）等檢查，其檢測目的之對應者依序為何？①瞳孔功能檢查 ②立體感檢查 ③黃斑部功能檢測 ④色覺檢查 ⑤斜視偏移量",
    "o": [
     "⑤④①③②",
     "⑤①③④②",
@@ -200,7 +200,7 @@ window.APP_EXAM_PAPERS['opt-113-2-opt3'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "甲、乙兩位驗光師對同一位病人進行視網膜檢影鏡鏡檢法（retinoscopy） ，兩位驗光師的工作距離分別是66.7 cm 及 50 cm。甲驗光師以鏡片-6.00DS/-1.50DC × 90 達到中和點。假設兩位驗光師皆能準確測出病人的度數，乙驗光師用來中和的鏡片度數為何？",
+   "q": "甲、乙兩位驗光師對同一位病人進行視網膜檢影鏡鏡檢法（retinoscopy），兩位驗光師的工作距離分別是66.7 cm 及 50 cm。甲驗光師以鏡片-6.00DS/-1.50DC × 90 達到中和點。假設兩位驗光師皆能準確測出病人的度數，乙驗光師用來中和的鏡片度數為何？",
    "o": [
     "-5.50DS/-1.00DC × 90",
     "-6.00DS/-1.50DC × 90",
@@ -325,7 +325,7 @@ window.APP_EXAM_PAPERS['opt-113-2-opt3'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "關於傑克森交叉圓柱鏡檢查法（Jackson’s cross-cylinder lens test） ，下列何者最不適當？",
+   "q": "關於傑克森交叉圓柱鏡檢查法（Jackson’s cross-cylinder lens test），下列何者最不適當？",
    "o": [
     "一般而言，我們會先找出柱面鏡軸度（cylinder axis）而非柱面鏡度數（cylinder power）",
     "通常我們會告訴病人交叉圓柱鏡的兩個情況可能都是模糊的，但是請病人告訴我們那個比較清晰或比較不模糊",
@@ -520,7 +520,7 @@ window.APP_EXAM_PAPERS['opt-113-2-opt3'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "遮蓋檢驗（cover test）結果，看遠方 6 公尺處有 15 稜鏡度的外隱斜位（exophoria） ，看 40 公分處為 0 正斜位（orthophoria），兩眼瞳孔距離看遠方為 60 毫米，看近處為 57 毫米，以眼隱斜位計算法（Phoria method）計算，調節性內聚力與調節力的比值（AC/A ratio）為：",
+   "q": "遮蓋檢驗（cover test）結果，看遠方 6 公尺處有 15 稜鏡度的外隱斜位（exophoria），看 40 公分處為 0 正斜位（orthophoria），兩眼瞳孔距離看遠方為 60 毫米，看近處為 57 毫米，以眼隱斜位計算法（Phoria method）計算，調節性內聚力與調節力的比值（AC/A ratio）為：",
    "o": [
     "6",
     "9",

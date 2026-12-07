@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsib008'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "計算機網路中的延遲效應，影響網路效能甚劇烈。有一串流媒體到達佇列的速率為 V（packets/s） ，連結的傳輸速率為 R（bits/s） ，每一封包含有 L（bits），試問該串流媒體的流量強度 LV / R 較合理的值為何？",
+   "q": "計算機網路中的延遲效應，影響網路效能甚劇烈。有一串流媒體到達佇列的速率為 V（packets/s），連結的傳輸速率為 R（bits/s），每一封包含有 L（bits），試問該串流媒體的流量強度 LV / R 較合理的值為何？",
    "o": [
     "LV / R > 2",
     "LV / R = 1",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsib008'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "假設用戶端 A 上的程序（process） ，藉由 socket 欲傳送一段應用程式的資料給伺服端 B 上的程序，該 socket不需含何種資訊？",
+   "q": "假設用戶端 A 上的程序（process），藉由 socket 欲傳送一段應用程式的資料給伺服端 B 上的程序，該 socket不需含何種資訊？",
    "o": [
     "來源端 IP 的位址",
     "目的端 IP 的位址",
@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsib008'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Scheme 語言是屬於 LISP 串列式語言之一，若函式 getLast 定義為取出串列最後的元素；getTheRest 定義為取出串列除第一個元素外的剩餘元素；若 List = {2, 0, 1, 2, 0, 1, 0, 7}，試問（getLast（getTheRest（getTheRest List ）））輸出為何？",
+   "q": "Scheme 語言是屬於 LISP 串列式語言之一，若函式 getLast 定義為取出串列最後的元素；getTheRest 定義為取出串列除第一個元素外的剩餘元素；若 List = {2, 0, 1, 2, 0, 1, 0, 7}，試問（getLast（getTheRest（getTheRest List）））輸出為何？",
    "o": [
     "2",
     "7",

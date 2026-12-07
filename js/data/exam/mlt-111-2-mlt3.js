@@ -541,7 +541,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt3'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "若病人血液pH = 7.4，[依據Henderson-Hasselbalch equation 推算：pH＝pK ＋log（HPO 2-/ H PO -），pK =a 4 2 4 a6.8]，則此病人檢體中磷酸氫根（HPO42-）與磷酸二氫根（H2 PO4-）之比值約為多少？",
+   "q": "若病人血液pH = 7.4，[依據Henderson-Hasselbalch equation 推算：pH＝pKa＋log（HPO₄²⁻/H₂PO₄⁻），pKa＝6.8]，則此病人檢體中磷酸氫根（HPO₄²⁻）與磷酸二氫根（H₂PO₄⁻）之比值約為多少？",
    "o": [
     "1",
     "4",

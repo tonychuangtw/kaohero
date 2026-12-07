@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['opt-110-2-opt3'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "色盲本檢查，亦稱為假同色圖法（pseudoisochromatic plates） ，下列那一種檢查可同時篩檢紅綠色與黃藍色色覺異常？",
+   "q": "色盲本檢查，亦稱為假同色圖法（pseudoisochromatic plates），下列那一種檢查可同時篩檢紅綠色與黃藍色色覺異常？",
    "o": [
     "石原氏色盲測驗（Ishihara color test）",
     "德沃林顏色視覺測驗（Dvorine plates color test）",
@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['opt-110-2-opt3'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "一位 20 歲的患者進行自覺式驗光，以紅綠雙色檢查（duochrome）一直無法調整到紅綠的視標一樣清楚，當加入+0.25 DS 時紅色視標比較清楚（綠變紅） ，但拿掉它時又變回綠色視標比較清楚（紅變綠） 。若要再進行傑克森交叉圓柱鏡（JCC）測量散光，下列敘述何者最正確？",
+   "q": "一位 20 歲的患者進行自覺式驗光，以紅綠雙色檢查（duochrome）一直無法調整到紅綠的視標一樣清楚，當加入+0.25 DS 時紅色視標比較清楚（綠變紅），但拿掉它時又變回綠色視標比較清楚（紅變綠）。若要再進行傑克森交叉圓柱鏡（JCC）測量散光，下列敘述何者最正確？",
    "o": [
     "應該留在紅色視標清楚，因為紅色清楚時代表最小模糊圈（circle of least confusion）已經精準的在視網膜上",
     "應該留在紅色視標清楚，因為紅色清楚時年輕患者可以透過調節將最小模糊圈調至視網膜上",
@@ -667,12 +667,12 @@ window.APP_EXAM_PAPERS['opt-110-2-opt3'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "根據 Park’s 三步驟（Park’s three-step） ，在主視線（primary gaze）或正前方進行測驗時，觀察到右眼有上偏眼位（hyperdeviation） ，可能與下列何者功能異常相關？",
+   "q": "根據 Park’s 三步驟（Park’s three-step），在主視線（primary gaze）或正前方進行測驗時，觀察到右眼有上偏眼位（hyperdeviation），可能與下列何者功能異常相關？",
    "o": [
-    "右外直肌（right lateral rectus） 、右下直肌（right inferior rectus）、左外直肌（left lateral rectus）、左上斜肌（left superior oblique）",
-    "右內直肌（right medial rectus） 、右上斜肌（right superior oblique）、左下斜肌（left inferior oblique）、左內直肌（left medial rectus）",
-    "右上斜肌（right superior oblique） 、右下直肌（right inferior rectus）、左上直肌（left superior rectus）、左下斜肌（left inferior oblique）",
-    "右上直肌（right superior rectus） 、右下斜肌（right inferior oblique）、左上斜肌（left superior oblique）、左下直肌（left inferior rectus）"
+    "右外直肌（right lateral rectus）、右下直肌（right inferior rectus）、左外直肌（left lateral rectus）、左上斜肌（left superior oblique）",
+    "右內直肌（right medial rectus）、右上斜肌（right superior oblique）、左下斜肌（left inferior oblique）、左內直肌（left medial rectus）",
+    "右上斜肌（right superior oblique）、右下直肌（right inferior rectus）、左上直肌（left superior rectus）、左下斜肌（left inferior oblique）",
+    "右上直肌（right superior rectus）、右下斜肌（right inferior oblique）、左上斜肌（left superior oblique）、左下直肌（left inferior rectus）"
    ],
    "a": 2,
    "exp": "✅ (C) 第一步見右眼相對上偏，先找右眼的下轉肌與左眼的上轉肌。右眼下轉肌為上斜肌、下直肌，左眼上轉肌為上直肌、下斜肌。\n❌ (A) 兩眼外直肌主要使眼球外轉，左上斜肌也不負責上轉。\n❌ (B) 兩眼內直肌主要負責內轉，不在這四條垂直作用肌之中。\n❌ (D) 所列為右眼上轉肌與左眼下轉肌，無力時偏斜方向相反。\n📚 出處：Parks–Bielschowsky 三步驟的第一步與眼外肌垂直作用。"
@@ -697,7 +697,7 @@ window.APP_EXAM_PAPERS['opt-110-2-opt3'] = {
    "type": "single",
    "q": "3 歲大的孩子被家長發現有左眼內斜視，下列處置何者最不適當？",
    "o": [
-    "如果檢查發現有遠視，可能要考慮是全調節性內斜視（fully accommodative esotropia） ，如果要矯正這類的內斜視，必須在睫狀肌麻痺下驗光（cycloplegic refraction）把眼鏡的遠視度數配足",
+    "如果檢查發現有遠視，可能要考慮是全調節性內斜視（fully accommodative esotropia），如果要矯正這類的內斜視，必須在睫狀肌麻痺下驗光（cycloplegic refraction）把眼鏡的遠視度數配足",
     "除了眼位斜視需要矯正之外，還要注意可能有弱視的問題，所以視力也要評估",
     "如果檢查懷疑是高 AC/A 比（high AC/A ratio）內斜視，可以考慮配雙焦點眼鏡（bifocals）",
     "應該建議他立刻接受手術矯正"

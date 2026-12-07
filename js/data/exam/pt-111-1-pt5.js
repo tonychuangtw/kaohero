@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['pt-111-1-pt5'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "一位頸部神經根病變患者，左手第4及5指會麻，低頭會引起頭暈，頸部後仰到最後角度時會誘發手麻症狀，於正中位置下頸部壓迫測試（cervical compression test）為陰性，頸部拉離測試（distraction test）會不舒服，上臂神經張力測試（upper limb tension test ）為陰性，頸椎關節活動在上頸椎活動度過大（hypermobility），下頸椎活動度不足（hypomobility），下列何種治療最為恰當？",
+   "q": "一位頸部神經根病變患者，左手第4及5指會麻，低頭會引起頭暈，頸部後仰到最後角度時會誘發手麻症狀，於正中位置下頸部壓迫測試（cervical compression test）為陰性，頸部拉離測試（distraction test）會不舒服，上臂神經張力測試（upper limb tension test）為陰性，頸椎關節活動在上頸椎活動度過大（hypermobility），下頸椎活動度不足（hypomobility），下列何種治療最為恰當？",
    "o": [
     "頸部牽引",
     "上頸椎關節鬆動術",

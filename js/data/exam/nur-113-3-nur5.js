@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['nur-113-3-nur5'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "王女士，遭遇嚴重土石流而家園全毀，倖存後診斷為創傷後壓力症（posttraumatic stress disorder） ，下列敘述何者最不適切？",
+   "q": "王女士，遭遇嚴重土石流而家園全毀，倖存後診斷為創傷後壓力症（posttraumatic stress disorder），下列敘述何者最不適切？",
    "o": [
     "應等待病人做好心理準備才進行危機處理，預後較佳",
     "對人有疏離或與他人疏離，無法感到幸福與被愛",

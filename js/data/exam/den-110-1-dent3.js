@@ -206,9 +206,9 @@ window.APP_EXAM_PAPERS['den-110-1-dent3'] = {
    "q": "上顎左側第一大臼齒（如圖），圖",
    "o": [
     "B為正角度拍攝之X光片，則圖Ｃ之拍攝角度為何？根管由近心至遠心分別為何？A.近心偏移角度（mesisl shift）；腭根管（palatal canal），近心頰側1根管（MB1 canal）， 近心頰側2根管（MB2 canal），遠心頰側根管（DB canal）",
-    "遠心偏移角度（distal shift）；腭根管（palatal canal），近心頰側1根管（MB1 canal）， 近心頰側2根管（MB2 canal），遠心頰側根管（DB canal）",
-    "近心偏移角度（mesisl shift）；腭根管（palatal canal），近心頰側2根管（MB2 canal）， 近心頰側1根管（MB1 canal），遠心頰側根管（DB canal）",
-    "遠心偏移角度（distal shift）；腭根管（palatal canal），近心頰側2根管（MB2 canal）， 近心頰側1根管（MB1 canal），遠心頰側根管（DB canal）"
+    "遠心偏移角度（distal shift）；腭根管（palatal canal），近心頰側1根管（MB1 canal），近心頰側2根管（MB2 canal），遠心頰側根管（DB canal）",
+    "近心偏移角度（mesisl shift）；腭根管（palatal canal），近心頰側2根管（MB2 canal），近心頰側1根管（MB1 canal），遠心頰側根管（DB canal）",
+    "遠心偏移角度（distal shift）；腭根管（palatal canal），近心頰側2根管（MB2 canal），近心頰側1根管（MB1 canal），遠心頰側根管（DB canal）"
    ],
    "a": 2,
    "fig": "img/q/110020_304_33_14.webp",

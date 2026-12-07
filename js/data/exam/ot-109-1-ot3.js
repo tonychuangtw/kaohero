@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['ot-109-1-ot3'] = {
    "type": "single",
    "q": "職能治療師請個案依圖片做豆豆板的活動，過程中會因與他人交談而中斷，交談結束後，需要旁邊看護提醒，個案才能回神看著豆豆板，繼續完成活動。依上述狀況判斷個案可能是屬於何種注意力的缺失？",
    "o": [
-    "持續性注意力（sustained attention ）",
+    "持續性注意力（sustained attention）",
     "分散性注意力（divided attention）",
     "選擇性注意力（selective attention）",
     "交替性注意力（alternating attention）"

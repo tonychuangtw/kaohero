@@ -62,7 +62,7 @@ window.APP_EXAM_PAPERS['nut-112-2-nut1'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "有一病人因為心肌梗塞造成心臟左心室收縮不全（systolic dysfunction） ，關於其心臟功能改變的敘述，下列何者錯誤？",
+   "q": "有一病人因為心肌梗塞造成心臟左心室收縮不全（systolic dysfunction），關於其心臟功能改變的敘述，下列何者錯誤？",
    "o": [
     "心搏血量（stroke volume）下降",
     "心室功能曲線（ventricular-function curve）左移",
@@ -93,7 +93,7 @@ window.APP_EXAM_PAPERS['nut-112-2-nut1'] = {
    "q": "關於物質通過細胞膜方式的淨流動方向，下列何者錯誤？",
    "o": [
     "擴散通透雙脂層（lipid bilayer）：高濃度到低濃度",
-    "擴散通過蛋白通道（protein channel） ：低濃度到高濃度",
+    "擴散通過蛋白通道（protein channel）：低濃度到高濃度",
     "初級主動運輸（primary active transport）：低濃度到高濃度",
     "二級主動運輸（secondary active transport）：低濃度到高濃度"
    ],
@@ -358,7 +358,7 @@ window.APP_EXAM_PAPERS['nut-112-2-nut1'] = {
    "type": "single",
    "q": "對於嘌呤核苷酸（purine nucleotides）分解的敘述，下列何者正確？",
    "o": [
-    "人體內嘌呤核苷酸分解過程是由核苷酸（nucleotides）降解為核苷（nucleosides） ，再由核苷降解為鹼基，最後形成終產物",
+    "人體內嘌呤核苷酸分解過程是由核苷酸（nucleotides）降解為核苷（nucleosides），再由核苷降解為鹼基，最後形成終產物",
     "人體內嘌呤核苷酸分解過程包括還原作用（reduction）與轉胺作用（transamination）",
     "人體內具有酵素可將嘌呤環狀結構打開而形成中間產物尿囊素（allantoin）",
     "人體內分解嘌呤之最終產物為尿素（urea）"
@@ -468,7 +468,7 @@ window.APP_EXAM_PAPERS['nut-112-2-nut1'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "肝臟缺乏下列何者酵素，使得酮體無法代謝為乙醯輔酶 A（acetyl-CoA） ，故無法以酮體作為能量來源？",
+   "q": "肝臟缺乏下列何者酵素，使得酮體無法代謝為乙醯輔酶 A（acetyl-CoA），故無法以酮體作為能量來源？",
    "o": [
     "HMG-CoA lyase",
     "β-3-hydroxybutyrate dehydrogenase",

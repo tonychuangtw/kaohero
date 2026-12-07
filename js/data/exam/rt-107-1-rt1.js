@@ -1095,7 +1095,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt1'] = {
     "將血管收縮素原（angiotensinogen）轉換為第一血管張力素（angiotensin I）",
     "將第一血管張力素（angiotensin I）轉換為第二血管張力素（angiotensin II）",
     "分解緩動素（bradykinin）",
-    "分解 P 物質（substance P ）"
+    "分解 P 物質（substance P）"
    ],
    "a": 0,
    "exp": "✅ (A) 將血管張力素原切成血管張力素 I 的酵素是腎素。血管張力素轉換酶（ACE）作用在接下來的步驟。\n❌ (B) ACE 可將血管張力素 I 轉成具有血管收縮作用的血管張力素 II。\n❌ (C) ACE 又稱激肽酶 II，可分解具血管擴張作用的緩激肽。\n❌ (D) P 物質也是 ACE 可分解的胜肽受質。\n📚 出處：心血管藥理學「腎素－血管張力素系統與 ACE 的受質」"

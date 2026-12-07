@@ -123,7 +123,7 @@ window.APP_EXAM_PAPERS['psy-108-2-psya002'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "依據 Kring et al.（2016） ，療效研究法（treatment outcome study）中，被視為有實證療效（empirically supported treatments）所需的評估標準，不包括下列何者？",
+   "q": "依據 Kring et al.（2016），療效研究法（treatment outcome study）中，被視為有實證療效（empirically supported treatments）所需的評估標準，不包括下列何者？",
    "o": [
     "需將研究參與者隨機分配到治療組、或與治療組做比較的控制組或對照組（a control or comparison group）",
     "需有足夠大的樣本用於統計分析",

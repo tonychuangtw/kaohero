@@ -255,7 +255,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "呼吸調控 （breathing control） 可以有效改善阻塞性呼吸道疾病患者臨床症狀，下列那些敘述正確？ ①COPD 患者坐下身體往前傾，主要目的是增加呼吸輔助肌 （accessory muscle） 的收縮，減少喘的感覺 ② 噘嘴氏呼吸 （ pursed-lip breathing）可增加吐氣時呼吸道正壓，減少小氣道提前塌陷 ③COPD患者吐氣期使用PEP（positive expiratory pressure）訓練，易增加氣體貯留，加重呼吸肌肉負擔 ④COPD患者洗澡時特別喘，一部分是空氣潮濕增加呼吸道亂流與阻力，一部分是因洗澡動作病人無法有效用橫膈膜呼吸",
+   "q": "呼吸調控 （breathing control） 可以有效改善阻塞性呼吸道疾病患者臨床症狀，下列那些敘述正確？ ①COPD 患者坐下身體往前傾，主要目的是增加呼吸輔助肌 （accessory muscle） 的收縮，減少喘的感覺 ② 噘嘴氏呼吸 （pursed-lip breathing）可增加吐氣時呼吸道正壓，減少小氣道提前塌陷 ③COPD患者吐氣期使用PEP（positive expiratory pressure）訓練，易增加氣體貯留，加重呼吸肌肉負擔 ④COPD患者洗澡時特別喘，一部分是空氣潮濕增加呼吸道亂流與阻力，一部分是因洗澡動作病人無法有效用橫膈膜呼吸",
    "o": [
     "①②③",
     "僅①④",
@@ -613,7 +613,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt5'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列接受手術的病人，何者最可能發生術後肺部併發症（ postoperative pulmonary complications）？",
+   "q": "下列接受手術的病人，何者最可能發生術後肺部併發症（postoperative pulmonary complications）？",
    "o": [
     "一個打籃球時撞到硬腦膜下出血的大學生",
     "一個因車禍導致腹腔內出血休克的中年計程車司機",

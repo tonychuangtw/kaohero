@@ -431,7 +431,7 @@ window.APP_EXAM_PAPERS['den-111-1-dent2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "具有相同熱傳導（thermal conductivity）的材料，在何種密度（density）和比熱（specific heat）條件下， 會有較低的熱擴散（thermal diffusivity）？",
+   "q": "具有相同熱傳導（thermal conductivity）的材料，在何種密度（density）和比熱（specific heat）條件下，會有較低的熱擴散（thermal diffusivity）？",
    "o": [
     "高密度，高比熱",
     "高密度，低比熱",

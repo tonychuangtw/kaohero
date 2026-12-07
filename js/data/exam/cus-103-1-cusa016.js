@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['cus-103-1-cusa016'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "在 A、B 兩人艾吉渥斯箱形（Edgeworth box）圖中，若在原配置點上，A 對 X 與 Y 兩財貨的邊際替代率（ MRSAXY ）大於 B 對 X 與 Y 兩財貨的邊際替代率（ MRSBXY ），則：",
+   "q": "在 A、B 兩人艾吉渥斯箱形（Edgeworth box）圖中，若在原配置點上，A 對 X 與 Y 兩財貨的邊際替代率（MRSAXY）大於 B 對 X 與 Y 兩財貨的邊際替代率（MRSBXY），則：",
    "o": [
     "A 用 X 與 B 交換 Y 可能發生柏瑞圖改善（Pareto improvement）",
     "A 用 X 與 B 交換 Y 必會發生柏瑞圖改善",

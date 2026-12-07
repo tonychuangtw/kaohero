@@ -1104,7 +1104,7 @@ window.APP_EXAM_PAPERS['rad-107-2-rad1'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "有關多發性硬化症（multiple sclerosis ）之病理變化，下列何者正確？",
+   "q": "有關多發性硬化症（multiple sclerosis）之病理變化，下列何者正確？",
    "o": [
     "大腦內基底核的尾核（caudate nuclei）、殼腦（putamen）和蒼白球 (globus pallidus）內的神經元持續退化",
     "大腦皮質萎縮，顯微鏡下可見神經細纖維纏結（neurofibrillary tangles）、老化神經斑塊（senile neuritic plaque）、類澱粉血管病（amyloid angiopathy）",

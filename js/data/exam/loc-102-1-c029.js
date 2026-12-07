@@ -484,7 +484,7 @@ window.APP_EXAM_PAPERS['loc-102-1-c029'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，假設電晶體操作在飽和區，忽略電晶體輸出電阻， ID = 1 mA， CGS = 50 fF，CGD = 10 fF， CDB = 15 fF，且 VGS -VTH = 200 mV，採用米勒（ Miller）趨近法，求位於 Vo 端之VDD 極點頻率為何？（f = 10⁻¹⁵）",
+   "q": "如圖所示之電路，假設電晶體操作在飽和區，忽略電晶體輸出電阻， ID = 1 mA， CGS = 50 fF，CGD = 10 fF， CDB = 15 fF，且 VGS -VTH = 200 mV，採用米勒（Miller）趨近法，求位於 Vo 端之VDD 極點頻率為何？（f = 10⁻¹⁵）",
    "o": [
     "2.12 GHz",
     "4.12 GHz",

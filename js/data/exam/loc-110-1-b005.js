@@ -596,7 +596,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b005'] = {
    "q": "關於政策成果評估之敘述，下列何者錯誤？",
    "o": [
     "檢視政策是否達成預期目標",
-    "包括政策產出（output） 、政策影響（impact）等兩部分",
+    "包括政策產出（output）、政策影響（impact）等兩部分",
     "常使用成本利益分析（cost-benefit analysis）來衡量",
     "探討政策的可評估性"
    ],

@@ -206,7 +206,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med5'] = {
     "根蒂式橫式腹直肌皮瓣（pedicled transverse rectus abdominis myocutaneous, TRAM flaps）比游離式橫式腹直肌皮瓣（free TRAM flaps）較容易有脂肪壞死及腹部無力",
     "淺下腹動脈皮瓣（superficial inferior epigastric artery flaps）可以不用犧牲腹直肌",
     "深下腹動脈穿通支皮瓣（deep inferior epigastric artery perforator flaps）不需要肌肉內剝離（intramuscular dissection）",
-    "游離皮瓣的recipient vessels通常可以接在胸背動靜脈（thoracodorsal artery and vein）或內乳動靜脈（ internal mammary artery and vein）"
+    "游離皮瓣的recipient vessels通常可以接在胸背動靜脈（thoracodorsal artery and vein）或內乳動靜脈（internal mammary artery and vein）"
    ],
    "a": 2,
    "exp": "✅ (C) 錯的是這一項：深下腹動脈穿通支皮瓣的技術核心，就是「在腹直肌內把穿通支一路小心剝離」到主幹，藉此保留整條肌肉；它需要相當費工的肌肉內剝離，只是不犧牲肌肉本身。\n❌ (A) 帶蒂式橫式腹直肌皮瓣靠上腹動脈供血，灌流不如直接吻合下腹動脈的游離型，脂肪壞死與腹壁無力確實較多。\n❌ (B) 淺下腹動脈皮瓣的血管走在腹直肌鞘「淺層」，完全不必進入肌肉，是對腹壁傷害最小的選擇（但血管口徑小、變異多）。\n❌ (D) 游離皮瓣的受區血管最常用胸背動靜脈或內乳動靜脈，敘述正確。\n📚 出處：Grabb and Smith's Plastic Surgery, 8th ed., Ch. Breast Reconstruction。"

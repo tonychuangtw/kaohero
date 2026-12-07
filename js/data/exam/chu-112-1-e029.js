@@ -342,8 +342,8 @@ window.APP_EXAM_PAPERS['chu-112-1-e029'] = {
    "type": "single",
    "q": "有一如圖之 BJT 放大器，若 BJT 之 VCE = 1 V ，則有關對其輸出迴路特性之敘述，下列何者錯誤？",
    "o": [
-    "其電晶體輸出特性（ IC -VCE ）的直流負載線電流端截點為 IC = 5 mA",
-    "其電晶體輸出特性（ IC -VCE ）的直流負載線電壓端截點為 VCE = 1 V",
+    "其電晶體輸出特性（IC -VCE）的直流負載線電流端截點為 IC = 5 mA",
+    "其電晶體輸出特性（IC -VCE）的直流負載線電壓端截點為 VCE = 1 V",
     "其 C-E 迴路之靜態電流為 ICQ = 4.5 mA",
     "此 BJT 應該是操作於主動區（active region）"
    ],
@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['chu-112-1-e029'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示電路，已知空乏型 MOSFET 的 IDSS = 1 mA 、 VGS(TH) = −4 V ，若閘極電流 IG 可忽略不計，汲極電流與汲-源極電壓（ ID ， VDS ）值為何？",
+   "q": "如圖所示電路，已知空乏型 MOSFET 的 IDSS = 1 mA 、 VGS(TH) = −4 V ，若閘極電流 IG 可忽略不計，汲極電流與汲-源極電壓（ID ， VDS）值為何？",
    "o": [
     "（1.5 mA，9 V）",
     "（2.25 mA，7.5 V）",

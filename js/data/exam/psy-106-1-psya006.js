@@ -448,7 +448,7 @@ window.APP_EXAM_PAPERS['psy-106-1-psya006'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "壓力會引發許多生理反應（physiological reactions） ，導致疾病發生的可能性上升。依據 Sarafino 等人（2012）的整理，下列有關壓力與生理反應的描述何者最不恰當？",
+   "q": "壓力會引發許多生理反應（physiological reactions），導致疾病發生的可能性上升。依據 Sarafino 等人（2012）的整理，下列有關壓力與生理反應的描述何者最不恰當？",
    "o": [
     "工作壓力大和高血壓（high blood pressure）有關",
     "當處於壓力下時，血中具活性的血小板（activated platelets）濃度較高",

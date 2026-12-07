@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列何種乳癌病人不僅應執行前哨淋巴切片（sentinel lymph node biopsy） ，還應做腋下淋巴廓清（axillary lymph node dissection）？",
+   "q": "下列何種乳癌病人不僅應執行前哨淋巴切片（sentinel lymph node biopsy），還應做腋下淋巴廓清（axillary lymph node dissection）？",
    "o": [
     "侵襲性乳癌在全乳切除後發現有1顆前哨淋巴有癌轉移",
     "原位乳癌（ductal carcinoma in situ）在全乳切除後發現前哨淋巴無癌轉移",

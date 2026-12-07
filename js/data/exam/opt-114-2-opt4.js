@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['opt-114-2-opt4'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "若配戴後弧半徑 BOZR 7.80 mm，直徑 9.0 mm 度數-4.00 D 硬式隱形眼鏡鏡片，檢查後發現，鏡片中心定位良好，有包覆瞳孔，但眨眼滑動後瞳孔沒有完全包覆，染色型態（NaFl patterns）中心（central zone）平行，插片驗光為-0.50 D、視力 1.0，但有光影，若訂片直徑 9.5 mm，保持相同配式（clinical equivalent fit） ，BOZR 應訂為何？",
+   "q": "若配戴後弧半徑 BOZR 7.80 mm，直徑 9.0 mm 度數-4.00 D 硬式隱形眼鏡鏡片，檢查後發現，鏡片中心定位良好，有包覆瞳孔，但眨眼滑動後瞳孔沒有完全包覆，染色型態（NaFl patterns）中心（central zone）平行，插片驗光為-0.50 D、視力 1.0，但有光影，若訂片直徑 9.5 mm，保持相同配式（clinical equivalent fit），BOZR 應訂為何？",
    "o": [
     "7.80 mm RX=-4.00 D",
     "7.85 mm RX=-4.25 D",
@@ -456,7 +456,7 @@ window.APP_EXAM_PAPERS['opt-114-2-opt4'] = {
    "q": "比較以球面為基礎的鏡片（spherically based lenses）、非球面（aspherica lenses）和非複曲面鏡片（atoric lenses）在球柱鏡上的結構差異，下列敘述何者正確？",
    "o": [
     "以球面為基礎的鏡片製造上前表面為複曲面（toric），後表面為球面",
-    "非球面製造上前表面為複曲面（toric） ，後表面為非球面",
+    "非球面製造上前表面為複曲面（toric），後表面為非球面",
     "非球面製造上前表面為球面，後表面為複曲面（toric）",
     "非複曲面鏡片有多種製作方式，以成品單光鏡：前表面為球面，後表面為非複曲面（atoric）"
    ],

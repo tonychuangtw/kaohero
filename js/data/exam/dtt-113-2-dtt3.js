@@ -610,7 +610,7 @@ window.APP_EXAM_PAPERS['dtt-113-2-dtt3'] = {
    "q": "大範圍之遠心游離端缺牙的活動局部義齒製作時，若咬合排列計畫做成雙側平衡咬合（bilateral balanced occlusion），就咬合器與面弓之選擇，以下何種組合為達到此目標之最低需求？",
    "o": [
     "簡易型咬合器（simple hinge articulator），任意式面弓（arbitrary facebow）",
-    "半可調型咬合器（semi-adjustable articulator） ，耳塞式面弓（ear-piece facebow）",
+    "半可調型咬合器（semi-adjustable articulator），耳塞式面弓（ear-piece facebow）",
     "髁關節型咬合器（Arcon type articulator），運動學面弓（kinematic facebow）",
     "全調型咬合器（fully adjustable articulator），運動學面弓"
    ],

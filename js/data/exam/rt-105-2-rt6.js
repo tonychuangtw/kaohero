@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt6'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "呼吸衰竭病患，原先使用呼吸器之狀況如下：VT = 600 mL，f = 20/min，Ppeak = 30 cmH₂O，Pst = 20 cmH₂O。 若未調整原先之設定，但是突然變成：VT = 600 mL，f = 25/min，Ppeak = 45 cmH₂O，Pst = 35 cmH₂O。 下列何者最為可能？",
+   "q": "呼吸衰竭病患，原先使用呼吸器之狀況如下：VT = 600 mL，f = 20/min，Ppeak = 30 cmH₂O，Pst = 20 cmH₂O。若未調整原先之設定，但是突然變成：VT = 600 mL，f = 25/min，Ppeak = 45 cmH₂O，Pst = 35 cmH₂O。下列何者最為可能？",
    "o": [
     "原有哮喘病，突然急性發作",
     "痰液阻塞氣道",

@@ -524,7 +524,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med4'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個疾病和馬拉色菌（ Malassezia）感染較無關係？",
+   "q": "下列那一個疾病和馬拉色菌（Malassezia）感染較無關係？",
    "o": [
     "汗斑（pityriasis versicolor）",
     "新生兒頭部膿疱病（neonatal cephalic pustulosis）",

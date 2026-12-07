@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['jud-112-1-judb010'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "關於犯罪社會學中芝加哥學派（The Chicago School） ，蕭氏及馬凱（Shaw and Mckay）對少年犯罪的研究結論中，下列敘述何者錯誤？",
+   "q": "關於犯罪社會學中芝加哥學派（The Chicago School），蕭氏及馬凱（Shaw and Mckay）對少年犯罪的研究結論中，下列敘述何者錯誤？",
    "o": [
     "某些地區少年犯特別多而形成少年犯罪地帶",
     "少年犯罪集中於靠近市區之高房價地區，離市區愈遠愈多",

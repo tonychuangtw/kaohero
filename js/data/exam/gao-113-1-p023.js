@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['gao-113-1-p023'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "某個編碼器（encoder）共有 45 條輸入線（輸入值只有 1 個位元是 1，其餘 44 位元是 0） ，則該編碼器至少要有多少條輸出線？",
+   "q": "某個編碼器（encoder）共有 45 條輸入線（輸入值只有 1 個位元是 1，其餘 44 位元是 0），則該編碼器至少要有多少條輸出線？",
    "o": [
     "4",
     "6",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['gao-113-1-p023'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "小明欲將 45 插入如圖所示的二元搜尋樹（Binary Search Tree） ，他應該將 45 放到下列那一個節點（node）？（灰色節點為目前有資料的節點）",
+   "q": "小明欲將 45 插入如圖所示的二元搜尋樹（Binary Search Tree），他應該將 45 放到下列那一個節點（node）？（灰色節點為目前有資料的節點）",
    "o": [
     "丁",
     "戊",
@@ -244,7 +244,7 @@ window.APP_EXAM_PAPERS['gao-113-1-p023'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "若某完滿二元樹（Full binary tree）有 n 個葉節點（Leaf nodes） ，則該樹總共有多少個節點？",
+   "q": "若某完滿二元樹（Full binary tree）有 n 個葉節點（Leaf nodes），則該樹總共有多少個節點？",
    "o": [
     "n",
     "2n-1",

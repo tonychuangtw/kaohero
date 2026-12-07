@@ -1022,7 +1022,7 @@ window.APP_EXAM_PAPERS['pt-107-2-pt6'] = {
     "關節式踝足部支架（hinged ankle-foot orthosis）",
     "地面反作用力式踝足部支架（floor-reaction ankle-foot orthosis）",
     "踝上支架（supra-malleolar orthosis）",
-    "踝固定式踝足部支架（solid ankle-foot orthosis ）"
+    "踝固定式踝足部支架（solid ankle-foot orthosis）"
    ],
    "a": 0,
    "exp": "✅ (A) 關節式踝足支架允許踝關節蹠屈與背屈活動，可防止擺盪期垂足、又保留行走時的踝關節活動，適合被動關節活動度正常者。\n❌ (B) 地面反作用力式支架會將踝固定在蹠屈並把地面反作用力前移，主要用於膝屈曲過度或蹲距步態，不適合單純垂足。\n❌ (C) 踝上支架僅控制踝內外翻，無法矯正垂足。\n❌ (D) 固定式踝足支架完全限制踝動作，雖可防垂足但過度限制，非最佳選擇。\n📚 出處：小兒物理治療學──腦性麻痺步態與踝足部輔具選配原則。"

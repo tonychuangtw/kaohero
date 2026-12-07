@@ -751,10 +751,10 @@ window.APP_EXAM_PAPERS['ot-104-1-ot3'] = {
    "type": "single",
    "q": "為中風患者製作上肢副木以協助降低其肌肉張力，是以何種參考架構來考量？",
    "o": [
-    "生物力學處置（ biomechanical approach）",
-    "感覺動作處置（ sensorimotor approach）",
-    "復健處置（ rehabilitation approach）",
-    "行為矯治（ behavior modification）"
+    "生物力學處置（biomechanical approach）",
+    "感覺動作處置（sensorimotor approach）",
+    "復健處置（rehabilitation approach）",
+    "行為矯治（behavior modification）"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：感覺動作處置架構強調藉由感覺輸入與動作控制來調節肌肉張力，適用於以副木降低張力的介入理念。\n❌ (A) 生物力學處置強調力學與關節結構，非處理張力。\n❌ (C) 復健處置著重代償與角色適應，非張力調節。\n❌ (D) 行為矯治處理行為改變，與張力無關。\n📚 出處：職能治療參考架構（sensorimotor approach）；職能治療理論與實務"
@@ -765,10 +765,10 @@ window.APP_EXAM_PAPERS['ot-104-1-ot3'] = {
    "type": "single",
    "q": "一位住院之中度腦傷病患職能治療原本的治療目標是能重回職場，但經過一段時間訓練並未達到預期的進展，因此將出院目標改為支持性就業，此一臨床推理屬於：",
    "o": [
-    "科學性推理（ scientific reasoning ）",
-    "程序性推理（ procedural reasoning ）",
-    "實用性推理（ pragmatic reasoning ）",
-    "條件性推理（ conditional reasoning ）"
+    "科學性推理（scientific reasoning）",
+    "程序性推理（procedural reasoning）",
+    "實用性推理（pragmatic reasoning）",
+    "條件性推理（conditional reasoning）"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：條件性推理著重考量個案整體生活情境、價值與未來可能，並隨病程調整目標，符合由重返職場改為支持性就業之決策。\n❌ (A) 科學性推理著重診斷與理論假設驗證。\n❌ (B) 程序性推理著重疾病與治療程序的問題解決。\n❌ (C) 實用性推理著重現實環境、資源與制度限制的折衝。\n📚 出處：臨床推理類型（Mattingly & Fleming）；職能治療臨床推理理論"
@@ -807,7 +807,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot3'] = {
    "type": "single",
    "q": "針對類風濕性關節炎個案的休閒活動，下列敘述何者錯誤？",
    "o": [
-    "建議個案執行有氧運動（ aerobic exercise） ，以防止關節滑液腔血流供應減少，增加水腫的機會",
+    "建議個案執行有氧運動（aerobic exercise），以防止關節滑液腔血流供應減少，增加水腫的機會",
     "建議個案在不會引發疼痛的情況下從事活動，可維持其關節活動度及肌耐力",
     "治療師應儘可能設計或建議以大關節動作為主的休閒活動",
     "由於人工關節技術成熟，可建議髖及膝關節置換的個案從事高衝擊之活動（ 如踢足球、滑雪）"
@@ -861,7 +861,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot3'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "具有半側忽略（ hemi-inattention ）現象之個案，通常可觀察到以下那些表現？ ① 在掃瞄活動中會反覆檢查 ② 雜亂無效的掃瞄型式 ③ 會花相對較長的時間完成掃瞄活動 ④ 掃瞄型式侷限在某一側",
+   "q": "具有半側忽略（hemi-inattention）現象之個案，通常可觀察到以下那些表現？ ① 在掃瞄活動中會反覆檢查 ② 雜亂無效的掃瞄型式 ③ 會花相對較長的時間完成掃瞄活動 ④ 掃瞄型式侷限在某一側",
    "o": [
     "僅①③④",
     "僅②③④",
@@ -878,9 +878,9 @@ window.APP_EXAM_PAPERS['ot-104-1-ot3'] = {
    "q": "在詢問視覺功能時，個案抱怨看字雖然沒雙影也看得清楚，但持續看報一陣子便覺得頭痛，眼睛疲勞，字好像會晃動的現象，則治療師推測個案應有下列何項問題？",
    "o": [
     "視覺注意（visual attention）",
-    "追視（ visual tracking ）",
-    "視野（ visual field ）",
-    "眼調節（ accommodation ）"
+    "追視（visual tracking）",
+    "視野（visual field）",
+    "眼調節（accommodation）"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：持續近距離用眼後出現頭痛、眼睛疲勞、字會晃動，是眼睛調節（accommodation）系統無法持續維持焦距的典型表現，故選眼調節問題。\n❌ (A) 視覺注意指能否持續專注於視覺刺激，問題在注意力而非看字模糊或晃動。\n❌ (B) 追視是眼球隨移動物體移動的能力，障礙時主要表現在追讀移動物或眼球動作不平順。\n❌ (C) 視野缺損是周邊或特定區域看不到，與長時間閱讀後疲勞、字晃動無關。\n📚 出處：視覺功能評估（visual perception / accommodation）概念；Pedretti《Occupational Therapy Practice Skills for Physical Dysfunction》視覺知覺章節"
@@ -889,12 +889,12 @@ window.APP_EXAM_PAPERS['ot-104-1-ot3'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "針對不同區域（ zone） 之伸指肌腱（ extensor tendon） 損傷，會造成不同型態之臨床表徵及需對應之治療策略，下列敘述何者正確？",
+   "q": "針對不同區域（zone） 之伸指肌腱（extensor tendon） 損傷，會造成不同型態之臨床表徵及需對應之治療策略，下列敘述何者正確？",
    "o": [
-    "傷及 zone V 及 VI ， 是指伸指肌腱中心枝（ central slip of extensor tendon） 因撕裂或斷裂呈現出 Boutonniere 變形",
+    "傷及 zone V 及 VI ， 是指伸指肌腱中心枝（central slip of extensor tendon） 因撕裂或斷裂呈現出 Boutonniere 變形",
     "傷及 zone III 及 IV 會導致手指近端指間關節屈曲及遠端關節過度伸展之不平衡手指姿勢",
     "傷及 zone I 及 II 會因伸指肌腱終端枝斷裂，無法抗衡屈肌力量而產生變形，建議用副木將手指遠端關節固定於一完全屈曲的姿勢",
-    "伸指肌腱之 zone V、VI 及 VII 並不會造成黏連（ adhesion） 之情形，因此在手部復健照顧上僅需用副木固定於適當姿勢即可"
+    "伸指肌腱之 zone V、VI 及 VII 並不會造成黏連（adhesion） 之情形，因此在手部復健照顧上僅需用副木固定於適當姿勢即可"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：伸指肌腱 zone III（近端指間關節處）與 zone IV 損傷會破壞中央腱（central slip），使近端指間關節屈曲、遠端指間關節過度伸展，形成鈕扣指（Boutonniere）不平衡姿勢。\n❌ (A) 說明：central slip 斷裂造成的是 Boutonniere 變形，發生於 zone III，而非 zone V、VI（zone V、VI 屬手背伸指肌腱損傷，多為沾黏或斷裂）。\n❌ (C) 說明：zone I、II 為末端腱（terminal tendon）斷裂造成槌狀指（mallet finger），副木應將遠端指間關節固定於完全伸展而非完全屈曲。\n❌ (D) 說明：zone V、VI、VII 損傷在復健過程中同樣可能產生肌腱沾黏，需早期活動介入，並非僅靠副木固定即可。\n📚 出處：伸指肌腱損傷分區（extensor tendon zones）與副木治療；職能治療生理障礙（手部傷害）章節"
@@ -917,11 +917,11 @@ window.APP_EXAM_PAPERS['ot-104-1-ot3'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列那一項測試方式是針對尺神經（ ulnar nerve ）是否受損？",
+   "q": "下列那一項測試方式是針對尺神經（ulnar nerve）是否受損？",
    "o": [
-    "要求病患以手掌朝下，手指外展（ abduction ）方式置於桌面，要求病患做出手指內收（ adduction ）動作",
-    "要求病患手腕與手指同時作出伸展（ extension ）的動作",
-    "要求病患做出拇指以對掌（ opposition ）方式碰觸其他手指",
+    "要求病患以手掌朝下，手指外展（abduction）方式置於桌面，要求病患做出手指內收（adduction）動作",
+    "要求病患手腕與手指同時作出伸展（extension）的動作",
+    "要求病患做出拇指以對掌（opposition）方式碰觸其他手指",
     "要求病患迅速握拳後再立刻放開"
    ],
    "a": 0,
@@ -933,9 +933,9 @@ window.APP_EXAM_PAPERS['ot-104-1-ot3'] = {
    "type": "single",
    "q": "下列關於手指肌腱受傷所致畸形副木的敘述，何者錯誤？",
    "o": [
-    "鈕扣指畸形（ boutonniere deformity） 是保持近端指關節屈曲，遠端指關節屈曲",
+    "鈕扣指畸形（boutonniere deformity） 是保持近端指關節屈曲，遠端指關節屈曲",
     "鵝頸指畸形 （swan-neck deformity） 是保持近端指關節屈曲，遠端指關節不固定",
-    "槌狀指畸形（ mallet finger） 是保持遠端指節過度伸直（hyperextension）",
+    "槌狀指畸形（mallet finger） 是保持遠端指節過度伸直（hyperextension）",
     "遠端指關節扭傷第二級是要保持遠端指節完全伸直（full extension）"
    ],
    "a": 0,
@@ -945,7 +945,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot3'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "對於手傷而發生複合性局部疼痛症候群（complex regional pain syndrome） 造成的疼痛現象，可以使用皮電神經刺激器（ Transcutaneous Electrical Nerve Stimulation 簡稱 TENS ）來減輕疼痛 ，但是每次使用時間最多不宜超過多少分鐘？",
+   "q": "對於手傷而發生複合性局部疼痛症候群（complex regional pain syndrome） 造成的疼痛現象，可以使用皮電神經刺激器（Transcutaneous Electrical Nerve Stimulation 簡稱 TENS）來減輕疼痛 ，但是每次使用時間最多不宜超過多少分鐘？",
    "o": [
     "15",
     "30",
@@ -959,7 +959,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot3'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "關於肌萎縮性側索硬化症（ amyotrophic lateral sclerosis ）的敘述，下列何者正確？",
+   "q": "關於肌萎縮性側索硬化症（amyotrophic lateral sclerosis）的敘述，下列何者正確？",
    "o": [
     "90% 以上的病患罹病原因為基因顯性遺傳",
     "病程進展相當緩慢",
@@ -987,12 +987,12 @@ window.APP_EXAM_PAPERS['ot-104-1-ot3'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "針對診斷為掌骨的舟狀骨骨折（ scaphoid fracture ）患者，職能治療師配置的副木除了固定腕關節，還需要固定下列那一部位？",
+   "q": "針對診斷為掌骨的舟狀骨骨折（scaphoid fracture）患者，職能治療師配置的副木除了固定腕關節，還需要固定下列那一部位？",
    "o": [
-    "中指（ middle finger ）",
-    "食指（ index finger ）",
-    "無名指（ ring finger ）",
-    "拇指（ thumb ）"
+    "中指（middle finger）",
+    "食指（index finger）",
+    "無名指（ring finger）",
+    "拇指（thumb）"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：舟狀骨位於腕部橈側並與拇指列相關，骨折後副木除固定腕關節外，須同時固定拇指（含第一掌腕關節）以減少舟狀骨受力，故選拇指。\n❌ (A) 中指並非舟狀骨受力相關之固定範圍。\n❌ (B) 食指與舟狀骨穩定無直接關係。\n❌ (C) 無名指同樣不需納入固定範圍。\n📚 出處：舟狀骨骨折之副木固定（thumb spica splint）；手部職能治療骨折章節"
@@ -1015,7 +1015,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot3'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "穿戴豎腕副木（ cock-up splint） 治療腕隧道症候群時，下列敘述何者錯誤？",
+   "q": "穿戴豎腕副木（cock-up splint） 治療腕隧道症候群時，下列敘述何者錯誤？",
    "o": [
     "一般療程約穿戴 4 ～ 6 週",
     "當個案接受類固醇注射時，不宜穿戴",
@@ -1099,7 +1099,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot3'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "關於環繞型（ circumferential） 副木的特點，下列敘述何者錯誤？",
+   "q": "關於環繞型（circumferential） 副木的特點，下列敘述何者錯誤？",
    "o": [
     "固定性能佳",
     "可作為動態副木基座",
@@ -1113,7 +1113,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot3'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "利用徒手牽張（ manual stretch ）手法增加攣縮（ contracture ）關節的活動度時，為避免病患出現代償的動作，職能治療師應固定何處？",
+   "q": "利用徒手牽張（manual stretch）手法增加攣縮（contracture）關節的活動度時，為避免病患出現代償的動作，職能治療師應固定何處？",
    "o": [
     "關節的近端骨骼",
     "關節的遠端骨骼",

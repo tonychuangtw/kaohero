@@ -200,7 +200,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-ECD 的組套（kit）中，除 ECD 外尚包括 Na2EDTA．2H2O、氯化亞錫（stannous chloride）及磷酸鹽等，其中氯化亞錫之角色為何？",
+   "q": "⁹⁹ᵐTc-ECD 的組套（kit）中，除 ECD 外尚包括 Na2EDTA．2H2O、氯化亞錫（stannous chloride）及磷酸鹽等，其中氯化亞錫之角色為何？",
    "o": [
     "還原劑",
     "氧化劑",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "有關負荷（stress）－休息（rest）201Tl-TlCl 心肌灌注檢查，下列敘述何者正確？ 負荷可選擇運動或藥物的方式來進行 注射的活度為 8～10 mCi 負荷後經 1 小時減少背景活性，才開始進行負荷造影 負荷造影後休息 3 小時左右，再進行休息造影A.B.C.D.123 131",
+   "q": "有關負荷（stress）－休息（rest）²⁰¹Tl-TlCl 心肌灌注檢查，下列敘述何者正確？ 負荷可選擇運動或藥物的方式來進行 注射的活度為 8～10 mCi 負荷後經 1 小時減少背景活性，才開始進行負荷造影 負荷造影後休息 3 小時左右，再進行休息造影A.B.C.D.123 131",
    "o": [
     "",
     "",
@@ -567,7 +567,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "核醫造影藥物 99mTc-MAG3 可用來計算有效腎血漿流量（effective renal plasma flow, ERPF），其分子結構為何？",
+   "q": "核醫造影藥物 ⁹⁹ᵐTc-MAG3 可用來計算有效腎血漿流量（effective renal plasma flow, ERPF），其分子結構為何？",
    "o": [
     "",
     "",
@@ -598,7 +598,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "甲狀腺癌患者開刀後接受大劑量 131I-NaI 治療後造影如圖所示，下列敘述何者最為可能？",
+   "q": "甲狀腺癌患者開刀後接受大劑量 ¹³¹I-NaI 治療後造影如圖所示，下列敘述何者最為可能？",
    "o": [
     "SPECT-CT 比 planar scan 可以更清楚定位殘餘甲狀腺組織及受侵犯淋巴結",
     "Planar scan 比 SPECT-CT 可以更清楚分辨殘餘甲狀腺組織及受侵犯淋巴結",
@@ -1068,7 +1068,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad6'] = {
     "⁶⁷Ga",
     "¹³³Xe",
     "⁸⁹Sr",
-    "131I"
+    "¹³¹I"
    ],
    "a": 2
   },

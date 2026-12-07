@@ -298,7 +298,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "關於肺功能檢查項目中的用力肺活量（forced vital capacity，FVC）， 下列敘述何者正確？",
+   "q": "關於肺功能檢查項目中的用力肺活量（forced vital capacity，FVC），下列敘述何者正確？",
    "o": [
     "若病人有使用短效支氣管擴張劑（short acting bronchodilators），禁止在檢查前 1 小時前使用，以免干擾檢查結果",
     "為了增加信度，最大的 FVC 數值與第二高的 FVC 數值，兩者差須在 0.05 公升以下才合標準",

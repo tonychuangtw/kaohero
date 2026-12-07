@@ -597,7 +597,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph3'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "眼用溶液添加下列何種防腐劑時，其對抗綠膿桿菌（ Pseudomonas aeruginosa）之效果不佳？",
+   "q": "眼用溶液添加下列何種防腐劑時，其對抗綠膿桿菌（Pseudomonas aeruginosa）之效果不佳？",
    "o": [
     "benzalkonium chloride（0.01%）和 polymyxin B sulfate（1,000 USP U/mL）",
     "chlorobutanol（0.5%）和 phenylethyl alcohol（0.5%）",
@@ -836,7 +836,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph3'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "陳先生經靜脈注射投與300 mg抗生素，其經時藥物血中濃度為 C = 80 e^(-0.35t)，若此藥之最低治療濃度為 2μg/mL，則最遲應於若干小時後再次投藥以維持其療效？（ C：μg/mL；t：hr；log 2=0.301）",
+   "q": "陳先生經靜脈注射投與300 mg抗生素，其經時藥物血中濃度為 C = 80 e^(-0.35t)，若此藥之最低治療濃度為 2μg/mL，則最遲應於若干小時後再次投藥以維持其療效？（C：μg/mL；t：hr；log 2=0.301）",
    "o": [
     "8",
     "6",

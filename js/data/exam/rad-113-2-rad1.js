@@ -913,7 +913,7 @@ window.APP_EXAM_PAPERS['rad-113-2-rad1'] = {
    "type": "single",
    "q": "造成感染後支氣管擴張症（postinfective bronchiectasis）之致病菌中，何者最少見？",
    "o": [
-    "金黃色葡萄球菌（ Staphylococcus aureus）",
+    "金黃色葡萄球菌（Staphylococcus aureus）",
     "克雷伯菌（Klebsiella spp.）",
     "白色念珠菌（Candida albicans）",
     "結核菌（Mycobacterium tuberculosis）"
@@ -955,9 +955,9 @@ window.APP_EXAM_PAPERS['rad-113-2-rad1'] = {
    "type": "single",
    "q": "口腔最常見的黴菌感染疾病為：",
    "o": [
-    "麴菌病（aspergillosis ）",
-    "白黴菌病（mucormycosis ）",
-    "念珠菌病（candidiasis ）",
+    "麴菌病（aspergillosis）",
+    "白黴菌病（mucormycosis）",
+    "念珠菌病（candidiasis）",
     "隱球菌病（cryptococcosis）"
    ],
    "a": 2,

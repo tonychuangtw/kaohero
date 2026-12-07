@@ -60,7 +60,7 @@ window.APP_EXAM_PAPERS['slp-109-2-slp5'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "根據 Chomsky 和 Halle（1968） ，/p/、/b/、/k/、/f/ 等音素的共同區分性特徵（distinctive feature）是下列何者？",
+   "q": "根據 Chomsky 和 Halle（1968），/p/、/b/、/k/、/f/ 等音素的共同區分性特徵（distinctive feature）是下列何者？",
    "o": [
     "[+anterior ]",
     "[+interrupted]",
@@ -230,7 +230,7 @@ window.APP_EXAM_PAPERS['slp-109-2-slp5'] = {
     "門齒缺牙或咬合不正主要會影響摩擦音/s/的構音，但對整體構音的影響有限",
     "研究發現語音異常兒童舌頭的精細動作控制的穩定性不如一般正常發展兒童",
     "研究發現患有 Ankyloglossia（tongue tie）兒童容易出現較多的構音錯誤",
-    "Tongue thrust 為休息時舌頭向外吐出，屬於口腔肌異常（oral myofunctional disorders） ，是兒童言語失用症的一種"
+    "Tongue thrust 為休息時舌頭向外吐出，屬於口腔肌異常（oral myofunctional disorders），是兒童言語失用症的一種"
    ],
    "a": 3,
    "exp": "✅ (D) 舌前推涉及舌頭的休息姿勢或吞嚥動作。兒童言語失用症的核心是言語動作計畫與編排困難，兩者屬不同障礙。\n❌ (A) 前牙缺損容易改變 /s/ 的氣流與音質，影響通常集中於特定語音。\n❌ (B) 語音異常兒童可能在反覆執行精細舌部動作時表現較不穩定。\n❌ (C) 早期研究曾在舌活動受限組觀察到較多音誤，個別兒童仍須依實際發音評估。\n📚 出處：口腔肌功能異常與言語動作計畫。[ASHA 口腔肌功能異常](https://www.asha.org/practice-portal/clinical-topics/orofacial-myofunctional-disorders/)、[舌繫帶研究](https://doi.org/10.1044/jshr.1102.382)"
@@ -367,7 +367,7 @@ window.APP_EXAM_PAPERS['slp-109-2-slp5'] = {
    "type": "single",
    "q": "根據 Dodd（2014）對兒童語音異常（speech sound disorders）亞型分類與介入治療的建議，下列敘述何者錯誤？",
    "o": [
-    "兒童語音異常的亞型分為構音異常、音韻發展遲緩（phonological delay） 、一致性非典型音韻異常、不一致性音韻異常、兒童言語失用症（CAS）等共五類",
+    "兒童語音異常的亞型分為構音異常、音韻發展遲緩（phonological delay）、一致性非典型音韻異常、不一致性音韻異常、兒童言語失用症（CAS）等共五類",
     "「構音異常」型的個案通常只在特定幾個語音上出現替代和扭曲的錯誤，建議以傳統的動作取向介入法治療",
     "以「音韻遲緩型」人數比例最多，建議以全語言介入法和音韻對比法治療",
     "「一致性非典型音韻異常」人數比例為次多，建議以核心詞彙法（core vocabulary therapy）治療"

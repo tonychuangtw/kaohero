@@ -612,7 +612,7 @@ window.APP_EXAM_PAPERS['gao-115-1-p025'] = {
     "形成堅硬骨痂（hard callus）",
     "形成軟骨（cartilage）",
     "骨折處出血，形成血腫（hematoma）與發炎",
-    "骨質重塑（remodeling） ，骨頭恢復原本的形狀"
+    "骨質重塑（remodeling），骨頭恢復原本的形狀"
    ],
    "a": 2,
    "exp": "✅ (C) 骨折修復的第一階段是骨折端血管破裂出血形成血腫並引發發炎反應，招募修復細胞。\n❌ (A) 硬骨痂形成屬第三階段。\n❌ (B) 軟骨痂（軟骨與纖維組織）形成屬第二階段。\n❌ (D) 骨質重塑是最後階段，可持續數月至數年。\n📚 出處：骨科學—骨折癒合的四個階段。"
@@ -693,10 +693,10 @@ window.APP_EXAM_PAPERS['gao-115-1-p025'] = {
    "type": "single",
    "q": "關於家畜胃底腺（fundic gland）內各種細胞及其主要分泌物，下列配對何者正確？",
    "o": [
-    "腸內分泌細胞（enteroendocrine cell） ：主要分泌內在因子（intrinsic factor）",
+    "腸內分泌細胞（enteroendocrine cell）：主要分泌內在因子（intrinsic factor）",
     "黏液頸細胞（mucous neck cell）：主要分泌鹽酸（HCl）",
     "壁細胞（parietal cell）：主要分泌胃泌素（gastrin）",
-    "主細胞（chief cell） ：主要分泌胃蛋白酶原（pepsinogen）"
+    "主細胞（chief cell）：主要分泌胃蛋白酶原（pepsinogen）"
    ],
    "a": 3,
    "exp": "✅ (D) 主細胞分泌胃蛋白酶原，遇鹽酸後活化為胃蛋白酶分解蛋白質。\n❌ (A) 腸內分泌細胞分泌胃泌素、體抑素等激素，內在因子由壁細胞分泌。\n❌ (B) 黏液頸細胞分泌可溶性黏液，鹽酸由壁細胞分泌。\n❌ (C) 壁細胞分泌鹽酸與內在因子，胃泌素由幽門部的 G 細胞分泌。\n📚 出處：組織學—胃底腺的細胞組成與分泌物。"

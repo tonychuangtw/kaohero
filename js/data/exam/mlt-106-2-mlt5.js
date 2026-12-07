@@ -726,7 +726,7 @@ window.APP_EXAM_PAPERS['mlt-106-2-mlt5'] = {
     "原位螢光雜交（Fluorescence in situ hybridization, FISH）",
     "等位基因特異性寡核苷酸雜交（Allele-specific oligonucleotide hybridization, ASO）",
     "突變分辨聚合酶連鎖反應（Mutagenically separated polymerase chain reaction, MS-PCR）",
-    "異源雜合雙鏈分析法（ Heteroduplex analysis）"
+    "異源雜合雙鏈分析法（Heteroduplex analysis）"
    ],
    "a": 1,
    "exp": "✅ (B) ASO 以兩條分別與正常及突變序列完全互補的寡核苷酸探針進行雜交，依雜交訊號判定同型或異型合子，符合題述。\n❌ (A) FISH 以螢光探針雜交於染色體／細胞原位，用於染色體或基因拷貝數偵測，非用兩條探針區分單一鹼基突變。\n❌ (C) MS-PCR 是以聚合酶連鎖反應並利用引子錯配來區分突變，屬 PCR 放大技術，非雜交探針法。\n❌ (D) Heteroduplex analysis 是將正常與檢體 DNA 混合變性再復性，依異源雙股構型造成電泳差異，非用兩條完全互補探針雜交。\n📚 出處：分子檢驗技術「核酸雜交與突變檢測」章節（ASO 應用於鐮刀型貧血 β-globin 基因檢測）"

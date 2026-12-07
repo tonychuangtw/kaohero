@@ -736,7 +736,7 @@ window.APP_EXAM_PAPERS['pt-106-1-pt4'] = {
    "q": "針對中風病患而發展出來的平衡相關評估量表中，當應用在重度中風的急性期病患時，下列那一個量表較佳？",
    "o": [
     "柏格式平衡量表（Berg Balance Scale）",
-    "感覺整合測試（Sensory organization test ）",
+    "感覺整合測試（Sensory organization test）",
     "中風患者姿勢控制評估量表（Postural Assessment Scale for Stroke）",
     "功能性前伸（Functional reach）"
    ],

@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['rad-108-2-rad2'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "60Co曝露場之某一位置測得其曝露率（exposure rate）為25 R / h，則相同位置其空氣克馬率（air kerma rate）約為多少Gy / h？（ ＝33.97 eV / ion pair）",
+   "q": "⁶⁰Co曝露場之某一位置測得其曝露率（exposure rate）為25 R / h，則相同位置其空氣克馬率（air kerma rate）約為多少Gy / h？（ ＝33.97 eV / ion pair）",
    "o": [
     "0.22",
     "1.36",

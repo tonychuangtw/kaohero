@@ -415,7 +415,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt1'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列何種儀器或方法可以測量氣道阻力（ airway resistance, Raw）？",
+   "q": "下列何種儀器或方法可以測量氣道阻力（airway resistance, Raw）？",
    "o": [
     "人體體箱計法",
     "肺活量計",

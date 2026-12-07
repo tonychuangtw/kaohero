@@ -136,7 +136,7 @@ window.APP_EXAM_PAPERS['pol-115-1-c023'] = {
     "柯恩是一位典型的緊張理論犯罪學家",
     "其理論的基本論點認為，低階層青少年的犯罪行為，事實上是對中產階級文化和價值觀的一種反抗",
     "其理論認為低階層小孩由於不能達到中產階級衡量尺度（middle-class measuring rods）, 內心產生衝突和挫折，而以街角小孩的角色（the corner boy role）、進取小孩的角色(the college boy role )和偏差小孩(the delinquent boy role)的三種方式來解決",
-    "柯恩認為青少年的犯罪副文化，只有 4 種特徵，包括具功利性（utilitarian） 、邪惡性（malicious）、負面性（negativistic）和獨特性（uniqueness）"
+    "柯恩認為青少年的犯罪副文化，只有 4 種特徵，包括具功利性（utilitarian）、邪惡性（malicious）、負面性（negativistic）和獨特性（uniqueness）"
    ],
    "a": 3,
    "exp": "✅ (D) 柯恩指出少年犯罪副文化的特徵應為「非功利性」而非功利性，且共列六項：非功利性、惡意性、否定（反抗）性、多樣性、短暫享樂主義、團體自主性，題目說只有四項且含功利性，故錯誤。\n❌ (A) 柯恩承襲 Merton，以階層落差造成的挫折解釋犯罪，屬緊張理論陣營。\n❌ (B) 其核心論點即低階層少年以集體反抗中產階級價值來化解挫折。\n❌ (C) 面對中產階級衡量尺度的挫折，柯恩確實提出街角少年、大學少年、偏差少年三種因應角色。\n📚 出處：Cohen《Delinquent Boys》幫派副文化理論。"

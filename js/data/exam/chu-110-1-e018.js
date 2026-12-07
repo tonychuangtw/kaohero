@@ -246,7 +246,7 @@ window.APP_EXAM_PAPERS['chu-110-1-e018'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "假設有一個資料關聯表（relation）Books，其關聯表綱要（schema）定義如下：Books（ISBN, Title, CopyrightYear, Author, Publisher, PublisherURL, AuthorEmail ）請問那一個資料屬性（attribute）可以做為該關聯的主鍵（primary key）？",
+   "q": "假設有一個資料關聯表（relation）Books，其關聯表綱要（schema）定義如下：Books（ISBN, Title, CopyrightYear, Author, Publisher, PublisherURL, AuthorEmail）請問那一個資料屬性（attribute）可以做為該關聯的主鍵（primary key）？",
    "o": [
     "ISBN",
     "Title",

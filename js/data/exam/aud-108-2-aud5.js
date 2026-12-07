@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['aud-108-2-aud5'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "林氏六音（Ling-6 sounds ）不包括下列何者？",
+   "q": "林氏六音（Ling-6 sounds）不包括下列何者？",
    "o": [
     "/o/",
     "/m/",
@@ -517,7 +517,7 @@ window.APP_EXAM_PAPERS['aud-108-2-aud5'] = {
     "旋轉椅測試（rotational chair test）",
     "頸前庭誘發肌電位檢查（cervical vestibular evoked myogenic potential, cVEMP）",
     "頭部衝動測試（head impulse test）",
-    "靜態姿勢圖（static posturography ）"
+    "靜態姿勢圖（static posturography）"
    ],
    "a": 2,
    "exp": "✅ (C) 頭部衝動測試可沿特定半規管平面快速轉頭，檢查該管的前庭眼反射。轉向患側後出現矯正性跳視，提示該方向功能不足。\n❌ (A) 臨床常用的水平旋轉椅同時刺激兩側水平半規管，單側定位能力較有限。\n❌ (B) cVEMP 主要評估球囊及其前庭頸反射路徑。\n❌ (D) 靜態姿勢圖測量站立時的身體搖晃，無法定位特定半規管。\n📚 出處：頭部衝動測試與半規管平面特異性"

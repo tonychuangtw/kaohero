@@ -1071,7 +1071,7 @@ window.APP_EXAM_PAPERS['pt-106-2-pt1'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "下圖為自由式游泳時的上肢動作，分為滑水前期（early pull-through, A→B）、滑水後期（late pull-through, B→C） 、回臂前期（early recovery, C→D）和回臂後期（late recovery, D→A），下列敘述何者錯誤？",
+   "q": "下圖為自由式游泳時的上肢動作，分為滑水前期（early pull-through, A→B）、滑水後期（late pull-through, B→C）、回臂前期（early recovery, C→D）和回臂後期（late recovery, D→A），下列敘述何者錯誤？",
    "o": [
     "前臂處於旋前的姿勢有助於滑水",
     "軀幹會配合上肢動作左右旋轉",

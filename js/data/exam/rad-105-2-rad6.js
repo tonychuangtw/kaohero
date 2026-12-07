@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad6'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "60Co可經由59Co(n,r)60Co核反應生產。今以1克之59Co 在熱中子通量為1×1011cm-2s-1之反應器照射七天，可生產出多少放射活度的60Co？（已知59Co熱中子反應截面為37.5 barn（barn(邦) = 10-24cm2），60Co之半衰期為5.26年）",
+   "q": "⁶⁰Co可經由59Co(n,r)⁶⁰Co核反應生產。今以1克之59Co 在熱中子通量為1×1011cm-2s-1之反應器照射七天，可生產出多少放射活度的⁶⁰Co？（已知59Co熱中子反應截面為37.5 barn（barn(邦) = 10-24cm2），⁶⁰Co之半衰期為5.26年）",
    "o": [
     "2.61 mCi",
     "3.05 mCi",
@@ -90,10 +90,10 @@ window.APP_EXAM_PAPERS['rad-105-2-rad6'] = {
    "type": "single",
    "q": "下列行正子蛻變的放射性核種中，何者的半衰期最長？",
    "o": [
-    "11C",
-    "13N",
-    "15O",
-    "18F"
+    "¹¹C",
+    "¹³N",
+    "¹⁵O",
+    "¹⁸F"
    ],
    "a": 3,
    "exp": "✅ (D) ¹⁸F的物理半衰期約110分鐘，為四者中最長。\n❌ (A) ¹¹C約20.3分鐘，約為¹⁸F的五分之一。\n❌ (B) ¹³N約10分鐘，約為¹¹C的一半。\n❌ (C) ¹⁵O約2分鐘，為四者中最短。\n📚 出處：常用PET正子核種的物理半衰期"
@@ -102,7 +102,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad6'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-MAA用於肺部灌注造影，一次所注射的顆粒約多少萬粒？",
+   "q": "⁹⁹ᵐTc-MAA用於肺部灌注造影，一次所注射的顆粒約多少萬粒？",
    "o": [
     "1～5",
     "10～40",
@@ -172,12 +172,12 @@ window.APP_EXAM_PAPERS['rad-105-2-rad6'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-MAG3經由腎小管分泌排入尿中的生理機制，與下列何種放射製劑相似？",
+   "q": "⁹⁹ᵐTc-MAG3經由腎小管分泌排入尿中的生理機制，與下列何種放射製劑相似？",
    "o": [
-    "99mTc-DMSA",
-    "99mTc-DTPA",
-    "131I-MIBG",
-    "131I-hippuran"
+    "⁹⁹ᵐTc-DMSA",
+    "⁹⁹ᵐTc-DTPA",
+    "¹³¹I-MIBG",
+    "¹³¹I-hippuran"
    ],
    "a": 3,
    "exp": "✅ (D) ¹³¹I-hippuran與⁹⁹ᵐTc-MAG3都是有機陰離子，主要由近端腎小管從血液分泌至管腔，再隨尿液排出。\n❌ (A) DMSA主要滯留於腎皮質，適合顯示皮質缺損。\n❌ (B) DTPA主要經腎絲球過濾，可用來估算腎絲球過濾率。\n❌ (C) MIBG的標的攝取機制是正腎上腺素轉運，而非用於測量腎小管分泌。\n📚 出處：[腎小管示蹤劑MAG3與碘馬尿酸的有機陰離子運輸](https://www.sciencedirect.com/science/article/abs/pii/S0969805116303845)"
@@ -254,7 +254,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad6'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "131I-NP-59在下列何部位的吸收劑量最高？",
+   "q": "¹³¹I-NP-59在下列何部位的吸收劑量最高？",
    "o": [
     "腎上腺皮質",
     "卵巢",
@@ -421,7 +421,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad6'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "67Ga-citrate 靜脈注射進入身體後，會與下列蛋白質結合，但何者除外？",
+   "q": "⁶⁷Ga-citrate 靜脈注射進入身體後，會與下列蛋白質結合，但何者除外？",
    "o": [
     "transferrin",
     "tropornin",
@@ -435,7 +435,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad6'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "67Ga會射出不同能量的光子，其中最高比率的光子能量約為：",
+   "q": "⁶⁷Ga會射出不同能量的光子，其中最高比率的光子能量約為：",
    "o": [
     "93 KeV",
     "184 KeV",
@@ -449,7 +449,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad6'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "67Ga-citrate 靜脈注射進入身體後，與血中蛋白質結合的離子價數為何？",
+   "q": "⁶⁷Ga-citrate 靜脈注射進入身體後，與血中蛋白質結合的離子價數為何？",
    "o": [
     "正一價",
     "正二價",
@@ -482,7 +482,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad6'] = {
     "⁶⁸Ga",
     "¹¹¹In",
     "²⁰¹Tl",
-    "131I"
+    "¹³¹I"
    ],
    "a": 0,
    "exp": "✅ (A) ⁶⁸Ge衰變生成⁶⁸Ga，醫療院所可由⁶⁸Ge/⁶⁸Ga產生器淘洗取得子核種。\n❌ (B) ¹¹¹In通常以迴旋加速器照射鎘靶製得。\n❌ (C) ²⁰¹Tl通常先由加速器產生²⁰¹Pb，再待其衰變取得。\n❌ (D) ¹³¹I主要來自反應器核分裂產物，或經碲靶中子照射後取得。\n📚 出處：醫用核種的反應器、迴旋加速器與產生器生產方式"
@@ -617,12 +617,12 @@ window.APP_EXAM_PAPERS['rad-105-2-rad6'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "使用99mTc-DTPA氣霧化成小懸浮粒子（aerosol particles）進行肺通氣掃描時，例行的放射藥物劑量與備製為：",
+   "q": "使用⁹⁹ᵐTc-DTPA氣霧化成小懸浮粒子（aerosol particles）進行肺通氣掃描時，例行的放射藥物劑量與備製為：",
    "o": [
-    "1～2mL體積內含10～15 mCi 的99mTc-DTPA",
-    "4～5mL體積內含35～40 mCi 的99mTc-DTPA",
-    "10～15mL體積內含3～5 mCi 的99mTc-DTPA",
-    "15～20mL體積內含25～30 mCi 的99mTc-DTPA"
+    "1～2mL體積內含10～15 mCi 的⁹⁹ᵐTc-DTPA",
+    "4～5mL體積內含35～40 mCi 的⁹⁹ᵐTc-DTPA",
+    "10～15mL體積內含3～5 mCi 的⁹⁹ᵐTc-DTPA",
+    "15～20mL體積內含25～30 mCi 的⁹⁹ᵐTc-DTPA"
    ],
    "a": 1,
    "exp": "✅ (B) 題列傳統配法是在霧化器中放入4～5 mL、約35～40 mCi的⁹⁹ᵐTc-DTPA。此為裝填活度，實際沉積於肺部的活度僅占一小部分。\n❌ (A) 相較於題列配法，液量與裝填活度均偏低。\n❌ (C) 液量增加而總活度過低，活度濃度不足。\n❌ (D) 15～20 mL超過此配法的液量，且大幅稀釋藥液。\n📚 出處：[⁹⁹ᵐTc-DTPA肺氣霧造影的霧化器裝填實例](https://jsnm.org/wp-content/uploads/2017/05/ANM18-4-02.pdf)、霧化器活度與肺沉積活度"
@@ -631,7 +631,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "使用99mTc-DTPA氣霧化成小懸浮粒子（aerosol particles）進行肺通氣掃描時，下列敘述何者正確？",
+   "q": "使用⁹⁹ᵐTc-DTPA氣霧化成小懸浮粒子（aerosol particles）進行肺通氣掃描時，下列敘述何者正確？",
    "o": [
     "若用以偵測肺泡-微血管通透性（permeability）的改變，則進行多方位的靜態攝影",
     "若要進行多方位的靜態攝影，必須根據後位（posterior view）攝影200K～300K計數收錄時間，其他方位攝影的收錄時間與後位的收錄時間一致",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad6'] = {
    "q": "抑鈣素（calcitonin）是由甲狀腺C細胞所分泌，可以作為下列何種甲狀腺癌的腫瘤指標？",
    "o": [
     "乳突癌（papillary carcinoma）",
-    "濾泡癌（follicular carcinoma ）",
+    "濾泡癌（follicular carcinoma）",
     "髓質癌（medullary carcinoma）",
     "未分化癌（anaplastic carcinoma）"
    ],
@@ -1069,7 +1069,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad6'] = {
    "type": "single",
    "q": "下列何者適合作為核醫劑量校正器（dose calibrator）之線性（linearity）校正的射源？",
    "o": [
-    "32P",
+    "³²P",
     "⁶⁰Co",
     "⁶³Ni",
     "⁹⁹ᵐTc"

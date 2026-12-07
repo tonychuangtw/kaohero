@@ -555,7 +555,7 @@ window.APP_EXAM_PAPERS['rad-114-2-rad6'] = {
    "type": "single",
    "q": "關於放射碘甲狀腺攝取率檢查，下列何者最有可能量測到攝取異常偏低的情形？",
    "o": [
-    "卵巢甲狀腺瘤（struma ovarii ）",
+    "卵巢甲狀腺瘤（struma ovarii）",
     "葛瑞夫茲症（Graves disease）",
     "毒性結節性甲狀腺腫（toxic nodular goiter）",
     "橋本甲亢（Hashitoxicosis）"

@@ -121,7 +121,7 @@ window.APP_EXAM_PAPERS['opt-111-2-opt1'] = {
    "o": [
     "扁長型（prolate shape），Q 值為正",
     "扁長型，Q 值為負",
-    "扁圓型（oblate shape） ，Q 值為正",
+    "扁圓型（oblate shape），Q 值為正",
     "扁圓型，Q 值為負"
    ],
    "a": 1,

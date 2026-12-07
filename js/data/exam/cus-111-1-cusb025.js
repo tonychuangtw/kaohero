@@ -99,7 +99,7 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb025'] = {
    "type": "single",
    "q": "下列那一個布林運算式與（F = A xor B）完全等效？",
    "o": [
-    "F =（（not A）or B）and（ A or（not B））",
+    "F =（（not A）or B）and（A or（not B））",
     "F = （（not A）and B）or（A and（not B））",
     "F =（A and B）or （（not A）and（not B））",
     "F =（A or B）and（（not A）and（not B））"

@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['aud-110-2-aud2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "測試骨導時，如果將外耳道蓋上耳機會有阻塞效應（Occlusion effect） ，下列何種音叉測試法同樣利用該原理？",
+   "q": "測試骨導時，如果將外耳道蓋上耳機會有阻塞效應（Occlusion effect），下列何種音叉測試法同樣利用該原理？",
    "o": [
     "Weber test",
     "Rinne test",
@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['aud-110-2-aud2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "臨床應用斯坦格原理（Stenger effect）檢查功能性聽損（Non-organic hearing loss） ，下列敘述何者錯誤？",
+   "q": "臨床應用斯坦格原理（Stenger effect）檢查功能性聽損（Non-organic hearing loss），下列敘述何者錯誤？",
    "o": [
     "此原理應用雙耳融合效應，使優耳突出",
     "適合應用於聽力圖未呈現陰影曲線（shadow curve）的情況",

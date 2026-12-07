@@ -329,7 +329,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent4'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為接受植牙之絕對禁忌症（absolute contraindication） ？",
+   "q": "下列何者為接受植牙之絕對禁忌症（absolute contraindication）？",
    "o": [
     "懷孕病人",
     "受控制之糖尿病病人",
@@ -1110,7 +1110,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent4'] = {
    "type": "single",
    "q": "承上題，從其病灶中抽出一管黃色液體（如圖），下列診斷中何者最不可能？",
    "o": [
-    "造釉細胞瘤（ameloblastoma ）",
+    "造釉細胞瘤（ameloblastoma）",
     "含齒囊腫（dentigerous cyst）",
     "戈林氏囊腫（Gorlin's cyst）",
     "齒源性黏液瘤（odontogenic myxoma）"

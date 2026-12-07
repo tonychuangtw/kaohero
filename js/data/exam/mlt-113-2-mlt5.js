@@ -442,7 +442,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt5'] = {
    "type": "single",
    "q": "下列那個蟲卵沒有卵塞（plug）？",
    "o": [
-    "鞭蟲（ Trichuris trichiura）",
+    "鞭蟲（Trichuris trichiura）",
     "菲律賓毛細線蟲（Capillaria philippinensis）",
     "肝毛細線蟲（Capillaria hepatica）",
     "犬蛔蟲（Toxocara canis）"
@@ -468,7 +468,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt5'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "大腸纖毛蟲（ Balantidium coli）的滋養體（trophozoite）經適當染色後鏡檢，其細胞質內最不容易看到下列何種特徵？",
+   "q": "大腸纖毛蟲（Balantidium coli）的滋養體（trophozoite）經適當染色後鏡檢，其細胞質內最不容易看到下列何種特徵？",
    "o": [
     "肝醣液泡（glycogen vacuoles）",
     "食泡（food vacuoles）",
@@ -482,9 +482,9 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt5'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "紅血球被瘧原蟲（ Plasmodium spp.）感染後，紅血球內產生茂氏點（Maurer’s dot），是鑑別感染下列何者的參考根據？",
+   "q": "紅血球被瘧原蟲（Plasmodium spp.）感染後，紅血球內產生茂氏點（Maurer’s dot），是鑑別感染下列何者的參考根據？",
    "o": [
-    "惡性瘧原蟲（ P. falciparum）",
+    "惡性瘧原蟲（P. falciparum）",
     "三日瘧原蟲（P. malariae）",
     "卵形瘧原蟲（P. ovale）",
     "間日瘧原蟲（P. vivax）"
@@ -498,7 +498,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt5'] = {
    "type": "single",
    "q": "在幼稚園用玻璃膠紙為小朋友粘黏肛門周圍後作鏡檢，最容易看到下列何種蟲卵？",
    "o": [
-    "糞桿線蟲（ Strongyloides stercoralis）",
+    "糞桿線蟲（Strongyloides stercoralis）",
     "菲律賓毛線蟲（Capillaria philippinensis）",
     "蟯蟲（Enterobius vermicularis）",
     "美洲鈎蟲（Necator americanus）"

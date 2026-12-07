@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['opt-108-2-opt4'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "在許多軟式散光隱形眼鏡設計中，針對動態穩定（dynamic stabilization）設計， 下列敘述何者錯誤？",
+   "q": "在許多軟式散光隱形眼鏡設計中，針對動態穩定（dynamic stabilization）設計，下列敘述何者錯誤？",
    "o": [
     "是目前最常使用的設計",
     "主要是依賴上下眼皮眨眼時的力道",

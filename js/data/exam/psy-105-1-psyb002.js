@@ -286,7 +286,7 @@ window.APP_EXAM_PAPERS['psy-105-1-psyb002'] = {
    "type": "single",
    "q": "下列現實治療學派與其他學派的比較，何者正確？",
    "o": [
-    "現實治療創造非評價、非責備 、非強迫性的諮商情境和認知治療的合作經驗主義（ collaborative empiricism）一樣",
+    "現實治療創造非評價、非責備 、非強迫性的諮商情境和認知治療的合作經驗主義（collaborative empiricism）一樣",
     "WDEP 中，有關承諾執行計畫和接納與承諾治療（Acceptance and Commitment Therapy, ACT）中的承諾是一樣的",
     "現實治療的矛盾意向技術和建構（constructivist）學派的使用是一致的",
     "角色扮演和完形治療的雙椅法差不多"

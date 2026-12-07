@@ -443,7 +443,7 @@ window.APP_EXAM_PAPERS['vet-104-1-vet4'] = {
     "使用糖質類固醇（glucocorticoids）",
     "基因的感受性（genetic susceptibility）",
     "受體素（somatotropin）注射",
-    "豬幽門桿菌（Helicobacter suis ）"
+    "豬幽門桿菌（Helicobacter suis）"
    ],
    "a": 0,
    "exp": "✅ (A) 豬胃食道部是缺乏腺體保護的鱗狀上皮區。糖質類固醇與此特定部位潰瘍的關聯，在四項中最弱。\n❌ (B) 不同品系的罹病風險不同，支持遺傳感受性參與發病。\n❌ (C) 豬生長激素處理與胃食道部病變增加有關。\n❌ (D) 研究發現，豬幽門桿菌感染量較高，與較嚴重的胃食道部病變相關。\n📚 出處：豬胃食道部潰瘍的危險因子；[豬幽門桿菌與胃食道部病變研究](https://pubmed.ncbi.nlm.nih.gov/38317242/)"

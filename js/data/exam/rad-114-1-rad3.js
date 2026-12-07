@@ -681,7 +681,7 @@ window.APP_EXAM_PAPERS['rad-114-1-rad3'] = {
     "甲：脈衝輻射（pulsed radiation），乙：連續輻射（continuous radiation），丙：脈衝掃描射束（pulsed scanning beam）",
     "甲：脈衝掃描射束（pulsed scanning beam），乙：脈衝輻射（pulsed radiation），丙：連續輻射（continuous radiation）",
     "甲：連續輻射（continuous radiation），乙：脈衝輻射（pulsed radiation），丙：脈衝掃描射束（pulsed scanning beam）",
-    "甲： 60Co，乙：脈衝輻射（pulsed radiation），丙：連續輻射（continuous radiation）"
+    "甲： ⁶⁰Co，乙：脈衝輻射（pulsed radiation），丙：連續輻射（continuous radiation）"
    ],
    "a": 1,
    "fig": "img/q/114020_309_0602_48.webp",
@@ -931,7 +931,7 @@ window.APP_EXAM_PAPERS['rad-114-1-rad3'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "已知 99mTc能峰為140 keV，FWHM為14 keV，則其能量解析度應為多少%？",
+   "q": "已知 ⁹⁹ᵐTc能峰為140 keV，FWHM為14 keV，則其能量解析度應為多少%？",
    "o": [
     "5",
     "10",
@@ -1128,7 +1128,7 @@ window.APP_EXAM_PAPERS['rad-114-1-rad3'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "關於 11C、 13N、 15O、 18F正子核種的敘述，下列何者錯誤？",
+   "q": "關於 ¹¹C、 ¹³N、 ¹⁵O、 ¹⁸F正子核種的敘述，下列何者錯誤？",
    "o": [
     "正子能量由小到大為¹⁸F＜¹¹C＜¹³N＜¹⁵O",
     "互毀光子能量由大到小為¹⁵O＞¹³N＞¹¹C＞¹⁸F",

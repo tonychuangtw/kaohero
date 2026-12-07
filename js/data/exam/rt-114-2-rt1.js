@@ -564,7 +564,7 @@ window.APP_EXAM_PAPERS['rt-114-2-rt1'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "關於無效腔比率（dead space ratio, V D/V T ）的敘述，下列何者錯誤？",
+   "q": "關於無效腔比率（dead space ratio, V D/V T）的敘述，下列何者錯誤？",
    "o": [
     "正常值約為0.3",
     "正常人運動時會增加V D/V T",

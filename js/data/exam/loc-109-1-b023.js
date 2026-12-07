@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['loc-109-1-b023'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "對於一個存有 n 個數字並排好順序的一維陣列（one-dimensional array） ，下列何者能在 O(1)時間內完成？①計算平均值（mean） ②計算中位數（median） ③計算眾數（mode）",
+   "q": "對於一個存有 n 個數字並排好順序的一維陣列（one-dimensional array），下列何者能在 O(1)時間內完成？①計算平均值（mean） ②計算中位數（median） ③計算眾數（mode）",
    "o": [
     "只有①",
     "只有②",

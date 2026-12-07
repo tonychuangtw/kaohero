@@ -256,7 +256,7 @@ window.APP_EXAM_PAPERS['psy-106-2-psyb002'] = {
    "q": "當代行為治療呈現多元的理論發展，並將靈性整合至諮商過程，下列何者不屬此一趨勢下的取向？",
    "o": [
     "對話行為治療（dialectical behavior therapy）",
-    "正念減壓法（mindfulness-based stress reduction ）",
+    "正念減壓法（mindfulness-based stress reduction）",
     "眼動心身重健法（eye movement desensitization and reprocessing）",
     "接納與承諾治療（acceptance and commitment therapy）"
    ],

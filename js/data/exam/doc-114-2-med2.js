@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "臨床上，免疫妥協（immunocompromised）患者嚴重腹瀉的症狀，主要不是由下列何種寄生蟲引起？①微孢子蟲（Enterocytozoon bieneusi） ②肺孢子蟲（Pneumosystis carinii 或 Pneumosystis jirovecii ） ③ 貝氏等孢子蟲（Isospora belli） ④弓蟲（Toxoplasma gondii）",
+   "q": "臨床上，免疫妥協（immunocompromised）患者嚴重腹瀉的症狀，主要不是由下列何種寄生蟲引起？①微孢子蟲（Enterocytozoon bieneusi） ②肺孢子蟲（Pneumosystis carinii 或 Pneumosystis jirovecii） ③ 貝氏等孢子蟲（Isospora belli） ④弓蟲（Toxoplasma gondii）",
    "o": [
     "①②",
     "③④",

@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['loc-109-1-c025'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "資源描述與檢索（Resource Description & Access, RDA）將著錄項目依其必要性分為核心元素（core、條件式核心元素（core if elements）elements） 、非核心元素，下列何者正確？",
+   "q": "資源描述與檢索（Resource Description & Access, RDA）將著錄項目依其必要性分為核心元素（core、條件式核心元素（core if elements）elements）、非核心元素，下列何者正確？",
    "o": [
     "非核心元素指條件式核心元素以外的其他著錄項目",
     "條件式核心元素指該元素在任何情況下都必須著錄",
@@ -682,7 +682,7 @@ window.APP_EXAM_PAPERS['loc-109-1-c025'] = {
     "2011年由搜尋引擎經營者 Bing、Google 和 Yahoo!共同推出，以建立並支援適用於網頁結構化資料標記的通用規格",
     "藉由 Schema.org 詞彙表以及其他結構化資料格式如 HTML、XML 等一起使用，以機器可以讀取的方式標記網站內容，以助於搜尋排名",
     "Schema.org 定義所有具體事物（Thing）之詞彙，有兩個層次的結構：第一層用於物件類別（Type），之下有更細項的屬性（Property），用於它們描述的內容",
-    "在 Thing 下第一層分類，包括：行為（Action） 、創作品（CreativeWork）、事件（Event）、無形（Intangible）、健康與醫療（MedicalEntity）、組織（Organization）、人物（Person）、地點（Place）以及產品（Product）等共九類"
+    "在 Thing 下第一層分類，包括：行為（Action）、創作品（CreativeWork）、事件（Event）、無形（Intangible）、健康與醫療（MedicalEntity）、組織（Organization）、人物（Person）、地點（Place）以及產品（Product）等共九類"
    ],
    "a": 1,
    "exp": "✅ (B) 此項錯誤：Schema.org 詞彙是搭配 Microdata、RDFa、JSON-LD 等結構化資料標記語法使用，而非與 HTML、XML 併列為結構化資料格式。\n❌ (A) 敘述正確，2011 年由 Bing、Google、Yahoo! 共同推出。\n❌ (C) 敘述正確，其結構分為類別（Type）與屬性（Property）兩層。\n❌ (D) 敘述正確，Thing 之下的第一層分類即所列九類。\n📚 出處：Schema.org。"

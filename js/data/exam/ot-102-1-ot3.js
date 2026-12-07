@@ -763,10 +763,10 @@ window.APP_EXAM_PAPERS['ot-102-1-ot3'] = {
    "type": "single",
    "q": "關於輪椅使用安全的敘述，下列何者正確？",
    "o": [
-    "用前輪高舉（ wheelie） 跨上人行道時，須面對人行道，將身體後傾同時用雙手控制轉輪（ handrims） 以高舉前輪",
-    "當照顧者欲推輪椅下人行道的邊欄（ curb） 時，必須使用後向式接近的方式（ backward approach） ，讓輪椅後大輪先下邊欄",
-    "當照顧者欲推輪椅下陡坡時，建議可由前向式方式（ forward approach） ，並以較為快速的方式下坡，以免產生前翻的危險",
-    "由輪椅轉位至一般座椅時，個案的操作順序為：①輪椅就近座椅 煞車上鎖② 屈腰站立 ③ 移開腳踏板④ 彎腰坐下"
+    "用前輪高舉（wheelie） 跨上人行道時，須面對人行道，將身體後傾同時用雙手控制轉輪（handrims） 以高舉前輪",
+    "當照顧者欲推輪椅下人行道的邊欄（curb） 時，必須使用後向式接近的方式（backward approach），讓輪椅後大輪先下邊欄",
+    "當照顧者欲推輪椅下陡坡時，建議可由前向式方式（forward approach），並以較為快速的方式下坡，以免產生前翻的危險",
+    "由輪椅轉位至一般座椅時，個案的操作順序為：①輪椅就近座椅煞車上鎖 ②屈腰站立 ③移開腳踏板 ④彎腰坐下"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：照顧者推輪椅下邊欄（curb）時，應採後向式接近，讓後大輪先下、前輪後下，可避免前翻並控制速度，為正確安全作法。\n❌ (A) wheelie跨越人行道應先背向接近、將身體後傾再舉前輪，並非面對人行道。\n❌ (C) 下陡坡應採後向式並緩慢控制，前向快速下坡極易前翻，敘述錯誤。\n❌ (D) 轉位正確順序應為先移開腳踏板、輪椅斜靠座椅、煞車上鎖，再屈腰站立與坐下，選項順序明顯有誤。\n📚 出處：輪椅使用與轉位安全（輪椅技巧與轉位步驟）"
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot3'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "下列那些方法適用於教導認知障礙者？ ① 逐步指導 ② 討論 ③ 口語提示（ verbal cues ） ④ 塑型（ shaping ）",
+   "q": "下列那些方法適用於教導認知障礙者？ ① 逐步指導 ② 討論 ③ 口語提示（verbal cues） ④ 塑型（shaping）",
    "o": [
     "①②③",
     "②③④",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot3'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "當眼睛的低對比敏感（ contrast sensitivity ）功能下降，則可能造成那些日常活動的困擾？ ① 認臉困難 ② 閱讀書報障礙 ③ 晚上在屋外行走容易跌倒 ④ 找不到與背景相同顏色的東西",
+   "q": "當眼睛的低對比敏感（contrast sensitivity）功能下降，則可能造成那些日常活動的困擾？ ① 認臉困難 ② 閱讀書報障礙 ③ 晚上在屋外行走容易跌倒 ④ 找不到與背景相同顏色的東西",
    "o": [
     "①②③",
     "①②④",
@@ -917,9 +917,9 @@ window.APP_EXAM_PAPERS['ot-102-1-ot3'] = {
    "type": "single",
    "q": "下列有關手部治療運動的敘述何者正確？",
    "o": [
-    "使用 PIP cylindrical blocking splint 的目的為希望促進近端指間關節單獨活動，並刺激屈指淺肌（ FDS） 肌腱做最大之滑動",
+    "使用 PIP cylindrical blocking splint 的目的為希望促進近端指間關節單獨活動，並刺激屈指淺肌（FDS） 肌腱做最大之滑動",
     "施作 place-and-hold 運動的時機是在當個案之 AROM 大於 PROM 時",
-    "使用 blocking splint 將掌指關節固定於伸展位置時，可促進內在肌肉的拉伸（ stretch） 並鼓勵指間關節作屈曲運動",
+    "使用 blocking splint 將掌指關節固定於伸展位置時，可促進內在肌肉的拉伸（stretch） 並鼓勵指間關節作屈曲運動",
     "使用 buddy straps 的用意是希望透過受傷手指之鄰近手指來固定傷指，避免產生任何的動作"
    ],
    "a": 2,
@@ -929,12 +929,12 @@ window.APP_EXAM_PAPERS['ot-102-1-ot3'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "製作不適當的副木可能會導致神經壓迫之現象，如圖顯示上肢中容易遭遇神經壓迫的五個可能位置（ A－E） ，下列敘述何者正確？",
+   "q": "製作不適當的副木可能會導致神經壓迫之現象，如圖顯示上肢中容易遭遇神經壓迫的五個可能位置（A－E），下列敘述何者正確？",
    "o": [
     "位置 E 是指壓迫到位於手指腹及背側位置的指神經",
-    "位置 D 是指季楊氏通道（ Guyon's canal） ，可能壓迫到正中神經",
-    "位置 C 是指解剖鼻菸盒（ anatomical snuffbox） 內的橈神經受到壓迫",
-    "尺神經會被壓迫到的位置僅會發生在 B 位置的肘旁通道（ cubital tunnel） 處"
+    "位置 D 是指季楊氏通道（Guyon's canal），可能壓迫到正中神經",
+    "位置 C 是指解剖鼻菸盒（anatomical snuffbox） 內的橈神經受到壓迫",
+    "尺神經會被壓迫到的位置僅會發生在 B 位置的肘旁通道（cubital tunnel） 處"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：解剖鼻菸盒（anatomical snuffbox）位於橈骨遠端，深處有橈神經淺支與橈動脈經過，副木壓迫可傷及橈神經。\n❌ (A) 位置 E 為手指處，指神經壓迫通常指側邊神經常見位置描述不精確，且與 A–E 圖示不符。\n❌ (B) Guyon's canal（季楊氏通道）壓迫的是尺神經，非正中神經。\n❌ (D) 尺神經亦可於手腕 Guyon's canal 處受壓，非僅肘部。\n📚 出處：上肢副木製作與周邊神經壓迫位置——手部解剖學",
@@ -946,10 +946,10 @@ window.APP_EXAM_PAPERS['ot-102-1-ot3'] = {
    "type": "single",
    "q": "下列各組上肢周邊神經失調或軟組織傷害，與其對應之表徵及臨床測試的配對中，何者正確？",
    "o": [
-    "肘通道症候群（ cubital tunnel syndrome） ：個案尺神經被壓迫在手腕處，可用 Tinel's sign及 Phalen's test 檢測",
-    "旋轉肌群撕裂傷（ rotator cuff tear） ：個案用手臂抬舉動作來代償肩胛骨之動作，可用Watson test 來施測",
-    "尺神經麻痺（ ulnar nerve paralysis） ：個案的內收拇肌會麻痺，可觀察個案的 Froment'ssign",
-    "腕道症候群（ carpal tunnel syndrome） ：個案的掌側前三指會麻及刺痛，可用 Finkelstein'stest 來 檢測"
+    "肘通道症候群（cubital tunnel syndrome）：個案尺神經被壓迫在手腕處，可用 Tinel's sign及 Phalen's test 檢測",
+    "旋轉肌群撕裂傷（rotator cuff tear）：個案用手臂抬舉動作來代償肩胛骨之動作，可用Watson test 來施測",
+    "尺神經麻痺（ulnar nerve paralysis）：個案的內收拇肌會麻痺，可觀察個案的 Froment'ssign",
+    "腕道症候群（carpal tunnel syndrome）：個案的掌側前三指會麻及刺痛，可用 Finkelstein'stest 來 檢測"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：尺神經麻痺使內收拇肌無力，呈現 Froment's sign（夾紙時拇指 IP 屈曲代償），配對正確。\n❌ (A) 肘通道症候群為肘部尺神經壓迫，非手腕處；Phalen's test 用於腕道症候群。\n❌ (B) 旋轉肌群撕裂之代償表現與 Watson test（檢測舟狀骨不穩定）無關。\n❌ (D) Finkelstein's test 用於狄奎凡氏症，非腕道症候群檢測。\n📚 出處：上肢周邊神經與軟組織傷害評估——手部職能治療評估技巧"
@@ -1000,7 +1000,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot3'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "何者是肌萎縮性側索硬化症（ amyotrophic lateral sclerosis ）常見的臨床症狀？ ① 口齒不清 ②肌束震顫（ fasciculations ） ③吞嚥困難 ④ 感覺異常 ⑤ 肌肉萎縮 ⑥ 眼球動作缺失",
+   "q": "何者是肌萎縮性側索硬化症（amyotrophic lateral sclerosis）常見的臨床症狀？ ① 口齒不清 ②肌束震顫（fasciculations） ③吞嚥困難 ④ 感覺異常 ⑤ 肌肉萎縮 ⑥ 眼球動作缺失",
    "o": [
     "①②③⑤",
     "①③⑤⑥",
@@ -1045,9 +1045,9 @@ window.APP_EXAM_PAPERS['ot-102-1-ot3'] = {
    "q": "一位 C5 頸髓損傷患者最不需要使用下列那一種輔具？",
    "o": [
     "電動牙刷",
-    "萬用套（ universal cuff ）",
-    "移動式手臂支撐架（ mobile arm support ）",
-    "口杖（mouth stick ）"
+    "萬用套（universal cuff）",
+    "移動式手臂支撐架（mobile arm support）",
+    "口杖（mouth stick）"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：C5 頸髓損傷患者肱二頭肌功能保留，手部可藉萬用套搭配手腕驅動輔具，仍能操作電動牙刷、移動式手臂支撐架；口杖主要用於 C4 及更高位、無上肢功能者。\n❌ (A) 電動牙刷可搭配萬用套使用。\n❌ (B) 萬用套為 C5 患者常用之抓握輔具。\n❌ (C) 移動式手臂支撐架可補償近端肩肘肌力不足。\n📚 出處：脊髓損傷職能治療——C5 功能層級與輔具選擇"
@@ -1058,10 +1058,10 @@ window.APP_EXAM_PAPERS['ot-102-1-ot3'] = {
    "type": "single",
    "q": "一名右大腦血管梗塞的個案患有同側偏盲（hemianopsia），其視野的喪失應為下列何者？",
    "o": [
-    "右眼顳側 （ temporal side ） 及左眼鼻側 （ nasal side ）",
-    "左眼鼻側 （ nasal side ） 及右眼鼻側 （ nasal side ）",
-    "右眼鼻側 （ nasal side ） 及左眼顳側 （ temporal side ）",
-    "只有左眼的鼻側 （ nasal side ） 與顳側 （ temporal side ）"
+    "右眼顳側 （temporal side） 及左眼鼻側 （nasal side）",
+    "左眼鼻側 （nasal side） 及右眼鼻側 （nasal side）",
+    "右眼鼻側 （nasal side） 及左眼顳側 （temporal side）",
+    "只有左眼的鼻側 （nasal side） 與顳側 （temporal side）"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：右大腦血管梗塞造成右側視輻射或視皮質受損，產生左側同側偏盲，即左眼鼻側與右眼顳側視野喪失。\n❌ (A) 右眼顳側加左眼鼻側對應左側病灶之表現，描述錯誤。\n❌ (B) 兩眼鼻側缺損屬雙顳側偏盲，非單側病灶表現。\n❌ (D) 僅左眼缺損不符合同側偏盲定義。\n📚 出處：視覺路徑與中風後視野缺失——神經疾病職能治療（同側偏盲）"
@@ -1072,9 +1072,9 @@ window.APP_EXAM_PAPERS['ot-102-1-ot3'] = {
    "type": "single",
    "q": "治療週邊神經受損所致上肢功能缺失時，下列副木何者正確？",
    "o": [
-    "前骨間症候群（ anterior interosseous syndrome） 宜保持肘關節屈曲 120 度、前臂自然正中姿勢",
-    "後骨間症候群（ posterior interosseous syndrome） 宜保持肘關節完全伸直、前臂旋前姿勢",
-    "旋前肌症候群（ pronator syndrome）肘關節需固定時 宜保持屈曲 90 度、前臂自然正中姿勢",
+    "前骨間症候群（anterior interosseous syndrome） 宜保持肘關節屈曲 120 度、前臂自然正中姿勢",
+    "後骨間症候群（posterior interosseous syndrome） 宜保持肘關節完全伸直、前臂旋前姿勢",
+    "旋前肌症候群（pronator syndrome）肘關節需固定時 宜保持屈曲 90 度、前臂自然正中姿勢",
     "橈神經壓迫症宜保持肘關節完全伸直、前臂旋後姿勢"
    ],
    "a": 2,
@@ -1098,11 +1098,11 @@ window.APP_EXAM_PAPERS['ot-102-1-ot3'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "因小腦受傷導致共濟失調（ ataxia ）的腦傷病人，下列關於其介入的敘述何者錯誤？",
+   "q": "因小腦受傷導致共濟失調（ataxia）的腦傷病人，下列關於其介入的敘述何者錯誤？",
    "o": [
-    "介入時以代償策略（ compensatory strategies ）為主",
-    "可給予有阻力的活動（ resistive activities ）",
-    "控制由軀體或肩膀起始的顫抖（ tremor ），可於手腕給予重量",
+    "介入時以代償策略（compensatory strategies）為主",
+    "可給予有阻力的活動（resistive activities）",
+    "控制由軀體或肩膀起始的顫抖（tremor），可於手腕給予重量",
     "加重肢體部位的效果在重量移除後不一定可維持"
    ],
    "a": 2,

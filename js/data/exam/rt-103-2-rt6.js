@@ -424,7 +424,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt6'] = {
    "q": "下列菌種中，何種不是呼吸器導致肺炎的常見菌種？",
    "o": [
     "綠膿桿菌（Pseudomonas aeruginosa）",
-    "肺炎鏈球菌（ Streptococcus pneumoniae）",
+    "肺炎鏈球菌（Streptococcus pneumoniae）",
     "克雷白氏菌（Klebsiella spp.）",
     "金黃色葡萄球菌（Staphylococcus aureus）"
    ],

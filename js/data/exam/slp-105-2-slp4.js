@@ -157,7 +157,7 @@ window.APP_EXAM_PAPERS['slp-105-2-slp4'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "關於再發性喉乳頭狀瘤（recurrent laryngeal papilloma ）的敘述，何者正確？",
+   "q": "關於再發性喉乳頭狀瘤（recurrent laryngeal papilloma）的敘述，何者正確？",
    "o": [
     "造成的原因主要是胃食道逆流",
     "生長的部位主要在聲帶後方",

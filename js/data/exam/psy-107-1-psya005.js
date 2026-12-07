@@ -162,7 +162,7 @@ window.APP_EXAM_PAPERS['psy-107-1-psya005'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列何種注意力功能與前額葉的關聯性最高？①視空間注意力（visuospatial attention） ②專注力（focused attention） ＿＿＿ ③分散注意力（divided attention） ④持續注意力（sustained attention）",
+   "q": "下列何種注意力功能與前額葉的關聯性最高？①視空間注意力（visuospatial attention） ②專注力（focused attention） ③分散注意力（divided attention） ④持續注意力（sustained attention）",
    "o": [
     "①②",
     "①③",

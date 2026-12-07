@@ -512,7 +512,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp3'] = {
     "目標導向介入（targeted interventions）、特殊教育之鑑定與安置（specialized treatment）、融合式教育（inclusive education）",
     "一般教學（universal instruction）、目標導向介入（targeted interventions）、特殊教育之鑑定與安置（specialized treatment）",
     "融合式教育（inclusive education）、目標導向介入（targeted interventions）、一般教學（universal instruction）",
-    "特殊教育之鑑定與安置（specialized treatment） 、目標導向介入（targeted interventions）、融合式教育 （inclusive education）"
+    "特殊教育之鑑定與安置（specialized treatment）、目標導向介入（targeted interventions）、融合式教育 （inclusive education）"
    ],
    "a": 1,
    "exp": "✅ (B) 第一層提供全體學生一般教學，第二層對反應不足者加強特定技能，第三層提供更密集的個別化介入，並可依需要進行特教鑑定。\n❌ (A) 目標導向介入屬第二層，前面應先有全體學生接受的教學。\n❌ (C) 把一般教學放在最後，顛倒了支持強度逐層增加的方向。\n❌ (D) 不會先對全體學生進行特教安置；安置須依個別鑑定結果決定。\n📚 出處：Fuchs 與 Fuchs（2007），介入反應模式的三層支持"
@@ -763,7 +763,7 @@ window.APP_EXAM_PAPERS['slp-102-2-slp3'] = {
     "語句表演（acting out）",
     "口語類推（verbal analogy）",
     "參照性溝通遊戲（referential communication games）或障礙遊戲（barrier games）",
-    "交互教學（reciprocal teaching ）"
+    "交互教學（reciprocal teaching）"
    ],
    "a": 2,
    "exp": "✅ (C) 隔板讓對方看不到自己的圖。若只說「拿那個」，對方就無法選對；孩子因此能練習依聽者所知，補上顏色、形狀或位置。\n❌ (A) 語句表演主要檢查能否依句意做出動作。\n❌ (B) 口語類推練習找出詞語或概念的對應關係。\n❌ (D) 交互教學常透過預測、提問、澄清與摘要促進閱讀理解。\n📚 出處：語用前設能力與參照性溝通遊戲"

@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['gao-109-1-p023'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "假設關聯式資料庫中的某個表格ENROLL定義了三個屬性（attribute） ，其中ID屬性表示某一個學生的學號，COURSE屬性表示某門課的課號，而GRADE屬性為學生在該門課所得之分數。若使用者針對該表格執行以下SQL查詢句：「select COURSE, max(GRADE) from ENROLL group by COURSE;」，則以下敘述何者最符合該位使用者所要直接查詢的資訊？",
+   "q": "假設關聯式資料庫中的某個表格ENROLL定義了三個屬性（attribute），其中ID屬性表示某一個學生的學號，COURSE屬性表示某門課的課號，而GRADE屬性為學生在該門課所得之分數。若使用者針對該表格執行以下SQL查詢句：「select COURSE, max(GRADE) from ENROLL group by COURSE;」，則以下敘述何者最符合該位使用者所要直接查詢的資訊？",
    "o": [
     "找出每門課程的最高分",
     "找出每個學生的最高分",
@@ -233,7 +233,7 @@ window.APP_EXAM_PAPERS['gao-109-1-p023'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "將以前置式（Prefix）呈現的數學運算式+*+P^QRS^TU轉換成後置式（Postfix） ，結果應為下列何者？",
+   "q": "將以前置式（Prefix）呈現的數學運算式+*+P^QRS^TU轉換成後置式（Postfix），結果應為下列何者？",
    "o": [
     "PQ+R^S*T+U^",
     "P+Q^R*S+T^U",
@@ -303,7 +303,7 @@ window.APP_EXAM_PAPERS['gao-109-1-p023'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "對一個有十二個節點的二元搜尋樹（Binary Search Tree）作後序訪問（Postorder Traversal） ，並依序輸出訪問節點的數值，其結果如下（次序由左至右）：3, 4, 6, 5, 8, 15, 19, 18, 16, 12, 24, 20。在此樹中有多少個節點其左子節點（Left Child）及右子節點（Right Child）皆有數值？",
+   "q": "對一個有十二個節點的二元搜尋樹（Binary Search Tree）作後序訪問（Postorder Traversal），並依序輸出訪問節點的數值，其結果如下（次序由左至右）：3, 4, 6, 5, 8, 15, 19, 18, 16, 12, 24, 20。在此樹中有多少個節點其左子節點（Left Child）及右子節點（Right Child）皆有數值？",
    "o": [
     "3",
     "4",

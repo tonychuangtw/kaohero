@@ -610,7 +610,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "下列那些檢查與血小板功能有關？①血液凝固時間（Clotting time） ②出血時間（Bleeding time ）③Prothrombin time ④Clot retraction test ⑤Aggregation test",
+   "q": "下列那些檢查與血小板功能有關？①血液凝固時間（Clotting time） ②出血時間（Bleeding time）③Prothrombin time ④Clot retraction test ⑤Aggregation test",
    "o": [
     "①②③",
     "②④⑤",

@@ -527,7 +527,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "化合物 A 與 B 於 15 公分長之管柱進行分離，其滯留時間分別為 tA ＝5 min、tB ＝6 min，波峰寬度分別為 WA ＝0.2 min、WB ＝0.3 min，則解析度（resolution, Rs ）為何？",
+   "q": "化合物 A 與 B 於 15 公分長之管柱進行分離，其滯留時間分別為 tA ＝5 min、tB ＝6 min，波峰寬度分別為 WA ＝0.2 min、WB ＝0.3 min，則解析度（resolution, Rs）為何？",
    "o": [
     "2",
     "4",

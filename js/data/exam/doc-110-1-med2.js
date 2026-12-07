@@ -651,7 +651,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "type": "single",
    "q": "有一種看法，認為大眾媒體（如電影、電視或社交媒體）常常出現暴力的英雄主義鏡頭，青少年長期觀看這些媒體之後，認為媒體描繪情境是反映了社會真實，導致其暴力行為產生。上述是應用何種傳播理論影響青少年的健康行為？",
    "o": [
-    "創新擴散（diffusion of innovation ）",
+    "創新擴散（diffusion of innovation）",
     "媒體倡導（media advocacy）",
     "涵化理論（cultivation theory）",
     "知溝理論（knowledge gap theory）"

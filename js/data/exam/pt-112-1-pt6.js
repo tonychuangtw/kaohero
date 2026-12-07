@@ -303,7 +303,7 @@ window.APP_EXAM_PAPERS['pt-112-1-pt6'] = {
    "o": [
     "屬於傳導阻斷（conduction blocks）",
     "QRS複合波（QRS complex wave）超過0.12秒、寬頂或凹陷R波為其心電圖特徵",
-    "心電圖特徵出現於左心室之上的導程（ I、aVL、V5、V6）",
+    "心電圖特徵出現於左心室之上的導程（I、aVL、V5、V6）",
     "可能出現於無疾病症狀之成人的心電圖"
    ],
    "a": 2,

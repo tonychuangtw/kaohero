@@ -609,7 +609,7 @@ window.APP_EXAM_PAPERS['vet-109-1-vet6'] = {
     "肉毒桿菌（Clostridium botulinum）",
     "仙人掌菌（Bacillus cereus）",
     "魏氏桿菌（Clostridium perfrigens）",
-    "彎曲桿菌（Campylobacter jejuni ）"
+    "彎曲桿菌（Campylobacter jejuni）"
    ],
    "a": 1,
    "exp": "✅ (B) 仙人掌桿菌能在一般有氧環境生長，也能在缺氧時生長，屬兼性厭氧菌，可引起嘔吐型或腹瀉型食物中毒。\n❌ (A) 肉毒桿菌是厭氧性芽孢桿菌。\n❌ (C) 魏氏桿菌屬厭氧菌，即使可耐受短暫氧暴露，仍歸在厭氧菌群。\n❌ (D) 空腸彎曲桿菌是微需氧菌，通常造成感染性腸炎。\n📚 出處：食源性細菌的需氧特性與毒素性食物中毒"

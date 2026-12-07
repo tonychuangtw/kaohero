@@ -413,8 +413,8 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsib007'] = {
    "type": "single",
    "q": "下列資料儲存裝置的速度由高到低排列，何者正確？",
    "o": [
-    "快取記憶體（Cache memory），暫存器（Register） ，唯讀記憶體（Read-only Memory）",
-    "暫存器（Register），快取記憶體（Cache memory） ，唯讀記憶體（Read-only Memory）",
+    "快取記憶體（Cache memory），暫存器（Register），唯讀記憶體（Read-only Memory）",
+    "暫存器（Register），快取記憶體（Cache memory），唯讀記憶體（Read-only Memory）",
     "唯讀記憶體（Read-only Memory），快取記憶體（Cache memory），暫存器（Register）",
     "快取記憶體（Cache memory），唯讀記憶體（Read-only Memory），暫存器（Register）"
    ],
@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsib007'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "根據 ISO 所定義的七層網路架構（OSI networking stack） ，下列那一層是主要處理路由（routing）的問題？",
+   "q": "根據 ISO 所定義的七層網路架構（OSI networking stack），下列那一層是主要處理路由（routing）的問題？",
    "o": [
     "會議層（Session Layer）",
     "網路層（Network Layer）",

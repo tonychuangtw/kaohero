@@ -164,7 +164,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt2'] = {
     "⁵¹Cr",
     "⁵⁷Co",
     "⁵⁹Fe",
-    "125I"
+    "¹²⁵I"
    ],
    "a": 0,
    "exp": "✅ (A) 51Cr標記紅血球後可追蹤其存活與破壞，是測定紅血球壽命與溶血部位的傳統同位素方法。\n❌ (B) 57Co用於維生素B12吸收試驗（Schilling test），非紅血球壽命測定。\n❌ (C) 59Fe用於鐵動力學研究，可評估鐵利用，但非紅血球壽命測定標準。\n❌ (D) 125I用於標記蛋白質（如白蛋白）或放射免疫分析，與紅血球壽命無關。\n📚 出處：Hoffman Hematology，Red Cell Survival 章節；51Cr-labeled RBC survival study。"

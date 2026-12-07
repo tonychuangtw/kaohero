@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['gao-111-1-p023'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "假設一棵二元樹（Binary tree）總共有 n 個節點，其中每個節點都恰有 0 個或 2 個子節點（Children） ，該二元樹的內部節點（Internal nodes）有幾個？",
+   "q": "假設一棵二元樹（Binary tree）總共有 n 個節點，其中每個節點都恰有 0 個或 2 個子節點（Children），該二元樹的內部節點（Internal nodes）有幾個？",
    "o": [
     "(n+1)/2",
     "(n+1)/2–1",

@@ -259,7 +259,7 @@ window.APP_EXAM_PAPERS['gao-106-1-p003'] = {
    "type": "single",
    "q": "下列那位學者屬於行政管理學派（administrative management）的代表性人物？",
    "o": [
-    "傅麗德（ M. P. Follett）",
+    "傅麗德（M. P. Follett）",
     "泰勒（F. Taylor）",
     "湯普森（J. D. Thompsons）",
     "馬師婁（A. H. Maslow）"

@@ -1049,7 +1049,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad1'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "下列關於家族性多發性息肉症（ familial polyposis syndrome ）的敘述，何者錯誤？",
+   "q": "下列關於家族性多發性息肉症（familial polyposis syndrome）的敘述，何者錯誤？",
    "o": [
     "顯性遺傳",
     "屬於腺瘤性息肉，且數量非常多",

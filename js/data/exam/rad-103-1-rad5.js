@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad5'] = {
    "o": [
     "¹³⁷Cs",
     "⁶⁰Co",
-    "125I",
+    "¹²⁵I",
     "¹⁹²Ir"
    ],
    "a": 2,

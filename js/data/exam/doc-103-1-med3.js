@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "一位 50 歲男性因背痛到門診就診，X 光檢查發現有 L2～L4 壓迫性骨折；生化檢驗如下：albumin： 3.0 g/dL（3.7～5.3），total protein：4.2 g/dL（6.4～8.4），calcium：10.4 mg/dL（8.4～10.6）， creatinine：2.5 mg/dL（0.7～1.5），IgG：498 mg/dL（751～1560），IgA：55 mg/dL（82～453）， IgM：27 mg/dL（46～304） ；骨髓檢查報告：normocellularity with fair maturation of erythroid and myeloid series, but 15% plasma cells was noted。以下何種檢查對身體其他部位的骨骼系統是否被破壞，最為方便有效？",
+   "q": "一位 50 歲男性因背痛到門診就診，X 光檢查發現有 L2～L4 壓迫性骨折；生化檢驗如下：albumin： 3.0 g/dL（3.7～5.3），total protein：4.2 g/dL（6.4～8.4），calcium：10.4 mg/dL（8.4～10.6）， creatinine：2.5 mg/dL（0.7～1.5），IgG：498 mg/dL（751～1560），IgA：55 mg/dL（82～453）， IgM：27 mg/dL（46～304）；骨髓檢查報告：normocellularity with fair maturation of erythroid and myeloid series, but 15% plasma cells was noted。以下何種檢查對身體其他部位的骨骼系統是否被破壞，最為方便有效？",
    "o": [
     "whole body bone scan",
     "serum alkaline phosphatase level",
@@ -427,7 +427,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med3'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "55 歲家庭主婦之生化檢查結果如下：albumin/globulin：3.9/4.0 g/dL，bilirubin（total/direct）： 1.0/0.4 mg/dL， AST： 30 U/L， ALT： 40 U/L， ALP（ alkaline phosphatase） ： 840 U/L， GGT（γ-glutamyltransferase）：500 U/L；B、C 肝病毒標記全陰性，anti-mitochondrial antibody： 1：40（+），腹部超音波檢查正常，下列敘述何者錯誤？",
+   "q": "55 歲家庭主婦之生化檢查結果如下：albumin/globulin：3.9/4.0 g/dL，bilirubin（total/direct）： 1.0/0.4 mg/dL， AST： 30 U/L， ALT： 40 U/L， ALP（alkaline phosphatase）： 840 U/L， GGT（γ-glutamyltransferase）：500 U/L；B、C 肝病毒標記全陰性，anti-mitochondrial antibody： 1：40（+），腹部超音波檢查正常，下列敘述何者錯誤？",
    "o": [
     "做肝切片有助於診斷",
     "給 prednisolone 有助於治療",

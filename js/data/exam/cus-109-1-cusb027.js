@@ -631,7 +631,7 @@ window.APP_EXAM_PAPERS['cus-109-1-cusb027'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "行動支付愈普及，在其它條件不變之下，會使貨幣乘數（money multiplier） ：",
+   "q": "行動支付愈普及，在其它條件不變之下，會使貨幣乘數（money multiplier）：",
    "o": [
     "變大",
     "變小",

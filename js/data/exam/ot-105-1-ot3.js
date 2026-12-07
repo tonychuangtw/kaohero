@@ -456,7 +456,7 @@ window.APP_EXAM_PAPERS['ot-105-1-ot3'] = {
    "type": "single",
    "q": "下列何者較不是失用症的治療策略？",
    "o": [
-    "常採用串連式（ chaining ）部分練習的技巧",
+    "常採用串連式（chaining）部分練習的技巧",
     "給個案機會嘗試錯誤學習（trial-and-error learning）",
     "一次傳遞一樣物品給個案（一個接著一個）",
     "製作動作順序的圖片展現給個案"
@@ -471,8 +471,8 @@ window.APP_EXAM_PAPERS['ot-105-1-ot3'] = {
    "q": "下列為中風後常用的評估工具，何者屬於個案自覺困難程度之評量？",
    "o": [
     "中風衝擊量表（Stroke Impact Scale）",
-    "動作與處理技巧評量（ Assessment of Motor and Process Skills ）",
-    "活動卡片分類（Activity Card Sort ）",
+    "動作與處理技巧評量（Assessment of Motor and Process Skills）",
+    "活動卡片分類（Activity Card Sort）",
     "Arnadottir 職能治療日常生活活動神經行為評估表（Arnadottir OT-ADL Neurobehavioral Evaluation）"
    ],
    "a": 0,

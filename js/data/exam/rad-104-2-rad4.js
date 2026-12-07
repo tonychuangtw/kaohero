@@ -80,8 +80,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad4'] = {
    "o": [
     "俯臥（prone）",
     "側位（lateral）",
-    "45度前斜位或後斜位（45° anterior or posterior oblique ）",
-    "70度前斜位或後斜位（70° anterior or posterior oblique ）"
+    "45度前斜位或後斜位（45° anterior or posterior oblique）",
+    "70度前斜位或後斜位（70° anterior or posterior oblique）"
    ],
    "a": 3,
    "exp": "✅ (D) 從正位旋轉約 70°，相當於從側位回轉約 20°，可讓射束沿胸椎關節突關節間隙通過。\n❌ (A) 俯臥正位時，左右關節突與其他椎骨結構重疊。\n❌ (B) 純側位適合看胸椎椎體與椎間隙，難以單獨顯示關節突關節。\n❌ (C) 45° 是腰椎關節突關節常用斜度，胸椎需更接近側位。\n📚 出處：脊椎放射攝影擺位（胸椎關節突關節斜位）"

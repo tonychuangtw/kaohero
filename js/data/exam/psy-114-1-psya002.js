@@ -465,7 +465,7 @@ window.APP_EXAM_PAPERS['psy-114-1-psya002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "根據DSM-5，分裂性人格疾患（ schizotypal personality disorder）與類分裂性人格疾患（ schizoid personality disorder）之間的差異在於前者具有下列何項特質，而後者沒有？",
+   "q": "根據DSM-5，分裂性人格疾患（schizotypal personality disorder）與類分裂性人格疾患（schizoid personality disorder）之間的差異在於前者具有下列何項特質，而後者沒有？",
    "o": [
     "怪異的想法與行為",
     "人際方面困難",

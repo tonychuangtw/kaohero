@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb025'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "如果使用二補數表示法（Two's Complement Representation）將整數 41 儲存至 8 位元記憶體位置（8-bit memory location） ，其二進位制表示法為何？",
+   "q": "如果使用二補數表示法（Two's Complement Representation）將整數 41 儲存至 8 位元記憶體位置（8-bit memory location），其二進位制表示法為何？",
    "o": [
     "00101000",
     "00101001",

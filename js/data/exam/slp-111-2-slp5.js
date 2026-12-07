@@ -149,7 +149,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp5'] = {
    "o": [
     "貝克威斯威德曼症候群（Beckwith Wiedemann syndrome）",
     "唐氏症（Down syndrome）",
-    "X 染色體脆折症（Fragile X syndrome ）",
+    "X 染色體脆折症（Fragile X syndrome）",
     "皮爾羅賓氏症（Pierre Robin syndrome）"
    ],
    "a": 0,
@@ -583,7 +583,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp5'] = {
    "o": [
     "口吃兒童之口吃式不流暢與整體不流暢的發生頻率高於非口吃兒童",
     "口吃兒童在重複音／音節間的間隔時間（interval）較非口吃者長",
-    "相較於非口吃兒童，口吃兒童會出現較多的不流暢群聚（disfluent cluster） ，且不流暢群聚持續的時長較長",
+    "相較於非口吃兒童，口吃兒童會出現較多的不流暢群聚（disfluent cluster），且不流暢群聚持續的時長較長",
     "相較於非口吃兒童，口吃兒童說話時會有較多頭、頸部的動作出現"
    ],
    "a": 1,

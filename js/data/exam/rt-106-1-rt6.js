@@ -589,7 +589,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt6'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "急性下行壞死性縱膈腔炎（acute descending necrotizing mediastinitis ）最常發生的部位在何處？",
+   "q": "急性下行壞死性縱膈腔炎（acute descending necrotizing mediastinitis）最常發生的部位在何處？",
    "o": [
     "pretracheal space",
     "perivascular space",

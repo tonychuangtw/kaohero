@@ -571,9 +571,9 @@ window.APP_EXAM_PAPERS['rt-113-2-rt6'] = {
    "type": "single",
    "q": "65歲男性病人因心臟衰竭住院治療，不幸於住院後第11天產生肺炎，下列何者最不可能是他的致病菌？",
    "o": [
-    "克雷伯氏肺炎桿菌（ Klebsiella pneumoniae）",
+    "克雷伯氏肺炎桿菌（Klebsiella pneumoniae）",
     "抗二甲苯青黴素金黃色葡萄球菌（methicillin-resistant Staphylococcus aureus）",
-    "肺炎黴漿菌（ Mycoplasama pneumoniae）",
+    "肺炎黴漿菌（Mycoplasama pneumoniae）",
     "綠膿桿菌（Pseudomonas aeruginosa）"
    ],
    "a": 2,
@@ -583,7 +583,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt6'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "44歲男性病人因為肺炎住院，痰液及血液培養都長出克雷伯氏肺炎桿菌（ Klebsiella pneumoniae），下列敘述何者錯誤？",
+   "q": "44歲男性病人因為肺炎住院，痰液及血液培養都長出克雷伯氏肺炎桿菌（Klebsiella pneumoniae），下列敘述何者錯誤？",
    "o": [
     "應評估是否有酗酒或糖尿病",
     "應檢測是否愛滋病毒感染",
@@ -596,7 +596,7 @@ window.APP_EXAM_PAPERS['rt-113-2-rt6'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "罹患慢性阻塞性肺病的85歲男性，因為急性發燒及咳嗽有黃痰到急診就醫；CXR呈現兩側下肺葉肺炎且血液培養長出流感嗜血桿菌（ Haemophilus influenzae），下列敘述何者最適當？",
+   "q": "罹患慢性阻塞性肺病的85歲男性，因為急性發燒及咳嗽有黃痰到急診就醫；CXR呈現兩側下肺葉肺炎且血液培養長出流感嗜血桿菌（Haemophilus influenzae），下列敘述何者最適當？",
    "o": [
     "痰液可能會發現小型的革蘭氏陰性球桿菌（coccobacilli）",
     "CXR通常會很快產生空洞",

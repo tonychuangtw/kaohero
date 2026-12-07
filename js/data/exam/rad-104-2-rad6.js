@@ -91,8 +91,8 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "type": "single",
    "q": "下列治療用放射性核種衰變時會釋放出加馬（gamma）輻射？",
    "o": [
-    "32P",
-    "90Y",
+    "³²P",
+    "⁹⁰Y",
     "⁸⁹Sr",
     "¹⁵³Sm"
    ],
@@ -116,7 +116,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-DTPA aerosol 可用於肺部換氣（ventilation）造影。假設99mTc-DTPA在肺部正常者的生物半衰期為0.75小時，試問99mTc-DTPA之有效半衰期為多少小時？（已知99mTc的物理半衰期為6小時）",
+   "q": "⁹⁹ᵐTc-DTPA aerosol 可用於肺部換氣（ventilation）造影。假設⁹⁹ᵐTc-DTPA在肺部正常者的生物半衰期為0.75小時，試問⁹⁹ᵐTc-DTPA之有效半衰期為多少小時？（已知⁹⁹ᵐTc的物理半衰期為6小時）",
    "o": [
     "5.25",
     "3.38",
@@ -158,7 +158,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-DISIDA適合用來做下列何種檢查？",
+   "q": "⁹⁹ᵐTc-DISIDA適合用來做下列何種檢查？",
    "o": [
     "膽道攝影",
     "消化道出血",
@@ -186,7 +186,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-MAA在何處被代謝？",
+   "q": "⁹⁹ᵐTc-MAA在何處被代謝？",
    "o": [
     "腎臟",
     "脾臟",
@@ -241,7 +241,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "123I的能峰（energy peak）為：",
+   "q": "¹²³I的能峰（energy peak）為：",
    "o": [
     "140 keV",
     "70和167 keV",
@@ -296,7 +296,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "201Tl-TlCl藥物經靜脈注射人體，在5～10分鐘後造影，約有多少劑量存於心臟？",
+   "q": "²⁰¹Tl-TlCl藥物經靜脈注射人體，在5～10分鐘後造影，約有多少劑量存於心臟？",
    "o": [
     "1～2%",
     "3～5%",
@@ -310,7 +310,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-TRODAT-1在腦內行特異性結合的部位為：",
+   "q": "⁹⁹ᵐTc-TRODAT-1在腦內行特異性結合的部位為：",
    "o": [
     "多巴胺轉運體（dopamine transporter）",
     "多巴胺受體（dopamine receptor）",
@@ -352,7 +352,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "201Tl-TlCl心肌灌注斷層檢查時，可見到肺臟攝取（lung uptake）增加，代表：",
+   "q": "²⁰¹Tl-TlCl心肌灌注斷層檢查時，可見到肺臟攝取（lung uptake）增加，代表：",
    "o": [
     "肺水腫",
     "肺炎",
@@ -450,7 +450,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "111In-octreotide與下列何種物質結構相似？",
+   "q": "¹¹¹In-octreotide與下列何種物質結構相似？",
    "o": [
     "正腎上腺素（norepinephrine）",
     "體抑素 （somatostatin）",
@@ -478,7 +478,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "67Ga檸檬酸鎵腫瘤掃描，通常在注射後多久進行造影？",
+   "q": "⁶⁷Ga檸檬酸鎵腫瘤掃描，通常在注射後多久進行造影？",
    "o": [
     "1～2小時",
     "3～4小時",
@@ -492,7 +492,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-MDP積聚在骨骼的方式，藥劑中phosphorus groups 與骨骼中何種成分進行交換？",
+   "q": "⁹⁹ᵐTc-MDP積聚在骨骼的方式，藥劑中phosphorus groups 與骨骼中何種成分進行交換？",
    "o": [
     "hydroxyapatite",
     "non-collagenous proteins",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-MAA靜脈注射後，多久可以進行肺灌注造影（perfusion scan)？",
+   "q": "⁹⁹ᵐTc-MAA靜脈注射後，多久可以進行肺灌注造影（perfusion scan)？",
    "o": [
     "可以立即進行",
     "30分鐘",
@@ -802,7 +802,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是125I標幟於抗體時的氧化劑？",
+   "q": "下列何者不是¹²⁵I標幟於抗體時的氧化劑？",
    "o": [
     "Chloramine T",
     "Iodogen",
@@ -844,12 +844,12 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "131I用於甲狀腺功能亢進病患治療的相關事宜，下列何者敘述不恰當？",
+   "q": "¹³¹I用於甲狀腺功能亢進病患治療的相關事宜，下列何者敘述不恰當？",
    "o": [
     "治療前72小時以內需驗孕確認無懷孕",
     "建議病患服用放射碘前空腹4小時",
     "強烈建議病患於放射碘服用後於旅館住宿以免返家影響家人",
-    "甲狀腺功能亢進可用131I治療"
+    "甲狀腺功能亢進可用¹³¹I治療"
    ],
    "a": 2,
    "exp": "✅ (C) 住旅館可能使旅客與清潔人員在不知情下受到曝露或接觸污染，不能當成保護家人的常規建議。應依出院防護指示安排住宿。\n❌ (A) 對可能懷孕者，給藥前須在規定時限內排除懷孕，因胎兒甲狀腺可攝取放射碘。\n❌ (B) 服藥前空腹有助吸收，四小時是可採用的準備方式。\n❌ (D) ¹³¹I 可被亢進的甲狀腺組織攝取，利用局部照射降低功能。\n📚 出處：[EANM 核種治療手冊，放射碘治療的準備與輻射防護](https://eanm.org/wp-content/uploads/2024/06/EANM_2013_Tech_Radionuclide_Metabolic_Therapy.pdf)"
@@ -886,7 +886,7 @@ window.APP_EXAM_PAPERS['rad-104-2-rad6'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "131I之所以可用於治療是利用其何種放射線？",
+   "q": "¹³¹I之所以可用於治療是利用其何種放射線？",
    "o": [
     "α",
     "β",

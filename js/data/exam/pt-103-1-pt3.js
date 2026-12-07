@@ -275,7 +275,7 @@ window.APP_EXAM_PAPERS['pt-103-1-pt3'] = {
    "o": [
     "發炎控制",
     "痙攣（spasticity）處理",
-    "雷諾氏疾病（Raynaud's disease ）",
+    "雷諾氏疾病（Raynaud's disease）",
     "多發性硬化症（multiple sclerosis）"
    ],
    "a": 2,

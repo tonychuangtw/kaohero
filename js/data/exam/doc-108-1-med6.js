@@ -568,12 +568,12 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種狀況發生胎盤早期剝離（plancental abruption ）的風險最高？",
+   "q": "下列那一種狀況發生胎盤早期剝離（plancental abruption）的風險最高？",
    "o": [
     "前一胎發生胎盤早期剝離",
-    "合併子癇前症（preeclampsia ）",
-    "絨毛膜羊膜炎（chorioamnionitis ）",
-    "胎膜早破（premature rupture of membranes ）"
+    "合併子癇前症（preeclampsia）",
+    "絨毛膜羊膜炎（chorioamnionitis）",
+    "胎膜早破（premature rupture of membranes）"
    ],
    "a": 0,
    "exp": "✅ (A) 「前一胎曾發生胎盤早期剝離」是所有危險因子中風險最高者——再次發生率約 10–15%，是一般孕婦的十倍以上，若曾發生兩次則風險更高達兩成以上。\n❌ (B) 子癇前症與慢性高血壓確實會提高風險（約 2–5 倍），但仍遠低於復發的相對風險。\n❌ (C) 絨毛膜羊膜炎是危險因子之一，風險增幅有限。\n❌ (D) 胎膜早破（尤其合併羊水快速流失）會提高風險，但同樣不及復發性剝離。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Obstetrical Hemorrhage（Placental abruption: risk factors）。"

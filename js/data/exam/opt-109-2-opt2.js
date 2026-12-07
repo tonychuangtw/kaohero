@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['opt-109-2-opt2'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "依照厚透鏡公式（thick lens equation） ，折射率為 1.5，前表面曲率半徑為 7.5 mm，後表面曲率半徑為 8.0 mm，透鏡中心厚度為 0.4 mm 的隱形眼鏡，置於空氣中的度數最接近下列何者？",
+   "q": "依照厚透鏡公式（thick lens equation），折射率為 1.5，前表面曲率半徑為 7.5 mm，後表面曲率半徑為 8.0 mm，透鏡中心厚度為 0.4 mm 的隱形眼鏡，置於空氣中的度數最接近下列何者？",
    "o": [
     "+11.75 屈光度（diopter）",
     "+128.00 屈光度",
@@ -623,7 +623,7 @@ window.APP_EXAM_PAPERS['opt-109-2-opt2'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "如果視網膜黃斑部中央窩（fovea）不位在視軸（optic axis）上，而是偏移 5 度（angle alpha） ，會導致多少屈光度的散光（astigmatism）？",
+   "q": "如果視網膜黃斑部中央窩（fovea）不位在視軸（optic axis）上，而是偏移 5 度（angle alpha），會導致多少屈光度的散光（astigmatism）？",
    "o": [
     "0.10 D",
     "0.25 D",

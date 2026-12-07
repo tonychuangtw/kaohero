@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p026'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "某 8 位元 （bit）處理器以 2 補數 （two's complement） 編碼記錄有號數 （signed numbers ）並進行運算。下列運算中，何者將產生滿溢 （overflow）？",
+   "q": "某 8 位元 （bit）處理器以 2 補數 （two's complement） 編碼記錄有號數 （signed numbers）並進行運算。下列運算中，何者將產生滿溢 （overflow）？",
    "o": [
     "-52-78",
     "25+32",

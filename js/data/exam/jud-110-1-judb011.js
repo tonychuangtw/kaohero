@@ -22,7 +22,7 @@ window.APP_EXAM_PAPERS['jud-110-1-judb011'] = {
    "q": "犯罪矯正的目的與功能中，下列敘述何者正確？",
    "o": [
     "犯罪矯正的目的涵蓋應報（Retribution）與監控（Surveillance）",
-    "機構性犯罪矯治功能涵蓋：應報（Retribution） 、嚇阻（Deterrence） 、隔離（Incapacitation）與修復（Restoration）",
+    "機構性犯罪矯治功能涵蓋：應報（Retribution）、嚇阻（Deterrence）、隔離（Incapacitation）與修復（Restoration）",
     "非機構性犯罪矯治功能涵蓋改善（Reform）與嚇阻（Deterrence）",
     "隔離（Incapacitation）可分實質隔離（透過監禁隔離）與擬制隔離（透過科技隔離）"
    ],

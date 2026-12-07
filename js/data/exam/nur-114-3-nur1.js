@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['nur-114-3-nur1'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為人源性單株抗體（ humanized monoclonal antibody），用於免疫抑制誘導治療（induction immunosuppressant therapy）？",
+   "q": "下列何者為人源性單株抗體（humanized monoclonal antibody），用於免疫抑制誘導治療（induction immunosuppressant therapy）？",
    "o": [
     "alemtuzumab",
     "methylprednisolone",

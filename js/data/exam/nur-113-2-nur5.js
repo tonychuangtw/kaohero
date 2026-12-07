@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['nur-113-2-nur5'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "林小姐，為重大火車出軌事件的倖存者，診斷為創傷後壓力症（posttraumatic stress disorder） ，下列敘述何者最不適切？",
+   "q": "林小姐，為重大火車出軌事件的倖存者，診斷為創傷後壓力症（posttraumatic stress disorder），下列敘述何者最不適切？",
    "o": [
     "症狀需持續六個月以上",
     "會對出軌意外的原因或結果歸咎自己",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['nur-113-2-nur5'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "全民健康保險中，為避免被保險人醫療資源不當使用，所導致的道德危害（moral hazard） ，採用下列何項措施？",
+   "q": "全民健康保險中，為避免被保險人醫療資源不當使用，所導致的道德危害（moral hazard），採用下列何項措施？",
    "o": [
     "論量計酬（fee-for-service）",
     "診斷關聯群（diagnosis-related groups）",

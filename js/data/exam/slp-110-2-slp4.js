@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['slp-110-2-slp4'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種疾病的病因有可能是醫源性（iatrogenic） ，也有可能是原發性（idiopathic）？",
+   "q": "下列那一種疾病的病因有可能是醫源性（iatrogenic），也有可能是原發性（idiopathic）？",
    "o": [
     "聲帶水腫",
     "單側聲帶麻痺",
@@ -496,7 +496,7 @@ window.APP_EXAM_PAPERS['slp-110-2-slp4'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "關於吞嚥障礙篩檢程序（screening） ，下列敘述何者正確？",
+   "q": "關於吞嚥障礙篩檢程序（screening），下列敘述何者正確？",
    "o": [
     "篩檢程序是找出口咽部解剖構造與生理機能的吞嚥問題",
     "篩檢程序是一種費時、安全、成本效益低的方法",

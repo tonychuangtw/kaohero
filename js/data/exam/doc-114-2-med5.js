@@ -907,7 +907,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "o": [
     "無顯影劑電腦斷層掃描（noncontrast computed tomography）",
     "靜脈注射泌尿系統攝影檢查（intravenous pyelography）",
-    "逆行性腎盂攝影（retrograde pyelography ）",
+    "逆行性腎盂攝影（retrograde pyelography）",
     "核子閃爍尿路攝影（nuclear scintigraphy）"
    ],
    "a": 0,

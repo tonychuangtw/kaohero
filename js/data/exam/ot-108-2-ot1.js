@@ -991,7 +991,7 @@ window.APP_EXAM_PAPERS['ot-108-2-ot1'] = {
    "q": "尿液濃縮發生在那一段腎小管？",
    "o": [
     "遠曲小管（distal tubule）",
-    "亨利氏環（loop of Henle ）",
+    "亨利氏環（loop of Henle）",
     "皮質集尿管（cortical collecting duct）",
     "髓質集尿管（medullary collecting duct）"
    ],

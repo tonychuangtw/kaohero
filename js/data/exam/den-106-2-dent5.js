@@ -974,8 +974,8 @@ window.APP_EXAM_PAPERS['den-106-2-dent5'] = {
    "type": "single",
    "q": "以下何者不屬於閉口肌（jaw-closing muscles）？",
    "o": [
-    "咬肌（masseter muscle ）",
-    "顳肌（temporalis muscle ）",
+    "咬肌（masseter muscle）",
+    "顳肌（temporalis muscle）",
     "二腹肌（digastric muscle）",
     "翼內肌（medial pterygoid muscle）"
    ],

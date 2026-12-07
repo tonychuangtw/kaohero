@@ -1154,7 +1154,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med1'] = {
    "n": 82,
    "pt": 1,
    "type": "single",
-   "q": "關於大腸桿菌（ E. coli）DNA聚合酶 I 型（DNA polymerase I）的Klenow fragment，下列敘述何者錯誤？",
+   "q": "關於大腸桿菌（E. coli）DNA聚合酶 I 型（DNA polymerase I）的Klenow fragment，下列敘述何者錯誤？",
    "o": [
     "具有DNA聚合酶活性",
     "具有5'端到3'端核酸外切酶（exonuclease）活性",

@@ -599,7 +599,7 @@ window.APP_EXAM_PAPERS['mid-113-2-mid1'] = {
    "type": "single",
    "q": "下列何者會造成灰指甲？",
    "o": [
-    "黏菌類（ Myxobacteria）",
+    "黏菌類（Myxobacteria）",
     "念珠菌（Candida）",
     "皮癬菌（Dermatophyte）",
     "麴菌（Aspergillus）"
@@ -640,7 +640,7 @@ window.APP_EXAM_PAPERS['mid-113-2-mid1'] = {
    "type": "single",
    "q": "嬰幼兒食用受汙染的蜂蜜而猝死，此與下列何種細菌的感染最有關？",
    "o": [
-    "傷寒立克次菌（ Rickettsia typhi）",
+    "傷寒立克次菌（Rickettsia typhi）",
     "以色列放線菌（Actinomyces israelli）",
     "包氏疏螺旋菌（Borrelia burgdorferi）",
     "肉毒桿菌（Clostridium botulinum）"

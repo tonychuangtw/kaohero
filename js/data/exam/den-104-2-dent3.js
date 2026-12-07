@@ -795,7 +795,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent3'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "慢性牙周炎（chronic periodontitis）的主要致病菌之一P. gingivalis會分泌下列何種致病因子， 這種致病因子會分解蛋白質成為縮氨酸（peptides） 與氨基酸（amino acids）？",
+   "q": "慢性牙周炎（chronic periodontitis）的主要致病菌之一P. gingivalis會分泌下列何種致病因子，這種致病因子會分解蛋白質成為縮氨酸（peptides） 與氨基酸（amino acids）？",
    "o": [
     "Capsule",
     "Fibronectin",

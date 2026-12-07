@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b017'] = {
    "type": "single",
    "q": "情報是破獲刑案重要的關鍵因素。有關警察情資來源與遴選第三人蒐集資料的內容，下列敘述何者錯誤？",
    "o": [
-    "無論實務上或學者研究指出，警察的情資來源包括：開放來源（Open Source） 、秘密來源（Confidential、喬裝警探（Undercover Police Officer）Source） 、線民（Informant）、內線（Controlled Informant）等",
+    "無論實務上或學者研究指出，警察的情資來源包括：開放來源（Open Source）、秘密來源（Confidential、喬裝警探（Undercover Police Officer）Source）、線民（Informant）、內線（Controlled Informant）等",
     "警察為防止危害或犯罪，認對公共安全、公共秩序或個人生命、身體、自由、名譽或財產，將有危害行為，或有觸犯刑事法律之虞者，得遴選第三人秘密蒐集其相關資料",
     "經遴選為第三人者，除得支給實際需要工作費用外，不給予任何名義及證明文件，亦不具警察職權行使法或其他法規賦予警察之職權。其從事秘密蒐集資料，不得有違反法規之行為。有關實際工作需要之費用應由第三人親自具名領取",
     "警察遴選第三人，應查核事項包括：忠誠度及信賴度、工作及生活背景、合作意願及動機"

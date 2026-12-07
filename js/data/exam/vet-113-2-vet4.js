@@ -287,7 +287,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet4'] = {
    "type": "single",
    "q": "下列何者為乳牛乳房炎之接觸傳染性（contagious）病原菌？",
    "o": [
-    "異乳鏈球菌（ Streptococcus dysgalactiae）",
+    "異乳鏈球菌（Streptococcus dysgalactiae）",
     "乳房鏈球菌（Streptococcus uberis）",
     "金黃色葡萄球菌（Staphylococcus aureus）",
     "大腸桿菌（Escherichia coli）"

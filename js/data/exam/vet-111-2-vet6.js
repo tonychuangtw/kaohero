@@ -938,7 +938,7 @@ window.APP_EXAM_PAPERS['vet-111-2-vet6'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "有關中華肝吸蟲 （Clonorchis sinensis ）的敘述，下列何者正確？",
+   "q": "有關中華肝吸蟲 （Clonorchis sinensis）的敘述，下列何者正確？",
    "o": [
     "吸盤位於蟲體首尾兩端",
     "成蟲寄生於肝實質細胞中",

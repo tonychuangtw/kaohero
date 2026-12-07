@@ -574,7 +574,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent1'] = {
    "o": [
     "近遠心徑（mesiodistal measurement）",
     "咬合面向頰側傾斜（slope buccally）",
-    "近心頰側咬頭嵴（mesiobuccal cusp ridge）較遠心頰側咬頭嵴（ distobuccal cuspridge）短",
+    "近心頰側咬頭嵴（mesiobuccal cusp ridge）較遠心頰側咬頭嵴（distobuccal cuspridge）短",
     "咬合面輪廓為六角形"
    ],
    "a": 2,

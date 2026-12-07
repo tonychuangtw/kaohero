@@ -802,7 +802,7 @@ window.APP_EXAM_PAPERS['den-106-2-dent6'] = {
    "o": [
     "以鈣化組織癒合（healing with calcified tissue）",
     "以結締組織癒合（healing with interposition of connective tissue）",
-    "以骨及結締組織癒合（healing with interposition of bone and connective tissue ）",
+    "以骨及結締組織癒合（healing with interposition of bone and connective tissue）",
     "以肉芽組織癒合（healing with interposition of granulation tissue）"
    ],
    "a": 3,

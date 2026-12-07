@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp2'] = {
    "q": "下列運動不及型吶吃的言語特徵中，何者較不妨礙患者的言語溝通功能？",
    "o": [
     "言語重複（palilalia）",
-    "音量變小（reduced loudness ）",
+    "音量變小（reduced loudness）",
     "言語急促（short rushes of speech）",
     "構音不準確（imprecise consonants）"
    ],

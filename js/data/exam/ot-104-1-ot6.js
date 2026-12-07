@@ -245,7 +245,7 @@ window.APP_EXAM_PAPERS['ot-104-1-ot6'] = {
    "type": "single",
    "q": "當治療師想選擇一個活動團體，讓個案學習將來會面臨到的問題解決策略時，下列何者最適合？",
    "o": [
-    "評估性團體（evaluative group ）",
+    "評估性團體（evaluative group）",
     "發展性團體（developmental group）",
     "主題性團體（thematic group）",
     "工具性團體（instrumental group）"

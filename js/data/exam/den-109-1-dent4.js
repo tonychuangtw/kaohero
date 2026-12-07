@@ -923,7 +923,7 @@ window.APP_EXAM_PAPERS['den-109-1-dent4'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "15歲少女左側臉部和口腔有許多長得很慢的腫塊，全身皮膚有café-au-lait的spots， 在pterygoid space的腫瘤MRI的影像中，呈現T1沒有signal而T2有high signal（如附圖），則此腫瘤最可能是：",
+   "q": "15歲少女左側臉部和口腔有許多長得很慢的腫塊，全身皮膚有café-au-lait的spots，在pterygoid space的腫瘤MRI的影像中，呈現T1沒有signal而T2有high signal（如附圖），則此腫瘤最可能是：",
    "o": [
     "神經纖維瘤病（neurofibromatosis）",
     "多形性腺瘤（pleomorphic adenoma）",

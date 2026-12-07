@@ -1038,7 +1038,7 @@ window.APP_EXAM_PAPERS['den-102-2-dent5'] = {
    "q": "進行選擇性牙齒修磨（selective grinding）時，應注意之事項，下列敘述何者錯誤？",
    "o": [
     "應於下顎處在穩定的肌肉骨骼位置（musculoskeletally stable）後，開始進行調整",
-    "下顎的穩定位置可經由雙手操作法（bimanual manipulation technique）， 或是利用患者之前使用的咬合板裝置來協助取得",
+    "下顎的穩定位置可經由雙手操作法（bimanual manipulation technique），或是利用患者之前使用的咬合板裝置來協助取得",
     "若暫時無法取得穩定的肌肉骨骼位置（musculoskeletally stable）時，則可以先進行中心咬合干擾的牙齒修磨調整",
     "咬合調整後，當下顎前突時，前牙的咬合導引會使得後牙咬合分離（disocclude the posterior teeth）"
    ],

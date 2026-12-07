@@ -434,7 +434,7 @@ window.APP_EXAM_PAPERS['rt-104-1-rt2'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是右束支傳導阻滯 （right bundle branch block, RBBB ）的特徵？",
+   "q": "下列何者不是右束支傳導阻滯 （right bundle branch block, RBBB）的特徵？",
    "o": [
     "導程 V1，V2，及 V3 呈現 rSR’",
     "導程 V4，V5，及 V6 呈現 deep S wave",

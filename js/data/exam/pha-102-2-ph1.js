@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph1'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "磺胺類（ RSO₂NH₂）屬於酸性化合物，其pKa值介於：",
+   "q": "磺胺類（RSO₂NH₂）屬於酸性化合物，其pKa值介於：",
    "o": [
     "5-6",
     "7-8",

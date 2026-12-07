@@ -736,7 +736,7 @@ window.APP_EXAM_PAPERS['pha-113-1-ph2'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "印度楝（ Azadirachta indica）所含azadirachtin之主要用途為何？",
+   "q": "印度楝（Azadirachta indica）所含azadirachtin之主要用途為何？",
    "o": [
     "photo-protection",
     "anti-hypertension",

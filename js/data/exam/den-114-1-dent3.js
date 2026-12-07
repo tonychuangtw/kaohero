@@ -890,7 +890,7 @@ window.APP_EXAM_PAPERS['den-114-1-dent3'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "關於牙周刮匙（periodontal curettes）與鐮刀型結石刮（sickle scalers）的敘述， 下列何者正確？",
+   "q": "關於牙周刮匙（periodontal curettes）與鐮刀型結石刮（sickle scalers）的敘述，下列何者正確？",
    "o": [
     "一般牙周刮匙刀刃的工作末端區只有一側有切削邊緣（cutting edge）",
     "與鐮刀型結石刮相比，牙周刮匙較不會造成囊袋組織的撕裂外傷",

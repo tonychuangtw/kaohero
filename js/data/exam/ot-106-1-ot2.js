@@ -595,7 +595,7 @@ window.APP_EXAM_PAPERS['ot-106-1-ot2'] = {
    "type": "single",
    "q": "下列臨床推理模式與其應用的臨床問題之配對，何者有誤？",
    "o": [
-    "敘事推理（narrative reasoning ）：個案生病前的職能角色和活動為何？",
+    "敘事推理（narrative reasoning）：個案生病前的職能角色和活動為何？",
     "實用推理（pragmatic reasoning）：那些是對個案有意義又具治療性的職能活動？",
     "程序推理（procedural reasoning）：那些測驗最適合用在此個案？",
     "互動推理（interactive reasoning）：個案在治療時哭了，我該怎麼做？"

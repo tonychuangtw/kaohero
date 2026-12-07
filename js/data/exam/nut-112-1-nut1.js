@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['nut-112-1-nut1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "脂肪酸合成途徑中乙醯輔酶 A（acetyl-CoA）會生成丙二醯輔酶 A（malonyl-CoA） ，下列敘述何者錯誤？",
+   "q": "脂肪酸合成途徑中乙醯輔酶 A（acetyl-CoA）會生成丙二醯輔酶 A（malonyl-CoA），下列敘述何者錯誤？",
    "o": [
     "此過程需要二氧化碳參與",
     "此過程需要醯基載體蛋白質（acyl carrier protein, ACP）協助",

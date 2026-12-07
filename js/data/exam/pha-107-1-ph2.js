@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "有關benzoic acid與cinnamic acid兩化合物之敘述，下列何者錯誤？（benzoic acid ；cinnamic acid ）",
+   "q": "有關benzoic acid與cinnamic acid兩化合物之敘述，下列何者錯誤？（benzoic acid ；cinnamic acid）",
    "o": [
     "此兩化合物皆含發色團（chromophore）",
     "此兩化合物之電子遷移主要為π→π*",
@@ -118,7 +118,7 @@ window.APP_EXAM_PAPERS['pha-107-1-ph2'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Phenylephrine在0.1 M NaOH、0.1 M HCl與pH 9.5緩衝液溶液中，於波長292 nm下測得之吸光度分別為1.2、0.2與0.7，則phenylephrine之pKa值為多少？（ Ai：離子化型吸光度；Au：非離子化型吸光度）",
+   "q": "Phenylephrine在0.1 M NaOH、0.1 M HCl與pH 9.5緩衝液溶液中，於波長292 nm下測得之吸光度分別為1.2、0.2與0.7，則phenylephrine之pKa值為多少？（Ai：離子化型吸光度；Au：非離子化型吸光度）",
    "o": [
     "8.5",
     "9.0",

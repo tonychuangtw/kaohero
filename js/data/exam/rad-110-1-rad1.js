@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "在海平面下，健康的人平靜呼吸時，肺泡內的二氧化碳氣體分壓（alveolar ）約為多少mmHg？",
+   "q": "在海平面下，健康的人平靜呼吸時，肺泡內的二氧化碳氣體分壓（alveolar）約為多少mmHg？",
    "o": [
     "0.3",
     "40",

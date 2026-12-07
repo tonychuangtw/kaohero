@@ -1142,10 +1142,10 @@ window.APP_EXAM_PAPERS['rad-107-2-rad4'] = {
    "type": "single",
    "q": "承上題附圖，箭號所指的解剖構造為何？",
    "o": [
-    "二尖瓣（ mitral valve）",
-    "主動脈瓣（ aortic valve）",
-    "三尖瓣（ tricuspid valve）",
-    "肺動脈瓣（ pulmonary valve）"
+    "二尖瓣（mitral valve）",
+    "主動脈瓣（aortic valve）",
+    "三尖瓣（tricuspid valve）",
+    "肺動脈瓣（pulmonary valve）"
    ],
    "a": 0,
    "fig": "img/q/107100_309_44_80.webp",

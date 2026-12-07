@@ -1066,7 +1066,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt1'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "有關血栓溶解劑（ thrombolytic agents）的臨床使用適應症，何者正確？",
+   "q": "有關血栓溶解劑（thrombolytic agents）的臨床使用適應症，何者正確？",
    "o": [
     "肺栓塞",
     "出血性腦中風",

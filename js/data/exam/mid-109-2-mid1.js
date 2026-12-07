@@ -554,7 +554,7 @@ window.APP_EXAM_PAPERS['mid-109-2-mid1'] = {
     "propylthiouracil",
     "methimazole",
     "levothyroxine",
-    "131I-iodine"
+    "¹³¹I-iodine"
    ],
    "a": 2,
    "exp": "✅ (C) Levothyroxine 是合成甲狀腺素 T4，用於補充不足的激素。甲亢患者體內激素已過多，再補充可能加重症狀。\n❌ (A) Propylthiouracil 可抑制甲狀腺激素合成，也可減少周邊 T4 轉為 T3。\n❌ (B) Methimazole 抑制甲狀腺過氧化酶，降低新激素的合成。\n❌ (D) 放射性碘 131 可被甲狀腺攝取，藉輻射減少功能過強的甲狀腺組織。\n📚 出處：內分泌藥理學「甲狀腺激素與抗甲狀腺藥物」"

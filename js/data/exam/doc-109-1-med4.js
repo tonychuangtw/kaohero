@@ -161,7 +161,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "type": "single",
    "q": "下列何種疾病或原因所導致的黃疸，以直接型高膽紅素血症（Conjugated hyperbilirubinemia）為主？",
    "o": [
-    "ABO血型不合溶血（ABO incompatibility hemolysis ）",
+    "ABO血型不合溶血（ABO incompatibility hemolysis）",
     "溶血性尿毒症（Hemolytic-uremic syndrome）",
     "Alagille症候群（Alagille syndrome）",
     "Gilbert症候群（Gilbert syndrome）"

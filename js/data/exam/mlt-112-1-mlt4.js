@@ -232,9 +232,9 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt4'] = {
    "q": "下列何種放射性同位素常使用於器官移植前所進行的混合淋巴球測試（mixed lymphocyte reaction）？",
    "o": [
     "3H",
-    "51Cr",
-    "32P",
-    "125I"
+    "⁵¹Cr",
+    "³²P",
+    "¹²⁵I"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：混合淋巴球反應以³H-胸腺嘧啶（³H-thymidine）掺入量測量反應細胞DNA合成與增生，評估組織相容性。\n❌ (B) ⁵¹Cr用於細胞毒殺試驗（如CTL、NK細胞毒殺）之標定與釋放測定，非增生試驗。\n❌ (C) ³²P多用於核酸標定與南方墨點等，不常用於MLR。\n❌ (D) ¹²⁵I常用於放射免疫分析（RIA）標定抗原或抗體，不用於MLR。\n📚 出處：Kuby Immunology 組織相容性與移植免疫章節（mixed lymphocyte reaction）；Janeway's Immunobiology 移植免疫檢測。"

@@ -119,7 +119,7 @@ window.APP_EXAM_PAPERS['nut-113-2-nut6'] = {
    "type": "single",
    "q": "冷藏肉品表面形成黑色斑及產生霉味，可能是因為下列何種黴菌污染所導致？",
    "o": [
-    "青黴菌（ Penicillium）",
+    "青黴菌（Penicillium）",
     "沙雷氏菌（Serratia）",
     "麴菌（Aspergillus）",
     "梭黴菌（Fusarium）"
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['nut-113-2-nut6'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列關於金黃色葡萄球菌（ Staphylococcus aureus）之敘述，何者錯誤？",
+   "q": "下列關於金黃色葡萄球菌（Staphylococcus aureus）之敘述，何者錯誤？",
    "o": [
     "此菌為革蘭氏陽性菌，兼性厭氧",
     "常見引起食物中毒的是A型腸毒素",
@@ -512,7 +512,7 @@ window.APP_EXAM_PAPERS['nut-113-2-nut6'] = {
    "q": "具細胞毒性的蕈類毒性大，誤食時致死率高。有關這類食物中毒，下列敘述何者正確？",
    "o": [
     "蟾蜍色胺（bufotenin）是一種細胞毒素",
-    "條蕈（ Amanita phalloides）上的phallotoxin經細胞酵素代謝後會產生導致肝細胞受損",
+    "條蕈（Amanita phalloides）上的phallotoxin經細胞酵素代謝後會產生導致肝細胞受損",
     "具細胞毒性的蕈類一般色彩鮮豔容易辨認",
     "此類蕈類毒素對熱不安定"
    ],

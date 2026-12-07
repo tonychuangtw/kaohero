@@ -407,7 +407,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent2'] = {
    "q": "下列何種狀況最不易造成口腔黑色素沉積？",
    "o": [
     "麥坤－阿部萊特氏症候群（McCune-Albright syndrome）",
-    "嘉德耐氏症候群（Gardner syndrome ）",
+    "嘉德耐氏症候群（Gardner syndrome）",
     "浦茲－詹賀症候群（Peutz-Jeghers syndrome）",
     "長期服用氯奎寧（chloroquine）類藥物"
    ],

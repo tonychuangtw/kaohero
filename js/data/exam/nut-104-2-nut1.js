@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['nut-104-2-nut1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "動脈血中二氧化碳分壓（ PCO 2 ）升高所引起的呼吸通氣反應，主要是透過刺激下列何種化學接受器（chemoreceptor）而產生的？",
+   "q": "動脈血中二氧化碳分壓（PCO 2 ）升高所引起的呼吸通氣反應，主要是透過刺激下列何種化學接受器（chemoreceptor）而產生的？",
    "o": [
     "幾乎完全是周邊（peripheral）接受器",
     "幾乎完全是中樞（central）接受器",

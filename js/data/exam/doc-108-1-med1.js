@@ -1186,7 +1186,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
     "主要由DNA polymerase I進行DNA複製",
     "複製起始需要RNA引子（primer）",
     "Helicase可解開雙股螺旋DNA",
-    "Replication protein A（ RPA）可與單股DNA結合"
+    "Replication protein A（RPA）可與單股DNA結合"
    ],
    "a": 0,
    "exp": "✅ (A) 錯的是這一項：DNA 聚合酶 I 是「原核」生物的酵素；真核細胞的複製主力是 polymerase α（合成引子）、δ（延遲股）與 ε（先導股），粒線體則用 polymerase γ。\n❌ (B) 所有 DNA 聚合酶都需要提供 3'-OH 的 RNA 引子起始，敘述正確。\n❌ (C) 解旋酶（如 MCM 複合體）負責解開雙股，敘述正確。\n❌ (D) 複製蛋白 A 是真核的單股 DNA 結合蛋白，穩定解開的單股，敘述正確。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. DNA Metabolism（Eukaryotic DNA replication）。"

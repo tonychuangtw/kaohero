@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['cus-109-1-cusc010'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "課徵貨物稅若遵循雷姆斯法則（Ramsey rule） ，係強調下列何者之重要性？",
+   "q": "課徵貨物稅若遵循雷姆斯法則（Ramsey rule），係強調下列何者之重要性？",
    "o": [
     "水平公平",
     "垂直公平",

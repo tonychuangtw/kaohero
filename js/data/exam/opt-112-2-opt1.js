@@ -107,7 +107,7 @@ window.APP_EXAM_PAPERS['opt-112-2-opt1'] = {
    "o": [
     "Schwalbe 氏線（Schwalbe line）位於角膜內皮細胞與小樑網的交界處",
     "鞏膜棘（scleral spur）位於睫狀體與小樑網的交界處",
-    "靠近鞏膜棘側的小樑網其色素沉積（pigmentation） ，通常比靠近 Schwalbe 氏線側的色素沉積多，因此可用來作為觀察房角結構的參考點（landmark）",
+    "靠近鞏膜棘側的小樑網其色素沉積（pigmentation），通常比靠近 Schwalbe 氏線側的色素沉積多，因此可用來作為觀察房角結構的參考點（landmark）",
     "房水的葡萄膜鞏膜流出通道（uveoscleral outflow）位於鞏膜棘與 Schwalbe 氏線之間"
    ],
    "a": 3,
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['opt-112-2-opt1'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列何組肌肉的主要運動（primary action）作用是眼球旋轉運動（torsion or cycloduction） ，且互為拮抗肌（antagonist）？",
+   "q": "下列何組肌肉的主要運動（primary action）作用是眼球旋轉運動（torsion or cycloduction），且互為拮抗肌（antagonist）？",
    "o": [
     "上直肌（superior rectus muscle）與下直肌（inferior rectus muscle）",
     "下直肌（inferior rectus muscle）與下斜肌（inferior oblique muscle）",
@@ -414,7 +414,7 @@ window.APP_EXAM_PAPERS['opt-112-2-opt1'] = {
    "q": "有關視網膜的構造與生理，下列何者錯誤？",
    "o": [
     "外界膜（external limiting membrane）介於視網膜及玻璃體間",
-    "內網狀層（inner plexiform layer）包含雙極細胞（bipolar cells） 、無軸突細胞（amacrine cells）的軸突（axon）",
+    "內網狀層（inner plexiform layer）包含雙極細胞（bipolar cells）、無軸突細胞（amacrine cells）的軸突（axon）",
     "內核層（inner nuclear layer）由水平細胞（horizontal cells）、雙極細胞（bipolar cells）及無軸突細胞（amacrine cells）所構成",
     "外核層（outer nuclear layer）為感光細胞之細胞核（the nuclei of the photoreceptors）組成"
    ],

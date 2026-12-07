@@ -107,7 +107,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p021'] = {
    "o": [
     "數位保存（digital preservation）",
     "資料庋用（data curation）",
-    "數位典藏（digital archives ）",
+    "數位典藏（digital archives）",
     "數位策展（digital curation）"
    ],
    "a": 1,

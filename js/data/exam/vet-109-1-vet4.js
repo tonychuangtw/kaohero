@@ -150,7 +150,7 @@ window.APP_EXAM_PAPERS['vet-109-1-vet4'] = {
    "o": [
     "金黃色葡萄球菌（Staphylococcus aureus）",
     "大腸桿菌（Escherichia coli）",
-    "凝固酶陰性葡萄球菌（coagulase negative Staphylococci ）",
+    "凝固酶陰性葡萄球菌（coagulase negative Staphylococci）",
     "異乳鏈球菌（Streptococcus dysagalactiae）"
    ],
    "a": 2,

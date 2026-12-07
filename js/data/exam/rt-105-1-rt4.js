@@ -609,7 +609,7 @@ window.APP_EXAM_PAPERS['rt-105-1-rt4'] = {
    "type": "single",
    "q": "下列圖形顯示病人使用的通氣模式為何？",
    "o": [
-    "容積目標輔助控制型通氣（volume targeted assist-control ventilation ）",
+    "容積目標輔助控制型通氣（volume targeted assist-control ventilation）",
     "壓力目標輔助控制型通氣（pressure-targeted assist-control ventilation）",
     "壓力支持型通氣（pressure support ventilation）",
     "比例輔助型通氣（proportional assist ventilation）"

@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['nut-111-1-nut3'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "依據美國精神科醫學會所訂之精神疾病診斷與統計（DSM-5） ，有關「厭食症」的診斷標準，下列敘述何者正確？",
+   "q": "依據美國精神科醫學會所訂之精神疾病診斷與統計（DSM-5），有關「厭食症」的診斷標準，下列敘述何者正確？",
    "o": [
     "患者進食速度較一般人快，且過食後常有罪惡感",
     "患者一再出現進食後不當的補償行為，如自我誘導嘔吐等",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['nut-111-1-nut3'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "張先生被診斷有慢性腎臟疾病，eGFR 24 mL/min，urine output 1,500 mL，血壓 145/90 mmHg，血液生化值如下（括弧內數值為正常值範圍） ：BUN 65（7~20）mg/dL、creatinine 3.2（0.5~1.3）mg/dL、potassium 4.5（3.5~5.5）mEq/L、phosphorus 4.9（2.3~5.1）mg/dL，有關他的飲食治療建議，下列何者錯誤？",
+   "q": "張先生被診斷有慢性腎臟疾病，eGFR 24 mL/min，urine output 1,500 mL，血壓 145/90 mmHg，血液生化值如下（括弧內數值為正常值範圍）：BUN 65（7~20）mg/dL、creatinine 3.2（0.5~1.3）mg/dL、potassium 4.5（3.5~5.5）mEq/L、phosphorus 4.9（2.3~5.1）mg/dL，有關他的飲食治療建議，下列何者錯誤？",
    "o": [
     "應降低蛋白質攝取量",
     "應降低鉀的攝取量",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['nut-111-1-nut3'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "為避免食物傳播的疾病（foodborne illness） ，老年人日常飲食應特別注意的安全原則，不包括下列何者？",
+   "q": "為避免食物傳播的疾病（foodborne illness），老年人日常飲食應特別注意的安全原則，不包括下列何者？",
    "o": [
     "需為有機",
     "需洗淨",

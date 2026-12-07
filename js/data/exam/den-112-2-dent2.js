@@ -1082,7 +1082,7 @@ window.APP_EXAM_PAPERS['den-112-2-dent2'] = {
    "type": "single",
    "q": "下列何者不是用來治療甲狀腺機能亢進的藥物？",
    "o": [
-    "131I",
+    "¹³¹I",
     "iodide",
     "parlodel",
     "methimazole"

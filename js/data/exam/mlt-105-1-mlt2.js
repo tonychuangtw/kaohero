@@ -220,7 +220,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
     "⁵¹Cr",
     "⁵⁷Co",
     "⁵⁹Fe",
-    "125I"
+    "¹²⁵I"
    ],
    "a": 1,
    "exp": "✅ (B) Schilling test 使用放射性鈷標誌的維生素 B12（57Co-cyanocobalamin）口服，再測尿中排出量，可區分吸收障礙或飲食缺乏：吸收障礙者排出量低，加內在因子後可矯正者為惡性貧血。\n❌ (A) 51Cr 用於紅血球存活試驗（標誌紅血球），非測 B12 吸收。\n❌ (C) 59Fe 用於鐵動力學及紅血球生成研究，非 B12 吸收。\n❌ (D) 125I 常用於白蛋白或甲狀腺相關檢查，非 Schilling test。\n📚 出處：Wintrobe's Clinical Hematology 維生素 B12 缺乏章節；Schilling test 使用 57Co-標誌 B12。"

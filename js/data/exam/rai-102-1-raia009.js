@@ -197,7 +197,7 @@ window.APP_EXAM_PAPERS['rai-102-1-raia009'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "若 ϕ ( x, y, z ) = sin( xy ) − cos( yz ) + x² yz³，則其在點 P = (−π , 0, π ) 最陡變化方向（ gradient）的旋度（ curl）為何？",
+   "q": "若 ϕ ( x, y, z ) = sin( xy ) − cos( yz ) + x² yz³，則其在點 P = (−π , 0, π ) 最陡變化方向（gradient）的旋度（curl）為何？",
    "o": [
     "π⁵ i − j + π⁴k",
     "π⁵ i + j − π⁴k",

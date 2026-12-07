@@ -180,7 +180,7 @@ window.APP_EXAM_PAPERS['loc-109-1-a017'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "令連續隨機函數 X 具有機率密度函數 ( ) = ，求其變異數（variance） 。（其中0 , otherwisek 為常數）1 3 1 3A. B. C. D.40 40 80 80, 0 ≤ ≤ 1 and 0 ≤ ≤1",
+   "q": "令連續隨機函數 X 具有機率密度函數 ( ) = ，求其變異數（variance）。（其中0 , otherwisek 為常數）1 3 1 3A. B. C. D.40 40 80 80, 0 ≤ ≤ 1 and 0 ≤ ≤1",
    "o": [
     "",
     "",

@@ -486,7 +486,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt6'] = {
    "q": "下列何種微生物無動物宿主，造成人類感染疾病？",
    "o": [
     "耶爾森結腸炎桿菌（Yersinia enterocolitica）",
-    "空腸曲狀桿菌（Campylobacter jejuni ）",
+    "空腸曲狀桿菌（Campylobacter jejuni）",
     "痢疾志賀氏桿菌（Shigella dysenteriae）",
     "腸炎沙門氏桿菌（Salmonella enteritidis）"
    ],

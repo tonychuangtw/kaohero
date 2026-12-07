@@ -616,7 +616,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt4'] = {
     "水痘病毒（varicella-zoster virus）",
     "人類疱疹病毒第六型 （human herpesvirus 6）",
     "單純疱疹病毒第二型 （herpes simplex virus type 2）",
-    "人類疱疹病毒第八型（ human herpesvirus 8）"
+    "人類疱疹病毒第八型（human herpesvirus 8）"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：人類巨細胞病毒（HCMV）與人類疱疹病毒第六型同屬 Betaherpesvirinae 亞科，親緣關係最近，故分類上最接近。\n❌ (A) 水痘病毒屬 Alphaherpesvirinae 亞科，與 CMV 分屬不同亞科。\n❌ (C) 單純疱疹病毒第二型亦屬 Alphaherpesvirinae，與 CMV 關係較遠。\n❌ (D) 人類疱疹病毒第八型屬 Gammaherpesvirinae（與 EB 病毒同亞科），與 CMV 關係較遠。\n📚 出處：Fields Virology 疱疹病毒科分類（Alpha-/Beta-/Gammaherpesvirinae 三亞科）；HCMV、HHV-6 同屬 Betaherpesvirinae。"

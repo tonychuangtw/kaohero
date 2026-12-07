@@ -6,7 +6,10 @@ const OK_SAME = new Set(('tou-104-1-d016#41 tou-103-1-d007#22 soc-107-2-s005#19 
 const ns = s => (s || '').replace(/\s+/g, '');
 // 外語卷會拿「Sometimes／Some times」當選項，空格不能忽略
 const key = (s, id) => /^tou-|^\w+-\d+-1-[a-z]+00[26]#/.test(id) ? s.trim() : ns(s);
+const { fixPaper } = require('../tools/textfix.js');
 const RULES = [
+  ['排版沒清', (q, id) => fixPaper(id.split('#')[0], [{ n: q.n, q: q.q, o: q.o.slice(), psg: q.psg }]).length > 0,
+    '核種沒上標、括號內多空格、韓文圈字母拆開或折行留空格 → node tools/textfix.js --write <pid>'],
   ['相容字', q => /[⺀-⿟豈-﫿｢｣]/.test(q.q + q.o.join('') + (q.psg || '') + (q.exp || '')),
     '有相容區漢字或半形引號，搜尋會找不到 → python3 tools/clean_compat.py --write'],
   ['選項相同', (q, id) => !q.fig && !OK_SAME.has(id) && new Set(q.o.map(s => key(s, id))).size < q.o.length,

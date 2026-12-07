@@ -553,8 +553,8 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "type": "single",
    "q": "不同模式對於職能的定義可能有所不同，人類表現生態（Ecology of Human Performance）模式對於職能的定義為下列何者？",
    "o": [
-    "人在一生中從事的自發性任務（ self-directed tasks）",
-    "具目的性的追求有意義的事物（ goal-directed meaningful pursuit）",
+    "人在一生中從事的自發性任務（self-directed tasks）",
+    "具目的性的追求有意義的事物（goal-directed meaningful pursuit）",
     "人與環境互動下的有意義任務",
     "目的性活動"
    ],
@@ -595,10 +595,10 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "type": "single",
    "q": "中樞神經退化性疾病患者常見因憂鬱造成動機低落。下列那一個理論或模式最適合用來釐清個案內在可能的驅動力來源？",
    "o": [
-    "人類職能模式（ Model of Human Occupation ）",
-    "人類表現生態 模式 （ The Ecology of Human Performance Model ）",
-    "職能適應理論 （ Theory of Occupational Adaptation ）",
-    "人－環境－職能表現 模式 （ The Person Environment Occupational Performance Model ）"
+    "人類職能模式（Model of Human Occupation）",
+    "人類表現生態 模式 （The Ecology of Human Performance Model）",
+    "職能適應理論 （Theory of Occupational Adaptation）",
+    "人－環境－職能表現 模式 （The Person Environment Occupational Performance Model）"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：MOHO 以人類職能（volition，含價值、興趣、個人因果）為核心，最能釐清個案內在動機與驅動力來源。\n❌ (B) 人類表現生態模式強調人與環境互動及表現範圍，較不聚焦內在動機。\n❌ (C) 職能適應理論重點在適應過程與職能角色，非內在驅力之評估。\n❌ (D) PEO 模式著重人、環境與職能表現的適配，非解釋內在動機。\n📚 出處：Kielhofner《Model of Human Occupation》volition 概念"
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為「動作再學習計畫」（motor relearning program ）所倡導對中風個案患肢進行的感覺再教育方法？",
+   "q": "下列何者為「動作再學習計畫」（motor relearning program）所倡導對中風個案患肢進行的感覺再教育方法？",
    "o": [
     "使個案練習雙手操作的日常活動",
     "先給予患肢電刺激，再要個案辨別固定／移動刺激",
@@ -679,8 +679,8 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "type": "single",
    "q": "臨床上要個案交替注視治療師左、右手上之目標物，是用以檢查個案的何種功能？",
    "o": [
-    "跳視（ saccades ）",
-    "追視（ visual tracking ）",
+    "跳視（saccades）",
+    "追視（visual tracking）",
     "複視（diplopia）",
     "視野（visual field）"
    ],
@@ -693,10 +693,10 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "type": "single",
    "q": "下列關於手部燙傷後的擺位及副木介入的敘述何者正確？",
    "o": [
-    "當燙傷位置發生在手腕腹側時，使用豎腕（ cock up） 副木將手腕固定在 20～30 度伸展之位置",
-    "當燙傷位置發生在手掌面時， 建議製作手掌伸展型（ palm extension） 副木擺位",
-    "傷在手掌面容易導致爪手畸形（ claw hand deformity） ，因此維持在一抗畸形位置（ anti-deformity position） 是重要的",
-    "手部燙傷後雖會產生 web space 攣縮，但因此處容易以被動牽拉（ stretch）方式 拉開，因此並不需擺位或副木介入"
+    "當燙傷位置發生在手腕腹側時，使用豎腕（cock up） 副木將手腕固定在 20～30 度伸展之位置",
+    "當燙傷位置發生在手掌面時， 建議製作手掌伸展型（palm extension） 副木擺位",
+    "傷在手掌面容易導致爪手畸形（claw hand deformity），因此維持在一抗畸形位置（anti-deformity position） 是重要的",
+    "手部燙傷後雖會產生 web space 攣縮，但因此處容易以被動牽拉（stretch）方式 拉開，因此並不需擺位或副木介入"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：燙傷位於手掌面時，應以手掌伸展型副木將掌心打開、手指伸展，避免屈曲攣縮。\n❌ (A) 手腕腹側燙傷應以豎腕副木固定於約 20～30 度伸展，但敘述中角度雖近似，實務上多為 20～30 度，此項與正確擺位重點不符（本題以手掌面擺位為正解）。\n❌ (C) 手掌面燙傷易致屈曲攣縮而非典型爪手，且抗畸形位置非單一敘述即可概括。\n❌ (D) web space 攣縮仍須以擺位及副木預防，不能僅靠被動牽拉。\n📚 出處：燒燙傷手部擺位與副木介入（anti-deformity positioning）"
@@ -708,8 +708,8 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "q": "下列針對於上肢神經撕裂（nerve laceration）或切割傷害之敘述及處置，何者正確？",
    "o": [
     "低位正中神經受損主要影響手部感覺功能，對於動作能力並無太大之影響",
-    "高位正中神經受損會影響手指屈曲（ flexion） 功能及前臂旋前（ pronation） 之動作",
-    "低位尺神經受損將導致垂手（ drop hand） 的情形，可建議使用豎腕副木固定手腕於一功能性位置",
+    "高位正中神經受損會影響手指屈曲（flexion） 功能及前臂旋前（pronation） 之動作",
+    "低位尺神經受損將導致垂手（drop hand） 的情形，可建議使用豎腕副木固定手腕於一功能性位置",
     "高位橈神經受損個案會導致手指伸展動作受限，但仍具有 tenodesis 的動作，可建議多以此動作代償手部功能"
    ],
    "a": 1,
@@ -735,9 +735,9 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "type": "single",
    "q": "治療師評估中風個案的上肢動作控制時， 將個案的上肢支撐於肩屈曲 90 度的情況下，再緩慢的減少支撐，請問此治療師是觀察個案的何項反應來進行評估？",
    "o": [
-    "慢速反轉（ slow reversal）",
+    "慢速反轉（slow reversal）",
     "協同動作模式（synergy pattern）",
-    "放置反應（ placing response）",
+    "放置反應（placing response）",
     "聯合反應（associated reaction）"
    ],
    "a": 2,
@@ -749,10 +749,10 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "type": "single",
    "q": "下列那一個中樞神經退化疾病罹病後的預期存活期最短？",
    "o": [
-    "肌萎縮性側索硬化症（ Amyotrophic lateral sclerosis ）",
-    "亨丁頓氏症（Huntington 's disease ）",
-    "多發性硬化症（ Multiple sclerosis ）",
-    "帕金森氏症（ Parkinson's disease ）"
+    "肌萎縮性側索硬化症（Amyotrophic lateral sclerosis）",
+    "亨丁頓氏症（Huntington 's disease）",
+    "多發性硬化症（Multiple sclerosis）",
+    "帕金森氏症（Parkinson's disease）"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：肌萎縮性側索硬化症病程進展快速，平均存活約 2～5 年，為選項中預期存活期最短者。\n❌ (B) 亨丁頓氏症病程約 15～20 年。\n❌ (C) 多發性硬化症多為數十年之病程。\n❌ (D) 帕金森氏症病程可達 10～20 年以上。\n📚 出處：神經退化性疾病預後（ALS 平均存活期）"
@@ -791,9 +791,9 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "type": "single",
    "q": "關於手指肌腱受傷所致畸形，下列敘述何者正確？",
    "o": [
-    "槌狀指畸形（ mallet finger） 是遠端指關節過度伸直",
-    "鈕扣指畸形（ boutonniere deformity） 是近端指關節過度伸直，遠端指關節屈曲",
-    "鵝頸指畸形（ swan-neck deformity） 是近端指關節屈曲，遠端指關節過度伸直",
+    "槌狀指畸形（mallet finger） 是遠端指關節過度伸直",
+    "鈕扣指畸形（boutonniere deformity） 是近端指關節過度伸直，遠端指關節屈曲",
+    "鵝頸指畸形（swan-neck deformity） 是近端指關節屈曲，遠端指關節過度伸直",
     "遠端指關節扭傷易造成關節不穩定，任何方向的畸形都可能"
    ],
    "a": 3,
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "裘庇脫蘭氏攣縮（ Dupuytren's contractures） 手術後的手部固定副木，下列擺位角度何者正確？",
+   "q": "裘庇脫蘭氏攣縮（Dupuytren's contractures） 手術後的手部固定副木，下列擺位角度何者正確？",
    "o": [
     "指間關節保持屈曲 35～45 度",
     "掌指關節保持伸展平直位置",
@@ -835,8 +835,8 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "o": [
     "一隻手有兩個縱向弧和一個橫向弧",
     "一隻手指的伸肌肌腱共有九個滑車系統（pulley system）",
-    "內在肌無作用的姿勢（ intrinsic minus position） 是掌指關節伸直而指間關節屈曲",
-    "避免手掌畸形，要以副木將手掌擺在內在肌無作用的姿勢（ intrinsic minus position）"
+    "內在肌無作用的姿勢（intrinsic minus position） 是掌指關節伸直而指間關節屈曲",
+    "避免手掌畸形，要以副木將手掌擺在內在肌無作用的姿勢（intrinsic minus position）"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：內在肌無作用姿勢（intrinsic minus）為掌指關節伸直、指間關節屈曲，敘述正確。\n❌ (A) 正常手有兩個橫向弧與五個縱向弧，敘述錯誤。\n❌ (B) 手指伸肌肌腱滑車系統數目非九個之敘述。\n❌ (D) 應避免將手擺在 intrinsic minus 姿勢，該姿勢易造成爪手畸形。\n📚 出處：手部解剖與內在肌功能（intrinsic minus position）"
@@ -859,11 +859,11 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "有關於肌萎縮性側索硬化症（ amyotrophic lateral sclerosis ）的各分類敘述何者正確？",
+   "q": "有關於肌萎縮性側索硬化症（amyotrophic lateral sclerosis）的各分類敘述何者正確？",
    "o": [
-    "散發性（ sporadic ）病例比家族性（ familial ）病例發病時間較早",
-    "進行性延髓麻痺型（ progressive bulbar palsy ）的預後較差",
-    "進行性脊髓肌肉萎縮型病患（ progressive spinal muscular atrophy ）會出現肌肉痙攣",
+    "散發性（sporadic）病例比家族性（familial）病例發病時間較早",
+    "進行性延髓麻痺型（progressive bulbar palsy）的預後較差",
+    "進行性脊髓肌肉萎縮型病患（progressive spinal muscular atrophy）會出現肌肉痙攣",
     "家族性病例女性罹病比例較男性高"
    ],
    "a": 1,
@@ -890,7 +890,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "q": "下列何者不是帕金森氏症病患罹病後走路的特性？",
    "o": [
     "步頻（cadence） 增加",
-    "跨幅（ stride length ）變小",
+    "跨幅（stride length）變小",
     "試圖改變行進方向時動作變大",
     "接近狹窄通道時腳步停止"
    ],
@@ -903,8 +903,8 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "type": "single",
    "q": "下列何者不是初期帕金森氏症病患常見的障礙？",
    "o": [
-    "書寫困難，字跡變小（ micrographia ）",
-    "單側手休息式震顫（ resting tremor ）",
+    "書寫困難，字跡變小（micrographia）",
+    "單側手休息式震顫（resting tremor）",
     "空間知覺（visual-spatial perception）障礙",
     "心智狀態（mental status）障礙"
    ],
@@ -919,8 +919,8 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "o": [
     "動作控制受限的晚期帕金森氏症病患，可使用語音啟動之環境控制系統",
     "訓練中期帕金森氏症病患的口部動作控制可改善社交功能",
-    "給予有韻律的且加重起拍（ initial beat ）的聽覺刺激可加大行走時的跨步幅度",
-    "可使用前後搖動（ rocking ）的方式代償動作起始困難（akinesia）"
+    "給予有韻律的且加重起拍（initial beat）的聽覺刺激可加大行走時的跨步幅度",
+    "可使用前後搖動（rocking）的方式代償動作起始困難（akinesia）"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：語音啟動之環境控制系統屬高階輔具，適用於動作控制嚴重受限但言語功能尚可者；晚期帕金森氏症常合併構音障礙（hypokinetic dysarthria），語音啟動未必可行，故此敘述有誤。\n❌ (B) 口部動作控制訓練可改善構音與表情，進而增進社交互動。\n❌ (C) 節律性聽覺刺激（含加重起拍）可加大步幅，是實證支持之步行訓練策略。\n❌ (D) 前後搖動可利用動作啟動的帶動效應，代償動作起始困難。\n📚 出處：神經疾病職能治療；帕金森氏症介入策略（節律性聽覺提示、rocking、輔助科技）與構音障礙之考量。"
@@ -931,10 +931,10 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "type": "single",
    "q": "下列帕金森氏症常見的症狀中，對功能影響最小的是：",
    "o": [
-    "震顫（ tremor ）",
+    "震顫（tremor）",
     "動作起始困難（akinesia）",
-    "動作遲緩（ bradykinesia ）",
-    "僵直（rigidity ）"
+    "動作遲緩（bradykinesia）",
+    "僵直（rigidity）"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：震顫雖明顯可見，但對實際功能（行走、進食、穿衣）的影響通常最小，常只是在放鬆時出現。\n❌ (B) 動作起始困難會使病患無法啟動動作，直接影響日常功能。\n❌ (C) 動作遲緩使所有動作變慢，是功能障礙主因。\n❌ (D) 僵直造成關節活動受限、疼痛與動作費力。\n📚 出處：神經疾病職能治療；帕金森氏症三大症狀（tremor、rigidity、bradykinesia／akinesia）對功能影響之比較。"
@@ -973,9 +973,9 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "type": "single",
    "q": "在一位脊髓損傷病人的評估中發現其左腿沒痛覺，但運動功能正常；右腿則本體感覺喪失，且完全不會動。病人最可能的病理狀況是：",
    "o": [
-    "中索症候群（ central cord syndrome ）",
-    "前索症候群（ anterior cord syndrome ）",
-    "右側布朗斯圭症候群（ Brown-Sequard syndrome ）",
+    "中索症候群（central cord syndrome）",
+    "前索症候群（anterior cord syndrome）",
+    "右側布朗斯圭症候群（Brown-Sequard syndrome）",
     "左側布朗斯圭症候群（Brown-Sequard syndrome）"
    ],
    "a": 2,
@@ -1001,10 +1001,10 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "type": "single",
    "q": "有關脊髓損傷者使用輔具之敘述，下列何者錯誤 ?",
    "o": [
-    "C3 四肢麻痺（ tetraplegia ） 必須使用呼吸器",
-    "C5 四肢麻痺（ tetraplegia ） 可藉副木（ cock up splint ）／ 萬用套（ universal cuff ） 進食",
-    "C6 四肢麻痺（ tetraplegia ） 無法獨立推動改裝輪椅",
-    "T5 半身麻痺（ paraplegia） 可用長柄取物夾拿高處物品"
+    "C3 四肢麻痺（tetraplegia） 必須使用呼吸器",
+    "C5 四肢麻痺（tetraplegia） 可藉副木（cock up splint）／ 萬用套（universal cuff） 進食",
+    "C6 四肢麻痺（tetraplegia） 無法獨立推動改裝輪椅",
+    "T5 半身麻痺（paraplegia） 可用長柄取物夾拿高處物品"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：C6保有伸腕及部分功能，搭配改裝輪椅（手推圈握把、防滑貼等）多數可獨立推動，故「無法獨立推動」為錯誤敘述。\n❌ (A) C3因橫膈與肋間肌功能喪失，通常需依賴呼吸器。\n❌ (B) C5保有肱二頭肌，可藉翹腕副木配合萬用套進食。\n❌ (D) T5上肢功能正常，可使用長柄取物夾拿高處物品。\n📚 出處：脊髓損傷職能治療；各損傷節數之功能預後（C3、C5、C6、T5）與輔具使用。"
@@ -1015,10 +1015,10 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "type": "single",
    "q": "副木的目的若是藉由驅動關節（driver joint）牽引受傷關節增加其活動度時，應歸類為下列何種副木？",
    "o": [
-    "活動副木（ mobilization splint）",
-    "固定副木（ immobilization splint）",
-    "限制副木（ restriction splint）",
-    "力矩傳動副木（ torque transmission splint）"
+    "活動副木（mobilization splint）",
+    "固定副木（immobilization splint）",
+    "限制副木（restriction splint）",
+    "力矩傳動副木（torque transmission splint）"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：藉驅動關節的力量經由力矩傳動至受傷關節以增加活動度者，屬力矩傳動副木（torque transmission splint）。\n❌ (A) 活動副木泛指提供關節活動的副木，未強調由驅動關節傳遞力矩。\n❌ (B) 固定副木目的在限制關節活動、保護組織。\n❌ (C) 限制副木用於限制不希望出現的關節活動。\n📚 出處：職能治療副木分類；mobilization、immobilization、restriction、torque transmission splint之目的區分。"
@@ -1027,7 +1027,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "下列那些因素會加重動作協調障礙病患的動作不協調性（incoordination）？①平衡控制欠佳（poor balance）② 活動阻力太強 （too much resistance） ③ 疼痛 （pain） ④ 疲乏（ fatigue ）",
+   "q": "下列那些因素會加重動作協調障礙病患的動作不協調性（incoordination）？①平衡控制欠佳（poor balance）② 活動阻力太強 （too much resistance） ③ 疼痛 （pain） ④ 疲乏（fatigue）",
    "o": [
     "僅①",
     "僅②③",
@@ -1041,12 +1041,12 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "評估一名中風個案的動態站立平衡 （dynamic standing balance ）能力，請問下列何項標準化評估工具最不適合選用？",
+   "q": "評估一名中風個案的動態站立平衡 （dynamic standing balance）能力，請問下列何項標準化評估工具最不適合選用？",
    "o": [
-    "柏格氏平衡量表 （Berg Balance Scale ）",
-    "美國國衛院腦中風評估表 （NIH Stroke Scale ）",
-    "Rivermead移動 指數量表 （ Rivermead Mobility Index ）",
-    "動作評估量表 （ Motor Assessment Scale ）"
+    "柏格氏平衡量表 （Berg Balance Scale）",
+    "美國國衛院腦中風評估表 （NIH Stroke Scale）",
+    "Rivermead移動 指數量表 （Rivermead Mobility Index）",
+    "動作評估量表 （Motor Assessment Scale）"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：NIH Stroke Scale主要評估神經學缺損與中風嚴重度，並無動態站立平衡之評分項目，最不適合用來評估動態站立平衡。\n❌ (A) 柏格氏平衡量表含站姿及動態平衡項目，適用。\n❌ (C) Rivermead移動指數量表評估行動能力，含動態平衡成分。\n❌ (D) 動作評估量表包含坐姿與站姿平衡項目，可評估動態平衡。\n📚 出處：中風職能治療評估工具；Berg Balance Scale、Rivermead Mobility Index、Motor Assessment Scale與NIHSS之評估內容。"
@@ -1072,8 +1072,8 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "q": "有關腦傷個案的開車功能，下列何項缺損最有可能以代償策略處理？",
    "o": [
     "判斷能力缺損",
-    "深度視知覺（ depth perception ）缺損",
-    "視野忽略（ visual field neglect ）",
+    "深度視知覺（depth perception）缺損",
+    "視野忽略（visual field neglect）",
     "對緊急狀況反應遲緩"
    ],
    "a": 2,
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "一腦傷病人合併有去大腦僵直（ decerebrate rigidity ），可能呈現的大致姿勢為何？",
+   "q": "一腦傷病人合併有去大腦僵直（decerebrate rigidity），可能呈現的大致姿勢為何？",
    "o": [
     "上肢伸展、下肢伸展",
     "上肢屈曲、下肢伸展",
@@ -1097,12 +1097,12 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "以 動態互動評估（ dynamic interaction assessment ）模式進行腦傷病患的認知評量時，下列敘述何者錯誤？",
+   "q": "以 動態互動評估（dynamic interaction assessment）模式進行腦傷病患的認知評量時，下列敘述何者錯誤？",
    "o": [
     "開始進行活動前請病人先預估自己的活動表現",
-    "給予不同難易等級的口語線索（ verbal cues ）並觀察反應",
+    "給予不同難易等級的口語線索（verbal cues）並觀察反應",
     "會適時詢問病人所使用的策略為何",
-    "執行的任務（ task ）應固定不變，僅單獨針對環境因素做操弄"
+    "執行的任務（task）應固定不變，僅單獨針對環境因素做操弄"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：動態互動評估強調動態調整任務難度與環境，而非固定任務只操弄環境，故(D)敘述錯誤。\n❌ (A) 活動前請病人預估表現屬後設認知評估，為此模式作法。\n❌ (B) 提供不同難易等級口語線索並觀察反應，符合動態評估。\n❌ (C) 適時詢問病人所用策略，屬歷程性評估。\n📚 出處：腦傷認知評估；動態互動評估（dynamic interaction assessment）之任務與環境操弄原則。"
@@ -1125,7 +1125,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot3'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "職能治療師針對慢性阻塞性肺炎（ COPD） 之患者執行活動時，患者之氧飽和度最高不可低於多少百分比，當未達到時須提供氧氣協助其呼吸？",
+   "q": "職能治療師針對慢性阻塞性肺炎（COPD） 之患者執行活動時，患者之氧飽和度最高不可低於多少百分比，當未達到時須提供氧氣協助其呼吸？",
    "o": [
     "60",
     "70",

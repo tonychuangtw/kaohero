@@ -105,7 +105,7 @@ window.APP_EXAM_PAPERS['loc-103-1-b025'] = {
    "type": "single",
    "q": "下列何者屬於彈性軟骨（elastic cartilage）？",
    "o": [
-    "氣管軟骨（airway cartilage ）",
+    "氣管軟骨（airway cartilage）",
     "椎間盤（intervertebral disc）",
     "會厭軟骨（epiglottic cartilage）",
     "關節軟骨（articular cartilage）"
@@ -581,7 +581,7 @@ window.APP_EXAM_PAPERS['loc-103-1-b025'] = {
    "type": "single",
    "q": "腎上腺鹽類皮質素（mineralocorticoid）醛固酮（aldosterone）對下列何處有最大的刺激作用？",
    "o": [
-    "亨氏環厚壁段（thick segment of Henle loop ）",
+    "亨氏環厚壁段（thick segment of Henle loop）",
     "亨氏環薄壁段（thin segment of Henle loop）",
     "遠曲小管（distal tubule）",
     "集尿管（collecting duct）"

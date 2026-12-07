@@ -300,7 +300,7 @@ window.APP_EXAM_PAPERS['rad-105-2-rad5'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "60Co遠隔治療機以旋轉治療（rotation therapy）方式治療病人，由0°至360°分為18個角度計算，若已知平均TAR=0.6，此治療機以6×6 cm2照野在空氣中於SAD處之輸出劑量率為120 cGy/min，則欲使病人之isocenter處接受180 cGy的累積劑量，需照射多少分鐘？",
+   "q": "⁶⁰Co遠隔治療機以旋轉治療（rotation therapy）方式治療病人，由0°至360°分為18個角度計算，若已知平均TAR=0.6，此治療機以6×6 cm2照野在空氣中於SAD處之輸出劑量率為120 cGy/min，則欲使病人之isocenter處接受180 cGy的累積劑量，需照射多少分鐘？",
    "o": [
     "1.5",
     "2.5",

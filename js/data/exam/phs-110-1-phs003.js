@@ -180,7 +180,7 @@ window.APP_EXAM_PAPERS['phs-110-1-phs003'] = {
    "type": "single",
    "q": "關於世代研究法（cohort study），下列何者正確？",
    "o": [
-    "以世代研究法研究長誘導期（induction period）的罕見疾病（rare disease） ，需要長期追蹤大量的研究對象，研究成本過高，可行性低",
+    "以世代研究法研究長誘導期（induction period）的罕見疾病（rare disease），需要長期追蹤大量的研究對象，研究成本過高，可行性低",
     "為了降低世代研究法研究長期追蹤大量研究對象的成本，不宜運用現有的疾病通報或登記系統以監測疾病的發生",
     "回溯性世代研究法（retrospective cohort study）較前瞻性世代研究法（prospective cohort study）成本高",
     "運用既有的全人口（general population）的資料取代非暴露組（unexposed group）或對照組（reference group），無法降低世代研究法研究長期追蹤大量研究對象的成本"
@@ -518,7 +518,7 @@ window.APP_EXAM_PAPERS['phs-110-1-phs003'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "某研究使用「族群可歸因分率」（population attributable fraction, PAF）探討不同種族，糖尿病對肺結核發生率的影響（註：此研究將糖尿病當做肺結核的危險因子） 。PAF 的估計式如下：Pe ( RR − 1)PAF =1 + Pe ( RR − 1)Pe：prevalence of diabetes（糖尿病之盛行率）RR：relative risk for TB in people with DM compared with people without（相對於糖尿病患，糖尿病患罹患肺結核的相對風險）下列何者錯誤？",
+   "q": "某研究使用「族群可歸因分率」（population attributable fraction, PAF）探討不同種族，糖尿病對肺結核發生率的影響（註：此研究將糖尿病當做肺結核的危險因子）。PAF 的估計式如下：Pe ( RR − 1)PAF =1 + Pe ( RR − 1)Pe：prevalence of diabetes（糖尿病之盛行率）RR：relative risk for TB in people with DM compared with people without（相對於糖尿病患，糖尿病患罹患肺結核的相對風險）下列何者錯誤？",
    "o": [
     "研究發現 65 歲以上族群的 RR 不高，僅 1.8（95% CI, 1.1 to 2.9）。但對此年齡層之亞洲男性，其 PAF 為 22.9%，主要是因為此族群的糖尿病盛行率甚高",
     "研究發現 25-34 歲族群的 RR 高達 10.0（95% CI, 6.8 to 14.5）。但對此年齡層之白人男性，其 PAF 僅 5.1%，主要是因為此族群的糖尿病盛行率甚低",

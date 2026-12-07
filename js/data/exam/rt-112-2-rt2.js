@@ -877,7 +877,7 @@ window.APP_EXAM_PAPERS['rt-112-2-rt2'] = {
    "o": [
     "氣胸（pneumothorax）",
     "血胸（hemothorax）",
-    "肋膜積水（pleural effusion ）",
+    "肋膜積水（pleural effusion）",
     "乳糜胸（chylothorax）"
    ],
    "a": 0,

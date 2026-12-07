@@ -973,7 +973,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad3'] = {
    "q": "下表所列為正子發射斷層掃描（positron emission tomography, PET）常使用的核種，下列何者之空間解析度（spatial resolution）較佳？",
    "o": [
     "11 C",
-    "15O",
+    "¹⁵O",
     "⁶⁸Ga",
     "⁸²Rb"
    ],
@@ -1057,9 +1057,9 @@ window.APP_EXAM_PAPERS['rad-105-1-rad3'] = {
    "type": "single",
    "q": "下列會放出正子的同位素中，何者的正子射程（positron range）最長？",
    "o": [
-    "11C",
-    "15O",
-    "18F",
+    "¹¹C",
+    "¹⁵O",
+    "¹⁸F",
     "⁸²Rb"
    ],
    "a": 3,

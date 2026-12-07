@@ -50,7 +50,7 @@ window.APP_EXAM_PAPERS['pol-109-1-b013'] = {
    "q": "有關如何採取熱感紙上的潛伏指紋顯現技術，下列何種方法最正確？",
    "o": [
     "氰丙烯酸酯法（Cyanoacrylate fuming）",
-    "小粒子懸浮液法（Small particle reagent ）",
+    "小粒子懸浮液法（Small particle reagent）",
     "蘇丹黑染料法（Sudan Black）",
     "DMAC（p-N,N-Dimethylaminocinnamaldehyde）"
    ],

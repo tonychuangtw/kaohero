@@ -105,7 +105,7 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt2'] = {
    "type": "single",
    "q": "下列有關嚴重型再生不良性貧血（aplastic anemia）之周邊血液的特徵，何者錯誤？",
    "o": [
-    "正染性（normochromic） ，正球性（normocytic）",
+    "正染性（normochromic），正球性（normocytic）",
     "網狀紅血球數目下降",
     "淋巴球增多",
     "白血球數目下降"

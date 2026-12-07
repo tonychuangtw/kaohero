@@ -508,7 +508,7 @@ window.APP_EXAM_PAPERS['aud-113-2-aud1'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "疊加 2 個頻率與振幅皆相同的 2 個正弦波（sinusoids） ，若其相位（phase）相差為 180 度時，結果為何？",
+   "q": "疊加 2 個頻率與振幅皆相同的 2 個正弦波（sinusoids），若其相位（phase）相差為 180 度時，結果為何？",
    "o": [
     "兩波互相完全抵消",
     "兩波疊加後振幅變為 2 倍",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['aud-113-2-aud1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "依據接收操作特徵曲線（receiver operator characteristic curve，簡稱 ROC 曲線） ，當敏感度（sensitivity）不變而反應偏差（response bias）改變時，命中率（hit rate）與錯誤警報率（false alarm rate）的關係為何？",
+   "q": "依據接收操作特徵曲線（receiver operator characteristic curve，簡稱 ROC 曲線），當敏感度（sensitivity）不變而反應偏差（response bias）改變時，命中率（hit rate）與錯誤警報率（false alarm rate）的關係為何？",
    "o": [
     "錯誤警報率是命中率的平方根",
     "兩者成反比",

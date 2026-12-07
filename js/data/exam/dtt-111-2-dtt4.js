@@ -63,7 +63,7 @@ window.APP_EXAM_PAPERS['dtt-111-2-dtt4'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "硬化時間需較長的矯正用常溫聚合樹脂（resin） ，下列敘述何者正確？",
+   "q": "硬化時間需較長的矯正用常溫聚合樹脂（resin），下列敘述何者正確？",
    "o": [
     "適合形態較複雜的裝置",
     "適合形態較單純的裝置",
@@ -289,7 +289,7 @@ window.APP_EXAM_PAPERS['dtt-111-2-dtt4'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "關於彈線固位器（spring retainer） ，下列敘述何者錯誤？",
+   "q": "關於彈線固位器（spring retainer），下列敘述何者錯誤？",
    "o": [
     "利用矯正線的彈性維持裝置",
     "同 tooth positioner 功能相同",
@@ -334,7 +334,7 @@ window.APP_EXAM_PAPERS['dtt-111-2-dtt4'] = {
    "q": "關於乳臼齒與恆臼齒形態比較的敘述，下列何者錯誤？",
    "o": [
     "乳臼齒牙冠於頰側面有較明顯的齒頸隆起（cervical bulge）",
-    "乳臼齒與鄰牙的接觸多為面的接觸（surface contact） ，且接觸位置比恆臼齒較低、較接近齒頸部",
+    "乳臼齒與鄰牙的接觸多為面的接觸（surface contact），且接觸位置比恆臼齒較低、較接近齒頸部",
     "乳臼齒咬合台（occlusal table）的近遠心徑比頰舌徑來得大",
     "乳臼齒的牙根較為開展（divergent），且扁平形態較明顯"
    ],

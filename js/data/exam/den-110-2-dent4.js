@@ -1004,7 +1004,7 @@ window.APP_EXAM_PAPERS['den-110-2-dent4'] = {
     "成纖維性造釉細胞瘤（desmoplastic ameloblastoma）",
     "造釉細胞纖維瘤（ameloblastic fibroma）",
     "造釉細胞纖維齒瘤（ameloblastic fibro-odontoma）",
-    "含牙囊腫併有腐骨（dentigerous cyst with sequestrum ）"
+    "含牙囊腫併有腐骨（dentigerous cyst with sequestrum）"
    ],
    "a": 2,
    "fig": "img/q/110100_304_44_70.webp",

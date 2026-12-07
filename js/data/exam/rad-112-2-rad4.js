@@ -487,7 +487,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad4'] = {
     "肺部低劑量電腦斷層掃描（low dose lung CT）",
     "腰椎電腦斷層掃描（lumbar CT）",
     "腦部灌流電腦斷層掃描（brain perfusion CT）",
-    "下肢動脈電腦斷層掃描（ lower limb CTA）"
+    "下肢動脈電腦斷層掃描（lower limb CTA）"
    ],
    "a": 2,
    "exp": "✅ (C) 腦灌流 CT 會對同一層面或短區段反覆曝露，評估局部累積劑量時須計入重複次數及空間分布，單靠一次掃描的 CTDI 容易低估。\n❌ (A) 低劑量肺部 CT 仍可用 CTDIvol 比較掃描方案的標準化輻射輸出。\n❌ (B) 腰椎容積掃描可用 CTDIvol 描述輸出，再配合掃描長度評估。\n❌ (D) 下肢 CTA 通常沿長軸掃描，可用 CTDIvol 並配合劑量長度乘積描述曝露。\n📚 出處：CT 劑量學〈CTDIvol、劑量長度乘積與灌流掃描的局部累積劑量〉"
@@ -949,7 +949,7 @@ window.APP_EXAM_PAPERS['rad-112-2-rad4'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "當超音波探頭以橫向方式掃描腹部時，出現如下圖海鷗影像（seagull sign）， 編號1為：",
+   "q": "當超音波探頭以橫向方式掃描腹部時，出現如下圖海鷗影像（seagull sign），編號1為：",
    "o": [
     "aorta",
     "celiac trunk",

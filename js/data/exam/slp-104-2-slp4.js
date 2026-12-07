@@ -704,12 +704,12 @@ window.APP_EXAM_PAPERS['slp-104-2-slp4'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "要評估舌部活動度（tongue range of motion ）的練習成效，可以測量那個數值來做比較？",
+   "q": "要評估舌部活動度（tongue range of motion）的練習成效，可以測量那個數值來做比較？",
    "o": [
     "咽部期延遲時間（pharyngeal delay time）",
     "口腔期通過時間（oral transit time）",
-    "舌根朝咽壁活動程度（extent of tongue base motion to pharyngeal wall ）",
-    "環咽肌張開時長（duration of cricopharyngeal opening ）"
+    "舌根朝咽壁活動程度（extent of tongue base motion to pharyngeal wall）",
+    "環咽肌張開時長（duration of cricopharyngeal opening）"
    ],
    "a": 1,
    "exp": "✅ (B) 舌在口腔期將食團推向咽部。以相同食團比較訓練前後的口腔通過時間，可判斷舌部活動改善後，實際運送是否更有效率。\n❌ (A) 咽部延遲時間反映食團抵達後，咽部吞嚥何時啟動。\n❌ (C) 舌根朝咽壁移動的幅度評估咽部期舌根後縮，與口腔內運送是不同任務。\n❌ (D) 環咽肌張開時長反映食團由下咽進入食道的通道開啟時間。\n📚 出處：吞嚥治療成效測量－舌部活動與口腔通過時間"
@@ -721,9 +721,9 @@ window.APP_EXAM_PAPERS['slp-104-2-slp4'] = {
    "q": "要評估 super-supraglottic swallow 治療的成效可以測量那個數值來做比較？",
    "o": [
     "口腔通過時間（oral transit time）",
-    "咽部期延遲時間（pharyngeal delay time ）",
+    "咽部期延遲時間（pharyngeal delay time）",
     "喉部閉合時長（duration of airway closure at entrance）",
-    "環咽肌張開時長（duration of cricopharyngeal opening ）"
+    "環咽肌張開時長（duration of cricopharyngeal opening）"
    ],
    "a": 2,
    "exp": "✅ (C) 超上聲門吞嚥法使杓狀軟骨向前靠近會厭基部，加強喉前庭入口閉合。比較手法前後入口維持閉合的時間，最能對應治療目標。\n❌ (A) 口腔通過時間測量舌頭運送食團的效率。\n❌ (B) 咽部延遲時間測量咽部吞嚥的啟動時機。\n❌ (D) 環咽肌張開時長評估食道入口開啟，與喉入口閉合是不同事件。\n📚 出處：[ASHA 成人吞嚥障礙－超上聲門吞嚥手法](https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/)"
@@ -848,7 +848,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp4'] = {
    "o": [
     "聲帶閉合運動（vocal fold adduction exercise）",
     "孟德森吞嚥手法（Mendelsohn maneuver）",
-    "阻抗運動（resistence exercise ）",
+    "阻抗運動（resistence exercise）",
     "吸吮吞嚥法（suck swallow）"
    ],
    "a": 3,
@@ -890,8 +890,8 @@ window.APP_EXAM_PAPERS['slp-104-2-slp4'] = {
    "o": [
     "肌張力不全（dystonia）",
     "重症肌無力（myasthenia gravis）",
-    "帕金森氏症（Parkinson’s disease ）",
-    "阿茲海默症（Alzheimer’s disease ）"
+    "帕金森氏症（Parkinson’s disease）",
+    "阿茲海默症（Alzheimer’s disease）"
    ],
    "a": 1,
    "exp": "✅ (B) 重症肌無力的特徵是反覆使用後肌力下降、休息後改善。比較進食初期與持續進食後的影像，可發現起初未顯現的吞嚥疲勞。\n❌ (A) 肌張力不全以不自主肌肉收縮為主。\n❌ (C) 帕金森氏症主要影響動作啟動、幅度及速度，並非以這種易疲勞性為特徵。\n❌ (D) 阿茲海默症常影響辨識食物、注意與進食程序，與反覆收縮後的肌無力機轉不同。\n📚 出處：神經性吞嚥障礙－重症肌無力的易疲勞性與餐中評估"
@@ -1099,7 +1099,7 @@ window.APP_EXAM_PAPERS['slp-104-2-slp4'] = {
     "避免咽痙攣（pharyngospasm）",
     "預防氣管食道逆流（tracheo-esophageal backflow）",
     "預防吸入（aspiration）",
-    "音聲重建（voice rehabilitation ）"
+    "音聲重建（voice rehabilitation）"
    ],
    "a": 3,
    "exp": "✅ (D) 氣管食道穿刺建立導氣通道，配合發聲義體，把肺部呼氣導到咽食道段使其振動，再經口腔構音，達成喉全切除後的音聲重建。\n❌ (A) 咽食道段痙攣反而可能妨礙氣管食道語發聲，需另外處理。\n❌ (B) 義體的單向閥可阻擋食物或液體倒流入氣管，這是保護功能，並非穿刺的主要目的。\n❌ (C) 喉全切除已分開氣道與食道，穿刺是為了導氣發聲。\n📚 出處：無喉者言語復健－氣管食道穿刺與單向發聲義體"

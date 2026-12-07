@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med2'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "關於退伍軍人菌屬（ Legionella）感染的敘述，下列何者最不適當？",
+   "q": "關於退伍軍人菌屬（Legionella）感染的敘述，下列何者最不適當？",
    "o": [
     "BCYE agar常用於培養退伍軍人菌屬",
     "退伍軍人菌屬為革蘭氏陽性桿菌",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "肺纖維性囊腫病人的痰中常有綠膿桿菌（ Pseudomonas aeruginosa），下列那個毒力因子最能幫助此菌在宿主形成聚落（colonization）？",
+   "q": "肺纖維性囊腫病人的痰中常有綠膿桿菌（Pseudomonas aeruginosa），下列那個毒力因子最能幫助此菌在宿主形成聚落（colonization）？",
    "o": [
     "絲氨酸蛋白酶（serine protease）",
     "海藻酸鹽（alginate）",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med2'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "有關化膿性鏈球菌（ Streptococcus pyogenes）毒力因子（virulence factors）的敘述，下列何者最不適當？",
+   "q": "有關化膿性鏈球菌（Streptococcus pyogenes）毒力因子（virulence factors）的敘述，下列何者最不適當？",
    "o": [
     "M蛋白質（M protein）可協助此菌躲避吞噬作用（phagocytosis）",
     "猩紅熱（scarlet fever）會出現皮膚紅疹（rash），主要是因為鏈球菌激酶（streptokinase）所導致",
@@ -135,7 +135,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med2'] = {
    "o": [
     "可有效治療霍亂",
     "進入菌體內直接造成毒性",
-    "可治療鬆脆類桿菌（ Bacteroides fragilis）感染症",
+    "可治療鬆脆類桿菌（Bacteroides fragilis）感染症",
     "對好氧菌很有效"
    ],
    "a": 2,
@@ -245,7 +245,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med2'] = {
    "type": "single",
    "q": "造成全身感染之真菌中，下列何者會在感染組織中較常形成酵母團（spherule）？",
    "o": [
-    "莢膜組織胞漿菌（ Histoplasma capsulatum）",
+    "莢膜組織胞漿菌（Histoplasma capsulatum）",
     "皮炎芽生黴菌（Blastomyces dermatitidis）",
     "巴西副球黴菌（Paracoccidioides brasiliensis）",
     "粗球黴菌（Coccidioides immitis）"
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "一名外籍移工剛至臺灣的第3天，於醫院接受腸道寄生蟲檢查，醫檢師發現其糞便內有許多肝毛線蟲（ Capillaria hepatica）蟲卵，下列敘述何者最適當？",
+   "q": "一名外籍移工剛至臺灣的第3天，於醫院接受腸道寄生蟲檢查，醫檢師發現其糞便內有許多肝毛線蟲（Capillaria hepatica）蟲卵，下列敘述何者最適當？",
    "o": [
     "該外籍移工在母國因為嗜食魚的肝臟，而受到肝毛線蟲蟲卵的感染（egg infection）",
     "該外籍移工在母國因為嗜食鼠的肝臟，而受到肝毛線蟲幼蟲的感染（larval infection）",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列有關蟯蟲（ Enterobius vermicularis）感染的敘述，何者錯誤？",
+   "q": "下列有關蟯蟲（Enterobius vermicularis）感染的敘述，何者錯誤？",
    "o": [
     "感染後易於夜間導致睡眠病（sleeping sickness）",
     "蟲卵可藉空氣傳播感染人體",
@@ -443,7 +443,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med2'] = {
    "o": [
     "雌雄同體，具口吸盤和腹吸盤",
     "中間宿主釋出之尾動幼蟲（cercaria）可以穿透人的皮膚",
-    "曼森血吸蟲（ Schistosoma mansoni）的分布地區最廣",
+    "曼森血吸蟲（Schistosoma mansoni）的分布地區最廣",
     "致病機轉主要來自宿主對蟲卵的免疫反應"
    ],
    "a": 0,
@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med2'] = {
    "type": "single",
    "q": "人類感染下列何種寄生蟲之主要途徑，不是經由飲用受污染的水所致？",
    "o": [
-    "環孢子蟲（ Cyclospora cayetanensis）",
+    "環孢子蟲（Cyclospora cayetanensis）",
     "弓蟲（Toxoplasma gondii）",
     "梨形鞭毛蟲（Giardia lamblia / G. intestinalis）",
     "隱孢子蟲（Cryptosporidium spp.）"
@@ -737,7 +737,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med2'] = {
    "o": [
     "皆能抑制二氫蝶酸合成酶（dihydropteroate synthase）以阻斷DNA合成",
     "TMP：SMZ=1：5配方是因為TMP脂溶性較高",
-    "可使用在泌尿道感染，但無法用於治療肺囊蟲肺炎（ P jirovecii pneumonia）",
+    "可使用在泌尿道感染，但無法用於治療肺囊蟲肺炎（P jirovecii pneumonia）",
     "TMP-SMZ藥物的多數副作用主要來自於TMP"
    ],
    "a": 1,
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med2'] = {
    "type": "single",
    "q": "下列何者與鎘（cadmium）中毒之相關性較低？",
    "o": [
-    "肺癌（lung cancer ）",
+    "肺癌（lung cancer）",
     "骨質疏鬆（osteoporosis）",
     "畸胎瘤（teratoma）",
     "腎損傷（kidney injury）"

@@ -64,7 +64,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med5'] = {
    "q": "下列何者不是脫離呼吸器（weaning from ventilator）的條件？",
    "o": [
     "呼吸速率 < 25 / minute",
-    "動脈血氧氣分壓（ PaO₂）> 70 mmHg（FiO₂ 40%）",
+    "動脈血氧氣分壓（PaO₂）> 70 mmHg（FiO₂ 40%）",
     "潮氣量（tidal volume）5～6 mL/kg",
     "每分鐘通氣量（minute ventilation）> 9 L / minute"
    ],
@@ -757,7 +757,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med5'] = {
    "q": "承上題，影像學顯示有膽囊結石，後腹腔有一1.5公分胰臟囊腫，則下列何者為最可能之診斷？",
    "o": [
     "急性闌尾炎（acute appendicitis）",
-    "膽源性胰臟炎（biliary pancreatitis ）",
+    "膽源性胰臟炎（biliary pancreatitis）",
     "急性肝炎（acute hepatitis）",
     "腸阻塞（intestinal obstruction）"
    ],

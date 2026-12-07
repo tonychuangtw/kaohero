@@ -64,7 +64,7 @@ window.APP_EXAM_PAPERS['opt-107-2-opt1'] = {
    "q": "有關淚器（lacrimal apparatus）之敘述，下列何者錯誤？",
    "o": [
     "整個淚器系統主要包含淚腺、淚小管、淚囊及鼻淚管",
-    "淚腺被提上眼瞼（levator palpebrae superiori）的腱膜（aponeurosis）分成兩大部分，小部分位於外眼眶骨內（orbital part ），大部分位於上眼瞼內（palpebral portion）",
+    "淚腺被提上眼瞼（levator palpebrae superiori）的腱膜（aponeurosis）分成兩大部分，小部分位於外眼眶骨內（orbital part），大部分位於上眼瞼內（palpebral portion）",
     "淚腺主要分泌淚膜的水層（aqueous layer）",
     "淚腺分泌反射與角結膜、鼻黏膜刺激相關，此由第五對腦神經第一及第二分枝影響（V1 and V2；ophthalmic and maxillary divisions）"
    ],

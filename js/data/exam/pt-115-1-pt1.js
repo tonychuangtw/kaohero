@@ -500,8 +500,8 @@ window.APP_EXAM_PAPERS['pt-115-1-pt1'] = {
    "q": "老化與肌力下降的變化，下列敘述何者正確？",
    "o": [
     "爆發力（power）降低的發生早於最大肌力（maximal strength） 的降低",
-    "離心肌力（eccentric strength）降低的發生早於向心肌力（concentric strength ）的降低",
-    "手部肌力（arm strength） 降低的發生早於腿部肌力（leg strength ）的降低",
+    "離心肌力（eccentric strength）降低的發生早於向心肌力（concentric strength）的降低",
+    "手部肌力（arm strength） 降低的發生早於腿部肌力（leg strength）的降低",
     "老化過程中，女性的肌力降低相較於男性較早發生"
    ],
    "a": 0,

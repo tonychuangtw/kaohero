@@ -93,7 +93,7 @@ window.APP_EXAM_PAPERS['psy-112-1-psyb004'] = {
    "o": [
     "甲狀腺素（thyroid hormones）",
     "胰高血糖素（glucagon）",
-    "胰島素（insulin ）",
+    "胰島素（insulin）",
     "可體松（cortisol）"
    ],
    "a": 3,

@@ -706,7 +706,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "病人使用輔助控制模式（ assist/control mode），PEEP設定 10 cm H₂O，呼吸速率設定15次，此時測得病人每分鐘呼吸頻率為35次，何者不是病人呼吸過速的可能原因？",
+   "q": "病人使用輔助控制模式（assist/control mode），PEEP設定 10 cm H₂O，呼吸速率設定15次，此時測得病人每分鐘呼吸頻率為35次，何者不是病人呼吸過速的可能原因？",
    "o": [
     "呼吸頻率設定過低",
     "靈敏度（sensitivity）設定不當",

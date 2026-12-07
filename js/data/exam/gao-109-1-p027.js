@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['gao-109-1-p027'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "在Java程式中，若子類別（Subclass）的方法（Method）與父類別（Superclass）的方法具有相同的方法名稱、參數（Parameter）數量、參數型態（Type） 、以及回傳（Return）型態，僅方法內部實作不同，則稱為下列物件導向程式的何種設計方式？",
+   "q": "在Java程式中，若子類別（Subclass）的方法（Method）與父類別（Superclass）的方法具有相同的方法名稱、參數（Parameter）數量、參數型態（Type）、以及回傳（Return）型態，僅方法內部實作不同，則稱為下列物件導向程式的何種設計方式？",
    "o": [
     "複製（Copy）",
     "委派（Delegation）",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['gao-109-1-p027'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "假設我們有一個平行計算程式，其中有65%的工作屬於理想平行計算（Parallel Computation），35%的工作屬於循序計算（Sequential Computation） ，如果我們現在使用8處理核心（Core）的處理器（Processing Unit） ，相對於使用只有單一處理核心的處理器，假設每個處理核心都具有相同的運算能力，此工作最快約能加速多少倍？",
+   "q": "假設我們有一個平行計算程式，其中有65%的工作屬於理想平行計算（Parallel Computation），35%的工作屬於循序計算（Sequential Computation），如果我們現在使用8處理核心（Core）的處理器（Processing Unit），相對於使用只有單一處理核心的處理器，假設每個處理核心都具有相同的運算能力，此工作最快約能加速多少倍？",
    "o": [
     "2.32",
     "3.35",

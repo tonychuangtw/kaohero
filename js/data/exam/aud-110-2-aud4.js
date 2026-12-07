@@ -188,7 +188,7 @@ window.APP_EXAM_PAPERS['aud-110-2-aud4'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "某助聽器的「輸入－輸出」函數（上圖）與「輸入－增益」函數（下圖） ，則圖中的那一段屬於線性擴音（linear amplification）？",
+   "q": "某助聽器的「輸入－輸出」函數（上圖）與「輸入－增益」函數（下圖），則圖中的那一段屬於線性擴音（linear amplification）？",
    "o": [
     "A",
     "B",
@@ -468,7 +468,7 @@ window.APP_EXAM_PAPERS['aud-110-2-aud4'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "有關人工耳蝸單極（monopolar）和雙極（bipolar） ，下列敘述何者正確？",
+   "q": "有關人工耳蝸單極（monopolar）和雙極（bipolar），下列敘述何者正確？",
    "o": [
     "雙極可以提供的電刺激實際頻道數較多",
     "雙極較單極刺激的面積廣",

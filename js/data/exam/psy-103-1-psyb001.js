@@ -47,8 +47,8 @@ window.APP_EXAM_PAPERS['psy-103-1-psyb001'] = {
    "type": "single",
    "q": "Piaget 的認知發展理論階段不包含下列那一個階段？",
    "o": [
-    "前運思期（preoperational stage ）",
-    "後運思期（postoperational stage ）",
+    "前運思期（preoperational stage）",
+    "後運思期（postoperational stage）",
     "感覺動作期（sensorimotor stage）",
     "具體運思期（concrete operational stage）"
    ],

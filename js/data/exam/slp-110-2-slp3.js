@@ -172,7 +172,7 @@ window.APP_EXAM_PAPERS['slp-110-2-slp3'] = {
    "type": "single",
    "q": "有關兒童語言障礙症候群與其病因，下列何者錯誤？",
    "o": [
-    "唐氏症（Down syndrome） ：染色體異常",
+    "唐氏症（Down syndrome）：染色體異常",
     "柯林菲特氏症（Klinefelter syndrome）：性染色體異常",
     "酒精胎兒症候群（Fetal alcohol spectrum disorder）：毒物",
     "威廉氏症（Williams syndrome）：代謝異常"
@@ -462,7 +462,7 @@ window.APP_EXAM_PAPERS['slp-110-2-slp3'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "根據美國智能障礙學會（AAIDD） ，下列何者不符合智能障礙（intellectual disability）的診斷定義？",
+   "q": "根據美國智能障礙學會（AAIDD），下列何者不符合智能障礙（intellectual disability）的診斷定義？",
    "o": [
     "功能性限制應根據個體的年齡、同儕群體和文化社區情境進行考量",
     "有效的評量應考量語言和文化的差異性",
@@ -505,7 +505,7 @@ window.APP_EXAM_PAPERS['slp-110-2-slp3'] = {
    "q": "關於下列測驗及其測驗內容的描述，何者錯誤？",
    "o": [
     "阻礙測驗（barrier tasks）：溝通參照",
-    "色塊測驗－兒童版（token test for children） ：聽覺理解",
+    "色塊測驗－兒童版（token test for children）：聽覺理解",
     "快速命名測驗（rapid automatized naming task, RAN）：詞彙提取",
     "非詞複誦（non-word repetition）：後設音韻"
    ],
@@ -546,10 +546,10 @@ window.APP_EXAM_PAPERS['slp-110-2-slp3'] = {
    "type": "single",
    "q": "基於聽力是語障的肇因之一，有關預防措施的敘述，下列何者正確？",
    "o": [
-    "第二級預防（secondary prevention） ：聽障兒童聽語復健",
+    "第二級預防（secondary prevention）：聽障兒童聽語復健",
     "第一級預防（primary prevention）：新生兒聽力篩檢",
     "第一級預防（primary prevention）：基因諮詢",
-    "第三級預防（tertiary prevention） ：電子耳植入"
+    "第三級預防（tertiary prevention）：電子耳植入"
    ],
    "a": 2
   },
@@ -669,10 +669,10 @@ window.APP_EXAM_PAPERS['slp-110-2-slp3'] = {
    "type": "single",
    "q": "媽媽說：「你看，哥哥在跳舞耶！」／孩子說： 「哥哥跳。」媽媽說： 「對，哥哥在跳舞。」／孩子說： 「哥哥跳舞。」媽媽說： 「哥哥在跳舞，對不對？」前述對話中，媽媽使用的刺激技巧為何？",
    "o": [
-    "示範（Modeling），擴展（Expansions） ，重述（Recast）",
-    "平行式說話（Parallel talk），延展（Extensions） ，建立（Buildups）",
+    "示範（Modeling），擴展（Expansions），重述（Recast）",
+    "平行式說話（Parallel talk），延展（Extensions），建立（Buildups）",
     "示範（Modeling），覆述（repetition），重述（Recast）",
-    "平行式說話（Parallel talk），擴展（Expansions） ，重述（Recast）"
+    "平行式說話（Parallel talk），擴展（Expansions），重述（Recast）"
    ],
    "a": 0,
    "exp": "✅ (A) 媽媽先說「哥哥在跳舞」提供範例，再把「哥哥跳」補成完整句，最後保留原意改成問句，依序是示範、擴展、重述。\n❌ (B) 起初描述的是哥哥的動作，後續也沒有逐步拆解再重建句子。\n❌ (C) 媽媽在「哥哥跳」中補入「在」和「舞」，已超過原樣覆述。\n❌ (D) 平行式說話是描述孩子當下正在做的事，首句描述的對象是哥哥。\n📚 出處：自然情境語言刺激技巧的示範、擴展與句型重述。"

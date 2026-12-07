@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt3'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "陰離子間隙（anion gap, AG）為血漿中未測的陰離子總和，可依公式 AG (mmol/L) = [ X –（ Cl⁻ + HCO₃⁻）]推算，公式中的X是那種電解質？",
+   "q": "陰離子間隙（anion gap, AG）為血漿中未測的陰離子總和，可依公式 AG (mmol/L) = [ X –（Cl⁻ + HCO₃⁻）]推算，公式中的X是那種電解質？",
    "o": [
     "Na+",
     "K+",

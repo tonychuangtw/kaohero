@@ -904,7 +904,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt5'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "有關 踝關節弓箭步測試（ ankle lunge test），下列敘述何者錯誤？",
+   "q": "有關 踝關節弓箭步測試（ankle lunge test），下列敘述何者錯誤？",
    "o": [
     "可用來評估腳踝背屈的功能性角度",
     "應比較兩腳腳趾頭與牆面的距離是否一致",

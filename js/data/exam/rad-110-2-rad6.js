@@ -130,11 +130,11 @@ window.APP_EXAM_PAPERS['rad-110-2-rad6'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "62Cu、64Cu 與 67Cu 同位素之比較，下列何者正確？",
+   "q": "62Cu、⁶⁴Cu 與 67Cu 同位素之比較，下列何者正確？",
    "o": [
     "均可作為正子造影核種",
     "67Cu 半衰期最長，為 2.6 天",
-    "美國 FDA 已核准 64Cu-ATSM 作為臨床腫瘤增生影像製劑",
+    "美國 FDA 已核准 ⁶⁴Cu-ATSM 作為臨床腫瘤增生影像製劑",
     "美國 FDA 已核准 Cu-PTSM 作為臨床心肌灌注顯影使用"
    ],
    "a": 1,
@@ -396,7 +396,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad6'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "131I-MIBG 診療嗜鉻細胞瘤病患前，應先檢視其平日用藥並建議停止下列何種藥物？",
+   "q": "¹³¹I-MIBG 診療嗜鉻細胞瘤病患前，應先檢視其平日用藥並建議停止下列何種藥物？",
    "o": [
     "α阻斷類降血壓藥物",
     "甲狀腺素",
@@ -415,7 +415,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad6'] = {
     "¹⁸F-NaF，定位在羥基磷灰石（hydroxyapatite）的氫氧根離子",
     "¹⁸F-NaF，定位在羥基磷灰石（hydroxyapatite）的磷酸根離子",
     "¹⁸F-FLT，定位在羥基磷灰石（hydroxyapatite）的氫氧根離子",
-    "18F-FLT，定位在羥基磷灰石（hydroxyapatite）的磷酸根離子99m"
+    "¹⁸F-FLT，定位在羥基磷灰石（hydroxyapatite）的磷酸根離子99m"
    ],
    "a": 0,
    "exp": "✅ (A) ¹⁸F-NaF 解離出的氟離子會在骨晶體表面取代羥基磷灰石的 OH⁻，形成氟磷灰石，骨重塑活躍處因而顯影。\n❌ (B) 氟離子交換的位置是氫氧根，磷酸根仍構成晶體骨架。\n❌ (C) ¹⁸F-FLT 是胸苷類似物，反映細胞增生。\n❌ (D) FLT 的攝取與胸苷補救合成途徑有關，不會取代骨晶體的磷酸根。\n📚 出處：¹⁸F-NaF 骨骼 PET 的氟離子交換機制"
@@ -591,12 +591,12 @@ window.APP_EXAM_PAPERS['rad-110-2-rad6'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "嗜鉻細胞瘤（Pheochromocytoma）患者的 131I-MIBG 及 18F-FDG 全身造影影像如圖所示，下列敘述何者正確？",
+   "q": "嗜鉻細胞瘤（Pheochromocytoma）患者的 ¹³¹I-MIBG 及 ¹⁸F-FDG 全身造影影像如圖所示，下列敘述何者正確？",
    "o": [
-    "131I-MIBG 比 18F-FDG 可以看到較多的患處",
-    "131I-MIBG 比 18F-FDG 可以看到較少的患處",
-    "131I-MIBG 比 18F-FDG 可以看到的患處沒有差別",
-    "131I-MIBG 造影箭頭所指為心臟攝取"
+    "¹³¹I-MIBG 比 ¹⁸F-FDG 可以看到較多的患處",
+    "¹³¹I-MIBG 比 ¹⁸F-FDG 可以看到較少的患處",
+    "¹³¹I-MIBG 比 ¹⁸F-FDG 可以看到的患處沒有差別",
+    "¹³¹I-MIBG 造影箭頭所指為心臟攝取"
    ],
    "a": 1,
    "fig": "img/q/110100_309_66_42.webp",
@@ -606,11 +606,11 @@ window.APP_EXAM_PAPERS['rad-110-2-rad6'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "攝護腺癌患者的全身骨骼造影及 177Lu J591（前列腺癌表面抗原單株抗體）全身造影，結果如圖所示，下列敘述何者正確？",
+   "q": "攝護腺癌患者的全身骨骼造影及 ¹⁷⁷Lu J591（前列腺癌表面抗原單株抗體）全身造影，結果如圖所示，下列敘述何者正確？",
    "o": [
-    "可以偵測到 bone scan 的骨轉移患處，肝、脾、腎臟及胃腸道是正常的生理性 177Lu J591 生物分布狀況",
+    "可以偵測到 bone scan 的骨轉移患處，肝、脾、腎臟及胃腸道是正常的生理性 ¹⁷⁷Lu J591 生物分布狀況",
     "可以偵測到 bone scan 的骨轉移患處，肝、脾、腎臟及胃腸道是攝護腺癌轉移患處",
-    "無法偵測到 bone scan 的骨轉移患處，肝、脾、腎臟及胃腸道是正常的生理性 177Lu J591 生物分布狀況",
+    "無法偵測到 bone scan 的骨轉移患處，肝、脾、腎臟及胃腸道是正常的生理性 ¹⁷⁷Lu J591 生物分布狀況",
     "無法偵測到 bone scan 的骨轉移患處，肝、脾、腎臟及胃腸道是攝護腺癌轉移患處"
    ],
    "a": 0,
@@ -666,10 +666,10 @@ window.APP_EXAM_PAPERS['rad-110-2-rad6'] = {
    "type": "single",
    "q": "偵測腎臟實質內病灶（intraparenchymal lesion），應使用下列何種放射性示蹤劑造影？",
    "o": [
-    "99mTc-DMSA",
-    "99mTc-DTPA",
-    "99mTc-MAG3",
-    "131I-OIH"
+    "⁹⁹ᵐTc-DMSA",
+    "⁹⁹ᵐTc-DTPA",
+    "⁹⁹ᵐTc-MAG3",
+    "¹³¹I-OIH"
    ],
    "a": 0,
    "exp": "✅ (A) ⁹⁹ᵐTc-DMSA 滯留於有功能的腎皮質。腎實質受損處會形成局部攝取缺損，適合偵測皮質病灶。\n❌ (B) DTPA 經腎絲球過濾，適合測量過濾率。\n❌ (C) MAG3 以腎小管分泌為主，適合動態評估排泄與引流。\n❌ (D) OIH 主要經腎小管快速清除，缺乏長時間的皮質滯留。\n📚 出處：腎實質病灶的 DMSA 皮質缺損判讀"
@@ -706,7 +706,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad6'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "病患在高血糖的狀況下進行 18F-FDG 腫瘤掃描，其腫瘤攝取 18F-FDG 之量為何？",
+   "q": "病患在高血糖的狀況下進行 ¹⁸F-FDG 腫瘤掃描，其腫瘤攝取 ¹⁸F-FDG 之量為何？",
    "o": [
     "增加",
     "不變",
@@ -720,7 +720,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad6'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "以 99mTc-DTPA 氣霧（aerosol）進行肺通氣掃描，與 133Xe 相較之敘述，下列何者錯誤？",
+   "q": "以 ⁹⁹ᵐTc-DTPA 氣霧（aerosol）進行肺通氣掃描，與 ¹³³Xe 相較之敘述，下列何者錯誤？",
    "o": [
     "滯留在肺部的生物半衰期（biological half life）比較短",
     "可以更容易觀察肺泡上皮清除速率（alveolar epithelial clearance）",
@@ -736,10 +736,10 @@ window.APP_EXAM_PAPERS['rad-110-2-rad6'] = {
    "type": "single",
    "q": "有關核醫造影藥物，下列何者可用來偵測並區分精索扭轉或急性副睪炎？",
    "o": [
-    "99mTc-MAG3",
-    "99mTc-HMPAO",
-    "99mTc-pertechnetate",
-    "99mTc-MAA"
+    "⁹⁹ᵐTc-MAG3",
+    "⁹⁹ᵐTc-HMPAO",
+    "⁹⁹ᵐTc-pertechnetate",
+    "⁹⁹ᵐTc-MAA"
    ],
    "a": 2,
    "exp": "✅ (C) ⁹⁹ᵐTc-pertechnetate 可作陰囊血流及靜態造影。急性精索扭轉常見患側睪丸低灌流，急性副睪炎則常見副睪區充血。\n❌ (A) MAG3 主要用於腎小管功能及尿路引流評估。\n❌ (B) HMPAO 主要用於腦灌流或標幟白血球。\n❌ (D) 靜脈注射的 MAA 多停留在肺微血管床。\n📚 出處：急性陰囊疾病的核醫血流與血池造影"
@@ -820,9 +820,9 @@ window.APP_EXAM_PAPERS['rad-110-2-rad6'] = {
    "type": "single",
    "q": "臨床放射分析最常用的兩種核種為：",
    "o": [
-    "125I，14C",
+    "¹²⁵I，¹⁴C",
     "¹²⁵I，⁵⁷Co",
-    "125I，32P125 131",
+    "¹²⁵I，32P125 131",
     "¹²⁵I，¹³¹I"
    ],
    "a": 1,
@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad6'] = {
    "type": "single",
    "q": "相對生物性效應（relative biological effectiveness, RBE）常以下列何者作為比較基準？",
    "o": [
-    "99mTc",
+    "⁹⁹ᵐTc",
     "250 keV X-ray",
     "1 MeV γ-ray",
     "Cs"
@@ -1055,7 +1055,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad6'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "下圖中 131I 核種最有可能進行何種衰變？",
+   "q": "下圖中 ¹³¹I 核種最有可能進行何種衰變？",
    "o": [
     "β+及γ",
     "β-及γ",

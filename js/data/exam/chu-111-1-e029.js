@@ -163,7 +163,7 @@ window.APP_EXAM_PAPERS['chu-111-1-e029'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "有一 N 通道接面場效電晶體（JFET）的夾止電壓 VP = - 4 V，且源極電壓 VS = 0 V， 則下列那一個條件可使此 JFET 工作於飽和區？",
+   "q": "有一 N 通道接面場效電晶體（JFET）的夾止電壓 VP = - 4 V，且源極電壓 VS = 0 V，則下列那一個條件可使此 JFET 工作於飽和區？",
    "o": [
     "VG = - 5 V, VD = 1 V",
     "VG = - 2 V, VD = 1 V",

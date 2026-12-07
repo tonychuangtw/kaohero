@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p023'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "有一循序電路如下圖。依據晶圓代工廠所提供的元件庫（cell library） ，各元件的訊號延遲時間如下：ANDgate 的延遲時間為 2 ns，XOR gate 的延遲時間為 4 ns，D flip flop 的 setup time 為 3 ns，clock-to-output time為 1 ns。該電路能正確運作的最短時脈週期（clock period time）為何？",
+   "q": "有一循序電路如下圖。依據晶圓代工廠所提供的元件庫（cell library），各元件的訊號延遲時間如下：ANDgate 的延遲時間為 2 ns，XOR gate 的延遲時間為 4 ns，D flip flop 的 setup time 為 3 ns，clock-to-output time為 1 ns。該電路能正確運作的最短時脈週期（clock period time）為何？",
    "o": [
     "6 ns",
     "8 ns",
@@ -90,7 +90,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p023'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "某處理器以 two's complement 編碼紀錄有號數（signed number） ，且每個暫存器寬度為 8 bits。下列數值中，何者無法以一個暫存器紀錄？",
+   "q": "某處理器以 two's complement 編碼紀錄有號數（signed number），且每個暫存器寬度為 8 bits。下列數值中，何者無法以一個暫存器紀錄？",
    "o": [
     "128",
     "127",
@@ -232,7 +232,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p023'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "一個具有 6 個頂點（Vertices）的無向完整圖形（Undirected Complete Graph） ，應有多少個邊（Edges）？",
+   "q": "一個具有 6 個頂點（Vertices）的無向完整圖形（Undirected Complete Graph），應有多少個邊（Edges）？",
    "o": [
     "36",
     "18",
@@ -246,7 +246,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p023'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "某棵三元樹（3-ary tree）有 6 個內部節點（Internal nodes），且每個內部節點都恰有 3 個子節點（Children） ，則該棵三元樹有多少個葉節點（Leaves）？",
+   "q": "某棵三元樹（3-ary tree）有 6 個內部節點（Internal nodes），且每個內部節點都恰有 3 個子節點（Children），則該棵三元樹有多少個葉節點（Leaves）？",
    "o": [
     "10",
     "11",
@@ -275,7 +275,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p023'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "有 8 個頂點且沒有自成迴路（Self loop）的有向圖（Directed graph） ，最多具有多少個邊？",
+   "q": "有 8 個頂點且沒有自成迴路（Self loop）的有向圖（Directed graph），最多具有多少個邊？",
    "o": [
     "28",
     "56",

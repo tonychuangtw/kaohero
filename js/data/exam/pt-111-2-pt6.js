@@ -976,7 +976,7 @@ window.APP_EXAM_PAPERS['pt-111-2-pt6'] = {
    "type": "single",
    "q": "關於嬰幼兒頭部外傷的治療，「昏迷刺激計畫」（coma stimulation program）最適用那一狀況？",
    "o": [
-    "低認知程度（相當於成人Rancho Scale level I-III ）",
+    "低認知程度（相當於成人Rancho Scale level I-III）",
     "中認知程度（相當於成人Rancho Scale level IV-VI）",
     "高認知程度（相當於成人Rancho Scale level VII-VIII）",
     "慢性期"

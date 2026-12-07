@@ -214,7 +214,7 @@ window.APP_EXAM_PAPERS['slp-109-2-slp2'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "字音聾（word sound deafness） 、字型聾（word form deafness）和字義聾（word meaning deafness）都可能造成聽理解異常，下列相關的評估方式，何者正確？",
+   "q": "字音聾（word sound deafness）、字型聾（word form deafness）和字義聾（word meaning deafness）都可能造成聽理解異常，下列相關的評估方式，何者正確？",
    "o": [
     "字音聾：詞彙判斷作業（lexicon decision task）",
     "字義聾：判斷兩個詞彙是否為反義詞",
@@ -256,7 +256,7 @@ window.APP_EXAM_PAPERS['slp-109-2-slp2'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "關於旋律語調治療法（Melodic Intonation Therapy, MIT） ，下列敘述何者正確？①適用於非流暢型的失語症者 ②教失語症者唱歌的音樂治療 ③選擇失語症者喜歡的歌曲 ④是一種行為治療",
+   "q": "關於旋律語調治療法（Melodic Intonation Therapy, MIT），下列敘述何者正確？①適用於非流暢型的失語症者 ②教失語症者唱歌的音樂治療 ③選擇失語症者喜歡的歌曲 ④是一種行為治療",
    "o": [
     "①②③",
     "②③④",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['slp-109-2-slp2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "林先生說話時有嚴重的鼻音過重（hypernasality） ，經檢查是腭咽閉鎖不全所致，其主要是下列那條腦神經受損？",
+   "q": "林先生說話時有嚴重的鼻音過重（hypernasality），經檢查是腭咽閉鎖不全所致，其主要是下列那條腦神經受損？",
    "o": [
     "三叉神經",
     "顏面神經",
@@ -540,7 +540,7 @@ window.APP_EXAM_PAPERS['slp-109-2-slp2'] = {
    "q": "關於吶吃（dysarthria）類型以及其可運用之治療策略之配對，下列何者最不適切？",
    "o": [
     "運動過度型吶吃（hyperkinetic dysarthria）：感覺性小技巧（sensory tricks）",
-    "運動不及型吶吃（hypokinetic dysarthria） ：延宕聽覺回饋（delayed auditory feedback）",
+    "運動不及型吶吃（hypokinetic dysarthria）：延宕聽覺回饋（delayed auditory feedback）",
     "單側上運動神經元型吶吃（unilateral upper motor neuron dysarthria）：最佳呼吸群（optimal breath group）",
     "各類型之吶吃：對比重音練習（contrastive stress tasks）"
    ],

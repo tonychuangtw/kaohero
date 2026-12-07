@@ -598,7 +598,7 @@ window.APP_EXAM_PAPERS['den-112-2-dent3'] = {
    "type": "single",
    "q": "臨床狀況使用小窩裂溝封閉劑（pit and fissure sealant）的治療方法中，下列敘述何者正確？",
    "o": [
-    "可使用於蛀牙風險高合併牙釉質融合不良（incomplete coalescence of enamel ）的成人患者",
+    "可使用於蛀牙風險高合併牙釉質融合不良（incomplete coalescence of enamel）的成人患者",
     "治療前不需經過咬翼片 X 光檢查",
     "可使用於進行至牙本質的蛀牙",
     "操作前應以探針用力探測溝縫"

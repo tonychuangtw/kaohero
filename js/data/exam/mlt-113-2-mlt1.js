@@ -642,7 +642,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt1'] = {
    "type": "single",
    "q": "下列何者與胃癌及胃淋巴瘤關係最密切？",
    "o": [
-    "幽門螺旋桿菌（ Helicobacter pylori）",
+    "幽門螺旋桿菌（Helicobacter pylori）",
     "人類乳突瘤病毒（human papillomavirus）",
     "Epstein-Barr病毒",
     "人類T淋巴細胞病毒第1型（human T-cell leukemia virus type 1）"
@@ -754,7 +754,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt1'] = {
    "type": "single",
    "q": "黏蛋白胭脂紅染色（mucicarmine stain）對偵測病理組織切片中的何種病原幫助最大？",
    "o": [
-    "新型隱球菌（ Cryptococcus neoformans）",
+    "新型隱球菌（Cryptococcus neoformans）",
     "綠膿桿菌（Pseudomonas aeruginosa）",
     "痢疾阿米巴原蟲（Entamoeba histolytica）",
     "弓漿蟲（Toxoplasma gondii）"

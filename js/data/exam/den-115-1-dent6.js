@@ -709,7 +709,7 @@ window.APP_EXAM_PAPERS['den-115-1-dent6'] = {
    "q": "下列何項材料較不適用於作為窩隙封劑（pit and fissure sealants）材料？",
    "o": [
     "玻璃離子體（glass ionomer）",
-    "矽酸鹽黏合劑（silicate cement ）",
+    "矽酸鹽黏合劑（silicate cement）",
     "複合體（compomer）",
     "樹脂（resin）"
    ],

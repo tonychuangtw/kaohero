@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['soc-102-2-s006'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列有關「按數量成比例的機率抽樣（ Probability Proportionate to Size Sampling，簡稱 PPS）」敘述，何者正確？",
+   "q": "下列有關「按數量成比例的機率抽樣（Probability Proportionate to Size Sampling，簡稱 PPS）」敘述，何者正確？",
    "o": [
     "它是種透過獎勵機制來提高樣本數，並且擴充代表性的一種抽樣方法",
     "它是種讓母群體中含量大的部分被抽中的機率也大，可以提高樣本代表性方法",
@@ -78,7 +78,7 @@ window.APP_EXAM_PAPERS['soc-102-2-s006'] = {
    "q": "某研究者從選取用以形成所探究概念的類似樣本著手，但是當他發現再也無法產生新的見地之後，就換另個類型的樣本繼續研究。這種抽樣方法是：",
    "o": [
     "機率抽樣（probability sampling）",
-    "限額抽樣（quota sampling ）",
+    "限額抽樣（quota sampling）",
     "理論抽樣（theoretical sampling）",
     "滾雪球抽樣（snowball sampling）"
    ],

@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['nut-110-2-nut3'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "林先生 52 歲，身高 170 公分、體重 62 公斤，因 acute kidney injury 入院，其臨床生化值如下（括弧內數值為正常值範圍） ：BUN 66（5-20）mg/dL、creatinine 3.0（0.7-1.5）mg/dL、potassium 6.0（3.5-5.5）mEq/L、phosphorus 6.5（2.3-5.1）mg/dL，每日尿量 150c.c.，如果林先生將使用 continuous venovenous hemofiltration（CVVH）治療，其飲食處方中蛋白質的建議量為何？",
+   "q": "林先生 52 歲，身高 170 公分、體重 62 公斤，因 acute kidney injury 入院，其臨床生化值如下（括弧內數值為正常值範圍）：BUN 66（5-20）mg/dL、creatinine 3.0（0.7-1.5）mg/dL、potassium 6.0（3.5-5.5）mEq/L、phosphorus 6.5（2.3-5.1）mg/dL，每日尿量 150c.c.，如果林先生將使用 continuous venovenous hemofiltration（CVVH）治療，其飲食處方中蛋白質的建議量為何？",
    "o": [
     "0.6 g/kg",
     "0.8-1.0 g/kg",

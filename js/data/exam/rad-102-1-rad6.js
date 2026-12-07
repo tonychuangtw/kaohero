@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad6'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "82Rb心肌灌注正子放射製劑與下列那一種元素性質相似？",
+   "q": "⁸²Rb心肌灌注正子放射製劑與下列那一種元素性質相似？",
    "o": [
     "Ca",
     "Na",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad6'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-MAA的粒子直徑範圍約為：",
+   "q": "⁹⁹ᵐTc-MAA的粒子直徑範圍約為：",
    "o": [
     "10－90 μm",
     "180－300 μm",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad6'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "201Tl心肌灌注斷層檢查時，壓力相（stress）為缺損（defect），休息相（rest）為正常（normal），此為：",
+   "q": "²⁰¹Tl心肌灌注斷層檢查時，壓力相（stress）為缺損（defect），休息相（rest）為正常（normal），此為：",
    "o": [
     "正常心肌灌注",
     "可逆性缺損（reversible defect）",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad6'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "201Tl心肌造影與99mTc標幟物心肌造影相較，則下列敘述何者錯誤？",
+   "q": "²⁰¹Tl心肌造影與⁹⁹ᵐTc標幟物心肌造影相較，則下列敘述何者錯誤？",
    "o": [
     "前者主要光子能量較低",
     "後者影像品質較佳",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad6'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "18F-FDG為正子斷層造影常用之腫瘤造影劑，其機轉為何？",
+   "q": "¹⁸F-FDG為正子斷層造影常用之腫瘤造影劑，其機轉為何？",
    "o": [
     "passive diffusion",
     "phagocytosis",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad6'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-MAG3配合服用captopril可用以診斷下列何種疾病？",
+   "q": "⁹⁹ᵐTc-MAG3配合服用captopril可用以診斷下列何種疾病？",
    "o": [
     "心臟冠狀動脈疾病",
     "腎動脈狹窄所引起的高血壓",
@@ -550,7 +550,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad6'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-MAA肺灌注造影方式為何？",
+   "q": "⁹⁹ᵐTc-MAA肺灌注造影方式為何？",
    "o": [
     "連續收錄注射後動脈相影像20分鐘",
     "收錄前後左右等各角度的靜態相影像",
@@ -675,7 +675,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad6'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "201Tl 的能峯（energy peak）為：",
+   "q": "²⁰¹Tl 的能峯（energy peak）為：",
    "o": [
     "140 keV",
     "70和167 keV",
@@ -689,7 +689,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad6'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "123I全身掃描所使用的準直儀（collimator）為：",
+   "q": "¹²³I全身掃描所使用的準直儀（collimator）為：",
    "o": [
     "低能量一般用途",
     "低能量高解析力",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad6'] = {
    "q": "下列治療骨轉移疼痛之放射核種，何者在組織中具有最短之β粒子最大射程（maximum range）？",
    "o": [
     "⁸⁹Sr",
-    "32P",
+    "³²P",
     "¹⁸⁶Re",
     "¹⁵³Sm"
    ],
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad6'] = {
    "q": "下列何者不可用來治療骨轉移疼痛？",
    "o": [
     "⁸⁹Sr",
-    "32P",
+    "³²P",
     "¹⁸⁶Re-HEDP",
     "⁶⁸Ga"
    ],
@@ -995,7 +995,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad6'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "131I的曝露率常數 為何？",
+   "q": "¹³¹I的曝露率常數 為何？",
    "o": [
     "0.010 Rm2/hCi",
     "0.077 Rm2/hCi",

@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['dtt-110-2-dtt3'] = {
    "o": [
     "R 指近心咬合面鈎靠（mesial occlusal rest），提供義齒支持並形成旋轉支點",
     "P 指遠心鄰接面板（distal guiding plate），引導義齒戴入與取出途徑",
-    "I 指頰側 I-bar 置於近缺牙區之倒凹（undercut） ，提供義齒固持力",
+    "I 指頰側 I-bar 置於近缺牙區之倒凹（undercut），提供義齒固持力",
     "R-P-I 三結構需形成對支柱牙大於 180 之環狀圍繞，以防止義齒側方脫離o"
    ],
    "a": 2,
@@ -620,7 +620,7 @@ window.APP_EXAM_PAPERS['dtt-110-2-dtt3'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "當上下顎皆為活動義齒，上顎為遠伸性局部義齒（distal extension RPD） ，而下顎為牙齒支持型局部義齒（tooth-supported RPD），最適當的排列牙齒順序為何？",
+   "q": "當上下顎皆為活動義齒，上顎為遠伸性局部義齒（distal extension RPD），而下顎為牙齒支持型局部義齒（tooth-supported RPD），最適當的排列牙齒順序為何？",
    "o": [
     "先排列下顎缺牙，再依下顎咬合面排上顎牙",
     "先排列上顎缺牙，再依上顎咬合面排下顎牙",
@@ -634,7 +634,7 @@ window.APP_EXAM_PAPERS['dtt-110-2-dtt3'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "上顎全口活動義齒其對咬為下顎雙側遠伸性活動局部義齒（bilateral distal free-end RPD） ，於製作中欲達到平衡咬合（balanced occlusion）時，側方運動工作側（working side）的 BULL 咬合調整法則，是指修磨調整工作側人工牙齒之何處？①上顎顎咬頭之頰側斜面 ②上顎頰咬頭之顎側斜面 ③下顎舌咬頭之頰側斜面 ④下顎頰咬頭之舌側斜面",
+   "q": "上顎全口活動義齒其對咬為下顎雙側遠伸性活動局部義齒（bilateral distal free-end RPD），於製作中欲達到平衡咬合（balanced occlusion）時，側方運動工作側（working side）的 BULL 咬合調整法則，是指修磨調整工作側人工牙齒之何處？①上顎顎咬頭之頰側斜面 ②上顎頰咬頭之顎側斜面 ③下顎舌咬頭之頰側斜面 ④下顎頰咬頭之舌側斜面",
    "o": [
     "①④",
     "②③",
@@ -706,7 +706,7 @@ window.APP_EXAM_PAPERS['dtt-110-2-dtt3'] = {
    "type": "single",
    "q": "牙齒-組織支持之活動局部義齒印模的敘述，下列何者錯誤？",
    "o": [
-    "在多數齒缺損病例時，可使用聚乙醚（polyether）或矽膠（silicon rubber base） ，以個人牙托進行印模",
+    "在多數齒缺損病例時，可使用聚乙醚（polyether）或矽膠（silicon rubber base），以個人牙托進行印模",
     "可使用藻膠（alginate）或聚乙醚（polyether）橡膠進行正確解剖學之印模",
     "可用個人牙托進行肌肉塑形後，再進行機能性印模為宜",
     "在單側或雙側游離端殘嵴之病例，可使用修正模型技術法（altered cast technique）"

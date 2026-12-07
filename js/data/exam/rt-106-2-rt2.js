@@ -21,7 +21,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt2'] = {
    "type": "single",
    "q": "下列何者是美國呼吸照護協會（AARC）的前身？",
    "o": [
-    "American Association for Inhalation Therapists（AAIT ）",
+    "American Association for Inhalation Therapists（AAIT）",
     "National Board for Respiratory Care（NBRC）",
     "Joint Review Committee for Respiratory Care Education（JRCRCE）",
     "American Thoracic Society（ATS）"

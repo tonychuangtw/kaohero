@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['opt-111-2-opt3'] = {
    "type": "single",
    "q": "有關老花眼眼鏡的考量，下列何者錯誤？",
    "o": [
-    "依據普倫提西氏法則（Prentice’s rule） ，以單眼來考量，如果鏡片有+3.00 D 的度數，離開鏡片中心 8 mm的位置，會產生 3/（0.8）=3.75 稜鏡度的稜鏡效應",
+    "依據普倫提西氏法則（Prentice’s rule），以單眼來考量，如果鏡片有+3.00 D 的度數，離開鏡片中心 8 mm的位置，會產生 3/（0.8）=3.75 稜鏡度的稜鏡效應",
     "如果病人雙眼度數相同，只要度數不高，偏離一點鏡片中心產生的稜鏡效應一般可以忽略",
     "如果病人有不等視，配戴眼鏡矯正時，可能會引起病人雙眼影像的位置差異",
     "如果病人有不等視，可以用鏡片偏心法或加上小稜鏡來矯正該視線偏移所導致的稜鏡效應"
@@ -496,7 +496,7 @@ window.APP_EXAM_PAPERS['opt-111-2-opt3'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列那些立體視覺測試不需要配戴偏光眼鏡（polarized glasses） ，以分隔兩眼所看到的影像？①提瑪斯立體測試（Titmus stereo test） ②蘭氏立體測試（Lang stereo test） ③亂點 E 立體測試（Random dot E stereotest） ④費斯比立體測試（Frisby stereo test）",
+   "q": "下列那些立體視覺測試不需要配戴偏光眼鏡（polarized glasses），以分隔兩眼所看到的影像？①提瑪斯立體測試（Titmus stereo test） ②蘭氏立體測試（Lang stereo test） ③亂點 E 立體測試（Random dot E stereotest） ④費斯比立體測試（Frisby stereo test）",
    "o": [
     "①②",
     "②④",
@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['opt-111-2-opt3'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "四個稜鏡度基底朝外檢測（4 prism diopter base out test）時看到融像聚散運動（fusional vergence movement） ，它是因下列那種現象所產生的反應？",
+   "q": "四個稜鏡度基底朝外檢測（4 prism diopter base out test）時看到融像聚散運動（fusional vergence movement），它是因下列那種現象所產生的反應？",
    "o": [
     "抑制（suppression）",
     "複視（diplopia）",
@@ -571,7 +571,7 @@ window.APP_EXAM_PAPERS['opt-111-2-opt3'] = {
     "當同時有水平與垂直的偏斜現象時，應先處理水平的偏移，再處理垂直的偏斜",
     "修正垂直偏斜的好處，可減輕抑制的現象，以及增加融像的範圍",
     "當有垂直稜鏡 0.50∆的偏離時，配鏡含有此稜鏡度，有益雙眼融像",
-    "運用固視偏差（fixation disparity）測量工具及謝爾德法則（Sheard’s criterion） ，可獲得適當的修正偏移稜鏡度"
+    "運用固視偏差（fixation disparity）測量工具及謝爾德法則（Sheard’s criterion），可獲得適當的修正偏移稜鏡度"
    ],
    "a": 0,
    "exp": "✅ (A) 水平與垂直偏斜並存時，通常先處理垂直分量。垂直融像儲備小，先減輕垂直負擔後，再評估還需多少水平稜鏡。\n❌ (B) 適當矯正垂直偏差可改善雙眼影像對位，有助於融像，也可能減輕抑制。\n❌ (C) 垂直融像能力有限，即使 0.50Δ 的補償也可能有益，效果可用試戴確認。\n❌ (D) 固視偏差測量與謝爾德法則都可提供緩解稜鏡的估計值。\n📚 出處：雙眼視異常的緩解稜鏡與垂直偏斜處理"

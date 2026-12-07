@@ -19,12 +19,12 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "一位牧場工人手臂上出現丘疹（papule），快速演變成潰瘍進而結痂壞死（necrotic eschar） ，淋巴腺亦出現病變及水腫，經細菌分離，發現是一株會產孢子的細菌。此工人最有可能是受何菌感染？",
+   "q": "一位牧場工人手臂上出現丘疹（papule），快速演變成潰瘍進而結痂壞死（necrotic eschar），淋巴腺亦出現病變及水腫，經細菌分離，發現是一株會產孢子的細菌。此工人最有可能是受何菌感染？",
    "o": [
-    "枯草桿菌（Bacillus subtilis ）",
+    "枯草桿菌（Bacillus subtilis）",
     "破傷風梭菌（Clostridium tetani）",
-    "肉毒桿菌（Clostridium botulinum ）",
-    "炭疽桿菌（ Bacillus anthracis）"
+    "肉毒桿菌（Clostridium botulinum）",
+    "炭疽桿菌（Bacillus anthracis）"
    ],
    "a": 3,
    "exp": "✅ (D) 炭疽桿菌：牧場工作者接觸帶菌的動物皮毛，經皮膚傷口感染而出現無痛丘疹、水泡，最後形成中央黑色壞死焦痂並伴隨局部淋巴腺腫與明顯水腫——這是皮膚型炭疽的典型病程；菌種為會產孢子的革蘭氏陽性桿菌。\n❌ (A) 枯草桿菌：同屬會產孢子的桿菌屬，但屬環境腐生菌，極少致病。\n❌ (B) 破傷風梭菌：亦產孢子，但表現為破傷風痙攣（牙關緊閉、角弓反張），不造成焦痂。\n❌ (C) 肉毒桿菌：造成對稱性下行性弛緩性麻痺，非皮膚潰瘍。\n📚 出處：Murray《Medical Microbiology》第 9 版，Bacillus 屬章；衛生福利部疾病管制署「炭疽病」防治工作手冊。"
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "藉由血清學的方式無法檢驗出正常的 prion（PrP ）與異常的 prion（PrP ）的差異。一種新的檢驗方式稱作 SC “real-time quaking-induced conversion（RT-QuIC）”，可以快速檢驗出檢體內是否含有 PrP 。這是利用 prion 的那一種特性？",
+   "q": "藉由血清學的方式無法檢驗出正常的 prion（PrP）與異常的 prion（PrP）的差異。一種新的檢驗方式稱作 SC “real-time quaking-induced conversion（RT-QuIC）”，可以快速檢驗出檢體內是否含有 PrP 。這是利用 prion 的那一種特性？",
    "o": [
     "PrPC 會聚集成纖絲（prion fibril）",
     "PrPSC 會聚集成纖絲（prion fibril）",

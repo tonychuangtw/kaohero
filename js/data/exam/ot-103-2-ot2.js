@@ -1126,10 +1126,10 @@ window.APP_EXAM_PAPERS['ot-103-2-ot2'] = {
    "type": "single",
    "q": "有關美國職能治療系大學生實習細節之規範，為下列何者？",
    "o": [
-    "職能治療師認證教育課程標準（ Standards for an Accredited Education Program for the Occupational Therapist）",
-    "特殊教育認證教育課程標準（ Standards for an Accredited Education Program for the Specialized Education）",
-    "復健醫學認證教育課程標準（ Standards for an Accredited Education Program for the Rehabilitation Medicine）",
-    "臨床醫學認證教育課程標準（ Standards for an Accredited Education Program for the Clinical Medicine）"
+    "職能治療師認證教育課程標準（Standards for an Accredited Education Program for the Occupational Therapist）",
+    "特殊教育認證教育課程標準（Standards for an Accredited Education Program for the Specialized Education）",
+    "復健醫學認證教育課程標準（Standards for an Accredited Education Program for the Rehabilitation Medicine）",
+    "臨床醫學認證教育課程標準（Standards for an Accredited Education Program for the Clinical Medicine）"
    ],
    "a": 0,
    "exp": "✅ (A) 美國職能治療系學生的臨床實習（level I、level II 的時數、督導與內容）規範於《Standards for an Accredited Educational Program for the Occupational Therapist》，由 ACOTE（職能治療教育認證委員會）訂定並據以認證各校課程。\n❌ (B) 特殊教育屬另一專業領域，其認證標準不規範職能治療學生的實習。\n❌ (C) 復健醫學為醫師專科訓練範疇，與職能治療系學生實習規範無關。\n❌ (D) 臨床醫學認證標準規範的是醫學系教育，非職能治療。\n📚 出處：ACOTE《Standards for an Accredited Educational Program for the Occupational Therapist》"

@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsib008'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "音訊資料為類比（analog）資料，將其轉換為數位（digital）資料需要經過三個步驟：①編碼（encoding） 、②量化（quantization）與③取樣（sampling），請問正確處理順序為何？",
+   "q": "音訊資料為類比（analog）資料，將其轉換為數位（digital）資料需要經過三個步驟：①編碼（encoding）、②量化（quantization）與③取樣（sampling），請問正確處理順序為何？",
    "o": [
     "①②③",
     "③②①",

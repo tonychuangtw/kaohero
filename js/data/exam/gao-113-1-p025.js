@@ -63,7 +63,7 @@ window.APP_EXAM_PAPERS['gao-113-1-p025'] = {
    "type": "single",
    "q": "家畜的顱骨總共有七種，數量共 10 塊，下列的敘述何者錯誤？",
    "o": [
-    "蝶骨（sphenoid bone） ：一塊，構成顱腔前端底壁，狀似蝴蝶展翅，其中央鞍部有一窩，可容腦垂體",
+    "蝶骨（sphenoid bone）：一塊，構成顱腔前端底壁，狀似蝴蝶展翅，其中央鞍部有一窩，可容腦垂體",
     "枕骨（occipital bone）：一塊，構成顱腔後壁與部分底壁，正中有枕骨大孔，與脊椎管相通",
     "頂間骨（interparietal bone）：一對，位於頂骨與枕骨之間，構成顱腔頂壁或後壁",
     "頂骨（parietal bone）：一對，位於額骨與枕骨之間，構成顱腔頂壁（大部分動物）"
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['gao-113-1-p025'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "可動關節之基本構造包含關節面（articular surface） ＿＿＿ 、關節軟骨（articular cartilage）、關節囊（articular capsule）、關節腔與滑液（articular cavity and synovia）、韌帶（ligament）與關節盤或半月板（articular disc or meniscus） ，下列何者不屬於可動關節？",
+   "q": "可動關節之基本構造包含關節面（articular surface） ＿＿＿ 、關節軟骨（articular cartilage）、關節囊（articular capsule）、關節腔與滑液（articular cavity and synovia）、韌帶（ligament）與關節盤或半月板（articular disc or meniscus），下列何者不屬於可動關節？",
    "o": [
     "肩胛肱骨關節",
     "股關節",
@@ -219,7 +219,7 @@ window.APP_EXAM_PAPERS['gao-113-1-p025'] = {
    "o": [
     "腦下垂體前葉分泌之內泌素皆有對應之特定週邊內分泌腺體，並控制該腺體內分泌功能",
     "腦下垂體前葉內泌素之合成與分泌主要受下視丘內泌素協調與控制",
-    "腦下垂體後葉又稱之為神經性腦垂腺（neurohypophysis） ，前葉亦稱之為腺體性腦垂腺（adenophypophysis）",
+    "腦下垂體後葉又稱之為神經性腦垂腺（neurohypophysis），前葉亦稱之為腺體性腦垂腺（adenophypophysis）",
     "後葉分泌之催產素（oxytocin）與血管加壓素（vasopressin）為下視丘神經細胞所合成"
    ],
    "a": 0,

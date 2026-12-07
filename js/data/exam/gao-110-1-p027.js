@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p027'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "現有一個循序程式（sequential program）於單一處理器執行時，需時 120 秒，其中，有 20 秒的執行是無法平行化的（無法從多處理器平行執行時得到好處） 。若將此程式平行化後，於 10 個處理器上執行時，最高可以得到多少倍的加速（speedup）？",
+   "q": "現有一個循序程式（sequential program）於單一處理器執行時，需時 120 秒，其中，有 20 秒的執行是無法平行化的（無法從多處理器平行執行時得到好處）。若將此程式平行化後，於 10 個處理器上執行時，最高可以得到多少倍的加速（speedup）？",
    "o": [
     "4",
     "6",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p027'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "當程式被載入記憶體執行時，程式碼和資料會存放在下列四個區域：①文字部分（text segment） ②靜態資料部分（static data segment） ③動態資料部分（dynamic data segment） ④堆疊部分（stack segment） 。上列那些區域的大小無法在編譯時期決定，會在執行時期由作業系統來管理？",
+   "q": "當程式被載入記憶體執行時，程式碼和資料會存放在下列四個區域：①文字部分（text segment） ②靜態資料部分（static data segment） ③動態資料部分（dynamic data segment） ④堆疊部分（stack segment）。上列那些區域的大小無法在編譯時期決定，會在執行時期由作業系統來管理？",
    "o": [
     "①②",
     "②③",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p027'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "儲存在硬碟裡的資料，有可能會遭遇到硬性錯誤（hard error）與軟性錯誤（soft error） ，有關錯誤類型的定義，下列何者正確？",
+   "q": "儲存在硬碟裡的資料，有可能會遭遇到硬性錯誤（hard error）與軟性錯誤（soft error），有關錯誤類型的定義，下列何者正確？",
    "o": [
     "硬性錯誤將造成硬體損壞，軟性錯誤將造成軟體強制終止",
     "硬性錯誤是由硬體故障造成的，軟性錯誤是由程式錯誤（bug）導致的",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p027'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "設以管道化（Pipelining）機制改善中央處理單元（Central Processing Unit, CPU）效能時，且管道中包含五個步驟：指令執行（Instruction Execute） ＿＿＿ 、指令解碼（Instruction Decode）、記憶體存取（Memory Access） 、結果寫回（Result Write Back）與指令擷取（Instruction Fetch）。通常處理器以何種步驟的順序完成一道指令的執行？",
+   "q": "設以管道化（Pipelining）機制改善中央處理單元（Central Processing Unit, CPU）效能時，且管道中包含五個步驟：指令執行（Instruction Execute） ＿＿＿ 、指令解碼（Instruction Decode）、記憶體存取（Memory Access）、結果寫回（Result Write Back）與指令擷取（Instruction Fetch）。通常處理器以何種步驟的順序完成一道指令的執行？",
    "o": [
     "指令執行、記憶體存取、結果寫回、指令擷取與指令解碼",
     "指令解碼、記憶體存取、指令執行、結果寫回與指令擷取",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p027'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "某電腦系統支援虛擬記憶體（Virtual Memory）管理（以下文字中的數字均以十進制表示） ：1 個分頁（Page）大小為 50 個位元組（Byte），亦即分頁 0 的位址範圍是 0-49，分頁 1 位址範圍是 50-99，以此類推。若追蹤一程序的執行，其存取記憶體的位址順序如下：0100, 0542, 0131, 0921, 0151, 0289, 0599, 0274, 0169, 0999, 0949, 0900, 0250。分配給該程序的實體記憶體固定為 3 個框（Frame） ，且分別採取先進先出（First In First Out, FIFO）以及近來最沒有使用（Least Recently Used, LRU）兩個演算法來進行分頁置換（Page Replacement），則這二個演算法所產生之分頁錯誤（page fault）次數總和為何？",
+   "q": "某電腦系統支援虛擬記憶體（Virtual Memory）管理（以下文字中的數字均以十進制表示）：1 個分頁（Page）大小為 50 個位元組（Byte），亦即分頁 0 的位址範圍是 0-49，分頁 1 位址範圍是 50-99，以此類推。若追蹤一程序的執行，其存取記憶體的位址順序如下：0100, 0542, 0131, 0921, 0151, 0289, 0599, 0274, 0169, 0999, 0949, 0900, 0250。分配給該程序的實體記憶體固定為 3 個框（Frame），且分別採取先進先出（First In First Out, FIFO）以及近來最沒有使用（Least Recently Used, LRU）兩個演算法來進行分頁置換（Page Replacement），則這二個演算法所產生之分頁錯誤（page fault）次數總和為何？",
    "o": [
     "15",
     "16",

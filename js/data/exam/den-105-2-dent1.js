@@ -307,7 +307,7 @@ window.APP_EXAM_PAPERS['den-105-2-dent1'] = {
    "type": "single",
    "q": "岩小神經和下列那個神經節有關？",
    "o": [
-    "翼腭神經節（pterygopalatine ganglion ）",
+    "翼腭神經節（pterygopalatine ganglion）",
     "耳神經節（otic ganglion）",
     "顎下神經節（submandibular ganglion）",
     "舌下神經節（sublingual ganglion）"

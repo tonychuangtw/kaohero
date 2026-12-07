@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-sulfur colloid作為肝造影之定位機轉為：",
+   "q": "⁹⁹ᵐTc-sulfur colloid作為肝造影之定位機轉為：",
    "o": [
     "擴散作用（passive diffusion）",
     "主動運輸（active transportation）",
@@ -186,7 +186,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "q": "下列何種放射藥物可用於神經母細胞瘤（neuroblastoma）與神經內分泌瘤（neuroendocrine tumor）之治療？",
    "o": [
     "¹³¹I-MIBG",
-    "131I",
+    "¹³¹I",
     "⁸⁹Sr-strontium chlorde",
     "¹⁸F-FDG"
    ],
@@ -281,7 +281,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-MDP骨骼造影中，下列何者不會出現軟組織攝取增加？",
+   "q": "⁹⁹ᵐTc-MDP骨骼造影中，下列何者不會出現軟組織攝取增加？",
    "o": [
     "鈣化",
     "創傷",
@@ -294,7 +294,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-MDP骨骼造影的敘述，下列何者錯誤？",
+   "q": "⁹⁹ᵐTc-MDP骨骼造影的敘述，下列何者錯誤？",
    "o": [
     "除非有禁忌情形，受檢者需多喝水",
     "腎功能會影響影像品質",
@@ -364,10 +364,10 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "67Ga-citrate聚積於腫瘤，與下列何者有關？",
+   "q": "⁶⁷Ga-citrate聚積於腫瘤，與下列何者有關？",
    "o": [
     "鈉-鉀幫浦（sodium-potassium pump）",
-    "鈉／碘共載體（sodium/iodide symporter ）",
+    "鈉／碘共載體（sodium/iodide symporter）",
     "粒線體（mitochondria）",
     "運鐵蛋白接受體（transferrin receptor）"
    ],
@@ -532,7 +532,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-pertechnetate甲狀腺造影不如123I-NaI甲狀腺造影之處為何？",
+   "q": "⁹⁹ᵐTc-pertechnetate甲狀腺造影不如¹²³I-NaI甲狀腺造影之處為何？",
    "o": [
     "影像解析度較差",
     "無法評估捕捉（trapping）功能",
@@ -576,10 +576,10 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "type": "single",
    "q": "下列核種何者有甲狀腺擊昏效應（stunning effect）？",
    "o": [
-    "123I",
-    "125I",
+    "¹²³I",
+    "¹²⁵I",
     "129I",
-    "131I"
+    "¹³¹I"
    ],
    "a": 3
   },
@@ -812,8 +812,8 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "type": "single",
    "q": "下列何種放射核種發射X-ray及γ-ray百分比最低？",
    "o": [
-    "131I",
-    "32P",
+    "¹³¹I",
+    "³²P",
     "¹⁵³Sm",
     "¹¹¹In"
    ],
@@ -1011,7 +1011,7 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
     "⁶⁷Ga",
     "⁹⁹Mo",
     "²⁰¹Tl",
-    "123I"
+    "¹²³I"
    ],
    "a": 3,
    "exp": "✅ (D) 碘-123 的物理半衰期約 13.2 小時，是四個選項中唯一短於一天者。\n❌ (A) 鎵-67 約 78 小時，超過三天。\n❌ (B) 鉬-99 約 66 小時；其子核鎝-99m 才約為 6 小時。\n❌ (C) 鉈-201 約 73 小時，也比碘-123 長。\n📚 出處：常用診斷核種的物理半衰期"
@@ -1092,10 +1092,10 @@ window.APP_EXAM_PAPERS['rad-103-1-rad6'] = {
    "type": "single",
    "q": "下列何種放射碘的物理半衰期最短？",
    "o": [
-    "123I",
-    "124I",
+    "¹²³I",
+    "¹²⁴I",
     "132I",
-    "131I"
+    "¹³¹I"
    ],
    "a": 2,
    "exp": "✅ (C) 碘-132 的物理半衰期約 2.3 小時，短於其餘三種放射碘。\n❌ (A) 碘-123 約 13.2 小時，超過碘-132 的五倍。\n❌ (B) 碘-124 約 4.2 天，須先將天換成小時再比較。\n❌ (D) 碘-131 約 8 天，是本題四種核種中半衰期最長者。\n📚 出處：放射碘同位素的物理半衰期比較"

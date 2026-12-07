@@ -497,10 +497,10 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
    "type": "single",
    "q": "下列何者是首位在美國採用道德治療業務的醫師？",
    "o": [
-    "威廉吐克（ William Tuke ）",
-    "菲利普派內爾（ Phillippe Pinel ）",
-    "班哲明納許（ Benjamin Rush ）",
-    "喬治巴頓（ George Barton ）"
+    "威廉吐克（William Tuke）",
+    "菲利普派內爾（Phillippe Pinel）",
+    "班哲明納許（Benjamin Rush）",
+    "喬治巴頓（George Barton）"
    ],
    "a": 2,
    "exp": "✅ (C) Benjamin Rush 被稱為美國精神醫學之父，於 18 世紀末至 19 世紀初在賓州醫院引進道德治療（moral treatment），主張以人道對待、規律作息與工作活動治療精神病患，是美國採行此業務的第一人。\n❌ (A) William Tuke 是英國貴格會人士，1796 年創設約克靜養院（York Retreat）。\n❌ (B) Phillippe Pinel 在法國解開精神病患的鎖鍊並推行道德治療，不在美國。\n❌ (D) George Barton 是 1917 年職能治療學會的創始人之一，年代晚得多。\n📚 出處：職能治療專業史——道德治療（moral treatment）的代表人物"
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "根據美國職能治療學會 2002 年所制定的職能治療實務架構（ Occupational Therapy Practice Framework） ，下列何者不屬於職能表現型式（ performance patterns） 的層次所呈現的問題？",
+   "q": "根據美國職能治療學會 2002 年所制定的職能治療實務架構（Occupational Therapy Practice Framework），下列何者不屬於職能表現型式（performance patterns） 的層次所呈現的問題？",
    "o": [
     "個案常因為忘了把車子停在哪裡，而不能回家",
     "小朋友因過動行為，常破壞上課秩序",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列何者對當時職能治療專業發展感到憂慮，而提出「出軌的職能治療（ derailment of occupational therapy）」 一詞？",
+   "q": "下列何者對當時職能治療專業發展感到憂慮，而提出「出軌的職能治療（derailment of occupational therapy）」 一詞？",
    "o": [
     "Mary Reilly",
     "Phil Shannon",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "在社區中心，職能治療師舉辦生活型態再造（ lifestyle redesign ）課程，邀請有某種健康問題（如中風）的高危險群老人參與，課程包括職能治療的生活再造概念，與醫師、護理師及營養師舉辦的講座，目標在增進他們對生活型態與疾病的關係的了解，進而願意改變生活習慣。這種促進健康的方式，是屬於 Letts 所述的那一種健康促進模式？① 醫學模式② 行為模式③社會環境模式",
+   "q": "在社區中心，職能治療師舉辦生活型態再造（lifestyle redesign）課程，邀請有某種健康問題（如中風）的高危險群老人參與，課程包括職能治療的生活再造概念，與醫師、護理師及營養師舉辦的講座，目標在增進他們對生活型態與疾病的關係的了解，進而願意改變生活習慣。這種促進健康的方式，是屬於 Letts 所述的那一種健康促進模式？① 醫學模式② 行為模式③社會環境模式",
    "o": [
     "①②③",
     "僅②③",
@@ -635,12 +635,12 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "林治療師要評估一個五歲、發展遲緩的新個案，他到治療室時，看到一位二十多歲的越南女子陪伴看起來很「正常」的個案前來，他第一印象是「這孩子可能不是發展遲緩，是環境缺乏刺激造成發展遲緩，這孩子的語言能力不知如何？」但是林馬上意識到自己這樣的刻板印象是不對的。以 McGruder 所提出的成為一個具有「文化能力（ cultural competence ）」的治療師的要件，林的行為代表他具有那些能力？",
+   "q": "林治療師要評估一個五歲、發展遲緩的新個案，他到治療室時，看到一位二十多歲的越南女子陪伴看起來很「正常」的個案前來，他第一印象是「這孩子可能不是發展遲緩，是環境缺乏刺激造成發展遲緩，這孩子的語言能力不知如何？」但是林馬上意識到自己這樣的刻板印象是不對的。以 McGruder 所提出的成為一個具有「文化能力（cultural competence）」的治療師的要件，林的行為代表他具有那些能力？",
    "o": [
-    "文化知覺（ cultural awareness）",
-    "文化敏感度（ cultural sensitivity）",
-    "文化態度（ cultural attitudes）",
-    "文化理解（ cultural understanding ）"
+    "文化知覺（cultural awareness）",
+    "文化敏感度（cultural sensitivity）",
+    "文化態度（cultural attitudes）",
+    "文化理解（cultural understanding）"
    ],
    "a": 0,
    "exp": "✅ (A) 文化知覺是覺察自己持有的文化假設、偏見與刻板印象。林治療師先冒出「外籍配偶＝刺激不足」的推論，隨即意識到這是刻板印象而加以修正，展現的正是對自身偏見的自我覺察。\n❌ (B) 文化敏感度指能體察並尊重對方文化差異、避免冒犯，焦點在對他人的回應而非自我覺察。\n❌ (C) 文化態度指對不同文化抱持開放接納的價值立場，本題描述的是當下的自我察覺歷程。\n❌ (D) 文化理解指具備該族群文化習俗與價值的實質知識，他並未展現此類知識。\n📚 出處：McGruder——文化能力（cultural awareness／sensitivity／knowledge）的要素"
@@ -651,9 +651,9 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
    "type": "single",
    "q": "當治療對象為學齡前孩童時，下列治療原則，何者錯誤？",
    "o": [
-    "以家庭為中心的治療模式（ family-centered care ）",
-    "賦能（ empower） 父母成為孩子治療的擁護者（ advocate）",
-    "自我認同（ self-identify） 的發展為重要的治療目標之一",
+    "以家庭為中心的治療模式（family-centered care）",
+    "賦能（empower） 父母成為孩子治療的擁護者（advocate）",
+    "自我認同（self-identify） 的發展為重要的治療目標之一",
     "治療目標為幫助個案發揮最大潛能並參與職能"
    ],
    "a": 2,
@@ -665,10 +665,10 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
    "type": "single",
    "q": "根據活動是否有清楚的開始與結束進行活動分類，「散步」屬於下列何種活動？",
    "o": [
-    "不連續活動（ discrete task）",
-    "序列活動（ serial task）",
-    "連續活動（ continuous task）",
-    "回饋活動（ feedback task）"
+    "不連續活動（discrete task）",
+    "序列活動（serial task）",
+    "連續活動（continuous task）",
+    "回饋活動（feedback task）"
    ],
    "a": 2,
    "exp": "✅ (C) 散步沒有明確的起點與終點，動作循環反覆進行，可持續任意時間後才停止，屬連續性活動（continuous task）；走路、跑步、游泳、騎車都屬此類。\n❌ (A) 不連續活動有清楚可辨的開始與結束，如按開關、丟球、握手。\n❌ (B) 序列活動由數個不連續動作依序串連而成，如彈奏一段旋律、泡一杯茶。\n❌ (D) 「回饋活動」不是此分類系統中的類別，回饋是動作學習的另一個概念。\n📚 出處：動作活動分類——discrete／serial／continuous task"
@@ -693,10 +693,10 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
    "type": "single",
    "q": "「電動輪椅的電源控制開關，有電源圖像顯示，同時輔以凸出按鈕提示，使用者可以很快就知道此處為電源控制開關。」，此設計理念符合那一項通用設計原則？",
    "o": [
-    "省能性（ low physical effort）",
-    "公平性（ equitable use）",
-    "容錯性（ tolerance for error）",
-    "易感性（ perceptible information）"
+    "省能性（low physical effort）",
+    "公平性（equitable use）",
+    "容錯性（tolerance for error）",
+    "易感性（perceptible information）"
    ],
    "a": 3,
    "exp": "✅ (D) 易感性原則要求以多種感官管道（視覺、聽覺、觸覺）重複傳達同一訊息，使不同能力的使用者都能接收。電源開關同時提供圖像（視覺）與凸出按鈕（觸覺），正符合此原則。\n❌ (A) 省能性強調使用時身體負擔小、不需費力或長時間維持姿勢。\n❌ (B) 公平性強調同一設計能讓不同能力者以相同方式使用、不區隔對待。\n❌ (C) 容錯性強調降低誤操作的後果，例如加防呆或誤觸不會造成危險。\n📚 出處：通用設計七原則——perceptible information（易感性）"
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "職能剖面（occupational profile ） 是職能治療評估的內容之一，不包括下列那一項內容？",
+   "q": "職能剖面（occupational profile） 是職能治療評估的內容之一，不包括下列那一項內容？",
    "o": [
     "個案的職能史",
     "個案重要的職能領域",
@@ -749,10 +749,10 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
    "type": "single",
    "q": "「認知訓練過程中，治療師提供正確的提示和引導，避免個案產生不正確或不適當的反應。」，以上敘述屬於何種認知訓練技巧？",
    "o": [
-    "增強技巧（ reinforcement techniques）",
-    "試誤學習法（ trial and error learning）",
-    "無誤學習法（ errorless learning）",
-    "提示遞減法（ vanishing cue method）"
+    "增強技巧（reinforcement techniques）",
+    "試誤學習法（trial and error learning）",
+    "無誤學習法（errorless learning）",
+    "提示遞減法（vanishing cue method）"
    ],
    "a": 2,
    "exp": "✅ (C) 無誤學習法在每一步就先給足正確提示與示範，讓個案幾乎不會做錯，避免錯誤反應被內隱記憶固化；特別適用於失憶症與中重度認知障礙者，因為他們無法從錯誤中學習修正。\n❌ (A) 增強技巧是在正確反應後給予酬賞以提高出現率，重點在後果而非事先防錯。\n❌ (B) 試誤學習法讓個案自己嘗試、從錯誤中修正，與本敘述正好相反。\n❌ (D) 提示遞減法是先給提示再逐步撤除，重點在提示量的漸減歷程。\n📚 出處：認知復健訓練技巧——errorless learning"
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "穿襪器（sock-aids ） 適合下列那一類的病患？",
+   "q": "穿襪器（sock-aids） 適合下列那一類的病患？",
    "o": [
     "獨立行走功能受限的個案",
     "雙手操作能力受限的個案",
@@ -789,12 +789,12 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "有關物理儀器治療（ physical modality） 之敘述，下列何者錯誤？",
+   "q": "有關物理儀器治療（physical modality） 之敘述，下列何者錯誤？",
    "o": [
-    "主動運動（ active exercise） 、被動牽張（ passive stretching） 和關節鬆動（ joint mobilization） 之前，可以先提供熱敷（ hot packs） 、蠟療（ paraffin wax） 、和水療（ fluidotherapy） 等",
-    "循環（ circulation） 不佳和敏感度（ sensibility） 不佳者，適宜提供熱敷（ hot packs） 、蠟療（ paraffin wax） 和水療（ fluidotherapy） 等",
-    "急性發炎期過後為了增進組織修復（ tissue healing） ，可以先提供熱敷（ hot packs） 、蠟療 （paraffin wax） 和水療（ fluidotherapy） 等",
-    "有水腫（ edema） 之患部，不建議提供熱敷（ hot packs） 、蠟療（ paraffin wax） 和水療（ fluidotherapy ）等"
+    "主動運動（active exercise）、被動牽張（passive stretching） 和關節鬆動（joint mobilization） 之前，可以先提供熱敷（hot packs）、蠟療（paraffin wax）、和水療（fluidotherapy） 等",
+    "循環（circulation） 不佳和敏感度（sensibility） 不佳者，適宜提供熱敷（hot packs）、蠟療（paraffin wax） 和水療（fluidotherapy） 等",
+    "急性發炎期過後為了增進組織修復（tissue healing），可以先提供熱敷（hot packs）、蠟療 （paraffin wax） 和水療（fluidotherapy） 等",
+    "有水腫（edema） 之患部，不建議提供熱敷（hot packs）、蠟療（paraffin wax） 和水療（fluidotherapy）等"
    ],
    "a": 1,
    "exp": "✅ (B) 此敘述錯誤。循環不佳者散熱能力差、感覺不佳者無法察覺過熱疼痛，都是熱療的禁忌症，提供熱敷、蠟療或水療極易造成燙傷，絕不可施予。\n❌ (A) 正確：治療前的熱療可提高組織延展性、降低黏滯性，有利後續運動、牽張與關節鬆動。\n❌ (C) 正確：急性發炎期過後使用熱療可增加局部血流，促進組織修復。\n❌ (D) 正確：熱療會使血管擴張、增加組織液滲出，可能加重水腫，故水腫部位不建議。\n📚 出處：物理因子治療——表淺熱療之適應症與禁忌症"
@@ -833,10 +833,10 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
    "type": "single",
    "q": "下列那一個理論架構最強調環境對職能表現的影響？",
    "o": [
-    "人類職能模式（ Model of Human Occupation ）",
-    "人類表現生態模式（ Ecology of Human Performance Model ）",
-    "動作控制理論（ Motor Control Theory ）",
-    "職能調適理論（ Theory of Occupational Adaptation ）"
+    "人類職能模式（Model of Human Occupation）",
+    "人類表現生態模式（Ecology of Human Performance Model）",
+    "動作控制理論（Motor Control Theory）",
+    "職能調適理論（Theory of Occupational Adaptation）"
    ],
    "a": 1,
    "exp": "✅ (B) 人類表現生態模式（Dunn 等人）把情境／環境放在核心位置，主張職能表現是人、任務與情境三者交會的結果，並據此發展出建立、調整、改變情境、預防、創造五種介入策略，最強調環境的影響。\n❌ (A) 人類職能模式雖納入環境，但核心在意志、習慣化與表現能力三個內在次系統。\n❌ (C) 動作控制理論處理神經肌肉系統如何產生與調控動作，環境非其主軸。\n❌ (D) 職能調適理論的焦點在個人面對環境要求時的內在調適歷程與掌控感。\n📚 出處：Ecology of Human Performance（Dunn, Brown & McGuigan, 1994）"
@@ -847,7 +847,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
    "type": "single",
    "q": "下列敘述何者符合 Ruth Humphry 觀察孩童的職能發展所提出的原則？",
    "o": [
-    "經過設計，以提供感覺動作刺激為主的治療活動，可以提供自然生活環境裡的情境（ context）意義",
+    "經過設計，以提供感覺動作刺激為主的治療活動，可以提供自然生活環境裡的情境（context）意義",
     "有特殊需要的孩童與一般孩童有同樣的職能發展里程碑",
     "在一個社交情境裡，與熟悉的人互動是孩童學習職能與發展的重要機制之一",
     "孩童的職能發展奠基於個人體內的自我調節系統"
@@ -861,10 +861,10 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
    "type": "single",
    "q": "有關職能調適理論（Occupational Adaptation Theory）所提出的職能調適過程（occupational adaptation process），下列敘述何者錯誤？",
    "o": [
-    "一個較好的調適過程是一種平衡（ equilibrium，homeostasis） 的狀態",
-    "引用動態系統理論（ dynamic systems theory） 的概念來解釋職能調適過程",
-    "職能調適過程是一個具有高度互動（interactive）、複雜（complex）、自我組織（ self-organizing） 特質的過程",
-    "目標為掌控職能環境（ mastery of occupational environment）"
+    "一個較好的調適過程是一種平衡（equilibrium，homeostasis） 的狀態",
+    "引用動態系統理論（dynamic systems theory） 的概念來解釋職能調適過程",
+    "職能調適過程是一個具有高度互動（interactive）、複雜（complex）、自我組織（self-organizing） 特質的過程",
+    "目標為掌控職能環境（mastery of occupational environment）"
    ],
    "a": 0,
    "exp": "✅ (A) 此敘述錯誤。職能調適被視為動態、持續變動的歷程，個人不斷產生調適反應以因應新的職能挑戰，重點在自我組織與掌控感的提升，而非回到靜態的平衡或恆定狀態。\n❌ (B) 正確：該理論明白援用動態系統理論來說明調適歷程的非線性特質。\n❌ (C) 正確：調適歷程被描述為高度互動、複雜且具自我組織性。\n❌ (D) 正確：理論的終極目標是達成對職能環境的相對掌控（relative mastery）。\n📚 出處：Schkade & Schultz——職能調適歷程與動態系統觀點"
@@ -876,9 +876,9 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
    "q": "關於「關節保護原則」之敘述，下列何者錯誤？",
    "o": [
     "活動執行結束之後，若是疼痛持續超過 2 小時，下次執行相同活動時需要考慮使用輔助設備",
-    "坐到站的過程，宜使用正確的身體機制（ body mechanics） ，雙腳一前一後，身體重量置於後腳，再扶扶手站起",
+    "坐到站的過程，宜使用正確的身體機制（body mechanics），雙腳一前一後，身體重量置於後腳，再扶扶手站起",
     "當操作需要長期抓握的活動時，如拿電話、提袋子和使用剪刀等，每 5 分鐘需要放鬆和牽張手部一次",
-    "避免需要手部尺側偏移（ ulnar deviation） 的日常活動，如轉動鑰匙、轉動螺絲起子和轉動喇叭鎖等"
+    "避免需要手部尺側偏移（ulnar deviation） 的日常活動，如轉動鑰匙、轉動螺絲起子和轉動喇叭鎖等"
    ],
    "a": 1,
    "exp": "✅ (B) 此敘述錯誤。坐到站時應把身體重心前移、重量落在前腳（並藉軀幹前傾帶動），用下肢大肌群站起；若把重量留在後腳，勢必靠雙手撐扶手出力，增加手部小關節負擔，違反關節保護原則。\n❌ (A) 正確：活動後疼痛持續超過兩小時代表負荷過量，下次應減量或改用輔具（pain rule）。\n❌ (C) 正確：長時間持續抓握會增加關節壓力，建議每數分鐘放鬆並牽張手部一次。\n❌ (D) 正確：轉鑰匙、用螺絲起子等造成尺側偏移的力量會加重類風濕關節的變形，應避免或改用加粗握把輔具。\n📚 出處：關節保護原則（joint protection principles）與 pain rule"
@@ -917,10 +917,10 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
    "type": "single",
    "q": "盡可能以大多數人皆能得到快樂為標準，是屬於下列何者倫理的理論主張？",
    "o": [
-    "德行論（ virtue ethics）",
-    "義務論（ deontology）",
-    "效益論（ utilitarianism）",
-    "原則論（ principle-based approach）"
+    "德行論（virtue ethics）",
+    "義務論（deontology）",
+    "效益論（utilitarianism）",
+    "原則論（principle-based approach）"
    ],
    "a": 2,
    "exp": "✅ (C) 效益論（功利主義）以行為結果所產生的整體效益為判準，追求「最大多數人的最大幸福」，資源分配與公共衛生決策常以此為依據。\n❌ (A) 德行論關注的是行為者本身的品格與德行（誠實、仁慈、正義感），而非結果的效益計算。\n❌ (B) 義務論主張行為的對錯取決於是否符合道德義務與規則，即使結果不利也應遵守。\n❌ (D) 原則論以自主、不傷害、行善、正義四大原則權衡個案情境，非單以最大效益為準。\n📚 出處：倫理學理論——效益論（utilitarianism）"
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是倫理委員會（ Ethics Committees） 的重要角色？",
+   "q": "下列何者不是倫理委員會（Ethics Committees） 的重要角色？",
    "o": [
     "諮詢",
     "教育",
@@ -957,12 +957,12 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "依美國職能治療學會（ AOTA） 所使用的專門術語「職能治療從業人員」（ OT practitioner） 一詞是指：",
+   "q": "依美國職能治療學會（AOTA） 所使用的專門術語「職能治療從業人員」（OT practitioner） 一詞是指：",
    "o": [
-    "所有提供職能治療服務的人員，並包括職能治療學生與職能治療佐（ OT aide）",
+    "所有提供職能治療服務的人員，並包括職能治療學生與職能治療佐（OT aide）",
     "所有提供職能治療服務的人員，但並不包括職能治療學生",
-    "經認證可執業的職能治療師或職能治療助理（ OT assistant） ，且未受廢止認證、執業或管控之處分者",
-    "所有提供職能治療服務的人員，但並不包括職能治療學生與職能治療佐（ OT aide）"
+    "經認證可執業的職能治療師或職能治療助理（OT assistant），且未受廢止認證、執業或管控之處分者",
+    "所有提供職能治療服務的人員，但並不包括職能治療學生與職能治療佐（OT aide）"
    ],
    "a": 2,
    "exp": "✅ (C) AOTA 所稱「職能治療從業人員」有嚴格定義：指經認證（certified／licensed）得以執業的職能治療師或職能治療助理，且其認證或執業資格未受停止、撤銷或其他管制處分者。\n❌ (A) 職能治療學生與職能治療佐（aide）皆不具執業資格，不屬 practitioner。\n❌ (B) 只排除學生但仍納入未取得認證者，定義過寬。\n❌ (D) 雖排除學生與 aide，但未載明須具認證資格且未受處分，仍不符正式定義。\n📚 出處：AOTA——occupational therapy practitioner 之定義"
@@ -971,12 +971,12 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "根據皮爾斯（ Pierce） 和佩登（ Peyton） 的說法，下列何種學位著重發展「精良的職業能力而非產生研究或理論」？",
+   "q": "根據皮爾斯（Pierce） 和佩登（Peyton） 的說法，下列何種學位著重發展「精良的職業能力而非產生研究或理論」？",
    "o": [
-    "哲學博士（ PhD）",
-    "職能治療博士（ OTD）",
-    "教育博士（ EdD）",
-    "理學博士（ ScD）"
+    "哲學博士（PhD）",
+    "職能治療博士（OTD）",
+    "教育博士（EdD）",
+    "理學博士（ScD）"
    ],
    "a": 1,
    "exp": "✅ (B) 職能治療博士（OTD）屬臨床（專業）博士學位，課程重心在深化臨床專精、進階實務、領導與服務方案的發展，目標是培養精良的職業實務能力，而非以產出研究與理論為主。\n❌ (A) 哲學博士（PhD）是研究型學位，以訓練獨立研究者與理論建構為核心。\n❌ (C) 教育博士（EdD）著重教育領域的應用與教學領導，非職能治療臨床專精學位。\n❌ (D) 理學博士（ScD）同屬偏研究取向的學位。\n📚 出處：Pierce 與 Peyton——職能治療博士（OTD）與研究型博士之區分"
@@ -1013,12 +1013,12 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "下列那位學者提出連結論（ connectionism）， 涵蓋三條學習定律： 練習率、預備率與效果率？",
+   "q": "下列那位學者提出連結論（connectionism）， 涵蓋三條學習定律： 練習率、預備率與效果率？",
    "o": [
-    "華生（ Watson）",
-    "史金納（ Skinner）",
-    "桑代克（ Thorndike）",
-    "班杜拉（ Bandura）"
+    "華生（Watson）",
+    "史金納（Skinner）",
+    "桑代克（Thorndike）",
+    "班杜拉（Bandura）"
    ],
    "a": 2,
    "exp": "✅ (C) 桑代克（Thorndike）以迷籠實驗提出連結論（嘗試錯誤學習），主張學習是刺激與反應的連結，並歸納出三大學習律：練習律、準備律與效果律。\n❌ (A) 華生是行為主義的創始者，以小艾伯特實驗與古典制約的應用著稱。\n❌ (B) 史金納提出操作制約與增強時制，強調後效強化。\n❌ (D) 班杜拉提出社會學習理論與自我效能，強調觀察學習與替代增強。\n📚 出處：Thorndike 連結論——練習律、準備律、效果律"
@@ -1027,7 +1027,7 @@ window.APP_EXAM_PAPERS['ot-103-1-ot2'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "有關自我效能論（ self-efficacy theory）， 認為個人對自我效能期待的向度，下列何者錯誤？",
+   "q": "有關自我效能論（self-efficacy theory）， 認為個人對自我效能期待的向度，下列何者錯誤？",
    "o": [
     "強度（magnitude）",
     "優勢（strength）",

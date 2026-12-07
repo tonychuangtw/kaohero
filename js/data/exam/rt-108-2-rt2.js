@@ -1087,7 +1087,7 @@ window.APP_EXAM_PAPERS['rt-108-2-rt2'] = {
     "運動達到無氧閾值時，表示能量供給主要為無氧呼吸",
     "利用氣體代謝測定法者亦稱為通氣閾值（ventilatory threshold）",
     "利用血乳酸測定法者亦稱為乳酸閾值（lactate threshold）",
-    "無氧閾值約為最大耗氧量（ O₂ max）的85%"
+    "無氧閾值約為最大耗氧量（O₂ max）的85%"
    ],
    "a": 3,
    "fig": "img/q/108100_313_22_77.webp"

@@ -23,7 +23,7 @@ window.APP_EXAM_PAPERS['soc-115-1-s005'] = {
    "o": [
     "Piaget 認為嬰兒天生有能力，只要在環境提供充分的多樣性和對探索的支持，智力便會系統地逐步發展",
     "Vygotsky 認為兒童天生即有自然發展的能力，但透過成人引導，以學習指導發展，兒童能獲得更好的發展成果",
-    "Bruner 認為兒童的認知發展過程是：先行動模式（enactive mode） 、再圖像模式（iconic mode）、最後為符號模式（symbolic mode）",
+    "Bruner 認為兒童的認知發展過程是：先行動模式（enactive mode）、再圖像模式（iconic mode）、最後為符號模式（symbolic mode）",
     "Piaget, Vygotsky, Bruner 三人皆不關切兒童的語言，會影響到幼兒的讀寫能力等啟蒙教育"
    ],
    "a": 3,

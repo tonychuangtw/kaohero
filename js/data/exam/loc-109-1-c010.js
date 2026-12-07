@@ -640,9 +640,9 @@ window.APP_EXAM_PAPERS['loc-109-1-c010'] = {
    "type": "single",
    "q": "帕波爾與樓斯門（Papell & Rothman）將團體工作模型區分為三大模型，下列何者錯誤？",
    "o": [
-    "互惠模型（reciprocal model ）",
+    "互惠模型（reciprocal model）",
     "治療模型（remedial model）",
-    "互動模型（inter-actionist model ）",
+    "互動模型（inter-actionist model）",
     "社會目標模型（social goals model）"
    ],
    "a": 2,

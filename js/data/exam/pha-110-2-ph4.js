@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['pha-110-2-ph4'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "®有關amiodarone injection（150 mg/3 mL/amp, Cordarone ），下列何者正確？",
+   "q": "®有關amiodarone injection（150 mg/3 mL/amp, Cordarone），下列何者正確？",
    "o": [
     "用NS調配稀釋",
     "用PVC軟袋當容器",

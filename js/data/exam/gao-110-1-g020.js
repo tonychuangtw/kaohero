@@ -149,7 +149,7 @@ window.APP_EXAM_PAPERS['gao-110-1-g020'] = {
    "o": [
     "x∙y < 0",
     "x+y < 0",
-    "x < y （ x , y 分別代表 x 與 y 之絕對值）",
+    "x < y （x , y 分別代表 x 與 y 之絕對值）",
     "x − y < x+y"
    ],
    "a": 0,

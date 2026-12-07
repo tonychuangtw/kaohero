@@ -982,7 +982,7 @@ window.APP_EXAM_PAPERS['rt-102-2-rt4'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "病人使用高頻率振盪通氣（ high frequency oscillatory ventilation）時，當 FiO₂ < 0.7 其動脈血液氣體分析值 PaO₂ = 100 mm Hg、PaCO₂ = 25 mm Hg，應如何調整？",
+   "q": "病人使用高頻率振盪通氣（high frequency oscillatory ventilation）時，當 FiO₂ < 0.7 其動脈血液氣體分析值 PaO₂ = 100 mm Hg、PaCO₂ = 25 mm Hg，應如何調整？",
    "o": [
     "增加吸氣時間，降低氧氣濃度",
     "增加流速，增加吸氣時間",

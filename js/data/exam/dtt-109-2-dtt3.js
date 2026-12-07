@@ -651,7 +651,7 @@ window.APP_EXAM_PAPERS['dtt-109-2-dtt3'] = {
    "q": "製作可撤式局部義齒前，需將診斷用的石膏模型置位於咬合器上，下列敘述何者錯誤？",
    "o": [
     "面弓轉移（facebow transfer）的目的是記錄與轉移上顎牙弓與下顎髁頭的三維關係",
-    "多數面弓所找到的任意式樞紐軸（arbitrary hinge axis） ，90%都與真正樞紐軸（true hinge axis）接近，臨床上可以接受",
+    "多數面弓所找到的任意式樞紐軸（arbitrary hinge axis），90%都與真正樞紐軸（true hinge axis）接近，臨床上可以接受",
     "使用 Hanau 面弓時，以眼眶下切迹作為前方參考點的平面與咬合平面互相平行",
     "需要取患者正中關係紀錄（centric relation record），以進行模型之定位處理"
    ],

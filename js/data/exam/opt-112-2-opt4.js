@@ -117,11 +117,11 @@ window.APP_EXAM_PAPERS['opt-112-2-opt4'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "有關軟式隱形眼鏡的熱消毒（thermal disinfection） ，下列敘述何者錯誤？",
+   "q": "有關軟式隱形眼鏡的熱消毒（thermal disinfection），下列敘述何者錯誤？",
    "o": [
     "可能會縮短隱形眼鏡壽命",
     "使用此消毒方法所造成巨大乳突性結膜炎的機會減少",
-    "廠商現在已經不提供此消毒系統給個人使用（individual use） ，而僅提供用於醫療院所內隱形眼鏡的消毒（in-office disinfection）",
+    "廠商現在已經不提供此消毒系統給個人使用（individual use），而僅提供用於醫療院所內隱形眼鏡的消毒（in-office disinfection）",
     "當短期使用時，熱消毒為最便宜且最有效率的消毒系統"
    ],
    "a": 1,
@@ -246,7 +246,7 @@ window.APP_EXAM_PAPERS['opt-112-2-opt4'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "有關隱形眼鏡引起的眼瞼下垂（contact-lens-induced ptosis） ，下列何者錯誤？",
+   "q": "有關隱形眼鏡引起的眼瞼下垂（contact-lens-induced ptosis），下列何者錯誤？",
    "o": [
     "大約有 10%的 RGP 配戴者會發生",
     "通常在配戴後 4-6 週表現最明顯",

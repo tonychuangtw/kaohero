@@ -707,7 +707,7 @@ window.APP_EXAM_PAPERS['slp-113-2-slp1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "關於嗓音的產出，F0 範圍常常分為三個音域：低音域（pulse register） 、中音域（modal register）和假聲音域（falsetto register），下列何者正確？",
+   "q": "關於嗓音的產出，F0 範圍常常分為三個音域：低音域（pulse register）、中音域（modal register）和假聲音域（falsetto register），下列何者正確？",
    "o": [
     "一般人可以在低音域產出最大音量",
     "假聲音域是最高的音頻範圍，需要由甲杓肌（thyroarytenoid muscle）施加非常大的縱向張力",

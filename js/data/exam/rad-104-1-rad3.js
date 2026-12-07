@@ -472,7 +472,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad3'] = {
     "在相同的解析度下，減短造影時間",
     "在相同的解析度下，增加訊雜比",
     "在相同的造影時間內，提高影像解析度",
-    "降低EPI及HASTE（ NEX single-shot technique）等脈衝波序的假影"
+    "降低EPI及HASTE（NEX single-shot technique）等脈衝波序的假影"
    ],
    "a": 1,
    "exp": "✅ (B) 平行造影減少相位編碼取樣，並利用線圈靈敏度補足定位資訊。同解析度下，加速影像的 SNR 約為完整取樣的 1/(g√R)，通常會下降。\n❌ (A) 少取相位編碼線可在維持解析度時縮短掃描。\n❌ (C) 固定掃描時間時，可將節省的時間用於增加影像矩陣。\n❌ (D) 縮短回波串可減輕 EPI 幾何變形或 HASTE 的模糊。\n📚 出處：MRI 平行造影的加速因子 R、幾何因子 g 與訊雜比",
@@ -1021,7 +1021,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad3'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "下圖為兩造影系統system A與system B的MTF與spatial frequency關係圖， 下列何者敘述正確？",
+   "q": "下圖為兩造影系統system A與system B的MTF與spatial frequency關係圖，下列何者敘述正確？",
    "o": [
     "對於空間解析度而言，system B較system A佳",
     "system B對低頻訊號的反應比system A佳",
@@ -1093,10 +1093,10 @@ window.APP_EXAM_PAPERS['rad-104-1-rad3'] = {
    "type": "single",
    "q": "下列何者的positron range最短？",
    "o": [
-    "11C",
-    "13N",
-    "15O",
-    "18F"
+    "¹¹C",
+    "¹³N",
+    "¹⁵O",
+    "¹⁸F"
    ],
    "a": 3,
    "exp": "✅ (D) 在相同介質中，正子初始能量越低，通常越早減速並與電子互毀。氟-18 的正子端點能量約 0.63 MeV，四者最低，平均射程最短。\n❌ (A) 碳-11 的正子端點能量約 0.96 MeV，高於氟-18。\n❌ (B) 氮-13 約為 1.20 MeV，平均射程比氟-18 長。\n❌ (C) 氧-15 約為 1.73 MeV，四者中平均射程最長。\n📚 出處：PET 正子射程、正子能譜與固有空間解析度"
@@ -1107,9 +1107,9 @@ window.APP_EXAM_PAPERS['rad-104-1-rad3'] = {
    "type": "single",
    "q": "在PET儀器中，最常使用以進行衰減校正（attenuation correction）的正子射出放射核種為：",
    "o": [
-    "235U",
-    "82Rb",
-    "137Cs",
+    "²³⁵U",
+    "⁸²Rb",
+    "¹³⁷Cs",
     "68Ge"
    ],
    "a": 3,

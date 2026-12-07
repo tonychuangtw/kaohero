@@ -1001,8 +1001,8 @@ window.APP_EXAM_PAPERS['rad-111-1-rad3'] = {
    "o": [
     "FORE（Fourier rebinning）",
     "FBP（filtered backprojection）",
-    "MLEM（maximum likelihood expectation maximization ）",
-    "OSEM（ordered subsets expectation maximization ）"
+    "MLEM（maximum likelihood expectation maximization）",
+    "OSEM（ordered subsets expectation maximization）"
    ],
    "a": 0,
    "exp": "✅ (A) FORE 是傅立葉重分箱，將三維斜向投影資料轉成近似的二維弦波圖。輸出仍是投影資料，須再用重建演算法取得切面。\n❌ (B) FBP 對投影濾波後反投影，可直接產生切面影像。\n❌ (C) MLEM 依量測投影反覆更新放射性分布，輸出影像估計值。\n❌ (D) OSEM 將投影分成子集進行迭代，同樣可重建影像。\n📚 出處：PET 的傅立葉重分箱、濾波反投影與迭代重建"

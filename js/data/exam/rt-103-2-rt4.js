@@ -694,7 +694,7 @@ window.APP_EXAM_PAPERS['rt-103-2-rt4'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列有關陽壓通氣與負壓通氣對尿量與抗利尿激素（antidiuretic hormone，ADH）影響的敘述，何者正確？正壓呼吸 負壓呼吸\n①尿量 減少｜增加\n②尿量 增加｜減少\n③ADH 增加｜減少\n④ADH 減少｜增加",
+   "q": "下列有關陽壓通氣與負壓通氣對尿量與抗利尿激素（antidiuretic hormone，ADH）影響的敘述，何者正確？\n項目｜正壓呼吸｜負壓呼吸\n①尿量｜減少｜增加\n②尿量｜增加｜減少\n③ADH｜增加｜減少\n④ADH｜減少｜增加",
    "o": [
     "僅①③",
     "僅①④",

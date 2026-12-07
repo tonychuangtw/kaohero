@@ -412,7 +412,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Phenylephrine於0.1 M NaOH、0.1 M HCl溶液及pH 8.5之緩衝液中，在292 nm之吸光值分別為1.2、0.1及0.2，則phenylephrine之pKa值為何？（ Ai：離子化型吸光度；Au：非離子化型吸光度）",
+   "q": "Phenylephrine於0.1 M NaOH、0.1 M HCl溶液及pH 8.5之緩衝液中，在292 nm之吸光值分別為1.2、0.1及0.2，則phenylephrine之pKa值為何？（Ai：離子化型吸光度；Au：非離子化型吸光度）",
    "o": [
     "7.5",
     "8.5",

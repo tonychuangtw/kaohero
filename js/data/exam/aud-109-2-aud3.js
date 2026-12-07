@@ -174,7 +174,7 @@ window.APP_EXAM_PAPERS['aud-109-2-aud3'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "聽力正常者的短聲誘發耳聲傳射（click evoked OAE） ，其反應振幅最顯著的頻率約在：",
+   "q": "聽力正常者的短聲誘發耳聲傳射（click evoked OAE），其反應振幅最顯著的頻率約在：",
    "o": [
     "250～1000 Hz",
     "1000～3000 Hz",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['aud-109-2-aud3'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "當高通濾波器（high pass filter）的隔斷頻率（cutoff frequency） ，從 1 Hz 增加到 300 Hz，對 ABR 波形會造成什麼影響？",
+   "q": "當高通濾波器（high pass filter）的隔斷頻率（cutoff frequency），從 1 Hz 增加到 300 Hz，對 ABR 波形會造成什麼影響？",
    "o": [
     "第 V 波波幅加大，潛時值延長",
     "第 V 波波幅加大，潛時值縮短",

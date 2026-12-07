@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['den-110-2-dent3'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "下列細胞或組織依牙齒形成時由前至後生成的順序，何者正確？①前造釉細胞（preameloblast） ②造釉母細胞（ameloblast） ③前造牙本質細胞（ preodontoblast） ④造牙本質細胞（odontoblast ） ⑤牙釉質（enamel） ⑥牙本質（dentin）",
+   "q": "下列細胞或組織依牙齒形成時由前至後生成的順序，何者正確？①前造釉細胞（preameloblast） ②造釉母細胞（ameloblast） ③前造牙本質細胞（preodontoblast） ④造牙本質細胞（odontoblast） ⑤牙釉質（enamel） ⑥牙本質（dentin）",
    "o": [
     "①③④⑥②⑤",
     "①②⑤③④⑥",

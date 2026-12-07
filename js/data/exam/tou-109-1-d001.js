@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d001'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列有關 OEA（Overseas Emergency Assistance ）的敘述，何者錯誤？",
+   "q": "下列有關 OEA（Overseas Emergency Assistance）的敘述，何者錯誤？",
    "o": [
     "OEA 興起於歐洲，若在海外遇到緊急狀況時，可尋求協助",
     "旅客名冊應載明之事項應有：旅客生日、護照號碼",

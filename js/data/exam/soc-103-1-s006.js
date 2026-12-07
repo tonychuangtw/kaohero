@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['soc-103-1-s006'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "真實驗 研究設計（true experimental research design ）與準 實驗研 究設計（quasi -experimental research design）兩者最大的區別在於：",
+   "q": "真實驗 研究設計（true experimental research design）與準 實驗研 究設計（quasi -experimental research design）兩者最大的區別在於：",
    "o": [
     "真實驗研究設計較為嚴謹",
     "真實驗研究設計以隨機分配的方式決定實驗組與控制組的參與者",

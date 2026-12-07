@@ -982,7 +982,7 @@ window.APP_EXAM_PAPERS['den-109-2-dent5'] = {
     "肌梭（muscle spindles）",
     "高爾基腱器（Golgi tendon organs）",
     "巴氏小體（Pacinian corpuscles）",
-    "梅克氏小體（ Meckel's corpuscles）"
+    "梅克氏小體（Meckel's corpuscles）"
    ],
    "a": 1,
    "exp": "✅ (B) 高爾基腱器位於肌腱與肌肉交界處，串聯在肌肉的力線上，專門偵測肌肉收縮產生的「張力」，過度時可抑制收縮以保護肌肉。\n❌ (A) 肌梭與肌纖維並聯，偵測的是肌肉「長度」與長度變化速率。\n❌ (C) 巴氏小體位於皮下與關節囊，感受快速的振動與壓力。\n❌ (D) 麥克氏小體（觸覺盤）感受的是持續性輕觸。\n📚 出處：Guyton and Hall Textbook of Medical Physiology，本體感覺章節"

@@ -144,12 +144,12 @@ window.APP_EXAM_PAPERS['rad-105-1-rad6'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-MAG3與下列何種製劑的藥理特性相似？",
+   "q": "⁹⁹ᵐTc-MAG3與下列何種製劑的藥理特性相似？",
    "o": [
-    "99mTc-DMSA",
-    "99mTc-DTPA",
-    "131I-OIH",
-    "99mTc-GH"
+    "⁹⁹ᵐTc-DMSA",
+    "⁹⁹ᵐTc-DTPA",
+    "¹³¹I-OIH",
+    "⁹⁹ᵐTc-GH"
    ],
    "a": 2,
    "exp": "✅ (C) ¹³¹I-OIH 與 ⁹⁹ᵐTc-MAG3 均以近端腎小管分泌為主要清除途徑，可用於動態腎圖。\n❌ (A) DMSA 長時間滯留於腎皮質，適合看皮質形態與缺損。\n❌ (B) DTPA 經腎絲球過濾，適合測量腎絲球過濾率。\n❌ (D) GH 主要經腎絲球過濾，並有部分皮質滯留，與 MAG3 的動力學不同。\n📚 出處：腎臟放射藥物的清除機制與動態腎圖"
@@ -200,7 +200,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad6'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-ECD（ethyl cysteinate dimer）是用來做何種掃描？",
+   "q": "⁹⁹ᵐTc-ECD（ethyl cysteinate dimer）是用來做何種掃描？",
    "o": [
     "肝臟掃描",
     "心臟血流灌注掃描",
@@ -272,10 +272,10 @@ window.APP_EXAM_PAPERS['rad-105-1-rad6'] = {
    "type": "single",
    "q": "下列何種放射核種其放出的β粒子在體內平均射程最短？",
    "o": [
-    "32P",
+    "³²P",
     "⁸⁹Sr",
-    "131I",
-    "90Y"
+    "¹³¹I",
+    "⁹⁰Y"
    ],
    "a": 2,
    "exp": "✅ (C) 在相同組織中，β 粒子的能量愈低，平均射程通常愈短。¹³¹I 的平均 β 能量約 0.19 MeV，為四者最低。\n❌ (A) ³²P 的平均 β 能量約 0.70 MeV，射程較長。\n❌ (B) ⁸⁹Sr 的平均 β 能量約 0.58 MeV，高於 ¹³¹I。\n❌ (D) ⁹⁰Y 的平均 β 能量約 0.93 MeV，為四者最高。\n📚 出處：治療用核種的 β 粒子平均能量與組織射程"
@@ -284,10 +284,10 @@ window.APP_EXAM_PAPERS['rad-105-1-rad6'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "133Xe核種如何製備？",
+   "q": "¹³³Xe核種如何製備？",
    "o": [
     "迴旋加速器製造產物",
-    "核分裂產物分離而得，235U(n,f)133Xe",
+    "核分裂產物分離而得，²³⁵U(n,f)¹³³Xe",
     "孳生器製造",
     "核反應器質子捕獲反應"
    ],
@@ -367,7 +367,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad6'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-TRODAT-1的影像中，下列何者有明顯的攝取？",
+   "q": "⁹⁹ᵐTc-TRODAT-1的影像中，下列何者有明顯的攝取？",
    "o": [
     "小腦（cerebellum）",
     "中腦（midbrain）",
@@ -409,7 +409,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad6'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "201Tl-TlCl心肌灌注斷層檢查時，壓力相（stress）和休息相（rest）均為缺損（defect），稱之為：",
+   "q": "²⁰¹Tl-TlCl心肌灌注斷層檢查時，壓力相（stress）和休息相（rest）均為缺損（defect），稱之為：",
    "o": [
     "正常心肌灌注",
     "可逆性缺損（reversible defect）",
@@ -441,7 +441,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad6'] = {
    "o": [
     "⁹⁹ᵐTc",
     "²⁰¹Tl",
-    "18F",
+    "¹⁸F",
     "⁵¹Cr"
    ],
    "a": 0,
@@ -471,7 +471,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad6'] = {
    "o": [
     "⁶⁷Ga",
     "¹¹¹In",
-    "11C",
+    "¹¹C",
     "²⁰¹Tl"
    ],
    "a": 1,
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['rad-105-1-rad6'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "123I-MIBG不宜用在何種臨床檢測？",
+   "q": "¹²³I-MIBG不宜用在何種臨床檢測？",
    "o": [
     "神經母細胞瘤（neuroblastoma）",
     "腎上腺皮質瘤（adrenal cortical tumor）",
@@ -1097,9 +1097,9 @@ window.APP_EXAM_PAPERS['rad-105-1-rad6'] = {
    "type": "single",
    "q": "下列核種中，何者在人體組織中，其正子射程（positron range）最短？",
    "o": [
-    "18F",
-    "11C",
-    "15O",
+    "¹⁸F",
+    "¹¹C",
+    "¹⁵O",
     "⁸²Rb"
    ],
    "a": 0,
@@ -1125,8 +1125,8 @@ window.APP_EXAM_PAPERS['rad-105-1-rad6'] = {
    "type": "single",
    "q": "下列放射核種中，何者之beta射線最大能量（maximum β⁻ energy）最高？",
    "o": [
-    "131I",
-    "123I",
+    "¹³¹I",
+    "¹²³I",
     "¹⁵³Sm",
     "⁸⁹Sr"
    ],

@@ -217,10 +217,10 @@ window.APP_EXAM_PAPERS['rad-111-2-rad6'] = {
    "type": "single",
    "q": "下列何者非治療用放射核種？",
    "o": [
-    "90Y",
+    "⁹⁰Y",
     "¹⁷⁷Lu",
     "⁸²Rb",
-    "186Re"
+    "¹⁸⁶Re"
    ],
    "a": 2,
    "exp": "✅ (C) ⁸²Rb 半衰期約 75 秒，放出正子，用於 PET 心肌灌注診斷。\n❌ (A) ⁹⁰Y 放出 β⁻ 粒子，標幟微球後可用於肝腫瘤放射栓塞。\n❌ (B) ¹⁷⁷Lu 放出 β⁻ 粒子，可搭配受體或 PSMA 標靶分子治療腫瘤。\n❌ (D) ¹⁸⁶Re 標幟骨親和性化合物後，可用於緩解骨轉移疼痛。\n📚 出處：診斷用正子核種與治療用 β⁻ 核種"
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['rad-111-2-rad6'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-TRODAT-1 臨床用於診斷巴金森氏病（Parkinson's disease），下列敘述何者正確？",
+   "q": "⁹⁹ᵐTc-TRODAT-1 臨床用於診斷巴金森氏病（Parkinson's disease），下列敘述何者正確？",
    "o": [
     "患側之紋狀體（striatum）攝取下降",
     "早期由尾狀核（caudate）開始下降",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['rad-111-2-rad6'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-PYP 經靜脈注射 2 小時後，能被吸附在氫氧基磷灰石結晶上。下圖最可能為何種狀況？",
+   "q": "⁹⁹ᵐTc-PYP 經靜脈注射 2 小時後，能被吸附在氫氧基磷灰石結晶上。下圖最可能為何種狀況？",
    "o": [
     "急性心肌缺血",
     "急性肺缺血",
@@ -356,7 +356,7 @@ window.APP_EXAM_PAPERS['rad-111-2-rad6'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "201Tl-TlCl 心肌灌注斷層檢查最常用的準直儀為：",
+   "q": "²⁰¹Tl-TlCl 心肌灌注斷層檢查最常用的準直儀為：",
    "o": [
     "低能量一般用途",
     "低能量高解析度",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['rad-111-2-rad6'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "有關 99mTc-DTPA 正常的動態腎功能圖（dynamic renogram）敘述，下列何者錯誤？",
+   "q": "有關 ⁹⁹ᵐTc-DTPA 正常的動態腎功能圖（dynamic renogram）敘述，下列何者錯誤？",
    "o": [
     "第①區反映腎臟的血流灌注量",
     "第②區的主要反映腎小管功能與腎皮質攝取藥物狀況，約注射後 10 分鐘達高峰值",
@@ -582,9 +582,9 @@ window.APP_EXAM_PAPERS['rad-111-2-rad6'] = {
    "type": "single",
    "q": "有關副甲狀腺核醫影像檢查的敘述，下列何者正確？",
    "o": [
-    "可使用 99mTc-pertechnetate、123I-MIBG 雙同位素影像相減法造影",
+    "可使用 ⁹⁹ᵐTc-pertechnetate、¹²³I-MIBG 雙同位素影像相減法造影",
     "主要針對副甲狀腺機能亢進患者來檢查副甲狀腺瘤或增生",
-    "可使用 99mTc-pertechnetate 進行雙時相造影檢查",
+    "可使用 ⁹⁹ᵐTc-pertechnetate 進行雙時相造影檢查",
     "適用於高血鉀症的鑑別診斷"
    ],
    "a": 1,
@@ -596,10 +596,10 @@ window.APP_EXAM_PAPERS['rad-111-2-rad6'] = {
    "type": "single",
    "q": "進行甲狀腺造影，下列何者可能會出現甲狀腺擊昏效應（stunning effect）？",
    "o": [
-    "123I-NaI",
-    "124I-NaI",
-    "99mTc-pertechnetate",
-    "131I-NaI"
+    "¹²³I-NaI",
+    "¹²⁴I-NaI",
+    "⁹⁹ᵐTc-pertechnetate",
+    "¹³¹I-NaI"
    ],
    "a": 3,
    "exp": "✅ (D) 診斷用 ¹³¹I 被甲狀腺組織濃集後，其輻射可能降低後續治療劑量的攝取，稱為甲狀腺擊昏效應。\n❌ (A) 診斷用 ¹²³I 的甲狀腺吸收劑量較低，臨床可用來降低此疑慮。\n❌ (B) ¹²⁴I 常用於 PET 與治療前劑量評估，並非臨床經典的致擊昏製劑。\n❌ (C) 過鎝酸根被捕捉後不會有機化，滯留短，常規甲狀腺掃描不以此效應為特徵。\n📚 出處：診斷性放射碘掃描與後續治療攝取。[¹³¹I 擊昏效應研究](https://pubmed.ncbi.nlm.nih.gov/11105814/)"
@@ -622,7 +622,7 @@ window.APP_EXAM_PAPERS['rad-111-2-rad6'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "臨床以 99mTc-MAG3 進行核醫腎臟造影如下圖所示，下列何種狀況最為可能？",
+   "q": "臨床以 ⁹⁹ᵐTc-MAG3 進行核醫腎臟造影如下圖所示，下列何種狀況最為可能？",
    "o": [
     "右側正常集尿系統（normalright collecting system），下端實質部逆流（lower pole reflux）及上端實質部阻塞（upper pole obstruction）",
     "右側雙套集尿系統（duplicated right collecting system），下端實質部逆流（lower pole reflux）及上端實質部阻塞（upper pole obstruction）",
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['rad-111-2-rad6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "病人分別注射 3 mCi 的 201Tl-TlCl 和 5 mCi 的 99mTc-pertechnetate，並使用針孔準直儀分別進行影像擷取，當 201Tl-TlCl 影像減去 99mTc-pertechnetate 影像，剩餘的活度為下列何種組織之影像？",
+   "q": "病人分別注射 3 mCi 的 ²⁰¹Tl-TlCl 和 5 mCi 的 ⁹⁹ᵐTc-pertechnetate，並使用針孔準直儀分別進行影像擷取，當 ²⁰¹Tl-TlCl 影像減去 ⁹⁹ᵐTc-pertechnetate 影像，剩餘的活度為下列何種組織之影像？",
    "o": [
     "甲狀腺",
     "副甲狀腺",
@@ -653,10 +653,10 @@ window.APP_EXAM_PAPERS['rad-111-2-rad6'] = {
    "type": "single",
    "q": "下列何種放射藥物適用於副甲狀腺造影？",
    "o": [
-    "99mTc-pertechnetate",
-    "131I-sodium iodide",
-    "99mTc-sestamibi",
-    "123I-MIBG"
+    "⁹⁹ᵐTc-pertechnetate",
+    "¹³¹I-sodium iodide",
+    "⁹⁹ᵐTc-sestamibi",
+    "¹²³I-MIBG"
    ],
    "a": 2,
    "exp": "✅ (C) Sestamibi 可在富含粒線體的功能亢進副甲狀腺組織聚積，部分病灶在延遲相仍呈熱點。\n❌ (A) 過鎝酸根主要顯示甲狀腺，可作相減法的參考影像。\n❌ (B) 放射碘會被甲狀腺捕捉及有機化，無法專一定位副甲狀腺。\n❌ (D) MIBG 主要顯示具有正腎上腺素攝取機制的組織與腫瘤。\n📚 出處：副甲狀腺 sestamibi 造影的攝取機制"
@@ -668,9 +668,9 @@ window.APP_EXAM_PAPERS['rad-111-2-rad6'] = {
    "q": "有關評估腎臟移植患者的檢查，下列敘述何者錯誤？",
    "o": [
     "腎移植後之病患造影時通常需要改成骨盆腔前位像照法",
-    "99mTc-DTPA 可以評估 renal perfusion phase",
-    "131I-OIH 可以評估 excretory function",
-    "腎移植後之功能較差，99mTc-MAG3 製劑蛋白質結合率強，不適合用來評估腎移植功能"
+    "⁹⁹ᵐTc-DTPA 可以評估 renal perfusion phase",
+    "¹³¹I-OIH 可以評估 excretory function",
+    "腎移植後之功能較差，⁹⁹ᵐTc-MAG3 製劑蛋白質結合率強，不適合用來評估腎移植功能"
    ],
    "a": 3,
    "exp": "✅ (D) MAG3 雖有高度蛋白結合，仍可經近端腎小管有效分泌。移植腎功能下降時，其腎萃取效率較 DTPA 高，適合動態評估。\n❌ (A) 移植腎通常位於髂窩，前位取像可使探頭靠近腎臟。\n❌ (B) DTPA 注射後早期的連續影像可評估移植腎灌注。\n❌ (C) OIH 主要藉腎小管分泌，可評估排泄功能。\n📚 出處：移植腎動態閃爍攝影的體位與示蹤劑選擇"
@@ -679,7 +679,7 @@ window.APP_EXAM_PAPERS['rad-111-2-rad6'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "唾液腺 99mTc-pertechnetate 掃描，在注射後 20～30 分鐘之間要病患口含維生素 C、酸梅或檸檬汁，其目的為何？",
+   "q": "唾液腺 ⁹⁹ᵐTc-pertechnetate 掃描，在注射後 20～30 分鐘之間要病患口含維生素 C、酸梅或檸檬汁，其目的為何？",
    "o": [
     "看唾液腺放射活性是否上升",
     "看放射活性是否由唾液腺分泌出",
@@ -849,9 +849,9 @@ window.APP_EXAM_PAPERS['rad-111-2-rad6'] = {
    "q": "下列何種同位素不適合用在 RIA 標幟上？",
    "o": [
     "³H",
-    "14C",
+    "¹⁴C",
     "⁶⁰Co",
-    "125I"
+    "¹²⁵I"
    ],
    "a": 2,
    "exp": "✅ (C) ⁶⁰Co 放出高能 γ 光子，又不易作為常規抗原分子的標記，並非常用 RIA 標幟核種。\n❌ (A) ³H 可取代有機分子中的氫，適合標幟類固醇等小分子。\n❌ (B) ¹⁴C 可標在有機分子的碳骨架，以液體閃爍計數測量。\n❌ (D) ¹²⁵I 可標幟蛋白質的酪胺酸殘基，是常見的 RIA 核種。\n📚 出處：放射免疫分析標記核種的選擇"

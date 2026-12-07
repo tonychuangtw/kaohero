@@ -130,7 +130,7 @@ window.APP_EXAM_PAPERS['rad-107-1-rad6'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "111In-octreotide造影，主要可偵測下列何種腫瘤？",
+   "q": "¹¹¹In-octreotide造影，主要可偵測下列何種腫瘤？",
    "o": [
     "含多巴胺（dopamine）受體者",
     "含體抑素（somatostatin）受體者",
@@ -174,10 +174,10 @@ window.APP_EXAM_PAPERS['rad-107-1-rad6'] = {
    "type": "single",
    "q": "下列何種碘的同位素會放出主要能量為159 keV的加馬射線，適用於核醫造影檢查？",
    "o": [
-    "131I",
-    "125I",
-    "124I",
-    "123I"
+    "¹³¹I",
+    "¹²⁵I",
+    "¹²⁴I",
+    "¹²³I"
    ],
    "a": 3,
    "exp": "✅ (D) ¹²³I 經電子捕獲衰變，主要加馬光子約 159 keV，適合以加馬攝影機造影。\n❌ (A) ¹³¹I 常用的主要加馬光峰約為 364 keV。\n❌ (B) ¹²⁵I 主要放出約 27～32 keV 的特性 X 光，另有約 35 keV 的加馬光子。\n❌ (C) ¹²⁴I 可作正子造影，PET 偵測的是 511 keV 互毀光子。\n📚 出處：醫用放射碘同位素的衰變與特徵光子能量"
@@ -256,7 +256,7 @@ window.APP_EXAM_PAPERS['rad-107-1-rad6'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-TRODAT-1可特異性地結合在多巴胺轉運體（dopamine transporter）上，而用於巴金森氏病的診斷，在正常人的SPECT影像上99mTc-TRODAT-1不會在下列那一個腦內部位顯影？",
+   "q": "⁹⁹ᵐTc-TRODAT-1可特異性地結合在多巴胺轉運體（dopamine transporter）上，而用於巴金森氏病的診斷，在正常人的SPECT影像上⁹⁹ᵐTc-TRODAT-1不會在下列那一個腦內部位顯影？",
    "o": [
     "後扣帶迴（posterior cingulate gyrus）",
     "尾狀核（caudate nucleus）",
@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['rad-107-1-rad6'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-sestamibi藥物經靜脈注射人體，在60分鐘後造影，約有多少劑量存於心臟？",
+   "q": "⁹⁹ᵐTc-sestamibi藥物經靜脈注射人體，在60分鐘後造影，約有多少劑量存於心臟？",
    "o": [
     "1～2%",
     "3～4%",
@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['rad-107-1-rad6'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-methylene diphosphonate（99mTc-MDP）骨骼造影劑的製備，下列何者錯誤？",
+   "q": "⁹⁹ᵐTc-methylene diphosphonate（⁹⁹ᵐTc-MDP）骨骼造影劑的製備，下列何者錯誤？",
    "o": [
     "⁹⁹ᵐTc由⁹⁹Mo孳生器得來",
     "MDP組套內添加氯化亞錫用來做為氧化劑",
@@ -483,7 +483,7 @@ window.APP_EXAM_PAPERS['rad-107-1-rad6'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "18F-FDOPA是下列何者的類似物？",
+   "q": "¹⁸F-FDOPA是下列何者的類似物？",
    "o": [
     "氨基酸（amino acid）",
     "核苷（nucleoside）",
@@ -626,12 +626,12 @@ window.APP_EXAM_PAPERS['rad-107-1-rad6'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "123I和131I皆為碘放射性同位素，可用於甲狀腺造影，下列敘述何者錯誤？",
+   "q": "¹²³I和¹³¹I皆為碘放射性同位素，可用於甲狀腺造影，下列敘述何者錯誤？",
    "o": [
-    "131I的半衰期比123I長",
-    "123I是由核子反應爐（reactor）生產，131I由迴旋加速器（cyclotron）生產",
-    "123I可射出特性χ射線，131I可射出β及γ輻射",
-    "123I的射出光子能量低於131I"
+    "¹³¹I的半衰期比¹²³I長",
+    "¹²³I是由核子反應爐（reactor）生產，¹³¹I由迴旋加速器（cyclotron）生產",
+    "¹²³I可射出特性χ射線，¹³¹I可射出β及γ輻射",
+    "¹²³I的射出光子能量低於¹³¹I"
    ],
    "a": 1,
    "exp": "✅ (B) 題目將典型生產方式對調。醫用 ¹²³I 通常由加速器生產，¹³¹I 則常由反應器分裂產物或碲的中子照射取得。\n❌ (A) ¹³¹I 的半衰期約 8 天，長於 ¹²³I 的約 13 小時。\n❌ (C) ¹²³I 電子捕獲後可產生特性 X 光，¹³¹I 可放出 β⁻ 粒子與加馬射線。\n❌ (D) 兩者的主要造影光子分別約為 159 與 364 keV，¹²³I 較低。\n📚 出處：醫用放射碘的生產途徑、衰變與光子能量"
@@ -656,7 +656,7 @@ window.APP_EXAM_PAPERS['rad-107-1-rad6'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "111In-pentetreotide（胜肽銦腫瘤注射劑）全身掃描在下列何處器官放射活性積聚最低？",
+   "q": "¹¹¹In-pentetreotide（胜肽銦腫瘤注射劑）全身掃描在下列何處器官放射活性積聚最低？",
    "o": [
     "肝臟",
     "膀胱",
@@ -890,7 +890,7 @@ window.APP_EXAM_PAPERS['rad-107-1-rad6'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "以即時薄層色層分析法（ ITLC-SG, instant thin-layer chromatography silica gel） 分析 ⁹⁹ᵐTc-MDP 如圖，下列何者正確？",
+   "q": "以即時薄層色層分析法（ITLC-SG, instant thin-layer chromatography silica gel） 分析 ⁹⁹ᵐTc-MDP 如圖，下列何者正確？",
    "o": [
     "System A 的溶劑前鋒 （solvent front） 為 ⁹⁹ᵐTc-TcO₄⁻",
     "System A 的起始點 （origin） 只有 ⁹⁹ᵐTc-MDP",
@@ -1076,7 +1076,7 @@ window.APP_EXAM_PAPERS['rad-107-1-rad6'] = {
    "o": [
     "井型計數器校準（well counter calibration）",
     "空白掃描（blank scan）",
-    "部分體積（partial volume ）",
+    "部分體積（partial volume）",
     "標準化（normalization）"
    ],
    "a": 2,
@@ -1131,7 +1131,7 @@ window.APP_EXAM_PAPERS['rad-107-1-rad6'] = {
    "q": "下列何者為執行劑量校正器（dose calibrator）品管作業之標準射源？",
    "o": [
     "¹³⁷Cs",
-    "131I",
+    "¹³¹I",
     "⁹⁹ᵐTc",
     "⁶⁷Ga"
    ],

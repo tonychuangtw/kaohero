@@ -511,10 +511,10 @@ window.APP_EXAM_PAPERS['nur-110-2-nur1'] = {
    "type": "single",
    "q": "下列何者與 Epstein-Barr virus 之感染最有關？",
    "o": [
-    "子宮頸癌（cervical carcinoma ）",
-    "鼻咽癌（nasopharyngeal carcinoma ）",
-    "肝癌（hepatocellular carcinoma ）",
-    "卡波西肉瘤（Kaposi sarcoma ）"
+    "子宮頸癌（cervical carcinoma）",
+    "鼻咽癌（nasopharyngeal carcinoma）",
+    "肝癌（hepatocellular carcinoma）",
+    "卡波西肉瘤（Kaposi sarcoma）"
    ],
    "a": 1,
    "exp": "✅ (B) EB 病毒與鼻咽癌、伯基特氏淋巴瘤及何杰金氏淋巴瘤密切相關。\n❌ (A) 子宮頸癌與人類乳突病毒有關。\n❌ (C) 肝癌與 B、C 型肝炎病毒有關。\n❌ (D) 卡波西肉瘤與人類疱疹病毒第 8 型有關。\n📚 出處：病理學（病毒與腫瘤）"
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['nur-110-2-nur1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "Cabamazepine 主要作用於下列何種離子通道（ion channel） ，而用於 partial seizure 之治療？",
+   "q": "Cabamazepine 主要作用於下列何種離子通道（ion channel），而用於 partial seizure 之治療？",
    "o": [
     "鈣",
     "氯",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['nur-110-2-nur1'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "婦女經期衛生棉條不潔，引起之毒性休克症候群（toxic shock syndrome） ，為下列何種細菌產生之毒素所引起的？",
+   "q": "婦女經期衛生棉條不潔，引起之毒性休克症候群（toxic shock syndrome），為下列何種細菌產生之毒素所引起的？",
    "o": [
     "腦膜炎雙球菌（Neisseriae menigitidis）",
     "金黃色葡萄球菌（Staphylococcus aureus）",

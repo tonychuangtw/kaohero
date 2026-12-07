@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['nur-113-1-nur2'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "病人血壓180/120 mmHg，醫囑「nifedipine（Adalat®）10 mg /cap 1# S.L. STAT」， 下列給藥方式何者正確？",
+   "q": "病人血壓180/120 mmHg，醫囑「nifedipine（Adalat®）10 mg /cap 1# S.L. STAT」，下列給藥方式何者正確？",
    "o": [
     "請病人咬碎後吞服",
     "請病人舌下含服",

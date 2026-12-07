@@ -592,7 +592,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med4'] = {
    "q": "70歲女性，左側耳後有如左圖之腫瘤，數年之久，病理組織切片結果如右圖；下列何者為最適當的診斷？",
    "o": [
     "鱗狀細胞癌（squamous cell carcinoma）",
-    "基底細胞癌（basal cell carcinoma ）",
+    "基底細胞癌（basal cell carcinoma）",
     "惡性黑色素細胞癌（malignant melanoma）",
     "脂漏性角化症（seborrheic keratosis）"
    ],

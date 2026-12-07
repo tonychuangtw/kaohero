@@ -314,7 +314,7 @@ window.APP_EXAM_PAPERS['aud-112-2-aud5'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "聽力師為年長者實施聽覺復健團體治療時，把複雜的行為切割成次行為（subbehaviors） ，此為那一種強化自我效能策略？",
+   "q": "聽力師為年長者實施聽覺復健團體治療時，把複雜的行為切割成次行為（subbehaviors），此為那一種強化自我效能策略？",
    "o": [
     "精熟的經驗（mastery experience）",
     "替代的經驗（vicarious experience）",

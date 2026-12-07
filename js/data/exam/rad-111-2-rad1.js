@@ -1041,7 +1041,7 @@ window.APP_EXAM_PAPERS['rad-111-2-rad1'] = {
    "o": [
     "球蛋白（globin）基因發生缺失（deletion）",
     "染色體11（chromosome 11）發生點突變（point mutation）",
-    "染色體 9 與染色體 22 發生轉位（ t(9;22)）",
+    "染色體 9 與染色體 22 發生轉位（t(9;22)）",
     "自體抗體攻擊紅血球"
    ],
    "a": 0,

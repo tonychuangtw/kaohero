@@ -1130,7 +1130,7 @@ window.APP_EXAM_PAPERS['pt-114-2-pt1'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "下圖為肌肉肌腱單元（musculotendinous unit）的模擬圖，與收縮元件（contractile component）並聯的彈性元件（parallel elastic component ）所模擬的是那些組織？①肌膜（sarcolemma）②肌腱（tendons）③肌外膜（epimysium） ④肌束膜（perimysium）",
+   "q": "下圖為肌肉肌腱單元（musculotendinous unit）的模擬圖，與收縮元件（contractile component）並聯的彈性元件（parallel elastic component）所模擬的是那些組織？①肌膜（sarcolemma）②肌腱（tendons）③肌外膜（epimysium） ④肌束膜（perimysium）",
    "o": [
     "①②③",
     "①③④",

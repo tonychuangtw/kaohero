@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "有關單核球增多性李斯特菌（ Listeria monocytogenes）的敘述，下列何者最不適當？",
+   "q": "有關單核球增多性李斯特菌（Listeria monocytogenes）的敘述，下列何者最不適當？",
    "o": [
     "在巨噬細胞與上皮細胞內可以生長",
     "為熟悉的人畜病原體",
@@ -261,7 +261,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
    "o": [
     "凝固酶陽性",
     "會分泌腸毒素、溶血素和殺白血球毒素等致病因子",
-    "在臨床實驗室無法以常規的鑑定方法和金黃色葡萄球菌（ Staphylococcus aureus）加以區別",
+    "在臨床實驗室無法以常規的鑑定方法和金黃色葡萄球菌（Staphylococcus aureus）加以區別",
     "為環境污染菌，不具有致病性"
    ],
    "a": 3,
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "Modified Thayer-Martin medium（MTM）成分中，下列何者最主要的作用為抑制變形桿菌屬（ Proteus spp.）游走？",
+   "q": "Modified Thayer-Martin medium（MTM）成分中，下列何者最主要的作用為抑制變形桿菌屬（Proteus spp.）游走？",
    "o": [
     "黏菌素（colistin）",
     "萬古黴素（vanconycin）",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "關於耶氏桿菌（ Yersinia spp.）的特性，下列何者最不適當？",
+   "q": "關於耶氏桿菌（Yersinia spp.）的特性，下列何者最不適當？",
    "o": [
     "Y. enterocolitica、Y. pestis 以及Y. pseudotuberculosis 都可以引起人畜共通傳染病",
     "Y. pestis 可以在跳蚤的腸道中繁殖，並且藉由跳蚤的叮咬傳播至老鼠或人類",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列何項試驗最可以區別奇異變形桿菌（ Proteus mirabilis）和霍亂弧菌（Vibrio cholerae）？",
+   "q": "下列何項試驗最可以區別奇異變形桿菌（Proteus mirabilis）和霍亂弧菌（Vibrio cholerae）？",
    "o": [
     "運動性（motility）",
     "鳥胺酸脫羧酶（ornithine decarboxylase）",
@@ -806,7 +806,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "肺炎鏈球菌（ Streptococcus pneumoniae）採用培養液稀釋法測定抗生素藥敏試驗時，接種菌數（CFU/mL）為何？",
+   "q": "肺炎鏈球菌（Streptococcus pneumoniae）採用培養液稀釋法測定抗生素藥敏試驗時，接種菌數（CFU/mL）為何？",
    "o": [
     "5×103",
     "5×105",
@@ -864,7 +864,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
    "type": "single",
    "q": "下列何種病原菌會產生emetic toxin熱穩定毒素？",
    "o": [
-    "金黃色葡萄球菌（ Staphylococcus aureus）",
+    "金黃色葡萄球菌（Staphylococcus aureus）",
     "臘腸梭狀桿菌（Clostridium botulinum）",
     "腸炎弧菌（Vibrio parahaemolyticus）",
     "仙人掌桿菌（Bacillus cereus）"
@@ -878,7 +878,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
    "type": "single",
    "q": "臺灣臨床醫療單位中，血液感染最常被培養出的真菌致病菌為何？",
    "o": [
-    "白色念珠菌（ Candida albicans）",
+    "白色念珠菌（Candida albicans）",
     "新型隱球菌（Cryptococcus neoformans）",
     "麴黴屬（Aspergillus spp.）",
     "莢膜組織肥漿菌（Histoplasma capsulatum）"
@@ -990,7 +990,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "關於新型隱球菌（ Cryptococcus neoformans）致病性的敘述，下列何者最不適當？",
+   "q": "關於新型隱球菌（Cryptococcus neoformans）致病性的敘述，下列何者最不適當？",
    "o": [
     "主要致病物質是莢膜多醣",
     "常會引發腦膜炎",
@@ -1032,7 +1032,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "有關肺炎黴漿菌（ Mycoplasma pneumoniae）與糞腸球菌（Enterococcus faecalis）的比較，下列敘述何者最適當？",
+   "q": "有關肺炎黴漿菌（Mycoplasma pneumoniae）與糞腸球菌（Enterococcus faecalis）的比較，下列敘述何者最適當？",
    "o": [
     "前者沒有細胞壁，後者有細胞壁",
     "前者不能發酵葡萄糖，後者能夠發酵葡萄糖",
@@ -1077,7 +1077,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
    "q": "有關偽膜性腸炎（pseudomembranous colitis）的敘述，下列何者最不適當？",
    "o": [
     "與使用抗生素造成腸道菌群改變有關",
-    "主要由大腸桿菌（ Escherichia coli）引起的",
+    "主要由大腸桿菌（Escherichia coli）引起的",
     "偽膜是由破壞的腺體、黏蛋白和許多嗜中性白血球組成",
     "通常不需要藉由細菌培養來做診斷"
    ],
@@ -1132,7 +1132,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt6'] = {
    "type": "single",
    "q": "有關疾病與病原菌配對，下列何者錯誤？",
    "o": [
-    "陰道炎／陰道加德納菌（ Gardnerella vaginalis）",
+    "陰道炎／陰道加德納菌（Gardnerella vaginalis）",
     "外耳炎／綠膿桿菌（Pseudomonas aeruginosa）",
     "產褥熱／化膿性鏈球菌（Streptococcus pyogenes）",
     "類鼻疽／洋蔥伯克霍爾德氏菌（Burkholderia cepacia）"

@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad2'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "60Co的平均壽命（mean life）為多少年？（已知60Co半衰期為5.26年）",
+   "q": "⁶⁰Co的平均壽命（mean life）為多少年？（已知⁶⁰Co半衰期為5.26年）",
    "o": [
     "3.6",
     "8.4",
@@ -372,9 +372,9 @@ window.APP_EXAM_PAPERS['rad-102-2-rad2'] = {
    "q": "液態閃爍偵檢器（liquid scintillation detectors）常用來量測放射性核種的活度，下列何者不能使用該偵檢器測量？",
    "o": [
     "³H",
-    "14C",
+    "¹⁴C",
     "⁶⁰Co",
-    "131I"
+    "¹³¹I"
    ],
    "void": true,
    "a": 0
@@ -638,7 +638,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "60Co核種之半衰期為5.26年，則其比活度約為多少Ci/g？",
+   "q": "⁶⁰Co核種之半衰期為5.26年，則其比活度約為多少Ci/g？",
    "o": [
     "1133",
     "1725",

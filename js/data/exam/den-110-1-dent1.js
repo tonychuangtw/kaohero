@@ -1133,7 +1133,7 @@ window.APP_EXAM_PAPERS['den-110-1-dent1'] = {
    "type": "single",
    "q": "真核細胞的染色體（chromosome）不含下列何者的基因序列？",
    "o": [
-    "微核糖核酸（miRNA ）",
+    "微核糖核酸（miRNA）",
     "信使核糖核酸3'多腺苷酸尾（mRNA 3'poly(A)-tail）",
     "核糖體核糖核酸（rRNA）",
     "傳遞核糖核酸（tRNA）"

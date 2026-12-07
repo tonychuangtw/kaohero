@@ -188,7 +188,7 @@ window.APP_EXAM_PAPERS['gao-109-1-p016'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "有關需求法則（Law of demand） ，下列何者錯誤？",
+   "q": "有關需求法則（Law of demand），下列何者錯誤？",
    "o": [
     "需求法則是指，在其他條件不變下，價格越高，需求量越少",
     "吉芬財（Giffen goods）是需求法則的例外，價格越低，需求量越小",

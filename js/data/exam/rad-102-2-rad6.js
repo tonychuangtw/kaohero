@@ -33,12 +33,12 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "90Y-microsphere可做為肝腫瘤治療製劑。患者施行90Y-microsphere治療之前，可先使用下列何種造影劑做腫瘤、肺臟及胃腸等器官的劑量評估？",
+   "q": "⁹⁰Y-microsphere可做為肝腫瘤治療製劑。患者施行⁹⁰Y-microsphere治療之前，可先使用下列何種造影劑做腫瘤、肺臟及胃腸等器官的劑量評估？",
    "o": [
-    "99mTc-ECD",
-    "99mTc-MAA",
-    "111In-octreotide",
-    "131I-MIBG"
+    "⁹⁹ᵐTc-ECD",
+    "⁹⁹ᵐTc-MAA",
+    "¹¹¹In-octreotide",
+    "¹³¹I-MIBG"
    ],
    "a": 1,
    "exp": "✅ (B) 從預定治療的肝動脈位置注入 ⁹⁹ᵐTc-MAA，可模擬微球分布，估算腫瘤攝取與肺分流，並檢查胃腸道有無非預期攝取。\n❌ (A) ECD 能通過血腦障壁，主要用於腦灌流造影。\n❌ (C) Octreotide 顯示體抑素受體分布，無法模擬肝動脈微球的去向。\n❌ (D) MIBG 由正腎上腺素轉運系統攝取，主要評估交感神經來源的組織。\n📚 出處：釔-90肝動脈放射栓塞前的 MAA 分布與肺分流評估"
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "131I-MIBG與下列何種物質之化學結構式相似？",
+   "q": "¹³¹I-MIBG與下列何種物質之化學結構式相似？",
    "o": [
     "腎上腺素（epinephrine）",
     "正腎上腺素（norepinephrine）",
@@ -284,7 +284,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-MIBI心肌灌注gated SPECT掃描，可以提供下列心臟診斷資訊，惟何者除外？",
+   "q": "⁹⁹ᵐTc-MIBI心肌灌注gated SPECT掃描，可以提供下列心臟診斷資訊，惟何者除外？",
    "o": [
     "評估左心室射出分率（ejection fraction）",
     "評估左心室壁活動（wall motion）",
@@ -326,7 +326,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "201Tl心肌灌注斷層檢查時，應如何避免心臟上移（upward creep）造成假影（artifact）？",
+   "q": "²⁰¹Tl心肌灌注斷層檢查時，應如何避免心臟上移（upward creep）造成假影（artifact）？",
    "o": [
     "跑運動心電圖前須空腹6小時",
     "跑運動心電圖不要超過10分鐘",
@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "o": [
     "⁶⁷Ga",
     "⁵¹Cr",
-    "11C",
+    "¹¹C",
     "²⁰¹Tl"
    ],
    "a": 1,
@@ -423,7 +423,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-MDP骨骼造影，骨骼相造影一般需在藥劑注射後幾個小時進行，主要原因為何？",
+   "q": "⁹⁹ᵐTc-MDP骨骼造影，骨骼相造影一般需在藥劑注射後幾個小時進行，主要原因為何？",
    "o": [
     "使藥劑由正常骨骼組織清除",
     "使多餘藥劑由血中清除",
@@ -451,7 +451,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "18F-FDG與下列何種物質結構相似？",
+   "q": "¹⁸F-FDG與下列何種物質結構相似？",
    "o": [
     "葡萄糖",
     "蛋白質",
@@ -493,7 +493,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "18F-FDG對下列那一種癌症的診斷率最高？",
+   "q": "¹⁸F-FDG對下列那一種癌症的診斷率最高？",
    "o": [
     "黑色素瘤",
     "肝癌",
@@ -507,7 +507,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "123I或131I-metaiodobenzylguanidine（MIBG）腎上腺造影，該放射藥物在全身代謝與生物分布正常情形下，不會出現在下列何者器官或組織？",
+   "q": "¹²³I或¹³¹I-metaiodobenzylguanidine（MIBG）腎上腺造影，該放射藥物在全身代謝與生物分布正常情形下，不會出現在下列何者器官或組織？",
    "o": [
     "肝臟",
     "心臟",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "q": "對於非何杰金氏淋巴瘤（non-Hodgkin’s lymphoma）於進行⁹⁰Y-ibritumomab tiuxetan（Zevalin）治療前常以下列那一核種替換⁹⁰Y以標幟該抗體進行影像評估？",
    "o": [
     "¹¹¹In",
-    "131I",
+    "¹³¹I",
     "⁶⁷Ga",
     "²⁰¹Tl"
    ],
@@ -1098,10 +1098,10 @@ window.APP_EXAM_PAPERS['rad-102-2-rad6'] = {
    "type": "single",
    "q": "下列正子斷層造影所使用之放射核種中，何者的物理半衰期最短？",
    "o": [
-    "11C",
-    "13N",
-    "15O",
-    "18F"
+    "¹¹C",
+    "¹³N",
+    "¹⁵O",
+    "¹⁸F"
    ],
    "a": 2,
    "exp": "✅ (C) ¹⁵O 的物理半衰期約122秒，也就是約2分鐘，為四種核種中最短者。\n❌ (A) ¹¹C 約20分鐘，約為 ¹⁵O 的10倍。\n❌ (B) ¹³N 約10分鐘，仍長於 ¹⁵O。\n❌ (D) ¹⁸F 約110分鐘，是四者中最長者。\n📚 出處：常用 PET 正子核種的物理半衰期"

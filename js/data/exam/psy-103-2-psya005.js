@@ -272,7 +272,7 @@ window.APP_EXAM_PAPERS['psy-103-2-psya005'] = {
    "o": [
     "接收型語言疾患（receptive language disorder）",
     "表達型語言疾患（expressive language disorder）",
-    "接收與表達混合型疾患（mixed receptive-expressive disorder ）",
+    "接收與表達混合型疾患（mixed receptive-expressive disorder）",
     "口吃（childhood-onset fluency disorder or stuttering）"
    ],
    "a": 3
@@ -495,8 +495,8 @@ window.APP_EXAM_PAPERS['psy-103-2-psya005'] = {
    "q": "有關第一型雙極性疾患（Bipolar I Disorder）的性別研究發現，下列何者錯誤？",
    "o": [
     "罹患此病的女性與男性比率相當",
-    "在第一次發作上，男性較多為重鬱發作（Major Depressive Episode ），而女性則較多為躁狂發作（Manic Episode）",
-    "男性躁狂發作（Manic Episode）的次數相等或多於重鬱發作（Major Depressive Episode ）的次數，女性重鬱發作多於躁狂發作的次數",
+    "在第一次發作上，男性較多為重鬱發作（Major Depressive Episode），而女性則較多為躁狂發作（Manic Episode）",
+    "男性躁狂發作（Manic Episode）的次數相等或多於重鬱發作（Major Depressive Episode）的次數，女性重鬱發作多於躁狂發作的次數",
     "女性比男性更多出現快速週期（Rapid-Cycling）"
    ],
    "a": 1

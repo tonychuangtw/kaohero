@@ -120,7 +120,7 @@ window.APP_EXAM_PAPERS['dtt-109-2-dtt2'] = {
    "q": "關於牙冠外形及對咬接觸的敘述，下列何者正確？",
    "o": [
     "牙冠修復體的萌出部輪廓（emergence profile）做成凸狀（convexity）比較容易清除牙菌斑",
-    "對咬牙咬合接觸為點接觸（point contact） ，比大且平（broad and flat）的接觸，在咀嚼纖維食物時的效率較好",
+    "對咬牙咬合接觸為點接觸（point contact），比大且平（broad and flat）的接觸，在咀嚼纖維食物時的效率較好",
     "安格氏分類 Ⅰ（Angle’s classification I）的對咬，下顎第一大臼齒的近心頰咬頭（mesiobuccal cusp）對咬於上顎第一大臼齒的中心窩（central fossa）",
     "若後牙為牙尖－咬窩模式（cusp-fossa scheme），則為一顆牙對兩顆牙的對咬關係"
    ],

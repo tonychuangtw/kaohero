@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp4'] = {
    "type": "single",
    "q": "關於嗓音障礙指數（VHI）的敘述，下列何者錯誤？",
    "o": [
-    "包含生理性（physical） 、情緒性（emotional）、功能性（functional）三大面向",
+    "包含生理性（physical）、情緒性（emotional）、功能性（functional）三大面向",
     "問卷題組共包括 30 題",
     "每題作答方式由 0 分（從未）至 4 分（總是）",
     "大於 30 分代表患者之心理社會功能可能受到嗓音疾病的潛在影響"

@@ -103,9 +103,9 @@ window.APP_EXAM_PAPERS['rad-104-1-rad6'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列有關11C的敘述，何者錯誤？",
+   "q": "下列有關¹¹C的敘述，何者錯誤？",
    "o": [
-    "11C的半衰期約為20分鐘",
+    "¹¹C的半衰期約為20分鐘",
     "可由14N經(p, n)核反應生成",
     "為迴旋加速器（cyclotron）生產之放射性核種",
     "氮氣可以作為靶物質（target material）"
@@ -218,9 +218,9 @@ window.APP_EXAM_PAPERS['rad-104-1-rad6'] = {
    "q": "下列何種放射核種其放出的β粒子在體內平均射程最長？",
    "o": [
     "33P",
-    "32P",
-    "131I",
-    "186Re"
+    "³²P",
+    "¹³¹I",
+    "¹⁸⁶Re"
    ],
    "a": 1,
    "exp": "✅ (B) 在相同組織內，β 粒子的平均能量越高，平均射程通常越長。³²P 的平均 β 能量約 0.70 MeV，為四者最高。\n❌ (A) ³³P 的平均 β 能量約 0.08 MeV，遠低於 ³²P。\n❌ (C) ¹³¹I 的平均 β 能量約 0.19 MeV，射程較短。\n❌ (D) ¹⁸⁶Re 的平均 β 能量約 0.33 MeV，仍低於 ³²P。\n📚 出處：β 能譜與電子在軟組織中的射程"
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad6'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "123I-metaiodobenzylguanidine（MIBG）一般可用於偵測嗜鉻細胞瘤（pheochromocytoma），該放射製劑注入體內後主要聚積在下列何種器官或組織中？",
+   "q": "¹²³I-metaiodobenzylguanidine（MIBG）一般可用於偵測嗜鉻細胞瘤（pheochromocytoma），該放射製劑注入體內後主要聚積在下列何種器官或組織中？",
    "o": [
     "腎臟",
     "骨骼",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad6'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-NaTcO4靜脈注入體內後不會聚積在下列何種組織？",
+   "q": "⁹⁹ᵐTc-NaTcO4靜脈注入體內後不會聚積在下列何種組織？",
    "o": [
     "thyroid",
     "gastric mucosa",
@@ -287,10 +287,10 @@ window.APP_EXAM_PAPERS['rad-104-1-rad6'] = {
    "type": "single",
    "q": "用於甲狀腺檢查之¹²³I-NaI製備過程中，最可能混有下列何項核種？",
    "o": [
-    "124I，125I",
-    "131I，127I",
+    "¹²⁴I，¹²⁵I",
+    "¹³¹I，127I",
     "127I，129I",
-    "125I，131I"
+    "¹²⁵I，¹³¹I"
    ],
    "a": 0,
    "exp": "✅ (A) 依 ¹²³I 的生產途徑，製品可能含較長壽命的 ¹²⁴I、¹²⁵I，兩者都是需注意的放射核種雜質。\n❌ (B) ¹²⁷I 是穩定碘，這組不符合典型放射核種雜質。\n❌ (C) ¹²⁷I 無放射性，¹²⁹I 也不是此製程典型列管的雜質組合。\n❌ (D) ¹²⁵I 可能混入，但與其並列的典型雜質是 ¹²⁴I。\n📚 出處：[¹²³I 碘化鈉仿單〈放射核種雜質與劑量〉](https://www.medicines.org.uk/emc/product/14812/smpc)"
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad6'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-sestamibi心肌灌注斷層檢查時，肝臟出現活性時，易造成下列何種問題？",
+   "q": "⁹⁹ᵐTc-sestamibi心肌灌注斷層檢查時，肝臟出現活性時，易造成下列何種問題？",
    "o": [
     "缺血性心室擴大（transient ischemia dilatation）",
     "左心室下壁（inferior wall）活性增加",
@@ -466,9 +466,9 @@ window.APP_EXAM_PAPERS['rad-104-1-rad6'] = {
    "type": "single",
    "q": "下列何種放射核種之製藥可以用來治療分化型甲狀腺癌？",
    "o": [
-    "90Y",
-    "131I",
-    "32P",
+    "⁹⁰Y",
+    "¹³¹I",
+    "³²P",
     "⁸⁹Sr"
    ],
    "a": 1,
@@ -492,7 +492,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad6'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "18F-FDG PET對偵測下列何種癌症的敏感度最低？",
+   "q": "¹⁸F-FDG PET對偵測下列何種癌症的敏感度最低？",
    "o": [
     "肺癌",
     "何杰金氏淋巴瘤（Hodgkin’s lymphoma）",
@@ -548,7 +548,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad6'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "111In-DTPA-pentetreotide（胜肽銦腫瘤注射劑）全身掃描可用於檢查部份神經內分泌腫瘤，其原理主要是該放射製劑可被下列何者分子所吸收？",
+   "q": "¹¹¹In-DTPA-pentetreotide（胜肽銦腫瘤注射劑）全身掃描可用於檢查部份神經內分泌腫瘤，其原理主要是該放射製劑可被下列何者分子所吸收？",
    "o": [
     "體抑素受器（somatostatin receptor）",
     "鈉碘共載分子（sodium iodide symporter）",
@@ -1081,7 +1081,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad6'] = {
    "o": [
     "²⁰¹Tl",
     "⁹⁹ᵐTc",
-    "123I",
+    "¹²³I",
     "¹¹¹In"
    ],
    "a": 1,
@@ -1123,7 +1123,7 @@ window.APP_EXAM_PAPERS['rad-104-1-rad6'] = {
    "o": [
     "⁵⁷Co",
     "⁶⁷Ga",
-    "125I",
+    "¹²⁵I",
     "¹³⁷Cs"
    ],
    "a": 0,

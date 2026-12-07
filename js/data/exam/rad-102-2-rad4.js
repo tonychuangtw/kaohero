@@ -527,7 +527,7 @@ window.APP_EXAM_PAPERS['rad-102-2-rad4'] = {
    "type": "single",
    "q": "下列何者最不適合使用非離子性含碘對比劑？",
    "o": [
-    "血清肌酸酐（ creatinine）值為 0.9 mg/dL",
+    "血清肌酸酐（creatinine）值為 0.9 mg/dL",
     "年齡小於 5 歲",
     "多發性骨髓瘤",
     "年齡大於70歲"

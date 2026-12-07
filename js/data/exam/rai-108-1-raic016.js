@@ -486,7 +486,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raic016'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "圖中電晶體 M1 操作在飽和區（saturation region），輸出阻抗 ro =10 kΩ， 轉導值 gm = 10 mA/V。若電阻 R=10 kΩ，下列敘述何者正確？",
+   "q": "圖中電晶體 M1 操作在飽和區（saturation region），輸出阻抗 ro =10 kΩ，轉導值 gm = 10 mA/V。若電阻 R=10 kΩ，下列敘述何者正確？",
    "o": [
     "小信號增益 | vo / vs | = 10",
     "屬共汲極（common drain）放大器",

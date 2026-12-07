@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['soc-113-1-s004'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "社會工作者與個案之間發生情感轉移（transference）或反轉移（countertransference） ，下列敘述何者正確？",
+   "q": "社會工作者與個案之間發生情感轉移（transference）或反轉移（countertransference），下列敘述何者正確？",
    "o": [
     "當個案與社會工作者發生強烈的身體吸引力",
     "社會工作者接受個案的金錢或貴重禮物",

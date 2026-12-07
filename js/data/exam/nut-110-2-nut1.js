@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['nut-110-2-nut1'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "在運動控制的局部階層（local level） ，下列何者不是局部感覺訊息輸入（local afferent inputs）的來源？",
+   "q": "在運動控制的局部階層（local level），下列何者不是局部感覺訊息輸入（local afferent inputs）的來源？",
    "o": [
     "運動神經元（motor neurons）所控制的肌肉",
     "鄰近的肌肉",

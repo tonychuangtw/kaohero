@@ -1049,7 +1049,7 @@ window.APP_EXAM_PAPERS['ot-102-1-ot5'] = {
    "q": "下列何者為最理想的早期療育服務模式？",
    "o": [
     "以個案為中心（client-centered）",
-    "以家庭為中心（family-centered ）",
+    "以家庭為中心（family-centered）",
     "以醫院為中心（hospital-centered）",
     "以社區為中心（community-centered）"
    ],

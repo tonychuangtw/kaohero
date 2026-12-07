@@ -63,9 +63,9 @@ window.APP_EXAM_PAPERS['opt-115-2-opt1'] = {
    "type": "single",
    "q": "關於眼窩骨頭（orbital bone），下列敘述何者錯誤？",
    "o": [
-    "眼窩內壁（medial wall）由上頜骨（maxillary bone）、腭骨（palatine bone）、淚骨（lacrimal bone）和蝶骨​（ sphenoid bone）組成",
+    "眼窩內壁（medial wall）由上頜骨（maxillary bone）、腭骨（palatine bone）、淚骨（lacrimal bone）和蝶骨​（sphenoid bone）組成",
     "眼窩外壁（lateral wall）由蝶骨（sphenoid bone）和顴骨（zygomatic bone）組成",
-    "眼窩頂（roof）由蝶骨（sphenoid bone）和額骨（ frontal bone）組成",
+    "眼窩頂（roof）由蝶骨（sphenoid bone）和額骨（frontal bone）組成",
     "眼窩地板（floor）由顴骨（zygomatic bone）、上頜骨（maxillary bone）和腭骨（palatine bone）組成"
    ],
    "a": 0,
@@ -77,10 +77,10 @@ window.APP_EXAM_PAPERS['opt-115-2-opt1'] = {
    "type": "single",
    "q": "關於眼瞼腺體的敘述，下列何者正確？",
    "o": [
-    "蔡氏腺（glands of Zeis）是頂漿分泌的汗腺​（ apocrine sweat gland）",
+    "蔡氏腺（glands of Zeis）是頂漿分泌的汗腺​（apocrine sweat gland）",
     "Moll氏腺（glands of Moll）是汗腺，分布在下眼瞼比較多",
     "外分泌汗腺（eccrine sweat gland）只分布在下眼瞼",
-    "麥氏腺（meibomian gland）是分布在睫毛毛囊的皮脂腺​（ sebaceous glands）"
+    "麥氏腺（meibomian gland）是分布在睫毛毛囊的皮脂腺​（sebaceous glands）"
    ],
    "a": 1,
    "exp": "✅ (B) Moll 氏腺是睫毛附近的特化頂漿汗腺，上、下眼瞼都有，下眼瞼較多。\n❌ (A) 蔡氏腺是與睫毛毛囊相連的皮脂腺，分泌皮脂。\n❌ (C) 上、下眼瞼的皮膚都可見外分泌汗腺。\n❌ (D) 麥氏腺位於瞼板內，導管開口於瞼緣。開口於睫毛毛囊的皮脂腺是蔡氏腺。\n📚 出處：眼瞼組織學「瞼緣腺體」；[眼眶解剖專章：睫毛周圍腺體](https://doi.org/10.1007/978-3-031-40697-3_3)"

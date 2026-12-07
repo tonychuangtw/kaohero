@@ -755,7 +755,7 @@ window.APP_EXAM_PAPERS['den-108-1-dent3'] = {
     "牙本質鈣化",
     "造牙本質細胞（odontoblasts）的分化",
     "造牙骨質細胞（cementoblasts）的分化",
-    "齒濾泡間質細胞（dental follicle mesenchymal cells ）與牙本質的接觸"
+    "齒濾泡間質細胞（dental follicle mesenchymal cells）與牙本質的接觸"
    ],
    "a": 3,
    "exp": "✅ (D) 赫特維希上皮根鞘斷裂後，齒濾泡的間質細胞才得以穿過裂隙「接觸到新形成的牙根牙本質」，這個接觸是誘導它們分化為造牙骨質細胞的前提。\n❌ (A) 牙本質的鈣化在根鞘退化之前即已進行。\n❌ (B) 造牙本質細胞的分化發生在根鞘退化「之前」（由根鞘誘導）。\n❌ (C) 造牙骨質細胞的分化是在間質細胞接觸牙本質「之後」才發生。\n📚 出處：Ten Cate's Oral Histology，牙骨質形成章節"

@@ -667,7 +667,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot3'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是活動調整（ adaptation） 常用的方法？",
+   "q": "下列何者不是活動調整（adaptation） 常用的方法？",
    "o": [
     "改變環境",
     "使用輔具",
@@ -695,12 +695,12 @@ window.APP_EXAM_PAPERS['ot-102-2-ot3'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "書寫職能治療病歷時，治療目標的敘述需要包含五個要素，依序為：人（actor ）、行為（behavior ）、情境（ condition ）、程度（ degree ）及下列何者？",
+   "q": "書寫職能治療病歷時，治療目標的敘述需要包含五個要素，依序為：人（actor）、行為（behavior）、情境（condition）、程度（degree）及下列何者？",
    "o": [
-    "預期如何執行（ expected strategy ）",
-    "預期執行模式（ expected model ）",
-    "預期何時達成（ expected time frame ）",
-    "預期下一個目標（ expected next goal ）"
+    "預期如何執行（expected strategy）",
+    "預期執行模式（expected model）",
+    "預期何時達成（expected time frame）",
+    "預期下一個目標（expected next goal）"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：目標敘述五要素為人、行為、情境、程度與預期達成時間（time frame），用以界定達成期限。\n❌ (A) 預期如何執行非目標五要素之一。\n❌ (B) 預期執行模式非目標五要素之一。\n❌ (D) 預期下一個目標屬後續規劃，非目標敘述要素。\n📚 出處：職能治療病歷書寫－目標設定五要素（ABC-D-T）"
@@ -725,10 +725,10 @@ window.APP_EXAM_PAPERS['ot-102-2-ot3'] = {
    "type": "single",
    "q": "職能治療專業對病患的介入型態有許多類型，請問：對於中風病患的患側上肢施行一些促進動作恢復技巧（facilitation techniques），是屬於何種類型？",
    "o": [
-    "以職能為基礎的活動（occupation -based activities ）",
-    "有目的的活動（ purposeful activities ）",
-    "預備方法（ preparatory methods ）",
-    "教育程序（education process ）"
+    "以職能為基礎的活動（occupation -based activities）",
+    "有目的的活動（purposeful activities）",
+    "預備方法（preparatory methods）",
+    "教育程序（education process）"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：促進動作恢復技巧是為後續職能活動做準備，屬預備方法（preparatory methods），如促進、抑制、擺位、副木等。\n❌ (A) 以職能為基礎的活動指個案實際執行日常職能，非促進技巧。\n❌ (B) 有目的的活動指具目標性的治療活動，與單純促進技巧不同。\n❌ (D) 教育程序指教導個案與家屬相關知識技巧，非此處所述。\n📚 出處：職能治療介入型態分類（preparatory methods、purposeful activity、occupation-based activity）"
@@ -740,7 +740,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot3'] = {
    "q": "關於使用人體力學（body mechanics）處理家務（homemaking）的敘述，下列何者正確？",
    "o": [
     "在搬運或抬舉物品時，儘可能將物品遠離身體，以增加力臂便於背部肌肉施力",
-    "搬運物品的原則是：拉物（ pulling） 優於推物（ pushing） ，推物又優於提物（ lifting）",
+    "搬運物品的原則是：拉物（pulling） 優於推物（pushing），推物又優於提物（lifting）",
     "在搬運低處物品時，使用背部肌肉會優於腿部肌肉，因為背部肌肉較為長且強壯",
     "搬物時儘可能維持肩部平行於髖部，並儘可能避免產生軀幹扭轉的情形"
    ],
@@ -753,10 +753,10 @@ window.APP_EXAM_PAPERS['ot-102-2-ot3'] = {
    "type": "single",
    "q": "關於步行輔具的描述，下列何者正確？",
    "o": [
-    "步行輔具一般可再細分為柺杖（ crutches） 、助行器（ walkers） 及輪椅（ wheelchair）",
-    "若個案的動態站姿平衡穩定性及肌耐力不佳，會建議個案先行使用「附前輪式助行器（ front-wheeled walker） 」協助步行",
-    "前臂型柺杖（ forearm crutches） 使用上較腋下型柺杖（ axillary crutches） 費力且困難，因此建議活動力高的個案應使用腋下型柺杖協助步行",
-    "具有將身體重量從雙腳分散至使用上肢之原則來協助步行的輔具，僅能建議個案使用前臂型柺杖（ forearm crutches）"
+    "步行輔具一般可再細分為柺杖（crutches）、助行器（walkers） 及輪椅（wheelchair）",
+    "若個案的動態站姿平衡穩定性及肌耐力不佳，會建議個案先行使用「附前輪式助行器（front-wheeled walker） 」協助步行",
+    "前臂型柺杖（forearm crutches） 使用上較腋下型柺杖（axillary crutches） 費力且困難，因此建議活動力高的個案應使用腋下型柺杖協助步行",
+    "具有將身體重量從雙腳分散至使用上肢之原則來協助步行的輔具，僅能建議個案使用前臂型柺杖（forearm crutches）"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：動態站姿平衡與肌耐力不佳者宜用附前輪助行器，可減少需抬舉助行器的費力並提升穩定。\n❌ (A) 輪椅不屬步行輔具，步行輔具為柺杖與助行器。\n❌ (C) 前臂型柺杖較腋下型輕便省力、適合活動力高者，敘述相反。\n❌ (D) 分散上肢承重的輔具不止前臂型柺杖，腋下型柺杖亦有此作用。\n📚 出處：步行輔具（柺杖、助行器）選用原則"
@@ -781,8 +781,8 @@ window.APP_EXAM_PAPERS['ot-102-2-ot3'] = {
    "type": "single",
    "q": "「專業職業復健人員將個案安置於適切的真實工作情境中訓練，使其熟悉工作內容而能順利重返職位」，上述為何種職業復健介入方式？",
    "o": [
-    "工作強化（ work hardening）",
-    "工作適能（ work conditioning）",
+    "工作強化（work hardening）",
+    "工作適能（work conditioning）",
     "職業訓練",
     "現場試做"
    ],
@@ -853,9 +853,9 @@ window.APP_EXAM_PAPERS['ot-102-2-ot3'] = {
    "type": "single",
    "q": "負責視覺主動搜尋空間功能之腦部構造為：",
    "o": [
-    "額葉眼動區（ frontal eye field ）",
-    "下視丘（ hypothalamus ）",
-    "上丘（ superior colliculi ）",
+    "額葉眼動區（frontal eye field）",
+    "下視丘（hypothalamus）",
+    "上丘（superior colliculi）",
     "枕葉"
    ],
    "a": 0,
@@ -867,7 +867,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot3'] = {
    "type": "single",
    "q": "有關手傷後組織修復（tissue healing）的過程敘述，下列何者正確？",
    "o": [
-    "組織修復期程為：發炎期（ inflammation） → 重塑期（ remodeling） → 纖維母細胞期（ fibroplasia） → 成熟期（ maturation）",
+    "組織修復期程為：發炎期（inflammation） → 重塑期（remodeling） → 纖維母細胞期（fibroplasia） → 成熟期（maturation）",
     "纖維母細胞期（fibroplasia）約從受傷後 4 天開始作用，並持續約 2～6 週，此階段患處的張力隨著膠原纖維增加而逐步增加",
     "成熟期（maturation）一般最多約持續 4～6 個月，此階段的膠原纖維數量急速增加，組織之結構重組亦較佳，因此可承受較強的張力",
     "纖維母細胞期（fibroplasia）的組織修復效應強烈，為避免日後黏連（adhesion）情形的發生，建議給予動態型副木及阻力性運動，以破壞疤痕組織的增生"
@@ -879,7 +879,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "手部治療師常會處理肌腱鬆弛術（ tenolysis） 後的個案，下列有關此類手術及術後照顧之敘述，何者正確？",
+   "q": "手部治療師常會處理肌腱鬆弛術（tenolysis） 後的個案，下列有關此類手術及術後照顧之敘述，何者正確？",
    "o": [
     "外科執行此手術的要則，為個案的受傷組織及疤痕組織必須在仍處於未成熟的狀態下方能執行",
     "通常接受此手術術後約 48～72 小時之後，始建議復健活動之進行，以確保縫合組織之完整性",
@@ -893,9 +893,9 @@ window.APP_EXAM_PAPERS['ot-102-2-ot3'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "有關扳機指（ trigger finger）的 敘述及介入，下列何者正確？",
+   "q": "有關扳機指（trigger finger）的 敘述及介入，下列何者正確？",
    "o": [
-    "最常發生位置是手部滑車系統（ pulley system） 中的第一十字滑車（ C1 pulley） 部位",
+    "最常發生位置是手部滑車系統（pulley system） 中的第一十字滑車（C1 pulley） 部位",
     "通常最優先的處置方式是以手術鬆解滑車系統（pulley system）",
     "主要發生原因是屈指肌腱腱鞘炎（tenosynovitis）",
     "針對此疾病可製作副木將掌指關節（metacarpophalangeal joint）固定於一 90 度屈曲姿勢，使肌腱滑動時避免出現扣扳機效應 （triggering effect）"
@@ -910,9 +910,9 @@ window.APP_EXAM_PAPERS['ot-102-2-ot3'] = {
    "q": "針對屈指肌腱受損術後之復健，正確之治療觀念及介入策略為何？",
    "o": [
     "如何減少黏連（adhesion）的形成及避免肌腱修復處的強度被破壞，是治療重要目標，兩者卻也相互衝突",
-    "運用背式副木（ dorsal splint） 將手腕固定於伸展狀態（ 約 30 度） 、掌指關節固定於最大屈曲角度（ 約 70～90 度） ，最能保護肌腱修復處結構的完整性",
-    "目前臨床常用之幾個控制下運動（ controlled mobilization） 技巧，均是以 「 被動伸展（ passive-extension） 、主動屈曲（ active-flexion） 」 為原則",
-    "臨床上對於屈指肌腱受損位置多會以分區（ zone） 之方式描述，手指屈肌部分可分為 7 區，拇指另分出 5 區"
+    "運用背式副木（dorsal splint） 將手腕固定於伸展狀態（ 約 30 度）、掌指關節固定於最大屈曲角度（ 約 70～90 度），最能保護肌腱修復處結構的完整性",
+    "目前臨床常用之幾個控制下運動（controlled mobilization） 技巧，均是以 「 被動伸展（passive-extension）、主動屈曲（active-flexion） 」 為原則",
+    "臨床上對於屈指肌腱受損位置多會以分區（zone） 之方式描述，手指屈肌部分可分為 7 區，拇指另分出 5 區"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：屈指肌腱修復術後，早期活動可減少黏連，但同時可能破壞修復處強度，兩者目標相互衝突，是治療核心考量。\n❌ (B) 保護肌腱修復處常用背式副木將手腕固定於伸展約20～30度、掌指關節屈曲約70～90度，但並非「最大屈曲」且需依修復區調整。\n❌ (C) 控制下運動技巧（如Duran、Kleinert）原則為「主動伸展、被動屈曲」或「被動伸展、主動屈曲」並存，非全部以被動伸展、主動屈曲為原則。\n❌ (D) 手指屈肌一般分為5區（Zone I～V），拇指另分區，並非手指7區、拇指5區。\n📚 出處：手部職能治療學；屈指肌腱修復術後復健原則（肌腱分區與控制下運動）"
@@ -923,10 +923,10 @@ window.APP_EXAM_PAPERS['ot-102-2-ot3'] = {
    "type": "single",
    "q": "一名中風個案的家屬對治療師敘述了下列狀況 ： 個案在早上刷牙時，錯把梳子拿來刷牙，在家屬指正他之後，他又把牙膏拿來梳頭，而且詢問個案牙刷的功用時，個案也無法說明。治療師評估個案的感覺與動作協調度之後，這兩項能力並沒有明顯的缺失。請問此個案的問題應為下列何者？",
    "o": [
-    "渥尼克 失語症 （ Wernicke's aphasia ）",
-    "穿衣失用症 （dressing apraxia ）",
-    "概念性失用症 （conceptual apraxia ）",
-    "構音困難 （dysarthria ）"
+    "渥尼克 失語症 （Wernicke's aphasia）",
+    "穿衣失用症 （dressing apraxia）",
+    "概念性失用症 （conceptual apraxia）",
+    "構音困難 （dysarthria）"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：概念性失用症指個案無法正確選擇或使用物品（如用梳子刷牙、用牙膏梳頭），且無法說明物品功能，感覺與動作協調正常，符合本案。\n❌ (A) 渥尼克失語症主要為語言理解與流暢度障礙，非物品使用錯誤。\n❌ (B) 穿衣失用症為穿衣動作順序或身體空間處理障礙，與本案拿錯物品不同。\n❌ (D) 構音困難為發音肌肉控制問題，導致說話不清，與物品辨識及使用無關。\n📚 出處：神經心理學；失用症分類（概念性失用症）"
@@ -979,7 +979,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot3'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "手部中指頭是屬於那個皮節（ dermatome ）？",
+   "q": "手部中指頭是屬於那個皮節（dermatome）？",
    "o": [
     "C5",
     "C6",
@@ -993,12 +993,12 @@ window.APP_EXAM_PAPERS['ot-102-2-ot3'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "一名中風個案，經評估後其布氏階段 （ Brunnstrom stage ） 為第三階段 ；治療師對其患側上肢進行和緩伸展動作，使其肩關節外旋與外展、手肘伸直、手腕中立、手指張開。請問此治療師使用的治療手法應為下列何者？",
+   "q": "一名中風個案，經評估後其布氏階段 （Brunnstrom stage） 為第三階段 ；治療師對其患側上肢進行和緩伸展動作，使其肩關節外旋與外展、手肘伸直、手腕中立、手指張開。請問此治療師使用的治療手法應為下列何者？",
    "o": [
-    "慢速反轉（ slow reversal ）",
-    "節律性啟動（ rhythmic initiation ）",
-    "放置與維持（ place and hold ）",
-    "反射抑制模式（reflex-inhibiting patterns ）"
+    "慢速反轉（slow reversal）",
+    "節律性啟動（rhythmic initiation）",
+    "放置與維持（place and hold）",
+    "反射抑制模式（reflex-inhibiting patterns）"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：反射抑制模式（RIP）藉由和緩、持續的伸展動作抑制痙攣，如肩外旋外展、手肘伸直、手腕中立、手指張開，用以降低肌肉張力。\n❌ (A) 慢速反轉是利用主動動作在相反方向間轉換，屬張力促進技巧。\n❌ (B) 節律性啟動是反覆被動帶動動作，以啟動動作起始，非抑制痙攣。\n❌ (C) 放置與維持是讓個案將肢體維持在特定位置，屬穩定訓練。\n📚 出處：Brunnstrom神經發展治療；反射抑制模式（RIP）"
@@ -1007,7 +1007,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot3'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "有一慢性阻塞性肺炎（ COPD ）之患者伴隨吞嚥困難（ dysphagia） 的現象，治療師應如何協助其吞嚥？",
+   "q": "有一慢性阻塞性肺炎（COPD）之患者伴隨吞嚥困難（dysphagia） 的現象，治療師應如何協助其吞嚥？",
    "o": [
     "身體往患側傾斜",
     "身體往健側傾斜",
@@ -1023,9 +1023,9 @@ window.APP_EXAM_PAPERS['ot-102-2-ot3'] = {
    "type": "single",
    "q": "關於帕金森氏症症狀對功能影響的敘述，下列何者錯誤？",
    "o": [
-    "翻正（ righting ）與平衡（ equilibrium ）反應的降低造成跌倒機率上升",
-    "血清素的缺乏（ serotonergic deficits ）會導致憂鬱症狀",
-    "自我照顧能力 是影響自覺的生活品質（ self-perceived quality of life ）的關鍵因素",
+    "翻正（righting）與平衡（equilibrium）反應的降低造成跌倒機率上升",
+    "血清素的缺乏（serotonergic deficits）會導致憂鬱症狀",
+    "自我照顧能力 是影響自覺的生活品質（self-perceived quality of life）的關鍵因素",
     "手部震顫比姿勢控制障礙對日常生活功能的執行影響更大"
    ],
    "a": 3,
@@ -1035,7 +1035,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot3'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "關節攣縮（ contracture ），如果以徒手進行持續牽張（ maintained stretching ）方式來增加關節活動度，每次牽張達到最大活動度時，最短應維持多少時間即可達到最佳效果？",
+   "q": "關節攣縮（contracture），如果以徒手進行持續牽張（maintained stretching）方式來增加關節活動度，每次牽張達到最大活動度時，最短應維持多少時間即可達到最佳效果？",
    "o": [
     "10秒",
     "30 秒",
@@ -1107,9 +1107,9 @@ window.APP_EXAM_PAPERS['ot-102-2-ot3'] = {
    "type": "single",
    "q": "關於腦傷病人的預後，下列何者錯誤？",
    "o": [
-    "去大腦皮質僵直（ decorticate rigidity ）的個案預後較去大腦僵直（ decerebrate rigidity ）的個案差",
+    "去大腦皮質僵直（decorticate rigidity）的個案預後較去大腦僵直（decerebrate rigidity）的個案差",
     "初始的 Glasgow Coma Scale 得分低於 8 分且持續超過 6 小時屬於嚴重腦傷，預後較差",
-    "創傷後失憶（ post-traumatic amnesia ）超過 7 天，預後較差",
+    "創傷後失憶（post-traumatic amnesia）超過 7 天，預後較差",
     "年齡大於 60 歲的病人預後較差"
    ],
    "a": 0,
@@ -1121,8 +1121,8 @@ window.APP_EXAM_PAPERS['ot-102-2-ot3'] = {
    "type": "single",
    "q": "下列關於腦傷病人的評估何者錯誤？",
    "o": [
-    "可使用Lowenstein Occupational Therapy Cognitive Assessment 評估知覺能力（ perceptual function ）",
-    "有酒癮病史的腦傷病人需評估休閒模式（ leisure patterns ）",
+    "可使用Lowenstein Occupational Therapy Cognitive Assessment 評估知覺能力（perceptual function）",
+    "有酒癮病史的腦傷病人需評估休閒模式（leisure patterns）",
     "有必要了解腦傷病人受傷前的人格",
     "評估視力相關能力前須先做知覺評估"
    ],
@@ -1133,7 +1133,7 @@ window.APP_EXAM_PAPERS['ot-102-2-ot3'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "國際防癌聯盟（ International Union Against Cancer） 所採用 癌症的分期系統， 依疾病的侵犯程度大致分為第一期至第四期，下列相關的敘述何者正確？",
+   "q": "國際防癌聯盟（International Union Against Cancer） 所採用 癌症的分期系統， 依疾病的侵犯程度大致分為第一期至第四期，下列相關的敘述何者正確？",
    "o": [
     "腫瘤僅限一處未擴散，且小於5公分 是第一期",
     "腫瘤除了擴散到鄰近淋巴結，還波及附近器官或組織通常是第二期",

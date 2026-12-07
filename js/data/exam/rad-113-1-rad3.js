@@ -849,10 +849,10 @@ window.APP_EXAM_PAPERS['rad-113-1-rad3'] = {
    "type": "single",
    "q": "血管內放射治療不適合使用下列何種同位素？",
    "o": [
-    "192Ir",
-    "125I",
-    "103Pd",
-    "137Cs"
+    "¹⁹²Ir",
+    "¹²⁵I",
+    "¹⁰³Pd",
+    "¹³⁷Cs"
    ],
    "a": 3,
    "exp": "✅ (D) 銫-137主要用於傳統腔內近接治療。其約662 keV光子穿透力高，作為局限照射薄層血管壁的小型血管內射源較不合適。\n❌ (A) 銥-192可製成細小密封射源，曾用於血管內暫時照射。\n❌ (B) 碘-125放出低能光子，曾用於血管內照射研究。\n❌ (C) 鈀-103也屬低能光子射源，曾被評估用於血管內治療。\n📚 出處：[AAPM TG-60：血管內近接治療的候選射源](https://www.academia.edu/3684892/Intravascular_brachytherapy_physics_Report_of_the_AAPM_Radiation_Therapy_Committee_Task_Group_No_60)"

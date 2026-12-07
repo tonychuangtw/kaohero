@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt6'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "4-methylumbelliferyl caprilate test 是用以檢測沙門氏菌（ Salmonella spp.）之何種酵素？",
+   "q": "4-methylumbelliferyl caprilate test 是用以檢測沙門氏菌（Salmonella spp.）之何種酵素？",
    "o": [
     "Umbelliferase",
     "C8 esterase",
@@ -469,7 +469,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt6'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列何者非一般沙門氏菌（ Salmonella）血清型分類（Serotyping）之抗原？",
+   "q": "下列何者非一般沙門氏菌（Salmonella）血清型分類（Serotyping）之抗原？",
    "o": [
     "Teichoic acid",
     "Lipopolysaccharide",
@@ -793,7 +793,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt6'] = {
    "type": "single",
    "q": "下列何種疾病最不可能經由飛沫傳播（droplet transmission）？",
    "o": [
-    "黴漿菌性肺炎（ Mycoplasma pneumoniae）",
+    "黴漿菌性肺炎（Mycoplasma pneumoniae）",
     "Clostridium difficile感染",
     "百日咳（Pertussis）",
     "白喉（Diphtheria）"
@@ -973,7 +973,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt6'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列何種方法較能觀察到麴菌屬（ Aspergillus spp.）原始的分生孢子之生長及排列形態？",
+   "q": "下列何種方法較能觀察到麴菌屬（Aspergillus spp.）原始的分生孢子之生長及排列形態？",
    "o": [
     "膠帶法（tape method）",
     "扯裂法（tease mount）",
@@ -1063,7 +1063,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt6'] = {
     "大腸桿菌（Escherichia coli）",
     "莢膜組織孢漿菌（Histoplasma capsulatum）",
     "金黃色葡萄球菌（Staphylococcus aureus）",
-    "創傷弧菌（ Vibrio vulnificus）"
+    "創傷弧菌（Vibrio vulnificus）"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：Escherichia coli 全身性感染（如泌尿道、腹腔、血流感染）通常不伴隨特異皮膚病變，較少造成 cutaneous lesions。\n❌ (B) Histoplasma capsulatum 播散性感染可出現皮膚黏膜潰瘍、皮疹等病變。\n❌ (C) Staphylococcus aureus 菌血症常引起皮膚膿瘍、蜂窩性組織炎等轉移性病灶。\n❌ (D) Vibrio vulnificus 感染典型表現為嚴重的皮膚壞死、水泡與出血性大皰。\n📚 出處：臨床微生物學「全身性感染與皮膚表現」；Sherris Medical Microbiology, Systemic Infections 章節。"

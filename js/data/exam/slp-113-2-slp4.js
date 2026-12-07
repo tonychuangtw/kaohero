@@ -106,7 +106,7 @@ window.APP_EXAM_PAPERS['slp-113-2-slp4'] = {
    "q": "有關性別焦慮（gender dysphonia），對於嗓音的影響，下列敘述何者錯誤？",
    "o": [
     "這些個人可藉由諮商、荷爾蒙治療、行為治療或者發聲手術，去改變及促進發聲",
-    "是描述個人由於生理性別和性別認同不匹配（mismatch） ，而可能產生的不安",
+    "是描述個人由於生理性別和性別認同不匹配（mismatch），而可能產生的不安",
     "這些個人多數具有嗓音障礙，需要進行手術（phonosurgery）去改變及促進發聲",
     "聲音治療的目標是，將音高修正至可接受或所需範圍，同時穩定音質及耐受力"
    ],
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['slp-113-2-slp4'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "當個案有嘎聲（glottal fry）時，下列關於症狀式嗓音治療中的輔助技術（facilitating techniques） ，何者最為合適？",
+   "q": "當個案有嘎聲（glottal fry）時，下列關於症狀式嗓音治療中的輔助技術（facilitating techniques），何者最為合適？",
    "o": [
     "推提發聲法（pushing approach）",
     "建立新的音高（establishing new pitch）",

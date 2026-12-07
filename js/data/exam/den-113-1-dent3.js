@@ -810,7 +810,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent3'] = {
    "type": "single",
    "q": "當牙齒生物膜（dental biofilm）形成過程中，結合到後天性薄膜（acquired pellicle）的主要是那類細菌？",
    "o": [
-    "葡萄球菌屬（ Staphylococcus）",
+    "葡萄球菌屬（Staphylococcus）",
     "奈瑟氏球菌屬（Neisseria）",
     "鏈球菌屬（Streptococcus）",
     "普雷沃氏菌屬（Prevotella）"

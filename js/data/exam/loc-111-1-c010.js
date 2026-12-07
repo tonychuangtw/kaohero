@@ -65,7 +65,7 @@ window.APP_EXAM_PAPERS['loc-111-1-c010'] = {
    "o": [
     "明確（specific）：所規劃目標有特定明確目的、角色、任務",
     "可測量（measurable）：目標指標具體可測量",
-    "實際可行（realistic） ：社會工作規劃強調務實可行",
+    "實際可行（realistic）：社會工作規劃強調務實可行",
     "可轉換（transferable）：必要時計畫可做調整轉換"
    ],
    "a": 3,

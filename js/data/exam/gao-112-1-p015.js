@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['gao-112-1-p015'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "當企業以發行債券籌措長期資金時，為吸引投資人或增加資金彈性，可於公司債中嵌入其他衍生性工具合併發行複合工具（compound instrument）或混合工具（hybrid instrument） 。下列那幾項符合IFRS定義之複合工具？①可買回公司債（callable bond） ②可賣回公司債（puttable bond） ③可轉換公司債（convertible bond），轉換時可轉換為5,000股 ④可轉換公司債（convertible bond），轉換時可轉換為價值$5,000,000之普通股 ⑤附認股證公司債（bond with warrants）",
+   "q": "當企業以發行債券籌措長期資金時，為吸引投資人或增加資金彈性，可於公司債中嵌入其他衍生性工具合併發行複合工具（compound instrument）或混合工具（hybrid instrument）。下列那幾項符合IFRS定義之複合工具？①可買回公司債（callable bond） ②可賣回公司債（puttable bond） ③可轉換公司債（convertible bond），轉換時可轉換為5,000股 ④可轉換公司債（convertible bond），轉換時可轉換為價值$5,000,000之普通股 ⑤附認股證公司債（bond with warrants）",
    "o": [
     "①②④⑤",
     "①②③⑤",

@@ -264,7 +264,7 @@ window.APP_EXAM_PAPERS['gao-103-1-g020'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "離散隨機變數 X 與 Y 之結合機率質量函數（ joint probability mass function ）為：⎧ c ( x 2 + y ) , if ( x , y) = (1 , 1 ), ( 1 , 2 ), ( 2 , 1 ) ⎫p X ,Y ( x , y ) = ⎨ ⎬ ，試問下列何者正確？",
+   "q": "離散隨機變數 X 與 Y 之結合機率質量函數（joint probability mass function）為：⎧ c ( x 2 + y ) , if ( x , y) = (1 , 1 ), ( 1 , 2 ), ( 2 , 1 ) ⎫p X ,Y ( x , y ) = ⎨ ⎬ ，試問下列何者正確？",
    "o": [
     "",
     "",

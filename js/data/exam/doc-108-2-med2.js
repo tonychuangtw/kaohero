@@ -49,7 +49,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "type": "single",
    "q": "關於分枝桿菌（Mycobacteria）之敘述，下列何者正確？",
    "o": [
-    "堪薩斯分枝桿菌（Mycobacterium kansasii ）為非致病之正常菌叢",
+    "堪薩斯分枝桿菌（Mycobacterium kansasii）為非致病之正常菌叢",
     "鳥型分枝桿菌（Mycobacterium avium）常見於感染愛滋病病人",
     "海洋分枝桿菌（Mycobacterium marinum）不會造成人類感染",
     "牛型分枝桿菌（Mycobacterium bovis）非人類致病菌"

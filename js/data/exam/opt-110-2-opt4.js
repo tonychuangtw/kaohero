@@ -64,7 +64,7 @@ window.APP_EXAM_PAPERS['opt-110-2-opt4'] = {
    "o": [
     "水膠隨著含水量的增加，透鏡強度和抗沉積物能力降低，並且透氧性隨著含水量的增加而減少",
     "根據 Harvitt and Bonanno（1999）的研究，關於過夜配戴型角膜塑型鏡片，為避免整層角膜水腫 DK/L 最少需 85",
-    "老一代矽水膠鏡片，雖然透氧性非常高，但具有較大的彈性模量（modulus of elasticity） ，導致淺表上皮角膜弓狀病變（superficial epithelial arcuate lesions, SEALs），粘蛋白球（musin）沉積物和隱形眼鏡乳突狀結膜炎（contact-lens-induced papillary conjunctivitis, CLPC）的發生率更高",
+    "老一代矽水膠鏡片，雖然透氧性非常高，但具有較大的彈性模量（modulus of elasticity），導致淺表上皮角膜弓狀病變（superficial epithelial arcuate lesions, SEALs），粘蛋白球（musin）沉積物和隱形眼鏡乳突狀結膜炎（contact-lens-induced papillary conjunctivitis, CLPC）的發生率更高",
     "較新的矽水膠與早期的矽水膠相比，它們具有較低的含水量，較高的模數並且不需要進行表面處理"
    ],
    "a": 2,
@@ -158,7 +158,7 @@ window.APP_EXAM_PAPERS['opt-110-2-opt4'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "患者眼角膜參數為 HVID＝11.5 mm、角膜 K 值 7.95 mm@170/7.85 mm@080，驗光處方屈光度（power）＝-3.00 D，給患者試戴未知基弧（BC）的硬式透氣隱形眼鏡（RGP） ，試片已知其餘參數為直徑（OAD）＝9.40 mm、屈光度＝-3.00 D，戴鏡驗光（over-refraction）檢查須再加+1.00 DS 才可看清視力表20/20 的視力，則試片的基弧最接近下列何者？",
+   "q": "患者眼角膜參數為 HVID＝11.5 mm、角膜 K 值 7.95 mm@170/7.85 mm@080，驗光處方屈光度（power）＝-3.00 D，給患者試戴未知基弧（BC）的硬式透氣隱形眼鏡（RGP），試片已知其餘參數為直徑（OAD）＝9.40 mm、屈光度＝-3.00 D，戴鏡驗光（over-refraction）檢查須再加+1.00 DS 才可看清視力表20/20 的視力，則試片的基弧最接近下列何者？",
    "o": [
     "8.15 mm",
     "7.95 mm",
@@ -244,8 +244,8 @@ window.APP_EXAM_PAPERS['opt-110-2-opt4'] = {
    "q": "有關角膜地圖儀，下列敘述何者錯誤？",
    "o": [
     "以 Placido disc 成像的系統，是藉由角膜淚液層的反射映像，來測量角膜前表面的地圖",
-    "以裂隙掃描（slit-scanning）成像的系統，屬於反射映像地形圖（reflection topography） ，從角膜橫斷面的資訊，可觀察角膜前後表面的輪廓",
-    "Scheimpflug 成像系統的設計，屬於投射式地形圖（projection topography） ，可擷取從角膜前表面到後表面的影像",
+    "以裂隙掃描（slit-scanning）成像的系統，屬於反射映像地形圖（reflection topography），從角膜橫斷面的資訊，可觀察角膜前後表面的輪廓",
+    "Scheimpflug 成像系統的設計，屬於投射式地形圖（projection topography），可擷取從角膜前表面到後表面的影像",
     "結合 Placido disc 與裂隙掃描系統的角膜地圖儀，可算出角膜弧度、角膜厚度及高度"
    ],
    "a": 1,
@@ -337,7 +337,7 @@ window.APP_EXAM_PAPERS['opt-110-2-opt4'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "有關配戴硬式隱形眼鏡所引起之血管化眼輪部角膜炎（vascularized limbal keratitis） ，下列敘述何者正確？",
+   "q": "有關配戴硬式隱形眼鏡所引起之血管化眼輪部角膜炎（vascularized limbal keratitis），下列敘述何者正確？",
    "o": [
     "可用延長配戴型（extended wear）硬式隱形眼鏡改善症狀",
     "好發於 3 點 9 點眼輪部",

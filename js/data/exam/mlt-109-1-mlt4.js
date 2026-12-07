@@ -204,9 +204,9 @@ window.APP_EXAM_PAPERS['mlt-109-1-mlt4'] = {
    "q": "下列何種同位素可以用於混合淋巴球反應（mixed lymphocyte reaction）中偵測活化細胞的DNA合成？",
    "o": [
     "³H",
-    "32P",
+    "³²P",
     "35S",
-    "125I"
+    "¹²⁵I"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：混合淋巴球反應中，以 3H-thymidine 標記新合成的 DNA，測量活化 T 細胞增殖時掺入的放射活性，是評估 MLR 的經典方法。\n❌ (B) 32P 雖為核酸標記常用同位素，但 MLR 增殖試驗標準做法為 3H-thymidine。\n❌ (C) 35S 主要用於標記蛋白質（如 methionine），不用於測 DNA 合成。\n❌ (D) 125I 用於蛋白質碘化標記或 RIA，不用於 DNA 合成偵測。\n📚 出處：移植免疫學混合淋巴球反應（MLR）技術；Abbas 免疫學 T 細胞增殖試驗章節。"

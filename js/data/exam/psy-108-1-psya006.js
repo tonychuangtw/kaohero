@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['psy-108-1-psya006'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "從神經生物學（neurobiology）的角度來探討飲食障礙症（eating disorders） ，下列何者正確？",
+   "q": "從神經生物學（neurobiology）的角度來探討飲食障礙症（eating disorders），下列何者正確？",
    "o": [
     "杏仁核（amygdala）是調節飢餓與飲食的中樞",
     "內生性類鴉片（endogenous opioids）可抑制食慾",

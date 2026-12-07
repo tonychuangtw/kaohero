@@ -261,7 +261,7 @@ window.APP_EXAM_PAPERS['doc-103-2-med6'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "當病患有先天性粒線體變異（如 12S rRNA 突變）時，特別會增加下列那種藥物引起藥物耳毒性（ ototoxicity）之機會？",
+   "q": "當病患有先天性粒線體變異（如 12S rRNA 突變）時，特別會增加下列那種藥物引起藥物耳毒性（ototoxicity）之機會？",
    "o": [
     "奎寧（quinine）",
     "鉑金類抗癌藥物（cisplatin 等）",

@@ -496,7 +496,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph2'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為滯留體積VR（retention volume）之計算公式？（ Vs：管柱內靜止相實質體積，VM：管柱內空隙體積，K：分析物在靜止相／移動相之分配係數）",
+   "q": "下列何者為滯留體積VR（retention volume）之計算公式？（Vs：管柱內靜止相實質體積，VM：管柱內空隙體積，K：分析物在靜止相／移動相之分配係數）",
    "o": [
     "VR = VM + Vs",
     "VR = VM + K Vs",

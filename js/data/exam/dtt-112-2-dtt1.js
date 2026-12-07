@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['dtt-112-2-dtt1'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下顎邊緣運動形成的哥德式弧形（Gothic arch） ，是從那一個角度觀察到的軌跡？",
+   "q": "下顎邊緣運動形成的哥德式弧形（Gothic arch），是從那一個角度觀察到的軌跡？",
    "o": [
     "矢狀面",
     "額狀面",

@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['nur-111-2-nur2'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "焦點紀錄法中 D.A.R.T.（Data, Action, Response, Teaching） ，不包含護理過程的那個部分？",
+   "q": "焦點紀錄法中 D.A.R.T.（Data, Action, Response, Teaching），不包含護理過程的那個部分？",
    "o": [
     "護理評估",
     "護理目標",
@@ -568,7 +568,7 @@ window.APP_EXAM_PAPERS['nur-111-2-nur2'] = {
    "q": "關於常見脈律不整類型的敘述，下列何者錯誤？",
    "o": [
     "二重脈（bigeminal pulse）：脈動出現每二次正常脈之後，緊跟著一次不成熟脈動",
-    "間歇脈（intermittent pulse） ：脈搏間隔時間長短不一，跳幾下會停一下，無一定節律",
+    "間歇脈（intermittent pulse）：脈搏間隔時間長短不一，跳幾下會停一下，無一定節律",
     "跑脈（running pulse）：脈律細、不規則而快，150 次／分鐘以上，有時會快到無法測量",
     "脈搏短絀（pulse deficit）：心尖脈和橈動脈的跳動不一致，常見於心房纖維顫動"
    ],

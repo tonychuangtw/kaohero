@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['pt-105-2-pt1'] = {
    "type": "single",
    "q": "下列那一構造是由下腸繫膜動脈（inferior mesenteric artery）所供應？",
    "o": [
-    "十二指腸（duodenum ）",
+    "十二指腸（duodenum）",
     "空腸（jejunum）",
     "升結腸（ascending colon）",
     "降結腸（descending colon）"

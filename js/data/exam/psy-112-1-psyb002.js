@@ -80,7 +80,7 @@ window.APP_EXAM_PAPERS['psy-112-1-psyb002'] = {
     "真我（true self）與假我（false self）",
     "貧弱自體（depleted self）與全能自體（omnipotent self）",
     "理想化自體（idealized self）與現實自體（actual self）",
-    "自大自體（grandious self）與理想的父母形象（ idealized parental image）"
+    "自大自體（grandious self）與理想的父母形象（idealized parental image）"
    ],
    "a": 3,
    "exp": "✅ (D) 寇哈特認為核心自體有兩極：一極是自大（誇大）自體，經由鏡映發展為抱負；另一極是理想化的父母形象，經內化發展為理想與價值，兩極之間以才能技巧相連。\n❌ (A) 真我與假我是溫尼考特（Winnicott）的概念，說明嬰兒因順應環境而發展出假我。\n❌ (B) 貧弱自體是描述自體缺乏活力的受損狀態，全能感則與誇大有關，兩者並非雙極自體的組成。\n❌ (C) 理想化自體與現實自體的對比較接近荷妮（Horney）的理論，用來說明神經質衝突。\n📚 出處：Kohut 自體心理學，雙極自體（bipolar self）與自體客體"

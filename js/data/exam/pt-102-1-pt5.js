@@ -330,9 +330,9 @@ window.APP_EXAM_PAPERS['pt-102-1-pt5'] = {
    "q": "下列何種腰痛問題的發展最可能是瞬間的？",
    "o": [
     "椎關節病變（spondylosis）",
-    "小面關節卡住（ joint locking）",
-    "脊椎狹窄（ spinal stenosis）",
-    "系統性問題衍生之轉移痛（ referred pain）"
+    "小面關節卡住（joint locking）",
+    "脊椎狹窄（spinal stenosis）",
+    "系統性問題衍生之轉移痛（referred pain）"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：小面關節卡住（joint locking）為機械性問題，常在一個突然的動作（如轉身、彎腰）後瞬間發生，表現為突發的劇痛與活動受限，屬急性發作。\n❌ (A) 椎關節病變（spondylosis）為退化性變化，病程緩慢漸進。\n❌ (C) 脊椎狹窄（spinal stenosis）為慢性退化造成，症狀多漸進出現。\n❌ (D) 系統性問題之轉移痛通常隨內科疾病病程演變，非瞬間發生。\n📚 出處：骨科物理治療學「下背痛之鑑別診斷」；小面關節卡住屬急性機械性疼痛。"

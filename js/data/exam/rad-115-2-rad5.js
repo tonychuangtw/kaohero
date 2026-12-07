@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['rad-115-2-rad5'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "90Y微球體適合下列那個器官的原發或次發性腫瘤的血管內栓塞性治療？",
+   "q": "⁹⁰Y微球體適合下列那個器官的原發或次發性腫瘤的血管內栓塞性治療？",
    "o": [
     "肺臟",
     "肝臟",
@@ -217,7 +217,7 @@ window.APP_EXAM_PAPERS['rad-115-2-rad5'] = {
    "type": "single",
    "q": "關於攝護腺腫瘤永久性插種的敘述，下列何者正確？",
    "o": [
-    "以 192Ir作為射源",
+    "以 ¹⁹²Ir作為射源",
     "不需要脊髓麻醉（spinal anesthesia）",
     "利用經直腸超音波（transrectal ultrasound）導引射源插種位置",
     "須利用MRI確認最終的插種位置"

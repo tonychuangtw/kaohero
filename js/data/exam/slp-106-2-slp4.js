@@ -256,7 +256,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於嗓音的客觀性評量？①Voice Outcome Survey（VOS） ②GRBAS scale ③meanairflow rate ④harmonics-to-noise ratio（HNR） ⑤shimmer ⑥phonation threshold pressure（ PTP）",
+   "q": "下列何者屬於嗓音的客觀性評量？①Voice Outcome Survey（VOS） ②GRBAS scale ③meanairflow rate ④harmonics-to-noise ratio（HNR） ⑤shimmer ⑥phonation threshold pressure（PTP）",
    "o": [
     "①②④⑥",
     "③④⑤⑥",
@@ -443,7 +443,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp4'] = {
     "咀嚼法（chewing）",
     "哈欠－嘆息法（yawn-sigh）",
     "硬起聲發聲法（hard glottal attack）",
-    "喉部按摩法（laryngeal massage ）"
+    "喉部按摩法（laryngeal massage）"
    ],
    "a": 2,
    "exp": "✅ (C) 硬起聲先用力閉緊聲門，再以氣壓衝開聲帶，會增加內收與碰撞，和降低喉部張力的目標相反。\n❌ (A) 咀嚼動作可減輕下顎固定與喉部緊繃，使發聲較放鬆。\n❌ (B) 哈欠可使喉位下降，接續嘆息可練習平順、低張力的起聲。\n❌ (D) 喉部按摩可減輕喉外肌緊繃，協助患者感受較省力的喉位。\n📚 出處：肌肉緊張性發聲異常的喉部放鬆技巧"
@@ -457,7 +457,7 @@ window.APP_EXAM_PAPERS['slp-106-2-slp4'] = {
     "嗓音共鳴治療法（resonant voice therapy）",
     "Lee Silverman voice treatment（LSVT）",
     "嗓音症狀治療法（symptomatic voice therapy）",
-    "重音治療法（accent method ）"
+    "重音治療法（accent method）"
    ],
    "a": 2,
    "exp": "✅ (C) 症狀治療直接針對可聽見的不當音高、音量或音質；生理性治療則以改善整體發聲機制及各子系統的協調為目標。\n❌ (A) 共鳴治療用輕鬆發聲與前方振動感改善聲帶振動效率。\n❌ (B) LSVT 藉密集練習調整呼吸與發聲的動作幅度，並校準音量感受。\n❌ (D) 重音法利用節律性呼氣與重音，整合呼吸、聲帶振動及構音。\n📚 出處：嗓音治療的生理性取向與症狀取向"

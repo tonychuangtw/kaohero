@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['loc-109-1-b024'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "根據范紐曼模型（von Neumann Model） ，計算機包含五大標準要件，包括①輸入（Input） ②輸出（Output）③控制（Control） ④算術邏輯單元（ALU） ，亦稱為數據通道（Datapath） ⑤記憶體（Memory） 。中央處理單元（Central Processing Unit, CPU）是由那些要件組成？",
+   "q": "根據范紐曼模型（von Neumann Model），計算機包含五大標準要件，包括①輸入（Input） ②輸出（Output）③控制（Control） ④算術邏輯單元（ALU），亦稱為數據通道（Datapath） ⑤記憶體（Memory）。中央處理單元（Central Processing Unit, CPU）是由那些要件組成？",
    "o": [
     "①②",
     "③④",
@@ -415,7 +415,7 @@ window.APP_EXAM_PAPERS['loc-109-1-b024'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "某一個程式在正常運作下並沒有安全漏洞（Security Hole） ，但是當某些預設參數條件一旦符合，即發生安全的漏洞。這樣的程式威脅（Program Threat）稱之為：",
+   "q": "某一個程式在正常運作下並沒有安全漏洞（Security Hole），但是當某些預設參數條件一旦符合，即發生安全的漏洞。這樣的程式威脅（Program Threat）稱之為：",
    "o": [
     "邏輯炸彈（Logic Bomb）",
     "陷阱門（Trap Door）",

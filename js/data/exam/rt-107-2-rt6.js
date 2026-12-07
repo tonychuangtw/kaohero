@@ -949,7 +949,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt6'] = {
    "type": "single",
    "q": "下列那些先天性心臟病屬於發紺心臟病（cyanotic heart disease）？",
    "o": [
-    "法洛氏四重症（Tetralogy of Fallot ）",
+    "法洛氏四重症（Tetralogy of Fallot）",
     "心室中膈缺損（ventricular septal defect）",
     "開放性動脈導管（patent ductus arteriosus）",
     "心房中膈缺損（atrial septal defect）"

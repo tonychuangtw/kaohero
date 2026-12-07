@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['den-105-1-dent6'] = {
    "type": "single",
    "q": "在測顱分析（cephalometric analysis）中，下列那一項目最適用於前後關係之分析？",
    "o": [
-    "ANB夾角（A point-nasion-B point ）",
+    "ANB夾角（A point-nasion-B point）",
     "前顱底平面與下顎平面的夾角（SN-MP）",
     "前顱底平面與法蘭克福平面的夾角（SN-FH）",
     "法蘭克福平面與下顎平面的夾角（FH-MP）"

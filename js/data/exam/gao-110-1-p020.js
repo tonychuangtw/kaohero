@@ -287,7 +287,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p020'] = {
    "type": "single",
    "q": "109 年版嬰幼兒公費預防接種疫苗種類，不包括下列那一項？",
    "o": [
-    "B 型肝炎疫苗（Hepatitis B vaccine ）",
+    "B 型肝炎疫苗（Hepatitis B vaccine）",
     "麻疹腮腺炎德國麻疹混合疫苗（MMR vaccine）",
     "輪狀病毒疫苗（Rotavirus vaccine）",
     "卡介苗（BCG vaccine）"

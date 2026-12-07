@@ -613,7 +613,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet5'] = {
     "瘟疫病毒（Pestivirus）",
     "圈狀病毒（Orbivirus）",
     "桿狀病毒（Rhabdovirus）",
-    "崩芽病毒（ Bunyavirus）"
+    "崩芽病毒（Bunyavirus）"
    ],
    "a": 0,
    "exp": "✅ (A) 牛病毒性下痢病毒屬 Pestivirus，歸於黃病毒科。除下痢外，也可造成胎兒感染及持續感染。\n❌ (B) Orbivirus 的代表病原為藍舌病病毒。\n❌ (C) Rhabdovirus 所屬的彈狀病毒科包括狂犬病病毒與水疱性口炎病毒。\n❌ (D) 舊稱 bunyavirus 的病毒群包括赤羽病病毒，分類與牛病毒性下痢病毒不同。\n📚 出處：反芻動物病毒學，牛病毒性下痢病毒的分類。"
@@ -624,7 +624,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet5'] = {
    "type": "single",
    "q": "下列有關馬鼻疽的敘述，何者錯誤？",
    "o": [
-    "由鼻疽伯克霍德菌（ Burkholderia mallei）所引起",
+    "由鼻疽伯克霍德菌（Burkholderia mallei）所引起",
     "潛伏期約1～2週",
     "主要發生在馬類動物",
     "經口感染是最主要的途徑"
@@ -750,7 +750,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet5'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "下列何項牛隻疾病感染的發生與糠蚊（ Culicoides spp.）叮咬無關？",
+   "q": "下列何項牛隻疾病感染的發生與糠蚊（Culicoides spp.）叮咬無關？",
    "o": [
     "中山病（Chuzan disease）",
     "茨城病（Ibaraki disease）",
@@ -836,7 +836,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet5'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "下列有關十二指腸梨形鞭毛蟲（ Giardia duodenalis）的敘述，何者錯誤？",
+   "q": "下列有關十二指腸梨形鞭毛蟲（Giardia duodenalis）的敘述，何者錯誤？",
    "o": [
     "基因型F可感染人、犬、貓、牛與其他多種野生動物",
     "最主要寄生在動物的小腸",
@@ -849,7 +849,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet5'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "在臺灣，犬艾利希體（ Ehrlichia canis）主要由何種壁蝨傳染？",
+   "q": "在臺灣，犬艾利希體（Ehrlichia canis）主要由何種壁蝨傳染？",
    "o": [
     "Rhipicephalus sanguineus",
     "Dermacentor variabilis",
@@ -1075,7 +1075,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet5'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為yellow grub（ Clinostomum sp.）感染魚類之主要對象器官？",
+   "q": "下列何者為yellow grub（Clinostomum sp.）感染魚類之主要對象器官？",
    "o": [
     "腎臟",
     "肝臟",
@@ -1118,7 +1118,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "野生動物常見之眼蟲（ Thelazia spp.），其中間宿主為下列何者？",
+   "q": "野生動物常見之眼蟲（Thelazia spp.），其中間宿主為下列何者？",
    "o": [
     "蠅類",
     "白蛉",
@@ -1132,7 +1132,7 @@ window.APP_EXAM_PAPERS['vet-113-2-vet5'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "實驗小鼠爆發肺囊蟲（ Pneumocyctis spp.）肺炎，下列敘述何者正確？",
+   "q": "實驗小鼠爆發肺囊蟲（Pneumocyctis spp.）肺炎，下列敘述何者正確？",
    "o": [
     "其致病原僅可感染免疫不全小鼠，免疫功能健全的小鼠不會帶有此病原",
     "致病原是 Pneumocystis pneumonia",

@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "下列有關神經性休克（neurogenic shock ）之敘述，何者錯誤？",
+   "q": "下列有關神經性休克（neurogenic shock）之敘述，何者錯誤？",
    "o": [
     "低血壓",
     "心跳慢",

@@ -980,8 +980,8 @@ window.APP_EXAM_PAPERS['pt-108-2-pt1'] = {
    "o": [
     "張開嘴",
     "閉合嘴",
-    "凸出下巴（protrusion of the mandible ）",
-    "縮回下巴（retrusion of the mandible ）"
+    "凸出下巴（protrusion of the mandible）",
+    "縮回下巴（retrusion of the mandible）"
    ],
    "a": 3,
    "exp": "✅ (D) 下頜縮回（retrusion）主要由顳肌後束收縮完成，與外翼肌無關。\n❌ (A) 張嘴時外翼肌（下頭）與舌骨上肌群共同作用，有關。\n❌ (B) 閉嘴時外翼肌與嚼肌、顳肌、內翼肌共同協調，有關。\n❌ (C) 下頜凸出（protrusion）正是外翼肌的經典功能。\n📚 出處：Gray's Anatomy for Students，咀嚼肌與顳下頜關節動作"

@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph2'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "稀磷酸（ H₃PO₄, MW = 98.00）之含量測定，以1 N氫氧化鈉直接滴定達thymolphthalein終點（end point）時，其效價為多少毫克？（thymolphthalein變色範圍為pH 8.6-10.0）",
+   "q": "稀磷酸（H₃PO₄, MW = 98.00）之含量測定，以1 N氫氧化鈉直接滴定達thymolphthalein終點（end point）時，其效價為多少毫克？（thymolphthalein變色範圍為pH 8.6-10.0）",
    "o": [
     "3.267",
     "32.67",
@@ -554,7 +554,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "層析分析法中，下列何者為容積因子（ k' ）之計算公式？（Vo：未滯留物溶出所需容積；Vr：滯留物溶出所需容積）",
+   "q": "層析分析法中，下列何者為容積因子（k' ）之計算公式？（Vo：未滯留物溶出所需容積；Vr：滯留物溶出所需容積）",
    "o": [
     "k' = (Vr -Vo) /Vo",
     "k' = (Vo -Vr) /Vo",

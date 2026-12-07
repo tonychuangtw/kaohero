@@ -638,7 +638,7 @@ window.APP_EXAM_PAPERS['nur-111-2-nur1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "因為 IgG 和可溶性抗原形成免疫複合物（immune complex）造成的過敏反應， 屬於那一型過敏反應？",
+   "q": "因為 IgG 和可溶性抗原形成免疫複合物（immune complex）造成的過敏反應，屬於那一型過敏反應？",
    "o": [
     "第一型過敏反應",
     "第二型過敏反應",

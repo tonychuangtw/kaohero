@@ -189,7 +189,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b013'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "現場發現之骨骼遺骸（sketetal remains） ，經法醫人類學家（forensic anthopoligist）鑑定後確認為股骨（femur）。以骨骼遺骸推估死者身高，下列敘述何者正確？",
+   "q": "現場發現之骨骼遺骸（sketetal remains），經法醫人類學家（forensic anthopoligist）鑑定後確認為股骨（femur）。以骨骼遺骸推估死者身高，下列敘述何者正確？",
    "o": [
     "對於未知人類學人種的股骨遺骸，無法以公式來推估死者身高",
     "除了股骨外，也可以採用肱骨（humerus）來推估死者身高",
@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b013'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "以眼球液（vitreous humor）中鉀離子濃度推估死亡時間（postmortem interval） ，下列敘述何者正確？",
+   "q": "以眼球液（vitreous humor）中鉀離子濃度推估死亡時間（postmortem interval），下列敘述何者正確？",
    "o": [
     "同時採集兩眼之眼球液檢體，進行兩者之鉀離子濃度平均值計算得知",
     "死亡時間與鉀離子濃度成反比的情形",

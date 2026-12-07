@@ -164,7 +164,7 @@ window.APP_EXAM_PAPERS['dtt-114-2-dtt1'] = {
    "q": "牙齒代碼為「47」是指那個命名法及那顆牙齒？",
    "o": [
     "通用命名法（Universal Numbering System），下顎左側第二小臼齒",
-    "國際牙科聯盟系統（FDI system） ，下顎右側第二大臼齒",
+    "國際牙科聯盟系統（FDI system），下顎右側第二大臼齒",
     "帕麥爾記號法（Palmer notation system），下顎左側第二乳臼齒",
     "國際牙科聯盟系統，下顎左側第二大臼齒"
    ],
@@ -205,9 +205,9 @@ window.APP_EXAM_PAPERS['dtt-114-2-dtt1'] = {
    "type": "single",
    "q": "牙齒解剖形態的不同或變異，有可能對臨床產生一些影響，下列敘述何者錯誤？",
    "o": [
-    "牙骨質牙釉質交界（CEJ）處的腐蝕（erosion） ，有可能導致牙菌斑的堆積",
+    "牙骨質牙釉質交界（CEJ）處的腐蝕（erosion），有可能導致牙菌斑的堆積",
     "靠近牙齒切緣處的耗裂（abfraction），有可能導致牙齒碎裂",
-    "史比（Spee） 、威爾森（Wilson）、或蒙森（Monson）曲線的改變，有可能挑戰咀嚼系統對疾病的抵抗力",
+    "史比（Spee）、威爾森（Wilson）、或蒙森（Monson）曲線的改變，有可能挑戰咀嚼系統對疾病的抵抗力",
     "正中門齒的齒隙（diastemas）因為不好清潔，通常容易導致鄰接面（interproximal）齲齒"
    ],
    "a": 3

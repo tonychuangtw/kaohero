@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['pt-105-2-pt6'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "影響心臟病患之運動通氣效率（ slope）的因素，下列敘述何者正確：①肺活量 ②動脈二氧化碳分壓 ③生理死腔／潮氣量比值 ④動脈氧分壓",
+   "q": "影響心臟病患之運動通氣效率（slope）的因素，下列敘述何者正確：①肺活量 ②動脈二氧化碳分壓 ③生理死腔／潮氣量比值 ④動脈氧分壓",
    "o": [
     "僅①②",
     "僅②③",
@@ -710,7 +710,7 @@ window.APP_EXAM_PAPERS['pt-105-2-pt6'] = {
    "q": "王小明就讀幼稚園中班，因為不愛活動、活動中又常跌倒，因此被轉介到兒童發展聯合評估中心，醫師排除了一些可能的神經系統疾病，接下來，應施予下列何種動作測驗最恰當？",
    "o": [
     "兒童動作ABC量表（Movement Assessment Battery for Children）",
-    "早期介入發展量表（Early Intervention Developmental Profile ）",
+    "早期介入發展量表（Early Intervention Developmental Profile）",
     "粗動作功能量表（Gross Motor Function Measure）",
     "亞伯它嬰兒動作量表（Alberta Infant Motor Scale）"
    ],

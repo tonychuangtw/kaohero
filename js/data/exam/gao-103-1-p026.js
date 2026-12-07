@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p026'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "假設有一個 AB 正反器（flip-flop），當輸入為 00、01、10、11 時，其動作分別是將輸出設為一（set to 1）、不變（no change） 、清除為零（clear to 0）、互補（complement） 。則此正反器之特徵方程式（characteristic equation）應為：",
+   "q": "假設有一個 AB 正反器（flip-flop），當輸入為 00、01、10、11 時，其動作分別是將輸出設為一（set to 1）、不變（no change）、清除為零（clear to 0）、互補（complement）。則此正反器之特徵方程式（characteristic equation）應為：",
    "o": [
     "AQ+BQ",
     "AQ′+B′Q′",

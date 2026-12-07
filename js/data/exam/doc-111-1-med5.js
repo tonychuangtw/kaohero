@@ -544,7 +544,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med5'] = {
    "o": [
     "繼續準備2天後的手術，為手術準備新鮮血漿及紅血球",
     "繼續準備2天後的手術，停止服用aspirin及Plavix（clopidogrel）",
-    "繼續準備2天後的手術，停止服用aspirin及Plavix（clopidogrel） ，並在術前給與低分子量肝素",
+    "繼續準備2天後的手術，停止服用aspirin及Plavix（clopidogrel），並在術前給與低分子量肝素",
     "告知主治醫師並暫停預定之手術"
    ],
    "a": 3,

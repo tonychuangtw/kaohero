@@ -599,7 +599,7 @@ window.APP_EXAM_PAPERS['pt-109-2-pt1'] = {
     "肱橈關節（humeroradial joint）：單軸旋轉（spin）",
     "寰樞關節（atlanto-axial joint）：單軸旋轉(spin）",
     "跗骨間關節（inter-tarsal joint）：移行（translation）或轉動（rotation）",
-    "第二指到第四指的腕掌關節（carpometacarpal joint ）：滑行（glide）"
+    "第二指到第四指的腕掌關節（carpometacarpal joint）：滑行（glide）"
    ],
    "void": true,
    "a": 0

@@ -356,7 +356,7 @@ window.APP_EXAM_PAPERS['pt-105-1-pt5'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "根據學者 Cyriax 的說法，腰痛患者若於身體前彎或側彎的過程中出現疼痛弧（ painful arc）的現象，最可能是下列何種問題所引起？",
+   "q": "根據學者 Cyriax 的說法，腰痛患者若於身體前彎或側彎的過程中出現疼痛弧（painful arc）的現象，最可能是下列何種問題所引起？",
    "o": [
     "腰椎間盤突出",
     "脊椎狹窄（spinal stenosis）",

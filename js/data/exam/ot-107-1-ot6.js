@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['ot-107-1-ot6'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是生態模式（ecological models ）必備的三大要素？",
+   "q": "下列何者不是生態模式（ecological models）必備的三大要素？",
    "o": [
     "人（person）",
     "目標（goal）",

@@ -242,7 +242,7 @@ window.APP_EXAM_PAPERS['cus-102-2-cusa011'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "令 I 表示單位矩陣，右上標 T 表示轉置（ transpose ），下列之 L : R n×n → R n×n 不是線性轉換（ linear transformation）？",
+   "q": "令 I 表示單位矩陣，右上標 T 表示轉置（transpose），下列之 L : R n×n → R n×n 不是線性轉換（linear transformation）？",
    "o": [
     "",
     "",

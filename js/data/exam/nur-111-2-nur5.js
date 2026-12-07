@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['nur-111-2-nur5'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "物質使用障礙症病人，會產生心理依賴（psychological dependence） ，下列敘述何者正確？",
+   "q": "物質使用障礙症病人，會產生心理依賴（psychological dependence），下列敘述何者正確？",
    "o": [
     "使用物質過量或過久而持續想要戒除，因此花時間尋找使用之物質以及對物質的渴求",
     "強烈對物質的渴求，為避免不愉快的感受，而持續或間歇式的使用該物質",

@@ -384,7 +384,7 @@ window.APP_EXAM_PAPERS['pha-113-2-ph2'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "如分析物之質荷比（ m/z）係分析離子通過磁場而獲得，則此質譜儀分析器為下列何者？",
+   "q": "如分析物之質荷比（m/z）係分析離子通過磁場而獲得，則此質譜儀分析器為下列何者？",
    "o": [
     "quadrupole analyzer",
     "time-of-flight analyzer",

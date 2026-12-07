@@ -338,7 +338,7 @@ window.APP_EXAM_PAPERS['slp-109-2-slp3'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "關於全語言閱讀教學法（whole language approach） ，下列敘述何者錯誤？",
+   "q": "關於全語言閱讀教學法（whole language approach），下列敘述何者錯誤？",
    "o": [
     "可以用圖片協助文字理解",
     "對語言的理解重於解碼技能",
@@ -352,7 +352,7 @@ window.APP_EXAM_PAPERS['slp-109-2-slp3'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "有關語言學習障礙（Language learning disabilities） ，下列敘述何者錯誤？",
+   "q": "有關語言學習障礙（Language learning disabilities），下列敘述何者錯誤？",
    "o": [
     "中樞神經系統功能異常",
     "常伴隨感官異常",
@@ -618,7 +618,7 @@ window.APP_EXAM_PAPERS['slp-109-2-slp3'] = {
    "q": "關於特定型語言障礙（specific language impairment, SLI）的詞彙學習和介入，下列何者錯誤？",
    "o": [
     "在治療上，必須強調語彙的發展，因為 SLI 兒童的詞彙較正常小孩少",
-    "SLI 有比較慢的詞彙連配（word mapping） ，可能有音韻工作記憶（phonological working memory）的缺失",
+    "SLI 有比較慢的詞彙連配（word mapping），可能有音韻工作記憶（phonological working memory）的缺失",
     "SLI 如果學習到詞彙的其中一個意義，可能會影響該詞彙其他意義的學習，而無法適當使用詞彙",
     "SLI 很少有迂迴語（circumlocations）的情形，不太須針對此問題進行治療"
    ],

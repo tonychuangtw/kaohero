@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt5'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列所述的病徵何者不是利什曼原蟲（ Leishmania）所造成？",
+   "q": "下列所述的病徵何者不是利什曼原蟲（Leishmania）所造成？",
    "o": [
     "黑熱病（Kala-azar）",
     "肝脾腫大",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt5'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "瘧疾 （malaria） 病人的血液抹片經染色後鏡檢，發現被感染的紅血球大小形狀沒有改變，蟲體滋養體（trophozoite） 成帶狀 （band form），此病人最可能感染何種瘧原蟲（ Plasmodium spp.）？",
+   "q": "瘧疾 （malaria） 病人的血液抹片經染色後鏡檢，發現被感染的紅血球大小形狀沒有改變，蟲體滋養體（trophozoite） 成帶狀 （band form），此病人最可能感染何種瘧原蟲（Plasmodium spp.）？",
    "o": [
     "惡性瘧原蟲（P. falciparum）",
     "間日瘧原蟲（P. vivax）",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt5'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "下列何種齧齒類動物，最常用來做微小巴貝西亞原蟲（ Babesia microti）的動物接種檢查？",
+   "q": "下列何種齧齒類動物，最常用來做微小巴貝西亞原蟲（Babesia microti）的動物接種檢查？",
    "o": [
     "倉鼠（hamster）",
     "沙鼠（gerbil）",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt5'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "單包絛蟲（ Echinococcus granulosus）成蟲寄生在下列何種生物的腸道內？",
+   "q": "單包絛蟲（Echinococcus granulosus）成蟲寄生在下列何種生物的腸道內？",
    "o": [
     "狗",
     "豬",

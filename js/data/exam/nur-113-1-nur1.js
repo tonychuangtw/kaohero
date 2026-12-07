@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['nur-113-1-nur1'] = {
    "type": "single",
    "q": "社區性肺炎（community-acquired pneumonia）指的是患者在日常生活環境中所得到的感染，而非在醫院中的感染。引起典型社區性肺炎最常見的致病菌為何？",
    "o": [
-    "金黃色葡萄球菌（ Staphylococcus aureus）",
+    "金黃色葡萄球菌（Staphylococcus aureus）",
     "肺炎鏈球菌（Streptococcus pneumoniae）",
     "流行感冒嗜血桿菌（Haemophilus influenzae）",
     "黴漿菌（Mycoplasma pneumoniae）"

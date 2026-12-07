@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['ot-105-2-ot1'] = {
    "type": "single",
    "q": "關於椎間盤（intervertebral discs）的描述，下列何者錯誤？",
    "o": [
-    "椎間盤由纖維環（annulus fibrosus）及髓核（ nucleus pulposus）組成",
+    "椎間盤由纖維環（annulus fibrosus）及髓核（nucleus pulposus）組成",
     "可因老化或是物理性創傷而損傷",
     "纖維環靠近腹腔處最薄，髓核容易由此外突",
     "椎間盤脫出引起的劇烈疼痛是因為壓迫脊神經"

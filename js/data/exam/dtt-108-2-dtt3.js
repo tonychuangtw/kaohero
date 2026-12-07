@@ -297,7 +297,7 @@ window.APP_EXAM_PAPERS['dtt-108-2-dtt3'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "全口義齒煮聚完成拆開模盒後，需進行技工室重置位（ laboratory remount ）的目的為下列何者？",
+   "q": "全口義齒煮聚完成拆開模盒後，需進行技工室重置位（laboratory remount）的目的為下列何者？",
    "o": [
     "消除印模所產生的誤差",
     "修正當義齒從模型上移除時所形成的誤差",
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['dtt-108-2-dtt3'] = {
    "o": [
     "門齒導引（incisal guidance）",
     "本奈氏角度（Bennett angle）",
-    "咬頭高度（cusp height ）",
+    "咬頭高度（cusp height）",
     "補償曲線（compensating curve）"
    ],
    "a": 1,

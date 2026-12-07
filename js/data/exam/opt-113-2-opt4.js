@@ -259,7 +259,7 @@ window.APP_EXAM_PAPERS['opt-113-2-opt4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "有關隱形眼鏡導致角膜上方弓形表皮破損（superior epithelial arcuate lesions, SEALs） ，下列敘述何者錯誤？",
+   "q": "有關隱形眼鏡導致角膜上方弓形表皮破損（superior epithelial arcuate lesions, SEALs），下列敘述何者錯誤？",
    "o": [
     "Hydrogel 材質的隱形眼鏡比 silicone hydrogel 的材質更容易發生",
     "通常是病患摘下鏡片，傷口暴露後會感覺到疼痛",
@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['opt-113-2-opt4'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "關於隱形眼鏡的沉澱物（deposits） ，下列敘述何者錯誤？",
+   "q": "關於隱形眼鏡的沉澱物（deposits），下列敘述何者錯誤？",
    "o": [
     "軟式隱形眼鏡所產生的併發症多與角膜水腫及沉澱物相關",
     "日拋、單週拋、雙週拋等隱形眼鏡的盛行，減少了隱形眼鏡的沉澱物的發生率",
@@ -287,7 +287,7 @@ window.APP_EXAM_PAPERS['opt-113-2-opt4'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "關於軟式隱形眼鏡的沉澱物（deposits） ，下列何者錯誤？",
+   "q": "關於軟式隱形眼鏡的沉澱物（deposits），下列何者錯誤？",
    "o": [
     "主要可以分成有機（organic）及無機（inorganic）兩種",
     "蛋白質（protein）是相當常見的有機沉澱物",
@@ -500,7 +500,7 @@ window.APP_EXAM_PAPERS['opt-113-2-opt4'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "一個環曲面鏡片（toric lens） ，以鏡片處方使用沃格爾公式（Vogel's Formula）計算出前表面的球面度數（基弧）為+4.50D，下列何者為此鏡片處方？",
+   "q": "一個環曲面鏡片（toric lens），以鏡片處方使用沃格爾公式（Vogel's Formula）計算出前表面的球面度數（基弧）為+4.50D，下列何者為此鏡片處方？",
    "o": [
     "-1.00D/-1.00DC × 045",
     "-2.00D/-2.00DC × 135",

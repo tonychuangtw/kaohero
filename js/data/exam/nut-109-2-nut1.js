@@ -486,7 +486,7 @@ window.APP_EXAM_PAPERS['nut-109-2-nut1'] = {
     "真核細胞之DNA複製速度皆較細菌為快",
     "真核細胞之DNA複製起始需要引子（primer），且與模板DNA（template DNA）形成配對鍵結",
     "真核細胞DNA聚合酶（DNA polymerase）可將核苷酸加至DNA之5'端，而使新形成之DNA由3'端至5'端（3'→5'）延伸",
-    "真核細胞DNA聚合酶（DNA polymerase）只參與DNA複製之鏈延伸作用（chain elongation） ，不會參與DNA修復（repair）之校對作用（proof reading）"
+    "真核細胞DNA聚合酶（DNA polymerase）只參與DNA複製之鏈延伸作用（chain elongation），不會參與DNA修復（repair）之校對作用（proof reading）"
    ],
    "a": 1,
    "exp": "✅ (B) DNA 聚合酶不能從頭合成，必須有引子提供游離 3'-OH 端，引子與模板 DNA 依互補鹼基配對（A-T、G-C）鍵結後才能延伸。\n❌ (A) 真核細胞染色體龐大且複製起點多，但整體複製速度較細菌慢，敘述錯誤。\n❌ (C) DNA 聚合酶只能將核苷酸加到增生鏈的 3' 端，合成方向為 5'→3'，不能由 3'→5' 延伸。\n❌ (D) 真核 DNA 聚合酶具 3'→5' 外切酶活性，兼具校對修復功能，亦參與多種 DNA 修復，敘述錯誤。\n📚 出處：Lehninger《Principles of Biochemistry》DNA 複製章節。"

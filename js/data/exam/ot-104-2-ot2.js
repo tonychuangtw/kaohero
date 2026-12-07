@@ -1071,10 +1071,10 @@ window.APP_EXAM_PAPERS['ot-104-2-ot2'] = {
    "type": "single",
    "q": "布朗芬布里納（Bronfenbrenner）提出之生態系統模式（bioecological model），其系統由小到大的排序為：",
    "o": [
-    "微系統（microsystem）→中系統（ mesosystem）→大系統（macrosystem）→外系統（exosystem）",
-    "微系統（microsystem）→外系統（exosystem）→中系統（ mesosystem）→大系統（macrosystem）",
-    "微系統（microsystem）→中系統（ mesosystem）→外系統（exosystem）→大系統（macrosystem）",
-    "外系統（exosystem）→微系統（microsystem）→中系統（ mesosystem）→大系統（macrosystem）"
+    "微系統（microsystem）→中系統（mesosystem）→大系統（macrosystem）→外系統（exosystem）",
+    "微系統（microsystem）→外系統（exosystem）→中系統（mesosystem）→大系統（macrosystem）",
+    "微系統（microsystem）→中系統（mesosystem）→外系統（exosystem）→大系統（macrosystem）",
+    "外系統（exosystem）→微系統（microsystem）→中系統（mesosystem）→大系統（macrosystem）"
    ],
    "a": 2,
    "exp": "✅ (C) 由小到大依序為微系統、中系統、外系統、大系統。微系統是個體直接參與的環境（家庭、班級）；中系統是各微系統之間的連結（親師互動）；外系統是個體未直接參與卻受其影響的場域（父母的職場、社區資源）；大系統則是文化、價值觀與法律制度。另有時間系統描述歷時的變化。\n❌ (A) 把大系統排在外系統之前，順序有誤。\n❌ (B) 把外系統排在中系統之前，順序有誤。\n❌ (D) 把外系統放在最小的位置，與其定義（個體未直接參與但受影響的較大場域）不符。\n📚 出處：Bronfenbrenner 生態系統理論（微、中、外、大、時間系統）"

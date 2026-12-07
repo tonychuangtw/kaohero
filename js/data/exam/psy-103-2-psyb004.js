@@ -386,7 +386,7 @@ window.APP_EXAM_PAPERS['psy-103-2-psyb004'] = {
    "q": "Beck & Freeman（1990）主張每一種人格疾患皆有其特殊不良的認知，以下那一個選項正確？",
    "o": [
     "強迫性人格疾患（Obsessive - Compulsive Personality Disorder）－不要相信任何人，隨時提防他人",
-    "反社會性人格疾患（Antisocial Personality Disorder ）－其他人都是來服侍我或崇拜我的",
+    "反社會性人格疾患（Antisocial Personality Disorder）－其他人都是來服侍我或崇拜我的",
     "類分裂性人格疾患（Schizoid Personality Disorder）－人際關係是麻煩且令人不悅的",
     "分裂病性人格疾患（Schizotypal Personality Disorder）－如果人們了解真實的我，他們會拒絕我"
    ],

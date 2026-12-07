@@ -452,7 +452,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsib006'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "關於目標管理（ Management by Objectives）之敘述，下列何者錯誤？",
+   "q": "關於目標管理（Management by Objectives）之敘述，下列何者錯誤？",
    "o": [
     "重視結果導向",
     "強調員工自我控制",

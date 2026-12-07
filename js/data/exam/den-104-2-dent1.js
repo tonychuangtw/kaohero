@@ -291,7 +291,7 @@ window.APP_EXAM_PAPERS['den-104-2-dent1'] = {
    "o": [
     "棘孔（foramen spinosum）",
     "卵圓孔（oval foramen）",
-    "圓孔（round foramen ）",
+    "圓孔（round foramen）",
     "莖乳突孔（stylomastoid foramen）"
    ],
    "a": 3,

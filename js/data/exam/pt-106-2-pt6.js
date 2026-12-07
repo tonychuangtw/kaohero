@@ -108,7 +108,7 @@ window.APP_EXAM_PAPERS['pt-106-2-pt6'] = {
    "o": [
     "過度換氣（hyperventilation）",
     "吐氣期較長（prolonged expiration）",
-    "拜歐特呼吸（Biot's respiration ）",
+    "拜歐特呼吸（Biot's respiration）",
     "陳－施式呼吸（Cheyne-Stokes respiration）"
    ],
    "a": 1,

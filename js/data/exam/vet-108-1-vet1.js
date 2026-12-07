@@ -872,7 +872,7 @@ window.APP_EXAM_PAPERS['vet-108-1-vet1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "成年牛出現小腸多處淋巴組織 （ Peyer's patch） 壞死及其覆蓋的黏膜出現潰瘍灶與下列何者有關 ？①可能為牛病毒性下痢（bovine viral diarrhea）或牛瘟（rinderpest） ②牛病毒性下痢在組織病變中會出現融合細胞 ③牛瘟在組織病變中會出現細胞質內或核內包含體",
+   "q": "成年牛出現小腸多處淋巴組織 （Peyer's patch） 壞死及其覆蓋的黏膜出現潰瘍灶與下列何者有關 ？①可能為牛病毒性下痢（bovine viral diarrhea）或牛瘟（rinderpest） ②牛病毒性下痢在組織病變中會出現融合細胞 ③牛瘟在組織病變中會出現細胞質內或核內包含體",
    "o": [
     "僅①②",
     "僅①③",

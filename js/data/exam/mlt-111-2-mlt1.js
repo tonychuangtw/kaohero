@@ -922,7 +922,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt1'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "社區型細菌性肺炎（community-acquired bacterial pneumonia ）最常見的致病菌為何？",
+   "q": "社區型細菌性肺炎（community-acquired bacterial pneumonia）最常見的致病菌為何？",
    "o": [
     "流感嗜血桿菌（Haemophilus influenzae）",
     "卡他莫拉菌（Moraxella catarrhalis）",

@@ -231,7 +231,7 @@ window.APP_EXAM_PAPERS['loc-104-1-b005'] = {
    "type": "single",
    "q": "下列那個實驗奠定了非正式組織功能的理論？",
    "o": [
-    "塔夫斯塔克研究所（Tavistock Insitute of Human Relation ）的研究",
+    "塔夫斯塔克研究所（Tavistock Insitute of Human Relation）的研究",
     "動作與時間研究（Motion and Time Study）",
     "霍桑試驗（Hawthorne Study）",
     "俄亥俄州立大學（Ohio State Group）的領導行為研究"

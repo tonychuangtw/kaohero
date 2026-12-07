@@ -202,7 +202,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt3'] = {
    "q": "為避免產生新生兒高膽色素血症，嬰兒室不建議使用下列何種消毒劑？",
    "o": [
     "碘（iodophors）",
-    "石碳酸（phenolics ）",
+    "石碳酸（phenolics）",
     "異丙醇（isopropyl alcohol）",
     "戊二醛（glutaraldehyde）"
    ],

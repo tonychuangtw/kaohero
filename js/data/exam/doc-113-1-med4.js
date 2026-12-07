@@ -484,7 +484,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "q": "關於異位性皮膚炎（atopic dermatitis）的敘述，下列何者錯誤？",
    "o": [
     "第二型輔助T細胞（T helper 2 cells, Th2 cells）在致病機轉上扮演重要角色",
-    "病灶可能合併有金黃色葡萄球菌（ Staphylococcus aureus）或單純性疱疹病毒（Herpes simplex virus）感染",
+    "病灶可能合併有金黃色葡萄球菌（Staphylococcus aureus）或單純性疱疹病毒（Herpes simplex virus）感染",
     "絕大多數患者有絲聚蛋白（filaggrin）基因突變",
     "若患者有濕疹樣病灶合併血小板低下及免疫功能異常，則需考慮Wiskott-Aldrich syndrome之可能"
    ],

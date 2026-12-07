@@ -116,7 +116,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad6'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "227Ac、227Th 及 223Ra 之半衰期依序為何？",
+   "q": "227Ac、227Th 及 ²²³Ra 之半衰期依序為何？",
    "o": [
     "11.4 天，18.7 天，21.8 年",
     "18.7 天，11.4 天，21.8 年",
@@ -130,7 +130,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad6'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-MAG3 製劑的核心結構為何？",
+   "q": "⁹⁹ᵐTc-MAG3 製劑的核心結構為何？",
    "o": [
     "Tc = ON2S2",
     "Tc = ON3S",
@@ -398,10 +398,10 @@ window.APP_EXAM_PAPERS['rad-113-1-rad6'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-MDP 骨骼造影時發現胃部有放射活性增加，下列敘述何者錯誤？",
+   "q": "⁹⁹ᵐTc-MDP 骨骼造影時發現胃部有放射活性增加，下列敘述何者錯誤？",
    "o": [
     "製劑製備後放置超過 4 小時才使用，製劑可能已發生解離4+",
-    "空氣注入 MDP 小瓶，導致瓶內錫離子（Sn ）水解，造成標幟效率下降",
+    "空氣注入 MDP 小瓶，導致瓶內錫離子（Sn）水解，造成標幟效率下降",
     "不慎注射核醫梅克爾氏憩室（Meckel diverticulum）檢查之製劑",
     "不慎注射核醫唾液腺檢查之製劑"
    ],
@@ -426,7 +426,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad6'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "與 99mTc-MDP 比較，以 18F-FDG 偵測下列何種類型的癌症骨轉移靈敏度較高？ 成骨活性（osteoblastic activity）明顯的骨轉移 對蝕骨活性（osteoclastic activity）明顯的骨轉移 侵犯骨髓（bone marrow）",
+   "q": "與 ⁹⁹ᵐTc-MDP 比較，以 ¹⁸F-FDG 偵測下列何種類型的癌症骨轉移靈敏度較高？ 成骨活性（osteoblastic activity）明顯的骨轉移 對蝕骨活性（osteoclastic activity）明顯的骨轉移 侵犯骨髓（bone marrow）",
    "o": [
     "",
     "",
@@ -456,7 +456,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad6'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "67Ga-citrate 掃描，對偵測下列何種腫瘤的敏感度最差？",
+   "q": "⁶⁷Ga-citrate 掃描，對偵測下列何種腫瘤的敏感度最差？",
    "o": [
     "淋巴癌",
     "肺癌",
@@ -583,7 +583,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad6'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-DMSA 進行腎臟皮質造影（renal cortical scan）時出現影像「缺損」（箭頭處），下列何種狀況最為可能？",
+   "q": "⁹⁹ᵐTc-DMSA 進行腎臟皮質造影（renal cortical scan）時出現影像「缺損」（箭頭處），下列何種狀況最為可能？",
    "o": [
     "右側膀胱輸尿管逆流",
     "腎組織功能缺損",
@@ -628,12 +628,12 @@ window.APP_EXAM_PAPERS['rad-113-1-rad6'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "神經內分泌腫瘤（neuroendocrine tumor，NET）患者接受 90Y-DOTATOC 治療後影像如圖所示，下列敘述何者正確？（圖 a 為肝臟血管攝影，圖 b 為 90Y-DOTATOC 治療後的前側影像，圖 c 為 90Y-DOTATOC 治療後的後側影像）",
+   "q": "神經內分泌腫瘤（neuroendocrine tumor，NET）患者接受 ⁹⁰Y-DOTATOC 治療後影像如圖所示，下列敘述何者正確？（圖 a 為肝臟血管攝影，圖 b 為 ⁹⁰Y-DOTATOC 治療後的前側影像，圖 c 為 ⁹⁰Y-DOTATOC 治療後的後側影像）",
    "o": [
-    "90Y 可發射 alpha particles，可使用 gamma camera 作 post-therapeutic bremsstrahlung imaging",
-    "90Y 發射的 gamma particles，可使用 gamma camera 作 post-therapeutic bremsstrahlung imaging",
-    "90Y 發射的 proton particles 能量，可使用 gamma camera 作 post-therapeutic bremsstrahlung imaging",
-    "90Y 發射的 beta particles 能量，可使用 gamma camera 作 post-therapeutic bremsstrahlung imaging"
+    "⁹⁰Y 可發射 alpha particles，可使用 gamma camera 作 post-therapeutic bremsstrahlung imaging",
+    "⁹⁰Y 發射的 gamma particles，可使用 gamma camera 作 post-therapeutic bremsstrahlung imaging",
+    "⁹⁰Y 發射的 proton particles 能量，可使用 gamma camera 作 post-therapeutic bremsstrahlung imaging",
+    "⁹⁰Y 發射的 beta particles 能量，可使用 gamma camera 作 post-therapeutic bremsstrahlung imaging"
    ],
    "a": 3,
    "fig": "img/q/113020_309_66_44.webp",
@@ -643,12 +643,12 @@ window.APP_EXAM_PAPERS['rad-113-1-rad6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "腎癌患者接受 3 個療程的 131I 標幟單株抗體 chimeric G250 之分次放射免疫療法（fractionated radioimmunotherapy），圖 a 為接受該標幟單株抗體二天後的診斷影像，圖 b-d 分別為接受該標幟單株抗體1-3 療程後的影像，下列敘述何者最為可能？",
+   "q": "腎癌患者接受 3 個療程的 ¹³¹I 標幟單株抗體 chimeric G250 之分次放射免疫療法（fractionated radioimmunotherapy），圖 a 為接受該標幟單株抗體二天後的診斷影像，圖 b-d 分別為接受該標幟單株抗體1-3 療程後的影像，下列敘述何者最為可能？",
    "o": [
-    "影像顯示腎癌合併肺轉移，即 131I 標幟單株抗體 chimeric G250 被癌細胞所攝取，藉由 131I 加馬射線殺死癌細胞",
-    "影像顯示腎癌合併肺轉移，即 131I 標幟單株抗體 chimeric G250 被癌細胞所攝取，藉由 131I 貝他射線殺死癌細胞",
-    "影像無法顯示腎癌合併肺轉移，即 131I 標幟單株抗體 chimeric G250 被癌細胞所攝取，癌細胞已被 131I 貝他射線殺死",
-    "影像無法顯示腎癌合併肺轉移，即 131I 標幟單株抗體 chimeric G250 被癌細胞所攝取，藉由 131I 貝他射線殺死癌細胞"
+    "影像顯示腎癌合併肺轉移，即 ¹³¹I 標幟單株抗體 chimeric G250 被癌細胞所攝取，藉由 ¹³¹I 加馬射線殺死癌細胞",
+    "影像顯示腎癌合併肺轉移，即 ¹³¹I 標幟單株抗體 chimeric G250 被癌細胞所攝取，藉由 ¹³¹I 貝他射線殺死癌細胞",
+    "影像無法顯示腎癌合併肺轉移，即 ¹³¹I 標幟單株抗體 chimeric G250 被癌細胞所攝取，癌細胞已被 ¹³¹I 貝他射線殺死",
+    "影像無法顯示腎癌合併肺轉移，即 ¹³¹I 標幟單株抗體 chimeric G250 被癌細胞所攝取，藉由 ¹³¹I 貝他射線殺死癌細胞"
    ],
    "a": 1,
    "fig": "img/q/113020_309_66_45.webp",
@@ -1089,7 +1089,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad6'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "下圖中 201Tl 核種最有可能進行何種衰變？",
+   "q": "下圖中 ²⁰¹Tl 核種最有可能進行何種衰變？",
    "o": [
     "電子捕獲及γ",
     "β-及γ",
@@ -1104,7 +1104,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad6'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "放射核種 99mTc 的平均壽命（mean life）為多少小時？",
+   "q": "放射核種 ⁹⁹ᵐTc 的平均壽命（mean life）為多少小時？",
    "o": [
     "3",
     "4.2",
@@ -1118,7 +1118,7 @@ window.APP_EXAM_PAPERS['rad-113-1-rad6'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "核子醫學接收一顆 99Mo-99mTc 射源孳生器（檢定日為週三 12:00，500 mCi），於週一上午 8:30 抽取 99mTc-TcO4- 約 780 mCi，要抽取最大活度的 99mTc-TcO4- 須再間隔多少小時？（99Mo 半衰期為 66 小時，99mTc 半衰期為6 小時）",
+   "q": "核子醫學接收一顆 ⁹⁹Mo-99mTc 射源孳生器（檢定日為週三 12:00，500 mCi），於週一上午 8:30 抽取 ⁹⁹ᵐTc-TcO4- 約 780 mCi，要抽取最大活度的 ⁹⁹ᵐTc-TcO4- 須再間隔多少小時？（⁹⁹Mo 半衰期為 66 小時，⁹⁹ᵐTc 半衰期為6 小時）",
    "o": [
     "12",
     "23",

@@ -613,7 +613,7 @@ window.APP_EXAM_PAPERS['nut-115-2-nut6'] = {
    "o": [
     "有鉤絛蟲（Taenia solium）",
     "無鉤絛蟲（Taenia saginata）",
-    "旋毛蟲（Trichinella spiralis ）",
+    "旋毛蟲（Trichinella spiralis）",
     "中華肝吸蟲（Clonorchis sinensis）"
    ],
    "a": 3,

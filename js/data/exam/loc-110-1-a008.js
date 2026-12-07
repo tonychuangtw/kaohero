@@ -91,7 +91,7 @@ window.APP_EXAM_PAPERS['loc-110-1-a008'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "假設下圖為某一國家的羅倫斯曲線（Lorenz curve），若要計算其相對應的吉尼係數（ Gini coefficient），下列公式何者正確？",
+   "q": "假設下圖為某一國家的羅倫斯曲線（Lorenz curve），若要計算其相對應的吉尼係數（Gini coefficient），下列公式何者正確？",
    "o": [
     "A/(A+B)",
     "B/(A+B)",

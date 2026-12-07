@@ -777,12 +777,12 @@ window.APP_EXAM_PAPERS['ot-103-2-ot3'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "依據職能治療實務架構（Occupational Therapy Practice Framework），下列有關個案的敘述，是受到各種類型情境（ context ）的影響，何者不正確？",
+   "q": "依據職能治療實務架構（Occupational Therapy Practice Framework），下列有關個案的敘述，是受到各種類型情境（context）的影響，何者不正確？",
    "o": [
-    "個案具有「努力付出就可克服障礙」的價值觀：文化（ cultural ）情境",
-    "個案因家庭支持系統不佳，而需入住長照機構：社會（ social ）情境",
-    "宗教信仰提供個案「繼續努力復健必成功」的信念： 個人（ personal ）情境",
-    "個案因行動不便，而選擇網路購物：虛擬（ vitural ）情境"
+    "個案具有「努力付出就可克服障礙」的價值觀：文化（cultural）情境",
+    "個案因家庭支持系統不佳，而需入住長照機構：社會（social）情境",
+    "宗教信仰提供個案「繼續努力復健必成功」的信念： 個人（personal）情境",
+    "個案因行動不便，而選擇網路購物：虛擬（vitural）情境"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：宗教信仰屬於文化情境的一部分，並非「個人情境」；個人情境指年齡、性別、社經地位等個體特質，故C不正確。\n❌ (A) 價值觀與信念屬文化情境，敘述正確。\n❌ (B) 家庭支持系統屬社會情境，敘述正確。\n❌ (D) 網路購物屬虛擬情境，敘述正確。\n📚 出處：AOTA《Occupational Therapy Practice Framework》情境（context）之分類"
@@ -793,8 +793,8 @@ window.APP_EXAM_PAPERS['ot-103-2-ot3'] = {
    "type": "single",
    "q": "當個案僅有生理上的受限以致無法重回工作時，利用半天的治療活動（如有氧運動等）來促進個案神經肌肉功能的恢復，使其順利重返職位。此方式為：",
    "o": [
-    "工作強化（ work hardening）",
-    "工作適能（ work conditioning）",
+    "工作強化（work hardening）",
+    "工作適能（work conditioning）",
     "職業訓練",
     "現場試做"
    ],
@@ -807,10 +807,10 @@ window.APP_EXAM_PAPERS['ot-103-2-ot3'] = {
    "type": "single",
    "q": "下列有關認知功能與評估工具之配對，何者正確？",
    "o": [
-    "概念形成—桃氏種類測驗（ Toglia's Category Assessment ）",
-    "自我覺察—廚房工作測驗（ Kitchen Task Assessment ）",
-    "執行功能—病人能力評價量表（ Patient Competency Rating Scale ）",
-    "解決問題—數字警醒測驗（ Digit Vigilance Test ）"
+    "概念形成—桃氏種類測驗（Toglia's Category Assessment）",
+    "自我覺察—廚房工作測驗（Kitchen Task Assessment）",
+    "執行功能—病人能力評價量表（Patient Competency Rating Scale）",
+    "解決問題—數字警醒測驗（Digit Vigilance Test）"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：桃氏種類測驗（Toglia's Category Assessment）用於評估概念形成與分類能力，配對正確，選A。\n❌ (B) 廚房工作測驗（KCA）主要評估執行功能／問題解決，非自我覺察。\n❌ (C) 病人能力評價量表（PCRS）評估自我覺察，非執行功能。\n❌ (D) 數字警醒測驗（Digit Vigilance Test）評估注意力，非解決問題。\n📚 出處：認知功能評估工具與其對應之認知領域配對（職能治療認知評估）"
@@ -821,8 +821,8 @@ window.APP_EXAM_PAPERS['ot-103-2-ot3'] = {
    "type": "single",
    "q": "治療師可教導個案下列何種技巧以促進其解決問題之能力？",
    "o": [
-    "視覺心像（ visual imagery ）",
-    "語意詳述（ semantic elaboration ）",
+    "視覺心像（visual imagery）",
+    "語意詳述（semantic elaboration）",
     "自我預測",
     "方法—結果（means-ends）分析"
    ],
@@ -861,7 +861,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot3'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "無論是退化性（ OA） 或類風濕性關節炎（ RA） ，均會影響手部功能，並可能導致手部畸形的產生，下列敘述何者正確？",
+   "q": "無論是退化性（OA） 或類風濕性關節炎（RA），均會影響手部功能，並可能導致手部畸形的產生，下列敘述何者正確？",
    "o": [
     "無論 OA 或 RA ，均可能讓病患的近端指間關節因軟骨破壞導致骨頭增生腫大，出現Heberden's node",
     "在 RA 病患的手常出現的特徵即為，掌指關節出現背側脫臼、尺側偏移並有伸指肌腱往內側滑移之現象",
@@ -877,10 +877,10 @@ window.APP_EXAM_PAPERS['ot-103-2-ot3'] = {
    "type": "single",
    "q": "因打電玩過多致大拇指側枝韌帶受傷，副木固定大拇指應以下列何者為適當？",
    "o": [
-    "長型副木，腕掌關節（ CMC joint） 外展 15 度",
-    "長型副木，掌指關節（ MP joint） 外展 15 度",
-    "短型副木，腕掌關節（ CMC joint） 屈曲 0～10 度",
-    "短型副木，掌指關節（ MP joint） 屈曲 0～10 度"
+    "長型副木，腕掌關節（CMC joint） 外展 15 度",
+    "長型副木，掌指關節（MP joint） 外展 15 度",
+    "短型副木，腕掌關節（CMC joint） 屈曲 0～10 度",
+    "短型副木，掌指關節（MP joint） 屈曲 0～10 度"
    ],
    "a": 3,
    "exp": "✅ (D) 說明：大拇指側枝韌帶（UCL）受傷，副木應固定掌指關節（MP joint）於屈曲0～10度，並使用短型副木，選D。\n❌ (A) 固定腕掌關節且角度不正確，非UCL受傷之固定方式。\n❌ (B) 長型副木且固定MP外展15度，不符標準。\n❌ (C) 短型副木但固定CMC而非MP關節，位置錯誤。\n📚 出處：大拇指側枝韌帶損傷之副木固定原則（MP joint屈曲0～10度）"
@@ -889,7 +889,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot3'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "游老伯伯是一名中風個案，其 肩關節處於半 脫位 （ subluxation ）及有疼痛感的 狀態， 下列情況何者較不需要介入而改善之？",
+   "q": "游老伯伯是一名中風個案，其 肩關節處於半 脫位 （subluxation）及有疼痛感的 狀態， 下列情況何者較不需要介入而改善之？",
    "o": [
     "個案練習走路時，患側手下垂而腫脹",
     "個案在家中行走時，患側手插於褲子口袋內",
@@ -945,7 +945,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot3'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "為心臟疾病患者進行運動測試時，下列那些生理徵兆為其對運動無法承受（ exercise intolerance） 的現象？",
+   "q": "為心臟疾病患者進行運動測試時，下列那些生理徵兆為其對運動無法承受（exercise intolerance） 的現象？",
    "o": [
     "胸口疼痛通常會轉移至腹部",
     "體重不尋常下降，約 1～3 日下降 3～5 lbs",
@@ -961,9 +961,9 @@ window.APP_EXAM_PAPERS['ot-103-2-ot3'] = {
    "type": "single",
    "q": "下列關於手指肌腱受傷所致畸形成因的敘述，何者正確？",
    "o": [
-    "鵝頸指畸形（ swan-neck deformity） 是因手指伸肌的中央瓣片（central slip）斷裂",
-    "槌狀指畸形（ mallet finger） 是因手指伸肌的末稍肌腱斷裂",
-    "鈕扣指畸形（ boutonniere deformity） 是因手指屈肌的末稍肌腱斷裂",
+    "鵝頸指畸形（swan-neck deformity） 是因手指伸肌的中央瓣片（central slip）斷裂",
+    "槌狀指畸形（mallet finger） 是因手指伸肌的末稍肌腱斷裂",
+    "鈕扣指畸形（boutonniere deformity） 是因手指屈肌的末稍肌腱斷裂",
     "遠端指關節扭傷是因手指屈肌的側邊瓣片（lateral band）斷裂"
    ],
    "a": 1,
@@ -987,7 +987,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot3'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "屈指肌腱斷裂經過縫合手術（ flexor tendon repair ）後，使用副木型態何者為宜？",
+   "q": "屈指肌腱斷裂經過縫合手術（flexor tendon repair）後，使用副木型態何者為宜？",
    "o": [
     "背側穿戴，腕關節屈曲 30 °， 掌指關節約屈曲 70 °",
     "腹側穿戴，腕關節屈曲 30 °， 掌指關節約屈曲 70 °",
@@ -1015,7 +1015,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot3'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "治療師正在替一名 52 歲的左大腦梗塞的中風個案治療。目前個案主動動態姿勢控制（ dynamic postural control ） 不佳，下列何種活動為改善此個案問題的最佳活動？",
+   "q": "治療師正在替一名 52 歲的左大腦梗塞的中風個案治療。目前個案主動動態姿勢控制（dynamic postural control） 不佳，下列何種活動為改善此個案問題的最佳活動？",
    "o": [
     "請個案以健側手撿起掉落在地上的物品",
     "請個案在坐姿下折疊衣服",
@@ -1073,10 +1073,10 @@ window.APP_EXAM_PAPERS['ot-103-2-ot3'] = {
    "type": "single",
    "q": "下列關於腦傷的敘述何者錯誤？",
    "o": [
-    "局部性腦傷（ focal brain injury ）最常見的受傷部位為額葉及顳葉",
-    "硬腦膜上出血（ epidural hemorrhage ）病程進展急速，病患可能由原本清醒狀態轉為意識急遽惡化",
-    "由昏迷中清醒的病人最常見的失憶症為回溯性失憶症（ retrograde amnesia ）",
-    "一旦出現創傷後癲癇（ post-traumatic seizures ），復發率超過 80%"
+    "局部性腦傷（focal brain injury）最常見的受傷部位為額葉及顳葉",
+    "硬腦膜上出血（epidural hemorrhage）病程進展急速，病患可能由原本清醒狀態轉為意識急遽惡化",
+    "由昏迷中清醒的病人最常見的失憶症為回溯性失憶症（retrograde amnesia）",
+    "一旦出現創傷後癲癇（post-traumatic seizures），復發率超過 80%"
    ],
    "a": 2,
    "exp": "✅ (C) 說明：由昏迷清醒者最常見的失憶為順行性失憶（anterograde amnesia），即受傷後無法形成新記憶，而非回溯性失憶。\n❌ (A) 局部性腦傷最常涉及額葉與顳葉（因顱底骨脊與腦膜結構），敘述正確。\n❌ (B) 硬腦膜上出血典型病程為清醒期後急速惡化，敘述正確。\n❌ (D) 發生創傷後癲癇者復發率高，敘述正確。\n📚 出處：創傷性腦傷病理與後遺症；神經學（腦傷失憶症類型）"
@@ -1085,7 +1085,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot3'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "依照瑞裘認知功能層級（ Rancho Levels of Cognitive Functioning） ，下列關於 Level VII的主要臨床表徵敘述 何者正確 ？",
+   "q": "依照瑞裘認知功能層級（Rancho Levels of Cognitive Functioning），下列關於 Level VII的主要臨床表徵敘述 何者正確 ？",
    "o": [
     "缺乏判斷能力及問題解決能力",
     "情緒高昂、易怒，具攻擊性",
@@ -1099,7 +1099,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot3'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "有關慢性阻塞性肺炎（ COPD） 患者出院後之 home program，下列何者正確 ？①鼓勵患者漸進訓練其上肢及肩帶之肌力②從事上肢的活動時可予以支撐，較可降低耗氧量③協助並訓練患者使用輔具達到日常生活獨立④提高室內的溫度與濕度，可促進呼吸順暢",
+   "q": "有關慢性阻塞性肺炎（COPD） 患者出院後之 home program，下列何者正確 ？①鼓勵患者漸進訓練其上肢及肩帶之肌力②從事上肢的活動時可予以支撐，較可降低耗氧量③協助並訓練患者使用輔具達到日常生活獨立④提高室內的溫度與濕度，可促進呼吸順暢",
    "o": [
     "①②③",
     "①③④",
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['ot-103-2-ot3'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "下列那幾個量表或工具，是適合職能治療師用來評估癌症治療對生活品質之影響：① 癌症治療之功能性評估（ Functional Assessment of Cancer Therapy）② 簡明疲憊量表（ Brief Fatigue Inventory） ③ 安德森症狀量表（ M.D. Anderson Symptom Inventory）",
+   "q": "下列那幾個量表或工具，是適合職能治療師用來評估癌症治療對生活品質之影響：① 癌症治療之功能性評估（Functional Assessment of Cancer Therapy）② 簡明疲憊量表（Brief Fatigue Inventory） ③ 安德森症狀量表（M.D. Anderson Symptom Inventory）",
    "o": [
     "僅①",
     "僅②",

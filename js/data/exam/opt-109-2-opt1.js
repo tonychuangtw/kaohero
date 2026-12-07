@@ -22,7 +22,7 @@ window.APP_EXAM_PAPERS['opt-109-2-opt1'] = {
    "q": "有關眼球的胚胎發育過程，下列何者錯誤？",
    "o": [
     "大約在胚胎形成第 22～25 天，眼睛開始發育",
-    "大約在胚胎形成第六週的末期，脈絡裂或是眼裂（choroidal or optic fissure）開始關閉，若關閉不完全會造成缺陷瘤（coloboma） ，缺陷主要在眼球下部的構造缺損",
+    "大約在胚胎形成第六週的末期，脈絡裂或是眼裂（choroidal or optic fissure）開始關閉，若關閉不完全會造成缺陷瘤（coloboma），缺陷主要在眼球下部的構造缺損",
     "眼外肌也是源自於外胚層的神經脊（neural crest）",
     "視網膜的中央窩在嬰兒剛出生時，仍存有神經節細胞（ganglion cells）"
    ],
@@ -78,7 +78,7 @@ window.APP_EXAM_PAPERS['opt-109-2-opt1'] = {
    "o": [
     "修門氏檢查（Schirmer’s test）可以測試淚液分泌量的情形",
     "淚液破裂時間（tear film break-up time）可以檢測淚水蒸發速率",
-    "淚液的組成，主要可以分為油脂層（lipid layer） 、水層（aqueous layer）以及黏液層（mucin layer）",
+    "淚液的組成，主要可以分為油脂層（lipid layer）、水層（aqueous layer）以及黏液層（mucin layer）",
     "淚液具有滋潤眼睛表面、促進眼角膜氧氣交換，但不含有抗菌成份"
    ],
    "a": 3

@@ -962,7 +962,7 @@ window.APP_EXAM_PAPERS['ot-114-2-ot3'] = {
     "執行功能操作測驗（Executive Function Performance Test）",
     "失智症功能障礙評估量表（Disability Assessment for Dementia）",
     "艾倫認知階層測驗（Allen Cognitive Level test）",
-    "動作及處理技能評量（ Assessment of Motor and Process Skills）"
+    "動作及處理技能評量（Assessment of Motor and Process Skills）"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：失智症功能障礙評估量表（DAD）採訪談照顧者或個案之問卷形式，屬自陳／報告式，非實際操作施測，故選B。\n❌ (A) 執行功能操作測驗為實際操作評量，受試者需完成真實日常生活任務，屬performance-based。\n❌ (C) 艾倫認知階層測驗為實際操作工具，以皮革縫法評認知層級。\n❌ (D) 動作及處理技能評量為治療師觀察個案實際操作ADL任務評分，屬performance-based。\n📚 出處：失智症功能評估工具之分類（performance-based vs. interview-based）；職能治療評估學"

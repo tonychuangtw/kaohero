@@ -342,7 +342,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med3'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "56 歲女性，末期腎病病人，接受連續性可攜式腹膜透析（CAPD）治療 2 年，最近 3 個月開始有下肢水腫、體液堆積的現象。此病人接受腹膜平衡測驗（peritoneal equilibrium test）結果顯示其腹膜為高腹膜通透性（high transporter） ，為解決其體液過多（fluid overload）現象，下列何種處置最不適當？",
+   "q": "56 歲女性，末期腎病病人，接受連續性可攜式腹膜透析（CAPD）治療 2 年，最近 3 個月開始有下肢水腫、體液堆積的現象。此病人接受腹膜平衡測驗（peritoneal equilibrium test）結果顯示其腹膜為高腹膜通透性（high transporter），為解決其體液過多（fluid overload）現象，下列何種處置最不適當？",
    "o": [
     "增加透析藥水葡萄糖濃度",
     "採用不易吸收碳水化合物（icodextrin）透析藥水",

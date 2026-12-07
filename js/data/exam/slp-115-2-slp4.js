@@ -38,7 +38,7 @@ window.APP_EXAM_PAPERS['slp-115-2-slp4'] = {
     "痙攣性嗓音異常（spasmodic dysphonia）",
     "功能性嗓音異常（functional dysphonia）",
     "轉化性嗓音異常（conversional dysphonia）",
-    "軀體化嗓音異常（somatization dysphonia ）"
+    "軀體化嗓音異常（somatization dysphonia）"
    ],
    "a": 0,
    "exp": "✅ (A) 痙攣性嗓音異常屬於喉部局部肌張力不全。壓力可能加重症狀，但其病因屬神經性。\n❌ (B) 功能性嗓音異常涉及發聲方式失調，心理壓力可參與形成或維持症狀。\n❌ (C) 轉化性嗓音異常可表現為失聲或發聲困難，屬心因性嗓音異常。\n❌ (D) 軀體化可使心理困擾表現為身體症狀，包括嗓音改變。\n📚 出處：[ASHA 嗓音障礙的病因分類](https://www.asha.org/practice-portal/clinical-topics/voice-disorders/)"

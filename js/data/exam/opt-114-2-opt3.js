@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['opt-114-2-opt3'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "欲檢查患者那一條眼外肌麻痺，利用 Park’s 三步驟（Park’s 3-step） ，當左眼為上偏位眼（hyperdeviated eye），向左看時眼位更偏移，且頭部傾斜向左側時偏移更大，患者是那一條眼外肌麻痺？",
+   "q": "欲檢查患者那一條眼外肌麻痺，利用 Park’s 三步驟（Park’s 3-step），當左眼為上偏位眼（hyperdeviated eye），向左看時眼位更偏移，且頭部傾斜向左側時偏移更大，患者是那一條眼外肌麻痺？",
    "o": [
     "左眼下斜肌",
     "右眼下斜肌",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['opt-114-2-opt3'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "個案單眼驗光後，右眼-3.00（VA1.0） ，左眼-2.00（VA0.8），此時，您該使用何種雙眼平衡的方法比較適當？",
+   "q": "個案單眼驗光後，右眼-3.00（VA1.0），左眼-2.00（VA0.8），此時，您該使用何種雙眼平衡的方法比較適當？",
    "o": [
     "交替遮蓋法",
     "稜鏡分離平衡法",
@@ -340,7 +340,7 @@ window.APP_EXAM_PAPERS['opt-114-2-opt3'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "患者的度數為-1.00DS/-1.50DC×（未知角度） 。採用散光圖形檢查方法驗光時，若散光圖呈現 1-7 及 2-8 兩條線條較其他線條為黑時，請問其負圓柱鏡散光的角度軸為：",
+   "q": "患者的度數為-1.00DS/-1.50DC×（未知角度）。採用散光圖形檢查方法驗光時，若散光圖呈現 1-7 及 2-8 兩條線條較其他線條為黑時，請問其負圓柱鏡散光的角度軸為：",
    "o": [
     "30 度",
     "45 度",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['opt-114-2-opt3'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "使用近距離紅綠測試（near duochrome）檢測患者調節反應（accommodative response） ，若患者回答綠色背景視標較為清晰，下列敘述何者最正確？",
+   "q": "使用近距離紅綠測試（near duochrome）檢測患者調節反應（accommodative response），若患者回答綠色背景視標較為清晰，下列敘述何者最正確？",
    "o": [
     "調節遲滯（lag of accommodation），紅色光聚焦在視網膜後",
     "調節遲滯，綠色光聚焦在視網膜後",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['opt-114-2-opt3'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "對左眼進行四個稜鏡度基底朝外檢測（4 prism diopter base out test）時，發現有同向性轉向運動（versional movement） ，但卻沒有看到融像性聚散運動（fusional vergence movement） 。有關上述情形，下列何者正確？",
+   "q": "對左眼進行四個稜鏡度基底朝外檢測（4 prism diopter base out test）時，發現有同向性轉向運動（versional movement），但卻沒有看到融像性聚散運動（fusional vergence movement）。有關上述情形，下列何者正確？",
    "o": [
     "右眼是有問題的眼睛",
     "左眼是有問題的眼睛",

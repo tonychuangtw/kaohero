@@ -667,7 +667,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "type": "single",
    "q": "18歲男性，過去身體健康良好。此次因發燒及咳嗽數天到門診就醫，其胸部X光檢查呈現雙下肺野的肺炎，血液白血球數目為7.91 × 10³/μL。下列何者是最可能的致病菌？",
    "o": [
-    "金黃色葡萄球菌（ Staphylococcus aureus）",
+    "金黃色葡萄球菌（Staphylococcus aureus）",
     "黴漿菌（Mycoplasma pneumoniae）",
     "肺炎克雷伯氏菌（Klebsiella pneumoniae）",
     "綠膿桿菌（Pseudomonas aeruginosa）"
@@ -837,7 +837,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "q": "有關醫療照護相關感染肺炎致病原之敘述，下列敘述何者最不適當？",
    "o": [
     "口咽移生之抗藥性菌嗆咳，是發生醫療照護相關感染肺炎的危險因子",
-    "住院4天內發生早發性（early onset）醫療照護相關感染肺炎，致病原主要為社區性病原，如肺炎鏈球菌（ Streptococcus pneumoniae）或嗜血流感桿菌（Haemophilus influenzae）",
+    "住院4天內發生早發性（early onset）醫療照護相關感染肺炎，致病原主要為社區性病原，如肺炎鏈球菌（Streptococcus pneumoniae）或嗜血流感桿菌（Haemophilus influenzae）",
     "若培養未發現特定的抗藥性致病原，使用抗生素短期治療（8天）能減少病人後續抗藥性菌移生",
     "床頭抬高15～20度是可以減少發生醫療照護相關感染肺炎的標準作業"
    ],

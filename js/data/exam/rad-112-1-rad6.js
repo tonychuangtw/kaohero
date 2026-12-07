@@ -77,10 +77,10 @@ window.APP_EXAM_PAPERS['rad-112-1-rad6'] = {
    "type": "single",
    "q": "放射性碘同位素，下列何者為 100% β⁻ decay？",
    "o": [
-    "125I",
-    "131I",
-    "124I",
-    "123I"
+    "¹²⁵I",
+    "¹³¹I",
+    "¹²⁴I",
+    "¹²³I"
    ],
    "a": 1,
    "exp": "✅ (B) ¹³¹I 經 β⁻ 衰變成 ¹³¹Xe。子核仍可放出 γ 光子，所以「100% β⁻ 衰變」與伴隨 γ 射線並不矛盾。\n❌ (A) ¹²⁵I 經電子捕獲形成 ¹²⁵Te。\n❌ (C) ¹²⁴I 經正子放射或電子捕獲形成 ¹²⁴Te。\n❌ (D) ¹²³I 經電子捕獲形成 ¹²³Te，可利用隨後放出的 γ 光子造影。\n📚 出處：醫用放射碘同位素的衰變模式"
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['rad-112-1-rad6'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-ECD 製備過程中，99mTc-pertechnetate 先與下列何者形成螯合物，再經配位子交換（ligand exchange）得到99mTc-ECD？",
+   "q": "⁹⁹ᵐTc-ECD 製備過程中，⁹⁹ᵐTc-pertechnetate 先與下列何者形成螯合物，再經配位子交換（ligand exchange）得到⁹⁹ᵐTc-ECD？",
    "o": [
     "EDTA",
     "tartrate",
@@ -105,10 +105,10 @@ window.APP_EXAM_PAPERS['rad-112-1-rad6'] = {
    "type": "single",
    "q": "下列放射性藥物何者較常使用親電性氟化反應機制進行標幟？",
    "o": [
-    "18F-FDG",
-    "18F-florbetaben",
-    "18F-fluorodopa",
-    "18F-fluorothymidine"
+    "¹⁸F-FDG",
+    "¹⁸F-florbetaben",
+    "¹⁸F-fluorodopa",
+    "¹⁸F-fluorothymidine"
    ],
    "a": 2,
    "exp": "✅ (C) ¹⁸F-fluorodopa 的經典標幟法以親電性氟試劑將 ¹⁸F 引入芳香環。現今也有親核性合成途徑。\n❌ (A) ¹⁸F-FDG 常以親核性 ¹⁸F⁻ 取代糖前驅物的離去基。\n❌ (B) ¹⁸F-florbetaben 通常透過親核取代標幟側鏈。\n❌ (D) ¹⁸F-fluorothymidine 通常以親核性 ¹⁸F⁻ 標幟糖環的 3′ 位。\n📚 出處：PET 放射藥物的親電性與親核性氟化"
@@ -131,12 +131,12 @@ window.APP_EXAM_PAPERS['rad-112-1-rad6'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "依據下圖，磷酸酯配位基可與 99mTc 形成何種骨骼造影劑？",
+   "q": "依據下圖，磷酸酯配位基可與 ⁹⁹ᵐTc 形成何種骨骼造影劑？",
    "o": [
-    "99mTc-PYP",
-    "99mTc-MDP",
-    "99mTc-HDP",
-    "99mTc-HEDP"
+    "⁹⁹ᵐTc-PYP",
+    "⁹⁹ᵐTc-MDP",
+    "⁹⁹ᵐTc-HDP",
+    "⁹⁹ᵐTc-HEDP"
    ],
    "a": 2,
    "fig": "img/q/112020_309_66_9.webp",
@@ -400,7 +400,7 @@ window.APP_EXAM_PAPERS['rad-112-1-rad6'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "111In-octreotide 於靜脈注射後，該藥物除聚積於神經內分泌腫瘤外，下列何器官可能因放射藥物聚積而有顯著之輻射吸收劑量？",
+   "q": "¹¹¹In-octreotide 於靜脈注射後，該藥物除聚積於神經內分泌腫瘤外，下列何器官可能因放射藥物聚積而有顯著之輻射吸收劑量？",
    "o": [
     "甲狀腺",
     "腎臟",
@@ -414,7 +414,7 @@ window.APP_EXAM_PAPERS['rad-112-1-rad6'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "99mTc-MDP 骨骼掃描時，在下列那些器官出現放射活性增加，可能代表 99mTc-MDP 解離產生99mTc-pertechnetate？",
+   "q": "⁹⁹ᵐTc-MDP 骨骼掃描時，在下列那些器官出現放射活性增加，可能代表 ⁹⁹ᵐTc-MDP 解離產生⁹⁹ᵐTc-pertechnetate？",
    "o": [
     "唾液腺、甲狀腺、胃",
     "唾液腺、胃、肝臟",
@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['rad-112-1-rad6'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "18F-FDG 不建議常規使用在下列何種癌症檢測？",
+   "q": "¹⁸F-FDG 不建議常規使用在下列何種癌症檢測？",
    "o": [
     "肺癌（lung cancer）",
     "大腸直腸癌（colorectal cancer）",
@@ -484,7 +484,7 @@ window.APP_EXAM_PAPERS['rad-112-1-rad6'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "18F-FDG PET 檢查時，計算腫瘤處的 SUV（standard uptake value）需要那些參數？",
+   "q": "¹⁸F-FDG PET 檢查時，計算腫瘤處的 SUV（standard uptake value）需要那些參數？",
    "o": [
     "腫瘤處和全身的總計數（total counts）、受檢者體重",
     "腫瘤處的平均放射活性（mean radioactivity）、注射藥物至造影的時間長度、全身的總計數（total counts）",
@@ -644,7 +644,7 @@ window.APP_EXAM_PAPERS['rad-112-1-rad6'] = {
    "o": [
     "後位相為最佳影像",
     "骨盆腔須位於照影範圍的中間",
-    "為了保護移植腎，使用低劑量的 99mTc-MAG3 進行造影",
+    "為了保護移植腎，使用低劑量的 ⁹⁹ᵐTc-MAG3 進行造影",
     "移植腎對於放射性示蹤劑的攝取較正常腎臟慢"
    ],
    "a": 1,
@@ -953,7 +953,7 @@ window.APP_EXAM_PAPERS['rad-112-1-rad6'] = {
    "o": [
     "⁹⁹ᵐTc",
     "¹¹¹In",
-    "123I",
+    "¹²³I",
     "86Y"
    ],
    "a": 1,
@@ -965,7 +965,7 @@ window.APP_EXAM_PAPERS['rad-112-1-rad6'] = {
    "type": "single",
    "q": "下列用於胜肽受體治療（peptide receptor therapy）的放射性核種中，何者造成 DNA 損傷的效果最大？",
    "o": [
-    "90Y",
+    "⁹⁰Y",
     "¹⁷⁷Lu",
     "⁶⁷Cu",
     "²¹³Bi"
@@ -1087,7 +1087,7 @@ window.APP_EXAM_PAPERS['rad-112-1-rad6'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "在一核醫檢查中，將 131I 標幟藥物注射到病人體內，在 1 小時後採血，得到計數值為 8,000 Bq/mL；3 小時後再次採血，得到樣品計數值為 4,800 Bq/mL，已知注射前之血液樣品的計數值為 200 Bq/mL，則 131I 標幟藥物的生物半衰期約為多少小時？",
+   "q": "在一核醫檢查中，將 ¹³¹I 標幟藥物注射到病人體內，在 1 小時後採血，得到計數值為 8,000 Bq/mL；3 小時後再次採血，得到樣品計數值為 4,800 Bq/mL，已知注射前之血液樣品的計數值為 200 Bq/mL，則 ¹³¹I 標幟藥物的生物半衰期約為多少小時？",
    "o": [
     "3.9",
     "4.2",

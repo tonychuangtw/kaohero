@@ -875,7 +875,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt6'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "為防止院內感染，常對病房的醫護人員檢查是否存在著MRSA（Methicillin-resistant Staphylococcus aureus） ，以採集下列何種檢體最佳？",
+   "q": "為防止院內感染，常對病房的醫護人員檢查是否存在著MRSA（Methicillin-resistant Staphylococcus aureus），以採集下列何種檢體最佳？",
    "o": [
     "bronchoalveolar lavage",
     "rectal swab",
