@@ -373,7 +373,7 @@ window.APP_EXAM_PAPERS['rai-112-1-raib006'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "如下所示之 C++程式，其輸出為？#include<iostream>#include<string>using namespace std;class P {int ＿＿＿ xx;public:P(int x) : xx(x) {}void show(const std::string& pad = \"\") {cout << \"xx = \" << xx << pad;}};class Q : public P {int yy;public:Q(int x, int y) : P(x) , yy(y) {}void show(const std::string& pad = \"\") {P::show(\", \");cout << \"yy = \" << yy << pad;}};int main(void){Q q(3, 5);q.show(\"\\n\");return 0;}",
+   "q": "如下所示之 C++程式，其輸出為？\n#include<iostream>\n#include<string>\nusing namespace std;\nclass P {\n      int xx;\npublic:\n      P(int x) : xx(x) {}\n      void show(const std::string& pad = \"\") {\n            cout << \"xx = \" << xx << pad;\n      }\n};\nclass Q : public P {\n      int yy;\npublic:\n      Q(int x, int y) : P(x) , yy(y) {}\n      void show(const std::string& pad = \"\") {\n            P::show(\", \");\n            cout << \"yy = \" << yy << pad;\n      }\n};\nint main(void)\n{\n      Q q(3, 5);\n      q.show(\"\\n\");\n      return 0;\n}",
    "o": [
     "yy = 5, xx = 3",
     "yy = 3, xx = 5",
@@ -458,7 +458,7 @@ window.APP_EXAM_PAPERS['rai-112-1-raib006'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "給定以下類別定義：class A{friend class B;private:int data;public:A() { data=0 ; ＿＿＿ }void fa() { data=100 ; }};class B{ private:int data;public:B() { data=400 ; }void fb(A v){data=200 ;v.data=300;v.fa();cout << v.data << endl;cout << data << endl;}};若在 main()中執行以下指令，則將產生的輸出為何？A v1;B v2;v2.fb(v1);",
+   "q": "給定以下類別定義：\nclass A\n{\n     friend class B;\n     private:\n           int data;\n     public:\n        A() { data=0 ; }\n        void fa() { data=100 ; }\n};\nclass B\n{ private:\n           int data;\n     public:\n        B() { data=400 ; }\n        void fb(A v)\n                {\n                   data=200 ;\n                   v.data=300;\n                   v.fa();\n                   cout << v.data << endl;\n                   cout << data << endl;\n                 }\n};\n若在 main()中執行以下指令，則將產生的輸出為何？\nA v1;\nB v2;\nv2.fb(v1);",
    "o": [
     "100 200",
     "100 400",

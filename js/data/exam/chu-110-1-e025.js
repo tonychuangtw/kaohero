@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['chu-110-1-e025'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "關於舒伯特所作的鱒魚五重奏（Trout quintet），下列物件在 FRBR 第一組實體中，各為何者？①舒伯特鱒魚五重奏的樂譜 ＿＿＿ ②Emanuel Ax 與 Guarneri String Quartet 所演奏的鱒魚五重奏 ③1997 年由 Deutsche Grammophon 發行的鱒魚五重奏錄音光碟",
+   "q": "關於舒伯特所作的鱒魚五重奏（Trout quintet），下列物件在 FRBR 第一組實體中，各為何者？①舒伯特鱒魚五重奏的樂譜 ②Emanuel Ax 與 Guarneri String Quartet 所演奏的鱒魚五重奏 ③1997 年由 Deutsche Grammophon 發行的鱒魚五重奏錄音光碟",
    "o": [
     "①作品（work）、②表現形式（expression）、③表現形式（expression）",
     "①作品（work）、②具體呈現（manifestation）、③表現形式（expression）",

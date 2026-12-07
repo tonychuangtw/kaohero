@@ -32,7 +32,7 @@ window.APP_EXAM_PAPERS['psy-102-1-psyb001'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "以下何選項合乎 Piaget 認知發展的階段順序？ ① 形式運思期（formal operational） ＿＿＿ ② 感覺動作期（sensorimotor） ③ 具體運思期（concrete operational） ④ 前運思期（preoperational）",
+   "q": "以下何選項合乎 Piaget 認知發展的階段順序？ ① 形式運思期（formal operational） ② 感覺動作期（sensorimotor） ③ 具體運思期（concrete operational） ④ 前運思期（preoperational）",
    "o": [
     "①②③④",
     "④③②①",
@@ -190,7 +190,7 @@ window.APP_EXAM_PAPERS['psy-102-1-psyb001'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "有關注意力策略的研究指出，兒童發展注意力策略的過程，傾向循著以下那一種順序？ ① 產出缺陷 ② 控制缺陷（control deficiency）（production deficiency） ＿＿＿ ③ 使用缺陷（utilization deficiency） ④ 使用有效策略（effective strategy use）",
+   "q": "有關注意力策略的研究指出，兒童發展注意力策略的過程，傾向循著以下那一種順序？ ① 產出缺陷 ② 控制缺陷（control deficiency）（production deficiency） ③ 使用缺陷（utilization deficiency） ④ 使用有效策略（effective strategy use）",
    "o": [
     "①②③④",
     "①③②④",

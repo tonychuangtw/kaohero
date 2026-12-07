@@ -475,7 +475,7 @@ window.APP_EXAM_PAPERS['cus-109-1-cusc021'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "給予一個如下演算法 A：Algorithm A（n）{ if（n=0） return 1;if（n=1） return 1else return 2*A（n-1）+A（n-2） }則 A（5）的回傳值何者正確？",
+   "q": "給予一個如下演算法 A：\n Algorithm A（n）\n    { if（n=0） return 1;\n      if（n=1） return 1\nelse return 2*A（n-1）+A（n-2） }\n則 A（5）的回傳值何者正確？",
    "o": [
     "29",
     "31",

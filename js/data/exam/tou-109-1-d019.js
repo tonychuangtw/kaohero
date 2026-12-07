@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d019'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "1.Babamın erkek kardeşi benim ＿＿＿ olur . ＿＿＿ 2. Annemin erkek kardeşi benim ＿＿＿ olur.3. Büyük kız kardeşim benim ＿＿＿ olur.",
+   "q": "1. Babamın erkek kardeşi benim ＿＿＿ olur.\n2. Annemin erkek kardeşi benim ＿＿＿ olur.\n3. Büyük kız kardeşim benim ＿＿＿ olur.",
    "o": [
     "amcam / dayım / eniştem",
     "amcam / dayım / ablam",

@@ -294,7 +294,7 @@ window.APP_EXAM_PAPERS['phs-111-1-phs003'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "關於干擾因子（confounder） ＿＿＿ 、修飾因子（effect modifier）以及中介因子（intermediate variable, mediator）的敘述，下列何者正確？",
+   "q": "關於干擾因子（confounder）、修飾因子（effect modifier）以及中介因子（intermediate variable, mediator）的敘述，下列何者正確？",
    "o": [
     "透過分層分析，可以將干擾因子以及中介因子區分開來",
     "某因子可能在同一個研究中，同時為干擾因子與修飾因子",

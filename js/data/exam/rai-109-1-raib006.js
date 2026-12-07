@@ -230,7 +230,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raib006'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "以 C++宣告一個名為 unknown 的類別（class）如下圖所示。若接下來我們宣告 uu 為對應到該類別（class）的一個物件，再依序執行以下四個指令：uu.put(1)、uu.put(2)、uu.put(3)、uu.get()，則所回傳的值為下列何者？class unknown {private:int front, rear;int components[50];public:unknown ( ) ＿＿＿ { ＿＿＿ front = -1;rear = -1; };int get ( ) { ＿＿＿ front = front +1;return components [front];}void put (int d) { rear = rear + 1;components[rear] = d;}};",
+   "q": "以 C++宣告一個名為 unknown 的類別（class）如下圖所示。若接下來我們宣告 uu 為對應到該類別（class）的一個物件，再依序執行以下四個指令：uu.put(1)、uu.put(2)、uu.put(3)、uu.get()，則所回傳的值為下列何者？\nclass unknown {\nprivate:\n     int front, rear;\n     int components[50];\npublic:\n     unknown ( ) { front = -1;\n                     rear = -1; };\n     int get ( ) { front = front +1;\n               return components [front];}\n     void put (int d) { rear = rear + 1;\n                    components[rear] = d;}\n};",
    "o": [
     "-1",
     "1",

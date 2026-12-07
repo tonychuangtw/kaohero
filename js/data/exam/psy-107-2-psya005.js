@@ -305,7 +305,7 @@ window.APP_EXAM_PAPERS['psy-107-2-psya005'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "DSM-5 中有關社交溝通障礙（social communication disorder）和自閉症類群障礙症 ＿＿＿ （autism spectrum disorder）的鑑別診斷，主要的區分為何？",
+   "q": "DSM-5 中有關社交溝通障礙（social communication disorder）和自閉症類群障礙症（autism spectrum disorder）的鑑別診斷，主要的區分為何？",
    "o": [
     "語言溝通障礙",
     "非語言溝通障礙",

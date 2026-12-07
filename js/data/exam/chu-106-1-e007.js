@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['chu-106-1-e007'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列那位英國政治人物對社會福利發展提出「要大社會，不要大政府」 ＿＿＿ （Big Society, Not Big Government）？",
+   "q": "下列那位英國政治人物對社會福利發展提出「要大社會，不要大政府」（Big Society, Not Big Government）？",
    "o": [
     "東尼布萊爾（Tony Blair）",
     "柴契爾夫人（Margaret Thatcher）",

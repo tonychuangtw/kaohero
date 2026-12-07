@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['pol-107-1-b013'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "關於土壤物證之鑑定分析，下列那些是正確有效的鑑識方法：①外觀紋理比較（gross appearance ＿＿＿ comparison） ＿＿＿ ②密度分布比較（density comparison） ③重量精準比對（precise weight comparison）„ ＿＿＿ ④粒子大小比對（grain size comparison） ⑤雙折光特性檢測（birefringence measurement）",
+   "q": "關於土壤物證之鑑定分析，下列那些是正確有效的鑑識方法：①外觀紋理比較（gross appearance comparison） ②密度分布比較（density comparison） ③重量精準比對（precise weight comparison）„ ④粒子大小比對（grain size comparison） ⑤雙折光特性檢測（birefringence measurement）",
    "o": [
     "①②③④⑤",
     "②③④⑤",

@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d007'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "Möchten Sie noch eine Tasse Kaffee? ＿＿＿ -- Ja, gerne, ich trinke noch ＿＿＿ .",
+   "q": "Möchten Sie noch eine Tasse Kaffee?\n-- Ja, gerne, ich trinke noch ＿＿＿ .",
    "o": [
     "einen",
     "eins",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d007'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "A: Ich habe Fieber! ＿＿＿ B: Dann ＿＿＿ doch die Tabletten!",
+   "q": "A: Ich habe Fieber!\nB: Dann ＿＿＿ doch die Tabletten!",
    "o": [
     "nehmen",
     "nimm",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d007'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Frau Schmidt! Schmeckt ＿＿＿ der Schinkensalat von diesem Restaurant? ＿＿＿ -- Ja, der schmeckt ＿＿＿ ganz gut.",
+   "q": "Frau Schmidt! Schmeckt ＿＿＿ der Schinkensalat von diesem Restaurant?\n-- Ja, der schmeckt ＿＿＿ ganz gut.",
    "o": [
     "dir…mir",
     "Ihnen… mir",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d007'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Wie ＿＿＿ 100 Gramm Ementaler Käse? ＿＿＿ -- 1,29 Euro.",
+   "q": "Wie ＿＿＿ 100 Gramm Ementaler Käse? -- 1,29 Euro.",
    "o": [
     "viel kostet",
     "viel kosten",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d007'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "＿＿＿ sollen wir die Bücher schenken? ＿＿＿ -- Frau Hofmann.",
+   "q": "＿＿＿ sollen wir die Bücher schenken?\n-- Frau Hofmann.",
    "o": [
     "Was",
     "Wem",

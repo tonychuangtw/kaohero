@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['chu-104-1-e025'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下列那幾項計畫是由 OCLC 所推動的權威紀錄計畫？①VIAF ＿＿＿ ②NACO ③WorldCat Identities Project ④CORC",
+   "q": "下列那幾項計畫是由 OCLC 所推動的權威紀錄計畫？①VIAF ②NACO ③WorldCat Identities Project ④CORC",
    "o": [
     "①③",
     "①④",

@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['gao-113-1-g024'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "1992 年 6 月在巴西舉行的「聯合國環境與發展會議」又稱為地球高峰會議（Earth Summit） ＿＿＿ ，該次會議獲致許多重大的成果，其中不包括通過：",
+   "q": "1992 年 6 月在巴西舉行的「聯合國環境與發展會議」又稱為地球高峰會議（Earth Summit），該次會議獲致許多重大的成果，其中不包括通過：",
    "o": [
     "里約環境與發展宣言（Rio Declaration on Environment and Development）",
     "二十一世紀議程（Agenda 21）",

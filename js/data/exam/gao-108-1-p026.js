@@ -204,7 +204,7 @@ window.APP_EXAM_PAPERS['gao-108-1-p026'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "樹（tree）中每一節點有 data、left、right 三個欄位。data 儲存資料而 left 和 right 兩個指標分別指向左子樹和右子樹。類似 C++的函式（）如下void print（node*x）{if（（x->left）!=NULL）{print（x->left）;print（x->left）;}cout<< x->data;}針對下列的樹，呼叫 print(p)結果為何？",
+   "q": "樹（tree）中每一節點有 data、left、right 三個欄位。data 儲存資料而 left 和 right 兩個指標分別指向左子樹和右子樹。類似 C++的函式（）如下\n   void print（node*x）{\n   if（（x->left）!=NULL）{\n   print（x->left）;\n   print（x->left）;\n}\ncout<< x->data;\n}\n針對下列的樹，呼叫 print(p)結果為何？",
    "o": [
     "20、20、32、20、20、32、10",
     "20、32、10",

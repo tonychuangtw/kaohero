@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raib006'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "常見的 TCP 阻斷式攻擊（Denial-of-Service Attack） ＿＿＿ ，主要是利用 TCP 標頭代碼欄位中的下列何種旗標（Flag）？",
+   "q": "常見的 TCP 阻斷式攻擊（Denial-of-Service Attack），主要是利用 TCP 標頭代碼欄位中的下列何種旗標（Flag）？",
    "o": [
     "ACK",
     "URG",
@@ -340,7 +340,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raib006'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "一圖（Graph）G 有 n 個節點（Vertices）以及 e 個邊（Edges） ＿＿＿ ，若用相鄰矩陣（Adjacency matrix）A 來表示 G，則 A 中的元素（Elements）應該有幾個？",
+   "q": "一圖（Graph）G 有 n 個節點（Vertices）以及 e 個邊（Edges），若用相鄰矩陣（Adjacency matrix）A 來表示 G，則 A 中的元素（Elements）應該有幾個？",
    "o": [
     "n",
     "n2",
@@ -547,7 +547,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raib006'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "假設 a, b, c, d, e, f 是類別 CLS 的六個物件變數（object variables），下列 C++語言程式片段，a, b, c, d, e, f六個物件的建構（construct）順序為何？void foo(void) {CLS a;static CLS b;&frac14;}CLS c;int main(void) {CLS d;static CLS e;if (1){CLS f; &frac14;}foo();&frac14;}",
+   "q": "假設 a, b, c, d, e, f 是類別 CLS 的六個物件變數（object variables），下列 C++語言程式片段，a, b, c, d, e, f六個物件的建構（construct）順序為何？\nvoid foo(void) {\n  CLS a;\n  static CLS b;\n  &frac14;\n}\nCLS c;\nint main(void) {\n    CLS d;\n    static CLS e;\n    if (1){CLS f; &frac14;}\n    foo();\n   &frac14;\n}",
    "o": [
     "abcdef",
     "defabc",

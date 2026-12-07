@@ -188,7 +188,7 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb025'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式後，產生的輸出為何？#include<stdio.h>main(){int a[] = {3, 0};int b[] = {1, 2, 3, 10};printf(\"%d\", b[1]/a[1]);}",
+   "q": "執行下列 C 程式後，產生的輸出為何？\n#include<stdio.h>\nmain()\n{\n  int a[] = {3, 0};\n  int b[] = {1, 2, 3, 10};\n  printf(\"%d\", b[1]/a[1]);\n}",
    "o": [
     "0.5",
     "0.333",
@@ -334,7 +334,7 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb025'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "如下所示之 C 程式，其輸出為下列何者？#include<stdio.h>int func(int a, int b){int p;if (b == 0) return 1;p = func (a, b / 2);p *= p;return (b % 2) ? a * p : p;}int main(int argc, char *argv){printf(\"%d\\n\", func(2, 11));return 0;}",
+   "q": "如下所示之 C 程式，其輸出為下列何者？\n#include<stdio.h>\nint func(int a, int b)\n{\n      int p;\n      if (b == 0) return 1;\n      p = func (a, b / 2);\n      p *= p;\n      return (b % 2) ? a * p : p;\n}\nint main(int argc, char *argv)\n{\n      printf(\"%d\\n\", func(2, 11));\n      return 0;\n}",
    "o": [
     "211",
     "2048",
@@ -348,7 +348,7 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb025'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式後，產生的輸出為何？#include<stdio.h>int main(){int i;for(i= 0; i < 3; i++){switch(i){case 0: break;case 1: printf(\"one \");case 2: printf(\"two \");case 3: printf(\"three \");}printf(\"four \");}return 0;}",
+   "q": "執行下列 C 程式後，產生的輸出為何？\n#include<stdio.h>\nint main(){\n  int i;\n  for(i= 0; i < 3; i++){\n    switch(i){\n       case 0: break;\n       case 1: printf(\"one \");\n       case 2: printf(\"two \");\n       case 3: printf(\"three \");\n    }\n    printf(\"four \");\n  }\n  return 0;\n}",
    "o": [
     "four one four two four",
     "four one two three four two three four",
@@ -362,7 +362,7 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb025'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "對下列之 C 函式：int f(char *s, char *t){char *p1,*p2;for (p1 = s; *p1; p1++){for (p2 = t; *p2; p2++)if (*p1 == *p2) break;if (*p2 == '\\0') break;}return p1-s;}若執行此函式呼叫 f(\"abcd\", \"babc\"), 所得到的回傳值為何？",
+   "q": "對下列之 C 函式：\nint f(char *s, char *t)\n{\n char *p1,*p2;\nfor (p1 = s; *p1; p1++)\n{\n    for (p2 = t; *p2; p2++)\n        if (*p1 == *p2) break;\n   if (*p2 == '\\0') break;\n}\nreturn p1-s;\n}\n若執行此函式呼叫 f(\"abcd\", \"babc\"), 所得到的回傳值為何？",
    "o": [
     "0",
     "1",
@@ -376,7 +376,7 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb025'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 程式的執行結果為何？int fn(char s[]){int i=0, num=0;while (s[i])if (str[i++]=='e')num++;return num;}int main(){char c[]=\"To be or not to be, that's the question\";printf(\"%d\", fn(c));return 0;}",
+   "q": "下列 C 程式的執行結果為何？\nint fn(char s[])\n{\n int i=0, num=0;\n while (s[i])\n   if (str[i++]=='e')\n    num++;\n return num;\n}\nint main()\n{\n char c[]=\"To be or not to be, that's the question\";printf(\"%d\", fn(c));\n return 0;\n}",
    "o": [
     "1",
     "2",
@@ -390,7 +390,7 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb025'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式後，產生的輸出為何？#include <stdio.h>int f (int *a) {int i, t;t = *a;for( i=1; i<t; i++ ) {*a += t;}return t;}main() {int x =5, y =0;y = f(&x);printf(“%d, %d\\n”, x, y);}",
+   "q": "執行下列 C 程式後，產生的輸出為何？\n#include <stdio.h>\nint f (int *a) {\n    int i, t;\n    t = *a;\n    for( i=1; i<t; i++ ) {\n        *a += t;\n    }\n    return t;\n}\nmain() {\n    int x =5, y =0;\n     y = f(&x);\n    printf(“%d, %d\\n”, x, y);\n}",
    "o": [
     "5, 5",
     "5, 25",
@@ -417,7 +417,7 @@ window.APP_EXAM_PAPERS['cus-111-1-cusb025'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "給定以下類別定義：class A{public:A() { cout << \":::\" ; }A(int a) { cout << \"***\" ; }A(int a,int b) { cout << \"$$$\" ; }private:};若在 main()中執行以下指令，則將產生的輸出為何？A v1;A v2(1,2);A v3(3);",
+   "q": "給定以下類別定義：\nclass A\n{\n public:\n      A() { cout << \":::\" ; }\n      A(int a) { cout << \"***\" ; }\n      A(int a,int b) { cout << \"$$$\" ; }\n private:\n};\n若在 main()中執行以下指令，則將產生的輸出為何？\nA v1;\nA v2(1,2);\nA v3(3);",
    "o": [
     "$$$***",
     ":::$$$***",

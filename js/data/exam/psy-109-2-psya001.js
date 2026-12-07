@@ -526,7 +526,7 @@ window.APP_EXAM_PAPERS['psy-109-2-psya001'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "在漢斯偷藥的實驗中，阿龍說： ＿＿＿ 「漢斯應該偷藥，因為吃了藥，漢斯的太太病就會好了，漢斯和太太都會很開心！」，阿龍的看法屬於柯爾柏格（L. Kohlberg）道德發展理論的那一個階段？",
+   "q": "在漢斯偷藥的實驗中，阿龍說：「漢斯應該偷藥，因為吃了藥，漢斯的太太病就會好了，漢斯和太太都會很開心！」，阿龍的看法屬於柯爾柏格（L. Kohlberg）道德發展理論的那一個階段？",
    "o": [
     "道德後循規期（postconventional level of morality）",
     "道德前循規期（preconventional level of morality）",

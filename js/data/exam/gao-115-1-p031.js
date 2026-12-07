@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['gao-115-1-p031'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "根據古典學派的貨幣數量說（quantity theory of money）， ＿＿＿ 「貨幣中立性」（money neutrality）係指：",
+   "q": "根據古典學派的貨幣數量說（quantity theory of money），「貨幣中立性」（money neutrality）係指：",
    "o": [
     "擴張性貨幣政策能提升產出",
     "貨幣變動僅影響名目變數",

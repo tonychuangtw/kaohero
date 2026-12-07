@@ -261,7 +261,7 @@ window.APP_EXAM_PAPERS['pol-110-1-b013'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "以偏光顯微鏡（polarized light microscopy）判定證物是否具有非均向性（anisotropic） ＿＿＿ ，下列敘述何者正確？",
+   "q": "以偏光顯微鏡（polarized light microscopy）判定證物是否具有非均向性（anisotropic），下列敘述何者正確？",
    "o": [
     "將起偏鏡與檢偏鏡設定於互相平行的位置，並旋轉樣品一圈，當消光現象於 4 個特定角度產生時，則可判定其為具有雙折射性的非均向樣品",
     "完成柯勒照明（Köhler illumination）設定即可判定，並旋轉樣品一圈，當消光現象於 4 個特定角度產生時，則可判定其為具有雙折射性的非均向樣品",

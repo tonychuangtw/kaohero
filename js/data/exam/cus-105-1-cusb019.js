@@ -514,7 +514,7 @@ window.APP_EXAM_PAPERS['cus-105-1-cusb019'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 程式執行後的輸出為何？# define ADD(x,y) x+y# define DIV(x,y) x/yint main(void){int x = 5, y = 15, z = 4;printf(\"%d\\n\", DIV(y,z)*ADD(x,y));}",
+   "q": "下列 C 程式執行後的輸出為何？\n# define ADD(x,y) x+y\n# define DIV(x,y) x/y\nint main(void)\n{\n  int x = 5, y = 15, z = 4;\n  printf(\"%d\\n\", DIV(y,z)*ADD(x,y));\n}",
    "o": [
     "30",
     "33",
@@ -528,7 +528,7 @@ window.APP_EXAM_PAPERS['cus-105-1-cusb019'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 程式從開始執行到結束，共呼叫幾次 foo 函式（function）？int foo(int a){if ((a==0) || (a==1)) return 1;else return (foo(a-1) + foo(a-2));}int main(void){printf(\"%d\\n\", foo(5));}",
+   "q": "下列 C 程式從開始執行到結束，共呼叫幾次 foo 函式（function）？\nint foo(int a)\n{\n  if ((a==0) || (a==1)) return 1;\n  else return (foo(a-1) + foo(a-2));\n}\nint main(void)\n{\n  printf(\"%d\\n\", foo(5));\n}",
    "o": [
     "1",
     "7",

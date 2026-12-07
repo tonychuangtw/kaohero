@@ -967,7 +967,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l001'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "聽到機長廣播在飛行途中將遭遇 Clear Air Turbulence，領隊應提醒團員回座位，並且採取下列何 ＿＿＿ 項動作？",
+   "q": "聽到機長廣播在飛行途中將遭遇 Clear Air Turbulence，領隊應提醒團員回座位，並且採取下列何項動作？",
    "o": [
     "Put on Life Vest",
     "Inflate Life Vest",

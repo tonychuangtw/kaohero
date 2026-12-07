@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "Lei esce dall’albergo, va dritto fino al terzo incrocio, poi gira a sinistra, va sempre dritto fino a una piazza, ＿＿＿ poi gira a destra e subito dopo trova la Cassa di Risparmio.",
+   "q": "Lei esce dall’albergo, va dritto fino al terzo incrocio, poi gira a sinistra, va sempre dritto fino a una piazza, poi gira a destra e subito dopo trova la Cassa di Risparmio.",
    "o": [
     "Sei in banca e il cassiere ti spiega la strada per andare alla stazione.",
     "Alla reception ti spiegano come arrivare alla banca più vicina.",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "Milano, 2 marzo 2011\nConfermo la prenotazione telefonica di una camera singola con bagno presso il vostro albergo dal 10 al 12 ＿＿＿ marzo. Distinti saluti. Giorgio Celli",
+   "q": "Milano, 2 marzo 2011\nConfermo la prenotazione telefonica di una camera singola con bagno presso il vostro albergo dal 10 al 12 marzo. Distinti saluti. Giorgio Celli",
    "o": [
     "Disdici una prenotazione di una camera per una persona.",
     "L’hotel conferma la tua prenotazione dal 10 al 12 marzo.",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "Buongiorno, vorrei sapere se è possibile aggiungere un letto alla camera matrimoniale per la nostra ＿＿＿ bambina di 9 anni.",
+   "q": "Buongiorno, vorrei sapere se è possibile aggiungere un letto alla camera matrimoniale per la nostra bambina di 9 anni.",
    "o": [
     "Telefoni a un albergo per prenotare una camera per la figlia.",
     "Telefoni a un albergo per confermare una prenotazione.",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Egregio signor Rossi, La preghiamo di comunicarci prima del viaggio a Taiwan se Lei o uno dei Suoi ＿＿＿ familiari è vegetariano o vegano o se soffre di allergie alimentari.",
+   "q": "Egregio signor Rossi, La preghiamo di comunicarci prima del viaggio a Taiwan se Lei o uno dei Suoi familiari è vegetariano o vegano o se soffre di allergie alimentari.",
    "o": [
     "Scrivi a un cliente per sapere se gli piace la cucina taiwanese",
     "Scrivi a un cliente per sapere se i suoi familiari hanno richieste particolari sulle camere",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d013'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Si annuncia alla gentile clientela che verrà effettuato uno sconto del 10% alla cassa su tutti i prodotti ＿＿＿ ortofrutticoli in vendita.",
+   "q": "Si annuncia alla gentile clientela che verrà effettuato uno sconto del 10% alla cassa su tutti i prodotti ortofrutticoli in vendita.",
    "o": [
     "Offerta ai clienti di una ditta di assicurazioni",
     "Offerta ai clienti di un bar",

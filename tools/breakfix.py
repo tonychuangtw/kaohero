@@ -2,7 +2,7 @@
 """原卷另起一行、題庫卻接成一串的地方，補回換行（對話、條列、詩、表格列）。
 認法：原卷那一行離右邊界還放得下下一行的第一個詞，卻換行了＝刻意換行。
 用法：~/.venvs/pdf/bin/python tools/breakfix.py out.json [pid…]   → node tools/set-wrap.js out.json --write
-輸出 [{pid,n,f,i,old,new}]，f＝q／psg。轉檔時在折行處誤插的「＿＿＿」，原卷那裡沒有填空線就一併拿掉（ghost＝拿掉幾處）。有圖的題不動題幹（圖裡的字會混進來）。"""
+輸出 [{pid,n,f,i,old,new}]，f＝q／psg。轉檔時在折行處誤插的「＿＿＿」，原卷那裡沒有填空線就一併拿掉（ghost＝拿掉幾處）。有圖的題只動程式碼（圖裡的字會混進來）。"""
 import sys, os, re, json, subprocess
 from concurrent.futures import ProcessPoolExecutor
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -13,6 +13,7 @@ END = re.compile(r'[。？！：:;?!.」』”"\'）)】]$')
 HEAD = re.compile(r'[甲乙丙丁戊己庚辛][、：:.]|[①-⑩]|[一二三四五六七八][、.]|[A-Z][a-z]*[:：]|下列|試問|請問')
 MED = set('den doc pha rt- ot- pt- mid rad vet mlt nur nut slp aud opt psy dtt tcm phs vtr'.split())
 CJK = re.compile('[぀-鿿]')
+CODE = re.compile(r'#include|#define|# ?define|printf|cout|void |int |public |class |System\.out|return')
 ns = lambda s: re.sub(r'[\s＿_]+', '', s)
 
 def joints(pdf):
@@ -66,7 +67,7 @@ def work(a):
     for q in qs:
         for f in ('q', 'psg'):
             s = q.get(f)
-            if not s or (f == 'q' and q.get('fig')) or '｜' in s: continue
+            if not s or '｜' in s or (f == 'q' and q.get('fig') and not CODE.search(s)): continue
             idx = [i for i, c in enumerate(s) if not re.match(r'[\s＿_]', c)]
             t = ''.join(s[i] for i in idx); cut = []
             for k in range(2, len(t)):
@@ -75,6 +76,7 @@ def work(a):
                 if v: cut.append((k, v))
             # 程式碼保留縮排（Python 靠縮排才看得懂）
             code = f == 'q' and len(cut) >= 2 and len(re.findall(r'[;；{}]|[a-zA-Z0-9] ?[-+*]?= ?[a-zA-Z0-9(\[]|def |print|while|else|return|for ?\(|End|SELECT|FROM', s, re.I)) >= 3 and bool(re.search(r'程式|語言|執行|演算法|虛擬碼|指令|函[式數]|SQL|[;；{}]|語法|輸出', s))
+            if f == 'q' and q.get('fig') and not code: continue
             if not code: cut = [(k, v) for k, v in cut if sure(pid, f, t, k, v[2])]
             if not cut: continue
             base = min((v[0] for _, v in cut), default=0)

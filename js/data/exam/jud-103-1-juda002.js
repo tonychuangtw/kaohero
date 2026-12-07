@@ -442,7 +442,7 @@ window.APP_EXAM_PAPERS['jud-103-1-juda002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Over the ensuing century, with our increased knowledge of the wild and its ____ , the old city zoo began to wither ＿＿＿ and fade.",
+   "q": "Over the ensuing century, with our increased knowledge of the wild and its ____ , the old city zoo began to wither and fade.",
    "o": [
     "fangs",
     "inhabitants",
@@ -456,7 +456,7 @@ window.APP_EXAM_PAPERS['jud-103-1-juda002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "TV advertisers may be reluctant to sponsor a program that deals with ____ social issues. If they do, they may insist ＿＿＿ that the issues be portrayed delicately.",
+   "q": "TV advertisers may be reluctant to sponsor a program that deals with ____ social issues. If they do, they may insist that the issues be portrayed delicately.",
    "o": [
     "controversial",
     "eccentric",
@@ -484,7 +484,7 @@ window.APP_EXAM_PAPERS['jud-103-1-juda002'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "There is much ____ about the use of animals in scientific studies; some believe it is necessary because it helps cure ＿＿＿ diseases, while some think it is cruel and should be stopped.",
+   "q": "There is much ____ about the use of animals in scientific studies; some believe it is necessary because it helps cure diseases, while some think it is cruel and should be stopped.",
    "o": [
     "controversy",
     "distraction",
@@ -526,7 +526,7 @@ window.APP_EXAM_PAPERS['jud-103-1-juda002'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, which of the following plants will grow and produce crops when irrigated by seawater ＿＿＿ with over 5 ppt salt?",
+   "q": "According to the passage, which of the following plants will grow and produce crops when irrigated by seawater with over 5 ppt salt?",
    "o": [
     "Barley",
     "Wheat",

@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['pol-111-1-b010'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "Elmore（1978）將政策執行的組織研究分為四種模式：系統管理模式（systems management model） ＿＿＿ 、官僚過程模式（bureaucratic process model）、組織發展模式（organizational development model）、衝突協調模式（conflict and bargaining model），若用上述四模式與警察機關組織文化相呼應，下列敘述何者正確？",
+   "q": "Elmore（1978）將政策執行的組織研究分為四種模式：系統管理模式（systems management model）、官僚過程模式（bureaucratic process model）、組織發展模式（organizational development model）、衝突協調模式（conflict and bargaining model），若用上述四模式與警察機關組織文化相呼應，下列敘述何者正確？",
    "o": [
     "以官僚過程模式的思維，警察機關發展出以破案為目標及績效掛帥的組織文化是可以預期的",
     "以組織發展模式的思維，行政人員對例行承辦工作的熟悉，架空了來自長官的控制力量，警察組織基層承辦人與業者的掛勾可能在此情況下產生",

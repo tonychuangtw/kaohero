@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "The man who successfully transplants or “introduces” into a new habitat any persistent species of living ＿＿＿ thing _____ a very grave responsibility.",
+   "q": "The man who successfully transplants or “introduces” into a new habitat any persistent species of living thing _____ a very grave responsibility.",
    "o": [
     "allocates",
     "assumes",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "A number of major zoos have already closed down their elephant and chimpanzee exhibits because of the ＿＿＿ psychological _____ those animals have been shown to suffer in captivity.",
+   "q": "A number of major zoos have already closed down their elephant and chimpanzee exhibits because of the psychological _____ those animals have been shown to suffer in captivity.",
    "o": [
     "ambience",
     "grudge",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "Public aid to the needy tends to _____ the more vulnerable members of the society, and the welfare system ＿＿＿ may bring about failure.",
+   "q": "Public aid to the needy tends to _____ the more vulnerable members of the society, and the welfare system may bring about failure.",
    "o": [
     "apprehend",
     "confiscate",
@@ -74,7 +74,7 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "There is no writing well without reading well. The two activities are _____ connected; they are like sound ＿＿＿ and echo, body and shadow.",
+   "q": "There is no writing well without reading well. The two activities are _____ connected; they are like sound and echo, body and shadow.",
    "o": [
     "deliberately",
     "intimately",
@@ -88,7 +88,7 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Jennifer has always had a low _____ for spicy food; sometimes even a mild curry sauce can become too ＿＿＿ overwhelming for her, not to mention red hot pepper sauce.",
+   "q": "Jennifer has always had a low _____ for spicy food; sometimes even a mild curry sauce can become too overwhelming for her, not to mention red hot pepper sauce.",
    "o": [
     "hardship",
     "responsibility",
@@ -102,7 +102,7 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Judy achieved huge success as a child actress when she was twelve. However, her career lost _____ when ＿＿＿ she grew up. She later played mostly minor or supporting roles.",
+   "q": "Judy achieved huge success as a child actress when she was twelve. However, her career lost _____ when she grew up. She later played mostly minor or supporting roles.",
    "o": [
     "empathy",
     "sentiment",
@@ -116,7 +116,7 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Suffering from years of economic recession, people were hoping that the new Prime Minister would soon ＿＿＿ resolve the national _____ crisis.",
+   "q": "Suffering from years of economic recession, people were hoping that the new Prime Minister would soon resolve the national _____ crisis.",
    "o": [
     "blatant",
     "fiscal",
@@ -130,7 +130,7 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Many of Jessie’s friends were _____ invited to a dinner party held in a five-star hotel to celebrate her 18th ＿＿＿ birthday.",
+   "q": "Many of Jessie’s friends were _____ invited to a dinner party held in a five-star hotel to celebrate her 18th birthday.",
    "o": [
     "cordially",
     "forlornly",
@@ -144,7 +144,7 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "When asked about whether a patient is going to make it, doctors, wary of raising false hopes, have always ＿＿＿ been _____ in their replies.",
+   "q": "When asked about whether a patient is going to make it, doctors, wary of raising false hopes, have always been _____ in their replies.",
    "o": [
     "arbitrary",
     "dogmatic",
@@ -158,7 +158,7 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "He was repeatedly mortified by the subtle details of _____: the pointiness of the bones, the shriveled gums, ＿＿＿ and the thin, loose hair.",
+   "q": "He was repeatedly mortified by the subtle details of _____: the pointiness of the bones, the shriveled gums, and the thin, loose hair.",
    "o": [
     "animus",
     "diffidence",
@@ -172,7 +172,7 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "The Vatican Secret Archives were established four centuries ago to _____ the Holy See’s official ＿＿＿ documents.",
+   "q": "The Vatican Secret Archives were established four centuries ago to _____ the Holy See’s official documents.",
    "o": [
     "conclude",
     "convert",
@@ -186,7 +186,7 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "Men start to worry they might not have a wife in the future. According to a recent _____, around 20 percent ＿＿＿ of women have considered not to get married.",
+   "q": "Men start to worry they might not have a wife in the future. According to a recent _____, around 20 percent of women have considered not to get married.",
    "o": [
     "disaster",
     "population",
@@ -200,7 +200,7 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "Cell phones began as a _____ affordable only by the rich people, but now even young children can carry ＿＿＿ one.",
+   "q": "Cell phones began as a _____ affordable only by the rich people, but now even young children can carry one.",
    "o": [
     "beacon",
     "cliché",
@@ -214,7 +214,7 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Defending oneself from a verbal attack by means of a counterattack is almost as natural as physical ＿＿＿ self-defense. So divorces and battles over child custody usually involve _____ between husband and wife.",
+   "q": "Defending oneself from a verbal attack by means of a counterattack is almost as natural as physical self-defense. So divorces and battles over child custody usually involve _____ between husband and wife.",
    "o": [
     "approbation",
     "discriminations",
@@ -228,7 +228,7 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "It is extremely difficult to get a _____ on the house in such a shabby condition; you should try to ＿＿＿ get a loan from other sources.",
+   "q": "It is extremely difficult to get a _____ on the house in such a shabby condition; you should try to get a loan from other sources.",
    "o": [
     "morgue",
     "mortar-board",
@@ -242,15 +242,13 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Natural disasters, such as earthquakes and typhoons, may cost people dearly in terms of lives, damage, and economic _____.association ＿＿＿ disruption ＿＿＿ invasion ＿＿＿ regulation30140-3034030740-30940請依下文回答第 18 題至第 21 題Philosophers, artists, mystics, and scientists have long debated the nature of color. For more than a thousand",
+   "q": "Natural disasters, such as earthquakes and typhoons, may cost people dearly in terms of lives, damage, and economic _____.",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "association",
+    "disruption",
+    "invasion",
+    "regulation"
    ],
-   "needfig": true,
-   "fig": "img/q/103120_201_0203_17.webp",
    "a": 1,
    "exp": "✅ (B) 「economic disruption」指經濟活動受阻。地震或颱風可能迫使工廠停工、商家停業，與句中列舉的傷亡和損害同屬災害代價。\n❌ (A) 「association」指關聯或協會，沒有受災損失之意。\n❌ (C) 「invasion」指入侵，文中沒有外力侵占的情境。\n❌ (D) 「regulation」指管制或法規，無法表達災害打亂經濟活動。\n📚 出處：英語災害詞彙搭配「economic disruption」"
   },
@@ -419,16 +417,14 @@ window.APP_EXAM_PAPERS['jud-103-1-juda003'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "What is the best title for this passage? Democracy ＿＿＿ The Harmony of a Multicultural Society Ethnic Problems ＿＿＿ Hawaiian Culture30140-3034030740-30940請依下文回答第 30 題至第 32 題Anxiety disorders have been in the news a lot lately, thanks to the finding that one variety, the extreme fear of",
+   "q": "What is the best title for this passage?",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Democracy",
+    "The Harmony of a Multicultural Society",
+    "Ethnic Problems",
+    "Hawaiian Culture"
    ],
    "psg": "Time magazine celebrated the Fourth of July in 1995 with a cover story about the nation’s ethnic diversity and asked the questions: “Who are we?” and “What do we have in common?” 【To someone in Hawaii, all these concerns about ethnic diversity seem like so much fuss】. Hawaii has been a multicultural society, a community of different ethnic groups where no one group is the majority. Back in 1961, the sociologist Lawrence Fuchs came to Hawaii and wrote “Hawaii Pono.” In it, he concluded: “This is the promise of Hawaii, a promise for the entire nation, and indeed, the world, that peoples of different races and creeds can live together, enriching each other, in harmony and democracy.” When the playwright David Henry Hwang spoke at the University of Hawaii about Hawaii being a model multicultural community for the rest of the country, he raised the obvious question: “What could others learn?” Governor Waihee said, “In Hawaii, you have something a little different, in which people are encouraged to be proud of their heritages. There is a pride in that kind of a society that allows you to pick and choose and enjoy the cultural contributions and uniqueness of different groups.”",
-   "needfig": true,
-   "fig": "img/q/103120_201_0203_29.webp",
    "a": 1,
    "exp": "✅ (B) 文章以夏威夷為例，先指出當地沒有單一多數族群，再說明各族群如何保有傳統、彼此欣賞。「多元文化社會的和諧」能涵蓋全文。\n❌ (A) 民主只在引文中提及，無法概括文化交流的重點。\n❌ (C) 族群問題是開頭的引子，後文著重和諧共處。\n❌ (D) 夏威夷文化的範圍太廣，沒有點出不同族群之間的關係。\n📚 出處：英語閱讀理解——全文主旨與最佳標題"
   },

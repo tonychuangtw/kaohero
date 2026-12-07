@@ -293,7 +293,7 @@ window.APP_EXAM_PAPERS['cus-109-1-cusb019'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 程式執行後的輸出為何？#include<stdio.h>int main(void){int n=0;for(int i=0; i<100; i++)for(int j=0; j<=i; j++)n++;printf(\"%d\",n);return 0;}",
+   "q": "下列 C 程式執行後的輸出為何？\n#include<stdio.h>\nint main(void)\n{\n  int n=0;\n  for(int i=0; i<100; i++)\n     for(int j=0; j<=i; j++)\n       n++;\n  printf(\"%d\",n);\n  return 0;\n}",
    "o": [
     "4851",
     "4950",
@@ -307,7 +307,7 @@ window.APP_EXAM_PAPERS['cus-109-1-cusb019'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "若執行以下的 Java 程式碼，則螢幕上的輸出數字依序為何？public class Array3D{public static void main(String[] args){int[][][] array={{{11,12,13},{14,15,16},{17,18,19}},{{21,22,23},{24,25,26},{27,28,29}},{{31,32,33},{34,35,36},{37,38,39}},};for(int i=0; i<array.length; i++){System.out.println(array[i][1][2]);}}}",
+   "q": "若執行以下的 Java 程式碼，則螢幕上的輸出數字依序為何？\npublic class Array3D{\n  public static void main(String[] args){\n    int[][][] array={\n          {{11,12,13},{14,15,16},{17,18,19}},\n          {{21,22,23},{24,25,26},{27,28,29}},\n          {{31,32,33},{34,35,36},{37,38,39}},\n          };\n    for(int i=0; i<array.length; i++){\n      System.out.println(array[i][1][2]);\n    }\n  }\n}",
    "o": [
     "16，26，36",
     "18，28，38",

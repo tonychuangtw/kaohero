@@ -387,7 +387,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raib006'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "執行下列程式碼的結果為何？int i=1,j=-2,k=3;if (i>0 && ++j>0)k=j;elsek=-j;",
+   "q": "執行下列程式碼的結果為何？\nint i=1,j=-2,k=3;\nif (i>0 && ++j>0)\n  k=j;\nelse\n  k=-j;",
    "o": [
     "k=0",
     "k=1",

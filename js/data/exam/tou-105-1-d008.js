@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-105-1-d008'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Despidieron al jardinero? ＿＿＿ B: Sí, porque ＿＿＿ : se pasaba el día entero hablando con los árboles.",
+   "q": "A: ¿Despidieron al jardinero?\nB: Sí, porque ＿＿＿ : se pasaba el día entero hablando con los árboles.",
    "o": [
     "estaba como una cabra",
     "era culo de mal asiento",

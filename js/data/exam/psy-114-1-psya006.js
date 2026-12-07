@@ -340,7 +340,7 @@ window.APP_EXAM_PAPERS['psy-114-1-psya006'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "依據DSM-5，以下三類憂鬱症12個月的盛行率由高到低依序為下列何者？①鬱症（major depressive disorder） ②持續性憂鬱症（persistent depressive disorder） ＿＿＿ ③經期前情緒低落症（premenstrual dysphoric disorder）",
+   "q": "依據DSM-5，以下三類憂鬱症12個月的盛行率由高到低依序為下列何者？①鬱症（major depressive disorder） ②持續性憂鬱症（persistent depressive disorder） ③經期前情緒低落症（premenstrual dysphoric disorder）",
    "o": [
     "①②③",
     "①③②",

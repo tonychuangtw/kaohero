@@ -253,7 +253,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusb019'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "在 UNIX 環境執行以下 C 程式片段，請問 printf(j)的輸出結果為何？i=1; j=1;k=1;if((i=fork())==0) {j+=1; exit(j);} else {j+=1; wait(&k); j+=k;} printf(j); exit();",
+   "q": "在 UNIX 環境執行以下 C 程式片段，請問 printf(j)的輸出結果為何？\ni=1; j=1;k=1;\nif((i=fork())==0) {\n   j+=1; exit(j);\n} else {\n  j+=1; wait(&k); j+=k;\n} printf(j); exit();",
    "o": [
     "3",
     "4",

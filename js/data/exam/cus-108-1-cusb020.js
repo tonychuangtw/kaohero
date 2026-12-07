@@ -84,7 +84,7 @@ window.APP_EXAM_PAPERS['cus-108-1-cusb020'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "假設公共財為 G，私有財為 X，社會上有 A、B 二人，下列何者為公共財之 ＿＿＿ 效率提供條件？",
+   "q": "假設公共財為 G，私有財為 X，社會上有 A、B 二人，下列何者為公共財之效率提供條件？",
    "o": [
     "MRSAGX=MRSBGX= MRTGX",
     "MRSAGX+MRSBGX= MRTGX",

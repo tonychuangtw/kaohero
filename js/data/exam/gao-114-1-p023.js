@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['gao-114-1-p023'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "C 語言字串陣列宣告如下： char *names[]={\"ABCD\",\"EFG\",\"XYZ\"}; 則下列程式執行後輸出的內容為何？ printf(\"%c\",*names[2]);",
+   "q": "C 語言字串陣列宣告如下：\nchar *names[]={\"ABCD\",\"EFG\",\"XYZ\"};\n則下列程式執行後輸出的內容為何？\n  printf(\"%c\",*names[2]);",
    "o": [
     "B",
     "C",
@@ -568,7 +568,7 @@ window.APP_EXAM_PAPERS['gao-114-1-p023'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "class A { friend class B; private： static int data; public： A(){data++;} }; class B { public： void f(A var){ A.data+=1; cnt << A.data; } }; int A::data=1; 針對以上類別定義，且在 main()中執行以下指令，則將產生的輸出為何？ A v1, v2, v3; B v4; v4.f(v1);",
+   "q": "class A\n{\n  friend class B;\n  private：\n   static int data;\n  public：\n   A(){data++;}\n};\nclass B\n   {\n    public：\n      void f(A var){\n                 A.data+=1;\n                 cnt << A.data;\n                }\n   };\nint A::data=1;\n針對以上類別定義，且在 main()中執行以下指令，則將產生的輸出為何？\n  A v1, v2, v3;\n  B v4;\n  v4.f(v1);",
    "o": [
     "2",
     "3",

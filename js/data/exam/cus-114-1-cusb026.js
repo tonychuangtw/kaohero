@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb026'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列 Java 語言程式的執行結果為何？public class Exam{int x = 6, y = 13;public static void main (String[] args){int sum = 0;for (int i = y; i >= x; i--) sum += i; System.out.println(sum);}}",
+   "q": "下列 Java 語言程式的執行結果為何？\npublic class Exam\n{\n    int x = 6, y = 13;\n    public static void main (String[] args)\n    {\n         int sum = 0;\n         for (int i = y; i >= x; i--) sum += i;\n         System.out.println(sum);\n    }\n}",
    "o": [
     "63",
     "70",

@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['chu-115-1-e018'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列那些排序演算法是穩定的（Stable）？①泡沫排序（Bubble Sort） ＿＿＿ ②選擇排序（Selection Sort） ③插入排序（Insertion Sort） ④快速排序（Quick Sort）",
+   "q": "下列那些排序演算法是穩定的（Stable）？①泡沫排序（Bubble Sort） ②選擇排序（Selection Sort） ③插入排序（Insertion Sort） ④快速排序（Quick Sort）",
    "o": [
     "①②",
     "①③",

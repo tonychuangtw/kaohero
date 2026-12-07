@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['loc-103-1-c026'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "圖書館為了教導讀者有效地利用各項資源與服務，經常舉辦各種推廣活動，下列那個詞與「圖書館利用教育」 ＿＿＿ 無關？",
+   "q": "圖書館為了教導讀者有效地利用各項資源與服務，經常舉辦各種推廣活動，下列那個詞與「圖書館利用教育」無關？",
    "o": [
     "user operation",
     "bibliography instruction",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['loc-103-1-c026'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "規範 21 世紀的學生該學會那些與資訊素養相關的學習技能之 Standards for the 21-Century Learner 是由下列何 ＿＿＿ 者所發展？",
+   "q": "規範 21 世紀的學生該學會那些與資訊素養相關的學習技能之 Standards for the 21-Century Learner 是由下列何者所發展？",
    "o": [
     "ACRL",
     "OCLC",

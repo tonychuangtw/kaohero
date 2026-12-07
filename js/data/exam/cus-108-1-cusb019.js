@@ -306,7 +306,7 @@ window.APP_EXAM_PAPERS['cus-108-1-cusb019'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "在 Java 程式語言的繼承機制（Inheritance）中，父類別（Superclass）中所定義的欄位（Field）或方法 ＿＿＿ （Method），何者不會被子類別（Subclass）所繼承？",
+   "q": "在 Java 程式語言的繼承機制（Inheritance）中，父類別（Superclass）中所定義的欄位（Field）或方法（Method），何者不會被子類別（Subclass）所繼承？",
    "o": [
     "建構子（Constructor）",
     "保護的欄位（Protected Field）",
@@ -332,7 +332,7 @@ window.APP_EXAM_PAPERS['cus-108-1-cusb019'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "分散式資訊系統（Distributed Information System）或稱為分散式命名服務（Distributed Naming Service） ＿＿＿ 的目的是為了便於管理委託者-服務者系統（Client-Server System），並提供遠端計算所需資訊的一致性存 ＿＿＿ 取（unified access）。下列何者是一個分散式命名服務？",
+   "q": "分散式資訊系統（Distributed Information System）或稱為分散式命名服務（Distributed Naming Service）的目的是為了便於管理委託者-服務者系統（Client-Server System），並提供遠端計算所需資訊的一致性存取（unified access）。下列何者是一個分散式命名服務？",
    "o": [
     "URL（Uniform Resource Locator）",
     "LDAP（Lightweight Directory Access Protocol）",

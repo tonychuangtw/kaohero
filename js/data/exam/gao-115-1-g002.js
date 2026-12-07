@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['gao-115-1-g002'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "I ＿＿＿ enjoyed reading the novel, as the author had taken great care to develop the plot in a meaningful and clear ＿＿＿ way.",
+   "q": "I ＿＿＿ enjoyed reading the novel, as the author had taken great care to develop the plot in a meaningful and clear way.",
    "o": [
     "painstakingly",
     "thoroughly",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['gao-115-1-g002'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "The manager has set up a clearly defined ＿＿＿ to train new waiters how to greet guests and take their order step ＿＿＿ by step.",
+   "q": "The manager has set up a clearly defined ＿＿＿ to train new waiters how to greet guests and take their order step by step.",
    "o": [
     "formation",
     "deadline",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['gao-115-1-g002'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "The professor's highly biased and controversial statement ＿＿＿ a heated debate among students and faculty ＿＿＿ members.",
+   "q": "The professor's highly biased and controversial statement ＿＿＿ a heated debate among students and faculty members.",
    "o": [
     "let go",
     "set off",
@@ -669,7 +669,7 @@ window.APP_EXAM_PAPERS['gao-115-1-g002'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, which of the following is true about the opposition camp of Denver's educational ＿＿＿ reform?",
+   "q": "According to the passage, which of the following is true about the opposition camp of Denver's educational reform?",
    "o": [
     "They supported changing the governance and operation of school districts.",
     "They disagreed with the educational reform from the very beginning.",

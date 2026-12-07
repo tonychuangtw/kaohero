@@ -213,7 +213,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsib007'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列程式碼的輸出結果為何？void increment() {static int num = 0;num++;printf(\"%d\", num);}int main() {increment(); // 第一次呼叫increment(); // 第二次呼叫return 0;}",
+   "q": "下列程式碼的輸出結果為何？\nvoid increment() {\n    static int num = 0;\n    num++;\n    printf(\"%d\", num);\n}\nint main() {\n    increment(); // 第一次呼叫\n    increment(); // 第二次呼叫\n    return 0;\n}",
    "o": [
     "0, 0",
     "1, 1",

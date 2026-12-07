@@ -270,7 +270,7 @@ window.APP_EXAM_PAPERS['cus-110-1-cusb026'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 程式執行後的輸出為何？#include <stdio.h>int main(void){int a[4][3] = { {1, 2, 3}, {4, 5, 6}, {7, 8, 9}, {10, 11, 12} };printf(\"%d\", *((int*)a+8));return 0;}",
+   "q": "下列 C 程式執行後的輸出為何？\n#include <stdio.h>\nint main(void)\n{\n int a[4][3] = { {1, 2, 3}, {4, 5, 6}, {7, 8, 9}, {10, 11, 12} };\n printf(\"%d\", *((int*)a+8));\n return 0;\n}",
    "o": [
     "3",
     "8",
@@ -284,7 +284,7 @@ window.APP_EXAM_PAPERS['cus-110-1-cusb026'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "若執行下列的 Java 程式碼，則螢幕上輸出的英文字母依序為何？class Parent{Parent(){System.out.println('p');}}class Child extends Parent{Child(){System.out.println('c');}}public class ClassTest{public static void main(String[] args){Parent p = new Parent();Child c = new Child();Parent x = new Child();}}",
+   "q": "若執行下列的 Java 程式碼，則螢幕上輸出的英文字母依序為何？\nclass Parent{\n  Parent(){\n    System.out.println('p');\n  }\n}\nclass Child extends Parent{\n  Child(){\n    System.out.println('c');\n }\n}\npublic class ClassTest{\n  public static void main(String[] args){\n    Parent p = new Parent();\n    Child c = new Child();\n    Parent x = new Child();\n }\n}",
    "o": [
     "p，c，c",
     "p，c，p",

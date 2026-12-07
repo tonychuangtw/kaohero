@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Para penumpang pesawat terbang dari LN dilarang membawa masuk buah-buahan ke Taiwan, menurut ＿＿＿ anda bagaimana ?",
+   "q": "Para penumpang pesawat terbang dari LN dilarang membawa masuk buah-buahan ke Taiwan, menurut anda bagaimana ?",
    "o": [
     "Asal tidak ketahuan tentu saja tidak menjadi soal jika diselundupkan dalam bagasi.",
     "Harus ditaati peraturan ini dan akan menyarankan tamu asing untuk tidak melakukannya.",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Menjadi seorang pemandu wisata, menepati janji dan datang tepat waktu adalah etika kerja yang sangat ＿＿＿ penting. Menurut anda ?",
+   "q": "Menjadi seorang pemandu wisata, menepati janji dan datang tepat waktu adalah etika kerja yang sangat penting. Menurut anda ?",
    "o": [
     "Setuju sekali dan akan selalu memegang teguh etika-etika tsb.",
     "Tidak perlu terlalu disiplin, agar hubungan tidak terlalu kaku.",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "A:Berapa harga jeruk per-jin? (1 jin sama dengan 600 gram) ＿＿＿\nB: Harga jeruk per-jin 50 NTD.\nJika saya beli 12 jin, maka berapa harganya?",
+   "q": "A:Berapa harga jeruk per-jin? (1 jin sama dengan 600 gram)\nB: Harga jeruk per-jin 50 NTD.\nJika saya beli 12 jin, maka berapa harganya?",
    "o": [
     "6 NTD",
     "60 NTD",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d015'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "Apakah ada makanan 【pencuci mulut】? ＿＿＿ Maksud dari kata “pencuci mulut” di atas adalah:",
+   "q": "Apakah ada makanan 【pencuci mulut】? Maksud dari kata “pencuci mulut” di atas adalah:",
    "o": [
     "kumur-kumur",
     "sikat gigi",

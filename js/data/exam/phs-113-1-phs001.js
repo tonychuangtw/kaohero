@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['phs-113-1-phs001'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "公共衛生實務與政策的介入面向上，公共衛生權責機構在擬定政策或證成（justify）政策的執行，會訴諸「一般道德考量」 ＿＿＿ （general moral considerations），其中首要道德考量為下列何者？",
+   "q": "公共衛生實務與政策的介入面向上，公共衛生權責機構在擬定政策或證成（justify）政策的執行，會訴諸「一般道德考量」（general moral considerations），其中首要道德考量為下列何者？",
    "o": [
     "產生利益（producing benefits）",
     "實現分配正義（distributive justice）",

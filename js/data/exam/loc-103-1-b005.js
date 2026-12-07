@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['loc-103-1-b005'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列何人發表〈行政的研究〉（The study of Administration）之後，行政學才從政治學的領域獨立成為一門 ＿＿＿ 學科？",
+   "q": "下列何人發表〈行政的研究〉（The study of Administration）之後，行政學才從政治學的領域獨立成為一門學科？",
    "o": [
     "泰勒（Frederick W. Taylor）",
     "費堯（Henri Fayol）",

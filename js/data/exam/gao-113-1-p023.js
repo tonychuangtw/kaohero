@@ -370,7 +370,7 @@ window.APP_EXAM_PAPERS['gao-113-1-p023'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "考慮下列的 C 語言程式： int main(void) { char string[20]; scanf(\"%s\", &string); printf(\"%c\", string[5]+1); return 0; } 如果這個程式執行的時候輸入 TAIWAN，則其輸出為何？",
+   "q": "考慮下列的 C 語言程式：\n  int main(void) {\n  char string[20];\n  scanf(\"%s\", &string);\n  printf(\"%c\", string[5]+1);\n  return 0; }\n如果這個程式執行的時候輸入 TAIWAN，則其輸出為何？",
    "o": [
     "A",
     "N",

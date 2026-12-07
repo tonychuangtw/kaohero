@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d006'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Est-ce que tu emmèneras les enfants à l’école ? ＿＿＿ - Oui, je ＿＿＿ emmènerai.",
+   "q": "Est-ce que tu emmèneras les enfants à l’école ?\n- Oui, je ＿＿＿ emmènerai.",
    "o": [
     "leur y",
     "les y",

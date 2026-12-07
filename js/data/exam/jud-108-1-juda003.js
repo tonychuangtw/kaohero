@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['jud-108-1-juda003'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "The scandals are creating political headaches for the new mayor, who has seen his support ＿＿＿ rate ＿＿＿ .",
+   "q": "The scandals are creating political headaches for the new mayor, who has seen his support rate ＿＿＿ .",
    "o": [
     "coincide",
     "plummet",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['jud-108-1-juda003'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "With this simple ＿＿＿ digital luggage scale, travelers can know their luggage weight before ＿＿＿ checking in.",
+   "q": "With this simple ＿＿＿ digital luggage scale, travelers can know their luggage weight before checking in.",
    "o": [
     "broken",
     "portable",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['jud-108-1-juda003'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "Ms. Jane Smith is ＿＿＿ with classical lore. She has published six books about Greek and Roman ＿＿＿ mythology.",
+   "q": "Ms. Jane Smith is ＿＿＿ with classical lore. She has published six books about Greek and Roman mythology.",
    "o": [
     "saturated",
     "intimidated",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['jud-108-1-juda003'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "Tommy’s mother had to stay up late because he got very sick. His ＿＿＿ fever particularly ＿＿＿ concerned her all night long because his high fever would come and go frequently.",
+   "q": "Tommy’s mother had to stay up late because he got very sick. His ＿＿＿ fever particularly concerned her all night long because his high fever would come and go frequently.",
    "o": [
     "redundant",
     "radiant",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['jud-108-1-juda003'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "Both the manager and the head coach of the basketball team were furious and embarrassed that ＿＿＿ their team played so ＿＿＿ that it was defeated by its opponent’s team with a 30-point loss.",
+   "q": "Both the manager and the head coach of the basketball team were furious and embarrassed that their team played so ＿＿＿ that it was defeated by its opponent’s team with a 30-point loss.",
    "o": [
     "abysmally",
     "evasively",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['jud-108-1-juda003'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "After the boys disclosed their traumatic experience in the boarding school, that teacher was ＿＿＿ under ＿＿＿ for sexual harassment.",
+   "q": "After the boys disclosed their traumatic experience in the boarding school, that teacher was under ＿＿＿ for sexual harassment.",
    "o": [
     "reconciliation",
     "circumference",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['jud-108-1-juda003'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "Immigrants have a tendency to specialize in manual-intensive jobs because they are less ＿＿＿ in ＿＿＿ the local language.",
+   "q": "Immigrants have a tendency to specialize in manual-intensive jobs because they are less ＿＿＿ in the local language.",
    "o": [
     "deficient",
     "omniscient",
@@ -219,16 +219,14 @@ window.APP_EXAM_PAPERS['jud-108-1-juda003'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "epitomizes ＿＿＿ resolves ＿＿＿ affects ＿＿＿ elevates60340、60440請依下文回答第 16 題至第 20 題：",
+   "q": "（依上面的短文，選出最適當的答案）",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "epitomizes",
+    "resolves",
+    "affects",
+    "elevates"
    ],
    "psg": "Child custody disputes present problems from a variety of perspectives. Although most disputes are （11） out of court, high divorce rates and conflicts between unmarried parents make custody contests one of the most frequent sources of （12） in the United States. Thus, custody disputes are expensive from the perspective of public interest. The current standard of （13） custody according to children’s “best interests” is a vague principle which, from the perspective of judges, makes custody disputes almost impossible to decide. Fears about losing your children, legal expenses, public embarrassment, and the （14） of a court battle are some of the many problems with custody disputes from the perspective of parents. Finally, from the perspective of children, a custody dispute （15） perhaps the worst thing about divorce: Getting caught, or put, in the middle of a war between your parents.",
-   "needfig": true,
-   "fig": "img/q/108130_401_0202_15.webp",
    "a": 0,
    "exp": "✅ (A) epitomizes 指「集中體現、是……的縮影」，冒號後說被夾在父母戰爭中，正是監護權爭議「最能體現」離婚最糟之處。\n❌ (B) resolves 是「解決」，監護權爭議並未解決離婚最糟的部分，語意相反。\n❌ (C) affects 是「影響」，「影響離婚最糟的事」語意模糊，無法接冒號後的具體說明。\n❌ (D) elevates 是「提升、抬高」，與負面情境不合。\n📚 出處：英文字彙—動詞辨析（epitomize 為……的縮影）"
   },
@@ -446,7 +444,7 @@ window.APP_EXAM_PAPERS['jud-108-1-juda003'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, which of the following statements is NOT true if health insurance is ＿＿＿ provided to illegal immigrants?",
+   "q": "According to the passage, which of the following statements is NOT true if health insurance is provided to illegal immigrants?",
    "o": [
     "The health insurance premiums will decrease.",
     "More immigrants will have access to preventive medical treatments.",
@@ -478,7 +476,7 @@ window.APP_EXAM_PAPERS['jud-108-1-juda003'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "According to the passage, which of the following is NOT mentioned as a cause of the rise in vegan ＿＿＿ eating?",
+   "q": "According to the passage, which of the following is NOT mentioned as a cause of the rise in vegan eating?",
    "o": [
     "The steady supply of fruit and vegetables.",
     "The influence of cultures with plant-based eating.",
@@ -568,7 +566,7 @@ window.APP_EXAM_PAPERS['jud-108-1-juda003'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "Why does the gap between exam-passers and exam-flunkers offer a better explanation of political ＿＿＿ polarization than the open-closed split?",
+   "q": "Why does the gap between exam-passers and exam-flunkers offer a better explanation of political polarization than the open-closed split?",
    "o": [
     "It allows access to a world that is protected from the disadvantage of globalization.",
     "It guarantees jobs with superstar companies that have measures to protect themselves.",
@@ -598,7 +596,7 @@ window.APP_EXAM_PAPERS['jud-108-1-juda003'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "According to the last two paragraphs, which of the following statements is true about people ＿＿＿ failing exams?",
+   "q": "According to the last two paragraphs, which of the following statements is true about people failing exams?",
    "o": [
     "United by anger at the elitists, they are eager to change the existing system.",
     "They play down the legitimate concerns of losers and spare winners.",

@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['gao-113-1-p025'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "可動關節之基本構造包含關節面（articular surface） ＿＿＿ 、關節軟骨（articular cartilage）、關節囊（articular capsule）、關節腔與滑液（articular cavity and synovia）、韌帶（ligament）與關節盤或半月板（articular disc or meniscus），下列何者不屬於可動關節？",
+   "q": "可動關節之基本構造包含關節面（articular surface）、關節軟骨（articular cartilage）、關節囊（articular capsule）、關節腔與滑液（articular cavity and synovia）、韌帶（ligament）與關節盤或半月板（articular disc or meniscus），下列何者不屬於可動關節？",
    "o": [
     "肩胛肱骨關節",
     "股關節",

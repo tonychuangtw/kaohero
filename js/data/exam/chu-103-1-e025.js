@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['chu-103-1-e025'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列那幾個計畫是跨國性的權威檔合作計畫？①AUTHOR Project ＿＿＿ ②VIAF ③HKCAN ④LEAF Project",
+   "q": "下列那幾個計畫是跨國性的權威檔合作計畫？①AUTHOR Project ②VIAF ③HKCAN ④LEAF Project",
    "o": [
     "僅①②③",
     "僅②③④",

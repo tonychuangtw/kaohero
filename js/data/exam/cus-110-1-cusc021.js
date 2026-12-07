@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['cus-110-1-cusc021'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "一個 C++程式片段如下：void abc(int &x, int &y) { y = x+1; }int main() { int a=1, b=5; abc(a, b); cout << a << b << endl; }下列何者正確？",
+   "q": "一個 C++程式片段如下：\nvoid abc(int &x, int &y) { y = x+1; }\nint main() { int a=1, b=5; abc(a, b); cout << a << b << endl; }\n下列何者正確？",
    "o": [
     "compile 不會通過，因為上述指令不符合 C++語法",
     "compile 會通過，但執行會當機，因為上述指令 void abc(...){...}會干擾執行，應改為 int abc() {...}",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['cus-110-1-cusc021'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "一個 C++程式片段如下：int abc(int x) { if (0>=x) return 1; return abc(x-1)+abc(x-2);}int main() { cout << abc(3) << endl; }下列何者正確？",
+   "q": "一個 C++程式片段如下：\nint abc(int x) { if (0>=x) return 1; return abc(x-1)+abc(x-2);}\nint main() { cout << abc(3) << endl; }\n下列何者正確？",
    "o": [
     "compile 不會通過，因為(0>=x)，不符合 C++語法，應該是(x<=0)",
     "compile 會通過，但執行會進入無窮遞迴。因為 abc(int x) {...}內，又再呼叫了 2 次 abc(...)，如此不停呼叫，導致無法停止",
@@ -465,7 +465,7 @@ window.APP_EXAM_PAPERS['cus-110-1-cusc021'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "在 SQL 中有指令：\nselect * from dataTable1 ＿＿＿ minus select ＿＿＿ * from dataTable2對於此指令的描述，下列何者正確？",
+   "q": "在 SQL 中有指令：\nselect * from dataTable1 minus select * from dataTable2\n對於此指令的描述，下列何者正確？",
    "o": [
     "此指令為 Data Manipulation Language（DML）",
     "此指令會進行數字減法或者正負號轉換運算",

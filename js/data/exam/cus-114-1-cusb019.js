@@ -402,7 +402,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb019'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "若執行下列的 Java 程式碼，則螢幕上的輸出結果為何？public class ArrayTest{public static void main(String[] args){int[][] intArray = {{1, 2, 3, 4}, {5, 6, 7, 8}};for(int i=0; i<intArray.length; i++){for(int j=intArray[i].length; j>0; j--){if (j<=2){continue;}else {System.out.println(intArray[i][intArray[i].length-j]);}}}}}",
+   "q": "若執行下列的 Java 程式碼，則螢幕上的輸出結果為何？\npublic class ArrayTest{\n   public static void main(String[] args){\n     int[][] intArray = {{1, 2, 3, 4}, {5, 6, 7, 8}};\n     for(int i=0; i<intArray.length; i++){\n       for(int j=intArray[i].length; j>0; j--){\n         if (j<=2){\n           continue;\n         }\n         else {\n           System.out.println(intArray[i][intArray[i].length-j]);\n         }\n       }\n     }\n   }\n}",
    "o": [
     "15",
     "1256",
@@ -431,7 +431,7 @@ window.APP_EXAM_PAPERS['cus-114-1-cusb019'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 語言程式的輸出為何？#include <stdio.h>int main(void){int a[10] = {1, 2, 3, 4, 5};int *p, *q, i, sum = 0;p = &a[1];q = &a[9];for (; q + 3 > p;) *(q--) = *(p++) * 2;for (i = 1; i <= 8; i++) sum = sum + a[i];printf(\"%d\\n\", sum);return(0);}",
+   "q": "下列 C 語言程式的輸出為何？\n#include <stdio.h>\nint main(void)\n{\n     int a[10] = {1, 2, 3, 4, 5};\n     int *p, *q, i, sum = 0;\n     p = &a[1];\n     q = &a[9];\n     for (; q + 3 > p;) *(q--) = *(p++) * 2;\n     for (i = 1; i <= 8; i++) sum = sum + a[i];\n     printf(\"%d\\n\", sum);\n     return(0);\n}",
    "o": [
     "53",
     "62",

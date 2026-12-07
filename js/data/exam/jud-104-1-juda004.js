@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['jud-104-1-juda004'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "As far as global energy consumption is concerned, there is a positive ＿＿＿ between wealth and energy ＿＿＿ consumption.",
+   "q": "As far as global energy consumption is concerned, there is a positive ＿＿＿ between wealth and energy consumption.",
    "o": [
     "contradiction",
     "correlation",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['jud-104-1-juda004'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Mr. Lin had ignored his doctor’s advice for years, and got a heart stroke last month. He now has to ＿＿＿ to a ＿＿＿ strict diet in order to maintain his health.",
+   "q": "Mr. Lin had ignored his doctor’s advice for years, and got a heart stroke last month. He now has to ＿＿＿ to a strict diet in order to maintain his health.",
    "o": [
     "detach",
     "present",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['jud-104-1-juda004'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "New-born deer have the ＿＿＿ ability to walk. When they are just born, they immediately move their legs and try ＿＿＿ to walk, even though quite unsteadily at first.",
+   "q": "New-born deer have the ＿＿＿ ability to walk. When they are just born, they immediately move their legs and try to walk, even though quite unsteadily at first.",
    "o": [
     "incidental",
     "desperate",
@@ -612,7 +612,7 @@ window.APP_EXAM_PAPERS['jud-104-1-juda004'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Professors at community college often have the same ＿＿＿ as university professors, but the latter are required to ＿＿＿ spend more time on research.",
+   "q": "Professors at community college often have the same ＿＿＿ as university professors, but the latter are required to spend more time on research.",
    "o": [
     "systems",
     "credentials",

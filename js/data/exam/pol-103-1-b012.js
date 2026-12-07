@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['pol-103-1-b012'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "在測謊技術中，控制問題技術法（Control Question Technique）係涵蓋多種使用可能性說謊問題或指示性說謊問題， ＿＿＿ 作為控制問題之標準測試問卷用語，下列何種方法屬之：",
+   "q": "在測謊技術中，控制問題技術法（Control Question Technique）係涵蓋多種使用可能性說謊問題或指示性說謊問題，作為控制問題之標準測試問卷用語，下列何種方法屬之：",
    "o": [
     "區域比對法（Zone Comparison Technique）",
     "有關無關法（Relevant & Irrelevant Technique）",

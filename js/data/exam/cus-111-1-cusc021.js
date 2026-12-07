@@ -362,7 +362,7 @@ window.APP_EXAM_PAPERS['cus-111-1-cusc021'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "請問若執行 foo（6）則會輸出幾個 # 符號？void foo(int i){if(i > 1){foo(i/2);foo(i/2);}printf(\"#\");}",
+   "q": "請問若執行 foo（6）則會輸出幾個 # 符號？\nvoid foo(int i){\n  if(i > 1){\n    foo(i/2);\n    foo(i/2);\n  }\n  printf(\"#\");\n}",
    "o": [
     "3",
     "4",

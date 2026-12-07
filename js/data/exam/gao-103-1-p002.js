@@ -449,7 +449,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p002'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Where Darwin had traced man’s animal ancestry, Freud revealed the animal drives which still ＿＿＿ his ＿＿＿ behaviour.",
+   "q": "Where Darwin had traced man’s animal ancestry, Freud revealed the animal drives which still ＿＿＿ his behaviour.",
    "o": [
     "classified",
     "governed",

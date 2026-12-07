@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b024'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "程式的執行時間中有一部分稱為中央處理器執行時間（CPU execution time）。下列何者與中央處理器執行 ＿＿＿ 時間無關？",
+   "q": "程式的執行時間中有一部分稱為中央處理器執行時間（CPU execution time）。下列何者與中央處理器執行時間無關？",
    "o": [
     "程式中的指令數（Instruction Count）",
     "每個指令時脈數（Clock Cycles Per Instruction）",

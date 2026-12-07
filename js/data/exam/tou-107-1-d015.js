@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['tou-107-1-d015'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "①Gunung ＿＿＿ ②Kuil ③Pasar malam ④Museum ⑤Pantai.\nManakah yang merupakan tempat wisata alam?",
+   "q": "①Gunung ②Kuil ③Pasar malam ④Museum ⑤Pantai.\nManakah yang merupakan tempat wisata alam?",
    "o": [
     "①dan②",
     "①dan⑤",

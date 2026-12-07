@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列那些胺可由醯胺（amide）還原形成？①苯甲胺（benzylamine） ＿＿＿ ②異丙胺（isopropylamine） ③苯胺（aniline） ＿＿＿ ④三乙胺（triethylamine）",
+   "q": "下列那些胺可由醯胺（amide）還原形成？①苯甲胺（benzylamine） ②異丙胺（isopropylamine） ③苯胺（aniline） ④三乙胺（triethylamine）",
    "o": [
     "僅③④",
     "僅①③",

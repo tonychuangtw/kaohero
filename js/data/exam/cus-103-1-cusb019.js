@@ -334,7 +334,7 @@ window.APP_EXAM_PAPERS['cus-103-1-cusb019'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "執行以下 C 語言程式，下列敘述何者正確？#include <stdio.h>#include <iostream>main(){int a, b;scanf(\"%d, %d\", &a, &b);printf(\"%d, %d\\n\", a, b); system(\"PAUSE\");}",
+   "q": "執行以下 C 語言程式，下列敘述何者正確？\n#include <stdio.h>\n#include <iostream>\nmain()\n{\n  int a, b;\n  scanf(\"%d, %d\", &a, &b);\n  printf(\"%d, %d\\n\", a, b);\n  system(\"PAUSE\");\n}",
    "o": [
     "若輸入兩個整數 13 25，則輸出為 13 25",
     "若輸入兩個整數 13 25，則輸出為 13, 25",
@@ -348,7 +348,7 @@ window.APP_EXAM_PAPERS['cus-103-1-cusb019'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "一般來說，在 C 語言中資料型態為 short 的變數其值的範圍為-32768 至 32767。執行下列 C 語言程式碼片段後的輸出為何？short aInt = 32767;printf(\"%d \", aInt);aInt = aInt + 1;printf(\"%d \", aInt);aInt = aInt + 1;printf(\"%d\", aInt);",
+   "q": "一般來說，在 C 語言中資料型態為 short 的變數其值的範圍為-32768 至 32767。執行下列 C 語言程式碼片段後的輸出為何？\nshort aInt = 32767;\nprintf(\"%d \", aInt);\naInt = aInt + 1;\nprintf(\"%d \", aInt);\naInt = aInt + 1;\nprintf(\"%d\", aInt);",
    "o": [
     "32767 32768 32769",
     "32767 0 1",
@@ -362,7 +362,7 @@ window.APP_EXAM_PAPERS['cus-103-1-cusb019'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 語言程式後產生的輸出為何？#include <stdio.h>main() {int a= 2, b = 5;a *= a-- * --b;printf(\"%d\\n\", a);}",
+   "q": "執行下列 C 語言程式後產生的輸出為何？\n#include <stdio.h>\nmain()\n{\n     int a= 2, b = 5;\n     a *= a-- * --b;\n     printf(\"%d\\n\", a);\n}",
    "o": [
     "4",
     "8",
@@ -376,7 +376,7 @@ window.APP_EXAM_PAPERS['cus-103-1-cusb019'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "考慮下列 C 或 C++函式：int f(int n) {return n==0? 1: n%10*f(n/10); }則 f(2345)的值為何？",
+   "q": "考慮下列 C 或 C++函式：\nint f(int n) {return n==0? 1: n%10*f(n/10); }\n則 f(2345)的值為何？",
    "o": [
     "12",
     "120",
@@ -390,7 +390,7 @@ window.APP_EXAM_PAPERS['cus-103-1-cusb019'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "對於以下的 C 語言程式碼，下列敘述何者正確？void p(short a,long *b);void main(void){short x=10;long y=999;p(x+20,&y);}",
+   "q": "對於以下的 C 語言程式碼，下列敘述何者正確？\nvoid p(short a,long *b);\nvoid main(void)\n{\n   short x=10;\n   long y=999;\n   p(x+20,&y);\n}",
    "o": [
     "p 函式可以將 y 的值改變",
     "呼叫 p 函式將傳入 y 的值",

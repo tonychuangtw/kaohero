@@ -370,7 +370,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c008'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "Law Enforcement Oath of Honor reads: “On my honor, I will never betray my badge, my ______, my character, or ＿＿＿ the public trust. I will always have the courage to hold myself and others accountable for our actions. I will always ＿＿＿ uphold the constitution and community I serve.”",
+   "q": "Law Enforcement Oath of Honor reads: “On my honor, I will never betray my badge, my ______, my character, or the public trust. I will always have the courage to hold myself and others accountable for our actions. I will always uphold the constitution and community I serve.”",
    "o": [
     "facebook",
     "intelligence",
@@ -384,7 +384,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c008'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "Different agencies use their SWAT teams for different kinds of ______, but the basic set of missions looks like this: ＿＿＿ counter sniper, hostage rescue, barricaded suspect, search warrant, and drug raids.",
+   "q": "Different agencies use their SWAT teams for different kinds of ______, but the basic set of missions looks like this: counter sniper, hostage rescue, barricaded suspect, search warrant, and drug raids.",
    "o": [
     "assignments",
     "advantages",
@@ -398,7 +398,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c008'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "Community policing offers the potential of forging closer ______ and deeper trust between police and citizens. To ＿＿＿ realize this potential, however, images and structures of the police organization must accommodate such changes.",
+   "q": "Community policing offers the potential of forging closer ______ and deeper trust between police and citizens. To realize this potential, however, images and structures of the police organization must accommodate such changes.",
    "o": [
     "constructions",
     "connections",
@@ -412,7 +412,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c008'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "Forensic science plays an important role in the investigation of serious crimes. One of the first significant ＿＿＿ achievements in the field was the development of techniques for identifying individuals by their ______. In the 19 th ＿＿＿ century, it was discovered that almost any contact between a finger and a fixed surface left a latent mark that could ＿＿＿ be made visible by a variety of procedures.",
+   "q": "Forensic science plays an important role in the investigation of serious crimes. One of the first significant achievements in the field was the development of techniques for identifying individuals by their ______. In the 19 th century, it was discovered that almost any contact between a finger and a fixed surface left a latent mark that could be made visible by a variety of procedures.",
    "o": [
     "blood",
     "saliva",
@@ -426,7 +426,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c008'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "To reduce police ______, the commissions recommend creating external oversight over the police with a special ＿＿＿ focus on integrity, improving recruitment and training, leadership from supervisors of all ranks about integrity, ＿＿＿ holding all commanders responsible for the misbehavior of subordinates, and changing the organization’s culture to ＿＿＿ tolerate misbehavior less.",
+   "q": "To reduce police ______, the commissions recommend creating external oversight over the police with a special focus on integrity, improving recruitment and training, leadership from supervisors of all ranks about integrity, holding all commanders responsible for the misbehavior of subordinates, and changing the organization’s culture to tolerate misbehavior less.",
    "o": [
     "strike",
     "corruption",
@@ -440,7 +440,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c008'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Domestic______ and abuse can happen to anyone, yet the problem is often overlooked, excused, or denied. This is ＿＿＿ especially true when the abuse is psychological, rather than physical. Noticing and acknowledging the signs of an ＿＿＿ abusive relationship is the first step to end it.",
+   "q": "Domestic______ and abuse can happen to anyone, yet the problem is often overlooked, excused, or denied. This is especially true when the abuse is psychological, rather than physical. Noticing and acknowledging the signs of an abusive relationship is the first step to end it.",
    "o": [
     "vacation",
     "violence",
@@ -454,7 +454,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c008'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "The safety _____ is designed to assist the police officer in maintaining his or her handgun in a struggle while ＿＿＿ ensuring handgun retention.",
+   "q": "The safety _____ is designed to assist the police officer in maintaining his or her handgun in a struggle while ensuring handgun retention.",
    "o": [
     "belt",
     "buckle",
@@ -482,7 +482,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c008'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "In Taiwan, making a right turn on a red light is _____ and considered illegal, except when there is a green arrow ＿＿＿ along with the red light.",
+   "q": "In Taiwan, making a right turn on a red light is _____ and considered illegal, except when there is a green arrow along with the red light.",
    "o": [
     "authorized",
     "prohibited",
@@ -496,7 +496,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c008'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "A woman was sent to prison for _____ heroin out of the country. When she was arrested at the airport, she had 63 kg ＿＿＿ of heroin in her suitcases.",
+   "q": "A woman was sent to prison for _____ heroin out of the country. When she was arrested at the airport, she had 63 kg of heroin in her suitcases.",
    "o": [
     "abducting",
     "negotiating",
@@ -669,7 +669,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c008'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "When the fire fighters got to the burning building, they saw some victims making their __________ by jumping out ＿＿＿ of the building without protection.",
+   "q": "When the fire fighters got to the burning building, they saw some victims making their __________ by jumping out of the building without protection.",
    "o": [
     "excuse",
     "appearance",
@@ -683,7 +683,7 @@ window.APP_EXAM_PAPERS['pol-103-1-c008'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Unsatisfied with the clarification provided by the officials, some legislators__________ a more in-depth ＿＿＿ investigation.",
+   "q": "Unsatisfied with the clarification provided by the officials, some legislators__________ a more in-depth investigation.",
    "o": [
     "called for",
     "broke in",

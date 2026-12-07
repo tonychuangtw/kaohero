@@ -390,7 +390,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b023'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 語言程式的輸出，結果為何？ #include <stdio.h> int main(void){ char member[ ][5] = {\"Bill\", \"John\", \"Matt\", \"Alex\", \"Joe\", \"Jack\"}; printf(\"%c\", member[3][2]); return 0;}",
+   "q": "下列 C 語言程式的輸出，結果為何？\n  #include <stdio.h>\nint main(void){\n  char member[ ][5] = {\"Bill\", \"John\", \"Matt\", \"Alex\", \"Joe\", \"Jack\"};\n     printf(\"%c\", member[3][2]);\n  return 0;\n}",
    "o": [
     "a",
     "A",
@@ -405,7 +405,7 @@ window.APP_EXAM_PAPERS['loc-111-1-b023'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "C 指令定義一個名稱為 EGA_colors 的列舉型態，下列何者正確？\nenum EGA_colors {BLACK, LT_GRAY = 7, ＿＿＿ DK_GRAY, WHITE = 15};",
+   "q": "C 指令定義一個名稱為 EGA_colors 的列舉型態，下列何者正確？\nenum EGA_colors {BLACK, LT_GRAY = 7, DK_GRAY, WHITE = 15};",
    "o": [
     "printf(\"%d\", BLACK); 會輸出 1",
     "printf(\"%d\", BLACK); 會輸出 6",

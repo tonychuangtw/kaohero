@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['soc-110-2-s004'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "心理暨社會學派曾經提出了支持性技術（sustaining procedures） ＿＿＿ ，下列那些技術屬於支持性技術？①接納（acceptance） ②鼓勵（encouragement） ③實質伸援（reaching out） ④堅持（urging or insisting） ⑤建議（making a suggestion）",
+   "q": "心理暨社會學派曾經提出了支持性技術（sustaining procedures），下列那些技術屬於支持性技術？①接納（acceptance） ②鼓勵（encouragement） ③實質伸援（reaching out） ④堅持（urging or insisting） ⑤建議（making a suggestion）",
    "o": [
     "①④⑤",
     "③④⑤",

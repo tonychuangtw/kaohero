@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "A: Johanna und Martin, gefällt ＿＿＿ denn mein Sofa nicht? ＿＿＿ B: Doch, es gefällt ＿＿＿ .",
+   "q": "A: Johanna und Martin, gefällt ＿＿＿ denn mein Sofa nicht?\nB: Doch, es gefällt ＿＿＿ .",
    "o": [
     "euch, uns",
     "Ihnen, uns",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['tou-105-1-l007'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "A: Da kommt unser Bus. ＿＿＿ B: Nein, das ist nicht unser Bus. ＿＿＿ können wir nicht nehmen.",
+   "q": "A: Da kommt unser Bus.\nB: Nein, das ist nicht unser Bus. ＿＿＿ können wir nicht nehmen.",
    "o": [
     "Der",
     "Des",

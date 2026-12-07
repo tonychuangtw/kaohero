@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['loc-110-1-c025'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "著名小說《傲慢與偏見》 ＿＿＿ （Pride and Prejudice）已在全世界譯成不同語文，前述情形是符合書目紀錄功能需求（Functional Requirements for Bibliographic Records, FRBR）那一個實體（entity）的屬性？",
+   "q": "著名小說《傲慢與偏見》（Pride and Prejudice）已在全世界譯成不同語文，前述情形是符合書目紀錄功能需求（Functional Requirements for Bibliographic Records, FRBR）那一個實體（entity）的屬性？",
    "o": [
     "作品（work）",
     "表現形式（expression）",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['loc-110-1-c025'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "在特藏號中， ＿＿＿ 「R」通常用以表示下列何種意義？",
+   "q": "在特藏號中，「R」通常用以表示下列何種意義？",
    "o": [
     "Reachable",
     "Reference",

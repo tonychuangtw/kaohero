@@ -344,7 +344,7 @@ window.APP_EXAM_PAPERS['rai-108-1-raib006'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列以 C 語言撰寫的程式中，①、②、③各行何者為函式之宣告（declaration）、定義（definition）或呼叫（call）？\n#include<stdio.h>\nint isOdd(int a); ＿＿＿ //①\nint main()\n{\n   isOdd(2); ＿＿＿ //②\n   return 0;\n}\nint isOdd(int a){ return a%2 == 1; } //③",
+   "q": "下列以 C 語言撰寫的程式中，①、②、③各行何者為函式之宣告（declaration）、定義（definition）或呼叫（call）？\n#include<stdio.h>\nint isOdd(int a); //①\nint main()\n{\n   isOdd(2); //②\n   return 0;\n}\nint isOdd(int a){ return a%2 == 1; } //③",
    "o": [
     "①為定義 ②為宣告 ③為呼叫",
     "①為宣告 ②為定義 ③為呼叫",

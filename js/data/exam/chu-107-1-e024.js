@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['chu-107-1-e024'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "圖書館行銷要同時考量 4P 行銷組合，下列那組是正確的 4P？①People ②Price ＿＿＿ ③Place ④Promotion ⑤Product",
+   "q": "圖書館行銷要同時考量 4P 行銷組合，下列那組是正確的 4P？①People ②Price ③Place ④Promotion ⑤Product",
    "o": [
     "①②③④",
     "①②③⑤",

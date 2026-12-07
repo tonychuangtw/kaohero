@@ -307,7 +307,7 @@ window.APP_EXAM_PAPERS['cus-113-1-cusc021'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "依照下列程式，輸出的內容為：for(int i=1; i<10; i++) {if (i==8) {break;}if (i==4) {continue;}print(i);}",
+   "q": "依照下列程式，輸出的內容為：\nfor(int i=1; i<10; i++) {\n  if (i==8) {\n   break;\n  }\n  if (i==4) {\n   continue;\n  }\n  print(i);\n}",
    "o": [
     "123",
     "1235679",
@@ -321,7 +321,7 @@ window.APP_EXAM_PAPERS['cus-113-1-cusc021'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "依照下列函式，Fun(5)值為：int Fun(int n) {if (n==0) {return (1);}else {return (n*Fun(n-1));}}",
+   "q": "依照下列函式，Fun(5)值為：\nint Fun(int n) {\n   if (n==0) {\n     return (1);\n  }\n  else {\n     return (n*Fun(n-1));\n  }\n}",
    "o": [
     "60",
     "120",
@@ -335,7 +335,7 @@ window.APP_EXAM_PAPERS['cus-113-1-cusc021'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "依照下列程式，輸出的內容為：void add(int x, int y) {x = x+y;}void main() {int x = 100;int y = 200;add(x, y);print(x);}",
+   "q": "依照下列程式，輸出的內容為：\nvoid add(int x, int y) {\n    x = x+y;\n}\nvoid main() {\n    int x = 100;\n    int y = 200;\n    add(x, y);\n    print(x);\n}",
    "o": [
     "400",
     "300",
@@ -349,7 +349,7 @@ window.APP_EXAM_PAPERS['cus-113-1-cusc021'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "依照下列函式，Fun(10)值為：int Fun(int n) {if(n==0)return 0;if(n==1)return 1;return Fun(n-1) + Fun(n-2);}",
+   "q": "依照下列函式，Fun(10)值為：\nint Fun(int n) {\n   if(n==0)\n     return 0;\n   if(n==1)\n     return 1;\n   return Fun(n-1) + Fun(n-2);\n}",
    "o": [
     "55",
     "34",

@@ -438,7 +438,7 @@ window.APP_EXAM_PAPERS['cus-110-1-cusb019'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "若執行下列的 Java 程式碼，則螢幕上輸出的結果依序為何？public class EqualTest{public static void main(String[] args){Integer a = new Integer(10);String b = \"Java\";String c = new String(\"Language\"); System.out.println(a = = 10);System.out.println(b = = \"Java\"); System.out.println(c = = \"Language\");}}",
+   "q": "若執行下列的 Java 程式碼，則螢幕上輸出的結果依序為何？\npublic class EqualTest{\n   public static void main(String[] args){\n     Integer a = new Integer(10);\n     String b = \"Java\";\n     String c = new String(\"Language\");\n     System.out.println(a = = 10);\n     System.out.println(b = = \"Java\");\n     System.out.println(c = = \"Language\");\n   }\n}",
    "o": [
     "false，false，false",
     "false，true，false",

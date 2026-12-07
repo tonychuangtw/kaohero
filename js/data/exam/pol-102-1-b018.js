@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['pol-102-1-b018'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "Coast guard: ＿＿＿ You are suspected of illegally ＿＿＿ into our territorial water for fishing. Please leave our territorial water immediately or you will be arrested.",
+   "q": "Coast guard: You are suspected of illegally ＿＿＿ into our territorial water for fishing. Please leave our territorial water immediately or you will be arrested.",
    "o": [
     "invading",
     "intruding",

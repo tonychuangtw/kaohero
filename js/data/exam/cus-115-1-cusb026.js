@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb026'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "有關何種排序方法會產生下列過程？\nSorted | Unsorted\nAfter Pass 1: ＿＿＿ 1 | 63489\nAfter Pass 2: ＿＿＿ 13 | 6489\nAfter Pass 3: ＿＿＿ 134 | 689\nAfter Pass 4: ＿＿＿ 1346 | 89\nAfter Pass 5: 1 3 4 6 8 9 |",
+   "q": "有關何種排序方法會產生下列過程？\nSorted | Unsorted\nAfter Pass 1: 1 | 63489\nAfter Pass 2: 13 | 6489\nAfter Pass 3: 134 | 689\nAfter Pass 4: 1346 | 89\nAfter Pass 5: 1 3 4 6 8 9 |",
    "o": [
     "insertion sort",
     "merge sort",

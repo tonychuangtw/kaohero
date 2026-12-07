@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l007'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Welches Verb passt nicht? ＿＿＿ Konflikte ＿＿＿ .",
+   "q": "Welches Verb passt nicht? Konflikte ＿＿＿ .",
    "o": [
     "lösen",
     "gehen",

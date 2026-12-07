@@ -309,7 +309,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusb025'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 語言程式後，產生的輸出為何？#include <stdio.h>#define SIZE 5void modifyElement1 (int b []);void modifyElement2 (int e); int main (void) {int a[SIZE] = {0, 1, 2, 3, 4};modifyElement1 (a);printf (\"%d \", a[3]);modifyElement2 (a[3]);printf (\"%d\", a[3]);return 0;}void modifyElement1 (int b[]) {b[3] *= 2;}void modifyElement2 (int e) {e *= 2;}",
+   "q": "執行下列 C 語言程式後，產生的輸出為何？\n #include <stdio.h>\n#define SIZE 5\nvoid modifyElement1 (int b []);\nvoid modifyElement2 (int e);\nint main (void) {\n    int a[SIZE] = {0, 1, 2, 3, 4};\n    modifyElement1 (a);\n    printf (\"%d \", a[3]);\n    modifyElement2 (a[3]);\n    printf (\"%d\", a[3]);\n    return 0;\n}\nvoid modifyElement1 (int b[]) {\n    b[3] *= 2;\n}\nvoid modifyElement2 (int e) {\n    e *= 2;\n}",
    "o": [
     "3 3",
     "6 12",
@@ -323,7 +323,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusb025'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 語言程式後，產生的輸出為何？void cube( int *nPtr, int nPtr2 ){*nPtr = *nPtr * *nPtr * *nPtr; nPtr2 = nPtr2 * nPtr2 * nPtr2;}int main( void ){int num1 = 5;int num2 = 4;printf( \"%d %d \", num1, num2 );cube( &num1, num2 );printf( \"%d %d\", num1, num2 );}",
+   "q": "執行下列 C 語言程式後，產生的輸出為何？\nvoid cube( int *nPtr, int nPtr2 ){\n   *nPtr = *nPtr * *nPtr * *nPtr;\n   nPtr2 = nPtr2 * nPtr2 * nPtr2;\n}\nint main( void ){\n    int num1 = 5;\n    int num2 = 4;\n    printf( \"%d %d \", num1, num2 );\n    cube( &num1, num2 );\n    printf( \"%d %d\", num1, num2 );\n}",
    "o": [
     "5 4 5 4",
     "5 4 125 64",
@@ -337,7 +337,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusb025'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列以 C++語言撰寫的程式中，請問①②③④中共有幾個語法（syntax）上的錯誤？class T1 {public:void foo() { val_ = val2_ = 0; } // ①int val_; // ②private:int val2_;};int main(){T1 t;t.foo(); // ③t.val2_ = 0; // ④return 0;}",
+   "q": "下列以 C++語言撰寫的程式中，請問①②③④中共有幾個語法（syntax）上的錯誤？\nclass T1 {\npublic:\n    void foo() { val_ = val2_ = 0; } // ①\n    int val_; // ②\nprivate:\n    int val2_;\n};\nint main()\n{\n    T1 t;\n    t.foo(); // ③\n    t.val2_ = 0; // ④\n    return 0;\n}",
    "o": [
     "1",
     "2",
@@ -351,7 +351,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusb025'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 語言程式後，產生的輸出為何？#include <stdio.h>#include <iostream>int main(){double i;i=4.5+1/2;printf(\"%f\", i);system(\"PAUSE\");return 0;}",
+   "q": "執行下列 C 語言程式後，產生的輸出為何？\n #include <stdio.h>\n#include <iostream>\nint main()\n {\n     double i;\n     i=4.5+1/2;\n     printf(\"%f\", i);\n     system(\"PAUSE\");\n    return 0;\n}",
    "o": [
     "4.5",
     "5.0",
@@ -365,7 +365,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusb025'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "呼叫下列 C 語言函式 f 時，選項中何者會回傳 10？int f (int a) {if( a <= 1 ) return 1;else return a + f(a-1);}",
+   "q": "呼叫下列 C 語言函式 f 時，選項中何者會回傳 10？\nint f (int a) {\n    if( a <= 1 ) return 1;\n    else return a + f(a-1);\n}",
    "o": [
     "f(4)",
     "f(5)",
@@ -379,7 +379,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusb025'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "有關 C 語言撰寫之程式，下列敘述何者正確？#include <stdio.h>#include <iostream>int main(){char size;scanf(\"%c\", &size);switch(size){case 'L': printf(\"171~180\");case 'M': printf(\"166~170\");case 'S': printf(\"160~165\");default: printf(\" ERROR\\n\"); system(\"PAUSE\");}return 0;}",
+   "q": "有關 C 語言撰寫之程式，下列敘述何者正確？\n#include <stdio.h>\n#include <iostream>\nint main()\n {\n     char size;\n     scanf(\"%c\", &size);\n     switch(size)\n     {\n         case 'L': printf(\"171~180\");\n         case 'M': printf(\"166~170\");\n         case 'S': printf(\"160~165\");\n         default: printf(\" ERROR\\n\");\n         system(\"PAUSE\");\n     }\n     return 0;\n}",
    "o": [
     "輸入 L，則輸出 171~180",
     "輸入 M，則輸出 166~170",
@@ -393,7 +393,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusb025'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "有關 C 語言撰寫之程式，下列敘述何者正確？#include <stdio.h>#include <iostream>int main(){int kbox(float x, float y); int a, b, c;scanf(\"%d, %d\", &a, &b);c=kbox(a, b);printf(\" %d\", c);system(\"PAUSE\");return 0;}int kbox(int x, int y){int z;z=x>y ? x:y;return(z);}",
+   "q": "有關 C 語言撰寫之程式，下列敘述何者正確？\n#include <stdio.h>\n#include <iostream>\nint main()\n{\n    int kbox(float x, float y);\n    int a, b, c;\n    scanf(\"%d, %d\", &a, &b);\n    c=kbox(a, b);\n    printf(\" %d\", c);\n    system(\"PAUSE\");\n    return 0;\n}\nint kbox(int x, int y)\n{\n     int z;\n     z=x>y ? x:y;\n     return(z);\n}",
    "o": [
     "若輸入兩個整數 16, 12，則輸出為 16",
     "若輸入兩個整數 16 12，則輸出為 16",

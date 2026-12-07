@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['loc-105-1-c026'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "在資訊科學發展歷程中，下列四個名詞出現之先後次序為何？①Documentation ＿＿＿ ②Information Science ③Internet ④Information Retrieval",
+   "q": "在資訊科學發展歷程中，下列四個名詞出現之先後次序為何？①Documentation ②Information Science ③Internet ④Information Retrieval",
    "o": [
     "①②③④",
     "①④②③",

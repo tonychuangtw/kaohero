@@ -216,7 +216,7 @@ window.APP_EXAM_PAPERS['cus-109-1-cusb025'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 程式後，產生的輸出為何？#include <stdio.h>int main( void ){int a[] = { 1, 2, 3 };int *aptr = a+1;printf( \"%d \", *aptr*10 );return 0;}",
+   "q": "執行下列 C 程式後，產生的輸出為何？\n#include <stdio.h>\nint main( void )\n{\n  int a[] = { 1, 2, 3 };\n  int *aptr = a+1;\n  printf( \"%d \", *aptr*10 );\n  return 0;\n}",
    "o": [
     "20",
     "30",
@@ -322,7 +322,7 @@ window.APP_EXAM_PAPERS['cus-109-1-cusb025'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "下列 C++程式執行後所印出之結果何者正確？#include <iostream> //C++ IO using namespace std;int main() {for(int i=0;i<4;i++){for(int j=2*i;j>0;j--){cout << \" \";}for(int j=7;j>2*i;j--){cout << \"*\";}cout << endl;}return 0;}",
+   "q": "下列 C++程式執行後所印出之結果何者正確？\n#include <iostream> //C++ IO\nusing namespace std;\nint main() {\n   for(int i=0;i<4;i++){\n     for(int j=2*i;j>0;j--){\n       cout << \" \";\n     }\n     for(int j=7;j>2*i;j--){\n       cout << \"*\";\n     }\n     cout << endl;\n   }\n   return 0;\n}",
    "o": [
     "******* ****** ***** ****",
     "******* ***** *** *",
@@ -336,7 +336,7 @@ window.APP_EXAM_PAPERS['cus-109-1-cusb025'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "請問以下 C 語言程式碼最後印出的結果為何？#include<stdio.h>#define A(x) (x+1)*x+1int main(){int a,b;a = 3;b = A(a+1);printf(\"b=%d\\n\",b);}",
+   "q": "請問以下 C 語言程式碼最後印出的結果為何？\n#include<stdio.h>\n#define A(x) (x+1)*x+1\nint main()\n{\n  int a,b;\n  a = 3;\n  b = A(a+1);\n  printf(\"b=%d\\n\",b);\n}",
    "o": [
     "b = 16",
     "b = 17",
@@ -402,7 +402,7 @@ window.APP_EXAM_PAPERS['cus-109-1-cusb025'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "請問下列 Java 程式的執行結果為何者？class B {public void showMessage() {System.out.println(\"Test1\");}}class C extends B {public void showMessage() {super.showMessage();System.out.println(\"Test2\");}}class A {public static void main(String[] args) {C test = new C();test.showMessage();}}",
+   "q": "請問下列 Java 程式的執行結果為何者？\nclass B {\n      public void showMessage() {\n         System.out.println(\"Test1\");\n      }\n}\nclass C extends B {\n      public void showMessage() {\n         super.showMessage();\n         System.out.println(\"Test2\");\n      }\n}\nclass A {\n      public static void main(String[] args) {\n         C test = new C();\n         test.showMessage();\n      }\n }",
    "o": [
     "Test1",
     "Test1 Test2",

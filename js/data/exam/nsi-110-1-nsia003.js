@@ -312,7 +312,7 @@ window.APP_EXAM_PAPERS['nsi-110-1-nsia003'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "美國拜登政府公布的《國家安全戰略中期指導方針》 ＿＿＿ （Interim National Security Strategic Guidance），把中共視為：",
+   "q": "美國拜登政府公布的《國家安全戰略中期指導方針》（Interim National Security Strategic Guidance），把中共視為：",
    "o": [
     "主要競爭者",
     "最強大的敵人",

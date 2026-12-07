@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['loc-109-1-b024'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "相較於動態隨機存取記憶體（dynamic random access memory, DRAM） ＿＿＿ ，靜態隨機存取記憶體（static random access memory, SRAM）的優點為何？",
+   "q": "相較於動態隨機存取記憶體（dynamic random access memory, DRAM），靜態隨機存取記憶體（static random access memory, SRAM）的優點為何？",
    "o": [
     "單位資料的存取速度較快",
     "單位面積所能儲存資料量較小",

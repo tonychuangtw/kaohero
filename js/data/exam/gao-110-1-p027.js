@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['gao-110-1-p027'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "設以管道化（Pipelining）機制改善中央處理單元（Central Processing Unit, CPU）效能時，且管道中包含五個步驟：指令執行（Instruction Execute） ＿＿＿ 、指令解碼（Instruction Decode）、記憶體存取（Memory Access）、結果寫回（Result Write Back）與指令擷取（Instruction Fetch）。通常處理器以何種步驟的順序完成一道指令的執行？",
+   "q": "設以管道化（Pipelining）機制改善中央處理單元（Central Processing Unit, CPU）效能時，且管道中包含五個步驟：指令執行（Instruction Execute）、指令解碼（Instruction Decode）、記憶體存取（Memory Access）、結果寫回（Result Write Back）與指令擷取（Instruction Fetch）。通常處理器以何種步驟的順序完成一道指令的執行？",
    "o": [
     "指令執行、記憶體存取、結果寫回、指令擷取與指令解碼",
     "指令解碼、記憶體存取、指令執行、結果寫回與指令擷取",

@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['phs-113-1-phs003'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "某研究使用巢式病例對照研究（nested case-control study） ＿＿＿ ，探討砷與皮膚癌的關係，但因檢體已存放多年，所以砷濃度檢驗並不準確，這是屬於那一種偏差？",
+   "q": "某研究使用巢式病例對照研究（nested case-control study），探討砷與皮膚癌的關係，但因檢體已存放多年，所以砷濃度檢驗並不準確，這是屬於那一種偏差？",
    "o": [
     "差別性分類錯誤（differential misclassification）",
     "無差別性分類錯誤（nondifferential misclassification）",

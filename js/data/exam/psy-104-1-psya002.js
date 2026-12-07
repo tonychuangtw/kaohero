@@ -217,7 +217,7 @@ window.APP_EXAM_PAPERS['psy-104-1-psya002'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列何種症狀或病徵（signs）不是描述心理病理學（descriptive ＿＿＿ psychopathology）中所謂的思考流程障礙（disorders of the flow of thinking）？",
+   "q": "下列何種症狀或病徵（signs）不是描述心理病理學（descriptive psychopathology）中所謂的思考流程障礙（disorders of the flow of thinking）？",
    "o": [
     "Perseveration",
     "Circumstantiality",

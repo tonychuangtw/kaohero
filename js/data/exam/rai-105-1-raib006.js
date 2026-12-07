@@ -231,12 +231,12 @@ window.APP_EXAM_PAPERS['rai-105-1-raib006'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列是一個環型佇列（circular queue）加入元素的函式：template <class KeyType>void Queue<KeyType>::Enqueue(const KeyType& x){// line (1)// line (2)else queue[rear = rear2] = x;}此函式執行數步之後，得到下圖的執行結果：A61 A5A4idx = 0A3A2 A1idx = n-1n-2 n-3圖中 n 為佇列的大小，idx 為陣列的索引，此時佇列共有 6 個元素 A1, A2, …, A6，front = n-4，rear = 2。請在 line(l)與 line(2)選擇下列最適合的敘述句，完成這個函式：",
+   "q": "下列是一個環型佇列（circular queue）加入元素的函式：\ntemplate <class KeyType>\nvoid Queue<KeyType>::Enqueue(const KeyType& x){\n// line (1)\n// line (2)\n else queue[rear = rear2] = x;\n}\n此函式執行數步之後，得到下圖的執行結果：\n（見下圖）\n圖中 n 為佇列的大小，idx 為陣列的索引，此時佇列共有 6 個元素 A1, A2, …, A6，front = n-4，rear = 2。請在 line(1)與 line(2)選擇下列最適合的敘述句，完成這個函式：",
    "o": [
-    "line (1): int rear2 = rear % MaxQueueSize;line (2): if (front == rear2) QueueFull();",
-    "line (1): int rear2 = (rear + 1) % MaxQueueSize;line (2): if (front == rear2) QueueFull();",
-    "line (1): int rear2 = rear % MaxQueueSize;line (2): if (front == (rear2 + 1) % MaxSize) QueueFull();",
-    "line (1): int rear2 = (rear + 1) % MaxQueueSize;line (2): if (front == (rear2 + 1) % MaxSize) QueueFull();"
+    "line (1): int rear2 = rear % MaxQueueSize; line (2): if (front == rear2) QueueFull();",
+    "line (1): int rear2 = (rear + 1) % MaxQueueSize; line (2): if (front == rear2) QueueFull();",
+    "line (1): int rear2 = rear % MaxQueueSize; line (2): if (front == (rear2 + 1) % MaxSize) QueueFull();",
+    "line (1): int rear2 = (rear + 1) % MaxQueueSize; line (2): if (front == (rear2 + 1) % MaxSize) QueueFull();"
    ],
    "a": 1,
    "fig": "img/q/105070_808_1307_16.webp",
@@ -345,7 +345,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raib006'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "已知 C 程式如下，下列敘述何者正確？#include <stdio.h>#include <iostream>int *FM(int *p, int n){int i, *m;m = p;for (i=0; i < n; i++)if (*(p + i)> *m)m = p + i;return m;}main(){int *m, i;int a[]={2, 8, 5, 6, 4};m = FM(a, 5);printf(\"%d\\n\", *m);system(\"PAUSE\");}",
+   "q": "已知 C 程式如下，下列敘述何者正確？\n#include <stdio.h>\n#include <iostream>\nint *FM(int *p, int n)\n{\n    int i, *m;\n    m = p;\n    for (i=0; i < n; i++)\n        if (*(p + i)> *m)\n            m = p + i;\n        return m;\n}\nmain()\n{\n    int *m, i;\n    int a[]={2, 8, 5, 6, 4};\n    m = FM(a, 5);\n    printf(\"%d\\n\", *m);\n    system(\"PAUSE\");\n}",
    "o": [
     "自定函數 FM()的功用是找出最小值",
     "自定函數 FM()中的 if 指令無法比較大小",

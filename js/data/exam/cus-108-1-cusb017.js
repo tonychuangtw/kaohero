@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['cus-108-1-cusb017'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "John was appointed ambassador to the United States. He was granted the ____ of port, and his personal ＿＿＿ luggage was free from inspection.",
+   "q": "John was appointed ambassador to the United States. He was granted the ____ of port, and his personal luggage was free from inspection.",
    "o": [
     "indifference",
     "solidarity",
@@ -71,7 +71,7 @@ window.APP_EXAM_PAPERS['cus-108-1-cusb017'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "According to Facebook Community Standards, any videos that ______ violence should be removed. This ＿＿＿ policy avoids encouraging people to commit crimes.",
+   "q": "According to Facebook Community Standards, any videos that ______ violence should be removed. This policy avoids encouraging people to commit crimes.",
    "o": [
     "deprive",
     "incite",
@@ -97,7 +97,7 @@ window.APP_EXAM_PAPERS['cus-108-1-cusb017'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "My grandfather was known for his _____ to his friends and associates, always more than willing to help ＿＿＿ them in whatever way he could.",
+   "q": "My grandfather was known for his _____ to his friends and associates, always more than willing to help them in whatever way he could.",
    "o": [
     "generosity",
     "identity",
@@ -110,7 +110,7 @@ window.APP_EXAM_PAPERS['cus-108-1-cusb017'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Parents often speak to children about the dangers of dishonesty, but research has shown that kids who know ＿＿＿ how to _____ are better adjusted.",
+   "q": "Parents often speak to children about the dangers of dishonesty, but research has shown that kids who know how to _____ are better adjusted.",
    "o": [
     "confine",
     "deceive",

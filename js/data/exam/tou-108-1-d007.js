@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "A: Schmeckt ＿＿＿ das Essen? ＿＿＿ B: Ja, das Essen ist lecker.",
+   "q": "A: Schmeckt ＿＿＿ das Essen?\nB: Ja, das Essen ist lecker.",
    "o": [
     "Sie",
     "sie",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "Am Bahnhof ...\nA: Von wo fährt der Zug ab? ＿＿＿ B: ＿＿＿ .",
+   "q": "Am Bahnhof ...\nA: Von wo fährt der Zug ab?\nB: ＿＿＿ .",
    "o": [
     "Am Ausgang",
     "Nach München",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "A: Entschuldigung! Wo ist der Bahnhof? ＿＿＿ B: Der Bahnhof liegt der Post ＿＿＿ .",
+   "q": "A: Entschuldigung! Wo ist der Bahnhof?\nB: Der Bahnhof liegt der Post ＿＿＿ .",
    "o": [
     "nach",
     "gegenüber",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "Im Sportgeschäft ...\nA: Guten Tag! Kann ich Ihnen ＿＿＿ sein? ＿＿＿ B: Ja, ich suche nach einer Jogginghose.",
+   "q": "Im Sportgeschäft ...\nA: Guten Tag! Kann ich Ihnen ＿＿＿ sein?\nB: Ja, ich suche nach einer Jogginghose.",
    "o": [
     "helfen",
     "behilflich",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "A: Ich bin endlich in Taipeh. ＿＿＿ B: Herzlich willkommen ＿＿＿ Taipeh.",
+   "q": "A: Ich bin endlich in Taipeh.\nB: Herzlich willkommen ＿＿＿ Taipeh.",
    "o": [
     "auf",
     "in",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d007'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "A: Ich suche einen Rock. ＿＿＿ B: Welche ＿＿＿ tragen Sie?",
+   "q": "A: Ich suche einen Rock.\nB: Welche ＿＿＿ tragen Sie?",
    "o": [
     "Größe",
     "Menge",

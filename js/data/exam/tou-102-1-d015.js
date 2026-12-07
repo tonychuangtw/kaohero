@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "Seorang pemandu wisata sebaiknya memiliki 3 sikap yang mana di bawah ini ?①ramah ＿＿＿ ②galak③sabar ＿＿＿ ④semangat",
+   "q": "Seorang pemandu wisata sebaiknya memiliki 3 sikap yang mana di bawah ini ?①ramah ②galak③sabar ④semangat",
    "o": [
     "①②④",
     "②①④",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "Manakah yang berkaitan dengan industri pariwisata ?①menambah devisa negara ②mengurangi devisa negara③memperkenalkan objek wisata ＿＿＿ ④memberi pelayanan kepada orang asing",
+   "q": "Manakah yang berkaitan dengan industri pariwisata ?①menambah devisa negara ②mengurangi devisa negara③memperkenalkan objek wisata ④memberi pelayanan kepada orang asing",
    "o": [
     "①②④",
     "②①③",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "Manakah yang berkaitan dengan pramuwisata ?①menjual barang dagangan ＿＿＿ ②memberi penjelasan③memberi petunjuk ＿＿＿ ④memberi penerangan kepada wisatawan.",
+   "q": "Manakah yang berkaitan dengan pramuwisata ?①menjual barang dagangan ②memberi penjelasan③memberi petunjuk ④memberi penerangan kepada wisatawan.",
    "o": [
     "①②④",
     "②③④",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "Manakah yang berkaitan dengan transportasi ?①mobil ②motor ＿＿＿ ③jalan kaki ④bus",
+   "q": "Manakah yang berkaitan dengan transportasi ?①mobil ②motor ③jalan kaki ④bus",
    "o": [
     "②③④",
     "③④①",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "Bacalah dengan seksama percakapan di bawah ini !\nPak Karman : Rudy, ayo ikut Ayah !\nRudy ＿＿＿ : ………\nPak Karman : Ayah mau pergi ke bank.\nKalimat yang tepat untuk melengkapi percakapan di atas adalah:",
+   "q": "Bacalah dengan seksama percakapan di bawah ini !\nPak Karman : Rudy, ayo ikut Ayah !\nRudy : ………\nPak Karman : Ayah mau pergi ke bank.\nKalimat yang tepat untuk melengkapi percakapan di atas adalah:",
    "o": [
     "Rudy mau ikut, Yah.",
     "Ayah mau pergi ke mana ?",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Kata-kata seperti ①lambat ＿＿＿ ②selamat ③biar ＿＿＿ ④asal, dapat disusun menjadi sebuah pribahasa, dengan susunan……",
+   "q": "Kata-kata seperti ①lambat ②selamat ③biar ④asal, dapat disusun menjadi sebuah pribahasa, dengan susunan……",
    "o": [
     "②①③④",
     "④②①③",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "Susunan kalimat yang tepat untuk kata acak di bawah ini adalah:①pantai ＿＿＿ ②indah ＿＿＿ ③pemandangan④sungguh ⑤di",
+   "q": "Susunan kalimat yang tepat untuk kata acak di bawah ini adalah:①pantai ②indah ③pemandangan④sungguh ⑤di",
    "o": [
     "②③⑤④①",
     "③⑤④②①",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d015'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "Susunan kalimat yang tepat untuk kata acak di bawah ini adalah:①makan ＿＿＿ ②siang ＿＿＿ ③kami ＿＿＿ ④pukul⑤21.30",
+   "q": "Susunan kalimat yang tepat untuk kata acak di bawah ini adalah:①makan ②siang ③kami ④pukul⑤21.30",
    "o": [
     "②①④⑤③",
     "③②④⑤①",

@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb025'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列程式寫法，何者為不合法使用？int a;void proc(int b){a = 3;c = a + c;}int main( ){int c;a = 7;c = 9;a = a + c;return 0;}",
+   "q": "下列程式寫法，何者為不合法使用？\nint a;\nvoid proc(int b)\n{\n   a = 3;\n   c = a + c;\n}\nint main( )\n{\n   int c;\n   a = 7;\n   c = 9;\n   a = a + c;\n   return 0;\n}",
    "o": [
     "第 4 行，a = 3;",
     "第 5 行，c = a + c;",
@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb025'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "依據下列 C++程式碼，若使用 caesar_cipher_key_13(\"YES\")，執行結果為何？string caesar_cipher_key_13(string s) {string res=\"\";for (int i = 0; i < s.size(); i++) {s[i] -= 'A';s[i] += 13;s[i] %= 26;s[i] += 'A';res += s[i];}return res;}",
+   "q": "依據下列 C++程式碼，若使用 caesar_cipher_key_13(\"YES\")，執行結果為何？\nstring caesar_cipher_key_13(string s) {\n   string res=\"\";\n   for (int i = 0; i < s.size(); i++) {\n      s[i] -= 'A';\n      s[i] += 13;\n      s[i] %= 26;\n      s[i] += 'A';\n      res += s[i];\n   }\n   return res;\n}",
    "o": [
     "FIR",
     "TWN",
@@ -414,7 +414,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb025'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "根據下列的 C 語言程式，執行後將輸出的值為何？#include <stdio.h>int func(int a[], int n){int i,s=0,m=0;for(i=0;i<n;i++){s=s+a[i];if(s<0)s=0;else if(m<s)m=s;}return m;}int main(){int a[8]={1,-2,8,-3,5,6,-4,2};printf(\"%d \",func(a,8));return 0;}",
+   "q": "根據下列的 C 語言程式，執行後將輸出的值為何？\n#include <stdio.h>\nint func(int a[], int n)\n{\n   int i,s=0,m=0;\n   for(i=0;i<n;i++){\n      s=s+a[i];\n      if(s<0)\n        s=0;\n      else if(m<s)\n        m=s;\n   }\n   return m;\n}\nint main()\n{\n   int a[8]={1,-2,8,-3,5,6,-4,2};\n   printf(\"%d \",func(a,8));\n   return 0;\n}",
    "o": [
     "13",
     "16",
@@ -457,7 +457,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb025'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "根據下列 C++程式，判斷輸出為何？#include <iostream>using namespace std;class A{public:void show_A(){cout << \"A \";}void show(){cout << \"A \";}};class B: public A{public:void show_B(){cout << \"B \";}void show(){cout << \"B \";}};int main(){B entity;entity.show_A();entity.show_B();entity.show();return 0;}",
+   "q": "根據下列 C++程式，判斷輸出為何？\n#include <iostream>\nusing namespace std;\nclass A{\n   public:\n      void show_A(){\n         cout << \"A \";\n      }\n      void show(){\n         cout << \"A \";\n      }\n};\nclass B:\npublic A{\n   public:\n      void show_B(){\n         cout << \"B \";\n      }\n      void show(){\n         cout << \"B \";\n      }\n};\nint main()\n{\n   B entity;\n   entity.show_A();\n   entity.show_B();\n   entity.show();\n   return 0;\n}",
    "o": [
     "ABB",
     "AAB",

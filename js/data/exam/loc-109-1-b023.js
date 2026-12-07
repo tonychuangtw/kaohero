@@ -442,7 +442,7 @@ window.APP_EXAM_PAPERS['loc-109-1-b023'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，輸出的字元為何？ int main( ) { char c1='m', c2='p', c3='N', c4; c4=c3-c1+c2; cout<< c4 <<endl; return 0; }",
+   "q": "執行下列 C++程式碼後，輸出的字元為何？\nint main( ) {\n     char c1='m', c2='p', c3='N', c4;\n     c4=c3-c1+c2;\n     cout<< c4 <<endl;\n     return 0;\n}",
    "o": [
     "p",
     "q",

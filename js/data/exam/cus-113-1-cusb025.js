@@ -308,7 +308,7 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb025'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "int i;short s;i = s = 65536;printf(\"%d %d\", i, s);上述 C 指令的輸出為何？",
+   "q": "int i;\nshort s;\ni = s = 65536;\nprintf(\"%d %d\", i, s);\n上述 C 指令的輸出為何？",
    "o": [
     "00",
     "65536 0",
@@ -322,7 +322,7 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb025'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "int a[10]={0, 1, 2, 3, 4, 5, 6, 7, 8, 9};int *p=a;for (; p < &a[10]; p++)printf(\"%d, \",*p++);上述 C 指令的輸出為何？",
+   "q": "int a[10]={0, 1, 2, 3, 4, 5, 6, 7, 8, 9};\nint *p=a;\nfor (; p < &a[10]; p++)\n    printf(\"%d, \",*p++);\n上述 C 指令的輸出為何？",
    "o": [
     "0, 1, 2, 3, 4, 5, 6, 7, 8, 9,",
     "0, 2, 4, 6, 8,",
@@ -362,7 +362,7 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb025'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 語言程式片段執行後，變數 x 的值為何？int x=0;char s='x';switch (s) {case 'a': x += 1;case 'b': x += 3;case 'c': x += 5;default: x += 3;}",
+   "q": "下列 C 語言程式片段執行後，變數 x 的值為何？\nint x=0;\nchar s='x';\nswitch (s) {\n     case 'a': x += 1;\n     case 'b': x += 3;\n     case 'c': x += 5;\n    default: x += 3;\n}",
    "o": [
     "0",
     "1",
@@ -376,7 +376,7 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb025'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 迴圈指令執行的結果為何？int i=12345,cnt=0;do{i/=10;cnt++;}while (i);printf(\"%d\",cnt);",
+   "q": "下列 C 迴圈指令執行的結果為何？\nint i=12345,cnt=0;\ndo{\n    i/=10;\n     cnt++;\n}while (i);\nprintf(\"%d\",cnt);",
    "o": [
     "5",
     "4",
@@ -390,7 +390,7 @@ window.APP_EXAM_PAPERS['cus-113-1-cusb025'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "給定下列 C 函式：int f(const int b[],int p){if (p==1)return b[0];elsereturn b[p-1]*f(b,p-1);}若在主函式 main()中執行下列指令：int a[6]={1,2,3,4,5,6};printf(\"%d\",f(a,5));則輸出為何？",
+   "q": "給定下列 C 函式：\nint f(const int b[],int p){\nif (p==1)\n    return b[0];\nelse\n    return b[p-1]*f(b,p-1);\n}\n若在主函式 main()中執行下列指令：\nint a[6]={1,2,3,4,5,6};\nprintf(\"%d\",f(a,5));\n則輸出為何？",
    "o": [
     "6",
     "24",

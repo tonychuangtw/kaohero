@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d008'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Dónde se pone el bote de mayonesa una vez abierto? ＿＿＿ B: Pues lo normal es ponerlo ＿＿＿ .",
+   "q": "A: ¿Dónde se pone el bote de mayonesa una vez abierto?\nB: Pues lo normal es ponerlo ＿＿＿ .",
    "o": [
     "en la nevera",
     "en el sofá",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d008'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Sabes dónde se encuentra Tainán? ＿＿＿ B: Claro, soy de ahí, ＿＿＿ .",
+   "q": "A: ¿Sabes dónde se encuentra Tainán?\nB: Claro, soy de ahí, ＿＿＿ .",
    "o": [
     "está al este de Taiwán",
     "está en el sur de Kaohsiung",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d008'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Qué tal la sopa? ＿＿＿ B: Pues, la verdad es que ＿＿＿ mejor con menos sal.",
+   "q": "A: ¿Qué tal la sopa?\nB: Pues, la verdad es que ＿＿＿ mejor con menos sal.",
    "o": [
     "es",
     "estará",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d008'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "A: Echo mucho de menos a mis primos. ¿Cuándo iremos a visitarlos, papá? ＿＿＿ B: ＿＿＿ .",
+   "q": "A: Echo mucho de menos a mis primos. ¿Cuándo iremos a visitarlos, papá?\nB: ＿＿＿ .",
    "o": [
     "Cuando tenemos tiempo libre",
     "Cuando tengamos vacaciones",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d008'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Entendió usted todo lo que le explicó el guía? ＿＿＿ B: No todo, ＿＿＿ .",
+   "q": "A: ¿Entendió usted todo lo que le explicó el guía?\nB: No todo, ＿＿＿ .",
    "o": [
     "porque habían muchos turistas",
     "ya que me sueña a chino",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d008'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Tienen yogures? ＿＿＿ B: Lo siento, que ＿＿＿ .",
+   "q": "A: ¿Tienen yogures?\nB: Lo siento, que ＿＿＿ .",
    "o": [
     "están en el frigorífico",
     "no tenemos ninguna",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d008'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Qué tomarán de postre? ＿＿＿ B: ＿＿＿ .",
+   "q": "A: ¿Qué tomarán de postre?\nB: ＿＿＿ .",
    "o": [
     "Yo una paella, por favor",
     "Pues, agua mineral con gas",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d008'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "A: Oiga, por favor, ¿puedo pedir prestados estos dos manuales? ＿＿＿ B: Sí, por supuesto, deme su credencial, por favor.\n¿Dónde podrían estar?",
+   "q": "A: Oiga, por favor, ¿puedo pedir prestados estos dos manuales?\nB: Sí, por supuesto, deme su credencial, por favor.\n¿Dónde podrían estar?",
    "o": [
     "en una ambulancia",
     "en una carnicería",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d008'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "A: Doctor, me duele un poco la garganta. ＿＿＿ B: Nada grave, ＿＿＿ tres veces al día.",
+   "q": "A: Doctor, me duele un poco la garganta.\nB: Nada grave, ＿＿＿ tres veces al día.",
    "o": [
     "haga gárgaras de agua con sal",
     "use muletas",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d008'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "A: Descansamos un poco, ¿de acuerdo? ＿＿＿ B: Vale, yo también estoy ＿＿＿ , la verdad es que ya no puedo más.",
+   "q": "A: Descansamos un poco, ¿de acuerdo?\nB: Vale, yo también estoy ＿＿＿ , la verdad es que ya no puedo más.",
    "o": [
     "hecho una sopa",
     "hecho un asco",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d008'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "A: ¿Está Paco, por favor? ＿＿＿ B: ＿＿＿ Está en la ducha.",
+   "q": "A: ¿Está Paco, por favor?\nB: ＿＿＿ Está en la ducha.",
    "o": [
     "Sí, soy yo, ¿de parte de quién?",
     "En este momento no puede ponerse.",

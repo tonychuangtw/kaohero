@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['tou-104-1-l008'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "¿Cuál de los siguientes países en América del Sur está bañado tanto por el Océano Atlántico como por el ＿＿＿ Pacífico?",
+   "q": "¿Cuál de los siguientes países en América del Sur está bañado tanto por el Océano Atlántico como por el Pacífico?",
    "o": [
     "Venezuela",
     "Colombia",

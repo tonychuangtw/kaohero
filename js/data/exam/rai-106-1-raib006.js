@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raib006'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C++程式碼後，螢幕印出的字元為何？ int main( ) { char c1='k', c2='K', c3; c3=c2-c1+'a'+7; cout<< c3 <<endl; return 0; }",
+   "q": "執行下列 C++程式碼後，螢幕印出的字元為何？\nint main( ) {\n    char c1='k', c2='K', c3;\n    c3=c2-c1+'a'+7;\n    cout<< c3 <<endl;\n    return 0;\n}",
    "o": [
     "h",
     "i",

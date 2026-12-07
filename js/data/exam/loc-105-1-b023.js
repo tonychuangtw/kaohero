@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['loc-105-1-b023'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "假設圖(a)中的二元樹，其每一個節點以圖(b)中的 C 語言結構實作。若我們呼叫圖(c)中的 unknown 程式並傳人圖(a)中的根節點，則列印出來的字串為下列何者？void unknown(struct node *p)z ＿＿＿ struct node ＿＿＿ { ＿＿＿ if (p != NULL){ ＿＿＿ char data; ＿＿＿ { ＿＿＿ unknown(p->left);struct node *left; ＿＿＿ printf(\"%c\",p->data);x ＿＿＿ y ＿＿＿ struct node *right; ＿＿＿ unknown(p->right);}; ＿＿＿ }(b) ＿＿＿ }(a)(c)",
+   "q": "假設圖(a)中的二元樹，其每一個節點以圖(b)中的 C 語言結構實作。若我們呼叫圖(c)中的 unknown 程式並傳入圖(a)中的根節點，則列印出來的字串為下列何者？",
    "o": [
     "xyz",
     "zxy",

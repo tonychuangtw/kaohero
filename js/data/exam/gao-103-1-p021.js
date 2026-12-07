@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p021'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "期刊論文版本是數位時代的新問題，英國 VERSIONS 研究計畫將期刊論文依其形成的重要階段，規劃成五個版本， ＿＿＿ 有原始稿本（draft）、投稿本（submitted version）、接受版（accepted version）、正式版（published version）及：",
+   "q": "期刊論文版本是數位時代的新問題，英國 VERSIONS 研究計畫將期刊論文依其形成的重要階段，規劃成五個版本，有原始稿本（draft）、投稿本（submitted version）、接受版（accepted version）、正式版（published version）及：",
    "o": [
     "修正版（corrected version）",
     "完成版（completed version）",

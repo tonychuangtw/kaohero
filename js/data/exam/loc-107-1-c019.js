@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['loc-107-1-c019'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "關聯模式（relational model）的實體完整限制（Entity Integrity Rule） ＿＿＿ ，除了限制資料庫中主鍵（Primary Key）不可重複外，還有何限制？",
+   "q": "關聯模式（relational model）的實體完整限制（Entity Integrity Rule），除了限制資料庫中主鍵（Primary Key）不可重複外，還有何限制？",
    "o": [
     "主鍵只能是單一欄位",
     "主鍵不可為空值（NULL）",

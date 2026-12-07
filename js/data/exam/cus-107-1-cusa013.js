@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['cus-107-1-cusa013'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "The American diplomatic doctrine has always meant to advance multiple goals, a doctrine that seeks to achieve ＿＿＿ the highest possible level of _____ of one's enemies, while simultaneously enjoying the warmest reception from ＿＿＿ one's allies.",
+   "q": "The American diplomatic doctrine has always meant to advance multiple goals, a doctrine that seeks to achieve the highest possible level of _____ of one's enemies, while simultaneously enjoying the warmest reception from one's allies.",
    "o": [
     "dissuasion",
     "violence",

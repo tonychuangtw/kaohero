@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['gao-115-1-p025'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "家畜小腸平滑肌能夠產生自發性的基本電位節律（basic electrical rhythm, BER） ＿＿＿ ，又稱為慢波（slow waves），請問引起此節律的起搏細胞（pacemaker cells）為何？",
+   "q": "家畜小腸平滑肌能夠產生自發性的基本電位節律（basic electrical rhythm, BER），又稱為慢波（slow waves），請問引起此節律的起搏細胞（pacemaker cells）為何？",
    "o": [
     "腸嗜鉻細胞（enterochromaffin cells）",
     "卡哈氏間質細胞（interstitial cells of Cajal, ICC）",

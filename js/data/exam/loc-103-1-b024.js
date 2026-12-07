@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['loc-103-1-b024'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "變數 i 為整數資料型態，下列C 語言程式片段中，printf 敘述共執行幾次？ for ( i = 10; i == 0; ) printf ( \"i=%d\", i - - );",
+   "q": "變數 i 為整數資料型態，下列C 語言程式片段中，printf 敘述共執行幾次？\nfor ( i = 10; i == 0; )\n   printf ( \"i=%d\", i - - );",
    "o": [
     "0",
     "1",
@@ -244,7 +244,7 @@ window.APP_EXAM_PAPERS['loc-103-1-b024'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "TCP/IP 網路中封包的標頭（Header）通常會有序號（Sequence Number）欄位，其是對應 OSI 參考模型中那 ＿＿＿ 一層（Layer）？",
+   "q": "TCP/IP 網路中封包的標頭（Header）通常會有序號（Sequence Number）欄位，其是對應 OSI 參考模型中那一層（Layer）？",
    "o": [
     "資料連結層（Data Link Layer）",
     "網路層（Network Layer）",

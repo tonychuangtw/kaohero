@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb019'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "若執行以下的 Java 程式碼，則下列何者為螢幕上輸出的順序？public class Switch{public static void main(String[] args){int month=1;while (month<=4){switch(month){case 1:System.out.println(\"31\");case 2:System.out.println(\"28\");case 4:System.out.println(\"30\");}month++;}}}",
+   "q": "若執行以下的 Java 程式碼，則下列何者為螢幕上輸出的順序？\npublic class Switch{\n   public static void main(String[] args){\n     int month=1;\n     while (month<=4){\n       switch(month){\n         case 1:\n           System.out.println(\"31\");\n         case 2:\n           System.out.println(\"28\");\n         case 4:\n           System.out.println(\"30\");\n       }\n       month++;\n     }\n   }\n}",
    "o": [
     "31，28，30",
     "31，28，31，30",

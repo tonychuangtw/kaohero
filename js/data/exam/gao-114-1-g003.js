@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['gao-114-1-g003'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "政府變革強調從組織、員工和社區等三層次的賦權授能（empowerment） ＿＿＿ 。此為歐斯本（D. Osborne）和派翠克（P. Patrick）所提政府再造五 C 策略（Five Cs）中的那一種策略？",
+   "q": "政府變革強調從組織、員工和社區等三層次的賦權授能（empowerment）。此為歐斯本（D. Osborne）和派翠克（P. Patrick）所提政府再造五 C 策略（Five Cs）中的那一種策略？",
    "o": [
     "結果策略（consequence strategy）",
     "核心策略（core strategy）",

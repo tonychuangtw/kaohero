@@ -632,7 +632,7 @@ window.APP_EXAM_PAPERS['jud-111-1-judc002'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "People usually _________ to get a better quality of life, so destinations with a sunnier climate and cheaper ＿＿＿ cost of living are always popular.",
+   "q": "People usually _________ to get a better quality of life, so destinations with a sunnier climate and cheaper cost of living are always popular.",
    "o": [
     "nominate",
     "debilitate",

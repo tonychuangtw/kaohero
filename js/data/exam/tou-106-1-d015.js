@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['tou-106-1-d015'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Agus: Siapa yang membukakan pintu ketika kamu pulang tadi malam? ＿＿＿ Wati: Ibu.",
+   "q": "Agus: Siapa yang membukakan pintu ketika kamu pulang tadi malam?\nWati: Ibu.",
    "o": [
     "Ibu buka pintu untuk Wati tadi malam.",
     "Agus buka pintu untuk Wati tadi malam.",

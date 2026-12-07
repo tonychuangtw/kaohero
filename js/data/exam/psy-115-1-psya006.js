@@ -505,7 +505,7 @@ window.APP_EXAM_PAPERS['psy-115-1-psya006'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於疾病表述常識模式（commonsense model of illness）所包含的概念？①疾病的標定（identity）或標籤（label） ＿＿＿ ②疾病的原因（cause） ③疾病的時間歷程（time line） ④疾病的控制／治癒方式（control/cure） ＿＿＿ ⑤情緒表徵（emotional representation）",
+   "q": "下列何者屬於疾病表述常識模式（commonsense model of illness）所包含的概念？①疾病的標定（identity）或標籤（label） ②疾病的原因（cause） ③疾病的時間歷程（time line） ④疾病的控制／治癒方式（control/cure） ⑤情緒表徵（emotional representation）",
    "o": [
     "僅①②③",
     "僅①②③④",

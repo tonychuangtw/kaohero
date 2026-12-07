@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['jud-104-1-juda003'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "Station box lunches evoke images of taste, sight, smell, sound, and touch. They tantalize the full ＿＿＿ of ＿＿＿ human senses.",
+   "q": "Station box lunches evoke images of taste, sight, smell, sound, and touch. They tantalize the full ＿＿＿ of human senses.",
    "o": [
     "glare",
     "brunt",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['jud-104-1-juda003'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "The story of the battle caught the public imagination. The general became an instant hero, ＿＿＿ in newspapers ＿＿＿ and praised from church pulpits.",
+   "q": "The story of the battle caught the public imagination. The general became an instant hero, ＿＿＿ in newspapers and praised from church pulpits.",
    "o": [
     "eradicated",
     "eulogized",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['jud-104-1-juda003'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "A falling birth rate is an issue that is far more ＿＿＿ than we ever imagined. It is important and relevant to a ＿＿＿ nation’s economic growth.",
+   "q": "A falling birth rate is an issue that is far more ＿＿＿ than we ever imagined. It is important and relevant to a nation’s economic growth.",
    "o": [
     "salient",
     "germane",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['jud-104-1-juda003'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "All the kids in Kevin’s birthday party ＿＿＿ on cakes and cookies. They ate so much that some of the kids got ＿＿＿ abdominal pain.",
+   "q": "All the kids in Kevin’s birthday party ＿＿＿ on cakes and cookies. They ate so much that some of the kids got abdominal pain.",
    "o": [
     "plagued",
     "hurdled",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['jud-104-1-juda003'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "The Law Society requires current certified solicitors to ＿＿＿ more rigorous and extended studies for a period ＿＿＿ of two years.",
+   "q": "The Law Society requires current certified solicitors to ＿＿＿ more rigorous and extended studies for a period of two years.",
    "o": [
     "underlie",
     "undermine",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['jud-104-1-juda003'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "The research found that a lot of human consumption is ＿＿＿ induced—it doesn’t have anything to do with ＿＿＿ people’s real wants and needs.",
+   "q": "The research found that a lot of human consumption is ＿＿＿ induced—it doesn’t have anything to do with people’s real wants and needs.",
    "o": [
     "authentically",
     "artificially",
@@ -131,15 +131,13 @@ window.APP_EXAM_PAPERS['jud-104-1-juda003'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Dr. Lee’s research into diet and stress-managing brought him international ＿＿＿ ; everybody praises him for his discovery. damage ＿＿＿ acclaim ＿＿＿ climax ＿＿＿ acrimony30140-3034030640-30840",
+   "q": "Dr. Lee’s research into diet and stress-managing brought him international ＿＿＿ ; everybody praises him for his discovery.",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "damage",
+    "acclaim",
+    "climax",
+    "acrimony"
    ],
-   "needfig": true,
-   "fig": "img/q/104120_201_0202_9.webp",
    "a": 1,
    "exp": "✅ (B) acclaim 意為「讚譽、稱讚」，「international acclaim」即國際讚譽，與後句「大家都稱讚他的發現」一致。\n❌ (A) damage 是「損害」，與受稱讚相反。\n❌ (C) climax 是「高潮、頂點」，「國際高潮」語意不通。\n❌ (D) acrimony 是「尖刻、激烈的敵意」，與稱讚相反。\n📚 出處：英文字彙—名詞辨析（acclaim 讚譽）"
   },
@@ -354,7 +352,7 @@ window.APP_EXAM_PAPERS['jud-104-1-juda003'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "Any discussion of ''manipulated'' photography must begin with the recognition that photography itself is an ＿＿＿ inherent manipulation, a manipulation of light, a process with many steps and stages, all subject to the biases and ＿＿＿ interpretations of the photographer, printer, editor, or viewer.",
+   "q": "Any discussion of ''manipulated'' photography must begin with the recognition that photography itself is an inherent manipulation, a manipulation of light, a process with many steps and stages, all subject to the biases and interpretations of the photographer, printer, editor, or viewer.",
    "o": [
     "Photography presents absolute reality.",
     "Photography is manipulated by the difference in light, and the photographer’s interpretation or editors’ views do not matter.",
@@ -368,7 +366,7 @@ window.APP_EXAM_PAPERS['jud-104-1-juda003'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "Tennis players, such as Serena Williams, tried to spice up their look with headbands, wristbands and the like, ＿＿＿ despite the white dress code of the tournament set since the late 1800s to reduce the appearance of sweat stains.",
+   "q": "Tennis players, such as Serena Williams, tried to spice up their look with headbands, wristbands and the like, despite the white dress code of the tournament set since the late 1800s to reduce the appearance of sweat stains.",
    "o": [
     "Tennis players tried to bring some tasty food to the sport.",
     "Tennis players were naturally rebellious.",
@@ -382,16 +380,14 @@ window.APP_EXAM_PAPERS['jud-104-1-juda003'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "especially the confidence to convince the publisher plus the ability to do research and it is better to be a publisher yourself plus the ability to see a market",
+   "q": "依短文選出第 26 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "especially the confidence to convince the publisher",
+    "plus the ability to do research",
+    "and it is better to be a publisher yourself",
+    "plus the ability to see a market"
    ],
    "psg": "Why should you choose to write historical novels? Are they more difficult? Yes, in some ways, but they also have advantages.\nIn writing historical you need the same skills as for any other novel, （26） . This is absolutely essential, and you need to be prepared for it and to enjoy doing it as much as you enjoy writing.\nThere is, of course, some research needed for all novels, but usually far more for historical. This is part of the pleasure for many writers, though many admit they are often carried away and pursue avenues that have nothing to do with their current book but intrinsically fascinating.\nIn the same way that （27） , writers like to do the same.\nFrom a practical point of view, it is easier to write a series of novels set in the past than a series set in the present. Series can be profitable for writers once they acquire a faithful readership, and the setting can move forward in time almost indefinitely.\nThen there is the possibility of endless variety of time and place from which the novelist can choose. （28） Some writers confine themselves to one period, others have setting from different times.",
-   "needfig": true,
-   "fig": "img/q/104120_201_0202_26.webp",
    "a": 1,
    "exp": "✅ (B) 寫歷史小說除了一般小說技巧外，「還要有做研究的能力」，與下句「This is absolutely essential...enjoy doing it」及下一段大談研究相呼應。\n❌ (A) 說服出版社的信心，與後文強調研究的內容無關。\n❌ (C) 「最好自己當出版商」與歷史小說寫作技巧無關，下文也未提及。\n❌ (D) 看準市場的能力，無法銜接下句「要準備好並樂在其中地去做」及後文的研究話題。\n📚 出處：英文閱讀—文意選填（上下文銜接）"
   },
@@ -399,16 +395,14 @@ window.APP_EXAM_PAPERS['jud-104-1-juda003'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "readers may want to make profit by reading historical stories readers may give up everything to finish reading the novel readers may befriend writers in reading readers may be seeking escapism by imagining they are living in the past",
+   "q": "依短文選出第 27 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "readers may want to make profit by reading historical stories",
+    "readers may give up everything to finish reading the novel",
+    "readers may befriend writers in reading",
+    "readers may be seeking escapism by imagining they are living in the past"
    ],
    "psg": "Why should you choose to write historical novels? Are they more difficult? Yes, in some ways, but they also have advantages.\nIn writing historical you need the same skills as for any other novel, （26） . This is absolutely essential, and you need to be prepared for it and to enjoy doing it as much as you enjoy writing.\nThere is, of course, some research needed for all novels, but usually far more for historical. This is part of the pleasure for many writers, though many admit they are often carried away and pursue avenues that have nothing to do with their current book but intrinsically fascinating.\nIn the same way that （27） , writers like to do the same.\nFrom a practical point of view, it is easier to write a series of novels set in the past than a series set in the present. Series can be profitable for writers once they acquire a faithful readership, and the setting can move forward in time almost indefinitely.\nThen there is the possibility of endless variety of time and place from which the novelist can choose. （28） Some writers confine themselves to one period, others have setting from different times.",
-   "needfig": true,
-   "fig": "img/q/104120_201_0202_27.webp",
    "a": 3,
    "exp": "✅ (D) 「In the same way that ___, writers like to do the same」：讀者可能藉由想像自己活在過去來逃避現實，作家也同樣喜歡沉浸於過去的探索中，前後對應。\n❌ (A) 讀歷史故事來賺錢，與作家「做同樣的事」無法對應，也不合常理。\n❌ (B) 放下一切讀完小說，與上文研究時流連忘返的脈絡不合。\n❌ (C) 讀者與作家交朋友，作家無法「做同樣的事」。\n📚 出處：英文閱讀—文意選填（類比結構 in the same way that）"
   },
@@ -416,16 +410,14 @@ window.APP_EXAM_PAPERS['jud-104-1-juda003'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "We have the whole of history and the entire human race to explore. After all, they can always find historical gossips on the streets. There are lots of mysterious events in the universe. We have almost explored everything.請依下文回答第 29 題至第 33 題：Years ago, many scientists assumed that a woman’s heart worked pretty much the same as a man’s. But as more",
+   "q": "依短文選出第 28 格最適合的答案",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "We have the whole of history and the entire human race to explore.",
+    "After all, they can always find historical gossips on the streets.",
+    "There are lots of mysterious events in the universe.",
+    "We have almost explored everything."
    ],
    "psg": "Why should you choose to write historical novels? Are they more difficult? Yes, in some ways, but they also have advantages.\nIn writing historical you need the same skills as for any other novel, （26） . This is absolutely essential, and you need to be prepared for it and to enjoy doing it as much as you enjoy writing.\nThere is, of course, some research needed for all novels, but usually far more for historical. This is part of the pleasure for many writers, though many admit they are often carried away and pursue avenues that have nothing to do with their current book but intrinsically fascinating.\nIn the same way that （27） , writers like to do the same.\nFrom a practical point of view, it is easier to write a series of novels set in the past than a series set in the present. Series can be profitable for writers once they acquire a faithful readership, and the setting can move forward in time almost indefinitely.\nThen there is the possibility of endless variety of time and place from which the novelist can choose. （28） Some writers confine themselves to one period, others have setting from different times.",
-   "needfig": true,
-   "fig": "img/q/104120_201_0202_28.webp",
    "a": 0,
    "exp": "✅ (A) 前句說小說家可從無窮多樣的時間與地點中選擇，接「我們有整部歷史與全人類可供探索」最能延續，並銜接下句作家選擇不同時代。\n❌ (B) 「總能在街上找到歷史八卦」與時空選擇的主題無關。\n❌ (C) 「宇宙有很多神秘事件」偏離歷史小說的主題。\n❌ (D) 「我們幾乎已探索完一切」與前句「無窮多樣」矛盾。\n📚 出處：英文閱讀—文意選填（上下文銜接）"
   },
@@ -538,16 +530,14 @@ window.APP_EXAM_PAPERS['jud-104-1-juda003'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "The purpose of the underlined word \"hormones\" is to point out chemical signals that are common among insects specific responses of various species to chemical signals similarities between two chemical substances how insects produce different chemical substances",
+   "q": "The purpose of the underlined word \"hormones\" is to point out",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "chemical signals that are common among insects",
+    "specific responses of various species to chemical signals",
+    "similarities between two chemical substances",
+    "how insects produce different chemical substances"
    ],
    "psg": "Pheromones are substances that serve as chemical signals between members of the same species. They are secreted to the outside of the body and cause other individuals of the species to have 【specific reactions】. Pheromones, sometimes also called \"social hormones,\" affect a group of individuals somewhat like 【hormones】 do to an individual animal. Pheromones are the predominant medium of communication among insects (but rarely the sole method). Some species have simple pheromone systems and produce only a few pheromones, but others produce many with various functions. Pheromone systems are the most complicated in some of the so-called social insects, insects that live in organized groups.\nPheromones play various roles in the activities of insects. They may act as alarm substances, play a role in individual and group recognition, serve as attractants between sexes, mediate the formation of aggregations, identify foraging trails, and be involved in caste determination. For example, pheromones involved in caste determination include the \"queen substance\" produced by queen honey bees. Aphids, which are particularly vulnerable to predators because of their gregarious habits and 【sedentary】 nature, secrete an alarm pheromone when attacked that causes nearby aphids to respond by moving away.",
-   "needfig": true,
-   "fig": "img/q/104120_201_0202_36.webp",
    "a": 2,
    "exp": "✅ (C) 原文說費洛蒙又稱「社會荷爾蒙」，對群體的影響「somewhat like hormones do to an individual animal」，提到 hormones 是為了指出兩種化學物質的相似處。\n❌ (A) 荷爾蒙作用於個體內部，不是昆蟲間共通的化學信號。\n❌ (B) 此處是類比兩種物質，不是說明不同物種對化學信號的反應。\n❌ (D) 此句沒有說明昆蟲如何製造化學物質。\n📚 出處：英文閱讀—作者意圖（類比 like）"
   },
@@ -585,16 +575,14 @@ window.APP_EXAM_PAPERS['jud-104-1-juda003'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "Which of the following statements is true? When mating, the male invests much less than the female in total. When mating, the total investment of the male is roughly the same as that of the female. When mating, the female contributes much more than the male in total. When mating, the male contributes much more than the female in total.",
+   "q": "Which of the following statements is true?",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "When mating, the male invests much less than the female in total.",
+    "When mating, the total investment of the male is roughly the same as that of the female.",
+    "When mating, the female contributes much more than the male in total.",
+    "When mating, the male contributes much more than the female in total."
    ],
    "psg": "All of us know from experience that we are much more reluctant to walk away from an ongoing enterprise in which we have invested a lot than from one in which we have invested only a little. That is true of our investment in human relationships, in business projects, or in the stock market. It is true regardless of whether our investment is in the form of money, time, or effort.\nThe same principle applies to parental investment in potential offspring. Even at the moment when an egg is fertilized by a sperm, the resulting fertilized embryo generally represents a greater investment for the female than for the male, because in most animal species the egg is much larger than the sperm. While both eggs and sperms contain chromosomes, the egg in addition must contain enough nutrients and metabolic machinery to support the embryo’s further development for some time, at least until the embryo can start feeding itself. Sperms, in contrast, need contain only a flagellar motor and sufficient energy to drive that motor and support swimming for at most a few days. As a result, a mature human egg has roughly one million times the mass of the sperm that fertilizes it. Hence a fertilized embryo, viewed simply as an early-stage construction project, represents an utterly trivial investment of its father’s body mass compared to its mother’s. But, that doesn’t mean the female has automatically lost the game of chicken before the moment of conception. Along with the one sperm that fertilized the egg, the male may have produced several hundred million other sperms in the ejaculation, so that his total investment may be not dissimilar to the female.",
-   "needfig": true,
-   "fig": "img/q/104120_201_0202_39.webp",
    "a": 1,
    "exp": "✅ (B) 文末說男性一次射精可產生數億個精子，因此他的總投入「may be not dissimilar to the female」，即與女性大致相同。\n❌ (A) 單一精子的投入遠少於卵子，但以總投入而言並非遠少於女性。\n❌ (C) 同上，文中結論是總投入相近，不是女性遠多於男性。\n❌ (D) 文中未說男性的總投入遠多於女性。\n📚 出處：英文閱讀—細節理解（not dissimilar 並無不同）"
   },

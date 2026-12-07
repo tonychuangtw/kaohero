@@ -1089,7 +1089,7 @@ window.APP_EXAM_PAPERS['tou-104-1-d004'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "If travelers change their money before they leave, what will they NOT have to do upon reaching their ＿＿＿ destination?",
+   "q": "If travelers change their money before they leave, what will they NOT have to do upon reaching their destination?",
    "o": [
     "Pay for initial expense.",
     "Wait in line for money change.",
