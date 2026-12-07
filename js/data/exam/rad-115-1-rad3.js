@@ -776,7 +776,8 @@ window.APP_EXAM_PAPERS['rad-115-1-rad3'] = {
     "僅①③④",
     "①②③④"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) ①③④正確。Cerrobend 在 20°C 的密度約 9.4 g/cm³（約為鉛 11.3 g/cm³ 的 83%）；含鎘者熔點約 70°C，無鎘者約 95°C，遠低於鉛的 327°C，便於澆鑄個人化擋塊；室溫下比鉛堅硬。②錯誤，含量最多的是鉍（約 50%），鉛約 26.7%，其餘為錫約 13.3%、鎘約 10%。\n❌ (A) ①③雖正確，但漏了④；此合金在室溫下確實比鉛堅硬，較不易變形。\n❌ (B) ②錯誤，成分最多的是鉍而不是鉛；且漏了正確的①③。\n❌ (D) 多納入了錯誤的②，鉛只占約 26.7%，低於鉍的約 50%。\n📚 出處：Khan's The Physics of Radiation Therapy，Treatment Planning II: Patient Data, Corrections, and Setup／Field Shaping 章（Field Blocks、Custom Blocking：Cerrobend 低熔點合金的組成與性質）"
   },
   {
    "n": 55,
