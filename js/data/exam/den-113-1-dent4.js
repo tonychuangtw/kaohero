@@ -958,7 +958,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent4'] = {
     "a：水平骨缺損（horizontal bone loss），b：齒間陷口（interdental crater）"
    ],
    "a": 3,
-   "fig": "img/q/113020_304_44_67.webp",
+   "fig": "img/q/113020_304_44_67b.webp",
    "exp": "✅ (D) a 圖齒槽嵴頂與牙齒鄰接面連線大致平行、整排一致地向根尖方向降低，屬水平骨缺損；b 圖齒間中隔在頰舌側皮質骨仍存而中央凹陷，形成杯狀的放射線透過區，即齒間陷口。\n❌ (A) a 圖的骨嵴頂平整下降、沒有局限於單一牙面的碟狀凹陷，不符合齒間陷口的表現。\n❌ (B) 垂直（角狀）骨缺損的缺損底部應低於相鄰骨嵴頂而與牙根形成斜角，a 圖並未出現這種局部角狀缺口。\n❌ (C) b 圖是齒間中隔中央的杯狀凹陷、頰舌側骨壁仍在，屬齒間陷口，與沿牙根面向下的角狀垂直缺損不同。\n📚 出處：Newman & Carranza, Clinical Periodontology, 13th ed.（Bone loss and patterns of bone destruction：horizontal bone loss、osseous craters）。"
   },
   {

@@ -1023,7 +1023,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph3'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "某藥品之平均藥動學參數如下表所示，根據表中資訊，當用法用量相同時，年長者之穩定狀態平均血中濃度約為年輕者的幾倍？",
+   "q": "某藥品之平均藥動學參數如下表所示，根據表中資訊，當用法用量相同時，年長者之穩定狀態平均血中濃度約為年輕者的幾倍？\nSubjects (age)｜Bioavailability (%)｜Clearance (L/h)｜Volume of distribution (L/kg)\nElderly patients (67～79 years)｜15.5｜248｜6\nYoung subjects (20～34 years)｜15.3｜619｜10",
    "o": [
     "0.4",
     "2.5",

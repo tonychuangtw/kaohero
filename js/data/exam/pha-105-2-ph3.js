@@ -638,7 +638,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph3'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "已知下列藥品對肝細胞之穿透力（permeability）都很強，其他相關資訊如下表：\nA藥 B藥 C藥 D藥肝臟固有清除率（L/min） 20 0.5 1 0.1血中蛋白質結合率（%） 50 10 80 95今肝血流由1.5 L/min降為1 L/min",
+   "q": "已知下列藥品對肝細胞之穿透力（permeability）都很強，其他相關資訊如下表：\n藥品｜A藥｜B藥｜C藥｜D藥\n肝臟固有清除率（L/min）｜20｜0.5｜1｜0.1\n血中蛋白質結合率（%）｜50｜10｜80｜95\n今肝血流由1.5 L/min降為1 L/min",
    "o": [
     "改變肝臟血流，對A藥清除率之改變最大；對D藥清除率之改變最小",
     "改變肝臟血流，對B藥清除率之改變最大；對C藥清除率之改變最小",
@@ -1012,7 +1012,8 @@ window.APP_EXAM_PAPERS['pha-105-2-ph3'] = {
     "1/KM"
    ],
    "a": 1,
-   "exp": "✅ (B) Lineweaver-Burk 圖（1/V 對 1/C）的 Y 軸截距為 1/Vmax，斜率為 KM/Vmax。\n❌ (A) Vmax 是截距的倒數。\n❌ (C) KM 由斜率與截距推得。\n❌ (D) −1／KM 是 X 軸截距。\n📚 出處：Shargel, Nonlinear Pharmacokinetics"
+   "exp": "✅ (B) Lineweaver-Burk 圖（1/V 對 1/C）的 Y 軸截距為 1/Vmax，斜率為 KM/Vmax。\n❌ (A) Vmax 是截距的倒數。\n❌ (C) KM 由斜率與截距推得。\n❌ (D) −1／KM 是 X 軸截距。\n📚 出處：Shargel, Nonlinear Pharmacokinetics",
+   "fig": "img/q/105100_305_33_71.webp"
   },
   {
    "n": 72,

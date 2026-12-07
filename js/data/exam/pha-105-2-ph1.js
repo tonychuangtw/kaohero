@@ -932,7 +932,8 @@ window.APP_EXAM_PAPERS['pha-105-2-ph1'] = {
     "4"
    ],
    "a": 1,
-   "exp": "✅ (B) phenothiazine 的抗精神病活性以 2 位帶吸電子基最高，三氟甲基（如 fluphenazine）效價最強。\n❌ (A) 1 位取代不利於活性。\n❌ (C) 3 位取代的活性提升不明顯。\n❌ (D) 4 位同樣不是最佳取代位置。\n📚 出處：Foye's Principles of Medicinal Chemistry—Antipsychotics"
+   "exp": "✅ (B) phenothiazine 的抗精神病活性以 2 位帶吸電子基最高，三氟甲基（如 fluphenazine）效價最強。\n❌ (A) 1 位取代不利於活性。\n❌ (C) 3 位取代的活性提升不明顯。\n❌ (D) 4 位同樣不是最佳取代位置。\n📚 出處：Foye's Principles of Medicinal Chemistry—Antipsychotics",
+   "fig": "img/q/105100_305_11_65.webp"
   },
   {
    "n": 66,

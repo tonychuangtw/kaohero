@@ -947,7 +947,8 @@ window.APP_EXAM_PAPERS['pha-106-1-ph1'] = {
     "NHCH₃"
    ],
    "a": 1,
-   "exp": "✅ (B) phenothiazine 的 2 位取代基以吸電子能力強的三氟甲基（CF₃）活性最高，如 fluphenazine、trifluoperazine。\n❌ (A) 甲基為推電子基，活性不佳。\n❌ (C) 甲氧基（如 methotrimeprazine）活性弱於 CF₃。\n❌ (D) 甲胺基不是有效的 2 位取代基。\n📚 出處：Foye's Principles of Medicinal Chemistry—Antipsychotics"
+   "exp": "✅ (B) phenothiazine 的 2 位取代基以吸電子能力強的三氟甲基（CF₃）活性最高，如 fluphenazine、trifluoperazine。\n❌ (A) 甲基為推電子基，活性不佳。\n❌ (C) 甲氧基（如 methotrimeprazine）活性弱於 CF₃。\n❌ (D) 甲胺基不是有效的 2 位取代基。\n📚 出處：Foye's Principles of Medicinal Chemistry—Antipsychotics",
+   "fig": "img/q/106020_305_11_66.webp"
   },
   {
    "n": 67,

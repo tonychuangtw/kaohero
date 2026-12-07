@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['pha-104-2-ph3'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "已知A、B兩藥品對肝細胞之穿透力（permeability）都很強，其他相關資訊如下表：A藥 B藥肝臟固有清除率（L/min） 20 0.1血中蛋白質結合率（%） 50 90今當肝血流量從1.5 L/min 降低至1 L/min時，下列有關藥物在肝中清除率變化之敘述何者為正確？",
+   "q": "已知A、B兩藥品對肝細胞之穿透力（permeability）都很強，其他相關資訊如下表：\n藥品｜A藥｜B藥\n肝臟固有清除率（L/min）｜20｜0.1\n血中蛋白質結合率（%）｜50｜90\n今當肝血流量從1.5 L/min 降低至1 L/min時，下列有關藥物在肝中清除率變化之敘述何者為正確？",
    "o": [
     "A藥清除率之減少較小",
     "B藥清除率之減少較小",
@@ -965,7 +965,8 @@ window.APP_EXAM_PAPERS['pha-104-2-ph3'] = {
     "1/KM"
    ],
    "a": 0,
-   "exp": "✅ (A) 以 V 對 V/C 作圖（Eadie-Hofstee）：V＝Vmax−KM(V/C)，斜率為 −KM。\n❌ (B) 斜率為負值。\n❌ (C) −1/KM 是 Lineweaver-Burk 圖的 X 軸截距。\n❌ (D) 1/KM 不是本圖的斜率。\n📚 出處：Shargel, Nonlinear Pharmacokinetics"
+   "exp": "✅ (A) 以 V 對 V/C 作圖（Eadie-Hofstee）：V＝Vmax−KM(V/C)，斜率為 −KM。\n❌ (B) 斜率為負值。\n❌ (C) −1/KM 是 Lineweaver-Burk 圖的 X 軸截距。\n❌ (D) 1/KM 不是本圖的斜率。\n📚 出處：Shargel, Nonlinear Pharmacokinetics",
+   "fig": "img/q/104090_305_33_68.webp"
   },
   {
    "n": 69,
