@@ -773,7 +773,8 @@ window.APP_EXAM_PAPERS['vet-110-2-vet4'] = {
     "黏多醣症（mucopolysaccharidosis）"
    ],
    "a": 0,
-   "fig": "img/q/110100_314_44_54.webp"
+   "fig": "img/q/110100_314_44_54.webp",
+   "exp": "✅ (A) 骨盆與股骨普遍骨密度下降，股骨皮質變薄。幼貓若飲食中鈣相對於磷不足，會增加副甲狀腺素分泌，促進骨吸收，造成骨痛與跛行。\n❌ (B) 甲狀腺機能亢進多見於老貓，常見食慾增加卻消瘦。飲食缺鈣主要刺激副甲狀腺。\n❌ (C) 先天性甲狀腺機能低下會延遲骨骼成熟，典型表現為四肢短小、骨骺骨化延遲。\n❌ (D) 黏多醣症會造成多發性骨骼發育異常，典型線索為椎體形狀異常與顏面變形。\n📚 出處：[幼貓營養性繼發性副甲狀腺機能亢進：鈣磷失衡與全身性骨質減少](https://pmc.ncbi.nlm.nih.gov/articles/PMC9999400/)"
   },
   {
    "n": 55,
@@ -1012,7 +1013,8 @@ window.APP_EXAM_PAPERS['vet-110-2-vet4'] = {
     "骨髓炎（osteomyelitis）"
    ],
    "a": 1,
-   "fig": "img/q/110100_314_44_71.webp"
+   "fig": "img/q/110100_314_44_71.webp",
+   "exp": "✅ (B) R 標記側的股骨頭比對側扁，輪廓不規則，骨密度不均。年輕貴賓犬出現單側髖痛，符合股骨頭因缺血壞死而塌陷的表現。\n❌ (A) 髖關節發育不全的主要線索是髖臼覆蓋不足、股骨頭向外半脫位。本圖病變集中在右股骨頭本身。\n❌ (C) 骨軟骨病常見於快速生長的大型犬，典型影像是局部軟骨下骨缺損，常發生於肱骨頭後側。\n❌ (D) 骨髓炎常見邊界不清的溶骨病灶，並可伴隨不規則骨膜增生；本圖以單側股骨頭變形為主。\n📚 出處：[康乃爾大學獸醫學院：犬股骨頭缺血性壞死](https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/avascular-necrosis-femoral-head-legg-calve-perthes-disease-dogs)"
   },
   {
    "n": 72,
