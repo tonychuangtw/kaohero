@@ -864,7 +864,8 @@ window.APP_EXAM_PAPERS['vet-102-2-vet1'] = {
     "肉芽腫性腦炎（granulomatous encephalitis）"
    ],
    "a": 2,
-   "fig": "img/q/102100_307_11_61.webp"
+   "fig": "img/q/102100_307_11_61.webp",
+   "exp": "✅ (C) 圖中可見神經元胞體內有圓形透明空泡，周圍神經網也有空泡化，呈典型的海綿樣變化。\n❌ (A) 化膿性腦炎以嗜中性球浸潤為主，可形成微膿瘍，圖中未見此變化。\n❌ (B) 非化膿性腦炎常見淋巴球等單核細胞圍繞血管，形成血管周圍袖套，圖中未見此特徵。\n❌ (D) 肉芽腫性腦炎可見巨噬細胞聚集形成肉芽腫，有時伴隨多核巨細胞，與圖中空泡化的形態不符。\n📚 出處：《Pathologic Basis of Veterinary Disease》〈Nervous System〉章，牛海綿樣腦病的組織病理。"
   },
   {
    "n": 62,
