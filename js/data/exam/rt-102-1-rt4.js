@@ -657,7 +657,8 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
     "pressure-controlled SIMV + PSV + PEEP"
    ],
    "a": 3,
-   "fig": "img/q/102020_306_44_46.webp"
+   "fig": "img/q/102020_306_44_46.webp",
+   "exp": "✅ (D) 第 1、3 次吸氣壓均維持在約 22 cmH₂O，吸氣流量遞減，符合壓力控制的強制呼吸。第 2、4 次吸氣壓較低、時間較短，符合 PSV 輔助的自發呼吸。呼氣末壓力約 5 cmH₂O，顯示有 PEEP。\n❌ (A) BIPAP/APRV 依設定時間切換高、低兩個壓力層級；圖中每次呼吸都從同一呼氣末基線開始，卻有兩種吸氣壓。\n❌ (B) 單純 PSV 的每次自發吸氣都接受同一設定的支持壓，無法解釋規律出現的較高壓強制呼吸。\n❌ (C) 容積控制的強制呼吸應送出設定的潮氣量；圖中第 1、3 次的潮氣量略有差異，吸氣壓卻維持在相同高度。\n📚 出處：[《HAMILTON-C3 操作手冊》附錄 B 第 9 節〈PSIMV+ mode〉](https://www.hamilton-medical.com/dam/jcr%3A9a62605b-f7bb-412a-bb29-e331b2bb0d49/HAMILTON-C3-ops-manual-SW2.0.x-en-624446.03.pdf#page=254)"
   },
   {
    "n": 47,
