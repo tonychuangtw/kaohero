@@ -568,7 +568,8 @@ window.APP_EXAM_PAPERS['rt-106-2-rt3'] = {
     "過度通氣（hyperventilation）"
    ],
    "a": 2,
-   "fig": "img/q/106100_313_33_40.webp"
+   "fig": "img/q/106100_313_33_40.webp",
+   "exp": "✅ (C) 圖中後兩次吸氣時，CO₂ 波形的谷底高於原本的基線，表示吸入氣中仍含有上一次呼出的 CO₂，符合再吸入。\n❌ (A) 呼吸停止時，週期性的呼氣波形會消失；圖中仍可見連續三次呼氣。\n❌ (B) 通氣不足時，CO₂ 排出減少，典型變化是呼氣末 CO₂ 上升。圖中呼氣平台高度大致相同。\n❌ (D) 過度通氣時，CO₂ 排出增加，呼氣末 CO₂ 通常下降。圖中抬高的是吸氣期谷底。\n📚 出處：[Medtronic〈正常與異常呼氣末二氧化碳波形〉，CO₂ 再吸入波形判讀](https://asiapac.medtronic.com/content/dam/covidien/library/us/en/product/capnography-monitoring/capnography-normal-and-abnormal-waveforms-poster.pdf)"
   },
   {
    "n": 41,
