@@ -1008,7 +1008,7 @@ window.APP_EXAM_PAPERS['pha-108-1-ph3'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "某藥在體內之排除完全經由CYP2D6及CYP3A4兩種酵素之代謝作用，已知CYP2D6及CYP3A4對此藥之代謝參數如下表，當藥物之穩定狀態血中濃度為20mg/L時，下列敘述何者正確？最大排除速率(Vmax)， Michaelis-Menten常數代謝酵素mg/h (KM)，mg/LCYP2D6 10 1CYP3A4 100 50",
+   "q": "某藥在體內之排除完全經由CYP2D6及CYP3A4兩種酵素之代謝作用，已知CYP2D6及CYP3A4對此藥之代謝參數如下表，當藥物之穩定狀態血中濃度為20mg/L時，下列敘述何者正確？\n代謝酵素｜最大排除速率(Vmax)，mg/h｜Michaelis-Menten常數(KM)，mg/L\nCYP2D6｜10｜1\nCYP3A4｜100｜50",
    "o": [
     "此時藥主要是由CYP 3A4代謝排除，其排除速率約占總排除速率之90%",
     "此時藥經由CYP 3A4及CYP 2D6代謝之排除速率分別占總排除速率之75%及25%",

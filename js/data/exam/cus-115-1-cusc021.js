@@ -511,7 +511,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusc021'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "執行下列程式片段，變數 s 的值最後為多少？x=1; s=0;while (x<10){s=s+2;x=x+1;}",
+   "q": "執行下列程式片段，變數 s 的值最後為多少？\nx=1; s=0;\nwhile (x<10)\n  {s=s+2;\n   x=x+1;}",
    "o": [
     "9",
     "10",

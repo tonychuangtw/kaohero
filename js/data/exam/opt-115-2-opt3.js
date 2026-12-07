@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['opt-115-2-opt3'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "有一受測者之雙眼視覺數據檢測結果如下，若將數據依據謝爾德法則（Sheard's criterion）、珀西瓦爾法則（Percival's criterion）進行計算，下列敘述何者錯誤？斜位 BO BI6 m 12 Δexo 12/28/18 X/6/440 cm 2 Δexo 12/26/12 X/16/12",
+   "q": "有一受測者之雙眼視覺數據檢測結果如下，若將數據依據謝爾德法則（Sheard's criterion）、珀西瓦爾法則（Percival's criterion）進行計算，下列敘述何者錯誤？\n　｜斜位｜BO｜BI\n6 m｜12Δ exo｜12/28/18｜X/6/4\n40 cm｜2Δ exo｜12/26/12｜X/16/12",
    "o": [
     "該受測者在注視6公尺處之數據符合謝爾德法則",
     "該受測者在注視6公尺處之數據符合珀西瓦爾法則",

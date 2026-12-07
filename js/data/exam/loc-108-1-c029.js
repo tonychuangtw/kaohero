@@ -62,7 +62,7 @@ window.APP_EXAM_PAPERS['loc-108-1-c029'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示為一 CMOS 反相器，在輸入端與輸出端之間接上 1 MΩ 之電阻作為放大器之用。若電晶體QN 之小信號轉導 gm = 1 mA/V，ro = 30 kΩ；而電晶體 QP 之小信號轉導 gm = 0.5 mA/V，ro = 20 kΩ，求小信號增益 vo/vi（選最接近之值）。VDDQPC=∞ C=∞vi 1MΩ voQN",
+   "q": "如圖所示為一 CMOS 反相器，在輸入端與輸出端之間接上 1 MΩ 之電阻作為放大器之用。若電晶體QN 之小信號轉導 gm = 1 mA/V，ro = 30 kΩ；而電晶體 QP 之小信號轉導 gm = 0.5 mA/V，ro = 20 kΩ，求小信號增益 vo/vi（選最接近之值）。",
    "o": [
     "-10",
     "-18",
@@ -77,7 +77,7 @@ window.APP_EXAM_PAPERS['loc-108-1-c029'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，OP AMP 為理想。求 vi/i。3RRi voRvi 2R",
+   "q": "如圖所示之電路，OP AMP 為理想。求 vi/i。",
    "o": [
     "R/2",
     "3R/2",
@@ -342,7 +342,7 @@ window.APP_EXAM_PAPERS['loc-108-1-c029'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "請問如圖所示放大器之集極電流 IC 為何？假設電晶體之電流增益 β 為 100，基極與射極導通壓降為0.7 V。1.0VIC10kΩβ=100",
+   "q": "請問如圖所示放大器之集極電流 IC 為何？假設電晶體之電流增益 β 為 100，基極與射極導通壓降為0.7 V。",
    "o": [
     "0.3 mA",
     "3 mA",
@@ -416,7 +416,7 @@ window.APP_EXAM_PAPERS['loc-108-1-c029'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "將圖示放大電路的電晶體輸入特性以定壓降 0.5 V 模型化後，如果想要得到 5 V 的輸出直流工作點，該電阻 RB 約為多少？已知 RC = 1 kΩ。10VIB(μA)ICQ RCRB2Vβ=50IBQ0.5 VBE(V)",
+   "q": "將圖示放大電路的電晶體輸入特性以定壓降 0.5 V 模型化後，如果想要得到 5 V 的輸出直流工作點，該電阻 RB 約為多少？已知 RC = 1 kΩ。",
    "o": [
     "1.5 kΩ",
     "10 kΩ",
@@ -431,7 +431,7 @@ window.APP_EXAM_PAPERS['loc-108-1-c029'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "圖示之增強型 MOSFET 放大器中，MOSFET 的輸出直流偏壓 VDSQ 等於多少？電晶體的臨界電壓Vth= 1 V 且 μnCox(W/L) =2 mA/V2。12V6MΩ 1.5kΩVDSQ2MΩ",
+   "q": "圖示之增強型 MOSFET 放大器中，MOSFET 的輸出直流偏壓 VDSQ 等於多少？電晶體的臨界電壓Vth= 1 V 且 μnCox(W/L) =2 mA/V²。",
    "o": [
     "8 V",
     "6 V",
@@ -446,7 +446,7 @@ window.APP_EXAM_PAPERS['loc-108-1-c029'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "增強型 MOSFET 分壓式偏壓共閘極放大器中，MOSFET 的 μnCox(W/L) = 4 mA/V2，電阻值 R1 = 800 kΩ、R2 = 400 kΩ、R3 = 1.5 kΩ 及 R4 = 3 kΩ，測得流經電阻 R3 的直流偏壓電流為 2 mA 及輸出弦波信號振幅 3 V，求輸入小信號之振幅約為多少？其中，該放大器之偏壓電路等可提供該 MOSFET 正確的放大工作區。VDDR1 R3CD voCGR2 R4 CS vi",
+   "q": "增強型 MOSFET 分壓式偏壓共閘極放大器中，MOSFET 的 μnCox(W/L) = 4 mA/V²，電阻值 R1 = 800 kΩ、R2 = 400 kΩ、R3 = 1.5 kΩ 及 R4 = 3 kΩ，測得流經電阻 R3 的直流偏壓電流為 2 mA 及輸出弦波信號振幅 3 V，求輸入小信號之振幅約為多少？其中，該放大器之偏壓電路等可提供該 MOSFET 正確的放大工作區。",
    "o": [
     "0.03 V",
     "0.06 V",
@@ -521,7 +521,7 @@ window.APP_EXAM_PAPERS['loc-108-1-c029'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "R1=R2 且 C1=C2 的韋恩電橋（Wien-bridge）振盪電路如圖，當該電路發生等幅振盪時，若能測得 Vf 的振幅為 2 V 時，則輸出 vO 的有效值 vO,rms 約為多少伏特（V）？其中理想 OPA 的輸入電源為±12 V。RfRVOVfC2 R2C1 R1",
+   "q": "R1=R2 且 C1=C2 的韋恩電橋（Wien-bridge）振盪電路如圖，當該電路發生等幅振盪時，若能測得 Vf 的振幅為 2 V 時，則輸出 vO 的有效值 vO,rms 約為多少伏特（V）？其中理想 OPA 的輸入電源為±12 V。",
    "o": [
     "1.414 V",
     "2 V",

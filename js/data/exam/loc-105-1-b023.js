@@ -554,7 +554,7 @@ window.APP_EXAM_PAPERS['loc-105-1-b023'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "一反向器（Inverter）邏輯閘之輸出入訊號特性如下圖所示，其中 VIH = 2.5 伏特、VIL = 1.2 伏特、VOH = 4.5伏特、VOL = 0.4 伏特。則當該等輸出訊號用於該等輸入時，其低狀態雜訊容忍度（Low-state Noise Margin）為何？ Vdd VddVOHVIHVILVOL0 0(a)輸入電壓範圍 (b)輸出電壓範圍",
+   "q": "一反向器（Inverter）邏輯閘之輸出入訊號特性如下圖所示，其中 VIH = 2.5 伏特、VIL = 1.2 伏特、VOH = 4.5伏特、VOL = 0.4 伏特。則當該等輸出訊號用於該等輸入時，其低狀態雜訊容忍度（Low-state Noise Margin）為何？",
    "o": [
     "2.0 伏特",
     "1.3 伏特",
@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['loc-105-1-b023'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "一記憶體由列解碼器（row decoder），行解碼器（column decoder）與 RAM cells 所組成如圖所示，其中A3、A2、A1、A0 為記憶體位址位元，試問下列敘述何者正確？列解碼器2-to-4Decoder ＿＿＿ 0A3 ＿＿＿ 21RAM cell ＿＿＿ RAM cell ＿＿＿ RAM cell ＿＿＿ RAM cell0 ＿＿＿ 1 ＿＿＿ 2 ＿＿＿ 3A2 ＿＿＿ 2 ＿＿＿ 1Row ＿＿＿ RAM cell ＿＿＿ RAM cell ＿＿＿ RAM cell ＿＿＿ RAM cellselect ＿＿＿ 4 ＿＿＿ 5 ＿＿＿ 6 ＿＿＿ 7RAM cell ＿＿＿ RAM cell ＿＿＿ RAM cell ＿＿＿ RAM cell8 ＿＿＿ 9 ＿＿＿ 10 ＿＿＿ 11RAM cell ＿＿＿ RAM cell ＿＿＿ RAM cell ＿＿＿ RAM cell12 ＿＿＿ 13 ＿＿＿ 14 ＿＿＿ 15Read/Write ＿＿＿ Read/Write ＿＿＿ Read/Write ＿＿＿ Read/Writelogic ＿＿＿ logic ＿＿＿ logic ＿＿＿ logicData in ＿＿＿ Data in ＿＿＿ Data in ＿＿＿ Data inData out ＿＿＿ Data out ＿＿＿ Data out ＿＿＿ Data outRead/ Bit ＿＿＿ Read/ Bit ＿＿＿ Read/ Bit ＿＿＿ Read/ ＿＿＿ BitWrite select ＿＿＿ Write select ＿＿＿ Write select Write ＿＿＿ selectData inputRead/Write行解碼器0 ＿＿＿ 1 ＿＿＿ 2 ＿＿＿ 3 ＿＿＿ DataColumn ＿＿＿ 2-to-4 Decoder ＿＿＿ outputdecoder ＿＿＿ with enable21 ＿＿＿ 20 ＿＿＿ EnableA1 A0Chip select",
+   "q": "一記憶體由列解碼器（row decoder），行解碼器（column decoder）與 RAM cells 所組成如圖所示，其中A3、A2、A1、A0 為記憶體位址位元，試問下列敘述何者正確？",
    "o": [
     "使用 4×4 RAM Cell Array 達成 16×l RAM 的運作",
     "使用 4×4 RAM Cell Array 達成 8×2 RAM 的運作",

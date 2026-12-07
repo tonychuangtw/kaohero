@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b023'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Module-N 計數器如下圖所示，其中(D3D2D1D0)2 表示資料輸入位元，(Q3Q2Q1Q0)2 表示資料輸出位元，其餘控制位元具有下表之操作特性，試問該計數器為何種計數器？Clock Clear0 LoadQ01 CountQ1D0Q2D1 Clear Clock Load Count 功能說明Q3D2 0 × × × Clear to 01 1 × Load input0 D31 0 1 Count next binary state1 0 0 No change",
+   "q": "Module-N 計數器如下圖所示，其中(D3D2D1D0)2 表示資料輸入位元，(Q3Q2Q1Q0)2 表示資料輸出位元，其餘控制位元具有下表之操作特性，試問該計數器為何種計數器？",
    "o": [
     "Module-9 計數器",
     "Module-10 計數器",

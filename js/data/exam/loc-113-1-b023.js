@@ -373,7 +373,7 @@ window.APP_EXAM_PAPERS['loc-113-1-b023'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "執行以下 Python 程式並輸入「65」，下列何者為程式的輸出？ score = int(input()) if (score >= 90): print(\"A\") elif (score >= 80): print(\"B\") elif (score >= 60): print(\"C\") else: print(\"F\")",
+   "q": "執行以下 Python 程式並輸入「65」，下列何者為程式的輸出？\nscore = int(input())\nif (score >= 90):\n    print(\"A\")\nelif (score >= 80):\n    print(\"B\")\nelif (score >= 60):\n    print(\"C\")\nelse:\n    print(\"F\")",
    "o": [
     "A",
     "B",

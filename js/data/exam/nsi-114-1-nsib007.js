@@ -353,7 +353,7 @@ window.APP_EXAM_PAPERS['nsi-114-1-nsib007'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "下列程式碼是 python 所撰寫，請根據下列迴圈內容回答最終執行完成的 result 值是多少？num = 0result =0for i in range(10):num += ifor j in range(1, 8):result= num % j",
+   "q": "下列程式碼是 python 所撰寫，請根據下列迴圈內容回答最終執行完成的 result 值是多少？\nnum = 0\nresult =0\nfor i in range(10):\n    num += i\n    for j in range(1, 8):\n        result= num % j",
    "o": [
     "5",
     "3",

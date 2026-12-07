@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['cus-112-1-cusc021'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 程式執行的結果為何？char ch; int x; ch='F'; x=ch-'B'; printf(\"%d\", x);",
+   "q": "下列 C 程式執行的結果為何？\nchar ch; int x; ch='F'; x=ch-'B'; printf(\"%d\", x);",
    "o": [
     "4",
     "5",

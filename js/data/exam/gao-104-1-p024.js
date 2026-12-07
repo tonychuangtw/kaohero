@@ -318,7 +318,7 @@ window.APP_EXAM_PAPERS['gao-104-1-p024'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列反應稱為 Knorr 吡咯合成，產物經由脫水縮合過程而得，結構式中的 R1~R4 為何？R2 R3OO O OH (催化劑)H3C C CH C OC2H5 + H3C C CH2 C OC2H5Knorr synthesisNH2 R1 N R4H",
+   "q": "下列反應稱為 Knorr 吡咯合成，產物經由脫水縮合過程而得，結構式中的 R1~R4 為何？",
    "o": [
     "R1 = CH3 ; R2 = CO2C2H5 ; R3 = CH3 ; R4 = CO2C2H5",
     "R1 = CH3 ; R2 = CO2C2H5 ; R3 = CO2C2H5 ; R4 = CH3",

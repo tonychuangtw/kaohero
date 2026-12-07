@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['tou-102-1-l001'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "依據附圖，此為下列何種機型的座位表？AUTH-710 - TPE 1 - BKK 2 – LHRNO SMOKING-TPEBKKA ＿＿＿ C ＿＿＿ D ＿＿＿ E ＿＿＿ F ＿＿＿ G ＿＿＿ H K20E ＿＿＿ * ＿＿＿ * ＿＿＿  ＿＿＿  E2021 ＿＿＿  ＿＿＿  ＿＿＿  ＿＿＿  ＿＿＿  ＿＿＿  ＿＿＿  ＿＿＿  ＿＿＿ 2122 ＿＿＿ * ＿＿＿ * ＿＿＿  ＿＿＿  ＿＿＿  ＿＿＿  ＿＿＿  ＿＿＿  ＿＿＿ 2223 ＿＿＿ / ＿＿＿ / ＿＿＿ * ＿＿＿ * ＿＿＿  ＿＿＿  ＿＿＿  ＿＿＿  ＿＿＿ 23W24 ＿＿＿  ＿＿＿  ＿＿＿  ＿＿＿  ＿＿＿  ＿＿＿  ＿＿＿  ＿＿＿  24WW25 ＿＿＿  ＿＿＿  ＿＿＿  ＿＿＿  ＿＿＿ * ＿＿＿ * ＿＿＿  ＿＿＿  25WAVAIL NO SMK: * ＿＿＿ BLOCK: / LEAST PREF: U ＿＿＿ BULKHEAD: BHDAVAIL SMKING: - ＿＿＿ PREMIUM: Q ＿＿＿ UPPER DECK: J EXIT ROW: ESEAT TAKEN: ＿＿＿  ＿＿＿ WING: W LAVATORY: LAV ＿＿＿ GALLEY: GALBASSINET: B ＿＿＿ LEGROOM: L ＿＿＿ UMNR: M ＿＿＿ REARFACE: @",
+   "q": "依據附圖，此為下列何種機型的座位表？",
    "o": [
     "AIRBUS 330",
     "AIRBUS 321",

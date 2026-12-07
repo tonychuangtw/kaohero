@@ -370,7 +370,7 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb025'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "執行下列 C 語言程式碼片段之後，變數 sum 的值將為何？for(count1=0, count2=1;count1<=10 && count2<=10;sum= ++count1 + count2, count2*=2);",
+   "q": "執行下列 C 語言程式碼片段之後，變數 sum 的值將為何？\nfor(count1=0, count2=1;\n    count1<=10 && count2<=10;\n    sum= ++count1 + count2, count2*=2);",
    "o": [
     "12",
     "19",

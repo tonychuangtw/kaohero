@@ -358,7 +358,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "口輪匝肌（orbicularis oris muscle）、降口角肌（depressor anguli oris muscle）、降下唇肌（depressor labii，那一條肌肉的源頭（origin）和其他三者不同？inferioris muscle）和頦肌（mentalis muscle）",
+   "q": "口輪匝肌（orbicularis oris muscle）、降口角肌（depressor anguli oris muscle）、降下唇肌（depressor labii inferioris muscle）和頦肌（mentalis muscle），那一條肌肉的源頭（origin）和其他三者不同？",
    "o": [
     "口輪匝肌",
     "降口角肌",

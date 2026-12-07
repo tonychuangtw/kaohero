@@ -133,7 +133,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raia009'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "求 f ( z) = 在零點的極點次數（pole order）：z 2 sin( z − π ) cos 3 ( z − π )",
+   "q": "求 f(z)=tan²(z)/[z²sin(z−π)cos³(z−π)] 在零點的極點次數（pole order）：",
    "o": [
     "0",
     "1",

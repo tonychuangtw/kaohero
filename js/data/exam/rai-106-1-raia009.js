@@ -107,12 +107,12 @@ window.APP_EXAM_PAPERS['rai-106-1-raia009'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "假設 Lnz = + π i ，求 z 之值為何？（Lnz 為 lnz 之主值（principal value））。1 1 1 2",
+   "q": "假設 Lnz=1/2+πi，求 z 之值為何？（Lnz 為 lnz 之主值（principal value））。",
    "o": [
-    "e²",
-    "− e²",
-    "− e⁴",
-    "− e³"
+    "e^(1/2)",
+    "−e^(1/2)",
+    "−e^(1/4)",
+    "−e^(2/3)"
    ],
    "a": 1,
    "fig": "img/q/106070_705_2103_7.webp",

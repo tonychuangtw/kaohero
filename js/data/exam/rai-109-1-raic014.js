@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic014'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之 RL 電路，在時間 t＝0 時 SW 閉合，求跨於電阻之電壓表示式 VR(t)等於多少伏特(V)？VRi(t) R=10ΩSWt=0 L=1H VLV=100(V)",
+   "q": "如圖所示之 RL 電路，在時間 t＝0 時 SW 閉合，求跨於電阻之電壓表示式 VR(t)等於多少伏特(V)？",
    "o": [
     "100e^(-10t)",
     "100(1-e^(-10t))",
@@ -454,7 +454,7 @@ window.APP_EXAM_PAPERS['rai-109-1-raic014'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "圖示週期性電壓波形之波形因數（Form Factor, FF）約為何？v（伏特）v (伏特)0 t (ms)0 10 20 30 40",
+   "q": "圖示週期性電壓波形之波形因數（Form Factor, FF）約為何？",
    "o": [
     "2.0",
     "1.633",

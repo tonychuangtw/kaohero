@@ -706,7 +706,7 @@ window.APP_EXAM_PAPERS['rad-102-1-rad5'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "空腔理論的劑量計算可用 來表示，請問（？）可以是什麼？（：electron fluence）",
+   "q": "空腔理論的劑量計算可用 D=∫Φ_E·(？)·dE（積分範圍 Δ 到 E₀）來表示，請問（？）可以是什麼？（Φ_E：electron fluence）",
    "o": [
     "(S/ρ)total: mass stopping power",
     "(S/ρ)rad: mass radiative stopping power",

@@ -452,7 +452,7 @@ window.APP_EXAM_PAPERS['phs-110-1-phs002'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "下圖為根據三組不同資料的（X,Y）散布圖及應用普通最小平方法之線性迴歸線，依此三組資料所得的決定係數（Coefficient of Determination）大小順序為何？Y Y YX X X甲 乙 丙",
+   "q": "下圖為根據三組不同資料的（X,Y）散布圖及應用普通最小平方法之線性迴歸線，依此三組資料所得的決定係數（Coefficient of Determination）大小順序為何？",
    "o": [
     "甲 >乙 >丙",
     "丙 >乙 >甲",

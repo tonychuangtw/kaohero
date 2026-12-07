@@ -668,7 +668,7 @@ window.APP_EXAM_PAPERS['aud-104-2-aud1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下圖是兩張 masking pattern 的圖形，根據此圖下列敘述何者正確？圖AAmount of Masking（dB）40 6020 20圖B40 8020 40100 250 500 1000 2000 4000 8000Signal Tone Frequency（Hz）",
+   "q": "下圖是兩張 masking pattern 的圖形，根據此圖下列敘述何者正確？",
    "o": [
     "圖 A 的被遮蔽音頻率較圖 B 的被遮蔽音頻率高",
     "遮蔽音的頻率越接近被遮蔽音，則產生的遮蔽量越少",

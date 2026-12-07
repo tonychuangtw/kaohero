@@ -172,7 +172,7 @@ window.APP_EXAM_PAPERS['dtt-115-2-dtt1'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下圖中標示的 A 側是指牙齒的何側？正中線(Midline)切緣側(Incisal) 咬合側(Occlusal)牙齦（齒頸）側[Gingival (Cervical)]",
+   "q": "下圖中標示的 A 側是指牙齒的何側？",
    "o": [
     "近心側（mesial）",
     "遠心側（distal）",

@@ -990,7 +990,7 @@ window.APP_EXAM_PAPERS['vet-106-2-vet6'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "研究者利用皮內結核菌素試驗和巢式聚合酶連鎖反應 2種不同方法檢驗牛隻結核病，檢驗結果如下表，請問此檢驗結果之間的觀察一致性百分比（observed proportion agreement）為：皮內結核菌素試驗巢式聚合酶連鎖反應 positive negative Total positive 100 40 140negative 20 40 60Total 120 80 200",
+   "q": "研究者利用皮內結核菌素試驗和巢式聚合酶連鎖反應 2種不同方法檢驗牛隻結核病，檢驗結果如下表，請問此檢驗結果之間的觀察一致性百分比（observed proportion agreement）為：\n巢式聚合酶連鎖反應｜皮內結核菌素試驗 positive｜皮內結核菌素試驗 negative｜Total\npositive｜100｜40｜140\nnegative｜20｜40｜60\nTotal｜120｜80｜200",
    "o": [
     "40%",
     "50%",

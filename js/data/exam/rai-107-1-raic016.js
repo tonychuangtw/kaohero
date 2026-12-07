@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raic016'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之 OP AMP 為理想。求 vO/vI。kR kRRR －vI＋ vO",
+   "q": "如圖所示之 OP AMP 為理想。求 vO/vI。",
    "o": [
     "-2k",
     "-3k",
@@ -191,7 +191,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raic016'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，當 VIN 為 5 V 時，VOUT 為何？假設二極體的開啟電壓（turn-on voltage）為 0.8 V。D1 1 kΩVIN VOUTD2－＋ 1.5 V",
+   "q": "如圖所示之電路，當 VIN 為 5 V 時，VOUT 為何？假設二極體的開啟電壓（turn-on voltage）為 0.8 V。",
    "o": [
     "4.2 V",
     "5.8 V",
@@ -354,7 +354,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raic016'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "請問如圖所示放大器之增益（Vo/Vi）為何？假設電晶體操作於主動區且 VT =25 mV。VCC1 kΩVoVi1 mA ∞",
+   "q": "請問如圖所示放大器之增益（Vo/Vi）為何？假設電晶體操作於主動區且 VT =25 mV。",
    "o": [
     "-20",
     "-30",
@@ -443,7 +443,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raic016'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電晶體工作在主動區，其輸出直流偏壓電流為 ICQ =3 mA，基極端之等效輸入電阻約為多少？（R₁ =2 kΩ、R₂ =30 kΩ 且熱電壓 =25 mV）。VCC ICQ R₁ R₂ vi β=60C₁",
+   "q": "如圖所示之電晶體工作在主動區，其輸出直流偏壓電流為 ICQ =3 mA，基極端之等效輸入電阻約為多少？（R₁ =2 kΩ、R₂ =30 kΩ 且熱電壓 =25 mV）。",
    "o": [
     "30 kΩ",
     "15 kΩ",

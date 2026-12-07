@@ -177,12 +177,12 @@ window.APP_EXAM_PAPERS['gao-108-1-g020'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是微分方程式 y′′ − y′ + 2 y = x 2 + 1 的解？（選項中 c1 和 c2 為任意常數，而 a1 和 a2 為某x x特定常數。）2 2 2 2 2 2 2 2 4",
+   "q": "下列何者是微分方程式 y″−(4/x)y′+(4/x²)y=x²+1 的解？（選項中 c₁ 和 c₂ 為任意常數，而 a₁ 和 a₂ 為某特定常數。）",
    "o": [
-    "c₁ x² + c₂ x² ln(x) + a₁ + a₂ x²(ln(x))²",
-    "c₁x² + c₂ x² ln(x) + a₁x²(ln(x))² + a₂ x⁴",
-    "c₁x + c₂ x⁴ + a₁ + a₂ x²",
-    "c₁x + c₂ x⁴ + a₁x² + a₂ x⁴ ln(x)"
+    "c₁x²+c₂x²ln(x)+a₁+a₂x²(ln(x))²",
+    "c₁x²+c₂x²ln(x)+a₁x²(ln(x))²+a₂x⁴",
+    "c₁x+c₂x⁴+a₁+a₂x²",
+    "c₁x+c₂x⁴+a₁x²+a₂x⁴ln(x)"
    ],
    "a": 3,
    "fig": "img/q/108090_266_1401_12.webp"

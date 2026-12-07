@@ -292,9 +292,9 @@ window.APP_EXAM_PAPERS['cus-108-1-cusb019'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "下列 C 程式執行後的輸出為何？ #include <stdio.h> int rf(int n) { if(n == 1)",
+   "q": "下列 C 程式執行後的輸出為何？\n#include <stdio.h>\nint rf(int n)\n{\n  if(n == 1)\n    return 1;\n  else\n    return 2*rf(n-1)+1;\n}\nint main(void)\n{\n  printf(\"%d\", rf(10));\n  return 0;\n}",
    "o": [
-    "return 1;return 2*rf(n-1)+1;printf(\"%d\", rf(10));return 0;19",
+    "19",
     "55",
     "1023",
     "2047"

@@ -362,7 +362,7 @@ window.APP_EXAM_PAPERS['loc-107-1-c018'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "考慮簡單線性迴歸模式 yi =β0 +β1 xi +εi , i=1,⋯,7，其中 εi ~N 0,σ2 為彼此獨立且為常態分配之隨機誤差。所得之資料其相關資訊如下：7 7 7)2(xi -x =10， yi -y =140， (xi -x) yi -y =20，i=1 i=1 i=17 7∑xi =1i ∑yi =1i其中 x = ，y = 。針對假設H0 :β1 =0 對 H1 :β1 ≠0，得到以下變異數分析表（ANOVA table），7 7下列敘述何者正確？來源 自由度 平方和 均方和 F 統計量（degree of freedom） （sum of squares） （mean square）迴歸(regression) ② ④誤差(error) ③總和 ①",
+   "q": "考慮簡單線性迴歸模式 yᵢ=β₀+β₁xᵢ+εᵢ，i=1,⋯,7，其中 εᵢ~N(0,σ²) 為彼此獨立且為常態分配之隨機誤差。所得之資料其相關資訊如下：\n∑(xᵢ−x̄)²=10，∑(yᵢ−ȳ)²=140，∑(xᵢ−x̄)(yᵢ−ȳ)=20（i 由 1 到 7），\n其中 x̄=∑xᵢ/7，ȳ=∑yᵢ/7。針對假設 H₀:β₁=0 對 H₁:β₁≠0，得到以下變異數分析表（ANOVA table），下列敘述何者正確？\n來源｜自由度（degree of freedom）｜平方和（sum of squares）｜均方和（mean square）｜F 統計量\n迴歸（regression）｜　｜　｜②｜④\n誤差（error）｜　｜　｜③｜　\n總和｜①｜　｜　｜　",
    "o": [
     "①為 7",
     "②為 20",

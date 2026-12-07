@@ -342,7 +342,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b024'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "若執行以下的Python 程式碼，則螢幕上輸出的數字依序為何？ list = [1, 2, 3, 4] def function(list): print(list[2]) list[2] = 7 print(list[2]) print(list[2]) function(list) print(list[2])",
+   "q": "若執行以下的Python 程式碼，則螢幕上輸出的數字依序為何？\nlist = [1, 2, 3, 4]\ndef function(list):\n    print(list[2])\n    list[2] = 7\n    print(list[2])\nprint(list[2])\nfunction(list)\nprint(list[2])",
    "o": [
     "3，3，7，3",
     "3，3，7，7",

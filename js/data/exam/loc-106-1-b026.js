@@ -107,7 +107,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "請選出可應用於下列反應之試劑：CH₃ 試劑 Br",
+   "q": "請選出可應用於下列反應之試劑：",
    "o": [
     "Br₂, 照光",
     "Br₂, FeBr₃",
@@ -344,7 +344,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列何者互為差向異構物（epimer）？CHO ＿＿＿ CHO ＿＿＿ CHO ＿＿＿ CHOHO ＿＿＿ H ＿＿＿ H ＿＿＿ OH ＿＿＿ H ＿＿＿ OH ＿＿＿ HO ＿＿＿ HHO ＿＿＿ H ＿＿＿ HO ＿＿＿ H ＿＿＿ HO ＿＿＿ H ＿＿＿ H ＿＿＿ OHH ＿＿＿ OH ＿＿＿ H ＿＿＿ OH ＿＿＿ HO ＿＿＿ H ＿＿＿ HO ＿＿＿ HH ＿＿＿ OH ＿＿＿ H ＿＿＿ OH ＿＿＿ H ＿＿＿ OH ＿＿＿ H ＿＿＿ OHCH2OH ＿＿＿ CH2OH ＿＿＿ CH2OH ＿＿＿ CH2OHI ＿＿＿ II ＿＿＿ III ＿＿＿ IV",
+   "q": "下列何者互為差向異構物（epimer）？",
    "o": [
     "I 和 II",
     "I 和 III",

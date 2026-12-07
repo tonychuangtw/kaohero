@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['chu-102-1-e029'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "圖 a 為無負載的放大器電路，圖 b 為有負載電阻 RL 的放大器電路，圖 c 為有電源電阻 RS 及負載電阻RL 的放大器電路。圖 a、圖 b 及圖 c 的電壓增益分別為 Ava , Avb 及 Avc 。三個圖中的電壓增益由大到小順序為：VCC VCC VCCRB RC RB RC RB RCBVo BVo BVoVi Vi RSViRL RL圖a 圖b 圖c",
+   "q": "圖 a 為無負載的放大器電路，圖 b 為有負載電阻 R_L 的放大器電路，圖 c 為有電源電阻 R_S 及負載電阻 R_L 的放大器電路。圖 a、圖 b 及圖 c 的電壓增益分別為 A_va、A_vb 及 A_vc。三個圖中的電壓增益由大到小順序為：",
    "o": [
     "Ava > Av > Avcb",
     "Avb > Avc > Ava",
@@ -472,7 +472,7 @@ window.APP_EXAM_PAPERS['chu-102-1-e029'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "如圖 a 所示為具有信號源電阻 Rs 和負載電阻 RL 的放大器電路，設 re = 5.6 Ω ， β = 100 ， ro = ∞Ω 。圖 b為在 390 kΩ >> 10β re 條件下的交流等效電路，其中 Rs = 280 Ω，RL = 4.7 kΩ，則電壓增益 Av (= Vo / Vs )約為： 24V2.3kΩ390kΩ+Rs IbRs Ii b Ib c+RL + Io +Vs βre βIb 2.3kΩ RL VoVi 1.1kΩ CE Vo Vs Vi- - - -圖a 圖b",
+   "q": "如圖 a 所示為具有信號源電阻 Rs 和負載電阻 RL 的放大器電路，設 re = 5.6 Ω ， β = 100 ， ro = ∞Ω 。圖 b為在 390 kΩ >> 10β re 條件下的交流等效電路，其中 Rs = 280 Ω，RL = 4.7 kΩ，則電壓增益 Av (= Vo / Vs )約為：",
    "o": [
     "-257",
     "-183",
@@ -576,7 +576,7 @@ window.APP_EXAM_PAPERS['chu-102-1-e029'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示電路，為兩級串接直接耦合放大器電路，其中 R1 = 200 kΩ ， R2 = R3 = 3 kΩ ， R4 = R5 = 2 kΩ ，電晶體 Q1 與 Q2 之特性相同，其參數值如圖所示，則此電路之小訊號輸入阻抗 Z i 及小訊號輸出阻抗 Z o約為：Q1與Q2參數值(1)順向電流轉換比VCC hfe = β = 100(2)輸入阻抗hie = βre = 1kΩR1 R2 R4 IC2C4VoIB1 IC1C1Q1 Q2IB2+Vi ～R3 C2 IE2 R5 C3 Zo- Zi IE1",
+   "q": "如圖所示電路，為兩級串接直接耦合放大器電路，其中 R1 = 200 kΩ ， R2 = R3 = 3 kΩ ， R4 = R5 = 2 kΩ ，電晶體 Q1 與 Q2 之特性相同，其參數值如圖所示，則此電路之小訊號輸入阻抗 Z i 及小訊號輸出阻抗 Z o約為：",
    "o": [
     "Z i = 1 kΩ ， Z o = 1 kΩ",
     "Z i = 1 kΩ ， Z o = 2 kΩ",
