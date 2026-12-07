@@ -657,7 +657,8 @@ window.APP_EXAM_PAPERS['rad-102-2-rad4'] = {
     "TI＝0.37×T2fat",
     "TI＝0.63×T2fat"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 180° 脈衝將脂肪的平衡縱向磁化反轉後，Mz＝M₀[1−2exp(−TI/T1fat)]。令 Mz＝0，得 TI＝T1fat×ln 2≈0.693×T1fat，此時激發可消除脂肪訊號。\n❌ (A) 0.63×T1fat 早於歸零時刻，脂肪的縱向磁化仍為負值。\n❌ (C) 經過一個 T2，橫向磁化約剩 37%；這個比例無法決定縱向磁化的歸零時間。\n❌ (D) T2 描述橫向磁化衰減，脂肪縱向磁化的回復時間取決於 T1。\n📚 出處：[MRI 物理：反轉回復的訊號歸零條件與 STIR 脂肪抑制](https://socr.umich.edu/BPAD1/BPAD1_notes/BPAD1_Chap04_MRI.html)"
   },
   {
    "n": 47,
