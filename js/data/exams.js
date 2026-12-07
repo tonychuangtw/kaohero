@@ -19176,7 +19176,7 @@ window.APP_EXAMS = [
   "subjName": "基礎醫學",
   "label": "105 年第二次　基礎醫學",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -19848,7 +19848,7 @@ window.APP_EXAMS = [
   "subjName": "臨床血液學與血庫學",
   "label": "114 年第一次　臨床血液學與血庫學",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -20086,7 +20086,7 @@ window.APP_EXAMS = [
   "subjName": "臨床生理學與病理學",
   "label": "113 年第二次　臨床生理學與病理學",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -63724,7 +63724,7 @@ window.APP_EXAMS = [
   "subjName": "數學能力測驗",
   "label": "111 年　國民小學師資類科　數學能力測驗",
   "n": 26,
-  "exp": 25,
+  "exp": 26,
   "mins": 80
  },
  {

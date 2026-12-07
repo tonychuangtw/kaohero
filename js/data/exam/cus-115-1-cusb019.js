@@ -279,7 +279,8 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb019'] = {
     "22",
     "25"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) counter 由 1 跑到 10，只有能被 3 整除時才執行 sum=sum+counter，即 3＋6＋9＝18。其他情形在 else 中把 counter 加 1 後就 continue，後面的 sum=sum+1 永遠不會執行。\n❌ (A) counter 為 3、6、9 時條件成立，sum 會累加，不會停在 0。\n❌ (C) 22 比 18 多 4，但程式中除了累加 3、6、9，沒有其他敘述會真正改變 sum。\n❌ (D) 25＝18＋7，是誤以為其餘 7 個數（1、2、4、5、7、8、10）都會執行 sum=sum+1；該行在 continue 之後，不會被執行。\n📚 出處：Python 程式設計－迴圈控制（while、if-else 與 continue 敘述）"
   },
   {
    "n": 20,

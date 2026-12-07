@@ -447,7 +447,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad6'] = {
     "¹⁸F-FDOPA",
     "¹⁸F-fluorodihydroxyphenylalanine"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) ¹³¹I-NP-59 是膽固醇類似物，被腎上腺皮質攝取作為類固醇荷爾蒙的原料，用於腎上腺「皮質」造影，不是髓質造影藥物。\n❌ (B) ¹³¹I-MIBG 是正腎上腺素類似物，經攝取後儲存於嗜鉻細胞的顆粒，用於髓質、嗜鉻細胞瘤與神經母細胞瘤造影。\n❌ (C) ¹⁸F-FDOPA 是兒茶酚胺前驅物 DOPA 的類似物，髓質嗜鉻組織會攝取，可用於嗜鉻細胞瘤的正子造影。\n❌ (D) ¹⁸F-fluorodihydroxyphenylalanine 就是 ¹⁸F-FDOPA 的全名，同樣可用於腎上腺髓質造影。\n📚 出處：核子醫學－內分泌系統造影（腎上腺皮質與髓質造影藥物）"
   },
   {
    "n": 32,

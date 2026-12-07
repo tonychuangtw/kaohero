@@ -575,7 +575,8 @@ window.APP_EXAM_PAPERS['aud-108-2-aud5'] = {
     "反應波的潛時（latency），比眼前庭誘發肌電位（ocular vestibular evoked myogenic potential, oVEMP）的反應波潛時來得長",
     "反應波的主要神經迴路依賴前庭眼反射（vestibulo-ocular reflex）"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) cVEMP 的典型反應波為 p13-n23，潛時約 13 與 23 毫秒；oVEMP 為 n10-p15，潛時約 10 與 15 毫秒，因此 cVEMP 的潛時較長。\n❌ (A) cVEMP 主要反映球囊（saccule）與下前庭神經的功能；橢圓囊主要對應 oVEMP。\n❌ (B) 除了氣導聲音，也可用骨導振動、敲擊額部或電刺激來誘發。\n❌ (D) cVEMP 走的是前庭頸反射（vestibulo-collic reflex），在同側胸鎖乳突肌記錄；與前庭眼反射路徑相關的是 oVEMP。\n📚 出處：前庭功能檢查－前庭誘發肌電位（cVEMP 與 oVEMP 的來源、路徑及潛時）"
   },
   {
    "n": 41,
