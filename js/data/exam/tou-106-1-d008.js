@@ -502,7 +502,8 @@ window.APP_EXAM_PAPERS['tou-106-1-d008'] = {
     "me sorprende",
     "me han dicho"
    ],
-   "a": 2
+   "a": 2,
+   "note": "⚠ 官方公布答案是 (C)。me llama la atención que 與 me sorprende que 都能接虛擬式 cierren，意思也相近，選項 B 同樣成立。\n表達感受的句型後面接虛擬式：me sorprende que、me extraña que、me llama la atención que。"
   },
   {
    "n": 36,

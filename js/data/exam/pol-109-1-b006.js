@@ -673,7 +673,8 @@ window.APP_EXAM_PAPERS['pol-109-1-b006'] = {
     "fourth"
    ],
    "a": 0,
-   "psg": "When interviewing children, interpreters can be used in many different ways, depending on the needs and the （45） capabilities of the child. The appropriate use of an interpreter requires the （46） that you are interviewing the child, not the interpreter. The interview should be conducted in a way that does not isolate the child at any time. Further, you should always address the child in the （47） person when you ask a question, like Tommy, rather than Tom Peterson. In other words, do not ask the interpreter about the child, phrase your question （48） the child can understand you. Even when asking for clarification about a response, you should always （49） the child, not the interpreter."
+   "psg": "When interviewing children, interpreters can be used in many different ways, depending on the needs and the （45） capabilities of the child. The appropriate use of an interpreter requires the （46） that you are interviewing the child, not the interpreter. The interview should be conducted in a way that does not isolate the child at any time. Further, you should always address the child in the （47） person when you ask a question, like Tommy, rather than Tom Peterson. In other words, do not ask the interpreter about the child, phrase your question （48） the child can understand you. Even when asking for clarification about a response, you should always （49） the child, not the interpreter.",
+   "note": "⚠ 官方公布答案是 (A)。文中要求直接對孩子說話，不要向通譯詢問孩子的事。直接稱呼對方「你」在文法上是第二人稱，選項 B 也符合文意，與官方答案有出入。\n請記：first person 是我，second person 是你，third person 是他或她。"
   },
   {
    "n": 48,

@@ -124,7 +124,8 @@ window.APP_EXAM_PAPERS['soc-106-1-s006'] = {
     "外加變項（extraneous variable）",
     "中介變項（intervening variable）"
    ],
-   "a": 3
+   "a": 3,
+   "note": "⚠ 官方公布答案是 (D)。控制 Z 之後 X 與 Y 的關係消失，有兩種可能：Z 是中介變項，或 Z 同時影響 X 與 Y，原本的關係是虛假的。題幹沒有說明時間順序，選項 A、C 也有依據。\n判斷時看 Z 的位置：在 X 與 Y 中間是中介變項，在 X 之前並影響兩者就是虛假關係。"
   },
   {
    "n": 9,

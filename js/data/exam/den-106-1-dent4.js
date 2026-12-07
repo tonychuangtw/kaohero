@@ -935,7 +935,8 @@ window.APP_EXAM_PAPERS['den-106-1-dent4'] = {
     "The internal oblique ridge"
    ],
    "a": 2,
-   "fig": "img/q/106020_304_44_65.webp"
+   "fig": "img/q/106020_304_44_65.webp",
+   "note": "⚠ 官方公布答案是 (C)。多數牙科放射學教科書把 mylohyoid ridge 與 internal oblique ridge 當成同一構造的兩個名稱，選項 C、D 難以區分。\n下顎後牙 X 光片上請記：外斜線位置較高、較靠前，內斜線（下頷舌骨肌線）位置較低。"
   },
   {
    "n": 66,

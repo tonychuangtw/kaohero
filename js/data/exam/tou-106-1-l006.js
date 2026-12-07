@@ -236,7 +236,8 @@ window.APP_EXAM_PAPERS['tou-106-1-l006'] = {
     "D’un contrat de vente d’un séjour en hôtel-club",
     "De la page d’accueil du site Internet d’un voyagiste"
    ],
-   "a": 2
+   "a": 2,
+   "note": "⚠ 官方公布答案是 (C)。引文說明的是巴黎往返威尼斯的臥鋪火車、接送與七晚郵輪，不是度假村住宿；這種「費用包含」的說明常見於旅行社型錄，選項 B 更符合內容。\n看到 Le prix comprend（費用包含），先看列出的項目是哪一種行程，再判斷文件類型。"
   },
   {
    "n": 17,

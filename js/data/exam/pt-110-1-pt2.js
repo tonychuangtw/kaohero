@@ -897,7 +897,8 @@ window.APP_EXAM_PAPERS['pt-110-1-pt2'] = {
     "osteoblast骨骼承受的mechanical signal有反應，控制bone remodeling",
     "osteoclast經由enzymatic degradation促成bone resorption"
    ],
-   "a": 3
+   "a": 3,
+   "note": "⚠ 官方公布答案是 (D)。副甲狀腺素的受體位在造骨細胞上，造骨細胞再透過 RANKL 間接活化破骨細胞，選項 B 的敘述也正確，不只一個選項成立。\n請記：副甲狀腺素不直接作用在破骨細胞，而是經由造骨細胞。"
   },
   {
    "n": 64,

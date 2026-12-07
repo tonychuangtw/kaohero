@@ -488,7 +488,8 @@ window.APP_EXAM_PAPERS['tou-102-1-l007'] = {
     "Herzlicher Geburtstag",
     "Herzlichen Glückwunsch zum Geburtstag"
    ],
-   "a": 3
+   "a": 3,
+   "note": "⚠ 官方公布答案是 (D)。選項 B 的複數說法 Herzliche Glückwünsche zum Geburtstag 也是文法正確、常見的生日祝賀語，不只一個選項成立。\n考試請優先選最固定的說法 Herzlichen Glückwunsch，它是第四格，因為省略了 ich wünsche 一類的動詞。"
   },
   {
    "n": 35,

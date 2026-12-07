@@ -852,7 +852,8 @@ window.APP_EXAM_PAPERS['tou-108-1-l008'] = {
     "El turrón",
     "El mantecado"
    ],
-   "a": 2
+   "a": 2,
+   "note": "⚠ 官方公布答案是 (C)。turrón（杏仁糖）與 mantecado（豬油酥餅）都是西班牙典型的聖誕甜點，選項 D 同樣成立。\n西班牙聖誕甜點可以一起記：turrón、mantecado、polvorón、mazapán。"
   },
   {
    "n": 61,
