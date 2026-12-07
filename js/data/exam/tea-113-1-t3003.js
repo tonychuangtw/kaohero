@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['tea-113-1-t3003'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "弗萊明(N. Fleming)將學習風格分成四類，分別為：\n甲、視覺學習者(visual learners)\n乙、聽覺學習者(aural learners)\n丙、讀寫學習者(reading and writing learners)\n丁、動覺學習者(kinesthetic learners)小靜閱讀時，聆聽有聲故事比閱讀紙本更為專注；小瑛做筆記時，常會用不同顏色標示重點，並偏好將文字轉成圖像；小傑常需要透過實物操作來理解數學概念。小靜、小瑛和小傑分別屬於哪種學習風格？",
+   "q": "弗萊明(N. Fleming)將學習風格分成四類，分別為：\n甲、視覺學習者(visual learners)\n乙、聽覺學習者(aural learners)\n丙、讀寫學習者(reading and writing learners)\n丁、動覺學習者(kinesthetic learners)\n小靜閱讀時，聆聽有聲故事比閱讀紙本更為專注；小瑛做筆記時，常會用不同顏色標示重點，並偏好將文字轉成圖像；小傑常需要透過實物操作來理解數學概念。小靜、小瑛和小傑分別屬於哪種學習風格？",
    "o": [
     "乙甲丙",
     "乙甲丁",

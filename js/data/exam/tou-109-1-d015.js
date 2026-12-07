@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d015'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "1. Taipei 101 ＿＿＿ 2. Yehliu Geopark ＿＿＿ 3. Leofoo Village4. Gunung Hehuan ＿＿＿ 5.Kuil Bangka Longshan Manakah yang bukan merupakan wisata alam?",
+   "q": "1. Taipei 101\n2. Yehliu Geopark\n3. Leofoo Village\n4. Gunung Hehuan\n5. Kuil Bangka Longshan\nManakah yang bukan merupakan wisata alam?",
    "o": [
     "1 dan 2",
     "1 dan 4",
