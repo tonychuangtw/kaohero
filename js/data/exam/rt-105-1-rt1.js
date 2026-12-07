@@ -570,7 +570,8 @@ window.APP_EXAM_PAPERS['rt-105-1-rt1'] = {
     "正常的C O₂約15 vol %"
    ],
    "a": 1,
-   "fig": "img/q/105020_313_11_40.webp"
+   "fig": "img/q/105020_313_11_40.webp",
+   "exp": "✅ (B) Cv̄O₂ 代表混合靜脈血含氧量，可由肺動脈採血測得。肺靜脈運送的則是經肺部氧合後的血液。\n❌ (A) 動、靜脈含氧差＝CaO₂－Cv̄O₂，表示每單位血液流經全身組織時釋出的氧量。\n❌ (C) 正常動脈血每 100 mL 約含 20 mL 氧，即 20 vol%。\n❌ (D) 靜息時組織約攝取動脈血所含氧的四分之一，故混合靜脈血含氧量約為 20 × ¾＝15 vol%。\n📚 出處：《West’s Respiratory Physiology: The Essentials》「Gas Transport by the Blood」章"
   },
   {
    "n": 41,
@@ -639,7 +640,8 @@ window.APP_EXAM_PAPERS['rt-105-1-rt1'] = {
     "由肺尖到肺底，灌流（ ）漸增"
    ],
    "a": 2,
-   "fig": "img/q/105020_313_11_45.webp"
+   "fig": "img/q/105020_313_11_45.webp",
+   "exp": "✅ (C) 由肺底往肺尖，灌流減少的比例大於通氣減少的比例，因此通氣／灌流比（V̇/Q̇）逐漸升高。\n❌ (A) 直立時，肺尖的肺血管內靜水壓較低，灌流量由肺底往肺尖逐漸減少。\n❌ (B) 安靜吸氣時，肺底肺泡的容積增幅較大，所以每單位肺容積的通氣量由肺底往肺尖逐漸減少。\n❌ (D) 由肺尖往肺底，肺血管內靜水壓逐漸升高，更多微血管開放，灌流量隨之增加。\n📚 出處：《West’s Respiratory Physiology: The Essentials》「Ventilation–Perfusion Relationships」章"
   },
   {
    "n": 46,
