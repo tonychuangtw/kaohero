@@ -3329,6 +3329,13 @@
    "at": "2026-12-07"
   }
  ],
+ "cus-113-1-cusb026": [
+  {
+   "n": 27,
+   "reason": "官方答案為 C（earliest deadline first），但 D（round robin）依教科書定義在時間配額用完時須強制收回 CPU，同樣需要可搶占（preemptive）能力，有兩個選項都成立",
+   "at": "2026-12-07"
+  }
+ ],
  "cus-114-1-cusa017": [
   {
    "n": 5,
