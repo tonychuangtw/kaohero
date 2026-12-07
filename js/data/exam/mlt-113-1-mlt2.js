@@ -696,7 +696,7 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt2'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "圖示為 activated protein C 參與抗凝血作用，則 分別為何種蛋白質？",
+   "q": "圖示為 activated protein C 參與抗凝血作用，則①②③分別為何種蛋白質？",
    "o": [
     "Protein S，FVa，FVIIIa",
     "Protein S，FIIa，FXa",

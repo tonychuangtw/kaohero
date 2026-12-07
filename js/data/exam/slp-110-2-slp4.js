@@ -369,14 +369,13 @@ window.APP_EXAM_PAPERS['slp-110-2-slp4'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "如圖，懸吊舌骨的軟組織中，⑴包括下列那一條肌肉？A.頦舌骨肌（geniohyoid muscle） B.莖突舌骨肌（stylohyoid muscle）C.二腹肌後腹（posterior belly of digastric muscle）D.甲狀舌骨肌（thyrohoid muscle）",
+   "q": "如圖，懸吊舌骨的軟組織中，(1)包括下列那一條肌肉？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "頦舌骨肌（geniohyoid muscle）",
+    "莖突舌骨肌（stylohyoid muscle）",
+    "二腹肌後腹（posterior belly of digastric muscle）",
+    "甲狀舌骨肌（thyrohoid muscle）"
    ],
-   "needfig": true,
    "fig": "img/q/110111_109_0804_26.webp",
    "a": 0,
    "exp": "✅ (A) 圖中⑴由舌骨朝前上方指向下顎骨。頦舌骨肌連接下顎骨內面的下頦棘與舌骨體，下顎固定時可將舌骨向前上方牽引。\n❌ (B) 莖突舌骨肌連接顳骨莖突與舌骨，牽引方向朝後上方，對應⑵。\n❌ (C) 二腹肌後腹起於顳骨乳突切跡，經中間腱牽引舌骨，位於後上方。\n❌ (D) 甲狀舌骨肌連接甲狀軟骨與舌骨，位於舌骨下方。\n📚 出處：舌骨上肌群與舌骨下肌群的附著點及牽引方向"

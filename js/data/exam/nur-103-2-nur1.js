@@ -697,15 +697,13 @@ window.APP_EXAM_PAPERS['nur-103-2-nur1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "A 藥和 B 藥之最大藥物反應（Emax）相同，但 A 藥和 B 藥之 ED50 分別為 10 mg/mL 和 5 mg/mL，則下列何者正確？efficacy：A 藥＞B 藥 efficacy：A 藥＜B 藥potency：A 藥＞B 藥 potency：A 藥＜B 藥",
+   "q": "A 藥和 B 藥之最大藥物反應（Emax）相同，但 A 藥和 B 藥之 ED₅₀ 分別為 10 mg/mL 和 5 mg/mL，則下列何者正確？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "efficacy：A 藥＞B 藥",
+    "efficacy：A 藥＜B 藥",
+    "potency：A 藥＞B 藥",
+    "potency：A 藥＜B 藥"
    ],
-   "needfig": true,
-   "fig": "img/q/103100_109_0107_49.webp",
    "a": 3,
    "exp": "✅ (D) 效價（potency）以達到半數效果所需劑量判定，B藥只需五毫克即達半效，故A藥效價低於B藥。\n❌ (A) 兩藥最大反應相同，代表效能（efficacy）相等，不是A大於B。\n❌ (B) 效能同樣相等，不能說A小於B。\n❌ (C) 所需劑量較大者效價較低，A藥效價不可能大於B藥。\n📚 出處：藥理學．藥效學／效能與效價"
   },
@@ -825,15 +823,13 @@ window.APP_EXAM_PAPERS['nur-103-2-nur1'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "關於 cimetidine 之敘述，下列何者正確？促進 cAMP 之生成 促進 cGMP 之生成選擇性 H1 組織胺受體（H1-receptor）抑制劑 可用於治療胃酸逆流之心灼熱（heartburn）",
+   "q": "關於 cimetidine 之敘述，下列何者正確？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "促進 cAMP 之生成",
+    "促進 cGMP 之生成",
+    "選擇性 H₁ 組織胺受體（H₁-receptor）抑制劑",
+    "可用於治療胃酸逆流之心灼熱（heartburn）"
    ],
-   "needfig": true,
-   "fig": "img/q/103100_109_0107_58.webp",
    "a": 3,
    "exp": "✅ (D) Cimetidine 阻斷胃壁細胞的H2受體、減少胃酸分泌，可用於治療胃食道逆流的心灼熱。\n❌ (A) 它阻斷組織胺經H2受體活化腺苷酸環化酶的路徑，是「減少」cAMP生成。\n❌ (B) 此藥與cGMP的生成無關。\n❌ (C) 它是選擇性H2受體拮抗劑，不是H1。\n📚 出處：藥理學．消化系統用藥／H2受體拮抗劑"
   },

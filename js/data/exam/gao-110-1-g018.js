@@ -105,7 +105,7 @@ window.APP_EXAM_PAPERS['gao-110-1-g018'] = {
    "type": "single",
    "q": "A、B 兩國皆盛產鳳梨與香蕉兩種水果。下圖顯示兩國的生產可能線（production possibility curves）：下列敘述何者正確？",
    "o": [
-    "A 國生產香蕉的機會成本是 單位的鳳梨",
+    "A 國生產香蕉的機會成本是 6/5 單位的鳳梨",
     "A 國在生產香蕉上有絕對利益（absolute advantage）",
     "A 國應專業化生產鳳梨",
     "當貿易條件為 1 單位鳳梨換 1 單位香蕉時，兩國會在專業化後進行貿易"

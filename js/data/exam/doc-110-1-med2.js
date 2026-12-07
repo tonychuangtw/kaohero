@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "有一病人因久咳且痰中帶有血絲而就診，經醫師採集其痰液進行細菌培養檢測後，發現結核分枝桿菌 ）（Mycobacterium tuberculosis 。有關此病菌特性的敘述，下列何者錯誤？",
+   "q": "有一病人因久咳且痰中帶有血絲而就診，經醫師採集其痰液進行細菌培養檢測後，發現結核分枝桿菌（Mycobacterium tuberculosis）。有關此病菌特性的敘述，下列何者錯誤？",
    "o": [
     "該菌為抗酸性染色（acid-fast stain）陽性",
     "該菌染色體DNA之G+C含量較大腸桿菌（Escherichia coli）為高",

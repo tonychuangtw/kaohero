@@ -611,7 +611,7 @@ window.APP_EXAM_PAPERS['dtt-114-2-dtt3'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "將煮聚完成之活動局部義齒重置位（remounting）於咬合器上做咬合調整，下列方法何者可以用於臨床重置位（clinical remount）？①裂模法（split cast） ②Tench 齒型法 ③面弓 移法（facebow transfer）",
+   "q": "將煮聚完成之活動局部義齒重置位（remounting）於咬合器上做咬合調整，下列方法何者可以用於臨床重置位（clinical remount）？①裂模法（split cast） ②Tench 齒型法 ③面弓轉移法（facebow transfer）",
    "o": [
     "僅①②",
     "僅①③",

@@ -515,7 +515,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med6'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "有一位 35 歲懷孕 38 週 G2P1 的孕婦 ，三年前因胎位不正接受剖腹生產，此胎她想要嘗試剖腹產後陰道分娩（trial of labor after cesarean delivery, TOLAC）。若與選擇性重複剖腹生產（elective repeat cesarean delivery）比較，下列何者於 TOLAC 時對母體之風險（maternal complication）較不會增加？",
+   "q": "有一位 35 歲懷孕 38 週 G2P1 的孕婦，三年前因胎位不正接受剖腹生產，此胎她想要嘗試剖腹產後陰道分娩（trial of labor after cesarean delivery, TOLAC）。若與選擇性重複剖腹生產（elective repeat cesarean delivery）比較，下列何者於 TOLAC 時對母體之風險（maternal complication）較不會增加？",
    "o": [
     "輸血（transfusion）",
     "子宮切除（hysterectomy）",

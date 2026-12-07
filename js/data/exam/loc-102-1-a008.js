@@ -216,7 +216,7 @@ window.APP_EXAM_PAPERS['loc-102-1-a008'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "若扶養負擔指標扶養比（Age dependency ratio）定義為 ，其中 P 為依賴人口，W 為工作年齡人口。在扶養比越大W的情況下，以下何種退休金制度的財務風險最高？",
+   "q": "若扶養負擔指標扶養比（Age dependency ratio）定義為 P/W，其中 P 為依賴人口，W 為工作年齡人口。在扶養比越大的情況下，以下何種退休金制度的財務風險最高？",
    "o": [
     "隨收隨付制（pay-as-you-go）",
     "確定提撥制（defined contribution pensions）",

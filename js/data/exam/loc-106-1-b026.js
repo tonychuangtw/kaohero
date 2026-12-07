@@ -322,7 +322,7 @@ window.APP_EXAM_PAPERS['loc-106-1-b026'] = {
    ],
    "a": 0,
    "needfig": true,
-   "fig": "img/q/106190_435_2602_21.webp"
+   "fig": "img/q/106190_435_2602_21b.webp"
   },
   {
    "n": 22,

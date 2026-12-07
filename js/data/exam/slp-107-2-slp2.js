@@ -395,7 +395,7 @@ window.APP_EXAM_PAPERS['slp-107-2-slp2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列那些評估工具並非針對特定語言功能 而設計的？①Boston Naming Test ②Boston（例如：閱讀理解）Diagnostic Aphasia Examination ③Concise Chinese Aphasia Test ④Revised Token Test ⑤Pyramids and Palm Trees ⑥Minnesota Test for Differential Diagnosis ⑦Test of Adolescent and Adult Word Finding",
+   "q": "下列那些評估工具並非針對特定語言功能（例如：閱讀理解）而設計的？①Boston Naming Test ②Boston Diagnostic Aphasia Examination ③Concise Chinese Aphasia Test ④Revised Token Test ⑤Pyramids and Palm Trees ⑥Minnesota Test for Differential Diagnosis ⑦Test of Adolescent and Adult Word Finding",
    "o": [
     "①④⑤⑦",
     "②③⑥",

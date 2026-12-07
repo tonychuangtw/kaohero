@@ -977,12 +977,12 @@ window.APP_EXAM_PAPERS['den-113-1-dent4'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "圖中 白色箭頭與 黑色箭頭所標示的變化最可能為何？",
+   "q": "圖中①白色箭頭與②黑色箭頭所標示的變化最可能為何？",
    "o": [
-    "根尖肉芽腫（periapical granuloma）； 硬化性骨炎（sclerosing osteitis）",
-    "根尖肉芽腫（periapical granuloma）； 內生贅骨（enostosis）",
-    "早期根尖牙骨質骨發育不良（cemento-osseous dysplasia）； 內生贅骨（enostosis）",
-    "與 標示的變化都屬於根尖牙骨質骨發育不良（cemento-osseous dysplasia）病灶的一部分"
+    "①根尖肉芽腫（periapical granuloma）；②硬化性骨炎（sclerosing osteitis）",
+    "①根尖肉芽腫（periapical granuloma）；②內生贅骨（enostosis）",
+    "①早期根尖牙骨質骨發育不良（cemento-osseous dysplasia）；②內生贅骨（enostosis）",
+    "①與②標示的變化都屬於根尖牙骨質骨發育不良（cemento-osseous dysplasia）病灶的一部分"
    ],
    "a": 0,
    "fig": "img/q/113020_304_44_69.webp",

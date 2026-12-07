@@ -126,7 +126,7 @@ window.APP_EXAM_PAPERS['mlt-103-1-mlt4'] = {
    ],
    "a": 1,
    "exp": "✅ (B) 說明：本題須依題目所附圖示判斷，T 細胞受體（TCR）由 α／β（或 γ／δ）兩條多肽鏈以雙硫鍵相連構成，選項 B 之圖示符合此異二聚體結構，故選 B。\n❌ (A) 圖示結構不符 TCR 之 αβ 異二聚體形式。\n❌ (C) 圖示結構不符 TCR 之 αβ 異二聚體形式。\n❌ (D) 圖示結構不符 TCR 之 αβ 異二聚體形式。\n📚 出處：Janeway's Immunobiology T 細胞受體結構章節；Abbas Cellular and Molecular Immunology 第 7 章。",
-   "fig": "img/q/103020_311_66_8.webp",
+   "fig": "img/q/103020_311_66_8b.webp",
    "needfig": true
   },
   {

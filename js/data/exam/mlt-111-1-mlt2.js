@@ -738,7 +738,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt2'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "有關hemophilia A 與 acquired hemophilia A 比較，下列何者錯誤？\nHemophilia A｜Acquired hemophilia A\n遺傳性疾病，第八凝血因 因使用人類來源第八凝血因子產\n①原因\n子製造缺陷｜生抗第八凝血因子抗體\n②APTT｜Prolonged｜Prolonged\n③APTT mixing test（with\nCorrected｜Not corrected\nnormal plasma）\n④PFA-100 closure time｜正常｜正常",
+   "q": "有關 hemophilia A 與 acquired hemophilia A 比較，下列何者錯誤？\n項目｜Hemophilia A｜Acquired hemophilia A\n①原因｜遺傳性疾病，第八凝血因子製造缺陷｜因使用人類來源第八凝血因子產生抗第八凝血因子抗體\n②APTT｜Prolonged｜Prolonged\n③APTT mixing test（with normal plasma）｜Corrected｜Not corrected\n④PFA-100 closure time｜正常｜正常",
    "o": [
     "①",
     "②",

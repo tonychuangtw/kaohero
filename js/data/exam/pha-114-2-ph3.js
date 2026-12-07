@@ -766,15 +766,13 @@ window.APP_EXAM_PAPERS['pha-114-2-ph3'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "承上題，於 elimination phase 進行外插時，於 Y 軸所得之截距，下列參數組合排列何者正確？（劑量：Ｄ0 ）",
+   "q": "承上題，於 elimination phase 進行外插時，於 Y 軸所得之截距，下列參數組合排列何者正確？（劑量：D₀）",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "FD₀V_d/[kₐ(kₐ−k)]",
+    "FD₀k/[V_d(kₐ−k)]",
+    "FD₀/[V_d(k−kₐ)]",
+    "FD₀kₐ/[V_d(kₐ−k)]"
    ],
-   "needfig": true,
-   "fig": "img/q/114090_305_0403_54.webp",
    "a": 3,
    "exp": "✅ (D) 一階吸收一室模式下 Cp＝[FD0ka／Vd(ka−k)]·(e^(−kt)−e^(−ka·t))；排除相外插回 Y 軸的截距即該係數 FD0ka／[Vd(ka−k)]。\n❌ (A) 把 Vd 放到分子且分母用 ka(ka−k)，量綱不符。\n❌ (B) 以 k 取代 ka，與吸收速率無關。\n❌ (C) 缺少 ka 且分母的差值順序顛倒，會得到負值。\n📚 出處：口服吸收的一室模式"
   },

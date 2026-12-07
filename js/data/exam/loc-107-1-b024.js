@@ -191,7 +191,7 @@ window.APP_EXAM_PAPERS['loc-107-1-b024'] = {
    "o": [
     "IPv4 通訊協定提供三種訊息傳輸模式，包括單點傳送（unicast）、群組傳送（multicast）以及廣播傳送（broadcast）",
     "應用層常見的通訊協定包含 telnet、FTP、BBS 以及 SMTP 等",
-    "網際網路所使用的 TCP/IP 通訊協定群組是依照 TCP/IP 參考模式所定義，該參考模式包 含應用層（Application layer）、傳輸層（Transmission layer）、網際網路層（Internet layer）以及鏈結層（Link layer）",
+    "網際網路所使用的 TCP/IP 通訊協定群組是依照 TCP/IP 參考模式所定義，該參考模式包含應用層（Application layer）、傳輸層（Transmission layer）、網際網路層（Internet layer）以及鏈結層（Link layer）",
     "ICMP 通訊協定是負責動態管理一個區域網路系統中的群組成員"
    ],
    "a": 0,
