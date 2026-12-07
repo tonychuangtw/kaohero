@@ -992,7 +992,8 @@ window.APP_EXAM_PAPERS['tou-107-1-d007'] = {
     "War es mir",
     "Es war für mir"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 「Es war mir ein großes Vergnügen, … zu …」是禮貌的固定說法，意為「能……是我莫大的榮幸」。es 為形式主詞，代表後面的 zu 不定式；感受者用第三格 mir。\n❌ (B) mich 是第四格，此句型的感受者必須用第三格 mir。\n❌ (C) 「War es mir」把動詞放在句首，成為是非問句的語序，而導遊道別時說的是陳述句，動詞應在第二位。\n❌ (D) für 支配第四格，應為「für mich」，「für mir」格位錯誤。\n📚 出處：德語語法：形式主詞 es 與第三格人稱代名詞（Es ist mir ein Vergnügen）；道別用語"
   },
   {
    "n": 71,

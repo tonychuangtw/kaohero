@@ -992,7 +992,8 @@ window.APP_EXAM_PAPERS['tou-110-1-d016'] = {
     "Lima ratus NTD",
     "Dua ratus NTD"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 題目問：Hasan 買一盒 250 元的鳳梨酥，付了 500 元，賣家要找多少？500－250＝250，即「dua ratus lima puluh」（二百五十）元。\n❌ (A) 「Tiga puluh」是 30，與 500－250 的結果不符。\n❌ (C) 「Lima ratus」是 500，這是 Hasan 付出的金額，不是找回的錢。\n❌ (D) 「Dua ratus」是 200，少算了 50（lima puluh）元。\n📚 出處：馬來語基礎：數詞（ratus 百、puluh 十）與購物找零用語"
   },
   {
    "n": 71,

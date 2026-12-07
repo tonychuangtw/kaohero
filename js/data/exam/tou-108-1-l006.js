@@ -1067,7 +1067,8 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
     "l’exactitude des trains"
    ],
    "a": 3,
-   "psg": "Chers clients, Depuis plusieurs semaines, la qualité de notre offre de transport n’est pas à la hauteur de vos attentes. La SNCF vous présente ses excuses pour les difficultés que vous rencontrez. Nous avons été confrontés à une accumulation d’événements qui ont dégradé la circulation et la régularité des trains. Outre les mouvements sociaux nationaux et locaux, nous avons subi d’autres éléments perturbateurs (chutes d’arbres sur les rails lors de la tempête). Nous mettons tout en œuvre pour que la régularité du trafic des trains Corail Intercités de votre ligne s’améliore. Nous vous remercions de la confiance que vous voudrez bien nous accorder."
+   "psg": "Chers clients, Depuis plusieurs semaines, la qualité de notre offre de transport n’est pas à la hauteur de vos attentes. La SNCF vous présente ses excuses pour les difficultés que vous rencontrez. Nous avons été confrontés à une accumulation d’événements qui ont dégradé la circulation et la régularité des trains. Outre les mouvements sociaux nationaux et locaux, nous avons subi d’autres éléments perturbateurs (chutes d’arbres sur les rails lors de la tempête). Nous mettons tout en œuvre pour que la régularité du trafic des trains Corail Intercités de votre ligne s’améliore. Nous vous remercions de la confiance que vous voudrez bien nous accorder.",
+   "exp": "✅ (D) 文中承諾「Nous mettons tout en œuvre pour que la régularité du trafic des trains … s’améliore」，會盡全力改善列車運行的正常與準點。「régularité」在此對應「l’exactitude des trains」（列車準時）。\n❌ (A) 「車內的舒適度」，文中沒有提到座位、設備等舒適性問題。\n❌ (B) 「列車的緩慢」，公司承諾改善的是班次的規律與準點，不是行車速度。\n❌ (C) 「交通中斷」，罷工與樹木倒落鐵軌是造成運行不穩的原因，不是公司承諾的內容。\n📚 出處：法語閱讀測驗：同義替換題（régularité 與 exactitude）；法國國鐵 SNCF 致歉公告"
   },
   {
    "n": 76,

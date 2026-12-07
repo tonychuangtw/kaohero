@@ -992,7 +992,8 @@ window.APP_EXAM_PAPERS['tou-103-1-l004'] = {
     "bargaining",
     "persuading"
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 「bargain with＋人」意為「與某人議價」。句意：有些零售商急需業績與顧客忠誠度，已開始訓練員工與顧客議價的技巧。透過議價可以促成交易並留住顧客，文法與語意都符合。\n❌ (A) playing with customers 意為「和顧客玩、戲弄顧客」，無助於提升銷售與忠誠度。\n❌ (B) cheating 意為「欺騙」，欺騙顧客會破壞信任，與追求顧客忠誠度矛盾。\n❌ (D) persuading 意為「說服」，是及物動詞，應直接接受詞 persuading customers，不用 with 引出被說服的人。\n📚 出處：英語詞彙與搭配：動詞與介系詞搭配 bargain with；商業銷售用語"
   },
   {
    "n": 71,

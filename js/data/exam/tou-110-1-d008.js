@@ -992,7 +992,8 @@ window.APP_EXAM_PAPERS['tou-110-1-d008'] = {
     "No pagas por ver la tele.",
     "¿Por qué no apagas el televisor?"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) A 說「我想看電影，而且不要被廣告打斷」，B 回答「那你就得訂閱付費頻道」。付費頻道通常不插播廣告，直接回應需求；「abonarse a」意為訂閱。\n❌ (A) 「可是電視很大」，電視尺寸與廣告中斷無關。\n❌ (C) 「你看電視不用付錢」，沒有提出避免廣告的辦法，無法回應 A 的願望。\n❌ (D) 「你為什麼不關掉電視？」，關掉電視就看不到電影，與 A 想看電影的目的矛盾。\n📚 出處：西班牙語情境對話：提出建議（Entonces tendrás que＋原形動詞）與 abonarse a 的用法"
   },
   {
    "n": 71,

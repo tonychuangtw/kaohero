@@ -992,7 +992,8 @@ window.APP_EXAM_PAPERS['tou-110-1-d015'] = {
     "yang",
     "untuk"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) 「memutuskan untuk＋動詞」是固定用法，意為「決定要做……」。全句：由於疫情日益嚴重，一些地區決定延後實施實體上課。\n❌ (A) sebab 意為「因為」，用來引出原因；本句原因已由後面的 karena 引出，且「延後」是決定的內容而非原因。\n❌ (B) dan 意為「和」，連接對等成分；填入後 memutuskan 會缺少決定的內容，語意不通。\n❌ (C) yang 是關係詞，用來引導修飾名詞的子句，前面應為名詞，不能直接接在動詞 memutuskan 後引出決定的動作。\n📚 出處：印尼語語法：連接詞 untuk 的用法（memutuskan untuk＋動詞）"
   },
   {
    "n": 71,

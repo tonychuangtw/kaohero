@@ -992,7 +992,8 @@ window.APP_EXAM_PAPERS['tou-110-1-l007'] = {
     "danach",
     "nächster"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 「am folgenden Tag」意為「隔天、次日」。am（an dem）接第三格，Tag 為陽性名詞，定冠詞後的形容詞要用弱變化字尾 -en，故為 folgenden。全句：飛往臺北的班機延期，您隔天終於可以飛回家。\n❌ (A) nächste 字尾錯誤，陽性第三格在 am 之後應為 nächsten。\n❌ (C) danach 是副詞「在那之後」，不能放在 am 與名詞 Tag 之間當修飾語。\n❌ (D) nächster 是無冠詞時的陽性第一格強變化字尾，與 am 所要求的第三格弱變化不符。\n📚 出處：德語語法：形容詞字尾變化（Adjektivdeklination）定冠詞後的陽性第三格；時間介系詞 am"
   },
   {
    "n": 71,

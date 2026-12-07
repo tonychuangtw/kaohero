@@ -992,7 +992,8 @@ window.APP_EXAM_PAPERS['tou-110-1-d019'] = {
     "-yerek / -mayı",
     "-yip / -mak"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 「söyleyecekken」由未來式 -yecek 加 -ken 構成，表示「正要說的時候」；「susmak zorunda kalmak」是固定句型「不得不沉默」，zorunda 前用動詞原形 -mak。全句：我正要把祕密告訴他時媽媽來了，所以我不得不閉嘴。\n❌ (A) -mişken 表示「既然已經……」，與祕密還沒說出口的語意不合；zorunda 前也不能用向格動名詞 -maya。\n❌ (C) -yerek 表示「以……方式、一邊……」，前後主詞應一致，此處主詞是我與媽媽，不合；zorunda 前也不能用賓格 -mayı。\n❌ (D) 第二格 -mak 雖正確，但 -yip 表示同一主詞的連續動作「……然後」，不能連接「我說」與「媽媽來」，也沒有「正要」之意。\n📚 出處：土耳其語語法：副動詞 -(y)ecekken 與「-mak zorunda kalmak」（不得不）句型"
   },
   {
    "n": 71,

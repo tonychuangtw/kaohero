@@ -992,7 +992,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d014'] = {
     "Tân Trúc là thành phố lâu đời nhất ở vùng Tây Bắc Đài Loan.",
     "Tân Trúc là Đài Loan vùng Tây Bắc thành phố lâu đời nhất."
    ],
-   "a": 2
+   "a": 2,
+   "exp": "✅ (C) 越南語的修飾語放在名詞後，最高級為「形容詞＋nhất」，所以「最古老的城市」是「thành phố lâu đời nhất」，地點「ở vùng Tây Bắc Đài Loan」放在其後。全句：新竹是臺灣西北部最古老的城市。\n❌ (A) 「lâu đời」與「nhất」被拆開，且 nhất 直接接在名詞 thành phố 之後，語序錯誤。\n❌ (B) 「nhất lâu đời」順序顛倒，nhất 應放在形容詞之後，即「lâu đời nhất」。\n❌ (D) 照中文語序把「Đài Loan vùng Tây Bắc」放在名詞前，又缺少介詞 ở，不符合越南語修飾語後置的規則。\n📚 出處：越南語語法：最高級「形容詞＋nhất」與名詞修飾語後置的語序"
   },
   {
    "n": 71,

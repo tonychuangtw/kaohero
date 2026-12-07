@@ -41,7 +41,8 @@ window.APP_EXAM_PAPERS['tou-109-1-l008'] = {
     "segunda"
    ],
    "a": 3,
-   "fig": "img/q/109040_505_0405_2.webp"
+   "fig": "img/q/109040_505_0405_2.webp",
+   "exp": "✅ (D) calle（街道）是陰性單數名詞，前面又有陰性冠詞 la，序數詞須用陰性單數形 segunda。全句：請直走，到第二條街右轉。\n❌ (A) segundo 是「第二」的陽性形，與陰性名詞 calle 的性不一致。\n❌ (B) tercero 是「第三」的陽性形，修飾 calle 應改為 tercera。\n❌ (C) X 表示不填任何字；少了序數詞就沒有說明是第幾條街，指路的訊息不完整。\n📚 出處：西班牙語語法：序數詞（numerales ordinales）與名詞的性數一致；問路用語"
   },
   {
    "n": 3,
