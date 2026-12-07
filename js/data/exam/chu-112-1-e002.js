@@ -676,7 +676,8 @@ window.APP_EXAM_PAPERS['chu-112-1-e002'] = {
     "signed"
    ],
    "a": 3,
-   "psg": "If you plan to travel from one country to another, you need to have a passport. A passport identifies you 46 a citizen of a country and allows you to travel to foreign countries. In the late eighteenth century, a passport for an American was usually a letter 47 by the President of the United States. The person whose name was on the passport 48 with words. Here is an example from the early 1800’s: “Hair-black, curly; eyes-brown; nose- 49 ; forehead-wrinkled; mouth-thin with big teeth; chin-pointed.” Today you must have a photograph on your passport. Sometimes those photos are not very good. 50 , there is a joke about passport photos. That is, if you really look like the picture on your passport, you certainly need a vacation!"
+   "psg": "If you plan to travel from one country to another, you need to have a passport. A passport identifies you 46 a citizen of a country and allows you to travel to foreign countries. In the late eighteenth century, a passport for an American was usually a letter 47 by the President of the United States. The person whose name was on the passport 48 with words. Here is an example from the early 1800’s: “Hair-black, curly; eyes-brown; nose- 49 ; forehead-wrinkled; mouth-thin with big teeth; chin-pointed.” Today you must have a photograph on your passport. Sometimes those photos are not very good. 50 , there is a joke about passport photos. That is, if you really look like the picture on your passport, you certainly need a vacation!",
+   "exp": "✅ (D) 「signed」意為「簽署」。句意是「十八世紀末，美國人的護照通常是一封由總統簽署的信函」，「signed by the President」為過去分詞片語，修飾前面的「letter」。\n❌ (A) 「reduced」意為「減少、縮減」，信函由總統「縮減」不合語意。\n❌ (B) 「denied」意為「否認、拒絕」，被總統否認的信函不可能作為有效的旅行證件。\n❌ (C) 「knocked」意為「敲、撞擊」，與信函、證件的語境無關。\n📚 出處：英文克漏字，動詞字彙辨析與過去分詞片語作後位修飾"
   },
   {
    "n": 48,

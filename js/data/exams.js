@@ -12498,7 +12498,7 @@ window.APP_EXAMS = [
   "subjName": "牙醫學（一）",
   "label": "102 年第一次　牙醫學（一）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -49360,7 +49360,7 @@ window.APP_EXAMS = [
   "subjName": "基本電學大意",
   "label": "115 年　初等考試　基本電學大意",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -49416,7 +49416,7 @@ window.APP_EXAMS = [
   "subjName": "公民與英文（一般行政組）",
   "label": "114 年　初等考試　公民與英文（一般行政組）",
   "n": 50,
-  "exp": 48,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -49696,7 +49696,7 @@ window.APP_EXAMS = [
   "subjName": "運輸學大意",
   "label": "114 年　初等考試　運輸學大意",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -50130,7 +50130,7 @@ window.APP_EXAMS = [
   "subjName": "基本電學大意",
   "label": "113 年　初等考試　基本電學大意",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -50158,7 +50158,7 @@ window.APP_EXAMS = [
   "subjName": "公民與英文（一般行政組）",
   "label": "112 年　初等考試　公民與英文（一般行政組）",
   "n": 50,
-  "exp": 47,
+  "exp": 48,
   "mins": 60
  },
  {
@@ -50284,7 +50284,7 @@ window.APP_EXAMS = [
   "subjName": "財政學大意",
   "label": "112 年　初等考試　財政學大意",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -50298,7 +50298,7 @@ window.APP_EXAMS = [
   "subjName": "統計學大意",
   "label": "112 年　初等考試　統計學大意",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -50312,7 +50312,7 @@ window.APP_EXAMS = [
   "subjName": "資料處理大意",
   "label": "112 年　初等考試　資料處理大意",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -50438,7 +50438,7 @@ window.APP_EXAMS = [
   "subjName": "電子學大意",
   "label": "112 年　初等考試　電子學大意",
   "n": 40,
-  "exp": 36,
+  "exp": 39,
   "mins": 60
  },
  {
@@ -50452,7 +50452,7 @@ window.APP_EXAMS = [
   "subjName": "基本電學大意",
   "label": "112 年　初等考試　基本電學大意",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -50788,7 +50788,7 @@ window.APP_EXAMS = [
   "subjName": "電子學大意",
   "label": "111 年　初等考試　電子學大意",
   "n": 40,
-  "exp": 37,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -50802,7 +50802,7 @@ window.APP_EXAMS = [
   "subjName": "基本電學大意",
   "label": "111 年　初等考試　基本電學大意",
   "n": 40,
-  "exp": 38,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -50998,7 +50998,7 @@ window.APP_EXAMS = [
   "subjName": "資料處理大意",
   "label": "110 年　初等考試　資料處理大意",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -51152,7 +51152,7 @@ window.APP_EXAMS = [
   "subjName": "電子學大意",
   "label": "110 年　初等考試　電子學大意",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -51530,7 +51530,7 @@ window.APP_EXAMS = [
   "subjName": "電子學大意",
   "label": "109 年　初等考試　電子學大意",
   "n": 40,
-  "exp": 38,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -51544,7 +51544,7 @@ window.APP_EXAMS = [
   "subjName": "基本電學大意",
   "label": "109 年　初等考試　基本電學大意",
   "n": 40,
-  "exp": 38,
+  "exp": 39,
   "mins": 60
  },
  {
@@ -51908,7 +51908,7 @@ window.APP_EXAMS = [
   "subjName": "電子學大意",
   "label": "108 年　初等考試　電子學大意",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -51922,7 +51922,7 @@ window.APP_EXAMS = [
   "subjName": "基本電學大意",
   "label": "108 年　初等考試　基本電學大意",
   "n": 40,
-  "exp": 38,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -52286,7 +52286,7 @@ window.APP_EXAMS = [
   "subjName": "電子學大意",
   "label": "107 年　初等考試　電子學大意",
   "n": 40,
-  "exp": 38,
+  "exp": 39,
   "mins": 60
  },
  {
@@ -52300,7 +52300,7 @@ window.APP_EXAMS = [
   "subjName": "基本電學大意",
   "label": "107 年　初等考試　基本電學大意",
   "n": 40,
-  "exp": 37,
+  "exp": 38,
   "mins": 60
  },
  {
