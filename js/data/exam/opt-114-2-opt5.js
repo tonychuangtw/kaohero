@@ -55,7 +55,8 @@ window.APP_EXAM_PAPERS['opt-114-2-opt5'] = {
     "關於放大鏡的放大倍率，「相對倍率」的定義是將由放大鏡所看到的影像，與放置在一公尺遠的物體大小做比較"
    ],
    "a": 3,
-   "fig": "img/q/114100_109_0905_3.webp"
+   "fig": "img/q/114100_109_0905_3.webp",
+   "exp": "✅ (D) 比較距離應為 25 公分。相對倍率是透過放大鏡看物體時的視角，除以在 25 公分處直接看同一物體時的視角。題目誤用了 1 公尺。\n❌ (A) Kestenbaum 法則以遠距小數視力的倒數估算近用加光。視力 20/100＝0.2，估算值為 1÷0.2＝+5.00 D。\n❌ (B) 剛能辨認的最小字體是閱讀閾值。將字體放大至閾值的 2～5 倍，可保留足夠的辨識餘裕，使連續閱讀更流暢。\n❌ (C) 以 +8.00 D 鏡片為例，依 D/4 得 2 倍，依 D/4＋1 得 3 倍。同一鏡片可有兩種倍率標示，採用屈光度可避免混淆。\n📚 出處：美國眼科醫學會《Clinical Optics and Vision Rehabilitation》[第 10 章〈Vision Rehabilitation〉](https://www.aao.org/Assets/a1241954-527c-4176-afee-1f86e2b80b70/638108616979970000/bcsc2023-section3-chp10-visionrehabilitation-pdf#page=14)。"
   },
   {
    "n": 4,
