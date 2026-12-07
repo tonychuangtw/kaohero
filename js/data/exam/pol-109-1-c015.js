@@ -488,7 +488,8 @@ window.APP_EXAM_PAPERS['pol-109-1-c015'] = {
     "drift",
     "leeway"
    ],
-   "a": 2
+   "a": 2,
+   "note": "⚠ 官方公布答案是 (C)。航海英文談到設定航向時，通常要修正潮流（tidal stream）與風壓差（leeway），選項 D 較符合一般用法，與官方答案有出入。\n準備時把 leeway（風壓差）、set（流向）、drift（流速）等字的意思分清楚。"
   },
   {
    "n": 35,

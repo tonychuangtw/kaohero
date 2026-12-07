@@ -38552,7 +38552,7 @@ window.APP_EXAMS = [
   "subjName": "民法概要",
   "label": "114 年　四等　民法概要",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -41814,7 +41814,7 @@ window.APP_EXAMS = [
   "subjName": "土地法大意",
   "label": "110 年　五等　土地法大意",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -43088,7 +43088,7 @@ window.APP_EXAMS = [
   "subjName": "行政法概要",
   "label": "108 年　四等　行政法概要",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -51278,7 +51278,7 @@ window.APP_EXAMS = [
   "subjName": "教育法規大意",
   "label": "109 年　初等考試　教育法規大意",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -69786,7 +69786,7 @@ window.APP_EXAMS = [
   "subjName": "導遊實務（二）（華語組）",
   "label": "103 年　導遊人員　導遊實務（二）（華語組）",
   "n": 80,
-  "exp": 77,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -71676,7 +71676,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作直接服務",
   "label": "107 年第一次　社會工作直接服務",
   "n": 40,
-  "exp": 37,
+  "exp": 38,
   "mins": 120
  },
  {
@@ -72852,7 +72852,7 @@ window.APP_EXAMS = [
   "subjName": "不動產估價概要",
   "label": "113 年　不動產經紀人　不動產估價概要",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -73356,7 +73356,7 @@ window.APP_EXAMS = [
   "subjName": "不動產經紀相關法規概要",
   "label": "105 年　不動產經紀人　不動產經紀相關法規概要",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 120
  },
  {
@@ -73608,7 +73608,7 @@ window.APP_EXAMS = [
   "subjName": "記帳相關法規概要",
   "label": "114 年　記帳士　記帳相關法規概要",
   "n": 50,
-  "exp": 45,
+  "exp": 46,
   "mins": 60
  },
  {
@@ -74014,7 +74014,7 @@ window.APP_EXAMS = [
   "subjName": "稅務相關法規概要",
   "label": "105 年　記帳士　稅務相關法規概要",
   "n": 50,
-  "exp": 43,
+  "exp": 44,
   "mins": 60
  },
  {
@@ -74252,7 +74252,7 @@ window.APP_EXAMS = [
   "subjName": "消防法規概要",
   "label": "114 年　消防設備士　消防法規概要",
   "n": 40,
-  "exp": 37,
+  "exp": 38,
   "mins": 120
  },
  {

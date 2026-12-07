@@ -722,7 +722,8 @@ window.APP_EXAM_PAPERS['pol-112-1-c015'] = {
     "Disorganized"
    ],
    "psg": "The arrival and check-in process for your cruise can seem overwhelming and chaotic, but it's generally organized. Your cruise line will send you information about when to arrive at the port, giving a several-hour “window,” typically from late morning to mid-afternoon. You can show up at any time during that window. Generally speaking, the busiest time for boarding is between noon (when most cruise lines' regular check-in begins) and 2 p.m., so we recommend arriving just before or after that window. Bear in mind: If you arrive too early, you might have to wait around, especially if the passengers from the previous cruise are still disembarking. You also shouldn't cut it too close, understanding that if you arrive after check-in has ended, even by just a few minutes, you likely will not be allowed to board.\nWhen you arrive at the cruise terminal, the first thing to do is locate your boarding documents (either mailed to you or printed out at home) and your identification (passport or driver's license and birth certificate), and keep them handy. Upon entering the terminal, you'll need to show your cruise documents and go through a security line. You will need to pass through an x-ray machine and have your carry-ons scanned, but the process is not as rigorous as at the airport. (You likely won't need to remove your shoes, for example.) Then you'll enter a large open space with roped-off lines and check-in stations. Cruise line staff will be on hand to direct you to the correct line; suite passengers and high- status past-passengers will typically go into a shorter line or separate waiting area, while regular passengers join a main line.",
-   "a": 2
+   "a": 2,
+   "note": "⚠ 官方公布答案是 (C)。文章首句說市場看似混亂，但「it's generally organized」，作者的看法較接近選項 A 的 Orderly，與官方答案有出入。\n問作者看法時，特別留意 but、however 後面的句子，那裡通常才是作者的立場。"
   }
  ]
 };
