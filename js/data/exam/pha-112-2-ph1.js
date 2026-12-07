@@ -1025,7 +1025,7 @@ window.APP_EXAM_PAPERS['pha-112-2-ph1'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "H+/K+-ATPase質子泵抑制劑（基本結構如下圖），何者之R 為CH ？4 3",
+   "q": "H⁺/K⁺-ATPase質子泵抑制劑（基本結構如下圖），何者之R₄為CH₃？",
    "o": [
     "lansoprazole",
     "omeprazole",

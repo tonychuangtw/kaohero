@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph2'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "利用氯離子選擇性電極進行量測，電極置入0.1 M NaCl溶液時得電壓+56.0 mV，置入0.1 M NaI溶液時得電壓-16.8 mV，則此一選擇性電極的選擇係數（selectivity coefficient）為何？〔〕",
+   "q": "利用氯離子選擇性電極進行量測，電極置入0.1 M NaCl溶液時得電壓+56.0 mV，置入0.1 M NaI溶液時得電壓-16.8 mV，則此一選擇性電極的選擇係數（selectivity coefficient）為何？〔k(I/Cl) = 10^((E₂−E₁)/59.2)〕",
    "o": [
     "59.2",
     "3.3",

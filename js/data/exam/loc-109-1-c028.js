@@ -501,7 +501,7 @@ window.APP_EXAM_PAPERS['loc-109-1-c028'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "以直角座標（Rectangular form）表示，求 + 10◊30° + j 5 約為何？−3 + j 4",
+   "q": "以直角座標（Rectangular form）表示，求 (10 + j5 + 3∠40°)/(−3 + j4) + 10∠30° + j5 約為何？",
    "o": [
     "6.08＋j 11.17",
     "8.29＋j 11.17",

@@ -521,12 +521,12 @@ window.APP_EXAM_PAPERS['loc-107-1-c018'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "一離散型隨機變數（discrete random variable）X其機率函數（probability function）為k2 -8k+8, x=10k, x=20( )f x = 2, x=300, 其他下列敘述何者正確？2k+1",
+   "q": "一離散型隨機變數（discrete random variable）X 其機率函數（probability function）為\nf(x) = (k² − 8k + 8)/4，x = 10\nf(x) = k/2，x = 20\nf(x) = 1/4，x = 30\nf(x) = 0，其他\n下列敘述何者正確？",
    "o": [
     "k=5 或 1",
-    "P(20≤X<30)=",
+    "P(20 ≤ X < 30) = (2k+1)/4",
     "X 的期望值一定是大於 10 且小於 30",
-    "P -10<X<10 >0"
+    "P(−10 < X < 10) > 0"
    ],
    "a": 2,
    "fig": "img/q/107190_507_1809_36.webp"

@@ -339,7 +339,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raic016'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "增強型 MOSFET 的 VT =2 V，K= μCox W =1 mA/V2，VGS =4 V，VDS =1 V，則汲極電流 ID 為何？2 L",
+   "q": "增強型 MOSFET 的 VT = 2 V，K = (1/2)μCox(W/L) = 1 mA/V²，VGS = 4 V，VDS = 1 V，則汲極電流 ID 為何？",
    "o": [
     "3 mA",
     "6 mA",

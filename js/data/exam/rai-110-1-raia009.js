@@ -144,12 +144,12 @@ window.APP_EXAM_PAPERS['rai-110-1-raia009'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "李卡地方程式(Riccati equation) = y + y − 可利用下列何種公式轉換為以 u 為未知數的線dx 3x x x性微分方程式？1 1 1 1",
+   "q": "李卡地方程式（Riccati equation）dy/dx = (1/(3x))y² + (1/x)y − 6/x 可利用下列何種公式轉換為以 u 為未知數的線性微分方程式？",
    "o": [
-    "y = −3 +",
-    "y = 3+",
-    "y = −5 +",
-    "y = 5+u u u u"
+    "y = −3 + 1/u",
+    "y = 3 + 1/u",
+    "y = −5 + 1/u",
+    "y = 5 + 1/u"
    ],
    "a": 1,
    "fig": "img/q/110070_703_2111_9.webp",
@@ -159,12 +159,12 @@ window.APP_EXAM_PAPERS['rai-110-1-raia009'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "一 微 分 方 程 式 y′′ − 2 y′ = 6e − 4e 的 起 始 條 件 分 別 為 y ( 0 ) = −1 及 y′ ( 0 ) = 6 ， 其 解 為2x −2 xy ( x ) = ae2 x + bxe2 x + ce−2 x + d ，試問下列何者不正確？1 3",
+   "q": "一微分方程式 y″ − 2y′ = 6e^(2x) − 4e^(−2x) 的起始條件分別為 y(0) = −1 及 y′(0) = 6，其解為 y(x) = ae^(2x) + bxe^(2x) + ce^(−2x) + d，試問下列何者不正確？",
    "o": [
     "a = −1",
     "b = 3",
-    "c = −",
-    "d = −2 2"
+    "c = −1/2",
+    "d = −3/2"
    ],
    "a": 0,
    "fig": "img/q/110070_703_2111_10.webp",
@@ -235,12 +235,12 @@ window.APP_EXAM_PAPERS['rai-110-1-raia009'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "給定一複變函數(complex function) f ( z ) = ，則此函數在 z = 0 的殘餘數(residue)為何？sin ( z )",
+   "q": "給定一複變函數（complex function）f(z) = (z + i)/sin(z)，則此函數在 z = 0 的殘餘數（residue）為何？",
    "o": [
     "0",
     "1",
     "−i",
-    "isin ( z )"
+    "i"
    ],
    "a": 3,
    "fig": "img/q/110070_703_2111_15.webp",

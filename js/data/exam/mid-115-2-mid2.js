@@ -215,12 +215,12 @@ window.APP_EXAM_PAPERS['mid-115-2-mid2'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "關於成人給藥途徑之處置，下列何者最適當？®",
+   "q": "關於成人給藥途徑之處置，下列何者最適當？",
    "o": [
-    "bisacodyl（Dulcolax ）10 mg p.r. supp St.，採左側臥，塞入肛門內 1 吋®",
-    "ofloxacin（Earflo ）3 mg/mL 1 gtt AD QID，採左側臥，耳廓向下向後拉®",
-    "Gentamicin 3 mg/mL 1gtt OU QD，採平躺姿，滴於雙眼上穹窿處®",
-    "nystatin（Statin ）V.T. 0.1 MU/vag supp HS，採屈膝仰臥，塞入陰道內 1 吋2 ®"
+    "bisacodyl（Dulcolax®）10 mg p.r. supp St.，採左側臥，塞入肛門內 1 吋",
+    "ofloxacin（Earflo®）3 mg/mL 1 gtt AD QID，採左側臥，耳廓向下向後拉",
+    "Gentamicin® 3 mg/mL 1gtt OU QD，採平躺姿，滴於雙眼上穹窿處",
+    "nystatin（Statin®）V.T. 0.1 MU/vag supp HS，採屈膝仰臥，塞入陰道內 1 吋"
    ],
    "a": 3,
    "fig": "img/q/115090_310_1101_15.webp"

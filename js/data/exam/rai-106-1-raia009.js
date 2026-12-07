@@ -206,12 +206,12 @@ window.APP_EXAM_PAPERS['rai-106-1-raia009'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "函數 f (t)之拉氏轉換（Laplace transform）為 L{ f (t )} = ，試求 f (0)之值？s 3 + 4s 2 − s − 4",
+   "q": "函數 f(t) 之拉氏轉換（Laplace transform）為 L{f(t)} = (3s² − s + 8)/(s³ + 4s² − s − 4)，試求 f(0) 之值？",
    "o": [
     "0",
     "1",
     "2",
-    "3s"
+    "3"
    ],
    "a": 3,
    "fig": "img/q/106070_705_2103_14.webp",

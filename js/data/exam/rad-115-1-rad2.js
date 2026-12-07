@@ -690,12 +690,12 @@ window.APP_EXAM_PAPERS['rad-115-1-rad2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "源器官（source organ）含一放射性核種，該核種每次衰變僅發射 1 MeV 的光子，將造成 20 g 的靶器官（target organ）0.25 MeV 的能量沉積，則其比有效能量 SEE(T←S)為何？-2",
+   "q": "源器官（source organ）含一放射性核種，該核種每次衰變僅發射 1 MeV 的光子，將造成 20 g 的靶器官（target organ）0.25 MeV 的能量沉積，則其比有效能量 SEE(T←S)為何？",
    "o": [
-    "1.25×10 MeV/g-3",
-    "1.25×10⁻⁵ MeV/g4",
-    "1.25×10 MeV/g-5",
-    "1.25×10 MeV/g"
+    "1.25×10⁻² MeV/g",
+    "1.25×10⁻³ MeV/g",
+    "1.25×10⁻⁴ MeV/g",
+    "1.25×10⁻⁵ MeV/g"
    ],
    "a": 0,
    "fig": "img/q/115020_309_0601_48.webp",

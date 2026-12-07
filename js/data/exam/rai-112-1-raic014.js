@@ -164,7 +164,7 @@ window.APP_EXAM_PAPERS['rai-112-1-raic014'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "將左圖所示電路，化為右圖之戴維寧（Thevenin）等效電路，試求 之值為何？ReqVoc",
+   "q": "將左圖所示電路，化為右圖之戴維寧（Thevenin）等效電路，試求 Voc 之值為何？",
    "o": [
     "8V",
     "10 V",

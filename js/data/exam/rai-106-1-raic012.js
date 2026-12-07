@@ -147,7 +147,7 @@ window.APP_EXAM_PAPERS['rai-106-1-raic012'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "如下圖 所示之彈簧系統，K 1 ＝ 20 N/mm，K 2 ＝10 N/mm，K 3 ＝10 N/mm ，則組合後總彈簧常數 為多少 N/mm？K1MK2 K3",
+   "q": "如下圖所示之彈簧系統，K₁＝20 N/mm，K₂＝10 N/mm，K₃＝10 N/mm，則組合後總彈簧常數為多少 N/mm？",
    "o": [
     "10",
     "20",

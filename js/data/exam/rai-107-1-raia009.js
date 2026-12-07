@@ -81,7 +81,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raia009'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "假設矩陣 A = ⎢ ⎥ ，且 A 的特徵值（eigenvalues） λ1 = 1 、 λ2 = 5 ，其對應的特徵向量（eigenvectors）⎣c d ⎦⎡− 1⎤ ⎡3⎤分別為 ⎢ ⎥ 、 ⎢ ⎥ ，則 a + b + c + d =？⎣ 1 ⎦ ⎣1 ⎦",
+   "q": "假設矩陣 A = [[a, b], [c, d]]（逐列表示），且 A 的特徵值（eigenvalues）λ₁ = 1、λ₂ = 5，其對應的特徵向量（eigenvectors）分別為 [−1, 1]ᵀ、[3, 1]ᵀ，則 a + b + c + d = ？",
    "o": [
     "6",
     "10",
