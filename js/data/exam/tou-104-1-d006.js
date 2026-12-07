@@ -796,7 +796,8 @@ window.APP_EXAM_PAPERS['tou-104-1-d006'] = {
     "La télévision",
     "Le robinet"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 句意為「停電了」。「courant」（電流）是陽性單數名詞，與陽性單數的過去分詞「coupé」一致，「Le courant est coupé」也是固定的常用說法。\n❌ (A) 「électricité」是陰性名詞，雖然意思相通，但過去分詞須加 e，寫成「L'électricité est coupée」。\n❌ (C) 「télévision」是陰性名詞，不能配陽性的「coupé」；電視關掉通常說「éteinte」。\n❌ (D) 「robinet」（水龍頭）雖是陽性，但水龍頭關上要用「fermé」，被切斷的是水（「l'eau est coupée」），不是水龍頭。\n📚 出處：法語文法「être＋過去分詞的陰陽性與單複數一致」"
   },
   {
    "n": 57,

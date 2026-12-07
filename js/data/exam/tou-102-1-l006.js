@@ -1009,7 +1009,8 @@ window.APP_EXAM_PAPERS['tou-102-1-l006'] = {
     "japonais"
    ],
    "a": 2,
-   "psg": "Adopter un enfant a toujours été le rêve le plus cher de Valérie, qui a fini par vaincre les réticences de Julien, son mari. Le hasard dépose à leur porte un petit garçon de trois ans et demi, abandonné par sa famille chinoise.\nAdoptable? Pas adoptable? Après un an de péripéties, de difficultés et d’angoisses, Valérie, grâce à sa ténacité, trouvera la meilleure solution pour Benjamin.\nCe récit émouvant est une double et belle histoire d’amour : celui d’une jeune femme pour un petit garçon perdu, et celui d’un couple au grand coeur pour l’enfant qui lui tombe du ciel et qui devient aussi le sien.\nCe livre vrai, qui ne nous cache rien des problèmes et des joies de l’adoption, est un bouleversant message d’espoir."
+   "psg": "Adopter un enfant a toujours été le rêve le plus cher de Valérie, qui a fini par vaincre les réticences de Julien, son mari. Le hasard dépose à leur porte un petit garçon de trois ans et demi, abandonné par sa famille chinoise.\nAdoptable? Pas adoptable? Après un an de péripéties, de difficultés et d’angoisses, Valérie, grâce à sa ténacité, trouvera la meilleure solution pour Benjamin.\nCe récit émouvant est une double et belle histoire d’amour : celui d’une jeune femme pour un petit garçon perdu, et celui d’un couple au grand coeur pour l’enfant qui lui tombe du ciel et qui devient aussi le sien.\nCe livre vrai, qui ne nous cache rien des problèmes et des joies de l’adoption, est un bouleversant message d’espoir.",
+   "exp": "✅ (C) 文中說小男孩「abandonné par sa famille chinoise」（被他的華人家庭遺棄），所以他是華裔。「origine」是陰性名詞，「d'origine」後的形容詞須用陰性「chinoise」，與男孩的性別無關。\n❌ (A) 「Coréenne」雖是陰性形式，但意思是韓國的，與文章內容不符。\n❌ (B) 「Chinois」意思接近，但為陽性形式，不能修飾陰性名詞「origine」；形容詞也不應大寫。\n❌ (D) 「japonais」意思是日本的，與文意不符，而且是陽性形式，文法也不對。\n📚 出處：法語文法「être d'origine＋陰性國籍形容詞」"
   },
   {
    "n": 72,
@@ -1023,7 +1024,8 @@ window.APP_EXAM_PAPERS['tou-102-1-l006'] = {
     "odieux"
    ],
    "a": 1,
-   "psg": "Adopter un enfant a toujours été le rêve le plus cher de Valérie, qui a fini par vaincre les réticences de Julien, son mari. Le hasard dépose à leur porte un petit garçon de trois ans et demi, abandonné par sa famille chinoise.\nAdoptable? Pas adoptable? Après un an de péripéties, de difficultés et d’angoisses, Valérie, grâce à sa ténacité, trouvera la meilleure solution pour Benjamin.\nCe récit émouvant est une double et belle histoire d’amour : celui d’une jeune femme pour un petit garçon perdu, et celui d’un couple au grand coeur pour l’enfant qui lui tombe du ciel et qui devient aussi le sien.\nCe livre vrai, qui ne nous cache rien des problèmes et des joies de l’adoption, est un bouleversant message d’espoir."
+   "psg": "Adopter un enfant a toujours été le rêve le plus cher de Valérie, qui a fini par vaincre les réticences de Julien, son mari. Le hasard dépose à leur porte un petit garçon de trois ans et demi, abandonné par sa famille chinoise.\nAdoptable? Pas adoptable? Après un an de péripéties, de difficultés et d’angoisses, Valérie, grâce à sa ténacité, trouvera la meilleure solution pour Benjamin.\nCe récit émouvant est une double et belle histoire d’amour : celui d’une jeune femme pour un petit garçon perdu, et celui d’un couple au grand coeur pour l’enfant qui lui tombe du ciel et qui devient aussi le sien.\nCe livre vrai, qui ne nous cache rien des problèmes et des joies de l’adoption, est un bouleversant message d’espoir.",
+   "exp": "✅ (B) 文中「le rêve le plus cher de Valérie」指領養孩子是 Valérie 最珍視的夢想。「cher」在此表示心中珍貴、重視的，與「précieux」（珍貴的）同義。\n❌ (A) 「coûteux」是花費昂貴的，這是「cher」形容物品價格時的意思，不適合用來形容夢想。\n❌ (C) 「détestable」是令人厭惡的，與「最珍視的夢想」意思相反。\n❌ (D) 「odieux」是可憎的、令人反感的，同樣是負面詞，不符文意。\n📚 出處：法語詞彙「多義形容詞 cher：昂貴的／珍愛的」"
   },
   {
    "n": 73,

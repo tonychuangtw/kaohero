@@ -22018,7 +22018,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療基礎學",
   "label": "115 年第一次　物理治療基礎學",
   "n": 80,
-  "exp": 77,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -22046,7 +22046,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "115 年第一次　物理治療技術學",
   "n": 80,
-  "exp": 78,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -22074,7 +22074,7 @@ window.APP_EXAMS = [
   "subjName": "骨科疾病物理治療學",
   "label": "115 年第一次　骨科疾病物理治療學",
   "n": 80,
-  "exp": 74,
+  "exp": 76,
   "mins": 60
  },
  {
@@ -22130,7 +22130,7 @@ window.APP_EXAMS = [
   "subjName": "物理治療技術學",
   "label": "115 年第二次　物理治療技術學",
   "n": 80,
-  "exp": 78,
+  "exp": 80,
   "mins": 60
  },
  {
@@ -22144,7 +22144,7 @@ window.APP_EXAMS = [
   "subjName": "神經疾病物理治療學",
   "label": "115 年第二次　神經疾病物理治療學",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -22158,7 +22158,7 @@ window.APP_EXAMS = [
   "subjName": "骨科疾病物理治療學",
   "label": "115 年第二次　骨科疾病物理治療學",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -67714,7 +67714,7 @@ window.APP_EXAMS = [
   "subjName": "觀光資源概要（外語組）",
   "label": "109 年　領隊人員　觀光資源概要（外語組）",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -67980,7 +67980,7 @@ window.APP_EXAMS = [
   "subjName": "外國語（越南語）",
   "label": "108 年　導遊人員　外國語（越南語）",
   "n": 80,
-  "exp": 78,
+  "exp": 79,
   "mins": 80
  },
  {
@@ -69282,7 +69282,7 @@ window.APP_EXAMS = [
   "subjName": "外國語（法語）",
   "label": "104 年　導遊人員　外國語（法語）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 80
  },
  {
@@ -69660,7 +69660,7 @@ window.APP_EXAMS = [
   "subjName": "外國語（德語）",
   "label": "103 年　導遊人員　外國語（德語）",
   "n": 80,
-  "exp": 79,
+  "exp": 80,
   "mins": 80
  },
  {
@@ -69954,7 +69954,7 @@ window.APP_EXAMS = [
   "subjName": "導遊實務（二）（外語組）",
   "label": "102 年　導遊人員　導遊實務（二）（外語組）",
   "n": 80,
-  "exp": 77,
+  "exp": 79,
   "mins": 60
  },
  {
@@ -70234,7 +70234,7 @@ window.APP_EXAMS = [
   "subjName": "外國語（法語）",
   "label": "102 年　領隊人員　外國語（法語）",
   "n": 80,
-  "exp": 77,
+  "exp": 79,
   "mins": 80
  },
  {
@@ -70276,7 +70276,7 @@ window.APP_EXAMS = [
   "subjName": "領隊實務（二）（華語組）",
   "label": "102 年　領隊人員　領隊實務（二）（華語組）",
   "n": 80,
-  "exp": 77,
+  "exp": 78,
   "mins": 60
  },
  {
@@ -70570,7 +70570,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作直接服務",
   "label": "114 年第二次　社會工作直接服務",
   "n": 40,
-  "exp": 38,
+  "exp": 39,
   "mins": 120
  },
  {
@@ -71060,7 +71060,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作管理",
   "label": "111 年第二次　社會工作管理",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 120
  },
  {
@@ -71312,7 +71312,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作管理",
   "label": "109 年第一次　社會工作管理",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 120
  },
  {
@@ -72362,7 +72362,7 @@ window.APP_EXAMS = [
   "subjName": "社會工作直接服務",
   "label": "104 年第二次　社會工作直接服務",
   "n": 40,
-  "exp": 38,
+  "exp": 39,
   "mins": 120
  },
  {
