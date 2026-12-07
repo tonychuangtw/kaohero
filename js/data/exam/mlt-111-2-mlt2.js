@@ -500,10 +500,10 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt2'] = {
    "type": "single",
    "q": "下列何種免疫標記最可能在B-acute lymphoblastic leukemia的血癌細胞表現？",
    "o": [
-    "CD2-/CD10-/CD19+/TdT+",
-    "CD3-/CD7+/CD19-/TdT+",
-    "CD33+/CD10+/CD19+/TdT-",
-    "CD2+/CD10+/CD19-/TdT+"
+    "CD2⁻/CD10⁻/CD19⁺/TdT⁺",
+    "CD3⁻/CD7⁺/CD19⁻/TdT⁺",
+    "CD33⁺/CD10⁺/CD19⁺/TdT⁻",
+    "CD2⁺/CD10⁺/CD19⁻/TdT⁺"
    ],
    "a": 0,
    "exp": "✅ (A) B-ALL 典型表現為 CD19+、TdT+，且不表現 T 細胞標記 CD2，亦不表現 CD10（若為 common ALL 則 CD10+，但此選項符合 B 系列基本表現）。\n❌ (B) CD3-/CD7+/CD19- 為 T 細胞系列表現，非 B-ALL。\n❌ (C) TdT 為不成熟淋巴球標記，B-ALL 應為 TdT+，且 CD33 為髓系標記。\n❌ (D) CD2 為 T 細胞標記，CD19- 表示非 B 細胞，不符。\n📚 出處：WHO 造血與淋巴腫瘤分類 B-ALL 免疫表型；CD19、TdT 表現。"

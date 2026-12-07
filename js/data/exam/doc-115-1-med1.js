@@ -889,7 +889,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "type": "single",
    "q": "關於胃壁細胞（parietal cells）的運輸器在細胞膜表現位置，下列敘述何者最為適當？",
    "o": [
-    "H+-K+-ATPase 位於細胞膜的底側面（basolateral membrane）",
+    "H⁺-K⁺-ATPase 位於細胞膜的底側面（basolateral membrane）",
     "anion exchanger 位於細胞膜的底側面（basolateral membrane）",
     "cystic fibrosis transmembrane conductance regulator（CFTR）位於細胞膜的底側面（basolateral membrane）",
     "peptide transporter 1（PepT1）位於細胞膜的的頂端面（apical membrane）"

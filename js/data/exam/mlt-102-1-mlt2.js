@@ -190,9 +190,9 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "q": "MCV 的單位 fL 中，f 代表：",
    "o": [
     "10⁻⁹",
-    "10-12",
-    "10-15",
-    "10-6"
+    "10⁻¹²",
+    "10⁻¹⁵",
+    "10⁻⁶"
    ],
    "a": 2,
    "exp": "✅ (C) f 為 femto，代表 10⁻¹⁵。MCV 單位 fL（femtoliter）＝10⁻¹⁵ L，正常值約 80~100 fL。\n❌ (A) 10⁻⁹ 是 n（nano）。\n❌ (B) 10⁻¹² 是 p（pico），血紅素含量 MCH 用的 pg 才是這個級數。\n❌ (D) 10⁻⁶ 是 μ（micro），如 μL。\n📚 出處：SI 單位字首；紅血球指數 MCV（fL）、MCH（pg）、MCHC（g/dL）。"

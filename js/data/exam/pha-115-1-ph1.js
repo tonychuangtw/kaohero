@@ -320,7 +320,7 @@ window.APP_EXAM_PAPERS['pha-115-1-ph1'] = {
     "edetate calcium disodium",
     "deferoxamine",
     "dimercaprol",
-    "succimer+"
+    "succimer"
    ],
    "a": 1,
    "exp": "✅ (B) deferoxamine 是專門螯合三價鐵的解毒劑，用於急性鐵中毒與輸血依賴造成的鐵過載，對鉛沒有治療價值。\n❌ (A) edetate calcium disodium 是鉛中毒的經典靜脈螯合劑，須用鈣鹽以免造成低血鈣。\n❌ (C) dimercaprol 含兩個硫醇基可與鉛螯合，重度鉛中毒或鉛腦病變時與 CaNa2EDTA 併用。\n❌ (D) succimer 是口服的水溶性二巰基琥珀酸，血鉛達 45 μg/dL 以上的兒童常以它治療。\n📚 出處：重金屬螯合劑的專一性與適應症，毒理學。"

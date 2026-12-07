@@ -932,10 +932,10 @@ window.APP_EXAM_PAPERS['doc-113-1-med1'] = {
    "type": "single",
    "q": "在亨利氏彎管上行枝粗管的管腔膜（apical membrane）上，最主要以何種同向運輸子（cotransporter）進行鈉的再吸收？",
    "o": [
-    "Na+－K+－2Cl-",
-    "Na+－glucose",
-    "Na+－phosphate",
-    "Na+－Cl-"
+    "Na⁺－K⁺－2Cl⁻",
+    "Na⁺－glucose",
+    "Na⁺－phosphate",
+    "Na⁺－Cl⁻"
    ],
    "a": 0,
    "exp": "✅ (A) 鈉－鉀－二氯共同運輸蛋白：這是亨氏環粗上升枝管腔膜上的主力運輸蛋白，一次搬進一個鈉、一個鉀與兩個氯；它正是環利尿劑（furosemide）的作用標的，也是建立髓質濃度梯度的關鍵。\n❌ (B) 鈉－葡萄糖共同運輸：位於近端小管。\n❌ (C) 鈉－磷酸共同運輸：同樣位於近端小管，受副甲狀腺素調控。\n❌ (D) 鈉－氯共同運輸：位於遠曲小管，是噻嗪類利尿劑的標的。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》第 14 版，腎小管運輸章。"
@@ -1350,7 +1350,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med1'] = {
    "n": 96,
    "pt": 1,
    "type": "single",
-   "q": "Ca2+是一重要的訊息分子，細胞中存在Ca2+結合蛋白例如calmodulin參與其傳訊機制，而calmodulin蛋白最主要藉由那個結構來結合Ca2+？",
+   "q": "Ca²⁺是一重要的訊息分子，細胞中存在Ca²⁺結合蛋白例如calmodulin參與其傳訊機制，而calmodulin蛋白最主要藉由那個結構來結合Ca²⁺？",
    "o": [
     "EF hand domain",
     "SH2 domain",

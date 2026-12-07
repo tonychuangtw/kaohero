@@ -442,8 +442,8 @@ window.APP_EXAM_PAPERS['rad-108-1-rad6'] = {
    "type": "single",
    "q": "有關腎上腺髓質造影藥物，下列何者錯誤？",
    "o": [
-    "13II-NP-59",
-    "13II-MIBG",
+    "¹³¹I-NP-59",
+    "¹³¹I-MIBG",
     "¹⁸F-FDOPA",
     "¹⁸F-fluorodihydroxyphenylalanine"
    ],

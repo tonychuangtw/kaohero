@@ -614,8 +614,8 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt4'] = {
    "q": "下列何種血球細胞檢驗最能代表後天免疫不全症候群（acquired immunodeficiency syndrome）病人的疾病嚴重度？",
    "o": [
     "B淋巴細胞（B-lymphocyte）",
-    "CD4+ T細胞（CD4+ T-lymphocyte）",
-    "CD8+ T細胞（CD8+ T-lymphocyte）",
+    "CD4⁺ T細胞（CD4⁺ T-lymphocyte）",
+    "CD8⁺ T細胞（CD8⁺ T-lymphocyte）",
     "嗜中性白血球（neutrophil）"
    ],
    "a": 1,

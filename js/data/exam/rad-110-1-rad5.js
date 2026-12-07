@@ -619,7 +619,7 @@ window.APP_EXAM_PAPERS['rad-110-1-rad5'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "有一 ¹⁰³Pd射源經過實驗室校正後，空氣克馬強度（air kerma strength）為 10 μGym2h-1，則此射源的活度約為多少 mCi？（¹⁰³Pd的Γ=0.148 mR-m2/mCi-hr）",
+   "q": "有一 ¹⁰³Pd射源經過實驗室校正後，空氣克馬強度（air kerma strength）為 10 μGy m² h⁻¹，則此射源的活度約為多少 mCi？（¹⁰³Pd的Γ=0.148 mR-m²/mCi-hr）",
    "o": [
     "3.9",
     "7.7",

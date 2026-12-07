@@ -37,7 +37,7 @@ window.APP_EXAM_PAPERS['pha-109-2-ph4'] = {
    "o": [
     "可做為眼藥水之防腐劑",
     "對革蘭氏陰性菌無效",
-    "Mg2+和Ca2+會降低其殺菌作用",
+    "Mg²⁺和Ca²⁺會降低其殺菌作用",
     "與fluorescein和nitrates存在配伍禁忌"
    ],
    "a": 1,

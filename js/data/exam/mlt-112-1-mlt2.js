@@ -318,10 +318,10 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt2'] = {
    "type": "single",
    "q": "關於 regulatory（suppressor）T lymphocytes 的細胞標記（cell markers），下列何者正確？",
    "o": [
-    "CD4+/CD25-/FOXP3-/TCRγδ",
-    "CD4+/CD25+/FOXP3+/TCRαβ",
-    "CD8+/CD25+/FOXP3-/TCRαβ",
-    "CD8+/CD25-/FOXP3+/TCRγδ"
+    "CD4⁺/CD25⁻/FOXP3⁻/TCRγδ",
+    "CD4⁺/CD25⁺/FOXP3⁺/TCRαβ",
+    "CD8⁺/CD25⁺/FOXP3⁻/TCRαβ",
+    "CD8⁺/CD25⁻/FOXP3⁺/TCRγδ"
    ],
    "a": 1,
    "exp": "✅ (B) 調節性（抑制性）T 細胞（Treg）的典型標記為 CD4+/CD25+/FOXP3+，其 TCR 為 αβ 型；FOXP3 是 Treg 發育與功能的主控轉錄因子，CD25（IL-2 受器 α 鏈）為其特徵。\n❌ (A) FOXP3 為陰性即非 Treg，且 TCRγδ 不是 Treg 主要表現的 TCR。\n❌ (C) CD8+/FOXP3- 為細胞毒殺型 T 細胞，不具 Treg 功能。\n❌ (D) CD8+ 且 TCRγδ 與 Treg 標記不符，Treg 主要為 CD4+ αβ T 細胞。\n📚 出處：Sakamoto's Hematology 免疫淋巴細胞章節；Treg 標記 CD4/CD25/FOXP3/TCRαβ。"

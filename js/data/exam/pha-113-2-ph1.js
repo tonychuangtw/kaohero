@@ -288,8 +288,8 @@ window.APP_EXAM_PAPERS['pha-113-2-ph1'] = {
    "q": "下列何者不是利尿劑干擾腎小管回收鈉離子之作用標的？",
    "o": [
     "carbonic anhydrase",
-    "Na+/K+/2Cl- cotransporter",
-    "Na+/Cl- cotransporter",
+    "Na⁺/K⁺/2Cl⁻ cotransporter",
+    "Na⁺/Cl⁻ cotransporter",
     "Na+/K+-ATPase"
    ],
    "a": 3,

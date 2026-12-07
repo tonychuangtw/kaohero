@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['chu-103-1-e017'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "Distribution），x!f ( x) = λ e-λx，則：",
+   "q": "假設 X 為卜瓦松分配（Poisson Distribution），f(x)=λ^x·e^(−λ)/x!，Y 為指數分配（Exponential Distribution），f(x)=λe^(−λx)，則：",
    "o": [
     "E(X) = E(Y)",
     "E(X) = Var(Y)",
@@ -414,12 +414,12 @@ window.APP_EXAM_PAPERS['chu-103-1-e017'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "一因子變異數分析（One-Way ANOVA）的統計模型： y ij = μ + α i + ε ij , i = 1,2, L , k , j = 1,2,L, ni ，在此模型中組間變異（SSB）的自由度為：\nk k",
+   "q": "一因子變異數分析（One-Way ANOVA）的統計模型：y_ij=μ+α_i+ε_ij，i=1,2,⋯,k，j=1,2,⋯,n_i，在此模型中組間變異（SSB）的自由度為：",
    "o": [
     "k",
-    "k −1",
-    "∑i =1ni − 1",
-    "∑n − ki =1i"
+    "k−1",
+    "∑n_i−1（i 由 1 到 k）",
+    "∑n_i−k（i 由 1 到 k）"
    ],
    "a": 1,
    "exp": "✅ (B) 組間變異（SSB）比較的是 k 個組平均與總平均的差距，這 k 個組平均受到「加權後須等於總平均」一條限制，可自由變動者為 k−1 個，故 SSB 的自由度為 k−1。\n❌ (A) k 未扣掉總平均這一條限制式。\n❌ (C) Σnᵢ−1 是總變異 SST 的自由度（總樣本數減 1）。\n❌ (D) Σnᵢ−k 是組內變異 SSW（誤差）的自由度。三者關係為 (k−1)＋(Σnᵢ−k)＝Σnᵢ−1。\n📚 出處：統計學．一因子變異數分析之自由度分解"

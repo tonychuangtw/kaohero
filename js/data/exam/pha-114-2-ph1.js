@@ -1079,7 +1079,7 @@ window.APP_EXAM_PAPERS['pha-114-2-ph1'] = {
     "piperazine ring of imatinib",
     "piperidine ring of ponatinib",
     "imidazole ring of nilotinib",
-    "methylsulfone of lapatinib- -"
+    "methylsulfone of lapatinib"
    ],
    "a": 1,
    "exp": "✅ (B) 敘述錯誤。ponatinib 分子中用來提高水溶性的是「甲基哌嗪」基團（含兩個氮、可質子化），不是只有一個氮的哌啶環。\n❌ (A) 敘述正確。imatinib 的 N-甲基哌嗪位於分子的溶劑暴露端，主要貢獻水溶性與藥動性質。\n❌ (C) 敘述正確。nilotinib 的甲基咪唑環既提供水溶性，也與激酶口袋產生疏水作用。\n❌ (D) 敘述正確。lapatinib 末端的甲磺醯基是提高水溶性的極性基團。\n📚 出處：酪胺酸激酶抑制劑的溶解度改良策略，藥物化學。"

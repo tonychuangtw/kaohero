@@ -302,10 +302,10 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt1'] = {
    "type": "single",
    "q": "血液氣體分析時，下列何者無法以儀器測量，而須以計算方式取得？",
    "o": [
-    "CO2",
+    "CO₂",
     "pH",
-    "O2",
-    "HCO3-"
+    "O₂",
+    "HCO₃⁻"
    ],
    "a": 3,
    "exp": "✅ (D) HCO3⁻（重碳酸根）無法由血液氣體分析儀的電極直接測量，臨床上由pH與PCO2套用Henderson-Hasselbalch方程式計算而得（HCO3⁻ = 24 × PCO2 / [H⁺] 之換算）。\n❌ (A) CO2（一般以PCO2表示）由Severinghaus電極直接測量。\n❌ (B) pH由玻璃電極直接測量。\n❌ (C) O2（以PO2表示）由Clark電極直接測量。\n📚 出處：臨床生理學與病理學－血液氣體分析儀原理（Henderson-Hasselbalch方程式）"

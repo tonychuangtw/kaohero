@@ -698,7 +698,7 @@ window.APP_EXAM_PAPERS['den-112-1-dent2'] = {
    "o": [
     "初期凝固（initial setting）前對水氣十分敏感",
     "可以釋放氟離子（fluoride）以預防齲齒",
-    "能與齒質表面的 Ca2+產生化學鍵結",
+    "能與齒質表面的 Ca²⁺產生化學鍵結",
     "添加酒石酸（tartaric acid）以延緩凝固反應"
    ],
    "a": 3,

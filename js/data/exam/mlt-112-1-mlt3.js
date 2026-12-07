@@ -77,10 +77,10 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt3'] = {
    "type": "single",
    "q": "在國際單位制（The International System of Units）prefix 中，femto 的代表意義為何？",
    "o": [
-    "10-6",
-    "10-12",
-    "10-15",
-    "10-18"
+    "10⁻⁶",
+    "10⁻¹²",
+    "10⁻¹⁵",
+    "10⁻¹⁸"
    ],
    "a": 2,
    "exp": "✅ (C) femto 代表 10⁻¹⁵。\n❌ (A) 10⁻⁶ 為 micro（μ）。\n❌ (B) 10⁻¹² 為 pico（p）。\n❌ (D) 10⁻¹⁸ 為 atto（a）。\n📚 出處：國際單位制（SI）prefix 對照表"

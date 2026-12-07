@@ -1024,7 +1024,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt2'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "病人休克急性腎衰竭，Na+ 146 mEq/L，total CO 20 mEq/L，Cl- 100 mEq/L，呼吸急促4小時，胸部X光正常，下列敘述何者較不適當？",
+   "q": "病人休克急性腎衰竭，Na⁺ 146 mEq/L，total CO₂ 20 mEq/L，Cl⁻ 100 mEq/L，呼吸急促4小時，胸部X光正常，下列敘述何者較不適當？",
    "o": [
     "此時陽離子差為26",
     "推測有代謝性酸血症",

@@ -959,8 +959,8 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt3'] = {
    "type": "single",
    "q": "以Plasma osmolality equation來計算血液中滲透壓，可做為電解質及酸鹼中毒疾病的參考。下列何者不包含在此計算公式中？",
    "o": [
-    "Na+",
-    "K+",
+    "Na⁺",
+    "K⁺",
     "Glucose",
     "Urea"
    ],

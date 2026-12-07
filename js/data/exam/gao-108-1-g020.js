@@ -153,7 +153,7 @@ window.APP_EXAM_PAPERS['gao-108-1-g020'] = {
     "1",
     "3",
     "6",
-    "8t"
+    "8"
    ],
    "a": 0,
    "exp": "✅ (A) 代入得 －7c cos4x ＝ 14cos4x，c ＝ －2；y(0) ＝ a＋c ＝ 0 得 a ＝ 2；y′(0) ＝ 3b ＝ 3 得 b ＝ 1，故 a＋b＋c ＝ 1。\n❌ (B) 3 未正確解出 c。\n❌ (C) 6 與初始條件不符。\n❌ (D) 8 明顯過大。\n📚 出處：常微分方程－非齊次線性方程的特解與初值問題。"
@@ -219,12 +219,12 @@ window.APP_EXAM_PAPERS['gao-108-1-g020'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "若 c 為常數， 2 = c 與 = c 分別為偏微分波方程式（wave equation）及偏微分熱方∂t ∂x2 ∂t ∂x2程式（heat equation），則下列何者錯誤？",
+   "q": "若 c 為常數，∂²u/∂t²=c²(∂²u/∂x²) 與 ∂u/∂t=c²(∂²u/∂x²) 分別為偏微分波方程式（wave equation）及偏微分熱方程式（heat equation），則下列何者錯誤？",
    "o": [
-    "u (t , x) = sin 2t sin x 是偏微分波方程式之解−4t",
-    "u(t , x) = e cos 3x 是偏微分熱方程式之解",
-    "u(t , x) = e sin 3x 是偏微分波方程式之解t−t",
-    "u(t , x) = e sin x 是偏微分熱方程式之解2t"
+    "u(t, x)=sin2t sinx 是偏微分波方程式之解",
+    "u(t, x)=e^(−4t) cos3x 是偏微分熱方程式之解",
+    "u(t, x)=e^t sin3x 是偏微分波方程式之解",
+    "u(t, x)=e^(−t) sinx 是偏微分熱方程式之解"
    ],
    "a": 2,
    "exp": "✅ (C) u ＝ eᵗ sin3x 代入得 u_tt ＝ eᵗsin3x、u_xx ＝ −9eᵗsin3x，須 c² ＝ −1/9 ＜ 0，不合波方程式。\n❌ (A) u_tt ＝ −4u、u_xx ＝ −u，取 c² ＝ 4 即為波方程式的解。\n❌ (B) u_t ＝ −4u、u_xx ＝ −9u，取 c² ＝ 4/9 即為熱方程式的解。\n❌ (D) u_t ＝ −u、u_xx ＝ −u，取 c² ＝ 1 即為熱方程式的解。\n📚 出處：偏微分方程－波方程式與熱方程式。"

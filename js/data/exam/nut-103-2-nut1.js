@@ -525,9 +525,9 @@ window.APP_EXAM_PAPERS['nut-103-2-nut1'] = {
    "type": "single",
    "q": "以酒精去氫酶催化酒精為乙醛（acetaldehyde）之間的可逆反應，是以下列何者為氧化劑？",
    "o": [
-    "NAD+",
+    "NAD⁺",
     "FAD",
-    "NADP+",
+    "NADP⁺",
     "lipoic acid"
    ],
    "a": 0,

@@ -1036,7 +1036,7 @@ window.APP_EXAM_PAPERS['rad-111-1-rad2'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "偵測3H和¹⁴C的貝他粒子（β– ），以下那一種偵檢器最佳？",
+   "q": "偵測³H和¹⁴C的貝他粒子（β⁻），以下那一種偵檢器最佳？",
    "o": [
     "蓋革計數器（GM counter）",
     "碘化鈉（鉈）偵檢器（NaI(Tl) detector）",

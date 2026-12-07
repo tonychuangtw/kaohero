@@ -63,10 +63,10 @@ window.APP_EXAM_PAPERS['chu-111-1-e017'] = {
    "type": "single",
    "q": "X，Y 為兩個非獨立之隨機變數，且 a，b 為兩個常數。請問下列敘述何者錯誤？",
    "o": [
-    "Var ( X ) = E ( X 2 ) − [ E ( X )]2",
-    "Cov( X , Y ) = E (XY ) − E (X )E (Y )",
-    "Var (aX + bY ) = a Var (X ) + b Var (Y )2 2",
-    "Var (aX + b) = a 2Var (X )"
+    "Var(X)=E(X²)−[E(X)]²",
+    "Cov(X, Y)=E(XY)−E(X)E(Y)",
+    "Var(aX+bY)=a²Var(X)+b²Var(Y)",
+    "Var(aX+b)=a²Var(X)"
    ],
    "a": 2,
    "exp": "✅ (C) 兩變數非獨立時，線性組合的變異數尚須加上 2ab 倍的共變異數，本選項漏列該項而錯誤。\n❌ (A) 變異數等於平方的期望值減期望值的平方。\n❌ (B) 共變異數等於乘積期望值減兩期望值之積。\n❌ (D) 加上常數不改變變異數，係數則需平方。\n📚 出處：統計學——變異數與共變異數的運算"

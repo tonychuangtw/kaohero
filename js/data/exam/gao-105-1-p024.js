@@ -202,7 +202,7 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "下式費雪投影（Fischer projection）所示構造的絕對組態（absolute configuration）為：CO2CH3Cl ＿＿＿ HCH3 ＿＿＿ HCH＝CH2",
+   "q": "下式費雪投影（Fischer projection）所示構造的絕對組態（absolute configuration）為：",
    "o": [
     "2R,3R",
     "2R,3S",
@@ -210,7 +210,8 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
     "2S,3S"
    ],
    "a": 3,
-   "exp": "✅ (D) 依費雪投影的判讀規則，C2 與 C3 的最低優先基皆位於水平方向而需將視覺結果反轉，兩者的絕對組態均為 S。\n❌ (A) 兩個中心均判為 R 與實際相反。\n❌ (B) C3 的組態判斷有誤。\n❌ (C) C2 的組態判斷有誤。\n📚 出處：有機化學－費雪投影式與絕對組態。"
+   "exp": "✅ (D) 依費雪投影的判讀規則，C2 與 C3 的最低優先基皆位於水平方向而需將視覺結果反轉，兩者的絕對組態均為 S。\n❌ (A) 兩個中心均判為 R 與實際相反。\n❌ (B) C3 的組態判斷有誤。\n❌ (C) C2 的組態判斷有誤。\n📚 出處：有機化學－費雪投影式與絕對組態。",
+   "fig": "img/q/105080_445_2007_13.webp"
   },
   {
    "n": 14,

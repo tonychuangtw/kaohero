@@ -91,10 +91,10 @@ window.APP_EXAM_PAPERS['pha-112-2-ph2'] = {
    "type": "single",
    "q": "pKa可由log Ka = log [H⁺] + log ([A⁻]/[HA])計算得到，何時pKa = pH？",
    "o": [
-    "[H+] = [HA]",
-    "[A–] = [HA]",
-    "[A–] = [H+]",
-    "[A–]/[HA]趨近於0時"
+    "[H⁺] = [HA]",
+    "[A⁻] = [HA]",
+    "[A⁻] = [H⁺]",
+    "[A⁻]/[HA]趨近於0時"
    ],
    "a": 1,
    "exp": "✅ (B) 依 Henderson-Hasselbalch 式，pH 等於 pKa 加上共軛鹼與酸濃度比的對數；當兩者濃度相等時對數項為零，pH 就等於 pKa。\n❌ (A) 氫離子濃度與未解離酸濃度相等並不會使對數項歸零。\n❌ (C) 共軛鹼與氫離子濃度相等同樣不是該式成立的條件。\n❌ (D) 比值趨近於零時對數項趨於負無限大，pH 遠低於 pKa。\n📚 出處：Henderson-Hasselbalch 方程式，藥物分析。"

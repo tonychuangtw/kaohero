@@ -108,10 +108,10 @@ window.APP_EXAM_PAPERS['gao-107-1-g020'] = {
    "type": "single",
    "q": "將 e5+2i 化簡為 a+bi 形式的敘述（a,b 為常數），則化簡後結果為：",
    "o": [
-    "e^(5t) (cos(2t ) + i sin(2t ))",
-    "e^(5t) (cos(2t ) − i sin(2t ))",
-    "e⁵ (cos(2) + i sin(2))",
-    "e⁵ (cos(2) − i sin(2))sinh z"
+    "e^(5t)(cos(2t)+i sin(2t))",
+    "e^(5t)(cos(2t)−i sin(2t))",
+    "e⁵(cos(2)+i sin(2))",
+    "e⁵(cos(2)−i sin(2))"
    ],
    "a": 2,
    "exp": "✅ (C) 由歐拉公式 e^(5＋2i) ＝ e⁵·e^(2i) ＝ e⁵(cos 2 ＋ i sin 2)。\n❌ (A) 指數為常數而非變數 t。\n❌ (B) 同樣誤引入變數且虛部符號相反。\n❌ (D) 虛部符號應為正。\n📚 出處：複變函數－歐拉公式。"

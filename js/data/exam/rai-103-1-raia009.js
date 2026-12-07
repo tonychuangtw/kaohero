@@ -65,7 +65,7 @@ window.APP_EXAM_PAPERS['rai-103-1-raia009'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "若函數 f ( x, y, z ) = 2 xy + xe z ，試求在點（1, 1, 1）之梯度（gradient）：",
+   "q": "若函數 f(x, y, z)=2xy+xe^z，試求在點（1, 1, 1）之梯度（gradient）：",
    "o": [
     "(2 + 2e) i+2j+ek",
     "(2 + 2e) i+ (2 + e) j+ (1 + e) k",

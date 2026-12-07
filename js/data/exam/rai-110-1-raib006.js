@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['rai-110-1-raib006'] = {
    "q": "一圖（Graph）G 有 n 個節點（Vertices）以及 e 個邊（Edges），若用相鄰矩陣（Adjacency matrix）A 來表示 G，則 A 中的元素（Elements）應該有幾個？",
    "o": [
     "n",
-    "n2",
+    "n²",
     "n+e",
     "n*e"
    ],

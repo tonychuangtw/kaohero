@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raia009'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "若 F = 2xcos(2y) i – 2x2 sin(2y) j，C 為從（1, π）到（2, π）之某一曲線，求 C F．dR： ∫",
+   "q": "若 F=2xcos(2y)i−2x²sin(2y)j，C 為從（1, π）到（2, π）之某一曲線，求 ∫_C F‧dR：",
    "o": [
     "3",
     "6",
@@ -133,12 +133,12 @@ window.APP_EXAM_PAPERS['rai-104-1-raia009'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "設複數 z = 6 + i8 = reiθ，其中 i = − 1，則（r, θ）為何？",
+   "q": "設複數 z=6+i8=re^(iθ)，其中 i=√(−1)，則（r, θ）為何？",
    "o": [
     "(6, 8)",
     "(6, tan⁻¹(8))",
     "(8, tan⁻¹(6))",
-    "(10, tan-1(4/3))∞"
+    "(10, tan⁻¹(4/3))"
    ],
    "a": 3,
    "exp": "✅ (D) 模長 r＝√(6²＋8²)＝10。因 6＋8i 位於第一象限，且 tan θ＝8/6＝4/3，故可取 θ＝arctan(4/3)。\n❌ (A) 6、8 分別是實部與虛部，是直角座標，不能直接當作模長與幅角。\n❌ (B) 6 只計入實部，且求幅角時應將虛部 8 除以實部 6。\n❌ (C) 8 只計入虛部，arctan(6) 也未使用虛部與實部的比值。\n📚 出處：複數「極式、模長與幅角」"
@@ -222,7 +222,7 @@ window.APP_EXAM_PAPERS['rai-104-1-raia009'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "定義函數 f (t ) 之拉氏轉換（Laplace transform） L{ f (t )} = ∫0f (t )e − st dt ，令 L{ f (t )} =( s 2 + 4) 2，則 f (t ) 為何？其中 u (t ) 為單位步階（unit step）函數。",
+   "q": "定義函數 f(t) 之拉氏轉換（Laplace transform）L{f(t)}=∫f(t)e^(−st)dt（積分範圍 0 到 ∞），令 L{f(t)}=(s²−4)e^(−s)/(s²+4)²，則 f(t) 為何？其中 u(t) 為單位步階（unit step）函數。",
    "o": [
     "[(t − 1) cos 2(t − 1)]u (t − 1)",
     "(t − 1) cos 2(t − 1)",

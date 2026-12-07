@@ -183,10 +183,10 @@ window.APP_EXAM_PAPERS['loc-107-1-a017'] = {
    "type": "single",
    "q": "下列何者是互為線性相依（linear dependent）？",
    "o": [
-    "y1 = cos wx , ＿＿＿ y 2 = sin wx , ＿＿＿ y3 = e x",
-    "y₁ = e^x , y₂ = e^(2x) , y₃ = xe^x",
-    "y₁ = e^(3x) , y₂ = e^(6x) , y₃ = e^(9x)",
-    "y1 = x , ＿＿＿ y2 = 3x , ＿＿＿ y3 = x 2"
+    "y₁=cos wx，y₂=sin wx，y₃=e^x",
+    "y₁=e^x，y₂=e^(2x)，y₃=xe^x",
+    "y₁=e^(3x)，y₂=e^(6x)，y₃=e^(9x)",
+    "y₁=x，y₂=3x，y₃=x²"
    ],
    "a": 3,
    "exp": "✅ (D) y₂ = 3y₁，兩者成比例，故該組函數線性相依。\n❌ (A) cos ωx、sin ωx 與 eˣ 線性獨立。\n❌ (B) eˣ、e²ˣ、xeˣ 線性獨立。\n❌ (C) e³ˣ、e⁶ˣ、e⁹ˣ 線性獨立。\n📚 出處：函數的線性相依與 Wronskian。"

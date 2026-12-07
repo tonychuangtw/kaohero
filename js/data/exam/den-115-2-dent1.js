@@ -1034,8 +1034,8 @@ window.APP_EXAM_PAPERS['den-115-2-dent1'] = {
    "o": [
     "生合成的中間產物與醯基載體蛋白（acyl carrier proteins）的-SH 基團相連",
     "人體脂肪酸合成酶（type I fatty acid synthase）是具有多種酵素活性的單一蛋白質",
-    "生合成在粒線體中發生；分解作用在細胞質中發生+ +",
-    "生合成使用 NADPH/NADP ；分解使用 NADH/NAD2+"
+    "生合成在粒線體中發生；分解作用在細胞質中發生",
+    "生合成使用 NADPH/NADP⁺；分解使用 NADH/NAD⁺"
    ],
    "a": 2,
    "exp": "✅ (C) 位置正好相反：脂肪酸的「生合成」發生在細胞質（由乙醯輔酶 A 羧化酶與脂肪酸合成酶完成），β-氧化「分解」發生在粒線體基質，所以本句錯誤。\n❌ (A) 敘述正確：合成過程的醯基中間產物接在醯基載體蛋白的泛酸巰基（-SH）上。\n❌ (B) 敘述正確：人類第一型脂肪酸合成酶是一條具有多個催化功能區的多肽（以同源二聚體作用）。\n❌ (D) 敘述正確：合成的還原力來自 NADPH，β-氧化則產生 NADH 與 FADH₂。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch.17、Ch.21（Fatty acid oxidation vs. biosynthesis）。"

@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['pha-102-2-ph2'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "藍伯比爾定律（Beer-Lambert law）（A = ε × l × c）之參數中，何者之單位為liter．mole-1．cm-1？",
+   "q": "藍伯比爾定律（Beer-Lambert law）（A = ε × l × c）之參數中，何者之單位為liter．mole⁻¹．cm⁻¹？",
    "o": [
     "A",
     "ε",

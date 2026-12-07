@@ -175,10 +175,10 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt4'] = {
    "type": "single",
    "q": "在正常人周邊血液中，下列何種T細胞最多？",
    "o": [
-    "CD4+8+細胞",
-    "CD4+8-細胞",
-    "CD4-8+細胞",
-    "CD4-8-細胞"
+    "CD4⁺8⁺細胞",
+    "CD4⁺8⁻細胞",
+    "CD4⁻8⁺細胞",
+    "CD4⁻8⁻細胞"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：正常人周邊血液 T 細胞以 CD4⁺CD8⁻（輔助 T 細胞）最多，約占 T 細胞 60～65%，CD8⁺ 約 30～35%。\n❌ (A) CD4⁺CD8⁺ 為胸腺內雙陽性階段，周邊血幾乎不存在。\n❌ (C) CD4⁻CD8⁺（細胞毒 T 細胞）數量少於 CD4⁺。\n❌ (D) CD4⁻CD8⁻（雙陰性）在周邊血極少。\n📚 出處：Janeway's Immunobiology 第 7 章 T 細胞亞群分布；Abbas Cellular and Molecular Immunology 淋巴球章節。"

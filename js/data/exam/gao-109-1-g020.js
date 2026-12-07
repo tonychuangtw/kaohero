@@ -264,12 +264,12 @@ window.APP_EXAM_PAPERS['gao-109-1-g020'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "一週期函數 f ( x) = 1 + sin 2 2 x ，則其傅立葉級數（Fourier series）為：1 3 3 1 3 1 1 3",
+   "q": "一週期函數 f(x)=1+sin²2x，則其傅立葉級數（Fourier series）為：",
    "o": [
-    "f ( x) = − + sin 4 x",
-    "f ( x) = − + sin 2 x",
-    "f ( x) = − cos 4 x",
-    "f ( x) = − cos 2 x2 2 2 2 2 2 2 2"
+    "f(x)=−1/2+(3/2)sin4x",
+    "f(x)=−3/2+(1/2)sin2x",
+    "f(x)=3/2−(1/2)cos4x",
+    "f(x)=1/2−(3/2)cos2x"
    ],
    "a": 2,
    "exp": "✅ (C) 由倍角公式 sin²2x = (1 − cos4x)/2，故 f(x) = 1 + (1 − cos4x)/2 = 3/2 − (1/2)cos4x，即其傅立葉級數。\n❌ (A) 應為餘弦項且常數項為 3/2。\n❌ (B) 頻率與函數型態均有誤。\n❌ (D) 餘弦的頻率應為 4x 而非 2x。\n📚 出處：工程數學－傅立葉級數與三角恆等式。"
@@ -310,7 +310,7 @@ window.APP_EXAM_PAPERS['gao-109-1-g020'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "假設一隨機變數X，其動量產生函數（moment-generating function）為 M X (t ) = e ( t + 2 t ) ；試問此隨機變數X的期望值（mean）為何？",
+   "q": "假設一隨機變數 X，其動量產生函數（moment-generating function）為 M_X(t)=e^(t+2t²)；試問此隨機變數 X 的期望值（mean）為何？",
    "o": [
     "0",
     "0.5",

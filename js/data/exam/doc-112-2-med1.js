@@ -904,8 +904,8 @@ window.APP_EXAM_PAPERS['doc-112-2-med1'] = {
    "q": "在一般正常生理狀態下，有關胃酸分泌與調控的敘述，下列何者正確？",
    "o": [
     "受胃泌素釋放胜肽（gastrin releasing peptide, GRP）直接刺激細胞生成胃酸",
-    "經氫氯離子共同轉運蛋白（H+-Cl- cotransporter）作用後，釋放胃酸",
-    "受黏液素（mucin）直接抑制 Gs 蛋白，因而打開氯離子通道（Cl- channel），抑制細胞生成胃酸",
+    "經氫氯離子共同轉運蛋白（H⁺-Cl⁻ cotransporter）作用後，釋放胃酸",
+    "受黏液素（mucin）直接抑制 Gs 蛋白，因而打開氯離子通道（Cl⁻ channel），抑制細胞生成胃酸",
     "需有碳酸酐酵素（carbonic anhydrase）的參與，才能生成胃酸"
    ],
    "a": 3,
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med1'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "病人的血漿中[Na+]: 135 meq/L；[K+]: 3.5 meq/L；[Cl-]: 114 meq/L；Glucose: 180 mg/dL；Blood urea nitrogen （BUN）: 56 mg/dL；Creatinine: 1.5 mg/dL，依此數據計算該病人的血漿滲透壓 osmolality（mOsm/kg H2O）為何？",
+   "q": "病人的血漿中[Na⁺]: 135 meq/L；[K⁺]: 3.5 meq/L；[Cl⁻]: 114 meq/L；Glucose: 180 mg/dL；Blood urea nitrogen （BUN）: 56 mg/dL；Creatinine: 1.5 mg/dL，依此數據計算該病人的血漿滲透壓 osmolality（mOsm/kg H₂O）為何？",
    "o": [
     "300",
     "310",
@@ -931,10 +931,10 @@ window.APP_EXAM_PAPERS['doc-112-2-med1'] = {
    "type": "single",
    "q": "貝氏症候群（Bartter syndrome）致病機轉主要因亨利氏上升厚小管（thick ascending limb, Henle's loop）之載體（transporters）或通道（channels）發生問題所致。這些載體或通道最不可能包括下列何者？",
    "o": [
-    "Na+-Cl- cotransporter + + -",
-    "Na -K -2Cl contrasporter（NKCC2）",
-    "ClC-Kb Cl- channels",
-    "ROMK K+channels"
+    "Na⁺-Cl⁻ cotransporter",
+    "Na⁺-K⁺-2Cl⁻ contrasporter（NKCC2）",
+    "ClC-Kb Cl⁻ channels",
+    "ROMK K⁺ channels"
    ],
    "a": 0,
    "exp": "✅ (A) 鈉氯共同運輸蛋白（最不可能）：它位於「遠曲小管」，是噻嗪類利尿劑的標的；其功能缺失造成的是吉特曼症候群，不是貝氏症候群。\n❌ (B) 鈉鉀二氯共同運輸蛋白：第一型貝氏症候群的致病基因，位於粗上升枝管腔膜。\n❌ (C) ClC-Kb 氯離子通道：第三型貝氏症候群，位於基底側膜。\n❌ (D) ROMK 鉀離子通道：第二型貝氏症候群，負責把鉀回收至管腔以維持共同運輸蛋白運作。\n📚 出處：Harrison《Principles of Internal Medicine》第 21 版，遺傳性腎小管疾病章。"

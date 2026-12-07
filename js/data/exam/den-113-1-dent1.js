@@ -1055,7 +1055,7 @@ window.APP_EXAM_PAPERS['den-113-1-dent1'] = {
    "o": [
     "飯後細胞從血液中攝取葡萄糖是屬於主動運輸（active transport）",
     "大腸桿菌利用Lactose-H⁺ pump攝取lactose乃屬於一級主動運輸（primary active transport）",
-    "Na+-K+ ATPase屬主動運輸，將三個Na+送到細胞內，而將兩個K+送出細胞外",
+    "Na⁺-K⁺ ATPase屬主動運輸，將三個Na⁺送到細胞內，而將兩個K⁺送出細胞外",
     "經由ionophores如Gramicidin A運送K⁺通過細胞膜乃屬被動運輸（passive transport）"
    ],
    "a": 3,

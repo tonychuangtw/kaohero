@@ -1047,7 +1047,7 @@ window.APP_EXAM_PAPERS['rad-110-2-rad6'] = {
     "⁹⁹ᵐTc",
     "250 keV X-ray",
     "1 MeV γ-ray",
-    "Cs"
+    "¹³⁷Cs"
    ],
    "a": 1
   },

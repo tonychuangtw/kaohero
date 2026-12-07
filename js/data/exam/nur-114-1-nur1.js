@@ -49,10 +49,10 @@ window.APP_EXAM_PAPERS['nur-114-1-nur1'] = {
    "type": "single",
    "q": "下列何者會導致電位過極化（hyperpolarizing），進而誘發抑制性突觸後電位（inhibitory postsynaptic potential, IPSP）的表現？",
    "o": [
-    "Cl – channel open；K ＋ channel open",
-    "Na ＋ channel open；K ＋ channel open",
-    "Ca ２＋ channel open；K ＋ channel open",
-    "Na ＋ channel open；Cl – channel open"
+    "Cl⁻ channel open；K⁺ channel open",
+    "Na⁺ channel open；K⁺ channel open",
+    "Ca²⁺ channel open；K⁺ channel open",
+    "Na⁺ channel open；Cl⁻ channel open"
    ],
    "a": 0,
    "exp": "✅ (A) 氯離子內流與鉀離子外流都使膜內更負，造成過極化而形成抑制性突觸後電位。\n❌ (B) 鈉離子內流會去極化，屬興奮性。\n❌ (C) 鈣離子內流同樣造成去極化。\n❌ (D) 鈉內流的去極化與氯內流的過極化互相抵消，非典型的抑制性組合。\n📚 出處：生理學（突觸後電位）"

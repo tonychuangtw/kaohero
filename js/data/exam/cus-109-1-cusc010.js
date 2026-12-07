@@ -320,9 +320,9 @@ window.APP_EXAM_PAPERS['cus-109-1-cusc010'] = {
    "type": "single",
    "q": "成本效益分析中，如果折現率固定為 r，則第 T 期的折現因子（discount factor）為多少？",
    "o": [
-    "1/(1+rT)",
-    "1+rT",
-    "(1+r)T",
+    "1/(1+r^T)",
+    "1+r^T",
+    "(1+r)^T",
     "1+r^(-T)"
    ],
    "a": 2

@@ -106,12 +106,12 @@ window.APP_EXAM_PAPERS['rai-108-1-raia009'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "請計算 cos(2π i ) 之值，其中 i = − 1 ：",
+   "q": "請計算 cos(2πi) 之值，其中 i=√(−1)：",
    "o": [
     "1",
     "i",
-    "cosh (2π )",
-    "(e −2π − e 2π )"
+    "cosh(2π)",
+    "(1/2)(e^(−2π)−e^(2π))"
    ],
    "a": 2
   },
@@ -268,12 +268,12 @@ window.APP_EXAM_PAPERS['rai-108-1-raia009'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "令 Z 為一標準常態分布隨機變數（standard normal random variable），其機率密度函數（probability1 − 2zdensity function）為 f ( z ) = e ，− ∞ < z < ∞ ，試求 Y = Z 之機率密度函數：2π1 −y2 − 2y",
+   "q": "令 Z 為一標準常態分布隨機變數（standard normal random variable），其機率密度函數（probability density function）為 f(z)=(1/√(2π))e^(−z²/2)，−∞<z<∞，試求 Y=∣Z∣ 之機率密度函數：",
    "o": [
-    "e 2 ,0 < y < ∞",
-    "e ＿＿＿ ,0< y<∞2πy ＿＿＿ π3 − ＿＿＿ 1− y2 ＿＿＿ 1 −",
-    "2 ye , 0 < y < ∞",
-    "y e 2y , 0 < y < ∞2π"
+    "(1/√(2πy))e^(−y/2)，0<y<∞",
+    "√(2/π)·e^(−y²/2)，0<y<∞",
+    "2ye^(−y²)，0<y<∞",
+    "(1/√(2π))y^(−3/2)·e^(−1/(2y))，0<y<∞"
    ],
    "a": 1
   },

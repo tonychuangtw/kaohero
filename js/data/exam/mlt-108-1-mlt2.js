@@ -497,7 +497,7 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt2'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "國人普遍存在的Sew385等位基因，其紅血球的Lewis表現型為：",
+   "q": "國人普遍存在的 Se^w385 等位基因，其紅血球的 Lewis 表現型為：",
    "o": [
     "Le（a＋b－）",
     "Le（a－b－）",

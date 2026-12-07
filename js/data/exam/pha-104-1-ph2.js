@@ -260,7 +260,7 @@ window.APP_EXAM_PAPERS['pha-104-1-ph2'] = {
    "type": "single",
    "q": "分光吸光度測定法中，入射光強度（I₀），透射光強度（I），吸光度（A），透射率設為T=I/I₀，下列有關四者的關係式，何項是正確的？",
    "o": [
-    "A= - log T-1",
+    "A= - log T⁻¹",
     "A= - log (I/T)",
     "A= - log (I0/T)",
     "A= - log T"

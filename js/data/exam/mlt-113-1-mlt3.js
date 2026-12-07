@@ -78,9 +78,9 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt3'] = {
    "q": "比爾定律（Beer’s law）中，莫耳吸收係數ε（molar absorptivity）的單位為下列何者？",
    "o": [
     "M‧cm",
-    "M-1‧cm",
-    "M‧cm-1",
-    "M-1‧cm-1"
+    "M⁻¹‧cm",
+    "M‧cm⁻¹",
+    "M⁻¹‧cm⁻¹"
    ],
    "a": 3,
    "exp": "✅ (D) 比爾定律 A＝εbc，其中 A 無單位、b 單位為 cm、c 單位為 M，故 ε 的單位為 M⁻¹‧cm⁻¹（即 L‧mol⁻¹‧cm⁻¹）。\n❌ (A) M‧cm 為濃度乘長度，代入後無法使 A 成為無單位。\n❌ (B) M⁻¹‧cm 缺少濃度的倒數與長度的倒數配對，量綱不正確。\n❌ (C) M‧cm⁻¹ 與比爾定律所需之量綱不符（應同時含濃度的倒數與長度的倒數）。\n📚 出處：臨床生化學「分光光度測定原理」章節（Beer's law：A＝εbc）"
@@ -318,8 +318,8 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt3'] = {
    "o": [
     "-NH₂ 及 -COO⁻",
     "-NH₂ 及 -COOH",
-    "-NH + 及 -COOH",
-    "-NH + 及 -COO-"
+    "-NH₃⁺ 及 -COOH",
+    "-NH₃⁺ 及 -COO⁻"
    ],
    "a": 2,
    "exp": "✅ (C) pH 遠低於 pI 時環境呈酸性，胺基（-NH2）會獲得質子變成 -NH3+，羧基（-COOH）仍維持質子化不解離，故主要型態為 -NH3+ 及 -COOH。\n❌ (A) -NH2 及 -COO- 是 pH 遠高於 pI 時的型態。\n❌ (B) -NH2 及 -COOH 為不帶電中性型態，僅在極端特殊情況出現。\n❌ (D) -NH3+ 及 -COO- 為 zwitterion 型態，出現於 pH 等於 pI 時。\n📚 出處：Lehninger 生物化學「胺基酸之酸鹼性質與 pI」章節"

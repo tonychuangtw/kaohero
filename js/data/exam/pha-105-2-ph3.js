@@ -1033,7 +1033,7 @@ window.APP_EXAM_PAPERS['pha-105-2-ph3'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "以下為A藥、B藥與C藥的部分藥物動力學數據及給藥方式，何者可達到最高穩定血中濃度？（e-0.05=0.95；e-0.5=0.6；e-0.1=0.9；e-0.6=0.55）\n                     A藥 B藥 C藥 D藥\nRate of IV infusion（mg/h） 10 20 10 20\nInfusion time（h） 1 1 1 1\nDosing interval（h） 6 6 12 12\nElimination constant（h-1） 0.1 0.1 0.05 0.05\nClearance（L/h） 5 20 5 20",
+   "q": "以下為A藥、B藥與C藥的部分藥物動力學數據及給藥方式，何者可達到最高穩定血中濃度？（e^(-0.05)=0.95；e^(-0.5)=0.6；e^(-0.1)=0.9；e^(-0.6)=0.55）\n                     A藥 B藥 C藥 D藥\nRate of IV infusion（mg/h） 10 20 10 20\nInfusion time（h） 1 1 1 1\nDosing interval（h） 6 6 12 12\nElimination constant（h⁻¹） 0.1 0.1 0.05 0.05\nClearance（L/h） 5 20 5 20",
    "o": [
     "A藥",
     "B藥",

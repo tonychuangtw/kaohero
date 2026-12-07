@@ -289,10 +289,10 @@ window.APP_EXAM_PAPERS['cus-115-1-cusb025'] = {
    "type": "single",
    "q": "有關時間複雜度（Time Complexity）之 O(Big Oh) 的分析，假設 n 表示資料數量，當 n 的數量非常大（可接近無窮大）時，下列分析何者錯誤？",
    "o": [
-    "f(n) = aknk + ak-1nk-1 …+ a1n + a0，其中 k 為常數，a0, a1, ..., ak 為常數係數，且 ak ≠ 0，則 f(n) = O(nk)",
-    "f(n) = 5n³/(logn+3)，則 f(n) = O(n³)",
-    "O(2n) > O(n³)，其中“>”表示增長速度較大",
-    "f(n) = n² + 100nlogn + n，則 f(n) = O(nlogn)"
+    "f(n)=a_k·n^k+a_(k-1)·n^(k-1)+…+a₁n+a₀，其中 k 為常數，a₀, a₁, ..., a_k 為常數係數，且 a_k≠0，則 f(n)=O(n^k)",
+    "f(n)=5n³/(logn+3)，則 f(n)=O(n³)",
+    "O(2ⁿ)>O(n³)，其中“>”表示增長速度較大",
+    "f(n)=n²+100nlogn+n，則 f(n)=O(nlogn)"
    ],
    "a": 3
   },

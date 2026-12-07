@@ -821,8 +821,8 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt6'] = {
    "o": [
     "1 × 10³",
     "1 × 10⁴",
-    "1 × 105",
-    "1 × 106"
+    "1 × 10⁵",
+    "1 × 10⁶"
    ],
    "a": 1,
    "exp": "✅ (B) 說明：依 CLSI 建議，Neisseria meningitidis 以 agar dilution method 進行藥敏試驗時，接種菌量為 1 × 10^4 CFU/spot。\n❌ (A) 1 × 10^3 CFU/spot 菌量過少，非 CLSI 建議。\n❌ (C) 1 × 10^5 CFU/spot 為一般 agar dilution 常用菌量，非 N. meningitidis 特定建議。\n❌ (D) 1 × 10^6 CFU/spot 菌量過多。\n📚 出處：CLSI M07 藥敏試驗指引；Mahon & Lehman, Textbook of Diagnostic Microbiology, Antimicrobial Susceptibility Testing 章節。"
