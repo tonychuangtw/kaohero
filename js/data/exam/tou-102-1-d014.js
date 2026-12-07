@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
    "q": "Anh đã đi Đài Trung chơi chưa ?",
    "o": [
     "Chưa rồi.",
-    "R ồi chưa.R",
+    "Rồi chưa.",
     "Chưa.",
     "Đã."
    ],
@@ -385,8 +385,8 @@ window.APP_EXAM_PAPERS['tou-102-1-d014'] = {
    "type": "single",
    "q": "Giá cả ở cửa hàng này thế nào ?",
    "o": [
-    "R ất ngắn.R",
-    "Rất nhỏ.R",
+    "Rất ngắn.",
+    "Rất nhỏ.",
     "Rất dài.",
     "Rất hợp lý."
    ],

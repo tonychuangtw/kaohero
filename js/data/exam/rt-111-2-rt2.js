@@ -1037,7 +1037,7 @@ window.APP_EXAM_PAPERS['rt-111-2-rt2'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "槍傷病人大量出血休克，經大量灌注normal saline，pH 7.25，PCO 25 mm Hg，HCO - 10.6 mEq/L，base2 3deficit -14.9 mEq/L，下列敘述何者較不適當？",
+   "q": "槍傷病人大量出血休克，經大量灌注normal saline，pH 7.25，PCO₂ 25 mm Hg，HCO₃⁻ 10.6 mEq/L，base deficit -14.9 mEq/L，下列敘述何者較不適當？",
    "o": [
     "代謝性酸中毒",
     "乳酸增加",

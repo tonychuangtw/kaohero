@@ -145,12 +145,12 @@ window.APP_EXAM_PAPERS['rad-107-1-rad5'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "以快中子為比較的標準，在X光存活曲線圖中，低劑量（高存活率）之RBE為RBEL；高劑量（低存活率）之RBE為 RBEH，則下列何者正確？",
+   "q": "以快中子為比較的標準，在X光存活曲線圖中，低劑量（高存活率）之RBE為RBE^L；高劑量（低存活率）之RBE為 RBE^H，則下列何者正確？",
    "o": [
     "二者無任何關聯",
-    "RBEL＝RBEH",
-    "RBEL＜RBEH",
-    "RBEL＞RBEH"
+    "RBE^L＝RBE^H",
+    "RBE^L＜RBE^H",
+    "RBE^L＞RBE^H"
    ],
    "a": 3,
    "fig": "img/q/107020_309_55_10.webp"

@@ -286,7 +286,7 @@ window.APP_EXAM_PAPERS['rt-104-2-rt4'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "下列何種呼吸器的通氣模式與Servoi的容積支持型（volume support, VS）通氣相似？①Hamilton Galileo的ASV（adaptive support ventilation） ②Cardinal Avea的PRVC（pressure-regulated volume control） ③Dräger E-4的Autoflow ④Newport E500的VTPS（volume-targeted pressure support）",
+   "q": "下列何種呼吸器的通氣模式與Servoⁱ的容積支持型（volume support, VS）通氣相似？①Hamilton Galileo的ASV（adaptive support ventilation） ②Cardinal Avea的PRVC（pressure-regulated volume control） ③Dräger E-4的Autoflow ④Newport E500的VTPS（volume-targeted pressure support）",
    "o": [
     "①②③④",
     "僅①③④",

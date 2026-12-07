@@ -432,7 +432,7 @@ window.APP_EXAM_PAPERS['loc-104-1-c029'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示之電路，其電晶體參數： μ nCox = 0.5 mA/V2，VTN = 0.8 V；假如 vI = 5 V， φ＝4 V，求2 L準穩態（quasi steady-state）輸出電壓 vO 為何？",
+   "q": "如圖所示之電路，其電晶體參數： μ nCox = 0.5 mA/V²，VTN = 0.8 V；假如 vI = 5 V， φ＝4 V，求準穩態（quasi steady-state）輸出電壓 vO 為何？",
    "o": [
     "5 V",
     "4 V",

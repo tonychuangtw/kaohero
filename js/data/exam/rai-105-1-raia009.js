@@ -166,7 +166,7 @@ window.APP_EXAM_PAPERS['rai-105-1-raia009'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "微分方程式 x 2 2+ 11x + 50 y = 0 之通解為 y = xα [c1 cos(β ln | x |) + c2 sin(β ln | x |)] ，其中 c，1 c2 為任意常dx dx數，求 α + β ：",
+   "q": "微分方程式 x²(d²y/dx²)+11x(dy/dx)+50y=0 之通解為 y=x^α[c₁cos(β ln∣x∣)+c₂sin(β ln∣x∣)]，其中 c₁，c₂ 為任意常數，求 α+β：",
    "o": [
     "−1",
     "0",

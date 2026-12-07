@@ -941,7 +941,7 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
    "q": "有關 Lewis 血型的敘述，下列何者正確？",
    "o": [
     "LE 基因產物可將半乳醣轉移到第一型前驅物質",
-    "LE 基因產物可製造 Lec 抗原",
+    "LE 基因產物可製造 Leᶜ抗原",
     "紅血球本身並不製造 Lewis 抗原，是由血漿中吸附上去的",
     "LE 基因產物不可作用到第二型前驅物質"
    ],
@@ -996,10 +996,10 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
    "type": "single",
    "q": "下表血型抗體鑑定之結果最可能為何？",
    "o": [
-    "Anti-Cw",
+    "Anti-Cʷ",
     "Anti-Ca",
-    "Anti-Lu",
-    "Anti-Fyb"
+    "Anti-Luᵃ",
+    "Anti-Fyᵇ"
    ],
    "a": 0,
    "fig": "img/q/114020_308_0501_70.webp"
@@ -1039,9 +1039,9 @@ window.APP_EXAM_PAPERS['mlt-114-1-mlt2'] = {
    "q": "下列何種抗體是臨床上有意義的溫型抗體，且此抗體不會與經無花果蛋白酶（ficin）處理過的紅血球反應？",
    "o": [
     "Anti-Da",
-    "Anti-Fy",
+    "Anti-Fyᵃ",
     "Anti-M",
-    "Anti-Jka"
+    "Anti-Jkᵃ"
    ],
    "a": 1,
    "exp": "✅ (B) Anti-Fya 為臨床上具意義的溫型抗體，會造成溶血性輸血反應；Duffy 抗原會被 ficin 等蛋白酶破壞，故不與處理過紅血球反應。\n❌ (A) Anti-Da 屬低頻抗原抗體，臨床意義有限，且非典型蛋白酶敏感溫型抗體。\n❌ (C) Anti-M 多為低溫抗體，且 MN 抗原對 ficin 之反應與 Duffy 不同，非本題答案。\n❌ (D) Anti-Jka 雖為溫型抗體，但 Kidd 抗原對 ficin 處理具部分抵抗，與 Duffy 不同。\n📚 出處：AABB Technical Manual 抗體特性章節；Duffy 抗原 ficin 敏感、enzyme-treated RBC。"

@@ -84,12 +84,12 @@ window.APP_EXAM_PAPERS['cus-103-1-cusc010'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "假設社會僅有A、B 兩人，其純公共財對私有財的邊際替代率分別為 MRSA、MRSB，則薩繆爾遜（P. A.Samuelson）所提出的公共財最適提供條件為：",
+   "q": "假設社會僅有A、B 兩人，其純公共財對私有財的邊際替代率分別為 MRS^A、MRS^B，則薩繆爾遜（P. A.Samuelson）所提出的公共財最適提供條件為：",
    "o": [
-    "MRSA＋MRSB＝MRT（公共財對私有財的邊際轉換率）",
-    "MRSA－MRSB＝MRT",
-    "MRSA×MRSB＝MRT",
-    "MRSA÷MRSB＝MRT"
+    "MRS^A＋MRS^B＝MRT（公共財對私有財的邊際轉換率）",
+    "MRS^A－MRS^B＝MRT",
+    "MRS^A×MRS^B＝MRT",
+    "MRS^A÷MRS^B＝MRT"
    ],
    "a": 0
   },

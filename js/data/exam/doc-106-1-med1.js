@@ -1198,10 +1198,10 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
    "type": "single",
    "q": "關於原核細胞蛋白質合成的啟始階段（initiation stage），下列敘述何者正確？",
    "o": [
-    "fMet-tRNA fMet可同時使用在蛋白質合成的啟始（initiation）與延伸（elongation）階段 i",
-    "fMet-tRNA fMet結合在80S起始複合體的P位置（P site） i",
+    "fMet-tRNA_i^fMet 可同時使用在蛋白質合成的啟始（initiation）與延伸（elongation）階段",
+    "fMet-tRNA_i^fMet結合在80S起始複合體的P位置（P site）",
     "mRNA 5'端的Shine-Dalgarno sequence會與30S核糖體（30S ribosome）中的16S rRNA 3'端配對",
-    "起始因子（initiation factor）IF1會促進fMet-tRNA fMet結合在A位置 i"
+    "起始因子（initiation factor）IF1會促進fMet-tRNA_i^fMet 結合在A位置"
    ],
    "a": 2,
    "exp": "✅ (C) 原核 mRNA 5′ 端的 Shine-Dalgarno 序列會與 30S 小次單元中「16S rRNA 的 3′ 端」互補配對，把核糖體正確定位在起始密碼子上——這是原核轉譯起始的核心機制。\n❌ (A) 甲醯甲硫胺酸轉運 RNA 專用於「起始」；延伸階段用的是另一種普通的甲硫胺酸轉運 RNA。\n❌ (B) 原核的起始複合體是 70S（由 30S 與 50S 組成），80S 是真核的。\n❌ (D) 起始因子 IF1 的作用是「擋住」A 位，確保起始轉運 RNA 進入 P 位。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. Protein Metabolism（Initiation of translation in bacteria）。"

@@ -924,10 +924,10 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt2'] = {
    "type": "single",
    "q": "國外之抗體篩檢試劑紅血球，無法測出下列何種抗體？",
    "o": [
-    "anti-Jka",
-    "anti-Lua",
-    "anti-Lea",
-    "anti-Mia"
+    "anti-Jkᵃ",
+    "anti-Luᵃ",
+    "anti-Leᵃ",
+    "anti-Miᵃ"
    ],
    "a": 3,
    "exp": "✅ (D) 國外抗體篩檢紅血球通常為O型、表現常見抗原，但多不含Mia（Miltenberger抗原，常見於東亞族群），故無法測出anti-Mia，需使用含Mia抗原的國人篩檢細胞。\n❌ (A) anti-Jka屬常見不規則抗體，國外篩檢細胞多具Jk^a抗原，可測出。\n❌ (B) anti-Lua為常見低頻抗體，篩檢細胞通常含Lu^a，可測出。\n❌ (C) anti-Lea使用含Le^a抗原之O型篩檢細胞即可檢出。\n📚 出處：血庫學教科書，抗體篩檢紅血球抗原組成；Mia為東亞特有高頻抗原、需華人篩檢細胞。"
@@ -940,8 +940,8 @@ window.APP_EXAM_PAPERS['mlt-105-2-mlt2'] = {
    "o": [
     "P₁",
     "P₂",
-    "P1k",
-    "P2k"
+    "P₁ᵏ",
+    "P₂ᵏ"
    ],
    "a": 1,
    "exp": "✅ (B) 國人P血型系統以P2表現型最常見（約占多數人口），P1次之，P1k與P2k極為罕見。\n❌ (A) P1表現型頻率低於P2，非最常見。\n❌ (C) P1k（P1＋Pk，缺P）為極罕見的null相關表現型。\n❌ (D) P2k更罕見，屬P系統稀少表現型。\n📚 出處：血庫學P血型系統章節；台灣/東亞族群P1、P2分布資料。"

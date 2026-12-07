@@ -1186,7 +1186,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med1'] = {
     "需要mRNA、核糖體（ribosome）與aminoacyl-tRNA的參與",
     "mRNA必須具有5'端帽結構（5'cap structure）或internal ribosome entry site（IRES）才能參與啟始作用",
     "核糖體的大與小兩個次單元（large and small subunits）必須形成完整的核糖體（ribosome）才能與mRNA結合",
-    "啟始階段需要的aminoacyl-tRNA是Met-tRNAiMet"
+    "啟始階段需要的aminoacyl-tRNA是Met-tRNA_i^Met"
    ],
    "a": 2,
    "exp": "✅ (C) 錯的是這一項：真核細胞的啟始是「小次單元（40S）連同起始 tRNA 與起始因子先結合到 mRNA 的 5' 帽並掃描到起始密碼」，確認 AUG 之後 60S 大次單元才加入形成 80S；不是先組成完整核糖體再去找 mRNA。\n❌ (A) 啟始階段確實需要 mRNA、核糖體次單元與胺醯 tRNA，敘述正確。\n❌ (B) 真核 mRNA 靠 5' 帽被 eIF4E 辨識，某些病毒 mRNA 則利用 IRES 直接招募核糖體，敘述正確。\n❌ (D) 啟始用的是特殊的 Met-tRNAi（與延長期用的 Met-tRNA 不同），敘述正確。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch. Protein Metabolism（Initiation of translation in eukaryotes）。"

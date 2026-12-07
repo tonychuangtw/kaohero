@@ -134,7 +134,7 @@ window.APP_EXAM_PAPERS['rt-109-1-rt4'] = {
    "o": [
     "以電流產生磁場的大小控制氣流量",
     "可以微調送到病人的氣流量",
-    "Puritan Bennett 840和Servoi都採用此氣流控制閥",
+    "Puritan Bennett 840和Servoⁱ都採用此氣流控制閥",
     "無法連動病人的呼吸反應以控制氣流量"
    ],
    "a": 3,

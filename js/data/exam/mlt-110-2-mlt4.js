@@ -891,7 +891,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt4'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "有關Scrapie-like prion protein（PrPsc）的敘述，下列何者錯誤？",
+   "q": "有關Scrapie-like prion protein（PrP^sc）的敘述，下列何者錯誤？",
    "o": [
     "不具抗原性",
     "不會引發發炎反應",

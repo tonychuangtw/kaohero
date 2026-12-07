@@ -335,7 +335,7 @@ window.APP_EXAM_PAPERS['cus-103-1-cusa020'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "假設 t 期大蒜的市場供給函數為 Q t =A+aPt-1，a > 0，需求函數為 Q t =B － bPt，b > 0。市場穩定均衡存在的條件為：",
+   "q": "假設 t 期大蒜的市場供給函數為 Q_t^S =A+aP_(t-1)，a > 0，需求函數為 Q_t^D =B － bPt，b > 0。市場穩定均衡存在的條件為：",
    "o": [
     "a>b",
     "a=b",

@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt4'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列有關 Simen's Servoi 呼吸器的壓力調節容積控制（pressure regulated volume control，PRVC）通氣模式的敘述，何者錯誤？",
+   "q": "下列有關 Simen's Servoⁱ 呼吸器的壓力調節容積控制（pressure regulated volume control，PRVC）通氣模式的敘述，何者錯誤？",
    "o": [
     "以容積做為通氣調整的目標",
     "每一次呼吸均保障其給予足夠的容積",
@@ -521,7 +521,7 @@ window.APP_EXAM_PAPERS['rt-106-2-rt4'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "病人使用 Maquet Servoi呼吸器，使用壓力控制型（pressure control）模式。當你將〝PC ABOVE PEEP〞向下調降時，面板紅燈亮起，同時〝LOW EXPIRATORY MINUTE VOLUME〞 警示也出現。最可能的原因是：",
+   "q": "病人使用 Maquet Servoⁱ 呼吸器，使用壓力控制型（pressure control）模式。當你將〝PC ABOVE PEEP〞向下調降時，面板紅燈亮起，同時〝LOW EXPIRATORY MINUTE VOLUME〞 警示也出現。最可能的原因是：",
    "o": [
     "氣道壓太低",
     "病人沒有呼吸",

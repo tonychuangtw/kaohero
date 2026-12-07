@@ -1196,7 +1196,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med1'] = {
    "n": 85,
    "pt": 1,
    "type": "single",
-   "q": "擺動假說（wobble hypothesis）允許某些tRNA識別多個密碼子（codon）。在酵母菌中，一個tRNAArg具有反密碼子（anticodon）(5')ICG，此tRNAArg應可識別下列那一個精胺酸（arginine）密碼子？",
+   "q": "擺動假說（wobble hypothesis）允許某些tRNA識別多個密碼子（codon）。在酵母菌中，一個tRNA^Arg具有反密碼子（anticodon）(5')ICG，此tRNA^Arg應可識別下列那一個精胺酸（arginine）密碼子？",
    "o": [
     "(5')CGA",
     "(5')AGC",

@@ -913,7 +913,7 @@ window.APP_EXAM_PAPERS['mlt-115-2-mlt2'] = {
     "抗體鑑定細胞組（panel cells）為 O 型紅血球",
     "若凝集反應發生在室溫，通常不具臨床意義",
     "anti-human globulin（AHG）試劑用於偵測 IgM 抗體a",
-    "在臺灣 anti-Mi 為常檢出之不規則抗體之一"
+    "在臺灣 anti-Miᵃ為常檢出之不規則抗體之一"
    ],
    "a": 2,
    "exp": "✅ (C) AHG 試劑用於偵測已附著於紅血球上的 IgG 或補體（即間接／直接抗球蛋白試驗），IgM 抗體多在室溫食鹽水階段即引起凝集，不需要 AHG，故敘述錯誤。\n❌ (A) 抗體鑑定用的 panel cells 確為 O 型紅血球，以避免與病患 ABO 抗體反應。\n❌ (B) 室溫（立即）凝集多為 IgM 冷型抗體，通常無臨床輸血意義。\n❌ (D) 臺灣國人常檢出的不規則抗體確以 anti-Mi（Miltenberger）最常見。\n📚 出處：血庫學不規則抗體篩檢與鑑定、AHG 試驗原理"

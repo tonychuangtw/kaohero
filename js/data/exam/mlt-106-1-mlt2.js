@@ -714,7 +714,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
     "APTT的報告以INR來表示",
     "INR越高，表示凝血所需時間越長",
     "會隨著口服抗凝劑劑量增強，INR值下降",
-    "INR＝（mean normal PT／patient PT）ISI"
+    "INR＝（mean normal PT／patient PT）^ISI"
    ],
    "a": 1,
    "exp": "✅ (B) INR 為 PT 的標準化表示，INR 越高代表凝血所需時間越長、抗凝效果越強。\n❌ (A) INR 用於報告 PT，而非 APTT；APTT 以秒數或 ratio 表示。\n❌ (C) 口服抗凝劑增強時 PT 延長、INR 上升而非下降。\n❌ (D) 公式應為 INR＝（patient PT／mean normal PT）^ISI，選項分子分母顛倒。\n📚 出處：Henry's Clinical Diagnosis and Management by Laboratory Methods，Prothrombin Time 與 INR 章節。"
@@ -895,7 +895,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
    "o": [
     "以傳統三階段法進行之抗體鑑定",
     "探討藥物引起之免疫溶血",
-    "檢測Du血型",
+    "檢測Dᵘ血型",
     "ABO定型之反向定型"
    ],
    "a": 1,
@@ -1017,7 +1017,7 @@ window.APP_EXAM_PAPERS['mlt-106-1-mlt2'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "如果病患有不規則抗體anti-E、anti-Mia，血庫大約需由多少單位進行大交叉試驗才有機會合到二單位紅血球？",
+   "q": "如果病患有不規則抗體anti-E、anti-Miᵃ，血庫大約需由多少單位進行大交叉試驗才有機會合到二單位紅血球？",
    "o": [
     "3單位",
     "4單位",

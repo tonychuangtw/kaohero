@@ -568,7 +568,7 @@ window.APP_EXAM_PAPERS['mlt-107-2-mlt2'] = {
    "type": "single",
    "q": "抗體篩檢細胞SI、SII如下表，若以木瓜酵素（papain）處理後，則下列關於血型抗體反應改變的敘述，何者正確？",
    "o": [
-    "anti-Jka與SI之反應變弱",
+    "anti-Jkᵃ與SI之反應變弱",
     "anti-M與SII之反應變弱",
     "anti-D與SI之反應變弱",
     "anti-E與SI之反應變強"

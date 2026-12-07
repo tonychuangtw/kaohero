@@ -978,12 +978,12 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "有關Mia抗原的敘述，下列何者正確？",
+   "q": "有關Miᵃ抗原的敘述，下列何者正確？",
    "o": [
     "屬於Rh相關抗原",
     "組成分子為醣類",
-    "捐血中心提供的抗體篩檢細胞可以偵測anti-Mia抗體",
-    "國人Mia抗原頻率為＜1%"
+    "捐血中心提供的抗體篩檢細胞可以偵測anti-Miᵃ抗體",
+    "國人Miᵃ抗原頻率為＜1%"
    ],
    "a": 2,
    "exp": "✅ (C) 台灣捐血中心提供的抗體篩檢細胞含 Mia 抗原陽性細胞，可偵測到 anti-Mia 抗體，故此敘述正確。\n❌ (A) Mia（Miltenberger 系統）不屬 Rh 相關抗原，而是獨立於 Rh 的抗原系統（Miltenberger）。\n❌ (B) Mia 抗原表位位於醣蛋白（GP Mur、GP MiIII 等）上，非單純醣類。\n❌ (D) 國人 Mia 抗原頻率相當高（約 7% 以上），並非 <1%。\n📚 出處：AABB Technical Manual Miltenberger/Mia 抗原章節；台灣 Mia 抗原盛行率與篩檢細胞。"
@@ -997,7 +997,7 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
     "Anti-M是IgM抗體",
     "Anti-N的抗體反應溫度是37℃",
     "Anti-K是IgM抗體",
-    "Anti-Lea的抗體反應溫度是37℃"
+    "Anti-Leᵃ的抗體反應溫度是37℃"
    ],
    "a": 0,
    "exp": "✅ (A) Anti-M 為自然發生的 IgM 抗體，常於室溫反應，敘述正確。\n❌ (B) Anti-N 亦為 IgM，反應溫度為室溫（約 20~24°C），非 37°C。\n❌ (C) Anti-K 屬 Kell 系統，主要為 IgG，非 IgM。\n❌ (D) Anti-Lea 為 IgM 冷型抗體，反應溫度為室溫，非 37°C。\n📚 出處：AABB Technical Manual 血型抗體特性章節；MNS、Kell、Lewis 抗體免疫球蛋白類別與反應溫度。"
@@ -1078,10 +1078,10 @@ window.APP_EXAM_PAPERS['mlt-112-2-mlt2'] = {
    "type": "single",
    "q": "醫檢師作ABO及RhD血型正向檢驗，其中加黃色試劑無反應，藍色試劑有反應，無色透明試劑無反應；則病人血型最可能為何？",
    "o": [
-    "A型RhD血型，須加作Du test（weak D test）",
-    "A型RhD陽性，不須加作Du test（weak D test）",
-    "B型RhD血型，須加作Du test（weak D test）",
-    "B型RhD陰性，不須加作Du test（weak D test）"
+    "A型RhD血型，須加作Dᵘ test（weak D test）",
+    "A型RhD陽性，不須加作Dᵘ test（weak D test）",
+    "B型RhD血型，須加作Dᵘ test（weak D test）",
+    "B型RhD陰性，不須加作Dᵘ test（weak D test）"
    ],
    "a": 0,
    "exp": "✅ (A) 黃色試劑測 anti-A、藍色試劑測 anti-B；黃色無反應、藍色有反應表示病人為 A 型；抗 D（無色透明試劑）無反應，須加作 Du（weak D）試驗確認是否為弱 D 或真陰性，故選 A。\n❌ (B) RhD 無反應不可直接判為陽性，必須加作 weak D。\n❌ (C) 藍色有反應、黃色無反應代表 A 型而非 B 型。\n❌ (D) 分型錯誤，且 RhD 無反應仍須加作 weak D。\n📚 出處：AABB Technical Manual ABO/RhD 分型章節；正向分型試劑顏色與 weak D 試驗。"

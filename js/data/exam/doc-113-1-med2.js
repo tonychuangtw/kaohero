@@ -173,12 +173,12 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "藉由血清學的方式無法檢驗出正常的 prion（PrP）與異常的 prion（PrP）的差異。一種新的檢驗方式稱作 SC “real-time quaking-induced conversion（RT-QuIC）”，可以快速檢驗出檢體內是否含有 PrP 。這是利用 prion 的那一種特性？",
+   "q": "藉由血清學的方式無法檢驗出正常的 prion（PrP^C）與異常的 prion（PrP^SC）的差異。一種新的檢驗方式稱作“real-time quaking-induced conversion（RT-QuIC）”，可以快速檢驗出檢體內是否含有 PrP^SC。這是利用 prion 的那一種特性？",
    "o": [
-    "PrPC 會聚集成纖絲（prion fibril）",
-    "PrPSC 會聚集成纖絲（prion fibril）",
-    "PrPC 會將 PrPSC 轉換成 PrPC",
-    "PrPSC 的蛋白質半衰期較 PrPC 短"
+    "PrP^C 會聚集成纖絲（prion fibril）",
+    "PrP^SC 會聚集成纖絲（prion fibril）",
+    "PrP^C 會將 PrP^SC 轉換成 PrP^C",
+    "PrP^SC 的蛋白質半衰期較 PrP^C 短"
    ],
    "a": 1,
    "exp": "✅ (B) 異常型普里昂蛋白會聚集成纖絲：此檢測把重組的正常型蛋白當受質，若檢體中含有異常型，就會以「種子」之姿誘導受質錯誤摺疊並堆疊成類澱粉纖絲，再用硫黃素 T 螢光即時偵測——反覆震盪的目的正是把長纖絲打斷以增加種子數，指數放大訊號。\n❌ (A) 正常型會聚集成纖絲：正常型是可溶的 α 螺旋構型，本身不會自發聚集。\n❌ (C) 正常型會將異常型轉換成正常型：轉換方向恰好相反，是異常型把正常型帶壞。\n❌ (D) 異常型半衰期較短：異常型富含 β 摺板、抗蛋白酶分解，半衰期反而長得多。\n📚 出處：Atarashi 等，《Nature Medicine》2011；Harrison《Principles of Internal Medicine》第 21 版，普里昂疾病診斷章。"

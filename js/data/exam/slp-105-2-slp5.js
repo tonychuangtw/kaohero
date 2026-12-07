@@ -546,7 +546,7 @@ window.APP_EXAM_PAPERS['slp-105-2-slp5'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "語言治療師採用傳統刺激治療法（stimulus therapy）的程序，為兒童選擇兩個不同特質的語音/th/與/ŋ/為目標音，預期其他錯誤構音會受到類化而自然復原，語言治療師可能採用的是：",
+   "q": "語言治療師採用傳統刺激治療法（stimulus therapy）的程序，為兒童選擇兩個不同特質的語音/tʰ/與/ŋ/為目標音，預期其他錯誤構音會受到類化而自然復原，語言治療師可能採用的是：",
    "o": [
     "運動知覺治療法（motokinesthetic approach）",
     "楔型治療法（wedge approach）",

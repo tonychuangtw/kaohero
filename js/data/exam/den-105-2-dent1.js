@@ -1117,7 +1117,7 @@ window.APP_EXAM_PAPERS['den-105-2-dent1'] = {
    "q": "大腸桿菌（E. coli）合成蛋白質過程中，形成70S ribosomal initiation complex不需要下列何者？",
    "o": [
     "EF-Tu",
-    "formylmethionyl-tRNAfMet",
+    "formylmethionyl-tRNA^fMet",
     "mRNA",
     "GTP"
    ],

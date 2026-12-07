@@ -128,7 +128,7 @@ window.APP_EXAM_PAPERS['cus-104-1-cusb019'] = {
     "O(n)",
     "O(n²)",
     "O(n log n)",
-    "O(2n)"
+    "O(2ⁿ)"
    ],
    "a": 3
   },

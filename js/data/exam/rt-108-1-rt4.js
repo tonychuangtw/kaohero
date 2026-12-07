@@ -605,7 +605,7 @@ window.APP_EXAM_PAPERS['rt-108-1-rt4'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "雙相氣道正壓通氣（BiPAP/APRV）模式近來廣泛的使用於急性呼吸衰竭的病人，其名稱因呼吸器廠牌而異，下列選項的搭配，何者正確？①Hamilton-G5：DuoPAP ②Dräger EvitaXL：APRV ③PB840：Biphasic ④Maquet Servoi：BiLevel ⑤CareFusion AVEA：Bi-vent",
+   "q": "雙相氣道正壓通氣（BiPAP/APRV）模式近來廣泛的使用於急性呼吸衰竭的病人，其名稱因呼吸器廠牌而異，下列選項的搭配，何者正確？①Hamilton-G5：DuoPAP ②Dräger EvitaXL：APRV ③PB840：Biphasic ④Maquet Servoⁱ：BiLevel ⑤CareFusion AVEA：Bi-vent",
    "o": [
     "僅①②",
     "僅③⑤",

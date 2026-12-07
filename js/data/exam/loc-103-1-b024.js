@@ -433,7 +433,7 @@ window.APP_EXAM_PAPERS['loc-103-1-b024'] = {
    "o": [
     "O(n²)",
     "O(log n)",
-    "O(log nn)",
+    "O(log nⁿ)",
     "O(n)"
    ],
    "a": 0,

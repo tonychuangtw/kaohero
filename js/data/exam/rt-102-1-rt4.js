@@ -668,7 +668,7 @@ window.APP_EXAM_PAPERS['rt-102-1-rt4'] = {
    "o": [
     "Cardinal Avea 的 PRVC A/C",
     "Dräger Evita 4 的 PCV+",
-    "Maquet Servoi 的 VS",
+    "Maquet Servoⁱ 的 VS",
     "Hamilton Galileo 的 ASV"
    ],
    "a": 2,

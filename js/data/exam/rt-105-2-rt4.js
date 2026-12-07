@@ -217,7 +217,7 @@ window.APP_EXAM_PAPERS['rt-105-2-rt4'] = {
    "type": "single",
    "q": "下列各種保證潮氣容積（volume-assured）的通氣模式中，何者的潮氣容積調整是在該次呼吸完成？",
    "o": [
-    "Servoi PRVC（pressure-regulated volume control）",
+    "Servoⁱ PRVC（pressure-regulated volume control）",
     "Galieo APV（adaptive pressure ventilation）",
     "Bird vela VAPS（volume-assured pressure support）",
     "Evita 4 autoflow"

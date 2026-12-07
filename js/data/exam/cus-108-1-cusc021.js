@@ -230,9 +230,9 @@ window.APP_EXAM_PAPERS['cus-108-1-cusc021'] = {
    "type": "single",
    "q": "下列 Big-O 的大小排列何者正確？",
    "o": [
-    "O(n)< O(n!)< O(2n)",
-    "O(log n)< O(n)< O(2n)< O(n!)",
-    "O(n log n)< O(2n)< O(n¹⁰)",
+    "O(n)< O(n!)< O(2ⁿ)",
+    "O(log n)< O(n)< O(2ⁿ)< O(n!)",
+    "O(n log n)< O(2ⁿ)< O(n¹⁰)",
     "O(1)< O(n)< O(log n)< O(n²)"
    ],
    "a": 1

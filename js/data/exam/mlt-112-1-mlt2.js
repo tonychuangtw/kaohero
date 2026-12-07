@@ -1091,7 +1091,7 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt2'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "Le 基因產物的功能是將 L-fucose 鍵結至下列何者？①Lea ②Leb ③Lec ④Led",
+   "q": "Le 基因產物的功能是將 L-fucose 鍵結至下列何者？①Leᵃ ②Leᵇ ③Leᶜ ④Leᵈ",
    "o": [
     "①②",
     "①③",

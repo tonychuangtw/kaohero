@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt2'] = {
    "type": "single",
    "q": "有關血庫抗體篩檢所使用之紅血球試劑，下列敘述何者正確？",
    "o": [
-    "臺灣市售的試劑紅血球（screening cells），都不含Mi.III及Dia抗原",
+    "臺灣市售的試劑紅血球（screening cells），都不含Mi.III及Diᵃ抗原",
     "試劑紅血球（screening cells）為A型紅血球懸浮液",
     "病患紅血球可以用來進行抗體篩檢",
     "依規定，試劑紅血球（screening cells）必須帶有至少18種常見的紅血球抗原"
@@ -1016,7 +1016,7 @@ window.APP_EXAM_PAPERS['mlt-113-2-mlt2'] = {
     "Anti-V",
     "Anti-C",
     "Anti-P₁",
-    "Anti- Fya"
+    "Anti- Fyᵃ"
    ],
    "a": 3,
    "exp": "✅ (D) 依抗體鑑定表格，反應陽性的紅血球帶有 Fya 抗原、而陰性者不帶，或經酵素/其他處理後呈典型模式，比對後最符合 anti-Fya 的特異性，故選 D。\n❌ (A) anti-V 對應 V 抗原，與表列反應型態不符。\n❌ (B) anti-C 為 Rh 系統，陽性紅血球應呈 C 抗原對應模式，與本表不符。\n❌ (C) anti-P1 常見於低溫抗體，反應型態與表中比對結果不合。\n📚 出處：血庫學抗體鑑定（antibody identification）；依 panel cells 抗原欄與反應結果判讀特異性。",

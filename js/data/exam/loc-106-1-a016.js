@@ -182,10 +182,10 @@ window.APP_EXAM_PAPERS['loc-106-1-a016'] = {
    "type": "single",
    "q": "假設龍眼和蜂蜜市場均為完全競爭市場，MP 為邊際產量（Marginal Product），VMP 為邊際產值（Value of Marginal Product），下列何者是龍眼樹種植者（X）在肥料（f）之投入對蜂蜜生產者（Y）所產生之外部性？",
    "o": [
-    "MPfX",
-    "MPfY",
-    "VMPfX",
-    "VMPfY"
+    "MP_f^X",
+    "MP_f^Y",
+    "VMP_f^X",
+    "VMP_f^Y"
    ],
    "a": 3,
    "exp": "✅ (D) 外部性的大小應以肥料投入對蜂蜜生產所增產出的「價值」衡量，即 Y 部門對 f 的邊際產值。\n❌ (A) MPfX 為肥料對龍眼生產的邊際產量，屬內部效果。\n❌ (B) MPfY 僅為實物產量，未反映價值。\n❌ (C) VMPfX 為龍眼生產者自身的邊際產值。\n📚 出處：正的生產外部性。"

@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raic016'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "圖中電晶體 M1 之 μnCox(W/L)=0.5 mA/V2，臨界電壓 VT =0.8 V，若忽略通道調變效應且 M1 維持操作在飽和區（saturation region），則 VB 的最大值為何？",
+   "q": "圖中電晶體 M1 之 μnCox(W/L)=0.5 mA/V²，臨界電壓 VT =0.8 V，若忽略通道調變效應且 M1 維持操作在飽和區（saturation region），則 VB 的最大值為何？",
    "o": [
     "1.6 V",
     "2.0 V",
@@ -458,7 +458,7 @@ window.APP_EXAM_PAPERS['rai-107-1-raic016'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示具有反交聯電容器 C1 的增強型 MOSFET 放大器中 μnCox(W/L)=4 mA/V2，流經 3 kΩ 的直流偏壓電流為 2 mA，輸入交流弦波信號 vi 的振幅為 0.2 V ，輸出交流信號的振幅為多少？",
+   "q": "如圖所示具有反交聯電容器 C1 的增強型 MOSFET 放大器中 μnCox(W/L)=4 mA/V²，流經 3 kΩ 的直流偏壓電流為 2 mA，輸入交流弦波信號 vi 的振幅為 0.2 V ，輸出交流信號的振幅為多少？",
    "o": [
     "0.8 V",
     "2 V",

@@ -861,12 +861,12 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt4'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列有關Cellular prion protein（PrPc）及Scrapie-like prion protein（PrPsc）的比較，何者正確？",
+   "q": "下列有關Cellular prion protein（PrP^c）及Scrapie-like prion protein（PrP^sc）的比較，何者正確？",
    "o": [
-    "PrPsc結構是Multimeric",
-    "PrPsc對protease處理是 sensitive",
-    "PrPsc位於plasma membrane",
-    "PrPsc代謝比PrPc快（代謝時間短）"
+    "PrP^sc結構是Multimeric",
+    "PrP^sc對protease處理是 sensitive",
+    "PrP^sc位於plasma membrane",
+    "PrP^sc代謝比PrP^c快（代謝時間短）"
    ],
    "a": 0,
    "exp": "✅ (A) 說明：PrPsc 由 PrPc 構型改變而成，多個 β-sheet 結構分子聚集堆疊形成 multimeric（多聚體）澱粉樣斑塊，故正確。\n❌ (B) PrPsc 對 protease（proteinase K）具高度抗性（resistant），PrPc 才是 sensitive，故敘述錯誤。\n❌ (C) 位於 plasma membrane 的是正常 PrPc（GPI-anchored），PrPsc 主要堆積於腦組織細胞內外形成斑塊。\n❌ (D) PrPsc 代謝極慢、不易被降解而累積，PrPc 代謝快（半衰期短），故敘述相反。\n📚 出處：Murray Medical Microbiology 病毒學章節 Prion（PrPc 與 PrPsc 構型、抗蛋白酶與代謝特性）。"
@@ -875,7 +875,7 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt4'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列有關Scrapie-like prion protein（PrPsc）的敘述，何者錯誤？",
+   "q": "下列有關Scrapie-like prion protein（PrP^sc）的敘述，何者錯誤？",
    "o": [
     "無nucleic acid存在",
     "無法以UV照射來去除其傳染力",

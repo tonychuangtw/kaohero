@@ -86,10 +86,10 @@ window.APP_EXAM_PAPERS['cus-108-1-cusb020'] = {
    "type": "single",
    "q": "假設公共財為 G，私有財為 X，社會上有 A、B 二人，下列何者為公共財之效率提供條件？",
    "o": [
-    "MRSAGX=MRSBGX= MRTGX",
-    "MRSAGX+MRSBGX= MRTGX",
-    "MRSAGX+MRSBGX= MRTAGX+MRTBGX",
-    "MRSAGX=MRSBGX= MRTAGX+MRTBGX"
+    "MRS_GX^A=MRS_GX^B=MRT_GX",
+    "MRS_GX^A+MRS_GX^B=MRT_GX",
+    "MRS_GX^A+MRS_GX^B=MRT_GX^A+MRT_GX^B",
+    "MRS_GX^A=MRS_GX^B=MRT_GX^A+MRT_GX^B"
    ],
    "a": 1
   },

@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "L’Hôtel Excelsior Latin vous remercie par avance de bien vouloir ＿＿＿ leshchambres au plus tard pour 11 00.",
+   "q": "L’Hôtel Excelsior Latin vous remercie par avance de bien vouloir ＿＿＿ les chambres au plus tard pour 11h00.",
    "o": [
     "délibérer",
     "libérer",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['tou-108-1-l006'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "A : En France, on ＿＿＿ à 20 00.B : Ah bon ! C’est si tard ? Nous, à Taïwan, ça se fait à 18h00 !",
+   "q": "A : En France, on ＿＿＿ à 20h00.\nB : Ah bon ! C’est si tard ? Nous, à Taïwan, ça se fait à 18h00 !",
    "o": [
     "déjeune",
     "dîne",

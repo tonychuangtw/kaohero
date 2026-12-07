@@ -734,7 +734,7 @@ window.APP_EXAM_PAPERS['mlt-107-1-mlt5'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "甲基化的DNA序列5'-ATCTAAmCG-3' 經bisulfite處理，PCR增幅，由pyrosequencing所得結果為何？",
+   "q": "甲基化的DNA序列5'-ATCTAAᵐCG-3' 經bisulfite處理，PCR增幅，由pyrosequencing所得結果為何？",
    "o": [
     "5'-ATCTAATG-3'",
     "5'-ATTTAACG-3'",

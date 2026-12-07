@@ -1008,7 +1008,7 @@ window.APP_EXAM_PAPERS['mlt-104-2-mlt2'] = {
    "o": [
     "anti-D",
     "anti-A,B",
-    "anti-Mia",
+    "anti-Miᵃ",
     "anti-C"
    ],
    "a": 1,

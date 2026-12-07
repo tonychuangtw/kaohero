@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['loc-102-1-a005'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "在盧卡斯模型（Lucas model）中，當實際物價水準（p）與預期物價水準（pe）的相對比率（p/pe）上升時，則實際的實質 GDP：",
+   "q": "在盧卡斯模型（Lucas model）中，當實際物價水準（p）與預期物價水準（p^e）的相對比率（p/p^e）上升時，則實際的實質 GDP：",
    "o": [
     "小於自然實質 GDP",
     "大於自然實質 GDP",

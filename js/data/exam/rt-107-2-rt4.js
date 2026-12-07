@@ -497,7 +497,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "q": "下列何種呼吸器可經改裝，以供核磁共振檢查時使用？",
    "o": [
     "Maquet Servo 300",
-    "Maquet Servoi",
+    "Maquet Servoⁱ",
     "Cardinal VELA",
     "Cardinal AVEA"
    ],
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['rt-107-2-rt4'] = {
    "type": "single",
    "q": "新式的微電腦呼吸器所提供的脫離模式中，何者使用病人的通氣狀態作為呼吸器自動脫離的參數？",
    "o": [
-    "Marquet Seveoi 的 NAVA",
+    "Marquet Seveoⁱ 的 NAVA",
     "Dräger Evita XL 的 Smart Care",
     "Hamilton G5 的 ASV",
     "PB 840 的 PAV"

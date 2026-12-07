@@ -891,7 +891,7 @@ window.APP_EXAM_PAPERS['pha-102-1-ph3'] = {
    "q": "一藥物經靜脈注射（IV bolus）給藥後，可以用一室動力學（one-compartment model）模式來描述其在體內之性質，且其排除速率是依一階次過程（first-order process），下列對於該藥之動力學相關方程式敘述何者正確？（k：排除速率常數；C：血中藥物濃度）",
    "o": [
     "dC/dt = - k",
-    "C = C₀ - ekt",
+    "C = C₀ - e^(kt)",
     "log C = log C₀ – (kt/2.3)",
     "ln C = ln C₀ – (kt/2.3)"
    ],

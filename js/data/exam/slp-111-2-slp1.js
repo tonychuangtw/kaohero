@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['slp-111-2-slp1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "下列語音中 /p/、/ph/、/m/、/f/、/t/、/th/、/n/、/l/ ，有幾個語音具有嗓音條帶（voice bar）聲學特徵？",
+   "q": "下列語音中 /p/、/pʰ/、/m/、/f/、/t/、/tʰ/、/n/、/l/ ，有幾個語音具有嗓音條帶（voice bar）聲學特徵？",
    "o": [
     "2",
     "3",

@@ -1007,9 +1007,9 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt2'] = {
    "type": "single",
    "q": "國人需要輸血時，若檢出下列何種不規則抗體，則會最難找到適用之血品？",
    "o": [
-    "Anti-Fya",
-    "Anti-Mia",
-    "Anti-JKa",
+    "Anti-Fyᵃ",
+    "Anti-Miᵃ",
+    "Anti-JKᵃ",
     "Anti-E"
    ],
    "a": 0,

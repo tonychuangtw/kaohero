@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "Le petit-déjeuner est servi dans le hall d’entrée de l’hôtel. Son prix est déjà ＿＿＿ danscelui de la chambre.",
+   "q": "Le petit-déjeuner est servi dans le hall d’entrée de l’hôtel. Son prix est déjà ＿＿＿ dans celui de la chambre.",
    "o": [
     "convenu",
     "contexte",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['tou-109-1-d006'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "A Taïwan, nous n’avons pas la même façon de nommer les étages qu’en Europe. Parexemple, nous n’avons pas de ＿＿＿ , mais nous commençons directement par le lerétage.",
+   "q": "A Taïwan, nous n’avons pas la même façon de nommer les étages qu’en Europe. Par exemple, nous n’avons pas de ＿＿＿ , mais nous commençons directement par le 1er étage.",
    "o": [
     "étage de sol",
     "rez-de-chaussée",

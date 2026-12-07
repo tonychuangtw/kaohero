@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['tou-108-1-d006'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "L’île de Taïwan était connue dans l’Occident sous le nom de Formose jusqu’à la findu XXe siècle à cause des marins ＿＿＿ .",
+   "q": "L’île de Taïwan était connue dans l’Occident sous le nom de Formose jusqu’à la fin du XXe siècle à cause des marins ＿＿＿ .",
    "o": [
     "portugais",
     "français",

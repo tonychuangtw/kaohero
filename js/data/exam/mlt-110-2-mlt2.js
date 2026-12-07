@@ -687,7 +687,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt2'] = {
     "與PNH（paroxysmal nocturnal hemoglobinuria）有關",
     "屬於globoside",
     "與parvovirus B19感染有關",
-    "缺乏P抗原者，可能產生anti-PP₁Pk"
+    "缺乏P抗原者，可能產生anti-PP₁Pᵏ"
    ],
    "a": 0,
    "exp": "✅ (A) P 抗原與 PNH 無關。PNH 是 GPI 錨定蛋白（如 CD55、CD59）缺乏造成，屬後天紅血球膜缺陷，與 P 血型抗原無因果關係，故此敘述錯誤。\n❌ (B) P（P1、Pk、P）抗原屬 globoside 醣脂類，敘述正確。\n❌ (C) P 抗原為 parvovirus B19 的受體，感染與 P 抗原有關，正確。\n❌ (D) 缺乏 P 抗原者可能產生 anti-PP1Pk（anti-Tja），正確。\n📚 出處：P 血型系統；P 抗原為 parvovirus B19 受體、anti-PP1Pk（AABB Technical Manual）。"
@@ -752,7 +752,7 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt2'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "weak D（Du）的紅血球在下列那些階段或方法中會產生hemagglutination的現象？①saline phase ②37℃phase ③AHG phase ④polybrene method",
+   "q": "weak D（Dᵘ）的紅血球在下列那些階段或方法中會產生hemagglutination的現象？①saline phase ②37℃phase ③AHG phase ④polybrene method",
    "o": [
     "①②",
     "①③",

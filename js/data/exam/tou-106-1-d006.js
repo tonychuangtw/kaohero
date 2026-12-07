@@ -736,8 +736,8 @@ window.APP_EXAM_PAPERS['tou-106-1-d006'] = {
    "q": "La cathédrale Notre-Dame de Paris a été construite ＿＿＿ .",
    "o": [
     "aux Xe et XIe siècles",
-    "aux XIe et XIIe sièclese ＿＿＿ e",
-    "aux XIII et XIV siècles",
+    "aux XIe et XIIe siècles",
+    "aux XIIIe et XIVe siècles",
     "aux XIIe et XIIIe siècles"
    ],
    "a": 3,

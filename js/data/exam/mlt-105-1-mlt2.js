@@ -864,7 +864,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
    "type": "single",
    "q": "某病人抗體篩檢結果如下表，病人自體對照為陰性。檢體鑑定後，確認是單一不規則抗體，且反應會因酵素處理而變弱；則最可能是下列何種抗體？",
    "o": [
-    "anti-Jka",
+    "anti-Jkᵃ",
     "anti-E",
     "anti-c",
     "anti-M"
@@ -896,7 +896,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
     "DTT（Dithiothreitol）可以破壞IgG",
     "Chloroquine可以去除紅血球上之IgG",
     "Chloroquine不會將紅血球上的補體移除",
-    "DTT可以破壞紅血球上K及Lub抗原"
+    "DTT可以破壞紅血球上K及Luᵇ抗原"
    ],
    "a": 0,
    "exp": "✅ (A) DTT 主要可破壞 IgM 抗體的二硫鍵（使 IgM 失去活性），但不會破壞 IgG；故 A 敘述錯誤。\n❌ (B) Chloroquine 可將附著於紅血球上的 IgG 抗體解離，常用於自體抗體之去除。\n❌ (C) Chloroquine 不會移除紅血球上的補體（C3d），敘述正確。\n❌ (D) DTT 可破壞紅血球上 Kell 系統的 K 及 Lutheran 系統的 Lub 抗原，故用以鑑別之。\n📚 出處：AABB Technical Manual 抗體鑑定與試劑應用章節。"
@@ -921,9 +921,9 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
    "type": "single",
    "q": "在台灣本地使用之抗體篩檢細胞組，與西方人使用之篩檢組比較，會增加那兩種抗原陽性之細胞，以符合本地輸血安全把關之需求？",
    "o": [
-    "Mia、Dia",
-    "Mia、Dib",
-    "Mia、Ena",
+    "Miᵃ、Diᵃ",
+    "Miᵃ、Diᵇ",
+    "Miᵃ、Enᵃ",
     "K、k"
    ],
    "a": 0,
@@ -950,7 +950,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
    "q": "下列有關P血型的敘述，何者錯誤？",
    "o": [
     "anti-P₁臨床意義較少",
-    "anti-P+P₁+Pk主要是輸血引起",
+    "anti-P+P₁+Pᵏ主要是輸血引起",
     "P之相關抗原常是細菌或病毒的受體",
     "陣發性冷凝血色素尿（paroxysmal cold hemoglobinuria, PCH）病人含有auto-anti-P"
    ],
@@ -964,8 +964,8 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
    "q": "下列何種抗體符合以下條件？①常為IgG ②可引起新生兒溶血以及延遲性溶血反應 ③紅血球對應抗原可被DTT（Dithiolthreitol）破壞",
    "o": [
     "anti-K",
-    "anti-Jka",
-    "anti-Fya",
+    "anti-Jkᵃ",
+    "anti-Fyᵃ",
     "anti-E"
    ],
    "a": 0,
@@ -1048,7 +1048,7 @@ window.APP_EXAM_PAPERS['mlt-105-1-mlt2'] = {
    "type": "single",
    "q": "孕婦體內檢驗出下列何種抗體時，須特別注意新生兒溶血之可能？",
    "o": [
-    "anti-Lea",
+    "anti-Leᵃ",
     "anti-P₁",
     "anti-IH",
     "anti-c"

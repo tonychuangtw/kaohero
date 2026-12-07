@@ -1118,10 +1118,10 @@ window.APP_EXAM_PAPERS['den-111-2-dent1'] = {
    "type": "single",
    "q": "在原核細胞（prokaryotic cell）的蛋白質轉譯作用（protein translation）中，下列何者可以直接結合在核糖體（ribosome）的肽基部位（P-site：peptidyl site）上？",
    "o": [
-    "丙胺酸傳遞核糖核酸（Ala-tRNAAla）",
-    "甲醯甲硫胺酸傳遞核糖核酸（fMet-tRNAfMet）",
-    "甲硫胺酸傳遞核糖核酸（Met-tRNAfMet）",
-    "酪胺酸傳遞核糖核酸（Tyr-tRNATyr）"
+    "丙胺酸傳遞核糖核酸（Ala-tRNA^Ala）",
+    "甲醯甲硫胺酸傳遞核糖核酸（fMet-tRNA^fMet）",
+    "甲硫胺酸傳遞核糖核酸（Met-tRNA^fMet）",
+    "酪胺酸傳遞核糖核酸（Tyr-tRNA^Tyr）"
    ],
    "a": 1,
    "exp": "✅ (B) 原核細胞的轉譯起始由甲醯甲硫胺酸傳遞核糖核酸直接進入核糖體的肽基部位——它是唯一不經 A 位而直接就位的傳遞核糖核酸，其餘全部先進入 A 位。\n❌ (A) 丙胺酸傳遞核糖核酸是延長期的成員，須先進 A 位。\n❌ (C) 未甲醯化的甲硫胺酸傳遞核糖核酸不能作為原核的起始者。\n❌ (D) 酪胺酸傳遞核糖核酸同樣屬於延長期。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed.（Translation initiation）。"

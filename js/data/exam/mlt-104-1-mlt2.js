@@ -782,7 +782,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
    "type": "single",
    "q": "關於INR（international normalized ratio）的敘述，下列何者錯誤？",
    "o": [
-    "計算公式＝（patient PT／mean normal PT）ISI",
+    "計算公式＝（patient PT／mean normal PT）^ISI",
     "是一種將PT標準化的方法",
     "ISI 是指International Sensitivity Index",
     "口服抗凝劑如warfarin病人之INR須控制在5～7之間"
@@ -895,9 +895,9 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
    "q": "病人抗體篩檢結果如下表，最不可能為下列何種抗體？",
    "o": [
     "anti-P₁",
-    "anti-Jka",
+    "anti-Jkᵃ",
     "anti-E",
-    "anti-Dia"
+    "anti-Diᵃ"
    ],
    "a": 0,
    "exp": "✅ (A) 抗體篩檢表格若顯示與所有篩檢細胞（含 I 陽性與 I 陰性細胞）皆呈陽性反應，代表抗體不具 I 抗原特異性；anti-P1 屬冷抗體，通常只與 P1 陽性細胞反應，故最不可能。\n❌ (B) anti-Jka 為 Kidd 系統抗體，可與帶 Jka 抗原的篩檢細胞反應，符合表中型態。\n❌ (C) anti-E 為 Rh 系統抗體，常見且可表現出表中反應模式。\n❌ (D) anti-Dia 為 Diego 系統抗體，台灣地區較常見，亦可呈現表中型態。\n📚 出處：血庫學抗體篩檢與鑑定章節；antibody identification panel 判讀原則。",
@@ -966,7 +966,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
    "q": "捐血中心曾篩檢捐血者紅血球對於2M urea是否有較佳之耐受性（較不易溶血），其目的在篩檢下列何種特殊血型？",
    "o": [
     "Fy（a－b－）",
-    "Mia",
+    "Miᵃ",
     "S－s－U－",
     "Jk（a－b－）"
    ],
@@ -980,9 +980,9 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
    "q": "新生兒出現黃膽現象，進行新生兒溶血探討，母子血庫檢驗結果如下表，則下列敘述何者正確？",
    "o": [
     "此案例最可能為ABO血型之新生兒溶血",
-    "此案例最可能為anti-Leb引起之新生兒溶血",
+    "此案例最可能為anti-Leᵇ引起之新生兒溶血",
     "若須進行換血治療，最適當的血品是O型全血",
-    "新生兒體內血清同時測得 anti-Lea之可能性極高"
+    "新生兒體內血清同時測得 anti-Leᵃ之可能性極高"
    ],
    "a": 0,
    "exp": "✅ (A) 新生兒黃疸加上母子檢驗若顯示母親為 O 型、嬰兒為 A 或 B 型，且抗體篩檢呈陰性或僅有 IgG anti-A/anti-B，最可能為 ABO 血型不相容之新生兒溶血。\n❌ (B) Lewis 抗體（anti-Lea、anti-Leb）屬 IgM，不會通過胎盤，故不會引起新生兒溶血。\n❌ (C) 換血治療最適當血品應為 O 型洗滌紅血球加 AB 型血漿（或與嬰兒同型），非 O 型全血（含 anti-A、anti-B）。\n❌ (D) 新生兒體內血清測得 anti-Lea 之可能性低，因 anti-Lea 為 IgM 且新生兒抗體多來自母體 IgG。\n📚 出處：血庫學新生兒溶血病章節；ABO HDFN 診斷與換血血品選擇。",
@@ -1024,7 +1024,7 @@ window.APP_EXAM_PAPERS['mlt-104-1-mlt2'] = {
    "o": [
     "必須為O型血球",
     "必須包含所有紅血球抗原",
-    "台灣地區必須含Mi III和Dia",
+    "台灣地區必須含Mi III和Diᵃ",
     "必須包括37℃試驗階段"
    ],
    "a": 1,

@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['rt-106-1-rt4'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "當病人無自主呼吸時，下列呼吸器的通氣模式，何者與Servoi 的pressure-regulated volume control（PRVC）相似？①Hamilton Galileo的adaptive pressure ventilation（APV） ②Cardinal Avea的PRVC ③Dräger E-4的Autoflow ④Newport E500的volume-targeted pressure support（VTPS）",
+   "q": "當病人無自主呼吸時，下列呼吸器的通氣模式，何者與Servoⁱ 的pressure-regulated volume control（PRVC）相似？①Hamilton Galileo的adaptive pressure ventilation（APV） ②Cardinal Avea的PRVC ③Dräger E-4的Autoflow ④Newport E500的volume-targeted pressure support（VTPS）",
    "o": [
     "僅②④",
     "僅①②③",

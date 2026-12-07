@@ -702,7 +702,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
     "anti-D",
     "anti-M",
     "anti-S",
-    "anti-Jka"
+    "anti-Jkᵃ"
    ],
    "a": 3,
    "exp": "✅ (D) Anti-Jka 屬 Kell 系統（Kidd 系統）IgG 抗體，其反應會因酵素（ficin／papain）處理而加強，且常與延遲性溶血性輸血反應有關，最符合題幹描述。\n❌ (A) Anti-D 為 Rh 系統抗體，酵素處理會加強反應，但通常不會是鑑定後「單一抗體且因酵素加強」中最常考的答案；更重要的是 Kidd 抗體以酵素加強最為典型。\n❌ (B) Anti-M 屬 MNS 系統，酵素處理常破壞 M 抗原使其反應減弱或消失，與題幹「因酵素加強」不符。\n❌ (C) Anti-S 屬 MNS 系統，酵素處理常使其反應減弱，亦與酵素加強不符。\n📚 出處：AABB Technical Manual；酵素處理對各血型系統抗體的影響（Kidd 加強、MNS 減弱）。",
@@ -715,7 +715,7 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt2'] = {
    "q": "下列何種不規則抗體常為IgG，可引起新生兒溶血，且其紅血球對應抗原可被無花果蛋白酵素（ficin）破壞？",
    "o": [
     "Anti-S",
-    "Anti-Lea",
+    "Anti-Leᵃ",
     "Anti-E",
     "Anti-P₁"
    ],

@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['cus-103-1-cusa016'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "在 A、B 兩人艾吉渥斯箱形（Edgeworth box）圖中，若在原配置點上，A 對 X 與 Y 兩財貨的邊際替代率（MRSAXY）大於 B 對 X 與 Y 兩財貨的邊際替代率（MRSBXY），則：",
+   "q": "在 A、B 兩人艾吉渥斯箱形（Edgeworth box）圖中，若在原配置點上，A 對 X 與 Y 兩財貨的邊際替代率（MRS_XY^A）大於 B 對 X 與 Y 兩財貨的邊際替代率（MRS_XY^B），則：",
    "o": [
     "A 用 X 與 B 交換 Y 可能發生柏瑞圖改善（Pareto improvement）",
     "A 用 X 與 B 交換 Y 必會發生柏瑞圖改善",
@@ -84,7 +84,7 @@ window.APP_EXAM_PAPERS['cus-103-1-cusa016'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "假設市場供給、需求曲線分別為 P = Q 、P = 100 － Q ，其中 P、Q 為財貨價格與數量。政府進入市場購買 20 單位財貨，其社會成本應為：",
+   "q": "假設市場供給、需求曲線分別為 P^S = Q^S、P^D = 100 － Q^D，其中 P、Q 為財貨價格與數量。政府進入市場購買 20 單位財貨，其社會成本應為：",
    "o": [
     "900 元",
     "1,100 元",

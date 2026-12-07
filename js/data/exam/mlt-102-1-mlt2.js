@@ -907,9 +907,9 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "q": "在臺灣血庫最常被鑑定出來的前兩種抗體為：",
    "o": [
     "Anti-c及Anti-E",
-    "Anti-c及Anti-“Mia”",
-    "Anti-C及Anti-“Mia”",
-    "Anti-E及Anti-“Mia”"
+    "Anti-c及Anti-“Miᵃ”",
+    "Anti-C及Anti-“Miᵃ”",
+    "Anti-E及Anti-“Miᵃ”"
    ],
    "a": 3,
    "exp": "✅ (D) 臺灣血庫最常鑑定出的異體抗體為 anti-Mi^a（米田堡系列，國人 Mi^a 抗原盛行率約 6~7%，抗體因此常見）與 anti-E（Rh 系統中 E 抗原免疫原性強且國人 E 陰性者多），兩者長年佔前兩名。\n❌ (A) Anti-c 雖可見，但頻率不及 anti-Mi^a。\n❌ (B) 缺少常見的 anti-E。\n❌ (C) Anti-C 的出現頻率明顯低於 anti-E。\n📚 出處：臺灣血庫異體抗體流行病學；Mi^a（GP.Mur）在臺灣人口的高盛行率。"
@@ -921,9 +921,9 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "q": "McLeod 表現型個人紅血球上沒有下列那一抗原？",
    "o": [
     "K或k抗原",
-    "Kpa或Kpb抗原",
+    "Kpᵃ或Kpᵇ抗原",
     "Ku抗原",
-    "Kx抗原"
+    "Kₓ抗原"
    ],
    "a": 3,
    "exp": "✅ (D) McLeod 表現型為 X 性聯 XK 基因缺失，紅血球缺乏 Kx 抗原，連帶使 Kell 系統抗原表現極弱；臨床有棘狀紅血球（acanthocyte）、代償性溶血與神經肌肉病變，常合併慢性肉芽腫病。\n❌ (A) K/k 抗原仍表現，只是明顯減弱，並非完全缺乏。\n❌ (B) Kp^a／Kp^b 同樣是減弱而非缺失。\n❌ (C) Ku 抗原缺乏是 K₀（Kell null）表現型的特徵，其 Kx 反而增強，與 McLeod 相反。\n📚 出處：Kell 血型系統；McLeod 表現型與 K₀（Kell null）之比較。"
@@ -950,7 +950,7 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt2'] = {
    "o": [
     "P",
     "P₁",
-    "PkP",
+    "Pᵏ",
     "Luke（LKE）物質"
    ],
    "a": 1,

@@ -995,10 +995,10 @@ window.APP_EXAM_PAPERS['mlt-113-1-mlt2'] = {
    "type": "single",
    "q": "病患之血清測試結果為：D+C+E+c+e+，其可能的基因型為何？",
    "o": [
-    "R1R2",
-    "R0ry",
-    "R2Rz",
-    "R1r"
+    "R₁R₂",
+    "R₀rʸ",
+    "R₂R_z",
+    "R₁r"
    ],
    "a": 0,
    "exp": "✅ (A) R1R2 單倍型為 CDe/cDE，表現 D+C+E+c+e+ 抗原型（R1 提供 C、e；R2 提供 E、c、D），與題目抗原完全吻合。\n❌ (B) R0ry 為 cDe/cE，缺少 C 抗原，與 C+ 不符。\n❌ (C) R2Rz 為 cDE/CDe，其中 Rz 帶 C 與 E，c 表現通常為弱或陰性，與 c+ 不一致。\n❌ (D) R1r 為 CDe/ce，缺少 E 抗原，與 E+ 不符。\n📚 出處：AABB Technical Manual，Rh 單倍型命名（Fisher-Race 與 Wiener）與相對應抗原表現。"

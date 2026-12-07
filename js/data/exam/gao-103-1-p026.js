@@ -318,7 +318,7 @@ window.APP_EXAM_PAPERS['gao-103-1-p026'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "使用二元搜尋法（binary search）對排序過的 n=2k 個（k 為零或正整數）數字陣列（array）做搜尋時，在最糟的情況（worst case）下，搜尋一個數字所需的比對次數為幾次？",
+   "q": "使用二元搜尋法（binary search）對排序過的 n=2ᵏ 個（k 為零或正整數）數字陣列（array）做搜尋時，在最糟的情況（worst case）下，搜尋一個數字所需的比對次數為幾次？",
    "o": [
     "1",
     "1+ log₂ n",

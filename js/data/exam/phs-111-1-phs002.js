@@ -245,10 +245,10 @@ window.APP_EXAM_PAPERS['phs-111-1-phs002'] = {
    "type": "single",
    "q": "假設隨機變數 X 代表病人服用抗病毒藥品的天數，此母群體呈右偏分布，其平均值為μ且標準差為σ，如果依據中央極限定理，則下列何者在樣本數增加時會接近常態分布？",
    "o": [
-    "隨機樣本 Xi",
-    "樣本平均值 X",
-    "樣本變異數 ∑ ( X i − X ) / (n − 1)",
-    "標準化隨機樣本 ( X i − μ ) / σ"
+    "隨機樣本 Xᵢ",
+    "樣本平均值 X̄",
+    "樣本變異數 ∑(Xᵢ−X̄)²/(n−1)",
+    "標準化隨機樣本 (Xᵢ−μ)/σ"
    ],
    "a": 1,
    "fig": "img/q/111110_110_0902_17.webp"
@@ -508,12 +508,12 @@ window.APP_EXAM_PAPERS['phs-111-1-phs002'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "Cox proportional hazards model 如下，其中 Age 的單位為歲（years）hi (t ) = h0 (t ) × e0.1× Age + 0.2×BMI + 0.3×Male對於相同 BMI 值的男性，請問 30 歲的人對比 20 歲（Age = 30 vs. Age = 20）的風險（hazard）的比值是多少？",
+   "q": "Cox proportional hazards model 如下，其中 Age 的單位為歲（years）\nhᵢ(t)=h₀(t)×e^(0.1×Age+0.2×BMI+0.3×Male)\n對於相同 BMI 值的男性，請問 30 歲的人對比 20 歲（Age = 30 vs. Age = 20）的風險（hazard）的比值是多少？",
    "o": [
     "0.1",
-    "e1",
-    "e0.1",
-    "10 × e0.1"
+    "e¹",
+    "e^0.1",
+    "10×e^0.1"
    ],
    "a": 1,
    "fig": "img/q/111110_110_0902_36.webp"

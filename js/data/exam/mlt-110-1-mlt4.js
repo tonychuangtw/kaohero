@@ -750,7 +750,7 @@ window.APP_EXAM_PAPERS['mlt-110-1-mlt4'] = {
    "type": "single",
    "q": "有關普利昂蛋白（prion）之敘述，下列何者錯誤？",
    "o": [
-    "PrPc （細胞性的普利昂蛋白）比PrPsc 更具有感染性",
+    "PrP^c （細胞性的普利昂蛋白）比PrP^sc 更具有感染性",
     "80oC加熱、化學物質與紫外線輻射處理都無法使它失去活性",
     "與牛海綿樣腦病變（bovine spongiform encephalopathy；BSE）之病因有關",
     "為具過濾性（filterable）且是由胺基酸組成的傳染性因子"

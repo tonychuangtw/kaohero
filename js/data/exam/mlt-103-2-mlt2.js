@@ -993,8 +993,8 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt2'] = {
    "q": "在台灣臨床上最常見的異體抗體是：",
    "o": [
     "anti-D",
-    "anti-Mia",
-    "anti-Lea",
+    "anti-Miᵃ",
+    "anti-Leᵃ",
     "anti-K"
    ],
    "a": 1,
@@ -1090,8 +1090,8 @@ window.APP_EXAM_PAPERS['mlt-103-2-mlt2'] = {
    "type": "single",
    "q": "下列何者屬於臨床無意義的冷型抗體？",
    "o": [
-    "anti-Fyb",
-    "anti-Jka",
+    "anti-Fyᵇ",
+    "anti-Jkᵃ",
     "anti-M",
     "anti-S"
    ],

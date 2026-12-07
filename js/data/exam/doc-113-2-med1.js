@@ -1183,7 +1183,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "type": "single",
    "q": "下列有關細菌蛋白質初始合成（the initiation of protein synthesis）的敘述，何者錯誤？",
    "o": [
-    "fMet-tRNAfMet結合在核糖體（ribosome）的P位置",
+    "fMet-tRNA^fMet結合在核糖體（ribosome）的P位置",
     "factor IF3可以結合在核糖體（ribosome）的30s subunit",
     "mRNA之起始（5'）AUG，位於核糖體（ribosome）的A位置",
     "factor IF1結合在核糖體（ribosome）的A位置"

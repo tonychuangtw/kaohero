@@ -978,7 +978,7 @@ window.APP_EXAM_PAPERS['rt-107-1-rt4'] = {
    "o": [
     "PB 760",
     "PB 840",
-    "Servoi",
+    "Servoⁱ",
     "Servo 900C"
    ],
    "a": 3,

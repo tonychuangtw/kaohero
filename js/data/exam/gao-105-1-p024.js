@@ -142,8 +142,8 @@ window.APP_EXAM_PAPERS['gao-105-1-p024'] = {
    "type": "single",
    "q": "有關吡咯（pyrrole）及吡啶（pyridine），下列敘述何者正確？",
    "o": [
-    "吡咯上氮原子為 sp3 混成",
-    "吡啶上氮原子為 sp2 混成，提供 1 個 p 軌域電子",
+    "吡咯上氮原子為 sp³混成",
+    "吡啶上氮原子為 sp²混成，提供 1 個 p 軌域電子",
     "兩者進行芳香族親電子取代（electrophilic aromatic substitution）反應，皆較苯反應快",
     "吡咯鹼性強度較大"
    ],

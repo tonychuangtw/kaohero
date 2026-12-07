@@ -287,10 +287,10 @@ window.APP_EXAM_PAPERS['mlt-102-1-mlt3'] = {
    "type": "single",
    "q": "下列何種維生素（vitamin）能轉換單碳（one-carbon unit）？",
    "o": [
-    "維生素B1 B",
-    "維生素B₂B",
-    "維生素B6 B",
-    "維生素B12 B"
+    "維生素B₁",
+    "維生素B₂",
+    "維生素B₆",
+    "維生素B₁₂"
    ],
    "a": 3,
    "exp": "✅ (D) 維生素 B12 參與甲基鈷胺素形式，作為 methionine synthase 輔酶，將 5-methyl-THF 的甲基轉移給 homocysteine 生成 methionine，參與單碳單位代謝。\n❌ (A) 維生素 B1（thiamine）為 pyruvate dehydrogenase 等酵素輔酶，與單碳轉換無關。\n❌ (B) 維生素 B2（riboflavin）為 FAD、FMN 成分，參與氧化還原反應。\n❌ (C) 維生素 B6（pyridoxine）為轉胺與脫羧反應輔酶，非單碳單位轉換主角。\n📚 出處：生物化學「維生素 B12 與單碳代謝」章節"

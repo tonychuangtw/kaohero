@@ -315,10 +315,10 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt2'] = {
    "type": "single",
    "q": "60歲男性一直身體感覺良好。但最近首次健檢卻發現白血球高達32,000/μL，其中淋巴球比例高達75%。周邊血液抹片如圖示，則這些淋巴球的細胞表面標記最可能為下列何者？",
    "o": [
-    "CD19+/CD5-/CD23-/CD10-",
-    "CD19+/CD5+/CD23-/CD10+",
-    "CD19+/CD5+/CD23+/CD10-",
-    "CD19+/CD5+/CD23+/CD10+"
+    "CD19⁺/CD5⁻/CD23⁻/CD10⁻",
+    "CD19⁺/CD5⁺/CD23⁻/CD10⁺",
+    "CD19⁺/CD5⁺/CD23⁺/CD10⁻",
+    "CD19⁺/CD5⁺/CD23⁺/CD10⁺"
    ],
    "a": 2,
    "fig": "img/q/111100_308_22_22.webp",
@@ -1096,7 +1096,7 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt2'] = {
     "MNS血型系統之血型抗原位於glycophorin A或 glycophorin B上",
     "Glycophorin A上所表現大量之唾酸（sialic acid）為紅血球帶負電之主要來源",
     "Mi.III表現型亞洲人較白種人多，亦是臺灣臨床血庫作業中重要的表現型",
-    "Anti-\"Mia\"為臺灣血庫作業中常被偵測到的不規則抗體，大多為冷型抗體"
+    "Anti-\"Miᵃ\"為臺灣血庫作業中常被偵測到的不規則抗體，大多為冷型抗體"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤。台灣血庫常偵測到的 anti-\"Mia\"（anti-Miᵃ）屬 IgG 抗體，具臨床意義，可造成新生兒溶血與溶血性輸血反應；並非大多為冷型抗體。\n❌ (A) 正確。MNS 系統抗原位於 glycophorin A（M、N）或 glycophorin B（S、s、U、Miᵃ）上。\n❌ (B) 正確。GPA 上大量 sialic acid 使紅血球帶負電，為紅血球表面電荷主要來源。\n❌ (C) 正確。Mi.III 表現型在亞洲人（含台灣）較白種人常見，是台灣血庫重要表現型。\n📚 出處：血庫學 MNS 血型系統章節；anti-Miᵃ 為 IgG、具臨床意義。"
@@ -1135,10 +1135,10 @@ window.APP_EXAM_PAPERS['mlt-111-2-mlt2'] = {
    "type": "single",
    "q": "慢性淋巴性白血病 （chronic lymphocytic leukemia）之流式細胞儀免疫分型結果如圖示，下列判讀何者正確？",
    "o": [
-    "CD19+/CD5-/CD10-/CD200+/Lambda-",
-    "CD19-/CD5+/CD10-/CD200-/Kappa-",
-    "CD19+/CD5+/CD10+/CD200-/Kappa+",
-    "CD19+/CD5+/CD10-/CD200+/Lambda+"
+    "CD19⁺/CD5⁻/CD10⁻/CD200⁺/Lambda⁻",
+    "CD19⁻/CD5⁺/CD10⁻/CD200⁻/Kappa⁻",
+    "CD19⁺/CD5⁺/CD10⁺/CD200⁻/Kappa⁺",
+    "CD19⁺/CD5⁺/CD10⁻/CD200⁺/Lambda⁺"
    ],
    "a": 3,
    "exp": "✅ (D) 慢性淋巴性白血病（CLL）典型免疫分型為 CD19⁺（B 細胞）、CD5⁺（異常表現 T 細胞標記）、CD10⁻、CD200⁺，且為單型輕鏈表現（本圖示為 Lambda⁺），故 CD19⁺/CD5⁺/CD10⁻/CD200⁺/Lambda⁺ 為正確判讀。\n❌ (A) CD5⁻ 與 CD200⁺ 不符 CLL 典型（CLL 應為 CD5⁺ 且常 CD200⁺），Lambda⁻ 亦非單型表現。\n❌ (B) CD19⁻ 表示 non-B 細胞，與 CLL 為 B 細胞腫瘤不符；Kappa⁻ 亦無輕鏈表現。\n❌ (C) CD10⁺ 為生發中心／濾泡性淋巴瘤特徵，CLL 通常 CD10⁻；CD200⁻ 亦不符。\n📚 出處：WHO Classification of Haematolymphoid Tumours；CLL 免疫分型 CD19⁺CD5⁺CD10⁻CD200⁺。",

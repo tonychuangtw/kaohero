@@ -567,8 +567,8 @@ window.APP_EXAM_PAPERS['nut-102-1-nut3'] = {
    "type": "single",
    "q": "下列何種營養素會影響巴金森氏症（Parkinson’s disease）藥物 L-dopa 的治療效果？",
    "o": [
-    "維生素B2 B",
-    "維生素B6 B",
+    "維生素B₂",
+    "維生素B₆",
     "葉酸",
     "菸鹼酸"
    ],
