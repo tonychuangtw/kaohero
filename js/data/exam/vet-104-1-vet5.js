@@ -661,7 +661,8 @@ window.APP_EXAM_PAPERS['vet-104-1-vet5'] = {
     "牛病毒性下痢"
    ],
    "a": 0,
-   "fig": "img/q/104020_307_55_47.webp"
+   "fig": "img/q/104020_307_55_47.webp",
+   "exp": "✅ (A) 紅框內的顆粒一端圓鈍、另一端平截，呈子彈形，符合牛流行熱病毒的典型外形。\n❌ (B) 口蹄疫病毒無套膜，衣殼呈二十面體，直徑約 30 奈米，遠小於圖中顆粒。\n❌ (C) 牛瘟病毒屬副黏液病毒科，顆粒多呈球形或不規則形，缺乏圖中的子彈形輪廓。\n❌ (D) 牛病毒性下痢病毒屬瘟疫病毒屬，有套膜，顆粒通常近球形。\n📚 出處：[國際病毒分類委員會（ICTV）《病毒分類報告》〈Rhabdoviridae〉章，Ephemerovirus 屬的病毒顆粒形態](https://ictv.global/report/chapter/rhabdoviridae/rhabdoviridae/ephemerovirus)"
   },
   {
    "n": 48,
