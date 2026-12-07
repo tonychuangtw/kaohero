@@ -726,7 +726,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med3'] = {
    "q": "一位 73 歲男性患者，每天抽菸一包達 50 年，目前仍持續抽菸，但減為每天半包。肺功能檢查 FEV₁/FVC ＝60%，FEV₁＝38%預測值，胸部 X 光片呈現兩側肺氣腫，右上肺葉有數個大型氣泡（bullae），病患去年有超過兩次因為呼吸困難急性加劇住院治療，下列敘述何者錯誤？",
    "o": [
     "依據 GOLD criteria，病患 COPD 的嚴重度應該為 stage III（severity＝severe）",
-    "病患接受 MDI （metered-dose inhaler） 治療，宜合併使用 inhaled long-acting β-agonist 和 corticosteroids",
+    "病患接受 MDI （metered-dose inhaler）治療，宜合併使用 inhaled long-acting β-agonist 和 corticosteroids",
     "lung volume reduction surgery（LVRS）對本病患益處很少",
     "長期口服 corticosteroids 不適合用於本類病患"
    ],
@@ -751,7 +751,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med3'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "關於庫欣氏病（Cushing’s disease）三項內分泌測試結果：①1 mg dexamethasone 抑制試驗 ②2 mg dexamethasone 抑制試驗 ③8 mg dexamethasone 抑制試驗 下列那一個選項的敘述正確？",
+   "q": "關於庫欣氏病（Cushing’s disease）三項內分泌測試結果：①1 mg dexamethasone 抑制試驗 ②2 mg dexamethasone 抑制試驗 ③8 mg dexamethasone 抑制試驗下列那一個選項的敘述正確？",
    "o": [
     "①②③皆抑制",
     "①②抑制③不抑制",
@@ -923,7 +923,7 @@ window.APP_EXAM_PAPERS['doc-102-2-med3'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "一位 67 歲男性，主訴兩週來漸發性呼吸困難，病患抽菸 50 年，近半年來常感倦怠，常咳嗽且併有濃痰。身體診查血壓 90/60 毫米汞柱，呼吸速率每分鐘 30 下，脈搏每分鐘 100 下，心臟的聽診發現心音變小（distant heart sound），但無心雜音，在鼻管通氧 2 公升/分鐘下，動脈血氧飽和度 SaO₂： 93%。胸部 X 光如下： 下列敘述何者錯誤？",
+   "q": "一位 67 歲男性，主訴兩週來漸發性呼吸困難，病患抽菸 50 年，近半年來常感倦怠，常咳嗽且併有濃痰。身體診查血壓 90/60 毫米汞柱，呼吸速率每分鐘 30 下，脈搏每分鐘 100 下，心臟的聽診發現心音變小（distant heart sound），但無心雜音，在鼻管通氧 2 公升/分鐘下，動脈血氧飽和度 SaO₂： 93%。胸部 X 光如下：下列敘述何者錯誤？",
    "o": [
     "患者之頸靜脈怒張",
     "患者血壓呼氣時收縮壓下降幅度超過 10 毫米汞柱",

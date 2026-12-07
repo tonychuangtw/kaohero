@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med3'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "馬伯伯 1 年前因為急性心肌梗塞導致心臟功能受損，需要長期服藥控制。最近因天氣炎熱，每天都喝很多冰水消暑。但是他慢慢覺得走路不到 10 公尺就喘得很厲害，小腿也比以前腫脹，即使沒有活動整天看電視也覺得 很容易疲勞。到了半夜睡覺的時候，常常因為喘而需要坐起來，一整夜需起來 5、6 次，睡眠品質相當不好。馬伯伯的症狀中，那一項較不屬於典型心臟衰竭的臨床表現？",
+   "q": "馬伯伯 1 年前因為急性心肌梗塞導致心臟功能受損，需要長期服藥控制。最近因天氣炎熱，每天都喝很多冰水消暑。但是他慢慢覺得走路不到 10 公尺就喘得很厲害，小腿也比以前腫脹，即使沒有活動整天看電視也覺得很容易疲勞。到了半夜睡覺的時候，常常因為喘而需要坐起來，一整夜需起來 5、6 次，睡眠品質相當不好。馬伯伯的症狀中，那一項較不屬於典型心臟衰竭的臨床表現？",
    "o": [
     "喝很多冰水消暑",
     "小腿比以前腫脹",
@@ -276,7 +276,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med3'] = {
    "q": "60 歲肥胖（BMI：27 kg/m²）、有糖尿病史、不曾喝酒的婦女，於健康檢查接受腹部超音波檢查時發現脂肪肝。下列敘述，何者最不恰當？",
    "o": [
     "患者可以診斷為非酒精性脂肪肝病（non-alcoholic fatty liver disease, NAFLD），定義為肝臟裡面脂肪（主要是 triglyceride）含量過高",
-    "腹部超音波檢查除了偵測脂肪浸潤（hepatic steatosis）外，也可同時偵測脂肪性肝炎 （steatohepatitis）的存在",
+    "腹部超音波檢查除了偵測脂肪浸潤（hepatic steatosis）外，也可同時偵測脂肪性肝炎（steatohepatitis）的存在",
     "使用藥物如 methotrexate, tamoxifen 及 glucocorticoid 也可能造成脂肪肝",
     "非酒精性脂肪肝病（non-alcoholic fatty liver disease, NAFLD）病患的 AST 及 ALT 數值可能有異常現象，但數值高低與組織學嚴重度無關"
    ],
@@ -427,7 +427,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med3'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "一位 54 歲男性無過去病史，參加完馬拉松賽後隔天出現尿量減少（350 mL/day）合併肌肉痠痛，身體診察發現皮膚膨脹程度偏低（dry skin turgor）。實驗室檢查發現血清肌酸激酶（creatine kinase）58,000 U/L，尿素氮 50 mg/dL，肌酸酐 2.1 mg/dL。腎臟超音波檢查：腎臟大小無異常，也無水腎 （hydronephrosis）。有關此病患之腎功能異常，下列敘述何者錯誤？",
+   "q": "一位 54 歲男性無過去病史，參加完馬拉松賽後隔天出現尿量減少（350 mL/day）合併肌肉痠痛，身體診察發現皮膚膨脹程度偏低（dry skin turgor）。實驗室檢查發現血清肌酸激酶（creatine kinase）58,000 U/L，尿素氮 50 mg/dL，肌酸酐 2.1 mg/dL。腎臟超音波檢查：腎臟大小無異常，也無水腎（hydronephrosis）。有關此病患之腎功能異常，下列敘述何者錯誤？",
    "o": [
     "若此病患之尿鈉排出分率（fractional excretion of sodium, FeNa）小於 1%，則可確定脫水為造成腎衰竭之主因",
     "此病患治療方式除積極補充靜脈輸液外，可考慮給與碳酸氫鈉（NaHCO3）溶液來鹼化尿液",
@@ -784,7 +784,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med3'] = {
     "糖尿病視網膜病變是一種微血管病變（microvascular complication）",
     "冠狀動脈心臟病（coronary heart disease）是一種大血管病變（macrovascular complication）",
     "糖尿病足病變（diabetic foot）的成因是微血管病變（microvascular complication），不是大血管病變（macrovascular complication）",
-    "慢性高血糖（chronic hyperglycemia）是否直接造成大血管病變（macrovascular complication）較無定 論"
+    "慢性高血糖（chronic hyperglycemia）是否直接造成大血管病變（macrovascular complication）較無定論"
    ],
    "a": 2,
    "exp": "✅ (C) 糖尿病足病變的成因是微血管病變而非大血管病變（最不適當）：糖尿病足是「多重因素」造成的——周邊神經病變（感覺喪失而不知受傷）、周邊動脈疾病（屬大血管病變，造成缺血與傷口難癒）與感染三者共同作用，不能單歸因於微血管病變。\n❌ (A) 視網膜病變屬微血管併發症：正確，與腎病變、神經病變同屬此類。\n❌ (B) 冠狀動脈心臟病屬大血管併發症：正確。\n❌ (D) 慢性高血糖是否直接造成大血管病變較無定論：正確，嚴格血糖控制對微血管併發症的效益明確，對大血管事件的效益則相對有限且需長期才顯現。\n📚 出處：美國糖尿病學會《Standards of Care in Diabetes》糖尿病足照護章；UKPDS 與 ACCORD 試驗結果。"
@@ -877,7 +877,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "40 歲男性有慢性Ｂ型肝炎病史，未規則追蹤；至市場買魚時不慎被掉落的海魚刺到腳背，數小時後被刺傷的足背迅速紅腫疼痛，出現水泡（如圖）。12 小時後轉送到院，血壓 77/50 mmHg，脈搏 115/分，呼吸 22/分； 血液檢驗：肌酸酐（creatinine）2.5 mg/dL；總膽紅素 3.6 mg/dL；ALT 230 U/L；白血球 15,500/mm³ （band 12%）；血小板 64,000/mm³；綜合病史及病程，最可能的致病菌為何？",
+   "q": "40 歲男性有慢性Ｂ型肝炎病史，未規則追蹤；至市場買魚時不慎被掉落的海魚刺到腳背，數小時後被刺傷的足背迅速紅腫疼痛，出現水泡（如圖）。12 小時後轉送到院，血壓 77/50 mmHg，脈搏 115/分，呼吸 22/分；血液檢驗：肌酸酐（creatinine）2.5 mg/dL；總膽紅素 3.6 mg/dL；ALT 230 U/L；白血球 15,500/mm³ （band 12%）；血小板 64,000/mm³；綜合病史及病程，最可能的致病菌為何？",
    "o": [
     "Pseudomonas aeruginosa",
     "Staphylococcus aureus",

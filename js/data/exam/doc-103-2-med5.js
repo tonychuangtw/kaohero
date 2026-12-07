@@ -291,7 +291,7 @@ window.APP_EXAM_PAPERS['doc-103-2-med5'] = {
    "q": "42 歲肥胖並有抽菸的女性，腹部已有橫式剖腹產疤痕，乳房是 E 罩杯。現罹患右側乳癌，要求改良式乳房全切除手術（modified radical mastectomy）後立即進行乳房重建手術。下列有幾項選擇：①帶莖橫式腹直肌肌皮瓣（pedicled transverse rectus abdominis myocutaneous（TRAM）flaps） ②游離肌肉保留腹直肌肌皮瓣（free muscle sparing TRAM flaps） ③闊背肌肌皮瓣（latissimus dorsi myocutaneous flaps） ④游離深下腹動脈穿通支皮瓣（free deep inferior epigastric artery perforator（DIEP）flaps）；下列敘述何者錯誤？",
    "o": [
     "帶莖橫式腹直肌肌皮瓣（pedicled TRAM flaps）是不錯的選擇，但有脂肪壞死和部分皮瓣壞死的風險",
-    "曾經接受剖腹產的患者，仍可選擇游離肌肉保留腹直肌肌皮瓣（free muscle sparing TRAM flaps） 和游離深下腹動脈穿通支皮瓣（free DIEP flaps）做乳房重建，但要特別注意血液循環",
+    "曾經接受剖腹產的患者，仍可選擇游離肌肉保留腹直肌肌皮瓣（free muscle sparing TRAM flaps）和游離深下腹動脈穿通支皮瓣（free DIEP flaps）做乳房重建，但要特別注意血液循環",
     "對於乳房大而且下垂的患者，單用闊背肌肌皮瓣（latissimus dorsi myocutaneous flaps）而不加用義乳進行重建是恰當的選擇",
     "游離深下腹動脈穿通支皮瓣（free DIEP flaps）對腹部皮瓣供應處的後遺症最小"
    ],
@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['doc-103-2-med5'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "60 歲趙先生（意識清楚）健康檢查時發現胸部 X 光片之縱隔腔 8 公分寬。下列敘述何者正確？①安 排胸部電腦斷層檢查 ②胸部降主動脈瘤為可能診斷之一 ③手術前，醫師可應趙先生之書面要求而不將其手術危險性告知其分居之配偶 ④主動脈內血管支架（endovascular aortic graft）不可用於胸部降主動脈瘤之治療",
+   "q": "60 歲趙先生（意識清楚）健康檢查時發現胸部 X 光片之縱隔腔 8 公分寬。下列敘述何者正確？①安排胸部電腦斷層檢查 ②胸部降主動脈瘤為可能診斷之一 ③手術前，醫師可應趙先生之書面要求而不將其手術危險性告知其分居之配偶 ④主動脈內血管支架（endovascular aortic graft）不可用於胸部降主動脈瘤之治療",
    "o": [
     "①②③",
     "僅①③",
@@ -477,7 +477,7 @@ window.APP_EXAM_PAPERS['doc-103-2-med5'] = {
     "潰瘍縫合止血（oversew）",
     "潰瘍縫合止血加高選擇性迷走神經切斷術（oversew and highly selective vagotomy）",
     "潰瘍縫合止血加迷走神經幹切斷術加幽門成形術（oversew with truncal vagotomy and pyloroplasty）",
-    "胃竇（含潰瘍）切除術加 Roux-en-Y 胃空腸造口術 （antrectomy with Roux-en-Ygastrojejunostomy）"
+    "胃竇（含潰瘍）切除術加 Roux-en-Y 胃空腸造口術（antrectomy with Roux-en-Ygastrojejunostomy）"
    ],
    "a": 3,
    "exp": "✅ (D) 最不恰當：十二指腸潰瘍出血的緊急手術目標是「快速止血」——胃竇切除加 Roux-en-Y 重建耗時長、吻合口多，對正在出血、血行動力學不穩的病人風險過高（且十二指腸潰瘍的病灶不在胃竇）。\n❌ (A) 恰當：直接縫合止血是最快速、最基本的救命術式。\n❌ (B) 恰當：加做高選擇性迷走神經切斷可降低復發，且不需引流術。\n❌ (C) 恰當：迷走神經幹切斷加幽門成形是傳統的標準組合（切開幽門的同時可直接縫合出血點）。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Surgery for bleeding duodenal ulcer）。"
@@ -742,7 +742,7 @@ window.APP_EXAM_PAPERS['doc-103-2-med5'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "一位 23 歲男性，無任何過去病史，因跌倒致左臀部遭受鐵條刺傷而送到急診室，在急診室時鐵條已經脫離，檢查時在左臀部有一約 2 公分傷口，深度不明，心跳血壓正常。請依此回答下列 52 至 55 題： 下列何種初步緊急處置並不恰當？",
+   "q": "一位 23 歲男性，無任何過去病史，因跌倒致左臀部遭受鐵條刺傷而送到急診室，在急診室時鐵條已經脫離，檢查時在左臀部有一約 2 公分傷口，深度不明，心跳血壓正常。請依此回答下列 52 至 55 題：下列何種初步緊急處置並不恰當？",
    "o": [
     "馬上緊急縫合傷口",
     "腹部理學檢查",

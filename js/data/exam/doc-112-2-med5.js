@@ -78,7 +78,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "q": "下列何種狀況，不符合「手術部位感染（surgical site infection）」之定義？",
    "o": [
     "77歲女性，消化性潰瘍穿孔術後，因呼吸衰竭持續使用呼吸器，於術後第21天發生肺炎與敗血症",
-    "45歲男性，長期肝硬化與糖尿病，於接受未置入人工網膜之疝氣修補手術28天後，癒合不良產生分泌物與膿 瘍",
+    "45歲男性，長期肝硬化與糖尿病，於接受未置入人工網膜之疝氣修補手術28天後，癒合不良產生分泌物與膿瘍",
     "69歲男性，接受膝關節置換手術11個月後，傷口出現紅腫，皮下穿刺之組織液細菌培養呈現陽性反應",
     "82歲女性，接受經腹腔鏡部分胃切除手術，腹部傷口正常，然而於術後第6天出現劇烈腹痛與發燒，電腦斷層發現腸胃道吻合處有膿瘍形成"
    ],
@@ -92,7 +92,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "q": "臨床上用以評估肝臟疾病的嚴重程度時會使用所謂的「末期肝臟疾病模型」分數（Model for End-Stage Liver Disease score, MELD score）來評分肝臟移植優先順位。下列何者不是計算MELD score的重要參數？",
    "o": [
     "血清總膽紅素（total bilirubin）",
-    "白血球計數 （white blood cell count）",
+    "白血球計數（white blood cell count）",
     "血清肌酐酸（creatinine）",
     "凝血酶原時間國際標準化比值（international normalized ratio, INR）"
    ],
@@ -202,7 +202,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "有關血管腫瘤和血管畸形，下列何者錯誤？①有一半比例的血管瘤（hemangioma）在一歲前會完全消失 ② 硬化劑注射（sclerotherapy）是治療動靜脈畸形（arteriovenous malformation）的最好方法 ③血管腫瘤 （vascular tumors）是因為內皮細胞異常增生，血管畸形（vascular malformations）是動靜脈或淋巴系統異常發展 ④微血管畸形與動靜脈畸形不同，會隨著年紀增長而萎縮變小，甚至消失",
+   "q": "有關血管腫瘤和血管畸形，下列何者錯誤？①有一半比例的血管瘤（hemangioma）在一歲前會完全消失 ② 硬化劑注射（sclerotherapy）是治療動靜脈畸形（arteriovenous malformation）的最好方法 ③血管腫瘤（vascular tumors）是因為內皮細胞異常增生，血管畸形（vascular malformations）是動靜脈或淋巴系統異常發展 ④微血管畸形與動靜脈畸形不同，會隨著年紀增長而萎縮變小，甚至消失",
    "o": [
     "僅①③",
     "②③",
@@ -556,7 +556,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "o": [
     "定期檢驗血中鈣、磷、副甲狀腺素以排除原發性副甲狀腺亢進",
     "定時檢驗血中CEA及calcitonin以排除甲狀腺髓質癌再復發",
-    "假使CEA及calcitonin有增高，應安排全身放射碘檢查（¹³¹I whole body scan）以定位甲狀腺髓質癌再復發位 置",
+    "假使CEA及calcitonin有增高，應安排全身放射碘檢查（¹³¹I whole body scan）以定位甲狀腺髓質癌再復發位置",
     "定時檢驗尿中VMA及腹部電腦斷層以排除腎上腺嗜鉻細胞瘤再復發"
    ],
    "a": 2,
@@ -796,7 +796,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "q": "下列關於圓形細胞瘤（round cell tumor）的敘述，何者最不適當？",
    "o": [
     "Ewing氏肉瘤家族（Ewing sarcoma family）大部分染色體易位為 t(21:22)，導致EWS/FLI-1嵌合體（chimera）",
-    "Ewing氏肉瘤（Ewing sarcoma）是放射敏感性腫瘤（radiosensitive tumor），如果手術切緣不乾淨，則術後常 須使用局部照射治療",
+    "Ewing氏肉瘤（Ewing sarcoma）是放射敏感性腫瘤（radiosensitive tumor），如果手術切緣不乾淨，則術後常須使用局部照射治療",
     "單發性的原發性骨淋巴瘤（isolated primary lymphoma of the bone）預後較好，常見的組織學類型是large cell type or mixed small and large cell type",
     "多樣藥化療（multidrug chemotherapy）可提高原發性骨淋巴瘤（primary lymphoma of the bone）的5年生存率"
    ],

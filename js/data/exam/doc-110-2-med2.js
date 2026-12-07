@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物主要透過抑制蝕骨細胞（osteoclast） 的活性，達到降血鈣與增加骨密度的效果？",
+   "q": "下列何種藥物主要透過抑制蝕骨細胞（osteoclast）的活性，達到降血鈣與增加骨密度的效果？",
    "o": [
     "sucralfate",
     "acetaminophen",
@@ -1335,7 +1335,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "n": 95,
    "pt": 1,
    "type": "single",
-   "q": "下列有關外陰部鱗狀上皮癌（squamous cell carcinoma）的敘述， 何者較不正確？",
+   "q": "下列有關外陰部鱗狀上皮癌（squamous cell carcinoma）的敘述，何者較不正確？",
    "o": [
     "主要可以分為兩群：角化性（keratinizing）與類基底性及疣狀（basaloid and warty）",
     "角化性鱗狀上皮癌較常發生在長期罹患硬化性苔蘚（lichen sclerosus）或鱗狀上皮增殖（squamous cell hyperplasia）的病人",

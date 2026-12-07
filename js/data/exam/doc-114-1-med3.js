@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med3'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "35 歲男性於健檢時發現血尿（hematuria）。 門診再追蹤尿液檢查發現：蛋白排泄量（protein excretion） 1500 mg/day、10～20 RBCs/HPF、dysmorphic RBC (+)、RBC cast (+)。後續安排下列評估，何者最不適當？",
+   "q": "35 歲男性於健檢時發現血尿（hematuria）。門診再追蹤尿液檢查發現：蛋白排泄量（protein excretion） 1500 mg/day、10～20 RBCs/HPF、dysmorphic RBC (+)、RBC cast (+)。後續安排下列評估，何者最不適當？",
    "o": [
     "檢測免疫血清學檢查，例如 complement levels（C3, C4）、cryoglobulins、anti-GBM antibody、ANCA、 ASLO、VDRL、HIV",
     "測 B 型肝炎（hepatitis B）、C 型肝炎（hepatitis C）病毒血清學檢查",

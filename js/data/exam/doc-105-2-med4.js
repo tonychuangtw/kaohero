@@ -162,7 +162,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med4'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "6歲大男生，被發現肝功能異常，懷疑是Wilson disease， 下列何者錯誤？",
+   "q": "6歲大男生，被發現肝功能異常，懷疑是Wilson disease，下列何者錯誤？",
    "o": [
     "Wilson disease是性聯隱性遺傳",
     "serum copper和ceruloplasmin 在Wilson disease早期不一定會低",

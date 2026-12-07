@@ -189,7 +189,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "type": "single",
    "q": "引起高陰離子間隙代謝性酸中毒（High anion gap metabolic acidosis）的疾病，下列何者最為罕見？",
    "o": [
-    "糖尿病引起酮酸血症 （Diabetic ketoacidosis, DKA）",
+    "糖尿病引起酮酸血症（Diabetic ketoacidosis, DKA）",
     "因休克引起的乳酸中毒（Sepsis induced lactic acidosis）",
     "腎小管酸血症（Renal tubular acidosis）",
     "乙二醇中毒（Ethylene glycol intoxication）"
@@ -206,7 +206,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
     "注射胰島素（Insulin）",
     "長期使用利尿劑（Long-term usage of diuretics）",
     "腸胃炎引起腹瀉（Gastroenteritis induced diarrhea）",
-    "腎小管酸血症 （Renal tubular acidosis）"
+    "腎小管酸血症（Renal tubular acidosis）"
    ],
    "a": 0,
    "exp": "✅ (A) 注射胰島素造成的低血鉀是「細胞內外的重新分布」——胰島素活化鈉鉀幫浦把鉀推進細胞內，體內總鉀量並沒有減少；因此它與「鉀離子流失」造成的低血鉀機轉不同。\n❌ (B) 環利尿劑與 thiazide 增加遠端腎小管的鈉輸送與鉀分泌，是腎臟途徑的實質流失。\n❌ (C) 腹瀉造成大量鉀從腸道流失，是腸道途徑的實質流失。\n❌ (D) 第一型與第二型腎小管酸血症都會增加尿鉀排泄而造成低血鉀。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Potassium（Hypokalemia）；Harrison's Principles of Internal Medicine, 21st ed.。"
@@ -567,7 +567,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是亞急性皮膚紅斑性狼瘡 （subacute cutaneous lupus erythematosus；SCLE）常見的皮膚表現形式？",
+   "q": "下列何者是亞急性皮膚紅斑性狼瘡（subacute cutaneous lupus erythematosus；SCLE）常見的皮膚表現形式？",
    "o": [
     "malar rash 與 papulosquamous lesions",
     "papulosquamous 與 annular lesions",

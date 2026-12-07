@@ -472,7 +472,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
     "受精卵（zygote）",
     "八細胞時期（eight-cell stage）",
     "桑葚胚（morula）",
-    "囊胚（blastocyst） 何者正確？"
+    "囊胚（blastocyst）何者正確？"
    ],
    "a": 3,
    "exp": "✅ (D) 囊胚：受精後約第 5～6 天形成囊胚，其滋養層細胞分泌溶解酵素並藉囊胚腔的膨脹壓力突破透明帶，此過程稱為孵化，是著床的必要前提。\n❌ (A) 受精卵：仍完整包覆於透明帶內，透明帶此時的功能是防止多精受精。\n❌ (B) 八細胞時期：仍在透明帶內分裂，總體積不變。\n❌ (C) 桑葚胚：約受精後第 3～4 天，仍未孵化，此時正進入子宮腔。\n📚 出處：Moore《The Developing Human》第 11 版，第一週的發育章；Langman《Medical Embryology》第 14 版。"

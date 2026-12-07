@@ -370,7 +370,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "10歲男童，過去無病史且完整接種常規疫苗。近3日微燒，臉部及軀幹處出現10餘顆水泡及紅疹，常因搔癢抓 破水泡，疹子型態如圖示，其班上同學也有類似疹子。最可能的診斷為何？",
+   "q": "10歲男童，過去無病史且完整接種常規疫苗。近3日微燒，臉部及軀幹處出現10餘顆水泡及紅疹，常因搔癢抓破水泡，疹子型態如圖示，其班上同學也有類似疹子。最可能的診斷為何？",
    "o": [
     "varicella",
     "scarlet fever",
@@ -1095,7 +1095,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "type": "single",
    "q": "有關腦部出血相關疾病，下列敘述何者正確？",
    "o": [
-    "65歲男性，腦出血部位在額葉–顳葉（frontotemporal region）連接部位，是高血壓引起的腦出血好發部位之 一",
+    "65歲男性，腦出血部位在額葉–顳葉（frontotemporal region）連接部位，是高血壓引起的腦出血好發部位之一",
     "硬腦膜下（subdural）出血須要儘早手術，因為是腦動脈出血",
     "蜘蛛膜下腔出血（subarachnoid hemorrhage）時，通常在第一次誤診的病人，臨床症狀會屬於Hunt and Hess Scale中的第一級（grade 1）較容易發生",
     "小腦出血（cerebellar hemorrhage）時，原因與高血壓有關，在Romberg test及tandem gait會是正常的"

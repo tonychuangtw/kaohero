@@ -76,7 +76,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med3'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "一位 21 歲男性病人因長期多尿及夜尿至門診就診，血液檢查發現：鈉 158 mmol/L，鉀 3.7 mmol/L，氯 124 mmol/L，尿液檢查發現鈉 12 mmol/L，鉀 6 mmol/L，肌酸酐 32 mg/dL，滲透度 60 mosm/kg H₂O，給予desmopressin（DDAVP）測試發現尿液滲透度上升至 500 mosm/kg H₂O，下列何者為正 確診斷？",
+   "q": "一位 21 歲男性病人因長期多尿及夜尿至門診就診，血液檢查發現：鈉 158 mmol/L，鉀 3.7 mmol/L，氯 124 mmol/L，尿液檢查發現鈉 12 mmol/L，鉀 6 mmol/L，肌酸酐 32 mg/dL，滲透度 60 mosm/kg H₂O，給予desmopressin（DDAVP）測試發現尿液滲透度上升至 500 mosm/kg H₂O，下列何者為正確診斷？",
    "o": [
     "原發性多喝水症（Primary polydipsia）",
     "腎因性尿崩症（Nephrogenic diabetes insipidus）",
@@ -104,7 +104,7 @@ window.APP_EXAM_PAPERS['doc-102-1-med3'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "一位 75 歲男性，有呼吸困難、腳浮腫、上腹及右上腹部脹痛（此症狀在浮腫加劇時更明顯，但使用利尿劑後浮腫減輕時則改善）。理學檢查發現：意識清晰，血壓 106/78 mmHg，脈搏 100 下/每分鐘、規則但強弱交替（大小交替），手腳冰冷，頸靜脈壓上升，左、右心室擴大，第二心音（P2）亢進，在胸骨左下緣有第三度收縮期雜音（吸氣時明顯增強），雙側肺部有瀰漫性囉音，肝明顯腫大但表 面平滑並合併壓痛、隨心收縮期搏動。病人無肝病病史，但抽血檢查顯示 AST（GOT）100 U/L，ALT （GPT）60 U/L，total bilirubin 2.9 mg/dL（direct bilirubin 1.5 mg/dL），alkaline phosphatase 98 U/L。下列敘述，何者錯誤？",
+   "q": "一位 75 歲男性，有呼吸困難、腳浮腫、上腹及右上腹部脹痛（此症狀在浮腫加劇時更明顯，但使用利尿劑後浮腫減輕時則改善）。理學檢查發現：意識清晰，血壓 106/78 mmHg，脈搏 100 下/每分鐘、規則但強弱交替（大小交替），手腳冰冷，頸靜脈壓上升，左、右心室擴大，第二心音（P2）亢進，在胸骨左下緣有第三度收縮期雜音（吸氣時明顯增強），雙側肺部有瀰漫性囉音，肝明顯腫大但表面平滑並合併壓痛、隨心收縮期搏動。病人無肝病病史，但抽血檢查顯示 AST（GOT）100 U/L，ALT （GPT）60 U/L，total bilirubin 2.9 mg/dL（direct bilirubin 1.5 mg/dL），alkaline phosphatase 98 U/L。下列敘述，何者錯誤？",
    "o": [
     "病人之脈搏特徵反映其左心室功能嚴重不良",
     "病人可能患有嚴重三尖瓣閉鎖不全",

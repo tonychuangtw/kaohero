@@ -108,7 +108,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med3'] = {
     "心房中隔缺損（atrial septal defect, ASD）為常見之成人先天性心臟病之一，因存在「左往右分流（left-to-right shunt）」，因此右心室擴大，且可能產生肺動脈高壓",
     "Ebstein氏異常（Ebstein anomaly）患者，因先天二尖瓣環較正常人為低而更靠近心尖部，因此常有反流現象造成左心房擴大",
     "部分肺靜脈回流異常（partial anomalous pulmonary venous return, PAPVR）因終究會造成肺動脈高壓，因此經確診後應儘早進行外科手術治療",
-    "心室中隔缺損（ventricular septal defect, VSD）因存在高壓力差，所以無論缺損大小，很少會自行關 閉"
+    "心室中隔缺損（ventricular septal defect, VSD）因存在高壓力差，所以無論缺損大小，很少會自行關閉"
    ],
    "a": 0,
    "exp": "✅ (A) 心房中隔缺損因左至右分流而使右心室擴大並可能產生肺動脈高壓：正確，這也是它在成人才被診斷時常見的表現（第二心音固定分裂、右心室容積負荷過重）。\n❌ (B) Ebstein 氏異常因二尖瓣環較低造成左心房擴大：錯，異常的是「三尖瓣」下移，造成右心房極度擴大。\n❌ (C) 部分肺靜脈回流異常確診後應儘早手術：不對，是否手術取決於分流量（肺體血流比）與右心負荷，分流量小者可觀察。\n❌ (D) 心室中隔缺損無論大小很少自行關閉：錯，肌肉部的小型缺損有相當高的自行關閉率。\n📚 出處：2018 AHA/ACC 成人先天性心臟病處置指引。"
@@ -192,7 +192,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med3'] = {
     "冠狀動脈疾病通常被認為是心衰竭的重要原因",
     "心衰竭在家族裡可有群聚效應。例如，親代心衰竭與其後代的左心室質量、心臟大小、收縮功能異常的比例有關",
     "長期嚴重高血壓也是造成心衰竭的原因之一",
-    "左心室射出分率正常的心衰竭（heart failure with preserved ejection fraction）的病人與左心室射 出分率降低的心衰竭（heart failure with reduced ejection fraction）的病人其病因存在相當大的重疊，以目前藥物治療臨床試驗對兩者的效果看起來是相同的"
+    "左心室射出分率正常的心衰竭（heart failure with preserved ejection fraction）的病人與左心室射出分率降低的心衰竭（heart failure with reduced ejection fraction）的病人其病因存在相當大的重疊，以目前藥物治療臨床試驗對兩者的效果看起來是相同的"
    ],
    "a": 3,
    "exp": "✅ (D) 兩型心衰竭的藥物治療效果看起來相同（錯誤）：射血分率降低型有明確能降低死亡率的四大類藥物；射血分率保留型長期以來缺乏能改善存活的藥物（近年僅鈉葡萄糖共同運輸蛋白 2 抑制劑顯示可降低住院與心血管事件），兩者的治療實證差距很大。\n❌ (A) 冠狀動脈疾病是心衰竭的重要原因：正確。\n❌ (B) 心衰竭有家族群聚效應：正確。\n❌ (C) 長期嚴重高血壓是原因之一：正確。\n📚 出處：2022 AHA/ACC/HFSA 心臟衰竭處置指引；EMPEROR-Preserved 與 DELIVER 試驗。"
@@ -321,7 +321,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med3'] = {
    "o": [
     "食道靜脈曲張通常是在病人發生腹水之後才會出現",
     "新診斷的肝硬化病人，大約50%已經有胃食道靜脈曲張",
-    "除了使用內視鏡來做靜脈結紮術（variceal ligation）外，藥物治療並無法有效的預防胃食道靜脈曲張出 血",
+    "除了使用內視鏡來做靜脈結紮術（variceal ligation）外，藥物治療並無法有效的預防胃食道靜脈曲張出血",
     "就算發生胃食道靜脈曲張出血，只要還沒有黃疸，沒有腹水，沒有肝性腦病變，就還不算是肝失代償（decompensation）"
    ],
    "a": 1,
@@ -388,7 +388,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med3'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "一位40歲男性，C型肝炎帶原者，定期在門診追蹤。最近一個月來，出現蛋白尿2.5 g/day，脛前與足踝水 腫，體重略增加近3公斤，血壓152/92 mmHg。抽血檢查：有血清補體（complement, C3與C4）偏低情形。因為不明原因蛋白尿，安排病人接受腎臟切片檢查（renal biopsy），切片下的病理變化，最有可能是下列何者？",
+   "q": "一位40歲男性，C型肝炎帶原者，定期在門診追蹤。最近一個月來，出現蛋白尿2.5 g/day，脛前與足踝水腫，體重略增加近3公斤，血壓152/92 mmHg。抽血檢查：有血清補體（complement, C3與C4）偏低情形。因為不明原因蛋白尿，安排病人接受腎臟切片檢查（renal biopsy），切片下的病理變化，最有可能是下列何者？",
    "o": [
     "membranous nephropathy（MN）",
     "membranoproliferative glomerulonephritis（MPGN）",
@@ -542,7 +542,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med3'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "關於第四期的皮膚惡性黑色素細胞癌（malignant melanoma） 之治療，下列敘述何者最不適當？",
+   "q": "關於第四期的皮膚惡性黑色素細胞癌（malignant melanoma）之治療，下列敘述何者最不適當？",
    "o": [
     "標靶治療（BRAF抑制劑、MEK抑制劑）相較於免疫治療（抗CTLA-4抗體、抗PD-1抗體）最大的好處是標靶治療效果的持久性（durability）較佳",
     "使用標靶治療的副作用之一為產生皮膚鱗狀上皮癌。合併使用BRAF抑制劑加上MEK抑制劑，產生此一副作用之機會比單獨使用BRAF抑制劑為低",
@@ -742,7 +742,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med3'] = {
    "o": [
     "基本上，女性在35歲之後，卵巢功能，以及生育能力就開始下降",
     "女性更年期的症狀，包括潮紅（hot flush），以及夜間盜汗（night sweating）",
-    "停經後，濾泡刺激素（follicle-stimulating hormone）及雌二醇（estradiol） 會持續偏低",
+    "停經後，濾泡刺激素（follicle-stimulating hormone）及雌二醇（estradiol）會持續偏低",
     "停經後，女性補充雌激素，可以改善停經後的症狀，但補充雌激素可能增加發生子宮內膜癌（endometrial cancer）或靜脈血栓症（venous thromboembolism）的風險"
    ],
    "a": 2,
@@ -783,7 +783,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med3'] = {
    "q": "下列有關肥胖及其生理機轉之敘述，何者最適當？",
    "o": [
     "體重100公斤，身高180公分之男子，其身體質量指數（body mass index）為32",
-    "男性肥胖定義， 身體質量指數（body mass index）為27，女性則為25",
+    "男性肥胖定義，身體質量指數（body mass index）為27，女性則為25",
     "瘦素（leptin）主要由脂肪組織分泌",
     "一般而言，瘦的人血中瘦素（leptin）濃度較肥胖者高"
    ],
@@ -883,7 +883,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med3'] = {
     "梅毒篩檢與確診的血清檢查，分別使用rapid plasma reagin（RPR）與 Treponema pallidum particle agglutination（TPPA）檢測",
     "美國疾病管制局（US Centers for Disease Control and Prevention）2015年的性病治療指引對於早期梅毒（early syphilis）治療，針對沒有penicillin過敏，且沒有神經病徵者，建議使用一次單劑肌肉注射 benzathine penicillin G（2.4 mU）",
     "美國疾病管制局（US Centers for Disease Control and Prevention）2015年的性病治療指引對於早期梅毒（early syphilis）治療，針對penicillin過敏，但沒有神經病徵者，建議使用doxycycline 100 mg，每日兩次，服用14天",
-    "此病人梅毒治療後的療效評估，是在治療後6個月與12個月追蹤TPPA檢測，確認抗體效價下降至少4倍或以 上"
+    "此病人梅毒治療後的療效評估，是在治療後6個月與12個月追蹤TPPA檢測，確認抗體效價下降至少4倍或以上"
    ],
    "a": 3,
    "exp": "✅ (D) 療效評估是追蹤 TPPA 效價下降四倍以上（錯誤）：梅毒螺旋體「特異性」抗體（如 TPPA）一旦陽性多半終生存在，不能用來評估療效；追蹤必須使用「非特異性」的 RPR 或 VDRL 效價，以下降四倍作為治療成功的判準。\n❌ (A) 篩檢與確診分別使用 RPR 與 TPPA：正確（傳統演算法）。\n❌ (B) 早期梅毒無過敏者用單劑 benzathine penicillin G 240 萬單位肌肉注射：正確。\n❌ (C) 青黴素過敏者用 doxycycline 每日兩次共 14 天：正確。\n📚 出處：美國疾病管制中心性傳染病治療指引，梅毒章。"
@@ -1089,7 +1089,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med3'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "56歲女性3天前曾經接受甲狀腺全切除手術，因食慾不振、虛弱無力，被家人送到急診室，抽血檢驗發現病 人游離鈣離子：3.5 mg/dL。下列處置何者最不適當？",
+   "q": "56歲女性3天前曾經接受甲狀腺全切除手術，因食慾不振、虛弱無力，被家人送到急診室，抽血檢驗發現病人游離鈣離子：3.5 mg/dL。下列處置何者最不適當？",
    "o": [
     "嚴重低血鈣病人有可能出現錐體外（extrapyramidal）症狀、癲癇發作和幻覺",
     "檢查者用手指輕拍病人耳前的面頰，顏面肌肉會跟著收縮，此稱為Chvostek sign",

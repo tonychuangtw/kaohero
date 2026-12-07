@@ -176,9 +176,9 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "q": "關於小DNA病毒（Parvovirus）的敘述，下列何者錯誤？",
    "o": [
     "其基因體（genome）是線型雙股DNA",
-    "小朋友如果感染小DNA病毒（Parvovirus）B19， 會在兩側臉頰產生整片發紅的現象，俗稱巴掌臉（slapped- cheek）",
+    "小朋友如果感染小DNA病毒（Parvovirus）B19，會在兩側臉頰產生整片發紅的現象，俗稱巴掌臉（slapped- cheek）",
     "在免疫缺乏的病人身上，B19會造成慢性貧血",
-    "病毒本身不帶有DNA聚合酶（polymerase）， 因此只能在生長中的細胞裏複製"
+    "病毒本身不帶有DNA聚合酶（polymerase），因此只能在生長中的細胞裏複製"
    ],
    "a": 0,
    "exp": "✅ (A) 這一句錯了：小 DNA 病毒（Parvovirus）的基因體是「線型單股 DNA」，而且是已知最小的 DNA 病毒之一——單股正是它的分類特徵。\n❌ (B) 這一句是對的：B19 造成的傳染性紅斑（第五病）以巴掌臉紅疹著稱。\n❌ (C) 這一句是對的：免疫缺乏者無法清除病毒，紅血球前驅細胞持續受抑制而造成慢性貧血。\n❌ (D) 這一句是對的：它需要宿主細胞在 S 期提供 DNA 聚合酶，因此專門感染分裂旺盛的紅血球前驅細胞。\n📚 出處：Fields Virology, 7th ed., Parvoviridae；Jawetz, Melnick & Adelberg's Medical Microbiology, 28th ed.。"
@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "type": "single",
    "q": "下列對於小兒麻痺疫苗（polio vaccines）的描述何者錯誤？",
    "o": [
-    "小兒麻痺疫苗（polio vaccines）可分為去活性 （inactivated）與減毒疫苗（live-attenuated）二種型式",
+    "小兒麻痺疫苗（polio vaccines）可分為去活性（inactivated）與減毒疫苗（live-attenuated）二種型式",
     "小兒麻痺病毒可感染人類與牛隻",
     "在臺灣小兒麻痺所推薦的疫苗以去活性（inactivated）疫苗為主",
     "口服小兒麻痺疫苗是由三種減毒（live-attenuated）的病毒株所組成"
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "一項研究持續觀察 1400 名無肺癌者 5 年後，其中 700 名抽菸者 70 位罹患肺癌， 另 700 名不抽菸者中 26 位罹患肺癌，這屬於下列那一種研究法？",
+   "q": "一項研究持續觀察 1400 名無肺癌者 5 年後，其中 700 名抽菸者 70 位罹患肺癌，另 700 名不抽菸者中 26 位罹患肺癌，這屬於下列那一種研究法？",
    "o": [
     "世代研究",
     "病例對照研究",

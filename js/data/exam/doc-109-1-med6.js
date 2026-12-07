@@ -330,7 +330,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "type": "single",
    "q": "關於阻塞性睡眠呼吸中止症（obstructive sleep apnea syndrome）之檢查與治療，下列何者正確？",
    "o": [
-    "多項睡眠檢查（polysomnography）之異常標準為：每小時出現10次以上，每次超過5秒以上之呼吸中斷或減 弱",
+    "多項睡眠檢查（polysomnography）之異常標準為：每小時出現10次以上，每次超過5秒以上之呼吸中斷或減弱",
     "呼吸道阻塞位置最常發生在舌根",
     "鼻部連續陽壓呼吸（nasal continuous positive airway pressure）可作為大部分病人之標準治療",
     "扁桃腺與腺樣體切除（adenotonsillectomy）為成年病人治療之首選"
@@ -456,7 +456,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "35歲孕婦，G2P1，妊娠42週，催生前接受NST檢查（nonstress test），結果如圖所示： 其判讀為何？（提示：FM為胎動）",
+   "q": "35歲孕婦，G2P1，妊娠42週，催生前接受NST檢查（nonstress test），結果如圖所示：其判讀為何？（提示：FM為胎動）",
    "o": [
     "Early deceleration",
     "Late deceleration",
@@ -656,7 +656,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "type": "single",
    "q": "關於卵巢上皮癌（epithelial ovarian cancer）的敘述，下列何者最不適當？",
    "o": [
-    "病理診斷卵巢亦有子宮內膜異位（endometriosis）時，如果亦有卵巢上皮癌的診斷，一般常見的型態為清亮細胞（clear cell） 或者類子宮內膜亞型（endometrioid subtype）",
+    "病理診斷卵巢亦有子宮內膜異位（endometriosis）時，如果亦有卵巢上皮癌的診斷，一般常見的型態為清亮細胞（clear cell）或者類子宮內膜亞型（endometrioid subtype）",
     "類子宮內膜型（endometrioid type）的卵巢上皮癌，與其他形態卵巢上皮癌比較，有較多的機會同時伴隨子宮內膜癌的發生",
     "所有的清亮細胞卵巢上皮癌（clear cell）的細胞分化，都歸類為最差的分化（grade 3）",
     "漿液性（serous）卵巢上皮癌中，如見到大量沙狀瘤體（psammoma body），代表預後極差"

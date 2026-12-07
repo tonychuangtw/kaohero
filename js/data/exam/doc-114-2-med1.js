@@ -809,7 +809,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
     "內皮細胞分泌組織血漿素原活化劑（tissue plasminogen activator）",
     "血漿素原（plasminogen）需轉化成血漿素（plasmin）",
     "可溶性纖維蛋白片段聚集成纖維蛋白（fibrin）",
-    "纖維蛋白（fibrin）與 組織血漿素原活化劑（tissue plasminogen activator）結合，可增加後者之活性"
+    "纖維蛋白（fibrin）與組織血漿素原活化劑（tissue plasminogen activator）結合，可增加後者之活性"
    ],
    "a": 2,
    "exp": "✅ (C) 可溶性纖維蛋白片段聚集成纖維蛋白（此敘述錯誤）：血栓「溶解」的過程是血漿素把纖維蛋白「分解成」可溶性的纖維蛋白降解產物（其中之一即 D-dimer），方向與選項所述相反。\n❌ (A) 內皮細胞分泌組織血漿素原活化劑：正確，是內源性纖溶系統的啟動者。\n❌ (B) 血漿素原需轉化成血漿素：正確，血漿素才是具活性的蛋白分解酶。\n❌ (D) 纖維蛋白與組織血漿素原活化劑結合可增加其活性：正確，這使纖溶作用「侷限於血栓部位」，是重要的安全設計。\n📚 出處：Harrison《Principles of Internal Medicine》第 21 版，止血與纖溶章；Lehninger《Principles of Biochemistry》第 8 版。"
@@ -823,7 +823,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
     "血中鈣離子濃度正常情況下，高血鉀（hyperkalemia）病人的 lead Ⅱ常見高 T 波（tall T）",
     "一級房室傳導阻斷（first-degree atrioventricular heart block）時，在 lead Ⅱ中常見 PR interval 縮短",
     "以 aVR 單極導程記錄 ECG，和 lead Ⅱ有相似的 QRS 波，均為向上偏斜（upward deflection）波形",
-    "T 波代表心室再極化，因此 V1-V6（precordial leads）的 T 波，均為向下偏斜（downward deflection）波 形"
+    "T 波代表心室再極化，因此 V1-V6（precordial leads）的 T 波，均為向下偏斜（downward deflection）波形"
    ],
    "a": 0,
    "exp": "✅ (A) 高血鉀病人在導程 II 常見高聳的 T 波：血鉀上升使心肌再極化加速，最早出現的心電圖變化即為高尖、基底狹窄的 T 波，其後才依序出現 P 波變平、PR 延長與 QRS 增寬。\n❌ (B) 第一度房室傳導阻斷常見 PR 間期縮短：其定義正是 PR 間期「延長」超過 0.2 秒。\n❌ (C) aVR 導程與導程 II 的 QRS 均為向上偏斜：aVR 的探測方向與心臟電軸相反，其 QRS 正常應為「向下」偏斜。\n❌ (D) V1-V6 的 T 波均為向下偏斜：正常胸前導程的 T 波多為「直立」（僅 V1 可能倒置）。\n📚 出處：Braunwald《Heart Disease》第 12 版，心電圖學章；Harrison《Principles of Internal Medicine》第 21 版電解質異常的心電圖表現。"

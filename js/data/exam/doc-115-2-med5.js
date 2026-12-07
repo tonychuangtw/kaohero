@@ -276,7 +276,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med5'] = {
    "q": "下列有關器官移植排斥的描述，何者正確？",
    "o": [
     "人類白血球抗原（human leukocyte antigen, HLA）是編碼人類的主要組織相容性複合體（major histocompatibility complex）的基因，它位在第 6 對染色體的短臂上，與人類的免疫系統功能有關",
-    "人類的主要組織相容性複合體（major histocompatibility complex）主要分為兩大類，其中第一類 （class I HLA）是與 CD4⁺的 T 細胞結合後活化 T 細胞",
+    "人類的主要組織相容性複合體（major histocompatibility complex）主要分為兩大類，其中第一類（class I HLA）是與 CD4⁺的 T 細胞結合後活化 T 細胞",
     "T 細胞經由異種辨識（allorecognition）後經細胞內訊息傳遞，產生介白素-6（interleukin-6, IL-6）並活化 T 細胞",
     "鈣調磷酸酶抑制劑（calcineurin inhibitor, CNI）可經由抑制異種辨識（allorecognition）途徑，阻斷 T 細胞被活化，進而達到抑制排斥的效果"
    ],
@@ -906,7 +906,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med5'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "76 歲黃女士因左側腰痛以及血尿到急診室就醫。在急診同時發現有高燒以及低血壓，身體檢查發現左側腰部有明顯敲痛以及尿液檢查發現有膿尿（pyuria），抽血有腎功能損傷，緊急安排電腦斷層檢查發現左側約一 公分輸尿管結石合併水腎（hydronephrosis）以及左側二到三公分大小腎臟結石。針對上述臨床情境，下列那個治療處置以及相關敘述是錯誤？",
+   "q": "76 歲黃女士因左側腰痛以及血尿到急診室就醫。在急診同時發現有高燒以及低血壓，身體檢查發現左側腰部有明顯敲痛以及尿液檢查發現有膿尿（pyuria），抽血有腎功能損傷，緊急安排電腦斷層檢查發現左側約一公分輸尿管結石合併水腎（hydronephrosis）以及左側二到三公分大小腎臟結石。針對上述臨床情境，下列那個治療處置以及相關敘述是錯誤？",
    "o": [
     "與家屬討論時告知此輸尿管結石大小自行排出機率不高",
     "儘速安排左側經皮穿腎引流管（PCN）置放或左側雙 J 導管置放",

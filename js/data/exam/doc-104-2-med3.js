@@ -572,7 +572,7 @@ window.APP_EXAM_PAPERS['doc-104-2-med3'] = {
     "EGFR 抑制劑",
     "EGFR 抑制劑+化學治療",
     "抑制血管增生抗體",
-    "EGFR 抑制劑+抑制 血管增生抗體"
+    "EGFR 抑制劑+抑制血管增生抗體"
    ],
    "a": 0,
    "exp": "✅ (A) 帶有表皮生長因子受體基因突變的第四期非小細胞肺癌，第一線標準治療就是單用該受體的酪胺酸激酶抑制劑（gefitinib、erlotinib、afatinib 等）——反應率高、副作用遠低於化療，且已證實無惡化存活優於化療。\n❌ (B) 當時的實證並未顯示併用化學治療能帶來優於單用標靶的整體效益，且毒性明顯增加。\n❌ (C) 抗血管新生抗體單用不是這類病人的第一線選擇。\n❌ (D) 併用抗血管新生抗體在本題命題年代尚非標準治療。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed.（Non-small cell lung cancer: targeted therapy）；IPASS 試驗；NCCN。"
@@ -721,7 +721,7 @@ window.APP_EXAM_PAPERS['doc-104-2-med3'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "一位62歲女性乳癌病人，因化學治療後產生嗜中性白血球低下發燒（neutropenic fever）住 院。後來血液培養培養出綠膿桿菌（Pseudomonas aeruginosa），選用何者抗生素治療最適當？",
+   "q": "一位62歲女性乳癌病人，因化學治療後產生嗜中性白血球低下發燒（neutropenic fever）住院。後來血液培養培養出綠膿桿菌（Pseudomonas aeruginosa），選用何者抗生素治療最適當？",
    "o": [
     "cefazolin（屬第一代頭孢菌素類抗生素Cephalosporins）",
     "cefuroxime（屬第二代頭孢菌素類抗生素Cephalosporins）",
@@ -779,7 +779,7 @@ window.APP_EXAM_PAPERS['doc-104-2-med3'] = {
    "type": "single",
    "q": "下列關於登革熱（dengue fever）的敘述，何者錯誤？",
    "o": [
-    "登革病毒的主要傳播媒介-埃及斑蚊（Aedes aegypti）分布在住家附近，且在白天叮咬人 類",
+    "登革病毒的主要傳播媒介-埃及斑蚊（Aedes aegypti）分布在住家附近，且在白天叮咬人類",
     "登革病毒分四個血清型，感染其中一型可對四種血清型病毒終身免疫",
     "若先前曾經感染某一血清型登革病毒，後來再感染另一種血清型登革病毒，則可能發生出血性登革熱或登革休克症候群",
     "登革熱的典型症狀包含發燒、頭痛、眼窩後痛、背痛、嚴重肌肉疼痛及皮疹"

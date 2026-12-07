@@ -204,7 +204,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med3'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "32歲男性病患，過去身體健康良好。此次因為近一日來四肢無力到急診求診。診視時發現病患在病床上意識清醒，呼吸正常，心跳為每分鐘 124次，規則；血壓120/78 mmHg；四肢無法舉離病床，輕觸和疼痛的感覺雙側相同，深部肌腱反射（deep tendon reflex）下降。實驗室檢驗發現血鉀為1.5 meq/L；血中 creatine kinase 671 IU/L（參考值，38～174 IU/L）；甲狀腺刺激素（thyroid stimulating hormone）為 0.013 µIU/mL（參考值，0.35～5.5 µIU/mL） 和游離T 4甲狀腺素（free T4 thyroxine）為4.51 ng/dL（參考值，0.89～1.80 ng/dL）。此病患最有可能的診斷為何?",
+   "q": "32歲男性病患，過去身體健康良好。此次因為近一日來四肢無力到急診求診。診視時發現病患在病床上意識清醒，呼吸正常，心跳為每分鐘 124次，規則；血壓120/78 mmHg；四肢無法舉離病床，輕觸和疼痛的感覺雙側相同，深部肌腱反射（deep tendon reflex）下降。實驗室檢驗發現血鉀為1.5 meq/L；血中 creatine kinase 671 IU/L（參考值，38～174 IU/L）；甲狀腺刺激素（thyroid stimulating hormone）為 0.013 µIU/mL（參考值，0.35～5.5 µIU/mL）和游離T 4甲狀腺素（free T4 thyroxine）為4.51 ng/dL（參考值，0.89～1.80 ng/dL）。此病患最有可能的診斷為何?",
    "o": [
     "原發性皮質醛酮過多症（primary aldosteronism）",
     "甲狀腺毒性週期性麻痹症（thyrotoxic periodic paralysis）",
@@ -583,11 +583,11 @@ window.APP_EXAM_PAPERS['doc-106-1-med3'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "一位33歲男性病人，有一約6 cm前縱膈腔腫瘤，經抽血檢查發現血清的CEA濃度正常， AFP增加（80 ng/ml，normal range： <20 ng/mL）， beta HCG增加 （150 mIU/mL，normal range：<1 mIU/mL）；他的腫瘤最有可能是：",
+   "q": "一位33歲男性病人，有一約6 cm前縱膈腔腫瘤，經抽血檢查發現血清的CEA濃度正常， AFP增加（80 ng/ml，normal range： <20 ng/mL）， beta HCG增加（150 mIU/mL，normal range：<1 mIU/mL）；他的腫瘤最有可能是：",
    "o": [
     "肝癌（hepatocellular carcinoma）",
-    "精母細胞生殖細胞癌 （seminoma）",
-    "非精母細胞生殖細胞癌 （non-seminomatous germ cell tumor）",
+    "精母細胞生殖細胞癌（seminoma）",
+    "非精母細胞生殖細胞癌（non-seminomatous germ cell tumor）",
     "胸腺瘤（thymoma）"
    ],
    "a": 2,
@@ -1003,7 +1003,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med3'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "依據2011年的發表，美國、加拿大、英國之全科醫師（家庭醫師）占全部醫師的比例分別為31％、48％、68％。依此全科醫師比例來考量，有關這三個國家醫療花費分別占國內生產總值（Gross Domestic Product，GDP）比例的描述，下列何者正 確？",
+   "q": "依據2011年的發表，美國、加拿大、英國之全科醫師（家庭醫師）占全部醫師的比例分別為31％、48％、68％。依此全科醫師比例來考量，有關這三個國家醫療花費分別占國內生產總值（Gross Domestic Product，GDP）比例的描述，下列何者正確？",
    "o": [
     "美國最高",
     "加拿大最高",

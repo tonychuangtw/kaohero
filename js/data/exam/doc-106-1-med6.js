@@ -502,7 +502,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med6'] = {
    "o": [
     "在有慢性高血壓的孕婦中，大約有20%～30%的孕婦會發生子癇前症",
     "慢性高血壓孕婦併發子癇前症的週數，約有50%發生在37週之前",
-    "有慢性高血壓的孕婦之前血壓能控制在130/85 mmHg左右，若近期血壓使用先前藥物仍然不能控制在140/90 mmHg以下 時，建議安排生產",
+    "有慢性高血壓的孕婦之前血壓能控制在130/85 mmHg左右，若近期血壓使用先前藥物仍然不能控制在140/90 mmHg以下時，建議安排生產",
     "若有慢性高血壓的孕婦在懷孕前沒有腎臟疾病，懷孕後肌酸酐（creatinine）若大於1.1 mg/dL則可診斷為子癇前症"
    ],
    "a": 2,
@@ -639,7 +639,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "關於妊娠滋養細胞疾病（gestational trophoblastic disease-GTD；gestational trophoblastic tumor-GTT；gestational trophoblastic neoplasm-GTN）， 下列何者敘述婦癌醫師較有一致的看法？",
+   "q": "關於妊娠滋養細胞疾病（gestational trophoblastic disease-GTD；gestational trophoblastic tumor-GTT；gestational trophoblastic neoplasm-GTN），下列何者敘述婦癌醫師較有一致的看法？",
    "o": [
     "GTT或GTN中要依手術病理之期別後，開始化學治療",
     "轉移到肺部為第三期，治療後之緩解率將近50%",

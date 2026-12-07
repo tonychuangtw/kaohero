@@ -713,7 +713,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med3'] = {
     "主要是因吸入free silica（SiO₂）造成",
     "持續暴露於高濃度矽粉塵數年後，產生急性、亞急性矽肺症，只要離開污染源，疾病即不再惡化",
     "胸腔影像呈現上肺野小結節陰影、肺門淋巴腺腫大、鈣化或進行性大量纖維化（progressive massive fibrosis）",
-    "容易合併肺結核（pulmonary tuberculosis）、肺癌或自體免疫疾病如類風濕性關節炎（rheumatoid arthritis） 等"
+    "容易合併肺結核（pulmonary tuberculosis）、肺癌或自體免疫疾病如類風濕性關節炎（rheumatoid arthritis）等"
    ],
    "a": 1,
    "exp": "✅ (B) 只要離開污染源，疾病即不再惡化（錯誤）：矽肺症的特點正是即使停止暴露，纖維化仍可能持續進展（尤其進行性大量纖維化），這與多數塵肺症不同。\n❌ (A) 主要因吸入游離二氧化矽造成：正確。\n❌ (C) 影像呈上肺野小結節、肺門淋巴腺蛋殼樣鈣化或進行性大量纖維化：正確。\n❌ (D) 容易合併肺結核、肺癌或類風濕性關節炎等自體免疫疾病：正確（合併類風濕性關節炎者稱 Caplan 症候群）。\n📚 出處：Harrison《Principles of Internal Medicine》第 21 版，職業性肺病章。"

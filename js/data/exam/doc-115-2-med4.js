@@ -417,7 +417,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med4'] = {
     "人的體溫不是一個固定溫度，通常會在一個範圍內起伏，當肛溫超過攝氏 38 度時稱為發燒",
     "人體的體溫控制中樞在下視丘",
     "感染、發炎反應或腫瘤（neoplastic）等產生熱源（pyrogens），是發燒唯一的機轉",
-    "在人類身上，發燒會抑制身上微生物的增生，且增加發炎反應（inflammatory response），對人體是有益 的"
+    "在人類身上，發燒會抑制身上微生物的增生，且增加發炎反應（inflammatory response），對人體是有益的"
    ],
    "a": 2,
    "exp": "✅ (C) 熱源產生是發燒唯一的機轉（此敘述最不適當）：體溫上升尚有非熱源性的機轉——如熱中暑、惡性高熱、甲狀腺風暴與抗精神病藥惡性症候群，屬「高熱」（hyperthermia），其體溫調定點並未上移，退燒藥無效。\n❌ (A) 體溫在一定範圍內起伏，肛溫超過 38 度稱發燒：正確，且體溫有晝夜節律，傍晚較高。\n❌ (B) 體溫控制中樞在下視丘：正確，位於視前區／前下視丘。\n❌ (D) 發燒會抑制微生物增生並增加發炎反應，對人體有益：正確，適度發燒屬演化上保留的宿主防禦反應。\n📚 出處：Nelson《Textbook of Pediatrics》第 22 版，發燒章；Harrison《Principles of Internal Medicine》第 21 版發燒與高熱的區別。"
@@ -670,7 +670,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med4'] = {
    "type": "single",
    "q": "50 歲男性，在夜間睡眠中經常出現大聲叫喊和拳打腳踢等激烈行為，有時會跌下床導致受傷。當他被妻子叫醒或因為撞擊醒來的時候，通常能夠清楚地描述與其肢體動作相符的生動夢境。關於此病症的敘述，下列何者最適當？",
    "o": [
-    "此病症通常發生在非快速動眼期（non-rapid eye movement, NREM）睡眠的第三期（N3）階段，主要在前半 夜",
+    "此病症通常發生在非快速動眼期（non-rapid eye movement, NREM）睡眠的第三期（N3）階段，主要在前半夜",
     "此病症的確定診斷須經多項生理睡眠檢查（polysomnography）",
     "此病症是運動神經元疾病（motor neuron disease）的前驅症狀",
     "治療此病症的首選藥物是 modafinil，因為它可以平衡睡眠和清醒狀態"
@@ -965,7 +965,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med4'] = {
    "q": "關於酒精誘發（alcohol-induced）之精神疾患，下列描述何者最適當？",
    "o": [
     "若以幻覺為主之酒精誘發之精神病疾患（alcohol-induced psychotic disorder），在幻覺消失後，大部分病人現實感（reality testing）會恢復",
-    "酒精誘發之持續失憶疾患（alcohol-induced persisting amnestic disorder），通常很少發生在 35 歲之 後",
+    "酒精誘發之持續失憶疾患（alcohol-induced persisting amnestic disorder），通常很少發生在 35 歲之後",
     "酒精誘發之情感疾患（alcohol-induced mood disorder），針對憂鬱情緒，宜儘速使用抗憂鬱藥物治療",
     "酒精誘發之焦慮疾患（alcohol-induced anxiety disorder），約有 20％的病人自陳有過恐慌發作（panic attack）"
    ],
@@ -1018,7 +1018,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med4'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "有關自殺個案的評估與介入（intervention），下列敘述何者最適當？ ①憂鬱症與自殺的危險（risk）有關，企圖自殺（attempted suicide）個案若經評估為罹患憂鬱症，需積極 治療 ②懷疑個案可能有自殺意念，需作詳細精神狀態（mental state）評估，但不宜觸及自殺想法，以免強化個案的自殺意念 ③若自殺方式為跳樓，個案的自殺意念較強，再發生自殺行為的危險（risk）也較高 ④人格違常（personality disorder）與自殺的危險（risk）無關",
+   "q": "有關自殺個案的評估與介入（intervention），下列敘述何者最適當？ ①憂鬱症與自殺的危險（risk）有關，企圖自殺（attempted suicide）個案若經評估為罹患憂鬱症，需積極治療 ②懷疑個案可能有自殺意念，需作詳細精神狀態（mental state）評估，但不宜觸及自殺想法，以免強化個案的自殺意念 ③若自殺方式為跳樓，個案的自殺意念較強，再發生自殺行為的危險（risk）也較高 ④人格違常（personality disorder）與自殺的危險（risk）無關",
    "o": [
     "僅①③",
     "僅②④",

@@ -188,7 +188,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med4'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "5歲女童因發燒5天而住院，同時有鼻塞及雙眼皮浮腫，身體診察有肝脾腫大、頸部淋巴結腫大、化膿性扁桃腺炎，住院後抽血檢查報告如下： 血紅素：11 g/dL，血比容：34%，白血球 : 13300/uL，非典型淋巴球：20%，血小板：200000/uL，GOT： 94 IU/L，GPT：109 IU/L，C-反應蛋白：3.535 mg/dL。最可能是下列何種感染？",
+   "q": "5歲女童因發燒5天而住院，同時有鼻塞及雙眼皮浮腫，身體診察有肝脾腫大、頸部淋巴結腫大、化膿性扁桃腺炎，住院後抽血檢查報告如下：血紅素：11 g/dL，血比容：34%，白血球 : 13300/uL，非典型淋巴球：20%，血小板：200000/uL，GOT： 94 IU/L，GPT：109 IU/L，C-反應蛋白：3.535 mg/dL。最可能是下列何種感染？",
    "o": [
     "Epstein-Barr virus",
     "Enterovirus",
@@ -361,7 +361,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med4'] = {
     "SIDS定義為一歲以下嬰兒突然死亡，且經過完整病理解剖、解析死亡過程並檢視臨床病史等詳細調查後，仍未能找到死因者",
     "發生率在一個月以下的新生兒達高峰，其次在2-3個月大時，也很常見",
     "危險因子包括胎兒在子宮內暴露吸菸、早產、未哺育母乳、趴睡、與父母共眠、嬰兒床有鬆軟物品",
-    "研究發現SIDS也可與基因變異有關，例如心肌之鈉鉀通道、自律神經系統發展、呼吸控制中樞等之基因異 常"
+    "研究發現SIDS也可與基因變異有關，例如心肌之鈉鉀通道、自律神經系統發展、呼吸控制中樞等之基因異常"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤：嬰兒猝死症候群的發生高峰在「2–4 個月大」，而且 90% 發生在 6 個月以前；一個月以下的新生兒反而少見。\n❌ (A) 正確：這正是它的定義——完整解剖與調查後仍找不到死因。\n❌ (C) 正確：菸害暴露、早產、趴睡、與父母同床、床上有鬆軟寢具都是明確危險因子（仰睡運動因此大幅降低發生率）。\n❌ (D) 正確：部分個案帶有離子通道（如長 QT 症候群）與自律神經、呼吸調控相關的基因變異。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Sudden Infant Death Syndrome。"
@@ -384,12 +384,12 @@ window.APP_EXAM_PAPERS['doc-106-2-med4'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "關於缺鐵性貧血（iron-deficiency anemia）的敘述， 下列何者錯誤？",
+   "q": "關於缺鐵性貧血（iron-deficiency anemia）的敘述，下列何者錯誤？",
    "o": [
     "易發生於9至24個月大的兒童",
     "青春期的女生，常因經血量太多而引起",
-    "因為身體內的鐵不夠，每個紅血球會被盡量公平的分配到一樣的鐵，使得紅血球分布寬度 （red cell distribution width）減少",
-    "發生缺鐵性貧血時，血清鐵（serum iron） 的量會減少，總鐵結合能力（total iron binding capacity）會增加"
+    "因為身體內的鐵不夠，每個紅血球會被盡量公平的分配到一樣的鐵，使得紅血球分布寬度（red cell distribution width）減少",
+    "發生缺鐵性貧血時，血清鐵（serum iron）的量會減少，總鐵結合能力（total iron binding capacity）會增加"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤：缺鐵性貧血時鐵是「愈來愈少」，新造的紅血球一批比一批小，大小不一的程度加劇，因此紅血球分布寬度是「增加」的——這也是它與地中海型貧血（分布寬度多正常）鑑別的重點。\n❌ (A) 正確：9–24 個月大是母體鐵存耗盡而生長快速的高峰期。\n❌ (B) 正確：青春期女性因月經失血是常見原因。\n❌ (D) 正確：血清鐵下降、總鐵結合能力上升、鐵蛋白下降，是典型的鐵質生化變化。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Iron-Deficiency Anemia。"
@@ -401,9 +401,9 @@ window.APP_EXAM_PAPERS['doc-106-2-med4'] = {
    "q": "1歲孩童因眼睛無虹膜（aniridia），門診定期接受腹部超音波檢查，1年後發現腹部有腫瘤，下列何種腫瘤最有可能？",
    "o": [
     "威爾姆氏腫瘤（Wilms tumor）",
-    "神經母細胞瘤 （neuroblastoma）",
-    "生殖細胞瘤 （germ cell tumor）",
-    "橫紋肌肉瘤 （rhadomyosarcoma）"
+    "神經母細胞瘤（neuroblastoma）",
+    "生殖細胞瘤（germ cell tumor）",
+    "橫紋肌肉瘤（rhadomyosarcoma）"
    ],
    "a": 0,
    "exp": "✅ (A) 無虹膜症與 11p13 的 WT1 基因缺失相關（WAGR 症候群：威爾姆氏腫瘤、無虹膜、泌尿生殖器異常與智能障礙）——這類兒童需定期腹部超音波篩檢威爾姆氏腫瘤。\n❌ (B) 神經母細胞瘤與 MYCN 擴增相關，不與無虹膜連結。\n❌ (C) 生殖細胞瘤與此症候群無關。\n❌ (D) 橫紋肌肉瘤與貝克威斯-威德曼症候群、李佛美尼症候群較相關。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Neoplasms of the Kidney（WAGR syndrome）。"
@@ -431,7 +431,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med4'] = {
     "大動脈轉位（transposition of the great arteries）",
     "單純型主動脈縮窄（simple coarctation of the aorta）",
     "左心發育不全症候群（hypoplastic left heart syndrome）",
-    "全肺靜脈回流異常合併回流阻塞 （total anomalous pulmonary venous return with obstruction）"
+    "全肺靜脈回流異常合併回流阻塞（total anomalous pulmonary venous return with obstruction）"
    ],
    "a": 1,
    "exp": "✅ (B) 最少見：單純型主動脈縮窄屬「阻塞性」病灶，造成的是下半身灌流不足與上下肢血壓差、以及動脈導管關閉後的休克，通常不會出現嚴重的中央性發紺。\n❌ (A) 大動脈轉位使體循環與肺循環平行運作，出生後即嚴重發紺。\n❌ (C) 左心發育不全症候群完全仰賴動脈導管供應體循環，導管關閉時發紺與休克並見。\n❌ (D) 全肺靜脈回流異常合併阻塞會造成嚴重肺水腫與發紺，是新生兒的心臟外科急症。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Cyanotic Congenital Heart Disease。"
@@ -740,7 +740,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med4'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列何者與APOE基因的ε₄多型性 （Polymorphism）關係最為密切？",
+   "q": "下列何者與APOE基因的ε₄多型性（Polymorphism）關係最為密切？",
    "o": [
     "巴金森失智症（Parkinson disease dementia）",
     "額顳葉失智症（frontotemporal dementia）",

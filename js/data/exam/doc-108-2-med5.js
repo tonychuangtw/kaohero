@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med5'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "王媽媽的左手中指在彎曲及伸直的交替動作中，肌腱在掌指關節處基部摸到結節（nodule），且有時會產生 聲響，影響手指活動，王媽媽得了什麼疾病 ?",
+   "q": "王媽媽的左手中指在彎曲及伸直的交替動作中，肌腱在掌指關節處基部摸到結節（nodule），且有時會產生聲響，影響手指活動，王媽媽得了什麼疾病 ?",
    "o": [
     "鎚狀指（mallet finger）",
     "扳機指（trigger finger）",
@@ -247,7 +247,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med5'] = {
    "o": [
     "頭皮可分為皮膚、皮下組織（subcutaneous tissue）、腱膜（galea aponeurotica）、疏鬆蜂窩組織（loose areolar tissue）和顱骨膜（pericranium）五層",
     "若病患於急診留觀期間，傷口持續出血不止，最好的方法為加壓止血合併輸血治療",
-    "若有頭皮缺損範圍較大（4～8 cm²），無法直接縫合者，除了局部皮瓣外，可以考慮使用組織擴張器 （tissue expander）",
+    "若有頭皮缺損範圍較大（4～8 cm²），無法直接縫合者，除了局部皮瓣外，可以考慮使用組織擴張器（tissue expander）",
     "若有頭皮缺損範圍較大（8～10 cm²），考慮使用游離皮瓣顯微重建手術治療"
    ],
    "a": 1,
@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med5'] = {
    "type": "single",
    "q": "對於肝硬化的敘述，下列何者錯誤？",
    "o": [
-    "經頸靜脈肝內門體靜脈分流術TIPS（transjugular intrahepatic portosystemic shunt） 會使得肝性腦病變（hepatic encephalopathy）的機會增加",
+    "經頸靜脈肝內門體靜脈分流術TIPS（transjugular intrahepatic portosystemic shunt）會使得肝性腦病變（hepatic encephalopathy）的機會增加",
     "預防肝硬化所引起的食道靜脈瘤的首選藥物為非選擇性α-blockers",
     "不論是否伴隨著出血，末期肝衰竭病患都需考慮肝臟移植",
     "食道靜脈瘤出血處置需要外科介入的情況，包含內視鏡處理失敗，胃靜脈瘤出血和TIPS治療失敗"
@@ -724,7 +724,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med5'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "一位2星期大的男嬰，出生時體重3000 gm，Apgar score 8至9分，身體檢查並沒有發現異常現象。幾天前，開始有呼吸急促及發紺的現象，急送某醫學中心。經心臟超音波檢查發現病人有肺動脈瓣閉鎖的現象，經投予 前列腺素靜脈注射，病人的發紺改善了。請依此回答下列 3 題： 改善的原因為何？",
+   "q": "一位2星期大的男嬰，出生時體重3000 gm，Apgar score 8至9分，身體檢查並沒有發現異常現象。幾天前，開始有呼吸急促及發紺的現象，急送某醫學中心。經心臟超音波檢查發現病人有肺動脈瓣閉鎖的現象，經投予前列腺素靜脈注射，病人的發紺改善了。請依此回答下列 3 題：改善的原因為何？",
    "o": [
     "肺動脈瓣打開，改善肺動脈血流",
     "開放性動脈導管再度打開，改善肺動脈血流",
@@ -949,7 +949,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med5'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下列有關良性前列腺肥大（BPH） 的敘述，何者錯誤？",
+   "q": "下列有關良性前列腺肥大（BPH）的敘述，何者錯誤？",
    "o": [
     "BPH是源自前列腺之transition zone（TZ）",
     "顯微鏡下BPH係由stroma及上皮細胞所組成，而stroma中之平滑肌則是由α-1交感神經所支配為主",
@@ -991,7 +991,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med5'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是腎臟移植受腎者的絕對禁忌症？ ①完全治癒之子宮頸癌病人 ②慢性藥物成癮、習慣性藥物濫用的患者 ③無法遵守藥囑（non- compliance） ④活動性或是尚未治癒之慢性感染，如慢性活動性肝炎（chronic active hepatitis）或肝衰竭病 人",
+   "q": "下列何者是腎臟移植受腎者的絕對禁忌症？ ①完全治癒之子宮頸癌病人 ②慢性藥物成癮、習慣性藥物濫用的患者 ③無法遵守藥囑（non- compliance） ④活動性或是尚未治癒之慢性感染，如慢性活動性肝炎（chronic active hepatitis）或肝衰竭病人",
    "o": [
     "①②③",
     "①②④",

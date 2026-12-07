@@ -291,7 +291,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med5'] = {
    "o": [
     "左心室發育不全症候群（hypoplastic left heart syndrome）和三尖瓣發育不全（tricuspid atresia）皆適合行 Fontan術式",
     "Bidirectional Glenn shunt可以是Fontan術式之階段手術，一般建議在第一階段手術後3至6個月左右施行",
-    "進行Bidirectional Glenn shunt術式時，保留動脈到肺動脈之分流，可增加血氧濃度，且可提高單心室之長期 存活率",
+    "進行Bidirectional Glenn shunt術式時，保留動脈到肺動脈之分流，可增加血氧濃度，且可提高單心室之長期存活率",
     "Norwood術式是單一心室之第一階段術式，可以採用心室到肺動脈之分流來取代主動脈到肺動脈之分流"
    ],
    "a": 2,
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med5'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "一個懷孕28 周的準媽媽，在接受例行的產前超音波檢查，由婦產科醫師檢查出：在胎兒的右肺出現了泡泡狀的病灶。而在此之前，準媽媽與寶寶的檢查，都未出現特別的異狀。婦產科醫師再安排了更詳盡的胎兒檢查，推斷此胎兒患有「先天性肺呼吸道畸形（CPAMs, congenital pulmonary airway malformations）」。於是， 婦產科醫師將準媽媽轉介到小兒外科醫師的門診，希望小兒外科醫師跟準媽媽解釋，寶寶在出生之後，寶寶可能需要接受的治療。下列是小兒外科醫師跟著急的準媽媽的病解，何者最不適當？",
+   "q": "一個懷孕28 周的準媽媽，在接受例行的產前超音波檢查，由婦產科醫師檢查出：在胎兒的右肺出現了泡泡狀的病灶。而在此之前，準媽媽與寶寶的檢查，都未出現特別的異狀。婦產科醫師再安排了更詳盡的胎兒檢查，推斷此胎兒患有「先天性肺呼吸道畸形（CPAMs, congenital pulmonary airway malformations）」。於是，婦產科醫師將準媽媽轉介到小兒外科醫師的門診，希望小兒外科醫師跟準媽媽解釋，寶寶在出生之後，寶寶可能需要接受的治療。下列是小兒外科醫師跟著急的準媽媽的病解，何者最不適當？",
    "o": [
     "先天性肺呼吸道畸形（CPAMs）是一種在正常肺部組織中生長出的多囊結構腫塊。這種多囊腫塊，通常會侷限在某一側的肺部或是某一塊肺葉",
     "有可能會發生胎兒窘迫",
@@ -749,7 +749,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med5'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "45歲陳太太是工廠包裝員，近年來在拇指、食指及中指的分布區域有紅腫、疼痛、麻木及刺痛現象，晚上睡覺時會被痛醒，甩手後症狀會改善。請依此回答下列3題： 陳太太可能的診斷為何？",
+   "q": "45歲陳太太是工廠包裝員，近年來在拇指、食指及中指的分布區域有紅腫、疼痛、麻木及刺痛現象，晚上睡覺時會被痛醒，甩手後症狀會改善。請依此回答下列3題：陳太太可能的診斷為何？",
    "o": [
     "腕隧道症候群（carpal tunnel syndrome）",
     "肘隧道症候群（cubital tunnel syndrome）",
@@ -861,7 +861,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med5'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "病人手腕橈骨莖凸附近疼痛，懷疑是 de Quervain 氏症， 通常可用下列何種身體診察（physical examination）來診斷？",
+   "q": "病人手腕橈骨莖凸附近疼痛，懷疑是 de Quervain 氏症，通常可用下列何種身體診察（physical examination）來診斷？",
    "o": [
     "Phalen maneuver",
     "Finkelstein test",
@@ -905,7 +905,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med5'] = {
    "type": "single",
    "q": "當患者有1.5公分合併症狀之腎臟結石，且一年前有放置冠狀動脈塗藥支架病史，現仍持續服用抗凝血藥時，其最適當的治療選擇為何？",
    "o": [
-    "體外震波碎石術 （extracorporeal shock wave lithotripsy）",
+    "體外震波碎石術（extracorporeal shock wave lithotripsy）",
     "軟式輸尿管鏡碎石術（flexible ureteroscopic lithotripsy）",
     "經皮腎造瘻截石術（percutaneous nephrolithotripsy）",
     "腎盂截石術（pyelolithotomy）"
@@ -931,7 +931,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med5'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "一位60歲女性主訴無痛血尿， 經輸尿管鏡切片發現左腎盂有高惡性度尿路上皮癌（high grade urothelial carcinoma），沒有轉移，兩側腎臟功能正常，下列何者是最適當的治療？",
+   "q": "一位60歲女性主訴無痛血尿，經輸尿管鏡切片發現左腎盂有高惡性度尿路上皮癌（high grade urothelial carcinoma），沒有轉移，兩側腎臟功能正常，下列何者是最適當的治療？",
    "o": [
     "軟式輸尿管鏡及雷射腫瘤切除手術",
     "左腎臟輸尿管及膀胱袖口切除手術",

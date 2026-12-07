@@ -147,7 +147,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med4'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "比較先天性巨結腸症（Hirschsprung disease, HD）和功能性便秘（Functional constipation, FC）各種症狀 出現之機率，下列敘述何者錯誤？",
+   "q": "比較先天性巨結腸症（Hirschsprung disease, HD）和功能性便秘（Functional constipation, FC）各種症狀出現之機率，下列敘述何者錯誤？",
    "o": [
     "大便失禁（Encopresis）：HD＞FC",
     "生長遲緩（Failure to thrive）：HD＞FC",
@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med4'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "2天大的足月新生兒，接受例行性的血氧篩檢時發現雙側下肢的血氧飽和度是90%，右手血氧飽和度是 98%， 最有可能是下列那一種先天性心臟病？",
+   "q": "2天大的足月新生兒，接受例行性的血氧篩檢時發現雙側下肢的血氧飽和度是90%，右手血氧飽和度是 98%，最有可能是下列那一種先天性心臟病？",
    "o": [
     "完全型動脈幹（Complete truncus arteriosus）",
     "主動脈弓窄縮合併開放性動脈導管（Coarctation of the aorta with patent ductus arteriosus）",
@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med4'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "學齡前的兒童常會被聽到無意義（Innocent）、良性（Benign）、或稱作功能性（Functional）的心雜音 （Heart murmur）。下列那一種心雜音的特徵不太可能是這類型的心雜音？",
+   "q": "學齡前的兒童常會被聽到無意義（Innocent）、良性（Benign）、或稱作功能性（Functional）的心雜音（Heart murmur）。下列那一種心雜音的特徵不太可能是這類型的心雜音？",
    "o": [
     "心雜音的強度達第4級",
     "心雜音的強度會隨著姿勢與呼吸而改變",
@@ -616,7 +616,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med4'] = {
    "q": "關於黑色素沉著的治療，下列敘述何者錯誤？",
    "o": [
     "若增加的黑色素顆粒在表皮層，使用對苯二酚（hydroquinone）藥膏可有效淡化",
-    "若增加的黑色素顆粒在真皮層，使用脈衝光（intense pulsed light, IPL）比釹雅各（Nd:YAG）雷射效果更 好",
+    "若增加的黑色素顆粒在真皮層，使用脈衝光（intense pulsed light, IPL）比釹雅各（Nd:YAG）雷射效果更好",
     "若施打雷射的劑量太強或施打太頻繁，容易造成醫源性色素脫失",
     "外用A酸（retinoic acid）藥膏對於雀斑（freckles）有淡化效果"
    ],
@@ -855,7 +855,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med4'] = {
    "type": "single",
    "q": "對於神經性梅毒（neurosyphilis）的敘述，下列何者正確？",
    "o": [
-    "若測得病患血中的VDRL（Veneral Disease Research Laboratory）效價增高，即可用來確診神經性梅毒感 染",
+    "若測得病患血中的VDRL（Veneral Disease Research Laboratory）效價增高，即可用來確診神經性梅毒感染",
     "病患的脊髓液需要做螢光螺旋體抗體試驗（fluorescent treponemal antibody absorption test, FTA-ABS）。這個試驗的結果也可以用來監測治療效果",
     "病患可以出現Argyll-Robertson瞳孔，其症狀是光反射消失，兩眼往內往近看時，瞳孔的收縮反射消失",
     "可以導致tabes dorsalis病徵，病患出現類似刀割的神經痛、進行性的共濟失調及本體感覺缺失"
@@ -1133,7 +1133,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med4'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "2000公克早產兒在加護病房住院近兩個月，她因為雙側腎臟發育不全而合併慢性腎衰竭，又因為肺發育不全合併肺炎一直倚賴呼吸器治療，於3週前需開始長期腹膜透析以維持電解質及體液等平衡。很不幸地，這兩 天醫師發現嬰兒發燒、透析液轉為混濁，並且流量大為減少，初步檢查診斷為黴菌性腹膜炎，除了用藥外，醫師建議手術更換腹膜透析管。這時候，不滿20歲的年輕父母親要求醫師：「她實在好可憐，不要救了，讓她走吧，請幫我們移除呼吸器，讓我們回家吧！」。下列何種做法最合適？",
+   "q": "2000公克早產兒在加護病房住院近兩個月，她因為雙側腎臟發育不全而合併慢性腎衰竭，又因為肺發育不全合併肺炎一直倚賴呼吸器治療，於3週前需開始長期腹膜透析以維持電解質及體液等平衡。很不幸地，這兩天醫師發現嬰兒發燒、透析液轉為混濁，並且流量大為減少，初步檢查診斷為黴菌性腹膜炎，除了用藥外，醫師建議手術更換腹膜透析管。這時候，不滿20歲的年輕父母親要求醫師：「她實在好可憐，不要救了，讓她走吧，請幫我們移除呼吸器，讓我們回家吧！」。下列何種做法最合適？",
    "o": [
     "父母生她，也是法定代理人，必須由父母移除其呼吸器",
     "取得父母同意書後，施予緩和醫療，可由醫護人員移除呼吸器，讓她回家",

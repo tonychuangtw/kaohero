@@ -80,7 +80,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med3'] = {
     "他可能有感染性腹瀉（infectious diarrhea），應趕快檢查其病因",
     "其大便應送檢，包括pus cells及parasites ova，甚至細菌及病毒培養",
     "除了補充水份，應立即給予強力止瀉藥以遏止腹瀉",
-    "若大便檢查發現pus cells，在正式病原尚未確定之前，試用抗生素（如quinolone或metronidazole）是合宜 的"
+    "若大便檢查發現pus cells，在正式病原尚未確定之前，試用抗生素（如quinolone或metronidazole）是合宜的"
    ],
    "a": 2,
    "exp": "✅ (C) 錯的是這一項：發燒且疑似侵襲性（發炎性）腹瀉時，強力止瀉藥（如 loperamide）會延長病原與毒素在腸道停留的時間，可能誘發中毒性巨結腸或溶血性尿毒症候群，應避免使用。\n❌ (A) 急性發燒性水瀉高度懷疑感染性腹瀉，應積極尋找病因。\n❌ (B) 糞便檢查白血球、寄生蟲卵與細菌病毒培養都是合理的評估。\n❌ (D) 糞便有膿細胞代表侵襲性感染，在培養結果出來前經驗性給予氟喹諾酮或 metronidazole 是合宜的。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Acute Infectious Diarrheal Diseases。"
@@ -568,9 +568,9 @@ window.APP_EXAM_PAPERS['doc-107-1-med3'] = {
    "q": "一位55歲停經後女性乳癌病人，第3期（T2 [3 cm] N1 [1/10] M0），ER+，PR+，HER2-negative，grade 2，她其他方面的健康良好，下列何者為較好的術後輔助治療？",
    "o": [
     "先行化學治療，再接續使用雌激素拮抗劑（如：tamoxifen）5年，不用芳香環轉化酶抑制劑",
-    "同時使用 化學治療和雌激素拮抗劑",
+    "同時使用化學治療和雌激素拮抗劑",
     "先行化學治療，再接續使用芳香環轉化酶抑制劑（如：anastrozole）",
-    "同時使用 化學治療和芳香環轉化酶抑制劑"
+    "同時使用化學治療和芳香環轉化酶抑制劑"
    ],
    "a": 2,
    "exp": "✅ (C) 停經後、荷爾蒙受體陽性、HER2 陰性且有淋巴結轉移者，術後應「先完成化學治療，再接續荷爾蒙治療」；停經後首選芳香環轉化酶抑制劑（無惡化存活優於 tamoxifen）。\n❌ (A) 停經後病人使用 tamoxifen 的效果不如芳香環轉化酶抑制劑，且會增加子宮內膜癌與血栓風險。\n❌ (B) 化療與荷爾蒙治療「同時」給予會降低化療效果並增加毒性，標準是依序給予。\n❌ (D) 同樣犯了併用的錯誤。\n📚 出處：NCCN Guidelines for Breast Cancer；Harrison's Principles of Internal Medicine, 21st ed., Ch. Breast Cancer。"
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med3'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "一位30歲臺灣人左手發生深層靜脈血栓 （deep vein thrombosis，DVT），回顧其家族史，他的哥哥在35歲時死於肺栓塞。下列何者最不可能是這位病人DVT發生的原因？",
+   "q": "一位30歲臺灣人左手發生深層靜脈血栓（deep vein thrombosis，DVT），回顧其家族史，他的哥哥在35歲時死於肺栓塞。下列何者最不可能是這位病人DVT發生的原因？",
    "o": [
     "protein C deficiency",
     "protein S deficiency",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med3'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "一50歲男性主訴下背痛，X光檢查顯示L2-L4壓迫性骨折（compression fracture）。 血液生化檢驗結果如下：albumin 3.0 g/dL（3.7～5.3)；total protein 4.2 g/dL（6.4～8.4）；calcium 10.4 mg/dL（8.4～10.6）； creatinine 2.5 mg/dL（0.7～1.5）；IgG 498 mg/dL（751～1560）；IgA 55 mg/dL（82～453）；IgM 27 mg/dL（46～304）；骨髓穿刺細胞學檢驗顯示：normocellularity with fair maturation of erythroid and myeloid series，但有15% plasma cells，下列敘述何者錯誤？",
+   "q": "一50歲男性主訴下背痛，X光檢查顯示L2-L4壓迫性骨折（compression fracture）。血液生化檢驗結果如下：albumin 3.0 g/dL（3.7～5.3)；total protein 4.2 g/dL（6.4～8.4）；calcium 10.4 mg/dL（8.4～10.6）； creatinine 2.5 mg/dL（0.7～1.5）；IgG 498 mg/dL（751～1560）；IgA 55 mg/dL（82～453）；IgM 27 mg/dL（46～304）；骨髓穿刺細胞學檢驗顯示：normocellularity with fair maturation of erythroid and myeloid series，但有15% plasma cells，下列敘述何者錯誤？",
    "o": [
     "末稍血液抹片可能沒有rouleaux formation",
     "末稍血液抹片plasma cells很少見",

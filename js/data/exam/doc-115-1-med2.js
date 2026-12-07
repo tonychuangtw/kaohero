@@ -122,7 +122,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
     "高效抗反轉錄病毒療法（Highly Active Antiretroviral Therapy, HAART）通常使用單一藥物進行治療，主要是為了減少副作用",
     "C 型肝炎病毒（Hepatitis C virus, HCV）抗病毒藥物可有效清除體內病毒，而其成分皆針對病毒 RNA 聚合酶（RNA polymerase）",
     "抗病毒藥物只能對單一種病毒有效，無法用於治療不同種類的病毒感染",
-    "Zidovudine（Retrovir）是一種反轉錄酶（reverse transcriptase）抑制劑，可用來針對人類免疫缺乏病 毒"
+    "Zidovudine（Retrovir）是一種反轉錄酶（reverse transcriptase）抑制劑，可用來針對人類免疫缺乏病毒"
    ],
    "a": 3,
    "exp": "✅ (D) Zidovudine 是反轉錄酶抑制劑，可用於人類免疫缺乏病毒：Zidovudine（AZT）是第一個核苷類反轉錄酶抑制劑，也是史上第一個核准的抗愛滋病毒藥物。\n❌ (A) 高效抗反轉錄病毒療法通常使用單一藥物以減少副作用：其核心原則正好是「三種以上藥物的雞尾酒組合」，以防止抗藥性產生。\n❌ (B) C 型肝炎抗病毒藥成分皆針對 RNA 聚合酶：現行直接作用抗病毒藥涵蓋 NS3/4A 蛋白酶抑制劑、NS5A 抑制劑與 NS5B 聚合酶抑制劑三大類，並非全部針對聚合酶。\n❌ (C) 抗病毒藥物只能對單一病毒有效：ribavirin、cidofovir 等即具廣效性，可用於多種病毒。\n📚 出處：Katzung《Basic & Clinical Pharmacology》第 15 版，抗病毒藥物章；DHHS《Guidelines for the Use of Antiretroviral Agents in Adults and Adolescents with HIV》。"
@@ -374,7 +374,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
     "ICI 在癌症治療取得突破性的結果，如：黑色素瘤（melanoma）獲得較好的反應",
     "Pembrolizumab 與 Nivolumab 是兩種常見的 PD-1 抗體藥物，其治療反應率優於 CTLA-4 抗體藥物",
     "Ipilimumab 是 CTLA-4 抗體藥物，其治療副作用率高於 PD-1 抗體藥物",
-    "對於急性淋巴細胞白血病（acute lymphocytic leukemia, ALL），除了 CAR-T 療法外，ICI 亦有顯著的療 效"
+    "對於急性淋巴細胞白血病（acute lymphocytic leukemia, ALL），除了 CAR-T 療法外，ICI 亦有顯著的療效"
    ],
    "a": 3,
    "exp": "✅ (D) 對急性淋巴細胞白血病，除 CAR-T 外免疫檢查點抑制劑亦有顯著療效（此敘述最不適當）：免疫檢查點抑制劑在急性淋巴性白血病並無確立療效——該病腫瘤突變負荷低、新抗原少，反應率不佳；其突破性療法是 CAR-T 細胞與雙特異性抗體 blinatumomab。\n❌ (A) 在黑色素瘤獲得較好的反應：正確，黑色素瘤突變負荷高，是最早也最成功的適應症。\n❌ (B) Pembrolizumab 與 Nivolumab 為 PD-1 抗體，反應率優於 CTLA-4 抗體：正確，兩者的單藥反應率普遍高於 ipilimumab。\n❌ (C) Ipilimumab 的副作用率高於 PD-1 抗體：正確，CTLA-4 抑制作用於免疫活化的早期階段，免疫相關不良反應更頻繁且嚴重。\n📚 出處：DeVita《Cancer: Principles & Practice of Oncology》第 12 版，免疫治療章；NCCN Guidelines: Acute Lymphoblastic Leukemia。"

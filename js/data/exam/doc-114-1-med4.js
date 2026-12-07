@@ -120,7 +120,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med4'] = {
    "type": "single",
    "q": "關於各種先天性心臟病引起心臟衰竭的臨床症狀表現時機，下列何者最為適當？",
    "o": [
-    "大型的心室中隔缺損（ventricular septal defect, VSD）通常出生一週之內就可能會有心臟衰竭的症狀表 現",
+    "大型的心室中隔缺損（ventricular septal defect, VSD）通常出生一週之內就可能會有心臟衰竭的症狀表現",
     "大型的心房中隔缺損（atrial septal defect, ASD）通常在一歲之內就可能會有心臟衰竭的症狀表現",
     "左心發育不全症候群（hypoplastic left heart syndrome, HLHS）通常在胎兒時期就可能會發生心臟衰竭的症狀表現",
     "亞柏斯坦畸形（Ebstein anomaly）合併嚴重三尖瓣逆流通常在胎兒時期就可能會發生心臟衰竭的症狀表現"
@@ -405,7 +405,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med4'] = {
    "o": [
     "距最近一次暴露 72 小時內，滿 6 個月至未滿 1 歲嬰兒可由醫師評估後選擇接種 MMR 疫苗或肌肉注射麻疹免疫球蛋白（IMIG）",
     "注射麻疹免疫球蛋白（IMIG）後，為了提高保護效力，須於 2 週時再接種 MMR 疫苗",
-    "未滿 1 歲嬰兒提前接種 MMR 疫苗進行暴露後預防時，仍須於滿 1 歲後，按時程重新完成 2 劑公費常規疫苗接 種",
+    "未滿 1 歲嬰兒提前接種 MMR 疫苗進行暴露後預防時，仍須於滿 1 歲後，按時程重新完成 2 劑公費常規疫苗接種",
     "未滿 1 歲嬰兒之暴露後預防如接種 MMR 疫苗，後續接種常規 MMR 疫苗，應至少間隔 28 天"
    ],
    "a": 1,
@@ -530,7 +530,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med4'] = {
    "type": "single",
    "q": "下列關於皮膚的病毒感染之敘述，何者錯誤？",
    "o": [
-    "感染性紅斑（erythema infectiosum）是 parvovirus B19 感染所導致，典型是像 slapped cheek 的臉部紅 疹",
+    "感染性紅斑（erythema infectiosum）是 parvovirus B19 感染所導致，典型是像 slapped cheek 的臉部紅疹",
     "水痘（varicella）的疫苗保護力極佳，打過疫苗的人就不可能再被 varicella-zoster virus（VZV）感染而長出水痘",
     "手足口病（hand-foot-mouth disease）其致病原的主要感染途徑是糞口傳染",
     "尖圭濕疣（condyloma acuminatum）主要的致病原為 HPV-6 及 HPV-11"

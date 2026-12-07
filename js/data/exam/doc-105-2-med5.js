@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "關於食道弛緩不能（esophageal achalasia）的外科手術，下列何者正確？①可經由開胸與開腹手術施行 ②大部分必須施行食道切除與重建手術才能解決吞嚥困難的問題 ③下食道括約肌的肌肉切開術是最常使用的方法 ④胃底折疊手術 （fundoplication） 有助於減少術後胃液逆流的產生",
+   "q": "關於食道弛緩不能（esophageal achalasia）的外科手術，下列何者正確？①可經由開胸與開腹手術施行 ②大部分必須施行食道切除與重建手術才能解決吞嚥困難的問題 ③下食道括約肌的肌肉切開術是最常使用的方法 ④胃底折疊手術（fundoplication）有助於減少術後胃液逆流的產生",
    "o": [
     "①②③",
     "①②④",
@@ -471,7 +471,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "o": [
     "致病原因（pathogenesis) 包括幽門螺旋桿菌感染（Helicobacter pylori infection），非類固醇性抗發炎藥（nonsteroidal anti- inflammatory drugs，NSAID）及胃酸（gastric acid）",
     "90%的十二指腸潰瘍（duodenal ulcer）及75%的胃潰瘍（gastric ulcer）是和幽門螺旋桿菌感染（Helicobacter pylori infection）有關",
-    "胃潰瘍的病人較常見的分泌異常（secretory abnormalities）有重碳酸鹽分泌減少（decreased bicarbonate secretion），夜間胃酸分泌增加 （increased nocturnal acid secretion）及日間胃酸分泌增加（increased daytime acid secretion）",
+    "胃潰瘍的病人較常見的分泌異常（secretory abnormalities）有重碳酸鹽分泌減少（decreased bicarbonate secretion），夜間胃酸分泌增加（increased nocturnal acid secretion）及日間胃酸分泌增加（increased daytime acid secretion）",
     "胃酸過度分泌（gastric acid hypersecretion）在type II及type III的胃潰瘍病人比type I及type IV的胃潰瘍病人較常見"
    ],
    "a": 2,
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "35歲女性乳癌，接受乳房改良性根除性乳房切除術（modified radical mastectomy）後的病理報告為T1N2M0女性荷爾蒙接受器（estrogen receptor，ER） 陰性，黃體素荷爾蒙接受器（progesterone receptor，PR）陰性，HER-2/neu陽性，下列何者是最適合的治療？",
+   "q": "35歲女性乳癌，接受乳房改良性根除性乳房切除術（modified radical mastectomy）後的病理報告為T1N2M0女性荷爾蒙接受器（estrogen receptor，ER）陰性，黃體素荷爾蒙接受器（progesterone receptor，PR）陰性，HER-2/neu陽性，下列何者是最適合的治療？",
    "o": [
     "不需治療",
     "只需要放射線治療",
@@ -822,7 +822,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
     "根據Gustilo-Anderson分類，開放性傷口小於1公分，同時沒有嚴重的軟組織傷害者，為 type III injury",
     "所有的開放性骨折病患送至急診時，在完成初步傷口清洗後，骨科醫師應在第一時間在急診做傷口探查、清創及縫合；即便1 小時內即可安排手術，也不可拖延到手術室後才行清創",
     "傷口沖洗、清創及抗生素治療是預防開放性骨折後發生感染最重要的處理原則。若傷口清創不完全，靠大量抗生素的使用可完全避免感染的發生",
-    "對於type I及type II開放性骨折，在急診室時可選用第一代頭孢菌素（first-generation cephalosporins）治療；對於typeIII開 放性骨折建議再加上氨基配醣體類抗生素（aminoglycosides）"
+    "對於type I及type II開放性骨折，在急診室時可選用第一代頭孢菌素（first-generation cephalosporins）治療；對於typeIII開放性骨折建議再加上氨基配醣體類抗生素（aminoglycosides）"
    ],
    "a": 3,
    "exp": "✅ (D) 依 Gustilo-Anderson 分類給抗生素：第一、二型用第一代頭孢子素涵蓋革蘭氏陽性菌；第三型須加胺基糖苷類（涵蓋革蘭氏陰性菌），若有土壤污染再加青黴素涵蓋梭狀芽孢桿菌。\n❌ (A) 傷口小於 1 公分且軟組織傷害輕微者是第「一」型，不是第三型。\n❌ (B) 開放性骨折的正式清創應在「手術室」進行；急診只做初步沖洗與覆蓋，且絕不可在急診一期縫合傷口。\n❌ (C) 抗生素無法彌補清創不足——徹底清創才是預防感染的關鍵，這個觀念不能顛倒。\n📚 出處：Rockwood and Green's Fractures in Adults, 9th ed.（Open fractures: Gustilo-Anderson classification and antibiotics）。"

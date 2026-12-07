@@ -91,7 +91,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med3'] = {
    "type": "single",
    "q": "下列有關主動脈瘤之敘述，何者錯誤？",
    "o": [
-    "造成主動脈瘤之可能病因為：退化、Marfan氏症候群等遺傳性症候群、慢性主動脈剝離、感染及非感染性動 脈炎、創傷等",
+    "造成主動脈瘤之可能病因為：退化、Marfan氏症候群等遺傳性症候群、慢性主動脈剝離、感染及非感染性動脈炎、創傷等",
     "胸主動脈瘤破裂的機會與其大小有關，直徑在4 cm以下者，風險約為每年2～3%，但若直徑大於6 cm，則風險升高至每年7%",
     "直徑4 cm以上的腹主動脈瘤，大多因動脈硬化所致，位於腎動脈以上，若瘤體內有管壁血栓，則可能因此造成下肢周邊血管栓塞",
     "無症狀腹主動脈瘤若直徑5.5 cm以上，應考慮進行主動脈瘤修補術，以血管內（endovascular）介入方式之短期死亡率較傳統外科手術為低，而長期死亡率相似"
@@ -245,7 +245,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med3'] = {
    "type": "single",
    "q": "關於大腸直腸癌，下列敘述何者錯誤？",
    "o": [
-    "腺瘤樣息肉（adenomatous polyp）屬於癌前病變，而增生性息肉（hyperplastic polyp）則較不會有惡性的變 化",
+    "腺瘤樣息肉（adenomatous polyp）屬於癌前病變，而增生性息肉（hyperplastic polyp）則較不會有惡性的變化",
     "息肉有分扁平狀（sessile）、鋸齒狀（serrated）及突起狀（pedunculated），突起狀息肉較具侵襲性",
     "familial adenomatous polyposis產生大腸癌的風險較Peutz-Jeghers syndrome的風險為高",
     "Lynch's syndrome導致的大腸癌與遺傳有關，也會增加發生子宮內膜癌或是卵巢癌的風險"
@@ -608,7 +608,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med3'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "慢性骨髓性白血病，其病因是在第9號染色體（ABL locus）和第22號染色體（BCR區）的長臂有相互平衡的轉位（balanced translocation）， 導致有BCR-ABL1癌蛋白（oncoprotein）產生。下列敘述何者錯誤？",
+   "q": "慢性骨髓性白血病，其病因是在第9號染色體（ABL locus）和第22號染色體（BCR區）的長臂有相互平衡的轉位（balanced translocation），導致有BCR-ABL1癌蛋白（oncoprotein）產生。下列敘述何者錯誤？",
    "o": [
     "因染色體斷裂點不同，可以導致有不同的分子量之BCR-ABL1癌蛋白，其中以p210最為常見",
     "BCR-ABL1癌蛋白會使tyrosine kinase的活性增加而使細胞過度生長",
@@ -778,7 +778,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med3'] = {
    "type": "single",
    "q": "下列敘述何者錯誤？",
    "o": [
-    "第一型糖尿病人（type 1 diabetes mellitus）以全靜脈營養（total parenteral nutrition）治療時，除輸液中加胰 島素外，應同時給長效胰島素（long acting insulin）",
+    "第一型糖尿病人（type 1 diabetes mellitus）以全靜脈營養（total parenteral nutrition）治療時，除輸液中加胰島素外，應同時給長效胰島素（long acting insulin）",
     "使用類固醇（glucocorticoid）之糖尿病人，若空腹血糖超過200 mg/dL以上控制不佳時，常需給與胰島素控制血糖",
     "脂質營養不良性之糖尿病（lipodystrophic diabetes mellitus）病人，可使用重組人類瘦素（recombinant human leptin）治療",
     "80歲以上之糖尿病病人，其血糖控制目標為糖化血色素＜6.5%"
@@ -874,7 +874,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "28歲確診人類免疫不全病毒（HIV）感染男性病人有3週漸進嚴重的體重減輕、發燒、乾咳與氣促 （dyspnea），入院檢查發現臉部脂漏性皮膚炎（seborrheic dermatitis）、口腔念珠菌感染（oral candidiasis）、嘴唇粘膜發紺（cyanosis），在呼吸室內空氣（ambient air）時血氧飽和度（oxygen saturation）是86%。胸部X光和電腦斷層顯示雙側嚴重間質性肺炎（interstitial pneumonitis），並未發現肋膜積液（pleural effusion）。針對這位病人的間質性肺炎，下列病因與處置的敘述，何者錯誤？",
+   "q": "28歲確診人類免疫不全病毒（HIV）感染男性病人有3週漸進嚴重的體重減輕、發燒、乾咳與氣促（dyspnea），入院檢查發現臉部脂漏性皮膚炎（seborrheic dermatitis）、口腔念珠菌感染（oral candidiasis）、嘴唇粘膜發紺（cyanosis），在呼吸室內空氣（ambient air）時血氧飽和度（oxygen saturation）是86%。胸部X光和電腦斷層顯示雙側嚴重間質性肺炎（interstitial pneumonitis），並未發現肋膜積液（pleural effusion）。針對這位病人的間質性肺炎，下列病因與處置的敘述，何者錯誤？",
    "o": [
     "此臨床肺炎病徵最常見的診斷是肺囊蟲肺炎（Pneumocystis jirovecii pneumonia）",
     "針對此臨床肺炎病徵最常見的致病原，trimethoprim-sulfamethoxazole是優先建議的治療",
@@ -904,7 +904,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med3'] = {
    "type": "single",
    "q": "下列社區型肺炎診斷工具的說明，何者錯誤？",
    "o": [
-    "痰液抹片有利於致病菌的診斷。而品質好的抹片標準是每個低倍視野下有＞10個嗜中性白血球 （neutrophil）及＞10個上皮細胞（squamous epithelial cells）",
+    "痰液抹片有利於致病菌的診斷。而品質好的抹片標準是每個低倍視野下有＞10個嗜中性白血球（neutrophil）及＞10個上皮細胞（squamous epithelial cells）",
     "若是需住院的社區型肺炎，一般而言血液培養的陽性率約為5～14%",
     "可用尿液檢測Legionella pneumophila（serogroup 1）",
     "可用尿液檢測pneumococcal感染"
@@ -1003,7 +1003,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med3'] = {
    "type": "single",
    "q": "有關行為改變之跨理論模式（transtheoretical model），下列敘述何者正確？",
    "o": [
-    "可分為考慮期（contemplation）、準備期（preparation）、行動期（action）、維持期（maintenance）四個階 段",
+    "可分為考慮期（contemplation）、準備期（preparation）、行動期（action）、維持期（maintenance）四個階段",
     "考慮期（contemplation）代表病人並無改變的意圖",
     "行動期（action）代表病人計劃在一個月內開始行為改變",
     "維持期（maintenance）代表行為改變已持續六個月以上"

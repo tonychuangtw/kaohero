@@ -346,7 +346,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
     "AID（activation-induced cytidine deaminase）",
     "CD40",
     "CD40 ligand",
-    "NEMO（NF-κB essential modulator， 或稱IKK γ）"
+    "NEMO（NF-κB essential modulator，或稱IKK γ）"
    ],
    "a": 2,
    "exp": "✅ (C) 最常見的高 IgM 症候群是 X 染色體連鎖型，缺陷在 T 細胞表面的「CD40 配體（CD154）」；沒有它就無法給 B 細胞第二訊號，B 細胞因而停在只會分泌 IgM 的階段，也影響巨噬細胞活化（易得肺囊蟲肺炎與隱孢子蟲感染）。\n❌ (A) AID 缺陷造成的是 B 細胞內在的類型轉換與體細胞高度突變障礙（體染色體隱性型），不是 T 細胞的問題。\n❌ (B) CD40 位於 B 細胞上，其缺陷同樣屬 B 細胞端。\n❌ (D) NEMO 缺陷造成的是伴隨外胚層發育不良的免疫缺陷，機轉在 NF-κB 訊息傳遞下游。\n📚 出處：Abbas, Cellular and Molecular Immunology, 10th ed., Ch. Congenital and Acquired Immunodeficiencies（Hyper-IgM syndrome）。"
@@ -679,10 +679,10 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "type": "single",
    "q": "下列那個模式最適合用來解釋「在有可能罹患癌症的高危險群中，為何有些人會去使用癌症篩檢的服務，而有些人卻不會去使用」之行為？",
    "o": [
-    "跨理論模式 （the transtheoretical model）",
-    "社會行銷 （social marketing）",
-    "健康信念模式 （health belief model）",
-    "創新擴散理論 （diffusion of innovations）"
+    "跨理論模式（the transtheoretical model）",
+    "社會行銷（social marketing）",
+    "健康信念模式（health belief model）",
+    "創新擴散理論（diffusion of innovations）"
    ],
    "a": 2,
    "exp": "✅ (C) 健康信念模式正是用來解釋「面對同一個健康威脅，為什麼有人採取預防行為、有人不採取」——取決於個人對罹患性、嚴重性、行動利益與行動障礙的主觀評估，再加上行動線索與自我效能。\n❌ (A) 跨理論模式描述的是行為改變的階段與對應介入，較適合解釋戒菸、運動這類漸進歷程。\n❌ (B) 社會行銷是把行銷手法用於推廣健康行為的「策略」，不是解釋個人決策的理論。\n❌ (D) 創新擴散理論解釋的是新觀念或技術在群體中隨時間被採納的擴散過程。\n📚 出處：Glanz, Rimer & Viswanath, Health Behavior: Theory, Research, and Practice, 5th ed., Ch. The Health Belief Model。"
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於antipseudomonal penicilins，可與 aminoglycoside 併用以治療綠膿桿菌（P. aeruginosa） 所引起的感染？",
+   "q": "下列何者屬於antipseudomonal penicilins，可與 aminoglycoside 併用以治療綠膿桿菌（P. aeruginosa）所引起的感染？",
    "o": [
     "amoxicillin",
     "dicloxacillin",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是直接作用型蕈毒鹼致效劑（direct-acting muscarinic agonist）， 可用於治療薛格連氏症候群（Sjögren's syndrome）或放射線治療引起的口乾症？",
+   "q": "下列何者是直接作用型蕈毒鹼致效劑（direct-acting muscarinic agonist），可用於治療薛格連氏症候群（Sjögren's syndrome）或放射線治療引起的口乾症？",
    "o": [
     "atropine",
     "cevimeline",
@@ -1114,7 +1114,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "q": "關於類澱粉沉積症（amyloidosis）的敘述，下列何者正確？",
    "o": [
     "阿茲海默症（Alzheimer disease）沉積的類澱粉，主要是屬AA（amyloid-associated）型澱粉樣蛋白",
-    "甲狀腺髓質癌（medullary thyroid cancer）造成的類澱粉沉積主要因癌細胞產生的降鈣素（calcitonin）所 致",
+    "甲狀腺髓質癌（medullary thyroid cancer）造成的類澱粉沉積主要因癌細胞產生的降鈣素（calcitonin）所致",
     "剛果紅（Congo red）染色只適合用來診斷輕鏈蛋白相關之類澱粉沉積症，無法偵測非原發性的類澱粉沉積",
     "交叉α折疊（crossed α-pleated）結構是剛果紅染色陽性的原因"
    ],
@@ -1336,7 +1336,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 95,
    "pt": 1,
    "type": "single",
-   "q": "下列有關子宮頸上皮內瘤變／鱗狀上皮內病灶（cervical intraepithelial neoplasia/squamous intraepithelial lesions）的敘述， 何者較不正確？",
+   "q": "下列有關子宮頸上皮內瘤變／鱗狀上皮內病灶（cervical intraepithelial neoplasia/squamous intraepithelial lesions）的敘述，何者較不正確？",
    "o": [
     "大部分的低度鱗狀上皮內病灶（low-grade squamous intraepithelial lesion, LSIL）會持續存在而不會回復（regress）",
     "約有10%的低度鱗狀上皮內病灶（low-grade squamous intraepithelial lesion, LSIL）會進展（progress）成高度鱗狀上皮內病灶（high-grade squamous intraepithelial lesion, HSIL）",
@@ -1350,7 +1350,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 96,
    "pt": 1,
    "type": "single",
-   "q": "下列有關前列腺炎（prostatitis）的敘述， 何者較不正確？",
+   "q": "下列有關前列腺炎（prostatitis）的敘述，何者較不正確？",
    "o": [
     "急性細菌性前列腺炎（acute bacterial prostatitis），其致病病原菌通常與引起泌尿道感染的病原菌類似",
     "慢性細菌性前列腺炎（chronic bacterial prostatitis）一般不易診斷與治療，病人常有反覆泌尿道感染的病史",
@@ -1364,7 +1364,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 97,
    "pt": 1,
    "type": "single",
-   "q": "下列有關睪丸精母細胞瘤（testicular seminoma）的敘述， 何者較不正確？",
+   "q": "下列有關睪丸精母細胞瘤（testicular seminoma）的敘述，何者較不正確？",
    "o": [
     "常見的染色體變化為第十二條染色體短臂的等臂染色體（isochromosome 12p）",
     "腫瘤細胞會表現OCT3/4與NANOG",

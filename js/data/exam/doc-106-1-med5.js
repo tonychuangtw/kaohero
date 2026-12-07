@@ -264,7 +264,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med5'] = {
     "下頜骨的組成包含下頜骨聯合（symphysis），下頜骨體（body）、下頜角（angle）、下頜枝（ramus）、下頜髁突（condyle）和下頜骨喙突（coronoid process）",
     "下頜骨骨折可以依據上下頜齒列的關係，Angle classification system分類為Class I、 Class II 及Class III",
     "上下頜齒列固定復位可用於無明顯位移、無齒列錯位及顳顎關節（temporo-mandibular joint）活動正常之情形",
-    "手術治療主要為骨折處和上下頜齒列固定復位， 固定時間越久越好，不會有顳顎關節僵硬的問題"
+    "手術治療主要為骨折處和上下頜齒列固定復位，固定時間越久越好，不會有顳顎關節僵硬的問題"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤：上下頜固定的時間應「適可而止」（一般 4–6 週），固定過久會造成顳顎關節僵硬、張口受限與肌肉萎縮，絕不是愈久愈好。\n❌ (A) 正確：下頜骨解剖分區確實包含聯合部、體部、角部、枝部、髁突與喙突。\n❌ (B) 正確：安格氏分類依上下頜第一大臼齒的咬合關係分為三類。\n❌ (C) 正確：無明顯位移、咬合正常且關節活動良好者，可用閉鎖式復位（上下頜固定）處理。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Plastic and Reconstructive Surgery（Mandibular fractures）。"
@@ -315,7 +315,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med5'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "病人於接受心臟手術後，轉入加護病房觀察。此時他的血壓由術後的140/80 mmHg 下降至80/60 mmHg，肺動脈壓由 30/18 mmHg上升至56/30 mmHg，肺楔壓為20 mmHg，中心靜脈壓為15 mmHg，心跳為130/min。下列立即處置何者適當？①給予血管放鬆劑，降低後負荷 ②給予抗心律不整藥，改善心跳過速 ③給予裝置葉克膜 (ECMO) ④給予強心劑，增強心肌收縮 力",
+   "q": "病人於接受心臟手術後，轉入加護病房觀察。此時他的血壓由術後的140/80 mmHg 下降至80/60 mmHg，肺動脈壓由 30/18 mmHg上升至56/30 mmHg，肺楔壓為20 mmHg，中心靜脈壓為15 mmHg，心跳為130/min。下列立即處置何者適當？①給予血管放鬆劑，降低後負荷 ②給予抗心律不整藥，改善心跳過速 ③給予裝置葉克膜 (ECMO) ④給予強心劑，增強心肌收縮力",
    "o": [
     "①②③",
     "僅①③",
@@ -557,7 +557,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med5'] = {
    "o": [
     "限制型術式（restrictive procedures）減重效果較吸收不良型術式（malabsorptive procedures）低",
     "限制型術式（restrictive procedures）的術後併發症及死亡率較吸收不良型術式（malabsorptive procedures）低",
-    "吸收不良型術式（malabsorptive procedures）手術後，術前合併症 （comorbidity）的治癒率較限制型術式（restrictive procedures）高",
+    "吸收不良型術式（malabsorptive procedures）手術後，術前合併症（comorbidity）的治癒率較限制型術式（restrictive procedures）高",
     "限制型術式（restrictive procedures）的手術適應症body mass index值較吸收不良型術式（malabsorptive procedures）低"
    ],
    "a": 3,
@@ -852,7 +852,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med5'] = {
     "最常好發於10歲以下幼童的長骨骨幹，很少侵犯到骨骺（epiphysis）",
     "最常見的X光發現是一個成骨性（osteoblastic）之破壞性病灶，且常有明顯的骨膜反應（periosteal reaction）",
     "最常用的治療方式是廣泛切除（wide excision）手術",
-    "為避免局部復發（local recurrence），往往手術中需合併輔助器材，如高速磨鑽（high-speed burr）清除腫瘤或滑水泥填充 等"
+    "為避免局部復發（local recurrence），往往手術中需合併輔助器材，如高速磨鑽（high-speed burr）清除腫瘤或滑水泥填充等"
    ],
    "a": 3,
    "exp": "✅ (D) 骨巨大細胞瘤局部復發率高（單純刮除可達 40–50%），因此標準做法是刮除後再用高速磨鑽擴大清除，並輔以骨水泥（聚甲基丙烯酸甲酯，放熱可殺死殘餘腫瘤細胞）、液態氮或苯酚等輔助處理。\n❌ (A) 它好發於 20–40 歲骨骼已成熟的成人，位置在長骨「骨骺端」並常延伸至關節面下。\n❌ (B) X 光典型是偏心性、溶骨性（肥皂泡狀）病灶，邊緣無硬化、也沒有明顯骨膜反應。\n❌ (C) 標準治療是「刮除加填補」以保留關節功能，廣泛切除只用於嚴重破壞或復發者。\n📚 出處：Rockwood and Green's Fractures in Adults, 9th ed.；Campbell's Operative Orthopaedics（Giant cell tumor of bone）。"

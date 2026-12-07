@@ -780,7 +780,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
    "o": [
     "卵原細胞（oogonium）在女嬰出生前就全部成為初級卵母細胞（primary oocyte）",
     "在懷孕18～20週時，初級卵母細胞（primary oocyte）會與顆粒細胞組合成初級濾泡（primary follicle）",
-    "在青春期時，初級濾泡（primary follicle）受到濾泡刺激素（follicle-stimulating hormone, FSH）刺激，發育成 二級濾泡（secondary follicle）",
+    "在青春期時，初級濾泡（primary follicle）受到濾泡刺激素（follicle-stimulating hormone, FSH）刺激，發育成二級濾泡（secondary follicle）",
     "在排卵時，初級卵母細胞（primary oocyte）會完成兩次減數分裂，成為卵子（ovum）"
    ],
    "a": 0,

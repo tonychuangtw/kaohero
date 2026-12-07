@@ -524,7 +524,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "有關肝膽胰外科解剖學，下列何者正確？ ①左肝（left liver）和右肝（right liver）的功能性分界為中肝靜脈（middle hepatic vein） ②肝左 葉（left lobe）和右葉（right lobe）的分界為康德黎線（Cantlie’s line） ③Calot 三角的邊包括膽囊管（cystic duct）、肝腹側表面（ventral surface of liver）、總膽管（common bile duct） ④肝十 二指腸韌帶（hepatoduodenal ligament）包括門靜脈（portal vein）、固有肝動脈（proper hepatic artery）、總膽管（common bile duct） ⑤左側肝（left lateral segment）及左中肝（left medial segment）的分界為鐮韌帶（falciform ligament）",
+   "q": "有關肝膽胰外科解剖學，下列何者正確？ ①左肝（left liver）和右肝（right liver）的功能性分界為中肝靜脈（middle hepatic vein） ②肝左葉（left lobe）和右葉（right lobe）的分界為康德黎線（Cantlie’s line） ③Calot 三角的邊包括膽囊管（cystic duct）、肝腹側表面（ventral surface of liver）、總膽管（common bile duct） ④肝十二指腸韌帶（hepatoduodenal ligament）包括門靜脈（portal vein）、固有肝動脈（proper hepatic artery）、總膽管（common bile duct） ⑤左側肝（left lateral segment）及左中肝（left medial segment）的分界為鐮韌帶（falciform ligament）",
    "o": [
     "②③④⑤",
     "①③④⑤",
@@ -751,7 +751,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "type": "single",
    "q": "承上題，若患者手術後乙狀結腸癌病理分期為第三期（stage III），關於後續治療或追蹤，下列何者最不適當？",
    "o": [
-    "若術前血清癌胚胎抗原（carcinoembryonic antigen, CEA）未上升，則後續追蹤可不用追蹤血清癌胚胎抗 原",
+    "若術前血清癌胚胎抗原（carcinoembryonic antigen, CEA）未上升，則後續追蹤可不用追蹤血清癌胚胎抗原",
     "因病患為第三期，可建議病患接受輔助性化學治療",
     "術後滿 12 個月可建議患者做大腸鏡檢查來追蹤",
     "追蹤過程中若出現肝臟或肺臟單一遠端轉移，在謹慎的評估後，有些患者仍然可以接受轉移腫瘤切除手術"
@@ -963,8 +963,8 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "o": [
     "逼尿肌括約肌共濟失調（detrusor-sphincter dyssynergia）",
     "逼尿肌過動（detrusor overactivity）",
-    "尿道括約肌機能障礙 （urethral sphincter dysfunction）",
-    "膀胱感覺損傷 （impaired bladder sensation）"
+    "尿道括約肌機能障礙（urethral sphincter dysfunction）",
+    "膀胱感覺損傷（impaired bladder sensation）"
    ],
    "a": 3,
    "exp": "✅ (D) 膀胱感覺損傷：糖尿病膀胱病變的病理基礎是周邊自主神經（尤其感覺傳入纖維）病變，最早且最典型的尿路動力學表現就是膀胱感覺遲鈍、膀胱容量增大、逼尿肌收縮力下降與殘尿增加。\n❌ (A) 逼尿肌括約肌共濟失調：是脊髓損傷等上運動神經元病變的表現。\n❌ (B) 逼尿肌過動：屬過動性膀胱或腦部病變（中風、巴金森氏病）的典型表現；糖尿病膀胱早期偶可見到，但非最典型。\n❌ (C) 尿道括約肌機能障礙：多見於前列腺術後或女性應力性尿失禁。\n📚 出處：《Campbell-Walsh-Wein Urology》第 12 版，神經性下泌尿道功能障礙章。"
@@ -1017,7 +1017,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "type": "single",
    "q": "關於疑似氣胸之胸部 X 光影像，下列敘述何者最不恰當？",
    "o": [
-    "若影像中氣胸不明顯，可請患者吐氣後再照一張胸部後前位（postero-anterior view）X 光影像以協助診 斷",
+    "若影像中氣胸不明顯，可請患者吐氣後再照一張胸部後前位（postero-anterior view）X 光影像以協助診斷",
     "張力性氣胸的特徵包括縱隔（mediastinum）偏移",
     "橫膈膜反轉（inversion）可發生於張力性氣胸",
     "張力性氣胸的特徵通常為少量的空氣漏至肋膜腔"

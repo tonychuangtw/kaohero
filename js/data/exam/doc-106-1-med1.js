@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列各種氣體在肺泡（alveolus）與肺泡微血管（alveolar capillary）內血液之間進行氣體交換（gas exchange）時，何者屬於擴散限制性（diffusion-limited）過程？①一氧化二氮（N₂O）在正常人體內 ②二氧化碳（CO₂）在正常人體內 ③一氧化碳（CO）在正常人體內 ④氧氣（O₂）在正常人體內 ⑤氧氣 （O₂）在肺水腫患者（pulmonary edema）體內",
+   "q": "下列各種氣體在肺泡（alveolus）與肺泡微血管（alveolar capillary）內血液之間進行氣體交換（gas exchange）時，何者屬於擴散限制性（diffusion-limited）過程？①一氧化二氮（N₂O）在正常人體內 ②二氧化碳（CO₂）在正常人體內 ③一氧化碳（CO）在正常人體內 ④氧氣（O₂）在正常人體內 ⑤氧氣（O₂）在肺水腫患者（pulmonary edema）體內",
    "o": [
     "僅①②⑤",
     "僅①②④",
@@ -1210,7 +1210,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
    "n": 86,
    "pt": 1,
    "type": "single",
-   "q": "在細胞中，管家基因 （housekeeping genes）的種類繁多，但個別基因的表現量不同。下列何者是調控管家基因表現的最主要機制？",
+   "q": "在細胞中，管家基因（housekeeping genes）的種類繁多，但個別基因的表現量不同。下列何者是調控管家基因表現的最主要機制？",
    "o": [
     "各基因產物合成率一致，但其降解速率各異",
     "各基因所轉錄的mRNA量一致，但其轉譯的速率各異",

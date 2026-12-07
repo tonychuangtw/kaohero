@@ -332,7 +332,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med5'] = {
    "type": "single",
    "q": "有關全肺靜脈異常（total anomalous pulmonary venous connection, TAPVC）之敘述，何者錯誤？",
    "o": [
-    "手術治療infracardiac type與supracardiac type TAPVC時，建議保留垂直靜脈（vertical vein），不截紥或不截 斷",
+    "手術治療infracardiac type與supracardiac type TAPVC時，建議保留垂直靜脈（vertical vein），不截紥或不截斷",
     "不論是否有阻塞之單純TAPVC，應建議手術矯正",
     "無縫之修復法（sutureless repair）適合用於全肺靜脈異常術後再狹窄之病患",
     "心導管（cardiac catheterization）之檢查已經是非必要之檢查"
@@ -489,7 +489,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med5'] = {
     "insulinoma是最常見的胰臟內分泌瘤，其主要症狀為Whipple triad，包含symptomatic fasting hypoglycemia, serum glucose level < 50 mg/dL, relief of symptoms with the administration of glucose",
     "70-90% insulinoma發生於Passaro's triangle，此區的範圍是由junction of the cystic duct and common bile duct, the 2nd and 3rd portion of the duodenum和the neck and body of the pancreas組成的三角區域",
     "Zollinger-Ellison syndrome是由gastrinoma所引起，主要症狀為abdominal pain, peptic ulcer disease和severe esophagitis",
-    "90%的insulinoma是sporadic，而10% 的insulinoma與multiple endocrine neoplasia type I（MEN I）syndrome相 關"
+    "90%的insulinoma是sporadic，而10% 的insulinoma與multiple endocrine neoplasia type I（MEN I）syndrome相關"
    ],
    "a": 1,
    "exp": "✅ (B) 70～90% 的胰島素瘤發生於 Passaro 三角（錯誤）：該三角（又稱胃泌素瘤三角）界定的是「胃泌素瘤」的好發區域，約八成的胃泌素瘤位於此處；胰島素瘤則平均分布於整個胰臟。\n❌ (A) 胰島素瘤是最常見的胰臟內分泌瘤，主要症狀為 Whipple 三聯徵：正確。\n❌ (C) Zollinger-Ellison 症候群由胃泌素瘤引起，症狀為腹痛、消化性潰瘍與嚴重食道炎：正確。\n❌ (D) 90% 的胰島素瘤為散發性，10% 與第一型多發性內分泌腫瘤相關：正確。\n📚 出處：Sabiston《Textbook of Surgery》第 21 版，胰臟內分泌腫瘤章。"

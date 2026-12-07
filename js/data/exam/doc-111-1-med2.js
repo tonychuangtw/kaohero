@@ -416,7 +416,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
     "蟠尾絲蟲（Onchocerca volvulus）",
     "有棘頜口線蟲（Gnathostoma spinigerum）",
     "東方眼蟲（Thelazia callipaeda）",
-    "麥地那線蟲 （Dracunculus medinensis）"
+    "麥地那線蟲（Dracunculus medinensis）"
    ],
    "a": 1,
    "exp": "✅ (B) 有棘顎口線蟲：生食淡水魚（吳郭魚、鱔魚、泥鰍）後，幼蟲穿出腸壁在皮下與軟組織中「遊走」，造成間歇性移行性腫塊，眼眶周圍浮腫並取出數毫米蟲體正是典型表現。\n❌ (A) 蟠尾絲蟲：經蚋叮咬傳染，造成河盲症與皮下結節，流行於非洲。\n❌ (C) 東方眼蟲：寄生於結膜囊，由蠅類傳播，不會造成腹痛與皮下移行。\n❌ (D) 麥地那線蟲：經飲用含劍水蚤的生水感染，成蟲從下肢皮膚鑽出，蟲體長達一公尺。\n📚 出處：Mandell《Principles and Practice of Infectious Diseases》第 9 版，組織線蟲章。"
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下列膽鹼酯酶抑制劑（cholinesterase inhibitors）， 何者不適合用於治療重症肌無力（myasthenia gravis）？",
+   "q": "下列膽鹼酯酶抑制劑（cholinesterase inhibitors），何者不適合用於治療重症肌無力（myasthenia gravis）？",
    "o": [
     "pyridostigmine",
     "physostigmine",

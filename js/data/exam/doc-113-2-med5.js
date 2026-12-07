@@ -810,7 +810,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "o": [
     "上頸椎損傷較下頸椎損傷容易合併脊髓損傷（spinal cord injury）",
     "最常見的原因是車禍，緊急的治療原則：先評估A（airway）、B（breathing）、C（circulation）",
-    "中央脊髓症候群（central cord syndrome）好發於年輕人因車禍造成頸椎嚴重過度屈曲 （hyperflexion），且神經功能恢復的預後並不理想",
+    "中央脊髓症候群（central cord syndrome）好發於年輕人因車禍造成頸椎嚴重過度屈曲（hyperflexion），且神經功能恢復的預後並不理想",
     "後柱脊髓症候群（posterior cord syndrome）是最常見的不完全脊髓損傷，通常發生於頸椎的伸張損傷（extension type injury）"
    ],
    "a": 1,
@@ -878,7 +878,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "type": "single",
    "q": "有關先天性脊椎側彎（congenital scoliosis），下列敘述何者最不適當？",
    "o": [
-    "發生原因主要是脊椎的形成失敗（failure of formation）或分節失敗（failure of segmentation）所造 成",
+    "發生原因主要是脊椎的形成失敗（failure of formation）或分節失敗（failure of segmentation）所造成",
     "因為脊椎可屈性較大，故以背架治療可以得到良好的效果",
     "病人有可能合併先天性心臟、腎臟及顱內缺陷",
     "小於10歲的病人，只做後側骨融合手術時，可能會造成曲軸現象（crankshaft phenomenon）"
@@ -1002,7 +1002,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "一位50歲男性因攝護腺癌接受攝護腺根除手術（radical prostatectomy），為保留其勃起功能，醫師採用 神經保留攝護腺根除手術時，其保留的神經是：",
+   "q": "一位50歲男性因攝護腺癌接受攝護腺根除手術（radical prostatectomy），為保留其勃起功能，醫師採用神經保留攝護腺根除手術時，其保留的神經是：",
    "o": [
     "閉孔神經（obturator nerve）",
     "腹下神經（hypogastric nerve）",

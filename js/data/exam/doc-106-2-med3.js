@@ -527,7 +527,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med3'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "一病人有狼瘡病腎炎（lupus nephritis），有蛋白尿2.0 gm/day，合併腎功能不足（creatinine 2.0 mg/dL）， 下列何種藥物，最不適用於此病人？",
+   "q": "一病人有狼瘡病腎炎（lupus nephritis），有蛋白尿2.0 gm/day，合併腎功能不足（creatinine 2.0 mg/dL），下列何種藥物，最不適用於此病人？",
    "o": [
     "cyclosporine",
     "leflunomide",
@@ -682,7 +682,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med3'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "50歲男性，體重60公斤。因燒燙傷合併急性呼吸窘迫症候群接受呼吸器治療，三天後其動脈血液氣體分析 為：pH = 7.50；PaCO₂ = 22 mmHg；PaO₂ = 78 mmHg。其呼吸器設定吸入氧氣濃度（FiO₂）= 0.5，呼吸次數 = 14次/min，潮氣容積（tidal volume）= 660 mL，吐氣末正壓值（PEEP）= 10 cmH₂O，吸氣最大流量（peak inspiratory flow）= 60 L/min。則應調整那個參數值最為妥當？",
+   "q": "50歲男性，體重60公斤。因燒燙傷合併急性呼吸窘迫症候群接受呼吸器治療，三天後其動脈血液氣體分析為：pH = 7.50；PaCO₂ = 22 mmHg；PaO₂ = 78 mmHg。其呼吸器設定吸入氧氣濃度（FiO₂）= 0.5，呼吸次數 = 14次/min，潮氣容積（tidal volume）= 660 mL，吐氣末正壓值（PEEP）= 10 cmH₂O，吸氣最大流量（peak inspiratory flow）= 60 L/min。則應調整那個參數值最為妥當？",
    "o": [
     "增加吸入氧氣濃度（FiO₂）",
     "增加吐氣末正壓值（PEEP）",

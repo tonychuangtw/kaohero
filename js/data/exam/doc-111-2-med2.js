@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "T 細胞的抗原受體（T cell receptor, TCR）在發育過程中會產生多樣性，下列何種機制和 TCR 多樣性有關？ ①V region 由數個基因片段（gene segments）組成 ②V(D)J DNA 重組 ③RAG1 和 RAG2 基因表現 ④AIRE 基因表現 ⑤terminal deoxynucleotidyl transferase （TdT） 基因表現 ⑥類型轉換重組（class switch recombination） ⑦N-nucleotide addition",
+   "q": "T 細胞的抗原受體（T cell receptor, TCR）在發育過程中會產生多樣性，下列何種機制和 TCR 多樣性有關？ ①V region 由數個基因片段（gene segments）組成 ②V(D)J DNA 重組 ③RAG1 和 RAG2 基因表現 ④AIRE 基因表現 ⑤terminal deoxynucleotidyl transferase （TdT）基因表現 ⑥類型轉換重組（class switch recombination） ⑦N-nucleotide addition",
    "o": [
     "①②③⑤⑦",
     "①③⑤⑥⑦",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "假設有種臨床藥物 X，某群孩童經過多年使用治療相關症狀後，皆出現類似自體免疫疾病之副作用，例如：脾臟及淋巴結腫大、出現自體抗體等，最近的研究顯示藥物 X 可能藉由干擾某個分子的正常功能，而導致這 些副作用，請選出最不可能的分子？",
+   "q": "假設有種臨床藥物 X，某群孩童經過多年使用治療相關症狀後，皆出現類似自體免疫疾病之副作用，例如：脾臟及淋巴結腫大、出現自體抗體等，最近的研究顯示藥物 X 可能藉由干擾某個分子的正常功能，而導致這些副作用，請選出最不可能的分子？",
    "o": [
     "CTLA-4",
     "FasL",
@@ -568,7 +568,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "q": "下列關於游離性輻射對人體的作用或傷害的敘述，何者最不恰當？",
    "o": [
     "游離性輻射可能造成原子的離子化，而造成生物體內分子的破壞",
-    "不同輻射線的種類，所產生的生物效應不一樣，實務上以 1 侖目迦馬線或 X 射線所產生的生物效應作為 1 雷 德",
+    "不同輻射線的種類，所產生的生物效應不一樣，實務上以 1 侖目迦馬線或 X 射線所產生的生物效應作為 1 雷德",
     "游離輻射劑量大時，會造成對細胞分裂的抑制，甚至使該生物立即死亡（1 萬侖目以上時）",
     "游離性輻射長期暴露可誘發癌症，通常細胞分裂能力愈強者愈容易"
    ],
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "蔡小姐因為下肢無力被送到醫院急診，發現有高血壓與低血鉀的情況；進一步檢查後診斷為腎上腺腫瘤造成的原發性高醛固酮症 （primary aldosteronism）。在接受手術之前，下列何種藥物較能改善她的症狀？",
+   "q": "蔡小姐因為下肢無力被送到醫院急診，發現有高血壓與低血鉀的情況；進一步檢查後診斷為腎上腺腫瘤造成的原發性高醛固酮症（primary aldosteronism）。在接受手術之前，下列何種藥物較能改善她的症狀？",
    "o": [
     "prednisolone",
     "spironolactone",

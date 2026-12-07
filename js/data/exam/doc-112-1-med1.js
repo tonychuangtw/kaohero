@@ -331,7 +331,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
    "o": [
     "上下腹神經叢（superior hypogastric plexus）往下進入骨盆腔，分成右及左下腹神經（right and left hypogastric nerves）",
     "下下腹神經叢（inferior hypogastric plexus）包含交感及副交感神經纖維（sympathetic and parasympathetic fibers）",
-    "骨盆內臟神經（pelvic splanchnic nerves）起始於第二至第四薦神經（S2～S4 spinal nerves），含副交感神經纖 維",
+    "骨盆內臟神經（pelvic splanchnic nerves）起始於第二至第四薦神經（S2～S4 spinal nerves），含副交感神經纖維",
     "支配骨盆腔內臟的交感神經纖維全由薦交感神經幹（sacral sympathetic trunks）發出"
    ],
    "a": 3,

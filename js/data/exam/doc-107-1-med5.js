@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med5'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列有關微量元素（trace element） 的敘述何者錯誤？",
+   "q": "下列有關微量元素（trace element）的敘述何者錯誤？",
    "o": [
     "beriberi disease是因為缺乏硒（selemuim）",
     "缺乏鋅（zinc）會造成禿頭（alopecia）",
@@ -205,7 +205,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med5'] = {
    "q": "40歲男性病患發現有兩側顳葉偏盲（bitemporal hemianopsia）症狀，泌乳激素值為49 ng/mL（prolactin level of 49 ng/mL），磁振造影檢查（MRI）如下列圖示，對此病灶最佳治療選擇為何？",
    "o": [
     "bromocriptine藥物治療",
-    "先投與bromocriptine藥物治療， 隨後手術治療",
+    "先投與bromocriptine藥物治療，隨後手術治療",
     "放射治療（radiation therapy）",
     "手術治療"
    ],
@@ -335,7 +335,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med5'] = {
    "q": "下列有關主動脈剝離（aortic dissection）之敘述，何者錯誤？",
    "o": [
     "主動脈剝離病人往往合併有高血壓或主動脈瓣膜疾病",
-    "診斷的方式包含主動脈攝影、食道超音波、電腦斷層或核磁共振，診斷的sensitivity及specificity皆有80%以 上",
+    "診斷的方式包含主動脈攝影、食道超音波、電腦斷層或核磁共振，診斷的sensitivity及specificity皆有80%以上",
     "凡是急性升主動脈剝離（acute type A aortic dissection），需要馬上接受手術治療",
     "在 type A或type B主動脈剝離產生的器官灌注不良（mal-perfusion syndrome）中，以腦部及腸道最常見"
    ],
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med5'] = {
    "o": [
     "超音波檢查雖然提供更正確的診斷，但身體檢查仍是最主要的診斷方法",
     "利用 Barlow test 可檢查出可被脫位的髖關節",
-    "斜頸是危險因子之一， 對有斜頸的新生兒應進行篩檢",
+    "斜頸是危險因子之一，對有斜頸的新生兒應進行篩檢",
     "Ortolani test 以內展（adduction）動作來檢查出髖關節可被脫臼出去"
    ],
    "a": 3,
@@ -1081,7 +1081,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med5'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "一位28歲年輕人，胸部遭受槍擊造成血胸（hemothorax）合併休克，胸管引流出800 ml血液後，血壓恢復為 116/78 mmHg， 心跳96下/分鐘，幾分鐘後血壓下降為86/68 mmHg，心跳136下/分鐘，下列處置何者優先？",
+   "q": "一位28歲年輕人，胸部遭受槍擊造成血胸（hemothorax）合併休克，胸管引流出800 ml血液後，血壓恢復為 116/78 mmHg，心跳96下/分鐘，幾分鐘後血壓下降為86/68 mmHg，心跳136下/分鐘，下列處置何者優先？",
    "o": [
     "立即氣管插管",
     "緊急開胸手術",

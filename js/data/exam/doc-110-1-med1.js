@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med1'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "下列有關小動脈（arterioles） 調控之敘述，何者正確？",
+   "q": "下列有關小動脈（arterioles）調控之敘述，何者正確？",
    "o": [
     "骨骼肌的小動脈管壁平滑肌收縮僅受β-腎上腺受器（β-adrenergic receptor）調控",
     "腎上腺素與血管的α-腎上腺受器（α-adrenergic receptor）結合後會使小動脈血管擴張",

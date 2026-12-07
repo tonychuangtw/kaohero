@@ -35,7 +35,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med3'] = {
    "type": "single",
    "q": "一位 88 歲男性有攝護腺肥大病史，主訴近半年來體能衰退很多，身體虛弱，3 個月前曾因近乎昏厥（near syncope）送至急診處，心跳較慢約 58/min，規則，抽血發現 Na⁺ 124 mmol/L，Troponin I＜0.012 ng/mL。病人無高血壓、糖尿病、抽菸、心絞痛及呼吸困難病史，安排核子醫學掃描，心臟超音波及 24 小時心電圖檢查均正常。一個月前全身無力更加重且有嚴重便秘，又至急診，身體檢查無呼吸困難，無脫水或四肢水腫。血中 Na⁺ 104 mmol/L，其他生化檢查：Cr 1.0 mg/dL，BUN 15.3 mg/dL，K⁺ 5.4 mmol/L， Ca²⁺ 2.07 mmol/L，albumin 4.7 g/dL，blood sugar 113 mg/dL。下列敘述何者錯誤？",
    "o": [
-    "此病人住院時 serum osmolality 為 248 mOsmol/kg H₂O，urine osmolality 為 369 mOsmol/kg H₂O，因 此屬於 low osmolality 的 hyponatremia",
+    "此病人住院時 serum osmolality 為 248 mOsmol/kg H₂O，urine osmolality 為 369 mOsmol/kg H₂O，因此屬於 low osmolality 的 hyponatremia",
     "病人無 edema，為 euvolemic status，因此病因不會是心臟衰竭或肝腎病變",
     "病人 cortisol 23.3 μg/dL，ACTH 13.9 pg/mL，因此病因不是 cortisol deficiency",
     "病人 hsTSH 66.7 μIU/mL，因此病因為 hyperthyroidism"
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med3'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "左心室的填充速度和心臟的舒張功能有關，左心室的硬度也影響了心室的填充速度而可能引起心臟 舒張功能的改變，如下圖的左心室壓力體積圖（pressure-volume curve），實線代表正常的左心室功 能，虛線代表舒張功能（diastolic function）出現異常的左心室，下列那一個圖形代表左心室的 chamber dilation？",
+   "q": "左心室的填充速度和心臟的舒張功能有關，左心室的硬度也影響了心室的填充速度而可能引起心臟舒張功能的改變，如下圖的左心室壓力體積圖（pressure-volume curve），實線代表正常的左心室功能，虛線代表舒張功能（diastolic function）出現異常的左心室，下列那一個圖形代表左心室的 chamber dilation？",
    "o": [
     "圖 A",
     "圖 B",
@@ -412,7 +412,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med3'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "一位 75 歲男性肺炎患者，住院治療當中出現發燒、腹瀉不止，且糞便檢查有白血球及紅血球，接受 大腸鏡檢查結果如下圖，造成腹瀉的原因最可能為下列何者？",
+   "q": "一位 75 歲男性肺炎患者，住院治療當中出現發燒、腹瀉不止，且糞便檢查有白血球及紅血球，接受大腸鏡檢查結果如下圖，造成腹瀉的原因最可能為下列何者？",
    "o": [
     "Vibrio cholerae",
     "Clostridium difficile",
@@ -441,7 +441,7 @@ window.APP_EXAM_PAPERS['doc-104-1-med3'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "有關腸胃道基質瘤（gastrointestinal stromal tumor，GIST）的敘述，下列何者正確？①在所有消化道中 均可能出現，其中最常出現於胃部 ②屬於肌肉瘤（leiomyoma）的一種，與幽門螺旋桿菌無關 ③惡 性 GIST 不會侵犯淋巴結及周邊組織 ④大多數 GIST 與 c-kit mutation 有關，因此 imatinib（Gleevec）是治療選擇之一",
+   "q": "有關腸胃道基質瘤（gastrointestinal stromal tumor，GIST）的敘述，下列何者正確？①在所有消化道中均可能出現，其中最常出現於胃部 ②屬於肌肉瘤（leiomyoma）的一種，與幽門螺旋桿菌無關 ③惡性 GIST 不會侵犯淋巴結及周邊組織 ④大多數 GIST 與 c-kit mutation 有關，因此 imatinib（Gleevec）是治療選擇之一",
    "o": [
     "①③",
     "②④",

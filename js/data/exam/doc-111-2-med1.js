@@ -164,7 +164,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med1'] = {
     "嘴唇的核心肌肉為口輪匝肌（orbicularis oris）",
     "嘴唇的淋巴只引流到頦下淋巴結（submental lymph nodes）",
     "上下嘴唇內均具有唇繫帶（labial frenula）",
-    "嘴唇的血液供應來自上、下唇動脈（superior and inferior labial artery），它們是顏面動脈（facial artery）分 支"
+    "嘴唇的血液供應來自上、下唇動脈（superior and inferior labial artery），它們是顏面動脈（facial artery）分支"
    ],
    "a": 1,
    "exp": "✅ (B) 嘴唇的淋巴只引流到頦下淋巴結（錯誤）：只有「下唇中央」引流至頦下淋巴結；上唇與下唇外側部分則引流至「下頜下淋巴結」，這種分區對唇癌的淋巴廓清規劃極為重要。\n❌ (A) 核心肌肉為口輪匝肌：正確。\n❌ (C) 上下嘴唇內均具有唇繫帶：正確。\n❌ (D) 血液來自顏面動脈分支的上、下唇動脈：正確。\n📚 出處：Moore《Clinically Oriented Anatomy》第 9 版，口腔與淋巴引流章。"
@@ -316,7 +316,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med1'] = {
    "type": "single",
    "q": "關於女性外陰（vulva），下列敘述何者正確？",
    "o": [
-    "尿道旁腺（paraurethral glands）又稱為巴多林氏腺（Bartholin's glands），其導管（ducts）開口於尿道口附 近",
+    "尿道旁腺（paraurethral glands）又稱為巴多林氏腺（Bartholin's glands），其導管（ducts）開口於尿道口附近",
     "大前庭腺（greater vestibular gland）位於前庭球（bulb of vestibule）的前方",
     "男性陰莖（penis）有懸韌帶（suspensory ligament），但女性陰蒂（clitoris）沒有",
     "前庭球（bulb of vestibule）是由勃起組織（erectile tissue）構成"
@@ -945,7 +945,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med1'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "我們身體那一部位是二十四小時節律性（circadian rhythms）的重要調節樞紐，且當其受光激活會進而引發松 果體（pineal gland）分泌何種荷爾蒙進行調節運作？",
+   "q": "我們身體那一部位是二十四小時節律性（circadian rhythms）的重要調節樞紐，且當其受光激活會進而引發松果體（pineal gland）分泌何種荷爾蒙進行調節運作？",
    "o": [
     "腦下腺前葉（anterior pituitary）；多巴胺（dopamine）",
     "視交叉上核（suprachiasmatic nucleus, SCN）；褪黑素（melatonin）",

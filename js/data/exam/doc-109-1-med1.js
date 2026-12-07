@@ -1041,7 +1041,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種胜肽能吸收 280 nm波長的 光？",
+   "q": "下列那一種胜肽能吸收 280 nm波長的光？",
    "o": [
     "丙胺酸-離胺酸-組織胺酸（Ala-Lys-His）",
     "丙胺酸-丙胺酸-色胺酸（Ala-Ala-Trp）",
@@ -1185,7 +1185,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med1'] = {
    "o": [
     "需要mRNA、核糖體（ribosome）與aminoacyl-tRNA的參與",
     "mRNA必須具有5'端帽結構（5'cap structure）或internal ribosome entry site（IRES）才能參與啟始作用",
-    "核糖體的大與小兩個次單元（large and small subunits）必須形成完整的核糖體（ribosome）才能與mRNA結 合",
+    "核糖體的大與小兩個次單元（large and small subunits）必須形成完整的核糖體（ribosome）才能與mRNA結合",
     "啟始階段需要的aminoacyl-tRNA是Met-tRNAiMet"
    ],
    "a": 2,

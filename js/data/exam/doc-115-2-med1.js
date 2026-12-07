@@ -623,8 +623,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "type": "single",
    "q": "下列關於毛囊（hair follicle）結構的敘述，何者正確？",
    "o": [
-    "外根鞘（external root sheath）會由皮膚表皮向下延伸至毛球（hair bulb），其細胞層數皆不會發生改 變",
-    "毛基質（hair matrix）圍繞毛囊真皮乳頭（dermal papilla），其細胞皆由黑色素細胞（melanocytes）構 成",
+    "外根鞘（external root sheath）會由皮膚表皮向下延伸至毛球（hair bulb），其細胞層數皆不會發生改變",
+    "毛基質（hair matrix）圍繞毛囊真皮乳頭（dermal papilla），其細胞皆由黑色素細胞（melanocytes）構成",
     "玻璃樣膜（glassy membrane）屬於過碘酸雪夫氏染色（periodic acid-Schiff, PAS）陰性的基底膜構造",
     "毛囊隆突（follicular bulge）為毛囊與皮脂腺的主要幹細胞來源，可分化為毛囊生長所需的細胞"
    ],
@@ -833,7 +833,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "type": "single",
    "q": "微動脈（arterioles）可受神經系統與荷爾蒙系統調控，下列敘述何者最不合理？",
    "o": [
-    "大多數微動脈可受交感神經節後纖維釋放正腎上腺素（norepinephrine）作用，使其血管平滑肌上的 alpha 腎上腺接受器 （adrenergic receptor）活化，導致微動脈血管收縮",
+    "大多數微動脈可受交感神經節後纖維釋放正腎上腺素（norepinephrine）作用，使其血管平滑肌上的 alpha 腎上腺接受器（adrenergic receptor）活化，導致微動脈血管收縮",
     "大多數微動脈可受副交感神經節後纖維釋放乙醯膽鹼（acetylcholine）作用，使其血管平滑肌上的蕈毒型接受器（muscarinic receptor）活化，導致微動脈血管舒張",
     "微動脈血管平滑肌可受非膽鹼、非腎上腺素型（noncholinergic, nonadrenergic）神經元末梢釋放的一氧化氮作用，使微動脈血管舒張",
     "腎上腺素可作用於微動脈血管平滑肌上的 beta 腎上腺接受器（adrenergic receptor），使微動脈血管舒張"
@@ -1352,7 +1352,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "q": "下列有關細胞持續存在腎上腺素時，對於β-腎上腺素受體（receptor）之去敏感化（desensitization）的描述，何者錯誤？",
    "o": [
     "腎上腺素結合到受體促進 Gsα與 Gsβγ的分開，Gsβγ會招引β-adrenergic receptor kinase（βARK）來將β-腎上腺素受體位於胺基（amino）端的絲胺酸（serine）磷酸化",
-    "β-arrestin 會結合於β-腎上腺素受體上被磷酸化之絲胺酸（serine），引發細胞內吞（endocytosis）作 用",
+    "β-arrestin 會結合於β-腎上腺素受體上被磷酸化之絲胺酸（serine），引發細胞內吞（endocytosis）作用",
     "結合於β-腎上腺素受體的β-arrestin 在被內吞進入細胞內的囊泡（vesicles）後，會與β-腎上腺素受體分開",
     "β-腎上腺素受體在其絲胺酸（serine）於胞內囊泡（vesicles）中被去磷酸化（dephosphorylated）後，可再度被運回細胞膜上，解除去敏感化"
    ],
@@ -1377,7 +1377,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "n": 98,
    "pt": 1,
    "type": "single",
-   "q": "如果想要製作標記具有放射性之 ³²P 的基因片段探針（probe），通常會利用 DNA 聚合酶（DNA polymerase） 來合成此片段，進行該反應時需加入下列何種 ³²P-dATP 材料來進行標記？",
+   "q": "如果想要製作標記具有放射性之 ³²P 的基因片段探針（probe），通常會利用 DNA 聚合酶（DNA polymerase）來合成此片段，進行該反應時需加入下列何種 ³²P-dATP 材料來進行標記？",
    "o": [
     "α-³²P-dATP",
     "β-³²P-dATP",

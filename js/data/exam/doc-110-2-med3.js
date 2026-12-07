@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med3'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "一位30歲懷孕婦女，主訴其姊姊在生產時曾大量出血，擔心自己也會有類似的情形，因此來求診。詢問過去病史，除月經量較多外，無其他明顯出血情形，且未服用任何藥物或補藥。身體檢查發現，身上無明顯紫斑 或其他異常情況，關節正常。血液檢查結果如下：血紅素11.5 g/dL，白血球5,200/μL，分類正常，血小板 275,000/μL，bleeding time 14分（正常值：小於7.1分），prothrombin time（PT）12秒（正常值：小於12.5 秒），activated partial prothrombin time （aPTT）44秒（正常值：小於36秒）。這位婦女最可能得了什麼病？",
+   "q": "一位30歲懷孕婦女，主訴其姊姊在生產時曾大量出血，擔心自己也會有類似的情形，因此來求診。詢問過去病史，除月經量較多外，無其他明顯出血情形，且未服用任何藥物或補藥。身體檢查發現，身上無明顯紫斑或其他異常情況，關節正常。血液檢查結果如下：血紅素11.5 g/dL，白血球5,200/μL，分類正常，血小板 275,000/μL，bleeding time 14分（正常值：小於7.1分），prothrombin time（PT）12秒（正常值：小於12.5 秒），activated partial prothrombin time （aPTT）44秒（正常值：小於36秒）。這位婦女最可能得了什麼病？",
    "o": [
     "hemophilia A",
     "von Willebrand disease",
@@ -706,7 +706,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med3'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "35歲女性病患，體檢時發現血壓偏高。她主訴近2個月來覺得頭痛、全身無力和倦怠。理學檢查除了血壓高（160/100 mmHg）以外，並無特殊發現。血液檢驗發現血中肌酸酐（creatinine）1.1 mg/dL，鈉離子137 mmol/L，鉀離子 2.6 mmol/L，動脈血液氣體檢查發現代謝性鹼中毒（metabolic alkalosis），血清中腎素 （renin）為0.04 ng/mL/hr（參考值，1～5 ng/mL/hr）；血中皮質醛酮濃度（plasma aldosterone concentration）為39.2 ng/dL（參考值，5～30 ng/dL）； 血中腎上腺刺激素（adrenocorticotropin）為12 pg/mL（參考值，10～ 65 pg/mL）。此病患最有可能的診斷為何？",
+   "q": "35歲女性病患，體檢時發現血壓偏高。她主訴近2個月來覺得頭痛、全身無力和倦怠。理學檢查除了血壓高（160/100 mmHg）以外，並無特殊發現。血液檢驗發現血中肌酸酐（creatinine）1.1 mg/dL，鈉離子137 mmol/L，鉀離子 2.6 mmol/L，動脈血液氣體檢查發現代謝性鹼中毒（metabolic alkalosis），血清中腎素（renin）為0.04 ng/mL/hr（參考值，1～5 ng/mL/hr）；血中皮質醛酮濃度（plasma aldosterone concentration）為39.2 ng/dL（參考值，5～30 ng/dL）；血中腎上腺刺激素（adrenocorticotropin）為12 pg/mL（參考值，10～ 65 pg/mL）。此病患最有可能的診斷為何？",
    "o": [
     "腎動脈狹窄（renal artery stenosis）",
     "甲狀腺亢進（hyperthyroidism）",

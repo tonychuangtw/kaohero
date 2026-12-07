@@ -192,7 +192,7 @@ window.APP_EXAM_PAPERS['doc-105-1-med4'] = {
    "type": "single",
    "q": "一位5歲的男童幾天前有呼吸道感染，這兩天出現眼皮浮腫，陰囊水腫。尿液檢查顯示尿蛋白>300 mg/dL，RBC 0～2/HPF，血中白蛋白1.9 gm/dL，醫師給予類固醇治療4週之後，再次檢測尿蛋白為陰性反應，下列何者最可能是男童的診斷？",
    "o": [
-    "微小變化型腎病變 （minimal change nephropathy）",
+    "微小變化型腎病變（minimal change nephropathy）",
     "IgA腎炎（IgA nephritis）",
     "局部巢狀絲球硬化（focal segmental glomerulosclerosis）",
     "膜性腎炎（membranous nephropathy）"
@@ -387,7 +387,7 @@ window.APP_EXAM_PAPERS['doc-105-1-med4'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "QT間距延長症候群（long QT syndrome）是一種先天性心臟離子通道病變 （channelopathy）。下列何種藥物有可能加重其QT延長之變化，應避免？①clarithromycin ②amiodarone ③acetaminophen ④haloperidol",
+   "q": "QT間距延長症候群（long QT syndrome）是一種先天性心臟離子通道病變（channelopathy）。下列何種藥物有可能加重其QT延長之變化，應避免？①clarithromycin ②amiodarone ③acetaminophen ④haloperidol",
    "o": [
     "①②③",
     "②③④",
@@ -443,7 +443,7 @@ window.APP_EXAM_PAPERS['doc-105-1-med4'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "一個3歲男童，發燒、咳嗽三天，並有喉嚨痛與聲音沙啞。血液檢查白血球 11000/uL， 其中segment 佔 45%， lymphocyte 占50%，monocyte占 3%， eosinophil占2%。身體診察肺部呼吸音較粗（coarse breathing sound），沒有囉音（rales）或喘鳴聲（wheezing）。請依此回答下列3 題。X檢查如下，臨床診斷最有可能為下列何者？",
+   "q": "一個3歲男童，發燒、咳嗽三天，並有喉嚨痛與聲音沙啞。血液檢查白血球 11000/uL，其中segment 佔 45%， lymphocyte 占50%，monocyte占 3%， eosinophil占2%。身體診察肺部呼吸音較粗（coarse breathing sound），沒有囉音（rales）或喘鳴聲（wheezing）。請依此回答下列3 題。X檢查如下，臨床診斷最有可能為下列何者？",
    "o": [
     "哮吼（croup）",
     "喉頭軟化（laryngomalacia）",
@@ -473,7 +473,7 @@ window.APP_EXAM_PAPERS['doc-105-1-med4'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "病童經過處置後燒退兩天，咳嗽減輕，但突然又開始發燒到 39.1℃，咳嗽加 重，有痰聲。此時診斷為下列何者？",
+   "q": "病童經過處置後燒退兩天，咳嗽減輕，但突然又開始發燒到 39.1℃，咳嗽加重，有痰聲。此時診斷為下列何者？",
    "o": [
     "過敏性氣喘發作",
     "治療藥物的副作用",
@@ -487,7 +487,7 @@ window.APP_EXAM_PAPERS['doc-105-1-med4'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "貼膚試驗（patch test） 是下列何種皮膚疾病的標準診斷方法？",
+   "q": "貼膚試驗（patch test）是下列何種皮膚疾病的標準診斷方法？",
    "o": [
     "乾癬（psoriasis）",
     "多形性紅斑（erythema multiforme）",
@@ -732,7 +732,7 @@ window.APP_EXAM_PAPERS['doc-105-1-med4'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "關於兒童失神癲癇 （childhood absence epilepsy）的敘述，下列何者正確？",
+   "q": "關於兒童失神癲癇（childhood absence epilepsy）的敘述，下列何者正確？",
    "o": [
     "好發於1至3歲",
     "常伴有智力損傷或神經學檢查異常",
@@ -844,7 +844,7 @@ window.APP_EXAM_PAPERS['doc-105-1-med4'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "陳小姐今年25歲，二年前開始左手會不自主甩動，接著是右手、臉部、及雙腳都會發生不自 主動作（如擠眉弄眼、聳肩、扮鬼臉、彈指或舉腿等等），最後在身體各部位都出現，且愈來愈頻繁。一年前她也感覺到記憶力減低，常常打錯字。她的母親在48歲時也出現類似症狀，在55歲時自殺身亡。陳小姐的身體理學檢查正常，但其智力減低且易怒。她最可能的診斷是：",
+   "q": "陳小姐今年25歲，二年前開始左手會不自主甩動，接著是右手、臉部、及雙腳都會發生不自主動作（如擠眉弄眼、聳肩、扮鬼臉、彈指或舉腿等等），最後在身體各部位都出現，且愈來愈頻繁。一年前她也感覺到記憶力減低，常常打錯字。她的母親在48歲時也出現類似症狀，在55歲時自殺身亡。陳小姐的身體理學檢查正常，但其智力減低且易怒。她最可能的診斷是：",
    "o": [
     "亨丁頓舞蹈症（Huntington chorea）",
     "席登罕氏舞蹈症（Sydenham chorea）",
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['doc-105-1-med4'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "教導一般民眾對嬰兒及兒童實施心肺復甦術（cardiopulmonary resuscitation）時，壓胸及吹 氣之比例為何？",
+   "q": "教導一般民眾對嬰兒及兒童實施心肺復甦術（cardiopulmonary resuscitation）時，壓胸及吹氣之比例為何？",
    "o": [
     "1歲以上至8歲為30：2",
     "1歲以下為15：2",

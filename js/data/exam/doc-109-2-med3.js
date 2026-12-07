@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "一位病人的網狀細胞紅血球計數（reticulocyte count）為9%，血色素（hemoglobin）為7.5 gm/dL，血球比容值測定 （hematocrit）為23%，則其網狀細胞紅血球生產指數（reticulocyte production index）為何？",
+   "q": "一位病人的網狀細胞紅血球計數（reticulocyte count）為9%，血色素（hemoglobin）為7.5 gm/dL，血球比容值測定（hematocrit）為23%，則其網狀細胞紅血球生產指數（reticulocyte production index）為何？",
    "o": [
     "9.0",
     "4.5",
@@ -80,7 +80,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
     "Grey Turner sign是指肚臍周圍有藍色瘀青，代表後腹腔出血",
     "小腸阻塞初期，聽診常可發現低頻率、低活動性腸音（hypoactive bowel sounds）",
     "右上腹觸診在吸氣與吐氣時，皆出現壓痛且停止呼吸，可記錄為Murphy sign陽性",
-    "執行Obturator sign檢查時，通常右側髖關節（hip）保持彎曲（flexion）；而施行Psoas sign時，膝關節則伸 直"
+    "執行Obturator sign檢查時，通常右側髖關節（hip）保持彎曲（flexion）；而施行Psoas sign時，膝關節則伸直"
    ],
    "a": 3,
    "exp": "✅ (D) 閉孔肌測試是把髖與膝彎曲後做被動內旋（因此髖關節保持屈曲）；腰大肌測試則是讓病人側躺、膝伸直後被動後伸髖關節（或主動抬腿）——兩者的姿勢描述正確。\n❌ (A) 肚臍周圍瘀青是 Cullen 徵象；Grey Turner 徵象是「側腹」瘀青。\n❌ (B) 小腸阻塞「初期」腸音是高亢、金屬音且過度活躍；到晚期腸道疲乏後才變成腸音減弱。\n❌ (C) Murphy 徵象的定義是「吸氣時」壓痛加劇而突然停止吸氣；若吸氣吐氣都痛，就失去了它的特異性。\n📚 出處：Bates' Guide to Physical Examination and History Taking, 13th ed., The Abdomen；Sabiston Textbook of Surgery, 21st ed., Acute Abdomen。"
@@ -247,7 +247,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "type": "single",
    "q": "下列有關於化膿性肝膿瘍（pyogenic liver abscess）之敘述，何者錯誤？",
    "o": [
-    "由血流散布到肝臟引起的肝膿瘍，多為單一微生物感染，以Staphylococcus aureus及Streptococcal species最常 見",
+    "由血流散布到肝臟引起的肝膿瘍，多為單一微生物感染，以Staphylococcus aureus及Streptococcal species最常見",
     "原發性肝膿瘍（primary liver abscess）最常見為Escherichia coli所引起",
     "糖尿病患發生Klebsiella pneumoniae肝膿瘍時，可能併發endophthalmitis",
     "目前之標準處理方式為膿瘍引流（drainage）加上抗生素注射治療"
@@ -333,7 +333,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "q": "關於可遺傳性胃腸道息肉增生症候群（hereditable gastrointestinal polyposis syndromes），下列敘述何者正確？",
    "o": [
     "familial adenomatous polyposis其大腸息肉組織型態為腺瘤（adenoma），腺瘤常具有癌化可能，此症候也常伴隨各種先天性異常（congenital abnormalities）",
-    "Peutz-Jeghers syndrome其息肉組織型態為腺瘤（adenoma），腺瘤常具有癌化可能，此病症息肉可能發生在 大小腸及胃部",
+    "Peutz-Jeghers syndrome其息肉組織型態為腺瘤（adenoma），腺瘤常具有癌化可能，此病症息肉可能發生在大小腸及胃部",
     "Turcot's syndrome其大腸息肉組織型態為腺瘤（adenoma），腺瘤常具有癌化可能，也常伴隨發生骨瘤（osteomas）、纖維瘤（fibroma）、脂肪瘤（lipoma）、表皮樣囊腫（epidermoid cysts）、壺腹癌（ampullary cancers）、先天性視網膜色素上皮肥大（congenital hypertrophy of retinal pigment epithelium）",
     "nonpolyposis syndrome （Lynch's syndrome）其大腸息肉組織型態為腺瘤（adenoma），腺瘤常發生於近端大腸（proximal colon），息肉具有癌化可能，此病症可能伴隨有子宮內膜及卵巢腫瘤（endometrial and ovarian tumors），雖然發生率較少，但是也有可能發生胃癌（gastric cancer）、泌尿生殖癌（genitourinary cancers）、胰臟癌（pancreatic cancer）、膽道癌（biliary cancer）"
    ],
@@ -498,7 +498,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "65歲謝女士因爲全身酸痛多年到門診求診。主訴睡眠不佳、注意力不能集中，已經看了10位以上的不同專科醫師，做過腦部電腦斷層、肌電圖及血液檢查，都沒有確切診斷，只知道以前的醫生告知她所有檢查都是正 常。若懷疑病人是纖維肌痛症（fibromyalgia），則下列何項處置對確立診斷最為適當？",
+   "q": "65歲謝女士因爲全身酸痛多年到門診求診。主訴睡眠不佳、注意力不能集中，已經看了10位以上的不同專科醫師，做過腦部電腦斷層、肌電圖及血液檢查，都沒有確切診斷，只知道以前的醫生告知她所有檢查都是正常。若懷疑病人是纖維肌痛症（fibromyalgia），則下列何項處置對確立診斷最為適當？",
    "o": [
     "問卷評估疼痛區及全身症狀",
     "安排頸椎核磁共振",
@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "type": "single",
    "q": "一位75歲女性，5年前因為風濕性心臟病而裝置金屬心臟瓣膜，長期服用warfarin以防止血栓。某日例行性的門診發現INR（international normalized ratio）是5.4，但是臨床上並無出血的現象。以下關於此藥物與這位病人的處置，何者錯誤？",
    "o": [
-    "warfarin之抗凝血效果通常不會在服藥後立刻出現，因此需要在開始治療時，同時使用約5天的其他抗凝血藥 物，例如heparin，以快速達到抗凝血的效果",
+    "warfarin之抗凝血效果通常不會在服藥後立刻出現，因此需要在開始治療時，同時使用約5天的其他抗凝血藥物，例如heparin，以快速達到抗凝血的效果",
     "為了預防出血，此病人應該給與vitamin K靜脈注射，直到INR回到3以下",
     "對於臨床上有出血的情況，fresh-frozen plasma（FFP）可以快速地補充vitamin K-dependent凝血因子",
     "warfarin會抑制protein C與protein S的血中濃度，對於protein C或是protein S缺乏的病人，使用warfarin要特別小心，以免引發血栓"
@@ -810,7 +810,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "o": [
     "蚊子是傳播鉤端螺旋體的重要載體",
     "鉤端螺旋體病通常最初感染的症狀是發燒、頭痛和肌肉酸痛",
-    "鉤端螺旋體肝炎常引起明顯的轉氨酶（transaminase）增高，而血液的膽紅素（bilirubin）卻是正常或些微升 高",
+    "鉤端螺旋體肝炎常引起明顯的轉氨酶（transaminase）增高，而血液的膽紅素（bilirubin）卻是正常或些微升高",
     "診斷急性鉤端螺旋體病的最準確方法是血液塗片的暗視野（dark field）顯微鏡檢查"
    ],
    "a": 1,

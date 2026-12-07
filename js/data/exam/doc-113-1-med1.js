@@ -1252,7 +1252,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med1'] = {
    "n": 89,
    "pt": 1,
    "type": "single",
-   "q": "在醣蛋白質（glycoproteins）分子中，下列那一組胺基酸殘基（amino acid residues）皆可參與醣基 （carbohydrate moiety）與蛋白質的鍵結？",
+   "q": "在醣蛋白質（glycoproteins）分子中，下列那一組胺基酸殘基（amino acid residues）皆可參與醣基（carbohydrate moiety）與蛋白質的鍵結？",
    "o": [
     "asparagine, serine, threonine",
     "cysteine, aspartate, glutamate",

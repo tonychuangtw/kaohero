@@ -559,7 +559,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med6'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "根據2013年美國婦產科醫學會（ACOG）的建議，將胎心音監測準則依嚴重程度分為三級，下列何者不是第 三級胎心音（category III）異常？",
+   "q": "根據2013年美國婦產科醫學會（ACOG）的建議，將胎心音監測準則依嚴重程度分為三級，下列何者不是第三級胎心音（category III）異常？",
    "o": [
     "早發性心搏減速（early variable deceleration）及心搏間變異消失（absent baseline fetal heart rate variability）",
     "反覆的變異性心搏減速（recurrent variable deceleration）及心搏間變異消失（absent baseline fetal heart rate variability）",
@@ -643,7 +643,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "妊娠滋養細胞疾病（gestational trophoblastic disease）轉移到腦的治療，在沒有出血及壓迫性症狀的狀況 下，下列何者是NETDC （New England Trophoblastic Disease Center [Dana-Farber Cancer Institute]）所建議的優先治療方法？",
+   "q": "妊娠滋養細胞疾病（gestational trophoblastic disease）轉移到腦的治療，在沒有出血及壓迫性症狀的狀況下，下列何者是NETDC （New England Trophoblastic Disease Center [Dana-Farber Cancer Institute]）所建議的優先治療方法？",
    "o": [
     "全腦放射線治療（whole-brain radiation）",
     "立體定位放射線手術治療（stereotactic radiosurgery）",
@@ -741,7 +741,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med6'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "卵子生成過程中，胚泡崩解（germinal vesicle breakdown, GVBD）現象出現，代表減數分裂的那一個階 段？",
+   "q": "卵子生成過程中，胚泡崩解（germinal vesicle breakdown, GVBD）現象出現，代表減數分裂的那一個階段？",
    "o": [
     "重新啟動減數分裂 I（meiosis I）",
     "完成減數分裂 I（meiosis I）",
@@ -1101,7 +1101,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med6'] = {
     "安排懷孕檢測",
     "病人可以清楚表達不適，依照急救處理原則，給予O₂、IV、Monitor",
     "可能是低血容性休克，給予大量輸液，並考慮予以輸血",
-    "心電圖監視器顯示竇性頻脈（sinus tachycardia），病人血壓低有休克現象，可考慮給予100焦耳的同步電 擊"
+    "心電圖監視器顯示竇性頻脈（sinus tachycardia），病人血壓低有休克現象，可考慮給予100焦耳的同步電擊"
    ],
    "a": 3,
    "exp": "✅ (D) 較不適當：竇性頻脈是身體對出血與低血容積的「代償」，不是心律不整——同步電擊不但無效，還會造成傷害；正確做法是止血與大量輸液輸血。\n❌ (A) 停經 7 週的育齡女性合併下腹痛、陰道出血與休克，第一件事就是驗孕（高度懷疑子宮外孕破裂）。\n❌ (B) 給氧、建立靜脈通路與監測，是休克病人的標準初步處置。\n❌ (C) 這是典型的低血容積性休克，需大量輸液並準備輸血、緊急手術。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Ectopic Pregnancy；ACLS Provider Manual。"

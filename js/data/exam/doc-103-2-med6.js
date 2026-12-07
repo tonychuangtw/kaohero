@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['doc-103-2-med6'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列何者，會使我們經肺動脈導管（pulmonary artery catheter）測量的肺微血管楔壓（PCWP：pulmonary capillary wedge pressure）高估了左心室舒張壓 （LVEDP：left ventricular end-diastolic pressure）？ ①正壓呼吸 ②左心室肥大 ③ 二尖瓣狹窄 ④慢性阻塞性肺疾病",
+   "q": "下列何者，會使我們經肺動脈導管（pulmonary artery catheter）測量的肺微血管楔壓（PCWP：pulmonary capillary wedge pressure）高估了左心室舒張壓（LVEDP：left ventricular end-diastolic pressure）？ ①正壓呼吸 ②左心室肥大 ③ 二尖瓣狹窄 ④慢性阻塞性肺疾病",
    "o": [
     "①③④",
     "①②④",
@@ -445,7 +445,7 @@ window.APP_EXAM_PAPERS['doc-103-2-med6'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "39 歲孕婦，G3P1，妊娠 38 週，入院待產中接受胎兒監視器檢查，結果如下圖： 其判讀為何？",
+   "q": "39 歲孕婦，G3P1，妊娠 38 週，入院待產中接受胎兒監視器檢查，結果如下圖：其判讀為何？",
    "o": [
     "early deceleration",
     "variable decelerations",

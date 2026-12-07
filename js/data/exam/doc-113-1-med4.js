@@ -373,7 +373,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "o": [
     "最可能的診斷為mucocutaneous lymph node syndrome",
     "退燒後可使用口服低劑量aspirin繼續治療",
-    "因此病人治療有使用免疫球蛋白治療，在12個月大時的水痘疫苗及15個月大的日本腦炎疫苗皆需要延後施 打",
+    "因此病人治療有使用免疫球蛋白治療，在12個月大時的水痘疫苗及15個月大的日本腦炎疫苗皆需要延後施打",
     "需安排心臟超音波檢查是否有冠狀動脈擴張"
    ],
    "a": 2,
@@ -499,7 +499,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "o": [
     "acute generalized exanthematous pustulosis的發生，常和macrolide及quinolone等抗生素有相關，會在軀幹及對磨部位（intertriginous region）出現膿疱，也會引發關節炎",
     "tetracycline主要是引起黏膜的色素沉著，不會發生在sun-exposed areas",
-    "藥物所引起的subacute cutaneous lupus erythematosus，通常在用藥後平均一週內，就會引發此皮膚症 狀",
+    "藥物所引起的subacute cutaneous lupus erythematosus，通常在用藥後平均一週內，就會引發此皮膚症狀",
     "sorafenib（signal transduction inhibitors）會引發手足皮膚反應（hand-foot skin reaction）及落髮（alopecia）"
    ],
    "a": 3,
@@ -683,7 +683,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "q": "下列何種治療對延遲型睡眠週期症候群（delayed sleep phase syndrome）最不合適？",
    "o": [
     "晚上照光治療",
-    "褪黑激素（melatonin） 每晚0.2～0.5mg",
+    "褪黑激素（melatonin）每晚0.2～0.5mg",
     "每天延後睡覺2～3個小時，連續幾天，以重置生物鐘",
     "晚間給與褪黑激素促效劑（melatonin agonist）"
    ],
@@ -742,7 +742,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
     "ALS是最常見的運動神經元疾病（motor neuron disease），會造成上及下運動神經元漸進性的退化。大部分是散發的（sporadic），少數是家族遺傳性的（familial），無法從臨床表現上去區分這兩種的ALS",
     "ALS臨床變異性很高，病人可以有不同的發病部位、惡化順序及上下運動神經元受影響的比例。因與額顳葉失智症（frontotemporal dementia, FTD）常有共同的遺傳基因，可視為與FTD為同一個疾病群（disease spectrum）",
     "ALS第一個被發現的基因是superoxide dismutase 1（SOD1）gene，也是目前歐洲最常見造成familial ALS 的原因",
-    "臨床上若病人有無痛性漸進性的肌肉無力萎縮，甚至肌束跳動（fasciculation），且沒有明顯的感覺功能 障礙、複視、眼皮下垂、膀胱功能障礙時，要考慮可能是ALS"
+    "臨床上若病人有無痛性漸進性的肌肉無力萎縮，甚至肌束跳動（fasciculation），且沒有明顯的感覺功能障礙、複視、眼皮下垂、膀胱功能障礙時，要考慮可能是ALS"
    ],
    "a": 2,
    "exp": "✅ (C) SOD1 是目前歐洲最常見造成家族性肌萎縮性側索硬化的原因（錯誤）：它確實是第一個被發現的致病基因，但在歐洲族群中最常見的原因是 C9orf72 的六核苷酸重複擴增（約佔家族性病例的三至四成）。\n❌ (A) 會造成上下運動神經元退化，多為散發、少數家族性且臨床無法區分：正確。\n❌ (B) 與額顳葉失智症有共同遺傳基因、可視為同一疾病群：正確，C9orf72 即為兩者共通的基因。\n❌ (D) 無痛性漸進肌肉無力萎縮伴肌束顫動、無感覺障礙與眼球運動膀胱功能異常時要考慮此症：正確，這些「不受侵犯」的特徵是重要診斷線索。\n📚 出處：Harrison《Principles of Internal Medicine》第 21 版，運動神經元疾病章。"
@@ -951,7 +951,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "o": [
     "老年人自殺危險性比其他年齡族群高，且約有1/3的自殺原因是孤單（loneliness）",
     "慮病症（hypochondriasis）發生高峰年齡層主要在60歲以上的老年人口族群",
-    "焦慮症（anxiety disorder）通常開始於成年早期或中年期，但仍有些第一次焦慮症發生於60歲以上老年 人",
+    "焦慮症（anxiety disorder）通常開始於成年早期或中年期，但仍有些第一次焦慮症發生於60歲以上老年人",
     "一般臨床而言，老年人發生與呼吸相關的睡眠障礙症（breathing-related sleep disorders）之經驗比年輕成年人高"
    ],
    "a": 1,

@@ -232,7 +232,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
    "q": "下列何構造不屬於外側嗅覺區（lateral olfactory area）？",
    "o": [
     "前隔區（septal area）",
-    "鉤迴 （uncus）",
+    "鉤迴（uncus）",
     "內鼻皮質（entorhinal cortex）",
     "杏仁核（amygdala）"
    ],
@@ -863,7 +863,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
    "o": [
     "血比容（hematocrit）增加",
     "動脈氧分壓（PaO₂）下降",
-    "動脈二氧化碳分壓（PaCO₂） 增加",
+    "動脈二氧化碳分壓（PaCO₂）增加",
     "肺泡通氣量（alveolar ventilation）增加"
    ],
    "a": 2,
@@ -1057,7 +1057,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
    "type": "single",
    "q": "配體（Ligand）與蛋白質之同向異位性作用（homotropic allosteric interaction）的定義為何？",
    "o": [
-    "一分子的配體與蛋白質上的結合位點（binding site）結合後，會影響第二個相同的配體分子結合到同一位點 上",
+    "一分子的配體與蛋白質上的結合位點（binding site）結合後，會影響第二個相同的配體分子結合到同一位點上",
     "一分子的配體與蛋白質上的結合位點（binding site）結合後，會影響該蛋白質其他配體結合位點與配體的結合能力",
     "二個不同的配體能與同一個蛋白質結合位點（binding site）結合",
     "配體與蛋白質結合位點（binding site）結合後，不會造成該蛋白質其他部分的結構變化（conformational change）"
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "輔酶thiamine pyrophosphate（TPP）在參與丙酮酸脫羧酶（pyruvate decarboxylase）催化反應時，負責轉移下 列何種基團？",
+   "q": "輔酶thiamine pyrophosphate（TPP）在參與丙酮酸脫羧酶（pyruvate decarboxylase）催化反應時，負責轉移下列何種基團？",
    "o": [
     "methyl group",
     "acyl group",

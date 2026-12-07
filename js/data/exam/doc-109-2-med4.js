@@ -118,7 +118,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "先天性腎上腺增生症 （congenital adrenal hyperplasia）屬於下列何種遺傳模式？",
+   "q": "先天性腎上腺增生症（congenital adrenal hyperplasia）屬於下列何種遺傳模式？",
    "o": [
     "Autosomal dominant",
     "Autosomal recessive",
@@ -220,8 +220,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "o": [
     "若為急性腎絲球發炎（Acute glomerulonephritis），多半會合併高血壓的症狀",
     "血尿若來自腎絲球發炎，則在尿液檢查中可以發現變形紅血球（Dysmorphic RBC, acanthocytes）",
-    "若血尿來自下泌尿道（Lower urinary tract）的病變，尿液為茶色 （Tea-colored）或可樂顏色（Cola-colored）",
-    "細菌性泌尿道感染 （Bacterial urinary tract infection）也會引起血尿"
+    "若血尿來自下泌尿道（Lower urinary tract）的病變，尿液為茶色（Tea-colored）或可樂顏色（Cola-colored）",
+    "細菌性泌尿道感染（Bacterial urinary tract infection）也會引起血尿"
    ],
    "a": 2,
    "exp": "✅ (C) 這一句錯了：茶色或可樂色的尿液代表血液在酸性尿中停留較久並已變性，是「上泌尿道／腎絲球」來源的特徵；下泌尿道出血通常是鮮紅色，甚至可見血塊。\n❌ (A) 這一句是對的：急性腎絲球腎炎因鈉水滯留常合併高血壓與水腫。\n❌ (B) 這一句是對的：紅血球擠過腎絲球基底膜而變形（棘紅血球）與紅血球圓柱，是腎絲球性血尿的證據。\n❌ (D) 這一句是對的：泌尿道感染是兒童血尿常見且必須先排除的原因。\n📚 出處：Nelson Textbook of Pediatrics, 22nd ed., Hematuria；KDIGO《Glomerular Diseases Guideline》。"
@@ -470,9 +470,9 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "type": "single",
    "q": "足月新生兒出現餵食困難、嘔吐、嗜睡，進而抽搐、昏迷。當排除肝膽腸道異常及感染或其他產傷，而發現血氨升高，且陰離子隙（anion gap）升高，則最可能為：",
    "o": [
-    "尿素循環障礙 （Urea cycle defects）",
-    "有機酸血症 （Organic acidemia）",
-    "胺基酸血症 （Aminoacidopathies）",
+    "尿素循環障礙（Urea cycle defects）",
+    "有機酸血症（Organic acidemia）",
+    "胺基酸血症（Aminoacidopathies）",
     "半乳糖血症（Galactosemia）"
    ],
    "a": 1,
@@ -796,7 +796,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "q": "下列和庫賈氏症（Creutzfeldt–Jakob disease）相關的敘述，何者正確？",
    "o": [
     "導致庫賈氏症的普里昂蛋白（prion protein）是一種經煮沸後會消失活性的蛋白",
-    "庫賈氏症的病患臨床表徵，可包括小腦共濟失調、肌肉抽搐、關節僵硬、肢體肌肉無力，最後有嚴重失智現 象",
+    "庫賈氏症的病患臨床表徵，可包括小腦共濟失調、肌肉抽搐、關節僵硬、肢體肌肉無力，最後有嚴重失智現象",
     "正常人細胞的普里昂蛋白（prion protein）是以PrPSC的型式存在",
     "庫賈氏症的表現和遲滯病毒（slow virus）感染的症狀相似，從感染到死亡，通常超過10年"
    ],

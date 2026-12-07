@@ -584,11 +584,11 @@ window.APP_EXAM_PAPERS['doc-111-1-med4'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "45歲男性，頸部皮膚出現脫屑性萎縮皮疹已有半年，皮屑KOH染色為陰性。皮膚切片發現表皮萎縮、毛孔角質瘀塞、基底細胞液樣變性（hydropic degeneration）、毛囊周圍淋巴球浸潤，直接免疫螢光染色在表皮真皮 交接處出現IgG線性沈積。何者為最可能的診斷？",
+   "q": "45歲男性，頸部皮膚出現脫屑性萎縮皮疹已有半年，皮屑KOH染色為陰性。皮膚切片發現表皮萎縮、毛孔角質瘀塞、基底細胞液樣變性（hydropic degeneration）、毛囊周圍淋巴球浸潤，直接免疫螢光染色在表皮真皮交接處出現IgG線性沈積。何者為最可能的診斷？",
    "o": [
     "皮膚淋巴癌（cutaneous lymphoma）",
     "皮膚類肉瘤（sarcoidosis）",
-    "盤狀紅斑性狼瘡 （discoid lupus erythematosus）",
+    "盤狀紅斑性狼瘡（discoid lupus erythematosus）",
     "亞急性皮膚紅斑性狼瘡（subacute cutaneous lupus erythematosus）"
    ],
    "a": 2,
@@ -995,7 +995,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med4'] = {
    "type": "single",
    "q": "下列對酒精相關的描述，何者錯誤？",
    "o": [
-    "依我國道路交通安全規則規定違規酒駕的標準為吐氣所含酒精濃度達0.15mg/L或血液中酒精濃度達0.03%以 上",
+    "依我國道路交通安全規則規定違規酒駕的標準為吐氣所含酒精濃度達0.15mg/L或血液中酒精濃度達0.03%以上",
     "酒精會降低深層睡眠時間（deep sleep, stage 4）",
     "酒精戒斷初期常見的症狀會嗜睡",
     "酒精戒斷有可能出現幻覺"

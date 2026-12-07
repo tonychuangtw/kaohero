@@ -132,7 +132,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med4'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "4週大足月男嬰無特殊病史，全母乳哺餵。因持續黃疸與解灰白色糞便就診。身體診察無生長遲滯，體溫、活 動力正常，鞏膜與皮膚黃，並有輕度肝腫大、茶色尿。檢驗結果：total bilirubin 15 mg/dL、direct bilirubin 12.7 mg/dL、ALT 45 U/L、AST 52 U/L、ALP 600 U/L。下列敘述何者最不適當？",
+   "q": "4週大足月男嬰無特殊病史，全母乳哺餵。因持續黃疸與解灰白色糞便就診。身體診察無生長遲滯，體溫、活動力正常，鞏膜與皮膚黃，並有輕度肝腫大、茶色尿。檢驗結果：total bilirubin 15 mg/dL、direct bilirubin 12.7 mg/dL、ALT 45 U/L、AST 52 U/L、ALP 600 U/L。下列敘述何者最不適當？",
    "o": [
     "剖腹探查及膽道攝影（laparotomy and direct cholangiography）是主要的診斷方式",
     "肝切片組織病理顯示廣泛性發炎細胞浸潤、肝細胞壞死、肝內膽管無明顯異常，可以確診肝外膽道閉鎖（biliary atresia）",
@@ -727,7 +727,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med4'] = {
    "q": "關於普里昂疾病（prion disease），下列敘述何者錯誤？",
    "o": [
     "prion disease是因為病毒感染造成普里昂蛋白（prion protein）的錯誤摺疊（misfolding）之後形成的神經退化性疾病",
-    "可分為散發性（sporadic），普里昂蛋白基因突變（genetic mutations in the prion protein gene）及後天性 （acquired），其中以散發性最多",
+    "可分為散發性（sporadic），普里昂蛋白基因突變（genetic mutations in the prion protein gene）及後天性（acquired），其中以散發性最多",
     "散發性的庫賈氏症（sporadic Creutzfeldt-Jakob disease）臨床表現為快速進展的認知功能障礙、行為改變、動作障礙、視覺障礙及全身的症狀（constitutional symptoms）",
     "散發性的庫賈氏症（sporadic Creutzfeldt-Jakob disease）診斷除臨床表現之外，目前尚需要腦波、腦部磁振造影或腦脊髓液的14-3-3蛋白檢測"
    ],
@@ -952,7 +952,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med4'] = {
    "o": [
     "一般研究發現年紀老化、有失智症家族史及女性為失智症的危險因子",
     "大約三分之一的失智症患者在其失智症的病程中會出現妄想（delusion）及幻覺（hallucination）",
-    "失智症的病程通常是逐步（progressive），且不可逆（irreversible）的智能受損（intellectual impairment）， 而其盛行率隨年紀愈大而增加",
+    "失智症的病程通常是逐步（progressive），且不可逆（irreversible）的智能受損（intellectual impairment），而其盛行率隨年紀愈大而增加",
     "老年人有憂鬱症、甲狀腺低下症或維他命缺乏可能會出現失智的症狀"
    ],
    "a": 1,
@@ -1023,7 +1023,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med4'] = {
     "主要是由環境因子而非基因遺傳所導致的疾病",
     "遺傳率（heritability）大約為15%",
     "腦部造影顯示大多數病患都有明顯的結構異常",
-    "前額葉（prefrontal cortex）的功能主要與注意力和衝動控制有關，為注意力不足／過動症常被研究的腦部區 域"
+    "前額葉（prefrontal cortex）的功能主要與注意力和衝動控制有關，為注意力不足／過動症常被研究的腦部區域"
    ],
    "a": 3,
    "exp": "✅ (D) 前額葉的功能主要與注意力和衝動控制有關，為常被研究的腦部區域：正確，前額葉－紋狀體－小腦迴路的功能與成熟延遲是此症最主要的神經學假說。\n❌ (A) 主要由環境因子而非基因遺傳所導致：遺傳因素才是主導。\n❌ (B) 遺傳率大約為 15%：雙生子研究顯示遺傳率高達七至八成，是精神科疾病中最高者之一。\n❌ (C) 腦部造影顯示大多數病患都有明顯結構異常：影像上的差異是「群體平均」的細微變化（如皮質成熟延遲），個別病人多無可辨識的結構異常，影像也不能用於診斷。\n📚 出處：美國精神醫學會《DSM-5-TR》；Sadock《Kaplan & Sadock's Synopsis of Psychiatry》第 12 版。"

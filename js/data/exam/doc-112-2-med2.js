@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med2'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "王先生上週赴美國東部之波士頓市（Boston）旅遊及參與田園野營活動，依其自敘曾被不明蟲體叮咬，返國後陸續出現頭痛及急性高燒病症，經住院檢查發現白血球減少（leukopenia）及血小板減少 （thrombocytopenia），並在血液抹片（blood smear）發現其中性球（neutrophils）內有菌體感染，請依其旅遊史及臨床病癥判斷，最有可能感染下列何種病媒傳染病？",
+   "q": "王先生上週赴美國東部之波士頓市（Boston）旅遊及參與田園野營活動，依其自敘曾被不明蟲體叮咬，返國後陸續出現頭痛及急性高燒病症，經住院檢查發現白血球減少（leukopenia）及血小板減少（thrombocytopenia），並在血液抹片（blood smear）發現其中性球（neutrophils）內有菌體感染，請依其旅遊史及臨床病癥判斷，最有可能感染下列何種病媒傳染病？",
    "o": [
     "人巴貝氏原蟲症（human babesiosis）",
     "人艾利希體症（human ehrlichiosis）",
@@ -1279,7 +1279,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med2'] = {
    "n": 91,
    "pt": 1,
    "type": "single",
-   "q": "60歲男性發現右耳前、下頜骨（mandible）上方有一圓形界線明顯的腫瘤，手術切下腫瘤在顯微鏡下可見狹窄的囊狀裂縫上覆蓋兩層上皮細胞，並有豐富的淋巴細胞，局部區域出現淋巴生成中心（germinal center）， 下列關於此腫瘤之敘述，何者最不適當？",
+   "q": "60歲男性發現右耳前、下頜骨（mandible）上方有一圓形界線明顯的腫瘤，手術切下腫瘤在顯微鏡下可見狹窄的囊狀裂縫上覆蓋兩層上皮細胞，並有豐富的淋巴細胞，局部區域出現淋巴生成中心（germinal center），下列關於此腫瘤之敘述，何者最不適當？",
    "o": [
     "最常發生在腮腺",
     "約10%為雙側性",
@@ -1335,7 +1335,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med2'] = {
    "n": 95,
    "pt": 1,
    "type": "single",
-   "q": "下列有關子宮內膜異位症（endometriosis）敘述， 何者最不適當？",
+   "q": "下列有關子宮內膜異位症（endometriosis）敘述，何者最不適當？",
    "o": [
     "子宮內膜異位症是指異位性（ectopic）子宮內膜組織出現於子宮外的位置",
     "子宮內膜異位症最常見的位置是卵巢",
@@ -1363,7 +1363,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med2'] = {
    "n": 97,
    "pt": 1,
    "type": "single",
-   "q": "下列有關卵巢亮細胞癌（clear cell carcinoma）的敘述， 何者最不適當？",
+   "q": "下列有關卵巢亮細胞癌（clear cell carcinoma）的敘述，何者最不適當？",
    "o": [
     "良性（benign）或交界性（borderline tumor）卵巢亮細胞腫瘤比亮細胞癌常見",
     "治療與其他卵巢上皮癌相似",

@@ -63,7 +63,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "type": "single",
    "q": "一位上班族抱怨左上腹疼痛，醫生開立呼氣測試，主要目的是測試病人是否感染下列何種細菌？該菌具有何種酵素的活性？應偵測何種氣體？",
    "o": [
-    "傷寒沙門氏菌（Salmonella Typhi），蛋白酶（protease）， 氧氣（O₂）",
+    "傷寒沙門氏菌（Salmonella Typhi），蛋白酶（protease），氧氣（O₂）",
     "空腸彎曲桿菌（Campylobacter jejuni），尿素酶（urease），二氧化碳（CO₂）",
     "胃幽門桿菌（Helicobacter pylori），尿素酶（urease），二氧化碳（CO₂）",
     "大腸桿菌（Escherichia coli），蛋白酶（protease），氧氣（O₂）"
@@ -274,7 +274,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "q": "發炎通常是在局部感染或受傷初期所產生的免疫反應，有關發炎的敘述下列何者錯誤？",
    "o": [
     "產生發炎的目的是藉由免疫效應分子（immune effector molecule）的增加去攻擊病原菌並促進傷口的癒合",
-    "發炎所伴隨的紅、腫、熱、痛是由病原菌在複製過程中所釋放的毒力因子（virulence factor）直接造成的結 果",
+    "發炎所伴隨的紅、腫、熱、痛是由病原菌在複製過程中所釋放的毒力因子（virulence factor）直接造成的結果",
     "發炎會增加血管壁的通透性，使血液中的補體成分進入發炎組織中，促進宿主的免疫反應清除病原菌",
     "如果病原菌透過血液傳播至各個器官而引發全身性細菌感染或敗血症（sepsis）時，則會因過度發炎反應產生大量TNF-α而導致敗血性休克（septic shock）"
    ],
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "胸腺依賴性（thymus-dependent） 抗原（TD抗原）及非胸腺依賴性（thymus-independent）抗原（TI抗原）都可以活化B細胞產生抗體反應，有關TD及TI抗原的敘述何者錯誤？",
+   "q": "胸腺依賴性（thymus-dependent）抗原（TD抗原）及非胸腺依賴性（thymus-independent）抗原（TI抗原）都可以活化B細胞產生抗體反應，有關TD及TI抗原的敘述何者錯誤？",
    "o": [
     "蛋白質抗原屬於TD抗原，而且B細胞的完全活化需要兩個訊號，第一個訊號由B細胞的MHC-peptide和T細胞的TCR結合後所傳遞。第二個訊號則是由B細胞的CD40和T細胞的CD40配體（CD40 ligand）結合後所傳遞",
     "脂多醣（lipopolysaccharide, LPS）不需要T細胞的幫忙也可以活化B細胞，是屬於第一型TI抗原（TI-1）。高劑量的LPS會引起非專一性的抗體反應。相反的，低劑量的LPS則引起專一性抗體反應",
@@ -1337,7 +1337,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "type": "single",
    "q": "下列有關人類乳突狀病毒（human papillomavirus）與子宮頸癌或鱗狀前驅病灶（squamous cervical precursor lesions）的敘述，何者最不適當？",
    "o": [
-    "大部分的鱗狀上皮內病灶（squamous intraepithelial lesion）不論是低度（low-grade）或高度（high-grade）都 與人類乳突狀病毒的感染有關",
+    "大部分的鱗狀上皮內病灶（squamous intraepithelial lesion）不論是低度（low-grade）或高度（high-grade）都與人類乳突狀病毒的感染有關",
     "大部分的低度鱗狀上皮內病灶與低危險性人類乳突狀病毒（low-risk human papillomavirus）的感染有關",
     "大部分的高度鱗狀上皮內病灶與高危險性人類乳突狀病毒（high-risk human papillomavirus）的感染有關",
     "在低度鱗狀上皮內病灶中，人類乳突狀病毒的病毒量，在表面成熟上皮較基底層上皮為高"
@@ -1349,7 +1349,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 96,
    "pt": 1,
    "type": "single",
-   "q": "卵巢腫瘤中，最常見的是源自於穆勒氏上皮（Müllerian epithelium）的上皮性腫瘤，下列有關卵巢上皮性腫瘤的敘述， 何者最不適當？",
+   "q": "卵巢腫瘤中，最常見的是源自於穆勒氏上皮（Müllerian epithelium）的上皮性腫瘤，下列有關卵巢上皮性腫瘤的敘述，何者最不適當？",
    "o": [
     "主要的組織型包括漿液性（serous）、黏液性（mucinous）與子宮內膜樣性（endometrioid）",
     "卵巢漿液性癌（serous carcinoma）為最常見的卵巢上皮癌，兩側卵巢皆被侵犯的比例很低 ，低於20%",

@@ -75,10 +75,10 @@ window.APP_EXAM_PAPERS['doc-104-2-med5'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列對於再餵食症候群（refeeding syndrome） 的敘述，何者錯誤？",
+   "q": "下列對於再餵食症候群（refeeding syndrome）的敘述，何者錯誤？",
    "o": [
     "refeeding syndrome又稱為magnesium steal syndrome",
-    "為避免refeeding syndrome，在給予大量營養時要添加鎂（magnesium）、鉀 （potassium）和磷（phosphate）",
+    "為避免refeeding syndrome，在給予大量營養時要添加鎂（magnesium）、鉀（potassium）和磷（phosphate）",
     "避免refeeding syndrome最好的方法是隨時調整TPN（total parenteral nutrition）的量和電解質",
     "當病患大量嘔吐時要補充鉀（potassium）"
    ],
@@ -258,7 +258,7 @@ window.APP_EXAM_PAPERS['doc-104-2-med5'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "肌肉組織是對缺血（ischemia）最敏感的組織之一，則約在缺血多少小時後，肌肉組織將發 生不可逆（irreversible）的變化 ？",
+   "q": "肌肉組織是對缺血（ischemia）最敏感的組織之一，則約在缺血多少小時後，肌肉組織將發生不可逆（irreversible）的變化 ？",
    "o": [
     "2小時",
     "4小時",
@@ -291,7 +291,7 @@ window.APP_EXAM_PAPERS['doc-104-2-med5'] = {
     "正常人的心包膜液約為20 mL，創傷性急性心包膜填塞積液一旦達40 mL，壓力便會急速上升",
     "窄縮性心包膜炎（constrictive pericarditis）與限制性心肌病變（restrictive cardiomyopathy）的鑑別診斷往往需要藉由右側心導管的壓力追蹤圖來區分",
     "在次發性惡性心包膜積液（secondary malignant pericardial effusion）的病人中，男性及女性皆以肺癌最為常見",
-    "因為窄縮性心包膜炎（constrictive pericarditis）而接受心包膜切除手術 （pericardiectomy）的病人中，以radiation-induced的窄縮性心包膜炎（constrictive pericarditis）預後最佳"
+    "因為窄縮性心包膜炎（constrictive pericarditis）而接受心包膜切除手術（pericardiectomy）的病人中，以radiation-induced的窄縮性心包膜炎（constrictive pericarditis）預後最佳"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤：接受心包膜切除術的病人中，「放射線引起」的窄縮性心包膜炎預後最「差」——因為心肌本身也被放射線傷害，手術後心臟功能仍難以恢復；預後最好的是特發性者。\n❌ (A) 正確：正常心包液約 20–50 mL，急性創傷時只要再多幾十毫升，壓力就會沿著陡峭的壓力-容積曲線急速上升。\n❌ (B) 正確：兩者臨床表現極相似，常需以心導管的壓力曲線（心室互賴、平方根徵象）區分。\n❌ (C) 正確：續發性惡性心包積液的最常見原發癌，男女皆為肺癌。\n📚 出處：Sabiston Textbook of Surgery, 21st ed.（Pericardial disease）；Braunwald's Heart Disease, 12th ed.。"
@@ -752,9 +752,9 @@ window.APP_EXAM_PAPERS['doc-104-2-med5'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "承上題，此病人後續的檢查也發現主胰管（main pancreatic duct）徑大於 1 公分， 如果選擇開刀治療，針對這病人最可能採取下列何種手術方式？",
+   "q": "承上題，此病人後續的檢查也發現主胰管（main pancreatic duct）徑大於 1 公分，如果選擇開刀治療，針對這病人最可能採取下列何種手術方式？",
    "o": [
-    "惠普式手術 （Whipple operation）",
+    "惠普式手術（Whipple operation）",
     "Puestow手術並清除主胰管內結石",
     "膽囊切除術",
     "引流管置放引流術"
@@ -800,7 +800,7 @@ window.APP_EXAM_PAPERS['doc-104-2-med5'] = {
     "滑液囊肉瘤（synovial sarcoma）是指從滑液囊細胞（synovium）分化而成的腫瘤，常見於關節附近",
     "透明細胞肉瘤（clear cell sarcoma）在組織學上可見到兩相形式（biphasic pattern），包括柱狀細胞及梭狀細胞",
     "惡性脂肪肉瘤（liposarcoma）好發於後腹腔、大腿、臀部",
-    "在磁振攝影下呈現異形性腫塊（heterogenous mass）， 可利用此特徵來分辨是良性還是惡性腫瘤"
+    "在磁振攝影下呈現異形性腫塊（heterogenous mass），可利用此特徵來分辨是良性還是惡性腫瘤"
    ],
    "a": 2,
    "exp": "✅ (C) 脂肪肉瘤好發於後腹腔、大腿與臀部等深層軟組織，是成人最常見的軟組織肉瘤之一。\n❌ (A) 錯誤：滑膜肉瘤雖名為「滑膜」，實際上「並非」源自滑膜細胞，也不一定長在關節腔內（多在關節附近的軟組織），名稱只是歷史沿用。\n❌ (B) 錯誤：兩相形式（上皮樣細胞加梭形細胞）是「滑膜肉瘤」的組織學特徵；透明細胞肉瘤是軟組織的惡性黑色素瘤。\n❌ (D) 錯誤：磁振造影上的異質性訊號只能提示可能性，良惡性最終仍須靠病理切片確認。\n📚 出處：WHO Classification of Soft Tissue and Bone Tumours；Sabiston Textbook of Surgery, 21st ed.。"
@@ -885,7 +885,7 @@ window.APP_EXAM_PAPERS['doc-104-2-med5'] = {
     "骨骼系統儲存體內99%的鈣，血鈣則佔略少於1%",
     "鈣質的來源主要為飲食攝取，大多於十二指腸（duodenum）及空腸（jejunum）吸收",
     "98%的鈣會被腎臟再吸收，主要是在遠端腎小管",
-    "1,25-(OH)₂ vitamin D可增加腸道的鈣結合蛋白（calcium binding protein）來增進鈣質吸 收"
+    "1,25-(OH)₂ vitamin D可增加腸道的鈣結合蛋白（calcium binding protein）來增進鈣質吸收"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤：腎小管過濾的鈣約有 98% 被再吸收，但主要發生在「近端腎小管」（約 65%）與亨利氏環升支粗段（約 25%）；遠端腎小管只負責約 10%，卻是副甲狀腺素調節的關鍵部位。\n❌ (A) 正確：99% 的鈣儲存在骨骼，血中鈣不到 1%。\n❌ (B) 正確：飲食鈣主要在十二指腸與空腸以主動運輸吸收。\n❌ (D) 正確：活性維生素 D 誘導腸黏膜合成鈣結合蛋白，促進鈣吸收。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed.（Calcium homeostasis）。"
@@ -1110,7 +1110,7 @@ window.APP_EXAM_PAPERS['doc-104-2-med5'] = {
    "o": [
     "研究者必須對自己的行為負責，要正視不當行為的嚴重性，而且對於其他研究人員的明顯不當研究行為要勇於檢舉",
     "不當研究行為的指控不得在尚未經完整調查與確認前公諸於世",
-    "研究機構和研究人員絕對不可以對基於善意而舉發不當研究行為之人，採取任何報復或懲 處",
+    "研究機構和研究人員絕對不可以對基於善意而舉發不當研究行為之人，採取任何報復或懲處",
     "研究者有義務在第三公正者的主持下與舉發者進行面對面的辯證"
    ],
    "a": 3,

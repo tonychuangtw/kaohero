@@ -446,7 +446,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med5'] = {
    "o": [
     "急性縱隔腔炎可因齒齦發炎導致",
     "慢性縱隔腔炎常無法藉由手術治療，手術只是診斷用途或緩解併發症狀",
-    "硬化性或纖維性縱隔腔炎（sclerosing or fibrosing mediastinitis），常因慢性淋巴結發炎造成，如肺結核等引 起",
+    "硬化性或纖維性縱隔腔炎（sclerosing or fibrosing mediastinitis），常因慢性淋巴結發炎造成，如肺結核等引起",
     "急性縱隔腔炎常因情況危急，生命徵象不穩定，給與抗生素治療即可改善，不需冒手術風險"
    ],
    "a": 3,

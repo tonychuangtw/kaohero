@@ -552,7 +552,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med6'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "利用產前超音波評估胎兒狀況（fetal well-being），在日常門診十分普遍，除了估計胎兒大小及胎兒心跳外， 常可利用生物物理指標（biophysical profile）進行有效監測，下列何項超音波指標不包括在biophysical profile 內？",
+   "q": "利用產前超音波評估胎兒狀況（fetal well-being），在日常門診十分普遍，除了估計胎兒大小及胎兒心跳外，常可利用生物物理指標（biophysical profile）進行有效監測，下列何項超音波指標不包括在biophysical profile 內？",
    "o": [
     "羊水量（amniotic fluid volume）",
     "胎兒呼吸運動（fetal breathing）",
@@ -790,7 +790,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med6'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "36歲孕婦，G5P2SA1AA1，妊娠16週，接受超音波檢查，結果如圖所示： 則胎兒異常器官名稱與特徵（sign）為何？",
+   "q": "36歲孕婦，G5P2SA1AA1，妊娠16週，接受超音波檢查，結果如圖所示：則胎兒異常器官名稱與特徵（sign）為何？",
    "o": [
     "head，frog sign",
     "cerebellum，banana sign",
@@ -890,7 +890,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med6'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "王先生在足球賽時，被他隊球員由右膝外側撞擊，聽到 「POP」一聲，立即不支倒地。身體檢查發現右膝十分腫脹，關節活動度只能彎曲約10至90度，下列處置何者最正確？",
+   "q": "王先生在足球賽時，被他隊球員由右膝外側撞擊，聽到「POP」一聲，立即不支倒地。身體檢查發現右膝十分腫脹，關節活動度只能彎曲約10至90度，下列處置何者最正確？",
    "o": [
     "可能有重要韌帶受傷，宜緊急開刀",
     "後十字韌帶受損的可能性最高",
@@ -937,7 +937,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med6'] = {
     "患者在燒燙傷後，肢體喜歡擺位在屈曲（flexed）的舒適姿勢",
     "燒燙傷輔具（orthoses for burns）的目的在避免關節攣縮和變形",
     "為了避免燒燙傷後的皮膚組織及疤痕增生（hypertrophic scarring），可以選擇使用壓力衣（compression garments）等輔具",
-    "如果怕腋下的燒燙傷後造成肩膀的攣縮，可以使用飛機副木（airplane splint）來維持內收（adduction）的姿 勢"
+    "如果怕腋下的燒燙傷後造成肩膀的攣縮，可以使用飛機副木（airplane splint）來維持內收（adduction）的姿勢"
    ],
    "a": 3,
    "exp": "✅ (D) 這一句錯了：腋下燒燙傷要預防的正是「內收攣縮」，因此飛機副木的作用是把肩關節維持在「外展」約 90 度的姿勢，不是內收。\n❌ (A) 這一句是對的：疼痛使病人自然採取屈曲的舒適姿勢，這正是攣縮形成的原因，所以擺位要反其道而行。\n❌ (B) 這一句是對的：燒燙傷輔具的核心目的就是預防攣縮與變形。\n❌ (C) 這一句是對的：壓力衣可減少肥厚性疤痕的形成，一般建議持續穿著至疤痕成熟。\n📚 出處：Braddom's Physical Medicine and Rehabilitation, 6th ed., Burn Rehabilitation；American Burn Association 復健指引。"
@@ -1132,7 +1132,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med6'] = {
    "type": "single",
    "q": "依據赫爾辛基宣言（Declaration of Helsinki），關於醫學研究與醫療照護之結合，下列何者正確？",
    "o": [
-    "當醫師有充足的理由相信參與研究不會對其病人的健康有不良的影響時，醫師就可以結合醫學研究與醫療照 護",
+    "當醫師有充足的理由相信參與研究不會對其病人的健康有不良的影響時，醫師就可以結合醫學研究與醫療照護",
     "為確保責任清楚，醫學研究不應與醫療照護結合",
     "醫師可以結合醫學研究與醫療照護，但此情況僅止於此研究有潛在的預防、診斷或治療的價值。且醫師有充足的理由相信參與研究不會對其病人的健康有不良的影響",
     "醫師要結合醫學研究與醫療照護，只需經過主管機關核准即可"

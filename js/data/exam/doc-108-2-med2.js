@@ -653,7 +653,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "q": "自從SARS之後，醫護人員的職業性感染問題受到很大的關注。請依院內感染控制的觀念，對於職業性肺結核的認定，下列何者正確？",
    "o": [
     "員工就職時的肺部X光檢查是職業性肺結核認定的重要比較資料之一",
-    "由於肺結核也屬於法定傳染病，因此依據勞工保險條例，不得同時加以認定為職業病，因此也得不到勞保給 付",
+    "由於肺結核也屬於法定傳染病，因此依據勞工保險條例，不得同時加以認定為職業病，因此也得不到勞保給付",
     "由於患者四處走動，醫院中各部門員工感染肺結核的危險性皆相同",
     "醫護人員得到肺結核都是職業病"
    ],
@@ -664,7 +664,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "社會支持對健康行為具正向影響，如果小青提供家裡的桌球室讓鄰居來打球運動，是提供下列那一種社會支 持？",
+   "q": "社會支持對健康行為具正向影響，如果小青提供家裡的桌球室讓鄰居來打球運動，是提供下列那一種社會支持？",
    "o": [
     "工具性支持",
     "情感性支持",
@@ -1042,7 +1042,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "反股寡核甘酸（antisense oligonucleotide）藥物mipomersen其主要用於治療同型性家族性高膽固醇血症（homozygous familial hypercholesterolemia），藉由降低血中low density lipoprotein (LDL)含量以達降血脂療 效，下列何者為其主要之抑制標的？",
+   "q": "反股寡核甘酸（antisense oligonucleotide）藥物mipomersen其主要用於治療同型性家族性高膽固醇血症（homozygous familial hypercholesterolemia），藉由降低血中low density lipoprotein (LDL)含量以達降血脂療效，下列何者為其主要之抑制標的？",
    "o": [
     "PCSK9",
     "apoC-III",
@@ -1350,7 +1350,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 96,
    "pt": 1,
    "type": "single",
-   "q": "下列有關成人睪丸生殖細胞腫瘤（testicular germ cell tumor）的敘述， 何者較不正確？",
+   "q": "下列有關成人睪丸生殖細胞腫瘤（testicular germ cell tumor）的敘述，何者較不正確？",
    "o": [
     "卵黃囊腫瘤（yolk sac tumor）常常為單一組織學型態，很少與其他組織學型態如胚胎癌（embryonal carcinoma）混合",
     "精母細胞瘤（seminoma）是最常見的組織學型態",

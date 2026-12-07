@@ -525,7 +525,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "一名骨肉瘤的年輕病人，手術後進行高劑量 methotrexate 的輔助性化療，3 天後出現黏膜炎、輕度骨髓抑制 及血中 methotrexate 濃度偏高（＞10⁻⁷ M）且腎功能惡化，尿液偏酸性。除持續監測血中 methotrexate 濃度外，下列處置何者最適合？",
+   "q": "一名骨肉瘤的年輕病人，手術後進行高劑量 methotrexate 的輔助性化療，3 天後出現黏膜炎、輕度骨髓抑制及血中 methotrexate 濃度偏高（＞10⁻⁷ M）且腎功能惡化，尿液偏酸性。除持續監測血中 methotrexate 濃度外，下列處置何者最適合？",
    "o": [
     "立即停用 leucovorin（N5-formyltetrahydrofolate），減少進一步干擾治療效果",
     "改為投與 folic acid 取代 leucovorin",
@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "65 歲男性病人，身體一向健康沒有慢性疾病。因近二年多來有漸進性的乾咳及運動時呼吸困難而前來門診就診，身體檢查發現兩側下肺葉有 fine crackles，手指有杵狀指，其他檢查正常。 肺功能檢查顯示 TLC 65％ predicted，FEV1/FVC 78％，DLco 50％ predicted，下列何種藥物治療對病人最適當？",
+   "q": "65 歲男性病人，身體一向健康沒有慢性疾病。因近二年多來有漸進性的乾咳及運動時呼吸困難而前來門診就診，身體檢查發現兩側下肺葉有 fine crackles，手指有杵狀指，其他檢查正常。肺功能檢查顯示 TLC 65％ predicted，FEV1/FVC 78％，DLco 50％ predicted，下列何種藥物治療對病人最適當？",
    "o": [
     "theophylline",
     "dual bronchodilator",
@@ -782,7 +782,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
     "是一種體染色體隱性遺傳罕見疾病，通常在成年期發病",
     "又名肝醣儲積症第一型（Glycogen Storage Disease type Ⅰ, Type Ⅰ GSD）",
     "是由於肝臟磷酸化酶激酶（Liver Phosphorylase Kinase）缺乏無法分解肝醣所引起，最常見的症狀為肝臟腫大、肌肉無力及心臟肥大等",
-    "在臺灣已被列為新生兒篩檢疾病之一，可藉由定期酵素替代治療（enzyme replacement therapy）來改善症 狀"
+    "在臺灣已被列為新生兒篩檢疾病之一，可藉由定期酵素替代治療（enzyme replacement therapy）來改善症狀"
    ],
    "a": 3,
    "exp": "✅ (D) 在台灣已列為新生兒篩檢疾病之一，可藉定期酵素替代治療改善症狀：台灣是全球最早推動龐貝氏症新生兒篩檢的國家，早期診斷並及早給予酸性 α-葡萄糖苷酶替代治療（如 alglucosidase alfa），可顯著改善嬰兒型的心臟肥大與存活。\n❌ (A) 通常在成年期發病：雖有晚發型，但典型的嬰兒型在出生數月內即以嚴重心臟肥大與肌張力低下表現，並在一歲前致命。\n❌ (B) 又名肝醣儲積症第一型：龐貝氏症是「第二型」；第一型是 von Gierke 病（葡萄糖-6-磷酸酶缺乏）。\n❌ (C) 因肝臟磷酸化酶激酶缺乏所引起：缺乏的是溶小體內的「酸性 α-葡萄糖苷酶」（酸性麥芽糖酶），是唯一屬於溶小體儲積症的肝醣儲積症。\n📚 出處：Nelson《Textbook of Pediatrics》第 22 版，肝醣儲積症章；台灣國民健康署新生兒篩檢項目；Chien YH et al., Pediatrics 2009（台灣龐貝氏症篩檢成果）。"
@@ -1090,7 +1090,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "q": "下列有關登革熱（Dengue fever）的敘述，何者最正確？",
    "o": [
     "症狀有發燒、紅疹、肌肉痠痛及淋巴腺腫大",
-    "如有肋膜積水、血小板低下及血比容（hematocrit）降低是登革出血熱（Dengue hemorrhagic fever）的表 現",
+    "如有肋膜積水、血小板低下及血比容（hematocrit）降低是登革出血熱（Dengue hemorrhagic fever）的表現",
     "感染登革熱時，成人比小兒較多機會惡化成登革出血熱",
     "退燒的藥物只能使用 acetaminophen 不能用非類固醇抗發炎藥（nonsteroidal anti-inflammatory drugs）"
    ],

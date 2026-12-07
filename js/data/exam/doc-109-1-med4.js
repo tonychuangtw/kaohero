@@ -571,10 +571,10 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "type": "single",
    "q": "皮膚病灶的臨床及病理的發現如圖所示，胸部X片發現有雙側肺門淋巴結腫大，下列何者為最可能的皮膚疾病？",
    "o": [
-    "類肉芽腫 （sarcoidosis）",
-    "結核病 （tuberculosis）",
-    "皮膚T細胞淋巴癌 （cutaneous T cell lymphoma）",
-    "卡波希氏肉瘤 （Kaposi's sarcoma）"
+    "類肉芽腫（sarcoidosis）",
+    "結核病（tuberculosis）",
+    "皮膚T細胞淋巴癌（cutaneous T cell lymphoma）",
+    "卡波希氏肉瘤（Kaposi's sarcoma）"
    ],
    "a": 0,
    "exp": "✅ (A) 皮膚出現紅褐色丘疹斑塊、病理為「無乾酪化壞死的上皮樣細胞肉芽腫」，加上胸部 X 光的雙側肺門淋巴結腫大，是類肉瘤病的經典組合（皮膚常見表現包括結節性紅斑、凍瘡樣狼瘡與疤痕內肉芽腫）。\n❌ (B) 結核病的肉芽腫有「乾酪化壞死」，且肺門淋巴結腫大通常為單側，抗酸菌染色或培養可陽性。\n❌ (C) 皮膚 T 細胞淋巴癌的病理是異型淋巴球向表皮性浸潤與 Pautrier 微膿瘍，不是肉芽腫。\n❌ (D) 卡波希氏肉瘤的病理是梭形細胞增生與裂隙狀血管腔，臨床上是紫紅色斑塊，與人類疱疹病毒第八型有關。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Sarcoidosis；Harrison's Principles of Internal Medicine, 21st ed.。",
@@ -1122,9 +1122,9 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "type": "single",
    "q": "下列何者是比較符合病人自願（voluntariness）之醫療介入方式？",
    "o": [
-    "焦慮症（anxiety disorder）病人A長期接受醫師P之診治，非常信任醫師P，遵照醫師P認為正確的方式進行治 療",
+    "焦慮症（anxiety disorder）病人A長期接受醫師P之診治，非常信任醫師P，遵照醫師P認為正確的方式進行治療",
     "醫師P建議慢性思覺失調症患者S之家屬，可以增加病人零用錢之方式，來勸誘S定期服藥",
-    "醫師P擔心慢性思覺失調症患者B女不願服用抗精神病藥物，並未對B女說明長期用藥可能導致體重增加之效 果",
+    "醫師P擔心慢性思覺失調症患者B女不願服用抗精神病藥物，並未對B女說明長期用藥可能導致體重增加之效果",
     "醫師P對躁症患者M說：「如果妳不答應自願住院，我就將妳強制住院。」M終於簽了自願住院同意書"
    ],
    "a": 0,

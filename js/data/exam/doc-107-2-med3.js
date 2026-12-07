@@ -205,7 +205,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med3'] = {
    "o": [
     "若他雖仍能正常上班工作及活動，但吃飽後走上坡就會胸悶，則他的Canadian Cardiovascular Society功能分級為III級",
     "因為考慮壓力性測試（stress testing）的風險，應避免運動心電圖檢查",
-    "多巴胺壓力（dobutamine stress）心臟超音波檢查雖然相當準確，但敏感度（sensitivity）略低於運動心電 圖",
+    "多巴胺壓力（dobutamine stress）心臟超音波檢查雖然相當準確，但敏感度（sensitivity）略低於運動心電圖",
     "電腦斷層檢查冠心病之正確性雖然頗高，但其對預測疾病預後之應用尚不明確"
    ],
    "a": 3,
@@ -374,7 +374,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med3'] = {
    "o": [
     "在內視鏡下，ulcerative colitis常有rectal sparing的現象，Crohn's disease則較罕見",
     "在內視鏡下，ulcerative colitis常有cobblestoning的黏膜變化，Crohn's disease則較罕見",
-    "在放射線檢查下，ulcerative colitis不會呈現segmental colitis的現象，而Crohn's disease常會有此現象的發 生",
+    "在放射線檢查下，ulcerative colitis不會呈現segmental colitis的現象，而Crohn's disease常會有此現象的發生",
     "在臨床理學檢查下，ulcerative colitis常見significant perineal disease的症狀，而Crohn's disease罕有此症狀的發生"
    ],
    "a": 2,
@@ -386,7 +386,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med3'] = {
    "type": "single",
    "q": "Helicobacter pylori infection業已證實為消化性潰瘍的主因，關於此細菌的特性，下列敘述何者正確？",
    "o": [
-    "Helicobacter pylori infection會造成10～15%的感染者產生慢性胃炎，這些患者少數會發生消化性潰瘍或胃 癌",
+    "Helicobacter pylori infection會造成10～15%的感染者產生慢性胃炎，這些患者少數會發生消化性潰瘍或胃癌",
     "Helicobacter pylori會分泌catalase，會產生NH₃來中和胃酸，因此細菌得以於胃酸中存活",
     "不同strain的Helicobacter pylori可能帶有不同的毒性因子，如pathogenicity island（cag-PAI）會encode毒性因子Cag A，它們會造成人體宿主較強的黏膜發炎反應",
     "Helicobacter pylori infection的outcome除了bacterial virulent factor之外，也與host factor有關，若兩者交互作用造成antrum-predominant胃炎，感染者的胃萎縮及胃癌的風險關聯性較大；若造成corpus-predominant 胃炎，感染者的十二指腸潰瘍的風險較大，而與胃癌的風險關聯性較小"
@@ -440,7 +440,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med3'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "33歲女性因爲持續發燒1個多月前來求診。病人12歲時曾因下肢紫斑與牙齦出血在其他醫院診斷為「自體免疫血小板低下」，經類固醇治療約半年左右就病情穩定也未再回診。初步實驗室檢驗白血球（WBC）， 3,200/µL，Hgb 8.5 g/dL，血小板60,000/ µL，尿液常規有蛋白尿protein 3+，血尿RBC 10～20/HPF。下列 何項檢查對確立診斷最有幫助？",
+   "q": "33歲女性因爲持續發燒1個多月前來求診。病人12歲時曾因下肢紫斑與牙齦出血在其他醫院診斷為「自體免疫血小板低下」，經類固醇治療約半年左右就病情穩定也未再回診。初步實驗室檢驗白血球（WBC）， 3,200/µL，Hgb 8.5 g/dL，血小板60,000/ µL，尿液常規有蛋白尿protein 3+，血尿RBC 10～20/HPF。下列何項檢查對確立診斷最有幫助？",
    "o": [
     "C-反應蛋白（CRP）",
     "抗中性球細胞質抗體（antineutrophil cytoplasmic antibodies）",
@@ -500,7 +500,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med3'] = {
    "o": [
     "組織病理學經常使用chromogranin A的免疫組織染色，協助診斷NETs",
     "NETs的grading system根據proliferative indices（即Ki-67及mitotic count），分為Grade 1、Grade 2及 Grade 3",
-    "Multiple endocrine neoplasia type 1（MEN1）是一種autosomal dominant疾病，主要肇因於VHL gene的缺 陷",
+    "Multiple endocrine neoplasia type 1（MEN1）是一種autosomal dominant疾病，主要肇因於VHL gene的缺陷",
     "為控制腸胃道NET所導致的carcinoid syndrome，可使用somatostatin analogues"
    ],
    "a": 2,
@@ -625,7 +625,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med3'] = {
    "type": "single",
    "q": "關於肺癌診斷及分期，下列何者正確？",
    "o": [
-    "正子電腦斷層造影（PET-CT）之偽陽性低，如果發現對側淋巴腺有顯影，就表示N3，病人不宜手術切除腫 瘤",
+    "正子電腦斷層造影（PET-CT）之偽陽性低，如果發現對側淋巴腺有顯影，就表示N3，病人不宜手術切除腫瘤",
     "肺臟核磁共振（MRI of lung）是肺癌的首選影像檢查",
     "在急診胸部X光片中，發現右側胸腔全白，應馬上安排胸部電腦斷層",
     "肺癌期別檢驗（staging workup）時，若病人有莫名疼痛或alkaline phosphatase（ALP）不明原因升高，可以安排全身骨骼掃描（whole body bone scan）檢查"
@@ -810,7 +810,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med3'] = {
     "肺炎鏈球菌菌血症在嬰兒和老人較一般成人常見",
     "免疫不全的病人（如：脾切除的病人）施打肺炎鏈球菌疫苗是禁忌",
     "肺炎鏈球菌咽喉炎是肺炎鏈球菌腦膜炎最常見的先行事件",
-    "血液白血球明顯增高（marked leukocytosis）相對於宿主因素，是預測肺炎鏈球菌感染預後不佳的主要因 素"
+    "血液白血球明顯增高（marked leukocytosis）相對於宿主因素，是預測肺炎鏈球菌感染預後不佳的主要因素"
    ],
    "a": 0,
    "exp": "✅ (A) 肺炎鏈球菌侵襲性感染（菌血症、腦膜炎）呈雙峰分布，在兩歲以下嬰幼兒與 65 歲以上長者最常見——因為前者免疫尚未成熟、後者免疫衰退，這也是疫苗優先接種這兩族群的原因。\n❌ (B) 脾臟切除者是肺炎鏈球菌疫苗的「首要接種對象」，絕非禁忌。\n❌ (C) 肺炎鏈球菌腦膜炎最常見的先行病灶是中耳炎、鼻竇炎與肺炎，不是咽喉炎（它也不是咽喉炎的常見病原）。\n❌ (D) 預後不良的主要決定因素是宿主狀況（年齡、共病、免疫）與菌血症的嚴重度；白血球「過低」反而是不良徵象。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Pneumococcal Infections。"
@@ -889,7 +889,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med3'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "45歲女性病患來門診時，主訴疲倦（malaise），鞏膜泛黃（icteric sclera），急診檢驗資料顯示血清 albumin level：3.6 g/dL（reference value＞3.5），total bilirubin level：5.6 mg/dL（reference value＜ 1.0），direct bilirubin level：2.4 mg/dL（reference value＜0.3），ALT level 1240 U/L（reference value＜ 40），AST level 1380 U/L（reference value＜40），ALP level 89 U/L（reference value＜100），PT INR 1.6（reference value 0.9～1.1），請依前述情況回答下列3題。 以下何項訊息對病情診斷沒有幫助？",
+   "q": "45歲女性病患來門診時，主訴疲倦（malaise），鞏膜泛黃（icteric sclera），急診檢驗資料顯示血清 albumin level：3.6 g/dL（reference value＞3.5），total bilirubin level：5.6 mg/dL（reference value＜ 1.0），direct bilirubin level：2.4 mg/dL（reference value＜0.3），ALT level 1240 U/L（reference value＜ 40），AST level 1380 U/L（reference value＜40），ALP level 89 U/L（reference value＜100），PT INR 1.6（reference value 0.9～1.1），請依前述情況回答下列3題。以下何項訊息對病情診斷沒有幫助？",
    "o": [
     "藥物史（drug history）",
     "抽菸史（smoking history）",
@@ -1001,7 +1001,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med3'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "35歲王小姐，餐廳服務員，主訴雙膝痠痛已三個月。她的身體質量指數（BMI）為32 Kg/m²，最近她了解膝痛與體重有關，覺得現在是該減重的時候了，準備在一個月內採取行動。根據跨越理論模式 （transtheoretical model），王小姐是處於行為改變的那一階段？",
+   "q": "35歲王小姐，餐廳服務員，主訴雙膝痠痛已三個月。她的身體質量指數（BMI）為32 Kg/m²，最近她了解膝痛與體重有關，覺得現在是該減重的時候了，準備在一個月內採取行動。根據跨越理論模式（transtheoretical model），王小姐是處於行為改變的那一階段？",
    "o": [
     "未考慮階段（precontemplation）",
     "考慮階段（contemplation）",

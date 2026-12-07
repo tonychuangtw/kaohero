@@ -105,7 +105,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "type": "single",
    "q": "有關再餵食症候群（refeeding syndrome）的發生，下列何者正確？",
    "o": [
-    "長期禁食營養不良病人（malnourished patients）再餵食時，早期常因胰島素大量分泌造成低血 糖",
+    "長期禁食營養不良病人（malnourished patients）再餵食時，早期常因胰島素大量分泌造成低血糖",
     "只發生在經口進食病人",
     "餵食前先補充麩醯胺酸（glutamine）可預防併發症",
     "可能發生低血磷造成心律不整"
@@ -148,7 +148,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "q": "下列何種顱內血管異常疾病較可能是由外傷造成的？",
    "o": [
     "毛毛樣血管病變（moyamoya disease）",
-    "海綿狀血管畸形病變 （cavernous malformation）",
+    "海綿狀血管畸形病變（cavernous malformation）",
     "頸動脈–海綿竇瘻管（carotid-cavernous fistula）",
     "微血管樣血管擴張（capillary telangiectasia）"
    ],
@@ -161,10 +161,10 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "type": "single",
    "q": "有關脊椎狹窄（spinal stenosis）之敘述，下列何者最適當？",
    "o": [
-    "spondylosis表示脊椎構造廣泛性的退化形變和過度增生，造成脊椎狹窄（spinal stenosis）的過 程",
+    "spondylosis表示脊椎構造廣泛性的退化形變和過度增生，造成脊椎狹窄（spinal stenosis）的過程",
     "頸椎退化造成椎管內脊髓壓迫而產生脊髓病變，此一過程稱為cervical spondylolytic myelopathy",
-    "典型的脊髓病變表現為上肢肌肉無力萎縮，肌腱反射變強（hyperreflexia），但下肢本體感覺正 常",
-    "脊髓病變通常為多節性，通常病患接受減壓手術治療就能夠得到立即且滿意的恢復，不需再復健治 療"
+    "典型的脊髓病變表現為上肢肌肉無力萎縮，肌腱反射變強（hyperreflexia），但下肢本體感覺正常",
+    "脊髓病變通常為多節性，通常病患接受減壓手術治療就能夠得到立即且滿意的恢復，不需再復健治療"
    ],
    "a": 0,
    "exp": "✅ (A) spondylosis 表示脊椎構造廣泛性的退化形變與過度增生，是造成脊椎狹窄的過程：正確，包含椎間盤退化、骨刺增生、小面關節肥厚與黃韌帶增厚。\n❌ (B) 稱為 cervical spondylolytic myelopathy：正確的名稱是「cervical spondylotic myelopathy」（退化性），spondylolytic 指的是椎弓解離，兩者不同。\n❌ (C) 上肢無力萎縮、反射變強、下肢本體感覺正常：頸椎脊髓病變會影響後索，下肢本體覺常受損；且受壓節段的上肢反射多為減弱，反射亢進見於病灶以下。\n❌ (D) 減壓手術後立即滿意恢復、不需復健：脊髓受損後的恢復緩慢且往往不完全，手術目的多在「阻止繼續惡化」，術後仍需復健。\n📚 出處：《Rothman-Simeone The Spine》第 7 版，頸椎退化性疾病章。"
@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "type": "single",
    "q": "有關急性闌尾炎的敘述，下列何者錯誤？",
    "o": [
-    "除了白血球數目外，C-反應蛋白（C-reactive protein）、膽色素、前降鈣素（procalcitonin） 檢測有助於預測穿孔性闌尾炎",
+    "除了白血球數目外，C-反應蛋白（C-reactive protein）、膽色素、前降鈣素（procalcitonin）檢測有助於預測穿孔性闌尾炎",
     "非複雜性闌尾炎接受內科抗生素治療，約四分之一病人在一年內須接受手術治療，且有較高比率發生複雜性闌尾炎",
     "單孔腹腔鏡手術的結果與美觀均比傳統腹腔鏡手術好",
     "急性闌尾炎是闌尾癌最常見的表徵"
@@ -656,7 +656,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
     "外部疝氣（external hernia）",
     "內部疝氣（internal hernia）",
     "鼠蹊疝氣（inguinal hernia）",
-    "腹壁疝氣 （ventral hernia）"
+    "腹壁疝氣（ventral hernia）"
    ],
    "a": 1,
    "exp": "✅ (B) 內部疝氣：指腸道經由腹腔「內部」的異常開口或腸繫膜缺損疝出，體表看不到隆起，常以腸阻塞表現（如十二指腸旁疝氣或胃繞道手術後的 Petersen 缺損）。\n❌ (A) 外部疝氣：指經由腹壁缺損突出到體表可見或可觸摸之處。\n❌ (C) 鼠蹊疝氣：屬外部疝氣的一種。\n❌ (D) 腹壁疝氣：同屬外部疝氣（含臍疝氣與切口疝氣）。\n📚 出處：Sabiston《Textbook of Surgery》第 21 版，疝氣章。"
@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "神經母細胞瘤（neuroblastoma）約占兒童癌症10%，大多病童因診斷時多已較後期，故預後較差， 但依據國際神經母細胞瘤分期系統（International Neuroblastoma Staging System）之4S分期一般則預後較佳，下列何者不屬於4S分期？",
+   "q": "神經母細胞瘤（neuroblastoma）約占兒童癌症10%，大多病童因診斷時多已較後期，故預後較差，但依據國際神經母細胞瘤分期系統（International Neuroblastoma Staging System）之4S分期一般則預後較佳，下列何者不屬於4S分期？",
    "o": [
     "一歲以下發病",
     "限局部原發腫瘤且擴散限於皮膚",
@@ -767,9 +767,9 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "type": "single",
    "q": "消化性潰瘍穿孔（perforated peptic ulcer）是典型的外科急症，其手術方式有腹腔鏡手術與開腹手術，下列敘述何者錯誤？",
    "o": [
-    "消化性潰瘍穿孔也可以腹腔鏡治療，小於1厘米的穿孔通常可以用縫合方式修補穿孔，並用血流支 配良好的網膜支撐",
+    "消化性潰瘍穿孔也可以腹腔鏡治療，小於1厘米的穿孔通常可以用縫合方式修補穿孔，並用血流支配良好的網膜支撐",
     "在2001年以後進行的隨機對照試驗中，腹腔鏡手術比開腹手術需更多時間",
-    "不論腹腔鏡或開腹手術，對於較大的穿孔或具有纖維化的潰瘍，皆可用血流支配良好的網膜進行修 復",
+    "不論腹腔鏡或開腹手術，對於較大的穿孔或具有纖維化的潰瘍，皆可用血流支配良好的網膜進行修復",
     "比較此兩種方法，腹腔鏡手術後住院時間較短，且術後感染併發症減少"
    ],
    "a": 1,

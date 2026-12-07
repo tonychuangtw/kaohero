@@ -486,7 +486,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
     "慢性感染巴西利什曼原蟲（Leishmania braziliensis）之患者，其耳朵軟骨常被侵蝕造成chiclero's ulcer",
     "嬰兒利什曼原蟲（Leishmania infantum）能侵入人體所有的有核細胞中分裂增殖",
     "杜氏利什曼原蟲（Leishmania donovani）是黑熱病（kala-azar）的致病原",
-    "熱帶利什曼原蟲（Leishmania tropica）從未有導致內臟利什曼原蟲症（visceral leishmaniasis）的人體病例報 告"
+    "熱帶利什曼原蟲（Leishmania tropica）從未有導致內臟利什曼原蟲症（visceral leishmaniasis）的人體病例報告"
    ],
    "a": 2,
    "exp": "✅ (C) 杜氏利什曼原蟲是內臟利什曼原蟲症（黑熱病）的致病原：無鞭毛體在肝、脾、骨髓的巨噬細胞內增殖，造成長期發燒、肝脾腫大、全血球減少與皮膚變黑，未治療死亡率極高。\n❌ (A) 侵蝕耳殼軟骨的 chiclero's ulcer 是墨西哥利什曼原蟲（L. mexicana）造成的；巴西利什曼原蟲造成的是侵犯鼻咽黏膜的 espundia（黏膜皮膚型）。\n❌ (B) 利什曼原蟲的宿主細胞是單核吞噬系統的「巨噬細胞」，不是所有有核細胞。\n❌ (D) 熱帶利什曼原蟲雖以皮膚型為主，但已有內臟型（viscerotropic leishmaniasis）的人體病例報告，「從未有」的說法不成立。\n📚 出處：Markell and Voge's Medical Parasitology, 9th ed., Ch. The Hemoflagellates；Harrison's Principles of Internal Medicine, 21st ed., Ch. Leishmaniasis。"
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "假設有抽菸族群的血中古丁尼濃度（ng/ml）為常態分配（平均值=11, 變異數=16），無抽菸族群的血中古丁尼濃度則為常態分配 （平均值=6, 變異數=16）。某研究提出可利用血中古丁尼濃度大於 7 判定為有抽菸者，此規則所犯的偽陽率（false positive rate）為 0.25，偽陰率（false negative rate）為 0.15。若將判定抽菸標準提高到血中古丁尼濃度大於 8.5，偽陽率與敏感度（sensitivity）會如何改變？",
+   "q": "假設有抽菸族群的血中古丁尼濃度（ng/ml）為常態分配（平均值=11, 變異數=16），無抽菸族群的血中古丁尼濃度則為常態分配（平均值=6, 變異數=16）。某研究提出可利用血中古丁尼濃度大於 7 判定為有抽菸者，此規則所犯的偽陽率（false positive rate）為 0.25，偽陰率（false negative rate）為 0.15。若將判定抽菸標準提高到血中古丁尼濃度大於 8.5，偽陽率與敏感度（sensitivity）會如何改變？",
    "o": [
     "偽陽率下降，敏感度下降",
     "偽陽率下降，敏感度上升",
@@ -1027,7 +1027,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "乙醇（酒精）與下列何者併用會造成乙醛（acetaldehyde）蓄積，導致噁心、嘔吐及低血壓等身體不適的反 應？",
+   "q": "乙醇（酒精）與下列何者併用會造成乙醛（acetaldehyde）蓄積，導致噁心、嘔吐及低血壓等身體不適的反應？",
    "o": [
     "disulfiram",
     "acamprosate",
@@ -1335,7 +1335,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 95,
    "pt": 1,
    "type": "single",
-   "q": "下列有關外陰部乳房外柏哲德氏病（extramammary Paget disease）的敘述， 何者較不正確？",
+   "q": "下列有關外陰部乳房外柏哲德氏病（extramammary Paget disease）的敘述，何者較不正確？",
    "o": [
     "此罕見病灶的臨床表徵與乳房的柏哲德氏病相似",
     "與乳頭的柏哲德氏病相同，外陰部乳房外柏哲德氏病大多數有伴隨的潛在侵襲癌",
@@ -1349,7 +1349,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 96,
    "pt": 1,
    "type": "single",
-   "q": "下列有關卵巢生殖細胞瘤（germ cell tumor）的敘述， 何者較不正確？",
+   "q": "下列有關卵巢生殖細胞瘤（germ cell tumor）的敘述，何者較不正確？",
    "o": [
     "良性囊性畸胎瘤（benign cystic teratoma）為最常見的卵巢生殖細胞瘤",
     "無性細胞瘤（dysgerminoma）為最常見的惡性卵巢生殖細胞瘤",

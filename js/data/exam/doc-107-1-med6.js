@@ -527,9 +527,9 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "type": "single",
    "q": "妊娠期肝內膽汁淤積症（intrahepatic cholestasis of pregnancy, ICP）導致胎兒不良結局，最主要因素為：",
    "o": [
-    "孕婦血清膽酸 （bile acids）",
+    "孕婦血清膽酸（bile acids）",
     "孕婦血清直接膽紅素（direct bilirubin）",
-    "孕婦血清膽固醇 （cholesterol）",
+    "孕婦血清膽固醇（cholesterol）",
     "孕婦血清穀草轉氨酶（AST）"
    ],
    "a": 0,
@@ -610,10 +610,10 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "有關卵巢生殖細胞索或間質細胞瘤（ovarian sex cord-stromal tumors） 的病理或臨床特徵，下列何者錯誤？",
+   "q": "有關卵巢生殖細胞索或間質細胞瘤（ovarian sex cord-stromal tumors）的病理或臨床特徵，下列何者錯誤？",
    "o": [
     "Call-Exner bodies是卵巢支持間質細胞瘤（Sertoli-Leydig cell tumor）的特徵",
-    "咖啡豆溝痕的核仁（coffee-bean grooved nuclei） 是卵巢顆粒細胞瘤（granulosa cell tumor）的特徵",
+    "咖啡豆溝痕的核仁（coffee-bean grooved nuclei）是卵巢顆粒細胞瘤（granulosa cell tumor）的特徵",
     "成人型卵巢顆粒細胞瘤（adult-type granulosa cell tumor）可能伴隨有子宮內膜增生或子宮內膜癌的發生",
     "與男性化有關的腫瘤是卵巢支持間質細胞瘤（Sertoli-Leydig cell tumor）"
    ],
@@ -1064,7 +1064,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "一位新生兒出生後有一巨大的頭皮血腫塊，臨床醫師安排電腦斷層以確定其病因，檢查發現該血腫塊侷限於左側頂骨 （parietal bone）的範圍（如圖），而三個月後再追蹤的電腦斷層也見到吸收後的血腫塊出現鈣化，其最可能診斷是：",
+   "q": "一位新生兒出生後有一巨大的頭皮血腫塊，臨床醫師安排電腦斷層以確定其病因，檢查發現該血腫塊侷限於左側頂骨（parietal bone）的範圍（如圖），而三個月後再追蹤的電腦斷層也見到吸收後的血腫塊出現鈣化，其最可能診斷是：",
    "o": [
     "Caput succedaneum",
     "Subgaleal hematoma",

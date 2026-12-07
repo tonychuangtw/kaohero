@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "45 歲女性，因急性腸胃炎（acute gastroenteritis），上吐下瀉，血壓 130/80 mmHg，血中肌酸酐 （creatinine）0.8 mg/dL，鈉離子（Na⁺）濃度 132 mmol/L，下列何種賀爾蒙分泌上升是其低鈉血症（hyponatremia）的最可能原因？",
+   "q": "45 歲女性，因急性腸胃炎（acute gastroenteritis），上吐下瀉，血壓 130/80 mmHg，血中肌酸酐（creatinine）0.8 mg/dL，鈉離子（Na⁺）濃度 132 mmol/L，下列何種賀爾蒙分泌上升是其低鈉血症（hyponatremia）的最可能原因？",
    "o": [
     "甲狀腺素（thyroxine）",
     "抗利尿激素（vasopressin）",
@@ -612,7 +612,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "o": [
     "一般而言，血庫中的紅血球儲存於攝氏 1～6℃，而血小板則是置於室溫（攝氏 20～24℃）且須輕微搖晃",
     "經過放射線照射的紅血球血品，可以預防 transfusion-associated graft-versus-host disease，且不影響其儲存期限",
-    "血小板與血漿製品，最好取自男性或是從未懷孕的女性，主要目的為降低傳播巨細胞病毒 （cytomegalovirus）的機會",
+    "血小板與血漿製品，最好取自男性或是從未懷孕的女性，主要目的為降低傳播巨細胞病毒（cytomegalovirus）的機會",
     "冷凍沉澱品（cryoprecipitate）是由新鮮冷凍血漿（fresh frozen plasma）在攝氏 37℃加熱後所得到的沉澱物集合而成，富含 fibrinogen，必須立刻輸注，不可以再冷凍保存"
    ],
    "a": 0,
@@ -836,7 +836,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "o": [
     "出血性大腸桿菌（Enterohemorrhagic E. coli, EHEC）造成出血性腹瀉，治療的主要方法是支持性療法，抗生素可能會增加溶血性尿毒症候群（hemorrhagic uremic syndrome）的風險",
     "產氣莢膜梭菌（Clostridium perfringens）食物中毒，潛伏期 6～8 小時，最常見症狀是嘔吐與發燒",
-    "金黃色葡萄球菌（Staphylococcus aureus）食物中毒，潛伏期短為 1～6 小時，主要症狀為噁心、嘔吐與腹 瀉",
+    "金黃色葡萄球菌（Staphylococcus aureus）食物中毒，潛伏期短為 1～6 小時，主要症狀為噁心、嘔吐與腹瀉",
     "沙門氏菌（Salmonella spp.）感染的潛伏期較長可達 12～72 小時，有明顯的發燒和腹瀉症狀"
    ],
    "a": 1,
@@ -977,7 +977,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
     "維生素 B12 主要吸收部位在十二指腸",
     "測量血清維生素 B12 濃度是診斷本症正確率最高的方法",
     "病人接受維生素 B12 補充治療後，血清高半胱胺酸（homocysteine）濃度會迅速降低",
-    "抗壁細胞抗體（anti-parietal cell antibody）陽性病人，宜每日口服維生素 B12 1,000 mcg 以有效改善症 狀"
+    "抗壁細胞抗體（anti-parietal cell antibody）陽性病人，宜每日口服維生素 B12 1,000 mcg 以有效改善症狀"
    ],
    "a": 2,
    "exp": "✅ (C) 補充治療後血清高半胱胺酸濃度會迅速降低：高半胱胺酸與甲基丙二酸是維生素 B12 缺乏的功能性指標，補充後數日內即明顯下降，可用來確認診斷與療效。\n❌ (A) 主要吸收部位在十二指腸：維生素 B12 與內在因子結合後，是在「迴腸末端」經 cubam 受體吸收。\n❌ (B) 測血清維生素 B12 濃度是正確率最高的方法：血清濃度敏感度與特異度都有限（會受結合蛋白影響），臨界值時需加測甲基丙二酸與高半胱胺酸。\n❌ (D) 抗壁細胞抗體陽性者宜每日口服 1,000 mcg 以有效改善症狀：惡性貧血因缺乏內在因子，傳統上以肌肉注射補充；雖有證據支持高劑量口服可經被動擴散吸收，但有神經症狀或吸收嚴重受損者仍以注射為優先。\n📚 出處：Harrison《Principles of Internal Medicine》第 21 版，巨球性貧血章；BSH Guidelines for the Diagnosis and Treatment of Cobalamin and Folate Disorders。"

@@ -276,7 +276,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med5'] = {
     "有無徵狀的嚴重二尖瓣狹窄（mitral stenosis）都應該接受介入性的手術治療",
     "嚴重的二尖瓣狹窄大都以風濕性心臟病（rheumatic heart disease）為主",
     "利用體外循環之下行二尖瓣膜連合處切開術（open mitral commissurotomy, OMC）是手術選項之一",
-    "當無法實行二尖瓣膜連合處切開術時，二尖瓣膜置換手術（mitral valve replacement）也是外科治療選項之 一"
+    "當無法實行二尖瓣膜連合處切開術時，二尖瓣膜置換手術（mitral valve replacement）也是外科治療選項之一"
    ],
    "a": 0,
    "exp": "✅ (A) 錯的是這一項：「無症狀」的嚴重二尖瓣狹窄不一定需要立即介入——只有在出現症狀、或無症狀但合併肺動脈高壓、新發心房顫動、計畫懷孕等情況下才建議處置（且瓣膜條件合適者優先做經皮氣球擴張）。\n❌ (B) 二尖瓣狹窄絕大多數源自風濕性心臟病。\n❌ (C) 體外循環下的開放式瓣膜連合處切開術是外科選項之一。\n❌ (D) 瓣膜嚴重鈣化、變形或合併明顯逆流而無法修補時，改行瓣膜置換。\n📚 出處：ACC/AHA Valvular Heart Disease Guideline（Mitral stenosis）；Schwartz's Principles of Surgery, 11th ed.。"
@@ -443,7 +443,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med5'] = {
    "type": "single",
    "q": "下列對於胰臟癌之敘述，何者並不適合？",
    "o": [
-    "胰臟癌好發於胰臟體部，其次為頭和迴溝處（uncinate process）或胰尾；預後與診斷時的腫瘤分期最有關 聯",
+    "胰臟癌好發於胰臟體部，其次為頭和迴溝處（uncinate process）或胰尾；預後與診斷時的腫瘤分期最有關聯",
     "多層次細切片的電腦斷層為最符合效益的診斷工具，可以幫忙診斷是否有轉移及能否手術",
     "和其他壺腹周遭惡性腫瘤相比，胰臟癌的預後普遍較同期別的惡性腫瘤為差",
     "診斷性腹腔鏡可以協助確定是否有腹膜轉移或惡性腹水，對於不確定是否可以切除的病患，建議進行"
@@ -878,7 +878,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med5'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "4歲小美由床上跌落，由於右肘的疼痛及腫脹，父母帶她來急診求診，並接受右肘部的X光檢查，由此X光影 像，顯示此女童發生了何種骨折？",
+   "q": "4歲小美由床上跌落，由於右肘的疼痛及腫脹，父母帶她來急診求診，並接受右肘部的X光檢查，由此X光影像，顯示此女童發生了何種骨折？",
    "o": [
     "肱骨髁上骨折（humeral supracondylar fracture）",
     "肱骨外髁骨折（humeral lateral condyle fracture）",

@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med4'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "9個月大的女嬰，發燒咳嗽2天，出現聲音沙啞、咳嗽聲音異常、呼吸費力，來急診就醫，醫師發現有明顯的 喘鳴音（Stridor），下列何種處置最不合適？",
+   "q": "9個月大的女嬰，發燒咳嗽2天，出現聲音沙啞、咳嗽聲音異常、呼吸費力，來急診就醫，醫師發現有明顯的喘鳴音（Stridor），下列何種處置最不合適？",
    "o": [
     "給與氧氣吸入治療",
     "給與吸入性腎上腺素治療",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med4'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "關於胃食道逆流（Gastroesophageal reflux）與肥厚性幽門狹窄（Hypertrophic pyloric stenosis）之比較， 下列何者正確？",
+   "q": "關於胃食道逆流（Gastroesophageal reflux）與肥厚性幽門狹窄（Hypertrophic pyloric stenosis）之比較，下列何者正確？",
    "o": [
     "胃食道逆流沒有男女性別比的差異，肥厚性幽門狹窄則是女生比男生多",
     "胃食道逆流的嬰兒大多會嚴重影響體重增加，肥厚性幽門狹窄未治療大多會嚴重嘔吐甚至脫水",

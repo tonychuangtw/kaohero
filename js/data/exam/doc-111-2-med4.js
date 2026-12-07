@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med4'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "15 歲女童，每當感冒或月經來潮時，就會出現輕微黃疸，其總膽紅素（bilirubin）介於 3～5 mg/dL，屬間接 型。無溶血現象，其餘肝功能檢查都正常，約 5 天就緩解。最可能的疾病是：",
+   "q": "15 歲女童，每當感冒或月經來潮時，就會出現輕微黃疸，其總膽紅素（bilirubin）介於 3～5 mg/dL，屬間接型。無溶血現象，其餘肝功能檢查都正常，約 5 天就緩解。最可能的疾病是：",
    "o": [
     "Wilson's disease",
     "Gilbert syndrome",
@@ -387,7 +387,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med4'] = {
    "o": [
     "休克時使用 Vancomycin，應加快靜脈輸注速率（輸注時間小於 10 分鐘）",
     "如果有明顯的導管相關感染，應給與 Vancomycin",
-    "如果過去有 Methicillin-resistant 金黃色葡萄球菌 （Staphylococcus aureus）菌落形成 （colonization）的病史，應給與 Vancomycin",
+    "如果過去有 Methicillin-resistant 金黃色葡萄球菌（Staphylococcus aureus）菌落形成（colonization）的病史，應給與 Vancomycin",
     "如果病人有嚴重的口腔黏膜炎（Mucositis），且已使用 quinolone 類藥物做預防性抗生素，仍應給與 Vancomycin"
    ],
    "a": 0,
@@ -639,7 +639,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med4'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "42 歲男性病人突然發生左側肢體無力，無顯影劑之腦部電腦斷層（non-contrast CT）檢查結果如圖①，於 2 天後病人因漸進性意識不清再次安排了腦部 CT 檢查，結果如圖②。下列何種治療最有可能增進此病人的存活機 會？",
+   "q": "42 歲男性病人突然發生左側肢體無力，無顯影劑之腦部電腦斷層（non-contrast CT）檢查結果如圖①，於 2 天後病人因漸進性意識不清再次安排了腦部 CT 檢查，結果如圖②。下列何種治療最有可能增進此病人的存活機會？",
    "o": [
     "抗凝血劑（anticoagulants）",
     "抗癲癇藥物（antiepileptic drugs）",
@@ -739,7 +739,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med4'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "60 歲男性，一年前右手姆指以及食指出現顫抖現象；寫字不如以前靈活、字越寫越小，走路時右手不太擺 動，但是仍然可以用鋤頭整地種菜，感覺功能正常。最近半年右腳比較僵硬、臉部表情較少。下列臨床診斷何者最有可能？",
+   "q": "60 歲男性，一年前右手姆指以及食指出現顫抖現象；寫字不如以前靈活、字越寫越小，走路時右手不太擺動，但是仍然可以用鋤頭整地種菜，感覺功能正常。最近半年右腳比較僵硬、臉部表情較少。下列臨床診斷何者最有可能？",
    "o": [
     "半身肌張力不全（hemidystonia）",
     "脊髓小腦共濟失調症（spinocerebellar ataxia）",
@@ -949,7 +949,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med4'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "有關海洛因之中毒和戒斷，下列敘述何者正確？ ①Opioid、catecholamine、γ-aminobutyric acid system 是形成藥物濫用和成癮最主要的神經傳導物質 ②急性中毒的症狀包括過度興奮、多話、記憶過度活躍、瞳孔擴大，如果用量過大而缺氧時會瞳孔縮小至針 尖狀 ③戒斷症狀在停藥 6 至 8 小時後就可能出現，一般在 7 至 10 天內改善 ④戒斷症狀和 locus ceruleus of pons 有關，在停用海洛因時這區域的 noradrenergic neurons 會降低活性",
+   "q": "有關海洛因之中毒和戒斷，下列敘述何者正確？ ①Opioid、catecholamine、γ-aminobutyric acid system 是形成藥物濫用和成癮最主要的神經傳導物質 ②急性中毒的症狀包括過度興奮、多話、記憶過度活躍、瞳孔擴大，如果用量過大而缺氧時會瞳孔縮小至針尖狀 ③戒斷症狀在停藥 6 至 8 小時後就可能出現，一般在 7 至 10 天內改善 ④戒斷症狀和 locus ceruleus of pons 有關，在停用海洛因時這區域的 noradrenergic neurons 會降低活性",
    "o": [
     "僅①③",
     "①②④",

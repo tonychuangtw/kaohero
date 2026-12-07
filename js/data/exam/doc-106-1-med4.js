@@ -231,7 +231,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med4'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "新生兒由於子宮內生長遲滯（intrauterine growth retardation），腦部超音波（brain ultrasonography）檢查發現，有腦室週邊 鈣化（periventricular calcification）與腦室擴大（ventriculomegaly）的異常，聽力篩檢亦出現異常。此新生兒最可能的診斷為：",
+   "q": "新生兒由於子宮內生長遲滯（intrauterine growth retardation），腦部超音波（brain ultrasonography）檢查發現，有腦室週邊鈣化（periventricular calcification）與腦室擴大（ventriculomegaly）的異常，聽力篩檢亦出現異常。此新生兒最可能的診斷為：",
    "o": [
     "congenital human parvovirus B19 infection",
     "congenital rubella syndrome",
@@ -250,7 +250,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med4'] = {
     "肺臟發育不全（pulmonary hypoplasia）",
     "先天性心臟病（congenital heart disease）",
     "食道閉鎖氣管食道廔管（esophageal atresia with tracheoesophageal fistula）",
-    "後鼻孔閉鎖 （choanal atresia）"
+    "後鼻孔閉鎖（choanal atresia）"
    ],
    "a": 0,
    "exp": "✅ (A) 腹腔臟器在胎兒期就疝入胸腔，長期壓迫使肺無法正常發育——肺發育不全與續發的持續性肺高壓才是決定存活的關鍵，不是橫膈的缺損本身。\n❌ (B) 雖可合併心臟畸形，但不是最主要的致命問題。\n❌ (C) 食道閉鎖合併氣管食道廔管是另一個獨立的先天畸形。\n❌ (D) 後鼻孔閉鎖屬 CHARGE 聯合畸形的一部分，與橫膈疝氣無直接關聯。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Diaphragmatic Hernia。"
@@ -404,7 +404,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med4'] = {
     "慢性骨髓性白血病（chronic myelogenous leukemia，CML）在兒童發生的比率，相對於成人是非常低的",
     "兒童慢性骨髓性白血病（CML）大部分都有 t（9；22）（q34；q11）的染色體易位，因而產生了費城染色體（Philadelphia chromosome）",
     "過去兒童慢性骨髓性白血病（CML）的預後並不好，必需盡早接受幹細胞移植，但自從有了基利克（imatinib, gleevec®）的問世，預後已顯著改善",
-    "和慢性骨髓性白血病（CML）相反，急性淋巴性白血病（acute lymphoblastic leukemia, ALL）患童，若有 t（9；22） 的染色體易位，會有較佳的預後"
+    "和慢性骨髓性白血病（CML）相反，急性淋巴性白血病（acute lymphoblastic leukemia, ALL）患童，若有 t（9；22）的染色體易位，會有較佳的預後"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤：急性淋巴性白血病若帶有 t(9;22)（費城染色體陽性），屬「高危險群」預後較差，必須加上酪胺酸激酶抑制劑並考慮移植，並非預後較佳。\n❌ (A) 正確：慢性骨髓性白血病只占兒童白血病的 2–3%，遠低於成人。\n❌ (B) 正確：兒童與成人一樣，絕大多數帶有 t(9;22) 產生的 BCR-ABL1 融合基因。\n❌ (C) 正確：imatinib 問世後，多數病童以標靶藥物即可長期控制，不必第一時間移植。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. The Leukemias。"
@@ -485,7 +485,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med4'] = {
    "type": "single",
    "q": "關於蕁麻疹（urticaria）的敘述，下列何者錯誤？",
    "o": [
-    "肥胖細胞（mast cell） 是主要作用細胞",
+    "肥胖細胞（mast cell）是主要作用細胞",
     "特定病灶存在時間通常小於24小時",
     "部分慢性蕁麻疹患者的病因是自體免疫（autoimmunity）",
     "病灶的組織病理變化主要是血管炎"
@@ -765,7 +765,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med4'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "54歲的陳先生，因數月來漸進性手腳末端無力、肌肉萎縮及肢體僵硬感，被診斷為運動神經元病變，而至門診諮詢其後之照護 問題。下列敘述何者錯誤？",
+   "q": "54歲的陳先生，因數月來漸進性手腳末端無力、肌肉萎縮及肢體僵硬感，被診斷為運動神經元病變，而至門診諮詢其後之照護問題。下列敘述何者錯誤？",
    "o": [
     "具高度遺傳傾向（>50%的可能性）",
     "生命期約2～5年",
@@ -849,7 +849,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med4'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "承上題 ， 關於該病患的治療之敘述，下列何者錯誤？",
+   "q": "承上題 ，關於該病患的治療之敘述，下列何者錯誤？",
    "o": [
     "急性發作時可以呼吸100%氧氣15分鐘",
     "使用10～14天的類固醇治療",

@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
     "膽囊（gallbladder）位於十二指腸上段（superior part of duodenum）的後方",
     "下腔靜脈（inferior vena cava）位於十二指腸水平段（horizontal part of duodenum）的前方",
     "胰臟頭部（head of pancreas）位於十二指腸下降段（descending part of duodenum）的外側",
-    "上腸繫膜靜脈（superior mesenteric vein）位於十二指腸水平段（horizontal part of duodenum）的前 方"
+    "上腸繫膜靜脈（superior mesenteric vein）位於十二指腸水平段（horizontal part of duodenum）的前方"
    ],
    "a": 3,
    "exp": "✅ (D) 上腸繫膜靜脈位於十二指腸水平段的前方：正確，上腸繫膜動脈與靜脈跨越十二指腸第三段的前方下行——這也是「上腸繫膜動脈症候群」壓迫該段造成阻塞的解剖基礎。\n❌ (A) 膽囊位於十二指腸上段的後方：膽囊位於十二指腸上段的「前上方」，兩者關係相反（膽結石侵蝕形成瘻管即由此處進入腸道）。\n❌ (B) 下腔靜脈位於十二指腸水平段的前方：下腔靜脈在其「後方」。\n❌ (C) 胰臟頭部位於十二指腸下降段的外側：胰頭被十二指腸的 C 形彎曲包圍，位於其「內側」。\n📚 出處：Moore《Clinically Oriented Anatomy》第 9 版，十二指腸與胰臟章。"

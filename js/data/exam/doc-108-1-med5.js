@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med5'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "急診面對一位發燒病人，血壓75/40 mmHg，心跳105/min，心功能指標（cardiac index）下降，但中央靜脈 壓力（central venous pressure）上升，最有可能診斷為何？",
+   "q": "急診面對一位發燒病人，血壓75/40 mmHg，心跳105/min，心功能指標（cardiac index）下降，但中央靜脈壓力（central venous pressure）上升，最有可能診斷為何？",
    "o": [
     "心因性休克",
     "敗血性休克",
@@ -276,7 +276,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med5'] = {
     "兔唇顎裂是最常見的顏面先天異常（anomaly）",
     "發生的原因有家族病史傾向，跟懷孕期間使用藥物、感染或吸菸也有關",
     "嚴重完整型唇顎裂（complete cleft lip/palate）可能導致吸入性肺炎，所以應該提早於3～6周進行手術",
-    "顎裂矯正手術的併發症最常見的是瘻管（fistula），其次是無法完全矯正語言發音和腭咽不全 （velopharyngeal insufficiency）"
+    "顎裂矯正手術的併發症最常見的是瘻管（fistula），其次是無法完全矯正語言發音和腭咽不全（velopharyngeal insufficiency）"
    ],
    "a": 2,
    "exp": "✅ (C) 錯的是這一項：唇裂修補的標準時機是「十的法則」——約 10 週大、體重 10 磅、血紅素 10 g/dL 以上（顎裂則在 9–12 個月），3–6 週太早，麻醉風險高且組織太小不利修補；完整型唇顎裂造成的餵食困難應以特殊奶嘴與擺位處理，不是提前開刀。\n❌ (A) 唇顎裂是最常見的顏面先天異常，臺灣發生率約每千名新生兒 1–2 例。\n❌ (B) 家族史、孕期用藥（如抗癲癇藥）、感染與吸菸都是已知危險因子。\n❌ (D) 顎裂修補後最常見的併發症就是廔管，其次是腭咽閉鎖不全造成的鼻音與構音問題。\n📚 出處：Schwartz's Principles of Surgery, 11th ed., Ch. Plastic and Reconstructive Surgery（Cleft lip and palate）。"
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med5'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "48歲男性，患有multiple endocrine neoplasia type 1（MEN type 1） 合併hyperparathyroidism，於10年前接受副甲狀腺切除手術，之後血鈣及iPTH皆正常，惟最近追蹤抽血檢查顯示：iPTH為132 pg/mL，血鈣為10.8 mg/dL，則最適宜的診斷為：",
+   "q": "48歲男性，患有multiple endocrine neoplasia type 1（MEN type 1）合併hyperparathyroidism，於10年前接受副甲狀腺切除手術，之後血鈣及iPTH皆正常，惟最近追蹤抽血檢查顯示：iPTH為132 pg/mL，血鈣為10.8 mg/dL，則最適宜的診斷為：",
    "o": [
     "secondary hyperparathyroidism",
     "tertiary hyperparathyroidism",
@@ -764,7 +764,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med5'] = {
    "q": "下列有關腹腔鏡手術之敘述，何者錯誤？",
    "o": [
     "腹腔鏡手術以全身麻醉進行為佳",
-    "對後腹膜腔的器官或需要從腹膜外（extraperitoneal space）進入腹腔時，有時需要用氣球撐開術（balloon dissection） 來打開第一個洞",
+    "對後腹膜腔的器官或需要從腹膜外（extraperitoneal space）進入腹腔時，有時需要用氣球撐開術（balloon dissection）來打開第一個洞",
     "腹腔外的內視鏡手術（extraperitoneal endosurgery）可做手術的空間較小，且會增加腸沾粘的機會",
     "以手輔助的腹腔鏡手術（hand-assisted laparoscopic surgery）被認為可以降低外科醫師轉換到腹腔鏡的學習曲線，也可減少改為傳統手術的機會"
    ],
@@ -807,7 +807,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med5'] = {
    "o": [
     "先繼續觀察一天，若症狀仍無改善時，再安排進一步脊髓造影（myelography）檢查",
     "應懷疑可能是在手術進行中神經已受到損傷而造成下肢無力，應解釋並告知病患及家屬",
-    "應懷疑發生術後脊髓硬膜上血腫（hematoma），造成神經受壓迫而導致下肢無力，應儘速安排手術清除血 腫",
+    "應懷疑發生術後脊髓硬膜上血腫（hematoma），造成神經受壓迫而導致下肢無力，應儘速安排手術清除血腫",
     "應懷疑發生術後急性傷口感染，產生脊髓硬膜上膿瘍，造成神經受壓迫下肢無力，應儘速安排手術清創"
    ],
    "a": 2,
@@ -836,7 +836,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med5'] = {
     "屬於跗蹠關節損傷（tarso-metatarsal joint injury）",
     "Lisfranc氏韌帶位於第二楔狀骨（cuneiform）及第一蹠骨（metatarsus）之間",
     "足部前後相位（anteroposterior view）的 X光檢查，若發現第一和第二蹠骨基底部的距離增大時，須高度懷疑此種傷害",
-    "足部斜相位（oblique view）的 X光檢查， 若發現第四蹠骨與骰骨（cuboid）內緣不在同一連線，須高度懷疑此種傷害"
+    "足部斜相位（oblique view）的 X光檢查，若發現第四蹠骨與骰骨（cuboid）內緣不在同一連線，須高度懷疑此種傷害"
    ],
    "a": 1,
    "exp": "✅ (B) 錯的是這一項：Lisfranc 韌帶連接的是「內側楔狀骨」與「第二蹠骨基底」——它是穩定跗蹠關節的關鍵韌帶，因為第一與第二蹠骨基底之間沒有橫向韌帶連結，此處才成為足弓的力學罩門。\n❌ (A) 它就是跗蹠關節（Lisfranc 關節）的損傷，可為單純韌帶傷或合併骨折脫位。\n❌ (C) 前後位 X 光上第一、二蹠骨基底間距增大（>2 mm）是典型徵象，必要時做負重照或健側對照。\n❌ (D) 斜位片上第四蹠骨內緣應與骰骨內緣成一直線，失去連續性即代表脫位。\n📚 出處：Rockwood and Green's Fractures in Adults, 9th ed.（Lisfranc injuries）；Schwartz's Principles of Surgery, 11th ed.。"
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med5'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "有位橄欖球選手在比賽時，因膝關節受傷被送到急診室，檢查時發現膝關節腫脹變形，當回顧比賽錄影帶時，發現受傷機轉是膝部發生過度伸展（hyperextension）合併內翻機轉（varus mechanism），下列處置 何者錯誤？",
+   "q": "有位橄欖球選手在比賽時，因膝關節受傷被送到急診室，檢查時發現膝關節腫脹變形，當回顧比賽錄影帶時，發現受傷機轉是膝部發生過度伸展（hyperextension）合併內翻機轉（varus mechanism），下列處置何者錯誤？",
    "o": [
     "馬上送到手術房進行手術，因為有可能膝關節脫臼（knee dislocation）",
     "馬上施行普通X光檢查（plain X-ray），因為要評估相對位置",
@@ -945,7 +945,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med5'] = {
    "type": "single",
    "q": "有關前列腺癌治療的敘述，下列何者錯誤？",
    "o": [
-    "早期前列腺癌，若病人有10年以上之預期壽命，可以作手術切除，放射線治療或荷爾蒙治療，三者之治療 效果及預後相當",
+    "早期前列腺癌，若病人有10年以上之預期壽命，可以作手術切除，放射線治療或荷爾蒙治療，三者之治療效果及預後相當",
     "轉移性前列腺癌以荷爾蒙治療為主，其中luteinizing hormone releasing hormone（LHRH）agonist在治療效果上，與睪丸切除相當，兩者擇一即可",
     "剛診斷的低容量（low volume）轉移性前列腺癌病人，不會有立即的致命危險，平均仍有約3年之存活期",
     "前列腺癌之手術方式中，經尿道前列腺刮除術（transurethral resection of the prostate）並非前列腺癌的根除手術"
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med5'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "一位50歲女性病人，無重大病史，因為過去12小時有發高燒、畏寒及腰痛，因此到急診就診，腎臟超音波顯示腎臟並無結石或水腫，尿液中白血球為>100/HPF，但無紅血球（<2/HPF），血中白血球達18,000/mm³， 病人在兩週前曾有頻尿及排尿灼熱感，但排尿症狀已經消失，下列何者錯誤？",
+   "q": "一位50歲女性病人，無重大病史，因為過去12小時有發高燒、畏寒及腰痛，因此到急診就診，腎臟超音波顯示腎臟並無結石或水腫，尿液中白血球為>100/HPF，但無紅血球（<2/HPF），血中白血球達18,000/mm³，病人在兩週前曾有頻尿及排尿灼熱感，但排尿症狀已經消失，下列何者錯誤？",
    "o": [
     "大腸桿菌（E. coli）是最常見的致病菌",
     "理學檢查可能發現肋骨脊柱三角（costo-vertebral angle）有敲痛感（knocking pain）",

@@ -779,7 +779,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med1'] = {
    "type": "single",
    "q": "下列有關興奮收縮偶合（excitation-contraction coupling）的敘述，何者錯誤？",
    "o": [
-    "心肌、平滑肌與骨骼肌都需要動作電位傳入橫小管（transverse tubule, T-tubule），並活化電壓依賴性鈣離子通 道",
+    "心肌、平滑肌與骨骼肌都需要動作電位傳入橫小管（transverse tubule, T-tubule），並活化電壓依賴性鈣離子通道",
     "橫小管（transverse tubule, T-tubule）膜上的電壓依賴性鈣離子通道，也稱為二氫吡啶受器（dihydropyridine receptor）",
     "骨骼肌橫小管（transverse tubule, T-tubule）膜上的鈣離子通道的活化，改變肌漿網膜的鈣離子通道之構型，而釋出鈣離子",
     "心肌橫小管（transverse tubule, T-tubule）膜上的鈣離子通道的活化，讓鈣離子流入，而促成肌漿網膜鈣離子通道釋出鈣離子"
@@ -875,7 +875,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "三種血液樣本分別置於甲、乙、丙三支試管內，甲試管：血紅素（hemoglobin）濃度與成分皆正常、乙試管：血紅素濃度為正常值的 50%、丙試管：血紅素總濃度正常，但是其中 50%為一氧化碳血紅素 （carboxyhemoglobin），三管血液其餘條件皆相同。若將氧分壓（PO₂）均為 40 mmHg 之相同氣體分別灌入三支試管，達成反應平衡後，下列敘述何者正確？",
+   "q": "三種血液樣本分別置於甲、乙、丙三支試管內，甲試管：血紅素（hemoglobin）濃度與成分皆正常、乙試管：血紅素濃度為正常值的 50%、丙試管：血紅素總濃度正常，但是其中 50%為一氧化碳血紅素（carboxyhemoglobin），三管血液其餘條件皆相同。若將氧分壓（PO₂）均為 40 mmHg 之相同氣體分別灌入三支試管，達成反應平衡後，下列敘述何者正確？",
    "o": [
     "甲試管血液中的氧分壓最高",
     "乙試管血液中的血氧飽和度百分比（oxygen saturation percentage, SaO₂）為甲試管的 50%",

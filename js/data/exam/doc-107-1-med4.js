@@ -258,7 +258,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "為正確診斷非酒精性脂肪肝疾病（nonalcoholic fatty liver disease），下列何項敘述，不是需做肝臟超音波 檢查此病的危險因子？",
+   "q": "為正確診斷非酒精性脂肪肝疾病（nonalcoholic fatty liver disease），下列何項敘述，不是需做肝臟超音波檢查此病的危險因子？",
    "o": [
     "胰島素抗性（insulin resistance）",
     "3歲以上肥胖男童",
@@ -277,7 +277,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med4'] = {
     "糞便檢查中無還原物質（reducing substances）",
     "吐氣中氫氣濃度降低（decreased breath hydrogen）",
     "困難梭狀桿菌（Clostridium difficile）毒素檢測為陽性",
-    "糞便離子間距 （ion gap） 大於 200 mOsm/kg"
+    "糞便離子間距（ion gap）大於 200 mOsm/kg"
    ],
    "a": 3,
    "exp": "✅ (D) 禁食後腹瀉即改善，代表是「滲透性腹瀉」——腸道中無法吸收的溶質把水拉進腸腔；其特徵就是糞便滲透間隙明顯升高（一般以大於 100 mOsm/kg 為界，數值愈高愈典型）。\n❌ (A) 若是乳糖等醣類吸收不良，糞便的還原物質應該是「陽性」。\n❌ (B) 未吸收的醣類被腸道細菌發酵，吐氣中的氫氣濃度會「上升」。\n❌ (C) 困難梭狀桿菌造成的是發炎性腹瀉，糞便會有白血球且禁食不會改善。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Chronic Diarrhea（Osmotic vs. secretory diarrhea）。"
@@ -402,7 +402,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med4'] = {
    "o": [
     "肝母細胞癌（hepatoblastoma）主要發生在3歲以下的小孩，而肝細胞癌（hepatocellular carcinoma）的發病年齡較大",
     "Beckwith-Wiedemann syndrome的患者，較易發生肝母細胞癌（hepatoblastoma）",
-    "由於B 型肝炎疫苗的施打，已讓國內肝母細胞癌 （hepatoblastoma）發生率顯著下降，但肝細胞癌（hepatocellular carcinoma）則比率維持不變",
+    "由於B 型肝炎疫苗的施打，已讓國內肝母細胞癌（hepatoblastoma）發生率顯著下降，但肝細胞癌（hepatocellular carcinoma）則比率維持不變",
     "肝細胞癌（hepatocellular carcinoma）容易轉移至肺部，影響預後"
    ],
    "a": 2,
@@ -414,10 +414,10 @@ window.APP_EXAM_PAPERS['doc-107-1-med4'] = {
    "type": "single",
    "q": "有關兒童淋巴癌的敘述，下列何者錯誤？",
    "o": [
-    "在臺灣10歲以下的孩童，非何傑金氏淋巴瘤（Non-Hodgkin lymphoma） 的發生率，比何傑金氏淋巴瘤（Hodgkin lymphoma） 高",
-    "大部分非何傑金氏淋巴瘤患童為新發性的（de novo）疾病，少部分有免疫缺陷的孩童則是次發性的（secondary） 得到非何傑金氏淋巴瘤",
-    "與成人大部分是緩慢進展的 （indolent）不同，兒童的非何傑金氏淋巴瘤，通常是高度惡性且具侵略性的（high grade and aggressive），所以預後甚差",
-    "勃氏淋巴瘤（Burkitt lymphoma）患童，會出現腫瘤溶解症後群 （tumor lysis syndrome），需特別加以留 意"
+    "在臺灣10歲以下的孩童，非何傑金氏淋巴瘤（Non-Hodgkin lymphoma）的發生率，比何傑金氏淋巴瘤（Hodgkin lymphoma）高",
+    "大部分非何傑金氏淋巴瘤患童為新發性的（de novo）疾病，少部分有免疫缺陷的孩童則是次發性的（secondary）得到非何傑金氏淋巴瘤",
+    "與成人大部分是緩慢進展的（indolent）不同，兒童的非何傑金氏淋巴瘤，通常是高度惡性且具侵略性的（high grade and aggressive），所以預後甚差",
+    "勃氏淋巴瘤（Burkitt lymphoma）患童，會出現腫瘤溶解症後群（tumor lysis syndrome），需特別加以留意"
    ],
    "a": 2,
    "exp": "✅ (C) 錯的是這一項：兒童非何傑金氏淋巴瘤雖然「高惡性度、進展快速」，但也因此對化學治療極為敏感，現行治療的長期存活率可達八至九成，預後其實很好——不是「預後甚差」。\n❌ (A) 臺灣 10 歲以下兒童的非何傑金氏淋巴瘤發生率高於何傑金氏淋巴瘤。\n❌ (B) 多數為原發，少數見於先天或後天免疫缺陷（移植後、愛滋病）的孩子。\n❌ (D) 伯基特淋巴瘤增殖極快，治療初期最需警惕腫瘤溶解症候群（高尿酸、高血鉀、高血磷、低血鈣與急性腎損傷）。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Lymphoma（Non-Hodgkin lymphoma in children）。"
@@ -426,11 +426,11 @@ window.APP_EXAM_PAPERS['doc-107-1-med4'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "雖然兒科病童少有心臟腫瘤（cardiac tumors） 的發生，但若出現時，常造成心律不整及心衰竭的症狀，下列何種心臟腫瘤最為常見？",
+   "q": "雖然兒科病童少有心臟腫瘤（cardiac tumors）的發生，但若出現時，常造成心律不整及心衰竭的症狀，下列何種心臟腫瘤最為常見？",
    "o": [
     "纖維瘤（fibroma）",
     "橫紋肌瘤（rhabdomyoma）",
-    "黏液瘤 （myxoma）",
+    "黏液瘤（myxoma）",
     "淋巴瘤（lymphoma）"
    ],
    "a": 1,
@@ -482,7 +482,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med4'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "關於扁平苔癬 （lichen planus）敘述，下列何者錯誤？",
+   "q": "關於扁平苔癬（lichen planus）敘述，下列何者錯誤？",
    "o": [
     "偏紫色的扁平丘疹或斑塊",
     "多無臨床症狀",
@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med4'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "有關皮膚黑色素細胞癌 （cutaneous melanoma）的敘述，下列何者正確？",
+   "q": "有關皮膚黑色素細胞癌（cutaneous melanoma）的敘述，下列何者正確？",
    "o": [
     "在歐美白種人最常見的亞型是結節型黑色素細胞癌（nodular melanoma）",
     "肢端黑痣型黑色素細胞癌（acral lentiginous melanoma）不會發生在指甲處",
@@ -753,7 +753,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med4'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "75歲的張先生因為記憶力及認路能力日漸惡化，經過神經科專科醫師診斷，得了阿茲海默症（Alzheimer disease），依照臨床嚴重度量表（CDR） 的分級為1.0。這幾天，張先生看到太太與送報的人聊上幾句就大發脾氣，也不准張太太接電話，這可能是何種症狀？",
+   "q": "75歲的張先生因為記憶力及認路能力日漸惡化，經過神經科專科醫師診斷，得了阿茲海默症（Alzheimer disease），依照臨床嚴重度量表（CDR）的分級為1.0。這幾天，張先生看到太太與送報的人聊上幾句就大發脾氣，也不准張太太接電話，這可能是何種症狀？",
    "o": [
     "delusion of persecution",
     "delusion of stealing（theft）",

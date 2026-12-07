@@ -92,7 +92,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "q": "下列有關診斷性心導管中所得各項壓力之敘述，何者正確？",
    "o": [
     "主動脈瓣狹窄病人當心室早搏後，於下一心跳時會出現左心室及主動脈間壓差變大，且主動脈脈搏壓減少，稱為Brockenbrough-Braunwald sign",
-    "心包積液病人發生心包填塞時，右心房壓力會上升，且壓力曲線之「y下降段（y descent）」會變得極明 顯",
+    "心包積液病人發生心包填塞時，右心房壓力會上升，且壓力曲線之「y下降段（y descent）」會變得極明顯",
     "束縮性心包膜炎（constrictive pericarditis）病人之右心室收縮期壓力一般低於50 mmHg，且其壓力曲線會呈現square root sign",
     "限制性心肌症（restrictive cardiomyopathy）病人之右心室舒張末期壓力，一般高於右心室收縮期壓力之1/3，且與左心室舒張末期壓力相差不超過5 mmHg"
    ],
@@ -120,7 +120,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "q": "下列關於核醫心肌灌流造影的敘述，何者錯誤？",
    "o": [
     "同位素心肌攝取量與血流量及心肌是否存活有關",
-    "Thallium-201（Tl-201）半衰期12小時，為主動運輸進入心肌，不同狀況的心肌細胞其清除率及活性不同，在心肌受傷或缺氧時，活性較高且清除率較快，因此會有「逆再分布（reverse redistribution）」 的現象",
+    "Thallium-201（Tl-201）半衰期12小時，為主動運輸進入心肌，不同狀況的心肌細胞其清除率及活性不同，在心肌受傷或缺氧時，活性較高且清除率較快，因此會有「逆再分布（reverse redistribution）」的現象",
     "Tc-99m sestamibi半衰期為6小時，是利用被動運輸進入心肌",
     "Thallium-201（Tl-201）擁有與鉀離子相同的生物學特性"
    ],
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "一位40歲男性病患，沒有任何心臟的病史，因為中風而住院。經詢問病史，過去一年躺臥呈某特定姿勢時，會伴隨眼前發黑的徵兆（black out）、倦怠、體重減輕等狀況；身體診察發現心臟聽診於心尖部舒張中期有一低頻心音，輕微杵狀指（digital clubbing）；心臟超音波檢查如附圖。圖①為心室收縮期呈像，圖②為心室舒張期呈像 （RA=右心房；RV=右心室；LV=左心室），經診斷為左心房黏液瘤（left atrial myxoma），下列敘述何者正確？",
+   "q": "一位40歲男性病患，沒有任何心臟的病史，因為中風而住院。經詢問病史，過去一年躺臥呈某特定姿勢時，會伴隨眼前發黑的徵兆（black out）、倦怠、體重減輕等狀況；身體診察發現心臟聽診於心尖部舒張中期有一低頻心音，輕微杵狀指（digital clubbing）；心臟超音波檢查如附圖。圖①為心室收縮期呈像，圖②為心室舒張期呈像（RA=右心房；RV=右心室；LV=左心室），經診斷為左心房黏液瘤（left atrial myxoma），下列敘述何者正確？",
    "o": [
     "男女的比例約為3比1",
     "因復發率高，開刀後需要肝素（heparin）或新型抗凝血劑（NOAC）治療以預防中風",
@@ -193,7 +193,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "o": [
     "小腿與上臂的血壓差增加常見於重度主動脈閉鎖不全（aortic regurgitation）或嚴重下肢周邊血管疾病",
     "小腿的收縮壓通常比上臂的收縮壓高20 mmHg",
-    "血壓袖帶的長度和寬度應分別為手臂圓周的80%和40%。使用不合適的小袖帶，會導致對實際血壓值明顯低 估",
+    "血壓袖帶的長度和寬度應分別為手臂圓周的80%和40%。使用不合適的小袖帶，會導致對實際血壓值明顯低估",
     "兩側上臂的收縮血壓差距，正常應在10 mmHg以內"
    ],
    "a": 2,
@@ -203,10 +203,10 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "有關心室性心律不整（ventricular arrhythmia）與心臟猝死（sudden cardiac death）的敘述，下列何者 錯誤？",
+   "q": "有關心室性心律不整（ventricular arrhythmia）與心臟猝死（sudden cardiac death）的敘述，下列何者錯誤？",
    "o": [
     "心室性心律不整的診斷是通過在心電圖上記錄心律不整，或通過植入的心律設備（如：心律調節器或植入性心內去顫器﹝Implanted Cardioversion Defibrillator, ICD﹞）或在電生理檢查過程中引發的心律不整來確定的",
-    "如果可能，面對心臟猝死的病患應獲取心律不整的十二導程心電圖，並研究潛在起源部位和潛在可能心臟 病",
+    "如果可能，面對心臟猝死的病患應獲取心律不整的十二導程心電圖，並研究潛在起源部位和潛在可能心臟病",
     "猝死的發生多見於心肌缺氧性心室顫動（ventricular fibrillation）。當有植入性心內去顫器（Implanted Cardioversion Defibrillator, ICD）啟動而迅速終止心室心律不整時，代表病患在往後的死亡率與心衰竭的風險均大幅減少",
     "對於心室性心律不整的病患，其初始治療以穩定病患的血流動力學為處理目標"
    ],
@@ -250,7 +250,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
     "制酸劑（antacid）透過酸鹼中和之方法提高胃部酸鹼值",
     "第二型組織胺受體阻斷劑（H₂ receptor antagonist）透過抑制胃部chief cell上之histamine receptor達到阻斷胃酸之功能",
     "氫離子幫浦抑制劑（proton pump inhibitor）以共價鍵結方式不可逆的結合於受體H⁺/K⁺-ATPase上",
-    "病人由於胃食道逆流使用氫離子幫浦抑制劑（proton pump inhibitor）停藥後可能產生反彈性胃酸過度分 泌"
+    "病人由於胃食道逆流使用氫離子幫浦抑制劑（proton pump inhibitor）停藥後可能產生反彈性胃酸過度分泌"
    ],
    "a": 1,
    "exp": "✅ (B) 第二型組織胺受體阻斷劑透過抑制胃部主細胞上的組織胺受體阻斷胃酸（錯誤）：分泌胃酸的是「壁細胞」，第二型組織胺受體也位於壁細胞上；主細胞分泌的是胃蛋白酶原。\n❌ (A) 制酸劑以酸鹼中和提高胃部酸鹼值：正確。\n❌ (C) 氫離子幫浦抑制劑以共價鍵不可逆結合氫鉀腺苷三磷酸酶：正確，因此作用時間遠長於血中半衰期。\n❌ (D) 停藥後可能產生反彈性胃酸過度分泌：正確，長期抑酸使胃泌素上升與壁細胞增生所致。\n📚 出處：Katzung《Basic & Clinical Pharmacology》第 15 版，抗潰瘍藥物章。"
@@ -259,7 +259,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "病房中的一位56歲女性病人突然開始解大量黑便及頭暈，您是值班醫師前去處理病情。下列急性上消化道出 血之處理方式，何者最不恰當？",
+   "q": "病房中的一位56歲女性病人突然開始解大量黑便及頭暈，您是值班醫師前去處理病情。下列急性上消化道出血之處理方式，何者最不恰當？",
    "o": [
     "詳細詢問病人之病史，以了解病人可能為何處出血",
     "評估病人之心跳與血壓，以得知是否為臨床上有意義的嚴重出血",
@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "一位26歲女性，有多年systemic lupus erythematosus（SLE）病史，但沒有規則追蹤。最近二週出現喘、水腫、尿量減少，體重增加近5公斤。安排住院後入院時，血壓160/94 mmHg，抽血檢驗結果如下：BUN 110 mg/dL，creatinine 4.0 mg/dL，urine protein（4+）。因為腎臟功能惡化，安排病人接受腎臟切片檢查 （renal biopsy），切片下呈現狼瘡性腎炎（lupus nephritis），下列何者病理變化最不可能出現在該切片中？",
+   "q": "一位26歲女性，有多年systemic lupus erythematosus（SLE）病史，但沒有規則追蹤。最近二週出現喘、水腫、尿量減少，體重增加近5公斤。安排住院後入院時，血壓160/94 mmHg，抽血檢驗結果如下：BUN 110 mg/dL，creatinine 4.0 mg/dL，urine protein（4+）。因為腎臟功能惡化，安排病人接受腎臟切片檢查（renal biopsy），切片下呈現狼瘡性腎炎（lupus nephritis），下列何者病理變化最不可能出現在該切片中？",
    "o": [
     "diffuse proliferative nephritis with diffuse subendothelial deposit",
     "focal segmental glomerulosclerosis",
@@ -598,7 +598,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "q": "下列何者不是一般急性出血後貧血（acute post hemorrhagic anemia）的特徵？",
    "o": [
     "初期病人可能有休克但只有輕度的貧血",
-    "在出血過多導致休克經由optimal fluid resuscitation矯正後，血液相會有血球濃缩 （hemoconcentration）",
+    "在出血過多導致休克經由optimal fluid resuscitation矯正後，血液相會有血球濃缩（hemoconcentration）",
     "周邊血reticulocyte數量上升",
     "血清中erythropoietin值上升"
    ],
@@ -736,12 +736,12 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "嗜鉻細胞瘤源自於交感或副交感神經系統，雖然比例上只占高血壓病患的0.1%，但如果沒有及時診斷，對於 心臟及腦血管病變，是個重大的威脅。下列有關嗜鉻細胞瘤的診斷及表現，何者錯誤？",
+   "q": "嗜鉻細胞瘤源自於交感或副交感神經系統，雖然比例上只占高血壓病患的0.1%，但如果沒有及時診斷，對於心臟及腦血管病變，是個重大的威脅。下列有關嗜鉻細胞瘤的診斷及表現，何者錯誤？",
    "o": [
     "嗜鉻細胞瘤可能的臨床表現包括：頭痛、焦慮及恐慌發作、多尿、姿勢性低血壓及血糖上升",
     "正確診斷嗜鉻細胞瘤應該基於：病患之生化檢查顯示兒茶酚胺（catecholamine）過量以及影像學檢查腫瘤之定位，兩者同樣重要",
     "傳統上提及嗜鉻細胞瘤的\"Rule of ten\"包括：10%為單側腎上腺腫瘤（unilateral）、10%為惡性嗜鉻細胞瘤（malignant pheochromocytoma），以及10%為腎上腺外之腫瘤（extraadrenal）",
-    "影像診斷學上，在施打顯影劑之後，電腦斷層（CT）及磁振造影（MRI）在診斷嗜鉻細胞瘤之敏感度是類似 的"
+    "影像診斷學上，在施打顯影劑之後，電腦斷層（CT）及磁振造影（MRI）在診斷嗜鉻細胞瘤之敏感度是類似的"
    ],
    "a": 2,
    "exp": "✅ (C) 十分之一法則包括 10% 為單側腎上腺腫瘤（錯誤）：法則的內容是 10% 為「雙側」、10% 惡性、10% 腎上腺外、10% 家族性、10% 發生於兒童；單側才是多數（約九成），把 10% 安在單側完全顛倒。\n❌ (A) 臨床表現包括頭痛、焦慮恐慌、多尿、姿勢性低血壓與血糖上升：正確，兒茶酚胺過量會造成血管收縮後容積不足與胰島素分泌受抑。\n❌ (B) 診斷應同時基於生化證據與影像定位：正確，須先生化確診再定位，避免把無功能腺瘤誤判。\n❌ (D) 顯影後電腦斷層與磁振造影敏感度相近：正確，兩者皆可達九成以上。\n📚 出處：內分泌學會（Endocrine Society）《Pheochromocytoma and Paraganglioma: Clinical Practice Guideline》。"
@@ -990,7 +990,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "type": "single",
    "q": "一位身體質量指數達到33.2 kg/m²的35歲已婚女性，由先生陪同來到體重管理門診諮詢，下列敘述何者最正確？",
    "o": [
-    "此個案目前對於改變體重應該已經進入跨理論模式（transtheoretical model）之認知期 （contemplation）",
+    "此個案目前對於改變體重應該已經進入跨理論模式（transtheoretical model）之認知期（contemplation）",
     "此個案應可開始給予認知行為治療（cognitive behavior therapy）並配合飲食與運動的介入",
     "此個案符合衛生福利部規範得以使用減重藥物治療",
     "跨理論模式運用在體重管理已證實具有長期的效果"

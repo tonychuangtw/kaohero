@@ -37,7 +37,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "o": [
     "卡介苗是以牛的分支桿菌（Mycobacterium bovis）製成之活性疫苗",
     "目前我國政策建議出生滿 5～8 個月接受預防接種，但長住高發生率地區或即將前往結核病高盛行國家，可考慮提早接種",
-    "接種卡介苗主要是避免結核性腦膜炎或瀰漫性感染（disseminated and meningeal tuberculosis）等併發 症",
+    "接種卡介苗主要是避免結核性腦膜炎或瀰漫性感染（disseminated and meningeal tuberculosis）等併發症",
     "卡介苗接種後，約 4～6 個月皮膚結核菌素測試（tuberculin skin test），才會轉為陽性"
    ],
    "a": 3,
@@ -188,7 +188,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "3 個月大的足月產男嬰，每天排便一次。今天因反覆嘔吐與腹脹，嘔吐物呈綠色，而至急診室求診。抽血檢 驗結果 pH=7.15，PaCO2=28 mmHg，HCO3⁻=16.5 mmol/L，BE=-8.5 mmol/L，[Na⁺]=114 mEq/L，[K⁺]=5.1 mEq/L，[Cl⁻]=68 mmol/L，BUN/creatinine=52/1.5 mg/dL；最有可能的診斷為何？",
+   "q": "3 個月大的足月產男嬰，每天排便一次。今天因反覆嘔吐與腹脹，嘔吐物呈綠色，而至急診室求診。抽血檢驗結果 pH=7.15，PaCO2=28 mmHg，HCO3⁻=16.5 mmol/L，BE=-8.5 mmol/L，[Na⁺]=114 mEq/L，[K⁺]=5.1 mEq/L，[Cl⁻]=68 mmol/L，BUN/creatinine=52/1.5 mg/dL；最有可能的診斷為何？",
    "o": [
     "腸道旋轉不良（malrotation）併中腸扭結（midgut volvulus）",
     "肥厚性幽門狹窄（hypertrophic pyloric stenosis）",
@@ -247,7 +247,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "q": "關於夜尿（nocturnal enuresis），下列敘述何者最不適當？",
    "o": [
     "依照臨床上的定義，「夜尿」是指大於 5 歲的小孩在睡眠期間膀胱發生不自主排尿",
-    "口服或鼻噴（nasal spray）抗利尿激素（ADH）的類似物如 desmopressin acetate，是夜尿的首選治療方 式",
+    "口服或鼻噴（nasal spray）抗利尿激素（ADH）的類似物如 desmopressin acetate，是夜尿的首選治療方式",
     "兒童夜尿宜詳細病史詢問、理學檢查與實驗學檢查來排除器質性的疾病如糖尿病、尿崩症、慢性腎臟病",
     "導致孩童夜尿的原因很多，包括生理、心理或遺傳等因素"
    ],
@@ -487,7 +487,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
     "建議施打 IL-17A 抑制劑，可同時治療皮膚和關節炎症狀",
     "照光治療建議使用在病灶體表面積小於 10%的患者，所以不是治療選擇",
     "患者有懷孕計畫，口服藥物包括 acitretin、methotrexate 都有致畸胎性（teratogenic），需要避免使用",
-    "相較於 IL-17A 抑制劑，IL-23 抑制劑較不會產生發炎性腸道疾病（inflammatory bowel disease）的副作 用"
+    "相較於 IL-17A 抑制劑，IL-23 抑制劑較不會產生發炎性腸道疾病（inflammatory bowel disease）的副作用"
    ],
    "a": 1,
    "exp": "✅ (B) 照光治療建議用於病灶小於 10% 的患者，所以不是治療選擇（此敘述錯誤）：窄波紫外線 B 照光治療正是「中重度」乾癬（體表面積 10% 以上）的傳統選項之一；體表面積小於 10% 的輕度乾癬反而以外用藥為主。\n❌ (A) IL-17A 抑制劑可同時治療皮膚與關節症狀：正確，對乾癬性關節炎亦有適應症。\n❌ (C) acitretin 與 methotrexate 都有致畸胎性，有懷孕計畫者須避免：正確，acitretin 停藥後更須避孕三年。\n❌ (D) IL-23 抑制劑較不會誘發發炎性腸道疾病：正確，IL-17 抑制劑可能使發炎性腸道疾病惡化或新發，是選藥時的重要考量。\n📚 出處：AAD/NPF《Guidelines of Care for the Management of Psoriasis》；Fitzpatrick《Dermatology in General Medicine》第 9 版。"
@@ -1092,7 +1092,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "q": "針對急性腦中風病人之緊急處置，下列敘述何者錯誤？",
    "o": [
     "疑似中風個案在急診應儘速完成國家衛生院腦中風量表（National Institutes of Health Stroke Scale, NIHSS）的評估，以便早期決定施予血栓溶解劑治療",
-    "缺血性中風病人，在使用高血壓藥物治療後，病人的血壓維持在 190/116 mmHg 時，可以使用血栓溶解劑治 療",
+    "缺血性中風病人，在使用高血壓藥物治療後，病人的血壓維持在 190/116 mmHg 時，可以使用血栓溶解劑治療",
     "NIHSS 評估量表，分數愈高，神經症狀愈嚴重",
     "治療蜘蛛膜下腔出血時，使用 nimodipine 具有保護腦部的作用"
    ],

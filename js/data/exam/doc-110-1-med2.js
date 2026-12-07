@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "有一病人因久咳且痰中帶有血絲而就診，經醫師採集其痰液進行細菌培養檢測後，發現結核分枝桿菌 ） （Mycobacterium tuberculosis 。有關此病菌特性的敘述，下列何者錯誤？",
+   "q": "有一病人因久咳且痰中帶有血絲而就診，經醫師採集其痰液進行細菌培養檢測後，發現結核分枝桿菌 ）（Mycobacterium tuberculosis 。有關此病菌特性的敘述，下列何者錯誤？",
    "o": [
     "該菌為抗酸性染色（acid-fast stain）陽性",
     "該菌染色體DNA之G+C含量較大腸桿菌（Escherichia coli）為高",
@@ -231,7 +231,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "type": "single",
    "q": "真菌菌絲（hyphae）之兩種基本形態為何？",
    "o": [
-    "隔菌絲（septate hyphae） 和多核體菌絲（coenocytic hyphae）",
+    "隔菌絲（septate hyphae）和多核體菌絲（coenocytic hyphae）",
     "隔菌絲和發芽管（germ tube）",
     "假菌絲（pseudohyphae）和多核體菌絲",
     "假菌絲和鎖狀連接菌絲（clamp connection hyphae）"
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列何種補體調控蛋白（complement-regulatory proteins）是直接干擾C9的聚合化以抑制膜攻擊複合物 （membrane attack complex, MAC）的形成？",
+   "q": "下列何種補體調控蛋白（complement-regulatory proteins）是直接干擾C9的聚合化以抑制膜攻擊複合物（membrane attack complex, MAC）的形成？",
    "o": [
     "CD59",
     "membrane cofactor of proteolysis（MCP, CD46）",
@@ -1211,7 +1211,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "type": "single",
    "q": "關於鼻咽上皮細胞癌的敘述，下列何者正確？",
    "o": [
-    "世界衛生組織依其組織形態，主要分為角化型鱗狀上皮細胞癌、非角化型上皮細胞癌、分化不良型腺癌三 種",
+    "世界衛生組織依其組織形態，主要分為角化型鱗狀上皮細胞癌、非角化型上皮細胞癌、分化不良型腺癌三種",
     "利用EBER-1原位雜交法，偵測病理切片中腫瘤細胞核內含有Epstein-Barr病毒的DNA，是目前主要用來病理診斷鼻咽上皮細胞癌的主要工具之一",
     "一般認為病人預後與組織形態型別無關",
     "角化型鱗狀上皮細胞癌對放射治療的反應較非角化型的腫瘤差"
@@ -1335,7 +1335,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 95,
    "pt": 1,
    "type": "single",
-   "q": "下列有關卵巢性索間質瘤（sex cord stromal tumor）的敘述， 何者較不正確？",
+   "q": "下列有關卵巢性索間質瘤（sex cord stromal tumor）的敘述，何者較不正確？",
    "o": [
     "成人型顆粒細胞瘤（adult granulosa cell tumor）的臨床表現為良性腫瘤",
     "成人型顆粒細胞瘤（adult granulosa cell tumor）可能會分泌動情激素（estrogen），而與增生性乳房疾病（proliferative breast disease）、子宮內膜增生（endometrial hyperplasia）等相關",
@@ -1349,7 +1349,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 96,
    "pt": 1,
    "type": "single",
-   "q": "下列有關睪丸（testis）與附睪（epididymis）發炎的敘述， 何者較不正確？",
+   "q": "下列有關睪丸（testis）與附睪（epididymis）發炎的敘述，何者較不正確？",
    "o": [
     "附睪（epididymis）發炎比睪丸（testis）發炎更常見",
     "因結核病（tuberculosis）引起的發炎，最先起於睪丸",

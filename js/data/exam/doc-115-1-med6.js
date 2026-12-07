@@ -51,7 +51,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med6'] = {
    "o": [
     "設立 radial artery catheter 之前，先做 Allen test 已被證實可以減少導管置入之相關後遺症",
     "在股動脈導管測得的 pulse pressure，基於波型反射原理，可以預測比在主動脈測得的 pulse pressure 數值為低",
-    "中央靜脈壓（central venous pressure）為最準確的循環血量測量，在重大手術監測與處置中扮演重要角 色",
+    "中央靜脈壓（central venous pressure）為最準確的循環血量測量，在重大手術監測與處置中扮演重要角色",
     "潮氣末二氧化碳（end-tidal CO2）可以被轉換利用來監測心輸出量（cardiac output）的變化"
    ],
    "a": 3,
@@ -431,7 +431,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med6'] = {
     "常見的臨床症狀為下腹痛",
     "常發生於正常足月懷孕之後",
     "常經由淋巴轉移",
-    "根據 International Federation of Gynecology and Obstetrics（FIGO 2009）分期，轉移到肝臟為第三 期"
+    "根據 International Federation of Gynecology and Obstetrics（FIGO 2009）分期，轉移到肝臟為第三期"
    ],
    "a": 1,
    "exp": "✅ (B) 常發生於正常足月懷孕之後（此為本題官方所採答案）：絨毛膜癌可繼發於任何一種妊娠——葡萄胎（約 50%）、流產、子宮外孕與正常足月妊娠（約 25%）；其中「足月妊娠後發生者」因臨床不易警覺、診斷延遲，往往就診時已廣泛轉移，是臨床上特別強調的族群。\n❌ (A) 常見臨床症狀為下腹痛：最常見的是「異常子宮出血」與轉移症狀（咳血、神經症狀），而非腹痛。\n❌ (C) 常經由淋巴轉移：絨毛膜癌具高度血管侵襲性，以「血行」轉移為主（肺最常見，其次為陰道、腦、肝）。\n❌ (D) 轉移到肝臟為第三期：FIGO 分期中第三期是轉移到「肺」；轉移至肝、腦與腸胃道等其他部位屬第四期。\n📚 出處：FIGO《Staging for Gestational Trophoblastic Neoplasia》；Williams《Obstetrics》第 26 版妊娠滋養細胞疾病章。"

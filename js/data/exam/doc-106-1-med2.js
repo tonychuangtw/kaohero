@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "陳先生到印度鄉野自助旅行數月，回來後出現腹瀉、發燒、貧血等症狀，之後並出現肝脾腫大 （hepatosplenomegaly）現象，骨髓穿刺在其巨噬細胞中發現無鞭毛體（amastigotes），血液及糞便檢查沒有其他發現，他最可能感染的寄生蟲病是：",
+   "q": "陳先生到印度鄉野自助旅行數月，回來後出現腹瀉、發燒、貧血等症狀，之後並出現肝脾腫大（hepatosplenomegaly）現象，骨髓穿刺在其巨噬細胞中發現無鞭毛體（amastigotes），血液及糞便檢查沒有其他發現，他最可能感染的寄生蟲病是：",
    "o": [
     "黑水熱（blackwater fever）",
     "黑熱病（black fever）",
@@ -484,7 +484,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med2'] = {
    "q": "下列有關痢疾阿米巴（Entamoeba histolytica）的敘述中，何者正確？",
    "o": [
     "阿米巴肝膿瘍（amebic liver abscess）常發生在左葉肝臟",
-    "在膿瘍的中央採檢體，檢出其滋養體 （trophozoites）的機會比較大",
+    "在膿瘍的中央採檢體，檢出其滋養體（trophozoites）的機會比較大",
     "阿米巴肝膿瘍（amebic liver abscess）的第一線用藥為mebendazole",
     "阿米巴腫（ameboma）常易被誤診為惡性腫瘤"
    ],
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med2'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "在一個以預防吸菸為主題的健康教育活動中，老師運用價值澄清、影片欣賞、角色扮演等不同的教學方法幫助學生熟習「拒絕的技巧」，日後學生遇到類似如別人勸酒或邀約吸毒的情境時，可以運用學會的拒絕技 巧，是應用下列何種行為改變的技術？",
+   "q": "在一個以預防吸菸為主題的健康教育活動中，老師運用價值澄清、影片欣賞、角色扮演等不同的教學方法幫助學生熟習「拒絕的技巧」，日後學生遇到類似如別人勸酒或邀約吸毒的情境時，可以運用學會的拒絕技巧，是應用下列何種行為改變的技術？",
    "o": [
     "互相抵制原理",
     "逐減敏感原理",
@@ -708,7 +708,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med2'] = {
    "q": "有關成本效用分析（cost-utility analysis），下列敘述何者較不正確？",
    "o": [
     "常以健康人年（quality-adjusted life year，簡寫為QALY）來測量病人治療的結果",
-    "屬於成本效益分析法（cost-effectiveness analysis） 的一種特殊類型",
+    "屬於成本效益分析法（cost-effectiveness analysis）的一種特殊類型",
     "以金錢價值衡量醫療之產出",
     "醫學及公共衛生用來評估治療成效的方法之一"
    ],
@@ -1027,7 +1027,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med2'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個抗憂鬱藥物抑制serotonin和norepinephrine的再回收，較沒有抗膽鹼（anticholinergic） 以及α腎上腺素阻斷（α-adrenergic blocking）的副作用？",
+   "q": "下列那一個抗憂鬱藥物抑制serotonin和norepinephrine的再回收，較沒有抗膽鹼（anticholinergic）以及α腎上腺素阻斷（α-adrenergic blocking）的副作用？",
    "o": [
     "amitriptyline",
     "venlafaxine",

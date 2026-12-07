@@ -91,8 +91,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "type": "single",
    "q": "下列那一種微生物主要在人類細胞內繁殖，且可引起透過性行為傳染的疾病？",
    "o": [
-    "傷寒桿菌 （Salmonella Typhi）",
-    "杜克氏嗜血桿菌 （Haemophilus ducreyi）",
+    "傷寒桿菌（Salmonella Typhi）",
+    "杜克氏嗜血桿菌（Haemophilus ducreyi）",
     "普氏立克次體（Rickettsia prowazekii）",
     "砂眼披衣菌（Chlamydia trachomatis）"
    ],
@@ -176,7 +176,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "q": "在器官移植之後，下列那一種病毒最可能造成器官移植感染，且對於抗病毒藥物很容易產生抗藥性？",
    "o": [
     "腺病毒（Adenovirus）",
-    "人類巨細胞病毒 （Cytomegalovirus）",
+    "人類巨細胞病毒（Cytomegalovirus）",
     "B型肝炎病毒（Hepatitis B virus）",
     "冠狀病毒SARS CoV"
    ],
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "巴西副球黴菌（Paracoccidioides brasiliensis） 酵母細胞之細胞壁中，下列那一種組成的含量和致病力最有關？",
+   "q": "巴西副球黴菌（Paracoccidioides brasiliensis）酵母細胞之細胞壁中，下列那一種組成的含量和致病力最有關？",
    "o": [
     "1,3-α-葡聚醣（1,3-α-glucan）",
     "1,3-β-葡聚醣（1,3-β-glucan）",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "蘇先生因個人養身因素而食用醃漬蝸牛及生蝸牛多年，日前急診就醫因疑似腦炎或腦膜腦炎而住院，經脊髓穿刺發現腦脊髓液（CSF）內有高數量白血球（1500/µL），並伴隨有嗜酸性白血球增多症 （eosinophilia）。依據上述結果，蘇先生最可能感染下列何種寄生蟲？",
+   "q": "蘇先生因個人養身因素而食用醃漬蝸牛及生蝸牛多年，日前急診就醫因疑似腦炎或腦膜腦炎而住院，經脊髓穿刺發現腦脊髓液（CSF）內有高數量白血球（1500/µL），並伴隨有嗜酸性白血球增多症（eosinophilia）。依據上述結果，蘇先生最可能感染下列何種寄生蟲？",
    "o": [
     "旋毛蟲（Trichinella spiralis）",
     "廣節裂頭絛蟲（Diphyllobothrium latum）",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "一位 60歲的婦人患有第一型糖尿病已逾40年，餐後常有嚴重的胃部脹氣，經診斷後確認為糖尿病併發的胃癱軟無力 （gastroparesis）。下列何者為可用來治療此症狀的prokinetic藥物？",
+   "q": "一位 60歲的婦人患有第一型糖尿病已逾40年，餐後常有嚴重的胃部脹氣，經診斷後確認為糖尿病併發的胃癱軟無力（gastroparesis）。下列何者為可用來治療此症狀的prokinetic藥物？",
    "o": [
     "alosetron",
     "metoclopramide",

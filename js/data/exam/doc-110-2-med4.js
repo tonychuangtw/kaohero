@@ -194,7 +194,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med4'] = {
     "急性白血病（Acute leukemia）",
     "原發性血小板低下（Idiopathic thrombocytopenia）",
     "溶血性尿毒症候群（Hemolytic uremic syndrome）",
-    "伊凡斯症候群 （Evans syndrome）"
+    "伊凡斯症候群（Evans syndrome）"
    ],
    "a": 2,
    "exp": "✅ (C) 溶血性尿毒症候群：微血管病性溶血性貧血（抹片可見裂片紅血球）、血小板低下與急性腎衰竭三聯症，是兒童急性腎衰竭最典型的原因（多繼發於產志賀毒素大腸桿菌腸炎，也可由肺炎鏈球菌引起）。\n❌ (A) 急性白血病：應見芽細胞而非裂片紅血球，且不會有這麼急的腎衰竭。\n❌ (B) 原發性血小板低下：只有血小板低，血紅素與腎功能正常。\n❌ (D) 伊凡斯症候群：是自體免疫溶血加血小板低下，抹片會見球形紅血球而非裂片，庫姆氏試驗陽性。\n📚 出處：Nelson《Textbook of Pediatrics》第 22 版，溶血性尿毒症候群章。"
@@ -220,7 +220,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med4'] = {
    "q": "下列何種引起兒童急性腎衰竭之疾病，其尿鈉（Urine sodium）濃度的高低與其他三者不同？",
    "o": [
     "急性腸胃炎引起脫水（Dehydration）",
-    "急性腎絲球發炎 （Acute glomerulonephritis）",
+    "急性腎絲球發炎（Acute glomerulonephritis）",
     "藥物引起急性腎小管壞死（Acute tubular necrosis）",
     "泌尿道阻塞（Urinary tract obstruction）"
    ],
@@ -385,12 +385,12 @@ window.APP_EXAM_PAPERS['doc-110-2-med4'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "2 歲孩童出現眼陣攣—肌陣攣—共濟失調症候群 （Opsoclonus-myoclonus-ataxia syndrome)，腹部電腦斷層檢查發現腫瘤，最有可能為下列何種腫瘤？",
+   "q": "2 歲孩童出現眼陣攣—肌陣攣—共濟失調症候群（Opsoclonus-myoclonus-ataxia syndrome)，腹部電腦斷層檢查發現腫瘤，最有可能為下列何種腫瘤？",
    "o": [
-    "威爾姆氏腫瘤 （Wilms tumor）",
+    "威爾姆氏腫瘤（Wilms tumor）",
     "神經母細胞瘤（Neuroblastoma）",
     "生殖細胞瘤（Germ cell tumor）",
-    "橫紋肌肉瘤 （Rhadomyosarcoma）"
+    "橫紋肌肉瘤（Rhadomyosarcoma）"
    ],
    "a": 1,
    "exp": "✅ (B) 神經母細胞瘤：眼陣攣–肌陣攣–共濟失調（跳舞眼跳舞腳）是它最著名的癌症伴生神經症候群，約有半數這樣表現的孩子找得到潛在的神經母細胞瘤，因此必須做腹部影像。\n❌ (A) 威爾姆氏腫瘤：以無痛性腹部腫塊表現，不伴此症候群。\n❌ (C) 生殖細胞瘤：不會造成此神經症候群。\n❌ (D) 橫紋肌肉瘤：以局部腫塊與壓迫症狀為主。\n📚 出處：Nelson《Textbook of Pediatrics》第 22 版，神經母細胞瘤章。"
@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med4'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "35 歲男性，腋下出現如圖所示的搔癢皮疹，使用外用抗黴菌藥物治療三週仍沒有進步。經醫師執行 KOH 皮屑染色為陰性，使用伍氏燈 （Wood's lamp） 照射呈現珊瑚紅螢光反應。下列敘述何者正確？",
+   "q": "35 歲男性，腋下出現如圖所示的搔癢皮疹，使用外用抗黴菌藥物治療三週仍沒有進步。經醫師執行 KOH 皮屑染色為陰性，使用伍氏燈（Wood's lamp）照射呈現珊瑚紅螢光反應。下列敘述何者正確？",
    "o": [
     "伍氏燈呈現的螢光反應是因為 coproporphyrin III 所導致",
     "正確診斷為對磨疹（intertrigo）",
@@ -603,7 +603,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med4'] = {
     "Pemphigoid 好發於 30-50 歲患者，或是患有腦中風或中樞神經病變之患者",
     "重症肌無力（myathenia gravis）或是胸腺瘤（thymoma）可能發生在半數 pemphigoid 病患身上，而且這些疾病與 pemphigoid 兩者病程進展有高度相關性",
     "pemphigoid 致病機轉為 desmoglein 3 抗原與自體抗體結合後，導致表皮細胞解離",
-    "bullous pemphigoid 無法藉由皮膚切片 H&E 染色與後天水疱性表皮鬆解症（epidermolysis bullosa acquisita）做區 分"
+    "bullous pemphigoid 無法藉由皮膚切片 H&E 染色與後天水疱性表皮鬆解症（epidermolysis bullosa acquisita）做區分"
    ],
    "a": 3,
    "exp": "✅ (D) 正確：兩者的水疱都位在「表皮下」，蘇木紫伊紅染色的形態極為相似，必須靠鹽裂皮膚的免疫螢光或抗原鑑定（第 XVII 型膠原對第 VII 型膠原）才分得出來。\n❌ (A) 類天疱瘡好發於「七十歲以上」的老年人（神經退化性疾病確實是危險因子，但年齡層寫錯）。\n❌ (B) 重症肌無力與胸腺瘤合併的是「天疱瘡」（尤其副腫瘤型），且比例遠不到半數。\n❌ (C) 胞橋小體黏附蛋白 3 是「尋常性天疱瘡」的抗原；類天疱瘡的抗原是半胞橋小體的 BP180 與 BP230。\n📚 出處：Fitzpatrick《Dermatology in General Medicine》第 9 版，表皮下水疱病章。"
@@ -616,7 +616,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med4'] = {
    "o": [
     "父或母有白斑，其兒女也有白斑的機率大於 70%",
     "波長 308nm 的紫外光照射治療，可促使黑色素細胞再生",
-    "臉上有白斑， 因為陽光中的紫外線對白斑有療效，因此不需要防曬",
+    "臉上有白斑，因為陽光中的紫外線對白斑有療效，因此不需要防曬",
     "白斑常常合併自體免疫疾病，口服類固醇是第一線治療且須長期使用"
    ],
    "a": 1,
@@ -671,7 +671,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med4'] = {
    "q": "15 歲女孩，無過去病史，兩年前開始清晨剛睡醒時，偶有全身性僵直陣攣發作（generalized tonic-clonic seizure）及雙手短暫抽動，刷牙時曾因雙手突然抽動而將漱口杯甩掉，也曾在白天時被見到有短暫發呆的情形。下列敘述何者錯誤？",
    "o": [
     "家族成員中亦可能見到類似之癲癇病人",
-    "每秒 4 到 6 次的棘波-慢波（4- to 6-Hz spike waves ）及多重棘波（polyspikes）為其特徵性之腦電圖（EEG）表 現",
+    "每秒 4 到 6 次的棘波-慢波（4- to 6-Hz spike waves ）及多重棘波（polyspikes）為其特徵性之腦電圖（EEG）表現",
     "最可能的診斷為青少年肌抽躍癲癇（juvenile myoclonic epilepsy）",
     "屬於頑固性的次發性全面性癲癇（secondary generalized epilepsy）之一"
    ],
@@ -882,7 +882,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med4'] = {
    "o": [
     "老年人產生譫妄時若不及時診斷並治療，其致死率高",
     "低劑量抗精神病藥物 haloperidol 常用於短期控制譫妄病人的嚴重精神症狀",
-    "在一般臨床情境中，治療譫妄病人失眠症狀的苯二氮平類（benzodiazepine）藥物選擇，宜優先使用長效型藥 物",
+    "在一般臨床情境中，治療譫妄病人失眠症狀的苯二氮平類（benzodiazepine）藥物選擇，宜優先使用長效型藥物",
     "譫妄之首要治療目標是治療造成其譫妄症狀之潛在病因"
    ],
    "a": 2,
@@ -968,7 +968,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med4'] = {
    "o": [
     "酒精中毒會影響情緒行為或動作，並不會有死亡風險",
     "血中酒精濃度愈高，平衡受損（incoordination）、情緒不穩，甚而認知缺損的情況愈更明顯",
-    "若在高濃度時（如 150 mg/dL 或是 0.15%以上），仍無動作或情緒不穩問題，則可能表示對酒精已出現耐受 性",
+    "若在高濃度時（如 150 mg/dL 或是 0.15%以上），仍無動作或情緒不穩問題，則可能表示對酒精已出現耐受性",
     "血中酒精濃度大於 30 mg/dL（或是 0.03%），大約是吐氣酒精濃度 0.15 mg/L，即可能減慢動作與思考反應，依「道路交通安全規則」規定，不得駕車"
    ],
    "a": 0,
