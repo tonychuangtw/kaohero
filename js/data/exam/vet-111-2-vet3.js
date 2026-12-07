@@ -236,7 +236,8 @@ window.APP_EXAM_PAPERS['vet-111-2-vet3'] = {
     "Howell-Jolly body，紅血球中細胞核的殘留物"
    ],
    "a": 3,
-   "fig": "img/q/111100_314_33_16.webp"
+   "fig": "img/q/111100_314_33_16.webp",
+   "exp": "✅ (D) 箭頭指向紅血球內單顆、深紫色的小圓點，為 Howell-Jolly body，由紅血球成熟時殘留的核染色質形成。\n❌ (A) 氧化變性的血紅素會沉澱形成 Heinz body，常附著於紅血球膜內側，與圖中的深紫色核殘片不符。\n❌ (B) 核殘片的名稱是 Howell-Jolly body。Heinz body 的成分是變性血紅素。\n❌ (C) 名稱正確，但成因錯誤。Howell-Jolly body 源自細胞核，血紅素氧化變性形成的是 Heinz body。\n📚 出處：獸醫血液學「紅血球形態學：Howell-Jolly body 與 Heinz body 的鑑別」。"
   },
   {
    "n": 17,
