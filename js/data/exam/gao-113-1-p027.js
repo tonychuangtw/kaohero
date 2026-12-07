@@ -224,7 +224,8 @@ window.APP_EXAM_PAPERS['gao-113-1-p027'] = {
    ],
    "a": 1,
    "fig": "img/q/113080_455_2707_15.webp",
-   "needfig": true
+   "needfig": true,
+   "exp": "✅ (B) 選項為 (A'＋B')'。依笛摩根定律，(A'＋B')'＝(A')'·(B')'＝AB，正是 AND 閘的輸出：只有 A、B 都為 1 時 F 才為 1。\n❌ (A) A'B' 等於 (A＋B)'，是 NOR 閘；A＝B＝1 時輸出 0，與 AND 不符。\n❌ (C) (A＋B)' 是先 OR 再反相，即 NOR 閘，只有 A＝B＝0 時輸出 1。\n❌ (D) (AB)' 是 AND 的反相，即 NAND 閘，輸出恰與 AND 相反。\n📚 出處：數位邏輯—布林代數與笛摩根定律（De Morgan's laws）。"
   },
   {
    "n": 16,

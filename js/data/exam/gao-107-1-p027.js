@@ -222,7 +222,8 @@ window.APP_EXAM_PAPERS['gao-107-1-p027'] = {
     "sum = ab + a’b’；carry = ab",
     "sum = ab + a’b’；carry = a’b’"
    ],
-   "a": 0
+   "a": 0,
+   "exp": "✅ (A) 半加法器的真值表：0＋0 得 sum 0、carry 0；0＋1 與 1＋0 得 sum 1、carry 0；1＋1 得 sum 0、carry 1。故 sum 在兩輸入不同時為 1，即 ab'＋a'b（XOR）；carry 只在兩者皆為 1 時為 1，即 ab（AND）。\n❌ (B) sum 正確，但 carry＝a'b' 會在 a＝b＝0 時產生進位，錯誤。\n❌ (C) carry 正確，但 sum＝ab＋a'b' 是 XNOR，兩輸入相同時才為 1，恰與正確結果相反。\n❌ (D) sum 誤用 XNOR，carry 誤用 a'b'（NOR），兩者都錯。\n📚 出處：數位邏輯—組合邏輯電路：半加法器的真值表與布林函數。"
   },
   {
    "n": 16,

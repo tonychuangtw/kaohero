@@ -30684,7 +30684,7 @@ window.APP_EXAMS = [
   "subjName": "經濟學",
   "label": "113 年　高考三級　經濟學",
   "n": 25,
-  "exp": 23,
+  "exp": 24,
   "mins": 75
  },
  {
@@ -31146,7 +31146,7 @@ window.APP_EXAMS = [
   "subjName": "計算機概要（資訊處理組）",
   "label": "113 年　普通考試　計算機概要（資訊處理組）",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -31286,7 +31286,7 @@ window.APP_EXAMS = [
   "subjName": "經濟學",
   "label": "112 年　高考三級　經濟學",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -31454,7 +31454,7 @@ window.APP_EXAMS = [
   "subjName": "經濟學概論與財政學概論",
   "label": "112 年　高考三級　經濟學概論與財政學概論",
   "n": 20,
-  "exp": 19,
+  "exp": 20,
   "mins": 60
  },
  {
@@ -31468,7 +31468,7 @@ window.APP_EXAMS = [
   "subjName": "工程數學",
   "label": "112 年　高考三級　工程數學",
   "n": 20,
-  "exp": 15,
+  "exp": 20,
   "mins": 60
  },
  {
@@ -32504,7 +32504,7 @@ window.APP_EXAMS = [
   "subjName": "計算機概要（資訊處理組）",
   "label": "111 年　普通考試　計算機概要（資訊處理組）",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -32532,7 +32532,7 @@ window.APP_EXAMS = [
   "subjName": "法學知識與英文",
   "label": "110 年　高考三級　法學知識與英文",
   "n": 50,
-  "exp": 46,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -32560,7 +32560,7 @@ window.APP_EXAMS = [
   "subjName": "法學知識與英文",
   "label": "110 年　普通考試　法學知識與英文",
   "n": 50,
-  "exp": 48,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -32658,7 +32658,7 @@ window.APP_EXAMS = [
   "subjName": "租稅各論",
   "label": "110 年　高考三級　租稅各論",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -33302,7 +33302,7 @@ window.APP_EXAMS = [
   "subjName": "財政學（財稅行政組）",
   "label": "109 年　高考三級　財政學（財稅行政組）",
   "n": 25,
-  "exp": 24,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -33456,7 +33456,7 @@ window.APP_EXAMS = [
   "subjName": "工程數學",
   "label": "109 年　高考三級　工程數學",
   "n": 20,
-  "exp": 19,
+  "exp": 20,
   "mins": 60
  },
  {
@@ -33666,7 +33666,7 @@ window.APP_EXAMS = [
   "subjName": "經濟學概要",
   "label": "109 年　普通考試　經濟學概要",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -34114,7 +34114,7 @@ window.APP_EXAMS = [
   "subjName": "行政學概要",
   "label": "108 年　普通考試　行政學概要",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -34394,7 +34394,7 @@ window.APP_EXAMS = [
   "subjName": "有機化學概要",
   "label": "108 年　普通考試　有機化學概要",
   "n": 25,
-  "exp": 21,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -34464,7 +34464,7 @@ window.APP_EXAMS = [
   "subjName": "法學知識與英文",
   "label": "107 年　高考三級　法學知識與英文",
   "n": 50,
-  "exp": 48,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -34492,7 +34492,7 @@ window.APP_EXAMS = [
   "subjName": "法學知識與英文",
   "label": "107 年　普通考試　法學知識與英文",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -34730,7 +34730,7 @@ window.APP_EXAMS = [
   "subjName": "工程數學",
   "label": "107 年　高考三級　工程數學",
   "n": 20,
-  "exp": 16,
+  "exp": 20,
   "mins": 60
  },
  {
@@ -34940,7 +34940,7 @@ window.APP_EXAMS = [
   "subjName": "經濟學概要",
   "label": "107 年　普通考試　經濟學概要",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -35080,7 +35080,7 @@ window.APP_EXAMS = [
   "subjName": "計算機概要（資訊處理組）",
   "label": "107 年　普通考試　計算機概要（資訊處理組）",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 60
  },
  {
