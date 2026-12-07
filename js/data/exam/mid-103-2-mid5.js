@@ -478,7 +478,8 @@ window.APP_EXAM_PAPERS['mid-103-2-mid5'] = {
     "早發性分娩",
     "產後大出血"
    ],
-   "a": 1
+   "a": 1,
+   "exp": "✅ (B) 過期妊娠指懷孕滿 42 週仍未分娩。孕期濫用安非他命等藥物會增加早產風險，過期妊娠並非典型影響。\n❌ (A) 安非他命等興奮劑會刺激交感神經，使血管收縮，增加妊娠高血壓風險。\n❌ (C) 濫用興奮劑可能引發胎盤早期剝離，使孕婦在未滿 37 週便分娩。\n❌ (D) 若發生嚴重胎盤早期剝離，可能消耗凝血因子，導致產後大量出血。\n📚 出處：[孕期甲基安非他命使用與產科併發症](https://pmc.ncbi.nlm.nih.gov/articles/PMC11344678/)"
   },
   {
    "n": 35,
@@ -1043,7 +1044,8 @@ window.APP_EXAM_PAPERS['mid-103-2-mid5'] = {
     "β－溶血性鏈球菌"
    ],
    "a": 3,
-   "fig": "img/q/103090_304_55_75.webp"
+   "fig": "img/q/103090_304_55_75.webp",
+   "exp": "✅ (D) 在已確診子宮內膜炎的產婦中，惡露量少且無臭味，是提示 A 群 β 溶血性鏈球菌感染的線索。\n❌ (A) 厭氧性鏈球菌參與的混合感染，較常出現有臭味的惡露。\n❌ (B) 大腸桿菌可造成子宮內膜炎，但少量、無臭的惡露並非其特徵。\n❌ (C) 金黃色葡萄球菌是產後乳腺炎的常見病原，題述惡露特徵較支持 A 群鏈球菌。\n📚 出處：[西澳產科感染指引〈產後子宮內膜炎〉](https://wnhs.health.wa.gov.au/~/media/HSPs/NMHS/Hospitals/WNHS/Documents/Clinical-guidelines/Obs-Gyn-Guidelines/Infection-Postnatal-Infection-Treatment.pdf#page=3)"
   },
   {
    "n": 76,
