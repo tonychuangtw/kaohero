@@ -339,7 +339,8 @@ window.APP_EXAM_PAPERS['loc-107-1-b023'] = {
     "①②③正確",
     "①③正確；②錯誤"
    ],
-   "a": 3
+   "a": 3,
+   "exp": "✅ (D) javac 把 .java 原始碼編譯成 Java bytecode（位元組碼），存成副檔名 .class 的檔案，再由 JVM 載入執行，因此能跨平台。故①③正確、②錯誤。\n❌ (A) ②錯誤，.o 是 C／C++ 等編譯器產生的目的檔副檔名；③則是正確的，bytecode 正是給 JVM 執行的。\n❌ (B) ③應為正確，.class 檔可在任何裝有 JVM 的平台上執行。\n❌ (C) ②錯誤，javac 產生的是 .class 檔，不是 .o 檔。\n📚 出處：計算機概論—程式語言章：Java 編譯流程、bytecode 與 JVM"
   },
   {
    "n": 24,

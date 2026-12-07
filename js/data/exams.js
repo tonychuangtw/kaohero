@@ -41912,7 +41912,7 @@ window.APP_EXAMS = [
   "subjName": "法學知識與英文",
   "label": "109 年　三等　法學知識與英文",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -42780,7 +42780,7 @@ window.APP_EXAMS = [
   "subjName": "法學知識與英文",
   "label": "108 年　三等　法學知識與英文",
   "n": 50,
-  "exp": 46,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -42990,7 +42990,7 @@ window.APP_EXAMS = [
   "subjName": "工程數學",
   "label": "108 年　三等　工程數學",
   "n": 20,
-  "exp": 19,
+  "exp": 20,
   "mins": 60
  },
  {
@@ -43242,7 +43242,7 @@ window.APP_EXAMS = [
   "subjName": "審計學概要",
   "label": "108 年　四等　審計學概要",
   "n": 20,
-  "exp": 19,
+  "exp": 20,
   "mins": 60
  },
  {
@@ -43326,7 +43326,7 @@ window.APP_EXAMS = [
   "subjName": "計算機概要（資訊處理組）",
   "label": "108 年　四等　計算機概要（資訊處理組）",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -43648,7 +43648,7 @@ window.APP_EXAMS = [
   "subjName": "基本電學大意",
   "label": "108 年　五等　基本電學大意",
   "n": 40,
-  "exp": 38,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -43690,7 +43690,7 @@ window.APP_EXAMS = [
   "subjName": "法學知識與英文",
   "label": "107 年　三等　法學知識與英文",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -43872,7 +43872,7 @@ window.APP_EXAMS = [
   "subjName": "會計審計法規",
   "label": "107 年　三等　會計審計法規",
   "n": 25,
-  "exp": 22,
+  "exp": 25,
   "mins": 75
  },
  {
@@ -43900,7 +43900,7 @@ window.APP_EXAMS = [
   "subjName": "工程數學",
   "label": "107 年　三等　工程數學",
   "n": 20,
-  "exp": 16,
+  "exp": 20,
   "mins": 60
  },
  {
@@ -44138,7 +44138,7 @@ window.APP_EXAMS = [
   "subjName": "經濟學概要",
   "label": "107 年　四等　經濟學概要",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -44222,7 +44222,7 @@ window.APP_EXAMS = [
   "subjName": "計算機概要（電子工程組）",
   "label": "107 年　四等　計算機概要（電子工程組）",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -44236,7 +44236,7 @@ window.APP_EXAMS = [
   "subjName": "計算機概要（資訊處理組）",
   "label": "107 年　四等　計算機概要（資訊處理組）",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -44404,7 +44404,7 @@ window.APP_EXAMS = [
   "subjName": "統計學大意",
   "label": "107 年　五等　統計學大意",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -44740,7 +44740,7 @@ window.APP_EXAMS = [
   "subjName": "經濟學概論與財政學概論",
   "label": "106 年　三等　經濟學概論與財政學概論",
   "n": 20,
-  "exp": 18,
+  "exp": 20,
   "mins": 60
  },
  {
@@ -44768,7 +44768,7 @@ window.APP_EXAMS = [
   "subjName": "法學知識與英文",
   "label": "106 年　四等　法學知識與英文",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -45230,7 +45230,7 @@ window.APP_EXAMS = [
   "subjName": "財政學大意",
   "label": "106 年　五等　財政學大意",
   "n": 50,
-  "exp": 49,
+  "exp": 50,
   "mins": 60
  },
  {
@@ -45244,7 +45244,7 @@ window.APP_EXAMS = [
   "subjName": "稅務法規大意",
   "label": "106 年　五等　稅務法規大意",
   "n": 50,
-  "exp": 46,
+  "exp": 49,
   "mins": 60
  },
  {
@@ -45370,7 +45370,7 @@ window.APP_EXAMS = [
   "subjName": "基本電學大意",
   "label": "106 年　五等　基本電學大意",
   "n": 40,
-  "exp": 39,
+  "exp": 40,
   "mins": 60
  },
  {
@@ -45384,7 +45384,7 @@ window.APP_EXAMS = [
   "subjName": "電子學大意",
   "label": "106 年　五等　電子學大意",
   "n": 40,
-  "exp": 38,
+  "exp": 40,
   "mins": 60
  },
  {
