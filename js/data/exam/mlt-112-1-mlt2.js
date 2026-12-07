@@ -831,7 +831,8 @@ window.APP_EXAM_PAPERS['mlt-112-1-mlt2'] = {
     "Type 3 VWD"
    ],
    "a": 0,
-   "fig": "img/q/112020_308_22_58.webp"
+   "fig": "img/q/112020_308_22_58.webp",
+   "exp": "✅ (A) 圖 A 顯示病人缺少高、中分子量的 VWF 多聚體，只剩低分子量條帶；圖 B 顯示即使 ristocetin 加到 2.0 mg/mL 凝集仍很差。高分子量多聚體缺乏使 VWF 與血小板結合的功能下降，符合 Type 2A VWD。\n❌ (B) Type 1 為 VWF 的量部分減少，各種大小的多聚體都還在，只是條帶普遍變淡，不會選擇性缺少大分子。\n❌ (C) Type 2B 雖也缺高分子量多聚體，但 VWF 對 GPIb 親和力增加，在低濃度 ristocetin 下反而會過度凝集，與圖 B 不符。\n❌ (D) Type 3 為 VWF 幾乎完全缺乏，電泳上應看不到任何多聚體條帶。\n📚 出處：臨床血液學．血管性血友病（von Willebrand disease）／分型與實驗室診斷"
   },
   {
    "n": 59,

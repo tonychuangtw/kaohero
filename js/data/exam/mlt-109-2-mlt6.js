@@ -1137,7 +1137,8 @@ window.APP_EXAM_PAPERS['mlt-109-2-mlt6'] = {
     "Streptococcus mitis"
    ],
    "a": 3,
-   "fig": "img/q/109100_308_44_79.webp"
+   "fig": "img/q/109100_308_44_79.webp",
+   "exp": "✅ (D) 圖中菌落周圍的紅血球完全溶解、培養基變透明，為 β 型溶血。Streptococcus mitis 屬於草綠色鏈球菌群，在 BAP 上產生 α 型（不完全、草綠色）溶血，不會產生 β 型溶血。\n❌ (A) S. pyogenes（A 群鏈球菌）產生 streptolysin O 與 S，呈典型的 β 型溶血。\n❌ (B) S. aureus 產生 α-toxin 等溶血素，多數菌株在 BAP 上可見 β 型溶血。\n❌ (C) S. dysgalactiae subsp. equisimilis 為帶有 C 或 G 群抗原的大菌落鏈球菌，呈 β 型溶血。\n📚 出處：臨床微生物學．鏈球菌屬／溶血型態與菌種鑑定"
   }
  ]
 };

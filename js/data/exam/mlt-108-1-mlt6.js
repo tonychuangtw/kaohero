@@ -268,7 +268,8 @@ window.APP_EXAM_PAPERS['mlt-108-1-mlt6'] = {
     "Streptococcus pneumoniae"
    ],
    "a": 0,
-   "fig": "img/q/108030_308_44_18.webp"
+   "fig": "img/q/108030_308_44_18.webp",
+   "exp": "✅ (A) 圖左 bile-esculin 斜面變黑為陽性，表示能在膽鹽中生長並水解 esculin；圖右 6.5% NaCl 培養液仍清澈呈紫色為陰性。兩者合併為 D 群非腸球菌的特徵，符合 Streptococcus bovis。\n❌ (B) S. pyogenes 的 bile-esculin 為陰性，斜面不會變黑。\n❌ (C) Enterococcus faecalis 的 bile-esculin 雖為陽性，但能在 6.5% NaCl 中生長，培養液應混濁或變黃。\n❌ (D) S. pneumoniae 會被膽鹽溶解，bile-esculin 為陰性，也不能在 6.5% NaCl 中生長。\n📚 出處：臨床微生物學．鏈球菌與腸球菌／bile-esculin 與 6.5% NaCl 耐受試驗"
   },
   {
    "n": 19,

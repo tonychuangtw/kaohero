@@ -70,7 +70,8 @@ window.APP_EXAM_PAPERS['mlt-110-2-mlt4'] = {
    ],
    "a": 2,
    "fig": "img/q/110100_308_66_4.webp",
-   "needfig": true
+   "needfig": true,
+   "exp": "✅ (C) 輔助性 T 細胞（CD4⁺）辨識由 MHC class II 呈獻的抗原。圖中兩條鏈大小相近，各有一個近膜的 C 區，且兩條鏈都穿過細胞膜，是 MHC class II 的 α、β 鏈構造。\n❌ (A) 圖示為兩條長柄、頂端各有一個 V 區的分子，是 CD8 輔助受體的構造，位於 T 細胞上，不負責呈獻抗原。\n❌ (B) 圖示只有一條鏈穿膜，另一個 C 區（β₂-microglobulin）未穿膜，是 MHC class I，呈獻抗原給 CD8⁺ 毒殺性 T 細胞。\n❌ (D) 圖示為 Y 字形、具兩條重鏈與兩條輕鏈的膜型免疫球蛋白，是 B 細胞的抗原受體。\n📚 出處：免疫學．主要組織相容性複合體／MHC class I 與 class II 的構造"
   },
   {
    "n": 5,

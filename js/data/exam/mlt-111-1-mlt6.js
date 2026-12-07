@@ -980,7 +980,8 @@ window.APP_EXAM_PAPERS['mlt-111-1-mlt6'] = {
    ],
    "a": 3,
    "fig": "img/q/111020_308_44_69.webp",
-   "needfig": true
+   "needfig": true,
+   "exp": "✅ (D) 圖示為細長、兩側近平行、末端鈍圓的鉛筆或雪茄狀構造，壁薄而平滑並有多個橫隔，是 Trichophyton（毛癬菌屬）大分生孢子的特徵。\n❌ (A) 圖示為兩端尖、彎曲如鐮刀或新月形的多室孢子，是 Fusarium（鐮孢菌屬）大分生孢子的形態。\n❌ (B) 圖示為紡錘形、壁厚且表面有棘狀突起、兩端尖細，是 Microsporum（小孢子菌屬，如 M. canis）的大分生孢子。\n❌ (C) 圖示為一端寬鈍、另一端漸窄的棍棒狀，壁平滑且分隔少，是 Epidermophyton floccosum（表皮癬菌）的大分生孢子。\n📚 出處：臨床黴菌學．皮癬菌（dermatophytes）／三屬大分生孢子的形態鑑別"
   },
   {
    "n": 70,
