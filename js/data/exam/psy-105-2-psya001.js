@@ -58,15 +58,13 @@ window.APP_EXAM_PAPERS['psy-105-2-psya001'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "提出自我實現（self-actualization）為個人需求最高階層的 Abraham Maslow，其對心理學本質的理論觀點和那位學者相似？ohn Watson",
+   "q": "提出自我實現（self-actualization）為個人需求最高階層的 Abraham Maslow，其對心理學本質的理論觀點和那位學者相似？",
    "o": [
-    "",
-    "",
-    "",
-    ""
+    "Sigmund Freud",
+    "John Watson",
+    "Albert Bandura",
+    "Carl Rogers"
    ],
-   "needfig": true,
-   "fig": "img/q/105090_104_0301_4.webp",
    "a": 3
   },
   {
