@@ -4,7 +4,7 @@ NEXT_ACTION: ① worker 自己跑，喚醒時看 ~/.claude/exp-worker.log 最後
 VALIDATION: node tools/exp-next.js 剩 0 卷；node test/lint.js 沒有輸出；node test/test.js 全過。
 BLOCKERS: 無。批次引擎跟線當班走，不另外設；要換由 Tony /engine。Claude 撞額度時 worker 會自己等。3 條估每小時吃週額度 5～6%，條數由 Tony 決定。
 PATHS: med5 工作目錄 ~/exam-pdfs/med5（inv-full.json 原始、inv.json 已剔除「相當高考」類科與 106111／106060；fixes.json 手修題幹；tools/figfix.py 補圖）；gen_bank.py 新 spec rad／rt／vet／mid／opt／slp／aud／dtt；消防 ~/exam-pdfs/fire；社工師 ~/exam-pdfs/sw；企劃頁 https://tony-plans.pages.dev/kaohero/daily-update ；tools/daily-release.sh、release-queue.json、release-next.js、moex-watch.py；關務 ~/exam-pdfs/cus
-UPDATED: 2026-12-07 09:30（台北）
+UPDATED: 2026-12-07 10:25（台北）
 
 ## 2026-12-07 題庫修補（ff33272b9、72b0a2938 與之後的 commit）
 
@@ -13,14 +13,16 @@ UPDATED: 2026-12-07 09:30（台北）
 - 8 種轉檔毛病做成 test/lint.js，併進 test.js（只測已上架卷）；單獨跑 node test/lint.js 連待上架卷一起看，目前 0 筆。
 - 早上續修（都已上線）：上下標 1,869 卷次 9,303 題、整題是圖還原成文字 1,073 題、題組補文章 175 題、公式拆散 135 題、選項開頭掉字 59 題、教檢頁尾記號 416 處。做法與工具在 CLAUDE.md「轉檔毛病」。檢查增為 12 種。
 - 題幹表格分列 848 題、沒圖的補圖 366 題（tabfix／set-tab）；截斷選項、缺文章、掛錯圖 17 題放回詳解佇列；靜態頁 08:16 全量重產。
+- 10:17 已上線：填空空格、底線、圈號還原，裁錯的圖重裁 187 張，圖片題還原文字 74 題，承上題附前題（細目在 plans data-quality／learning-tools）。
+- 接著做：題幹表格壓扁改成「｜」分欄，約 80 題。
 - 下一步：`tools/pdfdiff.py` 的 pdf 端（原卷有、題庫沒有的字）逐卷看，先看 jud-111-1-judc005／judb010／judc002、doc-103-1-med4、tou-104-1-d001／d017、rai-107-1-raia007、rai-106-1-raia002、pol-106-1-b006。
 - 未完清單（都要對原卷，不急）：
-  - [ ] 「乙、刑事訴訟法部分」這類分節標題黏在選項尾，約 8～9 卷，切掉並加進 lint
-  - [ ] 補了文章的 5 組題詳解要複查：gao-102-1-g001 #9～10、loc-102-1-a001 #9～10、pol-102-1-b001 #7～10、pol-102-1-c001 #8～10
+  - [x] 「乙、刑事訴訟法部分」這類分節標題黏在選項尾，約 8～9 卷，切掉並加進 lint
+  - [x] 補了文章的 5 組題詳解要複查：gao-102-1-g001 #9～10、loc-102-1-a001 #9～10、pol-102-1-b001 #7～10、pol-102-1-c001 #8～10
   - [ ] 掉下來的上下標、分式：gao-112-1-g020 #20、loc-102-1-c029 #19、loc-110-1-b024 #14、pha-105-1-ph2 #36、rad-103-1-rad5 #45、loc-107-1-b023 #15、rai-102-1-raib004 #7、gao-107-1-g005 #5、rai-108-1-raib006 #12、rai-103-1-raib006 #9、rai-102／104／106-1-raia009 #4／#13／#9、gao-108-1-g020 #9、jud-104-1-juda004 #42、phs-113-1-phs002 #17
   - [ ] 圖片題其實是純文字：rai-104-1-raic019 #25、rai-107-1-raia009 #19、loc-103-1-c029、loc-103-1-c028、rai-112-1-raia006 #3／4／12、pol-103-1-c007 #25／37、jud-111-1-judb010 #16／17、slp-103-2-slp2 #32／58／66、tou-105-1-d015、tou-105-1-l008
   - [x] 可能仍缺文章：psg-miss 全站掃過，剩 pol-108-1-b018 #54、loc-104-1-b002 #39 沒補
-  - [ ] 圖被裁切要重裁：rai-110-1-raic016 #39、rad-113-2-rad4 #80、gao-103-1-p024 #20、den-103-1-dent4 #65、tcm-103-1-cmb2 #75
+  - [ ] 圖被裁切要重裁：rai-110-1-raic016 #39、rad-113-2-rad4 #80、gao-103-1-p024 #20
   - [x] 選項被截斷：psy-113-1-psyb003 #18、psy-115-1-psya002 #37、psy-115-1-psyb003 #19／#23、rad-102-2-rad4 #46、loc-110-1-c028 #13、loc-107-1-a002 #35
   - [ ] 選項是圖、可改 needfig：gao-106-p024 #18、gao-108-p024 #1、gao-106-p027 #11、loc-112-a008 #4、nsi-114-nsib008 #30、rai-102-raic014 #3、rai-109-raia011 #14
   - [ ] 題幹換行處誤插「＿＿＿」，要比對 PDF 行尾；外文換行少空格
@@ -639,7 +641,7 @@ DeepSeek 跑批次、圖片題最後用 claude 補，等他決定要不要接成
 Gemini 週限 09/23 10:26 才重置，在那之前只有 claude 可用。已把 A（繼續跑）／B（停到 09/23）／C（只補日語卷）問 Tony，等他回。
 
 <!-- exp-worker:start -->
-（自動更新，勿手改）詳解批次由 tools/exp-worker.sh 逐卷開新 session 執行（範圍 .，引擎 claude/claude-opus-5-5（訂閱））。最後一卷：cus-115-1-cusc015 115 年　五等　法院組織法大意，寫 44 題、跳過 6 題，12/07 10:18 台北。跳過的題記在 tools/exp-skips.json；失敗的卷在 ~/.claude/exp-worker.failed；每卷紀錄 ~/.claude/exp-worker.log。
+（自動更新，勿手改）詳解批次由 tools/exp-worker.sh 逐卷開新 session 執行（範圍 .，引擎 claude/claude-opus-5-5（訂閱））。最後一卷：cus-115-1-cusc011 115 年　五等　稅務法規大意，寫 49 題、跳過 1 題，12/07 10:20 台北。跳過的題記在 tools/exp-skips.json；失敗的卷在 ~/.claude/exp-worker.failed；每卷紀錄 ~/.claude/exp-worker.log。
 <!-- exp-worker:end -->
 
 ## DeepSeek 的法條條號不可信（2026-09-18 Tony 要求抽查後發現）
