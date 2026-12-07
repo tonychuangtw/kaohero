@@ -84,14 +84,16 @@ function qHtml(q, paperLabel, idx) {
     parts.push('<ol class="kopt">');
     (q.o || []).forEach((o, i) => {
       if (String(o).trim() === '') return;
-      parts.push('<li' + (i === q.a ? ' class="ok"' : '') + '><b>(' + L[i] + ')</b> ' + esc(o) + '</li>');
+      parts.push('<li' + (i === q.a || (q.alt || []).includes(i) ? ' class="ok"' : '') + '><b>(' + L[i] + ')</b> ' + esc(o) + '</li>');
     });
     parts.push('</ol>');
   }
-  if (q.void) parts.push('<p class="kans">本題經考選部公告不計分。</p>');
-  else parts.push('<p class="kans">正解：<b>(' + L[q.a] + ')</b></p>');
+  if (q.void) parts.push('<p class="kans">本題經考選部公告送分，四個選項均給分。</p>');
+  else parts.push('<p class="kans">正解：<b>' + [q.a].concat(q.alt || []).map(i => '(' + L[i] + ')').join('、') + '</b>' +
+    ((q.alt || []).length ? '（考選部公告均給分）' : '') + '</p>');
   if (q.exp && idx < PREVIEW) {
-    parts.push('<div class="kexp"><p class="ktag">逐題詳解（免費試讀）</p>' + expHtml(q.exp) + '</div>');
+    parts.push('<div class="kexp"><p class="ktag">逐題詳解（免費試讀）</p>' + expHtml(q.exp) +
+      ((q.alt || []).length && !q.void ? '<p>※ 這份詳解以 ' + L[q.a] + ' 為正解來說明；考選部公告選 ' + q.alt.map(i => L[i]).join('、') + ' 也給分。</p>' : '') + '</div>');
   } else if (q.exp) {
     parts.push('<p class="kexp-lock">本題附有逐題詳解，<a href="/#/paper/' + esc(q.pid) + '">線上作答後</a>即可看到。</p>');
   }

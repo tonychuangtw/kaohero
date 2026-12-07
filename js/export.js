@@ -97,7 +97,10 @@
   /* 詳解逐行。沒有詳解但有勘誤提醒（q.note，官方答案與現行法衝突的題）時改印提醒，
      不要只印「詳解還沒寫」——那些題本來就不會有一般詳解（2026-09-23）。 */
   function expLines(q) {
-    return ((q.exp || q.note || '') + '').split('\n').filter(function (l) { return !!l; });
+    var ls = ((q.exp || q.note || '') + '').split('\n').filter(function (l) { return !!l; });
+    if (q.exp && q.alt && q.alt.length && !q.void) ls.push(T('※ 這份詳解以 {a} 為正解來說明；考選部公告選 {b} 也給分。')
+      .replace('{a}', LAB[q.a]).replace('{b}', q.alt.map(function (i) { return LAB[i]; }).join('、')));
+    return ls;
   }
   function lineCls(line) {
     if (line.indexOf('✅') === 0) return 'ok';

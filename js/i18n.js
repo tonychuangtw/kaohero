@@ -137,6 +137,8 @@
       '　The Ministry of Examination awarded this question to everyone, so all four options count as correct.',
     '　考選部公布本題有多個答案均給分：':
       '　The Ministry of Examination accepted more than one answer for this question: ',
+    '※ 這份詳解以 {a} 為正解來說明；考選部公告選 {b} 也給分。':
+      '※ This explanation treats {a} as the answer; the Ministry of Examination also accepted {b}.',
     '（本題詳解尚未撰寫，會分批補上。）': '(The explanation for this question is not written yet; they are being added in batches.)',
     '答錯的題目已自動加入錯題本。': 'This question has been added to your wrong-answer book.',
     '下一題 →': 'Next →',

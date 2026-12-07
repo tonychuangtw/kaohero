@@ -1019,6 +1019,9 @@
           else if (line.indexOf('📚') === 0) cls += ' x-src';
           xw.appendChild(el('p', cls, line));
         });
+        // 多答案給分的題，詳解會把另一個給分的選項標 ❌，不講明考生會以為站上自相矛盾
+        if (q.alt && q.alt.length && !q.void) xw.appendChild(el('p', 'x-l x-src', T('※ 這份詳解以 {a} 為正解來說明；考選部公告選 {b} 也給分。')
+          .replace('{a}', LAB[q.a]).replace('{b}', q.alt.map(function (i) { return LAB[i]; }).join('、'))));
         fb.appendChild(xw);
       }
       else if (!q.void) {

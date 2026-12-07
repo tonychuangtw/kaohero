@@ -417,7 +417,7 @@ ok((await ev('document.getElementById("main").textContent')).includes('正確率
 // 換 hash 只是同頁路由，不會重讀 localStorage（2026-09-21 踩過，症狀是匯出頁說「錯題本是空的」）。
 await ev(`(function(){
   var o = JSON.parse(localStorage.getItem('kaohero.v1')||'{}');
-  o.wrong = [{pid:'doc-115-2-med1',n:1,s:0},{pid:'chu-102-1-e001',n:8,s:1}];
+  o.wrong = [{pid:'doc-115-2-med1',n:1,s:0},{pid:'chu-107-1-e029',n:5,s:1}];
   localStorage.setItem('kaohero.v1', JSON.stringify(o));
 })()`);
 await reload();
@@ -873,6 +873,23 @@ await send('Emulation.clearDeviceMetricsOverride', {}, sessionId);
       const r = await send('Page.captureScreenshot', { format: 'png', captureBeyondViewport: true }, sessionId);
       writeFileSync(`${process.env.SHOT}/prev-${w}.png`, Buffer.from(r.result.data, 'base64'));
     }
+  }
+}
+
+// --- 多答案給分的題：詳解後面要講明另一個選項也給分（2026-12-07）---
+{
+  await ev(`(()=>{const k='kaohero.v1',s=JSON.parse(localStorage.getItem(k)||'{}');
+    s.wrong=[{pid:'pha-112-1-ph6',n:1,s:0,box:1,due:0}];localStorage.setItem(k,JSON.stringify(s))})()`);
+  await go('#/wrong'); await reload();
+  await ev(`[...document.querySelectorAll('#main button,#main .btn')].find(b=>/複習|練|Review/.test(b.textContent)).click()`);
+  for (let i = 0; i < 30 && !(await ev(`!!document.querySelector('.opt')`)); i++) await sleep(100);
+  await ev(`document.querySelectorAll('.opt')[2].click()`);
+  await sleep(500);
+  ok(await ev(`(document.querySelector('.fb-exp')||{textContent:''}).textContent.includes('以 A 為正解來說明；考選部公告選 C 也給分')`),
+    '多答案題的詳解有講明另一個選項也給分');
+  if (process.env.SHOT) {
+    const r = await send('Page.captureScreenshot', { format: 'png', captureBeyondViewport: true }, sessionId);
+    writeFileSync(`${process.env.SHOT}/alt.png`, Buffer.from(r.result.data, 'base64'));
   }
 }
 
