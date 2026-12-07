@@ -4,7 +4,7 @@ NEXT_ACTION: ① worker 自己跑，喚醒時看 ~/.claude/exp-worker.log 最後
 VALIDATION: node tools/exp-next.js 剩 0 卷；node test/lint.js 沒有輸出；node test/test.js 全過。
 BLOCKERS: 無。批次引擎跟線當班走，不另外設；要換由 Tony /engine。Claude 撞額度時 worker 會自己等。3 條估每小時吃週額度 5～6%，條數由 Tony 決定。
 PATHS: med5 工作目錄 ~/exam-pdfs/med5（inv-full.json 原始、inv.json 已剔除「相當高考」類科與 106111／106060；fixes.json 手修題幹；tools/figfix.py 補圖）；gen_bank.py 新 spec rad／rt／vet／mid／opt／slp／aud／dtt；消防 ~/exam-pdfs/fire；社工師 ~/exam-pdfs/sw；企劃頁 https://tony-plans.pages.dev/kaohero/daily-update ；tools/daily-release.sh、release-queue.json、release-next.js、moex-watch.py；關務 ~/exam-pdfs/cus
-UPDATED: 2026-12-07 10:25（台北）
+UPDATED: 2026-12-07 10:58（台北）
 
 ## 2026-12-07 題庫修補（ff33272b9、72b0a2938 與之後的 commit）
 
@@ -14,7 +14,8 @@ UPDATED: 2026-12-07 10:25（台北）
 - 早上續修（都已上線）：上下標 1,869 卷次 9,303 題、整題是圖還原成文字 1,073 題、題組補文章 175 題、公式拆散 135 題、選項開頭掉字 59 題、教檢頁尾記號 416 處。做法與工具在 CLAUDE.md「轉檔毛病」。檢查增為 12 種。
 - 題幹表格分列 848 題、沒圖的補圖 366 題（tabfix／set-tab）；截斷選項、缺文章、掛錯圖 17 題放回詳解佇列；靜態頁 08:16 全量重產。
 - 10:17 已上線：填空空格、底線、圈號還原，裁錯的圖重裁 187 張，圖片題還原文字 74 題，承上題附前題（細目在 plans data-quality／learning-tools）。
-- 接著做：題幹表格壓扁改成「｜」分欄，約 80 題。
+- 10:52 已提交（66d0273c17 為止）：題幹表格改「｜」分欄約 70 題、題幹照原卷分行 1,236 卷 7,263 處、列舉項分開約 3,800 題、誤插填空線刪掉約 315 題、程式題分行 69 題、圖片題還原文字 133＋305 題。
+- 接著做：其餘 needfig 題（約 1,990 題）看圖分辨純文字或真圖，純文字的抄成文字；因毀損跳過、現在已修好的題放回詳解佇列。
 - 下一步：`tools/pdfdiff.py` 的 pdf 端（原卷有、題庫沒有的字）逐卷看，先看 jud-111-1-judc005／judb010／judc002、doc-103-1-med4、tou-104-1-d001／d017、rai-107-1-raia007、rai-106-1-raia002、pol-106-1-b006。
 - 未完清單（都要對原卷，不急）：
   - [x] 「乙、刑事訴訟法部分」這類分節標題黏在選項尾，約 8～9 卷，切掉並加進 lint
@@ -641,7 +642,7 @@ DeepSeek 跑批次、圖片題最後用 claude 補，等他決定要不要接成
 Gemini 週限 09/23 10:26 才重置，在那之前只有 claude 可用。已把 A（繼續跑）／B（停到 09/23）／C（只補日語卷）問 Tony，等他回。
 
 <!-- exp-worker:start -->
-（自動更新，勿手改）詳解批次由 tools/exp-worker.sh 逐卷開新 session 執行（範圍 .，引擎 claude/claude-opus-5-5（訂閱））。最後一卷：cus-114-1-cusc010 114 年　五等　財政學大意，寫 50 題、跳過 0 題，12/07 10:57 台北。跳過的題記在 tools/exp-skips.json；失敗的卷在 ~/.claude/exp-worker.failed；每卷紀錄 ~/.claude/exp-worker.log。
+（自動更新，勿手改）詳解批次由 tools/exp-worker.sh 逐卷開新 session 執行（範圍 .，引擎 claude/claude-opus-5-5（訂閱））。最後一卷：cus-114-1-cusc007 114 年　五等　教育法規大意，寫 50 題、跳過 0 題，12/07 10:58 台北。跳過的題記在 tools/exp-skips.json；失敗的卷在 ~/.claude/exp-worker.failed；每卷紀錄 ~/.claude/exp-worker.log。
 <!-- exp-worker:end -->
 
 ## DeepSeek 的法條條號不可信（2026-09-18 Tony 要求抽查後發現）
