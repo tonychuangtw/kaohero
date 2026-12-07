@@ -91,7 +91,7 @@ window.APP_EXAM_PAPERS['loc-110-1-a008'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "假 設 下圖 為某 一國 家的 羅 倫斯曲線（Lorenz curve），若要計算其相對應 的吉尼係數（ Gini coefficient），下列公式何者正確？所得累計百分比100%50%AB100%0% 50% 家戶累計百分比",
+   "q": "假設下圖為某一國家的羅倫斯曲線（Lorenz curve），若要計算其相對應的吉尼係數（ Gini coefficient），下列公式何者正確？所得累計百分比100%50%AB100%0% 50% 家戶累計百分比",
    "o": [
     "A/(A+B)",
     "B/(A+B)",

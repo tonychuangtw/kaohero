@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "72 歲男性，本身有高血壓、第二型糖尿病及慢性阻塞性肺病，本次因肺炎併慢性阻塞性肺病急性惡化由急診 收住院治療，住院持續抱怨心悸氣促，做得以下心電圖，血行動力學穩定。下列選項組合何者正確？①此心律 應為心房顫動（atrial fibrillation） ②此類心律不整的機轉最可能是 reentry ③考慮做急性心率控制 （acute rate control），首選靜脈輸注 propranolol ④施行頸動脈按摩無法終止此類心律不整 ⑤綜合考 量此類心律不整及病人共病的血栓風險，應給與抗凝血藥物 ⑥此類心律不整無明顯血栓風險，並不優先考慮 給與抗凝血藥物",
+   "q": "72 歲男性，本身有高血壓、第二型糖尿病及慢性阻塞性肺病，本次因肺炎併慢性阻塞性肺病急性惡化由急診收住院治療，住院持續抱怨心悸氣促，做得以下心電圖，血行動力學穩定。下列選項組合何者正確？①此心律應為心房顫動（atrial fibrillation） ②此類心律不整的機轉最可能是 reentry ③考慮做急性心率控制（acute rate control），首選靜脈輸注 propranolol ④施行頸動脈按摩無法終止此類心律不整 ⑤綜合考量此類心律不整及病人共病的血栓風險，應給與抗凝血藥物 ⑥此類心律不整無明顯血栓風險，並不優先考慮給與抗凝血藥物",
    "o": [
     "僅②④⑤",
     "僅①②④⑤",
@@ -133,9 +133,9 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "type": "single",
    "q": "有關身體診察（physical examination），下列敘述何者最適當？",
    "o": [
-    "中心性發紺（central cyanosis）常伴隨心臟或肺部顯著的右向左分流，使脫氧的血液到達體循環。因為四 肢缺氧，血管收縮導致只有軀幹部呈現紫色",
-    "周圍發紺（peripheral cyanosis）或手足發紺（acrocyanosis），通常見於嚴重心臟衰竭、休克或周邊血 管疾病患者，與血管收縮有關",
-    "開放性動脈導管引起的差別性發紺（differential cyanosis），即使是在手術關閉後仍然一定會存在差別 性發紺",
+    "中心性發紺（central cyanosis）常伴隨心臟或肺部顯著的右向左分流，使脫氧的血液到達體循環。因為四肢缺氧，血管收縮導致只有軀幹部呈現紫色",
+    "周圍發紺（peripheral cyanosis）或手足發紺（acrocyanosis），通常見於嚴重心臟衰竭、休克或周邊血管疾病患者，與血管收縮有關",
+    "開放性動脈導管引起的差別性發紺（differential cyanosis），即使是在手術關閉後仍然一定會存在差別性發紺",
     "發紺病人的鑑別診斷及處置不受血紅素異常的影響"
    ],
    "a": 1,
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "王先生 45 歲，有三高病史，平日服藥並不規則，今早 7 點上班時因追趕公車，忽覺左胸前緊迫且喘不過氣， 全身冷汗直流，10 點被同事送到醫院急診室時仍明顯胸痛，心電圖顯示 V1～V4 ST 段上升，且抽血發現 Troponin 高於 99 分位值（99％ percentile）三倍，當時血壓 160/80 mmHg，呼吸急促但指尖脈搏血氧監測 顯示 SpO2 95％，下肺野有濕囉音（rales），但胸部 X 光無明顯異常，下列急診處置何者最為適當？",
+   "q": "王先生 45 歲，有三高病史，平日服藥並不規則，今早 7 點上班時因追趕公車，忽覺左胸前緊迫且喘不過氣，全身冷汗直流，10 點被同事送到醫院急診室時仍明顯胸痛，心電圖顯示 V1～V4 ST 段上升，且抽血發現 Troponin 高於 99 分位值（99％ percentile）三倍，當時血壓 160/80 mmHg，呼吸急促但指尖脈搏血氧監測顯示 SpO2 95％，下肺野有濕囉音（rales），但胸部 X 光無明顯異常，下列急診處置何者最為適當？",
    "o": [
     "立即給與高劑量可嚼型 aspirin 600 mg，請病人咬碎後服下",
     "含服舌下硝酸甘油片 0.4 mg",
@@ -173,10 +173,10 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "承上題，王先生接受緊急心導管檢查，發現左前降支血管完全阻塞，其餘血管無嚴重狹窄，並順利於胸痛發 作後 4 小時內成功植入藥物塗層金屬支架，轉入加護病房，其後續處置，下列何者最不適當？",
+   "q": "承上題，王先生接受緊急心導管檢查，發現左前降支血管完全阻塞，其餘血管無嚴重狹窄，並順利於胸痛發作後 4 小時內成功植入藥物塗層金屬支架，轉入加護病房，其後續處置，下列何者最不適當？",
    "o": [
     "不論心臟收縮功能是否下降，只要血行動力正常、收縮壓高於 100 mmHg，建議投與 angiotensin- converting enzyme inhibitor 或 angiotensin receptor blocker",
-    "若心臟超音波顯示有心尖部心室瘤（apical aneurysm），且其中有室壁血栓存在，即使臨床上沒有症狀， 若無出血風險，便可考慮投與抗凝血治療 3～6 個月",
+    "若心臟超音波顯示有心尖部心室瘤（apical aneurysm），且其中有室壁血栓存在，即使臨床上沒有症狀，若無出血風險，便可考慮投與抗凝血治療 3～6 個月",
     "心肌梗塞發作 24 小時內，若有發生心室頻脈或心室顫動，恢復竇性心律後應預防性給與 lidocaine",
     "血清鎂離子濃度應監控，若偏低則須補充至正常範圍，以減低心律不整風險"
    ],
@@ -205,7 +205,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "o": [
     "主動脈瓣膜疾病的病人不分男女患病率均隨著年齡的增長而顯著增加",
     "嚴重的主動脈瓣狹窄（aortic stenosis）較常見於 75 歲以上的老年人",
-    "感染性心內膜炎（infective endocarditis, IE）的發生率隨著人口高齡化，血管置入外物和心內裝置物的 普及，產生多重抗藥性的微生物出現增加",
+    "感染性心內膜炎（infective endocarditis, IE）的發生率隨著人口高齡化，血管置入外物和心內裝置物的普及，產生多重抗藥性的微生物出現增加",
     "雙瓣主動脈瓣（bicuspid aortic valve）不易造成嚴重的狹窄，常見於女性"
    ],
    "a": 3,
@@ -287,10 +287,10 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "type": "single",
    "q": "關於發炎性腸道疾病（inflammatory bowel disease）的敘述，下列何者錯誤？",
    "o": [
-    "診斷為發炎性腸道疾病者，初始有高達 15％的病例無法區分為潰瘍性大腸炎（ulcerative colitis）和克 隆氏病（Crohn's disease）",
+    "診斷為發炎性腸道疾病者，初始有高達 15％的病例無法區分為潰瘍性大腸炎（ulcerative colitis）和克隆氏病（Crohn's disease）",
     "眼睛相關的併發症如虹彩炎（uveitis）在潰瘍性大腸炎（ulcerative colitis）和克隆氏病（Crohn's disease）兩者均有可能發生",
-    "在發炎性腸道疾病的患者當中，未來罹患大腸癌風險只有潰瘍性大腸炎（ulcerative colitis）會上升，在 克隆氏病（Crohn's disease）則無增加，因此監測大腸鏡（surveillance colonoscopy）追蹤只需要在前 者定期安排",
-    "用以治療發炎性腸道疾病的免疫抑制劑如 azathioprine 常與生物製劑（biologics）並用，其副作用包括白 血球減少、噁心與肝炎等"
+    "在發炎性腸道疾病的患者當中，未來罹患大腸癌風險只有潰瘍性大腸炎（ulcerative colitis）會上升，在克隆氏病（Crohn's disease）則無增加，因此監測大腸鏡（surveillance colonoscopy）追蹤只需要在前者定期安排",
+    "用以治療發炎性腸道疾病的免疫抑制劑如 azathioprine 常與生物製劑（biologics）並用，其副作用包括白血球減少、噁心與肝炎等"
    ],
    "a": 2,
    "exp": "✅ (C) 只有潰瘍性大腸炎會增加大腸癌風險、克隆氏病不會（此敘述錯誤）：侵犯大腸的克隆氏病同樣顯著提高大腸直腸癌風險，其風險與發炎範圍及病程長短相關；指引要求兩者在病程 8～10 年後都應開始定期監測大腸鏡。\n❌ (A) 初始有高達 15% 無法區分兩者：正確，這類病例歸為未定型大腸炎（IBD unclassified）。\n❌ (B) 虹彩炎在兩者均可能發生：正確，屬腸道外表現，另有關節炎、結節性紅斑、壞疽性膿皮症與原發性硬化性膽管炎。\n❌ (D) azathioprine 常與生物製劑並用，副作用含白血球減少、噁心與肝炎：正確，使用前建議檢測 TPMT/NUDT15 以評估骨髓抑制風險。\n📚 出處：Harrison《Principles of Internal Medicine》第 21 版，發炎性腸道疾病章；ECCO Guidelines on Ulcerative Colitis and Crohn's Disease（2022 更新）。"
@@ -302,7 +302,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "q": "關於大腸直腸癌的敘述，下列何者正確？",
    "o": [
     "50 歲以下的大腸癌，不論在歐美國家或亞太地區都有逐年增加的趨勢",
-    "腺瘤（adenoma）為癌前病變，幾乎所有的腺瘤都會轉變為癌症，因此大腸鏡檢查時必須將所有偵測到並診 斷為腺瘤性息肉的病灶均予以切除",
+    "腺瘤（adenoma）為癌前病變，幾乎所有的腺瘤都會轉變為癌症，因此大腸鏡檢查時必須將所有偵測到並診斷為腺瘤性息肉的病灶均予以切除",
     "遺傳性大腸癌當中 Lynch syndrome 的長期預後較一般散發性（sporadic）大腸直腸癌差",
     "吸菸是大腸直腸癌最重要的危險因子"
    ],
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "一位 45 歲女性來到門診，主訴最近聲音沙啞、胸口時常疼痛、灼熱，起床後嘴巴常常有苦味，沒有慢性疾病 病史。下列選項組合何者最適當？ ①本病人最可能的診斷為胃食道逆流，亦要考慮其他食道疾病（感染、藥物性灼傷、嗜酸性球性食道炎 等），但不可能為冠狀動脈疾病 ②若胃鏡下無胃食道交界處發炎則本病人不可能為胃食道逆流 ③胃食道交界處發炎嚴重且切片下呈現巴瑞特氏食道低度分化異常（Barrett's metaplasia with low grade dysplasia），未來發生食道鱗狀上皮細胞癌（squamous cell carcinoma）之機會增加 ④氫離子幫浦阻斷劑（PPI）較 H2 組織胺受體阻斷劑（H2RA）可以有效解決胃食道逆流症狀",
+   "q": "一位 45 歲女性來到門診，主訴最近聲音沙啞、胸口時常疼痛、灼熱，起床後嘴巴常常有苦味，沒有慢性疾病病史。下列選項組合何者最適當？ ①本病人最可能的診斷為胃食道逆流，亦要考慮其他食道疾病（感染、藥物性灼傷、嗜酸性球性食道炎等），但不可能為冠狀動脈疾病 ②若胃鏡下無胃食道交界處發炎則本病人不可能為胃食道逆流 ③胃食道交界處發炎嚴重且切片下呈現巴瑞特氏食道低度分化異常（Barrett's metaplasia with low grade dysplasia），未來發生食道鱗狀上皮細胞癌（squamous cell carcinoma）之機會增加 ④氫離子幫浦阻斷劑（PPI）較 H2 組織胺受體阻斷劑（H2RA）可以有效解決胃食道逆流症狀",
    "o": [
     "①②④",
     "僅②④",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "45 歲女性，因急性腸胃炎（acute gastroenteritis），上吐下瀉，血壓 130/80 mmHg，血中肌酸酐 （creatinine）0.8 mg/dL，鈉離子（Na⁺）濃度 132 mmol/L，下列何種賀爾蒙分泌上升是其低鈉血症 （hyponatremia）的最可能原因？",
+   "q": "45 歲女性，因急性腸胃炎（acute gastroenteritis），上吐下瀉，血壓 130/80 mmHg，血中肌酸酐 （creatinine）0.8 mg/dL，鈉離子（Na⁺）濃度 132 mmol/L，下列何種賀爾蒙分泌上升是其低鈉血症（hyponatremia）的最可能原因？",
    "o": [
     "甲狀腺素（thyroxine）",
     "抗利尿激素（vasopressin）",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "58 歲女性，接受腎移植 10 年，腎功能於最近 2 年逐漸變差，2 年內 creatinine 由 1.2 mg/dL 升至 2.8 mg/dL，使用的免疫抑制劑為 tacrolimus 8 mg/day、mycophenolate mofetil 1,000 mg/day，腎臟切片呈現 間質纖維化、腎內小動脈壁增厚、無淋巴球浸潤，下列何種處置最適當？",
+   "q": "58 歲女性，接受腎移植 10 年，腎功能於最近 2 年逐漸變差，2 年內 creatinine 由 1.2 mg/dL 升至 2.8 mg/dL，使用的免疫抑制劑為 tacrolimus 8 mg/day、mycophenolate mofetil 1,000 mg/day，腎臟切片呈現間質纖維化、腎內小動脈壁增厚、無淋巴球浸潤，下列何種處置最適當？",
    "o": [
     "加上口服類固醇",
     "檢驗血中 tacrolimus 濃度（trough level）",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "62 歲男性，因最近半年出現雙側腳水腫、疲倦而來到門診，病人任職電池工廠，有痛風病史，發作時會自行 至藥局購買消炎止痛藥。身體診察血壓 160/90 mmHg，抽血發現肌酸酐 5.5 mg/dL，尿液分析顯示蛋白尿 (+3)，其電腦斷層顯像（未施打顯影劑）如圖。此病人最可能的診斷為何？",
+   "q": "62 歲男性，因最近半年出現雙側腳水腫、疲倦而來到門診，病人任職電池工廠，有痛風病史，發作時會自行至藥局購買消炎止痛藥。身體診察血壓 160/90 mmHg，抽血發現肌酸酐 5.5 mg/dL，尿液分析顯示蛋白尿 (+3)，其電腦斷層顯像（未施打顯影劑）如圖。此病人最可能的診斷為何？",
    "o": [
     "馬兜鈴酸腎病變",
     "止痛藥腎病變",
@@ -440,7 +440,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "35 歲女性，因慢性乾咳及疲倦就醫，胸部 X 光顯示雙側肺門淋巴結腫大，淋巴結的病理顯示非乾酪性肉芽腫 （noncaseating granulomas），最可能的診斷為何？",
+   "q": "35 歲女性，因慢性乾咳及疲倦就醫，胸部 X 光顯示雙側肺門淋巴結腫大，淋巴結的病理顯示非乾酪性肉芽腫（noncaseating granulomas），最可能的診斷為何？",
    "o": [
     "結核病（tuberculosis）",
     "類肉瘤（sarcoidosis）",
@@ -454,7 +454,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "75 歲女性因最近 3 個月單側頭痛與不明原因發燒來門診求助，經抽血檢驗發現 ANA、rheumatoid factor 皆 為陰性，ESR＞100 mm/hr，CRP 5.38 mg/dL，沒有感染之證據。下列敘述何者最不適當？",
+   "q": "75 歲女性因最近 3 個月單側頭痛與不明原因發燒來門診求助，經抽血檢驗發現 ANA、rheumatoid factor 皆為陰性，ESR＞100 mm/hr，CRP 5.38 mg/dL，沒有感染之證據。下列敘述何者最不適當？",
    "o": [
     "若病人合併有 jaw claudication，需考慮 giant cell arteritis",
     "可以考慮安排超音波檢查 temporal artery 或 axillary artery 是否有發炎",
@@ -552,10 +552,10 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "有關消化系統神經內分性細胞瘤（gastrointestinal）neuroendocrine tumors（NETs）的臨床表徵及診治， 下列敘述何者最適當？",
+   "q": "有關消化系統神經內分性細胞瘤（gastrointestinal）neuroendocrine tumors（NETs）的臨床表徵及診治，下列敘述何者最適當？",
    "o": [
     "病理學上常使用 chromogranins 及 synaptophysin 的免疫組織染色輔助診斷",
-    "絕大多數（＞80％）的 pancreatic NET 是有功能性的（functional），即會表現出 hormone secretion 相 關的症狀",
+    "絕大多數（＞80％）的 pancreatic NET 是有功能性的（functional），即會表現出 hormone secretion 相關的症狀",
     "Functional pancreatic NETs 中，最常見的類型是 gastrinoma",
     "血液中的 synaptophysin-A 是診斷及追蹤此類疾病常用的腫瘤指標"
    ],
@@ -566,11 +566,11 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "胃淋巴瘤（gastric lymphoma）約僅占胃惡性腫瘤的 3％，但其處置與一般胃腺癌有極大不同。下列有關胃 淋巴瘤敘述，何者最不適當？",
+   "q": "胃淋巴瘤（gastric lymphoma）約僅占胃惡性腫瘤的 3％，但其處置與一般胃腺癌有極大不同。下列有關胃淋巴瘤敘述，何者最不適當？",
    "o": [
     "mucosa-associated lymphoid tissue subtype 通常與 H. pylori 感染有關，可以抗生素進行 H. pylori eradication 治療此類淋巴瘤",
-    "mucosa-associated lymphoid tissue subtype 的發生率遠大於 diffuse large B-cell lymphoma，其比率 約為 70％：30％",
-    "mucosa-associated lymphoid tissue subtype 的胃淋巴瘤若併有 t(11;18) translocation，該基因變異將 形成一 API1 與 MALT1 的 chimeric protein",
+    "mucosa-associated lymphoid tissue subtype 的發生率遠大於 diffuse large B-cell lymphoma，其比率約為 70％：30％",
+    "mucosa-associated lymphoid tissue subtype 的胃淋巴瘤若併有 t(11;18) translocation，該基因變異將形成一 API1 與 MALT1 的 chimeric protein",
     "diffuse large B-cell lymphoma 可能是原生型（de novo），也可能是 mucosa-associated lymphoid tissue subtype 轉變而來，原生型多為 BCL-2 及 CD10 陽性"
    ],
    "a": 1,
@@ -580,7 +580,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "癌症的發生是由於基因和環境的暴露相互作用所導致。目前已知的環境致癌因子（含微生物或化合物）與其 好發癌症的組合中，下列何者最不適當？",
+   "q": "癌症的發生是由於基因和環境的暴露相互作用所導致。目前已知的環境致癌因子（含微生物或化合物）與其好發癌症的組合中，下列何者最不適當？",
    "o": [
     "asbestos：cancer of the lung, pleura, peritoneum",
     "alkylating agents：acute myeloid leukemia",
@@ -611,9 +611,9 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "q": "下列關於血液製品的描述，何者正確？",
    "o": [
     "一般而言，血庫中的紅血球儲存於攝氏 1～6℃，而血小板則是置於室溫（攝氏 20～24℃）且須輕微搖晃",
-    "經過放射線照射的紅血球血品，可以預防 transfusion-associated graft-versus-host disease，且不影 響其儲存期限",
+    "經過放射線照射的紅血球血品，可以預防 transfusion-associated graft-versus-host disease，且不影響其儲存期限",
     "血小板與血漿製品，最好取自男性或是從未懷孕的女性，主要目的為降低傳播巨細胞病毒 （cytomegalovirus）的機會",
-    "冷凍沉澱品（cryoprecipitate）是由新鮮冷凍血漿（fresh frozen plasma）在攝氏 37℃加熱後所得到的 沉澱物集合而成，富含 fibrinogen，必須立刻輸注，不可以再冷凍保存"
+    "冷凍沉澱品（cryoprecipitate）是由新鮮冷凍血漿（fresh frozen plasma）在攝氏 37℃加熱後所得到的沉澱物集合而成，富含 fibrinogen，必須立刻輸注，不可以再冷凍保存"
    ],
    "a": 0,
    "exp": "✅ (A) 紅血球儲存於 1～6℃，血小板置於室溫 20～24℃且須輕微搖晃：這是血品保存的標準條件——血小板低溫會活化並喪失功能，持續振盪則可維持氣體交換與防止聚集，保存期限也因此僅約 5 天。\n❌ (B) 照射過的紅血球可預防輸血相關移植物抗宿主病，且不影響儲存期限：前半正確，但照射會傷害紅血球膜、增加鉀離子外漏，保存期限必須縮短（照射後至多 28 天且不超過原效期）。\n❌ (C) 血小板與血漿最好取自男性或未懷孕女性，目的是降低巨細胞病毒傳播：這項策略的目的是減少「輸血相關急性肺損傷（TRALI）」——經產婦血漿可能含抗 HLA 抗體；降低 CMV 傳播靠的是白血球減除或篩檢陰性血品。\n❌ (D) 冷凍沉澱品是新鮮冷凍血漿在 37℃加熱後的沉澱物，不可再冷凍：製備方式是把新鮮冷凍血漿在 1～6℃緩慢解凍後取其不溶沉澱，再重新冷凍保存，並非 37℃加熱。\n📚 出處：AABB《Technical Manual》第 21 版，血品製備與保存；Harrison《Principles of Internal Medicine》第 21 版輸血醫學章。"
@@ -622,7 +622,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "60 歲女性病患，剛被診斷有多發性骨轉移的第四期肺腺癌，其肺腺癌的基因檢測為發現 EML4-ALK 融合變 化。下列那一種治療對該病患最適合？",
+   "q": "60 歲女性病患，剛被診斷有多發性骨轉移的第四期肺腺癌，其肺腺癌的基因檢測為發現 EML4-ALK 融合變化。下列那一種治療對該病患最適合？",
    "o": [
     "osimertinib 標靶治療",
     "pemetrexed + platinum 化學治療",
@@ -664,7 +664,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列各種對於社區性肺炎（community-acquired pneumonia）致病原檢查（etiologic diagnosis），何者有 最高的特異性（specificity）？",
+   "q": "下列各種對於社區性肺炎（community-acquired pneumonia）致病原檢查（etiologic diagnosis），何者有最高的特異性（specificity）？",
    "o": [
     "sputum Gram stain",
     "procalcitonin",
@@ -695,7 +695,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "q": "有關肋膜腔積液（pleural effusion）的診斷，下列敘述何者錯誤？",
    "o": [
     "如果肋膜腔積液 amylase level 上升，應該考慮是否有膽道發炎",
-    "如果病人有發燒，肋膜腔積液檢測發現大部分是多形核白血球細胞（polymorphonuclear cells），而且胸 腔電腦斷層發現肺實質無異常（no pulmonary parenchymal abnormalities），應考慮有腹腔內膿瘍 （intraabdominal abscess）",
+    "如果病人有發燒，肋膜腔積液檢測發現大部分是多形核白血球細胞（polymorphonuclear cells），而且胸腔電腦斷層發現肺實質無異常（no pulmonary parenchymal abnormalities），應考慮有腹腔內膿瘍（intraabdominal abscess）",
     "藥物引起的肋膜腔積液中，常見有嗜伊紅性白血球（eosinophil）",
     "肋膜腔積液也可能發生在接受冠狀動脈繞道手術之後"
    ],
@@ -706,7 +706,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "75 歲男性，長期吸菸，因體重減輕前來門診檢查。經一系列檢查發現肺部有 10 公分大的腫瘤，然而一年前 的胸部 X 光報告顯示正常。此次因意識不清被送至急診，抽血檢查顯示血糖正常，但意外發現鈉離子偏低， 僅 114 meq/L，鉀離子則正常。下列診斷及處置何者最不適當？",
+   "q": "75 歲男性，長期吸菸，因體重減輕前來門診檢查。經一系列檢查發現肺部有 10 公分大的腫瘤，然而一年前的胸部 X 光報告顯示正常。此次因意識不清被送至急診，抽血檢查顯示血糖正常，但意外發現鈉離子偏低，僅 114 meq/L，鉀離子則正常。下列診斷及處置何者最不適當？",
    "o": [
     "鈉離子偏低合併意識不清時，需要在 24 小時內將鈉離子補回正常範圍，以避免永久性腦部傷害",
     "鈉離子偏低可能是由抗利尿激素分泌不當症候群（SIADH）",
@@ -752,7 +752,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "o": [
     "大部分的胰臟神經內分泌腫瘤是沒有功能（nonfunctional）",
     "最常見的功能性胰臟內分泌腫瘤是升糖素瘤（glucagonoma）",
-    "無功能的胰臟神經內分泌腫瘤（nonfunctional pancreatic neuroendocrine tumor），無論大小只要追蹤 即可",
+    "無功能的胰臟神經內分泌腫瘤（nonfunctional pancreatic neuroendocrine tumor），無論大小只要追蹤即可",
     "Verner-Morrison syndrome、水樣腹瀉、低血鉀和胃酸缺乏症是升糖素瘤的常見臨床表現"
    ],
    "a": 0,
@@ -781,7 +781,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
     "發生率約為五萬分之一至十萬分之一",
     "肝醣代謝異常會導致肝醣堆積在肌肉、肝臟、心臟等組織，堆積的肝醣結構可能正常也可能不正常",
     "不同的肝醣儲積症臨床表現有顯著差異，但通常只要有適當的飲食治療就可以有效避免長期併發症",
-    "最常見的成人疾病是葡萄糖-6-磷酸酶（glucose-6-phosphatase deficiency）缺乏症（GSD type I）；最 常見的兒童疾病是肌磷酸化酶（myophosphorylase deficiency）缺乏症（GSD type V）"
+    "最常見的成人疾病是葡萄糖-6-磷酸酶（glucose-6-phosphatase deficiency）缺乏症（GSD type I）；最常見的兒童疾病是肌磷酸化酶（myophosphorylase deficiency）缺乏症（GSD type V）"
    ],
    "a": 1,
    "exp": "✅ (B) 肝醣代謝異常導致肝醣堆積在肌肉、肝臟、心臟等組織，堆積的肝醣結構可能正常也可能不正常：例如第 I、V 型堆積的肝醣結構正常，第 IV 型（分支酶缺乏）堆積的是分支異常的多醣，第 III 型（去分支酶缺乏）則為極限糊精。\n❌ (A) 發生率約五萬分之一至十萬分之一：整體發生率約為兩萬至兩萬五千分之一，題述數字偏低。\n❌ (C) 只要適當飲食治療就可有效避免長期併發症：飲食（生玉米澱粉、頻繁進食）能穩定血糖，但無法避免肝腺瘤、腎病變、肺高壓等長期併發症，部分型別終須肝移植或酵素替代治療。\n❌ (D) 最常見的成人疾病是 GSD type I、兒童是 GSD type V：兩者對調了。第 I 型（von Gierke）以嬰幼兒低血糖與肝腫大表現；第 V 型（McArdle）則多在青少年至成年因運動不耐與橫紋肌溶解才診斷。\n📚 出處：Harrison《Principles of Internal Medicine》第 21 版，醣類代謝遺傳疾病章；Scriver《The Online Metabolic and Molecular Bases of Inherited Disease》肝醣儲積症章。"
@@ -793,8 +793,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "q": "關於威爾森氏症（Wilson's disease）的敘述，下列何者正確？",
    "o": [
     "主要臨床症狀包含神經／精神系統與肝臟相關症狀，而出現肝臟相關症狀者幾乎都大於 30 歲",
-    "可能影響內分泌系統，如導致青春期延遲或無月經。而腎小管功能受影響時則會導致胺基酸、電解質、鈣、 磷和葡萄糖的異常流失",
-    "是由 ATP7B 的變異引起的，ATP7B 是一種 P-type ion-motive ATPase，它可將肝臟中的鋁離子清除排泄到膽 汁中，並防止腦內的鋁蓄積",
+    "可能影響內分泌系統，如導致青春期延遲或無月經。而腎小管功能受影響時則會導致胺基酸、電解質、鈣、磷和葡萄糖的異常流失",
+    "是由 ATP7B 的變異引起的，ATP7B 是一種 P-type ion-motive ATPase，它可將肝臟中的鋁離子清除排泄到膽汁中，並防止腦內的鋁蓄積",
     "早期診斷並接受肝臟移植是最有效的治療方式"
    ],
    "a": 1,
@@ -804,7 +804,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "關於代謝相關性脂肪肝炎（metabolic dysfunction-associated steatohepatitish, MASH）與代謝相關性脂 肪肝疾病（metabolic dysfunction-associated steatotic liver disease, MASLD）的敘述，下列何者正 確？",
+   "q": "關於代謝相關性脂肪肝炎（metabolic dysfunction-associated steatohepatitish, MASH）與代謝相關性脂肪肝疾病（metabolic dysfunction-associated steatotic liver disease, MASLD）的敘述，下列何者正確？",
    "o": [
     "約 40％MASLD 的成年人患有 MASH",
     "腹部影像學檢查無法確定那些 MASLD 者有 MASH，目前也沒有可以診斷 MASH 的特定抽血檢測項目",
@@ -818,7 +818,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "一位 50 歲女性，身高 150 公分，體重 45 公斤，腰圍 75 公分，其身體質量指數（body mass index）為多 少？",
+   "q": "一位 50 歲女性，身高 150 公分，體重 45 公斤，腰圍 75 公分，其身體質量指數（body mass index）為多少？",
    "o": [
     "20",
     "25",
@@ -834,7 +834,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "type": "single",
    "q": "感染性胃腸炎或食物中毒的致病因子、鑑別診斷與治療，下列敘述何者最不適當？",
    "o": [
-    "出血性大腸桿菌（Enterohemorrhagic E. coli, EHEC）造成出血性腹瀉，治療的主要方法是支持性療法， 抗生素可能會增加溶血性尿毒症候群（hemorrhagic uremic syndrome）的風險",
+    "出血性大腸桿菌（Enterohemorrhagic E. coli, EHEC）造成出血性腹瀉，治療的主要方法是支持性療法，抗生素可能會增加溶血性尿毒症候群（hemorrhagic uremic syndrome）的風險",
     "產氣莢膜梭菌（Clostridium perfringens）食物中毒，潛伏期 6～8 小時，最常見症狀是嘔吐與發燒",
     "金黃色葡萄球菌（Staphylococcus aureus）食物中毒，潛伏期短為 1～6 小時，主要症狀為噁心、嘔吐與腹 瀉",
     "沙門氏菌（Salmonella spp.）感染的潛伏期較長可達 12～72 小時，有明顯的發燒和腹瀉症狀"
@@ -874,7 +874,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "62 歲糖尿病病人，其血糖控制非常不良，這次因為左臉紅腫熱痛而入院。入院後，會診耳鼻喉科醫師，發現 左邊鼻腔內有一片黑色壞死組織，切片 HE 染色（Hematoxylin and eosin stain）發現病原體形狀為 broad, ribbon-like nonseptate hyphae，關於此病人病情，下列敘述何者最適當？",
+   "q": "62 歲糖尿病病人，其血糖控制非常不良，這次因為左臉紅腫熱痛而入院。入院後，會診耳鼻喉科醫師，發現左邊鼻腔內有一片黑色壞死組織，切片 HE 染色（Hematoxylin and eosin stain）發現病原體形狀為 broad, ribbon-like nonseptate hyphae，關於此病人病情，下列敘述何者最適當？",
    "o": [
     "最可能的診斷為侵襲性麴菌病（invasive aspergillosis）",
     "建議第一線治療藥物為 echinocandins",
@@ -888,7 +888,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "55 歲已婚女性，因車禍脾臟破裂，經脾臟切除術後，到門診諮詢脾臟切除後需接受的疫苗注射，下列何種疫 苗與現在的病情需求最沒有相關性？",
+   "q": "55 歲已婚女性，因車禍脾臟破裂，經脾臟切除術後，到門診諮詢脾臟切除後需接受的疫苗注射，下列何種疫苗與現在的病情需求最沒有相關性？",
    "o": [
     "肺炎鏈球菌（Streptococcus pneumoniae）疫苗",
     "流行性感冒嗜血桿菌（Haemophilus influenzae）疫苗",
@@ -933,9 +933,9 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "q": "有關老年尿失禁的敘述，下列何者最適當？",
    "o": [
     "對於老年婦女尿失禁，局部雌激素補充療法效果明確，是目前第一線首選治療",
-    "mirabegron 是選擇性β-3 乙型交感受體促進劑，不具抗膽鹼副作用，優點是使用前不需確認病人膀胱餘尿 是否正常",
+    "mirabegron 是選擇性β-3 乙型交感受體促進劑，不具抗膽鹼副作用，優點是使用前不需確認病人膀胱餘尿是否正常",
     "婦女因生產導致膀胱及膀胱頸過動（hypermobility），是造成急迫型尿失禁（urge urinary incontinence）的主要原因",
-    "夜間多尿可能為藥物所引起，如：利尿劑（diuretics）、乙型阻斷劑（beta-blockers）等，也可能為攝取 過多水分、咖啡因或酒精引起"
+    "夜間多尿可能為藥物所引起，如：利尿劑（diuretics）、乙型阻斷劑（beta-blockers）等，也可能為攝取過多水分、咖啡因或酒精引起"
    ],
    "a": 3,
    "exp": "✅ (D) 夜間多尿可能由藥物引起（利尿劑、乙型阻斷劑等），也可能因攝取過多水分、咖啡因或酒精：這正是老年尿失禁評估時必查的可逆性因素，調整用藥時間與飲水習慣常能明顯改善症狀。\n❌ (A) 局部雌激素是第一線首選治療：第一線為行為治療（骨盆底肌訓練、膀胱訓練、調整飲水），局部雌激素僅作為停經後泌尿生殖症候群的輔助。\n❌ (B) mirabegron 使用前不需確認膀胱餘尿：β3 促效劑雖無抗膽鹼副作用，但用於膀胱過動症前仍應評估餘尿與排除出口阻塞，且需注意血壓上升。\n❌ (C) 生產導致膀胱頸過動是「急迫型」尿失禁的主因：膀胱頸過動造成的是「應力性」尿失禁；急迫型的機轉是逼尿肌不自主收縮。\n📚 出處：AUA/SUFU Guideline: Overactive Bladder (Non-Neurogenic) in Adults（2024 修訂）；Halter《Hazzard's Geriatric Medicine and Gerontology》第 8 版。"
@@ -944,7 +944,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "根據 Stock Keister 等人（2004）的研究，從事家庭醫業時，了解病人對於醫師的期待，有助於醫病之間的 滿意度，下列何者不是病人的期待？",
+   "q": "根據 Stock Keister 等人（2004）的研究，從事家庭醫業時，了解病人對於醫師的期待，有助於醫病之間的滿意度，下列何者不是病人的期待？",
    "o": [
     "真誠地傾聽（truly listens to me）",
     "嘗試了解認識我（tries to get to know me）",
@@ -1014,7 +1014,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "某一社區大型女性荷爾蒙補充療法（HRT）隨機分派臨床試驗，計算其 HRT 治療介入與對照組兩組試驗結果 （心血管事件（CHD）發生）之相對風險（relative risk, RR）為下列何者？（對照組每年發生 28 CHD events/10,000 women，而 HRT 治療介入組每年發生 38 CHD events/10,000 women）",
+   "q": "某一社區大型女性荷爾蒙補充療法（HRT）隨機分派臨床試驗，計算其 HRT 治療介入與對照組兩組試驗結果（心血管事件（CHD）發生）之相對風險（relative risk, RR）為下列何者？（對照組每年發生 28 CHD events/10,000 women，而 HRT 治療介入組每年發生 38 CHD events/10,000 women）",
    "o": [
     "1/1,000",
     "0.737",
@@ -1074,8 +1074,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "q": "根據 2020 美國心臟學會心肺復甦術及緊急心臟照護指引，對於院前心跳停止（out-of-hospital cardiac arrest, OHCA）與院內心跳停止（in-hospital cardiac arrest, IHCA）之比較，下列敘述何者正確？",
    "o": [
     "整體而言，OHCA 病人比 IHCA 病人存活率較高",
-    "對所有 OHCA 病人做心肺復甦術（cardiopulmonary resuscitation, CPR）時，執行心臟按壓及吹氣之順序 都是先壓心臟再吹氣",
-    "目前在臺灣高級救護技術員，可以依預立醫療流程對 OHCA 病人執行給藥、施行氣管插管及使用自動體外去 顫器等，中級救護技術員可以使用自動體外去顫器",
+    "對所有 OHCA 病人做心肺復甦術（cardiopulmonary resuscitation, CPR）時，執行心臟按壓及吹氣之順序都是先壓心臟再吹氣",
+    "目前在臺灣高級救護技術員，可以依預立醫療流程對 OHCA 病人執行給藥、施行氣管插管及使用自動體外去顫器等，中級救護技術員可以使用自動體外去顫器",
     "低溫療法針對 OHCA 或 IHCA 病人都很重要，是此兩類所有病人恢復心跳後的標準治療"
    ],
    "a": 2,
@@ -1113,7 +1113,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "凌晨兩點值班住院醫師甲正在緊急處理一位病情嚴重，但沒有家屬在旁陪伴的病人乙。護理師丙告訴醫師 甲，病房中有一位病人丁突發腹痛，家屬十分焦急，此時醫師甲應如何處置最適當？",
+   "q": "凌晨兩點值班住院醫師甲正在緊急處理一位病情嚴重，但沒有家屬在旁陪伴的病人乙。護理師丙告訴醫師甲，病房中有一位病人丁突發腹痛，家屬十分焦急，此時醫師甲應如何處置最適當？",
    "o": [
     "請護理師丙先幫腹痛病人丁施打生理食鹽水，以安撫家屬",
     "放下正在處理中的病人乙，立即趕過去處理腹痛病人丁",
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med3'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "醫師對病人資訊守密，是治療關係中重要的基礎，且受倫理法律的規範。然而守密並非沒有例外，下列何種 情境仍應嚴守守密義務？",
+   "q": "醫師對病人資訊守密，是治療關係中重要的基礎，且受倫理法律的規範。然而守密並非沒有例外，下列何種情境仍應嚴守守密義務？",
    "o": [
     "對非同住親友揭露病人 HIV 陽性檢驗之結果",
     "精神科病人透露極可能為真的預定攻擊計畫",

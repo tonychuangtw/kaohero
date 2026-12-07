@@ -77,10 +77,10 @@ window.APP_EXAM_PAPERS['doc-111-1-med1'] = {
    "type": "single",
    "q": "有關負責傳遞本體感覺（proprioception）的神經纖維，下列敘述何者最恰當？",
    "o": [
-    "通常為較粗的神經纖維（large diameter fiber），主要經脊髓背根內側（medial division of posterior root）進入 脊髓",
-    "通常為較粗的神經纖維（large diameter fiber），主要經脊髓背根外側（lateral division of posterior root）進入 脊髓",
-    "通常為較細的神經纖維（small diameter fiber），主要經脊髓背根內側（medial division of posterior root）進入 脊髓",
-    "通常為較細的神經纖維（small diameter fiber），主要經脊髓背根外側（lateral division of posterior root）進入 脊髓"
+    "通常為較粗的神經纖維（large diameter fiber），主要經脊髓背根內側（medial division of posterior root）進入脊髓",
+    "通常為較粗的神經纖維（large diameter fiber），主要經脊髓背根外側（lateral division of posterior root）進入脊髓",
+    "通常為較細的神經纖維（small diameter fiber），主要經脊髓背根內側（medial division of posterior root）進入脊髓",
+    "通常為較細的神經纖維（small diameter fiber），主要經脊髓背根外側（lateral division of posterior root）進入脊髓"
    ],
    "a": 0,
    "exp": "✅ (A) 最恰當：本體感覺與辨別性觸覺由粗大的有髓鞘 A-α／A-β 纖維傳導，經背根的「內側部」進入脊髓後直接上行於後索。\n❌ (B) 粗纖維走的是內側部，不是外側部。\n❌ (C) 細纖維（A-δ 與 C）傳導的是痛覺與溫覺，且進入位置也不對。\n❌ (D) 細纖維確實走背根「外側部」進入並終止於背角，但那是痛溫覺而非本體感覺。\n📚 出處：Snell《Clinical Neuroanatomy》第 8 版，脊髓與感覺徑路章。"
@@ -664,7 +664,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "一個原本沒有任何通透性的膜分隔左右兩邊等體積的水溶液，左邊水溶液為1M 氯化鉀，右邊水溶液為1M 氯 化鈉。現在如果讓這個膜變成水與鈉離子可以自由通過的半透膜，直到擴散平衡為止。下列敘述何者正確？",
+   "q": "一個原本沒有任何通透性的膜分隔左右兩邊等體積的水溶液，左邊水溶液為1M 氯化鉀，右邊水溶液為1M 氯化鈉。現在如果讓這個膜變成水與鈉離子可以自由通過的半透膜，直到擴散平衡為止。下列敘述何者正確？",
    "o": [
     "左邊溶液之水分子總量減少，半透膜右側帶負電荷",
     "左邊溶液之水分子總量減少，半透膜右側帶正電荷",
@@ -708,10 +708,10 @@ window.APP_EXAM_PAPERS['doc-111-1-med1'] = {
    "type": "single",
    "q": "下列對於負責傳遞視覺刺激的細胞，其接受域（receptive field）的敘述，何者最不適當？",
    "o": [
-    "細胞接受域的形狀是由光點在完全黑暗的視野中游移測試得知，當光點刺激出現的位置可改變該細胞在黑暗 （或光點游移至該位置前）時所呈現的電位活動，即定義為該細胞的接受域",
-    "相鄰的兩細胞，其接受域的形狀及大小，通常較空間分布位置相隔遙遠的兩細胞更為相似；相鄰兩細胞其接 受域發生重疊的程度，通常也較空間分布位置相隔遙遠的兩細胞為高",
-    "感光細胞（包括桿細胞及椎細胞）及節細胞的接受域都是圓形，後者甚至會出現光刺激之效果相反或互相拮 抗之細胞電位活動反應的同心圓分布型態。節細胞接受域圓的直徑通常都較感光細胞圓形接受域之直徑為小",
-    "不論細胞具有on-center/off-surround或off-center/on-surround的接受域，對於解析光刺激究竟出現在甚麼位置 （或稱空間解像力）都有貢獻。off-surround可能是由鄰近細胞的側抑制（lateral inhibition）所造成"
+    "細胞接受域的形狀是由光點在完全黑暗的視野中游移測試得知，當光點刺激出現的位置可改變該細胞在黑暗（或光點游移至該位置前）時所呈現的電位活動，即定義為該細胞的接受域",
+    "相鄰的兩細胞，其接受域的形狀及大小，通常較空間分布位置相隔遙遠的兩細胞更為相似；相鄰兩細胞其接受域發生重疊的程度，通常也較空間分布位置相隔遙遠的兩細胞為高",
+    "感光細胞（包括桿細胞及椎細胞）及節細胞的接受域都是圓形，後者甚至會出現光刺激之效果相反或互相拮抗之細胞電位活動反應的同心圓分布型態。節細胞接受域圓的直徑通常都較感光細胞圓形接受域之直徑為小",
+    "不論細胞具有on-center/off-surround或off-center/on-surround的接受域，對於解析光刺激究竟出現在甚麼位置（或稱空間解像力）都有貢獻。off-surround可能是由鄰近細胞的側抑制（lateral inhibition）所造成"
    ],
    "a": 2,
    "exp": "✅ (C) 最不適當：方向弄反了——節細胞的接受域是由許多感光細胞經雙極細胞匯聚而成，直徑必然「大於」單一感光細胞的接受域，這正是周邊視網膜解析度較差（匯聚比例高）的原因。\n❌ (A) 適當：以光點在暗適應視野中游移、觀察能否改變該細胞電位活動，正是測定接受域的標準方法。\n❌ (B) 適當：視網膜有地形對應性，相鄰細胞的接受域相似且重疊程度高。\n❌ (D) 適當：中心–周邊拮抗提升邊界對比與空間解析度，周邊的抑制來自水平細胞的側抑制。\n📚 出處：Kandel《Principles of Neural Science》第 6 版，視覺處理章。"
@@ -734,7 +734,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "個案因長期酗酒而出現有突然想不起來本來計畫好要做的事情、想不起來一個名字熟識的人其臉孔的特徵、 想用過去學過的詞彙來進行溝通，卻怎麼也想不起來那些詞彙要怎麼說等症狀的Korsakoff syndrome，但該個 案長久以來所建立的聽覺相關記憶卻無明顯缺損。下列何項腦區和該個案之功能缺損症狀最不相關？",
+   "q": "個案因長期酗酒而出現有突然想不起來本來計畫好要做的事情、想不起來一個名字熟識的人其臉孔的特徵、想用過去學過的詞彙來進行溝通，卻怎麼也想不起來那些詞彙要怎麼說等症狀的Korsakoff syndrome，但該個案長久以來所建立的聽覺相關記憶卻無明顯缺損。下列何項腦區和該個案之功能缺損症狀最不相關？",
    "o": [
     "prefrontal cortex",
     "parahippocampal cortex",
@@ -818,7 +818,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med1'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "某病人患有B細胞無法形成漿細胞（plasma cells）之罕見免疫疾病，則其最有可能缺乏下列那一個細胞激素 （cytokine）？",
+   "q": "某病人患有B細胞無法形成漿細胞（plasma cells）之罕見免疫疾病，則其最有可能缺乏下列那一個細胞激素（cytokine）？",
    "o": [
     "type 1 interferons",
     "type 2 interferons",
@@ -860,7 +860,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "一位在跳跳繩的同學每分鐘的耗氧量為1.9 L，若其動脈血中的氧含量約為188 mL/L，而其靜脈血中的氧含量 約為134 mL/L，則其cardiac output約為多少L/min？",
+   "q": "一位在跳跳繩的同學每分鐘的耗氧量為1.9 L，若其動脈血中的氧含量約為188 mL/L，而其靜脈血中的氧含量約為134 mL/L，則其cardiac output約為多少L/min？",
    "o": [
     "17.5",
     "35",
@@ -902,7 +902,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med1'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "相較於正常換氣（normal ventilation），過度換氣（hyperventilation）時可見：①肺泡內氧分壓（PO₂）顯著 上升 ②肺泡內二氧化碳分壓（PCO₂）顯著下降 ③體動脈血中二氧化碳總含量（total content of CO2）顯著 下降",
+   "q": "相較於正常換氣（normal ventilation），過度換氣（hyperventilation）時可見：①肺泡內氧分壓（PO₂）顯著 上升 ②肺泡內二氧化碳分壓（PCO₂）顯著下降 ③體動脈血中二氧化碳總含量（total content of CO2）顯著下降",
    "o": [
     "僅①②",
     "僅②③",
@@ -958,7 +958,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med1'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "成年男性之血漿中菊糖（inulin）濃度為0.25 mg/mL、尿液流量為0.6 mL/min、尿液中菊糖濃度為35 mg/mL， 則此人之菊糖清除率為多少mL/min？",
+   "q": "成年男性之血漿中菊糖（inulin）濃度為0.25 mg/mL、尿液流量為0.6 mL/min、尿液中菊糖濃度為35 mg/mL，則此人之菊糖清除率為多少mL/min？",
    "o": [
     "84",
     "106",
@@ -1018,7 +1018,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med1'] = {
    "o": [
     "口渴與否，主要與血液滲透壓和細胞外液容積的變化有關",
     "健康人從靜脈注射高張食鹽水，會使抗利尿荷爾蒙（ADH）分泌減少，並造成口渴",
-    "細胞外液容積下降，會影響腎素（renin）分泌，造成血中血管張力素II（angiotensin II）濃度升高，刺激口 渴反應",
+    "細胞外液容積下降，會影響腎素（renin）分泌，造成血中血管張力素II（angiotensin II）濃度升高，刺激口渴反應",
     "改變細胞外液容積，不一定會改變血液滲透壓，兩者沒有絕對依存關係"
    ],
    "a": 1,
@@ -1042,7 +1042,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "在一個符合Michaelis-Menten equation的酵素催化反應中，當受質（substrate）濃度遠大於Michaelis常數 （KM）時，此反應會近似於幾級化學反應？",
+   "q": "在一個符合Michaelis-Menten equation的酵素催化反應中，當受質（substrate）濃度遠大於Michaelis常數（KM）時，此反應會近似於幾級化學反應？",
    "o": [
     "零級反應（zero-order reaction）",
     "一級反應（first-order reaction）",
@@ -1322,7 +1322,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med1'] = {
    "n": 94,
    "pt": 1,
    "type": "single",
-   "q": "雙醣分子（disaccharide）為兩個單醣分子（monosaccharide）依照特定的方式組合，經縮合反應除去一個水分 子而形成。下列何者為麥芽糖（maltose）？",
+   "q": "雙醣分子（disaccharide）為兩個單醣分子（monosaccharide）依照特定的方式組合，經縮合反應除去一個水分子而形成。下列何者為麥芽糖（maltose）？",
    "o": [
     "Glcα(1→2)Fru",
     "Galβ(1→4)Glc",
@@ -1382,7 +1382,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med1'] = {
    "o": [
     "支鏈胺基酸包括白胺酸（leucine）、異白胺酸（isoleucine）與離胺酸（lysine）",
     "肌肉組織中BCAA aminotransferase活性較肝臟組織高",
-    "楓糖尿症（maple syrup urine disease）導因於粒線體中branched-chain α-keto acid dehydrogenase complex功能 缺失",
+    "楓糖尿症（maple syrup urine disease）導因於粒線體中branched-chain α-keto acid dehydrogenase complex功能缺失",
     "支鏈胺基酸代謝過程會產生NADH與FADH₂"
    ],
    "a": 0,
@@ -1406,7 +1406,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med1'] = {
    "n": 100,
    "pt": 1,
    "type": "single",
-   "q": "粒線體的膜電位差對於ATP synthase（complex V）所催化的ATP合成是必需的，當一對電子從NADH藉由電 子傳遞鏈轉移到氧分子（O₂）的過程中，下列敘述何者正確？",
+   "q": "粒線體的膜電位差對於ATP synthase（complex V）所催化的ATP合成是必需的，當一對電子從NADH藉由電子傳遞鏈轉移到氧分子（O₂）的過程中，下列敘述何者正確？",
    "o": [
     "Complex I會將4個氫離子移轉到細胞質",
     "Complex II會將2個氫離子移轉到粒線體內外膜間隙（intermembrane space）",

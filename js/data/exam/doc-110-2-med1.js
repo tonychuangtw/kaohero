@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "若動眼神經完全麻痺（complete oculomotor nerve palsy），但滑車神經（trochlear nerve）及外旋神經 （abducent nerve）並未受損，則病患受影響的眼球瞳孔會朝向？",
+   "q": "若動眼神經完全麻痺（complete oculomotor nerve palsy），但滑車神經（trochlear nerve）及外旋神經（abducent nerve）並未受損，則病患受影響的眼球瞳孔會朝向？",
    "o": [
     "正上方",
     "內上方",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "來自薦部的副交感節前神經（preganglionic parasympathetic fiber），主要經由下列何者進入骨盆神經叢 （pelvic nerve plexus）？",
+   "q": "來自薦部的副交感節前神經（preganglionic parasympathetic fiber），主要經由下列何者進入骨盆神經叢（pelvic nerve plexus）？",
    "o": [
     "腹下神經（hypogastric nerve）",
     "陰部神經（pudendal nerve）",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "下列何種細胞膜結合（membrane junctions）可最嚴格管控正常消化道上皮細胞對管腔內胺基酸、葡萄糖等物 質的吸收？",
+   "q": "下列何種細胞膜結合（membrane junctions）可最嚴格管控正常消化道上皮細胞對管腔內胺基酸、葡萄糖等物質的吸收？",
    "o": [
     "緊密結合（tight junction）",
     "間隙結合（gap junction）",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "有關丘腦神經核和具特定功能大腦皮質區的直接或單一突觸（direct or monosynaptic）聯絡配對，下列何項錯 誤？",
+   "q": "有關丘腦神經核和具特定功能大腦皮質區的直接或單一突觸（direct or monosynaptic）聯絡配對，下列何項錯誤？",
    "o": [
     "側膝核（lateral geniculate nucleus）和初級視覺皮質（primary visual cortex）",
     "腹後側核（ventral posterior lateral nucleus）和初級感覺皮質（primary somatosensory cortex）",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "雖聽不懂醫囑和指示，當一位術後產生劇烈疼痛感的病人發現按壓一個白色的鈕能使醫護人員事先準備的 fentanyl溶液自動直接注入自己的靜脈，並產生某種感覺後，術後病人就開始快速而持續的按壓那一顆白色的 鈕。病人並不知道在術後第二週後，fentanyl溶液已被移除，卻仍不時快速的按壓那一顆白色的鈕。對這個病 人而言，fentanyl溶液最不可能的角色為：",
+   "q": "雖聽不懂醫囑和指示，當一位術後產生劇烈疼痛感的病人發現按壓一個白色的鈕能使醫護人員事先準備的 fentanyl溶液自動直接注入自己的靜脈，並產生某種感覺後，術後病人就開始快速而持續的按壓那一顆白色的鈕。病人並不知道在術後第二週後，fentanyl溶液已被移除，卻仍不時快速的按壓那一顆白色的鈕。對這個病人而言，fentanyl溶液最不可能的角色為：",
    "o": [
     "止痛劑（analgesic）",
     "反安慰劑（nocebo）",
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "假設氯離子的平衡電位為–70 mV，鉀離子的平衡電位為–80 mV，靜止膜電位是–75 mV，在這種情況下打開 氯離子或鉀離子通道，細胞膜電位會如何改變？",
+   "q": "假設氯離子的平衡電位為–70 mV，鉀離子的平衡電位為–80 mV，靜止膜電位是–75 mV，在這種情況下打開氯離子或鉀離子通道，細胞膜電位會如何改變？",
    "o": [
     "打開氯離子通道會去極化，打開鉀離子通道會過極化",
     "打開氯離子通道會過極化，打開鉀離子通道會去極化",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "SA node在產生動作電位前，有一段pacemaker potential，下列那一狀況是造成此一緩慢上升電位產生的主要原 因？",
+   "q": "SA node在產生動作電位前，有一段pacemaker potential，下列那一狀況是造成此一緩慢上升電位產生的主要原因？",
    "o": [
     "鈉離子與鈣離子流入",
     "鈉離子流入，鈣離子流出",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "若以一條繩線緊綁某根手指頭根部1～2分鐘後，移除該繩線後會發現該手指因短暫血流增加而變紅，這現象 最主要是下列何種局部控制機制所致？",
+   "q": "若以一條繩線緊綁某根手指頭根部1～2分鐘後，移除該繩線後會發現該手指因短暫血流增加而變紅，這現象最主要是下列何種局部控制機制所致？",
    "o": [
     "主動性充血（active hyperemia）",
     "反應性充血（reactive hyperemia）",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "林小明跌倒受傷引起失血，但平均動脈壓卻無明顯改變。這是因為此時體內為了維持循環系統正常運作，啟 動了一些恆定（homeostasis）機制。這些機制最不可能包括下列何項？",
+   "q": "林小明跌倒受傷引起失血，但平均動脈壓卻無明顯改變。這是因為此時體內為了維持循環系統正常運作，啟動了一些恆定（homeostasis）機制。這些機制最不可能包括下列何項？",
    "o": [
     "增加血漿中腎上腺素對竇房結作用",
     "減少微動脈半徑",
@@ -836,7 +836,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
     "每次心跳時，只有部分心肌細胞受到活化，進行收縮",
     "心肌細胞不反應期（refractory period）的時間大約和其動作電位的高原期持續時間相等",
     "心室收縮末期容積（end-systolic volume）時的肌肉長度，與心搏量（stroke volume）的關係成正比",
-    "心室等容舒張期（isovolumetric ventricular relaxation），心室肌細胞是處於可產生最大收縮力之最佳長度 （optimal length）"
+    "心室等容舒張期（isovolumetric ventricular relaxation），心室肌細胞是處於可產生最大收縮力之最佳長度（optimal length）"
    ],
    "a": 1,
    "exp": "✅ (B) 正確：心肌的不反應期長度與動作電位的高原期相當（約 250 至 300 毫秒），因此心肌不會像骨骼肌那樣產生強直收縮——這是心臟能持續泵血的保障。\n❌ (A) 心肌細胞由間盤的間隙接合相連成合胞體，一次收縮是「全部」心肌一起活化，不是部分。\n❌ (C) 決定每跳輸出量的是「舒張末期」容積（前負荷），不是收縮末期容積。\n❌ (D) 等容舒張期心室正在放鬆、容積最小；肌纖維最接近最佳長度的是舒張末期。\n📚 出處：Guyton《Textbook of Medical Physiology》第 14 版，心肌生理章。"
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "甲、乙兩試管內含有相同的正常人體血液，分別灌入氣體使得兩者血液之氧分壓（PO₂）均為40 mmHg，甲 試管內血液之二氧化碳分壓（PCO₂）為40 mmHg，乙試管內血液之二氧化碳分壓為46 mmHg。下列敘述何者 正確？",
+   "q": "甲、乙兩試管內含有相同的正常人體血液，分別灌入氣體使得兩者血液之氧分壓（PO₂）均為40 mmHg，甲試管內血液之二氧化碳分壓（PCO₂）為40 mmHg，乙試管內血液之二氧化碳分壓為46 mmHg。下列敘述何者正確？",
    "o": [
     "甲、乙兩試管內血液之氧氣總含量（total oxygen content）相同",
     "甲試管內血漿（plasma）含有的氧氣量比乙試管更多",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "在distal convoluted tubule的靠管腔（tubular lumen）側的細胞膜上，對鈉再吸收的同向運輸子（cotransporter） 的運轉，最有賴於在靠組織間液（interstitial fluid）側的細胞膜上何種通道之搭配？",
+   "q": "在distal convoluted tubule的靠管腔（tubular lumen）側的細胞膜上，對鈉再吸收的同向運輸子（cotransporter）的運轉，最有賴於在靠組織間液（interstitial fluid）側的細胞膜上何種通道之搭配？",
    "o": [
     "鉀離子通道（K⁺ channel）",
     "氯離子通道（Cl⁻ channel）",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "有關腎上腺皮質促素（adrenocorticotropic hormone, ACTH）調控皮質醇（cortisol）分泌的敘述，下列何者正 確？",
+   "q": "有關腎上腺皮質促素（adrenocorticotropic hormone, ACTH）調控皮質醇（cortisol）分泌的敘述，下列何者正確？",
    "o": [
     "ACTH主要是以phospholipase C作為第二信使（second messenger）傳遞訊息",
     "ACTH促使膽固醇進入平滑內質網內合成皮質醇",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "進食最主要可刺激腸道內分泌細胞（enteroendocrine cells）分泌下列何種物質來促進胰臟分泌胰島素 （insulin）？",
+   "q": "進食最主要可刺激腸道內分泌細胞（enteroendocrine cells）分泌下列何種物質來促進胰臟分泌胰島素（insulin）？",
    "o": [
     "腎上腺素（epinephrine/adrenaline）",
     "二肽基肽酶-4（dipeptidyl peptidase 4, DPP-4）",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是促進膽固醇進入粒線體以啟動類固醇生成（steroidogenesis）之重要因子，且其基因缺失會導致先 天性腎上腺增生症（congenital lipoid adrenal hyperplasia）？",
+   "q": "下列何者是促進膽固醇進入粒線體以啟動類固醇生成（steroidogenesis）之重要因子，且其基因缺失會導致先天性腎上腺增生症（congenital lipoid adrenal hyperplasia）？",
    "o": [
     "膽固醇酯酶（cholesterol esterase）",
     "低密度脂蛋白受器（low-density lipoprotein receptor, LDLR）",
@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "黃體生成素受器（LH receptor）缺失的男性，其精子生成（spermatogenesis）能力低，此顯示下列何者具有參 與調節精子生成的重要性？",
+   "q": "黃體生成素受器（LH receptor）缺失的男性，其精子生成（spermatogenesis）能力低，此顯示下列何者具有參與調節精子生成的重要性？",
    "o": [
     "抑制素（inhibin）",
     "皮質素（cortisol）",
@@ -1027,7 +1027,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "女性因幾乎無月經週期而求診，經檢查發現其卵巢幾乎沒有空腔濾泡（antral follicles），血液雄性素 （androgen）含量正常而雌性素（estrogen）低落；此最可能是因為缺乏下列何者所致？",
+   "q": "女性因幾乎無月經週期而求診，經檢查發現其卵巢幾乎沒有空腔濾泡（antral follicles），血液雄性素（androgen）含量正常而雌性素（estrogen）低落；此最可能是因為缺乏下列何者所致？",
    "o": [
     "黃體生成素（LH）",
     "濾泡促素（FSH）",
@@ -1041,7 +1041,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "氧氣和肌紅蛋白（myoglobin）結合時，蛋白質上的何種胺基酸會和此氧分子形成氫鍵，使氧分子結合更為穩 定？",
+   "q": "氧氣和肌紅蛋白（myoglobin）結合時，蛋白質上的何種胺基酸會和此氧分子形成氫鍵，使氧分子結合更為穩定？",
    "o": [
     "serine",
     "histidine",
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "缺乏phenylalanine hydroxylase會造成苯丙酮尿症。phenylalanine hydroxylase催化由phenylalanine生成tyrosine， 下列何種輔酶為反應所必需？",
+   "q": "缺乏phenylalanine hydroxylase會造成苯丙酮尿症。phenylalanine hydroxylase催化由phenylalanine生成tyrosine，下列何種輔酶為反應所必需？",
    "o": [
     "tetrahydrobiopterin",
     "biotin",
@@ -1335,7 +1335,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "n": 95,
    "pt": 1,
    "type": "single",
-   "q": "酪胺酸（tyrosine）與苯丙胺酸（phenylalanine）在體內皆可經由酵素催化形成反丁烯二酸（fumarate）或乙醯 乙酸（acetoacetate），這兩種胺基酸具有下列何種特性？",
+   "q": "酪胺酸（tyrosine）與苯丙胺酸（phenylalanine）在體內皆可經由酵素催化形成反丁烯二酸（fumarate）或乙醯乙酸（acetoacetate），這兩種胺基酸具有下列何種特性？",
    "o": [
     "絕對葡萄糖生成性（glucogenic）",
     "絕對生酮性（ketogenic）",
@@ -1363,7 +1363,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med1'] = {
    "n": 97,
    "pt": 1,
    "type": "single",
-   "q": "在粒線體參與的細胞凋亡中，下列那一個蛋白質由粒線體釋放至細胞質並參與凋亡複合體（apoptosome）的 形成？",
+   "q": "在粒線體參與的細胞凋亡中，下列那一個蛋白質由粒線體釋放至細胞質並參與凋亡複合體（apoptosome）的形成？",
    "o": [
     "cytochrome a",
     "cytochrome c",

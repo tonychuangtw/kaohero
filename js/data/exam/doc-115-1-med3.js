@@ -22,7 +22,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "q": "有關衰弱（frailty）的量表或測量工具，下列何者錯誤？",
    "o": [
     "Linda Fried. Physical Frailty Index，≧1 分即為衰弱",
-    "Kenneth Rockwood Cumulative Deficit Frailty Index 要評估許多面向，分數的算法是（有缺損的面向總 數／評估的面向總數）得到一個 0～1 的分數",
+    "Kenneth Rockwood Cumulative Deficit Frailty Index 要評估許多面向，分數的算法是（有缺損的面向總數／評估的面向總數）得到一個 0～1 的分數",
     "Venerable Elder Survey 13 工具，≧3 分即為衰弱",
     "Strawbridge 等人 1994 年設計的 Frailty Measure，problem/difficulties in≧2 domains 即為衰弱"
    ],
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "王先生，68 歲，罹患晚期轉移性肺癌，近一週因無法口服進食而改由鼻胃管灌食，目前住進安寧病房。原先 使用口服長效嗎啡控制慢性骨轉移疼痛已有良好效果。今日因疾病惡化無法再吞嚥藥物，但仍持續表示疼痛 「像刀割一樣痛到睡不著」。如果身為安寧病房醫療團隊住院醫師，下一步最適當的疼痛處理策略為何？",
+   "q": "王先生，68 歲，罹患晚期轉移性肺癌，近一週因無法口服進食而改由鼻胃管灌食，目前住進安寧病房。原先使用口服長效嗎啡控制慢性骨轉移疼痛已有良好效果。今日因疾病惡化無法再吞嚥藥物，但仍持續表示疼痛「像刀割一樣痛到睡不著」。如果身為安寧病房醫療團隊住院醫師，下一步最適當的疼痛處理策略為何？",
    "o": [
     "停用嗎啡，改以 NSAIDs 貼片治療以減少副作用",
     "改為嗎啡靜脈輸注或皮下持續給藥，並依先前口服劑量進行等效轉換",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "史帝芬－強生氏症候群（Stevens-Johnson syndrome, SJS）及中毒性表皮壞死鬆解症（toxic epidermal necrolysis, TEN）是具致命危險的嚴重藥物過敏。在臺灣漢族血統者（Han Chinese），使用 allopurinol 而 引起 SJS/TEN 嚴重皮膚不良反應與下列那一個 HLA 基因型的相關性最高？",
+   "q": "史帝芬－強生氏症候群（Stevens-Johnson syndrome, SJS）及中毒性表皮壞死鬆解症（toxic epidermal necrolysis, TEN）是具致命危險的嚴重藥物過敏。在臺灣漢族血統者（Han Chinese），使用 allopurinol 而引起 SJS/TEN 嚴重皮膚不良反應與下列那一個 HLA 基因型的相關性最高？",
    "o": [
     "HLA-B*15:02",
     "HLA-B*31:01",
@@ -91,10 +91,10 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "type": "single",
    "q": "有關缺血性心臟病（ischemic heart disease, IHD）診斷方式之敘述，下列何者最不適當？",
    "o": [
-    "運動式心電圖是診斷 IHD 的工具之一，雖然有萬分之一的死亡風險，但只要有適當人員、設備在場，且限制 心率上限，於無併發症之心肌梗塞一週後即可進行檢查",
+    "運動式心電圖是診斷 IHD 的工具之一，雖然有萬分之一的死亡風險，但只要有適當人員、設備在場，且限制心率上限，於無併發症之心肌梗塞一週後即可進行檢查",
     "當病人因關節疾病、衰弱等原因無法進行運動測試時，可安排如：adenosine thallium 201 scan、 dobutamine stress 等影像學檢查",
     "當使用電腦斷層成像計算 Agatston score 以估測冠脈斑塊鈣化程度時，並不需要注射顯影劑",
-    "診斷性心導管冠脈造影雖具侵入性，但可早期確診 IHD 以進行相關治療，因此有助減少穩定性心絞痛病人之 心絞痛症狀、心肌梗塞及死亡之風險"
+    "診斷性心導管冠脈造影雖具侵入性，但可早期確診 IHD 以進行相關治療，因此有助減少穩定性心絞痛病人之心絞痛症狀、心肌梗塞及死亡之風險"
    ],
    "a": 3,
    "exp": "✅ (D) 診斷性心導管冠脈造影可早期確診而減少穩定性心絞痛病人的症狀、心肌梗塞及死亡風險（此敘述最不適當）：COURAGE 與 ISCHEMIA 等大型試驗顯示，穩定性冠心病在最佳藥物治療的基礎上，例行性介入並未降低心肌梗塞與死亡率；且「檢查」本身是診斷工具，不具治療效益。\n❌ (A) 運動心電圖有極低死亡風險，無併發症心肌梗塞一週後可進行：正確，屬次極量運動測試的標準做法。\n❌ (B) 無法運動者可安排藥物負荷影像檢查：正確，如 adenosine 或 dobutamine 負荷檢查。\n❌ (C) 計算冠狀動脈鈣化分數不需注射顯影劑：正確，是非顯影的低劑量電腦斷層檢查。\n📚 出處：COURAGE trial, N Engl J Med 2007；ISCHEMIA trial, N Engl J Med 2020；2021 ACC/AHA《Guideline for the Evaluation and Diagnosis of Chest Pain》。"
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列何項臨床狀況，發生肺栓塞（pulmonary embolism）且經過治療一段時間後，如果停用抗凝血藥物，其再 發生靜脈血栓栓塞（venous thromboembolism）的風險最低？",
+   "q": "下列何項臨床狀況，發生肺栓塞（pulmonary embolism）且經過治療一段時間後，如果停用抗凝血藥物，其再發生靜脈血栓栓塞（venous thromboembolism）的風險最低？",
    "o": [
     "活動性癌症（active cancer）",
     "長途飛行（long-haul flight）",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "40 歲男性有 10 年心悸病史未妥善就醫，近一星期症狀加重，呼吸困難。到院時，BMI=41 kg/m²， BP 126/72 mmHg，HR 141/min，RR 28/min，Temp 36.90 ℃，SpO2 97％，無貧血，甲狀腺觸診未有異常，未有第三心音 及心雜音，肝脾不大，無腹水，雙下肢微腫。相關檢查如附圖。抽血報告如下：NT Pro-BNP 2470 pg/mL， Troponin T 0.019 ng/mL，D-dimer 20 mg/L FEU，ALT 196 U/L。下列何項診斷最符合目前狀況？",
+   "q": "40 歲男性有 10 年心悸病史未妥善就醫，近一星期症狀加重，呼吸困難。到院時，BMI=41 kg/m²， BP 126/72 mmHg，HR 141/min，RR 28/min，Temp 36.90 ℃，SpO2 97％，無貧血，甲狀腺觸診未有異常，未有第三心音及心雜音，肝脾不大，無腹水，雙下肢微腫。相關檢查如附圖。抽血報告如下：NT Pro-BNP 2470 pg/mL， Troponin T 0.019 ng/mL，D-dimer 20 mg/L FEU，ALT 196 U/L。下列何項診斷最符合目前狀況？",
    "o": [
     "急性心肌炎",
     "高血壓心臟病",
@@ -160,7 +160,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "58 歲男性，有慢性肺病和糖尿病病史，住院期間診斷為多重起源心房心搏過速（multifocal atrial tachycardia, MAT）。心電圖顯示 130 bpm 的心率，並有三種不同形態的 P 波。血液報告顯示正常的凝血功 能，並未使用抗凝劑。關於 MAT 的血栓風險，下列敘述何者最適當？",
+   "q": "58 歲男性，有慢性肺病和糖尿病病史，住院期間診斷為多重起源心房心搏過速（multifocal atrial tachycardia, MAT）。心電圖顯示 130 bpm 的心率，並有三種不同形態的 P 波。血液報告顯示正常的凝血功能，並未使用抗凝劑。關於 MAT 的血栓風險，下列敘述何者最適當？",
    "o": [
     "MAT 的血栓風險類似於心房顫動（atrial fibrillation, AF）",
     "MAT 的血栓風險目前缺乏大型臨床試驗證實",
@@ -190,10 +190,10 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "type": "single",
    "q": "心導管檢查可用於冠狀動脈心臟病之診斷，下列敘述何者最不適當？",
    "o": [
-    "於血管攝影時，冠狀動脈左前降支可能受心肌橋（myocardial bridge）壓迫，在心收縮期變細、舒張期恢 復正常",
+    "於血管攝影時，冠狀動脈左前降支可能受心肌橋（myocardial bridge）壓迫，在心收縮期變細、舒張期恢復正常",
     "當冠狀動脈嚴重狹窄時，狹窄遠端血流會減少，以致顯影劑僅能微量充盈遠端血管，此種情況可定義為 TIMI 三級血流",
-    "血管內超音波（intravascular ultrasound, IVUS）及光學同調斷層攝影（optic coherence tomography, OCT）等檢查工具，可送入冠狀動脈內進行細部觀測，而 OCT 之空間解析度高於 IVUS，但可觀察之範圍深度 較淺",
-    "血流儲備分數（fractional flow reserve, FFR）實際上是測量狹窄遠端及近端的壓力比值，在以藥物引發 最大充血（maximal hyperemia）情況下，若 FFR＜0.8 表示病灶狹窄程度顯著，具有影響血行動力學之意義"
+    "血管內超音波（intravascular ultrasound, IVUS）及光學同調斷層攝影（optic coherence tomography, OCT）等檢查工具，可送入冠狀動脈內進行細部觀測，而 OCT 之空間解析度高於 IVUS，但可觀察之範圍深度較淺",
+    "血流儲備分數（fractional flow reserve, FFR）實際上是測量狹窄遠端及近端的壓力比值，在以藥物引發最大充血（maximal hyperemia）情況下，若 FFR＜0.8 表示病灶狹窄程度顯著，具有影響血行動力學之意義"
    ],
    "a": 1,
    "exp": "✅ (B) 顯影劑僅能微量充盈遠端血管可定義為 TIMI 三級血流（此敘述最不適當）：TIMI 分級中 3 級代表「完全且正常的灌流」；顯影劑僅能微量通過而遠端充盈緩慢者屬「TIMI 1 級」（滲透而無灌流）或 2 級。\n❌ (A) 心肌橋在收縮期壓迫左前降支而變細、舒張期恢復：正確，是典型的擠壓現象（milking effect）。\n❌ (C) 光學同調斷層攝影空間解析度高於血管內超音波但穿透深度較淺：正確，OCT 解析度約 10～20 微米，但需以顯影劑排除血液且穿透力較差。\n❌ (D) 血流儲備分數＜0.8 表示狹窄具血行動力學意義：正確，是決定是否介入的功能性判準。\n📚 出處：Braunwald《Heart Disease》第 12 版，心導管與冠脈生理評估章；FAME trial, N Engl J Med 2009。"
@@ -204,9 +204,9 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "type": "single",
    "q": "有關核醫心肌灌注掃描，下列敘述何者最不適當？",
    "o": [
-    "壓力催迫（stress）後，肺部攝取量增加（lung uptake），如附圖所示，可能代表嚴重且冠狀動脈多條血 管阻塞",
+    "壓力催迫（stress）後，肺部攝取量增加（lung uptake），如附圖所示，可能代表嚴重且冠狀動脈多條血管阻塞",
     "在壓力測試後，若觀察到短暫左心室擴大，可能與冠狀動脈多條血管阻塞有關",
-    "壓力催迫（stress）後肺部攝取量增加和短暫左心室擴大，對於冠狀動脈疾病的診斷專一性，比大區域或多 處血管分布區域出現可逆性灌流缺損更高",
+    "壓力催迫（stress）後肺部攝取量增加和短暫左心室擴大，對於冠狀動脈疾病的診斷專一性，比大區域或多處血管分布區域出現可逆性灌流缺損更高",
     "在心臟以外區域若有 Thallium-201 同位素蓄積，如附圖箭頭所示，有可能是乳房腫瘤"
    ],
    "a": 2,
@@ -234,7 +234,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "q": "關於消化性潰瘍治療用藥，下列何者錯誤？",
    "o": [
     "可使用 sucralfate 一天服用 4 次，每次 1 g",
-    "乙型組織胺受器（H2 receptor）拮抗劑 cimetidine，因其成分受到 N-nitrosodimethylamine 污染，具致癌 性已被下架停用",
+    "乙型組織胺受器（H2 receptor）拮抗劑 cimetidine，因其成分受到 N-nitrosodimethylamine 污染，具致癌性已被下架停用",
     "使用氫離子幫浦阻斷劑（proton pump inhibitor）會造成血中胃泌素（gastrin）上升",
     "使用氫離子幫浦阻斷劑（proton pump inhibitor）數個月，發生腹瀉，要懷疑有無困難梭菌（Clostridium difficile）感染"
    ],
@@ -249,7 +249,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "o": [
     "世界衛生組織建議僅對高危險成人施打 HBV 疫苗",
     "抗病毒治療使慢性 HBV 感染者血中 HBV DNA 持續陰性，可降低 HCC 發生風險",
-    "HCV 感染患者達到持續病毒學反應 sustained virological response（SVR），肝硬化患者 HCC 風險可完全 消除",
+    "HCV 感染患者達到持續病毒學反應 sustained virological response（SVR），肝硬化患者 HCC 風險可完全消除",
     "兒童及新生兒無需接種 HBV 疫苗，因其 HCC 風險極低"
    ],
    "a": 1,
@@ -305,8 +305,8 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "o": [
     "闌尾切除（appendectomy）對於潰瘍性大腸炎（ulcerative colitis）的發生有保護作用",
     "三分之一的克隆氏症患者有肛周疾病，表現為直腸周瘻管、肛裂、膿腫和肛門狹窄",
-    "中毒性巨結腸（toxic megacolon）通常發生於嚴重潰瘍性大腸炎病患，其定義為左側結腸直徑大於 6 公分 且失去結腸袋（haustration）構造",
-    "約 10～30％的克隆氏症患者會在病程中的某段時間發生腹腔或骨盆腔膿腫。穿孔造成的腹膜炎，尤其是結 腸性腹膜炎，可能會致命"
+    "中毒性巨結腸（toxic megacolon）通常發生於嚴重潰瘍性大腸炎病患，其定義為左側結腸直徑大於 6 公分且失去結腸袋（haustration）構造",
+    "約 10～30％的克隆氏症患者會在病程中的某段時間發生腹腔或骨盆腔膿腫。穿孔造成的腹膜炎，尤其是結腸性腹膜炎，可能會致命"
    ],
    "a": 2,
    "exp": "✅ (C) 中毒性巨結腸的定義為「左側」結腸直徑大於 6 公分（此敘述錯誤）：診斷標準是「橫結腸」直徑超過 6 公分（部分文獻採 5.5 公分）並失去結腸袋，同時合併全身毒性表現（發燒、心搏過速、白血球增多、脫水或電解質異常）。\n❌ (A) 闌尾切除對潰瘍性大腸炎的發生具保護作用：正確，是流行病學上一致觀察到的現象（相對地，闌尾切除與克隆氏病風險增加相關）。\n❌ (B) 三分之一克隆氏症患者有肛周疾病：正確，肛周瘻管與膿瘍是其標誌性表現。\n❌ (D) 約 10～30% 克隆氏症患者會發生腹腔或骨盆腔膿瘍：正確，源於其全層性發炎與穿透性病灶。\n📚 出處：Harrison《Principles of Internal Medicine》第 21 版，發炎性腸道疾病章；ECCO 指引。"
@@ -385,7 +385,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "診斷間質性膀胱炎（interstitial cystitis/bladder pain syndrome, IC/BPS）通常要求症狀持續至少多久 時間？",
+   "q": "診斷間質性膀胱炎（interstitial cystitis/bladder pain syndrome, IC/BPS）通常要求症狀持續至少多久時間？",
    "o": [
     "1 週",
     "6 週",
@@ -401,7 +401,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "type": "single",
    "q": "下列關於各種類型結石形成之敘述，何者錯誤？",
    "o": [
-    "草酸鈣結石（calcium oxalate stones）的危險因子，包括較高的尿鈣濃度、較高的尿草酸濃度以及較低的 尿檸檬酸濃度。在生理範圍內，這種結石類型對尿液酸鹼值（pH）並不敏感",
+    "草酸鈣結石（calcium oxalate stones）的危險因子，包括較高的尿鈣濃度、較高的尿草酸濃度以及較低的尿檸檬酸濃度。在生理範圍內，這種結石類型對尿液酸鹼值（pH）並不敏感",
     "磷酸鈣結石（calcium phosphate stones）的危險因子，包括較高的尿鈣濃度及較低的尿檸檬酸濃度",
     "尿酸結石（uric acid stone）的危險因子為持續偏低的尿液酸鹼值（低 pH）以及較高的尿酸排泄量",
     "胱胺酸結石（cystine stones）的危險因子，包括較高的尿鈣濃度以及較低的尿檸檬酸濃度"
@@ -430,7 +430,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "q": "有關慢性腎臟病的治療，下列何者最適當？",
    "o": [
     "慢性腎臟病患者合併高血壓，其降血壓藥物首選為乙型腎上腺交感神經阻斷劑（beta blocker）",
-    "糖尿病慢性腎臟病患者使用第 2 型鈉–葡萄糖共同轉運蛋白抑制劑（SGLT2 inhibitor）可有效降低腎功能 衰退",
+    "糖尿病慢性腎臟病患者使用第 2 型鈉–葡萄糖共同轉運蛋白抑制劑（SGLT2 inhibitor）可有效降低腎功能衰退",
     "患有重度蛋白尿之糖尿病慢性腎臟病患者，最好合併使用血管張力素轉化酶抑制劑（ACEi）和血管張力素Ⅱ 型受體拮抗劑（ARB）來治療",
     "患有腎病症候群之慢性腎臟病患者，應採用高蛋白飲食療法以矯正低蛋白血症"
    ],
@@ -469,7 +469,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "關於 calcium pyrophosphate deposition（CPPD）和 calcium apatite deposition（CAD）結晶引起的關節 炎之敘述，下列何者最適當？",
+   "q": "關於 calcium pyrophosphate deposition（CPPD）和 calcium apatite deposition（CAD）結晶引起的關節炎之敘述，下列何者最適當？",
    "o": [
     "CPPD 的關節炎好發在年輕族群",
     "年輕族群有 CPPD 疾病常合併其它代謝的疾病",
@@ -525,7 +525,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "一名骨肉瘤的年輕病人，手術後進行高劑量 methotrexate 的輔助性化療，3 天後出現黏膜炎、輕度骨髓抑制 及血中 methotrexate 濃度偏高（＞10⁻⁷ M）且腎功能惡化，尿液偏酸性。除持續監測血中 methotrexate 濃 度外，下列處置何者最適合？",
+   "q": "一名骨肉瘤的年輕病人，手術後進行高劑量 methotrexate 的輔助性化療，3 天後出現黏膜炎、輕度骨髓抑制 及血中 methotrexate 濃度偏高（＞10⁻⁷ M）且腎功能惡化，尿液偏酸性。除持續監測血中 methotrexate 濃度外，下列處置何者最適合？",
    "o": [
     "立即停用 leucovorin（N5-formyltetrahydrofolate），減少進一步干擾治療效果",
     "改為投與 folic acid 取代 leucovorin",
@@ -539,7 +539,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "子宮頸癌（cervical cancer）的發生與 human papilloma virus（HPV）有十分密切的關係。下列敘述何者 最適當？",
+   "q": "子宮頸癌（cervical cancer）的發生與 human papilloma virus（HPV）有十分密切的關係。下列敘述何者最適當？",
    "o": [
     "HPV16 和 HPV18 是子宮頸癌發生相關的 high-risk strains",
     "8-kb 的 HPV 基因體在導致上皮細胞癌化過程中均呈 episomal form，不會嵌入宿主細胞的 DNA",
@@ -581,11 +581,11 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "Paraneoplastic neurologic disorder（PND）指癌症病患出現神經學的症狀，但並非由於癌症轉移或癌症相 關之合併症而影響病患的中樞神經、周邊神經、神經肌肉交接處或肌肉所致。下列有關 PND 的敘述，何者最 適當？",
+   "q": "Paraneoplastic neurologic disorder（PND）指癌症病患出現神經學的症狀，但並非由於癌症轉移或癌症相關之合併症而影響病患的中樞神經、周邊神經、神經肌肉交接處或肌肉所致。下列有關 PND 的敘述，何者最適當？",
    "o": [
-    "以合併發生 PND 的機率而言，非小細胞肺癌（non-small cell lung cancer）顯著地大於小細胞肺癌 （small cell lung cancer）",
+    "以合併發生 PND 的機率而言，非小細胞肺癌（non-small cell lung cancer）顯著地大於小細胞肺癌（small cell lung cancer）",
     "PND 的致病機轉可能與癌細胞表現神經細胞抗原而誘發的免疫反應有關。例如：anti-Hu 抗體常可於 encephalomyelitis 病患的血清或腦脊髓液中檢測出",
-    "一旦確診 PND 導因於免疫相關機制時，使用 intravenous immunoglobulin 或 plasma exchange 治療，可以 得到很好的治療成效",
+    "一旦確診 PND 導因於免疫相關機制時，使用 intravenous immunoglobulin 或 plasma exchange 治療，可以得到很好的治療成效",
     "PND 的神經學症狀多出現於癌症診斷之後，其症狀大多緩慢地出現與進展"
    ],
    "a": 1,
@@ -599,7 +599,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "o": [
     "在 4 種最常見的肺癌組織型中，鱗狀上皮細胞癌（squamous cell carcinoma）和小細胞癌（small cell carcinoma）與菸癮大的人（heavy smokers）相關性最大",
     "在女性、年輕（小於 60 歲）肺癌病患，大細胞癌（large cell carcinoma）是最常見的肺癌組織型",
-    "臨床上，如果是第四期肺癌，肺癌組織型只要區分為小細胞肺癌（small cell lung cancer）、非小細胞肺 癌（non-small cell lung cancer）。非小細胞肺癌沒有必要進一步區分是鱗狀上皮細胞癌（squamous cell carcinoma）、腺癌（adenocarcinoma）等",
+    "臨床上，如果是第四期肺癌，肺癌組織型只要區分為小細胞肺癌（small cell lung cancer）、非小細胞肺癌（non-small cell lung cancer）。非小細胞肺癌沒有必要進一步區分是鱗狀上皮細胞癌（squamous cell carcinoma）、腺癌（adenocarcinoma）等",
     "在確診肺癌之後，戒菸對病患則無幫助"
    ],
    "a": 0,
@@ -611,8 +611,8 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "type": "single",
    "q": "下列有關動脈血栓與靜脈血栓的敘述，何者最不適當？",
    "o": [
-    "靜脈血栓主要源於 tissue factor 之暴露與 coagulation cascade 之啟動，而動脈血栓主要源於血小板黏附 （adhesion）於受傷之血管",
-    "一些已知能導致靜脈血栓的因子，如 factor V Leiden 與 prothrombin G20210A mutation，它們在動脈血 栓形成之角色則較未明確",
+    "靜脈血栓主要源於 tissue factor 之暴露與 coagulation cascade 之啟動，而動脈血栓主要源於血小板黏附（adhesion）於受傷之血管",
+    "一些已知能導致靜脈血栓的因子，如 factor V Leiden 與 prothrombin G20210A mutation，它們在動脈血栓形成之角色則較未明確",
     "靜脈血栓之危險因子，如吸菸、肥胖、代謝症候群與年齡，也是動脈血栓的危險因子",
     "靜脈血栓最終是由於 thrombin 之產生與 fibrin 之形成，而動脈血栓則與 thrombin 之產生無關"
    ],
@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "65 歲男性病人，身體一向健康沒有慢性疾病。因近二年多來有漸進性的乾咳及運動時呼吸困難而前來門診就 診，身體檢查發現兩側下肺葉有 fine crackles，手指有杵狀指，其他檢查正常。 肺功能檢查顯示 TLC 65％ predicted，FEV1/FVC 78％，DLco 50％ predicted，下列何種藥物治療對病人最適當？",
+   "q": "65 歲男性病人，身體一向健康沒有慢性疾病。因近二年多來有漸進性的乾咳及運動時呼吸困難而前來門診就診，身體檢查發現兩側下肺葉有 fine crackles，手指有杵狀指，其他檢查正常。 肺功能檢查顯示 TLC 65％ predicted，FEV1/FVC 78％，DLco 50％ predicted，下列何種藥物治療對病人最適當？",
    "o": [
     "theophylline",
     "dual bronchodilator",
@@ -707,7 +707,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "一位 59 歲健康男性，吸菸習慣為每日 1 包，持續超過 30 年。因右鎖骨上方發現明顯腫塊，前來腫瘤科門診 就診。切片檢查結果顯示腫塊為鱗狀細胞癌，PD-L1 表現≧50％，但原發部位未能確定。正子斷層造影顯示 右上肺、右鎖骨上方及縱膈腔內局部淋巴結有顯影，並未見遠端器官轉移。下列那種治療方式對於病人的預 後幫助相對較小？",
+   "q": "一位 59 歲健康男性，吸菸習慣為每日 1 包，持續超過 30 年。因右鎖骨上方發現明顯腫塊，前來腫瘤科門診就診。切片檢查結果顯示腫塊為鱗狀細胞癌，PD-L1 表現≧50％，但原發部位未能確定。正子斷層造影顯示右上肺、右鎖骨上方及縱膈腔內局部淋巴結有顯影，並未見遠端器官轉移。下列那種治療方式對於病人的預後幫助相對較小？",
    "o": [
     "高劑量放射治療",
     "手術切除",
@@ -721,7 +721,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "呼吸困難（dyspnea）是一種主觀感受，包含強度各異、性質不同的感覺。其體驗源自多種生理、心理、社會 和環境因素，並可能引發繼發性生理及行為反應。下列何者不是造成慢性呼吸困難（chronic dyspnea）的主 要原因？",
+   "q": "呼吸困難（dyspnea）是一種主觀感受，包含強度各異、性質不同的感覺。其體驗源自多種生理、心理、社會和環境因素，並可能引發繼發性生理及行為反應。下列何者不是造成慢性呼吸困難（chronic dyspnea）的主要原因？",
    "o": [
     "重度脊柱後側彎（kyphoscoliosis）",
     "肺部良性腫瘤如錯構瘤（hamartoma）",
@@ -763,7 +763,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為嗜鉻細胞瘤／副神經節瘤（pheochromocytoma/ catecholamine-secreting paragangliomas）診 斷中，敏感度最高且特異性佳的生化測試？",
+   "q": "下列何者為嗜鉻細胞瘤／副神經節瘤（pheochromocytoma/ catecholamine-secreting paragangliomas）診斷中，敏感度最高且特異性佳的生化測試？",
    "o": [
     "24 小時尿中 catecholamines 檢測",
     "血漿游離 metanephrines 測定",
@@ -781,7 +781,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "o": [
     "是一種體染色體隱性遺傳罕見疾病，通常在成年期發病",
     "又名肝醣儲積症第一型（Glycogen Storage Disease type Ⅰ, Type Ⅰ GSD）",
-    "是由於肝臟磷酸化酶激酶（Liver Phosphorylase Kinase）缺乏無法分解肝醣所引起，最常見的症狀為肝臟 腫大、肌肉無力及心臟肥大等",
+    "是由於肝臟磷酸化酶激酶（Liver Phosphorylase Kinase）缺乏無法分解肝醣所引起，最常見的症狀為肝臟腫大、肌肉無力及心臟肥大等",
     "在臺灣已被列為新生兒篩檢疾病之一，可藉由定期酵素替代治療（enzyme replacement therapy）來改善症 狀"
    ],
    "a": 3,
@@ -833,7 +833,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "比較腦膜炎雙球菌（Neisseria meningitidis）和肺炎鏈球菌（Streptococcus pneumoniae）所引發的腦膜 炎，兩者的處置與預後差異，下列敘述何者最適當？",
+   "q": "比較腦膜炎雙球菌（Neisseria meningitidis）和肺炎鏈球菌（Streptococcus pneumoniae）所引發的腦膜炎，兩者的處置與預後差異，下列敘述何者最適當？",
    "o": [
     "腦膜炎雙球菌腦膜炎比肺炎鏈球菌腦膜炎需要更長時間的抗生素治療",
     "肺炎鏈球菌腦膜炎的死亡率高於腦膜炎雙球菌腦膜炎",
@@ -865,7 +865,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "o": [
     "能經口進食的輕症病人，流行性感冒（influenza）的治療首選藥物是 oseltamivir",
     "麻疹（measle）病毒傳播力低和致病力弱，且有抗病毒藥物治療",
-    "對於高風險新生兒，palivizumab 的使用可以降低 human respiratory syncytial virus（RSV）感染住院的 風險",
+    "對於高風險新生兒，palivizumab 的使用可以降低 human respiratory syncytial virus（RSV）感染住院的風險",
     "未經治療的人類免疫不全病毒（HIV）感染的傳播力與感染者的血漿病毒量和潰瘍性生殖道疾病相關"
    ],
    "a": 1,
@@ -875,7 +875,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "48 歲女性，主訴為 3 個月來腹痛、食慾不振、體重減輕。曾經吃過 2 至 3 天的抗生素，但沒有改善。過去病 史中，病人提及 20 年前有裝過子宮內避孕器（intrauterine contraceptive device, IUCD），理學檢查沒 有摸到明顯的腫塊，電腦斷層掃描（computed tomography, CT）顯示有子宮膿瘍，蔓延到腹腔壁。CT 引導 的引流液中，抹片發現有革蘭氏陽性桿菌及黃色硫磺顆粒（sulfur granule）。下列敘述何者最不適當？",
+   "q": "48 歲女性，主訴為 3 個月來腹痛、食慾不振、體重減輕。曾經吃過 2 至 3 天的抗生素，但沒有改善。過去病史中，病人提及 20 年前有裝過子宮內避孕器（intrauterine contraceptive device, IUCD），理學檢查沒有摸到明顯的腫塊，電腦斷層掃描（computed tomography, CT）顯示有子宮膿瘍，蔓延到腹腔壁。CT 引導的引流液中，抹片發現有革蘭氏陽性桿菌及黃色硫磺顆粒（sulfur granule）。下列敘述何者最不適當？",
    "o": [
     "子宮內避孕器是得到此疾病的危險因子之一",
     "治療可使用 penicillin 或是 amoxicillin",
@@ -903,7 +903,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "53 歲男性因為數個月下腹不適、腹瀉就醫，糞檢發現有潛血（occult blood）反應，大腸鏡檢切片疑似發炎 性腸道疾病（inflammatory bowel disease）。病人接受類固醇（steroid）和 sulfadiazine 治療後，腹瀉 及血便更嚴重。病人到急診就醫時，有發燒、腹脹、廣泛腹部壓痛和反彈痛。經影像學檢查診斷是腸穿孔， 病人接受全大腸切除，病理學檢查低倍顯微鏡檢下發現大腸出現燒杯狀潰瘍（flask-shaped ulcer），腸黏 膜下和肌肉層出現許多吞噬紅血球的滋養體（trophozoites）。下列敘述何者最不適當？",
+   "q": "53 歲男性因為數個月下腹不適、腹瀉就醫，糞檢發現有潛血（occult blood）反應，大腸鏡檢切片疑似發炎性腸道疾病（inflammatory bowel disease）。病人接受類固醇（steroid）和 sulfadiazine 治療後，腹瀉及血便更嚴重。病人到急診就醫時，有發燒、腹脹、廣泛腹部壓痛和反彈痛。經影像學檢查診斷是腸穿孔，病人接受全大腸切除，病理學檢查低倍顯微鏡檢下發現大腸出現燒杯狀潰瘍（flask-shaped ulcer），腸黏膜下和肌肉層出現許多吞噬紅血球的滋養體（trophozoites）。下列敘述何者最不適當？",
    "o": [
     "最有可能的原蟲感染是 Giardia lamblia",
     "和其他寄生蟲感染不同，此侵犯性原蟲感染並不會引起 eosinophilia",
@@ -959,7 +959,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "51 歲男性，主訴間歇性的輕度發燒有一年之久；發燒的時間在下午，偶爾會咳嗽和膿痰，自行服用退燒藥， 但這一、兩個月來食慾變差，體重從 64 公斤掉到 62 公斤，又發現頸部左邊出現數個質地軟且不痛的小腫 塊，而來求診。下列何種檢查之異常，可直接診斷病因？",
+   "q": "51 歲男性，主訴間歇性的輕度發燒有一年之久；發燒的時間在下午，偶爾會咳嗽和膿痰，自行服用退燒藥，但這一、兩個月來食慾變差，體重從 64 公斤掉到 62 公斤，又發現頸部左邊出現數個質地軟且不痛的小腫塊，而來求診。下列何種檢查之異常，可直接診斷病因？",
    "o": [
     "全血球計數",
     "尿液檢查",
@@ -1001,7 +1001,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "邊緣性人格障礙（borderline personality disorder, BPD）與功能不良、生活品質低落和死亡率增加有 關。大多數 BPD 病人需要心理健康專業人員進行持續 1～2 年的心理治療，以持久改善。下列何種類型的心理 治療，未被證明可以有效治療這類型的人格障礙？",
+   "q": "邊緣性人格障礙（borderline personality disorder, BPD）與功能不良、生活品質低落和死亡率增加有關。大多數 BPD 病人需要心理健康專業人員進行持續 1～2 年的心理治療，以持久改善。下列何種類型的心理治療，未被證明可以有效治療這類型的人格障礙？",
    "o": [
     "辯證行為訓練（dialectical behavior training）",
     "以移情為中心的心理治療（transference-focused psychotherapy）",
@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "34 歲男性長期在風濕免疫科就診，最近開始抱怨左手腕疼痛，醫師告知手腕的月狀骨（lunate bone）有異 常。病人的手腕 X 光片影像如圖所示，下列何者最可能造成月狀骨影像之異常？",
+   "q": "34 歲男性長期在風濕免疫科就診，最近開始抱怨左手腕疼痛，醫師告知手腕的月狀骨（lunate bone）有異常。病人的手腕 X 光片影像如圖所示，下列何者最可能造成月狀骨影像之異常？",
    "o": [
     "退化性關節炎（osteoarthritis）",
     "類風濕性關節炎（rheumatoid arthritis）",
@@ -1129,7 +1129,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med3'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "陳老太太 75 歲，因腹部腫瘤入院檢查，其家人擔心若診斷為癌症會影響病人心情，要求不告知壞消息，病人 則希望知道結果。今檢查顯示為肝癌末期，下列敘述何者錯誤？",
+   "q": "陳老太太 75 歲，因腹部腫瘤入院檢查，其家人擔心若診斷為癌症會影響病人心情，要求不告知壞消息，病人則希望知道結果。今檢查顯示為肝癌末期，下列敘述何者錯誤？",
    "o": [
     "基於「尊重自主原則」，應告知病人",
     "基於「不傷害原則」，應配合家屬不予告知，以避免病人心情低落",

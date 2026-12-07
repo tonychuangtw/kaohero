@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "踩到玻璃劃破足底外側動脈（lateral plantar artery）造成出血，如果採用加壓止血法，按壓下列何處最為適 當？",
+   "q": "踩到玻璃劃破足底外側動脈（lateral plantar artery）造成出血，如果採用加壓止血法，按壓下列何處最為適當？",
    "o": [
     "股三角（femoral triangle）",
     "膕窩（popliteal fossa）",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "右側頭臂靜脈（brachiocephalic vein）匯入上腔靜脈（superior vena cava）的位置，對應於體表最有可能 在：",
+   "q": "右側頭臂靜脈（brachiocephalic vein）匯入上腔靜脈（superior vena cava）的位置，對應於體表最有可能在：",
    "o": [
     "胸骨柄（manubrium）右緣",
     "胸骨柄（manubrium）左緣",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "當患者出現翼狀肩胛骨（winging of the scapula）的症狀時，最常見的原因是由於那一條神經與其支配的肌 肉受損所引發？",
+   "q": "當患者出現翼狀肩胛骨（winging of the scapula）的症狀時，最常見的原因是由於那一條神經與其支配的肌肉受損所引發？",
    "o": [
     "腋神經（axillary nerve）與三角肌（deltoid muscle）",
     "長胸神經（long thoracic nerve）與前鋸肌（serratus anterior）",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "下列何者參與形成初始橫膈（primordial diaphragm），在早期胎兒橫膈（early fetal diaphragm）時占大部 分，而在新生嬰兒之橫膈（neonate's diaphragm）只佔相當小的部分？",
+   "q": "下列何者參與形成初始橫膈（primordial diaphragm），在早期胎兒橫膈（early fetal diaphragm）時占大部分，而在新生嬰兒之橫膈（neonate's diaphragm）只佔相當小的部分？",
    "o": [
     "胸腹膜（pleuroperitoneal membrane）",
     "橫中隔（septum transversum）",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列那些軟骨組織可進行附加性生長（appositional growth）？①透明軟骨（hyaline cartilage） ②彈性軟 骨（elastic cartilage） ③纖維軟骨（fibrocartilage）",
+   "q": "下列那些軟骨組織可進行附加性生長（appositional growth）？①透明軟骨（hyaline cartilage） ②彈性軟骨（elastic cartilage） ③纖維軟骨（fibrocartilage）",
    "o": [
     "①②",
     "①③",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "在昏暗的環境下，視網膜桿狀細胞（rod cell）外部區段（outer segment）產生的鈉離子內流（influx）電流 主要是因為下列那一物質的作用？",
+   "q": "在昏暗的環境下，視網膜桿狀細胞（rod cell）外部區段（outer segment）產生的鈉離子內流（influx）電流主要是因為下列那一物質的作用？",
    "o": [
     "cAMP",
     "cGMP",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "瘦素（leptin）會抑制食慾，使得體重得以維持恆定，是因為其促進下列何種傳導物質，進而抑制進食中樞所 致？",
+   "q": "瘦素（leptin）會抑制食慾，使得體重得以維持恆定，是因為其促進下列何種傳導物質，進而抑制進食中樞所致？",
    "o": [
     "α-melanocyte stimulating hormone（α-MSH）",
     "neuropeptide Y（NPY）",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "某病患主訴最近常覺得口渴，身體檢查時發現其呼吸有acetone的果香味、空腹血糖值高達380 mg/dL。相對 於正常人，該病患尿液不會有下列何者變化？",
+   "q": "某病患主訴最近常覺得口渴，身體檢查時發現其呼吸有acetone的果香味、空腹血糖值高達380 mg/dL。相對於正常人，該病患尿液不會有下列何者變化？",
    "o": [
     "尿液的pH值較正常人低",
     "尿液之NH₄⁺排出量較正常人多",
@@ -932,8 +932,8 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
    "q": "關於近端腎小管的鈉離子再吸收的敘述，下列何者錯誤？",
    "o": [
     "在頂膜（apical membrane）鈉離子會與葡萄糖、磷離子等被協同轉運（cotransporter）吸收",
-    "基底外側膜（basolateral membrane）會利用鈉－鉀－氯協同轉運蛋白（Na-K-2Cl cotransporter）運送至 組織間液",
-    "經由被動轉運（passive transport），一小部分的鈉離子會經由細胞間緊密連接（tight junction）重新回到 腎小管腔內",
+    "基底外側膜（basolateral membrane）會利用鈉－鉀－氯協同轉運蛋白（Na-K-2Cl cotransporter）運送至組織間液",
+    "經由被動轉運（passive transport），一小部分的鈉離子會經由細胞間緊密連接（tight junction）重新回到腎小管腔內",
     "過濾到腎小管的鈉離子約有60%會在近端腎小管被再吸收回體循環"
    ],
    "a": 1,
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "酮酸中毒患者體內酮體（ketone body）是由下列那些物質構成？①乙醯乙酸（acetoacetate） ②β-羥丁酸 （β-hydroxybutyrate） ③丙酮（acetone） ④α-酮戊二酸（α-ketoglutarate）",
+   "q": "酮酸中毒患者體內酮體（ketone body）是由下列那些物質構成？①乙醯乙酸（acetoacetate） ②β-羥丁酸（β-hydroxybutyrate） ③丙酮（acetone） ④α-酮戊二酸（α-ketoglutarate）",
    "o": [
     "①②③④",
     "僅①②④",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "下列關於促腎上腺皮質激素（adrenocorticotropic hormone, ACTH）和腎上腺皮質醇（cortisol）的分泌特性 之敘述，何者錯誤？",
+   "q": "下列關於促腎上腺皮質激素（adrenocorticotropic hormone, ACTH）和腎上腺皮質醇（cortisol）的分泌特性之敘述，何者錯誤？",
    "o": [
     "兩者分泌均會隨晝夜生物時鐘（circadian rhythm）而改變",
     "每日皮質醇產生量最多的時間主要是在入夜睡眠時間",
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "一位35歲女性主訴畏寒、水腫、無月經且時有乳汁分泌。血液分析發現甲狀腺激素數值過低，則此病患之無 月經及泌乳現象最可能由於下列何種激素之影響？",
+   "q": "一位35歲女性主訴畏寒、水腫、無月經且時有乳汁分泌。血液分析發現甲狀腺激素數值過低，則此病患之無月經及泌乳現象最可能由於下列何種激素之影響？",
    "o": [
     "下視丘所分泌之多巴胺（dopamine）刺激腦下垂體分泌泌乳素（prolactin）",
     "下視丘所分泌之性釋素（GnRH）刺激腦下垂體分泌促黃體素（LH）",
@@ -1195,7 +1195,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
    "n": 85,
    "pt": 1,
    "type": "single",
-   "q": "假設由900核苷酸配對（base pairs）所組成的DNA片段，不含非轉譯部分（untranslated region）。其相對 應的mRNA所轉譯產生的多胜肽（polypeptide）之分子量約為多少？",
+   "q": "假設由900核苷酸配對（base pairs）所組成的DNA片段，不含非轉譯部分（untranslated region）。其相對應的mRNA所轉譯產生的多胜肽（polypeptide）之分子量約為多少？",
    "o": [
     "900",
     "5,000",
@@ -1251,7 +1251,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
    "n": 89,
    "pt": 1,
    "type": "single",
-   "q": "遇緊急狀況時，腎上腺素（epinephrine）分泌增加，調控肝臟及骨骼肌的醣類代謝以提升血糖及骨骼肌運 動，下列相關敘述何者錯誤？",
+   "q": "遇緊急狀況時，腎上腺素（epinephrine）分泌增加，調控肝臟及骨骼肌的醣類代謝以提升血糖及骨骼肌運動，下列相關敘述何者錯誤？",
    "o": [
     "增加骨骼肌的肝醣分解（glycogenolysis）",
     "增加骨骼肌的糖解作用（glycolysis）",
@@ -1307,7 +1307,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
    "n": 93,
    "pt": 1,
    "type": "single",
-   "q": "在哺乳類細胞中，N⁵-甲基四氫葉酸（N⁵-methyl tetrahydrofolate；N⁵-methyl H₄ folate）直接參與下列那一 種胺基酸的生合成？",
+   "q": "在哺乳類細胞中，N⁵-甲基四氫葉酸（N⁵-methyl tetrahydrofolate；N⁵-methyl H₄ folate）直接參與下列那一種胺基酸的生合成？",
    "o": [
     "isoleucine",
     "leucine",
@@ -1405,7 +1405,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med1'] = {
    "n": 100,
    "pt": 1,
    "type": "single",
-   "q": "與利用質體（plasmid）作為選殖基因載體相比，下列何者是利用yeast artificial chromosome（YAC）作為 載體的優點？",
+   "q": "與利用質體（plasmid）作為選殖基因載體相比，下列何者是利用yeast artificial chromosome（YAC）作為載體的優點？",
    "o": [
     "在宿主細胞中，重組DNA分子放大效果最佳",
     "送入任何宿主細胞之效率佳",

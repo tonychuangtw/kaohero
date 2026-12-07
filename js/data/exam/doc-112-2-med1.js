@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med1'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "光線照射右眼會使得雙側瞳孔同時縮小，這主要是因為右側的頂蓋前區（pretectal area）接收光線刺激後，其神 經纖維經由下列何者傳遞到左側的 E-W 神經核（Edinger-Westphal nucleus）？",
+   "q": "光線照射右眼會使得雙側瞳孔同時縮小，這主要是因為右側的頂蓋前區（pretectal area）接收光線刺激後，其神經纖維經由下列何者傳遞到左側的 E-W 神經核（Edinger-Westphal nucleus）？",
    "o": [
     "前聯合神經束（anterior commissure）",
     "後聯合神經束（posterior commissure）",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med1'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "病人主訴聲音嘶啞且口咽部和舌後三分之一的感覺喪失，經檢查發現顱底有一腫瘤。此腫瘤最可能存在下列何 處？",
+   "q": "病人主訴聲音嘶啞且口咽部和舌後三分之一的感覺喪失，經檢查發現顱底有一腫瘤。此腫瘤最可能存在下列何處？",
    "o": [
     "盲孔（foramen cecum）處",
     "圓孔（foramen rotundum）處",
@@ -572,7 +572,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med1'] = {
     "寡突膠細胞（oligodendrocyte）主要與中樞神經系統之髓鞘（myelin sheath）的形成與維持有關",
     "原漿性星狀膠細胞（protoplasmic astrocyte）主要位於中樞神經系統的白質（white matter）",
     "微小膠細胞（microglia）是小型的細胞，主要是中樞神經系統的吞噬細胞",
-    "纖維性星狀膠細胞（fibrous astrocyte）與原漿性星狀膠細胞（protoplasmic astrocyte）比較，前者具有較少且較 直的胞質突起（processes）"
+    "纖維性星狀膠細胞（fibrous astrocyte）與原漿性星狀膠細胞（protoplasmic astrocyte）比較，前者具有較少且較直的胞質突起（processes）"
    ],
    "a": 1,
    "exp": "✅ (B) 原漿性星狀膠細胞主要位於白質（錯誤）：原漿性星狀膠細胞分布於「灰質」，突起短而多分支；分布於白質的是纖維性星狀膠細胞。\n❌ (A) 寡突膠細胞與中樞髓鞘的形成與維持有關：正確，一個細胞可包覆多條軸突。\n❌ (C) 微小膠細胞是中樞神經的吞噬細胞：正確，源自單核球系統。\n❌ (D) 纖維性星狀膠細胞的突起較少且較直：正確。\n📚 出處：Junqueira《Basic Histology》第 16 版，神經組織章。"
@@ -684,7 +684,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med1'] = {
     "錐細胞（cone）和桿細胞（rod）皆位於視網膜內，最遠離玻璃體的外層位置",
     "錐細胞（cone）因數量遠較桿細胞（rod）多，因此錐細胞對空間解像力（或視覺敏銳度）的貢獻較桿細胞多",
     "亮適應主要涉及 rhodopsin 之分解而非形成，所以較暗適應需時較短",
-    "錐細胞（cone）被激起反應所需的光子量較桿細胞（rod）為多，因此在黑暗中去尋找光度極低的目標時，不 宜聚焦凝視"
+    "錐細胞（cone）被激起反應所需的光子量較桿細胞（rod）為多，因此在黑暗中去尋找光度極低的目標時，不宜聚焦凝視"
    ],
    "a": 1,
    "exp": "✅ (B) 錐細胞因數量遠較桿細胞多，因此對視覺敏銳度貢獻較多（最不適當）：數量關係恰好相反——視網膜約有 6 百萬個錐細胞、1 億 2 千萬個桿細胞；錐細胞之所以決定視覺敏銳度，是因為它密集分布於中央窩且幾乎一對一連到節細胞（收斂程度低），不是因為數量多。\n❌ (A) 錐細胞與桿細胞位於視網膜最外層、最遠離玻璃體：正確，這正是脊椎動物視網膜「倒置」的構造。\n❌ (C) 亮適應涉及視紫質的分解，所需時間較暗適應短：正確，亮適應數分鐘即可，暗適應需二十至三十分鐘。\n❌ (D) 錐細胞所需光子量較多，故黑暗中不宜聚焦凝視：正確，中央窩全為錐細胞，暗處應以「餘光」（周邊桿細胞）觀看。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》第 14 版，視覺的接受器與神經功能章。"
@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "已知 corticospinal tract、corticobulbar tract、rubrospinal tract 下行的刺激訊息多匯集於四肢的縮肌（flexor muscle） 群，使之收縮；而 pontine reticulospinal tract 主要的下行刺激訊息最終傾向引起四肢伸肌（extensor muscle）群的 收縮。若 uncal herniation-induced supratentorial lesion 發生在中腦四疊體（superior and inferior colliculi）之中線 間，則肢體的狀態最可能是下列何者？",
+   "q": "已知 corticospinal tract、corticobulbar tract、rubrospinal tract 下行的刺激訊息多匯集於四肢的縮肌（flexor muscle）群，使之收縮；而 pontine reticulospinal tract 主要的下行刺激訊息最終傾向引起四肢伸肌（extensor muscle）群的收縮。若 uncal herniation-induced supratentorial lesion 發生在中腦四疊體（superior and inferior colliculi）之中線間，則肢體的狀態最可能是下列何者？",
    "o": [
     "上下肢皆伸直僵硬",
     "上肢蜷起向內靠近胸部，下肢伸直僵硬",
@@ -707,7 +707,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "具特化功能的交感神經系統的演化價值在於協助人類處理緊急危難，下列何項生理反應最不可能出現在極大 的生命威脅事件中？",
+   "q": "具特化功能的交感神經系統的演化價值在於協助人類處理緊急危難，下列何項生理反應最不可能出現在極大的生命威脅事件中？",
    "o": [
     "血壓升高",
     "瞳孔縮小",
@@ -721,7 +721,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med1'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "兔子僅以左眼多次學習 light flickering 和 shock 前後依序出現的制約，並以瞬膜在 light flickering 出現後隨即迅 速關閉來表現該制約的學習記憶成果。學習結束後發現左右眼瞬膜皆能因應 light flickering 出現而關閉。即使 在制約前先切除兔子的 optic chiasm，左右眼仍能表現出這個記憶。但若在制約訓練前將聯絡左右腦的 corpus callosum 完全切斷，右眼不能表現出該制約記憶，僅左眼能。這個現象最適合說明下列何項？",
+   "q": "兔子僅以左眼多次學習 light flickering 和 shock 前後依序出現的制約，並以瞬膜在 light flickering 出現後隨即迅速關閉來表現該制約的學習記憶成果。學習結束後發現左右眼瞬膜皆能因應 light flickering 出現而關閉。即使在制約前先切除兔子的 optic chiasm，左右眼仍能表現出這個記憶。但若在制約訓練前將聯絡左右腦的 corpus callosum 完全切斷，右眼不能表現出該制約記憶，僅左眼能。這個現象最適合說明下列何項？",
    "o": [
     "該制約的學習有偏重大腦皮質某一邊的功能側化現象（lateralization）",
     "該制約記憶僅能存於左腦皮質",
@@ -781,8 +781,8 @@ window.APP_EXAM_PAPERS['doc-112-2-med1'] = {
    "o": [
     "心肌、平滑肌與骨骼肌都需要動作電位傳入橫小管（transverse tubule, T-tubule），並活化電壓依賴性鈣離子通 道",
     "橫小管（transverse tubule, T-tubule）膜上的電壓依賴性鈣離子通道，也稱為二氫吡啶受器（dihydropyridine receptor）",
-    "骨骼肌橫小管（transverse tubule, T-tubule）膜上的鈣離子通道的活化，改變肌漿網膜的鈣離子通道之構型，而 釋出鈣離子",
-    "心肌橫小管（transverse tubule, T-tubule）膜上的鈣離子通道的活化，讓鈣離子流入，而促成肌漿網膜鈣離子通 道釋出鈣離子"
+    "骨骼肌橫小管（transverse tubule, T-tubule）膜上的鈣離子通道的活化，改變肌漿網膜的鈣離子通道之構型，而釋出鈣離子",
+    "心肌橫小管（transverse tubule, T-tubule）膜上的鈣離子通道的活化，讓鈣離子流入，而促成肌漿網膜鈣離子通道釋出鈣離子"
    ],
    "a": 0,
    "exp": "✅ (A) 心肌、平滑肌與骨骼肌都需要動作電位傳入橫小管並活化電壓依賴性鈣離子通道（錯誤）：平滑肌「沒有」橫小管系統（只有小凹），且其鈣訊號可來自細胞外內流或肌漿網釋放，甚至不需要動作電位（如荷爾蒙誘發的收縮）。\n❌ (B) 橫小管膜上的電壓依賴性鈣離子通道又稱二氫吡啶受器：正確。\n❌ (C) 骨骼肌靠構型改變直接開啟肌漿網的鈣離子通道：正確，屬機械偶合，不需細胞外鈣內流。\n❌ (D) 心肌靠鈣離子流入促成肌漿網釋鈣：正確，即鈣誘發鈣釋放。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》第 14 版，肌肉收縮章。"
@@ -837,7 +837,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med1'] = {
    "o": [
     "一個健康成人執行費力長時間運動時，他的心輸出量會顯著增加",
     "一個健康成人執行費力長時間運動時，他的整體周邊血管阻力（total peripheral resistance）會顯著增加",
-    "一個健康成人執行費力長時間運動時，他的組織耗氧量會增加數倍，原因是心搏量（stroke volume）也以倍 數增加",
+    "一個健康成人執行費力長時間運動時，他的組織耗氧量會增加數倍，原因是心搏量（stroke volume）也以倍數增加",
     "一個健康成人在步入中老年以後，心輸出量通常隨著年齡增加而緩慢增加"
    ],
    "a": 0,
@@ -847,7 +847,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med1'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "微血管之淨過濾壓（net filtration pressure）是決定微血管內液體流出微血管或是流入微血管的重要因素。某段 微血管之微血管流體靜壓為 15 毫米汞柱，組織間液流體靜壓為 0 毫米汞柱，血漿蛋白質造成之滲透壓為 28 毫 米汞柱，組織間液蛋白質造成之滲透壓為 3 毫米汞柱。此段微血管其淨過濾壓值，與該淨過濾壓值導致的微 血管液體流向傾向分別為何？",
+   "q": "微血管之淨過濾壓（net filtration pressure）是決定微血管內液體流出微血管或是流入微血管的重要因素。某段微血管之微血管流體靜壓為 15 毫米汞柱，組織間液流體靜壓為 0 毫米汞柱，血漿蛋白質造成之滲透壓為 28 毫米汞柱，組織間液蛋白質造成之滲透壓為 3 毫米汞柱。此段微血管其淨過濾壓值，與該淨過濾壓值導致的微血管液體流向傾向分別為何？",
    "o": [
     "-16 毫米汞柱，液體流向傾向流入微血管",
     "-10 毫米汞柱，液體流向傾向流入微血管",
@@ -875,7 +875,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "三種血液樣本分別置於甲、乙、丙三支試管內，甲試管：血紅素（hemoglobin）濃度與成分皆正常、乙試管： 血紅素濃度為正常值的 50%、丙試管：血紅素總濃度正常，但是其中 50%為一氧化碳血紅素 （carboxyhemoglobin），三管血液其餘條件皆相同。若將氧分壓（PO₂）均為 40 mmHg 之相同氣體分別灌入三 支試管，達成反應平衡後，下列敘述何者正確？",
+   "q": "三種血液樣本分別置於甲、乙、丙三支試管內，甲試管：血紅素（hemoglobin）濃度與成分皆正常、乙試管：血紅素濃度為正常值的 50%、丙試管：血紅素總濃度正常，但是其中 50%為一氧化碳血紅素 （carboxyhemoglobin），三管血液其餘條件皆相同。若將氧分壓（PO₂）均為 40 mmHg 之相同氣體分別灌入三支試管，達成反應平衡後，下列敘述何者正確？",
    "o": [
     "甲試管血液中的氧分壓最高",
     "乙試管血液中的血氧飽和度百分比（oxygen saturation percentage, SaO₂）為甲試管的 50%",
@@ -917,7 +917,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med1'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "病人的血漿中[Na+]: 135 meq/L；[K+]: 3.5 meq/L；[Cl-]: 114 meq/L；Glucose: 180 mg/dL；Blood urea nitrogen （BUN）: 56 mg/dL；Creatinine: 1.5 mg/dL，依此數據計算該病人的血漿滲透壓 osmolality（mOsm/kg H2O）為 何？",
+   "q": "病人的血漿中[Na+]: 135 meq/L；[K+]: 3.5 meq/L；[Cl-]: 114 meq/L；Glucose: 180 mg/dL；Blood urea nitrogen （BUN）: 56 mg/dL；Creatinine: 1.5 mg/dL，依此數據計算該病人的血漿滲透壓 osmolality（mOsm/kg H2O）為何？",
    "o": [
     "300",
     "310",
@@ -931,7 +931,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "貝氏症候群（Bartter syndrome）致病機轉主要因亨利氏上升厚小管（thick ascending limb, Henle's loop）之載體 （transporters）或通道（channels）發生問題所致。這些載體或通道最不可能包括下列何者？",
+   "q": "貝氏症候群（Bartter syndrome）致病機轉主要因亨利氏上升厚小管（thick ascending limb, Henle's loop）之載體（transporters）或通道（channels）發生問題所致。這些載體或通道最不可能包括下列何者？",
    "o": [
     "Na+-Cl- cotransporter + + -",
     "Na -K -2Cl contrasporter（NKCC2）",
@@ -1043,7 +1043,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "母體血液中的氧可以輸送給胎兒，是因為胎兒的血紅蛋白（hemoglobin）對氧氣的結合力比母體強，造成此差 異之原因為何？",
+   "q": "母體血液中的氧可以輸送給胎兒，是因為胎兒的血紅蛋白（hemoglobin）對氧氣的結合力比母體強，造成此差異之原因為何？",
    "o": [
     "胎兒心跳速率高於母體",
     "胎兒和母體使用不同的血紅蛋白",
@@ -1057,7 +1057,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med1'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "在非競爭性抑制劑（uncompetitive inhibitor）的存在下，下列何項是可預期的 Michaelis-Menten 酵素動力學變 化？",
+   "q": "在非競爭性抑制劑（uncompetitive inhibitor）的存在下，下列何項是可預期的 Michaelis-Menten 酵素動力學變化？",
    "o": [
     "Vmax 下降，KM 下降",
     "Vmax 不變，KM 下降",
@@ -1099,7 +1099,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med1'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "在肌肉、肝臟與腎臟之間胺基（amino group）的運送，主要藉由下列那一組胺基酸作為胺基的攜帶者 （carriers）？",
+   "q": "在肌肉、肝臟與腎臟之間胺基（amino group）的運送，主要藉由下列那一組胺基酸作為胺基的攜帶者（carriers）？",
    "o": [
     "phenylalanine、aspartate",
     "serine、valine",
@@ -1155,7 +1155,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med1'] = {
    "n": 82,
    "pt": 1,
    "type": "single",
-   "q": "遺傳性非息肉症大腸直腸癌（hereditary nonpolyposis colon cancer, HNPCC）病患，主要是在何種 DNA 修復功能 上產生缺失？",
+   "q": "遺傳性非息肉症大腸直腸癌（hereditary nonpolyposis colon cancer, HNPCC）病患，主要是在何種 DNA 修復功能上產生缺失？",
    "o": [
     "核苷酸切除修復（nucleotide excision repair）",
     "鹼基切除修復（base excision repair）",

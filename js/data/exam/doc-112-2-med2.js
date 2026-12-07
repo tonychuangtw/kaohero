@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med2'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "關於類結核型痲瘋病（tuberculoid leprosy）與腫瘤型痲瘋病（lepromatous leprosy）的敘述，下列何者最不適 當？",
+   "q": "關於類結核型痲瘋病（tuberculoid leprosy）與腫瘤型痲瘋病（lepromatous leprosy）的敘述，下列何者最不適當？",
    "o": [
     "兩種病人都會對痲瘋菌素（lepromin）有高度的免疫反應",
     "類結核型痲瘋病體內免疫球蛋白量是正常的",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med2'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "33歲患者反覆高燒入院，發現有細菌性肝膿瘍（liver abscess），從引流出來組織液培養細菌，在馬康機瓊脂 （MacConkey agar）上產生粉紅色菌落，且表面具有高度黏性的特質。這株菌最有可能是：",
+   "q": "33歲患者反覆高燒入院，發現有細菌性肝膿瘍（liver abscess），從引流出來組織液培養細菌，在馬康機瓊脂（MacConkey agar）上產生粉紅色菌落，且表面具有高度黏性的特質。這株菌最有可能是：",
    "o": [
     "大腸桿菌（Escherichia coli）",
     "創傷弧菌（Vibrio vulnificus）",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med2'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "革蘭氏陰性菌其DNA旋轉酶的A次單元（gyrase-A subunit）出現突變，則此菌株最有可能對何種抗生素降低敏 感性或抗藥性之特性？",
+   "q": "革蘭氏陰性菌其DNA旋轉酶的A次單元（gyrase-A subunit）出現突變，則此菌株最有可能對何種抗生素降低敏感性或抗藥性之特性？",
    "o": [
     "環丙沙星（ciprofloxacin）",
     "安比西林（ampicillin）",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "金黃色葡萄球菌（Staphylococcus aureus）分泌之腸毒素（enterotoxin）所造成之食物中毒，下列敘述何者最適 當？",
+   "q": "金黃色葡萄球菌（Staphylococcus aureus）分泌之腸毒素（enterotoxin）所造成之食物中毒，下列敘述何者最適當？",
    "o": [
     "腸毒素不具耐熱性",
     "應使用大量抗生素治療",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med2'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "大明希望推廣免疫科普知識，當他使用人體模型介紹周邊免疫組織／器官時，指向下列何處組織／器官時為 錯誤示範？",
+   "q": "大明希望推廣免疫科普知識，當他使用人體模型介紹周邊免疫組織／器官時，指向下列何處組織／器官時為錯誤示範？",
    "o": [
     "tonsil",
     "lymph node",
@@ -299,12 +299,12 @@ window.APP_EXAM_PAPERS['doc-112-2-med2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "T細胞和B細胞的抗原接受器（antigen receptor）是兩種適應性免疫細胞用來辨識抗原的重要工具，有關這兩 種細胞抗原接受器的敘述何者錯誤？",
+   "q": "T細胞和B細胞的抗原接受器（antigen receptor）是兩種適應性免疫細胞用來辨識抗原的重要工具，有關這兩種細胞抗原接受器的敘述何者錯誤？",
    "o": [
-    "T細胞抗原接受器（TCR）由α和β鏈構成，而B細胞抗原接受器（BCR）由兩組重鏈（heavy chain）和輕鏈 （light chain）構成。兩種抗原接受器都具有變異區（variable region）及固定區（constant region），而且和 抗原結合的位置都是在變異區",
-    "T細胞抗原接受器（TCR）只有一個抗原結合位，B細胞抗原接受器（BCR）則有兩個。TCR只有表現在細 胞膜上，而BCR則可以表現在細胞膜上或是以抗體的形式分泌出去",
-    "BCR就是在B細胞膜表面的抗體，因此BCR的功能和抗體一樣，除了Fab可以和抗原結合外，Fc可以活化不 同的效用功能（effector functions）",
-    "TCR必須同時辨識MHC及抗原胜肽，由於病原菌的胜肽會被MHC所呈獻，因此T細胞具有能力去偵測病原 菌的感染"
+    "T細胞抗原接受器（TCR）由α和β鏈構成，而B細胞抗原接受器（BCR）由兩組重鏈（heavy chain）和輕鏈（light chain）構成。兩種抗原接受器都具有變異區（variable region）及固定區（constant region），而且和抗原結合的位置都是在變異區",
+    "T細胞抗原接受器（TCR）只有一個抗原結合位，B細胞抗原接受器（BCR）則有兩個。TCR只有表現在細胞膜上，而BCR則可以表現在細胞膜上或是以抗體的形式分泌出去",
+    "BCR就是在B細胞膜表面的抗體，因此BCR的功能和抗體一樣，除了Fab可以和抗原結合外，Fc可以活化不同的效用功能（effector functions）",
+    "TCR必須同時辨識MHC及抗原胜肽，由於病原菌的胜肽會被MHC所呈獻，因此T細胞具有能力去偵測病原菌的感染"
    ],
    "a": 2,
    "exp": "✅ (C) B 細胞受體就是膜上的抗體，因此功能和抗體一樣，Fc 可活化不同效用功能（錯誤）：膜型免疫球蛋白的 C 端是跨膜與胞內短尾，它不能像分泌型抗體那樣以 Fc 段去活化補體或結合吞噬細胞的 Fc 受體；它的角色是接收訊號（透過 Igα／Igβ 傳遞），不是執行效用功能。\n❌ (A) 兩者都有變異區與固定區，抗原結合位在變異區：正確。\n❌ (B) T 細胞受體一個結合位、B 細胞受體兩個，後者可分泌：正確。\n❌ (D) T 細胞受體必須同時辨識主要組織相容性複合體與抗原胜肽：正確。\n📚 出處：Abbas《Cellular and Molecular Immunology》第 10 版，淋巴細胞的抗原受體章。"
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "紅斑性狼瘡（SLE）病人因細胞核裂解產生對抗dsDNA自體抗體（anti-dsDNA Ab）所導致的免疫致病機轉主 要活化何種Toll-like receptor（TLR）？",
+   "q": "紅斑性狼瘡（SLE）病人因細胞核裂解產生對抗dsDNA自體抗體（anti-dsDNA Ab）所導致的免疫致病機轉主要活化何種Toll-like receptor（TLR）？",
    "o": [
     "TLR-1",
     "TLR-4",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "邱先生買了一塊農地種菜，經常弄得手腳滿是污泥，最近手臂發癢並出現延伸的紅斑，下列敘述那一項最不 適當？",
+   "q": "邱先生買了一塊農地種菜，經常弄得手腳滿是污泥，最近手臂發癢並出現延伸的紅斑，下列敘述那一項最不適當？",
    "o": [
     "皮膚搔癢（pruritus）可能是寄生蟲引起的過敏反應",
     "可能是搔癢抓破皮引起的細菌性感染",
@@ -458,7 +458,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med2'] = {
     "腸道外期（extraintestinal stage）感染主要是肇因於食入含有緩殖子（bradyzoite）的食物所致",
     "免疫力正常的患者，通常無明顯症狀，有時與一般感冒（flu）無異",
     "急性感染期（acute infection）時，患者會出現大量腹水",
-    "慢性感染期（chronic infection）時，患者會因為膠質細胞（glial cell）形成結節（nodule）而出現慢性腦炎的 症狀"
+    "慢性感染期（chronic infection）時，患者會因為膠質細胞（glial cell）形成結節（nodule）而出現慢性腦炎的症狀"
    ],
    "a": 2,
    "exp": "✅ (C) 急性感染期患者會出現大量腹水（錯誤）：急性弓蟲症的表現是頸部淋巴結腫大、發燒與倦怠等類感冒症狀，不會造成大量腹水。\n❌ (A) 腸道外期感染主要肇因於食入含緩殖子的食物：正確，生食或未煮熟的肉類含組織囊體。\n❌ (B) 免疫力正常者通常無明顯症狀：正確，多達八至九成為無症狀。\n❌ (D) 慢性感染時膠質細胞形成結節而出現慢性腦炎症狀：正確，免疫低下者再活化即造成腦炎。\n📚 出處：Mandell《Principles and Practice of Infectious Diseases》第 9 版，弓蟲症章。"
@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med2'] = {
    "q": "有關阿米巴之敘述，下列何者最正確？",
    "o": [
     "自營生活的阿米巴（free-living amebae）所造成的腦部感染均與游泳有關",
-    "在福氏內格里阿米巴（Naegleria fowleri）患者的組織切片中，可同時發現滋養體（trophozoites）及囊體 （cysts）",
+    "在福氏內格里阿米巴（Naegleria fowleri）患者的組織切片中，可同時發現滋養體（trophozoites）及囊體（cysts）",
     "如未及時診治，原發性阿米巴腦膜腦炎（primary amebic meningoencephalitis）患者通常會在症狀出現後3～6 天內死亡",
     "棘阿米巴性角膜炎（Acanthamoeba keratitis）患者都必需進行角膜移植恢復視力"
    ],
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med2'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "王先生上週赴美國東部之波士頓市（Boston）旅遊及參與田園野營活動，依其自敘曾被不明蟲體叮咬，返國 後陸續出現頭痛及急性高燒病症，經住院檢查發現白血球減少（leukopenia）及血小板減少 （thrombocytopenia），並在血液抹片（blood smear）發現其中性球（neutrophils）內有菌體感染，請依其旅 遊史及臨床病癥判斷，最有可能感染下列何種病媒傳染病？",
+   "q": "王先生上週赴美國東部之波士頓市（Boston）旅遊及參與田園野營活動，依其自敘曾被不明蟲體叮咬，返國後陸續出現頭痛及急性高燒病症，經住院檢查發現白血球減少（leukopenia）及血小板減少 （thrombocytopenia），並在血液抹片（blood smear）發現其中性球（neutrophils）內有菌體感染，請依其旅遊史及臨床病癥判斷，最有可能感染下列何種病媒傳染病？",
    "o": [
     "人巴貝氏原蟲症（human babesiosis）",
     "人艾利希體症（human ehrlichiosis）",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "一般在進行隨機對照試驗（randomized controlled trial, RCT）前必須先估算樣本數。若要執行一RCT比較兩種 藥物（A, B）降血壓（單位：mmHg）之效果，令虛無假設：兩種藥物降血壓效果相同 vs. 對立假設：兩種藥 物降血壓效果不同，採用雙樣本t檢定（two-sample t-test）方式估計總樣本數（假設兩組樣本數相同），在其 他條件不變下，下列何種條件的改變會使估計之樣本數增加？",
+   "q": "一般在進行隨機對照試驗（randomized controlled trial, RCT）前必須先估算樣本數。若要執行一RCT比較兩種藥物（A, B）降血壓（單位：mmHg）之效果，令虛無假設：兩種藥物降血壓效果相同 vs. 對立假設：兩種藥物降血壓效果不同，採用雙樣本t檢定（two-sample t-test）方式估計總樣本數（假設兩組樣本數相同），在其他條件不變下，下列何種條件的改變會使估計之樣本數增加？",
    "o": [
     "設定之型一誤差（type 1 error）由0.05增加到0.1",
     "兩種藥物降低之平均血壓值預期差異或效應值（effect size）由5 mmHg增加到10 mmHg",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med2'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "「公共衛生」賦予國家保障民眾健康的權利與義務，在歷史發展上，下列那一個國家於1848年訂定「公共衛 生法」（Public Health Act）？",
+   "q": "「公共衛生」賦予國家保障民眾健康的權利與義務，在歷史發展上，下列那一個國家於1848年訂定「公共衛生法」（Public Health Act）？",
    "o": [
     "日本",
     "美國",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "「個體取向」的預防疾病策略，是找出高風險的個體給予預防性介入。相較下，針對整個群體的「群體取 向」觀點，則是試圖改變整體族群的暴露風險，可能更為有效。關於「群體取向」，下列敘述何者最不恰 當？",
+   "q": "「個體取向」的預防疾病策略，是找出高風險的個體給予預防性介入。相較下，針對整個群體的「群體取向」觀點，則是試圖改變整體族群的暴露風險，可能更為有效。關於「群體取向」，下列敘述何者最不恰當？",
    "o": [
     "減少整體人群的鹽分攝取量來減少心血管疾病",
     "找出高血脂的病人，給予治療，減少心血管疾病死亡率",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med2'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "如果一再服用安非他命，使人體對藥物效用產生抗拒性，後續必須增加安非他命劑量才能達到原先較低劑量 所出現效果，這是藥物成癮者常見的那一種特徵？",
+   "q": "如果一再服用安非他命，使人體對藥物效用產生抗拒性，後續必須增加安非他命劑量才能達到原先較低劑量所出現效果，這是藥物成癮者常見的那一種特徵？",
    "o": [
     "重覆性",
     "耐受性",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med2'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "衛生計畫的評估準則中，下列那一個準則最符合「衛生資源的可近性、可用性及民眾對衛生服務的認知」之 說明？",
+   "q": "衛生計畫的評估準則中，下列那一個準則最符合「衛生資源的可近性、可用性及民眾對衛生服務的認知」之說明？",
    "o": [
     "衛生計畫的合法性",
     "衛生計畫的可接受性",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med2'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Oprelvekin為interleukin-11重組性藥物，其主要運用於緩解化學治療所導致的血小板缺乏症 （thrombocytopenia），下列有關此藥物之敘述，何者錯誤？",
+   "q": "Oprelvekin為interleukin-11重組性藥物，其主要運用於緩解化學治療所導致的血小板缺乏症（thrombocytopenia），下列有關此藥物之敘述，何者錯誤？",
    "o": [
     "可刺激megakaryocyte增殖及提高周邊血小板數量",
     "可刺激多種淋巴及骨髓細胞（lymphoid/myeloid）增殖",
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med2'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "下列病毒中，何者引起的主要臨床表徵是因其會造成潛伏感染（latent infection），感染並潛藏在感覺神經元 細胞內所致？①單純疱疹病毒（Herpes simplex virus） ②脊髓灰質炎病毒（Poliovirus） ③水痘帶狀皰疹病 毒（Varicella zoster virus）",
+   "q": "下列病毒中，何者引起的主要臨床表徵是因其會造成潛伏感染（latent infection），感染並潛藏在感覺神經元細胞內所致？①單純疱疹病毒（Herpes simplex virus） ②脊髓灰質炎病毒（Poliovirus） ③水痘帶狀皰疹病毒（Varicella zoster virus）",
    "o": [
     "①②③",
     "僅①②",
@@ -1139,7 +1139,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med2'] = {
    "n": 81,
    "pt": 1,
    "type": "single",
-   "q": "在心肌病變（cardiomyopathy）以心臟收縮功能障礙（systolic dysfunction）為主要致病機制的疾病中，下列何 者是可能的致病原因？①酒精成癮 ②doxorubicin 治療 ③TTN基因突變 ④類澱粉沉積（amyloidosis）",
+   "q": "在心肌病變（cardiomyopathy）以心臟收縮功能障礙（systolic dysfunction）為主要致病機制的疾病中，下列何者是可能的致病原因？①酒精成癮 ②doxorubicin 治療 ③TTN基因突變 ④類澱粉沉積（amyloidosis）",
    "o": [
     "僅①②",
     "①②③",
@@ -1279,7 +1279,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med2'] = {
    "n": 91,
    "pt": 1,
    "type": "single",
-   "q": "60歲男性發現右耳前、下頜骨（mandible）上方有一圓形界線明顯的腫瘤，手術切下腫瘤在顯微鏡下可見狹 窄的囊狀裂縫上覆蓋兩層上皮細胞，並有豐富的淋巴細胞，局部區域出現淋巴生成中心（germinal center）， 下列關於此腫瘤之敘述，何者最不適當？",
+   "q": "60歲男性發現右耳前、下頜骨（mandible）上方有一圓形界線明顯的腫瘤，手術切下腫瘤在顯微鏡下可見狹窄的囊狀裂縫上覆蓋兩層上皮細胞，並有豐富的淋巴細胞，局部區域出現淋巴生成中心（germinal center）， 下列關於此腫瘤之敘述，何者最不適當？",
    "o": [
     "最常發生在腮腺",
     "約10%為雙側性",
@@ -1405,7 +1405,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med2'] = {
    "n": 100,
    "pt": 1,
    "type": "single",
-   "q": "45歲女性被發現有多顆腦瘤，切片檢查時，病理醫師施以thyroid transcription factor 1（TTF-1）免疫組織化 學染色，其目的是想了解：",
+   "q": "45歲女性被發現有多顆腦瘤，切片檢查時，病理醫師施以thyroid transcription factor 1（TTF-1）免疫組織化學染色，其目的是想了解：",
    "o": [
     "是良性或惡性",
     "腫瘤細胞分裂的快慢",

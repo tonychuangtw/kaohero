@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "一位40歲女性，因車禍接受頭部電腦斷層攝影檢查，發現腦下垂體部位有空蝶鞍（empty sella）現象。她目 前月經正常，飯前血糖90 mg/dL，PR 80/min，BP 130/80 mmHg，free T4 1.2 ng/dL（normal range 0.8～ 1.8 ng/dL)， TSH 1.0μIU/mL（normal range 0.1～2.0 μIU/mL），early morning cortisol 15 μg/dL（normal range 8～18 μg/dL）。下列處置何者最恰當？",
+   "q": "一位40歲女性，因車禍接受頭部電腦斷層攝影檢查，發現腦下垂體部位有空蝶鞍（empty sella）現象。她目前月經正常，飯前血糖90 mg/dL，PR 80/min，BP 130/80 mmHg，free T4 1.2 ng/dL（normal range 0.8～ 1.8 ng/dL)， TSH 1.0μIU/mL（normal range 0.1～2.0 μIU/mL），early morning cortisol 15 μg/dL（normal range 8～18 μg/dL）。下列處置何者最恰當？",
    "o": [
     "經蝶鞍腦下垂體手術（transsphenoid surgery）",
     "放射治療（radiation therapy）",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "一位35歲男性因慢性腹瀉就醫，此症狀在食用麵粉製品後會加劇，少吃會較緩解。血液學檢查顯示血紅素11.5 gm/dL，白血球及血小板正常，而生化學檢查顯示血鈣稍低（2.15 mmol/L，正常2.2～2.5 mmol/L），血清肌 酸酐（creatinine，0.6 mg/dL）、鈉（139 mEq/L）及鉀（3.8 mEq/L）則在正常範圍，血中IgA tissue transglutaminase antibody為陽性。此病人最可能的診斷為何？",
+   "q": "一位35歲男性因慢性腹瀉就醫，此症狀在食用麵粉製品後會加劇，少吃會較緩解。血液學檢查顯示血紅素11.5 gm/dL，白血球及血小板正常，而生化學檢查顯示血鈣稍低（2.15 mmol/L，正常2.2～2.5 mmol/L），血清肌酸酐（creatinine，0.6 mg/dL）、鈉（139 mEq/L）及鉀（3.8 mEq/L）則在正常範圍，血中IgA tissue transglutaminase antibody為陽性。此病人最可能的診斷為何？",
    "o": [
     "irritable bowel syndrome",
     "celiac disease",
@@ -63,8 +63,8 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "type": "single",
    "q": "下列各項有關瓣膜性心臟病的敘述，何者正確？",
    "o": [
-    "二尖瓣狹窄最常見的原因是風濕性（rheumatic）慢性發炎造成，常見在四、五十歲女性，臺灣近年病例數 有減少趨勢",
-    "馬凡氏症候群（Marfan's syndrome）是主動脈瓣逆流的原因之一，聽診時病人胸前有舒張期雜音，且第二 心音（S₂）變大聲",
+    "二尖瓣狹窄最常見的原因是風濕性（rheumatic）慢性發炎造成，常見在四、五十歲女性，臺灣近年病例數有減少趨勢",
+    "馬凡氏症候群（Marfan's syndrome）是主動脈瓣逆流的原因之一，聽診時病人胸前有舒張期雜音，且第二心音（S₂）變大聲",
     "主動脈瓣或二尖瓣急性逆流達中度以上、且伴有心衰竭症狀時，不應使用血管擴張劑，並應及早開刀治療",
     "單純主動脈瓣狹窄或單純二尖瓣狹窄病患，心導管均顯示左心室舒張末壓（LVEDP）升高"
    ],
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "一位23歲男性因心悸至門診檢查，心電圖顯示如下圖，其附屬路徑或旁道（accessory pathway）最可能位在 何處？",
+   "q": "一位23歲男性因心悸至門診檢查，心電圖顯示如下圖，其附屬路徑或旁道（accessory pathway）最可能位在何處？",
    "o": [
     "右心室側壁（right free wall）",
     "左心室側壁（left lateral ventricle）",
@@ -105,7 +105,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "一位36歲女性無任何過去病史，因連續3日胸痛至急診求診。胸痛於特定姿勢可較緩解。她否認近日有使用藥 物或創傷史，但目前有喉嚨痛等感冒症狀。抽血檢查發現D-dimer與心肌酶正常，但白血球與發炎指數 （hsCRP）均有輕微升高現象。心電圖檢查如下圖所示。心臟超音波檢查顯示心臟收縮功能正常，且無局部 室壁活動異常（regional wall motion abnormality），可見少量心包膜積液。其最可能診斷為何？",
+   "q": "一位36歲女性無任何過去病史，因連續3日胸痛至急診求診。胸痛於特定姿勢可較緩解。她否認近日有使用藥 物或創傷史，但目前有喉嚨痛等感冒症狀。抽血檢查發現D-dimer與心肌酶正常，但白血球與發炎指數（hsCRP）均有輕微升高現象。心電圖檢查如下圖所示。心臟超音波檢查顯示心臟收縮功能正常，且無局部室壁活動異常（regional wall motion abnormality），可見少量心包膜積液。其最可能診斷為何？",
    "o": [
     "急性冠心病",
     "心肌炎",
@@ -120,7 +120,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "一位28歲女性因運動性呼吸困難大約半年至心臟科門診求診。病患否認有胸悶，端坐呼吸或陣發性夜間呼吸 困難情形，大約在1週前突發性心悸不適狀況。身體診察發現有隨呼吸固定第二心音分裂（fixed splitting S₂） 以及輕微收縮期心雜音。心電圖顯示心軸右偏（right axis deviation）及V1 rSR’。胸部X光顯示右心房及肺動 脈擴大。該病患最可能診斷為何？",
+   "q": "一位28歲女性因運動性呼吸困難大約半年至心臟科門診求診。病患否認有胸悶，端坐呼吸或陣發性夜間呼吸困難情形，大約在1週前突發性心悸不適狀況。身體診察發現有隨呼吸固定第二心音分裂（fixed splitting S₂） 以及輕微收縮期心雜音。心電圖顯示心軸右偏（right axis deviation）及V1 rSR’。胸部X光顯示右心房及肺動脈擴大。該病患最可能診斷為何？",
    "o": [
     "心房中膈缺損（atrial septal defect）",
     "心室中膈缺損（ventricular septal defect）",
@@ -165,9 +165,9 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "q": "下列改變血行動力學（hemodynamics）的動作，與心臟雜音之間的關係何者錯誤？",
    "o": [
     "當雙手緊握時（hand grip），僧帽瓣閉鎖不全的雜音強度會因為血流增加而增加",
-    "當病患進行佛薩瓦氏壓力均衡呼吸法（Valsalva maneuver）時，如果是主動脈狹窄的病患雜音長度與強度 都會減少",
-    "當病患進行完佛薩瓦氏壓力均衡呼吸法（Valsalva maneuver）後，心臟右側雜音恢復到原來強度的速度快 於左側的心雜音",
-    "當從坐姿站立時，若有心室出口阻塞性心肌病變（hypertrophic obstructive cardiomyopathy, HOCM）時， 心雜音聲音會因為血流減少而減弱"
+    "當病患進行佛薩瓦氏壓力均衡呼吸法（Valsalva maneuver）時，如果是主動脈狹窄的病患雜音長度與強度都會減少",
+    "當病患進行完佛薩瓦氏壓力均衡呼吸法（Valsalva maneuver）後，心臟右側雜音恢復到原來強度的速度快於左側的心雜音",
+    "當從坐姿站立時，若有心室出口阻塞性心肌病變（hypertrophic obstructive cardiomyopathy, HOCM）時，心雜音聲音會因為血流減少而減弱"
    ],
    "a": 3,
    "exp": "✅ (D) 錯的是這一項：由坐姿突然站起會使前負荷（左心室容積）「減少」，肥厚性阻塞型心肌病變的出口阻塞反而加重，雜音是「變大聲」——這正是它與主動脈瓣狹窄鑑別的關鍵動作。\n❌ (A) 雙手緊握提高後負荷，使二尖瓣逆流量增加、雜音變強，敘述正確。\n❌ (B) 佛薩瓦氏動作減少回心血量，主動脈瓣狹窄的雜音因通過瓣膜的血流減少而變短變弱。\n❌ (C) 佛薩瓦氏動作後右心系統先接受回流，因此右側雜音恢復較快（約 2–3 個心動週期，左側約 5–10 個）。\n📚 出處：Braunwald's Heart Disease, 12th ed., Ch. Physical Examination（Dynamic auscultation）。"
@@ -178,7 +178,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "type": "single",
    "q": "有關心臟血管系統的身體檢查與評估，下列何者錯誤？",
    "o": [
-    "所謂differential cyanosis指的是發紺現象單獨出現在下肢，要考慮有從右到左的血液分流（shunting）病態 生理現象",
+    "所謂differential cyanosis指的是發紺現象單獨出現在下肢，要考慮有從右到左的血液分流（shunting）病態生理現象",
     "當皮膚看起來有點像青銅色的色素沉積之際，心衰竭的鑑別診斷要考量血色素沈著病（hemochromatosis）",
     "馬凡氏症（Marfan's syndrome）除了身形瘦長之外，在牙齦上的表現常常是有較低的牙腭弓（low-arched palate）",
     "所謂的杵狀指（clubbing finger）是暗示著病患可能有從右到左的血液分流（shunting）病態生理現象"
@@ -204,11 +204,11 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "肝穿刺是診斷肝臟纖維化的黃金標準，但有其臨床應用的困難與判讀上的限制。非侵入性肝纖維化檢測是可 行的替代方案，而且目前臨床上已經逐漸廣為採用。下列有關各種非侵入性肝纖維化檢測方法的描述，何者 錯誤？",
+   "q": "肝穿刺是診斷肝臟纖維化的黃金標準，但有其臨床應用的困難與判讀上的限制。非侵入性肝纖維化檢測是可行的替代方案，而且目前臨床上已經逐漸廣為採用。下列有關各種非侵入性肝纖維化檢測方法的描述，何者錯誤？",
    "o": [
     "兩大檢測主流包括利用血清生物學標誌檢測以及利用儀器檢測肝臟的硬度",
     "血清生物學標誌檢測（如FibroTest）對於各種原因引起的肝臟疾病都可以精準判定各等級肝纖維化程度",
-    "transient elastography（如FibroScan）可以快速簡單的檢測肝臟硬度，但對於過度肥胖與有腹水之患者測 定能力會降低",
+    "transient elastography（如FibroScan）可以快速簡單的檢測肝臟硬度，但對於過度肥胖與有腹水之患者測定能力會降低",
     "magnetic resonance elastography（MRE）判定各等級肝纖維化程度的能力比transient elastography好"
    ],
    "a": 1,
@@ -221,7 +221,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "q": "有關B型肝炎病毒的敘述，下列何者錯誤？",
    "o": [
     "帶原者周邊血液中，數量最多的是22 nm大小的病毒顆粒，外觀為球形或長絲狀",
-    "42 nm大小的病毒顆粒，為雙外殼結構，分別為表面（surface）及核心（core）蛋白，數量僅有22 nm病毒 顆粒的1/100到1/1,000",
+    "42 nm大小的病毒顆粒，為雙外殼結構，分別為表面（surface）及核心（core）蛋白，數量僅有22 nm病毒顆粒的1/100到1/1,000",
     "病毒的核衣殼（nucleocapsid）大小為27 nm，具有表面抗原（HBsAg），病毒DNA和DNA聚合酶",
     "B型肝炎病毒的e抗原（HBeAg），包含部分核前（precore）區蛋白及導引至內質網的訊號區"
    ],
@@ -232,7 +232,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "50歲的B型肝炎男性病人，肝臟內有一顆8公分的肝細胞癌併有肝門靜脈主幹腫瘤栓塞（main portal vein tumor thrombosis），及多處肺部轉移。病人沒有肝硬化，肝臟沒有任何失代償現象，沒有黃疸，沒有腹 水。以下那一種治療最適合這位病人？",
+   "q": "50歲的B型肝炎男性病人，肝臟內有一顆8公分的肝細胞癌併有肝門靜脈主幹腫瘤栓塞（main portal vein tumor thrombosis），及多處肺部轉移。病人沒有肝硬化，肝臟沒有任何失代償現象，沒有黃疸，沒有腹水。以下那一種治療最適合這位病人？",
    "o": [
     "肝臟移植",
     "手術切除",
@@ -260,7 +260,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "關於發炎性腸道疾病（inflammatory bowel disease, IBD）的敘述，下列何者正確？ ①發病高峰期在20至40歲 ②其發生率在亞洲已開發國家有上升趨勢 ③出生第一年有使用抗生素的嬰兒，未來發生發炎性腸道疾病的風險比較高 ④有接受過闌尾切除手術（appendectomy），可以顯著降低發生潰瘍性大腸炎（ulcerative colitis）與克隆 氏症（Crohn's disease）的風險",
+   "q": "關於發炎性腸道疾病（inflammatory bowel disease, IBD）的敘述，下列何者正確？ ①發病高峰期在20至40歲 ②其發生率在亞洲已開發國家有上升趨勢 ③出生第一年有使用抗生素的嬰兒，未來發生發炎性腸道疾病的風險比較高 ④有接受過闌尾切除手術（appendectomy），可以顯著降低發生潰瘍性大腸炎（ulcerative colitis）與克隆氏症（Crohn's disease）的風險",
    "o": [
     "僅①②",
     "僅①②③",
@@ -316,7 +316,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "72歲男性為慢性腎病病人，血中肌酸酐（creatinine）6.3 mg/dL，下列何種酸鹼電解質狀態最少發生在此病 人？",
+   "q": "72歲男性為慢性腎病病人，血中肌酸酐（creatinine）6.3 mg/dL，下列何種酸鹼電解質狀態最少發生在此病人？",
    "o": [
     "鈉（Na⁺）148 mEq/L",
     "鉀（K⁺）5.6 mEq/L",
@@ -386,7 +386,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "依照2012年最新之KDIGO（Kidney Disease：Improving Global Outcomes）準則，下列診斷急性腎損傷 （acute kidney injury）之定義何者錯誤？",
+   "q": "依照2012年最新之KDIGO（Kidney Disease：Improving Global Outcomes）準則，下列診斷急性腎損傷（acute kidney injury）之定義何者錯誤？",
    "o": [
     "血清肌酸酐值於48小時內上升幅度大於或等於0.3 mg/dL",
     "血清肌酸酐值於5天內上升幅度大於或等於25%",
@@ -400,7 +400,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "一位18歲男性大學新生，一星期前入學體檢報告正常。三天前參加新生盃籃球比賽後關節酸痛，自行購買止 痛藥（diclofenac）服用後開始出現小便泡沫與腳腫，故至門診求診。無嘔吐、腹瀉、發燒與頻尿症狀。理 學檢查發現：血壓160/90 mmHg，呼吸速率每分鐘20下，四肢出現紅疹，雙下肢4+水腫。血液檢查：尿素 氮（BUN）52 mg/dL、肌酸酐：2.0 mg/dL，白蛋白1.8 g/dL，白血球7,000/μL，血色素10.2 g/dL，膽固醇 320 mg/dL，三酸甘油脂（triglyceride）260 mg/dL。尿液檢查：紅血球2～3顆/HPF，白血球3～5顆/HPF， 尿液總蛋白質與肌酸酐比值為12 g/g Cr。下列何項為最可能的診斷？",
+   "q": "一位18歲男性大學新生，一星期前入學體檢報告正常。三天前參加新生盃籃球比賽後關節酸痛，自行購買止痛藥（diclofenac）服用後開始出現小便泡沫與腳腫，故至門診求診。無嘔吐、腹瀉、發燒與頻尿症狀。理學檢查發現：血壓160/90 mmHg，呼吸速率每分鐘20下，四肢出現紅疹，雙下肢4+水腫。血液檢查：尿素氮（BUN）52 mg/dL、肌酸酐：2.0 mg/dL，白蛋白1.8 g/dL，白血球7,000/μL，血色素10.2 g/dL，膽固醇 320 mg/dL，三酸甘油脂（triglyceride）260 mg/dL。尿液檢查：紅血球2～3顆/HPF，白血球3～5顆/HPF，尿液總蛋白質與肌酸酐比值為12 g/g Cr。下列何項為最可能的診斷？",
    "o": [
     "hemolytic uremic syndrome",
     "minimal change disease",
@@ -414,12 +414,12 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "高尿酸血症（hyperuricemia）是造成痛風（gout）的最主要原因，下列關於造成高尿酸血症的敘述何者正 確？",
+   "q": "高尿酸血症（hyperuricemia）是造成痛風（gout）的最主要原因，下列關於造成高尿酸血症的敘述何者正確？",
    "o": [
     "hypoxanthine phosphoribosyl transferase（HPRT）基因位在X染色體上，當此基因突變時會造成高尿酸血 症",
     "uric acid由肝臟代謝，因此肝臟功能不全時會造成高尿酸血症",
     "利尿劑（diuretics）會增加尿酸從尿液排出而降低血中尿酸",
-    "acute myeloid leukemia（AML）在化學治療時會產生高尿酸血症，因此可用benzbromarone來預防高尿酸 血症"
+    "acute myeloid leukemia（AML）在化學治療時會產生高尿酸血症，因此可用benzbromarone來預防高尿酸血症"
    ],
    "a": 0,
    "exp": "✅ (A) 次黃嘌呤鳥嘌呤磷酸核糖轉移酶（HPRT）基因位於 X 染色體，完全缺乏造成 Lesch-Nyhan 症候群、部分缺乏造成年輕男性的高尿酸血症與痛風；酵素失效使嘌呤無法回收再利用，全部走向尿酸生成。\n❌ (B) 尿酸主要由「腎臟」排除，臨床上九成的高尿酸血症來自腎臟排泄不足，不是肝功能不全所致。\n❌ (C) 利尿劑造成血液濃縮並促進近端小管對尿酸的再吸收，是使血中尿酸「上升」的常見藥物。\n❌ (D) 化療引起的腫瘤溶解症候群應以 allopurinol 或 rasburicase 預防；促尿酸排泄的 benzbromarone 會讓大量尿酸湧入腎小管而造成尿酸性腎病變。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Disorders of Purine and Pyrimidine Metabolism；Ch. Gout and Other Crystal-Associated Arthropathies。"
@@ -428,7 +428,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "關於calcium pyrophosphate deposition（CPPD）和calcium apatite deposition引起的關節炎之敘述，下列何 者錯誤？",
+   "q": "關於calcium pyrophosphate deposition（CPPD）和calcium apatite deposition引起的關節炎之敘述，下列何者錯誤？",
    "o": [
     "CPPD引起的急性關節炎與急性痛風性關節炎（acute gouty arthritis）臨床表現很相似",
     "CPPD引起的急性關節炎常發生在年輕男性，因此要利用關節液結晶分析來和其他關節炎做鑑別診斷",
@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "40歲李女士約3年前診斷為全身性紅斑狼瘡（systemic lupus erythematosus），除發病時曾有關節腫痛與皮 膚紅斑外，近2年病情尚稱穩定。李女士過去驗血就知道血中的抗心脂抗體（anticardiolipin antibodies）很 高，為正常上限值的3倍，但過去並不曾發生血管栓塞。本次因左腿急性腫痛至急診室求診，影像學檢查見 左腿有深部靜脈栓塞（deep vein thrombosis）。下列處置何者最為適當？",
+   "q": "40歲李女士約3年前診斷為全身性紅斑狼瘡（systemic lupus erythematosus），除發病時曾有關節腫痛與皮膚紅斑外，近2年病情尚稱穩定。李女士過去驗血就知道血中的抗心脂抗體（anticardiolipin antibodies）很 高，為正常上限值的3倍，但過去並不曾發生血管栓塞。本次因左腿急性腫痛至急診室求診，影像學檢查見左腿有深部靜脈栓塞（deep vein thrombosis）。下列處置何者最為適當？",
    "o": [
     "加上aspirin，每日100毫克",
     "加上口服warfarin，希望目標international normalized ratio（INR）2.0～2.5",
@@ -484,7 +484,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "已知肝細胞癌（hepatocellular carcinoma, HCC）有不同的etiologic factors，且這些factors在不同地區和國 家促成肝癌發生的重要性也不盡相同。以下有關「地區或國家：該地區或國家最重要的etiologic factor of HCC」的組合中，何者正確？",
+   "q": "已知肝細胞癌（hepatocellular carcinoma, HCC）有不同的etiologic factors，且這些factors在不同地區和國家促成肝癌發生的重要性也不盡相同。以下有關「地區或國家：該地區或國家最重要的etiologic factor of HCC」的組合中，何者正確？",
    "o": [
     "Europe & US：Hepatitis B chronic infection and Wilson's disease",
     "China：Hepatitis C chronic infection and nonalcoholic steatohepatitis",
@@ -526,7 +526,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "一位46歲女性因為常常頭暈，爬樓梯時感到很喘而來醫院求診。身體檢查除臉色與結膜蒼白之外，並無其他 明顯異常。患者血壓106/76 mmHg，脈搏每分鐘72次，規則心跳，無發燒，亦無體重減輕或是食慾降低的現 象。血液數據顯示血紅素7.6 g/dL，白血球4,030/μL，無異常分類，血小板418,000/μL，MCV 74.8 fL（參考 區間80～100），ferritin 3.84 ng/mL（參考區間28～365），serum iron 10 μg/dL（參考區間51～209）， TIBC（total iron binding capacity）459 μg/dL（參考區間268～593）。血液抹片如下圖所示。有關這位病人 最可能的疾病之描述，下列何者錯誤？",
+   "q": "一位46歲女性因為常常頭暈，爬樓梯時感到很喘而來醫院求診。身體檢查除臉色與結膜蒼白之外，並無其他明顯異常。患者血壓106/76 mmHg，脈搏每分鐘72次，規則心跳，無發燒，亦無體重減輕或是食慾降低的現象。血液數據顯示血紅素7.6 g/dL，白血球4,030/μL，無異常分類，血小板418,000/μL，MCV 74.8 fL（參考區間80～100），ferritin 3.84 ng/mL（參考區間28～365），serum iron 10 μg/dL（參考區間51～209）， TIBC（total iron binding capacity）459 μg/dL（參考區間268～593）。血液抹片如下圖所示。有關這位病人最可能的疾病之描述，下列何者錯誤？",
    "o": [
     "此類病人的血液中的reticulocyte counts常是降低的",
     "此類病人的骨髓中的sideroblast比例常是降低的",
@@ -541,7 +541,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "一位65歲男性，其血液數據顯示，白血球高達160,000/μL，血紅素12.7 g/dL，血小板是165,000/μL，白血球 分類顯示segmented neutrophil 14%，lymphocyte 80.3%，無不成熟血球。其血液抹片之細胞顯示如下圖。 這些淋巴球表達CD19、CD5、dim CD20、CD23、dim kappa light chain restriction。而CD10與CD34均陰 性。以下關於這位病人最可能的疾病之診斷與治療，何者錯誤？",
+   "q": "一位65歲男性，其血液數據顯示，白血球高達160,000/μL，血紅素12.7 g/dL，血小板是165,000/μL，白血球分類顯示segmented neutrophil 14%，lymphocyte 80.3%，無不成熟血球。其血液抹片之細胞顯示如下圖。這些淋巴球表達CD19、CD5、dim CD20、CD23、dim kappa light chain restriction。而CD10與CD34均陰性。以下關於這位病人最可能的疾病之診斷與治療，何者錯誤？",
    "o": [
     "典型的周邊血液抹片常出現basket cells或smudge cells",
     "大多數的病人需要接受高劑量化學治療與異體造血幹細胞移植，以得到長期的存活",
@@ -556,7 +556,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "一位30歲女性，過去健康狀況良好，並無重大疾病。她在最近5年的身體檢查中多次發現血小板低下，血小 板數多維持在40,000/μL左右，而其他血球數目與白血球分類則未發現異常。最近一次血液檢查的白血球 9,600/μL，血紅素12.7 g/dL，血小板41,000/μL，白血球分類無異常。病人否認有任何藥物的服用或是毒物 的曝露，也無主觀上的不適。以下關於這位病人最可能的疾病之診斷與治療，何者錯誤？",
+   "q": "一位30歲女性，過去健康狀況良好，並無重大疾病。她在最近5年的身體檢查中多次發現血小板低下，血小板數多維持在40,000/μL左右，而其他血球數目與白血球分類則未發現異常。最近一次血液檢查的白血球 9,600/μL，血紅素12.7 g/dL，血小板41,000/μL，白血球分類無異常。病人否認有任何藥物的服用或是毒物 的曝露，也無主觀上的不適。以下關於這位病人最可能的疾病之診斷與治療，何者錯誤？",
    "o": [
     "雖然病人沒有明顯的出血狀況，但是為了預防出血，此病人仍然需要給與類固醇以提升血小板數量至 100,000/μL以上",
     "此病人不需要立即安排骨髓切片檢查",
@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "66歲男性，自訴以往健康良好。2個月前發現有兩側頸部、腋下與腹股溝淋巴結腫大，經左側淋巴結切片檢 查診斷為angioimmunoblastic T cell lymphoma（AITL），接受全身性化學治療，處方為標準劑量的CHOP （cyclophosphamide, adriamycin, vincristine和prednisolone）。病人於化療2週後返回門診，主訴上腹脹、 排便困難及手指指尖麻木，醫師懷疑可能發生ileus。此副作用最可能由下列何種藥物引起？",
+   "q": "66歲男性，自訴以往健康良好。2個月前發現有兩側頸部、腋下與腹股溝淋巴結腫大，經左側淋巴結切片檢查診斷為angioimmunoblastic T cell lymphoma（AITL），接受全身性化學治療，處方為標準劑量的CHOP （cyclophosphamide, adriamycin, vincristine和prednisolone）。病人於化療2週後返回門診，主訴上腹脹、排便困難及手指指尖麻木，醫師懷疑可能發生ileus。此副作用最可能由下列何種藥物引起？",
    "o": [
     "cyclophosphamide",
     "adriamycin",
@@ -629,7 +629,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "q": "關於肋膜腔積液（pleural effusion）的敘述，下列何者正確？",
    "o": [
     "正常人有肋膜液體（pleural fluid）做為潤滑作用，主要是由visceral pleura產生，然後由parietal pleura吸收",
-    "根據Light's criteria，鑑別肋膜腔積液（pleural effusion）是transudate或exudate，須檢測肋膜液體 （pleural fluid）和血清（serum）的LDH和total protein",
+    "根據Light's criteria，鑑別肋膜腔積液（pleural effusion）是transudate或exudate，須檢測肋膜液體（pleural fluid）和血清（serum）的LDH和total protein",
     "肋膜腔積液中adenosine deaminase（ADA）level＞50 mg/L，須高度懷疑為淋巴瘤（lymphoma）",
     "結核（tuberculosis）造成的肋膜腔積液，大多可以培養出結核菌（Mycobacterium tuberculosis）"
    ],
@@ -654,7 +654,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "55歲之女性病人，有高血壓及糖尿病史在使用藥物，抱怨長期乾咳已有近3個月，沒有咳血及呼吸困難。身 體診查及例行胸部X光片檢查皆為正常，對於病人的診斷，下列何者最為優先？",
+   "q": "55歲之女性病人，有高血壓及糖尿病史在使用藥物，抱怨長期乾咳已有近3個月，沒有咳血及呼吸困難。身體診查及例行胸部X光片檢查皆為正常，對於病人的診斷，下列何者最為優先？",
    "o": [
     "肺功能檢查",
     "鼻竇X光片檢查",
@@ -668,7 +668,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "75歲男性病人，因多年來有運動時呼吸困難現象，前來醫院就診。就診時沒有發燒，身體診查發現有兩手有 杵狀指（clubbing fingers），且聽診時可聽到兩側下肺野有細囉音（fine crackles），下列何種疾病為最可 能的診斷？",
+   "q": "75歲男性病人，因多年來有運動時呼吸困難現象，前來醫院就診。就診時沒有發燒，身體診查發現有兩手有杵狀指（clubbing fingers），且聽診時可聽到兩側下肺野有細囉音（fine crackles），下列何種疾病為最可能的診斷？",
    "o": [
     "肺纖維化症",
     "肺水腫",
@@ -682,7 +682,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "28歲的開放性肺結核女性病人，接受含有isoniazid, rifampin, ethambutol及pyrazinamide的抗結核藥物治 療，在治療3個星期後，發生嚴重痛風。最有可能導致其痛風發作的藥物為何？",
+   "q": "28歲的開放性肺結核女性病人，接受含有isoniazid, rifampin, ethambutol及pyrazinamide的抗結核藥物治療，在治療3個星期後，發生嚴重痛風。最有可能導致其痛風發作的藥物為何？",
    "o": [
     "isoniazid",
     "rifampin",
@@ -696,7 +696,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "過去身體都十分健康的46歲男性病人，因為發燒及咳嗽3天到門診就醫，胸部X光檢查有疑似肺炎病灶。下列 何者最不可能為致病菌？",
+   "q": "過去身體都十分健康的46歲男性病人，因為發燒及咳嗽3天到門診就醫，胸部X光檢查有疑似肺炎病灶。下列何者最不可能為致病菌？",
    "o": [
     "肺炎鏈球菌（Streptococcus pneumoniae）",
     "黴漿菌（Mycoplasma pneumoniae）",
@@ -780,7 +780,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "52歲女性患者，半年來有間歇性心悸、冒冷汗、頭痛、血壓突然升高到約180/100 mmHg的情況，下列何種 內分泌疾病最需要列入診斷考量？",
+   "q": "52歲女性患者，半年來有間歇性心悸、冒冷汗、頭痛、血壓突然升高到約180/100 mmHg的情況，下列何種內分泌疾病最需要列入診斷考量？",
    "o": [
     "嗜鉻細胞瘤（pheochromocytoma）",
     "甲狀腺功能亢進（hyperthyroidism）",
@@ -850,7 +850,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "人類免疫不全病毒（HIV）感染CD4+ T細胞，先與CD4接受器結合，再與副接受器（co-receptor）結合，副 接受器也是一種趨化素接受器（chemokine receptor），下列何種副接受器若在open reading frame （ORF）上兩個對偶基因（allele）都有32鹼基對（base pair）缺失，則宿主不會感染HIV？",
+   "q": "人類免疫不全病毒（HIV）感染CD4+ T細胞，先與CD4接受器結合，再與副接受器（co-receptor）結合，副接受器也是一種趨化素接受器（chemokine receptor），下列何種副接受器若在open reading frame （ORF）上兩個對偶基因（allele）都有32鹼基對（base pair）缺失，則宿主不會感染HIV？",
    "o": [
     "CCR2",
     "CCR5",
@@ -864,7 +864,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "一位20歲運動員參加馬拉松比賽約2小時後因昏倒與痙攣被救護車送醫治療。抵達醫院時，意識呈昏迷，心 跳每分鐘120次，血壓98/52毫米汞柱（mmHg），體溫攝氏40.8度。驗血發現：aspartate aminotransferase （AST）110 U/L、alanine aminotransferase（ALT）123 U/L、肌酸酐（creatinine）2.2 mg/dL、鈉143 mmol/L、鉀4.7 mmol/L、鈣2.4 mmol/L、葡萄糖75 mg/dL。病人過去健康情況良好，比賽前無不適症狀。比 賽當日氣溫為攝氏37度。請依前述情況回答下列3題。 此病人最可能的診斷為何？",
+   "q": "一位20歲運動員參加馬拉松比賽約2小時後因昏倒與痙攣被救護車送醫治療。抵達醫院時，意識呈昏迷，心跳每分鐘120次，血壓98/52毫米汞柱（mmHg），體溫攝氏40.8度。驗血發現：aspartate aminotransferase （AST）110 U/L、alanine aminotransferase（ALT）123 U/L、肌酸酐（creatinine）2.2 mg/dL、鈉143 mmol/L、鉀4.7 mmol/L、鈣2.4 mmol/L、葡萄糖75 mg/dL。病人過去健康情況良好，比賽前無不適症狀。比賽當日氣溫為攝氏37度。請依前述情況回答下列3題。 此病人最可能的診斷為何？",
    "o": [
     "熱痙攣（heat cramps）",
     "熱衰竭（heat exhaustion）",
@@ -892,7 +892,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "兩天後，上述病人抱怨兩腿酸痛、腫脹，並且發現茶色尿，但尿量沒有明顯變少。下肢檢查發現肌肉有壓 痛。血中肌酸激酶（creatine kinase）42,700 U/L、肌酸酐（creatinine）2.8 mg/dL、鉀5.0 mmol/L、鈣2.07 mmol/L；尿液潛血反應呈4+，但顯微鏡檢查未看到紅血球。下列處置何者最適當？",
+   "q": "兩天後，上述病人抱怨兩腿酸痛、腫脹，並且發現茶色尿，但尿量沒有明顯變少。下肢檢查發現肌肉有壓痛。血中肌酸激酶（creatine kinase）42,700 U/L、肌酸酐（creatinine）2.8 mg/dL、鉀5.0 mmol/L、鈣2.07 mmol/L；尿液潛血反應呈4+，但顯微鏡檢查未看到紅血球。下列處置何者最適當？",
    "o": [
     "維持每小時尿量200～300 mL",
     "酸化尿液",
@@ -934,7 +934,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "21歲陳先生，無過去病史。3天前開始發燒、咳嗽。今天就診時仍發燒，且呼吸較急促、呼吸時胸痛，意識 清楚。血壓96/62 mmHg，脈搏102 bpm，呼吸24 bpm，耳溫39.2℃，右下肺葉扣診濁音（dullness），胸 部X光出現右下肺葉浸潤，診斷為肺炎。依據CURB-65的原則，是否需要住院？",
+   "q": "21歲陳先生，無過去病史。3天前開始發燒、咳嗽。今天就診時仍發燒，且呼吸較急促、呼吸時胸痛，意識清楚。血壓96/62 mmHg，脈搏102 bpm，呼吸24 bpm，耳溫39.2℃，右下肺葉扣診濁音（dullness），胸部X光出現右下肺葉浸潤，診斷為肺炎。依據CURB-65的原則，是否需要住院？",
    "o": [
     "不需住院，可門診治療",
     "需住院治療，但只需入住一般病房",
@@ -948,7 +948,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "21歲王小姐，主訴在運動時會有哮鳴及呼吸急促之現象。要預防在此情況下誘發氣喘，下列那一藥物是最佳 選擇？",
+   "q": "21歲王小姐，主訴在運動時會有哮鳴及呼吸急促之現象。要預防在此情況下誘發氣喘，下列那一藥物是最佳選擇？",
    "o": [
     "短效吸入型乙二型擬交感神經劑（β₂-agonist）",
     "口服aminophylline",
@@ -962,11 +962,11 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "75歲具高中教育程度的男性病人，因高血壓及糖尿病的追踪治療前來就診，同時陳述最近一個月接連發生兩 次的跌倒，為他進行周全性老年評估，下列各類評估的敘述何者正確?",
+   "q": "75歲具高中教育程度的男性病人，因高血壓及糖尿病的追踪治療前來就診，同時陳述最近一個月接連發生兩次的跌倒，為他進行周全性老年評估，下列各類評估的敘述何者正確?",
    "o": [
     "需使用迷你心智狀態檢查（MMSE）進行心智狀態的評估，若得分在24分以下就屬於異常",
     "需使用老年憂鬱量表（GDS-15）來進行憂鬱症評估，若總分在4分以下為正常，超過8分就算有憂鬱症",
-    "可使用迷你營養評估量表（MNA）來進行營養評估，若總分高於10分，表示可能有營養不良，需進一步提 供營養諮詢",
+    "可使用迷你營養評估量表（MNA）來進行營養評估，若總分高於10分，表示可能有營養不良，需進一步提供營養諮詢",
     "可使用巴氏量表來進行日常生活功能評估，若得分在31～60分屬於輕度失能"
    ],
    "a": 0,
@@ -990,7 +990,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "馮科長45歲，體型微胖，半年多前開始有無故突然的胸痛發作。看了多間醫學中心的心、肺等專科，做了各 種健保及自費檢查，都找不出器質性原因。雖然醫師一再保證心臟病的可能很少，馮先生依然擔心仍有隱伏 的身體問題未找出來，繼續不斷尋找各種醫療與檢查。根據精神疾病診斷與統計手冊第五版（DSM-V），最 可能的診斷是？",
+   "q": "馮科長45歲，體型微胖，半年多前開始有無故突然的胸痛發作。看了多間醫學中心的心、肺等專科，做了各種健保及自費檢查，都找不出器質性原因。雖然醫師一再保證心臟病的可能很少，馮先生依然擔心仍有隱伏 的身體問題未找出來，繼續不斷尋找各種醫療與檢查。根據精神疾病診斷與統計手冊第五版（DSM-V），最可能的診斷是？",
    "o": [
     "重度憂鬱症（major depression）",
     "輕鬱性情感障礙症（dysthymic disorder）",
@@ -1004,7 +1004,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "就實證醫學（evidence-based medicine）的證據層級比較而言，下列不同的研究型態，何者的層級是最高 的？",
+   "q": "就實證醫學（evidence-based medicine）的證據層級比較而言，下列不同的研究型態，何者的層級是最高的？",
    "o": [
     "世代研究（cohort study）",
     "專家意見（expert opinion）",
@@ -1032,7 +1032,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "孔太太是一位大腸癌末期病人，進入安寧病房時已經意識不清無法辨識家人，完全臥床無法行動，只能進食 少量半固體食物，身體日漸虛弱與消瘦。你認為這時最適當的治療方式是什麼？",
+   "q": "孔太太是一位大腸癌末期病人，進入安寧病房時已經意識不清無法辨識家人，完全臥床無法行動，只能進食少量半固體食物，身體日漸虛弱與消瘦。你認為這時最適當的治療方式是什麼？",
    "o": [
     "放置鼻胃管灌食",
     "使用周邊靜脈導管給予人工營養及水分",
@@ -1046,7 +1046,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "一位女性病患右側甲狀腺及右下邊脖子淋巴腺無痛性腫大，其右側甲狀腺灰階及彩色杜卜勒超音波檢查如 圖，最可能的診斷為何？",
+   "q": "一位女性病患右側甲狀腺及右下邊脖子淋巴腺無痛性腫大，其右側甲狀腺灰階及彩色杜卜勒超音波檢查如圖，最可能的診斷為何？",
    "o": [
     "甲狀腺炎（thyroiditis）",
     "甲狀腺乳突狀癌（papillary carcinoma）",
@@ -1061,7 +1061,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "依2015年American Heart Association Guidelines執行成人心肺復甦時，應提供的通氣次數及通氣量（潮氣 容積），下列敘述何者較不適當？",
+   "q": "依2015年American Heart Association Guidelines執行成人心肺復甦時，應提供的通氣次數及通氣量（潮氣容積），下列敘述何者較不適當？",
    "o": [
     "使用袋瓣面罩（Bag-Valve-Mask）時，成人為每分鐘通氣10～12次",
     "當插上氣管內管時，成人每次通氣間隔約6秒",
@@ -1103,7 +1103,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med3'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "一位18歲男性因為8小時前開始腹痛而來急診，伴隨有些微噁心症狀，食慾不佳（anorexia），無發燒。腹 部疼痛的位置原本在肚臍周圍（periumbilical area），到醫院時發現轉移到右下腹部。理學檢查發現腸音稍 慢，右下腹有壓痛（tenderness），無反彈痛（rebound tenderness），有腰大肌徵象（psoas sign）。依 目前的研究證據，你認為那一項症狀或徵象對於懷疑闌尾炎的敏感度（sensitivity）最高？",
+   "q": "一位18歲男性因為8小時前開始腹痛而來急診，伴隨有些微噁心症狀，食慾不佳（anorexia），無發燒。腹部疼痛的位置原本在肚臍周圍（periumbilical area），到醫院時發現轉移到右下腹部。理學檢查發現腸音稍慢，右下腹有壓痛（tenderness），無反彈痛（rebound tenderness），有腰大肌徵象（psoas sign）。依目前的研究證據，你認為那一項症狀或徵象對於懷疑闌尾炎的敏感度（sensitivity）最高？",
    "o": [
     "腰大肌徵象（psoas sign）",
     "轉移痛（migration pain）",

@@ -81,7 +81,7 @@ window.APP_EXAM_PAPERS['loc-103-1-c029'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "某增強型 NMOS 場效電晶體的 Vt = 0.7 V、μnCox(W/L) = 25 μA/V²，今若其源極（Source）電壓 0.5 V，閘極 （Gate）電壓 1.0 V，汲極（Drain）電壓 1.5 V，則此電晶體工作在：",
+   "q": "某增強型 NMOS 場效電晶體的 Vt = 0.7 V、μnCox(W/L) = 25 μA/V²，今若其源極（Source）電壓 0.5 V，閘極（Gate）電壓 1.0 V，汲極（Drain）電壓 1.5 V，則此電晶體工作在：",
    "o": [
     "飽和區（Saturation region）",
     "截止區（Cutoff region）",
@@ -109,7 +109,7 @@ window.APP_EXAM_PAPERS['loc-103-1-c029'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "某電路中的 npn 雙極性接面電晶體（BJT），經實驗量測其基極 B 之電壓為 0 V，射極 E 的電壓為 +2 V， 集極 C 電壓為 +5 V，請問此電晶體在何工作區？",
+   "q": "某電路中的 npn 雙極性接面電晶體（BJT），經實驗量測其基極 B 之電壓為 0 V，射極 E 的電壓為 +2 V，集極 C 電壓為 +5 V，請問此電晶體在何工作區？",
    "o": [
     "主動區（Active region）",
     "飽和區（Saturation region）",
@@ -360,7 +360,7 @@ window.APP_EXAM_PAPERS['loc-103-1-c029'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "某電路中的 npn 雙極性接面電晶體（BJT），經實驗量測其基極 B 之電壓為 3 V，射極 E 的電壓 2.3 V，集 極 C 電壓 2.4 V，請問此電晶體在何工作區？",
+   "q": "某電路中的 npn 雙極性接面電晶體（BJT），經實驗量測其基極 B 之電壓為 3 V，射極 E 的電壓 2.3 V，集極 C 電壓 2.4 V，請問此電晶體在何工作區？",
    "o": [
     "主動區（Active region）",
     "飽和區（Saturation region）",
@@ -560,7 +560,7 @@ window.APP_EXAM_PAPERS['loc-103-1-c029'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "如圖為由雙極性接面電晶體所構成的等電流源電路，其可提供等電流 I。設兩電晶體 Q₁、Q₂ 具相同特性， 其 β>>1。則下列敘述何者錯誤？",
+   "q": "如圖為由雙極性接面電晶體所構成的等電流源電路，其可提供等電流 I。設兩電晶體 Q₁、Q₂ 具相同特性，其 β>>1。則下列敘述何者錯誤？",
    "o": [
     "IR = 4.3 mA",
     "電晶體 Q₁ 之作用相當於一個二極體",

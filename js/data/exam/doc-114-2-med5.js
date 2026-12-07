@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "術前病人的營養狀態（pre-operative nutrition status），常會影響術後合併症的發生及死亡率；對於病患 術前營養狀態的評估為不良者，術前需積極營養介入性治療，但下列何者除外？",
+   "q": "術前病人的營養狀態（pre-operative nutrition status），常會影響術後合併症的發生及死亡率；對於病患術前營養狀態的評估為不良者，術前需積極營養介入性治療，但下列何者除外？",
    "o": [
     "Body Mass Index（BMI）＜18.5 kg/m²",
     "Unintentional weight loss over 6 months period＞10%",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "一位因短腸症（short bowel syndrome）併腹瀉，而長期接受全中心靜脈營養（total parenteral nutrition）的病人，如果發生 perioral pustular rash, darkening of skin creases 及 neuritis，最可能 是因缺乏下列何項營養成分？",
+   "q": "一位因短腸症（short bowel syndrome）併腹瀉，而長期接受全中心靜脈營養（total parenteral nutrition）的病人，如果發生 perioral pustular rash, darkening of skin creases 及 neuritis，最可能是因缺乏下列何項營養成分？",
    "o": [
     "蛋白質",
     "脂肪酸",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "Rituximab 是一種單株抗體（monoclonal antibody），可以抑制 B 細胞（B-cell）對移植器官的排斥反應， 主要是針對 B 細胞表面何種標誌（cell surface marker）？",
+   "q": "Rituximab 是一種單株抗體（monoclonal antibody），可以抑制 B 細胞（B-cell）對移植器官的排斥反應，主要是針對 B 細胞表面何種標誌（cell surface marker）？",
    "o": [
     "CD4",
     "CD8",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "一位 18 歲男性因車禍送來急診，剛開始意識清楚可以對答問題，頭皮有一撕裂傷；30 分鐘後，在縫合的過程 中，意識狀況變差至 E2V1M4。下列何項處置最適當？",
+   "q": "一位 18 歲男性因車禍送來急診，剛開始意識清楚可以對答問題，頭皮有一撕裂傷；30 分鐘後，在縫合的過程中，意識狀況變差至 E2V1M4。下列何項處置最適當？",
    "o": [
     "趕快安排 brain CT，以排除顱內出血的可能",
     "立即執行 bedside FAST，檢查是否有腹內器官破裂出血的可能",
@@ -177,7 +177,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "q": "關於脊椎腫瘤，下列敘述何者錯誤？",
    "o": [
     "硬膜外（extradural）腫瘤以良性居多",
-    "硬膜內、髓膜外（intradural extramedullary）的腫瘤，以腦膜瘤（meningioma）及神經鞘瘤 （schwannoma）最常見",
+    "硬膜內、髓膜外（intradural extramedullary）的腫瘤，以腦膜瘤（meningioma）及神經鞘瘤（schwannoma）最常見",
     "髓膜內（intramedullary）腫瘤以星形細胞瘤（astrocytoma）及室管膜瘤（ependymoma）最常見",
     "最好發的部位是胸椎"
    ],
@@ -216,7 +216,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "當周邊神經（peripheral nerve）只有髓鞘（myelin sheath）受傷時的 neurapraxia，需多久才能恢復功 能？",
+   "q": "當周邊神經（peripheral nerve）只有髓鞘（myelin sheath）受傷時的 neurapraxia，需多久才能恢復功能？",
    "o": [
     "一星期",
     "一個月",
@@ -244,7 +244,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Z 形整形術（Z-plasty）的目的之一是可以延伸主軸的長度。在兩側臂線與主軸成 60 度時，則可以增加主軸 長度的多少？",
+   "q": "Z 形整形術（Z-plasty）的目的之一是可以延伸主軸的長度。在兩側臂線與主軸成 60 度時，則可以增加主軸長度的多少？",
    "o": [
     "60%",
     "75%",
@@ -272,7 +272,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "一位 28 歲 70 公斤的男性被送到急診時，初步評估全身有 70%深二度燒傷，需評估前 8 小時內體液的補充。 根據 Parkland formula 下列何者為最佳選擇？",
+   "q": "一位 28 歲 70 公斤的男性被送到急診時，初步評估全身有 70%深二度燒傷，需評估前 8 小時內體液的補充。根據 Parkland formula 下列何者為最佳選擇？",
    "o": [
     "9,800 mL lactated Ringer（LR）輸液",
     "9,800 mL normal saline（NS）輸液",
@@ -286,7 +286,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "以剝離侵犯範圍而言，主動脈剝離（aortic dissection）DeBakey type IIIa 與 type IIIb 間最大區別在於 那一部分的主動脈？",
+   "q": "以剝離侵犯範圍而言，主動脈剝離（aortic dissection）DeBakey type IIIa 與 type IIIb 間最大區別在於那一部分的主動脈？",
    "o": [
     "升主動脈（ascending aorta）",
     "主動脈弓（aortic arch）",
@@ -300,11 +300,11 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "40 歲男性病患無任何舊疾及創傷，因左下肢突然出現冰冷、無脈、疼痛且感覺異常至急診室就診。3 個月前 心臟超音波報告發現二尖瓣嚴重狹窄且左心房擴大，心律為心房顫動（atrial fibrillation），則下列敘述 何者錯誤？",
+   "q": "40 歲男性病患無任何舊疾及創傷，因左下肢突然出現冰冷、無脈、疼痛且感覺異常至急診室就診。3 個月前心臟超音波報告發現二尖瓣嚴重狹窄且左心房擴大，心律為心房顫動（atrial fibrillation），則下列敘述何者錯誤？",
    "o": [
     "下肢動脈血管急性血栓阻塞（embolism）最為可能",
     "緊急下肢動脈血管打通後，體內鉀離子濃度將可能上升",
-    "若有骨骼肌溶解現象（rhabdomyolysis），將因下肢動脈血管打通後，肌蛋白尿（myoglobinuria）狀況會 立即緩解",
+    "若有骨骼肌溶解現象（rhabdomyolysis），將因下肢動脈血管打通後，肌蛋白尿（myoglobinuria）狀況會立即緩解",
     "若缺血時間越久，則下肢動脈血管打通後下肢腫脹得越厲害"
    ],
    "a": 2,
@@ -314,7 +314,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "40 天大男嬰出生後診斷為法洛氏四重症（tetralogy of Fallot），因經皮血氧濃度（oxygen saturation） 降至 65%，經緊急插管後，下列後續處置何者較不合適？",
+   "q": "40 天大男嬰出生後診斷為法洛氏四重症（tetralogy of Fallot），因經皮血氧濃度（oxygen saturation）降至 65%，經緊急插管後，下列後續處置何者較不合適？",
    "o": [
     "給與乙型阻斷劑（beta blocker）",
     "給與輸液（hydration）",
@@ -330,10 +330,10 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "type": "single",
    "q": "有關胸主動脈瘤之敘述，下列何者錯誤？",
    "o": [
-    "以現有之觀念，先天性雙主動脈瓣（congenital bicuspid aortic valve）可以視為高危險群，有演變為升 主動脈瘤之可能",
+    "以現有之觀念，先天性雙主動脈瓣（congenital bicuspid aortic valve）可以視為高危險群，有演變為升主動脈瘤之可能",
     "若女性患者的主動脈瘤最大直徑為 7 公分，即可建議手術",
     "升主動脈瘤最大直徑為 6 公分，且無主動脈逆流，不一定非進行主動脈根部置換術（aortic root replacement）不可，可以考慮行瓣膜保留術式（valve-sparing procedure）",
-    "血管內支架術式（endovascular stenting）已成為治療升主動脈瘤之主流，一般以 DeBakey 分類來評估是 否適合放置支架及有無影響腦部血流的風險"
+    "血管內支架術式（endovascular stenting）已成為治療升主動脈瘤之主流，一般以 DeBakey 分類來評估是否適合放置支架及有無影響腦部血流的風險"
    ],
    "a": 3,
    "exp": "✅ (D) 血管內支架已成為治療升主動脈瘤之主流（錯誤）：升主動脈因鄰近主動脈瓣與冠狀動脈開口、彎曲度大且缺乏穩定的近端錨定區，並不適合放置支架；升主動脈瘤的標準治療仍是開胸的人工血管置換手術。\n❌ (A) 先天性雙主動脈瓣屬升主動脈瘤高危險群：正確，常合併主動脈中層病變。\n❌ (B) 女性主動脈瘤最大直徑 7 公分即建議手術：正確，遠超過一般 5.5 公分的手術門檻。\n❌ (C) 6 公分升主動脈瘤且無主動脈逆流可考慮瓣膜保留術式：正確，瓣膜結構完好者可保留自體瓣膜。\n📚 出處：2022 ACC/AHA 主動脈疾病診療指引；Sabiston《Textbook of Surgery》第 21 版。"
@@ -524,7 +524,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "有關肝膽胰外科解剖學，下列何者正確？ ①左肝（left liver）和右肝（right liver）的功能性分界為中肝靜脈（middle hepatic vein） ②肝左 葉（left lobe）和右葉（right lobe）的分界為康德黎線（Cantlie’s line） ③Calot 三角的邊包括膽 囊管（cystic duct）、肝腹側表面（ventral surface of liver）、總膽管（common bile duct） ④肝十 二指腸韌帶（hepatoduodenal ligament）包括門靜脈（portal vein）、固有肝動脈（proper hepatic artery）、總膽管（common bile duct） ⑤左側肝（left lateral segment）及左中肝（left medial segment）的分界為鐮韌帶（falciform ligament）",
+   "q": "有關肝膽胰外科解剖學，下列何者正確？ ①左肝（left liver）和右肝（right liver）的功能性分界為中肝靜脈（middle hepatic vein） ②肝左 葉（left lobe）和右葉（right lobe）的分界為康德黎線（Cantlie’s line） ③Calot 三角的邊包括膽囊管（cystic duct）、肝腹側表面（ventral surface of liver）、總膽管（common bile duct） ④肝十 二指腸韌帶（hepatoduodenal ligament）包括門靜脈（portal vein）、固有肝動脈（proper hepatic artery）、總膽管（common bile duct） ⑤左側肝（left lateral segment）及左中肝（left medial segment）的分界為鐮韌帶（falciform ligament）",
    "o": [
     "②③④⑤",
     "①③④⑤",
@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "下列有關急性膽管炎的敘述，何者正確？①Charcot triad 是指黃疸、右上腹痛、發燒 ②患者在 Charcot triad 的階段，緊急手術並非是必要的 ③Reynolds pentad 是指 Charcot triad 再加上休克及代謝性酸中毒 ④當患者有 Reynolds pentad 時，若不予以緊急引流處置，會有致命的危險 ⑤膽汁細菌培養最常見的細菌 是 Klebsiella, E.Coli, Enterobacter, Pseudomonas 及 Citrobacter spp.",
+   "q": "下列有關急性膽管炎的敘述，何者正確？①Charcot triad 是指黃疸、右上腹痛、發燒 ②患者在 Charcot triad 的階段，緊急手術並非是必要的 ③Reynolds pentad 是指 Charcot triad 再加上休克及代謝性酸中毒 ④當患者有 Reynolds pentad 時，若不予以緊急引流處置，會有致命的危險 ⑤膽汁細菌培養最常見的細菌是 Klebsiella, E.Coli, Enterobacter, Pseudomonas 及 Citrobacter spp.",
    "o": [
     "①②③④",
     "②③④⑤",
@@ -611,7 +611,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "q": "關於乳房疾病，下列敘述何者錯誤？",
    "o": [
     "乳房良性纖維腺瘤（fibroadenoma）和乳房水囊（cyst）可以用超音波進行鑑別診斷",
-    "經由乳房攝影檢查發現的乳房微小鈣化（microcalcification），進行手術切片診斷最常見的是硬化性腺腫 大（sclerosing adenosis）",
+    "經由乳房攝影檢查發現的乳房微小鈣化（microcalcification），進行手術切片診斷最常見的是硬化性腺腫大（sclerosing adenosis）",
     "乳管原位癌（DCIS）包括四種亞型，其中 papillary 與 comedo type 是屬於高惡性分化度，而 solid 與 cribriform 是屬於低惡性分化度",
     "乳癌的預後和其組織學上的亞型有關，包括分化度、荷爾蒙受體（ER、PR）及生長因子受體 2（HER2/neu）"
    ],
@@ -650,12 +650,12 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "一名體重約 2.5 公斤的女嬰，出生時有呼吸窘迫、腹部凹陷的現象。X 光檢查發現在左側胸腔內充滿腸氣 （如圖）。下列敘述何者錯誤？",
+   "q": "一名體重約 2.5 公斤的女嬰，出生時有呼吸窘迫、腹部凹陷的現象。X 光檢查發現在左側胸腔內充滿腸氣（如圖）。下列敘述何者錯誤？",
    "o": [
     "此新生兒為先天性橫膈疝氣（congenital diaphragmatic hernia），其腸道經由橫膈缺損處進入胸腔",
-    "此疾病的發生原因尚未十分清楚，但推測可能是在胚胎時期，胸腹膜管（pleuroperitoneal canal）沒有正 常閉合造成，約 80%發生在左側",
+    "此疾病的發生原因尚未十分清楚，但推測可能是在胚胎時期，胸腹膜管（pleuroperitoneal canal）沒有正常閉合造成，約 80%發生在左側",
     "肺動脈高壓（pulmonary hypertension）常是罹患此病新生兒的致死原因",
-    "因為腹部臟器在胸腔，會嚴重影響新生兒的呼吸與換氣，因此在出生後要立即安排緊急手術將腹部臟器復位 並修補橫膈缺損"
+    "因為腹部臟器在胸腔，會嚴重影響新生兒的呼吸與換氣，因此在出生後要立即安排緊急手術將腹部臟器復位並修補橫膈缺損"
    ],
    "a": 3,
    "exp": "✅ (D) 出生後要立即安排緊急手術（錯誤）：現代照護原則是「先穩定、後手術」——先以溫和通氣（避免氣壓傷）、放置鼻胃管減壓並處理肺高壓，待血行動力學與氧合穩定（通常 24～72 小時以上）才修補橫膈；立即開刀反而使死亡率上升。\n❌ (A) 腸道經橫膈缺損進入胸腔：正確，即先天性橫膈疝氣。\n❌ (B) 推測為胸腹膜管未正常閉合、約 80% 在左側：正確。\n❌ (C) 肺高壓常是致死原因：正確，肺發育不全加上持續性肺高壓是預後的決定因素。\n📚 出處：CDH EURO Consortium 先天性橫膈疝氣照護共識；Nelson《Textbook of Pediatrics》第 22 版。",
@@ -665,11 +665,11 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "一名 3 歲大男童，被父母親帶到小兒外科門診。據父母表示，男童在出生的時候，他們就發現到前胸壁有凹 陷的情況，但是不太明顯。隨著男童長大，這個狀況逐漸嚴重。有關此男童的狀況，下列敘述何者錯誤？",
+   "q": "一名 3 歲大男童，被父母親帶到小兒外科門診。據父母表示，男童在出生的時候，他們就發現到前胸壁有凹陷的情況，但是不太明顯。隨著男童長大，這個狀況逐漸嚴重。有關此男童的狀況，下列敘述何者錯誤？",
    "o": [
     "這男孩的狀況是漏斗胸（pectus excavatum）。漏斗胸的發生率約為 1/400，且男孩的人數是女孩的 3～4 倍",
-    "發現孩子有此狀況時，要特別注意有無合併先天性心臟疾病，如二尖瓣脫垂（mitral valve prolapse）， 或其他結締組織疾病，如 Ehlers-Danlos syndrome、Marfan syndrome",
-    "此疾病是否嚴重到需要手術矯正，應該進行多項評估，包括凹陷指數（Haller index）、心肺功能及其胸壁 變形的速率等",
+    "發現孩子有此狀況時，要特別注意有無合併先天性心臟疾病，如二尖瓣脫垂（mitral valve prolapse），或其他結締組織疾病，如 Ehlers-Danlos syndrome、Marfan syndrome",
+    "此疾病是否嚴重到需要手術矯正，應該進行多項評估，包括凹陷指數（Haller index）、心肺功能及其胸壁變形的速率等",
     "Nuss procedure 是目前最常運用的手術方式，而最適合的矯正年齡為 3 歲之前。其置入的矯正板，約在 2～ 3 年後需再次手術取出"
    ],
    "a": 3,
@@ -679,7 +679,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "一名 7 歲女童，右側前頸部處有一個反覆發炎的皮下腫塊，媽媽主訴這個頸部腫塊在出生後即有發現。理學 檢查發現腫塊位於胸鎖乳突肌的前緣，且上面有一個細小的開口。下列對這個頸部腫塊的敘述，何者錯誤？",
+   "q": "一名 7 歲女童，右側前頸部處有一個反覆發炎的皮下腫塊，媽媽主訴這個頸部腫塊在出生後即有發現。理學檢查發現腫塊位於胸鎖乳突肌的前緣，且上面有一個細小的開口。下列對這個頸部腫塊的敘述，何者錯誤？",
    "o": [
     "依此病灶的分布位置及其表面有小開口，可以推斷此病灶應為鰓裂遺跡（branchial cleft remnants）",
     "病灶會依其胚胎來源的不同，而有不同的位置。其中以第一對鰓裂遺跡（first branchial cleft remnants）最為常見",
@@ -697,8 +697,8 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "o": [
     "若腹部超音波顯示左側睪丸在腹腔內，則必須密切追蹤，最好預約三個月回門診一次",
     "若身體檢查與影像檢查皆無法發現左側睪丸，仍需安排探查手術",
-    "若手術探查結果左側睪丸在腹內，且明顯較右側睪丸小，因未來併發惡性腫瘤機率較高，則必須進行左側睪 丸切除",
-    "若在較放鬆狀態下檢查左側睪丸在陰囊內，且大小與右側睪丸相當，但因其提睪肌反射較強，仍應安排睪丸 固定手術"
+    "若手術探查結果左側睪丸在腹內，且明顯較右側睪丸小，因未來併發惡性腫瘤機率較高，則必須進行左側睪丸切除",
+    "若在較放鬆狀態下檢查左側睪丸在陰囊內，且大小與右側睪丸相當，但因其提睪肌反射較強，仍應安排睪丸固定手術"
    ],
    "a": 1,
    "exp": "✅ (B) 若身體檢查與影像檢查皆無法發現左側睪丸，仍需安排探查手術：正確，影像（含超音波）對腹腔內隱睪的敏感度不佳，不能據以排除；診斷性腹腔鏡探查是標準做法，可同時完成處置。\n❌ (A) 若在腹腔內則密切追蹤、三個月回診一次：錯，隱睪自行下降的機會在 6 個月後幾乎為零，應在 6～18 個月大之間完成手術以保護生育力並降低惡性風險。\n❌ (C) 若腹內睪丸明顯較小則必須切除：不必然，只要能安全下降固定就應保留；切除僅適用於萎縮無功能的睪丸或青春期後的高風險個案。\n❌ (D) 放鬆狀態下睪丸在陰囊內且大小相當仍應手術：那是「伸縮性睪丸」，屬正常變異，只需追蹤觀察。\n📚 出處：美國泌尿科醫學會隱睪症診療指引；Nelson《Textbook of Pediatrics》第 22 版。"
@@ -721,7 +721,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "35 歲男性主訴 2 週前用力解便後開始出現肛門疼痛，偶爾解便出血。在門診以肛門鏡檢查，發現肛門後側有 一 0.5 公分傷口，肛門外出現皮膚突起（skin tag），其最可能的診斷為何？",
+   "q": "35 歲男性主訴 2 週前用力解便後開始出現肛門疼痛，偶爾解便出血。在門診以肛門鏡檢查，發現肛門後側有一 0.5 公分傷口，肛門外出現皮膚突起（skin tag），其最可能的診斷為何？",
    "o": [
     "痔瘡脫出（hemorrhoids prolapse）",
     "肛門膿瘍（abscess）",
@@ -735,7 +735,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "60 歲男性，過去病史有高血壓，自訴從三個月前開始陸續解血便，近一個月有食慾不振，容易腹脹及排便習 慣改變等症狀，體重在這一個月內由 75 公斤下降至 69 公斤。在診所接受乙狀結腸鏡檢查後，發現在乙狀結 腸（距離肛門約 20 公分處）有腫瘤，切片病理報告為惡性腫瘤。依據上述情況，下列敘述何者錯誤？",
+   "q": "60 歲男性，過去病史有高血壓，自訴從三個月前開始陸續解血便，近一個月有食慾不振，容易腹脹及排便習慣改變等症狀，體重在這一個月內由 75 公斤下降至 69 公斤。在診所接受乙狀結腸鏡檢查後，發現在乙狀結腸（距離肛門約 20 公分處）有腫瘤，切片病理報告為惡性腫瘤。依據上述情況，下列敘述何者錯誤？",
    "o": [
     "可建議患者接受完整大腸鏡檢查，藉此確認右側大腸是否同時有腫瘤",
     "大多數的大腸惡性腫瘤為偶發性，且多數由腺性息肉轉變而來（adenoma-carcinoma sequence）",
@@ -749,7 +749,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "承上題，若患者手術後乙狀結腸癌病理分期為第三期（stage III），關於後續治療或追蹤，下列何者最不適 當？",
+   "q": "承上題，若患者手術後乙狀結腸癌病理分期為第三期（stage III），關於後續治療或追蹤，下列何者最不適當？",
    "o": [
     "若術前血清癌胚胎抗原（carcinoembryonic antigen, CEA）未上升，則後續追蹤可不用追蹤血清癌胚胎抗 原",
     "因病患為第三期，可建議病患接受輔助性化學治療",
@@ -779,9 +779,9 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "type": "single",
    "q": "有關腹腔鏡的充氣，下列敘述何者錯誤？",
    "o": [
-    "二氧化碳（CO2）和一氧化二氮（N2O）都可以用來做腹腔鏡的充氣之用，其中 N2O 的優點是具生理性的鈍性 （physiologically inert）及快速吸收的效果",
-    "在手術過程中，一旦身體的緩衝系統（buffer）飽和，隨著二氧化碳的吸收及從緩衝系統的釋放，呼吸性酸 中毒就會迅速發生",
-    "氣腹（pneumoperitoneum）後應注意深層靜脈血栓（deep vein thrombosis）的預防，否則可能會增加肺栓 塞的危險性",
+    "二氧化碳（CO2）和一氧化二氮（N2O）都可以用來做腹腔鏡的充氣之用，其中 N2O 的優點是具生理性的鈍性（physiologically inert）及快速吸收的效果",
+    "在手術過程中，一旦身體的緩衝系統（buffer）飽和，隨著二氧化碳的吸收及從緩衝系統的釋放，呼吸性酸中毒就會迅速發生",
+    "氣腹（pneumoperitoneum）後應注意深層靜脈血栓（deep vein thrombosis）的預防，否則可能會增加肺栓塞的危險性",
     "腹腔鏡手術的腹內氣壓應維持在 25mmHg 左右，心輸出量（cardiac output）才可以維持穩定"
    ],
    "a": 3,
@@ -793,8 +793,8 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "type": "single",
    "q": "下列關於偽腫瘤（pseudotumorous conditions）的敘述，何者最不適當？",
    "o": [
-    "棕色腫瘤（brown tumor）是常見的代謝疾病，因副甲狀腺激素（parathyroid hormone）增加導致類似骨腫 瘤的形成",
-    "Gaucher 氏病（Gaucher disease）是一種罕見的家族性疾病，由於 glucocerebroside 的累積導致肝臟、脾 臟和骨髓組織增大",
+    "棕色腫瘤（brown tumor）是常見的代謝疾病，因副甲狀腺激素（parathyroid hormone）增加導致類似骨腫瘤的形成",
+    "Gaucher 氏病（Gaucher disease）是一種罕見的家族性疾病，由於 glucocerebroside 的累積導致肝臟、脾臟和骨髓組織增大",
     "骨壞死（bone infarct）常見於長骨的骨幹（diaphysis）",
     "膝關節是色素性絨毛結節性滑膜炎（pigmented villonodular synovitis）最常見的侵犯部位"
    ],
@@ -945,9 +945,9 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "一位 45 歲女性病人，健檢時超音波檢查發現右腎有一直徑 2.5 公分，邊界清楚的圓形實質腫瘤，其體積的一 半向上突出於右腎上緣，並無任何症狀，下列何者錯誤？",
+   "q": "一位 45 歲女性病人，健檢時超音波檢查發現右腎有一直徑 2.5 公分，邊界清楚的圓形實質腫瘤，其體積的一半向上突出於右腎上緣，並無任何症狀，下列何者錯誤？",
    "o": [
-    "如果超音波是低回音性（hypoechoic）的實質腫瘤，且呈現中心不均質（heterogeneous）的現象，最可能 是腎細胞癌（renal cell carcinoma）",
+    "如果超音波是低回音性（hypoechoic）的實質腫瘤，且呈現中心不均質（heterogeneous）的現象，最可能是腎細胞癌（renal cell carcinoma）",
     "如果超音波是高回音性（hyperechoic）的實質腫瘤，最可能是一種含有脂肪成分的良性腫瘤",
     "如果懷疑是腎細胞癌時，必須做經皮穿刺切片進行病理診斷",
     "如果懷疑是良性腫瘤時，可以暫時不做處理追蹤即可"
@@ -1029,7 +1029,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "20 歲男性病人因打球摔傷，膝部疼痛接受電腦斷層檢查，發現脛骨近端有骨折如圖。最可能合併下列何者傷 害？",
+   "q": "20 歲男性病人因打球摔傷，膝部疼痛接受電腦斷層檢查，發現脛骨近端有骨折如圖。最可能合併下列何者傷害？",
    "o": [
     "前十字韌帶（anterior cruciate ligament）",
     "後十字韌帶（posterior cruciate ligament）",
@@ -1101,7 +1101,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "40 歲病人因工作意外導致顱內大量出血併重度昏迷，臨床上需施行緊急開顱手術以避免腦壓過高導致腦死。 醫師讀取病人健保卡資料時發現病人曾經簽署預立醫療決定不施行「心肺復甦術」及「維生醫療」，此時的 醫療決策何者最適當？",
+   "q": "40 歲病人因工作意外導致顱內大量出血併重度昏迷，臨床上需施行緊急開顱手術以避免腦壓過高導致腦死。醫師讀取病人健保卡資料時發現病人曾經簽署預立醫療決定不施行「心肺復甦術」及「維生醫療」，此時的醫療決策何者最適當？",
    "o": [
     "因非末期病人，故應告知家屬病情並獲同意後施行開顱手術",
     "應尊重病人不施行「心肺復甦術」及「維生醫療」意願，並給予安寧緩和醫療",
@@ -1115,7 +1115,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "40 歲男子要求進行手術回復其 5 年前的男性結紮。他在前一段婚姻有一個小孩，現在準備要再婚。當醫師幫 他做身體診察時，發現他兩側睪丸萎縮。男子表示，自其青春期後，睪丸發育大小都一直沒有變化。進一步 檢查，發現其染色體核型為 46, XX。此時，下列處理方式何者最恰當？",
+   "q": "40 歲男子要求進行手術回復其 5 年前的男性結紮。他在前一段婚姻有一個小孩，現在準備要再婚。當醫師幫他做身體診察時，發現他兩側睪丸萎縮。男子表示，自其青春期後，睪丸發育大小都一直沒有變化。進一步檢查，發現其染色體核型為 46, XX。此時，下列處理方式何者最恰當？",
    "o": [
     "手術照做，行禮如儀，以免節外生枝",
     "如實以告，並且解釋無法幫他做手術的原委",
@@ -1129,7 +1129,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med5'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "甲醫師具中央主管機關核定之心臟移植資格，到任至不具心臟移植資格的乙醫院工作，當乙醫院有器官捐贈 者進行心臟捐贈時，下列敘述何者正確？",
+   "q": "甲醫師具中央主管機關核定之心臟移植資格，到任至不具心臟移植資格的乙醫院工作，當乙醫院有器官捐贈者進行心臟捐贈時，下列敘述何者正確？",
    "o": [
     "甲醫師具中央主管機關核定之心臟移植資格，可於乙醫院進行心臟之摘取、移植手術",
     "乙醫院未經中央主管機關核定，不可進行心臟之摘取、移植手術",

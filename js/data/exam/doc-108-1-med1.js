@@ -22,7 +22,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "q": "有關小腦的敘述，下列何者錯誤？",
    "o": [
     "背側脊髓小腦徑（dorsal spinocerebellar tract）主要由nucleus thoracicus（又稱 Clarke's column或 nucleus dorsalis）發出",
-    "背側脊髓小腦徑（dorsal spinocerebellar tract）左右交叉後由下小腦腳（inferior cerebellar peduncle）進 入小腦",
+    "背側脊髓小腦徑（dorsal spinocerebellar tract）左右交叉後由下小腦腳（inferior cerebellar peduncle）進入小腦",
     "上小腦腳（superior cerebellar peduncle）含有進、出小腦的神經纖維",
     "中小腦腳（middle cerebellar peduncle）含橋腦核（pontine nucleus）發出之神經纖維"
    ],
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "腳踝內側割裂，傷及繞過內踝的跗骨隧道（tarsal tunnel）內的所有肌腱，下列腳趾的何種動作最可能受影 響？",
+   "q": "腳踝內側割裂，傷及繞過內踝的跗骨隧道（tarsal tunnel）內的所有肌腱，下列腳趾的何種動作最可能受影響？",
    "o": [
     "屈曲（flexion）",
     "伸直（extension）",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "刺激淚腺（lacrimal gland）分泌的副交感節後神經纖維（parasympathetic postganglionic fibers）源自於下 列何者？",
+   "q": "刺激淚腺（lacrimal gland）分泌的副交感節後神經纖維（parasympathetic postganglionic fibers）源自於下列何者？",
    "o": [
     "睫狀神經節（ciliary ganglion）",
     "膝神經節（geniculate ganglion）",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列那一頸部筋膜（fascia）位於舌骨下肌（infrahyoid muscles）後面，並覆蓋在甲狀腺（thyroid gland） 表面？",
+   "q": "下列那一頸部筋膜（fascia）位於舌骨下肌（infrahyoid muscles）後面，並覆蓋在甲狀腺（thyroid gland）表面？",
    "o": [
     "包圍層（investing layer）",
     "頸動脈鞘（carotid sheath）",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "下列何者支配前、中顱窩（anterior and middle cranial fossae）的硬腦膜（dura mater）及小腦天幕 （tentorium cerebelli）？",
+   "q": "下列何者支配前、中顱窩（anterior and middle cranial fossae）的硬腦膜（dura mater）及小腦天幕（tentorium cerebelli）？",
    "o": [
     "舌咽神經（glossopharyngeal nerve）",
     "三叉神經（trigeminal nerve）",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "施行心包膜穿刺術（pericardiocentesis）時，由那一個位置下針，可減低刺破肋膜腔（pleural cavity）之機 會？",
+   "q": "施行心包膜穿刺術（pericardiocentesis）時，由那一個位置下針，可減低刺破肋膜腔（pleural cavity）之機會？",
    "o": [
     "胸骨右側第六肋間",
     "胸骨左側第三肋間",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "肩胛上切迹（suprascapular notch）處的肩胛上神經（suprascapular nerve)受傷時，那兩塊肌肉會直接受到 影響？",
+   "q": "肩胛上切迹（suprascapular notch）處的肩胛上神經（suprascapular nerve)受傷時，那兩塊肌肉會直接受到影響？",
    "o": [
     "棘下肌（infraspinatus）與小圓肌（teres minor）",
     "三角肌（deltoid muscle）與小圓肌（teres minor）",
@@ -553,9 +553,9 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "type": "single",
    "q": "下列關於脂肪組織（adipose tissue）的敘述，何者正確？",
    "o": [
-    "白色脂肪組織（white adipose tissue）主要是產生熱能，棕色脂肪組織（brown adipose tissue）主要是儲 存能量",
+    "白色脂肪組織（white adipose tissue）主要是產生熱能，棕色脂肪組織（brown adipose tissue）主要是儲存能量",
     "脂肪細胞中的脂肪小滴（lipid droplet）是由漿膜（plasma membrane）包裹起來",
-    "白色脂肪細胞（white adipocyte）中有很多小顆的脂肪小滴（lipid droplet），而棕色脂肪細胞內的則為一 大顆",
+    "白色脂肪細胞（white adipocyte）中有很多小顆的脂肪小滴（lipid droplet），而棕色脂肪細胞內的則為一大顆",
     "棕色脂肪組織（brown adipose tissue）在新生兒含量多且分布廣，隨著成長會逐漸減少"
    ],
    "a": 3,
@@ -598,7 +598,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
     "直腸（rectum）上皮有許多杯狀細胞（goblet cells）",
     "直腸（rectum）上皮為複層扁平上皮（stratified squamous epithelium）",
     "肛門（anus）有Peyer's patch",
-    "肛門（anus）肌外層的縱走肌肉（longitudinal layer of muscularis externa）有顯著加厚作為內括約肌 （internal sphincter）"
+    "肛門（anus）肌外層的縱走肌肉（longitudinal layer of muscularis externa）有顯著加厚作為內括約肌（internal sphincter）"
    ],
    "a": 0,
    "exp": "✅ (A) 直腸的黏膜是單層柱狀上皮，且「杯狀細胞特別多」（比大腸其他部位更多），以分泌大量黏液潤滑糞便。\n❌ (B) 複層扁平上皮出現在齒狀線「以下」的肛管，直腸本身仍是單層柱狀。\n❌ (C) 培氏斑位於迴腸，不在肛門。\n❌ (D) 內肛門括約肌是肌外層「環走肌」的顯著增厚，不是縱走肌。\n📚 出處：Ross & Pawlina, Histology: A Text and Atlas, 8th ed., Ch. Digestive System II（Anal canal）。"
@@ -747,7 +747,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "因車禍而急需輸血患者的血型為AB型，在場三人中，小李血型是A型，小吳是B型，小何是O型，下列敘述何 者正確？",
+   "q": "因車禍而急需輸血患者的血型為AB型，在場三人中，小李血型是A型，小吳是B型，小何是O型，下列敘述何者正確？",
    "o": [
     "只有小李及小吳可捐血給患者",
     "只有小何可捐血給患者",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "下列何者在動脈粥狀硬化（atherosclerosis）患者會有增加的現象？①收縮壓（systolic pressure） ②舒 張壓（diastolic pressure） ③脈搏壓（pulse pressure） ④動脈順應性（compliance）",
+   "q": "下列何者在動脈粥狀硬化（atherosclerosis）患者會有增加的現象？①收縮壓（systolic pressure） ②舒張壓（diastolic pressure） ③脈搏壓（pulse pressure） ④動脈順應性（compliance）",
    "o": [
     "僅①②③",
     "僅①③",
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列有關以激素治療因手術切除腦下垂體腫瘤（pituitary adenoma）所導致前葉功能全面性降低之敘述，何 者正確？",
+   "q": "下列有關以激素治療因手術切除腦下垂體腫瘤（pituitary adenoma）所導致前葉功能全面性降低之敘述，何者正確？",
    "o": [
     "只補充雄性素（androgen）即可恢復病患精子製造能力",
     "不需要補充甲狀腺素（thyroid hormone）",
@@ -1069,7 +1069,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "下列A到D蛋白質的混合物，在適當的條件下，以凝膠過濾色層分析法（gel filtration chromatography）分離 時，第二順位沖提出來的蛋白質為何？",
+   "q": "下列A到D蛋白質的混合物，在適當的條件下，以凝膠過濾色層分析法（gel filtration chromatography）分離時，第二順位沖提出來的蛋白質為何？",
    "o": [
     "細胞色素c（cytochrome c）Mr=13,000",
     "免疫球蛋白G（immunoglobulin G）Mr=145,000",
@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "霍亂弧菌（Vibrio cholerae）會產出霍亂毒素（cholera toxin），催化Gsα（即stimulatory G蛋白α次單元） 之 ADP-ribosylation，而使Gsα的GTPase活性受抑制，下列有關此毒素作用在病人腸內上皮細胞之敘述何者錯 誤？",
+   "q": "霍亂弧菌（Vibrio cholerae）會產出霍亂毒素（cholera toxin），催化Gsα（即stimulatory G蛋白α次單元） 之 ADP-ribosylation，而使Gsα的GTPase活性受抑制，下列有關此毒素作用在病人腸內上皮細胞之敘述何者錯誤？",
    "o": [
     "細胞中Gsα無法活化下游效應物（effectors）",
     "細胞中Gsα與Gs蛋白βγ次單元的重新結合（re-association）受到抑制",
@@ -1195,7 +1195,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 85,
    "pt": 1,
    "type": "single",
-   "q": "在大腸桿菌中，下列何者為利用弱化作用（attenuation）以調控色胺酸操縱子（Trp operon）表現的調控機 制？",
+   "q": "在大腸桿菌中，下列何者為利用弱化作用（attenuation）以調控色胺酸操縱子（Trp operon）表現的調控機制？",
    "o": [
     "弱化機制是調控色胺酸生合成酵素表現的唯一機制",
     "前導肽（leader peptide）直接對RNA聚合酶作用，以弱化色胺酸生合成酵素基因的轉錄表現",
@@ -1209,7 +1209,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 86,
    "pt": 1,
    "type": "single",
-   "q": "細菌的DNA錯配修復（mismatch repair）主要是利用下列何種DNA的修飾反應，以判斷那一股為模板股 （template strand）？",
+   "q": "細菌的DNA錯配修復（mismatch repair）主要是利用下列何種DNA的修飾反應，以判斷那一股為模板股（template strand）？",
    "o": [
     "乙醯化（acetylation）",
     "磷酸化（phosphorylation）",
@@ -1251,7 +1251,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med1'] = {
    "n": 89,
    "pt": 1,
    "type": "single",
-   "q": "一位第一型糖尿病（type 1 diabetes mellitus）患者注射胰島素（insulin）後，未進食以至低血糖昏迷，下列 何者是造成低血糖的最主要因素？",
+   "q": "一位第一型糖尿病（type 1 diabetes mellitus）患者注射胰島素（insulin）後，未進食以至低血糖昏迷，下列何者是造成低血糖的最主要因素？",
    "o": [
     "胰島素增加肝臟組織的第一型葡萄糖運輸蛋白（GLUT1）的作用",
     "胰島素增加肝外組織的第四型葡萄糖運輸蛋白（GLUT4）的作用",

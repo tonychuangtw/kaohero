@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['gao-103-1-g005'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "某一經濟體系通貨膨脹率由 10%下降為 5%，同時期實質所得水準由 1000 下降為 900，則「犧牲比率」 （sacrifice ratio）為多少？",
+   "q": "某一經濟體系通貨膨脹率由 10%下降為 5%，同時期實質所得水準由 1000 下降為 900，則「犧牲比率」（sacrifice ratio）為多少？",
    "o": [
     "0.5",
     "2",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['gao-103-1-g005'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "根據李嘉圖均等（Ricardian equivalence）定理，以公債融通的減稅措施，將如何影響私部門儲蓄、公部門 儲蓄以及國民儲蓄？",
+   "q": "根據李嘉圖均等（Ricardian equivalence）定理，以公債融通的減稅措施，將如何影響私部門儲蓄、公部門儲蓄以及國民儲蓄？",
    "o": [
     "增加私部門儲蓄、減少公部門儲蓄、國民儲蓄不變",
     "減少私部門儲蓄、增加公部門儲蓄、國民儲蓄不變",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['gao-103-1-g005'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "根據 Solow 成長模型，假設考慮勞動擴張的技術進步（labor-augmenting technological progress），即假設 總合生產函數為 Y=F(K,L×E)，其中 Y 為總產出，L 為總勞動，E 為勞動的效率性（efficiency of labor）， L×E 為效率勞動。若在長期均衡狀態（steady state）下，勞動成長率為 n，勞動效率的成長率為 g，則平 均每單位效率勞動產出的成長率為：",
+   "q": "根據 Solow 成長模型，假設考慮勞動擴張的技術進步（labor-augmenting technological progress），即假設總合生產函數為 Y=F(K,L×E)，其中 Y 為總產出，L 為總勞動，E 為勞動的效率性（efficiency of labor）， L×E 為效率勞動。若在長期均衡狀態（steady state）下，勞動成長率為 n，勞動效率的成長率為 g，則平均每單位效率勞動產出的成長率為：",
    "o": [
     "0",
     "g",
@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['gao-103-1-g005'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "X 財與 Y 財的價格均大於零，所得也大於零。下列那一個效用函數(U(X,Y))下的最適消費組合必為內部 解(即 X＞0,Y＞0)？",
+   "q": "X 財與 Y 財的價格均大於零，所得也大於零。下列那一個效用函數(U(X,Y))下的最適消費組合必為內部解(即 X＞0,Y＞0)？",
    "o": [
     "U(X,Y)=X+2Y",
     "U(X,Y)=X0.5．Y0.5",

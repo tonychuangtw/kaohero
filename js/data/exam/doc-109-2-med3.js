@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "一位25歲男性，突然發現下肢無力、無法站立與走路、需家人攙扶，遂在隔天早上由家屬陪同就醫。實驗室檢 查發現低血鉀（2.0 mEq/L）及低血磷（1.8 mg/dL），而血清肌酸酐（creatinine 0.6 mg/dL）、鈉（139 mEq/L）、鈣（2.2 mmol/L）及血清滲透壓（serum osmolality 290 mOsm/kg）則在正常範圍。同時尿液中的鉀 與滲透壓分別為10 mEq/L與580 mOsm/kg。下列敘述何者最適當？",
+   "q": "一位25歲男性，突然發現下肢無力、無法站立與走路、需家人攙扶，遂在隔天早上由家屬陪同就醫。實驗室檢查發現低血鉀（2.0 mEq/L）及低血磷（1.8 mg/dL），而血清肌酸酐（creatinine 0.6 mg/dL）、鈉（139 mEq/L）、鈣（2.2 mmol/L）及血清滲透壓（serum osmolality 290 mOsm/kg）則在正常範圍。同時尿液中的鉀與滲透壓分別為10 mEq/L與580 mOsm/kg。下列敘述何者最適當？",
    "o": [
     "TTKG（transtubular potassium gradient）計算後等於2.0",
     "此病患低血鉀是因腎臟排出過多鉀離子",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "基本日常生活的自我照顧能力（Basic Activities of Daily Living：Self-Care Tasks）之評估，不包括下列那一 項？",
+   "q": "基本日常生活的自我照顧能力（Basic Activities of Daily Living：Self-Care Tasks）之評估，不包括下列那一項？",
    "o": [
     "個人衛生",
     "穿衣脫衣",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "一位病人的網狀細胞紅血球計數（reticulocyte count）為9%，血色素（hemoglobin）為7.5 gm/dL，血球比容值 測定 （hematocrit）為23%，則其網狀細胞紅血球生產指數（reticulocyte production index）為何？",
+   "q": "一位病人的網狀細胞紅血球計數（reticulocyte count）為9%，血色素（hemoglobin）為7.5 gm/dL，血球比容值測定 （hematocrit）為23%，則其網狀細胞紅血球生產指數（reticulocyte production index）為何？",
    "o": [
     "9.0",
     "4.5",
@@ -91,7 +91,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "type": "single",
    "q": "有關參與急性冠心症（acute coronary syndrome）之分子機制敘述，下列何者錯誤？",
    "o": [
-    "穩定的冠脈動脈硬化斑塊，受發炎細胞分泌之tumor necrosis factor、matrix metalloprotease等因子浸潤，會因 膠原蛋白（collagen）之分解而趨於不穩定",
+    "穩定的冠脈動脈硬化斑塊，受發炎細胞分泌之tumor necrosis factor、matrix metalloprotease等因子浸潤，會因膠原蛋白（collagen）之分解而趨於不穩定",
     "當不穩定斑塊發生崩壞、血小板接觸到血管內膜下之蛋白質成分時，會發生活化並釋出其胞內之 thromboxane、serotonin、fibrinogen等因子，造成局部血管收縮，並激活更多血小板",
     "被激活之血小板會以其表面的glycoprotein IIb/IIIa receptor彼此直接連結，形成血小板團塊",
     "被激活之血小板釋出之thrombin會將fibrinogen轉換為fibrin，進而形成更多血栓"
@@ -105,9 +105,9 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "type": "single",
    "q": "有關非ST段上升心肌梗塞（NSTEMI）之敘述，下列何者錯誤？",
    "o": [
-    "急性非ST段上升心肌梗塞，係指患者臨床表現有不穩定心絞痛、心電圖未有明顯ST段上升、但心肌酶 （cardiac enzyme）有升高者",
+    "急性非ST段上升心肌梗塞，係指患者臨床表現有不穩定心絞痛、心電圖未有明顯ST段上升、但心肌酶（cardiac enzyme）有升高者",
     "各種心肌酶（cardiac enzyme）中，cardiac troponin的特異性及敏感度較高，出現升高的時間也比較早",
-    "非ST段上升心肌梗塞的心肌受損程度雖然比ST段上升心肌梗塞的少，但所有病人仍然應該在12小時內接受 冠脈介入治療",
+    "非ST段上升心肌梗塞的心肌受損程度雖然比ST段上升心肌梗塞的少，但所有病人仍然應該在12小時內接受冠脈介入治療",
     "對非ST段上升心肌梗塞病患的藥物治療中，應包括抗血小板藥物、抗凝血藥物、乙型交感神經阻斷劑（beta blocker）、及硝酸甘油等"
    ],
    "a": 2,
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "一位76歲女性，最近稍微走路就會喘，到醫院檢查發現已患有高血壓和糖尿病，心電圖呈現心房顫動，但心室 收縮功能正常且無瓣膜性心臟病，也無中風或其他心血管病史，評估病人使用抗凝血劑預防中風的CHA₂DS₂- VASc Score分數是多少？",
+   "q": "一位76歲女性，最近稍微走路就會喘，到醫院檢查發現已患有高血壓和糖尿病，心電圖呈現心房顫動，但心室收縮功能正常且無瓣膜性心臟病，也無中風或其他心血管病史，評估病人使用抗凝血劑預防中風的CHA₂DS₂- VASc Score分數是多少？",
    "o": [
     "4",
     "5",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "一位69歲男性，過去無不適症狀，最近1個月開始有胸悶，容易疲倦無力，運動耐受力不佳，門診時血壓 130/70 mmHg，心跳48次/分，呼吸16次/分，心電圖顯示如下圖，關於其心電圖的檢查結果，下列何者最正 確？",
+   "q": "一位69歲男性，過去無不適症狀，最近1個月開始有胸悶，容易疲倦無力，運動耐受力不佳，門診時血壓 130/70 mmHg，心跳48次/分，呼吸16次/分，心電圖顯示如下圖，關於其心電圖的檢查結果，下列何者最正確？",
    "o": [
     "有竇性心動過緩（sinus bradycardia）",
     "有QTc間期延長（prolonged QTc）",
@@ -146,7 +146,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "一位18歲男性無任何過去病史，因在跑馬拉松時暈厥被送至急診評估。根據同學描述，病人當時並無抽搐或 眼睛上吊情形。且病患自述事發當時並無特別印象或記憶，但近日活動並沒有胸悶或活動性喘狀況。病患父 親於50歲左右不明原因於登山過程中猝死。身體診察發現病人有收縮期心雜音。心電圖檢查如下。心臟超音 波檢查顯示左心室壁肥厚且有心室內壓力梯度（intraventricular pressure gradient）。以下動作何者可造成病患 心雜音更明顯？",
+   "q": "一位18歲男性無任何過去病史，因在跑馬拉松時暈厥被送至急診評估。根據同學描述，病人當時並無抽搐或眼睛上吊情形。且病患自述事發當時並無特別印象或記憶，但近日活動並沒有胸悶或活動性喘狀況。病患父親於50歲左右不明原因於登山過程中猝死。身體診察發現病人有收縮期心雜音。心電圖檢查如下。心臟超音波檢查顯示左心室壁肥厚且有心室內壓力梯度（intraventricular pressure gradient）。以下動作何者可造成病患心雜音更明顯？",
    "o": [
     "用力握手（handgrip）",
     "蹲下（squatting）",
@@ -302,7 +302,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "關於發炎性腸道疾病（inflammatory bowel disease, IBD）的治療，何者正確？①類固醇在remission induction與 maintenance therapy都扮演很重要角色 ②生物製劑（biologics）可以降低使用類固醇的機會，讓發炎性腸道 疾病的治療進入新紀元 ③生物製劑（biologics）可以增進瘻管（fistula）癒合，降低需手術或引流的機會 ④5-ASA藥物為潰瘍性大腸炎重要的維持治療藥物",
+   "q": "關於發炎性腸道疾病（inflammatory bowel disease, IBD）的治療，何者正確？①類固醇在remission induction與 maintenance therapy都扮演很重要角色 ②生物製劑（biologics）可以降低使用類固醇的機會，讓發炎性腸道疾病的治療進入新紀元 ③生物製劑（biologics）可以增進瘻管（fistula）癒合，降低需手術或引流的機會 ④5-ASA藥物為潰瘍性大腸炎重要的維持治療藥物",
    "o": [
     "僅①②③",
     "僅②③④",
@@ -332,10 +332,10 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "type": "single",
    "q": "關於可遺傳性胃腸道息肉增生症候群（hereditable gastrointestinal polyposis syndromes），下列敘述何者正確？",
    "o": [
-    "familial adenomatous polyposis其大腸息肉組織型態為腺瘤（adenoma），腺瘤常具有癌化可能，此症候也常 伴隨各種先天性異常（congenital abnormalities）",
+    "familial adenomatous polyposis其大腸息肉組織型態為腺瘤（adenoma），腺瘤常具有癌化可能，此症候也常伴隨各種先天性異常（congenital abnormalities）",
     "Peutz-Jeghers syndrome其息肉組織型態為腺瘤（adenoma），腺瘤常具有癌化可能，此病症息肉可能發生在 大小腸及胃部",
-    "Turcot's syndrome其大腸息肉組織型態為腺瘤（adenoma），腺瘤常具有癌化可能，也常伴隨發生骨瘤 （osteomas）、纖維瘤（fibroma）、脂肪瘤（lipoma）、表皮樣囊腫（epidermoid cysts）、壺腹癌 （ampullary cancers）、先天性視網膜色素上皮肥大（congenital hypertrophy of retinal pigment epithelium）",
-    "nonpolyposis syndrome （Lynch's syndrome）其大腸息肉組織型態為腺瘤（adenoma），腺瘤常發生於近端大 腸（proximal colon），息肉具有癌化可能，此病症可能伴隨有子宮內膜及卵巢腫瘤（endometrial and ovarian tumors），雖然發生率較少，但是也有可能發生胃癌（gastric cancer）、泌尿生殖癌（genitourinary cancers）、胰臟癌（pancreatic cancer）、膽道癌（biliary cancer）"
+    "Turcot's syndrome其大腸息肉組織型態為腺瘤（adenoma），腺瘤常具有癌化可能，也常伴隨發生骨瘤（osteomas）、纖維瘤（fibroma）、脂肪瘤（lipoma）、表皮樣囊腫（epidermoid cysts）、壺腹癌（ampullary cancers）、先天性視網膜色素上皮肥大（congenital hypertrophy of retinal pigment epithelium）",
+    "nonpolyposis syndrome （Lynch's syndrome）其大腸息肉組織型態為腺瘤（adenoma），腺瘤常發生於近端大腸（proximal colon），息肉具有癌化可能，此病症可能伴隨有子宮內膜及卵巢腫瘤（endometrial and ovarian tumors），雖然發生率較少，但是也有可能發生胃癌（gastric cancer）、泌尿生殖癌（genitourinary cancers）、胰臟癌（pancreatic cancer）、膽道癌（biliary cancer）"
    ],
    "a": 3,
    "exp": "✅ (D) Lynch 症候群（遺傳性非息肉症大腸直腸癌）的特徵是錯配修復基因缺陷，腺瘤數目少但好發於「近端大腸」且癌變快；其腫瘤譜還包含子宮內膜癌（女性第二常見）、卵巢、胃、泌尿道、胰臟與膽道癌。\n❌ (A) 家族性大腸息肉症本身不伴隨「各種先天異常」；它的腸道外表現（骨瘤、纖維瘤、視網膜色素上皮肥大）屬於 Gardner 症候群的範疇。\n❌ (B) Peutz-Jeghers 症候群的息肉是「錯構瘤」（hamartoma）而非腺瘤，且合併口唇黏膜色素斑。\n❌ (C) 骨瘤、表皮樣囊腫與先天性視網膜色素上皮肥大是「Gardner」症候群的特徵；Turcot 症候群的特徵是合併中樞神經腫瘤。\n📚 出處：NCCN Guidelines: Genetic/Familial High-Risk Assessment: Colorectal；Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch.17。"
@@ -344,7 +344,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "55歲女性病人，因慢性腎絲球腎炎導致末期腎病，5年前接受親屬捐贈活體腎移植，長期接受tacrolimus、 mycophenolate mofetil治療，一個月前血中肌酸酐0.8 mg/dL，3天前噁心、嘔吐，肌酸酐升至3.3 mg/dL，腎切 片檢查呈現腎小球、腎小管有C4d沉積，內皮細胞損傷，目前最佳治療方式是：",
+   "q": "55歲女性病人，因慢性腎絲球腎炎導致末期腎病，5年前接受親屬捐贈活體腎移植，長期接受tacrolimus、 mycophenolate mofetil治療，一個月前血中肌酸酐0.8 mg/dL，3天前噁心、嘔吐，肌酸酐升至3.3 mg/dL，腎切片檢查呈現腎小球、腎小管有C4d沉積，內皮細胞損傷，目前最佳治療方式是：",
    "o": [
     "增加tacrolimus和mycophenolate mofetil劑量",
     "類固醇脈衝治療（methylprednisolone pulse therapy）",
@@ -358,7 +358,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "23歲女性病人，於上呼吸道感染後3天發現血尿，尿液檢查發現有血尿、蛋白尿，腎切片檢查發現腎小球膜基 質（mesangium）有免疫球蛋白沉澱，此病人最可能之診斷為：",
+   "q": "23歲女性病人，於上呼吸道感染後3天發現血尿，尿液檢查發現有血尿、蛋白尿，腎切片檢查發現腎小球膜基質（mesangium）有免疫球蛋白沉澱，此病人最可能之診斷為：",
    "o": [
     "微小變化腎病變（minimal change disease）",
     "A型免疫球蛋白腎病變（IgA nephropathy）",
@@ -386,7 +386,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "某70歲女性患者近2週嘔吐、腹痛漸增而至急診；過去病史：糖尿病10多年，一個月前腎功能正常，目前使用 之藥物包括metformin 1.5 g daily，losartan 50 mg daily，以及simvastatin 20 mg daily。實驗室檢查發現：Na⁺ 139 mmol/L，K⁺ 4.9 mmol/L，Cl⁻ 103 mmol/L，glucose 216 mg/dL，cholesterol 220 mg/dL，Ca²⁺ 8 mg/dL，Cr 6.5 mg/dL；動脈血氣體pH 7.0，HCO₃⁻ 4.0 mEq/L，PCO₂ 14 mmHg，尿液無異常。下列何者為最可能之診 斷？",
+   "q": "某70歲女性患者近2週嘔吐、腹痛漸增而至急診；過去病史：糖尿病10多年，一個月前腎功能正常，目前使用之藥物包括metformin 1.5 g daily，losartan 50 mg daily，以及simvastatin 20 mg daily。實驗室檢查發現：Na⁺ 139 mmol/L，K⁺ 4.9 mmol/L，Cl⁻ 103 mmol/L，glucose 216 mg/dL，cholesterol 220 mg/dL，Ca²⁺ 8 mg/dL，Cr 6.5 mg/dL；動脈血氣體pH 7.0，HCO₃⁻ 4.0 mEq/L，PCO₂ 14 mmHg，尿液無異常。下列何者為最可能之診斷？",
    "o": [
     "diabetic ketoacidosis",
     "rhabdomyolysis",
@@ -405,7 +405,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
     "腎前性（prerenal）急性腎損傷之血清尿素氮（BUN）與肌酸酐（creatinine）比值常大於20",
     "敗血症為造成腎因性（intrinsic）急性腎損傷常見原因之一",
     "泌尿道阻塞造成之腎後性（postrenal）急性腎損傷，解決阻塞為最首要的治療方式",
-    "慢性腎臟病患併發急性腎損傷，若尿鈉排出分率（fractional excretion of sodium, FeNa）大於1%，則可排除 腎前性（prerenal）急性腎損傷"
+    "慢性腎臟病患併發急性腎損傷，若尿鈉排出分率（fractional excretion of sodium, FeNa）大於1%，則可排除腎前性（prerenal）急性腎損傷"
    ],
    "a": 3,
    "exp": "✅ (D) 這一句錯了：慢性腎臟病人本來就有腎小管濃縮與保鈉能力受損，加上常在使用利尿劑，即使真的是腎前性，尿鈉排出分率也可能大於 1%——此時應改用「尿素排出分率（FEurea）」判讀（小於 35% 支持腎前性）。\n❌ (A) 這一句是對的：腎前性因為尿素被大量再吸收，尿素氮與肌酸酐比值常大於 20。\n❌ (B) 這一句是對的：敗血症是加護病房中急性腎損傷最常見的原因。\n❌ (C) 這一句是對的：腎後性的治療核心就是盡快解除阻塞。\n📚 出處：KDIGO《Clinical Practice Guideline for Acute Kidney Injury》(2012)；Brenner and Rector's The Kidney, 11th ed.。"
@@ -456,7 +456,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "某些自體免疫抗體與自體免疫疾病有相關性，因此測血中的自體免疫抗體有助於自體免疫疾病的診斷，下列 的自體免疫疾病與自體免疫抗體之配對何者錯誤？",
+   "q": "某些自體免疫抗體與自體免疫疾病有相關性，因此測血中的自體免疫抗體有助於自體免疫疾病的診斷，下列的自體免疫疾病與自體免疫抗體之配對何者錯誤？",
    "o": [
     "Sjögren's syndrome－anti-Ro（SS-A）antibody",
     "systemic lupus erythematosus（SLE）－anti-ds DNA antibody",
@@ -498,7 +498,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "65歲謝女士因爲全身酸痛多年到門診求診。主訴睡眠不佳、注意力不能集中，已經看了10位以上的不同專科 醫師，做過腦部電腦斷層、肌電圖及血液檢查，都沒有確切診斷，只知道以前的醫生告知她所有檢查都是正 常。若懷疑病人是纖維肌痛症（fibromyalgia），則下列何項處置對確立診斷最為適當？",
+   "q": "65歲謝女士因爲全身酸痛多年到門診求診。主訴睡眠不佳、注意力不能集中，已經看了10位以上的不同專科醫師，做過腦部電腦斷層、肌電圖及血液檢查，都沒有確切診斷，只知道以前的醫生告知她所有檢查都是正 常。若懷疑病人是纖維肌痛症（fibromyalgia），則下列何項處置對確立診斷最為適當？",
    "o": [
     "問卷評估疼痛區及全身症狀",
     "安排頸椎核磁共振",
@@ -512,7 +512,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "某50歲男性為一慢性B型肝炎患者，在超音波檢查中發現有一個2公分的肝腫瘤，醫師懷疑為肝細胞癌 （hepatocellular carcinoma, HCC）。以下的血液檢查報告，何者不代表該病患已有肝硬化（liver cirrhosis）的 現象？",
+   "q": "某50歲男性為一慢性B型肝炎患者，在超音波檢查中發現有一個2公分的肝腫瘤，醫師懷疑為肝細胞癌（hepatocellular carcinoma, HCC）。以下的血液檢查報告，何者不代表該病患已有肝硬化（liver cirrhosis）的現象？",
    "o": [
     "血小板數＝70,000/μL",
     "albumin＝2.8 g/dL",
@@ -526,7 +526,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "Localized non-metastatic resectable的pancreatic ductal adenocarcinoma，應考慮的治療為「外科切除」。以下敘 述中，何者正確？",
+   "q": "Localized non-metastatic resectable的pancreatic ductal adenocarcinoma，應考慮的治療為「外科切除」。以下敘述中，何者正確？",
    "o": [
     "大多數（約60%）初診斷的胰臟癌，皆屬於localized non-metastatic resectable disease",
     "經過手術切除後，大多數病患預後良好，5年整體存活率大約為60%",
@@ -554,7 +554,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "一位67歲男性，因為倦怠無力，臉色蒼白泛黃而到門診求醫。理學檢查發現結膜蒼白，鞏膜泛黃，舌頭平滑 發炎且無突起。其餘身體檢查並無特殊之處。血液數據顯示，白血球2,950/μL，分類無明顯異常，血紅素6.0 g/dL，MCV（mean corpuscular volume）120.4 fL，血小板84,000/μL，總膽紅素輕微升高3.23 mg/dL，直接膽 紅素0.25 mg/dL，lactate dehydrogenase（LDH）高達1030 U/L（參考區間140～271）。病人並未接受過任何胃 腸道的手術，但是有atrophic gastritis，且anti-parietal cell antibody 呈陽性反應。以下關於這位病人最可能的疾 病之描述，何者錯誤？",
+   "q": "一位67歲男性，因為倦怠無力，臉色蒼白泛黃而到門診求醫。理學檢查發現結膜蒼白，鞏膜泛黃，舌頭平滑發炎且無突起。其餘身體檢查並無特殊之處。血液數據顯示，白血球2,950/μL，分類無明顯異常，血紅素6.0 g/dL，MCV（mean corpuscular volume）120.4 fL，血小板84,000/μL，總膽紅素輕微升高3.23 mg/dL，直接膽紅素0.25 mg/dL，lactate dehydrogenase（LDH）高達1030 U/L（參考區間140～271）。病人並未接受過任何胃腸道的手術，但是有atrophic gastritis，且anti-parietal cell antibody 呈陽性反應。以下關於這位病人最可能的疾病之描述，何者錯誤？",
    "o": [
     "此類病人的血液中的reticulocyte counts常是降低的",
     "此類病人的骨髓中的erythroid precursors的數量常是降低的",
@@ -568,12 +568,12 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "一位75歲女性，5年前因為風濕性心臟病而裝置金屬心臟瓣膜，長期服用warfarin以防止血栓。某日例行性的 門診發現INR（international normalized ratio）是5.4，但是臨床上並無出血的現象。以下關於此藥物與這位病 人的處置，何者錯誤？",
+   "q": "一位75歲女性，5年前因為風濕性心臟病而裝置金屬心臟瓣膜，長期服用warfarin以防止血栓。某日例行性的門診發現INR（international normalized ratio）是5.4，但是臨床上並無出血的現象。以下關於此藥物與這位病人的處置，何者錯誤？",
    "o": [
     "warfarin之抗凝血效果通常不會在服藥後立刻出現，因此需要在開始治療時，同時使用約5天的其他抗凝血藥 物，例如heparin，以快速達到抗凝血的效果",
     "為了預防出血，此病人應該給與vitamin K靜脈注射，直到INR回到3以下",
     "對於臨床上有出血的情況，fresh-frozen plasma（FFP）可以快速地補充vitamin K-dependent凝血因子",
-    "warfarin會抑制protein C與protein S的血中濃度，對於protein C或是protein S缺乏的病人，使用warfarin要特別 小心，以免引發血栓"
+    "warfarin會抑制protein C與protein S的血中濃度，對於protein C或是protein S缺乏的病人，使用warfarin要特別小心，以免引發血栓"
    ],
    "a": 1,
    "exp": "✅ (B) 這一句錯了：INR 5.4 但「沒有出血」時，標準處置是暫停 warfarin 並密切追蹤（必要時給小劑量口服維生素 K）；靜脈注射維生素 K 會造成之後對 warfarin 的抗性，而且機械瓣膜病人把 INR 壓到 3 以下反而增加瓣膜血栓的致命風險。\n❌ (A) 這一項是對的：warfarin 起效慢（要等既有凝血因子代謝掉），需以肝素橋接約 5 天並等 INR 達標。\n❌ (C) 這一項是對的：有出血時新鮮冷凍血漿（或更快的四因子凝血酶原複合體）可立即補充凝血因子。\n❌ (D) 這一項是對的：蛋白 C 與 S 半衰期短，先被抑制而造成短暫的高凝狀態，可能引發皮膚壞死。\n📚 出處：ACCP《Antithrombotic Therapy and Prevention of Thrombosis: Evidence-Based Clinical Practice Guidelines》；ACC/AHA《Valvular Heart Disease Guideline》(2020)。"
@@ -610,7 +610,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "在早期癌症病患接受根治性手術後，何種癌症可以用所列出之標靶治療為輔助性療法（adjuvant therapy）， 以有效提升整體存活率？",
+   "q": "在早期癌症病患接受根治性手術後，何種癌症可以用所列出之標靶治療為輔助性療法（adjuvant therapy），以有效提升整體存活率？",
    "o": [
     "EGFR基因突變之肺癌：gefitinib",
     "K-RAS無突變之大腸癌：cetuximab",
@@ -624,7 +624,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "60歲已停經女性，無其他特殊疾病，經乳房腫瘤切片證實罹患乳癌，病理顯示estrogen receptor及progesterone receptor皆為陽性，HER2為陰性，骨骼掃描發現多處肋骨轉移，斷層掃描並未發現胸腹有任何轉移，下列何 種藥物最適合當作第一線治療？",
+   "q": "60歲已停經女性，無其他特殊疾病，經乳房腫瘤切片證實罹患乳癌，病理顯示estrogen receptor及progesterone receptor皆為陽性，HER2為陰性，骨骼掃描發現多處肋骨轉移，斷層掃描並未發現胸腹有任何轉移，下列何種藥物最適合當作第一線治療？",
    "o": [
     "bevacizumab",
     "trastuzumab",
@@ -638,7 +638,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "在相同期別下，下列那一種亞型（subtype）的肺腺癌（lung adenocarcinoma）經手術完全切除後，病人的預 後最佳？",
+   "q": "在相同期別下，下列那一種亞型（subtype）的肺腺癌（lung adenocarcinoma）經手術完全切除後，病人的預後最佳？",
    "o": [
     "micropapillary pattern",
     "solid pattern",
@@ -652,7 +652,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "60歲之男性病人，因有左側胸痛，咳嗽及呼吸困難而至急診處就醫，聽診時發現左後側肺野有明顯的支氣管 音（bronchial sound），其最可能之診斷為何？",
+   "q": "60歲之男性病人，因有左側胸痛，咳嗽及呼吸困難而至急診處就醫，聽診時發現左後側肺野有明顯的支氣管音（bronchial sound），其最可能之診斷為何？",
    "o": [
     "左側肋膜腔積水",
     "左側氣胸",
@@ -764,7 +764,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "一位26歲患者，外觀正常，身體質量指數（BMI）為20 kg/m²，無不適。健檢發現高血壓、低血鉀、心跳正 常。為了探討次發性高血壓的可能，此病患宜安排下列何種檢查最合適？",
+   "q": "一位26歲患者，外觀正常，身體質量指數（BMI）為20 kg/m²，無不適。健檢發現高血壓、低血鉀、心跳正常。為了探討次發性高血壓的可能，此病患宜安排下列何種檢查最合適？",
    "o": [
     "抽血檢驗aldosterone和plasma renin activity",
     "抽血檢驗ACTH和cortisol",
@@ -792,7 +792,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "一位20歲男性，體檢時發現聲音細、無鬍子、無陰毛、陰莖短、睪丸皆在陰囊中但小而軟，其下一步最適當 的處置為何？",
+   "q": "一位20歲男性，體檢時發現聲音細、無鬍子、無陰毛、陰莖短、睪丸皆在陰囊中但小而軟，其下一步最適當的處置為何？",
    "o": [
     "安排睪丸超音波",
     "注射男性荷爾蒙治療",
@@ -848,7 +848,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "60歲糖尿病人因右眼視力模糊，鼻腔有黑色分泌物來住院，經耳鼻喉科開刀病理化驗結果如附圖，則下列何 者是最可能的致病菌？",
+   "q": "60歲糖尿病人因右眼視力模糊，鼻腔有黑色分泌物來住院，經耳鼻喉科開刀病理化驗結果如附圖，則下列何者是最可能的致病菌？",
    "o": [
     "麴菌（Aspergillus）",
     "念珠菌（Candida）",
@@ -863,7 +863,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "40歲男性感染人類免疫不全病毒（HIV）8年，從未接受抗反轉錄病毒治療，CD4+ T細胞數70 cells/μL，病毒 量53,000 copies/mL，因感染肺結核開始接受抗結核藥物治療。後續這位病人想接受HIV的治療，則何時開始 使用抗反轉錄病毒治療最合適？",
+   "q": "40歲男性感染人類免疫不全病毒（HIV）8年，從未接受抗反轉錄病毒治療，CD4+ T細胞數70 cells/μL，病毒量53,000 copies/mL，因感染肺結核開始接受抗結核藥物治療。後續這位病人想接受HIV的治療，則何時開始使用抗反轉錄病毒治療最合適？",
    "o": [
     "立即同步治療",
     "抗結核藥物治療2～4週後",
@@ -877,7 +877,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "60歲女性，為家庭主婦，至門診求診，主訴過去幾年咳嗽有濃痰、胸悶、走路或上下樓梯會喘，過去無抽菸 史，無免疫方面疾病，年輕時常因感冒出現發燒、咳嗽、濃痰情況，chest x-ray出現兩側下肺葉有“tram tracks”sign，此病人最可能的診斷為何？",
+   "q": "60歲女性，為家庭主婦，至門診求診，主訴過去幾年咳嗽有濃痰、胸悶、走路或上下樓梯會喘，過去無抽菸史，無免疫方面疾病，年輕時常因感冒出現發燒、咳嗽、濃痰情況，chest x-ray出現兩側下肺葉有“tram tracks”sign，此病人最可能的診斷為何？",
    "o": [
     "allergic bronchopulmonary aspergillosis",
     "bronchial asthma",
@@ -919,7 +919,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "承上題，針扎來源者的血清化驗結果顯示anti-HIV 抗體陰性，但是醫療工作者本人anti-HIV screening test為陽 性：7.2 S/CO（陽性定義為：S/CO≧1.00），此時可以為他進行的最恰當處置為：",
+   "q": "承上題，針扎來源者的血清化驗結果顯示anti-HIV 抗體陰性，但是醫療工作者本人anti-HIV screening test為陽性：7.2 S/CO（陽性定義為：S/CO≧1.00），此時可以為他進行的最恰當處置為：",
    "o": [
     "通報衛生福利部疾病管制署（CDC）",
     "進行西方墨點法檢查（Western blot）",
@@ -933,7 +933,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "林先生45歲，接受成人健康檢查結果如下：腰圍88 cm，血壓132/88 mmHg，空腹血糖106 mg/dL，總膽固醇 196 mg/dL，三酸甘油脂180 mg/dL，高密度膽固醇42 mg/dL，低密度膽固醇120 mg/dL。依據我國衛生福利部 代謝症候群的定義，林先生符合幾項？",
+   "q": "林先生45歲，接受成人健康檢查結果如下：腰圍88 cm，血壓132/88 mmHg，空腹血糖106 mg/dL，總膽固醇 196 mg/dL，三酸甘油脂180 mg/dL，高密度膽固醇42 mg/dL，低密度膽固醇120 mg/dL。依據我國衛生福利部代謝症候群的定義，林先生符合幾項？",
    "o": [
     "2項",
     "3項",
@@ -947,7 +947,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "75歲男性病人主訴雙腳容易痠痛，經病史詢問在2個月前曾跌倒，之後越來越不想出門運動；就診時，醫師請 病人「由椅子站起來往前走3公尺，轉身180 度，走回到椅子前，再轉身，坐下」，結果病人花16秒完成。下 列敘述何者錯誤？",
+   "q": "75歲男性病人主訴雙腳容易痠痛，經病史詢問在2個月前曾跌倒，之後越來越不想出門運動；就診時，醫師請病人「由椅子站起來往前走3公尺，轉身180 度，走回到椅子前，再轉身，坐下」，結果病人花16秒完成。下列敘述何者錯誤？",
    "o": [
     "該檢查為起身行走測驗（get-up-and-go test）",
     "該病人測驗所需時間異常，屬跌倒高風險",
@@ -1059,7 +1059,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "一名酗酒男性因腹脹和食慾不佳來求診。超音波檢查發現病人有肝硬化，電腦斷層檢查呈現如圖，箭號所指 之異常最可能是下列何種疾病所造成？",
+   "q": "一名酗酒男性因腹脹和食慾不佳來求診。超音波檢查發現病人有肝硬化，電腦斷層檢查呈現如圖，箭號所指之異常最可能是下列何種疾病所造成？",
    "o": [
     "portal hypertension",
     "lymphadenopathy",
@@ -1116,10 +1116,10 @@ window.APP_EXAM_PAPERS['doc-109-2-med3'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "A醫師預備要進行新藥品人體試驗，為讓更多病患進入此試驗，且因為現有治療方式效果不佳，A醫師不想在 同意書上說明現有之治療方式。下列敘述何者正確？",
+   "q": "A醫師預備要進行新藥品人體試驗，為讓更多病患進入此試驗，且因為現有治療方式效果不佳，A醫師不想在同意書上說明現有之治療方式。下列敘述何者正確？",
    "o": [
     "依據人體研究法之規定，人體研究之研究對象知情同意須告知事項，不包括其他可能之治療方式及說明，故 A醫師可不用告知",
-    "依據醫療法之規定，人體試驗之研究對象知情同意須告知事項，包括其他可能之治療方式及說明，故A醫師 須告知",
+    "依據醫療法之規定，人體試驗之研究對象知情同意須告知事項，包括其他可能之治療方式及說明，故A醫師須告知",
     "知情同意是倫理問題，告知事項越多越好，法律並無規定",
     "A醫師可自行決定告知內容"
    ],

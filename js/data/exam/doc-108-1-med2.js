@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "對受到禽型分枝桿菌群（Mycobacterium avium Complex, MAC）感染的病患，建議使用下列那一種藥物合併 乙胺丁醇（ethambutol）及利福布丁（rifabutin）進行治療？",
+   "q": "對受到禽型分枝桿菌群（Mycobacterium avium Complex, MAC）感染的病患，建議使用下列那一種藥物合併乙胺丁醇（ethambutol）及利福布丁（rifabutin）進行治療？",
    "o": [
     "阿奇黴素（azithromycin）",
     "硝基甲嘧唑乙醇（metronidazole）",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "培養莢膜組織胞漿菌（Histoplasma capsulatum）時，為防止其他汙染真菌之干擾，通常於培養基中加入下 列何者？",
+   "q": "培養莢膜組織胞漿菌（Histoplasma capsulatum）時，為防止其他汙染真菌之干擾，通常於培養基中加入下列何者？",
    "o": [
     "環絲胺酸（Cycloserine）",
     "放線菌酮（Cycloheximide）",
@@ -257,12 +257,12 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "巨噬細胞（macrophage）和嗜中性球（neutrophil）是體內最主要的吞噬細胞，它們都具有吞噬 （phagocytosis）並殺死病原的能力，有關這兩群細胞的敘述何者錯誤？",
+   "q": "巨噬細胞（macrophage）和嗜中性球（neutrophil）是體內最主要的吞噬細胞，它們都具有吞噬（phagocytosis）並殺死病原的能力，有關這兩群細胞的敘述何者錯誤？",
    "o": [
-    "當嗜中性球被細菌活化後，會進行一種特殊的細胞死亡的過程，把核內的染色質（chromatin）釋放到細胞 外的空間形成neutrophil extracellular traps（NETs），有效的抓住微生物",
-    "這兩群細胞在受到細菌刺激後都會進行所謂的呼吸爆發（respiratory burst）的現象，這是因為胞內酵素的 作用，導致超氧離子（superoxide）的生成與二氧化碳大量釋出，藉以殺死細菌",
-    "巨噬細胞在各個器官及組織都存在，比如在肝臟的庫氏細胞（Kupffer cell）及神經組織中的小神經膠質細 胞（microglia）等都是特化的巨噬細胞",
-    "如果NADPH氧化酶（oxidase）的基因發生突變而失去功能，會導致這兩群主要的吞噬細胞不能有效地殺 死病原，結果造成慢性肉芽腫病（chronic granulomatous disease, CGD）"
+    "當嗜中性球被細菌活化後，會進行一種特殊的細胞死亡的過程，把核內的染色質（chromatin）釋放到細胞外的空間形成neutrophil extracellular traps（NETs），有效的抓住微生物",
+    "這兩群細胞在受到細菌刺激後都會進行所謂的呼吸爆發（respiratory burst）的現象，這是因為胞內酵素的作用，導致超氧離子（superoxide）的生成與二氧化碳大量釋出，藉以殺死細菌",
+    "巨噬細胞在各個器官及組織都存在，比如在肝臟的庫氏細胞（Kupffer cell）及神經組織中的小神經膠質細胞（microglia）等都是特化的巨噬細胞",
+    "如果NADPH氧化酶（oxidase）的基因發生突變而失去功能，會導致這兩群主要的吞噬細胞不能有效地殺死病原，結果造成慢性肉芽腫病（chronic granulomatous disease, CGD）"
    ],
    "a": 1,
    "exp": "✅ (B) 錯的是這一項：呼吸爆發是 NADPH 氧化酶把氧分子還原成超氧離子，特徵是「大量消耗氧氣」並產生活性氧；它不會大量釋出二氧化碳（因為這不是有氧呼吸的耗氧，而是製造殺菌自由基）。\n❌ (A) 嗜中性球可經 NETosis 把染色質與抗菌蛋白噴出形成胞外捕捉網，敘述正確。\n❌ (C) 庫氏細胞、小神經膠質細胞、肺泡巨噬細胞與蝕骨細胞，都是組織特化的巨噬細胞，敘述正確。\n❌ (D) NADPH 氧化酶基因突變造成慢性肉芽腫病，病人反覆感染過氧化氫酶陽性菌（金黃色葡萄球菌、麴菌），敘述正確。\n📚 出處：Abbas, Cellular and Molecular Immunology, 10th ed., Ch. Innate Immunity；Robbins and Cotran Pathologic Basis of Disease, 10th ed.。"
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "成熟的淋巴球在發育過程中會利用各種機制來達成自我耐受性（self-tolerance），下列何者和達成自我耐受 性有直接的相關性？①AIRE基因 ②CTLA-4基因 ③Fas基因 ④正向選擇（positive selection） ⑤負 向選擇（negative selection） ⑥regulatory T細胞形成",
+   "q": "成熟的淋巴球在發育過程中會利用各種機制來達成自我耐受性（self-tolerance），下列何者和達成自我耐受性有直接的相關性？①AIRE基因 ②CTLA-4基因 ③Fas基因 ④正向選擇（positive selection） ⑤負向選擇（negative selection） ⑥regulatory T細胞形成",
    "o": [
     "①②③④⑥",
     "①②③⑤⑥",
@@ -313,12 +313,12 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "胸腺依賴性（thymus-dependent）抗原活化B細胞需要輔助型T細胞的參與，而且這兩種細胞所辨識的抗原 是存在一種相關性辨識（linked recognition）的關係，有關相關性辨識的敘述，何者錯誤？",
+   "q": "胸腺依賴性（thymus-dependent）抗原活化B細胞需要輔助型T細胞的參與，而且這兩種細胞所辨識的抗原是存在一種相關性辨識（linked recognition）的關係，有關相關性辨識的敘述，何者錯誤？",
    "o": [
-    "如果一個B細胞的抗原接受器是辨識一種病毒的表面蛋白，而輔助型T細胞的抗原接受器是辨識此病毒內部 的核心蛋白，這個輔助型T細胞是無法協助前述B細胞的活化",
-    "相關性辨識可以確保自我耐受性（self-tolerance）的產生，因為對自體有反應的（self-reactive）T細胞必 須碰到對自體有反應的B細胞才能引起自體抗體（autoantibody）的產生，而這種機率相當低",
-    "我們可以利用相關性辨識的概念來設計疫苗幫助嬰兒產生有效的抗體，去對付具有莢膜構造的病菌，比如 流感嗜血桿菌（Haemophilus influenzae）",
-    "很多人對盤尼西林（penicillin）過敏的原因是因為盤尼西林注射到體內會和自體的蛋白形成聚合物，此聚合 物會誘發TH2細胞的生成，再藉著相關性辨識去活化B細胞產生IgE引起過敏反應"
+    "如果一個B細胞的抗原接受器是辨識一種病毒的表面蛋白，而輔助型T細胞的抗原接受器是辨識此病毒內部的核心蛋白，這個輔助型T細胞是無法協助前述B細胞的活化",
+    "相關性辨識可以確保自我耐受性（self-tolerance）的產生，因為對自體有反應的（self-reactive）T細胞必須碰到對自體有反應的B細胞才能引起自體抗體（autoantibody）的產生，而這種機率相當低",
+    "我們可以利用相關性辨識的概念來設計疫苗幫助嬰兒產生有效的抗體，去對付具有莢膜構造的病菌，比如流感嗜血桿菌（Haemophilus influenzae）",
+    "很多人對盤尼西林（penicillin）過敏的原因是因為盤尼西林注射到體內會和自體的蛋白形成聚合物，此聚合物會誘發TH2細胞的生成，再藉著相關性辨識去活化B細胞產生IgE引起過敏反應"
    ],
    "a": 0,
    "exp": "✅ (A) 錯的是這一項：連結性辨識並不要求兩者辨識「同一個抗原決定位」，只要求它們來自「同一個抗原顆粒」。B 細胞用受器抓住病毒表面蛋白後把「整顆病毒」內吞、分解，因此也會呈現內部核心蛋白的胜肽——辨識核心蛋白的輔助型 T 細胞當然能協助它。\n❌ (B) 自體反應性的 T 與 B 細胞必須同時存在且辨識同一分子，機率極低，這確實是耐受性的一道保障。\n❌ (C) 這正是「結合型疫苗」的原理：把莢膜多醣接到載體蛋白上，讓辨識載體的 T 細胞去幫助辨識多醣的 B 細胞，使嬰幼兒也能產生 T 細胞依賴性的高親和力抗體與記憶。\n❌ (D) 青黴素作為半抗原與自體蛋白結合成完全抗原，經同樣的連結性辨識機制引發 IgE，敘述正確。\n📚 出處：Abbas, Cellular and Molecular Immunology, 10th ed., Ch. B Cell Activation and Antibody Production（Linked recognition）；Janeway's Immunobiology, 10th ed.。"
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "高免疫球蛋白M症候群（hyper-IgM syndrome）是一種罕見的先天性免疫不全疾病，患者血清中除了IgM之 外其他類型，例如IgG和IgA數值明顯低於平均值，造成病患容易感染。B細胞中特定基因的缺陷會造成B細胞 無法產生類型轉換（class switching），但是T細胞的基因突變也可以導致相同的疾病。以下那個蛋白質缺陷 會造成T細胞無法幫助B細胞類型轉換？",
+   "q": "高免疫球蛋白M症候群（hyper-IgM syndrome）是一種罕見的先天性免疫不全疾病，患者血清中除了IgM之外其他類型，例如IgG和IgA數值明顯低於平均值，造成病患容易感染。B細胞中特定基因的缺陷會造成B細胞無法產生類型轉換（class switching），但是T細胞的基因突變也可以導致相同的疾病。以下那個蛋白質缺陷會造成T細胞無法幫助B細胞類型轉換？",
    "o": [
     "AID（activation-induced cytidine deaminase）",
     "CD40",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "于先生因嗜愛美食而食用浸酒毛蟹（醉蟹）多年，日前因不明原因發燒、咳嗽、胸痛及大量帶血絲濃痰 （blood-tinged sputum）而就醫，經醫院檢查發現痰液內有許多深褐色蟲卵及卡格里登結晶（Charcot- Leyden crystals)，胸部X光顯示有斑狀浸潤及結節狀囊體陰影，並有胸膜積水（pleural effusion）及嗜酸性 白血球增多（eosinophilia）現象。依據以上敘述，于先生最可能感染何種寄生蟲？",
+   "q": "于先生因嗜愛美食而食用浸酒毛蟹（醉蟹）多年，日前因不明原因發燒、咳嗽、胸痛及大量帶血絲濃痰（blood-tinged sputum）而就醫，經醫院檢查發現痰液內有許多深褐色蟲卵及卡格里登結晶（Charcot- Leyden crystals)，胸部X光顯示有斑狀浸潤及結節狀囊體陰影，並有胸膜積水（pleural effusion）及嗜酸性白血球增多（eosinophilia）現象。依據以上敘述，于先生最可能感染何種寄生蟲？",
    "o": [
     "異形吸蟲（Heterophyes heterophyes）",
     "日本血吸蟲（Schistosoma japonicum）",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "某研究想探討吸菸與肺功能值的關係，將受試者依吸菸狀況分為五組：①本人不吸菸工作環境也無人吸菸② 本人不吸菸但工作環境很多人吸菸③本人吸菸程度輕微④本人吸菸程度中等⑤本人吸菸程度嚴重。每組找 100人，測量每個人的某肺功能指標。假如我們要檢定這五種吸菸狀況下的肺功能平均值是否不同，下列那 一種統計分析方法最適當？",
+   "q": "某研究想探討吸菸與肺功能值的關係，將受試者依吸菸狀況分為五組：①本人不吸菸工作環境也無人吸菸② 本人不吸菸但工作環境很多人吸菸③本人吸菸程度輕微④本人吸菸程度中等⑤本人吸菸程度嚴重。每組找 100人，測量每個人的某肺功能指標。假如我們要檢定這五種吸菸狀況下的肺功能平均值是否不同，下列那一種統計分析方法最適當？",
    "o": [
     "獨立t檢定",
     "配對t檢定",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "研究臺灣各鄉鎮市區空氣污染與癌症發生之關係，空氣污染資料來自環保署，而癌症發生資料來自衛生福利 部，這些資料除了性別與年齡外無個人生活相關資料，則該研究屬何種？",
+   "q": "研究臺灣各鄉鎮市區空氣污染與癌症發生之關係，空氣污染資料來自環保署，而癌症發生資料來自衛生福利部，這些資料除了性別與年齡外無個人生活相關資料，則該研究屬何種？",
    "o": [
     "個案報告（case report）",
     "生態學研究（ecological study）",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "某勞工每日工作八小時，假設每一個小時之前10分鐘暴露於60 ppm之甲苯，後50分鐘則未暴露，其八小時 時量平均暴露濃度為何？",
+   "q": "某勞工每日工作八小時，假設每一個小時之前10分鐘暴露於60 ppm之甲苯，後50分鐘則未暴露，其八小時時量平均暴露濃度為何？",
    "o": [
     "10 ppm",
     "15 ppm",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "下列那個模式最適合用來解釋「在有可能罹患癌症的高危險群中，為何有些人會去使用癌症篩檢的服務，而 有些人卻不會去使用」之行為？",
+   "q": "下列那個模式最適合用來解釋「在有可能罹患癌症的高危險群中，為何有些人會去使用癌症篩檢的服務，而有些人卻不會去使用」之行為？",
    "o": [
     "跨理論模式 （the transtheoretical model）",
     "社會行銷 （social marketing）",
@@ -765,7 +765,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "o": [
     "在臨床上可以用來治療高泌乳素血症（hyperprolactinemia），主要係透過減少泌乳素的分泌作用",
     "在臨床上可以使用於巴金森氏症（Parkinson's disease）的病人，改善其運動功能的障礙",
-    "可以有效改善肢端肥大症（acromegaly）病人的臨床症狀，主要係透過增加體制素（somatostatin）的分泌 作用",
+    "可以有效改善肢端肥大症（acromegaly）病人的臨床症狀，主要係透過增加體制素（somatostatin）的分泌作用",
     "可以有效改善婦女產後乳房腫脹及泌乳過量的情形"
    ],
    "a": 2,
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列何者屬於antipseudomonal penicilins，可與 aminoglycoside 併用以治療綠膿桿菌（P. aeruginosa） 所 引起的感染？",
+   "q": "下列何者屬於antipseudomonal penicilins，可與 aminoglycoside 併用以治療綠膿桿菌（P. aeruginosa） 所引起的感染？",
    "o": [
     "amoxicillin",
     "dicloxacillin",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "一位18歲少女當月經來潮時會有腹部疼痛的症狀，醫師詳細檢查發現有骨盆腹膜子宮內膜異位的病變。下列 何者較適合被用來治療這位病人？",
+   "q": "一位18歲少女當月經來潮時會有腹部疼痛的症狀，醫師詳細檢查發現有骨盆腹膜子宮內膜異位的病變。下列何者較適合被用來治療這位病人？",
    "o": [
     "口服flutamide",
     "肌肉注射medroxyprogesterone",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "一位40歲男性患有肢端肥大的症狀，放射學診斷發現有腦下垂體腫瘤，除了外科手術切除腫瘤外。下列何者 可以被用來治療此種疾病？",
+   "q": "一位40歲男性患有肢端肥大的症狀，放射學診斷發現有腦下垂體腫瘤，除了外科手術切除腫瘤外。下列何者可以被用來治療此種疾病？",
    "o": [
     "desmopressin",
     "octreotide",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列何種降血壓藥物，在長期服用高劑量治療時，若立即停藥會因為強烈增加交感神經活性，可能引發致命 性高血壓？",
+   "q": "下列何種降血壓藥物，在長期服用高劑量治療時，若立即停藥會因為強烈增加交感神經活性，可能引發致命性高血壓？",
    "o": [
     "clonidine",
     "nifedipine",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是直接作用型蕈毒鹼致效劑（direct-acting muscarinic agonist）， 可用於治療薛格連氏症候群 （Sjögren's syndrome）或放射線治療引起的口乾症？",
+   "q": "下列何者是直接作用型蕈毒鹼致效劑（direct-acting muscarinic agonist）， 可用於治療薛格連氏症候群（Sjögren's syndrome）或放射線治療引起的口乾症？",
    "o": [
     "atropine",
     "cevimeline",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "病人做化療（chemotherapy）或手術後所引起的噁心、嘔吐症狀，可以預先使用下列何種藥物來緩解，其作 用機轉是透過拮抗neurokinin（NK₁）的受體？",
+   "q": "病人做化療（chemotherapy）或手術後所引起的噁心、嘔吐症狀，可以預先使用下列何種藥物來緩解，其作用機轉是透過拮抗neurokinin（NK₁）的受體？",
    "o": [
     "riociguat",
     "fasudil",
@@ -1041,7 +1041,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下列何種思覺失調症（schizophrenia）的治療藥物，與serotonin (5-HT₂) receptor有高的親和力，較不會引 起錐體外症候群（extrapyramidal symptoms），但有QT延長（QT prolongation）的風險？",
+   "q": "下列何種思覺失調症（schizophrenia）的治療藥物，與serotonin (5-HT₂) receptor有高的親和力，較不會引起錐體外症候群（extrapyramidal symptoms），但有QT延長（QT prolongation）的風險？",
    "o": [
     "ziprasidone",
     "clozapine",
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "在產前染色體檢查分析的20個羊水細胞中，發現5個細胞有46條正常染色體，15個細胞多了一條第21號染色 體。下列何者為最可能的診斷？",
+   "q": "在產前染色體檢查分析的20個羊水細胞中，發現5個細胞有46條正常染色體，15個細胞多了一條第21號染色體。下列何者為最可能的診斷？",
    "o": [
     "無分離（nondisjunction）型唐氏症候群（Down syndrome）",
     "無分離（nondisjunction）型愛德華氏症候群（Edwards syndrome）",
@@ -1139,7 +1139,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 81,
    "pt": 1,
    "type": "single",
-   "q": "70歲男性因為心臟衰竭與心律不整住院，心臟內膜與心肌切片（endomyocardial biopsy）顯示有粉紅色物質 沉積於心肌細胞之間，這些物質用剛果紅（Congo red）染色於偏光顯微鏡下呈現蘋果綠的顏色；病人經檢 查沒有惡性腫瘤、慢性發炎疾病、腎臟疾病或是神經病變，下列何者是最可能堆積的物質？",
+   "q": "70歲男性因為心臟衰竭與心律不整住院，心臟內膜與心肌切片（endomyocardial biopsy）顯示有粉紅色物質沉積於心肌細胞之間，這些物質用剛果紅（Congo red）染色於偏光顯微鏡下呈現蘋果綠的顏色；病人經檢查沒有惡性腫瘤、慢性發炎疾病、腎臟疾病或是神經病變，下列何者是最可能堆積的物質？",
    "o": [
     "免疫球蛋白（immunoglobulin）",
     "β2-microglobulin",
@@ -1153,7 +1153,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 82,
    "pt": 1,
    "type": "single",
-   "q": "下列何者會出現溶血性貧血（hemolytic anemia）、血小板低下與血液抹片出現碎裂紅血球 （schistocytes）？①栓塞性血小板低下紫斑（thrombotic thrombocytopenic purpura） ②巨大的血管瘤 （hemangioma） ③瀰漫性血管內凝血（disseminated intravascular coagulation） ④免疫性血小板低下 紫斑（immune thrombocytopenic purpura）",
+   "q": "下列何者會出現溶血性貧血（hemolytic anemia）、血小板低下與血液抹片出現碎裂紅血球（schistocytes）？①栓塞性血小板低下紫斑（thrombotic thrombocytopenic purpura） ②巨大的血管瘤（hemangioma） ③瀰漫性血管內凝血（disseminated intravascular coagulation） ④免疫性血小板低下紫斑（immune thrombocytopenic purpura）",
    "o": [
     "僅①②",
     "僅①③",
@@ -1195,7 +1195,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 85,
    "pt": 1,
    "type": "single",
-   "q": "9歲男孩自上週以來四肢瘀傷。身體檢查：四肢瘀傷及出血斑點；血色素、血容積比、平均紅血球體積 （MCV）及白血球計數正常，血小板明顯降低。病人3週前曾有呼吸道融合病毒（respiratory syncytial virus）感染。病人狀況經使用類固醇治療後緩和。下列何者為此病人出血傾向之最可能原因？",
+   "q": "9歲男孩自上週以來四肢瘀傷。身體檢查：四肢瘀傷及出血斑點；血色素、血容積比、平均紅血球體積（MCV）及白血球計數正常，血小板明顯降低。病人3週前曾有呼吸道融合病毒（respiratory syncytial virus）感染。病人狀況經使用類固醇治療後緩和。下列何者為此病人出血傾向之最可能原因？",
    "o": [
     "抗血小板抗體（anti-platelet antibodies）",
     "骨髓造血不良",
@@ -1209,7 +1209,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 86,
    "pt": 1,
    "type": "single",
-   "q": "上呼吸道腫瘤利用免疫組織化學染色，發現腫瘤細胞表現synaptophysin與chromogranin抗原時，下列何者 為最可能的診斷？",
+   "q": "上呼吸道腫瘤利用免疫組織化學染色，發現腫瘤細胞表現synaptophysin與chromogranin抗原時，下列何者為最可能的診斷？",
    "o": [
     "鼻咽上皮細胞癌",
     "嗅母神經胚細胞癌（olfactory neuroblastoma）",
@@ -1237,7 +1237,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 88,
    "pt": 1,
    "type": "single",
-   "q": "大學生騎機車不幸發生車禍，造成左小腿複雜性骨折，經開刀固定後，病情穩定。數日後胸痛、呼吸困難， 轉入加護病房，其診斷最可能為：",
+   "q": "大學生騎機車不幸發生車禍，造成左小腿複雜性骨折，經開刀固定後，病情穩定。數日後胸痛、呼吸困難，轉入加護病房，其診斷最可能為：",
    "o": [
     "敗血症",
     "肺栓塞",
@@ -1251,7 +1251,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 89,
    "pt": 1,
    "type": "single",
-   "q": "以下何種肝炎病毒常是造成旅行者肝炎（traveler hepatitis）的元凶，並且懷孕婦女感染有將近20%的死亡 率？",
+   "q": "以下何種肝炎病毒常是造成旅行者肝炎（traveler hepatitis）的元凶，並且懷孕婦女感染有將近20%的死亡率？",
    "o": [
     "A型肝炎病毒",
     "B型肝炎病毒",
@@ -1321,7 +1321,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 94,
    "pt": 1,
    "type": "single",
-   "q": "45歲女性，甲狀腺呈結節性、對稱性腫大，與四周組織無沾黏。實驗室檢查發現血中有抗微粒體抗體 （antimicrosomal antibody）。病理顯微變化如圖示，下列何者為最有可能的診斷？",
+   "q": "45歲女性，甲狀腺呈結節性、對稱性腫大，與四周組織無沾黏。實驗室檢查發現血中有抗微粒體抗體（antimicrosomal antibody）。病理顯微變化如圖示，下列何者為最有可能的診斷？",
    "o": [
     "橋本氏甲狀腺炎（Hashimoto thyroiditis）",
     "亞急性甲狀腺炎（subacute thyroiditis）",
@@ -1338,8 +1338,8 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "type": "single",
    "q": "下列有關子宮頸上皮內瘤變／鱗狀上皮內病灶（cervical intraepithelial neoplasia/squamous intraepithelial lesions）的敘述， 何者較不正確？",
    "o": [
-    "大部分的低度鱗狀上皮內病灶（low-grade squamous intraepithelial lesion, LSIL）會持續存在而不會回復 （regress）",
-    "約有10%的低度鱗狀上皮內病灶（low-grade squamous intraepithelial lesion, LSIL）會進展（progress）成 高度鱗狀上皮內病灶（high-grade squamous intraepithelial lesion, HSIL）",
+    "大部分的低度鱗狀上皮內病灶（low-grade squamous intraepithelial lesion, LSIL）會持續存在而不會回復（regress）",
+    "約有10%的低度鱗狀上皮內病灶（low-grade squamous intraepithelial lesion, LSIL）會進展（progress）成高度鱗狀上皮內病灶（high-grade squamous intraepithelial lesion, HSIL）",
     "少數高度鱗狀上皮內病灶（high-grade squamous intraepithelial lesion, HSIL）會回復（regress）",
     "大部分高度鱗狀上皮內病灶（high-grade squamous intraepithelial lesion, HSIL）會持續存在（persist）"
    ],
@@ -1355,7 +1355,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
     "急性細菌性前列腺炎（acute bacterial prostatitis），其致病病原菌通常與引起泌尿道感染的病原菌類似",
     "慢性細菌性前列腺炎（chronic bacterial prostatitis）一般不易診斷與治療，病人常有反覆泌尿道感染的病史",
     "在美國，最常引起肉芽腫性前列腺炎（granulomatous prostatitis）的原因是使用Bacillus Calmette-Guérin （BCG）治療表面性膀胱癌（superficial bladder cancer）",
-    "慢性非細菌性前列腺炎（chronic abacterial prostatitis）的病人一般沒有反覆泌尿道感染的病史，其發生率 是各種前列腺炎中最低的"
+    "慢性非細菌性前列腺炎（chronic abacterial prostatitis）的病人一般沒有反覆泌尿道感染的病史，其發生率是各種前列腺炎中最低的"
    ],
    "a": 3,
    "exp": "✅ (D) 這一項較不正確：慢性非細菌性前列腺炎（慢性骨盆疼痛症候群）是「最常見」的前列腺炎型態，而非發生率最低；它確實沒有反覆泌尿道感染病史，前列腺分泌物有白血球卻培養不出細菌。\n❌ (A) 急性細菌性前列腺炎的病原以大腸桿菌等泌尿道常見菌為主。\n❌ (B) 慢性細菌性前列腺炎因抗生素不易穿透前列腺，反覆發作且難根治，病人常有復發性泌尿道感染史。\n❌ (C) 膀胱內灌注卡介苗治療表淺性膀胱癌後引起的肉芽腫性前列腺炎，是美國最常見的肉芽腫性前列腺炎成因。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch. The Male Genital Tract and Lower Urinary Tract（Prostatitis）。"
@@ -1406,7 +1406,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med2'] = {
    "n": 100,
    "pt": 1,
    "type": "single",
-   "q": "50歲男性，患胃炎且常嘔吐，亦有記憶衰退及虛談（confabulation），病理解剖發現腦部乳頭體 （mamillary bodies）及第三及第四腦室壁出血及壞死，其腦部病變與下列何種維生素（vitamin）缺乏有 關？",
+   "q": "50歲男性，患胃炎且常嘔吐，亦有記憶衰退及虛談（confabulation），病理解剖發現腦部乳頭體（mamillary bodies）及第三及第四腦室壁出血及壞死，其腦部病變與下列何種維生素（vitamin）缺乏有關？",
    "o": [
     "A",
     "B₁",

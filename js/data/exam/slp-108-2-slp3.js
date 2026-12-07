@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['slp-108-2-slp3'] = {
    "o": [
     "行為介入（behavior intervention）又稱為發展性社會語用方式（developmental social-pragmatic approach）",
     "傳統的行為介入（behavior intervention）通常會設定一個目標技巧，然後給予指導語或提示，孩子有反應後給予稱讚，如果不正確會給予口語回饋",
-    "應用行為 分析（ABA-Applied behavior analysis）是 一種 讓傳統的 行 為介入所 學 到的技巧 能 類化（generalization）到生活情境中的設計",
+    "應用行為分析（ABA-Applied behavior analysis）是一種讓傳統的行為介入所學到的技巧能類化（generalization）到生活情境中的設計",
     "應用行為分析介入的結果建議減少由家長主導的治療計畫（Parent-administer therapy program），增加在診所由治療師直接治療（direct clinic programs）"
    ],
    "a": 3

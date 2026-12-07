@@ -47,12 +47,12 @@ window.APP_EXAM_PAPERS['doc-113-1-med6'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "神經肌肉阻斷劑（neuromuscular blocking drugs, NMBDs）常運用於氣管插管或手術麻醉，有關於 NMBDs 的 使用與監測，下列敘述何者正確？",
+   "q": "神經肌肉阻斷劑（neuromuscular blocking drugs, NMBDs）常運用於氣管插管或手術麻醉，有關於 NMBDs 的使用與監測，下列敘述何者正確？",
    "o": [
-    "在恢復室若測得內收拇肌 TOF（adductor pollicis train-of-four）大於 0.9，會增加缺氧、呼吸道阻塞、 延長住院的風險",
-    "neostigmine 可增加神經肌肉交界（neuromuscular junction）處的 acetylcholine，最好在病人已有恢復 自主呼吸跡象時再給與",
-    "sugammadex 可與 steroidal NMBDs 充分結合，臨床上用以除去 cisatracurium 的作用，可用於氣管插管通 氣失敗時緊急 reversal",
-    "使用靜脈麻醉比使用氣體麻醉容易增加術後殘留肌肉神經阻斷（residual neuromuscular blockade）的風 險，尤其在高齡者容易有無力的現象"
+    "在恢復室若測得內收拇肌 TOF（adductor pollicis train-of-four）大於 0.9，會增加缺氧、呼吸道阻塞、延長住院的風險",
+    "neostigmine 可增加神經肌肉交界（neuromuscular junction）處的 acetylcholine，最好在病人已有恢復自主呼吸跡象時再給與",
+    "sugammadex 可與 steroidal NMBDs 充分結合，臨床上用以除去 cisatracurium 的作用，可用於氣管插管通氣失敗時緊急 reversal",
+    "使用靜脈麻醉比使用氣體麻醉容易增加術後殘留肌肉神經阻斷（residual neuromuscular blockade）的風險，尤其在高齡者容易有無力的現象"
    ],
    "a": 1,
    "exp": "✅ (B) neostigmine 可增加神經肌肉交界處的乙醯膽鹼，最好在病人已有恢復自主呼吸跡象時再給與：正確，它是間接作用的膽鹼酯酶抑制劑，需要有部分神經肌肉功能恢復（至少出現四連刺激反應）才能有效逆轉，深度阻斷時給藥無效。\n❌ (A) 四連刺激比值大於 0.9 會增加缺氧與呼吸道阻塞風險：恰好相反，比值大於 0.9 正是「已充分恢復」的判準。\n❌ (C) sugammadex 可用以除去 cisatracurium 的作用：它只包覆類固醇結構的藥物（rocuronium、vecuronium）；cisatracurium 屬苄基異喹啉類，無法被結合。\n❌ (D) 靜脈麻醉比氣體麻醉容易增加術後殘留阻斷：方向相反，吸入性麻醉藥本身會增強神經肌肉阻斷作用，殘留風險反而較高。\n📚 出處：美國麻醉醫學會《Practice Guidelines for Monitoring and Antagonism of Neuromuscular Blockade》2023。"
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med6'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "在外科手術中搭配麻醉藥品使用之神經肌肉阻斷劑，下列何者不以肝作為主要代謝器官，適合使用在肝功能嚴 重異常的病人？",
+   "q": "在外科手術中搭配麻醉藥品使用之神經肌肉阻斷劑，下列何者不以肝作為主要代謝器官，適合使用在肝功能嚴重異常的病人？",
    "o": [
     "cisatracurium",
     "vecuronium",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med6'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "常規剖腹生產（elective Cesarean section）若是在插管全身麻醉下進行手術，有關麻醉處置下列敘述何者 錯誤？",
+   "q": "常規剖腹生產（elective Cesarean section）若是在插管全身麻醉下進行手術，有關麻醉處置下列敘述何者錯誤？",
    "o": [
     "足月生產的孕婦皆應視為空腹不足（full stomach），可給與不含顆粒口服制酸劑（nonparticulate oral antacid）預防吸入性肺炎",
     "不宜使用肌肉鬆弛劑 succinylcholine，以避免影響出生嬰兒呼吸",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med6'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "急性呼吸窘迫症候群（acute respiratory distress syndrome）病人使用一氧化氮（nitric oxide）吸入治 療，其作用機轉為何？",
+   "q": "急性呼吸窘迫症候群（acute respiratory distress syndrome）病人使用一氧化氮（nitric oxide）吸入治療，其作用機轉為何？",
    "o": [
     "全身性的血管擴張",
     "全身性的血管收縮",
@@ -415,7 +415,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med6'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "25 歲女性因最近一天內出現大量陰道出血而來到急診就診，這位女性自述：最近一週出現嚴重噁心感、最後 一次月經開始日為 6 週前、自行驗孕尿液懷孕試驗呈陽性反應，到急診時，其血壓為 140/90 mmHg、心跳每 分鐘 120 下，身體理學檢查發現其子宮大小約為懷孕 12 週、子宮頸長度正常且子宮頸口關閉未開，抽血檢驗 發現血清β-人類絨毛膜刺激激素（β-subunit human chorionic gonadotropin, β-hCG）值為 400,000 mIU/mL，骨盆腔超音波檢查發現如圖所示：在子宮腔內充滿雜回音性的（mixed echogenic）組織且伴隨很多 的低回音性的囊狀間隙（anechoic cystic spaces）、似暴風雪狀（snowstorm appearance）、看不到羊膜 囊或胎兒發育。下列何者為最正確的診斷？",
+   "q": "25 歲女性因最近一天內出現大量陰道出血而來到急診就診，這位女性自述：最近一週出現嚴重噁心感、最後一次月經開始日為 6 週前、自行驗孕尿液懷孕試驗呈陽性反應，到急診時，其血壓為 140/90 mmHg、心跳每分鐘 120 下，身體理學檢查發現其子宮大小約為懷孕 12 週、子宮頸長度正常且子宮頸口關閉未開，抽血檢驗發現血清β-人類絨毛膜刺激激素（β-subunit human chorionic gonadotropin, β-hCG）值為 400,000 mIU/mL，骨盆腔超音波檢查發現如圖所示：在子宮腔內充滿雜回音性的（mixed echogenic）組織且伴隨很多的低回音性的囊狀間隙（anechoic cystic spaces）、似暴風雪狀（snowstorm appearance）、看不到羊膜囊或胎兒發育。下列何者為最正確的診斷？",
    "o": [
     "早期懷孕流產（early pregnancy loss）",
     "子宮外孕（ectopic pregnancy）",
@@ -463,7 +463,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med6'] = {
     "當初胎的 latent phase 超過 20 小時，定義為 prolonged latent phase",
     "在非緊急狀況下，prolonged latent phase 的處理方式，一般而言應考慮加 oxytocin 催生",
     "初胎出現第一產程 protraction disorders（子宮頸擴張＜1.2 cm/hr）時，應考慮觀察產程並給予支持",
-    "當第二產程出現 arrest disorders 超過兩小時，應評估是否有胎頭骨盆不對稱。若無，可給與 oxytocin 繼 續催生"
+    "當第二產程出現 arrest disorders 超過兩小時，應評估是否有胎頭骨盆不對稱。若無，可給與 oxytocin 繼續催生"
    ],
    "a": 1,
    "exp": "✅ (B) 在非緊急狀況下，潛伏期延長一般應考慮加催產素催生（錯誤）：潛伏期延長的標準處置是「治療性休息」——給予鎮靜與支持，多數產婦休息後會自然進入活動期；貿然催生會增加不必要的剖腹產。\n❌ (A) 初胎潛伏期超過 20 小時定義為延長：正確（經產婦為 14 小時）。\n❌ (C) 第一產程進展遲緩時應觀察產程並給予支持：正確。\n❌ (D) 第二產程停滯超過兩小時應評估胎頭骨盆不對稱，若無可給催產素：正確。\n📚 出處：美國婦產科醫學會／母胎醫學會《Safe Prevention of the Primary Cesarean Delivery》共識。"
@@ -486,7 +486,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med6'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "一位 36 歲 G3P2 之經產婦，懷孕 38 週住院待產， 自訴一小時前開始規則宮縮，住院時子宮頸擴張約 7 公 分，一小時後產下一名女嬰，下列何者是這位產婦最可能發生之風險？",
+   "q": "一位 36 歲 G3P2 之經產婦，懷孕 38 週住院待產， 自訴一小時前開始規則宮縮，住院時子宮頸擴張約 7 公分，一小時後產下一名女嬰，下列何者是這位產婦最可能發生之風險？",
    "o": [
     "神經受傷（nerve injury）",
     "子宮收縮無力（uterine atony）",
@@ -500,7 +500,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med6'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "一位 31 歲懷孕 22 週 G2P1 的孕婦，來產檢時超音波檢查發現如附圖。她前一胎於懷孕 33 週時自發性早產 （spontaneous preterm），依她目前的狀況，下列何者是最適合的處置？",
+   "q": "一位 31 歲懷孕 22 週 G2P1 的孕婦，來產檢時超音波檢查發現如附圖。她前一胎於懷孕 33 週時自發性早產（spontaneous preterm），依她目前的狀況，下列何者是最適合的處置？",
    "o": [
     "子宮頸環紮術（cerclage placement）",
     "每天給與 aspirin 81 mg",
@@ -515,7 +515,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med6'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "有一位 35 歲懷孕 38 週 G2P1 的孕婦 ，三年前因胎位不正接受剖腹生產，此胎她想要嘗試剖腹產後陰道分娩 （trial of labor after cesarean delivery, TOLAC）。若與選擇性重複剖腹生產（elective repeat cesarean delivery）比較，下列何者於 TOLAC 時對母體之風險（maternal complication）較不會增加？",
+   "q": "有一位 35 歲懷孕 38 週 G2P1 的孕婦 ，三年前因胎位不正接受剖腹生產，此胎她想要嘗試剖腹產後陰道分娩（trial of labor after cesarean delivery, TOLAC）。若與選擇性重複剖腹生產（elective repeat cesarean delivery）比較，下列何者於 TOLAC 時對母體之風險（maternal complication）較不會增加？",
    "o": [
     "輸血（transfusion）",
     "子宮切除（hysterectomy）",
@@ -557,7 +557,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med6'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "關於妊娠肝內膽汁淤積症（intrahepatic cholestasis of pregnancy, ICP），最直接導致胎兒不良預後的 孕婦血清異常為：",
+   "q": "關於妊娠肝內膽汁淤積症（intrahepatic cholestasis of pregnancy, ICP），最直接導致胎兒不良預後的孕婦血清異常為：",
    "o": [
     "膽汁酸（bile acids）",
     "膽紅素（bilirubin）",
@@ -585,7 +585,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med6'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "43 歲女性，G2P2，主訴平時月經來有經痛情形、經血量正常，近日未有不正常分泌物，CA125 為 67 U/mL， 超音波檢查發現右側卵巢一均質低迴音之 5 公分囊腫；下列何者為最可能之診斷？",
+   "q": "43 歲女性，G2P2，主訴平時月經來有經痛情形、經血量正常，近日未有不正常分泌物，CA125 為 67 U/mL，超音波檢查發現右側卵巢一均質低迴音之 5 公分囊腫；下列何者為最可能之診斷？",
    "o": [
     "輸卵管卵巢膿瘍（tubo-ovarian abscess）",
     "卵巢之子宮內膜異位囊腫（endometrioma of ovary）",
@@ -683,7 +683,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med6'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "關於子宮頸內皮贅瘤（cervical intraepithelial neoplasia, CIN）及人類乳突病毒（HPV）的敘述，下列 何者錯誤？",
+   "q": "關於子宮頸內皮贅瘤（cervical intraepithelial neoplasia, CIN）及人類乳突病毒（HPV）的敘述，下列何者錯誤？",
    "o": [
     "CIN 1 在 2 年內消退為正常的機率大約在 30%",
     "子宮頸錐狀切片手術可以治療 CIN 3 或 adenocarcinoma in situ",
@@ -711,7 +711,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med6'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "30 歲婦女，已結婚但未生小孩，抹片異常，內診發現子宮頸 1 cm 腫瘤，切片檢查結果為侵襲性鱗狀細胞癌 （invasive squamous cell carcinoma），基質侵襲深度為 5 mm，骨盆腔電腦斷層及膀胱鏡檢查正常。病人 詢問可否保留生育能力，你的回答是：",
+   "q": "30 歲婦女，已結婚但未生小孩，抹片異常，內診發現子宮頸 1 cm 腫瘤，切片檢查結果為侵襲性鱗狀細胞癌（invasive squamous cell carcinoma），基質侵襲深度為 5 mm，骨盆腔電腦斷層及膀胱鏡檢查正常。病人詢問可否保留生育能力，你的回答是：",
    "o": [
     "不可，不管有無淋巴腺或淋巴血管轉移，須接受子宮根除術（radical hysterectomy ）",
     "不可，不管有無淋巴腺或淋巴血管轉移，須接受放射線治療",
@@ -739,7 +739,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med6'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "感染人類乳突病毒（HPV）會導致子宮頸癌，機轉是因為 HPV 的病毒蛋白會經由和腫瘤抑制基因之相互作用而 影響了細胞的生長和分化，下列何者是引發此致癌機轉的 HPV 病毒蛋白？",
+   "q": "感染人類乳突病毒（HPV）會導致子宮頸癌，機轉是因為 HPV 的病毒蛋白會經由和腫瘤抑制基因之相互作用而影響了細胞的生長和分化，下列何者是引發此致癌機轉的 HPV 病毒蛋白？",
    "o": [
     "E1、E2",
     "E4、E5",
@@ -851,7 +851,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med6'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "根據 2016 年美國國家壓瘡諮詢委員會的分級，當病人的全皮層缺損，在潰爛處可以看見脂肪組織且有肉芽形 成，但肌腱及軟骨沒有暴露應屬於下列何分級？",
+   "q": "根據 2016 年美國國家壓瘡諮詢委員會的分級，當病人的全皮層缺損，在潰爛處可以看見脂肪組織且有肉芽形成，但肌腱及軟骨沒有暴露應屬於下列何分級？",
    "o": [
     "第二級",
     "第三級",
@@ -907,7 +907,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med6'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "義肢配置及訓練（prosthetic fitting and training）成功與否受多項因素影響。有關義肢配置之不良因 子，不包括下列何者？",
+   "q": "義肢配置及訓練（prosthetic fitting and training）成功與否受多項因素影響。有關義肢配置之不良因子，不包括下列何者？",
    "o": [
     "高位截肢（higher levels of limb amputation）",
     "年齡小於 60 歲（＜60 years old）",
@@ -1047,7 +1047,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med6'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "37 歲女性病人經電腦斷層檢查，發現影像中箭號所指處有結腸肝彎處腫瘤阻塞，合併右側卵巢多囊性腫瘤， 下列有關卵巢的診斷何者最恰當？",
+   "q": "37 歲女性病人經電腦斷層檢查，發現影像中箭號所指處有結腸肝彎處腫瘤阻塞，合併右側卵巢多囊性腫瘤，下列有關卵巢的診斷何者最恰當？",
    "o": [
     "cystadenoma",
     "Krukenberg tumor",
@@ -1062,7 +1062,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med6'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "惡性外耳炎（malignant external otitis）會造成顱底骨髓炎（skull base osteomyelitis），下列敘述何 者最適當？",
+   "q": "惡性外耳炎（malignant external otitis）會造成顱底骨髓炎（skull base osteomyelitis），下列敘述何者最適當？",
    "o": [
     "大部分個案使用抗生素治療即可",
     "最常引發的致病菌是肺炎雙球菌",
@@ -1093,7 +1093,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med6'] = {
    "q": "關於眼科急症，下列敘述何者最正確？",
    "o": [
     "最常發生眼窩骨折（orbital blow-out fracture）的位置是在眼窩的上壁（upper wall）部位",
-    "紫外線角膜炎（ultraviolet keratitis）造成的角膜傷害，可使用局部睫狀肌麻痺劑（cycloplegics）及 抗生素治療",
+    "紫外線角膜炎（ultraviolet keratitis）造成的角膜傷害，可使用局部睫狀肌麻痺劑（cycloplegics）及抗生素治療",
     "戴隱形眼鏡後出現眼瞼紅且有黏液膿性分泌物時，使用紅黴素是最適合的眼藥膏",
     "甲醇中毒病人，除造成急性視力減損或喪失外，會引發嚴重眼睛疼痛"
    ],
@@ -1104,7 +1104,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med6'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "33 歲已婚女性未育有兒女，因異常抹片進一步檢查後，診斷為子宮頸鱗狀上皮細胞癌 IA1 期，病人仍有生育 考量，惟考慮影響後續治療，下列臨床建議何者最適當？",
+   "q": "33 歲已婚女性未育有兒女，因異常抹片進一步檢查後，診斷為子宮頸鱗狀上皮細胞癌 IA1 期，病人仍有生育考量，惟考慮影響後續治療，下列臨床建議何者最適當？",
    "o": [
     "建議立即懷孕，生產時同時進行子宮切除，避免癌症擴散",
     "癌症為重大疾病，應立即進行子宮切除",
@@ -1132,7 +1132,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med6'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "臨床發現女病患疑似多次遭受家庭暴力情事，病患坦承其丈夫偶會暴力相向，但擔心事件曝光將影響家庭關 係，請求醫師不要通報相關單位，在此種情況下，下列處置何者最適宜？",
+   "q": "臨床發現女病患疑似多次遭受家庭暴力情事，病患坦承其丈夫偶會暴力相向，但擔心事件曝光將影響家庭關係，請求醫師不要通報相關單位，在此種情況下，下列處置何者最適宜？",
    "o": [
     "考慮到病人隱私，醫師不得通報",
     "考慮到病人安全，醫師應立即通報",

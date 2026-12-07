@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med6'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "氣道的輔助工具包括鼻咽人工氣道（nasopharyngeal airway）與口咽人工氣道（oropharyngeal airway），下列敘述 何者錯誤？",
+   "q": "氣道的輔助工具包括鼻咽人工氣道（nasopharyngeal airway）與口咽人工氣道（oropharyngeal airway），下列敘述何者錯誤？",
    "o": [
     "清醒的病人優先使用口咽人工氣道",
     "誘發嘔吐是口咽人工氣道的潛在性風險",
@@ -35,8 +35,8 @@ window.APP_EXAM_PAPERS['doc-111-2-med6'] = {
    "type": "single",
    "q": "關於心血管監測在麻醉或重症病人的臨床運用，下列敘述何者錯誤？",
    "o": [
-    "在肺動脈導管（pulmonary artery catheter）監測 mixed venous hemoglobin oxygen saturation（SvO2），目的是測量 心輸出量與全身血氧供應量是否足夠。正常的 SvO2 數值約 30%～50%",
-    "經食道超音波（transesophageal echocardiography）對心臟功能、瓣膜功能、心室內血量、導管位置都有良好的 監測效果，也可以使用在非開心手術的病人監測",
+    "在肺動脈導管（pulmonary artery catheter）監測 mixed venous hemoglobin oxygen saturation（SvO2），目的是測量心輸出量與全身血氧供應量是否足夠。正常的 SvO2 數值約 30%～50%",
+    "經食道超音波（transesophageal echocardiography）對心臟功能、瓣膜功能、心室內血量、導管位置都有良好的監測效果，也可以使用在非開心手術的病人監測",
     "若要監測心臟前負荷（cardiac preload），動態測量（如 pulse pressure variation）較靜態測量（如 pulmonary capillary wedge pressure）更能預測血管內容積的反應性（intravascular volume responsiveness）",
     "使用 CVP（central venous pressure）和肺動脈導管監測最常見的後遺症是對數值的誤用與誤判"
    ],
@@ -51,7 +51,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med6'] = {
    "o": [
     "術中尿排出量（urine output）為術中最常用的監測，可以監測腎絲球過濾（glomerular filtration）與腎功能",
     "creatinine 升高與 GFR（glomerular filtration rate）降低成線性正比關係",
-    "麻醉中為確保腎功能，最有效的方式是監測及維持 hemodynamics，確保心臟功能、血管內血量及足夠的組織 灌流",
+    "麻醉中為確保腎功能，最有效的方式是監測及維持 hemodynamics，確保心臟功能、血管內血量及足夠的組織灌流",
     "腎功能受損的 biomarker 介白素（interleukin-18）與腎小管壓力反應並無相關"
    ],
    "a": 2,
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med6'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "臨床上使用鴉片類藥物為手術後止痛，下列何者具鴉片類藥物受體專一性拮抗作用，競爭中樞神經的受體，可 以拮抗過量鴉片類藥物所造成的呼吸抑制？",
+   "q": "臨床上使用鴉片類藥物為手術後止痛，下列何者具鴉片類藥物受體專一性拮抗作用，競爭中樞神經的受體，可以拮抗過量鴉片類藥物所造成的呼吸抑制？",
    "o": [
     "naloxone",
     "flumazenil",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med6'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "病患有下列何種年齡相關黃斑部退化（age-related macular degeneration）時，最適合使用抗血管內皮生長因子製 劑（anti-VEGF agents）治療？",
+   "q": "病患有下列何種年齡相關黃斑部退化（age-related macular degeneration）時，最適合使用抗血管內皮生長因子製劑（anti-VEGF agents）治療？",
    "o": [
     "隱結（drusen）",
     "視網膜色素細胞萎縮（RPE atrophy）",
@@ -217,10 +217,10 @@ window.APP_EXAM_PAPERS['doc-111-2-med6'] = {
    "type": "single",
    "q": "有關弱視的敘述，下列何者正確？",
    "o": [
-    "弱視為兩眼在視覺發育關鍵期（critical period）時，兩眼競爭、抑制（interocular suppression）導致對應之視皮 質發育異常，所以不可能兩眼同時弱視",
+    "弱視為兩眼在視覺發育關鍵期（critical period）時，兩眼競爭、抑制（interocular suppression）導致對應之視皮質發育異常，所以不可能兩眼同時弱視",
     "內斜視會引起弱視，外斜視不會引起弱視",
     "老年人因白內障遮蔽致使矯正視力不佳，也屬於弱視的一種",
-    "弱視在關鍵期（critical period）內及早發現，治療效果較好；因此學齡前的兒童應做視力和立體感的篩檢以 及早發現與治療"
+    "弱視在關鍵期（critical period）內及早發現，治療效果較好；因此學齡前的兒童應做視力和立體感的篩檢以及早發現與治療"
    ],
    "a": 3,
    "exp": "✅ (D) 正確：弱視治療的效果與年齡密切相關，愈早在視覺發育關鍵期內發現愈好，因此學齡前視力與立體感篩檢極為重要。\n❌ (A) 雙眼弱視確實存在——高度屈光異常、雙眼先天性白內障或眼瞼下垂造成的「剝奪性弱視」可同時影響兩眼。\n❌ (B) 外斜視同樣可造成弱視（尤其恆定性外斜視）。\n❌ (C) 老年人白內障造成的視力不良屬「可矯正的屈光介質混濁」，不是弱視；弱視的定義限於視覺發育期形成的皮質性視力低下。\n📚 出處：美國眼科醫學會《弱視臨床指引》；國民健康署學齡前兒童視力篩檢建議。"
@@ -361,7 +361,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med6'] = {
     "放射線治療所需要的時間較長，成本也較手術治療為高",
     "就局部腫瘤的控制，或治癒率、存活率而言，兩種治療方式不相上下",
     "就長期的喉保存（laryngeal preservation）而言，手術的結果較差",
-    "某些腫瘤因生長部位，不易以內視鏡方式切除，可考慮以經口機器人手術（transoral robotic surgery）或放射 線治療"
+    "某些腫瘤因生長部位，不易以內視鏡方式切除，可考慮以經口機器人手術（transoral robotic surgery）或放射線治療"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤：就長期喉部保存而言，早期喉癌以內視鏡雷射切除等手術的結果「不亞於甚至優於」放射治療，且保留了日後復發時仍可放療的機會；說手術結果較差並不正確。\n❌ (A) 正確：放射治療需六至七週療程，整體成本較高。\n❌ (B) 正確：兩者在局部控制率與存活率上相當。\n❌ (D) 正確：位置不利於內視鏡切除者，可考慮經口機器人手術或放射治療。\n📚 出處：美國國家癌症資訊網頭頸癌指引；Cummings《Otolaryngology》第 7 版。"
@@ -440,7 +440,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med6'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "關於以超音波杜卜勒（Doppler）檢查足月胎兒臍動脈的血流速度測量（umbilical artery Doppler velocimetry）之 敘述，下列何者屬正常？",
+   "q": "關於以超音波杜卜勒（Doppler）檢查足月胎兒臍動脈的血流速度測量（umbilical artery Doppler velocimetry）之敘述，下列何者屬正常？",
    "o": [
     "臍動脈的血流速度測量收縮－舒張值比率（systolic-diastolic [S/D] ratio）大於該妊娠週數之 95th percentile",
     "臍動脈的血流速度測量收縮－舒張值比率（systolic-diastolic [S/D] ratio）小於 3",
@@ -482,7 +482,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med6'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "胎兒生理評估（biophysical profile）包含無壓力測試（nonstress test）、胎兒呼吸（fetal breathing）、胎兒張力 （fetal tone）、胎動（fetal movement）、羊水量（amnionic fluid volume）五項指標，下列敘述何者錯誤？",
+   "q": "胎兒生理評估（biophysical profile）包含無壓力測試（nonstress test）、胎兒呼吸（fetal breathing）、胎兒張力（fetal tone）、胎動（fetal movement）、羊水量（amnionic fluid volume）五項指標，下列敘述何者錯誤？",
    "o": [
     "得分 6 分，且羊水量過少者建議生產",
     "得分 6 分，羊水量正常且週數大於 36 週建議生產",
@@ -608,7 +608,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med6'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "一個 7 歲女孩，初經尚未來潮，由媽媽陪同來到門診。主訴肚子脹脹的但不會痛，於別科檢查時發現有卵巢 囊腫而轉診。你安排婦科超音波發現單側卵巢有一直徑約 6x6 公分的卵巢囊腫，囊腫為單一腔室 （unilocular），內部並無回音或固態組織，腹腔內部並無腹水，另一側卵巢為正常。下列何者為最適當的處理 方法？",
+   "q": "一個 7 歲女孩，初經尚未來潮，由媽媽陪同來到門診。主訴肚子脹脹的但不會痛，於別科檢查時發現有卵巢囊腫而轉診。你安排婦科超音波發現單側卵巢有一直徑約 6x6 公分的卵巢囊腫，囊腫為單一腔室（unilocular），內部並無回音或固態組織，腹腔內部並無腹水，另一側卵巢為正常。下列何者為最適當的處理 方法？",
    "o": [
     "密切觀察（observation）",
     "卵巢囊腫抽吸（cyst aspiration）",
@@ -664,7 +664,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med6'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "女性胎兒的雙側穆勒氏管（Müllerian ducts）彼此將交會融合，其間的隔層將吸收消失。這過程若發生失誤， 所可能發生的先天性異常當中，並不包括下列的那一項？",
+   "q": "女性胎兒的雙側穆勒氏管（Müllerian ducts）彼此將交會融合，其間的隔層將吸收消失。這過程若發生失誤，所可能發生的先天性異常當中，並不包括下列的那一項？",
    "o": [
     "無子宮",
     "雙角子宮（bicornuate uterus）",
@@ -776,7 +776,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med6'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "多囊性卵巢症候群（polycystic ovary syndrome）患者會有雄性素過高的症狀，下列何者不是造成雄性素過高的 原因？",
+   "q": "多囊性卵巢症候群（polycystic ovary syndrome）患者會有雄性素過高的症狀，下列何者不是造成雄性素過高的原因？",
    "o": [
     "腎上腺分泌過多的硫酸－脫氫異雄固酮（dehydroepiandrosterone sulfate, DHEAS）",
     "卵巢分泌過多的睪固酮（testosterone）",
@@ -790,7 +790,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med6'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "試管嬰兒療程中，取卵的時機點必須搭配黃體化激素潮放（LH surge）的時間以利卵細胞成熟，正常女性生理 週期在 LH surge 開始之後多久會排卵（ovulation）？",
+   "q": "試管嬰兒療程中，取卵的時機點必須搭配黃體化激素潮放（LH surge）的時間以利卵細胞成熟，正常女性生理週期在 LH surge 開始之後多久會排卵（ovulation）？",
    "o": [
     "10～12 小時",
     "22～24 小時",
@@ -808,8 +808,8 @@ window.APP_EXAM_PAPERS['doc-111-2-med6'] = {
    "o": [
     "恥骨後陰道懸吊手術（retropubic colposuspension surgery, Burch procedure）：縫線固定到 Cooper ligament",
     "無張力陰道吊帶手術（tension-free vaginal tape, TVT）：以無張力下，將吊帶放置在膀胱頸處",
-    "經閉孔吊帶手術（transobturator tape, TOT）比無張力陰道吊帶手術（tension-free vaginal tape, TVT），較無腸道 及血管的損傷",
-    "無張力陰道吊帶手術（tension-free vaginal tape, TVT）比經閉孔吊帶手術（transobturator tape, TOT），較常發生 膀胱穿孔"
+    "經閉孔吊帶手術（transobturator tape, TOT）比無張力陰道吊帶手術（tension-free vaginal tape, TVT），較無腸道及血管的損傷",
+    "無張力陰道吊帶手術（tension-free vaginal tape, TVT）比經閉孔吊帶手術（transobturator tape, TOT），較常發生膀胱穿孔"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤：無張力陰道吊帶的放置位置是「尿道中段」，這正是它與傳統膀胱頸懸吊手術的根本差異，也是整合理論的核心；放在膀胱頸會失去其力學原理。\n❌ (A) 正確：伯奇手術把陰道旁組織縫合固定於庫柏氏韌帶。\n❌ (C) 正確：經閉孔路徑不穿越恥骨後間隙，腸道與大血管損傷風險較低。\n❌ (D) 正確：恥骨後路徑穿越膀胱旁，膀胱穿孔的機率較高，故術中須做膀胱鏡檢查。\n📚 出處：美國泌尿科醫學會與婦女泌尿學會《女性壓力性尿失禁手術治療指引》。"
@@ -902,7 +902,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med6'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "膝下截肢型義肢（below knee, B/K prosthesis）在製做髕骨肌腱承重（patella tendon-bearing, PTB）承筒（socket） 的時候，下列那一個部位是可以承受壓力的區域（pressure-tolerant area）？",
+   "q": "膝下截肢型義肢（below knee, B/K prosthesis）在製做髕骨肌腱承重（patella tendon-bearing, PTB）承筒（socket）的時候，下列那一個部位是可以承受壓力的區域（pressure-tolerant area）？",
    "o": [
     "腓骨頭（fibular head）",
     "脛骨嵴（tibial crest）",
@@ -1000,7 +1000,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med6'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "De Quervain's 肌腱腱鞘炎常見以下那兩條肌腱的發炎？ 伸拇短肌（extensor pollicis brevis） 伸拇長肌 （extensor pollicis longus） 外展拇短肌（abductor pollicis brevis） 外展拇長肌（abductor pollicis longus）",
+   "q": "De Quervain's 肌腱腱鞘炎常見以下那兩條肌腱的發炎？ 伸拇短肌（extensor pollicis brevis） 伸拇長肌（extensor pollicis longus） 外展拇短肌（abductor pollicis brevis） 外展拇長肌（abductor pollicis longus）",
    "o": [
     "",
     "",
@@ -1088,7 +1088,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med6'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "25 歲男性病人有頭部外傷，至急診時昏迷指數（Glasgow Coma Scale）7 分，血壓 220/116 mmHg， 瞳孔不等 大，要實施快速順序插管（rapid-sequence intubation），下列藥物何者使用須特別小心？",
+   "q": "25 歲男性病人有頭部外傷，至急診時昏迷指數（Glasgow Coma Scale）7 分，血壓 220/116 mmHg， 瞳孔不等大，要實施快速順序插管（rapid-sequence intubation），下列藥物何者使用須特別小心？",
    "o": [
     "lidocaine",
     "ketamine",
@@ -1102,7 +1102,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med6'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "林太太剛結婚，她先生不知道林太太以前結過婚且已有兩個小孩，林太太要醫師承諾不得將此事告知其丈 夫，且病歷上不能記載，因為她的丈夫若得知此事，可能會和她離婚。醫師如何應對較為適當？",
+   "q": "林太太剛結婚，她先生不知道林太太以前結過婚且已有兩個小孩，林太太要醫師承諾不得將此事告知其丈夫，且病歷上不能記載，因為她的丈夫若得知此事，可能會和她離婚。醫師如何應對較為適當？",
    "o": [
     "承諾林太太會保密，但病歷必須詳實記載",
     "承諾林太太會保密，且病歷也不記載",
@@ -1116,7 +1116,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med6'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "病人的兒子要求醫師不要將癌症切片報告告訴病人，以免讓病人承受不了衝擊，醫師本想依家屬要求含糊告 訴病人，但最後婉拒家屬的要求，這是考量那一項倫理原則所做的決定？",
+   "q": "病人的兒子要求醫師不要將癌症切片報告告訴病人，以免讓病人承受不了衝擊，醫師本想依家屬要求含糊告訴病人，但最後婉拒家屬的要求，這是考量那一項倫理原則所做的決定？",
    "o": [
     "行善原則（beneficence）",
     "尊重自主原則（respect for autonomy）",
@@ -1130,7 +1130,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med6'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "林先生為口腔癌症末期病人，因呼吸困難被家人送到醫院急診室，林先生意識不清，醫護人員認為病人死亡 已經無法避免，不應再施以急救，下列作法的優先次序為何？①查詢病人是否已簽署 DNR 意願書　②徵求家屬同意並簽署同意書　③查詢病人有無醫療委任代理人",
+   "q": "林先生為口腔癌症末期病人，因呼吸困難被家人送到醫院急診室，林先生意識不清，醫護人員認為病人死亡已經無法避免，不應再施以急救，下列作法的優先次序為何？①查詢病人是否已簽署 DNR 意願書　②徵求家屬同意並簽署同意書　③查詢病人有無醫療委任代理人",
    "o": [
     "①→③→②",
     "①→②→③",

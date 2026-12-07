@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "下列何者起自第五頸神經根（C5 root），且在頸部經常穿過中斜角肌（middle scalene muscle）後支配肩胛 提肌（levator scapulae muscle）？",
+   "q": "下列何者起自第五頸神經根（C5 root），且在頸部經常穿過中斜角肌（middle scalene muscle）後支配肩胛提肌（levator scapulae muscle）？",
    "o": [
     "肩胛上神經（suprascapular nerve）",
     "胸長神經（long thoracic nerve）",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "胰臟體部腫瘤壓迫下腸繫膜靜脈（inferior mesentery vein）接近脾靜脈（splenic vein）處，下列何者最有可 能因阻塞而膨大？",
+   "q": "胰臟體部腫瘤壓迫下腸繫膜靜脈（inferior mesentery vein）接近脾靜脈（splenic vein）處，下列何者最有可能因阻塞而膨大？",
    "o": [
     "左胃靜脈（left gastric vein）",
     "左結腸靜脈（left colic vein）",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "有關上肢的橈骨粗隆（radial tuberosity）與尺骨粗隆（ulnar tuberosity），分別是那兩塊肌肉的止端 （insertion site）？",
+   "q": "有關上肢的橈骨粗隆（radial tuberosity）與尺骨粗隆（ulnar tuberosity），分別是那兩塊肌肉的止端（insertion site）？",
    "o": [
     "前者是肱二頭肌（biceps brachii），後者是肱肌（brachialis）",
     "前者是肱二頭肌（biceps brachii），後者是肱三頭肌（triceps brachii）",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "背部，右肩胛骨內側緣與脊椎的棘突（spinous process of vertebra）間外傷出血，最可能直接傷及下列何者 的分支？",
+   "q": "背部，右肩胛骨內側緣與脊椎的棘突（spinous process of vertebra）間外傷出血，最可能直接傷及下列何者的分支？",
    "o": [
     "肩胛上動脈（suprascapular artery）",
     "肩胛下動脈（subscapular artery）",
@@ -470,7 +470,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
    "q": "下列有關耳朵（ear）發育之敘述，何者錯誤？",
    "o": [
     "外耳道（external acoustic meatus）源自第一對咽溝（pharyngeal groove）",
-    "鼓膜主要來自第一對咽膜（pharyngeal membrane）與咽囊（pharyngeal pouch）及間葉組織 （mesenchyme）",
+    "鼓膜主要來自第一對咽膜（pharyngeal membrane）與咽囊（pharyngeal pouch）及間葉組織（mesenchyme）",
     "鼓室（tympanic cavity）源自第一對咽囊（pharyngeal pouch）",
     "第一對咽囊（pharyngeal pouch）向下與第二對咽囊連通形成耳咽管（auditory tube）並開口於鼻咽"
    ],
@@ -611,8 +611,8 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
    "o": [
     "囊腫性纖維化（cystic fibrosis）是一種好發於小孩與年輕人的遺傳性、慢性阻塞呼吸疾病",
     "肺泡巨噬細胞（alveolar macrophage）可吞噬並分解結核桿菌（Mycobacterium tuberculosis）",
-    "終末支氣管（terminal bronchiole）之後的空氣間隙呈永久性擴張（permanent enlargement）會導致肺氣腫 （emphysema）",
-    "慢性支氣管炎（chronic bronchitis）或支氣管擴張（bronchiectasis）時，部分呼吸上皮會轉化為複層扁平上 皮（stratified squamous epithelium）"
+    "終末支氣管（terminal bronchiole）之後的空氣間隙呈永久性擴張（permanent enlargement）會導致肺氣腫（emphysema）",
+    "慢性支氣管炎（chronic bronchitis）或支氣管擴張（bronchiectasis）時，部分呼吸上皮會轉化為複層扁平上皮（stratified squamous epithelium）"
    ],
    "a": 1,
    "exp": "✅ (B) 錯的是這一項：結核桿菌的細胞壁含分枝菌酸並能抑制吞噬體與溶酶體的融合，因此肺泡巨噬細胞「吞得進去卻殺不死」它——這正是結核菌能在細胞內長期存活並形成肉芽腫的原因。\n❌ (A) 囊腫性纖維化是 CFTR 基因缺陷造成的遺傳性疾病，好發於白種兒童與年輕人。\n❌ (C) 肺氣腫的定義正是終末支氣管遠端氣腔的永久性擴大合併肺泡壁破壞。\n❌ (D) 長期刺激下呼吸道的偽複層纖毛柱狀上皮會化生為複層扁平上皮。\n📚 出處：Junqueira's Basic Histology, 16th ed., Ch. The Respiratory System；Robbins and Cotran, 10th ed.。"
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "骨骼肌細胞的肌漿網（sarcoplasmic reticulum）膜上的何種受器（receptor）活化時，可將肌漿網內的鈣離子 釋放至細胞質中，啟動肌肉收縮？",
+   "q": "骨骼肌細胞的肌漿網（sarcoplasmic reticulum）膜上的何種受器（receptor）活化時，可將肌漿網內的鈣離子釋放至細胞質中，啟動肌肉收縮？",
    "o": [
     "nicotinic receptor",
     "muscarinic receptor",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "兩血管兩端壓力差、血液黏稠度、管線長度等條件均一致的狀況下，單位時間內流經管徑為4公分血管的血流 量為2公分血管之血流量的幾倍？",
+   "q": "兩血管兩端壓力差、血液黏稠度、管線長度等條件均一致的狀況下，單位時間內流經管徑為4公分血管的血流量為2公分血管之血流量的幾倍？",
    "o": [
     "2倍",
     "4倍",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列各種氣體在肺泡（alveolus）與肺泡微血管（alveolar capillary）內血液之間進行氣體交換（gas exchange）時，何者屬於擴散限制性（diffusion-limited）過程？①一氧化二氮（N₂O）在正常人體內 ②二 氧化碳（CO₂）在正常人體內 ③一氧化碳（CO）在正常人體內 ④氧氣（O₂）在正常人體內 ⑤氧氣 （O₂）在肺水腫患者（pulmonary edema）體內",
+   "q": "下列各種氣體在肺泡（alveolus）與肺泡微血管（alveolar capillary）內血液之間進行氣體交換（gas exchange）時，何者屬於擴散限制性（diffusion-limited）過程？①一氧化二氮（N₂O）在正常人體內 ②二氧化碳（CO₂）在正常人體內 ③一氧化碳（CO）在正常人體內 ④氧氣（O₂）在正常人體內 ⑤氧氣 （O₂）在肺水腫患者（pulmonary edema）體內",
    "o": [
     "僅①②⑤",
     "僅①②④",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "貧血（anemia）患者，其血紅素（hemoglobin）濃度僅達正常值之50%，此外並無其它心肺功能異常。此人 進行正常換氣（ventilation）時，與健康的人相比較，下列那些參數顯著偏低？①體動脈血中氧分壓（PO₂） ②體動脈血中氧合血紅素飽和百分比 ③肺泡內氧分壓 ④供給周邊組織的氧氣量",
+   "q": "貧血（anemia）患者，其血紅素（hemoglobin）濃度僅達正常值之50%，此外並無其它心肺功能異常。此人進行正常換氣（ventilation）時，與健康的人相比較，下列那些參數顯著偏低？①體動脈血中氧分壓（PO₂） ②體動脈血中氧合血紅素飽和百分比 ③肺泡內氧分壓 ④供給周邊組織的氧氣量",
    "o": [
     "僅②③④",
     "僅①②④",
@@ -918,7 +918,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
    "q": "下列有關尿液濃縮的敘述，何者錯誤？",
    "o": [
     "尿素在腎臟髓質組織間液的濃度會影響腎臟髓質垂直性滲透壓梯度",
-    "抗利尿激素（antidiuretic hormone）可以促進集尿管的尿素轉運蛋白（urea transpoter; UT）再吸收管內液 中的尿素",
+    "抗利尿激素（antidiuretic hormone）可以促進集尿管的尿素轉運蛋白（urea transpoter; UT）再吸收管內液中的尿素",
     "尿素可經由尿素轉運蛋白（urea transpoter; UT）UT-A1與UT-A3促進尿液濃縮",
     "低蛋白飲食會增加腎臟尿液濃縮的能力"
    ],
@@ -934,7 +934,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
     "正常狀況下，腎絲球濾過液中的葡萄糖的再吸收發生於近端小管與遠端小管",
     "屬於一種次級主動運輸（secondary active transport）",
     "當血糖超過300 mg/dL以上時，有可能在尿液中測到葡萄糖",
-    "一旦腎絲球的葡萄糖濾過率超過腎小管對於葡萄糖的最大運輸（transport maximum of glucose），即可能 在尿液中測得葡萄糖"
+    "一旦腎絲球的葡萄糖濾過率超過腎小管對於葡萄糖的最大運輸（transport maximum of glucose），即可能在尿液中測得葡萄糖"
    ],
    "a": 0,
    "exp": "✅ (A) 錯的是這一項：濾過液中的葡萄糖「幾乎百分之百在近端腎小管」就被再吸收完畢（靠 SGLT2 與 SGLT1），遠端小管沒有葡萄糖轉運的角色。\n❌ (B) 它靠鈉的濃度梯度帶動，屬次級主動運輸。\n❌ (C) 血糖超過腎閾值（約 180–200 mg/dL）就開始出現糖尿；300 mg/dL 時當然驗得到。\n❌ (D) 一旦超過運輸最大量，多出來的葡萄糖就會留在尿中排出。\n📚 出處：Guyton and Hall Textbook of Medical Physiology, 14th ed., Ch. Tubular Reabsorption and Secretion。"
@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "在A、B兩種未知的細菌雙股DNA中，我們測得其胸腺嘧啶（thymidine）的成分分別占了16%與31%，下列敘 述何者錯誤？",
+   "q": "在A、B兩種未知的細菌雙股DNA中，我們測得其胸腺嘧啶（thymidine）的成分分別占了16%與31%，下列敘述何者錯誤？",
    "o": [
     "A細菌的腺嘌呤（adenosine）約占其DNA組成的16%",
     "A細菌的胞嘧啶（cytosine）約占其DNA組成的34%",
@@ -1167,7 +1167,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
    "n": 83,
    "pt": 1,
    "type": "single",
-   "q": "大腸桿菌的乳糖操縱子（lac operon）上含有β-半乳糖苷酶（β-galactosidase），透性酶（permease），乙 醯基轉移酶（transacetylase）基因。此外在該操縱子的上游有一調控基因I（I gene）。請配對下列各基因 （a～c）之功能？",
+   "q": "大腸桿菌的乳糖操縱子（lac operon）上含有β-半乳糖苷酶（β-galactosidase），透性酶（permease），乙醯基轉移酶（transacetylase）基因。此外在該操縱子的上游有一調控基因I（I gene）。請配對下列各基因（a～c）之功能？",
    "o": [
     "a-I, b-III, c-II",
     "a-II, b-III, c-I",
@@ -1210,7 +1210,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
    "n": 86,
    "pt": 1,
    "type": "single",
-   "q": "在細胞中，管家基因 （housekeeping genes）的種類繁多，但個別基因的表現量不同。下列何者是調控管家 基因表現的最主要機制？",
+   "q": "在細胞中，管家基因 （housekeeping genes）的種類繁多，但個別基因的表現量不同。下列何者是調控管家基因表現的最主要機制？",
    "o": [
     "各基因產物合成率一致，但其降解速率各異",
     "各基因所轉錄的mRNA量一致，但其轉譯的速率各異",
@@ -1238,7 +1238,7 @@ window.APP_EXAM_PAPERS['doc-106-1-med1'] = {
    "n": 88,
    "pt": 1,
    "type": "single",
-   "q": "病人無法進食時，因為肝臟可以進行gluconeogenesis，一般仍不至於發生低血糖，下列何種物質無法被轉化 為glucose？",
+   "q": "病人無法進食時，因為肝臟可以進行gluconeogenesis，一般仍不至於發生低血糖，下列何種物質無法被轉化為glucose？",
    "o": [
     "lactate",
     "alanine",

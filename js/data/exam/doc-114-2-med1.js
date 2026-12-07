@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "在牽張反射（muscle stretch reflex）中，負責將高基氏肌腱受器（Golgi tendon organ）的訊號往脊髓傳 送的神經纖維屬於下列何種類型？",
+   "q": "在牽張反射（muscle stretch reflex）中，負責將高基氏肌腱受器（Golgi tendon organ）的訊號往脊髓傳送的神經纖維屬於下列何種類型？",
    "o": [
     "group Ia",
     "group Ib",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "當舌神經（lingual nerve）於顳下窩（infratemporal fossa）內受損時，下列那種舌乳突（papillae）的 一般感覺訊息傳遞最不可能受影響？",
+   "q": "當舌神經（lingual nerve）於顳下窩（infratemporal fossa）內受損時，下列那種舌乳突（papillae）的一般感覺訊息傳遞最不可能受影響？",
    "o": [
     "輪廓狀乳突（vallate papillae）",
     "葉狀乳突（foliate papillae）",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "支配胃大彎處（greater curvature of the stomach）的左胃網膜動脈（left gastroepiploic artery）， 源自下列那條動脈？",
+   "q": "支配胃大彎處（greater curvature of the stomach）的左胃網膜動脈（left gastroepiploic artery），源自下列那條動脈？",
    "o": [
     "總肝動脈（common hepatic artery）",
     "左胃動脈（left gastric artery）",
@@ -570,7 +570,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "o": [
     "扁平骨（flat bone）的生成主要是靠軟骨內骨化作用（endochondral ossification）",
     "膜內骨化（intramembranous ossification）時，骨針（spicule）加大並形成骨小樑連結（trabecular network），使骨增厚，稱做間質性生長（interstitial growth）",
-    "長骨（long bone）進行軟骨內骨化（endochondral ossification）時，會出現初級及次級的骨化中心 （primary and secondary ossification centers）",
+    "長骨（long bone）進行軟骨內骨化（endochondral ossification）時，會出現初級及次級的骨化中心（primary and secondary ossification centers）",
     "軟骨內骨化（endochondral ossification）時，蝕骨細胞（osteoclast）會在肥大區（zone of hypertrophy）中分解骨質"
    ],
    "a": 2,
@@ -639,8 +639,8 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "q": "關於甲狀腺濾泡（thyroid follicle）構造和功能的敘述，下列何者正確？",
    "o": [
     "甲狀腺是由許多大小相似（直徑約 2 mm）之甲狀腺濾泡所組成",
-    "甲狀腺濾泡細胞（follicular cell）環繞甲狀腺膠體（colloid）所構成的甲狀腺濾泡，是甲狀腺的基本構 造單位",
-    "甲狀腺球蛋白（thyroglobulin）在濾泡細胞內，經甲狀腺氧化酶（thyroid oxidase）進行碘化作用，再送 至膠體（colloid）內",
+    "甲狀腺濾泡細胞（follicular cell）環繞甲狀腺膠體（colloid）所構成的甲狀腺濾泡，是甲狀腺的基本構造單位",
+    "甲狀腺球蛋白（thyroglobulin）在濾泡細胞內，經甲狀腺氧化酶（thyroid oxidase）進行碘化作用，再送至膠體（colloid）內",
     "濾泡細胞（follicular cell）的主要功能是分泌降鈣素（calcitonin）"
    ],
    "a": 1,
@@ -678,12 +678,12 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "有關骨骼肌纖維（skeletal muscle fiber）的終板電位（endplate potential, EPP），下列描述何者最為 適當？",
+   "q": "有關骨骼肌纖維（skeletal muscle fiber）的終板電位（endplate potential, EPP），下列描述何者最為適當？",
    "o": [
-    "從運動神經纖維末梢釋放的乙醯膽鹼（acetylcholine）會與肌漿膜（sarcolemma）上的蕈毒型受器 （muscarinic receptor）結合，因而產生 EPP",
+    "從運動神經纖維末梢釋放的乙醯膽鹼（acetylcholine）會與肌漿膜（sarcolemma）上的蕈毒型受器（muscarinic receptor）結合，因而產生 EPP",
     "EPP 是因為大量鉀離子（K⁺）流入肌纖維內所造成的一種動作電位（action potential）",
     "EPP 會沿著橫小管（transverse tubule）傳遞到骨骼肌纖維內部，促使肌漿網（sarcoplasmic reticulum）釋放鈣離子",
-    "肉毒桿菌毒素（botulinum toxin）中毒會使運動神經纖維末梢不易釋放乙醯膽鹼，使得 EPP 變小，最終導 致肌肉無法收縮"
+    "肉毒桿菌毒素（botulinum toxin）中毒會使運動神經纖維末梢不易釋放乙醯膽鹼，使得 EPP 變小，最終導致肌肉無法收縮"
    ],
    "a": 3,
    "exp": "✅ (D) 肉毒桿菌毒素使神經末梢不易釋放乙醯膽鹼，終板電位變小而導致肌肉無法收縮：肉毒毒素分解 SNARE 蛋白而阻斷突觸小泡的胞吐，造成弛緩性麻痺——這正是其醫美除皺與治療肌張力不全的作用原理。\n❌ (A) 乙醯膽鹼與肌漿膜上的蕈毒鹼型受器結合產生終板電位：神經肌肉接合處的受體是「尼古丁型」受體。\n❌ (B) 終板電位因大量鉀離子流入所造成的動作電位：終板電位是鈉離子內流為主的「局部去極化電位」（非全有全無），達閾值後才在鄰近肌膜引發動作電位。\n❌ (C) 終板電位沿橫小管傳遞至肌纖維內部：沿 T 小管傳遞的是「動作電位」，終板電位僅侷限於終板區。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》第 14 版，神經肌肉傳遞章；Katzung《Basic & Clinical Pharmacology》第 15 版。"
@@ -734,7 +734,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "神經傳導物質（neurotransmitter）與其相對應的代謝型受體（metabotropic receptor）之配對，何者正 確？",
+   "q": "神經傳導物質（neurotransmitter）與其相對應的代謝型受體（metabotropic receptor）之配對，何者正確？",
    "o": [
     "norepinephrine→α1 receptor",
     "histamine→5-HT1 receptor",
@@ -874,7 +874,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "一位成年女子，其體動脈血中氧氣濃度 200 mL/L，全身氧氣消耗速率（oxygen consumption rate）為 250 mL/min。已知她的心輸出量（cardiac output）為 5 L/min，血紅素濃度 16 g/dL，而且體動脈血中結合在血 紅素上的氧氣量（O2 bound to hemoglobin）占全部血中氧氣的 98％。則她的體靜脈血中氧氣濃度最接近下 列何者？",
+   "q": "一位成年女子，其體動脈血中氧氣濃度 200 mL/L，全身氧氣消耗速率（oxygen consumption rate）為 250 mL/min。已知她的心輸出量（cardiac output）為 5 L/min，血紅素濃度 16 g/dL，而且體動脈血中結合在血紅素上的氧氣量（O2 bound to hemoglobin）占全部血中氧氣的 98％。則她的體靜脈血中氧氣濃度最接近下列何者？",
    "o": [
     "150 mL/L",
     "146 mL/L",
@@ -888,7 +888,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列各種混合氣體，總壓力均為 760 mmHg，除了以下所述成分以外，其餘皆為氮氣。當人體吸入何種混合氣 體時，每分鐘總通氣量（minute ventilation）最大？",
+   "q": "下列各種混合氣體，總壓力均為 760 mmHg，除了以下所述成分以外，其餘皆為氮氣。當人體吸入何種混合氣體時，每分鐘總通氣量（minute ventilation）最大？",
    "o": [
     "21％氧氣＋0.05％二氧化碳",
     "5％氧氣＋0.05％二氧化碳",
@@ -933,7 +933,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "q": "有關正常生理情況下之腎臟滲透壓調節（renal osmolar regulation），下列敘述何者最為適當？",
    "o": [
     "血漿滲透壓值小於 280 mOsm/L 後會刺激抗利尿荷爾蒙（antidiuretic hormone, ADH）分泌",
-    "刺激口渴感覺的血漿滲透壓閾值（threshold），要比刺激抗利尿荷爾蒙（antidiuretic hormone, ADH）分 泌之閾值為低",
+    "刺激口渴感覺的血漿滲透壓閾值（threshold），要比刺激抗利尿荷爾蒙（antidiuretic hormone, ADH）分泌之閾值為低",
     "抗利尿荷爾蒙（antidiuretic hormone, ADH）使近端腎小管對水分子容易重吸收",
     "尿液濃縮與稀釋時之滲透壓範圍，可高至 1200 mOsm/L，或低至 50 mOsm/L"
    ],
@@ -946,10 +946,10 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "type": "single",
    "q": "下列關於腎小管水分再吸收之敘述，何者錯誤？",
    "o": [
-    "亨氏管下降枝（descending limb of loop of Henle）主要因具有第一型水通道（aquaporin-1）而對水分 有高度通透性",
+    "亨氏管下降枝（descending limb of loop of Henle）主要因具有第一型水通道（aquaporin-1）而對水分有高度通透性",
     "亨氏管上升段粗枝（thick ascending limb of loop of Henle）主要因具有鈉－氯協同運輸蛋白（Na⁺-Cl⁻ cotransporter）故能再吸收水分",
     "亨氏管上升段粗枝的基底外側膜（basolateral membrane）主要因具有鈉－鉀腺苷三磷酸酶（Na⁺-K⁺ ATPase），故能帶動鈉離子及水分再吸收",
-    "腎小管內液在離開亨氏管上升段粗枝（thick ascending limb of loop of Henle）進入遠端小管時呈現低 張（hypotonic）狀況"
+    "腎小管內液在離開亨氏管上升段粗枝（thick ascending limb of loop of Henle）進入遠端小管時呈現低張（hypotonic）狀況"
    ],
    "a": 1,
    "exp": "✅ (B) 亨氏管上升粗枝因具鈉氯共同運輸蛋白而能再吸收水分（此敘述錯誤）：兩處都錯——粗上升枝的運輸蛋白是「Na⁺-K⁺-2Cl⁻」共同運輸體（環利尿劑的標的），且此段對水「不通透」，正因為只吸收溶質而不吸收水，才被稱為稀釋節段。\n❌ (A) 下降枝因具第一型水通道而對水高度通透：正確。\n❌ (C) 粗上升枝的基底外側膜靠鈉鉀 ATP 酶帶動鈉離子再吸收：正確，是所有腎小管運輸的能量來源。\n❌ (D) 液體離開粗上升枝進入遠端小管時呈低張：正確，正是因為只移除溶質而不帶走水。\n📚 出處：Boron & Boulpaep《Medical Physiology》第 3 版，腎小管運輸章；Guyton & Hall《Textbook of Medical Physiology》第 14 版。"
@@ -1000,7 +1000,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列何種分子功能缺失，最可能導致胰臟（pancreas）beta 細胞無法感應血糖增加，以致胰島素 （insulin）分泌低落？",
+   "q": "下列何種分子功能缺失，最可能導致胰臟（pancreas）beta 細胞無法感應血糖增加，以致胰島素（insulin）分泌低落？",
    "o": [
     "葡萄糖運輸蛋白（glucose transporter-2, GLUT-2）",
     "葡萄糖－鈣離子反向運輸蛋白（glucose-calcium antiporter）",
@@ -1070,7 +1070,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "當血紅蛋白（hemoglobin）與 2,3-bisphosphoglycerate（2,3-BPG）結合時，會更易於形成下列何種四級結 構？",
+   "q": "當血紅蛋白（hemoglobin）與 2,3-bisphosphoglycerate（2,3-BPG）結合時，會更易於形成下列何種四級結構？",
    "o": [
     "R 狀態（R state）",
     "T 狀態（T state）",
@@ -1112,7 +1112,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "化療藥物 5-fluorouracil 經酵素作用轉化成 5-fluoro-2'-deoxyuridine 5'-monophosphate（FdUMP），會 與下列何種酵素結合抑制 DNA 合成？",
+   "q": "化療藥物 5-fluorouracil 經酵素作用轉化成 5-fluoro-2'-deoxyuridine 5'-monophosphate（FdUMP），會與下列何種酵素結合抑制 DNA 合成？",
    "o": [
     "黃嘌呤氧化酶（xanthine oxidase）",
     "胺基甲醯磷酸合成酶Ⅱ（carbamoyl phosphate synthase Ⅱ）",
@@ -1126,7 +1126,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "在抗體輕鏈（light chain）的生成過程中，V 區與 J 區的重組以及 J 區與 C 區的重組分別是在那個層面上進 行？",
+   "q": "在抗體輕鏈（light chain）的生成過程中，V 區與 J 區的重組以及 J 區與 C 區的重組分別是在那個層面上進行？",
    "o": [
     "DNA；DNA",
     "DNA；RNA",
@@ -1154,7 +1154,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "n": 82,
    "pt": 1,
    "type": "single",
-   "q": "在錯誤配對修復（mismatch repair）過程中，大腸桿菌是利用何種機制來標記模板股 DNA，以作為 DNA 修復 辨識？",
+   "q": "在錯誤配對修復（mismatch repair）過程中，大腸桿菌是利用何種機制來標記模板股 DNA，以作為 DNA 修復辨識？",
    "o": [
     "將胸腺嘧啶（thymine）上的甲基移除",
     "在尿嘧啶（uracil）上進行甲基化，轉變成胸腺嘧啶（thymine）",
@@ -1168,7 +1168,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "n": 83,
    "pt": 1,
    "type": "single",
-   "q": "假設在某種胺醯-tRNA 合成酶（aminoacyl-tRNA synthetase）基因發生突變時，雖不影響其催化活性，但對 其識別 tRNA 分子的專一性降低。這種突變最可能導致下列何種後果？",
+   "q": "假設在某種胺醯-tRNA 合成酶（aminoacyl-tRNA synthetase）基因發生突變時，雖不影響其催化活性，但對其識別 tRNA 分子的專一性降低。這種突變最可能導致下列何種後果？",
    "o": [
     "蛋白質合成效率增加，因為 tRNA 分子可以攜帶多種胺基酸",
     "蛋白質合成解碼過程中錯誤增加，導致功能異常的蛋白質產生",
@@ -1196,7 +1196,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "n": 85,
    "pt": 1,
    "type": "single",
-   "q": "原核生物中，調控基因表現的操縱組（operon）其中操作子（operator）序列主要是由下列何種分子進行結 合？",
+   "q": "原核生物中，調控基因表現的操縱組（operon）其中操作子（operator）序列主要是由下列何種分子進行結合？",
    "o": [
     "suppressor tRNA",
     "miRNA",
@@ -1213,9 +1213,9 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "q": "關於細菌色胺酸操縱組（trp operon）調控方式的敘述，下列何者最適當？",
    "o": [
     "前導胜肽是一種催化轉錄衰減（transcription attenuation）的酵素",
-    "當色胺酸（tryptophan）水平較低時，trp operon 之轉錄作用在其結構基因被轉錄之前便衰減 （attenuation）",
-    "前導胜肽在催化轉錄衰減（transcription attenuation）作用中，會直接和核糖核酸聚合酶結合並限制其 移動",
-    "編碼前導胜肽的序列中包含的色胺酸密碼子會使得 trp operon 的轉錄活性受到細胞中色胺酸 （tryptophan）的含量所調控"
+    "當色胺酸（tryptophan）水平較低時，trp operon 之轉錄作用在其結構基因被轉錄之前便衰減（attenuation）",
+    "前導胜肽在催化轉錄衰減（transcription attenuation）作用中，會直接和核糖核酸聚合酶結合並限制其移動",
+    "編碼前導胜肽的序列中包含的色胺酸密碼子會使得 trp operon 的轉錄活性受到細胞中色胺酸（tryptophan）的含量所調控"
    ],
    "a": 3,
    "exp": "✅ (D) 前導胜肽序列中的色胺酸密碼子使 trp 操縱組的轉錄受細胞內色胺酸含量調控：這正是轉錄衰減的機制——色胺酸充足時核糖體順利通過兩個連續的色胺酸密碼子，使 mRNA 形成終止子髮夾而提前終止；色胺酸不足時核糖體停滯，改形成抗終止結構，轉錄得以繼續。\n❌ (A) 前導胜肽是催化轉錄衰減的酵素：前導胜肽並非酵素，它只是被轉譯的短序列，關鍵在核糖體的停留位置。\n❌ (B) 色胺酸低時在結構基因轉錄前便衰減：方向相反，色胺酸「高」時才衰減。\n❌ (C) 前導胜肽直接結合 RNA 聚合酶限制其移動：調控是透過 mRNA 二級結構（終止子／抗終止子髮夾）達成，前導胜肽不與聚合酶結合。\n📚 出處：Lehninger《Principles of Biochemistry》第 8 版，基因表現調控章；Alberts《Molecular Biology of the Cell》第 7 版。"
@@ -1296,10 +1296,10 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "type": "single",
    "q": "在人體尿素代謝循環（urea cycle）過程中，下列何者論述最適切？",
    "o": [
-    "麩胺酸（glutamate）釋放出氨離子（NH4⁺）的代謝作用發生在肝臟粒線體（mitochondria）中，尿素 （urea）的產生是在肝臟細胞質（cytosol）中進行",
-    "麩胺酸（glutamate）釋放出氨離子（NH4⁺）的代謝作用發生在肝臟過氧化體（peroxisome）中，尿素 （urea）的產生是在肝臟的粒線體（mitochondria）中進行",
-    "麩胺酸（glutamate）釋放出氨離子（NH4⁺）和尿素（urea）產生的一連串代謝作用均在肝臟的粒線體 （mitochondria）中進行。製造出的尿素（urea），主要經由囊泡（vesicle）運送機制至細胞外",
-    "麩胺酸（glutamate）釋放出氨離子（NH4⁺）和尿素（urea）產生的分解作用，一連串的代謝作用均在肝臟的 過氧化體（peroxisome）中進行。製造出的尿素（urea），須經由內質網（endoplasmic reticulum）和囊 泡（vesicle）共同運送機制至細胞外"
+    "麩胺酸（glutamate）釋放出氨離子（NH4⁺）的代謝作用發生在肝臟粒線體（mitochondria）中，尿素（urea）的產生是在肝臟細胞質（cytosol）中進行",
+    "麩胺酸（glutamate）釋放出氨離子（NH4⁺）的代謝作用發生在肝臟過氧化體（peroxisome）中，尿素（urea）的產生是在肝臟的粒線體（mitochondria）中進行",
+    "麩胺酸（glutamate）釋放出氨離子（NH4⁺）和尿素（urea）產生的一連串代謝作用均在肝臟的粒線體（mitochondria）中進行。製造出的尿素（urea），主要經由囊泡（vesicle）運送機制至細胞外",
+    "麩胺酸（glutamate）釋放出氨離子（NH4⁺）和尿素（urea）產生的分解作用，一連串的代謝作用均在肝臟的過氧化體（peroxisome）中進行。製造出的尿素（urea），須經由內質網（endoplasmic reticulum）和囊泡（vesicle）共同運送機制至細胞外"
    ],
    "a": 0,
    "exp": "✅ (A) 麩胺酸脫氨釋出銨離子發生在肝細胞粒線體，尿素生成在細胞質：尿素循環橫跨兩區室——麩胺酸去氫酶與胺基甲醯磷酸合成酶 I、鳥胺酸胺甲醯基轉移酶位於粒線體基質，其後的精胺基琥珀酸合成酶、裂解酶與精胺酸酶（實際產生尿素的一步）則在細胞質。\n❌ (B) 脫氨在過氧化體、尿素生成在粒線體：過氧化體負責極長鏈脂肪酸氧化與過氧化氫代謝，不參與尿素循環。\n❌ (C) 全程都在粒線體、尿素以囊泡輸出：尿素為小分子水溶性物質，以擴散及尿素運輸蛋白進出，不需囊泡。\n❌ (D) 全程在過氧化體、經內質網與囊泡運送：與尿素循環的區室分布完全不符。\n📚 出處：Lehninger《Principles of Biochemistry》第 8 版，胺基酸的氨代謝與尿素循環章。"
@@ -1322,7 +1322,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "n": 94,
    "pt": 1,
    "type": "single",
-   "q": "參與粒線體呼吸鏈（或稱電子傳遞鏈）的蛋白質複合體在傳遞電子的同時，也同時扮演氫離子幫浦 （hydrogen pump）的角色。下列敘述何者正確？",
+   "q": "參與粒線體呼吸鏈（或稱電子傳遞鏈）的蛋白質複合體在傳遞電子的同時，也同時扮演氫離子幫浦（hydrogen pump）的角色。下列敘述何者正確？",
    "o": [
     "complex Ⅰ會將 4 個氫離子移轉到粒線體基質（matrix）",
     "complex Ⅲ會將 4 個氫離子移轉到粒線體基質（matrix）",
@@ -1336,7 +1336,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "n": 95,
    "pt": 1,
    "type": "single",
-   "q": "關於胰島素（insulin）訊息如何活化肝臟細胞的肝醣合成酶（glycogen synthase, GS）的活性，下列描述 何者最合理？",
+   "q": "關於胰島素（insulin）訊息如何活化肝臟細胞的肝醣合成酶（glycogen synthase, GS）的活性，下列描述何者最合理？",
    "o": [
     "造成肝醣合成激酶 3（glycogen synthase kinase 3, GSK3）去磷酸化，提高 GSK3 激酶活性，活化 GS",
     "造成肝醣合成激酶 3（glycogen synthase kinase 3, GSK3）磷酸化，提高 GSK3 激酶活性，活化 GS",
@@ -1378,7 +1378,7 @@ window.APP_EXAM_PAPERS['doc-114-2-med1'] = {
    "n": 98,
    "pt": 1,
    "type": "single",
-   "q": "研究人員需要選殖（cloning）大片段的 DNA 進行相關研究時，下列載體（cloning vector）何者可以承載最 大的 DNA 片段？",
+   "q": "研究人員需要選殖（cloning）大片段的 DNA 進行相關研究時，下列載體（cloning vector）何者可以承載最大的 DNA 片段？",
    "o": [
     "pBR322 質體（pBR322 plasmid）",
     "酵母菌人工染色體（yeast artificial chromosome, YAC）",

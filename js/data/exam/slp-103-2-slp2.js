@@ -148,7 +148,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp2'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "不規律的構音瓦解（irregular articulatory breakdowns）可在下列那些類型之吶吃個案的言語表現中觀 察到？①spastic dysarthria ②flaccid dysarthria ③ataxic dysarthria ④hypokinetic dysarthria ⑤hyperkinetic dysarthria",
+   "q": "不規律的構音瓦解（irregular articulatory breakdowns）可在下列那些類型之吶吃個案的言語表現中觀察到？①spastic dysarthria ②flaccid dysarthria ③ataxic dysarthria ④hypokinetic dysarthria ⑤hyperkinetic dysarthria",
    "o": [
     "①②",
     "③④",
@@ -869,7 +869,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp2'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "治療師：「蔡小姐，妳好！」 個案：「蔡小姐，妳好！」 治療師：「我的名字是譚宇顏，我是這裡的語言治療師。」 個案：「我的名字是譚宇顏，我是語 言治療師。」 治療師：「我今天要幫妳做個語詞理解的測驗。」 個案：「我要幫妳做個語詞理解的測驗。」 （稍後評估過程中） 治療師：「一閃一閃亮晶晶…」 個案：「滿天都是小星星，掛在天上放光明，好像許多小眼睛…」 對話中的蔡小姐最可能是以下那一類型的失語症個案？",
+   "q": "治療師：「蔡小姐，妳好！」 個案：「蔡小姐，妳好！」 治療師：「我的名字是譚宇顏，我是這裡的語言治療師。」 個案：「我的名字是譚宇顏，我是語言治療師。」 治療師：「我今天要幫妳做個語詞理解的測驗。」 個案：「我要幫妳做個語詞理解的測驗。」（稍後評估過程中） 治療師：「一閃一閃亮晶晶…」 個案：「滿天都是小星星，掛在天上放光明，好像許多小眼睛…」對話中的蔡小姐最可能是以下那一類型的失語症個案？",
    "o": [
     "傳導型失語症（conduction aphasia）",
     "渥尼克失語症（Wernicke’s aphasia）",

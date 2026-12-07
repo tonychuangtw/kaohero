@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med1'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "右邊延腦內側因梗塞性中風而損傷，造成內側延腦症候群（medial medullary syndrome），下列何者最可能出 現？",
+   "q": "右邊延腦內側因梗塞性中風而損傷，造成內側延腦症候群（medial medullary syndrome），下列何者最可能出現？",
    "o": [
     "左側舌頭肌肉運動無力",
     "右側上肢出現intentional tremor",
@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med1'] = {
    "type": "single",
    "q": "下列關於白血球（leukocyte）的敘述，何者正確？",
    "o": [
-    "顆粒性白血球（granulocyte）包括淋巴球（lymphocyte）、嗜酸性球（eosinophil）和嗜鹼性球（basophil）； 無顆粒性白血球（agranulocyte）包括嗜中性白血球（neutrophil）和單核球（monocyte）",
+    "顆粒性白血球（granulocyte）包括淋巴球（lymphocyte）、嗜酸性球（eosinophil）和嗜鹼性球（basophil）；無顆粒性白血球（agranulocyte）包括嗜中性白血球（neutrophil）和單核球（monocyte）",
     "含有嗜天青顆粒（azurophilic granule），此顆粒是溶酶體（lysosome）",
     "只有淋巴球（lymphocyte）能離開血管，進入結締組織（connective tissue）",
     "數量最多的是淋巴球（lymphocyte），最大的是嗜中性白血球（neutrophil）"
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是淋巴球（lymphocyte）在淋巴結（lymph node）中正確的循環路徑？①輸入淋巴管（afferent lymphatic vessel） ②輸出淋巴管（efferent lymphatic vessel） ③被膜下竇（subcapsular sinus） ④髓質竇 （medullary sinus） ⑤小樑竇（trabecular sinus）",
+   "q": "下列何者是淋巴球（lymphocyte）在淋巴結（lymph node）中正確的循環路徑？①輸入淋巴管（afferent lymphatic vessel） ②輸出淋巴管（efferent lymphatic vessel） ③被膜下竇（subcapsular sinus） ④髓質竇（medullary sinus） ⑤小樑竇（trabecular sinus）",
    "o": [
     "①⑤③④②",
     "①③⑤④②",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med1'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "比較同一種肌細胞的等長收縮（isometric twitch contraction）和等張收縮（isotonic twitch contraction），下列 敘述何者正確？",
+   "q": "比較同一種肌細胞的等長收縮（isometric twitch contraction）和等張收縮（isotonic twitch contraction），下列敘述何者正確？",
    "o": [
     "等長收縮的延遲時間和完成一次收縮所需的時間皆比等張收縮短",
     "等長收縮的延遲時間和完成一次收縮所需的時間皆比等張收縮長",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med1'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "若因車禍而失血（hemorrhage）約20%血量，在身體啟動代償機制（reflex compensations）後，下列何者最可 能比失血前增高？",
+   "q": "若因車禍而失血（hemorrhage）約20%血量，在身體啟動代償機制（reflex compensations）後，下列何者最可能比失血前增高？",
    "o": [
     "心搏量（stroke volume）",
     "心輸出量（cardiac output）",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "甲、乙、丙為同年齡且體型相近的成年男性，三人的生理無效腔（physiologic dead space）皆為150毫升。而 甲的潮氣容積（tidal volume）為200毫升，呼吸頻率（frequency of respiration）為30次／分；乙的潮氣容積為 500毫升，呼吸頻率為12次／分；丙的潮氣容積為1000毫升，呼吸頻率為6次／分。三人的肺泡通氣量 （alveolar ventilation）大小之比較，下列何者正確？",
+   "q": "甲、乙、丙為同年齡且體型相近的成年男性，三人的生理無效腔（physiologic dead space）皆為150毫升。而甲的潮氣容積（tidal volume）為200毫升，呼吸頻率（frequency of respiration）為30次／分；乙的潮氣容積為 500毫升，呼吸頻率為12次／分；丙的潮氣容積為1000毫升，呼吸頻率為6次／分。三人的肺泡通氣量（alveolar ventilation）大小之比較，下列何者正確？",
    "o": [
     "甲＞乙＞丙",
     "丙＞乙＞甲",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "以低濃度的對胺基馬尿酸（para-aminohippuric acid; PAH）測定腎血流量（renal blood flow），發現PAH的清 除率（clearance）為630 mL/min，受測者血比容（hematocrit）為50%。若設定PAH的萃取比率（extraction ratio）為90%，則腎血流量最接近多少mL/min？",
+   "q": "以低濃度的對胺基馬尿酸（para-aminohippuric acid; PAH）測定腎血流量（renal blood flow），發現PAH的清除率（clearance）為630 mL/min，受測者血比容（hematocrit）為50%。若設定PAH的萃取比率（extraction ratio）為90%，則腎血流量最接近多少mL/min？",
    "o": [
     "1134",
     "1400",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med1'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下列有關腎小管內液流速增加而活化腎小管腎絲球回饋（tubuloglomerular feedback; TGF）的描述，何者正 確？",
+   "q": "下列有關腎小管內液流速增加而活化腎小管腎絲球回饋（tubuloglomerular feedback; TGF）的描述，何者正確？",
    "o": [
     "緻密斑（macula densa）擔任感測腎小管內液水分多寡的角色，無關鈉離子多寡",
     "可以經由釋放腺苷（adenosine）作用到其受器，引起鈣離子釋放並造成入球小動脈的收縮",
@@ -1041,7 +1041,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "我們可以利用波長280 nm的吸光值來決定蛋白質樣品的濃度，此定量分析法的原理主要基於蛋白質中何種胺 基酸的吸光特性？",
+   "q": "我們可以利用波長280 nm的吸光值來決定蛋白質樣品的濃度，此定量分析法的原理主要基於蛋白質中何種胺基酸的吸光特性？",
    "o": [
     "絲胺酸（serine）",
     "羥丁胺酸（threonine）",
@@ -1098,7 +1098,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med1'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "葡萄糖代謝產生之丙酮酸（pyruvate）可經由乳酸去氫酶（lactate dehydrogenase）轉換成乳酸，下列何者是此 反應所需的輔酶？",
+   "q": "葡萄糖代謝產生之丙酮酸（pyruvate）可經由乳酸去氫酶（lactate dehydrogenase）轉換成乳酸，下列何者是此反應所需的輔酶？",
    "o": [
     "FADH₂",
     "tetrahydrofolate",
@@ -1126,7 +1126,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med1'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "AZT（3'-azido-2',3'-dideoxythymidine）是用來治療人類免疫缺乏病毒（HIV）感染的藥物，此藥物的作用機制 主要經由：",
+   "q": "AZT（3'-azido-2',3'-dideoxythymidine）是用來治療人類免疫缺乏病毒（HIV）感染的藥物，此藥物的作用機制主要經由：",
    "o": [
     "抑制反轉錄酶活性",
     "阻止核苷酸的生合成",
@@ -1140,7 +1140,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med1'] = {
    "n": 81,
    "pt": 1,
    "type": "single",
-   "q": "大腸桿菌進行同源性重組（homologous recombination）時，借助下列何種蛋白質活性來解開雙股螺旋並水解 部分DNA？",
+   "q": "大腸桿菌進行同源性重組（homologous recombination）時，借助下列何種蛋白質活性來解開雙股螺旋並水解部分DNA？",
    "o": [
     "DNA ligase",
     "RuvC",
@@ -1154,7 +1154,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med1'] = {
    "n": 82,
    "pt": 1,
    "type": "single",
-   "q": "大腸桿菌DNA複製過程中，DnaB解螺旋酶（DnaB helicase）會結合於A上，朝B方向行進，解開雙股DNA。 前述A與B分別代表下列何者？",
+   "q": "大腸桿菌DNA複製過程中，DnaB解螺旋酶（DnaB helicase）會結合於A上，朝B方向行進，解開雙股DNA。前述A與B分別代表下列何者？",
    "o": [
     "A：前進股（leading strand）；B：5’→ 3’",
     "A：前進股（leading strand）；B：3’→ 5’",
@@ -1196,7 +1196,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med1'] = {
    "n": 85,
    "pt": 1,
    "type": "single",
-   "q": "在原核生物組裝完成的蛋白質轉譯起始複合物（translation initiation complex）中，起始轉運核糖核酸 （initiator tRNA）位於下列那一個位置？",
+   "q": "在原核生物組裝完成的蛋白質轉譯起始複合物（translation initiation complex）中，起始轉運核糖核酸（initiator tRNA）位於下列那一個位置？",
    "o": [
     "A 位 [aminoacyl (A) site]",
     "P 位 [peptidyl (P) site]",
@@ -1224,7 +1224,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med1'] = {
    "n": 87,
    "pt": 1,
    "type": "single",
-   "q": "Pyruvate dehydrogenase（PDH）為催化pyruvate轉化為acetyl-CoA進入克氏循環（Krebs cycle或稱TCA cycle） 的重要酵素。下列何者不是PDH會用到的co-factor？",
+   "q": "Pyruvate dehydrogenase（PDH）為催化pyruvate轉化為acetyl-CoA進入克氏循環（Krebs cycle或稱TCA cycle）的重要酵素。下列何者不是PDH會用到的co-factor？",
    "o": [
     "flavin adenine dinucleotide（FAD）",
     "Lipoamide",
@@ -1238,7 +1238,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med1'] = {
    "n": 88,
    "pt": 1,
    "type": "single",
-   "q": "下列有關克氏循環（Krebs cycle或稱TCA cycle）的步驟中，那一個酵素所催化的步驟在正常生理條件下為不 可逆反應？",
+   "q": "下列有關克氏循環（Krebs cycle或稱TCA cycle）的步驟中，那一個酵素所催化的步驟在正常生理條件下為不可逆反應？",
    "o": [
     "aconitase",
     "fumarase",
@@ -1252,7 +1252,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med1'] = {
    "n": 89,
    "pt": 1,
    "type": "single",
-   "q": "Glycogen phosphorylase（GP）是控制肝醣降解之重要酵素，存在活性較高的R state與活性較低的T state，下 列關於glycogen phosphorylase之敘述，何者錯誤？",
+   "q": "Glycogen phosphorylase（GP）是控制肝醣降解之重要酵素，存在活性較高的R state與活性較低的T state，下列關於glycogen phosphorylase之敘述，何者錯誤？",
    "o": [
     "glycogen phosphorylase會將肝醣降解成glucose-6-phosphate",
     "glucose-6-phosphate會使平衡趨向於活性低的T state",
@@ -1294,7 +1294,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med1'] = {
    "n": 92,
    "pt": 1,
    "type": "single",
-   "q": "Statins是用來治療家族性高膽固醇血症（familial hypercholesterolemia）的常用藥物，這類藥物主要是藉由抑 制那一種酵素活性，進而降低細胞內膽固醇的合成？",
+   "q": "Statins是用來治療家族性高膽固醇血症（familial hypercholesterolemia）的常用藥物，這類藥物主要是藉由抑制那一種酵素活性，進而降低細胞內膽固醇的合成？",
    "o": [
     "β-hydroxy-β-methylglutaryl-CoA（HMG-CoA）synthase",
     "β-hydroxy-β-methylglutaryl-CoA（HMG-CoA）lyase",
@@ -1336,7 +1336,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med1'] = {
    "n": 95,
    "pt": 1,
    "type": "single",
-   "q": "參與電子傳遞鏈（electron transport chain）有四種蛋白質複合體，下列那一組複合體均具有氫離子幫浦 （proton pump）的活性？",
+   "q": "參與電子傳遞鏈（electron transport chain）有四種蛋白質複合體，下列那一組複合體均具有氫離子幫浦（proton pump）的活性？",
    "o": [
     "complexes I, II, III",
     "complexes I, II, IV",

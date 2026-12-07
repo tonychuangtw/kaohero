@@ -274,7 +274,7 @@ window.APP_EXAM_PAPERS['loc-112-1-a017'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "假 設 X 為 一 離散 隨 機變數（ discrete random variable）， 其值為 −2 、1 與 3 的 機 率分 別為P ( X = −2) = 0.4 、 P ( X = 1) = 0.5 與 P ( X = 3) = 0.1 。則期望值 E[2 X 2 + 1] = ?",
+   "q": "假設 X 為一離散隨機變數（ discrete random variable），其值為 −2 、1 與 3 的機率分別為P ( X = −2) = 0.4 、 P ( X = 1) = 0.5 與 P ( X = 3) = 0.1 。則期望值 E[2 X 2 + 1] = ?",
    "o": [
     "5",
     "6",

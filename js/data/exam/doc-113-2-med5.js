@@ -35,8 +35,8 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "type": "single",
    "q": "有關胸部外傷的緊急處置，下列何者正確？",
    "o": [
-    "病人有開放性氣胸（open pneumothorax）時，應趕緊將傷口用凡士林紗布蓋住以避免漏氣，當病人有變化 才考慮放置胸管",
-    "若傷口恰巧在放置胸管的位置（第五肋間與腋中線）時，可將傷口消毒後，經傷口放置胸管以減少對胸腔 壁的傷害",
+    "病人有開放性氣胸（open pneumothorax）時，應趕緊將傷口用凡士林紗布蓋住以避免漏氣，當病人有變化才考慮放置胸管",
+    "若傷口恰巧在放置胸管的位置（第五肋間與腋中線）時，可將傷口消毒後，經傷口放置胸管以減少對胸腔壁的傷害",
     "張力性氣胸（tension pneumothorax）可能不會有頸靜脈怒張",
     "放置胸管時，必須確定管子沿著肋骨下緣滑進，以免傷及血管或神經"
    ],
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "手術後使用全中心靜脈營養（total parenteral nutrition, TPN）注射之病人，中心靜脈導管感染為常見之 併發症，下列敘述何者最不適當？",
+   "q": "手術後使用全中心靜脈營養（total parenteral nutrition, TPN）注射之病人，中心靜脈導管感染為常見之併發症，下列敘述何者最不適當？",
    "o": [
     "置放於股靜脈之導管感染率較高",
     "為避免感染，中心靜脈導管放置後，須每週更換",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "橈動脈前臂皮瓣（radial forearm flap）屬於Nahai-Mathes classification中對筋膜皮瓣 （fasciocutaneous flap）的那一項分類？",
+   "q": "橈動脈前臂皮瓣（radial forearm flap）屬於Nahai-Mathes classification中對筋膜皮瓣（fasciocutaneous flap）的那一項分類？",
    "o": [
     "第A類",
     "第B類",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "60歲郭先生，有抽菸及嚼食檳榔習慣已維持近30年，近3個月來因舌頭右側有一3 cm潰瘍性傷口無法癒合， 到醫院求診，頸部淋巴檢查發現，在同側anterior belly of the digastric muscle, hyoid bone, and midline之間區域有一2 cm × 2 cm疑似淋巴結腫大。此腫塊位於頸部淋巴結之那一區域？",
+   "q": "60歲郭先生，有抽菸及嚼食檳榔習慣已維持近30年，近3個月來因舌頭右側有一3 cm潰瘍性傷口無法癒合，到醫院求診，頸部淋巴檢查發現，在同側anterior belly of the digastric muscle, hyoid bone, and midline之間區域有一2 cm × 2 cm疑似淋巴結腫大。此腫塊位於頸部淋巴結之那一區域？",
    "o": [
     "level IA",
     "level IIA",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "蘇老先生四年前中風後即長期臥床，近日家屬發現其臀部有四公分傷口，經整形外科醫師診斷為壓瘡 （pressure sore），建議手術治療。術中發現傷口壞死範圍深及骨頭，此褥瘡的深度分級與最好的重建方 法各為何？",
+   "q": "蘇老先生四年前中風後即長期臥床，近日家屬發現其臀部有四公分傷口，經整形外科醫師診斷為壓瘡（pressure sore），建議手術治療。術中發現傷口壞死範圍深及骨頭，此褥瘡的深度分級與最好的重建方法各為何？",
    "o": [
     "Stage II；清創後直接縫合是簡單可行的方法",
     "Stage III；清創後植皮覆蓋傷口",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "使用雙側內乳動脈（internal mammary artery）做冠狀動脈繞道手術已被證實可以增加存活率，但某些病 人可能不適合，下列那一個病人最適合使用雙側內乳動脈進行繞道手術？",
+   "q": "使用雙側內乳動脈（internal mammary artery）做冠狀動脈繞道手術已被證實可以增加存活率，但某些病人可能不適合，下列那一個病人最適合使用雙側內乳動脈進行繞道手術？",
    "o": [
     "60歲，高血壓，慢性肺阻塞疾病（COPD）使用吸入型支氣管擴張劑",
     "70歲，糖化血色素（HbA1c）為6.0%，Body Mass Index（BMI）=35，eGFR=60 mL/min/1.73m²",
@@ -327,11 +327,11 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "1個月大女嬰，出生後診斷為完全型之心內膜墊異常（complete form, atrioventricular defect），下列 敘述何者錯誤？",
+   "q": "1個月大女嬰，出生後診斷為完全型之心內膜墊異常（complete form, atrioventricular defect），下列敘述何者錯誤？",
    "o": [
     "此類病患會很快心臟衰竭，需儘早手術，對此女嬰可建議肺動脈窄縮術（pulmonary artery banding）",
-    "此病人之心臟傳導系統（conduction system）及房室結（atrioventricular node）位置與單純性之大動 脈轉位（simple transposition of great arteries）一樣",
-    "此類病患與單純心房及心室中隔缺損（simple atrial defect and ventricular defect）不同，在全矯正 之後，仍有可能會有二尖瓣或三尖瓣之問題",
+    "此病人之心臟傳導系統（conduction system）及房室結（atrioventricular node）位置與單純性之大動脈轉位（simple transposition of great arteries）一樣",
+    "此類病患與單純心房及心室中隔缺損（simple atrial defect and ventricular defect）不同，在全矯正之後，仍有可能會有二尖瓣或三尖瓣之問題",
     "其瓣膜之異常主要是根據Rastelli classification分類，主要分A、B、C三型態"
    ],
    "a": 1,
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "在一般開心手術中，二尖瓣置換及三尖瓣手術中，心肺機體外循環建立過程，那一大血管比較少放置引流管 路（cannula）？",
+   "q": "在一般開心手術中，二尖瓣置換及三尖瓣手術中，心肺機體外循環建立過程，那一大血管比較少放置引流管路（cannula）？",
    "o": [
     "主動脈（aorta）",
     "上腔靜腔（superior vena cava）",
@@ -374,7 +374,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
     "病人除非發生胃扭轉壞死，否則只要藥物控制即可",
     "對於年紀大於60歲，無症狀之病人，以手術治療為主",
     "病人發生吞嚥困難症狀比胃食道逆流症狀多",
-    "手術治療時，因胃賁門結構破壞，除將食道橫膈修補外，不需經食道壓力檢測（manometry），皆需實施胃 抗逆流手術（Ｎissen fundoplication），減少胃食道逆流症狀（GERD）"
+    "手術治療時，因胃賁門結構破壞，除將食道橫膈修補外，不需經食道壓力檢測（manometry），皆需實施胃抗逆流手術（Ｎissen fundoplication），減少胃食道逆流症狀（GERD）"
    ],
    "a": 2,
    "exp": "✅ (C) 病人發生吞嚥困難症狀比胃食道逆流症狀多：正確，食道旁疝氣的胃食道交界仍在正常位置、括約肌功能保留，因此逆流症狀反而不明顯；主要表現是餐後飽脹、吞嚥困難、胸痛與貧血（Cameron 潰瘍）。\n❌ (A) 除非發生胃扭轉壞死否則只要藥物控制：有症狀者即應考慮手術，不必等到嵌頓壞死。\n❌ (B) 大於 60 歲無症狀者以手術為主：無症狀者現行建議以觀察為主，因預防性手術的風險未必低於自然病史。\n❌ (D) 皆需實施胃底摺疊術：是否加做抗逆流手術須依術前測壓與逆流評估個別決定，並非一律施行。\n📚 出處：美國胃腸內視鏡外科醫學會食道裂孔疝氣處置指引。"
@@ -483,10 +483,10 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "type": "single",
    "q": "有關胰臟內分泌腫瘤（pancreatic endocrine tumors, PET）的敘述，下列何者錯誤？",
    "o": [
-    "大部分胰臟內分泌腫瘤潛在性具有不受控制的生長現象與轉移性，屬於惡性腫瘤，但組織學上並無法用來 預測其生物行為（biologic behavior）",
-    "第一型多發性內分泌腺瘤（multiple endocrine neoplasm type 1, MEN-1）之病人，其胰臟內分泌腫瘤不 容易達到根治性切除，但即使有轉移其預後也比胰臟管腺癌佳",
-    "嗜鉻粒蛋白A（chromogranin A, CgA）有助於轉移性胰臟內分泌腫瘤的診斷，若術後影像學檢查無明顯轉 移病灶而CgA值仍高，是進行輔助性化學治療的參考，可以提高存活率",
-    "轉移性胰臟內分泌腫瘤視情況可採多方位的治療，目前局部消融治療以射頻消融（radiofrequency ablation, RFA）之類治療可輔助原發及轉移腫瘤的切除，協助病人接受姑息手術（palliative surgery） 並改善症狀及存活"
+    "大部分胰臟內分泌腫瘤潛在性具有不受控制的生長現象與轉移性，屬於惡性腫瘤，但組織學上並無法用來預測其生物行為（biologic behavior）",
+    "第一型多發性內分泌腺瘤（multiple endocrine neoplasm type 1, MEN-1）之病人，其胰臟內分泌腫瘤不容易達到根治性切除，但即使有轉移其預後也比胰臟管腺癌佳",
+    "嗜鉻粒蛋白A（chromogranin A, CgA）有助於轉移性胰臟內分泌腫瘤的診斷，若術後影像學檢查無明顯轉移病灶而CgA值仍高，是進行輔助性化學治療的參考，可以提高存活率",
+    "轉移性胰臟內分泌腫瘤視情況可採多方位的治療，目前局部消融治療以射頻消融（radiofrequency ablation, RFA）之類治療可輔助原發及轉移腫瘤的切除，協助病人接受姑息手術（palliative surgery）並改善症狀及存活"
    ],
    "a": 2,
    "exp": "✅ (C) 術後影像無轉移但嗜鉻粒蛋白 A 仍高，可作為輔助化療的參考並提高存活率（錯誤）：該標記受質子幫浦抑制劑、腎功能與萎縮性胃炎等眾多因素影響而缺乏特異性；單憑它偏高就給予輔助化學治療，並無證據能提高存活率。\n❌ (A) 多數具潛在惡性但組織學無法預測其生物行為：正確，這也是分級（Ki-67 與有絲分裂數）與分期並重的原因。\n❌ (B) 第一型多發性內分泌腫瘤病人不易根治性切除但預後仍優於胰管腺癌：正確。\n❌ (D) 可採多方位治療、射頻消融可輔助原發與轉移腫瘤處理：正確。\n📚 出處：美國國家癌症資訊網神經內分泌腫瘤指引；歐洲神經內分泌腫瘤學會共識。"
@@ -511,8 +511,8 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "type": "single",
    "q": "有關小腸腫瘤的敘述，下列何者正確？",
    "o": [
-    "小腸原發性惡性腫瘤很少，其中以腺癌最多，最常見於十二指腸，而CEA濃度通常只有在發生肝臟轉移時會 升高",
-    "小腸類癌（carcinoid）表現比闌尾的類癌具侵襲性，約25～50%類癌發生肝臟轉移，產生腹瀉、潮紅、高 血壓、心跳過速之類癌症候群（carcinoid syndrome）",
+    "小腸原發性惡性腫瘤很少，其中以腺癌最多，最常見於十二指腸，而CEA濃度通常只有在發生肝臟轉移時會升高",
+    "小腸類癌（carcinoid）表現比闌尾的類癌具侵襲性，約25～50%類癌發生肝臟轉移，產生腹瀉、潮紅、高血壓、心跳過速之類癌症候群（carcinoid syndrome）",
     "原發性小腸淋巴瘤主要發生於空腸，最常見症狀為完全腸阻塞，少部分病患以腸穿孔表現",
     "小腸的胃腸道基質瘤（GIST）發生率僅次於胃，常見於空腸而很少有淋巴結轉移，節段切除（segmental resection）是主要的手術方式"
    ],
@@ -541,7 +541,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "o": [
     "Billroth I比II手術方式更易發生傾食症侯群（dumping syndrome）",
     "Billroth I比II手術方式更易發生鹼性逆流胃炎（alkaline reflux gastritis）",
-    "輸出環症候群（efferent loop syndrome）比輸入環症候群（afferent loop syndrome）更易造成膽汁嘔 吐物或高胰澱粉酶現象",
+    "輸出環症候群（efferent loop syndrome）比輸入環症候群（afferent loop syndrome）更易造成膽汁嘔吐物或高胰澱粉酶現象",
     "全胃切除需要補充維生素B₁₂"
    ],
    "a": 3,
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "一位35歲男性，健檢時發現右側甲狀腺有一3公分實心（solid）結節，細針穿刺細胞學檢查依Bethesda criteria分類，診斷為suspicious for malignancy，手術接受甲狀腺右葉全切除後，病理報告診斷為 noninvasive follicular thyroid neoplasm with papillary-like nuclear features （NIFTP），下列敘 述何者最適當？",
+   "q": "一位35歲男性，健檢時發現右側甲狀腺有一3公分實心（solid）結節，細針穿刺細胞學檢查依Bethesda criteria分類，診斷為suspicious for malignancy，手術接受甲狀腺右葉全切除後，病理報告診斷為 noninvasive follicular thyroid neoplasm with papillary-like nuclear features （NIFTP），下列敘述何者最適當？",
    "o": [
     "細胞學型態接近Hürthle cell neoplasm",
     "病理學型態為encapsulated follicular variant of papillary thyroid cancer",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "83歲女性病患這兩年來經常在早晨餐前暈倒，進食後症狀可獲緩解。這次暈倒在路旁後被送至急診室檢查結 果：Na⁺ 136 mEq/L，K⁺ 2.9 mEq/L，Ca²⁺ 8.6 mg/dL，blood sugar 34 mg/dL，insulin: 16.4 μIU/mL， C-peptide: 3.29 ng/mL，free T4: 1.19 ng/dL，cortisol: 13.77 μg/dL，ACTH: 19.4 pg/dL，下列敘述 何者最不適當？",
+   "q": "83歲女性病患這兩年來經常在早晨餐前暈倒，進食後症狀可獲緩解。這次暈倒在路旁後被送至急診室檢查結果：Na⁺ 136 mEq/L，K⁺ 2.9 mEq/L，Ca²⁺ 8.6 mg/dL，blood sugar 34 mg/dL，insulin: 16.4 μIU/mL， C-peptide: 3.29 ng/mL，free T4: 1.19 ng/dL，cortisol: 13.77 μg/dL，ACTH: 19.4 pg/dL，下列敘述何者最不適當？",
    "o": [
     "應儘速輸注50 mL 50% glucose",
     "病患甦醒後應安排contrast-enhanced abdominal CT以確定腫瘤位置",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "下列何種乳癌病人不僅應執行前哨淋巴切片（sentinel lymph node biopsy） ，還應做腋下淋巴廓清 （axillary lymph node dissection）？",
+   "q": "下列何種乳癌病人不僅應執行前哨淋巴切片（sentinel lymph node biopsy） ，還應做腋下淋巴廓清（axillary lymph node dissection）？",
    "o": [
     "侵襲性乳癌在全乳切除後發現有1顆前哨淋巴有癌轉移",
     "原位乳癌（ductal carcinoma in situ）在全乳切除後發現前哨淋巴無癌轉移",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "在沒有乳癌相關家族史、無過去病史，也未出現任何症狀的婦女中，衛生福利部國民健康署推動之乳癌攝影 篩檢是從幾歲開始？",
+   "q": "在沒有乳癌相關家族史、無過去病史，也未出現任何症狀的婦女中，衛生福利部國民健康署推動之乳癌攝影篩檢是從幾歲開始？",
    "o": [
     "35歲",
     "40歲",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "一名59歲婦女診斷乳癌並接受乳房部分切除併前哨淋巴結取樣，病理報告顯示為侵襲性乳管癌（invasive ductal carcinoma），腫瘤大小2公分，淋巴結無轉移，免疫染色為雌激素受體陽性（ER：positive）、黃 體素受體陰性（PR：negative）、人類表皮生長因子受體2（HER2/neu）陽性，則建議接受下列那些治療組 合？ ①化學藥物 ②抗荷爾蒙藥物 ③放射線治療 ④標靶藥物",
+   "q": "一名59歲婦女診斷乳癌並接受乳房部分切除併前哨淋巴結取樣，病理報告顯示為侵襲性乳管癌（invasive ductal carcinoma），腫瘤大小2公分，淋巴結無轉移，免疫染色為雌激素受體陽性（ER：positive）、黃體素受體陰性（PR：negative）、人類表皮生長因子受體2（HER2/neu）陽性，則建議接受下列那些治療組合？ ①化學藥物 ②抗荷爾蒙藥物 ③放射線治療 ④標靶藥物",
    "o": [
     "僅①②③",
     "僅②③④",
@@ -664,7 +664,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "橫紋肌肉瘤（rhabdomyosarcoma）為一源自間葉組織（mesenchymal tissues）之原始軟組織瘤，有關橫紋 肌肉瘤，下列敘述何者錯誤？",
+   "q": "橫紋肌肉瘤（rhabdomyosarcoma）為一源自間葉組織（mesenchymal tissues）之原始軟組織瘤，有關橫紋肌肉瘤，下列敘述何者錯誤？",
    "o": [
     "可能發生於任何位置，最常見於頭頸部，其次為四肢和軀幹",
     "確定診斷需在磁振造影或電腦斷層及骨髓穿刺檢查後，藉由切開性或切除性病理切片證實",
@@ -678,7 +678,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "Haller index或稱凹陷指數，常用於漏斗胸（pectus excavatum）的嚴重度評估，是由Dr. Haller等人在 1987年所提出來的方法，圖中A為白色橫向雙箭頭線長度；B、D分別為左右兩側白色縱向雙箭頭線長度；C為 中間黑色縱向雙箭頭線長度；E為中間白色縱向雙箭頭線長度，則Haller index為何？",
+   "q": "Haller index或稱凹陷指數，常用於漏斗胸（pectus excavatum）的嚴重度評估，是由Dr. Haller等人在 1987年所提出來的方法，圖中A為白色橫向雙箭頭線長度；B、D分別為左右兩側白色縱向雙箭頭線長度；C為中間黑色縱向雙箭頭線長度；E為中間白色縱向雙箭頭線長度，則Haller index為何？",
    "o": [
     "A/C",
     "(B+D)/2C",
@@ -750,12 +750,12 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "儘管微創手術（minimally invasive surgery, MIS）有許多優點，相較於傳統外科手術，微創手術仍有一 些具體的挑戰。下列敘述何者錯誤？",
+   "q": "儘管微創手術（minimally invasive surgery, MIS）有許多優點，相較於傳統外科手術，微創手術仍有一些具體的挑戰。下列敘述何者錯誤？",
    "o": [
     "將腹腔鏡器械置於外科醫生的手和目標組織之間會削弱觸覺反饋",
-    "傳統外科手術，醫生可以依靠手部感覺了解組織的質地和彈性，以評估組織的病理特徵；但在腹腔鏡手術 中，外科醫生無法通過器械回饋了解這些特徵",
+    "傳統外科手術，醫生可以依靠手部感覺了解組織的質地和彈性，以評估組織的病理特徵；但在腹腔鏡手術中，外科醫生無法通過器械回饋了解這些特徵",
     "當通過微創手術切口進行手術時，對手術器械的運動範圍的約束相對較多",
-    "進行腹腔鏡微創手術將二氧化碳導入腹腔維持12-15mmHg腹腔壓力，分隔組織結構以保持腹腔內正壓和工作 空間"
+    "進行腹腔鏡微創手術將二氧化碳導入腹腔維持12-15mmHg腹腔壓力，分隔組織結構以保持腹腔內正壓和工作空間"
    ],
    "a": 1,
    "exp": "✅ (B) 腹腔鏡手術中外科醫師「無法」透過器械回饋了解組織質地與彈性（錯誤）：觸覺回饋確實「大幅減弱」，但並非完全喪失——器械仍能傳遞部分阻力與張力，經驗豐富的術者也會以視覺線索（組織變形程度）補足；說成完全無法感知並不正確。\n❌ (A) 器械介於手與組織之間會削弱觸覺回饋：正確。\n❌ (C) 器械運動範圍受切口約束較多：正確，即支點效應造成的自由度受限。\n❌ (D) 灌入二氧化碳維持 12～15 mmHg 的腹腔壓力以創造工作空間：正確。\n📚 出處：Sabiston《Textbook of Surgery》第 21 版，微創手術章；美國胃腸內視鏡外科醫學會相關資料。"
@@ -764,12 +764,12 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "微創手術（minimally invasive surgery）的發展改變外科手術的方式，關於微創腹腔鏡胰尾切除術 （laparoscopic distal pancreatectomy）、腹腔鏡和機器人胰十二指腸切除術（laparoscopic and robotic pancreaticoduodenectomy），下列敘述何者錯誤？",
+   "q": "微創手術（minimally invasive surgery）的發展改變外科手術的方式，關於微創腹腔鏡胰尾切除術（laparoscopic distal pancreatectomy）、腹腔鏡和機器人胰十二指腸切除術（laparoscopic and robotic pancreaticoduodenectomy），下列敘述何者錯誤？",
    "o": [
     "腹腔鏡及傳統開腹胰十二指腸切除手術的比較分析發現：兩者的短期結果及併發症相近",
-    "胰十二指腸切除術是最複雜的腹腔內手術之一，要進行腹腔鏡微創手術之醫師需要肝胰膽手術和腹腔鏡手 術方法的深度培訓",
-    "腹腔鏡分期術（laparoscopic staging surgery）可以發現影像檢查未發現的轉移性或局部晚期胰臟癌， 減少不必要的剖腹手術",
-    "腹腔鏡胰尾切除術（laparoscopic distal pancreatectomy）對胰臟體部尾部癌的長期追蹤療效優於傳統 手術"
+    "胰十二指腸切除術是最複雜的腹腔內手術之一，要進行腹腔鏡微創手術之醫師需要肝胰膽手術和腹腔鏡手術方法的深度培訓",
+    "腹腔鏡分期術（laparoscopic staging surgery）可以發現影像檢查未發現的轉移性或局部晚期胰臟癌，減少不必要的剖腹手術",
+    "腹腔鏡胰尾切除術（laparoscopic distal pancreatectomy）對胰臟體部尾部癌的長期追蹤療效優於傳統手術"
    ],
    "a": 3,
    "exp": "✅ (D) 腹腔鏡胰尾切除對胰體尾癌的長期追蹤療效「優於」傳統手術（錯誤）：現有證據顯示兩者的長期腫瘤學結果「相當」（微創的優勢在於出血較少、恢復較快、住院較短），並沒有證據支持它在存活率上優於開腹手術。\n❌ (A) 腹腔鏡與開腹胰十二指腸切除的短期結果及併發症相近：正確。\n❌ (B) 需肝胰膽與腹腔鏡手術的深度訓練：正確，學習曲線陡峭。\n❌ (C) 腹腔鏡分期手術可發現影像未察覺的轉移、減少不必要剖腹：正確。\n📚 出處：美國國家癌症資訊網胰臟腺癌指引；LEOPARD 與 PADULAP 等隨機試驗。"
@@ -811,7 +811,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
     "上頸椎損傷較下頸椎損傷容易合併脊髓損傷（spinal cord injury）",
     "最常見的原因是車禍，緊急的治療原則：先評估A（airway）、B（breathing）、C（circulation）",
     "中央脊髓症候群（central cord syndrome）好發於年輕人因車禍造成頸椎嚴重過度屈曲 （hyperflexion），且神經功能恢復的預後並不理想",
-    "後柱脊髓症候群（posterior cord syndrome）是最常見的不完全脊髓損傷，通常發生於頸椎的伸張損傷 （extension type injury）"
+    "後柱脊髓症候群（posterior cord syndrome）是最常見的不完全脊髓損傷，通常發生於頸椎的伸張損傷（extension type injury）"
    ],
    "a": 1,
    "exp": "✅ (B) 最常見原因是車禍，緊急治療原則先評估氣道、呼吸與循環：正確，即使懷疑頸椎損傷，也必須在維持頸椎保護（徒手固定或頸圈）的前提下優先處理氣道與呼吸循環。\n❌ (A) 上頸椎損傷較下頸椎容易合併脊髓損傷：恰好相反——上頸椎的椎管相對寬大，脊髓損傷比率反而較低（但一旦發生常立即致命）；下頸椎才是脊髓損傷的好發處。\n❌ (C) 中央脊髓症候群好發於年輕人的過度屈曲損傷、預後不佳：兩處皆錯——它好發於「年長者」的過度「伸展」損傷，且是不完全損傷中預後相對較好的一型。\n❌ (D) 後柱脊髓症候群是最常見的不完全損傷：最常見的是「中央」脊髓症候群；後柱症候群反而極為罕見。\n📚 出處：美國外科醫學會《ATLS》第 10 版，脊椎與脊髓創傷章。"
@@ -820,7 +820,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "28歲橄欖球選手在比賽中發生膝關節變形脫臼，抬上擔架後膝關節就自動復位，下列敘述與處置何者最不適 當？",
+   "q": "28歲橄欖球選手在比賽中發生膝關節變形脫臼，抬上擔架後膝關節就自動復位，下列敘述與處置何者最不適當？",
    "o": [
     "可能會合併十字韌帶、內外側副韌帶斷裂及半月板破裂，應該要安排磁振造影檢查",
     "要注意急性血管斷裂受傷的風險",
@@ -974,7 +974,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "一位36歲男性因不孕症求診，其精液分析發現精子濃度、活動力、正常型態比例都低於正常值。血中睪固酮 （testosterone）濃度偏低，同時亦有性慾降低及勃起功能變差的問題。為了同時改善其生殖及性功能方面 的問題，下列何種治療最不建議？",
+   "q": "一位36歲男性因不孕症求診，其精液分析發現精子濃度、活動力、正常型態比例都低於正常值。血中睪固酮（testosterone）濃度偏低，同時亦有性慾降低及勃起功能變差的問題。為了同時改善其生殖及性功能方面的問題，下列何種治療最不建議？",
    "o": [
     "注射緩釋型睪固酮製劑（testosterone depot）以提升血中睪固酮濃度",
     "口服selective estrogen receptor modulators（SERMs）製劑治療以提升血中睪固酮濃度",
@@ -1030,7 +1030,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "46歲女性病人主訴於月經過後下腹部疼痛，尤其右下腹部疼痛約3天，身體診察右下腹部有壓痛現象，右下 腹部超音波檢查如圖，最可能的診斷為何？",
+   "q": "46歲女性病人主訴於月經過後下腹部疼痛，尤其右下腹部疼痛約3天，身體診察右下腹部有壓痛現象，右下腹部超音波檢查如圖，最可能的診斷為何？",
    "o": [
     "子宮發炎（uterus inflammation）",
     "卵巢膿瘍（ovary abscess）",
@@ -1060,7 +1060,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "60歲男性因機車車禍被送至急診，病人意識模糊、大量嘔吐，身體檢查發現雙眼眶周圍瘀青（raccoon eye）且耳朵流出澄清液體，心跳110/min，呼吸20/min，血壓180/70 mmHg，血氧飽和度99%。下列何種處置 最不適當？",
+   "q": "60歲男性因機車車禍被送至急診，病人意識模糊、大量嘔吐，身體檢查發現雙眼眶周圍瘀青（raccoon eye）且耳朵流出澄清液體，心跳110/min，呼吸20/min，血壓180/70 mmHg，血氧飽和度99%。下列何種處置最不適當？",
    "o": [
     "準備置放氣管內管",
     "使用藥物（如etomidate）輔助插管",
@@ -1102,7 +1102,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "35歲男性病人，已婚，曾經兩次與陌生人發生不安全性行為。病人雖然目前沒有症狀，依然要求醫師安排檢 查。結果HIV血液檢驗呈現陽性反應，然病人並不想告知配偶此檢驗結果。下列作法何者最合適？",
+   "q": "35歲男性病人，已婚，曾經兩次與陌生人發生不安全性行為。病人雖然目前沒有症狀，依然要求醫師安排檢查。結果HIV血液檢驗呈現陽性反應，然病人並不想告知配偶此檢驗結果。下列作法何者最合適？",
    "o": [
     "考量醫師對病人有守密的義務，不應對第三者揭露病人病況，包括病人的配偶",
     "醫師擔心病人的配偶有染病的風險，應直接通知其配偶",
@@ -1116,7 +1116,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "開刀房緊急會診，因某科醫師在進行骨盆腔腫瘤切除手術時，不慎切斷右側輸尿管，需緊急照會泌尿科醫師 協助。泌尿科醫師評估需重接輸尿管，並留置輸尿管內雙J導管。原手術醫師希望會診醫師能儘量簡單處 理，不要驚動家屬。會診醫師之處理方式，下列何者最恰當？",
+   "q": "開刀房緊急會診，因某科醫師在進行骨盆腔腫瘤切除手術時，不慎切斷右側輸尿管，需緊急照會泌尿科醫師協助。泌尿科醫師評估需重接輸尿管，並留置輸尿管內雙J導管。原手術醫師希望會診醫師能儘量簡單處理，不要驚動家屬。會診醫師之處理方式，下列何者最恰當？",
    "o": [
     "配合辦理，把手術做完，默默離開",
     "自行前去向家屬解釋，簽署輸尿管手術相關的同意書，並告知病患體內需放置雙J導管",

@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "一位牧場工人手臂上出現丘疹（papule），快速演變成潰瘍進而結痂壞死（necrotic eschar） ，淋巴腺亦出 現病變及水腫，經細菌分離，發現是一株會產孢子的細菌。此工人最有可能是受何菌感染？",
+   "q": "一位牧場工人手臂上出現丘疹（papule），快速演變成潰瘍進而結痂壞死（necrotic eschar） ，淋巴腺亦出現病變及水腫，經細菌分離，發現是一株會產孢子的細菌。此工人最有可能是受何菌感染？",
    "o": [
     "枯草桿菌（Bacillus subtilis ）",
     "破傷風梭菌（Clostridium tetani）",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "傷寒瑪莉是一位無症狀的傷寒沙門氏桿菌（Salmonella Typhi）帶原者，通常這株菌最常躲在帶原者的何種器 官中？",
+   "q": "傷寒瑪莉是一位無症狀的傷寒沙門氏桿菌（Salmonella Typhi）帶原者，通常這株菌最常躲在帶原者的何種器官中？",
    "o": [
     "肝臟",
     "膽囊",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "一位 8 歲孩童在吃過漢堡及生菜沙拉後 48 小時，出現出血性腹瀉症狀，到醫院後又發現其有溶血性尿毒症 （hemolytic uremic syndrome），最有可能的病原菌是：",
+   "q": "一位 8 歲孩童在吃過漢堡及生菜沙拉後 48 小時，出現出血性腹瀉症狀，到醫院後又發現其有溶血性尿毒症（hemolytic uremic syndrome），最有可能的病原菌是：",
    "o": [
     "侵襲性大腸桿菌 EIEC（enteroinvasive E. coli）",
     "腸道凝集性大腸桿菌 EAEC（enteroaggregative E. coli）",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "產氣莢膜桿菌（Clostridium perfringens）菌株，依其所產生的毒素可分成不同型別；最常引起壞疽性腸炎 （necrotizing enteritis）的是屬於那一型？",
+   "q": "產氣莢膜桿菌（Clostridium perfringens）菌株，依其所產生的毒素可分成不同型別；最常引起壞疽性腸炎（necrotizing enteritis）的是屬於那一型？",
    "o": [
     "A 型",
     "B 型",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "藉由血清學的方式無法檢驗出正常的 prion（PrP ）與異常的 prion（PrP ）的差異。一種新的檢驗方式稱作 SC “real-time quaking-induced conversion（RT-QuIC）”，可以快速檢驗出檢體內是否含有 PrP 。這是利 用 prion 的那一種特性？",
+   "q": "藉由血清學的方式無法檢驗出正常的 prion（PrP ）與異常的 prion（PrP ）的差異。一種新的檢驗方式稱作 SC “real-time quaking-induced conversion（RT-QuIC）”，可以快速檢驗出檢體內是否含有 PrP 。這是利用 prion 的那一種特性？",
    "o": [
     "PrPC 會聚集成纖絲（prion fibril）",
     "PrPSC 會聚集成纖絲（prion fibril）",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "在托育中心的一歲男嬰，持續兩天水瀉並嘔吐，且有輕微發燒現象，之後因為脫水而住院。他最可能受到下 列何種病毒的感染？",
+   "q": "在托育中心的一歲男嬰，持續兩天水瀉並嘔吐，且有輕微發燒現象，之後因為脫水而住院。他最可能受到下列何種病毒的感染？",
    "o": [
     "輪狀病毒（rotavirus）",
     "流感病毒（influenza virus）",
@@ -289,8 +289,8 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "o": [
     "TCR α chain 和 TCR β chain 形成配對，而 TCR γ chain 和 TCR δ chain 形成配對",
     "氫鍵與凡德瓦力參與受體與抗原的結合過程",
-    "clonal expansion 是指淋巴細胞於胸腺或骨髓的發育過程中，其細胞表面上的抗原受體與外來抗原結合 後，引起細胞大量增殖",
-    "MHC restriction 是指成熟 T 細胞的 TCR 只能夠辨識自身細胞 MHC 分子呈獻的抗原，不會辨識其他 MHC 分子 呈獻的相同抗原"
+    "clonal expansion 是指淋巴細胞於胸腺或骨髓的發育過程中，其細胞表面上的抗原受體與外來抗原結合後，引起細胞大量增殖",
+    "MHC restriction 是指成熟 T 細胞的 TCR 只能夠辨識自身細胞 MHC 分子呈獻的抗原，不會辨識其他 MHC 分子呈獻的相同抗原"
    ],
    "a": 2,
    "exp": "✅ (C) 選殖擴增是指淋巴細胞於胸腺或骨髓發育過程中與外來抗原結合後大量增殖（最不適當）：選殖擴增發生在「周邊淋巴器官」的成熟細胞遇到抗原之後；胸腺與骨髓內的發育期遇到（自體）抗原結合的結果是負選擇——被清除或改變受體，而非增殖。\n❌ (A) α 與 β 配對、γ 與 δ 配對：正確，兩類 T 細胞受體的組成。\n❌ (B) 氫鍵與凡德瓦力參與抗原結合：正確，抗原與受體的結合全靠非共價作用力。\n❌ (D) 主要組織相容性複合體限制：正確，這是 T 細胞在胸腺正選擇所建立的特性。\n📚 出處：Abbas《Cellular and Molecular Immunology》第 10 版，淋巴細胞發育與抗原受體章。"
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "先天性免疫缺失疾病（primary immunodeficiency diseases）經常是因為與免疫細胞發育或是功能相關的基 因缺陷造成。下列疾病與其缺陷基因之配對，何者最不適當？",
+   "q": "先天性免疫缺失疾病（primary immunodeficiency diseases）經常是因為與免疫細胞發育或是功能相關的基因缺陷造成。下列疾病與其缺陷基因之配對，何者最不適當？",
    "o": [
     "X-linked SCID：IL-2 receptor common gamma chain",
     "Wiskott-Aldrich syndrome：NF-κB",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "寄生蟲感染人體所造成之症狀，下列敘述何者正確？ 犬蛔蟲（Toxocara canis）可造成眼部幼蟲移行症 （ocular larva migrans） 班氏絲蟲（Wuchereria bancrofti）的慢性感染可造成下肢象皮病 （elephantiasis） 免疫低下之病患受到鞭蟲（Trichuris trichiura）感染必造成死亡 蛔蟲 （Ascaris lumbricoides）感染可能出現異位寄生（ectopic parasitism）",
+   "q": "寄生蟲感染人體所造成之症狀，下列敘述何者正確？ 犬蛔蟲（Toxocara canis）可造成眼部幼蟲移行症（ocular larva migrans） 班氏絲蟲（Wuchereria bancrofti）的慢性感染可造成下肢象皮病 （elephantiasis） 免疫低下之病患受到鞭蟲（Trichuris trichiura）感染必造成死亡 蛔蟲（Ascaris lumbricoides）感染可能出現異位寄生（ectopic parasitism）",
    "o": [
     "僅",
     "僅",
@@ -471,7 +471,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "一位臺商近日因腹部腫脹及發燒從中國回來臺灣就醫，經醫師檢查發現有貧血（anemia）及肝脾腫大 （hepatosplenomegaly），住院後進行骨髓穿刺可見巨噬細胞內有寄生蟲。依據上述結果，這位臺商最可能 感染下列何種寄生蟲？",
+   "q": "一位臺商近日因腹部腫脹及發燒從中國回來臺灣就醫，經醫師檢查發現有貧血（anemia）及肝脾腫大（hepatosplenomegaly），住院後進行骨髓穿刺可見巨噬細胞內有寄生蟲。依據上述結果，這位臺商最可能感染下列何種寄生蟲？",
    "o": [
     "枯西氏錐蟲（Trypanosoma cruzi）",
     "熱帶利什曼原蟲（Leishmania tropica）",
@@ -513,7 +513,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "吳醫師想利用假說檢定來探討某個降血壓藥物是否能有效降低血壓，經隨機抽取 100 位高血壓病患，測量其 服藥前的血壓收縮壓，服藥滿三個月後再測量其血壓收縮壓，共得到 200 筆血壓收縮壓資料。下列敘述何者 最恰當？",
+   "q": "吳醫師想利用假說檢定來探討某個降血壓藥物是否能有效降低血壓，經隨機抽取 100 位高血壓病患，測量其服藥前的血壓收縮壓，服藥滿三個月後再測量其血壓收縮壓，共得到 200 筆血壓收縮壓資料。下列敘述何者最恰當？",
    "o": [
     "因為是隨機抽樣的高血壓病患，所以收集到的 200 筆資料為互相獨立的資料",
     "可以利用成對樣本的 t（paired-t）檢定藥物是否有效，檢定的自由度為 100+100-2=198",
@@ -527,7 +527,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "某醫師分析 200 位成年人手部握力（grip strength，單位：Kg）與年齡（age，單位：歲）的關係，以手部 握力為依變項（dependent variable），年齡為自變項（independent variable），估計簡單線性迴歸模式 其截距項為 26.8，斜率為 -0.25，則估計之簡單線性迴歸模式為何？",
+   "q": "某醫師分析 200 位成年人手部握力（grip strength，單位：Kg）與年齡（age，單位：歲）的關係，以手部握力為依變項（dependent variable），年齡為自變項（independent variable），估計簡單線性迴歸模式其截距項為 26.8，斜率為 -0.25，則估計之簡單線性迴歸模式為何？",
    "o": [
     "手部握力=(26.8/200)-0.25×年齡",
     "年齡=-0.25+26.8×手部握力",
@@ -541,7 +541,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "某流感快篩的敏感度為 60%，特異度為 70%，對發燒病人篩檢的陰性預測值為 80%，此流感快篩之陰性反應的 人中估計得到流感的百分比為多少？",
+   "q": "某流感快篩的敏感度為 60%，特異度為 70%，對發燒病人篩檢的陰性預測值為 80%，此流感快篩之陰性反應的人中估計得到流感的百分比為多少？",
    "o": [
     "40%",
     "30%",
@@ -555,7 +555,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "為執行一項臨床試驗，採丟銅板或電腦隨機分組方式，以決定病人接受新的或傳統治療方式進行研究。此隨 機分組有助於達成下列何項目的？",
+   "q": "為執行一項臨床試驗，採丟銅板或電腦隨機分組方式，以決定病人接受新的或傳統治療方式進行研究。此隨機分組有助於達成下列何項目的？",
    "o": [
     "降低測量誤差的發生",
     "使干擾因子在兩組有相似或相同的分布",
@@ -599,8 +599,8 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "type": "single",
    "q": "關於空氣品質，我國從 2016 年 12 月開始實施的空氣品質監測標準，採取空氣品質指標（air quality index，簡稱 AQI）。下列有關 AQI 之敘述，何者最不恰當？",
    "o": [
-    "測量的污染項目包含六種，分別是臭氧（O3）、細懸浮微粒（PM2.5）、懸浮微粒（PM10）、一氧化碳（CO）、 二氧化硫（SO2）及二氧化氮（NO2）",
-    "AQI 係依據空氣污染物的監測資料，將當日空氣污染物濃度值，以其對人體健康之影響程度，換算出各污染 物之副指標值",
+    "測量的污染項目包含六種，分別是臭氧（O3）、細懸浮微粒（PM2.5）、懸浮微粒（PM10）、一氧化碳（CO）、二氧化硫（SO2）及二氧化氮（NO2）",
+    "AQI 係依據空氣污染物的監測資料，將當日空氣污染物濃度值，以其對人體健康之影響程度，換算出各污染物之副指標值",
     "AQI 是以當日各污染物副指標值中之最小值，做為該測站當日之空氣品質指標值",
     "當 AQI 值大於 100 時，表示空氣品質不良，對呼吸系統不好且較敏感之人會使其症狀惡化"
    ],
@@ -639,7 +639,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "47 歲劉太太近日接到衛生所寄發之通知，邀其去做免費的乳房攝影檢查。縱使家裡距離衛生所設置的乳攝車 很近，劉太太還是不想去。經衛生所護士去電瞭解後，才知原來劉太太第一次檢查的經驗有疼痛感，因不想 再經歷，所以這次決定不去了。請根據健康信念模式，選擇最適合解釋劉太太不想去做乳房攝影檢查的因 素？",
+   "q": "47 歲劉太太近日接到衛生所寄發之通知，邀其去做免費的乳房攝影檢查。縱使家裡距離衛生所設置的乳攝車很近，劉太太還是不想去。經衛生所護士去電瞭解後，才知原來劉太太第一次檢查的經驗有疼痛感，因不想再經歷，所以這次決定不去了。請根據健康信念模式，選擇最適合解釋劉太太不想去做乳房攝影檢查的因素？",
    "o": [
     "行動的利益與障礙",
     "疾病的易感受性",
@@ -709,7 +709,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "依照病人自主權利法，病人雖然已經有預立醫療決定，但下列何種臨床條件，醫療機構或醫師不得依其預立 醫療決定終止、撤除或不施行維持生命治療或人工營養及流體餵養之全部或一部？",
+   "q": "依照病人自主權利法，病人雖然已經有預立醫療決定，但下列何種臨床條件，醫療機構或醫師不得依其預立醫療決定終止、撤除或不施行維持生命治療或人工營養及流體餵養之全部或一部？",
    "o": [
     "癌症末期病人",
     "處於不可逆轉之昏迷狀況",
@@ -751,7 +751,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "長春花生物鹼類（vinca alkaloids）抗腫瘤藥物中，vincristine 較 vinblastine 更容易出現下列何種副作 用？",
+   "q": "長春花生物鹼類（vinca alkaloids）抗腫瘤藥物中，vincristine 較 vinblastine 更容易出現下列何種副作用？",
    "o": [
     "骨髓抑制",
     "禿頭",
@@ -821,7 +821,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "下列直接性凝血酶抑制劑（direct thrombin inhibitors）中，何者可口服方式給藥，以降低非瓣膜性心房 顫動併發腦中風及系統性栓塞之風險？",
+   "q": "下列直接性凝血酶抑制劑（direct thrombin inhibitors）中，何者可口服方式給藥，以降低非瓣膜性心房顫動併發腦中風及系統性栓塞之風險？",
    "o": [
     "lepirudin",
     "bivalirudin",
@@ -863,7 +863,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "長期使用類固醇，會導致醫源性庫欣氏症候群（iatrogenic Cushing syndrome），下列何者是比較少出現的 症狀？",
+   "q": "長期使用類固醇，會導致醫源性庫欣氏症候群（iatrogenic Cushing syndrome），下列何者是比較少出現的症狀？",
    "o": [
     "月亮臉",
     "軀幹肥胖",
@@ -947,7 +947,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下列吸入性類固醇藥物中，何者需經由氣管酯解酶（esterase）代謝後產生活性物質，因此較不易產生口腔 念珠菌病（candidiasis）的副作用？",
+   "q": "下列吸入性類固醇藥物中，何者需經由氣管酯解酶（esterase）代謝後產生活性物質，因此較不易產生口腔念珠菌病（candidiasis）的副作用？",
    "o": [
     "budesonide",
     "ciclesonide",
@@ -961,7 +961,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列藥物中，何者最適合用於改善住院病人急性結腸假性阻塞（acute colonic pseudo-obstruction）的症 狀？",
+   "q": "下列藥物中，何者最適合用於改善住院病人急性結腸假性阻塞（acute colonic pseudo-obstruction）的症狀？",
    "o": [
     "sucralfate",
     "bismuth",
@@ -975,7 +975,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列藥物中，何者最不適用於緩解腹瀉型腸躁症（irritable bowel syndrome with diarrhea）的腹痛與腹 瀉症狀？",
+   "q": "下列藥物中，何者最不適用於緩解腹瀉型腸躁症（irritable bowel syndrome with diarrhea）的腹痛與腹瀉症狀？",
    "o": [
     "alosetron",
     "scopolamine",
@@ -1073,7 +1073,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "心肌梗塞使用溶栓治療，可以恢復冠狀動脈血流。血流恢復後，最可能會發生下列何種細胞變化，而使心肌 受損程度更加嚴重？",
+   "q": "心肌梗塞使用溶栓治療，可以恢復冠狀動脈血流。血流恢復後，最可能會發生下列何種細胞變化，而使心肌受損程度更加嚴重？",
    "o": [
     "細胞內中間絲（intermediate filament）減少",
     "增加自由基（free radical）的形成",
@@ -1115,7 +1115,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "下列疾病中，何者一般被認為大部分是與 TH2 細胞的作用或反應有關？ 蠕蟲類寄生蟲感染 外因性過敏 性鼻炎（allergic rhinitis） 肉芽腫性發炎（granulomatous inflammation）",
+   "q": "下列疾病中，何者一般被認為大部分是與 TH2 細胞的作用或反應有關？ 蠕蟲類寄生蟲感染 外因性過敏性鼻炎（allergic rhinitis） 肉芽腫性發炎（granulomatous inflammation）",
    "o": [
     "",
     "僅",
@@ -1159,7 +1159,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 82,
    "pt": 1,
    "type": "single",
-   "q": "70 歲男性吃了生牛肉兩天後出現發燒、腹痛與出血性腹瀉，數天後他表現出少尿、水腫、出血、血尿與急性 腎衰竭，糞便細菌培養出大腸桿菌，此大腸桿菌的血清型經鑑定後確定是 O157:H7 。關於這個疾病，下列敘 述何者最適當？",
+   "q": "70 歲男性吃了生牛肉兩天後出現發燒、腹痛與出血性腹瀉，數天後他表現出少尿、水腫、出血、血尿與急性腎衰竭，糞便細菌培養出大腸桿菌，此大腸桿菌的血清型經鑑定後確定是 O157:H7 。關於這個疾病，下列敘述何者最適當？",
    "o": [
     "血液中的 ADAMTS13 下降是主要致病機制",
     "血管內皮細胞受傷是致病主因",
@@ -1173,7 +1173,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 83,
    "pt": 1,
    "type": "single",
-   "q": "梗塞（infarct）在病理檢查下可分成紅色梗塞（red infarct）與白色梗塞（white infarct），下列何種是 屬於白色梗塞？",
+   "q": "梗塞（infarct）在病理檢查下可分成紅色梗塞（red infarct）與白色梗塞（white infarct），下列何種是屬於白色梗塞？",
    "o": [
     "睪丸扭轉（testicular tortion）",
     "肺臟梗塞",
@@ -1299,7 +1299,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 92,
    "pt": 1,
    "type": "single",
-   "q": "68 歲女性，這些年來因膝關節炎疼痛的緣故必須服用大量非類固醇類抗發炎藥（NSAIDs）。最近幾天她感覺 上腹痛並會噁心、嘔吐，這天因有吐血的情形而至急診室求診，下列那一項最可能造成上述表現？",
+   "q": "68 歲女性，這些年來因膝關節炎疼痛的緣故必須服用大量非類固醇類抗發炎藥（NSAIDs）。最近幾天她感覺上腹痛並會噁心、嘔吐，這天因有吐血的情形而至急診室求診，下列那一項最可能造成上述表現？",
    "o": [
     "急性胃炎",
     "腺癌",
@@ -1369,7 +1369,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med2'] = {
    "n": 97,
    "pt": 1,
    "type": "single",
-   "q": "根據臨床資料與分子研究，子宮內膜癌可區分為第一型（type I）與第二型（type II），下列有關子宮內膜 癌（endometrial carcinoma）的敘述，何者最不適當？",
+   "q": "根據臨床資料與分子研究，子宮內膜癌可區分為第一型（type I）與第二型（type II），下列有關子宮內膜癌（endometrial carcinoma）的敘述，何者最不適當？",
    "o": [
     "一般而言，第一型子宮內膜癌比第二型子宮內膜癌發生年齡較早",
     "第一型子宮內膜癌的組織型為子宮內膜樣腺癌（endometrioid adenocarcinoma），其前驅病灶（precursor lesion）為子宮內膜增生（endometrial hyperplasia）",

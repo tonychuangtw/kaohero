@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "一位 2 歲大的女童出現發燒、咳嗽已有 5 天，今日媽媽發現她出現呼吸急促、食慾不振的情形而到 急診求治，肺部聽診時發現右側 bronchial sound，並且呼吸音比左側小聲，胸部 X 光片檢查如圖一。 住院後執行肋膜穿刺檢查（thoracentesis），革蘭氏染色如圖二所示，下列何者是最有可能的細菌？",
+   "q": "一位 2 歲大的女童出現發燒、咳嗽已有 5 天，今日媽媽發現她出現呼吸急促、食慾不振的情形而到急診求治，肺部聽診時發現右側 bronchial sound，並且呼吸音比左側小聲，胸部 X 光片檢查如圖一。住院後執行肋膜穿刺檢查（thoracentesis），革蘭氏染色如圖二所示，下列何者是最有可能的細菌？",
    "o": [
     "肺炎鏈球菌（Streptococcus pneumoniae）",
     "金黃色葡萄球菌（Staphylococcus aureus）",
@@ -34,7 +34,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "10 天大男童，出生體重為 2,050 公克，出生週數為 34 週，因腹脹求診，身體診查顯示倦怠、活力不 佳。血液檢查：白血球 9,250/μL（segment 15%，band form 22%，lymphocyte 30%，monocyte 1%， eosinophil 1.2%），血紅素為 15 g/dL，血小板 220,000 /μL。ALT 77 U/L、AST 72 U/L。腹部外觀、X 光、大便如圖所示，臨床診斷最可能為下列何者？",
+   "q": "10 天大男童，出生體重為 2,050 公克，出生週數為 34 週，因腹脹求診，身體診查顯示倦怠、活力不佳。血液檢查：白血球 9,250/μL（segment 15%，band form 22%，lymphocyte 30%，monocyte 1%， eosinophil 1.2%），血紅素為 15 g/dL，血小板 220,000 /μL。ALT 77 U/L、AST 72 U/L。腹部外觀、X 光、大便如圖所示，臨床診斷最可能為下列何者？",
    "o": [
     "necrotizing enterocolitis",
     "cytomegalovirus colitis",
@@ -49,7 +49,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "一位 2 歲男童於發燒 3 天後，躁動不安、脖子僵硬、突然陷入昏迷而送至醫院。就診時發現手掌與 腳掌有些小水泡，血壓：收縮壓 50 mmHg，舒張壓 20 mmHg，呼吸速率極快，胸部 X 光如圖所示。下 列那一種治療最不適當？",
+   "q": "一位 2 歲男童於發燒 3 天後，躁動不安、脖子僵硬、突然陷入昏迷而送至醫院。就診時發現手掌與腳掌有些小水泡，血壓：收縮壓 50 mmHg，舒張壓 20 mmHg，呼吸速率極快，胸部 X 光如圖所示。下列那一種治療最不適當？",
    "o": [
     "fluid challenge",
     "inotropic agent",
@@ -79,7 +79,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "一名 2 天大之新生兒有明顯腹脹及嘔吐，照護者也陳述兩天來寶寶都沒有排出胎便；你幫寶寶做肛 診時肛門是通的，只是手指進入時較緊，當手指移出肛門時有大量糞水隨著噴出。下列那一項檢查 可用來幫此病人做確定診斷？",
+   "q": "一名 2 天大之新生兒有明顯腹脹及嘔吐，照護者也陳述兩天來寶寶都沒有排出胎便；你幫寶寶做肛診時肛門是通的，只是手指進入時較緊，當手指移出肛門時有大量糞水隨著噴出。下列那一項檢查可用來幫此病人做確定診斷？",
    "o": [
     "腹部電腦斷層",
     "直腸 suction biopsy 病理切片檢查",
@@ -93,7 +93,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "一名 8 天大男嬰因黃疸及餵食減少而就醫，在詢問病史時得知這是母親的第一胎，為純母乳哺餵， 母親血型為 A 型，寶寶為 B 型，這兩天寶寶膚色越來越黃且極度嗜睡，很難將他叫醒哺乳，幫寶寶 換尿布時發現尿布幾乎都是乾的。下列臨床處置，何者對此男嬰最合宜？",
+   "q": "一名 8 天大男嬰因黃疸及餵食減少而就醫，在詢問病史時得知這是母親的第一胎，為純母乳哺餵，母親血型為 A 型，寶寶為 B 型，這兩天寶寶膚色越來越黃且極度嗜睡，很難將他叫醒哺乳，幫寶寶換尿布時發現尿布幾乎都是乾的。下列臨床處置，何者對此男嬰最合宜？",
    "o": [
     "給予母親如何哺餵母乳的衛教後，安排一週後門診追蹤",
     "安排住院並立即準備 B 型血，進行換血治療",
@@ -122,7 +122,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "小明是一位 28 週早產兒，出生體重 1200 公克，出生後罹患呼吸窘迫症候群。目前針對此病症最有 效之藥物為：",
+   "q": "小明是一位 28 週早產兒，出生體重 1200 公克，出生後罹患呼吸窘迫症候群。目前針對此病症最有效之藥物為：",
    "o": [
     "類固醇",
     "阿斯匹林",
@@ -136,7 +136,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "一名 6 歲女孩因為手臂骨折而住院，身體診查發現乳房已有發育，皮膚呈現咖啡牛奶斑（café-au-lait spots），甲狀腺機能亦有亢進現象，影像檢查顯示骨骼纖維性發育不良（fibrous dysplasia），骨齡 判讀為 9 歲，最可能的診斷是：",
+   "q": "一名 6 歲女孩因為手臂骨折而住院，身體診查發現乳房已有發育，皮膚呈現咖啡牛奶斑（café-au-lait spots），甲狀腺機能亦有亢進現象，影像檢查顯示骨骼纖維性發育不良（fibrous dysplasia），骨齡判讀為 9 歲，最可能的診斷是：",
    "o": [
     "Fanconi syndrome",
     "McCune-Albright syndrome",
@@ -150,7 +150,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "一位男嬰，出生第 10 天開始出現嘔吐症狀，在喝奶後 15 分鐘嘔吐，嘔吐物不含膽汁，blood gas 呈 現 metabolic alkalosis。最有可能的診斷是：",
+   "q": "一位男嬰，出生第 10 天開始出現嘔吐症狀，在喝奶後 15 分鐘嘔吐，嘔吐物不含膽汁，blood gas 呈現 metabolic alkalosis。最有可能的診斷是：",
    "o": [
     "gastroesophageal reflux",
     "infantile hypertrophic pyloric stenosis",
@@ -183,7 +183,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
     "至少 30% of children with esophageal foreign bodies 無症狀",
     "誤食 foreign body 者，大部分（約 80%）為 6 個月到 3 歲之間的嬰幼兒",
     "若有 sharp objects in the esophagus, disc button batteries 或異物合併呼吸道症狀者，應立即取出",
-    "即使病人無臨床症狀，blunt objects and coins lodged in the esophagus 也必須儘早取出，以避免食道 破裂"
+    "即使病人無臨床症狀，blunt objects and coins lodged in the esophagus 也必須儘早取出，以避免食道破裂"
    ],
    "void": true,
    "a": 0,
@@ -193,7 +193,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "一位 5 歲男童兩天前開始有發燒的現象，今日開始有小腿後方的肌肉疼痛，抽血檢驗顯示血中白血球數為 12,000/mm³（中性球 55%，淋巴球 38%，單核球 7%）；血紅素（hemoglobin）值為 11.6 g/dL；血小 板數為 360,000/mm³；血中鉀離子濃度為 4.0 mmol/L，鈉離子濃度為 135 mmol/L，血中 ALT 48 U/L， AST 226 U/L，LDH 677 U/L，CK 1502 U/L，尿液檢查顯示 OB 3+，RBC 1～3/HPF，尿蛋白：negative。 男童最有可能的診斷為：",
+   "q": "一位 5 歲男童兩天前開始有發燒的現象，今日開始有小腿後方的肌肉疼痛，抽血檢驗顯示血中白血球數為 12,000/mm³（中性球 55%，淋巴球 38%，單核球 7%）；血紅素（hemoglobin）值為 11.6 g/dL；血小板數為 360,000/mm³；血中鉀離子濃度為 4.0 mmol/L，鈉離子濃度為 135 mmol/L，血中 ALT 48 U/L， AST 226 U/L，LDH 677 U/L，CK 1502 U/L，尿液檢查顯示 OB 3+，RBC 1～3/HPF，尿蛋白：negative。男童最有可能的診斷為：",
    "o": [
     "急性肝炎（acute hepatitis）",
     "急性溶血症（acute hemolytic syndrome）",
@@ -207,7 +207,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "一位 3 歲的男童於一週前發燒、腹瀉，曾在診所接受藥物治療。本日求診時身體診查發現男童有脫水、四肢 水腫、肝脾腫大、身上有紫斑，而且男童顯得煩躁不安。實驗室檢查發現血中白血球數為 22,000/mm³ （中性球55%，淋巴球38%，單核球7%）；血紅素（hemoglobin）值為8.8 g/dL；血小板數為55,000/mm³， 同時在血液抹片中可以見到毛刺細胞（burr cells）及破碎的紅血球（fragmented RBC），下列何者為 最有可能之診斷？",
+   "q": "一位 3 歲的男童於一週前發燒、腹瀉，曾在診所接受藥物治療。本日求診時身體診查發現男童有脫水、四肢水腫、肝脾腫大、身上有紫斑，而且男童顯得煩躁不安。實驗室檢查發現血中白血球數為 22,000/mm³ （中性球55%，淋巴球38%，單核球7%）；血紅素（hemoglobin）值為8.8 g/dL；血小板數為55,000/mm³， 同時在血液抹片中可以見到毛刺細胞（burr cells）及破碎的紅血球（fragmented RBC），下列何者為最有可能之診斷？",
    "o": [
     "急性淋巴性白血病（acute lymphoblastic leukemia）",
     "葡萄糖-6-磷酸脫氫酶缺乏症（G6PD deficiency）合併急性溶血",
@@ -221,7 +221,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "若以體表面積矯正之肌酐酸廓清率（creatinine clearance rate; mL/min/1.732m²）來估算腎絲球過濾率 （glomerular filtration rate）。兒童之腎絲球過濾率（glomerular filtration rate）平均在出生後多久會發 展到成人般的數值？",
+   "q": "若以體表面積矯正之肌酐酸廓清率（creatinine clearance rate; mL/min/1.732m²）來估算腎絲球過濾率（glomerular filtration rate）。兒童之腎絲球過濾率（glomerular filtration rate）平均在出生後多久會發展到成人般的數值？",
    "o": [
     "第 3 個月",
     "第 6 個月",
@@ -263,7 +263,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "10 歲小孩因頭部受傷送來急診，身體診查發現意識不清，無法遵從指示，對痛刺激才會打開眼睛並 縮回手腳（flexion withdrawal），無法對話也不發出聲音。其 Glasgow 昏迷指數為：",
+   "q": "10 歲小孩因頭部受傷送來急診，身體診查發現意識不清，無法遵從指示，對痛刺激才會打開眼睛並縮回手腳（flexion withdrawal），無法對話也不發出聲音。其 Glasgow 昏迷指數為：",
    "o": [
     "4",
     "7",
@@ -305,7 +305,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "一位 6 歲男童因弓形腿（bow leg）就診，你判定他可能罹患佝僂症（rickets）。下列那一項實驗室 檢查結果並不支持你的想法？",
+   "q": "一位 6 歲男童因弓形腿（bow leg）就診，你判定他可能罹患佝僂症（rickets）。下列那一項實驗室檢查結果並不支持你的想法？",
    "o": [
     "低血鈣（hypocalcemia）",
     "正常血鈣值",
@@ -333,7 +333,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列何種自體抗體在全身性紅斑狼瘡（systemic lupus erythematosus）患者具有診斷上的意義，並且 和疾病活動性（尤其是腎炎）有關？",
+   "q": "下列何種自體抗體在全身性紅斑狼瘡（systemic lupus erythematosus）患者具有診斷上的意義，並且和疾病活動性（尤其是腎炎）有關？",
    "o": [
     "抗雙鏈 DNA 抗體（anti-double-stranded DNA antibody）",
     "抗核抗體（antinuclear antibody）",
@@ -347,7 +347,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "一位本身罹患氣喘的媽媽，帶著她 10 個月大的兒子來到門診，詢問她的兒子以後是否會發生氣喘， 她的兒子曾在 6 個月大時有一次喘鳴發作（wheezing episode）。下列敘述何者正確？",
+   "q": "一位本身罹患氣喘的媽媽，帶著她 10 個月大的兒子來到門診，詢問她的兒子以後是否會發生氣喘，她的兒子曾在 6 個月大時有一次喘鳴發作（wheezing episode）。下列敘述何者正確？",
    "o": [
     "若這位小朋友身上同時有濕疹（eczema），則他以後發生氣喘的機會較高",
     "若他的媽媽不喝酒，則他發展成氣喘的機會較小",
@@ -375,7 +375,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "考慮年齡及 international neuroblastoma staging system，下列那一種神經母細胞瘤（neuroblastoma）的 預後最佳？",
+   "q": "考慮年齡及 international neuroblastoma staging system，下列那一種神經母細胞瘤（neuroblastoma）的預後最佳？",
    "o": [
     "stage 3，4 歲",
     "stage 4，5 歲",
@@ -389,7 +389,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列四種癌症，在 4 歲以下兒童每百萬人口年發生率（annual incidence rate per million children）由高 而低順序排列何者正確？①血癌（leukemia） ②淋巴癌（lymphoma） ③腦瘤（brain tumor） ④神 經母細胞瘤（neuroblastoma）",
+   "q": "下列四種癌症，在 4 歲以下兒童每百萬人口年發生率（annual incidence rate per million children）由高而低順序排列何者正確？①血癌（leukemia） ②淋巴癌（lymphoma） ③腦瘤（brain tumor） ④神經母細胞瘤（neuroblastoma）",
    "o": [
     "①②③④",
     "①③②④",
@@ -445,7 +445,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "神經皮膚症候群（neurocutaneous syndrome）患童有其特異性皮膚表徵，下列之對應組合，何者最不 可能？",
+   "q": "神經皮膚症候群（neurocutaneous syndrome）患童有其特異性皮膚表徵，下列之對應組合，何者最不可能？",
    "o": [
     "色素失調症（incontinentia pigmenti）－鯊魚皮斑（shagreen patch）",
     "Sturge-Weber syndrome－三叉神經分布範圍有紅葡萄酒斑（port-wine stain）",
@@ -473,7 +473,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "一位 15 歲女孩因為肥胖及身材矮小來醫院檢查。身體診查發現病患四肢均較小，手指尖細。據家屬 所言，病患很難控制吃的慾念，常自己找食物吃，學校成績不好，但拼圖遊戲能力很強。有輕度智 能障礙，還沒初經。此病人最有可能是下列何疾病？",
+   "q": "一位 15 歲女孩因為肥胖及身材矮小來醫院檢查。身體診查發現病患四肢均較小，手指尖細。據家屬所言，病患很難控制吃的慾念，常自己找食物吃，學校成績不好，但拼圖遊戲能力很強。有輕度智能障礙，還沒初經。此病人最有可能是下列何疾病？",
    "o": [
     "透納氏症（Turner syndrome）",
     "易脆型染色體 X 症候群（fragile X syndrome）",
@@ -487,7 +487,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "一位 26 歲服役中的男性，長期服用胃藥（antacid）數年，某日來皮膚科門診，主訴進部隊訓練後， 在肚臍周圍有搔癢性皮疹如圖所示，最可能的診斷和建議為何？",
+   "q": "一位 26 歲服役中的男性，長期服用胃藥（antacid）數年，某日來皮膚科門診，主訴進部隊訓練後，在肚臍周圍有搔癢性皮疹如圖所示，最可能的診斷和建議為何？",
    "o": [
     "過敏接觸性皮膚炎（allergic contact dermatitis），應建議少用含金屬的皮帶",
     "疥瘡（scabies），應建議使用抗疥蟲藥物並進行接觸隔離",
@@ -502,7 +502,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "一位 7 歲女孩，幾年來全身各處反覆出現會癢之皮膚病變如附圖，且常打噴嚏，最可能的診斷 為 何？",
+   "q": "一位 7 歲女孩，幾年來全身各處反覆出現會癢之皮膚病變如附圖，且常打噴嚏，最可能的診斷 為何？",
    "o": [
     "接觸性皮膚炎",
     "脂漏性皮膚炎",
@@ -517,7 +517,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "一位 70 歲男性病人，皮膚有超過體表面積 90%以上的脫屑及泛紅，經診斷為紅皮症（erythroderma）。 下列相關敘述何者錯誤？",
+   "q": "一位 70 歲男性病人，皮膚有超過體表面積 90%以上的脫屑及泛紅，經診斷為紅皮症（erythroderma）。下列相關敘述何者錯誤？",
    "o": [
     "乾癬（psoriasis）惡化為常見病因之一",
     "易導致血中低白蛋白（low serum albumin）及電解質不平衡",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
     "可能在腳縫（toe webs）形成脫屑、糜爛",
     "可能在腳底造成角化、脫屑、龜裂",
     "可在腳底形成水疱，從病灶做 KOH examination，可能發現菌絲（hyphae）",
-    "可能引起 id reaction，在手上形成丘疹和水疱，從 id reaction 的病灶做 KOH examination，可發現 菌絲（hyphae）"
+    "可能引起 id reaction，在手上形成丘疹和水疱，從 id reaction 的病灶做 KOH examination，可發現菌絲（hyphae）"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤：癬菌疹是身體對遠處黴菌感染產生的「過敏反應」，病灶本身「沒有黴菌」——因此從手上的癬菌疹病灶做氫氧化鉀鏡檢應為陰性，這正是與手癬的鑑別關鍵。\n❌ (A) 正確：趾間型足癬造成脫屑、浸潤糜爛與異味。\n❌ (B) 正確：角化型（莫卡辛型）足癬造成腳底廣泛角化脫屑與龜裂。\n❌ (C) 正確：水疱型足癬的水疱處刮取檢體可見菌絲。\n📚 出處：Fitzpatrick's Dermatology, 9th ed.（Tinea pedis and dermatophytid reaction）。"
@@ -574,7 +574,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "一位 25 歲病人，軀幹及四肢皮膚有許多紅棕色腫瘤，經皮膚切片病理診斷為神經纖維瘤（neurofibroma）。 進一步診查也發現軀幹有許多大於 1.5 公分之咖啡牛奶斑（café-au-lait spots），腋下有 freckles，虹 膜（iris）有數個 Lisch nodules。病人父親也有相同病徵。有關此病的敘述，下列何者錯誤？",
+   "q": "一位 25 歲病人，軀幹及四肢皮膚有許多紅棕色腫瘤，經皮膚切片病理診斷為神經纖維瘤（neurofibroma）。進一步診查也發現軀幹有許多大於 1.5 公分之咖啡牛奶斑（café-au-lait spots），腋下有 freckles，虹膜（iris）有數個 Lisch nodules。病人父親也有相同病徵。有關此病的敘述，下列何者錯誤？",
    "o": [
     "此為第一型神經纖維瘤（neurofibromatosis type 1）",
     "Lisch nodules 一定會影響視力",
@@ -616,7 +616,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "一位 7 歲女孩，身體診查發現臉上多發性丘疹，爸爸說她嬰兒時身上已出現如圖之症狀，最適診斷 為：",
+   "q": "一位 7 歲女孩，身體診查發現臉上多發性丘疹，爸爸說她嬰兒時身上已出現如圖之症狀，最適診斷為：",
    "o": [
     "tuberous sclerosis",
     "neurofibromatosis",
@@ -645,7 +645,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "一位 45 歲男性，自 20 歲起在臉部、耳朵、前胸與後背出現如圖一之皮膚病變，皮膚病理切片如圖 二所示，該病人最適合的診斷為？",
+   "q": "一位 45 歲男性，自 20 歲起在臉部、耳朵、前胸與後背出現如圖一之皮膚病變，皮膚病理切片如圖二所示，該病人最適合的診斷為？",
    "o": [
     "Darier-White disease",
     "keratosis pilaris",
@@ -660,7 +660,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "一位 70 歲女性，有高血壓、糖尿病病史，早上起床時，突然發生口語不清，右側肢體無力，在急診 室神經學檢查發現：意識清楚，語言表達尚可，右側上下肢肌力皆約 2 分，感覺功能皆正常，下列 敘述之病灶，何者最不可能？",
+   "q": "一位 70 歲女性，有高血壓、糖尿病病史，早上起床時，突然發生口語不清，右側肢體無力，在急診室神經學檢查發現：意識清楚，語言表達尚可，右側上下肢肌力皆約 2 分，感覺功能皆正常，下列敘述之病灶，何者最不可能？",
    "o": [
     "左側內囊（internal capsule）附近",
     "左側放射冠（corona radiata）附近",
@@ -674,7 +674,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "一位 57 歲高血壓男性，洗澡時突發劇烈頭痛、嘔吐，至急診就醫。30 分鐘後，急診室醫師發現病人 意識不清，但對疼痛刺激會張眼、並發出呻吟聲，也會用手指向痛點並撥開刺痛物，頸部僵硬。血 壓 180/110 mmHg；耳溫 37.9°C；脈搏規則 80 次/分；呼吸 20 次/分。根據病史，最可能的診斷是：",
+   "q": "一位 57 歲高血壓男性，洗澡時突發劇烈頭痛、嘔吐，至急診就醫。30 分鐘後，急診室醫師發現病人意識不清，但對疼痛刺激會張眼、並發出呻吟聲，也會用手指向痛點並撥開刺痛物，頸部僵硬。血壓 180/110 mmHg；耳溫 37.9°C；脈搏規則 80 次/分；呼吸 20 次/分。根據病史，最可能的診斷是：",
    "o": [
     "一氧化碳中毒（CO intoxication）",
     "蜘蛛膜下腔出血（subarachnoid hemorrhage）",
@@ -702,7 +702,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "一位 5 歲神經學檢查均正常的女孩，過去 3 年內曾有兩次因上呼吸道感染發燒併發全身性僵直陣攣 發作（generalized tonic-clonic seizure），每次發作都在 1 分鐘之內結束。下列敘述何者錯誤？",
+   "q": "一位 5 歲神經學檢查均正常的女孩，過去 3 年內曾有兩次因上呼吸道感染發燒併發全身性僵直陣攣發作（generalized tonic-clonic seizure），每次發作都在 1 分鐘之內結束。下列敘述何者錯誤？",
    "o": [
     "最可能的診斷為熱性痙攣（febrile seizure）",
     "有強烈之遺傳傾向（strong inheritance tendency）",
@@ -716,7 +716,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "一位 3 歲男孩，出生時因難產而有腦缺氧現象，3 個月大時被診斷罹患嬰兒點頭痙攣症（infantile spasm）， 現在除了點頭痙攣仍然存在外，還常有突然全身無力倒地、莫名其妙發呆及全身性僵直陣攣抽搐併 神智喪失等現象。下列敘述何者錯誤？",
+   "q": "一位 3 歲男孩，出生時因難產而有腦缺氧現象，3 個月大時被診斷罹患嬰兒點頭痙攣症（infantile spasm），現在除了點頭痙攣仍然存在外，還常有突然全身無力倒地、莫名其妙發呆及全身性僵直陣攣抽搐併神智喪失等現象。下列敘述何者錯誤？",
    "o": [
     "最可能的診斷為 Lennox-Gastaut syndrome",
     "valproic acid 是常用於治療此症的藥物",
@@ -744,7 +744,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "一位 36 歲女性，於夜間入睡前會感到下肢明顯痠麻不適，需要下床活動才會舒服些，此症狀嚴重影 響其睡眠，下列那一種血中物質的缺乏可能與此疾病有關？",
+   "q": "一位 36 歲女性，於夜間入睡前會感到下肢明顯痠麻不適，需要下床活動才會舒服些，此症狀嚴重影響其睡眠，下列那一種血中物質的缺乏可能與此疾病有關？",
    "o": [
     "鎂（magnesium）",
     "鉀（potassium）",
@@ -758,7 +758,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "李先生今年 65 歲，1 年前記憶力明顯減退，走路不穩，晚上常常跌倒。身體診查發現李先生兩腳無 力，下肢肌腱反射下降，出現 Babinski sign；雙腳的本體感覺及對音叉的震動感消失，但針刺感則正 常。李先生家中並沒有其他成員有和他一樣的症狀，也沒有接觸任何化學溶劑，未曾服用中藥， 5 年前曾接受全胃切除手術。下列那一項檢查對診斷最有幫助？",
+   "q": "李先生今年 65 歲，1 年前記憶力明顯減退，走路不穩，晚上常常跌倒。身體診查發現李先生兩腳無力，下肢肌腱反射下降，出現 Babinski sign；雙腳的本體感覺及對音叉的震動感消失，但針刺感則正常。李先生家中並沒有其他成員有和他一樣的症狀，也沒有接觸任何化學溶劑，未曾服用中藥， 5 年前曾接受全胃切除手術。下列那一項檢查對診斷最有幫助？",
    "o": [
     "腦電圖檢查（EEG）",
     "血中維他命 B₁₂ 濃度檢查",
@@ -772,7 +772,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "有關椎間盤突出引致（intervertebral disc herniation induced）之神經根病變（radiculopathy），下列敘 述何者錯誤？",
+   "q": "有關椎間盤突出引致（intervertebral disc herniation induced）之神經根病變（radiculopathy），下列敘述何者錯誤？",
    "o": [
     "好發於 30～60 歲",
     "可能出現局部肌肉萎縮",
@@ -814,7 +814,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "72 歲陳老太太，罹患糖尿病已 10 年，長期規則服用降血糖藥物，飯前血糖大約控制在 180 mg/dL 左 右。近 3 個月來，逐漸出現手掌無力及不靈活，晚上也常因肢體末端灼熱感而無法入睡。下列臨床 症狀，那一項最不可能在陳老太太身上出現？",
+   "q": "72 歲陳老太太，罹患糖尿病已 10 年，長期規則服用降血糖藥物，飯前血糖大約控制在 180 mg/dL 左右。近 3 個月來，逐漸出現手掌無力及不靈活，晚上也常因肢體末端灼熱感而無法入睡。下列臨床症狀，那一項最不可能在陳老太太身上出現？",
    "o": [
     "肌腱反射低下",
     "姿勢性低血壓（orthostatic hypotension）",
@@ -842,7 +842,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "一位 42 歲女性，近 3 年來右耳聽力逐漸喪失，經常性頭暈，偶而會有眩暈的現象，一星期前出現右 側周邊性顏面神經麻痺（peripheral type facial palsy）。腦幹聽覺誘發電位（brainstem auditory evoked potential）檢查發現有耳蝸後病變（retrocochlear pathology）。在家族史方面，患者之弟弟罹患兩側性 聽神經瘤。下列何者是患者最可能罹患的遺傳性疾病？",
+   "q": "一位 42 歲女性，近 3 年來右耳聽力逐漸喪失，經常性頭暈，偶而會有眩暈的現象，一星期前出現右側周邊性顏面神經麻痺（peripheral type facial palsy）。腦幹聽覺誘發電位（brainstem auditory evoked potential）檢查發現有耳蝸後病變（retrocochlear pathology）。在家族史方面，患者之弟弟罹患兩側性聽神經瘤。下列何者是患者最可能罹患的遺傳性疾病？",
    "o": [
     "結節性硬化症（tuberous sclerosis）",
     "第一型神經纖維瘤（neurofibromatosis type I）",
@@ -888,7 +888,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "o": [
     "第一型雙極性疾患（bipolar I disorder）須至少有一次躁症發作（manic episode）加上一次重鬱發作",
     "第一型雙極性疾患（bipolar I disorder）只要有一次躁症發作（manic episode）即可",
-    "第二型雙極性疾患（bipolar II disorder）須至少有一次輕躁症發作（hypomanic episode）加上一次 輕鬱發作",
+    "第二型雙極性疾患（bipolar II disorder）須至少有一次輕躁症發作（hypomanic episode）加上一次輕鬱發作",
     "第二型雙極性疾患（bipolar II disorder）只要有一次輕躁症發作（hypomanic episode）即可"
    ],
    "a": 1,
@@ -968,7 +968,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "一位 32 歲男子，因使用毒品過量被朋友送至急診，當時意識不清（drowsiness）、對刺激反應差、 呼吸速度每分鐘不到 10 次、體溫攝氏 35.6 度、血壓 68/32 mmHg、心跳每分鐘 46 次，則此病人最可 能是下列何種物質中毒？",
+   "q": "一位 32 歲男子，因使用毒品過量被朋友送至急診，當時意識不清（drowsiness）、對刺激反應差、呼吸速度每分鐘不到 10 次、體溫攝氏 35.6 度、血壓 68/32 mmHg、心跳每分鐘 46 次，則此病人最可能是下列何種物質中毒？",
    "o": [
     "安非他命（amphetamine）",
     "K 他命（ketamine）",
@@ -1052,7 +1052,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "在內、外科病房常見病人出現譫妄（delirium），下列有關精神科醫師進行會診評估時應注意事項， 何者錯誤？",
+   "q": "在內、外科病房常見病人出現譫妄（delirium），下列有關精神科醫師進行會診評估時應注意事項，何者錯誤？",
    "o": [
     "詳細詢問病史，包括病人過去內、外科病史及用藥史",
     "判讀相關之實驗檢查數據",
@@ -1066,7 +1066,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "下列關於自殺的敘述，何者正確？ ①自殺死亡比率，女性大於男性 ②隨著年紀增加，自殺率逐 漸下降 ③情緒疾患、精神分裂症、酒癮的病人，其自殺風險皆高 ④企圖自殺者中，約 45%～80% 有情緒疾患問題 ⑤焦慮疾患與自殺並沒有關聯性",
+   "q": "下列關於自殺的敘述，何者正確？ ①自殺死亡比率，女性大於男性 ②隨著年紀增加，自殺率逐漸下降 ③情緒疾患、精神分裂症、酒癮的病人，其自殺風險皆高 ④企圖自殺者中，約 45%～80% 有情緒疾患問題 ⑤焦慮疾患與自殺並沒有關聯性",
    "o": [
     "①④⑤",
     "①③④",
@@ -1138,7 +1138,7 @@ window.APP_EXAM_PAPERS['doc-103-1-med4'] = {
    "type": "single",
    "q": "關於「心理治療之醫病關係」，下列那一個敘述中的醫師作為較恰當？",
    "o": [
-    "醫師為末期病人進行支持性心理治療，於治療順利終止後，僅有數日壽命之病人希望能與醫師最 後擁抱一次，醫師可以答應病人之要求",
+    "醫師為末期病人進行支持性心理治療，於治療順利終止後，僅有數日壽命之病人希望能與醫師最後擁抱一次，醫師可以答應病人之要求",
     "心理治療過程中，為了慶祝治療週年，醫師可以與病人相約共進晚餐、欣賞藝術表演",
     "心理治療過程中，醫師可以接受病人之理財建議，請病人代為投資股票",
     "心理治療過程中，醫師可以向病人透露自己過去的戀愛與離婚經驗，鼓勵病人勇於離婚"

@@ -497,7 +497,7 @@ window.APP_EXAM_PAPERS['opt-106-2-opt3'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "當遠距離隱斜位（phoria）為正眼位（orthophoria）或低外隱斜位（exophoria），近距離隱斜位為高度外隱斜位（ exophoria），AC/A 比值 偏低之情 形 下，以上 描 述為下列 何 種非斜視 雙 視覺眼異 常狀態（non-strabismic binocular vision anomalies）？",
+   "q": "當遠距離隱斜位（phoria）為正眼位（orthophoria）或低外隱斜位（exophoria），近距離隱斜位為高度外隱斜位（ exophoria），AC/A 比值偏低之情形下，以上描述為下列何種非斜視雙視覺眼異常狀態（non-strabismic binocular vision anomalies）？",
    "o": [
     "開散力過度",
     "內聚力過度",

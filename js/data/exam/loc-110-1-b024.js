@@ -46,7 +46,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b024'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "發掘程式中指令階層平行性（instruction-level parallelism）有助於提升程式執行效能，其可由硬體或是軟體 的機制來達成。下列何者需要依賴純軟體的方式，以發掘指令階層平行性進而提升程式效能？",
+   "q": "發掘程式中指令階層平行性（instruction-level parallelism）有助於提升程式執行效能，其可由硬體或是軟體的機制來達成。下列何者需要依賴純軟體的方式，以發掘指令階層平行性進而提升程式效能？",
    "o": [
     "很長指令字（Very Long Instruction Word, VLIW）架構",
     "超純量（superscalar）架構",
@@ -74,7 +74,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b024'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "管道式處理器（pipelined processor）在執行一道算術指令時，若該計算發生滿溢的狀況，最早可在那個階 段被偵測？",
+   "q": "管道式處理器（pipelined processor）在執行一道算術指令時，若該計算發生滿溢的狀況，最早可在那個階段被偵測？",
    "o": [
     "擷取（fetch）",
     "解碼（decode）",
@@ -116,7 +116,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b024'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "磁碟陣列（RAID）可分成不同等級，對於各不同等級的磁碟陣列至少需要幾顆磁碟機才能運作的條件，下 列敘述何者錯誤？",
+   "q": "磁碟陣列（RAID）可分成不同等級，對於各不同等級的磁碟陣列至少需要幾顆磁碟機才能運作的條件，下列敘述何者錯誤？",
    "o": [
     "RAID 0 至少需要 2 顆",
     "RAID 2 至少需要 2 顆",
@@ -144,7 +144,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b024'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "計算機中的記憶體可分為讀寫記憶體（Read Write Memory, RWM）與唯讀記憶體（Read Only Memory, ROM） ，常見的讀寫記憶體中又有動態隨機存取記憶體（Dynamic Random Access Memory, DRAM）與靜態 隨機存取記憶體（Static Random Access Memory, SRAM）。在現實世界中，下列敘述何者正確？",
+   "q": "計算機中的記憶體可分為讀寫記憶體（Read Write Memory, RWM）與唯讀記憶體（Read Only Memory, ROM） ，常見的讀寫記憶體中又有動態隨機存取記憶體（Dynamic Random Access Memory, DRAM）與靜態隨機存取記憶體（Static Random Access Memory, SRAM）。在現實世界中，下列敘述何者正確？",
    "o": [
     "唯讀記憶體為揮發性的",
     "計算機中的唯讀記憶體容量比讀寫記憶體小",
@@ -242,7 +242,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b024'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "布林函數 F(A, B, C, D) = Σm(1, 2, 5, 6, 9)+Σd(10, 11, 12, 13, 14, 15)，其中 d 為隨意項（don’t care），將 F 化 簡後，下列何者是其化簡後的結果？",
+   "q": "布林函數 F(A, B, C, D) = Σm(1, 2, 5, 6, 9)+Σd(10, 11, 12, 13, 14, 15)，其中 d 為隨意項（don’t care），將 F 化簡後，下列何者是其化簡後的結果？",
    "o": [
     "AB + AB",
     "AC + AC",
@@ -270,7 +270,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b024'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "雙向移位器（Bi-Directional Shifter）的設計中，除了 D 型正反器（D flip-flops）外，使用下列何種邏輯元 件最為適宜？",
+   "q": "雙向移位器（Bi-Directional Shifter）的設計中，除了 D 型正反器（D flip-flops）外，使用下列何種邏輯元件最為適宜？",
    "o": [
     "編碼器",
     "解碼器",
@@ -284,7 +284,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b024'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "計算機有許多不同的數碼系統來編輯數字，若以 84-2-1（84 負 2 負 1）碼來表示十進制數 58 時，答案 為何？",
+   "q": "計算機有許多不同的數碼系統來編輯數字，若以 84-2-1（84 負 2 負 1）碼來表示十進制數 58 時，答案為何？",
    "o": [
     "10111000",
     "10111010",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b024'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "若一個以列為主（Row-Major），8 列（Row）4 行（Column）的二維陣列 A，每個陣列元素占用一個記憶 體位址空間，已知 A[6][3]的記憶體位址為 1022，則 A[1][1] 的記憶體位址為何？",
+   "q": "若一個以列為主（Row-Major），8 列（Row）4 行（Column）的二維陣列 A，每個陣列元素占用一個記憶體位址空間，已知 A[6][3]的記憶體位址為 1022，則 A[1][1] 的記憶體位址為何？",
    "o": [
     "1000",
     "1001",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b024'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "最短剩餘時間優先（Shortest Remaining Time First, SRTF）排程法是作業系統中一種安排程序執行順序的方 法。假設有 5 個程序 P1、P2、P3、P4、P5，分別於時間 0、1、1、2、3 到達工作佇列，其所需的 CPU 執 行時間（CPU Burst Time）分別為 4、2、1、2、1，若以 SRTF 法排程，這 5 個程序的等待時間總和為何？",
+   "q": "最短剩餘時間優先（Shortest Remaining Time First, SRTF）排程法是作業系統中一種安排程序執行順序的方法。假設有 5 個程序 P1、P2、P3、P4、P5，分別於時間 0、1、1、2、3 到達工作佇列，其所需的 CPU 執行時間（CPU Burst Time）分別為 4、2、1、2、1，若以 SRTF 法排程，這 5 個程序的等待時間總和為何？",
    "o": [
     "10",
     "11",
@@ -424,7 +424,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b024'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "有一電腦系統支援虛擬記憶體（Virtual Memory）管理，此虛擬記憶體系統之平均分頁錯誤（Page Fault） 處理時間為 8 毫秒（ms） ，記憶體存取時間為 120 奈秒（ns） ，吾人若希望虛擬記憶體的有效記憶體存取時 間（Effective Memory-Access Time）不大於 130 奈秒，試算其分頁錯誤比率（Page Fault Rate）約不能高於 多少，若以頻率形式表示，相當於必須約高於每多少次記憶體存取才會發生一次分頁錯誤？（下列何者最 接近最小值）",
+   "q": "有一電腦系統支援虛擬記憶體（Virtual Memory）管理，此虛擬記憶體系統之平均分頁錯誤（Page Fault）處理時間為 8 毫秒（ms） ，記憶體存取時間為 120 奈秒（ns） ，吾人若希望虛擬記憶體的有效記憶體存取時間（Effective Memory-Access Time）不大於 130 奈秒，試算其分頁錯誤比率（Page Fault Rate）約不能高於多少，若以頻率形式表示，相當於必須約高於每多少次記憶體存取才會發生一次分頁錯誤？（下列何者最接近最小值）",
    "o": [
     "約 70 萬次",
     "約 80 萬次",
@@ -438,7 +438,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b024'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "如果想透過雲端計算（Cloud Computing）建置一個生物資訊資料庫給網際網路上的研究人員使用，使用的 是屬於雲端計算中的那一類服務？",
+   "q": "如果想透過雲端計算（Cloud Computing）建置一個生物資訊資料庫給網際網路上的研究人員使用，使用的是屬於雲端計算中的那一類服務？",
    "o": [
     "軟體即服務 Software as a Service（SaaS）",
     "平台即服務 Platform as a Service（PaaS）",
@@ -452,7 +452,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b024'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "某個 200 磁軌（編號 0..199）的磁碟中，其讀寫頭目前的位置在磁軌 100，且磁碟佇列（Disk Queue）中對 於磁碟磁軌存取的要求順序如下：65, 87, 4, 106, 187, 31, 145。若分別以 FCFS（First-Come, First-Served）、 SSTF（Shortest Seek Time First）、SCAN 演算法（讀寫頭往磁軌 0 的方向移動）來進行磁碟排程，則所有 三種方法會造成磁頭移動距離之總和為多少磁軌？",
+   "q": "某個 200 磁軌（編號 0..199）的磁碟中，其讀寫頭目前的位置在磁軌 100，且磁碟佇列（Disk Queue）中對於磁碟磁軌存取的要求順序如下：65, 87, 4, 106, 187, 31, 145。若分別以 FCFS（First-Come, First-Served）、 SSTF（Shortest Seek Time First）、SCAN 演算法（讀寫頭往磁軌 0 的方向移動）來進行磁碟排程，則所有三種方法會造成磁頭移動距離之總和為多少磁軌？",
    "o": [
     "963",
     "1116",
@@ -466,7 +466,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b024'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "在 UNIX 或 Linux 系統中，假設目前工作目錄是/usr/include/xorg，執行指令 cd .././..之後，工作目錄會變成 下列何者？",
+   "q": "在 UNIX 或 Linux 系統中，假設目前工作目錄是/usr/include/xorg，執行指令 cd .././..之後，工作目錄會變成下列何者？",
    "o": [
     "/",
     "/usr",
@@ -480,7 +480,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b024'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "動態記憶體配置（dynamic memory allocation）的演算法有很多種，如果系統不對可用記憶區塊的鏈接串列 （linked list）依區塊大小進行排序，那麼採用下列那一種演算法可以讓系統花在記憶區塊分配（memory allocation）的時間較少？",
+   "q": "動態記憶體配置（dynamic memory allocation）的演算法有很多種，如果系統不對可用記憶區塊的鏈接串列（linked list）依區塊大小進行排序，那麼採用下列那一種演算法可以讓系統花在記憶區塊分配（memory allocation）的時間較少？",
    "o": [
     "最佳適合（best-fit）",
     "最先適合（first-fit）",
@@ -550,7 +550,7 @@ window.APP_EXAM_PAPERS['loc-110-1-b024'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "假設各字母出現的機率 a 為 0.2、b 為 0.4、c 為 0.1、d 為 0.3，使用霍夫曼對 a、b、c、d 編碼後 b 的編碼 結果，可能為下列何者？",
+   "q": "假設各字母出現的機率 a 為 0.2、b 為 0.4、c 為 0.1、d 為 0.3，使用霍夫曼對 a、b、c、d 編碼後 b 的編碼結果，可能為下列何者？",
    "o": [
     "1",
     "01",

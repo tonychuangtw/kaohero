@@ -36,7 +36,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "q": "關於術中使用神經監測（neurologic monitors）的功用，下列敘述何者錯誤？",
    "o": [
     "神經監測（neurologic monitors）可以及早獲知可能的神經傷害，甚至及早處置",
-    "麻醉中維持良好的生理恆定（physiological homeostasis）與麻醉深度，可以增加神經監測的效度 （efficacy）",
+    "麻醉中維持良好的生理恆定（physiological homeostasis）與麻醉深度，可以增加神經監測的效度（efficacy）",
     "靜脈藥物中，ketamine 與 barbiturates 對腦波的影響類似",
     "somatosensory-evoked potentials（SSEP）、motor-evoked potentials（MEP）與 electromyogram （EMG）都可以使用在 spinal column 及 spinal cord 手術中的神經監測"
    ],
@@ -47,10 +47,10 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "麻醉手術中常有手術出血等各種情況，有關維護氧氣輸送（oxygen delivery）防止組織缺氧，下列敘述何者 正確？",
+   "q": "麻醉手術中常有手術出血等各種情況，有關維護氧氣輸送（oxygen delivery）防止組織缺氧，下列敘述何者正確？",
    "o": [
     "血氧飽和度（如以 Pulse oximetry, SpO2 監測）大於 90%，器官就不會有缺氧風險",
-    "大手術中肺動脈測得的血氧飽和度（SvO2, mixed venous oxygen saturation）可監測全身血氧供應是否足 夠，術中 SvO2 降低與術後後遺症相關",
+    "大手術中肺動脈測得的血氧飽和度（SvO2, mixed venous oxygen saturation）可監測全身血氧供應是否足夠，術中 SvO2 降低與術後後遺症相關",
     "發燒會導致 SvO2 升高",
     "疼痛控制不佳會導致 SvO2 升高"
    ],
@@ -63,7 +63,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "type": "single",
    "q": "下列有關吸入性麻醉劑的敘述，何者錯誤？",
    "o": [
-    "其最低肺泡濃度（minimum alveolar concentration）是指預防 50%患者在手術劃刀刺激下，產生動作 （movement）的麻醉劑濃度",
+    "其最低肺泡濃度（minimum alveolar concentration）是指預防 50%患者在手術劃刀刺激下，產生動作（movement）的麻醉劑濃度",
     "desflurane 在血液和身體組織中的低溶解度，導致其麻醉的快速誘導",
     "迅速增加 desflurane 的濃度，常導致心率下降",
     "sevoflurane 的無刺激性和肺泡濃度的迅速增加，使其成為平穩和快速誘導的絕佳選擇"
@@ -122,7 +122,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
     "可提供更有效率更即時的止痛",
     "可降低止痛藥物的總劑量",
     "不宜使用嗎啡以外的藥物",
-    "是一種 negative-feedback loop，病患感覺疼痛就會按壓止痛藥物按鈕；若病患疼痛降低，則不會自主按 壓止痛藥按鈕"
+    "是一種 negative-feedback loop，病患感覺疼痛就會按壓止痛藥物按鈕；若病患疼痛降低，則不會自主按壓止痛藥按鈕"
    ],
    "a": 2,
    "exp": "✅ (C) 這一句錯了：病患自控式止痛可以使用多種藥物——fentanyl、hydromorphone、oxycodone 等都常用，並非只能用嗎啡（腎功能不全者反而應避免嗎啡，因為代謝物會蓄積）。\n❌ (A) 這一項是對的：病人痛了自己按，不必等護理人員，止痛更即時。\n❌ (B) 這一項是對的：小劑量頻繁給藥可維持較穩定的血中濃度，總劑量往往較低。\n❌ (D) 這一項是對的：它本質上就是一個負回饋系統，也因此病人「想睡就按不動」成為內建的安全機制——這也是為什麼絕不可由家屬代按。\n📚 出處：Miller's Anesthesia, 9th ed., Acute Postoperative Pain；APS/ASA《Guidelines on the Management of Postoperative Pain》。"
@@ -163,7 +163,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "o": [
     "可能產生視網膜格子狀退化（lattice degeneration）或視網膜破洞，進而造成裂孔性視網膜剝離",
     "可能產生黃斑部脈絡膜新生血管（choroidal neovascularization），永久影響視力",
-    "高度近視產生併發症的風險，無法因為接受角膜近視雷射手術而降低，只有利用白內障水晶體置換手術才能 將風險去除",
+    "高度近視產生併發症的風險，無法因為接受角膜近視雷射手術而降低，只有利用白內障水晶體置換手術才能將風險去除",
     "高度近視可能會產生黃斑部視網膜分裂症（retinoschisis），玻璃體內注射抗血管內皮生長因子（anti- vascular endothelial growth factor）通常是沒用的"
    ],
    "a": 2,
@@ -231,7 +231,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "type": "single",
    "q": "有關弱視之敘述，下列何者錯誤？",
    "o": [
-    "遠視 400 度的小朋友比近視 400 度的小朋友容易有弱視，是因為小孩子的調節力（accommodation power） 比成人弱",
+    "遠視 400 度的小朋友比近視 400 度的小朋友容易有弱視，是因為小孩子的調節力（accommodation power）比成人弱",
     "近視 400 度的眼球，其遠點（不戴矯正眼鏡、不作調節的狀況下能清楚視物的最遠距離）位在眼前 25 公分",
     "弱視的人視物會有 crowding phenomenon，用單一視標測量的視力會比較好",
     "弱視的治療包括光學矯正、遮蔽好眼、或是用藥物模糊好眼（penalization）"
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "41 歲男性，左下側牙齦無痛性潰瘍約四個多月，一個月前開始左側頸部摸到迅速腫大的硬塊，視診發現該橢 圓形潰瘍病灶位於牙齦，最長徑約 3 公分，觸診左頸發現 3 顆各約 2 乘 2 乘 2 公分，堅硬、表面不規則、無 法移動的腫塊。經牙齦切片病理檢查，確定診斷為分化良好的鱗狀上皮癌，在無遠端移轉的狀況下，下列何 種治療最適當？",
+   "q": "41 歲男性，左下側牙齦無痛性潰瘍約四個多月，一個月前開始左側頸部摸到迅速腫大的硬塊，視診發現該橢圓形潰瘍病灶位於牙齦，最長徑約 3 公分，觸診左頸發現 3 顆各約 2 乘 2 乘 2 公分，堅硬、表面不規則、無 法移動的腫塊。經牙齦切片病理檢查，確定診斷為分化良好的鱗狀上皮癌，在無遠端移轉的狀況下，下列何種治療最適當？",
    "o": [
     "進行廣泛性切除口內病灶及左側頸部淋巴腺廓清手術",
     "放射線治療及化學治療",
@@ -301,7 +301,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "type": "single",
    "q": "關於鼻閥（nasal valve），下列敘述何者錯誤？",
    "o": [
-    "外鼻閥（external nasal valve）由鼻小柱（columella）、鼻翼邊緣（alar rim）與鼻檻（nasal sill） 所構成",
+    "外鼻閥（external nasal valve）由鼻小柱（columella）、鼻翼邊緣（alar rim）與鼻檻（nasal sill）所構成",
     "外鼻閥（external nasal valve）是整個鼻道最狹窄的地方",
     "內鼻閥（internal nasal valve）位於鼻前庭（vestibule）後約 1.3 公分處",
     "內鼻閥（internal nasal valve）狹窄所造成的鼻塞，可以透過 modified Cottle maneuver 來評估"
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "35 歲女性國小老師，近年來聲音品質逐漸變差，說話吃力，咽喉常有乾、緊、痛等症狀，經喉內視鏡檢查如 下圖，後續治療下列何者最適當？",
+   "q": "35 歲女性國小老師，近年來聲音品質逐漸變差，說話吃力，咽喉常有乾、緊、痛等症狀，經喉內視鏡檢查如下圖，後續治療下列何者最適當？",
    "o": [
     "上消化道內視鏡檢查以排除胃食道逆流之可能",
     "口服抗生素 1 週後回診追蹤",
@@ -356,7 +356,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "小珍今年 6 歲，去年在醫院做的純音聽力檢查正常。前天感冒發燒，覺得一耳聽力變差，而且疼痛有悶脹 感，耳鏡檢查所見如下。請依序回答下列三題。 最可能診斷為何？",
+   "q": "小珍今年 6 歲，去年在醫院做的純音聽力檢查正常。前天感冒發燒，覺得一耳聽力變差，而且疼痛有悶脹感，耳鏡檢查所見如下。請依序回答下列三題。 最可能診斷為何？",
    "o": [
     "右側急性中耳炎",
     "右側慢性中耳炎",
@@ -403,7 +403,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "某產婦於陰道分娩後發現會陰部有裂傷，此傷口涵蓋了皮膚、陰道黏膜、會陰體（perineal body）、肛門括 約肌（anal sphincter）。這屬於第幾度裂傷？",
+   "q": "某產婦於陰道分娩後發現會陰部有裂傷，此傷口涵蓋了皮膚、陰道黏膜、會陰體（perineal body）、肛門括約肌（anal sphincter）。這屬於第幾度裂傷？",
    "o": [
     "第一度",
     "第二度",
@@ -445,7 +445,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "一位年輕婦女，因慢性下腹痛而接受腹腔鏡進一步檢查於插管麻醉後，置放導尿管（Foley's catheter）排 空膀胱內尿液。腹腔鏡初步骨盆腔診視之情形如圖所示，標示＊處之解剖名稱為：",
+   "q": "一位年輕婦女，因慢性下腹痛而接受腹腔鏡進一步檢查於插管麻醉後，置放導尿管（Foley's catheter）排空膀胱內尿液。腹腔鏡初步骨盆腔診視之情形如圖所示，標示＊處之解剖名稱為：",
    "o": [
     "子宮薦椎韌帶（uterosacral ligament）",
     "圓韌帶（round ligament）",
@@ -517,7 +517,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "40 歲的病患，子宮頸切片是 cervical intraepithelial neoplasia 2（CIN 2）時， 下一步處置何者最適 當？",
+   "q": "40 歲的病患，子宮頸切片是 cervical intraepithelial neoplasia 2（CIN 2）時， 下一步處置何者最適當？",
    "o": [
     "半年抹片追蹤一次",
     "全子宮切除",
@@ -559,7 +559,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "婦產科醫學中，有一種檢查利用胎兒紅血球含有胎兒血紅素（hemoglobin F），而胎兒血紅素對酸性染劑有 較高的抗性（acid elution test），而能夠與母血紅血球做出區別；使得胎兒紅血球被染為紅色，而母血紅 血球成為透明如鬼魅般（ghosts）的存在，這樣的檢查被稱作 Kleihauer–Betke test（K-B test），結果 如圖所示。這種檢查通常是檢驗何種疾病？",
+   "q": "婦產科醫學中，有一種檢查利用胎兒紅血球含有胎兒血紅素（hemoglobin F），而胎兒血紅素對酸性染劑有較高的抗性（acid elution test），而能夠與母血紅血球做出區別；使得胎兒紅血球被染為紅色，而母血紅血球成為透明如鬼魅般（ghosts）的存在，這樣的檢查被稱作 Kleihauer–Betke test（K-B test），結果如圖所示。這種檢查通常是檢驗何種疾病？",
    "o": [
     "雙胞胎輸血症候群（twin-twin transfusion syndrome）",
     "羊水栓塞（amniotic fluid embolism）",
@@ -574,7 +574,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "33 歲王小姐，G3P2、第一胎於 5 年前足月陰道生產，第二胎於 2 年前因前置胎盤接受剖腹生產，目前懷孕第 三胎，胎位為正常頭位。關於本次生產方式的諮詢，下列何者錯誤？",
+   "q": "33 歲王小姐，G3P2、第一胎於 5 年前足月陰道生產，第二胎於 2 年前因前置胎盤接受剖腹生產，目前懷孕第三胎，胎位為正常頭位。關於本次生產方式的諮詢，下列何者錯誤？",
    "o": [
     "曾經陰道生產過，這胎嘗試陰道生產的成功率明顯提高",
     "若考慮陰道生產，因有子宮破裂的風險，建議到有完整急救設備並可隨時緊急剖婦產的醫院待產",
@@ -616,7 +616,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "36 歲 G3P1 孕婦，第一胎曾經因產前乙型鏈球菌（group-B streptococcus, GBS）篩檢呈現菌落反應 （colonization），而於待產時接受抗生素預防性治療（intrapartum antibiotic prophylaxis），新生兒 出生後並未發生乙型鏈球菌感染症。此次懷孕最適當的處置為：",
+   "q": "36 歲 G3P1 孕婦，第一胎曾經因產前乙型鏈球菌（group-B streptococcus, GBS）篩檢呈現菌落反應（colonization），而於待產時接受抗生素預防性治療（intrapartum antibiotic prophylaxis），新生兒出生後並未發生乙型鏈球菌感染症。此次懷孕最適當的處置為：",
    "o": [
     "妊娠初期（first trimester）進行生殖道 GBS 篩檢",
     "妊娠初期進行尿液的 GBS 培養檢驗",
@@ -630,7 +630,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "雙胞胎妊娠合併子宮內單一胎兒死亡（twins with death of one fetus）狀況時；下列何者不是影響存活胎 兒罹病狀況（morbidity）發生與否或嚴重度的因素？",
+   "q": "雙胞胎妊娠合併子宮內單一胎兒死亡（twins with death of one fetus）狀況時；下列何者不是影響存活胎兒罹病狀況（morbidity）發生與否或嚴重度的因素？",
    "o": [
     "死胎發生胎兒死亡的懷孕週數",
     "導致死胎之胎兒死亡的原因",
@@ -644,7 +644,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "27 歲 G1P0 懷孕 38 週孕婦，因下腹部疼痛合併子宮收縮前來求診，到院時血壓 160/110 mmHg，尿蛋白 4+， 血清穀草轉氨酶 AST 308 U/L，血小板數 60,000/uL，經診斷為重度子癇前症。醫師建議此位孕婦住院並給予 硫酸鎂（magnesium sulfate， MgSO4）治療。對此一疾病，給予硫酸鎂處方的主要目的是：",
+   "q": "27 歲 G1P0 懷孕 38 週孕婦，因下腹部疼痛合併子宮收縮前來求診，到院時血壓 160/110 mmHg，尿蛋白 4+，血清穀草轉氨酶 AST 308 U/L，血小板數 60,000/uL，經診斷為重度子癇前症。醫師建議此位孕婦住院並給予硫酸鎂（magnesium sulfate， MgSO4）治療。對此一疾病，給予硫酸鎂處方的主要目的是：",
    "o": [
     "預防痙攣",
     "控制高血壓",
@@ -658,7 +658,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "25 歲 G2P1 孕婦，妊娠 13 週，因外陰搔癢求診。尿液細菌培養檢驗出現 100,000 cfu/mL 大腸桿菌（E. Coli），並無其他性傳染疾病徵候。此孕婦並無解尿困難、解尿疼痛、頻尿及漏尿症狀；亦無下腹部及腰部 壓痛、疼痛症狀，體溫正常，此時的最適當處置為：",
+   "q": "25 歲 G2P1 孕婦，妊娠 13 週，因外陰搔癢求診。尿液細菌培養檢驗出現 100,000 cfu/mL 大腸桿菌（E. Coli），並無其他性傳染疾病徵候。此孕婦並無解尿困難、解尿疼痛、頻尿及漏尿症狀；亦無下腹部及腰部壓痛、疼痛症狀，體溫正常，此時的最適當處置為：",
    "o": [
     "不需治療",
     "出現泌尿道感染症狀時開始治療",
@@ -686,7 +686,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "骨盆陰道檢查時，將 ring forceps 以 45 度角度伸入陰道，並將兩圓孔端張開置放於 lateral fornix，可作 為何種骨盆缺陷之區分？",
+   "q": "骨盆陰道檢查時，將 ring forceps 以 45 度角度伸入陰道，並將兩圓孔端張開置放於 lateral fornix，可作為何種骨盆缺陷之區分？",
    "o": [
     "直腸膨出（rectocele）",
     "尿道膨出（urethrocele）",
@@ -784,7 +784,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "在以 clomiphene 藥物誘發排卵的不孕症治療過程中，若發現有抗性仍然無法順利排卵時，下列何種處理不列 入考慮？",
+   "q": "在以 clomiphene 藥物誘發排卵的不孕症治療過程中，若發現有抗性仍然無法順利排卵時，下列何種處理不列入考慮？",
    "o": [
     "配合 metformin 治療",
     "以 aromatase inhibitors 治療",
@@ -826,7 +826,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "一位脊髓損傷患者，四肢都沒有任何動作，進行肛門指診時發現有自主性收縮，且第四及第五薦髓皮節是有 感覺的，根據美國脊髓損傷協會（Americian spinal injury association, ASIA）的分類標準，其等級應 為？",
+   "q": "一位脊髓損傷患者，四肢都沒有任何動作，進行肛門指診時發現有自主性收縮，且第四及第五薦髓皮節是有感覺的，根據美國脊髓損傷協會（Americian spinal injury association, ASIA）的分類標準，其等級應為？",
    "o": [
     "ASIA A",
     "ASIA B",
@@ -854,7 +854,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是篩檢人類神經肌肉交接處疾病（neuromuscular junction disorders），最常用的電學診斷方 法？",
+   "q": "下列何者是篩檢人類神經肌肉交接處疾病（neuromuscular junction disorders），最常用的電學診斷方法？",
    "o": [
     "神經傳導（nerve conduction）檢查",
     "肌肉激發電刺激（muscle excitability）檢查",
@@ -882,7 +882,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "類風濕性關節炎的晚期手指常有種種變形，關於鈕扣孔變形（buttonhole deformity），下列敘述何者正 確？",
+   "q": "類風濕性關節炎的晚期手指常有種種變形，關於鈕扣孔變形（buttonhole deformity），下列敘述何者正確？",
    "o": [
     "與手指伸肌肌腱之中央腱（central tendon）斷裂有關",
     "近端指間關節呈現伸直（extension）狀態",
@@ -896,7 +896,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列四種頸部裝具（cervical orthosis），對於頸部側彎（lateral bending）及轉動（rotation）的限制 程度有最好的效果？",
+   "q": "下列四種頸部裝具（cervical orthosis），對於頸部側彎（lateral bending）及轉動（rotation）的限制程度有最好的效果？",
    "o": [
     "海綿頸圈（soft collar）",
     "費城頸圈（Philadelphia collar）",
@@ -924,7 +924,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "關於肺部復健（pulmonary rehabilitation）中的運動處方（exercise prescription）的描述，下列何者錯 誤？",
+   "q": "關於肺部復健（pulmonary rehabilitation）中的運動處方（exercise prescription）的描述，下列何者錯誤？",
    "o": [
     "有氧運動訓練（aerobic exercise）是肺部復健中重要的一環",
     "在接受肺部復健前可接受完整的心肺運動測試（cardiopulmonary exercise testing）",
@@ -1008,7 +1008,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "巴氏量表（Barthel index）是用來評估日常生活功能（activities of daily living）的量表，其內容不包 含：",
+   "q": "巴氏量表（Barthel index）是用來評估日常生活功能（activities of daily living）的量表，其內容不包含：",
    "o": [
     "移位（transfer）",
     "上下樓梯（stair climbing）",
@@ -1037,7 +1037,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "49 歲男性病人，主訴左肘關節疼痛，尤其在橈側（radial side），灰階及彩色杜卜勒超音波檢查如圖，最 可能診斷為何？",
+   "q": "49 歲男性病人，主訴左肘關節疼痛，尤其在橈側（radial side），灰階及彩色杜卜勒超音波檢查如圖，最可能診斷為何？",
    "o": [
     "高爾夫球肘（golfer's elbow）",
     "網球肘（tennis elbow）",
@@ -1080,7 +1080,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "15 歲女性，因右眼開始視力模糊看不清楚至急診。檢查發現右眼轉動時有明顯疼痛現象，右眼視力為 0.4， 且有視乳突水腫，左眼檢查均正常。下列何者是最可能診斷？",
+   "q": "15 歲女性，因右眼開始視力模糊看不清楚至急診。檢查發現右眼轉動時有明顯疼痛現象，右眼視力為 0.4，且有視乳突水腫，左眼檢查均正常。下列何者是最可能診斷？",
    "o": [
     "視神經炎（optic neuritis）",
     "巨細胞病毒視網膜炎（cytomegalovirus retinitis）",
@@ -1108,7 +1108,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "28 歲的佳華已有一個 3 歲的女兒，健康活潑，佳華的公婆一直希望她能再生一個兒子。佳華於 6 個月前懷 孕，身體狀況及胎兒情形均很好，但她仍然擔心孩子是否正常。懷孕 24 週時要求婦產科醫師為她做羊水穿刺 及染色體檢查，一週後染色體檢查結果顯示為 XY，但有三個第 21 對染色體（trisomy 21），佳華和她先生 討論後決定要墮胎。以下作法何者最不恰當？",
+   "q": "28 歲的佳華已有一個 3 歲的女兒，健康活潑，佳華的公婆一直希望她能再生一個兒子。佳華於 6 個月前懷孕，身體狀況及胎兒情形均很好，但她仍然擔心孩子是否正常。懷孕 24 週時要求婦產科醫師為她做羊水穿刺 及染色體檢查，一週後染色體檢查結果顯示為 XY，但有三個第 21 對染色體（trisomy 21），佳華和她先生討論後決定要墮胎。以下作法何者最不恰當？",
    "o": [
     "立刻依法進行墮胎手術",
     "向他們說明此時期胎兒出生後已有存活的機會及墮胎手術的步驟有那些",
@@ -1122,10 +1122,10 @@ window.APP_EXAM_PAPERS['doc-109-2-med6'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "王醫師是第二年的住院醫師，相當優秀而認真，主治醫師楊醫師指導他寫了一篇論文。當王醫師論文已經完 稿，正準備投稿時，同科的陳主任要求王醫師將該篇論文原本的通訊作者楊醫師，改為陳主任自己。王醫師 剛好將來想選擇該科做為次專科，因此對於陳主任的要求覺得很困擾。王醫師應該怎麼做較合適？",
+   "q": "王醫師是第二年的住院醫師，相當優秀而認真，主治醫師楊醫師指導他寫了一篇論文。當王醫師論文已經完稿，正準備投稿時，同科的陳主任要求王醫師將該篇論文原本的通訊作者楊醫師，改為陳主任自己。王醫師剛好將來想選擇該科做為次專科，因此對於陳主任的要求覺得很困擾。王醫師應該怎麼做較合適？",
    "o": [
     "按照陳主任的指示，將通訊作者改為陳主任，因為陳主任本來就是該科的主任，擔任指導作者理所當然",
-    "按照陳主任的指示，將通訊作者改為陳主任，因為陳主任對於王醫師將來的選科相當重要，絕對不能得罪陳 主任",
+    "按照陳主任的指示，將通訊作者改為陳主任，因為陳主任對於王醫師將來的選科相當重要，絕對不能得罪陳主任",
     "仍然將原本指導論文寫作的楊醫師列為通訊作者，因為楊醫師的相關學術領域人脈較好，論文比較容易被接 受",
     "仍然將原本指導論文寫作的楊醫師列為通訊作者，因為論文本來就是楊醫師指導而寫成"
    ],

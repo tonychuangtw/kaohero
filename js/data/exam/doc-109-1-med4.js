@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "1歲女童高燒3天並有輕微咳嗽，懸壅垂與舌顎交界處（Uvulopalatoglossal junction）有紅色小斑或出血點 （Nagayama spots），第4天開始出現紅疹後不再發燒，同時出現輕微腹瀉，此女童最可能是被下列何種病原體 感染？",
+   "q": "1歲女童高燒3天並有輕微咳嗽，懸壅垂與舌顎交界處（Uvulopalatoglossal junction）有紅色小斑或出血點（Nagayama spots），第4天開始出現紅疹後不再發燒，同時出現輕微腹瀉，此女童最可能是被下列何種病原體感染？",
    "o": [
     "麻疹病毒（Measles）",
     "呼吸道融合病毒（Respiratory syncytial virus）",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "3歲女童發燒2天、喉嚨痛、流口水、胃口不佳，口腔前部無異常、後咽壁有潰瘍，且合併有手掌腳掌皮疹。最 可能的診斷是：",
+   "q": "3歲女童發燒2天、喉嚨痛、流口水、胃口不佳，口腔前部無異常、後咽壁有潰瘍，且合併有手掌腳掌皮疹。最可能的診斷是：",
    "o": [
     "疱疹性齒齦口腔炎（Herpetic gingivostomatitis）",
     "手足口症（Hand-foot-and-mouth disease）",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "一個新生兒出生後第5分鐘時呈現心跳每分鐘75次、呼吸緩慢不規則、全身發紺（Cyanosis）、上肢體有些微 彎曲但下肢體軟趴、對抽痰刺激僅有皺眉反應。根據你的評估Apgar score是幾分？",
+   "q": "一個新生兒出生後第5分鐘時呈現心跳每分鐘75次、呼吸緩慢不規則、全身發紺（Cyanosis）、上肢體有些微彎曲但下肢體軟趴、對抽痰刺激僅有皺眉反應。根據你的評估Apgar score是幾分？",
    "o": [
     "2",
     "4",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "在兒童便秘的病史或身體評估時發現紅旗（Red-flags）徵象時，應積極診斷有無器質性病變。下列現象何者 不屬於紅旗徵象？",
+   "q": "在兒童便秘的病史或身體評估時發現紅旗（Red-flags）徵象時，應積極診斷有無器質性病變。下列現象何者不屬於紅旗徵象？",
    "o": [
     "出生後48小時未排出胎便（Delayed meconium passage）",
     "糞便有潛血反應（Occult blood in stool）",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "10歲女童突發四肢無力至急診。血壓100/60 mmHg，血液檢查：肌酸酐（Creatinine）0.6 mg/dL，鉀離子為2.2 mmol/L，鈉離子為138 mmol/L，氯離子為96 mmol/L，鎂離子為1.3 mg/dL（正常值為1.6～2.4 mg/dL），血中 pH值為7.56，重碳酸根離子（HCO3⁻）為30 mmol/L。尿鈣與尿肌酸酐比值（Urine Ca/Cr）為0.1，女童最可能 的診斷為：",
+   "q": "10歲女童突發四肢無力至急診。血壓100/60 mmHg，血液檢查：肌酸酐（Creatinine）0.6 mg/dL，鉀離子為2.2 mmol/L，鈉離子為138 mmol/L，氯離子為96 mmol/L，鎂離子為1.3 mg/dL（正常值為1.6～2.4 mg/dL），血中 pH值為7.56，重碳酸根離子（HCO3⁻）為30 mmol/L。尿鈣與尿肌酸酐比值（Urine Ca/Cr）為0.1，女童最可能的診斷為：",
    "o": [
     "第一型腎小管酸血症（Renal tubular acidosis, type I）",
     "吉特曼症候群（Gitelman syndrome）",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "6個月大男嬰因泌尿道感染合併敗血症，之後安排VCUG（Voiding cystourethrogram）檢查結果如附圖。下列 敘述何者錯誤？",
+   "q": "6個月大男嬰因泌尿道感染合併敗血症，之後安排VCUG（Voiding cystourethrogram）檢查結果如附圖。下列敘述何者錯誤？",
    "o": [
     "要進一步做鎝-99m-DMSA腎皮質掃描",
     "要考慮是因膀胱異常導致的次發性（Secondary）膀胱輸尿管逆流",
@@ -272,7 +272,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "生長激素注射用於促進身高的效果，於下列何種疾病有最多的實證醫學證據支持，且同時符合美國FDA及臺 灣健保給付標準？",
+   "q": "生長激素注射用於促進身高的效果，於下列何種疾病有最多的實證醫學證據支持，且同時符合美國FDA及臺灣健保給付標準？",
    "o": [
     "透納氏症（Turner syndrome）",
     "CATCH 22症候群（CATCH 22 syndrome）",
@@ -286,7 +286,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "兒童佝僂症（Rickets）常因體內鈣磷代謝異常所導致，下列那一項致病機轉所造成的佝僂症與其他最不相 同？",
+   "q": "兒童佝僂症（Rickets）常因體內鈣磷代謝異常所導致，下列那一項致病機轉所造成的佝僂症與其他最不相同？",
    "o": [
     "慢性腎臟病（Chronic kidney disease）",
     "低血磷佝僂症（Hypophosphatemic rickets）",
@@ -328,7 +328,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "10歲孩童參加喜宴，忽然覺得呼吸困難、眼睛四周及口唇血管水腫、同時全身癢及吞嚥困難，立即轉送至急 診室，下列何者是最適合的立即性處置？",
+   "q": "10歲孩童參加喜宴，忽然覺得呼吸困難、眼睛四周及口唇血管水腫、同時全身癢及吞嚥困難，立即轉送至急診室，下列何者是最適合的立即性處置？",
    "o": [
     "注射腎上腺素（Epinephrine）",
     "注射類固醇",
@@ -456,7 +456,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "3歲男童因過度肥胖而就診，出生時的基本新生兒篩檢無異常，亦無新生兒低張力的過去病史。家族史無特殊 肥胖體質。身體診察發現手腳皆有軸後多指（趾）症（post-axial polydactyly）、外生殖器短小發育不良、眼 底呈現色素病變，此男童最有可能患有下列何種疾病？",
+   "q": "3歲男童因過度肥胖而就診，出生時的基本新生兒篩檢無異常，亦無新生兒低張力的過去病史。家族史無特殊肥胖體質。身體診察發現手腳皆有軸後多指（趾）症（post-axial polydactyly）、外生殖器短小發育不良、眼底呈現色素病變，此男童最有可能患有下列何種疾病？",
    "o": [
     "Bardet-Biedl syndrome",
     "Noonan syndrome",
@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "皮膚病灶的臨床及病理的發現如圖所示，胸部X片發現有雙側肺門淋巴結腫大，下列何者為最可能的皮膚疾 病？",
+   "q": "皮膚病灶的臨床及病理的發現如圖所示，胸部X片發現有雙側肺門淋巴結腫大，下列何者為最可能的皮膚疾病？",
    "o": [
     "類肉芽腫 （sarcoidosis）",
     "結核病 （tuberculosis）",
@@ -602,8 +602,8 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "o": [
     "最常見的臨床表現狼瘡性脂肪炎（lupus panniculitis）",
     "凍瘡型紅斑性狼瘡（chilblain lupus erythematosus）好發於冬季低溫季節，常發生在軀幹部位",
-    "典型的圓盤型紅斑性狼瘡（classic discoid lupus erythematosus）病人大約只有5%最後會演變成全身型紅斑性 狼瘡（systemic lupus erythematosus）",
-    "肥厚型紅斑性狼瘡（hypertrophic discoid lupus erythematosus）是因為真皮有黏液素（mucin）沉積，才造成 肥厚外觀"
+    "典型的圓盤型紅斑性狼瘡（classic discoid lupus erythematosus）病人大約只有5%最後會演變成全身型紅斑性狼瘡（systemic lupus erythematosus）",
+    "肥厚型紅斑性狼瘡（hypertrophic discoid lupus erythematosus）是因為真皮有黏液素（mucin）沉積，才造成肥厚外觀"
    ],
    "a": 2,
    "exp": "✅ (C) 典型的圓盤型紅斑性狼瘡病人中，只有約 5%（部分文獻至 10%）最終會進展為全身型紅斑性狼瘡，因此多數屬於單純的皮膚型病灶，但仍需追蹤。\n❌ (A) 慢性皮膚型狼瘡中最常見的是典型圓盤型，狼瘡性脂肪炎相對罕見。\n❌ (B) 凍瘡型狼瘡好發於「肢端」——手指、腳趾、鼻尖、耳廓等末梢受寒處，不是軀幹。\n❌ (D) 肥厚型圓盤狼瘡的厚重外觀來自明顯的角化過度與表皮增生；真皮黏液素沉積是「腫脹型（tumid）」狼瘡的特徵。\n📚 出處：Fitzpatrick's Dermatology, 9th ed., Ch. Lupus Erythematosus（Cutaneous lupus subsets）。"
@@ -641,7 +641,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "48歲男性罹患高血壓多年，沒有規則服藥。在工作中，突然感覺右臂、右腿及右臉麻木（numbness），但沒 有明顯的無力（weakness），最可能的病灶位置（lesion site）在何處？",
+   "q": "48歲男性罹患高血壓多年，沒有規則服藥。在工作中，突然感覺右臂、右腿及右臉麻木（numbness），但沒有明顯的無力（weakness），最可能的病灶位置（lesion site）在何處？",
    "o": [
     "右側丘腦（right thalamus）",
     "左側丘腦（left thalamus）",
@@ -655,7 +655,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "磁振造影（MRI）在臨床運用中，對於接近大腦皮質（cortical）或是腦室（ventricle）旁的腦部梗塞，下列何 種序列（sequences）可提供最高敏感度將病灶突顯出來？",
+   "q": "磁振造影（MRI）在臨床運用中，對於接近大腦皮質（cortical）或是腦室（ventricle）旁的腦部梗塞，下列何種序列（sequences）可提供最高敏感度將病灶突顯出來？",
    "o": [
     "T1-weighted imaging",
     "T2-weighted imaging",
@@ -687,7 +687,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "o": [
     "是成人最常見的癲癇症候群（epilepsy syndrome）",
     "癲癇發生區（epileptogenic region）通常和外側顳葉結構（lateral temporal lobe structures）有關",
-    "對藥物反應不佳的病人可接受顳葉切除術，大約一半的病人可以在一年後達到癲癇不發作（seizure free）的 療效",
+    "對藥物反應不佳的病人可接受顳葉切除術，大約一半的病人可以在一年後達到癲癇不發作（seizure free）的療效",
     "海馬回硬化（hippocampus sclerosis）是顳葉癲癇主要病因之一"
    ],
    "a": 1,
@@ -711,7 +711,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "36歲男性，主訴近2年每年冬天都有持續2個月，在後眼窩劇烈疼痛，固定每晚發作，且時間約15分鐘到3小時 不等，每次痛起來都會有單側流淚和眼睛紅的情形。此病人最可能的診斷是：",
+   "q": "36歲男性，主訴近2年每年冬天都有持續2個月，在後眼窩劇烈疼痛，固定每晚發作，且時間約15分鐘到3小時不等，每次痛起來都會有單側流淚和眼睛紅的情形。此病人最可能的診斷是：",
    "o": [
     "偏頭痛（migraine）",
     "叢發性頭痛（cluster headache）",
@@ -739,7 +739,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "一位52歲男性因為重複問一樣的問題被送來急診，該病人過去有偏頭痛之病史，最近並無外傷病史。身體檢 查發現此患者仍有警覺性及對人的定向感，注意力、遠程記憶（remote memory）及語言功能都還正常，常規 之實驗室檢查結果都正常。該患者7小時後，症狀自然緩解。最可能的診斷是：",
+   "q": "一位52歲男性因為重複問一樣的問題被送來急診，該病人過去有偏頭痛之病史，最近並無外傷病史。身體檢查發現此患者仍有警覺性及對人的定向感，注意力、遠程記憶（remote memory）及語言功能都還正常，常規之實驗室檢查結果都正常。該患者7小時後，症狀自然緩解。最可能的診斷是：",
    "o": [
     "短暫性全面腦失憶（transient global amnesia）",
     "基底偏頭痛（basilar migraine）",
@@ -753,7 +753,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "巴金森氏病人服用左多巴（levodopa）者，會比服用多巴胺促效劑（dopamine agonist）者容易出現下列何種 副作用？",
+   "q": "巴金森氏病人服用左多巴（levodopa）者，會比服用多巴胺促效劑（dopamine agonist）者容易出現下列何種副作用？",
    "o": [
     "異動症（dyskinesia）",
     "肢體水腫",
@@ -795,7 +795,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列分泌何種荷爾蒙的腦下垂體腺瘤（hormone-secreting pituitary adenoma），可以考慮服用多巴胺促效劑 （dopamine agonist）治療？",
+   "q": "下列分泌何種荷爾蒙的腦下垂體腺瘤（hormone-secreting pituitary adenoma），可以考慮服用多巴胺促效劑（dopamine agonist）治療？",
    "o": [
     "促甲狀腺激素（thyroid-stimulating hormone, TSH）",
     "促腎上腺皮質激素（adrenocorticotropic hormone, ACTH）",
@@ -809,7 +809,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "42歲男性，沒有糖尿病及慢性器官衰竭病史；15天前曾有2天腹瀉，緊接著雙腳腳底有麻刺感，逐漸轉為麻 木，沿著腳底一路麻到膝蓋，也發現兩側小腿的肌肉鬆垮及力量減弱，雙手使用筷子及扭瓶蓋的動作也變困 難。下列有關病患的診斷臆測，何者最為正確？",
+   "q": "42歲男性，沒有糖尿病及慢性器官衰竭病史；15天前曾有2天腹瀉，緊接著雙腳腳底有麻刺感，逐漸轉為麻木，沿著腳底一路麻到膝蓋，也發現兩側小腿的肌肉鬆垮及力量減弱，雙手使用筷子及扭瓶蓋的動作也變困難。下列有關病患的診斷臆測，何者最為正確？",
    "o": [
     "右側中大腦動脈的大面積中風",
     "遺傳性運動及感覺神經病變",
@@ -921,7 +921,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "有關急性壓力疾患（acute stress disorder）及創傷後壓力症候群（posttraumatic stress disorder）之敘述，下列何 者錯誤？",
+   "q": "有關急性壓力疾患（acute stress disorder）及創傷後壓力症候群（posttraumatic stress disorder）之敘述，下列何者錯誤？",
    "o": [
     "急性壓力疾患之症狀若超過一個月以上則需考慮診斷可能為創傷後壓力症候群",
     "創傷後壓力症候群治療合併藥物治療及心理治療是有助益的",
@@ -935,7 +935,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "一位35歲男性卡車司機，一向身體健康，這2年來因須開長途夜車而吸食安非他命，最近兩週產生明顯之聽幻 覺及被害妄想、易躁動（agitation）且易怒而打傷同事，下列何者錯誤？",
+   "q": "一位35歲男性卡車司機，一向身體健康，這2年來因須開長途夜車而吸食安非他命，最近兩週產生明顯之聽幻覺及被害妄想、易躁動（agitation）且易怒而打傷同事，下列何者錯誤？",
    "o": [
     "宜停止使用安非他命",
     "可短期使用抗精神病劑，如haloperidol",
@@ -982,7 +982,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
     "至少有部分過動、衝動難控制、注意力不集中的症狀在7歲之前即已出現",
     "只要有部分症狀在一個情境中出現就算",
     "症狀必須造成明顯的社交、學業或工作功能的損害",
-    "必須和廣泛性發展障礙（pervasive developmental disorder）、思覺失調症（schizophrenia）、其他精神病 態、情緒疾患、焦慮症、解離症、人格疾患作區辨"
+    "必須和廣泛性發展障礙（pervasive developmental disorder）、思覺失調症（schizophrenia）、其他精神病態、情緒疾患、焦慮症、解離症、人格疾患作區辨"
    ],
    "a": 1,
    "exp": "✅ (B) 錯的是這一項：注意力不足過動症要求症狀必須出現在「兩個以上的情境」（例如同時在學校與家中），這是為了與情境特定的行為問題區分——只在單一情境出現並不符合診斷。\n❌ (A) 部分症狀須在幼年即出現（DSM-IV 訂為 7 歲前，DSM-5 放寬至 12 歲前），本敘述採舊版標準但方向正確。\n❌ (C) 症狀必須造成明顯的社交、學業或職業功能損害，敘述正確。\n❌ (D) 必須與自閉症類群、思覺失調症、情緒與焦慮疾患、人格疾患等鑑別，敘述正確。\n📚 出處：DSM-5-TR, Attention-Deficit／Hyperactivity Disorder；Kaplan & Sadock's Synopsis of Psychiatry, 12th ed.。"
@@ -1091,7 +1091,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "一位75歲男性，沒有糖尿病，但雙下肢皆有靜脈曲張（varicose vein），下肢水腫的情形有多年，至急診主訴 雙下肢癢和紅腫，並有傷口癒合不良的情形，如圖，下列敘述何者錯誤？",
+   "q": "一位75歲男性，沒有糖尿病，但雙下肢皆有靜脈曲張（varicose vein），下肢水腫的情形有多年，至急診主訴雙下肢癢和紅腫，並有傷口癒合不良的情形，如圖，下列敘述何者錯誤？",
    "o": [
     "懷疑是stasis dermatitis",
     "這是周邊動脈阻塞疾病（peripheral arterial occlusion disease, PAOD）的臨床徵候",
@@ -1134,7 +1134,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med4'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "老王是退休的單身男性，78歲，有心臟病、高血壓、糖尿病，只有間斷服藥，在一家工廠擔任倉庫管理員， 最近一年半來走路容易跌倒，因此住院檢查，發現罹患了小腦萎縮症，醫師也告之此病症的預後不佳，因此 曾拜託老闆，如果有什麼重病突發時，不要再急救。他並且留下書面的不予急救（DNR）意願書。某日晚 上，在大門值班時突然昏迷，緊急送往醫院急救，發現有左前腦及中腦動脈阻塞之大片梗塞，又病人的實驗 室檢查發現有慢性腎功能衰竭，宜進行透析治療。病人在急診處呼吸逐漸不規則，血中二氧化碳分壓升高。 如果不施行氣管插管，可能危及生命，則下列的處理何者最適切？",
+   "q": "老王是退休的單身男性，78歲，有心臟病、高血壓、糖尿病，只有間斷服藥，在一家工廠擔任倉庫管理員，最近一年半來走路容易跌倒，因此住院檢查，發現罹患了小腦萎縮症，醫師也告之此病症的預後不佳，因此曾拜託老闆，如果有什麼重病突發時，不要再急救。他並且留下書面的不予急救（DNR）意願書。某日晚上，在大門值班時突然昏迷，緊急送往醫院急救，發現有左前腦及中腦動脈阻塞之大片梗塞，又病人的實驗室檢查發現有慢性腎功能衰竭，宜進行透析治療。病人在急診處呼吸逐漸不規則，血中二氧化碳分壓升高。如果不施行氣管插管，可能危及生命，則下列的處理何者最適切？",
    "o": [
     "請工廠負責人代為簽署同意書，進行氣管插管，因醫師以救命為第一職責",
     "請醫院之警衛或社工人員當見證人簽同意書，進行氣管插管，因醫師以救命為第一職責",

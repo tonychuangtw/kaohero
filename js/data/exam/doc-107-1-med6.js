@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "手術前的「核心呼吸道評估（core of airway assessment）」中，最能預測潛在性困難呼吸道的三個理學檢查 項目，不包括下列何者？",
+   "q": "手術前的「核心呼吸道評估（core of airway assessment）」中，最能預測潛在性困難呼吸道的三個理學檢查項目，不包括下列何者？",
    "o": [
     "嘴巴打開的程度（mouth opening）",
     "頭圍大小（circumference of the head）",
@@ -35,10 +35,10 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "type": "single",
    "q": "如何避免手術後殘存的神經肌肉阻斷作用（neuromuscular blockade）？",
    "o": [
-    "儘量使用長效型的肌肉鬆弛劑（muscle relaxants），以避免手術中重複追加肌肉鬆弛劑，導致劑量累積以 及術後的神經肌肉阻斷殘存作用",
+    "儘量使用長效型的肌肉鬆弛劑（muscle relaxants），以避免手術中重複追加肌肉鬆弛劑，導致劑量累積以及術後的神經肌肉阻斷殘存作用",
     "手術麻醉期間儘量將所有四連刺激（train of four, TOF）所引發的肌肉抽動都阻斷（total twitch suppression），以達足夠的神經肌肉阻斷作用",
-    "術後要以擷抗劑（antagonists）進行阻斷作用的反轉（reversal），但是擷抗劑的投予，必須在四連刺激至 少有兩個以上的肌肉抽動以後才可給藥",
-    "臨床人員必須謹記，唯有四連刺激監測的結果，沒有明顯的消退作用（fade），才能保證不會發生明顯的 手術後神經肌肉阻斷殘存作用"
+    "術後要以擷抗劑（antagonists）進行阻斷作用的反轉（reversal），但是擷抗劑的投予，必須在四連刺激至少有兩個以上的肌肉抽動以後才可給藥",
+    "臨床人員必須謹記，唯有四連刺激監測的結果，沒有明顯的消退作用（fade），才能保證不會發生明顯的手術後神經肌肉阻斷殘存作用"
    ],
    "a": 2,
    "exp": "✅ (C) 反轉劑（如 neostigmine）必須等四連刺激至少出現「兩個以上」的抽動才給——阻斷太深時膽鹼酯酶抑制劑無法逆轉，反而可能造成殘存阻斷（若用 sugammadex 則可在更深的阻斷下逆轉）。\n❌ (A) 長效肌肉鬆弛劑（如 pancuronium）正是術後殘存阻斷的主要危險因子，應盡量避免。\n❌ (B) 把四個抽動全部壓掉代表阻斷過深，只有在特殊需求（如深部腹腔鏡手術）才這麼做，且必須有適當的反轉策略。\n❌ (D) 臨床上肉眼判斷「沒有消退」並不可靠——必須用定量監測確認四連刺激比值大於 0.9，才算沒有殘存阻斷。\n📚 出處：Miller's Anesthesia, 9th ed., Ch. Neuromuscular Blocking Drugs（Residual neuromuscular blockade）。"
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "下列何者有實證（evidence-based）說明，病人在加護病房（intensive care units）中使用中央靜脈導管時可 預防發生感染？①在sterile barrier precautions環境中放置 ②使用chlorhexidine solution做皮膚消毒 ③使用 antibiotic-impregnated中央靜脈導管 ④以超音波導引技術放置中央靜脈導管",
+   "q": "下列何者有實證（evidence-based）說明，病人在加護病房（intensive care units）中使用中央靜脈導管時可預防發生感染？①在sterile barrier precautions環境中放置 ②使用chlorhexidine solution做皮膚消毒 ③使用 antibiotic-impregnated中央靜脈導管 ④以超音波導引技術放置中央靜脈導管",
    "o": [
     "①②③",
     "②③④",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "心臟手術中，心肌常承受缺血-再灌流（ischemia-reperfusion）的傷害，導致心肌處於能量供應失常的狀況， 則下列何者正確？① 臨床上常呈現低心輸出症候群（LCOS:low cardiac output syndrome），cardiac index小 於2.4L/min/m² ②可藉肺動脈導管測得的血紅素氧氣飽和度（SvO₂:mixed venous oxygen saturation），呈 現心輸出量和全身氧氣消耗量的平衡 ③麻醉醫師須以生理變化做基礎，多方調整心室前後負荷及心室收縮力 ④為降低全身氧氣消耗量，心臟手術術後照顧需要術後鎮靜及降低體溫",
+   "q": "心臟手術中，心肌常承受缺血-再灌流（ischemia-reperfusion）的傷害，導致心肌處於能量供應失常的狀況，則下列何者正確？① 臨床上常呈現低心輸出症候群（LCOS:low cardiac output syndrome），cardiac index小於2.4L/min/m² ②可藉肺動脈導管測得的血紅素氧氣飽和度（SvO₂:mixed venous oxygen saturation），呈現心輸出量和全身氧氣消耗量的平衡 ③麻醉醫師須以生理變化做基礎，多方調整心室前後負荷及心室收縮力 ④為降低全身氧氣消耗量，心臟手術術後照顧需要術後鎮靜及降低體溫",
    "o": [
     "①②③",
     "①②④",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "林先生主訴看東西影像會晃動，經檢查為雙側對稱性水晶體上顳側脫位（supero-temporal subluxation）， 會建議他作何種遺傳性疾病檢查？",
+   "q": "林先生主訴看東西影像會晃動，經檢查為雙側對稱性水晶體上顳側脫位（supero-temporal subluxation），會建議他作何種遺傳性疾病檢查？",
    "o": [
     "半乳糖血症（galactosemia）",
     "威爾遜氏病（Wilson’s disease）",
@@ -218,7 +218,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "q": "關於乾眼症的敘述，下列何者正確？",
    "o": [
     "淚膜裂解時間（tear film break-up time）主要是測淚水的穩定度，高於10秒屬異常",
-    "淚水層缺少之乾眼症病患，若有角膜點狀上皮糜爛（punctate epithelial erosion），容易出現在位於瞼間裂 （interpalpebral fissure）部位的角膜",
+    "淚水層缺少之乾眼症病患，若有角膜點狀上皮糜爛（punctate epithelial erosion），容易出現在位於瞼間裂（interpalpebral fissure）部位的角膜",
     "乾眼症會造成眼睛不舒適感，但並不會對視覺品質造成影響",
     "當乾眼症伴隨嚴重發炎時，最好使用淚點栓塞（punctum plug）減少淚水的流失，不可使用類固醇藥水"
    ],
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "40歲的女性病患主訴反覆眩暈發作數年，病史中得知每次發作都有懼光（photophobia）或懼音 （phonophobia），且常常發作都與月經期有關。當食用乳製品（dairy products如起司等）過量時也會眩暈 發作，由此病史，她最有可能的診斷為何？",
+   "q": "40歲的女性病患主訴反覆眩暈發作數年，病史中得知每次發作都有懼光（photophobia）或懼音（phonophobia），且常常發作都與月經期有關。當食用乳製品（dairy products如起司等）過量時也會眩暈發作，由此病史，她最有可能的診斷為何？",
    "o": [
     "前庭性偏頭痛（vestibular migraine）",
     "前庭神經炎（vestibular neuritis）",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "50歲男性主訴左耳反覆耳漏及聽力損失超過10年，局部檢查後，安排高解析度電腦斷層攝影，結果如下：在 上鼓室有一軟組織包圍聽小骨（如下圖），最有可能之診斷為何？",
+   "q": "50歲男性主訴左耳反覆耳漏及聽力損失超過10年，局部檢查後，安排高解析度電腦斷層攝影，結果如下：在上鼓室有一軟組織包圍聽小骨（如下圖），最有可能之診斷為何？",
    "o": [
     "積液性中耳炎",
     "乳突炎",
@@ -286,7 +286,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "一位25歲愛滋病患，一週前上呼吸道感染，併有膿性鼻涕、鼻塞等鼻竇炎症狀，以及發燒（38℃）、喉嚨 痛，2天前突然畏寒、高燒（39℃）、頭劇痛、眼後痛；理學檢查發現第3、4、6對腦神經麻痺，最可能診斷 為何？",
+   "q": "一位25歲愛滋病患，一週前上呼吸道感染，併有膿性鼻涕、鼻塞等鼻竇炎症狀，以及發燒（38℃）、喉嚨痛，2天前突然畏寒、高燒（39℃）、頭劇痛、眼後痛；理學檢查發現第3、4、6對腦神經麻痺，最可能診斷為何？",
    "o": [
     "眼球膿瘍",
     "腦膿瘍",
@@ -314,7 +314,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "一位兩歲男孩被帶至門診，媽媽陳述小男孩四天前與其它小朋友嬉戲時，突然有短暫發紺情形但隨即又恢 復，這四天來常有陣發性咳嗽及喘鳴，但並無其他鼻塞、流鼻涕等感冒症狀，肺部X光檢查結果正常，下列 那一處置是必須優先考慮的？",
+   "q": "一位兩歲男孩被帶至門診，媽媽陳述小男孩四天前與其它小朋友嬉戲時，突然有短暫發紺情形但隨即又恢復，這四天來常有陣發性咳嗽及喘鳴，但並無其他鼻塞、流鼻涕等感冒症狀，肺部X光檢查結果正常，下列那一處置是必須優先考慮的？",
    "o": [
     "不需治療，觀察即可",
     "點滴輸液",
@@ -427,7 +427,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "20歲女性，在月經來前一個禮拜，因於性行為中突然發生劇烈下腹痛，至急診室求診。懷孕測試為陰性，觸 診下腹有廣泛性壓痛點，陰道超音波發現右側卵巢有一6公分回音不均勻腫塊且有腹腔積液約180 mL，血壓 脈搏穩定，實驗室檢查血紅素為10.5 g/dL，CA-125為38 U/mL；下列診斷何者較為適當？",
+   "q": "20歲女性，在月經來前一個禮拜，因於性行為中突然發生劇烈下腹痛，至急診室求診。懷孕測試為陰性，觸診下腹有廣泛性壓痛點，陰道超音波發現右側卵巢有一6公分回音不均勻腫塊且有腹腔積液約180 mL，血壓脈搏穩定，實驗室檢查血紅素為10.5 g/dL，CA-125為38 U/mL；下列診斷何者較為適當？",
    "o": [
     "子宮外孕破裂",
     "輸卵管卵巢膿瘍",
@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "16歲年輕女性，因下腹疼痛及腹圍增加至門診求診，月經週期約28天，最近兩個月有異常出血，超音波顯示 左側卵巢複雜性腫瘤，抽血檢查發現beta-hCG，CA-125及LDH都在正常值，但AFP值為1,236 ng/mL。下列 敘述何者正確？",
+   "q": "16歲年輕女性，因下腹疼痛及腹圍增加至門診求診，月經週期約28天，最近兩個月有異常出血，超音波顯示左側卵巢複雜性腫瘤，抽血檢查發現beta-hCG，CA-125及LDH都在正常值，但AFP值為1,236 ng/mL。下列敘述何者正確？",
    "o": [
     "患者最可能是上皮性卵巢癌，須子宮及雙側卵巢輸卵管全切除",
     "患者最可能是卵巢內胚層竇瘤（endodermal sinus tumors），對化學治療很敏感",
@@ -497,7 +497,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "有關剖腹產孕婦之預防性抗生素之給予，若孕婦對penicillin或cephalosporin嚴重過敏，下列何者為最適合之 預防性抗生素？",
+   "q": "有關剖腹產孕婦之預防性抗生素之給予，若孕婦對penicillin或cephalosporin嚴重過敏，下列何者為最適合之預防性抗生素？",
    "o": [
     "clindamycin",
     "levofloxacin",
@@ -539,7 +539,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "對於夜尿量（nocturnal urinary volume）及夜間多尿症（nocturnal polyuria）的定義，下列何者正確？ ① 計算夜尿量應該包含睡前最後一次排尿量（the last void before going to bed） ②計算夜尿量應該包含早上 起床第一次排尿量（the first void after rising in the morning） ③在65歲以上之婦女如果夜尿量大於24小時 尿量的33%，則可定義為夜間多尿症 ④在65歲以上之婦女如果夜尿量大於24小時尿量的22%，則可定義為 夜間多尿症",
+   "q": "對於夜尿量（nocturnal urinary volume）及夜間多尿症（nocturnal polyuria）的定義，下列何者正確？ ① 計算夜尿量應該包含睡前最後一次排尿量（the last void before going to bed） ②計算夜尿量應該包含早上起床第一次排尿量（the first void after rising in the morning） ③在65歲以上之婦女如果夜尿量大於24小時尿量的33%，則可定義為夜間多尿症 ④在65歲以上之婦女如果夜尿量大於24小時尿量的22%，則可定義為夜間多尿症",
    "o": [
     "僅①③",
     "僅②③",
@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "下列那項因子目前不被認為是壓力性尿失禁（stress urinary incontinence）的女性患者，在接受恥骨後尿道 固定術（retropubic urethropexy）會是手術失敗的危險因子？",
+   "q": "下列那項因子目前不被認為是壓力性尿失禁（stress urinary incontinence）的女性患者，在接受恥骨後尿道固定術（retropubic urethropexy）會是手術失敗的危險因子？",
    "o": [
     "低Valsalva leak-point pressure",
     "低maximal urethral closure pressure",
@@ -581,7 +581,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "40歲女性，主訴陰道有量多惡臭的膿狀分泌物，檢查時發現陰道充血，子宮頸呈現如圖所示，下列敘述何者 錯誤？",
+   "q": "40歲女性，主訴陰道有量多惡臭的膿狀分泌物，檢查時發現陰道充血，子宮頸呈現如圖所示，下列敘述何者錯誤？",
    "o": [
     "最可能是披衣菌感染",
     "陰道pH值通常大於5",
@@ -596,7 +596,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "38歲婦女，經診斷為子宮頸鱗狀上皮癌，接受根除性子宮切除術及骨盆腔淋巴結廓清術（radical hysterectomy and bilateral pelvic lymph node dissection），根據Berek & Novak's Gynecology 15版2012年 出版教科書的危險因子說明，下列何者非屬復發有關的高風險的因子？",
+   "q": "38歲婦女，經診斷為子宮頸鱗狀上皮癌，接受根除性子宮切除術及骨盆腔淋巴結廓清術（radical hysterectomy and bilateral pelvic lymph node dissection），根據Berek & Novak's Gynecology 15版2012年出版教科書的危險因子說明，下列何者非屬復發有關的高風險的因子？",
    "o": [
     "靠近邊緣，或切端邊緣有腫瘤（positive or close margins）",
     "大腫瘤（large tumor size）",
@@ -610,7 +610,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "有關卵巢生殖細胞索或間質細胞瘤（ovarian sex cord-stromal tumors） 的病理或臨床特徵，下列何者錯 誤？",
+   "q": "有關卵巢生殖細胞索或間質細胞瘤（ovarian sex cord-stromal tumors） 的病理或臨床特徵，下列何者錯誤？",
    "o": [
     "Call-Exner bodies是卵巢支持間質細胞瘤（Sertoli-Leydig cell tumor）的特徵",
     "咖啡豆溝痕的核仁（coffee-bean grooved nuclei） 是卵巢顆粒細胞瘤（granulosa cell tumor）的特徵",
@@ -680,7 +680,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "28歲G3P0的女性，因長期為經痛、經血過多（heavy menstrual bleeding）和性交疼痛所困擾，自述前三次 懷孕都在12週內就自然流產，子宮輸卵管攝影（hysterosalpingography）影像如圖所示。建議接受子宮鏡 （hysteroscope）中膈切除手術，下列何者是手術後最可能改善的情況？",
+   "q": "28歲G3P0的女性，因長期為經痛、經血過多（heavy menstrual bleeding）和性交疼痛所困擾，自述前三次懷孕都在12週內就自然流產，子宮輸卵管攝影（hysterosalpingography）影像如圖所示。建議接受子宮鏡（hysteroscope）中膈切除手術，下列何者是手術後最可能改善的情況？",
    "o": [
     "經痛",
     "經血過多",
@@ -695,7 +695,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "30歲G0P0的女性，因為結婚三年皆沒有避孕，和丈夫想進行不孕症諮詢。自從11歲初經之後，月經皆規則 28天一次，每次經期持續5天且沒有經痛。抽血檢查及輸卵管攝影（hysterosalpingography）結果皆正常， 量測的antral follicle count為10。丈夫的精液分析（semen analysis）結果為：semen volume 3 ml，sperm concentration 11,000,000/ml，total motility 38%，normal forms 6%。建議他們優先接受那一種醫療輔助生 殖（assisted reproductive technologies）最為合理？",
+   "q": "30歲G0P0的女性，因為結婚三年皆沒有避孕，和丈夫想進行不孕症諮詢。自從11歲初經之後，月經皆規則 28天一次，每次經期持續5天且沒有經痛。抽血檢查及輸卵管攝影（hysterosalpingography）結果皆正常，量測的antral follicle count為10。丈夫的精液分析（semen analysis）結果為：semen volume 3 ml，sperm concentration 11,000,000/ml，total motility 38%，normal forms 6%。建議他們優先接受那一種醫療輔助生殖（assisted reproductive technologies）最為合理？",
    "o": [
     "試管嬰兒（in vitro fertilization）",
     "卵子捐贈",
@@ -709,7 +709,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "30歲G3P0A3的女性，因為三次小於10週的習慣性流產，和丈夫一同前來求診。她之前做過唯一一次的檢查 是自體抗體：lupus anticoagulant陰性，anti-β2-glycoprotein 1 Ab陰性，anticaridiolipin IgG high positive。 這對夫妻想知道習慣性流產的原因。下列何項建議最不適合？",
+   "q": "30歲G3P0A3的女性，因為三次小於10週的習慣性流產，和丈夫一同前來求診。她之前做過唯一一次的檢查是自體抗體：lupus anticoagulant陰性，anti-β2-glycoprotein 1 Ab陰性，anticaridiolipin IgG high positive。這對夫妻想知道習慣性流產的原因。下列何項建議最不適合？",
    "o": [
     "告知太太有抗磷脂質症候群（antiphospholipid syndrome），應立即開始服用aspirin",
     "安排經陰道超音波、子宮輸卵管攝影或子宮腔鏡",
@@ -767,7 +767,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "承上題，電腦斷層顯示如下圖，抽血檢驗睪固酮（testosterone）為250 ng/dL，DHEAS為800 µg/dL，則診 斷最有可能為：",
+   "q": "承上題，電腦斷層顯示如下圖，抽血檢驗睪固酮（testosterone）為250 ng/dL，DHEAS為800 µg/dL，則診斷最有可能為：",
    "o": [
     "分泌男性素的卵巢腫瘤",
     "多囊性卵巢腫瘤",
@@ -908,7 +908,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "王太太為61歲的家庭主婦，近幾個月來覺得手指僵硬、疼痛，但無麻木感。醫師診察發現她雙側的遠端指間 關節及近端指間關節均有腫脹現象，有些關節合併有小硬塊，有些關節有壓痛感，請問王太太最可能的診斷 是下列何者？",
+   "q": "王太太為61歲的家庭主婦，近幾個月來覺得手指僵硬、疼痛，但無麻木感。醫師診察發現她雙側的遠端指間關節及近端指間關節均有腫脹現象，有些關節合併有小硬塊，有些關節有壓痛感，請問王太太最可能的診斷是下列何者？",
    "o": [
     "類風濕性關節炎",
     "痛風性關節炎",
@@ -978,7 +978,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "病人說話時，第一個字很難發出來，而且說話過程有延長、重複，甚至中斷的現象，這種症狀最有可能的問 題是：",
+   "q": "病人說話時，第一個字很難發出來，而且說話過程有延長、重複，甚至中斷的現象，這種症狀最有可能的問題是：",
    "o": [
     "口吃（stuttering）",
     "吶吃（dysarthria）",
@@ -1020,7 +1020,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "71歲男性不慎跌倒之後，頸部異常疼痛，合併有上肢酸麻感覺；磁振掃描橫向T2加權影像如附圖。其最可能 的診斷為何？",
+   "q": "71歲男性不慎跌倒之後，頸部異常疼痛，合併有上肢酸麻感覺；磁振掃描橫向T2加權影像如附圖。其最可能的診斷為何？",
    "o": [
     "後縱行韌帶骨化",
     "肌肉筋膜疼痛",
@@ -1064,7 +1064,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "一位新生兒出生後有一巨大的頭皮血腫塊，臨床醫師安排電腦斷層以確定其病因，檢查發現該血腫塊侷限於 左側頂骨 （parietal bone）的範圍（如圖），而三個月後再追蹤的電腦斷層也見到吸收後的血腫塊出現鈣 化，其最可能診斷是：",
+   "q": "一位新生兒出生後有一巨大的頭皮血腫塊，臨床醫師安排電腦斷層以確定其病因，檢查發現該血腫塊侷限於左側頂骨 （parietal bone）的範圍（如圖），而三個月後再追蹤的電腦斷層也見到吸收後的血腫塊出現鈣化，其最可能診斷是：",
    "o": [
     "Caput succedaneum",
     "Subgaleal hematoma",
@@ -1135,7 +1135,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med6'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "一位年輕人因車禍受傷被送到急診，病人意識不清但亟需立即開刀，不過一時之間又找不到他的家人來簽同 意書，醫師應該如何處理？",
+   "q": "一位年輕人因車禍受傷被送到急診，病人意識不清但亟需立即開刀，不過一時之間又找不到他的家人來簽同意書，醫師應該如何處理？",
    "o": [
     "沒有病人同意、因此醫師不應開刀",
     "先找一找有沒有護理人員願意代理決定，再進行開刀",

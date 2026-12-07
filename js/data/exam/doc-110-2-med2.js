@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "患者經電腦斷層掃描發現肝膿瘍（liver abscesses），從膿瘍處培養出一株厭氧性革蘭氏陰性菌，具多形性 （pleomorphic）的形態，此菌會產生一種外毒素（exotoxin）屬於鋅螯合蛋白酶（Zinc metalloprotease）。最可 能是下列何種菌株？",
+   "q": "患者經電腦斷層掃描發現肝膿瘍（liver abscesses），從膿瘍處培養出一株厭氧性革蘭氏陰性菌，具多形性（pleomorphic）的形態，此菌會產生一種外毒素（exotoxin）屬於鋅螯合蛋白酶（Zinc metalloprotease）。最可能是下列何種菌株？",
    "o": [
     "痤瘡丙酸桿菌（Propionibacterium acnes）",
     "動物雙岐桿菌（Bifidobacterium animalis）",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "一位患者隔餐食用放在室溫含有雞蛋的馬鈴薯沙拉，隔天中午開始發燒、腹痛、上吐下瀉，排出的糞便不含 血。下列那一株細菌是最有可能造成食物中毒的原因？",
+   "q": "一位患者隔餐食用放在室溫含有雞蛋的馬鈴薯沙拉，隔天中午開始發燒、腹痛、上吐下瀉，排出的糞便不含血。下列那一株細菌是最有可能造成食物中毒的原因？",
    "o": [
     "痢疾志賀桿菌（Shigella dysenteriae）",
     "產生志賀毒素的大腸桿菌（Shiga toxin-producing Escherichia coli）",
@@ -260,7 +260,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "q": "有關補體系統（complement system）的敘述，下列何者錯誤？",
    "o": [
     "補體系統是諾貝爾獎得主Jules Bordet在血清中所發現一種對熱不穩定而且具有殺菌功能的物質",
-    "補體系統所包含30幾種血漿蛋白主要由脾臟產生。平常這些蛋白以活化狀態存在，一旦有病原菌入侵可立即 反應",
+    "補體系統所包含30幾種血漿蛋白主要由脾臟產生。平常這些蛋白以活化狀態存在，一旦有病原菌入侵可立即反應",
     "補體系統可以經由傳統途徑（classical pathway）、替代途徑（alternative pathway）或凝集素（lectin pathway）來啟動一系列蛋白酶的反應",
     "補體活化後的產物可具備調理作用（opsonization）、趨化作用（chemotaxis）、促進吞噬作用及發炎反應"
    ],
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "利用免疫檢查點，細胞毒素的T淋巴細胞關聯蛋白質4（CTLA-4, CD152）可藉由競爭何種T淋巴細胞活化路 徑，達到免疫抑制，而有助腫瘤細胞免疫逃脫？",
+   "q": "利用免疫檢查點，細胞毒素的T淋巴細胞關聯蛋白質4（CTLA-4, CD152）可藉由競爭何種T淋巴細胞活化路徑，達到免疫抑制，而有助腫瘤細胞免疫逃脫？",
    "o": [
     "CD28 - B7.1",
     "OX40 - OX40 ligand",
@@ -330,8 +330,8 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "q": "下列有關B細胞活化的敘述，何者錯誤？",
    "o": [
     "胸腺依賴型（thymus-dependent）抗原是蛋白質，在和BCR結合後經由胞吞作用分解成peptides抗原呈獻給T 細胞，活化T細胞表現CD19 ligand結合到B細胞，傳遞第二訊號來促進B細胞的完全活化",
-    "LPS為thymus-independent 抗原，可以在缺乏T細胞的小鼠中刺激B細胞活化及細胞分裂，也可促進漿細胞分 化，分泌IgM抗體",
-    "B型嗜血桿菌（Haemophilus influenza, type b）疫苗的組成包含細菌的莢膜多醣體結合載體蛋白（carrier proteins），莢膜多醣體由B細胞辨識，T細胞辨識蛋白質部分，但遺傳性免疫缺失疾病Wiskott-Aldrich syndrome病人因為T細胞和B細胞交互作用有問題，導致B細胞無法順利分化成漿細胞，因此抗莢膜多醣體的 專一性抗體產量很低，無法達到保護效果",
+    "LPS為thymus-independent 抗原，可以在缺乏T細胞的小鼠中刺激B細胞活化及細胞分裂，也可促進漿細胞分化，分泌IgM抗體",
+    "B型嗜血桿菌（Haemophilus influenza, type b）疫苗的組成包含細菌的莢膜多醣體結合載體蛋白（carrier proteins），莢膜多醣體由B細胞辨識，T細胞辨識蛋白質部分，但遺傳性免疫缺失疾病Wiskott-Aldrich syndrome病人因為T細胞和B細胞交互作用有問題，導致B細胞無法順利分化成漿細胞，因此抗莢膜多醣體的專一性抗體產量很低，無法達到保護效果",
     "B型嗜血桿菌（Haemophilus influenza, type b）疫苗的組成包含細菌的莢膜多醣體結合載體蛋白（carrier proteins），這樣的設計是因為莢膜多醣體為thymus-independent抗原，單獨使用無法刺激良好的免疫反應"
    ],
    "a": 0,
@@ -343,10 +343,10 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "type": "single",
    "q": "疫苗的開發大幅度減少了感染症對人類的威脅，有關疫苗的敘述何者最不適當？",
    "o": [
-    "疫苗有減毒疫苗（attenuated vaccine）及非活性疫苗（killed vaccine）。雖然減毒疫苗的效果較好，它的風險 也比較大",
+    "疫苗有減毒疫苗（attenuated vaccine）及非活性疫苗（killed vaccine）。雖然減毒疫苗的效果較好，它的風險也比較大",
     "不論任何途徑給與疫苗都不會影響免疫反應的效果，因此大多數的疫苗都是用肌肉注射的方式",
     "通常有效的疫苗都會引起抗體反應去阻止病原的入侵或是中和毒素的作用",
-    "以蛋白或胜肽為主的疫苗（protein or peptide-based vaccine）通常需要佐劑（adjuvant）去加強免疫反應，而 佐劑的作用主要是活化先天免疫反應"
+    "以蛋白或胜肽為主的疫苗（protein or peptide-based vaccine）通常需要佐劑（adjuvant）去加強免疫反應，而佐劑的作用主要是活化先天免疫反應"
    ],
    "a": 1,
    "exp": "✅ (B) 最不適當：給藥途徑「非常」影響免疫反應的型態——口服或鼻噴可誘發黏膜免疫球蛋白 A（如口服小兒麻痺疫苗、鼻噴流感疫苗），肌肉注射則以血清抗體為主。\n❌ (A) 適當：減毒疫苗免疫反應強且持久，但對免疫低下者與孕婦有風險。\n❌ (C) 適當：多數疫苗的保護相關指標是中和抗體。\n❌ (D) 適當：純蛋白或胜肽抗原免疫原性弱，需佐劑活化先天免疫才有好的反應。\n📚 出處：Abbas《Cellular and Molecular Immunology》第 10 版，疫苗章。"
@@ -383,12 +383,12 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "2018年諾貝爾獎頒給開發以CTLA-4及PD-1分子為基礎的癌症免疫治療學者。阻斷個體內CTLA-4及PD-1分子 的作用對於腫瘤細胞的主要影響是：",
+   "q": "2018年諾貝爾獎頒給開發以CTLA-4及PD-1分子為基礎的癌症免疫治療學者。阻斷個體內CTLA-4及PD-1分子的作用對於腫瘤細胞的主要影響是：",
    "o": [
     "抑制了間質細胞及自然殺手細胞的作用，而增加腫瘤細胞的生長及移轉",
     "抑制腫瘤內B淋巴球的磷酸酶活性，而增加腫瘤細胞的生長及移轉",
     "經由抑制淋巴球活化時的負性調控作用，增加抗腫瘤T淋巴球的活性，進而殺死腫瘤細胞",
-    "經由活化含有ITIMs（immunoreceptor tyrosine-based inhibitory motifs）結構的分子作用，抑制腫瘤細胞的生 長及分化"
+    "經由活化含有ITIMs（immunoreceptor tyrosine-based inhibitory motifs）結構的分子作用，抑制腫瘤細胞的生長及分化"
    ],
    "a": 2,
    "exp": "✅ (C) 正確：兩者都是 T 細胞上的抑制性受體（免疫檢查點）；用抗體阻斷它們等於「鬆開煞車」，讓原本被壓制的抗腫瘤 T 細胞恢復活性去殺死腫瘤。\n❌ (A) 方向完全相反：治療是要增強而不是抑制免疫細胞。\n❌ (B) 這兩個分子的標的是 T 細胞而非 B 細胞的磷酸酶。\n❌ (D) 免疫受體酪胺酸抑制模體正是傳遞抑制訊號的結構；治療是要「阻斷」這條抑制訊號，不是活化它。\n📚 出處：諾貝爾生理醫學獎 2018 年頒獎說明；Abbas 第 10 版腫瘤免疫章。"
@@ -456,9 +456,9 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "q": "有關瘧原蟲（Plasmodium spp.）生活史與形態的敘述，下列何者正確？",
    "o": [
     "人體內裂殖子（merozoite）會轉變成為大 ／小配子母細胞（macro- / micro-gametocyte）",
-    "大 ／小配子母細胞受精後，會被瘧蚊攝入體內，變成卵動子（ookinete），進行減數分裂後，產生孢子體 （sporozoite）",
+    "大 ／小配子母細胞受精後，會被瘧蚊攝入體內，變成卵動子（ookinete），進行減數分裂後，產生孢子體（sporozoite）",
     "造成復發的主因是因為孢子體進入肝臟細胞後，轉變成為休眠之裂殖生殖期（schizogony）所致",
-    "瘧色素（hemozoin）是一種含鐵的蛋白質，係由瘧原蟲產生，主要原料源自於宿主的乳鐵蛋白 （lactoferrin）"
+    "瘧色素（hemozoin）是一種含鐵的蛋白質，係由瘧原蟲產生，主要原料源自於宿主的乳鐵蛋白（lactoferrin）"
    ],
    "a": 0,
    "exp": "✅ (A) 正確：紅血球內的部分裂殖子不再分裂，而分化為大、小配子母細胞，等待被瘧蚊吸走以完成有性生殖。\n❌ (B) 順序錯了：配子母細胞是「被蚊子吸入後」才在蚊胃中受精形成合子與卵動子，不是先受精再被吸入。\n❌ (C) 造成復發的是留在肝細胞內的「休眠體」（間日瘧與卵形瘧），不是裂殖生殖期。\n❌ (D) 瘧色素是瘧原蟲消化血紅素後留下的「血鐵質」結晶，原料來自紅血球的血紅素，不是乳鐵蛋白。\n📚 出處：Mandell《Principles and Practice of Infectious Diseases》第 9 版，瘧疾章。"
@@ -472,7 +472,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
     "患者有嚴重腹瀉，並伴隨乳糜瀉（celiac disease）發生",
     "蟲體會入侵小腸的肌肉層（muscularis）進行兩次無性生殖，待孢子成熟後再入侵上皮細胞的刷狀緣（brush border）發育",
     "愛滋病患常見的伺機性（opportunistic）寄生蟲感染症之一",
-    "發育中的卵囊為紡錘形，未成熟卵囊只見一個孢子母細胞（sporoblast），會在體外繼續發育為兩個孢子細 胞（sporocyst）"
+    "發育中的卵囊為紡錘形，未成熟卵囊只見一個孢子母細胞（sporoblast），會在體外繼續發育為兩個孢子細胞（sporocyst）"
    ],
    "a": 2,
    "exp": "✅ (C) 正確：隱孢子蟲是愛滋病人（尤其 CD4 低於 100）最重要的伺機性腸道原蟲之一，造成難以控制的慢性大量水瀉。\n❌ (A) 乳糜瀉是對麩質的自體免疫反應，與本感染無關。\n❌ (B) 蟲體寄生在腸上皮細胞的刷狀緣（細胞內但在細胞質膜外的位置），不侵犯肌肉層。\n❌ (D) 隨糞便排出的卵囊「已經成熟且具感染力」（內含四個孢子小體），這正是它容易人傳人的原因。\n📚 出處：Mandell《Principles and Practice of Infectious Diseases》第 9 版，隱孢子蟲症章。"
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "為檢定機器人輔助式（robot-assisted）手術與傳統手術於術後發生併發症之關聯，收集10位接受機器人輔助式 手術及12位進行傳統手術病人的資料，兩種手術發生術後併發症人數分別為1、2人。應該採用下列何者統計 方法分析最恰當？",
+   "q": "為檢定機器人輔助式（robot-assisted）手術與傳統手術於術後發生併發症之關聯，收集10位接受機器人輔助式手術及12位進行傳統手術病人的資料，兩種手術發生術後併發症人數分別為1、2人。應該採用下列何者統計方法分析最恰當？",
    "o": [
     "簡單線性迴歸（Simple linear regression）",
     "對數等級檢定（Log rank test）",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "某分析流行病學研究在選取暴露組與非暴露組的研究對象時針對性別、年齡、居住地以及收案時間等變項進 行匹配（matching），使這些變項在暴露組與非暴露組的分布相近。進行匹配的最主要目的為何？",
+   "q": "某分析流行病學研究在選取暴露組與非暴露組的研究對象時針對性別、年齡、居住地以及收案時間等變項進行匹配（matching），使這些變項在暴露組與非暴露組的分布相近。進行匹配的最主要目的為何？",
    "o": [
     "避免干擾",
     "增加樣本的異質性",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "夏日時，世界上大多數主要城市常深受光化煙霧（photochemical smog）之害。下列那一項污染物常被認為是 其主要原因？",
+   "q": "夏日時，世界上大多數主要城市常深受光化煙霧（photochemical smog）之害。下列那一項污染物常被認為是其主要原因？",
    "o": [
     "SO₂",
     "PM2.5",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "在應用社會學習理論設計糖尿病病人衛生教育，提升病人飲食習慣改變的自覺能力，下列何項策略最不恰 當？",
+   "q": "在應用社會學習理論設計糖尿病病人衛生教育，提升病人飲食習慣改變的自覺能力，下列何項策略最不恰當？",
    "o": [
     "提供其他糖尿病病人的成功經驗",
     "提供知名偶像飲食習慣改變的經驗",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "創新擴散（diffusion of innovation）已被應用在公共衛生的許多健康議題上，是指社會體系的成員之間經過某 種管道相互傳遞「創新的」訊息。關於提高「創新」成功的機會，下列敘述何者最不恰當？",
+   "q": "創新擴散（diffusion of innovation）已被應用在公共衛生的許多健康議題上，是指社會體系的成員之間經過某種管道相互傳遞「創新的」訊息。關於提高「創新」成功的機會，下列敘述何者最不恰當？",
    "o": [
     "具有高度彈性（flexibility）",
     "具有高度可逆性（reversibility）",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "醫療糾紛指醫病之間因為醫療傷害所生之責任歸屬的爭執，而醫療傷害可區分為「因過失引起之醫療傷害」 和「非因過失引起之醫療傷害」。下列何者為「非因過失引起之醫療傷害」？",
+   "q": "醫療糾紛指醫病之間因為醫療傷害所生之責任歸屬的爭執，而醫療傷害可區分為「因過失引起之醫療傷害」和「非因過失引起之醫療傷害」。下列何者為「非因過失引起之醫療傷害」？",
    "o": [
     "醫師診斷錯誤以致延誤病情",
     "手術併發症",
@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "type": "single",
    "q": "關於藥事法對於藥物及藥品的敘述，下列何者最不恰當？",
    "o": [
-    "藥事法中對於藥品定義，其中之一款為載於中華藥典或經中央衛生主管機關認定之其他各國藥典、公定之國 家處方集或各該補充典籍之藥品",
+    "藥事法中對於藥品定義，其中之一款為載於中華藥典或經中央衛生主管機關認定之其他各國藥典、公定之國家處方集或各該補充典籍之藥品",
     "所含有效成分之質、量或強度，與核准不符者稱為劣藥",
     "藥事法中藥物之定義，不包括醫療器材",
     "標明成藥許可證字號的藥品不須經過醫師指示，即供治療疾病之用"
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "健康轉型期（health transition）或流行病學轉型（epidemiological transition）包含四個階段：①大流行及飢荒 期（the age of pestilence and famine） ②流行減退期（the age of receding pandemics） ③延後退化期（the age of delayed degenerative diseases）④退化及人為疾病期（the age of degenerative and man-made diseases）。 其先後順序何者正確？",
+   "q": "健康轉型期（health transition）或流行病學轉型（epidemiological transition）包含四個階段：①大流行及飢荒期（the age of pestilence and famine） ②流行減退期（the age of receding pandemics） ③延後退化期（the age of delayed degenerative diseases）④退化及人為疾病期（the age of degenerative and man-made diseases）。其先後順序何者正確？",
    "o": [
     "①②③④",
     "①②④③",
@@ -766,7 +766,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
     "clindamycin可抑制細菌蛋白質合成，並可治療大部分的革蘭氏陰性好氧菌感染",
     "clindamycin能與cephalosporin併用治療骨盆膿瘍及敗血性流產",
     "quinupristin-dalfopristin可用於治療革蘭氏陽性菌與具內源性抗藥性之糞腸球菌（E faecalis）感染",
-    "tedizolid可用於治療革蘭氏陽性菌感染，但對於抗藥性金黃葡萄球菌（methicillin-resistant S aureus）無治療 效益"
+    "tedizolid可用於治療革蘭氏陽性菌感染，但對於抗藥性金黃葡萄球菌（methicillin-resistant S aureus）無治療效益"
    ],
    "a": 1,
    "exp": "✅ (B) 正確：clindamycin 對厭氧菌極佳，與涵蓋革蘭氏陰性菌的頭孢菌素併用，正好用於骨盆腔膿瘍與敗血性流產這類混合菌種感染。\n❌ (A) 它對「革蘭氏陰性好氧菌」幾乎無效（無法穿透外膜），主力是革蘭氏陽性菌與厭氧菌。\n❌ (C) 糞腸球菌對 quinupristin-dalfopristin 具「內源性抗藥」，因此無效；有效的是屎腸球菌。\n❌ (D) tedizolid 屬 oxazolidinone 類，正是用來治療抗甲氧西林金黃色葡萄球菌的藥物。\n📚 出處：Katzung《Basic & Clinical Pharmacology》第 15 版，蛋白質合成抑制劑章。"
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "2019年底爆發的新型冠狀病毒感染，患者為逃避發燒篩檢隔離而服用ibuprofen。此藥物主要作用於腦部減少 何種自泌素（autacoids）的生成？",
+   "q": "2019年底爆發的新型冠狀病毒感染，患者為逃避發燒篩檢隔離而服用ibuprofen。此藥物主要作用於腦部減少何種自泌素（autacoids）的生成？",
    "o": [
     "PGD₂",
     "PGF₂",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "臨床上針對血小板缺乏症（thrombocytopenia），目前有血小板生成素（thrombopoietin）相關藥物可加以運 用，下列敘述何者錯誤？",
+   "q": "臨床上針對血小板缺乏症（thrombocytopenia），目前有血小板生成素（thrombopoietin）相關藥物可加以運用，下列敘述何者錯誤？",
    "o": [
     "romiplostim及eltrombopag均為G-CSF受體致效劑",
     "口服eltrombopag適用於初期干擾素治療且患有血小板缺乏症的C肝病人",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為neprilysin抑制劑，因而增加atrial natriuretic peptide（ANP）和brain natriuretic peptide（BNP）的作 用，可用於治療心衰竭疾病？",
+   "q": "下列何者為neprilysin抑制劑，因而增加atrial natriuretic peptide（ANP）和brain natriuretic peptide（BNP）的作用，可用於治療心衰竭疾病？",
    "o": [
     "flunarizine",
     "nesiritide",
@@ -1027,7 +1027,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "吸入性麻醉劑的血液氣體分配係數（blood：gas partition coefficient）數值越大時，其代表涵義下列何者正 確？",
+   "q": "吸入性麻醉劑的血液氣體分配係數（blood：gas partition coefficient）數值越大時，其代表涵義下列何者正確？",
    "o": [
     "藥物起始作用（onset）快、恢復（recovery）快",
     "藥物起始作用（onset）慢、恢復（recovery）快",
@@ -1041,7 +1041,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下列那個藥物的化學結構與amphetamine類似，可抑制norepinephrine和dopamine的再回收，除用於憂鬱症的治 療外，亦做為戒菸的輔助治療藥物？",
+   "q": "下列那個藥物的化學結構與amphetamine類似，可抑制norepinephrine和dopamine的再回收，除用於憂鬱症的治療外，亦做為戒菸的輔助治療藥物？",
    "o": [
     "bupropion",
     "imipramine",
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "全血丙型干擾素檢驗（interferon-gamma release assay）可用來診斷潛伏肺結核菌感染。此檢驗主要運用的原 理，是在高特異性的結核菌抗原刺激下，血液中的何種細胞被活化後產生丙型干擾素？",
+   "q": "全血丙型干擾素檢驗（interferon-gamma release assay）可用來診斷潛伏肺結核菌感染。此檢驗主要運用的原理，是在高特異性的結核菌抗原刺激下，血液中的何種細胞被活化後產生丙型干擾素？",
    "o": [
     "T淋巴細胞",
     "B淋巴細胞",
@@ -1139,7 +1139,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "n": 81,
    "pt": 1,
    "type": "single",
-   "q": "一個病人表現黃疸、中風、意識模糊與腹痛，血液檢查顯示血小板低下與碎裂的紅血球（schistocytes），凝 血酶原時間（prothrombin time）與部分凝血活酶時間（partial thromboplastin time）正常，經過血漿置換術 （plasma exchange）之後，病人的病情獲得改善，下列何者是最可能的解釋？",
+   "q": "一個病人表現黃疸、中風、意識模糊與腹痛，血液檢查顯示血小板低下與碎裂的紅血球（schistocytes），凝血酶原時間（prothrombin time）與部分凝血活酶時間（partial thromboplastin time）正常，經過血漿置換術（plasma exchange）之後，病人的病情獲得改善，下列何者是最可能的解釋？",
    "o": [
     "血漿置換術可以清除攻擊ADAMTS13的抗體與補充ADAMTS13",
     "血漿置換術用以清除攻擊von Willebrand factor 的抗體與補充von Willebrand factor",
@@ -1153,7 +1153,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "n": 82,
    "pt": 1,
    "type": "single",
-   "q": "一個長期抽菸的60歲男性，他有高血壓與糖尿病但沒有接受治療，某日他在吃飯時突然失去意識，30分鐘後 救護人員到達時他已經死亡，法醫初步認為他是心臟猝死（sudden cardiac death），心臟猝死最常見的法醫檢 查結果為何？",
+   "q": "一個長期抽菸的60歲男性，他有高血壓與糖尿病但沒有接受治療，某日他在吃飯時突然失去意識，30分鐘後救護人員到達時他已經死亡，法醫初步認為他是心臟猝死（sudden cardiac death），心臟猝死最常見的法醫檢查結果為何？",
    "o": [
     "冠狀動脈疾病",
     "心室壁破裂",
@@ -1195,7 +1195,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "n": 85,
    "pt": 1,
    "type": "single",
-   "q": "40歲女性在懷孕末期時出現血小板數目低下（24×10⁹/L，參考值156-369×10⁹/L）的情形。病人在輸完血小板 後立即接受剖腹生產，生產後有輕微溶血性貧血。病人於是接受血漿置換術，但情況並無改善。流式細胞儀 分析（flow cytometry）顯示病人紅血球偵測不到CD55與CD59。下列何種基因異常最可能導致此病人的情 況？",
+   "q": "40歲女性在懷孕末期時出現血小板數目低下（24×10⁹/L，參考值156-369×10⁹/L）的情形。病人在輸完血小板後立即接受剖腹生產，生產後有輕微溶血性貧血。病人於是接受血漿置換術，但情況並無改善。流式細胞儀分析（flow cytometry）顯示病人紅血球偵測不到CD55與CD59。下列何種基因異常最可能導致此病人的情況？",
    "o": [
     "c-KIT",
     "PIGA",
@@ -1237,7 +1237,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "n": 88,
    "pt": 1,
    "type": "single",
-   "q": "肺部有一局部圓形病灶，中間形成空腔，且含有濃稠黃色液體，外圍有約0.6 mm厚的纖維壁。其診斷最可能 為：",
+   "q": "肺部有一局部圓形病灶，中間形成空腔，且含有濃稠黃色液體，外圍有約0.6 mm厚的纖維壁。其診斷最可能為：",
    "o": [
     "肺炎",
     "肺癌",
@@ -1363,7 +1363,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med2'] = {
    "n": 97,
    "pt": 1,
    "type": "single",
-   "q": "30歲男性，最近三個月來覺得右側陰囊漸漸變大有下墜感，但不會有疼痛現象。圖為他睪丸切除手術標本的 顯微鏡下變化。下列何者是最可能的診斷？",
+   "q": "30歲男性，最近三個月來覺得右側陰囊漸漸變大有下墜感，但不會有疼痛現象。圖為他睪丸切除手術標本的顯微鏡下變化。下列何者是最可能的診斷？",
    "o": [
     "精細胞瘤（seminoma）",
     "畸胎瘤（teratoma）",

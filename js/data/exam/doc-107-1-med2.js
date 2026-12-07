@@ -47,9 +47,9 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "有關類結核型痲瘋病（tuberculoid leprosy）及癩瘤型痲瘋病（lepromatous leprosy）的敘述，下列何者正 確？",
+   "q": "有關類結核型痲瘋病（tuberculoid leprosy）及癩瘤型痲瘋病（lepromatous leprosy）的敘述，下列何者正確？",
    "o": [
-    "類結核型痲瘋病病灶組織中可以觀察到泡沫巨噬細胞（foamy macrophages），是癩瘤型痲瘋病所沒有的 特徵",
+    "類結核型痲瘋病病灶組織中可以觀察到泡沫巨噬細胞（foamy macrophages），是癩瘤型痲瘋病所沒有的特徵",
     "類結核型痲瘋病患的細胞性免疫反應（cellular immune reaction）較癩瘤型痲瘋病患為強",
     "類結核型痲瘋病的傳染力較癩瘤型痲瘋病為高",
     "癩瘤型痲瘋病患之皮膚對麻瘋菌素（lepromin）測試呈陽性反應"
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "因感染結核分枝桿菌（Mycobacterium tuberculosis）而在肺部形成的肉芽腫（granuloma）中，主要可以觀 察到下列那一種細胞？",
+   "q": "因感染結核分枝桿菌（Mycobacterium tuberculosis）而在肺部形成的肉芽腫（granuloma）中，主要可以觀察到下列那一種細胞？",
    "o": [
     "滋養細胞（trophocyte）",
     "小膠質細胞（microglial cell）",
@@ -159,7 +159,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "帶有下列那一種基因之同合子（homozygous）缺陷的人，對於人類免疫缺陷病毒（HIV）感染相對地具有抗 性？",
+   "q": "帶有下列那一種基因之同合子（homozygous）缺陷的人，對於人類免疫缺陷病毒（HIV）感染相對地具有抗性？",
    "o": [
     "17p（p53）",
     "HLA-B 5701",
@@ -371,7 +371,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
    "type": "single",
    "q": "許多新的生物製劑及擬人化的單株抗體已經被發展出來，以治療自體免疫病，但不包括下列那一項？",
    "o": [
-    "抗CD20抗體（CD20-specific monoclonal antibody）治療類風濕性關節炎（rheumatoid arthritis）及紅斑性 狼瘡（systemic lupus erythematosus）",
+    "抗CD20抗體（CD20-specific monoclonal antibody）治療類風濕性關節炎（rheumatoid arthritis）及紅斑性狼瘡（systemic lupus erythematosus）",
     "抗CD3抗體（CD3-specific monoclonal antibody）治療第一型糖尿病（type 1 diabetes mellitus）",
     "抗腫瘤壞死因子抗體（anti-TNF-α antibody）治療類風濕性關節炎",
     "抗DNA helicase抗體（anti-DNA helicase monoclonal antibody）治療紅斑性狼瘡"
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列何種免疫調節劑是影響到適應性免疫反應（adaptive immune responses），而不同於一般細胞毒性藥 物（cytotoxic agent）主要作用於所有正在分裂的細胞？",
+   "q": "下列何種免疫調節劑是影響到適應性免疫反應（adaptive immune responses），而不同於一般細胞毒性藥物（cytotoxic agent）主要作用於所有正在分裂的細胞？",
    "o": [
     "Azathioprine",
     "Cyclophosphamide",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "下列那些寄生蟲會造成患者之自體感染（autoinfection）？①短小包膜絛蟲（Hymenolepis nana） ②菲律 賓毛線蟲（Capillaria philippinensis） ③隱胞子蟲（Cryptosporidium parvum） ④糞小桿線蟲 （Strongyloides stercoralis）",
+   "q": "下列那些寄生蟲會造成患者之自體感染（autoinfection）？①短小包膜絛蟲（Hymenolepis nana） ②菲律賓毛線蟲（Capillaria philippinensis） ③隱胞子蟲（Cryptosporidium parvum） ④糞小桿線蟲（Strongyloides stercoralis）",
    "o": [
     "1種",
     "2種",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "某一世代型研究法不以暴露組與非暴露組選取研究對象，而以選取一個界定明確的群體為研究對象。此研究 取樣方法最大的優點為何？",
+   "q": "某一世代型研究法不以暴露組與非暴露組選取研究對象，而以選取一個界定明確的群體為研究對象。此研究取樣方法最大的優點為何？",
    "o": [
     "可以同時研究多個暴露因子",
     "可以降低研究成本",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "某研究者想探討酒駕與死亡車禍的關係，所以在某縣市統計半年的車禍資料，將車禍分為是否有人員24小時 內死亡，並調查每次車禍中開車者是否有酒駕行為，下列統計分析方法何者最恰當？",
+   "q": "某研究者想探討酒駕與死亡車禍的關係，所以在某縣市統計半年的車禍資料，將車禍分為是否有人員24小時內死亡，並調查每次車禍中開車者是否有酒駕行為，下列統計分析方法何者最恰當？",
    "o": [
     "線性迴歸（Linear regression）",
     "獨立樣本t檢定（Independent sample t-test）",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "某國際性研究調查全世界 50 個國家的女性（15－49歲）生育率（fertility rate, 以Y表示）與已婚婦女避孕率 （percentage contraception, 以X表示）的關係，利用簡單線性迴歸得到Y＝6.8-0.08X，且Y與X的Pearson 相關係數為 -0.4，下列敘述何者正確？",
+   "q": "某國際性研究調查全世界 50 個國家的女性（15－49歲）生育率（fertility rate, 以Y表示）與已婚婦女避孕率（percentage contraception, 以X表示）的關係，利用簡單線性迴歸得到Y＝6.8-0.08X，且Y與X的Pearson 相關係數為 -0.4，下列敘述何者正確？",
    "o": [
     "已婚婦女避孕率每增加一單位，平均生育率的值會增加 6.8",
     "生育率的變異有 40% 可以被已婚婦女避孕率解釋",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "一般而言，針對每項污染物，空氣品質標準常有長時間值與短時間值（例：日平均值與小時平均值），二者 何者較低？",
+   "q": "一般而言，針對每項污染物，空氣品質標準常有長時間值與短時間值（例：日平均值與小時平均值），二者何者較低？",
    "o": [
     "一樣",
     "長時間值",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "國際癌症研究機構（International Agency for Research on Cancer，簡稱IARC）將紫外線歸類為何種致癌物 質？",
+   "q": "國際癌症研究機構（International Agency for Research on Cancer，簡稱IARC）將紫外線歸類為何種致癌物質？",
    "o": [
     "已知（known）人類致癌物質",
     "極可能（probable）人類致癌物質",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "造成大氣臭氧層破洞，地球生物圈會暴露更多輻射線，增加人類的皮膚癌。為了避免臭氧層被破壞應管制排 放的氣體是：",
+   "q": "造成大氣臭氧層破洞，地球生物圈會暴露更多輻射線，增加人類的皮膚癌。為了避免臭氧層被破壞應管制排放的氣體是：",
    "o": [
     "一氧化碳",
     "氟氯化碳",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "Sulbactam與下列何種抗生素合併使用，可以避免該抗生素被細菌所產生的β-lactamases酵素破壞結構而失 效，因此二者併用可產生抗菌之協同作用？",
+   "q": "Sulbactam與下列何種抗生素合併使用，可以避免該抗生素被細菌所產生的β-lactamases酵素破壞結構而失效，因此二者併用可產生抗菌之協同作用？",
    "o": [
     "ampicillin",
     "chloramphenicol",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列何種抗生素，可抑制細菌合成葉酸過程中所需酵素dihydrofolate reductase，故可和sulfonamides併用產 生協同作用？",
+   "q": "下列何種抗生素，可抑制細菌合成葉酸過程中所需酵素dihydrofolate reductase，故可和sulfonamides併用產生協同作用？",
    "o": [
     "tazobactam",
     "teicoplanin",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "3歲女童有多毛症、乳房增大，身高和骨架看起來猶如十歲的孩童，臨床診斷為早熟的青春期症。下列何者 較適合用來治療此種症狀？",
+   "q": "3歲女童有多毛症、乳房增大，身高和骨架看起來猶如十歲的孩童，臨床診斷為早熟的青春期症。下列何者較適合用來治療此種症狀？",
    "o": [
     "pegvisomant",
     "follitropin",
@@ -1041,7 +1041,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個鴉片類藥物相較於morphine有較高的口服生體可用率（bioavailability），且產生依賴性的時程較 慢，可用於鴉片類藥物成癮之替代療法？",
+   "q": "下列那一個鴉片類藥物相較於morphine有較高的口服生體可用率（bioavailability），且產生依賴性的時程較慢，可用於鴉片類藥物成癮之替代療法？",
    "o": [
     "nalbuphine",
     "fentanyl",
@@ -1055,7 +1055,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "下列何種思覺失調症（schizophrenia）的治療藥物，較無錐體外症候群(extrapyramidal syndrome)的副作 用，但可能造成顆粒性白血球缺乏症（agranulocytosis）？",
+   "q": "下列何種思覺失調症（schizophrenia）的治療藥物，較無錐體外症候群(extrapyramidal syndrome)的副作用，但可能造成顆粒性白血球缺乏症（agranulocytosis）？",
    "o": [
     "clozapine",
     "haloperidol",
@@ -1168,7 +1168,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
    "n": 83,
    "pt": 1,
    "type": "single",
-   "q": "有關穩定性（stable）與脆弱性（vulnerable）動脈硬化斑（atherosclerotic plaque）之比較，下列敘述何者 錯誤？",
+   "q": "有關穩定性（stable）與脆弱性（vulnerable）動脈硬化斑（atherosclerotic plaque）之比較，下列敘述何者錯誤？",
    "o": [
     "穩定性斑塊的脂質核心較大",
     "穩定性斑塊較少發炎細胞浸潤",
@@ -1196,7 +1196,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
    "n": 85,
    "pt": 1,
    "type": "single",
-   "q": "10歲小孩有一個下頷腫塊。病理切片如圖，腫瘤細胞較小，核不分葉，常見細胞分裂。則下列敘述何者錯 誤？",
+   "q": "10歲小孩有一個下頷腫塊。病理切片如圖，腫瘤細胞較小，核不分葉，常見細胞分裂。則下列敘述何者錯誤？",
    "o": [
     "有EB病毒感染",
     "此病好發於非洲兒童",
@@ -1281,7 +1281,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
    "n": 91,
    "pt": 1,
    "type": "single",
-   "q": "一名媽媽發現她10個月大，一向很健康的女嬰腹部腫脹且一整天未解便而就醫。身體檢查發現女嬰腹部有明 顯壓痛且腸音幾乎消失。腹部X光檢查發現小腸明顯擴張，但無游離空氣的存在。下列何種情況最可能發生 在女嬰身上？",
+   "q": "一名媽媽發現她10個月大，一向很健康的女嬰腹部腫脹且一整天未解便而就醫。身體檢查發現女嬰腹部有明顯壓痛且腸音幾乎消失。腹部X光檢查發現小腸明顯擴張，但無游離空氣的存在。下列何種情況最可能發生在女嬰身上？",
    "o": [
     "十二指腸閉鎖（duodenal atresia）",
     "赫希普氏病（Hirschsprung disease）",
@@ -1366,7 +1366,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med2'] = {
    "n": 97,
    "pt": 1,
    "type": "single",
-   "q": "32歲女性近2個月月經週期紊亂，一個月來潮兩次但經血量卻很少，體重增加3公斤，臉上毛髮增多，超音波 下發現兩側卵巢有許多囊狀濾泡。關於此疾病，下列敘述何者錯誤？",
+   "q": "32歲女性近2個月月經週期紊亂，一個月來潮兩次但經血量卻很少，體重增加3公斤，臉上毛髮增多，超音波下發現兩側卵巢有許多囊狀濾泡。關於此疾病，下列敘述何者錯誤？",
    "o": [
     "又稱作史雷二氏症候群（Stein-Leventhal syndrome）",
     "組織學檢查以stromal hyperthecosis的現象為主",

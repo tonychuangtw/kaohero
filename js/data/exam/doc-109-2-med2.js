@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "在12月中旬，一位5歲男童出現發燒、頭痛、喉嚨痛、流鼻水、打噴嚏、無痰性乾咳、肌肉痛不舒服等症狀， 病情持續4天沒有好轉，卻進一步發展為細菌性肺炎（pneumonia）及肌炎（myositis），與該男童同住之家人 一星期後亦出現類似症狀，此男童最可能受下列何種病原感染？",
+   "q": "在12月中旬，一位5歲男童出現發燒、頭痛、喉嚨痛、流鼻水、打噴嚏、無痰性乾咳、肌肉痛不舒服等症狀，病情持續4天沒有好轉，卻進一步發展為細菌性肺炎（pneumonia）及肌炎（myositis），與該男童同住之家人一星期後亦出現類似症狀，此男童最可能受下列何種病原感染？",
    "o": [
     "麻疹病毒（Measles virus）",
     "呼吸道細胞融合病毒（Respiratory syncytial virus）",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "診斷結核分枝桿菌（Mycobacterium tuberculosis）感染症時，DNA技術（DNA technologies）與傳統培養法比 較，其優點不包括下列何者？",
+   "q": "診斷結核分枝桿菌（Mycobacterium tuberculosis）感染症時，DNA技術（DNA technologies）與傳統培養法比較，其優點不包括下列何者？",
    "o": [
     "增加鑑定菌種之專一性",
     "敏感度較高",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "針對治療非多重抗藥性結核分枝桿菌（Mycobacterium tuberculosis）所引起的結核病，下列那些藥物是屬於世 界衛生組織（WHO）建議的第一線藥物？ ①異菸鹼醯（isoniazid） ② 硫胂密胺（melarsporol） ③ 兩性黴 素B（amphotericin B） ④ 乙胺丁醇（ethambutol）",
+   "q": "針對治療非多重抗藥性結核分枝桿菌（Mycobacterium tuberculosis）所引起的結核病，下列那些藥物是屬於世界衛生組織（WHO）建議的第一線藥物？ ①異菸鹼醯（isoniazid） ② 硫胂密胺（melarsporol） ③ 兩性黴素B（amphotericin B） ④ 乙胺丁醇（ethambutol）",
    "o": [
     "①③",
     "②③",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列何者無法將金黃色葡萄球菌（Staphylococcus aureus）與表皮葡萄球菌（Staphylococcus epidermidis）區分 出來？",
+   "q": "下列何者無法將金黃色葡萄球菌（Staphylococcus aureus）與表皮葡萄球菌（Staphylococcus epidermidis）區分出來？",
    "o": [
     "產生凝固酶（coagulase）的能力",
     "醱酵甘露醇（mannitol）的能力",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "下列何者被人體吸入後 ，在肺部產生含許多內孢子（endospore）的球形體（spherule），並造成全身性黴菌 感染症（systemic mycoses）？",
+   "q": "下列何者被人體吸入後 ，在肺部產生含許多內孢子（endospore）的球形體（spherule），並造成全身性黴菌感染症（systemic mycoses）？",
    "o": [
     "巴西副球黴菌（Paracoccidioides brasiliensis）",
     "莢膜組織胞漿菌（Histoplasma capsulatum）",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "抗體多變區（variable domain）基因V(D)J片段重組（recombination）是產生多樣性抗體的主要機制，下列那 一種酵素沒有參與這一部分抗體基因重組的過程？",
+   "q": "抗體多變區（variable domain）基因V(D)J片段重組（recombination）是產生多樣性抗體的主要機制，下列那一種酵素沒有參與這一部分抗體基因重組的過程？",
    "o": [
     "activation-induced cytidine deaminase（AID）",
     "DNA-dependent protein kinase（DNA-PK）",
@@ -327,12 +327,12 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "親合力成熟作用（affinity maturation）是抗體對抗原的親合力增強的主要原因，有關親合力成熟作用的敘述， 何者錯誤？",
+   "q": "親合力成熟作用（affinity maturation）是抗體對抗原的親合力增強的主要原因，有關親合力成熟作用的敘述，何者錯誤？",
    "o": [
-    "活化的B細胞在生發中心（germinal center）進行體細胞超突變（somatic hypermutation），在Ig基因的變異區 （variable region）和固定區（constant region）造成胺基酸序列的改變",
-    "體細胞超突變（somatic hypermutation）需要AID（activation-induced cytidine deaminase）一種脫胺酵素的參 與，主要是作用在胞嘧啶（cytosine, C）上使之轉變為尿嘧啶（uridine, U），再經過DNA修復作用引起突變",
-    "活化的B細胞的抗原接受器（BCR）會因為超突變的結果造成對抗原親合力的改變，可能會減弱BCR對抗原 的結合力，但也可能會增加親合力",
-    "經過濾泡樹突細胞（follicular dendritic cell）上抗原的篩選後，只有親合力高的B細胞存活並大量增生，其餘 親合力弱的B細胞則由於缺乏抗原刺激而凋亡"
+    "活化的B細胞在生發中心（germinal center）進行體細胞超突變（somatic hypermutation），在Ig基因的變異區（variable region）和固定區（constant region）造成胺基酸序列的改變",
+    "體細胞超突變（somatic hypermutation）需要AID（activation-induced cytidine deaminase）一種脫胺酵素的參與，主要是作用在胞嘧啶（cytosine, C）上使之轉變為尿嘧啶（uridine, U），再經過DNA修復作用引起突變",
+    "活化的B細胞的抗原接受器（BCR）會因為超突變的結果造成對抗原親合力的改變，可能會減弱BCR對抗原的結合力，但也可能會增加親合力",
+    "經過濾泡樹突細胞（follicular dendritic cell）上抗原的篩選後，只有親合力高的B細胞存活並大量增生，其餘親合力弱的B細胞則由於缺乏抗原刺激而凋亡"
    ],
    "a": 0,
    "exp": "✅ (A) 這一句錯了：體細胞超突變只發生在免疫球蛋白基因的「可變區」（尤其互補決定區），不會影響恆定區——恆定區的改變是靠類別轉換重組這個完全不同的機制。\n❌ (B) 這一句是對的：AID 把胞嘧啶去胺成尿嘧啶，再經易錯修復產生點突變。\n❌ (C) 這一句是對的：突變是隨機的，親和力可能上升也可能下降。\n❌ (D) 這一句是對的：濾泡樹突細胞展示抗原，只有搶得到抗原的高親和力 B 細胞能得到存活訊號，其餘凋亡——這就是達爾文式的選擇。\n📚 出處：Abbas, Cellular and Molecular Immunology, 10th ed., Ch.12 B Cell Activation and Antibody Production；Janeway's Immunobiology, 10th ed., Ch.10。"
@@ -369,11 +369,11 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "身體達成免疫反應的自體耐受性（self-tolerance）的機轉之一是中樞耐受性（central tolerance），它的特性為 何？",
+   "q": "身體達成免疫反應的自體耐受性（self-tolerance）的機轉之一是中樞耐受性（central tolerance），它的特性為何？",
    "o": [
     "在淋巴結消除自體反應性淋巴細胞",
     "由中樞淋巴系統如胸腺，呈獻許多種周邊組織抗原，由此消除自體反應性淋巴細胞",
-    "由中樞淋巴系統控制細胞激素生成（cytokine deviation），使淋巴細胞趨向於生成TH2細胞激素，而避免了 破壞器官的自體免疫疾病",
+    "由中樞淋巴系統控制細胞激素生成（cytokine deviation），使淋巴細胞趨向於生成TH2細胞激素，而避免了破壞器官的自體免疫疾病",
     "因組織的隔絕性使淋巴細胞不能碰到某些器官的抗原，如胰臟抗原，因此達到自體耐受性"
    ],
    "a": 1,
@@ -385,10 +385,10 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "type": "single",
    "q": "T淋巴球能夠辨識腫瘤細胞並殺死腫瘤細胞，下列何者與腫瘤中T淋巴球辨識腫瘤抗原的情況最有關？",
    "o": [
-    "腫瘤細胞常有許多基因變異，因而表現出其他組織器官的分子，例如睪丸的蛋白質，此時便無法產生辨識這 些蛋白質抗原的T淋巴球",
-    "黑色素瘤常見的腫瘤抗原之一是由酪氨酸酶（tyrosinase）衍生的胜肽，因為非常高量的胜肽：MHC表現而 產生出了辨識腫瘤的T淋巴球",
+    "腫瘤細胞常有許多基因變異，因而表現出其他組織器官的分子，例如睪丸的蛋白質，此時便無法產生辨識這些蛋白質抗原的T淋巴球",
+    "黑色素瘤常見的腫瘤抗原之一是由酪氨酸酶（tyrosinase）衍生的胜肽，因為非常高量的胜肽：MHC表現而產生出了辨識腫瘤的T淋巴球",
     "腫瘤內部的T淋巴球偶有表現PD-L1或PD-L2分子，因而能夠辨識含有突變序列的腫瘤抗原",
-    "多種腺癌表現出高量的HER-2/neu，是一種受體酪氨酸激酶（receptor tyrosine kinase），可直接抑制T淋巴球 對腫瘤抗原的辨識因而無法引發腫瘤毒殺作用"
+    "多種腺癌表現出高量的HER-2/neu，是一種受體酪氨酸激酶（receptor tyrosine kinase），可直接抑制T淋巴球對腫瘤抗原的辨識因而無法引發腫瘤毒殺作用"
    ],
    "a": 1,
    "exp": "✅ (B) 黑色素瘤的酪胺酸酶屬於「分化抗原」：正常黑色素細胞也表現它，但腫瘤細胞表現量極高，使胜肽–MHC 複合體密度遠超過正常組織，因而能被 T 細胞辨識並成為免疫治療的標的。\n❌ (A) 癌–睪丸抗原（如 MAGE、NY-ESO-1）正因為睪丸屬於免疫豁免部位、不表現 MHC I，所以身體「沒有」對它們產生耐受，反而能產生辨識的 T 細胞——敘述說「無法產生」正好相反。\n❌ (C) PD-L1／PD-L2 主要表現在腫瘤細胞與腫瘤內的骨髓細胞上，作用是「抑制」T 細胞，不是幫助辨識。\n❌ (D) HER-2/neu 是驅動增生的受體酪胺酸激酶，它本身不會直接抑制 T 細胞的抗原辨識。\n📚 出處：Abbas, Cellular and Molecular Immunology, 10th ed., Ch.18 Immune Responses Against Tumors；DeVita, Hellman, and Rosenberg's Cancer, 12th ed.。"
@@ -457,7 +457,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "o": [
     "局部組織血液流量減少係因惡性瘧原蟲（Plasmodium falciparum）的細胞附著現象（cytoadherence）所引起",
     "被瘧原蟲寄生的紅血球表面會產生結合體（ligand）蛋白，並與內皮細胞上的特定受體形成複合物（ligand- receptor complex）造成細胞附著能力增加",
-    "患者自體的血小板凝集蛋白（thrombospondin）受到抑制，造成受到瘧原蟲寄生的紅血球集結成團，進而影 響血流",
+    "患者自體的血小板凝集蛋白（thrombospondin）受到抑制，造成受到瘧原蟲寄生的紅血球集結成團，進而影響血流",
     "造成患者貧血的部分原因，為體內未受瘧原蟲感染的紅血球被活化並遭受破壞"
    ],
    "a": 2,
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "處理 2x2 列聯表數據之統計分析，若其中一個細格的期望值小於 5，此時應使用下列何種方法執行統計學檢 定較為恰當？",
+   "q": "處理 2x2 列聯表數據之統計分析，若其中一個細格的期望值小於 5，此時應使用下列何種方法執行統計學檢定較為恰當？",
    "o": [
     "卡方檢定（Chi-square test）",
     "費雪恰當檢定（Fisher’s exact test）",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "假設已知男性肺癌患者五年存活率為 15%，若欲檢定女性肺癌患者五年存活率與男性肺癌患者是否相同（顯 著水準設定為 0.05），今採用簡單隨機抽樣 52 位女性肺癌患者，追蹤 5 年後只有 6 位存活，經計算其 95% 信賴區間為（0.028, 0.202），下列敘述何者正確？",
+   "q": "假設已知男性肺癌患者五年存活率為 15%，若欲檢定女性肺癌患者五年存活率與男性肺癌患者是否相同（顯著水準設定為 0.05），今採用簡單隨機抽樣 52 位女性肺癌患者，追蹤 5 年後只有 6 位存活，經計算其 95% 信賴區間為（0.028, 0.202），下列敘述何者正確？",
    "o": [
     "男女性的五年存活率差異達統計顯著",
     "男女性的五年存活率差異未達統計顯著",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "一項研究持續觀察 1400 名無肺癌者 5 年後，其中 700 名抽菸者 70 位罹患肺癌， 另 700 名不抽菸者中 26 位 罹患肺癌，這屬於下列那一種研究法？",
+   "q": "一項研究持續觀察 1400 名無肺癌者 5 年後，其中 700 名抽菸者 70 位罹患肺癌， 另 700 名不抽菸者中 26 位罹患肺癌，這屬於下列那一種研究法？",
    "o": [
     "世代研究",
     "病例對照研究",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "假設有一個疾病為顯性遺傳病，得病者父母親中，其中有一位有病，另一位則無。這種疾病每位子女遺傳的 機率 1/2，一個有 2 個小孩的家庭，兩個小孩皆得病的機率為何？",
+   "q": "假設有一個疾病為顯性遺傳病，得病者父母親中，其中有一位有病，另一位則無。這種疾病每位子女遺傳的機率 1/2，一個有 2 個小孩的家庭，兩個小孩皆得病的機率為何？",
    "o": [
     "0",
     "1/2",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "某項針對臺灣各縣市進行的調查研究發現：民眾年平均香菸攝取量越高的縣市，該縣市居民的冠心症發生率 就越高，欲解釋此一現象時應特別注意是否有下列那項情形？",
+   "q": "某項針對臺灣各縣市進行的調查研究發現：民眾年平均香菸攝取量越高的縣市，該縣市居民的冠心症發生率就越高，欲解釋此一現象時應特別注意是否有下列那項情形？",
    "o": [
     "生態謬誤",
     "家族聚集",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "以水銀血壓計測量病人血壓，某醫師操作袖帶解壓（cuff deflation）的速度，有時快過2毫米汞柱/秒，有時卻 慢於2毫米汞柱/秒。下列敘述何者正確？",
+   "q": "以水銀血壓計測量病人血壓，某醫師操作袖帶解壓（cuff deflation）的速度，有時快過2毫米汞柱/秒，有時卻慢於2毫米汞柱/秒。下列敘述何者正確？",
    "o": [
     "可能發生選擇偏差，無法得到真正血壓值",
     "可能發生回憶偏差，無法得到真正血壓值",
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "傳染病監測金字塔，包括：①醫檢結果確定為陽性之個案數②症狀個案數③臨床醫師診療個案數④感染人 數。依人數多寡之排序（人數由多到少）為下列何者？",
+   "q": "傳染病監測金字塔，包括：①醫檢結果確定為陽性之個案數②症狀個案數③臨床醫師診療個案數④感染人數。依人數多寡之排序（人數由多到少）為下列何者？",
    "o": [
     "①②③④",
     "④②③①",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "小克是典型的三高，即血糖高、血壓高、血脂高，但他完全沒有想過要運動改變生活型態，根據跨理論模 式，下列那一種改變過程較能幫助小克產生運動等健康行為？",
+   "q": "小克是典型的三高，即血糖高、血壓高、血脂高，但他完全沒有想過要運動改變生活型態，根據跨理論模式，下列那一種改變過程較能幫助小克產生運動等健康行為？",
    "o": [
     "意識覺醒",
     "自我解放",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "基於醫療需求中有強烈的資訊不對等問題，病人對醫療知識所知遠不如醫療供給者，因此其所需購買的醫療 服務項目，常由醫師主導與決定。在某些情況下，醫師可能誘導病人多消費，稱為下列何項需求？",
+   "q": "基於醫療需求中有強烈的資訊不對等問題，病人對醫療知識所知遠不如醫療供給者，因此其所需購買的醫療服務項目，常由醫師主導與決定。在某些情況下，醫師可能誘導病人多消費，稱為下列何項需求？",
    "o": [
     "供給者誘發需求",
     "消費者誘發需求",
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "陳小姐得到human epidermal growth factor receptor 2（HER-2）-positive乳癌，下列何者可抑制HER-2受體的活 化，在適當條件下，最適合用於治療此種乳癌？",
+   "q": "陳小姐得到human epidermal growth factor receptor 2（HER-2）-positive乳癌，下列何者可抑制HER-2受體的活化，在適當條件下，最適合用於治療此種乳癌？",
    "o": [
     "gefitinib",
     "erlotinib",
@@ -1141,7 +1141,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "type": "single",
    "q": "有關肺臟血栓性栓塞症（pulmonary thromboembolism）的特徵，下列何者錯誤？",
    "o": [
-    "下肢的表層靜脈曲張（varicosis of superficial veins）的血栓比深層靜脈血栓（deep vein thrombosis）更容易 引起肺臟血栓性栓塞症",
+    "下肢的表層靜脈曲張（varicosis of superficial veins）的血栓比深層靜脈血栓（deep vein thrombosis）更容易引起肺臟血栓性栓塞症",
     "大部分的肺臟血栓性栓塞症沒有明顯臨床症狀",
     "慢性肺臟血栓性栓塞症會引起肺動脈高壓（pulmonary hypertension）",
     "肺出血比肺梗塞（pulmonary infarct）常見"
@@ -1211,7 +1211,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "type": "single",
    "q": "關於鼻腔鼻竇Schneiderian乳頭狀瘤（sinonasal Schneiderian papilloma）的敘述，下列何者正確？",
    "o": [
-    "依組織型態可分為倒生型（inverted）、外生型（exophytic）、圓柱型（cylindrical），其中圓柱型腫瘤最常 見，與第6及第11型人類乳突病毒（human papillomavirus）關係最密切",
+    "依組織型態可分為倒生型（inverted）、外生型（exophytic）、圓柱型（cylindrical），其中圓柱型腫瘤最常見，與第6及第11型人類乳突病毒（human papillomavirus）關係最密切",
     "倒生型的腫瘤如果只有進行局部腫瘤切除，容易切不乾淨而復發",
     "外生型腫瘤好發於20～30歲性活躍的年輕男性，為最常見的亞型",
     "此類腫瘤屬良性腫瘤，無轉化惡性之虞"
@@ -1365,8 +1365,8 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "type": "single",
    "q": "下列有關隱睪症（cryptorchidism）的敘述，何者較不正確？",
    "o": [
-    "睪丸的下移可以分為兩個時期，在第一時期，腹部位移時期（transabdominal phase），主要是受穆勒氏管抑 制素（müllerian-inhibiting substance）的控制",
-    "睪丸的下移可以分為兩個時期，在第二時期，腹股溝陰囊時期（inguinoscrotal phase），主要是受雄性素 （androgen）的控制",
+    "睪丸的下移可以分為兩個時期，在第一時期，腹部位移時期（transabdominal phase），主要是受穆勒氏管抑制素（müllerian-inhibiting substance）的控制",
+    "睪丸的下移可以分為兩個時期，在第二時期，腹股溝陰囊時期（inguinoscrotal phase），主要是受雄性素（androgen）的控制",
     "未下降的睪丸，如未及時治療，比正常下降的睪丸有更高發生睪丸癌的危險性",
     "腹腔是睪丸未能按照正常發育程序從腰部腹膜後下降至陰囊而停留（arrest）的最常見位置"
    ],
@@ -1391,7 +1391,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med2'] = {
    "n": 99,
    "pt": 1,
    "type": "single",
-   "q": "神經退化性疾病（neurodegenerative diseases）的共同病理表徵是蛋白質異常堆積（protein aggregates），下列 疾病與蛋白質堆積的配對，何者錯誤？",
+   "q": "神經退化性疾病（neurodegenerative diseases）的共同病理表徵是蛋白質異常堆積（protein aggregates），下列疾病與蛋白質堆積的配對，何者錯誤？",
    "o": [
     "Frontotemporal lobar dementia；TDP-43",
     "Alzheimer disease；Aβ",

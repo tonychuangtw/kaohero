@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "40歲女性，過去身體健康，因為近二日來說話不清楚、吞嚥困難和兩眼皮無法全張開，症狀逐漸加劇，來急診就醫。來院前五 日她和媽媽與先生三人吃了路邊攤購買的素食豆干後，開始出現腹瀉、嘔吐和腹痛，後續發生前述症狀，同時，病患也逐漸出 現近端肢體、顏面肌肉和呼吸無力。來院當日，媽媽和先生也開始出現類似的病症。理學檢查發現病患意識清楚，沒有發燒， 心跳和血壓正常，但是呼吸較淺且費力；神經學檢查發現深部肌腱反射（deep tendon reflex）降低。最有可能的診斷為何？",
+   "q": "40歲女性，過去身體健康，因為近二日來說話不清楚、吞嚥困難和兩眼皮無法全張開，症狀逐漸加劇，來急診就醫。來院前五日她和媽媽與先生三人吃了路邊攤購買的素食豆干後，開始出現腹瀉、嘔吐和腹痛，後續發生前述症狀，同時，病患也逐漸出現近端肢體、顏面肌肉和呼吸無力。來院當日，媽媽和先生也開始出現類似的病症。理學檢查發現病患意識清楚，沒有發燒，心跳和血壓正常，但是呼吸較淺且費力；神經學檢查發現深部肌腱反射（deep tendon reflex）降低。最有可能的診斷為何？",
    "o": [
     "Guillain-Barré syndrome due to campylobacteriosis",
     "tetanus",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "胡小姐44歲，無過往心臟病病史，主訴突發性心悸。於急診室病人意識清楚，血壓為104/60 mmHg，心電圖顯示心律不整，經 施打adenosine後恢復正常竇性心律，以下何心電圖最可能是胡小姐的心律不整？",
+   "q": "胡小姐44歲，無過往心臟病病史，主訴突發性心悸。於急診室病人意識清楚，血壓為104/60 mmHg，心電圖顯示心律不整，經施打adenosine後恢復正常竇性心律，以下何心電圖最可能是胡小姐的心律不整？",
    "o": [
     "",
     "",
@@ -49,7 +49,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "一位64歲有心肌梗塞及鬱血性心臟衰竭的男性病人，平躺休息時沒有症狀，但他表示每天當他以平常的方式洗澡之後，就覺得 很累、胸悶及心跳變快，要坐在椅子上休息數分鐘之後才能接著吹乾頭髮。若依紐約心臟學會的心衰竭功能分級（New York Heart Association Functional Classification），他目前屬於第幾級？",
+   "q": "一位64歲有心肌梗塞及鬱血性心臟衰竭的男性病人，平躺休息時沒有症狀，但他表示每天當他以平常的方式洗澡之後，就覺得很累、胸悶及心跳變快，要坐在椅子上休息數分鐘之後才能接著吹乾頭髮。若依紐約心臟學會的心衰竭功能分級（New York Heart Association Functional Classification），他目前屬於第幾級？",
    "o": [
     "第一級",
     "第二級",
@@ -63,7 +63,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "張先生被家屬送來急診室，他們只知道張先生因心情不好，吞了一大把頭痛藥（acetaminophen）後就一直噁心、嘔吐、全身 倦怠無力。抽血檢查結果如下：alanine aminotransferase（ALT）：894 U/L（normal：0～40）；aspartate aminotransferase （AST）：720 U/L（normal：5～45）；total bilirubin：2.2 mg/dL（normal：0.2～1.6）；direct bilirubin：1.8 mg/dL （normal：0～0.3）；alkaline phosphatase（ALK-P）：42 U/L（normal：10～100）；gamma-glutamyl transpeptidase（γ- GT）：50 U/L（normal：6～60）。關於此藥物引起之傷害，何者最不正確？",
+   "q": "張先生被家屬送來急診室，他們只知道張先生因心情不好，吞了一大把頭痛藥（acetaminophen）後就一直噁心、嘔吐、全身倦怠無力。抽血檢查結果如下：alanine aminotransferase（ALT）：894 U/L（normal：0～40）；aspartate aminotransferase （AST）：720 U/L（normal：5～45）；total bilirubin：2.2 mg/dL（normal：0.2～1.6）；direct bilirubin：1.8 mg/dL （normal：0～0.3）；alkaline phosphatase（ALK-P）：42 U/L（normal：10～100）；gamma-glutamyl transpeptidase（γ- GT）：50 U/L（normal：6～60）。關於此藥物引起之傷害，何者最不正確？",
    "o": [
     "這是一種與劑量（dose dependent）有關的肝傷害",
     "血中藥物濃度與肝傷害嚴重度相關",
@@ -91,7 +91,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "一位40歲病人原來腎功能正常，現其血肌酸酐（creatinine）上升至2.1 mg/dL，下列何種狀況最可判斷此病人傾向腎因性急性 腎衰竭，而不是腎前性（prerenal）急性腎衰竭？",
+   "q": "一位40歲病人原來腎功能正常，現其血肌酸酐（creatinine）上升至2.1 mg/dL，下列何種狀況最可判斷此病人傾向腎因性急性腎衰竭，而不是腎前性（prerenal）急性腎衰竭？",
    "o": [
     "尿中出現透明圓柱體（hyaline casts）",
     "血中尿素氮（BUN）48 mg/dL",
@@ -119,7 +119,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "一位34歲類風濕關節炎患者兩手PIP及MCP joints有腫脹，腕關節有腫脹及活動受限，兩側肘關節有腫脹及變形。ESR：83 mm/1h，CRP：5.36 mg/dL（normal < 0.8 mg/dL），RF：635 IU/mL（normal<10 IU/mL），經以methotrexate 15 mg/week+salfasalazine 500 mg QID及prednisolone 10 mg QD治療約半年無顯著效果，下一步應該選擇何種治療藥物最為恰 當？",
+   "q": "一位34歲類風濕關節炎患者兩手PIP及MCP joints有腫脹，腕關節有腫脹及活動受限，兩側肘關節有腫脹及變形。ESR：83 mm/1h，CRP：5.36 mg/dL（normal < 0.8 mg/dL），RF：635 IU/mL（normal<10 IU/mL），經以methotrexate 15 mg/week+salfasalazine 500 mg QID及prednisolone 10 mg QD治療約半年無顯著效果，下一步應該選擇何種治療藥物最為恰當？",
    "o": [
     "anti-TNF-α",
     "IL-1 receptor antagonist",
@@ -161,7 +161,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "ㄧ位70歲男性病人，主訴為進行性呼吸困難、咳嗽、但痰不多，胸部X光片顯示兩側下肺葉浸潤，HRCT（high-resolution CT）顯示主要變化為basilar and subpleural reticular opacities，traction bronchiectasis and honeycombing表現，最可能的診 斷為：",
+   "q": "ㄧ位70歲男性病人，主訴為進行性呼吸困難、咳嗽、但痰不多，胸部X光片顯示兩側下肺葉浸潤，HRCT（high-resolution CT）顯示主要變化為basilar and subpleural reticular opacities，traction bronchiectasis and honeycombing表現，最可能的診斷為：",
    "o": [
     "usual interstitial pneumonia（UIP）",
     "nonspecific interstitial pneumonia（NSIP）",
@@ -175,7 +175,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "一位70歲男性，意識清楚，因咳嗽、黃痰和發燒來醫院就診，胸腔科門診的胸部X光片顯示右上葉肺炎，患者的vital signs： BP 150/80 mmHg，heart rate 110/min（regular），respiratory rate 33/min，BT：38℃；依據指引，此病患的最適宜治療方 式是：",
+   "q": "一位70歲男性，意識清楚，因咳嗽、黃痰和發燒來醫院就診，胸腔科門診的胸部X光片顯示右上葉肺炎，患者的vital signs： BP 150/80 mmHg，heart rate 110/min（regular），respiratory rate 33/min，BT：38℃；依據指引，此病患的最適宜治療方式是：",
    "o": [
     "門診治療",
     "一般病房住院治療",
@@ -189,7 +189,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "32歲女性長期無月經，最近因打籃球時發生肋骨骨折，骨密度檢查T-score 為-2.8。病人曾於20歲時，因原發性無月經住院檢 查，發現嗅覺不佳且子宮很小，因此曾服用口服避孕藥2年，之後因頭痛自行停藥。抽血檢查 LH＜0.8 IU/L, estradiol＜20 pg/mL。下列有關骨鬆症之治療何者最恰當？",
+   "q": "32歲女性長期無月經，最近因打籃球時發生肋骨骨折，骨密度檢查T-score 為-2.8。病人曾於20歲時，因原發性無月經住院檢查，發現嗅覺不佳且子宮很小，因此曾服用口服避孕藥2年，之後因頭痛自行停藥。抽血檢查 LH＜0.8 IU/L, estradiol＜20 pg/mL。下列有關骨鬆症之治療何者最恰當？",
    "o": [
     "bisphosphonate",
     "estrogen",
@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "一位30歲女性懷孕三個月，體檢發現其甲狀腺輕微腫大觸感堅實。驗血發現free T4 0.6 ng/dL（normal range 0.8～1.8 ng/dL），T3 120 ng/dL（normal range 80～180 ng/dL），TSH 20µIU/mL（normal range 0.1～2.0 µIU/mL），你認為她的甲 狀腺功能如何？",
+   "q": "一位30歲女性懷孕三個月，體檢發現其甲狀腺輕微腫大觸感堅實。驗血發現free T4 0.6 ng/dL（normal range 0.8～1.8 ng/dL），T3 120 ng/dL（normal range 80～180 ng/dL），TSH 20µIU/mL（normal range 0.1～2.0 µIU/mL），你認為她的甲狀腺功能如何？",
    "o": [
     "正常甲狀腺功能（euthyroidism）",
     "甲狀腺功能亢進（hyperthyroidism）",
@@ -217,7 +217,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "70歲女性有糖尿病和高血壓，並控制良好，意識清楚且生活可自理。年度健康檢查，自解尿液作常規檢驗，發現有膿尿及菌尿 症；經問診及理學檢查，確認病人無發燒、頻尿、解尿疼痛、腰部疼痛等，下列處置何者最適當？",
+   "q": "70歲女性有糖尿病和高血壓，並控制良好，意識清楚且生活可自理。年度健康檢查，自解尿液作常規檢驗，發現有膿尿及菌尿症；經問診及理學檢查，確認病人無發燒、頻尿、解尿疼痛、腰部疼痛等，下列處置何者最適當？",
    "o": [
     "進行腹部電腦斷層檢查",
     "住院進行靜脈抗生素治療",
@@ -231,7 +231,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "65歲男性病人因嚴重肺炎合併呼吸衰竭，入住加護病房，經投予廣效抗生素三天後退燒；但在第五天出現腹痛，腹脹及水便 （每日至少五次），下列敘述何者最為適當？",
+   "q": "65歲男性病人因嚴重肺炎合併呼吸衰竭，入住加護病房，經投予廣效抗生素三天後退燒；但在第五天出現腹痛，腹脹及水便（每日至少五次），下列敘述何者最為適當？",
    "o": [
     "糞便中Clostridium difficile toxin毒素檢測陰性，可排除Clostridium difficile相關腹瀉之診斷",
     "糞便培養長出Clostridium difficile，可確診Clostridium difficile相關腹瀉之診斷",
@@ -301,7 +301,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "67歲男性本身有糖尿病，目前以口服降血糖藥物控制，前一天晚上11點左右喝了2瓶啤酒後，忽然發生心悸，一直到今日上午 7時持續不舒服。因休息無法改善，故到急診求診。病患表示以前無發生過此症狀。生命徵象為：意識清楚，體溫36.5℃，心 跳每分鐘140次，血壓150/80毫米汞柱，呼吸每分鐘24次。心電圖如下。下列處置何者最恰當？",
+   "q": "67歲男性本身有糖尿病，目前以口服降血糖藥物控制，前一天晚上11點左右喝了2瓶啤酒後，忽然發生心悸，一直到今日上午 7時持續不舒服。因休息無法改善，故到急診求診。病患表示以前無發生過此症狀。生命徵象為：意識清楚，體溫36.5℃，心跳每分鐘140次，血壓150/80毫米汞柱，呼吸每分鐘24次。心電圖如下。下列處置何者最恰當？",
    "o": [
     "給予coumadin口服",
     "立即胸前電擊100J",
@@ -388,7 +388,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "68歲女性因肚臍周圍疼痛合併噁心嘔吐至急診，理學檢查發現體溫37.5℃，且肚臍周圍有壓疼，血液檢查WBC：14500/µL， 分類segment：85%，腹部電腦斷層結果如圖，最可能的診斷為何？",
+   "q": "68歲女性因肚臍周圍疼痛合併噁心嘔吐至急診，理學檢查發現體溫37.5℃，且肚臍周圍有壓疼，血液檢查WBC：14500/µL，分類segment：85%，腹部電腦斷層結果如圖，最可能的診斷為何？",
    "o": [
     "acute appendicitis",
     "ventral hernia",
@@ -459,7 +459,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "腎絲球過濾率可藉由自主控制（autoregulation）在血壓變化時，仍能保持穩定之腎絲球過濾率，下列有關腎絲球過濾率自主 控制之敘述，何者正確？",
+   "q": "腎絲球過濾率可藉由自主控制（autoregulation）在血壓變化時，仍能保持穩定之腎絲球過濾率，下列有關腎絲球過濾率自主控制之敘述，何者正確？",
    "o": [
     "出球小動脈（efferent arteriole）之自主控制來自肌源性（myogenic）反射",
     "腎小管腎絲球回饋（tubuloglomerular feedback），會影響出球小動脈（efferent arteriole）之收縮與舒張",
@@ -557,7 +557,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "一位35歲男子從常規的醫療檢查被診斷出患有B型肝炎，肝功能正常，血清甲型胎兒蛋白（α-fetoprotein, AFP）在正常範圍 內。對這病人的建議，下列何者錯誤？",
+   "q": "一位35歲男子從常規的醫療檢查被診斷出患有B型肝炎，肝功能正常，血清甲型胎兒蛋白（α-fetoprotein, AFP）在正常範圍內。對這病人的建議，下列何者錯誤？",
    "o": [
     "每6個月門診追蹤",
     "每6個月血清甲型胎兒蛋白（α-fetoprotein, AFP）檢查",
@@ -571,7 +571,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "20歲男子頸部淋巴結腫大有6星期之久，到教學醫院之耳鼻喉科求診，經fiberoscopy檢查顯示頭頸部區域黏膜正常，排除頭頸 部惡性腫瘤的診斷。這名患者沒有感染的跡象，理學檢查顯示firm、non-tender及rubber-like，徑長3公分大之淋巴結。下列何 者為在這個階段最適當的處置？",
+   "q": "20歲男子頸部淋巴結腫大有6星期之久，到教學醫院之耳鼻喉科求診，經fiberoscopy檢查顯示頭頸部區域黏膜正常，排除頭頸部惡性腫瘤的診斷。這名患者沒有感染的跡象，理學檢查顯示firm、non-tender及rubber-like，徑長3公分大之淋巴結。下列何 者為在這個階段最適當的處置？",
    "o": [
     "淋巴結超音波（sonography）",
     "切除性生檢（excisonal biopsy）",
@@ -585,7 +585,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "一位40歲女性乳癌病人，手術後經過6次化學治療包括5-fluorouracil，methotrexate和cyclophosphamide，此位病人長期最可 能發生的副作用為何？",
+   "q": "一位40歲女性乳癌病人，手術後經過6次化學治療包括5-fluorouracil，methotrexate和cyclophosphamide，此位病人長期最可能發生的副作用為何？",
    "o": [
     "心臟毒性",
     "白血病",
@@ -599,7 +599,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "一位 65 歲男性病人，因貧血就診，大腸鏡發現上升結腸有腫瘤，切片病理報告為腺癌，電腦斷層檢查顯示多處肝轉移，經右 半結腸切除，發現腸繫膜淋巴結也有癌細胞侵犯，肝轉移目前無法切除，分期為 T3N2M1 ， 腫瘤基因檢測： K-ras 基因有 G12D 突變，術後除化學治療外會建議加何種標靶治療以期待肝轉移變為可切除？",
+   "q": "一位 65 歲男性病人，因貧血就診，大腸鏡發現上升結腸有腫瘤，切片病理報告為腺癌，電腦斷層檢查顯示多處肝轉移，經右半結腸切除，發現腸繫膜淋巴結也有癌細胞侵犯，肝轉移目前無法切除，分期為 T3N2M1 ， 腫瘤基因檢測： K-ras 基因有 G12D 突變，術後除化學治療外會建議加何種標靶治療以期待肝轉移變為可切除？",
    "o": [
     "EGFR抑制劑",
     "血管增生抑制劑",
@@ -627,7 +627,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "一位淋巴瘤病人接受化學治療CHOP（cyclophosphamide，adriamycin，vincristine及prednisolone）後出現指端麻木感，這個 症狀最可能是那種藥的副作用？",
+   "q": "一位淋巴瘤病人接受化學治療CHOP（cyclophosphamide，adriamycin，vincristine及prednisolone）後出現指端麻木感，這個症狀最可能是那種藥的副作用？",
    "o": [
     "cyclophosphamide",
     "adriamycin",
@@ -641,7 +641,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "一位病人被診斷為多發性骨髓瘤，抽血檢查發現其白蛋白為2.5 gm/dL，β₂-microglobulin為5.7 mg/L。依照國際分類系統 （international staging system），此病人是屬於第幾期？",
+   "q": "一位病人被診斷為多發性骨髓瘤，抽血檢查發現其白蛋白為2.5 gm/dL，β₂-microglobulin為5.7 mg/L。依照國際分類系統（international staging system），此病人是屬於第幾期？",
    "o": [
     "0",
     "I",
@@ -669,7 +669,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "COPD發炎反應中有許多發炎介質，包括IL-8, TNF-α, IL-1β這些發炎介質的基因活化主要是經由那一個轉錄因子 （Transcriptional factor）？",
+   "q": "COPD發炎反應中有許多發炎介質，包括IL-8, TNF-α, IL-1β這些發炎介質的基因活化主要是經由那一個轉錄因子（Transcriptional factor）？",
    "o": [
     "NF-κB",
     "AP-1",
@@ -701,7 +701,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "o": [
     "一般以動脈血中的氣體（如氧氣、二氧化碳）分壓為判斷標準",
     "肺纖維化（idiopathic pulmonary fibrosis）是屬於第一類（type I）呼吸衰竭，又稱氧合衰竭（oxygenation failure）",
-    "重度慢性阻塞性肺疾（chronic obstructive pulmonary disease）是屬於第二類（type II）呼吸衰竭，又稱換氣衰竭 （ventilation failure）",
+    "重度慢性阻塞性肺疾（chronic obstructive pulmonary disease）是屬於第二類（type II）呼吸衰竭，又稱換氣衰竭（ventilation failure）",
     "第一類（type I）呼吸衰竭的低血氧症皆能經由氧氣治療（oxygen therapy）得到改善"
    ],
    "a": 3,
@@ -753,7 +753,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "70 歲男性，有慢性腎功能衰竭及甲狀腺濾泡癌。多年前甲狀腺癌曾接受過手術，且接受過放射性碘治療，但現又在肺出現多 處轉移。下列何種處置最適宜？",
+   "q": "70 歲男性，有慢性腎功能衰竭及甲狀腺濾泡癌。多年前甲狀腺癌曾接受過手術，且接受過放射性碘治療，但現又在肺出現多處轉移。下列何種處置最適宜？",
    "o": [
     "停服甲狀腺素四星期後，給予放射性碘治療",
     "注射基因工程合成的甲促素（TSH），再給予放射性碘",
@@ -767,7 +767,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "你正面對一位剛被診斷有第二型糖尿病的62歲女性，她懷疑自己也有骨質健康的問題，下列何者最能正確說明糖尿病和骨鬆症 的相關性？",
+   "q": "你正面對一位剛被診斷有第二型糖尿病的62歲女性，她懷疑自己也有骨質健康的問題，下列何者最能正確說明糖尿病和骨鬆症的相關性？",
    "o": [
     "第二型糖尿病患者相對於第一型糖尿病患者有較高的骨質密度",
     "第二型糖尿病患相對於一般人較少發生骨折",
@@ -851,7 +851,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "八八水災造成屏東低窪地區嚴重淹水，十天後，該地區有位50歲男性發生急性高燒38.5°C 、頭痛、肌肉酸痛，週邊血白血球為 17,000/µL，血小板120,000/µL，GOT：150 U/L及GPT：162 U/L，總膽紅素（total bilirubin）：4.1 mg/dL；血清肌酸酐 （serum creatinine）：3.2 mg/dL。下列何種抗生素為最適當之治療選擇？",
+   "q": "八八水災造成屏東低窪地區嚴重淹水，十天後，該地區有位50歲男性發生急性高燒38.5°C 、頭痛、肌肉酸痛，週邊血白血球為 17,000/µL，血小板120,000/µL，GOT：150 U/L及GPT：162 U/L，總膽紅素（total bilirubin）：4.1 mg/dL；血清肌酸酐（serum creatinine）：3.2 mg/dL。下列何種抗生素為最適當之治療選擇？",
    "o": [
     "amikacin",
     "ciprofloxacin",
@@ -865,7 +865,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "53歲男性，無既往病史。主訴在一海邊漁釣場釣魚時被魚鰭刺及右手掌，之後數週皮膚傷口逐漸惡化形成一 2公分直徑中央有 慢性潰瘍之圓形肉芽腫，帶有分泌物。經皮膚切片檢查，病理變化有肉芽腫（granuloma）、蘭氏巨大細胞（Langhans’giant cells）、且有多量嗜酸性桿菌，而且檢體在分支桿菌培養只在 30°C 培養長出菌。下列何者是最可能致病菌？",
+   "q": "53歲男性，無既往病史。主訴在一海邊漁釣場釣魚時被魚鰭刺及右手掌，之後數週皮膚傷口逐漸惡化形成一 2公分直徑中央有慢性潰瘍之圓形肉芽腫，帶有分泌物。經皮膚切片檢查，病理變化有肉芽腫（granuloma）、蘭氏巨大細胞（Langhans’giant cells）、且有多量嗜酸性桿菌，而且檢體在分支桿菌培養只在 30°C 培養長出菌。下列何者是最可能致病菌？",
    "o": [
     "Mycobacterium abscessus",
     "Mycobacterium kansasii",
@@ -879,7 +879,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "一位85歲女性病友同時罹患糖尿病、心房纖維顫動（atrial fibrillation）、消化性潰瘍、腰椎退化性關節炎、肺結核、左下肢深 部靜脈栓塞（deep vein thrombosis）與黴菌泌尿道感染。使用warfarin後，雖一再增加劑量仍未能達到預期之抗凝血效果。下 列何種藥物最可能與此現象相關？",
+   "q": "一位85歲女性病友同時罹患糖尿病、心房纖維顫動（atrial fibrillation）、消化性潰瘍、腰椎退化性關節炎、肺結核、左下肢深部靜脈栓塞（deep vein thrombosis）與黴菌泌尿道感染。使用warfarin後，雖一再增加劑量仍未能達到預期之抗凝血效果。下列何種藥物最可能與此現象相關？",
    "o": [
     "amiodarone",
     "cimetidine",
@@ -949,7 +949,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "78歲男性因腦中風無法行動，住在長期照護機構，最近被發現其左後腳跟有一約1 cm之紅斑及瘀傷。下列有關處理此一壓瘡 （pressure ulcer）之敘述何者最適當？",
+   "q": "78歲男性因腦中風無法行動，住在長期照護機構，最近被發現其左後腳跟有一約1 cm之紅斑及瘀傷。下列有關處理此一壓瘡（pressure ulcer）之敘述何者最適當？",
    "o": [
     "進行全層皮膚移植（full-thickness skin graft）",
     "進行擴創（debridement）並以優碘清洗",
@@ -1019,7 +1019,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "一位40歲男性病患，到急診室求診主訴為吐鮮血（hematemesis），他過去很健康無消化性潰瘍及慢性肝病病史，最近亦無服 用任何藥物，也無體重減輕現象，吐血前曾和朋友應酬聚餐及喝酒，並有劇烈嘔吐現象，您面對此病人首先要做的事是：",
+   "q": "一位40歲男性病患，到急診室求診主訴為吐鮮血（hematemesis），他過去很健康無消化性潰瘍及慢性肝病病史，最近亦無服用任何藥物，也無體重減輕現象，吐血前曾和朋友應酬聚餐及喝酒，並有劇烈嘔吐現象，您面對此病人首先要做的事是：",
    "o": [
     "插鼻胃管看有無胃出血",
     "量vital signs，打上點滴輸液",
@@ -1033,7 +1033,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "承上題，病患理學檢查無蜘蛛斑（spider angioma）、肝掌斑（palmar erythema）、肝脾腫大（hepato-splenomegaly）及腹 水現象，腹部超音波於肝膽胰脾無異常發現，此病人最可能之診斷為：",
+   "q": "承上題，病患理學檢查無蜘蛛斑（spider angioma）、肝掌斑（palmar erythema）、肝脾腫大（hepato-splenomegaly）及腹水現象，腹部超音波於肝膽胰脾無異常發現，此病人最可能之診斷為：",
    "o": [
     "食道靜脈曲張出血",
     "胃癌出血",
@@ -1065,7 +1065,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "o": [
     "若需檢查脈搏，不超過10秒鐘",
     "避免中斷胸部按壓，如有需要中斷，不超過10秒鐘",
-    "使用進階呼吸道（advanced airway）裝置人工通氣（ventilation）時，成人每6至8秒吹氣一次，與胸部按壓同步 進行",
+    "使用進階呼吸道（advanced airway）裝置人工通氣（ventilation）時，成人每6至8秒吹氣一次，與胸部按壓同步進行",
     "若需實施去顫電擊，在每次電擊後立即實施胸部按壓"
    ],
    "a": 2,
@@ -1089,7 +1089,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "這幾天天氣較冷，50歲女性，感覺喉嚨不舒服，她以為是小感冒不以為意，3天後喉嚨痛更厲害，頸部腫脹並有牙 關緊閉（trismus）的情況，而且呼吸有點困難合併有喘鳴音（stridor），病人最可能是下列何者診斷？",
+   "q": "這幾天天氣較冷，50歲女性，感覺喉嚨不舒服，她以為是小感冒不以為意，3天後喉嚨痛更厲害，頸部腫脹並有牙關緊閉（trismus）的情況，而且呼吸有點困難合併有喘鳴音（stridor），病人最可能是下列何者診斷？",
    "o": [
     "Ludwig's angina",
     "Pharyngitis",
@@ -1103,7 +1103,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "57歲女性病人有挑食的習慣，幾天沒解大便，腹脹不舒服去看門診，醫師說她是代謝方面引起的急性便秘，下列 何情況較不易引起急性便秘？",
+   "q": "57歲女性病人有挑食的習慣，幾天沒解大便，腹脹不舒服去看門診，醫師說她是代謝方面引起的急性便秘，下列何情況較不易引起急性便秘？",
    "o": [
     "Hypothyroidism",
     "Hypoadrenalism",
@@ -1117,7 +1117,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med3'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "50歲的李先生糞便潛血呈現陽性反應，到家庭醫學科王醫師門診進行複診。醫師詳細說明大腸鏡與下消化道鋇劑攝影檢查的必 要性以及優缺點等，但李先生仍然無法決定是否接受該檢查或是選擇何種檢查，希望王醫師給予專業建議。此時，王醫師不僅 詳細的對病人說明，並將自己認為較好的價值與理念與病人分享，並提供選擇建議。請問王醫師與李先生的溝通，是屬於學者 Emanuel所提的那種「醫病關係」模式？",
+   "q": "50歲的李先生糞便潛血呈現陽性反應，到家庭醫學科王醫師門診進行複診。醫師詳細說明大腸鏡與下消化道鋇劑攝影檢查的必要性以及優缺點等，但李先生仍然無法決定是否接受該檢查或是選擇何種檢查，希望王醫師給予專業建議。此時，王醫師不僅詳細的對病人說明，並將自己認為較好的價值與理念與病人分享，並提供選擇建議。請問王醫師與李先生的溝通，是屬於學者 Emanuel所提的那種「醫病關係」模式？",
    "o": [
     "父權模式（paternalistic model）",
     "資訊提供模式（informative model）",

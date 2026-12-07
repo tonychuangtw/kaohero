@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "若病人的主動脈弓（aortic arch）發生動脈瘤（aneurysm），造成聲音沙啞，最可能是因為下列那一條神經 功能間接受損？",
+   "q": "若病人的主動脈弓（aortic arch）發生動脈瘤（aneurysm），造成聲音沙啞，最可能是因為下列那一條神經功能間接受損？",
    "o": [
     "右側迷走神經（right vagus nerve）",
     "右側交感神經幹（right sympathetic trunk）",
@@ -484,7 +484,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "q": "下列關於胰臟（pancreas）發育的敘述，何者正確？",
    "o": [
     "由中胚層發育衍生出背胰芽（dorsal pancreatic buds）和腹胰芽（ventral pancreatic buds）",
-    "當十二指腸旋轉至左側時，會使背胰芽（dorsal pancreatic buds）轉至後側和十二指腸前方的腹胰芽 （ventral pancreatic buds）癒合，形成胰臟",
+    "當十二指腸旋轉至左側時，會使背胰芽（dorsal pancreatic buds）轉至後側和十二指腸前方的腹胰芽（ventral pancreatic buds）癒合，形成胰臟",
     "腹胰芽（ventral pancreatic buds）主要發育為胰臟的鉤狀突（uncinate process）以及部分的頭端",
     "環狀胰臟（annular pancreas）為常見的消化道缺陷，主要會造成胃阻塞"
    ],
@@ -540,7 +540,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "q": "關於黏液細胞（mucous cell）的敘述，下列何者正確？",
    "o": [
     "黏液細胞的細胞核常位於細胞的中央",
-    "在 H&E 染色下，黏液細胞的核周邊細胞質常有大量粗糙內質網（rough endoplasmic reticulum），呈現嗜 鹼（basophilic）性",
+    "在 H&E 染色下，黏液細胞的核周邊細胞質常有大量粗糙內質網（rough endoplasmic reticulum），呈現嗜鹼（basophilic）性",
     "在 H&E 染色下，黏液細胞的頂部細胞質常呈現嗜伊紅（eosinophilic）性",
     "在 PAS 染色下，黏液細胞之黏原顆粒（mucinogen granule）常呈現 PAS 陽性"
    ],
@@ -607,7 +607,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "胃腺（gastric gland）的細胞中，何者主要分泌胃蛋白酶原（pepsinogen），且在 H&E 染色下呈現嗜鹼性 （basophilic）？",
+   "q": "胃腺（gastric gland）的細胞中，何者主要分泌胃蛋白酶原（pepsinogen），且在 H&E 染色下呈現嗜鹼性（basophilic）？",
    "o": [
     "主細胞（chief cell）",
     "黏液頸細胞（mucous neck cell）",
@@ -665,10 +665,10 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "type": "single",
    "q": "下列有關人類嗅覺功能之敘述，何者最恰當？",
    "o": [
-    "嗅球（olfactory bulbs）中有許多嗅覺小球（olfactory glomeruli），每一個嗅覺小球接收同一類嗅覺受 器（olfactory receptors）傳導",
-    "嗅覺刺激常與情緒反應相關，原因是來自嗅球（olfactory bulbs）的神經傳導路徑上行至中樞的海馬迴 （hippocampus）",
+    "嗅球（olfactory bulbs）中有許多嗅覺小球（olfactory glomeruli），每一個嗅覺小球接收同一類嗅覺受器（olfactory receptors）傳導",
+    "嗅覺刺激常與情緒反應相關，原因是來自嗅球（olfactory bulbs）的神經傳導路徑上行至中樞的海馬迴（hippocampus）",
     "嗅球（olfactory bulbs）中之顆粒細胞（granule cells）以 glutamate 為傳導物刺激僧帽細胞（mitral cells），而僧帽細胞以 glycine 為傳導物抑制顆粒細胞",
-    "嗅覺接受器與氣味分子結合後，會藉由 cGMP 為第二信使（second messenger）進而使嗅覺感受神經元產生 興奮性電位"
+    "嗅覺接受器與氣味分子結合後，會藉由 cGMP 為第二信使（second messenger）進而使嗅覺感受神經元產生興奮性電位"
    ],
    "a": 0,
    "exp": "✅ (A) 每一個嗅覺小球接收同一類嗅覺受器的傳導：正確，表現同一種嗅覺受體基因的嗅覺神經元，其軸突匯聚到嗅球中固定的一至兩個嗅小球——這是嗅覺編碼的核心原理（Buck 與 Axel 因此獲 2004 年諾貝爾生醫獎）。\n❌ (B) 與情緒相關是因為路徑上行至海馬迴：與情緒最直接相關的是投射到「杏仁核」與梨狀皮質；海馬迴主要與記憶有關。\n❌ (C) 顆粒細胞以麩胺酸刺激僧帽細胞、僧帽細胞以甘胺酸抑制顆粒細胞：兩者的角色與傳導物皆顛倒——僧帽細胞以麩胺酸興奮顆粒細胞，顆粒細胞則以 GABA 回頭抑制僧帽細胞（側抑制）。\n❌ (D) 以環鳥苷單磷酸為第二傳訊者：嗅覺傳導用的是「環腺苷單磷酸」，它直接開啟環核苷酸閘控的陽離子通道；環鳥苷單磷酸是視覺傳導所用。\n📚 出處：Kandel《Principles of Neural Science》第 6 版，嗅覺章；Buck L & Axel R, Cell 1991。"
@@ -691,12 +691,12 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "情緒很緊張時，交感神經系統（sympathetic nervous system）會亢奮，此時其節後神經纖維 （postganglionic fiber）最可能會：",
+   "q": "情緒很緊張時，交感神經系統（sympathetic nervous system）會亢奮，此時其節後神經纖維（postganglionic fiber）最可能會：",
    "o": [
-    "釋放正腎上腺素（norepinephrine），並作用在心臟竇房結（SA node） beta2 受器（β2 receptor），促 使心跳加快",
-    "釋放乙醯膽鹼（acetylcholine），並作用在皮膚小汗腺尼古丁型受器（nicotinic receptor），促使流汗 增加",
+    "釋放正腎上腺素（norepinephrine），並作用在心臟竇房結（SA node） beta2 受器（β2 receptor），促使心跳加快",
+    "釋放乙醯膽鹼（acetylcholine），並作用在皮膚小汗腺尼古丁型受器（nicotinic receptor），促使流汗增加",
     "釋放正腎上腺素，並作用在支氣管平滑肌 beta2 受器（β2 receptor），促使支氣管平滑肌收縮",
-    "釋放正腎上腺素，並作用在眼睛虹膜（iris）的放射肌（radial muscle）alpha1 受器（α1 receptor）， 造成瞳孔（pupil）放大"
+    "釋放正腎上腺素，並作用在眼睛虹膜（iris）的放射肌（radial muscle）alpha1 受器（α1 receptor），造成瞳孔（pupil）放大"
    ],
    "a": 3,
    "exp": "✅ (D) 釋放正腎上腺素作用在虹膜放射肌的 α1 受體造成瞳孔放大：正確，這是交感興奮的典型表現（放射肌又稱瞳孔開大肌）。\n❌ (A) 作用在竇房結 β2 受體使心跳加快：心臟上加速心率與收縮力的主要是「β1」受體。\n❌ (B) 釋放乙醯膽鹼作用在小汗腺的尼古丁型受體：交感支配汗腺確實是罕見的膽鹼性節後纖維，但汗腺上的是「蕈毒鹼型」受體（故抗膽鹼藥物會抑制排汗）。\n❌ (C) 作用在支氣管平滑肌 β2 受體使其收縮：β2 活化造成支氣管「舒張」，這正是氣喘急救使用乙型致效劑的原理。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》第 14 版，自主神經系統章；Katzung《Basic & Clinical Pharmacology》第 15 版。"
@@ -747,10 +747,10 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "一名未有先天或退化腦傷病史的職業殺手，在車禍意外撞傷頭部昏迷約十數小時，復甦後剛開始竟想不起自 己的職業、姓名、此次旅行目的等屬於事實的知識，但殺手過去有的技術與身手俱在，而後逐漸回憶起幾乎 所有知道的事實。下列關於該個案的敘述，何項最適當？",
+   "q": "一名未有先天或退化腦傷病史的職業殺手，在車禍意外撞傷頭部昏迷約十數小時，復甦後剛開始竟想不起自己的職業、姓名、此次旅行目的等屬於事實的知識，但殺手過去有的技術與身手俱在，而後逐漸回憶起幾乎所有知道的事實。下列關於該個案的敘述，何項最適當？",
    "o": [
-    "個案所擁有的「事實」的知識，應是屬於內隱記憶（implicit memory），而「身手」是外顯記憶 （explicit memory）",
-    "個案所擁有的「事實」的知識，應是屬於外顯記憶（explicit memory），而「身手」是內隱記憶 （implicit memory）",
+    "個案所擁有的「事實」的知識，應是屬於內隱記憶（implicit memory），而「身手」是外顯記憶（explicit memory）",
+    "個案所擁有的「事實」的知識，應是屬於外顯記憶（explicit memory），而「身手」是內隱記憶（implicit memory）",
     "個案所擁有的「事實」的知識與「身手」，皆是內隱記憶（implicit memory）",
     "個案所擁有的「事實」的知識與「身手」，皆是外顯記憶（explicit memory）"
    ],
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "因釋放正腎上腺素（norepinephrine），而與白天的清醒程度最有關之神經細胞，其細胞體主要位於腦內何 處？",
+   "q": "因釋放正腎上腺素（norepinephrine），而與白天的清醒程度最有關之神經細胞，其細胞體主要位於腦內何處？",
    "o": [
     "reticular activating system",
     "hypothalamus",
@@ -847,10 +847,10 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "type": "single",
    "q": "正常生理情況下，下列有關冠狀動脈（coronary artery）血流增加的時機與其原因的說明，何者正確？",
    "o": [
-    "主要在心舒張期（diastole）才會出現明顯血流，因為在心收縮期冠狀動脈會受收縮的心肌壓迫且其入口亦 遭遮蔽",
-    "主要在心舒張期（diastole）才會出現明顯血流，因為心舒張期時冠狀動脈壓力小於主動脈壓力，冠狀動脈 瓣膜才能開啟",
+    "主要在心舒張期（diastole）才會出現明顯血流，因為在心收縮期冠狀動脈會受收縮的心肌壓迫且其入口亦遭遮蔽",
+    "主要在心舒張期（diastole）才會出現明顯血流，因為心舒張期時冠狀動脈壓力小於主動脈壓力，冠狀動脈瓣膜才能開啟",
     "主要在心收縮期（systole）才會出現明顯血流，因心收縮期時主動脈壓較大，較容易將血液送入冠狀動脈",
-    "主要在心收縮期（systole）才會出現明顯血流，因僅在心收縮期時血液才由左心室送入主動脈，進而再送 入冠狀動脈"
+    "主要在心收縮期（systole）才會出現明顯血流，因僅在心收縮期時血液才由左心室送入主動脈，進而再送入冠狀動脈"
    ],
    "a": 0,
    "exp": "✅ (A) 主要在舒張期，因收縮期冠狀動脈受心肌壓迫且入口遭遮蔽：正確，收縮期心肌內壓極高而壓扁冠狀動脈分支（左心室尤其明顯），且開啟的主動脈瓣葉會部分遮蔽冠狀動脈開口；這也是心搏過速（舒張期縮短）容易誘發心肌缺血的原因。\n❌ (B) 因舒張期冠狀動脈壓小於主動脈壓，冠狀動脈瓣膜才能開啟：冠狀動脈開口處根本沒有瓣膜。\n❌ (C) 主要在收縮期，因主動脈壓較大：忽略了心肌壓迫這個決定性因素。\n❌ (D) 主要在收縮期，因僅收縮期才有血液進入主動脈：主動脈的彈性回縮使舒張期仍維持足夠的灌流壓。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》第 14 版，冠狀循環章。"
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "許多情況可導致血壓升高。此時人體為因應此一血壓上升狀況，所啟動的下調血壓機制，最可能為下列何 者？",
+   "q": "許多情況可導致血壓升高。此時人體為因應此一血壓上升狀況，所啟動的下調血壓機制，最可能為下列何者？",
    "o": [
     "活化可釋放一氧化氮之神經元，並減少 endothelin-1 釋放",
     "抑制可釋放一氧化氮之神經元，並增加 endothelin-1 釋放",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "某物質在血液中維持恆定濃度 0.3 mg/L，可由腎絲球過濾。在收集整日尿液後，得知此物質在 1500 mL 尿液 中，濃度為 10 mg/L。腎小管對此物質最可能進行何種作用？",
+   "q": "某物質在血液中維持恆定濃度 0.3 mg/L，可由腎絲球過濾。在收集整日尿液後，得知此物質在 1500 mL 尿液中，濃度為 10 mg/L。腎小管對此物質最可能進行何種作用？",
    "o": [
     "reabsorption",
     "secretion",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "與近髓質腎元（juxtamedullary nephron）相比較，皮質腎元（cortical nephron）最常缺少下列那一部 分？",
+   "q": "與近髓質腎元（juxtamedullary nephron）相比較，皮質腎元（cortical nephron）最常缺少下列那一部分？",
    "o": [
     "近曲小管（proximal convoluted tubule）",
     "近直小管（proximal straight tubule）",
@@ -987,7 +987,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "type": "single",
    "q": "有關甲狀腺荷爾蒙（thyroid hormone）的敘述，下列何者最不適當？",
    "o": [
-    "促甲狀腺荷爾蒙（thyroid-stimulating hormone, TSH）會促進甲狀球蛋白（thyroglobulin）分解而釋放 甲狀腺荷爾蒙",
+    "促甲狀腺荷爾蒙（thyroid-stimulating hormone, TSH）會促進甲狀球蛋白（thyroglobulin）分解而釋放甲狀腺荷爾蒙",
     "甲狀腺分泌的甲狀腺荷爾蒙主要是 thyroxine（T4）",
     "在血液中 thyroxine（T4）主要會與血漿蛋白結合，triiodothyronine（T3）則以游離型（free-form）居多",
     "在目標細胞內與甲狀腺荷爾蒙受器（thyroid hormone receptor）結合的分子主要為 triiodothyronine （T3）"
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "甲狀腺功能亢進（hyperthyroidism）患者血液含有高量甲狀腺素（thyroid hormone）和低量甲狀腺促素 （thyroid-stimulating hormone, TSH），此最可能是下列何種情況所造成？",
+   "q": "甲狀腺功能亢進（hyperthyroidism）患者血液含有高量甲狀腺素（thyroid hormone）和低量甲狀腺促素（thyroid-stimulating hormone, TSH），此最可能是下列何種情況所造成？",
    "o": [
     "甲狀腺腫瘤（thyroid tumor）",
     "副甲狀腺萎縮（parathyroid atrophy）",
@@ -1055,7 +1055,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "蛋白質主鏈上有兩個可以轉動的二面角（phi (Φ) and psi (Ψ)）。這兩個二面角是位於下列那個原子的兩 側？",
+   "q": "蛋白質主鏈上有兩個可以轉動的二面角（phi (Φ) and psi (Ψ)）。這兩個二面角是位於下列那個原子的兩側？",
    "o": [
     "N",
     "C-alpha",
@@ -1099,7 +1099,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可以通過改變 DNA 的連接數（linking number），來調控 DNA 的緊密度或纏繞狀態，並在 DNA 的複 製過程中扮演關鍵角色？",
+   "q": "下列何者可以通過改變 DNA 的連接數（linking number），來調控 DNA 的緊密度或纏繞狀態，並在 DNA 的複製過程中扮演關鍵角色？",
    "o": [
     "DNA 解螺旋酶（DNA helicase）",
     "DNA 聚合酶（DNA polymerase）",
@@ -1225,7 +1225,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "n": 87,
    "pt": 1,
    "type": "single",
-   "q": "在五碳糖磷酸途徑中（pentose phosphate pathway），核酮糖 5-磷酸（ribulose 5-phosphate）可經由何 種酵素或代謝過程，轉換成 glucose 6-phosphate？",
+   "q": "在五碳糖磷酸途徑中（pentose phosphate pathway），核酮糖 5-磷酸（ribulose 5-phosphate）可經由何種酵素或代謝過程，轉換成 glucose 6-phosphate？",
    "o": [
     "單碳代謝作用（one carbon metabolism）",
     "轉酮酶和轉醛醇酶（transketolase and transaldolase）",
@@ -1239,7 +1239,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "n": 88,
    "pt": 1,
    "type": "single",
-   "q": "烏頭酸酶（aconitase）經由下列何種酵素催化作用，將檸檬酸（citrate）轉化成異檸檬酸 （isocitrate）？",
+   "q": "烏頭酸酶（aconitase）經由下列何種酵素催化作用，將檸檬酸（citrate）轉化成異檸檬酸（isocitrate）？",
    "o": [
     "脫水和再水合作用（dehydration and rehydration）",
     "脫羥基化和再羥化作用（dehydroxylation and rehydroxylation）",
@@ -1253,7 +1253,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "n": 89,
    "pt": 1,
    "type": "single",
-   "q": "位於細胞膜之胞外側（extracellular side）的周邊膜蛋白經常藉由與脂質形成共價鍵結後錨定（anchor） 在脂雙層結構的膜上，下列何者是最常鍵結的脂類？",
+   "q": "位於細胞膜之胞外側（extracellular side）的周邊膜蛋白經常藉由與脂質形成共價鍵結後錨定（anchor）在脂雙層結構的膜上，下列何者是最常鍵結的脂類？",
    "o": [
     "棕櫚醯基（palmitoyl）",
     "糖磷脂醯肌醇（glycosyl phosphatidylinositol, GPI）",
@@ -1323,7 +1323,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "n": 94,
    "pt": 1,
    "type": "single",
-   "q": "一般而言，當電子從 NADH 藉由電子傳遞鏈轉移到氧分子（O2），會比電子從 FADH2 藉由電子傳遞鏈轉移到氧 分子產生更多的 ATP，其主要原因為何？",
+   "q": "一般而言，當電子從 NADH 藉由電子傳遞鏈轉移到氧分子（O2），會比電子從 FADH2 藉由電子傳遞鏈轉移到氧分子產生更多的 ATP，其主要原因為何？",
    "o": [
     "FADH2 只能攜帶一個電子",
     "粒線體中 complexⅡ比 complexⅠ少",
@@ -1365,7 +1365,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "n": 97,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為磷脂肌醇 4,5-雙磷酸（phosphotidylinositol 4,5-bisphosphate）被磷酸肌醇 3-激酶 （phosphoinositide 3-kinase, PI3K）作用後的直接產物？",
+   "q": "下列何者為磷脂肌醇 4,5-雙磷酸（phosphotidylinositol 4,5-bisphosphate）被磷酸肌醇 3-激酶（phosphoinositide 3-kinase, PI3K）作用後的直接產物？",
    "o": [
     "肌醇三磷酸（inositol trisphosphate）",
     "磷脂肌醇 1,4,5 三磷酸（phosphatidylinositol 1,4,5-triphosphate）",
@@ -1379,7 +1379,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "n": 98,
    "pt": 1,
    "type": "single",
-   "q": "如果想要將一特定基因的單股多聚核苷酸（polynucleotide）製作成偵測此特定基因的探針（probe），通常 會利用多聚核苷酸激酶（polynucleotide kinase）在其 5'端標記具有放射性的 ³²P，進行該反應時，需加入 下列何種 ³²P-dATP 材料來進行標記？",
+   "q": "如果想要將一特定基因的單股多聚核苷酸（polynucleotide）製作成偵測此特定基因的探針（probe），通常會利用多聚核苷酸激酶（polynucleotide kinase）在其 5'端標記具有放射性的 ³²P，進行該反應時，需加入下列何種 ³²P-dATP 材料來進行標記？",
    "o": [
     "α-³²P-dATP",
     "β-³²P-dATP",
@@ -1393,9 +1393,9 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "n": 99,
    "pt": 1,
    "type": "single",
-   "q": "在進行重組 DNA 實驗時，常需使用可接入選殖 DNA 片段的選殖質體（cloning plasmids），下列關於此選殖 質體的敘述何者正確？",
+   "q": "在進行重組 DNA 實驗時，常需使用可接入選殖 DNA 片段的選殖質體（cloning plasmids），下列關於此選殖質體的敘述何者正確？",
    "o": [
-    "在大腸桿菌內進行 DNA 複製（replication）時，此環狀質體（circular plasmids）不需要複製起點 （origin of replication）",
+    "在大腸桿菌內進行 DNA 複製（replication）時，此環狀質體（circular plasmids）不需要複製起點（origin of replication）",
     "經常可用來選殖超過 50×10³ 鹼基對（base pairs）的外來 DNA 片段",
     "通常需要具有抗生素抗藥性基因（antibiotic resistance gene）提供篩選的標記",
     "需要環化重組酶（Cre recombinase）協助外來 DNA 片段插入"
@@ -1409,10 +1409,10 @@ window.APP_EXAM_PAPERS['doc-114-1-med1'] = {
    "type": "single",
    "q": "下列功能性 DNA 序列在一個細菌質體（plasmid）上的排序，何者最能有效地表達出蛋白質？",
    "o": [
-    "5'端-核糖體結合位點（ribosome-binding site） — 操作子（operator） — 啟動子（promoter） — 轉 錄終止子（transcription terminator）-3'端",
-    "5'端-啟動子（promoter） — 操作子（operator） — 核糖體結合位點（ribosome-binding site） — 轉 錄終止子（transcription terminator）-3'端",
-    "5'端-核糖體結合位點（ribosome-binding site） — 啟動子（promoter） — 操作子（operator） — 轉 錄終止子（transcription terminator）-3'端",
-    "5'端-轉錄終止子（transcription terminator） — 核糖體結合位點（ribosome-binding site） — 啟動 子（promoter） — 操作子（operator）-3'端"
+    "5'端-核糖體結合位點（ribosome-binding site） — 操作子（operator） — 啟動子（promoter） — 轉錄終止子（transcription terminator）-3'端",
+    "5'端-啟動子（promoter） — 操作子（operator） — 核糖體結合位點（ribosome-binding site） — 轉錄終止子（transcription terminator）-3'端",
+    "5'端-核糖體結合位點（ribosome-binding site） — 啟動子（promoter） — 操作子（operator） — 轉錄終止子（transcription terminator）-3'端",
+    "5'端-轉錄終止子（transcription terminator） — 核糖體結合位點（ribosome-binding site） — 啟動子（promoter） — 操作子（operator）-3'端"
    ],
    "a": 1,
    "exp": "✅ (B) 啟動子 → 操作子 → 核糖體結合位點 → 轉錄終止子：這才符合表現的邏輯順序——聚合酶先結合啟動子，緊接著的操作子供調控蛋白控制轉錄是否進行，轉錄出的 mRNA 上要有核糖體結合位點（Shine-Dalgarno 序列）才能起始轉譯，最後由終止子結束轉錄。\n❌ (A) 核糖體結合位點在啟動子之前：該序列會落在轉錄起點上游而不被轉錄進 mRNA，核糖體無從結合。\n❌ (C) 核糖體結合位點在最前、啟動子在中間：同樣使該序列不在轉錄產物內。\n❌ (D) 轉錄終止子排在最前面：轉錄還沒開始就先遇到終止訊號，整個表現匣完全失效。\n📚 出處：Alberts《Molecular Biology of the Cell》第 7 版，原核基因表現與表現載體章。"

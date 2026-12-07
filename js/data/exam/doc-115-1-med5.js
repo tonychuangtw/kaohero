@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "30 歲女性，因急性心衰竭以及肺水腫至急診就診，心臟超音波檢查發現僧帽瓣前葉腱索斷裂（rupture of chordae）並且有嚴重僧帽瓣逆流。此僧帽瓣逆流在 Carpentier 分類（Carpentier classification）中屬於 何種 dysfunction？",
+   "q": "30 歲女性，因急性心衰竭以及肺水腫至急診就診，心臟超音波檢查發現僧帽瓣前葉腱索斷裂（rupture of chordae）並且有嚴重僧帽瓣逆流。此僧帽瓣逆流在 Carpentier 分類（Carpentier classification）中屬於何種 dysfunction？",
    "o": [
     "Type Ⅰ",
     "Type Ⅱ",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "68 歲男性罹患肺炎，合併出現發燒和胸膜性胸痛。經抗生素治療後，胸部 X 光檢查顯示有胸腔積水。經胸腔 穿刺術檢查，胸腔積水的 pH 值為 7.1，葡萄糖濃度為 30 mg/dL，積液呈化膿樣。根據這些發現，下列何者是 最適當的下一步處置方式？",
+   "q": "68 歲男性罹患肺炎，合併出現發燒和胸膜性胸痛。經抗生素治療後，胸部 X 光檢查顯示有胸腔積水。經胸腔穿刺術檢查，胸腔積水的 pH 值為 7.1，葡萄糖濃度為 30 mg/dL，積液呈化膿樣。根據這些發現，下列何者是最適當的下一步處置方式？",
    "o": [
     "繼續使用原本的抗生素並觀察患者以等待抗生素發揮效用，無需安排進一步醫療介入干預",
     "反覆進行胸腔穿刺術並監測後續是否仍有積液蓄積",
@@ -131,12 +131,12 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "胰腺癌（pancreatic adenocarcinomas）預後相當不好，又俗稱癌王，下列關於此類腫瘤的敘述，何者最不恰 當？",
+   "q": "胰腺癌（pancreatic adenocarcinomas）預後相當不好，又俗稱癌王，下列關於此類腫瘤的敘述，何者最不恰當？",
    "o": [
     "將近約 2/3 的胰臟腺癌發生於胰臟頭（head）或鈎突（uncinate process）",
     "發生於胰臟尾端的腫瘤於診斷時通常較大，可手術切除治癒的比例相對較低",
     "發生於胰臟頭部的腫瘤通常會導致阻塞性黃疸，可比較早期被診斷，手術切除治癒的可能性也相對較高",
-    "腺鱗癌（adenosquamous carcinoma）是一種變異型的胰腺癌，同時具有腺細胞和鱗狀細胞，因為分化良 好，所以預後相較胰管腺癌（ductal adenocarcinoma）好"
+    "腺鱗癌（adenosquamous carcinoma）是一種變異型的胰腺癌，同時具有腺細胞和鱗狀細胞，因為分化良好，所以預後相較胰管腺癌（ductal adenocarcinoma）好"
    ],
    "a": 3,
    "exp": "✅ (D) 腺鱗癌因分化良好所以預後較胰管腺癌好（此敘述最不恰當）：腺鱗癌是胰腺癌中侵襲性「更強」的變異型，中位存活期比一般胰管腺癌更短，且鱗狀分化本身即代表分化不良。\n❌ (A) 約三分之二發生於胰臟頭部或鈎突：正確。\n❌ (B) 胰尾腫瘤診斷時通常較大、可切除比例較低：正確，因胰尾腫瘤早期無症狀，發現時多已侵犯或轉移。\n❌ (C) 胰頭腫瘤常致阻塞性黃疸而較早診斷、切除可能性較高：正確，無痛性黃疸是重要的早期線索。\n📚 出處：WHO《Classification of Tumours: Digestive System Tumours》第 5 版；NCCN Guidelines: Pancreatic Adenocarcinoma。"
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "病人在接受甲狀腺手術後，平時講話尚可並無聲帶麻痺現象，但唱歌時無法發出高音，最可能的原因為下列 何者？",
+   "q": "病人在接受甲狀腺手術後，平時講話尚可並無聲帶麻痺現象，但唱歌時無法發出高音，最可能的原因為下列何者？",
    "o": [
     "舌下神經（hypoglossal nerve）損傷",
     "上喉神經外分枝（external branch of the superior laryngeal nerve）損傷",
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "40 歲女性，家裡有乳癌病史，自己也有 BRCA1 mutation。兩週前自己感覺到左乳房有硬塊。到門診做進一步 檢查，懷疑有惡性可能。該患者從來沒有接受過任何乳房檢查。接下來將安排之檢查，下列何者最不適合？",
+   "q": "40 歲女性，家裡有乳癌病史，自己也有 BRCA1 mutation。兩週前自己感覺到左乳房有硬塊。到門診做進一步檢查，懷疑有惡性可能。該患者從來沒有接受過任何乳房檢查。接下來將安排之檢查，下列何者最不適合？",
    "o": [
     "乳房超音波（ultrasonography）",
     "乳房攝影（mammography）",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "51 歲女性患者，每月仍有固定月經週期，近一年來體重緩慢下降且偶爾有飽餐後腹漲不適的感覺，但因腹部 不適持續的時間不長，也就不以為意。在接受成人健康檢查時，發現血色素低到 7.0 g/dL，且糞便潛血呈現 陽性反應。在接受大腸鏡鏡檢時，意外發現升結腸有快要堵住腸腔的腫瘤，腸鏡也因腸道狹窄無法穿過腫瘤 到達 cecum。腸鏡切片結果為 adenocarcinoma, microsatellite stable（MSS）。在電腦斷層檢查後，發現 腫瘤疑似有侵犯臟層腹膜（visceral peritoneum），腫瘤附近可見 6 顆直徑大於 1 公分腫大的淋巴結，其他 器官則沒有明顯轉移跡象。根據檢查結果，下列敘述何者錯誤？",
+   "q": "51 歲女性患者，每月仍有固定月經週期，近一年來體重緩慢下降且偶爾有飽餐後腹漲不適的感覺，但因腹部不適持續的時間不長，也就不以為意。在接受成人健康檢查時，發現血色素低到 7.0 g/dL，且糞便潛血呈現陽性反應。在接受大腸鏡鏡檢時，意外發現升結腸有快要堵住腸腔的腫瘤，腸鏡也因腸道狹窄無法穿過腫瘤到達 cecum。腸鏡切片結果為 adenocarcinoma, microsatellite stable（MSS）。在電腦斷層檢查後，發現腫瘤疑似有侵犯臟層腹膜（visceral peritoneum），腫瘤附近可見 6 顆直徑大於 1 公分腫大的淋巴結，其他器官則沒有明顯轉移跡象。根據檢查結果，下列敘述何者錯誤？",
    "o": [
     "罹患右側大腸癌比左側大腸直腸癌易出現貧血的臨床表現",
     "此患者的臨床分期為 cT3N2bM0",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "55 歲男性，因罹患 B 肝長期在胃腸肝膽內科進行追蹤，近期因超音波檢查發現疑似有右肝腫瘤，抽血檢查發 現 GOT:25 IU/L，GPT:21 IU/L，Total bilirubin:0.8 mg/dL，PT:1.5s，albumin:4.38 g/dL。電腦斷層檢 查顯示肝臟第五葉有顆 2.5 公分大的腫瘤，並有些微肝硬化之表現但無明顯腹水，經皮細針抽取檢體證實為 肝細胞癌，故轉介一般外科進行手術評估，抽血檢查發現胎兒蛋白值（AFP）為 350 ng/mL，且無肝腦病變之 發現。該男性之肝功能分級 Child–Pugh Score 為多少以及後續建議之治療方法何者較適當？",
+   "q": "55 歲男性，因罹患 B 肝長期在胃腸肝膽內科進行追蹤，近期因超音波檢查發現疑似有右肝腫瘤，抽血檢查發現 GOT:25 IU/L，GPT:21 IU/L，Total bilirubin:0.8 mg/dL，PT:1.5s，albumin:4.38 g/dL。電腦斷層檢查顯示肝臟第五葉有顆 2.5 公分大的腫瘤，並有些微肝硬化之表現但無明顯腹水，經皮細針抽取檢體證實為肝細胞癌，故轉介一般外科進行手術評估，抽血檢查發現胎兒蛋白值（AFP）為 350 ng/mL，且無肝腦病變之發現。該男性之肝功能分級 Child–Pugh Score 為多少以及後續建議之治療方法何者較適當？",
    "o": [
     "Child–Pugh A，將安排腹腔鏡肝臟部分切除手術",
     "Child–Pugh B，將安排靛氰綠（Indocyanine green）肝功能檢查，以評估是否適合腹腔鏡手術",
@@ -303,7 +303,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "o": [
     "身體的總水分約 38 公斤",
     "血液的滲透壓約為 315 mOsm/L",
-    "身體的水分分布，分為細胞外液（extra-cellular fluid, ECF），例如：血漿與組織間液，和細胞內液 （intra-cellular fluid, ICF）",
+    "身體的水分分布，分為細胞外液（extra-cellular fluid, ECF），例如：血漿與組織間液，和細胞內液（intra-cellular fluid, ICF）",
     "體內的細胞內液的總重量約 25 公斤"
    ],
    "a": 1,
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "臨床上可運用 Model for end-stage liver disease（MELD）score，來預測等待肝臟移植的末期肝病患者於 三個月內的死亡風險。下列何者不是計算 MELD score 的參數？",
+   "q": "臨床上可運用 Model for end-stage liver disease（MELD）score，來預測等待肝臟移植的末期肝病患者於三個月內的死亡風險。下列何者不是計算 MELD score 的參數？",
    "o": [
     "血清肌酸酐（serum creatinine）",
     "血清總膽紅素（serum total bilirubin）",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "67 歲男性，有長期高血壓病史，突然發生右側肢體無力與構音障礙。電腦斷層顯示左側基底核出血。下列何 者最可能為其致病機轉？",
+   "q": "67 歲男性，有長期高血壓病史，突然發生右側肢體無力與構音障礙。電腦斷層顯示左側基底核出血。下列何者最可能為其致病機轉？",
    "o": [
     "老年性腦病變併發澱粉樣血管病（amyloid angiopathy）造成穿通動脈破裂",
     "小動脈破裂（Charcot-Bouchard aneurysm rupture）造成穿通動脈出血",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "25 歲男性於籃球比賽時，試圖阻擋對手傳球，被籃球高速撞擊其右手食指末端，出現劇痛、遠端指間關節 （DIPJ）屈曲無法主動伸直，近端指間關節（PIPJ）關節活動正常，X 光顯示無明顯骨折且無開放性傷口， 經急診醫師診斷為①，建議持續配戴副木。然而病人半年後回整形外科門診追蹤，主訴手指外觀近端指間關 節（PIPJ）過度伸直、遠端指間關節（DIPJ）持續屈曲，影響籃球握球與傳球動作，經醫師再評估為②，建 議考慮手術治療。根據上述情境，下列何者為最適合的①及②之診斷？",
+   "q": "25 歲男性於籃球比賽時，試圖阻擋對手傳球，被籃球高速撞擊其右手食指末端，出現劇痛、遠端指間關節（DIPJ）屈曲無法主動伸直，近端指間關節（PIPJ）關節活動正常，X 光顯示無明顯骨折且無開放性傷口，經急診醫師診斷為①，建議持續配戴副木。然而病人半年後回整形外科門診追蹤，主訴手指外觀近端指間關節（PIPJ）過度伸直、遠端指間關節（DIPJ）持續屈曲，影響籃球握球與傳球動作，經醫師再評估為②，建議考慮手術治療。根據上述情境，下列何者為最適合的①及②之診斷？",
    "o": [
     "①mallet finger；②swan neck deformity",
     "①trigger finger；②swan neck deformity",
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "體重小於 20 公斤（或小於兩歲）之嚴重燒燙傷孩童，24 小時之輸液復甦（resuscitation），除乳酸林格氏 液（Lactated Ringer's solution）外，建議添加下列何者最適當？",
+   "q": "體重小於 20 公斤（或小於兩歲）之嚴重燒燙傷孩童，24 小時之輸液復甦（resuscitation），除乳酸林格氏液（Lactated Ringer's solution）外，建議添加下列何者最適當？",
    "o": [
     "鉀離子",
     "鈉離子",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "關於主動脈剝離（aortic dissection, AD）、主動脈壁內血腫（intramural hematoma, IMH）及穿透性主動 脈潰瘍（penetrating aortic ulcer, PAU）的敘述，下列何者最不適當？",
+   "q": "關於主動脈剝離（aortic dissection, AD）、主動脈壁內血腫（intramural hematoma, IMH）及穿透性主動脈潰瘍（penetrating aortic ulcer, PAU）的敘述，下列何者最不適當？",
    "o": [
     "急性 Type A AD 手術死亡率高，藥物治療無效再考慮手術治療",
     "複雜 Type B AD 如器官灌注不良（malperfusion），需考慮手術治療",
@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "o": [
     "精細胞瘤（seminoma）對放射線治療敏感",
     "惡性非精細胞瘤（non-seminomatous tumor）生殖細胞腫瘤很少對放射線治療敏感",
-    "惡性非精細胞瘤（non-seminomatous tumor）生殖細胞腫瘤包括絨毛膜癌（choriocarcinomas）、胚胎細胞 癌（embryonal cell carcinomas）等",
+    "惡性非精細胞瘤（non-seminomatous tumor）生殖細胞腫瘤包括絨毛膜癌（choriocarcinomas）、胚胎細胞癌（embryonal cell carcinomas）等",
     "惡性非精細胞瘤（non-seminomatous tumor）生殖細胞腫瘤多發生於女性"
    ],
    "a": 3,
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "胃食道逆流（gastroesophageal reflux disease, GERD）是相當常見的下食道疾病，通常是因為下食道括約 肌的收縮功能異常，導致胃內容物逆流造成食道傷害。關於此疾病，下列敘述何者最不適當？",
+   "q": "胃食道逆流（gastroesophageal reflux disease, GERD）是相當常見的下食道疾病，通常是因為下食道括約肌的收縮功能異常，導致胃內容物逆流造成食道傷害。關於此疾病，下列敘述何者最不適當？",
    "o": [
     "大多數患者會出現胸口燒灼感（heartburn）的症狀",
     "通常建議改變生活飲食習慣，如減肥、戒菸、少量多餐可減緩症狀",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "86 歲男性病患因意識不清被送往急診室，到院呈重度昏迷，理學檢查血壓 120/78 mmHg，心跳每分鐘 82 次， 呼吸每分鐘 12 次，體溫 36.5℃，兩眼瞳孔等距 0.4 公分，Glasgow coma scale：E1M1V1，血清生化檢查： glucose 92 mg/dL，ethanol＜10 mg/dL，Na⁺ 136 mEq/L，Cl⁻ 102 mEq/L，K⁺ 3.9 mEq/L，Ca 14.6 mg/dL， BUN 38 mg/dL，creatinine 1.4 mg/dL，SGOT 32 μIU/L，SGPT 24 μIU/L，下列何項處置最不適當？",
+   "q": "86 歲男性病患因意識不清被送往急診室，到院呈重度昏迷，理學檢查血壓 120/78 mmHg，心跳每分鐘 82 次，呼吸每分鐘 12 次，體溫 36.5℃，兩眼瞳孔等距 0.4 公分，Glasgow coma scale：E1M1V1，血清生化檢查： glucose 92 mg/dL，ethanol＜10 mg/dL，Na⁺ 136 mEq/L，Cl⁻ 102 mEq/L，K⁺ 3.9 mEq/L，Ca 14.6 mg/dL， BUN 38 mg/dL，creatinine 1.4 mg/dL，SGOT 32 μIU/L，SGPT 24 μIU/L，下列何項處置最不適當？",
    "o": [
     "應檢驗血清磷及副甲狀腺素（PTH）以鑑別高血鈣症",
     "應給與大量生理食鹽水灌注再給與 thiazide",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "65 歲停經女性，接受全乳切除手術（mastectomy），病理報告為 8 cm 之乳管原位癌（ductal carcinoma in situ, DCIS），前哨淋巴結取 4 顆均無轉移，影像並無懷疑之遠端轉移病灶，腫瘤之免疫染色顯示為：雌激 素受體陽性（estrogen receptor, ER：95％）、黃體素受體陽性（progesterone receptor, PR：90％）、 HER2/neu：0、Ki-67（MIB-1）：9％、grade 2，下列治療何者最適當？",
+   "q": "65 歲停經女性，接受全乳切除手術（mastectomy），病理報告為 8 cm 之乳管原位癌（ductal carcinoma in situ, DCIS），前哨淋巴結取 4 顆均無轉移，影像並無懷疑之遠端轉移病灶，腫瘤之免疫染色顯示為：雌激素受體陽性（estrogen receptor, ER：95％）、黃體素受體陽性（progesterone receptor, PR：90％）、 HER2/neu：0、Ki-67（MIB-1）：9％、grade 2，下列治療何者最適當？",
    "o": [
     "給與抗荷爾蒙藥物",
     "因腫瘤大於 5 公分，需給與手術後放射線治療",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "2 歲男童因反覆無痛性大量暗紅色便（melena）至急診就醫。理學檢查穩定，腹部軟，無壓痛。實驗室顯示 輕度貧血。懷疑 Meckel diverticulum。下列那一項初步處置或診斷方式最適當？",
+   "q": "2 歲男童因反覆無痛性大量暗紅色便（melena）至急診就醫。理學檢查穩定，腹部軟，無壓痛。實驗室顯示輕度貧血。懷疑 Meckel diverticulum。下列那一項初步處置或診斷方式最適當？",
    "o": [
     "腹部 X 光可確定是否為 Meckel diverticulum 出血",
     "立即行小腸攝影檢查確認病灶位置",
@@ -723,7 +723,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "o": [
     "通常沒有明顯症狀，經常是照顧者意外觸摸所發現",
     "癌細胞的來源是腎上腺細胞，在發育時產生變異，因此患者都有高血壓的問題",
-    "病理診斷可將腫瘤組織區分為有利的（favorable）與不利的（unfavorable）兩大類，對於治療以及預後， 有相當大的關聯性",
+    "病理診斷可將腫瘤組織區分為有利的（favorable）與不利的（unfavorable）兩大類，對於治療以及預後，有相當大的關聯性",
     "治療上以根除性手術切除為主，因此手術前完整的影像學檢查與計畫，攸關手術的成敗"
    ],
    "a": 1,
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "附圖為兒童左頸部瘻管之顯影劑攝影（如圖一）和手術切口實際圖示（如圖二、圖三）。下方傷口為瘻管開 口所在位置（如圖中①），上方傷口（如圖中②）靠近下頷（mandible）（如圖中③）。瘻管由下方傷口分 離後（如圖二），移轉至上方傷口繼續向上分離後再進行結紮（如圖三）。下列何者最符合本病患之疾病？",
+   "q": "附圖為兒童左頸部瘻管之顯影劑攝影（如圖一）和手術切口實際圖示（如圖二、圖三）。下方傷口為瘻管開口所在位置（如圖中①），上方傷口（如圖中②）靠近下頷（mandible）（如圖中③）。瘻管由下方傷口分離後（如圖二），移轉至上方傷口繼續向上分離後再進行結紮（如圖三）。下列何者最符合本病患之疾病？",
    "o": [
     "甲狀舌骨瘻管（thyroglossal duct fistula）",
     "第一對鰓裂瘻管（1st branchial fistula）",
@@ -762,7 +762,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "關於大腸直腸外科術後加速康復計畫（enhanced recovery protocol, ERP）的術前及術中處置，下列敘述何 者正確？",
+   "q": "關於大腸直腸外科術後加速康復計畫（enhanced recovery protocol, ERP）的術前及術中處置，下列敘述何者正確？",
    "o": [
     "術前僅使用機械性腸道準備即可有效降低術後感染風險",
     "進行左側或直腸切除手術時，機械性腸道準備結合口服抗生素是目前常見的術前準備方式",
@@ -780,7 +780,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "o": [
     "所有的切肝手術都需要 Pringle 手法",
     "為有效控制減少手術出血，Pringle 手法通常在整個手術中持續使用，手術完成再鬆開",
-    "氣腹手術中的低血壓，一旦懷疑 gas emboli，應該給予病人頭高腳低左側躺，並考慮用中央靜脈導管抽出 心室中的空氣",
+    "氣腹手術中的低血壓，一旦懷疑 gas emboli，應該給予病人頭高腳低左側躺，並考慮用中央靜脈導管抽出心室中的空氣",
     "如果懷孕病人需要手術，應儘量安排在妊娠中期（second trimester）進行"
    ],
    "a": 3,
@@ -795,7 +795,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
     "在四肢部位應採用與肢體長軸線呈橫向（transverse）切開傷口",
     "臨床症狀及影像學檢查皆已臆斷為骨骼肌肉系統腫瘤的個案時，仍需同時執行切片部位的細菌培養",
     "執行核心（core）或細針（fine-needle）活體組織切片時，應儘可能經由兩個腔室間的筋膜平面（fascial plane）穿刺進入",
-    "對於一位病史不明，但高度懷疑為病理性肱骨骨折的患者，仍應緊急執行開放性手術復位和髓內釘固定及活 體組織切片手術，術後再進行全身腫瘤探查（survey）與分級（staging）"
+    "對於一位病史不明，但高度懷疑為病理性肱骨骨折的患者，仍應緊急執行開放性手術復位和髓內釘固定及活體組織切片手術，術後再進行全身腫瘤探查（survey）與分級（staging）"
    ],
    "a": 1,
    "exp": "✅ (B) 已臆斷為骨骼肌肉腫瘤者，仍需同時執行切片部位的細菌培養：骨髓炎與骨腫瘤在臨床與影像上極難區分，因此標準做法是「切片同時送病理與細菌培養」（反之，疑似感染的清創檢體也應送病理），以免誤診。\n❌ (A) 四肢應採橫向切開傷口：切片傷口必須與肢體「長軸平行（縱向）」，且位置要落在日後根除手術可一併切除的路徑上；橫向切口會污染多個腔室而使保肢手術無法進行。\n❌ (C) 應經由兩個腔室間的筋膜平面穿刺：切片路徑應「僅穿越單一腔室」，絕不可跨越筋膜平面污染鄰近腔室。\n❌ (D) 對疑似病理性骨折應緊急髓內釘固定再事後分期：髓內釘會沿骨髓腔散播腫瘤細胞，是骨腫瘤處置的重大禁忌；必須先完成分期與診斷再決定術式。\n📚 出處：Miller《Review of Orthopaedics》第 8 版，骨腫瘤切片原則章；Mankin HJ《The Hazards of Biopsy in Patients with Malignant Primary Bone and Soft-Tissue Tumors》, JBJS。"
@@ -806,10 +806,10 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "type": "single",
    "q": "有關骨肉瘤（osteosarcoma）的敘述，下列何者最不適當？",
    "o": [
-    "原發性傳統骨肉瘤（conventional osteosarcoma）的治療包括：術前新輔助（neoadjuvant）化學治療、廣 泛性腫瘤切除及術後輔助（adjuvant）化學治療",
-    "依世界衛生組織（WHO）對各種次分類的預後比較，以次發性骨肉瘤最差，其次是原發性傳統骨肉瘤 （conventional osteosarcoma），而骨膜外（parosteal）骨肉瘤較佳",
-    "原發性傳統骨肉瘤（conventional osteosarcoma）患者的病理切片中，依接受術前化學治療後的腫瘤細胞 壞死百分率，可以約略推測此患者的預後",
-    "Ollier 氏症及 Maffucci 氏症候群的患者，最常發生惡性化轉型（malignant transformation）成為次發性 骨肉瘤"
+    "原發性傳統骨肉瘤（conventional osteosarcoma）的治療包括：術前新輔助（neoadjuvant）化學治療、廣泛性腫瘤切除及術後輔助（adjuvant）化學治療",
+    "依世界衛生組織（WHO）對各種次分類的預後比較，以次發性骨肉瘤最差，其次是原發性傳統骨肉瘤（conventional osteosarcoma），而骨膜外（parosteal）骨肉瘤較佳",
+    "原發性傳統骨肉瘤（conventional osteosarcoma）患者的病理切片中，依接受術前化學治療後的腫瘤細胞壞死百分率，可以約略推測此患者的預後",
+    "Ollier 氏症及 Maffucci 氏症候群的患者，最常發生惡性化轉型（malignant transformation）成為次發性骨肉瘤"
    ],
    "a": 3,
    "exp": "✅ (D) Ollier 氏症及 Maffucci 氏症候群最常惡性轉型為次發性骨肉瘤（此敘述最不適當）：這兩種內生軟骨瘤病最常轉型的是「軟骨肉瘤」（chondrosarcoma），而非骨肉瘤；會轉型為次發性骨肉瘤的典型前驅病變是佩吉特骨病與放射線照射後的骨骼。\n❌ (A) 傳統骨肉瘤的治療為術前化療、廣泛切除加術後化療：正確，這套多模式治療使五年存活率由不到兩成提升至六至七成。\n❌ (B) 次發性骨肉瘤預後最差，骨膜外骨肉瘤較佳：正確，骨旁（parosteal）骨肉瘤為低惡性度、預後最好。\n❌ (C) 術前化療後的腫瘤壞死百分率可推測預後：正確，壞死率達 90% 以上者預後顯著較佳。\n📚 出處：WHO《Classification of Tumours: Soft Tissue and Bone Tumours》第 5 版；Miller《Review of Orthopaedics》第 8 版。"
@@ -847,7 +847,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "35 歲男性因車禍導致骨盆骨折，血壓穩定，但身體診察發現有血液從陰莖的尿道口流出。應最優先考慮下列 何者？",
+   "q": "35 歲男性因車禍導致骨盆骨折，血壓穩定，但身體診察發現有血液從陰莖的尿道口流出。應最優先考慮下列何者？",
    "o": [
     "立即放置導尿管",
     "骨盆腔的超音波檢查",
@@ -962,8 +962,8 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "q": "下列有關良性前列腺增生（benign prostatic hyperplasia）病理學的敘述，何者最不恰當？",
    "o": [
     "良性前列腺增生主要發生在前列腺過渡區（transition zone）",
-    "前列腺是由基質和上皮兩種成分組成，基質中的平滑肌過度增生造成良性前列腺增生，所以使用α腎上腺素 受體阻斷劑治療可以有效解除良性前列腺增生患者的症狀",
-    "上皮增生造成的良性前列腺增生患者，使用 5α-還原酶抑制劑（5 alpha-reductase inhibitors）的效果 可能更好",
+    "前列腺是由基質和上皮兩種成分組成，基質中的平滑肌過度增生造成良性前列腺增生，所以使用α腎上腺素受體阻斷劑治療可以有效解除良性前列腺增生患者的症狀",
+    "上皮增生造成的良性前列腺增生患者，使用 5α-還原酶抑制劑（5 alpha-reductase inhibitors）的效果可能更好",
     "當過渡區（transition zone）中的良性前列腺結節增大時，它們會壓縮前列腺的中央區（central zone），從而形成所謂的手術包膜（surgical capsule）"
    ],
    "a": 3,
@@ -1015,7 +1015,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "在施行肝癌（HCC）病人之血管栓塞術時，除了主要的動脈血管供應為左肝或右肝動脈外，偶會發現肝癌存在 其他的肝外腫瘤血管供應（extrahepatic blood supply），其中以下列何種血管最常見？",
+   "q": "在施行肝癌（HCC）病人之血管栓塞術時，除了主要的動脈血管供應為左肝或右肝動脈外，偶會發現肝癌存在其他的肝外腫瘤血管供應（extrahepatic blood supply），其中以下列何種血管最常見？",
    "o": [
     "內乳動脈（internal mammary artery）",
     "下腸繫膜動脈（inferior mesenteric artery）",
@@ -1029,7 +1029,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "35 歲女性病人主訴下腹疼痛，超音波檢查發現疑似右側卵巢腫塊，電腦斷層檢查呈現如圖，箭號所示最有可 能的診斷為何？",
+   "q": "35 歲女性病人主訴下腹疼痛，超音波檢查發現疑似右側卵巢腫塊，電腦斷層檢查呈現如圖，箭號所示最有可能的診斷為何？",
    "o": [
     "dermoid cyst",
     "endometrioma",
@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "49 歲男性，長期酗酒，近 3 個月來開始覺得左髖部附近疼痛。附圖為 X 光及磁振造影（T1WI）影像，最可能 的診斷為何？",
+   "q": "49 歲男性，長期酗酒，近 3 個月來開始覺得左髖部附近疼痛。附圖為 X 光及磁振造影（T1WI）影像，最可能的診斷為何？",
    "o": [
     "avascular necrosis of the femoral head",
     "severe osteoarthritis of the hip",
@@ -1115,7 +1115,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "李先生患末期腎病洗腎多年，1 年前結婚並生有一女。妻子考慮活體捐腎給李先生，但妻子的娘家都反對。 關於本案之處置，下列敘述何者最恰當？",
+   "q": "李先生患末期腎病洗腎多年，1 年前結婚並生有一女。妻子考慮活體捐腎給李先生，但妻子的娘家都反對。關於本案之處置，下列敘述何者最恰當？",
    "o": [
     "李先生結婚未滿 2 年，妻子目前捐腎不符我國法律",
     "妻子捐腎，李先生同意即可",
@@ -1129,7 +1129,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med5'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "曹女士 90 歲患肺癌末期，有多處轉移合併肺功能衰竭，主治王醫師將進行家庭會議。下列敘述何者最不適 當？",
+   "q": "曹女士 90 歲患肺癌末期，有多處轉移合併肺功能衰竭，主治王醫師將進行家庭會議。下列敘述何者最不適當？",
    "o": [
     "王醫師應自我介紹並知道在場人士與病人的關係",
     "以開放問句了解曹女士和家人對病情的態度",

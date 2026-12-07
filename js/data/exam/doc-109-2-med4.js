@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "4歲男童，因為喉嚨痛及發燒，服用抗生素2星期後，仍持續發燒並出現臨床表徵，如圖所示。下列 何者為最可能的診斷？",
+   "q": "4歲男童，因為喉嚨痛及發燒，服用抗生素2星期後，仍持續發燒並出現臨床表徵，如圖所示。下列何者為最可能的診斷？",
    "o": [
     "Scarlet fever",
     "Stevens-Johnson syndrome",
@@ -76,7 +76,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "新生女嬰為妊娠38周出生、體重4,400 gm，母親有妊娠糖尿病病史。此女嬰在出生24小時內，最有可能發生的 臨床症狀？",
+   "q": "新生女嬰為妊娠38周出生、體重4,400 gm，母親有妊娠糖尿病病史。此女嬰在出生24小時內，最有可能發生的臨床症狀？",
    "o": [
     "早發性黃疸",
     "低血糖",
@@ -132,7 +132,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "3個月大的女嬰，體重5.8公斤，純母乳哺育。最近常出現血便，但沒有發燒，體力、精神、食慾都很好。大便 除帶血絲外無特殊變化。下列敘述何者最為正確？",
+   "q": "3個月大的女嬰，體重5.8公斤，純母乳哺育。最近常出現血便，但沒有發燒，體力、精神、食慾都很好。大便除帶血絲外無特殊變化。下列敘述何者最為正確？",
    "o": [
     "以母乳哺育之嬰兒也會因母親喝牛奶而發生牛奶蛋白過敏（cow's milk protein allergy）",
     "因為沒發燒所以不可能是罹患細菌性大腸炎（bacterial colitis）",
@@ -174,7 +174,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "關於全靜脈營養合併膽汁滯留（Total parenteral nutrition（TPN）-associated cholestasis）的敘述，下列何者錯 誤？",
+   "q": "關於全靜脈營養合併膽汁滯留（Total parenteral nutrition（TPN）-associated cholestasis）的敘述，下列何者錯誤？",
    "o": [
     "危險因子包括早產、敗血症與短腸症候群（Short bowel syndrome）",
     "脂肪給與的形式和劑量與TPN-associated cholestasis的發生有關",
@@ -202,7 +202,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "下列那一項不是診斷抗利尿激素不適當分泌症候群（Syndrome of inappropriate antidiuretic hormone secretion） 的排除條件？",
+   "q": "下列那一項不是診斷抗利尿激素不適當分泌症候群（Syndrome of inappropriate antidiuretic hormone secretion）的排除條件？",
    "o": [
     "同時合併心臟、肝臟、腎臟與甲狀腺等器官的問題",
     "尿液滲透壓（Urine osmolality）﹥100 mOsm/kg",
@@ -244,7 +244,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "4個月大的嬰兒，發現神智不清，送至急診，電腦斷層發現少量蜘蛛膜下腔出血（Subarachnoid hemorrhage） 與嚴重腦水腫（Brain edema），眼底檢查發現視網膜出血（Retinal hemorrhage），身體診察無外傷之表現， 下列何者是最可能的診斷？",
+   "q": "4個月大的嬰兒，發現神智不清，送至急診，電腦斷層發現少量蜘蛛膜下腔出血（Subarachnoid hemorrhage）與嚴重腦水腫（Brain edema），眼底檢查發現視網膜出血（Retinal hemorrhage），身體診察無外傷之表現，下列何者是最可能的診斷？",
    "o": [
     "腦膜炎（Meningitis）",
     "虐待性腦傷（Abusive head trauma）",
@@ -286,7 +286,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "10歲女孩，瘦小，家族無糖尿病病史，最近發現有多吃多尿，尿液檢查呈現尿糖及尿酮反應，血液檢查發現 高血糖，最有可能之診斷為何？",
+   "q": "10歲女孩，瘦小，家族無糖尿病病史，最近發現有多吃多尿，尿液檢查呈現尿糖及尿酮反應，血液檢查發現高血糖，最有可能之診斷為何？",
    "o": [
     "小胖威利症候群（Prader-Willi syndrome）",
     "第二型糖尿病（Type 2 diabetes）",
@@ -314,7 +314,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "嬰兒的皮膚、口腔、呼吸道以及腸胃道常反覆地發生細菌感染，每次感染時的抽血檢查均發現白血球非常 高，臍帶很晚才掉，且有肚臍炎（Omphalitis），此病嬰最可能罹患何種疾病？",
+   "q": "嬰兒的皮膚、口腔、呼吸道以及腸胃道常反覆地發生細菌感染，每次感染時的抽血檢查均發現白血球非常高，臍帶很晚才掉，且有肚臍炎（Omphalitis），此病嬰最可能罹患何種疾病？",
    "o": [
     "Bruton agammaglobulinemia",
     "慢性肉芽腫病（Chronic granulomatous disease）",
@@ -440,7 +440,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "2歲女童體型特別高瘦，手腳與手指（腳趾）特別細長，關節鬆弛，有輕度漏斗胸，心臟超音波呈現二尖瓣脈 脫垂及主動脈回流，下列何者為最可能之診斷？",
+   "q": "2歲女童體型特別高瘦，手腳與手指（腳趾）特別細長，關節鬆弛，有輕度漏斗胸，心臟超音波呈現二尖瓣脈脫垂及主動脈回流，下列何者為最可能之診斷？",
    "o": [
     "Marfan syndrome",
     "Menkes syndrome",
@@ -468,7 +468,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "足月新生兒出現餵食困難、嘔吐、嗜睡，進而抽搐、昏迷。當排除肝膽腸道異常及感染或其他產傷，而發現 血氨升高，且陰離子隙（anion gap）升高，則最可能為：",
+   "q": "足月新生兒出現餵食困難、嘔吐、嗜睡，進而抽搐、昏迷。當排除肝膽腸道異常及感染或其他產傷，而發現血氨升高，且陰離子隙（anion gap）升高，則最可能為：",
    "o": [
     "尿素循環障礙 （Urea cycle defects）",
     "有機酸血症 （Organic acidemia）",
@@ -525,7 +525,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "45歲男性，數星期內於軀幹及四肢皮膚出現許多鬆垮的水疱；這些水疱非常容易破裂並留下十分疼痛之糜爛 病灶。口腔黏膜亦見有糜爛病灶，皮膚理學檢查有Nikolsky sign。將此患者病灶旁的正常皮膚切片做直接免疫 螢光檢查（direct immunofluorescent test），下列何者為最可能的結果？",
+   "q": "45歲男性，數星期內於軀幹及四肢皮膚出現許多鬆垮的水疱；這些水疱非常容易破裂並留下十分疼痛之糜爛病灶。口腔黏膜亦見有糜爛病灶，皮膚理學檢查有Nikolsky sign。將此患者病灶旁的正常皮膚切片做直接免疫螢光檢查（direct immunofluorescent test），下列何者為最可能的結果？",
    "o": [
     "IgM沈積（附圖一）",
     "IgA沈積（附圖二）",
@@ -540,7 +540,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "白斑在UVB治療後，出現以毛孔為中心的黑色小點（follicular pattern repigmentation），這些黑色素細胞來自 於：",
+   "q": "白斑在UVB治療後，出現以毛孔為中心的黑色小點（follicular pattern repigmentation），這些黑色素細胞來自於：",
    "o": [
     "表皮殘餘的黑色素細胞",
     "真皮的黑色素細胞移行到表皮",
@@ -652,7 +652,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "一位70歲男性病人，有多年高血壓病史，沒有常規藥物控制。早上做晨間運動時，突然失去意識倒地不起， 經119轉送急診，腦部電腦斷層掃瞄如下圖，最有可能的診斷為：",
+   "q": "一位70歲男性病人，有多年高血壓病史，沒有常規藥物控制。早上做晨間運動時，突然失去意識倒地不起，經119轉送急診，腦部電腦斷層掃瞄如下圖，最有可能的診斷為：",
    "o": [
     "腦室出血（intraventricular hemorrhage）",
     "蜘蛛膜下腔出血（subarachnoid hemorrhage）",
@@ -695,7 +695,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "28歲男性，為頑固型癲癇病人，目前已使用3種高劑量的口服抗癲癇藥物控制中，每週仍有多次短暫意識喪 失，有時合併四肢抽搐，經腦部核磁共振檢查發現有雙側海馬回硬化（hippocampus sclerosis）。對此病人不 建議採用下列何種外科手術治療？",
+   "q": "28歲男性，為頑固型癲癇病人，目前已使用3種高劑量的口服抗癲癇藥物控制中，每週仍有多次短暫意識喪失，有時合併四肢抽搐，經腦部核磁共振檢查發現有雙側海馬回硬化（hippocampus sclerosis）。對此病人不建議採用下列何種外科手術治療？",
    "o": [
     "迷走神經刺激術（vagus nerve stimulation）",
     "深腦刺激術（deep brain stimulation）",
@@ -709,7 +709,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "59歲女性，出現漸進性行動遲緩（slow motion），左側肢體動作笨拙。如果這個病人是罹患巴金森氏病 （Parkinson disease），最不可能出現下列何種症狀？",
+   "q": "59歲女性，出現漸進性行動遲緩（slow motion），左側肢體動作笨拙。如果這個病人是罹患巴金森氏病（Parkinson disease），最不可能出現下列何種症狀？",
    "o": [
     "靜坐時，左手震顫（tremor）",
     "走路時，左上肢擺動減少（reduced arm swing）",
@@ -723,7 +723,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "一位60歲男性因為記憶減退，時常遺失東西，被女兒懷疑有失智症（dementia）帶來門診。下列何種功能異 常最能鑑別診斷出輕度認知障礙（mild cognitive impairment）和失智症？",
+   "q": "一位60歲男性因為記憶減退，時常遺失東西，被女兒懷疑有失智症（dementia）帶來門診。下列何種功能異常最能鑑別診斷出輕度認知障礙（mild cognitive impairment）和失智症？",
    "o": [
     "執行功能（executive function）",
     "語言能力（language skills）",
@@ -751,7 +751,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "60歲男性出現膀胱功能失調導致頻尿、無法憋住尿意，下肢感覺異常，包括臀部、大腿內側、雙腳及腳跟的 感覺喪失，核磁共振發現有一腫瘤，此腫瘤最可能位於何處？",
+   "q": "60歲男性出現膀胱功能失調導致頻尿、無法憋住尿意，下肢感覺異常，包括臀部、大腿內側、雙腳及腳跟的感覺喪失，核磁共振發現有一腫瘤，此腫瘤最可能位於何處？",
    "o": [
     "頸椎第五節（C5）",
     "胸椎第四節（T4）",
@@ -767,7 +767,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "type": "single",
    "q": "有關肌肉失養症（muscular dystrophy）的描述，下列何者正確？",
    "o": [
-    "裘馨氏肌肉失養症（Duchenne muscular dystrophy）的病人常出現小腿肌肉假性肥大（pseudohypertrophy）的 現象",
+    "裘馨氏肌肉失養症（Duchenne muscular dystrophy）的病人常出現小腿肌肉假性肥大（pseudohypertrophy）的現象",
     "裘馨氏肌肉失養症是體染色體隱性遺傳",
     "貝克氏肌肉失養症（Becker muscular dystrophy）的致病基因和裘馨氏肌肉失養症的基因不同",
     "肌強直肌肉失養症（myotonic dystrophy）並不會侵犯到顏面肌肉"
@@ -809,10 +809,10 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "type": "single",
    "q": "關於神經系統感染，下列敘述何者正確？",
    "o": [
-    "結核菌腦膜炎的脊髓液外觀經常是混濁的，細胞數通常為每毫升25～500顆，以嗜中性白血球為主，脊髓液 中葡萄糖量減少，但是蛋白質量增加",
+    "結核菌腦膜炎的脊髓液外觀經常是混濁的，細胞數通常為每毫升25～500顆，以嗜中性白血球為主，脊髓液中葡萄糖量減少，但是蛋白質量增加",
     "結核菌腦膜炎從感染到發作症狀，通常只有幾個小時",
-    "脊髓硬膜外膿腫（spinal epidural abscess）通常會有嚴重的背痛、疲倦、發燒，接著會有嚴重的神經根痛及 肢體麻痺無力",
-    "脊髓硬膜外膿腫（spinal epidural abscess）不是腫瘤轉移，因此不會有敲擊痛，也不會出現Kernig徵狀 （Kernig sign）"
+    "脊髓硬膜外膿腫（spinal epidural abscess）通常會有嚴重的背痛、疲倦、發燒，接著會有嚴重的神經根痛及肢體麻痺無力",
+    "脊髓硬膜外膿腫（spinal epidural abscess）不是腫瘤轉移，因此不會有敲擊痛，也不會出現Kernig徵狀（Kernig sign）"
    ],
    "a": 2,
    "exp": "✅ (C) 脊髓硬膜外膿瘍的典型三部曲就是：嚴重局部背痛與發燒 → 神經根痛 → 肢體無力、感覺喪失與括約肌障礙；診斷靠磁振造影，治療是緊急減壓引流加抗生素，延誤會造成永久癱瘓。\n❌ (A) 結核性腦膜炎的腦脊髓液以「淋巴球」為主（早期可能短暫以嗜中性球為主），外觀多為清澈或微濁，且蛋白質常「顯著」升高。\n❌ (B) 結核性腦膜炎是亞急性病程，症狀通常數週才慢慢浮現，不是幾小時。\n❌ (D) 硬膜外膿瘍在患處會有明顯的敲擊痛，且合併腦膜刺激時也可能出現腦膜刺激徵象。\n📚 出處：IDSA《Clinical Practice Guideline for the Diagnosis and Treatment of Native Vertebral Osteomyelitis》；Adams and Victor's Principles of Neurology, 12th ed.。"
@@ -821,7 +821,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "45歲女性，為減重並避免高血壓，過去2個月只食用極度少鹽少糖的餐點，因為全身無力倦怠被送到醫院。血 液生化檢查發現血中的鈉離子濃度為117 mEq/L，醫師緊急使用高濃度（3%）的食鹽水靜脈點滴補充，在6小 時內血中鈉離子濃度升高到137 mEq/L，結果病人出現神經學症狀。有關低血鈉的處理及這位病人的神經學病 變，下列何者正確？",
+   "q": "45歲女性，為減重並避免高血壓，過去2個月只食用極度少鹽少糖的餐點，因為全身無力倦怠被送到醫院。血液生化檢查發現血中的鈉離子濃度為117 mEq/L，醫師緊急使用高濃度（3%）的食鹽水靜脈點滴補充，在6小時內血中鈉離子濃度升高到137 mEq/L，結果病人出現神經學症狀。有關低血鈉的處理及這位病人的神經學病變，下列何者正確？",
    "o": [
     "鈉離子濃度過低會有癲癇的危險，鈉離子補充的速度越快越濃越好",
     "太快的鈉離子補充，容易導致橋腦中央髓鞘溶解症（central pontine myelinolysis, CPM）",
@@ -838,7 +838,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "q": "有關思覺失調症之敘述，下列何者錯誤？",
    "o": [
     "抗精神病藥物的坐立不安之副作用可使用β-blockers 如propranolol",
-    "使用抗精神病藥物出現錐體外徑路副作用（extrapyramidal side effects）者，也可能較有機會出現遲發性運動 異常（tardive dyskinesia）",
+    "使用抗精神病藥物出現錐體外徑路副作用（extrapyramidal side effects）者，也可能較有機會出現遲發性運動異常（tardive dyskinesia）",
     "思覺失調症女性盛行率較高，約為男性兩倍，可能與賀爾蒙有關",
     "思覺失調症之非藥物治療可包括支持性心理治療、職業復健、社交技巧訓練等，以幫助病患回復社會功能"
    ],
@@ -894,9 +894,9 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "q": "下列關於情緒障礙症（mood disorders）的敘述何者正確？",
    "o": [
     "憂鬱對於睡眠的影響包括增加夜醒次數，減少總睡眠時間以及睡眠時核心體溫較低",
-    "大多數的正子攝影（positron emission tomography）研究顯示，多數憂鬱患者之大腦前側（anterior brain）代 謝下降，特別是在左側",
-    "大多數的正子攝影（positron emission tomography）研究顯示，憂鬱患者之優勢側大腦前側活性相對非優勢 側為高",
-    "大多數的正子攝影（positron emission tomography）研究顯示，躁症患者之優勢側大腦前側活性相對非優勢 側為低"
+    "大多數的正子攝影（positron emission tomography）研究顯示，多數憂鬱患者之大腦前側（anterior brain）代謝下降，特別是在左側",
+    "大多數的正子攝影（positron emission tomography）研究顯示，憂鬱患者之優勢側大腦前側活性相對非優勢側為高",
+    "大多數的正子攝影（positron emission tomography）研究顯示，躁症患者之優勢側大腦前側活性相對非優勢側為低"
    ],
    "a": 1,
    "exp": "✅ (B) 正子攝影研究一致顯示憂鬱症病人的「前額葉代謝下降」，且以左側（優勢半球）更明顯——這也是重複經顱磁刺激治療把刺激放在左側前額葉背外側的理論依據。\n❌ (A) 憂鬱症的睡眠變化是快速動眼期潛期縮短、深睡期減少與清晨早醒，核心體溫則「上升」（節律變平）。\n❌ (C) 方向講反了：憂鬱時優勢側前額葉活性是相對「降低」。\n❌ (D) 躁症的模式與憂鬱相反，優勢側前額葉活性相對升高。\n📚 出處：Kaplan & Sadock's Synopsis of Psychiatry, 12th ed., Mood Disorders（brain imaging findings）；Drevets WC. Neuroimaging studies of mood disorders. Biol Psychiatry 2000。"
@@ -949,7 +949,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "type": "single",
    "q": "Alcoholic blackouts 常發生在飲用大量酒精之後，下列敘述何者錯誤？",
    "o": [
-    "是一種順行性失憶（anterograde amnesia），當事人在事後記不起酒醉（alcohol intoxication）時發生的事情 之部分或全部內容",
+    "是一種順行性失憶（anterograde amnesia），當事人在事後記不起酒醉（alcohol intoxication）時發生的事情之部分或全部內容",
     "短期記憶（short-term memory）和長期記憶（long-term memory）皆受損",
     "當事人仍可以執行生活任務，在旁人看來無異狀",
     "和酒精阻斷新記憶的固化有關（consolidation of new memories），涉及海馬迴和一些顳葉區域"
@@ -963,7 +963,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "type": "single",
    "q": "下列有關amphetamine/methamphetamine濫用的敘述，何者錯誤？",
    "o": [
-    "可能會引發心血管、腦血管以及腸胃道併發症，其中最嚴重的是心肌梗塞、嚴重高血壓、腦血管疾病以及缺 血性腸炎（ischemic colitis）",
+    "可能會引發心血管、腦血管以及腸胃道併發症，其中最嚴重的是心肌梗塞、嚴重高血壓、腦血管疾病以及缺血性腸炎（ischemic colitis）",
     "在神經症狀部分，可能會出現抽搐（twitching）、強直（tetany）、癲癇、昏迷，甚至死亡",
     "在精神症狀部分，會造成鎮靜，並降低焦慮",
     "戒斷時會出現焦慮、憂鬱、無力、疲倦思睡、過度飲食、頭痛、多汗等，大約一週後緩解"
@@ -989,7 +989,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "有關自閉症類群障礙症（autism spectrum disorder）的社會心理治療（psychosocial intervention），下列何者錯 誤？",
+   "q": "有關自閉症類群障礙症（autism spectrum disorder）的社會心理治療（psychosocial intervention），下列何者錯誤？",
    "o": [
     "主要的目標為改善社交互動、溝通，融入學校與同儕的能力，進而可以獲得技能與獨立生活",
     "經過隨機對照試驗（randomized controlled trial）方能確認治療的療效",
@@ -1045,7 +1045,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "2歲女童因咳嗽就醫，由於胸部X光顯示縱膈腔變寬，因此在接受對比劑注射後，接受電腦斷層掃描檢查如 圖，在主動脈弓之前可見明顯軟組織，其最常見原因為何？",
+   "q": "2歲女童因咳嗽就醫，由於胸部X光顯示縱膈腔變寬，因此在接受對比劑注射後，接受電腦斷層掃描檢查如圖，在主動脈弓之前可見明顯軟組織，其最常見原因為何？",
    "o": [
     "胸腺",
     "淋巴瘤",
@@ -1117,7 +1117,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "2歲大的陳小弟罹患川崎病，他有典型的皮膚紅疹、眼結膜紅及眼皮腫症狀，為了製作教學片在討論會中使 用，你必須為他拍攝整個面部（包括眼睛）的特寫照片，下列何種處理方式最適當？",
+   "q": "2歲大的陳小弟罹患川崎病，他有典型的皮膚紅疹、眼結膜紅及眼皮腫症狀，為了製作教學片在討論會中使用，你必須為他拍攝整個面部（包括眼睛）的特寫照片，下列何種處理方式最適當？",
    "o": [
     "此照片只做教學用途，就可露出眼睛",
     "照相無損病人權益不需病人同意",
@@ -1131,7 +1131,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med4'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "40歲陳先生自幼罹患癲癇症，這些年來以抗癲癇藥物控制得還不錯，但是一年中在疲累或身體不適時還是會 發作一、兩次。在3個月前他所服務的公司經營不善倒閉，在中年失業的情況下，尋找工作不易，他就隱瞞病 情開始跑計程車維生。在他規則到診所拿1個月抗癲癇藥時，醫師得知此事後，警告他跑計程車將造成公共危 險，叮嚀他儘快找個安全性高的職業，3個月過去，他表示沒有機會轉換工作，下列何種處置最為正確？",
+   "q": "40歲陳先生自幼罹患癲癇症，這些年來以抗癲癇藥物控制得還不錯，但是一年中在疲累或身體不適時還是會發作一、兩次。在3個月前他所服務的公司經營不善倒閉，在中年失業的情況下，尋找工作不易，他就隱瞞病情開始跑計程車維生。在他規則到診所拿1個月抗癲癇藥時，醫師得知此事後，警告他跑計程車將造成公共危險，叮嚀他儘快找個安全性高的職業，3個月過去，他表示沒有機會轉換工作，下列何種處置最為正確？",
    "o": [
     "努力勸導，並清楚記載於病歷中",
     "通報其雇主，避免造成公共危險",

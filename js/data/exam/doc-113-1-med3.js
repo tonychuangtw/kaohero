@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "80歲男性過去有高血壓、糖尿病、高血脂症及痛風病史，最近3週以來主訴全身水腫，特別是在早晨起床時覺 得眼皮周圍及臉部腫脹，日間活動之後才會逐漸改善，問診時病人表示平躺時沒有呼吸困難，半夜沒有因為 喘不過氣而醒來，下列抽血檢驗結果何者最符合此病人的特徵？",
+   "q": "80歲男性過去有高血壓、糖尿病、高血脂症及痛風病史，最近3週以來主訴全身水腫，特別是在早晨起床時覺得眼皮周圍及臉部腫脹，日間活動之後才會逐漸改善，問診時病人表示平躺時沒有呼吸困難，半夜沒有因為喘不過氣而醒來，下列抽血檢驗結果何者最符合此病人的特徵？",
    "o": [
     "NT-Pro-BNP：2500 pg/mL",
     "Albumin：1.8 g/dL",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "為病人進行身體診查時，以手指拍打病人耳前之面神經分支，同側之面部肌肉會收縮；改以血壓計之纏臂 （cuff）包裹手臂，加壓至高於病人收縮壓20 mmHg以上維持3分鐘，出現手腕抽筋（carpal spasm），該病 人最可能有下列何種離子異常？",
+   "q": "為病人進行身體診查時，以手指拍打病人耳前之面神經分支，同側之面部肌肉會收縮；改以血壓計之纏臂（cuff）包裹手臂，加壓至高於病人收縮壓20 mmHg以上維持3分鐘，出現手腕抽筋（carpal spasm），該病人最可能有下列何種離子異常？",
    "o": [
     "高血鈣（hypercalcemia）",
     "低血鈣（hypocalcemia）",
@@ -91,10 +91,10 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "type": "single",
    "q": "下列有關診斷性心導管中所得各項壓力之敘述，何者正確？",
    "o": [
-    "主動脈瓣狹窄病人當心室早搏後，於下一心跳時會出現左心室及主動脈間壓差變大，且主動脈脈搏壓減 少，稱為Brockenbrough-Braunwald sign",
+    "主動脈瓣狹窄病人當心室早搏後，於下一心跳時會出現左心室及主動脈間壓差變大，且主動脈脈搏壓減少，稱為Brockenbrough-Braunwald sign",
     "心包積液病人發生心包填塞時，右心房壓力會上升，且壓力曲線之「y下降段（y descent）」會變得極明 顯",
-    "束縮性心包膜炎（constrictive pericarditis）病人之右心室收縮期壓力一般低於50 mmHg，且其壓力曲 線會呈現square root sign",
-    "限制性心肌症（restrictive cardiomyopathy）病人之右心室舒張末期壓力，一般高於右心室收縮期壓力 之1/3，且與左心室舒張末期壓力相差不超過5 mmHg"
+    "束縮性心包膜炎（constrictive pericarditis）病人之右心室收縮期壓力一般低於50 mmHg，且其壓力曲線會呈現square root sign",
+    "限制性心肌症（restrictive cardiomyopathy）病人之右心室舒張末期壓力，一般高於右心室收縮期壓力之1/3，且與左心室舒張末期壓力相差不超過5 mmHg"
    ],
    "a": 2,
    "exp": "✅ (C) 束縮性心包膜炎病人右心室收縮壓一般低於 50 mmHg，壓力曲線呈平方根徵象：正確，心包無法擴張使心室在早期快速充盈後驟然受限，形成「下陷後高原」的平方根波形，且右心室收縮壓不會太高。\n❌ (A) Brockenbrough-Braunwald 徵象出現於主動脈瓣狹窄：該徵象是肥厚型阻塞性心肌症的特徵——早搏後收縮力增強反而使阻塞加重、壓差變大而主動脈脈搏壓變小。\n❌ (B) 心包填塞時 y 下降段變得極明顯：心包填塞時心室舒張全程都受限，y 下降段是「變鈍或消失」；y 下降極明顯的是束縮性心包膜炎。\n❌ (D) 限制性心肌症右心室舒張末壓高於收縮壓 1/3、且與左心室舒張末壓相差不超過 5 mmHg：這兩項描述反而是束縮性心包膜炎的判準；限制性心肌症的左心室舒張末壓通常高出右側 5 mmHg 以上。\n📚 出處：Braunwald《Heart Disease》第 12 版，心包疾病與血流動力學評估章。"
@@ -106,9 +106,9 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "q": "下列有關非ST段上升急性冠狀動脈症候群（non-ST-segment elevation acute coronary syndrome, NSTE- ACS）之敘述，何者正確？",
    "o": [
     "超過一半的NSTE-ACS病人，在急診行心電圖檢查能發現新的ST段下降，深的（＞3mV）T波倒置也很常見",
-    "NSTE-ACS的病人，若抽血發現cardiac troponin升高，但creatine kinase仍正常，尚不能診斷非ST段上升 心肌梗塞（non-ST-segment elevation myocardial infarction, NSTEMI）",
+    "NSTE-ACS的病人，若抽血發現cardiac troponin升高，但creatine kinase仍正常，尚不能診斷非ST段上升心肌梗塞（non-ST-segment elevation myocardial infarction, NSTEMI）",
     "因NSTE-ACS之致病機轉通常為不穩定斑塊破裂，所以所有病人須合併使用aspirin、P2Y12抑制劑、醣蛋白 GPIIb/IIIa受體抑制劑三者，以抑制血小板凝集",
-    "生命跡象及血行動力穩定、胸痛可以用藥物控制，但GRACE危險評分＞140的NSTE-ACS病人，應考慮在24小 時內進行心導管及血流重建治療"
+    "生命跡象及血行動力穩定、胸痛可以用藥物控制，但GRACE危險評分＞140的NSTE-ACS病人，應考慮在24小時內進行心導管及血流重建治療"
    ],
    "a": 3,
    "exp": "✅ (D) 生命徵象穩定但 GRACE 危險評分大於 140 者，應考慮 24 小時內進行心導管及血流重建：正確，此為早期侵入性策略的適應症。\n❌ (A) 超過一半病人心電圖可見新的 ST 段下降：實際上僅約三至四成病人有明顯的心電圖變化，多數初始心電圖可為正常或非特異性；且 T 波倒置的單位應為毫米（mm）而非 mV。\n❌ (B) troponin 升高但肌酸激酶正常尚不能診斷非 ST 段上升心肌梗塞：現行定義以高敏感度心肌旋轉素為唯一診斷生物標記，只要有上升下降的變化並伴缺血證據即可診斷，不需要肌酸激酶也升高。\n❌ (C) 所有病人須合併使用三種抗血小板藥：糖蛋白 IIb/IIIa 受體抑制劑只在高風險或介入治療中血栓負荷大的情況下選用，常規三合一會大幅增加出血。\n📚 出處：歐洲心臟學會（ESC）《Guidelines for the Management of Acute Coronary Syndromes》2023。"
@@ -120,7 +120,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "q": "下列關於核醫心肌灌流造影的敘述，何者錯誤？",
    "o": [
     "同位素心肌攝取量與血流量及心肌是否存活有關",
-    "Thallium-201（Tl-201）半衰期12小時，為主動運輸進入心肌，不同狀況的心肌細胞其清除率及活性不 同，在心肌受傷或缺氧時，活性較高且清除率較快，因此會有「逆再分布（reverse redistribution）」 的現象",
+    "Thallium-201（Tl-201）半衰期12小時，為主動運輸進入心肌，不同狀況的心肌細胞其清除率及活性不同，在心肌受傷或缺氧時，活性較高且清除率較快，因此會有「逆再分布（reverse redistribution）」 的現象",
     "Tc-99m sestamibi半衰期為6小時，是利用被動運輸進入心肌",
     "Thallium-201（Tl-201）擁有與鉀離子相同的生物學特性"
    ],
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "一位40歲男性病患，沒有任何心臟的病史，因為中風而住院。經詢問病史，過去一年躺臥呈某特定姿勢時， 會伴隨眼前發黑的徵兆（black out）、倦怠、體重減輕等狀況；身體診察發現心臟聽診於心尖部舒張中期有 一低頻心音，輕微杵狀指（digital clubbing）；心臟超音波檢查如附圖。圖①為心室收縮期呈像，圖②為 心室舒張期呈像 （RA=右心房；RV=右心室；LV=左心室），經診斷為左心房黏液瘤（left atrial myxoma），下列敘述何者正確？",
+   "q": "一位40歲男性病患，沒有任何心臟的病史，因為中風而住院。經詢問病史，過去一年躺臥呈某特定姿勢時，會伴隨眼前發黑的徵兆（black out）、倦怠、體重減輕等狀況；身體診察發現心臟聽診於心尖部舒張中期有一低頻心音，輕微杵狀指（digital clubbing）；心臟超音波檢查如附圖。圖①為心室收縮期呈像，圖②為心室舒張期呈像 （RA=右心房；RV=右心室；LV=左心室），經診斷為左心房黏液瘤（left atrial myxoma），下列敘述何者正確？",
    "o": [
     "男女的比例約為3比1",
     "因復發率高，開刀後需要肝素（heparin）或新型抗凝血劑（NOAC）治療以預防中風",
@@ -146,7 +146,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "一位80歲男性，過去有高血壓、高血脂及心肌梗塞病史。最近一次抽血腎功能正常（CCr = 100 mL/min）今 日因喘至門診，十二導程心電圖如附圖所示。為降低病患之後罹患缺血性中風之風險，下列對於給與藥物治 療之敘述，何者正確？",
+   "q": "一位80歲男性，過去有高血壓、高血脂及心肌梗塞病史。最近一次抽血腎功能正常（CCr = 100 mL/min）今日因喘至門診，十二導程心電圖如附圖所示。為降低病患之後罹患缺血性中風之風險，下列對於給與藥物治療之敘述，何者正確？",
    "o": [
     "病患不需要接受抗凝血劑治療",
     "若選擇dabigatran，當有緊急出血情況時，有抗凝血藥物反轉劑（reversal agent）可使用",
@@ -205,9 +205,9 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "type": "single",
    "q": "有關心室性心律不整（ventricular arrhythmia）與心臟猝死（sudden cardiac death）的敘述，下列何者 錯誤？",
    "o": [
-    "心室性心律不整的診斷是通過在心電圖上記錄心律不整，或通過植入的心律設備（如：心律調節器或植入 性心內去顫器﹝Implanted Cardioversion Defibrillator, ICD﹞）或在電生理檢查過程中引發的心律不 整來確定的",
+    "心室性心律不整的診斷是通過在心電圖上記錄心律不整，或通過植入的心律設備（如：心律調節器或植入性心內去顫器﹝Implanted Cardioversion Defibrillator, ICD﹞）或在電生理檢查過程中引發的心律不整來確定的",
     "如果可能，面對心臟猝死的病患應獲取心律不整的十二導程心電圖，並研究潛在起源部位和潛在可能心臟 病",
-    "猝死的發生多見於心肌缺氧性心室顫動（ventricular fibrillation）。當有植入性心內去顫器 （Implanted Cardioversion Defibrillator, ICD）啟動而迅速終止心室心律不整時，代表病患在往後的 死亡率與心衰竭的風險均大幅減少",
+    "猝死的發生多見於心肌缺氧性心室顫動（ventricular fibrillation）。當有植入性心內去顫器（Implanted Cardioversion Defibrillator, ICD）啟動而迅速終止心室心律不整時，代表病患在往後的死亡率與心衰竭的風險均大幅減少",
     "對於心室性心律不整的病患，其初始治療以穩定病患的血流動力學為處理目標"
    ],
    "a": 2,
@@ -217,7 +217,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "Aspartate aminotransferase（AST）及 alanine aminotransferase（ALT）血中數值的升高代表肝細胞的 破壞，其上升幅度及AST/ALT比值能幫助我們做鑑別診斷。下列肝臟發炎性疾病何者較不會出現肝指數大幅 升高（aminotransferase＞1000 IU/L）的情形？",
+   "q": "Aspartate aminotransferase（AST）及 alanine aminotransferase（ALT）血中數值的升高代表肝細胞的破壞，其上升幅度及AST/ALT比值能幫助我們做鑑別診斷。下列肝臟發炎性疾病何者較不會出現肝指數大幅升高（aminotransferase＞1000 IU/L）的情形？",
    "o": [
     "自體免疫性肝炎",
     "缺血性肝炎",
@@ -231,7 +231,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "陳小姐40歲，證券公司股票交易員，主訴右下腹部絞痛、腹瀉、噁心、體重減輕、發燒、大便帶有黏液，反 覆發作已有3個月。右下腹有摸到一個腫塊，膝蓋關節疼痛且有紅色結節，大腸鏡檢查發現升結腸部位有鵝 卵石樣（cobble stone）病變。下列敘述何者錯誤？",
+   "q": "陳小姐40歲，證券公司股票交易員，主訴右下腹部絞痛、腹瀉、噁心、體重減輕、發燒、大便帶有黏液，反覆發作已有3個月。右下腹有摸到一個腫塊，膝蓋關節疼痛且有紅色結節，大腸鏡檢查發現升結腸部位有鵝卵石樣（cobble stone）病變。下列敘述何者錯誤？",
    "o": [
     "病因可能與腸道菌叢及陳小姐的免疫力失調有關",
     "疾病可能影響所有腸胃道，其病灶常是跳躍狀，嚴重時會導致腸道瘻管、膿瘍及狹窄",
@@ -248,7 +248,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "q": "病人因胃潰瘍需要接受藥物治療，關於胃藥之機轉與使用下列何者錯誤？",
    "o": [
     "制酸劑（antacid）透過酸鹼中和之方法提高胃部酸鹼值",
-    "第二型組織胺受體阻斷劑（H₂ receptor antagonist）透過抑制胃部chief cell上之histamine receptor達 到阻斷胃酸之功能",
+    "第二型組織胺受體阻斷劑（H₂ receptor antagonist）透過抑制胃部chief cell上之histamine receptor達到阻斷胃酸之功能",
     "氫離子幫浦抑制劑（proton pump inhibitor）以共價鍵結方式不可逆的結合於受體H⁺/K⁺-ATPase上",
     "病人由於胃食道逆流使用氫離子幫浦抑制劑（proton pump inhibitor）停藥後可能產生反彈性胃酸過度分 泌"
    ],
@@ -264,7 +264,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
     "詳細詢問病人之病史，以了解病人可能為何處出血",
     "評估病人之心跳與血壓，以得知是否為臨床上有意義的嚴重出血",
     "馬上抽血評估血色素。若血色素數值正常，則可以判斷病人無嚴重出血的可能性",
-    "病人接受內視鏡檢查，若發現有正在出血之潰瘍或潰瘍處可見血管，則內視鏡止血術可降低病人之再出 血、住院天數及死亡率"
+    "病人接受內視鏡檢查，若發現有正在出血之潰瘍或潰瘍處可見血管，則內視鏡止血術可降低病人之再出血、住院天數及死亡率"
    ],
    "a": 2,
    "exp": "✅ (C) 馬上抽血評估血色素，若數值正常則可判斷無嚴重出血（最不恰當）：急性出血初期血漿與紅血球等比例流失，血液尚未被組織液稀釋，血色素可能仍是正常值；此時單憑一次血色素排除嚴重出血會嚴重誤判。\n❌ (A) 詳細詢問病史以判斷出血來源：適當，肝硬化、潰瘍史或藥物史都能指引診斷。\n❌ (B) 評估心跳與血壓判斷是否為有意義的出血：適當，心搏過速與姿勢性低血壓是早期指標。\n❌ (D) 內視鏡發現活動性出血或裸露血管時施行止血術可降低再出血、住院天數與死亡率：正確，屬高風險病灶的標準處置。\n📚 出處：美國胃腸病學會《Guideline on Upper Gastrointestinal and Ulcer Bleeding》2021。"
@@ -301,11 +301,11 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "一般而言，癌症的確診都需要病理切片。由於肝細胞癌（hepatocellular carcinoma, HCC）有其特殊性， 所以國際上的診斷標準除了切片外，如果在影像學上有典型的特徵，也可以不必做肝臟切片就符合肝細胞癌 的診斷條件。下列何者情況即使沒有病理切片診斷，也符合肝細胞癌的診斷條件？",
+   "q": "一般而言，癌症的確診都需要病理切片。由於肝細胞癌（hepatocellular carcinoma, HCC）有其特殊性，所以國際上的診斷標準除了切片外，如果在影像學上有典型的特徵，也可以不必做肝臟切片就符合肝細胞癌的診斷條件。下列何者情況即使沒有病理切片診斷，也符合肝細胞癌的診斷條件？",
    "o": [
-    "在脂肪肝的背景下，有一顆3公分的肝腫瘤，在電腦斷層動脈相中影像增強（arterial enhancement），靜 脈相中顯影劑沖失（venous washout）",
-    "肝硬化病人，不過沒有B型肝炎也沒有C型肝炎，有一顆5公分的肝腫瘤，在電腦斷層動脈相中影像增強 （arterial enhancement），靜脈相中顯影劑沖失（venous washout）",
-    "B型肝炎帶原者沒有肝硬化，有一顆2公分的肝腫瘤，在電腦斷層動脈相及靜脈相中，都具有影像增強 （arterial enhancement）",
+    "在脂肪肝的背景下，有一顆3公分的肝腫瘤，在電腦斷層動脈相中影像增強（arterial enhancement），靜脈相中顯影劑沖失（venous washout）",
+    "肝硬化病人，不過沒有B型肝炎也沒有C型肝炎，有一顆5公分的肝腫瘤，在電腦斷層動脈相中影像增強（arterial enhancement），靜脈相中顯影劑沖失（venous washout）",
+    "B型肝炎帶原者沒有肝硬化，有一顆2公分的肝腫瘤，在電腦斷層動脈相及靜脈相中，都具有影像增強（arterial enhancement）",
     "慢性C型肝炎病人併有肝硬化，有一顆4公分的肝腫瘤，在電腦斷層動脈相中無影像增強（no arterial enhancement），在靜脈相中為呈現影像強度降低（hypodense）"
    ],
    "a": 1,
@@ -329,7 +329,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "55歲男性肝硬化病人，併發腹水與下肢水腫，抽血檢查血中鈉離子：130 mEq/L，白蛋白：2.6 g/dL。下列 那一種處置對這位病人較恰當？",
+   "q": "55歲男性肝硬化病人，併發腹水與下肢水腫，抽血檢查血中鈉離子：130 mEq/L，白蛋白：2.6 g/dL。下列那一種處置對這位病人較恰當？",
    "o": [
     "每天限水1.5 L，每天補充鈉離子4 g，furosemide 40 mg/day + spironolactone 100 mg/day",
     "每天限水1.5 L，每天限制鈉離子攝取2 g，furosemide 40 mg/day + spironolactone 100 mg/day",
@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "73歲男性，患有糖尿病、高血壓、慢性腎病，無呼吸困難、噁心、嘔吐、水腫之症狀，抽血檢驗發現血中 creatinine 9.8 mg/dL、腎絲球過濾率（eGFR）6 mL/min/1.73 m²、K⁺ 4.2 mEq/L、血色素10.8 g/dL，病人 計畫接受長期血液透析治療，預先建立血液透析血管通路（hemodialysis vascular access），下列何種為 優先選擇？",
+   "q": "73歲男性，患有糖尿病、高血壓、慢性腎病，無呼吸困難、噁心、嘔吐、水腫之症狀，抽血檢驗發現血中 creatinine 9.8 mg/dL、腎絲球過濾率（eGFR）6 mL/min/1.73 m²、K⁺ 4.2 mEq/L、血色素10.8 g/dL，病人計畫接受長期血液透析治療，預先建立血液透析血管通路（hemodialysis vascular access），下列何種為優先選擇？",
    "o": [
     "動靜脈瘻管（arteriovenous fistula）",
     "動靜脈植入型搭橋瘻管（arteriovenous graft）",
@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "一位26歲女性，有多年systemic lupus erythematosus（SLE）病史，但沒有規則追蹤。最近二週出現喘、 水腫、尿量減少，體重增加近5公斤。安排住院後入院時，血壓160/94 mmHg，抽血檢驗結果如下：BUN 110 mg/dL，creatinine 4.0 mg/dL，urine protein（4+）。因為腎臟功能惡化，安排病人接受腎臟切片檢查 （renal biopsy），切片下呈現狼瘡性腎炎（lupus nephritis），下列何者病理變化最不可能出現在該切 片中？",
+   "q": "一位26歲女性，有多年systemic lupus erythematosus（SLE）病史，但沒有規則追蹤。最近二週出現喘、水腫、尿量減少，體重增加近5公斤。安排住院後入院時，血壓160/94 mmHg，抽血檢驗結果如下：BUN 110 mg/dL，creatinine 4.0 mg/dL，urine protein（4+）。因為腎臟功能惡化，安排病人接受腎臟切片檢查 （renal biopsy），切片下呈現狼瘡性腎炎（lupus nephritis），下列何者病理變化最不可能出現在該切片中？",
    "o": [
     "diffuse proliferative nephritis with diffuse subendothelial deposit",
     "focal segmental glomerulosclerosis",
@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "一位40歲病人原本腎功能正常，現其血清creatinine在48小時內上升至2.5 mg/dL，下列何種狀況最可判斷 此病人傾向內生性急性腎損傷（intrinsic acute kidney injury）？",
+   "q": "一位40歲病人原本腎功能正常，現其血清creatinine在48小時內上升至2.5 mg/dL，下列何種狀況最可判斷此病人傾向內生性急性腎損傷（intrinsic acute kidney injury）？",
    "o": [
     "尿鈉排出比例（fractional excretion of sodium, FeNa）＜1%",
     "尿液滲透壓＞500 mOsm/L",
@@ -455,7 +455,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "有關diffuse cutaneous systemic sclerosis與limited cutaneous systemic sclerosis常見臨床表徵比 較，下列敘述何者最適當？",
+   "q": "有關diffuse cutaneous systemic sclerosis與limited cutaneous systemic sclerosis常見臨床表徵比較，下列敘述何者最適當？",
    "o": [
     "joint contractures較常出現在limited cutaneous systemic sclerosis病人",
     "快速進展的間質性肺炎（interstitial lung disease）較常出現在diffuse cutaneous systemic sclerosis病人",
@@ -483,7 +483,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "小李是一位計程車司機，近6個月來每到傍晚身上就開始出現奇癢的膨疹（wheals）。醫師幫小李驗血檢查 沒有發現什麼特別的疾病，也沒有驗到過敏原，對於小李的治療，下列何者最適當？",
+   "q": "小李是一位計程車司機，近6個月來每到傍晚身上就開始出現奇癢的膨疹（wheals）。醫師幫小李驗血檢查沒有發現什麼特別的疾病，也沒有驗到過敏原，對於小李的治療，下列何者最適當？",
    "o": [
     "desloratadine 5 mg daily",
     "diphenhydramine 50 mg every 6 hours daily",
@@ -511,7 +511,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "一位第四期癌症病人有噁心、嘔吐、頭暈及其他神經症狀，且證實有腦部轉移，下列腦部轉移的原發部位何 者機率最低？",
+   "q": "一位第四期癌症病人有噁心、嘔吐、頭暈及其他神經症狀，且證實有腦部轉移，下列腦部轉移的原發部位何者機率最低？",
    "o": [
     "肺癌",
     "乳癌",
@@ -525,7 +525,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "一位45歲婦女因下腹部疼痛，至醫院就診，後經診斷為卵巢上皮細胞癌（epithelial ovarian cancer）， 關於卵巢上皮細胞癌治療之敘述，下列何者錯誤？",
+   "q": "一位45歲婦女因下腹部疼痛，至醫院就診，後經診斷為卵巢上皮細胞癌（epithelial ovarian cancer），關於卵巢上皮細胞癌治療之敘述，下列何者錯誤？",
    "o": [
     "optimal resection定義為腫瘤切除手術後，殘餘腫瘤直徑介於1到2公分之間",
     "BRCA1或BRCA2可能與卵巢上皮細胞癌發生有關",
@@ -539,7 +539,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "乳癌標靶治療發展日新月異，目前有很多標靶藥物上市，可以幫助臨床醫師治療病人，下列標靶治療藥物與 相對應的主要分子標靶配對何者錯誤？",
+   "q": "乳癌標靶治療發展日新月異，目前有很多標靶藥物上市，可以幫助臨床醫師治療病人，下列標靶治療藥物與相對應的主要分子標靶配對何者錯誤？",
    "o": [
     "Pertuzumab—抗HER2 抗體",
     "Denosumab—抗RANK Ligand 抗體",
@@ -558,7 +558,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
     "預防tumor lysis syndrome最重要的方式是urine alkalization",
     "輸注rituximab時發生的fever、chill和bronchospasm，是一種infusion reaction",
     "使用chimeric antigen receptor（CAR）-engineered T cell therapy重要的急性毒性（acute toxicity）之一是cytokine release syndrome",
-    "某些化學治療藥物可能引起過敏反應（hypersensitivity reaction），如：taxane類藥物的過敏反應大多 於第一或第二療程發生；而platinum類藥物的過敏反應則常於長期暴露後發生"
+    "某些化學治療藥物可能引起過敏反應（hypersensitivity reaction），如：taxane類藥物的過敏反應大多於第一或第二療程發生；而platinum類藥物的過敏反應則常於長期暴露後發生"
    ],
    "a": 0,
    "exp": "✅ (A) 預防腫瘤溶解症候群最重要的方式是尿液鹼化（最不恰當）：最重要的是「積極水化」以維持大量尿量，加上依風險使用 allopurinol 或 rasburicase；尿液鹼化已不再常規建議，因為它反而促使磷酸鈣沉積。\n❌ (B) rituximab 輸注時的發燒、寒顫與支氣管痙攣屬輸注反應：正確，多見於第一次輸注，減慢速度並給予前驅用藥可改善。\n❌ (C) 嵌合抗原受體 T 細胞治療的重要急性毒性之一是細胞激素釋放症候群：正確，另一項為神經毒性。\n❌ (D) 紫杉醇類過敏多在第一、二療程，鉑類過敏常在長期暴露後：正確，前者屬溶劑引起的類過敏反應，後者為真正的免疫球蛋白 E 媒介致敏。\n📚 出處：Harrison《Principles of Internal Medicine》第 21 版，腫瘤急症章；美國臨床腫瘤學會（ASCO）腫瘤溶解症候群指引。"
@@ -641,7 +641,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "o": [
     "對於idiopathic pulmonary fibrosis病人，免疫抑制治療可以減少死亡率",
     "cryptogenic organizing pneumonia使用類固醇可以改善臨床症狀",
-    "anti-fibrotic therapy（pirfenidone and nintedanib）對於idiopathic pulmonary fibrosis病人死亡 率沒有改善",
+    "anti-fibrotic therapy（pirfenidone and nintedanib）對於idiopathic pulmonary fibrosis病人死亡率沒有改善",
     "connective tissue disease-associated ILDs 病人不可以併用免疫抑制劑及抗纖維化治療"
    ],
    "a": 1,
@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "18歲男性，過去身體健康良好。此次因發燒及咳嗽數天到門診就醫，其胸部X光檢查呈現雙下肺野的肺炎， 血液白血球數目為7.91 × 10³/μL。下列何者是最可能的致病菌？",
+   "q": "18歲男性，過去身體健康良好。此次因發燒及咳嗽數天到門診就醫，其胸部X光檢查呈現雙下肺野的肺炎，血液白血球數目為7.91 × 10³/μL。下列何者是最可能的致病菌？",
    "o": [
     "金黃色葡萄球菌（ Staphylococcus aureus）",
     "黴漿菌（Mycoplasma pneumoniae）",
@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "急性低血氧性呼吸衰竭（acute hypoxemic respiratory failure），若胸部X光片顯示無異常，則鑑別診斷 可包括：①肺栓塞 ②右至左分流（right-to-left shunt） ③氣胸 ④肝硬化 ⑤氣喘 ⑥肺水腫",
+   "q": "急性低血氧性呼吸衰竭（acute hypoxemic respiratory failure），若胸部X光片顯示無異常，則鑑別診斷可包括：①肺栓塞 ②右至左分流（right-to-left shunt） ③氣胸 ④肝硬化 ⑤氣喘 ⑥肺水腫",
    "o": [
     "①②③⑤",
     "②③④⑤",
@@ -739,8 +739,8 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "q": "嗜鉻細胞瘤源自於交感或副交感神經系統，雖然比例上只占高血壓病患的0.1%，但如果沒有及時診斷，對於 心臟及腦血管病變，是個重大的威脅。下列有關嗜鉻細胞瘤的診斷及表現，何者錯誤？",
    "o": [
     "嗜鉻細胞瘤可能的臨床表現包括：頭痛、焦慮及恐慌發作、多尿、姿勢性低血壓及血糖上升",
-    "正確診斷嗜鉻細胞瘤應該基於：病患之生化檢查顯示兒茶酚胺（catecholamine）過量以及影像學檢查腫瘤 之定位，兩者同樣重要",
-    "傳統上提及嗜鉻細胞瘤的\"Rule of ten\"包括：10%為單側腎上腺腫瘤（unilateral）、10%為惡性嗜鉻細胞 瘤（malignant pheochromocytoma），以及10%為腎上腺外之腫瘤（extraadrenal）",
+    "正確診斷嗜鉻細胞瘤應該基於：病患之生化檢查顯示兒茶酚胺（catecholamine）過量以及影像學檢查腫瘤之定位，兩者同樣重要",
+    "傳統上提及嗜鉻細胞瘤的\"Rule of ten\"包括：10%為單側腎上腺腫瘤（unilateral）、10%為惡性嗜鉻細胞瘤（malignant pheochromocytoma），以及10%為腎上腺外之腫瘤（extraadrenal）",
     "影像診斷學上，在施打顯影劑之後，電腦斷層（CT）及磁振造影（MRI）在診斷嗜鉻細胞瘤之敏感度是類似 的"
    ],
    "a": 2,
@@ -750,7 +750,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "淋巴球性腦垂體炎（lymphocytic hypophysitis）是免疫功能干擾到內分泌系統的疾病，下列有關淋巴球性 腦垂體炎的敘述，何者錯誤？",
+   "q": "淋巴球性腦垂體炎（lymphocytic hypophysitis）是免疫功能干擾到內分泌系統的疾病，下列有關淋巴球性腦垂體炎的敘述，何者錯誤？",
    "o": [
     "本項疾病常見於剛生產後之女性，臨床上常以高泌乳激素血症（hyperprolactinemia）表現",
     "磁振造影（MRI）檢查會發現空蝶鞍（empty sella）之影像學表現",
@@ -782,7 +782,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "o": [
     "自體免疫甲狀腺疾病之診斷，可以藉由測量甲狀腺球蛋白抗體及甲狀腺過氧化酶抗體得知",
     "病患出現甲狀腺抗體時，比較容易發生甲狀腺機能異常",
-    "所有的甲狀腺毒症（thyrotoxicosis）的病患，血清中之甲狀腺球蛋白都會呈現上升的現象，但是服用甲 狀腺素造成之甲狀腺亢進偽症（thyrotoxicosis factitia）是例外",
+    "所有的甲狀腺毒症（thyrotoxicosis）的病患，血清中之甲狀腺球蛋白都會呈現上升的現象，但是服用甲狀腺素造成之甲狀腺亢進偽症（thyrotoxicosis factitia）是例外",
     "單獨測量促甲狀腺素（thyrotropin, TSH），可以鑑別診斷病患因腦下垂體疾病造成的甲狀腺機能異常"
    ],
    "a": 3,
@@ -837,7 +837,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "q": "有關醫療照護相關感染肺炎致病原之敘述，下列敘述何者最不適當？",
    "o": [
     "口咽移生之抗藥性菌嗆咳，是發生醫療照護相關感染肺炎的危險因子",
-    "住院4天內發生早發性（early onset）醫療照護相關感染肺炎，致病原主要為社區性病原，如肺炎鏈球菌 （ Streptococcus pneumoniae）或嗜血流感桿菌（Haemophilus influenzae）",
+    "住院4天內發生早發性（early onset）醫療照護相關感染肺炎，致病原主要為社區性病原，如肺炎鏈球菌（ Streptococcus pneumoniae）或嗜血流感桿菌（Haemophilus influenzae）",
     "若培養未發現特定的抗藥性致病原，使用抗生素短期治療（8天）能減少病人後續抗藥性菌移生",
     "床頭抬高15～20度是可以減少發生醫療照護相關感染肺炎的標準作業"
    ],
@@ -867,7 +867,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
     "腦脊髓液檢查通常會有淋巴球增多lymphocytic pleocytosis（10～500 cells/μL）",
     "腦脊髓液檢查通常葡萄糖濃度會下降（20～40 mg/dL）",
     "文獻報告少於一半的病人，腦脊髓液檢查acid-fast stain會呈陽性",
-    "腦脊髓液進行結核菌聚合酶鏈鎖反應（polymerase chain reaction, PCR）已經取代培養，成為最主要診 斷工具"
+    "腦脊髓液進行結核菌聚合酶鏈鎖反應（polymerase chain reaction, PCR）已經取代培養，成為最主要診斷工具"
    ],
    "a": 3,
    "exp": "✅ (D) 聚合酶鏈鎖反應已取代培養成為最主要診斷工具（錯誤）：核酸擴增檢驗的特異度高但敏感度僅約五至八成，陰性無法排除；培養仍是診斷的參考標準，也是取得藥物感受性的唯一途徑。\n❌ (A) 腦脊髓液呈淋巴球增多（10～500/μL）：正確，典型變化。\n❌ (B) 葡萄糖濃度下降至 20～40 mg/dL：正確，屬中度下降（較細菌性腦膜炎輕）。\n❌ (C) 少於一半的病人抗酸性染色呈陽性：正確，故不能以染色陰性排除。\n📚 出處：Mandell《Principles and Practice of Infectious Diseases》第 9 版，中樞神經結核章；世界衛生組織結核診斷指引。"
@@ -876,7 +876,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "80歲病人，有慢性C型肝炎相關的肝硬化病史，因為腹痛、腹瀉和發燒住院。住院後，血壓低，有黃疸，糞 便和血液培養均長出 Campylobacter jejuni。在藥物敏感檢測報告出來前，下列何者是最適當的抗生素治 療？",
+   "q": "80歲病人，有慢性C型肝炎相關的肝硬化病史，因為腹痛、腹瀉和發燒住院。住院後，血壓低，有黃疸，糞便和血液培養均長出 Campylobacter jejuni。在藥物敏感檢測報告出來前，下列何者是最適當的抗生素治療？",
    "o": [
     "trimethoprim-sulfamethoxazole",
     "metronidazole",
@@ -892,7 +892,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "type": "single",
    "q": "關於人類免疫不全病毒（HIV）的特徵，下列敘述何者錯誤？",
    "o": [
-    "HIV藉由與帶有CD8受器（receptor）和CCR5或者CXCR4的輔助受器（co-receptor）結合，進入人類CD8 T淋 巴球",
+    "HIV藉由與帶有CD8受器（receptor）和CCR5或者CXCR4的輔助受器（co-receptor）結合，進入人類CD8 T淋巴球",
     "HIV是RNA病毒，複製過程中需要將RNA反轉錄（reverse transcription）為DNA",
     "在淋巴球內的複製過程中，HIV的DNA會進入細胞核並嵌入宿主細胞的DNA中",
     "異性間不安全性行為，依然是全球HIV感染最常見的傳染途徑"
@@ -904,9 +904,9 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "56歲的女性病人，主訴為右腳紅腫熱痛，已經在診所接受了一週的口服第一代cephalosporin藥物治療，因 為沒有改善來到門診。病史詢問知道病人有糖尿病，已使用口服血糖藥物治療十多年，但是不知道自己血糖 控制的情形。病人在廚房擔任清潔工作，長時間穿著膠鞋且常接觸到水，身體診察時發現右足底有一個潰瘍 及黃綠色膿狀分泌物，依據上述，下列何者錯誤？",
+   "q": "56歲的女性病人，主訴為右腳紅腫熱痛，已經在診所接受了一週的口服第一代cephalosporin藥物治療，因為沒有改善來到門診。病史詢問知道病人有糖尿病，已使用口服血糖藥物治療十多年，但是不知道自己血糖控制的情形。病人在廚房擔任清潔工作，長時間穿著膠鞋且常接觸到水，身體診察時發現右足底有一個潰瘍及黃綠色膿狀分泌物，依據上述，下列何者錯誤？",
    "o": [
-    "如果懷疑骨髓炎，可以採取probe-to-bone的測試，即以金屬探針穿刺傷口處，若可觸及骨頭，則高度懷疑 為骨髓炎",
+    "如果懷疑骨髓炎，可以採取probe-to-bone的測試，即以金屬探針穿刺傷口處，若可觸及骨頭，則高度懷疑為骨髓炎",
     "進一步可用磁振造影檢查（MRI）診斷，其敏感度高於X光檢查",
     "傷口檢體（wound swab）與骨頭切片培養的結果通常是一致的，故骨頭切片培養是不必要的處置",
     "因有綠膿桿菌感染風險，可考慮使用piperacillin-tazobactam或cefepime"
@@ -922,8 +922,8 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "o": [
     "coxsackievirus常好發於小孩，小水泡多分布於手腳或嘴巴",
     "Vibrio vulnificus的危險因子為接觸淡水",
-    "staphylococcal scalded skin syndrome或toxic epidermal necrolysis不容易於外觀分辨，切片可幫助 鑑別診斷",
-    "當水痘為紅黑色，紅腫區域快速蔓延或合併感染處感覺異常（anesthesia），應把壞死性筋膜炎列入鑑別 診斷"
+    "staphylococcal scalded skin syndrome或toxic epidermal necrolysis不容易於外觀分辨，切片可幫助鑑別診斷",
+    "當水痘為紅黑色，紅腫區域快速蔓延或合併感染處感覺異常（anesthesia），應把壞死性筋膜炎列入鑑別診斷"
    ],
    "a": 1,
    "exp": "✅ (B) 創傷弧菌的危險因子為接觸淡水（錯誤）：此菌生活在溫暖的「海水或半鹹水」，危險行為是生食牡蠣或傷口接觸海水、被海產刺傷；肝硬化與鐵質過載者感染後可迅速演變為出血性水泡與敗血症。\n❌ (A) 克沙奇病毒好發於小孩、水泡多分布手腳與口腔：正確，即手足口病。\n❌ (C) 葡萄球菌燙傷樣皮膚症候群與毒性表皮壞死溶解症外觀不易分辨、切片可鑑別：正確，前者分離面在顆粒層，後者在表皮下全層。\n❌ (D) 水泡呈紅黑色、紅腫快速蔓延或合併感覺異常應考慮壞死性筋膜炎：正確，感覺異常是重要警訊。\n📚 出處：美國感染症學會《Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections》2014。"
@@ -960,7 +960,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "60歲婦女獨自來家庭醫學科門診，主訴左側臉部麻及左側身體疼痛已經兩年，看過多家醫院且做過腦部核磁 共振等多項檢查，均無異常發現且治療效果不佳。病史詢問發現其先生兩年前過世，她很擔心會發生腦中風 成為子女負擔。初步診察並無異常發現，認知功能與判斷力正常，下一步處置何者最為適當？",
+   "q": "60歲婦女獨自來家庭醫學科門診，主訴左側臉部麻及左側身體疼痛已經兩年，看過多家醫院且做過腦部核磁共振等多項檢查，均無異常發現且治療效果不佳。病史詢問發現其先生兩年前過世，她很擔心會發生腦中風成為子女負擔。初步診察並無異常發現，認知功能與判斷力正常，下一步處置何者最為適當？",
    "o": [
     "安排正子攝影進一步確認",
     "轉介神經科醫師評估",
@@ -988,7 +988,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "一位身體質量指數達到33.2 kg/m²的35歲已婚女性，由先生陪同來到體重管理門診諮詢，下列敘述何者最正 確？",
+   "q": "一位身體質量指數達到33.2 kg/m²的35歲已婚女性，由先生陪同來到體重管理門診諮詢，下列敘述何者最正確？",
    "o": [
     "此個案目前對於改變體重應該已經進入跨理論模式（transtheoretical model）之認知期 （contemplation）",
     "此個案應可開始給予認知行為治療（cognitive behavior therapy）並配合飲食與運動的介入",
@@ -1016,7 +1016,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "有關煤礦工人塵肺症（coal workers pneumoconiosis, CWP）與矽肺症（silicosis）臨床表現的比較，煤 礦工人塵肺症之特徵，下列敘述何者正確？",
+   "q": "有關煤礦工人塵肺症（coal workers pneumoconiosis, CWP）與矽肺症（silicosis）臨床表現的比較，煤礦工人塵肺症之特徵，下列敘述何者正確？",
    "o": [
     "罹患肺癌之風險較高",
     "易併有硬皮症（scleroderma）",
@@ -1072,7 +1072,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "30歲女性從火場救出，體重50公斤，全身有一度燒燙傷（30% Body Surface Area, BSA）、二度燒燙傷 （20% BSA）、三度燒燙傷（5% BSA），依據Parkland formula，前8小時須給與多少林格氏（lactated Ringer's）輸液？",
+   "q": "30歲女性從火場救出，體重50公斤，全身有一度燒燙傷（30% Body Surface Area, BSA）、二度燒燙傷（20% BSA）、三度燒燙傷（5% BSA），依據Parkland formula，前8小時須給與多少林格氏（lactated Ringer's）輸液？",
    "o": [
     "2,500 mL",
     "3,500 mL",
@@ -1115,7 +1115,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "吳先生84歲，肺癌末期，之前在家中已明確告知太太，病情惡化時不希望接受氣管內管插管，本次因為呼吸 急促、意識模糊送至急診，子女討論後，希望能夠插管積極治療，但太太希望遵照病人的意願。針對本案例 「不予急救」的議題，下列敘述何者正確？",
+   "q": "吳先生84歲，肺癌末期，之前在家中已明確告知太太，病情惡化時不希望接受氣管內管插管，本次因為呼吸急促、意識模糊送至急診，子女討論後，希望能夠插管積極治療，但太太希望遵照病人的意願。針對本案例「不予急救」的議題，下列敘述何者正確？",
    "o": [
     "因為病人沒有簽署文件，所以應依照家屬的共識來執行",
     "因為病人有口頭明確表達「不予急救」的意思，家屬應遵照病人意願簽署「不予急救同意書」",
@@ -1129,7 +1129,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med3'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "當病人無意識或喪失行為能力，且針對醫療選項先前未表達明確意願時，就需要由代理人做出醫療決定。身 為病人的醫療代理人，在代理決定時，下列考量何者應最優先？",
+   "q": "當病人無意識或喪失行為能力，且針對醫療選項先前未表達明確意願時，就需要由代理人做出醫療決定。身為病人的醫療代理人，在代理決定時，下列考量何者應最優先？",
    "o": [
     "自己若處於病人的境遇，會希望獲得何種治療",
     "依據醫療團隊說明，選擇對病況最有效的治療",

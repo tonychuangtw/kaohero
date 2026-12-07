@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "感染下列何種病毒，若自行服用阿司匹靈（Aspirin）等水楊酸類（salicylates）退燒藥物後，最易增加兒童罹 患雷氏症候群（Reye syndrome）的風險？",
+   "q": "感染下列何種病毒，若自行服用阿司匹靈（Aspirin）等水楊酸類（salicylates）退燒藥物後，最易增加兒童罹患雷氏症候群（Reye syndrome）的風險？",
    "o": [
     "德國麻疹病毒（Rubella virus）",
     "麻疹病毒（Measles virus）",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "T follicular helper（TFH）細胞對於體液免疫反應（humoral immune response）非常重要，關於TFH的描述何者 錯誤？",
+   "q": "T follicular helper（TFH）細胞對於體液免疫反應（humoral immune response）非常重要，關於TFH的描述何者錯誤？",
    "o": [
     "TFH細胞位在germinal center的淺色區（light zone）",
     "TFH細胞的分化需要Bcl-6轉錄因子",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "如果吞噬性白血球將微生物吞食後無法及時有效地將其殺死並且分解，免疫細胞將會聚集起來形成肉芽腫 （granuloma）。肉芽腫的中心經常被有一層排列整齊的單核白血球包圍。這層細胞是下列何者？",
+   "q": "如果吞噬性白血球將微生物吞食後無法及時有效地將其殺死並且分解，免疫細胞將會聚集起來形成肉芽腫（granuloma）。肉芽腫的中心經常被有一層排列整齊的單核白血球包圍。這層細胞是下列何者？",
    "o": [
     "上皮細胞（epithelial cells）",
     "類上皮細胞（epithelioid cells）",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "有關鉤蟲（hookworm）感染的敘述，下列選項何者錯誤？①十二指腸鉤蟲（Ancylostoma duodenale）僅經皮 膚感染人體 ②重度感染且鐵質之攝取量不足，常引起缺鐵性貧血（iron deficiency anemia） ③感染後最早 發生的症狀為嗜伊紅性白血球增多",
+   "q": "有關鉤蟲（hookworm）感染的敘述，下列選項何者錯誤？①十二指腸鉤蟲（Ancylostoma duodenale）僅經皮膚感染人體 ②重度感染且鐵質之攝取量不足，常引起缺鐵性貧血（iron deficiency anemia） ③感染後最早發生的症狀為嗜伊紅性白血球增多",
    "o": [
     "僅①②",
     "僅①③",
@@ -472,7 +472,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
     "蘇丹境內同時有羅得西亞錐蟲（Trypanosoma brucei rhodesiense）及岡比亞錐蟲（T. b. gambiense）的分布",
     "有些黑熱病（kala-azar）患者如果治療不當，在一、兩年後同樣的病原蟲可能在皮膚產生病灶",
     "美國境內也曾有本土性枯西氏錐蟲（Trypanosoma cruzi）人體感染的病例",
-    "歐美人士至東非野生動物保護區旅行，曾有因此感染羅得西亞錐蟲（Trypanosoma brucei rhodesiense）的病 例發生"
+    "歐美人士至東非野生動物保護區旅行，曾有因此感染羅得西亞錐蟲（Trypanosoma brucei rhodesiense）的病例發生"
    ],
    "a": 0,
    "exp": "✅ (A) 錯的是這一項：兩種非洲錐蟲分布重疊的國家是「烏干達」（東西部各自流行一種）；蘇丹的非洲昏睡病主要是岡比亞錐蟲（西非型）。\n❌ (B) 黑熱病治療不完全者可在一至兩年後出現「黑熱病後皮膚利什曼病（PKDL）」，是同一病原在皮膚造成的病灶，敘述正確。\n❌ (C) 美國南部確有少數本土（自體感染）的枯西氏錐蟲病例報告，病媒錐鼻蟲在當地存在，敘述正確。\n❌ (D) 到東非野生動物保護區旅遊而感染羅得西亞錐蟲的旅遊者病例時有報導（該型病程急、症狀明顯），敘述正確。\n📚 出處：Markell and Voge's Medical Parasitology, 9th ed., Ch. The Hemoflagellates；WHO Human African Trypanosomiasis Fact Sheet。"
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "有關X和Y的一個簡單的線性迴歸模型的迴歸係數估計值b與X和Y的皮爾森（Pearson）相關係數估值r的敘 述，下列何者錯誤？",
+   "q": "有關X和Y的一個簡單的線性迴歸模型的迴歸係數估計值b與X和Y的皮爾森（Pearson）相關係數估值r的敘述，下列何者錯誤？",
    "o": [
     "一個大的|b|與|r|值並不能確認X對Y的因果關係",
     "r值一定介於-1與1之間",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "某研究比較四組不同年齡層的病人之平均血壓值達統計顯著差異，進一步進行多重比較方法檢定所有可能的 兩兩組別比較，假設犯型一錯誤的總機率為 0.05，則利用 Bonferroni 法修正每一個別檢定的顯著性水準為：",
+   "q": "某研究比較四組不同年齡層的病人之平均血壓值達統計顯著差異，進一步進行多重比較方法檢定所有可能的兩兩組別比較，假設犯型一錯誤的總機率為 0.05，則利用 Bonferroni 法修正每一個別檢定的顯著性水準為：",
    "o": [
     "0.05",
     "0.05/4",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "某病例對照研究（case-control study）研究吸菸與某疾病之關係，資料如以下列聯表： 若要就吸菸與得該疾病的關係做統計檢定，下列何種方法最適當？",
+   "q": "某病例對照研究（case-control study）研究吸菸與某疾病之關係，資料如以下列聯表：若要就吸菸與得該疾病的關係做統計檢定，下列何種方法最適當？",
    "o": [
     "獨立t檢定（two-sample t-test）",
     "配對t檢定（paired t-test）",
@@ -650,7 +650,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "自從SARS之後，醫護人員的職業性感染問題受到很大的關注。請依院內感染控制的觀念，對於職業性肺結核 的認定，下列何者正確？",
+   "q": "自從SARS之後，醫護人員的職業性感染問題受到很大的關注。請依院內感染控制的觀念，對於職業性肺結核的認定，下列何者正確？",
    "o": [
     "員工就職時的肺部X光檢查是職業性肺結核認定的重要比較資料之一",
     "由於肺結核也屬於法定傳染病，因此依據勞工保險條例，不得同時加以認定為職業病，因此也得不到勞保給 付",
@@ -678,7 +678,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "若執行一個衛生計畫中，擬評估「民眾參與率是否達到預期值？」「資源運用是否理想？」「執行者的投入 是否符合角色？」等問題，是屬於那一種評價工作？",
+   "q": "若執行一個衛生計畫中，擬評估「民眾參與率是否達到預期值？」「資源運用是否理想？」「執行者的投入是否符合角色？」等問題，是屬於那一種評價工作？",
    "o": [
     "過程評價",
     "結果評價",
@@ -720,7 +720,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "有位女士自助旅行回來發生下痢，給與止瀉藥物無法改善症狀，此患者可能因感染革蘭氏陰性桿菌所引起， 下列何者為治療此患者之首選藥物？",
+   "q": "有位女士自助旅行回來發生下痢，給與止瀉藥物無法改善症狀，此患者可能因感染革蘭氏陰性桿菌所引起，下列何者為治療此患者之首選藥物？",
    "o": [
     "levofloxacin",
     "sulfacetamide",
@@ -734,7 +734,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列何種免疫抑制劑亦可用於冠狀動脈支架之包覆，藉其抑制細胞增生作用來防治術後冠狀動脈之再狹窄 （restenosis）？",
+   "q": "下列何種免疫抑制劑亦可用於冠狀動脈支架之包覆，藉其抑制細胞增生作用來防治術後冠狀動脈之再狹窄（restenosis）？",
    "o": [
     "cyclosporine",
     "tacrolimus（FK 506）",
@@ -874,7 +874,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列何者會先被病毒的thymidine kinase磷酸化而干擾病毒複製，因此對被感染的細胞具選擇性，主要用於治 療疱疹病毒（herpes viruses）的感染？",
+   "q": "下列何者會先被病毒的thymidine kinase磷酸化而干擾病毒複製，因此對被感染的細胞具選擇性，主要用於治療疱疹病毒（herpes viruses）的感染？",
    "o": [
     "abacavir",
     "acyclovir",
@@ -888,7 +888,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "有位60歲停經的婦人，到醫院做腰椎、股骨、頸骨和髖骨的骨質密度檢查，結果發現這些骨骼都有低骨密度 的現象。下列何者最可能因慢性使用，而導致婦人的骨質疏鬆症？",
+   "q": "有位60歲停經的婦人，到醫院做腰椎、股骨、頸骨和髖骨的骨質密度檢查，結果發現這些骨骼都有低骨密度的現象。下列何者最可能因慢性使用，而導致婦人的骨質疏鬆症？",
    "o": [
     "lovastatin",
     "metformin",
@@ -902,7 +902,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "55歲男性被診斷出攝護腺腫大和血中攝護腺特有抗原（prostate specific antigen）上升，核磁共振檢查顯示在 下腹部有許多擴大的淋巴結，X光照射發現骨盆有兩個蝕骨性的病變。下列何者較適合被用來治療攝護腺腫 瘤？",
+   "q": "55歲男性被診斷出攝護腺腫大和血中攝護腺特有抗原（prostate specific antigen）上升，核磁共振檢查顯示在下腹部有許多擴大的淋巴結，X光照射發現骨盆有兩個蝕骨性的病變。下列何者較適合被用來治療攝護腺腫瘤？",
    "o": [
     "oxandrolone",
     "desogestrel",
@@ -930,7 +930,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "經臨床使用藥物的分析調查後發現，小孩因病毒感染而使用某種藥物作為退燒時，易伴隨有Reye syndrome的 副作用。下列何種藥物產生此副作用的可能性最高？",
+   "q": "經臨床使用藥物的分析調查後發現，小孩因病毒感染而使用某種藥物作為退燒時，易伴隨有Reye syndrome的副作用。下列何種藥物產生此副作用的可能性最高？",
    "o": [
     "acetaminophen",
     "aspirin",
@@ -1000,7 +1000,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列抗癌藥物中，何者可抑制血管內皮生長因子（vascular endothelial growth factor）受體的活化而抑制癌細 胞生長及轉移？",
+   "q": "下列抗癌藥物中，何者可抑制血管內皮生長因子（vascular endothelial growth factor）受體的活化而抑制癌細胞生長及轉移？",
    "o": [
     "cetuximab",
     "erlotinib",
@@ -1014,7 +1014,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "臨床上使用G-CSF治療多發性骨髓瘤（multiple myeloma）過程中，可併服造血性幹細胞穩定藥物plerixafor， 以達較佳療效。試問此穩定藥物之作用機制為何？",
+   "q": "臨床上使用G-CSF治療多發性骨髓瘤（multiple myeloma）過程中，可併服造血性幹細胞穩定藥物plerixafor，以達較佳療效。試問此穩定藥物之作用機制為何？",
    "o": [
     "強化JAK/STAT訊息活化",
     "促進G-CSF釋出",
@@ -1042,7 +1042,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "反股寡核甘酸（antisense oligonucleotide）藥物mipomersen其主要用於治療同型性家族性高膽固醇血症 （homozygous familial hypercholesterolemia），藉由降低血中low density lipoprotein (LDL)含量以達降血脂療 效，下列何者為其主要之抑制標的？",
+   "q": "反股寡核甘酸（antisense oligonucleotide）藥物mipomersen其主要用於治療同型性家族性高膽固醇血症（homozygous familial hypercholesterolemia），藉由降低血中low density lipoprotein (LDL)含量以達降血脂療 效，下列何者為其主要之抑制標的？",
    "o": [
     "PCSK9",
     "apoC-III",
@@ -1056,7 +1056,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "降血脂藥Ezetimibe可抑制小腸吸收膽固醇（cholesterol），進而減少血中LDL含量。下列何者為此藥物之作用 標的？",
+   "q": "降血脂藥Ezetimibe可抑制小腸吸收膽固醇（cholesterol），進而減少血中LDL含量。下列何者為此藥物之作用標的？",
    "o": [
     "HMG-CoA reductase",
     "apoB-100",
@@ -1098,7 +1098,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "下列疾病患者在使用小兒麻痺口服沙賓活病毒疫苗後，其中何者引起癱瘓性脊髓灰質炎（poliomyelitis）的風 險較高？",
+   "q": "下列疾病患者在使用小兒麻痺口服沙賓活病毒疫苗後，其中何者引起癱瘓性脊髓灰質炎（poliomyelitis）的風險較高？",
    "o": [
     "狄喬治氏症候群（DiGeorge syndrome）",
     "Bruton氏病（性聯丙種免疫球蛋白缺乏血症）（X-linked agammaglobulinemia [Bruton disease]）",
@@ -1126,7 +1126,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "臨床上高度懷疑是肺癌的病人，同時呈現高血鈣（hypercalcemia）之現象時，則其肺部腫瘤之病理切片結果 最可能是：",
+   "q": "臨床上高度懷疑是肺癌的病人，同時呈現高血鈣（hypercalcemia）之現象時，則其肺部腫瘤之病理切片結果最可能是：",
    "o": [
     "Adenocarcinoma",
     "Pleomorphic carcinoma",
@@ -1140,7 +1140,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 81,
    "pt": 1,
    "type": "single",
-   "q": "Li-Fraumeni症候群之特性為平均發病年齡比正常族群低，且可同時發生一種以上的癌症。它與下列何種基因 的變異關係最高？",
+   "q": "Li-Fraumeni症候群之特性為平均發病年齡比正常族群低，且可同時發生一種以上的癌症。它與下列何種基因的變異關係最高？",
    "o": [
     "RB",
     "TP53",
@@ -1322,7 +1322,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 94,
    "pt": 1,
    "type": "single",
-   "q": "亞急性肉芽腫性甲狀腺炎（subacute granulomatous thyroiditis）之致病機轉尚未完全清楚，但是目前認為此疾 病最可能是由下列何種感染所引發的？",
+   "q": "亞急性肉芽腫性甲狀腺炎（subacute granulomatous thyroiditis）之致病機轉尚未完全清楚，但是目前認為此疾病最可能是由下列何種感染所引發的？",
    "o": [
     "細菌感染（bacterial infection）",
     "黴菌感染（fungal infection）",
@@ -1364,7 +1364,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med2'] = {
    "n": 97,
    "pt": 1,
    "type": "single",
-   "q": "50歲女性因例行性子宮頸抹片結果異常，接受進一步子宮頸切片檢查，發現異生的細胞取代了整層原有的子 宮上皮細胞，以原位雜交法（in situ hybridization）發現在這些異生的細胞有人類乳突病毒（human papillomavirus）第16型的DNA，則下列何者為最可能之診斷？",
+   "q": "50歲女性因例行性子宮頸抹片結果異常，接受進一步子宮頸切片檢查，發現異生的細胞取代了整層原有的子宮上皮細胞，以原位雜交法（in situ hybridization）發現在這些異生的細胞有人類乳突病毒（human papillomavirus）第16型的DNA，則下列何者為最可能之診斷？",
    "o": [
     "尖形濕疣（condyloma acuminatum）",
     "慢性子宮頸炎併鱗狀細胞化生（chronic cervicitis with squamous metaplasia）",

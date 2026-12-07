@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['slp-108-2-slp1'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "張 小妹被 診斷 為上呼 吸道 感染， 她可 能被感 染的 部位有 那些 ？① nasal cavity ②oral cavity③pharyngeal cavity ④larynx ⑤trachea ⑥bronchi ⑦lung",
+   "q": "張小妹被診斷為上呼吸道感染，她可能被感染的部位有那些？① nasal cavity ②oral cavity③pharyngeal cavity ④larynx ⑤trachea ⑥bronchi ⑦lung",
    "o": [
     "③④⑤⑥",
     "僅④⑤⑥",

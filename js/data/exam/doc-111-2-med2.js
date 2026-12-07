@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "一位船員皮膚上有傷口化膿且周邊紅斑，經鑑定發現是一株好氧，且具有觸酶（catalase）和凝集酶 （coagulase）活性，同時可以存活在高鹽培養基的細菌。依據前述，該菌最可能是：",
+   "q": "一位船員皮膚上有傷口化膿且周邊紅斑，經鑑定發現是一株好氧，且具有觸酶（catalase）和凝集酶（coagulase）活性，同時可以存活在高鹽培養基的細菌。依據前述，該菌最可能是：",
    "o": [
     "創傷弧菌（Vibrio vulnificus）",
     "腸炎弧菌（Vibrio parahaemolyticus）",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "王小弟今年 13 歲，因鼻腔內長了膿包並有持續擴大的跡象，而到醫院就診。醫生檢查結果有類似慢性發炎的 現象，問診發現以往王小弟也常有類似感染後，很緩慢痊癒的情況。經由詳細檢查發現他的 CD8 T 細胞數量 異常的低，而其 MHC class I 分子在細胞上的表現量也極少，因此醫生分析後認為王小弟最有可能得了：",
+   "q": "王小弟今年 13 歲，因鼻腔內長了膿包並有持續擴大的跡象，而到醫院就診。醫生檢查結果有類似慢性發炎的現象，問診發現以往王小弟也常有類似感染後，很緩慢痊癒的情況。經由詳細檢查發現他的 CD8 T 細胞數量異常的低，而其 MHC class I 分子在細胞上的表現量也極少，因此醫生分析後認為王小弟最有可能得了：",
    "o": [
     "chronicgranulomatous disease",
     "MHC class I deficiency",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "毒殺性 CD8 T 細胞（cytotoxic CD8 T cells）所執行細胞凋亡之內在徑路（intrinsic pathway），下列何者為主要 調節抑制的分子？",
+   "q": "毒殺性 CD8 T 細胞（cytotoxic CD8 T cells）所執行細胞凋亡之內在徑路（intrinsic pathway），下列何者為主要調節抑制的分子？",
    "o": [
     "Bcl-2 family",
     "Bax family",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "我國目前嬰幼兒常規肺炎鏈球菌疫苗接種為結合型疫苗（pneumococcal conjugate vaccine, PCV），此疫苗是將莢 膜多醣（capsular polysaccharide）結合白喉毒素蛋白來施打，未滿一歲嬰幼兒常規接種是採用 2+1（2 劑基礎 劑，1 劑追加劑）共 3 劑接種。下列有關肺炎鏈球菌疫苗接種的敘述何者錯誤？",
+   "q": "我國目前嬰幼兒常規肺炎鏈球菌疫苗接種為結合型疫苗（pneumococcal conjugate vaccine, PCV），此疫苗是將莢膜多醣（capsular polysaccharide）結合白喉毒素蛋白來施打，未滿一歲嬰幼兒常規接種是採用 2+1（2 劑基礎劑，1 劑追加劑）共 3 劑接種。下列有關肺炎鏈球菌疫苗接種的敘述何者錯誤？",
    "o": [
     "接種後如果嬰幼兒產生良好的免疫反應，血清可以測到對抗莢膜多醣及抗白喉蛋白的專一性抗體",
     "主要是對抗莢膜多醣專一性抗體能夠保護嬰幼兒不被肺炎鏈球菌感染",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "3 歲的小美已在幼兒園一年的時間，她的父母因為相信施打 MMR 疫苗可能引起自閉症的說法而拒絕讓她接種 MMR 疫苗，不過在這之前她已經先接種了 DTP 疫苗。請問小美雖與一群小朋友朝夕相處很長的時間，但至今 仍沒感染麻疹的最有可能原因為何？",
+   "q": "3 歲的小美已在幼兒園一年的時間，她的父母因為相信施打 MMR 疫苗可能引起自閉症的說法而拒絕讓她接種 MMR 疫苗，不過在這之前她已經先接種了 DTP 疫苗。請問小美雖與一群小朋友朝夕相處很長的時間，但至今仍沒感染麻疹的最有可能原因為何？",
    "o": [
     "小美對麻疹抗原不會引起免疫反應",
     "幼兒園的其他小朋友均有接種 MMR 疫苗而提供了她群體免疫力（herd immunity）",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "已開發國家中第一型過敏性疾病（如氣喘與季節性鼻炎等）的盛行率逐年升高，研究發現環境因子扮演重要 角色，下列那一項理論最能解釋這一個現象？",
+   "q": "已開發國家中第一型過敏性疾病（如氣喘與季節性鼻炎等）的盛行率逐年升高，研究發現環境因子扮演重要角色，下列那一項理論最能解釋這一個現象？",
    "o": [
     "群體免疫（herd immunity）",
     "衛生假說（hygiene hypothesis）",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "假設有種臨床藥物 X，某群孩童經過多年使用治療相關症狀後，皆出現類似自體免疫疾病之副作用，例如： 脾臟及淋巴結腫大、出現自體抗體等，最近的研究顯示藥物 X 可能藉由干擾某個分子的正常功能，而導致這 些副作用，請選出最不可能的分子？",
+   "q": "假設有種臨床藥物 X，某群孩童經過多年使用治療相關症狀後，皆出現類似自體免疫疾病之副作用，例如：脾臟及淋巴結腫大、出現自體抗體等，最近的研究顯示藥物 X 可能藉由干擾某個分子的正常功能，而導致這 些副作用，請選出最不可能的分子？",
    "o": [
     "CTLA-4",
     "FasL",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "李先生經常往返臺灣及非洲經商，在非洲有時會喝到沒煮沸的水，最近他腳踝皮膚出現潰瘍，醫師從潰瘍處 拉出 100 公分長的寄生蟲，您認為李先生最有可能感染下列何種寄生蟲？",
+   "q": "李先生經常往返臺灣及非洲經商，在非洲有時會喝到沒煮沸的水，最近他腳踝皮膚出現潰瘍，醫師從潰瘍處拉出 100 公分長的寄生蟲，您認為李先生最有可能感染下列何種寄生蟲？",
    "o": [
     "鉤蟲（hookworm）",
     "羅阿絲蟲（Loa loa）",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "「週一早上的心絞痛（Monday morning angina）」，亦即經週末的休息，週一血中下列物質濃度最低時引起心 絞痛，甚至心肌梗塞，最可能的職場暴露物質是：",
+   "q": "「週一早上的心絞痛（Monday morning angina）」，亦即經週末的休息，週一血中下列物質濃度最低時引起心絞痛，甚至心肌梗塞，最可能的職場暴露物質是：",
    "o": [
     "二硫化碳",
     "氟氯碳化物",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "政府部門邀請當紅偶像歌手拍攝校園拒菸宣導影片，並透過各種媒體傳送，以提升青少年的拒菸信念與行 為。此策略主要是應用下列何種理論？",
+   "q": "政府部門邀請當紅偶像歌手拍攝校園拒菸宣導影片，並透過各種媒體傳送，以提升青少年的拒菸信念與行為。此策略主要是應用下列何種理論？",
    "o": [
     "創新擴散",
     "風險溝通",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "影響醫療保健服務需求，最常用到的模式之一就是健康服務利用行為模式，此為社會學者 Andersen 於 1968 年 所提出。下列何者不屬於影響病人利用醫療服務的因素？",
+   "q": "影響醫療保健服務需求，最常用到的模式之一就是健康服務利用行為模式，此為社會學者 Andersen 於 1968 年所提出。下列何者不屬於影響病人利用醫療服務的因素？",
    "o": [
     "前置因素（predisposition factors）",
     "能力因素（enabling factors）",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "下列治療乳癌的藥物中，何者可與乳癌細胞膜上之 human epidermal growth factor 2（HER-2）受體結合而抑制癌 細胞生長？",
+   "q": "下列治療乳癌的藥物中，何者可與乳癌細胞膜上之 human epidermal growth factor 2（HER-2）受體結合而抑制癌細胞生長？",
    "o": [
     "anastrozole",
     "doxorubicin",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "蔡小姐因為下肢無力被送到醫院急診，發現有高血壓與低血鉀的情況；進一步檢查後診斷為腎上腺腫瘤造成 的原發性高醛固酮症 （primary aldosteronism）。在接受手術之前，下列何種藥物較能改善她的症狀？",
+   "q": "蔡小姐因為下肢無力被送到醫院急診，發現有高血壓與低血鉀的情況；進一步檢查後診斷為腎上腺腫瘤造成的原發性高醛固酮症 （primary aldosteronism）。在接受手術之前，下列何種藥物較能改善她的症狀？",
    "o": [
     "prednisolone",
     "spironolactone",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列藥物中，何者對 M3 蕈毒性受體（M3 muscarinic receptor）的選擇性最高，因有較長半衰期，故一天只需服 藥一次即可用於治療成人尿失禁（urinary incontinence）？",
+   "q": "下列藥物中，何者對 M3 蕈毒性受體（M3 muscarinic receptor）的選擇性最高，因有較長半衰期，故一天只需服藥一次即可用於治療成人尿失禁（urinary incontinence）？",
    "o": [
     "darifenacin",
     "tolterodine",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "急性腦損傷的病人常會發生壓力性潰瘍（stress ulcer），以致出現胃出血或胃痛等症狀，此時應優先考慮給與 下列何種藥物，以快速改善病人胃痛或出血症狀？",
+   "q": "急性腦損傷的病人常會發生壓力性潰瘍（stress ulcer），以致出現胃出血或胃痛等症狀，此時應優先考慮給與下列何種藥物，以快速改善病人胃痛或出血症狀？",
    "o": [
     "pantoprazole",
     "ketoprofen",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物對冷所引起的蕁麻疹（cold-induced urticaria）及類癌瘤（carcinoid tumor）的平滑肌症狀，具有改 善的作用？",
+   "q": "下列何種藥物對冷所引起的蕁麻疹（cold-induced urticaria）及類癌瘤（carcinoid tumor）的平滑肌症狀，具有改善的作用？",
    "o": [
     "ketanserin",
     "ritanserin",
@@ -1101,8 +1101,8 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "o": [
     "酵素蛋白缺陷所引起的遺傳性疾病以顯性遺傳疾病（autosomal dominant disease）為主",
     "家族性高膽固醇血症（familial hypercholesterolemia）為 LDL 蛋白結構異常所致，以顯性遺傳疾病為主",
-    "高雪氏症（Gaucher disease）以隱性（recessive）遺傳為主，為葡萄糖腦苷脂（glucocerebroside）接受器 （receptor）蛋白結構異常所致",
-    "埃勒斯–丹洛斯症候群（Ehlers-Danlos syndromes）因是纖維性膠原蛋白（fibrillar collagen）結構或合成異常所 致，所以顯性或隱性遺傳兼具"
+    "高雪氏症（Gaucher disease）以隱性（recessive）遺傳為主，為葡萄糖腦苷脂（glucocerebroside）接受器（receptor）蛋白結構異常所致",
+    "埃勒斯–丹洛斯症候群（Ehlers-Danlos syndromes）因是纖維性膠原蛋白（fibrillar collagen）結構或合成異常所致，所以顯性或隱性遺傳兼具"
    ],
    "a": 3,
    "exp": "✅ (D) 正確：埃勒斯–丹洛斯症候群依亞型不同，涉及不同的膠原蛋白基因與修飾酵素，因此顯性（如典型型與血管型）與隱性（如脊柱後側凸型）遺傳都存在。\n❌ (A) 酵素缺陷多為隱性（酵素活性剩一半通常仍足夠），結構蛋白缺陷才多為顯性。\n❌ (B) 家族性高膽固醇血症確實是顯性，但缺陷在「低密度脂蛋白受體」，不是低密度脂蛋白本身的結構。\n❌ (C) 高雪氏症確為隱性，但缺陷是酵素 β 葡萄糖腦苷脂酶的活性不足，並非受體結構異常。\n📚 出處：Robbins《Basic Pathology》第 10 版，遺傳疾病章。"
@@ -1153,7 +1153,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 82,
    "pt": 1,
    "type": "single",
-   "q": "一個過去身體健康的 25 歲女性，懷孕在某醫院婦產科定期接受產前檢查，檢查結果都正常，她後來自然產生 出一個足月男嬰，但在生產後她很快出現呼吸急促、心跳加快、發紺（cyanosis）與血壓下降，接著出現痙攣 與失去意識，請問下列情形是最可能出現在此病人的情況？",
+   "q": "一個過去身體健康的 25 歲女性，懷孕在某醫院婦產科定期接受產前檢查，檢查結果都正常，她後來自然產生出一個足月男嬰，但在生產後她很快出現呼吸急促、心跳加快、發紺（cyanosis）與血壓下降，接著出現痙攣與失去意識，請問下列情形是最可能出現在此病人的情況？",
    "o": [
     "肺動脈血管管腔出現空氣阻塞",
     "肺動脈血管管腔出現骨髓（bone marrow）",
@@ -1167,7 +1167,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 83,
    "pt": 1,
    "type": "single",
-   "q": "60 歲男性因為心肌梗塞（myocardial infarct）引起的心肌破裂而死亡，心肌破裂的最常見時間與當時的顯微鏡 下變化為何？",
+   "q": "60 歲男性因為心肌梗塞（myocardial infarct）引起的心肌破裂而死亡，心肌破裂的最常見時間與當時的顯微鏡下變化為何？",
    "o": [
     "心肌梗塞後 1 天，心肌細胞出現凝固性壞死（coagulation necrosis）",
     "心肌梗塞後 3 天，心肌細胞出現凝固性壞死與嗜中性白血球（neutrophil）浸潤",
@@ -1195,7 +1195,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 85,
    "pt": 1,
    "type": "single",
-   "q": "12 歲男孩因腹痛求診，影像檢查發現迴盲區（ileocecal region）腫瘤導致腸套疊，腫瘤切片顯示瀰漫浸潤的中 等大小淋巴球，且有散布的巨噬細胞形成星空樣模式（starry-sky pattern），腫瘤細胞表現 CD20 及 CD10，但並 未表現 BCL2 及 TdT。此種腫瘤最常有下列何種基因轉位？",
+   "q": "12 歲男孩因腹痛求診，影像檢查發現迴盲區（ileocecal region）腫瘤導致腸套疊，腫瘤切片顯示瀰漫浸潤的中等大小淋巴球，且有散布的巨噬細胞形成星空樣模式（starry-sky pattern），腫瘤細胞表現 CD20 及 CD10，但並未表現 BCL2 及 TdT。此種腫瘤最常有下列何種基因轉位？",
    "o": [
     "MYC",
     "ALK",
@@ -1237,7 +1237,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 88,
    "pt": 1,
    "type": "single",
-   "q": "60 歲女性有抽菸史，主訴咳嗽、胸痛及體重下降。胸部 X-ray 顯示，有一陰影，組織圖如下，其最可能的診斷 為：",
+   "q": "60 歲女性有抽菸史，主訴咳嗽、胸痛及體重下降。胸部 X-ray 顯示，有一陰影，組織圖如下，其最可能的診斷為：",
    "o": [
     "小細胞癌",
     "腺癌",
@@ -1269,7 +1269,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "type": "single",
    "q": "關於 Alpha1-antitrypsin deficiency 的敘述，下列何者錯誤？",
    "o": [
-    "肝細胞含有 periodic acid-Schiff（PAS）染色陽性的圓形細胞質球狀內含物（globular inclusions），此球狀內含 物可被澱粉酶分解（PAS-positive and diastase-sensitive）",
+    "肝細胞含有 periodic acid-Schiff（PAS）染色陽性的圓形細胞質球狀內含物（globular inclusions），此球狀內含物可被澱粉酶分解（PAS-positive and diastase-sensitive）",
     "最常見的突變是 PiZ，PiZZ homozygotes 的血中的 Alpha1-antitrypsin 僅為正常值的 10％",
     "可能以新生兒肝炎來表現，可能發展為膽汁淤積，壞死，慢性肝炎",
     "與肺氣腫相關"
@@ -1309,7 +1309,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 93,
    "pt": 1,
    "type": "single",
-   "q": "40 歲女性，十年前因經常頭痛而自行購買含 phenacetin 複方止痛藥，且常合併服用阿斯匹靈（aspirin），目前 腎功能下降，病理巨觀發現腎乳突脫落，有關此病患的相關病理變化中，下列何者最不正確？",
+   "q": "40 歲女性，十年前因經常頭痛而自行購買含 phenacetin 複方止痛藥，且常合併服用阿斯匹靈（aspirin），目前腎功能下降，病理巨觀發現腎乳突脫落，有關此病患的相關病理變化中，下列何者最不正確？",
    "o": [
     "病灶常見鈣化",
     "腎乳突壞死",
@@ -1323,7 +1323,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 94,
    "pt": 1,
    "type": "single",
-   "q": "65 歲男病人呈現嚴重的蛋白尿。腎臟切片檢查顯示腎絲球病變中並無免疫複合體或補體沉積。根據本題圖示 及病人臨床表現，下列腎病中何者是最可能的病理診斷？",
+   "q": "65 歲男病人呈現嚴重的蛋白尿。腎臟切片檢查顯示腎絲球病變中並無免疫複合體或補體沉積。根據本題圖示及病人臨床表現，下列腎病中何者是最可能的病理診斷？",
    "o": [
     "membranous nephropathy",
     "diabetic glomerulopathy",
@@ -1380,7 +1380,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med2'] = {
    "n": 98,
    "pt": 1,
    "type": "single",
-   "q": "16 歲女生最近在右小腿靠近膝關節處有腫脹及疼痛感。電腦斷層掃描發現在右脛骨（tibia）上端有一疑似腫瘤 病灶，其具有膨脹性溶解病變（expansile lytic lesion）且外覆一層薄的骨密質（thin shell of reactive bone）。病理 切片檢查顯示其組成包括含有血之囊腫（blood-filled cystic space）混雜著纖維組織、fibroblast、woven bone 和類 似蝕骨細胞之巨細胞（osteoclast-like giant cell）。根據上述，該病人最可能罹患的疾病是：",
+   "q": "16 歲女生最近在右小腿靠近膝關節處有腫脹及疼痛感。電腦斷層掃描發現在右脛骨（tibia）上端有一疑似腫瘤病灶，其具有膨脹性溶解病變（expansile lytic lesion）且外覆一層薄的骨密質（thin shell of reactive bone）。病理切片檢查顯示其組成包括含有血之囊腫（blood-filled cystic space）混雜著纖維組織、fibroblast、woven bone 和類似蝕骨細胞之巨細胞（osteoclast-like giant cell）。根據上述，該病人最可能罹患的疾病是：",
    "o": [
     "海綿狀血管瘤（cavernous hemangioma）",
     "骨母細胞瘤（osteoblastoma）",

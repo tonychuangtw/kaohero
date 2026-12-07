@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med1'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "乳頭體（mamillary body）發出乳頭丘腦束（mamillo-thalamic fasciculus），主要進入丘腦（thalamus）的那一 神經核？",
+   "q": "乳頭體（mamillary body）發出乳頭丘腦束（mamillo-thalamic fasciculus），主要進入丘腦（thalamus）的那一神經核？",
    "o": [
     "腹前側核（ventral anterior nuclei）",
     "前側核（anterior nuclei）",
@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med1'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "長骨骨幹（diaphysis of long bone）的直徑加粗（increase in diameter），最主要是下列何者的增生與分化所促 成？",
+   "q": "長骨骨幹（diaphysis of long bone）的直徑加粗（increase in diameter），最主要是下列何者的增生與分化所促成？",
    "o": [
     "骨外膜（periosteum）",
     "骨內膜（endosteum）",
@@ -586,7 +586,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med1'] = {
     "兩者的血管內膜（tunica intima）均有單層的內皮細胞（endothelial cells）",
     "兩者均有數層的骨骼肌細胞（skeletal muscle cells）和彈性板（elastic lamellae）組成",
     "兩者在血管壁上有顯著波浪狀的彈性內膜（internal elastic membrane）",
-    "兩者均有平滑肌細胞（smooth muscle cells）所形成的微血管前括約肌（precapillary sphincter），控制血液進 入微血管"
+    "兩者均有平滑肌細胞（smooth muscle cells）所形成的微血管前括約肌（precapillary sphincter），控制血液進入微血管"
    ],
    "a": 0,
    "exp": "✅ (A) 兩者的血管內膜均有單層的內皮細胞：正確，這是所有血管（包括微血管）共通的基本構造。\n❌ (B) 均有數層的骨骼肌細胞與彈性板：血管壁的肌肉是「平滑肌」，且小動脈只有一至二層、小靜脈更少甚至沒有。\n❌ (C) 均有顯著波浪狀的彈性內膜：明顯的內彈性膜是「中型（肌肉型）動脈」的特徵，小動脈僅在較大者可見薄薄一層，小靜脈則無。\n❌ (D) 均有微血管前括約肌：微血管前括約肌只存在於「小動脈末端（後小動脈）」進入微血管處，小靜脈沒有。\n📚 出處：Junqueira《Basic Histology》第 16 版，循環系統章。"
@@ -623,7 +623,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med1'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列有關腎臟的遠曲小管（distal convoluted tubule）和近曲小管（proximal convoluted tubule）的上皮比較， 何項正確？",
+   "q": "下列有關腎臟的遠曲小管（distal convoluted tubule）和近曲小管（proximal convoluted tubule）的上皮比較，何項正確？",
    "o": [
     "遠曲小管的上皮細胞內有許多的溶酶體（lysosomes），細胞質較濃染",
     "遠曲小管上皮細胞的細胞核（nucleus）較靠近管腔（lumen）表面",
@@ -642,7 +642,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med1'] = {
     "顆粒層黃體細胞（granulosa lutein cells）的直徑，比卵泡鞘黃體細胞（theca lutein cells）為長",
     "若無受精發生，則黃體逐漸退化而成白體（corpus albicans）",
     "若有受精及著床發生，黃體在懷孕初期時會持續生長且變大",
-    "次級卵泡（secondary follicle）之顆粒層細胞（granulosa cells）及內鞘層（theca interna）細胞在排卵前已完 全分化為黃體細胞（luteal cells）"
+    "次級卵泡（secondary follicle）之顆粒層細胞（granulosa cells）及內鞘層（theca interna）細胞在排卵前已完全分化為黃體細胞（luteal cells）"
    ],
    "a": 3,
    "exp": "✅ (D) 次級卵泡的顆粒層細胞及內鞘層細胞在排卵前已完全分化為黃體細胞（錯誤）：黃體化是在「排卵之後」才發生——黃體生成素高峰觸發排卵，殘餘的濾泡壁塌陷並在此時才轉變為黃體細胞。\n❌ (A) 顆粒層黃體細胞的直徑比卵泡鞘黃體細胞長：正確，前者大而淡染、後者小而深染。\n❌ (B) 若無受精，黃體退化成白體：正確。\n❌ (C) 若受精著床，黃體在懷孕初期持續生長變大：正確，受人類絨毛膜促性腺激素維持而成妊娠黃體。\n📚 出處：Junqueira《Basic Histology》第 16 版，女性生殖系統章。"
@@ -695,7 +695,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med1'] = {
    "type": "single",
    "q": "下列有關耳蝸構造及功能的描述，何者最不適當？",
    "o": [
-    "內毛細胞數量通常較外毛細胞少，卻主要負責聽覺刺激的分析，外毛細胞則和在背景噪音下刻意傾聽特定聲 音訊息有關",
+    "內毛細胞數量通常較外毛細胞少，卻主要負責聽覺刺激的分析，外毛細胞則和在背景噪音下刻意傾聽特定聲音訊息有關",
     "scala media內的液體是內淋巴液，鉀離子的濃度遠比鈉離子為高",
     "越接近卵圓窗和圓形窗的basilar membrane越狹窄，負責越高頻聲音的登錄（encoding）",
     "耳蝸尖細的一端有一個孔道，使內淋巴液得以在scala vestibuli和scala tympani兩腔中相通"
@@ -735,7 +735,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "促使睡眠開始及維持睡眠的關鍵之一是下視丘preoptic area的神經活動。下列對preoptic area的描述，何者最為 適當？",
+   "q": "促使睡眠開始及維持睡眠的關鍵之一是下視丘preoptic area的神經活動。下列對preoptic area的描述，何者最為適當？",
    "o": [
     "其神經活動與體溫調節及性腺荷爾蒙之分泌有關",
     "其神經元多分泌orexin做為efferent fibers聯外用的化學物質",
@@ -749,7 +749,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med1'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "不考慮離子之主動運輸等情況之一般生理離子條件下，若神經細胞在靜止膜電位為 -60 mV時，鈉離子與鉀離 子的被動運輸之主要動態會是：",
+   "q": "不考慮離子之主動運輸等情況之一般生理離子條件下，若神經細胞在靜止膜電位為 -60 mV時，鈉離子與鉀離子的被動運輸之主要動態會是：",
    "o": [
     "鈉、鉀離子會漏進細胞",
     "鈉、鉀離子會漏出細胞",
@@ -833,7 +833,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med1'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "某人參加考試時，因心情緊張導致血壓微幅升高，引起頸動脈竇與主動脈弓感壓接受器放電速率增加，此時 體內循環系統為維持恆定，會產生一連串接續反應過程將血壓朝向正常值回復，該過程中最不可能者為下列 何項？",
+   "q": "某人參加考試時，因心情緊張導致血壓微幅升高，引起頸動脈竇與主動脈弓感壓接受器放電速率增加，此時體內循環系統為維持恆定，會產生一連串接續反應過程將血壓朝向正常值回復，該過程中最不可能者為下列何項？",
    "o": [
     "投射到靜脈的交感神經活性減少，導致靜脈收縮減弱，降低靜脈壓，減少靜脈回流",
     "投射到微動脈的交感神經活性減少，微動脈半徑縮小，減少周邊總阻力",
@@ -861,7 +861,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med1'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "健康者站立，在其肺容量等於功能肺餘容量（functional residual capacity）時開始吸氣（inspiration），此時吸 入的氣體最容易進入下列何區域的肺泡（alveolus）？",
+   "q": "健康者站立，在其肺容量等於功能肺餘容量（functional residual capacity）時開始吸氣（inspiration），此時吸入的氣體最容易進入下列何區域的肺泡（alveolus）？",
    "o": [
     "肺底（base）處",
     "肺中段",
@@ -875,7 +875,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "在正常生理情況下，比較周邊組織微血管（tissue capillary）與肺泡微血管（pulmonary capillary）兩處的紅血 球（erythrocyte），下列敘述何者正確？",
+   "q": "在正常生理情況下，比較周邊組織微血管（tissue capillary）與肺泡微血管（pulmonary capillary）兩處的紅血球（erythrocyte），下列敘述何者正確？",
    "o": [
     "肺泡微血管內的紅血球，其細胞膜電位（cell membrane potential）更加去極化（depolarization）",
     "肺泡微血管內的紅血球，其細胞內碳酸氫根離子濃度（[HCO₃⁻]）比較高",
@@ -931,7 +931,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "計算純水清除率（clearance of free-water, CH₂O）的公式是 CH₂O = V（urine flow rate）–Cosm（clearance of osmoles）。而Cosm之定義為：V×（Uosm/Posm），其中Uosm與Posm分別為尿液與血漿之osmolality。下列何種 生理狀態，最可能使純水清除率（CH₂O）成為負值？",
+   "q": "計算純水清除率（clearance of free-water, CH₂O）的公式是 CH₂O = V（urine flow rate）–Cosm（clearance of osmoles）。而Cosm之定義為：V×（Uosm/Posm），其中Uosm與Posm分別為尿液與血漿之osmolality。下列何種生理狀態，最可能使純水清除率（CH₂O）成為負值？",
    "o": [
     "飲用大量純水之後",
     "腎小球濾過率（glomerular filtration rate）增加",
@@ -1071,7 +1071,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med1'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "在一個符合Michaelis-Menten equation的酵素催化反應中，當受質（substrate）濃度極小於Michaelis常數 （KM）時，此反應之速率常數應為下列何者？",
+   "q": "在一個符合Michaelis-Menten equation的酵素催化反應中，當受質（substrate）濃度極小於Michaelis常數（KM）時，此反應之速率常數應為下列何者？",
    "o": [
     "Vmax",
     "kcat / KM",
@@ -1113,7 +1113,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med1'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "去氧核糖核酸酶 I（deoxyribonuclease I, DNase I）為生物中重要的核酸內切酶（endonuclease），負責降解去 氧核糖核酸。DNase I酵素活性主要作用於下列何者？",
+   "q": "去氧核糖核酸酶 I（deoxyribonuclease I, DNase I）為生物中重要的核酸內切酶（endonuclease），負責降解去氧核糖核酸。DNase I酵素活性主要作用於下列何者？",
    "o": [
     "糖苷鍵（glycosidic bond）",
     "華森克里克鍵結（Watson-Crick base pairing）",
@@ -1197,7 +1197,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med1'] = {
    "n": 85,
    "pt": 1,
    "type": "single",
-   "q": "依賴泛素（ubiquitin）之蛋白質降解途徑，對於調節細胞過程和消除有缺陷的蛋白質非常重要。下列有關蛋白 質泛素化（ubiquitination）之敘述，何者錯誤？",
+   "q": "依賴泛素（ubiquitin）之蛋白質降解途徑，對於調節細胞過程和消除有缺陷的蛋白質非常重要。下列有關蛋白質泛素化（ubiquitination）之敘述，何者錯誤？",
    "o": [
     "泛素化過程中，泛素與E1活化酶（E1 activating enzyme）鍵結之反應需要ATP",
     "E2結合酶（E2 conjugating enzyme）上的泛素可經由E3連接酶（E3 ligase）轉移至欲分解之蛋白質",
@@ -1211,7 +1211,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med1'] = {
    "n": 86,
    "pt": 1,
    "type": "single",
-   "q": "蛋白質轉譯延伸（translation elongation）作用包含以下步驟：①帶有胺基酸的轉運核糖核酸（tRNA）結合至 核糖體 ②形成胜肽鍵 ③轉位（translocation） ④轉運核糖核酸離開核糖體。下列先後順序何者最符合已 知機制？",
+   "q": "蛋白質轉譯延伸（translation elongation）作用包含以下步驟：①帶有胺基酸的轉運核糖核酸（tRNA）結合至核糖體 ②形成胜肽鍵 ③轉位（translocation） ④轉運核糖核酸離開核糖體。下列先後順序何者最符合已知機制？",
    "o": [
     "①②③④",
     "③①④②",
@@ -1253,7 +1253,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med1'] = {
    "n": 89,
    "pt": 1,
    "type": "single",
-   "q": "硫酸角質素（keratan sulfate）是角膜中的主要成分之一，其為下列那兩種單醣分子及其硫酸化衍生物的聚合 物？",
+   "q": "硫酸角質素（keratan sulfate）是角膜中的主要成分之一，其為下列那兩種單醣分子及其硫酸化衍生物的聚合物？",
    "o": [
     "galactose與glucose",
     "galactose與N-acetylglucosamine",
@@ -1351,7 +1351,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med1'] = {
    "n": 96,
    "pt": 1,
    "type": "single",
-   "q": "某新物種中粒線體的complex V，其F₀之 c-ring由12個c subunit所組成，而F₁ complex中的αβ dimer共有6組。依 據目前已知complex V作用機轉，此物種的complex V每合成一個ATP最有可能需要幾個氫離子通過粒線體內膜 （inner membrane）？",
+   "q": "某新物種中粒線體的complex V，其F₀之 c-ring由12個c subunit所組成，而F₁ complex中的αβ dimer共有6組。依據目前已知complex V作用機轉，此物種的complex V每合成一個ATP最有可能需要幾個氫離子通過粒線體內膜（inner membrane）？",
    "o": [
     "2",
     "3",
@@ -1393,7 +1393,7 @@ window.APP_EXAM_PAPERS['doc-111-2-med1'] = {
    "n": 99,
    "pt": 1,
    "type": "single",
-   "q": "Receptor tyrosine kinases（RTKs）是一類重要的細胞傳訊受體，其可在tyrosine residue上進行磷酸化來傳遞訊 息。下列何者不屬於RTKs？",
+   "q": "Receptor tyrosine kinases（RTKs）是一類重要的細胞傳訊受體，其可在tyrosine residue上進行磷酸化來傳遞訊息。下列何者不屬於RTKs？",
    "o": [
     "epidermal growth factor receptor（EGFR）",
     "fibroblast growth factor receptor（FGFR）",

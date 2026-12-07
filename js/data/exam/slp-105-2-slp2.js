@@ -396,7 +396,7 @@ window.APP_EXAM_PAPERS['slp-105-2-slp2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "根據 世界 衛 生組 織之 健 康功 能與 身 心障 礙分 類 系統 （World Health Organization’s International Classification of Functioning, Disability and Health），語言治療師評估後發現一名言語失用症之個案的言語清晰度不佳，是屬於下列那個層級？",
+   "q": "根據世界衛生組織之健康功能與身心障礙分類系統（World Health Organization’s International Classification of Functioning, Disability and Health），語言治療師評估後發現一名言語失用症之個案的言語清晰度不佳，是屬於下列那個層級？",
    "o": [
     "body functions",
     "activity",

@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "孕期32週、出生體重1650公克的早產兒，4天大時發現腹脹、腸音減少、肚臍附近膚色變青紫。此病患最不可 能的診斷為下列何者？",
+   "q": "孕期32週、出生體重1650公克的早產兒，4天大時發現腹脹、腸音減少、肚臍附近膚色變青紫。此病患最不可能的診斷為下列何者？",
    "o": [
     "necrotizing enterocolitis",
     "intestinal perforation",
@@ -80,7 +80,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
     "新生兒黃疸會從臉部開始變黃，隨著膽紅素（bilirubin）數值變高，膚色變黃的部位向下延伸",
     "嚴重新生兒高膽紅素血症的危險因子包括出生後24小時內出現黃疸、母子血型不合、蠶豆症、出生週數超過 41週等",
     "母乳哺餵之新生兒較容易有新生兒黃疸，可能原因是腸肝循環（enterohepatic circulation）增加造成",
-    "核黃疸（kernicterus）是因未鍵結型（unconjugated）膽紅素沉積於基底核（basal ganglia）及腦幹神經核 （brainstem nuclei）造成的"
+    "核黃疸（kernicterus）是因未鍵結型（unconjugated）膽紅素沉積於基底核（basal ganglia）及腦幹神經核（brainstem nuclei）造成的"
    ],
    "a": 1,
    "exp": "✅ (B) 危險因子包括出生週數超過 41 週（最不適當）：嚴重高膽紅素血症的危險因子是「早產（未滿 38 週）」，週數愈小風險愈高；過期產反而不是危險因子。\n❌ (A) 黃疸從臉部開始，隨數值升高向下延伸：正確，即頭尾方向進展。\n❌ (C) 母乳哺餵者較易黃疸，與腸肝循環增加有關：正確。\n❌ (D) 核黃疸因未結合型膽紅素沉積於基底核及腦幹神經核：正確。\n📚 出處：美國兒科醫學會《Clinical Practice Guideline Revision: Management of Hyperbilirubinemia》2022。"
@@ -118,7 +118,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "有關法洛氏四重症（tetralogy of Fallot）病童發生缺氧性發作（blue spell or hypoxic spell）時，下列處置何者最 不適當？",
+   "q": "有關法洛氏四重症（tetralogy of Fallot）病童發生缺氧性發作（blue spell or hypoxic spell）時，下列處置何者最不適當？",
    "o": [
     "給與O₂ supplement",
     "保持病童在knee-chest position",
@@ -132,7 +132,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "10歲兒童血清抗B型肝炎表面抗體陽性（anti-HBs positive），下列何項血清檢查最能區別此抗體是疫苗或是曾 經感染B型肝炎病毒（HBV）所產生的？",
+   "q": "10歲兒童血清抗B型肝炎表面抗體陽性（anti-HBs positive），下列何項血清檢查最能區別此抗體是疫苗或是曾經感染B型肝炎病毒（HBV）所產生的？",
    "o": [
     "核心抗體IgM（anti-HBc IgM）",
     "核心抗體IgG（anti-HBc IgG）",
@@ -146,7 +146,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "4週大男嬰無特殊病史，因餵奶後嘔吐4天就醫。嘔吐物為凝乳塊、沒有膽汁、沒有血，沒有發燒、皮膚疹。 身體診察顯示前囟門凹陷（sunken anterior fontanel）、心搏快、上腹摸到橄欖狀腫塊。下列何項是最適當的 診斷檢查？",
+   "q": "4週大男嬰無特殊病史，因餵奶後嘔吐4天就醫。嘔吐物為凝乳塊、沒有膽汁、沒有血，沒有發燒、皮膚疹。身體診察顯示前囟門凹陷（sunken anterior fontanel）、心搏快、上腹摸到橄欖狀腫塊。下列何項是最適當的診斷檢查？",
    "o": [
     "腹部電腦斷層檢查（computed tomographic scan of the abdomen）",
     "腹部超音波檢查（abdominal ultrasonography）",
@@ -174,9 +174,9 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "關於抗利尿激素不適當分泌症候群（syndrome of inappropriate antidiuretic hormone secretion, SIADH），下列 敘述何者最不適當？",
+   "q": "關於抗利尿激素不適當分泌症候群（syndrome of inappropriate antidiuretic hormone secretion, SIADH），下列敘述何者最不適當？",
    "o": [
-    "診斷SIADH需先排除腎病症候群、肝硬化、心衰竭、腎上腺或甲狀腺功能低下、利尿劑使用、脫水等造成 低血鈉的原因",
+    "診斷SIADH需先排除腎病症候群、肝硬化、心衰竭、腎上腺或甲狀腺功能低下、利尿劑使用、脫水等造成低血鈉的原因",
     "在低血鈉與低血液滲透壓（osmolality）的情況下，尿液滲透壓大於100 mOsm/kg",
     "治療上主要為限制水分攝取，但不限制鈉鹽的攝取",
     "血液中尿酸（uric acid）與尿素氮（BUN）數值通常偏高"
@@ -328,7 +328,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "1歲大男孩，咳嗽流鼻水2天，今晚咳嗽變嚴重，體溫38.2℃且聲音沙啞，出現咳嗽如狗吠聲及費力呼吸，下 列何者為最可能的診斷？",
+   "q": "1歲大男孩，咳嗽流鼻水2天，今晚咳嗽變嚴重，體溫38.2℃且聲音沙啞，出現咳嗽如狗吠聲及費力呼吸，下列何者為最可能的診斷？",
    "o": [
     "氣喘（asthma）",
     "細支氣管炎（bronchiolitis）",
@@ -356,7 +356,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "先天性甲狀腺功能低下症（congenital hypothyroidism）若區分為甲狀腺發育不全（dysgenesis）及合成異常 （dyshormonogenesis）兩大類病因，下列那一選項的致病病因與其他三者最不相同？",
+   "q": "先天性甲狀腺功能低下症（congenital hypothyroidism）若區分為甲狀腺發育不全（dysgenesis）及合成異常（dyshormonogenesis）兩大類病因，下列那一選項的致病病因與其他三者最不相同？",
    "o": [
     "Pendred syndrome",
     "lingual thyroid",
@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "9個月大女嬰發燒、躁動不安5天後住院。經給與ampicillin及gentamicin 2天後，發燒持續不退，雙腳與腹部出 現一些紅疹，卡介苗結痂處出現發紅的變化。接下來，下列何項是最適當的檢查？",
+   "q": "9個月大女嬰發燒、躁動不安5天後住院。經給與ampicillin及gentamicin 2天後，發燒持續不退，雙腳與腹部出現一些紅疹，卡介苗結痂處出現發紅的變化。接下來，下列何項是最適當的檢查？",
    "o": [
     "皮膚結核菌素測試",
     "腦部電腦斷層攝影",
@@ -441,7 +441,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "10歲大的男童，因為身上多處色素斑被帶至門診，身體診察發現軀幹以及四肢有7顆直徑超過5 mm大小不一 的咖啡牛奶斑（café-au-lait spots），右上肢內側可摸到兩顆直徑約2 cm的軟瘤。有關此兒童的敘述何者最適 當？",
+   "q": "10歲大的男童，因為身上多處色素斑被帶至門診，身體診察發現軀幹以及四肢有7顆直徑超過5 mm大小不一的咖啡牛奶斑（café-au-lait spots），右上肢內側可摸到兩顆直徑約2 cm的軟瘤。有關此兒童的敘述何者最適當？",
    "o": [
     "合併學習障礙的機率比一般學童多",
     "常合併視網膜色素沉著不全",
@@ -497,7 +497,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "對於刺激性接觸性皮膚炎（irritant contact dermatitis）與過敏性接觸性皮膚炎（allergic contact dermatitis）的比 較，下列敘述何者較不適當？",
+   "q": "對於刺激性接觸性皮膚炎（irritant contact dermatitis）與過敏性接觸性皮膚炎（allergic contact dermatitis）的比較，下列敘述何者較不適當？",
    "o": [
     "刺激性接觸性皮膚炎在接觸後症狀發作的速度較快",
     "過敏性接觸性皮膚炎較可能會擴散至暴露處周圍甚至全身",
@@ -525,7 +525,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "35歲女性體育老師主訴背上出現許多略癢的白色斑塊，視診發現其表面有局部脫屑，KOH檢查的結果如圖所 示，下列敘述何者正確？",
+   "q": "35歲女性體育老師主訴背上出現許多略癢的白色斑塊，視診發現其表面有局部脫屑，KOH檢查的結果如圖所示，下列敘述何者正確？",
    "o": [
     "此病人應為念珠菌（candida）感染",
     "若病人有足癬（tinea pedis），則其身上的病灶與足癬應為同一致病原",
@@ -540,7 +540,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "45歲男性，自5個月前在右手拇指出現一個無症狀的淡紅色硬實結節（如圖一所示），X光攝影檢查未發現骨 骼病變。皮膚手術切除病灶之病理檢查結果如附圖二。此患者最可能的診斷為下列何者？",
+   "q": "45歲男性，自5個月前在右手拇指出現一個無症狀的淡紅色硬實結節（如圖一所示），X光攝影檢查未發現骨骼病變。皮膚手術切除病灶之病理檢查結果如附圖二。此患者最可能的診斷為下列何者？",
    "o": [
     "尋常疣（verruca vulgaris）",
     "基底細胞癌（basal cell carcinoma）",
@@ -627,7 +627,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "50歲男性病人突然發生右側肢體無力，無顯影劑之腦部電腦斷層（non-contrast CT）檢查結果如下圖①，經顯 影劑造影之腦部電腦斷層如下圖②。於圖②中箭頭所指的小白點，其名稱及意義為何？",
+   "q": "50歲男性病人突然發生右側肢體無力，無顯影劑之腦部電腦斷層（non-contrast CT）檢查結果如下圖①，經顯影劑造影之腦部電腦斷層如下圖②。於圖②中箭頭所指的小白點，其名稱及意義為何？",
    "o": [
     "spot sign；代表中風容易惡化且預後較差",
     "lentiform nucleus sign；代表中風發生於基底核的小血管",
@@ -656,11 +656,11 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "關於急性缺血性腦中風病人使用靜脈血栓溶解劑，組織胞漿素原活化劑（tissue plasminogen activator, tPA）治 療的敘述，下列何者錯誤？",
+   "q": "關於急性缺血性腦中風病人使用靜脈血栓溶解劑，組織胞漿素原活化劑（tissue plasminogen activator, tPA）治療的敘述，下列何者錯誤？",
    "o": [
     "在發病4.5小時內使用可以增加功能回復的比率",
     "治療前須確認腦部電腦斷層沒有顱內出血",
-    "對正在服用非維他命K口服抗凝血劑（non-vitamin K oral anticoagulants）的病人，要先抽血確認凝血功能在 正常值範圍，才可以使用",
+    "對正在服用非維他命K口服抗凝血劑（non-vitamin K oral anticoagulants）的病人，要先抽血確認凝血功能在正常值範圍，才可以使用",
     "如果懷疑是因為主動脈剝離（aortic dissection）所導致的急性腦中風症狀，絕對禁止使用"
    ],
    "a": 2,
@@ -670,7 +670,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "8歲男童由父母帶來求診，主訴經常出現短暫性的恍神，一天可以發作上百次，每次只持續約10秒。病人智力 正常，腦部電腦斷層和磁振造影無異常發現，腦波出現規律之全面性3Hz棘慢波複合波（spike–and–slow– wave），下列何種藥物最適合使用？",
+   "q": "8歲男童由父母帶來求診，主訴經常出現短暫性的恍神，一天可以發作上百次，每次只持續約10秒。病人智力正常，腦部電腦斷層和磁振造影無異常發現，腦波出現規律之全面性3Hz棘慢波複合波（spike–and–slow– wave），下列何種藥物最適合使用？",
    "o": [
     "valproic acid",
     "levetiracetam",
@@ -684,7 +684,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "58歲男性，常被妻子抱怨幾乎每晚睡覺時鼾聲大作，而且鼾聲消失十幾秒後，突然又大聲喘息。他自覺不管 睡多久，早晨醒來都沒有睡飽，且經常頭痛，白天工作時也常打瞌睡。下列何者與他的臨床診斷最沒有關 係？",
+   "q": "58歲男性，常被妻子抱怨幾乎每晚睡覺時鼾聲大作，而且鼾聲消失十幾秒後，突然又大聲喘息。他自覺不管睡多久，早晨醒來都沒有睡飽，且經常頭痛，白天工作時也常打瞌睡。下列何者與他的臨床診斷最沒有關係？",
    "o": [
     "肥胖",
     "高血壓",
@@ -698,7 +698,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "45歲女性，自15歲左右就偶爾頭痛。發作時常從下午持續到睡覺。發作位置在雙側，劇痛，常合併噁心想 吐，畏光怕吵，需要躺下休息，身體活動會加劇頭痛。近十年來頭痛皆以止痛糖漿自行治療。近二年來頭痛 越來越頻繁，幾乎兩、三天就得喝半瓶止痛糖漿。因近三個月來幾乎天天頭痛而來就診。下列敘述何者最適 當？",
+   "q": "45歲女性，自15歲左右就偶爾頭痛。發作時常從下午持續到睡覺。發作位置在雙側，劇痛，常合併噁心想吐，畏光怕吵，需要躺下休息，身體活動會加劇頭痛。近十年來頭痛皆以止痛糖漿自行治療。近二年來頭痛越來越頻繁，幾乎兩、三天就得喝半瓶止痛糖漿。因近三個月來幾乎天天頭痛而來就診。下列敘述何者最適當？",
    "o": [
     "此病人之診斷應為緊縮型頭痛（tension-type headache）",
     "此病人之診斷應為叢發性頭痛（cluster headache）",
@@ -712,7 +712,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "68 歲女性主訴記憶力不佳，目前日常生活可自理，仍可擔任志工工作。她沒有憂鬱或是焦慮的症狀。她的蒙 特利爾認知評估（Montreal Cognitive Assessment）得分23分（滿分30分），其中五項物品回想她都無法記起 來，腦部磁振造影掃描結果正常。她最可能的診斷是：",
+   "q": "68 歲女性主訴記憶力不佳，目前日常生活可自理，仍可擔任志工工作。她沒有憂鬱或是焦慮的症狀。她的蒙特利爾認知評估（Montreal Cognitive Assessment）得分23分（滿分30分），其中五項物品回想她都無法記起來，腦部磁振造影掃描結果正常。她最可能的診斷是：",
    "o": [
     "正常老化（normal aging）",
     "輕度認知障礙（mild cognitive impairment）",
@@ -726,7 +726,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "59歲男性因為姿勢性低血壓暈倒多次，他同時還有動作遲緩、步態不穩及性功能障礙問題，他的腦部磁振造 影掃描結果如下圖，下列何者為最可能的診斷？",
+   "q": "59歲男性因為姿勢性低血壓暈倒多次，他同時還有動作遲緩、步態不穩及性功能障礙問題，他的腦部磁振造影掃描結果如下圖，下列何者為最可能的診斷？",
    "o": [
     "行為變異型額顳葉失智症（behavioral variant frontotemporal dementia）",
     "阿茲海默氏病（Alzheimer disease）",
@@ -783,7 +783,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "55歲男性，主訴漸進性全身無力兩年，神經學檢查發現舌頭顫動（tongue fasciculation）、口齒不清、吞嚥困 難、四肢肌肉萎縮，無感覺異常，四肢深部肌腱反射增強，最可能罹患何種疾病？",
+   "q": "55歲男性，主訴漸進性全身無力兩年，神經學檢查發現舌頭顫動（tongue fasciculation）、口齒不清、吞嚥困難、四肢肌肉萎縮，無感覺異常，四肢深部肌腱反射增強，最可能罹患何種疾病？",
    "o": [
     "多次腦中風（multi-infarction）",
     "頸部椎間盤突出（cervical herniated intervertebral disc）",
@@ -811,7 +811,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是視神經脊髓炎（neuromyelitis optica spectrum disorder, NMOSD）病人常見的共病症 （comorbidity）之一？",
+   "q": "下列何者不是視神經脊髓炎（neuromyelitis optica spectrum disorder, NMOSD）病人常見的共病症（comorbidity）之一？",
    "o": [
     "重症肌無力（myasthenia gravis）",
     "胸腺瘤（thymoma）",
@@ -858,7 +858,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
     "患者之第一等親罹患思覺失調症的機率較一般人高10倍",
     "同卵雙胞胎罹病的機率約50%，顯示除了遺傳外仍有環境因素之影響",
     "女性患者發病較早，預後較不佳",
-    "治療阻抗型之思覺失調症且對其他藥物反應不佳的患者可考慮clozapine治療，也可降低自殺風險，但有許多 副作用，如體重增加、血糖血脂異常等代謝副作用"
+    "治療阻抗型之思覺失調症且對其他藥物反應不佳的患者可考慮clozapine治療，也可降低自殺風險，但有許多副作用，如體重增加、血糖血脂異常等代謝副作用"
    ],
    "a": 2,
    "exp": "✅ (C) 女性患者發病較早、預後較不佳（最不適當）：兩項都相反——女性的發病年齡比男性晚約 4 至 5 歲（可能與雌激素的保護作用有關），且整體預後較男性為佳。\n❌ (A) 第一等親罹病機率較一般人高約 10 倍：正確。\n❌ (B) 同卵雙胞胎一致率約 50%，顯示仍有環境因素：正確。\n❌ (D) 治療阻抗型可考慮 clozapine，可降低自殺風險但有代謝副作用：正確（另需監測顆粒性白血球缺乏症）。\n📚 出處：Sadock《Kaplan & Sadock's Synopsis of Psychiatry》第 12 版，思覺失調症章。"
@@ -869,7 +869,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "type": "single",
    "q": "有關治療抗精神病藥物之副作用，下列敘述何者最不適當？",
    "o": [
-    "合併糖尿病之個案若使用β-接受器阻斷propranolol來緩解靜坐不能（akathisia）時，可能會影響對低血糖應 有之生理反應",
+    "合併糖尿病之個案若使用β-接受器阻斷propranolol來緩解靜坐不能（akathisia）時，可能會影響對低血糖應有之生理反應",
     "哺乳婦女使用β-接受器阻斷propranolol應注意此藥物會經由乳汁分泌",
     "trihexyphenidyl用於減輕藥物引起之帕金森氏症，此藥物無濫用的風險",
     "trihexyphenidyl使用會惡化隅角閉鎖性青光眼與攝護腺肥大"
@@ -895,7 +895,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列何種治療模式或藥物可用於治療疼痛疾患（pain disorder）？①生理回饋（biofeedback） ②神經阻斷術 （nerve blocks） ③抗憂鬱藥（antidepressants） ④催眠（hypnosis）",
+   "q": "下列何種治療模式或藥物可用於治療疼痛疾患（pain disorder）？①生理回饋（biofeedback） ②神經阻斷術（nerve blocks） ③抗憂鬱藥（antidepressants） ④催眠（hypnosis）",
    "o": [
     "僅①③",
     "僅②④",
@@ -909,7 +909,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "抗憂鬱劑（antidepressants），例如selective serotonin reuptake inhibitors（SSRIs）或serotonin norepinephrine reuptake inhibitors（SNRIs）等，除了用於憂鬱症的治療外，還可用於治療下列何者？①疼痛症（pain disorder） ②泛焦慮症（generalized anxiety disorder） ③恐慌症（panic disorder） ④雙相情緒障礙症躁期 （bipolar mania）",
+   "q": "抗憂鬱劑（antidepressants），例如selective serotonin reuptake inhibitors（SSRIs）或serotonin norepinephrine reuptake inhibitors（SNRIs）等，除了用於憂鬱症的治療外，還可用於治療下列何者？①疼痛症（pain disorder） ②泛焦慮症（generalized anxiety disorder） ③恐慌症（panic disorder） ④雙相情緒障礙症躁期（bipolar mania）",
    "o": [
     "僅①③",
     "僅②④",
@@ -923,7 +923,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "吳小姐，22歲，墮胎後發現男友移情別戀，被雙親嚴厲指責後離家出走，忘記如何回家，深夜被路人發現送 至警察局再轉送醫院急診，血液和神經影像檢測皆無異常，下列何者是最有可能的診斷？",
+   "q": "吳小姐，22歲，墮胎後發現男友移情別戀，被雙親嚴厲指責後離家出走，忘記如何回家，深夜被路人發現送至警察局再轉送醫院急診，血液和神經影像檢測皆無異常，下列何者是最有可能的診斷？",
    "o": [
     "中風",
     "適應障礙症",
@@ -941,7 +941,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "o": [
     "神經質（neuroticism）的特質會隨著年紀變化",
     "大腦重量會減少，腦室會變寬",
-    "到了最老的老年期（oldest-old），個性的外向性（extroversion）會輕微減弱，隨和性（agreeableness）會輕 微增加",
+    "到了最老的老年期（oldest-old），個性的外向性（extroversion）會輕微減弱，隨和性（agreeableness）會輕微增加",
     "老年人的孤立感增加時，會增加罹患憂鬱的風險"
    ],
    "a": 0,
@@ -951,12 +951,12 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "長期酗酒後，若突然中斷或減少飲酒，有可能會出現酒精戒斷譫妄（alcohol withdrawal delirium），有關其臨 床現象與處理上，下列敘述何者最不適當？",
+   "q": "長期酗酒後，若突然中斷或減少飲酒，有可能會出現酒精戒斷譫妄（alcohol withdrawal delirium），有關其臨床現象與處理上，下列敘述何者最不適當？",
    "o": [
     "是一種醫療急症（medical emergency），若未於急症期治療，會有約20%的致死（mortality）率",
     "致死原因多和併發或並存的身體疾病有關，如肺炎、腎病、肝病變或心臟衰竭",
     "首選預防戒斷用藥是抗精神病劑（antipsychotics）",
-    "雖然患者可能會呈現出十分激動或暴力行為，應儘量避免身體約束，以避免其對抗約束時呈現的體力過支 （a dangerous level of exhaustion）"
+    "雖然患者可能會呈現出十分激動或暴力行為，應儘量避免身體約束，以避免其對抗約束時呈現的體力過支（a dangerous level of exhaustion）"
    ],
    "a": 2,
    "exp": "✅ (C) 首選預防戒斷用藥是抗精神病劑（最不適當）：酒精戒斷的第一線用藥是「苯二氮平類」——它與酒精同樣作用於 γ-胺基丁酸 A 型受體，可交叉耐受並預防癲癇；抗精神病劑會降低癲癇閾值，只作為嚴重幻覺時的輔助。\n❌ (A) 是醫療急症，未治療致死率約 20%：正確。\n❌ (B) 致死原因多與併存的身體疾病有關：正確。\n❌ (D) 應儘量避免身體約束以免體力過度耗損：正確，且約束會加重躁動。\n📚 出處：Sadock《Kaplan & Sadock's Synopsis of Psychiatry》第 12 版，酒精相關障礙症章。"
@@ -965,7 +965,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "Gerstmann syndrome是因為左側大腦受損產生的症候群，症狀之一是對講出手指的名稱有困難，下列何者為此 症狀的名稱？",
+   "q": "Gerstmann syndrome是因為左側大腦受損產生的症候群，症狀之一是對講出手指的名稱有困難，下列何者為此症狀的名稱？",
    "o": [
     "手指失語（finger aphasia）",
     "手指失用（finger apraxia）",
@@ -979,7 +979,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "72歲男性糖尿病患者，過去無菸酒史或鎮靜安眠藥物之使用，於接受白內障手術後當晚，出現視幻覺、情緒 驚恐、坐立難安，以致於入睡困難；隔天開始有注意力不集中，且視幻覺又加重。下列何種藥物，對此患者 症狀改善效果較好？",
+   "q": "72歲男性糖尿病患者，過去無菸酒史或鎮靜安眠藥物之使用，於接受白內障手術後當晚，出現視幻覺、情緒驚恐、坐立難安，以致於入睡困難；隔天開始有注意力不集中，且視幻覺又加重。下列何種藥物，對此患者症狀改善效果較好？",
    "o": [
     "haloperidol",
     "lithium",
@@ -997,7 +997,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "o": [
     "ADHD個案單純接受藥物治療，ADHD的症狀並不會明顯改善",
     "若個案合併焦慮與憂鬱症狀，同時接受藥物與社會心理行為治療者，會比單純使用藥物改善更顯著",
-    "ADHD的藥物治療選擇有精神刺激劑（stimulants）與非精神刺激劑（non-stimulants）兩種，其中精神刺激劑 具有高成癮性，因此是作為最後一線的治療選擇",
+    "ADHD的藥物治療選擇有精神刺激劑（stimulants）與非精神刺激劑（non-stimulants）兩種，其中精神刺激劑具有高成癮性，因此是作為最後一線的治療選擇",
     "α-agonist類藥物（例如clonidine）有惡化抽搐症（tic disorders）的疑慮，因此不宜處方給合併有抽動症的 ADHD個案"
    ],
    "a": 1,
@@ -1021,7 +1021,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "有關人格障礙症個案的防衛機轉（defensive mechanism），下列敘述何者最適當？ ①從想像的朋友獲得心理慰藉，是幻想（fantasy） ②和親密伴侶激烈爭吵後，突然忘記自己是誰，是解離（dissociation） ③每次醫師問到過往經驗，個案都不帶感情地詳細描述每一次被父母不良對待的經過和細節，是情感抽離 （isolation of affect） ④在醫療過程不想付出努力，指責醫師不專業導致治療成效有限，是投射（projection）",
+   "q": "有關人格障礙症個案的防衛機轉（defensive mechanism），下列敘述何者最適當？ ①從想像的朋友獲得心理慰藉，是幻想（fantasy） ②和親密伴侶激烈爭吵後，突然忘記自己是誰，是解離（dissociation） ③每次醫師問到過往經驗，個案都不帶感情地詳細描述每一次被父母不良對待的經過和細節，是情感抽離（isolation of affect） ④在醫療過程不想付出努力，指責醫師不專業導致治療成效有限，是投射（projection）",
    "o": [
     "僅①③",
     "僅①②④",
@@ -1064,7 +1064,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "60歲女性因頭痛到急診就醫，根據所附頭部電腦斷層（CT）與電腦斷層血管造影（CTA）影像判斷，下列敘 述何者正確？",
+   "q": "60歲女性因頭痛到急診就醫，根據所附頭部電腦斷層（CT）與電腦斷層血管造影（CTA）影像判斷，下列敘述何者正確？",
    "o": [
     "診斷為前交通動脈瘤破裂",
     "治療方式包括經動脈栓塞或是外科手術",
@@ -1079,7 +1079,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "40歲男性，酒精性肝硬化病人，每天喝200 mL的58%高粱酒，已經30小時未曾再進食或喝酒，現在出現有情 緒不穩且躁動、頭痛、血壓高，偶而會有癲癇發作，下列敘述何者最正確？",
+   "q": "40歲男性，酒精性肝硬化病人，每天喝200 mL的58%高粱酒，已經30小時未曾再進食或喝酒，現在出現有情緒不穩且躁動、頭痛、血壓高，偶而會有癲癇發作，下列敘述何者最正確？",
    "o": [
     "治療此病人第一線選擇是benzodiazepine",
     "此病人持續性產生癲癇時，過去沒有頭部病灶時，可以使用phenytoin來治療",
@@ -1121,7 +1121,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "年輕夫妻懷孕20週，胎兒超音波診斷為單純的左側唇裂，羊水染色體與基因晶片檢查無異常發現，然而夫妻 要求終止懷孕。下列敘述何者最不恰當？",
+   "q": "年輕夫妻懷孕20週，胎兒超音波診斷為單純的左側唇裂，羊水染色體與基因晶片檢查無異常發現，然而夫妻要求終止懷孕。下列敘述何者最不恰當？",
    "o": [
     "倘若生育單邊唇裂寶寶會影響夫妻的精神健康狀態，應尊重夫妻之決定",
     "遺傳諮詢時應說明單邊唇裂的治療成效，給予心理支持，並討論終止懷孕是否有必要",
@@ -1135,7 +1135,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med4'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "B醫師剛經歷一段痛苦的離婚過程。A醫師最近發現B醫師的行為怪異，疑似有藥物濫用的情形，在談話中獲 得證實。B醫師要求A醫師幫忙保守秘密，稱這只是過渡時間罷了。A醫師勸B醫師應儘快尋求幫助、接受治 療，但B醫師表示不需要。有一天，A和B醫師的主管察覺有異，特別來問A醫師：「B醫師怎麼了？」依照醫 師倫理守則，有關A醫師之回應，下列何者最適當？",
+   "q": "B醫師剛經歷一段痛苦的離婚過程。A醫師最近發現B醫師的行為怪異，疑似有藥物濫用的情形，在談話中獲得證實。B醫師要求A醫師幫忙保守秘密，稱這只是過渡時間罷了。A醫師勸B醫師應儘快尋求幫助、接受治療，但B醫師表示不需要。有一天，A和B醫師的主管察覺有異，特別來問A醫師：「B醫師怎麼了？」依照醫師倫理守則，有關A醫師之回應，下列何者最適當？",
    "o": [
     "醫師有保密的倫理義務，B醫師雖涉及藥物濫用，仍必須為其保密",
     "三緘其口，因讓主管知道後，反而陷主管於處分或不處分的兩難，所以還是不要讓主管為難",

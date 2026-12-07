@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "嚴重外傷之病患，術後需要足量營養補充，以維持各項生理功能與組織復原。營養補充是否足夠，可藉由下列各種生化檢定來 評估，何者除外？",
+   "q": "嚴重外傷之病患，術後需要足量營養補充，以維持各項生理功能與組織復原。營養補充是否足夠，可藉由下列各種生化檢定來評估，何者除外？",
    "o": [
     "白蛋白（albumin）",
     "球蛋白（globulin）",
@@ -215,7 +215,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "根據Hunt and Hess SAH classification，一個蜘蛛膜下腔出血（SAH）病人，臨床上只有輕微頭痛及輕微頸部僵硬，且無其他 神經學檢查異常（focal neurological deficit），其grade應為下列何者？",
+   "q": "根據Hunt and Hess SAH classification，一個蜘蛛膜下腔出血（SAH）病人，臨床上只有輕微頭痛及輕微頸部僵硬，且無其他神經學檢查異常（focal neurological deficit），其grade應為下列何者？",
    "o": [
     "1",
     "2",
@@ -287,10 +287,10 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "type": "single",
    "q": "下列關於燒燙傷深度（burn depths）的判斷，下列敘述何者錯誤？",
    "o": [
-    "國中生到海水浴場玩，被太陽曬傷造成背部發紅及疼痛。發紅的皮膚受到壓迫會變白（blanch to the touch），壓力釋放後又 變紅。這是一度燒燙傷",
+    "國中生到海水浴場玩，被太陽曬傷造成背部發紅及疼痛。發紅的皮膚受到壓迫會變白（blanch to the touch），壓力釋放後又變紅。這是一度燒燙傷",
     "老人家燒熱水洗澡。水太熱又忘了加冷水。一腳踏進浴缸的熱水裡被燙傷。患處皮膚蒼白、起水泡、受到壓迫不變色（do not blanch to touch），但是碰觸尖細物品仍會疼痛（painful to pinprick）。這是淺二度燒燙傷",
-    "機車騎士出車禍。小腿遠端內側被灼熱的排氣管壓住造成灼傷。患處皮膚形成不痛的皮革狀焦痂（leathery eschar），這是 三度燒燙傷",
-    "情侶分手，女方極度沮喪而燒炭自殺。女方昏迷後被發現，送醫成功挽回生命。但患者在燒炭昏迷的過程中，右腳太靠近炭 火，連肌肉都被烤焦了。這是四度燒燙傷"
+    "機車騎士出車禍。小腿遠端內側被灼熱的排氣管壓住造成灼傷。患處皮膚形成不痛的皮革狀焦痂（leathery eschar），這是三度燒燙傷",
+    "情侶分手，女方極度沮喪而燒炭自殺。女方昏迷後被發現，送醫成功挽回生命。但患者在燒炭昏迷的過程中，右腳太靠近炭火，連肌肉都被烤焦了。這是四度燒燙傷"
    ],
    "a": 1,
    "exp": "✅ (B) 錯誤：皮膚「蒼白、壓之不變色」代表微血管網已被破壞，屬「深」二度（深部部分皮層）燒傷——淺二度的特徵是紅潤、壓之會變白、劇痛且水疱飽滿。\n❌ (A) 正確：只有紅與痛、壓之變白且無水疱，是一度（表皮）燒傷。\n❌ (C) 正確：無痛的皮革狀焦痂代表神經末梢已被破壞，是三度（全皮層）燒傷。\n❌ (D) 正確：深及肌肉甚至骨骼者為四度燒傷。\n📚 出處：ATLS Student Course Manual, 10th ed.（Burn depth）；Schwartz's, 11th ed., Ch. Burns。"
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "下列關於心臟瓣膜疾病，何者正確？①暈厥（syncope）為重度主動脈瓣狹窄之手術適應症之一 ②僧帽瓣修補術可用於擴張 性心肌症（dilated cardiomyopathy）患者的手術治療 ③心臟移植手術可用於心臟瓣膜疾病患的手術治療 ④僧帽瓣修補的 手術死亡率比僧帽瓣置換術的手術死亡率高",
+   "q": "下列關於心臟瓣膜疾病，何者正確？①暈厥（syncope）為重度主動脈瓣狹窄之手術適應症之一 ②僧帽瓣修補術可用於擴張性心肌症（dilated cardiomyopathy）患者的手術治療 ③心臟移植手術可用於心臟瓣膜疾病患的手術治療 ④僧帽瓣修補的手術死亡率比僧帽瓣置換術的手術死亡率高",
    "o": [
     "①②③",
     "僅①③",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "有關大動脈轉位伴隨正常心室中隔（transposition of great arteries with intact ventricular septum）之敘述，下列何者正確？ ①prostaglandin E1靜脈輸注可增加肺動脈血流量 ②心房中隔氣球打洞術（balloon atrial septostomy）無法改善動脈血氧飽 和度（oxygen saturation） ③大動脈移轉手術（arterial switch operation）之最佳時機為出生後一至二星期內 ④手術前確 實瞭解冠狀動脈之分布情況是大動脈移轉手術的成敗關鍵",
+   "q": "有關大動脈轉位伴隨正常心室中隔（transposition of great arteries with intact ventricular septum）之敘述，下列何者正確？ ①prostaglandin E1靜脈輸注可增加肺動脈血流量 ②心房中隔氣球打洞術（balloon atrial septostomy）無法改善動脈血氧飽和度（oxygen saturation） ③大動脈移轉手術（arterial switch operation）之最佳時機為出生後一至二星期內 ④手術前確實瞭解冠狀動脈之分布情況是大動脈移轉手術的成敗關鍵",
    "o": [
     "①②",
     "①③",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "有關adenoid cystic carcinoma of lung之敘述，下列何者正確？①大部分發生於肺周邊組織 ②大部分腫瘤的治療以局部氣管 手術切除即可 ③大部分腫瘤都是以局部生長緩慢的氣管支氣管病灶為表現 ④腫瘤絕不會有遠端轉移的現象",
+   "q": "有關adenoid cystic carcinoma of lung之敘述，下列何者正確？①大部分發生於肺周邊組織 ②大部分腫瘤的治療以局部氣管手術切除即可 ③大部分腫瘤都是以局部生長緩慢的氣管支氣管病灶為表現 ④腫瘤絕不會有遠端轉移的現象",
    "o": [
     "①②",
     "②③④",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "關於食道弛緩不能（esophageal achalasia）的外科手術，下列何者正確？①可經由開胸與開腹手術施行 ②大部分必須施行 食道切除與重建手術才能解決吞嚥困難的問題 ③下食道括約肌的肌肉切開術是最常使用的方法 ④胃底折疊手術 （fundoplication） 有助於減少術後胃液逆流的產生",
+   "q": "關於食道弛緩不能（esophageal achalasia）的外科手術，下列何者正確？①可經由開胸與開腹手術施行 ②大部分必須施行食道切除與重建手術才能解決吞嚥困難的問題 ③下食道括約肌的肌肉切開術是最常使用的方法 ④胃底折疊手術 （fundoplication） 有助於減少術後胃液逆流的產生",
    "o": [
     "①②③",
     "①②④",
@@ -471,7 +471,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "o": [
     "致病原因（pathogenesis) 包括幽門螺旋桿菌感染（Helicobacter pylori infection），非類固醇性抗發炎藥（nonsteroidal anti- inflammatory drugs，NSAID）及胃酸（gastric acid）",
     "90%的十二指腸潰瘍（duodenal ulcer）及75%的胃潰瘍（gastric ulcer）是和幽門螺旋桿菌感染（Helicobacter pylori infection）有關",
-    "胃潰瘍的病人較常見的分泌異常（secretory abnormalities）有重碳酸鹽分泌減少（decreased bicarbonate secretion），夜 間胃酸分泌增加 （increased nocturnal acid secretion）及日間胃酸分泌增加（increased daytime acid secretion）",
+    "胃潰瘍的病人較常見的分泌異常（secretory abnormalities）有重碳酸鹽分泌減少（decreased bicarbonate secretion），夜間胃酸分泌增加 （increased nocturnal acid secretion）及日間胃酸分泌增加（increased daytime acid secretion）",
     "胃酸過度分泌（gastric acid hypersecretion）在type II及type III的胃潰瘍病人比type I及type IV的胃潰瘍病人較常見"
    ],
    "a": 2,
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "戴先生最近覺得腹部間歇性腹痛，並有呼吸急促的現象，抽血檢查血色素為7 mg/dL，胃內視鏡檢查發現一潰瘍腫瘤且切片檢 查證實為胃腸間質瘤（gastrointestinal stromal tumor，GIST）。下列敘述何者正確？",
+   "q": "戴先生最近覺得腹部間歇性腹痛，並有呼吸急促的現象，抽血檢查血色素為7 mg/dL，胃內視鏡檢查發現一潰瘍腫瘤且切片檢查證實為胃腸間質瘤（gastrointestinal stromal tumor，GIST）。下列敘述何者正確？",
    "o": [
     "手術切除範圍包括部分胃切除與局部淋巴清除",
     "胃腸間質瘤淋巴轉移的機率約20%",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "50歲劉先生因胃癌，1個半月前接受根除性次全胃切除手術（radical subtotal gastrectomy & Billroth-II gastrojejunostomy, ante-colic，病理檢查為T2b N1M0。恢復過程順利，術後10天出院。兩天前腹部不適，3小時前開始腹痛加劇及嘔吐，急診時 生命徵象穩定，但冒冷汗。身體檢查上腹部有明顯壓痛，疑似觸摸到腹部腫塊，腸蠕動增加，除serum amylase 867 U/L， WBC 16290 /mm³外，血液檢查正常。放入鼻胃管後只有少量胃液回流，此時最可能的診斷為何？",
+   "q": "50歲劉先生因胃癌，1個半月前接受根除性次全胃切除手術（radical subtotal gastrectomy & Billroth-II gastrojejunostomy, ante-colic，病理檢查為T2b N1M0。恢復過程順利，術後10天出院。兩天前腹部不適，3小時前開始腹痛加劇及嘔吐，急診時生命徵象穩定，但冒冷汗。身體檢查上腹部有明顯壓痛，疑似觸摸到腹部腫塊，腸蠕動增加，除serum amylase 867 U/L， WBC 16290 /mm³外，血液檢查正常。放入鼻胃管後只有少量胃液回流，此時最可能的診斷為何？",
    "o": [
     "gastric cancer recurrence",
     "anastomotic leakage",
@@ -621,11 +621,11 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "王女士現年47歲，有乳癌的家族病史，最近接受衛生所安排乳癌篩檢。檢查後接到回信告知左側乳房有異常結果，邀請她到醫 院接受進一步檢查。王女士到外科門診，她和醫師對檢查結果提出相關問題討論，下列敘述何者錯誤？",
+   "q": "王女士現年47歲，有乳癌的家族病史，最近接受衛生所安排乳癌篩檢。檢查後接到回信告知左側乳房有異常結果，邀請她到醫院接受進一步檢查。王女士到外科門診，她和醫師對檢查結果提出相關問題討論，下列敘述何者錯誤？",
    "o": [
     "乳房攝影檢查通常包含兩種檢視影像，其一為craniocaudal view，另一為mediolateral oblique view",
     "數位式的乳房攝影相較傳統式的優點，主要是能加強判讀乳房緻密的年輕族群",
-    "乳房超音波檢查可以判斷病灶是否為實質性（solid）或囊狀性（cystic），也可以判斷病灶的外型，因此乳房超音波成為無 症狀婦女篩檢乳癌的影像檢查首選",
+    "乳房超音波檢查可以判斷病灶是否為實質性（solid）或囊狀性（cystic），也可以判斷病灶的外型，因此乳房超音波成為無症狀婦女篩檢乳癌的影像檢查首選",
     "乳房磁振照影檢查則對乳房緻密的年輕患者評估病灶，如侵襲性小葉癌（invasive lobular carcinoma）的範圍很有助益"
    ],
    "a": 2,
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "35歲女性乳癌，接受乳房改良性根除性乳房切除術（modified radical mastectomy）後的病理報告為T1N2M0女性荷爾蒙接受 器（estrogen receptor，ER） 陰性，黃體素荷爾蒙接受器（progesterone receptor，PR）陰性，HER-2/neu陽性，下列何者 是最適合的治療？",
+   "q": "35歲女性乳癌，接受乳房改良性根除性乳房切除術（modified radical mastectomy）後的病理報告為T1N2M0女性荷爾蒙接受器（estrogen receptor，ER） 陰性，黃體素荷爾蒙接受器（progesterone receptor，PR）陰性，HER-2/neu陽性，下列何者是最適合的治療？",
    "o": [
     "不需治療",
     "只需要放射線治療",
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "有一個十個月大的男嬰，持續有嘔吐及間歇性的哭鬧；醫師檢查後發現有腹脹並在右下腹有一可觸摸到的腫塊。最可能的診斷 是：",
+   "q": "有一個十個月大的男嬰，持續有嘔吐及間歇性的哭鬧；醫師檢查後發現有腹脹並在右下腹有一可觸摸到的腫塊。最可能的診斷是：",
    "o": [
     "闌尾炎破裂形成腫塊",
     "腸扭轉不全（malrotation）",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "14歲男孩主訴於右大腿出現逐漸長大的腫瘤約一年。病史詢問發現局部有痛感，尤其久站後疼痛明顯，經診斷為肌肉內血管瘤 （intramuscular hemangioma）。有關診斷、預後及處置之敘述，下列何者最正確？",
+   "q": "14歲男孩主訴於右大腿出現逐漸長大的腫瘤約一年。病史詢問發現局部有痛感，尤其久站後疼痛明顯，經診斷為肌肉內血管瘤（intramuscular hemangioma）。有關診斷、預後及處置之敘述，下列何者最正確？",
    "o": [
     "大部分腫瘤還會繼續增大造成肢體變形",
     "往往需要手術切除以解決疼痛",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "58歲女性病患，跌倒後導致右側遠端橈骨骨折（distal radius fracture），在急診室接受閉鎖式復位（closed reduction）後， 以X光檢查復位情形。下列何者不是遠端橈骨骨折復位後可接受的放射參數（radiographic parameters）？",
+   "q": "58歲女性病患，跌倒後導致右側遠端橈骨骨折（distal radius fracture），在急診室接受閉鎖式復位（closed reduction）後，以X光檢查復位情形。下列何者不是遠端橈骨骨折復位後可接受的放射參數（radiographic parameters）？",
    "o": [
     "患側的橈長（radial length）和健側相比，其差異在2mm以內",
     "患側的關節內降差（intra-articular step-off）小於2mm",
@@ -821,7 +821,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "o": [
     "根據Gustilo-Anderson分類，開放性傷口小於1公分，同時沒有嚴重的軟組織傷害者，為 type III injury",
     "所有的開放性骨折病患送至急診時，在完成初步傷口清洗後，骨科醫師應在第一時間在急診做傷口探查、清創及縫合；即便1 小時內即可安排手術，也不可拖延到手術室後才行清創",
-    "傷口沖洗、清創及抗生素治療是預防開放性骨折後發生感染最重要的處理原則。若傷口清創不完全，靠大量抗生素的使用可 完全避免感染的發生",
+    "傷口沖洗、清創及抗生素治療是預防開放性骨折後發生感染最重要的處理原則。若傷口清創不完全，靠大量抗生素的使用可完全避免感染的發生",
     "對於type I及type II開放性骨折，在急診室時可選用第一代頭孢菌素（first-generation cephalosporins）治療；對於typeIII開 放性骨折建議再加上氨基配醣體類抗生素（aminoglycosides）"
    ],
    "a": 3,
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "35歲男性從高處跌落，造成背部嚴重疼痛及下肢無力，且從身體乳線（nipple line）以下有感覺異常情形。初步診斷為脊椎骨 折脊髓損傷。經理學檢查，此患者最可能的脊髓損傷部位？",
+   "q": "35歲男性從高處跌落，造成背部嚴重疼痛及下肢無力，且從身體乳線（nipple line）以下有感覺異常情形。初步診斷為脊椎骨折脊髓損傷。經理學檢查，此患者最可能的脊髓損傷部位？",
    "o": [
     "第四胸椎（T4）",
     "第八胸椎（T8）",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "10歲男童從滑梯跌落以左膝著地，由於膝部疼痛腫脹，父母帶他來急診求診，並接受X光檢查，由此X光影像，顯示他發生了 何種的生長板傷害？",
+   "q": "10歲男童從滑梯跌落以左膝著地，由於膝部疼痛腫脹，父母帶他來急診求診，並接受X光檢查，由此X光影像，顯示他發生了何種的生長板傷害？",
    "o": [
     "Salter-Harris第一型",
     "Salter-Harris第二型",
@@ -874,7 +874,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "45歲男性，5年前接受右側第四、五腰椎椎間盤突出切除手術，近一個月來，右側坐骨神經痛復發。初步診斷為椎間盤突出復 發或硬膜上神經粘黏。下列何項檢查，最能區別此兩者？",
+   "q": "45歲男性，5年前接受右側第四、五腰椎椎間盤突出切除手術，近一個月來，右側坐骨神經痛復發。初步診斷為椎間盤突出復發或硬膜上神經粘黏。下列何項檢查，最能區別此兩者？",
    "o": [
     "電腦斷層加顯影劑檢查（computed tomography with contrast enhancement）",
     "電腦斷層加椎間盤造影檢查（computed tomographic discography）",
@@ -893,7 +893,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
     "成人骨髓炎最常見的原因是血行性感染（hematogenous infection）",
     "當細菌在骨內形成菌落繁殖會破壞骨組織的血液循環，產生壞死，稱為包殼骨（involucrum）",
     "慢性骨髓炎的病人，其血中白血球大多會超過 12000/mm³",
-    "對於靜脈注射毒癮者感染骨髓炎，優先考慮的致病菌種分別為金黃色葡萄球菌（Staphylococcus aureus），綠膿桿菌 （Pseudomonas aeruginosa）和格蘭氏陰性菌（gram-negative organisms）"
+    "對於靜脈注射毒癮者感染骨髓炎，優先考慮的致病菌種分別為金黃色葡萄球菌（Staphylococcus aureus），綠膿桿菌（Pseudomonas aeruginosa）和格蘭氏陰性菌（gram-negative organisms）"
    ],
    "a": 3,
    "exp": "✅ (D) 靜脈注射毒癮者的骨髓炎，除金黃色葡萄球菌外，「綠膿桿菌與其他革蘭氏陰性菌」的比例明顯高於一般人（且好發於中軸骨如脊椎、胸鎖關節與薦腸關節）。\n❌ (A) 血行性感染是「兒童」骨髓炎的主要途徑；成人以外傷、手術或鄰近感染蔓延為主。\n❌ (B) 敘述張冠李戴：壞死的骨頭稱為「死骨（sequestrum）」，包殼骨是外圍新生的骨殼。\n❌ (C) 慢性骨髓炎的白血球「多半正常」，發炎指數也可能只輕度上升，這正是它容易被忽略的原因。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Osteomyelitis；Campbell's Operative Orthopaedics。"
@@ -916,7 +916,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "一位懷孕30週婦女有尿路結石過去病史，因左側腰痛至急診求診，腎臟超音波呈現左側腎臟水腫，醫師診斷為疑似左側輸尿管 結石，下列何者不是適當的處置？",
+   "q": "一位懷孕30週婦女有尿路結石過去病史，因左側腰痛至急診求診，腎臟超音波呈現左側腎臟水腫，醫師診斷為疑似左側輸尿管結石，下列何者不是適當的處置？",
    "o": [
     "體外震波碎石術",
     "半身麻醉下施行輸尿管鏡碎石術",
@@ -988,7 +988,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "type": "single",
    "q": "有關多囊腎（polycystic kidney）之敘述，下列何者錯誤？",
    "o": [
-    "於新生兒時期就診斷出來的，多是自體隱性（autosomal recessive）的多囊腎。自體顯性（autosomal dominant）的多囊腎 則多在30到50歲才被確認",
+    "於新生兒時期就診斷出來的，多是自體隱性（autosomal recessive）的多囊腎。自體顯性（autosomal dominant）的多囊腎則多在30到50歲才被確認",
     "自體隱性多囊腎與第6對染色體上的PKHD1基因有關",
     "自體顯性多囊腎與PKD1基因和PKD2基因有關，PKD1基因在第16對染色體，而PKD2基因在第4對染色體",
     "有PKD2基因缺陷的病人，通常比有PKD1基因缺陷的病人惡化快速"
@@ -1000,7 +1000,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "下列敘述那些正確？①陰莖骨折（penile fracture）多發生在陰莖懸韌帶（suspensory ligament）遠側 ②陰莖骨折如果採取 保守治療會有10%以上發生勃起時陰莖彎曲（penile curvature） ③陰莖穿透傷（penetrating injury）要考慮做逆行性尿道攝 影（retrograde urethrography） ④急診發現車禍受傷男性的尿道口有出血時，必須馬上放置導尿管治療",
+   "q": "下列敘述那些正確？①陰莖骨折（penile fracture）多發生在陰莖懸韌帶（suspensory ligament）遠側 ②陰莖骨折如果採取保守治療會有10%以上發生勃起時陰莖彎曲（penile curvature） ③陰莖穿透傷（penetrating injury）要考慮做逆行性尿道攝影（retrograde urethrography） ④急診發現車禍受傷男性的尿道口有出血時，必須馬上放置導尿管治療",
    "o": [
     "①②③",
     "①②④",
@@ -1073,7 +1073,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "一位50歲男性的卡車司機，因打瞌睡於高速公路追撞前方聯結車，卡在前座達20分鐘，到達急診時，血壓80/40 mmHg、意識 清楚但躁動不安、腹部脹大、左腿變形，下列何項敘述最不適當？",
+   "q": "一位50歲男性的卡車司機，因打瞌睡於高速公路追撞前方聯結車，卡在前座達20分鐘，到達急診時，血壓80/40 mmHg、意識清楚但躁動不安、腹部脹大、左腿變形，下列何項敘述最不適當？",
    "o": [
     "應立即進行腦部電腦斷層檢查",
     "床邊腹部超音波可用於加速手術的決定",
@@ -1087,7 +1087,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "一輛學校校車和卡車對撞後，一位6歲小孩被送到急診室，這時小孩已生命垂危，但是二次施打周邊靜脈都失敗，此時最佳給 予輸液路徑為：",
+   "q": "一輛學校校車和卡車對撞後，一位6歲小孩被送到急診室，這時小孩已生命垂危，但是二次施打周邊靜脈都失敗，此時最佳給予輸液路徑為：",
    "o": [
     "建立一個腹內導管（intraperitoneal catheter）",
     "脛骨的骨內針置入術（intraosseous cannulation）",
@@ -1106,7 +1106,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
     "醫院建立標準作業流程，確保病人在手術前一定要親筆簽署手術同意書，就是尊重病人自主",
     "送到急診的頭部外傷病人，意識不清，在家屬沒有到院簽字前，絕對不可以進行手術，就是尊重自主",
     "只要送進加護病房的病人，一律發給家屬病危通知書，好讓家屬預先做好心理準備以及相關生活規劃，就是尊重自主",
-    "以病人能了解的語言，主動告知病人相關病情資訊，確保病人理解醫療行為的相關風險與利益，協助病人做出一個符合其最 佳利益的醫療決策，就是尊重自主"
+    "以病人能了解的語言，主動告知病人相關病情資訊，確保病人理解醫療行為的相關風險與利益，協助病人做出一個符合其最佳利益的醫療決策，就是尊重自主"
    ],
    "a": 3,
    "exp": "✅ (D) 尊重自主的核心是「實質的知情同意」——以病人聽得懂的方式主動告知病情、風險與選項，確認他真的理解，並支持他做出符合自身價值與最佳利益的決定。\n❌ (A) 只把簽名當成流程，是「形式上的同意」，反而可能掩蓋真正的溝通不足。\n❌ (B) 危急且無法取得同意時，醫師應依緊急處置例外先救命，等家屬簽字反而害死病人。\n❌ (C) 一律發病危通知是行政作業，與尊重自主無關。\n📚 出處：Beauchamp & Childress, Principles of Biomedical Ethics（Respect for autonomy）；我國《醫療法》第 63、81 條。"
@@ -1115,7 +1115,7 @@ window.APP_EXAM_PAPERS['doc-105-2-med5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "63歲的楊先生在車禍後送到急診，電腦斷層檢查為急性硬腦膜下出血，此時加護病房滿床，醫師檢視每一床的病歷，沒有找到 可以轉出加護病房的病患，醫師考慮把楊先生留在急診暫留區，但知道照顧楊先生不是暫留區醫護人力能夠負荷，目前附近也 找不到其他機構可代為收治這種隨時可能要手術的神經外科病患；此時醫師應如何處理最適當？",
+   "q": "63歲的楊先生在車禍後送到急診，電腦斷層檢查為急性硬腦膜下出血，此時加護病房滿床，醫師檢視每一床的病歷，沒有找到可以轉出加護病房的病患，醫師考慮把楊先生留在急診暫留區，但知道照顧楊先生不是暫留區醫護人力能夠負荷，目前附近也找不到其他機構可代為收治這種隨時可能要手術的神經外科病患；此時醫師應如何處理最適當？",
    "o": [
     "將楊先生放在暫留區，也只能以現有的醫護人力照顧他",
     "請院方向政府提出地區層次資源分配問題",

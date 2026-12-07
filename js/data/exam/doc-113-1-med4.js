@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "足月新生兒出生體重3200公克，出生後全母乳哺餵，7天大時體重為3150公克。血清總膽紅素為12 mg/dL，大 便顏色正常且活力佳。媽媽非常擔心寶寶體重沒有增加及持續黃疸，下一步處置，下列何者最為適當？",
+   "q": "足月新生兒出生體重3200公克，出生後全母乳哺餵，7天大時體重為3150公克。血清總膽紅素為12 mg/dL，大便顏色正常且活力佳。媽媽非常擔心寶寶體重沒有增加及持續黃疸，下一步處置，下列何者最為適當？",
    "o": [
     "安排腹部超音波檢查",
     "安排住院照光治療",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "於產房剛出生的寶寶，經初始步驟處理後，發現呼吸窘迫、心跳每分鐘50下。下一步的處置，何者最為適 當？",
+   "q": "於產房剛出生的寶寶，經初始步驟處理後，發現呼吸窘迫、心跳每分鐘50下。下一步的處置，何者最為適當？",
    "o": [
     "開始胸外按壓",
     "給與epinephrine",
@@ -79,7 +79,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "o": [
     "是新生兒時期最常見危及生命的腸胃道急症",
     "三大危險因子為早產、腸道細菌移生（bacterial colonization of the gut）及配方奶餵食",
-    "臨床表現可能有活力差、體溫不穩定、腹脹、餵食不耐受、血便等，嚴重者可能腸穿孔、腹膜炎、休克， 甚至死亡",
+    "臨床表現可能有活力差、體溫不穩定、腹脹、餵食不耐受、血便等，嚴重者可能腸穿孔、腹膜炎、休克，甚至死亡",
     "腹部X光典型特徵有腸壁積氣（pneumatosis intestinalis），通常在出生後1週內發生"
    ],
    "a": 3,
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "在下列何種危急型先天性心臟病的新生兒中使用前列腺素E1（prostaglandin E1, PGE1），對病情最沒有幫 助？",
+   "q": "在下列何種危急型先天性心臟病的新生兒中使用前列腺素E1（prostaglandin E1, PGE1），對病情最沒有幫助？",
    "o": [
     "嚴重主動脈弓窄縮（coarctation of the aorta）",
     "三尖瓣閉鎖（tricuspid atresia）",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "新生兒出生後24小時測量其上肢及下肢血氧飽和度，如果測得血氧異常且下肢血氧飽和度較上肢低10％，因 而懷疑是發紺型先天性心臟病，下列何者最不可能？",
+   "q": "新生兒出生後24小時測量其上肢及下肢血氧飽和度，如果測得血氧異常且下肢血氧飽和度較上肢低10％，因而懷疑是發紺型先天性心臟病，下列何者最不可能？",
    "o": [
     "左心室發育不全症候群（hypoplastic left heart syndrome）",
     "大動脈轉位（transposition of the great arteries）",
@@ -133,7 +133,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "type": "single",
    "q": "關於先天性巨大結腸症，下列敘述何者最適當？",
    "o": [
-    "致病機轉為在脹大的結腸黏膜下層（submucosal）和肌間層（myenteric plexus）缺少神經節細胞 （ganglion cells）",
+    "致病機轉為在脹大的結腸黏膜下層（submucosal）和肌間層（myenteric plexus）缺少神經節細胞（ganglion cells）",
     "早產兒胎便超過48小時未解，可診斷此疾病",
     "腹脹是最常見症狀，嘔吐、生長不良、腹瀉都可能發生",
     "手術治療唯一方法要先做腸造瘻口（ostomy），等嬰兒營養狀態改善後再做一次確切（definite）的手術"
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "12歲男童，體重85公斤，因為發燒、上腹痛、背痛與嘔吐到兒科急診就醫。男童無外傷、排尿正常及無腹 瀉。身體診察顯示上腹部與背部有壓痛（tenderness）；血清脂解酶（lipase）濃度為正常值上限之5倍； 腹部超音波檢查顯示胰臟明顯腫大。下列何項處置最不適當？",
+   "q": "12歲男童，體重85公斤，因為發燒、上腹痛、背痛與嘔吐到兒科急診就醫。男童無外傷、排尿正常及無腹瀉。身體診察顯示上腹部與背部有壓痛（tenderness）；血清脂解酶（lipase）濃度為正常值上限之5倍；腹部超音波檢查顯示胰臟明顯腫大。下列何項處置最不適當？",
    "o": [
     "給與鎮痛藥物以控制疼痛",
     "積極給與靜脈輸液補充治療",
@@ -187,7 +187,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "關於先天性腎源性尿崩症（congenital nephrogenic diabetes insipidus, CNDI），下列敘述何者最不適 當？",
+   "q": "關於先天性腎源性尿崩症（congenital nephrogenic diabetes insipidus, CNDI），下列敘述何者最不適當？",
    "o": [
     "最常見的遺傳模式是X-linked recessive",
     "大多數的CNDI是因 AQP2基因突變引起",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "關於遺傳性癌症易感症候群（syndromes predisposing to cancer）與其較可能罹患腫瘤的對照，下列何者 最不適當？",
+   "q": "關於遺傳性癌症易感症候群（syndromes predisposing to cancer）與其較可能罹患腫瘤的對照，下列何者最不適當？",
    "o": [
     "神經纖維瘤第1型：惡性周邊神經鞘腫瘤（malignant peripheral nerve sheath tumor）",
     "神經纖維瘤第2型：視神經膠質瘤（optic glioma）",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "生長激素注射治療在許多疾病有實證醫學證據支持，且符合美國FDA及臺灣健保給付標準，但不包括下列何 種疾病？",
+   "q": "生長激素注射治療在許多疾病有實證醫學證據支持，且符合美國FDA及臺灣健保給付標準，但不包括下列何種疾病？",
    "o": [
     "狄喬治氏症候群（DiGeorge syndrome）",
     "透納氏症候群（Turner syndrome）",
@@ -341,7 +341,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "失鹽型之先天性腎上腺增生症（congenital adrenal hyperplasia, salt-wasting form）為腎上腺酵素缺 乏的疾病。下列何項最不符合此疾病急性發病的檢驗結果？",
+   "q": "失鹽型之先天性腎上腺增生症（congenital adrenal hyperplasia, salt-wasting form）為腎上腺酵素缺乏的疾病。下列何項最不符合此疾病急性發病的檢驗結果？",
    "o": [
     "代謝性酸血症（metabolic acidosis）",
     "低血鈉（hyponatremia）",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "12歲女孩，發現甲狀腺腫大，甲狀腺及後眼眶組織切片顯示為淋巴球及漿細胞浸潤（infiltration of the thyroid gland and retroorbital tissues with lymphocytes and plasma cells），家族中有人罹患自體 免疫甲狀腺疾病，下列何者為最有可能之診斷？",
+   "q": "12歲女孩，發現甲狀腺腫大，甲狀腺及後眼眶組織切片顯示為淋巴球及漿細胞浸潤（infiltration of the thyroid gland and retroorbital tissues with lymphocytes and plasma cells），家族中有人罹患自體免疫甲狀腺疾病，下列何者為最有可能之診斷？",
    "o": [
     "chronic lymphocytic thyroiditis",
     "Graves disease",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "3個月大的男嬰高燒6天，無新冠病毒感染病史。軀幹及四肢可見皮膚紅疹且四肢腫脹，結膜充血發紅，同時 有草莓舌及嘴唇乾裂，在頸部可摸到淋巴結腫大，經臨床醫師評估後接受每公斤2 gm的免疫球蛋白治療。下 列敘述何者最不適當？",
+   "q": "3個月大的男嬰高燒6天，無新冠病毒感染病史。軀幹及四肢可見皮膚紅疹且四肢腫脹，結膜充血發紅，同時有草莓舌及嘴唇乾裂，在頸部可摸到淋巴結腫大，經臨床醫師評估後接受每公斤2 gm的免疫球蛋白治療。下列敘述何者最不適當？",
    "o": [
     "最可能的診斷為mucocutaneous lymph node syndrome",
     "退燒後可使用口服低劑量aspirin繼續治療",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "13個月大的男童發燒、咳嗽、流鼻水、眼睛結膜充血3天。入院2天後持續發燒，身上出現紅疹。實驗室檢驗 WBC 5,600/μL，血清C-reactive protein 12 mg/L（正常值為＜5 mg/L）、AST 30 U/L、ALT 35 U/L。下 列何種處置對臨床診斷最沒有幫助？",
+   "q": "13個月大的男童發燒、咳嗽、流鼻水、眼睛結膜充血3天。入院2天後持續發燒，身上出現紅疹。實驗室檢驗 WBC 5,600/μL，血清C-reactive protein 12 mg/L（正常值為＜5 mg/L）、AST 30 U/L、ALT 35 U/L。下列何種處置對臨床診斷最沒有幫助？",
    "o": [
     "抽血檢測過敏指數（IgE）",
     "詳細查詢疫苗接種史、接觸史及旅遊史",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "8個月大的男嬰，仍不會翻身，而出生後一直有餵食困難的情況。身體診察發現四肢張力低下，且與人眼神 接觸少，互動不佳。家族史呈現男嬰的舅舅、阿姨早夭，而舅公、外婆都有智能不足的情況，下列何者是該 男嬰最有可能的診斷？",
+   "q": "8個月大的男嬰，仍不會翻身，而出生後一直有餵食困難的情況。身體診察發現四肢張力低下，且與人眼神接觸少，互動不佳。家族史呈現男嬰的舅舅、阿姨早夭，而舅公、外婆都有智能不足的情況，下列何者是該男嬰最有可能的診斷？",
    "o": [
     "Prader-Willi syndrome（PWS）",
     "Duchenne muscular dystrophy",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "3歲小男童，粗動作發展正常、已會跑步，但尚不會主動用口語表達，且有眼神迴避的現象，每天喜歡持續 性玩小車車和看旋轉的東西，最可能是下列何種診斷？",
+   "q": "3歲小男童，粗動作發展正常、已會跑步，但尚不會主動用口語表達，且有眼神迴避的現象，每天喜歡持續性玩小車車和看旋轉的東西，最可能是下列何種診斷？",
    "o": [
     "雷特氏症候群（Rett syndrome）",
     "注意力不足／過動症（attention-deficit/hyperactivity disorder）",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "12歲男童因發燒全身紅疹到急診室，看診醫師沒有得過水痘也沒有接種過水痘疫苗，診察時也沒有穿戴適合 的個人防護裝備。3天後病童確診水痘感染。此醫師應接受下列何種處置最為適當？",
+   "q": "12歲男童因發燒全身紅疹到急診室，看診醫師沒有得過水痘也沒有接種過水痘疫苗，診察時也沒有穿戴適合的個人防護裝備。3天後病童確診水痘感染。此醫師應接受下列何種處置最為適當？",
    "o": [
     "有水痘症狀再服用抗病毒藥物",
     "立即預防性服用抗病毒藥物",
@@ -484,7 +484,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "q": "關於異位性皮膚炎（atopic dermatitis）的敘述，下列何者錯誤？",
    "o": [
     "第二型輔助T細胞（T helper 2 cells, Th2 cells）在致病機轉上扮演重要角色",
-    "病灶可能合併有金黃色葡萄球菌（ Staphylococcus aureus）或單純性疱疹病毒（Herpes simplex virus） 感染",
+    "病灶可能合併有金黃色葡萄球菌（ Staphylococcus aureus）或單純性疱疹病毒（Herpes simplex virus）感染",
     "絕大多數患者有絲聚蛋白（filaggrin）基因突變",
     "若患者有濕疹樣病灶合併血小板低下及免疫功能異常，則需考慮Wiskott-Aldrich syndrome之可能"
    ],
@@ -497,10 +497,10 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "type": "single",
    "q": "關於藥物所引起的皮膚反應，下列敘述何者正確？",
    "o": [
-    "acute generalized exanthematous pustulosis的發生，常和macrolide及quinolone等抗生素有相關，會 在軀幹及對磨部位（intertriginous region）出現膿疱，也會引發關節炎",
+    "acute generalized exanthematous pustulosis的發生，常和macrolide及quinolone等抗生素有相關，會在軀幹及對磨部位（intertriginous region）出現膿疱，也會引發關節炎",
     "tetracycline主要是引起黏膜的色素沉著，不會發生在sun-exposed areas",
     "藥物所引起的subacute cutaneous lupus erythematosus，通常在用藥後平均一週內，就會引發此皮膚症 狀",
-    "sorafenib（signal transduction inhibitors）會引發手足皮膚反應（hand-foot skin reaction）及落 髮（alopecia）"
+    "sorafenib（signal transduction inhibitors）會引發手足皮膚反應（hand-foot skin reaction）及落髮（alopecia）"
    ],
    "a": 3,
    "exp": "✅ (D) sorafenib 會引發手足皮膚反應及落髮：正確，多重激酶抑制劑典型造成掌蹠受壓部位的疼痛性角化過度斑塊，並可伴隨落髮與皮疹。\n❌ (A) 急性全身發疹性膿疱症也會引發關節炎：此症以發燒、白血球上升與大片紅斑上的無菌小膿疱為特徵，關節炎並非其表現。\n❌ (B) 四環黴素主要引起黏膜色素沉著、不發生在曝曬部位：相反，四環黴素類最著名的是光敏感反應與曝曬部位的色素沉著。\n❌ (C) 藥物引起的亞急性皮膚型紅斑性狼瘡通常用藥後一週內發作：其潛伏期長得多，平均數週至數月（常見數月）。\n📚 出處：Fitzpatrick《Dermatology in General Medicine》第 9 版，藥物疹章。"
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "91歲男性，到院求診時發現其指甲的黑色素區塊一直延伸到甲緣近心端的皮膚（箭頭指示處），後來病理切 片證實是肢端惡性黑色素瘤。箭頭所指為下列何者？",
+   "q": "91歲男性，到院求診時發現其指甲的黑色素區塊一直延伸到甲緣近心端的皮膚（箭頭指示處），後來病理切片證實是肢端惡性黑色素瘤。箭頭所指為下列何者？",
    "o": [
     "Darier sign",
     "Hutchinson sign",
@@ -566,7 +566,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "46歲男性，左腳出現紫色斑塊與丘疹約半年，皮膚切片檢查顯示真皮層紡錘狀細胞浸潤（spindle cell infiltration），以及裂隙狀血管腔（slit-like vascular spaces）。病人於五年前接受腎臟移植，其皮 膚病灶之最可能診斷是：",
+   "q": "46歲男性，左腳出現紫色斑塊與丘疹約半年，皮膚切片檢查顯示真皮層紡錘狀細胞浸潤（spindle cell infiltration），以及裂隙狀血管腔（slit-like vascular spaces）。病人於五年前接受腎臟移植，其皮膚病灶之最可能診斷是：",
    "o": [
     "血管肉瘤（angiosarcoma）",
     "隆凸性皮膚纖維肉瘤（dermatofibrosarcoma protuberans）",
@@ -580,7 +580,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "35歲男性病患，3天前於四肢及手掌出現靶心樣紅疹，手掌病灶如附圖。初期發作時伴有發燒38度。患者過 去也曾反覆發生類似的情況。下列何種病原被認為與此疾病有較高的相關？",
+   "q": "35歲男性病患，3天前於四肢及手掌出現靶心樣紅疹，手掌病灶如附圖。初期發作時伴有發燒38度。患者過去也曾反覆發生類似的情況。下列何種病原被認為與此疾病有較高的相關？",
    "o": [
     "Treponema pallidum",
     "Herpes simplex virus",
@@ -595,7 +595,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "48歲婦人使用口服荷爾蒙治療停經症候群半年後，在臉部出現如圖所示之皮膚色素沉著，下列敘述何者正 確？",
+   "q": "48歲婦人使用口服荷爾蒙治療停經症候群半年後，在臉部出現如圖所示之皮膚色素沉著，下列敘述何者正確？",
    "o": [
     "白人比黃種人較易發生此病",
     "通常伴有肝功能異常",
@@ -638,7 +638,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "使用第十因子抑制劑（factor Xa inhibitor）的病人若發生腦出血，下列何種藥物或治療對此病人最恰 當？",
+   "q": "使用第十因子抑制劑（factor Xa inhibitor）的病人若發生腦出血，下列何種藥物或治療對此病人最恰當？",
    "o": [
     "新鮮冷凍血漿（fresh frozen plasma）",
     "單株抗體反轉劑（idarucizumab）",
@@ -652,7 +652,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "於急性缺血性腦中風，神經細胞在缺氧及缺少葡萄糖（glucose）時會產生一連串反應導致腦細胞死亡，下 列何者最不可能會發生？",
+   "q": "於急性缺血性腦中風，神經細胞在缺氧及缺少葡萄糖（glucose）時會產生一連串反應導致腦細胞死亡，下列何者最不可能會發生？",
    "o": [
     "粒線體（mitochondria）難以合成三磷酸腺苷（ATP）",
     "細胞內鈣離子濃度降低",
@@ -666,7 +666,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "13歲女學生半年來經常熬夜讀書，早上起床常有短暫性全身抽動（myoclonus），上肢特別明顯，意識清 楚。這次被父母送來急診主要是因為全身痙攣（convulsion）。病人智力正常，腦部斷層和磁振造影無異常 發現，腦波出現不規律之全面性4-6Hz棘慢波複合波，病人過去曾經有肝炎病史。下列何種抗癲癇藥物最適 合使用？",
+   "q": "13歲女學生半年來經常熬夜讀書，早上起床常有短暫性全身抽動（myoclonus），上肢特別明顯，意識清楚。這次被父母送來急診主要是因為全身痙攣（convulsion）。病人智力正常，腦部斷層和磁振造影無異常發現，腦波出現不規律之全面性4-6Hz棘慢波複合波，病人過去曾經有肝炎病史。下列何種抗癲癇藥物最適合使用？",
    "o": [
     "valproate",
     "levetiracetam",
@@ -708,7 +708,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "66歲女性最近一個多月來出現記憶力減退、視幻覺、走路不穩，突然聽見鞭炮聲會身體顫抖。她的腦部磁振 造影擴散加權成像（diffusion-weighted imaging）結果如下圖。她最可能的診斷是：",
+   "q": "66歲女性最近一個多月來出現記憶力減退、視幻覺、走路不穩，突然聽見鞭炮聲會身體顫抖。她的腦部磁振造影擴散加權成像（diffusion-weighted imaging）結果如下圖。她最可能的診斷是：",
    "o": [
     "邊緣性腦炎（limbic encephalitis）",
     "庫賈氏症（Creutzfeldt-Jakob disease）",
@@ -739,8 +739,8 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "type": "single",
    "q": "關於肌萎縮性側索硬化（amyotrophic lateral sclerosis, ALS），下列敘述何者錯誤？",
    "o": [
-    "ALS是最常見的運動神經元疾病（motor neuron disease），會造成上及下運動神經元漸進性的退化。大部 分是散發的（sporadic），少數是家族遺傳性的（familial），無法從臨床表現上去區分這兩種的ALS",
-    "ALS臨床變異性很高，病人可以有不同的發病部位、惡化順序及上下運動神經元受影響的比例。因與額顳葉 失智症（frontotemporal dementia, FTD）常有共同的遺傳基因，可視為與FTD為同一個疾病群（disease spectrum）",
+    "ALS是最常見的運動神經元疾病（motor neuron disease），會造成上及下運動神經元漸進性的退化。大部分是散發的（sporadic），少數是家族遺傳性的（familial），無法從臨床表現上去區分這兩種的ALS",
+    "ALS臨床變異性很高，病人可以有不同的發病部位、惡化順序及上下運動神經元受影響的比例。因與額顳葉失智症（frontotemporal dementia, FTD）常有共同的遺傳基因，可視為與FTD為同一個疾病群（disease spectrum）",
     "ALS第一個被發現的基因是superoxide dismutase 1（SOD1）gene，也是目前歐洲最常見造成familial ALS 的原因",
     "臨床上若病人有無痛性漸進性的肌肉無力萎縮，甚至肌束跳動（fasciculation），且沒有明顯的感覺功能 障礙、複視、眼皮下垂、膀胱功能障礙時，要考慮可能是ALS"
    ],
@@ -853,7 +853,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "o": [
     "家族中有罹患雙相情緒障礙症者，罹患憂鬱症的機率可能較一般人高",
     "同卵雙胞胎其中一位罹患雙相情緒障礙症，另一位罹患雙相情緒障礙症的機率約25%",
-    "雙相情緒障礙症多有躁期及鬱期，鬱期出現的頻率通常比躁期多，大約只有10%～20%的患者只出現躁期， 沒有經歷過鬱期",
+    "雙相情緒障礙症多有躁期及鬱期，鬱期出現的頻率通常比躁期多，大約只有10%～20%的患者只出現躁期，沒有經歷過鬱期",
     "年輕人急性期的鋰鹽治療濃度宜介於0.6～1.2 mEq/L"
    ],
    "a": 1,
@@ -877,7 +877,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "一位中年女性病人，深信鄰居偷走她的珠寶，處處刁難她。此外，眼前的丈夫只剩下外表，整個人的內在都 被鄰居所取代，且電視都在報導女病人的事情，以致女病人攻擊其丈夫。下列敘述何者最適當？",
+   "q": "一位中年女性病人，深信鄰居偷走她的珠寶，處處刁難她。此外，眼前的丈夫只剩下外表，整個人的內在都被鄰居所取代，且電視都在報導女病人的事情，以致女病人攻擊其丈夫。下列敘述何者最適當？",
    "o": [
     "若須強制住院，須先徵得其丈夫同意",
     "被偷妄想（delusions of being stolen）只出現於患思覺失調症（schizophrenia）的病人",
@@ -919,7 +919,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "關於飲食疾患中的嗜食症（binge eating disorder）與暴食症（bulimia nervosa）的敘述，下列何者最不 適當？",
+   "q": "關於飲食疾患中的嗜食症（binge eating disorder）與暴食症（bulimia nervosa）的敘述，下列何者最不適當？",
    "o": [
     "臨床證據顯示，抗憂鬱劑（如fluoxetine）可用於治療暴食症",
     "嗜食症患者不會有反覆代償性減重行為（如催吐、使用瀉劑等）",
@@ -933,9 +933,9 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "根據美國食品藥物管理局（FDA）在孤兒藥法（Orphan Drug Act）中定義的醫療食品（medical food），是 指「食品製劑在醫生的監督下食用，用於疾病或病症的治療，並基於公認的科學原理，通過醫學評估所建立 特定的營養療法」。在臨床應用方面，下列敘述何者最不適當？",
+   "q": "根據美國食品藥物管理局（FDA）在孤兒藥法（Orphan Drug Act）中定義的醫療食品（medical food），是指「食品製劑在醫生的監督下食用，用於疾病或病症的治療，並基於公認的科學原理，通過醫學評估所建立特定的營養療法」。在臨床應用方面，下列敘述何者最不適當？",
    "o": [
-    "醫學藥物研發投入資源，收集豐富的臨床試驗資料，政府對藥物上市的規範嚴謹，首重實證（隨機分配有 安慰劑做為控制組的臨床試驗）",
+    "醫學藥物研發投入資源，收集豐富的臨床試驗資料，政府對藥物上市的規範嚴謹，首重實證（隨機分配有安慰劑做為控制組的臨床試驗）",
     "憂鬱症病因複雜，如果只偏重藥物單一療法，易造成整體療效不足",
     "S-adenosyl-L-methionine（SAMe）的作用機轉，主要是促進serotonin和norepinephrine的合成",
     "Omega-3的作用機轉，主要是血清素回收抑制作用"
@@ -952,7 +952,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
     "老年人自殺危險性比其他年齡族群高，且約有1/3的自殺原因是孤單（loneliness）",
     "慮病症（hypochondriasis）發生高峰年齡層主要在60歲以上的老年人口族群",
     "焦慮症（anxiety disorder）通常開始於成年早期或中年期，但仍有些第一次焦慮症發生於60歲以上老年 人",
-    "一般臨床而言，老年人發生與呼吸相關的睡眠障礙症（breathing-related sleep disorders）之經驗比年 輕成年人高"
+    "一般臨床而言，老年人發生與呼吸相關的睡眠障礙症（breathing-related sleep disorders）之經驗比年輕成年人高"
    ],
    "a": 1,
    "exp": "✅ (B) 慮病症發生高峰年齡層主要在 60 歲以上（最不適當）：慮病（現稱疾病焦慮症）的好發年齡是成年早期至中年，約 20 至 30 歲起病最多；老年人雖也可能出現，但不是發生高峰。\n❌ (A) 老年人自殺危險性較高，約三分之一原因是孤單：正確，老年男性的自殺致死率尤其高。\n❌ (C) 焦慮症通常開始於成年早期或中年期，但仍有些首發於 60 歲以上：正確。\n❌ (D) 老年人發生呼吸相關睡眠障礙症的經驗比年輕人高：正確，隨年齡上升而增加。\n📚 出處：Sadock《Kaplan & Sadock's Synopsis of Psychiatry》第 12 版，老年精神醫學章。"
@@ -1045,7 +1045,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "84歲女性，有高血壓病史，突然頭痛噁心而至急診求診。頭部電腦斷層檢查發現有廣泛蜘蛛網膜下腔出血 （subarachnoid hemorrhage, SAH）併腦室內出血；進一步做頭部血管攝影檢查，影像如附圖（右側及左側 頸動脈造影），造成她SAH的原因最可能為下列何者？",
+   "q": "84歲女性，有高血壓病史，突然頭痛噁心而至急診求診。頭部電腦斷層檢查發現有廣泛蜘蛛網膜下腔出血（subarachnoid hemorrhage, SAH）併腦室內出血；進一步做頭部血管攝影檢查，影像如附圖（右側及左側頸動脈造影），造成她SAH的原因最可能為下列何者？",
    "o": [
     "右側內頸動脈（ICA）和後交通動脈（PCommA）交界腦動脈瘤",
     "左側內頸動脈（ICA）和後交通動脈（PCommA）交界腦動脈瘤",
@@ -1106,7 +1106,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "o": [
     "丹毒（erysipelas）最常見以group A Streptococcus的感染為主",
     "健康的成年人，下肢出現局部蜂窩性組織炎，但沒有併發菌血症，可考慮門診使用口服抗生素的處理方式",
-    "高壓氧（hyperbaric oxygen）使用於厭氧菌所引起的壞死性筋膜炎（necrotizing fasciitis）具有極佳 的治療效果",
+    "高壓氧（hyperbaric oxygen）使用於厭氧菌所引起的壞死性筋膜炎（necrotizing fasciitis）具有極佳的治療效果",
     "疼痛異常的情形與臨床的皮膚病灶表徵不符，需將壞死性筋膜炎（necrotizing fasciitis）列入鑑別診斷"
    ],
    "a": 2,
@@ -1116,7 +1116,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "夫妻雙方皆為某種體染色體隱性遺傳疾病的帶因者，因此為胎兒進行產前遺傳檢測，結果顯示胎兒有異常。 下列後續處置何者最不適當？",
+   "q": "夫妻雙方皆為某種體染色體隱性遺傳疾病的帶因者，因此為胎兒進行產前遺傳檢測，結果顯示胎兒有異常。下列後續處置何者最不適當？",
    "o": [
     "只要胎兒確定罹患此遺傳疾病，應積極勸其中止懷孕",
     "因為檢測可能不準確，應以其他檢驗方式進行確認後，才決定後續處置",
@@ -1130,7 +1130,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med4'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "25歲男子經過幾週的乾咳、發燒、盜汗，抽血檢測確認人類免疫缺乏病毒抗體陽性。他有一位固定的女性性 伴侶，剛懷孕3個月，但男子遲遲不肯將病情告知其性伴侶，下列敘述何者最不適當？",
+   "q": "25歲男子經過幾週的乾咳、發燒、盜汗，抽血檢測確認人類免疫缺乏病毒抗體陽性。他有一位固定的女性性伴侶，剛懷孕3個月，但男子遲遲不肯將病情告知其性伴侶，下列敘述何者最不適當？",
    "o": [
     "在特定且有限的情況下，醫師揭露病人隱私並不違反醫學倫理",
     "基於醫師的保密義務，只能提醒患者通知其性伴侶",

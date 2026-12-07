@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "從海馬迴結構（hippocampal formation）至乳頭體（mamillary body）的穹窿（fornix）分為①體部（body）、②繖 部（fimbria）、③柱部（columns）、④腳部（crura）四個部位，依序為下列何者？",
+   "q": "從海馬迴結構（hippocampal formation）至乳頭體（mamillary body）的穹窿（fornix）分為①體部（body）、②繖部（fimbria）、③柱部（columns）、④腳部（crura）四個部位，依序為下列何者？",
    "o": [
     "②①③④",
     "④①②③",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "病人脊髓受損導致受傷部位以下本體感覺與震動覺喪失，但溫痛覺仍然保留，下列何者最可能為病人損傷的脊 髓部位？",
+   "q": "病人脊髓受損導致受傷部位以下本體感覺與震動覺喪失，但溫痛覺仍然保留，下列何者最可能為病人損傷的脊髓部位？",
    "o": [
     "後索（posterior funiculus）",
     "前索（anterior funiculus）",
@@ -497,7 +497,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "骨骼系統的發育主要來自那兩種構造？①中胚層（mesoderm） ②內胚層（endoderm） ③神經外胚層 （neuroectoderm） ④神經嵴（neural crest）",
+   "q": "骨骼系統的發育主要來自那兩種構造？①中胚層（mesoderm） ②內胚層（endoderm） ③神經外胚層（neuroectoderm） ④神經嵴（neural crest）",
    "o": [
     "①②",
     "①③",
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "基底膜（basement membrane）變厚，形成波浪狀透明的玻璃膜（glassy membrane），是下列何種濾泡的顯著特 徵？",
+   "q": "基底膜（basement membrane）變厚，形成波浪狀透明的玻璃膜（glassy membrane），是下列何種濾泡的顯著特徵？",
    "o": [
     "原始濾泡（primordial follicle）",
     "閉鎖濾泡（atretic follicle）",
@@ -679,7 +679,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "眼震（nystagmus）常被用以反映 vestibular system 的反射功能。但眼震通常被定義為在頭部轉動後為抵抗眼球 位置的慣性，而拉往與頭部轉動的方向相同的急速眼球運動。而眼震的方向和兩耳水平半規管內之淋巴液流 動方向通常是相反的。在檢查時可使受測者挺直坐下，以水平軸為基準使其頭部向下偏約 30 度，將冷水注入 受測者的左耳，其眼震的方向最可能是下列何項？",
+   "q": "眼震（nystagmus）常被用以反映 vestibular system 的反射功能。但眼震通常被定義為在頭部轉動後為抵抗眼球位置的慣性，而拉往與頭部轉動的方向相同的急速眼球運動。而眼震的方向和兩耳水平半規管內之淋巴液流動方向通常是相反的。在檢查時可使受測者挺直坐下，以水平軸為基準使其頭部向下偏約 30 度，將冷水注入受測者的左耳，其眼震的方向最可能是下列何項？",
    "o": [
     "向左",
     "向右",
@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "被診斷成 unilaterally left visual neglect，但視網膜和視神經皆健全正常的病人，模仿繪圖時將左邊畫紙留白，對 鏡中自己化妝只上右臉的妝、左臉留素顏，這些症狀描述最可能的腦傷在下列何處？",
+   "q": "被診斷成 unilaterally left visual neglect，但視網膜和視神經皆健全正常的病人，模仿繪圖時將左邊畫紙留白，對鏡中自己化妝只上右臉的妝、左臉留素顏，這些症狀描述最可能的腦傷在下列何處？",
    "o": [
     "右側頂葉",
     "左側頂葉",
@@ -707,7 +707,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "一位被診斷為重鬱症、對第一線和第二線藥物反應不佳且有重複自殺嘗試的病人，醫師決定給予電痙攣治療 （electroconvulsive therapy）。病人對於每天治療前兩小時內發生的事幾乎都無法回憶，但意識恢復後的學習記 憶皆屬正常。上述這種短期失憶應稱為：",
+   "q": "一位被診斷為重鬱症、對第一線和第二線藥物反應不佳且有重複自殺嘗試的病人，醫師決定給予電痙攣治療（electroconvulsive therapy）。病人對於每天治療前兩小時內發生的事幾乎都無法回憶，但意識恢復後的學習記憶皆屬正常。上述這種短期失憶應稱為：",
    "o": [
     "retrograde amnesia",
     "anterograde amnesia",
@@ -725,8 +725,8 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
    "o": [
     "不能向中樞傳送梭外肌纖維（extrafusal muscle fiber）被拉長之速度或張力的訊息",
     "該型感覺神經元的感受器分布在每一種型態的梭內肌纖維的中央部位",
-    "當 dynamic gamma motor neuron 被刺激的情況下，能使分布於同一梭內肌纖維的 Ia 型感覺神經元對該肌纖維 被拉長的速度會更加敏感",
-    "當 gamma motor neuron 被刺激的情況下，可使分布於同一梭內肌纖維的 Ia 型感覺神經元對該肌纖維被拉長的 刺激會更加敏感"
+    "當 dynamic gamma motor neuron 被刺激的情況下，能使分布於同一梭內肌纖維的 Ia 型感覺神經元對該肌纖維被拉長的速度會更加敏感",
+    "當 gamma motor neuron 被刺激的情況下，可使分布於同一梭內肌纖維的 Ia 型感覺神經元對該肌纖維被拉長的刺激會更加敏感"
    ],
    "a": 0,
    "exp": "✅ (A) 不能向中樞傳送梭外肌纖維被拉長之速度或張力的訊息（最不適當）：Ia 型感覺神經元正是負責傳遞肌肉「長度變化的速率」；而且肌梭與梭外肌纖維並聯，梭外肌被拉長時肌梭同步被拉長，因此確實能反映整條肌肉的長度變化（至於「張力」則由高爾基腱器的 Ib 纖維負責）。\n❌ (B) 感受器分布在每一種梭內肌纖維的中央部位：正確，Ia 纖維以環螺旋末梢纏繞核袋與核鏈纖維的中央區。\n❌ (C) 動態型 γ 運動神經元受刺激時，Ia 對拉長速度更敏感：正確。\n❌ (D) γ 運動神經元受刺激可使 Ia 對拉長刺激更敏感：正確，這正是 α-γ 共同活化的意義。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》第 14 版，肌梭與運動控制章。"
@@ -735,7 +735,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "一般細胞膜產生的動作電位在過衝（overshoot）與下衝（undershoot）時，最常見分別對下列何種離子的通透性 特別高？",
+   "q": "一般細胞膜產生的動作電位在過衝（overshoot）與下衝（undershoot）時，最常見分別對下列何種離子的通透性特別高？",
    "o": [
     "鉀離子與鈉離子",
     "鉀離子與鉀離子",
@@ -875,7 +875,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "下列何者最可能會造成明顯的長吸氣（apneusis）現象？①破壞呼吸調節區（pneumotaxic center） ②破壞延髓 （medullary oblongata）背側呼吸群（dorsal respiratory group, DRG） ③破壞 pre-Bötzinger complex ④切斷迷走 神經（vagus nerve）",
+   "q": "下列何者最可能會造成明顯的長吸氣（apneusis）現象？①破壞呼吸調節區（pneumotaxic center） ②破壞延髓（medullary oblongata）背側呼吸群（dorsal respiratory group, DRG） ③破壞 pre-Bötzinger complex ④切斷迷走神經（vagus nerve）",
    "o": [
     "僅①",
     "②③",
@@ -889,7 +889,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "體動脈（systemic artery）血中氧分壓（PaO₂）顯著降低時，頸動脈體（carotid body）內球細胞（glomus cell） 細胞膜（plasma membrane）會發生下列何種反應？",
+   "q": "體動脈（systemic artery）血中氧分壓（PaO₂）顯著降低時，頸動脈體（carotid body）內球細胞（glomus cell）細胞膜（plasma membrane）會發生下列何種反應？",
    "o": [
     "對氧氣敏感性鉀離子通道（O2-sensitive K⁺ channel）受抑制，細胞膜電位去極化（membrane depolarization）",
     "對氧氣敏感性鉀離子通道（O2-sensitive K⁺ channel）活化，細胞膜電位去極化（membrane depolarization）",
@@ -987,7 +987,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "有關原發性高醛固酮血症（primary hyperaldosteronism）的病人，常伴隨有糖尿病相關的葡萄糖耐受性受損現 象，下列何者是最有可能的解釋？",
+   "q": "有關原發性高醛固酮血症（primary hyperaldosteronism）的病人，常伴隨有糖尿病相關的葡萄糖耐受性受損現象，下列何者是最有可能的解釋？",
    "o": [
     "血中鈉離子濃度升高會造成周邊組織產生胰島素抗性",
     "血中醛固酮濃度升高就會刺激交感神經造成血糖升高",
@@ -1043,7 +1043,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "蛋白質純化方法中的膠體過濾層析法（gel filtration chromatography），是根據不同蛋白質之間何項物理化學特 性的差異達成分離效果？",
+   "q": "蛋白質純化方法中的膠體過濾層析法（gel filtration chromatography），是根據不同蛋白質之間何項物理化學特性的差異達成分離效果？",
    "o": [
     "電性高低（charge）",
     "分子大小（molecular size）",
@@ -1062,7 +1062,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
     "α螺旋的胺基端（amino terminus）會因電偶極（dipole）排列的規律性而帶部分負電性（partial negative charge）",
     "自然界中的α螺旋大部分具有左手性（left-handed）的結構",
     "氫鍵（hydrogen bond）的形成與α螺旋的穩定性有關，但與β摺板的穩定性無關",
-    "β摺板中相鄰的兩條多肽鏈（polypeptide chains）之間的方向性可為平行（parallel）或反平行（antiparallel）的 關係"
+    "β摺板中相鄰的兩條多肽鏈（polypeptide chains）之間的方向性可為平行（parallel）或反平行（antiparallel）的關係"
    ],
    "a": 3,
    "exp": "✅ (D) β 摺板中相鄰兩條多肽鏈的方向性可為平行或反平行：正確，兩種排列方式都存在（反平行的氫鍵較為平直而略為穩定）。\n❌ (A) α 螺旋的胺基端因電偶極排列而帶部分負電：螺旋電偶極使「胺基端帶部分正電」、羧基端帶部分負電，這也是磷酸根等陰離子常結合於螺旋 N 端的原因。\n❌ (B) 自然界中的 α 螺旋大部分具左手性：由 L 型胺基酸構成的天然 α 螺旋幾乎都是「右手性」。\n❌ (C) 氫鍵與 β 摺板的穩定性無關：β 摺板同樣完全依靠鏈間的主幹氫鍵維持結構。\n📚 出處：Lehninger《Principles of Biochemistry》第 8 版，蛋白質的二級結構章。"
@@ -1127,7 +1127,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "下列何者為核苷酸（nucleotide）重新合成路徑（de novo synthesis）及補救合成路徑（salvage pathway）皆會使用 的重要代謝物？",
+   "q": "下列何者為核苷酸（nucleotide）重新合成路徑（de novo synthesis）及補救合成路徑（salvage pathway）皆會使用的重要代謝物？",
    "o": [
     "glycinamide ribonucleotide（GAR）",
     "5-phosphoribosylamine（PRA）",
@@ -1183,7 +1183,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
    "n": 84,
    "pt": 1,
    "type": "single",
-   "q": "三磷酸核苷（nucleoside triphosphate）是細胞內生化反應重要的能量來源，在蛋白質轉譯的過程中，核糖體轉 位（translocation）所需的能量是由下列何者提供？",
+   "q": "三磷酸核苷（nucleoside triphosphate）是細胞內生化反應重要的能量來源，在蛋白質轉譯的過程中，核糖體轉位（translocation）所需的能量是由下列何者提供？",
    "o": [
     "ATP → ADP + Pi",
     "GTP → GDP + Pi",
@@ -1253,7 +1253,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
    "n": 89,
    "pt": 1,
    "type": "single",
-   "q": "醣基化是蛋白質上常見的一種轉譯後修飾，有 N-linked 與 O-linked 兩種主要的鍵結方式，其中 N-linked 主要是 透過與蛋白質上的何種胺基酸結合？",
+   "q": "醣基化是蛋白質上常見的一種轉譯後修飾，有 N-linked 與 O-linked 兩種主要的鍵結方式，其中 N-linked 主要是透過與蛋白質上的何種胺基酸結合？",
    "o": [
     "絲胺酸（serine）",
     "酪胺酸（tyrosine）",
@@ -1407,7 +1407,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med1'] = {
    "n": 100,
    "pt": 1,
    "type": "single",
-   "q": "以限制性片段長度多態性（restriction fragment length polymorphisms, RFLPs）來進行去氧核糖核酸指紋鑑定 （DNA fingerprinting）時，通常需要結合下列何種生物技術？",
+   "q": "以限制性片段長度多態性（restriction fragment length polymorphisms, RFLPs）來進行去氧核糖核酸指紋鑑定（DNA fingerprinting）時，通常需要結合下列何種生物技術？",
    "o": [
     "西方墨點法（Western blotting）",
     "南方墨點法（Southern blotting）",

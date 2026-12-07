@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "利用早期分泌抗原標的-6（ESAT-6）及培養過濾蛋白-10（CFP-10），做為抗原以偵測病患的T細胞所產生的 丙型干擾素（IFN-γ），其目的是檢驗病患受到下列那一種微生物的感染？",
+   "q": "利用早期分泌抗原標的-6（ESAT-6）及培養過濾蛋白-10（CFP-10），做為抗原以偵測病患的T細胞所產生的丙型干擾素（IFN-γ），其目的是檢驗病患受到下列那一種微生物的感染？",
    "o": [
     "立氏立克次體（Rickettsia rickettsii）",
     "煙麴霉菌（Aspergillus fumigatus）",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "下列那些致病菌主要透過節肢動物（arthropods）的叮咬而傳染，並能在人類細胞內繁殖？ ①宋內志賀氏菌 （Shigella sonnei） ②馬爾他布魯氏菌（Brucella melitensis） ③土拉弗朗西斯菌（Francisella tularensis） ④嗜吞噬細胞無形體（Anaplasma phagocytophilum）",
+   "q": "下列那些致病菌主要透過節肢動物（arthropods）的叮咬而傳染，並能在人類細胞內繁殖？ ①宋內志賀氏菌（Shigella sonnei） ②馬爾他布魯氏菌（Brucella melitensis） ③土拉弗朗西斯菌（Francisella tularensis） ④嗜吞噬細胞無形體（Anaplasma phagocytophilum）",
    "o": [
     "①②",
     "③④",
@@ -271,12 +271,12 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "模式辨識受體（pattern recognition receptors, PRRs）是先天免疫系統用來識別病原相關分子模式（pathogen- associated molecular patterns, PAMPs）的抗原受體，在所有先天免疫細胞都會表現。有關模式辨識受體的敘述 何者錯誤？",
+   "q": "模式辨識受體（pattern recognition receptors, PRRs）是先天免疫系統用來識別病原相關分子模式（pathogen- associated molecular patterns, PAMPs）的抗原受體，在所有先天免疫細胞都會表現。有關模式辨識受體的敘述何者錯誤？",
    "o": [
-    "模式辨識受體中的類鐸受體（Toll-like receptors）是演化上古老而保守的病原辨識受體，即便在無脊椎動物 也有表現",
+    "模式辨識受體中的類鐸受體（Toll-like receptors）是演化上古老而保守的病原辨識受體，即便在無脊椎動物也有表現",
     "類鐸受體（Toll-like receptors）中TLR3和TLR7分別辨識源自於病毒的雙股及單股RNA",
-    "模式辨識受體中的類NOD受體（nod-like receptors）主要是辨識胞內的病原菌，如沙門氏菌（Salmonella）及 李斯特菌（Listeria）的細胞壁成分",
-    "模式辨識受體中的類RIG-I受體（RIG-I-like receptors）是辨識DNA病毒的DNA，而且免疫細胞的類RIG-I受 體和DNA結合後的訊息傳遞結果會產生第一型干擾素"
+    "模式辨識受體中的類NOD受體（nod-like receptors）主要是辨識胞內的病原菌，如沙門氏菌（Salmonella）及李斯特菌（Listeria）的細胞壁成分",
+    "模式辨識受體中的類RIG-I受體（RIG-I-like receptors）是辨識DNA病毒的DNA，而且免疫細胞的類RIG-I受體和DNA結合後的訊息傳遞結果會產生第一型干擾素"
    ],
    "a": 3,
    "exp": "✅ (D) 錯的是這一項：RIG-I 樣受體辨識的是細胞質中的「病毒 RNA」（帶 5'-三磷酸的雙股 RNA 或長雙股 RNA），不是 DNA；偵測細胞質 DNA 的是 cGAS-STING 系統。兩者活化後都會誘導第一型干擾素，但受體與配體不能混為一談。\n❌ (A) 類鐸受體源自果蠅的 Toll 基因，在無脊椎動物即已存在，是演化上高度保守的辨識系統，敘述正確。\n❌ (B) TLR3 辨識雙股 RNA、TLR7／8 辨識單股 RNA，都位於內體膜上，敘述正確。\n❌ (C) NOD1／NOD2 是細胞質中的受體，辨識胜肽聚醣的降解片段（iE-DAP 與 MDP），對沙門氏菌、李斯特菌等胞內菌的偵測很重要，敘述正確。\n📚 出處：Abbas, Cellular and Molecular Immunology, 10th ed., Ch. Innate Immunity；Janeway's Immunobiology, 10th ed.。"
@@ -289,8 +289,8 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "o": [
     "TCR的α-chain及β-chain的cytoplasmic domain非常短，無法進行signal transduction",
     "TCR與CD3 complex結合而表現在細胞表面",
-    "CD3 complex的膜蛋白分子具有immunoreceptor tyrosine-based activation motifs（ITAMs），故能促進胞內訊 息傳遞",
-    "CD3 complex的膜蛋白分子具有immunoreceptor tyrosine-based inhibition motifs（ITIMs），故能促進胞內訊息 傳遞"
+    "CD3 complex的膜蛋白分子具有immunoreceptor tyrosine-based activation motifs（ITAMs），故能促進胞內訊息傳遞",
+    "CD3 complex的膜蛋白分子具有immunoreceptor tyrosine-based inhibition motifs（ITIMs），故能促進胞內訊息傳遞"
    ],
    "a": 3,
    "exp": "✅ (D) 錯的是這一項：CD3 複合體（γ、δ、ε 與 ζ 鏈）攜帶的是「ITAM」而非 ITIM。ITAM 上的酪胺酸被 Lck 磷酸化後招募 ZAP-70 而啟動下游訊息；ITIM 反而是抑制性受體（如 CTLA-4、PD-1、KIR）用來招募磷酸酶、關掉訊息的模體。\n❌ (A) TCR 的 α、β 鏈胞內段只有 3～5 個胺基酸，短到無法招募任何訊息分子，敘述正確。\n❌ (B) TCR 必須與 CD3 組裝成複合體才能通過內質網的品管、送到細胞表面表現，敘述正確。\n❌ (C) CD3 分子上的 ITAM 正是把抗原辨識訊號傳進細胞內的關鍵，敘述正確。\n📚 出處：Abbas, Cellular and Molecular Immunology, 10th ed., Ch. Antigen Receptors and Accessory Molecules of T Lymphocytes；Janeway's Immunobiology, 10th ed.。"
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "成熟的CD4 T細胞在活化後，可以分化為不同的effector T細胞，其中可以分泌IL-17的CD4 T細胞主要功能 是：",
+   "q": "成熟的CD4 T細胞在活化後，可以分化為不同的effector T細胞，其中可以分泌IL-17的CD4 T細胞主要功能是：",
    "o": [
     "清除胞內病原的感染",
     "清除胞外細菌的感染",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "家豪對塵蟎過敏，常常在秋冬換季時出現流鼻水、打噴嚏、眼睛癢等症狀，在發作時他的免疫反應相較於正 常人最可能出現下列何種現象？",
+   "q": "家豪對塵蟎過敏，常常在秋冬換季時出現流鼻水、打噴嚏、眼睛癢等症狀，在發作時他的免疫反應相較於正常人最可能出現下列何種現象？",
    "o": [
     "T細胞分泌較高量的TGF-β細胞激素",
     "有明顯遲發性過敏反應（delayed type hypersensitivity）",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "罹患瀰漫性糞小桿線蟲症（disseminated strongyloidiasis stercoralis）的病患，通常有下列那些現象？①蟲體僅 侵犯腸道及肺臟 ②容易發生在免疫缺陷的病人 ③嗜酸性白血球增加不明顯",
+   "q": "罹患瀰漫性糞小桿線蟲症（disseminated strongyloidiasis stercoralis）的病患，通常有下列那些現象？①蟲體僅侵犯腸道及肺臟 ②容易發生在免疫缺陷的病人 ③嗜酸性白血球增加不明顯",
    "o": [
     "僅①②",
     "僅①③",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "下列有關廣東住血線蟲（Angiostrongylus cantonensis）感染人體的敘述，有幾項敘述是正確的？①人因食入 未熟帶蟲的蝸牛而感染 ②人體為終宿主（final host） ③蟲體只侵犯人體腦脊髓 ④引起嗜酸性白血球明 顯增加",
+   "q": "下列有關廣東住血線蟲（Angiostrongylus cantonensis）感染人體的敘述，有幾項敘述是正確的？①人因食入未熟帶蟲的蝸牛而感染 ②人體為終宿主（final host） ③蟲體只侵犯人體腦脊髓 ④引起嗜酸性白血球明顯增加",
    "o": [
     "1項",
     "2項",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "陳小姐因愛美而配戴隱形眼鏡多年，日前因眼睛刺痛、紅腫而求助於眼科醫師，經診斷罹患嚴重角膜炎 （keratitis），並於角膜刮取物抹片鏡檢時發現有角狀雙層壁囊體。依據上述結果，陳小姐最可能感染何種寄 生蟲？",
+   "q": "陳小姐因愛美而配戴隱形眼鏡多年，日前因眼睛刺痛、紅腫而求助於眼科醫師，經診斷罹患嚴重角膜炎（keratitis），並於角膜刮取物抹片鏡檢時發現有角狀雙層壁囊體。依據上述結果，陳小姐最可能感染何種寄生蟲？",
    "o": [
     "大腸阿米巴（Entamoeba coli）",
     "痢疾阿米巴（Entamoeba histolytica）",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "假設有抽菸族群的血中古丁尼濃度（ng/ml）為常態分配（平均值=11, 變異數=16），無抽菸族群的血中古丁 尼濃度則為常態分配 （平均值=6, 變異數=16）。某研究提出可利用血中古丁尼濃度大於 7 判定為有抽菸者， 此規則所犯的偽陽率（false positive rate）為 0.25，偽陰率（false negative rate）為 0.15。若將判定抽菸標準提 高到血中古丁尼濃度大於 8.5，偽陽率與敏感度（sensitivity）會如何改變？",
+   "q": "假設有抽菸族群的血中古丁尼濃度（ng/ml）為常態分配（平均值=11, 變異數=16），無抽菸族群的血中古丁尼濃度則為常態分配 （平均值=6, 變異數=16）。某研究提出可利用血中古丁尼濃度大於 7 判定為有抽菸者，此規則所犯的偽陽率（false positive rate）為 0.25，偽陰率（false negative rate）為 0.15。若將判定抽菸標準提高到血中古丁尼濃度大於 8.5，偽陽率與敏感度（sensitivity）會如何改變？",
    "o": [
     "偽陽率下降，敏感度下降",
     "偽陽率下降，敏感度上升",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "某研究者想檢定某基因多型性（AA／AG組相對GG組）是否與口腔癌的發生有關，在某醫院有 200 名口腔癌 患者參與此研究，每位口腔癌患者都配對 1 名沒有口腔癌的健康者，分別測量其基因型，下列統計分析方法 何者最恰當？",
+   "q": "某研究者想檢定某基因多型性（AA／AG組相對GG組）是否與口腔癌的發生有關，在某醫院有 200 名口腔癌患者參與此研究，每位口腔癌患者都配對 1 名沒有口腔癌的健康者，分別測量其基因型，下列統計分析方法何者最恰當？",
    "o": [
     "線性迴歸",
     "獨立樣本之卡方檢定",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "有一研究發現具有AA基因型的病人相較於其他基因型病人，對相同治療藥物的反應較佳，則AA基因型扮演 下列何種角色？",
+   "q": "有一研究發現具有AA基因型的病人相較於其他基因型病人，對相同治療藥物的反應較佳，則AA基因型扮演下列何種角色？",
    "o": [
     "干擾因子",
     "拮抗因子",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "某勞工於甲、乙、丙場所分別工作2.5、3、2.5小時，若其甲苯濃度分別為40、150、20 ppm，其時量平均濃度 （TWA）為何？",
+   "q": "某勞工於甲、乙、丙場所分別工作2.5、3、2.5小時，若其甲苯濃度分別為40、150、20 ppm，其時量平均濃度（TWA）為何？",
    "o": [
     "70 ppm",
     "74 ppm",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "針對青少年處於不同階段，而採取不同步驟與策略協助其戒菸，例如若吸菸者缺乏戒菸意願，應教導吸菸害 處以強化戒菸動機，若吸菸者打算近期內戒菸，可提供其戒菸計畫與方法，這是應用那一種理論或模式來改 變行為？",
+   "q": "針對青少年處於不同階段，而採取不同步驟與策略協助其戒菸，例如若吸菸者缺乏戒菸意願，應教導吸菸害處以強化戒菸動機，若吸菸者打算近期內戒菸，可提供其戒菸計畫與方法，這是應用那一種理論或模式來改變行為？",
    "o": [
     "社會學習理論",
     "健康信念模式",
@@ -696,7 +696,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
     "所採用的手段必須能夠達到政策目的",
     "所要達成的公共利益與所犧牲的個人利益之間要符合比例",
     "即使必須犧牲個人利益，仍應採取最小侵害手段",
-    "即使某些衛生政策可能犧牲個人自由，但為了當事人的健康，也為了國民健康，衛生主管機關仍然應該毫 無例外地推動這些政策"
+    "即使某些衛生政策可能犧牲個人自由，但為了當事人的健康，也為了國民健康，衛生主管機關仍然應該毫無例外地推動這些政策"
    ],
    "a": 3,
    "exp": "✅ (D) 錯的是這一項：強制性衛生政策必須經過效益、必要性、比例性、最小侵害與公開說理等檢驗，「毫無例外地推動」等於取消了個案豁免與正當程序，違反尊重自主原則；而且「為了當事人自己的健康」而強制，屬於強硬父權主義，在公共衛生倫理上要求極高的正當化門檻。\n❌ (A) 手段必須有效達成目的（effectiveness），是強制措施的第一道檢驗。\n❌ (B) 公共利益與犧牲的個人利益要符合比例（proportionality），敘述正確。\n❌ (C) 在能達成目的的手段中選擇侵害最小者（least infringement），敘述正確。\n📚 出處：Beauchamp & Childress, Principles of Biomedical Ethics, 8th ed.；Childress JF, et al. Public Health Ethics: Mapping the Terrain, J Law Med Ethics, 2002。"
@@ -705,7 +705,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "為深入瞭解醫院內外部處境，醫院管理實務上常使用「SWOT」方法來做策略分析（strategic analysis），這 四個字母的“O”是指：",
+   "q": "為深入瞭解醫院內外部處境，醫院管理實務上常使用「SWOT」方法來做策略分析（strategic analysis），這四個字母的“O”是指：",
    "o": [
     "opportunity",
     "opponent",
@@ -901,7 +901,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "下列抗癌藥物中何者會被xanthine oxidase代謝，若同時服用xanthine oxidase抑制劑allopurinol時，可能會增加 其毒性？",
+   "q": "下列抗癌藥物中何者會被xanthine oxidase代謝，若同時服用xanthine oxidase抑制劑allopurinol時，可能會增加其毒性？",
    "o": [
     "5-fluorouracil",
     "6-mercaptopurine",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列藥物中，何者是屬於serotonin（5-HT₃）的拮抗劑，用於預防因做化療（chemotherapy）時或手術後所引 起的噁心、嘔吐？",
+   "q": "下列藥物中，何者是屬於serotonin（5-HT₃）的拮抗劑，用於預防因做化療（chemotherapy）時或手術後所引起的噁心、嘔吐？",
    "o": [
     "methysergide",
     "ketanserin",
@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "相較於haloperidol，非典型抗精神病藥物olanzapine比較不會造成錐體外症候群（extrapyramidal symptoms）， 下列何者為其可能的作用原因？",
+   "q": "相較於haloperidol，非典型抗精神病藥物olanzapine比較不會造成錐體外症候群（extrapyramidal symptoms），下列何者為其可能的作用原因？",
    "o": [
     "olanzapine活化α-adrenergic receptor",
     "olanzapine抑制突觸前dopamine釋放",
@@ -1055,7 +1055,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "下列具細胞週期專一性之抗癌藥物（cell cycle-specific agents）中，藥物與其所抑制細胞週期之配對，何者正 確？",
+   "q": "下列具細胞週期專一性之抗癌藥物（cell cycle-specific agents）中，藥物與其所抑制細胞週期之配對，何者正確？",
    "o": [
     "capecitabine－mitosis（M）期",
     "irinotecan－DNA synthesis（S）期",
@@ -1270,7 +1270,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
     "卵巢間質（ovarian stroma）結構常見於黏液性囊腺瘤（mucinous cystadenoma）",
     "固體假乳頭狀腫瘤（solid-pseudopapillary neoplasm）是良性腫瘤，通常發生在年輕男性",
     "漿液性囊性腫瘤（serous cystic neoplasm）於男性較常見，約為女性的兩倍",
-    "管內乳頭狀黏液性腫瘤（intraductal papillary mucinous neoplasm）組成包括柱狀、含黏液（mucin）的上皮細 胞，與胰管系統沒有流通"
+    "管內乳頭狀黏液性腫瘤（intraductal papillary mucinous neoplasm）組成包括柱狀、含黏液（mucin）的上皮細胞，與胰管系統沒有流通"
    ],
    "a": 0,
    "exp": "✅ (A) 胰臟黏液性囊性腫瘤的診斷特徵就是囊壁下方有「卵巢型間質」——緻密的梭形細胞間質且表現 ER／PR 與 inhibin；它幾乎只發生在中年女性、好發於胰體尾且不與胰管相通。\n❌ (B) 固體假乳頭狀腫瘤好發於年輕「女性」，屬低度惡性（有轉移可能），不是良性、也不是男性居多。\n❌ (C) 漿液性囊性腫瘤同樣以女性居多（約為男性兩倍），選項把性別比寫反了。\n❌ (D) 管內乳頭狀黏液性腫瘤依定義就是長在胰管內、「與胰管系統相通」，內視鏡下可見黏液自乳頭湧出。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch. The Pancreas（Cystic neoplasms）；WHO Classification of Tumours of the Digestive System, 5th ed.。"
@@ -1307,7 +1307,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 93,
    "pt": 1,
    "type": "single",
-   "q": "在嗜鉻細胞瘤（pheochromocytoma）中的支持細胞（sustentacular cells）最有可能以下列何種免疫組織化學染 色標記將其突顯出來？",
+   "q": "在嗜鉻細胞瘤（pheochromocytoma）中的支持細胞（sustentacular cells）最有可能以下列何種免疫組織化學染色標記將其突顯出來？",
    "o": [
     "嗜鉻粒蛋白（chromogranin）",
     "S100蛋白（S100）",
@@ -1340,7 +1340,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
     "此罕見病灶的臨床表徵與乳房的柏哲德氏病相似",
     "與乳頭的柏哲德氏病相同，外陰部乳房外柏哲德氏病大多數有伴隨的潛在侵襲癌",
     "該疾病的腫瘤細胞–柏哲德氏細胞（Paget cell）常常表現cytokeratin 7",
-    "柏哲德氏細胞可能向周邊上皮蔓延，超越外觀上肉眼可以辨識的區域，所以有時無法將病灶完全切除而導 致復發"
+    "柏哲德氏細胞可能向周邊上皮蔓延，超越外觀上肉眼可以辨識的區域，所以有時無法將病灶完全切除而導致復發"
    ],
    "a": 1,
    "exp": "✅ (B) 較不正確的是這一項：外陰部乳房外柏哲德氏病「大多數只侷限在表皮內」，僅少數（約 10～20%）合併潛在的侵襲癌或皮膚附屬器腺癌；乳頭的柏哲德氏病才幾乎一定伴隨底下的乳管癌。\n❌ (A) 兩者臨床上都表現為紅色、濕潤、界線清楚且會癢的濕疹樣斑塊，敘述正確。\n❌ (C) 柏哲德氏細胞是腺上皮分化的細胞，表現 cytokeratin 7、CEA、PAS 陽性黏液，可與黑色素瘤區分，敘述正確。\n❌ (D) 腫瘤細胞常沿表皮向外蔓延超過肉眼可見範圍，因此切緣容易殘留而復發，敘述正確。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch. The Female Genital Tract（Vulva: extramammary Paget disease）。"
@@ -1382,7 +1382,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
     "關節軟骨下之成骨細胞（subchondral osteocyte）因年紀累積之過度使用而損傷，引起該關節發炎反應",
     "關節滑液膜細胞（synoviocyte）退化，導致淋巴球浸潤該關節，引起發炎反應",
     "關節軟骨退化（articular cartilage degeneration）和軟骨細胞異常的修復能力（disordered repair of chondrocytes）",
-    "關節滑液膜細胞（synoviocyte）損傷退化，導致synoviocyte因修復而過度增生，阻礙關節附近組織之血管通 透性及養分供給"
+    "關節滑液膜細胞（synoviocyte）損傷退化，導致synoviocyte因修復而過度增生，阻礙關節附近組織之血管通透性及養分供給"
    ],
    "a": 2,
    "exp": "✅ (C) 退化性關節炎現在被理解為「關節軟骨的退化加上軟骨細胞修復失序」的疾病：軟骨細胞先增生並分泌基質金屬蛋白酶，蛋白多醣與第二型膠原被降解，軟骨軟化、纖維化、剝落，最後露出軟骨下骨形成象牙質化、骨贅與軟骨下囊腫。\n❌ (A) 軟骨下骨的改變（硬化、囊腫、骨贅）是軟骨破壞之後的續發變化，不是起始機轉。\n❌ (B) 滑液膜大量淋巴球浸潤是類風濕性關節炎的自體免疫特徵；退化性關節炎的滑膜發炎輕微且屬續發。\n❌ (D) 滑液膜細胞過度增生形成血管翳侵蝕軟骨與骨，同樣是類風濕性關節炎的機轉。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch. Bones, Joints, and Soft Tissue Tumors（Osteoarthritis）。"
@@ -1391,7 +1391,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 99,
    "pt": 1,
    "type": "single",
-   "q": "下列有關大腦類澱粉血管病變（cerebral amyloid angiopathy, CAA）的描述何者正確？①CAA是造成lobar hemorrhage的危險因子之一 ②導因於中小型腦膜或皮質腦動脈血管壁有包含tau蛋白之類澱粉沉積 ③CAA 致病率與ApoE基因（與阿茲海默症有因果關聯的基因）多形性變異（polymorphism）有關 ④CAA血管病變 常會引起血管纖維化（arteriolar sclerosis/fibrosis）",
+   "q": "下列有關大腦類澱粉血管病變（cerebral amyloid angiopathy, CAA）的描述何者正確？①CAA是造成lobar hemorrhage的危險因子之一 ②導因於中小型腦膜或皮質腦動脈血管壁有包含tau蛋白之類澱粉沉積 ③CAA 致病率與ApoE基因（與阿茲海默症有因果關聯的基因）多形性變異（polymorphism）有關 ④CAA血管病變常會引起血管纖維化（arteriolar sclerosis/fibrosis）",
    "o": [
     "①②",
     "①③",
@@ -1405,7 +1405,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med2'] = {
    "n": 100,
    "pt": 1,
    "type": "single",
-   "q": "髓芽細胞瘤（medulloblastoma, WHO grade IV）是一好發於兒童小腦，分化差之中樞神經腫瘤。其腫瘤分子 分類（molecular subtype）中，何者預後最佳？",
+   "q": "髓芽細胞瘤（medulloblastoma, WHO grade IV）是一好發於兒童小腦，分化差之中樞神經腫瘤。其腫瘤分子分類（molecular subtype）中，何者預後最佳？",
    "o": [
     "the WNT type",
     "the SHH type",

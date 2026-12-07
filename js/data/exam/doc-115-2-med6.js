@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "手術完成後，全身麻醉甦醒拔管（extubation of the trachea）時期，下列何者是最不可能發生之氣道相關 併發症？",
+   "q": "手術完成後，全身麻醉甦醒拔管（extubation of the trachea）時期，下列何者是最不可能發生之氣道相關併發症？",
    "o": [
     "上呼吸道阻塞",
     "支氣管痙攣",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "78 歲洗腎病人被公車撞，導致骨盆及大腿骨骨折，經急救復甦後入住加護病房，並使用呼吸器治療。在給與 輸液或輸血治療時，下列何者為最合適此病人使用的輸液反應（fluid responsiveness）評估指標？",
+   "q": "78 歲洗腎病人被公車撞，導致骨盆及大腿骨骨折，經急救復甦後入住加護病房，並使用呼吸器治療。在給與輸液或輸血治療時，下列何者為最合適此病人使用的輸液反應（fluid responsiveness）評估指標？",
    "o": [
     "量測中央靜脈壓（central venous pressure）",
     "計算脈壓變異率（pulse pressure variation）",
@@ -49,7 +49,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
    "type": "single",
    "q": "關於一氧化碳（carbon monoxide, CO）中毒，下列敘述何者最不適當？",
    "o": [
-    "因一氧化碳較易與血紅素結合，因此氧合血紅素（oxyhemoglobin）變少，會造成脈搏血氧飽和度（SpO2） 數值偏低",
+    "因一氧化碳較易與血紅素結合，因此氧合血紅素（oxyhemoglobin）變少，會造成脈搏血氧飽和度（SpO2）數值偏低",
     "中毒的定義為血中一氧化碳血紅素（carboxyhemoglobin）濃度＞15％",
     "臨床症狀可能出現頭痛、噁心、無力、意識混亂、休克等",
     "先給與 100％之氧氣面罩治療，高壓氧可加速降低體內一氧化碳血紅素（carboxyhemoglobin）"
@@ -66,7 +66,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
     "pulse oximetry 為呼吸監測中重要的工具",
     "end-tidal carbon dioxide 和動脈血液 CO2 分壓（PaCO2）數值不一定相同",
     "影像檢查如超音波，可幫助床邊呼吸監測，早期診斷 pneumothorax、consolidation 和 pleural effusion 等，在手術室與加護病房運用更加廣泛",
-    "胸部 X 光為肺水腫（pulmonary edema）早期診斷的最佳工具，肺水（lung water）增加 5％，就可以顯現 變化並判讀"
+    "胸部 X 光為肺水腫（pulmonary edema）早期診斷的最佳工具，肺水（lung water）增加 5％，就可以顯現變化並判讀"
    ],
    "a": 3,
    "exp": "✅ (D) 胸部 X 光為肺水腫早期診斷的最佳工具，肺水增加 5% 即可顯現變化（此敘述最不適當）：胸部 X 光對早期肺水腫並不敏感，肺水須增加約 30% 以上才會出現可辨識的影像變化；床邊肺超音波偵測 B 線的敏感度明顯更高、更早。\n❌ (A) 脈搏血氧儀為呼吸監測的重要工具：正確，是麻醉必備的基本監測。\n❌ (B) 呼氣末二氧化碳與動脈血二氧化碳分壓不一定相同：正確，兩者的差值反映肺泡死腔，在肺栓塞或低心輸出時擴大。\n❌ (C) 超音波可床邊早期診斷氣胸、實質化與肋膜積水：正確，已是重症與麻醉領域的標準技能。\n📚 出處：Miller《Anesthesia》第 9 版，呼吸監測章；Lichtenstein DA《BLUE-Protocol and Lung Ultrasound in the Critically Ill》, Chest 2015。"
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "術後病人疼痛難耐而使用靜脈注射的類鴉片藥物病人自控式止痛裝置（PCA），有關 PCA 的敘述，下列何者最 不適當？",
+   "q": "術後病人疼痛難耐而使用靜脈注射的類鴉片藥物病人自控式止痛裝置（PCA），有關 PCA 的敘述，下列何者最不適當？",
    "o": [
     "PCA 可設定給與劑量，不反應時間（lockout interval），由電腦控制，絕對安全",
     "PCA 可設定基本用量及每次按壓劑量",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "一位高度近視患者最近突然出現明顯之飛蚊症，眼底檢查結果如圖所示，此患者最有可能出現下列何種疾 病？",
+   "q": "一位高度近視患者最近突然出現明顯之飛蚊症，眼底檢查結果如圖所示，此患者最有可能出現下列何種疾病？",
    "o": [
     "牽引性視網膜剝離（tractional retinal detachment）",
     "裂孔性視網膜剝離（rhegmatogenous retinal detachment）",
@@ -202,7 +202,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "關於原發性隅角開放青光眼（primary open-angle glaucoma, POAG），下列何者正確？①兩眼眼壓差距 4 mmHg 以上是危險因子 ②女性較男性多 ③70 歲以上之族群，亞洲人之盛行率比白種人高 ④是歐洲人及非 洲人最多的青光眼種類",
+   "q": "關於原發性隅角開放青光眼（primary open-angle glaucoma, POAG），下列何者正確？①兩眼眼壓差距 4 mmHg 以上是危險因子 ②女性較男性多 ③70 歲以上之族群，亞洲人之盛行率比白種人高 ④是歐洲人及非洲人最多的青光眼種類",
    "o": [
     "①③",
     "②④",
@@ -244,7 +244,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "甲狀腺眼病變患者若同時有眼瞼內縮（lid retraction）、眼球活動困難（decrease of eye movements）以 及凸眼（exophthalmos），導致角膜破皮及視力受損，應優先考慮下列何種治療？",
+   "q": "甲狀腺眼病變患者若同時有眼瞼內縮（lid retraction）、眼球活動困難（decrease of eye movements）以及凸眼（exophthalmos），導致角膜破皮及視力受損，應優先考慮下列何種治療？",
    "o": [
     "口服硒（selenium）100 μg 每天 2 次",
     "眼皮矯正手術",
@@ -346,7 +346,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
    "q": "有關環狀軟骨（cricoid cartilage），下列敘述何者錯誤？",
    "o": [
     "環狀軟骨是呼吸道結構中唯一整圈的軟骨",
-    "連結於環狀軟骨後上方兩側的後環杓肌（posterior cricoarytenoid muscle）是關閉聲帶（vocal fold） 的肌肉",
+    "連結於環狀軟骨後上方兩側的後環杓肌（posterior cricoarytenoid muscle）是關閉聲帶（vocal fold）的肌肉",
     "環狀軟骨上方是甲狀軟骨，連結處所形成的環甲膜（cricothyroid membrane）是皮膚離呼吸道最近之處",
     "杓狀軟骨（arytenoid cartilage）位於環狀軟骨後上方兩側，藉由一個滑液關節（synovial joint）連結"
    ],
@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "30 歲男性，無抽菸喝酒病史，因數個月來聲音逐漸變差而就診，經喉內視鏡檢查如下圖，最可能之診斷為 何？",
+   "q": "30 歲男性，無抽菸喝酒病史，因數個月來聲音逐漸變差而就診，經喉內視鏡檢查如下圖，最可能之診斷為何？",
    "o": [
     "喉部類澱粉沉積症（laryngeal amyloidosis）",
     "喉乳突瘤病（laryngeal papillomatosis）",
@@ -489,7 +489,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
     "若篩檢結果為高風險，不可當做終止妊娠之診斷依據",
     "第一和第二孕期唐氏症篩檢對於雙胞胎妊娠檢驗效果較差",
     "胎兒頸部透明帶厚度，如大於 3mm 則染色體異常的風險增加",
-    "通常第一孕期唐氏症篩檢指標包含胎兒頸部透明帶厚度、母血清α胎兒蛋白（AFP）和β-人類絨毛膜刺激激 素（β-hCG）濃度"
+    "通常第一孕期唐氏症篩檢指標包含胎兒頸部透明帶厚度、母血清α胎兒蛋白（AFP）和β-人類絨毛膜刺激激素（β-hCG）濃度"
    ],
    "a": 3,
    "exp": "✅ (D) 第一孕期唐氏症篩檢指標包含頸部透明帶、母血清 AFP 和 β-hCG（此敘述錯誤）：第一孕期的組合篩檢是「頸部透明帶＋PAPP-A＋游離 β-hCG」；甲型胎兒蛋白（AFP）是第二孕期四指標篩檢的成分（AFP、hCG、uE3、inhibin A）。\n❌ (A) 篩檢高風險不可作為終止妊娠的診斷依據：正確，須以絨毛採樣或羊膜穿刺的核型分析確診。\n❌ (B) 雙胞胎妊娠的篩檢效果較差：正確，血清指標為兩胎兒的混合值，難以歸屬於個別胎兒。\n❌ (C) 頸部透明帶大於 3 mm 則染色體異常風險增加：正確，且增厚亦與心臟結構異常及多種症候群相關。\n📚 出處：ACOG《Practice Bulletin No. 226》；Williams《Obstetrics》第 26 版。"
@@ -498,7 +498,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "29 歲女性妊娠 32 週，主訴僵直性下腹疼痛，自外院轉診至醫學中心緊急剖腹產，手術中情況如圖所示，該 病人最可能的診斷為何？",
+   "q": "29 歲女性妊娠 32 週，主訴僵直性下腹疼痛，自外院轉診至醫學中心緊急剖腹產，手術中情況如圖所示，該病人最可能的診斷為何？",
    "o": [
     "placental abruption",
     "placenta previa with bleeding",
@@ -513,7 +513,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "36 歲孕婦 G1P0，本次懷孕接受一般健保給付之產檢項目，產檢結果皆為正常，無家族病史。目前妊娠 34 週，該孕婦主訴今日胎動明顯減少，而至門診求診。該孕婦按照安排，依序接受無壓力測試（nonstress test）及超音波檢查，結果如下：①無壓力測試：於 20 分鐘內出現 3 次心跳加速（accelerations），心跳 加速超過 15bpm 且持續 15 秒鐘以上。②超音波檢查：於檢查之 30 分鐘內，出現兩次持續 30 秒鐘的呼吸運 動，且有一次以上軀幹由伸直再回到彎曲的狀態，胎動共一次，羊水量正常（一個羊水腔直徑超過 2 公 分）。如何解讀目前胎兒生物生理評估（biophysical profile）的結果？",
+   "q": "36 歲孕婦 G1P0，本次懷孕接受一般健保給付之產檢項目，產檢結果皆為正常，無家族病史。目前妊娠 34 週，該孕婦主訴今日胎動明顯減少，而至門診求診。該孕婦按照安排，依序接受無壓力測試（nonstress test）及超音波檢查，結果如下：①無壓力測試：於 20 分鐘內出現 3 次心跳加速（accelerations），心跳 加速超過 15bpm 且持續 15 秒鐘以上。②超音波檢查：於檢查之 30 分鐘內，出現兩次持續 30 秒鐘的呼吸運動，且有一次以上軀幹由伸直再回到彎曲的狀態，胎動共一次，羊水量正常（一個羊水腔直徑超過 2 公分）。如何解讀目前胎兒生物生理評估（biophysical profile）的結果？",
    "o": [
     "得分 10 分，為一正常無窒息的胎兒（normal, nonasphyxiated fetus）",
     "得分 8 分，為一正常無窒息的胎兒（normal, nonasphyxiated fetus）",
@@ -555,7 +555,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "關於子癇前症引起腎小球毛細血管內皮病（glomerular capillary endotheliosis）之敘述，下列何者最不 適當？",
+   "q": "關於子癇前症引起腎小球毛細血管內皮病（glomerular capillary endotheliosis）之敘述，下列何者最不適當？",
    "o": [
     "內皮細胞（endothelial cell）腫脹",
     "內皮膜孔（endothelial fenestra）變大",
@@ -613,7 +613,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "深層浸潤性子宮內膜異位症（deeply infiltrative endometriosis），是指浸潤在腹膜下方至少幾毫米的深 度？",
+   "q": "深層浸潤性子宮內膜異位症（deeply infiltrative endometriosis），是指浸潤在腹膜下方至少幾毫米的深度？",
    "o": [
     "1",
     "3",
@@ -688,7 +688,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
     "25～29 歲女性無論是否接受過子宮肌瘤切除手術，子宮肌瘤發生機率都高於 40～44 歲女性",
     "10 年期間曾經生育過之女性，新診斷之子宮肌瘤的機率較未生育者低",
     "子宮肌瘤切除手術之前使用過 GnRH-a 來減少肌瘤體積者，術後再發生子宮肌瘤的機會比術前未使用 GnRH-a 者來得低",
-    "以超音波追蹤比較曾接受腹腔鏡子宮肌瘤切除術和開腹子宮肌瘤切除之病患，腹腔鏡子宮肌瘤切除術後子宮 肌瘤的再發生率較低"
+    "以超音波追蹤比較曾接受腹腔鏡子宮肌瘤切除術和開腹子宮肌瘤切除之病患，腹腔鏡子宮肌瘤切除術後子宮肌瘤的再發生率較低"
    ],
    "a": 1,
    "exp": "✅ (B) 10 年期間曾經生育過之女性，新診斷子宮肌瘤的機率較未生育者低：生產次數與子宮肌瘤風險呈負相關，每次足月生產都降低發生率，推測與產後子宮復舊過程中微小肌瘤的退化有關。\n❌ (A) 25～29 歲女性的肌瘤發生率高於 40～44 歲：恰好相反，發生率隨年齡增加而上升，於停經前的四十多歲達到高峰。\n❌ (C) 術前使用 GnRH 促效劑者術後復發機會較低：GnRH 促效劑雖能暫時縮小肌瘤、減少術中失血，但會使小肌瘤縮小而在術中被遺漏，反而可能增加日後復發。\n❌ (D) 腹腔鏡切除的復發率較開腹低：以超音波追蹤的研究顯示腹腔鏡術後的復發率相當或略高（觸診機會較少、小肌瘤易遺漏），並非較低。\n📚 出處：ACOG《Practice Bulletin No. 228: Management of Symptomatic Uterine Leiomyomas》；Te Linde《Operative Gynecology》第 12 版。"
@@ -781,7 +781,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "關於更年期症候群之血管動力變化（vasomotor symptoms）引起之相關熱潮紅（hot flashes）等症狀，下列 敘述何者錯誤？",
+   "q": "關於更年期症候群之血管動力變化（vasomotor symptoms）引起之相關熱潮紅（hot flashes）等症狀，下列敘述何者錯誤？",
    "o": [
     "停經前後發生症狀的時間可以長達十年",
     "肥胖的女性因為體脂肪較高，所以症狀較正常體重的更年期婦女輕微",
@@ -839,7 +839,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
    "type": "single",
    "q": "有關深腓神經（deep peroneal nerve）和淺腓神經（superficial peroneal nerve），下列敘述何者錯誤？",
    "o": [
-    "深腓神經支配的感覺範圍分布於足背（dorsum of the foot）的大部分皮膚，除了第一、二腳趾中間 （sparing first web space）的皮膚",
+    "深腓神經支配的感覺範圍分布於足背（dorsum of the foot）的大部分皮膚，除了第一、二腳趾中間（sparing first web space）的皮膚",
     "淺腓神經支配的感覺範圍分布於小腿外側的下三分之二（lower two-thirds of the lateral leg）的皮膚",
     "脛前肌（tibialis anterior muscle）由深腓神經所支配",
     "腓長肌（peroneus longus muscle）由淺腓神經所支配"
@@ -911,7 +911,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
    "o": [
     "是一種自體免疫疾病，特徵是患者免疫系統功能低下",
     "會造成滑膜的慢性發炎，甚至引起軟骨的侵蝕與骨頭的破壞",
-    "抗瓜胺酸化蛋白抗體（anti-citrullinated protein antibodies, ACPAs）呈現陽性反應的病人，一般病情 較嚴重且進行較為快速",
+    "抗瓜胺酸化蛋白抗體（anti-citrullinated protein antibodies, ACPAs）呈現陽性反應的病人，一般病情較嚴重且進行較為快速",
     "容易造成關節的攣縮及扭曲變形"
    ],
    "a": 0,
@@ -939,7 +939,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
    "o": [
     "髖關節發育不良（developmental dysplasia of the hip）患者以女童較多",
     "先天性肌肉性斜頸症（congenital muscular torticollis）患者以男童較多",
-    "先天性肌肉性斜頸症（congenital muscular torticollis）患者要評估有無髖關節發育不良 （developmental dysplasia of the hip）的發生",
+    "先天性肌肉性斜頸症（congenital muscular torticollis）患者要評估有無髖關節發育不良（developmental dysplasia of the hip）的發生",
     "先天性肌肉性斜頸症（congenital muscular torticollis）的發生率較髖關節發育不良（developmental dysplasia of the hip）的發生率為低"
    ],
    "a": 3,
@@ -1007,8 +1007,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
    "type": "single",
    "q": "電療（electrotherapy）常用於疼痛復健。有關電療之敘述，下列何者錯誤？",
    "o": [
-    "臨床常用之電療，包括經皮神經電刺激（transcutaneous electrical nerve stimulation, TENS）與干擾 波（interferential current, IFC）等",
-    "經皮神經電刺激（transcutaneous electrical nerve stimulation, TENS）所使用的原理為門閥理論 （gate control theory）",
+    "臨床常用之電療，包括經皮神經電刺激（transcutaneous electrical nerve stimulation, TENS）與干擾波（interferential current, IFC）等",
+    "經皮神經電刺激（transcutaneous electrical nerve stimulation, TENS）所使用的原理為門閥理論（gate control theory）",
     "適應症包括下背痛、退化性關節炎、血栓性靜脈炎、肌腱炎、韌帶扭傷等",
     "電療禁止使用於頸動脈竇附近，以免引起心律不整"
    ],
@@ -1049,7 +1049,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "20 歲男性病人車禍後 2 天出現右側肢體無力而被送到急診，頭頸部磁振造影檢查，發現他左中腦動脈區域有 小面積急性中風，左內頸動脈則有一半月形管壁增厚及管腔狹窄（T1 加權影像合併脂肪抑制），其最可能的 診斷為何？",
+   "q": "20 歲男性病人車禍後 2 天出現右側肢體無力而被送到急診，頭頸部磁振造影檢查，發現他左中腦動脈區域有小面積急性中風，左內頸動脈則有一半月形管壁增厚及管腔狹窄（T1 加權影像合併脂肪抑制），其最可能的診斷為何？",
    "o": [
     "頸動脈硬化合併血栓剝落",
     "急性顳動脈炎（temporal arteritis）",
@@ -1064,7 +1064,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "36 歲懷孕女性，因陰道出血而求診，到急診時生命徵象為：心跳 120/min，呼吸 20/min，血壓 86/54 mmHg。 過去病史曾有子宮外孕導致右側輸卵管切除，此次懷孕是透過體外人工受精（in vitro fertilization）而 受孕，下列敘述何者最適當？",
+   "q": "36 歲懷孕女性，因陰道出血而求診，到急診時生命徵象為：心跳 120/min，呼吸 20/min，血壓 86/54 mmHg。過去病史曾有子宮外孕導致右側輸卵管切除，此次懷孕是透過體外人工受精（in vitro fertilization）而受孕，下列敘述何者最適當？",
    "o": [
     "單一的 beta-human chorionic gonadotropin（β-hCG）檢驗數值無法有效區別正常懷孕與子宮外孕",
     "陰道出血如無伴隨腹痛，可排除子宮外孕",
@@ -1092,7 +1092,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "67 歲病人，下背痛兩個月，止痛藥治療無效，由家人帶至急診求診，經病史詢問及身體檢查發現，懷疑為馬 尾症候群（cauda equina syndrome），下列敘述何者最不適當？",
+   "q": "67 歲病人，下背痛兩個月，止痛藥治療無效，由家人帶至急診求診，經病史詢問及身體檢查發現，懷疑為馬尾症候群（cauda equina syndrome），下列敘述何者最不適當？",
    "o": [
     "下肢會有不等程度運動與感覺喪失",
     "不常見有尿滯留",
@@ -1134,7 +1134,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med6'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "35 歲女性，先生為獨子，已有二女，目前病人正接受試管嬰兒治療，想在胚胎植入前先作胚胎切片，確認染 色體是否正常。下列敘述何者最適當？",
+   "q": "35 歲女性，先生為獨子，已有二女，目前病人正接受試管嬰兒治療，想在胚胎植入前先作胚胎切片，確認染色體是否正常。下列敘述何者最適當？",
    "o": [
     "醫師不能幫她作胚胎切片，因為她可能會因此刻意選擇植入胚胎的性別",
     "醫師應幫她作胚胎切片，因為這是病患的權利",

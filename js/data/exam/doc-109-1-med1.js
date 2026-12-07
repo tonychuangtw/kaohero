@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med1'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "在心臟上方，將動脈群包括主動脈（ascending aorta）及肺動脈幹（pulmonary trunk），與靜脈群包括肺靜脈 （pulmonary vein）及上腔靜脈（superior vena cava）兩者分開的是：",
+   "q": "在心臟上方，將動脈群包括主動脈（ascending aorta）及肺動脈幹（pulmonary trunk），與靜脈群包括肺靜脈（pulmonary vein）及上腔靜脈（superior vena cava）兩者分開的是：",
    "o": [
     "心包膜橫竇（transverse pericardial sinus）",
     "心包膜斜竇（oblique pericardial sinus）",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med1'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "控制睫狀肌（ciliary muscle）的副交感節前神經纖維（parasympathetic preganglionic fibers），通常經由下列何 者進入睫狀神經節（ciliary ganglion）？",
+   "q": "控制睫狀肌（ciliary muscle）的副交感節前神經纖維（parasympathetic preganglionic fibers），通常經由下列何者進入睫狀神經節（ciliary ganglion）？",
    "o": [
     "動眼神經上分支（superior branch of oculomotor nerve）",
     "動眼神經下分支（inferior branch of oculomotor nerve）",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med1'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列何構造是位於會陰淺凹內（superficial perineal pouch）？①陰莖根（root of penis）②球尿道腺 （bulborethral gland） ③大前庭腺（greater vestibular gland） ④坐骨海綿體肌（ischiocavernosus muscle） ⑤尿道外括約肌（external urethral sphincter muscle）",
+   "q": "下列何構造是位於會陰淺凹內（superficial perineal pouch）？①陰莖根（root of penis）②球尿道腺（bulborethral gland） ③大前庭腺（greater vestibular gland） ④坐骨海綿體肌（ischiocavernosus muscle） ⑤尿道外括約肌（external urethral sphincter muscle）",
    "o": [
     "①②③",
     "①③④",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med1'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "由於胚體快速的成長，所以造成橫膈背部（dorsal part of diaphragm）的最終位置，相當於下列那一椎骨的高 度？",
+   "q": "由於胚體快速的成長，所以造成橫膈背部（dorsal part of diaphragm）的最終位置，相當於下列那一椎骨的高度？",
    "o": [
     "T8",
     "T10",
@@ -553,10 +553,10 @@ window.APP_EXAM_PAPERS['doc-109-1-med1'] = {
    "type": "single",
    "q": "下列有關骨髓（bone marrow）的敘述，何者正確？",
    "o": [
-    "具有竇狀系統（sinusoidal system），是一個封閉型的循環系統，新生的血球細胞必須穿透內皮 （endothelium），才能進入循環",
+    "具有竇狀系統（sinusoidal system），是一個封閉型的循環系統，新生的血球細胞必須穿透內皮（endothelium），才能進入循環",
     "黃骨髓（yellow bone marrow）是活化的骨髓，負責製造各種血球細胞",
     "在長骨（long bone）內的非造血空間，會被纖維母細胞（fibroblast）占據",
-    "巨核細胞（megakaryocyte）釋放的血小板（platelet），必須藉由網狀細胞（reticular cell）的協助，才能進 入竇狀系統（sinusoidal system）"
+    "巨核細胞（megakaryocyte）釋放的血小板（platelet），必須藉由網狀細胞（reticular cell）的協助，才能進入竇狀系統（sinusoidal system）"
    ],
    "a": 0,
    "exp": "✅ (A) 骨髓的血竇屬於封閉式循環：新生的血球必須主動穿過血竇內皮細胞（經內皮細胞本身形成的暫時性孔道）才能進入血流，這道關卡也是網織紅血球得先成熟到一定程度才會出現在周邊血的原因。\n❌ (B) 黃骨髓是被脂肪細胞取代、已停止造血的骨髓；活躍造血的是紅骨髓。\n❌ (C) 長骨內的非造血空間主要被「脂肪細胞」占據，不是纖維母細胞。\n❌ (D) 巨核細胞是把前血小板突起直接伸入血竇腔、在血流剪力下斷裂形成血小板，不需要網狀細胞協助。\n📚 出處：Ross & Pawlina, Histology: A Text and Atlas, 8th ed., Ch. Blood（Bone marrow and hemopoiesis）。"
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med1'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "下列何者是最符合心動週期（cardiac cycle）中心房壓（atrial pressure）、心室壓（ventricular pressure）與主 動脈壓（aortic pressure）相對關係的描述？",
+   "q": "下列何者是最符合心動週期（cardiac cycle）中心房壓（atrial pressure）、心室壓（ventricular pressure）與主動脈壓（aortic pressure）相對關係的描述？",
    "o": [
     "除了心室充血期（ventricular filling）外，心房壓都小於主動脈壓",
     "心室射血期（ventricular ejection）中，心室壓小於主動脈壓",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "假設其它條件不變，慢性阻塞性肺臟疾病（chronic obstructive pulmonary disease）患者若要達到與正常人相同 之通氣量（ventilation），則其每次呼吸時肋膜內壓（intrapleural pressure, Pip）的變化與正常人相比較應為下 列何者？",
+   "q": "假設其它條件不變，慢性阻塞性肺臟疾病（chronic obstructive pulmonary disease）患者若要達到與正常人相同之通氣量（ventilation），則其每次呼吸時肋膜內壓（intrapleural pressure, Pip）的變化與正常人相比較應為下列何者？",
    "o": [
     "較大",
     "較小",

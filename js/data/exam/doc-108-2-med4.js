@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "3天大的新生兒，在軀幹與手腳出現大小1～2 mm的紅色丘疹與水泡，一週後這些疹子在未經治療的情形之下 自行消失。下列那一項是最可能的診斷？",
+   "q": "3天大的新生兒，在軀幹與手腳出現大小1～2 mm的紅色丘疹與水泡，一週後這些疹子在未經治療的情形之下自行消失。下列那一項是最可能的診斷？",
    "o": [
     "Erythema toxicum",
     "Carbuncle",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "未規則產檢的媽媽急產，其新生兒因呼吸窘迫住院，細菌室通知血液培養長革蘭氏陽性球菌，下列何者為最可 能造成此新生兒敗血症的細菌？",
+   "q": "未規則產檢的媽媽急產，其新生兒因呼吸窘迫住院，細菌室通知血液培養長革蘭氏陽性球菌，下列何者為最可能造成此新生兒敗血症的細菌？",
    "o": [
     "Staphylococcus aureus",
     "Streptococcus agalactiae",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "7天大男嬰，發現有呼吸窘迫、發紺及心雜音。呼吸次數每分鐘60次合併厲害胸凹（Subcostal retraction）現 象，肝臟下緣位於右肋骨下4公分，右手血壓為90/50 mmHg，左手及下肢血壓約為60/45 mmHg。下列敘述何 者錯誤？",
+   "q": "7天大男嬰，發現有呼吸窘迫、發紺及心雜音。呼吸次數每分鐘60次合併厲害胸凹（Subcostal retraction）現象，肝臟下緣位於右肋骨下4公分，右手血壓為90/50 mmHg，左手及下肢血壓約為60/45 mmHg。下列敘述何者錯誤？",
    "o": [
     "需要給與前列腺素（Prostaglandin E₁）",
     "常合併胸腺發育不良（Thymic hypoplasia）",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "下列何種疾病是因膽色素結合酵素（glucuronyl transferase）活性不良所引起新生兒間接型高膽色素血症 （indirect hyperbilirubinemia）之原因？",
+   "q": "下列何種疾病是因膽色素結合酵素（glucuronyl transferase）活性不良所引起新生兒間接型高膽色素血症（indirect hyperbilirubinemia）之原因？",
    "o": [
     "Gilbert disease",
     "Hereditary spherocytosis",
@@ -147,8 +147,8 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "type": "single",
    "q": "依據兒童健康手冊，關於母乳哺育兒的正常生理現象，下列何者錯誤？",
    "o": [
-    "喝母乳的寶寶，黃疸可能持續到2～3個月才完全消退，但為避免其他疾病，如果寶寶滿月後仍有黃疸，應 請教兒科醫師",
-    "喝母乳的寶寶在頭幾個月的大便通常是稀稀水水的，帶有顆粒或酸味，甚至一吃就解便，一般屬於正常現 象，如果身高體重異常，應請教兒科醫師",
+    "喝母乳的寶寶，黃疸可能持續到2～3個月才完全消退，但為避免其他疾病，如果寶寶滿月後仍有黃疸，應請教兒科醫師",
+    "喝母乳的寶寶在頭幾個月的大便通常是稀稀水水的，帶有顆粒或酸味，甚至一吃就解便，一般屬於正常現象，如果身高體重異常，應請教兒科醫師",
     "有些寶寶在3週大以後，可能大便次數變少，變成3至4天才解1次軟便，甚至10到14天才解便1次",
     "喝母乳的寶寶其第一次胎便，常延遲至24至48小時才排出，屬於正常現象"
    ],
@@ -218,7 +218,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "q": "有關兒童過敏性紫斑症引起的腎臟發炎（Henoch-Schӧnlein purpura nephritis），下列敘述何者正確？",
    "o": [
     "於發病時，都會同時合併上呼吸道感染（Upper respiratory tract infection）的症狀",
-    "血尿（Hematuria）或蛋白尿（proteinuria）等腎臟方面的表現，都會與皮膚的表現（palpable purpura）同時 出現",
+    "血尿（Hematuria）或蛋白尿（proteinuria）等腎臟方面的表現，都會與皮膚的表現（palpable purpura）同時出現",
     "與IgA腎炎（IgA nephropathy）的鑑別診斷，必需藉由病理切片作判斷",
     "急性期有併發腎炎的患者，成年後罹患慢性腎臟病（Chronic kidney disease）的機會較大"
    ],
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "3歲大的兒童，門診的身體診察發現此病童頭圍小，戴助聽器，只能說出簡單的詞彙，而無法說出短句，其它 的身體診察正常。其出生史為足月自然產並合併黃疸及血小板過低。本次電腦斷層檢查發現腦室周圍有鈣 化。根據以上資訊下列那一種先天性感染疾病最有可能？",
+   "q": "3歲大的兒童，門診的身體診察發現此病童頭圍小，戴助聽器，只能說出簡單的詞彙，而無法說出短句，其它的身體診察正常。其出生史為足月自然產並合併黃疸及血小板過低。本次電腦斷層檢查發現腦室周圍有鈣化。根據以上資訊下列那一種先天性感染疾病最有可能？",
    "o": [
     "梅毒（Syphilis）",
     "弓漿蟲病（Toxoplasmosis）",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "一歲小孩自6個月大起，發生數次大哭後面色發黑，並喪失意識，數秒後清醒正常，身體診察無明顯異常，最 常見之疾病為何？",
+   "q": "一歲小孩自6個月大起，發生數次大哭後面色發黑，並喪失意識，數秒後清醒正常，身體診察無明顯異常，最常見之疾病為何？",
    "o": [
     "屏氣發作（Breath-holding spell）",
     "先天性心臟病（Congenital heart disease）",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "由於母親的甲狀腺促素受器阻斷抗體（maternal thyrotropin receptor-blocking antibody），導致其新生兒發生先 天性甲狀腺低能症（congenital hypothyroidism），下列敘述何者錯誤？",
+   "q": "由於母親的甲狀腺促素受器阻斷抗體（maternal thyrotropin receptor-blocking antibody），導致其新生兒發生先天性甲狀腺低能症（congenital hypothyroidism），下列敘述何者錯誤？",
    "o": [
     "當母親患有甲狀腺自體免疫疾病（autoimmune thyroid disease）時，應考慮此診斷",
     "患兒及其母親均可測到甲狀腺促素受器抗體（thyrotropin receptor antibody）",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列何者不是典型嚴重氣喘患童之肺功能測量儀（spirometry）測量結果？（FVC：forced vital capacity全力吐 氣量；FEV₁：forced expiratory volume at one second一秒全力吐氣量。）",
+   "q": "下列何者不是典型嚴重氣喘患童之肺功能測量儀（spirometry）測量結果？（FVC：forced vital capacity全力吐氣量；FEV₁：forced expiratory volume at one second一秒全力吐氣量。）",
    "o": [
     "FEV₁/ FVC比值＜0.80",
     "支氣管擴張反應FEV₁改善值≧12%",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "兒童全身性紅斑性狼瘡（Systemic lupus erythematosus, SLE）可以產生多種自體抗體，那兩種自體抗體專一性 最高？",
+   "q": "兒童全身性紅斑性狼瘡（Systemic lupus erythematosus, SLE）可以產生多種自體抗體，那兩種自體抗體專一性最高？",
    "o": [
     "Antinuclear antibody（ANA）和 Anti-double-stranded DNA（anti-dsDNA）",
     "Anti-La antibody和 Anti-Smith antibody",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "治療發紺性先天性心臟病常用的外科Blalock-Taussig分流術式（Blalock-Taussig shunt），主要是連接下列那二 條血管，以達到改善缺氧的效果？",
+   "q": "治療發紺性先天性心臟病常用的外科Blalock-Taussig分流術式（Blalock-Taussig shunt），主要是連接下列那二條血管，以達到改善缺氧的效果？",
    "o": [
     "鎖骨下動脈和同側肺靜脈（Subclavian artery and pulmonary vein of the same side）",
     "升主動脈和肺動脈（Ascending aorta and main pulmonary artery）",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "4歲男孩，因走路容易跌倒及爬樓梯有困難而就診，而且無法很順利的由椅子站起來，需要雙手幫忙，抽血發 現血中CK（Creatine kinase）濃度為18,000 IU/L，過去史顯示3歲以前發展里程碑是正常的，本病例最可能的 診斷是：",
+   "q": "4歲男孩，因走路容易跌倒及爬樓梯有困難而就診，而且無法很順利的由椅子站起來，需要雙手幫忙，抽血發現血中CK（Creatine kinase）濃度為18,000 IU/L，過去史顯示3歲以前發展里程碑是正常的，本病例最可能的診斷是：",
    "o": [
     "Charcot-Marie-Tooth disease",
     "Duchenne muscular dystrophy",
@@ -455,10 +455,10 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "type": "single",
    "q": "下列有關苯酮尿症（Phenylketonuria）的敘述，何者正確？",
    "o": [
-    "為體染色體顯性遺傳模式，主要為Phenylalanine hydroxylase（PAH）或 Tetrahydrobiopterin（BH4） defect所 造成",
+    "為體染色體顯性遺傳模式，主要為Phenylalanine hydroxylase（PAH）或 Tetrahydrobiopterin（BH4） defect所造成",
     "典型的苯酮尿症患者，出現發展遲緩，嘔吐，皮膚毛髮顏色變淡等症狀",
     "為避免智力受損，需限制苯丙胺酸（Phenylalanine）的攝食，建議維持血中苯丙胺酸在2 mg/dL以下",
-    "生育期之女性苯酮尿症（Phenylketonuria）患者，更應該嚴格控制血中苯丙胺酸（Phenylalanine）濃度，以 免生出苯酮尿症之嬰兒"
+    "生育期之女性苯酮尿症（Phenylketonuria）患者，更應該嚴格控制血中苯丙胺酸（Phenylalanine）濃度，以免生出苯酮尿症之嬰兒"
    ],
    "a": 1,
    "exp": "✅ (B) 未治療的典型苯酮尿症表現為進行性智能與發展遲緩、嘔吐、癲癇、行為問題，以及因酪胺酸不足而使皮膚毛髮顏色變淡與體味特殊（霉味），完全符合。\n❌ (A) 苯酮尿症是體染色體「隱性」遺傳。\n❌ (C) 血中苯丙胺酸的治療目標是維持在 2～6 mg/dL；壓到 2 mg/dL 以下反而造成必需胺基酸不足而影響生長。\n❌ (D) 母親血中苯丙胺酸過高會造成「母性苯酮尿症」——胎兒即使沒有遺傳到此病，仍可能出現小頭症、先天性心臟病與智能障礙，因此重點在保護胎兒而非「以免生出苯酮尿症嬰兒」。\n📚 出處：Nelson Textbook of Pediatrics, 21st ed., Ch. Defects in Metabolism of Amino Acids（Phenylketonuria）。"
@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "20歲男性，近兩個月出現關節腫脹，間歇性發燒至39°C伴隨肌肉痠痛情形。發燒後軀幹出現鮭魚色的皮疹， 全身檢查後沒有明顯的感染源，抽血檢查發現ANA(-)，rheumatoid factor (-)，ferritin > 10000 ng/ml，Anti- U1RNP (-)。最有可能為下列何種疾病？",
+   "q": "20歲男性，近兩個月出現關節腫脹，間歇性發燒至39°C伴隨肌肉痠痛情形。發燒後軀幹出現鮭魚色的皮疹，全身檢查後沒有明顯的感染源，抽血檢查發現ANA(-)，rheumatoid factor (-)，ferritin > 10000 ng/ml，Anti- U1RNP (-)。最有可能為下列何種疾病？",
    "o": [
     "全身性紅斑性狼瘡（systemic lupus erythematosus）",
     "風濕性關節炎（rheumatoid arthritis）",
@@ -585,7 +585,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "o": [
     "第一型乾癬往往好發於40歲以前，與HLA遺傳形態有關，而且治療效果往往較差",
     "乾癬患者有10~25%會併發有乾癬性關節炎",
-    "乾癬病灶處表皮細胞分泌的抗菌蛋白β-defensin 2或cathelicidin（LL37）減少，因此皮表細菌感染機會增加， 容易誘發乾癬發作",
+    "乾癬病灶處表皮細胞分泌的抗菌蛋白β-defensin 2或cathelicidin（LL37）減少，因此皮表細菌感染機會增加，容易誘發乾癬發作",
     "HIV族群中乾癬的盛行率高於一般民眾，且嚴重性較高"
    ],
    "a": 1,
@@ -625,7 +625,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "40歲男性，自2個月前開始有漸進性的右側耳鳴，此耳鳴與脈搏頻率相近，夜間會較大聲且影響其睡眠，並有 右側耳後枕部頭痛。最可能的診斷為何？",
+   "q": "40歲男性，自2個月前開始有漸進性的右側耳鳴，此耳鳴與脈搏頻率相近，夜間會較大聲且影響其睡眠，並有右側耳後枕部頭痛。最可能的診斷為何？",
    "o": [
     "腦內動靜脈畸形（arteriovenous malformation）",
     "硬腦膜靜脈竇栓塞（dural sinus thrombosis）",
@@ -639,7 +639,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "75歲男性，有高血壓及心房顫動多年，突發右側肢體偏癱與意識混沌而送至急診。至急診的時間為症狀發生 後1小時，初步的腦部CT未顯示腦出血，下列何種狀況不適合使用靜脈血栓溶解藥物（tissue plasminogen activator, tPA）治療？",
+   "q": "75歲男性，有高血壓及心房顫動多年，突發右側肢體偏癱與意識混沌而送至急診。至急診的時間為症狀發生後1小時，初步的腦部CT未顯示腦出血，下列何種狀況不適合使用靜脈血栓溶解藥物（tissue plasminogen activator, tPA）治療？",
    "o": [
     "一週前有短暫腦缺血發作",
     "血糖320 mg/dL",
@@ -653,7 +653,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "李小姐，55歲，因突發性頭痛及癲癇發作、意識障礙被同事送到急診室，其電腦斷層攝影檢查（CT）如下 圖。下列敘述何者錯誤？",
+   "q": "李小姐，55歲，因突發性頭痛及癲癇發作、意識障礙被同事送到急診室，其電腦斷層攝影檢查（CT）如下圖。下列敘述何者錯誤？",
    "o": [
     "可能診斷為蜘蛛網膜下腔出血（subarachnoid hemorrhage）",
     "最常見之病因為腦動脈瘤（aneurysm）破裂",
@@ -668,7 +668,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "李先生，45歲，患有偏頭痛（migraine），無高血壓、糖尿病病史，因腦梗塞住院。他的父親及弟弟也有腦梗 塞病史，弟弟除腦梗塞外，也有失智症（dementia）。下列敘述何者最正確？",
+   "q": "李先生，45歲，患有偏頭痛（migraine），無高血壓、糖尿病病史，因腦梗塞住院。他的父親及弟弟也有腦梗塞病史，弟弟除腦梗塞外，也有失智症（dementia）。下列敘述何者最正確？",
    "o": [
     "腦影像檢查顯示有水腦症",
     "合併有多發性神經病變（polyneuropathy）",
@@ -687,7 +687,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
     "Rasmussen encephalitis以半邊大腦切除術（hemispherectomy）為主",
     "失張發作（atonic seizure）以胼胝體切斷術（corpus callosotomy）為主",
     "兒童失神性癲癇（childhood absence epilepsy）以迷走神經刺激術（vagus nerve stimulation）為主",
-    "內側顳葉硬化症（medial temporal sclerosis）以顳葉切除術（temporal lobectomy）或杏仁體–海馬迴切除術 （amygdalohippocampectomy）為主"
+    "內側顳葉硬化症（medial temporal sclerosis）以顳葉切除術（temporal lobectomy）或杏仁體–海馬迴切除術（amygdalohippocampectomy）為主"
    ],
    "a": 2,
    "exp": "✅ (C) 錯的是這一項：兒童失神性癲癇是「藥物反應極佳」的全般型癲癇（ethosuximide 為首選，valproate、lamotrigine 次之），多數在青春期前後緩解，完全不需要手術，更不會以迷走神經刺激為主。\n❌ (A) Rasmussen 腦炎是單側大腦的進行性發炎，藥物難以控制，半腦切除（或半腦離斷）是有效治療。\n❌ (B) 失張發作造成的猝倒容易受傷，胼胝體切斷術可阻斷放電擴散到對側，是標準的緩解性手術。\n❌ (D) 內側顳葉硬化造成的藥物難治型癲癇，顳葉切除或杏仁核海馬迴切除的效果最好。\n📚 出處：Harrison's Principles of Internal Medicine, 21st ed., Ch. Seizures and Epilepsy（Surgical treatment）。"
@@ -700,7 +700,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "o": [
     "在中樞型睡眠呼吸中止症（central sleep apnea），橫膈膜及其他呼吸肌肉的運動中斷，空氣停止進出呼吸道",
     "以阻塞型睡眠呼吸中止症（obstructive sleep apnea）最為常見",
-    "在阻塞型睡眠呼吸中止症（obstructive sleep apnea）的治療上，可利用各種不同形式的口腔矯正器，或懸壅 垂軟顎咽整形手術（uvulopalatopharyngoplasty）、扁桃腺切除術、鼻部手術等",
+    "在阻塞型睡眠呼吸中止症（obstructive sleep apnea）的治療上，可利用各種不同形式的口腔矯正器，或懸壅垂軟顎咽整形手術（uvulopalatopharyngoplasty）、扁桃腺切除術、鼻部手術等",
     "給與輕鎮靜劑、安眠藥、肌肉鬆弛劑或抗焦慮等藥物為睡眠呼吸中止症首選之治療方法"
    ],
    "a": 3,
@@ -724,7 +724,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "85歲老太太身體一向硬朗，行動自如，女兒從美國回來，與老太太共眠。半夜，老太太醒來，問床邊人：妳 是誰？同住家人表示，這幾個月來，老太太常常找不到物品放在何處。到菜市場買菜，常常買回來冰箱已堆 滿的相同食材。這位老太太最可能得了何種病？",
+   "q": "85歲老太太身體一向硬朗，行動自如，女兒從美國回來，與老太太共眠。半夜，老太太醒來，問床邊人：妳是誰？同住家人表示，這幾個月來，老太太常常找不到物品放在何處。到菜市場買菜，常常買回來冰箱已堆滿的相同食材。這位老太太最可能得了何種病？",
    "o": [
     "Alzheimer disease",
     "dementia with Lewy bodies",
@@ -752,7 +752,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "62歲的老師上課中突然變得怪異，重複問同樣的問題。他的意識清楚、手腳靈活，最近沒有頭部外傷。被送 到鄰近醫院檢查，6小時後，逐漸恢復正常，但是對過去幾個小時完全沒有記憶。他最有可能的情況為：",
+   "q": "62歲的老師上課中突然變得怪異，重複問同樣的問題。他的意識清楚、手腳靈活，最近沒有頭部外傷。被送到鄰近醫院檢查，6小時後，逐漸恢復正常，但是對過去幾個小時完全沒有記憶。他最有可能的情況為：",
    "o": [
     "暫時性失憶症（transient global amnesia）",
     "阿茲海默症（Alzheimer disease）",
@@ -794,7 +794,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "52歲男性主訴雙手漸進性肌肉萎縮及無力，之後伴隨言語及吞嚥困難，神經學檢查發現舌頭及手腳肌肉萎 縮、肌束震顫（fasciculation）和深部肌腱反射增強，但感覺系統並無異常。下列何者為最可能之診斷？",
+   "q": "52歲男性主訴雙手漸進性肌肉萎縮及無力，之後伴隨言語及吞嚥困難，神經學檢查發現舌頭及手腳肌肉萎縮、肌束震顫（fasciculation）和深部肌腱反射增強，但感覺系統並無異常。下列何者為最可能之診斷？",
    "o": [
     "肌萎縮性側索硬化（amyotrophic lateral sclerosis）",
     "多發性硬化症（multiple sclerosis）",
@@ -836,7 +836,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "使用抗精神病藥（antipsychotics）引起錐體外症候群（extrapyramidal syndrome）的症狀，下列何者最有可能 造成呼吸困難？",
+   "q": "使用抗精神病藥（antipsychotics）引起錐體外症候群（extrapyramidal syndrome）的症狀，下列何者最有可能造成呼吸困難？",
    "o": [
     "肌張力異常（dystonia）",
     "靜坐不能（akathisia）",
@@ -892,7 +892,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "34歲的吳先生因多話，三天三夜沒睡，覺得自己能力很好可以選總統，一個月花了50萬買電視購物的產品， 被家人送至急診室，醫師診斷為躁症發作（manic episode），此時不應給予何種藥物？",
+   "q": "34歲的吳先生因多話，三天三夜沒睡，覺得自己能力很好可以選總統，一個月花了50萬買電視購物的產品，被家人送至急診室，醫師診斷為躁症發作（manic episode），此時不應給予何種藥物？",
    "o": [
     "fluoxetine",
     "olanzapine",
@@ -1061,7 +1061,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "50歲男性患者，主訴左側肢體無力已經二個星期，接受磁振造影檢查，圖A是注射顯影劑後的T1加權影像， 圖B是擴散加權影像（diffusion-weighted image），下列何者是最可能的診斷？",
+   "q": "50歲男性患者，主訴左側肢體無力已經二個星期，接受磁振造影檢查，圖A是注射顯影劑後的T1加權影像，圖B是擴散加權影像（diffusion-weighted image），下列何者是最可能的診斷？",
    "o": [
     "多型性神經膠母細胞瘤（glioblastoma）",
     "細菌性膿瘍（pyogenic abscess）",
@@ -1090,7 +1090,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "33歲健康女性，突發劇烈頭痛及暈厥（syncope），病人清醒後有頭痛、嘔吐及頸部酸痛現象，此時最優先的 檢查為何？",
+   "q": "33歲健康女性，突發劇烈頭痛及暈厥（syncope），病人清醒後有頭痛、嘔吐及頸部酸痛現象，此時最優先的檢查為何？",
    "o": [
     "不打顯影劑的腦部電腦斷層",
     "打顯影劑的腦部電腦斷層",
@@ -1104,7 +1104,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "一位50歲男性，過去並無特殊病史，突然發生癲癇大發作5分鐘，送入急診時又發作一次約3分鐘，現已停 止，目前意識不清楚，下列何者為不適當的處置？",
+   "q": "一位50歲男性，過去並無特殊病史，突然發生癲癇大發作5分鐘，送入急診時又發作一次約3分鐘，現已停止，目前意識不清楚，下列何者為不適當的處置？",
    "o": [
     "維持呼吸道暢通",
     "安排頭部電腦斷層掃描",
@@ -1118,7 +1118,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "14歲的小鐘因出生時發生周產期窒息，導致腦部嚴重受傷，對外界的反應只是少許的身體扭動及喉頭模糊不 清的聲音，十幾年來此種狀況無明顯改變。他的父母因年老無法再照顧他，3年前將他遷入重殘機構照顧。兩 天前於鼻胃管餵食後數小時出現呼吸急促現象，機構特約醫師給予口服藥物治療後情況仍未改善，機構護理 人員緊急將他送到醫院，你在急診室為他做相關的檢查，發現他兩側嚴重肺炎，血液氣體分析顯示嚴重呼吸 衰竭，需緊急做氣管插管使用呼吸器。但無法聯繫上他的父母，而小鐘的情況於使用氧氣及鼻式正壓裝置後 未見改善，且出現低血壓現象，此時下列那一種作法最為恰當？",
+   "q": "14歲的小鐘因出生時發生周產期窒息，導致腦部嚴重受傷，對外界的反應只是少許的身體扭動及喉頭模糊不清的聲音，十幾年來此種狀況無明顯改變。他的父母因年老無法再照顧他，3年前將他遷入重殘機構照顧。兩天前於鼻胃管餵食後數小時出現呼吸急促現象，機構特約醫師給予口服藥物治療後情況仍未改善，機構護理人員緊急將他送到醫院，你在急診室為他做相關的檢查，發現他兩側嚴重肺炎，血液氣體分析顯示嚴重呼吸衰竭，需緊急做氣管插管使用呼吸器。但無法聯繫上他的父母，而小鐘的情況於使用氧氣及鼻式正壓裝置後未見改善，且出現低血壓現象，此時下列那一種作法最為恰當？",
    "o": [
     "持續聯繫他的父母及繼續目前的治療，但不插管",
     "請送小鐘來的機構護理人員做決定",
@@ -1132,7 +1132,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med4'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "保護病人隱私是由來已久的醫學倫理傳統，但在例外的情形下，醫師有主動通報的義務。依照我國醫療法規 定，醫師遇有下列那些情形，應該主動向主管機關通報？①病人可能是受虐兒童 ②病人可能罹患法定傳染 病 ③病人可能涉及保險詐欺 ④病人可能是警政機關通緝的犯人",
+   "q": "保護病人隱私是由來已久的醫學倫理傳統，但在例外的情形下，醫師有主動通報的義務。依照我國醫療法規定，醫師遇有下列那些情形，應該主動向主管機關通報？①病人可能是受虐兒童 ②病人可能罹患法定傳染病 ③病人可能涉及保險詐欺 ④病人可能是警政機關通緝的犯人",
    "o": [
     "僅①③④",
     "僅①②④",

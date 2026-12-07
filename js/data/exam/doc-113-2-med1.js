@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "雙眼向右看時，右眼的外直肌收縮，同時左眼的內直肌收縮。腦幹內負責啟動兩眼協調進行外側注視 （lateral gaze）的神經核，主要是下列何者？",
+   "q": "雙眼向右看時，右眼的外直肌收縮，同時左眼的內直肌收縮。腦幹內負責啟動兩眼協調進行外側注視（lateral gaze）的神經核，主要是下列何者？",
    "o": [
     "動眼神經核（oculomotor nucleus）",
     "外旋神經核（abducens nucleus）",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "肺臟（lung）發育進入那一時期之後，會開始出現明顯的血氣障壁（blood-air barrier），以及產生較多 的表面張力劑（surfactant）？",
+   "q": "肺臟（lung）發育進入那一時期之後，會開始出現明顯的血氣障壁（blood-air barrier），以及產生較多的表面張力劑（surfactant）？",
    "o": [
     "偽腺期（pseudoglandular stage）",
     "末囊期（terminal sac stage）",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "一般用來觀察組織切片的明視野顯微鏡（bright-field microscope），其最佳解析度（resolution）大約 是：",
+   "q": "一般用來觀察組織切片的明視野顯微鏡（bright-field microscope），其最佳解析度（resolution）大約是：",
    "o": [
     "0.2 mm",
     "0.2 μm",
@@ -579,7 +579,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "下列何種細胞具有類似未分化間質幹細胞（undifferentiated mesenchymal stem cell）的特性，受刺激能 分化形成內皮細胞或平滑肌細胞？",
+   "q": "下列何種細胞具有類似未分化間質幹細胞（undifferentiated mesenchymal stem cell）的特性，受刺激能分化形成內皮細胞或平滑肌細胞？",
    "o": [
     "周細胞（pericytes）",
     "軟骨細胞（chondrocytes）",
@@ -623,9 +623,9 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "type": "single",
    "q": "下列有關腎小管（renal tubule）結構之敘述，何者錯誤？",
    "o": [
-    "近曲小管（proximal convoluted tubule）和遠曲小管（distal convoluted tubule）的管壁細胞均有基 部橫紋（basal striation）",
+    "近曲小管（proximal convoluted tubule）和遠曲小管（distal convoluted tubule）的管壁細胞均有基部橫紋（basal striation）",
     "近曲小管（proximal convoluted tubule）的管壁細胞頂端之微絨毛數量比遠曲小管（distal convoluted tubule）的管壁細胞頂端之微絨毛數量多",
-    "腎髓射線（medullary ray）包括腎元（nephron）的近曲小管（proximal convoluted tubule）與遠曲小 管（distal convoluted tubule）",
+    "腎髓射線（medullary ray）包括腎元（nephron）的近曲小管（proximal convoluted tubule）與遠曲小管（distal convoluted tubule）",
     "緻密斑（macula densa）是由遠曲小管（distal convoluted tubule）的管壁細胞特化而成"
    ],
    "a": 2,
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "卵巢濾泡（ovarian follicle）成長時，顆粒細胞（granulosa cell）之間的接合構造（junction），何者 會廣泛的出現？",
+   "q": "卵巢濾泡（ovarian follicle）成長時，顆粒細胞（granulosa cell）之間的接合構造（junction），何者會廣泛的出現？",
    "o": [
     "緊密接合（tight junction）",
     "黏連接合（adherens junction）",
@@ -691,12 +691,12 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列關於語言優勢腦半球（dominant hemisphere）或語言互補式特化（complementary specialization） 半球的描述，下列何項最適當？",
+   "q": "下列關於語言優勢腦半球（dominant hemisphere）或語言互補式特化（complementary specialization）半球的描述，下列何項最適當？",
    "o": [
     "多數人負責語言理解和製造的語言優勢腦半球皆位於右腦半球",
     "語言優勢腦半球和人臉及負向表情辨識的優勢腦半球通常位於不同半球",
     "語言優勢腦半球是一個將語言的視空間化表徵特性轉化為時間表徵特性的腦半球",
-    "Wernicke's aphasia是專指語言優勢腦半球的Wernicke's area受損，使語言的製造上出現問題，但語言理 解是正常的"
+    "Wernicke's aphasia是專指語言優勢腦半球的Wernicke's area受損，使語言的製造上出現問題，但語言理解是正常的"
    ],
    "a": 1,
    "exp": "✅ (B) 語言優勢腦半球和人臉及負向表情辨識的優勢腦半球通常位於不同半球：正確，這正是「互補式特化」的意涵——語言功能約九成以上在左腦，而臉孔辨識、情緒（尤其負向情緒）處理與視空間能力則以右腦為主。\n❌ (A) 多數人的語言優勢半球位於右腦：恰好相反，約 95% 的右利者與七成以上的左利者語言優勢在「左」腦。\n❌ (C) 把語言的視空間表徵轉化為時間表徵：語言處理的特性正好相反——左腦擅長的是序列與時序處理，右腦才主司視空間整體處理。\n❌ (D) Wernicke 失語症的語言製造有問題而理解正常：完全顛倒——此症的特徵是「理解嚴重受損」，說話流暢但內容空洞且不自知。\n📚 出處：Kandel《Principles of Neural Science》第 6 版，語言與大腦側化章。"
@@ -708,9 +708,9 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "q": "下列有關神經肌肉聯結或神經肌接頭（neuromuscular junction）之敘述，何項最不適當？",
    "o": [
     "當junction的後方是骨骼肌的肌梭外肌纖維（extrafusal muscle fiber），junction的前方往往是alpha- motor neuron",
-    "在該處產生的endplate potential，是指junction前方運動神經元軸突末端膨紐（terminal bouton）細胞 膜上產生的graded potential",
-    "junction前方運動神經元釋放的神經傳導物質通常是乙醯膽鹼，junction後方的肌纖維細胞膜上的乙醯膽 鹼受體本身為一陽離子通道",
-    "在該junction處發現的miniature endplate potential，可用於推論出該junction前方的神經元在釋放神 經傳導物質時可能是以vesicle為單位的量子釋放（quantal release）"
+    "在該處產生的endplate potential，是指junction前方運動神經元軸突末端膨紐（terminal bouton）細胞膜上產生的graded potential",
+    "junction前方運動神經元釋放的神經傳導物質通常是乙醯膽鹼，junction後方的肌纖維細胞膜上的乙醯膽鹼受體本身為一陽離子通道",
+    "在該junction處發現的miniature endplate potential，可用於推論出該junction前方的神經元在釋放神經傳導物質時可能是以vesicle為單位的量子釋放（quantal release）"
    ],
    "a": 1,
    "exp": "✅ (B) 終板電位是指接合處「前方」運動神經元軸突末端膨紐細胞膜上產生的分級電位（最不適當）：終板電位發生在「後方」的肌肉細胞膜（運動終板）上——乙醯膽鹼與受體結合後開啟陽離子通道所產生的去極化電位。\n❌ (A) 後方是肌梭外纖維時，前方往往是 α 運動神經元：正確（支配肌梭內纖維的是 γ 運動神經元）。\n❌ (C) 傳導物質為乙醯膽鹼、受體本身即陽離子通道：正確，屬離子通道型的尼古丁受體。\n❌ (D) 微小終板電位可推論以囊泡為單位的量子釋放：正確，是 Katz 的經典實驗依據。\n📚 出處：Kandel《Principles of Neural Science》第 6 版，突觸傳遞章。"
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "急診來了一位患者，半年前他曾經進行健康檢查，檢查人員抽取 1 mL的血液，經離心後測量血漿 （plasma）體積為 0.6 mL，並告訴他正常。今日他因身體不適來到急診室，再次進行血液檢查後，醫生告 訴患者出現貧血現象。下列那一個數值，最可能是今日此患者在急診室測到的血比容（hematocrit）？",
+   "q": "急診來了一位患者，半年前他曾經進行健康檢查，檢查人員抽取 1 mL的血液，經離心後測量血漿（plasma）體積為 0.6 mL，並告訴他正常。今日他因身體不適來到急診室，再次進行血液檢查後，醫生告訴患者出現貧血現象。下列那一個數值，最可能是今日此患者在急診室測到的血比容（hematocrit）？",
    "o": [
     "30%",
     "40%",
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "相較於健康者，肺氣腫（emphysema）的病患有下列那些特徵？①呼吸道阻力（airway resistance）增 加 ②肺臟順應性（lung compliance）減少 ③生理無效腔（physiological dead space）增加 ④體動 脈（systemic artery）血中血氧飽和度百分比（oxygen saturation percentage, SaO₂）不變",
+   "q": "相較於健康者，肺氣腫（emphysema）的病患有下列那些特徵？①呼吸道阻力（airway resistance）增加 ②肺臟順應性（lung compliance）減少 ③生理無效腔（physiological dead space）增加 ④體動脈（systemic artery）血中血氧飽和度百分比（oxygen saturation percentage, SaO₂）不變",
    "o": [
     "①②③④",
     "僅①③",
@@ -903,8 +903,8 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "type": "single",
    "q": "關於腸道內分泌荷爾蒙（hormones）的生理功能敘述，下列何者最適當？",
    "o": [
-    "膽囊收縮素（cholecystokinin, CCK）主要促進胃排空（gastric emptying），並可促進胃結腸反射 （gastrocolic reflex）",
-    "膽囊收縮素（cholecystokinin, CCK）可因感受腸道酸鹼值（pH）下降而分泌，主要促進奧迪氏括約肌 （sphincter of Oddi）收縮",
+    "膽囊收縮素（cholecystokinin, CCK）主要促進胃排空（gastric emptying），並可促進胃結腸反射（gastrocolic reflex）",
+    "膽囊收縮素（cholecystokinin, CCK）可因感受腸道酸鹼值（pH）下降而分泌，主要促進奧迪氏括約肌（sphincter of Oddi）收縮",
     "胰泌素（secretin）主要促進胰臟碳酸根離子（HCO₃⁻）釋放，並抑制胃部氫離子（H⁺）分泌",
     "胰泌素（secretin）可因感受腸道中之酸鹼值（pH）上升而分泌，主要促進胰臟製造消化酵素"
    ],
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "若受試者的腎血流量（renal blood flow）為1,250 mL/min，血比容（hematocrit）為50%，腎絲球過濾率 （glomerular filtration rate）125 mL/min，則其腎臟之過濾分數（filtration fraction）最接近下列 何者？",
+   "q": "若受試者的腎血流量（renal blood flow）為1,250 mL/min，血比容（hematocrit）為50%，腎絲球過濾率（glomerular filtration rate）125 mL/min，則其腎臟之過濾分數（filtration fraction）最接近下列何者？",
    "o": [
     "20%",
     "40%",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "一位被評估為身材矮小的6歲女童，血中生長激素濃度卻落在該年齡層正常範圍，下列何者為最可能的致病 原因？",
+   "q": "一位被評估為身材矮小的6歲女童，血中生長激素濃度卻落在該年齡層正常範圍，下列何者為最可能的致病原因？",
    "o": [
     "腦下垂體前葉生長激素釋放激素（GHRH）受體結構缺損",
     "生長激素受體結構缺損",
@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "飯後胰島素明顯增加，相對而言，下列何種組織是其最主要的作用標的，以促使葡萄糖進入其細胞而降低血 糖？",
+   "q": "飯後胰島素明顯增加，相對而言，下列何種組織是其最主要的作用標的，以促使葡萄糖進入其細胞而降低血糖？",
    "o": [
     "腎臟組織",
     "大腦皮質",
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "Alanine aminotransferase可將丙胺酸（alanine）轉換為丙酮酸（pyruvate），下列何者是此轉胺作用 （transamination）所需的輔酶？",
+   "q": "Alanine aminotransferase可將丙胺酸（alanine）轉換為丙酮酸（pyruvate），下列何者是此轉胺作用（transamination）所需的輔酶？",
    "o": [
     "NADPH",
     "NADH",
@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "單股DNA的結構相當有彈性，可自我纏繞為多股的特殊構型以進行基因表達的調控。目前已知在端粒 （telomere）鳥嘌呤（guanine）含量較高之單股DNA以下列何種結構穩定存在於細胞內？",
+   "q": "單股DNA的結構相當有彈性，可自我纏繞為多股的特殊構型以進行基因表達的調控。目前已知在端粒（telomere）鳥嘌呤（guanine）含量較高之單股DNA以下列何種結構穩定存在於細胞內？",
    "o": [
     "雙股DNA結構",
     "三股DNA結構",
@@ -1349,7 +1349,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "n": 96,
    "pt": 1,
    "type": "single",
-   "q": "人類棕色脂肪組織（brown adipose tissue）中，thermogenin利用下列何種物質在粒線體內膜兩側的濃度 差，做為產熱的能量來源？",
+   "q": "人類棕色脂肪組織（brown adipose tissue）中，thermogenin利用下列何種物質在粒線體內膜兩側的濃度差，做為產熱的能量來源？",
    "o": [
     "ATP",
     "氫離子（H⁺）",
@@ -1391,7 +1391,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med1'] = {
    "n": 99,
    "pt": 1,
    "type": "single",
-   "q": "磷脂酶C（phospholipase C）水解phosphatidylinositol 4,5-bisphosphate（PIP₂），直接產生的次級訊 息傳遞者（second messenger）包括下列何者？",
+   "q": "磷脂酶C（phospholipase C）水解phosphatidylinositol 4,5-bisphosphate（PIP₂），直接產生的次級訊息傳遞者（second messenger）包括下列何者？",
    "o": [
     "二醯基甘油（diacylglycerol）",
     "磷脂醯肌醇（phosphatidylinositol）",

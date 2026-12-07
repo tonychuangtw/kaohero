@@ -539,7 +539,7 @@ window.APP_EXAM_PAPERS['cus-110-1-cusc025'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "堅 持個 人權利 的學 者 Robert Nozick， 從歷 史角度 提出 「資 格賦予 理論 」（entitlement theory），認為正義必須立基於三個原則，不包括下列何者？",
+   "q": "堅持個人權利的學者 Robert Nozick，從歷史角度提出「資格賦予理論」（entitlement theory），認為正義必須立基於三個原則，不包括下列何者？",
    "o": [
     "占取",
     "轉讓",

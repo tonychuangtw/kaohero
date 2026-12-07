@@ -381,7 +381,7 @@ window.APP_EXAM_PAPERS['slp-103-2-slp1'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "下列聲道（vocal tract）的構造，那一些基本上必須使用儀器工具才看得到？①下咽部 （hypopharynx） ②鼻咽部（nasopharynx） ③口咽部（oropharynx）④軟顎（soft palate）",
+   "q": "下列聲道（vocal tract）的構造，那一些基本上必須使用儀器工具才看得到？①下咽部（hypopharynx） ②鼻咽部（nasopharynx） ③口咽部（oropharynx）④軟顎（soft palate）",
    "o": [
     "②③",
     "①③④",

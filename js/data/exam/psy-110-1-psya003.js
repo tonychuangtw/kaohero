@@ -292,7 +292,7 @@ window.APP_EXAM_PAPERS['psy-110-1-psya003'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "John Bowlby 強 調個 體與生俱有 一 個基本 行為 系統 ，讓個 體與 主要照顧者 保持接近 感（proximity） ，在面對危險時，可透過主要照顧者的照顧與保護而生存下來。此行為系統是何者？",
+   "q": "John Bowlby 強調個體與生俱有一個基本行為系統，讓個體與主要照顧者保持接近感（proximity），在面對危險時，可透過主要照顧者的照顧與保護而生存下來。此行為系統是何者？",
    "o": [
     "Cognitive Processing System",
     "Feeding System",

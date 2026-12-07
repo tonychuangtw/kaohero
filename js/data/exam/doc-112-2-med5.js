@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "困難梭狀芽孢桿菌感染症（Clostridioides difficile infection）是抗生素相關性腹瀉常見的原因，與腹部手術後之 恢復過程息息相關，下列敘述何者錯誤？",
+   "q": "困難梭狀芽孢桿菌感染症（Clostridioides difficile infection）是抗生素相關性腹瀉常見的原因，與腹部手術後之恢復過程息息相關，下列敘述何者錯誤？",
    "o": [
     "症狀會出現水瀉、血便、發燒",
     "診斷可從糞便的困難梭狀桿菌毒素試驗檢出陽性或是藉由大腸鏡進行切片檢查",
@@ -80,7 +80,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
     "77歲女性，消化性潰瘍穿孔術後，因呼吸衰竭持續使用呼吸器，於術後第21天發生肺炎與敗血症",
     "45歲男性，長期肝硬化與糖尿病，於接受未置入人工網膜之疝氣修補手術28天後，癒合不良產生分泌物與膿 瘍",
     "69歲男性，接受膝關節置換手術11個月後，傷口出現紅腫，皮下穿刺之組織液細菌培養呈現陽性反應",
-    "82歲女性，接受經腹腔鏡部分胃切除手術，腹部傷口正常，然而於術後第6天出現劇烈腹痛與發燒，電腦斷 層發現腸胃道吻合處有膿瘍形成"
+    "82歲女性，接受經腹腔鏡部分胃切除手術，腹部傷口正常，然而於術後第6天出現劇烈腹痛與發燒，電腦斷層發現腸胃道吻合處有膿瘍形成"
    ],
    "a": 0,
    "exp": "✅ (A) 術後第 21 天發生的呼吸器相關肺炎與敗血症（不符合定義）：手術部位感染的定義限於「切口或手術操作到的器官腔室」；肺炎屬於另一類醫療照護相關感染，與手術部位無關。\n❌ (B) 無植入物的疝氣修補術後 28 天出現傷口膿瘍：符合，無植入物者的認定期限為 30 天內。\n❌ (C) 膝關節置換術後 11 個月的深部感染：符合，有人工植入物者的認定期限延長至 90 天（舊定義為一年），且此為典型的人工關節感染。\n❌ (D) 術後第 6 天在吻合處形成膿瘍：符合「器官或腔室」手術部位感染的定義。\n📚 出處：美國疾病管制與預防中心《National Healthcare Safety Network Surgical Site Infection Event》定義。"
@@ -202,7 +202,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "有關血管腫瘤和血管畸形，下列何者錯誤？①有一半比例的血管瘤（hemangioma）在一歲前會完全消失 ② 硬化劑注射（sclerotherapy）是治療動靜脈畸形（arteriovenous malformation）的最好方法 ③血管腫瘤 （vascular tumors）是因為內皮細胞異常增生，血管畸形（vascular malformations）是動靜脈或淋巴系統異常 發展 ④微血管畸形與動靜脈畸形不同，會隨著年紀增長而萎縮變小，甚至消失",
+   "q": "有關血管腫瘤和血管畸形，下列何者錯誤？①有一半比例的血管瘤（hemangioma）在一歲前會完全消失 ② 硬化劑注射（sclerotherapy）是治療動靜脈畸形（arteriovenous malformation）的最好方法 ③血管腫瘤 （vascular tumors）是因為內皮細胞異常增生，血管畸形（vascular malformations）是動靜脈或淋巴系統異常發展 ④微血管畸形與動靜脈畸形不同，會隨著年紀增長而萎縮變小，甚至消失",
    "o": [
     "僅①③",
     "②③",
@@ -272,7 +272,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "王同學和同學在KTV歡唱，突然電線走火引起火災。包廂內沙發地毯燃燒，煙霧瀰漫。王同學逃出現場後被 送往醫院，發現面部燻黑，有水泡，雙上肢及下肢燒傷。此時如果你是值班外科醫師處理王同學，下列何項 錯誤？",
+   "q": "王同學和同學在KTV歡唱，突然電線走火引起火災。包廂內沙發地毯燃燒，煙霧瀰漫。王同學逃出現場後被送往醫院，發現面部燻黑，有水泡，雙上肢及下肢燒傷。此時如果你是值班外科醫師處理王同學，下列何項錯誤？",
    "o": [
     "懷疑有吸入性灼傷應照胸部X光，無法確認時再做胸部電腦斷層（CT scan）",
     "嚴重燒傷（severe burn），主要死因之一為吸入性灼傷",
@@ -289,7 +289,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "q": "主動脈剝離是一項廣為人知的急症，關於其敘述下列何者錯誤？",
    "o": [
     "當剝離範圍包含主動脈根部（aortic root）時，可能造成急性主動脈瓣閉鎖不全",
-    "主動脈剝離依照Stanford的分類，是以intima tear的位置分為type A及type B，type A是指破口位於升主動脈 （ascending aorta），type B則是破口位於降主動脈",
+    "主動脈剝離依照Stanford的分類，是以intima tear的位置分為type A及type B，type A是指破口位於升主動脈（ascending aorta），type B則是破口位於降主動脈",
     "acute type A aortic dissection須接受緊急開胸手術修補，最主要是為了防止急性升主動脈破裂",
     "acute type B aortic dissection若無合併灌流不足症候群，可先使用藥物控制血壓"
    ],
@@ -300,7 +300,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "有關血管腔内治療腹主動脈瘤（endovascular treatment of abdominal aortic aneurysm）發生滲漏（endoleak）的 敘述，下列何者錯誤？",
+   "q": "有關血管腔内治療腹主動脈瘤（endovascular treatment of abdominal aortic aneurysm）發生滲漏（endoleak）的敘述，下列何者錯誤？",
    "o": [
     "第一型發生在支架血管近端的接觸區",
     "第二型發生在暢通的腰動脈或是下腸繫膜動脈回流造成",
@@ -314,7 +314,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "65歲男子，以血管重建術治療急性下肢缺血2小時後，下肢發生劇烈疼痛。檢查發現小腿肌肉緊繃，且被動彎 曲時產生劇烈疼痛；足部無脈搏，但有杜卜勒訊號（positive ultrasound signal）。關於此病人，下列何種情形 最不可能發生？",
+   "q": "65歲男子，以血管重建術治療急性下肢缺血2小時後，下肢發生劇烈疼痛。檢查發現小腿肌肉緊繃，且被動彎曲時產生劇烈疼痛；足部無脈搏，但有杜卜勒訊號（positive ultrasound signal）。關於此病人，下列何種情形最不可能發生？",
    "o": [
     "高血鉀",
     "高血鈣",
@@ -342,7 +342,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "一個8個月大的男嬰，因主動脈瓣狹窄（aortic stenosis）診斷入院，因呼吸喘而插管，左心室到主動脈壓力差 為60 mmHg，下列建議之治療方式何者最不適合？",
+   "q": "一個8個月大的男嬰，因主動脈瓣狹窄（aortic stenosis）診斷入院，因呼吸喘而插管，左心室到主動脈壓力差為60 mmHg，下列建議之治療方式何者最不適合？",
    "o": [
     "氣球擴張術（balloon valvuloplasty）",
     "直視下主動脈瓣膜切開術（surgical valvotomy）",
@@ -358,7 +358,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "type": "single",
    "q": "關於食道憩室（diverticula）之敘述，下列何者錯誤？",
    "o": [
-    "食道憩室（diverticula）有三種常見形式：咽食道憩室（Zenker diverticula）、氣管旁食道憩室及橫膈上食道 憩室（epiphrenic diverticula）",
+    "食道憩室（diverticula）有三種常見形式：咽食道憩室（Zenker diverticula）、氣管旁食道憩室及橫膈上食道憩室（epiphrenic diverticula）",
     "咽食道憩室（Zenker diverticula）為真憩室（true diverticula），憩室含黏膜層、黏膜下層及肌肉層",
     "咽食道憩室（Zenker diverticula）為所有食道憩室最常見",
     "橫膈上食道憩室（epiphrenic diverticula）為壓出型憩室（pulsion diverticula），也是偽憩室（false diverticula）"
@@ -484,8 +484,8 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "type": "single",
    "q": "有關胰臟胰島素瘤（insulinoma）的敘述，下列何者正確？",
    "o": [
-    "最常見的胰臟內分泌腫瘤，通常臨床表現包括有症狀的空腹低血糖、有記載的血清葡萄糖值＜50 mg/mL以 及葡萄糖的給與可以緩解症狀，此又稱Charcot's triad",
-    "實驗室檢查除了血糖低、胰島素高外，C-peptide上升可以幫助診斷胰島素瘤而非外來胰島素或降血糖藥引起 的低血糖症",
+    "最常見的胰臟內分泌腫瘤，通常臨床表現包括有症狀的空腹低血糖、有記載的血清葡萄糖值＜50 mg/mL以及葡萄糖的給與可以緩解症狀，此又稱Charcot's triad",
+    "實驗室檢查除了血糖低、胰島素高外，C-peptide上升可以幫助診斷胰島素瘤而非外來胰島素或降血糖藥引起的低血糖症",
     "與其他胰臟內分泌腫瘤不同在於其是多發性為主且大多數為良性",
     "大多數為偶發性（sporadic）而與遺傳無關，但合併第一型多發性內分泌腺瘤（multiple endocrine neoplasia type 1, MEN-1）的病患較多單發性但復發率較高"
    ],
@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "一位45歲女性發現左頸部有一腫塊，頸部超音波顯示有一2公分實心（solid）甲狀腺結節，細針穿刺細胞學檢 查依Bethesda criteria分類，診斷為nondiagnostic，下列何項進一步處置最為適當？",
+   "q": "一位45歲女性發現左頸部有一腫塊，頸部超音波顯示有一2公分實心（solid）甲狀腺結節，細針穿刺細胞學檢查依Bethesda criteria分類，診斷為nondiagnostic，下列何項進一步處置最為適當？",
    "o": [
     "重做細針穿刺細胞學檢查",
     "放射性碘治療（radioactive iodine therapy）",
@@ -552,7 +552,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "一位62歲女性病患曾因右側腎上腺嗜鉻細胞瘤（pheochromocytoma）接受右側腎上腺切除手術，術後因左側 甲狀腺髓質癌（medullary thyroid carcinoma）接受全甲狀腺切除。下列何者不是適當的追蹤檢查及處置？",
+   "q": "一位62歲女性病患曾因右側腎上腺嗜鉻細胞瘤（pheochromocytoma）接受右側腎上腺切除手術，術後因左側甲狀腺髓質癌（medullary thyroid carcinoma）接受全甲狀腺切除。下列何者不是適當的追蹤檢查及處置？",
    "o": [
     "定期檢驗血中鈣、磷、副甲狀腺素以排除原發性副甲狀腺亢進",
     "定時檢驗血中CEA及calcitonin以排除甲狀腺髓質癌再復發",
@@ -566,7 +566,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "承上題，因上述這位病患確診為第二型多發性內分泌瘤（MEN 2），她的家人檢查結果：妹妹亦罹患甲狀腺 髓質癌，女兒罹患腎上腺嗜鉻細胞瘤。她女兒有個2歲的兒子。下列有關追查這位男童是否亦可能罹患甲狀腺 髓質癌，何者最適宜？",
+   "q": "承上題，因上述這位病患確診為第二型多發性內分泌瘤（MEN 2），她的家人檢查結果：妹妹亦罹患甲狀腺髓質癌，女兒罹患腎上腺嗜鉻細胞瘤。她女兒有個2歲的兒子。下列有關追查這位男童是否亦可能罹患甲狀腺髓質癌，何者最適宜？",
    "o": [
     "定時檢驗血中thyroglobulin",
     "檢驗RET proto-oncogene有無基因突變",
@@ -584,7 +584,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "o": [
     "粗針切片（core needle biopsy）也是一種incisional biopsy",
     "vacuum-assisted biopsy較一般粗針切片（core needle biopsy）可取得更多檢體，偽陰性可能較低",
-    "手術前做粗針切片（core needle biopsy），可以分辨in situ（non-invasive）cancer與invasive cancer，以決定要 不要做腋下淋巴切片",
+    "手術前做粗針切片（core needle biopsy），可以分辨in situ（non-invasive）cancer與invasive cancer，以決定要不要做腋下淋巴切片",
     "手術前做細針穿刺細胞學檢查（fine needle aspiration cytology），若是惡性，即可切除全乳房"
    ],
    "a": 3,
@@ -636,7 +636,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "關於新生兒食道閉鎖併氣管食道瘻管，有多種評估系統可以預測其預後，下列何項臨床因子與其預後較無相 關？",
+   "q": "關於新生兒食道閉鎖併氣管食道瘻管，有多種評估系統可以預測其預後，下列何項臨床因子與其預後較無相關？",
    "o": [
     "出生體重",
     "有無其他重大先天異常，特別是心臟問題",
@@ -650,7 +650,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "2個月大男嬰因發高燒入院治療，檢查發現泌尿道感染合併菌血症及腦膜炎，經抗生素治療3天後發燒逐漸緩 解，腎臟超音波發現兩側水腎，遂安排voiding cystourethrogram，檢查結果如圖所示，應診斷為：",
+   "q": "2個月大男嬰因發高燒入院治療，檢查發現泌尿道感染合併菌血症及腦膜炎，經抗生素治療3天後發燒逐漸緩解，腎臟超音波發現兩側水腎，遂安排voiding cystourethrogram，檢查結果如圖所示，應診斷為：",
    "o": [
     "雙側膀胱輸尿管逆流（bilateral vesicoureteral reflux），grade II",
     "雙側膀胱輸尿管逆流（bilateral vesicoureteral reflux），grade III",
@@ -679,7 +679,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "先天性巨腸症（Hirschsprung's disease）的診斷是靠直腸切片檢查（rectal biopsy），下列何者病理染色最不適 用？",
+   "q": "先天性巨腸症（Hirschsprung's disease）的診斷是靠直腸切片檢查（rectal biopsy），下列何者病理染色最不適用？",
    "o": [
     "PAS染色法（periodic acid-Schiff staining）",
     "蘇木素–伊紅染色（hematoxylin and eosin staining）",
@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "承上題，診斷確定後，即將無神經節的腸段切除，再將有神經節的腸段拉下（如圖），與遠端肛門口做端對 端接合，是下列何種術式？",
+   "q": "承上題，診斷確定後，即將無神經節的腸段切除，再將有神經節的腸段拉下（如圖），與遠端肛門口做端對端接合，是下列何種術式？",
    "o": [
     "Swenson procedure",
     "Soave procedure",
@@ -708,7 +708,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "74歲楊女士這一星期來左下腹疼痛越來越厲害到急診求診，其過去病史有糖尿病、高血壓病及大腸憩室炎； 急診的生命徵象穩定，但體溫為38.5℃；其他的臨床症狀包括食慾變差（anorexia）、噁心（nausea）及有腹 瀉（diarrhea）的情況。理學檢查發現左下腹疑似有摸到硬塊且有壓痛合併局部性的腹膜炎（localized peritonitis）之情形，抽血檢查發現WBC：19,310/mm³，neutrophil：86.1%，CRP：196 mg/L，腹部的電腦斷 層如附圖，則最可能的診斷為何？",
+   "q": "74歲楊女士這一星期來左下腹疼痛越來越厲害到急診求診，其過去病史有糖尿病、高血壓病及大腸憩室炎；急診的生命徵象穩定，但體溫為38.5℃；其他的臨床症狀包括食慾變差（anorexia）、噁心（nausea）及有腹瀉（diarrhea）的情況。理學檢查發現左下腹疑似有摸到硬塊且有壓痛合併局部性的腹膜炎（localized peritonitis）之情形，抽血檢查發現WBC：19,310/mm³，neutrophil：86.1%，CRP：196 mg/L，腹部的電腦斷層如附圖，則最可能的診斷為何？",
    "o": [
     "缺血性腸壞死（ischemic bowel）",
     "乙狀結腸腸扭轉（volvulus）",
@@ -737,7 +737,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "病人的大腸鏡檢查發現有hamartomatous polyps，同時又有嘴唇、口腔黏膜、手指末端的黑色素沈澱 （hyperpigmentation），最可能罹患何種疾病？",
+   "q": "病人的大腸鏡檢查發現有hamartomatous polyps，同時又有嘴唇、口腔黏膜、手指末端的黑色素沈澱（hyperpigmentation），最可能罹患何種疾病？",
    "o": [
     "juvenile polyposis syndrome",
     "Peutz-Jeghers syndrome",
@@ -767,7 +767,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "type": "single",
    "q": "關於微創手術的模擬訓練（simulation training），下列敘述何者錯誤？",
    "o": [
-    "微創手術的模擬訓練包括box trainer和虛擬實境（virtual reality, VR system），通過模擬可在安全的環境中以 學習者為中心的練習來獲得技能",
+    "微創手術的模擬訓練包括box trainer和虛擬實境（virtual reality, VR system），通過模擬可在安全的環境中以學習者為中心的練習來獲得技能",
     "微創手術的模擬訓練仍無法做到深度感知，手眼協調和雙手敏捷性的訓練（depth perception, hand-eye coordination, and bimanual dexterity）",
     "手術模擬的精神是術前手術練習的概念，以了解手術病患的解剖結構",
     "成像技術數位化提供解剖訊息，可以在手術前生成三維VR模型來模擬手術環境"
@@ -795,7 +795,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "type": "single",
    "q": "下列關於圓形細胞瘤（round cell tumor）的敘述，何者最不適當？",
    "o": [
-    "Ewing氏肉瘤家族（Ewing sarcoma family）大部分染色體易位為 t(21:22)，導致EWS/FLI-1嵌合體 （chimera）",
+    "Ewing氏肉瘤家族（Ewing sarcoma family）大部分染色體易位為 t(21:22)，導致EWS/FLI-1嵌合體（chimera）",
     "Ewing氏肉瘤（Ewing sarcoma）是放射敏感性腫瘤（radiosensitive tumor），如果手術切緣不乾淨，則術後常 須使用局部照射治療",
     "單發性的原發性骨淋巴瘤（isolated primary lymphoma of the bone）預後較好，常見的組織學類型是large cell type or mixed small and large cell type",
     "多樣藥化療（multidrug chemotherapy）可提高原發性骨淋巴瘤（primary lymphoma of the bone）的5年生存率"
@@ -807,7 +807,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "30歲男性病人左側股骨幹骨折，下午接受骨髓內鋼釘固定手術，值班時接到護理站通知病人意識模糊，皮膚 點狀出血，瞳孔直徑正常，雙側等大，對光有反應，下列敘述何者最不適當？",
+   "q": "30歲男性病人左側股骨幹骨折，下午接受骨髓內鋼釘固定手術，值班時接到護理站通知病人意識模糊，皮膚點狀出血，瞳孔直徑正常，雙側等大，對光有反應，下列敘述何者最不適當？",
    "o": [
     "胸部X光片會出現暴風雪的外觀（\"snowstorm\" appearance）",
     "病人可能缺氧及血小板低下",
@@ -821,7 +821,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "盧先生因玩滑板不慎跌倒後，用手先去撐地板，導致大拇指變形，經X光照射後顯示骨折的形態為大拇指掌 骨基底的複雜粉碎性關節內骨折（comminuted intra-articular fracture of the base of the thumb metacarpal bone），下列何者診斷最適當？",
+   "q": "盧先生因玩滑板不慎跌倒後，用手先去撐地板，導致大拇指變形，經X光照射後顯示骨折的形態為大拇指掌骨基底的複雜粉碎性關節內骨折（comminuted intra-articular fracture of the base of the thumb metacarpal bone），下列何者診斷最適當？",
    "o": [
     "Rolando fracture",
     "Bennett fracture",
@@ -835,7 +835,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "一位身高175公分，20歲的大學男生，拄著二根枴杖步入診間，右膝彎曲無法伸直，無法著地用力。主訴昨天 打籃球時，上籃後著地，膝部疼痛卡住，無法伸直及彎曲，右膝X光片顯示無骨折。下列診斷何者最可能？",
+   "q": "一位身高175公分，20歲的大學男生，拄著二根枴杖步入診間，右膝彎曲無法伸直，無法著地用力。主訴昨天打籃球時，上籃後著地，膝部疼痛卡住，無法伸直及彎曲，右膝X光片顯示無骨折。下列診斷何者最可能？",
    "o": [
     "內側副韌帶斷裂（medical collateral ligament tear）",
     "前十字韌帶拉傷（anterior cruciate ligament injury）",
@@ -863,7 +863,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "一位大學生跌倒右手撐地後一個月，手腕仍持續有疼痛的感覺，觸痛的位置如圖箭頭所示，最可能是那個腕 骨骨折？",
+   "q": "一位大學生跌倒右手撐地後一個月，手腕仍持續有疼痛的感覺，觸痛的位置如圖箭頭所示，最可能是那個腕骨骨折？",
    "o": [
     "豆狀骨（pisiform）",
     "舟狀骨（scaphoid）",
@@ -881,7 +881,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "q": "關於脊椎狹窄（spinal stenosis），下列敘述何者最不適當？",
    "o": [
     "先天性的椎管狹窄是最常見的類型",
-    "狹窄可發生在椎管的中央區（central portion）、側隱窩（lateral recess）或神經孔（neuroforamen），但通常 不會發生在椎根（pedicle）的位置",
+    "狹窄可發生在椎管的中央區（central portion）、側隱窩（lateral recess）或神經孔（neuroforamen），但通常不會發生在椎根（pedicle）的位置",
     "脊椎狹窄最常見於第四、五腰椎的節段",
     "若病人有進行性的神經缺失（progressive neurologic deficit），手術減壓通常可以得到不錯的療效"
    ],
@@ -906,7 +906,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 64,
    "pt": 1,
    "type": "single",
-   "q": "當輸尿管結石持續造成尿路阻塞後，約有三分之一的病人最短在超過多少時間後就能導致腎功能不可逆的傷 害？",
+   "q": "當輸尿管結石持續造成尿路阻塞後，約有三分之一的病人最短在超過多少時間後就能導致腎功能不可逆的傷害？",
    "o": [
     "一週",
     "一個月",
@@ -967,7 +967,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
     "針對尿流速的改善，經尿道前列腺切除手術比其他微創療法的效果更好且更持久",
     "經尿道前列腺切除手術與其他微創療法的住院時間長短相當",
     "因目前設備及手術技巧進步，經尿道前列腺切除手術後不會造成尿失禁（incontinence）",
-    "手術中可能出現經尿道切除手術症候群（TUR syndrome），病人會出現噁心、嘔吐、神智不清及心跳加速 等症狀"
+    "手術中可能出現經尿道切除手術症候群（TUR syndrome），病人會出現噁心、嘔吐、神智不清及心跳加速等症狀"
    ],
    "a": 0,
    "exp": "✅ (A) 針對尿流速的改善，經尿道前列腺切除手術比其他微創療法效果更好且更持久：正確，它長期以來是評估各種新式微創療法的「參考標準」，尿流速改善幅度與耐久度最佳。\n❌ (B) 住院時間長短與其他微創療法相當：微創療法多可門診或短期住院，住院時間明顯較短。\n❌ (C) 目前技術進步後不會造成尿失禁：仍有約百分之一至數個百分點的壓力性尿失禁風險，不能說「不會」。\n❌ (D) 經尿道切除症候群會出現心跳加速：此症候群源自低張灌洗液大量吸收造成的低血鈉與循環過載，典型是「心跳變慢」合併高血壓、噁心嘔吐與意識混亂。\n📚 出處：美國泌尿科醫學會良性攝護腺增生處置指引；《Campbell-Walsh-Wein Urology》第 12 版。"
@@ -990,7 +990,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "男性性功能涵蓋勃起及射精，過程包括膀胱頸收縮、儲精囊收縮、輸精管蠕動、球海綿體肌 （bulbocavernosus）收縮等，都需要完整的神經調控。下列各動作的傳導神經及其歸屬之神經屬性都正確的 是：",
+   "q": "男性性功能涵蓋勃起及射精，過程包括膀胱頸收縮、儲精囊收縮、輸精管蠕動、球海綿體肌（bulbocavernosus）收縮等，都需要完整的神經調控。下列各動作的傳導神經及其歸屬之神經屬性都正確的是：",
    "o": [
     "儲精囊收縮：閉孔神經（obturator nerve）；交感神經",
     "陰莖海綿體勃起：陰莖背神經（dorsal penile nerve）；副交感神經",
@@ -1008,7 +1008,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "o": [
     "草酸沉著症（Oxalosis）通常需要合併肝腎移植治療",
     "患有多囊腎（polycystic kidney disease）的接受者，在腎臟移植後多囊腎疾病不會復發",
-    "局部節段型腎絲球硬化（focal segmental glomerulosclerosis）在腎臟移植後仍會復發，此類病人腎臟移植預 後較差",
+    "局部節段型腎絲球硬化（focal segmental glomerulosclerosis）在腎臟移植後仍會復發，此類病人腎臟移植預後較差",
     "全身性紅斑性狼瘡（systemic lupus erythematosus）在腎臟移植後不會復發，此類病人腎臟移植預後較佳"
    ],
    "a": 3,
@@ -1018,7 +1018,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "病人跌倒後被送到急診室，左手肘劇烈疼痛且無法活動。他的左手肘X光片側面照的影像如圖所示，下列敘 述何者最恰當？",
+   "q": "病人跌倒後被送到急診室，左手肘劇烈疼痛且無法活動。他的左手肘X光片側面照的影像如圖所示，下列敘述何者最恰當？",
    "o": [
     "可明顯發現肱骨（humerus）骨折",
     "可明顯發現橈骨（radius）骨折",
@@ -1033,7 +1033,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "糖尿病病患主訴會陰部紅腫脹痛，血液中白血球數目增加，電腦斷層檢查呈現如圖。箭號所指之異常最可能 之初診斷為下列何者？",
+   "q": "糖尿病病患主訴會陰部紅腫脹痛，血液中白血球數目增加，電腦斷層檢查呈現如圖。箭號所指之異常最可能之初診斷為下列何者？",
    "o": [
     "inguinal hernia",
     "femoral hernia",
@@ -1091,7 +1091,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "一位85歲男性，主訴腹脹一天，無解便，胃口差。過去有輕微腦中風，目前還可走路，有高血壓，無任何開 刀史。血壓150/85 mmHg，心跳95/min，呼吸18/min，體溫36.6°C。站立姿勢的腹部X光（upright abdominal film）發現整個小腸脹大（distended loops of small bowel），觸診左側鼠蹊部有硬塊。依以上病史與X光發 現，下列那一種疾病最有可能？",
+   "q": "一位85歲男性，主訴腹脹一天，無解便，胃口差。過去有輕微腦中風，目前還可走路，有高血壓，無任何開刀史。血壓150/85 mmHg，心跳95/min，呼吸18/min，體溫36.6°C。站立姿勢的腹部X光（upright abdominal film）發現整個小腸脹大（distended loops of small bowel），觸診左側鼠蹊部有硬塊。依以上病史與X光發現，下列那一種疾病最有可能？",
    "o": [
     "腸套疊（intussusception）",
     "腸沾黏（adhesions）",
@@ -1105,7 +1105,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "張先生是一位85歲男性，平時需照顧家中患有重度阿茲海默症的妻子。3個月前被診斷腹部有8.5公分之主動 脈瘤，外科醫師建議手術，但風險性極高。張先生不希望因手術而中斷對妻子的照顧，決定暫不手術，等以 後再和醫師作討論。然而，在來不及進一步討論前，張先生即因腹痛休克被送至急診室，其收縮壓為50毫米 汞柱，意識不清，無法表達意願。醫師診斷為腹主動脈破裂，若不安排緊急手術，張先生會有生命危險，然 而目前無法聯繫上任何家屬，無法簽署手術同意書。依照上述情境，下列敘述何者最為適當？",
+   "q": "張先生是一位85歲男性，平時需照顧家中患有重度阿茲海默症的妻子。3個月前被診斷腹部有8.5公分之主動脈瘤，外科醫師建議手術，但風險性極高。張先生不希望因手術而中斷對妻子的照顧，決定暫不手術，等以後再和醫師作討論。然而，在來不及進一步討論前，張先生即因腹痛休克被送至急診室，其收縮壓為50毫米汞柱，意識不清，無法表達意願。醫師診斷為腹主動脈破裂，若不安排緊急手術，張先生會有生命危險，然而目前無法聯繫上任何家屬，無法簽署手術同意書。依照上述情境，下列敘述何者最為適當？",
    "o": [
     "應尊重張先生之前拒絕手術的自主意願，不應安排緊急手術",
     "病人因年紀大，手術風險高，將占用太多醫療資源，影響公平正義，不應安排緊急手術",
@@ -1119,7 +1119,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "30歲男性病人近日被診斷為B型肝炎合併肝癌，經移植醫師建議以活體肝臟移植治療其肝癌。其一年多前結 婚的妻子希望能捐贈部分肝臟給先生。下列敘述何者最適當？",
+   "q": "30歲男性病人近日被診斷為B型肝炎合併肝癌，經移植醫師建議以活體肝臟移植治療其肝癌。其一年多前結婚的妻子希望能捐贈部分肝臟給先生。下列敘述何者最適當？",
    "o": [
     "因妻子與病人無血緣關係，故無資格捐贈活體器官",
     "其妻雖為法定配偶，但須結婚滿兩年才有資格捐贈活體器官",
@@ -1133,7 +1133,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med5'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "各大醫學中心都競相發展移植醫學，但是因為器官難求，等待者眾，為了鼓勵捐贈器官，某醫學中心想了一 個辦法：如果在院內發現潛在捐贈者與等待移植病人配對適合，就請病人自行接觸潛在捐贈者的家屬，除了 動之以情也可以直接談價碼。這樣作法的倫理法律問題不包含下列那一項？",
+   "q": "各大醫學中心都競相發展移植醫學，但是因為器官難求，等待者眾，為了鼓勵捐贈器官，某醫學中心想了一個辦法：如果在院內發現潛在捐贈者與等待移植病人配對適合，就請病人自行接觸潛在捐贈者的家屬，除了動之以情也可以直接談價碼。這樣作法的倫理法律問題不包含下列那一項？",
    "o": [
     "可能會侵犯捐贈者隱私權",
     "可能牽涉到器官買賣",

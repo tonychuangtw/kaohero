@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "一個5歲小男孩被診斷出細菌性肺炎，從檢體培養出主要具有alpha溶血能力、觸酶（catalase）陰性，且帶有莢 膜（capsule）的細菌，最可能是下列何種細菌？",
+   "q": "一個5歲小男孩被診斷出細菌性肺炎，從檢體培養出主要具有alpha溶血能力、觸酶（catalase）陰性，且帶有莢膜（capsule）的細菌，最可能是下列何種細菌？",
    "o": [
     "化膿性鏈球菌（Streptococcus pyogenes）",
     "肺炎鏈球菌（Streptococcus pneumoniae）",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "肺炎黴漿菌（Mycoplasma pneumoniae）對於β-內醯胺（β-lactam）類藥物如碳青黴烯（carbapenems）具有抗藥 性，最有可能的原因為何？",
+   "q": "肺炎黴漿菌（Mycoplasma pneumoniae）對於β-內醯胺（β-lactam）類藥物如碳青黴烯（carbapenems）具有抗藥性，最有可能的原因為何？",
    "o": [
     "青黴素結合蛋白質（penicillin-binding protein）產生突變",
     "不具有胜肽聚糖（peptidoglycan）結構",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "一位上班族抱怨左上腹疼痛，醫生開立呼氣測試，主要目的是測試病人是否感染下列何種細菌？該菌具有何種 酵素的活性？應偵測何種氣體？",
+   "q": "一位上班族抱怨左上腹疼痛，醫生開立呼氣測試，主要目的是測試病人是否感染下列何種細菌？該菌具有何種酵素的活性？應偵測何種氣體？",
    "o": [
     "傷寒沙門氏菌（Salmonella Typhi），蛋白酶（protease）， 氧氣（O₂）",
     "空腸彎曲桿菌（Campylobacter jejuni），尿素酶（urease），二氧化碳（CO₂）",
@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "一位25歲婦女因為高燒、頭痛、手腳胸口都有紅色斑丘疹（erythematous maculopapular rash）住院，培養血液 樣本發現只有以加強營養成分的巧克力瓊脂（enriched chocolate agar）可以培養出該菌，染色後發現是革蘭氏 陰性球菌，此婦女最可能感染的是下列何種細菌？",
+   "q": "一位25歲婦女因為高燒、頭痛、手腳胸口都有紅色斑丘疹（erythematous maculopapular rash）住院，培養血液樣本發現只有以加強營養成分的巧克力瓊脂（enriched chocolate agar）可以培養出該菌，染色後發現是革蘭氏陰性球菌，此婦女最可能感染的是下列何種細菌？",
    "o": [
     "金氏金氏菌（Kingella kingae）",
     "淋病雙球菌（Neisseria gonorrhoeae）",
@@ -131,7 +131,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "下列何者細菌屬於生長緩慢、菌落無色素（nonpigmented colonies），顯微鏡下呈聚集現象（aggregation）的抗 酸性（acid-fast）桿菌？",
+   "q": "下列何者細菌屬於生長緩慢、菌落無色素（nonpigmented colonies），顯微鏡下呈聚集現象（aggregation）的抗酸性（acid-fast）桿菌？",
    "o": [
     "金黃色葡萄球菌（Staphylococcus aureus）",
     "結核分枝桿菌（Mycobacterium tuberculosis）",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列何種檢驗結果可以用來區分「未曾感染過但曾經接種B型肝炎病毒疫苗」與「曾經感染B型肝炎病毒但已 經康復」的個體？",
+   "q": "下列何種檢驗結果可以用來區分「未曾感染過但曾經接種B型肝炎病毒疫苗」與「曾經感染B型肝炎病毒但已經康復」的個體？",
    "o": [
     "Anti-HBc抗體陽性",
     "Anti-HBs抗體陽性",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "在HIV/AIDS患者血液培養分離到一株真菌，此菌在25℃呈絲狀（filamentous），並產生鮮紅色的色素滲入培 養基，35℃下菌落為酵母菌狀（yeasts），最有可能是下列何者？",
+   "q": "在HIV/AIDS患者血液培養分離到一株真菌，此菌在25℃呈絲狀（filamentous），並產生鮮紅色的色素滲入培養基，35℃下菌落為酵母菌狀（yeasts），最有可能是下列何者？",
    "o": [
     "Emergomyces pasteurianus",
     "Scedosporium apiospermum",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "大部分的免疫細胞都是由骨髓中的造血幹細胞發育而來，這些免疫細胞又可以依據它們的發育源頭進一步分 成骨髓系（myeloid lineage）或淋巴系（lymphoid lineage），下列那一種細胞可以由骨髓系及淋巴系前驅細胞 產生？",
+   "q": "大部分的免疫細胞都是由骨髓中的造血幹細胞發育而來，這些免疫細胞又可以依據它們的發育源頭進一步分成骨髓系（myeloid lineage）或淋巴系（lymphoid lineage），下列那一種細胞可以由骨髓系及淋巴系前驅細胞產生？",
    "o": [
     "樹突細胞（dendritic cell）",
     "先天淋巴細胞（innate lymphoid cell, ILC）",
@@ -276,7 +276,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
     "產生發炎的目的是藉由免疫效應分子（immune effector molecule）的增加去攻擊病原菌並促進傷口的癒合",
     "發炎所伴隨的紅、腫、熱、痛是由病原菌在複製過程中所釋放的毒力因子（virulence factor）直接造成的結 果",
     "發炎會增加血管壁的通透性，使血液中的補體成分進入發炎組織中，促進宿主的免疫反應清除病原菌",
-    "如果病原菌透過血液傳播至各個器官而引發全身性細菌感染或敗血症（sepsis）時，則會因過度發炎反應產 生大量TNF-α而導致敗血性休克（septic shock）"
+    "如果病原菌透過血液傳播至各個器官而引發全身性細菌感染或敗血症（sepsis）時，則會因過度發炎反應產生大量TNF-α而導致敗血性休克（septic shock）"
    ],
    "a": 1,
    "exp": "✅ (B) 紅、腫、熱、痛是由病原菌釋放的毒力因子直接造成（錯誤）：這四大徵象是「宿主自己」的發炎介質造成的——組織胺、緩激肽與前列腺素使血管擴張（紅、熱）、通透性增加（腫）並致敏痛覺受器（痛），並非細菌毒素的直接作用。\n❌ (A) 目的是增加免疫效應分子以攻擊病原並促進癒合：正確。\n❌ (C) 增加血管通透性使補體進入組織：正確。\n❌ (D) 全身性感染時大量腫瘤壞死因子-α 導致敗血性休克：正確。\n📚 出處：Abbas《Cellular and Molecular Immunology》第 10 版，先天免疫與發炎章。"
@@ -302,7 +302,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "q": "下列何者是T細胞發育過程“positive selection”的最適當敘述？",
    "o": [
     "胸腺上皮細胞表現AIRE，此蛋白可以促進組織特異性抗原（tissue-specific antigens）在胸腺中表現",
-    "當胸腺細胞辨識到胸腺上皮細胞表面的MHC-peptide，如果引發中等以上的TCR訊號，則可以被選擇出來繼 續發育",
+    "當胸腺細胞辨識到胸腺上皮細胞表面的MHC-peptide，如果引發中等以上的TCR訊號，則可以被選擇出來繼續發育",
     "當胸腺細胞無法辨識到胸腺上皮細胞表面的MHC-peptide，則可以被選擇出來繼續發育",
     "當胸腺細胞辨識到自己的MHC分子時，胸腺細胞就會進行細胞凋亡（apoptosis）"
    ],
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "在注射利什曼原蟲（Leishmania major）小鼠的實驗中，可藉由注射拮抗型IL-4抗體（anti-IL-4 antibody）而明 顯增加感染小鼠存活率，此機轉主要是抑制何種免疫反應？",
+   "q": "在注射利什曼原蟲（Leishmania major）小鼠的實驗中，可藉由注射拮抗型IL-4抗體（anti-IL-4 antibody）而明顯增加感染小鼠存活率，此機轉主要是抑制何種免疫反應？",
    "o": [
     "TH1 response",
     "TH17 response",
@@ -327,10 +327,10 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "胸腺依賴性（thymus-dependent） 抗原（TD抗原）及非胸腺依賴性（thymus-independent）抗原（TI抗原）都 可以活化B細胞產生抗體反應，有關TD及TI抗原的敘述何者錯誤？",
+   "q": "胸腺依賴性（thymus-dependent） 抗原（TD抗原）及非胸腺依賴性（thymus-independent）抗原（TI抗原）都可以活化B細胞產生抗體反應，有關TD及TI抗原的敘述何者錯誤？",
    "o": [
-    "蛋白質抗原屬於TD抗原，而且B細胞的完全活化需要兩個訊號，第一個訊號由B細胞的MHC-peptide和T細胞 的TCR結合後所傳遞。第二個訊號則是由B細胞的CD40和T細胞的CD40配體（CD40 ligand）結合後所傳遞",
-    "脂多醣（lipopolysaccharide, LPS）不需要T細胞的幫忙也可以活化B細胞，是屬於第一型TI抗原（TI-1）。高 劑量的LPS會引起非專一性的抗體反應。相反的，低劑量的LPS則引起專一性抗體反應",
+    "蛋白質抗原屬於TD抗原，而且B細胞的完全活化需要兩個訊號，第一個訊號由B細胞的MHC-peptide和T細胞的TCR結合後所傳遞。第二個訊號則是由B細胞的CD40和T細胞的CD40配體（CD40 ligand）結合後所傳遞",
+    "脂多醣（lipopolysaccharide, LPS）不需要T細胞的幫忙也可以活化B細胞，是屬於第一型TI抗原（TI-1）。高劑量的LPS會引起非專一性的抗體反應。相反的，低劑量的LPS則引起專一性抗體反應",
     "TD抗原和TI-2抗原都是藉由BCR來辨識，但TI-1抗原則可以由BCR或非BCR來辨識",
     "嬰兒容易受到具有莢膜的肺炎球菌的感染，其可能原因是嬰兒體內的B細胞尚未成熟的關係所導致"
    ],
@@ -355,9 +355,9 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "HIV會造成慢性感染而且引起後天免疫不全症（acquired immune deficiency syndrome, AIDS）造成許多人死 亡，有關HIV慢性感染的原因，下列何者錯誤？",
+   "q": "HIV會造成慢性感染而且引起後天免疫不全症（acquired immune deficiency syndrome, AIDS）造成許多人死亡，有關HIV慢性感染的原因，下列何者錯誤？",
    "o": [
-    "在HIV感染的過程中，重要的效應細胞及分子（effector cell / molecule），如毒殺型CD8 T細胞及對HIV有專 一性的抗體都沒有產生",
+    "在HIV感染的過程中，重要的效應細胞及分子（effector cell / molecule），如毒殺型CD8 T細胞及對HIV有專一性的抗體都沒有產生",
     "HIV在複製的過程中會導致基因的突變，使得原本有效的免疫反應失去作用",
     "HIV的病毒因子會抑制第一型MHC（MHC class I）在被感染細胞的表現，以逃脫毒殺型CD8 T（cytotoxic CD8 T）細胞的攻擊",
     "HIV會感染免疫細胞包含CD4 T細胞、樹突細胞及巨噬細胞，且造成CD4 T細胞數目的減少"
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "利用基因工程製備嵌合抗原受體T細胞（chimeric antigen receptor T cells, CAR-T）作為免疫細胞治療方式已經 成功用來治療ALL（acute lymphocytic leukemia），在此嵌合分子之組成中不包括下列何者？",
+   "q": "利用基因工程製備嵌合抗原受體T細胞（chimeric antigen receptor T cells, CAR-T）作為免疫細胞治療方式已經成功用來治療ALL（acute lymphocytic leukemia），在此嵌合分子之組成中不包括下列何者？",
    "o": [
     "anti-CD19",
     "CTLA-4",
@@ -455,10 +455,10 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "type": "single",
    "q": "有關利什曼原蟲（Leishmania spp.）的敘述，下列何者正確？",
    "o": [
-    "前鞭毛體（promastigote）在脊椎動物宿主體內會被巨噬細胞（macrophage）吞噬後形成無鞭毛體 （amastigote）",
+    "前鞭毛體（promastigote）在脊椎動物宿主體內會被巨噬細胞（macrophage）吞噬後形成無鞭毛體（amastigote）",
     "在中間宿主體內，會因為氧氣分壓降低而導致蟲體外型鞭毛縮短，轉變成為無鞭毛體",
     "有關利什曼原蟲的分類，可以借助中間宿主的種株（species）來決定",
-    "當無鞭毛體進入中間宿主腸道後段時，會受到腸道內皮細胞的影響，轉化變形成為循環後期錐鞭毛體 （metacyclic trypomastigote）"
+    "當無鞭毛體進入中間宿主腸道後段時，會受到腸道內皮細胞的影響，轉化變形成為循環後期錐鞭毛體（metacyclic trypomastigote）"
    ],
    "a": 0,
    "exp": "✅ (A) 前鞭毛體在脊椎動物宿主體內被巨噬細胞吞噬後形成無鞭毛體：正確，白蛉叮咬時注入前鞭毛體，進入巨噬細胞後失去鞭毛轉為無鞭毛體並在吞噬溶酶體內增殖。\n❌ (B) 在中間宿主體內因氧分壓降低轉變成無鞭毛體：轉變的關鍵是進入哺乳類宿主的體溫與細胞內環境，且無鞭毛體出現在「脊椎動物宿主」而非白蛉體內。\n❌ (C) 分類可借助中間宿主的種株決定：分類依據的是蟲體本身的分子與生化特徵，不是媒介昆蟲。\n❌ (D) 無鞭毛體進入中間宿主腸道後段轉為循環後期錐鞭毛體：那是「枯西氏錐蟲」在錐鼻蟲體內的發育過程，不是利什曼原蟲。\n📚 出處：Markell & Voge《Medical Parasitology》第 9 版，血鞭毛蟲章。"
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "假設某研究利用100人之樣本評估12歲兒童的智力測驗分數（IQ，範圍80～140分）與產前暴露到多氯聯苯 （Polychlorinated biphenyls, PCBs，範圍500～1800 ng/g of Fat）之關係，建構其迴歸模式如下：ÎQ = 125.7 - 0.02×PCBs，迴歸模式之判定係數（R2）為0.4。下列敘述何者最正確？",
+   "q": "假設某研究利用100人之樣本評估12歲兒童的智力測驗分數（IQ，範圍80～140分）與產前暴露到多氯聯苯（Polychlorinated biphenyls, PCBs，範圍500～1800 ng/g of Fat）之關係，建構其迴歸模式如下：ÎQ = 125.7 - 0.02×PCBs，迴歸模式之判定係數（R2）為0.4。下列敘述何者最正確？",
    "o": [
     "IQ與PCBs的Pearson相關係數為 -0.02，呈負相關",
     "此模式之依變項（dependent variable）為PCBs，自變項（independent variable）為IQ",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "過去研究曾發現X1因素會導致胰臟癌的風險增加，然而X1因素暴露者亦有較高X2因素的暴露，由於X2因素 已知是胰臟癌的危險因子，在統計分析時控制X2因素後，X1因素與胰臟癌的相關性消失，則X2因素對於X1 因素與胰臟癌關係中扮演何種角色？",
+   "q": "過去研究曾發現X1因素會導致胰臟癌的風險增加，然而X1因素暴露者亦有較高X2因素的暴露，由於X2因素已知是胰臟癌的危險因子，在統計分析時控制X2因素後，X1因素與胰臟癌的相關性消失，則X2因素對於X1 因素與胰臟癌關係中扮演何種角色？",
    "o": [
     "致病因子",
     "干擾因子",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "一研究發現各國的乳癌發生率與女性高血脂盛行率呈現正向關係，因此判定女性若高血脂容易導致乳癌。此 推論最可能犯下何種問題？",
+   "q": "一研究發現各國的乳癌發生率與女性高血脂盛行率呈現正向關係，因此判定女性若高血脂容易導致乳癌。此推論最可能犯下何種問題？",
    "o": [
     "型一錯誤（type I error）",
     "生態謬誤（ecological fallacy）",
@@ -579,9 +579,9 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "鉛目前仍然為我國工業使用量最大的有毒重金屬之一，其進入環境的分布也是最廣泛的，自從公元2000年我 國停用含鉛汽油（高級汽油）後，一般民眾血液內的鉛濃度就降下來，在環境衛生與職業衛生上，下列敘述 何者最不恰當？",
+   "q": "鉛目前仍然為我國工業使用量最大的有毒重金屬之一，其進入環境的分布也是最廣泛的，自從公元2000年我國停用含鉛汽油（高級汽油）後，一般民眾血液內的鉛濃度就降下來，在環境衛生與職業衛生上，下列敘述何者最不恰當？",
    "o": [
-    "急性鉛中毒可分為有機鉛與無機鉛中毒，主要症狀不同。其中無機鉛急性中毒主要在中樞神經系統，嚴重者 會有幻覺",
+    "急性鉛中毒可分為有機鉛與無機鉛中毒，主要症狀不同。其中無機鉛急性中毒主要在中樞神經系統，嚴重者會有幻覺",
     "鉛中毒的預防重點在職業衛生，避免工人暴露鉛粉塵作業",
     "如果玩具品質不良，其上的色料可能成為兒童鉛暴露的來源",
     "老舊的建築，其中的水管可能有含鉛的原料"
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "衛生福利部國民健康署為了預防青少年吸電子煙對健康造成影響，請當紅偶像明星拍攝拒吸電子煙的影片進 行宣導，青少年仿效偶像明星拒吸電子煙的行動，進而降低其吸電子煙比率。上述是運用何項行為改變策 略？",
+   "q": "衛生福利部國民健康署為了預防青少年吸電子煙對健康造成影響，請當紅偶像明星拍攝拒吸電子煙的影片進行宣導，青少年仿效偶像明星拒吸電子煙的行動，進而降低其吸電子煙比率。上述是運用何項行為改變策略？",
    "o": [
     "社會支持",
     "自我監測",
@@ -640,7 +640,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
     "健康的定義就是身體沒有疾病",
     "社會角色與功能健全是健康的要素",
     "根據聯合國人權宣言，健康是基本人權的一環",
-    "根據1974年加拿大拉朗德報告（Lalonde Report），健康行為和生活型態是影響健康的重要元素，而不應該 過度依賴醫療"
+    "根據1974年加拿大拉朗德報告（Lalonde Report），健康行為和生活型態是影響健康的重要元素，而不應該過度依賴醫療"
    ],
    "a": 0,
    "exp": "✅ (A) 健康的定義就是身體沒有疾病（最不恰當）：世界衛生組織 1948 年的定義明確指出，健康是「身體、心理與社會的完全安適狀態，而不僅是沒有疾病或虛弱」。\n❌ (B) 社會角色與功能健全是健康的要素：正確，屬社會安適的面向。\n❌ (C) 依聯合國人權宣言，健康是基本人權的一環：正確。\n❌ (D) 拉朗德報告指出健康行為與生活型態是重要元素、不應過度依賴醫療：正確，該報告是健康促進運動的里程碑。\n📚 出處：世界衛生組織憲章；Lalonde《A New Perspective on the Health of Canadians》1974。"
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "進行吸菸者戒菸衛教時，先讓吸菸者觀看吸菸造成身體健康危害的恐怖影片後，接著告知吸菸者戒菸的好 處。前述情形最符合下列那一種說服理論？",
+   "q": "進行吸菸者戒菸衛教時，先讓吸菸者觀看吸菸造成身體健康危害的恐怖影片後，接著告知吸菸者戒菸的好處。前述情形最符合下列那一種說服理論？",
    "o": [
     "恐懼訴求",
     "情感利益訴求",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "Pembrolizumab為免疫檢查點抑制劑（immune checkpoint inhibitor），可用於治療癌症，下列何者為此單株抗 體專一性結合的蛋白？",
+   "q": "Pembrolizumab為免疫檢查點抑制劑（immune checkpoint inhibitor），可用於治療癌症，下列何者為此單株抗體專一性結合的蛋白？",
    "o": [
     "epidermal growth factor receptor（EGFR）",
     "programmed death-1 receptor（PD-1）",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "Simvastatin主要療效在於降低血中LDL含量，同時具有緩解血管發炎及粥狀動脈形成的作用。此藥物主要之 作用機制為何？",
+   "q": "Simvastatin主要療效在於降低血中LDL含量，同時具有緩解血管發炎及粥狀動脈形成的作用。此藥物主要之作用機制為何？",
    "o": [
     "活化PPAR-α受體",
     "抑制HMG-CoA reductase活性",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列何種腎上腺皮質素拮抗劑的作用，係透過抑制膽固醇（cholesterol）轉換成孕烯醇酮（pregnenolone）的 作用，來阻斷皮質醇和皮質酮的生合成？",
+   "q": "下列何種腎上腺皮質素拮抗劑的作用，係透過抑制膽固醇（cholesterol）轉換成孕烯醇酮（pregnenolone）的作用，來阻斷皮質醇和皮質酮的生合成？",
    "o": [
     "aminoglutethimide",
     "metyrapone",
@@ -1027,7 +1027,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個治療癲癇發作的藥物，多數患者長期使用造成顯著的體重降低，目前與phentermine作成複方用於 肥胖治療？",
+   "q": "下列那一個治療癲癇發作的藥物，多數患者長期使用造成顯著的體重降低，目前與phentermine作成複方用於肥胖治療？",
    "o": [
     "topiramate",
     "valproic acid",
@@ -1116,7 +1116,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
     "鼻瘜肉（nasal polyp）一般被認為與IgE媒介所引發的外因性過敏性鼻炎或鼻竇炎（atopic allergic rhinitis or sinusitis）有關",
     "運動引發的過敏一般被認為主要是與TH2細胞的過度反應有關",
     "發炎性腸道疾病（inflammatory bowel disease）一般被認為主要與TH2細胞的過度反應有關",
-    "全身過敏性反應（systemic anaphylaxis）的臨床症狀一般被認為與被活化的肥大細胞（mast cells）釋放一些 引起血管活化調節物質有關"
+    "全身過敏性反應（systemic anaphylaxis）的臨床症狀一般被認為與被活化的肥大細胞（mast cells）釋放一些引起血管活化調節物質有關"
    ],
    "a": 3,
    "exp": "✅ (D) 全身過敏性反應的症狀與活化的肥大細胞釋放血管活性物質有關：正確，組織胺、白三烯與前列腺素造成廣泛血管擴張、通透性增加與支氣管痙攣，導致休克與呼吸窘迫。\n❌ (A) 鼻瘜肉與免疫球蛋白 E 媒介的外因性過敏性鼻炎有關：鼻瘜肉主要與「非過敏性」的第二型發炎（嗜酸性球浸潤，如阿斯匹靈加重型呼吸道疾病）相關，與免疫球蛋白 E 的關聯不強。\n❌ (B) 運動引發的過敏主要與第二型輔助 T 細胞過度反應有關：運動誘發的反應屬肥大細胞去顆粒的直接誘發（常需食物等共同因子），並非 T 細胞主導。\n❌ (C) 發炎性腸道疾病主要與第二型輔助 T 細胞過度反應有關：克隆氏症以第一型與第 17 型輔助 T 細胞為主；潰瘍性結腸炎才偏向非典型的第二型反應，一概而論並不正確。\n📚 出處：Abbas《Cellular and Molecular Immunology》第 10 版，過敏反應章。"
@@ -1125,7 +1125,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "下列關於胃的原發性黏膜相關淋巴瘤（mucosa-associated lymphoid tissue lymphoma, MALToma）之敘述，何者 最不適當？",
+   "q": "下列關於胃的原發性黏膜相關淋巴瘤（mucosa-associated lymphoid tissue lymphoma, MALToma）之敘述，何者最不適當？",
    "o": [
     "屬於B-cell lymphoma",
     "與其關係最密切之微生物為Helicobacter pylori",
@@ -1167,7 +1167,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 83,
    "pt": 1,
    "type": "single",
-   "q": "72歲男性呈現心臟衰竭，右心壁肥厚及左心肥大，心肌切片檢查顯示在心肌間質有細絲狀物質沉積，此絲狀 物直徑約10～12微米並呈無分支狀結構。下列何者最符合上述的病理變化？",
+   "q": "72歲男性呈現心臟衰竭，右心壁肥厚及左心肥大，心肌切片檢查顯示在心肌間質有細絲狀物質沉積，此絲狀物直徑約10～12微米並呈無分支狀結構。下列何者最符合上述的病理變化？",
    "o": [
     "endocardial fibroelastosis",
     "ischemic interstitial fibrosis",
@@ -1181,7 +1181,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 84,
    "pt": 1,
    "type": "single",
-   "q": "45歲女性，鼻腔腫瘤切片發現中等大小異常淋巴球浸潤，且有明顯的血管侵犯（angioinvasion）及組織壞死， 免疫染色顯示腫瘤細胞表現CD56，此腫瘤最可能與何種病毒有關？",
+   "q": "45歲女性，鼻腔腫瘤切片發現中等大小異常淋巴球浸潤，且有明顯的血管侵犯（angioinvasion）及組織壞死，免疫染色顯示腫瘤細胞表現CD56，此腫瘤最可能與何種病毒有關？",
    "o": [
     "人類嗜T淋巴球病毒第一型（human T-lymphotropic virus 1）",
     "Epstein-Barr病毒（Epstein-Barr virus）",
@@ -1195,7 +1195,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 85,
    "pt": 1,
    "type": "single",
-   "q": "6歲男童兩週來出現面色蒼白、精神不佳。病童血液中紅血球、血小板、白血球數目減少。男童之前曾有類似 感冒症狀，也服用過抗生素與退燒藥。骨髓切片檢查發現骨髓中約80%～90%都是脂肪組織，造血母細胞 （blast cells）數目並未明顯增加。造血細胞形態大致正常。下列有關病人的敘述，何者最適當？",
+   "q": "6歲男童兩週來出現面色蒼白、精神不佳。病童血液中紅血球、血小板、白血球數目減少。男童之前曾有類似感冒症狀，也服用過抗生素與退燒藥。骨髓切片檢查發現骨髓中約80%～90%都是脂肪組織，造血母細胞（blast cells）數目並未明顯增加。造血細胞形態大致正常。下列有關病人的敘述，何者最適當？",
    "o": [
     "最常見的感染性病因是黴漿菌感染",
     "此類疾病以原發性（idiopathic）引起的最多",
@@ -1349,7 +1349,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 96,
    "pt": 1,
    "type": "single",
-   "q": "卵巢腫瘤中，最常見的是源自於穆勒氏上皮（Müllerian epithelium）的上皮性腫瘤，下列有關卵巢上皮性腫瘤 的敘述， 何者最不適當？",
+   "q": "卵巢腫瘤中，最常見的是源自於穆勒氏上皮（Müllerian epithelium）的上皮性腫瘤，下列有關卵巢上皮性腫瘤的敘述， 何者最不適當？",
    "o": [
     "主要的組織型包括漿液性（serous）、黏液性（mucinous）與子宮內膜樣性（endometrioid）",
     "卵巢漿液性癌（serous carcinoma）為最常見的卵巢上皮癌，兩側卵巢皆被侵犯的比例很低 ，低於20%",
@@ -1405,7 +1405,7 @@ window.APP_EXAM_PAPERS['doc-112-1-med2'] = {
    "n": 100,
    "pt": 1,
    "type": "single",
-   "q": "14歲男童於橋腦（pons）處有一經病理切片診斷為diffuse glioma, WHO grade II。針對brain stem glioma往往 具有某特殊的基因變化，現已被歸屬成另外單獨類別之glioma，此特殊的基因變化是：",
+   "q": "14歲男童於橋腦（pons）處有一經病理切片診斷為diffuse glioma, WHO grade II。針對brain stem glioma往往具有某特殊的基因變化，現已被歸屬成另外單獨類別之glioma，此特殊的基因變化是：",
    "o": [
     "ATRX loss",
     "H3.1 or H3.3 K27M mutation",

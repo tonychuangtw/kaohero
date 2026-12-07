@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med2'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "細菌若具有攝取並利用外源性胸腺嘧啶（exogenous thymidine）之能力，通常對於下列何種抗生素具有抗藥 性？",
+   "q": "細菌若具有攝取並利用外源性胸腺嘧啶（exogenous thymidine）之能力，通常對於下列何種抗生素具有抗藥性？",
    "o": [
     "甲氧苄啶（trimethoprim）",
     "立汎黴素（rifampin）",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med2'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "結核菌素皮膚測試（tuberculin skin test）所使用的 purified protein derivatives（PPDs）是從結核桿 菌何處純化出來的結合蛋白質？",
+   "q": "結核菌素皮膚測試（tuberculin skin test）所使用的 purified protein derivatives（PPDs）是從結核桿菌何處純化出來的結合蛋白質？",
    "o": [
     "細菌細胞壁",
     "宿主細胞核",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med2'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "下列那一株菌會污染海鮮，並產生熱穩定溶血素（thermostable direct hemolysin, Kanagawa hemolysin） 引起食物中毒？",
+   "q": "下列那一株菌會污染海鮮，並產生熱穩定溶血素（thermostable direct hemolysin, Kanagawa hemolysin）引起食物中毒？",
    "o": [
     "大腸桿菌（Escherichia coli）",
     "霍亂弧菌（Vibrio cholera）",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med2'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "超級抗藥性結核菌（extensively drug-resistant TB, XDR-TB）的定義是多重抗藥性結核菌（multidrug- resistant Mycobacterium tuberculosis , MDR-TB），除對卡納黴素（kanamycin）、阿米卡星（amikacin） 與捲曲黴素（capreomycin）三種藥物中任一種具有抗藥性，且對下列那一類藥物具有抗藥性？",
+   "q": "超級抗藥性結核菌（extensively drug-resistant TB, XDR-TB）的定義是多重抗藥性結核菌（multidrug- resistant Mycobacterium tuberculosis , MDR-TB），除對卡納黴素（kanamycin）、阿米卡星（amikacin）與捲曲黴素（capreomycin）三種藥物中任一種具有抗藥性，且對下列那一類藥物具有抗藥性？",
    "o": [
     "他唑巴坦（tazobactam）",
     "伊曲康唑（itraconazole）",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med2'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列那一個肝炎病毒感染最有可能在一般人造成約 1%～2%的致死率，但在懷孕婦女則可能有高達 20%的致死 率？",
+   "q": "下列那一個肝炎病毒感染最有可能在一般人造成約 1%～2%的致死率，但在懷孕婦女則可能有高達 20%的致死率？",
    "o": [
     "Hepatitis A virus",
     "Hepatitis C virus",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "慢性感染 Mycobacterium tuberculosis 時，病人肺部常形成肉芽腫（granuloma），是一種群聚巨噬細胞及 其他免疫細胞的病理組織，下列有關肉芽腫的敘述何者最不適當？",
+   "q": "慢性感染 Mycobacterium tuberculosis 時，病人肺部常形成肉芽腫（granuloma），是一種群聚巨噬細胞及其他免疫細胞的病理組織，下列有關肉芽腫的敘述何者最不適當？",
    "o": [
     "巨噬細胞無法有效清除感染的 Mycobacterium tuberculosis",
     "被感染的巨噬細胞形成融合在一起的現象",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "肺結核是由 Mycobacterium tuberculosis 感染後引起的慢性傳染病。下列何者是造成該細菌長期潛伏於被感 染的細胞內的最主要因素？",
+   "q": "肺結核是由 Mycobacterium tuberculosis 感染後引起的慢性傳染病。下列何者是造成該細菌長期潛伏於被感染的細胞內的最主要因素？",
    "o": [
     "複製繁殖力高",
     "抵抗吞噬體的作用",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "關於鞭蟲（Trichuris trichiura），下列敘述何者正確？①雌雄成蟲蟲體皆為前端細長，後端粗大 ②蟲卵 兩端具透明卵塞（egg plug） ③慢性感染可造成貧血或脫肛（rectal prolapse） ④蟲卵形態與肝毛線蟲 （Capillaria hepatica）蟲卵極為相似，須進行鑑別診斷",
+   "q": "關於鞭蟲（Trichuris trichiura），下列敘述何者正確？①雌雄成蟲蟲體皆為前端細長，後端粗大 ②蟲卵兩端具透明卵塞（egg plug） ③慢性感染可造成貧血或脫肛（rectal prolapse） ④蟲卵形態與肝毛線蟲（Capillaria hepatica）蟲卵極為相似，須進行鑑別診斷",
    "o": [
     "僅①④",
     "①③④",
@@ -469,9 +469,9 @@ window.APP_EXAM_PAPERS['doc-114-1-med2'] = {
    "type": "single",
    "q": "有關枯西氏錐蟲（Trypanosoma cruzi）及其造成的疾病，下列敘述何者最為適當？",
    "o": [
-    "當病媒椿象（triatoma bug）叮咬人類後，無鞭毛體（amastigote）會進入體內，藉由連續分裂方式形成偽 囊體（pseudocyst）後留在組織中",
+    "當病媒椿象（triatoma bug）叮咬人類後，無鞭毛體（amastigote）會進入體內，藉由連續分裂方式形成偽囊體（pseudocyst）後留在組織中",
     "患者會出現眼瞼浮腫、結膜腫大，臨床上稱為後頸淋巴結腫大（Winterbottom's sign）",
-    "患者出現的巨食道症（megaesophagus）或是巨結腸症（megacolon）等症狀，係肇因於補體（complement） 攻擊神經節後的結果",
+    "患者出現的巨食道症（megaesophagus）或是巨結腸症（megacolon）等症狀，係肇因於補體（complement）攻擊神經節後的結果",
     "性行為與輸血均可傳播本疾病"
    ],
    "a": 3,
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "已知某一個隨機試驗須利用自由度為 18 的 t 檢定（t-test）評估利尿劑（diuretic）是否有效，α=0.01， 經過計算後統計檢定力為 0.27（power=0.27）。下列敘述何者正確？",
+   "q": "已知某一個隨機試驗須利用自由度為 18 的 t 檢定（t-test）評估利尿劑（diuretic）是否有效，α=0.01，經過計算後統計檢定力為 0.27（power=0.27）。下列敘述何者正確？",
    "o": [
     "此試驗的顯著水準是 5％",
     "在對立假說為真的情況下，此試驗 p 值小於 1％的機率為 0.27",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "為了解大學生之平均 BMI 為何（假設母體 BMI 標準差為 2），A 研究者自母體隨機抽取 100 位大學生得其平均 BMI 為 21.5，B 研究者自母體隨機抽取 225 位大學生得其平均 BMI 為 22.5。A、B 研究者利用自己收集之資料 計算母體平均 BMI 之 95％信賴區間（confidence interval, CI），下列敘述何者最恰當？",
+   "q": "為了解大學生之平均 BMI 為何（假設母體 BMI 標準差為 2），A 研究者自母體隨機抽取 100 位大學生得其平均 BMI 為 21.5，B 研究者自母體隨機抽取 225 位大學生得其平均 BMI 為 22.5。A、B 研究者利用自己收集之資料計算母體平均 BMI 之 95％信賴區間（confidence interval, CI），下列敘述何者最恰當？",
    "o": [
     "A 研究者計算之 95％ CI 意義為約 95％的大學生之 BMI 可能出現之範圍",
     "A 研究者計算之 95％ CI 寬度會是 B 研究者計算之 95％ CI 寬度的 1.5 倍",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "某篩檢工具同時在 A、B 兩個年齡類似的族群進行女性乳癌篩檢。篩檢數據顯示，A 族群偽陽性（false- positive）個案在所有 A 族群陽性個案中的占比（proportion），明顯高於 B 族群中偽陽性個案在所有 B 族 群陽性個案中的占比。下列敘述用於解釋這樣的現象何者最恰當？",
+   "q": "某篩檢工具同時在 A、B 兩個年齡類似的族群進行女性乳癌篩檢。篩檢數據顯示，A 族群偽陽性（false- positive）個案在所有 A 族群陽性個案中的占比（proportion），明顯高於 B 族群中偽陽性個案在所有 B 族群陽性個案中的占比。下列敘述用於解釋這樣的現象何者最恰當？",
    "o": [
     "該篩檢工具於 A 族群使用時其特異度（specificity）較低",
     "該篩檢工具於 A 族群使用時其敏感度（sensitivity）較低",
@@ -554,7 +554,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med2'] = {
    "q": "有關我國職業病認定的描述，下列何者最不適當？",
    "o": [
     "職業病的認定以「勞工保險職業病種類表」正面表列為原則，表中沒有列的疾病，原則上不認定為職業病",
-    "「勞工保險職業病種類表」表中沒有列的疾病，經醫師認定由工作引起，可以視為職業病而接受勞工保險職 業災害補償",
+    "「勞工保險職業病種類表」表中沒有列的疾病，經醫師認定由工作引起，可以視為職業病而接受勞工保險職業災害補償",
     "精神疾病與執行職務有相當因果關係者，可以視為職業病而接受勞工保險職業災害補償",
     "勞工原有高血壓，因短期內過度超時工作而促發腦出血，可以視為職業病而接受勞工保險職業災害補償"
    ],
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med2'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "下列針對健康促進計畫常見需要評價（evaluation）面向的描述，何者正確？ ①忠誠（fidelity）：確認內部員工和夥伴有發揮其責任 ②涵蓋（inclusion）：在計畫當中，每位工作夥伴都有負責其適當的工作 ③多元性（multiplicity）：評價者需確定計畫的方向或對於優先族群需求的合適程度 ④達成（reach）：優先族群有機會參與計畫、活動或服務的百分比 ⑤回應（response）：優先族群的受益百分比，或是計畫介入策略的執行頻率與強度 ⑥計量（dose）：優先族群確實參與計畫、活動或服務的百分比 ⑦方向性（orientation）：意指計畫需要被有企圖地執行或按部就班地執行 ⑧判斷（justification）：計畫、服務或活動被相關利益者所執行或認可，並且藉由需求評估資料與分析進 行判斷的程度",
+   "q": "下列針對健康促進計畫常見需要評價（evaluation）面向的描述，何者正確？ ①忠誠（fidelity）：確認內部員工和夥伴有發揮其責任 ②涵蓋（inclusion）：在計畫當中，每位工作夥伴都有負責其適當的工作 ③多元性（multiplicity）：評價者需確定計畫的方向或對於優先族群需求的合適程度 ④達成（reach）：優先族群有機會參與計畫、活動或服務的百分比 ⑤回應（response）：優先族群的受益百分比，或是計畫介入策略的執行頻率與強度 ⑥計量（dose）：優先族群確實參與計畫、活動或服務的百分比 ⑦方向性（orientation）：意指計畫需要被有企圖地執行或按部就班地執行 ⑧判斷（justification）：計畫、服務或活動被相關利益者所執行或認可，並且藉由需求評估資料與分析進行判斷的程度",
    "o": [
     "②④⑧",
     "①④⑧",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "我國於 2006 年起透過政策鼓勵醫院調整過去醫療為主的思維，改以健康促進為服務導向，先後推動「健康促 進醫院」與「健康醫院」認證，下列相關敘述，何者錯誤？",
+   "q": "我國於 2006 年起透過政策鼓勵醫院調整過去醫療為主的思維，改以健康促進為服務導向，先後推動「健康促進醫院」與「健康醫院」認證，下列相關敘述，何者錯誤？",
    "o": [
     "健康醫院認證目前已邁入 2.0 版",
     "我國已加入世界衛生組織（WHO）健康促進醫院國際網絡，成為國家／區域網絡會員",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "全民健保的支付制度中，總額預算的一般預算的公式，包含協商因子和非協商因子，下列何者不屬於協商因 子？",
+   "q": "全民健保的支付制度中，總額預算的一般預算的公式，包含協商因子和非協商因子，下列何者不屬於協商因子？",
    "o": [
     "新藥新科技",
     "推動支付制度改革",
@@ -789,7 +789,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med2'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "下列藥物中，何者為長效型凝血因子 IX 的製劑，用以預防或治療 B 型血友病（hemophilia B）病人出血的問 題？",
+   "q": "下列藥物中，何者為長效型凝血因子 IX 的製劑，用以預防或治療 B 型血友病（hemophilia B）病人出血的問題？",
    "o": [
     "eloctate",
     "idelvion",
@@ -817,7 +817,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med2'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "當病人器官移植，使用免疫抑制劑 mycophenolate mofetil（MMF）以緩解排斥作用發生，下列敘述何者正 確？",
+   "q": "當病人器官移植，使用免疫抑制劑 mycophenolate mofetil（MMF）以緩解排斥作用發生，下列敘述何者正確？",
    "o": [
     "MMF 抑制淋巴細胞的 pyrimidine 生合成",
     "mycophenolic acid 為不具活性之代謝成分",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med2'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列藥物中，何者具有礦物性皮質固醇（mineralocorticoid）活性，可治療腎上腺皮質機能不全症所導致之 鹽類流失？",
+   "q": "下列藥物中，何者具有礦物性皮質固醇（mineralocorticoid）活性，可治療腎上腺皮質機能不全症所導致之鹽類流失？",
    "o": [
     "fludrocortisone",
     "paramethasone",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med2'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "陳先生清晨上廁所時昏倒，家人量血壓時發現收縮壓只有 76 mmHg，而被送來醫院。就診時病人已清醒，血 壓為 100/70 mmHg，心跳規則，每分鐘 70 下，無其它不適。醫師評估後，認為是藥物引起的暫時性低血壓。 下列陳先生平常服用的藥物中，何者與他的血壓下降關聯最低？",
+   "q": "陳先生清晨上廁所時昏倒，家人量血壓時發現收縮壓只有 76 mmHg，而被送來醫院。就診時病人已清醒，血壓為 100/70 mmHg，心跳規則，每分鐘 70 下，無其它不適。醫師評估後，認為是藥物引起的暫時性低血壓。下列陳先生平常服用的藥物中，何者與他的血壓下降關聯最低？",
    "o": [
     "tamsulosin",
     "verapamil",
@@ -1153,7 +1153,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med2'] = {
    "n": 82,
    "pt": 1,
    "type": "single",
-   "q": "40 歲男性，發燒就診，影像檢查發現雙側肺部開洞性結節，鼻竇黏膜發炎潰瘍，合併腎功能異常。各種病原 菌檢驗結果都為陰性，腎臟切片發現新月型腎絲球腎炎（crescentic glomerulonephritis），有關最有可能 的診斷，下列何者錯誤？",
+   "q": "40 歲男性，發燒就診，影像檢查發現雙側肺部開洞性結節，鼻竇黏膜發炎潰瘍，合併腎功能異常。各種病原菌檢驗結果都為陰性，腎臟切片發現新月型腎絲球腎炎（crescentic glomerulonephritis），有關最有可能的診斷，下列何者錯誤？",
    "o": [
     "通常抽血可發現抗嗜中性球細胞質抗體（PR3-ANCA）上升",
     "呼吸道切片典型可見肉芽腫性發炎（granulomatous inflammation）及組織壞死",
@@ -1284,7 +1284,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med2'] = {
     "慢性胰臟炎最常見的原因是長期飲酒",
     "纖維化細胞激素（fibrogenic cytokines）在慢性胰臟炎中扮演重要角色",
     "轉化生長因子-β（TGF-β）和血小板衍生生長因子（PDGF）誘導胰臟星狀細胞（pancreatic stellate cells）的活化",
-    "病理下典型特徵為蘭氏小島（islets of Langerhans）因發炎破壞消失，而胰腺泡（pancreatic acini）相 對保存良好"
+    "病理下典型特徵為蘭氏小島（islets of Langerhans）因發炎破壞消失，而胰腺泡（pancreatic acini）相對保存良好"
    ],
    "a": 3,
    "exp": "✅ (D) 蘭氏小島因發炎破壞消失而胰腺泡相對保存良好（最不適當）：方向顛倒——慢性胰臟炎的典型病理是外分泌的「腺泡」逐漸被纖維組織取代，而蘭氏小島相對保留至疾病晚期，因此病人先出現脂肪痢等外分泌不足，糖尿病才較晚發生。\n❌ (A) 最常見原因是長期飲酒：正確。\n❌ (B) 纖維化細胞激素扮演重要角色：正確。\n❌ (C) 轉化生長因子 β 與血小板衍生生長因子誘導胰臟星狀細胞活化：正確，是纖維化的核心機制。\n📚 出處：Robbins《Basic Pathology》第 11 版，胰臟疾病章；美國胃腸病學會慢性胰臟炎診療指引。"
@@ -1326,7 +1326,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med2'] = {
     "IgA nephropathy 沉著於膈細胞（mesangial cell）周圍",
     "membranous nephropathy 沉著在上皮細胞下方（subepithelial deposits）",
     "dense deposit disease 沉著在基底膜之內（intramembranous deposits）",
-    "acute postinfectious glomerulonephritis 沉著在內皮細胞下方（subendothelial deposits），形成駝 峰狀隆起（humps）"
+    "acute postinfectious glomerulonephritis 沉著在內皮細胞下方（subendothelial deposits），形成駝峰狀隆起（humps）"
    ],
    "a": 3,
    "exp": "✅ (D) 急性感染後腎絲球腎炎沉著在內皮細胞下方形成駝峰狀隆起（錯誤）：駝峰的定義位置是「上皮細胞下方」（緊貼足細胞側的大團塊狀電子緻密物），這正是它在電子顯微鏡下的經典外觀。\n❌ (A) 免疫球蛋白 A 腎病沉著於膈細胞周圍：正確，即繫膜區沉積。\n❌ (B) 膜性腎病變沉著在上皮細胞下方：正確，並使基底膜長出釘突。\n❌ (C) 緻密沉積物病沉著在基底膜之內：正確，屬第二型膜增生性腎絲球腎炎。\n📚 出處：Robbins《Basic Pathology》第 11 版，腎絲球疾病章。"
@@ -1405,7 +1405,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med2'] = {
    "n": 100,
    "pt": 1,
    "type": "single",
-   "q": "以直接免疫螢光法（direct immunofluorescence）檢查天皰瘡（pemphigus vulgaris）所引起的水泡，可 以發現 IgG 免疫球蛋白主要沉積於什麼位置？",
+   "q": "以直接免疫螢光法（direct immunofluorescence）檢查天皰瘡（pemphigus vulgaris）所引起的水泡，可以發現 IgG 免疫球蛋白主要沉積於什麼位置？",
    "o": [
     "表皮層鱗狀上皮細胞之間（intercellular regions of epidermal cells）",
     "表皮層下之基底膜（basement membrane）",

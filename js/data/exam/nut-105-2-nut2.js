@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['nut-105-2-nut2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "活化 維生 素 D 的 酵 素 1-hydroxylase，其活 性受 到下 列 那些 因子 的 調控 作用？ ①增 加副 甲 狀腺素（parathyroid hormone），促進此酵素活性 ②低血鈣濃度，促進此酵素活性 ③高血清 1, 25-(OH)₂-Vitamin D₃，抑制此酵素活性",
+   "q": "活化維生素 D 的酵素 1-hydroxylase，其活性受到下列那些因子的調控作用？①增加副甲狀腺素（parathyroid hormone），促進此酵素活性②低血鈣濃度，促進此酵素活性③高血清 1, 25-(OH)₂-Vitamin D₃，抑制此酵素活性",
    "o": [
     "僅①②",
     "僅①③",

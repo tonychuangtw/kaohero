@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "在資料庫產生資料表的 SQL 語法中，如果在 create table 的指令中，加入了 on update cascade，其目的是為了 使得資料庫具有何種特性？",
+   "q": "在資料庫產生資料表的 SQL 語法中，如果在 create table 的指令中，加入了 on update cascade，其目的是為了使得資料庫具有何種特性？",
    "o": [
     "一致性",
     "獨立性",
@@ -90,7 +90,7 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "一數位計算機使用 16 位元指令（instruction），該指令分成 3 個欄位：Opcode 欄位、暫存器位址欄位（register address field）、立即運算元（immediate operand）欄位。若該指令集可支援 110 個不同的運算與 32 個暫存 器，試問該指令中的 opcode 至少需要幾個位元？",
+   "q": "一數位計算機使用 16 位元指令（instruction），該指令分成 3 個欄位：Opcode 欄位、暫存器位址欄位（register address field）、立即運算元（immediate operand）欄位。若該指令集可支援 110 個不同的運算與 32 個暫存器，試問該指令中的 opcode 至少需要幾個位元？",
    "o": [
     "6",
     "7",
@@ -188,7 +188,7 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
    "n": 13,
    "pt": 1,
    "type": "single",
-   "q": "三個程序 A、B、C 已依序送入電腦等待執行，且它們所需的執行時間分別是 10、8、13 個單位時間。如果 該電腦使用依序循環（round robin）排程演算法來執行該等程序，且每個時間切割（time quantum）為 5 個 單位，則該三個程序的平均等待時間為若干單位？",
+   "q": "三個程序 A、B、C 已依序送入電腦等待執行，且它們所需的執行時間分別是 10、8、13 個單位時間。如果該電腦使用依序循環（round robin）排程演算法來執行該等程序，且每個時間切割（time quantum）為 5 個單位，則該三個程序的平均等待時間為若干單位？",
    "o": [
     "6.2",
     "14.33",
@@ -202,7 +202,7 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "假設記憶體中儲存一個整數（Integer）資料必須使用 4 個位元組（Byte），若一整數陣列（Array）宣告為 A[m][n]且 A[0][0]為其第一個元素。若 A[3][11]儲存於記憶體中之位址（Address）為 146774，又 A[8][2]儲 存於記憶體中之位址（Address）為 147078，則下列各敘述何者正確？",
+   "q": "假設記憶體中儲存一個整數（Integer）資料必須使用 4 個位元組（Byte），若一整數陣列（Array）宣告為 A[m][n]且 A[0][0]為其第一個元素。若 A[3][11]儲存於記憶體中之位址（Address）為 146774，又 A[8][2]儲存於記憶體中之位址（Address）為 147078，則下列各敘述何者正確？",
    "o": [
     "m 無法判斷其值，但 n<16",
     "n 無法判斷其值，但 m>22",
@@ -230,7 +230,7 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "若堆疊中已存有 n 個元素（elements），則其 push 及 pop 之最差時間複雜度分別為何？（註：push 為加入 一元素到 stack 之動作，pop 為由 stack 取出一元素之動作。）",
+   "q": "若堆疊中已存有 n 個元素（elements），則其 push 及 pop 之最差時間複雜度分別為何？（註：push 為加入一元素到 stack 之動作，pop 為由 stack 取出一元素之動作。）",
    "o": [
     "push：θ(1)，pop：θ(1)",
     "push：θ(n)，pop：θ(1)",
@@ -290,7 +290,7 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "一圖形（graph）有 n 個端點（vertices）以及 e 個邊（edges）。若用相鄰串列（adjacency list）來表示該圖 形，則決定該圖形有多少個邊所需之時間複雜度（time complexity）為何？",
+   "q": "一圖形（graph）有 n 個端點（vertices）以及 e 個邊（edges）。若用相鄰串列（adjacency list）來表示該圖形，則決定該圖形有多少個邊所需之時間複雜度（time complexity）為何？",
    "o": [
     "O(n+e)",
     "O(e log n)",
@@ -332,7 +332,7 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "#include <stdio.h> int main(void) { int a[10]={0},i; printf(\"%p\", &(a[0])) ; printf(\"%p\", a) ; return 0; } 上述 C 程式，若執行「printf(\"%p\", &(a[0]));」輸出的結果為 0028FEF4，則繼續執行「printf(\"%p\", a);」將會 輸出：",
+   "q": "#include <stdio.h> int main(void) { int a[10]={0},i; printf(\"%p\", &(a[0])) ; printf(\"%p\", a) ; return 0; } 上述 C 程式，若執行「printf(\"%p\", &(a[0]));」輸出的結果為 0028FEF4，則繼續執行「printf(\"%p\", a);」將會輸出：",
    "o": [
     "0",
     "10",
@@ -440,7 +440,7 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "請選出下列有關 IEEE 802.3 區域網路四項敘述的所有正確者：①通常使用 UTP（Unshielded Twisted Pair） 線為傳輸線 ②通常以基頻（Baseband）訊號來傳遞 ③訊號傳遞通常需經過數據機（modem）調變與解調變 ④通常採用 CSMA/CA 協定",
+   "q": "請選出下列有關 IEEE 802.3 區域網路四項敘述的所有正確者：①通常使用 UTP（Unshielded Twisted Pair）線為傳輸線 ②通常以基頻（Baseband）訊號來傳遞 ③訊號傳遞通常需經過數據機（modem）調變與解調變 ④通常採用 CSMA/CA 協定",
    "o": [
     "①②",
     "①③",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['loc-103-1-b023'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "關於資訊安全的維護，下列何種性質，其所指的是資訊在利用、傳輸、儲存等過程中確保其不被竄改、遺失、 缺損？",
+   "q": "關於資訊安全的維護，下列何種性質，其所指的是資訊在利用、傳輸、儲存等過程中確保其不被竄改、遺失、缺損？",
    "o": [
     "保密性（confidentiality）",
     "完整性（integrity）",

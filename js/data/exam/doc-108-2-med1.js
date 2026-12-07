@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med1'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "①額神經（frontal nerve） ②鼻睫神經（nasociliary nerve） ③動眼神經（oculomotor nerve） ④淚神經 （lacrimal nerve） ⑤滑車神經（trochlear nerve） ⑥外旋神經（abducent nerve）等六條神經中，那些不經由總 腱環（common tendinous ring）內進出眼眶？",
+   "q": "①額神經（frontal nerve） ②鼻睫神經（nasociliary nerve） ③動眼神經（oculomotor nerve） ④淚神經（lacrimal nerve） ⑤滑車神經（trochlear nerve） ⑥外旋神經（abducent nerve）等六條神經中，那些不經由總腱環（common tendinous ring）內進出眼眶？",
    "o": [
     "①③⑤",
     "②③⑥",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med1'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "長骨（long bone）的軟骨內骨化（endochondral ossification）的初級骨化中心（primary ossification center）位 於何處？",
+   "q": "長骨（long bone）的軟骨內骨化（endochondral ossification）的初級骨化中心（primary ossification center）位於何處？",
    "o": [
     "骨幹（diaphysis）",
     "骨骺（epiphysis）",
@@ -567,7 +567,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med1'] = {
    "type": "single",
    "q": "下列有關中樞神經系統（CNS）的神經膠細胞（neuroglia）的敘述，何者正確？",
    "o": [
-    "寡突膠細胞（oligodendrocyte）類似周邊神經系統（PNS）的許旺細胞（Schwann cell），負責形成髓鞘 （myelin sheath）",
+    "寡突膠細胞（oligodendrocyte）類似周邊神經系統（PNS）的許旺細胞（Schwann cell），負責形成髓鞘（myelin sheath）",
     "星狀膠細胞（astrocyte）是立方形細胞，分布在脊髓中央管（central canal）和腦室的特化上皮",
     "微小膠細胞（microglia）是在灰質中數目最多的細胞，其分支可與血管接觸",
     "室管膜細胞（ependymal cell）有許多分支，負責吞噬與參與免疫功能"
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med1'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "氣體交換（gas exchange）可發生在下列那些位置？①支氣管（bronchi） ②肺泡（alveoli） ③末端細支 氣管（terminal bronchioles） ④呼吸性細支氣管（respiratory bronchioles）",
+   "q": "氣體交換（gas exchange）可發生在下列那些位置？①支氣管（bronchi） ②肺泡（alveoli） ③末端細支氣管（terminal bronchioles） ④呼吸性細支氣管（respiratory bronchioles）",
    "o": [
     "僅①②",
     "僅②④",
@@ -873,7 +873,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "張先生到醫院進行各項肺容積之測量，測量結果顯示總肺容量（total lung capacity）為5000毫升，肺餘容積 （residual volume）為300毫升，兩者之間的差值稱之為何？",
+   "q": "張先生到醫院進行各項肺容積之測量，測量結果顯示總肺容量（total lung capacity）為5000毫升，肺餘容積（residual volume）為300毫升，兩者之間的差值稱之為何？",
    "o": [
     "肺活量（vital capacity）",
     "吸氣儲備容積（inspiratory reserve volume）",
@@ -1069,7 +1069,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med1'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "以NaOH強鹼滴定含有甘胺酸（glycine）的溶液，在pH＝12時，完成滴定過程，此時甘胺酸的主要化學式為 何？",
+   "q": "以NaOH強鹼滴定含有甘胺酸（glycine）的溶液，在pH＝12時，完成滴定過程，此時甘胺酸的主要化學式為何？",
    "o": [
     "NH₃⁺—CH₂—COOH",
     "NH₂—CH₂—COO⁻",
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med1'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "一位女性病患素食多年，患有惡性貧血（pernicious anemia），判斷她有某種含金屬離子的水溶性維生素缺乏 症。關於此維生素的特性，下列敘述何者正確？",
+   "q": "一位女性病患素食多年，患有惡性貧血（pernicious anemia），判斷她有某種含金屬離子的水溶性維生素缺乏症。關於此維生素的特性，下列敘述何者正確？",
    "o": [
     "此維生素須含有氰基，方能直接參與酵素反應形態",
     "此維生素須含有一鐵離子才帶有活性",
@@ -1307,7 +1307,7 @@ window.APP_EXAM_PAPERS['doc-108-2-med1'] = {
    "n": 93,
    "pt": 1,
    "type": "single",
-   "q": "葡萄糖生成性（glucogenic）胺基酸可在酵素作用下直接轉變為克氏循環（TCA cycle）的中間產物，下列何 者錯誤？",
+   "q": "葡萄糖生成性（glucogenic）胺基酸可在酵素作用下直接轉變為克氏循環（TCA cycle）的中間產物，下列何者錯誤？",
    "o": [
     "麩胺酸（glutamate）→α-酮基戊二酸（α-ketoglutarate）",
     "組胺酸（histidine）→ 琥珀醯基輔酶A（succinyl-CoA）",

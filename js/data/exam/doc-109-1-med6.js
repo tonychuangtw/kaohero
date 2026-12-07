@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "下列何藥物對鎮靜劑midazolam具有拮抗作用，會競爭中樞神經系統的受體，以舒緩過量midazolam所造成的呼 吸影響？",
+   "q": "下列何藥物對鎮靜劑midazolam具有拮抗作用，會競爭中樞神經系統的受體，以舒緩過量midazolam所造成的呼吸影響？",
    "o": [
     "flumazenil",
     "dexmedetomidine",
@@ -105,9 +105,9 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "type": "single",
    "q": "有關子癲前症（preeclampsia），下列敘述何者錯誤？",
    "o": [
-    "過去血壓正常的婦女，懷孕20週後收縮壓高於140 mmHg或舒張壓高於90 mmHg且合併有蛋白尿，即可診斷 為preeclampsia",
-    "preeclampsia會增加腦出血（cerebral hemorrhage）、肺水腫（pulmonary edema）及凝血功能異常 （coagulopathy）的危險。當收縮壓高於160 mmHg時就應積極控制血壓預防腦出血",
-    "magnesium sulfate常用於預防seizure的發生，在插管全身麻醉使用非去極化肌肉鬆弛劑（如：rocuronium）應 減少其劑量",
+    "過去血壓正常的婦女，懷孕20週後收縮壓高於140 mmHg或舒張壓高於90 mmHg且合併有蛋白尿，即可診斷為preeclampsia",
+    "preeclampsia會增加腦出血（cerebral hemorrhage）、肺水腫（pulmonary edema）及凝血功能異常（coagulopathy）的危險。當收縮壓高於160 mmHg時就應積極控制血壓預防腦出血",
+    "magnesium sulfate常用於預防seizure的發生，在插管全身麻醉使用非去極化肌肉鬆弛劑（如：rocuronium）應減少其劑量",
     "生產後可以照一般常規使用methylergonovine來促進子宮收縮"
    ],
    "a": 3,
@@ -131,12 +131,12 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "外科加護病房的術後病人，第二天早上嘗試脫離呼吸機（weaning），下列指標數值，何者最不適合考慮拔 管？",
+   "q": "外科加護病房的術後病人，第二天早上嘗試脫離呼吸機（weaning），下列指標數值，何者最不適合考慮拔管？",
    "o": [
     "潮氣容積（tidal volume）＞5 mL/kg，肺活量（vital capacity）＞10 mL/kg",
     "淺快呼吸指標（rapid shallow breathing index）＞105",
     "最大吸氣壓力（maximal inspiratory pressure）＜-25 cmH₂O",
-    "給與FiO₂ 40～50%且吐氣末正壓（positive end expiratory pressure）＜5 cmH₂O時，測得動脈血氧飽和度 （SaO₂）＞90%"
+    "給與FiO₂ 40～50%且吐氣末正壓（positive end expiratory pressure）＜5 cmH₂O時，測得動脈血氧飽和度（SaO₂）＞90%"
    ],
    "a": 1,
    "exp": "✅ (B) 淺快呼吸指標（呼吸次數÷潮氣容積，以公升計）大於 105 代表呼吸淺而快、呼吸肌無法負荷，是脫離失敗最強的預測因子；小於 105 才適合嘗試拔管。\n❌ (A) 潮氣容積＞5 mL/kg 且肺活量＞10 mL/kg，屬於支持拔管的數據。\n❌ (C) 最大吸氣壓力比 −25 cmH₂O 更負（例如 −30），代表吸氣肌力足夠，是有利條件。\n❌ (D) 在 FiO₂ 40～50%、吐氣末正壓小於 5 cmH₂O 的低支持條件下仍維持血氧飽和度大於 90%，代表氧合良好。\n📚 出處：Yang KL, Tobin MJ. A prospective study of indexes predicting the outcome of trials of weaning from mechanical ventilation, N Engl J Med, 1991；Miller's Anesthesia, 9th ed.。"
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "耳蝸中階（scala media）含內淋巴液（endolymph），其內耳蝸電位（endocochlear potential）為+80 mV，係來 自下列何構造？",
+   "q": "耳蝸中階（scala media）含內淋巴液（endolymph），其內耳蝸電位（endocochlear potential）為+80 mV，係來自下列何構造？",
    "o": [
     "血管紋（stria vascularis）",
     "瑞氏膜（Reissner membrane）",
@@ -372,7 +372,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "一舌癌病人，腫瘤大小為4.5 × 2.5公分，舌部活動正常且未侵犯鄰近構造。同側頸部有一4公分的轉移淋巴 結，但無明顯淋巴結外侵犯（extranodal extension）情形。依據AJCC第7版（或第8版）的癌症分期系統，其 臨床分期應為：",
+   "q": "一舌癌病人，腫瘤大小為4.5 × 2.5公分，舌部活動正常且未侵犯鄰近構造。同側頸部有一4公分的轉移淋巴結，但無明顯淋巴結外侵犯（extranodal extension）情形。依據AJCC第7版（或第8版）的癌症分期系統，其臨床分期應為：",
    "o": [
     "T2N1，stage III",
     "T2N2a，stage IVA",
@@ -386,7 +386,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "一70歲男性，有長期菸酒檳榔的使用習慣，因最近常常有間歇性的右耳疼痛情形，但耳部檢查完全正常。在 未進行下一步檢查之前，若此症狀與頭頸癌相關，最有可能是下列那個部位的癌症？",
+   "q": "一70歲男性，有長期菸酒檳榔的使用習慣，因最近常常有間歇性的右耳疼痛情形，但耳部檢查完全正常。在未進行下一步檢查之前，若此症狀與頭頸癌相關，最有可能是下列那個部位的癌症？",
    "o": [
     "舌癌",
     "聲門癌",
@@ -400,7 +400,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "經由病史詢問得知某女性患者曾懷孕過兩次，但這兩次懷孕都因為自然流產而終止妊娠。下列何者最適合用 於描繪她的情況？",
+   "q": "經由病史詢問得知某女性患者曾懷孕過兩次，但這兩次懷孕都因為自然流產而終止妊娠。下列何者最適合用於描繪她的情況？",
    "o": [
     "Multipara",
     "Nulligravida",
@@ -471,7 +471,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "30歲女性，G1P0，妊娠36週，胎兒呼吸次數於30分鐘超音波監視下有五次，每次持續30秒以上，依胎兒生物 生理計分法（biophysical profile），於胎兒呼吸分項下得分為何？",
+   "q": "30歲女性，G1P0，妊娠36週，胎兒呼吸次數於30分鐘超音波監視下有五次，每次持續30秒以上，依胎兒生物生理計分法（biophysical profile），於胎兒呼吸分項下得分為何？",
    "o": [
     "0",
     "1",
@@ -499,7 +499,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "婦科手術後，若有敗血症（septicemia）引起alveolar-capillary membrane的微血管側受損，使肺部微血管通透 性增加，而造成肺部的併發症，稱為：",
+   "q": "婦科手術後，若有敗血症（septicemia）引起alveolar-capillary membrane的微血管側受損，使肺部微血管通透性增加，而造成肺部的併發症，稱為：",
    "o": [
     "Pulmonary edema",
     "Pulmonary hypertension",
@@ -555,7 +555,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "王女士，48歲，過去除自然生產兩次外無特殊疾病史，因陰道大量出血至急診求診，經內診發現子宮頸有一7 公分腫瘤，切片證實為子宮頸鱗狀上皮癌，腫瘤範圍至下1/3陰道後壁，子宮旁組織柔軟無侵犯跡象，胸部X 光正常，腎盂攝影並無顯示腎盂或輸尿管水腫，電腦斷層未見淋巴結腫大，依據目前國際婦產科聯盟 （International Federation of Gynecology and Obstetrics, FIGO）分期，王女士子宮頸癌臨床期別為何？",
+   "q": "王女士，48歲，過去除自然生產兩次外無特殊疾病史，因陰道大量出血至急診求診，經內診發現子宮頸有一7 公分腫瘤，切片證實為子宮頸鱗狀上皮癌，腫瘤範圍至下1/3陰道後壁，子宮旁組織柔軟無侵犯跡象，胸部X 光正常，腎盂攝影並無顯示腎盂或輸尿管水腫，電腦斷層未見淋巴結腫大，依據目前國際婦產科聯盟（International Federation of Gynecology and Obstetrics, FIGO）分期，王女士子宮頸癌臨床期別為何？",
    "o": [
     "Ib3",
     "IIa2",
@@ -569,7 +569,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "28歲孕婦，G1P0，無家族病史，目前懷孕12週，經與婦產科醫師諮詢後，決定接受第一孕期母血唐氏症篩檢 （first-trimester maternal serum Down screen），因而接受抽血檢驗及超音波檢查。下列何者不是第一孕期母 血唐氏症篩檢所包含之項目？",
+   "q": "28歲孕婦，G1P0，無家族病史，目前懷孕12週，經與婦產科醫師諮詢後，決定接受第一孕期母血唐氏症篩檢（first-trimester maternal serum Down screen），因而接受抽血檢驗及超音波檢查。下列何者不是第一孕期母血唐氏症篩檢所包含之項目？",
    "o": [
     "Human chorionic gonadotropin（hCG）or free β-hCG（free β-subunit hCG）",
     "Nuchal translucency（NT）",
@@ -583,7 +583,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "妊娠28週的雙胞胎，常規超音波檢查發現，雙胞胎A預估體重1,200公克，雙胞胎B預估體重750公克；雙胞胎 A為羊水過多（polyhydramnios），雙胞胎B則為羊水稀少（oligohydramnios）。關於此一雙胞胎妊娠的超音 波影像敘述，下列何者正確？",
+   "q": "妊娠28週的雙胞胎，常規超音波檢查發現，雙胞胎A預估體重1,200公克，雙胞胎B預估體重750公克；雙胞胎 A為羊水過多（polyhydramnios），雙胞胎B則為羊水稀少（oligohydramnios）。關於此一雙胞胎妊娠的超音波影像敘述，下列何者正確？",
    "o": [
     "雙胞胎之捐贈者（donor twin）發生羊水過多的機率高於雙胞胎之受贈者（recipient twin）",
     "雙胞胎之捐贈者往往會發生溶血性貧血症（hemolytic anemia）",
@@ -597,7 +597,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "32歲G1P0孕婦，妊娠29週被診斷為子癇前症（preeclampsia），現妊娠35週主訴近3天來常感頭暈前來求診。 理學檢查，血壓 172/116 mmHg，體重較兩週前增加3 kg，尿蛋白3+；超音波檢查預估胎兒體重1,900公克， 有不規則子宮收縮。此時的最佳處置為：",
+   "q": "32歲G1P0孕婦，妊娠29週被診斷為子癇前症（preeclampsia），現妊娠35週主訴近3天來常感頭暈前來求診。理學檢查，血壓 172/116 mmHg，體重較兩週前增加3 kg，尿蛋白3+；超音波檢查預估胎兒體重1,900公克，有不規則子宮收縮。此時的最佳處置為：",
    "o": [
     "積極治療高血壓並安排門診追蹤",
     "積極進行胎兒健康評估並安排門診追蹤",
@@ -611,7 +611,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "如圖所示，為laparoscopic Burch colposuspension雙側陰道旁筋膜（paravaginal fascia）懸吊後之腹腔鏡手術圖 片，iliopectineal ligament（Cooper's ligament）為圖中下列何者文字標示之處？",
+   "q": "如圖所示，為laparoscopic Burch colposuspension雙側陰道旁筋膜（paravaginal fascia）懸吊後之腹腔鏡手術圖片，iliopectineal ligament（Cooper's ligament）為圖中下列何者文字標示之處？",
    "o": [
     "A",
     "B",
@@ -629,7 +629,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "q": "有關早期懷孕的敘述，下列何者錯誤？",
    "o": [
     "骨盆腔發炎是子宮外孕的危險因子",
-    "輸卵管子宮外孕接受methotrexate（MTX）治療的病患，比接受輸卵管造口術（salpingostomy）治療的病患 再次外孕的風險尤高",
+    "輸卵管子宮外孕接受methotrexate（MTX）治療的病患，比接受輸卵管造口術（salpingostomy）治療的病患再次外孕的風險尤高",
     "正常6週內子宮內懷孕，血中hCG 48小時至少要增加66%以上",
     "當血中hCG超過2,000 mIU/mL，隔48小時增加不到50%，胚胎存活的機會低"
    ],
@@ -656,8 +656,8 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "type": "single",
    "q": "關於卵巢上皮癌（epithelial ovarian cancer）的敘述，下列何者最不適當？",
    "o": [
-    "病理診斷卵巢亦有子宮內膜異位（endometriosis）時，如果亦有卵巢上皮癌的診斷，一般常見的型態為清亮 細胞（clear cell） 或者類子宮內膜亞型（endometrioid subtype）",
-    "類子宮內膜型（endometrioid type）的卵巢上皮癌，與其他形態卵巢上皮癌比較，有較多的機會同時伴隨子 宮內膜癌的發生",
+    "病理診斷卵巢亦有子宮內膜異位（endometriosis）時，如果亦有卵巢上皮癌的診斷，一般常見的型態為清亮細胞（clear cell） 或者類子宮內膜亞型（endometrioid subtype）",
+    "類子宮內膜型（endometrioid type）的卵巢上皮癌，與其他形態卵巢上皮癌比較，有較多的機會同時伴隨子宮內膜癌的發生",
     "所有的清亮細胞卵巢上皮癌（clear cell）的細胞分化，都歸類為最差的分化（grade 3）",
     "漿液性（serous）卵巢上皮癌中，如見到大量沙狀瘤體（psammoma body），代表預後極差"
    ],
@@ -701,7 +701,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
     "雌激素（estrogens）、雄性素（androgens）與黃體素（progesterone）都是由膽固醇（cholesterol）轉化而來",
     "濾泡周圍的卵囊膜細胞（theca cells）製造雄性素（androgens）是經由FSH的刺激",
     "雌激素（estrogens）是由雄性素（androgens）在芳香環轉化酶（aromatase）的作用下轉化而來",
-    "黃體素（progesterone）是含有21個碳原子的類固醇，雄性素（androgens）是含有19個碳原子的類固醇，而 雌激素（estrogens）是含有18個碳原子的分子"
+    "黃體素（progesterone）是含有21個碳原子的類固醇，雄性素（androgens）是含有19個碳原子的類固醇，而雌激素（estrogens）是含有18個碳原子的分子"
    ],
    "a": 1,
    "exp": "✅ (B) 錯的是這一項：依「兩細胞兩激素」理論，卵囊膜細胞是接受「LH」的刺激而把膽固醇轉成雄性素，再擴散到顆粒細胞；FSH 刺激的是顆粒細胞的芳香環轉化酶，把雄性素轉成雌激素。\n❌ (A) 所有類固醇激素都以膽固醇為共同前驅物，經 CYP11A1 側鏈切斷後分流，敘述正確。\n❌ (C) 雌激素確實是雄性素經芳香環轉化酶轉化而來（睪固酮→雌二醇、雄烯二酮→雌酮），敘述正確。\n❌ (D) 黃體素 21 個碳、雄性素 19 個碳、雌激素 18 個碳，碳數依序遞減，敘述正確。\n📚 出處：Speroff's Clinical Gynecologic Endocrinology and Infertility, 9th ed., Ch. Hormone Biosynthesis, Metabolism, and Mechanism of Action。"
@@ -710,7 +710,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "激素（hormones）的激發生理功能，必須先作用於受體（receptor）上，關於激素與受體之敘述，下列何者錯 誤？",
+   "q": "激素（hormones）的激發生理功能，必須先作用於受體（receptor）上，關於激素與受體之敘述，下列何者錯誤？",
    "o": [
     "類固醇激素（steroid hormones）的受體存在於細胞核中",
     "蛋白質性激素（peptide hormones）的受體存在於細胞膜上",
@@ -752,7 +752,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "22歲尚未有性經驗的女生，因為近一年內體重不斷增加而求診。身高150公分，目前體重80公斤，過去的一年 月經都延遲相當久才來，最長的一次達3個月。經腹部超音波量測竇室濾泡數（antral follicle count）為20，子 宮內膜厚度為15 mm，目前沒有交往對象也尚無生育考量。下列建議何者最不合適？",
+   "q": "22歲尚未有性經驗的女生，因為近一年內體重不斷增加而求診。身高150公分，目前體重80公斤，過去的一年月經都延遲相當久才來，最長的一次達3個月。經腹部超音波量測竇室濾泡數（antral follicle count）為20，子宮內膜厚度為15 mm，目前沒有交往對象也尚無生育考量。下列建議何者最不合適？",
    "o": [
     "給予排卵藥",
     "給予黃體素",
@@ -824,7 +824,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "關於中風後產生之複雜區域疼痛症候群第一型（complex regional pain syndrome, Type 1），下列身體部位中， 何處被影響程度相對較少？",
+   "q": "關於中風後產生之複雜區域疼痛症候群第一型（complex regional pain syndrome, Type 1），下列身體部位中，何處被影響程度相對較少？",
    "o": [
     "肩膀",
     "肘部",
@@ -880,7 +880,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "在下背痛的篩選中，下列何種症狀代表病人可能是罹患一種嚴重的病變（所謂 red flag），須轉介至相關科別 做進一步的檢查與處置？",
+   "q": "在下背痛的篩選中，下列何種症狀代表病人可能是罹患一種嚴重的病變（所謂 red flag），須轉介至相關科別做進一步的檢查與處置？",
    "o": [
     "夜間疼痛且愈來愈嚴重",
     "病人身體質量指數（BMI）高",
@@ -1107,7 +1107,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "醫學研究中對於以兒童、孕婦、囚犯、精神病患為受試者的研究皆有比較嚴格的規範，主要是基於何種考 量？",
+   "q": "醫學研究中對於以兒童、孕婦、囚犯、精神病患為受試者的研究皆有比較嚴格的規範，主要是基於何種考量？",
    "o": [
     "這類受試者人數有限",
     "代理同意須嚴格把關",
@@ -1121,7 +1121,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "69歲男病患無特殊病史，因嗜睡2天意識不清由女兒帶至急診，經檢查發現有心臟衰竭及二氧化碳堆積情況。 其家屬（兩位女兒）表示不希望給予插管、電擊、壓胸等侵入性治療增加病患痛苦，且當場要簽署「選擇安 寧緩和醫療同意書」，表示希望給予病患緩和醫療於醫院善終。下列敘述何者最正確？",
+   "q": "69歲男病患無特殊病史，因嗜睡2天意識不清由女兒帶至急診，經檢查發現有心臟衰竭及二氧化碳堆積情況。其家屬（兩位女兒）表示不希望給予插管、電擊、壓胸等侵入性治療增加病患痛苦，且當場要簽署「選擇安寧緩和醫療同意書」，表示希望給予病患緩和醫療於醫院善終。下列敘述何者最正確？",
    "o": [
     "此病患是末期病人，因此家屬簽署「選擇安寧緩和醫療同意書」是合法的",
     "醫師應以病人最大利益為第一考量，先急救再說",
@@ -1135,7 +1135,7 @@ window.APP_EXAM_PAPERS['doc-109-1-med6'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "有一位40歲罹患思覺失調症的女性，需接受盲腸切除手術，外科醫師跟她解釋手術內容，精神科醫師評估病 人完全可以理解，因此有關同意書的簽署，下列何者正確？",
+   "q": "有一位40歲罹患思覺失調症的女性，需接受盲腸切除手術，外科醫師跟她解釋手術內容，精神科醫師評估病人完全可以理解，因此有關同意書的簽署，下列何者正確？",
    "o": [
     "此病人沒有簽署同意書的能力，因此需請朋友代簽",
     "此病人沒有簽署同意書的能力，因此需請家屬代簽",

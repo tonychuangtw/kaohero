@@ -89,7 +89,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med1'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "鼓膜（tympanic membrane）的體感覺由下列那些神經支配？①三叉神經（trigeminal nerve） ②顏面神經 （facial nerve） ③前庭耳蝸神經（vestibulocochlear nerve） ④舌咽神經（glossopharyngeal nerve） ⑤迷走神經（vagus nerve）",
+   "q": "鼓膜（tympanic membrane）的體感覺由下列那些神經支配？①三叉神經（trigeminal nerve） ②顏面神經（facial nerve） ③前庭耳蝸神經（vestibulocochlear nerve） ④舌咽神經（glossopharyngeal nerve） ⑤迷走神經（vagus nerve）",
    "o": [
     "①②③",
     "①②③④",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med1'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "為進行髖關節手術，結紮了大腿上部所有形成十字吻合（cruciate anastomosis）的動脈，下列何者最不受 影響？",
+   "q": "為進行髖關節手術，結紮了大腿上部所有形成十字吻合（cruciate anastomosis）的動脈，下列何者最不受影響？",
    "o": [
     "內側迴旋股動脈（medial femoral circumflex artery）",
     "外側迴旋股動脈（lateral femoral circumflex artery）",
@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med1'] = {
    "type": "single",
    "q": "下列關於軟骨（cartilage）的敘述，何者正確？",
    "o": [
-    "軟骨組織的附加生長（appositional growth）是直接由軟骨細胞（chondrocyte）分裂並分泌基質 （matrix）而成",
+    "軟骨組織的附加生長（appositional growth）是直接由軟骨細胞（chondrocyte）分裂並分泌基質（matrix）而成",
     "透明軟骨（hyaline cartilage）的基質（matrix）主要是由第一型膠原蛋白（type I collagen）構成",
     "軟骨組織是一個沒有血管的結構（avascular structure）",
     "軟骨組織的再生非常旺盛，受傷時可完整癒合"
@@ -720,7 +720,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med1'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "大腦皮質接收感官傳入的刺激訊息，並將這些訊息再傳出至其他特定的大腦皮質或神經核做進一步的處理。 因此，大腦皮質傳出訊息的神經元通常是大型的錐體神經元（pyramidal neuron，又稱Betz cell），且其 樹突分布深廣，軸突包覆有較完整髓鞘，且以麩胺酸為主要的突觸傳遞物質。大腦皮質雖厚達六層，上述這 些負責傳出訊息的大型錐體神經元，其細胞體之分布密度通常在下列那一層最高？",
+   "q": "大腦皮質接收感官傳入的刺激訊息，並將這些訊息再傳出至其他特定的大腦皮質或神經核做進一步的處理。因此，大腦皮質傳出訊息的神經元通常是大型的錐體神經元（pyramidal neuron，又稱Betz cell），且其樹突分布深廣，軸突包覆有較完整髓鞘，且以麩胺酸為主要的突觸傳遞物質。大腦皮質雖厚達六層，上述這些負責傳出訊息的大型錐體神經元，其細胞體之分布密度通常在下列那一層最高？",
    "o": [
     "第Ia層",
     "第Ib層",
@@ -734,7 +734,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列何項缺損，最不可能影響人類在進入缺乏光源的暗周期期間，血液中褪黑激素（melatonin）濃度先升 後降的現象？",
+   "q": "下列何項缺損，最不可能影響人類在進入缺乏光源的暗周期期間，血液中褪黑激素（melatonin）濃度先升後降的現象？",
    "o": [
     "retinohypothalamic tract的神經束因缺血而萎縮（atrophy）",
     "geniculate ganglion中的神經細胞因缺血而凋亡",
@@ -846,7 +846,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med1'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "在大失血造成動脈壓下降時，體內循環系統為維持恆定，會產生一連串接續反應將血壓朝向正常值回復，該 過程中最不可能發生者為下列何項？",
+   "q": "在大失血造成動脈壓下降時，體內循環系統為維持恆定，會產生一連串接續反應將血壓朝向正常值回復，該過程中最不可能發生者為下列何項？",
    "o": [
     "分布到心臟的副交感神經活性增加，使心房竇房結心跳速率增快",
     "分布到心室心肌細胞的交感神經活性增加，增強心室收縮與心搏量",
@@ -874,7 +874,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med1'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "某健康者在海平面呼吸一般空氣，正常情況下，比較各處氧分壓（PO₂）的大小關係，下列排序何者正確？ ①吸入的氣體（inspired air，在鼻腔中測量） ②肺泡內氣體（alveolar air） ③呼出的氣體 （expired air，在鼻腔中測量）",
+   "q": "某健康者在海平面呼吸一般空氣，正常情況下，比較各處氧分壓（PO₂）的大小關係，下列排序何者正確？ ①吸入的氣體（inspired air，在鼻腔中測量） ②肺泡內氣體（alveolar air） ③呼出的氣體（expired air，在鼻腔中測量）",
    "o": [
     "①＞②＞③",
     "①＞③＞②",
@@ -888,7 +888,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med1'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "已知某藥物會抑制碳酸酐酶（carbonic anhydrase），但是無法穿透血腦障壁（blood-brain barrier）。 實驗中，大白鼠分為兩組，控制組未曾經過藥物處理，實驗組則事先接受該藥物注射進入體動脈（systemic artery）血中。若讓兩組大白鼠分別吸入比平時更高濃度的二氧化碳（CO₂），會發生下列何種反應？",
+   "q": "已知某藥物會抑制碳酸酐酶（carbonic anhydrase），但是無法穿透血腦障壁（blood-brain barrier）。實驗中，大白鼠分為兩組，控制組未曾經過藥物處理，實驗組則事先接受該藥物注射進入體動脈（systemic artery）血中。若讓兩組大白鼠分別吸入比平時更高濃度的二氧化碳（CO₂），會發生下列何種反應？",
    "o": [
     "兩組大白鼠的肺泡通氣量（alveolar ventilation）相同",
     "實驗組的主動脈體（aortic body）化學感受器（chemoreceptor）活性（activity）比控制組更強",
@@ -930,7 +930,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "在亨利氏彎管上行枝粗管的管腔膜（apical membrane）上，最主要以何種同向運輸子（cotransporter）進 行鈉的再吸收？",
+   "q": "在亨利氏彎管上行枝粗管的管腔膜（apical membrane）上，最主要以何種同向運輸子（cotransporter）進行鈉的再吸收？",
    "o": [
     "Na+－K+－2Cl-",
     "Na+－glucose",
@@ -944,7 +944,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med1'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "人在限制喝水（water deprivation）4小時之後，尿液滲透壓及血漿antidiuretic hormone（ADH）濃度較 開始限水時基礎值（baseline）有何變化？",
+   "q": "人在限制喝水（water deprivation）4小時之後，尿液滲透壓及血漿antidiuretic hormone（ADH）濃度較開始限水時基礎值（baseline）有何變化？",
    "o": [
     "尿液滲透壓及血漿ADH濃度均增加",
     "尿液滲透壓減少，血漿ADH濃度增加",
@@ -1070,7 +1070,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med1'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "Enzyme Commission（EC）將酵素依反應類型區分為六大類別（classes），下列何者不屬於EC命名系統之酵 素類別？",
+   "q": "Enzyme Commission（EC）將酵素依反應類型區分為六大類別（classes），下列何者不屬於EC命名系統之酵素類別？",
    "o": [
     "lyases",
     "dehydrogenases",
@@ -1084,7 +1084,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med1'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "Lipoate是pyruvate dehydrogenase complex其中一個輔酶，參與催化pyruvate形成acetyl-CoA，下列有關 其結構與功能，何者錯誤？",
+   "q": "Lipoate是pyruvate dehydrogenase complex其中一個輔酶，參與催化pyruvate形成acetyl-CoA，下列有關其結構與功能，何者錯誤？",
    "o": [
     "含有2個thiol groups，可受到pyruvate dehydrogenase complex之NADP氧化形成雙硫鍵（disulfide bond）",
     "lipoate經由amide連結與dihydrolipoyl transacetylase之lysine結合",
@@ -1098,7 +1098,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med1'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "轉胺酶（transaminases）是參與胺基酸合成的重要酵素，此酵素的活性中心帶有下列那一種輔酶 （coenzyme）？",
+   "q": "轉胺酶（transaminases）是參與胺基酸合成的重要酵素，此酵素的活性中心帶有下列那一種輔酶（coenzyme）？",
    "o": [
     "甲基氰鈷胺（methylcobalamin）",
     "吡哆醛磷酸（pyridoxal phosphate）",
@@ -1196,7 +1196,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med1'] = {
    "n": 85,
    "pt": 1,
    "type": "single",
-   "q": "擺動假說（wobble hypothesis）允許某些tRNA識別多個密碼子（codon）。在酵母菌中，一個tRNAArg具有反 密碼子（anticodon）(5')ICG，此tRNAArg應可識別下列那一個精胺酸（arginine）密碼子？",
+   "q": "擺動假說（wobble hypothesis）允許某些tRNA識別多個密碼子（codon）。在酵母菌中，一個tRNAArg具有反密碼子（anticodon）(5')ICG，此tRNAArg應可識別下列那一個精胺酸（arginine）密碼子？",
    "o": [
     "(5')CGA",
     "(5')AGC",
@@ -1224,7 +1224,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med1'] = {
    "n": 87,
    "pt": 1,
    "type": "single",
-   "q": "無氧代謝時，將一莫耳（mole）的葡萄糖經由糖解作用（glycolysis）及酵素lactate dehydrogenase轉化 成兩莫耳的乳酸（lactate），最終淨產生：",
+   "q": "無氧代謝時，將一莫耳（mole）的葡萄糖經由糖解作用（glycolysis）及酵素lactate dehydrogenase轉化成兩莫耳的乳酸（lactate），最終淨產生：",
    "o": [
     "一莫耳的ATP",
     "兩莫耳的ATP",
@@ -1280,7 +1280,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med1'] = {
    "n": 91,
    "pt": 1,
    "type": "single",
-   "q": "高雪氏症（Gaucher's disease）屬於溶小體儲積症（lysosomal storage disorder）的一種，與下列那一 類物質的代謝有關？",
+   "q": "高雪氏症（Gaucher's disease）屬於溶小體儲積症（lysosomal storage disorder）的一種，與下列那一類物質的代謝有關？",
    "o": [
     "glycogen",
     "choline",
@@ -1322,7 +1322,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med1'] = {
    "n": 94,
    "pt": 1,
    "type": "single",
-   "q": "在饑餓時，人體會分解蛋白質產生胺基酸以供應能量，下列那一種胺基酸過度代謝最容易導致酮症 （ketosis）？",
+   "q": "在饑餓時，人體會分解蛋白質產生胺基酸以供應能量，下列那一種胺基酸過度代謝最容易導致酮症（ketosis）？",
    "o": [
     "白胺酸（leucine）",
     "甲硫胺酸（methionine）",
@@ -1350,7 +1350,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med1'] = {
    "n": 96,
    "pt": 1,
    "type": "single",
-   "q": "Ca2+是一重要的訊息分子，細胞中存在Ca2+結合蛋白例如calmodulin參與其傳訊機制，而calmodulin蛋白最 主要藉由那個結構來結合Ca2+？",
+   "q": "Ca2+是一重要的訊息分子，細胞中存在Ca2+結合蛋白例如calmodulin參與其傳訊機制，而calmodulin蛋白最主要藉由那個結構來結合Ca2+？",
    "o": [
     "EF hand domain",
     "SH2 domain",
@@ -1392,7 +1392,7 @@ window.APP_EXAM_PAPERS['doc-113-1-med1'] = {
    "n": 99,
    "pt": 1,
    "type": "single",
-   "q": "大部分常用的限制酶（restriction enzyme）會辨識迴文序列（palindromic sequence）以截切去氧核糖核 酸，下列何者為迴文序列？",
+   "q": "大部分常用的限制酶（restriction enzyme）會辨識迴文序列（palindromic sequence）以截切去氧核糖核酸，下列何者為迴文序列？",
    "o": [
     "CCCCCC",
     "AGCAGC",

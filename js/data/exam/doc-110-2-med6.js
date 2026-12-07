@@ -33,12 +33,12 @@ window.APP_EXAM_PAPERS['doc-110-2-med6'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "術後急性腎損傷（acute kidney injury, AKI）影響手術死亡率，有關麻醉與手術中腎功能監測的描述，下列何者 正確？",
+   "q": "術後急性腎損傷（acute kidney injury, AKI）影響手術死亡率，有關麻醉與手術中腎功能監測的描述，下列何者正確？",
    "o": [
-    "術中尿液輸出量（urine output）減少與術後急性腎損傷息息相關，但術後尿液輸出量減少為正常現象，不影 響腎功能",
-    "對腎功能變化的監測，腎絲球過濾率（glomerular filtration rate, GFR）測量較術後血漿肌酸酐濃度 （creatinine concentration）變化，更有敏感性（sensitivity）與專一性（specificity）",
+    "術中尿液輸出量（urine output）減少與術後急性腎損傷息息相關，但術後尿液輸出量減少為正常現象，不影響腎功能",
+    "對腎功能變化的監測，腎絲球過濾率（glomerular filtration rate, GFR）測量較術後血漿肌酸酐濃度（creatinine concentration）變化，更有敏感性（sensitivity）與專一性（specificity）",
     "術後血漿肌酸酐濃度（creatinine concentration）的增加與術後GFR的降低，彼此無關聯性",
-    "血中Neutrophil gelatinase-associated lipocalin（NGAL）可做為AKI的早期生物指標（biomarker），最早在術 後24小時內就可測得"
+    "血中Neutrophil gelatinase-associated lipocalin（NGAL）可做為AKI的早期生物指標（biomarker），最早在術後24小時內就可測得"
    ],
    "a": 1,
    "exp": "✅ (B) 正確：直接測量腎絲球過濾率遠比等待血漿肌酸酐上升更敏感也更專一——肌酸酐要等過濾率掉了一半才明顯上升，是「落後指標」。\n❌ (A) 術後尿量減少同樣是重要警訊，不能當成正常現象。\n❌ (C) 兩者密切相關（肌酸酐上升正是過濾率下降的反映）。\n❌ (D) 嗜中性球明膠酶相關脂質運載蛋白的價值就在於「早」——腎損傷後二至六小時即可測得，不必等二十四小時。\n📚 出處：改善全球腎臟病預後組織急性腎損傷指引；Miller 第 9 版。"
@@ -49,7 +49,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med6'] = {
    "type": "single",
    "q": "關於麻醉深度的監測，下列敘述何者正確？",
    "o": [
-    "腦部為高代謝率的器官，約使用15%的心輸出量（cardiac output），腦血氧監測（cerebral oximeter）為良好 的麻醉深度監測指標",
+    "腦部為高代謝率的器官，約使用15%的心輸出量（cardiac output），腦血氧監測（cerebral oximeter）為良好的麻醉深度監測指標",
     "以腦電圖（EEG）為基礎的監測（包含bispectral index (BIS), entropy等），無助於減少術中awareness的風險",
     "腦電圖（EEG）的分析，對鎮靜程度及全身麻醉深度之監測很有助益",
     "研究結果顯示，麻醉中若BIS數值越低，術後的後遺症越少"
@@ -135,7 +135,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med6'] = {
    "o": [
     "腸道營養（enteral nutrition）常併發腹瀉，亦可能增加胃脹而逆流的風險",
     "周邊靜脈營養（peripheral parenteral nutrition）會增加靜脈炎的危險",
-    "將全靜脈營養（total parenteral nutrition）減量至停用時，須注意胰島素劑量與低血糖的監測，若是腸道營養 減量時，則不需特別注意",
+    "將全靜脈營養（total parenteral nutrition）減量至停用時，須注意胰島素劑量與低血糖的監測，若是腸道營養減量時，則不需特別注意",
     "接受靜脈營養的重症病人若出現敗血症，應考慮周邊或中央靜脈管路造成的血行性感染（bloodstream infection）"
    ],
    "a": 2,
@@ -201,7 +201,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med6'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "一個急性隅角閉鎖性青光眼（acute angle-closure glaucoma）的病人來急診就診，檢查發現眼壓50 mmHg、角 膜水腫、前房有些許細胞漂浮，下列何項急診處置最不適當？",
+   "q": "一個急性隅角閉鎖性青光眼（acute angle-closure glaucoma）的病人來急診就診，檢查發現眼壓50 mmHg、角膜水腫、前房有些許細胞漂浮，下列何項急診處置最不適當？",
    "o": [
     "給與20% mannitol靜脈注射治療",
     "給與口服碳酸酐酶抑制劑（carbonic anhydrase inhibitor）",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med6'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "有關突發性耳聾（sudden deafness, or idiopathic sudden sensorineural hearing loss）臨床特徵，下列敘述何者錯 誤？",
+   "q": "有關突發性耳聾（sudden deafness, or idiopathic sudden sensorineural hearing loss）臨床特徵，下列敘述何者錯誤？",
    "o": [
     "3天內聽力惡化致純音聽力檢查顯示連續3個頻率有超過30 dB以上的感音型聽力損失",
     "大部分病人都會同時有耳鳴",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med6'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "33歲女性，G2P0A1，最後一次月經開始日為9週前，因自行驗孕呈陽性反應而來門診作第一次產檢，她上一 胎是早期懷孕合併自然流產，這一胎是計畫性懷孕；來門診時母親的體溫、心跳速率、呼吸速率、血壓均正 常，內診時發現：子宮大小約為懷孕7～8週且雙側子宮附屬器無異常發現、子宮頸緊閉且無陰道出血，在門 診時幫她做了超音波檢查發現：正常子宮內懷孕、胎兒頭臀徑（crown-rump length）0.7公分、根據胎兒頭臀 徑所預估的懷孕週數為7.2週，超音波確定測不到胎心音。下列何者為最適當的診斷？",
+   "q": "33歲女性，G2P0A1，最後一次月經開始日為9週前，因自行驗孕呈陽性反應而來門診作第一次產檢，她上一胎是早期懷孕合併自然流產，這一胎是計畫性懷孕；來門診時母親的體溫、心跳速率、呼吸速率、血壓均正常，內診時發現：子宮大小約為懷孕7～8週且雙側子宮附屬器無異常發現、子宮頸緊閉且無陰道出血，在門診時幫她做了超音波檢查發現：正常子宮內懷孕、胎兒頭臀徑（crown-rump length）0.7公分、根據胎兒頭臀徑所預估的懷孕週數為7.2週，超音波確定測不到胎心音。下列何者為最適當的診斷？",
    "o": [
     "不完全流產（incomplete abortion）",
     "子宮外孕（ectopic pregnancy）",
@@ -510,7 +510,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med6'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "34歲孕婦，G1P0，本次懷孕接受一般健保給付之產檢項目，產檢結果發現先天性橫膈膜疝氣（congenital diaphragmatic hernia），經與主治醫師討論後，由於橫膈膜疝氣合併肝臟脫疝（liver herniation），且肺部頭部 比率（lung-to-head ratio）小於1.4，而決定進行胎兒鏡氣管阻塞術（fetal endoscopic tracheal occlusion, FETO），手術順利，並於34週平安生產，下列何種疾病不宜考慮胎兒鏡手術？",
+   "q": "34歲孕婦，G1P0，本次懷孕接受一般健保給付之產檢項目，產檢結果發現先天性橫膈膜疝氣（congenital diaphragmatic hernia），經與主治醫師討論後，由於橫膈膜疝氣合併肝臟脫疝（liver herniation），且肺部頭部比率（lung-to-head ratio）小於1.4，而決定進行胎兒鏡氣管阻塞術（fetal endoscopic tracheal occlusion, FETO），手術順利，並於34週平安生產，下列何種疾病不宜考慮胎兒鏡手術？",
    "o": [
     "雙胞胎輸血症候群（twin-twin transfusion syndrome）",
     "後尿道瓣膜（posterior urethral valve）",
@@ -524,7 +524,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med6'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "20歲林小姐，沒有任何過去病史且第一次懷孕。當懷孕26週時被告知有妊娠糖尿病，經過飲食控制後再回來 門診追蹤時發現空腹血糖168 mg/dL，此時醫生應該建議她如何控制接下來孕期的血糖？",
+   "q": "20歲林小姐，沒有任何過去病史且第一次懷孕。當懷孕26週時被告知有妊娠糖尿病，經過飲食控制後再回來門診追蹤時發現空腹血糖168 mg/dL，此時醫生應該建議她如何控制接下來孕期的血糖？",
    "o": [
     "只需要飲食控制",
     "只需口服的降血糖藥物",
@@ -538,7 +538,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med6'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "38歲孕婦，為一B型肝炎（hepatitis B）感染者，懷孕26週血清檢驗結果：B型肝炎表面抗原陽性HBsAg(+)，B 型肝炎e抗原陽性HBeAg(+)，B型肝炎病毒量HBV viral load超過10,000,000 copies/mL；孕婦未接受抗B型肝炎 病毒藥物治療，新生兒出生後接受免疫預防性治療（immunoprophylaxis）及兒童完整的B型肝炎疫苗接種。 此一新生兒感染B型肝炎的風險為：",
+   "q": "38歲孕婦，為一B型肝炎（hepatitis B）感染者，懷孕26週血清檢驗結果：B型肝炎表面抗原陽性HBsAg(+)，B 型肝炎e抗原陽性HBeAg(+)，B型肝炎病毒量HBV viral load超過10,000,000 copies/mL；孕婦未接受抗B型肝炎病毒藥物治療，新生兒出生後接受免疫預防性治療（immunoprophylaxis）及兒童完整的B型肝炎疫苗接種。此一新生兒感染B型肝炎的風險為：",
    "o": [
     "1%",
     "10%",
@@ -552,7 +552,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med6'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "懷孕期間，母胎感染症經垂直傳播可引致子宮內胎兒感染（intrauterine fetal infection）導致胎兒缺陷。下列那 一項胎兒超音波表徵不符合母胎感染病源的致畸型效應（teratogens effects）？",
+   "q": "懷孕期間，母胎感染症經垂直傳播可引致子宮內胎兒感染（intrauterine fetal infection）導致胎兒缺陷。下列那一項胎兒超音波表徵不符合母胎感染病源的致畸型效應（teratogens effects）？",
    "o": [
     "胎兒水腫（hydrops fetalis）－微小病毒（parvovirus B19）",
     "顱內鈣化（intracranial calcifications）－巨細胞病毒（cytomegalovirus, CMV）",
@@ -664,7 +664,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med6'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "一個25歲有過性經驗女性來到急診，她主訴為腹痛併有噁心想吐，她的最後一次月經是27天前。手術中發現 闌尾為正常，但子宮附件（adnexum）有腫塊，腫塊組織切除後圖像如下，下列何者是最有可能的診斷？",
+   "q": "一個25歲有過性經驗女性來到急診，她主訴為腹痛併有噁心想吐，她的最後一次月經是27天前。手術中發現闌尾為正常，但子宮附件（adnexum）有腫塊，腫塊組織切除後圖像如下，下列何者是最有可能的診斷？",
    "o": [
     "輸卵管卵巢膿瘍（tubo-ovarian abscess）",
     "卵巢子宮內膜異位瘤（ovarian endometrioma）",
@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med6'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "42歲女性，子宮頸抹片報告的診斷是atypical squamous cells of undetermined significance（ASC-US），接下來 何種處置較為適當？",
+   "q": "42歲女性，子宮頸抹片報告的診斷是atypical squamous cells of undetermined significance（ASC-US），接下來何種處置較為適當？",
    "o": [
     "應立即接受手術",
     "可以置之不理，3年後再追蹤抹片",
@@ -791,7 +791,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med6'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "57歲女性，G2P2，年輕時因為子宮肌瘤併貧血之故已切除子宮，乳房超音波發現有纖維腺囊腫。近來因為有 熱潮紅和夜汗等症狀，影響睡眠，情緒和記憶力，故求診。下列那項治療是最不建議的？",
+   "q": "57歲女性，G2P2，年輕時因為子宮肌瘤併貧血之故已切除子宮，乳房超音波發現有纖維腺囊腫。近來因為有熱潮紅和夜汗等症狀，影響睡眠，情緒和記憶力，故求診。下列那項治療是最不建議的？",
    "o": [
     "transdermal estradiol",
     "oral estradiol",
@@ -865,9 +865,9 @@ window.APP_EXAM_PAPERS['doc-110-2-med6'] = {
    "q": "有關截肢患者的復健，下列那一個描述不恰當？",
    "o": [
     "創傷性截肢（traumatic amputation）的患者對義肢裝配必須是傷口癒合後才可開始",
-    "手術後的殘肢照護（postoperative care）包括要處理殘肢傷口問題，肌肉力量的訓練，與教育患者及看護對 殘肢的照護",
+    "手術後的殘肢照護（postoperative care）包括要處理殘肢傷口問題，肌肉力量的訓練，與教育患者及看護對殘肢的照護",
     "義肢裝配及訓練（prosthetic fitting and training）的好壞，將會決定截肢患者未來繼續使用義肢的意願",
-    "對義肢的長期追蹤及照護（long-term follow-up care）包括評估殘肢的狀況，義肢的狀況，患者的步態，以 及是否有達到當初預期的功能"
+    "對義肢的長期追蹤及照護（long-term follow-up care）包括評估殘肢的狀況，義肢的狀況，患者的步態，以及是否有達到當初預期的功能"
    ],
    "a": 0,
    "exp": "✅ (A) 這一句不恰當：現代截肢復健主張「早期術後義肢裝配」（immediate/early postoperative prosthetic fitting），在傷口尚未完全癒合時就可用硬式敷料或臨時義肢做塑形與早期站立訓練，可減少水腫、幻肢痛並縮短復健期，並非一定要等傷口完全癒合。\n❌ (B) 這一句是對的：術後殘肢照護包含傷口處理、彈繃塑形、關節活動度與肌力訓練，以及衛教病人與照顧者。\n❌ (C) 這一句是對的：義肢裝配舒適度與訓練成效直接影響病人日後是否願意持續使用義肢（棄用率與此高度相關）。\n❌ (D) 這一句是對的：長期追蹤要看殘肢皮膚與體積變化、義肢磨損、步態與功能目標達成度，必要時重新製作接受腔。\n📚 出處：Braddom's Physical Medicine and Rehabilitation, 6th ed., Ch.9 Lower Limb Amputation and Gait；VA/DoD Clinical Practice Guideline for Rehabilitation of Lower Limb Amputation。"
@@ -932,7 +932,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med6'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "在運動選手的訓練中，有所謂超負荷訓練的原則（overload principle of sports training），以下那一項是超負荷 訓練原則最不重要的？",
+   "q": "在運動選手的訓練中，有所謂超負荷訓練的原則（overload principle of sports training），以下那一項是超負荷訓練原則最不重要的？",
    "o": [
     "訓練的頻率（frequency of training）",
     "訓練的強度（intensity of training）",
@@ -960,7 +960,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med6'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "一位5歲兒童接受學齡前兒童魏氏智力測驗（平均值為100分，標準差為15分），分數為35分，認知功能遲緩 程度為下列何者？",
+   "q": "一位5歲兒童接受學齡前兒童魏氏智力測驗（平均值為100分，標準差為15分），分數為35分，認知功能遲緩程度為下列何者？",
    "o": [
     "輕度",
     "中度",
@@ -1103,7 +1103,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med6'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "有一位35歲女性，先生為獨子，已有二女目前懷孕第三胎，經超音波檢查後，想問醫師胎兒的性別，下列何 者較為正確？",
+   "q": "有一位35歲女性，先生為獨子，已有二女目前懷孕第三胎，經超音波檢查後，想問醫師胎兒的性別，下列何者較為正確？",
    "o": [
     "醫師不能跟她說，因她可能會去把小孩拿掉",
     "醫師可以跟她說，因為這是病患的權利",
@@ -1117,7 +1117,7 @@ window.APP_EXAM_PAPERS['doc-110-2-med6'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "知情同意的過程中，所謂的「自願（voluntariness）」是指病人在做醫療決定時，不受到他人的不當影響。所 謂的不當影響，不包括下列那一項？",
+   "q": "知情同意的過程中，所謂的「自願（voluntariness）」是指病人在做醫療決定時，不受到他人的不當影響。所謂的不當影響，不包括下列那一項？",
    "o": [
     "強迫（coercion）",
     "操控（manipulation）",

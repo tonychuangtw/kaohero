@@ -109,7 +109,7 @@ window.APP_EXAM_PAPERS['loc-107-1-b026'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "依據伍德沃德（Woodward）和費哲（Fieser）的經驗法則（empirical rules）推論，下列那一 化合物在紫外線光譜中的吸收波長最長？",
+   "q": "依據伍德沃德（Woodward）和費哲（Fieser）的經驗法則（empirical rules）推論，下列那一化合物在紫外線光譜中的吸收波長最長？",
    "o": [
     "",
     "",

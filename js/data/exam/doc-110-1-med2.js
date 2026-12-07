@@ -22,7 +22,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "q": "關於金黃色葡萄球菌（Staphylococcus aureus）致病因子的敘述，下列何者錯誤？",
    "o": [
     "蛋白質 A（protein A）可與免疫球蛋白IgG之Fc結合，抑制宿主之調理及吞噬作用",
-    "腸毒素（enterotoxins）和中毒休克症候群毒素-1（toxic shock syndrome toxin-1）為超級抗原 （superantigens）",
+    "腸毒素（enterotoxins）和中毒休克症候群毒素-1（toxic shock syndrome toxin-1）為超級抗原（superantigens）",
     "脫皮毒素（exfoliative toxin）會引起表皮燙傷症候群（scalded skin syndrome）",
     "葡萄球菌激酶（staphylokinase）促進纖維蛋白質（fibrin）的形成，阻礙吞噬細胞作用"
    ],
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "治療由化膿性鏈球菌（Streptococcus pyogenes）所引起的軟組織（soft tissue）病變時，下列何者是醫護人員會 面臨的最大挑戰？",
+   "q": "治療由化膿性鏈球菌（Streptococcus pyogenes）所引起的軟組織（soft tissue）病變時，下列何者是醫護人員會面臨的最大挑戰？",
    "o": [
     "此病菌對青黴素（Penicillin）有抗藥性",
     "此感染症常包含多種細菌感染（mixed infection），不易治療",
@@ -78,7 +78,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "q": "關於炭疽桿菌（Bacillus anthracis）的敘述，下列何者錯誤？",
    "o": [
     "莢膜（Capsule）是毒力因子之一，具有抗吞噬作用",
-    "其保護性抗原（Protective antigen, PA）當作免疫原（immunogen）的效力，較水腫因子（edema factor）或致 死因子（lethal factor）差",
+    "其保護性抗原（Protective antigen, PA）當作免疫原（immunogen）的效力，較水腫因子（edema factor）或致死因子（lethal factor）差",
     "致死毒素（Lethal toxin）具金屬蛋白酶（metalloprotease）活性",
     "水腫毒素（Edema toxin）具腺苷酸環化酶（adenylate cyclase）活性"
    ],
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "辨識具有毒力，所謂神奈川試驗陽性（Kanagawa-positive）之副溶血弧菌（Vibrio parahaemolyticus），通常是 依據此菌所產生的下列那種成分？",
+   "q": "辨識具有毒力，所謂神奈川試驗陽性（Kanagawa-positive）之副溶血弧菌（Vibrio parahaemolyticus），通常是依據此菌所產生的下列那種成分？",
    "o": [
     "莢膜多醣體（capsular polysaccharides）",
     "熱不安定性腸毒素（heat-labile enterotoxin）",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "關於第一型人類嗜T淋巴球病毒（Human T-cell lymphotropic virus type 1, HTLV-1）引起之人類急性T細胞白血病 （adult acute T-cell lymphocytic leukemia, ATLL）的敘述，下列何者錯誤？",
+   "q": "關於第一型人類嗜T淋巴球病毒（Human T-cell lymphotropic virus type 1, HTLV-1）引起之人類急性T細胞白血病（adult acute T-cell lymphocytic leukemia, ATLL）的敘述，下列何者錯誤？",
    "o": [
     "可由輸血、性交以及哺乳傳染",
     "約一半的感染者會產生此病",
@@ -257,12 +257,12 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "阿吉最近得了流行性感冒，他聽老師說病毒感染沒有特效藥可以吃，於是他就決定做一個實驗，不看醫生也 不吃藥，結果在兩個星期後，真的自然好了，所有流鼻涕、咳嗽及發燒的症狀都消失。有關這段時間中阿吉 體內的免疫反應之敘述何者錯誤？",
+   "q": "阿吉最近得了流行性感冒，他聽老師說病毒感染沒有特效藥可以吃，於是他就決定做一個實驗，不看醫生也不吃藥，結果在兩個星期後，真的自然好了，所有流鼻涕、咳嗽及發燒的症狀都消失。有關這段時間中阿吉體內的免疫反應之敘述何者錯誤？",
    "o": [
-    "在病毒感染的幾個小時內，阿吉的肺部會有大量的細胞激素（cytokines），包含第一及第三型干擾素 （interferons）的產生，並且讓肺部的細胞進入抗病毒狀態",
-    "在病毒感染的幾個小時到幾天內，阿吉肺部的自然殺手細胞（natural killer cell, NK cell）會開始作用，殺死 被病毒感染的細胞",
-    "在病毒感染的幾天後，CD8 T細胞會在淋巴結中被活化並進行抗體依賴性的細胞毒殺作用（ADCC），進一 步殺死被病毒感染的細胞，並清除病毒",
-    "在病毒感染的幾天後，B細胞會被活化，並進一步分化成漿細胞（plasma cell）而分泌抗體，抗體可以經由 血液循環去中和病毒來防止病毒擴散到全身"
+    "在病毒感染的幾個小時內，阿吉的肺部會有大量的細胞激素（cytokines），包含第一及第三型干擾素（interferons）的產生，並且讓肺部的細胞進入抗病毒狀態",
+    "在病毒感染的幾個小時到幾天內，阿吉肺部的自然殺手細胞（natural killer cell, NK cell）會開始作用，殺死被病毒感染的細胞",
+    "在病毒感染的幾天後，CD8 T細胞會在淋巴結中被活化並進行抗體依賴性的細胞毒殺作用（ADCC），進一步殺死被病毒感染的細胞，並清除病毒",
+    "在病毒感染的幾天後，B細胞會被活化，並進一步分化成漿細胞（plasma cell）而分泌抗體，抗體可以經由血液循環去中和病毒來防止病毒擴散到全身"
    ],
    "a": 2,
    "exp": "✅ (C) 這一句錯了：抗體依賴性細胞毒殺作用是由帶 Fc 受器的自然殺手細胞執行，需要抗體橋接；CD8 T 細胞是透過 T 細胞受器辨識 MHC I 呈現的病毒胜肽後直接毒殺，兩者機制不同。\n❌ (A) 這一句是對的：呼吸道上皮受感染後迅速產生第一與第三型干擾素，誘發抗病毒狀態。\n❌ (B) 這一句是對的：自然殺手細胞在感染早期（數小時至數天）就能辨識 MHC I 表現下降的細胞並將其毒殺。\n❌ (D) 這一句是對的：B 細胞活化後分化為漿細胞分泌中和抗體，阻止病毒擴散。\n📚 出處：Abbas, Cellular and Molecular Immunology, 10th ed., Ch.4 Innate Immunity／Ch.11 Cell-Mediated Effector Responses；Janeway's Immunobiology, 10th ed.。"
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "抗體多樣性（antibody diversity）的機制是抗體可辨識各式各樣抗原的主要原因，有關抗體多樣性的敘述何者 錯誤？",
+   "q": "抗體多樣性（antibody diversity）的機制是抗體可辨識各式各樣抗原的主要原因，有關抗體多樣性的敘述何者錯誤？",
    "o": [
     "Susumu Tonegawa教授因發現抗體多樣性的遺傳及分子作用原理獲得諾貝爾醫學獎",
     "抗體多樣性是在B細胞的發育過程所產生的結果",
@@ -318,7 +318,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
     "腫瘤細胞如果表現腫瘤特定抗原，可以引發專一性的毒殺性T細胞（cytotoxic T cells）來清除腫瘤",
     "腫瘤細胞如果累積突變，可以表現CTLA-4在其細胞表面，因此抑制T細胞的反應",
     "除了毒殺性T細胞（cytotoxic T cells）之外，自然殺手細胞（natural killer cells）也會清除腫瘤",
-    "讓癌症病人施打對抗CTLA-4或PD-1的抗體是一種癌症的免疫療法，可以阻斷抑制訊號，進而活化T細胞來 清除腫瘤"
+    "讓癌症病人施打對抗CTLA-4或PD-1的抗體是一種癌症的免疫療法，可以阻斷抑制訊號，進而活化T細胞來清除腫瘤"
    ],
    "a": 1,
    "exp": "✅ (B) 這一句錯了：CTLA-4 是表現在「T 細胞」上的抑制性受體（與 CD28 競爭 B7），不是腫瘤細胞用來抑制 T 細胞的分子；腫瘤細胞表面表現的抑制性配體是 PD-L1。\n❌ (A) 這一句是對的：腫瘤特異抗原（新抗原）經 MHC I 呈獻後可誘發專一性的毒殺性 T 細胞。\n❌ (C) 這一句是對的：腫瘤細胞若下調 MHC I 以躲避 T 細胞，反而失去對自然殺手細胞的抑制訊號而被清除。\n❌ (D) 這一句是對的：抗 CTLA-4 與抗 PD-1 抗體就是解除煞車的免疫檢查點抑制劑。\n📚 出處：Abbas, Cellular and Molecular Immunology, 10th ed., Ch.18 Immune Responses Against Tumors；Nobel Prize in Physiology or Medicine 2018 官方說明（Allison 與本庶佑）。"
@@ -327,12 +327,12 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "不同的抗體類型（class 或稱 isotype）具有不同功能是因為抗體的Fc能夠藉由與Fc受體（Fc receptor）的結合 去啟動不同免疫細胞的反應，下列有關Fc受體的敘述何者錯誤？",
+   "q": "不同的抗體類型（class 或稱 isotype）具有不同功能是因為抗體的Fc能夠藉由與Fc受體（Fc receptor）的結合去啟動不同免疫細胞的反應，下列有關Fc受體的敘述何者錯誤？",
    "o": [
     "Fc受體可以是單體（monounit）或是以複合體（multisubunit complex）的形式存在細胞表面",
     "不同亞型（subclasses）的抗體可以和同一種的Fc受體結合，而且它們和Fc受體的親合力也都一樣",
-    "處於自由狀態的抗體（free antibody）可以和Fc受體結合，經抗原結合後的抗體會傳遞訊號去活化或抑制表 現Fc受體的免疫細胞的功能",
-    "大部分表現Fc受體都是具有吞噬能力的細胞如巨噬細胞和嗜中性球，而且當細菌同時被抗體和補體結合後， 吞噬細胞的Fc受體和補體受體CR1的同時作用會引發更強烈的吞噬反應"
+    "處於自由狀態的抗體（free antibody）可以和Fc受體結合，經抗原結合後的抗體會傳遞訊號去活化或抑制表現Fc受體的免疫細胞的功能",
+    "大部分表現Fc受體都是具有吞噬能力的細胞如巨噬細胞和嗜中性球，而且當細菌同時被抗體和補體結合後，吞噬細胞的Fc受體和補體受體CR1的同時作用會引發更強烈的吞噬反應"
    ],
    "a": 1,
    "exp": "✅ (B) 這一句錯了：不同亞型的抗體與同一種 Fc 受體的親和力差別很大——例如人類 IgG1 與 IgG3 和 FcγRI 的結合遠強於 IgG2、IgG4，這也是選擇治療性抗體亞型時的重要考量。\n❌ (A) 這一句是對的：Fc 受體有單鏈型（如 FcγRIIB），也有需要 γ 鏈等訊號次單元組成複合體的型式（如 FcεRI）。\n❌ (C) 這一句是對的：高親和力受體（如 FcγRI、FcεRI）可先結合游離抗體，等抗原交聯後才傳遞活化或抑制訊號。\n❌ (D) 這一句是對的：Fc 受體與補體受體 CR1 同時作用會大幅增強調理吞噬作用。\n📚 出處：Abbas, Cellular and Molecular Immunology, 10th ed., Ch.13（Fc receptors 的分類與親和力）；Janeway's Immunobiology, 10th ed., Ch.10。"
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "張先生嗜吃生魚片，最近常出現腹部絞痛、腹鳴（borborygmus）、腹瀉、厭食、噁心、嘔吐及低血壓等症 狀，並伴隨有低蛋白血症、低血鉀及低血鈣等嚴重電解質失衡病症，張先生最有可能感染下列何種寄生蟲？",
+   "q": "張先生嗜吃生魚片，最近常出現腹部絞痛、腹鳴（borborygmus）、腹瀉、厭食、噁心、嘔吐及低血壓等症狀，並伴隨有低蛋白血症、低血鉀及低血鈣等嚴重電解質失衡病症，張先生最有可能感染下列何種寄生蟲？",
    "o": [
     "菲律賓毛線蟲（Capillaria philippinensis）",
     "海獸胃線蟲（Anisakis spp.）",
@@ -469,10 +469,10 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "type": "single",
    "q": "有關罹患瘧疾（malaria）後產生併發症的敘述，下列何者正確？",
    "o": [
-    "腎絲球性腎炎（glomerulonephritis）：係因三日瘧原蟲（Plasmodium malariae）感染後，過多的原蟲沉積在 腎絲球所造成的病變",
+    "腎絲球性腎炎（glomerulonephritis）：係因三日瘧原蟲（Plasmodium malariae）感染後，過多的原蟲沉積在腎絲球所造成的病變",
     "黑水熱（blackwater fever）：和自體免疫有關，患者產生抗體攻擊受瘧原蟲感染的紅血球，導致破裂而造成",
     "熱帶脾腫大症候群（tropical splenomegaly syndrome）：患者體內 T 淋巴球的大量增生所致",
-    "低血糖症（hypoglycemia）：特別是在惡性瘧原蟲（Plasmodium falciparum）發作時，血壓快速降低並伴隨 高寄生蟲血症（hyperparasitemia）有關"
+    "低血糖症（hypoglycemia）：特別是在惡性瘧原蟲（Plasmodium falciparum）發作時，血壓快速降低並伴隨高寄生蟲血症（hyperparasitemia）有關"
    ],
    "a": 1,
    "exp": "✅ (B) 黑水熱是大量血管內溶血造成血紅素尿（尿呈黑褐色）與急性腎損傷，機轉與免疫（抗體攻擊受感染紅血球）及奎寧使用有關，好發於反覆感染惡性瘧的族群。\n❌ (A) 三日瘧相關的腎病症候群是「免疫複合體」沉積在腎絲球所致，不是原蟲本身沉積。\n❌ (C) 熱帶脾腫大症候群是慢性抗原刺激造成 B 細胞多株活化與 IgM 大量產生（加上網狀內皮系統增生），不是 T 細胞增生。\n❌ (D) 惡性瘧的低血糖主因是寄生蟲大量消耗葡萄糖，加上奎寧（quinine）刺激胰島素分泌，並非血壓下降所致。\n📚 出處：Mandell, Douglas, and Bennett's Principles and Practice of Infectious Diseases, 9th ed., Malaria（severe malaria 的併發症）；WHO《Guidelines for the Treatment of Malaria》3rd ed.。"
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "如果想要比較年輕人與老年人的流感罹患率，王醫師隨機收集100位年輕人與100位老年人民眾，詢問其過去 一個月是否罹患流感，其中有42位年輕人及22位老年人回答有，因此估計年輕人流感罹患率為0.42，老年人 流感罹患率為0.22。下列何者最不恰當？",
+   "q": "如果想要比較年輕人與老年人的流感罹患率，王醫師隨機收集100位年輕人與100位老年人民眾，詢問其過去一個月是否罹患流感，其中有42位年輕人及22位老年人回答有，因此估計年輕人流感罹患率為0.42，老年人流感罹患率為0.22。下列何者最不恰當？",
    "o": [
     "王醫師的隨機抽樣必須排除有可能互相傳染的樣本，才能得到這些估計值",
     "王醫師的估計值0.42，必須假設每個年輕人得流感的機率都是一樣且互相獨立，才能成立",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "A、B、C、D四校學生智商量表測驗分數平均值之 95% 信賴區間分別為，A校：94～98 分；B校：98～106 分；C校：100～106 分；D校：104～108 分。若統計顯著水準為 0.05，則下列那兩個學校之間的智商分數具 有顯著差異？",
+   "q": "A、B、C、D四校學生智商量表測驗分數平均值之 95% 信賴區間分別為，A校：94～98 分；B校：98～106 分；C校：100～106 分；D校：104～108 分。若統計顯著水準為 0.05，則下列那兩個學校之間的智商分數具有顯著差異？",
    "o": [
     "A校與B校",
     "A校與C校",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "職業衛生中8小時日時量平均容許濃度，是指該濃度，在下列何種情況大部分的工作人員，終其一生不會發生 不良健康效應的濃度？",
+   "q": "職業衛生中8小時日時量平均容許濃度，是指該濃度，在下列何種情況大部分的工作人員，終其一生不會發生不良健康效應的濃度？",
    "o": [
     "每週工作48小時，每週工作6天",
     "每週工作44小時，每週工作5天",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "某職場雇主基於上班族經常坐在辦公室工作，因此想推動職場健康促進計畫，人資部就先去調查職場員工的 運動習慣，發現 I.大部分員工都有想運動只是尚未行動、II.少數員工已經開始買了運動器材，但尚未規律進 行運動。以上敘述I.與II.，各指的是員工那一個行為改變階段？",
+   "q": "某職場雇主基於上班族經常坐在辦公室工作，因此想推動職場健康促進計畫，人資部就先去調查職場員工的運動習慣，發現 I.大部分員工都有想運動只是尚未行動、II.少數員工已經開始買了運動器材，但尚未規律進行運動。以上敘述I.與II.，各指的是員工那一個行為改變階段？",
    "o": [
     "I.懵懂期（pre-contemplation phase）、II.準備期（preparation phase）",
     "I.準備期（preparation phase）、II.行動期（action phase）",
@@ -649,7 +649,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "有一種看法，認為大眾媒體（如電影、電視或社交媒體）常常出現暴力的英雄主義鏡頭，青少年長期觀看這 些媒體之後，認為媒體描繪情境是反映了社會真實，導致其暴力行為產生。上述是應用何種傳播理論影響青 少年的健康行為？",
+   "q": "有一種看法，認為大眾媒體（如電影、電視或社交媒體）常常出現暴力的英雄主義鏡頭，青少年長期觀看這些媒體之後，認為媒體描繪情境是反映了社會真實，導致其暴力行為產生。上述是應用何種傳播理論影響青少年的健康行為？",
    "o": [
     "創新擴散（diffusion of innovation ）",
     "媒體倡導（media advocacy）",
@@ -667,7 +667,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "o": [
     "傷害防制是預防有人蓄意，如家暴、兒虐、自殺等所造成的傷害",
     "傷害防制必須有各種專業領域來共同參與努力，包括醫學、公共衛生、交通、警政、教育和媒體等",
-    "流行病學的疾病三角模式〔宿主（host）–作因（agent）–環境（environment）〕，也可以用來解釋傷害產生 的危險因子，以擬定傷害防制的策略",
+    "流行病學的疾病三角模式〔宿主（host）–作因（agent）–環境（environment）〕，也可以用來解釋傷害產生的危險因子，以擬定傷害防制的策略",
     "傷害防制是對會造成傷亡的事故來找出原因，並將傷害控制在最小範圍"
    ],
    "a": 0,
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "下列何者在用藥前須檢測HLA（human leukocyte antigen）-B*5701基因型，避免藥物造成廣泛性皮膚紅疹與水 疱？",
+   "q": "下列何者在用藥前須檢測HLA（human leukocyte antigen）-B*5701基因型，避免藥物造成廣泛性皮膚紅疹與水疱？",
    "o": [
     "amoxicillin",
     "carbamazepine",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "李太太最近半年出現心悸、手抖、凸眼等症狀，到醫院就診後發現有甲狀腺機能亢進（hyperthyroidism）的情 況。下列藥物那一種比較不適合她？",
+   "q": "李太太最近半年出現心悸、手抖、凸眼等症狀，到醫院就診後發現有甲狀腺機能亢進（hyperthyroidism）的情況。下列藥物那一種比較不適合她？",
    "o": [
     "propylthiouracil",
     "levothyroxine",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "下列抗蕈毒性藥物（antimuscarinic drug）中，何者不易通過血腦屏障（blood-brain barrier），因此其吸入性 （inhalational）劑型適合用於舒張慢性阻塞性肺病（chronic obstructive pulmonary disease）患者之氣管，且半 衰期可長達25小時？",
+   "q": "下列抗蕈毒性藥物（antimuscarinic drug）中，何者不易通過血腦屏障（blood-brain barrier），因此其吸入性（inhalational）劑型適合用於舒張慢性阻塞性肺病（chronic obstructive pulmonary disease）患者之氣管，且半衰期可長達25小時？",
    "o": [
     "tropicamide",
     "ipratropium",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "下列何種吸入型氣喘藥物，透過計量吸入器（metered-dose inhaler）使用時，主要只作用在肺臟，短效且幾乎 無生體可用率（bioavailability）？",
+   "q": "下列何種吸入型氣喘藥物，透過計量吸入器（metered-dose inhaler）使用時，主要只作用在肺臟，短效且幾乎無生體可用率（bioavailability）？",
    "o": [
     "albuterol",
     "montelukast",
@@ -957,7 +957,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 68,
    "pt": 1,
    "type": "single",
-   "q": "下列H₂受體拮抗劑（H₂-receptor antagonist）間的作用強度（potency）差異可達50倍，其中何者抑制胃酸分泌 的作用強度最強？",
+   "q": "下列H₂受體拮抗劑（H₂-receptor antagonist）間的作用強度（potency）差異可達50倍，其中何者抑制胃酸分泌的作用強度最強？",
    "o": [
     "cimetidine",
     "ranitidine",
@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "治療思覺失調症（schizophrenia）的藥物，下列何者有最顯著的錐體外症候群（extrapyramidal syndrome）的 副作用？",
+   "q": "治療思覺失調症（schizophrenia）的藥物，下列何者有最顯著的錐體外症候群（extrapyramidal syndrome）的副作用？",
    "o": [
     "haloperidol",
     "clozapine",
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "受傷後，纖維母細胞（fibroblast）及微血管增生於疏鬆的間質組織中，並混合著發炎細胞，為下列何者的組 織學特徵？",
+   "q": "受傷後，纖維母細胞（fibroblast）及微血管增生於疏鬆的間質組織中，並混合著發炎細胞，為下列何者的組織學特徵？",
    "o": [
     "肉芽腫（granuloma）",
     "肉芽組織（granulation tissue）",
@@ -1153,7 +1153,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 82,
    "pt": 1,
    "type": "single",
-   "q": "一個過去身體健康的成年病人，因為呼吸困難求醫，醫師發現病人有明顯的胸水（pleural effusion），抽出的 胸水呈現乳白色混濁樣，胸水經生化檢查分析含有高濃度的三酸甘油脂（triglyceride），下列何者是造成病人 胸水的最可能原因？",
+   "q": "一個過去身體健康的成年病人，因為呼吸困難求醫，醫師發現病人有明顯的胸水（pleural effusion），抽出的胸水呈現乳白色混濁樣，胸水經生化檢查分析含有高濃度的三酸甘油脂（triglyceride），下列何者是造成病人胸水的最可能原因？",
    "o": [
     "心臟衰竭",
     "淋巴管阻塞",
@@ -1167,7 +1167,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "n": 83,
    "pt": 1,
    "type": "single",
-   "q": "70歲女性，心臟超音波檢查發現二尖瓣出現鈣化的現象，心臟科醫師認為與退化有關，下列有關此病變的敘 述何者錯誤？",
+   "q": "70歲女性，心臟超音波檢查發現二尖瓣出現鈣化的現象，心臟科醫師認為與退化有關，下列有關此病變的敘述何者錯誤？",
    "o": [
     "鈣化最容易出現在二尖瓣連合處（commissure of mitral valve）",
     "通常沒有瓣膜功能的異常",
@@ -1212,7 +1212,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "q": "關於鼻咽上皮細胞癌的敘述，下列何者正確？",
    "o": [
     "世界衛生組織依其組織形態，主要分為角化型鱗狀上皮細胞癌、非角化型上皮細胞癌、分化不良型腺癌三 種",
-    "利用EBER-1原位雜交法，偵測病理切片中腫瘤細胞核內含有Epstein-Barr病毒的DNA，是目前主要用來病理 診斷鼻咽上皮細胞癌的主要工具之一",
+    "利用EBER-1原位雜交法，偵測病理切片中腫瘤細胞核內含有Epstein-Barr病毒的DNA，是目前主要用來病理診斷鼻咽上皮細胞癌的主要工具之一",
     "一般認為病人預後與組織形態型別無關",
     "角化型鱗狀上皮細胞癌對放射治療的反應較非角化型的腫瘤差"
    ],
@@ -1338,8 +1338,8 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "q": "下列有關卵巢性索間質瘤（sex cord stromal tumor）的敘述， 何者較不正確？",
    "o": [
     "成人型顆粒細胞瘤（adult granulosa cell tumor）的臨床表現為良性腫瘤",
-    "成人型顆粒細胞瘤（adult granulosa cell tumor）可能會分泌動情激素（estrogen），而與增生性乳房疾病 （proliferative breast disease）、子宮內膜增生（endometrial hyperplasia）等相關",
-    "支持間質細胞瘤（Sertoli-Leydig cell tumor）通常具有荷爾蒙功能性（functional），導致男性化 （masculinization）或去女性化（defeminization）",
+    "成人型顆粒細胞瘤（adult granulosa cell tumor）可能會分泌動情激素（estrogen），而與增生性乳房疾病（proliferative breast disease）、子宮內膜增生（endometrial hyperplasia）等相關",
+    "支持間質細胞瘤（Sertoli-Leydig cell tumor）通常具有荷爾蒙功能性（functional），導致男性化（masculinization）或去女性化（defeminization）",
     "一半以上的支持間質細胞瘤（Sertoli-Leydig cell tumor）病例，其腫瘤細胞具有 DICER1 基因的突變"
    ],
    "a": 0,
@@ -1381,7 +1381,7 @@ window.APP_EXAM_PAPERS['doc-110-1-med2'] = {
    "o": [
     "大多數的low-grade osteosarcoma因第12對染色體之12q13-q15 amplification，致使MYC蛋白過度表現",
     "原發性骨肉瘤（primary osteosarcoma）好發於10～20歲青少年 ，",
-    "李–佛美尼症候群（Li-Fraumeni syndrome）患者，因帶有germ-line TP53 gene mutations 故罹患骨肉瘤的發 生率較一般人為高",
+    "李–佛美尼症候群（Li-Fraumeni syndrome）患者，因帶有germ-line TP53 gene mutations 故罹患骨肉瘤的發生率較一般人為高",
     "骨肉瘤之病理診斷主要依據是在切片上確切觀察到惡性細胞能產生類骨組織（osteoid）"
    ],
    "a": 0,

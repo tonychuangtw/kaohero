@@ -36,7 +36,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "q": "有關卡介苗（Bacille Calmette-Guérin vaccine, BCG 疫苗）的接種，下列敘述何者最不適當？",
    "o": [
     "卡介苗是以牛的分支桿菌（Mycobacterium bovis）製成之活性疫苗",
-    "目前我國政策建議出生滿 5～8 個月接受預防接種，但長住高發生率地區或即將前往結核病高盛行國家，可 考慮提早接種",
+    "目前我國政策建議出生滿 5～8 個月接受預防接種，但長住高發生率地區或即將前往結核病高盛行國家，可考慮提早接種",
     "接種卡介苗主要是避免結核性腦膜炎或瀰漫性感染（disseminated and meningeal tuberculosis）等併發 症",
     "卡介苗接種後，約 4～6 個月皮膚結核菌素測試（tuberculin skin test），才會轉為陽性"
    ],
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "足月新生兒因分娩延長，婦產科醫師以真空吸引協助娩出。出生後兩小時頭圍增加 1 公分，膚色蒼白，心跳每 分鐘 190 次，血壓 42/20 mmHg。附圖為頭部剖面圖，最可能造成大量出血的位置為圖中何處？",
+   "q": "足月新生兒因分娩延長，婦產科醫師以真空吸引協助娩出。出生後兩小時頭圍增加 1 公分，膚色蒼白，心跳每分鐘 190 次，血壓 42/20 mmHg。附圖為頭部剖面圖，最可能造成大量出血的位置為圖中何處？",
    "o": [
     "圖中位置①",
     "圖中位置②",
@@ -76,7 +76,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "依現行衛生福利部疾病管制署建議，媽媽為 B 型肝炎表面抗原（HBsAg）陽性之 B 型肝炎帶原者之新生兒，最 遲需於出生後幾小時內注射 B 型肝炎免疫球蛋白（hepatitis B immunoglobulin, HBIG）？",
+   "q": "依現行衛生福利部疾病管制署建議，媽媽為 B 型肝炎表面抗原（HBsAg）陽性之 B 型肝炎帶原者之新生兒，最遲需於出生後幾小時內注射 B 型肝炎免疫球蛋白（hepatitis B immunoglobulin, HBIG）？",
    "o": [
     "24 小時",
     "36 小時",
@@ -104,7 +104,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "在兒童先天性心臟病的自然病史（natural history），下列何種先天性心臟病最不會出現肺動脈高壓 （pulmonary hypertension）的併發症？",
+   "q": "在兒童先天性心臟病的自然病史（natural history），下列何種先天性心臟病最不會出現肺動脈高壓（pulmonary hypertension）的併發症？",
    "o": [
     "心房中隔缺損（atrial septal defect）",
     "開放性動脈導管（patent ductus arteriosus）",
@@ -160,7 +160,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 11,
    "pt": 1,
    "type": "single",
-   "q": "15 歲男孩，身體診察發現右上肢血壓為 190/95 mmHg、背後兩肩胛骨間有收縮期雜音、右側橈（radial）動 脈脈搏清楚，但兩側股動脈之脈搏摸不清楚。下列何種疾病應優先列入鑑別診斷？",
+   "q": "15 歲男孩，身體診察發現右上肢血壓為 190/95 mmHg、背後兩肩胛骨間有收縮期雜音、右側橈（radial）動脈脈搏清楚，但兩側股動脈之脈搏摸不清楚。下列何種疾病應優先列入鑑別診斷？",
    "o": [
     "主動脈弓縮窄（coarctation of aorta）",
     "主動脈瓣狹窄（aortic stenosis）",
@@ -216,7 +216,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "3 歲幼兒（懷孕週數 31 週，出生體重 1450 公克），主訴身高及體重皆小於第 3 百分位，過往病史有反覆肌 肉無力、痙攣及多尿。其血液檢查呈現低血鉀、低血氯、高腎素和高醛固酮濃度、高 pH 值與高碳酸根離子； 尿液檢查為高尿鈣症。下列診斷何者最為可能？",
+   "q": "3 歲幼兒（懷孕週數 31 週，出生體重 1450 公克），主訴身高及體重皆小於第 3 百分位，過往病史有反覆肌肉無力、痙攣及多尿。其血液檢查呈現低血鉀、低血氯、高腎素和高醛固酮濃度、高 pH 值與高碳酸根離子；尿液檢查為高尿鈣症。下列診斷何者最為可能？",
    "o": [
     "腎小管酸血症（renal tubular acidosis）",
     "慢性腹瀉（chronic diarrhea）",
@@ -258,7 +258,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "有關 A 群鏈球菌感染（group A streptococcus infection）的猩紅熱與川崎氏症（Kawasaki disease），下 列敘述何者最不適當？",
+   "q": "有關 A 群鏈球菌感染（group A streptococcus infection）的猩紅熱與川崎氏症（Kawasaki disease），下列敘述何者最不適當？",
    "o": [
     "都會發燒、起疹子、草莓舌",
     "都有可能於指尖脫皮（desquamation）",
@@ -302,10 +302,10 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "type": "single",
    "q": "關於兒童腫瘤可能造成的臨床徵象與實驗室檢查結果，下列敘述何者最不適當？",
    "o": [
-    "類卡波西血管內皮細胞瘤（Kaposiform hemangioendothelioma）：瘀血、紫斑、血小板下降、微小血管內 溶血性貧血",
-    "松果體母細胞腫瘤（pineoblastoma）：尿崩（diabetes insipidus）、乳溢（galactorrhea）、甲狀腺機 能亢進（hyperthyroidism）",
-    "威爾姆氏腫瘤（Wilms tumor）：血尿（hematuria）、腹腔腫塊（abdominal mass）、部分凝血活酶時間延 長（elevated partial thromboplastin time）",
-    "嗜鉻細胞瘤（pheochromocytoma）：陣發性高血壓（paroxysmal hypertension）、蒼白（pallor）、冒冷 汗（sweating）、高尿液游離後腎上腺髓素濃度（high urine metanephrine level）"
+    "類卡波西血管內皮細胞瘤（Kaposiform hemangioendothelioma）：瘀血、紫斑、血小板下降、微小血管內溶血性貧血",
+    "松果體母細胞腫瘤（pineoblastoma）：尿崩（diabetes insipidus）、乳溢（galactorrhea）、甲狀腺機能亢進（hyperthyroidism）",
+    "威爾姆氏腫瘤（Wilms tumor）：血尿（hematuria）、腹腔腫塊（abdominal mass）、部分凝血活酶時間延長（elevated partial thromboplastin time）",
+    "嗜鉻細胞瘤（pheochromocytoma）：陣發性高血壓（paroxysmal hypertension）、蒼白（pallor）、冒冷汗（sweating）、高尿液游離後腎上腺髓素濃度（high urine metanephrine level）"
    ],
    "a": 1,
    "exp": "✅ (B) 松果體母細胞腫瘤：尿崩、乳溢、甲狀腺機能亢進（此配對最不適當）：松果體區腫瘤的典型表現是腦壓上升與「Parinaud 症候群」（上視麻痺、瞳孔對光反射消失、聚合退縮性眼球震顫）；尿崩與乳溢屬下視丘－腦下垂體區（如生殖細胞瘤、顱咽管瘤）的表現。\n❌ (A) 類卡波西血管內皮細胞瘤：瘀血、血小板下降、微血管性溶血：正確，即 Kasabach-Merritt 現象。\n❌ (C) 威爾姆氏腫瘤：血尿、腹腔腫塊、部分凝血活酶時間延長：正確，約 8% 合併後天性 von Willebrand 病。\n❌ (D) 嗜鉻細胞瘤：陣發性高血壓、蒼白、冒冷汗、尿中間甲基腎上腺素升高：正確。\n📚 出處：Nelson《Textbook of Pediatrics》第 22 版，兒童腫瘤章；WHO《Classification of Tumours of the Central Nervous System》第 5 版。"
@@ -314,7 +314,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "足月出生體重 3.1 公斤之新生兒，剛出生時哭聲宏亮，Apgar score 於第一分鐘及第五分鐘為 8 分及 9 分。 出生一小時後出現呼吸喘及發紺。聽診時發現其右邊呼吸音減弱，無腹部凹陷。下列何者為最可能的診斷？",
+   "q": "足月出生體重 3.1 公斤之新生兒，剛出生時哭聲宏亮，Apgar score 於第一分鐘及第五分鐘為 8 分及 9 分。出生一小時後出現呼吸喘及發紺。聽診時發現其右邊呼吸音減弱，無腹部凹陷。下列何者為最可能的診斷？",
    "o": [
     "右側自發性氣胸",
     "發紺型先天性心臟病",
@@ -356,7 +356,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "13 歲男孩被診斷為嚴重糖尿病酮酸中毒（severe diabetic ketoacidosis）而住進加護病房，下列那一個實 驗室檢查結果最可能在此病人身上表現？",
+   "q": "13 歲男孩被診斷為嚴重糖尿病酮酸中毒（severe diabetic ketoacidosis）而住進加護病房，下列那一個實驗室檢查結果最可能在此病人身上表現？",
    "o": [
     "血鈉（sodium）及血液滲透壓（osmolality）皆低於正常值",
     "血清尿素氮（BUN）及肌酸酐（creatinine）皆低於正常值",
@@ -370,7 +370,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "8 歲男童高燒一星期求診，併有頭痛、腹痛和嘔吐的症狀。約在發燒 10 天前到山區掃墓。身體診察發現左側 鼠蹊部淋巴結腫大、腹股溝發現約 1.5cm×1.0cm 的焦痂（eschar）。抽血報告顯示 Hb 13.6 g/dL，WBC 13300/μL，platelet 275000/μL，GOT 212 U/L，GPT 359 U/L，CRP 7.535 mg/dL。最有可能的診斷為下列 何者？",
+   "q": "8 歲男童高燒一星期求診，併有頭痛、腹痛和嘔吐的症狀。約在發燒 10 天前到山區掃墓。身體診察發現左側鼠蹊部淋巴結腫大、腹股溝發現約 1.5cm×1.0cm 的焦痂（eschar）。抽血報告顯示 Hb 13.6 g/dL，WBC 13300/μL，platelet 275000/μL，GOT 212 U/L，GPT 359 U/L，CRP 7.535 mg/dL。最有可能的診斷為下列何者？",
    "o": [
     "登革熱（dengue fever）",
     "鉤端螺旋體病（leptospirosis）",
@@ -384,7 +384,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "12 歲男童，因發燒與咳嗽 4 天就診，診斷為非典型肺炎，並給與 azithromycin 10 mg/kg/day QD 3 天治 療。治療後一天隨即退燒，兩次抽血檢驗 Mycoplasma pneumoniae 的 IgG 與 IgM 抗體均為陰性。下列何者是 最可能的病原？",
+   "q": "12 歲男童，因發燒與咳嗽 4 天就診，診斷為非典型肺炎，並給與 azithromycin 10 mg/kg/day QD 3 天治療。治療後一天隨即退燒，兩次抽血檢驗 Mycoplasma pneumoniae 的 IgG 與 IgM 抗體均為陰性。下列何者是最可能的病原？",
    "o": [
     "Streptococcus pneumoniae",
     "Chlamydia trachomatis",
@@ -426,7 +426,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "10 個月嬰兒因點頭性痙攣就診，身體診察皮膚有六處鯊魚皮斑（shagreen patch）及五小片褪色白斑 （hypopigmented macules），額頭有血管纖維瘤（angiofibroma），心臟超音波發現一顆橫紋肌瘤 （rhabdomyoma），下列何者為最可能的診斷？",
+   "q": "10 個月嬰兒因點頭性痙攣就診，身體診察皮膚有六處鯊魚皮斑（shagreen patch）及五小片褪色白斑（hypopigmented macules），額頭有血管纖維瘤（angiofibroma），心臟超音波發現一顆橫紋肌瘤（rhabdomyoma），下列何者為最可能的診斷？",
    "o": [
     "Sturge-Weber 症候群",
     "神經纖維瘤（neurofibromatosis）",
@@ -454,7 +454,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "8 歲女童，高燒 3 天合併喉嚨痛、無法進食、倦怠。身體診察發現雙眼皮浮腫、化膿性扁桃腺炎、脾臟腫 大。下列敘述何者最適當？",
+   "q": "8 歲女童，高燒 3 天合併喉嚨痛、無法進食、倦怠。身體診察發現雙眼皮浮腫、化膿性扁桃腺炎、脾臟腫大。下列敘述何者最適當？",
    "o": [
     "身體診察可能會發現雙側頸部淋巴結腫大及肝腫大",
     "會表現出嗜中性白血球（neutrophil）增多的現象，診斷標準檢驗為血液培養",
@@ -482,7 +482,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "26 歲的女性患者罹患中重度乾癬（病灶占全身體表面積 30%）且合併有乾癬性關節炎，對於此患者的治療計 畫，下列何者錯誤？",
+   "q": "26 歲的女性患者罹患中重度乾癬（病灶占全身體表面積 30%）且合併有乾癬性關節炎，對於此患者的治療計畫，下列何者錯誤？",
    "o": [
     "建議施打 IL-17A 抑制劑，可同時治療皮膚和關節炎症狀",
     "照光治療建議使用在病灶體表面積小於 10%的患者，所以不是治療選擇",
@@ -528,7 +528,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "o": [
     "不注意個人衛生是可能的危險因子之一",
     "若是懷疑頭癬感染，可以考慮伍氏燈（Wood lamp）、KOH 檢查、黴菌培養或切片檢查，以幫助診斷",
-    "若是在伍氏燈（Wood lamp）下看到頭髮上有黃綠色螢光，則可確定是髮癬菌屬（Trichophyton species） 的感染",
+    "若是在伍氏燈（Wood lamp）下看到頭髮上有黃綠色螢光，則可確定是髮癬菌屬（Trichophyton species）的感染",
     "在確定診斷後，口服抗黴菌藥是治療首選"
    ],
    "a": 2,
@@ -609,7 +609,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "25 歲男性，青春期後開始在雙側腋下及胯下出現搔癢刺痛之紅色斑塊，並伴隨皮膚糜爛（erosive erythematous plaques），尤其在夏天時特別嚴重。經詢問後發現其父親及祖父亦有類似症狀。其最有可能 為下列何種疾病？",
+   "q": "25 歲男性，青春期後開始在雙側腋下及胯下出現搔癢刺痛之紅色斑塊，並伴隨皮膚糜爛（erosive erythematous plaques），尤其在夏天時特別嚴重。經詢問後發現其父親及祖父亦有類似症狀。其最有可能為下列何種疾病？",
    "o": [
     "Darier disease",
     "Galli-Galli disease",
@@ -625,9 +625,9 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "type": "single",
    "q": "關於急性缺血性腦中風之血栓溶解治療，下列敘述何者錯誤？",
    "o": [
-    "常規治療為經動脈內施打組織胞漿素原活化劑（tissue plasminogen activator, t-PA），以減少藥物劑量 並降低出血機率",
+    "常規治療為經動脈內施打組織胞漿素原活化劑（tissue plasminogen activator, t-PA），以減少藥物劑量並降低出血機率",
     "靜脈血栓溶解治療可增加預後較佳之病人比例，但顱內出血的比例也會顯著上升",
-    "由於組織胞漿素原活化劑（tissue plasminogen activator, t-PA）的半衰期較短，因此 t-PA 治療需在部 分藥物快速輸注（bolus）後，於 60 分鐘內將剩餘劑量進行連續性輸注",
+    "由於組織胞漿素原活化劑（tissue plasminogen activator, t-PA）的半衰期較短，因此 t-PA 治療需在部分藥物快速輸注（bolus）後，於 60 分鐘內將剩餘劑量進行連續性輸注",
     "所有腦中風病人在接受血栓溶解治療前，皆應該進行腦部影像學檢查（如電腦斷層或磁振造影）"
    ],
    "a": 0,
@@ -637,7 +637,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "82 歲女性病人突然發生右側枕葉頭痛合併左側視野缺損，無顯影劑之腦部電腦斷層（non-contrast CT）檢 查結果如下圖①，磁振造影之磁敏感加權成像（susceptibility weighted imaging, SWI）結果如下圖② ③。下列何者最有可能是此病人的診斷？",
+   "q": "82 歲女性病人突然發生右側枕葉頭痛合併左側視野缺損，無顯影劑之腦部電腦斷層（non-contrast CT）檢查結果如下圖①，磁振造影之磁敏感加權成像（susceptibility weighted imaging, SWI）結果如下圖② ③。下列何者最有可能是此病人的診斷？",
    "o": [
     "腫瘤併發腦轉移及腦出血",
     "腦部隱球菌（cryptococcus）感染合併腦出血",
@@ -652,7 +652,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "反覆發生右眼暫時性黑矇症（transient monocular blindness, amaurosis fugax），下列何者是最有可能 的病因？",
+   "q": "反覆發生右眼暫時性黑矇症（transient monocular blindness, amaurosis fugax），下列何者是最有可能的病因？",
    "o": [
     "右側內頸動脈狹窄（internal carotid artery stenosis）",
     "右側鎖骨下動脈狹窄（subclavian artery stenosis）",
@@ -666,7 +666,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "37 歲的男性因全身痙攣路倒被救護車送到急診，據路人描述從開始發作到進入急診大約 15 分鐘。標準急救 流程已經建立完成，下列有關癲癇之敘述，何者錯誤？",
+   "q": "37 歲的男性因全身痙攣路倒被救護車送到急診，據路人描述從開始發作到進入急診大約 15 分鐘。標準急救流程已經建立完成，下列有關癲癇之敘述，何者錯誤？",
    "o": [
     "痙攣須持續超過 30 分鐘，才可以診斷為重積癲癇（status epilepticus）",
     "立即給與 lorazepam 靜脈注射，若癲癇未停止，5 分鐘後可以再重複一次",
@@ -694,7 +694,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "21 歲女性，自 4 年前開始有白日嗜睡的困擾。她生活作息正常，但是 6 個月前和同學開玩笑的時候開始出現 眼瞼和頭部下垂，以及雙膝癱軟的情形，有時因此摔倒，發作時意識正常。晚上睡覺常出現全身不能動彈， 感覺有黑影壓在身上，令她非常害怕。下列何者是最可能的致病機轉？",
+   "q": "21 歲女性，自 4 年前開始有白日嗜睡的困擾。她生活作息正常，但是 6 個月前和同學開玩笑的時候開始出現眼瞼和頭部下垂，以及雙膝癱軟的情形，有時因此摔倒，發作時意識正常。晚上睡覺常出現全身不能動彈，感覺有黑影壓在身上，令她非常害怕。下列何者是最可能的致病機轉？",
    "o": [
     "腦部異常放電（癲癇樣波）",
     "下視丘泌素（hypocretin）缺乏",
@@ -722,7 +722,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "65 歲男性走路小碎步，容易跌倒。他的太太表示他最近事情常常記不起來，反應遲鈍，有時也會尿失禁。他 的腦部電腦斷層掃描結果如下，如果接受腦室腹腔分流術（ventriculoperitoneal shunt）治療，下列敘述 何者最恰當？",
+   "q": "65 歲男性走路小碎步，容易跌倒。他的太太表示他最近事情常常記不起來，反應遲鈍，有時也會尿失禁。他的腦部電腦斷層掃描結果如下，如果接受腦室腹腔分流術（ventriculoperitoneal shunt）治療，下列敘述何者最恰當？",
    "o": [
     "走路比記憶力容易進步",
     "術前腦壓測量通常不正常",
@@ -765,7 +765,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "31 歲男性，開車停在路口等紅燈時，不幸遭後車追撞，引起兩側上肢麻木疼痛，最可能傷及下列何種神經路 徑？",
+   "q": "31 歲男性，開車停在路口等紅燈時，不幸遭後車追撞，引起兩側上肢麻木疼痛，最可能傷及下列何種神經路徑？",
    "o": [
     "脊髓丘腦徑（spinothalamic tract）",
     "脊神經（spinal nerve）",
@@ -793,9 +793,9 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "關於原發性中樞神經淋巴瘤（primary central nervous system lymphoma, PCNSL）的敘述，下列何者錯 誤？",
+   "q": "關於原發性中樞神經淋巴瘤（primary central nervous system lymphoma, PCNSL）的敘述，下列何者錯誤？",
    "o": [
-    "與一般民眾相較，人類免疫不全病毒（human immunodeficiency virus, HIV）感染者有較高罹患 PCNSL 的 風險",
+    "與一般民眾相較，人類免疫不全病毒（human immunodeficiency virus, HIV）感染者有較高罹患 PCNSL 的風險",
     "與一般民眾相較，接收器官移植的病人有較高罹患 PCNSL 的風險",
     "人類疱疹病毒 6（human herpesvirus 6）在 PCNSL 的致病機制中扮演了重要角色",
     "對於疑似 PCNSL 的病人，在進行病理切片確定診斷前，不宜使用類固醇治療"
@@ -865,7 +865,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "type": "single",
    "q": "下列關於精神疾病治療的敘述，何者最適當？",
    "o": [
-    "與抗憂鬱劑治療重鬱症做比較，電痙攣治療（electroconvulsive therapy）的效果比較快出現，但是療效 則沒有差異",
+    "與抗憂鬱劑治療重鬱症做比較，電痙攣治療（electroconvulsive therapy）的效果比較快出現，但是療效則沒有差異",
     "對於抗憂鬱劑沒有療效的重鬱症患者，大約有一半的個案在接受電痙攣治療（electroconvulsive therapy）會出現治療效果",
     "重鬱症患者合併有身體症狀障礙症（somatic symptom disorder）對於電痙攣治療（electroconvulsive therapy）會有比較差的治療反應",
     "當躁期病人對於鋰鹽療效不佳時，可以加上電痙攣治療（electroconvulsive therapy）來促進治療反應"
@@ -877,7 +877,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "吳先生，32 歲男性，因為疲倦嗜睡被家人帶來醫院。吳先生表示今天特別想吃東西，並且在昏睡時會做鮮明 的惡夢。家人表示吳先生有上夜店的習慣，最後一次上夜店是兩三天前。吳先生的臨床表現最可能是下列何 種狀況？",
+   "q": "吳先生，32 歲男性，因為疲倦嗜睡被家人帶來醫院。吳先生表示今天特別想吃東西，並且在昏睡時會做鮮明的惡夢。家人表示吳先生有上夜店的習慣，最後一次上夜店是兩三天前。吳先生的臨床表現最可能是下列何種狀況？",
    "o": [
     "Heroin withdrawal",
     "Alcohol withdrawal",
@@ -908,9 +908,9 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "q": "關於抗精神病藥物（antipsychotics）之敘述，下列何者最不適當？",
    "o": [
     "不少抗精神病藥物會引發心臟方面副作用，包括心臟傳導異常",
-    "抗精神病藥物的其中一種嚴重副作用為抗精神病藥惡性症候群（neuroleptic malignant syndrome），有可 能致命",
+    "抗精神病藥物的其中一種嚴重副作用為抗精神病藥惡性症候群（neuroleptic malignant syndrome），有可能致命",
     "一旦產生抗精神病藥惡性症候群，使用 dantrolene 治療可能有效",
-    "施打長效針劑（long-acting depot）是克服病人不服藥的方式之一，目前臨床上最常使用的是效期一年之 長效針劑"
+    "施打長效針劑（long-acting depot）是克服病人不服藥的方式之一，目前臨床上最常使用的是效期一年之長效針劑"
    ],
    "a": 3,
    "exp": "✅ (D) 目前臨床上最常使用的是效期一年之長效針劑（此敘述最不適當）：現行常用的長效針劑效期為 2 週、4 週（1 個月），近年才有 3 個月與 6 個月的劑型；並無「效期一年」的產品，更談不上最常使用。\n❌ (A) 不少抗精神病藥物會引發心臟傳導異常：正確，尤其是 QT 間期延長（如 ziprasidone、haloperidol 靜脈給藥）。\n❌ (B) 抗精神病藥惡性症候群為嚴重且可能致命的副作用：正確，表現為高燒、肌肉僵硬、自主神經不穩與肌酸激酶飆高。\n❌ (C) 使用 dantrolene 治療可能有效：正確，另有 bromocriptine 與支持性治療（首要是立即停藥與降溫）。\n📚 出處：Katzung《Basic & Clinical Pharmacology》第 15 版，抗精神病藥物章；Kaplan & Sadock《Synopsis of Psychiatry》第 12 版。"
@@ -964,8 +964,8 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "q": "關於性別不安（gender dysphoria）的敘述，下列何者最適當？",
    "o": [
     "性別不安應該先排除雙性人（intersex）診斷",
-    "若欲診斷兒童有性別不安，個案須強烈渴望成為異性，或堅持他或她就是異性（或有別於被指定性別的其他 性別）",
-    "若為成年人之後才展現之性別與指定性別（birth-assigned gender）之間顯著不一致，期間雖未達 6 個 月，仍可被診斷性別不安",
+    "若欲診斷兒童有性別不安，個案須強烈渴望成為異性，或堅持他或她就是異性（或有別於被指定性別的其他性別）",
+    "若為成年人之後才展現之性別與指定性別（birth-assigned gender）之間顯著不一致，期間雖未達 6 個月，仍可被診斷性別不安",
     "美國精神醫學會建議，改變性別認同或性傾向的心理治療愈早施行愈有效"
    ],
    "a": 1,
@@ -989,7 +989,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "29 歲男子，大量使用某種物質後出現食慾降低、情緒激躁不安、血壓增高、心跳加速、多疑。下列何者為此 男子最可能使用的物質？",
+   "q": "29 歲男子，大量使用某種物質後出現食慾降低、情緒激躁不安、血壓增高、心跳加速、多疑。下列何者為此男子最可能使用的物質？",
    "o": [
     "安非他命（amphetamine）",
     "愷他命（ketamine）",
@@ -1008,7 +1008,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
     "是 DSM-5 新納入的診斷，特徵是嚴重，不適切的，且反覆的脾氣爆發至少 1 週 3 次以上",
     "侵擾性情緒失調症需與注意力不足／過動症（ADHD）鑑別診斷，應避免將此兩診斷並存",
     "18 歲以上初次就診的病患不適用此診斷",
-    "如果病患的疾病生理與特徵很類似雙極情緒障礙症（bipolar disorder），藥物治療的首選是非典型抗精神 病劑（atypical antipsychotic agents）或情緒穩定劑（mood stabilizers）"
+    "如果病患的疾病生理與特徵很類似雙極情緒障礙症（bipolar disorder），藥物治療的首選是非典型抗精神病劑（atypical antipsychotic agents）或情緒穩定劑（mood stabilizers）"
    ],
    "a": 1,
    "exp": "✅ (B) 需與注意力不足／過動症鑑別，應避免兩診斷並存（此敘述最不適當）：DSM-5-TR 明確允許侵擾性情緒失調症與注意力不足／過動症「同時診斷」（兩者共病率極高）；真正不可並存的是與對立反抗症、間歇暴怒障礙症及雙極症。\n❌ (A) 特徵是嚴重、不適切且反覆的脾氣爆發，每週 3 次以上：正確，且須持續 12 個月以上。\n❌ (C) 18 歲以上初次就診者不適用此診斷：正確，診斷須在 6 至 18 歲之間，且 10 歲前即出現症狀。\n❌ (D) 若表現類似雙極症，藥物首選為非典型抗精神病劑或情緒穩定劑：正確，是臨床上常見的處置方向。\n📚 出處：DSM-5-TR 侵擾性情緒失調症診斷準則。"
@@ -1022,7 +1022,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
     "很大一部分的病因（約 75％）可為基因遺傳所解釋",
     "ADHD 需與特定的學習障礙症（specific learning disorders）鑑別，兩診斷不能同時成立",
     "相較於過動的症狀，注意力不足的症狀通常會較早消失痊癒",
-    "1999 年在美國進行的 Multimodal Treatment Study of Children with ADHD（MTA）研究，發現 ADHD 個案 單純接受行為治療，比起單純接受藥物治療，ADHD 的核心症狀改善較為明顯"
+    "1999 年在美國進行的 Multimodal Treatment Study of Children with ADHD（MTA）研究，發現 ADHD 個案單純接受行為治療，比起單純接受藥物治療，ADHD 的核心症狀改善較為明顯"
    ],
    "a": 0,
    "exp": "✅ (A) 約 75% 的病因可由基因遺傳解釋：雙生子研究一致顯示注意力不足／過動症的遺傳率約 0.7～0.8，是精神科疾病中遺傳性最高者之一。\n❌ (B) 需與特定學習障礙症鑑別，兩診斷不能同時成立：兩者共病率高達三至五成，DSM-5-TR 允許並存。\n❌ (C) 注意力不足症狀通常比過動更早消失：恰好相反，過動衝動隨年齡明顯減輕，注意力不足最為持久。\n❌ (D) MTA 研究發現單純行為治療優於單純藥物治療：MTA 的核心結論正好相反——就核心症狀而言，藥物治療（及藥物合併行為治療）優於單純行為治療。\n📚 出處：MTA Cooperative Group, Arch Gen Psychiatry 1999；DSM-5-TR；AAP《ADHD Clinical Practice Guideline》（2019）。"
@@ -1031,12 +1031,12 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "23 歲的小芬，數年以來情緒持續地極不穩定，長期感到空虛，常常覺得自己一無是處，總是擔心家人和男友 會拋棄她，只要覺得別人好像要疏遠自己，就反覆以自殺威脅他們。某次在和男友嚴重爭吵後，行為舉止突 然變得幼稚如小孩，還說耳朵聽到已過世的外祖父在和自己說話，因而被送至醫院急診。關於小芬的人格， 下列敘述何者最適當？",
+   "q": "23 歲的小芬，數年以來情緒持續地極不穩定，長期感到空虛，常常覺得自己一無是處，總是擔心家人和男友會拋棄她，只要覺得別人好像要疏遠自己，就反覆以自殺威脅他們。某次在和男友嚴重爭吵後，行為舉止突然變得幼稚如小孩，還說耳朵聽到已過世的外祖父在和自己說話，因而被送至醫院急診。關於小芬的人格，下列敘述何者最適當？",
    "o": [
     "為依賴型人格障礙症（dependent personality disorder）",
     "對此人格障礙症患者，心理治療和藥物治療各有效果，而兩者合併並無更佳的效果",
     "辯證行為治療（dialectical behavior therapy）對於此人格障礙症患者具有療效，尤其割腕行為",
-    "要改善此人格障礙症的自我觀感和社會關係困難的核心症狀，最有效的治療藥物是苯二氮平 （benzodiazepine）"
+    "要改善此人格障礙症的自我觀感和社會關係困難的核心症狀，最有效的治療藥物是苯二氮平（benzodiazepine）"
    ],
    "a": 2,
    "exp": "✅ (C) 辯證行為治療對此人格障礙症患者具療效，尤其割腕行為：小芬的表現（情緒不穩、長期空虛、瘋狂避免被拋棄、反覆自殺威脅、壓力下短暫的類精神病症狀）符合邊緣型人格障礙症；辯證行為治療是實證最充分的治療，對減少自傷與自殺行為效果尤其明確。\n❌ (A) 為依賴型人格障礙症：依賴型的核心是順從與難以自行決定，缺乏本例的情緒不穩、衝動與自傷。\n❌ (B) 心理與藥物治療合併並無更佳效果：實務上以心理治療為主軸、藥物針對特定症狀輔助，合併使用是常見且有益的策略。\n❌ (D) 改善核心症狀最有效的藥物是苯二氮平類：苯二氮平類反而會造成去抑制、加重衝動與自傷，且有成癮風險，屬應避免的用藥。\n📚 出處：DSM-5-TR 邊緣型人格障礙症；NICE《Borderline Personality Disorder》（CG78）；Linehan 辯證行為治療實證研究。"
@@ -1117,7 +1117,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "40 歲的甲先生剛因為自己有心律不整，被診斷有法布瑞氏症（Fabry disease），而了解到法布瑞氏症是一 個 X 染色體遺傳的晚發性疾病，因此他急著帶自己 3 歲活蹦亂跳的女兒乙來進行法布瑞氏症帶因者篩檢，希 望可以儘早為她做後續保險的規劃。下列敘述何者最不適當？",
+   "q": "40 歲的甲先生剛因為自己有心律不整，被診斷有法布瑞氏症（Fabry disease），而了解到法布瑞氏症是一個 X 染色體遺傳的晚發性疾病，因此他急著帶自己 3 歲活蹦亂跳的女兒乙來進行法布瑞氏症帶因者篩檢，希望可以儘早為她做後續保險的規劃。下列敘述何者最不適當？",
    "o": [
     "此作法將影響乙未來婚姻與生育的規劃，應等乙成年後在知情且同意的狀況下進行",
     "甲的 X 染色體應該會遺傳給乙，所以不需要進行基因檢測",
@@ -1131,7 +1131,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med4'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "某教學醫院的王醫師是個熱心的老師，他十分注重身體檢查，每兩個月，他就會選一個嬰兒室的新生兒，示 範全身身體檢查，並讓 5 位醫學生用此嬰兒實際演練直到熟練。下列敘述何者最適當？",
+   "q": "某教學醫院的王醫師是個熱心的老師，他十分注重身體檢查，每兩個月，他就會選一個嬰兒室的新生兒，示範全身身體檢查，並讓 5 位醫學生用此嬰兒實際演練直到熟練。下列敘述何者最適當？",
    "o": [
     "身體檢查非侵入性，不必告知同意步驟",
     "這是很好而值得鼓勵的教學活動",

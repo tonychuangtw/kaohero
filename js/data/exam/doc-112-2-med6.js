@@ -106,7 +106,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
    "q": "有關產婦硬脊膜外止痛（labor epidural analgesia），下列敘述何者錯誤？",
    "o": [
     "硬脊膜外止痛（epidural analgesia）在第一產程階段，主要是作用於T10-L1 level",
-    "epidural analgesia是常用有效的方式，必須等到子宮頸口開3cm以上才能施打，以免造成第一產程延長或增加 剖腹產率",
+    "epidural analgesia是常用有效的方式，必須等到子宮頸口開3cm以上才能施打，以免造成第一產程延長或增加剖腹產率",
     "持續使用於第二產程可能會延長第二產程",
     "完成硬脊膜外導管（epidural catheter）置放後，可先給予test dose，以確認導管沒有移位至脊髓腔內"
    ],
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "光學共軛掃描儀（optical coherence tomography, OCT）臨床上主要用來檢查高度近視的許多視網膜併發症，下 列何者除外？",
+   "q": "光學共軛掃描儀（optical coherence tomography, OCT）臨床上主要用來檢查高度近視的許多視網膜併發症，下列何者除外？",
    "o": [
     "黃斑裂孔（macular hole）",
     "格子狀退化（lattice degeneration）",
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "一位三十餘歲男性主訴視力模糊及眩光，細隙燈檢查可見中間角膜基質之晶狀沉積物及角膜環（arcus）角膜 病變（如下圖）。此類病患最可能懷疑血中何物質濃度增高？",
+   "q": "一位三十餘歲男性主訴視力模糊及眩光，細隙燈檢查可見中間角膜基質之晶狀沉積物及角膜環（arcus）角膜病變（如下圖）。此類病患最可能懷疑血中何物質濃度增高？",
    "o": [
     "膽固醇",
     "鈣離子",
@@ -244,7 +244,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "長期口服或局部眼用類固醇藥物，可能在眼睛產生的副作用包括下列那些？①白內障（cataract） ②眼壓升 高（elevation of intraocular pressure） ③中心性漿液性脈絡膜視網膜病變（central serous chorioretinopathy） ④視神經炎（optic neuritis）",
+   "q": "長期口服或局部眼用類固醇藥物，可能在眼睛產生的副作用包括下列那些？①白內障（cataract） ②眼壓升高（elevation of intraocular pressure） ③中心性漿液性脈絡膜視網膜病變（central serous chorioretinopathy） ④視神經炎（optic neuritis）",
    "o": [
     "①②④",
     "②③④",
@@ -331,7 +331,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
    "q": "有關軟式及硬式喉內視鏡檢查，下列敘述何者錯誤？",
    "o": [
     "軟式喉內視鏡屬於間接（indirect）喉鏡檢查；硬式喉內視鏡則為直接（direct）喉鏡檢查",
-    "硬式喉內視鏡檢查大多需要在全身麻醉下於開刀房中進行；軟式喉內視鏡則可於局部麻醉或不需麻醉下在門 診進行",
+    "硬式喉內視鏡檢查大多需要在全身麻醉下於開刀房中進行；軟式喉內視鏡則可於局部麻醉或不需麻醉下在門診進行",
     "軟式喉內視鏡僅能局限於臨床診斷用途；硬式喉內視鏡則可進行治療性手術",
     "以目前的光學技術及醫療影像而言，兩者均可呈現高解析度影像畫質"
    ],
@@ -356,7 +356,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "甲狀腺手術後，若造成上喉神經外支（external branch of superior laryngeal nerve）傷害，對下列那一喉內肌影 響最大？",
+   "q": "甲狀腺手術後，若造成上喉神經外支（external branch of superior laryngeal nerve）傷害，對下列那一喉內肌影響最大？",
    "o": [
     "vocalis muscle",
     "cricothyroid muscle",
@@ -398,7 +398,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "28歲女性，G3P2，目前子宮腔內懷孕7週，來到門診作藥物終止懷孕的諮詢。關於第一孕期終止妊娠的藥物 使用，下列何種藥物組合在實務上不會建議病患使用？",
+   "q": "28歲女性，G3P2，目前子宮腔內懷孕7週，來到門診作藥物終止懷孕的諮詢。關於第一孕期終止妊娠的藥物使用，下列何種藥物組合在實務上不會建議病患使用？",
    "o": [
     "misoprostol alone",
     "mifepristone and misoprostol",
@@ -412,7 +412,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "對於生命徵象穩定、尚無異常陰道出血或下腹痛的子宮頸懷孕（cervical pregnancy）病患，在臨床上多數會建 議及優先採用下列何種處理方式？",
+   "q": "對於生命徵象穩定、尚無異常陰道出血或下腹痛的子宮頸懷孕（cervical pregnancy）病患，在臨床上多數會建議及優先採用下列何種處理方式？",
    "o": [
     "藥物methotrexate注射",
     "子宮切除手術（hysterectomy）",
@@ -426,7 +426,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "早期懷孕之蛻膜（decidua）組織中何種免疫細胞最多，以調控胎盤滋養細胞（cytotrophoblast）之侵襲 （invasion）和螺旋動脈重塑（spiral artery remodeling）？",
+   "q": "早期懷孕之蛻膜（decidua）組織中何種免疫細胞最多，以調控胎盤滋養細胞（cytotrophoblast）之侵襲（invasion）和螺旋動脈重塑（spiral artery remodeling）？",
    "o": [
     "巨噬細胞（macrophage）",
     "嗜中性顆粒白血球（neutrophil）",
@@ -496,7 +496,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "關於剖腹產時的傷口預防感染，若前胎剖腹的產婦身高161公分，孕前體重60公斤，產前體重70公斤，無內外 科合併症且表皮清潔乾淨，產婦對盤尼西林過敏，則下列處置何者最適當？",
+   "q": "關於剖腹產時的傷口預防感染，若前胎剖腹的產婦身高161公分，孕前體重60公斤，產前體重70公斤，無內外科合併症且表皮清潔乾淨，產婦對盤尼西林過敏，則下列處置何者最適當？",
    "o": [
     "1.5 mg cefazolin每8小時給與注射",
     "120 mg gentamycin單次給與注射",
@@ -524,7 +524,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "一位無過去病史，在懷孕時才初次被診斷妊娠糖尿病之孕婦，目前為飲食控制，其空腹血糖值為95 mg/dL， 飯後2小時之血糖值為115 mg/dL，該孕婦屬於White classification的那一分類？",
+   "q": "一位無過去病史，在懷孕時才初次被診斷妊娠糖尿病之孕婦，目前為飲食控制，其空腹血糖值為95 mg/dL，飯後2小時之血糖值為115 mg/dL，該孕婦屬於White classification的那一分類？",
    "o": [
     "A1",
     "A2",
@@ -599,7 +599,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
     "子宮肌瘤會癌化成平滑肌肉癌（leiomyosarcoma）",
     "子宮肌瘤是平滑肌細胞的單株（monoclonal）腫瘤，有些有染色體異常",
     "雌激素和黃體素可以促進肌瘤生長",
-    "由平滑肌細胞和纖維母細胞（fibroblasts）分泌的生長因子，蛋白質或多肽（polypeptides），主要通過增加 細胞外基質（extracellular matrix）來刺激肌瘤生長"
+    "由平滑肌細胞和纖維母細胞（fibroblasts）分泌的生長因子，蛋白質或多肽（polypeptides），主要通過增加細胞外基質（extracellular matrix）來刺激肌瘤生長"
    ],
    "a": 0,
    "exp": "✅ (A) 子宮肌瘤會癌化成平滑肌肉癌（最不適當）：平滑肌肉瘤絕大多數是「原發」的獨立腫瘤，由良性肌瘤惡性轉化的機率極低（約萬分之幾），不應把肌瘤視為癌前病變。\n❌ (B) 是平滑肌細胞的單株腫瘤，有些有染色體異常：正確，如 12q14 的 HMGA2 重排與 MED12 突變。\n❌ (C) 雌激素和黃體素可促進肌瘤生長：正確，這也是停經後多會萎縮的原因。\n❌ (D) 生長因子主要透過增加細胞外基質來刺激肌瘤生長：正確，肌瘤的體積大部分來自大量堆積的細胞外基質。\n📚 出處：世界衛生組織《Classification of Female Genital Tumours》第 5 版；Williams《Gynecology》第 4 版。"
@@ -608,7 +608,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "Mayer-Rokitansky-Küster-Hauser syndrome會有陰道子宮發育不全，有些患者還可能伴隨著下列何種器官系統 的異常？",
+   "q": "Mayer-Rokitansky-Küster-Hauser syndrome會有陰道子宮發育不全，有些患者還可能伴隨著下列何種器官系統的異常？",
    "o": [
     "視覺",
     "味覺",
@@ -720,7 +720,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "依據2008 International Federation of Gynecology and Obstetrics（FIGO）手術分期方式，下列何項不會影響子宮 內膜癌手術後之期別？",
+   "q": "依據2008 International Federation of Gynecology and Obstetrics（FIGO）手術分期方式，下列何項不會影響子宮內膜癌手術後之期別？",
    "o": [
     "no or less than half myometrium invasion",
     "positive peritoneal cytology",
@@ -762,10 +762,10 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "試管嬰兒療程中，下列何者不是預防卵巢過度刺激症候群（ovarian hyperstimulation syndrome, OHSS）的方 法？",
+   "q": "試管嬰兒療程中，下列何者不是預防卵巢過度刺激症候群（ovarian hyperstimulation syndrome, OHSS）的方法？",
    "o": [
     "減少促性腺激素（gonadotropin）注射劑量",
-    "若使用GnRH拮抗劑（GnRH antagonist）療程，破卵針（ovulation trigger）不用hCG，改用GnRH促效劑 （GnRH agonist）",
+    "若使用GnRH拮抗劑（GnRH antagonist）療程，破卵針（ovulation trigger）不用hCG，改用GnRH促效劑（GnRH agonist）",
     "植入二個胚胎",
     "從注射hCG當天開始，給與cabergoline每天0.5 mg，連續8天"
    ],
@@ -790,7 +790,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "多囊性卵巢症候群（polycystic ovary syndrome, PCOS）是造成排卵功能異常的常見內分泌疾病，根據2003年 的鹿特丹共識會議，下列何者不是多囊性卵巢症候群的診斷條件？",
+   "q": "多囊性卵巢症候群（polycystic ovary syndrome, PCOS）是造成排卵功能異常的常見內分泌疾病，根據2003年的鹿特丹共識會議，下列何者不是多囊性卵巢症候群的診斷條件？",
    "o": [
     "寡經或無月經",
     "血中雄性素過高或有雄性素過高的臨床表現",
@@ -818,7 +818,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "有關腦中風復健的布朗斯壯（Brunnstrom）分期，「開始有獨立動作，肌肉張力也開始下降」是屬於第幾個 分期（stage）？",
+   "q": "有關腦中風復健的布朗斯壯（Brunnstrom）分期，「開始有獨立動作，肌肉張力也開始下降」是屬於第幾個分期（stage）？",
    "o": [
     "II",
     "III",
@@ -879,7 +879,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
     "物理因子包括了動力、聲（震動）能、光（電磁）能、電能、熱（包括冷）能以及水療等",
     "物理因子只應用在復健（物理）醫學領域中，作為治療患者的工具",
     "利用增大熱能來治療患者稱為熱療（thermotherapy），而利用降低熱能來治療患者稱為冷療（cryotherapy）",
-    "熱能傳遞的方式可分為傳導（conduction）、對流（convection）、輻射（radiation）、蒸發（evaporation） 及轉換（conversion）"
+    "熱能傳遞的方式可分為傳導（conduction）、對流（convection）、輻射（radiation）、蒸發（evaporation）及轉換（conversion）"
    ],
    "a": 1,
    "exp": "✅ (B) 物理因子只應用在復健（物理）醫學領域中（最不適當）：熱療、冷療、電療與水療廣泛應用於運動醫學、疼痛科、護理與居家照護等多個領域，並非復健科專屬。\n❌ (A) 物理因子包括動力、聲能、光能、電能、熱能與水療：正確。\n❌ (C) 增大熱能稱熱療、降低熱能稱冷療：正確。\n❌ (D) 熱能傳遞方式分為傳導、對流、輻射、蒸發及轉換：正確，超音波與短波即屬「轉換」型深層熱療。\n📚 出處：Braddom《Physical Medicine and Rehabilitation》第 6 版，物理因子治療章。"
@@ -907,7 +907,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
     "屬於血清陰性關節病變（seronegative spondyloarthropathy）",
     "其特徵為類風濕因子呈現陰性反應，人類白血球組織抗原HLA-B27大多為陽性反應",
     "是一種以侵犯脊椎為主的慢性關節炎，男女比率相近，發作的年齡以35歲以上居多",
-    "僵直性脊椎炎的診斷以1984年修正版之紐約診斷標準（Modified New York Criteria）為主，HLA-B27之陽性 反應並不是必備的條件之一"
+    "僵直性脊椎炎的診斷以1984年修正版之紐約診斷標準（Modified New York Criteria）為主，HLA-B27之陽性反應並不是必備的條件之一"
    ],
    "a": 2,
    "exp": "✅ (C) 男女比率相近，發作年齡以 35 歲以上居多（錯誤）：僵直性脊椎炎明顯好發於「男性」（男女比約 2 至 3 比 1），且發病年齡以 20 至 30 歲的青壯年為主，45 歲以後才發病者相當少見。\n❌ (A) 屬於血清陰性脊椎關節病變：正確。\n❌ (B) 類風濕因子陰性、HLA-B27 大多陽性：正確（國人陽性率可達九成以上）。\n❌ (D) 診斷以修訂版紐約準則為主，HLA-B27 陽性非必備條件：正確，該準則的核心是薦腸關節炎的影像證據加上臨床條件。\n📚 出處：修訂版紐約診斷準則（1984）；Harrison《Principles of Internal Medicine》第 21 版。"
@@ -919,7 +919,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
    "q": "有關胸腔復健，下列敘述何者最適當？",
    "o": [
     "胸腔復健最主要是由物理治療師來主導，其他專業人員有需要的時候再配合",
-    "病人有可能因為呼吸窘迫而無法進行一般的日常生活活動，可接受上肢肌力的強化、日常生活簡化及訓練、 甚至特殊裝置的職能治療",
+    "病人有可能因為呼吸窘迫而無法進行一般的日常生活活動，可接受上肢肌力的強化、日常生活簡化及訓練、甚至特殊裝置的職能治療",
     "肺部疾病病人因為長期呼吸困難造成心理的退縮、憂鬱而給予心理治療，不算在胸腔復健的治療項目",
     "當一位慢性阻塞性肺病的病人，接受呼吸運動與姿勢引流等治療項目，算是完整的胸腔復健治療"
    ],
@@ -1029,7 +1029,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "25歲病人，車禍頭部受創一天後，左眼紅腫凸出，左邊頭側上聽診可聽見脈動雜音，合併視力快速喪失。下 列關於這個病況的敘述及診斷，何者最不恰當？",
+   "q": "25歲病人，車禍頭部受創一天後，左眼紅腫凸出，左邊頭側上聽診可聽見脈動雜音，合併視力快速喪失。下列關於這個病況的敘述及診斷，何者最不恰當？",
    "o": [
     "直接型頸動脈–海綿竇瘻管（direct carotid-cavernous fistula），以放射治療即可痊癒",
     "可考慮以血管攝影檢查或電腦斷層血管影像（CTA）確認診斷",
@@ -1044,7 +1044,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "63歲女性病人，主訴右足底疼痛，於起床著地時特別明顯。超音波檢查如圖，上圖為右側足底筋膜連結至跟 骨處，下圖為左側足底筋膜連結至跟骨處，最可能診斷為何？",
+   "q": "63歲女性病人，主訴右足底疼痛，於起床著地時特別明顯。超音波檢查如圖，上圖為右側足底筋膜連結至跟骨處，下圖為左側足底筋膜連結至跟骨處，最可能診斷為何？",
    "o": [
     "跟骨骨髓炎（calcaneal osteomyelitis）",
     "腱鞘囊腫（ganglion）",
@@ -1087,7 +1087,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "一位47歲男性，最近因工作較多，導致右肩疼痛加劇而來求診。病人自述平常肩膀活動還好，無明顯外傷， 肩部外展時疼痛加劇，晚上休息時也會痛。身體檢查發現：右肩外觀沒有紅腫變形，手向前伸直後向上抬舉 會有疼痛，但被動式外展時並不會疼痛，背斜方肌亦沒有壓痛點，最有可能的診斷為：",
+   "q": "一位47歲男性，最近因工作較多，導致右肩疼痛加劇而來求診。病人自述平常肩膀活動還好，無明顯外傷，肩部外展時疼痛加劇，晚上休息時也會痛。身體檢查發現：右肩外觀沒有紅腫變形，手向前伸直後向上抬舉會有疼痛，但被動式外展時並不會疼痛，背斜方肌亦沒有壓痛點，最有可能的診斷為：",
    "o": [
     "纖維肌痛（fibromyalgia）",
     "肩軸轉肌損傷（rotator cuff injury）",
@@ -1115,7 +1115,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "小明為7歲男童，因罹患骨癌接受Ａ化療藥物之臨床試驗，依我國現行醫療法規定，該治療過程之病歷應保存 至何時？",
+   "q": "小明為7歲男童，因罹患骨癌接受Ａ化療藥物之臨床試驗，依我國現行醫療法規定，該治療過程之病歷應保存至何時？",
    "o": [
     "治療後7年",
     "小明成年",
@@ -1129,7 +1129,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med6'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "28歲女性懷孕18週，接受第二孕期母血唐氏症篩檢，結果顯示胎兒得唐氏症的機率是1/30，孕婦要求進行人 工流產，下列處置何者最適宜？",
+   "q": "28歲女性懷孕18週，接受第二孕期母血唐氏症篩檢，結果顯示胎兒得唐氏症的機率是1/30，孕婦要求進行人工流產，下列處置何者最適宜？",
    "o": [
     "符合優生保健法規定，依照病人要求，安排人工流產",
     "說明母血唐氏症篩檢為風險評估，建議羊膜穿刺確認胎兒是否為唐氏症",

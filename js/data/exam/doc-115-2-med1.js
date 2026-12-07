@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "下列何者位於腦幹網狀結構（reticular formation）內，且其傳出神經纖維（efferent fibers）走在第九、 十對腦神經內？",
+   "q": "下列何者位於腦幹網狀結構（reticular formation）內，且其傳出神經纖維（efferent fibers）走在第九、十對腦神經內？",
    "o": [
     "舌下神經核（hypoglossal nucleus）",
     "背側迷走神經核（dorsal nucleus of vagus）",
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "舌咽神經（glossopharyngeal nerve）與迷走神經（vagus nerve）接收頸動脈與主動脈弓的血壓訊息後，皆 會傳遞至腦幹內的那一神經核？",
+   "q": "舌咽神經（glossopharyngeal nerve）與迷走神經（vagus nerve）接收頸動脈與主動脈弓的血壓訊息後，皆會傳遞至腦幹內的那一神經核？",
    "o": [
     "疑核（nucleus ambiguus）",
     "孤立核（solitary nucleus）",
@@ -147,10 +147,10 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "type": "single",
    "q": "關於傳遞痛覺（nociception）的神經纖維，下列敘述何者最恰當？",
    "o": [
-    "主要經脊髓背根內側（medial division of posterior root），進入脊髓，且通常為較細的神經纖維 （small diameter fiber）",
-    "主要經脊髓背根外側（lateral division of posterior root），進入脊髓，且通常為較細的神經纖維 （small diameter fiber）",
-    "主要經脊髓背根內側（medial division of posterior root），進入脊髓，且通常為較粗的神經纖維 （large diameter fiber）",
-    "主要經脊髓背根外側（lateral division of posterior root），進入脊髓，且通常為較粗的神經纖維 （large diameter fiber）"
+    "主要經脊髓背根內側（medial division of posterior root），進入脊髓，且通常為較細的神經纖維（small diameter fiber）",
+    "主要經脊髓背根外側（lateral division of posterior root），進入脊髓，且通常為較細的神經纖維（small diameter fiber）",
+    "主要經脊髓背根內側（medial division of posterior root），進入脊髓，且通常為較粗的神經纖維（large diameter fiber）",
+    "主要經脊髓背根外側（lateral division of posterior root），進入脊髓，且通常為較粗的神經纖維（large diameter fiber）"
    ],
    "a": 1,
    "exp": "✅ (B) 主要經脊髓背根外側，且通常為較細的神經纖維：痛覺與溫度覺由 Aδ 與 C 這類細徑纖維傳遞，它們進入脊髓時集中在背根的外側部（lateral division），隨後在背外側束（Lissauer 氏束）上下一至兩節，再與後角的次級神經元換元並交叉形成脊髓丘腦側束。\n❌ (A) 主要經脊髓背根內側，且通常為較細的神經纖維：纖維粗細判斷正確，但進入的位置錯誤——背根內側部（medial division）走的是粗徑纖維。\n❌ (C) 主要經脊髓背根內側，且通常為較粗的神經纖維：這描述的是本體感覺與辨別性觸覺（Aα、Aβ 粗纖維）的路徑，它們經背根內側進入後直接上行至背柱，與痛覺無關。\n❌ (D) 主要經脊髓背根外側，且通常為較粗的神經纖維：進入位置正確但纖維粗細錯誤，粗纖維走的是內側部。\n📚 出處：Snell《Clinical Neuroanatomy》第 8 版，第 4 章 The Spinal Cord（背根纖維的分區與 Lissauer 束）；Guyton & Hall《Textbook of Medical Physiology》第 14 版第 49 章 Somatic Sensations II（痛覺纖維分類）。整理：細（Aδ/C）走外側 → 脊髓丘腦側束；粗（Aβ）走內側 → 背柱–內側蹄系。"
@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "type": "single",
    "q": "關於骨盆的壁及底部的肌肉，下列敘述何者錯誤？",
    "o": [
-    "閉孔內肌（obturator internus）參與形成外側壁，通過坐骨小孔（lesser sciatic foramen），再延伸往 臀區",
+    "閉孔內肌（obturator internus）參與形成外側壁，通過坐骨小孔（lesser sciatic foramen），再延伸往臀區",
     "梨狀肌（piriformis）參與形成後壁，通過坐骨大孔（greater sciatic foramen），再延伸往臀區",
     "提肛肌（levator ani）參與組成骨盆膈（pelvic diaphragm），骨盆膈形成骨盆底",
     "尾骨肌（coccygeus）參與組成外側壁，通過坐骨小孔，再延伸往臀區"
@@ -360,7 +360,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
     "巴多林氏腺（Bartholin's gland）的導管開口於大陰唇（labium majus）和小陰唇（labium minus）之間",
     "陰道位於膀胱（urinary bladder）及尿道（urethra）的後方",
     "陰道後穹窿（posterior vaginal fornix）的位置靠近直腸子宮陷凹（rectouterine pouch）",
-    "陰道的血液供應來自子宮動脈（uterine arteries）、陰道動脈（vaginal arteries）及陰部內動脈 （internal pudendal arteries）"
+    "陰道的血液供應來自子宮動脈（uterine arteries）、陰道動脈（vaginal arteries）及陰部內動脈（internal pudendal arteries）"
    ],
    "a": 0,
    "exp": "✅ (A) 巴多林氏腺的導管開口於大陰唇和小陰唇之間（此敘述錯誤）：前庭大腺（巴多林氏腺）位於陰道口兩側，其導管開口於「陰道前庭」，也就是小陰唇內側、陰道口的後外側（約 4 點鐘與 8 點鐘方向），而不是開口於大小陰唇之間。\n❌ (B) 陰道位於膀胱及尿道的後方：正確。由前而後的排列是尿道、陰道、直腸，因此陰道在膀胱與尿道之後、直腸之前。\n❌ (C) 陰道後穹窿的位置靠近直腸子宮陷凹：正確。後穹窿與道格拉斯氏陷凹（直腸子宮陷凹）僅隔一層薄壁，臨床上可經此穿刺抽取腹腔積液（culdocentesis）。\n❌ (D) 陰道的血液供應來自子宮動脈、陰道動脈及陰部內動脈：正確，三者形成豐富的吻合供應陰道全長。\n📚 出處：Moore《Clinically Oriented Anatomy》第 8 版，Pelvis and Perineum 章 Vagina 與 Greater vestibular glands；Standring《Gray's Anatomy》第 42 版女性生殖系統章。臨床提醒：巴多林氏腺囊腫或膿瘍即發生在陰道口後外側，位置正對應其導管開口處。"
@@ -374,7 +374,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
     "陰部神經（pudendal nerve）是會陰神經（perineal nerve）的分支",
     "陰囊後神經（posterior scrotal nerve）是會陰神經（perineal nerve）的分支",
     "下直腸神經（inferior rectal nerve）支配會陰深橫肌（deep transverse perineal muscle）",
-    "陰部神經（pudendal nerve）先分支出陰囊後神經（posterior scrotal nerve）後再分支出下直腸神經 （inferior rectal nerve）"
+    "陰部神經（pudendal nerve）先分支出陰囊後神經（posterior scrotal nerve）後再分支出下直腸神經（inferior rectal nerve）"
    ],
    "a": 1,
    "exp": "✅ (B) 陰囊後神經是會陰神經的分支：陰部神經在會陰部分為三支——下直腸神經、會陰神經、陰莖（陰蒂）背神經；會陰神經再分為淺支與深支，淺支即男性的陰囊後神經（女性為陰唇後神經），支配該區皮膚感覺。\n❌ (A) 陰部神經是會陰神經的分支：上下關係顛倒。陰部神經是主幹（源自 S2–S4），會陰神經才是它的分支。\n❌ (C) 下直腸神經支配會陰深橫肌：下直腸神經支配的是肛門外括約肌與肛門周圍皮膚；會陰深橫肌由會陰神經的深支支配。\n❌ (D) 陰部神經先分支出陰囊後神經後再分支出下直腸神經：順序錯誤。陰部神經進入會陰部後最先分出的是下直腸神經，之後才是會陰神經（含陰囊後神經）與陰莖背神經。\n📚 出處：Moore《Clinically Oriented Anatomy》第 8 版，Pelvis and Perineum 章 Pudendal nerve；Standring《Gray's Anatomy》第 42 版。臨床應用：陰部神經阻斷術以坐骨棘為標誌，用於產科會陰切開與修補時的麻醉。"
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "在解剖姿勢（anatomical position）下，股骨（femur）的外側髁（lateral condyle）在位置上對應於肱骨 （humerus）何處？",
+   "q": "在解剖姿勢（anatomical position）下，股骨（femur）的外側髁（lateral condyle）在位置上對應於肱骨（humerus）何處？",
    "o": [
     "小頭（capitulum）",
     "滑車（trochlea）",
@@ -663,12 +663,12 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "在正常生理狀況下，若將細胞外鈉或鉀離子濃度分別提高 2 mM，在其他條件不變下，關於此兩種處理對細胞 膜靜止電位產生的影響，下列何者最可能發生？",
+   "q": "在正常生理狀況下，若將細胞外鈉或鉀離子濃度分別提高 2 mM，在其他條件不變下，關於此兩種處理對細胞膜靜止電位產生的影響，下列何者最可能發生？",
    "o": [
-    "提高鈉離子濃度較提高鉀離子濃度會造成更大的膜電位變化，而提高鉀離子濃度本身會造成細胞膜過極化 （hyperpolarization）",
-    "提高鈉離子濃度較提高鉀離子濃度會造成更大的膜電位變化，而提高鉀離子濃度本身會造成細胞膜去極化 （depolarization）",
-    "提高鈉離子濃度較提高鉀離子濃度會造成更小的膜電位變化，而提高鉀離子濃度本身會造成細胞膜過極化 （hyperpolarization）",
-    "提高鈉離子濃度較提高鉀離子濃度會造成更小的膜電位變化，而提高鉀離子濃度本身會造成細胞膜去極化 （depolarization）"
+    "提高鈉離子濃度較提高鉀離子濃度會造成更大的膜電位變化，而提高鉀離子濃度本身會造成細胞膜過極化（hyperpolarization）",
+    "提高鈉離子濃度較提高鉀離子濃度會造成更大的膜電位變化，而提高鉀離子濃度本身會造成細胞膜去極化（depolarization）",
+    "提高鈉離子濃度較提高鉀離子濃度會造成更小的膜電位變化，而提高鉀離子濃度本身會造成細胞膜過極化（hyperpolarization）",
+    "提高鈉離子濃度較提高鉀離子濃度會造成更小的膜電位變化，而提高鉀離子濃度本身會造成細胞膜去極化（depolarization）"
    ],
    "a": 3,
    "exp": "✅ (D) 提高鈉離子濃度造成較小的膜電位變化，而提高鉀離子濃度本身造成去極化：靜止膜對鉀的通透性遠大於鈉，依 Goldman 方程式，膜電位主要跟著鉀的平衡電位走，所以細胞外鈉升高 2 mM 幾乎不動；細胞外鉀由約 4 mM 升到 6 mM 則使 E_K 明顯上移（負值變小），造成去極化。\n❌ (A) 鈉變化較大、鉀造成過極化：兩個判斷都反了。\n❌ (B) 鈉變化較大、鉀造成去極化：後半正確，但「鈉影響較大」與靜止膜的通透性事實不符。\n❌ (C) 鈉變化較小、鉀造成過極化：前半正確，但細胞外鉀升高會讓鉀外流減少而去極化，不是過極化。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》第 14 版，膜電位與動作電位章；Boron & Boulpaep《Medical Physiology》第 3 版。臨床連結：高血鉀造成心肌去極化與心律不整，即此原理。"
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "在一般生理狀況下，下列何種離子通道於靜止膜電位（例如：約-65 mV）時，其離子通透最可能受到鎂離子 之阻斷？",
+   "q": "在一般生理狀況下，下列何種離子通道於靜止膜電位（例如：約-65 mV）時，其離子通透最可能受到鎂離子之阻斷？",
    "o": [
     "N-甲基-D-天門冬胺酸受體（NMDA receptor）",
     "γ氨基丁酸受體（GABA receptor）",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "在單一次的動作電位（action potential）期間，相對不反應期（relative refractory period）通常是 指：",
+   "q": "在單一次的動作電位（action potential）期間，相對不反應期（relative refractory period）通常是指：",
    "o": [
     "剛開始進行再極化（repolarization）時",
     "電位門控型鈉離子通道（voltage-gated Na⁺ channel）主要呈現不活化（inactivated）狀態",
@@ -834,8 +834,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "q": "微動脈（arterioles）可受神經系統與荷爾蒙系統調控，下列敘述何者最不合理？",
    "o": [
     "大多數微動脈可受交感神經節後纖維釋放正腎上腺素（norepinephrine）作用，使其血管平滑肌上的 alpha 腎上腺接受器 （adrenergic receptor）活化，導致微動脈血管收縮",
-    "大多數微動脈可受副交感神經節後纖維釋放乙醯膽鹼（acetylcholine）作用，使其血管平滑肌上的蕈毒型 接受器（muscarinic receptor）活化，導致微動脈血管舒張",
-    "微動脈血管平滑肌可受非膽鹼、非腎上腺素型（noncholinergic, nonadrenergic）神經元末梢釋放的一氧 化氮作用，使微動脈血管舒張",
+    "大多數微動脈可受副交感神經節後纖維釋放乙醯膽鹼（acetylcholine）作用，使其血管平滑肌上的蕈毒型接受器（muscarinic receptor）活化，導致微動脈血管舒張",
+    "微動脈血管平滑肌可受非膽鹼、非腎上腺素型（noncholinergic, nonadrenergic）神經元末梢釋放的一氧化氮作用，使微動脈血管舒張",
     "腎上腺素可作用於微動脈血管平滑肌上的 beta 腎上腺接受器（adrenergic receptor），使微動脈血管舒張"
    ],
    "a": 1,
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "正常人體生理情況下，下列何者對於增加靜脈回流（venous return）及心搏量（stroke volume）的貢獻度 最小？",
+   "q": "正常人體生理情況下，下列何者對於增加靜脈回流（venous return）及心搏量（stroke volume）的貢獻度最小？",
    "o": [
     "增加投射到靜脈的交感神經活性（sympathetic activity）",
     "增加血液體積（blood volume）",
@@ -904,7 +904,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "q": "在正常生理狀況下，有關脂肪的消化與吸收，下列敘述何者最適當？",
    "o": [
     "胰液（pancreatic juice）協助脂肪乳化（emulsification）",
-    "脂肪酵素（lipase）主要功能是協助產生短鏈脂肪酸（short-chain fatty acid），以利腸細胞 （enterocyte）吸收",
+    "脂肪酵素（lipase）主要功能是協助產生短鏈脂肪酸（short-chain fatty acid），以利腸細胞（enterocyte）吸收",
     "再酯化（reesterified）的作用點主要是在腸細胞（enterocyte）的內質網（endoplasmic reticulum）",
     "再酯化（reesterified）後的乳糜微粒（chylomicron）直接注入肝臟門脈系統（hepatic portal system）"
    ],
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "在短時間內喝下 2,000 mL 白開水後，血漿滲透壓濃度和血漿 antidiuretic hormone（ADH）濃度較大量喝水 前之基礎值（baseline）有何變化？",
+   "q": "在短時間內喝下 2,000 mL 白開水後，血漿滲透壓濃度和血漿 antidiuretic hormone（ADH）濃度較大量喝水前之基礎值（baseline）有何變化？",
    "o": [
     "兩者均減少",
     "兩者均增加",
@@ -1029,10 +1029,10 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "type": "single",
    "q": "有關濾泡促素（follicle-stimulating hormone, FSH）之作用，下列敘述何者最為適當？",
    "o": [
-    "可刺激萊氏細胞（Leydig cells）分泌睪固酮（testosterone），而此會抑制腦下腺釋放黃體生成素 （luteinizing hormone, LH）",
-    "可刺激賽特利氏細胞（Sertoli cells）分泌抑制素（inhibin），而此會抑制腦下腺釋放濾泡促素 （follicle-stimulating hormone, FSH）",
-    "可刺激鞘細胞（theca cells）分泌雌二醇（17β-estradiol），而此會抑制腦下腺釋放黃體生成素 （luteinizing hormone, LH）",
-    "可刺激顆粒細胞（granulosa cells）分泌睪固酮（testosterone），而此會抑制腦下腺釋放濾泡促素 （follicle-stimulating hormone, FSH）"
+    "可刺激萊氏細胞（Leydig cells）分泌睪固酮（testosterone），而此會抑制腦下腺釋放黃體生成素（luteinizing hormone, LH）",
+    "可刺激賽特利氏細胞（Sertoli cells）分泌抑制素（inhibin），而此會抑制腦下腺釋放濾泡促素（follicle-stimulating hormone, FSH）",
+    "可刺激鞘細胞（theca cells）分泌雌二醇（17β-estradiol），而此會抑制腦下腺釋放黃體生成素（luteinizing hormone, LH）",
+    "可刺激顆粒細胞（granulosa cells）分泌睪固酮（testosterone），而此會抑制腦下腺釋放濾泡促素（follicle-stimulating hormone, FSH）"
    ],
    "a": 1,
    "exp": "✅ (B) FSH 刺激賽特利氏細胞分泌抑制素，而抑制素回頭抑制腦下腺釋放 FSH：這是男性生殖軸最典型的選擇性負回饋——抑制素 B 專一抑制 FSH，睪固酮則主要抑制 LH 與 GnRH。\n❌ (A) FSH 刺激萊氏細胞分泌睪固酮：刺激萊氏細胞的是 LH 不是 FSH。\n❌ (C) FSH 刺激鞘細胞分泌雌二醇：鞘細胞受 LH 刺激產生雄性素，再由顆粒細胞在 FSH 作用下經芳香酶轉為雌二醇（兩細胞兩激素模式）。\n❌ (D) FSH 刺激顆粒細胞分泌睪固酮：顆粒細胞分泌的是雌二醇與抑制素，睪固酮由鞘細胞供應。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》第 14 版，男女生殖生理章；Williams《Textbook of Endocrinology》第 14 版。"
@@ -1069,7 +1069,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "根據波爾效應（Bohr effect），人類的血紅蛋白（hemoglobin）對氧的結合力會受到下列何項因素而發生改 變？",
+   "q": "根據波爾效應（Bohr effect），人類的血紅蛋白（hemoglobin）對氧的結合力會受到下列何項因素而發生改變？",
    "o": [
     "血液酸鹼度",
     "體溫",
@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "核小體（nucleosome）是由 DNA 和組蛋白（histone）構成的，下列何種組蛋白不屬於核小體中的組蛋白核心 （histone core）？",
+   "q": "核小體（nucleosome）是由 DNA 和組蛋白（histone）構成的，下列何種組蛋白不屬於核小體中的組蛋白核心（histone core）？",
    "o": [
     "H1",
     "H2A",
@@ -1139,7 +1139,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "n": 81,
    "pt": 1,
    "type": "single",
-   "q": "在細菌的 DNA 轉座（transposition）過程中，當轉座子（transposon）插入受體 DNA 時，目標位點 DNA 序列 會如何變化？",
+   "q": "在細菌的 DNA 轉座（transposition）過程中，當轉座子（transposon）插入受體 DNA 時，目標位點 DNA 序列會如何變化？",
    "o": [
     "無變化",
     "在轉座子插入的兩側，形成相同順序的短重複序列",
@@ -1209,7 +1209,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "n": 86,
    "pt": 1,
    "type": "single",
-   "q": "下列何種真核細胞轉譯起始因子（eIF）直接參與蛋白質合成起始階段（initiation stage）之 mRNA 5'端帽 結構（5' cap structure）的辨識與結合？",
+   "q": "下列何種真核細胞轉譯起始因子（eIF）直接參與蛋白質合成起始階段（initiation stage）之 mRNA 5'端帽結構（5' cap structure）的辨識與結合？",
    "o": [
     "eIF4A",
     "eIF4B",
@@ -1223,7 +1223,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "n": 87,
    "pt": 1,
    "type": "single",
-   "q": "當氟代去氧葡萄糖（[¹⁸F]2-fluoro-2-deoxyglucose）進入癌細胞後，經醣類代謝後，產生何種產物，以供正 子斷層造影（positron emission tomography）檢測之用？",
+   "q": "當氟代去氧葡萄糖（[¹⁸F]2-fluoro-2-deoxyglucose）進入癌細胞後，經醣類代謝後，產生何種產物，以供正子斷層造影（positron emission tomography）檢測之用？",
    "o": [
     "氟代羥基葡萄糖（[¹⁸F]2-fluoro-2-hydroxyglucose）",
     "6-磷酸氟代去氧葡萄糖（[¹⁸F]6-phospho-2-fluoro-2-deoxyglucose）",
@@ -1321,7 +1321,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "n": 94,
    "pt": 1,
    "type": "single",
-   "q": "細胞加入粒線體呼吸鏈抑制劑會造成呼吸鏈電子傳遞中斷。假設一新發現之藥物已知其功能為呼吸鏈抑制 劑，並會完全阻斷 complex Ⅲ的功能。當細胞加入此藥物一段時間後，下列那一組呼吸鏈代謝物，兩者主要 皆以還原態存在？",
+   "q": "細胞加入粒線體呼吸鏈抑制劑會造成呼吸鏈電子傳遞中斷。假設一新發現之藥物已知其功能為呼吸鏈抑制劑，並會完全阻斷 complex Ⅲ的功能。當細胞加入此藥物一段時間後，下列那一組呼吸鏈代謝物，兩者主要皆以還原態存在？",
    "o": [
     "coenzyme Q，NADH",
     "coenzyme Q，cytochrome c",
@@ -1349,12 +1349,12 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "n": 96,
    "pt": 1,
    "type": "single",
-   "q": "下列有關細胞持續存在腎上腺素時，對於β-腎上腺素受體（receptor）之去敏感化（desensitization）的 描述，何者錯誤？",
+   "q": "下列有關細胞持續存在腎上腺素時，對於β-腎上腺素受體（receptor）之去敏感化（desensitization）的描述，何者錯誤？",
    "o": [
-    "腎上腺素結合到受體促進 Gsα與 Gsβγ的分開，Gsβγ會招引β-adrenergic receptor kinase（βARK） 來將β-腎上腺素受體位於胺基（amino）端的絲胺酸（serine）磷酸化",
+    "腎上腺素結合到受體促進 Gsα與 Gsβγ的分開，Gsβγ會招引β-adrenergic receptor kinase（βARK）來將β-腎上腺素受體位於胺基（amino）端的絲胺酸（serine）磷酸化",
     "β-arrestin 會結合於β-腎上腺素受體上被磷酸化之絲胺酸（serine），引發細胞內吞（endocytosis）作 用",
-    "結合於β-腎上腺素受體的β-arrestin 在被內吞進入細胞內的囊泡（vesicles）後，會與β-腎上腺素受體 分開",
-    "β-腎上腺素受體在其絲胺酸（serine）於胞內囊泡（vesicles）中被去磷酸化（dephosphorylated）後， 可再度被運回細胞膜上，解除去敏感化"
+    "結合於β-腎上腺素受體的β-arrestin 在被內吞進入細胞內的囊泡（vesicles）後，會與β-腎上腺素受體分開",
+    "β-腎上腺素受體在其絲胺酸（serine）於胞內囊泡（vesicles）中被去磷酸化（dephosphorylated）後，可再度被運回細胞膜上，解除去敏感化"
    ],
    "a": 0,
    "exp": "✅ (A) βARK 將受體「胺基端」的絲胺酸磷酸化（此敘述錯誤）：βARK（即 GRK2）磷酸化的是 β 腎上腺素受體「羧基端」（C 端）胞內尾部的絲胺酸／酥胺酸殘基；胺基端位於細胞外，也不是激酶的作用面。\n❌ (B) β-arrestin 結合磷酸化絲胺酸並引發內吞：正確，arrestin 一方面阻斷 G 蛋白偶聯，一方面作為 clathrin 的接頭促成內吞。\n❌ (C) β-arrestin 在內吞囊泡中與受體分開：正確，酸化的囊泡環境使 arrestin 解離，受體才能進入下一步處理。\n❌ (D) 受體去磷酸化後可回送細胞膜、解除去敏感化：正確，這即受體再循環（resensitization）；若持續刺激則走向溶小體降解（down-regulation）。\n📚 出處：Alberts《Molecular Biology of the Cell》第 7 版，訊息傳遞章；Katzung《Basic & Clinical Pharmacology》第 15 版受體調節。"
@@ -1407,7 +1407,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med1'] = {
    "type": "single",
    "q": "在聚合酶連鎖反應（polymerase chain reaction, PCR）中，不需加入下列何種成分？",
    "o": [
-    "核苷三磷酸（NTP）包括腺苷三磷酸（ATP）、鳥苷三磷酸（GTP）、胞苷三磷酸（CTP）以及胸腺苷三磷酸 （TTP）",
+    "核苷三磷酸（NTP）包括腺苷三磷酸（ATP）、鳥苷三磷酸（GTP）、胞苷三磷酸（CTP）以及胸腺苷三磷酸（TTP）",
     "DNA 模板（DNA template）",
     "熱穩定性 DNA 聚合酶（thermostable DNA polymerase）",
     "兩個寡核苷酸引子（oligonucleotide primers）"

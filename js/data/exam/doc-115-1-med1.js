@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "顏面神經的感覺根（sensory root of facial nerve）主要將接收到的感覺訊息直接傳入下列腦幹內的那兩個 神經核？",
+   "q": "顏面神經的感覺根（sensory root of facial nerve）主要將接收到的感覺訊息直接傳入下列腦幹內的那兩個神經核？",
    "o": [
     "三叉神經脊髓核（spinal trigeminal nucleus）與孤立核（solitary nucleus）",
     "三叉神經脊髓核（spinal trigeminal nucleus）與顏面運動神經核（facial motor nucleus）",
@@ -231,7 +231,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "type": "single",
    "q": "在肋軟骨內面（inner side），肋間神經主要的解剖位置為何？",
    "o": [
-    "位於肋間內肌（internal intercostal muscle）與胸內筋膜（endothoracic fascia）或胸橫肌 （transversus thoracic muscle）之間",
+    "位於肋間內肌（internal intercostal muscle）與胸內筋膜（endothoracic fascia）或胸橫肌（transversus thoracic muscle）之間",
     "位於肋間外肌（external intercostal muscle）與肋間內肌（internal intercostal muscle）之間",
     "位於肋間內肌（internal intercostal muscle）與最內肋間肌（innermost intercostal muscle）之間",
     "位於最內肋間肌（innermost intercostal muscle）與胸內筋膜（endothoracic fascia）之間"
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "主胰管（main pancreatic duct）及膽管（bile duct）會藉由何種結構共同開口於十二指腸下降段 （descending part of duodenum）？",
+   "q": "主胰管（main pancreatic duct）及膽管（bile duct）會藉由何種結構共同開口於十二指腸下降段（descending part of duodenum）？",
    "o": [
     "肝管（hepatic duct）",
     "大十二指腸乳頭（major duodenal papilla）",
@@ -626,7 +626,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
     "黏膜肌層（muscularis mucosae）分布區域是由食道（esophagus）至盲腸（cecum）為止",
     "胃底腺（fundic gland）分布是由黏膜層向下延伸至肌外層（muscularis externa）",
     "小腸的絨毛（villi）主要是由黏膜下層（submucosa）突出至腸腔的構造",
-    "闌尾（appendix）的黏膜層有豐富的淋巴小結（lymphatic nodules），有時會延伸到黏膜下層 （submucosa）"
+    "闌尾（appendix）的黏膜層有豐富的淋巴小結（lymphatic nodules），有時會延伸到黏膜下層（submucosa）"
    ],
    "a": 3,
    "exp": "✅ (D) 闌尾的黏膜層有豐富的淋巴小結，有時會延伸到黏膜下層：闌尾以密集的淋巴組織為最大特徵，淋巴小結常穿透黏膜肌層而進入黏膜下層，使腸腺體變形、管腔狹窄。\n❌ (A) 黏膜肌層分布由食道至盲腸為止：黏膜肌層存在於整段消化道，自食道一路延續到肛管，並非止於盲腸。\n❌ (B) 胃底腺由黏膜層向下延伸至肌外層：胃底腺位於黏膜固有層內，其深度止於黏膜肌層，不會穿入肌外層。\n❌ (C) 小腸絨毛主要由黏膜下層突出：絨毛是「黏膜層」（上皮加固有層）的突起；由黏膜下層構成核心的是環狀皺襞。\n📚 出處：Ross & Pawlina《Histology: A Text and Atlas》第 8 版，消化道章。"
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "交感神經及副交感神經合作無間調節人體的許多功能及行為包括性行為，在男性進行性行為生殖器勃起時， 下列那一個敘述最恰當？",
+   "q": "交感神經及副交感神經合作無間調節人體的許多功能及行為包括性行為，在男性進行性行為生殖器勃起時，下列那一個敘述最恰當？",
    "o": [
     "交感神經節後神經元釋放乙醯膽鹼（acetylcholine）",
     "副交感神經節後神經元釋放乙醯膽鹼（acetylcholine）",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "為控制癲癇的發作，某病人在成年時被切去兩側的海馬迴（hippocampus）。下列對他在手術後情況的描述， 何者最為可能？",
+   "q": "為控制癲癇的發作，某病人在成年時被切去兩側的海馬迴（hippocampus）。下列對他在手術後情況的描述，何者最為可能？",
    "o": [
     "忘記小學畢業成績為全校第一",
     "仍可以學會騎腳踏車",
@@ -761,7 +761,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "1995 年日本奧姆真理教發動東京地鐵沙林（sarin）毒氣攻擊，造成多人死亡與輕重傷。症狀較輕的只有瞳 孔縮小，症狀嚴重還會出現呼吸困難、肌肉抽搐或胃腸道問題等症狀。根據這些症狀，沙林的作用機制最可 能是：",
+   "q": "1995 年日本奧姆真理教發動東京地鐵沙林（sarin）毒氣攻擊，造成多人死亡與輕重傷。症狀較輕的只有瞳孔縮小，症狀嚴重還會出現呼吸困難、肌肉抽搐或胃腸道問題等症狀。根據這些症狀，沙林的作用機制最可能是：",
    "o": [
     "競爭性抑制乙醯膽鹼（acetylcholine）結合到尼古丁型（nicotinic type）膽鹼受體",
     "非競爭性抑制乙醯膽鹼（acetylcholine）結合到尼古丁型（nicotinic type）膽鹼受體",
@@ -777,10 +777,10 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "type": "single",
    "q": "下列關於骨骼肌和平滑肌收縮的敘述，何者最為適當？",
    "o": [
-    "在骨骼肌中，鈣離子主要經由與旋轉素（troponin）結合啟動收縮；而在平滑肌中，鈣離子主要直接與肌凝 蛋白（myosin）結合來啟動收縮",
-    "在骨骼肌中，鈣離子主要與細絲（thin filaments）上的調節蛋白（regulatory protein）結合；而在平滑 肌中，鈣離子主要與粗肌絲（thick filaments）上的調節蛋白結合",
-    "在骨骼肌中，鈣離子主要經由與肌凝蛋白輕鏈激酶（myosin light-chain kinase）結合來啟動收縮；而在 平滑肌中，鈣離子主要直接與旋轉肌凝蛋白（tropomyosin）結合來啟動收縮",
-    "在骨骼肌中，鈣離子主要透過與旋轉素（troponin）結合來啟動收縮；而在平滑肌中，鈣離子主要透過與攜 鈣素（calmodulin）結合來啟動收縮"
+    "在骨骼肌中，鈣離子主要經由與旋轉素（troponin）結合啟動收縮；而在平滑肌中，鈣離子主要直接與肌凝蛋白（myosin）結合來啟動收縮",
+    "在骨骼肌中，鈣離子主要與細絲（thin filaments）上的調節蛋白（regulatory protein）結合；而在平滑肌中，鈣離子主要與粗肌絲（thick filaments）上的調節蛋白結合",
+    "在骨骼肌中，鈣離子主要經由與肌凝蛋白輕鏈激酶（myosin light-chain kinase）結合來啟動收縮；而在平滑肌中，鈣離子主要直接與旋轉肌凝蛋白（tropomyosin）結合來啟動收縮",
+    "在骨骼肌中，鈣離子主要透過與旋轉素（troponin）結合來啟動收縮；而在平滑肌中，鈣離子主要透過與攜鈣素（calmodulin）結合來啟動收縮"
    ],
    "a": 3,
    "exp": "✅ (D) 骨骼肌中鈣離子與旋轉素結合、平滑肌中鈣離子與攜鈣素結合：骨骼肌的鈣結合於細絲上的旋轉素 C，移開旋轉肌凝蛋白而露出結合位；平滑肌無旋轉素，鈣與攜鈣素結合後活化肌凝蛋白輕鏈激酶，使肌凝蛋白輕鏈磷酸化而啟動收縮。\n❌ (A) 平滑肌中鈣離子直接與肌凝蛋白結合：鈣不直接結合肌凝蛋白，須先與攜鈣素結合。\n❌ (B) 平滑肌中鈣與粗肌絲上的調節蛋白結合：粗肌絲上並無鈣結合的調節蛋白，調控在胞質中的鈣－攜鈣素複合體。\n❌ (C) 骨骼肌中鈣與肌凝蛋白輕鏈激酶結合：兩者的機轉完全對調了。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》第 14 版，平滑肌收縮章；Boron & Boulpaep《Medical Physiology》第 3 版。"
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "某段微血管內靠近動脈端之微血管流體靜壓為 36 毫米汞柱，血漿蛋白質造成之滲透壓為 26 毫米汞柱，微血 管外組織間液流體靜壓為 0 毫米汞柱，組織間液蛋白質造成之滲透壓為 3 毫米汞柱，該微血管之淨過濾壓值 為何？",
+   "q": "某段微血管內靠近動脈端之微血管流體靜壓為 36 毫米汞柱，血漿蛋白質造成之滲透壓為 26 毫米汞柱，微血管外組織間液流體靜壓為 0 毫米汞柱，組織間液蛋白質造成之滲透壓為 3 毫米汞柱，該微血管之淨過濾壓值為何？",
    "o": [
     "7 毫米汞柱",
     "13 毫米汞柱",
@@ -847,10 +847,10 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "type": "single",
    "q": "有關腦部循環與血流調控之敘述，何者最為適當？",
    "o": [
-    "腦部之流量自動控制（flow autoregulation）機制較肝臟顯著，腦部動脈血中二氧化碳濃度升高時會引起 血管擴張",
-    "肝臟之流量自動控制（flow autoregulation）機制較腦部顯著，腦部動脈血中二氧化碳濃度升高時會引起 血管擴張",
-    "腦部之流量自動控制（flow autoregulation）機制較肝臟顯著，腦部動脈血中二氧化碳濃度升高時會引起 血管收縮",
-    "肝臟之流量自動控制（flow autoregulation）機制較腦部顯著，腦部動脈血中二氧化碳濃度升高時會引起 血管收縮"
+    "腦部之流量自動控制（flow autoregulation）機制較肝臟顯著，腦部動脈血中二氧化碳濃度升高時會引起血管擴張",
+    "肝臟之流量自動控制（flow autoregulation）機制較腦部顯著，腦部動脈血中二氧化碳濃度升高時會引起血管擴張",
+    "腦部之流量自動控制（flow autoregulation）機制較肝臟顯著，腦部動脈血中二氧化碳濃度升高時會引起血管收縮",
+    "肝臟之流量自動控制（flow autoregulation）機制較腦部顯著，腦部動脈血中二氧化碳濃度升高時會引起血管收縮"
    ],
    "a": 0,
    "exp": "✅ (A) 腦部的流量自動控制較肝臟顯著，且動脈血二氧化碳濃度升高時引起血管擴張：腦血流在平均動脈壓約 60～150 mmHg 間維持穩定，自動調節極為完善；二氧化碳分壓上升使腦組織與血管周圍 pH 下降，造成強力的腦血管擴張——這正是過度換氣可迅速降低顱內壓的生理基礎。\n❌ (B) 肝臟的自動控制較腦部顯著：肝臟的血流主要隨門脈供應被動變化，自動調節能力遠不及腦部。\n❌ (C) 二氧化碳升高引起血管收縮：方向相反。\n❌ (D) 兩處敘述皆誤。\n📚 出處：Guyton & Hall《Textbook of Medical Physiology》第 14 版，腦血流與腦脊髓液章。"
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "病人出現副甲狀腺（parathyroid hormone, PTH）功能低下的症狀，但其循環中副甲狀腺素的濃度卻略高於 正常濃度範圍，下列何者為最可能之原因？",
+   "q": "病人出現副甲狀腺（parathyroid hormone, PTH）功能低下的症狀，但其循環中副甲狀腺素的濃度卻略高於正常濃度範圍，下列何者為最可能之原因？",
    "o": [
     "副甲狀腺上鈣離子受體功能受損",
     "副甲狀腺素的合成分泌功能受損",
@@ -1041,7 +1041,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "某種蛋白質可用尿素（urea）將其變性（denature），且將尿素移除後會自發性地折疊回其具有活性的三級 結構。關於下列熱力學對於該蛋白質再折疊（protein refolding）的描述，何者錯誤？",
+   "q": "某種蛋白質可用尿素（urea）將其變性（denature），且將尿素移除後會自發性地折疊回其具有活性的三級結構。關於下列熱力學對於該蛋白質再折疊（protein refolding）的描述，何者錯誤？",
    "o": [
     "蛋白質本身亂度（entropy）一定減少",
     "過程一定是放熱反應",
@@ -1055,7 +1055,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "某酵素催化反應的 kcat=600（單位 1/s），KM=10 μM。當受質濃度是 50 μM，酵素濃度是 20 nM，此時測得 之反應初速度（Ｖ0）約為多少μM/s？",
+   "q": "某酵素催化反應的 kcat=600（單位 1/s），KM=10 μM。當受質濃度是 50 μM，酵素濃度是 20 nM，此時測得之反應初速度（Ｖ0）約為多少μM/s？",
    "o": [
     "1",
     "10",
@@ -1085,7 +1085,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "type": "single",
    "q": "有關 vitamin D3 代謝和功能，下列敘述何者最適切？",
    "o": [
-    "1α,25-二羥基維生素 D3（1α,25-dihydroxyvitamin D3）可經由陽光紫外線在皮膚中形成膽鈣化醇 （cholecalciferol）",
+    "1α,25-二羥基維生素 D3（1α,25-dihydroxyvitamin D3）可經由陽光紫外線在皮膚中形成膽鈣化醇（cholecalciferol）",
     "1α,25-二羥基維生素 D3（1α,25-dihydroxyvitamin D3）與特定核受體蛋白相互作用來調節基因表現",
     "7-脫氫膽固醇（7-dehydrocholesterol）調節腸道鈣吸收",
     "calcitriol 在肝和腎臟中形成 vitamin D3"
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "所謂的 ABO 血型，是指血球細胞膜上具有不同的抗原來決定其血型。在分子層次上，ABO 血型之抗原的主要 差異為何？",
+   "q": "所謂的 ABO 血型，是指血球細胞膜上具有不同的抗原來決定其血型。在分子層次上，ABO 血型之抗原的主要差異為何？",
    "o": [
     "細胞膜的脂肪組成不同",
     "細胞膜上的葡萄糖載體蛋白（glucose transporter）種類不同",
@@ -1125,7 +1125,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "粒線體呼吸鏈（或稱電子傳遞鏈）是一連串的氧化還原反應，下列有關呼吸鏈相關之氧化還原反應的敘述， 何者正確？",
+   "q": "粒線體呼吸鏈（或稱電子傳遞鏈）是一連串的氧化還原反應，下列有關呼吸鏈相關之氧化還原反應的敘述，何者正確？",
    "o": [
     "NADH 為最終的電子接受者",
     "complex Ⅱ將 FAD 還原成 FADH2",
@@ -1153,7 +1153,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "n": 82,
    "pt": 1,
    "type": "single",
-   "q": "若欲使用 Ni²⁺親和層析法來純化某特定蛋白，則應以重組 DNA 技術（recombinant DNA technology）在此蛋 白加入下列何種親和性標籤（affinity tag）？",
+   "q": "若欲使用 Ni²⁺親和層析法來純化某特定蛋白，則應以重組 DNA 技術（recombinant DNA technology）在此蛋白加入下列何種親和性標籤（affinity tag）？",
    "o": [
     "β-半乳糖苷酶（β-Galactosidase）",
     "穀胱甘肽-S-轉移酶（Glutathione-S-transferase, GST）",
@@ -1181,7 +1181,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "n": 84,
    "pt": 1,
    "type": "single",
-   "q": "核糖核苷酸（ribonucleotide）需要何種酵素將其催化成為去氧核糖核苷酸（deoxyribonucleotide），使其 能被用於 DNA 之複製及修復？",
+   "q": "核糖核苷酸（ribonucleotide）需要何種酵素將其催化成為去氧核糖核苷酸（deoxyribonucleotide），使其能被用於 DNA 之複製及修復？",
    "o": [
     "胸苷酸合成酶（thymidylate synthase）",
     "核苷單磷酸激酶（nucleoside monophosphate kinase）",
@@ -1237,7 +1237,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "n": 88,
    "pt": 1,
    "type": "single",
-   "q": "大腸桿菌（E. coli）處於富含乳糖且缺乏葡萄糖的環境時，其乳糖操縱組（lac operon）的基因調控模式， 主要有下列那兩種類型？①透過減少抑制蛋白結合而活化轉錄 ②通過增加抑制蛋白結合而抑制轉錄 ③通 過增加活化蛋白結合而活化轉錄 ④通過減少活化蛋白結合而抑制轉錄",
+   "q": "大腸桿菌（E. coli）處於富含乳糖且缺乏葡萄糖的環境時，其乳糖操縱組（lac operon）的基因調控模式，主要有下列那兩種類型？①透過減少抑制蛋白結合而活化轉錄 ②通過增加抑制蛋白結合而抑制轉錄 ③通過增加活化蛋白結合而活化轉錄 ④通過減少活化蛋白結合而抑制轉錄",
    "o": [
     "①④",
     "②③",
@@ -1265,7 +1265,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "n": 90,
    "pt": 1,
    "type": "single",
-   "q": "真核細胞 RNA 聚合酶Ⅱ（RNA polymerase Ⅱ）會辨認位於轉錄起始位置（transcription start site）上游 約 30 base pairs 的啟動子（promoter），下列何者為最常出現於啟動子的 DNA 序列？",
+   "q": "真核細胞 RNA 聚合酶Ⅱ（RNA polymerase Ⅱ）會辨認位於轉錄起始位置（transcription start site）上游約 30 base pairs 的啟動子（promoter），下列何者為最常出現於啟動子的 DNA 序列？",
    "o": [
     "TRE（GAGGGACGTACCGCA）",
     "GC box（GGGCGG）",
@@ -1279,7 +1279,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "n": 91,
    "pt": 1,
    "type": "single",
-   "q": "主要用於解碼 mRNA 上起始密碼子（initiation codon）的胺醯-tRNA（aminoacyl-tRNA），在原核生物及真 核生物中分別為下列何者？",
+   "q": "主要用於解碼 mRNA 上起始密碼子（initiation codon）的胺醯-tRNA（aminoacyl-tRNA），在原核生物及真核生物中分別為下列何者？",
    "o": [
     "Met-tRNA；N-formyl-Met-tRNA",
     "N-formyl-Pro-tRNA；Pro-tRNA",
@@ -1349,7 +1349,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "n": 96,
    "pt": 1,
    "type": "single",
-   "q": "肝臟以外組織中的胺基酸經代謝分解後產生 NH4⁺（ammonia），其會藉由形成何種物質進入肝臟粒線體，隨後 再經肝臟代謝轉化成尿素（urea）？",
+   "q": "肝臟以外組織中的胺基酸經代謝分解後產生 NH4⁺（ammonia），其會藉由形成何種物質進入肝臟粒線體，隨後再經肝臟代謝轉化成尿素（urea）？",
    "o": [
     "葡萄糖 6-磷酸（glucose 6-phosphate）",
     "腺苷三磷酸（ATP）",
@@ -1377,7 +1377,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med1'] = {
    "n": 98,
    "pt": 1,
    "type": "single",
-   "q": "Protein kinase A（PKA）是一種磷酸化激酶，可催化在其受質蛋白中的何種胺基酸上進行磷酸化 （phosphorylation）？",
+   "q": "Protein kinase A（PKA）是一種磷酸化激酶，可催化在其受質蛋白中的何種胺基酸上進行磷酸化（phosphorylation）？",
    "o": [
     "組胺酸（histidine）",
     "蘇胺酸（threonine）",

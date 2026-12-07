@@ -19,12 +19,12 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "喉頭痙攣（laryngospasm）是臨床上相當重要的急性症狀，必須緊急處置。下列關於喉頭痙攣的敘述，何者 錯誤？",
+   "q": "喉頭痙攣（laryngospasm）是臨床上相當重要的急性症狀，必須緊急處置。下列關於喉頭痙攣的敘述，何者錯誤？",
    "o": [
     "喉頭痙攣指的是聲帶（vocal cords）反射性的關閉，有時也會伴隨有假聲帶（false cords）的神經反射性閉 鎖",
     "喉頭痙攣的原因多半是因為在麻醉深度不足的情況下，發生手術或咽喉局部刺激所引發的神經性過度反應",
     "喉頭痙攣持續時間通常很短暫，只要誘發的刺激獲得緩解，喉頭痙攣一定可以很快自行消失痊癒",
-    "負壓肺水腫（negative-pressure pulmonary edema）是喉頭痙攣嚴重的併發症之一，除了肺間質 （interstitia）有組織液滲漏外，也有可能因為小血管爆裂導致肺泡內出血（hemorrhage into alveoli）"
+    "負壓肺水腫（negative-pressure pulmonary edema）是喉頭痙攣嚴重的併發症之一，除了肺間質（interstitia）有組織液滲漏外，也有可能因為小血管爆裂導致肺泡內出血（hemorrhage into alveoli）"
    ],
    "a": 2,
    "exp": "✅ (C) 錯的是這一項：喉頭痙攣「不一定」會自行緩解——嚴重且持續的痙攣會造成完全氣道阻塞與缺氧，必須以正壓給氧、下顎前推、加深麻醉，必要時給予小劑量 succinylcholine 打斷痙攣，等它自己好可能致命。\n❌ (A) 它是聲帶（有時連同假聲帶）反射性關閉造成的氣道阻塞。\n❌ (B) 最常見的情境是麻醉深度不足時受到分泌物、血液或手術操作刺激，誘發喉上神經媒介的反射。\n❌ (D) 病人用力吸氣對抗關閉的聲門，產生強大胸內負壓而造成負壓性肺水腫，嚴重時微血管破裂會有肺泡內出血。\n📚 出處：Miller's Anesthesia, 9th ed., Ch. Airway Management in the Adult（Laryngospasm）。"
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "在心臟無異常的病人置放flow-directed pulmonary artery catheter記錄肺動脈楔壓（wedge pressure）時，其 肺動脈楔壓最接近下列何種血壓？",
+   "q": "在心臟無異常的病人置放flow-directed pulmonary artery catheter記錄肺動脈楔壓（wedge pressure）時，其肺動脈楔壓最接近下列何種血壓？",
    "o": [
     "aortic diastolic pressure",
     "central venous pressure",
@@ -77,7 +77,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "type": "single",
    "q": "下列有關老人的麻醉敘述，何者錯誤？",
    "o": [
-    "術前評估應綜合考量許多風險因子，若僅考慮年齡本身，不考慮其他風險預測因子，則年齡為一次要因子 （minor factor）",
+    "術前評估應綜合考量許多風險因子，若僅考慮年齡本身，不考慮其他風險預測因子，則年齡為一次要因子（minor factor）",
     "老人的麻醉藥蛋白結合度下降，故麻醉藥效力減少",
     "目前並無證據顯示在手術週期（perioperative），老人實施半身麻醉比全身麻醉發生的併發症較少",
     "術後認知功能障礙（postoperative cognitive dysfunction）發生率在老人較高"
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "使用病人自控式止痛術（patient-controlled analgesia）控制手術後疼痛和傳統肌肉注射比較，其優點包括下 列各項，除了：",
+   "q": "使用病人自控式止痛術（patient-controlled analgesia）控制手術後疼痛和傳統肌肉注射比較，其優點包括下列各項，除了：",
    "o": [
     "提供較佳的止痛效果",
     "病患滿意度較高",
@@ -117,7 +117,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "急性呼吸窘迫症候群（acute respiratory distress syndrome；ARDS）以呼吸機進行呼吸支持治療過程，理想 潮氣量（tidal volume）之設定建議為多少ml/kg？",
+   "q": "急性呼吸窘迫症候群（acute respiratory distress syndrome；ARDS）以呼吸機進行呼吸支持治療過程，理想潮氣量（tidal volume）之設定建議為多少ml/kg？",
    "o": [
     "6",
     "10",
@@ -217,7 +217,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "type": "single",
    "q": "下列關於淚液（tear）的敘述，何者錯誤？",
    "o": [
-    "淚液層由外（空氣）到內（眼表面）可分為油脂層 （lipid layer）、水液層（aqueous layer）、黏液層 （mucous layer）",
+    "淚液層由外（空氣）到內（眼表面）可分為油脂層 （lipid layer）、水液層（aqueous layer）、黏液層（mucous layer）",
     "油脂層主要由眼瞼板的瞼板腺（meibomian gland）分泌",
     "黏液層的作用為避免水分的蒸散",
     "水液層的基礎分泌量在睡眠時最少"
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "根據美國對兒童積液性中耳炎（otitis media with effusion）的處理指引，在無併發症的病例，積液性中耳炎 病人在診斷後應密切觀察多久，才做進一步的聽力測試或手術治療？",
+   "q": "根據美國對兒童積液性中耳炎（otitis media with effusion）的處理指引，在無併發症的病例，積液性中耳炎病人在診斷後應密切觀察多久，才做進一步的聽力測試或手術治療？",
    "o": [
     "1個月",
     "2個月",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "3個月大足月產嬰兒，出生3週後家長注意到呼吸不順有雜音，經耳鼻喉科醫師評估後安排喉內視鏡檢查，結 果如下圖，下列敘述何者正確？",
+   "q": "3個月大足月產嬰兒，出生3週後家長注意到呼吸不順有雜音，經耳鼻喉科醫師評估後安排喉內視鏡檢查，結果如下圖，下列敘述何者正確？",
    "o": [
     "嬰兒為女性之機會較高",
     "嬰兒之症狀於6個月內多可逐漸改善",
@@ -328,7 +328,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "一位57歲男性病人因經常性流鼻血至急診處，無高血壓、糖尿病等病史，但有多次黑便及腸胃道出血，血液 檢查血紅素偏低，其它凝血因子、血小板等均正常，耳鼻喉理學檢查發現鼻與舌部有多處似血管擴張之紅 點。此病人之最可能診斷為何？",
+   "q": "一位57歲男性病人因經常性流鼻血至急診處，無高血壓、糖尿病等病史，但有多次黑便及腸胃道出血，血液檢查血紅素偏低，其它凝血因子、血小板等均正常，耳鼻喉理學檢查發現鼻與舌部有多處似血管擴張之紅點。此病人之最可能診斷為何？",
    "o": [
     "鼻過敏",
     "Osler-Weber-Rendu syndrome",
@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "在腹腔鏡手術置入側邊套管（trocar）時，常因為套管位置太接近身體中線而傷到血管，而造成腹壁出血和 血腫，則最有可能傷到的血管是：",
+   "q": "在腹腔鏡手術置入側邊套管（trocar）時，常因為套管位置太接近身體中線而傷到血管，而造成腹壁出血和血腫，則最有可能傷到的血管是：",
    "o": [
     "表淺迴旋動脈（superficial circumflex artery）",
     "胃左動脈（left gastric artery）",
@@ -413,7 +413,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "32歲未婚年輕女性，因一年多來頻尿、夜尿、尿急及漲尿後下腹痛所困擾而就醫。理學檢查並無子宮、膀胱 脫垂之現象，尿液分析無菌尿或尿路感染之情形。解尿日記發現白天解尿次數超過十次以上，晚上夜尿 （nocturia）情形超過3至5次以上。膀胱尿動力學檢查無逼尿肌不穩定（detrusor overactivity）之情形，但 是初次解尿感覺（first desire to void）容積為86 c.c.、膀胱最大容積（maximum bladder capacity）為180 c.c.。於靜脈注射麻醉下接受膀胱鏡檢查，膀胱在灌注400 c.c.食鹽水5 分鐘後，開始引流膀胱內食鹽水，膀 胱鏡下呈現下圖之變化（其變化順序依次為a→b→c→d），此患者最適合之診斷為：",
+   "q": "32歲未婚年輕女性，因一年多來頻尿、夜尿、尿急及漲尿後下腹痛所困擾而就醫。理學檢查並無子宮、膀胱脫垂之現象，尿液分析無菌尿或尿路感染之情形。解尿日記發現白天解尿次數超過十次以上，晚上夜尿（nocturia）情形超過3至5次以上。膀胱尿動力學檢查無逼尿肌不穩定（detrusor overactivity）之情形，但是初次解尿感覺（first desire to void）容積為86 c.c.、膀胱最大容積（maximum bladder capacity）為180 c.c.。於靜脈注射麻醉下接受膀胱鏡檢查，膀胱在灌注400 c.c.食鹽水5 分鐘後，開始引流膀胱內食鹽水，膀胱鏡下呈現下圖之變化（其變化順序依次為a→b→c→d），此患者最適合之診斷為：",
    "o": [
     "膀胱結石（bladder stone）",
     "膀胱腫瘤（bladder tumor）",
@@ -428,7 +428,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "若將骨盆底部的levator ani muscle比喻為吊床（hammock），下列何種解剖構造所扮演的功能類似吊床兩端 的橫木（吊床兩端主要的附著構造）？",
+   "q": "若將骨盆底部的levator ani muscle比喻為吊床（hammock），下列何種解剖構造所扮演的功能類似吊床兩端的橫木（吊床兩端主要的附著構造）？",
    "o": [
     "arcus tendineus levator ani（ATLA）",
     "arcus tendineus fascia pelvis（ATFP）",
@@ -442,7 +442,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "20歲女性，第二性徵發育正常，有性經驗，來門診求診，主訴月經週期不規則，上次月經是兩個月前，最先 安排什麼檢驗或檢查，可以得到最關鍵的訊息？",
+   "q": "20歲女性，第二性徵發育正常，有性經驗，來門診求診，主訴月經週期不規則，上次月經是兩個月前，最先安排什麼檢驗或檢查，可以得到最關鍵的訊息？",
    "o": [
     "尿液懷孕試驗",
     "血液荷爾蒙檢查",
@@ -512,7 +512,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "子宮外孕病患選擇內科單一化學藥物methotrexate（葉酸拮抗劑）治療後，第4天至第7天抽血檢驗血清人類 絨毛膜性腺激素值（human chorionic gonadotropin），根據美國生殖醫學會2013年建議，若下降幅度沒有 達到多少百分比，可以考慮接受追加第二劑methotrexate治療？",
+   "q": "子宮外孕病患選擇內科單一化學藥物methotrexate（葉酸拮抗劑）治療後，第4天至第7天抽血檢驗血清人類絨毛膜性腺激素值（human chorionic gonadotropin），根據美國生殖醫學會2013年建議，若下降幅度沒有達到多少百分比，可以考慮接受追加第二劑methotrexate治療？",
    "o": [
     "45%",
     "35%",
@@ -540,7 +540,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "第一孕期唐氏症及其他非整倍體（aneuploidy）染色體異常，最常用的篩檢策略為超音波檢查及母血血清分 析，下列檢查何者不屬之？",
+   "q": "第一孕期唐氏症及其他非整倍體（aneuploidy）染色體異常，最常用的篩檢策略為超音波檢查及母血血清分析，下列檢查何者不屬之？",
    "o": [
     "頸部透明帶厚度（nuchal translucency）檢測",
     "母血胎兒甲型蛋白（maternal serum AFP）",
@@ -554,7 +554,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "29歲孕婦，妊娠11週，B型肝炎帶原者篩檢結果為HBsAg（+），HBeAg（+）；妊娠24週B型肝炎病毒 （HBV）DNA檢驗結果為10⁸ copies/mL。孕婦於妊娠28週開始口服抗HBV藥物Tenofovir治療至妊娠38週， 經陰道自然分娩出3,480公克女嬰。為預防嬰兒感染B型肝炎的最適當處置為：",
+   "q": "29歲孕婦，妊娠11週，B型肝炎帶原者篩檢結果為HBsAg（+），HBeAg（+）；妊娠24週B型肝炎病毒（HBV）DNA檢驗結果為10⁸ copies/mL。孕婦於妊娠28週開始口服抗HBV藥物Tenofovir治療至妊娠38週，經陰道自然分娩出3,480公克女嬰。為預防嬰兒感染B型肝炎的最適當處置為：",
    "o": [
     "新生兒出生後立即給與B型肝炎免疫球蛋白治療，同時安排B型肝炎疫苗預防接種",
     "新生兒出生後立即給與B型肝炎免疫球蛋白治療，不必安排B型肝炎疫苗預防接種",
@@ -582,7 +582,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "棉墊試驗（pad test）常被廣泛應用於以病患主導的研究，來了解尿失禁治療成效，在24小時的棉墊試驗 （24-hour pad test）棉墊重量增加大於多少公克以上才算是異常？",
+   "q": "棉墊試驗（pad test）常被廣泛應用於以病患主導的研究，來了解尿失禁治療成效，在24小時的棉墊試驗（24-hour pad test）棉墊重量增加大於多少公克以上才算是異常？",
    "o": [
     "0",
     "1",
@@ -638,7 +638,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "51 歲婦女，因為偶發性右腰痛（colic pain），到泌尿科門診接受腎盂輸尿管的檢查，發現在輸尿管中段有 一顯影劑缺損（filling defect），造成右邊輸尿管水腫以及輕微腎水腫。此時醫院廣播，鼓勵四癌篩檢的衛 教，所以這位婦女也接受子宮頸抹片的檢查。但是一週後，抹片報告為鱗狀上皮癌（squamous cell carcinoma）。這位婦女接下來的，應優先考慮下列何步驟？",
+   "q": "51 歲婦女，因為偶發性右腰痛（colic pain），到泌尿科門診接受腎盂輸尿管的檢查，發現在輸尿管中段有一顯影劑缺損（filling defect），造成右邊輸尿管水腫以及輕微腎水腫。此時醫院廣播，鼓勵四癌篩檢的衛教，所以這位婦女也接受子宮頸抹片的檢查。但是一週後，抹片報告為鱗狀上皮癌（squamous cell carcinoma）。這位婦女接下來的，應優先考慮下列何步驟？",
    "o": [
     "抹片可能是偽陽性，可以不管，3個月後再做一次抹片或人類乳突病毒檢查",
     "初期的子宮頸癌，要接受全子宮根除性手術治療",
@@ -652,7 +652,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "有關混合性卵巢惡性生殖細胞瘤（mixed germ cell malignancies of the ovary），是兩種或多種生殖細胞瘤 （germ cell tumor）的混合，最常見那兩種型態的組合？",
+   "q": "有關混合性卵巢惡性生殖細胞瘤（mixed germ cell malignancies of the ovary），是兩種或多種生殖細胞瘤（germ cell tumor）的混合，最常見那兩種型態的組合？",
    "o": [
     "無性胚胎瘤（dysgerminoma）及卵巢內胚層竇瘤（endodermal sinus tumor）",
     "無性胚胎瘤（dysgerminoma）及卵巢多胚瘤（polyembryoma）",
@@ -736,7 +736,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "施行人工輔助生殖技術（ART）使用促性腺激素藥物刺激後，如何避免卵巢過度刺激症候群（OHSS）的發 生，下列何者正確？",
+   "q": "施行人工輔助生殖技術（ART）使用促性腺激素藥物刺激後，如何避免卵巢過度刺激症候群（OHSS）的發生，下列何者正確？",
    "o": [
     "使用人類絨毛促性腺激素（hCG）取代以黃體生成激素（LH）刺激排卵",
     "使用促性腺激素釋放激素促進劑（agonist）療程時，以促性腺激素釋放激素拮抗劑（antagonist）刺激排卵",
@@ -750,12 +750,12 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "曉晴23歲，從小體力就比較差，爬樓梯很容易喘，也比較容易生病感冒，不過不影響日常生活。1個月前自 己驗出有懷孕，最近1個月，常感到頭暈、噁心、嘔吐，有時還會感到胸悶及心悸，所以至婦產科產檢。曉 晴身高158公分，體重42公斤，血壓112/76 mmHg，心跳速率每分鐘92下，超音波檢查看到子宮內有一個正 常胚囊，可看到一個胚胎頭臀長（CRL）為2.1公分。關於曉晴的情況，下列何者錯誤？",
+   "q": "曉晴23歲，從小體力就比較差，爬樓梯很容易喘，也比較容易生病感冒，不過不影響日常生活。1個月前自己驗出有懷孕，最近1個月，常感到頭暈、噁心、嘔吐，有時還會感到胸悶及心悸，所以至婦產科產檢。曉晴身高158公分，體重42公斤，血壓112/76 mmHg，心跳速率每分鐘92下，超音波檢查看到子宮內有一個正常胚囊，可看到一個胚胎頭臀長（CRL）為2.1公分。關於曉晴的情況，下列何者錯誤？",
    "o": [
     "依據胚胎頭臀長2.1公分來判斷，曉晴目前懷孕（胚胎）週數約9週",
     "一般正常懷孕時，在懷孕前8週，心血管系統就會開始產生明顯的變化，心輸出量（cardiac output）會上 升，周邊血管阻力（systemic vascular resistance）會下降，心跳（heart rate）會加快",
     "正常懷孕從受孕到產後的這段期間，側躺休息時的心輸出量最大的時期在妊娠週數第28至32週間",
-    "一般妊娠20週後，孕婦側躺時，心輸出量及心臟打出的容積量（stroke volume）比坐著時高，但每分鐘心 跳數則比坐著時低。此外，懷孕時左側躺的收縮壓、舒張壓均較仰臥時低"
+    "一般妊娠20週後，孕婦側躺時，心輸出量及心臟打出的容積量（stroke volume）比坐著時高，但每分鐘心跳數則比坐著時低。此外，懷孕時左側躺的收縮壓、舒張壓均較仰臥時低"
    ],
    "a": 0,
    "exp": "✅ (A) 錯的是這一項：頭臀長 2.1 公分換算出的是「妊娠週數」約 9 週（自末次月經算起）；題目問的是「胚胎週數」，受精比末次月經晚約兩週，因此胚胎（受精後）週數約 7 週——兩者相差兩週不可混用。\n❌ (B) 懷孕 8 週前心輸出量即開始上升、周邊血管阻力下降、心跳加快，是孕期最早出現的生理適應。\n❌ (C) 側躺休息時的心輸出量在妊娠 28–32 週間達到高峰。\n❌ (D) 20 週後側躺可解除下腔靜脈受壓，回心血量增加使心輸出量與心搏量上升、心跳相對變慢，且左側躺的血壓低於仰臥。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Maternal Anatomy and Physiology；Ch. Fetal Imaging（CRL dating）。"
@@ -764,12 +764,12 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "承上題，產科醫師發現她懷孕前，如果樓梯爬3層就會喘，不過一般生活作息並不會造成困擾。但懷孕後， 這些情況變的更厲害，有時走路久一點就會喘，需要停下來休息。檢查曉晴的眼結膜（conjunctiva）是粉紅 色的，沒有貧血的跡象，聽診發現有心雜音，產科醫師懷疑有心臟方面的問題，於是安排心臟超音波，發現 曉晴有一個心室中膈缺損約1.6平方公分。下列給曉晴的諮詢，何者錯誤？",
+   "q": "承上題，產科醫師發現她懷孕前，如果樓梯爬3層就會喘，不過一般生活作息並不會造成困擾。但懷孕後，這些情況變的更厲害，有時走路久一點就會喘，需要停下來休息。檢查曉晴的眼結膜（conjunctiva）是粉紅色的，沒有貧血的跡象，聽診發現有心雜音，產科醫師懷疑有心臟方面的問題，於是安排心臟超音波，發現曉晴有一個心室中膈缺損約1.6平方公分。下列給曉晴的諮詢，何者錯誤？",
    "o": [
-    "根據紐約心臟協會（NYHA）對心臟功能的定義，曉晴懷孕前是屬於第二級（functional class II），但懷孕 後已惡化為第三級（functional class III）",
+    "根據紐約心臟協會（NYHA）對心臟功能的定義，曉晴懷孕前是屬於第二級（functional class II），但懷孕後已惡化為第三級（functional class III）",
     "心室中膈缺損是一種先天性心臟病，這種是結構的異常並不會遺傳給胎兒",
     "大的心室中膈缺損可能會進展為左心室衰竭及肺動脈高壓，當肺動脈阻力（pulmonary vascular resistance）大於系統性血管阻力（systemic vascular resistance），會造成右側到左側的分流（right to left shunt），即Eisenmenger症候群，此時母親的死亡率會高達30～50%",
-    "沒有修補的心室中膈缺損會有感染性心內膜炎（infective endocariditis）的風險，在懷疑有菌血症時，建議 給預防性抗生素"
+    "沒有修補的心室中膈缺損會有感染性心內膜炎（infective endocariditis）的風險，在懷疑有菌血症時，建議給預防性抗生素"
    ],
    "a": 1,
    "exp": "✅ (B) 錯的是這一項：先天性心臟病具明確的遺傳傾向——母親有心室中膈缺損時，子代發生先天性心臟病的機率約 3–6%（高於一般族群的 0.8%），因此建議胎兒心臟超音波檢查。\n❌ (A) 懷孕前爬三層樓才喘、日常無礙屬第二級；懷孕後走久就喘需休息，已惡化為第三級。\n❌ (C) 大型缺損長期左向右分流會造成肺高壓，當肺血管阻力超過體循環阻力時分流逆轉為右向左，即艾森曼格症候群，孕產婦死亡率高達三至五成，屬懷孕的絕對禁忌。\n❌ (D) 未修補的心室中膈缺損有感染性心內膜炎風險，在高風險處置或懷疑菌血症時給預防性抗生素是合理的。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Cardiovascular Disorders（Congenital heart disease in pregnancy）。"
@@ -792,7 +792,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "夏柯馬利疾病（Charcot-Marie-Tooth disease）所產生周邊神經病變，容易造成下肢的變形，其中那一種神 經最容易被侵犯？",
+   "q": "夏柯馬利疾病（Charcot-Marie-Tooth disease）所產生周邊神經病變，容易造成下肢的變形，其中那一種神經最容易被侵犯？",
    "o": [
     "腓神經（peroneal nerve）",
     "脛骨神經（tibial nerve）",
@@ -890,7 +890,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "張太太為75歲家庭主婦，最近三個月來抱怨走路走個十來分鐘兩下肢就會酸痛、麻木，但是坐一下子症狀立 即改善，又可繼續走下去。下列何種檢查對診斷最有幫助？",
+   "q": "張太太為75歲家庭主婦，最近三個月來抱怨走路走個十來分鐘兩下肢就會酸痛、麻木，但是坐一下子症狀立即改善，又可繼續走下去。下列何種檢查對診斷最有幫助？",
    "o": [
     "腰椎一般X光檢查（plain x-ray）",
     "肌電圖檢查（EMG）",
@@ -918,7 +918,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "在美國運動醫學院訂定的綱要（American College of Sports Medicine's Guideline）中，對正常人心肺耐力 訓練（cardiorespiratory endurance training）的建議，下列描述何者正確？",
+   "q": "在美國運動醫學院訂定的綱要（American College of Sports Medicine's Guideline）中，對正常人心肺耐力訓練（cardiorespiratory endurance training）的建議，下列描述何者正確？",
    "o": [
     "以小肌肉群的靜態運動（static exercise of small muscle groups）為主",
     "以有不同阻力的重力訓練機器（variable resistance weight machines）為輔助",
@@ -937,7 +937,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
     "在教導呼吸運動（breathing exercises）前，通常要先學習放鬆技巧（relaxation technique）",
     "慢性阻塞性肺疾病（COPD）患者的呼吸運動（breathing exercises）包括撅唇呼吸（pursed lip breathing）並強調快而淺的呼吸法（fast shallow breathing）",
     "撅唇呼吸（pursed lip breathing）的作用在於維持呼氣期氣道的正壓（maintain positive airway pressure during exhalation）",
-    "慢性阻塞性肺疾病（COPD）患者雖然常被教導橫膈膜式呼吸方式（diaphragmatic breathing），但對這群 患者而言，橫膈膜式呼吸方式可能比自然呼吸方式（natural pattern of breathing）消耗更多的呼吸功 （increase the work of breathing）"
+    "慢性阻塞性肺疾病（COPD）患者雖然常被教導橫膈膜式呼吸方式（diaphragmatic breathing），但對這群患者而言，橫膈膜式呼吸方式可能比自然呼吸方式（natural pattern of breathing）消耗更多的呼吸功（increase the work of breathing）"
    ],
    "a": 1,
    "exp": "✅ (B) 錯的是這一項：慢性阻塞性肺病要教的是「慢而深」的呼吸——快而淺的呼吸只會增加無效腔通氣比例、加重動態過度充氣，正好是要矯正的錯誤模式。\n❌ (A) 呼吸困難常伴隨頸肩輔助肌緊繃與焦慮，先學會放鬆才能有效執行呼吸運動。\n❌ (C) 撅唇呼氣提供背壓，維持呼氣期氣道正壓避免小氣道塌陷，讓氣體排得出來。\n❌ (D) 過度充氣使橫膈壓平、力學效率變差，這類病人做橫膈式呼吸反而可能增加呼吸功，需個別評估。\n📚 出處：Braddom's Physical Medicine and Rehabilitation, 6th ed., Ch. Pulmonary Rehabilitation。"
@@ -988,7 +988,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "病患來門診求診時，發現右手第四、五指無法完全伸直，張開手檢查時，小魚肌（hypothenar muscle）有萎 縮現象，被診斷為鷹爪手（claw hand），是下列那一條神經受損？",
+   "q": "病患來門診求診時，發現右手第四、五指無法完全伸直，張開手檢查時，小魚肌（hypothenar muscle）有萎縮現象，被診斷為鷹爪手（claw hand），是下列那一條神經受損？",
    "o": [
     "尺神經（ulnar nerve）",
     "橈神經（radial nerve）",
@@ -1075,7 +1075,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "30歲男性病人，因左眼不適、眼睛紅、合併畏光現象約一天，至急診就診。下列何者診斷較不可 能：",
+   "q": "30歲男性病人，因左眼不適、眼睛紅、合併畏光現象約一天，至急診就診。下列何者診斷較不可能：",
    "o": [
     "急性結膜炎（acute conjunctivitis）",
     "虹膜炎（uveitis）",
@@ -1117,7 +1117,7 @@ window.APP_EXAM_PAPERS['doc-108-1-med6'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "一位13歲女學生前來婦產科看診，要求醫師開給她避孕藥，這位女學生表示已經有性行為，且是出於自願， 並要求醫師絕對不能告訴其家人或學校，醫師應該如何處理？",
+   "q": "一位13歲女學生前來婦產科看診，要求醫師開給她避孕藥，這位女學生表示已經有性行為，且是出於自願，並要求醫師絕對不能告訴其家人或學校，醫師應該如何處理？",
    "o": [
     "給予性衛教與輔導即可",
     "報告父母／監護人或社會局",

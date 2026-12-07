@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "15歲男生是學校游泳隊的成員，每日至少泳訓2小時，因左耳疼痛難耐而至耳鼻喉科就診，醫師檢查發現外耳 發炎。經微生物培養鑑定為β型溶血，不發酵葡萄糖的細菌。最有可能是被下列何種細菌所感染？",
+   "q": "15歲男生是學校游泳隊的成員，每日至少泳訓2小時，因左耳疼痛難耐而至耳鼻喉科就診，醫師檢查發現外耳發炎。經微生物培養鑑定為β型溶血，不發酵葡萄糖的細菌。最有可能是被下列何種細菌所感染？",
    "o": [
     "草綠群鏈球菌（Viridans streptococci）",
     "表皮葡萄球菌（Staphylococcus epidermidis）",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "40歲男性有肝硬化病史，至海邊釣魚，因赤腳，右腳皮膚不慎被石頭割破流血，翌日在傷口附近出現紅腫與 水泡（bullae），覺得疼痛難耐，經醫師診斷為傷口感染所引起的組織壞死（tissue necrosis），他最有可能 被下列何種細菌感染？",
+   "q": "40歲男性有肝硬化病史，至海邊釣魚，因赤腳，右腳皮膚不慎被石頭割破流血，翌日在傷口附近出現紅腫與水泡（bullae），覺得疼痛難耐，經醫師診斷為傷口感染所引起的組織壞死（tissue necrosis），他最有可能被下列何種細菌感染？",
    "o": [
     "傷寒沙門氏桿菌（Salmonella Typhi）",
     "鮑曼不動桿菌（Acinetobacter baumannii）",
@@ -117,10 +117,10 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "有關非密螺旋體（nontreponemal）及密螺旋體（treponemal）梅毒血清學試驗結果的判讀，下列敘述何者錯 誤？",
+   "q": "有關非密螺旋體（nontreponemal）及密螺旋體（treponemal）梅毒血清學試驗結果的判讀，下列敘述何者錯誤？",
    "o": [
     "有些紅斑性狼瘡（SLE）患者會出現長期非密螺旋體試驗偽陽性反應",
-    "愛滋病（AIDS）患者以密螺旋體試驗為陰性反應時，仍無法排除感染梅毒螺旋體（Treponema pallidum） 的可能性",
+    "愛滋病（AIDS）患者以密螺旋體試驗為陰性反應時，仍無法排除感染梅毒螺旋體（Treponema pallidum）的可能性",
     "患者的生殖器出現潰瘍時，若非密螺旋體試驗結果為陰性，則可排除梅毒螺旋體感染的可能",
     "監測治療梅毒過程，密螺旋體試驗相對於非密螺旋體試驗較不易受到治療的影響"
    ],
@@ -134,7 +134,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "q": "關於肺炎黴漿菌（Mycoplasma pneumoniae）所引起的肺炎，下列何者正確？",
    "o": [
     "患者可使用青黴素（penicillin）、頭芽孢素（cephalosporin）或萬古黴素（vancomycin）類抗生素治療",
-    "此菌具有P1黏附蛋白（P1 adhesin），能導致呼吸道中具有纖毛的上皮細胞（ciliated epithelial cells）遭致 破壞",
+    "此菌具有P1黏附蛋白（P1 adhesin），能導致呼吸道中具有纖毛的上皮細胞（ciliated epithelial cells）遭致破壞",
     "可將患者痰液以革蘭氏染色（Gram stain）後，進行顯微鏡觀察是否有分枝纖細狀桿菌",
     "可藉由吸入受感染鳥類的乾燥糞便或其呼吸道分泌物而得到感染"
    ],
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "巴西副球黴菌（Paracoccidioides brasiliensis） 酵母細胞之細胞壁中，下列那一種組成的含量和致病力最有 關？",
+   "q": "巴西副球黴菌（Paracoccidioides brasiliensis） 酵母細胞之細胞壁中，下列那一種組成的含量和致病力最有關？",
    "o": [
     "1,3-α-葡聚醣（1,3-α-glucan）",
     "1,3-β-葡聚醣（1,3-β-glucan）",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "有位感染Mycobacterium leprae（M. leprae）的病人前來就診，經過檢驗發現血液中對抗M. leprae的抗體效 價很高，而寄生在巨噬細胞內的M. leprae很多，臨床症狀顯示有嚴重的組織破壞，下列那種細胞的活化最有 可能與病人臨床症狀有關？",
+   "q": "有位感染Mycobacterium leprae（M. leprae）的病人前來就診，經過檢驗發現血液中對抗M. leprae的抗體效價很高，而寄生在巨噬細胞內的M. leprae很多，臨床症狀顯示有嚴重的組織破壞，下列那種細胞的活化最有可能與病人臨床症狀有關？",
    "o": [
     "第一型輔助性T細胞（TH1）",
     "第二型輔助性T細胞（TH2）",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "有一位免疫缺損的病患，他的吞噬細胞的細胞游走正常，吞噬細菌的能力也優良，但吞噬後無法將細菌殺死 而經常引起明顯的組織發炎反應。下列疾病何者合乎這個敘述？",
+   "q": "有一位免疫缺損的病患，他的吞噬細胞的細胞游走正常，吞噬細菌的能力也優良，但吞噬後無法將細菌殺死而經常引起明顯的組織發炎反應。下列疾病何者合乎這個敘述？",
    "o": [
     "白血球黏著缺損（leukocyte adhesion deficiency）",
     "慢性肉芽腫病（chronic granulomatous disease）",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "傳統補體路徑（classical complement pathways）早期之補體如C1，C2，C4缺乏時，會產生下列何種現 象？",
+   "q": "傳統補體路徑（classical complement pathways）早期之補體如C1，C2，C4缺乏時，會產生下列何種現象？",
    "o": [
     "影響到mannose-binding lectin之缺乏，易有兒童時期之感染",
     "無法清除immune complex，而有immune complex disease",
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "目前分析人類基因（variant alleles）與自體免疫疾病致病性之相關，是查出此基因在某自體免疫疾病病患者 中的存在比例，再與根據於一般族群之期望值做比較，而得到本基因（variant alleles）在自體免疫致病性之 「相對危險值」（relative risk）。目前查出有較高的「相對危險值」的基因類別為下列那一項？",
+   "q": "目前分析人類基因（variant alleles）與自體免疫疾病致病性之相關，是查出此基因在某自體免疫疾病病患者中的存在比例，再與根據於一般族群之期望值做比較，而得到本基因（variant alleles）在自體免疫致病性之「相對危險值」（relative risk）。目前查出有較高的「相對危險值」的基因類別為下列那一項？",
    "o": [
     "人類白血球抗原（human leukocyte antigens）基因",
     "GM-CSF基因",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "50餘歲女性出現多個關節腫脹、疼痛，主要在雙手近端指間關節（PIPs）、腕關節、膝關節等，檢查結果為 類風濕性關節炎（rheumatoid arthritis），其特性為何？",
+   "q": "50餘歲女性出現多個關節腫脹、疼痛，主要在雙手近端指間關節（PIPs）、腕關節、膝關節等，檢查結果為類風濕性關節炎（rheumatoid arthritis），其特性為何？",
    "o": [
     "為關節組織受侵犯，因自體免疫性淋巴細胞反應及自體免疫抗體所致",
     "因巨噬細胞功能低下所致之關節病變",
@@ -397,12 +397,12 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "目前使用單株抗體的生物製劑治療多種自體免疫病及其他多種疾病，都有長足的進步。不過這些單株抗體製 劑都要有擬人化（humanized）的步驟，才能用於人體。這個步驟為何？",
+   "q": "目前使用單株抗體的生物製劑治療多種自體免疫病及其他多種疾病，都有長足的進步。不過這些單株抗體製劑都要有擬人化（humanized）的步驟，才能用於人體。這個步驟為何？",
    "o": [
     "先與人類補體結合，是為擬人化步驟",
     "先通過存有移除型抗體（depleting antibodies）的介面做為純化步驟，才得到擬人化的單株抗體",
     "通過存有抗淋巴球球蛋白（anti-lymphocyte globulin）的介面做為純化步驟",
-    "將其他物種單株抗體基因的互補決定區域（complementary-determining regions, CDRs）部分，轉殖到人 類單株抗體基因的互補決定區域（CDRs）部分"
+    "將其他物種單株抗體基因的互補決定區域（complementary-determining regions, CDRs）部分，轉殖到人類單株抗體基因的互補決定區域（CDRs）部分"
    ],
    "a": 3,
    "exp": "✅ (D) 擬人化的做法是「只保留鼠源抗體的互補決定區（實際辨識抗原的部位），其餘框架與恆定區都換成人類序列」——如此既保有專一性，又大幅降低人抗鼠抗體反應與過敏風險（藥名字尾 -zumab 即代表擬人化）。\n❌ (A) 與補體結合不是製程，也無法降低免疫原性。\n❌ (B) 移除型抗體是治療用的概念，與抗體工程無關。\n❌ (C) 抗淋巴球球蛋白是免疫抑制製劑，不是純化介面。\n📚 出處：Janeway's Immunobiology, 10th ed., Ch. Manipulation of the Immune Response（Humanized monoclonal antibodies）。"
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "蘇先生因個人養身因素而食用醃漬蝸牛及生蝸牛多年，日前急診就醫因疑似腦炎或腦膜腦炎而住院，經脊髓 穿刺發現腦脊髓液（CSF）內有高數量白血球（1500/µL），並伴隨有嗜酸性白血球增多症 （eosinophilia）。依據上述結果，蘇先生最可能感染下列何種寄生蟲？",
+   "q": "蘇先生因個人養身因素而食用醃漬蝸牛及生蝸牛多年，日前急診就醫因疑似腦炎或腦膜腦炎而住院，經脊髓穿刺發現腦脊髓液（CSF）內有高數量白血球（1500/µL），並伴隨有嗜酸性白血球增多症 （eosinophilia）。依據上述結果，蘇先生最可能感染下列何種寄生蟲？",
    "o": [
     "旋毛蟲（Trichinella spiralis）",
     "廣節裂頭絛蟲（Diphyllobothrium latum）",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "下列有關曼氏血吸蟲（Schistosoma mansoni）感染之敘述，那些是錯誤的？①可由糞便檢查到具尾刺 （terminal spine）的蟲卵而確診 ②病患在慢性感染期較易引起左葉肝臟腫大 ③病患可能因生食水螺，其 囊幼（metacercaria）進入體內而感染",
+   "q": "下列有關曼氏血吸蟲（Schistosoma mansoni）感染之敘述，那些是錯誤的？①可由糞便檢查到具尾刺（terminal spine）的蟲卵而確診 ②病患在慢性感染期較易引起左葉肝臟腫大 ③病患可能因生食水螺，其囊幼（metacercaria）進入體內而感染",
    "o": [
     "僅①②",
     "僅①③",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "病例對照研究中，吸菸對口腔癌發生之勝算比值（odds ratio）為 2.0 倍。若健康對照個案之中有 25% 個案 吸菸，則 400 名罹患口腔癌病患之中有多少名病患吸菸？",
+   "q": "病例對照研究中，吸菸對口腔癌發生之勝算比值（odds ratio）為 2.0 倍。若健康對照個案之中有 25% 個案吸菸，則 400 名罹患口腔癌病患之中有多少名病患吸菸？",
    "o": [
     "100",
     "160",
@@ -677,7 +677,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "社會流行病學強調疾病多層次的社會機制，研究設計時常需同時考慮「個體」與「群體」分析單位。此種同 時考慮「個體」與「群體」的研究設計，可以避免下述何種研究上的謬誤或偏誤？",
+   "q": "社會流行病學強調疾病多層次的社會機制，研究設計時常需同時考慮「個體」與「群體」分析單位。此種同時考慮「個體」與「群體」的研究設計，可以避免下述何種研究上的謬誤或偏誤？",
    "o": [
     "辛普森詭論（Simpson’s paradox）",
     "生態謬誤（ecological fallacy）",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "依全民健康保險法第48條之規定，保險對象有下列情形之一者，免依全民健康保險法規定自行負擔費用，下 列何者不在此範圍內？",
+   "q": "依全民健康保險法第48條之規定，保險對象有下列情形之一者，免依全民健康保險法規定自行負擔費用，下列何者不在此範圍內？",
    "o": [
     "重大傷病",
     "分娩",
@@ -719,7 +719,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 51,
    "pt": 1,
    "type": "single",
-   "q": "下列何種藥物作用於dihydroorotate dehydrogenase而抑制pyrimidine合成，用於類風濕性關節炎 （rheumatoid arthritis）治療？",
+   "q": "下列何種藥物作用於dihydroorotate dehydrogenase而抑制pyrimidine合成，用於類風濕性關節炎（rheumatoid arthritis）治療？",
    "o": [
     "leflunomide",
     "mycophenolic acid",
@@ -752,7 +752,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
     "會使骨質疏鬆症（osteoporosis）惡化",
     "會增加子宮內膜癌（endometrial carcinoma）發生的機率",
     "會誘發熱潮紅（hot flushes）的產生",
-    "會增加血漿中低密度脂蛋白膽固醇（low-density lipoprotein cholesterol; LDL）和減少高密度脂蛋白膽固醇 （high-density lipoprotein cholesterol; HDL）濃度"
+    "會增加血漿中低密度脂蛋白膽固醇（low-density lipoprotein cholesterol; LDL）和減少高密度脂蛋白膽固醇（high-density lipoprotein cholesterol; HDL）濃度"
    ],
    "a": 1,
    "exp": "✅ (B) 單獨使用雌激素（未加黃體素）會持續刺激子宮內膜增生，明顯提高子宮內膜癌的風險——因此有子宮的婦女必須合併黃體素。\n❌ (A) 雌激素抑制破骨細胞活性，是「改善」而非惡化骨質疏鬆。\n❌ (C) 熱潮紅正是雌激素缺乏造成的症狀，補充雌激素是為了「治療」它。\n❌ (D) 雌激素的作用方向相反：降低低密度脂蛋白、提高高密度脂蛋白（但也提高三酸甘油酯與血栓風險）。\n📚 出處：Katzung Basic & Clinical Pharmacology, 15th ed., Ch. The Gonadal Hormones & Inhibitors。"
@@ -887,7 +887,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 63,
    "pt": 1,
    "type": "single",
-   "q": "下列抗癌藥物中何者號稱為紡錘體的毒藥（mitotic spindle poison），讓紡錘絲之tubulin穩定聚合不易散 去，進而破壞有絲分裂（mitosis）過程？",
+   "q": "下列抗癌藥物中何者號稱為紡錘體的毒藥（mitotic spindle poison），讓紡錘絲之tubulin穩定聚合不易散去，進而破壞有絲分裂（mitosis）過程？",
    "o": [
     "busulfan",
     "cisplatin",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "下列治療血脂異常（dyslipidemia）的藥物，何者是透過抑制腸道NPC1L1 sterol transporter，而減少膽固醇 （cholesterol）的吸收？",
+   "q": "下列治療血脂異常（dyslipidemia）的藥物，何者是透過抑制腸道NPC1L1 sterol transporter，而減少膽固醇（cholesterol）的吸收？",
    "o": [
     "cholestyramine",
     "gemfibrozil",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "一位 60歲的婦人患有第一型糖尿病已逾40年，餐後常有嚴重的胃部脹氣，經診斷後確認為糖尿病併發的胃 癱軟無力 （gastroparesis）。下列何者為可用來治療此症狀的prokinetic藥物？",
+   "q": "一位 60歲的婦人患有第一型糖尿病已逾40年，餐後常有嚴重的胃部脹氣，經診斷後確認為糖尿病併發的胃癱軟無力 （gastroparesis）。下列何者為可用來治療此症狀的prokinetic藥物？",
    "o": [
     "alosetron",
     "metoclopramide",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "有位20歲的大學生因服用過量的藥品，引發癲癇而被送到急診部，她的室友描述該生曾經口服某種藥物會造 成失眠。下列何者被用來治療氣喘病人的氣管痙孿，且易引發失眠及癲癇？",
+   "q": "有位20歲的大學生因服用過量的藥品，引發癲癇而被送到急診部，她的室友描述該生曾經口服某種藥物會造成失眠。下列何者被用來治療氣喘病人的氣管痙孿，且易引發失眠及癲癇？",
    "o": [
     "ipratropium",
     "theophylline",
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "有位病人因下肢趾頭關節處腫脹疼痛無法行走，被送至醫院急診室，經抽血檢查發現是xanthine oxidase活 性極高所引起的痛風，醫師做了緊急處理緩解後，建議病人服用下列何種藥物控制尿酸濃度最為合適？",
+   "q": "有位病人因下肢趾頭關節處腫脹疼痛無法行走，被送至醫院急診室，經抽血檢查發現是xanthine oxidase活性極高所引起的痛風，醫師做了緊急處理緩解後，建議病人服用下列何種藥物控制尿酸濃度最為合適？",
    "o": [
     "ibuprofen",
     "indomethacin",
@@ -1069,7 +1069,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "為了瞭解不同物質是否有助於上皮細胞的生長而進行一項實驗。在含有上皮細胞的細胞培養中，加入表皮細 胞生長因子（epidermal growth factor）時，它會與細胞表面的受器（receptor）結合，導致RAS蛋白活化， 造成轉錄因子（transcription factor）活化。上述實驗對上皮細胞的作用，主要是經由下列何種細胞內的途徑 進行？",
+   "q": "為了瞭解不同物質是否有助於上皮細胞的生長而進行一項實驗。在含有上皮細胞的細胞培養中，加入表皮細胞生長因子（epidermal growth factor）時，它會與細胞表面的受器（receptor）結合，導致RAS蛋白活化，造成轉錄因子（transcription factor）活化。上述實驗對上皮細胞的作用，主要是經由下列何種細胞內的途徑進行？",
    "o": [
     "Cyclic AMP",
     "Cyclin-dependent kinases",
@@ -1083,7 +1083,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "8歲男孩出現發燒、喉嚨痛症狀，身體檢查發現兩側頸部淋巴腺腫大，咽喉與扁桃腺發炎。常規血液檢查發 現白血球數上升，其中70%為淋巴細胞，淋巴細胞之中30%為非典型淋巴細胞。血中IgM嗜異性抗體（IgM heterophil antibody）與抗Epstein -Barr病毒IgM抗體呈陽性反應。此非典型淋巴細胞最可能是下列何種細 胞？",
+   "q": "8歲男孩出現發燒、喉嚨痛症狀，身體檢查發現兩側頸部淋巴腺腫大，咽喉與扁桃腺發炎。常規血液檢查發現白血球數上升，其中70%為淋巴細胞，淋巴細胞之中30%為非典型淋巴細胞。血中IgM嗜異性抗體（IgM heterophil antibody）與抗Epstein -Barr病毒IgM抗體呈陽性反應。此非典型淋巴細胞最可能是下列何種細胞？",
    "o": [
     "CD4陽性的T淋巴細胞",
     "CD8陽性的T淋巴細胞",
@@ -1139,7 +1139,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 81,
    "pt": 1,
    "type": "single",
-   "q": "60歲男性，因為車禍造成脾臟破裂失血，臨床表現皮膚乾燥、無尿、血壓下降，經手術、輸血及體液補充 後，症狀改善，在病程中所導致的器官變化，下列何者最易發生？",
+   "q": "60歲男性，因為車禍造成脾臟破裂失血，臨床表現皮膚乾燥、無尿、血壓下降，經手術、輸血及體液補充後，症狀改善，在病程中所導致的器官變化，下列何者最易發生？",
    "o": [
     "肝臟廣泛性壞死",
     "急性腎小管壞死",
@@ -1153,7 +1153,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 82,
    "pt": 1,
    "type": "single",
-   "q": "42歲女性突發呼吸困難、嘔吐、胸骨後疼痛並且延伸到上顎部。病人最後陷入意識不清及暈厥。影像學檢查 發現升主動脈（ascending aorta）中度擴張，內膜出現裂口（tear）。身體檢查顯示此病人身長高於同年齡 者，上肢水平長度亦大於身高。下列何者最能代表其主動脈病變？",
+   "q": "42歲女性突發呼吸困難、嘔吐、胸骨後疼痛並且延伸到上顎部。病人最後陷入意識不清及暈厥。影像學檢查發現升主動脈（ascending aorta）中度擴張，內膜出現裂口（tear）。身體檢查顯示此病人身長高於同年齡者，上肢水平長度亦大於身高。下列何者最能代表其主動脈病變？",
    "o": [
     "囊狀中膜變性併主動脈剝離",
     "嚴重粥狀硬化併動脈瘤",
@@ -1243,7 +1243,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
     "黃麴毒素（aflatoxin）是肝細胞癌的危險因子",
     "結節性再生性增生（nodular regenerative hyperplasia）中央有星狀的纖維化區域",
     "肝腺瘤（hepatic adenoma）可能破裂，造成腹腔內出血",
-    "肝母細胞瘤（hepatoblastoma）可出現間質分化（mesenchymal differentiation），例如類骨質，橫紋肌， 軟骨等成分"
+    "肝母細胞瘤（hepatoblastoma）可出現間質分化（mesenchymal differentiation），例如類骨質，橫紋肌，軟骨等成分"
    ],
    "a": 1,
    "exp": "✅ (B) 錯的是這一項：中央有星狀纖維疤痕的是「局部結節性增生（focal nodular hyperplasia）」；結節性再生性增生的特徵是肝臟瀰漫佈滿小結節「而幾乎沒有纖維化」，常造成非肝硬化性門脈高壓。\n❌ (A) 黃麴毒素造成 p53 第 249 密碼子突變，是肝細胞癌的重要危險因子。\n❌ (C) 肝腺瘤（與口服避孕藥、同化性類固醇相關）血流豐富且無包膜，可能破裂造成腹腔內大出血。\n❌ (D) 肝母細胞瘤的混合型可含類骨質、軟骨與橫紋肌等間質分化成分。\n📚 出處：Robbins and Cotran Pathologic Basis of Disease, 10th ed., Ch. Liver and Gallbladder（Benign hepatic neoplasms）。"
@@ -1280,7 +1280,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 91,
    "pt": 1,
    "type": "single",
-   "q": "45歲女性，有間歇性恥骨上方疼痛、頻尿、血尿及排尿疼痛。病理顯微變化可見膀胱黏膜有慢性潰瘍，膀胱 壁有慢性發炎細胞浸潤及纖維化。下列何者為最可能的診斷？",
+   "q": "45歲女性，有間歇性恥骨上方疼痛、頻尿、血尿及排尿疼痛。病理顯微變化可見膀胱黏膜有慢性潰瘍，膀胱壁有慢性發炎細胞浸潤及纖維化。下列何者為最可能的診斷？",
    "o": [
     "息肉狀膀胱炎",
     "濾泡性膀胱炎",
@@ -1336,7 +1336,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 95,
    "pt": 1,
    "type": "single",
-   "q": "30歲女性，最近幾天發覺右側乳頭有血樣分泌物而就醫。身體檢查發現乳頭並無凹陷，乳房皮膚亦無異常， 觸診時並未發現有腫塊存在，腋下淋巴結無腫大現象。她月經週期正常且以口服避孕藥避孕。她的乳房切片 檢查最可能出現何種形態變化？",
+   "q": "30歲女性，最近幾天發覺右側乳頭有血樣分泌物而就醫。身體檢查發現乳頭並無凹陷，乳房皮膚亦無異常，觸診時並未發現有腫塊存在，腋下淋巴結無腫大現象。她月經週期正常且以口服避孕藥避孕。她的乳房切片檢查最可能出現何種形態變化？",
    "o": [
     "乳突狀構造",
     "嗜中性白血球浸潤",
@@ -1350,7 +1350,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 96,
    "pt": 1,
    "type": "single",
-   "q": "8歲女童，有一小腦囊性腫瘤（cystic tumor），腫瘤細胞為（gliofibrillary acidic protein, GFAP）陽性之毛狀 星狀膠原細胞，細胞排列呈兩相型（biphasic pattern），下列敘述何者正確？",
+   "q": "8歲女童，有一小腦囊性腫瘤（cystic tumor），腫瘤細胞為（gliofibrillary acidic protein, GFAP）陽性之毛狀星狀膠原細胞，細胞排列呈兩相型（biphasic pattern），下列敘述何者正確？",
    "o": [
     "腫瘤生長迅速",
     "同類腫瘤亦常見於老年人的大腦",
@@ -1392,7 +1392,7 @@ window.APP_EXAM_PAPERS['doc-107-2-med2'] = {
    "n": 99,
    "pt": 1,
    "type": "single",
-   "q": "誤食農藥，造成呼吸困難，肺部彈性降低（low compliance），X光顯示瀰漫性肺陰影。其診斷最有可能 是：",
+   "q": "誤食農藥，造成呼吸困難，肺部彈性降低（low compliance），X光顯示瀰漫性肺陰影。其診斷最有可能是：",
    "o": [
     "成人呼吸窘迫症候群（ARDS）",
     "肺氣腫（pulmonary emphysema）",

@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "35歲女性，健檢發現血鈣偏低（2.05 mmol/L，參考值2.2～2.5），血清肌酸酐（creatinine, 0.6 mg/dL）、鈉 （139 mEq/L）及鉀（3.8 mEq/L）則在正常範圍。對於此病患之低血鈣（hypocalcemia）應優先安排下列評 估，但何者最不適當？",
+   "q": "35歲女性，健檢發現血鈣偏低（2.05 mmol/L，參考值2.2～2.5），血清肌酸酐（creatinine, 0.6 mg/dL）、鈉（139 mEq/L）及鉀（3.8 mEq/L）則在正常範圍。對於此病患之低血鈣（hypocalcemia）應優先安排下列評估，但何者最不適當？",
    "o": [
     "測血中白蛋白（albumin）及磷（phosphorus）濃度",
     "測血中副甲狀腺素（PTH）濃度",
@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "65歲女性病人，每日服用trichlormethiazide 4 mg控制血壓已10年。某日半夜病人因突發左踝劇痛而醒來，發覺 該處有明顯紅腫現象。醫師自該處抽取關節液化驗，發現有針狀或桿狀、強烈負雙折射性（negative birefringent）結晶，並有部分結晶被白血球吞噬。針對此病人急性關節發炎之處置，下列何種藥物治療最不恰 當？",
+   "q": "65歲女性病人，每日服用trichlormethiazide 4 mg控制血壓已10年。某日半夜病人因突發左踝劇痛而醒來，發覺該處有明顯紅腫現象。醫師自該處抽取關節液化驗，發現有針狀或桿狀、強烈負雙折射性（negative birefringent）結晶，並有部分結晶被白血球吞噬。針對此病人急性關節發炎之處置，下列何種藥物治療最不恰當？",
    "o": [
     "colchicine",
     "febuxostat",
@@ -75,7 +75,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 5,
    "pt": 1,
    "type": "single",
-   "q": "承上題，上述病人10年後某日突發右腰劇痛，上廁所發現有血尿現象。急診室醫師以超音波檢查發現病人兩側 腎臟中皆有結石，最大者直徑約1.2公分，但照一般X光片卻無法明顯看到結石。有關此病人結石之處置，下列 何種藥物治療最不恰當？",
+   "q": "承上題，上述病人10年後某日突發右腰劇痛，上廁所發現有血尿現象。急診室醫師以超音波檢查發現病人兩側腎臟中皆有結石，最大者直徑約1.2公分，但照一般X光片卻無法明顯看到結石。有關此病人結石之處置，下列何種藥物治療最不恰當？",
    "o": [
     "allopurinol",
     "potassium citrate",
@@ -94,7 +94,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
     "心導管檢查可用以確診及評估許多心血管疾病，但擇期性（elective）心導管仍有可能發生意外，包括＜ 0.1%心肌梗塞、0.01%中風、0.1%死亡等風險",
     "檢查中使用之顯影劑可能產生嚴重類過敏（anaphylactoid）反應，機率為0.1～0.2%",
     "顯影劑可能造成急性腎臟損傷，因此術前均應給與病人足夠輸液及N-acetylcysteine以降低風險",
-    "懷疑冠狀動脈心臟病之病人，於檢查前均應服用aspirin，但因心導管屬無菌操作，所以並不需預防性投與抗 生素"
+    "懷疑冠狀動脈心臟病之病人，於檢查前均應服用aspirin，但因心導管屬無菌操作，所以並不需預防性投與抗生素"
    ],
    "a": 2,
    "exp": "✅ (C) 術前均應給與足夠輸液及 N-乙醯半胱胺酸以降低腎損傷風險（錯誤）：靜脈輸液水化確有實證，但 N-乙醯半胱胺酸在大型隨機試驗（PRESERVE）中已證實無效，現行指引不再常規建議。\n❌ (A) 擇期心導管仍有心肌梗塞、中風、死亡等風險：正確，數量級與敘述相符。\n❌ (B) 顯影劑可能產生嚴重類過敏反應，機率約 0.1 至 0.2%：正確。\n❌ (D) 檢查前應服用阿斯匹靈，但不需預防性抗生素：正確，屬清潔的血管內操作。\n📚 出處：Weisbord 等，《New England Journal of Medicine》2018（PRESERVE trial）；美國心臟學院心導管臨床共識。"
@@ -105,10 +105,10 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "type": "single",
    "q": "下列有關冠狀動脈心臟病的藥物治療敘述，何者正確？",
    "o": [
-    "乙型交感神經阻斷劑（beta blocker）可減少心肌耗氧，因此可以減少心絞痛，甚至可以降低心肌梗塞後之死 亡率",
-    "鈣離子阻斷劑（calcium channel blocker）可以擴張冠狀動脈、增加心肌供血，因此短效型dihydropyridine類 鈣離子阻斷劑特別適用於無法耐受乙型交感神經阻斷劑（beta blocker）副作用的病人",
-    "阿斯匹靈（aspirin）為可逆性血小板cyclooxygenase抑制劑，減低血小板活化能力，冠狀動脈心臟病人常用 劑量為每日75～325 mg",
-    "有機硝酸鹽類（nitrate）經人體代謝後，可釋放一氧化氮（NO）與血管平滑肌adenylyl cyclase結合，造成血 管擴張"
+    "乙型交感神經阻斷劑（beta blocker）可減少心肌耗氧，因此可以減少心絞痛，甚至可以降低心肌梗塞後之死亡率",
+    "鈣離子阻斷劑（calcium channel blocker）可以擴張冠狀動脈、增加心肌供血，因此短效型dihydropyridine類鈣離子阻斷劑特別適用於無法耐受乙型交感神經阻斷劑（beta blocker）副作用的病人",
+    "阿斯匹靈（aspirin）為可逆性血小板cyclooxygenase抑制劑，減低血小板活化能力，冠狀動脈心臟病人常用劑量為每日75～325 mg",
+    "有機硝酸鹽類（nitrate）經人體代謝後，可釋放一氧化氮（NO）與血管平滑肌adenylyl cyclase結合，造成血管擴張"
    ],
    "a": 0,
    "exp": "✅ (A) 乙型交感神經阻斷劑可減少心肌耗氧、減少心絞痛，甚至降低心肌梗塞後之死亡率：正確，是少數同時改善症狀與預後的抗心絞痛藥物。\n❌ (B) 短效型二氫吡啶類特別適用於無法耐受乙型阻斷劑者：短效硝苯地平會引起反射性心搏過速而「增加」心肌梗塞風險，屬應避免的用法；要用也該選長效型。\n❌ (C) 阿斯匹靈為可逆性環氧合酶抑制劑：它是「不可逆」的乙醯化抑制，這正是低劑量即能維持整個血小板生命週期效果的原因。\n❌ (D) 一氧化氮與血管平滑肌的腺苷酸環化酶結合：一氧化氮活化的是「鳥苷酸」環化酶，提高環鳥苷單磷酸。\n📚 出處：Katzung《Basic & Clinical Pharmacology》第 15 版，抗心絞痛藥物章。"
@@ -117,12 +117,12 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 8,
    "pt": 1,
    "type": "single",
-   "q": "27歲男性病人與好友熬夜玩電玩，翌日清晨突然倒地急救，經119 EMT施行心肺復甦術，30分內送抵急診，中 間多次VT/VF並施行DC shock，到院後CPCR共50分及電擊5次，除了急救藥物使用之外，並在50分鐘內找心臟 外科醫師放置葉克膜。病況穩定後進行身體檢查，體溫35.4°C、HR：80/min、RR：20/min、BP：125/68 mmHg，聽診呈現心尖及lower left sternal border（LLSB）有grade 3/6 systolic murmur。緊急冠狀動脈血管攝影 顯示無冠狀動脈狹窄或血栓阻塞。心電圖跟心臟超音波如附圖所示。下列何者敘述錯誤？",
+   "q": "27歲男性病人與好友熬夜玩電玩，翌日清晨突然倒地急救，經119 EMT施行心肺復甦術，30分內送抵急診，中間多次VT/VF並施行DC shock，到院後CPCR共50分及電擊5次，除了急救藥物使用之外，並在50分鐘內找心臟外科醫師放置葉克膜。病況穩定後進行身體檢查，體溫35.4°C、HR：80/min、RR：20/min、BP：125/68 mmHg，聽診呈現心尖及lower left sternal border（LLSB）有grade 3/6 systolic murmur。緊急冠狀動脈血管攝影顯示無冠狀動脈狹窄或血栓阻塞。心電圖跟心臟超音波如附圖所示。下列何者敘述錯誤？",
    "o": [
     "這位病人的診斷是肥厚型心肌症（hypertrophic cardiomyopathy）",
     "因惡性心律不整可能復發，應考慮植入式心律去顫器﹙implantable cardioverter defibrillator, ICD﹚的置入",
-    "如果病人左心室出口阻塞的症狀嚴重，可以考慮心導管酒精消融（alcohol ablation）或是外科手術，要是還 是無法改善，可以考慮換心",
-    "除了考慮乙型交感神經阻斷劑（beta blocker），鈣離子阻斷劑（calcium channel blocker）等，還要增加利尿 劑的使用量，避免心臟衰竭"
+    "如果病人左心室出口阻塞的症狀嚴重，可以考慮心導管酒精消融（alcohol ablation）或是外科手術，要是還是無法改善，可以考慮換心",
+    "除了考慮乙型交感神經阻斷劑（beta blocker），鈣離子阻斷劑（calcium channel blocker）等，還要增加利尿劑的使用量，避免心臟衰竭"
    ],
    "a": 3,
    "exp": "✅ (D) 還要增加利尿劑的使用量，避免心臟衰竭（錯誤）：肥厚型心肌症的左心室腔小而僵硬，仰賴足夠的前負荷來維持心搏量；大量利尿會降低前負荷、加重左心室出口阻塞並可能誘發低血壓與昏厥，屬須極度謹慎的用藥。\n❌ (A) 診斷是肥厚型心肌症：正確，年輕人猝死、心尖與左下胸骨緣的收縮期雜音、冠狀動脈正常，加上心電圖與超音波所見，符合此診斷。\n❌ (B) 應考慮植入式心律去顫器：正確，已發生心室顫動屬次級預防的明確適應症。\n❌ (C) 出口阻塞嚴重可考慮酒精消融或手術，無效再考慮換心：正確。\n📚 出處：美國心臟學院／心臟學會《Guideline for the Diagnosis and Treatment of Patients With Hypertrophic Cardiomyopathy》2020。",
@@ -132,7 +132,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 9,
    "pt": 1,
    "type": "single",
-   "q": "一位65歲男性過去無任何病史，今日早上因突然胸悶合併心悸至急診，心跳每分鐘約130下，心電圖如附圖， 診斷為何？",
+   "q": "一位65歲男性過去無任何病史，今日早上因突然胸悶合併心悸至急診，心跳每分鐘約130下，心電圖如附圖，診斷為何？",
    "o": [
     "sinus tachycardia",
     "atrial tachycardia",
@@ -180,7 +180,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
     "急性心包膜炎的臨床分類主要包括fibrinous和effusive（serous or sanguineous）兩大類",
     "急性心包膜炎常見的症狀是以發燒為主，但罕見胸痛",
     "只有不到10%急性心包膜炎的病人在疾病過程中可以聽到friction rub",
-    "colchicine用於治療急性不明原因性心包膜炎（acute idiopathic pericarditis）病人的標準治療期程不可超過兩 週，否則轉變成慢性心包膜炎的機率會增加"
+    "colchicine用於治療急性不明原因性心包膜炎（acute idiopathic pericarditis）病人的標準治療期程不可超過兩週，否則轉變成慢性心包膜炎的機率會增加"
    ],
    "a": 0,
    "exp": "✅ (A) 急性心包膜炎的臨床分類主要包括纖維素性與滲出性（漿液性或血性）兩大類：正確，這是依病理形態的傳統分類方式。\n❌ (B) 常見症狀以發燒為主但罕見胸痛：胸痛才是最主要的症狀——尖銳、隨吸氣與平躺加劇、前傾可緩解。\n❌ (C) 只有不到 10% 的病人可聽到摩擦音：摩擦音相當常見（多數病人在病程中某個時點可聽到），是重要的診斷線索。\n❌ (D) colchicine 治療期程不可超過兩週：現行指引建議使用「三個月」，正是為了降低復發率。\n📚 出處：歐洲心臟學會《Guidelines for the Diagnosis and Management of Pericardial Diseases》。"
@@ -191,10 +191,10 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "type": "single",
    "q": "有關心衰竭的New York Heart Association Classification，下列何者當下的functional capacity是屬於class II？",
    "o": [
-    "一位24歲的大學畢業男性在兵役體檢的時候發現有主動脈瓣二葉畸形（bicuspid aortic valve），該位男性表 示之前在學校的籃球課表現並無異樣",
-    "一位45歲的魚市場搬運男工平常扛20公斤的魚貨從卡車走到倉庫的二樓都不需休息，但是兩週前心律不整發 生後扛15公斤樓梯走到一半就很喘，完全無法走上二樓",
-    "一位75歲的男性診斷有中度二尖瓣閉鎖不全。平時很少運動，每天頂多走到離家20公尺的便利商店買報紙。 最近1個禮拜腳漸漸腫起來，還是可以走到該便利商店買報紙，但是會覺得明顯比之前喘和累",
-    "一位50歲女性診斷有擴大型心肌症（dilated cardiomyopathy），平常可以躺平一覺睡到天亮，最近2個禮拜腳 漸漸腫起來，需要頭部墊兩個枕頭才有辦法躺下來睡"
+    "一位24歲的大學畢業男性在兵役體檢的時候發現有主動脈瓣二葉畸形（bicuspid aortic valve），該位男性表示之前在學校的籃球課表現並無異樣",
+    "一位45歲的魚市場搬運男工平常扛20公斤的魚貨從卡車走到倉庫的二樓都不需休息，但是兩週前心律不整發生後扛15公斤樓梯走到一半就很喘，完全無法走上二樓",
+    "一位75歲的男性診斷有中度二尖瓣閉鎖不全。平時很少運動，每天頂多走到離家20公尺的便利商店買報紙。最近1個禮拜腳漸漸腫起來，還是可以走到該便利商店買報紙，但是會覺得明顯比之前喘和累",
+    "一位50歲女性診斷有擴大型心肌症（dilated cardiomyopathy），平常可以躺平一覺睡到天亮，最近2個禮拜腳漸漸腫起來，需要頭部墊兩個枕頭才有辦法躺下來睡"
    ],
    "a": 2,
    "exp": "✅ (C) 75 歲男性中度二尖瓣閉鎖不全，仍能走到 20 公尺外的便利商店但明顯比之前喘和累：第二級的定義是「休息時無症狀，一般活動會引起症狀」；他仍可完成原本的日常活動，只是過程中出現症狀，正符合此級。\n❌ (A) 24 歲男性主動脈瓣二葉畸形、運動無異樣：一般活動完全無症狀，屬第一級。\n❌ (B) 45 歲搬運工扛 15 公斤上樓梯就喘到走不上去：這屬於「大於一般活動」的重度勞動受限，且對照他原本的體能，較符合第二級到第三級之間；但本題最典型且明確落在第二級的是選項 C 的情境。\n❌ (D) 50 歲擴大型心肌症需墊兩個枕頭才能躺下：出現端坐呼吸代表休息時已有症狀，屬第四級。\n📚 出處：紐約心臟學會（NYHA）心衰竭功能分級；Braunwald《Heart Disease》第 12 版。"
@@ -203,7 +203,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "一位78歲男性病患因心房顫動就診，該心律不整病史已有1年以上。過去有高血壓及糖尿病史，最近有呼吸困 難與腳部水腫；心臟超音波左心射出分率29%。無心肌梗塞、中風或周邊血管阻塞疾病病史。估算其 CHA₂DS₂-VASc score，該病患之分數為：",
+   "q": "一位78歲男性病患因心房顫動就診，該心律不整病史已有1年以上。過去有高血壓及糖尿病史，最近有呼吸困難與腳部水腫；心臟超音波左心射出分率29%。無心肌梗塞、中風或周邊血管阻塞疾病病史。估算其 CHA₂DS₂-VASc score，該病患之分數為：",
    "o": [
     "2",
     "3",
@@ -217,7 +217,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "44歲女性，體檢發現B型肝炎帶原後有定期追蹤，目前AST及ALT正常，HBeAg陰性，anti-HBe陽性。她的媽 媽與哥哥也是B肝帶原，家族中一位阿姨得到肝細胞癌。下列敘述何者正確？",
+   "q": "44歲女性，體檢發現B型肝炎帶原後有定期追蹤，目前AST及ALT正常，HBeAg陰性，anti-HBe陽性。她的媽媽與哥哥也是B肝帶原，家族中一位阿姨得到肝細胞癌。下列敘述何者正確？",
    "o": [
     "患者體內已無B型肝炎病毒",
     "患者目前處於B型肝炎自然病程中之「免疫耐受期（immune tolerance phase）」",
@@ -231,7 +231,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "曉華健康檢查發現bilirubin total/direct 為3.6/2.5 mg/dL，但alkaline phosphatase（ALP）、 γ-glutamyl transpeptidase（GGT）、aspartate aminotransferase（AST）、alanine aminotransferase（ALT）皆正常。下列疾 病何者最有可能？",
+   "q": "曉華健康檢查發現bilirubin total/direct 為3.6/2.5 mg/dL，但alkaline phosphatase（ALP）、 γ-glutamyl transpeptidase（GGT）、aspartate aminotransferase（AST）、alanine aminotransferase（ALT）皆正常。下列疾病何者最有可能？",
    "o": [
     "Crigler-Najjar syndrome",
     "Gilbert's syndrome",
@@ -248,9 +248,9 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "q": "關於直腸肛門口的疾病，下列敘述何者錯誤？",
    "o": [
     "生產時骨盆底受傷、失智、腦瘤、中風、重症肌無力或是腸躁症的患者比較容易會有大便失禁",
-    "大便失禁的治療可以給與高纖飲食、糞便體積增加劑（bulking agent）及止瀉劑。或用生物回饋的方式來做 復健治療",
-    "痔瘡突出需要用手動的方式才能推回去屬於第四級痔瘡，可以給與高纖食物，含類固醇的塞劑以及考慮手術 治療",
-    "肛門直腸膿瘍常發生在免疫低下的患者（如糖尿病、血液疾病及HIV陽性的患者）。標準的治療是要切開膿 瘍引流"
+    "大便失禁的治療可以給與高纖飲食、糞便體積增加劑（bulking agent）及止瀉劑。或用生物回饋的方式來做復健治療",
+    "痔瘡突出需要用手動的方式才能推回去屬於第四級痔瘡，可以給與高纖食物，含類固醇的塞劑以及考慮手術治療",
+    "肛門直腸膿瘍常發生在免疫低下的患者（如糖尿病、血液疾病及HIV陽性的患者）。標準的治療是要切開膿瘍引流"
    ],
    "a": 2,
    "exp": "✅ (C) 需用手推回去屬於第四級痔瘡（錯誤）：需要「手動復位」的是第三級；第四級的定義是脫垂後「無法」推回（持續脫出），常需手術處理。\n❌ (A) 骨盆底受傷、失智、腦瘤、中風、重症肌無力或腸躁症較易大便失禁：正確，涵蓋結構性與神經肌肉性原因。\n❌ (B) 治療可給高纖飲食、糞便體積增加劑、止瀉劑或生物回饋：正確。\n❌ (D) 肛門直腸膿瘍常見於免疫低下者，標準治療是切開引流：正確。\n📚 出處：美國結直腸外科醫學會（ASCRS）痔瘡處置臨床指引。"
@@ -273,7 +273,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "一位78歲男性，平時抽菸每日兩包已有五十年、每日睡前喜歡喝烈酒才能入睡。最近因吞嚥困難來到診間求 診，胃鏡檢查及切片診斷為食道鱗狀上皮細胞癌。下列敘述何者錯誤？",
+   "q": "一位78歲男性，平時抽菸每日兩包已有五十年、每日睡前喜歡喝烈酒才能入睡。最近因吞嚥困難來到診間求診，胃鏡檢查及切片診斷為食道鱗狀上皮細胞癌。下列敘述何者錯誤？",
    "o": [
     "喝酒與抽菸為食道鱗狀上皮細胞癌發生之危險因子",
     "病人同時也是口咽癌的高危險群",
@@ -287,7 +287,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "一位67歲B型肝炎及肝硬化之男性病人，因吐血來到急診，內視鏡下可見食道靜脈瘤正在出血。下列敘述何 者錯誤？",
+   "q": "一位67歲B型肝炎及肝硬化之男性病人，因吐血來到急診，內視鏡下可見食道靜脈瘤正在出血。下列敘述何者錯誤？",
    "o": [
     "食道靜脈瘤出血可以內視鏡結紮術進行止血",
     "靜脈注射血管活性藥物包括terlipressin及octreotide，對食道靜脈瘤出血之止血有幫助",
@@ -319,7 +319,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "o": [
     "射頻消融術（radiofrequency ablation, RFA）並不是一種根除性的治療",
     "經動脈化學栓塞（transarterial chemoembolization, TACE）的療效與開刀差不多",
-    "由於肝細胞癌併發肝門靜脈主幹侵犯（main portal vein thrombosis）對於開刀或栓塞（TACE）的效果都不 佳，因此建議做肝臟移植",
+    "由於肝細胞癌併發肝門靜脈主幹侵犯（main portal vein thrombosis）對於開刀或栓塞（TACE）的效果都不佳，因此建議做肝臟移植",
     "對於肝細胞癌的治療，除了腫瘤外，也要考慮到肝臟本身的情況（如：肝硬化、病毒性肝炎）"
    ],
    "a": 3,
@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "58歲男性，高血壓已10年，無噁心、嘔吐，走路及一般日常生活不喘，下肢無水腫，腎臟功能持續惡化，腎 絲球過濾率（eGFR）降至11 mL/min/1.73 m²、血色素11.3 g/dL、血壓128/80 mmHg，使用兩種降壓藥，血 HCO₃⁻ 22 mEq/L、血P 3.5 mg/dL、血K⁺ 4.5 mEq/L，現階段下列何種治療或策略對病人日後的存活率最沒有 助益？",
+   "q": "58歲男性，高血壓已10年，無噁心、嘔吐，走路及一般日常生活不喘，下肢無水腫，腎臟功能持續惡化，腎絲球過濾率（eGFR）降至11 mL/min/1.73 m²、血色素11.3 g/dL、血壓128/80 mmHg，使用兩種降壓藥，血 HCO₃⁻ 22 mEq/L、血P 3.5 mg/dL、血K⁺ 4.5 mEq/L，現階段下列何種治療或策略對病人日後的存活率最沒有助益？",
    "o": [
     "維持目前血色素濃度",
     "持續控制血壓",
@@ -357,7 +357,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "48歲男性，末期腎病病人，無糖尿病病史和家族史，接受血液透析治療2年後，接受親屬腎臟移植。術後移植 腎功能正常，血中creatinine下降至0.8 mg/dL，但飯前血糖多次檢測皆高於200 mg/dL，下列何種藥物與其血糖 升高最有關係？",
+   "q": "48歲男性，末期腎病病人，無糖尿病病史和家族史，接受血液透析治療2年後，接受親屬腎臟移植。術後移植腎功能正常，血中creatinine下降至0.8 mg/dL，但飯前血糖多次檢測皆高於200 mg/dL，下列何種藥物與其血糖升高最有關係？",
    "o": [
     "cyclosporine",
     "tacrolimus",
@@ -399,7 +399,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "下列何項處置無助於減緩自體顯性多囊性腎臟病（autosomal dominant polycystic kidney disease, ADPKD）病人 的腎功能惡化？",
+   "q": "下列何項處置無助於減緩自體顯性多囊性腎臟病（autosomal dominant polycystic kidney disease, ADPKD）病人的腎功能惡化？",
    "o": [
     "第一線使用鈣離子阻斷劑，控制血壓在140/90 mmHg之下，在腎功能不良下，收縮壓儘量控制小於110 mmHg",
     "如果有囊泡感染的狀況，使用lipid-soluble antibiotics，如：trimethoprim-sulfamethoxazole、quinolones、 chloramphenicol，因為囊泡穿透性較佳，效果較好，常需要使用四星期以上",
@@ -511,7 +511,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "一位35歲婦女，因右側乳房有一腫塊，後接受切除切片證實為estrogen receptor（ER）陽性、progesterone receptor（PR）陽性、HER2陽性（組織免疫染色3+）之侵襲性乳癌，與主治醫師討論後，病人決定接受右側 乳房保留手術和前哨淋巴結切片手術，其最後病理檢體證實腫瘤為直徑3公分，腋下淋巴結2顆轉移之侵襲性 乳癌，下列何者術後輔助治療對降低病人乳癌局部及遠處轉移之效果最好？",
+   "q": "一位35歲婦女，因右側乳房有一腫塊，後接受切除切片證實為estrogen receptor（ER）陽性、progesterone receptor（PR）陽性、HER2陽性（組織免疫染色3+）之侵襲性乳癌，與主治醫師討論後，病人決定接受右側乳房保留手術和前哨淋巴結切片手術，其最後病理檢體證實腫瘤為直徑3公分，腋下淋巴結2顆轉移之侵襲性乳癌，下列何者術後輔助治療對降低病人乳癌局部及遠處轉移之效果最好？",
    "o": [
     "anthracycline為主化學治療，加上抗賀爾蒙治療以及放射線治療",
     "紫杉醇為主化學治療，加上抗賀爾蒙治療和放射線治療",
@@ -525,7 +525,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "針對原發部位不明轉移腺癌（adenocarcinoma of unknown primary）之病人，臨床醫師可藉由組織學染色之一 系列流程，來鑑別可能之原發腺癌，下列敘述何者錯誤？",
+   "q": "針對原發部位不明轉移腺癌（adenocarcinoma of unknown primary）之病人，臨床醫師可藉由組織學染色之一系列流程，來鑑別可能之原發腺癌，下列敘述何者錯誤？",
    "o": [
     "若CK（cytokeratin）7+，CK20+：可以幫助診斷卵巢癌或胰臟癌",
     "若CK（cytokeratin）7+，CK20-：可以幫助診斷子宮內膜癌或肺癌",
@@ -539,7 +539,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "某些癌症的治療可能與某些second malignancies的發生相關。下列有關癌症治療與second malignancy的組合， 何者最不恰當？",
+   "q": "某些癌症的治療可能與某些second malignancies的發生相關。下列有關癌症治療與second malignancy的組合，何者最不恰當？",
    "o": [
     "topoisomerase inhibitors；acute lymphoblastic leukemia associated with deletions in chromosome 5 or 7",
     "tamoxifen；endometrial cancer",
@@ -553,10 +553,10 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "胃的惡性腫瘤中，腺癌（adenocarcinoma）約占85%。其餘15%非腺癌的胃的惡性腫瘤中，下列敘述何者正 確？",
+   "q": "胃的惡性腫瘤中，腺癌（adenocarcinoma）約占85%。其餘15%非腺癌的胃的惡性腫瘤中，下列敘述何者正確？",
    "o": [
     "胃的淋巴瘤（lymphoma）中，T-cell origin遠多於B-cell origin",
-    "局限於胃部的mucosa-associated lymphoid tissue（MALT）lymphoma第一線治療為清除Helicobacter pylori的抗 生素治療",
+    "局限於胃部的mucosa-associated lymphoid tissue（MALT）lymphoma第一線治療為清除Helicobacter pylori的抗生素治療",
     "局限於胃部的leiomyosarcoma治療首選（treatment of choice）是化學治療合併放射治療",
     "胃的gastrointestinal stromal tumor（GIST）若轉移至肝臟，應考慮組合式化學治療"
    ],
@@ -584,8 +584,8 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "q": "關於癌症預防的敘述，下列何者錯誤？",
    "o": [
     "B型肝炎疫苗能預防因為慢性B型肝炎病毒感染導致的肝炎、肝細胞癌",
-    "如果先前未被某一型的人類乳突病毒感染過，接受該型人類乳突病毒疫苗，能預防該型人類乳突病毒感染的 持續感染",
-    "如果先前未被某一型的人類乳突病毒感染過，接受該型人類乳突病毒疫苗，能預防該型人類乳突病毒感染所 造成的癌前病變",
+    "如果先前未被某一型的人類乳突病毒感染過，接受該型人類乳突病毒疫苗，能預防該型人類乳突病毒感染的持續感染",
+    "如果先前未被某一型的人類乳突病毒感染過，接受該型人類乳突病毒疫苗，能預防該型人類乳突病毒感染所造成的癌前病變",
     "人類乳突病毒疫苗接種過後可有終生免疫效果"
    ],
    "a": 3,
@@ -600,7 +600,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
     "血小板無核，也無RNA，因此沒有合成蛋白質的能力",
     "正常的血小板之直徑約1～5 μm，平均在血液中的存活期約7～10天",
     "血小板的GPIb-IX-V複合體，對血小板之黏附（adhesion）與血小板之活化非常重要",
-    "在急性冠狀動脈症候群（acute coronary syndrome）的病人血液中，其血小板彼此之間，以及血小板與白血 球之間的交互作用均增強"
+    "在急性冠狀動脈症候群（acute coronary syndrome）的病人血液中，其血小板彼此之間，以及血小板與白血球之間的交互作用均增強"
    ],
    "a": 0,
    "exp": "✅ (A) 血小板無核也無核糖核酸，因此沒有合成蛋白質的能力（錯誤）：血小板雖無細胞核，卻保留了來自巨核細胞的信使核糖核酸與核糖體，具備一定的蛋白質合成能力（活化後可新合成組織因子等蛋白）。\n❌ (B) 直徑約 1～5 μm、存活期約 7～10 天：正確。\n❌ (C) GPIb-IX-V 複合體對黏附與活化非常重要：正確，它是馮威里氏因子的受體，其缺陷造成 Bernard-Soulier 症候群。\n❌ (D) 急性冠心症病人的血小板間及血小板與白血球間交互作用增強：正確。\n📚 出處：Williams《Hematology》第 10 版，血小板生理章。"
@@ -612,9 +612,9 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "q": "下列有關造血幹細胞移植（hematopoietic stem cell transplantation）的敘述，何者最不恰當？",
    "o": [
     "一位病人若有n個同父同母的兄弟姊妹，則可以找到至少一位HLA全合的兄弟姊妹的機率是1-(0.75)^n",
-    "進行異體造血幹細胞移植（allogeneic hematopoietic stem cell transplantation），若是ABO血型不相合，通常 在移植前的免疫抑制劑的劑量必須增加或是進行recipient之脾臟切除",
+    "進行異體造血幹細胞移植（allogeneic hematopoietic stem cell transplantation），若是ABO血型不相合，通常在移植前的免疫抑制劑的劑量必須增加或是進行recipient之脾臟切除",
     "自體造血幹細胞移植（autologous hematopoietic stem cell transplantation）並無graft-versus-host disease（GVHD）或是graft rejection的風險",
-    "周邊血液中，在施打granulocyte colony-stimulating factor（G-CSF）數天之後，也可能收集到足夠的造血幹細 胞進行移植。若是收集的數量不足，施打plerixafor（一種CXCR4的拮抗劑），可以幫助收集到更多的造血 幹細胞"
+    "周邊血液中，在施打granulocyte colony-stimulating factor（G-CSF）數天之後，也可能收集到足夠的造血幹細胞進行移植。若是收集的數量不足，施打plerixafor（一種CXCR4的拮抗劑），可以幫助收集到更多的造血幹細胞"
    ],
    "a": 1,
    "exp": "✅ (B) 若 ABO 血型不相合，通常在移植前須增加免疫抑制劑劑量或切除受贈者脾臟（最不恰當）：造血幹細胞移植的關鍵配對是「人類白血球抗原」而非 ABO；血型不合可透過移除移植物中的紅血球或血漿來處理，不需要加強免疫抑制或切脾（那是實體器官移植中血型不合的作法）。\n❌ (A) 有 n 個同胞則至少一位全合的機率為 1−(0.75)ⁿ：正確，每位同胞全合的機率為四分之一。\n❌ (C) 自體移植無移植物對抗宿主疾病或排斥風險：正確。\n❌ (D) 施打顆粒球群落刺激因子後可收集周邊幹細胞，不足時可用 plerixafor：正確。\n📚 出處：Williams《Hematology》第 10 版，造血幹細胞移植章。"
@@ -623,7 +623,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "慢性淋巴性白血病（chronic lymphocytic leukemia, CLL）的病人，具有下列何種的染色體變異，有較佳的預 後？",
+   "q": "慢性淋巴性白血病（chronic lymphocytic leukemia, CLL）的病人，具有下列何種的染色體變異，有較佳的預後？",
    "o": [
     "del(13)(q14.3)",
     "del(11)(q22.3)",
@@ -679,7 +679,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 48,
    "pt": 1,
    "type": "single",
-   "q": "63歲男性病人，因運動時呼吸困難前來就診，肺功能檢查顯示TLC 70%預測值，FEV₁/FVC 80%，最大吸氣壓 力（maximal inspiratory pressure）55%預測值，下列何者為最有可能之診斷？",
+   "q": "63歲男性病人，因運動時呼吸困難前來就診，肺功能檢查顯示TLC 70%預測值，FEV₁/FVC 80%，最大吸氣壓力（maximal inspiratory pressure）55%預測值，下列何者為最有可能之診斷？",
    "o": [
     "慢性阻塞性肺病",
     "肥胖症",
@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "因為丈夫罹患isoniazid抗藥性的開放性肺結核而接受接觸者檢查的33歲女性，她的胸部X光檢查正常但丙型干 擾素血液測驗（interferon-γ release assay）為陽性。下列何者為此女性最適合的潛伏結核感染治療處方？",
+   "q": "因為丈夫罹患isoniazid抗藥性的開放性肺結核而接受接觸者檢查的33歲女性，她的胸部X光檢查正常但丙型干擾素血液測驗（interferon-γ release assay）為陽性。下列何者為此女性最適合的潛伏結核感染治療處方？",
    "o": [
     "9個月的每日一次isoniazid治療",
     "2個月的rifampin及pyrazinamide治療",
@@ -725,7 +725,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "o": [
     "胸痛為Wells' clinical prediction rule臨床診斷準則項目之一",
     "plasma D-dimer test對急性肺栓塞的診斷有極高敏感度（sensitivity）與專一性（specificity）",
-    "經靜脈或皮下注射的抗凝劑，如低分子量肝素（low-molecular-weight heparin），應持續使用5天以上，並維 持international normalized ratio在2.0～3.0之間至少連續2天",
+    "經靜脈或皮下注射的抗凝劑，如低分子量肝素（low-molecular-weight heparin），應持續使用5天以上，並維持international normalized ratio在2.0～3.0之間至少連續2天",
     "嚴重肺栓塞病人最常見的死因為右心室衰竭所導致的心因性休克"
    ],
    "a": 3,
@@ -833,7 +833,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "有關中心靜脈導管相關血流感染之預防措施組合（bundle），包括下列那些項目：①參與導管及置放照護人 員需接受教育訓練 ②中心導管置入時使用最大無菌面防護（maximal barrier precaution） ③皮膚消毒使用 含有chlorhexidine的抗菌液 ④常規每兩週更換中心靜脈導管",
+   "q": "有關中心靜脈導管相關血流感染之預防措施組合（bundle），包括下列那些項目：①參與導管及置放照護人員需接受教育訓練 ②中心導管置入時使用最大無菌面防護（maximal barrier precaution） ③皮膚消毒使用含有chlorhexidine的抗菌液 ④常規每兩週更換中心靜脈導管",
    "o": [
     "①②③④",
     "僅①②③",
@@ -847,7 +847,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "血液幹細胞移植後使用一年trimethoprim-sulfamethoxazole（TMP-SMX）預防，可以減少的致病原感染，下列 何者最不適當？",
+   "q": "血液幹細胞移植後使用一年trimethoprim-sulfamethoxazole（TMP-SMX）預防，可以減少的致病原感染，下列何者最不適當？",
    "o": [
     "Listeria monocytogenes",
     "Nocardia spp.",
@@ -861,7 +861,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "對於年紀3個月以下嬰兒、55歲以上民眾及細胞媒介免疫（cell-mediated immunity）缺損病人感染細菌性腦膜 炎時，要考慮針對革蘭氏陽性桿菌Listeria monocytogenes的治療，應以下列何種藥物為首選？",
+   "q": "對於年紀3個月以下嬰兒、55歲以上民眾及細胞媒介免疫（cell-mediated immunity）缺損病人感染細菌性腦膜炎時，要考慮針對革蘭氏陽性桿菌Listeria monocytogenes的治療，應以下列何種藥物為首選？",
    "o": [
     "ceftriaxone",
     "ampicillin",
@@ -875,7 +875,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "35歲病人因為出現兩天的尿道分泌物與灼熱疼痛感就醫，沒有符合腸胃感染的腹瀉病徵。經檢測診斷為non- gonococcal urethritis，治癒大約四週後，出現膝、踝和薦椎部等關節炎，同時併有結膜炎（conjunctivitis）與 葡萄膜炎（uveitis）、手掌與腳部丘疹。下列敘述何者錯誤？",
+   "q": "35歲病人因為出現兩天的尿道分泌物與灼熱疼痛感就醫，沒有符合腸胃感染的腹瀉病徵。經檢測診斷為non- gonococcal urethritis，治癒大約四週後，出現膝、踝和薦椎部等關節炎，同時併有結膜炎（conjunctivitis）與葡萄膜炎（uveitis）、手掌與腳部丘疹。下列敘述何者錯誤？",
    "o": [
     "病人發生staphylococcal infective endocarditis和septic arthritis",
     "病人發生reactive arthritis",
@@ -917,7 +917,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "65歲男性病人抽菸30年，因慢性阻塞性肺病在門診追蹤多年，此次肺炎經抗生素治療後順利出院，則針對肺 炎的預防治療中，下列何者錯誤？",
+   "q": "65歲男性病人抽菸30年，因慢性阻塞性肺病在門診追蹤多年，此次肺炎經抗生素治療後順利出院，則針對肺炎的預防治療中，下列何者錯誤？",
    "o": [
     "戒菸",
     "若之前沒有打疫苗，可建議接種肺炎鏈球菌疫苗",
@@ -987,7 +987,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "關於敏感度（sensitivity）、特異度（specificity）、陽性預測值（positive predictive value）及陰性預測值 （negative predictive value）的定義，下列何者正確？",
+   "q": "關於敏感度（sensitivity）、特異度（specificity）、陽性預測值（positive predictive value）及陰性預測值（negative predictive value）的定義，下列何者正確？",
    "o": [
     "敏感度是「罹患疾病且檢驗為陽性者的比率」",
     "特異度是「罹患疾病且檢驗為陰性者的比率」",
@@ -1015,7 +1015,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "根據美國2003年聯邦醫療保險Medicare的統計資料及Barbara Starfield針對基層醫療的研究，下列敘述何者最 不恰當？",
+   "q": "根據美國2003年聯邦醫療保險Medicare的統計資料及Barbara Starfield針對基層醫療的研究，下列敘述何者最不恰當？",
    "o": [
     "專科醫師（specialists）所占比例越高，照護品質越高，醫療花費越高",
     "全科醫師（generalists）所占比例越高，照護品質越高，醫療花費越低",
@@ -1100,7 +1100,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "65歲陳先生有高血壓、糖尿病之病史。晚上睡到一半忽然覺得胸部劇烈壓迫性疼痛合併有冒冷汗、呼吸急促 的症狀。家人迅速將他送醫治療，到院時意識清楚，體溫正常，呼吸24/min，心跳72/min，血壓80/54 mmHg，心電圖顯示Lead II、Lead III 和aVF 有ST-segment 上升大於 2 mm的現象。最可能的診斷為下列何 者？",
+   "q": "65歲陳先生有高血壓、糖尿病之病史。晚上睡到一半忽然覺得胸部劇烈壓迫性疼痛合併有冒冷汗、呼吸急促的症狀。家人迅速將他送醫治療，到院時意識清楚，體溫正常，呼吸24/min，心跳72/min，血壓80/54 mmHg，心電圖顯示Lead II、Lead III 和aVF 有ST-segment 上升大於 2 mm的現象。最可能的診斷為下列何者？",
    "o": [
     "肺栓塞（pulmonary embolism）",
     "主動脈剝離（aortic dissection）",
@@ -1114,7 +1114,7 @@ window.APP_EXAM_PAPERS['doc-112-2-med3'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "一位年輕男性發生車禍被救護車送至急診室，醫師判斷必須立即動手術，否則恐有生命危險，但該病人已經 意識不清，身上亦未攜帶任何證件可證明身分或聯絡家人，醫院應如何處理該狀況？",
+   "q": "一位年輕男性發生車禍被救護車送至急診室，醫師判斷必須立即動手術，否則恐有生命危險，但該病人已經意識不清，身上亦未攜帶任何證件可證明身分或聯絡家人，醫院應如何處理該狀況？",
    "o": [
     "由手術醫師代理病人簽署手術同意書",
     "由社會工作人員代理病人簽署手術同意書",

@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "白喉桿菌（Corynebacterium diphtheriae）的白喉毒素的B次單元與宿主細胞接受器結合，接著A次單元進入細 胞，與細胞的那一個蛋白質結合，進而抑制蛋白質合成？",
+   "q": "白喉桿菌（Corynebacterium diphtheriae）的白喉毒素的B次單元與宿主細胞接受器結合，接著A次單元進入細胞，與細胞的那一個蛋白質結合，進而抑制蛋白質合成？",
    "o": [
     "核糖體（Ribosome）40S次單元（subunit）",
     "核糖體（Ribosome）60S次單元（subunit）",
@@ -145,7 +145,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 10,
    "pt": 1,
    "type": "single",
-   "q": "病毒感染寄主會引發免疫致病性（immunopathogenesis），下列何項因子最有可能造成第四型過敏及發炎反應 （type IV hypersensitivity and inflammation）？",
+   "q": "病毒感染寄主會引發免疫致病性（immunopathogenesis），下列何項因子最有可能造成第四型過敏及發炎反應（type IV hypersensitivity and inflammation）？",
    "o": [
     "病毒抗體",
     "干擾素",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "新型隱球菌（Cryptococcus neoformans）在何種培養基生長時菌落呈咖啡色，可藉以和其它不產色的酵母菌區 分？",
+   "q": "新型隱球菌（Cryptococcus neoformans）在何種培養基生長時菌落呈咖啡色，可藉以和其它不產色的酵母菌區分？",
    "o": [
     "buffered charcoal yeast extract agar",
     "CHROMagar",
@@ -285,12 +285,12 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "腫瘤免疫學是研究免疫系統和癌細胞之間的交互作用，希望發現可以用來發展治療癌症的新療法。關於免疫 系統和腫瘤的互動，下列那個敘述最不適當？",
+   "q": "腫瘤免疫學是研究免疫系統和癌細胞之間的交互作用，希望發現可以用來發展治療癌症的新療法。關於免疫系統和腫瘤的互動，下列那個敘述最不適當？",
    "o": [
     "健康人體內腫瘤細胞形成時通常可以被T細胞和自然殺手細胞辨識之後清除",
-    "傳統治療方法中有單株抗體藥物，例如rituximab或trastuzumab（Herceptin）在體內結合到癌細胞後，可以啟 動補體活化或是ADCC（antibody-dependent cell-mediated cytotoxicity）來清除腫瘤細胞",
-    "chimeric antigen receptor (CAR)-T 療法是取出健康人的T細胞，培養並改造這些T細胞使其表現專一性對抗腫 瘤的CARs，再打回癌症病人來攻擊清除腫瘤細胞",
-    "checkpoint blockade 療法是要干擾在T細胞上的抑制受體，利用anti-CTLA-4或 anti-PD-1抗體來喚醒免疫系統 的T細胞攻擊腫瘤"
+    "傳統治療方法中有單株抗體藥物，例如rituximab或trastuzumab（Herceptin）在體內結合到癌細胞後，可以啟動補體活化或是ADCC（antibody-dependent cell-mediated cytotoxicity）來清除腫瘤細胞",
+    "chimeric antigen receptor (CAR)-T 療法是取出健康人的T細胞，培養並改造這些T細胞使其表現專一性對抗腫瘤的CARs，再打回癌症病人來攻擊清除腫瘤細胞",
+    "checkpoint blockade 療法是要干擾在T細胞上的抑制受體，利用anti-CTLA-4或 anti-PD-1抗體來喚醒免疫系統的T細胞攻擊腫瘤"
    ],
    "a": 2,
    "exp": "✅ (C) 最不適當：嵌合抗原受體 T 細胞療法取的是「病人自己」的 T 細胞（自體），改造後再回輸；用健康捐贈者的細胞會引起移植物抗宿主病與排斥（異體現成型仍在研發階段）。\n❌ (A) 適當：免疫監視理論的基本內容。\n❌ (B) 適當：rituximab 與 trastuzumab 的作用機轉確實包含補體活化與抗體依賴性細胞毒殺。\n❌ (D) 適當：免疫檢查點阻斷即針對 CTLA-4 與 PD-1 這類抑制性受體。\n📚 出處：Abbas《Cellular and Molecular Immunology》第 10 版，腫瘤免疫章。"
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "調理作用（opsonization）產生原因之一是因為吞噬細胞（phagocytic cell）表面上具有下列何種受體，以辨識 附著於病菌上的調理素（opsonin）？",
+   "q": "調理作用（opsonization）產生原因之一是因為吞噬細胞（phagocytic cell）表面上具有下列何種受體，以辨識附著於病菌上的調理素（opsonin）？",
    "o": [
     "Toll-like receptors",
     "complement receptors",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "共濟失調微血管擴張症候群（ataxia-telangiectasia）會出現免疫系統異常，導致B細胞與 T細胞數量減少。主 要因為下列何種機轉所致？",
+   "q": "共濟失調微血管擴張症候群（ataxia-telangiectasia）會出現免疫系統異常，導致B細胞與 T細胞數量減少。主要因為下列何種機轉所致？",
    "o": [
     "V(D)J重組過程出現缺陷",
     "無法產生IgM抗體",
@@ -341,12 +341,12 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "B細胞抗原接受器的基因重組（gene rearrangement）對B細胞早期發育十分重要，有關B細胞抗原接受器也就 是免疫球蛋白（immunoglobulin）的基因重組，下列敘述何者錯誤？",
+   "q": "B細胞抗原接受器的基因重組（gene rearrangement）對B細胞早期發育十分重要，有關B細胞抗原接受器也就是免疫球蛋白（immunoglobulin）的基因重組，下列敘述何者錯誤？",
    "o": [
-    "免疫球蛋白基因重組是發生在B細胞發育的早期，而且先從重鏈基因的D和J片段開始重組，接著才是V-DJ的 片段重組",
-    "免疫球蛋白基因的輕鏈先從κ輕鏈基因做V及J片段的重組，如果兩個染色體都重組失敗才會做λ輕鏈基因的 重組",
-    "VDJ或VJ片段重組的交接位置所做出來的蛋白剛好就是在重鏈或輕鏈CDR1、CDR2及CDR3的位置，因此這 三個區域的胺基酸序列的歧異度最大，也是抗原的結合位",
-    "當第一條染色體的免疫球蛋白基因的重鏈或輕鏈基因完成重組後，第二條染色體的免疫球蛋白基因就停止重 組，因此一個B細胞只會表現一種抗原受體，這種機制稱為對偶基因排除現象（allelic exclusion）"
+    "免疫球蛋白基因重組是發生在B細胞發育的早期，而且先從重鏈基因的D和J片段開始重組，接著才是V-DJ的片段重組",
+    "免疫球蛋白基因的輕鏈先從κ輕鏈基因做V及J片段的重組，如果兩個染色體都重組失敗才會做λ輕鏈基因的重組",
+    "VDJ或VJ片段重組的交接位置所做出來的蛋白剛好就是在重鏈或輕鏈CDR1、CDR2及CDR3的位置，因此這三個區域的胺基酸序列的歧異度最大，也是抗原的結合位",
+    "當第一條染色體的免疫球蛋白基因的重鏈或輕鏈基因完成重組後，第二條染色體的免疫球蛋白基因就停止重組，因此一個B細胞只會表現一種抗原受體，這種機制稱為對偶基因排除現象（allelic exclusion）"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤：重組交接處產生的是「第三互補決定區（CDR3）」，這正是抗體多樣性最高的區域；第一與第二互補決定區則由 V 基因片段本身編碼，不是由重組接點產生的。\n❌ (A) 正確：重鏈先做 D-J 重組再做 V-DJ 重組。\n❌ (B) 正確：輕鏈先試 κ 鏈，兩條染色體都失敗才進行 λ 鏈重組。\n❌ (D) 正確：對偶基因排除確保一個 B 細胞只表現單一特異性的受體。\n📚 出處：Abbas《Cellular and Molecular Immunology》第 10 版，淋巴球發育與抗原受體基因章。"
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "成熟的CD4 T細胞活化後，不同轉錄因子可調控細胞分化為不同的effector T細胞，不同effector T細胞可以產 出特定的細胞激素，下列轉錄因子和細胞激素的配對，那一組相關性最低？",
+   "q": "成熟的CD4 T細胞活化後，不同轉錄因子可調控細胞分化為不同的effector T細胞，不同effector T細胞可以產出特定的細胞激素，下列轉錄因子和細胞激素的配對，那一組相關性最低？",
    "o": [
     "GATA3：IL-4",
     "Foxp3：TGF-β",
@@ -373,8 +373,8 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "o": [
     "AID在germinal center B細胞表現量高，可促進somatic hypermutation",
     "B細胞所產生的抗體轉換為IgE時，也是由AID分子調控",
-    "class switch recombination（CSR）起因為AID將cytosine轉變成uridine，之後的DNA修復過程產生DNA雙股斷 裂，最後造成DNA重組",
-    "class switch recombination由特定的DNA序列recombination signal sequence（RSS）所主導，造成抗體重鏈的 固定區（constant region of heavy chain）從IgM轉換成其他類型"
+    "class switch recombination（CSR）起因為AID將cytosine轉變成uridine，之後的DNA修復過程產生DNA雙股斷裂，最後造成DNA重組",
+    "class switch recombination由特定的DNA序列recombination signal sequence（RSS）所主導，造成抗體重鏈的固定區（constant region of heavy chain）從IgM轉換成其他類型"
    ],
    "a": 3,
    "exp": "✅ (D) 錯誤：重組訊號序列是「V(D)J 重組」中由 RAG1／RAG2 辨識的序列；類別轉換重組靠的是各恆定區上游的「轉換區」重複序列，由 AID 起始，兩套機制完全不同。\n❌ (A) 正確：AID 在生發中心 B 細胞高量表現，驅動體細胞高頻突變。\n❌ (B) 正確：轉換為免疫球蛋白 E 同樣由 AID 主導。\n❌ (C) 正確：AID 把胞嘧啶脫胺成尿嘧啶，後續修復造成雙股斷裂並完成重組。\n📚 出處：Abbas《Cellular and Molecular Immunology》第 10 版，抗體類別轉換章。"
@@ -383,10 +383,10 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "小明每年到了秋冬交換之際總會罹患流行性感冒，他很納悶去年才得到流感，為何今年又再感染，下列何者 是最有可能的原因或情況？",
+   "q": "小明每年到了秋冬交換之際總會罹患流行性感冒，他很納悶去年才得到流感，為何今年又再感染，下列何者是最有可能的原因或情況？",
    "o": [
-    "流感病毒可能潛伏在神經節裡面，每當冬天來臨時，因為免疫力的降低使得流感病毒從神經節中出來感染肺 部細胞",
-    "流感病毒是RNA病毒，當病毒複製時會產生點突變，即便同型流感病毒，也會因為點突變造成抗原轉移 （antigenic shift）使免疫系統無法完全辨認，讓病毒有機可乘",
+    "流感病毒可能潛伏在神經節裡面，每當冬天來臨時，因為免疫力的降低使得流感病毒從神經節中出來感染肺部細胞",
+    "流感病毒是RNA病毒，當病毒複製時會產生點突變，即便同型流感病毒，也會因為點突變造成抗原轉移（antigenic shift）使免疫系統無法完全辨認，讓病毒有機可乘",
     "小明受流感病毒感染後所產生的抗原原罪（original antigenic sin）現象，造成抗體負回饋調控免疫反應，讓 B細胞無法做新的抗體去對付已經變種的流感病毒，因此再度感染",
     "只要小明每年施打流感疫苗就可以完全不會罹患流行性感冒"
    ],
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "林先生之前到中國旅遊時吃了淡水魚的生魚片，不久後出現腹痛，回國後眼眶附近浮腫，很幸運的在浮腫部 位摘除將近4 mm大小的蟲體，林先生最有可能感染下列何種寄生蟲？",
+   "q": "林先生之前到中國旅遊時吃了淡水魚的生魚片，不久後出現腹痛，回國後眼眶附近浮腫，很幸運的在浮腫部位摘除將近4 mm大小的蟲體，林先生最有可能感染下列何種寄生蟲？",
    "o": [
     "蟠尾絲蟲（Onchocerca volvulus）",
     "有棘頜口線蟲（Gnathostoma spinigerum）",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "詹先生近年來因愛好生態攝影而經常前往北歐之瑞典及芬蘭等國旅遊，期間曾多次品嚐當地之醃魚特產，日 前因腹部不適及出現貧血病症而就醫，經醫院檢查發現有嚴重維他命B₁₂缺乏，並於其空腸（jejunum）近端 發現有帶狀蟲體寄生。依據以上敘述，詹先生最可能感染何種寄生蟲？",
+   "q": "詹先生近年來因愛好生態攝影而經常前往北歐之瑞典及芬蘭等國旅遊，期間曾多次品嚐當地之醃魚特產，日前因腹部不適及出現貧血病症而就醫，經醫院檢查發現有嚴重維他命B₁₂缺乏，並於其空腸（jejunum）近端發現有帶狀蟲體寄生。依據以上敘述，詹先生最可能感染何種寄生蟲？",
    "o": [
     "中華肝吸蟲（Clonorchis sinensis）",
     "橫川吸蟲（Metagonimus yokogawai）",
@@ -471,7 +471,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "o": [
     "瘧原蟲入侵紅血球內，因為產生裂殖子（merozoite）而自紅血球內排出代謝產物所致",
     "除惡性瘧原蟲（Plasmodium falciparum）外，原蟲感染的細胞狀態是同步，所以發燒會呈現週期且有規律性",
-    "間日瘧原蟲（P. vivax）感染之發燒週期一般為48小時，可能因不同次族群（sub-population）感染，造成不 規則的發燒週期",
+    "間日瘧原蟲（P. vivax）感染之發燒週期一般為48小時，可能因不同次族群（sub-population）感染，造成不規則的發燒週期",
     "相較於惡性瘧原蟲（Plasmodium falciparum），三日瘧原蟲（P. malariae）的潛伏期較間日瘧原蟲（P. vivax）為短"
    ],
    "a": 2,
@@ -514,7 +514,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
     "必須假設三組資料來源的三個母體的變異數皆相等",
     "如果要利用兩兩比較的t檢定來代替變異數分析，必須將每個t檢定的顯著水準改成α/6",
     "此變異數分析的檢定統計量會服從t分配",
-    "此變異數分析也可利用迴歸分析來取代，只要加入一個解釋變數，定義數值1、2、3代表三組，再檢定該解 釋變數是否顯著即可"
+    "此變異數分析也可利用迴歸分析來取代，只要加入一個解釋變數，定義數值1、2、3代表三組，再檢定該解釋變數是否顯著即可"
    ],
    "a": 0,
    "exp": "✅ (A) 最恰當：變異數分析的三個前提是各組獨立、常態分布與「變異數同質」（等變異數），後者不成立時需改用韋爾奇校正或無母數方法。\n❌ (B) 三組兩兩比較共有 3 次檢定，邦弗朗尼校正應把顯著水準設為 α/3，不是 α/6。\n❌ (C) 變異數分析的檢定統計量服從 F 分配，不是 t 分配。\n❌ (D) 把三組編碼成 1、2、3 當連續變數，等於強加「等距且線性」的假設；正確做法是用兩個虛擬變數表示三組。\n📚 出處：Rosner《Fundamentals of Biostatistics》第 8 版，變異數分析章。"
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "下列有關簡單線性迴歸（simple linear regression）分析中，依變項（dependent variable）Y與自變項 （independent variable）X的敘述，何者最不恰當？",
+   "q": "下列有關簡單線性迴歸（simple linear regression）分析中，依變項（dependent variable）Y與自變項（independent variable）X的敘述，何者最不恰當？",
    "o": [
     "探討的是X與Y之間是否有線性關係",
     "依變項Y通常為常態分布",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "某新興傳染病爆發後，受感染的重症患者會有嚴重肺炎、肺部纖維化甚至死亡的危險性。某郵輪的其中一位 旅客發現受感染時，所有船上3,711位旅客和船員，全部皆進行船隻隔離檢疫，在屆滿14天隔離期後有621人 確診，621人中重症者24人、死亡者2人。此一傳染病的病例致死率（case-fatality）為何？",
+   "q": "某新興傳染病爆發後，受感染的重症患者會有嚴重肺炎、肺部纖維化甚至死亡的危險性。某郵輪的其中一位旅客發現受感染時，所有船上3,711位旅客和船員，全部皆進行船隻隔離檢疫，在屆滿14天隔離期後有621人確診，621人中重症者24人、死亡者2人。此一傳染病的病例致死率（case-fatality）為何？",
    "o": [
     "2/24",
     "2/621",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "社會流行病學會應用「社會資本（social capital）」及「集體效能（collective efficacy）」理論去探討群體健康 的社會決定因子。若應用社會資本及集體效能理論於社會環境的理解，下列敘述何者最不恰當？",
+   "q": "社會流行病學會應用「社會資本（social capital）」及「集體效能（collective efficacy）」理論去探討群體健康的社會決定因子。若應用社會資本及集體效能理論於社會環境的理解，下列敘述何者最不恰當？",
    "o": [
     "非正式社會控制（informal social control）",
     "居民的個人知識",
@@ -667,7 +667,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "o": [
     "物質使用相關疾患發展史的起始點是因為物質濫用或依賴",
     "降低藥物或物質暴露機會可避免物質使用相關疾患",
-    "個體在物質使用疾患自然史過程發生的傷害，如物質使用過量（overdose），可透過藥物或物質可近性降低 或制約情境改變而緩解",
+    "個體在物質使用疾患自然史過程發生的傷害，如物質使用過量（overdose），可透過藥物或物質可近性降低或制約情境改變而緩解",
     "診斷物質使用疾患應考量較長時間的使用型態，而非單次的使用"
    ],
    "a": 0,
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "下列降血脂藥物何者藉由活化PPAR-α而促進細胞lipoprotein lipase（LPL）及apoA表現，以提高脂肪酸在骨骼 肌及肝臟的氧化反應，進而降低血中VLDL含量？",
+   "q": "下列降血脂藥物何者藉由活化PPAR-α而促進細胞lipoprotein lipase（LPL）及apoA表現，以提高脂肪酸在骨骼肌及肝臟的氧化反應，進而降低血中VLDL含量？",
    "o": [
     "gemfibrozil",
     "simvastatin",
@@ -845,7 +845,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "王先生因甲狀腺癌接受手術切除後，出現倦怠、嗜睡、水腫等現象。在醫院抽血檢查發現有甲狀腺機能低下 （hypothyroidism）的情況，並有上呼吸道感染造成的輕微發燒與咳嗽。依據上述情形，他比較不適合使用下 列那一種藥物？",
+   "q": "王先生因甲狀腺癌接受手術切除後，出現倦怠、嗜睡、水腫等現象。在醫院抽血檢查發現有甲狀腺機能低下（hypothyroidism）的情況，並有上呼吸道感染造成的輕微發燒與咳嗽。依據上述情形，他比較不適合使用下列那一種藥物？",
    "o": [
     "levothyroxine",
     "dextromethorphan",
@@ -971,7 +971,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "下列用於治療慢性阻塞性肺病（COPD）病人的藥物中，何者是屬於muscarinic receptor antagonists，而且是長 效型？",
+   "q": "下列用於治療慢性阻塞性肺病（COPD）病人的藥物中，何者是屬於muscarinic receptor antagonists，而且是長效型？",
    "o": [
     "atropine",
     "ipratropium",
@@ -1097,7 +1097,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "下列何種染色體／基因異常變化，常見於大部分的Ewing sarcoma family tumors（ESFT），並可據此作為分子 診斷ESFT？",
+   "q": "下列何種染色體／基因異常變化，常見於大部分的Ewing sarcoma family tumors（ESFT），並可據此作為分子診斷ESFT？",
    "o": [
     "trisomy 22",
     "(11;22)(q24;q12) translocation",
@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "7歲小男孩平時健康，最近因不小心跌倒，右腿呈現瘀傷疼痛。X光檢查發現右側遠端股骨（distal femur）有 一約0.3公分、偏離中軸且呈多葉狀（eccentric and lobulated）、放射線通透（radiolucency）之疑似腫瘤病 灶。根據上述，該病人最可能罹患的疾病是：",
+   "q": "7歲小男孩平時健康，最近因不小心跌倒，右腿呈現瘀傷疼痛。X光檢查發現右側遠端股骨（distal femur）有一約0.3公分、偏離中軸且呈多葉狀（eccentric and lobulated）、放射線通透（radiolucency）之疑似腫瘤病灶。根據上述，該病人最可能罹患的疾病是：",
    "o": [
     "fibrous cortical defect",
     "fibrous dysplasia",
@@ -1139,7 +1139,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 81,
    "pt": 1,
    "type": "single",
-   "q": "一般而言，下列那些腫瘤與DNA病毒有關，且被認為在愛滋病（acquired immune deficiency syndrome）患者 比在正常人容易得到？①腦部原發性B細胞淋巴癌 ②子宮頸鱗狀上皮細胞癌 ③卡波西氏肉瘤（Kaposi sarcoma）",
+   "q": "一般而言，下列那些腫瘤與DNA病毒有關，且被認為在愛滋病（acquired immune deficiency syndrome）患者比在正常人容易得到？①腦部原發性B細胞淋巴癌 ②子宮頸鱗狀上皮細胞癌 ③卡波西氏肉瘤（Kaposi sarcoma）",
    "o": [
     "①②③",
     "僅①②",
@@ -1195,7 +1195,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 85,
    "pt": 1,
    "type": "single",
-   "q": "10歲男童，三週前發生咽炎，實驗室檢查發現anti-streptolysin O的效價升高，臨床表現為發燒、心臟炎、關節 痛及四肢有皮下結節；在此病患的心臟病灶中的那一種細胞對此病的診斷最具特異性？",
+   "q": "10歲男童，三週前發生咽炎，實驗室檢查發現anti-streptolysin O的效價升高，臨床表現為發燒、心臟炎、關節痛及四肢有皮下結節；在此病患的心臟病灶中的那一種細胞對此病的診斷最具特異性？",
    "o": [
     "Anitschkow細胞",
     "Reed-Sternberg細胞",
@@ -1209,7 +1209,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 86,
    "pt": 1,
    "type": "single",
-   "q": "48歲男性因進展性心臟衰竭接受換心手術，切除下來的心臟呈擴大狀且重達600公克，病理檢查發現心臟四個 腔室都擴大，但兩側心室並無特別肥厚，冠狀動脈亦無狹窄。下列病理組織變化中，何者最不常見於此類心 臟中？",
+   "q": "48歲男性因進展性心臟衰竭接受換心手術，切除下來的心臟呈擴大狀且重達600公克，病理檢查發現心臟四個腔室都擴大，但兩側心室並無特別肥厚，冠狀動脈亦無狹窄。下列病理組織變化中，何者最不常見於此類心臟中？",
    "o": [
     "myocyte hypertrophy",
     "interstitial fibrosis",
@@ -1321,7 +1321,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 94,
    "pt": 1,
    "type": "single",
-   "q": "酗酒的40歲男性，酒後因上腹痛且反射到後背來急診，病人血清消化酶（amylase）及脂肪酶（lipase）升高， 且有低血鈣情形，則病人最有可能出現下列何種病理變化？",
+   "q": "酗酒的40歲男性，酒後因上腹痛且反射到後背來急診，病人血清消化酶（amylase）及脂肪酶（lipase）升高，且有低血鈣情形，則病人最有可能出現下列何種病理變化？",
    "o": [
     "胰臟出血性壞死",
     "心臟廣泛性壞死",
@@ -1363,7 +1363,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 97,
    "pt": 1,
    "type": "single",
-   "q": "副甲狀腺瘤（parathyroid adenoma）與副甲狀腺癌（parathyroid carcinoma）通常並不好區別，目前認為診斷副 甲狀腺癌最可靠的條件是：",
+   "q": "副甲狀腺瘤（parathyroid adenoma）與副甲狀腺癌（parathyroid carcinoma）通常並不好區別，目前認為診斷副甲狀腺癌最可靠的條件是：",
    "o": [
     "腫瘤轉移（tumor metastasis）",
     "頻繁的有絲分裂（frequent mitosis）",
@@ -1395,8 +1395,8 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "o": [
     "最常見的組織學分類為鱗狀上皮癌（squamous cell carcinoma）",
     "第二常見的組織學分類為腺癌（adenocarcinoma）",
-    "部分子宮頸癌與高危險性人類乳突狀病毒（high-risk human papillomavirus）的感染有關，包括腺鱗癌 （adenosquamous carcinoma）與神經內分泌癌（neuroendocrine carcinoma）",
-    "一般而言腺鱗癌（adenosquamous carcinoma）與神經內分泌癌（neuroendocrine carcinoma）從原位癌發展到 侵襲癌的時間較長於鱗狀上皮癌（squamous cell carcinoma）"
+    "部分子宮頸癌與高危險性人類乳突狀病毒（high-risk human papillomavirus）的感染有關，包括腺鱗癌（adenosquamous carcinoma）與神經內分泌癌（neuroendocrine carcinoma）",
+    "一般而言腺鱗癌（adenosquamous carcinoma）與神經內分泌癌（neuroendocrine carcinoma）從原位癌發展到侵襲癌的時間較長於鱗狀上皮癌（squamous cell carcinoma）"
    ],
    "a": 3,
    "exp": "✅ (D) 較不正確：腺鱗癌與神經內分泌癌的侵襲性「更高」、進展更快，從原位到侵襲的時間比鱗狀細胞癌「短」，這也是它們預後較差、且較難被抹片篩檢攔截的原因。\n❌ (A) 正確：鱗狀細胞癌是最常見的組織型別。\n❌ (B) 正確：腺癌居次，且近年比例上升。\n❌ (C) 正確：這些型別同樣與高危險型人類乳突病毒（尤其第 18 型）相關。\n📚 出處：世界衛生組織《女性生殖器官腫瘤分類》第 5 版；Berek《Gynecology》第 16 版。"
@@ -1405,7 +1405,7 @@ window.APP_EXAM_PAPERS['doc-111-1-med2'] = {
    "n": 100,
    "pt": 1,
    "type": "single",
-   "q": "72歲婦女因下腹脹痛來門診。超音波顯示，左右兩側骨盆腔有實質性卵巢腫瘤，其顯微鏡下腫瘤特徵如附 圖，則該卵巢有可能是下列何種診斷？",
+   "q": "72歲婦女因下腹脹痛來門診。超音波顯示，左右兩側骨盆腔有實質性卵巢腫瘤，其顯微鏡下腫瘤特徵如附圖，則該卵巢有可能是下列何種診斷？",
    "o": [
     "類癌（carcinoid）",
     "克魯肯氏瘤（Krukenberg tumor）",

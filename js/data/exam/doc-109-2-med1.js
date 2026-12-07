@@ -553,7 +553,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
    "type": "single",
    "q": "在正常情形下，下列有關人類血液（blood）之敘述，何者正確？",
    "o": [
-    "巨核細胞／紅血球前驅細胞（megakaryocyte/erythrocyte progenitor, MEP）是血小板（platelet）和紅血球 （erythrocyte）的共同前驅細胞",
+    "巨核細胞／紅血球前驅細胞（megakaryocyte/erythrocyte progenitor, MEP）是血小板（platelet）和紅血球（erythrocyte）的共同前驅細胞",
     "紅血球（erythrocyte）在血液中的含量是最少的，其平均直徑約10～12 μm，壽命大約180天",
     "白血球（white blood cell）分為許多種類，其中數目最少的是嗜酸性球（eosinophil）",
     "血小板內有細胞核（nucleus）與許多顆粒（granule），能協助血塊（blood clot）的形成"
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種疾病起因於缺少菸鹼酸膽鹼型受器（nicotinic cholinergic receptor），並可以用乙醯膽鹼分解酶抑 制劑（acetylcholinesterase inhibitor）加以治療？",
+   "q": "下列那一種疾病起因於缺少菸鹼酸膽鹼型受器（nicotinic cholinergic receptor），並可以用乙醯膽鹼分解酶抑制劑（acetylcholinesterase inhibitor）加以治療？",
    "o": [
     "muscle cramps",
     "hypocalcemic tetany",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "從事舉重運動時，造成運動者當下血管周邊總阻力（total peripheral resistance; TPR）上升的最主要原因為 何？",
+   "q": "從事舉重運動時，造成運動者當下血管周邊總阻力（total peripheral resistance; TPR）上升的最主要原因為何？",
    "o": [
     "肌肉收縮壓迫血管",
     "心輸出量增加，血壓上升",
@@ -929,7 +929,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
    "n": 66,
    "pt": 1,
    "type": "single",
-   "q": "嚴格限制澱粉和肉類的攝取量，只吃水果和蔬菜，每日的鉀攝取量由65 mmol/day 遽增到130 mmol/day。三週 後身體內最可能發生的生理變化為何？",
+   "q": "嚴格限制澱粉和肉類的攝取量，只吃水果和蔬菜，每日的鉀攝取量由65 mmol/day 遽增到130 mmol/day。三週後身體內最可能發生的生理變化為何？",
    "o": [
     "血中的鉀離子濃度會大幅度上升（>1 mmol/L）",
     "鈉離子的排出速率（sodium excretion rate）會大幅度上升",
@@ -943,7 +943,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
    "n": 67,
    "pt": 1,
    "type": "single",
-   "q": "將雄鼠之腦下垂體前葉（anterior pituitary）移植到另一隻雄鼠之腎臟包膜（renal capsule）內，數週後移植的 腦下垂體前葉生長情況良好，則接受移植之雄鼠其血中激素與沒接受移植之雄性對照鼠的比較，其變化之情 形最接近下列何者？（FSH：follicle stimulating hormone；LH：luteinizing hormone；TSH：thyroid-stimulating hormone；PRL：prolactin；↑：明顯增加；-：幾乎不變）",
+   "q": "將雄鼠之腦下垂體前葉（anterior pituitary）移植到另一隻雄鼠之腎臟包膜（renal capsule）內，數週後移植的腦下垂體前葉生長情況良好，則接受移植之雄鼠其血中激素與沒接受移植之雄性對照鼠的比較，其變化之情形最接近下列何者？（FSH：follicle stimulating hormone；LH：luteinizing hormone；TSH：thyroid-stimulating hormone；PRL：prolactin；↑：明顯增加；-：幾乎不變）",
    "o": [
     "FSH↑；LH↑；TSH↑；PRL↑",
     "FSH-；LH-；TSH-；PRL-",
@@ -1013,7 +1013,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "一位21歲的男性因視力障礙及頭痛就醫，醫師除了發現病患有腦壓增高的現象外，也有視野雙側顳側 （bitemporal）偏盲現象。經腦部電腦斷層掃描後，最可能的診斷為下列何者？",
+   "q": "一位21歲的男性因視力障礙及頭痛就醫，醫師除了發現病患有腦壓增高的現象外，也有視野雙側顳側（bitemporal）偏盲現象。經腦部電腦斷層掃描後，最可能的診斷為下列何者？",
    "o": [
     "枕葉部腫瘤（occipital lobe tumor）",
     "顳葉部腫瘤（temporal lobe tumor）",
@@ -1027,7 +1027,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "承上題，該病患向醫師表示，近半年來性慾（libido）及陰莖勃起功能（erectile function）都變差。經檢測血 液樣本，發現某一激素的濃度偏高。此血中濃度偏高之激素，最有可能為下列何者？",
+   "q": "承上題，該病患向醫師表示，近半年來性慾（libido）及陰莖勃起功能（erectile function）都變差。經檢測血液樣本，發現某一激素的濃度偏高。此血中濃度偏高之激素，最有可能為下列何者？",
    "o": [
     "adrenocorticotropic hormone（ACTH）",
     "prolactin",
@@ -1041,7 +1041,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "血紅素S（Hemoglobin S）是由於其中的胺基酸Glu被置換成Val，致使血紅素S有聚集（aggregation）的現象， 其原因為何？",
+   "q": "血紅素S（Hemoglobin S）是由於其中的胺基酸Glu被置換成Val，致使血紅素S有聚集（aggregation）的現象，其原因為何？",
    "o": [
     "血紅素S間形成共價鍵（covalent bond）",
     "血紅素S間形成雙硫鍵（disulfide bond）",
@@ -1058,7 +1058,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
    "q": "配體（Ligand）與蛋白質之同向異位性作用（homotropic allosteric interaction）的定義為何？",
    "o": [
     "一分子的配體與蛋白質上的結合位點（binding site）結合後，會影響第二個相同的配體分子結合到同一位點 上",
-    "一分子的配體與蛋白質上的結合位點（binding site）結合後，會影響該蛋白質其他配體結合位點與配體的結 合能力",
+    "一分子的配體與蛋白質上的結合位點（binding site）結合後，會影響該蛋白質其他配體結合位點與配體的結合能力",
     "二個不同的配體能與同一個蛋白質結合位點（binding site）結合",
     "配體與蛋白質結合位點（binding site）結合後，不會造成該蛋白質其他部分的結構變化（conformational change）"
    ],
@@ -1069,7 +1069,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "一合乎Michaelis-Menten動力學之酵素，若其反應的初速度（initial reaction rate）為0.8 Vmax時，受質的濃度應 為：",
+   "q": "一合乎Michaelis-Menten動力學之酵素，若其反應的初速度（initial reaction rate）為0.8 Vmax時，受質的濃度應為：",
    "o": [
     "2 Km",
     "3 Km",
@@ -1209,7 +1209,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
    "n": 86,
    "pt": 1,
    "type": "single",
-   "q": "蛋白質的降解可經由ubiquitin-proteasome的路徑，下列何者是催化將ubiquitin直接結合至待降解之蛋白質上的 主要酵素？",
+   "q": "蛋白質的降解可經由ubiquitin-proteasome的路徑，下列何者是催化將ubiquitin直接結合至待降解之蛋白質上的主要酵素？",
    "o": [
     "E1",
     "E2",
@@ -1237,7 +1237,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
    "n": 88,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種黏多醣類（mucopolysaccharide）含有alpha 1→4糖苷鍵（glycosidic bond），臨床上用來當抗凝血 劑（anticoagulant）？",
+   "q": "下列那一種黏多醣類（mucopolysaccharide）含有alpha 1→4糖苷鍵（glycosidic bond），臨床上用來當抗凝血劑（anticoagulant）？",
    "o": [
     "chondroitin sulfate A",
     "heparin",
@@ -1251,7 +1251,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
    "n": 89,
    "pt": 1,
    "type": "single",
-   "q": "經由糖解作用（glycolysis）產生的丙酮酸（pyruvate）必須直接先被轉換為下列何種分子，才能繼續以克式循 環（Krebs cycle，亦稱citric acid cycle或TCA cycle）進行氧化？",
+   "q": "經由糖解作用（glycolysis）產生的丙酮酸（pyruvate）必須直接先被轉換為下列何種分子，才能繼續以克式循環（Krebs cycle，亦稱citric acid cycle或TCA cycle）進行氧化？",
    "o": [
     "lactic acid",
     "acetyl-CoA",
@@ -1335,7 +1335,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
    "n": 95,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種克式循環（Krebs cycle，亦稱citric acid cycle或TCA cycle）的中間產物可以不經由NADH的產生， 而將其電子直接傳遞給電子傳遞鏈中的複合體II（complex II）進行氧化？",
+   "q": "下列那一種克式循環（Krebs cycle，亦稱citric acid cycle或TCA cycle）的中間產物可以不經由NADH的產生，而將其電子直接傳遞給電子傳遞鏈中的複合體II（complex II）進行氧化？",
    "o": [
     "succinate",
     "citrate",
@@ -1382,7 +1382,7 @@ window.APP_EXAM_PAPERS['doc-109-2-med1'] = {
     "細胞內大部分的鈣離子皆與蛋白質結合",
     "鈣離子濃度在細胞內質網內高於在細胞外液",
     "鈣離子透過與攜鈣素（calmodulin）結合進而調節多重細胞功能",
-    "鈣離子為次級訊息傳遞者（secondary messenger），其與二醯基甘油（diacylglycerol）對protein kinase C活性 的調節作用是相反的"
+    "鈣離子為次級訊息傳遞者（secondary messenger），其與二醯基甘油（diacylglycerol）對protein kinase C活性的調節作用是相反的"
    ],
    "a": 3,
    "exp": "✅ (D) 這一句錯了：鈣離子與二醯基甘油對蛋白激酶 C 的作用是「協同」而非相反——傳統型 PKC 需要同時有鈣離子與二醯基甘油才能完全活化，兩者一起把酵素拉到細胞膜上。\n❌ (A) 這一句是對的：細胞質中的鈣大多與攜鈣素、旋轉素等蛋白結合，游離鈣濃度極低（約 10⁻⁷ M）。\n❌ (B) 這一句是對的：肌漿網／內質網腔內的鈣濃度可達毫莫耳等級，甚至高於細胞外液。\n❌ (C) 這一句是對的：鈣–攜鈣素複合體調控激酶、磷酸酶與許多細胞功能。\n📚 出處：Lehninger Principles of Biochemistry, 8th ed., Ch.12 Biosignaling（PKC 的活化）；Molecular Biology of the Cell, 6th ed.。"

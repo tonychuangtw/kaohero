@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "磺胺類藥物（sulfonamides）可抑制細菌所需葉酸（folic acid）之合成，因此具有抑菌或殺菌作用，但對哺 乳類動物細胞不具有顯著毒性的最主要原因為何？",
+   "q": "磺胺類藥物（sulfonamides）可抑制細菌所需葉酸（folic acid）之合成，因此具有抑菌或殺菌作用，但對哺乳類動物細胞不具有顯著毒性的最主要原因為何？",
    "o": [
     "哺乳類動物細胞合成葉酸之相關酵素與磺胺類藥物親合力低，較不受影響",
     "哺乳類動物細胞不自行合成葉酸，因此不受磺胺類藥物影響",
@@ -77,7 +77,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "type": "single",
    "q": "關於廣泛抗藥性結核（extensively drug-resistant tuberculosis, XDR TB）的敘述，下列何者最適當？",
    "o": [
-    "XDR TB 是一種多重抗藥性結核病（multidrug-resistant tuberculosis），同時對氟喹諾酮類藥物 （fluoroquinolones）和至少一種二線藥物具有額外的抗藥性",
+    "XDR TB 是一種多重抗藥性結核病（multidrug-resistant tuberculosis），同時對氟喹諾酮類藥物（fluoroquinolones）和至少一種二線藥物具有額外的抗藥性",
     "XDR TB 只發生在 AIDS 患者身上，尚非全球性的問題",
     "XDR TB 感染者目前無抗生素可治療，因此只能隔離",
     "XDR TB 接觸者，應給與預防性抗生素治療"
@@ -119,8 +119,8 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "type": "single",
    "q": "關於抗病毒藥物的敘述，下列何者最適當？",
    "o": [
-    "高效抗反轉錄病毒療法（Highly Active Antiretroviral Therapy, HAART）通常使用單一藥物進行治療， 主要是為了減少副作用",
-    "C 型肝炎病毒（Hepatitis C virus, HCV）抗病毒藥物可有效清除體內病毒，而其成分皆針對病毒 RNA 聚合 酶（RNA polymerase）",
+    "高效抗反轉錄病毒療法（Highly Active Antiretroviral Therapy, HAART）通常使用單一藥物進行治療，主要是為了減少副作用",
+    "C 型肝炎病毒（Hepatitis C virus, HCV）抗病毒藥物可有效清除體內病毒，而其成分皆針對病毒 RNA 聚合酶（RNA polymerase）",
     "抗病毒藥物只能對單一種病毒有效，無法用於治療不同種類的病毒感染",
     "Zidovudine（Retrovir）是一種反轉錄酶（reverse transcriptase）抑制劑，可用來針對人類免疫缺乏病 毒"
    ],
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列何種細菌的系統主要用於保護染色體不受噬菌體（bacteriophage）與外源質體的嵌合作用 （integration）？",
+   "q": "下列何種細菌的系統主要用於保護染色體不受噬菌體（bacteriophage）與外源質體的嵌合作用（integration）？",
    "o": [
     "SOS 反應（SOS response）",
     "規律間隔重複短迴文序列簇／CRISPR 相關蛋白系統（clustered regularly interspaced short palindromic repeats/CRISPR associated proteins）",
@@ -229,7 +229,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "n": 16,
    "pt": 1,
    "type": "single",
-   "q": "有一種正股 RNA 病毒（positive-sense RNA virus）具有二十面體病毒殼體（capsid），無套膜 （envelope），經糞口傳播，在罕見病例中會引起癱瘓。此病毒屬於那一病毒科？",
+   "q": "有一種正股 RNA 病毒（positive-sense RNA virus）具有二十面體病毒殼體（capsid），無套膜（envelope），經糞口傳播，在罕見病例中會引起癱瘓。此病毒屬於那一病毒科？",
    "o": [
     "腺病毒科（Adenoviridae）",
     "小 RNA 病毒科（Picornaviridae）",
@@ -257,7 +257,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "n": 18,
    "pt": 1,
    "type": "single",
-   "q": "後天性免疫反應需較長時間建立，從接觸病原後需數天到數週才達到高峰。然而，這些反應比先天性免疫反 應更具特異性，且能產生免疫記憶，增強面臨相同病原體時的保護，下列何者最符合此種應用？",
+   "q": "後天性免疫反應需較長時間建立，從接觸病原後需數天到數週才達到高峰。然而，這些反應比先天性免疫反應更具特異性，且能產生免疫記憶，增強面臨相同病原體時的保護，下列何者最符合此種應用？",
    "o": [
     "疫苗",
     "抗生素",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "痛風（gout）是尿酸結晶（urate crystals）沉澱在關節組織後所引起的發炎症。下列那一種先天性免疫活 化途徑最可能參與上述發炎反應？",
+   "q": "痛風（gout）是尿酸結晶（urate crystals）沉澱在關節組織後所引起的發炎症。下列那一種先天性免疫活化途徑最可能參與上述發炎反應？",
    "o": [
     "NLRP1",
     "NLRP3",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "關於 major histocompatibility complex（MHC）polymorphism 與抗病毒免疫反應，下列敘述何者最具相關 性？",
+   "q": "關於 major histocompatibility complex（MHC）polymorphism 與抗病毒免疫反應，下列敘述何者最具相關性？",
    "o": [
     "增加可被 MHC 呈獻的抗原種類，有利於抑制病毒在族群中傳播",
     "呈獻出最容易被 T 細胞記憶的主要抗原點（predominant epitope）",
@@ -299,7 +299,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "下列何種 CD4 效應 T 細胞（effector CD4 T cells）分泌的細胞激素（cytokines），扮演最重要的免疫抑制 功能？",
+   "q": "下列何種 CD4 效應 T 細胞（effector CD4 T cells）分泌的細胞激素（cytokines），扮演最重要的免疫抑制功能？",
    "o": [
     "IL-4",
     "IL-10",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "2018 年諾貝爾生醫獎，由 James Allison 與 Tasuku Honjo 共同獲得，表彰他們發展出利用免疫檢查點抑制 劑（immune checkpoint inhibitor, ICI）對抗癌療法的突破性研究，下列關於免疫檢查點抑制劑的描述， 何者最不適當？",
+   "q": "2018 年諾貝爾生醫獎，由 James Allison 與 Tasuku Honjo 共同獲得，表彰他們發展出利用免疫檢查點抑制劑（immune checkpoint inhibitor, ICI）對抗癌療法的突破性研究，下列關於免疫檢查點抑制劑的描述，何者最不適當？",
    "o": [
     "ICI 在癌症治療取得突破性的結果，如：黑色素瘤（melanoma）獲得較好的反應",
     "Pembrolizumab 與 Nivolumab 是兩種常見的 PD-1 抗體藥物，其治療反應率優於 CTLA-4 抗體藥物",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "移植前所進行捐贈者與受贈者之淋巴細胞混合反應（mixed lymphocyte reaction, MLR），最主要評估下列 何者之相容程度？",
+   "q": "移植前所進行捐贈者與受贈者之淋巴細胞混合反應（mixed lymphocyte reaction, MLR），最主要評估下列何者之相容程度？",
    "o": [
     "HLA-A",
     "HLA-DR",
@@ -397,7 +397,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "抗 CD20 抗體（Rituximab）可治療非霍奇金氏淋巴瘤（non-Hodgkin's lymphoma）。主要是經由下列何種機 轉引起 B 細胞的凋亡，達到抗腫瘤效果？",
+   "q": "抗 CD20 抗體（Rituximab）可治療非霍奇金氏淋巴瘤（non-Hodgkin's lymphoma）。主要是經由下列何種機轉引起 B 細胞的凋亡，達到抗腫瘤效果？",
    "o": [
     "ADCC（經由活化 Fc receptor）",
     "immunotoxin（抗體 + toxin）",
@@ -425,7 +425,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "王先生赴中國江浙地區經商，期間經常食用醉蟹菜餚，返國一段時間後出現發燒、咳嗽且帶血稠痰，隨後經 痰液及糞便鏡檢而確診，據此病史最可能感染下列何種寄生蟲？",
+   "q": "王先生赴中國江浙地區經商，期間經常食用醉蟹菜餚，返國一段時間後出現發燒、咳嗽且帶血稠痰，隨後經痰液及糞便鏡檢而確診，據此病史最可能感染下列何種寄生蟲？",
    "o": [
     "中華肝吸蟲（Clonorchis sinensis）",
     "衛氏肺吸蟲（Paragonimus westermani）",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "李先生因頭痛、肌肉痙攣及視力急速減退而就醫，血液檢查有輕微的嗜伊紅性白血球（eosinophil）上升， 糞便檢查未發現任何寄生蟲蟲卵或蟲體，電腦斷層掃描（CT）和磁振造影（MRI）在腦實質組織、腦室發現許 多囊體（直徑 4～15 毫米），患者先前曾被公司派駐墨西哥一年，他最可能罹患下列何種疾病？",
+   "q": "李先生因頭痛、肌肉痙攣及視力急速減退而就醫，血液檢查有輕微的嗜伊紅性白血球（eosinophil）上升，糞便檢查未發現任何寄生蟲蟲卵或蟲體，電腦斷層掃描（CT）和磁振造影（MRI）在腦實質組織、腦室發現許多囊體（直徑 4～15 毫米），患者先前曾被公司派駐墨西哥一年，他最可能罹患下列何種疾病？",
    "o": [
     "幼裂絛蟲症（sparganosis）",
     "囊尾幼蟲症（cysticercosis）",
@@ -467,7 +467,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "n": 33,
    "pt": 1,
    "type": "single",
-   "q": "人巴貝氏原蟲症（human babesiosis）感染之最佳治療用藥為何？①青黴素（penicillin） ②四環素 （tetracycline） ③克林達黴素（clindamycin） ④奎寧（quinine）",
+   "q": "人巴貝氏原蟲症（human babesiosis）感染之最佳治療用藥為何？①青黴素（penicillin） ②四環素（tetracycline） ③克林達黴素（clindamycin） ④奎寧（quinine）",
    "o": [
     "①②",
     "②③",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "李先生到非洲旅遊時遭到某種蠅類叮咬，不久叮咬處發生下疳（chancre），後來併有發燒、後頸淋巴結腫大 等症狀，晚期於腦脊髓液中檢出的寄生蟲數亦高，他最可能感染下列何種寄生蟲？",
+   "q": "李先生到非洲旅遊時遭到某種蠅類叮咬，不久叮咬處發生下疳（chancre），後來併有發燒、後頸淋巴結腫大等症狀，晚期於腦脊髓液中檢出的寄生蟲數亦高，他最可能感染下列何種寄生蟲？",
    "o": [
     "杜氏利什曼原蟲（Leishmania donovani）",
     "枯西氏錐蟲（Trypanosoma cruzi）",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "某大型汽車公司的 3,000 名員工從 1980 年就開始接受了初步健康檢查。從 1980 年後該公司每三年提供一次 員工健康檢查，並可透過健康檢查結果與追蹤結果找出員工是否有罹患肝癌。研究者使用該公司之上述相關 數據來探討肝癌與該公司工廠中接觸油漆之間的相關性。上述描述最有可能是下列何種研究設計？",
+   "q": "某大型汽車公司的 3,000 名員工從 1980 年就開始接受了初步健康檢查。從 1980 年後該公司每三年提供一次員工健康檢查，並可透過健康檢查結果與追蹤結果找出員工是否有罹患肝癌。研究者使用該公司之上述相關數據來探討肝癌與該公司工廠中接觸油漆之間的相關性。上述描述最有可能是下列何種研究設計？",
    "o": [
     "隨機對照試驗",
     "世代研究",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "對某國小一年級學童進行齲齒調查，發現每百名男學童有 24 人齲齒，每百名女學童有 12 人齲齒，因此推論 男學童的齲齒發生率是女學童的 2 倍。上述推論不適當，其最主要原因為何？",
+   "q": "對某國小一年級學童進行齲齒調查，發現每百名男學童有 24 人齲齒，每百名女學童有 12 人齲齒，因此推論男學童的齲齒發生率是女學童的 2 倍。上述推論不適當，其最主要原因為何？",
    "o": [
     "不知道調查總人數",
     "此為盛行率，並非發生率",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "某研究者想探討某基因多型性（AA／AG 組相對 GG 組）是否與口腔癌的發生有關，收集 200 名口腔癌患者與 200 名沒有口腔癌的健康者的資料，但該研究者懷疑該基因型與口腔癌的關聯性是否因抽菸狀態不同而不一 樣，下列那一個考量或處理最能幫助該研究者解決此問題？",
+   "q": "某研究者想探討某基因多型性（AA／AG 組相對 GG 組）是否與口腔癌的發生有關，收集 200 名口腔癌患者與 200 名沒有口腔癌的健康者的資料，但該研究者懷疑該基因型與口腔癌的關聯性是否因抽菸狀態不同而不一樣，下列那一個考量或處理最能幫助該研究者解決此問題？",
    "o": [
     "檢定抽菸與基因型對口腔癌的交互作用（interaction）",
     "將抽菸狀態的變項加入羅吉斯（logistic）迴歸模式中做調整即可解決",
@@ -691,7 +691,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "長期照護服務種類繁多，為了協助民眾使用適當服務，由專門人員負責發掘社區中需要服務的個案，進行個 案評估、擬定服務計畫、協助引進服務、監測服務的提供與評估服務成效，這個服務制度稱之為：",
+   "q": "長期照護服務種類繁多，為了協助民眾使用適當服務，由專門人員負責發掘社區中需要服務的個案，進行個案評估、擬定服務計畫、協助引進服務、監測服務的提供與評估服務成效，這個服務制度稱之為：",
    "o": [
     "照顧管理",
     "居家照護",
@@ -733,7 +733,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "下列抗腫瘤藥物中，何者可與微小管蛋白 tubulin 結合，進而阻斷 tubulin 聚合成小管，抑制腫瘤細胞生 長？",
+   "q": "下列抗腫瘤藥物中，何者可與微小管蛋白 tubulin 結合，進而阻斷 tubulin 聚合成小管，抑制腫瘤細胞生長？",
    "o": [
     "cisplatin",
     "cytarabine",
@@ -1069,7 +1069,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "下列何種磷脂質於細胞凋亡後，會由細胞膜的內層翻轉出來到細胞膜的外層，被巨噬細胞識別以進行吞噬作 用？",
+   "q": "下列何種磷脂質於細胞凋亡後，會由細胞膜的內層翻轉出來到細胞膜的外層，被巨噬細胞識別以進行吞噬作用？",
    "o": [
     "phosphatidylcholine",
     "phosphatidylserine",
@@ -1111,7 +1111,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "腎臟移植後腎臟切片發現腎臟間質、腎小管上皮細胞間與血管內皮有淋巴細胞浸潤，有小血管壁出現壞死現 象，未出現間質纖維化與腎小管萎縮，螢光染色未發現有抗體或 C4d 補體沉積。下列何者為最可能的診斷？",
+   "q": "腎臟移植後腎臟切片發現腎臟間質、腎小管上皮細胞間與血管內皮有淋巴細胞浸潤，有小血管壁出現壞死現象，未出現間質纖維化與腎小管萎縮，螢光染色未發現有抗體或 C4d 補體沉積。下列何者為最可能的診斷？",
    "o": [
     "慢性排斥（chronic rejection）",
     "超急性排斥（hyperacute rejection）",
@@ -1251,7 +1251,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "n": 89,
    "pt": 1,
    "type": "single",
-   "q": "下列何者對於類風濕性關節炎（rheumatoid arthritis）發生機轉的重要性最為明確，且已有專一性拮抗劑 用於治療？",
+   "q": "下列何者對於類風濕性關節炎（rheumatoid arthritis）發生機轉的重要性最為明確，且已有專一性拮抗劑用於治療？",
    "o": [
     "rheumatoid factor",
     "IL-2",
@@ -1377,7 +1377,7 @@ window.APP_EXAM_PAPERS['doc-115-1-med2'] = {
    "n": 98,
    "pt": 1,
    "type": "single",
-   "q": "與乳房乳突瘤（papilloma）的乳突比較，乳突狀原位癌（papillary ductal carcinoma in situ）其乳突的 病理特徵中，最有鑑別力者為：",
+   "q": "與乳房乳突瘤（papilloma）的乳突比較，乳突狀原位癌（papillary ductal carcinoma in situ）其乳突的病理特徵中，最有鑑別力者為：",
    "o": [
     "無肌上皮細胞",
     "缺乏纖維血管組織",

@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "為了減少腹腔鏡膽囊切除術後之併發症，須特別注意卡洛氏三角（Calot's triangle），下列何者 為卡洛氏三角之組成？",
+   "q": "為了減少腹腔鏡膽囊切除術後之併發症，須特別注意卡洛氏三角（Calot's triangle），下列何者為卡洛氏三角之組成？",
    "o": [
     "總膽管，右肝動脈，膽囊管",
     "右肝管，肝臟下緣，膽囊管",
@@ -271,7 +271,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "n": 19,
    "pt": 1,
    "type": "single",
-   "q": "蔡女士不幸發生瓦斯氣爆燒傷，經救護車送至急診室，急診醫師檢查初步生命跡象穩定，發現燒傷 水泡、脫皮範圍在整個雙側上肢、前胸及腹部深二度燒傷，於急診室測量體重為60公斤；依據 “Rule of nines”其燒傷面積為何？又根據”Parkland formula”前8小時應給與多少輸液？",
+   "q": "蔡女士不幸發生瓦斯氣爆燒傷，經救護車送至急診室，急診醫師檢查初步生命跡象穩定，發現燒傷水泡、脫皮範圍在整個雙側上肢、前胸及腹部深二度燒傷，於急診室測量體重為60公斤；依據 “Rule of nines”其燒傷面積為何？又根據”Parkland formula”前8小時應給與多少輸液？",
    "o": [
     "36%；8640 ml乳酸鹽林格氏液（Lactated Ringer's solution）",
     "36%；4320 ml乳酸鹽林格氏液（Lactated Ringer's solution）",
@@ -327,12 +327,12 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "67歲男性，吸菸20年，糖尿病5年僅用口服血糖藥治療，因心肌梗塞入院，給了兩種抗血小板藥 物，在主動脈幫浦（intra-aortic balloon pumping）支持下血壓80/60 mmHg，左心射出率約 35%，且左主冠狀動脈有80%狹窄，左迴旋枝中段多處75%到85%狹窄，右冠狀動脈有兩處80%狹窄， 下列建議何者最不適當？",
+   "q": "67歲男性，吸菸20年，糖尿病5年僅用口服血糖藥治療，因心肌梗塞入院，給了兩種抗血小板藥物，在主動脈幫浦（intra-aortic balloon pumping）支持下血壓80/60 mmHg，左心射出率約 35%，且左主冠狀動脈有80%狹窄，左迴旋枝中段多處75%到85%狹窄，右冠狀動脈有兩處80%狹窄，下列建議何者最不適當？",
    "o": [
     "高度建議先行冠狀動脈繞道術（coronary artery bypass grafting）",
     "可考慮放置更高階機械循環輔助（mechanical circulatory support），如葉克膜、心室輔助器",
     "應該等抗血小板藥效過後，才行手術，減少出血之可能",
-    "不停跳之冠狀動脈繞道術式（off-pump CABG）與行心肺機之冠狀動脈繞道術式（on-pump CABG） 相比，並無較佳之長期成果"
+    "不停跳之冠狀動脈繞道術式（off-pump CABG）與行心肺機之冠狀動脈繞道術式（on-pump CABG）相比，並無較佳之長期成果"
    ],
    "a": 2,
    "exp": "✅ (C) 應等抗血小板藥效過後才手術以減少出血（最不適當）：病人已是左主冠狀動脈嚴重狹窄合併心因性休克、需主動脈氣球幫浦支持——這是不能等待的急症；延遲手術的死亡風險遠高於出血風險，臨床上會以血品備援與輸血策略處理出血問題。\n❌ (A) 高度建議先行冠狀動脈繞道術：適當，左主冠狀動脈加三條血管病變且左心功能不佳，是繞道手術的明確適應症。\n❌ (B) 可考慮更高階的機械循環輔助：適當。\n❌ (D) 不停跳與心肺機下的繞道術長期成果無明顯差異：正確，多項隨機試驗（ROOBY、CORONARY）結論一致。\n📚 出處：2021 ACC/AHA/SCAI 冠狀動脈血流重建指引；ROOBY 與 CORONARY 試驗。"
@@ -343,10 +343,10 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "type": "single",
    "q": "有關機械循環輔助（mechanical circulatory support）之敘述，下列何者錯誤？",
    "o": [
-    "根據IABP-SHOCK II trial報告，主動脈幫浦（IABP）可以對心因性休克之病患，提供比只使用最 佳藥物治療更好的存活率",
-    "在REMATCH trial報告中，植入型之左心室輔助器，可以對第四級心衰竭病人提供比最佳藥物治療 更好的存活率",
+    "根據IABP-SHOCK II trial報告，主動脈幫浦（IABP）可以對心因性休克之病患，提供比只使用最佳藥物治療更好的存活率",
+    "在REMATCH trial報告中，植入型之左心室輔助器，可以對第四級心衰竭病人提供比最佳藥物治療更好的存活率",
     "如果要選擇同時對心肺衰竭都可以支持的循環輔助，只有葉克膜（extracorporeal membrane oxygenation, ECMO）",
-    "長效型之心室輔助器（durable ventricular assist device）不但可以用來過渡到心臟移植 （bridge to transplant），也被允許做為終極治療（destination therapy）"
+    "長效型之心室輔助器（durable ventricular assist device）不但可以用來過渡到心臟移植（bridge to transplant），也被允許做為終極治療（destination therapy）"
    ],
    "a": 0,
    "exp": "✅ (A) 依 IABP-SHOCK II 試驗，主動脈氣球幫浦可提供比最佳藥物治療更好的存活率（錯誤）：該試驗的結論恰恰相反——常規使用氣球幫浦「並未」降低心肌梗塞合併心因性休克病人的 30 天與長期死亡率，因此指引已將其建議等級下修。\n❌ (B) REMATCH 試驗顯示植入型左心室輔助器優於最佳藥物治療：正確，是終極治療概念的奠基研究。\n❌ (C) 能同時支持心肺衰竭的只有葉克膜：正確，其他裝置僅提供循環支持。\n❌ (D) 長效型心室輔助器可作為過渡到移植與終極治療：正確。\n📚 出處：Thiele H 等 NEJM 2012（IABP-SHOCK II）；Rose EA 等 NEJM 2001（REMATCH）。"
@@ -355,7 +355,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "n": 25,
    "pt": 1,
    "type": "single",
-   "q": "71歲陳先生，因吞嚥困難至醫院檢查，證實是食道鱗狀上皮細胞癌（squamous cell carcinoma），經一系列檢查，發現腫瘤侵犯食道肌肉層但未超過肌肉層，有三顆淋巴轉移，但無 遠端轉移，細胞為中度分化（moderately differentiated）。根據AJCC第八版，陳先生為食道癌 病理分期第幾期？",
+   "q": "71歲陳先生，因吞嚥困難至醫院檢查，證實是食道鱗狀上皮細胞癌（squamous cell carcinoma），經一系列檢查，發現腫瘤侵犯食道肌肉層但未超過肌肉層，有三顆淋巴轉移，但無遠端轉移，細胞為中度分化（moderately differentiated）。根據AJCC第八版，陳先生為食道癌病理分期第幾期？",
    "o": [
     "IB",
     "IIB",
@@ -442,8 +442,8 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "q": "關於門靜脈高壓（portal hypertension）的敘述，下列何者錯誤？",
    "o": [
     "門靜脈高壓定義為門靜脈壓力與肝靜脈壓力差大於5 mmHg",
-    "由冠狀靜脈（coronary vein）及胃短靜脈（short gastric vein）匯入奇靜脈（azygos vein）產 生之側支循環於臨床的重要性是造成胃食道靜脈曲張",
-    "caput medusae是由於left portal vein和epigastric vein之間臍靜脈（umbilical vein）的再疏 通（recanalization）",
+    "由冠狀靜脈（coronary vein）及胃短靜脈（short gastric vein）匯入奇靜脈（azygos vein）產生之側支循環於臨床的重要性是造成胃食道靜脈曲張",
+    "caput medusae是由於left portal vein和epigastric vein之間臍靜脈（umbilical vein）的再疏通（recanalization）",
     "酒精性肝硬化（alcoholic cirrhosis）病人其門靜脈血流阻力發生之處在presinusoidal level"
    ],
    "a": 3,
@@ -456,7 +456,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "q": "有關急性闌尾炎的敘述，下列何者錯誤？",
    "o": [
     "除了白血球數目外，C-反應蛋白（C-reactive protein）、膽色素、前降鈣素（procalcitonin） 檢測有助於預測穿孔性闌尾炎",
-    "非複雜性闌尾炎接受內科抗生素治療，約四分之一病人在一年內須接受手術治療，且有較高比率發 生複雜性闌尾炎",
+    "非複雜性闌尾炎接受內科抗生素治療，約四分之一病人在一年內須接受手術治療，且有較高比率發生複雜性闌尾炎",
     "單孔腹腔鏡手術的結果與美觀均比傳統腹腔鏡手術好",
     "急性闌尾炎是闌尾癌最常見的表徵"
    ],
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "關於Bismuth-Corlette type I近端膽管癌（proximal cholangiocarcinoma）的手術治療，下列何 項處置為最不必要之手術？",
+   "q": "關於Bismuth-Corlette type I近端膽管癌（proximal cholangiocarcinoma）的手術治療，下列何項處置為最不必要之手術？",
    "o": [
     "膽囊切除",
     "總膽管切除",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "一位35歲男性因multiple endocrine neoplasia type 2罹患雙側pheochromocytoma，接受雙側腎 上腺切除後產生Nelson’s syndrome，下列症狀何者與Nelson’s syndrome較無關？",
+   "q": "一位35歲男性因multiple endocrine neoplasia type 2罹患雙側pheochromocytoma，接受雙側腎上腺切除後產生Nelson’s syndrome，下列症狀何者與Nelson’s syndrome較無關？",
    "o": [
     "hyperpigmentation",
     "visual field defect",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "一位40歲女性因高血鈣被懷疑罹患primary hyperparathyroidism，因近親有高血鈣的家族史，為 排除familial hypocalciuric hypercalcemia，下列何項檢查最為適當？",
+   "q": "一位40歲女性因高血鈣被懷疑罹患primary hyperparathyroidism，因近親有高血鈣的家族史，為排除familial hypocalciuric hypercalcemia，下列何項檢查最為適當？",
    "o": [
     "serum intact parathyroid hormone（PTH）",
     "24-hour urine calcium",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "58歲男性病患曾經因罹患濾泡狀甲狀腺癌接受過全甲狀腺切除及三次放射碘治療，目前檢驗結果： thyroglobulin 3872.43 ng/mL，頸部超音波未發現再犯，¹³¹I WBS亦未顯示再犯，FDG-PET顯示肺 部及骨骼多處轉移病灶，肺部CT追蹤發現肺轉移病灶明顯增多，下列處置何者最不適當？",
+   "q": "58歲男性病患曾經因罹患濾泡狀甲狀腺癌接受過全甲狀腺切除及三次放射碘治療，目前檢驗結果： thyroglobulin 3872.43 ng/mL，頸部超音波未發現再犯，¹³¹I WBS亦未顯示再犯，FDG-PET顯示肺部及骨骼多處轉移病灶，肺部CT追蹤發現肺轉移病灶明顯增多，下列處置何者最不適當？",
    "o": [
     "應再予以大劑量放射碘治療",
     "應予以sorafenib治療",
@@ -651,7 +651,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "疝氣（hernia）係指器官或組織經由鄰近之壁層缺陷突出。腸道經由腹膜腔內之腸繫膜缺損突出稱 之為下列何者？",
+   "q": "疝氣（hernia）係指器官或組織經由鄰近之壁層缺陷突出。腸道經由腹膜腔內之腸繫膜缺損突出稱之為下列何者？",
    "o": [
     "外部疝氣（external hernia）",
     "內部疝氣（internal hernia）",
@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "神經母細胞瘤（neuroblastoma）約占兒童癌症10%，大多病童因診斷時多已較後期，故預後較差， 但依據國際神經母細胞瘤分期系統（International Neuroblastoma Staging System）之4S分期一 般則預後較佳，下列何者不屬於4S分期？",
+   "q": "神經母細胞瘤（neuroblastoma）約占兒童癌症10%，大多病童因診斷時多已較後期，故預後較差， 但依據國際神經母細胞瘤分期系統（International Neuroblastoma Staging System）之4S分期一般則預後較佳，下列何者不屬於4S分期？",
    "o": [
     "一歲以下發病",
     "限局部原發腫瘤且擴散限於皮膚",
@@ -693,7 +693,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "n": 49,
    "pt": 1,
    "type": "single",
-   "q": "下列先天性肺部異常（bronchopulmonary malformations），何者最不容易出現自發性氣胸 （spontaneous pneumothorax）？",
+   "q": "下列先天性肺部異常（bronchopulmonary malformations），何者最不容易出現自發性氣胸（spontaneous pneumothorax）？",
    "o": [
     "先天性肺葉氣腫（congenital lobar emphysema）",
     "支氣管源性囊腫（bronchogenic cyst）",
@@ -751,12 +751,12 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "n": 53,
    "pt": 1,
    "type": "single",
-   "q": "在美國，每年估計有1%～2%的孕婦需要進行必須的外科手術，依據美國胃腸內視鏡外科醫生協會 （The Society of American Gastrointestinal Endoscopic Surgeons）建議在懷孕期間進行腹腔 鏡手術的指南，下列與腹腔鏡手術有關的準則，何者錯誤？",
+   "q": "在美國，每年估計有1%～2%的孕婦需要進行必須的外科手術，依據美國胃腸內視鏡外科醫生協會（The Society of American Gastrointestinal Endoscopic Surgeons）建議在懷孕期間進行腹腔鏡手術的指南，下列與腹腔鏡手術有關的準則，何者錯誤？",
    "o": [
     "診斷性腹腔鏡檢查法（diagnostic laparoscopy）可以考慮用於懷孕患者的急性腹腔檢查與治療",
     "孕婦腹腔鏡檢查期間應監測術中的CO₂濃度",
     "腹腔鏡膽囊切除術是妊娠期膽囊疾病患者的首選治療方法，但只限於懷孕後期（third trimester）",
-    "懷孕期間有症狀的總膽管結石（choledocholithiasis），可以考慮用經內視鏡逆行性膽胰管攝影 術（endoscopic retrograde cholangiopancreatography, ERCP）及括約肌切開取石術，合併腹腔 鏡膽囊切除術處理"
+    "懷孕期間有症狀的總膽管結石（choledocholithiasis），可以考慮用經內視鏡逆行性膽胰管攝影術（endoscopic retrograde cholangiopancreatography, ERCP）及括約肌切開取石術，合併腹腔鏡膽囊切除術處理"
    ],
    "a": 2,
    "exp": "✅ (C) 腹腔鏡膽囊切除是妊娠期膽囊疾病的首選治療，但只限於懷孕後期（錯誤）：現行建議是「任何一個孕期都可以安全施行」，不需刻意延到第三孕期——反而是延遲手術會提高復發、早產與併發症的風險（第二孕期在操作空間上最為方便，但並非唯一可行的時機）。\n❌ (A) 診斷性腹腔鏡可考慮用於孕婦的急性腹症：正確。\n❌ (B) 術中應監測二氧化碳濃度：正確，以呼氣末二氧化碳監測並調整通氣。\n❌ (D) 有症狀的總膽管結石可用內視鏡逆行性膽胰管攝影合併腹腔鏡膽囊切除處理：正確，術中應做好胎兒的輻射屏蔽。\n📚 出處：美國胃腸內視鏡外科醫學會（SAGES）妊娠期腹腔鏡手術使用指引。"
@@ -765,7 +765,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "n": 54,
    "pt": 1,
    "type": "single",
-   "q": "消化性潰瘍穿孔（perforated peptic ulcer）是典型的外科急症，其手術方式有腹腔鏡手術與開 腹手術，下列敘述何者錯誤？",
+   "q": "消化性潰瘍穿孔（perforated peptic ulcer）是典型的外科急症，其手術方式有腹腔鏡手術與開腹手術，下列敘述何者錯誤？",
    "o": [
     "消化性潰瘍穿孔也可以腹腔鏡治療，小於1厘米的穿孔通常可以用縫合方式修補穿孔，並用血流支 配良好的網膜支撐",
     "在2001年以後進行的隨機對照試驗中，腹腔鏡手術比開腹手術需更多時間",
@@ -781,9 +781,9 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "type": "single",
    "q": "關於內視鏡及血管內手術（endoluminal and endovascular surgery）的敘述，下列何者錯誤？",
    "o": [
-    "良性原因引起的消化道狹窄（benign gastrointestinal stricture），比較不建議用支架 （stenting）的方式治療，除非預期患者餘命不長",
+    "良性原因引起的消化道狹窄（benign gastrointestinal stricture），比較不建議用支架（stenting）的方式治療，除非預期患者餘命不長",
     "在膽道或泌尿道阻塞，常用塑膠支架（plastic stent）做暫時性的治療",
-    "金屬支架（metal stent）可以讓組織長進去（tissue ingrowth），進而預防支架的位移 （migration），但是長久下來仍有管路阻塞之疑慮",
+    "金屬支架（metal stent）可以讓組織長進去（tissue ingrowth），進而預防支架的位移（migration），但是長久下來仍有管路阻塞之疑慮",
     "冠狀動脈的塗藥支架（drug-eluting coronary stents）可以減少血管內皮的增生（endothelial proliferation），幫助血管的暢通且不需要抗凝血劑去預防血栓（thrombosis）"
    ],
    "a": 3,
@@ -807,7 +807,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "20歲男性足球比賽中間被絆倒，足部受傷時是在內翻（inversion）及蹠屈（plantar flexion）的 姿勢，急診室檢查發現足踝瘀青腫脹，下列敘述何者最不適當？",
+   "q": "20歲男性足球比賽中間被絆倒，足部受傷時是在內翻（inversion）及蹠屈（plantar flexion）的姿勢，急診室檢查發現足踝瘀青腫脹，下列敘述何者最不適當？",
    "o": [
     "可能造成外側足部韌帶的受傷，最常受傷的是anterior talofibular ligament",
     "可能造成內側三角韌帶（deltoid ligament）的撕除性骨折（avulsion fracture）",
@@ -849,7 +849,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "一位11歲小朋友，身高150公分，體重80公斤，近兩星期覺得走路有困難，無法上下樓梯，兩側的 髖關節都覺得僵硬疼痛，無法翹腳而且走路跛行，下列的疾病診斷中那一項最有可能？",
+   "q": "一位11歲小朋友，身高150公分，體重80公斤，近兩星期覺得走路有困難，無法上下樓梯，兩側的髖關節都覺得僵硬疼痛，無法翹腳而且走路跛行，下列的疾病診斷中那一項最有可能？",
    "o": [
     "髖關節發育不良（developmental dysplasia of the hip）",
     "股骨頭骨骺滑脫症（slipped capital femoral epiphysis）",
@@ -877,7 +877,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "n": 62,
    "pt": 1,
    "type": "single",
-   "q": "有關頸椎後縱韌帶骨化症（ossification of the posterior longitudinal ligament），下列敘 述何者最不適當？",
+   "q": "有關頸椎後縱韌帶骨化症（ossification of the posterior longitudinal ligament），下列敘述何者最不適當？",
    "o": [
     "好發於亞洲人，且男性較多",
     "最常見於頸椎第四、五、六節（C4, C5, C6）",
@@ -919,7 +919,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "65歲抽菸男性，主訴最近半年反覆性無痛血尿，靜脈尿路攝影（IVU）發現膀胱左側有一2公分陰 影，膀胱鏡發現膀胱腫瘤。在診斷腫瘤侵犯深度方面，下列何者最準確？",
+   "q": "65歲抽菸男性，主訴最近半年反覆性無痛血尿，靜脈尿路攝影（IVU）發現膀胱左側有一2公分陰影，膀胱鏡發現膀胱腫瘤。在診斷腫瘤侵犯深度方面，下列何者最準確？",
    "o": [
     "電腦斷層檢查（CT）",
     "多變項核磁共振檢查（multiparametric MRI）",
@@ -950,8 +950,8 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "q": "下列有關良性前列腺增生（benign prostatic hyperplasia）病人檢查的敘述，何者最不恰當？",
    "o": [
     "病人需要進行尿液分析以排除感染或血尿，並視需要進行血清肌酸酐測量以評估腎功能",
-    "建議每位病人都應安排上泌尿道的影像學檢查（腎臟超音波或電腦斷層掃描），以了解前列腺增生 造成膀胱出口阻塞的嚴重程度",
-    "不建議常規施行膀胱鏡檢查來確定病人是否需要治療，但若進行膀胱鏡檢查可以幫助要接受侵入性 治療的病人選擇其手術方法",
+    "建議每位病人都應安排上泌尿道的影像學檢查（腎臟超音波或電腦斷層掃描），以了解前列腺增生造成膀胱出口阻塞的嚴重程度",
+    "不建議常規施行膀胱鏡檢查來確定病人是否需要治療，但若進行膀胱鏡檢查可以幫助要接受侵入性治療的病人選擇其手術方法",
     "疑似神經性膀胱或前列腺手術失敗的病人，可考慮先施行膀胱壓力圖和進一步的尿路動力學檢查"
    ],
    "a": 1,
@@ -975,7 +975,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "n": 69,
    "pt": 1,
    "type": "single",
-   "q": "36歲男性因不孕症求診，精液分析顯示無精子，抽血檢驗生殖相關荷爾蒙都正常。身體診察發現兩 側睪丸及輸精管皆正常，兩側副睪腫脹飽滿。睪丸切片檢查發現睪丸組織造精都正常。預計安排試 管嬰兒治療，須進行取精手術。下列何處最不可能取到精子？",
+   "q": "36歲男性因不孕症求診，精液分析顯示無精子，抽血檢驗生殖相關荷爾蒙都正常。身體診察發現兩側睪丸及輸精管皆正常，兩側副睪腫脹飽滿。睪丸切片檢查發現睪丸組織造精都正常。預計安排試管嬰兒治療，須進行取精手術。下列何處最不可能取到精子？",
    "o": [
     "睪丸（testis）",
     "副睪（epididymis）",
@@ -1008,7 +1008,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
     "逆流的程度可以分為五級，第一級是指逆流到腎盂",
     "第一級到第三級逆流，輸尿管及腎盂並未擴張",
     "手術可以將輸尿管埋在膀胱的黏膜下通道來矯正逆流，通道的長度與輸尿管的直徑比例建議為5：1",
-    "目前主要的治療已轉變為將膠原蛋白或玻尿酸注射到輸尿管開口來矯正逆流，再也不需要靠侵入性 的手術來治療"
+    "目前主要的治療已轉變為將膠原蛋白或玻尿酸注射到輸尿管開口來矯正逆流，再也不需要靠侵入性的手術來治療"
    ],
    "a": 2,
    "exp": "✅ (C) 手術把輸尿管埋在膀胱黏膜下通道，通道長度與輸尿管直徑比例建議為 5：1：正確，這是 Paquin 提出的原則——足夠長的黏膜下隧道才能在膀胱充盈時形成有效的活瓣機制。\n❌ (A) 第一級是指逆流到腎盂：第一級只逆流到「輸尿管」而未達腎盂。\n❌ (B) 第一到第三級輸尿管及腎盂並未擴張：第三級已有輸尿管與腎盂的「輕度」擴張。\n❌ (D) 已不需侵入性手術：內視鏡注射填充劑是選項之一，但成功率不及手術，高等級逆流與突破性感染者仍需輸尿管再植手術。\n📚 出處：《Campbell-Walsh-Wein Urology》第 12 版，膀胱輸尿管逆流章；國際逆流研究委員會分級。"
@@ -1017,7 +1017,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "75歲老人由療養院送來，主訴腹脹，腹部X光片如圖（A），下消化道鋇劑攝影如圖（B），則其最 可能的診斷為下列何者？",
+   "q": "75歲老人由療養院送來，主訴腹脹，腹部X光片如圖（A），下消化道鋇劑攝影如圖（B），則其最可能的診斷為下列何者？",
    "o": [
     "無力性腸阻塞（adynamic ileus）",
     "上腸繫膜動脈症候群（superior mesenteric artery syndrome）",
@@ -1032,7 +1032,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "附圖是一位13歲女性脛骨骨肉瘤（osteosarcoma）的膝部X光影像，箭頭所指的影像表現是下列何 者？",
+   "q": "附圖是一位13歲女性脛骨骨肉瘤（osteosarcoma）的膝部X光影像，箭頭所指的影像表現是下列何者？",
    "o": [
     "遊動體（loose body）",
     "軟組織鈣化（soft tissue calcification）",
@@ -1047,7 +1047,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "n": 74,
    "pt": 1,
    "type": "single",
-   "q": "78歲女性，主訴一週以來步態不穩且頭痛。未注射顯影劑的頭部電腦斷層影像如圖，最可能的診斷 為何？",
+   "q": "78歲女性，主訴一週以來步態不穩且頭痛。未注射顯影劑的頭部電腦斷層影像如圖，最可能的診斷為何？",
    "o": [
     "bilateral subarachnoid hemorrhage",
     "bilateral meningioma",
@@ -1062,7 +1062,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "25歲女性因發燒到急診，病人主訴雙側腰痠痛及頻尿。體溫39℃，血壓110/78 mmHg，心跳 92/min。抽血檢查發現：白血球10,000/μL，血紅素12 g/dL，血小板165,000/μL。肝腎功能正 常。尿液檢查發現白血球＞100/HPF，紅血球5～10/HPF，尿液懷孕測驗為陰性。下列敘述何者最適 當？",
+   "q": "25歲女性因發燒到急診，病人主訴雙側腰痠痛及頻尿。體溫39℃，血壓110/78 mmHg，心跳 92/min。抽血檢查發現：白血球10,000/μL，血紅素12 g/dL，血小板165,000/μL。肝腎功能正常。尿液檢查發現白血球＞100/HPF，紅血球5～10/HPF，尿液懷孕測驗為陰性。下列敘述何者最適當？",
    "o": [
     "做血液細菌培養的結果有20%與尿液培養結果不同",
     "腎臟超音波檢查是診斷有無結石或腎膿瘍的最敏感方法",
@@ -1076,7 +1076,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "n": 76,
    "pt": 1,
    "type": "single",
-   "q": "15歲男性，因陰囊疼痛數小時後至急診，發現睪丸腫大及壓痛，有關此臨床狀況，下列敘述何者最 不適當？",
+   "q": "15歲男性，因陰囊疼痛數小時後至急診，發現睪丸腫大及壓痛，有關此臨床狀況，下列敘述何者最不適當？",
    "o": [
     "如合併頻尿及解尿疼痛時，診斷為副睪炎比睪丸扭轉機率高",
     "懷疑睪丸扭轉時，檢查常發現患側提睪反射（cremasteric reflex）消失",
@@ -1132,7 +1132,7 @@ window.APP_EXAM_PAPERS['doc-114-1-med5'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "王先生89歲，育有5位子女，與小兒子同住，10年前被診斷阿茲海默症。王先生在罹病前就已經指 定了一位很要好的朋友蔡先生為其代理人，當病情逐年惡化，已無法經進食攝取足夠維持生理需求 之能量。試過放置鼻胃管，但多次被王先生拔除。你是一般外科醫師，王先生被家屬帶來門診，由 神經內科轉至外科希望你能幫王先生做灌食用胃造口手術，小兒子同意，但其他不同住的子女反 對，下列何者最適當？",
+   "q": "王先生89歲，育有5位子女，與小兒子同住，10年前被診斷阿茲海默症。王先生在罹病前就已經指定了一位很要好的朋友蔡先生為其代理人，當病情逐年惡化，已無法經進食攝取足夠維持生理需求之能量。試過放置鼻胃管，但多次被王先生拔除。你是一般外科醫師，王先生被家屬帶來門診，由神經內科轉至外科希望你能幫王先生做灌食用胃造口手術，小兒子同意，但其他不同住的子女反對，下列何者最適當？",
    "o": [
     "因為蔡先生沒有血緣關係，所以蔡先生並沒有參與醫療決策的權利",
     "5位子女意見不同時，應以長子的意見為優先",

@@ -19,7 +19,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "n": 1,
    "pt": 1,
    "type": "single",
-   "q": "65 歲罹患糖尿病的男性因長期咳嗽、體重減輕及夜間盜汗就醫。經胸部 X 光檢查發現雙側肺上葉有空洞性病 變，痰液抹片檢查顯示抗酸性染色（acid-fast stain）為陽性。醫師進一步詢問病史，發現該患者年輕時曾 與肺結核患者有密切接觸。下列何種免疫機制最可能使該患者在年輕時感染無明顯症狀，而經過多年後才發 病？",
+   "q": "65 歲罹患糖尿病的男性因長期咳嗽、體重減輕及夜間盜汗就醫。經胸部 X 光檢查發現雙側肺上葉有空洞性病變，痰液抹片檢查顯示抗酸性染色（acid-fast stain）為陽性。醫師進一步詢問病史，發現該患者年輕時曾與肺結核患者有密切接觸。下列何種免疫機制最可能使該患者在年輕時感染無明顯症狀，而經過多年後才發病？",
    "o": [
     "大型乾酪化肉芽腫（caseous granulomas）的形成因而抑制細菌的清除",
     "結核分枝桿菌的抗原快速突變以逃脫免疫系統辨識",
@@ -65,7 +65,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "o": [
     "干擾素與細胞激素可能引起類流感症狀",
     "大量抗原和抗體的存在可能形成免疫複合物，進而引發第三型過敏反應（type Ⅲ hypersensitivity）",
-    "伊波拉與登革病毒都可造成出血熱（hemorrhagic fever），主要機轉都是由病毒蛋白直接破壞細胞 （cytopathic damage）而引起",
+    "伊波拉與登革病毒都可造成出血熱（hemorrhagic fever），主要機轉都是由病毒蛋白直接破壞細胞（cytopathic damage）而引起",
     "在病毒感染的潛伏期（incubation period），病毒已開始複製，但尚未造成疾病"
    ],
    "a": 2,
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "細菌之青黴素結合蛋白質（penicillin-binding protein）超量表現或發生點突變時，最有可能使細菌對下列 那一類抗生素出現抗藥性？",
+   "q": "細菌之青黴素結合蛋白質（penicillin-binding protein）超量表現或發生點突變時，最有可能使細菌對下列那一類抗生素出現抗藥性？",
    "o": [
     "頭孢子素類（cephalosporins）",
     "大環內酯類（macrolides）",
@@ -135,8 +135,8 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "o": [
     "VDRL 與 RPR 都屬於 nontreponemal test，通常用於篩檢",
     "Nontreponemal test 具有高敏感性的優點，但在下疳（chancre）時期常呈陰性",
-    "紅斑性狼瘡（systemic lupus erythematosus）患者 nontreponemal test 和 treponemal test 都可能出現 偽陽性結果",
-    "血清 treponemal test 在治療後抗體轉陰（seroreversion）的比例較 nontreponemal test 高，適合做為疾 病治療成效的指標"
+    "紅斑性狼瘡（systemic lupus erythematosus）患者 nontreponemal test 和 treponemal test 都可能出現偽陽性結果",
+    "血清 treponemal test 在治療後抗體轉陰（seroreversion）的比例較 nontreponemal test 高，適合做為疾病治療成效的指標"
    ],
    "a": 3,
    "exp": "✅ (D) 血清 treponemal test 治療後抗體轉陰比例較高，適合作為療效指標（此敘述錯誤）：梅毒螺旋體特異性試驗（TPHA、FTA-ABS、CIA）一旦陽性多終身持續，不因治療而轉陰；追蹤療效應用 nontreponemal test 的效價變化（如 RPR 下降四倍以上）。\n❌ (A) VDRL 與 RPR 屬 nontreponemal test，用於篩檢：正確，兩者測的是抗心脂質抗體。\n❌ (B) 敏感性高但在下疳時期常呈陰性：正確，第一期早期抗體尚未產生，可有偽陰性（另有高效價時的前帶現象）。\n❌ (C) 紅斑性狼瘡患者兩類試驗都可能偽陽性：正確，自體免疫疾病與抗磷脂質抗體症候群是典型的偽陽性來源。\n📚 出處：Harrison《Principles of Internal Medicine》第 21 版，梅毒章；CDC《Sexually Transmitted Infections Treatment Guidelines》（2021）。"
@@ -173,7 +173,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "n": 12,
    "pt": 1,
    "type": "single",
-   "q": "下列何者可以在人類造成癌症？①腺病毒（adenovirus） ②單純疱疹病毒（herpes simplex virus） ③ 人類疱疹病毒 4 型（human herpesvirus 4） ④人類疱疹病毒 8 型（human herpesvirus 8） ⑤痘病毒 （poxviruses） ⑥人類嗜 T 淋巴細胞病毒 1 型（human T-lymphotropic virus 1）",
+   "q": "下列何者可以在人類造成癌症？①腺病毒（adenovirus） ②單純疱疹病毒（herpes simplex virus） ③ 人類疱疹病毒 4 型（human herpesvirus 4） ④人類疱疹病毒 8 型（human herpesvirus 8） ⑤痘病毒（poxviruses） ⑥人類嗜 T 淋巴細胞病毒 1 型（human T-lymphotropic virus 1）",
    "o": [
     "①③⑥",
     "②④⑤",
@@ -243,7 +243,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "n": 17,
    "pt": 1,
    "type": "single",
-   "q": "Malassezia furfur 是造成變色糠疹（pityriasis versicolor）的致病菌，若要進行培養，最適合在培養基 中加入何種成分以利生長？",
+   "q": "Malassezia furfur 是造成變色糠疹（pityriasis versicolor）的致病菌，若要進行培養，最適合在培養基中加入何種成分以利生長？",
    "o": [
     "olive oil",
     "thiamine",
@@ -285,7 +285,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "n": 20,
    "pt": 1,
    "type": "single",
-   "q": "過量表現細胞激素 BAFF 的個體，發生自體免疫疾病 Sjögren's syndrome（又名乾燥症）的機率會上升，乾 燥症以破壞人體外分泌腺體，如淚腺及唾液腺的症狀最顯著。檢查 BAFF 過量之乾燥症患者的免疫系統及血 液，預期最可能發現下列何種異狀？",
+   "q": "過量表現細胞激素 BAFF 的個體，發生自體免疫疾病 Sjögren's syndrome（又名乾燥症）的機率會上升，乾燥症以破壞人體外分泌腺體，如淚腺及唾液腺的症狀最顯著。檢查 BAFF 過量之乾燥症患者的免疫系統及血液，預期最可能發現下列何種異狀？",
    "o": [
     "骨髓內發育中的 pre-B 細胞增加",
     "從骨髓製造出來的 immature B 細胞增加",
@@ -313,7 +313,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "n": 22,
    "pt": 1,
    "type": "single",
-   "q": "A 型肝炎病毒藉由糞口傳染途徑，造成病人急性肝炎症狀。檢測病人血液中專一性對抗 A 型肝炎病毒的抗 體，當發現下列何種類型的抗體濃度最高，最可能顯示該病人剛遭受該病毒感染？",
+   "q": "A 型肝炎病毒藉由糞口傳染途徑，造成病人急性肝炎症狀。檢測病人血液中專一性對抗 A 型肝炎病毒的抗體，當發現下列何種類型的抗體濃度最高，最可能顯示該病人剛遭受該病毒感染？",
    "o": [
     "IgA",
     "IgE",
@@ -327,7 +327,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "n": 23,
    "pt": 1,
    "type": "single",
-   "q": "生物製劑（Biologics）已成為治療類風濕性關節炎的主要藥物，下列何種治療類風濕性關節炎的生物製劑是 屬於融合蛋白型式？",
+   "q": "生物製劑（Biologics）已成為治療類風濕性關節炎的主要藥物，下列何種治療類風濕性關節炎的生物製劑是屬於融合蛋白型式？",
    "o": [
     "Infliximab",
     "Abatacept",
@@ -341,11 +341,11 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "不同類型的抗體具有不同的功能，而這些抗體是經由抗體類型轉換（isotype switch）的機制產生，下列敘 述何者最不適當？",
+   "q": "不同類型的抗體具有不同的功能，而這些抗體是經由抗體類型轉換（isotype switch）的機制產生，下列敘述何者最不適當？",
    "o": [
     "活化的 B 細胞在生發中心（germinal center）進行抗體類型轉換，而且這個過程需要 AID（activation- induced cytidine deaminase）酵素的參與進行 DNA 重組",
     "施打疫苗的目的除了增加抗體的質和量外，也促進抗體從 IgM 轉換到 IgG 及其他的抗體類型，提升免疫力",
-    "活化的 B 細胞在進行抗體類型轉換的過程會受到細胞激素的影響，比如 IFN-γ會促進 IgG3 及 IgG2a 的轉 換，而 IL-4 則是促進 IgG1 及 IgA 的轉換",
+    "活化的 B 細胞在進行抗體類型轉換的過程會受到細胞激素的影響，比如 IFN-γ會促進 IgG3 及 IgG2a 的轉換，而 IL-4 則是促進 IgG1 及 IgA 的轉換",
     "B 細胞和輔助型 T 細胞的交互作用對於抗體類型轉換的發生十分重要，如果 CD40L 或是 CD40 的缺失會造成 B 細胞和 T 細胞無法交互作用而引起 IgM 過多症候群（hyper IgM syndrome）"
    ],
    "a": 2,
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "大明去爬山，一時興起用手去觸摸路旁植物的葉子，第 2 天之後，發現手背很癢，並開始出現一些水泡與紅 腫現象，醫師診斷出是過敏反應，下列何者是最適當的敘述？",
+   "q": "大明去爬山，一時興起用手去觸摸路旁植物的葉子，第 2 天之後，發現手背很癢，並開始出現一些水泡與紅腫現象，醫師診斷出是過敏反應，下列何者是最適當的敘述？",
    "o": [
     "屬於第三型過敏反應",
     "過度活化之 TH1 與 CD8 T 細胞所致",
@@ -383,7 +383,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "自主性免疫調節因子（AIRE）是一種轉錄調節因子，它能夠促進胸腺基質細胞表達某些「組織特異性」蛋白 質。在 T 細胞的發育過程中，這個機制提供了 T 細胞對這些組織特異自體抗原建立中樞免疫耐受性。在 AIRE 中發生缺失突變的病患（一種稱為 APECED 的疾病）會出現一系列症狀，其中一些涉及到自體免疫攻擊分泌腺 體。從這樣的分析觀察中，下列敘述何者最適當？",
+   "q": "自主性免疫調節因子（AIRE）是一種轉錄調節因子，它能夠促進胸腺基質細胞表達某些「組織特異性」蛋白質。在 T 細胞的發育過程中，這個機制提供了 T 細胞對這些組織特異自體抗原建立中樞免疫耐受性。在 AIRE 中發生缺失突變的病患（一種稱為 APECED 的疾病）會出現一系列症狀，其中一些涉及到自體免疫攻擊分泌腺體。從這樣的分析觀察中，下列敘述何者最適當？",
    "o": [
     "AIRE 所調控的基因表現，對於中樞免疫耐受性移除對某些組織產生反應的自體免疫 T 細胞上至關重要",
     "受到自體免疫攻擊的分泌腺體肇因於由 AIRE 所調控的高量自體抗原表現",
@@ -411,7 +411,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "赤腳踏在泥土田埂上享受稻香的芬芳，最容易被下列何種寄生蟲的絲狀（filarial form）幼蟲經皮膚鑽入造 成感染？",
+   "q": "赤腳踏在泥土田埂上享受稻香的芬芳，最容易被下列何種寄生蟲的絲狀（filarial form）幼蟲經皮膚鑽入造成感染？",
    "o": [
     "十二指腸鉤蟲（Ancylostoma duodenale）",
     "犬蛔蟲（Toxocara canis）",
@@ -439,7 +439,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "陳先生接受民俗療法以搗碎蛙肉塗敷眼睛周圍，藉以消腫，經數週後眼睛周圍呈現水腫及局部發炎症狀，據 此病史最可能為下列何種寄生蟲感染？",
+   "q": "陳先生接受民俗療法以搗碎蛙肉塗敷眼睛周圍，藉以消腫，經數週後眼睛周圍呈現水腫及局部發炎症狀，據此病史最可能為下列何種寄生蟲感染？",
    "o": [
     "短小包膜絛蟲（Hymenolepis nana）",
     "縮小包膜絛蟲（Hymenolepis diminuta）",
@@ -453,7 +453,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "n": 32,
    "pt": 1,
    "type": "single",
-   "q": "李小姐於赴日本旅遊期間曾多次生食鮭魚，返國後因腹瀉及腹部疼痛而就醫，臨床檢驗呈現嗜伊紅性白血球 增多症（eosinophilia），但無貧血病徵，經寄生蟲學專家進行糞便鏡檢而確診，據此病史最可能感染下列 何種寄生蟲？",
+   "q": "李小姐於赴日本旅遊期間曾多次生食鮭魚，返國後因腹瀉及腹部疼痛而就醫，臨床檢驗呈現嗜伊紅性白血球增多症（eosinophilia），但無貧血病徵，經寄生蟲學專家進行糞便鏡檢而確診，據此病史最可能感染下列何種寄生蟲？",
    "o": [
     "中華肝吸蟲（Clonorchis sinensis）",
     "衛氏肺吸蟲（Paragonimus westermani）",
@@ -483,7 +483,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "type": "single",
    "q": "有關非洲錐蟲（African trypanosomes）的敘述，下列何者最為適當？",
    "o": [
-    "有關布氏羅德西亞錐蟲（Trypanosoma brucei rhodesiense）的毒力（virulence）決定於寄生蟲與受感染 人類的基因型（genotype）之交互作用",
+    "有關布氏羅德西亞錐蟲（Trypanosoma brucei rhodesiense）的毒力（virulence）決定於寄生蟲與受感染人類的基因型（genotype）之交互作用",
     "受感染者會在頸部與鼠蹊部位出現淋巴結的水腫，臨床稱為 Jericho boil",
     "當錐蟲被病媒（vector）攝入後，蟲體細胞膜上的前環素蛋白（procyclin）會被變異表面醣蛋白（variant surface glycoprotein）所取代，以逃避宿主的免疫攻擊",
     "在許多人類罹患非洲錐蟲症的案例中，蟲體入侵神經系統大多發生在感染初期，因此導致昏睡症（sleeping sickness）"
@@ -495,7 +495,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "上週隔壁老王去蘭嶼旅遊回來後，生了一場大病，醫師懷疑是蟎（mite）叮咬而致病，他最可能罹患下列何 種疾病？",
+   "q": "上週隔壁老王去蘭嶼旅遊回來後，生了一場大病，醫師懷疑是蟎（mite）叮咬而致病，他最可能罹患下列何種疾病？",
    "o": [
     "犬心絲蟲症（dirofilariasis）",
     "瘧疾（malaria）",
@@ -509,7 +509,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "n": 36,
    "pt": 1,
    "type": "single",
-   "q": "兩個獨立樣本之樣本數分別為 19 與 27，變異數（variance）分別為 1.5 與 1.7。若此二獨立樣本之母體的變 異數相等，則母體變異數的估計值最接近下列何者？",
+   "q": "兩個獨立樣本之樣本數分別為 19 與 27，變異數（variance）分別為 1.5 與 1.7。若此二獨立樣本之母體的變異數相等，則母體變異數的估計值最接近下列何者？",
    "o": [
     "1.6",
     "2.0",
@@ -523,7 +523,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "n": 37,
    "pt": 1,
    "type": "single",
-   "q": "依據我國 111 年死亡統計結果，惡性腫瘤、心臟疾病與嚴重特殊傳染性肺炎（COVID-19）居主要死因前三 位，嚴重特殊傳染性肺炎（COVID-19）由 110 年 19 名往前至第 3 名。111 年死亡人數計 20 萬 8,438 人，較 110 年增加 2 萬 4,266 人；死亡率為每十萬人口 893.8 人，增加 13.9％；以 WHO 2000 年世界人口結構調整後 之標準化死亡率為每十萬人口 443.9 人，增加 9.5％。增加原因在於老年人口增加以及新進入之死因影響。 下列何者錯誤？",
+   "q": "依據我國 111 年死亡統計結果，惡性腫瘤、心臟疾病與嚴重特殊傳染性肺炎（COVID-19）居主要死因前三位，嚴重特殊傳染性肺炎（COVID-19）由 110 年 19 名往前至第 3 名。111 年死亡人數計 20 萬 8,438 人，較 110 年增加 2 萬 4,266 人；死亡率為每十萬人口 893.8 人，增加 13.9％；以 WHO 2000 年世界人口結構調整後之標準化死亡率為每十萬人口 443.9 人，增加 9.5％。增加原因在於老年人口增加以及新進入之死因影響。下列何者錯誤？",
    "o": [
     "111 年度總死亡率為該年度死亡人數除以年初人口數",
     "標準化死亡率是指以特定的人口結構以及各年齡層死亡率來計算調整後死亡率",
@@ -537,7 +537,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "n": 38,
    "pt": 1,
    "type": "single",
-   "q": "臨床試驗中，實施盲性程序（blinding or masking）是一項重要的執行技巧，藥廠規劃盲性之主要目的為 何？",
+   "q": "臨床試驗中，實施盲性程序（blinding or masking）是一項重要的執行技巧，藥廠規劃盲性之主要目的為何？",
    "o": [
     "去除介入組和對照組執行上的系統性偏差，以保證兩組的執行程序可比",
     "去除介入組的霍桑效應（Hawthorne effect）",
@@ -551,7 +551,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "收集 800 位胃食道逆流症病人資料，調查其胃食道逆流症類型（分為 A、B、C 三類型）與肥胖狀態（分為非 肥胖、肥胖），利用此資料欲分析胃食道逆流症類型與肥胖之關係，採用下列何者統計方法分析最適當？",
+   "q": "收集 800 位胃食道逆流症病人資料，調查其胃食道逆流症類型（分為 A、B、C 三類型）與肥胖狀態（分為非肥胖、肥胖），利用此資料欲分析胃食道逆流症類型與肥胖之關係，採用下列何者統計方法分析最適當？",
    "o": [
     "變異數分析（Analysis of Variance, ANOVA）",
     "對數等級檢定（Log rank test）",
@@ -565,7 +565,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "氣候變遷下各氣象因子變化會影響空氣污染物生成與轉化，其中若因雲層量減少及紫外線入射量增加，會加 速光化作用產生下列何種污染物？",
+   "q": "氣候變遷下各氣象因子變化會影響空氣污染物生成與轉化，其中若因雲層量減少及紫外線入射量增加，會加速光化作用產生下列何種污染物？",
    "o": [
     "臭氧",
     "一氧化碳",
@@ -593,7 +593,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "「職業病」的定義有很多種，根據世界衛生組織（World Health Organization, WHO）的標準，下列敘述何 者最不適當？",
+   "q": "「職業病」的定義有很多種，根據世界衛生組織（World Health Organization, WHO）的標準，下列敘述何者最不適當？",
    "o": [
     "在工作環境中有一個以上的人有相同症狀者（cases clustering）",
     "職業為致病因子中具有因果關係者（one of the causal factors）",
@@ -621,7 +621,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "社會學家高夫曼（Goffman）1963 年提出「污名化（stigma）」的概念，指它是一種不被社會完全接受的個 人情境，並區分了三種污名化的情形，包括身體的、人格的以及種族國家的等。下列有關污名化的敘述，何 者最不適當？",
+   "q": "社會學家高夫曼（Goffman）1963 年提出「污名化（stigma）」的概念，指它是一種不被社會完全接受的個人情境，並區分了三種污名化的情形，包括身體的、人格的以及種族國家的等。下列有關污名化的敘述，何者最不適當？",
    "o": [
     "對精神病患者的污名是屬於一種人格的污名",
     "以「東亞病夫」稱呼中國人，是一種身體的污名",
@@ -635,7 +635,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "n": 45,
    "pt": 1,
    "type": "single",
-   "q": "「計畫行為理論」定義行為時，考量行為的相容性原則（the principle of compatibility），行為須包含 下述那些一致性的特質？",
+   "q": "「計畫行為理論」定義行為時，考量行為的相容性原則（the principle of compatibility），行為須包含下述那些一致性的特質？",
    "o": [
     "決控、社會關係及場域的一致",
     "行動、他人態度及時間的一致",
@@ -665,10 +665,10 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "type": "single",
    "q": "下列有關健康促進與衛生教育介入方案「評價（evaluation）」的敘述，何者最不適當？",
    "o": [
-    "進行評價工作，需要與計畫的目標呼應，其結果有助於瞭解計畫的效用（effectiveness）、效率 （efficiency）與功效（efficacy）",
+    "進行評價工作，需要與計畫的目標呼應，其結果有助於瞭解計畫的效用（effectiveness）、效率（efficiency）與功效（efficacy）",
     "依據 PRECEDE-PROCEED 模式，評價可以分為過程評價（process evaluation）、衝擊評價（impact evaluation）及結果評價（outcome evaluation）",
     "總結性評價（summative evaluation）是從計畫擬定、發展一直到計畫執行結束所進行的一系列監測",
-    "相較於結果評價（outcome evaluation），衝擊評價（impact evaluation）所需要的時間較短，可以觀察 到計畫的立即效果，如認知或信念的改變"
+    "相較於結果評價（outcome evaluation），衝擊評價（impact evaluation）所需要的時間較短，可以觀察到計畫的立即效果，如認知或信念的改變"
    ],
    "a": 2,
    "exp": "✅ (C) 總結性評價是從計畫擬定、發展一直到執行結束所進行的一系列監測（此敘述最不適當）：這段描述的是「形成性評價」（formative evaluation）；總結性評價是在計畫結束後就整體成效與價值所作的總體判斷。\n❌ (A) 評價需與計畫目標呼應，結果有助於瞭解效用、效率與功效：正確，三者分別對應真實世界成效、投入產出比與理想條件下的效果。\n❌ (B) PRECEDE-PROCEED 模式將評價分為過程、衝擊與結果評價：正確，這是該模式的標準架構。\n❌ (D) 衝擊評價所需時間較短，可觀察認知或信念的立即改變：正確，結果評價針對的是罹病率、死亡率等長期健康指標。\n📚 出處：Green & Kreuter《Health Program Planning: An Educational and Ecological Approach》（PRECEDE-PROCEED 模式）第 4 版。"
@@ -679,7 +679,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "type": "single",
    "q": "關於物質使用疾患的敘述，下列何者最不適當？",
    "o": [
-    "物質使用疾患的自然史通常是：接觸藥物或暴露之機會→開始使用→持續使用→正增強或避免負向效果→成 癮、濫用",
+    "物質使用疾患的自然史通常是：接觸藥物或暴露之機會→開始使用→持續使用→正增強或避免負向效果→成癮、濫用",
     "在物質使用疾患的發展過程中，個體可能從暴露機會到成癮濫用的任一個階段發生物質使用傷害",
     "物質使用相關疾患的發展往往需要多次的物質使用，才會造成濫用或依賴",
     "根據物質使用的入門理論（gateway theory），海洛因經常是第一個被嘗試的藥物"
@@ -750,7 +750,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "q": "下列關於 pilocarpine 的敘述，何者最不適當？",
    "o": [
     "口服使用易產生腹瀉的副作用",
-    "可刺激睫狀體（ciliary body）收縮，幫助房水（aqueous humor）排出，因此可用於治療青光眼 （glaucoma）",
+    "可刺激睫狀體（ciliary body）收縮，幫助房水（aqueous humor）排出，因此可用於治療青光眼（glaucoma）",
     "可刺激唾液分泌，可用於緩解 Sjögren syndrome 病患的症狀",
     "口服可治療膀胱過動症"
    ],
@@ -775,7 +775,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "n": 55,
    "pt": 1,
    "type": "single",
-   "q": "Ampicillin 常與下列何種藥物併用，用以治療對β-lactamase 有抗藥性的金黃色葡萄球菌（S. aureus）感 染？",
+   "q": "Ampicillin 常與下列何種藥物併用，用以治療對β-lactamase 有抗藥性的金黃色葡萄球菌（S. aureus）感染？",
    "o": [
     "amoxicillin",
     "penicillin G",
@@ -859,7 +859,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "下列治療多發性硬化症（multiple sclerosis）藥物中，何者之主要作用機制為調節細胞上的鞘胺酸 1–磷 酸鹽（sphingosine 1-phosphate）受體，以阻斷淋巴球由淋巴結滲出，並減低淋巴球細胞在中樞神經系統之 數量？",
+   "q": "下列治療多發性硬化症（multiple sclerosis）藥物中，何者之主要作用機制為調節細胞上的鞘胺酸 1–磷酸鹽（sphingosine 1-phosphate）受體，以阻斷淋巴球由淋巴結滲出，並減低淋巴球細胞在中樞神經系統之數量？",
    "o": [
     "interferon beta",
     "glatiramer acetate",
@@ -1237,7 +1237,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "n": 88,
    "pt": 1,
    "type": "single",
-   "q": "有關大葉性肺炎（lobar pneumonia）進展之四個時期，按先後順序排列，下列何者正確？①灰色肝變期 （gray hepatization） ②紅色肝變期（red hepatization） ③充血期（congestion） ④緩解期 （resolution）",
+   "q": "有關大葉性肺炎（lobar pneumonia）進展之四個時期，按先後順序排列，下列何者正確？①灰色肝變期（gray hepatization） ②紅色肝變期（red hepatization） ③充血期（congestion） ④緩解期（resolution）",
    "o": [
     "①③②④",
     "③②①④",
@@ -1351,7 +1351,7 @@ window.APP_EXAM_PAPERS['doc-115-2-med2'] = {
    "type": "single",
    "q": "關於無排卵週期（anovulatory cycle），下列敘述何者最不適當？",
    "o": [
-    "無排卵週期肇因於輕微的內分泌失衡（subtle hormonal imbalance），所以在停經後（postmenopausal） 最常看到",
+    "無排卵週期肇因於輕微的內分泌失衡（subtle hormonal imbalance），所以在停經後（postmenopausal）最常看到",
     "內分泌系統的病變也可能引起無排卵週期，例如甲狀腺疾病、腦垂腺腫瘤等",
     "卵巢病灶亦會造成無排卵週期，例如多囊性卵巢（polycystic ovary）等",
     "排卵失敗會造成子宮內膜過度的動情激素（estrogen）刺激"

@@ -21,10 +21,10 @@ window.APP_EXAM_PAPERS['doc-113-2-med6'] = {
    "type": "single",
    "q": "呼吸道的處置中，有些情況風險性特別高，應該要有預先的警覺。下列關於這些情況的描述，何者錯誤？",
    "o": [
-    "以發生機率而言，全身麻醉過程中，手術拔管後與恢復期發生吸入性肺炎的機率高於麻醉誘導期 （induction of anesthesia）",
+    "以發生機率而言，全身麻醉過程中，手術拔管後與恢復期發生吸入性肺炎的機率高於麻醉誘導期（induction of anesthesia）",
     "對於預期性困難插管的病患，可採取局部麻醉（topical anesthesia）之下進行清醒插管（awake intubation）",
-    "儘管已經進行過麻醉前呼吸道評估，麻醉誘導期發生非預期性困難插管的情況仍在所難免，因此必須事先 備妥困難插管應變流程（algorithms for the management of unanticipated difficult intubation）",
-    "「無法插管，且無法通氣（cannot intubate, cannot ventilate）」是指無法以非侵入性方法進行通氣， 而又無法進行插管的緊急情況"
+    "儘管已經進行過麻醉前呼吸道評估，麻醉誘導期發生非預期性困難插管的情況仍在所難免，因此必須事先備妥困難插管應變流程（algorithms for the management of unanticipated difficult intubation）",
+    "「無法插管，且無法通氣（cannot intubate, cannot ventilate）」是指無法以非侵入性方法進行通氣，而又無法進行插管的緊急情況"
    ],
    "a": 0,
    "exp": "✅ (A) 拔管後與恢復期發生吸入性肺炎的機率高於麻醉誘導期（錯誤）：吸入的高風險時機是「誘導期」——保護性反射被藥物抑制而氣道尚未建立的那段空窗；拔管後雖仍有風險，但整體發生率低於誘導期。\n❌ (B) 預期困難插管者可在局部麻醉下清醒插管：正確，是保留自主呼吸的最安全做法。\n❌ (C) 必須事先備妥非預期困難插管的應變流程：正確。\n❌ (D) 「無法插管且無法通氣」的定義：正確，是需立即進行外科氣道的最危急情況。\n📚 出處：美國麻醉醫學會困難氣道處置實務指引；Miller《Miller's Anesthesia》第 9 版。"
@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med6'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "以腦電圖（electroencephalogram, EEG）為基礎的監測，有關bispectral index（BIS）監測，其結果代表 之意義，下列何者錯誤？",
+   "q": "以腦電圖（electroencephalogram, EEG）為基礎的監測，有關bispectral index（BIS）監測，其結果代表之意義，下列何者錯誤？",
    "o": [
     "BIS 100代表清醒",
     "BIS 40～60 時，產生回憶（recall）的機率低，可減少術中awareness的風險",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med6'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "麻醉誘導並執行氣管插管後，Pulse oximetry顯示97%，接上潮氣末二氧化碳（end-tidal CO₂）監測，出現 圖形如下，下列後續處置何項最適宜？",
+   "q": "麻醉誘導並執行氣管插管後，Pulse oximetry顯示97%，接上潮氣末二氧化碳（end-tidal CO₂）監測，出現圖形如下，下列後續處置何項最適宜？",
    "o": [
     "懷疑氣管內管阻塞，準備抽吸",
     "懷疑食道內插管，準備再重新插管",
@@ -90,7 +90,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med6'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "執行脊椎麻醉（spinal anesthesia），也就是一般所謂的半身麻醉，當穿刺針最後穿過那一層結構時，才會 見到腦脊髓液（cerebrospinal fluid）流出？",
+   "q": "執行脊椎麻醉（spinal anesthesia），也就是一般所謂的半身麻醉，當穿刺針最後穿過那一層結構時，才會見到腦脊髓液（cerebrospinal fluid）流出？",
    "o": [
     "dura mater 硬脊膜",
     "arachnoid mater 蜘蛛網膜",
@@ -104,7 +104,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med6'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "95歲高齡病患因手腕骨折，骨科醫師預計進行骨折復位手術（open reduction and internal fixation）， 麻醉醫師準備進行區域麻醉（regional anesthesia）以降低全身麻醉（general anesthesia）可能之風險， 下列有關區域麻醉的敘述何者正確？",
+   "q": "95歲高齡病患因手腕骨折，骨科醫師預計進行骨折復位手術（open reduction and internal fixation），麻醉醫師準備進行區域麻醉（regional anesthesia）以降低全身麻醉（general anesthesia）可能之風險，下列有關區域麻醉的敘述何者正確？",
    "o": [
     "應優先考慮進行interscalene brachial plexus block",
     "若手術時間預計為45分鐘，則可以考慮使用作用時間較短的bupivacaine，以便於手術後評估神經學功能",
@@ -202,7 +202,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med6'] = {
    "n": 14,
    "pt": 1,
    "type": "single",
-   "q": "口服碳酸酐酶抑制劑（carbonic anhydrase inhibitor）是一種常用於快速降眼壓的藥物，關於其敘述何者 錯誤？",
+   "q": "口服碳酸酐酶抑制劑（carbonic anhydrase inhibitor）是一種常用於快速降眼壓的藥物，關於其敘述何者錯誤？",
    "o": [
     "容易在肢體末端產生針刺感（paraesthesia）",
     "容易造成高血鉀症",
@@ -216,7 +216,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med6'] = {
    "n": 15,
    "pt": 1,
    "type": "single",
-   "q": "四個月大的女嬰，媽媽注意到她有溢淚的情況，內眼角常有黃綠色的黏稠分泌物，尤其是按摩內眼角與鼻骨 之間的部位，會有更多的分泌物出現。下列敘述何者正確？",
+   "q": "四個月大的女嬰，媽媽注意到她有溢淚的情況，內眼角常有黃綠色的黏稠分泌物，尤其是按摩內眼角與鼻骨之間的部位，會有更多的分泌物出現。下列敘述何者正確？",
    "o": [
     "最有可能的診斷是先天性青光眼 ü",
     "淚小管（canaliculus）進入淚囊（lacrimal sac）的部分（valve of Rosenm ller）是最常見的阻塞位置",
@@ -249,7 +249,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med6'] = {
     "將甲狀腺功能指數控制到甲狀腺功能低下（hypothyroidism），有助於甲狀腺眼病變的預防與治療",
     "是成年人單側或雙側凸眼（proptosis）的主要成因",
     "患者若產生眼瞼下垂（ptosis），要懷疑是否合併有重症肌無力（myasthenia gravis）",
-    "接受放射碘（radioactive iodine）治療甲狀腺功能亢進（hyperthyroidism）的患者，其原本活性期眼病 變（active Graves' ophthalmopathy）可能會加重"
+    "接受放射碘（radioactive iodine）治療甲狀腺功能亢進（hyperthyroidism）的患者，其原本活性期眼病變（active Graves' ophthalmopathy）可能會加重"
    ],
    "a": 0,
    "exp": "✅ (A) 把甲狀腺功能控制到功能低下有助於眼病變的預防與治療（錯誤）：甲狀腺功能低下反而會「加重」眼病變（促甲狀腺素上升刺激眼窩纖維母細胞）；治療目標是儘快且平穩地達到並維持「甲狀腺功能正常」。\n❌ (B) 是成年人單側或雙側凸眼的主要成因：正確。\n❌ (C) 若產生眼瞼下垂要懷疑合併重症肌無力：正確，甲狀腺眼病變本身造成的是眼瞼「退縮」，出現下垂反而是警訊。\n❌ (D) 放射碘治療可能加重活性期眼病變：正確，故活性期病人須謹慎評估並可考慮預防性類固醇。\n📚 出處：歐洲甲狀腺眼病變學會（EUGOGO）診療指引；美國甲狀腺學會甲狀腺亢進指引。"
@@ -301,7 +301,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med6'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "關於上半規管裂隙症（superior semicircular canal dehiscence syndrome）的Tullio phenomenon，係指 下列何項敘述？",
+   "q": "關於上半規管裂隙症（superior semicircular canal dehiscence syndrome）的Tullio phenomenon，係指下列何項敘述？",
    "o": [
     "內耳產生第三個活動窗（third window）",
     "外耳道音壓變化可引發眼震（nystagmus）",
@@ -343,7 +343,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med6'] = {
    "n": 24,
    "pt": 1,
    "type": "single",
-   "q": "臨床上常以改良式鋇劑吞嚥檢查（modified barium swallow, MBS）及軟式內視鏡吞嚥檢查（fiberoptic endoscopic evaluation of swallowing, FEES）測試吞嚥功能。有關FEES優於MBS的特點，不包括下列何 項？",
+   "q": "臨床上常以改良式鋇劑吞嚥檢查（modified barium swallow, MBS）及軟式內視鏡吞嚥檢查（fiberoptic endoscopic evaluation of swallowing, FEES）測試吞嚥功能。有關FEES優於MBS的特點，不包括下列何項？",
    "o": [
     "無放射線暴露且隨處可以執行",
     "可以測試各種不同黏稠度的食物",
@@ -386,7 +386,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med6'] = {
    "n": 27,
    "pt": 1,
    "type": "single",
-   "q": "上副甲狀腺（superior parathyroid gland）與下副甲狀腺（inferior parathyroid gland）之胚胎發育分 別源自於第幾咽囊（pharyngeal pouch）？",
+   "q": "上副甲狀腺（superior parathyroid gland）與下副甲狀腺（inferior parathyroid gland）之胚胎發育分別源自於第幾咽囊（pharyngeal pouch）？",
    "o": [
     "第一（superior parathyroid gland）；第二（inferior parathyroid gland）咽囊",
     "第二（superior parathyroid gland）；第三（inferior parathyroid gland）咽囊",
@@ -414,7 +414,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med6'] = {
    "n": 29,
    "pt": 1,
    "type": "single",
-   "q": "28歲女性到門診作孕前諮商，她於一年前第一次懷孕，卻在妊娠18週時出現子宮頸閉鎖不全進而發生流產， 她想瞭解預防性子宮頸環紮術，下列何者為這位女性接受預防性子宮頸環紮術的理想時間點以及施行預防性 子宮頸環紮術的禁忌症？",
+   "q": "28歲女性到門診作孕前諮商，她於一年前第一次懷孕，卻在妊娠18週時出現子宮頸閉鎖不全進而發生流產，她想瞭解預防性子宮頸環紮術，下列何者為這位女性接受預防性子宮頸環紮術的理想時間點以及施行預防性子宮頸環紮術的禁忌症？",
    "o": [
     "子宮頸一開始無痛性擴張時／之前接受過子宮頸圓錐狀切除手術",
     "受孕之前／母親有糖尿病",
@@ -529,7 +529,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med6'] = {
    "type": "single",
    "q": "有關患有妊娠糖尿病孕婦的產後追蹤，下列敘述何者最適宜？",
    "o": [
-    "美國婦產科醫學會（ACOG）建議，在產後4～12週時，應再做一次空腹血糖或75克口服葡萄糖耐量試驗 （OGTT）",
+    "美國婦產科醫學會（ACOG）建議，在產後4～12週時，應再做一次空腹血糖或75克口服葡萄糖耐量試驗（OGTT）",
     "曾患有妊娠糖尿病的孕婦在懷孕後的未來20年內罹有糖尿病的機率跟一般正常的孕婦是一樣的",
     "產後第一次追蹤的血糖值若正常，未來就不用再做任何血糖的檢測",
     "有妊娠糖尿病的孕婦在未來因心血管疾病住院的風險跟一般孕婦相比是一樣的"
@@ -555,7 +555,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med6'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "30歲懷孕16週婦女，接受唐氏症母血篩檢，檢測結果唐氏症預估機率為1：820，母血α-胎兒蛋白（AFP）值 為中位值（multiples of median, MoM）之3.8倍，下一步最合理的做法是：",
+   "q": "30歲懷孕16週婦女，接受唐氏症母血篩檢，檢測結果唐氏症預估機率為1：820，母血α-胎兒蛋白（AFP）值為中位值（multiples of median, MoM）之3.8倍，下一步最合理的做法是：",
    "o": [
     "接受羊膜穿刺檢驗胎兒染色體",
     "接受詳細胎兒超音波檢查",
@@ -667,7 +667,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med6'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "細菌性陰道炎（bacterial vaginosis）的臨床診斷標準（Amsel Diagnostic Criteria），下列何者最不適 當？",
+   "q": "細菌性陰道炎（bacterial vaginosis）的臨床診斷標準（Amsel Diagnostic Criteria），下列何者最不適當？",
    "o": [
     "陰道分泌物的細菌培養",
     "魚腥樣的臭味",
@@ -709,7 +709,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med6'] = {
    "n": 50,
    "pt": 1,
    "type": "single",
-   "q": "46歲陳小姐，G3P2SA1，過去曾接受卵巢巧克力囊腫切除手術，因下腹疼痛到婦科門診就診，超音波發現15 公分骨盆腔複雜性腫瘤，手術中病理冷凍切片證實為亮細胞卵巢癌（clear cell carcinoma），並發現腫瘤 與一段小腸沾黏並有大腸侵犯，肝臟表面及橫膈膜下並沒有腫瘤轉移，有關患者的治療，下列何者正確？",
+   "q": "46歲陳小姐，G3P2SA1，過去曾接受卵巢巧克力囊腫切除手術，因下腹疼痛到婦科門診就診，超音波發現15 公分骨盆腔複雜性腫瘤，手術中病理冷凍切片證實為亮細胞卵巢癌（clear cell carcinoma），並發現腫瘤與一段小腸沾黏並有大腸侵犯，肝臟表面及橫膈膜下並沒有腫瘤轉移，有關患者的治療，下列何者正確？",
    "o": [
     "患者為第 IV 期卵巢癌",
     "應向家屬說明腫瘤已向外擴散，無法再做手術切除，只能靠術後化學治療",
@@ -793,7 +793,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med6'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "18歲門診患者在青春期一直沒有月經來潮，懷孕試驗為陰性，身體檢查發現有乳房發育，但是沒有腋毛或恥 毛生成時，推測可能是下列何種診斷？",
+   "q": "18歲門診患者在青春期一直沒有月經來潮，懷孕試驗為陰性，身體檢查發現有乳房發育，但是沒有腋毛或恥毛生成時，推測可能是下列何種診斷？",
    "o": [
     "Mayer-Rokitansky-Küster-Hauser syndrome",
     "Androgen insensitivity syndrome",
@@ -863,7 +863,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med6'] = {
    "n": 61,
    "pt": 1,
    "type": "single",
-   "q": "關於脊髓損傷之復健，不同部位之完全性脊髓損傷患者，經復健後有可能達到之最佳運動功能程度並不相 同，下列敘述何者最不適當？",
+   "q": "關於脊髓損傷之復健，不同部位之完全性脊髓損傷患者，經復健後有可能達到之最佳運動功能程度並不相同，下列敘述何者最不適當？",
    "o": [
     "第三頸髓損傷患者：通常需外加呼吸器以協助其呼吸",
     "第五頸髓損傷患者：可使用屈肘肌矯具進行活動",
@@ -1017,7 +1017,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med6'] = {
    "n": 72,
    "pt": 1,
    "type": "single",
-   "q": "37歲女性病人，因左上眼瞼下垂與複視而求診，靜脈注射顯影劑磁振造影（如圖），下列何者為最可能之診 斷？",
+   "q": "37歲女性病人，因左上眼瞼下垂與複視而求診，靜脈注射顯影劑磁振造影（如圖），下列何者為最可能之診斷？",
    "o": [
     "左側頸動脈海綿竇瘻管（carotid-cavernous sinus fistula）",
     "左側視神經鞘腦膜瘤（optic nerve sheath meningioma）",
@@ -1032,7 +1032,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med6'] = {
    "n": 73,
    "pt": 1,
    "type": "single",
-   "q": "45歲女性病人到醫院做健康檢查，腹部X光片顯示骨盆腔病變如圖示；進一步進行經陰道超音波檢查，結果 發現異常如圖示。最可能的診斷為何？",
+   "q": "45歲女性病人到醫院做健康檢查，腹部X光片顯示骨盆腔病變如圖示；進一步進行經陰道超音波檢查，結果發現異常如圖示。最可能的診斷為何？",
    "o": [
     "骨盆腔發炎性疾病（pelvic inflammatory disease）",
     "子宮內避孕器（intrauterine contraceptive device）",
@@ -1061,7 +1061,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med6'] = {
    "n": 75,
    "pt": 1,
    "type": "single",
-   "q": "25歲女性無過去病史，懷孕28週因下肢疼痛至急診求診，經檢查後發現是下肢靜脈栓塞。針對此病人的治 療，下列何者最不適合？",
+   "q": "25歲女性無過去病史，懷孕28週因下肢疼痛至急診求診，經檢查後發現是下肢靜脈栓塞。針對此病人的治療，下列何者最不適合？",
    "o": [
     "warfarin",
     "unfractionated heparin",
@@ -1089,7 +1089,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med6'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "50歲老師，最近在上課中感到背痛，休息一下症狀就比較好，但站太久又會疼痛，他因疼痛加劇 至急診求診，醫師說他的背痛是緊急情況要馬上處理。病人最不可能是下列何種診斷？",
+   "q": "50歲老師，最近在上課中感到背痛，休息一下症狀就比較好，但站太久又會疼痛，他因疼痛加劇至急診求診，醫師說他的背痛是緊急情況要馬上處理。病人最不可能是下列何種診斷？",
    "o": [
     "aortic dissection",
     "cauda equina syndrome",
@@ -1103,7 +1103,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med6'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "根據生命倫理四原則的作者Beauchamp和Childress之見解，四個原則的重要性依序為何？①尊重自主原則 （respect for autonomy） ②不傷害原則（nonmaleficence） ③行善原則（beneficence） ④正義原 則（justice）",
+   "q": "根據生命倫理四原則的作者Beauchamp和Childress之見解，四個原則的重要性依序為何？①尊重自主原則（respect for autonomy） ②不傷害原則（nonmaleficence） ③行善原則（beneficence） ④正義原則（justice）",
    "o": [
     "①＝②＝③＝④",
     "②＞①＞③＞④",
@@ -1117,7 +1117,7 @@ window.APP_EXAM_PAPERS['doc-113-2-med6'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "由於父母信仰的關係，一位出生後才被診斷出染色體異常（trisomy 18）的新生兒，在出生後完全無法自己 呼吸，目前裝著呼吸器，新生兒同時也被發現包含有心臟與食道氣管瘻管等多項先天性異常，即使開刀預後 也很差，經過商量，嬰兒父母希望醫師不再積極治療。下列處置何者最適當？",
+   "q": "由於父母信仰的關係，一位出生後才被診斷出染色體異常（trisomy 18）的新生兒，在出生後完全無法自己呼吸，目前裝著呼吸器，新生兒同時也被發現包含有心臟與食道氣管瘻管等多項先天性異常，即使開刀預後也很差，經過商量，嬰兒父母希望醫師不再積極治療。下列處置何者最適當？",
    "o": [
     "為符合病人最大利益，立即為其手術",
     "父母無權決定，持續目前所有治療",

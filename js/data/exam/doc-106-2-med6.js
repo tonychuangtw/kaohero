@@ -33,7 +33,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "n": 2,
    "pt": 1,
    "type": "single",
-   "q": "全身麻醉期間使用氣管內管（endotracheal tube），應以壓力計測量其cuff pressure，並應保持下列何者合理 壓力，以預防病人吸入胃液與附近組織缺血？",
+   "q": "全身麻醉期間使用氣管內管（endotracheal tube），應以壓力計測量其cuff pressure，並應保持下列何者合理壓力，以預防病人吸入胃液與附近組織缺血？",
    "o": [
     "18 cmH₂O",
     "28 cmH₂O",
@@ -47,7 +47,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "n": 3,
    "pt": 1,
    "type": "single",
-   "q": "一位28歲產婦進行剖腹產，接受硬脊膜外麻醉。給予15 mL 2% lidocaine後，產婦覺得有點舌頭麻麻、頭暈現 象。則下列何者正確：",
+   "q": "一位28歲產婦進行剖腹產，接受硬脊膜外麻醉。給予15 mL 2% lidocaine後，產婦覺得有點舌頭麻麻、頭暈現象。則下列何者正確：",
    "o": [
     "硬脊膜外麻醉藥物的區域麻醉範圍過高",
     "局部麻醉藥物被血管吸收產生",
@@ -89,12 +89,12 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "n": 6,
    "pt": 1,
    "type": "single",
-   "q": "55歲肝硬化患者，欲接受兒子捐肝進行移植手術，術前已知有大於3公升的腹水、腎功能不良及出血傾向，下 列有關麻醉處置的敘述，何者錯誤？",
+   "q": "55歲肝硬化患者，欲接受兒子捐肝進行移植手術，術前已知有大於3公升的腹水、腎功能不良及出血傾向，下列有關麻醉處置的敘述，何者錯誤？",
    "o": [
     "大量腹水可能增加吸入胃液風險，可以採取快速麻醉誘導（rapid sequence induction）",
     "肌肉鬆弛劑選取cisatracurium或atracurium，比vecuronium恰當",
     "吸入性麻醉劑（inhalational anesthetics）不適合用於這個病人",
-    "可以輸注新鮮冷凍血漿（fresh frozen plasma）、血小板或冷凍沉澱品（cryoprecipitate）等來改善凝血功 能；並做凝血功能監測"
+    "可以輸注新鮮冷凍血漿（fresh frozen plasma）、血小板或冷凍沉澱品（cryoprecipitate）等來改善凝血功能；並做凝血功能監測"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤：吸入性麻醉劑（如 isoflurane、sevoflurane、desflurane）反而是肝移植麻醉的主力——它們大部分經呼吸排出、對肝血流影響小，並不禁用於肝功能不良者。\n❌ (A) 正確：大量腹水使腹內壓升高、胃排空延遲，屬飽胃風險，應採快速誘導插管。\n❌ (B) 正確：cisatracurium 與 atracurium 靠 Hofmann 降解，不倚賴肝腎代謝，最適合此類病人。\n❌ (D) 正確：依凝血功能監測結果補充新鮮冷凍血漿、血小板與冷凍沉澱品。\n📚 出處：Miller's Anesthesia, 9th ed., Ch. Anesthesia for Liver Transplantation。"
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "一名三十七歲男性，遭車禍導致大量失血休克，送至開刀房進行止血，麻醉醫師處理病人時，除了麻醉深度之 外，下列何者也必須一併考慮？①腸道系統很容易受到休克的影響，產生「no-reflow」現象，為多重器官系 統衰竭（MOSF：multiple organ system failure）的重要一環 ②腎臟在休克初期仍能保持腎絲球過濾率 （GFR：glomerular filtration rate），但血流會傾向分佈至表層皮質區域（superficial cortical area） ③肺部 可能出現急性呼吸窘迫症候（ARDS：acute respiratory distress syndrome），主要源自於炎性反應而不是出 血反應 ④給予足夠的麻醉深度，收縮壓維持70～100 mmHg為目標即可，進行輸液治療",
+   "q": "一名三十七歲男性，遭車禍導致大量失血休克，送至開刀房進行止血，麻醉醫師處理病人時，除了麻醉深度之外，下列何者也必須一併考慮？①腸道系統很容易受到休克的影響，產生「no-reflow」現象，為多重器官系統衰竭（MOSF：multiple organ system failure）的重要一環 ②腎臟在休克初期仍能保持腎絲球過濾率（GFR：glomerular filtration rate），但血流會傾向分佈至表層皮質區域（superficial cortical area） ③肺部可能出現急性呼吸窘迫症候（ARDS：acute respiratory distress syndrome），主要源自於炎性反應而不是出血反應 ④給予足夠的麻醉深度，收縮壓維持70～100 mmHg為目標即可，進行輸液治療",
    "o": [
     "①③④",
     "①②④",
@@ -300,7 +300,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "n": 21,
    "pt": 1,
    "type": "single",
-   "q": "一位三歲小男生被帶至急診，家屬陳述早晨起床時抱怨喉嚨痛與全身倦怠，傍晚即出現聲音異常，頸部伸 直、呼吸急促、流涎，診斷為急性會厭炎（epiglottitis），下列何者正確？",
+   "q": "一位三歲小男生被帶至急診，家屬陳述早晨起床時抱怨喉嚨痛與全身倦怠，傍晚即出現聲音異常，頸部伸直、呼吸急促、流涎，診斷為急性會厭炎（epiglottitis），下列何者正確？",
    "o": [
     "立即以壓舌板檢查喉嚨是否有感染",
     "胸部X光片可見氣管影像成尖塔狀（steeple sign）",
@@ -398,7 +398,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "n": 28,
    "pt": 1,
    "type": "single",
-   "q": "以病理組織來分，葡萄胎可區分為完全性與部分性葡萄胎（complete/partial mole）兩大類。下列何者為部分 性葡萄胎（partial mole）最可能的染色體型態（karyotype）？",
+   "q": "以病理組織來分，葡萄胎可區分為完全性與部分性葡萄胎（complete/partial mole）兩大類。下列何者為部分性葡萄胎（partial mole）最可能的染色體型態（karyotype）？",
    "o": [
     "45, XO",
     "46, XY",
@@ -426,7 +426,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "n": 30,
    "pt": 1,
    "type": "single",
-   "q": "27歲女性，G2P1，妊娠40週，胎兒超音波臍動脈血流速度波形縮舒比（systolic-diastolic ratio, S/D ratio）， 下列何者為正常？",
+   "q": "27歲女性，G2P1，妊娠40週，胎兒超音波臍動脈血流速度波形縮舒比（systolic-diastolic ratio, S/D ratio），下列何者為正常？",
    "o": [
     "2",
     "6",
@@ -440,7 +440,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "n": 31,
    "pt": 1,
    "type": "single",
-   "q": "懷孕20週婦女，到婦產科門診接受產前檢查，胎兒二維（two-dimentional）超音波檢查發現胎兒腹部有腹壁 缺損，初步判斷為omphalocele。下列處理何者錯誤？",
+   "q": "懷孕20週婦女，到婦產科門診接受產前檢查，胎兒二維（two-dimentional）超音波檢查發現胎兒腹部有腹壁缺損，初步判斷為omphalocele。下列處理何者錯誤？",
    "o": [
     "建議終止懷孕",
     "建議使用胎兒三維（three-dimentional）超音波檢查確定診斷",
@@ -496,7 +496,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "n": 35,
    "pt": 1,
    "type": "single",
-   "q": "58歲停經後出血的婦女，經子宮內膜切片診斷為子宮內膜癌，接受了全子宮切除、雙側卵巢輸卵管切除、骨 盆腔及主動脈旁淋巴結摘除手術，病理報告發現癌細胞侵犯深層子宮肌肉層，淋巴結沒有癌細胞轉移，依據 目前國際婦產科聯盟（international federation of gynecology and obstetrics, FIGO）這位患者的腫瘤分期應 為：",
+   "q": "58歲停經後出血的婦女，經子宮內膜切片診斷為子宮內膜癌，接受了全子宮切除、雙側卵巢輸卵管切除、骨盆腔及主動脈旁淋巴結摘除手術，病理報告發現癌細胞侵犯深層子宮肌肉層，淋巴結沒有癌細胞轉移，依據目前國際婦產科聯盟（international federation of gynecology and obstetrics, FIGO）這位患者的腫瘤分期應為：",
    "o": [
     "Stage I",
     "Stage IIa",
@@ -543,7 +543,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
     "發病原因為FMR1（fragile-X mental retardation）基因發生突變，位於Xq27",
     "造成突變的原因為基因出現三核甘酸CGG重複（trinucleotide repeat）次數有異常擴增的現象",
     "CGG重複（trinucleotide repeat）次數達44次即會出現智能障礙等臨床症狀",
-    "2010年美國婦產科醫學會對於有不明原因智能障礙、發育遲緩、自閉症者或有家族史者，以及卵巢早衰 （premature ovarian insufficiency）者，建議產前進行母血篩檢"
+    "2010年美國婦產科醫學會對於有不明原因智能障礙、發育遲緩、自閉症者或有家族史者，以及卵巢早衰（premature ovarian insufficiency）者，建議產前進行母血篩檢"
    ],
    "a": 2,
    "exp": "✅ (C) 錯誤：CGG 重複次數 45–54 為中間型、55–200 為「前突變」（多數不影響智力，但女性帶因者可能卵巢早衰、男性可能出現顫抖失調症候群）；要超過 200 次造成基因甲基化沉默，才會出現典型的智能障礙。\n❌ (A) 正確：致病基因 FMR1 位於 X 染色體長臂 27 區。\n❌ (B) 正確：機轉正是 CGG 三核苷酸重複的異常擴增。\n❌ (D) 正確：美國婦產科醫學會建議對不明原因智能障礙、發育遲緩、自閉症、相關家族史或卵巢早衰者提供帶因篩檢。\n📚 出處：Williams Obstetrics, 26th ed., Ch. Genetics（Fragile X syndrome）；ACOG Committee Opinion。"
@@ -552,7 +552,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "n": 39,
    "pt": 1,
    "type": "single",
-   "q": "33歲女性，G2P1，前胎因胎位不正接受剖腹產；此次懷孕，於妊娠35週時發現陰道大量出血，接受緊急剖腹 產，於術中發現前置胎盤併植入性胎盤，接受子宮全切除術。相較於術前已確診並計畫接受剖腹產併子宮全 切除之病患，此產婦手術中發生，下列何種併發症的機會較高？",
+   "q": "33歲女性，G2P1，前胎因胎位不正接受剖腹產；此次懷孕，於妊娠35週時發現陰道大量出血，接受緊急剖腹產，於術中發現前置胎盤併植入性胎盤，接受子宮全切除術。相較於術前已確診並計畫接受剖腹產併子宮全切除之病患，此產婦手術中發生，下列何種併發症的機會較高？",
    "o": [
     "膀胱損傷（bladder injury）",
     "腸損傷（bowel injury）",
@@ -566,7 +566,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "n": 40,
    "pt": 1,
    "type": "single",
-   "q": "有關母體子宮螺旋動脈（spiral artery），因受絨毛膜外滋養層細胞（extravillous trophoblast）侵犯改變，而 成功建立子宮胎盤血循環系統，此循環系統第二波建立形成時期為妊娠：",
+   "q": "有關母體子宮螺旋動脈（spiral artery），因受絨毛膜外滋養層細胞（extravillous trophoblast）侵犯改變，而成功建立子宮胎盤血循環系統，此循環系統第二波建立形成時期為妊娠：",
    "o": [
     "第6週",
     "第7～11週",
@@ -580,7 +580,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "n": 41,
    "pt": 1,
    "type": "single",
-   "q": "27歲初產婦，懷孕35週，至產房就診，主訴陰道出血與腹痛，血壓96/58 mmHg，無尿蛋白反應，腹部超音波 無特殊發現，因胎心監視器（tococardiography）呈現延遲性胎心減速（late deceleration）現象，緊急施予 剖腹生產，手術中發現，子宮表面呈藍色變化（Couvelaire uterus），同時合併子宮收縮不良及產後出血，是 何種產科急症？",
+   "q": "27歲初產婦，懷孕35週，至產房就診，主訴陰道出血與腹痛，血壓96/58 mmHg，無尿蛋白反應，腹部超音波無特殊發現，因胎心監視器（tococardiography）呈現延遲性胎心減速（late deceleration）現象，緊急施予剖腹生產，手術中發現，子宮表面呈藍色變化（Couvelaire uterus），同時合併子宮收縮不良及產後出血，是何種產科急症？",
    "o": [
     "胎盤剝離（placental abruption）",
     "植入性胎盤（placenta accreta）",
@@ -594,7 +594,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "n": 42,
    "pt": 1,
    "type": "single",
-   "q": "28歲G1P0孕婦，妊娠28週時，經診斷為子宮內胎兒生長遲滯（intrauterine fetel growth restriction, IUGR）， 爾後即於門診接受規律性產前檢查。目前妊娠38週，產前檢查安排之胎心率監測呈現良好反應（reactive）， 無規律性子宮收縮；超音波檢查羊水指數（amniotic fluid index）3.2 cm，預估胎兒體重1900 公克，陰道內 診子宮頸未開，破水測試（nitrazine test）呈現陰性反應。此時的最適當處置為：",
+   "q": "28歲G1P0孕婦，妊娠28週時，經診斷為子宮內胎兒生長遲滯（intrauterine fetel growth restriction, IUGR），爾後即於門診接受規律性產前檢查。目前妊娠38週，產前檢查安排之胎心率監測呈現良好反應（reactive），無規律性子宮收縮；超音波檢查羊水指數（amniotic fluid index）3.2 cm，預估胎兒體重1900 公克，陰道內診子宮頸未開，破水測試（nitrazine test）呈現陰性反應。此時的最適當處置為：",
    "o": [
     "安排產前檢查門診追蹤觀察",
     "進一步安排臍動脈都卜勒測量檢查（umbilical arterial Doppler velocimetry）",
@@ -608,7 +608,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "n": 43,
    "pt": 1,
    "type": "single",
-   "q": "在腹腔鏡骨盆手術中常會使用子宮托（uterine manipulator）來調整子宮位置，子宮托由陰道置放於子宮腔 內，由坐在患者屁股端的助手來操弄以調整子宮位置，讓手術能夠順利執行。如欲使下列腹腔鏡圖中Ａ之構 造能夠明顯呈現，則助手應如何操控子宮托？",
+   "q": "在腹腔鏡骨盆手術中常會使用子宮托（uterine manipulator）來調整子宮位置，子宮托由陰道置放於子宮腔內，由坐在患者屁股端的助手來操弄以調整子宮位置，讓手術能夠順利執行。如欲使下列腹腔鏡圖中Ａ之構造能夠明顯呈現，則助手應如何操控子宮托？",
    "o": [
     "移動子宮托讓子宮長軸方向朝向患者腹部及頭部之方向",
     "移動子宮托讓子宮長軸方向朝向患者右側壁及背部之方向",
@@ -623,7 +623,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "n": 44,
    "pt": 1,
    "type": "single",
-   "q": "38歲女性，到婦產門診就診，主訴有下列典型症狀 dysuria、dribbling、dyspareunia，同時臨床骨盆檢查發現 前陰道壁有一腫塊，下列何者被公認為最佳診斷之影像工具？",
+   "q": "38歲女性，到婦產門診就診，主訴有下列典型症狀 dysuria、dribbling、dyspareunia，同時臨床骨盆檢查發現前陰道壁有一腫塊，下列何者被公認為最佳診斷之影像工具？",
    "o": [
     "靜脈腎盂攝影（intravenous pyelography）",
     "解尿膀胱尿道攝影（voiding cystourethrography）",
@@ -651,7 +651,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "n": 46,
    "pt": 1,
    "type": "single",
-   "q": "關於外陰扁平上皮癌（squamous cell carcinoma of the vulva）T1a的深度侵犯，有一個最重要的臨界點，只 要侵犯深度不超過這個臨界值，幾乎不會有腹股溝淋巴的轉移，臨界值深度為何？",
+   "q": "關於外陰扁平上皮癌（squamous cell carcinoma of the vulva）T1a的深度侵犯，有一個最重要的臨界點，只要侵犯深度不超過這個臨界值，幾乎不會有腹股溝淋巴的轉移，臨界值深度為何？",
    "o": [
     "1 mm（1毫米）",
     "2 mm（2毫米）",
@@ -665,7 +665,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "已經生育過的54歲婦女，因為停經後出血，如果臨床懷疑有子宮內膜病變的可能，下列何處置最能正確診斷 病灶？",
+   "q": "已經生育過的54歲婦女，因為停經後出血，如果臨床懷疑有子宮內膜病變的可能，下列何處置最能正確診斷病灶？",
    "o": [
     "陰道及子宮頸抹片（Pap smear）",
     "經陰道超音波（transvaginal ultrasound）",
@@ -681,10 +681,10 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "type": "single",
    "q": "關於妊娠滋養細胞腫瘤（gestational trophoblastic disease）的敘述，下列何者最不適當？",
    "o": [
-    "一般分為良性的葡萄胎及侵襲性葡萄胎（hydatidiform mole and invasive mole）和惡性的胎盤處滋養細胞腫 瘤及絨毛腺癌（placental-site trophoblastic tumor and choriocarcinoma）",
+    "一般分為良性的葡萄胎及侵襲性葡萄胎（hydatidiform mole and invasive mole）和惡性的胎盤處滋養細胞腫瘤及絨毛腺癌（placental-site trophoblastic tumor and choriocarcinoma）",
     "葡萄胎（complete hydatidiform mole）最常見的染色體型態（karyotype）是46,XX、但是也可見到少數的 46,XY karyotype",
     "部分葡萄胎（partial hydatidiform mole）的典型特徵，包括明顯的間質滋養細胞包含體（stromal trophoblastic inclusions），明顯的絨毛扇形樣（villous scalloping），以及可以見到胎兒組織",
-    "對於第一期胎盤處滋養細胞腫瘤（stage I placental-site trophoblastic tumor）的治療，應該做全子宮切除， 才是適當的處理方式"
+    "對於第一期胎盤處滋養細胞腫瘤（stage I placental-site trophoblastic tumor）的治療，應該做全子宮切除，才是適當的處理方式"
    ],
    "a": 0,
    "exp": "✅ (A) 最不適當：侵襲性葡萄胎已具侵犯與轉移能力，屬於「惡性」的妊娠滋養細胞腫瘤，把它與良性葡萄胎歸為同一類並稱為良性，是錯誤的分類。\n❌ (B) 適當：完全性葡萄胎最常見核型是 46,XX，少數為 46,XY（雙精子受精空卵）。\n❌ (C) 適當：間質滋養細胞包涵體、絨毛扇貝狀邊緣與可見胎兒組織，都是部分性葡萄胎的病理特徵。\n❌ (D) 適當：胎盤部位滋養細胞腫瘤對化療反應差，第一期的標準治療就是子宮全切除。\n📚 出處：Williams Gynecology（Gestational trophoblastic disease classification）。"
@@ -735,7 +735,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "n": 52,
    "pt": 1,
    "type": "single",
-   "q": "35歲習慣性流產女性 G3P0SA3，因為不孕症合併月經異常至門診求診，月經週期第3天賀爾蒙指數濾泡刺激 激素（FSH）5.4 IU/L，黃體化激素（LH）3.0 IU/L，甲狀腺刺激激素（TSH）5.87 mIU/L以及泌乳激素 （PRL）15 ng/mL，其他檢查包括抗甲狀腺抗體陽性以及甲狀腺素free T4正常。下列何者是首先建議的治療 方法？",
+   "q": "35歲習慣性流產女性 G3P0SA3，因為不孕症合併月經異常至門診求診，月經週期第3天賀爾蒙指數濾泡刺激激素（FSH）5.4 IU/L，黃體化激素（LH）3.0 IU/L，甲狀腺刺激激素（TSH）5.87 mIU/L以及泌乳激素（PRL）15 ng/mL，其他檢查包括抗甲狀腺抗體陽性以及甲狀腺素free T4正常。下列何者是首先建議的治療方法？",
    "o": [
     "人工授精（IUI）",
     "試管嬰兒（IVF）合併植入前胚胎鑑定",
@@ -791,7 +791,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "n": 56,
    "pt": 1,
    "type": "single",
-   "q": "一位腦中風病人造成患側上下肢與顏面有異常感覺（dysesthesia）與疼痛現象，但運動功能正常，病變最有 可能位於下列何處？",
+   "q": "一位腦中風病人造成患側上下肢與顏面有異常感覺（dysesthesia）與疼痛現象，但運動功能正常，病變最有可能位於下列何處？",
    "o": [
     "小腦（cerebellum）",
     "視丘（thalamus）",
@@ -819,7 +819,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "n": 58,
    "pt": 1,
    "type": "single",
-   "q": "腦中風發病6個月後的病人，他的右側肢體目前可以稍微對抗地心引力移動，但是會有明顯肌肉緊張及協同 （synergy）動作出現。依據Brunnstrom的運動功能分級屬於那一階段？",
+   "q": "腦中風發病6個月後的病人，他的右側肢體目前可以稍微對抗地心引力移動，但是會有明顯肌肉緊張及協同（synergy）動作出現。依據Brunnstrom的運動功能分級屬於那一階段？",
    "o": [
     "stage1",
     "stage2",
@@ -848,7 +848,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "n": 60,
    "pt": 1,
    "type": "single",
-   "q": "有氧運動的訓練（aerobic exercise training）後，於次強度運動（submaximal exercise）時之生理變化，下 列何者錯誤？",
+   "q": "有氧運動的訓練（aerobic exercise training）後，於次強度運動（submaximal exercise）時之生理變化，下列何者錯誤？",
    "o": [
     "心輸出量（cardiac output）增加",
     "心跳率（heart rate）降低",
@@ -1089,7 +1089,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "n": 77,
    "pt": 1,
    "type": "single",
-   "q": "一位45歲男性病人，無藥物過敏史。昨天開始發燒、喉嚨疼痛，自行服用止痛藥後完全沒有緩解。今日甚至 出現吞嚥與呼吸困難的現象因而來急診求診，你觀察到此病人張著口呼吸有喘鳴音（stridor），嘴角有流口 水，下列處置何者最不恰當？",
+   "q": "一位45歲男性病人，無藥物過敏史。昨天開始發燒、喉嚨疼痛，自行服用止痛藥後完全沒有緩解。今日甚至出現吞嚥與呼吸困難的現象因而來急診求診，你觀察到此病人張著口呼吸有喘鳴音（stridor），嘴角有流口水，下列處置何者最不恰當？",
    "o": [
     "給予氧氣",
     "靜脈輸液（fluid hydration）",
@@ -1103,7 +1103,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "n": 78,
    "pt": 1,
    "type": "single",
-   "q": "承上題，你給病人照了一張 C-spine lateral view X-ray檢查，結果發現在會厭處有 thumb-shaped的樣子，下 列何者是此病人最可能之診斷？",
+   "q": "承上題，你給病人照了一張 C-spine lateral view X-ray檢查，結果發現在會厭處有 thumb-shaped的樣子，下列何者是此病人最可能之診斷？",
    "o": [
     "急性扁桃腺炎（acute tonsillitis）",
     "咽後膿瘍（retropharyngeal abscess）",
@@ -1117,7 +1117,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "n": 79,
    "pt": 1,
    "type": "single",
-   "q": "依據優生保健法的規定，懷孕婦女經診斷或證明有下列情事之一者，得依其自願，施行人工流產。下列何者 正確？①本人或其配偶患有礙優生之遺傳性、傳染性疾病或精神疾病者 ②有醫學上理由，足以認定懷孕或 分娩有招致生命危險或危害身體或精神健康者 ③有醫學上理由，足以認定胎兒有畸型發育之虞者 ④因懷 孕或生產將影響其心理健康或家庭生活者",
+   "q": "依據優生保健法的規定，懷孕婦女經診斷或證明有下列情事之一者，得依其自願，施行人工流產。下列何者正確？①本人或其配偶患有礙優生之遺傳性、傳染性疾病或精神疾病者 ②有醫學上理由，足以認定懷孕或分娩有招致生命危險或危害身體或精神健康者 ③有醫學上理由，足以認定胎兒有畸型發育之虞者 ④因懷孕或生產將影響其心理健康或家庭生活者",
    "o": [
     "僅①②③",
     "僅①③",
@@ -1131,7 +1131,7 @@ window.APP_EXAM_PAPERS['doc-106-2-med6'] = {
    "n": 80,
    "pt": 1,
    "type": "single",
-   "q": "病人車禍瀕臨死亡，他已簽署器官捐贈同意書，其所捐贈的器官該分配給那位受贈者，是應依據下列何醫學 倫理原則？",
+   "q": "病人車禍瀕臨死亡，他已簽署器官捐贈同意書，其所捐贈的器官該分配給那位受贈者，是應依據下列何醫學倫理原則？",
    "o": [
     "行善原則（beneficence）",
     "尊重自主原則（respect for autonomy）",

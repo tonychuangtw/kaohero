@@ -61,7 +61,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med1'] = {
    "n": 4,
    "pt": 1,
    "type": "single",
-   "q": "車禍造成胸鎖乳突肌上1/3處的撕裂傷後，下頜骨角（angle of mandible）處的皮膚感覺喪失，下列何者最可 能受傷？",
+   "q": "車禍造成胸鎖乳突肌上1/3處的撕裂傷後，下頜骨角（angle of mandible）處的皮膚感覺喪失，下列何者最可能受傷？",
    "o": [
     "頦神經（mental nerve）",
     "面神經（facial nerve）",
@@ -103,7 +103,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med1'] = {
    "n": 7,
    "pt": 1,
    "type": "single",
-   "q": "下列何者構成弓狀線（arcuate line）下方腹直肌前的鞘膜（rectus sheath anterior to the rectus abdominis）？ ①Scarpa's fascia ②腹外斜肌（external abdominal oblique muscle）的腱膜 （aponeurosis） ③腹內斜肌（internal abdominal oblique muscle）的腱膜 ④腹橫肌（transversus abdominis）的腱膜",
+   "q": "下列何者構成弓狀線（arcuate line）下方腹直肌前的鞘膜（rectus sheath anterior to the rectus abdominis）？ ①Scarpa's fascia ②腹外斜肌（external abdominal oblique muscle）的腱膜（aponeurosis） ③腹內斜肌（internal abdominal oblique muscle）的腱膜 ④腹橫肌（transversus abdominis）的腱膜",
    "o": [
     "①",
     "僅②",
@@ -369,7 +369,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med1'] = {
    "n": 26,
    "pt": 1,
    "type": "single",
-   "q": "脾臟破裂進行緊急手術，於脾動脈（splenic artery）發源處結紮該動脈以利止血，術後，下列何者的血流不 受影響？",
+   "q": "脾臟破裂進行緊急手術，於脾動脈（splenic artery）發源處結紮該動脈以利止血，術後，下列何者的血流不受影響？",
    "o": [
     "背胰動脈（dorsal pancreatic artery）",
     "短胃動脈（short gastric artery）",
@@ -481,7 +481,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med1'] = {
    "n": 34,
    "pt": 1,
    "type": "single",
-   "q": "下列何者分泌穆勒氏抑制物（Müllerian inhibiting substance, MIS），使副中腎管（paramesonephric duct） 退化？",
+   "q": "下列何者分泌穆勒氏抑制物（Müllerian inhibiting substance, MIS），使副中腎管（paramesonephric duct）退化？",
    "o": [
     "睪丸支持細胞（Sertoli cell）",
     "睪丸間質細胞（Leydig cell）",
@@ -663,7 +663,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med1'] = {
    "n": 47,
    "pt": 1,
    "type": "single",
-   "q": "與位在視網膜顳側（temporal portion of the retina）光感受細胞相聯繫的神經節細胞（ganglion cells），通 常投射至視丘那一核區？",
+   "q": "與位在視網膜顳側（temporal portion of the retina）光感受細胞相聯繫的神經節細胞（ganglion cells），通常投射至視丘那一核區？",
    "o": [
     "contralateral lateral geniculate nucleus",
     "ipsilateral lateral geniculate nucleus",
@@ -803,7 +803,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med1'] = {
    "n": 57,
    "pt": 1,
    "type": "single",
-   "q": "林小姐因出現頭昏、噁心、嘔吐被送至急診室，當時呼吸頻率為13次／分，體循環動脈血液分析數值分別 為：PaO₂＝98 mmHg，PaCO₂＝38 mmHg，SaO₂＝70%，Hb＝14 g/100 mL。根據上述的結果，推測可 能為下列何種病患之特徵？",
+   "q": "林小姐因出現頭昏、噁心、嘔吐被送至急診室，當時呼吸頻率為13次／分，體循環動脈血液分析數值分別為：PaO₂＝98 mmHg，PaCO₂＝38 mmHg，SaO₂＝70%，Hb＝14 g/100 mL。根據上述的結果，推測可能為下列何種病患之特徵？",
    "o": [
     "一氧化碳中毒",
     "大量失血",
@@ -831,7 +831,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med1'] = {
    "n": 59,
    "pt": 1,
    "type": "single",
-   "q": "從事慢跑等耐力運動時，心輸出量（cardiac output）可能增加 4～7 倍。此時身體可利用下列那些作用來增 加心輸出量？①興奮動脈感壓受器（arterial baroreceptors），使其放電頻率增加 ②增加吸氣的深度及頻 率 ③興奮交感神經 ④興奮副交感神經 ⑤促進骨骼肌小動脈擴張",
+   "q": "從事慢跑等耐力運動時，心輸出量（cardiac output）可能增加 4～7 倍。此時身體可利用下列那些作用來增加心輸出量？①興奮動脈感壓受器（arterial baroreceptors），使其放電頻率增加 ②增加吸氣的深度及頻率 ③興奮交感神經 ④興奮副交感神經 ⑤促進骨骼肌小動脈擴張",
    "o": [
     "①②③",
     "①③⑤",
@@ -915,7 +915,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med1'] = {
    "n": 65,
    "pt": 1,
    "type": "single",
-   "q": "若泌尿道阻塞而導致鮑氏囊淨水壓（hydrostatic pressure of the Bowman's capsule）增高時，腎絲球過濾率 （glomerular filtration rate）最可能因此而產生下列何種改變？",
+   "q": "若泌尿道阻塞而導致鮑氏囊淨水壓（hydrostatic pressure of the Bowman's capsule）增高時，腎絲球過濾率（glomerular filtration rate）最可能因此而產生下列何種改變？",
    "o": [
     "反射性增加",
     "快速增加並逐漸趨於穩定",
@@ -985,7 +985,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med1'] = {
    "n": 70,
    "pt": 1,
    "type": "single",
-   "q": "在一實驗犬的研究中，由靜脈灌流含過量醛固酮（aldosterone）的溶液，將其血中醛固酮濃度提升20倍，下 列現象何者最不可能發生？",
+   "q": "在一實驗犬的研究中，由靜脈灌流含過量醛固酮（aldosterone）的溶液，將其血中醛固酮濃度提升20倍，下列現象何者最不可能發生？",
    "o": [
     "短期而言（五天以內），會造成平均動脈壓升高",
     "造成尿中鈉排泄速率增加的作用，可持續兩週以上",
@@ -999,7 +999,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med1'] = {
    "n": 71,
    "pt": 1,
    "type": "single",
-   "q": "一位36歲女性，因近來常覺頭痛，測其血壓為180/110 mmHg，但身體其他部位並未發現明顯異常現象，腹 部電腦斷層掃描發現她右側腎上腺有一個2 cm的腫瘤，而血液中發現K⁺異常的低。下列何者在其血液中的濃 度最可能偏高？",
+   "q": "一位36歲女性，因近來常覺頭痛，測其血壓為180/110 mmHg，但身體其他部位並未發現明顯異常現象，腹部電腦斷層掃描發現她右側腎上腺有一個2 cm的腫瘤，而血液中發現K⁺異常的低。下列何者在其血液中的濃度最可能偏高？",
    "o": [
     "ACTH",
     "aldosterone",
@@ -1139,7 +1139,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med1'] = {
    "n": 81,
    "pt": 1,
    "type": "single",
-   "q": "AZT（3'-azido-2',3'-dideoxythymidine）可用以治療human immunodeficiency virus（HIV）的感染，其作用 是：",
+   "q": "AZT（3'-azido-2',3'-dideoxythymidine）可用以治療human immunodeficiency virus（HIV）的感染，其作用是：",
    "o": [
     "病毒蛋白質水解酶（protease）的抑制劑",
     "DNA polymerase的競爭性抑制劑",
@@ -1167,7 +1167,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med1'] = {
    "n": 83,
    "pt": 1,
    "type": "single",
-   "q": "當原核生物之DNA受到大量損害進行DNA修補時，須生產修補（repair）相關之蛋白質，此時下列何種蛋白 質會被分解，以啟動修補蛋白質基因之轉錄？",
+   "q": "當原核生物之DNA受到大量損害進行DNA修補時，須生產修補（repair）相關之蛋白質，此時下列何種蛋白質會被分解，以啟動修補蛋白質基因之轉錄？",
    "o": [
     "RecA",
     "LexA",
@@ -1195,7 +1195,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med1'] = {
    "n": 85,
    "pt": 1,
    "type": "single",
-   "q": "下列那一種真核細胞調控蛋白質（eukaryotic regulatory proteins）會與增強子（enhancer）結合，以促進基 因轉錄？",
+   "q": "下列那一種真核細胞調控蛋白質（eukaryotic regulatory proteins）會與增強子（enhancer）結合，以促進基因轉錄？",
    "o": [
     "轉錄活化子（transcription activators）",
     "輔活化子（coactivators）",
@@ -1349,7 +1349,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med1'] = {
    "n": 96,
    "pt": 1,
    "type": "single",
-   "q": "腫瘤缺氧時，缺氧性誘導轉錄因子（hypoxia inducible transcription factor-1, HIF-1）會被活化，下列相關敘 述何者錯誤？",
+   "q": "腫瘤缺氧時，缺氧性誘導轉錄因子（hypoxia inducible transcription factor-1, HIF-1）會被活化，下列相關敘述何者錯誤？",
    "o": [
     "HIF-1的活性可以被延胡索酸（fumarate）誘發",
     "HIF-1可以刺激糖解反應（glycolysis），讓腫瘤細胞可以在缺氧環境下存活",
@@ -1363,7 +1363,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med1'] = {
    "n": 97,
    "pt": 1,
    "type": "single",
-   "q": "動物緊張時，血糖可能會升高，此生理反應包含一聯串的訊息傳遞過程，包括protein kinase A磷酸化，以致 於活化glycogenolysis，下列有關此訊息傳遞過程之敘述何者錯誤？",
+   "q": "動物緊張時，血糖可能會升高，此生理反應包含一聯串的訊息傳遞過程，包括protein kinase A磷酸化，以致於活化glycogenolysis，下列有關此訊息傳遞過程之敘述何者錯誤？",
    "o": [
     "norepinephrine及epinephrine作用於細胞膜上受體",
     "受體直接活化Ras",
@@ -1377,7 +1377,7 @@ window.APP_EXAM_PAPERS['doc-107-1-med1'] = {
    "n": 98,
    "pt": 1,
    "type": "single",
-   "q": "胰島素可經由MAP kinase cascade影響其調控基因的表現，參與的訊息傳遞分子依其作用之先後排序，下列 何者正確？",
+   "q": "胰島素可經由MAP kinase cascade影響其調控基因的表現，參與的訊息傳遞分子依其作用之先後排序，下列何者正確？",
    "o": [
     "insulin receptor，IRS-1，Grb2-Sos，Ras-Raf-1，MEK，ERK",
     "insulin receptor，Ras-Raf-1，Grb2-Sos，ERK，IRS-1，MEK",
