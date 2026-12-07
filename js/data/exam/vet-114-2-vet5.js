@@ -1099,7 +1099,8 @@ window.APP_EXAM_PAPERS['vet-114-2-vet5'] = {
     "Balantidium caviae"
    ],
    "a": 0,
-   "fig": "img/q/114090_314_1005_77.webp"
+   "fig": "img/q/114090_314_1005_77.webp",
+   "exp": "✅ (A) 箭頭所指的小圓形蟲體沿小腸上皮的刷狀緣排列，是天竺鼠隱孢子蟲（Cryptosporidium wrairi）的典型表現。幼鼠感染後可出現消瘦、發育不良及腹部膨大。\n❌ (B) 天竺鼠披衣菌典型引起結膜炎，可在結膜上皮細胞的細胞質內形成包涵體。\n❌ (C) 天竺鼠艾美球蟲主要在近端結腸上皮細胞內發育，與圖中蟲體所在的部位不同。\n❌ (D) 天竺鼠袋纖毛蟲主要棲於盲腸與結腸，滋養體較大，表面覆有纖毛。\n📚 出處：密蘇里大學獸醫學院《Diseases of Research Animals》[天竺鼠隱孢子蟲症](https://cvm.missouri.edu/diseases-of-research-animals-dora/guinea-pigs/cryptosporidiosis/)"
   },
   {
    "n": 78,
