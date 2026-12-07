@@ -97,7 +97,8 @@ window.APP_EXAM_PAPERS['vet-106-2-vet2'] = {
     "藥物之廓清率"
    ],
    "a": 0,
-   "fig": "img/q/106100_314_22_6.webp"
+   "fig": "img/q/106100_314_22_6.webp",
+   "exp": "✅ (A) EC₅₀ 是產生該藥最大效應一半所需的濃度，描述藥物濃度與效應的關係，屬於藥效學。\n❌ (B) Cmax 是給藥後測得的最高血漿藥物濃度，屬於藥物動力學參數。\n❌ (C) 排除半衰期是血漿藥物濃度在排除階段降至一半所需的時間，描述濃度隨時間的變化。\n❌ (D) 廓清率是單位時間內相當於被完全清除藥物的血漿體積，衡量身體排除藥物的能力。\n📚 出處：藥效學的濃度－效應曲線與藥物動力學參數。"
   },
   {
    "n": 7,
@@ -194,7 +195,8 @@ window.APP_EXAM_PAPERS['vet-106-2-vet2'] = {
     "hydrogen cyanide"
    ],
    "a": 2,
-   "fig": "img/q/106100_314_22_13.webp"
+   "fig": "img/q/106100_314_22_13.webp",
+   "exp": "✅ (C) 在所列選項中，CO₂ 可經吸入使動物失去意識，是成年實驗小鼠與大鼠有條件可接受的安樂死方法。\n❌ (A) Curare 阻斷神經肌肉傳導，可使動物癱瘓，卻無法使其失去意識或止痛。\n❌ (B) T-61 是注射用複方製劑，對小型鼠類逐隻注射較不方便。\n❌ (D) 氰化氫會妨礙細胞利用氧，可能造成動物痛苦，也危及操作人員。\n📚 出處：[AVMA《動物安樂死指引》2020 年版，實驗動物章之小鼠與大鼠安樂死](https://avma.org/KB/Policies/Documents/euthanasia.pdf)。"
   },
   {
    "n": 14,
@@ -584,7 +586,8 @@ window.APP_EXAM_PAPERS['vet-106-2-vet2'] = {
     "enalapril"
    ],
    "a": 0,
-   "fig": "img/q/106100_314_22_41.webp"
+   "fig": "img/q/106100_314_22_41.webp",
+   "exp": "✅ (A) Losartan 直接阻斷 AT₁ 受體，減弱血管張力素 II 引起的血管收縮與醛固酮分泌。\n❌ (B) Aliskiren 直接抑制腎素，使血管張力素原轉為血管張力素 I 的量減少。\n❌ (C) Captopril 抑制血管張力素轉換酶（ACE），使血管張力素 I 轉為 II 的量減少。\n❌ (D) Enalapril 是前驅藥，轉為活性代謝物 enalaprilat 後，作用標的是 ACE。\n📚 出處：腎素－血管張力素－醛固酮系統的藥物作用位置。"
   },
   {
    "n": 42,
@@ -598,7 +601,8 @@ window.APP_EXAM_PAPERS['vet-106-2-vet2'] = {
     "Ranitidine和cromolyn的作用機制相同"
    ],
    "a": 2,
-   "fig": "img/q/106100_314_22_42.webp"
+   "fig": "img/q/106100_314_22_42.webp",
+   "exp": "✅ (C) Cimetidine 可抑制肝臟多種細胞色素 P450 酵素，使經這些酵素代謝的藥物清除變慢。\n❌ (A) H₂ 拮抗劑主要抑制胃酸分泌。緩解蕁麻疹、搔癢等過敏症狀常用 H₁ 抗組織胺。\n❌ (B) Cimetidine、famotidine 等 H₂ 拮抗劑都有口服劑型。\n❌ (D) Ranitidine 阻斷胃壁細胞的 H₂ 受體，cromolyn 則穩定肥大細胞，抑制過敏介質釋放。\n📚 出處：組織胺受體藥理、H₂ 受體拮抗劑的藥物交互作用。"
   },
   {
    "n": 43,
@@ -989,7 +993,8 @@ window.APP_EXAM_PAPERS['vet-106-2-vet2'] = {
     "semduramicin"
    ],
    "a": 2,
-   "fig": "img/q/106100_314_22_70.webp"
+   "fig": "img/q/106100_314_22_70.webp",
+   "exp": "✅ (C) 題圖的 robendine 應指 robenidine，屬合成胍類抗球蟲藥，歸類為非離子載體型。\n❌ (A) 題圖的 lasaloid 應指 lasalocid，屬聚醚類離子載體，可攜帶陽離子跨膜。\n❌ (B) Monensin 是離子載體，能運送鈉離子跨膜，擾亂球蟲的離子平衡。\n❌ (D) Semduramicin 也是聚醚類離子載體，能干擾球蟲維持跨膜離子梯度。\n📚 出處：[歐盟執委會抗球蟲藥報告：聚醚類離子載體與非離子載體型合成藥的分類](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52008DC0233)。"
   },
   {
    "n": 71,
